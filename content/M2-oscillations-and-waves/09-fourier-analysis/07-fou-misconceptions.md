@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Each block below states a common wrong idea, says why it seems right, and gives the physics that replaces it.
+Each block below states a common [wrong idea]{.idx key="misconceptions!about Fourier analysis"}, says why it seems right, and gives the physics that replaces it.
 
 ::: misconception mis:fou-pitch-tallest (The pitch of a sound is the frequency of its tallest peak)
 *The idea.* A spectrum has many peaks, and the ear hears one note. The note must be the strongest peak, since that is where most of the sound is.
@@ -21,7 +21,7 @@ Each block below states a common wrong idea, says why it seems right, and gives 
 :::
 
 ::: misconception mis:fou-more-samples (More samples always give a finer spectrum)
-*The idea.* Sampling faster, or padding the record with zeros so that the DFT has more points, makes the spectrum sharper.
+*The idea.* Sampling faster, or [padding the record with zeros]{.idx key="zero padding"} so that the DFT has more points, makes the spectrum sharper.
 
 *Why it seems right.* More samples look like more information, and a DFT with more points draws a smoother curve.
 

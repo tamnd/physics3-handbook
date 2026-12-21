@@ -1,7 +1,7 @@
 ---
 title: Đường cong đáp ứng
 source: content/M2-oscillations-and-waves/03-resonance/03-rsn-response.md
-source_hash: "271a03e7"
+source_hash: "b2a045e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,13 +28,13 @@ Bốn số hạng của @eq:rsn-equation là lực cưỡng bức, lực lò xo,
 Độ lớn của bốn số hạng trong phương trình chuyển động ở trạng thái ổn định, theo đơn vị biên độ lực cưỡng bức $F_0$, với $Q = 5$. (a) Ở xa phía dưới cộng hưởng, lực lò xo gần bằng lực cưỡng bức. (b) Tại cộng hưởng, số hạng lò xo và số hạng quán tính bằng nhau và triệt tiêu nhau, và riêng lực cản cân bằng với lực cưỡng bức. (c) Ở xa phía trên cộng hưởng, số hạng quán tính gần bằng lực cưỡng bức. Các số hạng không cộng như những con số thông thường, vì chúng hướng theo những phương khác nhau trong @fig:rsn-phasor.
 :::
 
-*Dưới cộng hưởng*, $\omega \ll \omega_0$. Lực cưỡng bức thay đổi chậm tới mức vật gần như cân bằng tại mỗi thời điểm, với lực lò xo bằng và ngược chiều với lực cưỡng bức. Khi đó $x = (F_0/k)\cos\omega t$: biên độ bằng độ giãn tĩnh, và chuyển động đi cùng nhịp với lực, $\delta \approx 0$. Chỉ có độ cứng $k$ là quan trọng, và vùng này được gọi là vùng do độ cứng chi phối. Lò xo của một chiếc ô tô đưa nó qua một quả đồi dài, thoai thoải theo cách này.
+*Dưới cộng hưởng*, $\omega \ll \omega_0$. Lực cưỡng bức thay đổi chậm tới mức vật gần như cân bằng tại mỗi thời điểm, với lực lò xo bằng và ngược chiều với lực cưỡng bức. Khi đó $x = (F_0/k)\cos\omega t$: biên độ bằng độ giãn tĩnh, và chuyển động đi cùng nhịp với lực, $\delta \approx 0$. Chỉ có độ cứng $k$ là quan trọng, và vùng này được gọi là [vùng do độ cứng chi phối]{.idx key="dao động tử cưỡng bức!vùng do độ cứng chi phối"}. Lò xo của một chiếc ô tô đưa nó qua một quả đồi dài, thoai thoải theo cách này.
 
 *Tại cộng hưởng*, $\omega = \omega_0$. Khi đó $m\omega^2 = k$, và số hạng lò xo và số hạng quán tính triệt tiêu nhau tại mọi thời điểm. Lực cản là lực duy nhất còn lại chống lại lực cưỡng bức, nên $b\omega_0A = F_0$, hay
 $$ A(\omega_0) = \frac{F_0}{b\omega_0} = Q\,\frac{F_0}{k} . $$ {#eq:rsn-amplitude-at-resonance}
-Số hạng lực cản cùng pha với vận tốc, nên vận tốc cùng pha với lực, và vị trí trễ sau lực một phần tư chu kì, $\delta = 90^\circ$. Vùng này được gọi là vùng do sự tắt dần chi phối: độ lớn của chuyển động chỉ do lực cản quyết định, và một dao động tử có $Q = 100$ dịch chuyển xa gấp một trăm lần độ giãn tĩnh.
+Số hạng lực cản cùng pha với vận tốc, nên vận tốc cùng pha với lực, và vị trí trễ sau lực một phần tư chu kì, $\delta = 90^\circ$. Vùng này được gọi là [vùng do sự tắt dần chi phối]{.idx key="dao động tử cưỡng bức!vùng do sự tắt dần chi phối"}: độ lớn của chuyển động chỉ do lực cản quyết định, và một dao động tử có $Q = 100$ dịch chuyển xa gấp một trăm lần độ giãn tĩnh.
 
-*Trên cộng hưởng*, $\omega \gg \omega_0$. Lực cưỡng bức thay đổi nhanh tới mức lò xo hầu như không kịp tác dụng, và vật đáp ứng như một khối lượng tự do: $m\ddot{x} \approx F_0\cos\omega t$. Lấy tích phân hai lần cho $x = -(F_0/m\omega^2)\cos\omega t$, một biên độ giảm theo $1/\omega^2$ và một chuyển động ngược chiều với lực, $\delta \approx 180^\circ$. Chỉ có khối lượng là quan trọng, và vùng này được gọi là vùng do khối lượng chi phối.
+*Trên cộng hưởng*, $\omega \gg \omega_0$. Lực cưỡng bức thay đổi nhanh tới mức lò xo hầu như không kịp tác dụng, và vật đáp ứng như một khối lượng tự do: $m\ddot{x} \approx F_0\cos\omega t$. Lấy tích phân hai lần cho $x = -(F_0/m\omega^2)\cos\omega t$, một biên độ giảm theo $1/\omega^2$ và một chuyển động ngược chiều với lực, $\delta \approx 180^\circ$. Chỉ có khối lượng là quan trọng, và vùng này được gọi là [vùng do khối lượng chi phối]{.idx key="dao động tử cưỡng bức!vùng do khối lượng chi phối"}.
 
 @fig:rsn-motion cho thấy lực và chuyển động trong hai chu kì ở mỗi vùng. Độ trễ $90^\circ$ tại cộng hưởng có nghĩa là lực lớn nhất khi vật đi qua tâm với tốc độ lớn nhất. Một đứa trẻ trên xích đu được đẩy theo cùng tinh thần đó: cú đẩy đến khi xích đu đang đi ra xa người đẩy, nên nó luôn sinh công dương.
 
@@ -58,7 +58,7 @@ Các đường cong biên độ của @fig:rsn-amplitude đạt đỉnh hơi th�
 $$ D(s) = (1 - s)^2 + \frac{s}{Q^2} , $$
 nhỏ nhất. Hệ số góc $D'(s) = -2(1 - s) + 1/Q^2$ của nó bằng không tại $s = 1 - 1/2Q^2$, và ở đó $D = 1/Q^2 - 1/4Q^4$. Vậy đỉnh nằm ở
 $$ \omega_\mathrm{peak} = \omega_0\sqrt{1 - \frac{1}{2Q^2}} , \qquad A_\mathrm{max} = \frac{Q}{\sqrt{1 - 1/4Q^2}}\,\frac{F_0}{k} . $$ {#eq:rsn-peak}
-Với $Q = 10$, đỉnh ở $0{,}9975\,\omega_0$ và cao gấp $1{,}0013$ lần $Q$. Với một cộng hưởng nhọn, độ dịch quá nhỏ để thấy được, và "tần số cộng hưởng" có nghĩa là $\omega_0$. Với $Q = 1$, đỉnh ở $0{,}71\,\omega_0$ và chỉ cao gấp 1,15 lần độ giãn tĩnh. Với $Q < 1/\sqrt{2} = 0{,}71$, hệ số góc dương tại $s = 0$, và biên độ giảm ngay từ đầu, hoàn toàn không có đỉnh.
+Với $Q = 10$, đỉnh ở $0{,}9975\,\omega_0$ và cao gấp $1{,}0013$ lần $Q$. Với một cộng hưởng nhọn, độ dịch quá nhỏ để thấy được, và "[tần số cộng hưởng]{.idx key="cộng hưởng!tần số"}" có nghĩa là $\omega_0$. Với $Q = 1$, đỉnh ở $0{,}71\,\omega_0$ và chỉ cao gấp 1,15 lần độ giãn tĩnh. Với $Q < 1/\sqrt{2} = 0{,}71$, hệ số góc dương tại $s = 0$, và biên độ giảm ngay từ đầu, hoàn toàn không có đỉnh.
 
 Đỉnh của biên độ dịch xuống khi tắt dần tăng, nhưng các đỉnh khác thì không. Biên độ vận tốc $\omega A$ đạt đỉnh đúng tại $\omega_0$ với mọi $Q$, vì $\omega A = (F_0/m)/\sqrt{(\omega_0^2/\omega - \omega)^2 + \gamma^2}$ và số hạng thứ nhất dưới căn bằng không ở đó. Công suất của @sec:rsn-power đạt đỉnh tại $\omega_0$ vì cùng lí do. Tần số của dao động tự do, $\omega_\mathrm{d} = \omega_0\sqrt{1 - 1/4Q^2}$ của @eq:dmp-omega-d, là một tần số thứ ba. Với một cộng hưởng nhọn, cả ba trùng với $\omega_0$ trong phạm vi phần $1/4Q^2$.
 
@@ -66,7 +66,7 @@ Với $Q = 10$, đỉnh ở $0{,}9975\,\omega_0$ và cao gấp $1{,}0013$ lần 
 **Cộng hưởng** là đáp ứng ổn định lớn của một dao động tử cưỡng bức đối với một lực cưỡng bức có tần số gần tần số riêng $\omega_0$ của nó. Tại $\omega_0$, biên độ bằng $Q$ lần độ giãn tĩnh, và chuyển động trễ sau lực $90^\circ$. Cộng hưởng nhọn khi $Q$ lớn, và $Q$ càng lớn thì dải tần số cưỡng bức cho đáp ứng lớn càng hẹp.
 :::
 
-Một đứa trẻ trên xích đu cho thấy tất cả những điều này. Hãy đẩy mỗi lần đưa một cái, vào đúng lúc, và mỗi cú đẩy thêm vào một ít năng lượng. Nếu hoàn toàn không có ma sát, năng lượng sẽ tăng không giới hạn: $Q$ là vô cùng và biên độ ổn định cũng vậy. Khi có ma sát, xích đu đưa lớn dần cho tới khi năng lượng mất đi trong mỗi lần đưa bằng năng lượng mà một cú đẩy cung cấp, và đó là trạng thái ổn định. Nếu đẩy sai nhịp, các cú đẩy lúc thì cùng chiều chuyển động, lúc thì ngược chiều, và xích đu hầu như không chuyển động.
+Một đứa trẻ trên [xích đu]{.idx} cho thấy tất cả những điều này. Hãy đẩy mỗi lần đưa một cái, vào đúng lúc, và mỗi cú đẩy thêm vào một ít năng lượng. Nếu hoàn toàn không có ma sát, năng lượng sẽ tăng không giới hạn: $Q$ là vô cùng và biên độ ổn định cũng vậy. Khi có ma sát, xích đu đưa lớn dần cho tới khi năng lượng mất đi trong mỗi lần đưa bằng năng lượng mà một cú đẩy cung cấp, và đó là trạng thái ổn định. Nếu đẩy sai nhịp, các cú đẩy lúc thì cùng chiều chuyển động, lúc thì ngược chiều, và xích đu hầu như không chuyển động.
 
 ::: check chk:rsn-response
 1. Một màng loa có $f_0 = \qty{50}{Hz}$. Chuyển động của nó ở $\qty{5}{kHz}$ do độ cứng, sự tắt dần hay khối lượng chi phối? Biên độ của màng loa thay đổi thế nào khi tần số tăng gấp đôi?

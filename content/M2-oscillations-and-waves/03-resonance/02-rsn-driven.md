@@ -17,7 +17,7 @@ A **driven oscillator** is a damped oscillator acted on by a force that is a giv
 $$ m\ddot{x} + b\dot{x} + kx = F_0\cos\omega t , $$ {#eq:rsn-equation}
 or, divided by $m$, with $\gamma = b/m$ and $\omega_0 = \sqrt{k/m}$ as in Chapter 2,
 $$ \ddot{x} + \gamma\dot{x} + \omega_0^2x = \frac{F_0}{m}\cos\omega t . $$ {#eq:rsn-standard}
-The force is called the drive, $\omega$ the drive frequency and $F_0$ the drive amplitude.
+The force is called the drive, $\omega$ the [drive frequency]{.idx} and $F_0$ the [drive amplitude]{.idx}.
 :::
 
 The equation is still linear, but it is no longer homogeneous: $x = 0$ is not a solution, because the force moves the block even if it starts at rest. Two facts about linear equations do the work (math3:N4). If $x_\mathrm{p}$ is one solution of @eq:rsn-equation and $x_\mathrm{h}$ is any solution of the free equation of Chapter 2, @eq:dmp-equation, then $x_\mathrm{p} + x_\mathrm{h}$ is again a solution of @eq:rsn-equation. And every solution has this form, because the difference of two solutions of @eq:rsn-equation solves the free equation. So we need one solution of the driven equation; the free motions of Chapter 2 supply the rest.
@@ -40,9 +40,9 @@ Then $x_\mathrm{p} = \operatorname{Re}\left(\tilde{x}e^{i\omega t}\right)$ solve
 Lean checks this derivation for $\gamma \ne 0$ and $\omega \ne 0$, and for any real $F_0$, $\omega_0$ and $m$. It shows that $\omega_0^2 - \omega^2 + i\gamma\omega \ne 0$, and that a complex $\tilde{x}$ obeys the equation without the exponential exactly when it is @eq:rsn-complex-amplitude. It also shows that $x_\mathrm{p} = \operatorname{Re}(\tilde{x}e^{i\omega t})$ solves @eq:rsn-standard at each time, and that $|\tilde{x}| = |F_0/m|/\sqrt{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}$.
 :::
 
-The constant $\tilde{x}$ is the complex amplitude of the motion. It holds two real numbers. Write it in polar form as $\tilde{x} = Ae^{-i\delta}$, with $A \ge 0$. Then
+The constant $\tilde{x}$ is the [complex amplitude]{.idx} of the motion. It holds two real numbers. Write it in polar form as $\tilde{x} = Ae^{-i\delta}$, with $A \ge 0$. Then
 $$ x_\mathrm{p} = \operatorname{Re}\left(Ae^{-i\delta}e^{i\omega t}\right) = A\cos(\omega t - \delta) . $$
-The block moves at the frequency of the drive, not at its own. Its amplitude $A$ is the size of $\tilde{x}$, and $\delta$ is the angle by which the motion lags behind the force. E1, Chapter 11, solved the driven RLC circuit in the same way, with the impedance $Z$ of the circuit in the denominator.
+The block moves at the frequency of the drive, not at its own. Its amplitude $A$ is the size of $\tilde{x}$, and $\delta$ is the angle by which the motion lags behind the force. E1, Chapter 11, solved the driven RLC circuit in the same way, with the [impedance]{.idx} $Z$ of the circuit in the denominator.
 
 The size of a quotient is the quotient of the sizes, and the angle of a quotient is the difference of the angles. The numerator $F_0/m$ is real and positive. The denominator has the real part $\omega_0^2 - \omega^2$ and the imaginary part $\gamma\omega > 0$, so its angle $\delta$ lies between 0 and $\pi$. This gives
 $$ A = \frac{F_0/m}{\sqrt{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}} $$ {#eq:rsn-amplitude}
@@ -68,7 +68,7 @@ The picture reads the solution at a glance. The arrows of the spring and the ine
 
 ## Units of the static stretch
 
-A force $F_0$ held still stretches the spring by $F_0/k$. Measure the amplitude in units of this static stretch, and the frequency in units of $\omega_0$, with $u = \omega/\omega_0$. Since $F_0/m = \omega_0^2F_0/k$ and $\gamma = \omega_0/Q$, @eq:rsn-amplitude and @eq:rsn-lag become
+A force $F_0$ held still stretches the spring by $F_0/k$. Measure the amplitude in units of this [static stretch]{.idx}, and the frequency in units of $\omega_0$, with $u = \omega/\omega_0$. Since $F_0/m = \omega_0^2F_0/k$ and $\gamma = \omega_0/Q$, @eq:rsn-amplitude and @eq:rsn-lag become
 $$ \frac{A}{F_0/k} = \frac{1}{\sqrt{(1 - u^2)^2 + u^2/Q^2}} , \qquad \tan\delta = \frac{u/Q}{1 - u^2} . $$ {#eq:rsn-scaled}
 Only $u$ and $Q$ appear. Every driven oscillator with the same $Q$, a bridge, a quartz crystal or a car on its springs, has the same curves in these units.
 

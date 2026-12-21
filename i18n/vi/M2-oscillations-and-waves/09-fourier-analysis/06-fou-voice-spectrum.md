@@ -1,16 +1,16 @@
 ---
 title: "Thực hành: phổ của một giọng nói"
 source: content/M2-oscillations-and-waves/09-fourier-analysis/06-fou-voice-spectrum.md
-source_hash: "8d74fdee"
+source_hash: "1c546cee"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Bài thực hành này dùng các công cụ của chương cho chính giọng nói của bạn. Bạn ghi âm năm nguyên âm, một tiếng huýt sáo và một dây đàn được gảy bằng một chiếc điện thoại, và một chương trình ngắn tính phổ của mỗi bản ghi. Từ các phổ, bạn đọc độ cao và hai formant đầu tiên của mỗi nguyên âm, độ rộng của vạch của tiếng huýt sáo với các đoạn có nhiều độ dài khác nhau, và các hoạ âm vắng mặt của dây đàn. Phổ âm thanh của phyphox cho thấy cùng các phổ đó ngay lúc bạn phát âm, để kiểm tra. Các bảng và đồ thị của bài thực hành này là số đo mô phỏng, tính từ giọng nói mô hình của @sec:fou-voice, không phải một phép đo.
+Bài thực hành này dùng các công cụ của chương cho chính giọng nói của bạn. Bạn ghi âm năm nguyên âm, một tiếng huýt sáo và một dây đàn được gảy bằng một chiếc điện thoại, và một chương trình ngắn tính phổ của mỗi bản ghi. Từ các phổ, bạn đọc độ cao và hai formant đầu tiên của mỗi nguyên âm, độ rộng của vạch của tiếng huýt sáo với các đoạn có nhiều độ dài khác nhau, và các hoạ âm vắng mặt của dây đàn. Phổ âm thanh của [phyphox]{.idx} cho thấy cùng các phổ đó ngay lúc bạn phát âm, để kiểm tra. Các bảng và đồ thị của bài thực hành này là số đo mô phỏng, tính từ giọng nói mô hình của @sec:fou-voice, không phải một phép đo.
 
 ## Đọc một phổ {#sec:fou-lab-reading}
 
-Chương trình của @sim:fou-fourier đọc một bản ghi ở định dạng WAV, lấy một đoạn của nó, và tính biên độ của đoạn đó với cửa sổ Hann tại mỗi tần số. Phần lõi của nó là hàm dưới đây, lấy từ `examples/M2/spectrum`, với một phép thử kiểm tra một âm đơn tại một vạch và tại hai mép của vạch. Đó là tổng của @eq:fou-dft với cửa sổ của @eq:fou-hann, tại một tần số $f$ bất kì, được chia tỉ lệ sao cho một âm đơn biên độ $A$ tại $f$ cho ra $A$.
+Chương trình của @sim:fou-fourier đọc một bản ghi ở [định dạng WAV]{.idx}, lấy một đoạn của nó, và tính biên độ của đoạn đó với cửa sổ Hann tại mỗi tần số. Phần lõi của nó là hàm dưới đây, lấy từ `examples/M2/spectrum`, với một phép thử kiểm tra một âm đơn tại một vạch và tại hai mép của vạch. Đó là tổng của @eq:fou-dft với cửa sổ của @eq:fou-hann, tại một tần số $f$ bất kì, được chia tỉ lệ sao cho một âm đơn biên độ $A$ tại $f$ cho ra $A$.
 
 ```go file=examples/M2/spectrum/spectrum.go region=at
 var s complex128 // the sum of w_n x_n e^{-2 pi i f n dt}
@@ -39,7 +39,7 @@ như @sec:fou-whistle-guitar đã tìm ra với $d = L/5$. Hoạ âm $n$ vắng 
 ::: lab lab:fou-voice-spectrum (Phổ của một giọng nói) {kind=home kit=phone}
 *Mục tiêu.* Phần một: ghi âm các nguyên âm của các từ hod, head, heed, hawed và who'd trên cùng một nốt đều, và đọc độ cao cùng các formant $F_1$ và $F_2$ của mỗi nguyên âm từ phổ của nó. Đặt năm nguyên âm vào mặt phẳng của @fig:fou-vowels (b). Phần hai: đọc độ rộng của vạch của một tiếng huýt sáo đều với các đoạn có năm độ dài, và kiểm tra @eq:fou-lab-width. Phần ba: gảy một dây đàn tại một phần tư chiều dài của nó, và tìm các hoạ âm vắng mặt của @eq:fou-lab-pluck.
 
-*Dụng cụ.* Một điện thoại có ứng dụng miễn phí phyphox, và một ứng dụng ghi âm lưu được tệp WAV ở $\qty{48}{kHz}$ hoặc $\qty{44.1}{kHz}$. Chương trình miễn phí Audacity trên máy tính chuyển được các tệp khác thành tệp WAV và cho thấy chỗ mỗi âm bắt đầu. Một máy tính có trình biên dịch Go miễn phí và thư mục `sims` của cuốn sổ tay này, cho chương trình của @sim:fou-fourier. Một cây guitar, hoặc một sợi dây nylon kéo căng qua hai cây bút chì, như trong @lab:stw-string-tube. Một chồng sách, một thước dây, và một căn phòng yên tĩnh có đồ đạc mềm, ít vang hơn một căn phòng trống.
+*Dụng cụ.* Một điện thoại có ứng dụng miễn phí phyphox, và một ứng dụng ghi âm lưu được tệp WAV ở $\qty{48}{kHz}$ hoặc $\qty{44.1}{kHz}$. Chương trình miễn phí [Audacity]{.idx} trên máy tính chuyển được các tệp khác thành tệp WAV và cho thấy chỗ mỗi âm bắt đầu. Một máy tính có trình biên dịch Go miễn phí và thư mục `sims` của cuốn sổ tay này, cho chương trình của @sim:fou-fourier. Một cây guitar, hoặc một sợi dây nylon kéo căng qua hai cây bút chì, như trong @lab:stw-string-tube. Một chồng sách, một thước dây, và một căn phòng yên tĩnh có đồ đạc mềm, ít vang hơn một căn phòng trống.
 
 *Lắp đặt.* @fig:fou-lab-setup cho thấy cách lắp đặt theo đúng tỉ lệ.
 

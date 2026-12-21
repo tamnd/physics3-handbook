@@ -1,12 +1,12 @@
 ---
 title: Mọi chuyển động là tổng các mode
 source: content/M2-oscillations-and-waves/05-many-oscillators/04-chn-superposition.md
-source_hash: "b8b82e49"
+source_hash: "a37643cb"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một chuỗi hiếm khi bắt đầu ở một mode. Kéo một vật lệch sang bên rồi thả ra, và chẳng bao lâu mọi vật đều chuyển động, không có dạng ổn định nào. Chương 4 đã viết mọi chuyển động của hai vật nặng thành tổng của hai mode (@eq:cpl-general). Mục này làm điều tương tự cho $N$ vật nặng. Công cụ là tính trực giao của các vectơ sin.
+Một chuỗi hiếm khi bắt đầu ở một mode. Kéo một vật lệch sang bên rồi thả ra, và chẳng bao lâu mọi vật đều chuyển động, không có dạng ổn định nào. Chương 4 đã viết mọi chuyển động của hai vật nặng thành tổng của hai mode (@eq:cpl-general). Mục này làm điều tương tự cho $N$ vật nặng. Công cụ là [tính trực giao]{.idx key="tính trực giao!của các mode chuẩn"} của các vectơ sin.
 
 ## Các vectơ sin trực giao với nhau
 
@@ -28,12 +28,12 @@ Bước cuối đúng vì $N + 1$ góc $2jn\pi/(N + 1)$ với $j = 0$ đến $N$
 
 ## Tổng các mode
 
-Mỗi mode là một nghiệm của @eq:chn-chain, và phương trình này tuyến tính, nên một tổng các mode với các biên độ bất kì cũng là một nghiệm. Với $N$ mode, mỗi mode có một biên độ và một pha, tổng có $2N$ hằng số. Như vậy là đủ để khớp với mọi cách bắt đầu, với $N$ độ dịch chuyển và $N$ vận tốc.
+Mỗi mode là một nghiệm của @eq:chn-chain, và phương trình này [tuyến tính]{.idx key="tính tuyến tính"}, nên một tổng các mode với các biên độ bất kì cũng là một nghiệm. Với $N$ mode, mỗi mode có một biên độ và một pha, tổng có $2N$ hằng số. Như vậy là đủ để khớp với mọi cách bắt đầu, với $N$ độ dịch chuyển và $N$ vận tốc.
 
 ::: definition def:chn-superposition (Chồng chất các mode)
 **Chồng chất các mode** viết mọi chuyển động của một chuỗi $N$ vật nặng thành
 $$ y_j(t) = \sum_{n=1}^{N} q_n(t)\,u_{nj}, \qquad q_n(t) = q_n(0)\cos\omega_n t + \frac{\dot q_n(0)}{\omega_n}\sin\omega_n t, $$ {#eq:chn-superposition}
-trong đó mỗi tọa độ chuẩn $q_n$ dao động như một dao động tử với tần số $\omega_n$ của mode của nó.
+trong đó mỗi [tọa độ chuẩn]{.idx} $q_n$ dao động như một dao động tử với tần số $\omega_n$ của mode của nó.
 :::
 
 Để tìm các hệ số từ cách bắt đầu, nhân @eq:chn-superposition với $u_{n'j}$, và cộng theo $j$. Theo @eq:chn-orthogonal và @eq:chn-norm, chỉ còn lại số hạng $n = n'$, nên
@@ -58,13 +58,13 @@ Kiểm tra tại vật 3: $\frac13(1 \cdot 1 + (-1)(-1) + 1 \cdot 1)\,y_0 = y_0$
 
 ## Năng lượng của mỗi mode
 
-Năng lượng của chuỗi là động năng của các vật cộng với thế năng của các lò xo. Thay @eq:chn-superposition vào cả hai. Theo tính trực giao, mọi tích của hai mode khác nhau có tổng bằng không, như trong @der:cpl-mode-energy, và năng lượng là một tổng theo các mode:
+Năng lượng của chuỗi là động năng của các vật cộng với thế năng của các lò xo. Thay @eq:chn-superposition vào cả hai. Theo tính trực giao, mọi tích của hai mode khác nhau có tổng bằng không, như trong @der:cpl-mode-energy, và năng lượng là [một tổng theo các mode]{.idx key="năng lượng!của các mode chuẩn"}:
 $$ E = \sum_{n=1}^{N} E_n, \qquad E_n = \frac{N + 1}{4}\,m\left(\dot q_n^2 + \omega_n^2 q_n^2\right). $$ {#eq:chn-mode-energy}
 Mỗi $E_n$ là năng lượng của một dao động tử, nên nó không đổi. Các vật luôn truyền năng lượng cho nhau, nhưng các mode thì không bao giờ. Với @ex:chn-middle, tổng là $\frac{6}{4}\,m\omega_0^2\,\frac19\,(0.268 + 2 + 3.732)\,y_0^2 = \kappa y_0^2$, năng lượng của hai lò xo ở hai bên vật 3, mỗi lò xo giãn một đoạn $y_0$.
 
 ## Một cú gảy
 
-Kéo vật 5 của một chuỗi 20 vật nặng lệch sang bên, với các vật khác nằm trên hai đường thẳng nối đến hai bức tường, rồi thả ra. Đây là sợi dây bị gảy của @sec:stw-pluck-point, được làm từ các hạt. Chương trình `chain` tìm năng lượng của mỗi mode bằng @eq:chn-coefficients và @eq:chn-mode-energy. Mode 1 có \qty{51.8}{\%} năng lượng, và mode 2 có \qty{28.0}{\%}. Bốn phần lớn nhất, của các mode 1, 2, 3 và 6, cộng lại được \qty{90.6}{\%}, nhưng để đạt 99 phần trăm cần 14 phần lớn nhất. @fig:chn-pluck-energy cho thấy các phần năng lượng.
+Kéo vật 5 của một chuỗi 20 vật nặng lệch sang bên, với các vật khác nằm trên hai đường thẳng nối đến hai bức tường, rồi thả ra. Đây là [sợi dây bị gảy]{.idx key="dây!bị gảy"} của @sec:stw-pluck-point, được làm từ các hạt. Chương trình `chain` tìm năng lượng của mỗi mode bằng @eq:chn-coefficients và @eq:chn-mode-energy. Mode 1 có \qty{51.8}{\%} năng lượng, và mode 2 có \qty{28.0}{\%}. Bốn phần lớn nhất, của các mode 1, 2, 3 và 6, cộng lại được \qty{90.6}{\%}, nhưng để đạt 99 phần trăm cần 14 phần lớn nhất. @fig:chn-pluck-energy cho thấy các phần năng lượng.
 
 ::: figure fig:chn-pluck-energy {fig=m2-05-pluck-energy width=0.9}
 Phần năng lượng trong mỗi mode của 20 mode của một chuỗi 20 vật nặng bị gảy tại vật 5, từ chương trình `chain`, theo thang logarit. Mode 1 có hơn một nửa. Các mode 4, 8, 13 và 17 có rất ít, vì vật 5 nằm gần một trong các điểm không của chúng.

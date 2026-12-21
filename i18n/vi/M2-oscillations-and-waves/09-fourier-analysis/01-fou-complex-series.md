@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Fourier phức
 source: content/M2-oscillations-and-waves/09-fourier-analysis/01-fou-complex-series.md
-source_hash: "9b2120bd"
+source_hash: "895c525a"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ $$ c_n = \frac{1}{T}\int_0^T x(t)\,e^{-in\omega_1 t}\,\mathrm{d}t . $$ {#eq:fou-
 Hệ số $c_n$ có cùng đơn vị với $x$. Tích phân có thể lấy trên một khoảng bất kì có độ dài $T$.
 :::
 
-Công thức của các hệ số đến từ cùng một bước như ở @sec:stw-coefficients: nhân với một số hạng rồi lấy tích phân trên một chu kì, để mọi số hạng khác biến mất. Bước này thực hiện được vì các hàm mũ trực giao với nhau.
+Công thức của các hệ số đến từ cùng một bước như ở @sec:stw-coefficients: nhân với một số hạng rồi lấy tích phân trên một chu kì, để mọi số hạng khác biến mất. Bước này thực hiện được vì các hàm mũ [trực giao]{.idx key="tính trực giao!của các hàm mũ phức"} với nhau.
 
 ::: derivation der:fou-orthogonality (Tính trực giao của các hàm mũ)
 Với một số nguyên $j \ne 0$, $e^{ij\omega_1 t}$ đi quanh đường tròn đơn vị $j$ lần trong một chu kì, và
@@ -38,7 +38,7 @@ Một áp suất âm hay một độ cao của mặt biển là một số thự
 $$ c_{-n} = \overline{c_n} . $$ {#eq:fou-conjugate}
 Khi đó các số hạng $n$ và $-n$ là liên hợp của nhau, và tổng của chúng bằng hai lần phần thực của một trong hai số hạng. Trung bình $c_0$ là số thực, và
 $$ x(t) = c_0 + \sum_{n=1}^{\infty} \operatorname{Re}\left(2c_n\,e^{in\omega_1 t}\right) . $$ {#eq:fou-real-series}
-Hãy so sánh điều này với @eq:sho-complex: số $2c_n$ là biên độ phức của hoạ âm $n$. Hoạ âm này có biên độ $2\lvert c_n\rvert$ và tần số $nf_1$. Mỗi số hạng của @eq:fou-real-series là một mũi tên dài $2\lvert c_n\rvert$ quay $n$ vòng trong mỗi chu kì. Các mũi tên đặt nối đuôi nhau cho một điểm trong mặt phẳng, và phần thực của điểm đó là tín hiệu, như ở @fig:fou-phasor-sum. Các $n$ âm không phải là các tần số mới. Chúng là các ảnh đối xứng làm cho tổng là số thực.
+Hãy so sánh điều này với @eq:sho-complex: số $2c_n$ là [biên độ phức]{.idx} của hoạ âm $n$. Hoạ âm này có biên độ $2\lvert c_n\rvert$ và tần số $nf_1$. Mỗi số hạng của @eq:fou-real-series là một mũi tên dài $2\lvert c_n\rvert$ quay $n$ vòng trong mỗi chu kì. Các mũi tên đặt nối đuôi nhau cho một điểm trong mặt phẳng, và phần thực của điểm đó là tín hiệu, như ở @fig:fou-phasor-sum. Các $n$ âm không phải là các tần số mới. Chúng là các ảnh đối xứng làm cho tổng là số thực.
 
 ::: figure fig:fou-phasor-sum {fig=m2-09-phasor-sum width=1 interactive=fou-phasor-sum}
 Sóng vuông như một tổng các mũi tên quay. (a) Tại một phần mười chu kì, các mũi tên $2c_ne^{in\omega_1 t}$ của các hoạ âm 1, 3, 5 và 7, đặt nối đuôi nhau. Phần thực của đầu mút cuối cùng là tổng của bốn số hạng. (b) Tổng của bốn số hạng trong một chu kì, trên sóng vuông. Hãy lần theo dấu chấm ở (b) ngược về đầu mút ở (a).
@@ -62,7 +62,7 @@ $$ x(t) = \frac{4A}{\pi}\left(\sin\omega_1 t + \frac{\sin 3\omega_1 t}{3} + \fra
 chính là chuỗi mà Chương 8 tìm được cho cùng sóng đó trên một sợi dây, @eq:stw-square-coefficients với $h = A$. Âm cơ bản có biên độ $4A/\pi = 1{,}27A$, lớn hơn độ cao $A$ của chính sóng; các hoạ âm cao hơn kéo tổng xuống lại $A$.
 :::
 
-@fig:fou-square-saw đặt phổ của sóng vuông cạnh phổ của một sóng răng cưa, sóng này tăng đều rồi tụt xuống. Với sóng răng cưa $A(2t/T - 1)$ trên $0 < t < T$, các bước tương tự cho $c_n = iA/(\pi n)$ với mọi $n \ne 0$. Sóng răng cưa có một bước nhảy trong mỗi chu kì còn sóng vuông có hai, nên cả hai phổ đều giảm theo $1/n$, như @rem:stw-convergence nói về một bước nhảy. Điều phân biệt chúng là những hoạ âm nào có mặt. Sóng vuông sau nửa chu kì thì như cũ nhưng đổi dấu, $x(t + T/2) = -x(t)$, và điều này triệt tiêu mọi hoạ âm chẵn.
+@fig:fou-square-saw đặt phổ của sóng vuông cạnh phổ của một [sóng răng cưa]{.idx}, sóng này tăng đều rồi tụt xuống. Với sóng răng cưa $A(2t/T - 1)$ trên $0 < t < T$, các bước tương tự cho $c_n = iA/(\pi n)$ với mọi $n \ne 0$. Sóng răng cưa có một bước nhảy trong mỗi chu kì còn sóng vuông có hai, nên cả hai phổ đều giảm theo $1/n$, như @rem:stw-convergence nói về một bước nhảy. Điều phân biệt chúng là những hoạ âm nào có mặt. Sóng vuông sau nửa chu kì thì như cũ nhưng đổi dấu, $x(t + T/2) = -x(t)$, và điều này triệt tiêu mọi [hoạ âm chẵn]{.idx key="hoạ âm!bậc chẵn"}.
 
 ::: figure fig:fou-square-saw {fig=m2-09-square-saw width=1}
 Hai tín hiệu có chu kì $T$ và phổ hai phía $\lvert c_n\rvert/A$ của chúng với $-9 \le n \le 9$: (a) sóng vuông, (b) sóng răng cưa. Hãy so sánh những cột nào bị thiếu trong mỗi phổ, và các cột giảm nhanh đến đâu.
@@ -72,7 +72,7 @@ Hai tín hiệu có chu kì $T$ và phổ hai phía $\lvert c_n\rvert/A$ của c
 
 Trung bình của $x^2$ trong một chu kì đo độ mạnh của một tín hiệu. Với một âm, nó tỉ lệ với công suất trung bình mà âm mang theo, và với một điện áp trên một điện trở, nó tỉ lệ với nhiệt lượng toả ra. Thay @eq:fou-series vào một thừa số $x$ và liên hợp của nó vào thừa số kia, rồi dùng @eq:fou-orthogonality. Mọi tích của hai số hạng khác nhau đều có trung bình bằng không, và
 $$ \frac{1}{T}\int_0^T \lvert x(t)\rvert^2\,\mathrm{d}t = \sum_{n=-\infty}^{\infty} \lvert c_n\rvert^2 . $$ {#eq:fou-parseval}
-Đây là đẳng thức Parseval cho chuỗi phức (math3:N8). Với một tín hiệu thực, các số hạng $n$ và $-n$ bằng nhau, nên hoạ âm $n \ge 1$ chứa phần $2\lvert c_n\rvert^2$ của trung bình bình phương, tức là $\tfrac12(2\lvert c_n\rvert)^2$, trung bình bình phương của một hàm côsin có biên độ $2\lvert c_n\rvert$. Công suất trung bình được chia cho các hoạ âm mà không có số hạng chéo nào, dù các pha nằm thế nào.
+Đây là [đẳng thức Parseval]{.idx} cho chuỗi phức (math3:N8). Với một tín hiệu thực, các số hạng $n$ và $-n$ bằng nhau, nên hoạ âm $n \ge 1$ chứa phần $2\lvert c_n\rvert^2$ của trung bình bình phương, tức là $\tfrac12(2\lvert c_n\rvert)^2$, trung bình bình phương của một hàm côsin có biên độ $2\lvert c_n\rvert$. Công suất trung bình được chia cho các hoạ âm mà không có số hạng chéo nào, dù các pha nằm thế nào.
 
 Với sóng vuông, trung bình của $x^2$ là $A^2$, và hoạ âm $n$ chứa $2\lvert c_n\rvert^2 = 8A^2/(\pi^2n^2)$. Âm cơ bản chiếm phần $8/\pi^2 = 0{,}811$ của công suất, các hoạ âm đến 3 chiếm $0{,}901$, đến 5 chiếm $0{,}933$ và đến 7 chiếm $0{,}950$. @fig:fou-parseval vẽ các phần này. Tổng của tất cả các phần là 1, đó lại chính là tổng $1 + 1/9 + 1/25 + \dots = \pi^2/8$ của @sec:stw-parseval. Với sóng răng cưa, có trung bình bình phương $A^2/3$, âm cơ bản chiếm $2(A/\pi)^2/(A^2/3) = 6/\pi^2 = 0{,}608$, ít hơn so với sóng vuông, vì sóng răng cưa có cả các hoạ âm chẵn.
 

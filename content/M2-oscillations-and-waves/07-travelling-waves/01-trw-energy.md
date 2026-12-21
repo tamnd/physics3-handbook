@@ -2,14 +2,14 @@
 title: The energy of a wave
 ---
 
-A wave moves a shape along a string, but it does not move the string along: each piece only goes up and down. Yet a wave can do work far from its source. A wave on a rope can lift a cork at the far end, and sound can move the drum of your ear. So a wave carries energy. This section finds how much energy a wave has on each metre of string.
+A wave moves a shape along a string, but it does not move the string along: each piece only goes up and down. Yet a wave can do work far from its source. A wave on a rope can lift a cork at the far end, and sound can move the drum of your ear. So a wave [carries energy]{.idx key="wave!energy carried by"}. This section finds how much energy a wave has on each metre of string.
 
 ## Kinetic and potential energy
 
-We use the ideal string of @sec:weq-string, with the mass per length $\mu$, the tension $F_\mathrm{T}$ and small slopes. Take the piece from $x$ to $x + \mathrm{d}x$. Its mass is $\mu\,\mathrm{d}x$ and its velocity is $\partial y/\partial t$, so its kinetic energy is $\tfrac12\mu\,\mathrm{d}x\,(\partial y/\partial t)^2$. The kinetic energy per length is
+We use the [ideal string]{.idx key="string!ideal"} of @sec:weq-string, with the mass per length $\mu$, the tension $F_\mathrm{T}$ and small slopes. Take the piece from $x$ to $x + \mathrm{d}x$. Its mass is $\mu\,\mathrm{d}x$ and its velocity is $\partial y/\partial t$, so its [kinetic energy]{.idx key="string!kinetic energy of"} is $\tfrac12\mu\,\mathrm{d}x\,(\partial y/\partial t)^2$. The kinetic energy per length is
 $$ u_K = \frac12\,\mu\,\left(\frac{\partial y}{\partial t}\right)^2 . $$ {#eq:trw-uk}
 
-The potential energy is less clear. A string at rest is straight. A wave tilts each piece, and a tilted piece is longer than the length $\mathrm{d}x$ that it covers. The tension does work when it stretches the piece, and this work is stored, as in a stretched spring.
+The [potential energy]{.idx key="string!potential energy of"} is less clear. A string at rest is straight. A wave tilts each piece, and a tilted piece is longer than the length $\mathrm{d}x$ that it covers. The tension does work when it stretches the piece, and this work is stored, as in a stretched spring.
 
 ::: derivation der:trw-energy (The potential energy of a tilted piece)
 At rest the piece covers the length $\mathrm{d}x$. In the wave its ends differ in height by $\mathrm{d}y = (\partial y/\partial x)\,\mathrm{d}x$, so its length is (@fig:trw-stretch-piece)
@@ -37,7 +37,7 @@ With $v^2 = F_\mathrm{T}/\mu$ (@eq:weq-speed), $\mu v^2 = F_\mathrm{T}$, so the 
 $$ u = u_K + u_U = \mu\,\left(\frac{\partial y}{\partial t}\right)^2 = F_\mathrm{T}\,\left(\frac{\partial y}{\partial x}\right)^2 . $$ {#eq:trw-energy-equal}
 For a wave that moves to the left, $y = g(x + vt)$, the same steps give the same result. For the sum of two waves that move in opposite directions the two parts are not equal. Chapter 8 shows that in a standing wave they take turns.
 
-@fig:trw-energy-pulse shows the energy of a pulse. The energy sits on the two sides of the bump, where the string is steep. At the top of the bump the slope is zero, so the piece there has no potential energy. It also stops for an instant as it turns from up to down, so it has no kinetic energy. The energy moves with the pulse and keeps its shape, because $u$ is a function of $x - vt$ too.
+@fig:trw-energy-pulse shows the [energy of a pulse]{.idx key="pulse!energy of"}. The energy sits on the two sides of the bump, where the string is steep. At the top of the bump the slope is zero, so the piece there has no potential energy. It also stops for an instant as it turns from up to down, so it has no kinetic energy. The energy moves with the pulse and keeps its shape, because $u$ is a function of $x - vt$ too.
 
 ::: figure fig:trw-energy-pulse {fig=m2-07-energy-pulse width=1}
 A pulse on a string at four times, and under each the energy per length $u$ on its own base line. The dotted lines mark the top of the pulse. Where is the energy at the top of the pulse, and where is the most energy?
@@ -52,7 +52,7 @@ $$ \langle u \rangle = \frac12\,\mu\omega^2 A^2 . $$ {#eq:trw-energy-harmonic}
 
 This mean has a simple meaning. Each piece of the string moves in simple harmonic motion with the amplitude $A$ and the angular frequency $\omega$. An oscillator of mass $\mu\,\mathrm{d}x$ has the energy $\tfrac12(\mu\,\mathrm{d}x)\omega^2A^2$ (@eq:sho-energy with $k = m\omega^2$), so the mean energy per length is the energy of the pieces as oscillators.
 
-But the way the energy changes is not that of an oscillator. In an oscillator the kinetic and the potential energy take turns, and the total stays constant (@eq:sho-mean-energy). In a travelling wave they rise and fall together (@fig:trw-energy-harmonic). A piece at a crest has no energy at all, and a piece that crosses the line of rest has $\mu\omega^2A^2$ per length, twice the mean. So the energy of a piece is not constant. A quarter of a period later the crest has moved on and the same piece has the most energy. The energy has flowed into it from the string on its left. The next section finds the rate of this flow.
+But the way the energy changes is not that of an oscillator. In an oscillator the kinetic and the potential energy take turns, and the total stays constant (@eq:sho-mean-energy). In a [travelling wave]{.idx key="travelling wave!energy of"} they rise and fall together (@fig:trw-energy-harmonic). A piece at a crest has no energy at all, and a piece that crosses the line of rest has $\mu\omega^2A^2$ per length, twice the mean. So the energy of a piece is not constant. A quarter of a period later the crest has moved on and the same piece has the most energy. The energy has flowed into it from the string on its left. The next section finds the rate of this flow.
 
 ::: figure fig:trw-energy-harmonic {fig=m2-07-energy-harmonic width=1 interactive=trw-energy-flow}
 A harmonic wave at one time (top), and its energy per length (bottom), which is the sum of two equal parts. The energy is largest where the string crosses its line of rest, and zero at the crests and the troughs. The dashed line is the mean.

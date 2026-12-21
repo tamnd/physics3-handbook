@@ -43,11 +43,11 @@ The mean power that the drive gives, in units of its peak $P_\mathrm{max} = F_0^
 :::
 
 ::: definition def:rsn-width (Width of a resonance)
-The **width of a resonance** is the full width $\Delta\omega$ of the curve of the mean power against the drive frequency, measured between the two points where the power is half of its peak. For an oscillator with linear drag it is $\Delta\omega = \gamma = \omega_0/Q$, so
+The **width of a resonance** is the full width $\Delta\omega$ of the curve of the [mean power]{.idx key="power!mean, of a driven oscillator"} against the drive frequency, measured between the two points where the power is half of its peak. For an oscillator with linear drag it is $\Delta\omega = \gamma = \omega_0/Q$, so
 $$ Q = \frac{\omega_0}{\Delta\omega} = \frac{f_0}{\Delta f} . $$ {#eq:rsn-q-width}
 :::
 
-This gives a second way to measure $Q$. Chapter 2 measured it from the free decay, by counting the swings. Here we drive the oscillator at a range of frequencies, find the peak of its power and the two points where the power is half as large, and divide. The two ways must agree, since both measure the same $\gamma$. The lab of this chapter does both on a wine glass.
+This gives a second way to measure $Q$. Chapter 2 measured it from the free decay, by counting the swings. Here we drive the oscillator at a range of frequencies, find the peak of its power and the [two points where the power is half as large]{.idx key="half-power points"}, and divide. The two ways must agree, since both measure the same $\gamma$. The lab of this chapter does both on a wine glass.
 
 E1, Chapter 11, found the same width for a series RLC circuit, $\Delta\omega = R/L = \omega_0/Q$. That chapter writes $\gamma$ for $R/2L$, the rate at which the amplitude falls, and its half-power points read $\sqrt{\omega_0^2 + \gamma^2} \pm \gamma$. Our $\gamma$ is the rate at which the energy falls, twice as large, so the two forms agree.
 
@@ -55,7 +55,7 @@ E1, Chapter 11, found the same width for a series RLC circuit, $\Delta\omega = R
 
 Near a sharp resonance only frequencies close to $\omega_0$ matter. Write $\omega_0^2 - \omega^2 = (\omega_0 + \omega)(\omega_0 - \omega) \approx 2\omega_0(\omega_0 - \omega)$ and $\gamma\omega \approx \gamma\omega_0$. Then
 $$ \frac{\langle P\rangle}{P_\mathrm{max}} \approx \frac{(\gamma/2)^2}{(\omega - \omega_0)^2 + (\gamma/2)^2} . $$ {#eq:rsn-lorentzian}
-A curve of this shape is a **Lorentzian**. It is symmetric about $\omega_0$, it falls to half at $\omega_0 \pm \gamma/2$, and far from the peak it falls as $1/(\omega - \omega_0)^2$. The same shape describes a spectral line of an atom and the response of a tuned circuit. @fig:rsn-lorentzian compares it with the exact curve. For $Q = 10$ the two are hard to tell apart; for $Q = 2$ the exact curve leans to the right, because the power falls to zero at $\omega = 0$ but only slowly at high frequency.
+A curve of this shape is a **Lorentzian**. It is symmetric about $\omega_0$, it falls to half at $\omega_0 \pm \gamma/2$, and far from the peak it falls as $1/(\omega - \omega_0)^2$. The same shape describes a [spectral line]{.idx} of an atom and the response of a tuned circuit. @fig:rsn-lorentzian compares it with the exact curve. For $Q = 10$ the two are hard to tell apart; for $Q = 2$ the exact curve leans to the right, because the power falls to zero at $\omega = 0$ but only slowly at high frequency.
 
 ::: figure fig:rsn-lorentzian {fig=m2-03-lorentzian width=1}
 The exact power curve of @eq:rsn-power (solid) and the Lorentzian of @eq:rsn-lorentzian (dashed). (a) For $Q = 2$ the two differ by a visible amount away from the peak. (b) For $Q = 10$ they nearly coincide. Note the different scales of the two frequency axes.
@@ -70,7 +70,7 @@ The full width of a resonance, in units of $\omega_0$, against $1/Q$. The width 
 :::
 
 ::: example ex:rsn-quartz (The quartz fork of a watch)
-A quartz watch keeps time with a small tuning fork of quartz with $f_0 = \qty{32768}{Hz}$, which is $2^{15}$ hertz, so 15 halvings of the frequency give one tick a second. Blaauwgeers and coworkers measured the resonance of such forks [@blaauwgeers2007]. In the vacuum of its sealed can, a fork at room temperature had a width of about $\Delta f = \qty{1.2}{Hz}$. With the can opened to room air, the width grew to about $\qty{4.3}{Hz}$. Find $Q$ in each case, and the time $1/\gamma$ in which the energy of the free fork falls by $e$.
+A [quartz watch]{.idx} keeps time with a small [tuning fork of quartz]{.idx key="quartz tuning fork"} with $f_0 = \qty{32768}{Hz}$, which is $2^{15}$ hertz, so 15 halvings of the frequency give one tick a second. [Blaauwgeers]{.idx key="Blaauwgeers, R."} and coworkers measured the resonance of such forks [@blaauwgeers2007]. In the vacuum of its sealed can, a fork at room temperature had a width of about $\Delta f = \qty{1.2}{Hz}$. With the can opened to room air, the width grew to about $\qty{4.3}{Hz}$. Find $Q$ in each case, and the time $1/\gamma$ in which the energy of the free fork falls by $e$.
 
 By @eq:rsn-q-width, $Q = 32768/1.2 = 2.7\times10^4$ in vacuum and $32768/4.3 = 7600$ in air. The decay rate of the energy is $\gamma = \Delta\omega = 2\pi\Delta f$. So $1/\gamma = 1/(2\pi\times\qty{1.2}{Hz}) = \qty{0.13}{s}$ in vacuum, and $\qty{37}{ms}$ in air. A sharp resonance is what a clock needs: the fork answers only to a narrow band of frequencies around its own, and the circuit of the watch locks to it. The air takes most of the energy, which is why the fork is sealed in a can with the air pumped out.
 :::

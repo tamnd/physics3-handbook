@@ -18,7 +18,7 @@ $$ c_n = \frac{1}{T}\int_0^T x(t)\,e^{-in\omega_1 t}\,\mathrm{d}t . $$ {#eq:fou-
 The coefficient $c_n$ has the units of $x$. The integral may run over any interval of length $T$.
 :::
 
-The coefficient formula comes from the same step as in @sec:stw-coefficients: multiply by one term and integrate over a period, so that all the other terms drop out. The step works because the exponentials are orthogonal.
+The coefficient formula comes from the same step as in @sec:stw-coefficients: multiply by one term and integrate over a period, so that all the other terms drop out. The step works because the exponentials are [orthogonal]{.idx key="orthogonality!of complex exponentials"}.
 
 ::: derivation der:fou-orthogonality (Orthogonality of the exponentials)
 For a whole number $j \ne 0$, $e^{ij\omega_1 t}$ goes round the unit circle $j$ times in one period, and
@@ -34,7 +34,7 @@ A sound pressure or a height of the sea is a real number, but the terms of @eq:f
 $$ c_{-n} = \overline{c_n} . $$ {#eq:fou-conjugate}
 The terms $n$ and $-n$ are then conjugates of each other, and their sum is twice the real part of one of them. The mean $c_0$ is real, and
 $$ x(t) = c_0 + \sum_{n=1}^{\infty} \operatorname{Re}\left(2c_n\,e^{in\omega_1 t}\right) . $$ {#eq:fou-real-series}
-Compare this with @eq:sho-complex: the number $2c_n$ is the complex amplitude of the harmonic $n$. The harmonic has the amplitude $2\lvert c_n\rvert$ and the frequency $nf_1$. Each term of @eq:fou-real-series is an arrow of length $2\lvert c_n\rvert$ that turns $n$ times in each period. The arrows put head to tail give a point in the plane, and its real part is the signal, as in @fig:fou-phasor-sum. The negative $n$ are not new frequencies. They are the mirror images that make the sum real.
+Compare this with @eq:sho-complex: the number $2c_n$ is the [complex amplitude]{.idx} of the harmonic $n$. The harmonic has the amplitude $2\lvert c_n\rvert$ and the frequency $nf_1$. Each term of @eq:fou-real-series is an arrow of length $2\lvert c_n\rvert$ that turns $n$ times in each period. The arrows put head to tail give a point in the plane, and its real part is the signal, as in @fig:fou-phasor-sum. The negative $n$ are not new frequencies. They are the mirror images that make the sum real.
 
 ::: figure fig:fou-phasor-sum {fig=m2-09-phasor-sum width=1 interactive=fou-phasor-sum}
 The square wave as a sum of turning arrows. (a) At one tenth of a period, the arrows $2c_ne^{in\omega_1 t}$ of the harmonics 1, 3, 5 and 7, put head to tail. The real part of the last tip is the sum of the four terms. (b) The sum of the four terms over one period, on the square wave. Follow the dot in (b) back to the tip in (a).
@@ -58,7 +58,7 @@ $$ x(t) = \frac{4A}{\pi}\left(\sin\omega_1 t + \frac{\sin 3\omega_1 t}{3} + \fra
 the series that Chapter 8 found for the same wave on a string, @eq:stw-square-coefficients with $h = A$. The fundamental has the amplitude $4A/\pi = 1.27A$, larger than the height $A$ of the wave itself; the higher harmonics pull the sum back down to $A$.
 :::
 
-@fig:fou-square-saw puts the spectrum of the square wave next to that of a sawtooth, which rises steadily and then drops. For the sawtooth $A(2t/T - 1)$ on $0 < t < T$, the same steps give $c_n = iA/(\pi n)$ for every $n \ne 0$. The sawtooth has one jump in each period and the square wave has two, so both spectra fall as $1/n$, as @rem:stw-convergence says for a jump. What tells them apart is which harmonics are there. The square wave is the same after half a period with its sign changed, $x(t + T/2) = -x(t)$, and this kills every even harmonic.
+@fig:fou-square-saw puts the spectrum of the square wave next to that of a [sawtooth]{.idx key="sawtooth wave"}, which rises steadily and then drops. For the sawtooth $A(2t/T - 1)$ on $0 < t < T$, the same steps give $c_n = iA/(\pi n)$ for every $n \ne 0$. The sawtooth has one jump in each period and the square wave has two, so both spectra fall as $1/n$, as @rem:stw-convergence says for a jump. What tells them apart is which harmonics are there. The square wave is the same after half a period with its sign changed, $x(t + T/2) = -x(t)$, and this kills every [even harmonic]{.idx key="harmonic!even"}.
 
 ::: figure fig:fou-square-saw {fig=m2-09-square-saw width=1}
 Two signals of period $T$ and their two-sided spectra $\lvert c_n\rvert/A$ for $-9 \le n \le 9$: (a) the square wave, (b) the sawtooth. Compare which bars are missing in each spectrum, and how fast the bars fall.
@@ -68,7 +68,7 @@ Two signals of period $T$ and their two-sided spectra $\lvert c_n\rvert/A$ for $
 
 The mean of $x^2$ over a period measures how strong a signal is. For a sound it is proportional to the mean power that the sound carries, and for a voltage across a resistor it is proportional to the heat. Put @eq:fou-series in for one factor $x$ and its conjugate for the other, and use @eq:fou-orthogonality. Every product of two different terms has the mean zero, and
 $$ \frac{1}{T}\int_0^T \lvert x(t)\rvert^2\,\mathrm{d}t = \sum_{n=-\infty}^{\infty} \lvert c_n\rvert^2 . $$ {#eq:fou-parseval}
-This is Parseval's identity for the complex series (math3:N8). For a real signal the terms $n$ and $-n$ are equal, so the harmonic $n \ge 1$ holds the share $2\lvert c_n\rvert^2$ of the mean square, which is $\tfrac12(2\lvert c_n\rvert)^2$, the mean square of a cosine of amplitude $2\lvert c_n\rvert$. The mean power splits into the harmonics with no cross terms, however the phases lie.
+This is [Parseval's identity]{.idx} for the complex series (math3:N8). For a real signal the terms $n$ and $-n$ are equal, so the harmonic $n \ge 1$ holds the share $2\lvert c_n\rvert^2$ of the mean square, which is $\tfrac12(2\lvert c_n\rvert)^2$, the mean square of a cosine of amplitude $2\lvert c_n\rvert$. The mean power splits into the harmonics with no cross terms, however the phases lie.
 
 For the square wave the mean of $x^2$ is $A^2$, and the harmonic $n$ holds $2\lvert c_n\rvert^2 = 8A^2/(\pi^2n^2)$. The fundamental has the share $8/\pi^2 = 0.811$ of the power, the harmonics up to 3 have $0.901$, up to 5 have $0.933$ and up to 7 have $0.950$. @fig:fou-parseval shows the shares. The sum of all of them is 1, which is the sum $1 + 1/9 + 1/25 + \dots = \pi^2/8$ of @sec:stw-parseval again. For the sawtooth, whose mean square is $A^2/3$, the fundamental has $2(A/\pi)^2/(A^2/3) = 6/\pi^2 = 0.608$, less than for the square wave, because the sawtooth has the even harmonics too.
 

@@ -2,7 +2,7 @@
 title: "Lab: the modes of a beaded string"
 ---
 
-The beaded string of @sec:chn-matrix is a chain that you can build on a table and see with your eyes. In this lab you put five beads on a stretched elastic cord, drive each of the five modes by hand, and film the free swing with a phone. You measure the five frequencies and the five shapes, and you compare them with @eq:chn-omega-n and @eq:chn-sine-shape. The plot of the frequencies against the wave number is the dispersion relation of @sec:chn-dispersion, measured. The tables and the graphs of this lab show simulated readings, not a measurement. @fig:chn-lab-setup shows the set-up.
+The beaded string of @sec:chn-matrix is a chain that you can build on a table and see with your eyes. In this lab you put five beads on a stretched [elastic cord]{.idx}, drive each of the five modes by hand, and film the free swing with a phone. You measure the five frequencies and the five shapes, and you compare them with @eq:chn-omega-n and @eq:chn-sine-shape. The plot of the frequencies against the wave number is the dispersion relation of @sec:chn-dispersion, measured. The tables and the graphs of this lab show simulated readings, not a measurement. @fig:chn-lab-setup shows the set-up.
 
 ::: figure fig:chn-lab-setup {fig=m2-05-lab-setup width=1}
 The set-up, to scale. (a) From the front. The elastic cord is clamped to the backs of two chairs at points $D = \qty{1.20}{m}$ apart, and five beads sit on it \qty{20}{cm} apart. The middle bead hangs about \qty{7}{cm} below the line of the clamps. (b) From above. The phone films the beads from \qty{1}{m} in front of the middle bead. (c) One bead: two nuts of \qty{10}{g} on the cord, held by a tight cable tie on each side. The thin safety line runs through the nuts beside the cord.
@@ -12,7 +12,7 @@ The set-up, to scale. (a) From the front. The elastic cord is clamped to the bac
 
 The ends are clamped, so the beads form a chain with fixed ends, @eq:chn-fixed-ends. Take the tension $F_\mathrm{T} = \qty{2.4}{N}$, the spacing $a = \qty{0.20}{m}$ and the bead mass $m = \qty{20.6}{g}$. Then $\kappa = F_\mathrm{T}/a = \qty{12}{N/m}$ by @eq:chn-string-kappa, and $\omega_0 = \sqrt{\kappa/m} = \sqrt{\qty{12}{N/m}/\qty{0.0206}{kg}} = \qty{24.1}{rad/s}$. With $N = 5$, @eq:chn-omega-n gives $\omega_n = 2\omega_0\sin(n\pi/12)$. For mode 1, $f_1 = 2 \times \qty{24.1}{rad/s} \times 0.2588/2\pi = \qty{1.99}{Hz}$. The factors $\sin(n\pi/12)$ are 0.259, 0.500, 0.707, 0.866 and 0.966, so the five modes lie at 1.99, 3.84, 5.43, 6.65 and \qty{7.42}{Hz}.
 
-The chain model of @sec:chn-matrix leaves out gravity. On this cord the beads hang down, and the cord sags. The next derivation finds the sag and checks if it is small.
+The chain model of @sec:chn-matrix leaves out gravity. On this cord the beads hang down, and the cord [sags]{.idx key="sag of a cord"}. The next derivation finds the sag and checks if it is small.
 
 ::: derivation der:chn-lab-sag (The sag of five beads)
 Let $\theta = mg/F_\mathrm{T}$. At rest each bead hangs in its weight $mg$ and the pulls of its two pieces of cord. The horizontal part of each pull is $F_\mathrm{T}$, and the vertical parts differ by $mg$, so the slope changes by $\theta$ at each bead. By symmetry the clamps each carry half the weight of the five beads, $2.5\,mg$. So the six pieces have the slopes $2.5\theta$, $1.5\theta$, $0.5\theta$, $-0.5\theta$, $-1.5\theta$ and $-2.5\theta$. The middle bead hangs $a(2.5 + 1.5 + 0.5)\theta$ below the clamps. A piece of length $a$ with the slope $\alpha$ is longer than $a$ by $a\alpha^2/2$. Add the six pieces:
@@ -38,16 +38,16 @@ The swing must also stay small. A swing bends the cord, which stretches it and r
 - \qty{1.5}{m} of braided fishing line for \qty{10}{kg} or more, as the safety line;
 - two chairs with backs of the same height, and about \qty{5}{kg} of books for each seat;
 - two G-clamps or strong spring clamps;
-- a kitchen scale, a bag and some rice;
+- a [kitchen scale]{.idx}, a bag and some rice;
 - a tape measure and a fine marker;
-- safety glasses for each person in the room;
-- a phone that films in slow motion at 240 frames per second, and a stand or a pile of books for it;
-- a metronome app or a tone generator, and the free program Tracker on a computer.
+- [safety glasses]{.idx} for each person in the room;
+- a phone that films in [slow motion]{.idx key="slow-motion video"} at 240 frames per second, and a stand or a pile of books for it;
+- a [metronome app]{.idx} or a tone generator, and the free program [Tracker]{.idx} on a computer.
 
 *Set-up.*
 
 1. Lay the cord slack on a table. Mark two end points \qty{80.0}{cm} apart, with about \qty{60}{cm} of cord to spare at each end. Mark five points between them, \qty{13.3}{cm} apart, at 1/6 to 5/6 of the distance. The cord stretches evenly, so these points will be \qty{20.0}{cm} apart when the end marks are \qty{1.200}{m} apart.
-2. Calibrate the cord. Clamp it at one end mark to the edge of a shelf, and hang the bag from the other end mark. For bag masses of 100, 200, 300 and \qty{400}{g}, measure the length $l$ between the end marks.
+2. [Calibrate]{.idx key="calibration!of an elastic cord"} the cord. Clamp it at one end mark to the edge of a shelf, and hang the bag from the other end mark. For bag masses of 100, 200, 300 and \qty{400}{g}, measure the length $l$ between the end marks.
 3. Weigh the ten nuts and the ten cable ties together. The tails that you cut off later weigh less than \qty{1}{g}.
 4. Make the beads. Thread two nuts onto the cord at each of the five inner marks. Pull a cable tie tight around the cord on each side of each pair of nuts, and cut off its tail.
 5. Thread the safety line through the ten nuts, beside the cord and outside the ties.
@@ -83,7 +83,7 @@ The energy stored in the cord of the lab, $F_\mathrm{T}^2/2k_\mathrm{b}$ with $k
 
 ## The readings
 
-*Simulated readings.* The tables give simulated readings, not a measurement. The program of the data set `chn-beaded-string` computed them from the model of this section, with no rounding inside the model. It used $l_0 = \qty{0.800}{m}$, $k_\mathrm{b} = \qty{6.0}{N/m}$, $D = \qty{1.200}{m}$, $m = \qty{20.6}{g}$, the sag of @eq:chn-lab-sag and fixed ends. It added a random error of \qty{2}{mm} to each length and to the sag, one of \qty{0.006}{s} to each time of 10 swings, and one of \qty{0.7}{mm} to each displacement. A real run should take their place, and the doubts of the chapter ask for one. Make your own runs and use your own numbers.
+*Simulated readings.* The tables give [simulated readings]{.idx}, not a measurement. The program of the data set `chn-beaded-string` computed them from the model of this section, with no rounding inside the model. It used $l_0 = \qty{0.800}{m}$, $k_\mathrm{b} = \qty{6.0}{N/m}$, $D = \qty{1.200}{m}$, $m = \qty{20.6}{g}$, the sag of @eq:chn-lab-sag and fixed ends. It added a random error of \qty{2}{mm} to each length and to the sag, one of \qty{0.006}{s} to each time of 10 swings, and one of \qty{0.7}{mm} to each displacement. A real run should take their place, and the doubts of the chapter ask for one. Make your own runs and use your own numbers.
 
 The calibration gave the lengths $l = 0.961$, 1.125, 1.292 and \qty{1.449}{m} for $M = 100$, 200, 300 and \qty{400}{g} (@fig:chn-lab-calibration). The five beads weigh \qty{103}{g} together, so $m = \qty{20.6}{g}$, and the middle bead hangs $s = \qty{7.3}{cm}$ low.
 
@@ -117,7 +117,7 @@ The fit gives $k_\mathrm{b} = \qty{6.01(5)}{N/m}$ and $l_0 = \qty{0.799(4)}{m}$,
 | 4 | 10.47 | 6.766(27) | 6.765(22) | 3.345 | 3.346 | 8.18 |
 | 5 | 13.09 | 7.508(34) | 7.545(24) | 3.712 | 3.732 | 10.2 |
 
-Each measured frequency agrees with the model within one combined uncertainty (@fig:chn-lab-results). The ratios $f_n/f_1$ agree with the sine ratios within 0.6 percent, and they need neither the tension nor the mass. The smooth string, with $v = \sqrt{F_\mathrm{T}/\mu} = \qty{4.91}{m/s}$, gives the right $f_1$ but puts mode 5 at \qty{10.2}{Hz}. The beads ring at \qty{7.5}{Hz}, 27 percent lower. The points bend over toward the cut-off $\omega_0/\pi = \qty{7.81}{Hz}$ at $k = \pi/a$. This is the dispersion relation of a real chain, measured. Chapter 6 takes the limit of many small beads, where the curve becomes the line of the string.
+Each measured frequency agrees with the model within one [combined uncertainty]{.idx key="uncertainty!combined"} (@fig:chn-lab-results). The ratios $f_n/f_1$ agree with the sine ratios within 0.6 percent, and they need neither the tension nor the mass. The smooth string, with $v = \sqrt{F_\mathrm{T}/\mu} = \qty{4.91}{m/s}$, gives the right $f_1$ but puts mode 5 at \qty{10.2}{Hz}. The beads ring at \qty{7.5}{Hz}, 27 percent lower. The points bend over toward the cut-off $\omega_0/\pi = \qty{7.81}{Hz}$ at $k = \pi/a$. This is the dispersion relation of a real chain, measured. Chapter 6 takes the limit of many small beads, where the curve becomes the line of the string.
 
 ::: figure fig:chn-lab-results {fig=m2-05-lab-results width=1}
 The results of the simulated runs, not a measurement. (a) The five measured frequencies against the wave number $k_n = n\pi/D$. The curve is the dispersion relation @eq:chn-dispersion of the chain. The dashed line is a smooth string of the same mass per length and tension. The curve ends at the cut-off. (b) The measured frequency minus the model, with the error bars of the two combined.
@@ -131,6 +131,6 @@ The shapes of the five modes in the frame of the largest swing: simulated, not a
 
 ## The uncertainty
 
-The model leaves out three effects that the simulated readings do not show. First, a sagged elastic cord stiffens the symmetric modes 1, 3 and 5, because their swing changes the length of the cord at first order. For this sag the estimate is about 1 percent for mode 1 and much less for modes 3 and 5. Second, the cord has a mass of about \qty{2}{g}, against \qty{103}{g} of beads, and this lowers all the frequencies by up to 1 percent. Third, a real elastic cord is not linear and creeps under load. So repeat the calibration after the runs, and use the mean of the two values of $k_\mathrm{b}$.
+The model leaves out three effects that the simulated readings do not show. First, a sagged elastic cord stiffens the symmetric modes 1, 3 and 5, because their swing changes the length of the cord at first order. For this sag the estimate is about 1 percent for mode 1 and much less for modes 3 and 5. Second, the cord has a mass of about \qty{2}{g}, against \qty{103}{g} of beads, and this lowers all the frequencies by up to 1 percent. Third, a real elastic cord is not linear and [creeps]{.idx key="creep of rubber"} under load. So repeat the calibration after the runs, and use the mean of the two values of $k_\mathrm{b}$.
 
 *Your record.* Make the two tables and the two graphs. A real run should show mode 1 about 1 percent above the model, from the first effect. If it lies further off, measure the sag again and repeat the calibration. If a frequency disagrees and its track changes in size as it swings, two modes were mixed: drive again closer to the beat. The symbols $k_\mathrm{b}$, $l_0$, $l$, $M$, $D$, $s$, $\theta$, $\Delta L$ and $t_{10}$ are local to this lab.

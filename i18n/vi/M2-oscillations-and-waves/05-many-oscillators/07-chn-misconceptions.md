@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/05-many-oscillators/07-chn-misconceptions.md
-source_hash: "853ee4ab"
+source_hash: "e15a4a43"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Năm ý sai về các chuỗi là phổ biến, kể cả ở những học sinh tìm được các mode. Mỗi ý dưới đây đi kèm với bằng chứng chống lại nó.
+Năm [ý sai]{.idx key="quan niệm sai!về các chuỗi"} về các chuỗi là phổ biến, kể cả ở những học sinh tìm được các mode. Mỗi ý dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:chn-infinite-modes (Một chuỗi có nhiều mode như một sợi dây)
 Một chuỗi gồm $N$ khối lượng có $N$ mode, không hơn (@sec:chn-sine-modes). Dạng của mode $N + 1$ bằng không tại mọi khối lượng, và mode $N + 2$ là mode $N$ đổi dấu. Một sợi dây có một mode cho mỗi $n$, vì nó có một điểm ở mọi vị trí.
@@ -29,5 +29,5 @@ Trên một chuỗi, điều này chỉ đúng tới $ka = \pi$, tức bước s
 :::
 
 ::: misconception mis:chn-mode-drive (Một mode cần được kích thích liên tục để tiếp tục)
-Một mode chuẩn là một chuyển động tự do. Cho các khối lượng bắt đầu theo dạng của mode $n$, và chúng giữ dạng đó ở $\omega_n$ mà không cần lực nào từ bên ngoài (@eq:chn-superposition). Trong bài thực hành ở @sec:chn-beaded-string, bàn tay chỉ khởi động mode, và máy quay ghi lại dao động tự do. Ma sát làm nó tắt dần chậm.
+Một [mode chuẩn]{.idx key="mode chuẩn!là chuyển động tự do"} là một chuyển động tự do. Cho các khối lượng bắt đầu theo dạng của mode $n$, và chúng giữ dạng đó ở $\omega_n$ mà không cần lực nào từ bên ngoài (@eq:chn-superposition). Trong bài thực hành ở @sec:chn-beaded-string, bàn tay chỉ khởi động mode, và máy quay ghi lại dao động tự do. Ma sát làm nó tắt dần chậm.
 :::

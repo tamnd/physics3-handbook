@@ -32,19 +32,19 @@ The bars of the absolute value keep $\omega$ positive when @sec:chn-symmetry use
 The **dispersion relation** of a medium gives the angular frequency $\omega$ of the waves of the medium as a function of their wave number $k$.
 :::
 
-@eq:chn-dispersion holds for any sine wave on the chain, and not only for the modes of one length. It contains $\kappa$, $m$ and $a$, but not $N$ or $L$. The ends only choose which wave numbers fit: a chain with fixed ends has its modes at $k = n\pi/L$. @fig:chn-dispersion draws the curve, with the five modes of a chain of five masses on it.
+@eq:chn-dispersion holds for any [sine wave on the chain]{.idx key="chain of beads!dispersion of"}, and not only for the modes of one length. It contains $\kappa$, $m$ and $a$, but not $N$ or $L$. The ends only choose which wave numbers fit: a chain with fixed ends has its modes at $k = n\pi/L$. @fig:chn-dispersion draws the curve, with the five modes of a chain of five masses on it.
 
 ::: figure fig:chn-dispersion {fig=m2-05-dispersion width=0.9}
 The dispersion relation @eq:chn-dispersion of a chain, $\omega/\omega_0$ against $ka$ from 0 to $\pi$. The dots are the five modes of a chain of five masses, at $ka = n\pi/6$. The dashed line $\omega = vk$ of long waves leaves the curve at large $k$. The horizontal line marks the cut-off frequency $2\omega_0$, and the vertical line the edge $k = \pi/a$.
 :::
 
-The name comes from optics. Glass disperses white light into colours, because light waves of different wavelengths move through glass at different speeds. @sec:dsp-packets shows that waves on any medium whose dispersion relation is not a straight line spread out in the same way.
+The name comes from optics. Glass [disperses]{.idx key="dispersion"} white light into colours, because light waves of different wavelengths move through glass at different speeds. @sec:dsp-packets shows that waves on any medium whose dispersion relation is not a straight line spread out in the same way.
 
 ## Long waves
 
 For a wave that is many spacings long, $ka$ is small, and $\sin(ka/2) \approx ka/2$. Then @eq:chn-dispersion is a straight line:
 $$ \omega \approx vk, \qquad v = a\sqrt{\frac{\kappa}{m}}. $$ {#eq:chn-long-wave}
-The crests of a sine wave move at $\omega/k$, so all long waves move at the same speed $v$. For the beaded string, $\kappa = F_\mathrm{T}/a$ and the mass per length is $\mu = m/a$, so $v = a\sqrt{F_\mathrm{T}/(am)} = \sqrt{F_\mathrm{T}/\mu}$, the speed on a smooth string (@eq:weq-speed). A long wave does not feel the beads. @sec:weq-continuum lets $a$ go to zero and finds the wave equation of the string.
+The crests of a sine wave move at $\omega/k$, so all [long waves]{.idx key="chain of beads!long waves on"} move at the same speed $v$. For the beaded string, $\kappa = F_\mathrm{T}/a$ and the mass per length is $\mu = m/a$, so $v = a\sqrt{F_\mathrm{T}/(am)} = \sqrt{F_\mathrm{T}/\mu}$, the speed on a smooth string (@eq:weq-speed). A long wave does not feel the beads. @sec:weq-continuum lets $a$ go to zero and finds the wave equation of the string.
 
 ::: example ex:chn-ten-nuts (Ten nuts at 20 N)
 Ten nuts of \qty{10}{g} are tied \qty{10}{cm} apart on a cord with the tension \qty{20}{N}, between posts \qty{1.10}{m} apart. Find the speed of long waves, the frequencies of modes 1 and 10, and the highest frequency that the cord can carry.
@@ -71,7 +71,7 @@ The **cut-off frequency** of a chain of masses $m$ and springs $\kappa$ is the h
 $$ \omega_\mathrm{max} = 2\sqrt{\frac{\kappa}{m}}. $$ {#eq:chn-cut-off}
 :::
 
-Shake the end of a long chain faster than $\omega_\mathrm{max}$, and the motion does not travel. Try the motion $y_j = A(-r)^j\cos\omega t$, in which each block moves opposite to its neighbour with $r$ times its swing. @eq:chn-chain then gives $-m\omega^2 = \kappa(-r - 2 - 1/r)$, or
+Shake the end of a long chain faster than $\omega_\mathrm{max}$, and [the motion does not travel]{.idx key="cut-off frequency!drive above"}. Try the motion $y_j = A(-r)^j\cos\omega t$, in which each block moves opposite to its neighbour with $r$ times its swing. @eq:chn-chain then gives $-m\omega^2 = \kappa(-r - 2 - 1/r)$, or
 $$ \frac{\omega^2}{\omega_0^2} = 2 + r + \frac{1}{r}. $$
 The right side is at least 4, so this motion exists only at or above the cut-off. Of the two roots, the one with $r < 1$ dies out away from the drive. At $\omega = 2.5\,\omega_0$, $r + 1/r = 4.25$ and $r = 0.25$: each block swings a quarter as far as the one before. @fig:chn-above-cutoff shows this from the program `chain`, which drives the end of a chain of 400 masses.
 
@@ -79,7 +79,7 @@ The right side is at least 4, so this motion exists only at or above the cut-off
 The steady amplitude of the first 12 blocks of a long chain whose end is driven with the amplitude 1, from the program `chain`, on a logarithmic scale. At $\omega = \omega_0$ and $1.8\,\omega_0$, below the cut-off, a wave travels and every block swings with the amplitude 1. At $2.5\,\omega_0$, above the cut-off, the amplitude falls by the factor 0.25 from each block to the next, on the line of the formula, down to block 7, where it is $6 \times 10^{-5}$. Further out the program reaches the limit of its precision, so the figure leaves those blocks out.
 :::
 
-The cut-off sets the highest frequency of sound in a solid. The atoms of a crystal are masses, and the forces between neighbours act as springs.
+The cut-off sets the highest frequency of sound in a solid. The atoms of a [crystal]{.idx key="crystal!vibrations of"} are masses, and the forces between neighbours act as springs.
 
 ::: example ex:chn-lattice (The highest frequency of a crystal)
 A model of a line of atoms has $m = \qty{1.0e-25}{kg}$, about 60 times the mass of a hydrogen atom, and $\kappa = \qty{10}{N/m}$. Find its cut-off frequency.
@@ -103,7 +103,7 @@ because $\cos$ has the period $2\pi$. The two waves have the same displacements 
 Two cosine curves through the same blocks: the wavelength $4a$ (solid, $ka = \pi/2$) and the wavelength $4a/3$ (dashed, $ka = 3\pi/2$). The blocks cannot tell which wave they carry. On the site, a slider moves $k$ past $\pi/a$, and the blocks move as for the smaller wave number.
 :::
 
-So the dispersion relation of a chain needs only the range $0 \le k \le \pi/a$. Chapter 9 meets the same effect in time: a signal sampled at a set rate cannot show frequencies above half that rate. At the edge the crests move at $\omega/k = 2\omega_0 a/\pi = 0.637\,v$, but the pattern carries no energy along the chain. @sec:dsp-chain finds the speed of the energy from the slope of the curve.
+So the dispersion relation of a chain needs only the range $0 \le k \le \pi/a$. Chapter 9 meets the same effect in time: a signal [sampled]{.idx key="sampling"} at a set rate cannot show frequencies above half that rate. At the edge the crests move at $\omega/k = 2\omega_0 a/\pi = 0.637\,v$, but the pattern carries no energy along the chain. @sec:dsp-chain finds the speed of the energy from the slope of the curve.
 
 ::: check chk:chn-dispersion
 A chain has $\omega_0 = \qty{100}{rad/s}$ and $a = \qty{2.0}{cm}$. (a) Find $\omega$ for $\lambda = \qty{40}{cm}$ and for $\lambda = \qty{4.0}{cm}$. (b) Which wavelength above $2a$ gives the same block displacements as $\lambda = \qty{3.0}{cm}$?

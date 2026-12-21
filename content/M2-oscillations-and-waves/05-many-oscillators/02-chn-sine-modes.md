@@ -22,7 +22,7 @@ All the modes of the chains of $N = 1$ to 5 masses with fixed ends. Row $N$ has 
 ::: derivation der:chn-sine-modes (The sine vectors are the modes)
 Put $\theta = n\pi/(N + 1)$ and $u_j = \sin j\theta$ for $j = 0, 1, \dots, N + 1$. First the ends. $u_0 = \sin 0 = 0$, and $u_{N+1} = \sin n\pi = 0$, so the shape obeys the boundary conditions @eq:chn-fixed-ends.
 
-Now the blocks. The sum of two sines (Math 3.0 S23) is
+Now the blocks. The [sum of two sines]{.idx} (Math 3.0 S23) is
 $$ \sin(\alpha + \beta) + \sin(\alpha - \beta) = 2\sin\alpha\cos\beta. $$
 With $\alpha = j\theta$ and $\beta = \theta$ it gives $u_{j+1} + u_{j-1} = 2\cos\theta\;u_j$. So the right side of @eq:chn-chain is
 $$ \kappa\,(u_{j+1} - 2u_j + u_{j-1}) = -2\kappa\,(1 - \cos\theta)\,u_j = -4\kappa\sin^2\frac{\theta}{2}\;u_j, $$
@@ -37,7 +37,7 @@ The ends fix the value of $\theta$: a sine vector with any other $\theta$ solves
 The unit circle with three radii at the angles $(j - 1)\theta$, $j\theta$ and $(j + 1)\theta$. The heights of their tips are $u_{j-1}$, $u_j$ and $u_{j+1}$. The two outer radii add up to a vector along the middle radius, of length $2\cos\theta$, so $u_{j+1} + u_{j-1} = 2\cos\theta\,u_j$.
 :::
 
-So the normal frequencies of a chain with fixed ends are
+So the [normal frequencies]{.idx key="normal frequency"} of a chain with fixed ends are
 $$ \omega_n = 2\omega_0\sin\frac{n\pi}{2(N + 1)}, \qquad \omega_0 = \sqrt{\frac{\kappa}{m}}, \qquad n = 1, 2, \dots, N. $$ {#eq:chn-omega-n}
 Check it against @ex:chn-three. For $N = 3$, $2\sin(\pi/8) = 0.765$, $2\sin(2\pi/8) = 1.414$ and $2\sin(3\pi/8) = 1.848$, the three values from the determinant.
 

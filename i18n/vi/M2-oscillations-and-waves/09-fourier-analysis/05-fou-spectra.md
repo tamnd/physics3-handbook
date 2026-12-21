@@ -1,7 +1,7 @@
 ---
 title: Đọc phổ
 source: content/M2-oscillations-and-waves/09-fourier-analysis/05-fou-spectra.md
-source_hash: "06c4070a"
+source_hash: "4211f14e"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -10,19 +10,19 @@ Các công cụ đã sẵn sàng. Mục này đọc phổ của bốn tín hiệ
 
 ## Giọng nói: một nguồn và một bộ lọc {#sec:fou-voice}
 
-Một âm hữu thanh bắt đầu ở dây thanh trong thanh quản. Không khí từ phổi đẩy chúng tách ra, chúng đóng sập lại, và chu trình lặp lại khoảng 100 đến 150 lần mỗi giây ở nam giới và khoảng gấp đôi ở nữ giới. Dòng không khí đi qua dây thanh là một chuỗi xung với chu kì $T$. Theo @sec:fou-pulse-train, phổ của nó là một tập hợp các vạch tại các hoạ âm $nf_1$ của độ cao $f_1 = 1/T$, với độ lớn giảm chậm. Đây là nguồn. Không khí trong họng và miệng, dài khoảng $\qty{17}{cm}$ từ dây thanh đến môi, là một ống có các cộng hưởng, như các ống của Chương 8 (@sec:stw-tube-ends). Nó cho một số tần số đi qua nhiều hơn các tần số khác. Đây là bộ lọc. Âm thanh rời khỏi môi có các vạch của nguồn, mỗi vạch được nhân với độ lợi của bộ lọc tại tần số của nó [@fant1960].
+Một âm hữu thanh bắt đầu ở [dây thanh]{.idx} trong thanh quản. Không khí từ phổi đẩy chúng tách ra, chúng đóng sập lại, và chu trình lặp lại khoảng 100 đến 150 lần mỗi giây ở nam giới và khoảng gấp đôi ở nữ giới. Dòng không khí đi qua dây thanh là một chuỗi xung với chu kì $T$. Theo @sec:fou-pulse-train, phổ của nó là một tập hợp các vạch tại các hoạ âm $nf_1$ của độ cao $f_1 = 1/T$, với độ lớn giảm chậm. Đây là [nguồn]{.idx key="mô hình nguồn-bộ lọc"}. Không khí trong họng và miệng, dài khoảng $\qty{17}{cm}$ từ dây thanh đến môi, là một ống có các cộng hưởng, như các ống của Chương 8 (@sec:stw-tube-ends). Nó cho một số tần số đi qua nhiều hơn các tần số khác. Đây là bộ lọc. Âm thanh rời khỏi môi có các vạch của nguồn, mỗi vạch được nhân với độ lợi của bộ lọc tại tần số của nó [@fant1960].
 
 ::: definition def:fou-formant (Formant)
 **Formant** là một cộng hưởng của ống phát âm, được thấy như một đỉnh rộng trong đường bao của phổ của một nguyên âm. Các formant được đánh số từ thấp nhất, $F_1$, $F_2$, $F_3$. Chúng do hình dạng của lưỡi, hàm và môi quyết định, không do độ cao quyết định.
 :::
 
-@fig:fou-source-filter dựng nguyên âm /a/ theo cách này, với độ cao $\qty{120}{Hz}$ và các formant mà Peterson và Barney đã đo cho nam giới: $\qty{730}{Hz}$, $\qty{1090}{Hz}$ và $\qty{2440}{Hz}$ [@peterson1952]. Các vạch luôn cách nhau $\qty{120}{Hz}$. Các formant quyết định vạch nào mạnh. Một formant không phải là một hoạ âm: nó là một tính chất của ống, và nó đứng yên tại chỗ khi độ cao thay đổi và các vạch trượt bên dưới nó.
+@fig:fou-source-filter dựng nguyên âm /a/ theo cách này, với độ cao $\qty{120}{Hz}$ và các formant mà [Peterson]{.idx key="Peterson, Gordon E."} và [Barney]{.idx key="Barney, Harold L."} đã đo cho nam giới: $\qty{730}{Hz}$, $\qty{1090}{Hz}$ và $\qty{2440}{Hz}$ [@peterson1952]. Các vạch luôn cách nhau $\qty{120}{Hz}$. Các formant quyết định vạch nào mạnh. Một formant không phải là một hoạ âm: nó là một tính chất của ống, và nó đứng yên tại chỗ khi độ cao thay đổi và các vạch trượt bên dưới nó.
 
 ::: figure fig:fou-source-filter {fig=m2-09-source-filter width=1}
 Mô hình của nguyên âm /a/ ở độ cao $\qty{120}{Hz}$, tính bằng decibel. (a) Nguồn: các hoạ âm giảm theo $1/n$. (b) Bộ lọc: độ lợi của ống phát âm, với ba formant. (c) Âm thanh: mỗi hoạ âm của (a) nhân với độ lợi của (b) tại tần số của nó, với độ lợi vẽ nét đứt. Hãy tìm các hoạ âm nằm gần ba cái bướu nhất.
 :::
 
-Đổi nguyên âm thì các formant dịch chuyển. Với /i/ (như trong "heed"), lưỡi nâng cao và đưa ra trước, làm cho khoang phía trước nhỏ: $F_1 = \qty{270}{Hz}$, $F_2 = \qty{2290}{Hz}$. Với /u/ (như trong "who'd"), môi tròn lại và ống dài: $F_1 = \qty{300}{Hz}$, $F_2 = \qty{870}{Hz}$. @fig:fou-vowels (a) cho thấy phổ của hai nguyên âm ở cùng một độ cao, và (b) cho thấy hai formant đầu tiên của mười nguyên âm tiếng Anh. Mỗi nguyên âm có vị trí riêng trong mặt phẳng $F_1$ và $F_2$, và vị trí đó là thứ mà tai dùng để phân biệt các nguyên âm. Câu trả lời cho câu hỏi của chương này: một nguyên âm là một tập hợp các hoạ âm của độ cao, với cường độ do hai hoặc ba formant quyết định.
+Đổi [nguyên âm]{.idx} thì các formant dịch chuyển. Với /i/ (như trong "heed"), lưỡi nâng cao và đưa ra trước, làm cho khoang phía trước nhỏ: $F_1 = \qty{270}{Hz}$, $F_2 = \qty{2290}{Hz}$. Với /u/ (như trong "who'd"), môi tròn lại và ống dài: $F_1 = \qty{300}{Hz}$, $F_2 = \qty{870}{Hz}$. @fig:fou-vowels (a) cho thấy phổ của hai nguyên âm ở cùng một độ cao, và (b) cho thấy hai formant đầu tiên của mười nguyên âm tiếng Anh. Mỗi nguyên âm có vị trí riêng trong mặt phẳng $F_1$ và $F_2$, và vị trí đó là thứ mà tai dùng để phân biệt các nguyên âm. Câu trả lời cho câu hỏi của chương này: một nguyên âm là một tập hợp các hoạ âm của độ cao, với cường độ do hai hoặc ba formant quyết định.
 
 ::: figure fig:fou-vowels {fig=m2-09-vowels width=1}
 (a) Phổ của các nguyên âm mô hình /i/ và /u/ ở độ cao $\qty{120}{Hz}$, tính bằng decibel, với độ lợi của ống phát âm vẽ nét đứt. (b) Hai formant đầu tiên của mười nguyên âm tiếng Anh, là các giá trị trung bình cho nam giới của Peterson và Barney, mỗi nguyên âm được gọi theo từ mà trong đó nó được phát âm [@peterson1952]. Hãy định vị /a/ (hod), /i/ (heed) và /u/ (who'd) trong (b).
@@ -31,7 +31,7 @@ Mô hình của nguyên âm /a/ ở độ cao $\qty{120}{Hz}$, tính bằng deci
 ::: example ex:fou-pitch (Độ cao từ khoảng cách giữa các hoạ âm)
 Phổ của một nguyên âm được hát cho thấy các đỉnh mạnh ở $\qty{362}{Hz}$, $\qty{482}{Hz}$, $\qty{602}{Hz}$, $\qty{722}{Hz}$ và $\qty{842}{Hz}$, và chỉ một đỉnh yếu gần $\qty{120}{Hz}$. Độ cao là bao nhiêu?
 
-Độ cao không phải là tần số của đỉnh cao nhất. Các đỉnh là hoạ âm của cùng một độ cao, nên chúng cách nhau $f_1$, và ước lượng tốt nhất dùng khoảng cách rộng nhất: $(\qty{842}{Hz} - \qty{362}{Hz})/4 = \qty{120.0}{Hz}$. Kiểm tra: $\qty{362}{Hz}/3 = \qty{120.7}{Hz}$ và $\qty{842}{Hz}/7 = \qty{120.3}{Hz}$, nên các đỉnh là các hoạ âm 3 đến 7, và độ cao là $f_1 = \qty{120}{Hz}$. Mỗi lần đọc một đỉnh có độ bất định khoảng bằng độ rộng ô, và chia một khoảng cách của bốn hoạ âm cho 4 cũng chia độ bất định này cho 4. Tai tìm ra cùng độ cao đó từ khoảng cách. Một đường dây điện thoại loại bỏ mọi thứ dưới khoảng $\qty{300}{Hz}$, và do đó loại bỏ cả âm cơ bản của giọng hầu hết nam giới, vậy mà độ cao vẫn được nghe ở $\qty{120}{Hz}$.
+Độ cao không phải là tần số của đỉnh cao nhất. Các đỉnh là hoạ âm của cùng một độ cao, nên chúng cách nhau $f_1$, và ước lượng tốt nhất dùng khoảng cách rộng nhất: $(\qty{842}{Hz} - \qty{362}{Hz})/4 = \qty{120.0}{Hz}$. Kiểm tra: $\qty{362}{Hz}/3 = \qty{120.7}{Hz}$ và $\qty{842}{Hz}/7 = \qty{120.3}{Hz}$, nên các đỉnh là các hoạ âm 3 đến 7, và độ cao là $f_1 = \qty{120}{Hz}$. Mỗi lần đọc một đỉnh có độ bất định khoảng bằng độ rộng ô, và chia một khoảng cách của bốn hoạ âm cho 4 cũng chia độ bất định này cho 4. Tai tìm ra cùng [độ cao]{.idx key="độ cao (của âm)!thiếu âm cơ bản"} đó từ khoảng cách. Một đường dây điện thoại loại bỏ mọi thứ dưới khoảng $\qty{300}{Hz}$, và do đó loại bỏ cả âm cơ bản của giọng hầu hết nam giới, vậy mà độ cao vẫn được nghe ở $\qty{120}{Hz}$.
 :::
 
 ## Một tiếng huýt sáo và một cây guitar {#sec:fou-whistle-guitar}
@@ -58,7 +58,7 @@ Phổ đồ của một giây của một tiếng huýt sáo mô hình cao dần
 
 ## Thủy triều ở Boston {#sec:fou-tides}
 
-Một trạm đo thủy triều là một micrô chậm. @fig:fou-tide-spectrum (a) cho thấy mực nước biển theo từng giờ ở Boston trong tháng 1 năm 2025, bản ghi của Chương 13 của M1 (@fig:tide-gauge-record) [@noaa2026], và (b) cho thấy phổ biên độ của nó từ chương trình của @sim:fou-fourier. Phổ Hann có ba đỉnh rõ. Đỉnh cao nhất ở $\qty{1.932}{d^{-1}}$, ứng với chu kì $\qty{12.42}{h}$, với biên độ $\qty{1.335}{m}$: thủy triều Mặt Trăng M2. Gần một chu kì mỗi ngày có hai đỉnh nhỏ, ở $\qty{0.934}{d^{-1}}$ với $\qty{0.132}{m}$ và ở $\qty{1.000}{d^{-1}}$ với $\qty{0.181}{m}$. Đó là O1 và K1, các thủy triều chu kì một ngày mà Chương 13 của M1 đã quy cho độ nghiêng của quỹ đạo Mặt Trăng. Phổ tìm ra các chu kì của thủy triều mà không cần bất kì mô hình nào của thủy triều.
+Một trạm đo thủy triều là một micrô chậm. @fig:fou-tide-spectrum (a) cho thấy mực nước biển theo từng giờ ở Boston trong tháng 1 năm 2025, bản ghi của Chương 13 của M1 (@fig:tide-gauge-record) [@noaa2026], và (b) cho thấy phổ biên độ của nó từ chương trình của @sim:fou-fourier. Phổ Hann có ba đỉnh rõ. Đỉnh cao nhất ở $\qty{1.932}{d^{-1}}$, ứng với chu kì $\qty{12.42}{h}$, với biên độ $\qty{1.335}{m}$: [thủy triều Mặt Trăng]{.idx key="thủy triều!Mặt Trăng, M2"} M2. Gần một chu kì mỗi ngày có hai đỉnh nhỏ, ở $\qty{0.934}{d^{-1}}$ với $\qty{0.132}{m}$ và ở $\qty{1.000}{d^{-1}}$ với $\qty{0.181}{m}$. Đó là O1 và K1, các [thủy triều chu kì một ngày]{.idx key="thủy triều!chu kì một ngày, O1 và K1"} mà Chương 13 của M1 đã quy cho độ nghiêng của quỹ đạo Mặt Trăng. Phổ tìm ra các chu kì của thủy triều mà không cần bất kì mô hình nào của thủy triều.
 
 ::: figure fig:fou-tide-spectrum {fig=m2-09-tide-spectrum width=1}
 (a) Mực nước biển theo từng giờ ở Boston trong tháng 1 năm 2025, so với mực nước biển trung bình [@noaa2026]. (b) Phổ biên độ của nó, từ chương trình của @sim:fou-fourier, không có cửa sổ (màu xám) và với cửa sổ Hann (màu nhấn). Hãy tìm ba đỉnh có tên, và các gợn nhỏ của đường cong màu xám quanh M2.
@@ -70,7 +70,7 @@ Một trạm đo thủy triều là một micrô chậm. @fig:fou-tide-spectrum 
 Phổ Hann của bản ghi Boston gần hai chu kì mỗi ngày, tính bằng decibel dưới đỉnh của M2 (màu nhấn), và phổ Hann mà riêng M2 sẽ cho (nét đứt). Các dấu nhỏ chỉ N2, M2 và S2. Hãy so sánh hai đường cong tại S2 và tại N2.
 :::
 
-N2 chỉ cách M2 $1{,}1$ ô. Tại tần số của nó, bản ghi thấp hơn đỉnh của M2 $6{,}8$ dB, gần với mức $7{,}8$ dB của riêng M2. Không có đỉnh và không có chỗ vai rõ ràng: bản ghi này không thể cho thấy N2. Phổ không có cửa sổ có vẻ làm tốt hơn, vì nó có các đỉnh gần N2 và S2. Nhưng nó cũng có các đỉnh ở $1{,}82$, $1{,}85$, $1{,}98$, $2{,}04$, $2{,}08$ và $\qty{2.11}{d^{-1}}$, nơi không có thủy triều nào. Chúng là các búp phụ của M2, cách nhau khoảng một ô, và các đỉnh gần N2 và S2 bị trộn lẫn với chúng; độ cao của các đỉnh đó không phải là biên độ của N2 và S2. Cửa sổ Hann loại bỏ các búp phụ và chỉ cho thấy những gì bản ghi có thể phân giải. Để thấy N2 thành một đỉnh riêng, cần một bản ghi dài hơn. Cách còn lại, được dùng ở Chương 13 của M1, là khớp các vạch tại các tần số đã biết bằng phương pháp bình phương tối thiểu.
+N2 chỉ cách M2 $1{,}1$ ô. Tại tần số của nó, bản ghi thấp hơn đỉnh của M2 $6{,}8$ dB, gần với mức $7{,}8$ dB của riêng M2. Không có đỉnh và không có chỗ vai rõ ràng: bản ghi này không thể cho thấy N2. Phổ không có cửa sổ có vẻ làm tốt hơn, vì nó có các đỉnh gần N2 và S2. Nhưng nó cũng có các đỉnh ở $1{,}82$, $1{,}85$, $1{,}98$, $2{,}04$, $2{,}08$ và $\qty{2.11}{d^{-1}}$, nơi không có thủy triều nào. Chúng là các [búp phụ]{.idx} của M2, cách nhau khoảng một ô, và các đỉnh gần N2 và S2 bị trộn lẫn với chúng; độ cao của các đỉnh đó không phải là biên độ của N2 và S2. Cửa sổ Hann loại bỏ các búp phụ và chỉ cho thấy những gì bản ghi có thể phân giải. Để thấy N2 thành một đỉnh riêng, cần một bản ghi dài hơn. Cách còn lại, được dùng ở Chương 13 của M1, là khớp các vạch tại các tần số đã biết bằng phương pháp [bình phương tối thiểu]{.idx key="khớp bình phương tối thiểu"}.
 
 ::: check chk:fou-spectra
 1. Một người đàn ông và một người phụ nữ nói cùng một nguyên âm. Điều gì khác nhau trong phổ của họ, và điều gì gần như giữ nguyên?

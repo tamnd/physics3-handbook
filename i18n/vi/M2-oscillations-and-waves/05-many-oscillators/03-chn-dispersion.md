@@ -1,7 +1,7 @@
 ---
 title: Hệ thức tán sắc của một mạng
 source: content/M2-oscillations-and-waves/05-many-oscillators/03-chn-dispersion.md
-source_hash: "5adc9b6d"
+source_hash: "14bcf7a2"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -36,19 +36,19 @@ Dấu giá trị tuyệt đối giữ cho $\omega$ dương khi @sec:chn-symmetry
 **Hệ thức tán sắc** của một môi trường cho tần số góc $\omega$ của các sóng trong môi trường đó như một hàm của số sóng $k$ của chúng.
 :::
 
-@eq:chn-dispersion đúng với mọi sóng sin trên chuỗi, không chỉ với các mode của một chiều dài. Nó chứa $\kappa$, $m$ và $a$, nhưng không chứa $N$ hay $L$. Hai đầu chỉ chọn những số sóng nào vừa khít: một chuỗi có hai đầu cố định có các mode tại $k = n\pi/L$. @fig:chn-dispersion vẽ đường cong, với năm mode của một chuỗi năm vật nặng nằm trên nó.
+@eq:chn-dispersion đúng với mọi [sóng sin trên chuỗi]{.idx key="chuỗi hạt!tán sắc của"}, không chỉ với các mode của một chiều dài. Nó chứa $\kappa$, $m$ và $a$, nhưng không chứa $N$ hay $L$. Hai đầu chỉ chọn những số sóng nào vừa khít: một chuỗi có hai đầu cố định có các mode tại $k = n\pi/L$. @fig:chn-dispersion vẽ đường cong, với năm mode của một chuỗi năm vật nặng nằm trên nó.
 
 ::: figure fig:chn-dispersion {fig=m2-05-dispersion width=0.9}
 Hệ thức tán sắc @eq:chn-dispersion của một chuỗi, $\omega/\omega_0$ theo $ka$ từ 0 đến $\pi$. Các chấm là năm mode của một chuỗi năm vật nặng, tại $ka = n\pi/6$. Đường nét đứt $\omega = vk$ của các sóng dài tách khỏi đường cong khi $k$ lớn. Đường nằm ngang đánh dấu tần số cắt $2\omega_0$, và đường thẳng đứng đánh dấu biên $k = \pi/a$.
 :::
 
-Cái tên này đến từ quang học. Thủy tinh tán sắc ánh sáng trắng thành các màu, vì các sóng ánh sáng có bước sóng khác nhau truyền qua thủy tinh với tốc độ khác nhau. @sec:dsp-packets cho thấy rằng sóng trên mọi môi trường có hệ thức tán sắc không phải là một đường thẳng đều tản ra theo cùng một cách.
+Cái tên này đến từ quang học. Thủy tinh [tán sắc]{.idx} ánh sáng trắng thành các màu, vì các sóng ánh sáng có bước sóng khác nhau truyền qua thủy tinh với tốc độ khác nhau. @sec:dsp-packets cho thấy rằng sóng trên mọi môi trường có hệ thức tán sắc không phải là một đường thẳng đều tản ra theo cùng một cách.
 
 ## Sóng dài
 
 Với một sóng dài bằng nhiều khoảng cách, $ka$ nhỏ, và $\sin(ka/2) \approx ka/2$. Khi đó @eq:chn-dispersion là một đường thẳng:
 $$ \omega \approx vk, \qquad v = a\sqrt{\frac{\kappa}{m}}. $$ {#eq:chn-long-wave}
-Các đỉnh của một sóng sin chuyển động với tốc độ $\omega/k$, nên mọi sóng dài chuyển động với cùng một tốc độ $v$. Với sợi dây xâu hạt, $\kappa = F_\mathrm{T}/a$ và khối lượng trên một đơn vị dài là $\mu = m/a$, nên $v = a\sqrt{F_\mathrm{T}/(am)} = \sqrt{F_\mathrm{T}/\mu}$, tốc độ trên một sợi dây trơn (@eq:weq-speed). Một sóng dài không cảm nhận được các hạt. @sec:weq-continuum cho $a$ tiến tới không và tìm ra phương trình sóng của sợi dây.
+Các đỉnh của một sóng sin chuyển động với tốc độ $\omega/k$, nên mọi [sóng dài]{.idx key="chuỗi hạt!sóng dài trên"} chuyển động với cùng một tốc độ $v$. Với sợi dây xâu hạt, $\kappa = F_\mathrm{T}/a$ và khối lượng trên một đơn vị dài là $\mu = m/a$, nên $v = a\sqrt{F_\mathrm{T}/(am)} = \sqrt{F_\mathrm{T}/\mu}$, tốc độ trên một sợi dây trơn (@eq:weq-speed). Một sóng dài không cảm nhận được các hạt. @sec:weq-continuum cho $a$ tiến tới không và tìm ra phương trình sóng của sợi dây.
 
 ::: example ex:chn-ten-nuts (Mười đai ốc ở 20 N)
 Mười đai ốc \qty{10}{g} được buộc cách nhau \qty{10}{cm} trên một sợi dây có lực căng \qty{20}{N}, giữa hai cột cách nhau \qty{1.10}{m}. Tìm tốc độ của các sóng dài, tần số của các mode 1 và 10, và tần số cao nhất mà sợi dây có thể truyền.
@@ -75,7 +75,7 @@ Hàm sin trong @eq:chn-dispersion không bao giờ lớn hơn 1, nên không só
 $$ \omega_\mathrm{max} = 2\sqrt{\frac{\kappa}{m}}. $$ {#eq:chn-cut-off}
 :::
 
-Hãy lắc đầu của một chuỗi dài nhanh hơn $\omega_\mathrm{max}$, và chuyển động không truyền đi. Thử chuyển động $y_j = A(-r)^j\cos\omega t$, trong đó mỗi vật chuyển động ngược chiều với vật bên cạnh với biên độ bằng $r$ lần biên độ của vật đó. Khi đó @eq:chn-chain cho $-m\omega^2 = \kappa(-r - 2 - 1/r)$, hay
+Hãy lắc đầu của một chuỗi dài nhanh hơn $\omega_\mathrm{max}$, và [chuyển động không truyền đi]{.idx key="tần số cắt!kích thích trên"}. Thử chuyển động $y_j = A(-r)^j\cos\omega t$, trong đó mỗi vật chuyển động ngược chiều với vật bên cạnh với biên độ bằng $r$ lần biên độ của vật đó. Khi đó @eq:chn-chain cho $-m\omega^2 = \kappa(-r - 2 - 1/r)$, hay
 $$ \frac{\omega^2}{\omega_0^2} = 2 + r + \frac{1}{r}. $$
 Vế phải ít nhất bằng 4, nên chuyển động này chỉ tồn tại tại tần số cắt hoặc trên nó. Trong hai nghiệm, nghiệm có $r < 1$ tắt dần khi ra xa nguồn kích thích. Tại $\omega = 2.5\,\omega_0$, $r + 1/r = 4.25$ và $r = 0.25$: mỗi vật dao động với biên độ bằng một phần tư biên độ của vật trước. @fig:chn-above-cutoff cho thấy điều này từ chương trình `chain`, chương trình kích thích đầu của một chuỗi 400 vật nặng.
 
@@ -83,7 +83,7 @@ Vế phải ít nhất bằng 4, nên chuyển động này chỉ tồn tại t�
 Biên độ dừng của 12 vật đầu tiên của một chuỗi dài có đầu được kích thích với biên độ 1, từ chương trình `chain`, theo thang logarit. Tại $\omega = \omega_0$ và $1.8\,\omega_0$, dưới tần số cắt, một sóng truyền đi và mọi vật dao động với biên độ 1. Tại $2.5\,\omega_0$, trên tần số cắt, biên độ giảm theo thừa số 0,25 từ mỗi vật sang vật tiếp theo, trên đường của công thức, cho đến vật 7, nơi nó bằng $6 \times 10^{-5}$. Xa hơn, chương trình chạm tới giới hạn độ chính xác của nó, nên hình bỏ qua các vật đó.
 :::
 
-Tần số cắt đặt ra tần số cao nhất của âm thanh trong một chất rắn. Các nguyên tử của một tinh thể là các vật nặng, và các lực giữa các nguyên tử kề nhau hoạt động như các lò xo.
+Tần số cắt đặt ra tần số cao nhất của âm thanh trong một chất rắn. Các nguyên tử của một [tinh thể]{.idx key="tinh thể!dao động của"} là các vật nặng, và các lực giữa các nguyên tử kề nhau hoạt động như các lò xo.
 
 ::: example ex:chn-lattice (Tần số cao nhất của một tinh thể)
 Một mô hình của một hàng nguyên tử có $m = \qty{1.0e-25}{kg}$, khoảng 60 lần khối lượng của một nguyên tử hiđrô, và $\kappa = \qty{10}{N/m}$. Tìm tần số cắt của nó.
@@ -107,7 +107,7 @@ vì $\cos$ có chu kì $2\pi$. Hai sóng có cùng các độ dịch chuyển t�
 Hai đường côsin đi qua cùng các vật: bước sóng $4a$ (nét liền, $ka = \pi/2$) và bước sóng $4a/3$ (nét đứt, $ka = 3\pi/2$). Các vật không thể phân biệt chúng mang sóng nào. Trên trang web, một thanh trượt dịch $k$ qua $\pi/a$, và các vật chuyển động như với số sóng nhỏ hơn.
 :::
 
-Vậy hệ thức tán sắc của một chuỗi chỉ cần khoảng $0 \le k \le \pi/a$. Chương 9 gặp cùng hiệu ứng này theo thời gian: một tín hiệu được lấy mẫu với một tốc độ cố định không thể thể hiện các tần số lớn hơn một nửa tốc độ đó. Tại biên, các đỉnh sóng chuyển động với tốc độ $\omega/k = 2\omega_0 a/\pi = 0.637\,v$, nhưng dạng sóng này không mang năng lượng dọc theo chuỗi. @sec:dsp-chain tìm tốc độ của năng lượng từ độ dốc của đường cong.
+Vậy hệ thức tán sắc của một chuỗi chỉ cần khoảng $0 \le k \le \pi/a$. Chương 9 gặp cùng hiệu ứng này theo thời gian: một tín hiệu được [lấy mẫu]{.idx} với một tốc độ cố định không thể thể hiện các tần số lớn hơn một nửa tốc độ đó. Tại biên, các đỉnh sóng chuyển động với tốc độ $\omega/k = 2\omega_0 a/\pi = 0.637\,v$, nhưng dạng sóng này không mang năng lượng dọc theo chuỗi. @sec:dsp-chain tìm tốc độ của năng lượng từ độ dốc của đường cong.
 
 ::: check chk:chn-dispersion
 Một chuỗi có $\omega_0 = \qty{100}{rad/s}$ và $a = \qty{2.0}{cm}$. (a) Tìm $\omega$ với $\lambda = \qty{40}{cm}$ và với $\lambda = \qty{4.0}{cm}$. (b) Bước sóng nào lớn hơn $2a$ cho cùng các độ dịch chuyển của các vật như $\lambda = \qty{3.0}{cm}$?

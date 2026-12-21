@@ -6,7 +6,7 @@ title: Time and frequency
 
 ## Tone bursts {#sec:fou-bursts}
 
-Switch a tone of frequency $f_0$ on for the time $t_w$ and then off. The burst is the tone times a rectangle of width $t_w$. Multiplying a signal by $e^{i2\pi f_0t}$ moves its transform by $f_0$, because the exponentials in @eq:fou-transform combine to $e^{-i2\pi(f - f_0)t}$. So near $f_0$ the spectrum of the burst is @eq:fou-rect moved to $f_0$:
+Switch a tone of frequency $f_0$ on for the time $t_w$ and then off. The [burst]{.idx key="tone burst"} is the tone times a rectangle of width $t_w$. Multiplying a signal by $e^{i2\pi f_0t}$ moves its transform by $f_0$, because the exponentials in @eq:fou-transform combine to $e^{-i2\pi(f - f_0)t}$. So near $f_0$ the spectrum of the burst is @eq:fou-rect moved to $f_0$:
 $$ \lvert X(f)\rvert \propto \left\lvert\operatorname{sinc}\left((f - f_0)t_w\right)\right\rvert , $$
 with its first zeros at $f_0 \pm 1/t_w$. @fig:fou-bursts shows bursts of 3, 10 and 30 cycles of a tone at $\qty{100}{Hz}$. The longer the burst, the narrower its peak. The program of @sim:fou-fourier finds the first zeros at $\qty{33.3333}{Hz}$, $\qty{10.0000}{Hz}$ and $\qty{3.3333}{Hz}$ from the tone, and the length times this distance is $1.0000$ for each burst.
 
@@ -30,9 +30,9 @@ $$ \sigma_t\,\sigma_f \ge \frac{1}{4\pi} , $$ {#eq:fou-uncertainty}
 with equality only for a Gaussian, $e^{-\pi t^2/t_0^2}$ moved in time and in frequency.
 :::
 
-Gabor derived @eq:fou-uncertainty for signals in 1946 [@gabor1946], from the inequality of Cauchy and Schwarz and @eq:fou-plancherel. For a burst of a tone, apply it to the peak at $f_0$ by itself: the shift by $f_0$ does not change $\sigma_f$. Check the equality for the Gaussian. The weight $\lvert x\rvert^2 = e^{-2\pi t^2/t_0^2}$ is a normal curve with $\sigma_t = t_0/(2\sqrt{\pi})$, and by @eq:fou-gaussian the weight $\lvert X\rvert^2 = t_0^2e^{-2\pi t_0^2f^2}$ has $\sigma_f = 1/(2\sqrt{\pi}\,t_0)$. The product is $1/(4\pi) = 0.0796$.
+[Gabor]{.idx key="Gabor, Dennis"} derived @eq:fou-uncertainty for signals in 1946 [@gabor1946], from the inequality of [Cauchy and Schwarz]{.idx key="Cauchy-Schwarz inequality"} and @eq:fou-plancherel. For a burst of a tone, apply it to the peak at $f_0$ by itself: the shift by $f_0$ does not change $\sigma_f$. Check the equality for the Gaussian. The weight $\lvert x\rvert^2 = e^{-2\pi t^2/t_0^2}$ is a normal curve with $\sigma_t = t_0/(2\sqrt{\pi})$, and by @eq:fou-gaussian the weight $\lvert X\rvert^2 = t_0^2e^{-2\pi t_0^2f^2}$ has $\sigma_f = 1/(2\sqrt{\pi}\,t_0)$. The product is $1/(4\pi) = 0.0796$.
 
-Other pulses do worse. @fig:fou-widths draws three pulses with the same $\sigma_t$. A two-sided exponential $e^{-\lvert t\rvert/a}$ has $\sigma_t\sigma_f = 1/(2\sqrt{2}\,\pi) = 0.113$, and a smooth Hann pulse $\cos^2(\pi t/L)$ on $\lvert t\rvert < L/2$ has $0.0817$, close to the bound. The rectangle has a finite $\sigma_t$ but an infinite $\sigma_f$. Its $\lvert X\rvert^2$ falls only as $1/f^2$, so the integral of $f^2\lvert X\rvert^2$ does not converge. The jumps at the edges need ever higher frequencies. For a rectangle, @eq:fou-rough-rule with full widths is the useful statement.
+Other pulses do worse. @fig:fou-widths draws three pulses with the same $\sigma_t$. A two-sided exponential $e^{-\lvert t\rvert/a}$ has $\sigma_t\sigma_f = 1/(2\sqrt{2}\,\pi) = 0.113$, and a smooth [Hann pulse]{.idx} $\cos^2(\pi t/L)$ on $\lvert t\rvert < L/2$ has $0.0817$, close to the bound. The rectangle has a finite $\sigma_t$ but an infinite $\sigma_f$. Its $\lvert X\rvert^2$ falls only as $1/f^2$, so the integral of $f^2\lvert X\rvert^2$ does not converge. The jumps at the edges need ever higher frequencies. For a rectangle, @eq:fou-rough-rule with full widths is the useful statement.
 
 ::: figure fig:fou-widths {fig=m2-09-widths width=1}
 (a) Three pulses with the same root mean square width $\sigma_t = \qty{1}{ms}$. (b) The plane of $\sigma_t$ and $\sigma_f$, on logarithmic axes. No signal lies in the shaded region; the line is the bound @eq:fou-uncertainty. The dots are a Gaussian, a two-sided exponential and a Hann pulse, at three different widths. See which pulse sits on the line.
@@ -56,13 +56,13 @@ Now the questions of @fig:fou-predict. The burst of four cycles of $\qty{440}{Hz
 
 ## Radar and the width of a pulse {#sec:fou-radar}
 
-A radar sends a short pulse of radio waves and times the echo. Two targets at distances that differ by $\Delta d$ send back echoes $2\Delta d/c$ apart in time. The echoes are seen as two only if they do not overlap, so a pulse of length $t_w$ separates targets at least $ct_w/2$ apart. A pulse of $\qty{1}{\mu s}$ gives $\const{c} \times \qty{1}{\mu s}/2 = \qty{150}{m}$. To separate targets $\qty{15}{m}$ apart, the pulse must be $\qty{0.1}{\mu s}$ long, and by @eq:fou-rough-rule it then fills a band of about $\qty{10}{MHz}$. Fine resolution in distance costs width in frequency, which a radio licence must grant.
+A [radar]{.idx key="radar!range resolution"} sends a short pulse of radio waves and times the echo. Two targets at distances that differ by $\Delta d$ send back echoes $2\Delta d/c$ apart in time. The echoes are seen as two only if they do not overlap, so a pulse of length $t_w$ separates targets at least $ct_w/2$ apart. A pulse of $\qty{1}{\mu s}$ gives $\const{c} \times \qty{1}{\mu s}/2 = \qty{150}{m}$. To separate targets $\qty{15}{m}$ apart, the pulse must be $\qty{0.1}{\mu s}$ long, and by @eq:fou-rough-rule it then fills a band of about $\qty{10}{MHz}$. Fine resolution in distance costs width in frequency, which a radio licence must grant.
 
 ## The bridge to quantum physics {#sec:fou-quantum-bridge}
 
-In quantum physics a particle is a wave, and the frequency of the wave is its energy divided by the Planck constant, $E = hf$. A state that lasts for a time with the width $\sigma_t$ then has an energy with the width $\sigma_E = h\sigma_f$, and @eq:fou-uncertainty gives
+In quantum physics a particle is a wave, and the frequency of the wave is its energy divided by the [Planck constant]{.idx}, $E = hf$. A state that lasts for a time with the width $\sigma_t$ then has an energy with the width $\sigma_E = h\sigma_f$, and @eq:fou-uncertainty gives
 $$ \sigma_E\,\sigma_t \ge \frac{h}{4\pi} = \frac{\hbar}{2} . $$
-An excited atom that lives for a short time emits a line of light with a width in energy, for the same reason that a note that dies away has a width in frequency (@eq:fou-note-width). The same theorem in space, with the wavenumber in place of the frequency, is the Heisenberg relation for position and momentum. Volume Q1 takes it up. The physics of quantum mechanics is new; the mathematics is the mathematics of this section.
+An excited atom that lives for a short time emits a line of light with a width in energy, for the same reason that a note that dies away has a width in frequency (@eq:fou-note-width). The same theorem in space, with the wavenumber in place of the frequency, is the [Heisenberg relation]{.idx key="Heisenberg uncertainty relation"} for position and momentum. Volume Q1 takes it up. The physics of quantum mechanics is new; the mathematics is the mathematics of this section.
 
 ::: check chk:fou-uncertainty
 1. A tone burst lasts $\qty{20}{ms}$. About how wide is its peak in a spectrum?

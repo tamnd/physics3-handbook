@@ -1,7 +1,7 @@
 ---
 title: Các mode là các đường sin
 source: content/M2-oscillations-and-waves/05-many-oscillators/02-chn-sine-modes.md
-source_hash: "04ba217c"
+source_hash: "6d6ee536"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Mọi mode của các chuỗi có $N = 1$ đến 5 vật nặng với hai đầu
 ::: derivation der:chn-sine-modes (Các vectơ sin là các mode)
 Đặt $\theta = n\pi/(N + 1)$ và $u_j = \sin j\theta$ với $j = 0, 1, \dots, N + 1$. Trước hết là hai đầu. $u_0 = \sin 0 = 0$, và $u_{N+1} = \sin n\pi = 0$, nên dạng này thỏa mãn các điều kiện biên @eq:chn-fixed-ends.
 
-Bây giờ đến các vật. Tổng của hai hàm sin (Math 3.0 S23) là
+Bây giờ đến các vật. [Tổng của hai hàm sin]{.idx key="tổng của hai hàm sin"} (Math 3.0 S23) là
 $$ \sin(\alpha + \beta) + \sin(\alpha - \beta) = 2\sin\alpha\cos\beta. $$
 Với $\alpha = j\theta$ và $\beta = \theta$, nó cho $u_{j+1} + u_{j-1} = 2\cos\theta\;u_j$. Vậy vế phải của @eq:chn-chain là
 $$ \kappa\,(u_{j+1} - 2u_j + u_{j-1}) = -2\kappa\,(1 - \cos\theta)\,u_j = -4\kappa\sin^2\frac{\theta}{2}\;u_j, $$
@@ -41,7 +41,7 @@ Hai đầu cố định giá trị của $\theta$: một vectơ sin với $\thet
 Đường tròn đơn vị với ba bán kính ở các góc $(j - 1)\theta$, $j\theta$ và $(j + 1)\theta$. Độ cao của các đầu mút của chúng là $u_{j-1}$, $u_j$ và $u_{j+1}$. Hai bán kính ngoài cộng lại thành một vectơ dọc theo bán kính giữa, có độ dài $2\cos\theta$, nên $u_{j+1} + u_{j-1} = 2\cos\theta\,u_j$.
 :::
 
-Vậy các tần số chuẩn của một chuỗi có hai đầu cố định là
+Vậy các [tần số chuẩn]{.idx} của một chuỗi có hai đầu cố định là
 $$ \omega_n = 2\omega_0\sin\frac{n\pi}{2(N + 1)}, \qquad \omega_0 = \sqrt{\frac{\kappa}{m}}, \qquad n = 1, 2, \dots, N. $$ {#eq:chn-omega-n}
 Hãy kiểm tra nó với @ex:chn-three. Với $N = 3$, $2\sin(\pi/8) = 0.765$, $2\sin(2\pi/8) = 1.414$ và $2\sin(3\pi/8) = 1.848$, đúng ba giá trị từ định thức.
 
