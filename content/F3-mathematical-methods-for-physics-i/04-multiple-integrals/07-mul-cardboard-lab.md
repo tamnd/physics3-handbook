@@ -17,7 +17,7 @@ title: "Lab: the centre of mass of a shape"
 
 1. Draw a rectangle of \qty{24.0}{cm} by \qty{18.0}{cm} on the card. Put the origin at its bottom left corner, with $x$ along the bottom edge and $y$ up the left edge.
 2. Draw a half circle of radius \qty{8.0}{cm} with its centre on the bottom edge at $x = \qty{10.0}{cm}$. Cut out the rectangle, then cut the half disc out of it, so that the card has a round notch from $x = \qty{2.0}{cm}$ to $x = \qty{18.0}{cm}$.
-3. Push the pin through the card at three points and widen each hole to about \qty{3}{mm} with the pencil point: hole A at $(1.0, 5.0)$, hole B at $(23.0, 5.0)$ and hole C at $(12.0, 17.0)$, in centimetres. Turn the pin in each hole so that the card swings freely.
+3. Push the pin through the card at three points and widen each hole to about \qty{3}{mm} with the pencil point. Put hole A at $(1.0, 5.0)$, hole B at $(23.0, 5.0)$ and hole C at $(12.0, 17.0)$, in centimetres. Turn the pin in each hole so that the card swings freely.
 4. Hang the card from the pin through hole A, and the plumb line from the same pin, in front of the card. Wait until both are still, tap the card gently and let it settle again, to free it from the friction at the pin.
 5. Mark where the thread crosses the far edge of the card with a fine dot. Take the card down and draw the line from the hole to the dot.
 6. Repeat steps 4 and 5 with the holes B and C, and read the three points where the lines cross in pairs, to \qty{0.5}{mm}.
@@ -56,7 +56,7 @@ This is the double integral of @eq:mul-centre-of-mass done as a sum. It is \qty{
 | 2 and 3 | $(12.65, 10.60)$ |
 | 1 and 3 | $(12.60, 10.85)$ |
 
-The three lines form a small triangle, \qty{3}{mm} across, and its size shows how well a line can be hung and drawn. The mean of the three corners is the best value, $(12.55, 10.73)$ cm. The standard deviations of the three values are \qty{0.13}{cm} in $x$ and in $y$, so the standard uncertainty of the mean is about $\qty{0.13}{cm}/\sqrt3 = \qty{0.08}{cm}$ in each coordinate, a rough value, because each line enters two of the three corners. The plumb lines give
+The three lines form a small triangle, \qty{3}{mm} across, and its size shows how well a line can be hung and drawn. The mean of the three corners is the best value, $(12.55, 10.73)$ cm. The standard deviations of the three values are \qty{0.13}{cm} in $x$ and in $y$, so the standard uncertainty of the mean is about $\qty{0.13}{cm}/\sqrt3 = \qty{0.08}{cm}$ in each coordinate. This is a rough value, because each line enters two of the three corners. The plumb lines give
 $$ x_\mathrm{cm} = \qty{12.55(8)}{cm} , \qquad y_\mathrm{cm} = \qty{10.73(8)}{cm} . $$
 
 *The comparison* is in @fig:mul-lab-results. The hanging differs from the exact value by \qty{-0.06}{cm} in $x$ and \qty{+0.03}{cm} in $y$, both within one standard uncertainty, and the count is as close. Both methods find the centre of mass to better than \qty{1}{mm} on a card of \qty{24}{cm}.

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: khối tâm của một hình phẳng"
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/07-mul-cardboard-lab.md
-source_hash: "4d680a2d"
+source_hash: "2a3f5c74"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 
 1. Vẽ một hình chữ nhật \qty{24.0}{cm} nhân \qty{18.0}{cm} trên tấm bìa. Đặt gốc tọa độ ở góc dưới bên trái của nó, với $x$ dọc theo cạnh dưới và $y$ hướng lên dọc theo cạnh trái.
 2. Vẽ một nửa đường tròn bán kính \qty{8.0}{cm} có tâm nằm trên cạnh dưới tại $x = \qty{10.0}{cm}$. Cắt hình chữ nhật ra, rồi cắt nửa hình tròn khỏi nó, để tấm bìa có một vết khoét tròn từ $x = \qty{2.0}{cm}$ đến $x = \qty{18.0}{cm}$.
-3. Dùng ghim xuyên qua tấm bìa tại ba điểm và dùng đầu bút chì nới rộng mỗi lỗ đến khoảng \qty{3}{mm}: lỗ A tại $(1{,}0;\ 5{,}0)$, lỗ B tại $(23{,}0;\ 5{,}0)$ và lỗ C tại $(12{,}0;\ 17{,}0)$, tính bằng centimét. Xoay ghim trong mỗi lỗ để tấm bìa đung đưa tự do.
+3. Dùng ghim xuyên qua tấm bìa tại ba điểm và dùng đầu bút chì nới rộng mỗi lỗ đến khoảng \qty{3}{mm}. Đặt lỗ A tại $(1{,}0;\ 5{,}0)$, lỗ B tại $(23{,}0;\ 5{,}0)$ và lỗ C tại $(12{,}0;\ 17{,}0)$, tính bằng centimét. Xoay ghim trong mỗi lỗ để tấm bìa đung đưa tự do.
 4. Treo tấm bìa trên ghim qua lỗ A, và treo dây dọi trên cùng cái ghim đó, ở phía trước tấm bìa. Chờ đến khi cả hai đứng yên, gõ nhẹ vào tấm bìa và để nó ổn định lại, để giải phóng nó khỏi ma sát ở ghim.
 5. Đánh dấu chỗ sợi chỉ cắt mép xa của tấm bìa bằng một chấm nhỏ. Tháo tấm bìa xuống và kẻ đường thẳng từ lỗ đến chấm.
 6. Lặp lại các bước 4 và 5 với các lỗ B và C, và đọc ba điểm mà các đường thẳng cắt nhau từng đôi một, chính xác đến \qty{0.5}{mm}.
@@ -60,7 +60,7 @@ $$ x_\mathrm{cm} = \frac{432 \times 12 - 104 \times 10}{328}\ \mathrm{cm} = \qty
 | 2 và 3 | $(12{,}65;\ 10{,}60)$ |
 | 1 và 3 | $(12{,}60;\ 10{,}85)$ |
 
-Ba đường thẳng tạo thành một tam giác nhỏ, rộng \qty{3}{mm}, và kích thước của nó cho thấy một đường có thể được treo và kẻ tốt đến đâu. Trung bình của ba đỉnh là giá trị tốt nhất, $(12{,}55;\ 10{,}73)$ cm. Độ lệch chuẩn của ba giá trị là \qty{0.13}{cm} theo $x$ và theo $y$, nên độ bất định chuẩn của giá trị trung bình vào khoảng $\qty{0.13}{cm}/\sqrt3 = \qty{0.08}{cm}$ theo mỗi tọa độ, một giá trị thô, vì mỗi đường tham gia vào hai trong ba đỉnh. Các dây dọi cho
+Ba đường thẳng tạo thành một tam giác nhỏ, rộng \qty{3}{mm}, và kích thước của nó cho thấy một đường có thể được treo và kẻ tốt đến đâu. Trung bình của ba đỉnh là giá trị tốt nhất, $(12{,}55;\ 10{,}73)$ cm. Độ lệch chuẩn của ba giá trị là \qty{0.13}{cm} theo $x$ và theo $y$, nên độ bất định chuẩn của giá trị trung bình vào khoảng $\qty{0.13}{cm}/\sqrt3 = \qty{0.08}{cm}$ theo mỗi tọa độ. Đây là một giá trị thô, vì mỗi đường tham gia vào hai trong ba đỉnh. Các dây dọi cho
 $$ x_\mathrm{cm} = \qty{12.55(8)}{cm} , \qquad y_\mathrm{cm} = \qty{10.73(8)}{cm} . $$
 
 *Phép so sánh* nằm trong @fig:mul-lab-results. Phép treo khác giá trị chính xác \qty{-0.06}{cm} theo $x$ và \qty{+0.03}{cm} theo $y$, cả hai đều trong phạm vi một độ bất định chuẩn, và phép đếm cũng gần như vậy. Cả hai phương pháp tìm được khối tâm chính xác hơn \qty{1}{mm} trên một tấm bìa \qty{24}{cm}.
