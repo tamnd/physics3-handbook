@@ -2,7 +2,7 @@
 title: "Lab: the speed of light from a microwave oven"
 ---
 
-A microwave oven is a metal box filled with a wave of about \qty{12}{cm}. The walls reflect the wave, and the waves that go back and forth make a standing wave, as in @exr:emw-standing. Where the field is large, food heats fast; where it is small, food stays cold. That is why an oven has a turntable: it carries the food through the hot and the cold places. Take the turntable out, and a bar of chocolate melts in spots. The spots are half a wavelength apart, and the label of the oven gives the frequency. Together they give the speed of light.
+A [microwave oven]{.idx} is a metal box filled with a wave of about \qty{12}{cm}. The walls reflect the wave, and the waves that go back and forth make a [standing wave]{.idx sub="in a microwave oven"}, as in @exr:emw-standing. Where the field is large, food heats fast; where it is small, food stays cold. That is why an oven has a [turntable]{.idx key="microwave oven!turntable of"}: it carries the food through the hot and the cold places. Take the turntable out, and a bar of chocolate melts in spots. The spots are half a wavelength apart, and the label of the oven gives the frequency. Together they give the speed of light.
 
 ## Hot spots half a wavelength apart
 
@@ -54,7 +54,7 @@ $$ c = 2df = 2 \times \qty{0.0619}{m} \times \qty{2.45e9}{Hz} = \qty{3.03e8}{m/s
 
 ## Uncertainty
 
-Three errors add up. The middle of a soft spot can be found to about \qty{3}{mm}, because a spot is more than a centimetre wide. In bar 1 this gives $\sqrt{2} \times \qty{0.3}{cm}/3 = \qty{0.14}{cm}$ for $d$, and in bars 2 and 3 it gives \qty{0.21}{cm}. The mean of the three has the error $\sqrt{0.14^2 + 0.21^2 + 0.21^2}/3 = \qty{0.11}{cm}$, which is 1.8 percent. The frequency of a magnetron can differ from the label by about 1 percent, and it shifts as the oven warms and with the food in it. These two add in squares to 2.0 percent, so the simulated run gives
+Three errors add up. The middle of a soft spot can be found to about \qty{3}{mm}, because a spot is more than a centimetre wide. In bar 1 this gives $\sqrt{2} \times \qty{0.3}{cm}/3 = \qty{0.14}{cm}$ for $d$, and in bars 2 and 3 it gives \qty{0.21}{cm}. The mean of the three has the error $\sqrt{0.14^2 + 0.21^2 + 0.21^2}/3 = \qty{0.11}{cm}$, which is 1.8 percent. The frequency of a [magnetron]{.idx} can differ from the label by about 1 percent, and it shifts as the oven warms and with the food in it. These two add in squares to 2.0 percent, so the simulated run gives
 $$ c = (3.03 \pm 0.06) \times 10^{8}\ \mathrm{m/s} . $$
 The exact value \const{c} lies inside this range (@fig:emw-lab-result). The third error is the one of the box: as shown above, the spacing can be larger than $\lambda/2$, and this error makes $c$ too large, never too small. If your value is too large by more than the error, look for a direction in which the spots are closer together.
 

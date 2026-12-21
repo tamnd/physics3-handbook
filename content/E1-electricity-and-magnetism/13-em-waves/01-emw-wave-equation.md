@@ -2,7 +2,7 @@
 title: The wave equation
 ---
 
-Chapter 12 ended with the four equations of Maxwell (@sec:mxw-equations). In a region of empty space, with no charges and no currents, they are (@eq:mxw-vacuum)
+Chapter 12 ended with the four [equations of Maxwell]{.idx key="Maxwell's equations!in empty space"} (@sec:mxw-equations). In a region of empty space, with no charges and no currents, they are (@eq:mxw-vacuum)
 $$ \nabla\cdot\mathbf{E} = 0 , \qquad \nabla\cdot\mathbf{B} = 0 , \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , \qquad \nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:emw-vacuum}
 The last two equations tie the two fields together. A magnetic field that changes in time makes an electric field that circles it (Faraday's law, Chapter 10). An electric field that changes in time makes a magnetic field that circles it (the displacement current of @sec:mxw-displacement). So a changing $\mathbf{E}$ makes a changing $\mathbf{B}$, which makes a changing $\mathbf{E}$, and so on. Can the two fields keep each other going, far from any charge? This section shows that they can. The pattern of the fields then moves through space, at a speed that the equations fix.
 
@@ -75,7 +75,7 @@ With the values of the two constants, $\mu_0 = \const[4]{mu_0}$ and $\varepsilon
 $$ c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = \const[4]{c} . $$
 Check the unit. The newton is a kg m/s$^2$, the tesla is a N/(A m) (Chapter 7), and $\mu_0$ has the unit $\mathrm{N/A^2}$. The unit of $\varepsilon_0$ is the F/m, which is a $\mathrm{C^2/(N\,m^2)}$ by Coulomb's law, and a coulomb is an A s. So $\mu_0\varepsilon_0$ has the unit $\mathrm{C^2/(A^2\,m^2)} = \mathrm{s^2/m^2}$, and $1/\sqrt{\mu_0\varepsilon_0}$ has the unit m/s, a speed.
 
-This is the measured speed of light. Fizeau had measured it in 1849 with a turning toothed wheel, and found a value near \qty{3.15e8}{m/s}. The two constants come from experiments with charges and currents: $\varepsilon_0$ from the force between charges at rest, and $\mu_0$ from the force between currents. Neither experiment uses light. So the agreement says that light is a wave of $\mathbf{E}$ and $\mathbf{B}$. Maxwell drew this conclusion in the 1860s, and the section on the spectrum, later in this chapter, shows that light is one part of a much wider family.
+This is the measured speed of light. [Fizeau]{.idx key="Fizeau, Hippolyte"} had measured it in 1849 with a turning [toothed wheel]{.idx key="speed of light!toothed wheel"}, and found a value near \qty{3.15e8}{m/s}. The two constants come from experiments with charges and currents: $\varepsilon_0$ from the force between charges at rest, and $\mu_0$ from the force between currents. Neither experiment uses light. So the agreement says that light is a wave of $\mathbf{E}$ and $\mathbf{B}$. Maxwell drew this conclusion in the 1860s, and the section on the spectrum, later in this chapter, shows that light is one part of a much wider family.
 
 An **electromagnetic wave** is a pattern of electric and magnetic fields that obeys the equations of Maxwell with no charges near it, and that moves through space at the speed $c$. The **speed of light** in vacuum is this speed $c$. It is the same for radio waves, light and X-rays. Since 2019 the SI fixes $c$ exactly, and so $\mu_0$ and $\varepsilon_0$ are measured; their product is always $1/c^2$.
 
@@ -83,7 +83,7 @@ An **electromagnetic wave** is a pattern of electric and magnetic fields that ob
 
 A wave in space need not have its fields along $x$ and $y$, and they can depend on all three coordinates. The same steps work for any field, with one identity for the curl of a curl. For any smooth vector field,
 $$ \nabla\times(\nabla\times\mathbf{E}) = \nabla(\nabla\cdot\mathbf{E}) - \nabla^2\mathbf{E} , $$ {#eq:emw-curl-curl}
-where $\nabla^2\mathbf{E}$ is the Laplacian of each component, $\partial^2 E_x/\partial x^2 + \partial^2 E_x/\partial y^2 + \partial^2 E_x/\partial z^2$ for the $x$ component and so on. Math 3.0 derives the identity by writing out the components (math3:N2, Chapter 15).
+where $\nabla^2\mathbf{E}$ is the [Laplacian]{.idx} of each component, $\partial^2 E_x/\partial x^2 + \partial^2 E_x/\partial y^2 + \partial^2 E_x/\partial z^2$ for the $x$ component and so on. Math 3.0 derives the identity by writing out the components (math3:N2, Chapter 15).
 
 ::: derivation der:emw-wave-3d (The wave equation in three dimensions)
 Take the curl of Faraday's law in @eq:emw-vacuum. On the left, use @eq:emw-curl-curl and $\nabla\cdot\mathbf{E} = 0$:
@@ -103,7 +103,7 @@ From the equations of Maxwell to the wave equation for $\mathbf{E}$. Follow the 
 
 ## A computer steps the fields forward
 
-The two curl equations @eq:emw-curl-1d say how each field changes in time from how the other field changes in space. A computer can use them as they stand. It cuts the $z$ axis into short cells of length $\Delta z$ and time into steps $\Delta t$. It keeps $E_x$ at the ends of the cells and $B_y$ at their middles. In each step it changes each $B_y$ by the difference of the two $E_x$ beside it, and then each $E_x$ by the difference of the two $B_y$ beside it. This is the method of Yee [@yee1966], used today to design antennas, phones and microwave ovens. It needs $c\,\Delta t \leq \Delta z$: in one step the wave must not cross more than one cell, or the numbers grow without limit.
+The two curl equations @eq:emw-curl-1d say how each field changes in time from how the other field changes in space. A computer can use them as they stand. It cuts the $z$ axis into short cells of length $\Delta z$ and time into steps $\Delta t$. It keeps $E_x$ at the ends of the cells and $B_y$ at their middles. In each step it changes each $B_y$ by the difference of the two $E_x$ beside it, and then each $E_x$ by the difference of the two $B_y$ beside it. This is the [method of Yee]{.idx key="Yee method"} [@yee1966], used today to design antennas, phones and microwave ovens. It needs $c\,\Delta t \leq \Delta z$: in one step the wave must not cross more than one cell, or the numbers grow without limit.
 
 @fig:emw-fdtd shows a pulse computed in this way. In the slab on the right, $\varepsilon_0$ is replaced by $4\varepsilon_0$, as in a material whose charges respond to the field (Chapter 9 treats such materials). Part of the pulse goes back, upside down. The part that goes in moves at half the speed, because $1/\sqrt{\mu_0 \cdot 4\varepsilon_0} = c/2$, and it is half as long. Volume E3, Optics, calls the factor 2 the refractive index of the slab.
 

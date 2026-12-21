@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: tốc độ ánh sáng từ một lò vi sóng"
 source: content/E1-electricity-and-magnetism/13-em-waves/06-emw-microwave-lab.md
-source_hash: "4c992ea6"
+source_hash: "678b45c4"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-Một lò vi sóng là một hộp kim loại chứa đầy một sóng dài khoảng \qty{12}{cm}. Các thành lò phản xạ sóng, và các sóng đi tới đi lui tạo thành một sóng dừng, như trong @exr:emw-standing. Ở nơi trường lớn, thức ăn nóng nhanh; ở nơi trường nhỏ, thức ăn vẫn nguội. Vì thế lò có một đĩa xoay: nó đưa thức ăn đi qua các chỗ nóng và chỗ nguội. Lấy đĩa xoay ra, và một thanh sô-cô-la sẽ chảy thành từng điểm. Các điểm cách nhau nửa bước sóng, và nhãn của lò cho biết tần số. Gộp lại, chúng cho tốc độ ánh sáng.
+Một [lò vi sóng]{.idx} là một hộp kim loại chứa đầy một sóng dài khoảng \qty{12}{cm}. Các thành lò phản xạ sóng, và các sóng đi tới đi lui tạo thành một [sóng dừng]{.idx sub="trong lò vi sóng"}, như trong @exr:emw-standing. Ở nơi trường lớn, thức ăn nóng nhanh; ở nơi trường nhỏ, thức ăn vẫn nguội. Vì thế lò có một [đĩa xoay]{.idx key="lò vi sóng!đĩa xoay của"}: nó đưa thức ăn đi qua các chỗ nóng và chỗ nguội. Lấy đĩa xoay ra, và một thanh sô-cô-la sẽ chảy thành từng điểm. Các điểm cách nhau nửa bước sóng, và nhãn của lò cho biết tần số. Gộp lại, chúng cho tốc độ ánh sáng.
 
 ## Các điểm nóng cách nhau nửa bước sóng
 
@@ -58,7 +58,7 @@ $$ c = 2df = 2 \times \qty{0.0619}{m} \times \qty{2.45e9}{Hz} = \qty{3.03e8}{m/s
 
 ## Độ bất định
 
-Ba sai số cộng lại. Giữa của một điểm mềm có thể tìm được chính xác đến khoảng \qty{3}{mm}, vì một điểm rộng hơn một xentimét. Ở thanh 1, điều này cho $\sqrt{2} \times \qty{0.3}{cm}/3 = \qty{0.14}{cm}$ cho $d$, và ở các thanh 2 và 3 nó cho \qty{0.21}{cm}. Giá trị trung bình của ba thanh có sai số $\sqrt{0{,}14^2 + 0{,}21^2 + 0{,}21^2}/3 = \qty{0.11}{cm}$, tức 1,8 phần trăm. Tần số của một magnetron có thể khác nhãn khoảng 1 phần trăm, và nó dịch đi khi lò nóng lên và theo thức ăn bên trong. Hai sai số này cộng theo bình phương thành 2,0 phần trăm, nên lần chạy mô phỏng cho
+Ba sai số cộng lại. Giữa của một điểm mềm có thể tìm được chính xác đến khoảng \qty{3}{mm}, vì một điểm rộng hơn một xentimét. Ở thanh 1, điều này cho $\sqrt{2} \times \qty{0.3}{cm}/3 = \qty{0.14}{cm}$ cho $d$, và ở các thanh 2 và 3 nó cho \qty{0.21}{cm}. Giá trị trung bình của ba thanh có sai số $\sqrt{0{,}14^2 + 0{,}21^2 + 0{,}21^2}/3 = \qty{0.11}{cm}$, tức 1,8 phần trăm. Tần số của một [magnetron]{.idx} có thể khác nhãn khoảng 1 phần trăm, và nó dịch đi khi lò nóng lên và theo thức ăn bên trong. Hai sai số này cộng theo bình phương thành 2,0 phần trăm, nên lần chạy mô phỏng cho
 $$ c = (3.03 \pm 0.06) \times 10^{8}\ \mathrm{m/s} . $$
 Giá trị chính xác \const{c} nằm trong khoảng này (@fig:emw-lab-result). Sai số thứ ba là sai số của cái hộp: như đã chỉ ra ở trên, khoảng cách có thể lớn hơn $\lambda/2$, và sai số này làm $c$ quá lớn, không bao giờ quá nhỏ. Nếu giá trị của bạn quá lớn hơn mức sai số, hãy tìm một hướng mà các điểm gần nhau hơn.
 

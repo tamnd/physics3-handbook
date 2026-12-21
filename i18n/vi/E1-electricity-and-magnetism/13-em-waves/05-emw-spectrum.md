@@ -1,7 +1,7 @@
 ---
 title: Phổ điện từ và các nguồn của nó
 source: content/E1-electricity-and-magnetism/13-em-waves/05-emw-spectrum.md
-source_hash: "ef3e71ad"
+source_hash: "cdfb876c"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Mắt chỉ thấy từ \qty{400}{nm} đến \qty{700}{nm}, chưa tới hai lầ
 
 ## Các điện tích có gia tốc
 
-Cái gì tạo ra một sóng? Một điện tích đứng yên có trường $\mathbf{E}$ không đổi (Chương 2). Một dòng điện không đổi có trường $\mathbf{B}$ không đổi (Chương 8). Không cái nào phát ra sóng. Một sóng cần các trường biến thiên, và các trường biến thiên cần các điện tích tăng tốc, giảm tốc hoặc đổi hướng: các điện tích có gia tốc. Tập E4, Điện động lực học, chỉ ra rằng trường của một điện tích có gia tốc có một phần chỉ giảm theo $1/r$, và phần này mang năng lượng đi mãi mãi. Trong tia lửa điện của Hertz, các điện tích chạy tới chạy lui giữa hai thanh khoảng một trăm triệu lần mỗi giây. Trong một ống tia X, các electron nhanh dừng lại trong một bia kim loại trong một phần rất nhỏ của một nano giây. Nguyên tử, phân tử và hạt nhân cũng phát sóng khi chúng nhảy từ một trạng thái sang trạng thái khác, và Tập Q1 giải thích vì sao.
+Cái gì tạo ra một sóng? Một điện tích đứng yên có trường $\mathbf{E}$ không đổi (Chương 2). Một dòng điện không đổi có trường $\mathbf{B}$ không đổi (Chương 8). Không cái nào phát ra sóng. Một sóng cần các trường biến thiên, và các trường biến thiên cần các điện tích tăng tốc, giảm tốc hoặc đổi hướng: các điện tích có gia tốc. Tập E4, Điện động lực học, chỉ ra rằng trường của một điện tích có gia tốc có một phần chỉ giảm theo $1/r$, và phần này mang năng lượng đi mãi mãi. Trong tia lửa điện của [Hertz]{.idx key="Hertz, Heinrich"}, các điện tích chạy tới chạy lui giữa hai thanh khoảng một trăm triệu lần mỗi giây. Trong một ống tia X, các electron nhanh dừng lại trong một bia kim loại trong một phần rất nhỏ của một nano giây. Nguyên tử, phân tử và hạt nhân cũng phát sóng khi chúng nhảy từ một trạng thái sang trạng thái khác, và Tập Q1 giải thích vì sao.
 
 ## Ăng ten lưỡng cực
 
@@ -52,7 +52,7 @@ Một thanh phát và thu tốt nhất khi chiều dài của nó khoảng nửa
 
 ## Các cửa sổ của không khí
 
-Không khí hấp thụ phần lớn phổ (@fig:emw-windows). Ozon, oxi và nitơ hấp thụ toàn bộ tử ngoại dưới khoảng \qty{300}{nm}, và cùng với nó là tia X và tia gamma. Hơi nước và cacbon đioxit hấp thụ phần lớn hồng ngoại. Còn lại hai cửa sổ rộng: cửa sổ nhìn thấy, từ khoảng \qty{300}{nm} đến \qty{1}{\mu m}, và cửa sổ vô tuyến, từ khoảng \qty{1}{cm} đến khoảng \qty{20}{m}. Các sóng dài hơn bị phản xạ bởi tầng điện li, lớp khí mang điện ở rất cao trên mặt đất, và sóng vô tuyến ngắn dùng điều này để đi vòng quanh Trái Đất. Vì thế các nhà thiên văn quan sát bầu trời bằng ánh sáng và bằng sóng vô tuyến từ mặt đất, và họ đưa các kính thiên văn tia X, tử ngoại và hồng ngoại xa lên không gian.
+Không khí hấp thụ phần lớn phổ (@fig:emw-windows). [Ozon]{.idx key="ozon" sub="hấp thụ tử ngoại"}, oxi và nitơ hấp thụ toàn bộ tử ngoại dưới khoảng \qty{300}{nm}, và cùng với nó là tia X và tia gamma. Hơi nước và cacbon đioxit hấp thụ phần lớn hồng ngoại. Còn lại hai cửa sổ rộng: cửa sổ nhìn thấy, từ khoảng \qty{300}{nm} đến \qty{1}{\mu m}, và cửa sổ vô tuyến, từ khoảng \qty{1}{cm} đến khoảng \qty{20}{m}. Các sóng dài hơn bị phản xạ bởi [tầng điện li]{.idx}, lớp khí mang điện ở rất cao trên mặt đất, và sóng vô tuyến ngắn dùng điều này để đi vòng quanh Trái Đất. Vì thế các nhà thiên văn quan sát bầu trời bằng ánh sáng và bằng sóng vô tuyến từ mặt đất, và họ đưa các kính thiên văn tia X, tử ngoại và hồng ngoại xa lên không gian.
 
 ::: figure fig:emw-windows {fig=e1-13-windows width=1}
 Phần ánh sáng từ không gian đến được mặt đất, theo bước sóng. Đường cong là một phác họa: đường cong thật có nhiều vạch hẹp. Không khí cho qua hai cửa sổ rộng, ánh sáng nhìn thấy và vô tuyến, và vài cửa sổ hẹp trong vùng hồng ngoại. Các nhãn dưới đường cong gọi tên thứ chặn phần còn lại.

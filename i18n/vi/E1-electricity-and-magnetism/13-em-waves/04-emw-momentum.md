@@ -1,17 +1,17 @@
 ---
 title: Động lượng và áp suất của ánh sáng
 source: content/E1-electricity-and-magnetism/13-em-waves/04-emw-momentum.md
-source_hash: "7e6fcc15"
+source_hash: "48c2315b"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-Đuôi của một sao chổi hướng ra xa Mặt Trời, dù sao chổi đang tiến lại gần Mặt Trời hay đi ra xa nó. Kepler thấy điều này năm 1619 và đoán rằng ánh nắng đẩy cái đuôi. Các phương trình Maxwell nói rằng ông đã đúng: một sóng mang động lượng cũng như năng lượng, và một bề mặt chặn sóng lại sẽ chịu một lực đẩy. Mục này tìm động lượng từ lực của sóng lên một điện tích. Rồi nó tìm áp suất của ánh sáng lên một tấm đen, lên một gương, lên một cánh buồm Mặt Trời và lên bụi của một sao chổi.
+Đuôi của một sao chổi hướng ra xa Mặt Trời, dù sao chổi đang tiến lại gần Mặt Trời hay đi ra xa nó. [Kepler]{.idx key="Kepler, Johannes"} thấy điều này năm 1619 và đoán rằng ánh nắng đẩy cái đuôi. Các phương trình Maxwell nói rằng ông đã đúng: một sóng mang động lượng cũng như năng lượng, và một bề mặt chặn sóng lại sẽ chịu một lực đẩy. Mục này tìm động lượng từ lực của sóng lên một điện tích. Rồi nó tìm áp suất của ánh sáng lên một tấm đen, lên một gương, lên một [cánh buồm Mặt Trời]{.idx} và lên bụi của một [sao chổi]{.idx sub="đuôi của"}.
 
 ## Lực đẩy của một sóng lên một điện tích
 
 ::: derivation der:emw-momentum (Động lượng của một sóng)
-Lấy sóng phẳng của @sec:emw-plane-waves, với $E_x$ và $B_y = E_x/c$, truyền theo $+z$. Sóng chiếu vào một vật liệu hấp thụ nó, chẳng hạn một tấm đen. Trong vật liệu, trường $E_x$ kéo một điện tích $q$, và các va chạm của điện tích với các nguyên tử xung quanh biến công của trường thành nhiệt. Gọi $\mathbf{v}$ là vận tốc của điện tích. Lực Lorentz của Chương 7 là
+Lấy sóng phẳng của @sec:emw-plane-waves, với $E_x$ và $B_y = E_x/c$, truyền theo $+z$. Sóng chiếu vào một vật liệu hấp thụ nó, chẳng hạn một tấm đen. Trong vật liệu, trường $E_x$ kéo một điện tích $q$, và các va chạm của điện tích với các nguyên tử xung quanh biến công của trường thành nhiệt. Gọi $\mathbf{v}$ là vận tốc của điện tích. [Lực Lorentz]{.idx key="lực Lorentz" sub="của một sóng lên một điện tích"} của Chương 7 là
 $$ \mathbf{F} = q\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right) . $$
 Lực từ vuông góc với $\mathbf{v}$ và không sinh công, nên công suất mà sóng truyền cho điện tích là $P = q\mathbf{E}\cdot\mathbf{v} = qE_xv_x$. $\mathbf{B}$ chỉ có thành phần $y$, và $\hat{\mathbf{x}}\times\hat{\mathbf{y}} = \hat{\mathbf{z}}$ còn $\hat{\mathbf{z}}\times\hat{\mathbf{y}} = -\hat{\mathbf{x}}$, nên thành phần $z$ của $\mathbf{v}\times\mathbf{B}$ là $v_xB_y$. Với $B_y = E_x/c$,
 $$ F_z = qv_xB_y = \frac{qv_xE_x}{c} = \frac{P}{c} . $$
@@ -31,7 +31,7 @@ Một sóng truyền sang phải qua một vật liệu hấp thụ nó. Trườ
 **Áp suất bức xạ** là lực trên một đơn vị diện tích mà một sóng tác dụng lên một bề mặt hấp thụ hoặc phản xạ nó.
 
 ::: derivation der:emw-pressure (Áp suất của một sóng phẳng)
-Cho một sóng phẳng cường độ $I$ chiếu vuông góc lên một tấm đen diện tích $A$. Trong thời gian $\Delta t$, tấm hấp thụ năng lượng $IA\,\Delta t$, và theo @eq:emw-momentum, động lượng $IA\,\Delta t/c$. Lực lên tấm là động lượng nó nhận được trong một đơn vị thời gian, $IA/c$, và áp suất là lực này chia cho $A$. Một gương gửi sóng trở lại với cùng cường độ. Động lượng của ánh sáng đổi từ $p$ thành $-p$, nên gương nhận $2p$ (@fig:emw-pressure), gấp đôi. Vậy áp suất lên một tấm đen, ở bên trái, và lên một gương, ở bên phải, là
+Cho một sóng phẳng cường độ $I$ chiếu vuông góc lên một tấm đen diện tích $A$. Trong thời gian $\Delta t$, tấm hấp thụ năng lượng $IA\,\Delta t$, và theo @eq:emw-momentum, động lượng $IA\,\Delta t/c$. Lực lên tấm là động lượng nó nhận được trong một đơn vị thời gian, $IA/c$, và áp suất là lực này chia cho $A$. Một [gương]{.idx sub="áp suất bức xạ lên"} gửi sóng trở lại với cùng cường độ. Động lượng của ánh sáng đổi từ $p$ thành $-p$, nên gương nhận $2p$ (@fig:emw-pressure), gấp đôi. Vậy áp suất lên một tấm đen, ở bên trái, và lên một gương, ở bên phải, là
 $$ p_\mathrm{rad} = \frac{I}{c} , \qquad p_\mathrm{rad} = \frac{2I}{c} . $$ {#eq:emw-pressure}
 :::
 
