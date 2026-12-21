@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/solutions.md
-source_hash: "2b048c07"
+source_hash: "ddc14c8d"
 translator: agent
 reviewed_by: ""
 ---

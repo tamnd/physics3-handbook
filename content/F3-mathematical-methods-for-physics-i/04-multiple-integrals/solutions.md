@@ -96,7 +96,7 @@ title: Solutions
 :::
 
 ::: solution exr:mul-parallel-axis
-(a) Put the origin at the centre of mass and the new axis at $(d_x, d_y)$, with $d^2 = d_x^2 + d_y^2$. Then $I = \iint ((x - d_x)^2 + (y - d_y)^2)\sigma\,\mathrm{d}A = I_\mathrm{cm} - 2d_x\iint x\sigma\,\mathrm{d}A - 2d_y\iint y\sigma\,\mathrm{d}A + Md^2$. The two middle integrals are $M$ times the coordinates of the centre of mass, which are zero. The same steps with $x^2$ alone in place of $x^2 + y^2$ prove the rule for an axis in the plane of the plate, which the door of (c) needs. (b) $\tfrac12 MR^2 + MR^2 = \tfrac32 MR^2$. (c) The door is a plate turning about an axis in its plane, along one edge. About the vertical axis through its middle $I_\mathrm{cm} = M\ell^2/12 = \qty{1.69}{kg m^2}$, and with $d = \ell/2$ the hinges give $M\ell^2/12 + M\ell^2/4 = M\ell^2/3 = \qty{6.75}{kg m^2}$, four times as much.
+(a) Put the origin at the centre of mass and the new axis at $(d_x, d_y)$, with $d^2 = d_x^2 + d_y^2$. Then $I = \iint ((x - d_x)^2 + (y - d_y)^2)\sigma\,\mathrm{d}A = I_\mathrm{cm} - 2d_x\iint x\sigma\,\mathrm{d}A - 2d_y\iint y\sigma\,\mathrm{d}A + Md^2$. The two middle integrals are $M$ times the coordinates of the centre of mass, which are zero. The same steps with only $x^2$ in place of $x^2 + y^2$ prove the rule for an axis in the plane of the plate, which the door of (c) needs. (b) $\tfrac12 MR^2 + MR^2 = \tfrac32 MR^2$. (c) The door is a plate turning about an axis in its plane, along one edge. About the vertical axis through its middle $I_\mathrm{cm} = M\ell^2/12 = \qty{1.69}{kg m^2}$, and with $d = \ell/2$ the hinges give $M\ell^2/12 + M\ell^2/4 = M\ell^2/3 = \qty{6.75}{kg m^2}$, four times as much.
 :::
 
 ::: answer exr:mul-hatch

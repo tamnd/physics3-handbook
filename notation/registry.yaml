@@ -103,6 +103,9 @@ symbols:
     macro: '\mathrm{d}A'
     meaning: a small patch of a surface, or its area
     volume: E1
+    local:
+      - scope: F3/04-multiple-integrals
+        meaning: the area element
   - latex: '\Omega'
     meaning: the solid angle
     concept: solid-angle
@@ -185,6 +188,8 @@ symbols:
         meaning: the mass ratio m_\mathrm{d}/M of a tuned mass damper
       - scope: F3/01-vectors-complex
         meaning: the modulus of z
+      - scope: F3/04-multiple-integrals
+        meaning: the distance from the origin, in the plane or in space
   - latex: 'T'
     meaning: a period
     volume: E1
