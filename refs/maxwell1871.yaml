@@ -1,0 +1,11 @@
+key: maxwell1871
+type: article
+authors: [J. Clerk Maxwell]
+title: Remarks on the mathematical classification of physical quantities
+journal: Proceedings of the London Mathematical Society
+volume: s1-3
+year: 1871
+pages: 224-233
+doi: 10.1112/plms/s1-3.1.224
+open: false
+note: Read on 9 March 1871. Maxwell names the slope, the convergence and the curl of a vector function, and states that the slope has no curl and the curl has no convergence. His convergence is the negative of the divergence of today.

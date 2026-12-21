@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-06-stencil.py in Vietnamese.
+'(a)~divergence': '(a)~divergence'
+'(b)~curl': '(b)~rôta'
+'Two drawings of a centre point with four neighbours, E to the right, W to the left, N above and S below, each with a black arrow of the field in some direction. (a) At each neighbour a coloured arrow shows the part of the field along the line from the centre. (b) At each neighbour a coloured arrow shows the part of the field across that line, in the counterclockwise sense.': 'Hai hình vẽ một điểm tâm với bốn điểm lân cận, E bên phải, W bên trái, N bên trên và S bên dưới, mỗi điểm có một mũi tên đen của trường theo một hướng nào đó. (a) Tại mỗi điểm lân cận một mũi tên tô màu cho thấy phần của trường dọc theo đường nối từ tâm. (b) Tại mỗi điểm lân cận một mũi tên tô màu cho thấy phần của trường vuông góc với đường đó, theo chiều ngược chiều kim đồng hồ.'

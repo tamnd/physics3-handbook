@@ -142,12 +142,14 @@
 - id: source-density
   term:
     en: source density
-  home: F3/06-divergence-curl
+    vi: mật độ nguồn
+  home: F3/06-divergence-curl/01-dvc-sources
   prerequisites: [field-map]
 - id: circulation-density
   term:
     en: circulation density
-  home: F3/06-divergence-curl
+    vi: mật độ lưu số
+  home: F3/06-divergence-curl/02-dvc-turning
   prerequisites: [field-map]
 - id: path-independence
   term:

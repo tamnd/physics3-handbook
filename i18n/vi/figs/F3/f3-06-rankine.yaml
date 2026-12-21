@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-06-rankine.py in Vietnamese.
+'core': 'lõi'
+'(a)~the speed': '(a)~tốc độ'
+'(b)~the curl': '(b)~rôta'
+'Two graphs against the distance r from the axis, from 0 to 4 a. (a) The speed: a straight line rising from zero to Omega a at r equals a, then a curve falling as one over r, to a quarter of that at 4 a. (b) The curl: a flat line at 2 Omega from zero to a, and zero beyond a. A dotted line marks r equals a in both.': 'Hai đồ thị theo khoảng cách r tính từ trục, từ 0 đến 4 a. (a) Tốc độ: một đường thẳng đi lên từ không đến Omega a tại r bằng a, rồi một đường cong giảm theo một chia r, đến một phần tư giá trị đó tại 4 a. (b) Rôta: một đường nằm ngang ở 2 Omega từ không đến a, và bằng không bên ngoài a. Một đường chấm đánh dấu r bằng a trên cả hai đồ thị.'
