@@ -190,7 +190,6 @@ The coil stores $\tfrac12 LI^2 = \tfrac12 \times \qty{0.20}{H} \times (\qty{1.0}
 :::
 
 ::: solution exr:lac-lc-basic
-<!-- phb:allow U008 1.0e5 is an angular frequency in rad/s, not the standard atmosphere -->
 (a) $LC = \qty{2.0e-3}{H} \times \qty{5.0e-8}{F} = \qty{1.0e-10}{s^2}$, so $\omega_0 = 1/\sqrt{LC} = \qty{1.0e5}{rad/s}$ and $f = \omega_0/2\pi = \qty{15.9}{kHz}$.
 
 (b) The charge is $q_0 = CV = \qty{5.0e-7}{C}$, and the largest current is $q_0\omega_0 = \qty{5.0e-2}{A}$.

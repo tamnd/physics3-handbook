@@ -103,7 +103,6 @@ Viết một chương trình ngắn, bằng Go hoặc bằng ngôn ngữ bất k
 ## Bài toán có số liệu và nhiều bước
 
 ::: exercise exr:vec-earth-area {level=2 kind=data}
-<!-- phb:allow U008 the semi-major axis of the orbit of the Earth, not the constant au -->
 Dùng kết quả của @ex:vec-earth-orbit, $h = \qty{4.4551e15}{m^2/s}$. (a) Tìm diện tích mà đường nối Mặt Trời với Trái Đất quét được trong một ngày. (b) Tìm diện tích mà nó quét được trong một năm dài \qty{365.256}{d}. (c) Quỹ đạo là một elip có bán trục lớn $a = \qty{1.49598e11}{m}$ và tâm sai $e = 0{,}0167$, nên diện tích của nó là $\pi a b$ với $b = a\sqrt{1 - e^2}$. So sánh với (b).
 :::
 

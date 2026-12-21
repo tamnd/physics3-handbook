@@ -2,7 +2,6 @@
 title: Acceleration
 ---
 
-<!-- phb:allow U008 9.81 m/s is the growth of the velocity in one second, g times 1 s, not the value of g -->
 The falling ball of @sec:velocity has the velocity $v = g t$. After \qty{0.1}{s} it falls at \qty{0.98}{m/s}, after \qty{0.2}{s} at \qty{1.96}{m/s}, and its velocity grows by \qty{9.81}{m/s} in each second. Bolt's velocity grew fast in the first \qty{2}{s} and then stayed near \qty{12}{m/s}. A car at a red light has zero velocity, and a moment later it moves. In each case the velocity changes, and the rate of that change is the third quantity of motion.
 
 ## Average acceleration and acceleration {#sec:rate-of-change-of-velocity}

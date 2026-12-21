@@ -1,7 +1,7 @@
 ---
 title: Nghịch từ và thuận từ
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/03-mmt-dia-para.md
-source_hash: "9e07556a"
+source_hash: "16e07faa"
 translator: agent:e1ch03
 reviewed_by: ""
 ---

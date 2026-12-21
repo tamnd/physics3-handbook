@@ -16,7 +16,6 @@ Take as the system the water in a box around the plate, together with the water 
 $$ F = \dot{m} v. $$ {#eq:jet-force}
 
 ::: example ex:jet-plate (A jet on a plate)
-<!-- phb:allow N001 phb reads m-dot as the rate of change of m; the example gives m-dot as its input -->
 A jet brings $\dot{m} = \qty{2.0}{kg/s}$ of water at $v = \qty{10}{m/s}$ onto a flat plate. By @eq:jet-force it pushes the plate with $F = (\qty{2.0}{kg/s})(\qty{10}{m/s}) = \qty{20}{N}$, about the weight of $\qty{2}{kg}$. If a cup turns the water back at the same speed, each kilogram changes its momentum by $2v$, and the force is $\qty{40}{N}$. The wheels of the Pelton turbine have cups of this shape for this reason.
 :::
 

@@ -56,7 +56,6 @@ The pair is stiffer than either spring. A car rests on four springs in parallel,
 A spring with $k_1 = \qty{200}{N/m}$ hangs from a hook. A second spring with $k_2 = \qty{300}{N/m}$ hangs from the first, and a mass of 2.0 kg hangs at rest from the second. Find the stretch of each spring and the constant of the pair.
 
 @fig:ex-springs-series shows the free-body diagrams. The mass is at rest, so the lower spring pulls it up with $F = mg = \qty{2.0}{kg} \times \const{g} = \qty{19.62}{N}$. The joint has no mass, so the upper spring also carries 19.62 N. The stretches are
-<!-- phb:allow U008 9.81 cm is a stretch, not the constant g -->
 $$ x_1 = \frac{\qty{19.62}{N}}{\qty{200}{N/m}} = \qty{9.81}{cm}, \qquad x_2 = \frac{\qty{19.62}{N}}{\qty{300}{N/m}} = \qty{6.54}{cm}. $$
 <!-- phb:allow U003 the spring constants 200, 300 and 120 are in N/m, so 1/k is in m/N -->
 The total stretch is 16.35 cm. @eq:springs-series gives $1/k = 1/200 + 1/300 = 1/120$, so $k = \qty{120}{N/m}$, and $\qty{19.62}{N} / \qty{120}{N/m} = \qty{16.35}{cm}$ again. The softer spring stretches more, and the pair is softer than either spring.

@@ -133,16 +133,13 @@ $v_\perp = v\sin 60^\circ = \qty{2.60e6}{m/s}$ and $v_\parallel = v\cos 60^\circ
 :::
 
 ::: answer exr:mag-carbon
-<!-- phb:allow U008 a speed of 1.0e5 m/s, not the standard atmosphere -->
 (a) $\qty{1.0e5}{m/s}$. (b) $\qty{6.2}{cm}$ and $\qty{7.3}{cm}$. (c) $\qty{1.0}{cm}$.
 :::
 
 ::: solution exr:mag-carbon
-<!-- phb:allow U008 a speed of 1.0e5 m/s, not the standard atmosphere -->
 (a) By @eq:mag-selector, $v = E/B = \qty{4.0e4}{V/m}/\qty{0.40}{T} = \qty{1.0e5}{m/s}$.
 
 (b) Each ion lands at the distance $2r = 2mv/(eB)$ from the slit. For carbon-12, $m = 12.000 \times \const[4]{m_u} = \qty{1.993e-26}{kg}$, and
-<!-- phb:allow U008 a speed of 1.0e5 m/s, not the standard atmosphere -->
 $$ 2r = \frac{2 \times \qty{1.993e-26}{kg} \times \qty{1.0e5}{m/s}}{\const[4]{e} \times \qty{0.40}{T}} = \qty{6.22}{cm} . $$
 For carbon-14 the distance is larger by $14.003/12.000$: $\qty{7.26}{cm}$.
 

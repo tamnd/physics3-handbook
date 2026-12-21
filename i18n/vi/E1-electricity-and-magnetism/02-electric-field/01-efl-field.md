@@ -1,7 +1,7 @@
 ---
 title: Điện trường của một điện tích
 source: content/E1-electricity-and-magnetism/02-electric-field/01-efl-field.md
-source_hash: "ccaba7b2"
+source_hash: "1545266e"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

@@ -58,11 +58,8 @@ Near the bottom of any smooth well, the curve looks like a parabola. [Taylor's t
 
 ::: derivation der:small-oscillations (Small oscillations about a minimum)
 Let $x_0$ be a minimum of $U$, with $U'(x_0) = 0$ and $U''(x_0) > 0$. Taylor's theorem gives
-<!-- phb:allow U003 U'' is the second derivative of U with respect to x, not U -->
 $$ U(x) = U(x_0) + \tfrac12 U''(x_0)\,(x - x_0)^2 + \dots , $$
-<!-- phb:allow U003 U'' is the second derivative of U with respect to x, not U -->
 with no term of first order, because the slope is zero. Near $x_0$ the force is $F_x = -U''(x_0)(x - x_0)$, the force of a spring with the constant $k = U''(x_0)$. A body of mass $m$ on a spring oscillates with the angular frequency $\sqrt{k/m}$ (M2). So the body oscillates about $x_0$ with
-<!-- phb:allow U003 U'' is the second derivative of U with respect to x, not U -->
 $$ \omega = \sqrt{\frac{U''(x_0)}{m}} $$ {#eq:small-oscillation}
 when the amplitude is small enough that the terms of higher order do not matter.
 :::
@@ -88,7 +85,6 @@ The term in $r^{-12}$ is a steep wall: the atoms repel when their electron cloud
 ::: example ex:lennard-jones-frequency (The vibration of an argon molecule)
 Two argon atoms, each of mass $m = \qty{6.63e-26}{kg}$, form a weak molecule in the potential of @mod:lennard-jones. Find the bond length, the spring constant $U''(r_0)$ of the bond and the angular frequency of small vibrations.
 
-<!-- phb:allow U003 U'' is the second derivative of U with respect to r, not U -->
 *Solution.* The bond length is $r_0 = 2^{1/6} \times \qty{0.34}{nm} = \qty{0.38}{nm}$. Differentiate @eq:lennard-jones twice: $U''(r) = 4\varepsilon\left(156\,\sigma^{12}/r^{14} - 42\,\sigma^6/r^8\right)$. At $r_0$, $(\sigma/r_0)^6 = \tfrac12$ and $(\sigma/r_0)^{12} = \tfrac14$, so $U''(r_0) = (4\varepsilon/r_0^2)(39 - 21) = 72\,\varepsilon/r_0^2$. With $r_0^2 = 2^{1/3}\sigma^2$,
 <!-- phb:allow U003,N001 U'' is the second derivative of U with respect to r, not U; epsilon and sigma are the parameters of the model, with their values in the example -->
 $$ U''(r_0) = \frac{72\,\varepsilon}{2^{1/3}\sigma^2} = 57.1\,\frac{\varepsilon}{\sigma^2} = \qty{0.82}{N/m} . $$

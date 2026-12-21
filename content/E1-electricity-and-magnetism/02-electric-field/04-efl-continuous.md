@@ -8,7 +8,6 @@ A plastic rod with a charge of $-\qty{10}{nC}$ carries $6 \times 10^{10}$ extra 
 
 ::: definition def:efl-charge-density (Charge density)
 A **charge density** gives the charge per unit size of a body. On a thin rod or wire, the [line density]{.idx key="charge density!line"} $\lambda$ is the charge per unit length, in C/m. On a thin sheet, the [surface density]{.idx key="charge density!surface"} $\sigma$ is the charge per unit area, in C/m². In a volume, the density $\rho$ is the charge per unit volume, in C/m³. A small piece of the body carries the charge
-<!-- phb:allow U003 rho is the volume density of charge, in C/m^3, and dV is the element of volume -->
 $$ \mathrm{d}q = \lambda\,\mathrm{d}l , \qquad \mathrm{d}q = \sigma\,\mathrm{d}A , \qquad \mathrm{d}q = \rho\,\mathrm{d}V . $$ {#eq:efl-charge-element}
 :::
 
@@ -36,7 +35,6 @@ A thin rod of length $L$ carries the charge $Q$, spread evenly, so $\lambda = Q/
 The piece at the height $y$ has the charge $\mathrm{d}q = \lambda\,\mathrm{d}y$, and it is at the distance $r = \sqrt{x^2 + y^2}$ from P. Its field has the size $k\lambda\,\mathrm{d}y/r^2$. Its part along $x$ is this size times $x/r$, and its part along $y$ is the size times $-y/r$. The piece at $-y$ gives the same $x$ part and the opposite $y$ part, so $E_y = 0$. For $E_x$, add the $x$ parts of all the pieces:
 $$ E_x = \int_{-L/2}^{L/2} \frac{k\lambda x\,\mathrm{d}y}{(x^2 + y^2)^{3/2}} . $$
 The substitution $y = x\tan\theta$ (math3:N1, Chapter 12) gives $\int \mathrm{d}y/(x^2 + y^2)^{3/2} = y/(x^2\sqrt{x^2 + y^2})$; you can check it by taking the derivative. So
-<!-- phb:allow U004 L/2 is a limit of the bracket of the integral, not an exponent -->
 $$ E_x = k\lambda x \left[\frac{y}{x^2\sqrt{x^2 + y^2}}\right]_{-L/2}^{L/2} = \frac{k\lambda L}{x\sqrt{x^2 + L^2/4}} = \frac{kQ}{x\sqrt{x^2 + L^2/4}} . $$ {#eq:efl-rod}
 :::
 
@@ -97,7 +95,6 @@ A disc cut into thin rings. The ring of radius $s$ and width $\mathrm{d}s$ carri
 ::: derivation der:efl-disc (The field on the axis of a disc)
 <!-- phb:allow U003 u = z^2 + s^2 is the variable of the substitution, an area, and d is a differential -->
 The ring of radius $s$ and width $\mathrm{d}s$ has the area $2\pi s\,\mathrm{d}s$ and the charge $\mathrm{d}q = 2\pi\sigma s\,\mathrm{d}s$. By @eq:efl-ring it gives the field $\mathrm{d}E_z = kz\,\mathrm{d}q/(z^2 + s^2)^{3/2}$ along the axis. All the rings give fields along the axis, so the fields add as numbers. With the substitution $u = z^2 + s^2$, $\mathrm{d}u = 2s\,\mathrm{d}s$,
-<!-- phb:allow U004 R is a limit of the bracket of the integral, not an exponent -->
 $$ E_z = \int_0^R \frac{2\pi k\sigma z s\,\mathrm{d}s}{(z^2 + s^2)^{3/2}} = 2\pi k\sigma z\left[-\frac{1}{\sqrt{z^2 + s^2}}\right]_0^R = 2\pi k\sigma\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right) . $$
 With $k = 1/(4\pi\varepsilon_0)$, $2\pi k = 1/(2\varepsilon_0)$, and for $z > 0$
 $$ E_z = \frac{\sigma}{2\varepsilon_0}\left(1 - \frac{z}{\sqrt{z^2 + R^2}}\right) . $$ {#eq:efl-disc}

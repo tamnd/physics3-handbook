@@ -37,7 +37,6 @@ A balloon gets a charge $q = -\qty{100}{nC}$ from your hair. How many electrons 
 
 By @eq:chg-quantization, the balloon has $N$ extra electrons with $q = -N e$:
 
-<!-- phb:allow N001 phb cannot read the quotient of a qty value and a const value; N is a count of electrons -->
 $$
 N = \frac{|q|}{e} = \frac{\qty{1.00e-7}{C}}{\const[full]{e}} = 6.24 \times 10^{11}.
 $$

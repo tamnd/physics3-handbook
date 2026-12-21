@@ -90,7 +90,6 @@ A point P on the rim of a wheel that turns counterclockwise and speeds up. Its a
 ::: example ex:fan-tip (The tip of the fan blade)
 The tips of the blades of the fan of @ex:fan-stops are at $r = \qty{0.15}{m}$ from the axis. At the instant when you switch the fan off, find the speed of a tip and the two parts of its acceleration.
 
-<!-- phb:allow N001 phb does not read the subscripts \parallel and \perp, and the results are checked by hand -->
 *Solution.* By @eq:v-omega-r, $v = \omega_0 r = \qty{125.66}{rad/s} \times \qty{0.15}{m} = \qty{18.85}{m/s}$, about $\qty{68}{km/h}$. The part toward the axis is $a_\perp = \omega_0^2 r = (\qty{125.7}{rad/s})^2 \times \qty{0.15}{m} = \qty{2370}{m/s^2}$, about $240\,g$. The part along the circle is $a_\parallel = \alpha r = \qty{-15.7}{rad/s^2} \times \qty{0.15}{m} = \qty{-2.36}{m/s^2}$.
 
 *Check.* The part toward the axis is 1000 times larger than the part along the circle. The material of the blade must pull each tip toward the axis with a force of about $240$ times its weight. A fan that breaks throws the pieces along the tangent, at the speed $v$.

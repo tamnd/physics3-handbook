@@ -1,7 +1,7 @@
 ---
 title: Tia và dòng chảy
 source: content/M1-mechanics/05-momentum/06-jets-and-streams.md
-source_hash: "d9bd82a8"
+source_hash: "5b72609c"
 translator: agent:m1ch05
 reviewed_by: ""
 ---

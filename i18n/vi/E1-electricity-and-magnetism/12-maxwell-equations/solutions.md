@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/solutions.md
-source_hash: "8f3cedd7"
+source_hash: "4e10ad42"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

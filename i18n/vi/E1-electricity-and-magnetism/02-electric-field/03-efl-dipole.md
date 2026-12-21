@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E1-electricity-and-magnetism/02-electric-field/03-efl-dipole.md
-source_hash: "b6e77799"
+source_hash: "4d2390ee"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

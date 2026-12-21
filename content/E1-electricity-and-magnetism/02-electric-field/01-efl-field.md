@@ -40,7 +40,6 @@ In the hydrogen atom the electron is about $a_0 = \const[4]{a_0}$ from the proto
 The proton has the charge $e = \const[4]{e}$. By @eq:efl-point,
 <!-- phb:allow U008,N002 the chain of numbers uses the rounded values of e and a_0, with the unit at the end; the result keeps the digits of the full values of k, e and a_0 -->
 $$ E = \frac{k e}{a_0^2} = \frac{8.988 \times 10^9 \times 1.602 \times 10^{-19}}{(5.292 \times 10^{-11})^2}\ \mathrm{N/C} = \qty{5.14e11}{N/C} . $$
-<!-- phb:allow N001 e and E have their values in the example just before -->
 The field points away from the proton. The electron has the charge $-e$, so by @eq:efl-force the force on it points toward the proton, with the size $eE = ke^2/a_0^2 = \qty{8.24e-8}{N}$. This is the force of Coulomb's law between the two particles: the field gives the same answer in two steps.
 :::
 

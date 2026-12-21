@@ -16,7 +16,6 @@ All matter responds to a field with a moment that points against the field. This
 
 ::: derivation der:mmt-diamagnetic (The moment that a field adds to an orbit)
 An electron goes round a nucleus on a circle of radius $r$ at the speed $v$. The pull of the nucleus, $F_\mathrm{e}$, keeps it on the circle: $F_\mathrm{e} = m_\mathrm{e} v^2/r$. Now a field $\mathbf{B}$ at right angles to the orbit is switched on, and we assume that the radius does not change. The magnetic force $-e\mathbf{v}\times\mathbf{B}$ has the size $evB$ and points along the radius: toward the centre or away from it, depending on the sense of the orbit. For the orbit of @fig:mmt-dia-orbit (a), it points toward the centre, so a larger force now keeps the electron on the same circle, and the electron must go faster:
-<!-- phb:allow U003 m_e is the mass of the electron here, not a magnetic moment -->
 $$ \frac{m_\mathrm{e}(v + \Delta v)^2}{r} = F_\mathrm{e} + e(v + \Delta v)B . $$
 The change $\Delta v$ is small, so we keep only the terms of first order in $\Delta v$ and $B$: $2m_\mathrm{e} v\,\Delta v/r = evB$, or
 $$ \Delta v = \frac{erB}{2m_\mathrm{e}} . $$

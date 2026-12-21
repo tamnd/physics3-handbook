@@ -1,7 +1,7 @@
 ---
 title: Mômen quán tính
 source: content/M1-mechanics/08-rotation/02-moment-of-inertia.md
-source_hash: "9d5366ef"
+source_hash: "5bb501b6"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

@@ -17,7 +17,6 @@ A front of field moves to the right at the speed $v$. Behind it (left), $\mathbf
 Gauss's law and the law of no magnetic charge hold at once. Both fields lie in the plane of the front, so no field line ends on it, and the flux out of each closed surface is zero. The two other laws give two conditions.
 
 ::: derivation der:emw-step-speed (The speed of a moving front)
-<!-- phb:allow U003 Phi_B is the flux of B and v is the speed of the front -->
 *Faraday's law.* Take the loop $C_1$ of @fig:emw-step (a), in the plane of $x$ and $z$. Its two sides along $x$ have the length $\ell$; one is behind the front and one ahead of it. Go round it in the sense of the arrows, so that by the right-hand rule its normal points along $-y$. Along the side behind the front, $\mathbf{E}$ points along the path, so this side gives $E\ell$. The side ahead gives zero, and on the two short sides $\mathbf{E}$ is at a right angle to the path. So the circulation is $E\ell$. The flux of $\mathbf{B}$ through the loop is $-B$ times the area behind the front. In the time $\mathrm{d}t$ the front moves by $v\,\mathrm{d}t$, so this area grows by $\ell v\,\mathrm{d}t$, and $\mathrm{d}\Phi_B/\mathrm{d}t = -B\ell v$. Faraday's law, circulation $= -\mathrm{d}\Phi_B/\mathrm{d}t$, gives $E\ell = B\ell v$, or
 $$ E = vB . $$ {#eq:emw-step-faraday}
 

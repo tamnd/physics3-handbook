@@ -39,7 +39,6 @@ $$
 F_3 = \qty{8.99e9}{N m^2/C^2} \times \frac{(\qty{2.0e-6}{C})(\qty{5.0e-6}{C})}{(\qty{0.40}{m})^2} = \qty{0.56}{N}.
 $$
 
-<!-- phb:allow N001 the force is a vector in components, and phb reads only one number -->
 So $\mathbf{F} = (\qty{0.60}{N}, -\qty{0.56}{N})$. Its size is $\sqrt{0.60^2 + 0.56^2} \ \mathrm{N} = \qty{0.82}{N}$, and it points $\arctan(0.56/0.60) = 43^\circ$ below the $+x$ axis.
 :::
 
@@ -61,7 +60,6 @@ $$
 
 The charge $q$ and the constant $k$ cancel, so the answer does not depend on the third charge. Take the square root of both sides: $\sqrt{q_1}\,(d - x) = \sqrt{q_2}\,x$, so
 
-<!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$
 x = \frac{d}{1 + \sqrt{q_2/q_1}}.
 $$ {#eq:chg-line-equilibrium}

@@ -78,10 +78,8 @@ A force-time record of the kick of @ex:kick-impulse, one sample each $\qty{0.5}{
 When a force changes the direction of motion, the impulse points along the change of momentum, which can differ from both velocities. Draw the momenta before and after from one point; the impulse is the arrow from the tip of the first to the tip of the second.
 
 ::: example ex:bat-impulse (A ball off a bat)
-<!-- phb:allow N001 the momentum is a vector in components, and phb reads only one number -->
 A baseball of mass $\qty{0.145}{kg}$ arrives horizontally at $\qty{40}{m/s}$ and leaves the bat at $\qty{45}{m/s}$, back toward the pitcher and $30^\circ$ above the horizontal. Take $x$ toward the pitcher and $y$ up. Before the hit, $\mathbf{p}_1 = (-\qty{5.80}{kg m/s}, 0)$. After it,
 $$ \mathbf{p}_2 = m v_2\,(\cos 30^\circ, \sin 30^\circ). $$
-<!-- phb:allow N001 the momentum and the impulse are vectors in components, and phb reads only one number -->
 With $m v_2 = (\qty{0.145}{kg})(\qty{45}{m/s}) = \qty{6.53}{kg m/s}$, this is $\mathbf{p}_2 = (\qty{5.65}{kg m/s}, \qty{3.26}{kg m/s})$. The impulse of the bat is $\mathbf{J} = \mathbf{p}_2 - \mathbf{p}_1 = (\qty{11.45}{N s}, \qty{3.26}{N s})$. Its size is $\sqrt{11.45^2 + 3.26^2}\,\mathrm{N\,s} = \qty{11.9}{N s}$, and it points $\arctan(3.26/11.45) = 15.9^\circ$ above the horizontal. The bat touches the ball for about $\qty{1}{ms}$, so the average force is about $\qty{12}{kN}$, the weight of a small car.
 :::
 

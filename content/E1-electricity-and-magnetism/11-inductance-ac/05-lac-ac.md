@@ -35,7 +35,6 @@ The reactance $X_L = \omega L$ of a coil of $\qty{10}{mH}$ and $X_C = 1/(\omega 
 ## Phasors
 
 A signal $A\cos(\omega t + \varphi)$ has two numbers, the amplitude $A$ and the phase $\varphi$, since all the signals of a circuit share the frequency of the source. A complex number holds two numbers too. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16),
-<!-- phb:allow U002 i is the imaginary unit -->
 $$ A\cos(\omega t + \varphi) = \mathrm{Re}\left[A e^{i\varphi}\,e^{i\omega t}\right] . $$ {#eq:lac-phasor}
 The complex number $Ae^{i\varphi}$ is the **phasor** of the signal. Draw it as an arrow of length $A$ at the angle $\varphi$, and let the arrow turn at the rate $\omega$: its shadow on the real axis is the signal, @fig:lac-phasors (a). We write the phasor of a current as $\hat{I}$ and of a voltage as $\hat{V}$.
 
@@ -62,7 +61,6 @@ Put a resistor, a coil and a capacitor in series with an alternating source, @fi
 ::: derivation der:lac-driven (The current of a driven RLC circuit)
 The loop rule of @eq:lac-rlc-ode gets the voltage of the source on the right:
 $$ L\frac{\mathrm{d}^2q}{\mathrm{d}t^2} + R\frac{\mathrm{d}q}{\mathrm{d}t} + \frac{q}{C} = V_0\cos(\omega t) . $$ {#eq:lac-driven-ode}
-<!-- phb:allow U002 i is the imaginary unit -->
 Look for a steady solution at the frequency of the source, $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$. Each derivative multiplies the phasor by $i\omega$, and the source has the phasor $V_0$, so $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. The current is $\hat{I} = i\omega\hat{q}$. Divide by $i\omega$:
 $$ \hat{I} = \frac{V_0}{Z} , \qquad Z = R + i\omega L + \frac{1}{i\omega C} = R + i\left(\omega L - \frac{1}{\omega C}\right) . $$ {#eq:lac-z-series}
 This is the sum of the three impedances of @eq:lac-impedances, as the rule for parts in series says. Write $X = \omega L - 1/(\omega C)$. The size and the angle of $Z$ are

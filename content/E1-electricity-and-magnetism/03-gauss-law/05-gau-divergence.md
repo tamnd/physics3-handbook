@@ -28,7 +28,6 @@ The definition does not depend on the shape of the small surface. A box with its
 ::: derivation der:gau-div-cartesian (The divergence in Cartesian coordinates)
 Take a small box with one corner at $(x, y, z)$ and edges $\mathrm{d}x$, $\mathrm{d}y$ and $\mathrm{d}z$, @fig:gau-div-box. The two faces normal to the $x$ axis have the area $\mathrm{d}y\,\mathrm{d}z$. On the face at $x + \mathrm{d}x$ the outward normal is $+\hat{\mathbf{x}}$, and the flux is $+E_x(x + \mathrm{d}x)\,\mathrm{d}y\,\mathrm{d}z$. On the face at $x$ the outward normal is $-\hat{\mathbf{x}}$, and the flux is $-E_x(x)\,\mathrm{d}y\,\mathrm{d}z$. For a small $\mathrm{d}x$ the sum of the two is
 $$ \bigl(E_x(x + \mathrm{d}x) - E_x(x)\bigr)\,\mathrm{d}y\,\mathrm{d}z = \frac{\partial E_x}{\partial x}\,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z . $$
-<!-- phb:allow U003 V is a volume here, not the potential of Chapter 4 -->
 The faces normal to $y$ and to $z$ give $(\partial E_y/\partial y)\,\mathrm{d}V$ and $(\partial E_z/\partial z)\,\mathrm{d}V$, with $\mathrm{d}V = \mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$. Add the three pairs and divide by $\mathrm{d}V$:
 $$ \nabla\cdot\mathbf{E} = \frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z} . $$ {#eq:gau-div-cartesian}
 The field also changes a little across each face. This adds terms of the size $\mathrm{d}V$ times a small length, and they go to zero in the limit.
@@ -46,7 +45,6 @@ Now take a large region $V$ with the closed surface $S$, and cut it into many sm
 
 ::: theorem thm:gau-div-theorem (The divergence theorem) {lean="none: physics3-lean does not state the divergence theorem on a box yet; it is asked for"}
 For a region $V$ with the closed surface $S$, and a field $\mathbf{E}$ whose derivatives are continuous in $V$,
-<!-- phb:allow U003 V is a volume here, not the potential of Chapter 4 -->
 $$ \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \int_V \nabla\cdot\mathbf{E}\,\mathrm{d}V . $$ {#eq:gau-div-theorem}
 :::
 

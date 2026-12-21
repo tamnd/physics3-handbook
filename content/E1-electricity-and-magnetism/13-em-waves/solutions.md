@@ -76,12 +76,10 @@ By @eq:emw-c-f-lambda: (a) $\lambda = c/f = \const{c}/(\qty{1.0e6}{Hz}) = \qty{3
 :::
 
 ::: answer exr:emw-b-from-e
-<!-- phb:allow U008 a frequency of 3.00e8 Hz, not the speed of light -->
 (a) Along $-x$. (b) $\lambda = \qty{1.00}{m}$, $f = \qty{3.00e8}{Hz}$. (c) $\mathbf{B} = -(\qty{2.0e-8}{T})\,\hat{\mathbf{z}}\cos(kx + \omega t)$.
 :::
 
 ::: solution exr:emw-b-from-e
-<!-- phb:allow U008 a frequency of 3.00e8 Hz, not the speed of light -->
 (a) The phase $kx + \omega t$ stays constant when $x$ falls as $t$ grows, so the wave moves along $-x$. (b) $\lambda = 2\pi/k = \qty{1.00}{m}$ and $f = c/\lambda = \qty{3.00e8}{Hz}$. (c) By @eq:emw-b0, $\mathbf{B}_0 = \hat{\mathbf{k}}\times\mathbf{E}_0/c$ with $\hat{\mathbf{k}} = -\hat{\mathbf{x}}$ and $\mathbf{E}_0 = (\qty{6.0}{V/m})\,\hat{\mathbf{y}}$. Since $-\hat{\mathbf{x}}\times\hat{\mathbf{y}} = -\hat{\mathbf{z}}$, $\mathbf{B}_0 = -(\qty{2.0e-8}{T})\,\hat{\mathbf{z}}$, and $\mathbf{B}$ has the same phase as $\mathbf{E}$.
 :::
 

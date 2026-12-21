@@ -1,7 +1,7 @@
 ---
 title: Từ chuỗi hạt đến sợi dây
 source: content/M2-oscillations-and-waves/06-wave-equation/01-weq-continuum.md
-source_hash: "2f28ecac"
+source_hash: "8c74eb62"
 translator: agent:m1ch10
 reviewed_by: ""
 ---

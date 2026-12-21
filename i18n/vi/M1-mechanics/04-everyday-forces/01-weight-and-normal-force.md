@@ -1,7 +1,7 @@
 ---
 title: Trọng lượng và phản lực pháp tuyến
 source: content/M1-mechanics/04-everyday-forces/01-weight-and-normal-force.md
-source_hash: "ac71c143"
+source_hash: "ba429fc9"
 translator: agent:m1ch04
 reviewed_by: ""
 ---

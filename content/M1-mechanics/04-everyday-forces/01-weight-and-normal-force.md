@@ -14,7 +14,6 @@ $$ \mathbf{F}_g = m\mathbf{g}. $$
 It points down, toward the centre of the Earth, and its size is $F_g = mg$. Its unit is the newton.
 :::
 
-<!-- phb:allow U008 9.81 N is the weight of the bag of 1.0 kg, not the constant g -->
 Weight is a force, and mass is not. A bag of sugar of mass 1.0 kg has a weight of $\qty{1.0}{kg} \times \const{g} = \qty{9.81}{N}$. On the Moon its mass is still 1.0 kg, but its weight is about one sixth as large, because the Moon pulls less than the Earth. In everyday speech "weight" often means mass, as on a label that says "weight 1 kg". In this book weight is always a force, in newtons.
 
 The weight acts on every part of the body. In a free-body diagram we draw it as one arrow from the centre of the body. Chapter 5 shows that this is correct for the motion of the centre of mass. Chapter 8 shows that it is also correct for the torque, when $\mathbf{g}$ is the same at every point of the body.
@@ -38,11 +37,9 @@ How does a table know how hard to push? The table is not rigid. Under the book i
 So the normal force has no formula of its own. It is a [constraint force]{.idx}: it takes the value that keeps the body from moving into the surface. You find it from Newton's second law, after you know the motion. @fig:normal-adjusts shows three cases for a book of mass 1.0 kg. The book is at rest each time, so the net force is zero, and the normal force changes from case to case.
 
 ::: figure fig:normal-adjusts {fig=m1-04-normal-adjusts width=1.0}
-<!-- phb:allow U008 9.81 N is the weight of the book of 1.0 kg, not the constant g -->
 The normal force on a book of 1.0 kg at rest on a table, drawn to scale. (a) No other force: $F_N = F_g = \qty{9.81}{N}$. (b) A hand presses down with 5.0 N: $F_N = \qty{14.81}{N}$. (c) A string pulls up with 5.0 N: $F_N = \qty{4.81}{N}$. The weight is the same each time.
 :::
 
-<!-- phb:allow U008 9.81 N is the weight of the book of 1.0 kg, not the constant g -->
 If the string of @fig:normal-adjusts pulls up with more than 9.81 N, the equation gives a negative $F_N$. A surface cannot pull, so the book leaves the table instead. The same test tells you when a car leaves the road at the top of a hill, and when a cart leaves the track at the top of a loop (Section 4.7).
 
 ::: pitfall

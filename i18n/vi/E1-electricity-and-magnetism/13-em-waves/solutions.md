@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/13-em-waves/solutions.md
-source_hash: "49b7e98c"
+source_hash: "03148da2"
 translator: agent:e1ch13
 reviewed_by: ""
 ---

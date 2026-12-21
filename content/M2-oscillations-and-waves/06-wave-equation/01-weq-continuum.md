@@ -23,7 +23,6 @@ Beaded strings with 8, 16 and 48 beads on the same length, with the same total m
 Let the displacements of the beads lie on a smooth curve $y(x)$ at one time, so that $y_j = y(ja)$. The right side of @eq:weq-chain contains the [second difference]{.idx} $y_{j+1} - 2y_j + y_{j-1}$ of three neighbouring beads. M1 Chapter 1 met the same combination in time: the second difference of three positions, divided by $\Delta t^2$, gives the acceleration (@eq:second-difference). Here the step is in space. The [Taylor series]{.idx} of $y$ about $x = ja$ gives
 $$ y(x \pm a) = y(x) \pm a\,y'(x) + \frac{a^2}{2}\,y''(x) \pm \frac{a^3}{6}\,y'''(x) + \frac{a^4}{24}\,y''''(x) \pm \dots $$
 Add the two series and subtract $2y(x)$. The odd terms cancel, and
-<!-- phb:allow U003 the primes are derivatives with respect to x, so y'' is in 1/m and y'''' in 1/m^3 -->
 $$ y_{j+1} - 2y_j + y_{j-1} = a^2\,y''(x) + \frac{a^4}{12}\,y''''(x) + \dots $$ {#eq:weq-second-difference}
 For a small spacing the first term is far larger than the rest. So the second difference is $a^2$ times the second derivative, which measures how the curve bends.
 

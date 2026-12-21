@@ -60,7 +60,6 @@ $$ \frac{\partial u}{\partial t} = \varepsilon_0\,\mathbf{E}\cdot\frac{\partial\
 For any two smooth fields, $\nabla\cdot(\mathbf{E}\times\mathbf{B}) = \mathbf{B}\cdot(\nabla\times\mathbf{E}) - \mathbf{E}\cdot(\nabla\times\mathbf{B})$ (math3:N2, Chapter 15). So
 $$ \frac{\partial u}{\partial t} + \nabla\cdot\mathbf{S} = -\mathbf{J}\cdot\mathbf{E} . $$ {#eq:emw-poynting-theorem}
 Integrate over a region $V$ with the closed surface $\partial V$, and use the divergence theorem (@sec:gau-divergence):
-<!-- phb:allow U003 J is the current density and u the energy per volume -->
 $$ -\frac{\mathrm{d}}{\mathrm{d}t}\int_V u\,\mathrm{d}V = \oint_{\partial V}\mathbf{S}\cdot\mathrm{d}\mathbf{A} + \int_V \mathbf{J}\cdot\mathbf{E}\,\mathrm{d}V . $$ {#eq:emw-poynting-integral}
 :::
 

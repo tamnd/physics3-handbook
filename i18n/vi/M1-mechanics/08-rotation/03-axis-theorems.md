@@ -1,7 +1,7 @@
 ---
 title: Các định lí về trục quay
 source: content/M1-mechanics/08-rotation/03-axis-theorems.md
-source_hash: "18a1879a"
+source_hash: "9e46592a"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

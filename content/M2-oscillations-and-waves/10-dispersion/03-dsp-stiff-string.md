@@ -76,10 +76,8 @@ Stulov gives the wire data of a grand piano [@stulov2008, Table 1]. The string o
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = 7.2 \times 10^{-4}. $$
 By @eq:dsp-overtone-ratio, overtone 2 is sharp by the ratio $1.00108$, which is $1.9$ cents, and overtone 8 by the ratio $1.0224$, which is 38 cents. That is more than a third of a semitone.
 
-<!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
 [Young]{.idx key="Young, Robert W."} measured the plain steel strings of six pianos [@young1952]. At middle C (C4), he found the second mode about 1.2 cents sharp of the mode of a string without stiffness. In @eq:dsp-overtones this is $865.6\,B\,n^2 = 1.2$ cents with $n = 2$, so $B = 3.47 \times 10^{-4}$ for C4. Above middle C, he found that the inharmonicity doubles every eight semitones. A4 is nine semitones above C4, so his rule gives $B = 3.47 \times 10^{-4} \times 2^{9/8} = 7.6 \times 10^{-4}$.
 
-<!-- phb:allow N002 B here is the value of Young's measured rule or of the A5 string, not the B of the wire data of C4 -->
 *Check.* The wire data give $7.2 \times 10^{-4}$, and the measured rule gives $7.6 \times 10^{-4}$: they agree to about 5 percent. The tension also agrees with the data: $F_\mathrm{T} = \mu(2Lf_1)^2$ with $\mu = \rho\pi d^2/4$ gives $\qty{688}{N}$. The A5 string of the same piano ($L = \qty{0.2083}{m}$, $d = \qty{0.900}{mm}$, $F_\mathrm{T} = \qty{672}{N}$) gives $B = 2.2 \times 10^{-3}$, and Young's rule, $3.47 \times 10^{-4} \times 2^{21/8}$ for the 21 semitones above C4, gives $2.1 \times 10^{-3}$. The two agree to about 2 percent.
 :::
 
