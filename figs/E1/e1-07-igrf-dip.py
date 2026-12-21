@@ -1,7 +1,7 @@
 """E1, Chapter 7, fig:mag-igrf-dip. The dip angle of IGRF-14 at 14 cities against the magnetic latitude, and the dip
 of the field of a dipole at the centre of the Earth.
 
-The data are data/E1/igrf-site/extract/sites.csv: the dip angle I of the model field IGRF-14 at the ground on
+The data are data/E1/igrf-site/extract/sites.csv: the dip angle delta of the model field IGRF-14 at the ground on
 1 January 2026, and the magnetic latitude lat_m of each city, its latitude measured from the equator of the dipole
 part of the same model (the dipole axis meets the north half of the Earth at 80.83 N, 72.6 W). A dipole at the centre
 gives Z = 2 B0 sin(lat_m) and H = B0 cos(lat_m), so tan I = 2 tan(lat_m): the curve. The cities lie near it, but up to
@@ -48,7 +48,7 @@ ALT = ("A graph of the dip angle, from minus 90 to plus 90 degrees, against the 
 @figure("e1-07-igrf-dip", size=(WIDE * 0.75, 2.8), alt=ALT)
 def igrf_dip(c):
     f = ph.Frame(c, (-60, 75), (-90, 90), box=(0, 0, 4.4, 2.6))
-    f.axes(r"\lambda_\mathrm{m}\;(^\circ)", r"I\;(^\circ)", xticks=[-60, -30, 0, 30, 60],
+    f.axes(r"\lambda_\mathrm{m}\;(^\circ)", r"\delta\;(^\circ)", xticks=[-60, -30, 0, 30, 60],
            yticks=[-90, -45, 0, 45, 90], grid=True, xat=-90)
     f.curve(lambda x: float(dipole_dip(x)), color="muted", dash="dashed")
     c.text(f(40, 50), "dipole", pos="below right", size="footnotesize", color="muted")

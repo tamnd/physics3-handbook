@@ -2141,6 +2141,7 @@
   dim: L^2 I
   unit: A m^2
   home: E1/08-sources-of-field
+  chapters: [E1/07-magnetic-field]
 - symbol: n
   name: number of turns on each metre of a solenoid
   dim: L^-1
@@ -2333,6 +2334,16 @@
   dim: L T^-1
   unit: m/s
   home: E1/07-magnetic-field
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: E1/07-magnetic-field
+- symbol: b
+  name: side of a rectangular loop
+  dim: L
+  unit: m
+  home: E1/07-magnetic-field
 - symbol: \omega
   name: over-relaxation factor
   dim: 1
@@ -2429,6 +2440,7 @@
   dim: M L^2 T^-1
   unit: kg m^2/s
   home: E1/09-magnetism-in-matter
+  chapters: [E1/07-magnetic-field]
 
 
 # E1 Electricity and Magnetism, chapter 11
@@ -2734,7 +2746,7 @@
   dim: L
   unit: m
   home: E1/07-magnetic-field
-- symbol: t
+- symbol: h
   name: thickness of a strip
   dim: L
   unit: m
@@ -2749,7 +2761,12 @@
   dim: M T^-2 I^-1
   unit: T
   home: E1/07-magnetic-field
-- symbol: s
+- symbol: \delta
+  name: dip angle of the magnetic field of the Earth
+  dim: 1
+  unit: rad
+  home: E1/07-magnetic-field
+- symbol: S_\mathrm{H}
   name: sensitivity of a Hall sensor
   dim: L^2 T^-1
   unit: V/T

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/07-magnetic-field/solutions.md
-source_hash: "cd58de4b"
+source_hash: "7a720616"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:mag-hall
 1. Lực từ tác dụng lên các hạt tải điện đổi chiều, nên chúng tập trung ở mép kia, và điện áp Hall đổi dấu.
 2. Dòng điện do các điện tích dương mang, hoặc xử sự như thể vậy: đó là các lỗ trống, như trong một chất bán dẫn loại p hoặc trong nhôm.
-3. $V_\mathrm{H} = IB/(nqt)$ lớn khi $n$ và $t$ nhỏ. Một lớp mỏng chất bán dẫn có số hạt tải điện ít hơn đồng một triệu lần, nên điện áp của nó đủ lớn để đọc được. Một miếng đồng dày chỉ cho vài microvôn hoặc ít hơn.
+3. $V_\mathrm{H} = IB/(nqh)$ lớn khi $n$ và $h$ nhỏ. Một lớp mỏng chất bán dẫn có số hạt tải điện ít hơn đồng một triệu lần, nên điện áp của nó đủ lớn để đọc được. Một miếng đồng dày chỉ cho vài microvôn hoặc ít hơn.
 :::
 
 ## Bài tập
@@ -357,7 +357,7 @@ Diện tích là $A = \qty{1.2e-2}{m} \times \qty{1.8e-2}{m} = \qty{2.16e-4}{m^2
 ::: solution exr:mag-hall-data
 (a) Phép khớp một đường thẳng bằng phương pháp bình phương tối thiểu cho hệ số góc $\qty{-62.6(2)}{mV/T}$ và tung độ gốc $\qty{0.31(5)}{mV}$.
 
-(b) Điện áp Hall có dấu của các hạt tải điện, nên chúng mang điện âm: germani này là loại n. Theo @eq:mag-hall-voltage, hệ số góc là $k = V_\mathrm{H}/B = I/(nqt)$, nên $n = I/(|k|\,et) = \qty{0.0100}{A}/(\qty{0.0626}{V/T} \times \const[4]{e} \times \qty{1.0e-3}{m}) = \qty{1.0e21}{m^-3}$.
+(b) Điện áp Hall có dấu của các hạt tải điện, nên chúng mang điện âm: germani này là loại n. Theo @eq:mag-hall-voltage, hệ số góc là $k = V_\mathrm{H}/B = I/(nqh)$, nên $n = I/(|k|\,eh) = \qty{0.0100}{A}/(\qty{0.0626}{V/T} \times \const[4]{e} \times \qty{1.0e-3}{m}) = \qty{1.0e21}{m^-3}$.
 
 (c) Dòng điện tạo ra một điện áp dọc theo dải theo định luật Ohm. Nếu một tiếp điểm nằm lệch lên trước tiếp điểm kia một chút dọc theo dải, vôn kế đo được một phần nhỏ của điện áp này. Phần đó phụ thuộc vào dòng điện và vị trí của các tiếp điểm, chứ không phụ thuộc vào $B$, nên nó dịch toàn bộ đường thẳng đi cùng một lượng. Khi từ trường đổi chiều, điện áp Hall đổi dấu nhưng phần này thì không. Một nửa hiệu của hai số đọc là điện áp Hall, không còn phần này.
 :::
@@ -399,9 +399,9 @@ Phương trình thứ hai trừ phương trình thứ ba cho $-1088.64 = 67.2Q$,
 :::
 
 ::: solution exr:mag-igrf-dip
-(a) $\tan I = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
+(a) $\tan\delta = Z/H = 2B_\mathrm{e}\sin\lambda_\mathrm{m}/(B_\mathrm{e}\cos\lambda_\mathrm{m}) = 2\tan\lambda_\mathrm{m}$.
 
-(b) Hà Nội: $\lambda_\mathrm{m} = 11.73^\circ$, nên $\tan I = 2 \times 0.2076 = 0.415$ và $I = 22.6^\circ$, so với $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan I = 2 \times 1.337 = 2.67$ và $I = 69.5^\circ$, so với $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan I = 2 \times (-0.0757) = -0.151$ và $I = -8.6^\circ$, so với $-22.5^\circ$.
+(b) Hà Nội: $\lambda_\mathrm{m} = 11.73^\circ$, nên $\tan\delta = 2 \times 0.2076 = 0.415$ và $\delta = 22.6^\circ$, so với $31.9^\circ$. London: $\lambda_\mathrm{m} = 53.16^\circ$, $\tan\delta = 2 \times 1.337 = 2.67$ và $\delta = 69.5^\circ$, so với $66.5^\circ$. Nairobi: $\lambda_\mathrm{m} = -4.33^\circ$, $\tan\delta = 2 \times (-0.0757) = -0.151$ và $\delta = -8.6^\circ$, so với $-22.5^\circ$.
 
 (c) Độ chênh lệch ở cả 14 thành phố có trong @fig:mag-igrf-dip. Độ chênh lệch lớn nhất là ở Nairobi, $13.9^\circ$, và ở Sao Paulo và Cape Town độ chênh lệch vào khoảng $12^\circ$. Lưỡng cực cho đúng dấu và độ lớn gần đúng của góc từ khuynh ở mọi nơi, nên từ trường của Trái Đất chủ yếu là từ trường của một lưỡng cực. Nhưng những độ chênh lệch cỡ $10^\circ$ cho thấy nó còn có những phần khác, có quy mô nhỏ hơn, do dòng chảy trong lõi Trái Đất. Ở Nam Đại Tây Dương, từ trường cũng yếu một cách bất thường: Sao Paulo có $B$ nhỏ nhất trong bảng, $\qty{22.8}{\mu T}$.
 :::

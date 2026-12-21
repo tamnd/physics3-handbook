@@ -12,8 +12,8 @@ title: Summary
 - A flat loop with the current $I$ and the area $A$ has the magnetic dipole moment $\mathbf{m} = IA\,\hat{\mathbf{n}}$, with $\hat{\mathbf{n}}$ by the right-hand rule; a coil of $N$ turns has $N$ times this. In a uniform field the loop feels the torque $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$ and has the energy $U = -\mathbf{m}\cdot\mathbf{B}$. The torque turns $\mathbf{m}$ toward $\mathbf{B}$, and the moment along the field is the stable position.
 - A motor reverses its current every half turn with a commutator, so the torque keeps one sign. A moving coil meter balances the torque $NIAB$ in a radial field against a spring, so its angle is proportional to the current.
 - An electron on an orbit is a small loop. Its moment and its angular momentum have the fixed ratio $m/L = e/(2m_\mathrm{e})$.
-- In a strip with a current across a field, the carriers are pushed to one edge, and the Hall voltage $V_\mathrm{H} = IB/(nqt)$ appears across the strip. Its sign gives the sign of the carriers, and its size gives their number $n$ per unit volume. Hall sensors, as in many phones, measure $\mathbf{B}$ this way.
-- The field of the Earth has a horizontal part $H$, which turns a compass, and a downward part $Z$. Its dip angle $I$ is given by $\tan I = Z/H$. A phone measures $H$ from the circle of its readings as it turns flat, and $Z$ from its readings screen up and screen down; the centre of the circle is the offset of the sensor.
+- In a strip with a current across a field, the carriers are pushed to one edge, and the Hall voltage $V_\mathrm{H} = IB/(nqh)$ appears across the strip. Its sign gives the sign of the carriers, and its size gives their number $n$ per unit volume. Hall sensors, as in many phones, measure $\mathbf{B}$ this way.
+- The field of the Earth has a horizontal part $H$, which turns a compass, and a downward part $Z$. Its dip angle $\delta$ is given by $\tan\delta = Z/H$. A phone measures $H$ from the circle of its readings as it turns flat, and $Z$ from its readings screen up and screen down; the centre of the circle is the offset of the sensor.
 - The magnetic force does no work, also on a wire in a motor: the energy comes from the source of the current. A magnet does not push on a charge at rest. The magnetic north pole of the Earth is a south pole of its magnet.
 
 ## Symbols
@@ -43,11 +43,12 @@ title: Summary
 | $V_\mathrm{H}$ | the Hall voltage | @sec:mag-hall |
 | $E_\mathrm{H}$ | the Hall field across a strip | @sec:mag-hall |
 | $w$ | the width of a strip | @sec:mag-hall |
-| $t$ | the thickness of a strip | @sec:mag-hall |
+| $h$ | the thickness of a strip | @sec:mag-hall |
 | $n$ | the number of charge carriers per unit volume | @sec:mag-hall |
 | $v_\mathrm{d}$ | the drift speed of the charge carriers | @sec:mag-hall |
-| $s$ | the sensitivity of a Hall sensor | @sec:mag-earth-lab |
+| $S_\mathrm{H}$ | the sensitivity of a Hall sensor | @sec:mag-earth-lab |
 | $H$ | the horizontal part of the field of the Earth | @sec:mag-earth-lab |
 | $Z$ | the downward part of the field of the Earth | @sec:mag-earth-lab |
+| $\delta$ | the dip angle of the field of the Earth | @sec:mag-earth-lab |
 | $\mathbf{B}_0$ | the offset of the magnetic sensor of a phone | @sec:mag-earth-lab |
 | $\lambda_\mathrm{m}$ | the magnetic latitude | @sec:mag-earth-lab |

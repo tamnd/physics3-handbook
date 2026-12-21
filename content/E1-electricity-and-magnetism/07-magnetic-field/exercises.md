@@ -127,7 +127,7 @@ In the lab, the points $(B_x, B_y)$ lie on a circle with the centre $(a, b)$ and
 :::
 
 ::: exercise exr:mag-igrf-dip {level=2 kind=data}
-A dipole at the centre of the Earth gives, at the magnetic latitude $\lambda_\mathrm{m}$, the horizontal part $H = B_\mathrm{e}\cos\lambda_\mathrm{m}$ and the downward part $Z = 2B_\mathrm{e}\sin\lambda_\mathrm{m}$, where $B_\mathrm{e}$ is the field at the magnetic equator (Chapter 8 shows this). (a) Show that the dip of the field of a dipole is given by $\tan I = 2\tan\lambda_\mathrm{m}$. (b) Use the table `data/E1/igrf-site/extract/sites.csv`. For Hanoi, London and Nairobi, compute the dip of the dipole from the column `lat_m_deg` and compare it with the dip $I$ of the model in the column `I_deg`. (c) At which of the 14 cities is the difference largest? What does this tell you about the field of the Earth?
+A dipole at the centre of the Earth gives, at the magnetic latitude $\lambda_\mathrm{m}$, the horizontal part $H = B_\mathrm{e}\cos\lambda_\mathrm{m}$ and the downward part $Z = 2B_\mathrm{e}\sin\lambda_\mathrm{m}$, where $B_\mathrm{e}$ is the field at the magnetic equator (Chapter 8 shows this). (a) Show that the dip of the field of a dipole is given by $\tan\delta = 2\tan\lambda_\mathrm{m}$. (b) Use the table `data/E1/igrf-site/extract/sites.csv`. For Hanoi, London and Nairobi, compute the dip of the dipole from the column `lat_m_deg` and compare it with the dip $\delta$ of the model in the column `I_deg`. (c) At which of the 14 cities is the difference largest? What does this tell you about the field of the Earth?
 :::
 
 ::: exercise exr:mag-declination {level=2 kind=context}

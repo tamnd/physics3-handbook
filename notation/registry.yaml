@@ -270,12 +270,13 @@ symbols:
   - latex: 't'
     meaning: time
     volume: E1
-    local:
-      - scope: E1/07-magnetic-field
-        meaning: the thickness of a strip
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
+    volume: E1
+  - latex: 'S_\mathrm{H}'
+    macro: 'S_\mathrm{H}'
+    meaning: the sensitivity of a Hall sensor
     volume: E1
   - latex: 'H'
     meaning: the horizontal part of the field of the Earth
@@ -578,8 +579,6 @@ symbols:
     local:
       - scope: M2
         meaning: a root of the characteristic equation of an oscillator
-      - scope: E1/07-magnetic-field
-        meaning: the sensitivity of a Hall sensor
       - scope: M2/06-wave-equation
         meaning: the displacement of a coil along a spring
       - scope: E1/13-em-waves
@@ -800,6 +799,8 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      - scope: E1/07-magnetic-field
+        meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
   - latex: '\langle P\rangle'
@@ -904,6 +905,8 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      - scope: E1/07-magnetic-field
+        meaning: the thickness of a strip
       - scope: F3/02-series
         meaning: the step of a finite difference
       - scope: F3/03-integrals

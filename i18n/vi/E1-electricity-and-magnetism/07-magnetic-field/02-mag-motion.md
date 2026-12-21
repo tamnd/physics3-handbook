@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/02-mag-motion.md
-source_hash: "de0df24f"
+source_hash: "e592a3f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -120,7 +120,7 @@ Một proton trong các trường vuông góc nhau, được tính bằng `sims/
 :::
 
 ::: simulation sim:mag-cyclotron (Một điện tích trong các trường đều, bằng phương pháp Boris) {sim=cyclotron}
-Chương trình `sims/E1/cyclotron` di chuyển một điện tích trong các trường đều $\mathbf{E}$ và $\mathbf{B}$ bằng phương pháp Boris, phương pháp chuẩn của các chương trình mô phỏng plasma. Mỗi bước cho một nửa cú hích điện, quay vận tốc quanh $\mathbf{B}$, cho nửa còn lại của cú hích, rồi di chuyển điện tích. Phép quay không làm thay đổi tốc độ, nên khi không có điện trường, tốc độ không đổi đến sai số làm tròn với mọi bước. Với một proton có tốc độ $\qty{1e6}{m/s}$ vuông góc với $B = \qty{1}{T}$, tốc độ thay đổi ít hơn $3 \times 10^{-15}$ lần chính nó, và chương trình đo được bán kính $r = mv/(qB) = \qty{10.44}{mm}$ của @eq:mag-radius và chu kỳ $T = \qty{65.59}{ns}$ của @eq:mag-period, nên $f_\mathrm{c} = \qty{15.25}{MHz}$. Với $\qty{2e5}{m/s}$ dọc theo $\mathbf{B}$, quỹ đạo là một đường xoắn ốc có bước xoắn $d = \qty{13.12}{mm}$ (@eq:mag-pitch). Một electron trong $\qty{1}{T}$ có $f_\mathrm{c} = \qty{27.99}{GHz}$. Bước $h$ làm đường tròn lớn hơn theo thừa số $\sqrt{1 + (\omega_\mathrm{c} h/2)^2}$: với 1000 bước trong mỗi vòng, bán kính lớn hơn $5 \times 10^{-6}$ lần chính nó và chu kỳ dài hơn $3 \times 10^{-6}$ lần. Trong các trường vuông góc nhau, sự trôi $E/B$ không có sai số. Thay đổi từ trường bằng cờ `-b`, điện trường bằng `-e`, tốc độ bằng `-v`, và hạt bằng `-electron`. @exr:mag-boris yêu cầu bạn viết một chương trình loại này.
+Chương trình `sims/E1/cyclotron` di chuyển một điện tích trong các trường đều $\mathbf{E}$ và $\mathbf{B}$ bằng phương pháp Boris, phương pháp chuẩn của các chương trình mô phỏng plasma. Mỗi bước cho một nửa cú hích điện, quay vận tốc quanh $\mathbf{B}$, cho nửa còn lại của cú hích, rồi di chuyển điện tích. Phép quay không làm thay đổi tốc độ, nên khi không có điện trường, tốc độ không đổi đến sai số làm tròn với mọi bước. Với một proton có tốc độ $\qty{1e6}{m/s}$ vuông góc với $B = \qty{1}{T}$, tốc độ thay đổi ít hơn $3 \times 10^{-15}$ lần chính nó, và chương trình đo được bán kính $r = mv/(qB) = \qty{10.44}{mm}$ của @eq:mag-radius và chu kỳ $T = \qty{65.59}{ns}$ của @eq:mag-period, nên $f_\mathrm{c} = \qty{15.25}{MHz}$. Với $\qty{2e5}{m/s}$ dọc theo $\mathbf{B}$, quỹ đạo là một đường xoắn ốc có bước xoắn $d = \qty{13.12}{mm}$ (@eq:mag-pitch). Một electron trong $\qty{1}{T}$ có $f_\mathrm{c} = \qty{27.99}{GHz}$. Bước thời gian $\Delta t$ làm đường tròn lớn hơn theo thừa số $\sqrt{1 + (\omega_\mathrm{c}\,\Delta t/2)^2}$: với 1000 bước trong mỗi vòng, bán kính lớn hơn $5 \times 10^{-6}$ lần chính nó và chu kỳ dài hơn $3 \times 10^{-6}$ lần. Trong các trường vuông góc nhau, sự trôi $E/B$ không có sai số. Thay đổi từ trường bằng cờ `-b`, điện trường bằng `-e`, tốc độ bằng `-v`, và hạt bằng `-electron`. @exr:mag-boris yêu cầu bạn viết một chương trình loại này.
 :::
 
 ## Khối phổ kế

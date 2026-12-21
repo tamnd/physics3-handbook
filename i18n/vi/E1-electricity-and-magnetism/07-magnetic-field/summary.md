@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E1-electricity-and-magnetism/07-magnetic-field/summary.md
-source_hash: "8cc4ed08"
+source_hash: "2aacf592"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,8 @@ reviewed_by: ""
 - Một vòng dây phẳng có dòng điện $I$ và diện tích $A$ có mômen lưỡng cực từ $\mathbf{m} = IA\,\hat{\mathbf{n}}$, với $\hat{\mathbf{n}}$ theo quy tắc bàn tay phải; một cuộn dây có $N$ vòng có mômen gấp $N$ lần. Trong một từ trường đều, vòng dây chịu mômen lực $\boldsymbol{\tau} = \mathbf{m}\times\mathbf{B}$ và có năng lượng $U = -\mathbf{m}\cdot\mathbf{B}$. Mômen lực quay $\mathbf{m}$ về phía $\mathbf{B}$, và vị trí mômen cùng chiều với từ trường là vị trí bền.
 - Một động cơ điện đổi chiều dòng điện sau mỗi nửa vòng quay nhờ một bộ góp, nên mômen lực giữ một dấu. Một điện kế khung quay cân bằng mômen lực $NIAB$ trong một từ trường xuyên tâm với mômen lực của một lò xo, nên góc quay của nó tỉ lệ với cường độ dòng điện.
 - Một electron trên một quỹ đạo là một vòng dòng điện nhỏ. Mômen từ và mômen động lượng của nó có tỉ số không đổi $m/L = e/(2m_\mathrm{e})$.
-- Trong một dải có dòng điện chạy vuông góc với một từ trường, các hạt tải điện bị đẩy về một mép, và điện áp Hall $V_\mathrm{H} = IB/(nqt)$ xuất hiện giữa hai mép của dải. Dấu của nó cho biết dấu của các hạt tải điện, và độ lớn của nó cho biết số hạt tải điện $n$ trong một đơn vị thể tích. Các cảm biến Hall, như trong nhiều chiếc điện thoại, đo $\mathbf{B}$ theo cách này.
-- Từ trường của Trái Đất có một phần nằm ngang $H$, làm quay la bàn, và một phần hướng xuống $Z$. Góc từ khuynh $I$ của nó cho bởi $\tan I = Z/H$. Một chiếc điện thoại đo $H$ từ đường tròn của các số đo khi nó nằm phẳng và quay, và đo $Z$ từ các số đo khi màn hình hướng lên và khi màn hình hướng xuống; tâm của đường tròn là độ lệch của cảm biến.
+- Trong một dải có dòng điện chạy vuông góc với một từ trường, các hạt tải điện bị đẩy về một mép, và điện áp Hall $V_\mathrm{H} = IB/(nqh)$ xuất hiện giữa hai mép của dải. Dấu của nó cho biết dấu của các hạt tải điện, và độ lớn của nó cho biết số hạt tải điện $n$ trong một đơn vị thể tích. Các cảm biến Hall, như trong nhiều chiếc điện thoại, đo $\mathbf{B}$ theo cách này.
+- Từ trường của Trái Đất có một phần nằm ngang $H$, làm quay la bàn, và một phần hướng xuống $Z$. Góc từ khuynh $\delta$ của nó cho bởi $\tan\delta = Z/H$. Một chiếc điện thoại đo $H$ từ đường tròn của các số đo khi nó nằm phẳng và quay, và đo $Z$ từ các số đo khi màn hình hướng lên và khi màn hình hướng xuống; tâm của đường tròn là độ lệch của cảm biến.
 - Lực từ không sinh công, kể cả khi tác dụng lên một dây dẫn trong động cơ: năng lượng đến từ nguồn của dòng điện. Một nam châm không đẩy một điện tích đứng yên. Cực bắc từ của Trái Đất là một cực nam của nam châm Trái Đất.
 
 ## Kí hiệu
@@ -47,11 +47,12 @@ reviewed_by: ""
 | $V_\mathrm{H}$ | điện áp Hall | @sec:mag-hall |
 | $E_\mathrm{H}$ | điện trường Hall giữa hai mép của một dải | @sec:mag-hall |
 | $w$ | bề rộng của một dải | @sec:mag-hall |
-| $t$ | bề dày của một dải | @sec:mag-hall |
+| $h$ | bề dày của một dải | @sec:mag-hall |
 | $n$ | số hạt tải điện trong một đơn vị thể tích | @sec:mag-hall |
 | $v_\mathrm{d}$ | tốc độ trôi của các hạt tải điện | @sec:mag-hall |
-| $s$ | độ nhạy của một cảm biến Hall | @sec:mag-earth-lab |
+| $S_\mathrm{H}$ | độ nhạy của một cảm biến Hall | @sec:mag-earth-lab |
 | $H$ | phần nằm ngang của từ trường Trái Đất | @sec:mag-earth-lab |
 | $Z$ | phần hướng xuống của từ trường Trái Đất | @sec:mag-earth-lab |
+| $\delta$ | góc từ khuynh của từ trường Trái Đất | @sec:mag-earth-lab |
 | $\mathbf{B}_0$ | độ lệch của cảm biến từ trường của một chiếc điện thoại | @sec:mag-earth-lab |
 | $\lambda_\mathrm{m}$ | vĩ độ từ | @sec:mag-earth-lab |

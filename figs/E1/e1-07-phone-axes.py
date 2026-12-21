@@ -2,8 +2,8 @@
 
 (a) The phone seen from the front: x to the right along the screen, y up along the screen, z out of the screen (a
 dot in a circle). (b) The field of the Earth at a place in the north half, seen from the west, so that north is to
-the right: B points north and down at the dip angle I below the horizontal, with the horizontal part H and the
-downward part Z, tan I = Z/H. The angle drawn is the dip at Hanoi, 31.9 degrees (data/E1/igrf-site).
+the right: B points north and down at the dip angle delta below the horizontal, with the horizontal part H and the
+downward part Z, tan delta = Z/H. The angle drawn is the dip at Hanoi, 31.9 degrees (data/E1/igrf-site).
 """
 
 import math
@@ -21,7 +21,7 @@ assert abs(math.degrees(math.atan2(-Bv[1], Bv[0])) - 31.86) < 1e-9
 ALT = ("Two panels. The first shows a phone from the front, with three axes drawn from the middle of its screen: x "
        "to the right, y up toward the top of the phone, and z out of the screen, shown by a dot in a circle. The "
        "second is a side view, seen from the west, with a horizontal line. An arrow B points to the "
-       "right, north, and down at the angle I below the horizontal. Dashed lines show its horizontal part H toward "
+       "right, north, and down at the dip angle below the horizontal. Dashed lines show its horizontal part H toward "
        "the north and its downward part Z.")
 
 
@@ -43,7 +43,7 @@ def phone_axes(a, b):
     b.segment(o + (Bv[0], 0), o + Bv, color="ink", width=style.CTRL, dash="dashed")
     b.label(o + (Bv[0] / 2, 0), "H", pos="above")
     b.label(o + (Bv[0], Bv[1] / 2), "Z", pos="right")
-    b.angle(o, o + Bv, o + (1, 0), label="I", r=22)
+    b.angle(o, o + Bv, o + (1, 0), label=r"\delta", r=22)
     b.text((2.4, 0.35), "north", pos="center", size="footnotesize")
     b.text((-0.1, 0.35), "south", pos="center", size="footnotesize")
     b.caption = "the field, seen from the west"

@@ -347,6 +347,7 @@ radius of a coil: bán kính của cuộn dây
 number of charge carriers per volume: số hạt tải điện trong một đơn vị thể tích
 area of the cross-section of a wire: tiết diện của dây dẫn
 drift speed of the charge carriers: tốc độ trôi của hạt tải điện
+side of a rectangular loop: cạnh của một vòng dây hình chữ nhật
 over-relaxation factor: hệ số hồi phục quá mức
 dielectric constant: hằng số điện môi
 polarization density, the dipole moment per volume: vectơ phân cực điện môi, mômen lưỡng cực trên một đơn vị thể tích
@@ -404,4 +405,5 @@ width of a strip: bề rộng của một dải
 thickness of a strip: bề dày của một dải
 horizontal part of the magnetic field of the Earth: phần nằm ngang của từ trường Trái Đất
 downward part of the magnetic field of the Earth: phần hướng xuống của từ trường Trái Đất
+dip angle of the magnetic field of the Earth: góc từ khuynh của từ trường Trái Đất
 sensitivity of a Hall sensor: độ nhạy của một cảm biến Hall
