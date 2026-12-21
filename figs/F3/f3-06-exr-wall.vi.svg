@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.7pt" height="122.42pt" viewBox="0 0 255.7 122.42">
 <!-- figure f3-06-exr-wall from figs/F3/f3-06-exr-wall.py, function wall; fig:dvc-exr-wall -->
-<metadata id="m3-figure">{"name": "f3-06-exr-wall", "source": "figs/F3/f3-06-exr-wall.py", "function": "wall", "labels": ["fig:dvc-exr-wall"], "sha256": "54cc4bdc0522c89288b1cbf706bd56c86011938f4afcb327b4169101af06b827", "alt": "The flow of water spreading along a floor, drawn as a hatched line at the bottom. Curved lines of the flow, shaped like hyperbolas, come down from above and turn outward along the floor to the left and to the right, with arrows; the vertical line in the middle comes straight down. A small coloured square of water high on the right side is drawn again later, lower and farther out, as a wide flat rectangle of the same area."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-exr-wall", "source": "figs/F3/f3-06-exr-wall.py", "function": "wall", "labels": ["fig:dvc-exr-wall"], "sha256": "a739d7ead965d68ce5689f7730e80715b3edbb28ac7acd5ba41de43843ad2f35", "alt": "The flow of water spreading along a floor, drawn as a hatched line at the bottom. Curved lines of the flow, shaped like hyperbolas, come down from above and turn outward along the floor to the left and to the right, with arrows; the vertical line in the middle comes straight down. A small coloured square of water high on the right side is drawn again later, lower and farther out, as a wide flat rectangle of the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

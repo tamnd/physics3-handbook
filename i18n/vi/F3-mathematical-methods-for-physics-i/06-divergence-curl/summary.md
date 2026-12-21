@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/06-divergence-curl/summary.md
-source_hash: "268965ff"
+source_hash: "ca7107e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,8 @@ reviewed_by: ""
 - Các trường của vật lí có nguồn ở nơi vật lí đặt chúng. Trường hấp dẫn có $\nabla \cdot \mathbf{g} = -4\pi G\rho$ và không có rôta; với một Trái Đất đều nó cho \qty{-4.619e-6}{s^{-2}} và khối lượng riêng trung bình \qty{5508}{kg/m^3}. Trường của một dây dẫn có $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ bên trong và rôta bằng không bên ngoài; \qty{10}{A} trong một dây bán kính \qty{1.0}{mm} cho \qty{4.00}{T/m}. Mọi từ trường đều có $\nabla \cdot \mathbf{B} = 0$, và trường của một nam châm không có nguồn tại các cực của nó.
 - Hai cách nối tiếp các đạo hàm cho số không với mọi trường có đạo hàm cấp hai liên tục: $\nabla \times \nabla f = \mathbf{0}$ và $\nabla \cdot (\nabla \times \mathbf{A}) = 0$. Một lực có rôta không thể đến từ một thế năng; một lực không có rôta đến từ một thế năng trong một miền mà mọi vòng kín có thể co lại về một điểm. Divergence của một gradient là toán tử Laplace $\nabla^2 f$, so sánh một giá trị với trung bình của các điểm lân cận: $\bar f - f \approx h^2\,\nabla^2 f/4$ trong mặt phẳng. Tại đỉnh của ngọn đồi tròn của Chương 5 nó là \qty{-3.000e-3}{m^{-1}}.
 - Trên một lưới, sai phân trung tâm của bốn điểm lân cận cho divergence và rôta, với sai số giảm theo bình phương của bước và lớn khi một cấu trúc chỉ trải qua vài điểm. Trên bản đồ OSCAR của dòng Gulf Stream ngày 2 tháng 7 năm 2012, một xoáy có độ xoáy tương đối khoảng \qty{3.3e-5}{s^{-1}}, số Rossby 0,38, và quay một vòng trong 4,4 ngày; divergence của bản đồ nhỏ hơn rôta của nó 32 lần.
+- Một chiếc điện thoại đo trường của một nam châm trên một lưới gồm hai lớp cách nhau \qty{2.0}{cm}. Trong các số đọc mô phỏng của bài thực hành, mỗi số hạng trong ba số hạng của divergence lớn tới \qty{29}{\mu T/cm}. Chúng triệt tiêu nhau, còn lại nhiều nhất 13 phần trăm của số hạng lớn nhất, \qty{-2.0(14)}{\mu T/cm} tại $(12, 0)$, nằm trong sai số của các số đọc và của lưới. Sai số của lưới tăng theo $h^2$ và sai số của các số đọc tăng theo $1/h$, nên bước tốt nhất cân bằng hai sai số này.
+- Rôta của một dòng chảy trong mặt phẳng có hai phần, độ cong của các đường dòng và sự thay đổi của tốc độ theo phương ngang qua chúng, $(\nabla \times \mathbf{v})_z = v/R - \partial v/\partial n$. Các đường dòng cong có thể không có rôta, như trong dòng xoáy, và các đường dòng thẳng có thể có rôta, như trong dòng trượt. Một trường có thể có divergence hoặc rôta tại nơi nó bằng không.
 
 ## Kí hiệu
 
@@ -34,3 +36,4 @@ reviewed_by: ""
 | $\zeta$ | độ xoáy tương đối, rôta thẳng đứng của một dòng chảy | @sec:dvc-grids |
 | $f$ | hai lần thành phần thẳng đứng của sự quay của Trái Đất, $2\Omega\sin\varphi$ | @sec:dvc-grids |
 | $w$ | dòng chảy hướng lên | @sec:dvc-grids |
+| $R$ | bán kính của chỗ uốn của một đường dòng | @sec:dvc-misconceptions |

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/06-divergence-curl/exercises.md
-source_hash: "ec0d90d7"
+source_hash: "a6edb91c"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,4 +86,26 @@ Bốn trạm khí tượng của @exr:dvc-grid-wind quanh một thị trấn, v�
 
 ::: exercise exr:dvc-ocean-ring {level=3 kind=data}
 Trong bộ dữ liệu `ocean-currents`, tìm bốn điểm lân cận của điểm lưới tại $40{,}3333^\circ$ vĩ bắc và $62{,}0000^\circ$ kinh tây, ở phía bắc dòng Gulf Stream. (a) Đọc $v_\mathrm{E}$, $v_\mathrm{W}$, $u_\mathrm{N}$ và $u_\mathrm{S}$, và ước lượng độ xoáy tương đối với các bước của lưới tại vĩ độ đó. (b) Nước quay theo chiều nào? (c) Tìm số Rossby và chu kì quay của nước. (d) So sánh với xoáy của @ex:dvc-eddy, ở phía nam dòng chảy.
+:::
+
+## Bài thực hành và các quan niệm sai
+
+::: exercise exr:dvc-lab-layer {level=1 kind=data}
+Một sinh viên chỉ dùng các số đọc của @lab:dvc-magnet-map trong một lớp, và lấy divergence tại $(12, 0)$ là $\partial B_x/\partial x + \partial B_y/\partial y$ theo @eq:dvc-central. (a) Tìm tổng này từ bảng số đọc cho lớp mặt bàn và cho lớp khối kê. (b) Vì sao nó không gần bằng không, trong khi divergence của bài thực hành thì gần? Nó bỏ sót gì?
+:::
+
+::: exercise exr:dvc-lab-earth {level=2 kind=data}
+(a) Một sinh viên quên trừ trường của Trái Đất khỏi các số đọc của @lab:dvc-magnet-map. Cái nào trong các thứ sau thay đổi: các mũi tên của @fig:dvc-lab-field, divergence, rôta? (b) Tại điểm $(14, 0)$ của lớp mặt bàn, điện thoại bị đặt lệch $2{,}0^\circ$ ngược chiều kim đồng hồ, nhìn từ trên xuống. Số đọc của nó trong mặt phẳng, kể cả Trái Đất, lẽ ra là $(B_x; B_y) = (55{,}1; -4{,}6)$ tính bằng \unit{\mu T} khi điện thoại nằm thẳng. Tìm sự thay đổi của hai thành phần, và sự thay đổi của rôta và của divergence tại $(12, 0)$. Sự thay đổi của rôta có lớn hơn độ bất định của nó không?
+:::
+
+::: exercise exr:dvc-lab-step {level=3 kind=estimation}
+Divergence tại $(12, 0)$ trong @lab:dvc-magnet-map có hai sai số. Sai số của lưới là $a h^2$, với $a = \qty{0.368}{\mu T/cm^3}$ lấy từ sai số \qty{1.47}{\mu T/cm} tại $h = \qty{2.0}{cm}$. Sai số do các số đọc là $b/h$, với $b = \sqrt{5/2}\,\sigma$ và $\sigma = \qty{1.73}{\mu T}$. Lấy sai số tổng là $E = \sqrt{a^2 h^4 + b^2/h^2}$. (a) Tìm hai sai số và sai số tổng cho $h = 1{,}0$, $2{,}0$ và \qty{3.0}{cm}. (b) Tìm bước làm $E$ nhỏ nhất, và $E$ tại đó. (c) Phần lớn $\sigma$ đến từ việc đặt điện thoại. Nếu đặt tốt hơn làm $\sigma$ giảm một nửa, bước tốt nhất và sai số tổng nhỏ nhất sẽ là bao nhiêu?
+:::
+
+::: exercise exr:dvc-misc-zero {level=1 kind=computation}
+Mỗi trường dưới đây bằng không ở nơi được nêu. Tìm divergence và rôta của nó ở đó. (a) $\mathbf{v} = b\,x\,\hat{\mathbf{x}}$, với $b = \qty{0.40}{s^{-1}}$, trên mặt phẳng $x = 0$. (b) $\mathbf{v} = \Omega\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$, với $\Omega = \qty{0.20}{rad/s}$, trên trục $z$. (c) $\mathbf{v} = a\,(x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} - 2z\,\hat{\mathbf{z}})$, với $a = \qty{0.30}{s^{-1}}$, tại gốc tọa độ. Mỗi trường hợp trả lời quan niệm sai nào?
+:::
+
+::: exercise exr:dvc-two-parts {level=2 kind=derivation}
+Một dòng chảy đi ngược chiều kim đồng hồ trên các đường tròn quanh trục $z$ với tốc độ $v = c\,r^p$, trong đó $c > 0$ và $p$ là các hằng số. (a) Dùng @eq:dvc-two-parts để tìm rôta của nó. (b) Với $p$ nào thì rôta bằng không ở ngoài trục, và đó là dòng chảy nào của @sec:dvc-examples? (c) Tìm rôta với $p = 1$, và so sánh với @ex:dvc-rigid. (d) Với $p = 2$, tìm hai phần tại bán kính $r$. Phần nào lớn hơn?
 :::

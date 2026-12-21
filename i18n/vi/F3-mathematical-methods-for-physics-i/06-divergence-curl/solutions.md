@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/06-divergence-curl/solutions.md
-source_hash: "ce9ee3be"
+source_hash: "054318ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -252,4 +252,48 @@ và $\zeta = \qty{-2.0252e-5}{s^{-1}} - \qty{9.272e-6}{s^{-1}} = \qty{-2.952e-5}
 (c) $f = 2\Omega\sin\varphi = 2(\qty{7.2921e-5}{rad/s})(0{,}6472) = \qty{9.439e-5}{s^{-1}}$, nên $\zeta/f = -0{,}313$. Nước quay với $|\zeta|/2 = \qty{1.476e-5}{rad/s}$, mỗi vòng mất \qty{4.26e5}{s}, hay 4,93 ngày.
 
 (d) Vành xoáy này quay ngược chiều với xoáy ở phía nam dòng chảy, với tốc độ tương tự: $|\zeta|$ là \qty{2.95e-5}{s^{-1}} ở đây và \qty{3.31e-5}{s^{-1}} ở đó, và cả hai số Rossby đều gần một phần ba. Cả hai giá trị đều đến từ một lưới chỉ có vài ô ngang qua mỗi cấu trúc, nên cả hai đều là cận dưới của sự quay của các lõi.
+:::
+
+::: answer exr:dvc-lab-layer
+(a) \qty{-9.8}{\mu T/cm} ở lớp mặt bàn và \qty{-8.0}{\mu T/cm} ở lớp khối kê. (b) Nó bỏ sót $\partial B_z/\partial z = \qty{6.90}{\mu T/cm}$.
+:::
+
+::: solution exr:dvc-lab-layer
+(a) Ở lớp mặt bàn, $\partial B_x/\partial x \approx (36{,}7 - 105{,}7)/(\qty{4.0}{cm}) = \qty{-17.25}{\mu T/cm}$ và $\partial B_y/\partial y \approx (15{,}8 + 14{,}1)/(\qty{4.0}{cm}) = \qty{7.475}{\mu T/cm}$, với tổng \qty{-9.775}{\mu T/cm}. Ở lớp khối kê, $(33{,}5 - 89{,}3)/4{,}0 = -13{,}95$ và $(11{,}8 + 11{,}9)/4{,}0 = 5{,}925$, với tổng \qty{-8.025}{\mu T/cm}. (b) Trường của nam châm không phải là một trường trong mặt phẳng: các đường yếu đi dọc theo $x$ cũng loe ra dọc theo $z$, phía trên và phía dưới mặt phẳng của nam châm. Tổng trong mặt phẳng bỏ sót $\partial B_z/\partial z$, mà hai lớp cho là \qty{6.90}{\mu T/cm}. Có nó, divergence là $(-9{,}775 - 8{,}025)/2 + 6{,}90 = \qty{-2.00}{\mu T/cm}$, nằm trong các sai số so với không và so với sai số của lưới. Một bản đồ trong một lớp không thể kiểm tra $\nabla \cdot \mathbf{B} = 0$; nó cần một lớp thứ hai.
+:::
+
+::: answer exr:dvc-lab-earth
+(a) Chỉ có các mũi tên thay đổi. (b) $\Delta B_x = \qty{-0.19}{\mu T}$ và $\Delta B_y = \qty{-1.92}{\mu T}$; rôta thay đổi \qty{-0.24}{\mu T/cm}, nhỏ hơn độ bất định \qty{0.61}{\mu T/cm} của nó, và divergence thay đổi \qty{-0.02}{\mu T/cm}.
+:::
+
+::: solution exr:dvc-lab-earth
+(a) Trường của Trái Đất như nhau tại mọi điểm của lưới, nên nó cộng cùng một lượng vào mỗi số đọc và biến mất khỏi mọi hiệu trong @eq:dvc-central: divergence và rôta không thay đổi. Các mũi tên thì thay đổi, vì khi đó mỗi mũi tên là tổng của trường nam châm và trường Trái Đất, \qty{19.4}{\mu T} trong mặt phẳng. (b) Theo các trục xoay ngược chiều kim đồng hồ một góc $\alpha$, các thành phần là $B_x' = B_x\cos\alpha + B_y\sin\alpha$ và $B_y' = -B_x\sin\alpha + B_y\cos\alpha$. Với $\cos 2{,}0^\circ = 0{,}99939$ và $\sin 2{,}0^\circ = 0{,}034899$, $B_x' = 55{,}066 - 0{,}161 = \qty{54.906}{\mu T}$ và $B_y' = -1{,}923 - 4{,}597 = \qty{-6.520}{\mu T}$: các thay đổi là \qty{-0.19}{\mu T} và \qty{-1.92}{\mu T}. Trường Trái Đất được trừ đi đã đo khi điện thoại nằm thẳng, nên các thay đổi này còn lại trong số đọc. Số đọc tại $(14, 0)$ là điểm lân cận E của $(12, 0)$. Trong rôta của lớp mặt bàn, nó đi vào dưới dạng $B_{y,\mathrm{E}}/(\qty{4.0}{cm})$, một thay đổi \qty{-0.480}{\mu T/cm}, và rôta của bài thực hành là trung bình của hai lớp, nên nó thay đổi \qty{-0.240}{\mu T/cm}, từ 0,76 xuống \qty{0.52}{\mu T/cm}. Giá trị này nhỏ hơn $\sigma_\mathrm{curl} = \qty{0.61}{\mu T/cm}$: một số đọc bị xoay sẽ không lộ ra. Trong divergence, thay đổi của $B_x$ đi vào là $-0{,}194/4{,}0/2 = \qty{-0.024}{\mu T/cm}$. Một góc xoay của điện thoại chủ yếu làm dịch thành phần vuông góc với trường, nên tác động lên rôta nhiều hơn lên divergence.
+:::
+
+::: answer exr:dvc-lab-step
+(a) Tại \qty{1.0}{cm}: 0,37; 2,73; \qty{2.75}{\mu T/cm}; tại \qty{2.0}{cm}: 1,47; 1,36; \qty{2.01}{\mu T/cm}; tại \qty{3.0}{cm}: 3,31; 0,91; \qty{3.43}{\mu T/cm}. (b) $h = \qty{1.74}{cm}$, $E = \qty{1.92}{\mu T/cm}$. (c) $h = \qty{1.38}{cm}$, $E = \qty{1.21}{\mu T/cm}$.
+:::
+
+::: hint exr:dvc-lab-step
+Cho đạo hàm của $E^2 = a^2h^4 + b^2/h^2$ theo $h$ bằng không. Tại bước tốt nhất, số hạng thứ nhất bằng một nửa số hạng thứ hai.
+:::
+
+::: solution exr:dvc-lab-step
+(a) Với $b = \sqrt{2{,}5}\times\qty{1.73}{\mu T} = \qty{2.73}{\mu T}$: tại $h = \qty{1.0}{cm}$, $ah^2 = 0{,}37$ và $b/h = 2{,}73$, nên $E = \qty{2.75}{\mu T/cm}$; tại \qty{2.0}{cm}, $1{,}47$ và $1{,}36$, nên $E = \qty{2.01}{\mu T/cm}$; tại \qty{3.0}{cm}, $3{,}31$ và $0{,}91$, nên $E = \qty{3.43}{\mu T/cm}$. (b) $\mathrm{d}E^2/\mathrm{d}h = 4a^2h^3 - 2b^2/h^3 = 0$ cho $h^6 = b^2/(2a^2) = 7{,}45/0{,}271 = 27{,}5$ tính bằng $\unit{cm^6}$, nên $h = \qty{1.74}{cm}$. Tại đó $ah^2 = 1{,}11$ và $b/h = 1{,}57$, và $E = \qty{1.92}{\mu T/cm}$. Bước của bài thực hành, \qty{2.0}{cm}, gần với bước tốt nhất, và chỉ cho nhiều hơn 4 phần trăm; một bước \qty{1.0}{cm} sẽ tệ hơn, vì nhiễu của các số đọc sẽ tăng nhiều hơn mức sai số của lưới giảm. (c) Giảm $\sigma$ một nửa thì $b$ giảm một nửa và $h^6$ chia cho 4, nên $h = \qty{1.74}{cm}/4^{1/6} = \qty{1.38}{cm}$. Tại bước tốt nhất $a^2h^4 = b^2/(2h^2)$, nên $E = \sqrt{3/2}\,b/h$, và $E$ giảm theo thừa số $0{,}5 \times 4^{1/6} = 0{,}630$ xuống \qty{1.21}{\mu T/cm}. Một giá giữ điện thoại, hay trung bình của nhiều lần đặt, có tác dụng hơn mọi cách chọn bước.
+:::
+
+::: answer exr:dvc-misc-zero
+(a) Divergence \qty{0.40}{s^{-1}}, rôta bằng không. (b) Divergence bằng không, rôta \qty{0.40}{s^{-1}} dọc theo $z$. (c) Cả hai bằng không.
+:::
+
+::: solution exr:dvc-misc-zero
+(a) $\nabla \cdot \mathbf{v} = \partial(bx)/\partial x = b = \qty{0.40}{s^{-1}}$ tại mọi điểm, kể cả mặt phẳng $x = 0$, nơi dòng chảy bằng không; rôta bằng không, vì $v_x$ chỉ phụ thuộc vào $x$. Trường hợp này trả lời quan niệm "divergence bằng không ở nơi trường bằng không": dòng chảy loe ra từ mặt phẳng về cả hai phía. (b) Divergence là $0 + 0 = 0$, và theo @eq:dvc-curl-z rôta là $\Omega + \Omega = 2\Omega = \qty{0.40}{s^{-1}}$ dọc theo $z$, kể cả trên trục, nơi dòng chảy bằng không: cùng quan niệm sai đó, cho rôta. (c) $\nabla \cdot \mathbf{v} = a + a - 2a = 0$, và mỗi thành phần chỉ phụ thuộc vào tọa độ của chính nó, nên rôta bằng không. Dòng chảy đi vào dọc theo $z$ và đi ra dọc theo $x$ và $y$; dọc theo trục $z$ nó yếu dần về phía gốc tọa độ mà vẫn không có divergence, điều này trả lời quan niệm "một trường yếu dần thì có divergence âm".
+:::
+
+::: answer exr:dvc-two-parts
+(a) $(1 + p)\,c\,r^{p - 1}$ dọc theo $z$. (b) $p = -1$, dòng xoáy. (c) $2c$, chuyển động quay như vật rắn với $\Omega = c$. (d) $v/R = c\,r$ và $-\partial v/\partial n = 2c\,r$: sự thay đổi của tốc độ gấp đôi độ cong.
+:::
+
+::: solution exr:dvc-two-parts
+(a) Các đường là những đường tròn cong về bên trái với $R = r$, nên $v/R = c\,r^{p - 1}$. Khoảng cách $n$ về bên trái hướng về phía trục, nên $\partial v/\partial n = -\mathrm{d}v/\mathrm{d}r = -p\,c\,r^{p - 1}$. Theo @eq:dvc-two-parts, rôta là $c\,r^{p - 1} + p\,c\,r^{p - 1} = (1 + p)\,c\,r^{p - 1}$. (b) Nó bằng không với $p = -1$, tốc độ $c/r$ của dòng xoáy @eq:dvc-vortex với $\Gamma = 2\pi c$: hai phần triệt tiêu nhau. (c) Với $p = 1$, tốc độ là $c\,r$, một chuyển động quay như vật rắn với $\Omega = c$, và rôta là $2c$, như @ex:dvc-rigid đã tìm từ các thành phần: hai phần bằng nhau. (d) Với $p = 2$, $v/R = c\,r$ và $-\partial v/\partial n = 2c\,r$, và rôta là $3c\,r$. Kiểm tra bằng @eq:dvc-curl-z: $v_x = -c\,r\,y$ và $v_y = c\,r\,x$ với $r = \sqrt{x^2 + y^2}$, nên $\partial v_y/\partial x = c\,(r + x^2/r)$ và $\partial v_x/\partial y = -c\,(r + y^2/r)$, và rôta là $c\,(2r + r) = 3c\,r$.
 :::

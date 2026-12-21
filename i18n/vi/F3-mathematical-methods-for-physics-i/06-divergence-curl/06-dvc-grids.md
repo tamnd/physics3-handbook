@@ -1,7 +1,7 @@
 ---
 title: Divergence và rôta từ dữ liệu
 source: content/F3-mathematical-methods-for-physics-i/06-divergence-curl/06-dvc-grids.md
-source_hash: "d681f639"
+source_hash: "d5c3ae85"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Theo chuỗi của $\sin$, $\sin(kh)/(kh) = 1 - (kh)^2/6 + \dots$, nên giá tr�
 | Ước lượng$/(Uk)$ | 1,6829 | 1,9177 | 1,9792 | 1,99667 | 1,99917 |
 | Sai số | 16 phần trăm | 4,1 phần trăm | 1,0 phần trăm | 0,17 phần trăm | 0,04 phần trăm |
 
-Giảm bước đi một nửa thì sai số giảm bốn lần (@fig:dvc-grid-error). Để có sai số 1 phần trăm, bước phải bằng một phần tư của $1/k$, tức là một phần hai mươi lăm của kích thước $2\pi/k$ của một cặp ô. Một lưới lấy mẫu một cấu trúc, một xoáy hay một nam châm, với chỉ hai hoặc ba điểm ngang qua nó, cho rôta của nó thấp hơn hàng chục phần trăm, và giá trị ước lượng tăng khi bước co lại. Một lưới đo được có một sai số thứ hai, từ nhiễu trong mỗi giá trị, sai số này tăng khi bước co lại, vì hiệu của hai giá trị có nhiễu được chia cho $2h$. Bước tốt nhất là một sự dung hòa, điều mà bài thực hành của chương này gặp phải với chiếc điện thoại.
+Giảm bước đi một nửa thì sai số giảm bốn lần (@fig:dvc-grid-error). Để có sai số 1 phần trăm, bước phải bằng một phần tư của $1/k$, tức là một phần hai mươi lăm của kích thước $2\pi/k$ của một cặp ô. Một lưới lấy mẫu một cấu trúc, một xoáy hay một nam châm, với chỉ hai hoặc ba điểm ngang qua nó, cho rôta của nó thấp hơn hàng chục phần trăm, và giá trị ước lượng tăng khi bước co lại. Một lưới đo được có một sai số thứ hai, từ nhiễu trong mỗi giá trị, sai số này tăng khi bước co lại, vì hiệu của hai giá trị có nhiễu được chia cho $2h$. Bước tốt nhất là một sự dung hòa, mà @lab:dvc-magnet-map tìm ra cho chiếc điện thoại.
 
 ::: figure fig:dvc-grid-error {fig=f3-06-grid-error width=1 interactive=grid-estimate}
 (a) Trường thử gồm các ô quay, với một lưới bước $h$ và khuôn sai phân tại gốc tọa độ. (b) Sai số của giá trị ước lượng rôta theo bước trên các trục logarit; đường nét đứt là $(kh)^2/6$.

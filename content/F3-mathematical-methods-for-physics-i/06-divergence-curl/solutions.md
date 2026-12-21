@@ -249,3 +249,47 @@ and $\zeta = \qty{-2.0252e-5}{s^{-1}} - \qty{9.272e-6}{s^{-1}} = \qty{-2.952e-5}
 
 (d) This ring turns the other way from the eddy south of the stream, at a similar rate: $|\zeta|$ is \qty{2.95e-5}{s^{-1}} here and \qty{3.31e-5}{s^{-1}} there, and both Rossby numbers are near a third. Both values come from a grid only a few cells across each feature, so both are lower bounds on the turning of the cores.
 :::
+
+::: answer exr:dvc-lab-layer
+(a) \qty{-9.8}{\mu T/cm} in the table layer and \qty{-8.0}{\mu T/cm} in the block layer. (b) It leaves out $\partial B_z/\partial z = \qty{6.90}{\mu T/cm}$.
+:::
+
+::: solution exr:dvc-lab-layer
+(a) In the table layer, $\partial B_x/\partial x \approx (36.7 - 105.7)/(\qty{4.0}{cm}) = \qty{-17.25}{\mu T/cm}$ and $\partial B_y/\partial y \approx (15.8 + 14.1)/(\qty{4.0}{cm}) = \qty{7.475}{\mu T/cm}$, with the sum \qty{-9.775}{\mu T/cm}. In the block layer, $(33.5 - 89.3)/4.0 = -13.95$ and $(11.8 + 11.9)/4.0 = 5.925$, with the sum \qty{-8.025}{\mu T/cm}. (b) The field of the magnet is not a field in a plane: the lines that weaken along $x$ also spread out along $z$, above and below the plane of the magnet. The sum in the plane leaves out $\partial B_z/\partial z$, which the two layers give as \qty{6.90}{\mu T/cm}. With it the divergence is $(-9.775 - 8.025)/2 + 6.90 = \qty{-2.00}{\mu T/cm}$, within the errors of zero and of the grid. A map in one layer cannot test $\nabla \cdot \mathbf{B} = 0$; it needs a second layer.
+:::
+
+::: answer exr:dvc-lab-earth
+(a) Only the arrows change. (b) $\Delta B_x = \qty{-0.19}{\mu T}$ and $\Delta B_y = \qty{-1.92}{\mu T}$; the curl changes by \qty{-0.24}{\mu T/cm}, less than its uncertainty of \qty{0.61}{\mu T/cm}, and the divergence by \qty{-0.02}{\mu T/cm}.
+:::
+
+::: solution exr:dvc-lab-earth
+(a) The field of the Earth is the same at every point of the grid, so it adds the same amount to each reading and drops out of every difference of @eq:dvc-central: the divergence and the curl do not change. The arrows do, since each one is then the sum of the field of the magnet and of the Earth, \qty{19.4}{\mu T} in the plane. (b) In axes turned counterclockwise by $\alpha$, the components are $B_x' = B_x\cos\alpha + B_y\sin\alpha$ and $B_y' = -B_x\sin\alpha + B_y\cos\alpha$. With $\cos 2.0^\circ = 0.99939$ and $\sin 2.0^\circ = 0.034899$, $B_x' = 55.066 - 0.161 = \qty{54.906}{\mu T}$ and $B_y' = -1.923 - 4.597 = \qty{-6.520}{\mu T}$: the changes are \qty{-0.19}{\mu T} and \qty{-1.92}{\mu T}. The Earth taken away was measured with the phone straight, so the changes stay in the reading. The reading at $(14, 0)$ is the E neighbour of $(12, 0)$. In the curl of the table layer it enters as $B_{y,\mathrm{E}}/(\qty{4.0}{cm})$, a change of \qty{-0.480}{\mu T/cm}, and the curl of the lab is the mean of two layers, so it changes by \qty{-0.240}{\mu T/cm}, from 0.76 to \qty{0.52}{\mu T/cm}. This is less than $\sigma_\mathrm{curl} = \qty{0.61}{\mu T/cm}$: one turned reading would not show. In the divergence the change of $B_x$ enters as $-0.194/4.0/2 = \qty{-0.024}{\mu T/cm}$. A turn of the phone moves mostly the component across the field, and so the curl more than the divergence.
+:::
+
+::: answer exr:dvc-lab-step
+(a) At \qty{1.0}{cm}: 0.37, 2.73, \qty{2.75}{\mu T/cm}; at \qty{2.0}{cm}: 1.47, 1.36, \qty{2.01}{\mu T/cm}; at \qty{3.0}{cm}: 3.31, 0.91, \qty{3.43}{\mu T/cm}. (b) $h = \qty{1.74}{cm}$, $E = \qty{1.92}{\mu T/cm}$. (c) $h = \qty{1.38}{cm}$, $E = \qty{1.21}{\mu T/cm}$.
+:::
+
+::: hint exr:dvc-lab-step
+Set the derivative of $E^2 = a^2h^4 + b^2/h^2$ with respect to $h$ to zero. At the best step the first term is half the second.
+:::
+
+::: solution exr:dvc-lab-step
+(a) With $b = \sqrt{2.5}\times\qty{1.73}{\mu T} = \qty{2.73}{\mu T}$: at $h = \qty{1.0}{cm}$, $ah^2 = 0.37$ and $b/h = 2.73$, so $E = \qty{2.75}{\mu T/cm}$; at \qty{2.0}{cm}, $1.47$ and $1.36$, so $E = \qty{2.01}{\mu T/cm}$; at \qty{3.0}{cm}, $3.31$ and $0.91$, so $E = \qty{3.43}{\mu T/cm}$. (b) $\mathrm{d}E^2/\mathrm{d}h = 4a^2h^3 - 2b^2/h^3 = 0$ gives $h^6 = b^2/(2a^2) = 7.45/0.271 = 27.5$ in $\unit{cm^6}$, so $h = \qty{1.74}{cm}$. There $ah^2 = 1.11$ and $b/h = 1.57$, and $E = \qty{1.92}{\mu T/cm}$. The step of the lab, \qty{2.0}{cm}, is close to the best, and gives only 4 percent more; a step of \qty{1.0}{cm} would be worse, because the noise of the readings would grow more than the error of the grid falls. (c) Halving $\sigma$ halves $b$ and divides $h^6$ by 4, so $h = \qty{1.74}{cm}/4^{1/6} = \qty{1.38}{cm}$. At the best step $a^2h^4 = b^2/(2h^2)$, so $E = \sqrt{3/2}\,b/h$, and $E$ falls by the factor $0.5 \times 4^{1/6} = 0.630$ to \qty{1.21}{\mu T/cm}. A template that holds the phone, or the mean of several placings, does more than any choice of step.
+:::
+
+::: answer exr:dvc-misc-zero
+(a) Divergence \qty{0.40}{s^{-1}}, curl zero. (b) Divergence zero, curl \qty{0.40}{s^{-1}} along $z$. (c) Both zero.
+:::
+
+::: solution exr:dvc-misc-zero
+(a) $\nabla \cdot \mathbf{v} = \partial(bx)/\partial x = b = \qty{0.40}{s^{-1}}$ at every point, the plane $x = 0$ included, where the flow is zero; the curl is zero, since $v_x$ depends only on $x$. This answers "the divergence is zero where the field is zero": the flow spreads out from the plane on both sides. (b) The divergence is $0 + 0 = 0$, and by @eq:dvc-curl-z the curl is $\Omega + \Omega = 2\Omega = \qty{0.40}{s^{-1}}$ along $z$, on the axis too, where the flow is zero: the same misconception, for the curl. (c) $\nabla \cdot \mathbf{v} = a + a - 2a = 0$, and every component depends only on its own coordinate, so the curl is zero. The flow comes in along $z$ and leaves along $x$ and $y$; along the $z$ axis it gets weaker toward the origin and still has no divergence, which answers "a field that gets weaker has a negative divergence".
+:::
+
+::: answer exr:dvc-two-parts
+(a) $(1 + p)\,c\,r^{p - 1}$ along $z$. (b) $p = -1$, the vortex. (c) $2c$, the rigid rotation with $\Omega = c$. (d) $v/R = c\,r$ and $-\partial v/\partial n = 2c\,r$: the change of the speed is twice the bend.
+:::
+
+::: solution exr:dvc-two-parts
+(a) The lines are circles that bend to the left with $R = r$, so $v/R = c\,r^{p - 1}$. The distance $n$ to the left points toward the axis, so $\partial v/\partial n = -\mathrm{d}v/\mathrm{d}r = -p\,c\,r^{p - 1}$. By @eq:dvc-two-parts the curl is $c\,r^{p - 1} + p\,c\,r^{p - 1} = (1 + p)\,c\,r^{p - 1}$. (b) It is zero for $p = -1$, the speed $c/r$ of the vortex of @eq:dvc-vortex with $\Gamma = 2\pi c$: the two parts cancel. (c) For $p = 1$ the speed is $c\,r$, a rigid rotation with $\Omega = c$, and the curl is $2c$, as @ex:dvc-rigid found from the components: the two parts are equal. (d) For $p = 2$, $v/R = c\,r$ and $-\partial v/\partial n = 2c\,r$, and the curl is $3c\,r$. Check with @eq:dvc-curl-z: $v_x = -c\,r\,y$ and $v_y = c\,r\,x$ with $r = \sqrt{x^2 + y^2}$, so $\partial v_y/\partial x = c\,(r + x^2/r)$ and $\partial v_x/\partial y = -c\,(r + y^2/r)$, and the curl is $c\,(2r + r) = 3c\,r$.
+:::

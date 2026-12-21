@@ -1,7 +1,7 @@
 title: Divergence and curl
 budget: 28
 concepts: [source-density, circulation-density]
-figures: [f3-06-opening, f3-06-predict, f3-06-box, f3-06-source-sink, f3-06-point-source, f3-06-pump, f3-06-loop, f3-06-right-hand, f3-06-paddle-wheel, f3-06-river, f3-06-five-fields, f3-06-paddles, f3-06-rankine, f3-06-planet, f3-06-wire, f3-06-dipole, f3-06-hill, f3-06-laplacian, f3-06-stencil, f3-06-grid-error, f3-06-ocean, f3-06-eddy, f3-06-exr-wall, f3-06-exr-loop, f3-06-exr-coax, f3-06-exr-grid]
+figures: [f3-06-opening, f3-06-predict, f3-06-box, f3-06-source-sink, f3-06-point-source, f3-06-pump, f3-06-loop, f3-06-right-hand, f3-06-paddle-wheel, f3-06-river, f3-06-five-fields, f3-06-paddles, f3-06-rankine, f3-06-planet, f3-06-wire, f3-06-dipole, f3-06-hill, f3-06-laplacian, f3-06-stencil, f3-06-grid-error, f3-06-ocean, f3-06-eddy, f3-06-exr-wall, f3-06-exr-loop, f3-06-exr-coax, f3-06-exr-grid, f3-06-lab-setup, f3-06-lab-field, f3-06-lab-results, f3-06-misc-two-parts]
 sims: []
 data: [ocean-currents]
-sources: [boas2006, schey2005, feynman1964, purcell2013, griffiths2017, helmholtz1858, maxwell1871, crowe1967, esr2009, bonjean2002]
+sources: [boas2006, schey2005, feynman1964, purcell2013, griffiths2017, helmholtz1858, maxwell1871, crowe1967, esr2009, bonjean2002, staacks2018]

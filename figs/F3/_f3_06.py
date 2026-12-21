@@ -251,3 +251,99 @@ def oscar():
 
 
 EDDY = (36.3333, -62.3333)                 # the centre of the eddy of ex:dvc-eddy
+
+
+# ------------------------------------------------------------------------------------------ the magnet-map lab
+# lab:dvc-magnet-map, simulated readings. A disc magnet with m = 0.50 A m^2 (ex:dvc-dipole) lies on its edge with
+# its north face to +x, centre at the origin. The sensor of the phone is moved over a grid of step 2 cm, x = 8 to
+# 16 cm and y = -4 to 4 cm, in the plane of the centre of the magnet (layer "table", z = 0) and, with the magnet
+# lifted on a block 2.0 cm high, 2.0 cm below its centre (layer "block", z = -2 cm). Each reading is the dipole
+# field plus the field of the Earth, with the phone placed with a random error of 1.0 mm in x and y, turned by a
+# random error of 0.5 degrees about z, and the noise 0.3 uT of the mean of each component; rounded to 0.1 uT. The
+# Earth is the mean of four readings with no magnet, taken away from each reading.
+LAB_K = 1e-7 * 0.50                          # T m^3, mu0 m/(4 pi)
+LAB_H = 2.0                                  # cm, the step of the grid and the height of the block
+LAB_XS = np.array([8.0, 10.0, 12.0, 14.0, 16.0])      # cm
+LAB_YS = np.array([-4.0, -2.0, 0.0, 2.0, 4.0])        # cm
+LAB_Z = {"table": 0.0, "block": -2.0}                 # cm, the sensor below the centre of the magnet
+LAB_EARTH = np.array([18.4, -6.2, -43.7])             # uT, the field of the Earth in the axes of the phone
+LAB_SN, LAB_SP, LAB_SA = 0.3, 0.10, math.radians(0.5)  # uT, cm, rad
+
+
+def lab_dipole(x, y, z):
+    """The field of the magnet in uT at (x, y, z) in cm, by eq:dvc-dipole with the moment along x."""
+    x, y, z = x / 100, y / 100, z / 100
+    r2 = x * x + y * y + z * z
+    r5 = r2 * r2 * math.sqrt(r2)
+    return 1e6 * LAB_K * np.array([3 * x * x - r2, 3 * x * y, 3 * x * z]) / r5
+
+
+def magnet_lab(noise: bool = True):
+    """The readings of the lab with the Earth taken away, {layer: B[j, i, component]} in uT (rounded to 0.1 uT),
+    and the measured Earth. With noise=False, the exact dipole field at the grid points (not rounded)."""
+    if not noise:
+        return {L: np.array([[lab_dipole(x, y, z) for x in LAB_XS] for y in LAB_YS]) for L, z in LAB_Z.items()}, \
+            LAB_EARTH.copy()
+    rng = np.random.default_rng(6)
+
+    def turn(b, a):
+        c, s = math.cos(a), math.sin(a)
+        return np.array([c * b[0] + s * b[1], -s * b[0] + c * b[1], b[2]])
+
+    def read(x, y, z, magnet=True):
+        dx, dy = rng.normal(0, LAB_SP, 2)
+        a = rng.normal(0, LAB_SA)
+        b = (lab_dipole(x + dx, y + dy, z) if magnet else 0) + LAB_EARTH
+        return np.round(turn(b, a) + rng.normal(0, LAB_SN, 3), 1)
+
+    raw = {L: np.array([[read(x, y, z) for x in LAB_XS] for y in LAB_YS]) for L, z in LAB_Z.items()}
+    earth = np.round(np.mean([read(0, 0, 0, magnet=False) for _ in range(4)], axis=0), 1)
+    return {L: np.round(raw[L] - earth, 1) for L in raw}, earth
+
+
+def lab_estimates(G, h: float = LAB_H):
+    """The three terms, the divergence and the curl (z) at the mid height z = -1 cm, at the 3 x 3 inner points
+    [j, i] (y = -2, 0, 2; x = 10, 12, 14), in uT/cm: each in-plane term the mean of the two layers, dBz/dz from the
+    two layers, and the curl the mean of the two layers."""
+    T, B_ = G["table"], G["block"]
+
+    def dx(g, c):
+        return (g[1:-1, 2:, c] - g[1:-1, :-2, c]) / (2 * h)
+
+    def dy(g, c):
+        return (g[2:, 1:-1, c] - g[:-2, 1:-1, c]) / (2 * h)
+
+    dxx = (dx(T, 0) + dx(B_, 0)) / 2
+    dyy = (dy(T, 1) + dy(B_, 1)) / 2
+    dzz = (T[1:-1, 1:-1, 2] - B_[1:-1, 1:-1, 2]) / h
+    curl = (dx(T, 1) - dy(T, 0) + dx(B_, 1) - dy(B_, 0)) / 2
+    return dxx, dyy, dzz, dxx + dyy + dzz, curl
+
+
+def lab_sigma(G, h: float = LAB_H):
+    """The error of one reading at each inner point, sqrt(0.3^2 + (0.1 cm |dBx/dx|)^2 + (0.0087 |B_h|)^2) in uT, with
+    the noise, the placing to 0.1 cm along the largest gradient, and the turn of the phone by 0.5 degrees about z,
+    which moves the horizontal part B_h of the whole reading, the Earth included (table layer), and
+    the errors of the divergence, sqrt(5/2) sigma/h (eight readings with the factor 1/(4h) and two with 1/h), and of
+    the curl, sigma/(sqrt(2) h) (eight readings with the factor 1/(4h)), in uT/cm."""
+    dxx = lab_estimates(G, h)[0]
+    b = np.linalg.norm(G["table"][1:-1, 1:-1, :2] + LAB_EARTH[:2], axis=2)
+    s = np.sqrt(LAB_SN**2 + (LAB_SP * dxx) ** 2 + (LAB_SA * b) ** 2)
+    return s, math.sqrt(2.5) * s / h, s / (math.sqrt(2) * h)
+
+
+def lab_model(x: float, y: float, h: float = LAB_H):
+    """The divergence and the curl (z) that the stencil of lab_estimates gives for the exact dipole field at (x, y)
+    in cm, with the step h and the two layers at z = -1 - h/2 and -1 + h/2 cm, in uT/cm: the error of the grid,
+    since the field has no divergence and no curl."""
+    zt, zb = -1 + h / 2, -1 - h / 2
+    f = lab_dipole
+    dxx = sum(f(x + h, y, z)[0] - f(x - h, y, z)[0] for z in (zt, zb)) / (4 * h)
+    dyy = sum(f(x, y + h, z)[1] - f(x, y - h, z)[1] for z in (zt, zb)) / (4 * h)
+    dzz = (f(x, y, zt)[2] - f(x, y, zb)[2]) / h
+    curl = sum(f(x + h, y, z)[1] - f(x - h, y, z)[1] - f(x, y + h, z)[0] + f(x, y - h, z)[0]
+               for z in (zt, zb)) / (4 * h)
+    return dxx + dyy + dzz, curl
+
+
+assert abs(lab_model(12.0, 0.0)[0] + 1.47) < 0.005 and abs(lab_model(12.0, 0.0, 1.0)[0] + 0.376) < 0.0005

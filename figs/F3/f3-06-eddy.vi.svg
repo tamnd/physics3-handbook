@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.58pt" height="201.83pt" viewBox="0 0 162.58 201.83">
 <!-- figure f3-06-eddy from figs/F3/f3-06-eddy.py, function eddy; fig:dvc-eddy -->
-<metadata id="m3-figure">{"name": "f3-06-eddy", "source": "figs/F3/f3-06-eddy.py", "function": "eddy", "labels": ["fig:dvc-eddy"], "sha256": "70967879911a275a2d20e0fbd3dfb996fa4a13c6eb413179df079f884728aaa1", "alt": "A square patch of the ocean grid, seven points by seven, with an arrow of the current at each point. The arrows go round the centre counterclockwise: north on the east side, west on the north side, south on the west side and east on the south side. The four neighbours of the centre, marked E, W, N and S, are drawn as larger dots, and a dashed rectangle goes through the eight points nearest the centre. A scale shows 30 kilometres and an arrow of 0.5 metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-eddy", "source": "figs/F3/f3-06-eddy.py", "function": "eddy", "labels": ["fig:dvc-eddy"], "sha256": "cde717a0e1ebe9e84cc59ee06d4413667df4e594a68f5dc2337c371d522e1e38", "alt": "A square patch of the ocean grid, seven points by seven, with an arrow of the current at each point. The arrows go round the centre counterclockwise: north on the east side, west on the north side, south on the west side and east on the south side. The four neighbours of the centre, marked E, W, N and S, are drawn as larger dots, and a dashed rectangle goes through the eight points nearest the centre. A scale shows 30 kilometres and an arrow of 0.5 metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

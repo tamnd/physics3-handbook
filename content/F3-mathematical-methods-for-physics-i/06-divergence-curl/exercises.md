@@ -83,3 +83,25 @@ The four weather stations of @exr:dvc-grid-wind round a town, with their winds a
 ::: exercise exr:dvc-ocean-ring {level=3 kind=data}
 In the data set `ocean-currents`, find the four neighbours of the grid point at $40.3333^\circ$ north and $62.0000^\circ$ west, north of the Gulf Stream. (a) Read $v_\mathrm{E}$, $v_\mathrm{W}$, $u_\mathrm{N}$ and $u_\mathrm{S}$, and estimate the relative vorticity with the steps of the grid at that latitude. (b) Which way does the water turn? (c) Find the Rossby number and the period of the turning of the water. (d) Compare with the eddy of @ex:dvc-eddy, south of the stream.
 :::
+
+## The lab and the misconceptions
+
+::: exercise exr:dvc-lab-layer {level=1 kind=data}
+A student uses the readings of @lab:dvc-magnet-map in one layer only, and takes the divergence at $(12, 0)$ as $\partial B_x/\partial x + \partial B_y/\partial y$ by @eq:dvc-central. (a) Find this sum from the table of readings for the table layer and for the block layer. (b) Why is it not near zero, while the divergence of the lab is? What does it leave out?
+:::
+
+::: exercise exr:dvc-lab-earth {level=2 kind=data}
+(a) A student forgets to take the field of the Earth away from the readings of @lab:dvc-magnet-map. Which of these change: the arrows of @fig:dvc-lab-field, the divergence, the curl? (b) At the point $(14, 0)$ of the table layer, the phone lay turned by $2.0^\circ$ counterclockwise, seen from above, by mistake. Its reading in the plane, with the Earth, would have been $(B_x, B_y) = (55.1, -4.6)$ in \unit{\mu T} with the phone straight. Find the change of the two components, and the change of the curl and of the divergence at $(12, 0)$. Is the change of the curl larger than its uncertainty?
+:::
+
+::: exercise exr:dvc-lab-step {level=3 kind=estimation}
+The divergence at $(12, 0)$ in @lab:dvc-magnet-map has two errors. The error of the grid is $a h^2$, with $a = \qty{0.368}{\mu T/cm^3}$ from the error of \qty{1.47}{\mu T/cm} at $h = \qty{2.0}{cm}$. The error from the readings is $b/h$, with $b = \sqrt{5/2}\,\sigma$ and $\sigma = \qty{1.73}{\mu T}$. Take the total as $E = \sqrt{a^2 h^4 + b^2/h^2}$. (a) Find the two errors and the total for $h = 1.0$, 2.0 and \qty{3.0}{cm}. (b) Find the step that makes $E$ smallest, and $E$ there. (c) Most of $\sigma$ comes from placing the phone. If better placing halved $\sigma$, what would the best step and the smallest total become?
+:::
+
+::: exercise exr:dvc-misc-zero {level=1 kind=computation}
+Each field below is zero at the place named. Find its divergence and its curl there. (a) $\mathbf{v} = b\,x\,\hat{\mathbf{x}}$, with $b = \qty{0.40}{s^{-1}}$, on the plane $x = 0$. (b) $\mathbf{v} = \Omega\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$, with $\Omega = \qty{0.20}{rad/s}$, on the $z$ axis. (c) $\mathbf{v} = a\,(x\,\hat{\mathbf{x}} + y\,\hat{\mathbf{y}} - 2z\,\hat{\mathbf{z}})$, with $a = \qty{0.30}{s^{-1}}$, at the origin. Which misconception does each case answer?
+:::
+
+::: exercise exr:dvc-two-parts {level=2 kind=derivation}
+A flow goes counterclockwise round circles about the $z$ axis with the speed $v = c\,r^p$, where $c > 0$ and $p$ are constants. (a) Use @eq:dvc-two-parts to find its curl. (b) For which $p$ is the curl zero away from the axis, and which flow of @sec:dvc-examples is that? (c) Find the curl for $p = 1$, and compare it with @ex:dvc-rigid. (d) For $p = 2$, find the two parts at the radius $r$. Which is larger?
+:::

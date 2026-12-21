@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.54pt" height="158.34pt" viewBox="0 0 164.54 158.34">
 <!-- figure f3-06-exr-loop from figs/F3/f3-06-exr-loop.py, function loop; fig:dvc-exr-loop -->
-<metadata id="m3-figure">{"name": "f3-06-exr-loop", "source": "figs/F3/f3-06-exr-loop.py", "function": "loop", "labels": ["fig:dvc-exr-loop"], "sha256": "179a67da315788f60c65ba8cf6d82c65c954912be49db044437b2a16461f963c", "alt": "Arrows of a flow over a square region with the origin at the lower left. Near the origin the arrows are short; along the left side they point to the left, along the bottom they point up, and at the upper right they point up and to the left and are long. A coloured square loop of side L with one corner at the origin has arrows going round it counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-exr-loop", "source": "figs/F3/f3-06-exr-loop.py", "function": "loop", "labels": ["fig:dvc-exr-loop"], "sha256": "0fa836ef287ab8acc4fb32bdfc2c114bfa9be75ff48f2df9bfa4d29372a62d2d", "alt": "Arrows of a flow over a square region with the origin at the lower left. Near the origin the arrows are short; along the left side they point to the left, along the bottom they point up, and at the upper right they point up and to the left and are long. A coloured square loop of side L with one corner at the origin has arrows going round it counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
