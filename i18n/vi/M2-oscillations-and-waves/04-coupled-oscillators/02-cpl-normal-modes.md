@@ -1,7 +1,7 @@
 ---
 title: Các mode chuẩn
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/02-cpl-normal-modes.md
-source_hash: "2ae6823e"
+source_hash: "7555a228"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -100,6 +100,10 @@ Năng lượng của hệ là
 $$ E = \tfrac12 m\dot x_1^2 + \tfrac12 m\dot x_2^2 + \tfrac12 kx_1^2 + \tfrac12 kx_2^2 + \tfrac12 k_\mathrm{c}(x_2 - x_1)^2 . $$
 Từ @eq:cpl-general, $x_1^2 + x_2^2 = \tfrac12(q_1^2 + q_2^2)$, và tương tự $\dot x_1^2 + \dot x_2^2 = \tfrac12(\dot q_1^2 + \dot q_2^2)$. Ngoài ra $(x_2 - x_1)^2 = q_2^2$. Vậy
 $$ E = \underbrace{\tfrac14 m\dot q_1^2 + \tfrac14 kq_1^2}_{E_{q_1}} + \underbrace{\tfrac14 m\dot q_2^2 + \tfrac14 (k + 2k_\mathrm{c})\,q_2^2}_{E_{q_2}} . $$ {#eq:cpl-mode-energy}
+:::
+
+::: lean der:cpl-mode-energy
+Lean kiểm tra @eq:cpl-mode-energy với mọi $m$, $k$ và $k_\mathrm{c}$ thực, mọi vị trí $x_1$ và $x_2$ và mọi vận tốc $\dot x_1$ và $\dot x_2$, với $q_1 = x_1 + x_2$ và $q_2 = x_1 - x_2$. Nó không cần phương trình chuyển động, vì hai vế bằng nhau với mọi giá trị.
 :::
 
 Không có số hạng nào chứa tích $q_1 q_2$. Mỗi phần có dạng năng lượng của một dao động tử, với khối lượng $m/2$ và hằng số lò xo $k/2$ hoặc $(k + 2k_\mathrm{c})/2$. Theo @eq:cpl-normal-equations, mỗi phần không đổi theo thời gian. Vậy năng lượng của mỗi mode giữ không đổi, và không có năng lượng truyền từ mode này sang mode kia. Năng lượng vẫn có thể truyền từ vật này sang vật kia, vì năng lượng của mỗi vật không phải là hằng số. Sự khác biệt này là cốt lõi của @sec:cpl-beats.

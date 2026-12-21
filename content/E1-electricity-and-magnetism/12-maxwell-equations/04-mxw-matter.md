@@ -50,6 +50,10 @@ $$ \nabla\times\left(\frac{\mathbf{B}}{\mu_0} - \mathbf{M}\right) = \mathbf{J}_\
 The field in brackets is $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$, which Chapter 9 introduces. The other two equations contain no charge and no current, so they do not change.
 :::
 
+::: lean der:mxw-matter
+Lean checks this derivation for $\varepsilon_0 \ne 0$ and $\mu_0 \ne 0$, with the divergence, the curl and the time derivative as any linear maps. It takes $\rho = \rho_\mathrm{f} - \nabla\cdot\mathbf{P}$ and $\mathbf{J} = \mathbf{J}_\mathrm{f} + \partial\mathbf{P}/\partial t + \nabla\times\mathbf{M}$. It shows that Gauss's law holds exactly when $\nabla\cdot\mathbf{D} = \rho_\mathrm{f}$, and that the Ampère-Maxwell law holds exactly when $\nabla\times\mathbf{H} = \mathbf{J}_\mathrm{f} + \partial\mathbf{D}/\partial t$. The proof uses only that the three operations are linear.
+:::
+
 In matter the equations of Maxwell read
 $$ \nabla\cdot\mathbf{D} = \rho_\mathrm{f} , $$ {#eq:mxw-matter-gauss}
 $$ \nabla\times\mathbf{H} = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{D}}{\partial t} , $$ {#eq:mxw-matter-ampere}

@@ -42,6 +42,10 @@ $$ m\omega_1^2 = k, \qquad m\omega_2^2 = k + 2k_\mathrm{c}. $$
 For $m\omega_1^2 = k$, the first row of @eq:cpl-eigen is $k_\mathrm{c}a_1 - k_\mathrm{c}a_2 = 0$, so $\mathbf{a} = (1, 1)$. For $m\omega_2^2 = k + 2k_\mathrm{c}$, it is $-k_\mathrm{c}a_1 - k_\mathrm{c}a_2 = 0$, so $\mathbf{a} = (1, -1)$. These are the two modes of @sec:cpl-normal-modes, with $\omega_1^2 = k/m$ and $\omega_2^2 = (k + 2k_\mathrm{c})/m$.
 :::
 
+::: lean der:cpl-eigen
+Lean checks this derivation for any real $k$ and $k_\mathrm{c}$, with $\lambda = m\omega^2$ and the stiffness matrix $\mathsf{K}$ of the symmetric system. It shows that $\det(\mathsf{K} - \lambda\mathsf{I}) = (k + k_\mathrm{c} - \lambda)^2 - k_\mathrm{c}^2$, and that this is zero exactly when $\lambda = k$ or $\lambda = k + 2k_\mathrm{c}$. It shows that $(1, 1)$ and $(1, -1)$ are eigenvectors for these eigenvalues. For $k_\mathrm{c} \ne 0$, it also shows that each eigenvector for $k$ has $a_2 = a_1$ and each eigenvector for $k + 2k_\mathrm{c}$ has $a_2 = -a_1$. Lean also checks @der:cpl-orthogonal, for any number of masses and any symmetric $\mathsf{K}$ and $\mathsf{M}$. It shows $(\omega_1^2 - \omega_2^2)\,\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$, and $\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$ when $\omega_1^2 \ne \omega_2^2$.
+:::
+
 @fig:cpl-determinant draws the determinant against $\omega^2$ for the blocks of @ex:cpl-modes. It is a parabola that crosses zero at the two normal frequencies. A stronger coupling moves the second zero up and leaves the first zero where it is.
 
 ::: figure fig:cpl-determinant {fig=m2-04-determinant width=1}

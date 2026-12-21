@@ -1,7 +1,7 @@
 ---
 title: Các phương trình trong môi trường vật chất
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/04-mxw-matter.md
-source_hash: "f9acc2ef"
+source_hash: "ab957f82"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -52,6 +52,10 @@ $$ \nabla\times\frac{\mathbf{B}}{\mu_0} = \mathbf{J}_\mathrm{f} + \frac{\partial
 Chuyển $\nabla\times\mathbf{M}$ sang vế trái, và gộp hai đạo hàm theo thời gian thành $\partial\mathbf{D}/\partial t$:
 $$ \nabla\times\left(\frac{\mathbf{B}}{\mu_0} - \mathbf{M}\right) = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{D}}{\partial t} . $$
 Trường trong ngoặc là $\mathbf{H} = \mathbf{B}/\mu_0 - \mathbf{M}$, mà Chương 9 đưa ra. Hai phương trình còn lại không chứa điện tích và dòng điện, nên chúng không đổi.
+:::
+
+::: lean der:mxw-matter
+Lean kiểm tra phép suy ra này với $\varepsilon_0 \ne 0$ và $\mu_0 \ne 0$, với phép lấy divergence, phép lấy curl và đạo hàm theo thời gian là các ánh xạ tuyến tính bất kì. Nó lấy $\rho = \rho_\mathrm{f} - \nabla\cdot\mathbf{P}$ và $\mathbf{J} = \mathbf{J}_\mathrm{f} + \partial\mathbf{P}/\partial t + \nabla\times\mathbf{M}$. Nó chỉ ra rằng định luật Gauss đúng khi và chỉ khi $\nabla\cdot\mathbf{D} = \rho_\mathrm{f}$, và định luật Ampère-Maxwell đúng khi và chỉ khi $\nabla\times\mathbf{H} = \mathbf{J}_\mathrm{f} + \partial\mathbf{D}/\partial t$. Chứng minh chỉ dùng tính tuyến tính của ba phép toán.
 :::
 
 Trong môi trường vật chất, các phương trình Maxwell là

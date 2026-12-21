@@ -66,6 +66,10 @@ $$ \int_0^\infty \frac{B^2\ell^2v_0^2}{R}\,e^{-2t/\tau}\,\mathrm{d}t = \frac{B^2
 In the last step we put in $\tau = mR/(B^2\ell^2)$. The total heat is the whole kinetic energy at the start.
 :::
 
+::: lean der:far-coast
+Lean checks this derivation for $m > 0$, $R > 0$ and $B\ell \ne 0$, with $\tau = mR/(B^2\ell^2)$ and any $v_0$. It shows that @eq:far-coast solves the equation of motion at each time. It also shows that this is the only solution with the speed $v_0$ at $t = 0$: a speed that has a derivative at each time, obeys the equation and starts at $v_0$ is @eq:far-coast. With the integrals of Mathlib from $0$ to infinity, Lean shows that the distance is $v_0\tau$ and that the heat is $\tfrac12 mv_0^2$. The force @eq:far-rod-force is an assumption in Lean.
+:::
+
 @fig:far-rod-energy shows the rod of @ex:far-rails. After $\qty{5.0}{s}$ its speed has fallen to $1/e$ of $\qty{2.0}{m/s}$, and after $\qty{20}{s}$ to less than 2 % of it. At every moment the kinetic energy that the rod has lost is in the resistor as heat. This is how a magnetic brake works, with no part that touches and wears: the stronger the field and the smaller the resistance, the shorter the time $\tau$.
 
 ::: figure fig:far-rod-energy {fig=e1-10-rod-energy width=1}

@@ -1,7 +1,7 @@
 ---
 title: Công suất trong mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/06-lac-power.md
-source_hash: "fbeca9d3"
+source_hash: "c31b7746"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ P = \frac{V_0I_0}{2}\cos\varphi = V_\mathrm{rms}I_\mathrm{rms}\cos\varphi . $
 :::
 
 ::: lean der:lac-power
-Lean kiểm tra bước đầu tại mọi thời điểm, với mọi $V_0$, $I_0$ và $\varphi$ thực: $V_0\cos(\omega t)\,I_0\cos(\omega t - \varphi) = \tfrac12 V_0I_0[\cos\varphi + \cos(2\omega t - \varphi)]$. Với $\omega \ne 0$, nó cũng kiểm tra @eq:lac-power: tích phân của $p$ trong một chu kì, từ một $t_0$ bất kì tới $t_0 + 2\pi/\omega$, chia cho chu kì, bằng $\tfrac12 V_0I_0\cos\varphi$.
+Lean kiểm tra bước đầu tại mọi thời điểm, với mọi $V_0$, $I_0$ và $\varphi$ thực: $V_0\cos(\omega t)\,I_0\cos(\omega t - \varphi) = \tfrac12 V_0I_0[\cos\varphi + \cos(2\omega t - \varphi)]$. Với $\omega \ne 0$, nó cũng kiểm tra @eq:lac-power: tích phân của $p$ trong một chu kì, từ một $t_0$ bất kì tới $t_0 + 2\pi/\omega$, chia cho chu kì, bằng $\tfrac12 V_0I_0\cos\varphi$. Lean cũng kiểm tra @der:lac-cos2-mean với $\omega \ne 0$ và mọi $t_0$: trung bình của $\cos 2\omega t$ trong một chu kì bằng $0$, $\cos^2(\omega t) = \tfrac12(1 + \cos 2\omega t)$ tại mọi thời điểm, và trung bình của $\cos^2(\omega t)$ trong một chu kì bằng $\tfrac12$.
 :::
 
 Thừa số $\cos\varphi$ là **hệ số công suất** của mạch. Nó bằng 1 với một điện trở và bằng 0 với một cuộn dây hay tụ điện lí tưởng. Với mạch RLC nối tiếp, @eq:lac-z-size cho $\cos\varphi = R/|Z|$. Với $V_\mathrm{rms} = |Z|I_\mathrm{rms}$, @eq:lac-power trở thành $P = RI_\mathrm{rms}^2$: toàn bộ công suất trung bình đi vào điện trở.

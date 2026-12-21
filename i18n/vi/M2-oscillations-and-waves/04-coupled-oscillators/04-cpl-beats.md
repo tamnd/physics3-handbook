@@ -1,7 +1,7 @@
 ---
 title: Phách và sự truyền năng lượng
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/04-cpl-beats.md
-source_hash: "cc47caa4"
+source_hash: "3a275e3a"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Viết $\omega_1 t = \bar\omega t - \tfrac12(\omega_2 - \omega_1)t$ và $\omega_
 $$ \cos\omega_1 t + \cos\omega_2 t = 2\cos\bar\omega t\,\cos\tfrac12(\omega_2 - \omega_1)t, \qquad \cos\omega_1 t - \cos\omega_2 t = 2\sin\bar\omega t\,\sin\tfrac12(\omega_2 - \omega_1)t. $$
 Vậy chuyển động của hai khối là
 $$ x_1 = A\cos\!\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\cos\bar\omega t, \qquad x_2 = A\sin\!\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\sin\bar\omega t, \qquad \bar\omega = \frac{\omega_1 + \omega_2}{2}. $$ {#eq:cpl-beats}
+:::
+
+::: lean der:cpl-beat-sum
+Lean kiểm tra hai công thức cho tổng và hiệu của hai cosin, với mọi $\omega_1$, $\omega_2$ và $t$ thực. Với mọi $A$ thực, nó cũng kiểm tra rằng $\tfrac12 A(\cos\omega_1 t + \cos\omega_2 t)$ và $\tfrac12 A(\cos\omega_1 t - \cos\omega_2 t)$ là hai tích của @eq:cpl-beats. Nó dùng các công thức của Mathlib cho cosin của một tổng và của một hiệu.
 :::
 
 Khi hai tần số riêng gần nhau, mỗi dòng của @eq:cpl-beats là một dao động nhanh với tần số góc trung bình $\bar\omega$, nhân với một thừa số chậm. Thừa số chậm đóng vai trò một biên độ thay đổi theo thời gian, gọi là [đường bao]{.idx} của chuyển động. Đường bao của khối 1 bắt đầu từ $A$ và giảm về không, trong khi đường bao của khối 2 bắt đầu từ không và tăng lên $A$. Sau đó hai khối đổi vai trò cho nhau. Sự trao đổi chậm chuyển động này được gọi là **phách**. @fig:cpl-beats cho thấy điều này với hai con lắc.

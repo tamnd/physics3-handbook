@@ -1,7 +1,7 @@
 ---
 title: Bài toán trị riêng
 source: content/M2-oscillations-and-waves/04-coupled-oscillators/03-cpl-eigenvalues.md
-source_hash: "07b088f1"
+source_hash: "aa2f78dd"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -44,6 +44,10 @@ $$ \det(\mathsf{K} - m\omega^2\mathsf{I}) = (k + k_\mathrm{c} - m\omega^2)^2 - k
 nên $k + k_\mathrm{c} - m\omega^2 = \pm k_\mathrm{c}$, và hai trị riêng của $\mathsf{K}$ là
 $$ m\omega_1^2 = k, \qquad m\omega_2^2 = k + 2k_\mathrm{c}. $$
 Với $m\omega_1^2 = k$, hàng thứ nhất của @eq:cpl-eigen là $k_\mathrm{c}a_1 - k_\mathrm{c}a_2 = 0$, nên $\mathbf{a} = (1, 1)$. Với $m\omega_2^2 = k + 2k_\mathrm{c}$, hàng đó là $-k_\mathrm{c}a_1 - k_\mathrm{c}a_2 = 0$, nên $\mathbf{a} = (1, -1)$. Đây là hai mode của @sec:cpl-normal-modes, với $\omega_1^2 = k/m$ và $\omega_2^2 = (k + 2k_\mathrm{c})/m$.
+:::
+
+::: lean der:cpl-eigen
+Lean kiểm tra phép suy ra này với mọi $k$ và $k_\mathrm{c}$ thực, với $\lambda = m\omega^2$ và ma trận độ cứng $\mathsf{K}$ của hệ đối xứng. Nó chỉ ra rằng $\det(\mathsf{K} - \lambda\mathsf{I}) = (k + k_\mathrm{c} - \lambda)^2 - k_\mathrm{c}^2$, và định thức này bằng không khi và chỉ khi $\lambda = k$ hoặc $\lambda = k + 2k_\mathrm{c}$. Nó chỉ ra rằng $(1, 1)$ và $(1, -1)$ là các vectơ riêng ứng với các trị riêng này. Với $k_\mathrm{c} \ne 0$, nó cũng chỉ ra rằng mỗi vectơ riêng ứng với $k$ có $a_2 = a_1$ và mỗi vectơ riêng ứng với $k + 2k_\mathrm{c}$ có $a_2 = -a_1$. Lean cũng kiểm tra @der:cpl-orthogonal, với số khối bất kì và mọi $\mathsf{K}$ và $\mathsf{M}$ đối xứng. Nó chỉ ra $(\omega_1^2 - \omega_2^2)\,\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$, và $\mathbf{a}^\mathsf{T}\mathsf{M}\mathbf{b} = 0$ khi $\omega_1^2 \ne \omega_2^2$.
 :::
 
 @fig:cpl-determinant vẽ định thức theo $\omega^2$ cho các khối của @ex:cpl-modes. Nó là một parabol cắt trục không tại hai tần số riêng. Một liên kết mạnh hơn đẩy nghiệm thứ hai lên cao và giữ nguyên nghiệm thứ nhất.

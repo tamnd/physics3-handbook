@@ -1,7 +1,7 @@
 ---
 title: Suất điện động chuyển động
 source: content/E1-electricity-and-magnetism/10-faraday-law/03-far-motional.md
-source_hash: "1f6c1f61"
+source_hash: "5e37438c"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -68,6 +68,10 @@ $$ v = v_0e^{-t/\tau} . $$ {#eq:far-coast}
 Tốc độ giảm đi $1/e$ lần sau mỗi khoảng thời gian $\tau$. Quãng đường mà thanh trôi được là tích phân của $v$ từ $t = 0$ tới vô cùng, $v_0\tau$. Nhiệt toả ra trong điện trở là tích phân của công suất $I^2R = B^2\ell^2v^2/R$ trong cùng khoảng thời gian:
 $$ \int_0^\infty \frac{B^2\ell^2v_0^2}{R}\,e^{-2t/\tau}\,\mathrm{d}t = \frac{B^2\ell^2v_0^2}{R}\,\frac{\tau}{2} = \frac{mv_0^2}{2} . $$
 Ở bước cuối, ta thay $\tau = mR/(B^2\ell^2)$. Tổng nhiệt lượng bằng toàn bộ động năng lúc đầu.
+:::
+
+::: lean der:far-coast
+Lean kiểm tra phép suy ra này với $m > 0$, $R > 0$ và $B\ell \ne 0$, với $\tau = mR/(B^2\ell^2)$ và mọi $v_0$. Nó chỉ ra rằng @eq:far-coast là nghiệm của phương trình chuyển động tại mọi thời điểm. Nó cũng chỉ ra rằng đây là nghiệm duy nhất có tốc độ $v_0$ tại $t = 0$: một tốc độ có đạo hàm tại mọi thời điểm, thoả mãn phương trình và bắt đầu từ $v_0$ thì là @eq:far-coast. Với các tích phân của Mathlib từ $0$ tới vô cùng, Lean chỉ ra rằng quãng đường là $v_0\tau$ và nhiệt lượng là $\tfrac12 mv_0^2$. Lực @eq:far-rod-force là một giả thiết trong Lean.
 :::
 
 @fig:far-rod-energy cho thấy thanh của @ex:far-rails. Sau $\qty{5.0}{s}$, tốc độ của nó đã giảm còn $1/e$ của $\qty{2.0}{m/s}$, và sau $\qty{20}{s}$ còn chưa tới 2 % giá trị đó. Tại mọi thời điểm, phần động năng mà thanh đã mất nằm trong điện trở dưới dạng nhiệt. Đây là cách một phanh từ hoạt động, không có bộ phận nào cọ xát và mòn: từ trường càng mạnh và điện trở càng nhỏ, thời gian $\tau$ càng ngắn.

@@ -98,4 +98,8 @@ From @eq:cpl-general, $x_1^2 + x_2^2 = \tfrac12(q_1^2 + q_2^2)$, and in the same
 $$ E = \underbrace{\tfrac14 m\dot q_1^2 + \tfrac14 kq_1^2}_{E_{q_1}} + \underbrace{\tfrac14 m\dot q_2^2 + \tfrac14 (k + 2k_\mathrm{c})\,q_2^2}_{E_{q_2}} . $$ {#eq:cpl-mode-energy}
 :::
 
+::: lean der:cpl-mode-energy
+Lean checks @eq:cpl-mode-energy for all real $m$, $k$ and $k_\mathrm{c}$, all positions $x_1$ and $x_2$ and all velocities $\dot x_1$ and $\dot x_2$, with $q_1 = x_1 + x_2$ and $q_2 = x_1 - x_2$. It needs no equation of motion, because the two sides are equal for all values.
+:::
+
 There is no term with the product $q_1 q_2$. Each part has the form of the energy of one oscillator, with the mass $m/2$ and the spring constant $k/2$ or $(k + 2k_\mathrm{c})/2$. By @eq:cpl-normal-equations each part is constant in time. So the energy of each mode stays constant, and no energy passes from one mode to the other. Energy can still pass from one block to the other, because the energy of each block is not constant. This difference is the core of @sec:cpl-beats.
