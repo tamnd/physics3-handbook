@@ -1284,6 +1284,7 @@
   dim: L
   unit: m
   home: M2/08-standing-waves
+  chapters: [M2/09-fourier-analysis]
 - symbol: a
   name: spacing of the beads of a chain
   dim: L
@@ -1687,6 +1688,11 @@
   name: intensity of one source by itself
   dim: M T^-3
   unit: W/m^2
+  home: M2/12-interference
+- symbol: L
+  name: distance from the two sources to the line or the screen where the waves meet
+  dim: L
+  unit: m
   home: M2/12-interference
 - symbol: N
   name: number of sources of an array
