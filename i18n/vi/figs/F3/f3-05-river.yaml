@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-05-river.py in Vietnamese.
+'bank': 'bờ sông'
+'pier': 'trụ cầu'
+'(a)~a straight river, $W = 20$ m': '(a)~một dòng sông thẳng, $W = 20$ m'
+'(b)~past the pier of a bridge': '(b)~chảy qua trụ của một cây cầu'
+'Two views of flowing water from above. (a) A straight river between two banks, flowing to the right. Arrows on a grid are long in the middle of the river and shorter toward the banks, with dots at the banks. Coloured field lines run straight along the river, parallel and equally spaced. (b) Water flowing to the right past a round pier. The coloured field lines are straight and evenly spaced far from the pier, bend round it, come close together beside it above and below, and spread apart in front of it and behind it.': 'Hai hình nhìn từ trên xuống của dòng nước chảy. (a) Một dòng sông thẳng giữa hai bờ, chảy sang phải. Các mũi tên trên một lưới dài ở giữa dòng sông và ngắn dần về phía hai bờ, với các chấm ở bờ. Các đường sức có màu chạy thẳng dọc theo dòng sông, song song và cách đều nhau. (b) Nước chảy sang phải qua một trụ cầu tròn. Các đường sức có màu thẳng và cách đều ở xa trụ, uốn cong quanh trụ, xích lại gần nhau ở hai bên trụ phía trên và phía dưới, và tách xa nhau ở phía trước và phía sau trụ.'
