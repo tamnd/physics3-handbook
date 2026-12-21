@@ -1,7 +1,7 @@
 ---
 title: Độ dài ngày
 source: content/M1-mechanics/09-angular-momentum/06-length-of-the-day.md
-source_hash: "9a11247c"
+source_hash: "448ddb21"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -25,11 +25,11 @@ $$ \frac{\Delta T}{T} = \frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} . $$ {#eq:lod
 *Ước lượng.* Không khí có khối lượng $\qty{5e18}{kg}$ chuyển động nhanh thêm $\qty{1}{m/s}$ ở khoảng cách chừng $\qty{5e6}{m}$ từ trục, nên không khí nhận thêm khoảng $\qty{2.5e25}{kg m^2/s}$, bằng khoảng $4\times10^{-9}$ của $L_\mathrm{E}$.
 
 *Lời giải.* Trọng lượng của không khí bằng áp suất nhân với diện tích mặt đất, nên khối lượng của nó là
-$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const{R_E_mean})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.3e18}{kg} . $$
+$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const{R_E_mean})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.27e18}{kg} . $$
 Trên một mặt cầu, khoảng cách trung bình đến trục của một lớp mỏng đồng đều là $\pi R_\mathrm{E}/4$. Vậy
-$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.3e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const{R_E_mean}}{4} = \qty{2.65e25}{kg m^2/s} . $$
+$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.27e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const{R_E_mean}}{4} = \qty{2.64e25}{kg m^2/s} . $$
 @eq:lod-atmosphere với $T = \qty{86164}{s}$ cho
-$$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\times\frac{\qty{2.65e25}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = \qty{3.9e-4}{s} . $$
+$$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\times\frac{\qty{2.64e25}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = \qty{3.9e-4}{s} . $$
 
 *Kiểm tra.* Ngày dài thêm $\qty{0.39}{ms}$, khoảng một phần ba độ thay đổi từ tháng Bảy đến tháng Tư trong @fig:lod-seasonal. Một thay đổi của gió trung bình khoảng $\qty{3}{m/s}$ trong một năm là đủ cho toàn bộ độ thay đổi đó.
 :::

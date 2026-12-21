@@ -21,11 +21,11 @@ The mean air pressure at the ground is close to one standard atmosphere, $p_\mat
 *Estimate.* The air of $\qty{5e18}{kg}$ moves $\qty{1}{m/s}$ faster at about $\qty{5e6}{m}$ from the axis, so the air gains about $\qty{2.5e25}{kg m^2/s}$, a fraction of about $4\times10^{-9}$ of $L_\mathrm{E}$.
 
 *Solution.* The weight of the air is the pressure times the area of the ground, so its mass is
-$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const{R_E_mean})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.3e18}{kg} . $$
+$$ M = \frac{4\pi R_\mathrm{E}^2\,p_\mathrm{atm}}{g} = \frac{4\pi\times(\const{R_E_mean})^2\times\const[2]{atm}}{\const[3]{g_n}} = \qty{5.27e18}{kg} . $$
 On a sphere the mean distance from the axis of a thin uniform layer is $\pi R_\mathrm{E}/4$. So
-$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.3e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const{R_E_mean}}{4} = \qty{2.65e25}{kg m^2/s} . $$
+$$ \Delta L_\mathrm{atm} = M\,\Delta u\,\frac{\pi R_\mathrm{E}}{4} = \qty{5.27e18}{kg}\times\qty{1.0}{m/s}\times\frac{\pi\times\const{R_E_mean}}{4} = \qty{2.64e25}{kg m^2/s} . $$
 @eq:lod-atmosphere with $T = \qty{86164}{s}$ gives
-$$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\times\frac{\qty{2.65e25}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = \qty{3.9e-4}{s} . $$
+$$ \Delta T = T\,\frac{\Delta L_\mathrm{atm}}{L_\mathrm{E}} = \qty{86164}{s}\times\frac{\qty{2.64e25}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = \qty{3.9e-4}{s} . $$
 
 *Check.* The day becomes longer by $\qty{0.39}{ms}$, about a third of the change from July to April in @fig:lod-seasonal. A change of the mean wind of about $\qty{3}{m/s}$ in the course of a year is enough for the whole change.
 :::

@@ -957,6 +957,7 @@ symbols:
     meaning: length of a pendulum
     concept: ""
     volume: M2/04-coupled-oscillators
+    local: true
   # M2 Oscillations and Waves, chapter 12
   - latex: d
     macro: ""
