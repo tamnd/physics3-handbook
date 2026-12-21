@@ -72,7 +72,7 @@ phbFigure("fou-aliasing", (function () {
       for (k = 0; k <= 800; k += 200) out.push(tx("num", FX(k), YB + 12, String(k)));
       [0, 100, 200].forEach(function (y) { out.push(tx("num", X0 - 5, FY(y) + 3.5, String(y), "end")); });
       out.push(ln("axis", FX(0), YB, FX(800), YB), ln("axis", FX(0), YB, FX(0), FY(232)));
-      out.push(tx("lab", X0 + 5, 138, IT("f") + sub("seen", " (Hz)"), "start"));
+      out.push(tx("lab", X0 + 5, 138, IT("f") + sub(t.lang === "vi" ? "thấy" : "seen", " (Hz)"), "start"));
       out.push(tx("lab", W - 4, YB + 12, IT("f") + " (Hz)", "end"));
       out.push(ln("ref", FX(0), FY(200), FX(800), FY(200)));
       out.push(tx("num", FX(800) + 6, FY(200) + 3.5, IT("f") + sub("s", "/2"), "start"));
