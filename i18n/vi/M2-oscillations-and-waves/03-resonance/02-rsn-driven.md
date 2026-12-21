@@ -1,7 +1,7 @@
 ---
 title: Dao động tử cưỡng bức
 source: content/M2-oscillations-and-waves/03-resonance/02-rsn-driven.md
-source_hash: "a1f65a5e"
+source_hash: "51c065c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Một **dao động tử cưỡng bức** là một dao động tử tắt dần
 $$ m\ddot{x} + b\dot{x} + kx = F_0\cos\omega t , $$ {#eq:rsn-equation}
 hay, khi chia cho $m$, với $\gamma = b/m$ và $\omega_0 = \sqrt{k/m}$ như trong Chương 2,
 $$ \ddot{x} + \gamma\dot{x} + \omega_0^2x = \frac{F_0}{m}\cos\omega t . $$ {#eq:rsn-standard}
-Lực này gọi là lực cưỡng bức, $\omega$ là tần số cưỡng bức và $F_0$ là biên độ của lực cưỡng bức.
+Lực này gọi là lực cưỡng bức, $\omega$ là [tần số cưỡng bức]{.idx} và $F_0$ là [biên độ của lực cưỡng bức]{.idx key="biên độ cưỡng bức"}.
 :::
 
 Phương trình vẫn tuyến tính, nhưng không còn thuần nhất: $x = 0$ không phải là nghiệm, vì lực làm vật chuyển động ngay cả khi nó bắt đầu từ trạng thái nghỉ. Hai tính chất của phương trình tuyến tính làm nên mọi việc (math3:N4). Nếu $x_\mathrm{p}$ là một nghiệm của @eq:rsn-equation và $x_\mathrm{h}$ là một nghiệm bất kì của phương trình tự do của Chương 2, @eq:dmp-equation, thì $x_\mathrm{p} + x_\mathrm{h}$ lại là một nghiệm của @eq:rsn-equation. Và mọi nghiệm đều có dạng này, vì hiệu của hai nghiệm của @eq:rsn-equation là nghiệm của phương trình tự do. Vậy ta chỉ cần một nghiệm của phương trình cưỡng bức; các chuyển động tự do của Chương 2 cho phần còn lại.
@@ -44,9 +44,9 @@ Khi đó $x_\mathrm{p} = \operatorname{Re}\left(\tilde{x}e^{i\omega t}\right)$ l
 Lean kiểm tra phép suy ra này với $\gamma \ne 0$ và $\omega \ne 0$, và với mọi $F_0$, $\omega_0$ và $m$ thực. Nó chỉ ra rằng $\omega_0^2 - \omega^2 + i\gamma\omega \ne 0$, và một số phức $\tilde{x}$ thoả mãn phương trình không có hàm mũ khi và chỉ khi nó là @eq:rsn-complex-amplitude. Nó cũng chỉ ra rằng $x_\mathrm{p} = \operatorname{Re}(\tilde{x}e^{i\omega t})$ là nghiệm của @eq:rsn-standard tại mọi thời điểm, và $|\tilde{x}| = |F_0/m|/\sqrt{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}$.
 :::
 
-Hằng số $\tilde{x}$ là biên độ phức của chuyển động. Nó chứa hai số thực. Viết nó dưới dạng cực là $\tilde{x} = Ae^{-i\delta}$, với $A \ge 0$. Khi đó
+Hằng số $\tilde{x}$ là [biên độ phức]{.idx} của chuyển động. Nó chứa hai số thực. Viết nó dưới dạng cực là $\tilde{x} = Ae^{-i\delta}$, với $A \ge 0$. Khi đó
 $$ x_\mathrm{p} = \operatorname{Re}\left(Ae^{-i\delta}e^{i\omega t}\right) = A\cos(\omega t - \delta) . $$
-Vật chuyển động với tần số của lực cưỡng bức, không phải với tần số của riêng nó. Biên độ $A$ của nó là độ lớn của $\tilde{x}$, và $\delta$ là góc mà chuyển động trễ sau lực. E1, Chương 11, đã giải mạch RLC có nguồn xoay chiều theo cùng cách này, với tổng trở $Z$ của mạch ở mẫu số.
+Vật chuyển động với tần số của lực cưỡng bức, không phải với tần số của riêng nó. Biên độ $A$ của nó là độ lớn của $\tilde{x}$, và $\delta$ là góc mà chuyển động trễ sau lực. E1, Chương 11, đã giải mạch RLC có nguồn xoay chiều theo cùng cách này, với [tổng trở]{.idx} $Z$ của mạch ở mẫu số.
 
 Độ lớn của một thương là thương của các độ lớn, và góc của một thương là hiệu của các góc. Tử số $F_0/m$ là số thực dương. Mẫu số có phần thực $\omega_0^2 - \omega^2$ và phần ảo $\gamma\omega > 0$, nên góc $\delta$ của nó nằm giữa 0 và $\pi$. Từ đó
 $$ A = \frac{F_0/m}{\sqrt{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}} $$ {#eq:rsn-amplitude}
@@ -72,7 +72,7 @@ Hình vẽ cho thấy nghiệm ngay lập tức. Các mũi tên của lò xo và
 
 ## Đơn vị độ giãn tĩnh
 
-Một lực $F_0$ giữ yên làm lò xo giãn một đoạn $F_0/k$. Hãy đo biên độ theo đơn vị độ giãn tĩnh này, và đo tần số theo đơn vị $\omega_0$, với $u = \omega/\omega_0$. Vì $F_0/m = \omega_0^2F_0/k$ và $\gamma = \omega_0/Q$, @eq:rsn-amplitude và @eq:rsn-lag trở thành
+Một lực $F_0$ giữ yên làm lò xo giãn một đoạn $F_0/k$. Hãy đo biên độ theo đơn vị [độ giãn tĩnh]{.idx} này, và đo tần số theo đơn vị $\omega_0$, với $u = \omega/\omega_0$. Vì $F_0/m = \omega_0^2F_0/k$ và $\gamma = \omega_0/Q$, @eq:rsn-amplitude và @eq:rsn-lag trở thành
 $$ \frac{A}{F_0/k} = \frac{1}{\sqrt{(1 - u^2)^2 + u^2/Q^2}} , \qquad \tan\delta = \frac{u/Q}{1 - u^2} . $$ {#eq:rsn-scaled}
 Chỉ có $u$ và $Q$ xuất hiện. Mọi dao động tử cưỡng bức có cùng $Q$, dù là một cây cầu, một tinh thể thạch anh hay một chiếc ô tô trên lò xo của nó, đều có cùng các đường cong theo các đơn vị này.
 

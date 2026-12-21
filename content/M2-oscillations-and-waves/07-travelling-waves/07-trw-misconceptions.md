@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about the energy and the reflection of waves are common. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about travelling waves"} about the energy and the reflection of waves are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:trw-crest-energy (At a crest the energy of a wave is all potential)
 In an oscillator the energy is all potential at the largest displacement. On a string the potential energy comes from the stretch, which goes with the slope, and not from the height. At a crest the slope is zero and the string is at rest for an instant, so both energies are zero (@eq:trw-energy-equal). The energy of a harmonic wave is largest where the string crosses its line of rest, where it is steepest and fastest (@sec:trw-energy, @fig:trw-energy-harmonic).

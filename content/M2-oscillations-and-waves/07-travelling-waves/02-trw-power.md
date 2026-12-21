@@ -24,7 +24,7 @@ The **power of a wave** $P$ at a point is the energy that the wave carries past 
 A pulse moves to the right. At a point on its front the left part of the string pulls on the right part with the tension, along the string. Compare the direction of the vertical part of the pull with the direction in which the point moves.
 :::
 
-On the front of a pulse that moves to the right, the string slopes down, so $\partial y/\partial x < 0$, and the vertical pull $-F_\mathrm{T}\,\partial y/\partial x$ points up. The point moves up too, because the pulse is about to arrive. Force and velocity point the same way, so $P > 0$ and the energy flows to the right, with the pulse. On the back of the pulse both signs change, and $P$ is again positive.
+On the front of a pulse that moves to the right, the string slopes down, so $\partial y/\partial x < 0$, and the vertical pull $-F_\mathrm{T}\,\partial y/\partial x$ points up. The point moves up too, because the pulse is about to arrive. Force and velocity point the same way, so $P > 0$ and the [energy flows]{.idx key="energy flow in a wave"} to the right, with the pulse. On the back of the pulse both signs change, and $P$ is again positive.
 
 For a wave $y = f(x - vt)$ that moves to the right, $\partial y/\partial t = -v\,\partial y/\partial x$, and @eq:trw-power becomes $P = F_\mathrm{T}v\,(\partial y/\partial x)^2$. By @eq:trw-energy-equal this is
 $$ P = v\,u . $$ {#eq:trw-power-u}
@@ -58,9 +58,9 @@ A wave in space spreads its power over an area. Sound in a tube spreads it over 
 $$ I = \frac{P}{S} . $$ {#eq:trw-intensity}
 Its unit is $\mathrm{W/m^2}$.
 
-A longitudinal wave in a rod of the cross-section $A_\mathrm{c}$ follows from the string by two changes. The mass per length $\mu$ becomes $\rho A_\mathrm{c}$, and the tension $F_\mathrm{T}$ becomes $YA_\mathrm{c}$, so that the speed is $\sqrt{Y/\rho}$ as in @eq:weq-rod-speed. The displacement is now the shift $s$ of each slice along the rod. With these changes @eq:trw-power-harmonic gives $\langle P \rangle = \tfrac12\rho A_\mathrm{c} v\,\omega^2 s_0^2$, where $s_0$ is the amplitude of the shift. Divide by $A_\mathrm{c}$:
+A [longitudinal wave in a rod]{.idx key="rod!longitudinal wave in"} of the cross-section $A_\mathrm{c}$ follows from the string by two changes. The mass per length $\mu$ becomes $\rho A_\mathrm{c}$, and the tension $F_\mathrm{T}$ becomes $YA_\mathrm{c}$, so that the speed is $\sqrt{Y/\rho}$ as in @eq:weq-rod-speed. The displacement is now the shift $s$ of each slice along the rod. With these changes @eq:trw-power-harmonic gives $\langle P \rangle = \tfrac12\rho A_\mathrm{c} v\,\omega^2 s_0^2$, where $s_0$ is the amplitude of the shift. Divide by $A_\mathrm{c}$:
 $$ \langle I \rangle = \frac12\,\rho v\,\omega^2 s_0^2 . $$
-The area has dropped out. Sound in air has the same form, with the density of air and the speed of sound in air. A small source spreads its power over larger and larger spheres, so its intensity falls with the distance. Chapter 11 finds how it falls.
+The area has dropped out. Sound in air has the same form, with the density of air and the speed of sound in air. A small source spreads its power over [larger and larger spheres]{.idx key="intensity!of a small source"}, so its intensity falls with the distance. Chapter 11 finds how it falls.
 
 ::: check chk:trw-power
 1. A wave moves to the left, $y = g(x + vt)$. Show that @eq:trw-power gives $P < 0$, and say what the sign means.

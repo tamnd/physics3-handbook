@@ -1,7 +1,7 @@
 ---
 title: Sự bắt đầu của chuyển động
 source: content/M2-oscillations-and-waves/03-resonance/05-rsn-transients.md
-source_hash: "4c97e5dd"
+source_hash: "2198d426"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ cũng là thời gian để biên độ tự do giảm đi $e$ lần (@eq:dmp-ta
 Một dao động tử có $f_0 = \qty{1}{Hz}$ và $Q = 10$, đang đứng yên, được cưỡng bức ở $\omega_0$ từ $t = 0$. Chuyển động (nét liền) lớn dần bên trong đường bao $Q(F_0/k)(1 - e^{-\gamma t/2})$ (nét đứt) tới biên độ ổn định $Q\,F_0/k$ (nét chấm). Đường bao đạt 63 phần trăm giá trị đó tại $t = 2Q/\omega_0 = \qty{3.18}{s}$. Mô phỏng `driven` tìm được các điểm quay đầu ở 63 phần trăm tại $\qty{3.19}{s}$.
 :::
 
-Quy tắc "một cộng hưởng nhọn là một cộng hưởng chậm" đến từ đây. Một $\gamma$ nhỏ cho một đỉnh cao, nhưng dao động tử cần một thời gian cỡ $2/\gamma$ để tạo ra nó. Một tòa nhà cao có $Q$ cao an toàn trước một cơn gió giật ngắn ở đúng tần số của nó, vì cơn gió kết thúc trước khi sự đung đưa kịp lớn lên. Một loạt dài các cơn gió giật ở tần số đó lại là chuyện khác.
+Quy tắc "một [cộng hưởng nhọn]{.idx key="cộng hưởng!nhọn, là chậm"} là một cộng hưởng chậm" đến từ đây. Một $\gamma$ nhỏ cho một đỉnh cao, nhưng dao động tử cần một thời gian cỡ $2/\gamma$ để tạo ra nó. Một tòa nhà cao có $Q$ cao an toàn trước một cơn gió giật ngắn ở đúng tần số của nó, vì cơn gió kết thúc trước khi sự đung đưa kịp lớn lên. Một loạt dài các cơn gió giật ở tần số đó lại là chuyện khác.
 
 ## Phách gần cộng hưởng
 
-Khi không có cộng hưởng, lúc bắt đầu có hai tần số. Trạng thái ổn định chuyển động với tần số cưỡng bức $\omega$, còn quá trình quá độ chuyển động với $\omega_\mathrm{d}$, gần $\omega_0$. Trong khi cả hai còn tồn tại, chúng cộng lại như hai âm của một cặp âm thoa: chúng lần lượt cùng nhịp rồi lệch nhịp với tần số phách $|\omega - \omega_\mathrm{d}|$. Khi chúng cùng nhịp, chuyển động lớn hơn trạng thái ổn định, và khi chúng lệch nhịp, nó nhỏ hơn. Trong lúc đó quá trình quá độ tắt dần, và phách mờ dần thành trạng thái ổn định.
+Khi không có cộng hưởng, lúc bắt đầu có hai tần số. Trạng thái ổn định chuyển động với tần số cưỡng bức $\omega$, còn quá trình quá độ chuyển động với $\omega_\mathrm{d}$, gần $\omega_0$. Trong khi cả hai còn tồn tại, chúng cộng lại như hai âm của một cặp âm thoa: chúng lần lượt cùng nhịp rồi lệch nhịp với [tần số phách]{.idx key="phách!gần cộng hưởng"} $|\omega - \omega_\mathrm{d}|$. Khi chúng cùng nhịp, chuyển động lớn hơn trạng thái ổn định, và khi chúng lệch nhịp, nó nhỏ hơn. Trong lúc đó quá trình quá độ tắt dần, và phách mờ dần thành trạng thái ổn định.
 
 @fig:rsn-beats cho thấy một sự bắt đầu như vậy với $Q = 30$ và $\omega = 0{,}9\,\omega_0$, với $f_0 = \qty{1}{Hz}$. Phách lặp lại sau mỗi $1/(f_\mathrm{d} - f) = \qty{10.0}{s}$, và chúng mờ dần với thang thời gian $2Q/\omega_0 = \qty{9.5}{s}$. Dao động lớn nhất, trong phách đầu tiên, gấp 1,6 lần biên độ ổn định. Vậy một hệ có $Q$ cao được bật lên gần cộng hưởng của nó có thể dao động vượt xa chuyển động ổn định của nó trong một thời gian. Điều này quan trọng với bất kì ai thiết kế một cỗ máy khởi động và dừng.
 
@@ -44,10 +44,10 @@ $$ \Delta\omega\,\tau = 1 , \qquad \text{or} \qquad \Delta f\,\tau = \frac{1}{2\
 Nhọn nghĩa là chậm. (a) Đường cong công suất của hai dao động tử có cùng $\omega_0$ và $Q = 5$ (nét liền) và $Q = 20$ (nét đứt). (b) Đường bao biên độ của chúng sau khi một lực cưỡng bức ở $\omega_0$ được bật lên, theo đơn vị biên độ ổn định, theo thời gian tính bằng chu kì $T_0$. Cộng hưởng hẹp hơn đạt 63 phần trăm biên độ ổn định của nó muộn hơn bốn lần, sau $Q/\pi$ chu kì.
 :::
 
-Quy tắc này đúng theo cả hai chiều. Một dao động tử chỉ đáp lại một dải hẹp $\Delta f$ cần một thời gian khoảng $1/\Delta f$ để đáp lại. Và để xác định một tần số với sai số $\Delta f$, bạn phải nghe trong một thời gian khoảng $1/\Delta f$. Một bộ dò đài phải chọn một đài trong số các đài cách nhau $\qty{10}{kHz}$ không thể đáp ứng nhanh hơn khoảng $\qty{0.1}{ms}$. Sự đánh đổi này giữa độ rộng về tần số và thời gian là một tính chất của mọi sóng và mọi tín hiệu. Phần sóng và phân tích Fourier trong các chương sau của tập này cho thấy nó đúng với mọi xung, không chỉ với đáp ứng của một dao động tử.
+Quy tắc này đúng theo cả hai chiều. Một dao động tử chỉ đáp lại một dải hẹp $\Delta f$ cần một thời gian khoảng $1/\Delta f$ để đáp lại. Và để xác định một tần số với sai số $\Delta f$, bạn phải nghe trong một thời gian khoảng $1/\Delta f$. Một bộ dò đài phải chọn một đài trong số các đài cách nhau $\qty{10}{kHz}$ không thể đáp ứng nhanh hơn khoảng $\qty{0.1}{ms}$. Sự [đánh đổi]{.idx key="cộng hưởng!độ rộng và thời gian đáp ứng"} này giữa độ rộng về tần số và thời gian là một tính chất của mọi sóng và mọi tín hiệu. Phần sóng và phân tích Fourier trong các chương sau của tập này cho thấy nó đúng với mọi xung, không chỉ với đáp ứng của một dao động tử.
 
 ::: example ex:rsn-wine-glass (Làm một chiếc li rượu ngân lên)
-Giả sử một chiếc li rượu có $f_0 = \qty{800}{Hz}$ và $Q = 1000$. Một ca sĩ muốn làm nó ngân lên bằng giọng hát. Cô phải giữ nốt nhạc gần $f_0$ tới mức nào, và trong bao lâu?
+Giả sử một chiếc [li rượu]{.idx} có $f_0 = \qty{800}{Hz}$ và $Q = 1000$. Một ca sĩ muốn làm nó ngân lên bằng giọng hát. Cô phải giữ nốt nhạc gần $f_0$ tới mức nào, và trong bao lâu?
 
 Độ rộng cộng hưởng là $\Delta f = f_0/Q = \qty{0.80}{Hz}$, nên nốt nhạc phải nằm trong khoảng $\qty{0.4}{Hz}$ quanh $\qty{800}{Hz}$, tức là một phần 2000. Biên độ cần $2Q/\omega_0 = 2000/(2\pi\times\qty{800}{Hz}) = \qty{0.40}{s}$ để đạt 63 phần trăm giá trị ổn định, và khoảng bốn lần lâu hơn để tới gần nó trong phạm vi 2 phần trăm. Vậy cô phải giữ một nốt nhạc đơn ở đúng cao độ trong một hay hai giây. Một nốt nhạc dao động lệch hơn độ rộng, hay một nốt chỉ giữ một phần mười giây, cho một đáp ứng nhỏ. Một chiếc điện thoại phát một âm đều làm tốt hơn, và bài thí nghiệm ở cuối chương này dùng một chiếc như vậy.
 :::

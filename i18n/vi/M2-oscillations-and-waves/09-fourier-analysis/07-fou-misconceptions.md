@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/09-fourier-analysis/07-fou-misconceptions.md
-source_hash: "79ced4e9"
+source_hash: "b2eb0c8f"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một ý tưởng sai hay gặp, giải thích vì sao nó có vẻ đúng, và đưa ra phần vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [ý tưởng sai]{.idx key="quan niệm sai!về phân tích Fourier"} hay gặp, giải thích vì sao nó có vẻ đúng, và đưa ra phần vật lí thay thế nó.
 
 ::: misconception mis:fou-pitch-tallest (Độ cao của một âm thanh là tần số của đỉnh cao nhất)
 *Quan niệm.* Một phổ có nhiều đỉnh, còn tai nghe thấy một nốt. Nốt đó hẳn là đỉnh mạnh nhất, vì phần lớn âm thanh nằm ở đó.
@@ -25,7 +25,7 @@ Mỗi khối dưới đây nêu một ý tưởng sai hay gặp, giải thích v
 :::
 
 ::: misconception mis:fou-more-samples (Nhiều mẫu hơn luôn cho một phổ mịn hơn)
-*Quan niệm.* Lấy mẫu nhanh hơn, hoặc độn thêm các số không vào bản ghi để DFT có nhiều điểm hơn, làm cho phổ sắc nét hơn.
+*Quan niệm.* Lấy mẫu nhanh hơn, hoặc [độn thêm các số không]{.idx key="độn số không"} vào bản ghi để DFT có nhiều điểm hơn, làm cho phổ sắc nét hơn.
 
 *Vì sao có vẻ đúng.* Nhiều mẫu hơn trông như nhiều thông tin hơn, và một DFT với nhiều điểm hơn vẽ ra một đường cong mượt hơn.
 

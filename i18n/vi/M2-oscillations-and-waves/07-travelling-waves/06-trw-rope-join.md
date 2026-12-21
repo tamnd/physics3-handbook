@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: một xung tại một chỗ nối"
 source: content/M2-oscillations-and-waves/07-travelling-waves/06-trw-rope-join.md
-source_hash: "29151f81"
+source_hash: "7eafaf21"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra @eq:trw-coefficients trên hai sợi dây trong một căn phòng. Bạn nối một sợi dây nhẹ với một sợi dây nặng, kéo cả hai bằng một lực căng, và gửi một xung dọc theo một trong hai sợi. Một điện thoại quay xung tại chỗ nối bằng video chậm. Từ video bạn đọc độ cao của xung tới, xung phản xạ và xung truyền qua, và từ chúng tìm $\mathcal{R}$ và $\mathcal{T}$. Một cân nhà bếp cho mật độ khối lượng dài của mỗi sợi dây, và do đó cho giá trị dự đoán. @fig:trw-lab-setup cho thấy cách bố trí. Các bảng và các đồ thị của mục này cho thấy số đọc mô phỏng, không phải một phép đo.
+Bài thực hành này kiểm tra @eq:trw-coefficients trên hai sợi dây trong một căn phòng. Bạn nối một sợi dây nhẹ với một sợi dây nặng, kéo cả hai bằng một lực căng, và gửi một xung dọc theo một trong hai sợi. Một điện thoại quay xung tại chỗ nối bằng [video chậm]{.idx key="video quay chậm"}. Từ video bạn đọc độ cao của xung tới, xung phản xạ và xung truyền qua, và từ chúng tìm $\mathcal{R}$ và $\mathcal{T}$. Một [cân nhà bếp]{.idx} cho mật độ khối lượng dài của mỗi sợi dây, và do đó cho giá trị dự đoán. @fig:trw-lab-setup cho thấy cách bố trí. Các bảng và các đồ thị của mục này cho thấy số đọc mô phỏng, không phải một phép đo.
 
 ::: figure fig:trw-lab-setup {fig=m2-07-lab-setup width=1}
 (a) Cách bố trí, đúng tỉ lệ trừ điện thoại và cán chổi. Một sợi dây nhẹ chạy từ một tay nắm cửa tới một chỗ nối với một sợi dây nặng, sợi này vắt qua một cán chổi đặt trên lưng hai cái ghế và treo một túi nước. Hai dải băng dính trên sàn đánh dấu $M_1$ và $M_2$, và một thước mét dựng đứng phía sau chỗ nối. (b) Hai sợi dây gần chỗ nối trong ba khung hình của video một xung đi từ sợi dây nhẹ.
@@ -18,7 +18,7 @@ Bài thực hành này kiểm tra @eq:trw-coefficients trên hai sợi dây tron
 
 Phép kiểm tra thứ nhất là dấu và độ lớn của mỗi hệ số. Một xung đi từ sợi dây nhẹ quay lại lộn ngược, và một xung đi từ sợi dây nặng quay lại hướng lên. Xung truyền qua luôn hướng lên, và nó cao hơn xung tới khi nó đi vào sợi dây nhẹ.
 
-Phép kiểm tra thứ hai dùng điều kiện thứ nhất tại chỗ nối, $1 + \mathcal{R} = \mathcal{T}$, nên $\mathcal{T} - \mathcal{R} = 1$ với mọi chỗ nối. Một sợi dây thật mất một ít năng lượng do ma sát bên trong nó và do không khí, nên một xung thấp dần khi nó chuyển động. Camera không đọc các xung tại chỗ nối, mà tại hai dấu trên sàn, $M_1$ và $M_2$, mỗi dấu cách chỗ nối \qty{0.80}{m}. Khi bạn đọc chúng, xung phản xạ và xung truyền qua mỗi xung đã đi xa hơn xung tới \qty{1.60}{m}. Nếu sợi dây làm mỗi độ cao nhỏ đi cùng một thừa số trên quãng đường này, thì $\mathcal{T} - \mathcal{R}$ đo được chính là thừa số đó.
+Phép kiểm tra thứ hai dùng điều kiện thứ nhất tại chỗ nối, $1 + \mathcal{R} = \mathcal{T}$, nên $\mathcal{T} - \mathcal{R} = 1$ với mọi chỗ nối. Một sợi dây thật mất một ít năng lượng do [ma sát bên trong nó]{.idx key="dây thừng!mất mát trong"} và do không khí, nên một xung thấp dần khi nó chuyển động. Camera không đọc các xung tại chỗ nối, mà tại hai dấu trên sàn, $M_1$ và $M_2$, mỗi dấu cách chỗ nối \qty{0.80}{m}. Khi bạn đọc chúng, xung phản xạ và xung truyền qua mỗi xung đã đi xa hơn xung tới \qty{1.60}{m}. Nếu sợi dây làm mỗi độ cao nhỏ đi cùng một thừa số trên quãng đường này, thì $\mathcal{T} - \mathcal{R}$ đo được chính là thừa số đó.
 
 Phép kiểm tra thứ ba không phụ thuộc vào sự mất mát. Chia $\mathcal{R}$ cho $\mathcal{T}$:
 $$ \frac{\mathcal{R}}{\mathcal{T}} = \frac{Z_1 - Z_2}{2Z_1} , \qquad\text{so}\qquad \frac{Z_2}{Z_1} = 1 - 2\,\frac{\mathcal{R}}{\mathcal{T}} . $$ {#eq:trw-lab-ratio}
@@ -26,7 +26,7 @@ Một sự mất mát làm cả hai xung nhỏ đi cùng một thừa số khôn
 
 Hai phần của cách bố trí cần cẩn thận. Phần thứ nhất là chỗ nối. Một nút nặng là một khối lượng nhỏ trên dây, và một khối lượng phản xạ một xung ngắn ngay cả giữa hai sợi dây như nhau (@exr:trw-bead). Hãy nối các đầu dây bằng một vòng ngắn của sợi chỉ chắc, không phải bằng một nút của chính các sợi dây. Một vòng chỉ thêm vào khoảng \qty{0.1}{g}. Phần thứ hai là chiều dài của xung. Tại dấu $M_1$, xung tới phải đi qua hết trước khi xung phản xạ quay lại, nên xung phải ngắn hơn \qty{1.60}{m}. Một cú đánh mạnh bằng cạnh bàn tay cho một xung kéo dài khoảng \qty{20}{ms}. Trên sợi dây nhanh nhất của lần đo dưới đây, ở \qty{44.7}{m/s}, nó dài khoảng \qty{0.9}{m}.
 
-Ở 240 khung hình mỗi giây, xung trên sợi dây nhanh nhất đi \qty{0.19}{m} từ khung này sang khung sau. Đỉnh của nó hiếm khi nằm đúng trên một dấu. Hãy đọc độ cao của đỉnh trong khung mà đỉnh gần dấu nhất. Chương trình Tracker đặt tỉ lệ từ thước mét và cho độ cao của một điểm mà bạn nhấp chuột vào, tới khoảng \qty{1}{mm}.
+Ở 240 khung hình mỗi giây, xung trên sợi dây nhanh nhất đi \qty{0.19}{m} từ khung này sang khung sau. Đỉnh của nó hiếm khi nằm đúng trên một dấu. Hãy đọc độ cao của đỉnh trong khung mà đỉnh gần dấu nhất. Chương trình [Tracker]{.idx} đặt tỉ lệ từ thước mét và cho độ cao của một điểm mà bạn nhấp chuột vào, tới khoảng \qty{1}{mm}.
 
 ::: lab lab:trw-rope-join (Một xung tại chỗ nối của hai sợi dây) {kind=home kit=phone}
 *Mục tiêu.* Đo hệ số phản xạ và hệ số truyền qua tại chỗ nối của hai sợi dây, từ mỗi phía. So sánh chúng với @eq:trw-coefficients và các mật độ khối lượng dài từ một cân nhà bếp, và tìm sự mất mát của sợi dây giữa hai dấu.
@@ -78,7 +78,7 @@ Năng lượng cũng cho thấy sự mất mát. Với các hệ số đo đư�
 
 ## Độ bất định
 
-Sai số ngẫu nhiên của mỗi hệ số khoảng 0,01, và thừa số mất mát trung bình 0,96 có sai số ngẫu nhiên khoảng 0,005. Hai sai số hệ thống có thể làm lệch các kết quả. Sự mất mát có thể không như nhau trên hai sợi dây. Một sợi dây mảnh cọ xát với không khí nhiều hơn so với khối lượng của nó so với một sợi dây phơi, nên một xung trên nó có thể mất nhiều hơn. Để kiểm tra điều này, hãy đọc độ cao của một xung tại hai điểm trên một sợi dây, cách nhau \qty{1.6}{m}, trước khi nó tới chỗ nối. Sai số thứ hai là khối lượng của chỗ nối. Theo @exr:trw-bead, một khối lượng $m$ tại chỗ nối phản xạ một phần khoảng $m/(2Z\tau)$ của một xung tăng lên trong thời gian $\tau$. Một xung \qty{20}{ms} tăng lên trong khoảng \qty{10}{ms}. Với một vòng chỉ \qty{0.1}{g} trên sợi dây nhẹ, phần đó nhỏ hơn một phần trăm. Một nút của chính các sợi dây có thể có khối lượng vài gam, và nó phản xạ 20 phần trăm hoặc hơn. Bước 9 kiểm tra chỗ nối.
+Sai số ngẫu nhiên của mỗi hệ số khoảng 0,01, và thừa số mất mát trung bình 0,96 có sai số ngẫu nhiên khoảng 0,005. Hai [sai số hệ thống]{.idx} có thể làm lệch các kết quả. Sự mất mát có thể không như nhau trên hai sợi dây. Một sợi dây mảnh cọ xát với không khí nhiều hơn so với khối lượng của nó so với một sợi dây phơi, nên một xung trên nó có thể mất nhiều hơn. Để kiểm tra điều này, hãy đọc độ cao của một xung tại hai điểm trên một sợi dây, cách nhau \qty{1.6}{m}, trước khi nó tới chỗ nối. Sai số thứ hai là khối lượng của chỗ nối. Theo @exr:trw-bead, một khối lượng $m$ tại chỗ nối phản xạ một phần khoảng $m/(2Z\tau)$ của một xung tăng lên trong thời gian $\tau$. Một xung \qty{20}{ms} tăng lên trong khoảng \qty{10}{ms}. Với một vòng chỉ \qty{0.1}{g} trên sợi dây nhẹ, phần đó nhỏ hơn một phần trăm. Một nút của chính các sợi dây có thể có khối lượng vài gam, và nó phản xạ 20 phần trăm hoặc hơn. Bước 9 kiểm tra chỗ nối.
 
 ::: check chk:trw-rope-join
 1. Ở những lần đo nào xung phản xạ lộn ngược, và vì sao?

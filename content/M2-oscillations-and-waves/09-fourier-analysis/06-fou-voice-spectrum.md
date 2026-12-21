@@ -2,11 +2,11 @@
 title: "Lab: the spectrum of a voice"
 ---
 
-This lab turns the tools of the chapter on your own voice. You record five vowels, a whistle and a plucked string with a phone, and a short program computes the spectrum of each recording. From the spectra you read the pitch and the first two formants of each vowel, the width of the line of the whistle for pieces of several lengths, and the missing harmonics of the string. The audio spectrum of phyphox shows the same spectra live, as a check. The tables and the graphs of this lab show simulated readings, computed from the model voice of @sec:fou-voice, not a measurement.
+This lab turns the tools of the chapter on your own voice. You record five vowels, a whistle and a plucked string with a phone, and a short program computes the spectrum of each recording. From the spectra you read the pitch and the first two formants of each vowel, the width of the line of the whistle for pieces of several lengths, and the missing harmonics of the string. The audio spectrum of [phyphox]{.idx} shows the same spectra live, as a check. The tables and the graphs of this lab show simulated readings, computed from the model voice of @sec:fou-voice, not a measurement.
 
 ## Reading a spectrum {#sec:fou-lab-reading}
 
-The program of @sim:fou-fourier reads a recording in the WAV format, takes a piece of it, and computes the amplitude of the piece with the Hann window at each frequency. Its core is the function below, from `examples/M2/spectrum`, whose test checks a tone at a line and at the edges of the line. It is the sum of @eq:fou-dft with the window of @eq:fou-hann, at any frequency $f$, scaled so that a tone of amplitude $A$ at $f$ gives $A$.
+The program of @sim:fou-fourier reads a recording in the [WAV format]{.idx}, takes a piece of it, and computes the amplitude of the piece with the Hann window at each frequency. Its core is the function below, from `examples/M2/spectrum`, whose test checks a tone at a line and at the edges of the line. It is the sum of @eq:fou-dft with the window of @eq:fou-hann, at any frequency $f$, scaled so that a tone of amplitude $A$ at $f$ gives $A$.
 
 ```go file=examples/M2/spectrum/spectrum.go region=at
 var s complex128 // the sum of w_n x_n e^{-2 pi i f n dt}
@@ -35,7 +35,7 @@ as @sec:fou-whistle-guitar found for $d = L/5$. The harmonic $n$ is missing when
 ::: lab lab:fou-voice-spectrum (The spectrum of a voice) {kind=home kit=phone}
 *Goal.* Part one: record the vowels of the words hod, head, heed, hawed and who'd on one steady note, and read the pitch and the formants $F_1$ and $F_2$ of each from its spectrum. Place the five vowels in the plane of @fig:fou-vowels (b). Part two: read the width of the line of a steady whistle for pieces of five lengths, and test @eq:fou-lab-width. Part three: pluck a string at a quarter of its length, and find the missing harmonics of @eq:fou-lab-pluck.
 
-*Kit.* A phone with the free app phyphox, and a recorder app that saves WAV files at $\qty{48}{kHz}$ or $\qty{44.1}{kHz}$. The free program Audacity on a computer can turn other files into WAV files and show where each sound starts. A computer with the free Go compiler and the folder `sims` of this handbook, for the program of @sim:fou-fourier. A guitar, or a nylon cord pulled tight over two pencils, as in @lab:stw-string-tube. A stack of books, a tape measure, and a quiet room with soft furniture, which echoes less than a bare one.
+*Kit.* A phone with the free app phyphox, and a recorder app that saves WAV files at $\qty{48}{kHz}$ or $\qty{44.1}{kHz}$. The free program [Audacity]{.idx} on a computer can turn other files into WAV files and show where each sound starts. A computer with the free Go compiler and the folder `sims` of this handbook, for the program of @sim:fou-fourier. A guitar, or a nylon cord pulled tight over two pencils, as in @lab:stw-string-tube. A stack of books, a tape measure, and a quiet room with soft furniture, which echoes less than a bare one.
 
 *Set-up.* @fig:fou-lab-setup shows the set-up to scale.
 

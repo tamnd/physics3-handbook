@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about resonance are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about resonance"} about resonance are common, also among students who can solve the problems of this chapter. Each one below comes with the evidence against it.
 
 ::: misconception mis:rsn-infinite (At resonance the amplitude becomes infinite)
 Only an oscillator with no damping at all would grow without limit. With damping, the drive at $\omega_0$ gives the steady amplitude $Q\,F_0/k$ of @eq:rsn-amplitude-at-resonance (@sec:rsn-response). In the steady state the drag takes away exactly the energy that the drive gives in each cycle. A glass with $Q = 900$, like the model glass of @sec:rsn-glass-lab, swings about 900 times as far as a steady force of the same size would bend it. The amplitude also needs time to grow, about $2Q/\omega_0$ by @eq:rsn-rise-time, so a short drive never reaches even that. A real structure that swings far changes its own damping and stiffness, and often breaks, before any formula for an ideal spring says it should.

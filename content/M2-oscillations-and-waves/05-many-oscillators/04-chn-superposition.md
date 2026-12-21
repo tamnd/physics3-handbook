@@ -2,7 +2,7 @@
 title: Any motion as a sum of modes
 ---
 
-A chain rarely starts in one mode. Pull one block aside and let it go, and every block soon moves, with no steady shape. Chapter 4 wrote every motion of two masses as a sum of two modes (@eq:cpl-general). This section does the same for $N$ masses. The tool is the orthogonality of the sine vectors.
+A chain rarely starts in one mode. Pull one block aside and let it go, and every block soon moves, with no steady shape. Chapter 4 wrote every motion of two masses as a sum of two modes (@eq:cpl-general). This section does the same for $N$ masses. The tool is the [orthogonality]{.idx key="orthogonality!of normal modes"} of the sine vectors.
 
 ## The sine vectors are orthogonal
 
@@ -24,12 +24,12 @@ The last step holds because the $N + 1$ angles $2jn\pi/(N + 1)$ for $j = 0$ to $
 
 ## The sum of the modes
 
-Each mode is a solution of @eq:chn-chain, and the equation is linear, so a sum of modes with any amplitudes is also a solution. With $N$ modes, each with an amplitude and a phase, the sum has $2N$ constants. That is enough to match any start, with $N$ displacements and $N$ velocities.
+Each mode is a solution of @eq:chn-chain, and the equation is [linear]{.idx key="linearity"}, so a sum of modes with any amplitudes is also a solution. With $N$ modes, each with an amplitude and a phase, the sum has $2N$ constants. That is enough to match any start, with $N$ displacements and $N$ velocities.
 
 ::: definition def:chn-superposition (Superposition of modes)
 The **superposition of modes** writes any motion of a chain of $N$ masses as
 $$ y_j(t) = \sum_{n=1}^{N} q_n(t)\,u_{nj}, \qquad q_n(t) = q_n(0)\cos\omega_n t + \frac{\dot q_n(0)}{\omega_n}\sin\omega_n t, $$ {#eq:chn-superposition}
-where each normal coordinate $q_n$ swings as an oscillator at the frequency $\omega_n$ of its mode.
+where each [normal coordinate]{.idx key="normal coordinates"} $q_n$ swings as an oscillator at the frequency $\omega_n$ of its mode.
 :::
 
 To find the coefficients from the start, multiply @eq:chn-superposition by $u_{n'j}$, and add over $j$. By @eq:chn-orthogonal and @eq:chn-norm only the term $n = n'$ is left, so
@@ -54,13 +54,13 @@ Check at block 3: $\frac13(1 \cdot 1 + (-1)(-1) + 1 \cdot 1)\,y_0 = y_0$. The en
 
 ## The energy of each mode
 
-The energy of the chain is the kinetic energy of the blocks plus the potential energy of the springs. Put @eq:chn-superposition into both. By the orthogonality, all the products of two different modes add up to zero, as in @der:cpl-mode-energy, and the energy is a sum over the modes:
+The energy of the chain is the kinetic energy of the blocks plus the potential energy of the springs. Put @eq:chn-superposition into both. By the orthogonality, all the products of two different modes add up to zero, as in @der:cpl-mode-energy, and the energy is a [sum over the modes]{.idx key="energy!of normal modes"}:
 $$ E = \sum_{n=1}^{N} E_n, \qquad E_n = \frac{N + 1}{4}\,m\left(\dot q_n^2 + \omega_n^2 q_n^2\right). $$ {#eq:chn-mode-energy}
 Each $E_n$ is the energy of one oscillator, so it stays constant. The blocks pass energy to each other all the time, but the modes never do. For @ex:chn-middle the sum is $\frac{6}{4}\,m\omega_0^2\,\frac19\,(0.268 + 2 + 3.732)\,y_0^2 = \kappa y_0^2$, the energy of the two springs on each side of block 3, each stretched by $y_0$.
 
 ## A pluck
 
-Pull block 5 of a chain of 20 masses aside, with the other blocks on two straight lines to the walls, and let go. This is the plucked string of @sec:stw-pluck-point, made of beads. The program `chain` finds the energy of each mode with @eq:chn-coefficients and @eq:chn-mode-energy. Mode 1 has \qty{51.8}{\%} of the energy, and mode 2 has \qty{28.0}{\%}. The four largest shares, of the modes 1, 2, 3 and 6, add up to \qty{90.6}{\%}, but 99 per cent needs the 14 largest. @fig:chn-pluck-energy shows the shares.
+Pull block 5 of a chain of 20 masses aside, with the other blocks on two straight lines to the walls, and let go. This is the [plucked string]{.idx key="string!plucked"} of @sec:stw-pluck-point, made of beads. The program `chain` finds the energy of each mode with @eq:chn-coefficients and @eq:chn-mode-energy. Mode 1 has \qty{51.8}{\%} of the energy, and mode 2 has \qty{28.0}{\%}. The four largest shares, of the modes 1, 2, 3 and 6, add up to \qty{90.6}{\%}, but 99 per cent needs the 14 largest. @fig:chn-pluck-energy shows the shares.
 
 ::: figure fig:chn-pluck-energy {fig=m2-05-pluck-energy width=0.9}
 The share of the energy in each of the 20 modes of a chain of 20 masses plucked at block 5, from the program `chain`, on a logarithmic scale. Mode 1 has more than half. Modes 4, 8, 13 and 17 have little, because block 5 lies near one of their zeros.

@@ -1,7 +1,7 @@
 ---
 title: Hai cây cầu
 source: content/M2-oscillations-and-waves/03-resonance/01-rsn-bridges.md
-source_hash: "16e600d0"
+source_hash: "2d71a1e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hai cây cầu đặt ra bài toán của chương này. Mỗi cây cầu chuy�
 
 ## Cầu Thiên niên kỉ
 
-Cầu Thiên niên kỉ ở London là một cầu đi bộ bắc qua sông Thames, một cầu treo thấp với ba nhịp dài 81, 144 và 108 m và mặt cầu rộng 4 m [@dallard2001]. Cầu được khánh thành ngày 10 tháng 6 năm 2000. Trong ngày hôm đó có từ 80 000 tới 100 000 người đi qua cầu, với tới 2000 người cùng lúc trên mặt cầu. Mặt cầu đung đưa sang hai bên, chủ yếu ở nhịp phía nam với tần số khoảng 0,8 Hz, và ở nhịp giữa với tần số hơi dưới 0,5 Hz và 1,0 Hz. Các kĩ sư ước lượng bằng mắt gia tốc ngang lớn nhất là 200 tới 250 mili-g, tức là 2,0 tới $\qty{2.5}{m/s^2}$. Ở mức đó, nhiều người đi bộ không thể đi thẳng và phải bám vào lan can. Không thấy chuyển động thẳng đứng nào lớn.
+[Cầu Thiên niên kỉ]{.idx} ở London là một cầu đi bộ bắc qua sông Thames, một cầu treo thấp với ba nhịp dài 81, 144 và 108 m và mặt cầu rộng 4 m [@dallard2001]. Cầu được khánh thành ngày 10 tháng 6 năm 2000. Trong ngày hôm đó có từ 80 000 tới 100 000 người đi qua cầu, với tới 2000 người cùng lúc trên mặt cầu. Mặt cầu đung đưa sang hai bên, chủ yếu ở nhịp phía nam với tần số khoảng 0,8 Hz, và ở nhịp giữa với tần số hơi dưới 0,5 Hz và 1,0 Hz. Các kĩ sư ước lượng bằng mắt gia tốc ngang lớn nhất là 200 tới 250 mili-g, tức là 2,0 tới $\qty{2.5}{m/s^2}$. Ở mức đó, nhiều người đi bộ không thể đi thẳng và phải bám vào lan can. Không thấy chuyển động thẳng đứng nào lớn.
 
 Sự đung đưa không diễn ra liên tục. Nó lớn dần khi có nhiều người trên một nhịp, và giảm đi khi đám đông thưa bớt hay dừng bước. Vào Chủ nhật ngày 11 tháng 6, ít người được lên cầu hơn, và sự đung đưa hiếm khi xảy ra hơn hẳn. Ngày 12 tháng 6, cây cầu bị đóng lại để tìm nguyên nhân.
 
@@ -28,11 +28,11 @@ Các tần số của hai cây cầu và của các lực tác dụng lên chún
 
 ## Cầu Tacoma Narrows
 
-Cầu Tacoma Narrows là một cầu treo có nhịp chính dài 2800 foot (853 m), và chỉ rộng 39 foot (11,9 m). Nó được làm cứng bằng các dầm bản đặc cao 8 foot (2,4 m) dọc theo hai mép [@fuller2000]. Cầu được thông xe ngày 1 tháng 7 năm 1940. Ngay từ đầu, mặt cầu đã nhấp nhô thành sóng, nên được đặt biệt danh là Galloping Gertie. Cho tới tháng 11, người ta chỉ thấy các chuyển động thẳng đứng, với 0 tới 8 nút giữa hai tháp. Chuyển động thường gặp nhất không có nút và lặp lại 8 lần một phút, với tới 2 foot giữa điểm cao nhất và thấp nhất. Độ lớn của chuyển động không theo gió. Có lúc mặt cầu dịch chuyển vài foot trong gió 3 hay 4 dặm một giờ, có lúc lại đứng yên trong gió 35 dặm một giờ.
+[Cầu Tacoma Narrows]{.idx key="cầu Tacoma Narrows"} là một cầu treo có nhịp chính dài 2800 foot (853 m), và chỉ rộng 39 foot (11,9 m). Nó được làm cứng bằng các dầm bản đặc cao 8 foot (2,4 m) dọc theo hai mép [@fuller2000]. Cầu được thông xe ngày 1 tháng 7 năm 1940. Ngay từ đầu, mặt cầu đã nhấp nhô thành sóng, nên được đặt biệt danh là [Galloping Gertie]{.idx}. Cho tới tháng 11, người ta chỉ thấy các chuyển động thẳng đứng, với 0 tới 8 nút giữa hai tháp. Chuyển động thường gặp nhất không có nút và lặp lại 8 lần một phút, với tới 2 foot giữa điểm cao nhất và thấp nhất. Độ lớn của chuyển động không theo gió. Có lúc mặt cầu dịch chuyển vài foot trong gió 3 hay 4 dặm một giờ, có lúc lại đứng yên trong gió 35 dặm một giờ.
 
 Sáng ngày 7 tháng 11 năm 1940, gió thổi ở 40 tới 45 dặm một giờ (64 tới 72 km/h), mạnh hơn mọi cơn gió mà cây cầu đã gặp. Lúc 9 giờ 30, nhịp chính chuyển động lên xuống thành tám hay chín đoạn, ở 36 dao động một phút (0,60 Hz), với khoảng 3 foot giữa điểm cao nhất và điểm thấp nhất. Khoảng 10 giờ, chuyển động đột ngột thay đổi. Nhịp cầu bắt đầu xoắn quanh đường trục giữa, thành hai đoạn với một nút ở giữa nhịp, ở 14 rồi 12 lần xoắn một phút (0,23 và 0,20 Hz). Trong vài phút, góc xoắn tăng lên 35° về mỗi phía, tới mức từ một đầu cầu có thể thấy mặt đường ở một bên và mặt dưới của nó ở bên kia. Nhịp chính bị vỡ ngay sau 11 giờ.
 
-Một luồng gió đều đẩy mặt cầu, và mặt cầu xoắn ở một tần số của riêng nó. Lúc đầu, các kĩ sư thời đó đổ lỗi cho các xoáy mà gió tách ra khỏi một vật thành một dãy đều đặn, luân phiên từ phía trên và phía dưới của nó. Đó là một lực biến thiên tuần hoàn. Nhưng Billah và Scanlan ước lượng rằng gió của buổi sáng đó tách xoáy khỏi mặt cầu ở khoảng 1 Hz, gấp năm lần tần số xoắn [@billah1991].
+Một luồng gió đều đẩy mặt cầu, và mặt cầu xoắn ở một tần số của riêng nó. Lúc đầu, các kĩ sư thời đó đổ lỗi cho các [xoáy]{.idx key="tách xoáy"} mà gió tách ra khỏi một vật thành một dãy đều đặn, luân phiên từ phía trên và phía dưới của nó. Đó là một lực biến thiên tuần hoàn. Nhưng [Billah]{.idx key="Billah, K. Yusuf"} và [Scanlan]{.idx key="Scanlan, Robert H."} ước lượng rằng gió của buổi sáng đó tách xoáy khỏi mặt cầu ở khoảng 1 Hz, gấp năm lần tần số xoắn [@billah1991].
 
 ## Các câu hỏi
 

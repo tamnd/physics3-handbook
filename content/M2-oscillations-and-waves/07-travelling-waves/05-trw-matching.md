@@ -8,11 +8,11 @@ title: Impedance matching
 
 Sound in a tube of the cross-section $A_\mathrm{c}$ is a longitudinal wave. @sec:trw-power treated it with $\mu \to \rho A_\mathrm{c}$ and $F_\mathrm{T} \to YA_\mathrm{c}$. The same changes in @eq:trw-z give
 $$ Z = \sqrt{(YA_\mathrm{c})(\rho A_\mathrm{c})} = \rho v A_\mathrm{c} , $$ {#eq:trw-rho-v}
-with $v = \sqrt{Y/\rho}$. For sound in air or in water, $v$ is the speed of sound in that medium. When a wave meets a flat boundary at right angles, the area is the same on the two sides, so only the impedance per area $\rho v$ enters $\mathcal{R}$ and $\mathcal{T}$. By @eq:trw-energy, the fraction of the power that crosses is
+with $v = \sqrt{Y/\rho}$. For sound in air or in water, $v$ is the speed of sound in that medium. When a wave meets a flat boundary at right angles, the area is the same on the two sides, so only the [impedance per area]{.idx key="impedance!per area"} $\rho v$ enters $\mathcal{R}$ and $\mathcal{T}$. By @eq:trw-energy, the fraction of the power that crosses is
 $$ \frac{Z_2}{Z_1}\,\mathcal{T}^2 = \frac{4Z_1Z_2}{(Z_1 + Z_2)^2} . $$
 
 ::: example ex:trw-ultrasound (Why the doctor uses a gel)
-An ultrasound probe sends sound into the body. Between the probe and the skin there is either a thin layer of air or a gel. Air has $\rho = \qty{1.20}{kg/m^3}$ and $v = \qty{343}{m/s}$. Soft tissue has $\rho = \qty{1.06e3}{kg/m^3}$ and $v = \qty{1540}{m/s}$. The gel is mostly water, with $\rho = \qty{1.00e3}{kg/m^3}$ and $v = \qty{1480}{m/s}$. Find the fraction of the power that crosses from the air into the skin, and from the gel into the skin. The sound meets the skin at right angles.
+An [ultrasound probe]{.idx key="ultrasound, medical"} sends sound into the body. Between the probe and the skin there is either a thin layer of air or a [gel]{.idx key="gel, ultrasound"}. Air has $\rho = \qty{1.20}{kg/m^3}$ and $v = \qty{343}{m/s}$. Soft tissue has $\rho = \qty{1.06e3}{kg/m^3}$ and $v = \qty{1540}{m/s}$. The gel is mostly water, with $\rho = \qty{1.00e3}{kg/m^3}$ and $v = \qty{1480}{m/s}$. Find the fraction of the power that crosses from the air into the skin, and from the gel into the skin. The sound meets the skin at right angles.
 
 *Solution.* The impedances per area $\rho v$ are \qty{412}{kg/(m^2 s)} for air, \qty{1.63e6}{kg/(m^2 s)} for tissue and \qty{1.48e6}{kg/(m^2 s)} for the gel. From air into tissue the fraction is
 $$ \frac{4 \times 412 \times 1.63 \times 10^{6}}{(1.63 \times 10^{6} + 412)^2} = 1.01 \times 10^{-3} . $$
@@ -27,7 +27,7 @@ Sound from an ultrasound probe at the skin, (a) with a gap of air and (b) with a
 
 ## The quarter-wave layer
 
-The gel works because its impedance is close to that of tissue. When no such material exists, a thin layer between the two media can still remove the echo, for one frequency. Take a harmonic wave that comes from a string with the impedance $Z_1$, and a layer of length $d$ and impedance $Z_2$ between it and a string with the impedance $Z_3$. The wave is a long train, so its echoes from the two ends of the layer overlap.
+The gel works because its impedance is close to that of tissue. When no such material exists, a [thin layer]{.idx key="quarter-wave layer"} between the two media can still remove the echo, for one frequency. Take a harmonic wave that comes from a string with the impedance $Z_1$, and a layer of length $d$ and impedance $Z_2$ between it and a string with the impedance $Z_3$. The wave is a long train, so its echoes from the two ends of the layer overlap.
 
 ::: derivation der:trw-quarter (The quarter-wave layer)
 Choose $Z_2 = \sqrt{Z_1 Z_3}$. Then $Z_1/Z_2 = Z_2/Z_3$, and @eq:trw-coefficients gives the same reflection coefficient $r = (Z_1 - Z_2)/(Z_1 + Z_2)$ at the two joins, for a wave that comes from the left. A wave in the layer that comes back to the first join from the right has the coefficient $-r$. The coefficients of the first join are $1 + r$ into the layer and $1 - r$ out of it.
@@ -60,19 +60,19 @@ The program `sims/M2/join` sends a tone of \qty{500}{Hz} through the strings of 
 (a) A wave meets a layer between two strings and makes two echoes, one from each end of the layer. (b) The size of the reflection coefficient of @ex:trw-layer against the thickness of the layer, in wavelengths of the layer.
 :::
 
-The layer works for one frequency, and for those near it. The probe of an ultrasound scanner sends short pulses, which contain a band of frequencies. Its ceramic has an impedance about twenty times that of tissue, so the probe has a matching layer on its face. For a short pulse the best single layer has an impedance a little closer to that of the body than $\sqrt{Z_1Z_3}$, about $(Z_1Z_3^2)^{1/3}$ [@desilets1978]. The thin coating on a camera lens works in the same way for light.
+The layer works for one frequency, and for those near it. The probe of an ultrasound scanner sends short pulses, which contain a band of frequencies. Its ceramic has an impedance about twenty times that of tissue, so the probe has a [matching layer]{.idx key="quarter-wave layer!in an ultrasound probe"} on its face. For a short pulse the best single layer has an impedance a little closer to that of the body than $\sqrt{Z_1Z_3}$, about $(Z_1Z_3^2)^{1/3}$ [@desilets1978]. The thin [coating on a camera lens]{.idx key="antireflection coating"} works in the same way for light.
 
 ## A gradual change
 
-A third way avoids the join. Let the impedance change slowly, over a wavelength or more. Each short step of the change makes a small echo, and the echoes of all the steps arrive with all phases and cancel. @fig:trw-gradual (b) shows this for a change from $Z_1$ to $9Z_1$ spread over the length $l$, with the speed the same along the change, as for sound in a tube of growing width. A step, $l = 0$, reflects 0.8 of the wave, as in @ex:trw-layer. A change over one wavelength or more reflects less than 0.02.
+A third way avoids the join. Let the [impedance change slowly]{.idx key="impedance!gradual change of"}, over a wavelength or more. Each short step of the change makes a small echo, and the echoes of all the steps arrive with all phases and cancel. @fig:trw-gradual (b) shows this for a change from $Z_1$ to $9Z_1$ spread over the length $l$, with the speed the same along the change, as for sound in a tube of growing width. A step, $l = 0$, reflects 0.8 of the wave, as in @ex:trw-layer. A change over one wavelength or more reflects less than 0.02.
 
 ::: figure fig:trw-gradual {fig=m2-07-gradual width=1}
 (a) The bell of a trumpet: the tube widens slowly. (b) The size of the reflection coefficient at a gradual change of the impedance by a factor of 9, against the length of the change in wavelengths.
 :::
 
-The bell of a trumpet is such a change. The tube widens slowly into the room, so its impedance $\rho vA_\mathrm{c}$ grows slowly. Sound with a wavelength shorter than the bell leaves the tube with little echo. Sound with a longer wavelength sees an abrupt end and reflects back into the tube, and Chapter 8 shows how reflections at the ends of a tube make its notes.
+The [bell of a trumpet]{.idx key="trumpet!bell of"} is such a change. The tube widens slowly into the room, so its impedance $\rho vA_\mathrm{c}$ grows slowly. Sound with a wavelength shorter than the bell leaves the tube with little echo. Sound with a longer wavelength sees an abrupt end and reflects back into the tube, and Chapter 8 shows how reflections at the ends of a tube make its notes.
 
-The same ideas hold for electric signals. A signal in a coaxial cable is a wave, and E1 Chapter 13 found that its energy flows in the space between the wire and the tube. A cable has an impedance too, measured in ohms. Engineers end a cable with a resistor equal to its impedance, for the reason of the dashpot with $b = Z$: the resistor takes the wave as if the cable went on, and no echo comes back.
+The same ideas hold for electric signals. A signal in a [coaxial cable]{.idx} is a wave, and E1 Chapter 13 found that its energy flows in the space between the wire and the tube. A cable has an [impedance]{.idx key="coaxial cable!impedance of"} too, measured in ohms. Engineers end a cable with a resistor equal to its impedance, for the reason of the dashpot with $b = Z$: the resistor takes the wave as if the cable went on, and no echo comes back.
 
 ::: check chk:trw-matching
 1. Steel has $\rho v = \qty{3.96e7}{kg/(m^2 s)}$ and water \qty{1.48e6}{kg/(m^2 s)}. Find the fraction of the power of a sound wave in water that crosses into a steel wall at right angles.

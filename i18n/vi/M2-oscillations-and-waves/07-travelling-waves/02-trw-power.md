@@ -1,7 +1,7 @@
 ---
 title: Công suất và cường độ
 source: content/M2-oscillations-and-waves/07-travelling-waves/02-trw-power.md
-source_hash: "ddeb24f4"
+source_hash: "722ba5b9"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Lean lấy @eq:trw-power làm định nghĩa của $P$. Với $v \ne 0$, $F_\mat
 Một xung chuyển động sang phải. Tại một điểm ở sườn trước của nó, phần dây bên trái kéo phần dây bên phải với lực căng, dọc theo sợi dây. Hãy so sánh hướng của thành phần thẳng đứng của lực kéo với hướng mà điểm đó chuyển động.
 :::
 
-Ở sườn trước của một xung chuyển động sang phải, sợi dây dốc xuống, nên $\partial y/\partial x < 0$, và lực kéo thẳng đứng $-F_\mathrm{T}\,\partial y/\partial x$ hướng lên. Điểm đó cũng chuyển động lên, vì xung sắp tới. Lực và vận tốc cùng hướng, nên $P > 0$ và năng lượng chảy sang phải, cùng với xung. Ở sườn sau của xung, cả hai dấu đều đổi, và $P$ lại dương.
+Ở sườn trước của một xung chuyển động sang phải, sợi dây dốc xuống, nên $\partial y/\partial x < 0$, và lực kéo thẳng đứng $-F_\mathrm{T}\,\partial y/\partial x$ hướng lên. Điểm đó cũng chuyển động lên, vì xung sắp tới. Lực và vận tốc cùng hướng, nên $P > 0$ và [năng lượng chảy]{.idx key="dòng năng lượng trong sóng"} sang phải, cùng với xung. Ở sườn sau của xung, cả hai dấu đều đổi, và $P$ lại dương.
 
 Với một sóng $y = f(x - vt)$ chuyển động sang phải, $\partial y/\partial t = -v\,\partial y/\partial x$, và @eq:trw-power trở thành $P = F_\mathrm{T}v\,(\partial y/\partial x)^2$. Theo @eq:trw-energy-equal, đó là
 $$ P = v\,u . $$ {#eq:trw-power-u}
@@ -62,9 +62,9 @@ Một sóng trong không gian trải công suất của nó trên một diện t
 $$ I = \frac{P}{S} . $$ {#eq:trw-intensity}
 Đơn vị của nó là $\mathrm{W/m^2}$.
 
-Một sóng dọc trong một thanh có tiết diện $A_\mathrm{c}$ suy ra từ sợi dây bằng hai thay đổi. Mật độ khối lượng dài $\mu$ trở thành $\rho A_\mathrm{c}$, và lực căng $F_\mathrm{T}$ trở thành $YA_\mathrm{c}$, sao cho tốc độ là $\sqrt{Y/\rho}$ như trong @eq:weq-rod-speed. Độ dịch chuyển bây giờ là độ dời $s$ của mỗi lát dọc theo thanh. Với các thay đổi này, @eq:trw-power-harmonic cho $\langle P \rangle = \tfrac12\rho A_\mathrm{c} v\,\omega^2 s_0^2$, trong đó $s_0$ là biên độ của độ dời. Chia cho $A_\mathrm{c}$:
+Một [sóng dọc trong một thanh]{.idx key="thanh!sóng dọc trong"} có tiết diện $A_\mathrm{c}$ suy ra từ sợi dây bằng hai thay đổi. Mật độ khối lượng dài $\mu$ trở thành $\rho A_\mathrm{c}$, và lực căng $F_\mathrm{T}$ trở thành $YA_\mathrm{c}$, sao cho tốc độ là $\sqrt{Y/\rho}$ như trong @eq:weq-rod-speed. Độ dịch chuyển bây giờ là độ dời $s$ của mỗi lát dọc theo thanh. Với các thay đổi này, @eq:trw-power-harmonic cho $\langle P \rangle = \tfrac12\rho A_\mathrm{c} v\,\omega^2 s_0^2$, trong đó $s_0$ là biên độ của độ dời. Chia cho $A_\mathrm{c}$:
 $$ \langle I \rangle = \frac12\,\rho v\,\omega^2 s_0^2 . $$
-Diện tích đã mất đi. Âm thanh trong không khí có cùng dạng, với khối lượng riêng của không khí và tốc độ âm thanh trong không khí. Một nguồn nhỏ trải công suất của nó trên các mặt cầu ngày càng lớn, nên cường độ của nó giảm theo khoảng cách. Chương 11 tìm xem nó giảm như thế nào.
+Diện tích đã mất đi. Âm thanh trong không khí có cùng dạng, với khối lượng riêng của không khí và tốc độ âm thanh trong không khí. Một nguồn nhỏ trải công suất của nó trên [các mặt cầu ngày càng lớn]{.idx key="cường độ sóng!của một nguồn nhỏ"}, nên cường độ của nó giảm theo khoảng cách. Chương 11 tìm xem nó giảm như thế nào.
 
 ::: check chk:trw-power
 1. Một sóng chuyển động sang trái, $y = g(x + vt)$. Chứng tỏ rằng @eq:trw-power cho $P < 0$, và nói dấu đó có nghĩa là gì.

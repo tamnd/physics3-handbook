@@ -1,7 +1,7 @@
 ---
 title: Trở kháng
 source: content/M2-oscillations-and-waves/07-travelling-waves/03-trw-impedance.md
-source_hash: "90305acf"
+source_hash: "1e805f46"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Làm chuyển động đầu của một sợi dây
 
-Hãy đặt đầu của một sợi dây dài tại $x = 0$, trên một vòng nhẹ trượt trên một cột nhẵn (@fig:trw-drive-end). Một bàn tay làm vòng chuyển động lên xuống với vận tốc $w(t)$. Sợi dây dài tới mức không có sóng nào quay lại từ đầu xa của nó, nên sợi dây mang một sóng, $y = f(x - vt)$, chuyển động ra xa bàn tay.
+Hãy đặt đầu của một sợi dây dài tại $x = 0$, trên một [vòng nhẹ]{.idx key="vòng trên cột nhẵn"} trượt trên một cột nhẵn (@fig:trw-drive-end). Một bàn tay làm vòng chuyển động lên xuống với vận tốc $w(t)$. Sợi dây dài tới mức không có sóng nào quay lại từ đầu xa của nó, nên sợi dây mang một sóng, $y = f(x - vt)$, chuyển động ra xa bàn tay.
 
 ::: figure fig:trw-drive-end {fig=m2-07-drive-end width=1}
 (a) Đầu của một sợi dây dài là một vòng nhẹ trên một cột nhẵn. Một bàn tay làm vòng chuyển động với vận tốc $w$, và một sóng chuyển động ra xa vòng với tốc độ $v$. (b) Lực của bàn tay theo vận tốc của vòng.
@@ -36,20 +36,20 @@ $$ Z = \frac{F_\mathrm{T}}{v} = \sqrt{F_\mathrm{T}\mu} = \mu v . $$ {#eq:trw-z}
 
 Ba dạng này bằng nhau vì $v = \sqrt{F_\mathrm{T}/\mu}$. Đơn vị của $Z$ là $\mathrm{N/(m/s)} = \mathrm{kg/s}$. Một sợi dây có lực căng lớn hơn hoặc mật độ khối lượng dài lớn hơn có trở kháng lớn hơn: nó khó làm chuyển động hơn.
 
-@fig:trw-drive-end (b) cho thấy rằng sợi dây tác dụng lên bàn tay như một bộ giảm chấn. Một bộ giảm chấn với hằng số $b$ cần lực $bw$ để làm nó chuyển động với vận tốc $w$ (@eq:dmp-linear-drag), và sợi dây cần $Zw$. Bàn tay thực hiện công với tốc độ
+@fig:trw-drive-end (b) cho thấy rằng sợi dây tác dụng lên bàn tay như một [bộ giảm chấn]{.idx}. Một bộ giảm chấn với hằng số $b$ cần lực $bw$ để làm nó chuyển động với vận tốc $w$ (@eq:dmp-linear-drag), và sợi dây cần $Zw$. Bàn tay thực hiện công với tốc độ
 $$ P = Fw = Z w^2 . $$
 Với một bộ giảm chấn, công suất này trở thành nhiệt. Với một sợi dây, nó đi ra xa dọc theo sợi dây dưới dạng năng lượng của sóng. Hai kết quả phù hợp với nhau: với $w = \partial y/\partial t$, $Zw^2 = \mu v\,(\partial y/\partial t)^2 = v\,u$ theo @eq:trw-energy-equal, và đó lại là @eq:trw-power-u. Với một chuyển động điều hoà của đầu dây, vận tốc có biên độ $\omega A$, và công suất trung bình là $\tfrac12 Z\omega^2A^2$, như trong @eq:trw-power-harmonic.
 
 Sợi dây không biết cái gì làm đầu của nó chuyển động. Nó cần lực $Zw$ từ một bàn tay, một động cơ hay một sợi dây khác. Điều ngược lại cũng đúng. Nếu một bộ giảm chấn với $b = Z$ giữ đầu của một sợi dây, nó đẩy lên đầu dây đúng như phần dây nối dài sẽ đẩy. Khi đó một sóng tới bộ giảm chấn đi vào nó như thể sợi dây còn tiếp tục, và không có gì quay lại. @sec:trw-reflection kiểm tra điều này.
 
 ::: example ex:trw-guitar-z (Trở kháng của một dây đàn ghi ta)
-Dây thép trơn của @ex:weq-guitar có $\mu = \qty{5.55e-4}{kg/m}$ và $F_\mathrm{T} = \qty{70}{N}$. Tìm trở kháng của nó. Một bộ kích thích làm một đầu của dây chuyển động lên xuống với vận tốc có biên độ \qty{0.20}{m/s}. Coi như không có sóng nào quay lại từ đầu xa. Tìm biên độ của lực tác dụng lên sợi dây, và công suất trung bình đi vào nó.
+[Dây thép trơn]{.idx key="dây đàn ghita"} của @ex:weq-guitar có $\mu = \qty{5.55e-4}{kg/m}$ và $F_\mathrm{T} = \qty{70}{N}$. Tìm trở kháng của nó. Một bộ kích thích làm một đầu của dây chuyển động lên xuống với vận tốc có biên độ \qty{0.20}{m/s}. Coi như không có sóng nào quay lại từ đầu xa. Tìm biên độ của lực tác dụng lên sợi dây, và công suất trung bình đi vào nó.
 
 *Lời giải.* Theo @eq:trw-z,
 $$ Z = \sqrt{F_\mathrm{T}\mu} = \sqrt{(\qty{70}{N})\,(\qty{5.55e-4}{kg/m})} = \qty{0.197}{kg/s} . $$
 Lực có biên độ $Zw_0 = (\qty{0.197}{kg/s})\,(\qty{0.20}{m/s}) = \qty{0.039}{N}$, khoảng bằng trọng lượng của \qty{4}{g}. Giá trị trung bình của $w^2$ là $\tfrac12 w_0^2$, nên công suất trung bình là
 $$ \langle P \rangle = \frac12 Z w_0^2 = \frac12\,(\qty{0.197}{kg/s})\,(\qty{0.20}{m/s})^2 = \qty{3.9e-3}{W} . $$
-Một sợi dây có trở kháng nhỏ, nên nó nhận ít công suất từ bàn tay. Vì cùng lí do đó, nó truyền ít công suất cho không khí, và một cây đàn ghi ta cần một thân đàn để tạo ra một âm thanh to. Chương 8 trở lại với điều này.
+Một sợi dây có trở kháng nhỏ, nên nó nhận ít công suất từ bàn tay. Vì cùng lí do đó, nó truyền ít công suất cho không khí, và một cây đàn ghi ta cần một [thân đàn]{.idx key="đàn guitar!thân đàn"} để tạo ra một âm thanh to. Chương 8 trở lại với điều này.
 :::
 
 ::: check chk:trw-impedance

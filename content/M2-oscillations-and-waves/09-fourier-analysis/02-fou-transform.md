@@ -8,7 +8,7 @@ A clap, a click and a single beat of a drum do not repeat. They have no period, 
 
 Take one pulse $p(t)$ that is zero outside $-T/2 < t < T/2$, and repeat it with the period $T$. In one period the train is the pulse itself, so @eq:fou-coefficients gives
 $$ Tc_n = \int_{-T/2}^{T/2} p(t)\,e^{-i2\pi nt/T}\,\mathrm{d}t = \int_{-\infty}^{\infty} p(t)\,e^{-i2\pi f t}\,\mathrm{d}t \quad \text{at } f = \frac{n}{T} . $$
-The last integral does not depend on $T$. It is one function of the frequency $f$, and the numbers $Tc_n$ are its values at the frequencies $n/T$, which are $1/T$ apart. @fig:fou-pulse-train shows this for a rectangular pulse of width $t_w$. As $T$ grows from $2t_w$ to $8t_w$, the bars come closer together, but they stay under the same curve.
+The last integral does not depend on $T$. It is one function of the frequency $f$, and the numbers $Tc_n$ are its values at the frequencies $n/T$, which are $1/T$ apart. @fig:fou-pulse-train shows this for a [rectangular pulse]{.idx} of width $t_w$. As $T$ grows from $2t_w$ to $8t_w$, the bars come closer together, but they stay under the same curve.
 
 ::: figure fig:fou-pulse-train {fig=m2-09-pulse-train width=1}
 Trains of rectangular pulses of width $t_w$ with the periods $T = 2t_w$, $4t_w$ and $8t_w$ (left), and their spectra $Tc_n$ at the frequencies $n/T$ (right), under the dashed curve $t_w\operatorname{sinc}(ft_w)$. Watch the bars fill the curve as the period grows.
@@ -19,14 +19,14 @@ When $T$ grows without limit, the train becomes one pulse, and the sum @eq:fou-s
 ::: definition def:fou-transform (Fourier transform)
 The **Fourier transform** of a signal $x(t)$ is
 $$ X(f) = \int_{-\infty}^{\infty} x(t)\,e^{-i2\pi ft}\,\mathrm{d}t , $$ {#eq:fou-transform}
-and the signal comes back from it by the inverse transform
+and the signal comes back from it by the [inverse transform]{.idx key="Fourier transform!inverse"}
 $$ x(t) = \int_{-\infty}^{\infty} X(f)\,e^{i2\pi ft}\,\mathrm{d}f . $$ {#eq:fou-inverse}
 $X(f)$ has the units of $x$ times seconds. For a real signal, $X(-f) = \overline{X(f)}$.
 :::
 
-The transform with $f$ has no factors of $2\pi$ in front of the integrals; books that use $\omega$ put a $1/(2\pi)$ in front of one of them. Parseval's identity carries over to the transform, as a sum over $n$ becomes an integral over $f$ [@bracewell2000]:
+The transform with $f$ has no factors of $2\pi$ in front of the integrals; books that use $\omega$ put a $1/(2\pi)$ in front of one of them. [Parseval's identity]{.idx key="Parseval's identity!for the Fourier transform"} carries over to the transform, as a sum over $n$ becomes an integral over $f$ [@bracewell2000]:
 $$ \int_{-\infty}^{\infty} \lvert x(t)\rvert^2\,\mathrm{d}t = \int_{-\infty}^{\infty} \lvert X(f)\rvert^2\,\mathrm{d}f . $$ {#eq:fou-plancherel}
-So $\lvert X(f)\rvert^2$ is the energy of the signal per unit of frequency. A plot of it is the power spectrum, or more exactly the energy spectrum, of the pulse.
+So $\lvert X(f)\rvert^2$ is the energy of the signal per unit of frequency. A plot of it is the [power spectrum]{.idx}, or more exactly the energy spectrum, of the pulse.
 
 For the rectangular pulse of height 1 from $-t_w/2$ to $t_w/2$,
 $$ X(f) = \int_{-t_w/2}^{t_w/2} e^{-i2\pi ft}\,\mathrm{d}t = \frac{\sin\pi ft_w}{\pi f} = t_w\operatorname{sinc}(ft_w) , \qquad \operatorname{sinc}u = \frac{\sin\pi u}{\pi u} . $$ {#eq:fou-rect}
@@ -55,7 +55,7 @@ The transform is again a Gaussian. In time it falls to $e^{-\pi} = 0.043$ of its
 
 ## A decaying note {#sec:fou-decaying-note}
 
-A struck string, a bell or a tuning fork rings at its natural frequency $f_0$ and dies away. Chapter 2 found the motion @eq:dmp-underdamped. For light damping $\omega_\mathrm{d}$ is close to $\omega_0$, and we take the note as
+A struck string, a bell or a [tuning fork]{.idx} rings at its natural frequency $f_0$ and dies away. Chapter 2 found the motion @eq:dmp-underdamped. For light damping $\omega_\mathrm{d}$ is close to $\omega_0$, and we take the note as
 $$ x(t) = e^{-\gamma t/2}\cos 2\pi f_0 t \quad (t \ge 0) , $$
 and $x = 0$ before the strike. The amplitude falls as $e^{-\gamma t/2}$ and the energy as $e^{-\gamma t} = e^{-t/\tau}$, with $\tau = 1/\gamma$ of @eq:dmp-tau.
 
@@ -66,7 +66,7 @@ because the exponential tends to zero as $t$ grows. The second half gives the sa
 $$ \frac{\lvert X(f)\rvert^2}{\lvert X(f_0)\rvert^2} = \frac{(\gamma/2)^2}{(\gamma/2)^2 + 4\pi^2(f - f_0)^2} . $$ {#eq:fou-note-spectrum}
 :::
 
-With $\omega - \omega_0 = 2\pi(f - f_0)$, @eq:fou-note-spectrum is the Lorentzian @eq:rsn-lorentzian of Chapter 3. A struck oscillator rings with the spectrum of its own resonance curve. The power spectrum falls to half its peak where $2\pi\lvert f - f_0\rvert = \gamma/2$, so its full width at half height is
+With $\omega - \omega_0 = 2\pi(f - f_0)$, @eq:fou-note-spectrum is the Lorentzian @eq:rsn-lorentzian of Chapter 3. A struck oscillator rings with the spectrum of its own resonance curve. The power spectrum falls to half its peak where $2\pi\lvert f - f_0\rvert = \gamma/2$, so its [full width at half height]{.idx} is
 $$ \frac{\gamma}{2\pi} = \frac{1}{2\pi\tau} = \frac{f_0}{Q} . $$ {#eq:fou-note-width}
 This is $\Delta\omega/2\pi$ of @eq:rsn-width, now read from a note that dies away instead of from a drive. Two warnings about the words. The width is that of the power spectrum $\lvert X\rvert^2$, not of $\lvert X\rvert$, which is wider by the factor $\sqrt{3}$. And the time in @eq:fou-note-width is the decay time $\tau$ of the energy. The amplitude takes $2\tau$ to fall by the factor $e$. In terms of that time the width is $1/(\pi \cdot 2\tau)$, and @eq:dmp-q reads $Q = \omega_0\tau = \pi f_0 \cdot 2\tau$.
 

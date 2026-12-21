@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about chains are common, also among students who can find the modes. Each one below comes with the evidence against it.
+Five [wrong ideas]{.idx key="misconceptions!about chains"} about chains are common, also among students who can find the modes. Each one below comes with the evidence against it.
 
 ::: misconception mis:chn-infinite-modes (A chain has as many modes as a string)
 A chain of $N$ masses has $N$ modes, no more (@sec:chn-sine-modes). The shape of mode $N + 1$ is zero at every mass, and mode $N + 2$ is mode $N$ with its sign changed. A string has a mode for every $n$, because it has a point at every place.
@@ -25,5 +25,5 @@ The dispersion curve of a chain, drawn past the cut-off to $ka = 2\pi$. The two 
 :::
 
 ::: misconception mis:chn-mode-drive (A mode needs a drive to keep going)
-A normal mode is a free motion. Start the masses in the shape of mode $n$, and they keep that shape at $\omega_n$ with no force from outside (@eq:chn-superposition). In the lab of @sec:chn-beaded-string the hand only starts the mode, and the camera films the free swing. Friction makes it die out slowly.
+A [normal mode]{.idx key="normal mode!as a free motion"} is a free motion. Start the masses in the shape of mode $n$, and they keep that shape at $\omega_n$ with no force from outside (@eq:chn-superposition). In the lab of @sec:chn-beaded-string the hand only starts the mode, and the camera films the free swing. Friction makes it die out slowly.
 :::

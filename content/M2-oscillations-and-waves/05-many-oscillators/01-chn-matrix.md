@@ -2,7 +2,7 @@
 title: The matrix method
 ---
 
-Chapter 4 wrote the equations of two coupled masses as one matrix equation and found the modes as eigenvectors (@sec:cpl-eigenvalues). The method does not depend on the number of masses. This section writes the equations of a chain of $N$ masses, builds its matrix, and lets a computer find the modes. The next section finds them by hand.
+Chapter 4 wrote the equations of two coupled masses as one matrix equation and found the modes as eigenvectors (@sec:cpl-eigenvalues). The method does not depend on the number of masses. This section writes the equations of a [chain]{.idx key="chain of beads"} of $N$ masses, builds its matrix, and lets a computer find the modes. The next section finds them by hand.
 
 ## A chain of N masses
 
@@ -25,7 +25,7 @@ $$ m\ddot y_j = \kappa(y_{j+1} - y_j) - \kappa(y_j - y_{j-1}) = \kappa(y_{j+1} -
 
 @eq:chn-chain holds for the end blocks too, if we put
 $$ y_0 = 0, \qquad y_{N+1} = 0. $$ {#eq:chn-fixed-ends}
-These are the boundary conditions of a chain with fixed ends: the walls are "blocks" 0 and $N + 1$ that never move. Every chain in this chapter has fixed ends unless the text says otherwise. @sec:chn-symmetry treats a ring, which has no ends.
+These are the [boundary conditions]{.idx key="boundary conditions!fixed ends"} of a chain with fixed ends: the walls are "blocks" 0 and $N + 1$ that never move. Every chain in this chapter has fixed ends unless the text says otherwise. @sec:chn-symmetry treats a ring, which has no ends.
 
 Each block feels only its two neighbours. The force on block $j$ depends on the difference between $y_j$ and the mean of $y_{j-1}$ and $y_{j+1}$, so a block that sits on the straight line through its neighbours feels no force.
 
@@ -35,17 +35,17 @@ A chain of four blocks with $\kappa = \qty{50}{N/m}$ has the displacements $y_1 
 
 ## The stiffness matrix
 
-Collect the displacements in one column $\mathbf{y} = (y_1, y_2, \dots, y_N)$. Then the $N$ equations @eq:chn-chain are the matrix equation $\mathsf{M}\ddot{\mathbf{y}} = -\mathsf{K}\mathbf{y}$ of @eq:cpl-matrix, with the mass matrix $\mathsf{M} = m\mathsf{I}$ and the stiffness matrix
+Collect the displacements in one column $\mathbf{y} = (y_1, y_2, \dots, y_N)$. Then the $N$ equations @eq:chn-chain are the matrix equation $\mathsf{M}\ddot{\mathbf{y}} = -\mathsf{K}\mathbf{y}$ of @eq:cpl-matrix, with the mass matrix $\mathsf{M} = m\mathsf{I}$ and the [stiffness matrix]{.idx}
 $$ \mathsf{K} = \kappa\begin{pmatrix} 2 & -1 & & & \\ -1 & 2 & -1 & & \\ & \ddots & \ddots & \ddots & \\ & & -1 & 2 & -1 \\ & & & -1 & 2 \end{pmatrix}. $$ {#eq:chn-stiffness}
-The empty places are zeros. Row $j$ holds the coefficients of @eq:chn-chain with the sign changed: $2\kappa$ on the diagonal and $-\kappa$ beside it. A matrix whose only entries other than zero lie on the diagonal and the two lines beside it is tridiagonal. @fig:chn-matrix-grid draws it as a grid. The matrix is symmetric, because the spring between $j$ and $j + 1$ pulls on both blocks with the same force.
+The empty places are zeros. Row $j$ holds the coefficients of @eq:chn-chain with the sign changed: $2\kappa$ on the diagonal and $-\kappa$ beside it. A matrix whose only entries other than zero lie on the diagonal and the two lines beside it is [tridiagonal]{.idx key="matrix!tridiagonal"}. @fig:chn-matrix-grid draws it as a grid. The matrix is symmetric, because the spring between $j$ and $j + 1$ pulls on both blocks with the same force.
 
 ::: figure fig:chn-matrix-grid {fig=m2-05-matrix-grid width=0.6}
 The stiffness matrix of a chain of 8 blocks, in units of $\kappa$, as a grid of $8 \times 8$ squares. The diagonal squares hold 2, the squares on each side of the diagonal hold $-1$, and all other squares are empty, for 0. Row 4 is outlined: it gives the force on block 4 from blocks 3, 4 and 5.
 :::
 
-A mode is a motion $\mathbf{y} = \mathbf{u}\cos(\omega t - \varphi)$ in which every block moves with one angular frequency. Here $\mathbf{u} = (u_1, \dots, u_N)$ is the shape of the mode. Chapter 4 wrote the shape as $\mathbf{a}$, but in this chapter $a$ is the spacing. Put the mode into $\mathsf{M}\ddot{\mathbf{y}} = -\mathsf{K}\mathbf{y}$, and divide by $m\cos(\omega t - \varphi)$:
+A mode is a motion $\mathbf{y} = \mathbf{u}\cos(\omega t - \varphi)$ in which every block moves with one angular frequency. Here $\mathbf{u} = (u_1, \dots, u_N)$ is the [shape of the mode]{.idx key="mode shape"}. Chapter 4 wrote the shape as $\mathbf{a}$, but in this chapter $a$ is the spacing. Put the mode into $\mathsf{M}\ddot{\mathbf{y}} = -\mathsf{K}\mathbf{y}$, and divide by $m\cos(\omega t - \varphi)$:
 $$ \frac{\mathsf{K}}{m}\,\mathbf{u} = \omega^2\,\mathbf{u}. $$ {#eq:chn-eigen}
-So $\omega^2$ is an eigenvalue of $\mathsf{K}/m$, and the shape $\mathbf{u}$ is an eigenvector. A symmetric matrix of size $N \times N$ has $N$ real eigenvalues and $N$ eigenvectors at right angles to each other (Math 3.0 A1 Linear Algebra, the spectral theorem). So the chain has $N$ modes, no more and no fewer.
+So $\omega^2$ is an [eigenvalue]{.idx} of $\mathsf{K}/m$, and the shape $\mathbf{u}$ is an eigenvector. A symmetric matrix of size $N \times N$ has $N$ real eigenvalues and $N$ eigenvectors at right angles to each other (Math 3.0 A1 Linear Algebra, the [spectral theorem]{.idx}). So the chain has $N$ modes, no more and no fewer.
 
 ::: example ex:chn-three (Three masses)
 Find the modes of a chain of three blocks, and answer the questions of @fig:chn-predict.
@@ -70,12 +70,12 @@ The three modes of a chain of three blocks, as bars of the displacements $u_1$, 
 For more than three or four blocks, a computer finds the eigenvalues. The program `chain` of @sim:chn-chain does this for any masses and springs.
 
 ::: simulation sim:chn-chain (The modes of a chain) {sim=chain}
-The program `chain` (sims/M2/chain) finds the modes of a chain as the eigenvalues and the eigenvectors of its matrix by Jacobi rotations. For a uniform chain with fixed ends it compares them with the formula of @sec:chn-sine-modes, and they agree to $3 \times 10^{-14}\,\omega_0$ for $N$ up to 100. It also moves the chain, as a sum of modes and step by step, and it treats unequal masses, a ring and a chain of two kinds of masses. You choose $N$, the masses and the start.
+The program `chain` (sims/M2/chain) finds the modes of a chain as the eigenvalues and the eigenvectors of its matrix by [Jacobi rotations]{.idx key="Jacobi rotation"}. For a uniform chain with fixed ends it compares them with the formula of @sec:chn-sine-modes, and they agree to $3 \times 10^{-14}\,\omega_0$ for $N$ up to 100. It also moves the chain, as a sum of modes and step by step, and it treats unequal masses, a ring and a chain of two kinds of masses. You choose $N$, the masses and the start.
 :::
 
 ## The beaded string
 
-The same equations describe a string that carries beads (@fig:chn-beaded-string). Beads of mass $m$ sit a distance $a$ apart on a string with the tension $F_\mathrm{T}$, tied to two fixed posts. The beads move across the string, and $y_j$ is now the sideways displacement of bead $j$. The string between the beads has a negligible mass, and gravity is small next to the tension.
+The same equations describe a [string that carries beads]{.idx key="string!beaded"} (@fig:chn-beaded-string). Beads of mass $m$ sit a distance $a$ apart on a string with the tension $F_\mathrm{T}$, tied to two fixed posts. The beads move across the string, and $y_j$ is now the sideways displacement of bead $j$. The string between the beads has a negligible mass, and gravity is small next to the tension.
 
 The piece of string between bead $j$ and bead $j + 1$ makes a small angle with the line of the posts, with the slope $(y_{j+1} - y_j)/a$. For a small angle the sideways part of its pull on bead $j$ is the tension times the slope, $F_\mathrm{T}(y_{j+1} - y_j)/a$. The piece on the left pulls with $-F_\mathrm{T}(y_j - y_{j-1})/a$. So bead $j$ obeys @eq:chn-chain with
 $$ \kappa = \frac{F_\mathrm{T}}{a}. $$ {#eq:chn-string-kappa}

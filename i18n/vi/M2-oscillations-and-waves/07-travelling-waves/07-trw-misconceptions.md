@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/M2-oscillations-and-waves/07-travelling-waves/07-trw-misconceptions.md
-source_hash: "2611b711"
+source_hash: "5f9b288f"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Năm ý tưởng sai về năng lượng và sự phản xạ của sóng là phổ biến. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
+Năm [ý tưởng sai]{.idx key="quan niệm sai!về sóng chạy"} về năng lượng và sự phản xạ của sóng là phổ biến. Mỗi ý tưởng dưới đây đi kèm với bằng chứng chống lại nó.
 
 ::: misconception mis:trw-crest-energy (Tại một đỉnh, năng lượng của sóng hoàn toàn là thế năng)
 Trong một dao động tử, năng lượng hoàn toàn là thế năng ở li độ lớn nhất. Trên một sợi dây, thế năng đến từ sự giãn, vốn đi theo độ dốc, chứ không đến từ độ cao. Tại một đỉnh, độ dốc bằng không và dây đứng yên trong một khoảnh khắc, nên cả hai năng lượng đều bằng không (@eq:trw-energy-equal). Năng lượng của một sóng điều hòa lớn nhất ở nơi dây cắt đường đứng yên của nó, nơi nó dốc nhất và nhanh nhất (@sec:trw-energy, @fig:trw-energy-harmonic).

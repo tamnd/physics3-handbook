@@ -1,7 +1,7 @@
 ---
 title: Thời gian và tần số
 source: content/M2-oscillations-and-waves/09-fourier-analysis/03-fou-uncertainty.md
-source_hash: "73bda8bd"
+source_hash: "b8101641"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Các đoạn âm ngắn {#sec:fou-bursts}
 
-Bật một âm có tần số $f_0$ trong thời gian $t_w$ rồi tắt. Đoạn âm này là âm đó nhân với một hình chữ nhật có độ rộng $t_w$. Nhân một tín hiệu với $e^{i2\pi f_0t}$ làm dịch biến đổi của nó một đoạn $f_0$, vì các hàm mũ trong @eq:fou-transform gộp lại thành $e^{-i2\pi(f - f_0)t}$. Vậy gần $f_0$, phổ của đoạn âm là @eq:fou-rect dịch tới $f_0$:
+Bật một âm có tần số $f_0$ trong thời gian $t_w$ rồi tắt. [Đoạn âm]{.idx key="đoạn âm"} này là âm đó nhân với một hình chữ nhật có độ rộng $t_w$. Nhân một tín hiệu với $e^{i2\pi f_0t}$ làm dịch biến đổi của nó một đoạn $f_0$, vì các hàm mũ trong @eq:fou-transform gộp lại thành $e^{-i2\pi(f - f_0)t}$. Vậy gần $f_0$, phổ của đoạn âm là @eq:fou-rect dịch tới $f_0$:
 $$ \lvert X(f)\rvert \propto \left\lvert\operatorname{sinc}\left((f - f_0)t_w\right)\right\rvert , $$
 với các điểm không đầu tiên tại $f_0 \pm 1/t_w$. @fig:fou-bursts vẽ các đoạn âm gồm 3, 10 và 30 chu kì của một âm ở $\qty{100}{Hz}$. Đoạn âm càng dài thì đỉnh của nó càng hẹp. Chương trình của @sim:fou-fourier tìm thấy các điểm không đầu tiên cách âm $\qty{33.3333}{Hz}$, $\qty{10.0000}{Hz}$ và $\qty{3.3333}{Hz}$, và độ dài nhân với khoảng cách này bằng $1{,}0000$ với mỗi đoạn âm.
 
@@ -34,9 +34,9 @@ $$ \sigma_t\,\sigma_f \ge \frac{1}{4\pi} , $$ {#eq:fou-uncertainty}
 và dấu bằng chỉ xảy ra với một hàm Gauss, $e^{-\pi t^2/t_0^2}$ dịch theo thời gian và theo tần số.
 :::
 
-Gabor suy ra @eq:fou-uncertainty cho các tín hiệu năm 1946 [@gabor1946], từ bất đẳng thức Cauchy và Schwarz và @eq:fou-plancherel. Với một đoạn âm, hãy áp dụng nó riêng cho đỉnh tại $f_0$: việc dịch đi $f_0$ không làm thay đổi $\sigma_f$. Hãy kiểm tra dấu bằng với hàm Gauss. Trọng số $\lvert x\rvert^2 = e^{-2\pi t^2/t_0^2}$ là một đường phân bố chuẩn với $\sigma_t = t_0/(2\sqrt{\pi})$, và theo @eq:fou-gaussian trọng số $\lvert X\rvert^2 = t_0^2e^{-2\pi t_0^2f^2}$ có $\sigma_f = 1/(2\sqrt{\pi}\,t_0)$. Tích bằng $1/(4\pi) = 0{,}0796$.
+[Gabor]{.idx key="Gabor, Dennis"} suy ra @eq:fou-uncertainty cho các tín hiệu năm 1946 [@gabor1946], từ [bất đẳng thức Cauchy và Schwarz]{.idx key="bất đẳng thức Cauchy-Schwarz"} và @eq:fou-plancherel. Với một đoạn âm, hãy áp dụng nó riêng cho đỉnh tại $f_0$: việc dịch đi $f_0$ không làm thay đổi $\sigma_f$. Hãy kiểm tra dấu bằng với hàm Gauss. Trọng số $\lvert x\rvert^2 = e^{-2\pi t^2/t_0^2}$ là một đường phân bố chuẩn với $\sigma_t = t_0/(2\sqrt{\pi})$, và theo @eq:fou-gaussian trọng số $\lvert X\rvert^2 = t_0^2e^{-2\pi t_0^2f^2}$ có $\sigma_f = 1/(2\sqrt{\pi}\,t_0)$. Tích bằng $1/(4\pi) = 0{,}0796$.
 
-Các xung khác cho kết quả kém hơn. @fig:fou-widths vẽ ba xung có cùng $\sigma_t$. Một hàm mũ hai phía $e^{-\lvert t\rvert/a}$ có $\sigma_t\sigma_f = 1/(2\sqrt{2}\,\pi) = 0{,}113$, và một xung Hann trơn $\cos^2(\pi t/L)$ trên $\lvert t\rvert < L/2$ có $0{,}0817$, gần với cận. Hình chữ nhật có $\sigma_t$ hữu hạn nhưng $\sigma_f$ vô hạn. $\lvert X\rvert^2$ của nó chỉ giảm theo $1/f^2$, nên tích phân của $f^2\lvert X\rvert^2$ không hội tụ. Các bước nhảy ở hai mép cần những tần số ngày càng cao. Với một hình chữ nhật, @eq:fou-rough-rule với các độ rộng toàn phần là phát biểu có ích.
+Các xung khác cho kết quả kém hơn. @fig:fou-widths vẽ ba xung có cùng $\sigma_t$. Một hàm mũ hai phía $e^{-\lvert t\rvert/a}$ có $\sigma_t\sigma_f = 1/(2\sqrt{2}\,\pi) = 0{,}113$, và một [xung Hann]{.idx} trơn $\cos^2(\pi t/L)$ trên $\lvert t\rvert < L/2$ có $0{,}0817$, gần với cận. Hình chữ nhật có $\sigma_t$ hữu hạn nhưng $\sigma_f$ vô hạn. $\lvert X\rvert^2$ của nó chỉ giảm theo $1/f^2$, nên tích phân của $f^2\lvert X\rvert^2$ không hội tụ. Các bước nhảy ở hai mép cần những tần số ngày càng cao. Với một hình chữ nhật, @eq:fou-rough-rule với các độ rộng toàn phần là phát biểu có ích.
 
 ::: figure fig:fou-widths {fig=m2-09-widths width=1}
 (a) Ba xung có cùng độ rộng căn quân phương $\sigma_t = \qty{1}{ms}$. (b) Mặt phẳng của $\sigma_t$ và $\sigma_f$, trên các trục logarit. Không có tín hiệu nào nằm trong vùng tô màu; đường thẳng là cận @eq:fou-uncertainty. Các chấm là một hàm Gauss, một hàm mũ hai phía và một xung Hann, ở ba độ rộng khác nhau. Hãy xem xung nào nằm trên đường thẳng.
@@ -60,13 +60,13 @@ Bây giờ đến các câu hỏi ở @fig:fou-predict. Đoạn âm gồm bốn 
 
 ## Radar và độ rộng của xung {#sec:fou-radar}
 
-Một radar phát một xung sóng vô tuyến ngắn và đo thời gian của tín hiệu dội về. Hai mục tiêu ở các khoảng cách chênh nhau $\Delta d$ gửi về các tín hiệu dội cách nhau $2\Delta d/c$ theo thời gian. Hai tín hiệu dội chỉ được thấy là hai khi chúng không chồng lên nhau, nên một xung dài $t_w$ tách được các mục tiêu cách nhau ít nhất $ct_w/2$. Một xung $\qty{1}{\mu s}$ cho $\const{c} \times \qty{1}{\mu s}/2 = \qty{150}{m}$. Để tách các mục tiêu cách nhau $\qty{15}{m}$, xung phải dài $\qty{0.1}{\mu s}$, và theo @eq:fou-rough-rule khi đó nó chiếm một dải khoảng $\qty{10}{MHz}$. Độ phân giải tốt về khoảng cách phải trả bằng độ rộng về tần số, mà giấy phép vô tuyến phải cấp cho.
+Một [radar]{.idx key="rađa!độ phân giải khoảng cách"} phát một xung sóng vô tuyến ngắn và đo thời gian của tín hiệu dội về. Hai mục tiêu ở các khoảng cách chênh nhau $\Delta d$ gửi về các tín hiệu dội cách nhau $2\Delta d/c$ theo thời gian. Hai tín hiệu dội chỉ được thấy là hai khi chúng không chồng lên nhau, nên một xung dài $t_w$ tách được các mục tiêu cách nhau ít nhất $ct_w/2$. Một xung $\qty{1}{\mu s}$ cho $\const{c} \times \qty{1}{\mu s}/2 = \qty{150}{m}$. Để tách các mục tiêu cách nhau $\qty{15}{m}$, xung phải dài $\qty{0.1}{\mu s}$, và theo @eq:fou-rough-rule khi đó nó chiếm một dải khoảng $\qty{10}{MHz}$. Độ phân giải tốt về khoảng cách phải trả bằng độ rộng về tần số, mà giấy phép vô tuyến phải cấp cho.
 
 ## Cầu nối tới vật lí lượng tử {#sec:fou-quantum-bridge}
 
-Trong vật lí lượng tử, một hạt là một sóng, và tần số của sóng bằng năng lượng của nó chia cho hằng số Planck, $E = hf$. Khi đó một trạng thái tồn tại trong một thời gian có độ rộng $\sigma_t$ có năng lượng với độ rộng $\sigma_E = h\sigma_f$, và @eq:fou-uncertainty cho
+Trong vật lí lượng tử, một hạt là một sóng, và tần số của sóng bằng năng lượng của nó chia cho [hằng số Planck]{.idx}, $E = hf$. Khi đó một trạng thái tồn tại trong một thời gian có độ rộng $\sigma_t$ có năng lượng với độ rộng $\sigma_E = h\sigma_f$, và @eq:fou-uncertainty cho
 $$ \sigma_E\,\sigma_t \ge \frac{h}{4\pi} = \frac{\hbar}{2} . $$
-Một nguyên tử ở trạng thái kích thích chỉ trong một thời gian ngắn phát ra một vạch ánh sáng có độ rộng về năng lượng, vì cùng lí do khiến một nốt tắt dần có độ rộng về tần số (@eq:fou-note-width). Cùng định lí đó trong không gian, với số sóng thay cho tần số, là hệ thức Heisenberg cho vị trí và động lượng. Tập Q1 sẽ bàn về nó. Vật lí của cơ học lượng tử là mới; toán học là toán học của mục này.
+Một nguyên tử ở trạng thái kích thích chỉ trong một thời gian ngắn phát ra một vạch ánh sáng có độ rộng về năng lượng, vì cùng lí do khiến một nốt tắt dần có độ rộng về tần số (@eq:fou-note-width). Cùng định lí đó trong không gian, với số sóng thay cho tần số, là [hệ thức Heisenberg]{.idx key="hệ thức bất định Heisenberg"} cho vị trí và động lượng. Tập Q1 sẽ bàn về nó. Vật lí của cơ học lượng tử là mới; toán học là toán học của mục này.
 
 ::: check chk:fou-uncertainty
 1. Một đoạn âm kéo dài $\qty{20}{ms}$. Đỉnh của nó trong một phổ rộng khoảng bao nhiêu?

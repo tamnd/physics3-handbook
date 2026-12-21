@@ -1,7 +1,7 @@
 ---
 title: Công suất và độ rộng của một cộng hưởng
 source: content/M2-oscillations-and-waves/03-resonance/04-rsn-power.md
-source_hash: "a72518e3"
+source_hash: "6eed05ba"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,11 +47,11 @@ Công suất trung bình mà lực cưỡng bức truyền cho vật, theo đơn
 :::
 
 ::: definition def:rsn-width (Độ rộng của một cộng hưởng)
-**Độ rộng cộng hưởng** là độ rộng toàn phần $\Delta\omega$ của đường cong công suất trung bình theo tần số cưỡng bức, đo giữa hai điểm mà tại đó công suất bằng một nửa giá trị đỉnh. Với một dao động tử có lực cản bậc nhất, nó bằng $\Delta\omega = \gamma = \omega_0/Q$, nên
+**Độ rộng cộng hưởng** là độ rộng toàn phần $\Delta\omega$ của đường cong [công suất trung bình]{.idx key="công suất!trung bình, của dao động tử cưỡng bức"} theo tần số cưỡng bức, đo giữa hai điểm mà tại đó công suất bằng một nửa giá trị đỉnh. Với một dao động tử có lực cản bậc nhất, nó bằng $\Delta\omega = \gamma = \omega_0/Q$, nên
 $$ Q = \frac{\omega_0}{\Delta\omega} = \frac{f_0}{\Delta f} . $$ {#eq:rsn-q-width}
 :::
 
-Điều này cho một cách thứ hai để đo $Q$. Chương 2 đo nó từ dao động tắt dần tự do, bằng cách đếm số lần dao động. Ở đây ta cưỡng bức dao động tử ở một dải tần số, tìm đỉnh công suất của nó và hai điểm mà tại đó công suất lớn bằng một nửa, rồi chia. Hai cách phải cho cùng kết quả, vì cả hai đều đo cùng một $\gamma$. Bài thí nghiệm của chương này làm cả hai cách với một chiếc li rượu thủy tinh.
+Điều này cho một cách thứ hai để đo $Q$. Chương 2 đo nó từ dao động tắt dần tự do, bằng cách đếm số lần dao động. Ở đây ta cưỡng bức dao động tử ở một dải tần số, tìm đỉnh công suất của nó và [hai điểm mà tại đó công suất lớn bằng một nửa]{.idx key="điểm nửa công suất"}, rồi chia. Hai cách phải cho cùng kết quả, vì cả hai đều đo cùng một $\gamma$. Bài thí nghiệm của chương này làm cả hai cách với một chiếc li rượu thủy tinh.
 
 E1, Chương 11, đã tìm ra cùng độ rộng đó cho một mạch RLC nối tiếp, $\Delta\omega = R/L = \omega_0/Q$. Chương đó viết $\gamma$ cho $R/2L$, tốc độ giảm của biên độ, và các điểm nửa công suất của nó có dạng $\sqrt{\omega_0^2 + \gamma^2} \pm \gamma$. $\gamma$ của ta là tốc độ giảm của năng lượng, lớn gấp đôi, nên hai dạng là như nhau.
 
@@ -59,7 +59,7 @@ E1, Chương 11, đã tìm ra cùng độ rộng đó cho một mạch RLC nối
 
 Gần một cộng hưởng nhọn, chỉ các tần số gần $\omega_0$ là quan trọng. Viết $\omega_0^2 - \omega^2 = (\omega_0 + \omega)(\omega_0 - \omega) \approx 2\omega_0(\omega_0 - \omega)$ và $\gamma\omega \approx \gamma\omega_0$. Khi đó
 $$ \frac{\langle P\rangle}{P_\mathrm{max}} \approx \frac{(\gamma/2)^2}{(\omega - \omega_0)^2 + (\gamma/2)^2} . $$ {#eq:rsn-lorentzian}
-Một đường cong có dạng này là một **đường Lorentz**. Nó đối xứng quanh $\omega_0$, giảm còn một nửa ở $\omega_0 \pm \gamma/2$, và ở xa đỉnh nó giảm theo $1/(\omega - \omega_0)^2$. Cùng dạng này mô tả một vạch phổ của nguyên tử và đáp ứng của một mạch điều hưởng. @fig:rsn-lorentzian so sánh nó với đường cong chính xác. Với $Q = 10$, khó phân biệt hai đường; với $Q = 2$, đường chính xác nghiêng về bên phải, vì công suất giảm về không tại $\omega = 0$ nhưng chỉ giảm chậm ở tần số cao.
+Một đường cong có dạng này là một **đường Lorentz**. Nó đối xứng quanh $\omega_0$, giảm còn một nửa ở $\omega_0 \pm \gamma/2$, và ở xa đỉnh nó giảm theo $1/(\omega - \omega_0)^2$. Cùng dạng này mô tả một [vạch phổ]{.idx} của nguyên tử và đáp ứng của một mạch điều hưởng. @fig:rsn-lorentzian so sánh nó với đường cong chính xác. Với $Q = 10$, khó phân biệt hai đường; với $Q = 2$, đường chính xác nghiêng về bên phải, vì công suất giảm về không tại $\omega = 0$ nhưng chỉ giảm chậm ở tần số cao.
 
 ::: figure fig:rsn-lorentzian {fig=m2-03-lorentzian width=1}
 Đường cong công suất chính xác của @eq:rsn-power (nét liền) và đường Lorentz của @eq:rsn-lorentzian (nét đứt). (a) Với $Q = 2$, hai đường khác nhau thấy rõ ở xa đỉnh. (b) Với $Q = 10$, chúng gần như trùng nhau. Chú ý thang khác nhau của hai trục tần số.
@@ -74,7 +74,7 @@ Một đường cong có dạng này là một **đường Lorentz**. Nó đối
 :::
 
 ::: example ex:rsn-quartz (Âm thoa thạch anh của đồng hồ)
-Một chiếc đồng hồ thạch anh giữ nhịp thời gian bằng một âm thoa thạch anh nhỏ có $f_0 = \qty{32768}{Hz}$, tức là $2^{15}$ hertz, nên 15 lần chia đôi tần số cho một tiếng tích mỗi giây. Blaauwgeers và cộng sự đã đo cộng hưởng của các âm thoa như vậy [@blaauwgeers2007]. Trong chân không của vỏ kín, một âm thoa ở nhiệt độ phòng có độ rộng khoảng $\Delta f = \qty{1.2}{Hz}$. Khi vỏ được mở ra không khí trong phòng, độ rộng tăng lên khoảng $\qty{4.3}{Hz}$. Tìm $Q$ trong mỗi trường hợp, và thời gian $1/\gamma$ để năng lượng của âm thoa tự do giảm đi $e$ lần.
+Một chiếc [đồng hồ thạch anh]{.idx} giữ nhịp thời gian bằng một [âm thoa thạch anh]{.idx} nhỏ có $f_0 = \qty{32768}{Hz}$, tức là $2^{15}$ hertz, nên 15 lần chia đôi tần số cho một tiếng tích mỗi giây. [Blaauwgeers]{.idx key="Blaauwgeers, R."} và cộng sự đã đo cộng hưởng của các âm thoa như vậy [@blaauwgeers2007]. Trong chân không của vỏ kín, một âm thoa ở nhiệt độ phòng có độ rộng khoảng $\Delta f = \qty{1.2}{Hz}$. Khi vỏ được mở ra không khí trong phòng, độ rộng tăng lên khoảng $\qty{4.3}{Hz}$. Tìm $Q$ trong mỗi trường hợp, và thời gian $1/\gamma$ để năng lượng của âm thoa tự do giảm đi $e$ lần.
 
 Theo @eq:rsn-q-width, $Q = 32768/1{,}2 = 2{,}7\times10^4$ trong chân không và $32768/4{,}3 = 7600$ trong không khí. Tốc độ giảm của năng lượng là $\gamma = \Delta\omega = 2\pi\Delta f$. Vậy $1/\gamma = 1/(2\pi\times\qty{1.2}{Hz}) = \qty{0.13}{s}$ trong chân không, và $\qty{37}{ms}$ trong không khí. Một cộng hưởng nhọn là điều một chiếc đồng hồ cần: âm thoa chỉ đáp lại một dải tần số hẹp quanh tần số của nó, và mạch của đồng hồ khóa theo nó. Không khí lấy đi phần lớn năng lượng, vì thế âm thoa được bịt kín trong một vỏ đã hút hết không khí.
 :::

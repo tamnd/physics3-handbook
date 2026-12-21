@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cộng hưởng của một chiếc li rượu"
 source: content/M2-oscillations-and-waves/03-resonance/07-rsn-glass-lab.md
-source_hash: "a90bab6e"
+source_hash: "a1014d70"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,8 +105,8 @@ Hai phương pháp không đòi hỏi cùng một sự cẩn thận. Tiếng ng�
 
 ## Điều mà một chiếc li thật thêm vào
 
-Một chiếc li thật không tròn hoàn hảo. Thành li của nó dày hơn một chút ở một phía, và khi đó hai hình bầu dục của @fig:rsn-lab-setup (a) có tần số hơi khác nhau. Miệng li có hai mode, một cặp đôi, cách nhau một phần của hertz hay vài hertz. Một cú gõ kích thích cả hai, và khi đó tiếng ngân có phách, với tần số phách bằng khoảng cách giữa chúng. Một lần quét có thể cho thấy hai đỉnh, hoặc một đỉnh quá rộng. Hãy gõ ở vài điểm của miệng li và tìm phách trong tiếng ngân trước khi tin vào một giá trị $Q$ duy nhất.
+Một chiếc li thật không tròn hoàn hảo. Thành li của nó dày hơn một chút ở một phía, và khi đó hai hình bầu dục của @fig:rsn-lab-setup (a) có tần số hơi khác nhau. Miệng li có hai mode, một [cặp đôi]{.idx key="li rượu!cặp đôi"}, cách nhau một phần của hertz hay vài hertz. Một cú gõ kích thích cả hai, và khi đó tiếng ngân có phách, với tần số phách bằng khoảng cách giữa chúng. Một lần quét có thể cho thấy hai đỉnh, hoặc một đỉnh quá rộng. Hãy gõ ở vài điểm của miệng li và tìm phách trong tiếng ngân trước khi tin vào một giá trị $Q$ duy nhất.
 
-Một ngón tay ướt miết quanh miệng li cũng làm chiếc li hát lên. Ma sát của một ngón tay ướt lớn hơn khi nó trượt chậm, nên nó đẩy mạnh hơn khi miệng li chuyển động cùng chiều với ngón tay so với khi miệng li chuyển động ngược chiều. Vì vậy ma sát nuôi chuyển động cùng pha với vận tốc của nó, như những người đi bộ trên Cầu Thiên niên kỉ trong @sec:rsn-applications. Đây là một lực cưỡng bức mà chuyển động tự tạo ra cho mình, và tần số của nó là $f_0$ dù ngón tay đi nhanh hay chậm.
+Một ngón tay ướt miết quanh miệng li cũng làm chiếc li hát lên. Ma sát của một ngón tay ướt lớn hơn khi nó trượt chậm, nên nó đẩy mạnh hơn khi miệng li chuyển động cùng chiều với ngón tay so với khi miệng li chuyển động ngược chiều. Vì vậy ma sát nuôi chuyển động cùng pha với vận tốc của nó, như những người đi bộ trên Cầu Thiên niên kỉ trong @sec:rsn-applications. Đây là một [lực cưỡng bức mà chuyển động tự tạo ra cho mình]{.idx key="dao động tự kích"}, và tần số của nó là $f_0$ dù ngón tay đi nhanh hay chậm.
 
 Với một chiếc điện thoại, bạn vẫn làm được một nửa bài thực hành. Gõ vào chiếc li, và tìm $f_0$ và $Q$ từ tiếng ngân. Đổ một ít nước vào li và gõ lại: $f_0$ giảm, vì nước chuyển động cùng thành li. Một cái chai, một cái bát hay một chiếc cốc kim loại cũng dùng được. Một chiếc cốc nhựa dày có $Q$ thấp, và tiếng ngân của nó tắt trong vài phần trăm của một giây.
