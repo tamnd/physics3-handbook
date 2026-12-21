@@ -1,0 +1,399 @@
+# The notation of shelf B, Physics of life, Earth and technology (docs/content-format.md, section 1, and
+# docs/plan/40-the-chapter.md).
+#
+# Each symbol has the fields of notation/A.yaml: latex, macro, meaning, concept (an id of concepts/, or ""), volume (the
+# volume and the chapter folder where the symbol is first used) and local (true when the meaning holds only in that
+# chapter).
+#
+# The source of the B1 entries is the notation table of docs/plan/volumes/B1.md, section 1. The quantities of each
+# chapter go into quantities.yaml, and the symbols of its table of symbols into notation/registry.yaml, in the pull
+# request of the chapter. B1 has six letters with a local meaning: phi is the lean angle in Chapter 5 and the relative
+# humidity in Chapter 11; c is the trail in Chapter 5 and the speed of light in Chapters 6 and 10; k is the thermal
+# conductivity in Chapter 6 and the wave number in Chapter 9; D is the thermal diffusivity in Chapter 6 and the
+# deviation in Chapter 10; n is the mode number in Chapter 9 and the refractive index in Chapter 10; tau is a time
+# constant in Chapter 6 and the optical depth in Chapter 10. The microwave lab of Chapter 6 uses c for the speed of
+# light; the trail does not appear in that chapter.
+
+conventions:
+  - Temperatures are in kelvin in the formulas and in degrees Celsius in the kitchen and the weather, with the change at first use.
+  - Food energy is in kilojoules, with the kilocalorie of the food label at first use (1 kcal = 4.184 kJ).
+  - Speeds of cars are in km/h beside m/s, and a deceleration in a crash is given in multiples of g beside SI.
+  - g is the standard value of constants.yaml unless a section needs the local value.
+  - A named number (Re, Fr, Bi, HIC) is upright.
+  - Each measured value carries its uncertainty and the way it was found; a value from a model that the text has not checked against data is called a model value.
+  - A lab whose readings were not measured with the listed kit uses simulated readings, and the text and the caption both say "simulated".
+
+symbols:
+  # B1 Physics of Everyday Things
+  - latex: '\vec v'
+    macro: ""
+    meaning: velocity
+    concept: velocity
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'v'
+    macro: ""
+    meaning: speed
+    concept: ""
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: '\theta'
+    macro: ""
+    meaning: launch angle above the horizontal
+    concept: projectile-motion
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: density of the air or of the fluid
+    concept: ""
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'C_\mathrm{D}'
+    macro: ""
+    meaning: drag coefficient
+    concept: drag-force
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'C_\mathrm{L}'
+    macro: ""
+    meaning: lift coefficient
+    concept: lift-coefficient
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: cross-section area of a ball or a body
+    concept: ""
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'F_\mathrm{D}'
+    macro: ""
+    meaning: drag force
+    concept: drag-force
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'F_\mathrm{M}'
+    macro: ""
+    meaning: Magnus force
+    concept: magnus-force
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: spin, the angular speed of a ball; the angular frequency in Chapter 9
+    concept: angular-velocity
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'S'
+    macro: ""
+    meaning: spin parameter r omega / v
+    concept: spin-parameter
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: '\mathrm{Re}'
+    macro: ""
+    meaning: Reynolds number rho v d / eta
+    concept: ""
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: '\eta'
+    macro: ""
+    meaning: dynamic viscosity
+    concept: ""
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'L_\mathrm{D}'
+    macro: ""
+    meaning: drag length 2m / (rho C_D A)
+    concept: drag-length
+    volume: B1/01-kicks-and-throws
+    local: false
+  - latex: 'F_\mathrm{N}'
+    macro: ""
+    meaning: normal force, the ground reaction force
+    concept: ground-reaction-force
+    volume: B1/02-running-and-jumping
+    local: false
+  - latex: 't_\mathrm{c}'
+    macro: ""
+    meaning: contact time
+    concept: contact-time
+    volume: B1/02-running-and-jumping
+    local: false
+  - latex: 't_\mathrm{f}'
+    macro: ""
+    meaning: flight time
+    concept: flight-time
+    volume: B1/02-running-and-jumping
+    local: false
+  - latex: 'k_\mathrm{leg}'
+    macro: ""
+    meaning: stiffness of the leg spring
+    concept: leg-stiffness
+    volume: B1/02-running-and-jumping
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: power
+    concept: power
+    volume: B1/02-running-and-jumping
+    local: false
+  - latex: 'e'
+    macro: ""
+    meaning: coefficient of restitution
+    concept: coefficient-of-restitution
+    volume: B1/03-bounces-and-collisions
+    local: false
+  - latex: 'P_\mathrm{B}'
+    macro: ""
+    meaning: basal metabolic rate
+    concept: basal-metabolic-rate
+    volume: B1/04-the-body-as-an-engine
+    local: false
+  - latex: '\eta_\mathrm{m}'
+    macro: ""
+    meaning: efficiency of a muscle
+    concept: muscle-efficiency
+    volume: B1/04-the-body-as-an-engine
+    local: false
+  - latex: 'h_\mathrm{c}'
+    macro: ""
+    meaning: heat transfer coefficient of convection
+    concept: ""
+    volume: B1/04-the-body-as-an-engine
+    local: false
+  - latex: '\mathrm{Fr}'
+    macro: ""
+    meaning: Froude number v^2 / (g L)
+    concept: ""
+    volume: B1/04-the-body-as-an-engine
+    local: false
+  - latex: '\phi'
+    macro: ""
+    meaning: lean angle of a bicycle
+    concept: ""
+    volume: B1/05-bicycles-and-balance
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: trail of a bicycle
+    concept: trail
+    volume: B1/05-bicycles-and-balance
+    local: true
+  - latex: 'C_\mathrm{rr}'
+    macro: ""
+    meaning: coefficient of rolling resistance
+    concept: rolling-resistance
+    volume: B1/05-bicycles-and-balance
+    local: false
+  - latex: 'k'
+    macro: ""
+    meaning: thermal conductivity
+    concept: ""
+    volume: B1/06-cooking
+    local: true
+  - latex: 'c_p'
+    macro: ""
+    meaning: specific heat capacity at constant pressure
+    concept: heat-capacity
+    volume: B1/06-cooking
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: thermal diffusivity k / (rho c_p)
+    concept: thermal-diffusivity
+    volume: B1/06-cooking
+    local: true
+  - latex: '\mathrm{Bi}'
+    macro: ""
+    meaning: Biot number h_c L / k
+    concept: biot-number
+    volume: B1/06-cooking
+    local: false
+  - latex: 'T_\mathrm{c}'
+    macro: ""
+    meaning: temperature at the centre of a body of food
+    concept: ""
+    volume: B1/06-cooking
+    local: false
+  - latex: 'T_0'
+    macro: ""
+    meaning: temperature at the start
+    concept: ""
+    volume: B1/06-cooking
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: time constant
+    concept: ""
+    volume: B1/06-cooking
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: pressure
+    concept: ""
+    volume: B1/07-boiling-freezing-and-pressure
+    local: false
+  - latex: 'L_\mathrm{v}'
+    macro: ""
+    meaning: specific latent heat of vaporisation
+    concept: ""
+    volume: B1/07-boiling-freezing-and-pressure
+    local: false
+  - latex: 'L_\mathrm{f}'
+    macro: ""
+    meaning: specific latent heat of fusion
+    concept: ""
+    volume: B1/07-boiling-freezing-and-pressure
+    local: false
+  - latex: 'p_\mathrm{s}(T)'
+    macro: ""
+    meaning: saturation vapour pressure
+    concept: saturation-vapour-pressure
+    volume: B1/07-boiling-freezing-and-pressure
+    local: false
+  - latex: 'H'
+    macro: ""
+    meaning: scale height of the atmosphere RT / (Mg)
+    concept: ""
+    volume: B1/07-boiling-freezing-and-pressure
+    local: false
+  - latex: 'K_\mathrm{f}'
+    macro: ""
+    meaning: freezing-point constant of a solvent
+    concept: freezing-point-depression
+    volume: B1/07-boiling-freezing-and-pressure
+    local: false
+  - latex: '\gamma'
+    macro: ""
+    meaning: surface tension
+    concept: surface-tension
+    volume: B1/08-water-at-small-scales
+    local: false
+  - latex: '\Delta p'
+    macro: ""
+    meaning: pressure step across a curved surface
+    concept: laplace-pressure
+    volume: B1/08-water-at-small-scales
+    local: false
+  - latex: '\theta_\mathrm{c}'
+    macro: ""
+    meaning: contact angle
+    concept: contact-angle
+    volume: B1/08-water-at-small-scales
+    local: false
+  - latex: '\ell_\mathrm{c}'
+    macro: ""
+    meaning: capillary length sqrt(gamma / (rho g))
+    concept: capillary-length
+    volume: B1/08-water-at-small-scales
+    local: false
+  - latex: 'f'
+    macro: ""
+    meaning: frequency
+    concept: ""
+    volume: B1/09-music
+    local: false
+  - latex: 'f_n'
+    macro: ""
+    meaning: frequency of mode n
+    concept: harmonic
+    volume: B1/09-music
+    local: false
+  - latex: '\mu'
+    macro: ""
+    meaning: mass per unit length of a string
+    concept: ""
+    volume: B1/09-music
+    local: false
+  - latex: 'F_\mathrm{T}'
+    macro: ""
+    meaning: tension
+    concept: ""
+    volume: B1/09-music
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: wavelength
+    concept: wavelength
+    volume: B1/09-music
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: mode number of a string or a pipe
+    concept: ""
+    volume: B1/09-music
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: wave number
+    concept: wave-number
+    volume: B1/09-music
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: refractive index
+    concept: ""
+    volume: B1/10-colour-and-light
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: deviation of a ray in a drop
+    concept: rainbow-angle
+    volume: B1/10-colour-and-light
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: speed of light
+    concept: speed-of-light
+    volume: B1/10-colour-and-light
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: optical depth
+    concept: ""
+    volume: B1/10-colour-and-light
+    local: true
+  - latex: '\Gamma'
+    macro: ""
+    meaning: lapse rate
+    concept: ""
+    volume: B1/11-weather-at-home
+    local: false
+  - latex: '\Gamma_\mathrm{d}'
+    macro: ""
+    meaning: dry adiabatic lapse rate
+    concept: ""
+    volume: B1/11-weather-at-home
+    local: false
+  - latex: '\phi'
+    macro: ""
+    meaning: relative humidity
+    concept: relative-humidity
+    volume: B1/11-weather-at-home
+    local: true
+  - latex: 'p_\mathrm{v}'
+    macro: ""
+    meaning: partial pressure of water vapour
+    concept: relative-humidity
+    volume: B1/11-weather-at-home
+    local: false
+  - latex: 'T_\mathrm{d}'
+    macro: ""
+    meaning: dew point
+    concept: dew-point
+    volume: B1/11-weather-at-home
+    local: false
+  - latex: 'a'
+    macro: ""
+    meaning: deceleration in a crash, in m/s^2 and in multiples of g
+    concept: acceleration
+    volume: B1/12-safety
+    local: false
+  - latex: '\mathrm{HIC}'
+    macro: ""
+    meaning: head injury criterion
+    concept: head-injury-criterion
+    volume: B1/12-safety
+    local: false

@@ -1,0 +1,26 @@
+code: B1
+title: Physics of Everyday Things
+description: >-
+  Physics is not only in the lab. It is in the curve of a free kick, the time it takes to boil an egg, the sound of a guitar, the clouds over your house and the beat of your heart. This volume takes twelve things that you see every day and explains each one with a model that you test yourself. You film a spinning ball and find the Magnus force, measure your jump with the accelerometer of a phone, and hear the bounces of a cold and a warm squash ball. You learn how a bicycle stays up, why an egg twice as wide takes four times as long to cook, and how a bar of chocolate in a microwave oven gives the speed of light. You find the boiling point of water on a mountain, make water climb between two glass plates, tune a guitar string with a kitchen scale, measure the angle of a rainbow, find the height of the clouds with a home weather station, and test a crumple zone with an egg. The mechanics comes from M1 and is used here, not taught again. Each lab has a box with its safety rules, and the kitchen labs need an adult.
+slug: physics-of-everyday-things
+level: undergraduate
+year: 1
+budget: 532
+prerequisites: [M1]
+math3: [N1]
+units: SI
+status: draft
+# lean_lib: B1 waits until physics3-lean exports its ties of Physics3.B1 to lean/book.json.
+chapters:
+  - 01-kicks-and-throws
+  - 02-running-and-jumping
+  - 03-bounces-and-collisions
+  - 04-the-body-as-an-engine
+  - 05-bicycles-and-balance
+  - 06-cooking
+  - 07-boiling-freezing-and-pressure
+  - 08-water-at-small-scales
+  - 09-music
+  - 10-colour-and-light
+  - 11-weather-at-home
+  - 12-safety
