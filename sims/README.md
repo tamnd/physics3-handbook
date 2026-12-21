@@ -3,7 +3,7 @@
 The simulations of Physics 3.0 are Go programs in this module, `github.com/tamnd/physics3-handbook/sims` (docs/plan/42-figures-and-code.md and 45-architecture.md). Each one is in `sims/<code>/<name>/` and has:
 
 - `main.go`, a command that writes the data for the figures of the PDF (CSV and JSON) into an output folder;
-- the model and the integrator, in the same package;
+- the model and the integrator, in the same package, or in `sims/<code>/<name>/model/` when a moving figure of the site runs it (below);
 - a test file that checks the program against a known result: a conserved quantity to a stated tolerance, an exact solution, or a published number;
 - a short `README.md`: what the program models, how to run it, what it writes and what the tests check.
 
@@ -46,3 +46,11 @@ go test ./...
 | `M2/fourier` | M2, 9 | the DFT by the direct sum and a radix-2 FFT, with no window or the Hann window; the hourly tide at Boston from `data/M1/boston-tide-2025` | the FFT against the direct sum, the inverse and Parseval's identity; one peak for a tone on a bin; the leakage between bins with and without the window; aliasing; burst length times width 1; the decay width gamma/pi; the tidal lines O1, K1 and M2 |
 | `M2/packet` | M2, 10 | radix-2 FFT; each Fourier component turned by omega(k) t, with no time step | the FFT against the direct sum; the centre t <v_g> and the width sqrt(width0^2 + t^2 Var(v_g)) to 1e-8; the Gaussian formula for a quadratic omega(k); the peak at v_g(k0) and a crest at the phase velocity |
 | `M2/doppler` | M2, 11 | the arrival of each crest by bisection, in the frame of the air; the heard frequency is one over the time between two crests | f (v + v_obs)/(v - v_src) to 1e-12 on a line; the car 438.3, 367.8 and 435.0 Hz; no shift from a wind; f v/(v - u cos(theta)) to 1e-5 and a fall of 2d/u for a car that passes; the Mach angle asin(v/u) to 1e-6; the analysis table of the phone on a cord |
+
+## WebAssembly
+
+A moving figure of the site can run a simulation in the page (docs/plan/52-webassembly.md). The model of that simulation is a package of its own, `sims/<code>/<name>/model/`, with the tests of the model, and `main.go` is a thin command over it. `sims/web/<code>/` is the bundle of a volume: a command for GOOS=js GOARCH=wasm that puts one object for each simulation on `globalThis.phbSim`, with no fmt and no encoding/json. Its test builds the bundle as the site builds it, runs it in Node and checks each function against the model run natively, to 1e-12; the test is skipped with no `node` on PATH. The bundles are build output: phb builds them for the site, and git does not keep `*.wasm`.
+
+| Bundle | Simulations | Functions |
+| --- | --- | --- |
+| `web/M1` | `M1/orbit` | `phbSim.orbit.period`, `track` and `drift` |
