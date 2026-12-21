@@ -1,7 +1,7 @@
 ---
 title: Hai nguồn
 source: content/M2-oscillations-and-waves/12-interference/01-itf-two-sources.md
-source_hash: "39612962"
+source_hash: "254bdf30"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Hai nguồn cùng pha, nhìn từ trên xuống. (a) Hãy tìm các đường co
 Ở xa hai nguồn, mỗi hypebol tiến sát tới một đường thẳng qua $O$. Vậy ở xa, một đường âm nhỏ là một hướng, và một góc mô tả được nó. Gọi $\theta$ là góc giữa hướng tới $P$ và đường trung trực, đo tại $O$, dương về phía $S_1$.
 
 ::: derivation der:itf-far-delta (Hiệu đường đi ở xa)
-Đặt $P$ cách $O$ một khoảng $r$ theo hướng $\theta$, nên $P = (r\cos\theta, r\sin\theta)$. Với $S_1 = (0, d/2)$ và $S_2 = (0, -d/2)$,
+Đặt $P$ cách $O$ một khoảng $r$ theo hướng $\theta$, tại điểm $(r\cos\theta, r\sin\theta)$. Với $S_1 = (0, d/2)$ và $S_2 = (0, -d/2)$,
 $$ r_1^2 = r^2 - rd\sin\theta + \frac{d^2}{4}, \qquad r_2^2 = r^2 + rd\sin\theta + \frac{d^2}{4}. $$
 Trừ hai đẳng thức cho nhau, và dùng $r_2^2 - r_1^2 = (r_2 - r_1)(r_2 + r_1)$:
 $$ \Delta = r_2 - r_1 = \frac{2rd\sin\theta}{r_1 + r_2}. $$
@@ -91,11 +91,11 @@ Góc ở xa cũng là hướng của đường tiệm cận của mỗi hypebol.
 ::: example ex:itf-quiet-near (Một đường âm nhỏ ở gần hai loa)
 Bạn đi dọc theo một đường thẳng ở trước hai loa của @ex:itf-two-speakers một khoảng $\qty{3.00}{m}$, song song với $S_1 S_2$, ở phía $S_1$. Điểm âm nhỏ thứ nhất trên đường này ở đâu? Hãy so sánh kết quả chính xác với quy tắc ở xa.
 
-*Lời giải.* Đường âm nhỏ thứ nhất có $\Delta = \lambda/2 = \qty{0.2522}{m}$. Trong @eq:itf-hyperbola, $\Delta/2 = \qty{0.1261}{m}$ và $d^2/4 - \Delta^2/4 = \qty{0.25}{m^2} - \qty{0.0159}{m^2} = \qty{0.2341}{m^2}$. Tại $x = \qty{3.00}{m}$,
+*Lời giải.* Với $d = \qty{1.00}{m}$ và $\lambda = \qty{0.5044}{m}$, đường âm nhỏ thứ nhất có $\Delta = \lambda/2 = \qty{0.2522}{m}$. Trong @eq:itf-hyperbola, $\Delta/2 = \qty{0.1261}{m}$ và $d^2/4 - \Delta^2/4 = \qty{0.25}{m^2} - \qty{0.0159}{m^2} = \qty{0.2341}{m^2}$. Tại $x = \qty{3.00}{m}$,
 
 $$ y = \frac{\Delta}{2}\sqrt{1 + \frac{x^2}{d^2/4 - \Delta^2/4}} = (\qty{0.1261}{m})\sqrt{1 + 38.45} = \qty{0.792}{m}. $$
 
-Quy tắc ở xa cho hướng $\sin\theta = 0{,}2522$, nên $\tan\theta = 0{,}2522/\sqrt{1 - 0{,}2522^2} = 0{,}2606$, và $y = x\tan\theta = \qty{0.782}{m}$. Hai kết quả khác nhau $\qty{1.0}{cm}$. Với đường âm nhỏ thứ hai, $\Delta = 3\lambda/2$, các bước tương tự cho $y = \qty{3.492}{m}$ và $\qty{3.471}{m}$, cách nhau $\qty{2.1}{cm}$.
+Quy tắc ở xa cho hướng $\sin\theta = 0{,}2522$, nên $\tan\theta = 0{,}2522/\sqrt{1 - 0{,}2522^2} = 0{,}2606$, và $y = x\tan\theta = \qty{3.00}{m} \times 0{,}2606 = \qty{0.782}{m}$. Hai kết quả khác nhau $\qty{1.0}{cm}$. Với đường âm nhỏ thứ hai, $\Delta = 3\lambda/2$, các bước tương tự cho $\qty{3.492}{m}$ và $\qty{3.471}{m}$, cách nhau $\qty{2.1}{cm}$.
 
 *Kiểm tra.* Tại $\qty{3.00}{m}$, người đi cách hai loa ba lần $d$, và quy tắc ở xa đúng tới khoảng một phần trăm, như phép dẫn đã cho biết. @fig:itf-asymptotes cho thấy hai hypebol và các đường tiệm cận của chúng.
 :::

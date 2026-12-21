@@ -33,7 +33,7 @@ Take $N$ sources at the spacing $d = a/N$, with the phase step $\phi = kd\sin\th
 
 $$ |\tilde{\psi}| = \frac{A_0}{N} \left| \frac{\sin(\Phi/2)}{\sin(\Phi/(2N))} \right| = A_0 \left| \frac{\sin(\Phi/2)}{N\sin(\Phi/(2N))} \right| . $$
 
-As $N$ grows, the angle $\Phi/(2N)$ gets small, and $\sin x \approx x$ for a small $x$. So $N\sin(\Phi/(2N)) \to \Phi/2$, and $|\tilde{\psi}| \to A_0|\sin(\Phi/2)/(\Phi/2)|$. Straight ahead, $\Phi = 0$ and the amplitude is $A_0$. Let $I_0$ be the intensity straight ahead at the same distance from the gap. The intensity is proportional to the square of the amplitude, so
+As $N$ grows, the angle $\Phi/(2N)$ gets small, and $\sin(\Phi/(2N)) \approx \Phi/(2N)$. So $N\sin(\Phi/(2N)) \to \Phi/2$, and $|\tilde{\psi}| \to A_0|\sin(\Phi/2)/(\Phi/2)|$. Straight ahead, $\Phi = 0$ and the amplitude is $A_0$. Let $I_0$ be the intensity straight ahead at the same distance from the gap. The intensity is proportional to the square of the amplitude, so
 
 $$ I = I_0 \left[ \frac{\sin(\Phi/2)}{\Phi/2} \right]^2 , \qquad \Phi = k a\sin\theta . $$ {#eq:itf-gap-intensity}
 :::
@@ -61,7 +61,7 @@ A door is a gap about $\qty{2}{m}$ high and less than $\qty{1}{m}$ wide. For a r
 ::: example ex:itf-door (Sound through a door)
 A door $a = \qty{0.90}{m}$ wide is open in the wall of a room. Sound from the hall arrives at the door as a plane wave, head on. In the horizontal plane, find how the sound spreads in the room at $f = \qty{200}{Hz}$ and at $f = \qty{5.0}{kHz}$. Take $v = \qty{343}{m/s}$ [@cramer1993].
 
-*Solution.* At $\qty{200}{Hz}$ the wavelength is $\lambda = v/f = \qty{1.715}{m}$. This is longer than the door, so @eq:itf-gap-zero would need $\sin\theta = \lambda/a = 1.715/0.90 = 1.91$. There is no zero, and the sound fills the room behind the door. At $\qty{5.0}{kHz}$, $\lambda = \qty{0.0686}{m}$, and
+*Solution.* At $f = \qty{200}{Hz}$ the wavelength is $\lambda = v/f = \qty{1.715}{m}$. This is longer than the door, so @eq:itf-gap-zero would need $\sin\theta = \lambda/a = 1.715/0.90 = 1.91$. There is no zero, and the sound fills the room behind the door. At $f = \qty{5.0}{kHz}$, $\lambda = v/f = \qty{0.0686}{m}$, and
 
 $$ \sin\theta = \frac{\lambda}{a} = \frac{\qty{0.0686}{m}}{\qty{0.90}{m}} = 0.0762, \qquad \theta = \qty{4.4}{°} . $$
 
@@ -79,7 +79,7 @@ The same physics acts on water waves. A harbour shelters boats behind a breakwat
 ::: example ex:itf-harbour (Swell through a harbour mouth)
 A swell of period $T = \qty{10}{s}$ arrives head on at a straight breakwater with a mouth $a = \qty{200}{m}$ wide. The water is $h = \qty{10}{m}$ deep everywhere. Find the wavelength and the angle of the first zeros behind the mouth.
 
-*Solution.* The wavelength comes from the dispersion relation of water waves, @eq:dsp-water. For waves this long, the surface tension term is less than one part in $10^7$ of the gravity term, so $\omega^2 = gk\tanh(kh)$, with $\omega = 2\pi/T = \qty{0.628}{rad/s}$. This equation has no closed solution for $k$. A computer finds $k = \qty{0.0680}{rad/m}$, so $kh = 0.680$ and $\lambda = 2\pi/k = \qty{92.4}{m}$. In deep water the same period would give $\lambda = gT^2/(2\pi) = \qty{156}{m}$, so the depth matters here. By @eq:itf-gap-zero,
+*Solution.* The wavelength comes from the dispersion relation of water waves, @eq:dsp-water. For waves this long, the surface tension term is less than one part in $10^7$ of the gravity term, so $\omega^2 = gk\tanh(kh)$, with $\omega = 2\pi/T = \qty{0.628}{rad/s}$. This equation has no closed solution for $k$. A computer finds $k = \qty{0.0680}{rad/m}$, so $kh = 0.680$ and $\lambda = 2\pi/k = \qty{92.4}{m}$. In deep water the same period would give the wavelength $gT^2/(2\pi) = \qty{156}{m}$, so the depth matters here. By @eq:itf-gap-zero,
 
 $$ \sin\theta = \frac{\lambda}{a} = \frac{\qty{92.4}{m}}{\qty{200}{m}} = 0.462, \qquad \theta = \qty{27.5}{°} . $$
 
