@@ -24,7 +24,7 @@ To first order, $g$ falls in a straight line with the height, by 2 parts in a mi
 
 ::: example ex:ser-iss-gravity (Gravity at the height of the ISS)
 <!-- phb:allow U003 h is a height here, not the step of a finite difference -->
-The International Space Station flies at about $h = \qty{400}{km}$ above the ground. Take the radius of the Earth as $R = \qty{6371}{km}$ and $g_0 = \const{g}$. Find $g$ at the height of the station to first order, and its error.
+The International Space Station flies at about $h = \qty{400}{km}$ above the ground. Take the radius of the Earth as $R = \const{R_E_mean}$ and $g_0 = \const{g}$. Find $g$ at the height of the station to first order, and its error.
 
 <!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 *Estimate.* $h/R \approx 400/6400 = 1/16$, so $g$ is lower by about $2/16$, or 12 percent.

@@ -120,7 +120,7 @@ title: Solutions
 :::
 
 ::: solution exr:ser-horizon
-(a) The line of sight touches the Earth at a right angle to the radius, so $(R + h)^2 = R^2 + d^2$, and $d^2 = 2Rh + h^2$. Then $d = \sqrt{2Rh}\,\sqrt{1 + h/(2R)}$, and the small parameter is $h/R$. To leading order $d = \sqrt{2Rh}$, and the first correction is the factor $1 + h/(4R)$. (b) With $R = \qty{6371}{km}$: $\sqrt{2 \times 6371000 \times 1.7}\ \mathrm{m} = \qty{4.65}{km}$, and \qty{35.7}{km} from the tower. For the ISS, $h/(4R) = 0.016$, so the leading order \qty{2258}{km} is 1.5 percent short of the exact \qty{2293}{km}. Only the ISS needs the correction. Air bends the light a little, so the horizon that you see is a few percent farther than these values.
+(a) The line of sight touches the Earth at a right angle to the radius, so $(R + h)^2 = R^2 + d^2$, and $d^2 = 2Rh + h^2$. Then $d = \sqrt{2Rh}\,\sqrt{1 + h/(2R)}$, and the small parameter is $h/R$. To leading order $d = \sqrt{2Rh}$, and the first correction is the factor $1 + h/(4R)$. (b) With $R = \const{R_E_mean}$: $\sqrt{2 \times 6371000 \times 1.7}\ \mathrm{m} = \qty{4.65}{km}$, and \qty{35.7}{km} from the tower. For the ISS, $h/(4R) = 0.016$, so the leading order \qty{2258}{km} is 1.5 percent short of the exact \qty{2293}{km}. Only the ISS needs the correction. Air bends the light a little, so the horizon that you see is a few percent farther than these values.
 :::
 
 ::: answer exr:ser-dipole-side

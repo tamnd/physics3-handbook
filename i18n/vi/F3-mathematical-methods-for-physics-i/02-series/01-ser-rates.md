@@ -1,7 +1,7 @@
 ---
 title: Tốc độ biến thiên
 source: content/F3-mathematical-methods-for-physics-i/02-series/01-ser-rates.md
-source_hash: "c63a5159"
+source_hash: "8df02b0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Một điện thoại trong thang máy đọc áp suất không khí bằng khí
 $$ \frac{\mathrm{d}p}{\mathrm{d}t} = \frac{\mathrm{d}p}{\mathrm{d}z}\,\frac{\mathrm{d}z}{\mathrm{d}t} = -\rho g v = -(\qty{1.20}{kg/m^3})(\const{g})(\qty{3.0}{m/s}) = \qty{-35.3}{Pa/s} . $$
 Chuyến đi \qty{90}{m} mất \qty{30}{s} (@fig:ser-lift-pressure), và áp suất giảm $(\qty{1.20}{kg/m^3})(\const{g})(\qty{90}{m}) = \qty{1059}{Pa}$, khoảng \qty{10.6}{hPa}.
 
-*Kiểm tra.* Đơn vị: $\mathrm{kg\,m^{-3}} \cdot \mathrm{m\,s^{-2}} \cdot \mathrm{m\,s^{-1}} = \mathrm{kg\,m^{-1}\,s^{-3}} = \mathrm{Pa\,s^{-1}}$. Áp suất ở mực nước biển khoảng \qty{1013}{hPa}, nên chuyến đi làm nó thay đổi 1 phần trăm. Ứng dụng phyphox [@staacks2018] hiện áp suất chính xác đến \qty{0.01}{hPa}, nên dễ thấy một chuyến đi qua một tầng. Đọc theo chiều ngược lại, tốc độ biến thiên của áp suất cho tốc độ của thang máy.
+*Kiểm tra.* Đơn vị: $\mathrm{kg\,m^{-3}} \cdot \mathrm{m\,s^{-2}} \cdot \mathrm{m\,s^{-1}} = \mathrm{kg\,m^{-1}\,s^{-3}} = \mathrm{Pa\,s^{-1}}$. Áp suất ở mực nước biển khoảng \const{atm}, nên chuyến đi làm nó thay đổi 1 phần trăm. Ứng dụng phyphox [@staacks2018] hiện áp suất chính xác đến \qty{0.01}{hPa}, nên dễ thấy một chuyến đi qua một tầng. Đọc theo chiều ngược lại, tốc độ biến thiên của áp suất cho tốc độ của thang máy.
 :::
 
 ::: figure fig:ser-lift-pressure {fig=f3-02-lift-pressure width=0.85}

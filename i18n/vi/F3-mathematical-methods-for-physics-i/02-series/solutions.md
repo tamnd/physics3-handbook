@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/02-series/solutions.md
-source_hash: "14c80350"
+source_hash: "10ec84eb"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ser-horizon
-(a) Tia nhìn chạm Trái Đất vuông góc với bán kính, nên $(R + h)^2 = R^2 + d^2$, và $d^2 = 2Rh + h^2$. Khi đó $d = \sqrt{2Rh}\,\sqrt{1 + h/(2R)}$, và tham số nhỏ là $h/R$. Ở bậc dẫn đầu $d = \sqrt{2Rh}$, và hiệu chỉnh đầu tiên là thừa số $1 + h/(4R)$. (b) Với $R = \qty{6371}{km}$: $\sqrt{2 \times 6371000 \times 1{,}7}\ \mathrm{m} = \qty{4.65}{km}$, và \qty{35.7}{km} từ tòa tháp. Với ISS, $h/(4R) = 0{,}016$, nên bậc dẫn đầu \qty{2258}{km} thiếu 1,5 phần trăm so với giá trị chính xác \qty{2293}{km}. Chỉ ISS cần hiệu chỉnh. Không khí làm ánh sáng cong đi một chút, nên đường chân trời mà bạn thấy xa hơn các giá trị này vài phần trăm.
+(a) Tia nhìn chạm Trái Đất vuông góc với bán kính, nên $(R + h)^2 = R^2 + d^2$, và $d^2 = 2Rh + h^2$. Khi đó $d = \sqrt{2Rh}\,\sqrt{1 + h/(2R)}$, và tham số nhỏ là $h/R$. Ở bậc dẫn đầu $d = \sqrt{2Rh}$, và hiệu chỉnh đầu tiên là thừa số $1 + h/(4R)$. (b) Với $R = \const{R_E_mean}$: $\sqrt{2 \times 6371000 \times 1{,}7}\ \mathrm{m} = \qty{4.65}{km}$, và \qty{35.7}{km} từ tòa tháp. Với ISS, $h/(4R) = 0{,}016$, nên bậc dẫn đầu \qty{2258}{km} thiếu 1,5 phần trăm so với giá trị chính xác \qty{2293}{km}. Chỉ ISS cần hiệu chỉnh. Không khí làm ánh sáng cong đi một chút, nên đường chân trời mà bạn thấy xa hơn các giá trị này vài phần trăm.
 :::
 
 ::: answer exr:ser-dipole-side

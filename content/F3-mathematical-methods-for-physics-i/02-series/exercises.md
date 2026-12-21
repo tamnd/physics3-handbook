@@ -45,7 +45,7 @@ A central difference with the step $h$ has the error $h^2\lvert f''' \rvert/6$ f
 ## The small parameter
 
 ::: exercise exr:ser-mountain-g {level=1 kind=context}
-The top of Mount Everest is \qty{8849}{m} above sea level. Take $R = \qty{6371}{km}$. (a) By what fraction is $g$ smaller there, to first order? (b) A pendulum clock that keeps time at sea level is carried to the top. How many seconds a day does it lose? (c) Is the first order good enough here? Give the size of the next term.
+The top of Mount Everest is \qty{8849}{m} above sea level. Take $R = \const{R_E_mean}$. (a) By what fraction is $g$ smaller there, to first order? (b) A pendulum clock that keeps time at sea level is carried to the top. How many seconds a day does it lose? (c) Is the first order good enough here? Give the size of the next term.
 :::
 
 ::: exercise exr:ser-horizon {level=1 kind=derivation}
@@ -69,7 +69,7 @@ An aluminium cube is heated by \qty{50}{K}. Each edge grows by the fraction $\al
 :::
 
 ::: exercise exr:ser-gps {level=2 kind=context}
-The clocks of the GPS satellites move on orbits of radius $r = \qty{26560}{km}$. Two effects of relativity change their rate against a clock on the ground [@ashby2003]. To first order, a moving clock runs slow by the fraction $v^2/(2c^2)$, and a clock higher in the field of the Earth runs fast by the fraction $(GM/c^2)(1/R - 1/r)$. (a) Find the speed $v = \sqrt{GM/r}$ of a satellite. (b) Find the two effects in microseconds a day, with $R = \qty{6371}{km}$, and their sum. (c) What are the two small parameters, and why is the first order enough? (d) Light travels about \qty{30}{cm} in a nanosecond. How far off would a position be after one day without the correction?
+The clocks of the GPS satellites move on orbits of radius $r = \qty{26560}{km}$. Two effects of relativity change their rate against a clock on the ground [@ashby2003]. To first order, a moving clock runs slow by the fraction $v^2/(2c^2)$, and a clock higher in the field of the Earth runs fast by the fraction $(GM/c^2)(1/R - 1/r)$. (a) Find the speed $v = \sqrt{GM/r}$ of a satellite. (b) Find the two effects in microseconds a day, with $R = \const{R_E_mean}$, and their sum. (c) What are the two small parameters, and why is the first order enough? (d) Light travels about \qty{30}{cm} in a nanosecond. How far off would a position be after one day without the correction?
 :::
 
 ## Errors and the pendulum
