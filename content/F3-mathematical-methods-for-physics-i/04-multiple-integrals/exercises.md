@@ -107,5 +107,5 @@ The factor of a uniform disc, $\tfrac12$, is the mean of $(r/R)^2$ over the disc
 :::
 
 ::: figure fig:mul-exr-grid-mc {fig=f3-04-exr-grid-mc width=0.8}
-The error of the factor of a disc against the number of points, from $10^2$ to $10^7$, on logarithmic axes. The grid (dots, solid) falls from $8.0 \times 10^{-3}$ at 100 points to $3.7 \times 10^{-5}$ at $10^6$ and $1.9 \times 10^{-6}$ at $10^7$, but unevenly: a grid a little finer or coarser can miss by several times more, because the squares at the edge go in or out in jumps. The random points (open circles, the root mean square of 20 runs) fall along the dashed line $0.326/\sqrt{N}$ (accent), from $3.4 \times 10^{-2}$ to $9.7 \times 10^{-5}$.
+The error of the factor of a disc against the number of points, from $10^2$ to $10^7$, on logarithmic axes. The grid (dots, solid) falls from $8.0 \times 10^{-3}$ at 100 points to $3.7 \times 10^{-5}$ at $10^6$ and $1.9 \times 10^{-6}$ at $10^7$. The fall is uneven: a grid a little finer or coarser can miss by several times more, because the squares at the edge go in or out in jumps. The random points (open circles, the root mean square of 20 runs) fall along the dashed line $0.326/\sqrt{N}$ (accent), from $3.4 \times 10^{-2}$ to $9.7 \times 10^{-5}$.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/exercises.md
-source_hash: "068552b9"
+source_hash: "dce7722c"
 translator: agent
 reviewed_by: ""
 ---
@@ -111,5 +111,5 @@ Hệ số của một đĩa đồng chất, $\tfrac12$, là trung bình của $(
 :::
 
 ::: figure fig:mul-exr-grid-mc {fig=f3-04-exr-grid-mc width=0.8}
-Sai số của hệ số của một đĩa theo số điểm, từ $10^2$ đến $10^7$, trên các trục lôgarit. Lưới (các chấm, nét liền) giảm từ $8{,}0 \times 10^{-3}$ ở 100 điểm xuống $3{,}7 \times 10^{-5}$ ở $10^6$ và $1{,}9 \times 10^{-6}$ ở $10^7$, nhưng không đều: một lưới mịn hơn hay thô hơn một chút có thể sai nhiều hơn vài lần, vì các ô ở mép lọt vào hay ra khỏi đĩa theo từng bước nhảy. Các điểm ngẫu nhiên (các vòng tròn rỗng, căn quân phương của 20 lần chạy) giảm dọc theo đường nét đứt $0{,}326/\sqrt{N}$ (màu nhấn), từ $3{,}4 \times 10^{-2}$ xuống $9{,}7 \times 10^{-5}$.
+Sai số của hệ số của một đĩa theo số điểm, từ $10^2$ đến $10^7$, trên các trục lôgarit. Lưới (các chấm, nét liền) giảm từ $8{,}0 \times 10^{-3}$ ở 100 điểm xuống $3{,}7 \times 10^{-5}$ ở $10^6$ và $1{,}9 \times 10^{-6}$ ở $10^7$. Sự giảm này không đều: một lưới mịn hơn hay thô hơn một chút có thể sai nhiều hơn vài lần, vì các ô ở mép lọt vào hay ra khỏi đĩa theo từng bước nhảy. Các điểm ngẫu nhiên (các vòng tròn rỗng, căn quân phương của 20 lần chạy) giảm dọc theo đường nét đứt $0{,}326/\sqrt{N}$ (màu nhấn), từ $3{,}4 \times 10^{-2}$ xuống $9{,}7 \times 10^{-5}$.
 :::

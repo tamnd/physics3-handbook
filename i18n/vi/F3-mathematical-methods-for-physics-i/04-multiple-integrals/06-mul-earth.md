@@ -1,7 +1,7 @@
 ---
 title: Bên trong Trái Đất
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/06-mul-earth.md
-source_hash: "b0202231"
+source_hash: "661b82ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Hệ số mômen quán tính $I/(MR^2)$ trên một thang từ 0 đến 0,7. M�
 
 ## Một cái nhân từ một con số
 
-Hãy thử Trái Đất đơn giản nhất có một cái nhân: một nhân có khối lượng riêng đồng đều $\rho_\mathrm{c}$ bên trong bán kính $r_\mathrm{c}$, và một lớp manti có khối lượng riêng đồng đều $\rho_\mathrm{m}$ bên ngoài nó. Sóng địa chấn xác định bán kính của nhân. Sóng P chậm lại và bị bẻ cong khi đi vào nhân ngoài lỏng, để lại một vùng bóng từ khoảng \qty{104}{\degree} đến \qty{140}{\degree} tính từ trận động đất, và sóng S hoàn toàn không đi qua được nhân ngoài. Với khối lượng riêng trung bình $\bar\rho$ và phần vượt $\Delta\rho = \rho_\mathrm{c} - \rho_\mathrm{m}$ của nhân, @eq:mul-profile-mass và @eq:mul-profile-inertia cho, với hai lớp,
+Hãy thử Trái Đất đơn giản nhất có một cái nhân: một nhân có khối lượng riêng đồng đều $\rho_\mathrm{c}$ bên trong bán kính $r_\mathrm{c}$, và một lớp manti có khối lượng riêng đồng đều $\rho_\mathrm{m}$ bên ngoài nó. Sóng địa chấn xác định bán kính của nhân. Sóng P chậm lại và bị bẻ cong khi đi vào nhân ngoài lỏng. Điều này để lại một vùng bóng từ khoảng \qty{104}{\degree} đến \qty{140}{\degree} tính từ trận động đất, và sóng S hoàn toàn không đi qua được nhân ngoài. Với khối lượng riêng trung bình $\bar\rho$ và phần vượt $\Delta\rho = \rho_\mathrm{c} - \rho_\mathrm{m}$ của nhân, @eq:mul-profile-mass và @eq:mul-profile-inertia cho, với hai lớp,
 $$ M = \frac{4\pi}{3}R^3\left(\rho_\mathrm{m} + \Delta\rho\left(\frac{r_\mathrm{c}}{R}\right)^3\right) , \qquad I = \frac{8\pi}{15}R^5\left(\rho_\mathrm{m} + \Delta\rho\left(\frac{r_\mathrm{c}}{R}\right)^5\right) . $$
 Biểu thức trong ngoặc thứ nhất là khối lượng riêng trung bình. Chia phương trình thứ hai cho $MR^2$, và hệ số là
 $$ \beta = \frac25\,\frac{\rho_\mathrm{m} + \Delta\rho\,(r_\mathrm{c}/R)^5}{\bar\rho} . $$ {#eq:mul-two-layer}
