@@ -1,0 +1,10 @@
+key: meeus1998
+type: book
+authors: [Jean Meeus]
+title: Astronomical Algorithms
+edition: 2
+publisher: Willmann-Bell
+year: 1998
+isbn: 978-0-943396-61-3
+open: false
+note: The formulas of positional astronomy with worked examples, for programs. A1 Chapter 1 uses its sidereal time (Chapter 12) and its precession (Chapter 21); the program skychart tests against its examples.

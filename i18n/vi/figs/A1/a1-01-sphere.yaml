@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-01-sphere.py in Vietnamese.
+'N': 'B'
+'S': 'N'
+'E': 'Đ'
+'W': 'T'
+'celestial equator': 'xích đạo trời'
+'horizon': 'đường chân trời'
+'meridian': 'kinh tuyến trời'
+'north celestial pole': 'thiên cực bắc'
+'south celestial pole': 'thiên cực nam'
+'zenith': 'thiên đỉnh'
+'A sphere seen from outside, with the observer O at its centre. A tilted circle through the centre is the horizon, with the north, east, south and west points N, E, S and W on it; the ground below it is shaded. The zenith Z is at the top. The axis of the sky runs through O from the south celestial pole P'' below the horizon to the north celestial pole P, which stands at the angle phi above the north point. The celestial equator is a dashed great circle at right angles to the axis, through E and W. The meridian is the great circle through N, Z, P and S. An arrow along the path of a star shows the sky turning from east to west.': 'Một quả cầu nhìn từ bên ngoài, người quan sát O ở tâm. Một đường tròn nghiêng đi qua tâm là đường chân trời, trên đó có các điểm bắc, đông, nam và tây B, Đ, N và T; mặt đất bên dưới được tô bóng. Thiên đỉnh Z ở trên cùng. Trục của bầu trời đi qua O, từ thiên cực nam P'' ở dưới đường chân trời đến thiên cực bắc P, cao một góc phi trên điểm bắc. Xích đạo trời là một đường tròn lớn nét đứt vuông góc với trục, đi qua Đ và T. Kinh tuyến trời là đường tròn lớn đi qua B, Z, P và N. Một mũi tên dọc theo đường đi của một ngôi sao cho thấy bầu trời quay từ đông sang tây.'

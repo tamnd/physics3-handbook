@@ -2024,6 +2024,82 @@ entries:
     vi: thị sai
     home: A1
     source: university textbooks
+  # A1, chapter 1
+  - en: zenith
+    vi: thiên đỉnh
+    home: A1
+    source: university textbooks
+  - en: meridian
+    vi: kinh tuyến trời
+    home: A1
+    source: university textbooks
+    note: the great circle of the sky through the zenith and the poles; kinh tuyến alone is the line on the Earth
+  - en: celestial pole
+    vi: thiên cực
+    home: A1
+    source: university textbooks
+  - en: celestial equator
+    vi: xích đạo trời
+    home: A1
+    source: university textbooks
+  - en: circumpolar star
+    vi: sao quanh cực
+    home: A1
+    source: university textbooks
+    note: a star that never sets; sao không lặn is also in use
+  - en: altitude
+    vi: độ cao
+    home: A1
+    source: university textbooks
+    note: the angle of a star above the horizon
+  - en: azimuth
+    vi: góc phương vị
+    home: A1
+    source: university textbooks
+  - en: right ascension
+    vi: xích kinh
+    home: A1
+    source: university textbooks
+  - en: declination of a star
+    vi: xích vĩ
+    home: A1
+    source: university textbooks
+    note: the angle north or south of the celestial equator; the magnetic declination is góc từ thiên
+  - en: hour angle
+    vi: góc giờ
+    home: A1
+    source: university textbooks
+  - en: solar day
+    vi: ngày mặt trời
+    home: A1
+    source: university textbooks
+  - en: sidereal time
+    vi: giờ sao
+    home: A1
+    source: university textbooks
+  - en: equation of time
+    vi: phương trình thời gian
+    home: A1
+    source: university textbooks
+  - en: obliquity of the ecliptic
+    vi: độ nghiêng của hoàng đạo
+    home: A1
+    source: university textbooks
+  - en: equinox
+    vi: điểm phân
+    home: A1
+    source: university textbooks
+    note: xuân phân in March and thu phân in September, for the point and for the day
+  - en: solstice
+    vi: điểm chí
+    home: A1
+    source: university textbooks
+    note: hạ chí in June and đông chí in December, for the point and for the day
+  - en: precession of the equinoxes
+    vi: tuế sai
+    home: A1
+    source: university textbooks
+    note: the slow turn of the axis of the Earth and of the equinoxes; tiến động is the word of mechanics
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính

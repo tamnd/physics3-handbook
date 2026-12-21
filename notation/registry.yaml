@@ -287,6 +287,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the depth of the water in a tank
+      # A1 chapter 1, The sky from your window
+      - scope: A1/01-the-sky-from-your-window
+        meaning: the hour angle
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -671,6 +674,32 @@ symbols:
     meaning: the RMS value of a current
     concept: rms-value
     volume: E1
+  # A1 Astronomy, chapter 1
+  - latex: 'h_\mathrm{pole}'
+    macro: 'h_\mathrm{pole}'
+    meaning: the altitude of the celestial pole
+    concept: celestial-pole
+    volume: A1
+  - latex: 'H_0'
+    macro: 'H_0'
+    meaning: the hour angle of rising and setting
+    concept: hour-angle
+    volume: A1
+  - latex: 'T_\mathrm{sid}'
+    macro: 'T_\mathrm{sid}'
+    meaning: the length of the sidereal day
+    concept: sidereal-day
+    volume: A1
+  - latex: '\theta_\mathrm{L}'
+    macro: '\theta_\mathrm{L}'
+    meaning: the local sidereal time
+    concept: sidereal-time
+    volume: A1
+  - latex: '\delta_\odot'
+    macro: '\delta_\odot'
+    meaning: the declination of the Sun
+    concept: declination
+    volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
@@ -920,6 +949,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the height of a triangle or a cone
+      # A1 chapter 1, The sky from your window
+      - scope: A1/01-the-sky-from-your-window
+        meaning: the altitude of a point on the sky
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2

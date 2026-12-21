@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-01-polaris-correction.py in Vietnamese.
+'$+$0.62° at 3.15 h': '$+$0,62° lúc 3,15 h'
+'$-$0.62° at 15.15 h': '$-$0,62° lúc 15,15 h'
+'20:00 Hanoi': '20:00 Hà Nội'
+'1 Jan 2027': '1 tháng 1 năm 2027'
+'A graph of the correction for Polaris, the altitude of Polaris less the latitude, in degrees, against the local sidereal time from 0 to 24 hours. It is a cosine curve of amplitude 0.62 degrees, with its top, plus 0.62, at 3.15 hours, its bottom, minus 0.62, at 15.15 hours, and zeros at 9.15 and 21.15 hours. A dot at 2.79 hours, 20:00 in Hanoi on 1 January 2027, marks the correction plus 0.617 degrees.': 'Đồ thị của số hiệu chỉnh cho Polaris, độ cao của Polaris trừ vĩ độ, tính bằng độ, theo giờ sao địa phương từ 0 đến 24 giờ. Đó là một đường cosin biên độ 0,62 độ, có đỉnh, cộng 0,62, ở 3,15 giờ, đáy, trừ 0,62, ở 15,15 giờ, và các điểm không ở 9,15 và 21,15 giờ. Một chấm ở 2,79 giờ, lúc 20:00 ở Hà Nội ngày 1 tháng 1 năm 2027, đánh dấu số hiệu chỉnh cộng 0,617 độ.'

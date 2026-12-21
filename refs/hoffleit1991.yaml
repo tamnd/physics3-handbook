@@ -1,0 +1,9 @@
+key: hoffleit1991
+type: report
+authors: [Dorrit Hoffleit, Wayne H. Warren Jr.]
+title: "The Bright Star Catalogue, 5th revised edition (preliminary version)"
+publisher: Yale University Observatory
+year: 1991
+url: https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50
+open: true
+note: The 9110 stars brighter than about magnitude 6.5, with their J2000 positions, proper motions and V magnitudes. CDS catalogue V/50. A1 Chapter 1 takes its 60 bright stars from it, in the data set data/A1/bright-stars.

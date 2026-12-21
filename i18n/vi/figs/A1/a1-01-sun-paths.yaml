@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-01-sun-paths.py in Vietnamese.
+'21 June': '21 tháng 6'
+'20 March': '20 tháng 3'
+'22 December': '22 tháng 12'
+'N': 'B'
+'E': 'Đ'
+'S': 'N'
+'W': 'T'
+'A graph of the altitude of the Sun against its azimuth in Hanoi on three days of 2027, with the azimuth from 0 to 360 degrees across, north at both ends, east at 90, south at 180 and west at 270, and a dot at each whole hour. On 21 June the Sun rises at 65 degrees of azimuth, north of east, climbs to 87.6 degrees on the north side of the zenith before noon, so its path leaves the left edge at the top and comes back from the right edge, and sets at 295 degrees. On 20 March it rises at due east, crosses the south at 68.7 degrees and sets due west. On 22 December it rises at 115 degrees, south of east, crosses the south at 45.5 degrees and sets at 245 degrees.': 'Đồ thị độ cao của Mặt Trời theo góc phương vị của nó ở Hà Nội trong ba ngày của năm 2027, góc phương vị theo chiều ngang từ 0 đến 360 độ, hướng bắc ở hai đầu, hướng đông ở 90, hướng nam ở 180 và hướng tây ở 270, với một chấm ở mỗi giờ tròn. Ngày 21 tháng 6, Mặt Trời mọc ở góc phương vị 65 độ, lệch về phía bắc của hướng đông, lên đến 87,6 độ ở phía bắc của thiên đỉnh trước giữa trưa, nên đường đi của nó rời mép trái ở trên cùng rồi quay lại từ mép phải, và lặn ở 295 độ. Ngày 20 tháng 3, nó mọc đúng hướng đông, qua phía nam ở độ cao 68,7 độ và lặn đúng hướng tây. Ngày 22 tháng 12, nó mọc ở 115 độ, lệch về phía nam của hướng đông, qua phía nam ở độ cao 45,5 độ và lặn ở 245 độ.'
