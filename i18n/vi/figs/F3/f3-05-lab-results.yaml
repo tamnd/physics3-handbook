@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-05-lab-results.py in Vietnamese.
+'simulated readings': 'số đọc mô phỏng'
+'$S = -11.71\,\mathrm{Pa/m}$': '$S = -11{,}71\,\mathrm{Pa/m}$'
+'$p - p_\mathrm{line}\;(\mathrm{Pa})$': '$p - p_\mathrm{line}\;(\mathrm{Pa})$'
+'(a)~the pressure without the drift': '(a)~áp suất sau khi bỏ độ trôi'
+'(b)~the residuals': '(b)~các phần dư'
+'Simulated readings, two graphs. (a) The pressure without the drift, in pascals from 101050 to 101250, against the height of the landing, from 0 to 15 metres. Six dots, at 0, 3, 6, 9, 12 and 15 metres, fall from 101239.5 to 101063.3 pascals and lie on a straight line in the accent colour, with the slope minus 11.71 pascals per metre. The error bars of 0.6 pascals are hidden by the dots. (b) The residuals, the pressure minus the line, in pascals from minus 1.2 to 1.2, against the height. The six points, with error bars of 0.6 pascals, scatter about the zero line within 0.5 pascals, with no curve.': 'Số đọc mô phỏng, hai đồ thị. (a) Áp suất sau khi bỏ độ trôi, tính bằng pascal từ 101050 đến 101250, theo độ cao của chiếu nghỉ, từ 0 đến 15 mét. Sáu chấm, ở 0, 3, 6, 9, 12 và 15 mét, giảm từ 101239,5 xuống 101063,3 pascal và nằm trên một đường thẳng màu nhấn, có hệ số góc trừ 11,71 pascal trên mét. Các chấm che khuất thanh sai số 0,6 pascal. (b) Các phần dư, tức áp suất trừ giá trị trên đường thẳng, tính bằng pascal từ trừ 1,2 đến 1,2, theo độ cao. Sáu điểm, với thanh sai số 0,6 pascal, phân tán quanh đường số không trong khoảng 0,5 pascal, không có dạng cong.'

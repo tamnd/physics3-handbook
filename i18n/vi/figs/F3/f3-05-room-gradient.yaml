@@ -1,6 +1,6 @@
 # The labels of figs/F3/f3-05-room-gradient.py in Vietnamese.
 'window': 'cửa sổ'
 'heater': 'lò sưởi'
-'y = 2.0\ \mathrm{m}': 'y = 2{,}0\ \mathrm{m}'
-'y = -2.0\ \mathrm{m}': 'y = -2{,}0\ \mathrm{m}'
+'$y = 2.0\ \mathrm{m}$': '$y = 2{,}0\ \mathrm{m}$'
+'$y = -2.0\ \mathrm{m}$': '$y = -2{,}0\ \mathrm{m}$'
 'A map of a long room seen from above, with a window in the middle of the left wall and a heater at the right wall, shaded in grey, darker toward the heater. The lines of equal temperature, half a degree apart, are curves that bulge toward the window, bending back toward the heater near the two side walls. At a point P in the upper half of the room, a black arrow grad T points to the right and a little down, at a right angle to the line through P. A coloured arrow minus grad T points the other way: to the left, toward the window, and a little up, toward the side wall.': 'Bản đồ của một căn phòng dài nhìn từ trên xuống, với một cửa sổ giữa bức tường bên trái và một lò sưởi ở bức tường bên phải, tô màu xám, đậm dần về phía lò sưởi. Các đường đẳng nhiệt, cách nhau nửa độ, là các đường cong phình về phía cửa sổ và uốn ngược về phía lò sưởi gần hai bức tường bên. Tại một điểm P ở nửa trên của căn phòng, một mũi tên đen grad T chỉ sang phải và hơi xuống, vuông góc với đường qua P. Một mũi tên có màu trừ grad T chỉ theo chiều ngược lại: sang trái, về phía cửa sổ, và hơi lên, về phía bức tường bên.'

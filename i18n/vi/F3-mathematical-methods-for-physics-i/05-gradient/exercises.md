@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/05-gradient/exercises.md
-source_hash: "acbbbd15"
+source_hash: "51b27a90"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,4 +98,18 @@ Dùng tệp `extract/hill.csv` của bộ dữ liệu `elevation-hill`, với h�
 
 ::: figure fig:grd-exr-step {fig=f3-05-exr-step width=0.8}
 Các độ cao của `elevation-hill` quanh hai điểm của @exr:grd-srtm-step, dưới dạng tô bóng xám với các đường đồng mức cách nhau \qty{20}{m}. Các điểm đánh dấu là các điểm mà sai phân trung tâm dùng cho các bước 1, 2 và 4 điểm lưới.
+:::
+
+## Bài thực hành cầu thang bộ
+
+::: exercise exr:grd-lab-fit {level=2 kind=data}
+Dùng các số đọc mô phỏng của @lab:grd-stairwell, hoặc số đọc của chính bạn. (a) Tìm độ trôi của thời tiết từ hai số đọc ở tầng trệt, và trừ nó khỏi mỗi số đọc. (b) Khớp một đường thẳng $p = p_0 + Sz$ với sáu số đọc đã hiệu chỉnh bằng phương pháp bình phương tối thiểu, và tìm $S$ cùng độ bất định chuẩn của nó. (c) Tìm $\rho = -S/g$ cùng độ bất định của nó, khi độ cao của một bậc được biết chính xác đến \qty{1}{mm}. (d) Khớp đường thẳng với các số đọc chưa hiệu chỉnh. $\rho$ thay đổi bao nhiêu, và vì sao theo chiều đó?
+:::
+
+::: exercise exr:grd-lab-floors {level=1 kind=estimation}
+Một phong vũ biểu điện thoại cho áp suất trung bình của một lần dừng \qty{30}{s} với sai số $\sigma$ khoảng \qty{1}{Pa}. Với một phép khớp các số đọc ở các độ cao $z_i$, hệ số góc có độ bất định $\sigma/\sqrt{\sum (z_i - \bar{z})^2}$, với $\bar{z}$ là độ cao trung bình. (a) Bạn chỉ đọc áp suất ở tầng trệt và ở tầng một, cao hơn \qty{3.0}{m}. Tìm độ bất định của hệ số góc, và so sánh nó với $\rho g = \qty{11.8}{Pa/m}$. (b) Bạn cần bao nhiêu tầng phía trên tầng trệt để có độ bất định 1 phần trăm? (c) Vì sao thêm tầng không làm kết quả tốt hơn khoảng 0,6 phần trăm?
+:::
+
+::: exercise exr:grd-lab-elevator {level=2 kind=context}
+Bạn mang điện thoại vào thang máy của một tòa nhà cao, nơi không khí đứng yên và $\rho = \qty{1.194}{kg/m^3}$. (a) Thang máy đi lên đều với tốc độ \qty{1.5}{m/s}. Số đọc của điện thoại giảm với tốc độ bao nhiêu? Dùng @eq:grd-rate-path. (b) Điện thoại cho một số đọc mỗi giây, mỗi số đọc có sai số \qty{1}{Pa}. Bạn khớp một đường thẳng với 11 số đọc của \qty{10}{s} chuyển động đều. Tìm độ bất định của tốc độ thang máy do nhiễu của phong vũ biểu. (c) Trong không khí có cùng một nhiệt độ, áp suất là $p = p_0 e^{-z/H}$, với $H = \qty{8.58}{km}$ ở \qty{20}{°C}. Trong một tòa tháp cao \qty{90}{m}, áp suất ở nửa độ cao cách đường thẳng nối các số đọc ở chân và đỉnh bao xa? Bài thực hành \qty{15}{m} có thấy được độ cong này không?
 :::
