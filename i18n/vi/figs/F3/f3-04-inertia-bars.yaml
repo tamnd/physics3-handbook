@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-04-inertia-bars.py in Vietnamese.
+'ring': 'vành tròn'
+'thin shell': 'vỏ cầu mỏng'
+'disc': 'đĩa tròn'
+'uniform ball': 'quả cầu đặc đồng chất'
+'A bar chart of the moment of inertia factor I over M R squared, from 0 to 1, for four bodies about an axis through the centre. The grey bars fall from left to right: ring 1, thin spherical shell 2/3, disc 1/2 and uniform ball 2/5. Under each bar is a small sketch of the body with a dashed vertical axis through its centre: a ring and a disc lying flat, seen from slightly above, a sphere drawn as a thin circle, and a ball shaded grey.': 'Biểu đồ cột của hệ số mômen quán tính I chia M R bình phương, từ 0 đến 1, cho bốn vật đối với một trục qua tâm. Các cột xám thấp dần từ trái sang phải: vành tròn 1, vỏ cầu mỏng 2/3, đĩa tròn 1/2 và quả cầu đặc đồng chất 2/5. Dưới mỗi cột là hình vẽ nhỏ của vật với một trục thẳng đứng nét đứt qua tâm: một vành tròn và một đĩa nằm ngang, nhìn hơi từ trên xuống, một mặt cầu vẽ bằng một đường tròn mảnh, và một quả cầu tô xám.'

@@ -209,6 +209,179 @@
   unit: kg
   home: F3/02-series
 
+# F3 chapter 4, Multiple integrals
+
+- symbol: x
+  name: coordinate along the x axis
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: y
+  name: coordinate along the y axis
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: z
+  name: coordinate along the z axis; height
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: s
+  name: distance from the z axis in cylindrical coordinates
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: R
+  name: radius of a body
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: a
+  name: side of a plate; width of a Gaussian; semi-major axis of an ellipse
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: b
+  name: side of a plate or a tank; semi-minor axis of an ellipse
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: h
+  name: height of a triangle or a cone
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: H
+  name: depth of the water in a tank
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: d
+  name: distance rolled down a slope
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: \ell
+  name: side of a square
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: Q
+  name: integral of a Gaussian over the whole line
+  dim: L
+  unit: m
+  home: F3/04-multiple-integrals
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F3/04-multiple-integrals
+- symbol: \theta
+  name: angle from the z axis in spherical coordinates
+  dim: 1
+  unit: rad
+  home: F3/04-multiple-integrals
+- symbol: \varphi
+  name: angle about the z axis in polar, cylindrical and spherical coordinates
+  dim: 1
+  unit: rad
+  home: F3/04-multiple-integrals
+- symbol: \alpha
+  name: angle of a slope
+  dim: 1
+  unit: rad
+  home: F3/04-multiple-integrals
+- symbol: \beta
+  name: moment of inertia factor, I/(M R^2)
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: k
+  name: shear factor of a map
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: u
+  name: first coordinate of a map
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: v
+  name: second coordinate of a map
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: \xi
+  name: scaled coordinate, as x/a or r/R
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: \eta
+  name: scaled coordinate, as y/b
+  dim: 1
+  unit: 1
+  home: F3/04-multiple-integrals
+- symbol: M
+  name: mass of a body
+  dim: M
+  unit: kg
+  home: F3/04-multiple-integrals
+- symbol: m
+  name: mass of a part of a body
+  dim: M
+  unit: kg
+  home: F3/04-multiple-integrals
+- symbol: \lambda
+  name: mass per length
+  dim: M L^-1
+  unit: kg/m
+  home: F3/04-multiple-integrals
+- symbol: \sigma
+  name: mass per area
+  dim: M L^-2
+  unit: kg/m^2
+  home: F3/04-multiple-integrals
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/04-multiple-integrals
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F3/04-multiple-integrals
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F3/04-multiple-integrals
+- symbol: J
+  name: Jacobian of a map from coordinates with no unit to lengths
+  dim: L^2
+  unit: m^2
+  home: F3/04-multiple-integrals
+- symbol: I
+  name: moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: F3/04-multiple-integrals
+- symbol: g
+  name: acceleration of free fall
+  dim: L T^-2
+  unit: m/s^2
+  home: F3/04-multiple-integrals
+- symbol: a_\mathrm{cm}
+  name: acceleration of the centre of a rolling body
+  dim: L T^-2
+  unit: m/s^2
+  home: F3/04-multiple-integrals
+- symbol: \omega
+  name: angular speed
+  dim: T^-1
+  unit: rad/s
+  home: F3/04-multiple-integrals
+
 # M1 Mechanics
 
 - symbol: t

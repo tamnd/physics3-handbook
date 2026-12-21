@@ -1,0 +1,11 @@
+key: jacobi1841
+type: article
+authors: [Carl Gustav Jacob Jacobi]
+title: De determinantibus functionalibus
+journal: Journal für die reine und angewandte Mathematik
+volume: 22
+pages: 319-359
+year: 1841
+doi: 10.1515/crll.1841.22.319
+open: false
+note: Jacobi's paper on the determinant of the partial derivatives of n functions of n variables, now called the Jacobian. Chapter 4 of F3 uses it for the change of variables in a multiple integral.

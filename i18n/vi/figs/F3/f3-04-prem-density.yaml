@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-04-prem-density.py in Vietnamese.
+'inner core': 'lõi trong'
+'outer core': 'lõi ngoài'
+'lower mantle': 'lớp phủ dưới'
+'transition zone': 'đới chuyển tiếp'
+'upper mantle': 'lớp phủ trên'
+'crust': 'vỏ'
+'mean 5514': 'trung bình 5514'
+'A graph of the density in kilograms per cubic metre, from 0 to 14000, against the distance r from the centre of the Earth, from 0 to 6371 km. Bands of alternating light grey mark the inner core, the outer core, the lower mantle, the transition zone, the upper mantle and the crust. The density is 13088.5 at the centre and falls slowly to 12763.6 at 1221.5 km, drops a little to 12166.3 in the liquid outer core and falls to 9903 at 3480 km. There the largest jump, in the accent colour, drops it to 5566. Through the mantle it falls to about 4400, then in steps through the transition zone to about 3400 in the upper mantle, 2900 in the crust and 1020 in the ocean. A dashed horizontal line marks the mean density, 5514.': 'Đồ thị khối lượng riêng tính bằng kilôgam trên mét khối, từ 0 đến 14000, theo khoảng cách r tới tâm Trái Đất, từ 0 đến 6371 km. Các dải xám nhạt xen kẽ đánh dấu lõi trong, lõi ngoài, lớp phủ dưới, đới chuyển tiếp, lớp phủ trên và vỏ. Khối lượng riêng là 13088,5 ở tâm và giảm chậm đến 12763,6 ở 1221,5 km, tụt một chút xuống 12166,3 trong lõi ngoài lỏng và giảm đến 9903 ở 3480 km. Tại đó bước nhảy lớn nhất, màu nhấn, hạ nó xuống 5566. Qua lớp phủ nó giảm đến khoảng 4400, rồi theo từng bậc qua đới chuyển tiếp xuống khoảng 3400 ở lớp phủ trên, 2900 ở vỏ và 1020 ở đại dương. Một đường nằm ngang nét đứt đánh dấu khối lượng riêng trung bình, 5514.'

@@ -1,0 +1,8 @@
+# The labels of figs/F3/f3-04-order.py in Vietnamese.
+'(a)~strips at fixed $x$': '(a)~các dải ở $x$ cố định'
+'(b)~strips at fixed $y$': '(b)~các dải ở $y$ cố định'
+'$y$ from 0 to $h(1 - x/b)$': '$y$ từ 0 đến $h(1 - x/b)$'
+'$x$ from 0 to $b$': '$x$ từ 0 đến $b$'
+'$x$ from 0 to $b(1 - y/h)$': '$x$ từ 0 đến $b(1 - y/h)$'
+'$y$ from 0 to $h$': '$y$ từ 0 đến $h$'
+'Two copies of a right triangle with the legs b along x and h along y, shaded light grey. (a) A thin vertical strip at a fixed x runs from the x axis up to the slanted side; its width is d x. A note says y from 0 to h times 1 minus x over b, and an arrow under the x axis says x from 0 to b. (b) A thin horizontal strip at a fixed y runs from the y axis across to the slanted side; its height is d y. A note says x from 0 to b times 1 minus y over h, and an arrow beside the y axis says y from 0 to h.': 'Hai bản sao của một tam giác vuông có các cạnh góc vuông b dọc theo x và h dọc theo y, tô xám nhạt. (a) Một dải mảnh thẳng đứng ở một giá trị x cố định chạy từ trục x lên đến cạnh xiên; bề rộng của nó là d x. Một ghi chú cho biết y từ 0 đến h nhân 1 trừ x chia b, và một mũi tên dưới trục x cho biết x từ 0 đến b. (b) Một dải mảnh nằm ngang ở một giá trị y cố định chạy từ trục y sang đến cạnh xiên; bề cao của nó là d y. Một ghi chú cho biết x từ 0 đến b nhân 1 trừ y chia h, và một mũi tên bên cạnh trục y cho biết y từ 0 đến h.'

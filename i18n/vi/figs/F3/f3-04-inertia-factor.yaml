@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-04-inertia-factor.py in Vietnamese.
+'point mass at the centre': 'chất điểm ở tâm'
+'uniform ball 0.400': 'quả cầu đặc đồng chất 0.400'
+'thin shell 0.667': 'vỏ cầu mỏng 0.667'
+'Earth': 'Trái Đất'
+'two-layer model 0.3307': 'mô hình hai lớp 0.3307'
+'PREM 0.3308': 'PREM 0.3308'
+'measured Earth 0.3307': 'Trái Đất đo được 0.3307'
+'A horizontal scale of the moment of inertia factor I over M R squared from 0 to 0.7, with ticks every 0.1. Marks on it: a point mass at the centre at 0, the Earth at 0.331, a uniform ball at 0.400 and a thin shell at 0.667. Two dashed lines lead from the Earth mark down to an enlarged scale from 0.330 to 0.332. On it the measured Earth sits at 0.3307 in the accent colour; the two-layer model, fitted to it, is marked at the same place, 0.3307, and PREM a hair to the right at 0.3308.': 'Một thang nằm ngang của hệ số mômen quán tính I chia M R bình phương từ 0 đến 0,7, với vạch chia mỗi 0,1. Các dấu trên thang: một chất điểm ở tâm ở 0, Trái Đất ở 0,331, một quả cầu đặc đồng chất ở 0,400 và một vỏ cầu mỏng ở 0,667. Hai đường nét đứt dẫn từ dấu Trái Đất xuống một thang phóng to từ 0,330 đến 0,332. Trên đó Trái Đất đo được nằm ở 0,3307 với màu nhấn; mô hình hai lớp, được khớp với nó, được đánh dấu ở cùng chỗ, 0,3307, và PREM lệch sang phải một chút ở 0,3308.'
