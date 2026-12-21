@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.5pt" height="164.42pt" viewBox="0 0 372.5 164.42">
-<!-- figure e1-03-pail-touch from figs/E1/e1-03-pail-touch.py, function touch; no label -->
-<metadata id="m3-figure">{"name": "e1-03-pail-touch", "source": "figs/E1/e1-03-pail-touch.py", "function": "touch", "labels": [], "sha256": "e48726f3c8910798c60f4553779627b4a72b9feb7740fc79f9de1a934706a3e6", "alt": "Three cuts through an open metal tin on an insulating cup, with a foil leaf that hangs from the outside of the tin and stands out at the same angle in all three. (a) A ball with a plus charge hangs on a thread inside the tin; minus signs line the inner wall and plus signs the outer wall. (b) The ball touches the bottom and has no sign; the inner wall has no signs, and the plus signs on the outer wall stay. (c) The ball hangs above the tin with no charge, and the plus signs on the outer wall stay."}</metadata>
+<!-- figure e1-03-pail-touch from figs/E1/e1-03-pail-touch.py, function touch; fig:gau-pail-touch -->
+<metadata id="m3-figure">{"name": "e1-03-pail-touch", "source": "figs/E1/e1-03-pail-touch.py", "function": "touch", "labels": ["fig:gau-pail-touch"], "sha256": "e48726f3c8910798c60f4553779627b4a72b9feb7740fc79f9de1a934706a3e6", "alt": "Three cuts through an open metal tin on an insulating cup, with a foil leaf that hangs from the outside of the tin and stands out at the same angle in all three. (a) A ball with a plus charge hangs on a thread inside the tin; minus signs line the inner wall and plus signs the outer wall. (b) The ball touches the bottom and has no sign; the inner wall has no signs, and the plus signs on the outer wall stay. (c) The ball hangs above the tin with no charge, and the plus signs on the outer wall stay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
