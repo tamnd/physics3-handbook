@@ -1,7 +1,7 @@
-"""M1, Chapter 10, fig:ladder-lab-data and lab:ladder-slip. A simulated run, not a measurement: the measured slip
+"""M1, Chapter 10, fig:ladder-lab-data and lab:ladder-slip. A simulated run, not a measurement: the simulated slip
 angle against the one that eq:ladder-slip predicts from the measured coefficients, for three pairs of surfaces. The
 means and standard errors of the coefficients are those of the table of the lab; the predicted uncertainty is the
-propagation of their errors, and the measured angles are the simulated means of ten runs with their standard
+propagation of their errors, and the simulated angles are the means of ten runs with their standard
 errors. The diagonal is the line of agreement."""
 
 import math
@@ -10,7 +10,7 @@ from _m1_10 import Frame, ladder_slip_deg
 
 from phb.figlib import FULL, figure, style
 
-# foot and top, mu_f, s(mu_f), mu_w, s(mu_w), measured angle, its standard error
+# foot and top, mu_f, s(mu_f), mu_w, s(mu_w), simulated angle, its standard error
 RUNS = [("paper, box", 0.35, 0.01, 0.30, 0.01, 50.9, 0.5),
         ("cloth, box", 0.55, 0.02, 0.30, 0.01, 36.4, 0.6),
         ("paper, plastic", 0.35, 0.01, 0.15, 0.01, 52.7, 0.5)]
@@ -29,9 +29,9 @@ DIFF = [r[5] - t for r, (t, _) in zip(RUNS, PRED)]
 assert all(-1.2 < d < -0.7 for d in DIFF)
 assert abs((ladder_slip_deg(0.35 + 1e-6, 0.30) - ladder_slip_deg(0.35 - 1e-6, 0.30)) / 2e-6 + 89) < 1
 
-ALT = ("A simulated run, not a measurement. A graph of the measured slip angle, from 34 to 56 degrees, against the "
+ALT = ("A simulated run, not a measurement. A graph of the simulated slip angle, from 34 to 56 degrees, against the "
        "predicted slip angle on the same scale. A diagonal line marks where the two agree. Three points with error "
-       "bars in both directions: cloth on box near 37 predicted and 36 measured, paper on box near 52 and 51, and "
+       "bars in both directions: cloth on box near 37 predicted and 36 simulated, paper on box near 52 and 51, and "
        "paper on plastic near 53.5 and 52.7. All three lie about one degree below the diagonal.")
 
 
@@ -41,7 +41,7 @@ def data(c):
     f = Frame(c, (lo, hi), (lo, hi), (0.0, 0.0, 2.4, 2.4))
     ticks = [35, 40, 45, 50, 55]
     lab = [f"{t}^\\circ" for t in ticks]
-    f.axes(xlabel="\\text{predicted}", ylabel="\\text{measured}", xticks=ticks, yticks=ticks, xticklabels=lab,
+    f.axes(xlabel="\\text{predicted}", ylabel="\\text{simulated}", xticks=ticks, yticks=ticks, xticklabels=lab,
            yticklabels=lab)
     c.curve([f(lo, lo), f(hi, hi)], color="muted", width=style.CTRL, dash="dashed")
     places = (("below right", 2.2), ("below right", 2.2), ("right", 10))   # clear of the dashed line

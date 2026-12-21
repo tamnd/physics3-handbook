@@ -25,7 +25,7 @@ assert f"{period(1.0):.4f}" == "2.0091" and f"{PTS[-1][1]:.4f}" == "4.0366" and 
 ALT = ("(a) A drawing of the set-up: a bar fixed at the top, two strings that go down in a V to a phone, and a cushion "
        "on the floor below. L is the height from the bar down to the centre of the phone. (b) A graph of T squared "
        "times L against L squared, with five points on a straight line from L squared 0.16 to 1 square metre. The "
-       "slope of the line is 4 pi squared over g. The points are computed, not measured.")
+       "slope of the line is 4 pi squared over g. The points are simulated, not measured.")
 
 
 @figure("m1-11-pendulum-lab", size=(FULL, 2.4), panels=2, ratios=(0.75, 1.25), share=False, alt=ALT)
@@ -54,4 +54,4 @@ def lab(a, b):
     for x, y in PTS:
         b.point(F(x, y), color="ink", r=2.2)
     b.label(F(0.55, SLOPE * 0.55 + k2), r"\text{slope } 4\pi^2/g", pos="above left", size="small", gap=6)
-    b.text(F(1.08, 0.5), "computed, not measured", pos="left", size="small", color="mutedtext")
+    b.text(F(1.08, 0.5), "simulated, not measured", pos="left", size="small", color="mutedtext")

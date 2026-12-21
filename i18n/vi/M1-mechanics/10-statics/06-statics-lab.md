@@ -32,7 +32,7 @@ Khi trượt, cây thước đổ nằm xuống mặt bàn cùng với chiếc �
 
 *Một bản ghi mẫu.* Các con số dưới đây lấy từ một lần đo mô phỏng, được tính từ mô hình kèm các sai số ngẫu nhiên. Chúng không phải là một phép đo. Hãy tự đo và dùng các con số của chính bạn. Bảng cho giá trị trung bình của mười lần đo kèm sai số chuẩn, và dự đoán của @eq:ladder-slip kèm độ bất định mà các sai số của $\mu_f$ và $\mu_w$ gây ra.
 
-| Chân, đầu trên | $\mu_f$ | $\mu_w$ | Dự đoán | Đo được |
+| Chân, đầu trên | $\mu_f$ | $\mu_w$ | Dự đoán | Mô phỏng |
 | --- | --- | --- | --- | --- |
 | giấy, hộp | $0{,}35 \pm 0{,}01$ | $0{,}30 \pm 0{,}01$ | $52{,}0^\circ \pm 0{,}9^\circ$ | $50{,}9^\circ \pm 0{,}5^\circ$ |
 | vải, hộp | $0{,}55 \pm 0{,}02$ | $0{,}30 \pm 0{,}01$ | $37{,}2^\circ \pm 1{,}2^\circ$ | $36{,}4^\circ \pm 0{,}6^\circ$ |
@@ -45,7 +45,7 @@ Cách bố trí của @lab:ladder-slip. Một thước mét có điện thoại 
 *Xử lí số liệu.* Độ bất định của dự đoán gần như hoàn toàn đến từ $\mu_f$. Đạo hàm của @eq:ladder-slip cho $\partial\theta_\text{min}/\partial\mu_f \approx -89^\circ$ cho mỗi đơn vị của $\mu_f$ tại $\mu_f = 0{,}35$, nên một sai số $0{,}01$ của $\mu_f$ cho $0{,}9^\circ$, còn một sai số $0{,}01$ của $\mu_w$ chỉ cho $0{,}1^\circ$. @fig:ladder-lab-data vẽ ba cặp mặt tiếp xúc. Trong bản ghi mô phỏng, mỗi góc đo được thấp hơn dự đoán của nó khoảng $1^\circ$, cỡ một độ bất định tổng hợp, từ $0{,}9^\circ$ đến $1{,}3^\circ$. Cả ba đều nằm về cùng một phía, và điều này gợi ý một sai số nhỏ của phương pháp. Có hai nguyên nhân dễ xảy ra. Mỗi bước dịch chân thước làm cây thước giật nhẹ, và cú giật có thể làm sự trượt bắt đầu sớm hơn một chút. Ngoài ra, phương pháp mặt nghiêng đo ma sát của mặt phẳng của cây thước, còn chân thước chạm tờ giấy bằng đầu mút của nó. Hãy thay đổi một trong hai điều này và xem độ chênh lệch có thay đổi không.
 
 ::: figure fig:ladder-lab-data {fig=m1-10-ladder-lab-data width=1}
-Một lần đo mô phỏng của @lab:ladder-slip, không phải một phép đo. Góc trượt đo được theo góc dự đoán cho ba cặp mặt tiếp xúc, với thanh sai số bằng một sai số chuẩn cho các góc đo được và bằng một độ bất định chuẩn cho các dự đoán. Đường chéo là nơi hai giá trị bằng nhau. Ba điểm nằm thấp hơn nó khoảng $1^\circ$.
+Một lần đo mô phỏng của @lab:ladder-slip, không phải một phép đo. Góc trượt mô phỏng theo góc dự đoán cho ba cặp mặt tiếp xúc, với thanh sai số bằng một sai số chuẩn cho các góc mô phỏng và bằng một độ bất định chuẩn cho các dự đoán. Đường chéo là nơi hai giá trị bằng nhau. Ba điểm nằm thấp hơn nó khoảng $1^\circ$.
 :::
 :::
 

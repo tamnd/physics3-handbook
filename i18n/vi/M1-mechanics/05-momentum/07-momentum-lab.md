@@ -41,15 +41,15 @@ Cách bố trí bài thực hành, nhìn từ bên cạnh. Một điện thoại
 5. Lấy các đoạn khớp càng gần va chạm càng tốt, nhưng bỏ các hình của chính lúc va chạm.
 6. Tính động lượng $p = m v$ của mỗi xe và tổng động lượng trước và sau.
 
-@fig:cart-lab-tracks vẽ quỹ đạo của lần chạy 1 trong bản ghi mẫu dưới đây. Trước va chạm, hai dấu chuyển động trên hai đường thẳng có độ dốc khác nhau; sau va chạm, chúng chuyển động trên hai đường song song, vì hai xe đi cùng nhau. Các khung hình của chính va chạm nằm trong dải xám. Chúng kéo dài khoảng $\qty{12}{ms}$, ba khung hình, và các phép khớp bỏ chúng ra.
+@fig:cart-lab-tracks vẽ quỹ đạo của lần chạy 1 trong bản ghi mẫu mô phỏng dưới đây. Trước va chạm, hai dấu chuyển động trên hai đường thẳng có độ dốc khác nhau; sau va chạm, chúng chuyển động trên hai đường song song, vì hai xe đi cùng nhau. Các khung hình của chính va chạm nằm trong dải xám. Chúng kéo dài khoảng $\qty{12}{ms}$, ba khung hình, và các phép khớp bỏ chúng ra.
 
 ::: figure fig:cart-lab-tracks {fig=m1-05-cart-lab-tracks width=1}
-Vị trí các dấu của hai xe trong lần chạy 1, mỗi khung hình một chấm. Các đường đen là các phép khớp trên 12 khung hình ở mỗi bên của va chạm (dải xám); độ dốc của chúng là các vận tốc trong bảng. Sai số của một vị trí, $\qty{1}{mm}$, nhỏ hơn một chấm.
+Vị trí các dấu của hai xe trong lần chạy 1 của bản ghi mẫu mô phỏng, mỗi khung hình một chấm. Các đường đen là các phép khớp trên 12 khung hình ở mỗi bên của va chạm (dải xám); độ dốc của chúng là các vận tốc trong bảng. Sai số của một vị trí, $\qty{1}{mm}$, nhỏ hơn một chấm.
 :::
 
 Độ bất định của một vận tốc khớp được vào khoảng $\qty{0.02}{m/s}$ khi vị trí của dấu có sai số $\qty{1}{mm}$ trong mỗi hình. Phần mềm khớp sẽ cho bạn con số này. Cân cho mỗi khối lượng với độ chính xác $\qty{1}{g}$. Khi đó độ bất định của một động lượng là $\sigma_p = \sqrt{(m\,\sigma_v)^2 + (v\,\sigma_m)^2}$. Độ bất định của một tổng các số hạng độc lập cộng theo bình phương, nên độ bất định của tổng động lượng là căn bậc hai của tổng bình phương độ bất định của các số hạng.
 
-*Một bộ số liệu mẫu.* Bảng dưới cho kết quả của năm lần đo. Bộ số liệu này được tính từ một mô hình của các lần đo như vậy, giống như số liệu ở phần mở đầu. Động lượng tính bằng $\mathrm{kg\,m/s}$, và mỗi độ bất định là một độ bất định chuẩn.
+*Một bộ số liệu mẫu.* Bảng dưới cho kết quả của năm lần đo. Bộ số liệu này được tính từ một mô hình của các lần đo như vậy, giống như số liệu ở phần mở đầu. Nó không phải là một phép đo. Động lượng tính bằng $\mathrm{kg\,m/s}$, và mỗi độ bất định là một độ bất định chuẩn.
 
 | Lần đo | Va chạm | $m_A$ (kg) | $m_B$ (kg) | Tổng trước | Tổng sau |
 | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Vị trí các dấu của hai xe trong lần chạy 1, mỗi khung hình một 
 @fig:cart-lab-momentum-table vẽ bảng này. Trong mỗi lần đo, hiệu của hai tổng vào cỡ một độ bất định tổng hợp, đúng như sai số ngẫu nhiên. Vậy số liệu phù hợp với định luật bảo toàn động lượng, cả cho va chạm dính lẫn va chạm nảy. Trong các lần đo dính, động năng giảm khoảng một nửa hoặc hơn, nhưng động lượng thì không đổi.
 
 ::: figure fig:cart-lab-momentum-table {fig=m1-05-cart-lab-momentum-table width=1}
-Tổng động lượng trước (vòng tròn rỗng) và sau (vòng tròn đặc) của từng lần trong năm lần đo của bộ số liệu mẫu, với thanh sai số bằng một độ bất định chuẩn. Các lần 1 đến 3 dính, các lần 4 và 5 nảy. Trong mỗi lần đo, hai điểm phù hợp với nhau trong phạm vi thanh sai số.
+Tổng động lượng trước (vòng tròn rỗng) và sau (vòng tròn đặc) của từng lần trong năm lần đo của bộ số liệu mẫu mô phỏng, với thanh sai số bằng một độ bất định chuẩn. Các lần 1 đến 3 dính, các lần 4 và 5 nảy. Trong mỗi lần đo, hai điểm phù hợp với nhau trong phạm vi thanh sai số.
 :::
 
 *Số liệu của bạn.* Lập một bảng cho các lần đo của bạn. Tổng sau có phù hợp với tổng trước trong phạm vi độ bất định tổng hợp $\sqrt{\sigma_\text{before}^2 + \sigma_\text{after}^2}$ không? Nếu mọi tổng sau của bạn đều nhỏ hơn, hãy tìm ma sát. Khớp gần va chạm hơn, hoặc đo mức chậm dần của một xe chạy một mình rồi hiệu chỉnh.

@@ -8,7 +8,8 @@ from phb.figlib import FULL, figure, style
 
 from _m1_13 import LAB_R_FIT, LAB_R_FIT_S, Frame, lab_record, lab_sensor
 
-ALT = ("Two graphs. Left: the curvature of the path in the frame of the turntable against two Omega over v, for five "
+ALT = ("A simulated record, not a measurement. "
+       "Two graphs. Left: the curvature of the path in the frame of the turntable against two Omega over v, for five "
        "runs between 8 and 14 per metre. The points with their error bars lie close to the line of slope 1. Right: "
        "the acceleration read by the phone against Omega squared, for five rates of the turn; the five points rise "
        "from 0.07 to 0.70 metres per second squared and lie on a straight line through the origin with the slope "

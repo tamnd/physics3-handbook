@@ -25,7 +25,8 @@ SIG = math.hypot(D1 * R["A"][1], D2 * R["B"][1])
 assert (round(R["A"][0], 3), round(R["B"][0], 3), round(R["C"][0], 3)) == (1.714, 2.326, 1.924)
 assert (round(P, 2), round(PRED, 3), round(SIG, 3)) == (2.30, 1.925, 0.009)
 
-ALT = ("A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots "
+ALT = ("A simulated record, not a measurement. "
+       "A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots "
        "of A lie near 1.71, those of B near 2.33, and those of C near 1.92. Beside each group a larger point with a "
        "short error bar gives the mean. A thin shaded band across group C, from 1.916 to 1.934, is the prediction "
        "made from runs A and B; the three dots of C lie in it.")

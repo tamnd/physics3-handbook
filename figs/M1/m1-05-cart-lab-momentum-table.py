@@ -5,7 +5,8 @@ from phb.figlib import FULL, figure
 
 from _m1_05 import LAB_RUNS, Frame, lab_p
 
-ALT = ("The total momentum of the two cars before and after each of five runs, between 0.09 and 0.15 kg m/s, with "
+ALT = ("A simulated record, not a measurement. "
+       "The total momentum of the two cars before and after each of five runs, between 0.09 and 0.15 kg m/s, with "
        "error bars. Runs 1 to 3 stick and runs 4 and 5 bounce. In each run the point before and the point after "
        "agree within their error bars.")
 

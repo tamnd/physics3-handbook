@@ -35,7 +35,7 @@ The set-up of the rolling race. A board of length $L$ rests on books at the heig
 4. Find the uncertainty of the prediction. An error of $\qty{1}{mm}$ in $h$ changes $\sin\theta$ by 0.6 percent and $t$ by 0.3 percent.
 5. From the mean time of each body, compute $I_\mathrm{cm}/MR^2 = g\sin\theta\,t^2/(2L) - 1$.
 
-*A sample record.* The table gives a record with $L = \qty{1.000}{m}$ and $h = \qty{0.174}{m}$, so that $\theta = \qty{10.0}{°}$. The record is computed from a model of such runs, with a small rolling resistance and a random scatter of the times. Times are in seconds, and each uncertainty is one standard uncertainty.
+*A sample record.* The table gives a record with $L = \qty{1.000}{m}$ and $h = \qty{0.174}{m}$, so that $\theta = \qty{10.0}{°}$. The record is computed from a model of such runs, with a small rolling resistance and a random scatter of the times. It is not a measurement. Times are in seconds, and each uncertainty is one standard uncertainty.
 
 | Body | Runs (s) | Mean (s) | Predicted (s) | Difference |
 | --- | --- | --- | --- | --- |
@@ -44,13 +44,13 @@ The set-up of the rolling race. A board of length $L$ rests on books at the heig
 | empty can | 1.48, 1.50, 1.51, 1.53, 1.51 | $1.506 \pm 0.008$ | $1.481 \pm 0.005$ | \qty{1.7}{%} |
 | ring | 1.56, 1.56, 1.55, 1.52, 1.57 | $1.552 \pm 0.009$ | $1.531 \pm 0.005$ | \qty{1.4}{%} |
 
-@fig:race-lab-times plots the table. The order is the order of the theory: the full can, the ball, the empty can and the ring. Each mean time is within 3 percent of its prediction. But all four are longer than the prediction, by 1 to 3 percent, which is more than their uncertainties. A random error would make some times longer and some shorter. So the cause is a systematic error that slows every body, such as the rolling resistance of @sec:rolling, the drag of the air, or a ruler that takes a moment to lift.
+@fig:race-lab-times plots the table. The order is the order of the theory: the full can, the ball, the empty can and the ring. Each mean time is within 3 percent of its prediction. But all four are longer than the prediction, by 1 to 3 percent, which is more than their uncertainties. A random error would make some times longer and some shorter. In the sample record the cause is the rolling resistance of the model. In your own record, a pattern like this points to a systematic error that slows every body, such as the rolling resistance of @sec:rolling, the drag of the air, or a ruler that takes a moment to lift.
 
 ::: figure fig:race-lab-times {fig=m1-08-race-lab-times width=1}
-The mean times of the sample record (dots, with error bars of one standard uncertainty) and the predictions of @eq:rolling-acceleration (open squares) for the four bodies, against the ratio $I_\mathrm{cm}/MR^2$ of each body. The curve is the prediction for any ratio. The dashed line is the time of a can of frozen soup, which turns as a solid cylinder.
+The mean times of the simulated sample record (dots, with error bars of one standard uncertainty) and the predictions of @eq:rolling-acceleration (open squares) for the four bodies, against the ratio $I_\mathrm{cm}/MR^2$ of each body. The curve is the prediction for any ratio. The dashed line is the time of a can of frozen soup, which turns as a solid cylinder.
 :::
 
-The full can is the most interesting. Its time, $\qty{1.16}{s}$, is close to the prediction for a can whose soup does not turn, $\qty{1.13}{s}$, and far from the time of a can whose soup turns with it as a solid, $\qty{1.33}{s}$. So most of the soup does not turn. The full can is also the body with the largest difference, 2.6 percent. The soup near the wall may turn a little: the wall drags a thin layer of soup with it. A thick soup, which drags more, makes the can slower.
+The full can is the most interesting. Its time, $\qty{1.16}{s}$, is close to the prediction for a can whose soup does not turn, $\qty{1.13}{s}$, and far from the time of a can whose soup turns with it as a solid, $\qty{1.33}{s}$. The model of the record lets the soup stay still, so the record only shows what to look for: if your full can gives a time like this, most of the soup does not turn. The full can is also the body with the largest difference, 2.6 percent. The soup near the wall may turn a little: the wall drags a thin layer of soup with it. A thick soup, which drags more, makes the can slower.
 
 *Your record.* Make the table for your own bodies. Is the order the same? Are the differences all of one sign? Try a can of thick soup, a can of clear soup and a can of water. Try a ball of a different mass and the same size.
 

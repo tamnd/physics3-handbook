@@ -34,7 +34,7 @@ Sau đó kiểm tra định luật 2 (phần B), trên mặt bàn nằm ngang, k
 3. Dừng ghi sau khi xe chạm vật chắn. Làm ba lần.
 4. Chuyển thêm một chai từ xe vào túi và làm lại, cho tới khi trong túi có sáu chai.
 
-@fig:cart-acceleration-record cho thấy một bản ghi. Lấy trung bình của \qty{0.5}{s} đầu làm độ lệch của cảm biến, rồi trừ nó đi. Sau đó lấy trung bình số đọc trong một khoảng bắt đầu \qty{0.2}{s} sau lúc thả và kết thúc \qty{0.1}{s} trước khi túi chạm gối. Lúc bắt đầu chuyển động không êm, và sau khi túi chạm gối thì dây chùng. Lấy trung bình của ba lần làm $a$, và lấy độ phân tán của ba lần làm độ bất định của nó. Số liệu mô phỏng dưới đây dùng \qty{0.03}{m/s^2}.
+@fig:cart-acceleration-record cho thấy một bản ghi mô phỏng. Lấy trung bình của \qty{0.5}{s} đầu làm độ lệch của cảm biến, rồi trừ nó đi. Sau đó lấy trung bình số đọc trong một khoảng bắt đầu \qty{0.2}{s} sau lúc thả và kết thúc \qty{0.1}{s} trước khi túi chạm gối. Lúc bắt đầu chuyển động không êm, và sau khi túi chạm gối thì dây chùng. Lấy trung bình của ba lần làm $a$, và lấy độ phân tán của ba lần làm độ bất định của nó. Số liệu mô phỏng dưới đây dùng \qty{0.03}{m/s^2}.
 
 ::: figure fig:cart-acceleration-record {fig=m1-03-cart-acceleration-record width=0.9}
 Một bản ghi mô phỏng của gia tốc $a_x$ của xe khi có 3 chai (\qty{150}{g}) trong túi. Khi đứng yên, số đọc gần \qty{0.05}{m/s^2}, là độ lệch của cảm biến. Trong khi túi rơi, nó gần \qty{1.24}{m/s^2}, và sau khi túi chạm gối, nó nhỏ và âm. Khoảng được tô màu cho giá trị trung bình. Chỗ trũng ở \qty{1.9}{s} là lúc xe chạm vật chắn.

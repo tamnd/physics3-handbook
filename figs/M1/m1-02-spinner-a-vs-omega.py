@@ -29,7 +29,8 @@ assert abs(FIT.chi2 - 13.2) < 0.05 and FIT.dof == 8
 RES = A - FIT(W2)
 assert float(np.max(np.abs(RES))) < 1.3
 
-ALT = ("Two panels. Left: ten points of the acceleration a, from about 4 to 25 metres per second squared, against "
+ALT = ("A simulated record, not a measurement. "
+       "Two panels. Left: ten points of the acceleration a, from about 4 to 25 metres per second squared, against "
        "omega squared, from about 40 to 310, each with an error bar. A straight line of slope 0.0848 metres passes "
        "through them and near the origin. Right: the residuals about the line scatter about zero, within about 1.3 "
        "metres per second squared, with no curve.")

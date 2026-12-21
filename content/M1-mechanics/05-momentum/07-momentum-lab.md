@@ -37,15 +37,15 @@ The set-up of the lab, from the side. A phone on a stand looks straight down on 
 5. Take the fits as near the collision as you can, but leave out the frames of the collision itself.
 6. Compute the momentum $p = m v$ of each car and the total momentum before and after.
 
-@fig:cart-lab-tracks shows the tracks of run 1 of the sample record below. Before the collision the two marks move on two straight lines of different slopes; after it they move on two parallel lines, because the cars move together. The frames of the collision itself lie in the grey band. They take about $\qty{12}{ms}$, three frames, and the fits leave them out.
+@fig:cart-lab-tracks shows the tracks of run 1 of the simulated sample record below. Before the collision the two marks move on two straight lines of different slopes; after it they move on two parallel lines, because the cars move together. The frames of the collision itself lie in the grey band. They take about $\qty{12}{ms}$, three frames, and the fits leave them out.
 
 ::: figure fig:cart-lab-tracks {fig=m1-05-cart-lab-tracks width=1}
-The positions of the marks of the two cars in run 1, one dot for each frame. The black lines are the fits over 12 frames on each side of the collision (grey band); their slopes are the velocities of the table. The error of a position, $\qty{1}{mm}$, is smaller than a dot.
+The positions of the marks of the two cars in run 1 of the simulated sample record, one dot for each frame. The black lines are the fits over 12 frames on each side of the collision (grey band); their slopes are the velocities of the table. The error of a position, $\qty{1}{mm}$, is smaller than a dot.
 :::
 
 The uncertainty of a fitted velocity is about $\qty{0.02}{m/s}$ when the position of a mark has an error of $\qty{1}{mm}$ in each frame. The program of the fit gives it to you. The scale gives each mass to $\qty{1}{g}$. The uncertainty of one momentum is then $\sigma_p = \sqrt{(m\,\sigma_v)^2 + (v\,\sigma_m)^2}$. The uncertainties of a sum of independent terms add in squares, so the uncertainty of the total momentum is the square root of the sum of the squares of the uncertainties of its terms.
 
-*A sample record.* The table gives the result of five runs. The record is computed from a model of such runs, as the record of the opening. Momenta are in $\mathrm{kg\,m/s}$, and each uncertainty is one standard uncertainty.
+*A sample record.* The table gives the result of five runs. The record is computed from a model of such runs, as the record of the opening. It is not a measurement. Momenta are in $\mathrm{kg\,m/s}$, and each uncertainty is one standard uncertainty.
 
 | Run | Collision | $m_A$ (kg) | $m_B$ (kg) | Total before | Total after |
 | --- | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ The uncertainty of a fitted velocity is about $\qty{0.02}{m/s}$ when the positio
 @fig:cart-lab-momentum-table plots the table. In each run the difference of the two totals is about one combined uncertainty, as it should be for random errors. So the record agrees with the conservation of momentum, for collisions that stick and for collisions that bounce. In the runs that stick, the energy of motion falls by about a half or more, but the momentum does not change.
 
 ::: figure fig:cart-lab-momentum-table {fig=m1-05-cart-lab-momentum-table width=1}
-The total momentum before (open circles) and after (filled circles) each of the five runs of the sample record, with error bars of one standard uncertainty. Runs 1 to 3 stick and runs 4 and 5 bounce. In each run the two points agree within their bars.
+The total momentum before (open circles) and after (filled circles) each of the five runs of the simulated sample record, with error bars of one standard uncertainty. Runs 1 to 3 stick and runs 4 and 5 bounce. In each run the two points agree within their bars.
 :::
 
 *Your record.* Make a table of your own runs. Does the total after agree with the total before within the combined uncertainty $\sqrt{\sigma_\text{before}^2 + \sigma_\text{after}^2}$? If all your totals after are smaller, look for friction. Fit closer to the collision, or measure the slowing of one car by itself and correct for it.

@@ -47,7 +47,8 @@ rng = random.Random(7)
 REC = [(k / 50, F0 + acc(k / 50) + rng.gauss(0, 0.03)) for k in range(int(T1 * 50) + 1)]
 PRES = [(k / 5, P0 - RHO * G * height(k / 5) / 100 + rng.gauss(0, 0.01)) for k in range(int(T1 * 5) + 1)]
 
-ALT = ("Two graphs on one time axis from 0 to 25 seconds. Top: the reading of the accelerometer, which stays near "
+ALT = ("A simulated record, not a measurement. "
+       "Two graphs on one time axis from 0 to 25 seconds. Top: the reading of the accelerometer, which stays near "
        "9.83 metres per second squared, a dashed line, except for a step up to 10.8 from 3 to 4.5 seconds and a step "
        "down to 8.8 from 19 to 20.5 seconds. Bottom: the pressure in hectopascals, which falls steadily from 1008.00 "
        "to 1005.17 between 3 and 20.5 seconds and is flat before and after.")

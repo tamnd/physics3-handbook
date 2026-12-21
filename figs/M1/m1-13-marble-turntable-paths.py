@@ -11,7 +11,8 @@ from phb.figlib import WIDE, figure, style, tint
 
 from _m1_13 import LAB_RUNS, LAB_W_NOISE, LAB_WIN, lab_curvature, lab_record, lab_track, lstsq, rot
 
-ALT = ("Two views of the paths of the marble, from above, on the same scale. Left, the frame of the room: equally "
+ALT = ("A simulated run, not a measurement. "
+       "Two views of the paths of the marble, from above, on the same scale. Left, the frame of the room: equally "
        "spaced dots on a straight line from left to right, passing just below the cross of the axis. Right, the "
        "frame of the turntable: the same dots lie on a curve that bends to the right, clockwise, all along. A grey "
        "disc of 4 centimetres around the axis marks the part used for the fit, and a dashed parabola follows the "
