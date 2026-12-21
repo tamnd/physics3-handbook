@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-03-rules.py in Vietnamese.
+'(a)~midpoint': '(a)~điểm giữa'
+'(b)~trapezoid': '(b)~hình thang'
+'(c)~Simpson': '(c)~Simpson'
+'Three graphs side by side of the same wavy curve over two strips, from x = 0 to 2. (a) Two shaded rectangles, each as tall as the curve at the middle of its strip, marked by a dot. (b) Two shaded trapezoids whose tops are straight lines between the dots on the curve at 0, 1 and 2. (c) A shaded region under one dashed parabola through the same three dots, which follows the curve closely.': 'Ba đồ thị cạnh nhau của cùng một đường cong lượn sóng trên hai dải, từ x = 0 đến 2. (a) Hai hình chữ nhật tô màu, mỗi hình cao bằng đường cong ở giữa dải của nó, được đánh dấu bằng một chấm. (b) Hai hình thang tô màu có cạnh trên là các đoạn thẳng nối các chấm trên đường cong ở 0, 1 và 2. (c) Một miền tô màu dưới một parabol nét đứt đi qua cùng ba chấm đó, bám sát đường cong.'

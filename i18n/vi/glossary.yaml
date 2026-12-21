@@ -2140,3 +2140,54 @@ entries:
     home: F2
     source: university textbooks
     note: độ không đảm bảo chuẩn is the term of TCVN; độ bất định is shorter and in use in textbooks
+  # F3, chapter 3
+  - en: mass element
+    vi: phần tử khối lượng
+    home: F3
+    source: university textbooks
+    note: the mass dm of a small piece of a body
+  - en: continuous distribution
+    vi: phân bố liên tục
+    home: F3
+    source: university textbooks
+  - en: definite integral
+    vi: tích phân xác định
+    home: F3
+    source: GDPT 2018
+  - en: antiderivative
+    vi: nguyên hàm
+    home: F3
+    source: GDPT 2018
+  - en: fundamental theorem of calculus
+    vi: định lí cơ bản của giải tích
+    home: F3
+    source: university textbooks
+    note: in school the formula is called công thức Newton-Leibniz
+  - en: improper integral
+    vi: tích phân suy rộng
+    home: F3
+    source: university textbooks
+  - en: normal distribution
+    vi: phân bố chuẩn
+    home: F3
+    source: GDPT 2018
+  - en: error function
+    vi: hàm sai số
+    home: F3
+    source: university textbooks
+  - en: speed distribution
+    vi: phân bố tốc độ
+    home: F3
+    source: university textbooks
+  - en: midpoint rule
+    vi: quy tắc điểm giữa
+    home: F3
+    source: university textbooks
+  - en: trapezoid rule
+    vi: quy tắc hình thang
+    home: F3
+    source: university textbooks
+  - en: Simpson's rule
+    vi: quy tắc Simpson
+    home: F3
+    source: university textbooks

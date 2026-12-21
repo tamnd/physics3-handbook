@@ -1,0 +1,7 @@
+title: Integrals
+budget: 30
+concepts: [mass-element, continuous-distribution]
+figures: [f3-03-opening, f3-03-predict, f3-03-strips, f3-03-signed-area, f3-03-area-function, f3-03-rod, f3-03-cone, f3-03-rod-charge, f3-03-substitution, f3-03-parts, f3-03-decay, f3-03-escape, f3-03-power-tails, f3-03-infinite-line, f3-03-log-potential, f3-03-gaussian, f3-03-square-trick, f3-03-normal-areas, f3-03-maxwell, f3-03-rules, f3-03-error-step, f3-03-air-column, f3-03-exr-bat, f3-03-exr-sheet, f3-03-exr-pendulum]
+sims: []
+data: [ussa1976]
+sources: [boas2006, feynman1963, maxwell1860, ussa1976, mohr2025, edwards1979, stigler1986, simpson1743]
