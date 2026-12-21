@@ -52,6 +52,10 @@ $$ \sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}} , $$ {#eq:cap-bound}
 trong đó $\hat{\mathbf{n}}$ là pháp tuyến hướng ra ngoài của mặt đó.
 :::
 
+::: lean der:cap-bound-charge
+Lean kiểm tra bước cuối của phép suy ra này với mọi vectơ $\boldsymbol{\delta}$ và $\hat{\mathbf{n}}$, với tích vô hướng của Mathlib: $nq(\boldsymbol{\delta}\cdot\hat{\mathbf{n}}) = (nq\boldsymbol{\delta})\cdot\hat{\mathbf{n}} = \mathbf{P}\cdot\hat{\mathbf{n}}$, tức là @eq:cap-bound. Lean cũng kiểm tra @der:cap-slab-field với $\varepsilon_0 \ne 0$ và $1 + \chi_e \ne 0$: từ $E = (\sigma - \varepsilon_0\chi_e E)/\varepsilon_0$ nó chỉ ra @eq:cap-slab-field.
+:::
+
 Điện tích liên kết không thể rời khỏi các phân tử, và toàn bộ điện môi vẫn trung hòa. Tuy vậy nó vẫn là điện tích thật, và nó tạo ra điện trường như mọi điện tích khác (@fig:cap-bound-charge). Nếu $\mathbf{P}$ không đều, điện tích liên kết cũng có thể tụ lại bên trong chất. Trong chương này $\mathbf{P}$ là đều.
 
 ::: figure fig:cap-bound-charge {fig=e1-05-bound-charge width=1}

@@ -13,6 +13,10 @@ $$ U = \int_0^Q \frac{q}{C}\,\mathrm{d}q = \frac{Q^2}{2C} = \frac12 CV^2 = \frac
 where $V = Q/C$ is the final voltage. The three forms are equal, and each is useful: $Q^2/(2C)$ when the charge is fixed, $\tfrac12 CV^2$ when the voltage is fixed.
 :::
 
+::: lean der:cap-energy
+Lean checks this derivation for $C \ne 0$. With the integral of Mathlib, it shows that the integral of $q/C$ from $0$ to $Q$ is $Q^2/(2C)$, and that with $V = Q/C$ this equals $\tfrac12 CV^2$ and $\tfrac12 QV$, as in @eq:cap-energy. Lean also checks @der:cap-coax-energy for $0 < a < b$: the integral of the energy over the thin tubes is $\lambda^2 l\ln(b/a)/(4\pi\varepsilon_0)$, and so is $Q^2/(2C)$. It checks @der:cap-force too: $U = Q^2x/(2\varepsilon_0 A)$ has the derivative $Q^2/(2\varepsilon_0 A) = \tfrac12 QE$ in $x$, which is @eq:cap-force.
+:::
+
 @fig:cap-charging shows the integral as an area. The voltage grows in proportion to the charge, so the work is the area of a triangle, half of $QV$. The first charge crosses for no work, and only the last charge crosses the full voltage $V$.
 
 ::: figure fig:cap-charging {fig=e1-05-charging width=0.8}

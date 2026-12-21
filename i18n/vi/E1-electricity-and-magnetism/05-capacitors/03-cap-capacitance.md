@@ -1,7 +1,7 @@
 ---
 title: Điện dung
 source: content/E1-electricity-and-magnetism/05-capacitors/03-cap-capacitance.md
-source_hash: "c43e517b"
+source_hash: "14160403"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -25,6 +25,10 @@ Ba tụ điện có hình dạng đơn giản. Bên trái: hai bản phẳng son
 ::: derivation der:cap-plates (Điện dung của hai bản phẳng song song)
 [Hai bản]{.idx key="tụ điện!phẳng"} có diện tích $A$ cách nhau một khoảng $d$, nhỏ so với kích thước của các bản. Các điện tích $\pm Q$ phân bố đều trên các mặt trong, nên $\sigma = Q/A$. Giữa hai bản, điện trường là $E = \sigma/\varepsilon_0$ (Chương 2), là điện trường đều, và hiệu điện thế là $V = Ed = Qd/(\varepsilon_0 A)$ (Chương 4). Vậy
 $$ C = \frac{\varepsilon_0 A}{d} . $$ {#eq:cap-plates}
+:::
+
+::: lean der:cap-plates
+Lean kiểm tra phần đại số của phép suy ra này với $Q$, $A$, $d$ và $\varepsilon_0$ khác không: với $E = (Q/A)/\varepsilon_0$ và $V = Ed$, nó chỉ ra rằng $Q/V = \varepsilon_0 A/d$, tức là @eq:cap-plates. Lean cũng kiểm tra @der:cap-coax với $0 < a < b$. Với tích phân của Mathlib, tích phân của $\lambda/(2\pi\varepsilon_0 r)$ từ $a$ tới $b$ bằng $(\lambda/(2\pi\varepsilon_0))\ln(b/a)$, và điện dung trên một đơn vị chiều dài bằng $2\pi\varepsilon_0/\ln(b/a)$, như trong @eq:cap-coax.
 :::
 
 ::: example ex:cap-plates (Hai bản 10 cm nhân 10 cm)

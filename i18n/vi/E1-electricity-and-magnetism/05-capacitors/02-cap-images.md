@@ -1,7 +1,7 @@
 ---
 title: Phương pháp ảnh điện
 source: content/E1-electricity-and-magnetism/05-capacitors/02-cap-images.md
-source_hash: "fa6c8669"
+source_hash: "849b9649"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -16,6 +16,10 @@ Hãy bỏ tấm kim loại đi, và đặt một điện tích thứ hai $-q$ �
 Đặt mặt phẳng tại $z = 0$ và điện tích $q$ tại $(0, 0, a)$, với ảnh $-q$ tại $(0, 0, -a)$. Với $z \geq 0$,
 $$ V(x, y, z) = kq\left(\frac{1}{\sqrt{x^2 + y^2 + (z - a)^2}} - \frac{1}{\sqrt{x^2 + y^2 + (z + a)^2}}\right) . $$ {#eq:cap-image}
 Tại $z = 0$ hai căn thức bằng nhau, nên $V = 0$ trên toàn mặt phẳng. Ở xa điện tích, cả hai số hạng đều tiến tới không. Phía dưới mặt phẳng, trong kim loại, điện trường bằng không; ảnh chỉ là một cách để tính điện trường phía trên. @fig:cap-image-lines cho thấy các đường sức của điện tích và ảnh của nó.
+:::
+
+::: lean der:cap-image
+Lean kiểm tra phép suy ra này với mọi $k$, $q$ và $a$ thực. Với điện thế @eq:cap-image, nó chỉ ra rằng $V = 0$ tại mọi điểm của mặt phẳng $z = 0$. Nó cũng chỉ ra rằng $V$ tiến tới $0$ trên mỗi đường thẳng song song với trục $z$ khi $z$ tiến tới vô cùng. Việc ảnh cho điện trường phía trên mặt phẳng không có trong Lean.
 :::
 
 ::: figure fig:cap-image-lines {fig=e1-05-image-lines width=0.8 interactive=images-drag}

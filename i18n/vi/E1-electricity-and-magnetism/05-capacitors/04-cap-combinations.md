@@ -17,6 +17,10 @@ Khi ghép song song, mỗi tụ điện có hiệu điện thế $V$ của ngu�
 $$ C_\text{eq} = C_1 + C_2 + \cdots . $$ {#eq:cap-parallel}
 :::
 
+::: lean der:cap-parallel
+Lean kiểm tra phép suy ra này với một số hữu hạn tụ điện bất kì và $V \ne 0$: tổng các điện tích $C_iV$, chia cho $V$, bằng tổng các $C_i$, tức là @eq:cap-parallel. Lean cũng kiểm tra @der:cap-series với $Q \ne 0$. Với các hiệu điện thế $Q/C_i$, nghịch đảo của $Q/V$ bằng tổng các $1/C_i$, tức là @eq:cap-series.
+:::
+
 ::: derivation der:cap-series (Tụ điện ghép nối tiếp)
 Khi ghép nối tiếp, bản bên phải của $C_1$ và bản bên trái của $C_2$, cùng với dây dẫn giữa chúng, tạo thành một vật dẫn không nối với gì khác. Lúc đầu nó không mang điện, và điện tích được bảo toàn, nên hai bản của nó mang $-Q$ và $+Q$. Cả hai tụ điện mang cùng điện tích $Q$. Các hiệu điện thế cộng lại dọc theo đường đi: $V = V_1 + V_2 = Q/C_1 + Q/C_2$. Vậy
 $$ \frac{1}{C_\text{eq}} = \frac{1}{C_1} + \frac{1}{C_2} + \cdots . $$ {#eq:cap-series}

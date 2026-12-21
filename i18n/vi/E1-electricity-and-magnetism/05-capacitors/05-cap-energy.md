@@ -16,6 +16,10 @@ $$ U = \int_0^Q \frac{q}{C}\,\mathrm{d}q = \frac{Q^2}{2C} = \frac12 CV^2 = \frac
 trong đó $V = Q/C$ là hiệu điện thế cuối cùng. Ba dạng này bằng nhau, và mỗi dạng đều có ích: dùng $Q^2/(2C)$ khi điện tích không đổi, dùng $\tfrac12 CV^2$ khi hiệu điện thế không đổi.
 :::
 
+::: lean der:cap-energy
+Lean kiểm tra phép suy ra này với $C \ne 0$. Với tích phân của Mathlib, nó chỉ ra rằng tích phân của $q/C$ từ $0$ tới $Q$ bằng $Q^2/(2C)$, và với $V = Q/C$ giá trị này bằng $\tfrac12 CV^2$ và $\tfrac12 QV$, như trong @eq:cap-energy. Lean cũng kiểm tra @der:cap-coax-energy với $0 < a < b$: tích phân của năng lượng trên các ống mỏng bằng $\lambda^2 l\ln(b/a)/(4\pi\varepsilon_0)$, và $Q^2/(2C)$ cũng vậy. Nó cũng kiểm tra @der:cap-force: $U = Q^2x/(2\varepsilon_0 A)$ có đạo hàm theo $x$ bằng $Q^2/(2\varepsilon_0 A) = \tfrac12 QE$, tức là @eq:cap-force.
+:::
+
 @fig:cap-charging biểu diễn tích phân này bằng một diện tích. Hiệu điện thế tăng tỉ lệ với điện tích, nên công bằng diện tích một tam giác, tức là một nửa của $QV$. Phần điện tích đầu tiên đi qua mà không tốn công, và chỉ phần điện tích cuối cùng mới đi qua toàn bộ hiệu điện thế $V$.
 
 ::: figure fig:cap-charging {fig=e1-05-charging width=0.8}

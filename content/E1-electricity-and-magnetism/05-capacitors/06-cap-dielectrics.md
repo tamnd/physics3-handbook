@@ -50,6 +50,10 @@ $$ \sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}} , $$ {#eq:cap-bound}
 where $\hat{\mathbf{n}}$ is the outward normal of the face.
 :::
 
+::: lean der:cap-bound-charge
+Lean checks the last step of this derivation for any vectors $\boldsymbol{\delta}$ and $\hat{\mathbf{n}}$, with the dot product of Mathlib: $nq(\boldsymbol{\delta}\cdot\hat{\mathbf{n}}) = (nq\boldsymbol{\delta})\cdot\hat{\mathbf{n}} = \mathbf{P}\cdot\hat{\mathbf{n}}$, which is @eq:cap-bound. Lean also checks @der:cap-slab-field for $\varepsilon_0 \ne 0$ and $1 + \chi_e \ne 0$: from $E = (\sigma - \varepsilon_0\chi_e E)/\varepsilon_0$ it shows @eq:cap-slab-field.
+:::
+
 The bound charge cannot leave the molecules, and the dielectric stays neutral as a whole. It is still a real charge, and it makes a field like any other charge (@fig:cap-bound-charge). If $\mathbf{P}$ is not uniform, bound charge can collect inside the material too. In this chapter $\mathbf{P}$ is uniform.
 
 ::: figure fig:cap-bound-charge {fig=e1-05-bound-charge width=1}

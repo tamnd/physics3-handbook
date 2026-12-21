@@ -13,6 +13,10 @@ In parallel, each capacitor has the voltage $V$ of the battery, so $Q_1 = C_1 V$
 $$ C_\text{eq} = C_1 + C_2 + \cdots . $$ {#eq:cap-parallel}
 :::
 
+::: lean der:cap-parallel
+Lean checks this derivation for any finite number of capacitors and $V \ne 0$: the sum of the charges $C_iV$, divided by $V$, is the sum of the $C_i$, which is @eq:cap-parallel. Lean also checks @der:cap-series for $Q \ne 0$. With the voltages $Q/C_i$, the inverse of $Q/V$ is the sum of the $1/C_i$, which is @eq:cap-series.
+:::
+
 ::: derivation der:cap-series (Capacitors in series)
 In series, the right plate of $C_1$ and the left plate of $C_2$, with the wire between them, form a conductor that is joined to nothing else. It starts with no charge, and charge is conserved, so its two plates carry $-Q$ and $+Q$. Both capacitors carry the same charge $Q$. The potential differences add along the path: $V = V_1 + V_2 = Q/C_1 + Q/C_2$. So
 $$ \frac{1}{C_\text{eq}} = \frac{1}{C_1} + \frac{1}{C_2} + \cdots . $$ {#eq:cap-series}

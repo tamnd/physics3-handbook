@@ -36,6 +36,10 @@ Hai quả cầu kim loại có bán kính $R_1$ và $R_2$ ở xa nhau, và một
 $$ \frac{\sigma_1}{\sigma_2} = \frac{R_2}{R_1} , \qquad E_i = \frac{\sigma_i}{\varepsilon_0} = \frac{V}{R_i} . $$ {#eq:cap-two-spheres}
 :::
 
+::: lean der:cap-two-spheres
+Lean kiểm tra phép suy ra này với $\varepsilon_0 \ne 0$, $R_1 \ne 0$, $R_2 \ne 0$ và $V \ne 0$. Từ $V = kQ_1/R_1 = kQ_2/R_2$ với $k = 1/(4\pi\varepsilon_0)$, nó chỉ ra rằng mật độ điện tích mặt $\sigma_i = Q_i/(4\pi R_i^2)$ có tỉ số $R_2/R_1$, và $\sigma_i/\varepsilon_0 = V/R_i$. Đây là @eq:cap-two-spheres.
+:::
+
 Quả cầu nhỏ mang ít điện tích hơn, nhưng điện tích của nó dày đặc hơn, và điện trường tại bề mặt của nó mạnh hơn (@fig:cap-two-spheres). Một mũi nhọn trên một vật dẫn tác dụng giống như một quả cầu nhỏ. @fig:cap-sharp-point cho thấy một ví dụ được tính toán: các đường sức điện rời bề mặt theo phương vuông góc, và chúng dồn sít lại ở đầu hẹp. @sec:pot-laplace tính một mũi nhọn như vậy và thấy điện trường tại đầu mũi lớn gấp 3,6 lần điện trường tại mặt sau tròn của nó (@fig:pot-sharp-point).
 
 ::: figure fig:cap-two-spheres {fig=e1-05-two-spheres width=0.8}
