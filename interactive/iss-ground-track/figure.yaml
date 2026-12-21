@@ -1,0 +1,65 @@
+# M1, chapter 12, fig:iss-ground-track. The ground track of the International Space Station over three turns, as
+# figs/M1/m1-12-iss-ground-track.py, on a circular orbit of inclination i at the height h. The reader sets i, h and the
+# time; the station moves along the track. The period comes from Kepler's third law with GM_E = 3.986004e14 m^3/s^2
+# and R_E = 6378.1 km. The start values are the station of ex:iss-orbit: 51.6 degrees, 417 km, 92.9 min, and the
+# shift of 23.3 degrees of the text.
+inputs:
+  - key: i
+    label:
+      en: "Inclination, <var>i</var> (°)"
+      vi: "Độ nghiêng, <var>i</var> (°)"
+    min: 0
+    max: 90
+    step: 0.1
+    start: 51.6
+  - key: h
+    label:
+      en: "Height, <var>h</var> (km)"
+      vi: "Độ cao, <var>h</var> (km)"
+    min: 200
+    max: 1000
+    step: 1
+    start: 417
+  - key: t
+    label:
+      en: "Time, in turns"
+      vi: "Thời gian, tính bằng số vòng"
+    min: 0
+    max: 3
+    step: 0.01
+    start: 0
+readout:
+  - key: tmin
+    label:
+      en: "Period, <var>T</var>"
+      vi: "Chu kì, <var>T</var>"
+    unit: "min"
+    digits: 1
+  - key: shift
+    label:
+      en: "Turn of the Earth in one period"
+      vi: "Góc quay của Trái Đất trong một chu kì"
+    unit: "°"
+    digits: 1
+  - key: latmax
+    label:
+      en: "Highest latitude"
+      vi: "Vĩ độ cao nhất"
+    unit: "°"
+    digits: 1
+say:
+  track:
+    en: "At {h} km the period is {tmin} min. In that time the Earth turns {shift}° under the orbit, so each pass crosses the equator {shift}° farther west. The track stays between {latmax}° north and south."
+    vi: "Ở độ cao {h} km, chu kì là {tmin} phút. Trong thời gian đó Trái Đất quay {shift}° dưới quỹ đạo, nên mỗi lượt bay cắt xích đạo xa hơn {shift}° về phía tây. Vết quỹ đạo nằm giữa vĩ độ {latmax}° bắc và nam."
+  equator:
+    en: "With the inclination 0 the station stays over the equator. At {h} km the period is {tmin} min, and the Earth turns {shift}° under it in each turn."
+    vi: "Với độ nghiêng 0, trạm luôn ở trên xích đạo. Ở độ cao {h} km, chu kì là {tmin} phút, và Trái Đất quay {shift}° dưới trạm trong mỗi vòng."
+checks:
+  # ex:iss-orbit and fig:iss-ground-track: 417 km, 92.9 min (5574.6 s), 23.3 degrees in each turn
+  - in: {}
+    out: {tmin: 92.90808989858458, shift: 23.29061339710421, latmax: 51.6, say: track}
+  # after one turn the track crosses the equator 23.3 degrees further west
+  - in: {t: 1}
+    out: {lon: -23.29061339710421}
+  - in: {i: 0}
+    out: {latmax: 0, say: equator}

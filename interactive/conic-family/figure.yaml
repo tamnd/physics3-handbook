@@ -1,0 +1,53 @@
+# M1, chapter 12, fig:conic-family. The orbits r = p / (1 + e cos theta) with one focus F and one p, as
+# figs/M1/m1-12-conic-family.py. The reader sets the eccentricity e; the orbit changes from a circle to an ellipse, a
+# parabola and a hyperbola, and always passes through the two points at the distance p above and below F. The five
+# orbits of the still picture (e = 0, 0.5, 0.8, 1 and 1.5) stay as thin lines; at the start value the orbit in colour
+# is the ellipse e = 0.5.
+inputs:
+  - key: e
+    label:
+      en: "Eccentricity, <var>e</var>"
+      vi: "Tâm sai, <var>e</var>"
+    min: 0
+    max: 1.6
+    step: 0.01
+    start: 0.5
+readout:
+  - key: rp
+    label:
+      en: "Nearest point, <var>r</var><sub>p</sub>"
+      vi: "Điểm gần nhất, <var>r</var><sub>p</sub>"
+    unit: "<var>p</var>"
+    digits: 3
+  - key: ra
+    label:
+      en: "Farthest point, <var>r</var><sub>a</sub>"
+      vi: "Điểm xa nhất, <var>r</var><sub>a</sub>"
+    unit: "<var>p</var>"
+    digits: 3
+say:
+  circle:
+    en: "e = 0: the orbit is a circle of radius p around the focus."
+    vi: "e = 0: quỹ đạo là một đường tròn bán kính p quanh tiêu điểm."
+  ellipse:
+    en: "e = {e} is between 0 and 1: the orbit is an ellipse from {rp} p to {ra} p. Its far point moves away as e grows toward 1."
+    vi: "e = {e} nằm giữa 0 và 1: quỹ đạo là một elip từ {rp} p đến {ra} p. Điểm xa nhất của nó lùi ra xa khi e tăng tới 1."
+  parabola:
+    en: "e = 1: the orbit is a parabola. It has no far point, and the body does not come back."
+    vi: "e = 1: quỹ đạo là một parabol. Nó không có điểm xa nhất, và vật không quay trở lại."
+  hyperbola:
+    en: "e = {e} is larger than 1: the orbit is a branch of a hyperbola. The body comes in and goes away along directions at {th}° from the near point."
+    vi: "e = {e} lớn hơn 1: quỹ đạo là một nhánh hypebol. Vật đi tới và đi ra xa theo các hướng lệch {th}° so với điểm gần nhất."
+checks:
+  # r_p = p/(1 + e), r_a = p/(1 - e); every orbit of the still picture
+  - in: {}
+    out: {rp: 0.6666666666666666, ra: 2, say: ellipse}
+  - in: {e: 0}
+    out: {rp: 1, ra: 1, say: circle}
+  - in: {e: 0.8}
+    out: {rp: 0.5555555555555556, ra: 5, say: ellipse}
+  - in: {e: 1}
+    out: {rp: 0.5, ra: null, say: parabola}
+  # the asymptotes of e = 1.5 are at arccos(-1/1.5) = 131.81 degrees from the periapsis
+  - in: {e: 1.5}
+    out: {rp: 0.4, ra: null, th: 131.81031489577862, say: hyperbola}

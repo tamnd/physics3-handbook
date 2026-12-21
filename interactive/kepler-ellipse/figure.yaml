@@ -1,0 +1,67 @@
+# M1, chapter 12, fig:kepler-ellipse. Kepler's second law: a planet on its ellipse (a = 1, G M = 1) at the place that
+# Kepler's equation gives for the time t, as position() of figs/M1/_m1_12.py. The reader sets the eccentricity e and
+# moves the time. The sector in colour is the area swept in the last tenth of the period; it is one tenth of the area
+# pi a b of the ellipse at every place. The still picture figs/M1/m1-12-kepler-ellipse.py (e = 0.6, three sectors
+# of a tenth of the period around t = 0, 0.25 and 0.5) is the state at the start values, with the sector A1 in colour.
+inputs:
+  - key: e
+    label:
+      en: "Eccentricity, <var>e</var>"
+      vi: "Tâm sai, <var>e</var>"
+    min: 0
+    max: 0.9
+    step: 0.01
+    start: 0.6
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.005
+    start: 0.05
+readout:
+  - key: r
+    label:
+      en: "Distance from the focus, <var>r</var>"
+      vi: "Khoảng cách đến tiêu điểm, <var>r</var>"
+    unit: "<var>a</var>"
+    digits: 3
+  - key: v
+    label:
+      en: "Speed, <var>v</var>"
+      vi: "Tốc độ, <var>v</var>"
+    unit: "√(<var>GM</var>/<var>a</var>)"
+    digits: 3
+  - key: share
+    label:
+      en: "Area in colour / area of the ellipse"
+      vi: "Diện tích tô màu / diện tích elip"
+    digits: 3
+say:
+  circle:
+    en: "On a circle the planet keeps one speed, so every sector of a tenth of the period has the same shape, a tenth of the disc."
+    vi: "Trên đường tròn, hành tinh giữ một tốc độ, nên mọi hình quạt của một phần mười chu kì có cùng hình dạng, bằng một phần mười hình tròn."
+  near:
+    en: "At {r} a from the focus the planet is fast, so the sector of the last tenth of the period is short and wide. Its area is {share} of the ellipse."
+    vi: "Ở cách tiêu điểm {r} a, hành tinh chuyển động nhanh, nên hình quạt của một phần mười chu kì vừa qua ngắn và rộng. Diện tích của nó bằng {share} diện tích elip."
+  far:
+    en: "At {r} a from the focus the planet is slow, so the sector of the last tenth of the period is long and thin. Its area is still {share} of the ellipse."
+    vi: "Ở cách tiêu điểm {r} a, hành tinh chuyển động chậm, nên hình quạt của một phần mười chu kì vừa qua dài và hẹp. Diện tích của nó vẫn bằng {share} diện tích elip."
+checks:
+  # the start: the sector A1 of the still picture, from -0.05 to 0.05 of the period
+  - in: {}
+    out: {r: 0.5415876494662996, v: 1.6409894567047105, share: 0.0999981235049472, say: near}
+  # at the periapsis r = a (1 - e) and v = sqrt((1 + e)/(1 - e)); at the apoapsis r = a (1 + e) and the speed is
+  # (1 - e)/(1 + e) of the speed at the periapsis, 4 times smaller for e = 0.6 (eq:apsides)
+  - in: {e: 0.6, t: 0}
+    out: {r: 0.4, v: 2, say: near}
+  - in: {e: 0.6, t: 0.5}
+    out: {r: 1.6, v: 0.5, say: far}
+  - in: {e: 0, t: 0.3}
+    out: {r: 1, v: 1, say: circle}
+  # the end of the e slider: r_a = 1.9, v_a = sqrt(0.1/1.9)
+  - in: {e: 0.9, t: 0.5}
+    out: {r: 1.9, v: 0.22941573387056163, say: far}
+  - in: {e: 0.9, t: 0}
+    out: {v: 4.358898943540674}

@@ -1,0 +1,70 @@
+# M1, chapter 12, fig:effective-potential. The effective potential energy U_eff(r) = L^2/(2 m r^2) - G M m / r in the
+# units G M m = 1 and m = 1, as figs/M1/m1-12-effective-potential.py. The reader sets the angular momentum L and the
+# energy E. The turning points r_p and r_a move on the line E, and the orbit at the right changes from a circle to an
+# ellipse, a parabola and a hyperbola. At the start values (L = 1, E = -0.3) the line is the level E < 0 of the still
+# picture, with r_p = 0.613 and r_a = 2.721. The energy is in the says as its size, after a true minus sign.
+inputs:
+  - key: L
+    label:
+      en: "Angular momentum, <var>L</var>"
+      vi: "Mô men động lượng, <var>L</var>"
+    min: 0.7
+    max: 1.4
+    step: 0.05
+    start: 1
+  - key: E
+    label:
+      en: "Energy, <var>E</var>"
+      vi: "Năng lượng, <var>E</var>"
+    min: -1
+    max: 0.5
+    step: 0.01
+    start: -0.3
+readout:
+  - key: rp
+    label:
+      en: "Nearest point, <var>r</var><sub>p</sub>"
+      vi: "Điểm gần nhất, <var>r</var><sub>p</sub>"
+    digits: 3
+  - key: ra
+    label:
+      en: "Farthest point, <var>r</var><sub>a</sub>"
+      vi: "Điểm xa nhất, <var>r</var><sub>a</sub>"
+    digits: 3
+  - key: ecc
+    label:
+      en: "Eccentricity, <var>e</var>"
+      vi: "Tâm sai, <var>e</var>"
+    digits: 3
+say:
+  floor:
+    en: "No orbit has an energy below the bottom of the well, E = −{eminb}. At that energy the body stays at r = {r0} on a circle."
+    vi: "Không quỹ đạo nào có năng lượng thấp hơn đáy giếng thế, E = −{eminb}. Với năng lượng đó, vật luôn ở r = {r0} trên một đường tròn."
+  circle:
+    en: "E = −{eb} is the bottom of the well, so r stays at {r0}: the orbit is a circle."
+    vi: "E = −{eb} là đáy giếng thế, nên r luôn bằng {r0}: quỹ đạo là một đường tròn."
+  ellipse:
+    en: "E = −{eb} is below zero, so r moves between the two turning points {rp} and {ra}: the orbit is an ellipse."
+    vi: "E = −{eb} nhỏ hơn không, nên r thay đổi giữa hai điểm quay lui {rp} và {ra}: quỹ đạo là một elip."
+  parabola:
+    en: "E = 0: the body turns at r = {rp} and just escapes. The orbit is a parabola."
+    vi: "E = 0: vật quay lui tại r = {rp} và vừa đủ thoát ra xa. Quỹ đạo là một parabol."
+  hyperbola:
+    en: "E = {eb} is above zero: the body turns once at r = {rp} and goes away with speed to spare. The orbit is a hyperbola."
+    vi: "E = {eb} lớn hơn không: vật quay lui một lần tại r = {rp} rồi đi ra xa với tốc độ còn dư. Quỹ đạo là một hypebol."
+checks:
+  # the levels of the still picture, L = 1: E < 0 gives r_p and r_a = (1 -/+ sqrt(1 + 2E)) / (-2E); E = 0 gives
+  # r_p = 1/2; E > 0 one turning point; E_min = -1/2 the circle r0 = 1
+  - in: {}
+    out: {rp: 0.6125741132772068, ra: 2.7207592200561264, ecc: 0.6324555320336759, say: ellipse}
+  - in: {E: 0}
+    out: {rp: 0.5, ra: null, ecc: 1, say: parabola}
+  - in: {E: 0.3}
+    out: {rp: 0.44151844011225283, ra: null, ecc: 1.2649110640673518, say: hyperbola}
+  - in: {E: -0.5}
+    out: {rp: 1, ra: 1, ecc: 0, say: circle}
+  # below E_min = -1/(2 L^2) the line stays at the circle r0 = L^2
+  - in: {L: 1.2, E: -0.6}
+    out: {E: -0.3472222222222222, rp: 1.44, ra: 1.44, say: floor}
+  - in: {L: 1.2, E: -0.2}
+    out: {rp: 0.8721179403900293, ra: 4.127882059609971, ecc: 0.6511528238439883}

@@ -1,0 +1,44 @@
+# M1, chapter 13, fig:bus-two-frames. The bob of a strap in a braking bus, in the frame of the ground and in the frame
+# of the bus, as figs/M1/m1-13-bus-two-frames.py. The reader sets the braking A. The strap hangs at theta = atan(A/g)
+# from the vertical, and the tension is m sqrt(g^2 + A^2), with g = 9.81 m/s^2 and m = 0.20 kg. The start value
+# A = 3.0 m/s^2 is the still picture and ex:bus-pendulum: 17.0 degrees and 2.05 N; with A = 0 the tension is
+# mg = 1.96 N.
+inputs:
+  - key: A
+    label:
+      en: "Braking of the bus, <var>A</var> (m/s²)"
+      vi: "Độ giảm tốc của xe buýt, <var>A</var> (m/s²)"
+    min: 0
+    max: 6
+    step: 0.1
+    start: 3
+readout:
+  - key: theta
+    label:
+      en: "Tilt of the strap, <var>θ</var>"
+      vi: "Góc nghiêng của dây, <var>θ</var>"
+    unit: "°"
+    digits: 1
+  - key: ft
+    label:
+      en: "Tension, <var>F</var><sub>T</sub>"
+      vi: "Lực căng, <var>F</var><sub>T</sub>"
+    unit: "N"
+    digits: 2
+say:
+  rest:
+    en: "The bus does not brake: the strap hangs straight down, and the tension {ft} N is the weight of the bob. The two frames agree."
+    vi: "Xe buýt không phanh: dây treo thẳng đứng, và lực căng {ft} N bằng trọng lượng của quả nặng. Hai hệ quy chiếu cho cùng một hình."
+  brake:
+    en: "The bus brakes at {A} m/s². On the ground the tension and the weight add up to m A, toward the back. In the bus the force −m A points forward, and the strap hangs {theta}° forward of the vertical."
+    vi: "Xe buýt phanh với độ giảm tốc {A} m/s². Trên mặt đất, lực căng và trọng lực có tổng là m A, hướng về phía sau. Trong xe buýt, lực −m A hướng về phía trước, và dây nghiêng {theta}° về phía trước so với phương thẳng đứng."
+checks:
+  # ex:bus-pendulum: theta = atan(3.0/9.81) = 17.0 degrees, F_T = 0.20 sqrt(9.81^2 + 3.0^2) = 2.05 N
+  - in: {}
+    out: {theta: 17.004176876155448, ft: 2.0516929594849227, say: brake}
+  # A = 0: no tilt, F_T = m g = 1.96 N
+  - in: {A: 0}
+    out: {theta: 0, ft: 1.9620000000000002, say: rest}
+  # the end of the slider, A = 6: tan theta = 6/9.81
+  - in: {A: 6}
+    out: {theta: 31.450823014127717, ft: 2.2998791272586483, say: brake}

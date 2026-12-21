@@ -1,0 +1,43 @@
+# M1, chapter 13, fig:tidal-field. (a) The pull of the Moon at the far side, the centre and the near side of the Earth,
+# with the Moon at 6 radii; (b) the tidal field of eq:tidal-acceleration, as figs/M1/m1-13-tidal-field.py. The reader
+# moves the Moon around the Earth, and the pattern of (b) turns with it. The point P at the top of the Earth is a place
+# on the ground; the readout gives its tidal acceleration, 2 GM R/d^3 = 1.10 um/s^2 on the line to the Moon
+# (ex:moon-sun-tides), half that across it. The start value (the Moon to the right) is the still picture.
+inputs:
+  - key: phi
+    label:
+      en: "Direction of the Moon (°)"
+      vi: "Hướng của Mặt Trăng (°)"
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+readout:
+  - key: psi
+    label:
+      en: "Angle between P and the Moon"
+      vi: "Góc giữa P và Mặt Trăng"
+    unit: "°"
+    digits: 0
+  - key: size
+    label:
+      en: "Tidal acceleration at P"
+      vi: "Gia tốc thủy triều tại P"
+    unit: "µm/s²"
+    digits: 2
+say:
+  high:
+    en: "The Moon is {psi}° from P. The tidal acceleration at P points away from the centre, by {radb} µm/s²: the sea rises at P. It is largest with the Moon overhead or right under the feet."
+    vi: "Mặt Trăng cách P một góc {psi}°. Gia tốc thủy triều tại P hướng ra xa tâm, {radb} µm/s²: nước biển dâng lên tại P. Nó lớn nhất khi Mặt Trăng ở ngay trên đỉnh đầu hoặc ngay dưới chân."
+  low:
+    en: "The Moon is {psi}° from P. The tidal acceleration at P points toward the centre, by {radb} µm/s²: the sea is low at P. It is most so with the Moon on the horizon."
+    vi: "Mặt Trăng cách P một góc {psi}°. Gia tốc thủy triều tại P hướng vào tâm, {radb} µm/s²: nước biển rút xuống tại P. Rõ nhất khi Mặt Trăng ở đường chân trời."
+checks:
+  # the Moon to the right: P is across the line, GM R/d^3 inward, half of 1.10 um/s^2
+  - in: {}
+    out: {psi: 90, size: 0.5505355126886252, say: low}
+  # the Moon over P and under P: 2 GM R/d^3 = 1.10 um/s^2 outward (TID_MOON of _m1_13.py)
+  - in: {phi: 90}
+    out: {psi: 0, size: 1.1010710253772504, say: high}
+  - in: {phi: 270}
+    out: {psi: 180, size: 1.1010710253772504, say: high}
