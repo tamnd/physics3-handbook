@@ -1,0 +1,48 @@
+# M1, chapter 13, fig:foucault-path. The Foucault pendulum of the Pantheon at the latitude lambda, as
+# figs/M1/m1-13-foucault-path.py and the simulation sims/M1/foucault: (a) the path over 8 periods of 16.42 s with the
+# rotation of the Earth made 200 times larger, (b) the angle of the plane of the swing over 24 h, at the rate
+# 15.04 sin(lambda) degrees an hour (eq:foucault-rate). The reader sets the latitude. The start value 48.85 degrees is
+# Paris, the still picture: 11.33 degrees an hour and a full turn in 31.8 h. The checks also use Hanoi (21.03 degrees:
+# 5.40 degrees an hour, 66.7 h) and the pole (15.04 degrees an hour).
+inputs:
+  - key: lat
+    label:
+      en: "Latitude, <var>λ</var> (°)"
+      vi: "Vĩ độ, <var>λ</var> (°)"
+    min: 0
+    max: 90
+    step: 0.01
+    start: 48.85
+readout:
+  - key: rate
+    label:
+      en: "Turn of the plane"
+      vi: "Tốc độ quay của mặt phẳng"
+    unit: "°/h"
+    digits: 2
+  - key: turn
+    label:
+      en: "Time for a full turn"
+      vi: "Thời gian quay trọn một vòng"
+    unit: "h"
+    digits: 1
+say:
+  turns:
+    en: "At the latitude {lat}° the plane of the swing turns clockwise at {rate}° an hour, the rate of the pole times sin λ, and it turns once in {turn} h."
+    vi: "Ở vĩ độ {lat}°, mặt phẳng dao động quay theo chiều kim đồng hồ với tốc độ {rate}° mỗi giờ, bằng tốc độ ở cực nhân với sin λ, và quay trọn một vòng trong {turn} giờ."
+  equator:
+    en: "On the equator the plane of the swing does not turn: sin λ = 0."
+    vi: "Ở xích đạo, mặt phẳng dao động không quay: sin λ = 0."
+checks:
+  # Paris, the simulation: period 16.42 s, 11.33 degrees an hour, 31.8 h for a full turn, the pole 15.04 degrees an
+  # hour (summary.json of sims/M1/foucault: 16.420363465515862, 11.325764567392458, 15.041066987295173)
+  - in: {}
+    out: {rate: 11.325764567392458, turn: 31.785933555113907, period: 16.420363465515862, pole: 15.041066987295173, say: turns}
+  # at the pole the plane turns once in a sidereal day
+  - in: {lat: 90}
+    out: {rate: 15.041066987295173, turn: 23.934472222222226, say: turns}
+  # Hanoi: 5.40 degrees an hour, 66.7 h for a full turn
+  - in: {lat: 21.03}
+    out: {rate: 5.397587993945276, turn: 66.69645782594534, say: turns}
+  - in: {lat: 0}
+    out: {rate: 0, turn: null, say: equator}

@@ -1,0 +1,53 @@
+# M1, chapter 12, fig:hohmann-transfer. The Hohmann transfer from the circle r1 to the circle r2 = q r1 of
+# eq:hohmann, as figs/M1/m1-12-hohmann-transfer.py, with the burns in units of the circular speed v1 = sqrt(GM/r1) and
+# the time of flight in units of the period T1 of the inner circle. The reader sets q. The start value q = 2.5 is the
+# still picture. The checks use the numbers of ex:hohmann-geo (6678 km to 42164 km: 2.426 and 1.467 km/s, 3.893 in
+# all, 18990 s, with v1 = 7.726 km/s and T1 = 2 pi r1/v1) and of the transfer to Mars (1 au to 1.524 au: 2.95 and 2.65
+# km/s with v1 = 29.78 km/s, 259 days).
+inputs:
+  - key: q
+    label:
+      en: "Radius of the outer circle, <var>r</var><sub>2</sub>/<var>r</var><sub>1</sub>"
+      vi: "Bán kính đường tròn ngoài, <var>r</var><sub>2</sub>/<var>r</var><sub>1</sub>"
+    min: 1.2
+    max: 7
+    step: 0.05
+    start: 2.5
+readout:
+  - key: dv1
+    label: "Δ<var>v</var><sub>1</sub>"
+    unit: "<var>v</var><sub>1</sub>"
+    digits: 3
+  - key: dv2
+    label: "Δ<var>v</var><sub>2</sub>"
+    unit: "<var>v</var><sub>1</sub>"
+    digits: 3
+  - key: dv
+    label:
+      en: "In all"
+      vi: "Tổng cộng"
+    unit: "<var>v</var><sub>1</sub>"
+    digits: 3
+  - key: tf
+    label:
+      en: "Time of flight"
+      vi: "Thời gian bay"
+    unit: "<var>T</var><sub>1</sub>"
+    digits: 3
+say:
+  burns:
+    en: "To go out to {q} times the radius, the craft burns {dv1} v₁ at P and {dv2} v₁ at A, {dv} v₁ in all, where v₁ is the circular speed of the inner circle. The half ellipse takes {tf} times the period of the inner circle."
+    vi: "Để ra đến {q} lần bán kính, tàu đốt {dv1} v₁ tại P và {dv2} v₁ tại A, tổng cộng {dv} v₁, với v₁ là tốc độ trên đường tròn trong. Nửa elip mất {tf} lần chu kì của đường tròn trong."
+checks:
+  - in: {}
+    out: {dv1: 0.19522860933439357, dv2: 0.15436408829991846, dv: 0.349592697634312, tf: 1.1575161985907585, say: burns}
+  # ex:hohmann-geo, q = 42164/6678
+  - in: {q: 6.313866427073974}
+    # times v1 = 7.726 km/s: 2.426 and 1.467 km/s
+    out: {dv1: 0.31398128771088785, dv2: 0.18986140201924295, dv: 0.5038426897301308, tf: 3.496596734890665, say: burns}
+  # the transfer to Mars, q = 1.524
+  # times v1 = 29.78 km/s: 2.95 km/s at the Earth, 0.709 of a year on the way
+  - in: {q: 1.524}
+    out: {dv1: 0.09891172214088106, dv2: 0.0889712774409423, tf: 0.708857659900773, say: burns}
+  - in: {q: 7}
+    out: {dv1: 0.32287565553229536, tf: 4}

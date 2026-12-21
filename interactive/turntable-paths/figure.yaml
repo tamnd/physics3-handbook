@@ -1,0 +1,50 @@
+# M1, chapter 13, fig:turntable-paths. A ball thrown at 3.0 m/s from the centre of a merry-go-round of radius 2.0 m
+# toward a friend on the rim, in the frame of the ground and in the frame of the merry-go-round, as
+# figs/M1/m1-13-turntable-paths.py. The reader sets the rate Omega of the turn and launches the ball with the time
+# slider. The flight takes 0.667 s; in that time the friend turns Omega T and moves R Omega T along the rim. The start
+# values are the still picture: 1.0 rad/s, 38.2 degrees and 1.33 m.
+inputs:
+  - key: w
+    label:
+      en: "Rate of the turn, <var>Ω</var> (rad/s)"
+      vi: "Tốc độ góc, <var>Ω</var> (rad/s)"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: s
+    label:
+      en: "Time, as a share of the flight"
+      vi: "Thời gian, tính theo phần của chuyến bay"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 1
+readout:
+  - key: ang
+    label:
+      en: "Turn of the friend during the flight"
+      vi: "Góc quay của người bạn trong chuyến bay"
+    unit: "°"
+    digits: 1
+  - key: arc
+    label:
+      en: "Miss along the rim"
+      vi: "Độ lệch dọc theo vành"
+    unit: "m"
+    digits: 2
+say:
+  still:
+    en: "The merry-go-round does not turn: the ball goes straight to the friend in both frames, in 0.67 s."
+    vi: "Đu quay không quay: quả bóng bay thẳng tới người bạn trong cả hai hệ quy chiếu, mất 0,67 s."
+  turns:
+    en: "The ball reaches the rim after 0.67 s. On the ground its path is straight, but the friend has turned {ang}° with the merry-go-round. On the merry-go-round the path bends to the right, and the ball lands {arc} m from the friend."
+    vi: "Quả bóng tới vành sau 0,67 s. Trên mặt đất đường đi của nó thẳng, nhưng người bạn đã quay {ang}° cùng đu quay. Trên đu quay, đường đi cong sang phải, và quả bóng rơi cách người bạn {arc} m."
+checks:
+  # the caption: 1.0 rad/s, 38.2 degrees, 1.33 m (MGR_ANG and MGR_ARC of _m1_13.py)
+  - in: {}
+    out: {ang: 38.19718634205488, arc: 1.3333333333333333, say: turns}
+  - in: {w: 0}
+    out: {ang: 0, arc: 0, say: still}
+  - in: {w: 2}
+    out: {ang: 76.39437268410976, arc: 2.6666666666666665}
