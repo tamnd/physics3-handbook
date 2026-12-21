@@ -1,7 +1,7 @@
 ---
 title: Mặt đẳng thế và gradient
 source: content/E1-electricity-and-magnetism/04-potential/03-pot-equipotentials.md
-source_hash: "7152804c"
+source_hash: "3071f4d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một đoạn dịch chỉ theo $x$ cho $E_x = -\partial V/\partial x$, và tư�
 $$ \mathbf{E} = -\nabla V = -\left(\frac{\partial V}{\partial x}, \frac{\partial V}{\partial y}, \frac{\partial V}{\partial z}\right) . $$ {#eq:pot-gradient}
 Vectơ $\nabla V$ là **gradient điện thế**. Nó chỉ theo hướng mà $V$ tăng nhanh nhất, và độ lớn của nó là tốc độ tăng đó. Vậy trên bản đồ của $V$, điện trường chỉ thẳng xuống dốc, và độ lớn của nó là độ dốc của sườn. Trong một chiều, $E_x = -\mathrm{d}V/\mathrm{d}x$: điện trường bằng trừ hệ số góc của đồ thị $V$.
 
-@fig:pot-hill cho thấy điều này trên một bản đồ. Các đường đẳng thế là các đường đồng mức của "ngọn đồi" $V(x, y)$, và các mũi tên $-\nabla V$ cắt chúng theo góc vuông, dài hơn ở chỗ các đường dồn sát nhau. @fig:pot-gradient đọc điện trường tại một điểm $P$ trên bản đồ của một lưỡng cực, từ bước $\Delta V$ giữa hai đường và khoảng cách $\Delta s$ giữa chúng.
+@fig:pot-hill cho thấy điều này trên một bản đồ. Các đường đẳng thế là các đường đồng mức của "ngọn đồi" $V(x, y)$. @fig:pot-gradient đọc điện trường tại một điểm $P$ trên bản đồ của một lưỡng cực, từ bước $\Delta V$ giữa hai đường và khoảng cách $\Delta s$ giữa chúng.
 
 ::: figure fig:pot-hill {fig=e1-04-hill width=1}
 (a) Một ngọn đồi vẽ thành bản đồ đường đồng mức, với các mũi tên $-\nabla h$, hướng mà nước chảy. (b) Điện thế của hai điện tích $+q$ và $-q$ vẽ thành bản đồ đường đồng mức theo cùng cách, với các mũi tên $\mathbf{E} = -\nabla V$ trên một lưới. Các mũi tên cắt các đường đồng mức theo góc vuông và dài ở chỗ các đường dồn sát nhau.

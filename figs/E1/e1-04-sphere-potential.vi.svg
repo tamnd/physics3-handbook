@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.8pt" height="152.83pt" viewBox="0 0 376.8 152.83">
 <!-- figure e1-04-sphere-potential from figs/E1/e1-04-sphere-potential.py, function sphere_potential; fig:pot-sphere-potential -->
-<metadata id="m3-figure">{"name": "e1-04-sphere-potential", "source": "figs/E1/e1-04-sphere-potential.py", "function": "sphere_potential", "labels": ["fig:pot-sphere-potential"], "sha256": "8c1e3888415c1bd1ee632e35d96a0477660b29315a3b3d6a9e2c9ba202f5b77a", "alt": "Two graphs against the distance r from the centre, from 0 to 20 centimetres, for a shell and for a ball of the same charge and radius 5 centimetres. The first is the potential: the shell is flat at 3.60 kilovolts inside, the ball is a hump of 5.39 kilovolts at the centre, and both join at the surface and fall as one over r outside. The second is the field: zero inside the shell with a jump at the surface, a straight rise inside the ball, and the same fall as one over r squared outside, from 71.9 kilovolts per metre at the surface."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-sphere-potential", "source": "figs/E1/e1-04-sphere-potential.py", "function": "sphere_potential", "labels": ["fig:pot-sphere-potential"], "sha256": "adba18f82794ff2c912c98da0ff5165d189d63627681e0fc57e5f14af62f38db", "alt": "Two graphs against the distance r from the centre, from 0 to 20 centimetres, for a shell and for a ball of the same charge and radius 5 centimetres. The first is the potential: the shell is flat at 3.60 kilovolts inside, the ball is a hump of 5.39 kilovolts at the centre, and both join at the surface and fall as one over r outside. The second is the field: zero inside the shell with a jump at the surface, a straight rise inside the ball, and the same fall as one over r squared outside, from 71.9 kilovolts per metre at the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -253,14 +253,14 @@
 <use xlink:href="#glyph-2-7" x="34.437" y="68.515"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-8" x="24.213" y="40.539"/>
-<use xlink:href="#glyph-2-7" x="28.718" y="40.539"/>
-<use xlink:href="#glyph-2-9" x="33.474" y="40.539"/>
+<use xlink:href="#glyph-2-8" x="55.558" y="66.768"/>
+<use xlink:href="#glyph-2-7" x="60.063" y="66.768"/>
+<use xlink:href="#glyph-2-9" x="64.819" y="66.768"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="39.806" y="40.539"/>
-<use xlink:href="#glyph-2-6" x="43.639" y="40.539"/>
-<use xlink:href="#glyph-2-7" x="47.732" y="40.539"/>
+<use xlink:href="#glyph-2-0" x="71.151" y="66.768"/>
+<use xlink:href="#glyph-2-6" x="74.984" y="66.768"/>
+<use xlink:href="#glyph-2-7" x="79.077" y="66.768"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="33.671" y="104.502"/>
@@ -399,26 +399,26 @@
 <use xlink:href="#glyph-2-1" x="279.593" y="31.573"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-8" x="232.557" y="75.089"/>
-<use xlink:href="#glyph-2-7" x="237.062" y="75.089"/>
-<use xlink:href="#glyph-2-9" x="241.818" y="75.089"/>
+<use xlink:href="#glyph-2-8" x="256.228" y="59.604"/>
+<use xlink:href="#glyph-2-7" x="260.734" y="59.604"/>
+<use xlink:href="#glyph-2-9" x="265.489" y="59.604"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="248.15" y="75.089"/>
-<use xlink:href="#glyph-2-6" x="251.983" y="75.089"/>
-<use xlink:href="#glyph-2-7" x="256.076" y="75.089"/>
+<use xlink:href="#glyph-2-0" x="271.822" y="59.604"/>
+<use xlink:href="#glyph-2-6" x="275.655" y="59.604"/>
+<use xlink:href="#glyph-2-7" x="279.748" y="59.604"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="216.741" y="112.637"/>
-<use xlink:href="#glyph-2-5" x="221.192" y="112.637"/>
+<use xlink:href="#glyph-2-4" x="247.111" y="113.288"/>
+<use xlink:href="#glyph-2-5" x="251.562" y="113.288"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="227.945" y="112.637"/>
-<use xlink:href="#glyph-2-6" x="231.779" y="112.637"/>
-<use xlink:href="#glyph-2-7" x="235.872" y="112.637"/>
+<use xlink:href="#glyph-2-0" x="258.315" y="113.288"/>
+<use xlink:href="#glyph-2-6" x="262.149" y="113.288"/>
+<use xlink:href="#glyph-2-7" x="266.242" y="113.288"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="234.625" y="95.214"/>
+<use xlink:href="#glyph-1-8" x="247.762" y="78.197"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-10" x="259.595" y="145.223"/>

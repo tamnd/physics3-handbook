@@ -5,9 +5,10 @@ The rod of ex:efl-rod and ex:pot-rod: L = 20 cm, Q = 10 nC, lambda = 50 nC/m, al
 potential is V = k lambda ln((r1 + r2 + L)/(r1 + r2 - L)), with r1 and r2 the distances from the two ends, so V is
 constant where r1 + r2 is constant: the equipotentials are ellipses with their foci at the ends of the rod. In the
 elliptic coordinates x = c cosh(mu) cos(nu), y = c sinh(mu) sin(nu), c = L/2, the ellipses are mu = constant, and the
-curves nu = constant, the confocal hyperbolas, cross them at right angles: they are the field lines. The levels are
-drawn in kV; the point P on the bisector at 5.0 cm has V = 1.30 kV, and the slope there gives the field 1.6e4 V/m of
-eq:efl-rod.
+curves nu = constant, the confocal hyperbolas, cross them at right angles: they are the field lines. They
+start at equal steps of charge along the rod: the foot of the line nu is at x = c cos(nu), the feet are 2.5 cm apart,
+and the flux between two neighbouring lines comes from the charge on the rod between their feet. The levels are in kV;
+the point P on the bisector at 5.0 cm has V = 1.30 kV, and the slope there gives the field 1.6e4 V/m of eq:efl-rod.
 """
 
 import math
@@ -65,8 +66,10 @@ def rod_map(c):
             c.label((C * math.cosh(m), 0.0), lab + r"\ \mathrm{kV}" if v == 0.4 else lab, pos="above right",
                     size="scriptsize", color="mutedtext", halo=True)
     mu = np.linspace(0, 3.0, 300)
-    for k in range(16):
-        nu = k * math.pi / 8
+    # the lines start at equal steps of charge: the line nu leaves the rod at x = c cos(nu), and the charge between
+    # two lines is lambda times the length of rod between their feet, so the feet are evenly spaced along the rod
+    feet = [math.acos(k / 4 - 1) for k in range(9)]               # nu from pi to 0, the two ends included
+    for nu in feet + [-n for n in feet[1:-1]]:
         pts = np.stack([C * np.cosh(mu) * math.cos(nu), C * np.sinh(mu) * math.sin(nu)], 1)
         inside = (np.abs(pts[:, 0]) <= BOX[1]) & (np.abs(pts[:, 1]) <= BOX[3])
         pts = pts[inside]

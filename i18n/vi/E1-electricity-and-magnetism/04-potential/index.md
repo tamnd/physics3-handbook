@@ -1,7 +1,7 @@
 ---
 title: Điện thế và năng lượng
 source: content/E1-electricity-and-magnetism/04-potential/index.md
-source_hash: "241687c2"
+source_hash: "33ee743d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Một khay nước muối có hai điện cực kim loại, nối với hai cực của một pin 9 V. Các đường cong nét đứt nối những điểm của nước có cùng điện áp, cách nhau từng 1 V. Các đường liền cho biết hướng của điện trường. Chúng cắt mỗi đường nét đứt theo một góc vuông.
 :::
 
-Hãy nhìn một cục pin. Viên pin nhỏ trong cái điều khiển từ xa ghi "1,5 V", còn cục pin hình hộp ghi "9 V". Con số đó không phải là điện tích trong pin, cũng không phải là năng lượng của pin: một viên pin lớn và một viên pin nhỏ cùng loại ghi cùng một con số. Cắm hai dây của một pin 9 V vào một khay nước muối, và một vôn kế đo được tại mỗi điểm của nước một giá trị nằm giữa 0 và 9 V. Những điểm có cùng giá trị nằm trên các đường cong trơn, như trong @fig:pot-opening.
+Hãy nhìn một cục pin. Viên pin nhỏ trong cái điều khiển từ xa ghi "1,5 V", còn cục pin hình hộp ghi "9 V". Con số đó không phải là điện tích trong pin, cũng không phải là năng lượng của pin: một viên pin lớn và một viên pin nhỏ cùng loại ghi cùng một con số. Cắm hai dây của một pin 9 V vào một khay nước muối. Khi đó một vôn kế có một dây đo nối với dây âm đo được tại mỗi điểm của nước một giá trị nằm giữa 0 và 9 V. Những điểm có cùng giá trị nằm trên các đường cong trơn, như trong @fig:pot-opening.
 
 Câu hỏi của chương này là: con số "1,5 V" trên một cục pin đo cái gì?
 

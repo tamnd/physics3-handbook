@@ -42,7 +42,11 @@ From $r = 0$ to $R$,
 $$ U = \frac{3kQ^2}{R^6}\,\frac{R^5}{5} = \frac{3}{5}\frac{kQ^2}{R} . $$ {#eq:pot-ball-energy}
 :::
 
-For the same charge and radius the ball has $3/5$ and the shell $1/2$ of $kQ^2/R$. In the ball some of the charge sits close to the centre, near the rest of the charge, so it costs more to build. The plastic ball of @ex:pot-ball has $U = 0.6 \times \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{4.3e-5}{J}$, a small energy.
+For the same charge and radius the ball has $3/5$ and the shell $1/2$ of $kQ^2/R$. In the ball some of the charge sits close to the centre, near the rest of the charge, so it costs more to build. @fig:pot-build-sphere compares the two. The plastic ball of @ex:pot-ball has $U = 0.6 \times \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{4.3e-5}{J}$, a small energy.
+
+::: figure fig:pot-build-sphere {fig=e1-04-build-sphere width=0.8}
+The work to build a charged sphere. Each new bit $\mathrm{d}q$ goes in at the potential $V$ of the charge $q$ already in place, and the area under the curve is $U/(kQ^2/R)$. For the shell $V = kq/R$, a straight line (dashed), and the area is $1/2$, half of the square $QV$. For the ball $V = (kQ/R)(q/Q)^{2/3}$ at the surface of the part already built. The curve lies higher, and the area is $3/5$, which is $1/10$ more.
+:::
 
 ::: example ex:pot-dome (The energy of a Van de Graaff dome)
 The school generator of @est:pot-van-de-graaff has a dome of radius $R = \qty{0.15}{m}$ at $V = \qty{450}{kV}$ and the charge $Q = \qty{7.5}{\mu C}$. How much energy does the dome hold? Compare it with a $\qty{9}{V}$ battery, which can move about $\qty{0.5}{A h} = \qty{1800}{C}$.
@@ -61,9 +65,9 @@ with $ke^2 = \qty{1.440}{MeV fm}$, a handy value for atoms and nuclei. This leng
 ::: estimate est:pot-fission (Why a uranium nucleus splits)
 A nucleus has the radius $R \approx r_0A^{1/3}$, with $A$ the number of protons and neutrons and $r_0 \approx \qty{1.2}{fm}$ [@krane1988]. A [uranium 235]{.idx sub="fission of"} nucleus that has taken a neutron has $Z = 92$ protons and $A = 236$, so $R = \qty{7.42}{fm}$. Treat its charge $Ze$ as a uniform ball. By @eq:pot-ball-energy its electric energy is
 $$ U = \frac35\,\frac{k(Ze)^2}{R} = 0.6 \times \frac{92^2 \times \qty{1.440}{MeV fm}}{\qty{7.42}{fm}} = \qty{986}{MeV} . $$
-Split it into two equal halves with $Z = 46$ and $A = 118$, so $R = \qty{5.89}{fm}$ and $U = \qty{311}{MeV}$ each. Far apart the halves hold $\qty{621}{MeV}$, so the split lowers the electric energy by $\qty{365}{MeV}$.
+Split it into two equal halves with $Z = 46$ and $A = 118$, so $R = \qty{5.886}{fm}$ and $U = \qty{310.6}{MeV}$ each. Far apart the halves hold $\qty{621}{MeV}$, so the split lowers the electric energy by $\qty{365}{MeV}$.
 
-The nuclear force works the other way: two halves have more surface than one ball, and each surface nucleon is held less tightly. The net release is about $\qty{200}{MeV}$ [@krane1988]. Most of it is the kinetic energy of the two halves, pushed apart by their repulsion. At contact, their centres are $\qty{11.8}{fm}$ apart, and the repulsion has the energy $k(46e)^2/\qty{11.8}{fm} = \qty{259}{MeV}$, @fig:pot-fission. Real halves separate as stretched drops, farther apart than this, and get less. In 1939 [Meitner]{.idx key="Meitner, Lise"} and [Frisch]{.idx key="Frisch, Otto Robert"} made this estimate from the charge and the radius of the nucleus and found about 200 MeV [@meitner1939].
+The nuclear force works the other way: two halves have more surface than one ball, and each surface nucleon is held less tightly. The net release is about $\qty{200}{MeV}$ [@krane1988]. Most of it is the kinetic energy of the two halves, pushed apart by their repulsion. At contact, their centres are $2R = \qty{11.77}{fm}$ apart, and the repulsion has the energy $k(46e)^2/\qty{11.77}{fm} = \qty{259}{MeV}$, @fig:pot-fission. Real halves separate as stretched drops, farther apart than this, and get less. In 1939 [Meitner]{.idx key="Meitner, Lise"} and [Frisch]{.idx key="Frisch, Otto Robert"} made this estimate from the charge and the radius of the nucleus and found about 200 MeV [@meitner1939].
 :::
 
 ::: figure fig:pot-fission {fig=e1-04-fission width=0.8}
@@ -87,7 +91,11 @@ This is the **energy density of the electric field**. Its unit is $\mathrm{J/m^3
 For charges at rest the two pictures give the same total, and either one serves. The picture of the field is the one that lasts. A radio wave carries energy across empty space, far from any charge, and Chapter 13 finds that its energy is the $u_E$ of its electric field and a like term for its magnetic field.
 
 ::: estimate est:pot-storm-energy (The energy in the air of a storm)
-In [fair weather]{.idx key="fair-weather field"} the field near the ground is about $\qty{100}{V/m}$ [@feynman1964]. By @eq:pot-energy-density its energy per volume is $\tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. At the breakdown field of air, $\qty{3e6}{V/m}$, it is $\qty{40}{J/m^3}$. Air can hold no more, and petrol holds about $\qty{3e10}{J/m^3}$. Inside a thundercloud, fields of $\qty{1e5}{V/m}$ and more are measured [@rakov2003]. Take this field through a block of air $\qty{5}{km}$ on a side. Then $u_E = \qty{0.044}{J/m^3}$, the volume is $\qty{1.25e11}{m^3}$, and the energy is about $\qty{5e9}{J}$. This agrees with the 1 to 10 GJ of a flash in @est:pot-lightning. The energy of the flash was stored in the field of the cloud.
+In [fair weather]{.idx key="fair-weather field"} the field near the ground is about $\qty{100}{V/m}$ [@feynman1964]. By @eq:pot-energy-density its energy per volume is $\tfrac12 \times \const[3]{epsilon_0} \times (\qty{100}{V/m})^2 = \qty{4.4e-8}{J/m^3}$. At the breakdown field of air, $\qty{3e6}{V/m}$, it is $\qty{40}{J/m^3}$. Air can hold no more, and petrol holds about $\qty{3e10}{J/m^3}$. @fig:pot-air-energy shows these values on one scale. Inside a thundercloud, fields of $\qty{1e5}{V/m}$ and more are measured [@rakov2003]. Take this field through a block of air $\qty{5}{km}$ on a side. Then $u_E = \qty{0.044}{J/m^3}$, the volume is $\qty{1.25e11}{m^3}$, and the energy is about $\qty{5.5e9}{J}$. This agrees with the 1 to 10 GJ of a flash in @est:pot-lightning. The energy of the flash was stored in the field of the cloud.
+:::
+
+::: figure fig:pot-air-energy {fig=e1-04-air-energy width=0.8}
+The energy per volume $u_E = \varepsilon_0E^2/2$ of a field in air, @est:pot-storm-energy, on logarithmic scales. It is \qty{4.4e-8}{J/m^3} in fair weather, \qty{0.044}{J/m^3} in a thundercloud and \qty{40}{J/m^3} at the breakdown field, where the line ends. Petrol (dashed) holds about \qty{3e10}{J/m^3}, nearly $10^9$ times more.
 :::
 
 ::: check chk:pot-energy

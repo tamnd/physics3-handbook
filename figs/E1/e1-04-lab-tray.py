@@ -2,32 +2,83 @@
 
 The tray, the electrodes and the battery are those of fig:pot-opening: a tray 30 cm by 20 cm, electrodes of
 radius 2.5 cm with their centres at (7.5, 10) and (22.5, 10) cm, at 9 V and 0 V, and insulating walls. The model is
-Laplace's equation in the plane of the water, solved by _e1_04.relax on a grid of 2.5 mm cells. It assumes that
-the electrodes hold their full potentials (no drop at the metal and water surfaces) and that the water is a uniform
+Laplace's equation in the plane of the water, solved by solve_tray on a grid of 2.5 mm cells with the edges of the
+tins as true circles. Grids of 1.25 mm and 0.625 mm give the same values to 0.0002 V. It assumes that the
+electrodes hold their full potentials (no drop at the metal and water surfaces) and that the water is a uniform
 layer. (b) V along the centre line y = 10 cm and along the line y = 17.5 cm, 2.5 cm from the wall. Values quoted in
-the lab: 5.23 V and 3.77 V at x = 14 and 16 cm on the centre line, so E = 0.73 V/cm at the centre; 4.5 V at
-x = 15 cm on every line; 7.83, 6.67, 4.50, 2.33, 1.17 V at x = 5, 10, 15, 20, 25 cm on y = 17.5 cm.
+the lab: 5.25 V and 3.75 V at x = 14 and 16 cm on the centre line, so E = 0.75 V/cm at the centre; 4.5 V at
+x = 15 cm on every line; 7.86, 6.69, 4.50, 2.31, 1.14 V at x = 5, 10, 15, 20, 25 cm on y = 17.5 cm. The field is
+1.04 V/cm on the centre line at x = 11 cm, near the + tin, and 0.48 V/cm at (15, 17.5) cm, near the wall.
 """
 
+import math
+
 import numpy as np
-from _e1_04 import bilinear, grad, relax
+from _e1_04 import bilinear, grad
 
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 from phb.figlib.tikz import tint
 
-W, H, h = 30.0, 20.0, 0.25
+W, H = 30.0, 20.0
 P, M, R = (7.5, 10.0), (22.5, 10.0), 2.5
-nx, ny = int(W / h) + 1, int(H / h) + 1
-X, Y = np.meshgrid(np.linspace(0, W, nx), np.linspace(0, H, ny))
-plus = np.hypot(X - P[0], Y - P[1]) <= R
-minus = np.hypot(X - M[0], Y - M[1]) <= R
-V, SWEEPS = relax(plus | minus, np.where(plus, 9.0, 0.0), omega=1.95, tol=1e-7)
-f = bilinear(V, (0.0, W, 0.0, H))
-assert abs(f(14, 10) - 5.23) < 0.005 and abs(f(16, 10) - 3.77) < 0.005
-assert abs(-grad(f, 15, 10, 0.05)[0] - 0.73) < 0.005
+
+
+def solve_tray(h: float, dl: float = 1.0, dr: float = 1.0, tol: float = 1e-9):
+    """V in the tray as a function f(x, y). It solves div(d grad V) = 0, with the depth d of the water going linearly
+    from dl at the left wall to dr at the right wall (Laplace's equation when dl = dr), by red-black over-relaxation
+    on a grid with the step h. The tins are true circles (the Shortley-Weller rule): where the link from a node to a
+    neighbour crosses the edge of a tin at the part t of the step, the neighbour is replaced by the potential of the
+    tin at the crossing, and the difference quotient by the one for the shorter link. The grid error then falls as h^2;
+    a staircase of whole cells leaves an error that falls only as h, 0.015 V at x = 14 cm with h = 2.5 mm. The walls
+    mirror the node inside them."""
+    nx, ny = int(round(W / h)) + 1, int(round(H / h)) + 1
+    xs = np.linspace(0, W, nx)
+    X, Y = np.meshgrid(xs, np.linspace(0, H, ny))
+    plus, minus = np.hypot(X - P[0], Y - P[1]) <= R, np.hypot(X - M[0], Y - M[1]) <= R
+    fixed = plus | minus
+    ts, vbs = [], []
+    for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):          # the links to the left, right, lower, upper node
+        t, vb = np.ones_like(X), np.zeros_like(X)
+        for (cx, cy), vc in ((P, 9.0), (M, 0.0)):
+            b, q = (X - cx) * dx + (Y - cy) * dy, (X - cx) ** 2 + (Y - cy) ** 2 - R * R
+            s = (-b - np.sqrt(np.maximum(b * b - q, 0.0))) / h   # the part of the step to the edge of the tin
+            hit = (q > 0) & (b * b >= q) & (s > 0) & (s <= 1) & (s < t)
+            t, vb = np.where(hit, s, t), np.where(hit, vc, vb)
+        ts.append(t)
+        vbs.append(vb)
+    tl, tr, td, tu = ts
+
+    def depth(x):
+        return dl + (dr - dl) * x / W
+    cs = [depth(X - tl * h / 2) / (tl * (tl + tr)), depth(X + tr * h / 2) / (tr * (tl + tr)),
+          depth(X) / (td * (td + tu)), depth(X) / (tu * (td + tu))]
+    total = sum(cs)
+    bound = sum(np.where(t < 1, c * vb, 0.0) for c, t, vb in zip(cs, ts, vbs))
+    gl, gr, gd, gu = (np.where(t < 1, 0.0, c) for c, t in zip(cs, ts))
+    v = np.where(plus, 9.0, np.where(minus, 0.0, 4.5))
+    jj, ii = np.mgrid[0:ny, 0:nx]
+    red, black = ((ii + jj) % 2 == 0) & ~fixed, ((ii + jj) % 2 == 1) & ~fixed
+    omega = 2 / (1 + math.sin(math.pi / nx))
+    for _ in range(20000):
+        change = 0.0
+        for mask in (red, black):
+            p = np.pad(v, 1, mode="reflect")
+            avg = (gl * p[1:-1, :-2] + gr * p[1:-1, 2:] + gd * p[:-2, 1:-1] + gu * p[2:, 1:-1] + bound) / total
+            new = v + omega * (avg - v)
+            change = max(change, float(np.abs(new - v)[mask].max()))
+            v = np.where(mask, new, v)
+        if change < tol:
+            return bilinear(v, (0.0, W, 0.0, H))
+    raise RuntimeError("the relaxation did not converge")
+
+
+f = solve_tray(0.25)
+assert abs(f(14, 10) - 5.25) < 0.005 and abs(f(16, 10) - 3.75) < 0.005
+assert abs((f(14, 10) - f(16, 10)) / 2 - 0.75) < 0.005 and abs(-grad(f, 15, 10, 0.05)[0] - 0.75) < 0.005
 assert all(abs(f(15, y) - 4.5) < 0.005 for y in (2, 10, 17.5, 19.9))
-assert [round(f(x, 17.5), 2) for x in (5, 10, 15, 20, 25)] == [7.83, 6.67, 4.5, 2.33, 1.17]
+assert [round(f(x, 17.5), 2) for x in (5, 10, 15, 20, 25)] == [7.86, 6.69, 4.5, 2.31, 1.14]
+assert round(-grad(f, 11, 10, 0.05)[0], 2) == 1.04 and round(float(np.hypot(*grad(f, 15, 17.5, 0.05))), 2) == 0.48
 
 ALT = ("Two panels. The first shows the set-up from above: a clear box on squared paper with about a centimetre of "
        "salt water, two round tins as electrodes joined to the plus and minus terminals of a 9 volt battery, and a "

@@ -1,7 +1,7 @@
 ---
 title: Điện thế của điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/04-potential/04-pot-continuous.md
-source_hash: "ad3cc03e"
+source_hash: "64923665"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,11 +59,11 @@ $$ V = \frac{\sigma}{2\varepsilon_0}\left(\sqrt{z^2 + R^2} - z\right) . $$ {#eq:
 Kiểm tra các giới hạn. Ở xa, $\sqrt{z^2 + R^2} \approx z + R^2/(2z)$, nên $V \approx \sigma R^2/(4\varepsilon_0 z) = kQ/z$ với $Q = \sigma\pi R^2$. Tại tâm $V = \sigma R/(2\varepsilon_0)$, và ở gần tâm $V \approx \sigma R/(2\varepsilon_0) - \sigma z/(2\varepsilon_0)$. Điện thế giảm theo một đường thẳng, nên điện trường ở đó là điện trường đều $\sigma/2\varepsilon_0$ của một mặt phẳng, @eq:efl-plane. Độ dốc tại mọi $z$ cho @eq:efl-disc (@exr:pot-disc-limits).
 
 ::: example ex:pot-disc (Điện thế của một đĩa)
-Lấy đĩa của @ex:efl-disc: $R = \qty{10}{cm}$ và $Q = \qty{10}{nC}$, nên $\sigma = \qty{3.18e-7}{C/m^2}$ và $\sigma/2\varepsilon_0 = \qty{1.80e4}{V/m}$. Tìm điện thế tại tâm của đĩa, tại $z = \qty{10}{cm}$ và tại $z = \qty{1.0}{m}$ trên trục của nó.
+Lấy đĩa của @ex:efl-disc: $R = \qty{10}{cm}$ và $Q = \qty{10}{nC}$, nên $\sigma = \qty{3.183e-7}{C/m^2}$ và $\sigma/2\varepsilon_0 = 2\pi k\sigma = 2kQ/R^2 = \qty{1.798e4}{V/m}$. Tìm điện thế tại tâm của đĩa, tại $z = \qty{10}{cm}$ và tại $z = \qty{1.0}{m}$ trên trục của nó.
 
 Theo @eq:pot-disc, tại tâm
-$$ V = \frac{\sigma R}{2\varepsilon_0} = \qty{1.80e4}{V/m} \times \qty{0.10}{m} = \qty{1.80e3}{V} . $$
-Tại $z = \qty{0.10}{m}$, biểu thức trong ngoặc bằng $(\sqrt{0{,}020} - 0{,}10)\ \mathrm{m} = \qty{0.0414}{m}$, và $V_z = \qty{745}{V}$. Một điện tích điểm sẽ cho $\qty{899}{V}$. Tại $z = \qty{1.0}{m}$, biểu thức trong ngoặc bằng $\qty{0.00499}{m}$, và $V_z = \qty{89.7}{V}$, chênh không quá 0,3 % so với điện tích điểm, $\qty{89.9}{V}$.
+$$ V = \frac{\sigma R}{2\varepsilon_0} = \qty{1.798e4}{V/m} \times \qty{0.10}{m} = \qty{1.80e3}{V} . $$
+Tại $z = \qty{0.10}{m}$, biểu thức trong ngoặc bằng $(\sqrt{0{,}020} - 0{,}10)\ \mathrm{m} = \qty{0.04142}{m}$, và $V_z = \qty{745}{V}$. Một điện tích điểm sẽ cho $\qty{899}{V}$. Tại $z = \qty{1.0}{m}$, biểu thức trong ngoặc bằng $\qty{0.004988}{m}$, và $V_z = \qty{89.7}{V}$, chênh không quá 0,3 % so với điện tích điểm, $\qty{89.9}{V}$.
 
 Đĩa có bán kính gấp đôi vòng của @ex:pot-ring và cùng điện tích, vậy mà tâm của chúng có cùng điện thế, $\qty{1.80}{kV}$. Trên đĩa, giá trị trung bình của $1/s$ theo điện tích là $2/R$, nên tâm của đĩa có $V = 2kQ/R$.
 :::
@@ -83,7 +83,7 @@ Lấy quả cầu nhựa của @ex:gau-ball: $R = \qty{0.050}{m}$, với $Q = \q
 
 Tại mặt quả cầu,
 $$ V = \frac{kQ}{R} = \frac{\qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-8}{C}}{\qty{0.050}{m}} = \qty{3.60e3}{V} . $$
-Theo @eq:pot-ball, tâm có điện thế gấp $1{,}5$ lần giá trị này, $\qty{5.39e3}{V}$. Tại $\qty{0.10}{m}$, gấp đôi bán kính, $V = kQ/r = \qty{1.80e3}{V}$. Nếu cùng điện tích đó nằm trên một vỏ cầu mỏng cùng bán kính, điện thế bên trong sẽ bằng $\qty{3.60e3}{V}$ ở mọi chỗ, @fig:pot-sphere-potential.
+Theo @eq:pot-ball, tâm có điện thế $3kQ/(2R) = \qty{5.39e3}{V}$, gấp $1{,}5$ lần giá trị này. Tại $\qty{0.10}{m}$, gấp đôi bán kính, $V = kQ/r = \qty{1.80e3}{V}$. Nếu cùng điện tích đó nằm trên một vỏ cầu mỏng cùng bán kính, điện thế bên trong sẽ bằng $\qty{3.60e3}{V}$ ở mọi chỗ, @fig:pot-sphere-potential.
 :::
 
 ::: figure fig:pot-sphere-potential {fig=e1-04-sphere-potential width=1 interactive=charged-sphere}
@@ -101,7 +101,11 @@ Lấy cáp đồng trục của @ex:gau-coax: một lõi dây bán kính $a = \q
 
 Giữa chúng là điện trường của lõi dây, nên theo @eq:pot-line
 $$ V_a - V_b = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-9}{C/m} \times \ln 3.5 = \qty{113}{V} . $$
-Lõi dây cao hơn ống $\qty{113}{V}$. Điện tích trên một đơn vị chiều dài tăng tỉ lệ với điện áp, một hệ thức mà Chương 5 gọi là điện dung của sợi cáp.
+Lõi dây cao hơn ống $\qty{113}{V}$. Điện tích trên một đơn vị chiều dài tăng tỉ lệ với điện áp, một hệ thức mà Chương 5 gọi là điện dung của sợi cáp. @fig:pot-coax cho thấy các mặt đẳng thế và điện thế.
+:::
+
+::: figure fig:pot-coax {fig=e1-04-coax width=1}
+Cáp đồng trục của @ex:pot-coax, với $a = \qty{1.0}{mm}$, $b = \qty{3.5}{mm}$ và ống ở $V = 0$. (a) Nhìn từ đầu cáp. Các mặt đẳng thế (nét đứt) cách nhau \qty{20}{V} và nằm sít nhau hơn ở gần lõi dây, nơi điện trường mạnh nhất. (b) Điện thế bằng \qty{113}{V} trong lõi dây, giảm theo $\ln(b/r)$ giữa lõi dây và ống, và bằng không bên ngoài ống. Một lõi dây không có ống (nét đứt) có cùng đường cong tới $r = b$, nhưng điện thế của nó tiếp tục giảm không giới hạn.
 :::
 
 Một [thanh]{.idx key="điện thế!của một thanh"} có chiều dài hữu hạn $L$, mang điện tích $\lambda$ trên một đơn vị chiều dài, có điện thế cho bởi một công thức đóng (@exr:pot-rod-ellipse). Tại một điểm cách hai đầu thanh các khoảng $r_1$ và $r_2$,

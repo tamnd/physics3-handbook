@@ -5,7 +5,7 @@ title: Misconceptions
 Six wrong ideas about the potential are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:pot-same-as-energy (Potential and potential energy are the same thing)
-The potential energy $U$ belongs to a charge in a place, and it is measured in joules. The potential $V$ belongs only to the place, and it is measured in volts, joules per coulomb (@sec:pot-potential). A proton and an electron at the same point have the same $V$ but potential energies of opposite sign, $U = qV$. A point of high potential is a place of high energy for a positive charge and of low energy for a negative one. This is why electrons move toward higher potential.
+The potential energy $U$ belongs to a charge in a place, and it is measured in joules. The potential $V$ belongs only to the place, and it is measured in volts, joules per coulomb (@sec:pot-potential). A proton and an electron at the same point have the same $V$ but potential energies of opposite sign, $U = qV$. A point of high potential is a place of high energy for a positive charge and of low energy for a negative one. This is why the electric force pushes electrons toward higher potential.
 :::
 
 ::: misconception mis:pot-zero-field (Where the potential is zero, the field is zero)

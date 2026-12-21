@@ -44,7 +44,7 @@ A step along the $x$ axis gives $E_x = -\partial V/\partial x$, and in the same 
 $$ \mathbf{E} = -\nabla V = -\left(\frac{\partial V}{\partial x}, \frac{\partial V}{\partial y}, \frac{\partial V}{\partial z}\right) . $$ {#eq:pot-gradient}
 The gradient $\nabla V$ is the **potential gradient**. It points in the direction in which $V$ rises fastest, and its size is the rate of that rise. So the field points straight downhill on the map of $V$, and its size is the steepness of the slope. In one dimension, $E_x = -\mathrm{d}V/\mathrm{d}x$: the field is minus the slope of the graph of $V$.
 
-@fig:pot-hill shows this on a map. The equipotentials are the contour lines of the hill $V(x, y)$, and the arrows of $-\nabla V$ cross them at right angles, longer where the lines crowd together. @fig:pot-gradient reads the field at one point $P$ of the map of a dipole, from the step $\Delta V$ between two lines and the distance $\Delta s$ between them.
+@fig:pot-hill shows this on a map. The equipotentials are the contour lines of the hill $V(x, y)$. @fig:pot-gradient reads the field at one point $P$ of the map of a dipole, from the step $\Delta V$ between two lines and the distance $\Delta s$ between them.
 
 ::: figure fig:pot-hill {fig=e1-04-hill width=1}
 (a) A hill as a contour map, with the arrows of $-\nabla h$, the direction in which water runs. (b) The potential of the charges $+q$ and $-q$ as a contour map in the same style, with the arrows of $\mathbf{E} = -\nabla V$ on a grid. The arrows cross the contour lines at right angles and are long where the lines crowd together.

@@ -43,8 +43,8 @@ def saddle(c):
     for lev in LEVELS:
         for pts in ph.contour(V, BOX, lev, n=120):
             c.path(pts, color="muted", width=style.CTRL, dash="dashed")
-    xs = np.arange(-0.25, 0.26, 0.1)
-    arrow_grid(c, E, xs, xs, scale=SC, cap=0.085, skip=lambda x, y: math.hypot(x - P[0], y - P[1]) < 0.06)
+    xs = np.arange(-0.2, 0.21, 0.1)                # P is a node of the grid; its arrow is drawn in ink
+    arrow_grid(c, E, xs, xs, scale=SC, cap=0.085, skip=lambda x, y: math.hypot(x - P[0], y - P[1]) < 0.01)
     c.path([(-L, -L), (L, -L), (L, L), (-L, L)], color="ink", width=style.AXIS, closed=True)
     for k in (-0.2, 0.2):                         # no 0 labels: the charges sit there
         c.tick((k, -L), (0, 1))
@@ -58,4 +58,4 @@ def saddle(c):
     e = E(*P)
     c.point(P, color="ink", r=2.0)
     c.arrow(P, (P[0] + SC * e[0], P[1] + SC * e[1]), color="ink", width=style.VECTOR)
-    c.label(P, r"89\ \mathrm{V/m}", pos="below right", halo=True)
+    c.label(P, r"89\ \mathrm{V/m}", pos="below", halo=True)

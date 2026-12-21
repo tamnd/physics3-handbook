@@ -6,7 +6,7 @@ title: Potential and energy
 A tray of salt water with two metal electrodes, joined to the terminals of a 9 V battery. The dashed curves join the points of the water at the same voltage, in steps of 1 V. The solid lines show the direction of the electric field. They cross each dashed curve at a right angle.
 :::
 
-Look at a battery. The small cell in a remote control says "1.5 V", and the box-shaped one says "9 V". The number is not the charge in the battery, and it is not the energy of the battery: a large cell and a small cell of the same kind carry the same number. Put the two wires of a 9 V battery into a tray of salt water, and a voltmeter finds a value between 0 and 9 V at each point of the water. The points with the same value lie on smooth curves, as in @fig:pot-opening.
+Look at a battery. The small cell in a remote control says "1.5 V", and the box-shaped one says "9 V". The number is not the charge in the battery, and it is not the energy of the battery: a large cell and a small cell of the same kind carry the same number. Put the two wires of a 9 V battery into a tray of salt water. A voltmeter with one lead on the negative wire then finds a value between 0 and 9 V at each point of the water. The points with the same value lie on smooth curves, as in @fig:pot-opening.
 
 The question of this chapter is: what does the "1.5 V" on a battery measure?
 

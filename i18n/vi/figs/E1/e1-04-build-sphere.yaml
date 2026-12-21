@@ -1,0 +1,5 @@
+# The labels of figs/E1/e1-04-build-sphere.py in Vietnamese.
+'ball': 'quả cầu đặc'
+'shell': 'mặt cầu'
+'$0.5$': '$0{,}5$'
+'A graph of the potential at which each new bit of charge goes in, in units of k Q over R, against the charge q already in place, in units of Q, both from 0 to 1. For the shell it is a dashed straight line from 0 to 1; the triangle under it has the area one half. For the ball it is a curve that rises steeply at first and lies above the line, to the same end point; the area under it, tinted, is three fifths. A dashed square of area 1, Q times V, holds both.': 'Đồ thị điện thế tại đó mỗi phần điện tích mới được đưa vào, tính theo k Q trên R, theo điện tích q đã có sẵn, tính theo Q, cả hai từ 0 đến 1. Với mặt cầu, đó là một đường thẳng nét đứt từ 0 đến 1; tam giác bên dưới nó có diện tích một nửa. Với quả cầu đặc, đó là một đường cong lúc đầu tăng nhanh và nằm trên đường thẳng, tới cùng điểm cuối; diện tích tô màu bên dưới nó bằng ba phần năm. Một hình vuông nét đứt có diện tích 1, Q nhân V, chứa cả hai.'

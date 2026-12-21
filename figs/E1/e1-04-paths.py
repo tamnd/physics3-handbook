@@ -81,7 +81,8 @@ def paths(a, b):
     k = 150
     a.arrow(PATH[k - 1], PATH[k + 1], color="accent", width=style.CURVE)
     a.label((RA * 0.55, -0.12), "r_A", pos="below", color="mutedtext")
-    a.label((RB * 0.72, RB * 0.69), "r_B", pos="above left", color="mutedtext")
+    a.label((2.35 * math.cos(math.radians(75)), 2.35 * math.sin(math.radians(75))), "r_B", pos="center",
+            color="mutedtext")                                        # inside the circle r_B, clear of it
     a.caption = "two paths"
     common(b)
     for arc in ARCS:

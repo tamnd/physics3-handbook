@@ -1,7 +1,7 @@
 ---
 title: Phương trình Poisson và phương trình Laplace
 source: content/E1-electricity-and-magnetism/04-potential/06-pot-laplace.md
-source_hash: "f41d860e"
+source_hash: "a63b6db7"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Tổng trong ngoặc được viết là $\nabla^2 V$, và $\nabla^2$ được g
 $$ \nabla^2 V = -\frac{\rho}{\varepsilon_0} . $$ {#eq:pot-poisson}
 :::
 
-Đây là **phương trình Poisson**. Nó liên hệ điện thế tại một điểm với điện tích tại chính điểm đó và không ở đâu khác. Trong khoảng không giữa các vật dẫn điện, và trong không khí quanh một vật tích điện, không có điện tích, và phương trình trở thành
+Đây là **phương trình Poisson**. Nó liên hệ các đạo hàm bậc hai của điện thế tại một điểm với điện tích tại chính điểm đó. Còn bản thân điện thế thì phụ thuộc vào mọi điện tích. Trong khoảng không giữa các vật dẫn điện, và trong không khí quanh một vật tích điện, không có điện tích, và phương trình trở thành
 $$ \nabla^2 V = 0 . $$ {#eq:pot-laplace}
 Đây là **phương trình Laplace**. Phần lớn các bài toán về vật dẫn điện là bài toán cho phương trình Laplace: điện thế đã biết trên các vật dẫn, và ta muốn tìm nó trong khoảng trống giữa chúng.
 
@@ -31,15 +31,15 @@ Phương trình Laplace có một ý nghĩa dễ hiểu. Xét một bài toán k
 $$ V(x+h) + V(x-h) = 2V(x) + h^2\,\frac{\partial^2 V}{\partial x^2} + \ldots , $$
 trong đó dấu ba chấm là các số hạng bậc $h^4$. Điều tương tự đúng theo $y$. Cộng hai biểu thức lại, và tổng các đạo hàm bậc hai bằng không theo @eq:pot-laplace. Vậy bốn điểm lân cận $V_1$ tới $V_4$ của một nút có trung bình, sai khác các số hạng bậc $h^4$,
 $$ V_0 = \frac{V_1 + V_2 + V_3 + V_4}{4} . $$ {#eq:pot-mean-value}
-Trong khoảng không, điện thế tại mỗi điểm là trung bình của các điện thế quanh nó. Điều đó cũng đúng với trung bình trên một đường tròn quanh điểm, với mọi bán kính mà đường tròn vẫn nằm trong khoảng không. @fig:pot-mean-value kiểm tra điều này trên khay.
+Trong khoảng không, điện thế tại mỗi điểm là trung bình của các điện thế quanh nó. Điều đó cũng đúng với trung bình trên một đường tròn quanh điểm, với mọi bán kính mà đường tròn vẫn nằm trong khoảng không. Nếu điện thế thay đổi theo cả ba trục, điều đó đúng với trung bình trên một mặt cầu quanh điểm. @fig:pot-mean-value kiểm tra điều này trên khay.
 
 ::: figure fig:pot-mean-value {fig=e1-04-mean-value width=1}
-(a) Một nút của lưới vuông có bước $h$ và bốn điểm lân cận của nó. Nơi không có điện tích, $V_0$ là trung bình của $V_1$ tới $V_4$, @eq:pot-mean-value. (b) Điện thế tính được của khay trong @fig:pot-opening trên một đường tròn bán kính \qty{2}{cm}, theo góc $\theta$ quanh đường tròn. Tâm đường tròn nằm cách tâm của điện cực $+$ \qty{5}{cm} về bên phải và \qty{4}{cm} lên trên. Điện thế thay đổi hơn \qty{1}{V} quanh đường tròn, nhưng trung bình của nó (nét đứt) bằng điện thế tại tâm (chấm) tới \qty{0.01}{V}.
+(a) Một nút của lưới vuông có bước $h$ và bốn điểm lân cận của nó. Nơi không có điện tích, $V_0$ là trung bình của $V_1$ tới $V_4$, @eq:pot-mean-value. (b) Điện thế tính được của khay trong @fig:pot-opening trên một đường tròn bán kính \qty{2}{cm}, theo góc $\theta$ quanh đường tròn. Tâm đường tròn nằm cách tâm của điện cực $+$ \qty{5}{cm} về bên phải và \qty{4}{cm} lên trên. Điện thế thay đổi khoảng \qty{2.5}{V} quanh đường tròn, nhưng trung bình của nó (nét đứt) bằng điện thế tại tâm (chấm) tới \qty{0.01}{V}.
 :::
 
 Quy tắc này có một hệ quả mạnh. Một giá trị trung bình không thể lớn hơn mọi giá trị mà nó là trung bình. Vậy trong khoảng không, điện thế không có cực đại và không có cực tiểu: giá trị cao nhất và thấp nhất của $V$ nằm trên các vật dẫn hoặc trên biên của vùng. Với một điện tích $q$, thế năng là $qV$, nên trong một vùng không có điện tích nào khác, nó cũng không có cực tiểu. Một điện tích không thể nằm yên ở cân bằng bền trong một điện trường tĩnh trong khoảng không. Đẩy nó đi, và theo ít nhất một hướng, lực sẽ đẩy nó ra xa hơn. Đây là [định lí Earnshaw]{.idx}, và đó là lí do các [bẫy cho từng ion riêng lẻ]{.idx key="bẫy ion"} dùng những điện trường thay đổi theo thời gian, hoặc từ trường.
 
-Hệ quả thứ hai là điện thế trên biên của một vùng xác định điện thế bên trong nó. Nếu hai nghiệm có cùng giá trị trên biên, hiệu của chúng bằng không trên biên, và nó không có cực đại hay cực tiểu bên trong. Vậy nó bằng không ở mọi chỗ. Chương 5 dùng [tính duy nhất]{.idx key="định lí duy nhất"} này để tìm điện trường của các vật dẫn (@sec:cap-conductors).
+Hệ quả thứ hai là điện thế trên biên của một vùng xác định điện thế bên trong nó, nếu các điện tích bên trong vùng đã cho trước. Xét hai nghiệm có cùng các điện tích bên trong và cùng giá trị trên biên. Hiệu của chúng không có điện tích, nên nó thoả mãn phương trình Laplace, và nó bằng không trên biên. Nó không có cực đại hay cực tiểu bên trong, nên nó bằng không ở mọi chỗ. Chương 5 dùng [tính duy nhất]{.idx key="định lí duy nhất"} này cho phương pháp ảnh điện (@sec:cap-images).
 
 ## Phương pháp hồi phục
 
@@ -52,11 +52,15 @@ Trong lượt quét đầu tiên, mỗi nút của hàng trên có điểm lân 
 
 Các giá trị tiếp tục tăng, mỗi lúc một chậm hơn. Sau 13 lượt quét, mọi nút cách giá trị cuối cùng của nó chưa tới \qty{0.5}{V}, và sau 19 lượt quét thì chưa tới \qty{0.05}{V}. Các giá trị cuối cùng là $300/7 = 42{,}86$, $1475/28 = 52{,}68$ và $42{,}86$ ở hàng trên, $18{,}75$, $25$ và $18{,}75$ ở hàng giữa, và $7{,}14$, $9{,}82$ và $7{,}14$ ở hàng dưới. Kiểm tra nút giữa: $(52{,}68 + 18{,}75 + 18{,}75 + 9{,}82)/4 = 25{,}00$.
 
-Giá trị ở nút giữa có lí do của nó. Lần lượt đặt mỗi cạnh trong bốn cạnh ở \qty{100}{V}, các cạnh kia ở \qty{0}{V}. Bốn lưới cộng lại thành lưới có cả bốn cạnh ở \qty{100}{V}, lưới này có \qty{100}{V} tại mọi nút. Do đối xứng, bốn bài toán cho nút giữa cùng một giá trị, nên mỗi bài toán cho nó \qty{25}{V}.
+Giá trị ở nút giữa có lí do của nó. Lần lượt đặt mỗi cạnh trong bốn cạnh ở \qty{100}{V}, các cạnh kia ở \qty{0}{V}. Bốn lưới cộng lại thành lưới có cả bốn cạnh ở \qty{100}{V}, lưới này có \qty{100}{V} tại mọi nút. Do đối xứng, bốn bài toán cho nút giữa cùng một giá trị, nên mỗi bài toán cho nó \qty{25}{V}. @fig:pot-four-sides cho thấy bốn lưới và tổng của chúng.
 :::
 
 ::: figure fig:pot-relax-steps {fig=e1-04-relax-steps width=1 interactive=relaxation}
 Hồi phục bằng tay, @ex:pot-relax-hand. Cạnh trên của hộp ở \qty{100}{V} và các cạnh kia ở \qty{0}{V}; $3 \times 3$ nút tự do bắt đầu ở \qty{0}{V}. Mỗi lượt quét thay mỗi giá trị tự do bằng trung bình của bốn điểm lân cận từ lượt quét trước. (a) Lúc bắt đầu. (b) Sau một lượt quét. (c) Sau hai lượt quét. (d) Sau nhiều lượt quét, nghiệm: mỗi giá trị tự do là trung bình của các điểm lân cận, và nút giữa ở \qty{25}{V}, một phần tư của \qty{100}{V}. Độ đậm của mỗi nút cho thấy giá trị của nó.
+:::
+
+::: figure fig:pot-four-sides {fig=e1-04-four-sides width=1}
+Vì sao nút giữa của @fig:pot-relax-steps ở \qty{25}{V}. Mỗi lưới là nghiệm khi một cạnh ở \qty{100}{V} (tô màu) và ba cạnh kia ở \qty{0}{V}. Bốn lưới là cùng một nghiệm được quay một phần tư vòng, nên chúng cho nút giữa (viền màu) cùng một giá trị. Tổng của chúng có cả bốn cạnh ở \qty{100}{V}, và nghiệm của nó bằng \qty{100}{V} tại mọi nút, nên mỗi lưới cho nút giữa \qty{25}{V}.
 :::
 
 Hai thay đổi làm phương pháp hồi phục nhanh hơn nhiều. Thứ nhất, dùng mỗi giá trị mới ngay khi nó được tính, trong cùng lượt quét. Đây là [phương pháp Gauss-Seidel]{.idx}. Trên lưới của @ex:pot-relax-hand, nó đạt tới \qty{0.05}{V} sau 10 lượt quét thay vì 19. Thứ hai, đưa mỗi giá trị vượt qua trung bình: đặt
@@ -77,19 +81,23 @@ Chương trình `sims/E1/laplace` giải phương trình Laplace trên một lư
 
 Chương 5 cho thấy vì sao điện tích trên một vật dẫn dồn về các mũi nhọn của nó (@sec:cap-conductors). Phương pháp hồi phục cho thấy dồn nhiều tới mức nào. @fig:pot-sharp-point là kết quả của `sims/E1/laplace` cho một vật dẫn dài có một mũi nhọn. Mặt cắt của nó là một đường tròn bán kính $R$ với hai sườn thẳng gặp nhau tại một mũi $45^\circ$, cách tâm $2{,}6R$. Nó được giữ ở điện thế $V$ bên trong một hộp vuông nối đất có cạnh $12R$, và lưới có bước $0{,}025R$.
 
-Các đường sức điện bắt đầu cách nhau những bước thông lượng bằng nhau, nên nơi chúng dày đặc, điện trường mạnh. Trong 26 đường, 14 đường rời khỏi hai sườn và mũi, vốn chỉ là một phần nhỏ của bề mặt. Dọc theo một đường đẳng thế sát bề mặt, điện trường là $1{,}74\,V/R$ tại mũi và $0{,}49\,V/R$ ở mặt lưng tròn, nhỏ hơn 3,6 lần. Trên hai sườn phẳng, nó yếu hơn ở mặt lưng.
+Các đường sức điện bắt đầu cách nhau những bước thông lượng bằng nhau, nên nơi chúng dày đặc, điện trường mạnh. Trong 26 đường, 14 đường rời khỏi hai sườn và mũi, vốn chỉ là một phần nhỏ của bề mặt. Dọc theo một đường đẳng thế sát bề mặt, điện trường là $1{,}74\,V/R$ tại mũi và $0{,}49\,V/R$ ở mặt lưng tròn, nhỏ hơn 3,6 lần trên lưới này. Trên hai sườn phẳng, nó yếu hơn so với ở mặt lưng.
 
 Thông lượng của $\mathbf{E}$ qua đường đẳng thế đó là $3{,}91\,\varepsilon_0V$ trên mỗi đơn vị chiều dài của vật dẫn. Theo định luật Gauss, nó bằng $Q/\varepsilon_0$, và điện tích mà lưới tìm được trên vật dẫn là $3{,}92\,\varepsilon_0V$. Đây là một phép kiểm tra cho toàn bộ phép tính.
 
 Giá trị tại mũi cần được xem xét cẩn thận. Tại một mũi nhọn thật sự, không có bán kính nào cả, điện trường không có giới hạn trên. Trên lưới, mũi nhọn tới mức bằng bước lưới, nên giá trị tại mũi tăng khi bước lưới nhỏ đi: nó là $1{,}14\,V/R$ với bước $0{,}05R$ và $1{,}74\,V/R$ với bước $0{,}025R$. Con số cho thấy xu hướng, không phải một giới hạn. Một mũi thật có một bán kính cong, và bán kính đó quyết định điện trường.
 
 ::: figure fig:pot-sharp-point {fig=e1-04-sharp-point width=1}
-Một vật dẫn có một mũi nhọn ở điện thế $V$, tính bằng `sims/E1/laplace` trên một lưới có bước $0{,}025R$. Nó là một đường tròn bán kính $R$ với hai sườn gặp nhau tại một mũi $45^\circ$, cách tâm $2{,}6R$, trong một hộp nối đất có cạnh $12R$. (a) Các đường sức điện bắt đầu cách nhau những bước thông lượng bằng nhau: 14 trong 26 đường rời khỏi hai sườn và mũi, và chúng dày đặc ở mũi. Các đường đẳng thế nét đứt, $0{,}3V$ tới $0{,}9V$, theo hình dạng của vật dẫn khi ở gần nó và trở nên tròn khi ở xa hơn. (b) Độ lớn của điện trường dọc theo đường đẳng thế $0{,}95V$, theo độ dài cung $s$ tính từ mũi. Nó là $1{,}74\,V/R$ tại mũi và $0{,}49\,V/R$ ở mặt lưng tròn, nhỏ hơn 3,6 lần, và trên hai sườn thì yếu hơn ở mặt lưng. Đường nét đứt là giá trị trung bình, $0{,}43\,V/R$. Thông lượng qua đường này, $3{,}91\,\varepsilon_0V$ trên một đơn vị chiều dài, khớp với điện tích trên lưới, $3{,}92\,\varepsilon_0V$.
+Một vật dẫn có một mũi nhọn ở điện thế $V$, tính bằng `sims/E1/laplace` trên một lưới có bước $0{,}025R$. Nó là một đường tròn bán kính $R$ với hai sườn gặp nhau tại một mũi $45^\circ$, cách tâm $2{,}6R$, trong một hộp nối đất có cạnh $12R$. (a) Các đường sức điện bắt đầu cách nhau những bước thông lượng bằng nhau: 14 trong 26 đường rời khỏi hai sườn và mũi, và chúng dày đặc ở mũi. Các đường đẳng thế nét đứt, $0{,}3V$ tới $0{,}9V$, theo hình dạng của vật dẫn khi ở gần nó và trở nên tròn khi ở xa hơn. (b) Độ lớn của điện trường dọc theo đường đẳng thế $0{,}95V$, theo độ dài cung $s$ tính từ mũi. Nó là $1{,}74\,V/R$ tại mũi và $0{,}49\,V/R$ ở mặt lưng tròn, nhỏ hơn 3,6 lần, và trên hai sườn thì yếu hơn so với ở mặt lưng. Đường nét đứt là giá trị trung bình, $0{,}43\,V/R$.
 :::
 
 ## Phóng điện vầng quang
 
-Gần một mũi nhọn, điện trường đạt tới điện trường đánh thủng của không khí ở một điện áp thấp. Coi đầu một cây kim bán kính \qty{0.1}{mm} như một quả cầu nhỏ. Theo @eq:pot-sphere-limit, điện trường của nó đạt tới $E_\mathrm{b}$ ở $\qty{3e6}{V/m} \times \qty{1e-4}{m} = \qty{300}{V}$. Ngưỡng thực tế cao hơn. Gần một quả cầu nhỏ, một electron phải nhận năng lượng của nó trong một lớp mỏng có điện trường mạnh, nên điện trường ngưỡng tăng khi bán kính giảm. Điện trường bề mặt mà ở đó một quả cầu trong không khí còn giữ được vầng quang nhìn thấy được khớp với [định luật Peek]{.idx}, $E_\mathrm{c} = \qty{2.97e6}{V/m} \times (1 + 0{,}485/\sqrt{r/\mathrm{cm}})$, với bán kính từ \qty{1.5}{mm} tới \qty{12}{mm} [@riba2018]. Một quả cầu bán kính \qty{1.5}{mm} cần khoảng \qty{6.8e6}{V/m}, hơn hai lần $E_\mathrm{b}$. Kéo xuống tới \qty{0.1}{mm}, dưới miền đã đo, công thức khớp cho \qty{1.7e7}{V/m}, khoảng sáu lần $E_\mathrm{b}$, tức là \qty{1.7}{kV} trên một quả cầu đứng riêng. Một cây kim còn có một thân dài, thân này cũng nhận điện tích và làm giảm điện trường ở mũi với cùng một điện áp. Vì vậy một cây kim bắt đầu phát sáng ở vài kilôvôn. Con số đó vẫn thấp hơn nhiều so với hàng trăm kilôvôn của một máy phát Van de Graaff ở trường học.
+Gần một mũi nhọn, điện trường đạt tới điện trường đánh thủng của không khí ở một điện áp thấp. Coi đầu một cây kim bán kính \qty{0.1}{mm} như một quả cầu nhỏ. Theo @eq:pot-sphere-limit, điện trường của nó đạt tới $E_\mathrm{b}$ ở $\qty{3e6}{V/m} \times \qty{1e-4}{m} = \qty{300}{V}$. Ngưỡng thực tế cao hơn. Gần một quả cầu nhỏ, một electron phải nhận năng lượng của nó trong một lớp mỏng có điện trường mạnh, nên điện trường ngưỡng tăng khi bán kính giảm. Điện trường bề mặt mà ở đó một quả cầu trong không khí còn giữ được vầng quang nhìn thấy được khớp với [định luật Peek]{.idx}, $E_\mathrm{c} = \qty{2.97e6}{V/m} \times (1 + 0{,}485/\sqrt{r/\mathrm{cm}})$, với bán kính từ \qty{1.5}{mm} tới \qty{12}{mm} [@riba2018]. Một quả cầu bán kính \qty{1.5}{mm} cần khoảng \qty{6.7e6}{V/m}, hơn hai lần $E_\mathrm{b}$. Kéo xuống tới \qty{0.1}{mm}, dưới miền đã đo, công thức khớp cho \qty{1.7e7}{V/m}, khoảng sáu lần $E_\mathrm{b}$, tức là \qty{1.7}{kV} trên một quả cầu đứng riêng. @fig:pot-peek cho thấy công thức khớp và điện áp. Một cây kim còn có một thân dài, thân này cũng nhận điện tích và làm giảm điện trường ở mũi với cùng một điện áp. Vì vậy một cây kim bắt đầu phát sáng ở vài kilôvôn. Con số đó vẫn thấp hơn nhiều so với hàng trăm kilôvôn của một máy phát Van de Graaff ở trường học.
+
+::: figure fig:pot-peek {fig=e1-04-peek width=1}
+Định luật Peek cho một quả cầu trong không khí. (a) Điện trường bề mặt $E_\mathrm{c}$ ở đó vầng quang xuất hiện, nét liền trên miền bán kính đã đo từ \qty{1.5}{mm} tới \qty{12}{mm} và nét đứt bên ngoài miền đó. Nó bằng \qty{6.7e6}{V/m} tại \qty{1.5}{mm} và \qty{1.7e7}{V/m} tại \qty{0.1}{mm}, cao hơn nhiều so với $E_\mathrm{b}$ (nét đứt). (b) Điện áp $E_\mathrm{c}r$ của một quả cầu đứng riêng khi vầng quang bắt đầu, so với $E_\mathrm{b}r$ của @eq:pot-sphere-limit: \qty{1.7}{kV} so với \qty{300}{V} tại \qty{0.1}{mm}.
+:::
 
 Trong điện trường mạnh gần mũi, một electron tự do nhận đủ năng lượng giữa hai lần va chạm để đánh bật electron ra khỏi các phân tử không khí. Không khí gần mũi phát sáng mờ và dẫn điện, và điện tích rò vào không khí thành một dòng ion đều đặn. Ánh sáng này là **phóng điện vầng quang**. Điện trường giảm nhanh khi ra xa mũi, nên ánh sáng chỉ nằm trong một lớp mỏng quanh mũi và không phát triển thành một tia lửa điện vượt qua khe. Các thuỷ thủ thấy nó trên cột buồm của tàu trong cơn bão và gọi nó là [lửa thánh Elmo]{.idx}.
 

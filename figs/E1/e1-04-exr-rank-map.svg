@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.22pt" height="218.27pt" viewBox="0 0 345.22 218.27">
 <!-- figure e1-04-exr-rank-map from figs/E1/e1-04-exr-rank-map.py, function rank_map; fig:pot-exr-rank-map -->
-<metadata id="m3-figure">{"name": "e1-04-exr-rank-map", "source": "figs/E1/e1-04-exr-rank-map.py", "function": "rank_map", "labels": ["fig:pot-exr-rank-map"], "sha256": "58a01529b4b40c53ad71be9f621f5bd9b37c9411444120d39f12646a517983d2", "alt": "A map with a grid of 1 cm squares. A positive charge sits at minus 3 cm and a negative charge at plus 3 cm on the x axis. Dashed equipotentials every 200 volts are close circles round each charge and wider curves between and beyond. Four points are marked: A above the positive charge, B midway between the charges, C to the upper right far from both, and D just below the negative charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-exr-rank-map", "source": "figs/E1/e1-04-exr-rank-map.py", "function": "rank_map", "labels": ["fig:pot-exr-rank-map"], "sha256": "8f78810eec9bec832ed012a607cd108da55fc10b35dee2395a689e6dc55f5fa2", "alt": "A map with a grid of 1 cm squares. A positive charge sits at minus 3 cm and a negative charge at plus 3 cm on the x axis. Dashed equipotentials every 200 volts are close circles round each charge and wider curves between and beyond. Four points are marked: A above the positive charge, B midway between the charges, C to the upper right far from both, and D just below the negative charge. The equipotential V = 0 is drawn darker and labelled 0 V: a large circle round the negative charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
