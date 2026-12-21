@@ -1,7 +1,7 @@
 ---
 title: Bốn phương trình
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/02-mxw-equations.md
-source_hash: "05ff7cb8"
+source_hash: "af7d9b22"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

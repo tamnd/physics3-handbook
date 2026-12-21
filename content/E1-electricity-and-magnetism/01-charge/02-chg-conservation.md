@@ -74,7 +74,6 @@ The forces on one drop. (a) Falling with the plates off: the drag balances the w
 
 At a constant falling speed $v_1$, the drag balances the weight $mg$ (less the small buoyancy of the air). At a constant rising speed $v_2$, the electric force balances the weight and the drag, which now points down:
 
-<!-- phb:allow U003 d is the distance between the plates, not a differential -->
 $$
 mg = 6\pi\eta a v_1, \qquad \frac{qV}{d} = mg + 6\pi\eta a v_2.
 $$ {#eq:chg-drop-balance}

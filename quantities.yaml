@@ -11,13 +11,18 @@
 #   unit:   the SI unit in the form of \qty{}{}, as m/s or J/(kg K); 1 or rad for a pure number
 #   home:   the volume that defines the quantity, as M1, or a chapter folder of it, as M1/12-orbits
 #
+# And these fields when they are needed:
+#
+#   chapters: the other chapter folders where an entry of a chapter holds, as [E1/04-potential, E1/05-capacitors]
+#   global:   true when an entry of a chapter holds everywhere, as an entry of a volume
+#
 # How phb finds a symbol:
 #
 # - A symbol with a mark (a dot, a bar, a hat, a tilde or a prime) takes its own entry first, as \dot{m} for a mass rate in kg/s. Give it an entry with the mark: \dot m, \bar v, \hat x, \tilde x or v'. With no entry of its own, it takes the entry of its letter, and a dot is a time derivative: \dot{x} is a speed.
 # - Bold and an arrow do not change the dimension: \mathbf{F} and \vec{F} are F.
 # - A subscript that is not in this file takes the entry of its letter: v_0 and v_\mathrm{max} are speeds. Give a subscript its own entry when its dimension differs, as C_\mathrm{D}.
 # - A constant of constants.yaml needs no entry here: \varepsilon_0 and k_\mathrm{B} come from there.
-# - One symbol can have more than one entry with different homes, as E for energy (M1) and for the electric field (E1). A file takes the entry of its own chapter first, then of its volume, then of a prerequisite volume.
+# - One symbol can have more than one entry with different homes, as E for energy (M1) and for the electric field (E1). A file takes the entry of its own chapter first, then of its volume, then of a prerequisite volume. An entry of a chapter holds only in that chapter and in the chapters of its field `chapters`: R is a radius in E1/01 to E1/05, E1/07, E1/08 and E1/12, and the shelf meaning, resistance, does not hold there.
 #
 # Add the quantities of a chapter in the pull request of the chapter. Keep the order of the volumes and, in a volume, the order of the chapters.
 
@@ -1752,6 +1757,12 @@
   dim: 1
   unit: 1
   home: E1/01-charge
+- symbol: R
+  name: radius of a ring, a disc, a sphere, a coil or a plate
+  dim: L
+  unit: m
+  home: E1/01-charge
+  chapters: [E1/02-electric-field, E1/03-gauss-law, E1/04-potential, E1/05-capacitors, E1/07-magnetic-field, E1/08-sources-of-field, E1/12-maxwell-equations]
 - symbol: E
   name: electric field
   dim: M L T^-3 I^-1
@@ -1782,11 +1793,13 @@
   dim: 1
   unit: rad
   home: E1/02-electric-field
+  chapters: [E1/03-gauss-law, E1/07-magnetic-field, E1/08-sources-of-field, E1/11-inductance-ac]
 - symbol: L
   name: length of a charged rod
   dim: L
   unit: m
   home: E1/02-electric-field
+  chapters: [E1/01-charge, E1/04-potential]
 - symbol: l
   name: length along a line of charge
   dim: L
@@ -1812,6 +1825,7 @@
   dim: Θ
   unit: K
   home: E1/02-electric-field
+  chapters: [E1/05-capacitors]
 - symbol: \Phi_E
   name: electric flux
   dim: M L^3 T^-3 I^-1
@@ -1827,11 +1841,13 @@
   dim: L
   unit: m
   home: E1/03-gauss-law
+  chapters: [E1/01-charge, E1/04-potential, E1/05-capacitors, E1/08-sources-of-field]
 - symbol: b
   name: outer radius of a shell or a tube
   dim: L
   unit: m
   home: E1/03-gauss-law
+  chapters: [E1/04-potential, E1/05-capacitors]
 - symbol: \gamma
   name: rate at which a field grows with the distance
   dim: M T^-3 I^-1
@@ -1851,6 +1867,16 @@
   name: breakdown field of air
   dim: M L T^-3 I^-1
   unit: V/m
+  home: E1/04-potential
+- symbol: Z
+  name: atomic number of a nucleus
+  dim: 1
+  unit: 1
+  home: E1/04-potential
+- symbol: A
+  name: mass number of a nucleus
+  dim: 1
+  unit: 1
   home: E1/04-potential
 - symbol: I
   name: electric current
@@ -1877,6 +1903,7 @@
   dim: L^-2 I
   unit: A/m^2
   home: E1/08-sources-of-field
+  chapters: [E1/12-maxwell-equations]
 - symbol: K
   name: current on each metre of width of a sheet
   dim: L^-1 I
@@ -1922,6 +1949,7 @@
   dim: L^-1
   unit: rad/m
   home: E1/13-em-waves
+  chapters: [E1/12-maxwell-equations]
 - symbol: \omega
   name: angular frequency of a wave
   dim: T^-1
@@ -2067,6 +2095,7 @@
   dim: I T L^-2
   unit: C/m^2
   home: E1/05-capacitors
+  chapters: [E1/12-maxwell-equations]
 - symbol: \chi_e
   name: electric susceptibility
   dim: 1
@@ -2112,6 +2141,21 @@
   dim: 1
   unit: 1
   home: E1/09-magnetism-in-matter
+- symbol: \alpha
+  name: fine-structure constant
+  dim: 1
+  unit: 1
+  home: E1/09-magnetism-in-matter
+- symbol: u_\varepsilon
+  name: relative uncertainty of a measured permittivity
+  dim: 1
+  unit: 1
+  home: E1/12-maxwell-equations
+- symbol: u_\mu
+  name: relative uncertainty of a measured permeability
+  dim: 1
+  unit: 1
+  home: E1/12-maxwell-equations
 - symbol: p
   name: pressure of a gas
   dim: M L^-1 T^-2
@@ -2376,6 +2420,7 @@
   dim: M^-1 L^-3 T^3 I^2
   unit: S/m
   home: E1/10-faraday-law
+  chapters: [E1/12-maxwell-equations]
 - symbol: w
   name: wall thickness of a pipe
   dim: L

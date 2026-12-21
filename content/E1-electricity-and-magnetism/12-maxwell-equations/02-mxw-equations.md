@@ -106,15 +106,12 @@ The integral form is the one to use when a symmetry makes the field the same ove
 | Ampère-Maxwell | $\oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu_0\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ | $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ | a current or a changing $\mathbf{E}$ makes a circling $\mathbf{B}$ |
 
 ::: example ex:mxw-check-field (Check a field against the equations)
-<!-- phb:allow U004 k is the wave number in 1/m, so kz - ωt is a pure number -->
 In a region with no charges and no currents, the field is $\mathbf{E} = E_0\cos(kz - \omega t)\,\hat{\mathbf{x}}$ and $\mathbf{B} = B_0\cos(kz - \omega t)\,\hat{\mathbf{y}}$, with constants $E_0$, $B_0$, $k$ and $\omega$. Which conditions must the constants meet?
 
 *Divergences.* $E_x$ depends only on $z$ and $t$, so $\partial E_x/\partial x = 0$ and $\nabla\cdot\mathbf{E} = 0$. In the same way $\nabla\cdot\mathbf{B} = 0$. Both Gauss laws hold with $\rho = 0$, for any constants.
 
-<!-- phb:allow U004 k is the wave number in 1/m, so kz - ωt is a pure number -->
 *Faraday.* By @eq:mxw-curl-cartesian the only component of $\nabla\times\mathbf{E}$ is $\partial E_x/\partial z = -kE_0\sin(kz - \omega t)$, along $y$. The right side is $-\partial B_y/\partial t = -\omega B_0\sin(kz - \omega t)$, along $y$. They agree if $kE_0 = \omega B_0$.
 
-<!-- phb:allow U004 k is the wave number in 1/m, so kz - ωt is a pure number -->
 *Ampère-Maxwell.* The only component of $\nabla\times\mathbf{B}$ is $-\partial B_y/\partial z = kB_0\sin(kz - \omega t)$, along $x$. With $\mathbf{J} = 0$ the right side is $\mu_0\varepsilon_0\,\partial E_x/\partial t = \mu_0\varepsilon_0\omega E_0\sin(kz - \omega t)$. They agree if $kB_0 = \mu_0\varepsilon_0\omega E_0$.
 
 *Result.* The first condition gives $E_0/B_0 = \omega/k$, and the second gives $E_0/B_0 = k/(\mu_0\varepsilon_0\omega)$. Set the two equal: $(\omega/k)^2 = 1/(\mu_0\varepsilon_0)$. The pattern moves along $z$ at the speed $\omega/k = 1/\sqrt{\mu_0\varepsilon_0} = \const[3]{c}$, and $E_0 = cB_0$. This is only a check that the equations allow such a pattern. Chapter 13 builds the full wave from it, with its energy, its momentum and its sources.

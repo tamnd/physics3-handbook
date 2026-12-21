@@ -393,6 +393,12 @@ symbols:
     concept: ""
     volume: E1/02-electric-field
     local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: torque
+    concept: ""
+    volume: E1/07-magnetic-field
+    local: true
   - latex: 'T'
     macro: ""
     meaning: temperature
