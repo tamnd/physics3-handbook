@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.63pt" height="104.48pt" viewBox="0 0 378.63 104.48">
 <!-- figure f3-03-strips from figs/F3/f3-03-strips.py, function strips; fig:itg-strips -->
-<metadata id="m3-figure">{"name": "f3-03-strips", "source": "figs/F3/f3-03-strips.py", "function": "strips", "labels": ["fig:itg-strips"], "sha256": "19f7557b7d71998b3bde843bcaf29e00fd5974270acda0982e265137173df047", "alt": "Three graphs side by side, each of the force F in newtons, from 0 to 20, against the stretch x in metres, from 0 to 0.10. In each, a straight line rises from the origin to 20 newtons at 0.10 metres, and shaded rectangles of equal width stand under it, each as tall as the line at its left edge, so that they form a staircase below the line. (a) 4 rectangles, with large triangles of gap above them. (b) 8 rectangles. (c) 32 rectangles, which fill almost all of the triangle under the line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-strips", "source": "figs/F3/f3-03-strips.py", "function": "strips", "labels": ["fig:itg-strips"], "sha256": "2589256dabd107dc5842b3ea819ae4854fb9b260404723d92264a96ef454e83b", "alt": "Three graphs side by side, each of the force F in newtons, from 0 to 20, against the stretch x in metres, from 0 to 0.10. In each, a straight line rises from the origin to 20 newtons at 0.10 metres, and shaded rectangles of equal width stand under it, each as tall as the line at its left edge, so that they form a staircase below the line. (a) 4 rectangles, with large triangles of gap above them. (b) 8 rectangles. (c) 32 rectangles, which fill almost all of the triangle under the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

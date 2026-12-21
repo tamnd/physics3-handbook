@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-03-exr-braking.py in Vietnamese.
+'steady': 'đều'
+'readings': 'số đọc'
+'A graph of the speed v in metres per second, from 0 to 9, against the time t in seconds, from 0 to 4. Nine dots, one every half second, fall from 8.0 at t = 0 to 0 at t = 4, joined by straight lines; they fall slowly at first and faster near the end, so they lie above a dashed straight line from 8.0 at t = 0 to 0 at t = 4, the steady deceleration.': 'Đồ thị của tốc độ v tính bằng mét trên giây, từ 0 đến 9, theo thời gian t tính bằng giây, từ 0 đến 4. Chín chấm, mỗi nửa giây một chấm, giảm từ 8,0 ở t = 0 xuống 0 ở t = 4, nối với nhau bằng các đoạn thẳng; lúc đầu chúng giảm chậm và về cuối giảm nhanh hơn, nên chúng nằm trên một đường thẳng nét đứt từ 8,0 ở t = 0 xuống 0 ở t = 4, là sự giảm tốc đều.'

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/03-integrals/summary.md
-source_hash: "bcbbc240"
+source_hash: "ab375c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ reviewed_by: ""
 - Một tích phân suy rộng chạy ra vô cùng, hoặc qua một điểm mà hàm dưới dấu tích phân tăng không giới hạn; nó là giới hạn của các tích phân trên các khoảng hữu hạn. $\int_1^\infty x^{-p}\,\mathrm{d}x$ hữu hạn chỉ khi $p > 1$. Lực hấp dẫn giảm theo $1/r^2$, nên công để thoát khỏi Trái Đất là hữu hạn, $GMm/R$, và tốc độ thoát là \qty{11.19}{km/s}. Một tích phân phân kì trong vật lí thường có nghĩa là mô hình đã bỏ sót một điều gì đó.
 - Tích phân Gauss $\int_{-\infty}^{\infty} e^{-x^2}\,\mathrm{d}x = \sqrt{\pi}$ suy ra từ bình phương của tích phân, cắt thành các vành. Nó cho phân bố chuẩn, với 68,27; 95,45 và 99,73 phần trăm số đọc nằm trong phạm vi một, hai và ba độ lệch chuẩn quanh giá trị trung bình, và phân bố Maxwell của tốc độ các phân tử: \qty{422}{m/s} là tốc độ có xác suất lớn nhất của nitơ ở \qty{300}{K}.
 - Các quy tắc điểm giữa, hình thang và Simpson tính tích phân của mọi hàm, và của mọi bảng dữ liệu. Sai số của hai quy tắc đầu giảm theo $h^2$, và sai số của quy tắc Simpson giảm theo $h^4$. Hãy chia đôi bước và so sánh, để ước lượng sai số. Khối lượng riêng của Khí quyển chuẩn Hoa Kì cho \qty{10356}{kg} không khí phía trên mỗi mét vuông ở mực nước biển, nhiều hơn $p_0/g$ 0,23 phần trăm vì trên cao trọng trường yếu hơn.
+- Công của một dây chun không cần công thức nào. Quy tắc hình thang trên chín cặp số đọc cho \qty{1.723}{J} trên đường lên và \qty{1.360}{J} trên đường xuống, mỗi giá trị có độ bất định \qty{0.016}{J} với các số đọc tới milimét. Vòng giữa hai đường cong, \qty{0.363}{J}, là năng lượng mà một chu trình để lại trong cao su dưới dạng nhiệt.
 
 ## Kí hiệu
 

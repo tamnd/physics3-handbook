@@ -1,7 +1,7 @@
 ---
 title: Tích phân
 source: content/F3-mathematical-methods-for-physics-i/03-integrals/index.md
-source_hash: "8d704ab3"
+source_hash: "82b1298a"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Hãy treo một sợi dây chun lên một cái móc và kéo đầu dưới của nó xuống. Lúc đầu dây chun giãn ra mà không cần bao nhiêu sức. Sau đó lực kéo cần thiết tăng lên, và gần cuối mỗi centimét thêm vào cần một lực lớn. Bạn đã thực hiện bao nhiêu công lên dây chun? Vật lí phổ thông cho công bằng lực nhân quãng đường. Nhưng lực nào? Lực lúc bắt đầu bằng không, lực lúc cuối là lớn nhất, và không lực nào nhân với độ giãn cho ra công.
 
-Thay vào đó, hãy cắt độ giãn thành nhiều bước nhỏ, như trong @fig:itg-opening b. Trong một bước nhỏ, lực gần như không đổi, nên công của bước đó bằng lực nhân với bước, với một độ gần đúng tốt. Cộng công của tất cả các bước, bạn có công toàn phần. Làm các bước nhỏ hơn nữa, và tổng tiến tới một con số: diện tích dưới đường cong của lực theo độ giãn. Con số này là tích phân của lực theo độ giãn. Với dây chun của hình vẽ, nó vào khoảng \qty{1.7}{J}, và bài thực hành của chương này đo nó.
+Thay vào đó, hãy cắt độ giãn thành nhiều bước nhỏ, như trong @fig:itg-opening b. Trong một bước nhỏ, lực gần như không đổi, nên công của bước đó bằng lực nhân với bước, với một độ gần đúng tốt. Cộng công của tất cả các bước, bạn có công toàn phần. Làm các bước nhỏ hơn nữa, và tổng tiến tới một con số: diện tích dưới đường cong của lực theo độ giãn. Con số này là tích phân của lực theo độ giãn. Với dây chun của hình vẽ, nó vào khoảng \qty{1.7}{J}, và bài thực hành của chương này, @lab:itg-rubber-band, đo nó.
 
 Cùng một ý tưởng cho nhiều đại lượng toàn phần của vật lí. Khối lượng của một thanh có khối lượng riêng thay đổi dọc theo nó là một tổng của các khối lượng nhỏ. Điện tích trên một sợi dây, công để đưa một vật ra khỏi trường hấp dẫn của Trái Đất, xác suất để một phép đo rơi xa giá trị trung bình của nó và khối lượng của không khí phía trên đầu bạn đều là các tích phân. Chương này chỉ ra cách cắt mỗi đại lượng toàn phần thành các mảnh nhỏ, cách viết một mảnh, tức phần tử của tích phân, và cách tính tổng. Sau đó chương đưa ra các phương pháp biến một tích phân thành một công thức: phép đổi biến, tích phân từng phần và bảng tích phân. Một số tích phân chạy ra vô cùng, và một số không có công thức nào cả. Cho những tích phân này, chương đưa ra tích phân Gauss, nền tảng của cả một ngành thống kê, và ba quy tắc mà máy tính dùng cho bất kì tích phân nào, kể cả tích phân của dữ liệu đo.
 

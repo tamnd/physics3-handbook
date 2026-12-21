@@ -1,0 +1,8 @@
+# The labels of figs/F3/f3-03-lab-results.py in Vietnamese.
+'up': 'lên'
+'down': 'xuống'
+'simulated readings': 'số đọc mô phỏng'
+'sum 0.363 J': 'tổng 0.363 J'
+'(a)~force against stretch': '(a)~lực theo độ giãn'
+'(b)~the strips of the loop': '(b)~các dải của vòng'
+'Simulated readings, two graphs. (a) The force F in newtons, from 0 to 16, against the stretch x in centimetres, from 0 to 24. Nine filled dots, the way up, climb from the origin to 15.7 newtons at 24 centimetres. Nine open circles, the way down, start 1 centimetre to the right of the origin and lie to the right of the filled dots, by up to 3.4 centimetres in the middle, and meet them at the top. Straight lines join each set, and the loop between the two lines is shaded. (b) Eight bars, the areas of the strips of the loop in millijoules, against the force at the middle of each strip, from 1 to 15 newtons. They rise from 35 millijoules to 66 and 63 millijoules at 4.9 and 6.9 newtons, and fall to 12 millijoules at 14.7 newtons. A note says the bars add to 0.363 joules.': 'Số đọc mô phỏng, hai đồ thị. (a) Lực F tính bằng niutơn, từ 0 đến 16, theo độ giãn x tính bằng xentimét, từ 0 đến 24. Chín chấm đặc, chiều lên, đi lên từ gốc tọa độ đến 15,7 niutơn ở 24 xentimét. Chín vòng tròn rỗng, chiều xuống, bắt đầu cách gốc tọa độ 1 xentimét về bên phải và nằm bên phải các chấm đặc, cách xa nhất 3,4 xentimét ở giữa, và gặp chúng ở đỉnh. Các đoạn thẳng nối mỗi bộ điểm, và vòng giữa hai đường được tô màu. (b) Tám cột, diện tích các dải của vòng tính bằng milijun, theo lực ở giữa mỗi dải, từ 1 đến 15 niutơn. Chúng tăng từ 35 milijun lên 66 và 63 milijun ở 4,9 và 6,9 niutơn, rồi giảm xuống 12 milijun ở 14,7 niutơn. Một ghi chú cho biết tổng các cột là 0,363 jun.'

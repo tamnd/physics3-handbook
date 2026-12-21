@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.58pt" height="169.29pt" viewBox="0 0 282.58 169.29">
 <!-- figure f3-03-exr-bat from figs/F3/f3-03-exr-bat.py, function bat; fig:itg-exr-bat -->
-<metadata id="m3-figure">{"name": "f3-03-exr-bat", "source": "figs/F3/f3-03-exr-bat.py", "function": "bat", "labels": ["fig:itg-exr-bat"], "sha256": "b93cf405ebf8536027135ffeab3cbbc9ce85d317cfaa933470d5c1eb3a2f1e43", "alt": "Above, a bat lying along the x axis, thin at the handle on the left and thick at the far end on the right. Below, with the same x axis from 0 to 0.84 metres, a graph of its density lambda in kilograms per metre: a curve that starts at 0.3 at the handle and bends up to 0.9 at the far end."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-exr-bat", "source": "figs/F3/f3-03-exr-bat.py", "function": "bat", "labels": ["fig:itg-exr-bat"], "sha256": "82d126ef7fbf0041a858d18b3804b9d7da10a23e7a4272a958219013da8a8971", "alt": "Above, a bat lying along the x axis, thin at the handle on the left and thick at the far end on the right. Below, with the same x axis from 0 to 0.84 metres, a graph of its density lambda in kilograms per metre: a curve that starts at 0.3 at the handle and bends up to 0.9 at the far end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

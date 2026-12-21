@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.78pt" height="179.68pt" viewBox="0 0 263.78 179.68">
 <!-- figure f3-03-error-step from figs/F3/f3-03-error-step.py, function errors; fig:itg-error-step -->
-<metadata id="m3-figure">{"name": "f3-03-error-step", "source": "figs/F3/f3-03-error-step.py", "function": "errors", "labels": ["fig:itg-error-step"], "sha256": "bbea3e741c9f5e2d791c34ab3955ebcf8e6b47888fb555283c7a8f0706582cdd", "alt": "A graph on log-log axes of the size of the error, from 10 to the minus 9 to 10 to the minus 1, against the step h, from 0.03 to 1, for the three rules. The midpoint errors and the trapezoid errors fall along two parallel straight lines as h gets smaller, the trapezoid line a little above the midpoint line. The Simpson errors start highest at h = 1, then drop below both and fall along a steeper straight line, to about 4 times 10 to the minus 9 at the smallest step."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-error-step", "source": "figs/F3/f3-03-error-step.py", "function": "errors", "labels": ["fig:itg-error-step"], "sha256": "c561f63dd61e1b19b7fca76b43e103840742f1530ff1a096d55b876d8e2f21b2", "alt": "A graph on log-log axes of the size of the error, from 10 to the minus 9 to 10 to the minus 1, against the step h, from 0.03 to 1, for the three rules. The midpoint errors and the trapezoid errors fall along two parallel straight lines as h gets smaller, the trapezoid line a little above the midpoint line. The Simpson errors start highest at h = 1, then drop below both and fall along a steeper straight line, to about 4 times 10 to the minus 9 at the smallest step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

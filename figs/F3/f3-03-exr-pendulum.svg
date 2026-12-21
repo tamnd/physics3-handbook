@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.43pt" height="153.29pt" viewBox="0 0 268.43 153.29">
 <!-- figure f3-03-exr-pendulum from figs/F3/f3-03-exr-pendulum.py, function pend; fig:itg-exr-pendulum -->
-<metadata id="m3-figure">{"name": "f3-03-exr-pendulum", "source": "figs/F3/f3-03-exr-pendulum.py", "function": "pend", "labels": ["fig:itg-exr-pendulum"], "sha256": "f075a0cb91ff2518d0ce5d82218c799aabd38a9ec9b9484b94fe4eb8d9a846fa", "alt": "A graph against phi from 0 to pi over 2. A curve starts at 1 at phi = 0, rises slowly and then faster, and ends at about 1.41 at pi over 2. Five dots sit on it at phi = 0, pi over 8, pi over 4, 3 pi over 8 and pi over 2. A dashed level line at the height 1 is the integrand for a small swing."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-exr-pendulum", "source": "figs/F3/f3-03-exr-pendulum.py", "function": "pend", "labels": ["fig:itg-exr-pendulum"], "sha256": "5e6c0eca3485dfb9a34b03b1203dd20181d12865452d2fe3508bd78ecbd400ad", "alt": "A graph against phi from 0 to pi over 2. A curve starts at 1 at phi = 0, rises slowly and then faster, and ends at about 1.41 at pi over 2. Five dots sit on it at phi = 0, pi over 8, pi over 4, 3 pi over 8 and pi over 2. A dashed level line at the height 1 is the integrand for a small swing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
