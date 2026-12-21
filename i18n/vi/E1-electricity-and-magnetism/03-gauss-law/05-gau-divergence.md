@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân
 source: content/E1-electricity-and-magnetism/03-gauss-law/05-gau-divergence.md
-source_hash: "f0939331"
+source_hash: "f715a386"
 translator: agent:e1ch03
 reviewed_by: ""
 ---

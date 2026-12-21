@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/11-inductance-ac/solutions.md
-source_hash: "9b1ba509"
+source_hash: "2e9b724f"
 translator: agent
 reviewed_by: ""
 ---

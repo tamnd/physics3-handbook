@@ -1,7 +1,7 @@
 ---
 title: Phương trình sóng
 source: content/E1-electricity-and-magnetism/13-em-waves/01-emw-wave-equation.md
-source_hash: "e781a078"
+source_hash: "b7d4dbfc"
 translator: agent:e1ch13
 reviewed_by: ""
 ---

@@ -41,7 +41,6 @@ A uniform rod of mass $M = \qty{0.60}{kg}$ and length $L = \qty{1.20}{m}$ turns 
 *Solution.* @eq:i-rod-centre gives $I_\mathrm{cm} = \tfrac1{12}ML^2$ about the centre C. The axis through the end A is parallel to it, at the distance $d = L/2$, as @fig:rod-end-axis shows.
 
 By @eq:parallel-axis,
-<!-- phb:allow U003 M times the square of L/2 is a moment of inertia, not a function of L/2 -->
 $$ I_A = \frac1{12}ML^2 + M\left(\frac{L}{2}\right)^2 = \frac1{12}ML^2 + \frac14ML^2 = \frac13ML^2 . $$
 With the numbers, $I_A = \tfrac13 \times \qty{0.60}{kg} \times (\qty{1.20}{m})^2 = \qty{0.288}{kg m^2}$.
 

@@ -16,7 +16,6 @@ Take as the system the belt, the sand on it, and the sand that lands on it in th
 $$ F = \dot{m} v. $$ {#eq:belt-force}
 
 ::: example ex:conveyor-belt (The force on a conveyor belt)
-<!-- phb:allow N001 phb reads m-dot as the rate of change of m; the example gives m-dot as its input -->
 Sand falls onto a belt at $\dot{m} = \qty{20}{kg/s}$, and the belt runs at $v = \qty{1.5}{m/s}$. By @eq:belt-force the motor must push with $F = (\qty{20}{kg/s})(\qty{1.5}{m/s}) = \qty{30}{N}$, on top of the force that runs the empty belt. The force does not depend on how much sand rides on the belt, only on the rate at which new sand arrives. The motor works at the rate $F v = \qty{45}{W}$. The energy of motion of the sand grows at only $\tfrac12\dot{m} v^2 = \qty{22.5}{W}$. The other half warms the sand and the belt, because each grain slides on the belt for a moment before it moves with it.
 :::
 

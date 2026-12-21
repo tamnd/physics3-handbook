@@ -50,7 +50,7 @@ scripts/prebuild.sh --version 0.1.5             # main, in English and Vietnames
 scripts/prebuild.sh --version 0.1.5 --langs en  # English only
 ```
 
-The script makes a clean clone of the handbook at main in its work folder (`$PHB_PREBUILD_DIR`, else `$XDG_CACHE_HOME/phb/prebuild`) and runs `phb build` in each language. It fills the book store `$PHB_BOOK_DIR`, else `$XDG_CACHE_HOME/phb/books`. Only one prebuild runs at a time in a work folder.
+The script makes a clean clone of the handbook at main in its work folder (`$PHB_PREBUILD_DIR`, else `$XDG_CACHE_HOME/phb/prebuild`) and runs `phb build` in each language. It fills the book store `$PHB_BOOK_DIR`, else `$XDG_CACHE_HOME/phb/books`. Only one prebuild runs at a time in a work folder. After the builds it runs `phb release vX --stage check`, the checks of the release in English and in each active language, and stores the results by the commit of the handbook and the version of phb in the store of checks (`$PHB_CHECK_DIR`, else `$XDG_CACHE_HOME/phb/check`). The release of that commit with the same phb and the same store then takes the results and checks nothing again. This needs phb 0.1.4 or later.
 
 Give the version of the next release with `--version`, without the `v`. A book from the store keeps the version and the date that its build printed in it. When the release is on another day, give its date with `--date` too.
 

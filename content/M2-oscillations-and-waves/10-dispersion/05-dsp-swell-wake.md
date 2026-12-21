@@ -34,7 +34,6 @@ A storm at $D = \qty{3000}{km}$ from a coast makes waves of all periods. When do
 *Estimate.* By the rule above, $v_\mathrm{g} \approx \qty{16}{m/s}$ for $\qty{20}{s}$, about $\qty{58}{km/h}$. That gives $3000/58 \approx 52$ hours, about two days.
 
 *Solution.* By @eq:dsp-swell-vg,
-<!-- phb:allow N002 the period in brackets is the argument of v_g, not a factor -->
 $$ v_\mathrm{g}(\qty{20}{s}) = \frac{gT}{4\pi} = \qty{15.61}{m/s}, \qquad v_\mathrm{g}(\qty{14}{s}) = \qty{10.93}{m/s}. $$
 By @eq:dsp-swell-arrival the travel times are
 $$ t_{20} = \frac{\qty{3.0e6}{m}}{\qty{15.61}{m/s}} = \qty{1.922e5}{s} = \qty{53.4}{h}, \qquad t_{14} = \frac{\qty{3.0e6}{m}}{\qty{10.93}{m/s}} = \qty{2.745e5}{s} = \qty{76.2}{h}. $$
@@ -99,13 +98,10 @@ The waves straight behind the boat, with $\theta = 0$, have $v_\mathrm{p} = U$; 
 The energy of each wave moves at $v_\mathrm{g} = v_\mathrm{p}/2$, by @eq:dsp-deep-group. So the waves fill only a wedge behind the boat, and @fig:dsp-kelvin-construction finds its angle.
 
 ::: derivation der:dsp-kelvin-angle (The half-angle of the Kelvin wake)
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 Let the boat be at the point $O$ at the time $0$ and at $B$ at the time $t$, so $OB = Ut$. Take the wave made at $O$ whose crests move at the angle $\theta$ to the track.
 
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Step 1: where the crest is.* By @eq:dsp-kelvin-pace the crest moves $v_\mathrm{p}t = Ut\cos\theta$ from $O$, to the point $P$ with $OP = OB\cos\theta$. So the angle $OPB$ is a right angle, and $P$ is on the circle with the diameter $OB$. The crest line, at right angles to $OP$, passes through $B$: the crest is still attached to the boat.
 
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Step 2: where the energy is.* The energy moves at $v_\mathrm{g} = v_\mathrm{p}/2$, so it is only at the point $E$ half way from $O$ to $P$, with $OE = \tfrac12 Ut\cos\theta$. As $\theta$ changes, $E$ moves on the circle with the diameter from $O$ to the mid-point of $OB$: a circle of radius $Ut/4$ whose centre is $3Ut/4$ behind $B$.
 
 *Step 3: the edge of the wake.* Waves made at all earlier points behave in the same way, with all circles in proportion to the distance back from $B$. So the energy fills the cone from $B$ that touches all the small circles. Its [half-angle]{.idx key="Kelvin wake!half-angle"} $\theta_\mathrm{K}$ has
@@ -113,7 +109,6 @@ $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\math
 :::
 
 ::: lean der:dsp-kelvin-angle
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 Lean checks the result of Steps 2 and 3 in coordinates. It puts $B$ at the origin and $O$ at $(-D, 0)$, with $D = Ut > 0$, and the energy of the wave $\theta$ at the point $E = O + \tfrac12 D\cos\theta\,(\cos\theta, \sin\theta)$ of Step 2. For every $\theta$ it shows $3\lvert E_y\rvert \le \lvert BE\rvert$, so the line from $B$ to $E$ makes an angle of at most $\arcsin(1/3)$ with the track. It also shows that one $\theta$ gives equality. Step 1 and $v_\mathrm{g} = v_\mathrm{p}/2$ are assumptions in Lean: they give the point $E$.
 :::
 

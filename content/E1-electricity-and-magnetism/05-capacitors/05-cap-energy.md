@@ -32,7 +32,6 @@ In \qty{1.0}{ms} the mean power is $\qty{6.5}{J}/\qty{1.0e-3}{s} = \qty{6.5}{kW}
 ## The energy in the field
 
 Where is this energy? For two plates, write @eq:cap-energy with $C = \varepsilon_0 A/d$ and $V = Ed$:
-<!-- phb:allow U003 A is the area of a plate, d the gap and E the field between the plates -->
 $$ U = \frac12\,\frac{\varepsilon_0 A}{d}\,(Ed)^2 = \frac{\varepsilon_0 E^2}{2}\,(Ad) . $$ {#eq:cap-energy-plates}
 $Ad$ is the volume between the plates, where the field is. So the energy is the volume of the field times $u_E = \varepsilon_0E^2/2$, the energy per volume that @sec:pot-energy found for a charged shell (@eq:pot-energy-density). The capacitor gives the same $u_E$ from a different field, a uniform one between two plates.
 

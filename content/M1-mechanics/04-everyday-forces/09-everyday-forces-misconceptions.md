@@ -9,7 +9,6 @@ The forces of this chapter are the forces of daily life, and daily life gives ea
 :::
 
 ::: figure fig:misconception-normal-equals-weight {fig=m1-04-misconception-normal-equals-weight width=1.0}
-<!-- phb:allow U008 9.81 N is the weight of a body of 1.0 kg, not the constant g -->
 Three bodies of 1.0 kg, each with the weight $F_g = \qty{9.81}{N}$, drawn to one scale. (a) A book at rest on a table, pressed down by a hand with 5.0 N: $F_N = \qty{14.81}{N}$. (b) A block at rest on a slope of 30°: $F_N = mg\cos 30° = \qty{8.50}{N}$, and static friction holds it along the slope. (c) A parcel on the floor of a lift that accelerates upward at $\qty{2.0}{m/s^2}$: $F_N = \qty{11.81}{N}$.
 :::
 

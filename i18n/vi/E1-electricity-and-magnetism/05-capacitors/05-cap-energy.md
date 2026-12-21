@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của tụ điện
 source: content/E1-electricity-and-magnetism/05-capacitors/05-cap-energy.md
-source_hash: "0f201820"
+source_hash: "4fe38fe2"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

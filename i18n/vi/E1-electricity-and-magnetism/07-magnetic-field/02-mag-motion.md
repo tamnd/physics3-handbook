@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/02-mag-motion.md
-source_hash: "643eaf84"
+source_hash: "de0df24f"
 translator: agent
 reviewed_by: ""
 ---

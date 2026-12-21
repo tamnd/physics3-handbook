@@ -8,7 +8,6 @@ A dipole has no net charge, so a uniform field gives it no net force: the force 
 
 ::: derivation der:efl-dipole-torque (The torque on a dipole)
 Let $\mathbf{p}$ make the angle $\theta$ with a uniform field $\mathbf{E}$ (@fig:efl-dipole-torque, a). Take the torques about the centre of the dipole. Each charge is at the distance $d/2$ from the centre, and each force has the size $qE$ and the lever arm $(d/2)\sin\theta$. The two torques turn the dipole the same way, so the total [torque]{.idx sub="on a dipole"} has the size
-<!-- phb:allow U003 d is the distance between the charges, not a differential -->
 $$ \tau = 2\,qE\,\frac{d}{2}\sin\theta = pE\sin\theta . $$
 As a vector, with the cross product of M1, Chapter 8,
 $$ \boldsymbol{\tau} = \mathbf{p} \times \mathbf{E} . $$ {#eq:efl-dipole-torque}

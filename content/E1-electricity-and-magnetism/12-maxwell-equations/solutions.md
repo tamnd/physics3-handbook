@@ -115,7 +115,6 @@ title: Solutions
 :::
 
 ::: solution exr:mxw-continuity-wire
-<!-- phb:allow U008 a current density of 1.0e5 A/m^2, not the standard atmosphere -->
 (a) \qty{2.0}{A} enters the piece and \qty{2.1}{A} leaves it. The charge inside falls at $\qty{2.1}{A} - \qty{2.0}{A} = \qty{0.10}{C/s}$. (b) The current density rises by $\qty{0.10}{A}/\qty{1.0e-6}{m^2} = \qty{1.0e5}{A/m^2}$ over \qty{0.010}{m}, so $\nabla\cdot\mathbf{J} = \qty{1.0e7}{A/m^3}$. By @eq:mxw-continuity, $\partial\rho/\partial t = -\nabla\cdot\mathbf{J} = \qty{-1.0e7}{C/(m^3 s)}$. (c) The piece becomes negative, and the field of its charge slows the current that leaves and speeds the current that enters. In a metal this evens out the current in a time near $\varepsilon_0/\sigma$, about $10^{-19}$ s for copper by this simple estimate. So in a real wire the current is the same all along the wire, except for changes faster than this time.
 :::
 

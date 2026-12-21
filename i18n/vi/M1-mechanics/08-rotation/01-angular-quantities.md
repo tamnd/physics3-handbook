@@ -1,7 +1,7 @@
 ---
 title: Các đại lượng góc
 source: content/M1-mechanics/08-rotation/01-angular-quantities.md
-source_hash: "01a84a21"
+source_hash: "469230c8"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

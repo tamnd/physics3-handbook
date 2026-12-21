@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về các lực trong đời sống
 source: content/M1-mechanics/04-everyday-forces/09-everyday-forces-misconceptions.md
-source_hash: "57c55d69"
+source_hash: "f4ca5874"
 translator: agent:m1ch04
 reviewed_by: ""
 ---

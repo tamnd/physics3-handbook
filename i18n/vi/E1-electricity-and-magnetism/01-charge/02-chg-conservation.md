@@ -1,7 +1,7 @@
 ---
 title: Điện tích được bảo toàn và có đơn vị nhỏ nhất
 source: content/E1-electricity-and-magnetism/01-charge/02-chg-conservation.md
-source_hash: "0a8a1717"
+source_hash: "9b4ae533"
 translator: agent
 reviewed_by: ""
 ---

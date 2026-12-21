@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/02-electric-field/exercises.md
-source_hash: "a0bf8445"
+source_hash: "68fe24d8"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

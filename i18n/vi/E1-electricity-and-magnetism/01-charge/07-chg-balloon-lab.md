@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện tích trên một quả bóng bay"
 source: content/E1-electricity-and-magnetism/01-charge/07-chg-balloon-lab.md
-source_hash: "b9a8f603"
+source_hash: "0180906e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và vectơ Poynting
 source: content/E1-electricity-and-magnetism/13-em-waves/03-emw-energy.md
-source_hash: "c271e0a1"
+source_hash: "7a139363"
 translator: agent:e1ch13
 reviewed_by: ""
 ---

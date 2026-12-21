@@ -130,7 +130,6 @@ A mass spectrometer, drawn to scale for @ex:mag-isotope. Ions of neon pass a vel
 ::: example ex:mag-isotope (The isotopes of neon)
 In a mass spectrometer the velocity selector has $E = \qty{5.0e4}{V/m}$ and $B = \qty{0.50}{T}$, and the same field $B$ fills the region after it. Ions of [neon]{.idx sub="isotopes of"} with one charge $e$ make two lines on the detector. The first is at $s_1 = \qty{8.29}{cm}$ from the slit, the second at $s_2 = \qty{9.12}{cm}$. Find the two masses.
 
-<!-- phb:allow U008 a speed of 1.0e5 m/s, not the standard atmosphere -->
 The ions leave the selector with the speed $v = E/B = \qty{1.0e5}{m/s}$. The distance $s = 2r = 2mv/(eB)$ gives $m = eBs/(2v)$:
 $$ m_1 = \frac{eBs_1}{2v} = \qty{3.32e-26}{kg} , \qquad m_2 = \frac{eBs_2}{2v} = \qty{3.65e-26}{kg} . $$
 In atomic mass units, $m_1/m_\mathrm{u} = \qty{20.0}{}$ and $m_2/m_\mathrm{u} = \qty{22.0}{}$. These are neon-20 and neon-22: the same element with two masses, two isotopes. The lines are $\qty{8.3}{mm}$ apart.

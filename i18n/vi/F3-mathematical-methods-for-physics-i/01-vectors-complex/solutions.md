@@ -231,7 +231,6 @@ Ngọn của $\mathbf{u} + \mathbf{v}$ chạy trên một đường tròn khi $\
 :::
 
 ::: solution exr:vec-hanoi-latitude
-<!-- phb:allow U008 the radius of the orbit of the Earth, not the constant au -->
 Theo @eq:vec-omega-cross-r, mặt đất chuyển động với tốc độ $\omega R\cos\lambda = (\qty{465}{m/s})\cos\lambda$: \qty{434}{m/s} ở Hà Nội, $\lambda = 21^\circ$, và \qty{300}{m/s} ở $50^\circ$. Quỹ đạo có bán kính $r = \qty{1.50e11}{m}$ và chu kì một năm, \qty{3.16e7}{s}, nên Trái Đất chuyển động với tốc độ $2\pi r/(\qty{3.16e7}{s}) \approx \qty{30}{km/s}$. Ở Hà Nội tỉ số là $29{,}8/0{,}434 \approx 69$. Một vật cảm thấy sự thay đổi của vận tốc, chứ không cảm thấy chính vận tốc. Cả hai vận tốc đều đổi hướng chậm: các gia tốc là $\omega^2 R\cos\lambda \approx \qty{0.03}{m/s^2}$ với sự quay và $v^2/r \approx \qty{0.006}{m/s^2}$ với quỹ đạo. Mặt Trời cũng hút bạn như hút Trái Đất, nên bạn rơi quanh Mặt Trời cùng với mặt đất.
 :::
 

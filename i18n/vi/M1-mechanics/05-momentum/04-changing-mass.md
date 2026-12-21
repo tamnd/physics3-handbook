@@ -1,7 +1,7 @@
 ---
 title: Hệ có khối lượng thay đổi
 source: content/M1-mechanics/05-momentum/04-changing-mass.md
-source_hash: "b7f4ce72"
+source_hash: "0a78828c"
 translator: agent:m1ch05
 reviewed_by: ""
 ---

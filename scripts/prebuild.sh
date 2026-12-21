@@ -19,7 +19,9 @@
 #   PHB_BOOK_DIR      the book store (default $XDG_CACHE_HOME/phb/books); give the store that the release reads
 #   HANDBOOK_GIT      the URL of the handbook (default https://github.com/tamnd/physics3-handbook)
 #
-# Only one prebuild runs at a time in a work folder. The exit code is 0 when all the books were built.
+# After the builds, `phb release --stage check` runs the checks of the release and stores them (phb 0.1.4 and later).
+# Only one prebuild runs at a time in a work folder. The exit code is 0 when all the books were built and the checks
+# give no fault that stops a release.
 set -euo pipefail
 
 ref=main
@@ -100,5 +102,16 @@ for lang in $langs; do
     rc=1
   fi
 done
+# The checks of the release (phb 0.1.4 and later): English and each active language, stored by the commit, so that
+# the release of this commit with this phb and this store checks nothing again.
+if [ "$rc" -eq 0 ]; then
+  t0=$(date +%s)
+  if phb release "v${version#v}" --root "$hb" --volume all --stage check >>"$log" 2>&1; then
+    echo "prebuild: the checks of the release are stored in $(($(date +%s) - t0)) s"
+  else
+    echo "prebuild: the checks of the release give faults or failed; see $log" >&2
+    rc=1
+  fi
+fi
 echo "prebuild: $(($(date +%s) - start)) s in all"
 exit $rc

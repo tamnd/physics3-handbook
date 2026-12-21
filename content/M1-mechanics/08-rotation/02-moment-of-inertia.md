@@ -50,7 +50,6 @@ $$ I = \int r^2\,\mathrm{d}m . $$ {#eq:moment-of-inertia-integral}
 To find the integral, we choose pieces in which all the mass is at the same distance from the axis, or nearly so. For a uniform body, the mass of a piece is the density times its length, area or volume. The symmetry of the body then tells us how to cut it.
 
 **A thin rod about its centre.** A [uniform rod]{.idx key="moment of inertia!of a thin rod"} has the mass $M$ and the length $L$, and the axis passes through its centre at right angles to the rod. Put the $x$ axis along the rod, with $x = 0$ at the centre, as in @fig:i-rod-strips. A piece of length $\mathrm{d}x$ has the mass $\mathrm{d}m = (M/L)\,\mathrm{d}x$, and it is at the distance $|x|$ from the axis. So
-<!-- phb:allow U004 the limits of the integral are lengths, not exponents -->
 $$ I = \int_{-L/2}^{L/2} x^2\,\frac{M}{L}\,\mathrm{d}x = \frac{M}{L}\left[\frac{x^3}{3}\right]_{-L/2}^{L/2} = \frac{1}{12}ML^2 . $$ {#eq:i-rod-centre}
 
 ::: figure fig:i-rod-strips {fig=m1-08-i-rod-strips width=0.8}

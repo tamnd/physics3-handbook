@@ -1,7 +1,7 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "2300bb38"
+source_hash: "4b0462c1"
 translator: agent
 reviewed_by: ""
 ---

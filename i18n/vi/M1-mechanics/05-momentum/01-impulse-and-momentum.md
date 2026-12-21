@@ -1,7 +1,7 @@
 ---
 title: Xung lượng và động lượng
 source: content/M1-mechanics/05-momentum/01-impulse-and-momentum.md
-source_hash: "24438163"
+source_hash: "4cb6b4b0"
 translator: agent:m1ch05
 reviewed_by: ""
 ---

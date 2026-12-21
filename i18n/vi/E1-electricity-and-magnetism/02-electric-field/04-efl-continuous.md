@@ -1,7 +1,7 @@
 ---
 title: Điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/02-electric-field/04-efl-continuous.md
-source_hash: "b8897ddf"
+source_hash: "7f99b4e7"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

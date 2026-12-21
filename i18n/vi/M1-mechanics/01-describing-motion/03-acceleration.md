@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "2f9325db"
+source_hash: "00a76bd3"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

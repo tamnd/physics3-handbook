@@ -93,7 +93,6 @@ Một nhóm sóng lừng có chu kì $T = \qty{10}{s}$ đi qua vùng nước sâ
 *Ước lượng.* Như ở @sec:dsp-phase-group, $\omega = 2\pi/T = \qty{0.628}{rad/s}$, $k_0 = \omega^2/g = \qty{0.04024}{rad/m}$ và $v_\mathrm{g} = \omega/(2k_0) = \qty{7.81}{m/s}$. Dải số sóng là $k_0 \pm 2/w_0 = k_0 \pm \qty{0.0020}{rad/m}$. Với $v_\mathrm{g} = \tfrac{1}{2}\sqrt{g/k}$, vận tốc nhóm ở hai mép của dải là \qty{8.01}{m/s} và \qty{7.62}{m/s}, chênh nhau \qty{0.39}{m/s}. Với tốc độ đó, hai phần của nhóm sóng tách xa nhau một đoạn $w_0$ trong khoảng $\qty{1000}{m}/(\qty{0.39}{m/s}) \approx \qty{2600}{s}$. Vậy độ rộng sẽ thay đổi sau một hoặc hai giờ.
 
 *Lời giải.* (a) Từ $\omega = \sqrt{gk}$, $\mathrm{d}\omega/\mathrm{d}k = \tfrac{1}{2}g^{1/2}k^{-1/2}$ và $\omega'' = -\tfrac{1}{4}g^{1/2}k^{-3/2}$. Tại $k_0$,
-<!-- phb:allow N001 phb does not read |omega''|; the chain is checked by hand: 97.0 m^2/s and 5160 s -->
 $$ |\omega''| = \frac{1}{4}\sqrt{g}\,k_0^{-3/2} = \qty{97.0}{m^2/s}, \qquad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|} = \frac{(\qty{1000}{m})^2}{2 \times \qty{97.0}{m^2/s}} = \qty{5160}{s} = \qty{1.43}{h}. $$
 (b) Độ rộng tăng gấp đôi tại $t = \sqrt{3}\,t_\mathrm{s} = \qty{2.48}{h}$. Trong thời gian đó nhóm sóng đi được $v_\mathrm{g}t = \qty{7.81}{m/s} \times \qty{8930}{s} = \qty{69.7}{km}$.
 

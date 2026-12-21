@@ -1,7 +1,7 @@
 ---
 title: Sóng lừng và vệt sóng sau tàu
 source: content/M2-oscillations-and-waves/10-dispersion/05-dsp-swell-wake.md
-source_hash: "993b6c21"
+source_hash: "b9344cab"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -38,7 +38,6 @@ Một cơn bão cách bờ biển $D = \qty{3000}{km}$ tạo ra sóng của mọ
 *Ước lượng.* Theo quy tắc ở trên, với $\qty{20}{s}$ thì $v_\mathrm{g} \approx \qty{16}{m/s}$, khoảng $\qty{58}{km/h}$. Như vậy mất $3000/58 \approx 52$ giờ, khoảng hai ngày.
 
 *Lời giải.* Theo @eq:dsp-swell-vg,
-<!-- phb:allow N002 the period in brackets is the argument of v_g, not a factor -->
 $$ v_\mathrm{g}(\qty{20}{s}) = \frac{gT}{4\pi} = \qty{15.61}{m/s}, \qquad v_\mathrm{g}(\qty{14}{s}) = \qty{10.93}{m/s}. $$
 Theo @eq:dsp-swell-arrival, thời gian truyền là
 $$ t_{20} = \frac{\qty{3.0e6}{m}}{\qty{15.61}{m/s}} = \qty{1.922e5}{s} = \qty{53.4}{h}, \qquad t_{14} = \frac{\qty{3.0e6}{m}}{\qty{10.93}{m/s}} = \qty{2.745e5}{s} = \qty{76.2}{h}. $$
@@ -103,13 +102,10 @@ Các sóng ngay sau thuyền, với $\theta = 0$, có $v_\mathrm{p} = U$; theo @
 Năng lượng của mỗi sóng chạy với $v_\mathrm{g} = v_\mathrm{p}/2$, theo @eq:dsp-deep-group. Vì thế sóng chỉ lấp đầy một hình nêm phía sau thuyền, và @fig:dsp-kelvin-construction tìm ra góc của hình nêm đó.
 
 ::: derivation der:dsp-kelvin-angle (Nửa góc của vệt sóng Kelvin)
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 Giả sử thuyền ở điểm $O$ tại thời điểm $0$ và ở $B$ tại thời điểm $t$, nên $OB = Ut$. Xét sóng phát ra tại $O$ có đỉnh chuyển động theo góc $\theta$ so với đường đi.
 
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Bước 1: đỉnh sóng ở đâu.* Theo @eq:dsp-kelvin-pace, đỉnh sóng đi được $v_\mathrm{p}t = Ut\cos\theta$ từ $O$, tới điểm $P$ với $OP = OB\cos\theta$. Vậy góc $OPB$ là góc vuông, và $P$ nằm trên đường tròn đường kính $OB$. Đường đỉnh sóng, vuông góc với $OP$, đi qua $B$: đỉnh sóng vẫn gắn với thuyền.
 
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 *Bước 2: năng lượng ở đâu.* Năng lượng chạy với $v_\mathrm{g} = v_\mathrm{p}/2$, nên nó mới chỉ tới điểm $E$ ở giữa $O$ và $P$, với $OE = \tfrac12 Ut\cos\theta$. Khi $\theta$ thay đổi, $E$ chạy trên đường tròn có đường kính từ $O$ tới trung điểm của $OB$: một đường tròn bán kính $Ut/4$ có tâm ở sau $B$ một khoảng $3Ut/4$.
 
 *Bước 3: mép của vệt sóng.* Sóng phát ra tại mọi điểm trước đó cũng xử sự như vậy, với mọi đường tròn tỉ lệ với khoảng cách tính ngược từ $B$. Vậy năng lượng lấp đầy hình nón đỉnh $B$ tiếp xúc với tất cả các đường tròn nhỏ. [Nửa góc]{.idx key="vệt sóng Kelvin!nửa góc"} $\theta_\mathrm{K}$ của nó thoả mãn
@@ -117,7 +113,6 @@ $$ \sin\theta_\mathrm{K} = \frac{Ut/4}{3Ut/4} = \frac{1}{3}, \qquad \theta_\math
 :::
 
 ::: lean der:dsp-kelvin-angle
-<!-- phb:allow U002 O, B, P and E are points, and OB is a segment -->
 Lean kiểm tra kết quả của các Bước 2 và 3 trong toạ độ. Nó đặt $B$ ở gốc và $O$ ở $(-D, 0)$, với $D = Ut > 0$, và năng lượng của sóng $\theta$ ở điểm $E = O + \tfrac12 D\cos\theta\,(\cos\theta, \sin\theta)$ của Bước 2. Với mọi $\theta$, nó chỉ ra $3\lvert E_y\rvert \le \lvert BE\rvert$, nên đường từ $B$ tới $E$ hợp với đường đi một góc không quá $\arcsin(1/3)$. Nó cũng chỉ ra rằng có một $\theta$ cho dấu bằng. Bước 1 và $v_\mathrm{g} = v_\mathrm{p}/2$ là giả thiết trong Lean: chúng cho điểm $E$.
 :::
 
