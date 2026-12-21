@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "00a76bd3"
+source_hash: "70cfad43"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Vị trí, vận tốc và gia tốc của xe trong @ex:cart. Đường nét đ�
 
 ## Gia tốc từ số liệu {#sec:acceleration-from-data}
 
-Từ các vận tốc của Bolt trên @fig:bolt-velocity, ta có thể tính gia tốc của anh. Gán mỗi vận tốc trung bình cho thời điểm giữa của khoảng thời gian tương ứng, rồi lấy độ biến thiên vận tốc giữa hai khoảng liền nhau chia cho độ biến thiên của các thời điểm giữa. Hai khoảng đầu tiên cho $\bar a = (\qty{10.00}{m/s} - \qty{5.77}{m/s}) / (\qty{2.23}{s} - \qty{0.87}{s}) = \qty{3.1}{m/s^2}$.
+Từ các vận tốc của Bolt trên @fig:bolt-velocity, ta có thể tính gia tốc của anh. Gán mỗi vận tốc trung bình cho thời điểm giữa của khoảng thời gian tương ứng, tính từ lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng, rồi lấy độ biến thiên vận tốc giữa hai khoảng liền nhau chia cho độ biến thiên của các thời điểm giữa. Hai khoảng đầu tiên cho $\bar a = (\qty{10.00}{m/s} - \qty{5.77}{m/s}) / (\qty{2.23}{s} - \qty{0.87}{s}) = \qty{3.1}{m/s^2}$.
 
 Lúc xuất phát, gia tốc lớn hơn. Bolt xuất phát từ trạng thái nghỉ. Lấy vận tốc trung bình của anh trên \qty{10}{m} đầu, \qty{5.77}{m/s}, làm vận tốc tại thời điểm giữa, \qty{0.87}{s} sau khi anh rời bàn đạp. Khi đó gia tốc trung bình của anh trong \qty{0.87}{s} đầu vào khoảng $(\qty{5.77}{m/s}) / (\qty{0.87}{s}) = \qty{6.6}{m/s^2}$. @fig:bolt-acceleration cho cả chín giá trị.
 

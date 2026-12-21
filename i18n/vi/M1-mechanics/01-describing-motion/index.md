@@ -1,7 +1,7 @@
 ---
 title: Mô tả chuyển động
 source: content/M1-mechanics/01-describing-motion/index.md
-source_hash: "775428d7"
+source_hash: "1e613ef6"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một quả bóng rơi từ trạng thái nghỉ, và một đèn chớp lóe s�
 
 Bạn làm rơi điện thoại từ mặt bàn. Khoảng nửa giây sau nó chạm sàn. Ở mỗi thời điểm trong nửa giây đó, điện thoại ở đâu, và nó chuyển động nhanh đến mức nào? Mắt bạn không trả lời được. Một máy ảnh và một đèn chớp trả lời được một phần. Trên @fig:opening-strobe, đèn chớp sau mỗi \qty{0.05}{s}, và mỗi lần chớp ghi lại một vị trí của quả bóng tại một thời điểm. Giữa hai lần chớp, hình không cho bạn biết gì.
 
-Hãy nhìn các khoảng cách giữa các ảnh. Chúng là \qty{1.2}{cm}, \qty{3.7}{cm}, \qty{6.1}{cm}, \qty{8.6}{cm}, và cứ thế. Mỗi khoảng dài hơn khoảng trước nó \qty{2.45}{cm}. Một quy luật đều đặn như vậy cần được giải thích, và chương này giải thích nó. Quả bóng không chuyển động đều. Độ nhanh của nó tăng thêm một lượng như nhau trong mỗi khoảng giữa hai lần chớp. Để nói điều này bằng con số, bạn cần ba đại lượng: vị trí, vận tốc và gia tốc. Bạn cũng cần công cụ toán học nối chúng với nhau, đó là đạo hàm và tích phân.
+Hãy nhìn các khoảng cách giữa các ảnh. Chúng là \qty{1.2}{cm}, \qty{3.7}{cm}, \qty{6.1}{cm}, \qty{8.6}{cm}, và cứ thế. Mỗi khoảng dài hơn khoảng trước nó \qty{2.4}{cm} hoặc \qty{2.5}{cm}, tức \qty{2.45}{cm} nếu giữ thêm một chữ số. Một quy luật đều đặn như vậy cần được giải thích, và chương này giải thích nó. Quả bóng không chuyển động đều. Độ nhanh của nó tăng thêm một lượng như nhau trong mỗi khoảng giữa hai lần chớp. Để nói điều này bằng con số, bạn cần ba đại lượng: vị trí, vận tốc và gia tốc. Bạn cũng cần công cụ toán học nối chúng với nhau, đó là đạo hàm và tích phân.
 
 Chương này xuất phát từ các số liệu ghi lại những chuyển động thật: thời gian chạy từng đoạn của một vận động viên chạy ngắn, các lần chớp sáng trên một quả bóng rơi, và các mẫu đo của cảm biến trong điện thoại. Từ một danh sách vị trí và thời điểm, bạn tính vận tốc và gia tốc. Từ gia tốc, bạn tính ra chuyển động. Cuối chương, bạn đo gia tốc của một quả bóng rơi bằng điện thoại, và nêu kết quả cùng với độ bất định của nó.
 
