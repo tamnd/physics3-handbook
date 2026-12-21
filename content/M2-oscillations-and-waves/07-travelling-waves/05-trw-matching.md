@@ -38,6 +38,10 @@ Now add the echoes in the first string. The first echo comes from the first join
 $$ r - r(1 - r^2)\left(1 + r^2 + r^4 + \dots\right) = r - r(1 - r^2)\,\frac{1}{1 - r^2} = 0 . $$
 :::
 
+::: lean der:trw-quarter
+Lean checks this derivation for $Z_1 > 0$, $Z_3 > 0$ and $Z_2 = \sqrt{Z_1 Z_3}$. It shows that the two joins have the same coefficient $r$. For $k_2 d = \pi/2$, with $k_2 = 2\pi/\lambda_2$, it shows that the trip across the layer and back turns $\cos\theta$ into $-\cos\theta$. For $|r| < 1$, it shows with the geometric series of Mathlib that the sum of the echoes is $0$.
+:::
+
 So a layer with
 $$ Z_2 = \sqrt{Z_1 Z_3} , \qquad d = \frac{\lambda_2}{4} $$ {#eq:trw-quarter}
 reflects nothing at that frequency. The echoes cancel, so all the energy goes on into the third string.

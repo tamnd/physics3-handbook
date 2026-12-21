@@ -1,7 +1,7 @@
 ---
 title: Lực kéo về tuyến tính
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/01-sho-restoring-force.md
-source_hash: "ea89810c"
+source_hash: "43cda284"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -36,6 +36,10 @@ $$ m\ddot{y} = -ky - mg . $$
 Vật có thể đứng yên ở nơi vế phải bằng không, tại $y_\text{eq} = -mg/k$. Khi đó lò xo bị giãn một đoạn $\Delta = mg/k$. Bây giờ hãy đo vị trí từ điểm cân bằng này: $x = y - y_\text{eq}$, nên $y = x - mg/k$ và $\ddot{y} = \ddot{x}$. Khi đó
 $$ m\ddot{x} = -k\left(x - \frac{mg}{k}\right) - mg = -kx . $$
 Đây lại là @eq:oscillator. Trọng lực dời vị trí cân bằng xuống một đoạn $\Delta$, nhưng nó không làm thay đổi phương trình chuyển động quanh vị trí đó.
+:::
+
+::: lean der:sho-hanging
+Lean kiểm tra phép suy ra này cho mọi chuyển động trên một đường thẳng tuân theo định luật 2 với lực $-ky - mg$, với $k \ne 0$ và mọi $m$ và $g$ thực. Nó chỉ ra rằng lực bằng không tại $y_\text{eq} = -mg/k$. Nó cũng chỉ ra rằng chuyển động có vị trí $x = y + mg/k$, với cùng vận tốc và gia tốc, tuân theo định luật 2 với lực $-kx$.
 :::
 
 Độ giãn khi cân bằng cho biết chu kì mà không cần đồng hồ. Từ $\Delta = mg/k$ ta có $k/m = g/\Delta$, nên

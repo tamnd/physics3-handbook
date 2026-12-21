@@ -34,6 +34,10 @@ $$ m\ddot{x} = -k\left(x - \frac{mg}{k}\right) - mg = -kx . $$
 This is @eq:oscillator again. Gravity moves the position of rest down by $\Delta$, but it does not change the equation of motion about that position.
 :::
 
+::: lean der:sho-hanging
+Lean checks this derivation for any motion on a line that obeys the second law with the force $-ky - mg$, for $k \ne 0$ and any real $m$ and $g$. It shows that the force is zero at $y_\text{eq} = -mg/k$. It also shows that the motion with the position $x = y + mg/k$, and with the same velocity and acceleration, obeys the second law with the force $-kx$.
+:::
+
 The stretch at rest gives the period with no clock. From $\Delta = mg/k$ we get $k/m = g/\Delta$, so
 $$ \omega_0 = \sqrt{\frac{g}{\Delta}} , \qquad T = 2\pi\sqrt{\frac{\Delta}{g}} . $$ {#eq:sho-sag}
 A body that stretches its spring by \qty{25}{cm} bobs with the period \qty{1.0}{s}. A stiff spring that stretches by \qty{1}{mm} under the same body bobs 16 times faster.

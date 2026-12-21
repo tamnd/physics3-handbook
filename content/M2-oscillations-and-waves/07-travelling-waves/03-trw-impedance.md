@@ -18,6 +18,10 @@ $$ F = -F_\mathrm{T}\,\frac{\partial y}{\partial x}\bigg|_{x = 0} . $$
 The ring moves with the string, so $w = \partial y/\partial t$ at $x = 0$. For a wave that moves to the right, $\partial y/\partial x = -(1/v)\,\partial y/\partial t$. So $F = (F_\mathrm{T}/v)\,w$.
 :::
 
+::: lean der:trw-impedance
+Lean checks this derivation for $\mu > 0$, $v > 0$ and $F_\mathrm{T} = \mu v^2$. For a wave $y = f(x - vt)$ with a differentiable $f$, it shows that $-F_\mathrm{T}\,\partial y/\partial x = (F_\mathrm{T}/v)\,\partial y/\partial t$ at each point and time. It also shows @eq:trw-z.
+:::
+
 The force of the hand is proportional to the velocity of the ring, at each instant and for any shape of the wave:
 $$ F = Z w . $$ {#eq:trw-impedance}
 

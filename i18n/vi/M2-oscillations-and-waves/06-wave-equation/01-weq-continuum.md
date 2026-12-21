@@ -1,7 +1,7 @@
 ---
 title: Từ chuỗi hạt đến sợi dây
 source: content/M2-oscillations-and-waves/06-wave-equation/01-weq-continuum.md
-source_hash: "8c74eb62"
+source_hash: "cdf78c90"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -48,6 +48,10 @@ $$ \frac{m}{a}\,\frac{\partial^2 y}{\partial t^2} = \kappa a\,\left(\frac{\parti
 Trong giới hạn liên tục, $m/a = \mu$ và $\kappa a$ giữ cố định, và các số hạng chứa $a^2$ và bậc cao hơn tiến tới không. Phần còn lại là
 $$ \mu\,\frac{\partial^2 y}{\partial t^2} = \kappa a\,\frac{\partial^2 y}{\partial x^2} . $$
 Chia cho $\mu$, và đặt $v^2 = \kappa a/\mu = \kappa a^2/m$.
+:::
+
+::: lean der:weq-continuum
+Lean kiểm tra giới hạn trong phép suy ra này cho một hàm $y$ của $x$ có đạo hàm $y'$ tại mọi điểm, trong đó $y'$ có đạo hàm $y''$ tại $x$. Nó chỉ ra rằng $(y(x + a) - 2y(x) + y(x - a))/a^2$ tiến tới $y''(x)$ khi $a$ tiến tới $0$. Đây là giới hạn mà phép suy ra lấy từ @eq:weq-second-difference. Lean dùng quy tắc l'Hôpital của Mathlib, và không cần đạo hàm bậc bốn. Chuỗi hạt và bước chuyển sang $\mu$ và $\kappa a$ không có trong Lean.
 :::
 
 ::: definition def:weq-wave-equation (Phương trình sóng)

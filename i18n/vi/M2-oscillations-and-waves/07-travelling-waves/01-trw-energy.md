@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của một sóng
 source: content/M2-oscillations-and-waves/07-travelling-waves/01-trw-energy.md
-source_hash: "b7f5d0b1"
+source_hash: "1aaacf84"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ Thế năng thì khó thấy hơn. Một sợi dây đứng yên thì thẳng. M
 Khi đứng yên, đoạn dây phủ khoảng $\mathrm{d}x$. Trong sóng, hai đầu của nó chênh nhau về độ cao một lượng $\mathrm{d}y = (\partial y/\partial x)\,\mathrm{d}x$, nên chiều dài của nó là (@fig:trw-stretch-piece)
 $$ \mathrm{d}s = \sqrt{\mathrm{d}x^2 + \mathrm{d}y^2} = \mathrm{d}x\,\sqrt{1 + \left(\frac{\partial y}{\partial x}\right)^2} \approx \mathrm{d}x\left(1 + \frac12\left(\frac{\partial y}{\partial x}\right)^2\right) . $$
 Bước cuối dùng $\sqrt{1 + \varepsilon} \approx 1 + \varepsilon/2$ với $\varepsilon$ nhỏ. Vậy đoạn dây dài thêm $\mathrm{d}s - \mathrm{d}x = \tfrac12(\partial y/\partial x)^2\,\mathrm{d}x$. Sợi dây lí tưởng giữ nguyên lực căng $F_\mathrm{T}$ khi nó dãn ra, nên công cần để kéo dãn đoạn dây là $F_\mathrm{T}$ nhân với phần dài thêm này. Công này là thế năng của đoạn dây.
+:::
+
+::: lean der:trw-energy
+Lean kiểm tra phép suy ra này với $\varepsilon \ge 0$. Nó chỉ ra rằng $\sqrt{1 + \varepsilon} \le 1 + \varepsilon/2$, và sai số $1 + \varepsilon/2 - \sqrt{1 + \varepsilon}$ không vượt quá $\varepsilon^2/8$. Với mọi $F_\mathrm{T}$, $\partial y/\partial x$ và $\mathrm{d}x$, nó chỉ ra rằng $F_\mathrm{T}$ nhân với phần dài thêm bằng $\tfrac12 F_\mathrm{T}(\partial y/\partial x)^2\,\mathrm{d}x$. Với một sóng $y = f(x - vt)$ có $f$ khả vi, nó cũng chỉ ra rằng $\tfrac12\mu(\partial y/\partial t)^2 = \tfrac12\mu v^2(\partial y/\partial x)^2$, nên @eq:trw-uk và @eq:trw-uu bằng nhau khi $F_\mathrm{T} = \mu v^2$.
 :::
 
 ::: figure fig:trw-stretch-piece {fig=m2-07-stretch-piece width=0.45}
