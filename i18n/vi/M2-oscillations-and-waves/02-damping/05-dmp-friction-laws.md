@@ -15,23 +15,23 @@ Lực cản $-b\dot{x}$ của @sec:dmp-equation lấy đi cùng một tỉ lệ 
 ::: derivation der:dmp-coulomb (Sự tắt dần khi có ma sát khô)
 Cho vật bắt đầu đứng yên ở $x = A_0$, bên phải vị trí cân bằng, với $kA_0 > F_\mathrm{f}$. Vật chuyển động sang trái, nên lực ma sát hướng sang phải, và định luật II Newton có dạng
 $$ m\ddot{x} = -kx + F_\mathrm{f} = -k\,(x - x_\mathrm{f}) , \qquad x_\mathrm{f} = \frac{F_\mathrm{f}}{k} . $$ {#eq:dmp-coulomb-force}
-Đây là phương trình của Chương 1 với tâm dời đến $x = x_\mathrm{f}$. Vật thực hiện nửa lần dao động của dao động tử Chương 1 quanh điểm đó, với cùng $\omega_0 = \sqrt{k/m}$. Nó bắt đầu ở bên phải tâm một đoạn $A_0 - x_\mathrm{f}$, nên nó dừng ở bên trái tâm một đoạn $A_0 - x_\mathrm{f}$, tại $x = -(A_0 - 2x_\mathrm{f})$, sau thời gian $\pi/\omega_0$. Trên đường về, lực ma sát hướng sang trái, và tâm dời đến $-x_\mathrm{f}$. Mỗi nửa lần dao động là nửa chu kì của dao động tử tự do quanh tâm $+x_\mathrm{f}$ hoặc $-x_\mathrm{f}$, và mỗi nửa lần làm điểm quay đầu nhỏ đi cùng một lượng:
+Đây là phương trình của Chương 1 với tâm dời đến $x = x_\mathrm{f}$. Vật thực hiện nửa lần dao động của dao động tử Chương 1 quanh điểm đó, với cùng $\omega_0 = \sqrt{k/m}$. Nó bắt đầu ở bên phải tâm một đoạn $A_0 - x_\mathrm{f}$, nên nó dừng ở bên trái tâm một đoạn $A_0 - x_\mathrm{f}$, tại $x = -(A_0 - 2x_\mathrm{f})$, sau thời gian $\pi/\omega_0$. Trên đường về, lực ma sát hướng sang trái, và tâm dời đến $-x_\mathrm{f}$. Mỗi nửa lần dao động là nửa chu kì của dao động tử tự do quanh tâm $+x_\mathrm{f}$ hoặc $-x_\mathrm{f}$, và mỗi nửa lần làm điểm quay lui nhỏ đi cùng một lượng:
 $$ A_{n+1} = A_n - 2x_\mathrm{f} = A_n - \frac{2F_\mathrm{f}}{k} . $$ {#eq:dmp-coulomb-step}
 Năng lượng cho cùng kết quả. Trong nửa lần dao động, vật trượt quãng đường $A_n + A_{n+1}$, và lực ma sát lấy đi công $F_\mathrm{f}(A_n + A_{n+1})$. Công đó bằng phần năng lượng mất đi của lò xo, $\tfrac12 k(A_n^2 - A_{n+1}^2) = \tfrac12 k(A_n - A_{n+1})(A_n + A_{n+1})$. Chia hai vế cho $A_n + A_{n+1}$, ta được @eq:dmp-coulomb-step.
 :::
 
-Từ @eq:dmp-coulomb-step suy ra ba điều, và mỗi điều khác với lực cản bậc nhất [@marchewka2004]. Thứ nhất, biên độ giảm cùng một lượng sau mỗi nửa lần dao động, chứ không phải cùng một tỉ lệ. Đường bao của nó là một đường thẳng, giảm $4x_\mathrm{f}$ sau mỗi chu kì. Thứ hai, mỗi nửa lần dao động kéo dài đúng $\pi/\omega_0$, nên ma sát khô hoàn toàn không làm thay đổi chu kì. Thứ ba, chuyển động dừng lại sau một số hữu hạn lần dao động. Khi một điểm quay đầu rơi vào khoảng cách nhỏ hơn $x_\mathrm{f}$ tính từ vị trí cân bằng, lò xo kéo bằng một lực nhỏ hơn $F_\mathrm{f}$, và vật đứng yên ở đó. Dải $-x_\mathrm{f} \le x \le x_\mathrm{f}$ là **vùng chết**. Vật dừng lại trong vùng này, nhưng hiếm khi dừng đúng ở $x = 0$.
+Từ @eq:dmp-coulomb-step suy ra ba điều, và mỗi điều khác với lực cản bậc nhất [@marchewka2004]. Thứ nhất, biên độ giảm cùng một lượng sau mỗi nửa lần dao động, chứ không phải cùng một tỉ lệ. Đường bao của nó là một đường thẳng, giảm $4x_\mathrm{f}$ sau mỗi chu kì. Thứ hai, mỗi nửa lần dao động kéo dài đúng $\pi/\omega_0$, nên ma sát khô hoàn toàn không làm thay đổi chu kì. Thứ ba, chuyển động dừng lại sau một số hữu hạn lần dao động. Khi một điểm quay lui rơi vào khoảng cách nhỏ hơn $x_\mathrm{f}$ tính từ vị trí cân bằng, lò xo kéo bằng một lực nhỏ hơn $F_\mathrm{f}$, và vật đứng yên ở đó. Dải $-x_\mathrm{f} \le x \le x_\mathrm{f}$ là **vùng chết**. Vật dừng lại trong vùng này, nhưng hiếm khi dừng đúng ở $x = 0$.
 
 ::: example ex:dmp-coulomb-block (Một vật dừng lại)
 Một vật $\qty{0.50}{kg}$ gắn vào một lò xo có $k = \qty{20}{N/m}$ trượt trên một mặt bàn với $\mu_k = 0{,}020$. Nó được thả không vận tốc đầu ở $\qty{10}{cm}$. Nó dừng ở đâu, và khi nào?
 
-*Lời giải.* Lực ma sát là $F_\mathrm{f} = \mu_k mg = 0{,}020 \times \qty{0.50}{kg} \times \const{g} = \qty{0.098}{N}$, nên $x_\mathrm{f} = F_\mathrm{f}/k = \qty{0.49}{cm}$. Mỗi nửa lần dao động lấy đi \qty{0.98}{cm} của điểm quay đầu: 10,00, 9,02, 8,04 cm, và cứ thế, lần lượt ở hai bên. Điểm quay đầu thứ chín cách vị trí cân bằng \qty{1.17}{cm}, ở ngoài vùng chết, nên vật tiếp tục chuyển động. Điểm thứ mười cách vị trí cân bằng \qty{0.19}{cm}, ở trong vùng chết, và vật dừng ở đó. Mười nửa lần dao động kéo dài $5T$, với $T = 2\pi\sqrt{m/k} = \qty{0.99}{s}$ khi $m = \qty{0.50}{kg}$ và $k = \qty{20}{N/m}$, nên nó dừng sau \qty{5.0}{s}.
+*Lời giải.* Lực ma sát là $F_\mathrm{f} = \mu_k mg = 0{,}020 \times \qty{0.50}{kg} \times \const{g} = \qty{0.098}{N}$, nên $x_\mathrm{f} = F_\mathrm{f}/k = \qty{0.49}{cm}$. Mỗi nửa lần dao động lấy đi \qty{0.98}{cm} của điểm quay lui: 10,00, 9,02, 8,04 cm, và cứ thế, lần lượt ở hai bên. Điểm quay lui thứ chín cách vị trí cân bằng \qty{1.17}{cm}, ở ngoài vùng chết, nên vật tiếp tục chuyển động. Điểm thứ mười cách vị trí cân bằng \qty{0.19}{cm}, ở trong vùng chết, và vật dừng ở đó. Mười nửa lần dao động kéo dài $5T$, với $T = 2\pi\sqrt{m/k} = \qty{0.99}{s}$ khi $m = \qty{0.50}{kg}$ và $k = \qty{20}{N/m}$, nên nó dừng sau \qty{5.0}{s}.
 
 *Kiểm tra.* Một vật chịu lực cản bậc nhất sẽ không bao giờ dừng, và những lần dao động cuối của nó nhỏ đến mức không nhìn thấy. Ở đây chuyển động kết thúc vào một thời điểm xác định, cách vị trí cân bằng \qty{2}{mm}, như @fig:dmp-coulomb cho thấy.
 :::
 
 ::: figure fig:dmp-coulomb {fig=m2-02-coulomb width=1}
-Vật của @ex:dmp-coulomb-block. (a) Vị trí theo thời gian. Các điểm quay đầu nằm trên hai đường thẳng, và chuyển động dừng lại sau mười nửa lần dao động, cách vị trí cân bằng \qty{0.19}{cm}. Dải tô màu là vùng chết, $|x| \le x_\mathrm{f} = \qty{0.49}{cm}$. (b) Cùng chuyển động đó trong mặt phẳng $x$ và $v/\omega_0$. Mỗi nửa lần dao động là một nửa đường tròn quanh $+x_\mathrm{f}$ hoặc $-x_\mathrm{f}$.
+Vật của @ex:dmp-coulomb-block. (a) Vị trí theo thời gian. Các điểm quay lui nằm trên hai đường thẳng, và chuyển động dừng lại sau mười nửa lần dao động, cách vị trí cân bằng \qty{0.19}{cm}. Dải tô màu là vùng chết, $|x| \le x_\mathrm{f} = \qty{0.49}{cm}$. (b) Cùng chuyển động đó trong mặt phẳng $x$ và $v/\omega_0$. Mỗi nửa lần dao động là một nửa đường tròn quanh $+x_\mathrm{f}$ hoặc $-x_\mathrm{f}$.
 :::
 
 ## Lực cản bậc hai
@@ -72,15 +72,15 @@ Cùng một dao động tử, $T = \qty{1}{s}$, được thả không vận tố
 :::
 
 ::: figure fig:dmp-friction-tests {fig=m2-02-friction-tests width=1}
-Các điểm quay đầu của @fig:dmp-friction-kinds, mỗi nửa lần dao động một chấm, vẽ theo thời gian bằng ba cách. (a) $A/x_0$ thẳng với ma sát khô. (b) $\ln(A/x_0)$ thẳng với lực cản bậc nhất. (c) $x_0/A$ thẳng với lực cản bậc hai. Trong mỗi hình, hai định luật còn lại cong ra khỏi đường thẳng.
+Các điểm quay lui của @fig:dmp-friction-kinds, mỗi nửa lần dao động một chấm, vẽ theo thời gian bằng ba cách. (a) $A/x_0$ thẳng với ma sát khô. (b) $\ln(A/x_0)$ thẳng với lực cản bậc nhất. (c) $x_0/A$ thẳng với lực cản bậc hai. Trong mỗi hình, hai định luật còn lại cong ra khỏi đường thẳng.
 :::
 
 ::: simulation sim:dmp-damped (Một dao động tử tắt dần) {sim=damped}
-Chương trình tích phân phương trình chuyển động bằng [phương pháp Runge-Kutta]{.idx} bậc 4, với 1000 bước trong mỗi chu kì, từ trạng thái nghỉ ở $x_0$. Nó được kiểm tra với các nghiệm chính xác trong ba chế độ của @sec:dmp-regimes. Nó cũng cho lại đúng số chu kì $\sqrt{Q^2 - 1/4}$ mà sau đó biên độ giảm đi $e^{-\pi}$ lần, và các điểm quay đầu khi có ma sát khô, mỗi điểm gần tâm hơn điểm trước $2x_\mathrm{f}$. Bạn chọn $\gamma/\omega_0$, vị trí ban đầu, ma sát khô và lực cản bậc hai, và bạn thấy ba đường bao của mục này.
+Chương trình tích phân phương trình chuyển động bằng [phương pháp Runge-Kutta]{.idx} bậc 4, với 1000 bước trong mỗi chu kì, từ trạng thái nghỉ ở $x_0$. Nó được kiểm tra với các nghiệm chính xác trong ba chế độ của @sec:dmp-regimes. Nó cũng cho lại đúng số chu kì $\sqrt{Q^2 - 1/4}$ mà sau đó biên độ giảm đi $e^{-\pi}$ lần, và các điểm quay lui khi có ma sát khô, mỗi điểm gần tâm hơn điểm trước $2x_\mathrm{f}$. Bạn chọn $\gamma/\omega_0$, vị trí ban đầu, ma sát khô và lực cản bậc hai, và bạn thấy ba đường bao của mục này.
 :::
 
 ::: check chk:dmp-friction-laws
-1. Một vật chịu ma sát khô có các điểm quay đầu 12,0, 10,6 và 9,2 cm. Điểm tiếp theo ở đâu, và $x_\mathrm{f}$ bằng bao nhiêu?
+1. Một vật chịu ma sát khô có các điểm quay lui 12,0, 10,6 và 9,2 cm. Điểm tiếp theo ở đâu, và $x_\mathrm{f}$ bằng bao nhiêu?
 2. Khi có lực cản bậc hai, một lần đưa giảm một nửa biên độ trong \qty{30}{s}. Cần bao lâu để nó giảm còn một phần tư biên độ ban đầu?
 3. Một bản ghi tắt dần cho một đường thẳng khi vẽ $\ln A$ theo $t$, trong một khoảng biên độ rộng 5 lần. Điều đó chỉ đến định luật ma sát nào?
 :::

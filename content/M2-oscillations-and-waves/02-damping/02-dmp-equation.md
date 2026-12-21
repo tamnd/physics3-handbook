@@ -80,7 +80,7 @@ By @eq:dmp-omega-d, $\omega_\mathrm{d} = \omega_0\sqrt{1 - \gamma^2/4\omega_0^2}
 $$ \frac{\omega_\mathrm{d}}{\omega_0} \approx 1 - \frac{\gamma^2}{8\omega_0^2} . $$ {#eq:dmp-shift}
 The change is of second order in $\gamma$, while the decay of the amplitude is of first order.
 
-::: example ex:dmp-frequency-shift (A heavily damped oscillator keeps its period)
+::: example ex:dmp-frequency-shift (An oscillator that decays fast keeps its period)
 An oscillator has $\gamma = \omega_0/5$. By how much is its period longer than with no damping, and how much of its amplitude does it keep in each period?
 
 By @eq:dmp-omega-d, $\omega_\mathrm{d}/\omega_0 = \sqrt{1 - 1/100} = 0.99499$, so the period is longer by the factor $1/0.99499 = 1.00504$, or 0.504 %. @eq:dmp-shift gives $1/200 = 0.5\,\%$. In one period the amplitude is multiplied by

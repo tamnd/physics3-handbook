@@ -1,7 +1,7 @@
 ---
 title: Dao động tử tắt dần
 source: content/M2-oscillations-and-waves/02-damping/02-dmp-equation.md
-source_hash: "dfbdba41"
+source_hash: "c33af2d1"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Một nghiệm phức $\tilde{C}e^{s_+t}$ có phần thực cũng là một nghi
 $$ \operatorname{Re}\left(Ae^{-i\varphi}e^{(-\gamma/2 + i\omega_\mathrm{d})t}\right) = Ae^{-\gamma t/2}\cos(\omega_\mathrm{d}t - \varphi) . $$
 Vậy chuyển động là
 $$ x(t) = Ae^{-\gamma t/2}\cos(\omega_\mathrm{d}t - \varphi) . $$ {#eq:dmp-underdamped}
-Hai hằng số $A$ và $\varphi$ được xác định bởi trạng thái ban đầu, như trong Chương 1. Khối dao động với tần số góc $\omega_\mathrm{d}$, thấp hơn $\omega_0$ một chút, và các dao động của nó co lại bên trong hai đường cong $\pm Ae^{-\gamma t/2}$. Một cặp đường cong chặn một dao động và chạm vào nó gần mỗi điểm quay đầu là **đường bao** của dao động đó. @fig:dmp-underdamped cho thấy chuyển động và đường bao của nó khi $\gamma = \omega_0/8$.
+Hai hằng số $A$ và $\varphi$ được xác định bởi trạng thái ban đầu, như trong Chương 1. Khối dao động với tần số góc $\omega_\mathrm{d}$, thấp hơn $\omega_0$ một chút, và các dao động của nó co lại bên trong hai đường cong $\pm Ae^{-\gamma t/2}$. Một cặp đường cong chặn một dao động và chạm vào nó gần mỗi điểm quay lui là **đường bao** của dao động đó. @fig:dmp-underdamped cho thấy chuyển động và đường bao của nó khi $\gamma = \omega_0/8$.
 
 ::: figure fig:dmp-underdamped {fig=m2-02-underdamped width=1}
 Chuyển động của @eq:dmp-underdamped khi $\gamma = \omega_0/8$, được thả không vận tốc đầu từ $x_0$, trong sáu chu kì. Các đường cong nét đứt $\pm Ae^{-\gamma t/2}$ là đường bao. Thời gian giữa hai cực đại là chu kì $T_\mathrm{d} = 2\pi/\omega_\mathrm{d}$ của chuyển động tắt dần.
@@ -66,7 +66,7 @@ Hai con số mô tả chuyển động. Chu kì là $T_\mathrm{d} = 2\pi/\omega_
 
 Khi thả không vận tốc đầu từ $x_0$, đặt $t = 0$ trong $x$ và trong $\dot{x}$:
 $$ A\cos\varphi = x_0 , \qquad A\left(-\tfrac{\gamma}{2}\cos\varphi + \omega_\mathrm{d}\sin\varphi\right) = 0 , $$
-nên $\tan\varphi = \gamma/(2\omega_\mathrm{d})$ và $A = x_0/\cos\varphi$. Đường bao bắt đầu ở trên $x_0$ một chút, và vận tốc là $\dot{x} = -(\omega_0^2/\omega_\mathrm{d})\,x_0e^{-\gamma t/2}\sin\omega_\mathrm{d}t$. Nó bằng không tại $t = 0, T_\mathrm{d}/2, T_\mathrm{d}, \dots$, nên các điểm quay đầu đến sau mỗi nửa chu kì, như khi không có tắt dần.
+nên $\tan\varphi = \gamma/(2\omega_\mathrm{d})$ và $A = x_0/\cos\varphi$. Đường bao bắt đầu ở trên $x_0$ một chút, và vận tốc là $\dot{x} = -(\omega_0^2/\omega_\mathrm{d})\,x_0e^{-\gamma t/2}\sin\omega_\mathrm{d}t$. Nó bằng không tại $t = 0, T_\mathrm{d}/2, T_\mathrm{d}, \dots$, nên các điểm quay lui đến sau mỗi nửa chu kì, như khi không có tắt dần.
 
 ## Các nghiệm trong mặt phẳng phức
 

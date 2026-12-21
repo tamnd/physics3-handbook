@@ -40,7 +40,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dmp-friction-laws
-1. Các điểm quay đầu giảm $\qty{1.4}{cm}$ sau mỗi nửa lần dao động, nên điểm tiếp theo cách vị trí cân bằng $\qty{7.8}{cm}$, và $x_\mathrm{f} = \qty{1.4}{cm}/2 = \qty{0.7}{cm}$.
+1. Các điểm quay lui giảm $\qty{1.4}{cm}$ sau mỗi nửa lần dao động, nên điểm tiếp theo cách vị trí cân bằng $\qty{7.8}{cm}$, và $x_\mathrm{f} = \qty{1.4}{cm}/2 = \qty{0.7}{cm}$.
 2. Lần giảm một nửa thứ nhất kéo dài $t_1 = \qty{30}{s}$ và lần thứ hai $2t_1 = \qty{60}{s}$, nên biên độ còn một phần tư sau $\qty{90}{s}$.
 3. Lực cản tuyến tính. Trên một khoảng biên độ gấp 5 lần, ma sát khô hoặc lực cản bậc hai sẽ làm đường thẳng cong tới mức nhìn thấy được.
 :::
@@ -126,7 +126,7 @@ Chu kì dài hơn $\omega_0/\omega_\mathrm{d} = 1/\sqrt{1 - 1/4Q^2}$ lần, vì 
 ::: solution exr:dmp-bounce
 (a) Thân xe hạ xuống tới $-0{,}25\,x_0$ tại $t = \qty{0.45}{s}$, nửa chu kì sau khi thả, nên $T_\mathrm{d} = \qty{0.90}{s}$.
 
-(b) Khi bắt đầu từ trạng thái nghỉ, các điểm quay đầu đến sau mỗi nửa chu kì, @sec:dmp-equation, và mỗi điểm bằng $e^{-\gamma T_\mathrm{d}/4}$ lần điểm trước, với dấu ngược lại. Vậy $e^{-\gamma T_\mathrm{d}/4} = 0{,}25$, và
+(b) Khi bắt đầu từ trạng thái nghỉ, các điểm quay lui đến sau mỗi nửa chu kì, @sec:dmp-equation, và mỗi điểm bằng $e^{-\gamma T_\mathrm{d}/4}$ lần điểm trước, với dấu ngược lại. Vậy $e^{-\gamma T_\mathrm{d}/4} = 0{,}25$, và
 $$ \gamma = \frac{4\ln 4}{T_\mathrm{d}} = \frac{5.55}{\qty{0.90}{s}} = \qty{6.2}{1/s} . $$
 Với $\omega_\mathrm{d} = 2\pi/T_\mathrm{d} = \qty{6.98}{rad/s}$, @eq:dmp-omega-d cho $\omega_0 = \sqrt{\omega_\mathrm{d}^2 + \gamma^2/4} = \qty{7.6}{rad/s}$, và $b/b_\mathrm{c} = \gamma/2\omega_0 = 0{,}40$.
 
@@ -190,11 +190,11 @@ Viết $x = C_+e^{s_+t} + C_-e^{s_-t}$. Khi đó $x = 0$ ở chỗ $e^{(s_+ - s_
 :::
 
 ::: solution exr:dmp-coulomb-record
-(a) Các điểm quay đầu đọc từ bản ghi cách vị trí cân bằng 8,0; 6,5; 5,1; 3,6; 2,1 và 0,64 cm. Các hiệu đều gần \qty{1.47}{cm}, như @eq:dmp-coulomb-step dự đoán.
+(a) Các điểm quay lui đọc từ bản ghi cách vị trí cân bằng 8,0; 6,5; 5,1; 3,6; 2,1 và 0,64 cm. Các hiệu đều gần \qty{1.47}{cm}, như @eq:dmp-coulomb-step dự đoán.
 
 (b) Mỗi nửa lần dao động bớt đi $2x_\mathrm{f}$, nên $x_\mathrm{f} = \qty{1.47}{cm}/2 = \qty{0.74}{cm}$. Khi đó $F_\mathrm{f} = kx_\mathrm{f} = \qty{8.0}{N/m} \times \qty{0.0074}{m} = \qty{0.059}{N}$, và $\mu_k = F_\mathrm{f}/mg = \qty{0.059}{N}/(\qty{0.20}{kg} \times \const{g}) = 0{,}030$.
 
-(c) Điểm quay đầu thứ năm cách vị trí cân bằng \qty{0.64}{cm}, ở trong vùng chết $|x| \le \qty{0.74}{cm}$, nên khối dừng lại ở đó. Sau một số lẻ nửa lần dao động, nó ở phía đối diện với chỗ thả. Mỗi nửa lần dao động kéo dài $T/2$, nên nó dừng lúc $t = 2{,}5T = \qty{2.5}{s}$.
+(c) Điểm quay lui thứ năm cách vị trí cân bằng \qty{0.64}{cm}, ở trong vùng chết $|x| \le \qty{0.74}{cm}$, nên khối dừng lại ở đó. Sau một số lẻ nửa lần dao động, nó ở phía đối diện với chỗ thả. Mỗi nửa lần dao động kéo dài $T/2$, nên nó dừng lúc $t = 2{,}5T = \qty{2.5}{s}$.
 
 (d) Ma sát khô không làm thay đổi chu kì, nên $T = 2\pi\sqrt{m/k} = 2\pi\sqrt{\qty{0.20}{kg}/\qty{8.0}{N/m}} = \qty{0.99}{s}$. Trên bản ghi, năm nửa lần dao động kéo dài \qty{2.5}{s}.
 :::
@@ -228,9 +228,9 @@ Viết $x = C_+e^{s_+t} + C_-e^{s_-t}$. Khi đó $x = 0$ ở chỗ $e^{(s_+ - s_
 :::
 
 ::: solution exr:dmp-coulomb-period
-(a) Trong một nửa lần dao động, lực ma sát có hướng không đổi, và @eq:dmp-coulomb-force là phương trình của dao động tử tự do quanh tâm $\pm x_\mathrm{f}$. Khối đi từ trạng thái nghỉ ở một điểm quay đầu tới trạng thái nghỉ ở điểm tiếp theo, tức là nửa chu kì của dao động tử đó, kéo dài $\pi/\omega_0$ với mọi biên độ.
+(a) Trong một nửa lần dao động, lực ma sát có hướng không đổi, và @eq:dmp-coulomb-force là phương trình của dao động tử tự do quanh tâm $\pm x_\mathrm{f}$. Khối đi từ trạng thái nghỉ ở một điểm quay lui tới trạng thái nghỉ ở điểm tiếp theo, tức là nửa chu kì của dao động tử đó, kéo dài $\pi/\omega_0$ với mọi biên độ.
 
-(b) Theo @eq:dmp-coulomb-step, mỗi nửa lần dao động bớt $2F_\mathrm{f}/k$ khỏi điểm quay đầu trong thời gian $\pi/\omega_0$. Do đó các điểm quay đầu ở mỗi phía giảm với tốc độ $(2F_\mathrm{f}/k)/(\pi/\omega_0) = 2F_\mathrm{f}\omega_0/\pi k$, và chúng nằm trên hai đường thẳng có hệ số góc $\mp 2F_\mathrm{f}\omega_0/\pi k$, một ở trên và một ở dưới trục.
+(b) Theo @eq:dmp-coulomb-step, mỗi nửa lần dao động bớt $2F_\mathrm{f}/k$ khỏi điểm quay lui trong thời gian $\pi/\omega_0$. Do đó các điểm quay lui ở mỗi phía giảm với tốc độ $(2F_\mathrm{f}/k)/(\pi/\omega_0) = 2F_\mathrm{f}\omega_0/\pi k$, và chúng nằm trên hai đường thẳng có hệ số góc $\mp 2F_\mathrm{f}\omega_0/\pi k$, một ở trên và một ở dưới trục.
 
 (c) Trong một chu kì, khối trượt khoảng $4A$, và ma sát lấy đi $4F_\mathrm{f}A$. Với $E = \tfrac12 kA^2$ và $x_\mathrm{f} = F_\mathrm{f}/k$, $2\pi E/\Delta E = 2\pi \times \tfrac12 kA^2/(4kx_\mathrm{f}A) = \pi A/4x_\mathrm{f}$. Nó tăng theo biên độ, như @sec:dmp-friction-laws đã tìm ra.
 :::
