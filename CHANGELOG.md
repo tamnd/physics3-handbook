@@ -6,6 +6,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Added
 
+- M2 back matter (en, vi): the milestone check `04-m2-milestone-check.md` (the five modes of the chain of `lab:chn-beaded-string`, the limit to the wave equation and the dispersion relation against the simulated readings, with three questions and their answers) and where to go next `05-m2-where-next.md` (M3, M5, M6, E3, Q1 and E1).
 - F3 chapter 2, "Derivatives and series" (en, vi): eight sections on rates and finite differences, Taylor series, the small parameter, the error of a truncated series, the period of a pendulum at large amplitude and the harmonic approximation near a minimum, with 9 worked examples, 7 checks, the lab `lab:ser-big-swing` on the period of a large swing, 6 misconceptions, 21 exercises with their solutions and a summary. It has 34 figures, `examples/F3/pendperiod` for the period of a pendulum by the arithmetic-geometric mean, with its tests, the F3 quantities of the chapter in `quantities.yaml`, its entries in `notation/registry.yaml`, the homes of small-parameter, leading-order and harmonic-approximation at their sections, the references nima2000, taylor1715, dyson1952, fan2023 and cox1984, the Vietnamese translation of the chapter and its figure labels, and 15 terms of the chapter in the Vietnamese glossary.
 
 ### Changed
