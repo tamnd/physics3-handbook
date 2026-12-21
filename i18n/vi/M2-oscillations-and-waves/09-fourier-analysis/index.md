@@ -1,7 +1,7 @@
 ---
 title: Phân tích Fourier các tín hiệu
 source: content/M2-oscillations-and-waves/09-fourier-analysis/index.md
-source_hash: "18e3c488"
+source_hash: "de3fd26a"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy nói "ah", rồi "ee", rồi "oo", trên cùng một nốt. Độ cao giữ
 
 Chương này xây dựng các công cụ tạo ra một bức hình như vậy. Chương 8 viết hình dạng của một sợi dây thành tổng của các hình dạng của các mode. Ở đây ta viết mọi tín hiệu theo thời gian thành tổng của các dao động $e^{i\omega t}$, mỗi dao động có biên độ và pha riêng. Danh sách các biên độ là phổ của tín hiệu. Một tín hiệu tuần hoàn có phổ gồm các vạch, còn một xung đơn lẻ có phổ trơn. Một tín hiệu mà điện thoại hay máy đo thủy triều ghi lại, từng mẫu một, có phổ mà máy tính tìm được bằng biến đổi Fourier rời rạc. Cùng một công cụ đó đọc được một giọng nói, một tiếng huýt sáo, một dây đàn guitar và một tháng thủy triều.
 
-Kế hoạch của chương như sau. @sec:fou-complex-series viết một tín hiệu tuần hoàn bằng các hàm mũ phức và chia công suất của nó cho các hoạ âm. @sec:fou-transform cho chu kì tăng không giới hạn và tìm biến đổi Fourier của một xung và của một nốt tắt dần. @sec:fou-uncertainty chỉ ra rằng một tín hiệu không thể vừa ngắn về thời gian vừa hẹp về tần số. @sec:fou-dft lấy mẫu tín hiệu và tính phổ của nó, với các cái bẫy của sự chồng phổ và sự rò rỉ phổ. @sec:fou-spectra đọc phổ của một giọng nói, một tiếng huýt sáo, một cây đàn guitar và thủy triều ở Boston. Bài thực hành của chương ghi lại các nguyên âm của chính bạn bằng một chiếc điện thoại, và một mục về các lỗi hay gặp kết thúc chương.
+Kế hoạch của chương như sau. @sec:fou-complex-series viết một tín hiệu tuần hoàn bằng các hàm mũ phức và chia công suất của nó cho các hoạ âm. @sec:fou-transform cho chu kì tăng không giới hạn và tìm biến đổi Fourier của một xung và của một nốt tắt dần. @sec:fou-uncertainty chỉ ra rằng một tín hiệu không thể vừa ngắn về thời gian vừa hẹp về tần số. @sec:fou-dft lấy mẫu tín hiệu và tính phổ của nó, với các cái bẫy của sự chồng phổ và sự rò rỉ phổ. @sec:fou-spectra đọc phổ của một giọng nói, một tiếng huýt sáo, một cây đàn guitar và thủy triều ở Boston. @sec:fou-voice-spectrum ghi âm các nguyên âm của chính bạn, một tiếng huýt sáo và một dây đàn được gảy bằng một chiếc điện thoại, và @sec:fou-misconceptions kết thúc với năm lỗi hay gặp.
 
 ## Mục tiêu
 

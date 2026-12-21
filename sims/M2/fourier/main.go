@@ -7,6 +7,11 @@
 // between two bins with and without the Hann window, aliasing above the Nyquist frequency, the width of the spectrum
 // of a tone burst against its length, the Lorentzian of a decaying note, and the tidal lines in the hourly record.
 // It writes tone.csv, aliasing.csv, burst.csv, decay.csv, tide.csv, tide_peaks.csv and summary.json.
+//
+// With -wav it reads a recording instead, as in the lab of the chapter, and writes the Hann spectrum of a piece of
+// it to wav.csv and its peaks to wav_peaks.csv:
+//
+//	go run ./M2/fourier -wav vowel.wav -from 0.5 -dur 0.25 -out mine
 package main
 
 import (
@@ -145,8 +150,16 @@ func run(args []string, w io.Writer) error {
 	gamma := fs.Float64("gamma", 2, "the decay rate of the note, 1/s")
 	cycles := fs.String("cycles", "3,10,30", "the cycles of the tone bursts")
 	out := fs.String("out", "out", "the folder for the output")
+	wav := fs.String("wav", "", "a recording (16-bit PCM WAV) to analyse in place of the built-in signals")
+	from := fs.Float64("from", 0.5, "with -wav: the start of the piece to analyse, s")
+	dur := fs.Float64("dur", 0.25, "with -wav: the length of the piece, s")
+	fmax := fs.Float64("fmax", 4000, "with -wav: the highest frequency written, Hz")
+	step := fs.Float64("step", 0, "with -wav: the step in frequency, Hz (0 for the bin width)")
 	if err := fs.Parse(args); err != nil {
 		return err
+	}
+	if *wav != "" {
+		return spectrumWAV(*wav, *from, *dur, *fmax, *step, *out, w)
 	}
 	var bc []int
 	for _, s := range strings.Split(*cycles, ",") {

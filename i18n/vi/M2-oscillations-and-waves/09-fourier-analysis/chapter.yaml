@@ -1,11 +1,11 @@
 title: Phân tích Fourier các tín hiệu
-budget: 28
+budget: 56
 concepts: [complex-fourier-series, spectrum, fourier-transform, time-frequency-uncertainty, discrete-fourier-transform, nyquist-frequency, spectral-leakage, spectrogram, formant]
-figures: [m2-09-opening, m2-09-predict, m2-09-phasor-sum, m2-09-square-saw, m2-09-parseval, m2-09-pulse-train, m2-09-gaussian, m2-09-lorentzian, m2-09-bursts, m2-09-widths, m2-09-click, m2-09-sampling, m2-09-dft-comb, m2-09-aliasing, m2-09-wagon-wheel, m2-09-leakage, m2-09-resolution, m2-09-source-filter, m2-09-vowels, m2-09-whistle-guitar, m2-09-spectrogram-whistle, m2-09-tide-spectrum, m2-09-tide-zoom]
+figures: [m2-09-opening, m2-09-predict, m2-09-phasor-sum, m2-09-square-saw, m2-09-parseval, m2-09-pulse-train, m2-09-gaussian, m2-09-lorentzian, m2-09-bursts, m2-09-widths, m2-09-click, m2-09-sampling, m2-09-dft-comb, m2-09-aliasing, m2-09-wagon-wheel, m2-09-leakage, m2-09-resolution, m2-09-source-filter, m2-09-vowels, m2-09-whistle-guitar, m2-09-spectrogram-whistle, m2-09-tide-spectrum, m2-09-tide-zoom, m2-09-lab-setup, m2-09-lab-vowels, m2-09-lab-formants, m2-09-lab-whistle-string, m2-09-exr-lines, m2-09-exr-decay-db, m2-09-exr-samples, m2-09-exr-two-bins, m2-09-exr-melody, m2-09-exr-soprano]
 sims: [fourier]
 data: [boston-tide-2025]
 sources: [bracewell2000, cooley1965, fant1960, fourier1822, french1971waves, gabor1946, georgi1993, helmholtz1885, noaa2026, peterson1952]
 source: content/M2-oscillations-and-waves/09-fourier-analysis/chapter.yaml
-source_hash: "e6a5fa10"
+source_hash: "58bcb820"
 translator: agent:e1ch03
 reviewed_by: ""

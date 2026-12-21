@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.13pt" height="129.4pt" viewBox="0 0 379.13 129.4">
 <!-- figure m2-09-lorentzian from figs/M2/m2-09-lorentzian.py, function lorentzian; fig:fou-lorentzian -->
-<metadata id="m3-figure">{"name": "m2-09-lorentzian", "source": "figs/M2/m2-09-lorentzian.py", "function": "lorentzian", "labels": ["fig:fou-lorentzian"], "sha256": "6868390884ff119c621c0970f0fa9593700b7f5095eb1938dc04cd22ae44c6da", "alt": "(a) Two shaded bands that shrink with time from 1 to 0 over 1.5 seconds, the envelopes of two notes; the one that decays faster is gone after half a second. (b) The power spectra of the two notes from 97 to 103 hertz, each a peak at 100 hertz with height 1. The slow note gives a narrow peak, 0.64 hertz wide at half height; the fast note gives a peak three times wider, 1.91 hertz. Dots computed by the simulation lie on the narrow peak."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-lorentzian", "source": "figs/M2/m2-09-lorentzian.py", "function": "lorentzian", "labels": ["fig:fou-lorentzian"], "sha256": "eec72a2725660491c21f28968f88aee4ab20bd7d3c6ad30b64ab3ed68f7f009d", "alt": "(a) Two shaded bands that shrink with time from 1 to 0 over 1.5 seconds, the envelopes of two notes; the one that decays faster is gone after half a second. (b) The power spectra of the two notes from 97 to 103 hertz, each a peak at 100 hertz with height 1. The slow note gives a narrow peak, 0.64 hertz wide at half height; the fast note gives a peak three times wider, 1.91 hertz. Dots computed by the simulation lie on the narrow peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

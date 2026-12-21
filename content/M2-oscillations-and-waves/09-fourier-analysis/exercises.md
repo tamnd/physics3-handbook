@@ -16,6 +16,14 @@ A rectifier turns the mains voltage into $x(t) = A\lvert\sin(\pi t/T)\rvert$, wh
 A triangle wave rises at a steady rate from $-A$ to $A$ in half a period and falls back in the other half. (a) Its slope is a square wave. Use the fact that the derivative of $c_ne^{in\omega_1 t}$ is $in\omega_1c_ne^{in\omega_1 t}$, and the coefficients of @ex:fou-square-wave, to show that the odd harmonics of the triangle wave have the amplitudes $8A/(\pi^2n^2)$ and the even ones are missing. (b) The mean square of the triangle wave is $A^2/3$. Find the share of the power in the fundamental, and compare it with $0.811$ for the square wave. (c) Why does the triangle wave sound softer than a square wave at the same pitch?
 :::
 
+::: exercise exr:fou-read-lines {level=1 kind=computation}
+@fig:fou-exr-lines shows the one-sided spectrum of a periodic voltage: the mean and the amplitudes of its harmonics. (a) Find the period of the voltage. (b) Use Parseval's identity @eq:fou-parseval to find the mean square and the rms value of the voltage. (c) Which share of the mean square is in the fundamental? (d) The voltage drives a resistor of $\qty{10}{\Omega}$. Find the mean power.
+:::
+
+::: figure fig:fou-exr-lines {fig=m2-09-exr-lines width=0.8}
+The one-sided spectrum of the voltage of @exr:fou-read-lines: the mean at $f = 0$ and the amplitudes of the harmonics, in volts.
+:::
+
 ## Transforms and widths
 
 ::: exercise exr:fou-triangle-pulse {level=2 kind=derivation}
@@ -36,6 +44,14 @@ A laser makes pulses of red light at the wavelength $\qty{800}{nm}$ with the roo
 
 ::: exercise exr:fou-gabor-bound {level=3 kind=derivation}
 Prove @eq:fou-uncertainty for a real pulse $x(t)$ with $\bar{t} = 0$ and $\bar{f} = 0$, and show when the equality holds. Use the inequality of Cauchy and Schwarz, $\left(\int uv\,\mathrm{d}t\right)^2 \le \int u^2\,\mathrm{d}t \int v^2\,\mathrm{d}t$, with $u = tx$ and $v = x'$.
+:::
+
+::: exercise exr:fou-decay-db {level=1 kind=computation}
+A phone records a guitar note at $\qty{196}{Hz}$, and @fig:fou-exr-decay-db shows the level of its amplitude in decibels against time. (a) Use the two marked points to find the rate at which the level falls, in decibels per second. (b) The amplitude falls by the factor $e$, 8.69 dB, in the time $2\tau$. Find $2\tau$ and $\tau$. (c) Find the width of the line of the note by @eq:fou-note-width, and its $Q$. (d) A spectrum of the first $\qty{1}{s}$ of the note with the Hann window gives lines $2/t_w$ wide, as in @eq:fou-lab-width. Can it show the width of (c)?
+:::
+
+::: figure fig:fou-exr-decay-db {fig=m2-09-exr-decay-db width=0.9}
+The level of the guitar note of @exr:fou-decay-db every $\qty{0.1}{s}$ (dots), and the straight line that fits them, with two marked points.
 :::
 
 ## The DFT
@@ -60,6 +76,22 @@ The record of @ex:fou-tide-resolution is one month long. (a) How long a record s
 A computer does $10^9$ products a second. A record has $N = 2^{20}$ samples. (a) How long does the direct sum @eq:fou-dft take? (b) How long does an FFT take, with $N\log_2 N$ products? (c) By what factor is the FFT faster?
 :::
 
+::: exercise exr:fou-samples {level=1 kind=computation}
+A sensor samples a vibration 20 times a second for $\qty{1}{s}$, and gets the dots of @fig:fou-exr-samples. The slowest sine through the dots, dashed, makes three cycles in the second. (a) By @eq:fou-alias, list every frequency below $\qty{60}{Hz}$ that gives the same samples. (b) The vibration comes from a motor whose speed is between 20 and 30 turns a second. What is its frequency? (c) Which sample rate would have shown the frequency of the motor with no doubt?
+:::
+
+::: figure fig:fou-exr-samples {fig=m2-09-exr-samples width=0.9}
+The 21 samples of @exr:fou-samples (dots) and the slowest sine through them (dashed).
+:::
+
+::: exercise exr:fou-two-bins {level=2 kind=derivation}
+A tone $A\cos(2\pi(j_0 + d)n/N)$, with $0 < d < 1$, lies between the bins $j_0$ and $j_0 + 1$. The DFT is taken with no window. (a) Sum the geometric series in @eq:fou-dft, keep only the half of the cosine with the positive frequency, and take $N$ large. Show that the amplitudes $2\lvert X_j\rvert/N$ of the two bins are $A\operatorname{sinc}d$ and $A\operatorname{sinc}(1 - d)$, with the sinc of @eq:fou-rect. (b) Show that their ratio is $d/(1 - d)$. (c) @fig:fou-exr-two-bins shows the DFT of $\qty{0.5}{s}$ of a tone sampled at $\qty{8}{kHz}$. Use the two largest bins to find $d$, the frequency and the amplitude of the tone.
+:::
+
+::: figure fig:fou-exr-two-bins {fig=m2-09-exr-two-bins width=0.8}
+The amplitudes $2\lvert X_j\rvert/N$ of the bins near the tone of @exr:fou-two-bins, with no window, and the values of the two largest, in volts.
+:::
+
 ## Reading spectra
 
 ::: exercise exr:fou-helium-voice {level=2 kind=context}
@@ -68,4 +100,30 @@ A diver breathes a mixture of helium and oxygen in which sound moves 1.8 times a
 
 ::: exercise exr:fou-chirp-window {level=2 kind=estimation}
 A bat call sweeps down from $\qty{50}{kHz}$ to $\qty{30}{kHz}$ in $\qty{2}{ms}$. A spectrogram of it uses windows of the length $t_w$. (a) By how much does the frequency change during one window? (b) The spectrum of one window is about $1/t_w$ wide. Find the $t_w$ at which the two widths are equal, and the width of the trace then. (c) Why do both shorter and longer windows give a thicker trace?
+:::
+
+::: exercise exr:fou-melody {level=1 kind=context}
+@fig:fou-exr-melody is the spectrogram of three notes played on a recorder, with Hann windows of $\qty{50}{ms}$. (a) Read the time at which each note starts and how long it lasts. (b) Read the frequency of the third line of each note, and divide it by 3 to find the pitch. Name the notes from this list: C5 $\qty{523.25}{Hz}$, D5 $\qty{587.33}{Hz}$, E5 $\qty{659.26}{Hz}$, F5 $\qty{698.46}{Hz}$, G5 $\qty{783.99}{Hz}$. (c) The bins of each window are $1/t_w$ apart, and two lines need about two bins between them. Can this spectrogram show C5 and $\mathrm{C}\sharp5$, $\qty{554.37}{Hz}$, played together as two lines? (d) Which window length can, and what does it cost?
+:::
+
+::: figure fig:fou-exr-melody {fig=m2-09-exr-melody width=1}
+The spectrogram of the three notes of @exr:fou-melody, with Hann windows of $\qty{50}{ms}$. Darker means stronger.
+:::
+
+::: exercise exr:fou-soprano {level=2 kind=context}
+@fig:fou-exr-soprano shows the gain of the vocal tract for the vowel of heed (dashed), with the formants $F_1 = \qty{270}{Hz}$ and $F_2 = \qty{2290}{Hz}$, and the lines of the vowel at two pitches. (a) At the pitch $\qty{125}{Hz}$, which lines lie nearest $F_1$ and $F_2$, and how far from them? (b) A soprano sings the same vowel at $\qty{880}{Hz}$. List the lines below $\qty{3.6}{kHz}$. Can a listener find $F_1$ from them? (c) Why are the words of a soprano hard to follow on high notes? (d) Many sopranos open the jaw wide on high notes, which raises $F_1$. Why does this make the note louder?
+:::
+
+::: figure fig:fou-exr-soprano {fig=m2-09-exr-soprano width=1}
+The gain of the vocal tract for the vowel of heed (dashed), and the lines of the vowel at the pitch (a) $\qty{125}{Hz}$ and (b) $\qty{880}{Hz}$, in decibels below the strongest line.
+:::
+
+## The lab and the data
+
+::: exercise exr:fou-lab-record-length {level=1 kind=computation}
+In part one of @lab:fou-voice-spectrum each piece lasts $\qty{0.25}{s}$. (a) Find the number of samples and the bin width at $\qty{48}{kHz}$ and at $\qty{44.1}{kHz}$. (b) With the Hann window two lines need about two bins between them. Find the shortest piece that still shows the lines of the vowel of heed, at the pitch $\qty{129.2}{Hz}$ of the simulated readings, as separate lines. (c) A student wants a smaller error than $f_1/2$ in the formants, and takes a piece of $\qty{1}{s}$. Does this help?
+:::
+
+::: exercise exr:fou-lab-pluck {level=2 kind=data}
+A student plucks the A string of a guitar, $L = \qty{65}{cm}$ long, at a point marked by tape, and records it as in part three of @lab:fou-voice-spectrum. The levels of the lines 1 to 9, in decibels below the line 1, are $0$, $-5.4$, $-26.1$, $-12.8$, $-13.0$, $-26.2$, $-18.7$, $-16.8$ and $-26.3$. (a) Which lines are weak? Estimate $d/L$ from them with @eq:fou-lab-pluck. (b) Use $\sin 3x = 3\sin x - 4\sin^3 x$ to show that the ratio of the line 3 to the line 1 is $\lvert 1 - \tfrac43\sin^2(\pi d/L)\rvert$. Find the two values of $d/L$ near your estimate that give the level of the line 3, and the two distances $d$. (c) The tape is $\qty{21}{cm}$ from the bridge. Which value is right?
 :::

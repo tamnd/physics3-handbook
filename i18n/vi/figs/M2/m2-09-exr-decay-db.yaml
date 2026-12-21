@@ -1,0 +1,3 @@
+# The labels of figs/M2/m2-09-exr-decay-db.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'Dots of the level of a note from 0 to 3 seconds, falling along a straight line from 0 decibels at the start to minus 60 decibels at 3 seconds, with a little scatter. Two marked points on the line are at 0.5 seconds and minus 10 decibels, and at 2.5 seconds and minus 50 decibels.': 'Các chấm của mức của một nốt từ 0 đến 3 giây, giảm dọc theo một đường thẳng từ 0 decibel lúc đầu xuống âm 60 decibel ở 3 giây, hơi tản mát. Hai điểm được đánh dấu trên đường thẳng ở 0,5 giây và âm 10 decibel, và ở 2,5 giây và âm 50 decibel.'
