@@ -29,6 +29,10 @@ This result is exact. Far from the dipole, at $z \gg d$, the term $d^2/4$ is sma
 $$ E_z \approx \frac{2kp}{z^3} . $$ {#eq:efl-dipole-axis}
 :::
 
+::: lean der:efl-dipole-axis
+Lean checks this derivation for $z \ne 0$, $z - d/2 \ne 0$ and $z + d/2 \ne 0$. It shows that the two fields give @eq:efl-dipole-axis-exact. It also shows that @eq:efl-dipole-axis-exact is $2kp/z^3$ times $(z^2/(z^2 - d^2/4))^2$, with $p = qd$, and that this factor tends to $1$ as $z$ tends to infinity. Lean also checks @der:efl-dipole-bisector for $y \ne 0$, with $r = \sqrt{y^2 + d^2/4}$. It shows the first step of @eq:efl-dipole-bisector-exact, $2(kq/r^2)((d/2)/r) = kp/r^3$. It also shows that $kp/r^3$ is $kp/y^3$ times $(y/r)^3$, and that this factor tends to $1$ as $y$ tends to infinity. The directions of the fields are assumptions in Lean.
+:::
+
 The [far field]{.idx key="dipole!far field of"} depends on $q$ and $d$ only through their product $p$. A dipole with twice the charge and half the distance has the same far field. This is why $p$, not $q$ or $d$, describes a dipole: in a molecule you cannot even say where the charges are, but you can measure $p$.
 
 There is a second way to see the power $1/z^3$. The field of $+q$ on its own is $kq/z^2$ at the distance $z$. The dipole field is the difference between this function at two points a distance $d$ apart, $z - d/2$ and $z + d/2$. For a small $d$, a difference of a function at two close points is $d$ times its derivative:

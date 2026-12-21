@@ -32,6 +32,10 @@ $$ E = \frac{\sigma}{\varepsilon_0} . $$ {#eq:gau-conductor-surface}
 The field points out of the surface where $\sigma$ is positive, and into it where $\sigma$ is negative.
 :::
 
+::: lean der:gau-conductor-surface
+Lean checks the last step of this derivation for $\varepsilon_0 \ne 0$ and $A \ne 0$: from $EA = \sigma A/\varepsilon_0$ it shows @eq:gau-conductor-surface. The flux $EA$ through the pillbox is an assumption in Lean.
+:::
+
 Compare this with the field $\sigma/(2\varepsilon_0)$ of a charged plane, @eq:gau-plane. For the same charge per area, the field at a conductor is twice as large. A plane sends half of its flux to each side. A conductor has no field inside, so all the flux goes out. The other charges of the conductor add to the field of the near patch outside, and cancel it inside. We used this rule for the ground in @est:gau-earth-charge. @fig:gau-patch-rest splits the field at the surface into these two parts.
 
 ::: figure fig:gau-patch-rest {fig=e1-03-patch-rest width=1}

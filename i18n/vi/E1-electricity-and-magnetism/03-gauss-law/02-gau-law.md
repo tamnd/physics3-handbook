@@ -17,6 +17,10 @@ Pháp tuyến hướng ra ngoài của mặt cầu là $\hat{\mathbf{n}} = \hat{
 $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q}{4\pi\varepsilon_0 r^2}\,4\pi r^2 = \frac{q}{\varepsilon_0} . $$ {#eq:gau-sphere-flux}
 :::
 
+::: lean der:gau-sphere-flux
+Lean kiểm tra bước cuối của phép suy ra này với $\varepsilon_0 \ne 0$ và $r \ne 0$: $q/(4\pi\varepsilon_0r^2)$ nhân với $4\pi r^2$ bằng $q/\varepsilon_0$, như trong @eq:gau-sphere-flux. Điện trường theo định luật Coulomb và tích phân trên mặt cầu không có trong Lean.
+:::
+
 Bán kính đã biến mất. @fig:gau-sphere-flux cho thấy lí do. Trên một mặt cầu lớn gấp đôi, điện trường yếu đi bốn lần, nhưng diện tích lớn gấp bốn lần, và tích của chúng không đổi. Trong hình ảnh đường sức, mọi đường đi ra từ điện tích đều đi qua mỗi mặt cầu một lần, và không đường nào bắt đầu hoặc kết thúc giữa hai mặt cầu. Điều này đúng chỉ vì điện trường giảm theo $1/r^2$ và diện tích tăng theo $r^2$. Với một định luật lực $1/r^{2+\epsilon}$, thông lượng sẽ thay đổi theo $r$.
 
 ::: figure fig:gau-sphere-flux {fig=e1-03-sphere-flux width=1}

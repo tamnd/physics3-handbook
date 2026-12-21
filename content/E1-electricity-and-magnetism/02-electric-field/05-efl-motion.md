@@ -23,6 +23,10 @@ After plates of length $l$, at the time $t = l/v_0$, the charge has the sideways
 $$ \tan\theta = \frac{v_y}{v_0} = \frac{qEl}{mv_0^2} . $$ {#eq:efl-deflection}
 :::
 
+::: lean der:efl-parabola
+Lean checks this derivation for $m \ne 0$ and $v_0 \ne 0$. It shows that $x = v_0t$ has the derivative $v_0$, that $y = qEt^2/(2m)$ has the derivative $qEt/m$, and that this velocity has the derivative $qE/m$, so $m\ddot{y} = qE$. It shows that $t = x/v_0$ gives @eq:efl-parabola, and that $v_y = qE(l/v_0)/m$ gives @eq:efl-deflection. Lean shows that this motion solves the equations of motion, but not that it is the only solution.
+:::
+
 The deflection grows with $q/m$ and falls as $1/v_0^2$: a fast or heavy particle bends less. With the kinetic energy $K = \tfrac12 mv_0^2$, @eq:efl-deflection becomes $\tan\theta = qEl/(2K)$: at a given kinetic energy, the mass drops out. Past the plates the path is straight, and its line, extended back, meets the $x$ axis at $x = l/2$, the middle of the plates. Gravity plays no part: for an electron in a field of $10^4\ \mathrm{N/C}$, the force $eE$ is about $2 \times 10^{14}$ times its weight.
 
 ## The cathode-ray tube

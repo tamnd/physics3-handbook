@@ -1,7 +1,7 @@
 ---
 title: Điện tích trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/05-efl-motion.md
-source_hash: "cf9870fb"
+source_hash: "f400d03b"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -25,6 +25,10 @@ Lấy trục $x$ theo vận tốc ban đầu $v_0$ và trục $y$ theo $\mathbf{
 $$ y = \frac{qE}{2mv_0^2}\,x^2 . $$ {#eq:efl-parabola}
 Sau hai bản có chiều dài $l$, tại thời điểm $t = l/v_0$, điện tích có tốc độ theo phương $y$ là $v_y = qEl/(mv_0)$. Vận tốc của nó hợp với trục $x$ góc $\theta$, với
 $$ \tan\theta = \frac{v_y}{v_0} = \frac{qEl}{mv_0^2} . $$ {#eq:efl-deflection}
+:::
+
+::: lean der:efl-parabola
+Lean kiểm tra phép suy ra này với $m \ne 0$ và $v_0 \ne 0$. Nó chỉ ra rằng $x = v_0t$ có đạo hàm $v_0$, $y = qEt^2/(2m)$ có đạo hàm $qEt/m$, và vận tốc này có đạo hàm $qE/m$, nên $m\ddot{y} = qE$. Nó chỉ ra rằng $t = x/v_0$ cho @eq:efl-parabola, và $v_y = qE(l/v_0)/m$ cho @eq:efl-deflection. Lean chỉ ra rằng chuyển động này là nghiệm của các phương trình chuyển động, nhưng không chỉ ra rằng đó là nghiệm duy nhất.
 :::
 
 Độ lệch tăng theo $q/m$ và giảm theo $1/v_0^2$: một hạt nhanh hoặc nặng bị lệch ít hơn. Với động năng $K = \tfrac12 mv_0^2$, @eq:efl-deflection trở thành $\tan\theta = qEl/(2K)$: ở cùng một động năng, khối lượng không còn xuất hiện trong công thức. Sau hai bản, quỹ đạo là đường thẳng, và đường thẳng này, kéo dài ngược lại, cắt trục $x$ tại $x = l/2$, điểm giữa của hai bản. Trọng lực không đóng vai trò gì: với một electron trong điện trường $10^4\ \mathrm{N/C}$, lực $eE$ lớn khoảng $2 \times 10^{14}$ lần trọng lượng của nó.

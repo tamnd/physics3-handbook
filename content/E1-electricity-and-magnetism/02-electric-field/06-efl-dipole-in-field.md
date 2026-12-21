@@ -13,6 +13,10 @@ As a vector, with the cross product of M1, Chapter 8,
 $$ \boldsymbol{\tau} = \mathbf{p} \times \mathbf{E} . $$ {#eq:efl-dipole-torque}
 :::
 
+::: lean der:efl-dipole-torque
+Lean checks this derivation for any real $q$, $d$, $E$ and $\theta$. It shows that $2qE(d/2)\sin\theta = pE\sin\theta$, with $p = qd$. With the cross product of Mathlib on vectors with three components, it shows that the charge $q$ at $(d/2)\mathbf{u}$ with the force $q\mathbf{E}$ and the charge $-q$ at $-(d/2)\mathbf{u}$ with the force $-q\mathbf{E}$ give the total torque $qd\,\mathbf{u} \times \mathbf{E}$, for any vectors $\mathbf{u}$ and $\mathbf{E}$. With $\mathbf{p} = qd\,\mathbf{u}$, this is @eq:efl-dipole-torque. For $\mathbf{p}$ at the angle $\theta$ to $\mathbf{E}$ in the $xy$ plane, it also shows that $\mathbf{p} \times \mathbf{E}$ has only a $z$ part, $-pE\sin\theta$.
+:::
+
 The torque turns $\mathbf{p}$ toward $\mathbf{E}$. It is zero when $\mathbf{p}$ is along $\mathbf{E}$ ($\theta = 0$) and when $\mathbf{p}$ is against $\mathbf{E}$ ($\theta = 180^\circ$), and largest, $pE$, at right angles.
 
 ## The energy

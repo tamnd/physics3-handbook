@@ -38,6 +38,10 @@ The substitution $y = x\tan\theta$ (math3:N1, Chapter 12) gives $\int \mathrm{d}
 $$ E_x = k\lambda x \left[\frac{y}{x^2\sqrt{x^2 + y^2}}\right]_{-L/2}^{L/2} = \frac{k\lambda L}{x\sqrt{x^2 + L^2/4}} = \frac{kQ}{x\sqrt{x^2 + L^2/4}} . $$ {#eq:efl-rod}
 :::
 
+::: lean der:efl-rod
+Lean checks this derivation for $x > 0$ and any $k$, $\lambda$ and $L$. With the integral of Mathlib, it shows that the integral of $k\lambda x/(x^2 + y^2)^{3/2}$ from $-L/2$ to $L/2$ is $k\lambda L/(x\sqrt{x^2 + L^2/4})$, as in @eq:efl-rod. It uses the derivative of $y/(x^2\sqrt{x^2 + y^2})$. Lean also checks @der:efl-ring for $R \ne 0$, with the charge $Q/(2\pi)$ for each unit of angle. Over the ring, it shows that the integrals of the parts across the axis, which go as $\cos\theta$ and $\sin\theta$, are $0$, and that the parts along the axis add to $kQz/(z^2 + R^2)^{3/2}$, as in @eq:efl-ring. It checks @der:efl-disc for $z > 0$: the integral of the rings from $0$ to $R$ is $2\pi k\sigma(1 - z/\sqrt{z^2 + R^2})$, and $2\pi k = 1/(2\varepsilon_0)$ for $k = 1/(4\pi\varepsilon_0)$ and $\varepsilon_0 \ne 0$. The fields of the pieces are assumptions in Lean.
+:::
+
 Step 5 checks the result. Far from the rod, at $x \gg L$, the square root is close to $x$, and $E \approx kQ/x^2$: the rod looks like a point charge, as it must. Close to the rod, at $x \ll L$, the square root is close to $L/2$, and
 $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
 This is the field of an [infinite line of charge]{.idx key="line of charge!infinite"}. It falls only as $1/x$: as you move away, the field of each piece falls, but more of the line is at a small angle to the bisector and adds to the field. Close to a long rod, the far ends hardly matter, and the rod acts as if it had no ends.

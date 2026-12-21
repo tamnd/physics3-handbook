@@ -33,6 +33,10 @@ Kết quả này là chính xác. Ở xa lưỡng cực, tại $z \gg d$, số h
 $$ E_z \approx \frac{2kp}{z^3} . $$ {#eq:efl-dipole-axis}
 :::
 
+::: lean der:efl-dipole-axis
+Lean kiểm tra phép suy ra này với $z \ne 0$, $z - d/2 \ne 0$ và $z + d/2 \ne 0$. Nó chỉ ra rằng hai điện trường cho @eq:efl-dipole-axis-exact. Nó cũng chỉ ra rằng @eq:efl-dipole-axis-exact bằng $2kp/z^3$ nhân với $(z^2/(z^2 - d^2/4))^2$, với $p = qd$, và thừa số này tiến tới $1$ khi $z$ tiến tới vô cùng. Lean cũng kiểm tra @der:efl-dipole-bisector với $y \ne 0$, với $r = \sqrt{y^2 + d^2/4}$. Nó chỉ ra bước đầu của @eq:efl-dipole-bisector-exact, $2(kq/r^2)((d/2)/r) = kp/r^3$. Nó cũng chỉ ra rằng $kp/r^3$ bằng $kp/y^3$ nhân với $(y/r)^3$, và thừa số này tiến tới $1$ khi $y$ tiến tới vô cùng. Hướng của các điện trường là giả thiết trong Lean.
+:::
+
 [Điện trường ở xa]{.idx key="lưỡng cực điện!điện trường ở xa"} chỉ phụ thuộc vào $q$ và $d$ qua tích $p$ của chúng. Một lưỡng cực có điện tích gấp đôi và khoảng cách bằng một nửa có cùng điện trường ở xa. Vì thế $p$, chứ không phải $q$ hay $d$, mô tả một lưỡng cực: trong một phân tử, bạn thậm chí không thể nói các điện tích nằm ở đâu, nhưng bạn đo được $p$.
 
 Có một cách thứ hai để thấy lũy thừa $1/z^3$. Riêng điện trường của $+q$ là $kq/z^2$ tại khoảng cách $z$. Điện trường lưỡng cực là hiệu của hàm này tại hai điểm cách nhau một khoảng $d$, là $z - d/2$ và $z + d/2$. Với $d$ nhỏ, hiệu của một hàm tại hai điểm gần nhau bằng $d$ nhân với đạo hàm của nó:
