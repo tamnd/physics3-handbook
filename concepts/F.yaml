@@ -27,18 +27,342 @@
   home: F1/04-dimensional-analysis
   prerequisites: [dimension]
 # F2 Measurement and Uncertainty
+# The terms are those of the VIM (JCGM 200:2012) and the GUM (JCGM 100:2008). The probability and the statistics under
+# them (random variable, variance, covariance of random variables, the normal, uniform, Poisson and chi-square
+# distributions, the central limit theorem, least squares) have their homes in Math 3.0 and are not registered here.
+# Each home is a chapter folder until the chapter is written (docs/plan/volumes/F2.md). The Vietnamese term of a concept
+# comes with its chapter, from i18n/vi/glossary.yaml.
+- id: measurand
+  term:
+    en: measurand
+  forms:
+    en: [measurands]
+  home: F2/01-why-measure
+  prerequisites: []
+- id: measurement-result
+  term:
+    en: measurement result
+  forms:
+    en: [measurement results, result of a measurement]
+  home: F2/01-why-measure
+  prerequisites: [measurand]
+- id: measurement-error
+  term:
+    en: measurement error
+  forms:
+    en: [measurement errors, error of measurement]
+  home: F2/01-why-measure
+  prerequisites: [measurand, measurement-result]
+- id: measurement-uncertainty-f2
+  term:
+    en: measurement uncertainty
+  forms:
+    en: [uncertainty of measurement]
+  home: F2/01-why-measure
+  prerequisites: [measurement-result]
+- id: si-defining-constant
+  term:
+    en: defining constant
+  forms:
+    en: [defining constants, defining constant of the SI, defining constants of the SI]
+  home: F2/01-why-measure
+  prerequisites: []
+- id: metrological-traceability
+  term:
+    en: metrological traceability
+  home: F2/01-why-measure
+  prerequisites: [measurement-result, measurement-uncertainty-f2]
+- id: instrument-resolution
+  term:
+    en: resolution
+  forms:
+    en: [resolution of an instrument]
+  home: F2/02-reading-an-instrument
+  prerequisites: []
 - id: standard-uncertainty
   term:
     en: standard uncertainty
   forms:
     en: [standard uncertainties]
   home: F2/02-reading-an-instrument
-  prerequisites: []
+  prerequisites: [measurement-uncertainty-f2]
+- id: type-b-evaluation
+  term:
+    en: Type B evaluation
+  forms:
+    en: [Type B evaluations, Type B evaluation of measurement uncertainty]
+  home: F2/02-reading-an-instrument
+  prerequisites: [standard-uncertainty]
+- id: rectangular-distribution
+  term:
+    en: rectangular distribution
+  forms:
+    en: [rectangular distributions]
+  home: F2/02-reading-an-instrument
+  prerequisites: [type-b-evaluation]
+- id: calibration
+  term:
+    en: calibration
+  forms:
+    en: [calibrations]
+  home: F2/02-reading-an-instrument
+  prerequisites: [metrological-traceability]
+- id: measurement-correction
+  term:
+    en: correction
+  forms:
+    en: [corrections]
+  home: F2/02-reading-an-instrument
+  prerequisites: [measurement-error, calibration]
+- id: repeatability-condition
+  term:
+    en: repeatability condition
+  forms:
+    en: [repeatability conditions]
+  home: F2/03-repeated-measurements
+  prerequisites: [measurand]
+- id: reproducibility-condition
+  term:
+    en: reproducibility condition
+  forms:
+    en: [reproducibility conditions]
+  home: F2/03-repeated-measurements
+  prerequisites: [repeatability-condition]
+- id: experimental-standard-deviation
+  term:
+    en: experimental standard deviation
+  home: F2/03-repeated-measurements
+  prerequisites: [repeatability-condition]
 - id: standard-error
   term:
     en: standard error
   home: F2/03-repeated-measurements
+  prerequisites: [standard-uncertainty, experimental-standard-deviation]
+- id: type-a-evaluation
+  term:
+    en: Type A evaluation
+  forms:
+    en: [Type A evaluations, Type A evaluation of measurement uncertainty]
+  home: F2/03-repeated-measurements
+  prerequisites: [standard-error]
+- id: random-error
+  term:
+    en: random error
+  forms:
+    en: [random errors]
+  home: F2/04-distributions
+  prerequisites: [measurement-error]
+- id: counting-statistics
+  term:
+    en: counting statistics
+  home: F2/04-distributions
+  prerequisites: [random-error, type-a-evaluation]
+- id: background-count
+  term:
+    en: background count
+  forms:
+    en: [background counts]
+  home: F2/04-distributions
+  prerequisites: [counting-statistics]
+- id: measurement-model
+  term:
+    en: measurement model
+  forms:
+    en: [measurement models]
+  home: F2/05-uncertainty-budget
+  prerequisites: [measurand]
+- id: input-quantity
+  term:
+    en: input quantity
+  forms:
+    en: [input quantities]
+  home: F2/05-uncertainty-budget
+  prerequisites: [measurement-model]
+- id: output-quantity
+  term:
+    en: output quantity
+  forms:
+    en: [output quantities]
+  home: F2/05-uncertainty-budget
+  prerequisites: [measurement-model]
+- id: combined-standard-uncertainty
+  term:
+    en: combined standard uncertainty
+  forms:
+    en: [combined standard uncertainties]
+  home: F2/05-uncertainty-budget
+  prerequisites: [standard-uncertainty, output-quantity]
+- id: uncertainty-contribution
+  term:
+    en: uncertainty contribution
+  forms:
+    en: [uncertainty contributions]
+  home: F2/05-uncertainty-budget
+  prerequisites: [combined-standard-uncertainty, input-quantity]
+- id: uncertainty-budget
+  term:
+    en: uncertainty budget
+  forms:
+    en: [uncertainty budgets]
+  home: F2/05-uncertainty-budget
+  prerequisites: [uncertainty-contribution, type-a-evaluation, type-b-evaluation]
+- id: sensitivity-coefficient
+  term:
+    en: sensitivity coefficient
+  forms:
+    en: [sensitivity coefficients]
+  home: F2/06-propagation
+  prerequisites: [measurement-model, input-quantity]
+- id: law-of-propagation-of-uncertainty
+  term:
+    en: law of propagation of uncertainty
+  home: F2/06-propagation
+  prerequisites: [sensitivity-coefficient, combined-standard-uncertainty]
+- id: relative-standard-uncertainty
+  term:
+    en: relative standard uncertainty
+  forms:
+    en: [relative standard uncertainties]
+  home: F2/06-propagation
   prerequisites: [standard-uncertainty]
+- id: correlated-inputs
+  term:
+    en: correlated input quantities
+  forms:
+    en: [correlated inputs]
+  home: F2/07-correlation
+  prerequisites: [input-quantity, measurement-error]
+- id: covariance-of-estimates
+  term:
+    en: estimated covariance
+  forms:
+    en: [estimated covariances]
+  home: F2/07-correlation
+  prerequisites: [correlated-inputs, standard-uncertainty]
+- id: covariance-matrix-of-estimates
+  term:
+    en: uncertainty matrix
+  forms:
+    en: [uncertainty matrices]
+  home: F2/07-correlation
+  prerequisites: [covariance-of-estimates]
+- id: metrological-compatibility
+  term:
+    en: metrological compatibility
+  home: F2/08-combining-measurements
+  prerequisites: [measurement-result, standard-uncertainty]
+- id: weighted-mean
+  term:
+    en: weighted mean
+  forms:
+    en: [weighted means]
+  home: F2/08-combining-measurements
+  prerequisites: [standard-uncertainty, law-of-propagation-of-uncertainty]
+- id: birge-ratio
+  term:
+    en: Birge ratio
+  home: F2/08-combining-measurements
+  prerequisites: [weighted-mean, metrological-compatibility]
+- id: linearized-law
+  term:
+    en: linearized law
+  forms:
+    en: [linearized laws]
+  home: F2/09-straight-line-fit
+  prerequisites: [measurement-model]
+- id: weighted-least-squares-fit
+  term:
+    en: weighted least-squares fit
+  forms:
+    en: [weighted least-squares fits]
+  home: F2/09-straight-line-fit
+  prerequisites: [weighted-mean, linearized-law]
+- id: fit-parameter-covariance
+  term:
+    en: covariance of the fit parameters
+  home: F2/09-straight-line-fit
+  prerequisites: [weighted-least-squares-fit, covariance-of-estimates]
+- id: goodness-of-fit
+  term:
+    en: goodness of fit
+  home: F2/10-goodness-of-fit
+  prerequisites: [weighted-least-squares-fit]
+- id: reduced-chi-square
+  term:
+    en: reduced chi-square
+  home: F2/10-goodness-of-fit
+  prerequisites: [goodness-of-fit, birge-ratio]
+- id: residual-plot
+  term:
+    en: residual plot
+  forms:
+    en: [residual plots]
+  home: F2/10-goodness-of-fit
+  prerequisites: [weighted-least-squares-fit]
+- id: monte-carlo-propagation
+  term:
+    en: Monte Carlo propagation
+  forms:
+    en: [propagation of distributions]
+  home: F2/11-monte-carlo
+  prerequisites: [measurement-model, law-of-propagation-of-uncertainty]
+- id: coverage-probability
+  term:
+    en: coverage probability
+  home: F2/11-monte-carlo
+  prerequisites: [measurement-uncertainty-f2]
+- id: coverage-interval
+  term:
+    en: coverage interval
+  forms:
+    en: [coverage intervals]
+  home: F2/11-monte-carlo
+  prerequisites: [coverage-probability, monte-carlo-propagation]
+- id: systematic-error
+  term:
+    en: systematic error
+  forms:
+    en: [systematic errors]
+  home: F2/12-systematic-errors
+  prerequisites: [measurement-error, measurement-correction]
+- id: unknown-systematic-effect
+  term:
+    en: unknown systematic effect
+  forms:
+    en: [unknown systematic effects]
+  home: F2/12-systematic-errors
+  prerequisites: [systematic-error, metrological-compatibility]
+- id: blind-analysis
+  term:
+    en: blind analysis
+  forms:
+    en: [blind analyses]
+  home: F2/12-systematic-errors
+  prerequisites: [unknown-systematic-effect]
+- id: expanded-uncertainty
+  term:
+    en: expanded uncertainty
+  forms:
+    en: [expanded uncertainties]
+  home: F2/13-reporting-a-result
+  prerequisites: [combined-standard-uncertainty, coverage-interval]
+- id: coverage-factor
+  term:
+    en: coverage factor
+  forms:
+    en: [coverage factors]
+  home: F2/13-reporting-a-result
+  prerequisites: [expanded-uncertainty, coverage-probability]
+- id: effective-degrees-of-freedom
+  term:
+    en: effective degrees of freedom
+  home: F2/13-reporting-a-result
+  prerequisites: [coverage-factor, type-a-evaluation]
+- id: concise-notation
+  term:
+    en: concise notation
+  home: F2/13-reporting-a-result
+  prerequisites: [standard-uncertainty, expanded-uncertainty]
 # F3 Mathematical Methods for Physics I
 # The mathematical concepts of F3 (vector, derivative, gradient, divergence, curl, eigenvalue, Fourier coefficient) have their
 # homes in Math 3.0 and are not registered here; the text names them as math3:N1, math3:N2, math3:A1. These are the

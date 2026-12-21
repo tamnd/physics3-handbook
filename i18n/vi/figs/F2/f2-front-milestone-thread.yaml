@@ -1,0 +1,13 @@
+# The labels of figs/F2/f2-front-milestone-thread.py in Vietnamese.
+'How well can a phone measure g?': 'Điện thoại đo g tốt đến đâu?'
+'Type B: the tape and the clock of the phone': 'Loại B: thước dây và đồng hồ của điện thoại'
+'Type A: the spread of the timed periods': 'Loại A: độ tản mạn của các chu kì đo được'
+'The first uncertainty budget': 'Bảng ngân sách độ bất định đầu tiên'
+'The sensitivity coefficients of L and T': 'Các hệ số độ nhạy của L và T'
+'Two lengths read with one tape': 'Hai độ dài đọc bằng một thước dây'
+'The weighted mean with free fall': 'Trung bình có trọng số với rơi tự do'
+'The fit of the squared period against L': 'Khớp bình phương chu kì theo L'
+'The Monte Carlo check of the budget': 'Kiểm tra Monte Carlo của bảng ngân sách'
+'The corrections for amplitude and centre of mass': 'Các số hiệu chính cho biên độ và khối tâm'
+'The report against normal gravity': 'Báo cáo so với trọng lực chuẩn'
+'On the left, a sketch of a phone that hangs from a pivot on a thread and swings as a pendulum, with the length from the pivot to the centre of the phone marked L and the angle of the swing marked theta zero. On the right, a vertical line with eleven dots, each with the number of a chapter and what that chapter adds to the measurement of g, from Chapter 1, the question, at the top, to Chapter 13, the report against normal gravity, at the bottom. Chapters 4 and 10 have no dot.': 'Bên trái là hình vẽ một chiếc điện thoại treo vào một điểm treo bằng một sợi chỉ và dao động như một con lắc, với độ dài từ điểm treo tới tâm điện thoại ghi là L và góc dao động ghi là theta không. Bên phải là một đường thẳng đứng với mười một chấm, mỗi chấm ghi số của một chương và điều chương đó thêm vào phép đo g, từ Chương 1, câu hỏi, ở trên cùng, tới Chương 13, bản báo cáo so với trọng lực chuẩn, ở dưới cùng. Các Chương 4 và 10 không có chấm.'
