@@ -54,6 +54,21 @@ Both the checks and the second reader look for these. The list grows: each fault
 | An unsafe experiment | A lab with mains power, a strong laser, or a chemical that is not safe at home |
 | A simulation that is wrong but looks right | An integrator that drifts in energy over long runs; a time step that is too large |
 
+## Common errors to check
+
+The reviews of the M1 and E1 chapters found the same errors again and again. Writers check for these before a chapter goes to review.
+
+1. A printed result that does not follow from the printed inputs. The text rounds a value, but the next step uses the unrounded one (or the reverse). Compute each result again from the numbers on the page, to the digits shown.
+2. A rule without its condition. "E = 0 inside a conductor" needs "in equilibrium"; "the charge is the same in series" needs "if they start uncharged"; "E0/κ" needs "a slab that fills the gap, at fixed charge". Check the condition wherever a later section uses the rule.
+3. A pointer to a place that does not have the treatment it claims. Before you write "Chapter N", "Section N" or `@sec:`, open the target and find the derivation, example or result there.
+4. A caption, an alt text or a docstring that does not match the figure program. Read the program and the caption together after each change of either.
+5. A model result described by the expected real-world shape, not by what the model gives. Describe the curve that the model computes, then say how the real world differs.
+6. Model digits from a grid or a step that is not converged. Halve the step and print only the digits that stay.
+7. Figures that break the physics they show: field lines from one sign only, or not at equal flux per line; line counts that do not follow the charges; arrows of a vector sum at an ad hoc length; a force drawn at the wrong point. Figures wider than their placed width shrink all labels; labels on top of curves cannot be read.
+8. An exercise that repeats a worked example with new numbers and no new idea, and a solution that skips a part that its exercise asks.
+9. Constants typed by hand that differ from constants.yaml. Write `\const` where the book has the constant.
+10. Claims wider than the source or the technology: a history name or date with no source, a device that does not work the way the text says.
+
 ## Definition of done
 
 **A chapter is done when:**
