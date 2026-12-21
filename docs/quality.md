@@ -23,7 +23,7 @@ This file gives how Physics 3.0 knows that a chapter and a volume are right. It 
 | Roadmap | The checks of [plan/roadmap/README.md](plan/roadmap/README.md) | v0.2.0; `scripts/ci.sh` until then |
 | Data | A data folder without fetch script, checksums, licence or citation; an extract over 2 MB | v0.3.0 |
 | Simulations | A simulation without a test; a Go test that fails | v0.3.0 |
-| Figures | A figure without its program; a program that fails; a figure without alt text | v0.1.0 and v0.3.0 |
+| Figures | A figure without its program; a program that fails; a figure without alt text; a picture beside a program that does not come from the program as it is now, or whose record has other labels than the figure blocks of the text (F003) | v0.1.0 and v0.3.0 |
 
 `scripts/ci.sh` runs the same steps as CI: the roadmap checks, the dash check, and `phb check` once EDITION pins a released phb. The Go tests, the figures and the books build on a server (P16).
 
