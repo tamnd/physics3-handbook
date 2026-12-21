@@ -52,7 +52,9 @@ go test ./...
 
 A moving figure of the site can run a simulation in the page (docs/plan/52-webassembly.md). The model of that simulation is a package of its own, `sims/<code>/<name>/model/`, with the tests of the model, and `main.go` is a thin command over it. `sims/web/<code>/` is the bundle of a volume: a command for GOOS=js GOARCH=wasm that puts one object for each simulation on `globalThis.phbSim`, with no fmt and no encoding/json. Its test builds the bundle as the site builds it, runs it in Node and checks each function against the model run natively, to 1e-12; the test is skipped with no `node` on PATH. The bundles are build output: phb builds them for the site, and git does not keep `*.wasm`.
 
-| Bundle | Simulations | Functions |
-| --- | --- | --- |
-| `web/M1` | `M1/orbit` | `phbSim.orbit.period`, `track` and `drift` |
-| `web/A1` | `A1/skychart` | `phbSim.skychart.jd`, `lst`, `sky`, `stars` and `sun` |
+| Bundle | Simulations | Functions | Moving figures |
+| --- | --- | --- | --- |
+| `web/M1` | `M1/orbit` | `phbSim.orbit.period`, `track` and `drift` | `interactive/orbit-launch` (fig:launch-family) |
+| `web/A1` | `A1/skychart` | `phbSim.skychart.jd`, `lst`, `sky`, `stars` and `sun` | `interactive/sky-tonight` (fig:sky-map-south) |
+
+A moving figure names its bundle with `sim: <code>` in its `figure.yaml`, and `phb check` runs the checks of the figure on the bundle in Node (docs/figures.md of physics3-agent).

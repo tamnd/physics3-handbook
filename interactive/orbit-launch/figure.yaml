@@ -1,0 +1,56 @@
+# M1, chapter 12, fig:launch-family. A planet launched sideways at the distance r0 from the Sun with the speed k v_c.
+# The reader sets k and sees the orbit, its eccentricity e, its semi-major axis a and its period T. A closed orbit
+# comes from the Go simulation sims/M1/orbit, run in the WebAssembly bundle of M1 (sims/web/M1): velocity Verlet over
+# one period. An open orbit is the conic of eq:launch-orbit. The still picture figs/M1/m1-12-launch-family.py draws
+# five of these orbits; the start value k = 1.2 is between two of them, as in the orbit figure of phb.
+sim: M1
+inputs:
+  - key: k100
+    label:
+      en: "Launch speed, <var>v</var>/<var>v</var><sub>c</sub>"
+      vi: "Tốc độ ban đầu, <var>v</var>/<var>v</var><sub>c</sub>"
+    min: 50
+    max: 150
+    step: 5
+    start: 120
+readout:
+  - key: k
+    label: "<var>v</var>/<var>v</var><sub>c</sub>"
+    digits: 2
+  - key: e
+    label: "<var>e</var>"
+    digits: 2
+  - key: a
+    label: "<var>a</var>"
+    unit: "<var>r</var><sub>0</sub>"
+    digits: 2
+  - key: T
+    label: "<var>T</var>"
+    unit: "<var>T</var><sub>c</sub>"
+    digits: 2
+say:
+  circle:
+    en: "A circle: the speed is the speed of the circular orbit."
+    vi: "Một đường tròn: tốc độ bằng tốc độ của quỹ đạo tròn."
+  inside:
+    en: "A closed ellipse inside the circle: the launch point is the farthest point, and the planet comes back each period."
+    vi: "Một elip khép kín bên trong đường tròn: điểm phóng là điểm xa nhất, và hành tinh quay lại sau mỗi chu kì."
+  outside:
+    en: "A closed ellipse outside the circle: the launch point is the nearest point, and the farthest point is {far} times as far from the Sun as the launch point."
+    vi: "Một elip khép kín bên ngoài đường tròn: điểm phóng là điểm gần nhất, và điểm xa nhất cách Mặt Trời xa gấp {far} lần điểm phóng."
+  open:
+    en: "An open orbit: the planet escapes and does not come back."
+    vi: "Một quỹ đạo hở: hành tinh thoát ra xa và không quay lại."
+# The values of T and far come from the bundle; far is the largest distance from the Sun on the Verlet track (36000
+# steps, 360 points), the same as model.Track of sims/M1/orbit run natively (to 1e-9).
+checks:
+  - in: {k100: 100}
+    out: {k: 1, e: 0, a: 1, T: 1, say: circle}
+  - in: {k100: 70}
+    out: {e: 0.51, a: 0.66225165562913912, T: 0.53893275415308572, far: 1.0000001316937348, say: inside}
+  - in: {k100: 120}
+    out: {e: 0.44, a: 1.7857142857142858, T: 2.3862610885037889, far: 2.57142877532003, say: outside}
+  - in: {k100: 135}
+    out: {T: 13.372187697958939, far: 10.267682579747284, say: outside}
+  - in: {k100: 145}
+    out: {e: 1.1025, a: null, T: null, far: null, say: open}
