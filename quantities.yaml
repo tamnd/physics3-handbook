@@ -1207,7 +1207,7 @@
   dim: L
   unit: m
   home: M2/07-travelling-waves
-  chapters: [M2/08-standing-waves]
+  chapters: [M2/08-standing-waves, M2/12-interference]
 - symbol: \lambda
   name: wavelength
   dim: L
@@ -1533,11 +1533,13 @@
   dim: L^-1
   unit: rad/m
   home: M2/11-waves-in-space
+  chapters: [M2/12-interference]
 - symbol: \lambda
   name: wavelength
   dim: L
   unit: m
   home: M2/11-waves-in-space
+  chapters: [M2/12-interference]
 - symbol: \mu
   name: mass per length of a string
   dim: M L^-1
@@ -1578,6 +1580,7 @@
   dim: M T^-3
   unit: W/m^2
   home: M2/11-waves-in-space
+  chapters: [M2/12-interference]
 - symbol: P
   name: power carried by a wave
   dim: M L^2 T^-3
@@ -1689,6 +1692,26 @@
   name: intensity of one source by itself
   dim: M T^-3
   unit: W/m^2
+  home: M2/12-interference
+- symbol: \psi
+  name: wave at a point, the sum of the waves that meet there
+  dim: L
+  unit: m
+  home: M2/12-interference
+- symbol: \alpha
+  name: phase of the first wave at a point, or any angle in a sum of complex exponentials
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+- symbol: \beta
+  name: phase of the second wave at a point
+  dim: 1
+  unit: rad
+  home: M2/12-interference
+- symbol: \chi
+  name: random part of the phase difference of two sources
+  dim: 1
+  unit: rad
   home: M2/12-interference
 - symbol: L
   name: distance from the two sources to the line or the screen where the waves meet

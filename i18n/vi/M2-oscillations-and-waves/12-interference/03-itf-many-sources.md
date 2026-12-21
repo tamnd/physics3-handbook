@@ -1,7 +1,7 @@
 ---
 title: Nhiều nguồn
 source: content/M2-oscillations-and-waves/12-interference/03-itf-many-sources.md
-source_hash: "40c9a9b0"
+source_hash: "abd912d1"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -80,9 +80,9 @@ Một loa cột có $N = 8$ loa nhỏ trên một đường thẳng đứng, cá
 
 $$ \sin\theta = \frac{\lambda}{N d} = \frac{\qty{0.343}{m}}{8 \times \qty{0.20}{m}} = 0.2144, \qquad \theta = \pm\qty{12.4}{°} . $$
 
-Các điểm nửa công suất ở chỗ $I = \frac{1}{2} N^2 I_1$, tức là ở chỗ $\sin^2(4\phi)/\sin^2(\phi/2) = 32$. Phương trình này không có nghiệm dạng đóng. Máy tính tìm nghiệm bằng phương pháp chia đôi giữa $\phi = 0$ và $\phi = 2\pi/8$: $\phi = \qty{0.3503}{rad}$. Với $k = 2\pi/\lambda = \qty{18.32}{rad/m}$, ta có $\sin\theta = \phi/(kd) = 0{,}3503/(18{,}32 \times 0{,}20) = 0{,}0956$, nên $\theta = \pm\qty{5.5}{°}$. Một chùm chính thứ hai cần $\sin\theta = \lambda/d = 1{,}715$, lớn hơn 1. Vậy không có: khoảng cách giữa các loa ngắn hơn một bước sóng.
+Các điểm nửa công suất ở chỗ $I = \frac{1}{2} N^2 I_1$, tức là ở chỗ $\sin^2(4\phi)/\sin^2(\phi/2) = 32$. Phương trình này không có nghiệm dạng đóng. Máy tính tìm nghiệm bằng phương pháp chia đôi giữa 0 và $2\pi/8$: $\phi = \qty{0.3503}{rad}$. Với $k = 2\pi/\lambda = \qty{18.32}{rad/m}$, ta có $\sin\theta = \phi/(kd) = 0{,}3503/(18{,}32 \times 0{,}20) = 0{,}0956$, nên $\theta = \pm\qty{5.5}{°}$. Một chùm chính thứ hai cần $\sin\theta = \lambda/d = 1{,}715$, lớn hơn 1. Vậy không có: khoảng cách giữa các loa ngắn hơn một bước sóng.
 
-*Kiểm tra.* Tại số không đầu tiên, bước pha là $\phi = kd\sin\theta = 18{,}32 \times 0{,}20 \times 0{,}2144 = \qty{0.786}{rad} = \qty{45.0}{°}$. Tám bước $\qty{45.0}{°}$ tạo thành một vòng đầy đủ, nên chuỗi tám mũi tên khép lại, đúng như phải thế tại một số không. Hình dạng chùm sóng trong @fig:itf-line-array đúng ở xa loa cột, ngoài khoảng $(Nd)^2/\lambda = (\qty{1.60}{m})^2/\qty{0.343}{m} = \qty{7.5}{m}$. Ở $\qty{20}{m}$, chùm sóng giữa các điểm nửa công suất là một dải cao khoảng $2 \times \qty{20}{m} \times \tan\qty{5.5}{°} = \qty{3.9}{m}$.
+*Kiểm tra.* Tại số không đầu tiên, $\sin\theta = \lambda/(Nd)$, nên bước pha $kd\sin\theta$ là $\phi = k\lambda/N = 2\pi/8 = \qty{0.785}{rad} = \qty{45.0}{°}$. Tám bước $\qty{45.0}{°}$ tạo thành một vòng đầy đủ, nên chuỗi tám mũi tên khép lại, đúng như phải thế tại một số không. Hình dạng chùm sóng trong @fig:itf-line-array đúng ở xa loa cột, ngoài khoảng $(Nd)^2/\lambda = (\qty{1.60}{m})^2/\qty{0.343}{m} = \qty{7.5}{m}$. Ở $\qty{20}{m}$, chùm sóng giữa các điểm nửa công suất là một dải cao khoảng $2 \times \qty{20}{m} \times \tan\qty{5.5}{°} = \qty{3.9}{m}$.
 :::
 
 ::: figure fig:itf-line-array {fig=m2-12-line-array width=1}
@@ -120,7 +120,7 @@ $$ \phi_0 = k d\sin\theta_0 = \qty{18.32}{rad/m} \times \qty{0.20}{m} \times 0.5
 
 Độ trễ thời gian là
 
-$$ \Delta t = \frac{d\sin\theta_0}{v} = \frac{\qty{0.20}{m} \times 0.5}{\qty{343}{m/s}} = \qty{292}{\mu s} . $$
+$$ \Delta t = \frac{d}{v}\sin\theta_0 = \frac{\qty{0.20}{m} \times 0.5}{\qty{343}{m/s}} = \qty{292}{\mu s} . $$
 
 Mỗi loa bắt đầu muộn hơn loa bên dưới nó $\qty{292}{\mu s}$, nên loa trên cùng bị trễ nhiều nhất. Theo @eq:itf-grating, mảng không có búp cách tử khi $d < \lambda/(1 + \sin\theta_0) = \qty{0.343}{m}/1{,}5 = \qty{0.229}{m}$. Khoảng cách $\qty{0.20}{m}$ ngắn hơn, nên không có búp cách tử.
 

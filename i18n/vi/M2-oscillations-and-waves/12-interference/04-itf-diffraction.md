@@ -1,7 +1,7 @@
 ---
 title: Nhiễu xạ
 source: content/M2-oscillations-and-waves/12-interference/04-itf-diffraction.md
-source_hash: "7367b55d"
+source_hash: "c516bc29"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Lấy $N$ nguồn với khoảng cách $d = a/N$, bước pha $\phi = kd\sin\the
 
 $$ |\tilde{\psi}| = \frac{A_0}{N} \left| \frac{\sin(\Phi/2)}{\sin(\Phi/(2N))} \right| = A_0 \left| \frac{\sin(\Phi/2)}{N\sin(\Phi/(2N))} \right| . $$
 
-Khi $N$ tăng, góc $\Phi/(2N)$ nhỏ dần, và $\sin x \approx x$ khi $x$ nhỏ. Vậy $N\sin(\Phi/(2N)) \to \Phi/2$, và $|\tilde{\psi}| \to A_0|\sin(\Phi/2)/(\Phi/2)|$. Ở phía thẳng trước, $\Phi = 0$ và biên độ bằng $A_0$. Gọi $I_0$ là cường độ ở phía thẳng trước, cùng khoảng cách tới khe. Cường độ tỉ lệ với bình phương biên độ, nên
+Khi $N$ tăng, góc $\Phi/(2N)$ nhỏ dần, và $\sin(\Phi/(2N)) \approx \Phi/(2N)$. Vậy $N\sin(\Phi/(2N)) \to \Phi/2$, và $|\tilde{\psi}| \to A_0|\sin(\Phi/2)/(\Phi/2)|$. Ở phía thẳng trước, $\Phi = 0$ và biên độ bằng $A_0$. Gọi $I_0$ là cường độ ở phía thẳng trước, cùng khoảng cách tới khe. Cường độ tỉ lệ với bình phương biên độ, nên
 
 $$ I = I_0 \left[ \frac{\sin(\Phi/2)}{\Phi/2} \right]^2 , \qquad \Phi = k a\sin\theta . $$ {#eq:itf-gap-intensity}
 :::
@@ -65,7 +65,7 @@ Một cánh cửa là một khe cao cỡ $\qty{2}{m}$ và rộng dưới $\qty{1
 ::: example ex:itf-door (Âm qua một cánh cửa)
 Một cánh cửa rộng $a = \qty{0.90}{m}$ mở trên tường của một căn phòng. Âm từ hành lang tới cửa dưới dạng sóng phẳng, thẳng góc. Trong mặt phẳng nằm ngang, tìm xem âm lan ra trong phòng thế nào ở $f = \qty{200}{Hz}$ và ở $f = \qty{5.0}{kHz}$. Lấy $v = \qty{343}{m/s}$ [@cramer1993].
 
-*Lời giải.* Ở $\qty{200}{Hz}$ bước sóng là $\lambda = v/f = \qty{1.715}{m}$. Bước sóng này dài hơn bề rộng cửa, nên @eq:itf-gap-zero sẽ cần $\sin\theta = \lambda/a = 1{,}715/0{,}90 = 1{,}91$. Không có số không nào, và âm lấp đầy căn phòng phía sau cửa. Ở $\qty{5.0}{kHz}$, $\lambda = \qty{0.0686}{m}$, và
+*Lời giải.* Ở $f = \qty{200}{Hz}$ bước sóng là $\lambda = v/f = \qty{1.715}{m}$. Bước sóng này dài hơn bề rộng cửa, nên @eq:itf-gap-zero sẽ cần $\sin\theta = \lambda/a = 1{,}715/0{,}90 = 1{,}91$. Không có số không nào, và âm lấp đầy căn phòng phía sau cửa. Ở $f = \qty{5.0}{kHz}$, $\lambda = v/f = \qty{0.0686}{m}$, và
 
 $$ \sin\theta = \frac{\lambda}{a} = \frac{\qty{0.0686}{m}}{\qty{0.90}{m}} = 0.0762, \qquad \theta = \qty{4.4}{°} . $$
 
@@ -83,7 +83,7 @@ Cùng hiện tượng vật lí đó tác động lên sóng nước. Một bế
 ::: example ex:itf-harbour (Sóng lừng qua cửa cảng)
 Một con sóng lừng có chu kì $T = \qty{10}{s}$ tới thẳng góc một đê chắn sóng thẳng có cửa cảng rộng $a = \qty{200}{m}$. Nước sâu $h = \qty{10}{m}$ ở mọi nơi. Tìm bước sóng và góc của các số không đầu tiên phía sau cửa cảng.
 
-*Lời giải.* Bước sóng suy ra từ hệ thức tán sắc của sóng nước, @eq:dsp-water. Với sóng dài như vậy, số hạng sức căng mặt ngoài nhỏ hơn một phần $10^7$ của số hạng trọng lực, nên $\omega^2 = gk\tanh(kh)$, với $\omega = 2\pi/T = \qty{0.628}{rad/s}$. Phương trình này không có nghiệm dạng đóng cho $k$. Máy tính cho $k = \qty{0.0680}{rad/m}$, nên $kh = 0{,}680$ và $\lambda = 2\pi/k = \qty{92.4}{m}$. Ở nước sâu, cùng chu kì sẽ cho $\lambda = gT^2/(2\pi) = \qty{156}{m}$, nên ở đây độ sâu có ảnh hưởng. Theo @eq:itf-gap-zero,
+*Lời giải.* Bước sóng suy ra từ hệ thức tán sắc của sóng nước, @eq:dsp-water. Với sóng dài như vậy, số hạng sức căng mặt ngoài nhỏ hơn một phần $10^7$ của số hạng trọng lực, nên $\omega^2 = gk\tanh(kh)$, với $\omega = 2\pi/T = \qty{0.628}{rad/s}$. Phương trình này không có nghiệm dạng đóng cho $k$. Máy tính cho $k = \qty{0.0680}{rad/m}$, nên $kh = 0{,}680$ và $\lambda = 2\pi/k = \qty{92.4}{m}$. Ở nước sâu, cùng chu kì sẽ cho bước sóng $gT^2/(2\pi) = \qty{156}{m}$, nên ở đây độ sâu có ảnh hưởng. Theo @eq:itf-gap-zero,
 
 $$ \sin\theta = \frac{\lambda}{a} = \frac{\qty{92.4}{m}}{\qty{200}{m}} = 0.462, \qquad \theta = \qty{27.5}{°} . $$
 

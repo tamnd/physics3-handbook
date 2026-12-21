@@ -47,7 +47,7 @@ Two sources in phase, seen from above. (a) Look for the curves where the crests 
 Far from the two sources, each hyperbola comes close to a straight line through $O$. So far away a quiet line is a direction, and one angle describes it. Let $\theta$ be the angle of the direction of $P$ from the perpendicular bisector, measured at $O$, positive toward $S_1$.
 
 ::: derivation der:itf-far-delta (The path difference far away)
-Put $P$ at the distance $r$ from $O$ in the direction $\theta$, so $P = (r\cos\theta, r\sin\theta)$. With $S_1 = (0, d/2)$ and $S_2 = (0, -d/2)$,
+Put $P$ at the distance $r$ from $O$ in the direction $\theta$, at the point $(r\cos\theta, r\sin\theta)$. With $S_1 = (0, d/2)$ and $S_2 = (0, -d/2)$,
 $$ r_1^2 = r^2 - rd\sin\theta + \frac{d^2}{4}, \qquad r_2^2 = r^2 + rd\sin\theta + \frac{d^2}{4}. $$
 Subtract, and use $r_2^2 - r_1^2 = (r_2 - r_1)(r_2 + r_1)$:
 $$ \Delta = r_2 - r_1 = \frac{2rd\sin\theta}{r_1 + r_2}. $$
@@ -87,11 +87,11 @@ The far-away angle is also the direction of the asymptote of each hyperbola. For
 ::: example ex:itf-quiet-near (A quiet line near the speakers)
 You walk along a line $\qty{3.00}{m}$ in front of the speakers of @ex:itf-two-speakers, parallel to $S_1 S_2$, on the side of $S_1$. Where on this line is the first quiet point? Compare the exact result with the far-away rule.
 
-*Solution.* The first quiet line has $\Delta = \lambda/2 = \qty{0.2522}{m}$. In @eq:itf-hyperbola, $\Delta/2 = \qty{0.1261}{m}$ and $d^2/4 - \Delta^2/4 = \qty{0.25}{m^2} - \qty{0.0159}{m^2} = \qty{0.2341}{m^2}$. At $x = \qty{3.00}{m}$,
+*Solution.* With $d = \qty{1.00}{m}$ and $\lambda = \qty{0.5044}{m}$, the first quiet line has $\Delta = \lambda/2 = \qty{0.2522}{m}$. In @eq:itf-hyperbola, $\Delta/2 = \qty{0.1261}{m}$ and $d^2/4 - \Delta^2/4 = \qty{0.25}{m^2} - \qty{0.0159}{m^2} = \qty{0.2341}{m^2}$. At $x = \qty{3.00}{m}$,
 
 $$ y = \frac{\Delta}{2}\sqrt{1 + \frac{x^2}{d^2/4 - \Delta^2/4}} = (\qty{0.1261}{m})\sqrt{1 + 38.45} = \qty{0.792}{m}. $$
 
-The far-away rule gives the direction $\sin\theta = 0.2522$, so $\tan\theta = 0.2522/\sqrt{1 - 0.2522^2} = 0.2606$, and $y = x\tan\theta = \qty{0.782}{m}$. The two results differ by $\qty{1.0}{cm}$. For the second quiet line, $\Delta = 3\lambda/2$, the same steps give $y = \qty{3.492}{m}$ and $\qty{3.471}{m}$, $\qty{2.1}{cm}$ apart.
+The far-away rule gives the direction $\sin\theta = 0.2522$, so $\tan\theta = 0.2522/\sqrt{1 - 0.2522^2} = 0.2606$, and $y = x\tan\theta = \qty{3.00}{m} \times 0.2606 = \qty{0.782}{m}$. The two results differ by $\qty{1.0}{cm}$. For the second quiet line, $\Delta = 3\lambda/2$, the same steps give $\qty{3.492}{m}$ and $\qty{3.471}{m}$, $\qty{2.1}{cm}$ apart.
 
 *Check.* At $\qty{3.00}{m}$ the walker is three times $d$ from the speakers, and the far-away rule is good to about one percent, as the derivation said. @fig:itf-asymptotes shows the two hyperbolas and their asymptotes.
 :::

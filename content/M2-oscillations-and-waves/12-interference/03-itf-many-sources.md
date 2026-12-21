@@ -76,9 +76,9 @@ A column speaker has $N = 8$ small speakers in a vertical line, $d = \qty{0.20}{
 
 $$ \sin\theta = \frac{\lambda}{N d} = \frac{\qty{0.343}{m}}{8 \times \qty{0.20}{m}} = 0.2144, \qquad \theta = \pm\qty{12.4}{°} . $$
 
-The half-power points are where $I = \frac{1}{2} N^2 I_1$, that is where $\sin^2(4\phi)/\sin^2(\phi/2) = 32$. This equation has no closed solution. A computer finds it by bisection between $\phi = 0$ and $\phi = 2\pi/8$: $\phi = \qty{0.3503}{rad}$. With $k = 2\pi/\lambda = \qty{18.32}{rad/m}$, this is $\sin\theta = \phi/(kd) = 0.3503/(18.32 \times 0.20) = 0.0956$, so $\theta = \pm\qty{5.5}{°}$. A second main beam needs $\sin\theta = \lambda/d = 1.715$, which is larger than 1. So there is none: the spacing is shorter than one wavelength.
+The half-power points are where $I = \frac{1}{2} N^2 I_1$, that is where $\sin^2(4\phi)/\sin^2(\phi/2) = 32$. This equation has no closed solution. A computer finds it by bisection between 0 and $2\pi/8$: $\phi = \qty{0.3503}{rad}$. With $k = 2\pi/\lambda = \qty{18.32}{rad/m}$, this is $\sin\theta = \phi/(kd) = 0.3503/(18.32 \times 0.20) = 0.0956$, so $\theta = \pm\qty{5.5}{°}$. A second main beam needs $\sin\theta = \lambda/d = 1.715$, which is larger than 1. So there is none: the spacing is shorter than one wavelength.
 
-*Check.* At the first zero the phase step is $\phi = kd\sin\theta = 18.32 \times 0.20 \times 0.2144 = \qty{0.786}{rad} = \qty{45.0}{°}$. Eight steps of $\qty{45.0}{°}$ make one full turn, so the chain of eight arrows closes, as it must at a zero. The pattern of @fig:itf-line-array holds far from the column, beyond about $(Nd)^2/\lambda = (\qty{1.60}{m})^2/\qty{0.343}{m} = \qty{7.5}{m}$. At $\qty{20}{m}$, the beam between the half-power points is a band about $2 \times \qty{20}{m} \times \tan\qty{5.5}{°} = \qty{3.9}{m}$ high.
+*Check.* At the first zero, $\sin\theta = \lambda/(Nd)$, so the phase step $kd\sin\theta$ is $\phi = k\lambda/N = 2\pi/8 = \qty{0.785}{rad} = \qty{45.0}{°}$. Eight steps of $\qty{45.0}{°}$ make one full turn, so the chain of eight arrows closes, as it must at a zero. The pattern of @fig:itf-line-array holds far from the column, beyond about $(Nd)^2/\lambda = (\qty{1.60}{m})^2/\qty{0.343}{m} = \qty{7.5}{m}$. At $\qty{20}{m}$, the beam between the half-power points is a band about $2 \times \qty{20}{m} \times \tan\qty{5.5}{°} = \qty{3.9}{m}$ high.
 :::
 
 ::: figure fig:itf-line-array {fig=m2-12-line-array width=1}
@@ -116,7 +116,7 @@ $$ \phi_0 = k d\sin\theta_0 = \qty{18.32}{rad/m} \times \qty{0.20}{m} \times 0.5
 
 The time delay is
 
-$$ \Delta t = \frac{d\sin\theta_0}{v} = \frac{\qty{0.20}{m} \times 0.5}{\qty{343}{m/s}} = \qty{292}{\mu s} . $$
+$$ \Delta t = \frac{d}{v}\sin\theta_0 = \frac{\qty{0.20}{m} \times 0.5}{\qty{343}{m/s}} = \qty{292}{\mu s} . $$
 
 Each speaker starts $\qty{292}{\mu s}$ later than the speaker below it, so the top speaker is the most delayed. By @eq:itf-grating, the array has no grating lobe while $d < \lambda/(1 + \sin\theta_0) = \qty{0.343}{m}/1.5 = \qty{0.229}{m}$. The spacing $\qty{0.20}{m}$ is shorter, so there is none.
 

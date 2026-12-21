@@ -273,6 +273,10 @@ path difference of two waves, r_2 - r_1: hiệu đường đi của hai sóng, r
 angle of a direction from the perpendicular bisector of the sources: góc của một hướng tính từ đường trung trực của các nguồn
 phase difference of two waves at a point; phase step of an array: độ lệch pha của hai sóng tại một điểm; bước pha của một mảng
 intensity of one source by itself: cường độ của riêng một nguồn
+wave at a point, the sum of the waves that meet there: sóng tại một điểm, tổng của các sóng gặp nhau ở đó
+phase of the first wave at a point, or any angle in a sum of complex exponentials: pha của sóng thứ nhất tại một điểm, hoặc một góc bất kỳ trong một tổng các hàm mũ phức
+phase of the second wave at a point: pha của sóng thứ hai tại một điểm
+random part of the phase difference of two sources: phần ngẫu nhiên của hiệu pha của hai nguồn
 distance from the two sources to the line or the screen where the waves meet: khoảng cách từ hai nguồn đến đường thẳng hoặc màn nơi các sóng gặp nhau
 number of sources of an array: số nguồn của một mảng
 width of a gap: độ rộng của một khe
