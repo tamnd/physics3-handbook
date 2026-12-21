@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-02-months.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'new Moon': 'trăng non'
+'one sidereal month later': 'một tháng thiên văn sau'
+'about 2 more days': 'thêm khoảng 2 ngày'
+'not to scale': 'không theo tỉ lệ'
+'$T_\mathrm{syn}\;(\mathrm{d})$': '$T_\mathrm{syn}\;(\mathrm{d})$'
+'Two panels. (a) A view from the north, not to scale: the Sun on the left and an arc of the orbit of the Earth. At the lower place the Moon is between the Earth and the Sun, a new Moon. One sidereal month later the Earth has moved 27 degrees along its orbit, to the upper place, and the Moon points the same way among the stars as before, so it is not yet between the Earth and the Sun. It needs about two more days to reach the next new Moon, drawn dashed. (b) A graph of the 24 intervals between the 25 new Moons of 2026 and 2027 from JPL Horizons, one dot each, against the time. They run from 29.28 to 29.81 days, above and below a dashed line at the mean, 29.53 days.': 'Hai hình. (a) Hình nhìn từ phía bắc, không theo tỉ lệ: Mặt Trời ở bên trái và một cung của quỹ đạo Trái Đất. Ở vị trí dưới, Mặt Trăng ở giữa Trái Đất và Mặt Trời, lúc trăng non. Một tháng thiên văn sau, Trái Đất đã đi được 27 độ trên quỹ đạo, đến vị trí trên, và Mặt Trăng hướng về cùng một phía giữa các ngôi sao như trước, nên nó chưa ở giữa Trái Đất và Mặt Trời. Nó cần thêm khoảng hai ngày để đến lần trăng non tiếp theo, vẽ bằng nét đứt. (b) Đồ thị 24 khoảng thời gian giữa 25 lần trăng non của năm 2026 và 2027 theo JPL Horizons, mỗi khoảng một chấm, theo thời gian. Chúng nằm trong khoảng từ 29,28 đến 29,81 ngày, ở trên và dưới một đường nét đứt ở giá trị trung bình, 29,53 ngày.'

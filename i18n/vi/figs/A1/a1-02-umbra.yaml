@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-02-umbra.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'umbra': 'bóng tối'
+'penumbra': 'bóng nửa tối'
+'not to scale': 'không theo tỉ lệ'
+'A diagram, not to scale, of the Sun on the left, a large disc of radius R sun, and a smaller sphere of radius R on the right at the distance d. The two outer lines that touch both bodies on the same side meet on the axis behind the sphere at the tip of the umbra, a dark cone of length L that narrows to a point. The two lines that cross on the axis between the bodies bound the penumbra, a light grey cone that widens behind the sphere around the umbra. At the distance x behind the sphere the radius of the umbra r u and the radius of the penumbra r p are marked.': 'Sơ đồ, không theo tỉ lệ, với Mặt Trời ở bên trái, một đĩa lớn bán kính R Mặt Trời, và một quả cầu nhỏ hơn bán kính R ở bên phải, cách nó khoảng cách d. Hai đường ngoài tiếp xúc với cả hai vật ở cùng một phía gặp nhau trên trục phía sau quả cầu, tại đỉnh của bóng tối, một hình nón sẫm dài L thu hẹp lại thành một điểm. Hai đường cắt nhau trên trục giữa hai vật giới hạn bóng nửa tối, một hình nón xám nhạt mở rộng ra phía sau quả cầu, bao quanh bóng tối. Ở khoảng cách x phía sau quả cầu có đánh dấu bán kính của bóng tối r u và bán kính của bóng nửa tối r p.'

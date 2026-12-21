@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-02-eratosthenes-numbers.py in Vietnamese.
+'stadion of 157.5 m': 'stadion 157,5 m'
+'stadion of 166.7 m': 'stadion 166,7 m'
+'stadion of 185 m': 'stadion 185 m'
+'true latitudes, 788 km': 'vĩ độ thật, 788 km'
+'GRS80, 40 008 km': 'GRS80, 40 008 km'
+'39 400 km': '39 400 km'
+'41 700 km': '41 700 km'
+'46 300 km': '46 300 km'
+'39 900 km': '39 900 km'
+'km': 'km'
+'A dot chart of the circumference of the Earth in kilometres, on a scale marked from 38 000 to 46 000 km. Three dots are the 250 000 stadia of Eratosthenes with three lengths of the stadion: 157.5 metres gives 39 400 km, 166.7 metres gives 41 700 km and 185 metres gives 46 300 km. A fourth, hollow dot is the same method with the true latitudes of Alexandria and Aswan and the 788 km between their parallels: 39 900 km. A dashed vertical line marks the circumference through the poles, 40 008 km, from the GRS80 ellipsoid.': 'Một biểu đồ chấm của chu vi Trái Đất tính bằng kilômét, trên một thang chia từ 38 000 đến 46 000 km. Ba chấm là 250 000 stadia của Eratosthenes với ba độ dài của stadion: 157,5 mét cho 39 400 km, 166,7 mét cho 41 700 km và 185 mét cho 46 300 km. Chấm thứ tư, rỗng, là cùng phương pháp đó với vĩ độ thật của Alexandria và Aswan và 788 km giữa hai vĩ tuyến của chúng: 39 900 km. Một đường thẳng đứng đứt nét đánh dấu chu vi qua hai cực, 40 008 km, theo elipxoit GRS80.'

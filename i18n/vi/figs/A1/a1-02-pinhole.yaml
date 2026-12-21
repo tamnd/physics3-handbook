@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-02-pinhole.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'foil': 'lá nhôm'
+'card': 'tấm bìa'
+'not to scale': 'không theo tỉ lệ'
+'A side view, not to scale. On the left is the Sun, of diameter D sub Sun, at the distance d sub Sun from a small hole in a sheet of foil. A ray from the top of the Sun and a ray from the bottom cross at the hole and go on to a card at the distance x behind it, where they mark the ends of an image of diameter d, upside down. The two triangles, from the Sun to the hole and from the hole to the image, share the angle theta sub Sun at the hole. The hole has the size a, and the edges of the image are blurred over about a.': 'Hình nhìn từ bên cạnh, không theo tỉ lệ. Bên trái là Mặt Trời, có đường kính D chỉ số Mặt Trời, ở khoảng cách d chỉ số Mặt Trời đến một lỗ nhỏ trên một tấm lá nhôm. Một tia từ đỉnh Mặt Trời và một tia từ đáy Mặt Trời cắt nhau ở lỗ rồi đi tiếp đến một tấm bìa ở khoảng cách x sau lỗ, nơi chúng đánh dấu hai đầu của một ảnh có đường kính d, lộn ngược. Hai tam giác, từ Mặt Trời đến lỗ và từ lỗ đến ảnh, có chung góc theta chỉ số Mặt Trời ở lỗ. Lỗ có kích thước a, và mép của ảnh bị nhòe trong khoảng a.'

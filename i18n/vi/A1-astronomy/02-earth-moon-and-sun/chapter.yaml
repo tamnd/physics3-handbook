@@ -1,0 +1,11 @@
+title: Trái Đất, Mặt Trăng và Mặt Trời
+budget: 64
+concepts: [lunar-phase, sidereal-month, synodic-month, umbra, penumbra, lunar-eclipse, solar-eclipse, saros, angular-size]
+figures: [a1-02-opening, a1-02-predict, a1-02-round-evidence, a1-02-eratosthenes, a1-02-eratosthenes-numbers, a1-02-shadow-day, a1-02-hanoi-hcmc, a1-02-phases-orbit, a1-02-phase-angle, a1-02-lit-fraction, a1-02-months, a1-02-moonrise, a1-02-earthshine, a1-02-umbra, a1-02-eclipse-kinds, a1-02-angular-sizes, a1-02-nodes, a1-02-eclipse-limits, a1-02-lunar-eclipse-2025, a1-02-umbra-on-earth, a1-02-eclipse-paths, a1-02-saros, a1-02-small-angle, a1-02-aristarchus, a1-02-aristarchus-ratio, a1-02-hipparchus, a1-02-moon-distances, a1-02-moon-parallax, a1-02-llr, a1-02-tide-range, a1-02-lod-history, a1-02-lab-setup, a1-02-pinhole, a1-02-shadow-readings, a1-02-pinhole-readings, a1-02-lab-results, a1-02-mis-phases-shadow, a1-02-mis-moon-turns, a1-02-mis-far-side, a1-02-exr-two-cities, a1-02-exr-crescent, a1-02-exr-annular, a1-02-exr-shadow-speed, a1-02-exr-aristarchus-error, a1-02-exr-pinhole-moon, a1-02-exr-lab-data]
+sims: [skychart]
+data: [horizons-moon]
+sources: [bowen2004, heath1913, toomer1974, ptolemy1998, vanhelden1985, williams2024, horizons2026, espenak2026, meeus1998, williams2016, stephenson2016, wells1963, williams2000, russell1991, fraknoi2022]
+source: content/A1-astronomy/02-earth-moon-and-sun/chapter.yaml
+source_hash: "c427d5b3"
+translator: agent:m1ch12
+reviewed_by: ""

@@ -4,8 +4,11 @@
 //
 //	go run ./A1/skychart -out A1/skychart/out
 //
-// It writes sky.csv (the sky of the place at the instant), year.csv (the Sun through 2027), sun-events.csv (the
-// sunrise, noon and sunset against the NOAA solar calculator) and summary.json.
+// It writes sky.csv (the sky of the place at the instant), year.csv (the Sun through 2027), days.csv (the solar noon
+// of the place and the phase of the Moon for each day of 2027), sun-events.csv (the sunrise, noon and sunset against
+// the NOAA solar calculator) and summary.json. With no -out it prints the sky, with the solar noon of the date and the
+// phase of the Moon at the instant in its first lines. It is also the simulation of A1, Chapter 2, for the noon
+// shadow and the phases.
 package main
 
 import (
@@ -56,6 +59,12 @@ type Summary struct {
 	NoonAlt        map[string]float64 `json:"noon_alt"`         // altitude of the Sun at the solar noon of the solstices of 2027
 	DayLength60    float64            `json:"day_length_60n_h"` // hours from sunrise to sunset at 60 N on 2027-06-21
 	SunRatioHanoi  float64            `json:"sun_ratio_hanoi"`  // sin(noon altitude) in June over December, Hanoi
+	NoonLocal      string             `json:"noon_local"`       // the solar noon of the date at the place, local time
+	NoonDec        float64            `json:"noon_dec"`         // the declination of the Sun at that noon, degrees
+	NoonAltDate    float64            `json:"noon_alt_date"`    // the altitude of the Sun at that noon, degrees
+	MoonElong      float64            `json:"moon_elong"`       // the elongation of the Moon at the instant, degrees
+	MoonPhase      float64            `json:"moon_phase"`       // its phase angle, degrees
+	MoonLit        float64            `json:"moon_lit"`         // the lit fraction of its disk
 	EqTimeMin      float64            `json:"eqtime_min"`       // the smallest equation of time of 2027, minutes
 	EqTimeMinDate  string             `json:"eqtime_min_date"`
 	EqTimeMax      float64            `json:"eqtime_max"`
@@ -110,6 +119,7 @@ func run(args []string, w io.Writer) error {
 	}
 	sky := model.Sky(t, p[0], p[1])
 	if *out == "" {
+		writeDay(w, t, p)
 		return writeSky(w, sky, t, p)
 	}
 	if err := os.MkdirAll(*out, 0o755); err != nil {
@@ -156,6 +166,13 @@ func run(args []string, w io.Writer) error {
 	r, _, st := model.SunEvents(2027, time.June, 21, 60, p[1], p[2])
 	s.DayLength60 = st.T.Sub(r.T).Hours()
 	s.Refraction10, s.Refraction21 = model.Refraction(10), model.Refraction(21)
+	var noon time.Time
+	noon, s.NoonDec, s.NoonAltDate = Noon(t, p)
+	s.NoonLocal = noon.Format("2006-01-02 15:04:05")
+	s.MoonElong, s.MoonPhase, s.MoonLit = model.MoonPhase(t)
+	if err := write(*out, "days.csv", cmd+Days(2027, p)); err != nil {
+		return err
+	}
 
 	year, lo, hi := Year(2027, p)
 	s.EqTimeMin, s.EqTimeMinDate = lo.v, lo.date
@@ -193,6 +210,38 @@ func writeSky(w io.Writer, sky []model.Body, t time.Time, p [3]float64) error {
 		}
 	}
 	return nil
+}
+
+// Noon returns the solar noon of the local date of t at the place p, in local time, with the declination and the
+// altitude of the Sun at that instant.
+func Noon(t time.Time, p [3]float64) (time.Time, float64, float64) {
+	_, noon, _ := model.SunEvents(t.Year(), t.Month(), t.Day(), p[0], p[1], p[2])
+	alt, _ := model.SunAltAz(noon.T, p[0], p[1])
+	return noon.T.In(time.FixedZone("", int(p[2]*3600))), model.SunPlace(noon.T).Dec, alt
+}
+
+// writeDay prints the solar noon of the date and the phase of the Moon at the instant t, as two comment lines.
+func writeDay(w io.Writer, t time.Time, p [3]float64) {
+	noon, dec, alt := Noon(t, p)
+	e, ph, k := model.MoonPhase(t)
+	fmt.Fprintf(w, "# solar noon %s, the Sun at altitude %.4f, declination %.4f degrees\n", noon.Format("15:04:05"), alt,
+		dec)
+	fmt.Fprintf(w, "# Moon: elongation %.2f, phase angle %.2f degrees, lit fraction %.4f\n", e, ph, k)
+}
+
+// Days returns, for each day of the year y at the place p, the solar noon (local time), the declination and the
+// altitude of the Sun at it, and the phase of the Moon at 20:00 local time.
+func Days(y int, p [3]float64) string {
+	var b strings.Builder
+	b.WriteString("date,noon_local,noon_dec_deg,noon_alt_deg,moon_elong_deg,moon_phase_deg,moon_lit\n")
+	loc := time.FixedZone("", int(p[2]*3600))
+	for d := time.Date(y, 1, 1, 20, 0, 0, 0, loc); d.Year() == y; d = d.AddDate(0, 0, 1) {
+		noon, dec, alt := Noon(d, p)
+		e, ph, k := model.MoonPhase(d)
+		fmt.Fprintf(&b, "%s,%s,%.4f,%.4f,%.3f,%.3f,%.4f\n", d.Format("2006-01-02"), noon.Format("15:04:05"), dec, alt,
+			e, ph, k)
+	}
+	return b.String()
 }
 
 type extreme struct {

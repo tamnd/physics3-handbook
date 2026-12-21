@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-02-exr-pinhole-moon.py in Vietnamese.
+'Moon': 'Mặt Trăng'
+'hole': 'lỗ'
+'card': 'tấm bìa'
+'not to scale': 'không theo tỉ lệ'
+'A side view, not to scale. On the left is the full Moon. Two narrow bands of rays, one from its top edge and one from its bottom edge, cross in a small hole of width a in a sheet and go on to a card at the distance x behind the hole. Each band is as wide as the hole. The angle theta between the two bands is the angular size of the Moon. On the card the middles of the two bands are theta x apart, and the whole image is theta x plus a wide.': 'Hình nhìn từ bên cạnh, không theo tỉ lệ. Bên trái là Mặt Trăng tròn. Hai dải tia hẹp, một dải từ mép trên và một dải từ mép dưới của nó, cắt nhau ở một lỗ nhỏ có bề rộng a trên một tấm chắn rồi đi tiếp đến một tấm bìa ở khoảng cách x sau lỗ. Mỗi dải rộng bằng lỗ. Góc theta giữa hai dải là kích thước góc của Mặt Trăng. Trên tấm bìa, giữa của hai dải cách nhau theta x, và cả ảnh rộng theta x cộng a.'

@@ -3058,6 +3058,126 @@
   dim: 1
   unit: rad
   home: A1/01-the-sky-from-your-window
+- symbol: d
+  name: distance
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: R
+  name: radius of a sphere
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: C
+  name: circumference of the Earth
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: z
+  name: angle of the Sun from the zenith
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: s
+  name: length of a shadow or of an arc
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: h
+  name: height above the ground or range of the tide
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: \psi
+  name: phase angle of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: E
+  name: elongation of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: k
+  name: lit fraction of the disc of the Moon
+  dim: 1
+  unit: 1
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{sid}
+  name: sidereal month
+  dim: T
+  unit: s
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{syn}
+  name: synodic month
+  dim: T
+  unit: s
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{yr}
+  name: length of the year
+  dim: T
+  unit: s
+  home: A1/02-earth-moon-and-sun
+- symbol: L
+  name: length of the umbra or height of a stick
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: r_u
+  name: radius of the umbra
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: r_p
+  name: radius of the penumbra
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: s_u
+  name: angular radius of the umbra
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: s_M
+  name: angular radius of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: s_\odot
+  name: angular radius of the Sun
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: b
+  name: angle from the centre of the shadow to the centre of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: \theta
+  name: angular size
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: \pi_M
+  name: horizontal parallax of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: \pi_\odot
+  name: horizontal parallax of the Sun
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: h_M
+  name: range of the tide from the Moon
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: h_\odot
+  name: range of the tide from the Sun
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
 - symbol: I
   name: electric current
   dim: I

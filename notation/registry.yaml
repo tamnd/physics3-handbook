@@ -79,6 +79,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the shear factor of a map
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the lit fraction of the disc of the Moon
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -192,6 +195,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the polar angle of spherical coordinates, from the +z axis
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the angular size
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -493,6 +499,9 @@ symbols:
         meaning: the coefficient of the cosine term
       - scope: F3/07-line-surface
         meaning: a path, or a curve
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the circumference of the Earth
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -546,6 +555,9 @@ symbols:
         meaning: the length of a pendulum
       - scope: E1/06-current
         meaning: the length of a wire
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the length of the umbra
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -743,6 +755,10 @@ symbols:
     meaning: the length of the sidereal day
     concept: sidereal-day
     volume: A1
+    local:
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the sidereal month
   - latex: '\theta_\mathrm{L}'
     macro: '\theta_\mathrm{L}'
     meaning: the local sidereal time
@@ -752,6 +768,52 @@ symbols:
     macro: '\delta_\odot'
     meaning: the declination of the Sun
     concept: declination
+    volume: A1
+  # A1 Astronomy, chapter 2
+  - latex: '\psi'
+    macro: '\psi'
+    meaning: the phase angle of the Moon
+    volume: A1
+  - latex: 'T_\mathrm{syn}'
+    macro: 'T_\mathrm{syn}'
+    meaning: the synodic month
+    concept: synodic-month
+    volume: A1
+  - latex: 'r_u'
+    macro: 'r_u'
+    meaning: the radius of the umbra
+    concept: umbra
+    volume: A1
+  - latex: 'r_p'
+    macro: 'r_p'
+    meaning: the radius of the penumbra
+    concept: penumbra
+    volume: A1
+  - latex: 's_u'
+    macro: 's_u'
+    meaning: the angular radius of the umbra
+    concept: umbra
+    volume: A1
+  - latex: '\pi_M'
+    macro: '\pi_M'
+    meaning: the horizontal parallax of the Moon
+    volume: A1
+  - latex: '\pi_\odot'
+    macro: '\pi_\odot'
+    meaning: the horizontal parallax of the Sun
+    volume: A1
+  - latex: 's_\odot'
+    macro: 's_\odot'
+    meaning: the angular radius of the Sun
+    concept: angular-size
+    volume: A1
+  - latex: 'h_M'
+    macro: 'h_M'
+    meaning: the range of the tide from the Moon
+    volume: A1
+  - latex: 'h_\odot'
+    macro: 'h_\odot'
+    meaning: the range of the tide from the Sun
     volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
@@ -809,6 +871,10 @@ symbols:
   - latex: 'E'
     meaning: the energy of the oscillator
     volume: M2
+    local:
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the elongation of the Moon from the Sun
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -1283,6 +1349,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the third Cartesian coordinate, along the axis of a body
+      # A1 chapter 2, Earth, Moon and Sun
+      - scope: A1/02-earth-moon-and-sun
+        meaning: the angle of the noon Sun from the zenith
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
