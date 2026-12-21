@@ -12,13 +12,13 @@ Hãy quay lại ba đường ray của @fig:opening-cart-tracks. Mỗi lần sà
 
 [Galileo Galilei]{.idx key="Galileo"} đã làm cùng phép ngoại suy đó với một quả bóng lăn trên các mặt phẳng nghiêng [@galilei1914, Third and Fourth Days]. Cho một quả bóng lăn xuống một mặt nghiêng rồi lăn lên một mặt nghiêng thứ hai, như trên @fig:ramps-thought-experiment. Với các mặt nghiêng nhẵn, quả bóng lên mặt thứ hai đến gần đúng độ cao mà nó bắt đầu lăn. Bây giờ làm cho mặt nghiêng thứ hai thoải hơn. Quả bóng vẫn lên đến gần cùng độ cao đó, nên nó lăn một quãng dài hơn dọc mặt nghiêng rồi mới dừng. Làm mặt thứ hai thoải hơn nữa, quãng đường lại dài hơn nữa. Khi mặt thứ hai nằm ngang, quả bóng không bao giờ lên lại được độ cao ban đầu. Nó lăn tiếp, và khi không có ma sát, nó lăn mãi với tốc độ mà nó có ở chân mặt nghiêng.
 
-::: figure fig:ramps-thought-experiment {fig=m1-03-ramps-thought-experiment interactive=ramps-thought-experiment width=1 alt="A ball rolls down a ramp on the left from a height h. On the right three second ramps of lower and lower slope rise to the same height h, at longer and longer distances. A fourth, level track goes on to the right edge with no end."}
+::: figure fig:ramps-thought-experiment {fig=m1-03-ramps-thought-experiment interactive=ramps-thought-experiment width=1 alt="Một quả bóng lăn xuống một mặt nghiêng bên trái từ độ cao h. Bên phải, ba mặt nghiêng thứ hai có độ dốc nhỏ dần đi lên đến cùng độ cao h, ở những khoảng cách xa dần. Một đường ray thứ tư nằm ngang chạy tới mép phải và không có điểm kết thúc."}
 Các mặt phẳng nghiêng của Galileo. Một quả bóng thả ra ở độ cao $h$ lên mỗi mặt nghiêng thứ hai đến cùng độ cao $h$ khi không có ma sát. Độ dốc càng nhỏ, quả bóng lăn càng xa; trên đường nằm ngang, nó không bao giờ dừng. Trên trang web, bạn đặt độ dốc của mặt nghiêng thứ hai và xem quả bóng lăn.
 :::
 
 Các mặt nghiêng cho thấy một quy luật, và quy luật đó cần được kiểm tra. Các mặt nghiêng không bao giờ hết ma sát, và quả bóng lên đến độ cao hơi thấp hơn độ cao ban đầu. [Đệm khí]{.idx key="đệm khí"} là phép kiểm tra hiện đại. @fig:air-track-coast cho thấy một xe trượt tự chạy trên đệm khí nằm ngang sau một cú đẩy. Trong phạm vi các vạch sai số của bản ghi, tốc độ của xe không đổi trên suốt chiều dài đường ray.
 
-::: figure fig:air-track-coast {fig=m1-03-air-track-coast width=0.9 alt="Points with error bars of speed against time for a glider on a level air track, from 0 to 3 seconds. All points lie near 0.50 metres per second. A horizontal line through them fits within the error bars."}
+::: figure fig:air-track-coast {fig=m1-03-air-track-coast width=0.9 alt="Các điểm có thanh sai số biểu diễn tốc độ theo thời gian của một xe trượt trên đệm khí nằm ngang, từ 0 đến 3 giây. Mọi điểm đều nằm gần 0,50 mét trên giây. Một đường nằm ngang đi qua chúng nằm trong các thanh sai số."}
 Một xe trượt tự chạy trên đệm khí nằm ngang. Các điểm là tốc độ lấy từ một video điện thoại mô phỏng, 30 khung hình mỗi giây, với sai số \qty{1}{mm} ở mỗi vị trí; mỗi vạch là một độ bất định chuẩn. Đường thẳng là tốc độ không đổi \qty{0.50}{m/s}, và các điểm phân tán quanh nó khoảng một vạch. Bài thí nghiệm của chương này hướng dẫn bạn tự lấy một bản ghi như vậy.
 :::
 
@@ -42,7 +42,7 @@ Lean phát biểu định luật 1 cho một vật có vị trí $\mathbf{r}(t)$
 
 Vận tốc luôn được đo đối với một hệ quy chiếu: một hệ trục và các đồng hồ gắn với một vật nào đó, chẳng hạn mặt đất hay một ô tô (Chương 2 của tập này). Định luật 1 không thể đúng trong mọi hệ quy chiếu. @fig:inertial-and-not cho thấy lý do. Một đĩa trượt trượt trên mặt băng nhẵn, không có gì đẩy nó sang ngang. Nhìn từ mặt đất, đĩa chuyển động thẳng với tốc độ không đổi, đúng như định luật 1 nói. Nhìn từ một bàn xoay quay phía trên mặt băng, cũng đĩa đó chuyển động trên một đường cong. Trong hệ quy chiếu của bàn xoay, vận tốc của đĩa thay đổi, nhưng không có vật nào đẩy đĩa. Sự thay đổi đó đến từ sự quay của hệ quy chiếu, không phải từ một lực.
 
-::: figure fig:inertial-and-not {fig=m1-03-inertial-and-not width=1 alt="Two panels. Left: in the frame of the ground the path of a puck is a straight line with dots at equal spacing. Right: in the frame of a turning table the path of the same puck curls into a curve, with dots at unequal spacing."}
+::: figure fig:inertial-and-not {fig=m1-03-inertial-and-not width=1 alt="Hai hình. Bên trái: trong hệ quy chiếu mặt đất, quỹ đạo của một đĩa trượt là một đường thẳng với các chấm cách đều nhau. Bên phải: trong hệ quy chiếu của một bàn quay, quỹ đạo của cùng đĩa trượt đó cuộn thành một đường cong, với các chấm cách nhau không đều."}
 Một đĩa trượt, hai hệ quy chiếu. (a) Trong hệ quy chiếu mặt đất, đĩa chuyển động thẳng với tốc độ \qty{0.50}{m/s}; các chấm đánh dấu vị trí của đĩa sau mỗi \qty{0.2}{s}. (b) Trong hệ quy chiếu của một bàn quay với tốc độ góc 0,5 rad/s, cũng chuyển động đó là một đường cong. Không có lực nào uốn cong nó: hệ quy chiếu quay bên dưới đĩa.
 :::
 

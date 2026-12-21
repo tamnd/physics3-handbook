@@ -20,7 +20,7 @@ Phương trình chuyển động $m\ddot{x} = F(t, x, v)$ giải được bằng
 
 @fig:summary-three-laws đặt các định luật cạnh nhau.
 
-::: figure fig:summary-three-laws {fig=m1-03-summary-three-laws width=1 alt="Three panels. First: a puck with no force moves on a straight line with equally spaced dots. Second: a cart with a net force arrow and an acceleration arrow in the same direction. Third: two carts that push on each other with equal and opposite arrows."}
+::: figure fig:summary-three-laws {fig=m1-03-summary-three-laws width=1 alt="Ba hình. Thứ nhất: một đĩa trượt không chịu lực nào chuyển động trên một đường thẳng với các chấm cách đều nhau. Thứ hai: một xe với một mũi tên hợp lực và một mũi tên gia tốc cùng hướng. Thứ ba: hai xe đẩy nhau, với các mũi tên bằng nhau và ngược chiều."}
 Ba định luật trong một hình. (a) Định luật 1: khi hợp lực bằng không, vận tốc không đổi. (b) Định luật 2: gia tốc có hướng của hợp lực, và có độ lớn $F_\text{net}/m$. (c) Định luật 3: hai vật đẩy nhau bằng các lực có cùng độ lớn và ngược hướng, mỗi lực tác dụng lên một vật.
 :::
 

@@ -28,7 +28,7 @@ Một lò xo ở một độ giãn cố định truyền cho vật chuẩn \qty{
 Hai lực tác dụng lên một vật khối lượng \qty{2.0}{kg} nằm trên mặt bàn nằm ngang nhẵn, như trên @fig:exr-two-forces. $\mathbf{F}_1$ có độ lớn \qty{6.0}{N} theo trục $x$, và $\mathbf{F}_2$ có độ lớn \qty{8.0}{N} hợp với trục $x$ góc \qty{60}{\degree}. Tìm độ lớn và hướng của hợp lực, và gia tốc của vật.
 :::
 
-::: figure fig:exr-two-forces {fig=m1-03-exr-two-forces width=0.6 alt="Top view of a body on a table with two force arrows: F1 of 6 newtons along x and F2 of 8 newtons at 60 degrees to x."}
+::: figure fig:exr-two-forces {fig=m1-03-exr-two-forces width=0.6 alt="Hình nhìn từ trên xuống một vật trên mặt bàn với hai mũi tên lực: F1 bằng 6 niutơn theo x và F2 bằng 8 niutơn ở góc 60 độ so với x."}
 Hai lực của @exr:two-forces-angle, nhìn từ trên xuống.
 :::
 
@@ -42,7 +42,7 @@ Hai lực của @exr:two-forces-angle, nhìn từ trên xuống.
 Một khối \qty{5.0}{kg} nằm trên sàn nằm ngang không ma sát. Một sợi dây kéo nó với lực \qty{20}{N} hướng lên, hợp với phương ngang góc \qty{30}{\degree}, như trên @fig:exr-block-angle. (a) Tìm gia tốc của khối. (b) Tìm phản lực pháp tuyến của sàn. (c) Lực kéo theo cùng sợi dây phải bằng bao nhiêu để nhấc khối lên khỏi sàn?
 :::
 
-::: figure fig:exr-block-angle {fig=m1-03-exr-block-angle width=0.7 alt="A block on a level floor pulled by a rope at 30 degrees above the horizontal with a force of 20 newtons."}
+::: figure fig:exr-block-angle {fig=m1-03-exr-block-angle width=0.7 alt="Một khối hộp trên sàn nằm ngang được một sợi dây kéo ở góc 30 độ phía trên phương ngang với lực 20 niutơn."}
 Khối của @exr:block-pulled-angle và sợi dây kéo nó.
 :::
 
@@ -50,7 +50,7 @@ Khối của @exr:block-pulled-angle và sợi dây kéo nó.
 Một buồng thang máy \qty{440}{kg} chở một người \qty{60}{kg} đứng trên một cân sức khỏe, như trên @fig:exr-lift-rope. Dây cáp kéo buồng lên với lực \qty{5.5}{kN}. (a) Vẽ giản đồ lực của buồng cùng với người, coi là một vật, và tìm gia tốc. (b) Vẽ giản đồ lực của người, và tìm số chỉ của cân tính bằng kilôgam. (c) Lực căng bằng bao nhiêu thì cân chỉ \qty{60}{kg}?
 :::
 
-::: figure fig:exr-lift-rope {fig=m1-03-exr-lift-rope width=0.6 alt="A lift car hangs from a cable with tension 5.5 kilonewtons. Inside, a person stands on a scale."}
+::: figure fig:exr-lift-rope {fig=m1-03-exr-lift-rope width=0.6 alt="Một buồng thang máy treo vào một dây cáp có lực căng 5,5 kilôniutơn. Bên trong, một người đứng trên cái cân."}
 Thang máy của @exr:lift-scale-rope.
 :::
 
@@ -70,7 +70,7 @@ Một quyển sách \qty{1.2}{kg} nằm trên bàn, và một bàn tay ấn xu�
 Ba khối \qty{1.0}{kg}, \qty{2.0}{kg} và \qty{3.0}{kg} nằm thành một hàng trên một mặt bàn nằm ngang không ma sát. Hai sợi dây nhẹ nối chúng với nhau, như trong @fig:exr-three-blocks. Một bàn tay kéo khối \qty{3.0}{kg} bằng một lực nằm ngang \qty{12}{N}. (a) Tìm gia tốc và lực căng của mỗi sợi dây. (b) Bây giờ bàn tay kéo khối \qty{1.0}{kg} với cùng lực đó theo chiều ngược lại. Tìm lại hai lực căng. Vẽ giản đồ lực của từng khối.
 :::
 
-::: figure fig:exr-three-blocks {fig=m1-03-exr-three-blocks width=0.8 alt="Three blocks of 1, 2 and 3 kilograms in a row on a table, joined by two strings. A force of 12 newtons pulls the 3 kilogram block to the right."}
+::: figure fig:exr-three-blocks {fig=m1-03-exr-three-blocks width=0.8 alt="Ba khối hộp 1, 2 và 3 kilôgam xếp thành một hàng trên mặt bàn, nối với nhau bằng hai sợi dây. Một lực 12 niutơn kéo khối 3 kilôgam sang phải."}
 Ba khối của @exr:three-blocks.
 :::
 
@@ -78,7 +78,7 @@ Ba khối của @exr:three-blocks.
 Một máy Atwood có hai vật \qty{1.0}{kg}. Một gia trọng nhỏ \qty{0.10}{kg} đặt trên vật bên phải, như trong @fig:exr-atwood-rider. Hệ bắt đầu chuyển động từ trạng thái nghỉ. (a) Tìm gia tốc và lực căng của dây. (b) Tìm lực của vật tác dụng lên gia trọng. (c) Sau khi vật bên phải đi xuống \qty{0.40}{m}, một vòng chặn nhấc gia trọng ra. Tìm tốc độ của các vật tại thời điểm này, và mô tả chuyển động của chúng sau đó.
 :::
 
-::: figure fig:exr-atwood-rider {fig=m1-03-exr-atwood-rider width=0.5 alt="An Atwood machine with two masses of 1.0 kilogram. A small rider of 0.10 kilogram sits on the right mass. A ring is fixed 0.40 metres below the rider."}
+::: figure fig:exr-atwood-rider {fig=m1-03-exr-atwood-rider width=0.5 alt="Một máy Atwood với hai vật nặng 1,0 kilôgam. Một gia trọng nhỏ 0,10 kilôgam đặt trên vật bên phải. Một vòng chặn được gắn cố định ở phía dưới gia trọng 0,40 mét."}
 Máy Atwood có gia trọng của @exr:atwood-rider. Vòng chặn cho vật bên phải đi qua và giữ gia trọng lại.
 :::
 
@@ -90,7 +90,7 @@ Một khối khối lượng $m_1$ nằm trên một mặt bàn nằm ngang khô
 Một sợi xích đồng chất dài \qty{1.0}{m} nằm trên một mặt bàn nằm ngang không ma sát, với \qty{0.20}{m} buông qua một mép bàn nhẵn, như trong @fig:exr-chain-table. Xích bắt đầu chuyển động từ trạng thái nghỉ. (a) Chứng minh rằng phần dài $y$ buông qua mép bàn thoả mãn $\ddot{y} = (g/L)y$. (b) Giải phương trình này với các điều kiện ban đầu của bài toán. (c) Tìm thời điểm xích rời khỏi bàn, và tốc độ của nó lúc đó.
 :::
 
-::: figure fig:exr-chain-table {fig=m1-03-exr-chain-table width=0.6 alt="A chain lies on a table with a length y hanging over the edge. The total length is L."}
+::: figure fig:exr-chain-table {fig=m1-03-exr-chain-table width=0.6 alt="Một sợi xích nằm trên mặt bàn, với một đoạn dài y buông qua mép bàn. Chiều dài toàn bộ là L."}
 Sợi xích của @exr:chain-table. Phần dài buông qua mép bàn là $y$, và chiều dài toàn bộ là $L$.
 :::
 
@@ -112,7 +112,7 @@ Bộ dữ liệu `berlin-2009-100m` cho thời gian của Bolt tại mỗi mốc
 Chiếc ô tô 1,5 t của bạn bị hết ắc quy trên một con đường dốc lên \qty{10}{\degree} so với phương ngang. Một người bạn muốn kéo nó lên dốc bằng một dây kéo chịu được \qty{5.0}{kN}, như trong @fig:exr-tow-rope. Ma sát lăn của ô tô bằng khoảng 1,5 phần trăm trọng lượng của nó. Bạn muốn đạt tốc độ đi bộ \qty{1.4}{m/s} trong khoảng \qty{3}{s}. Dây có đủ bền không? Người lái xe kéo cần tránh điều gì?
 :::
 
-::: figure fig:exr-tow-rope {fig=m1-03-exr-tow-rope width=0.8 alt="Two cars on a road that climbs at 10 degrees. A tow rope joins the front car to the car behind it."}
+::: figure fig:exr-tow-rope {fig=m1-03-exr-tow-rope width=0.8 alt="Hai ô tô trên một con đường dốc lên 10 độ. Một sợi dây kéo nối ô tô phía trước với ô tô phía sau nó."}
 Việc kéo xe của @exr:tow-rope.
 :::
 
