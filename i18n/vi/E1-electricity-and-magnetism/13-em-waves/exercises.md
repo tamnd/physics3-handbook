@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/13-em-waves/exercises.md
-source_hash: "08eb7ac2"
+source_hash: "03aed17b"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Một cáp đồng trục nhìn từ đầu, với dòng điện hướng ra kh�
 :::
 
 ::: exercise exr:emw-charging-capacitor {level=3 kind=derivation}
-Một tụ điện có hai bản tròn bán kính $R$ cách nhau $d$, với $d \ll R$. Một dòng điện $I$ nạp điện cho nó. Bỏ qua trường bên ngoài hai bản. (a) Tìm $\mathbf{E}$ giữa hai bản khi điện tích là $Q$. (b) Dùng định luật Ampère-Maxwell (Chương 12) cho một đường tròn bán kính $R$ giữa hai bản để tìm $\mathbf{B}$ ở mép. (c) Tìm $\mathbf{S}$ ở mép, và chứng tỏ rằng nó hướng vào khe. (d) Chứng tỏ rằng công suất chảy vào qua mặt bên của khe bằng tốc độ biến đổi của năng lượng $Q^2/(2C)$. Năng lượng của một tụ điện đi vào từ đâu?
+Một tụ điện có hai bản tròn bán kính $R$ cách nhau $d$, với $d \ll R$. Một dòng điện $I$ nạp điện cho nó. Bỏ qua trường bên ngoài hai bản. (a) Tìm $\mathbf{E}$ giữa hai bản khi điện tích là $Q$. (b) Dùng định luật Ampère-Maxwell (@law:mxw-ampere-maxwell) cho một đường tròn bán kính $R$ giữa hai bản để tìm $\mathbf{B}$ ở mép. (c) Tìm $\mathbf{S}$ ở mép, và chứng tỏ rằng nó hướng vào khe. (d) Chứng tỏ rằng công suất chảy vào qua mặt bên của khe bằng tốc độ biến đổi của năng lượng $Q^2/(2C)$. Năng lượng của một tụ điện đi vào từ đâu?
 :::
 
 ::: exercise exr:emw-laser-pointer {level=2 kind=estimation}

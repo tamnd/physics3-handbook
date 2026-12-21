@@ -2,9 +2,9 @@
 title: The wave equation
 ---
 
-Chapter 12 ended with the four equations of Maxwell. In a region of empty space, with no charges and no currents, they are
+Chapter 12 ended with the four equations of Maxwell (@sec:mxw-equations). In a region of empty space, with no charges and no currents, they are (@eq:mxw-vacuum)
 $$ \nabla\cdot\mathbf{E} = 0 , \qquad \nabla\cdot\mathbf{B} = 0 , \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , \qquad \nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:emw-vacuum}
-The last two equations tie the two fields together. A magnetic field that changes in time makes an electric field that circles it (Faraday's law, Chapter 10). An electric field that changes in time makes a magnetic field that circles it (the displacement current of Chapter 12). So a changing $\mathbf{E}$ makes a changing $\mathbf{B}$, which makes a changing $\mathbf{E}$, and so on. Can the two fields keep each other going, far from any charge? This section shows that they can. The pattern of the fields then moves through space, at a speed that the equations fix.
+The last two equations tie the two fields together. A magnetic field that changes in time makes an electric field that circles it (Faraday's law, Chapter 10). An electric field that changes in time makes a magnetic field that circles it (the displacement current of @sec:mxw-displacement). So a changing $\mathbf{E}$ makes a changing $\mathbf{B}$, which makes a changing $\mathbf{E}$, and so on. Can the two fields keep each other going, far from any charge? This section shows that they can. The pattern of the fields then moves through space, at a speed that the equations fix.
 
 ## A step that moves
 
@@ -33,7 +33,7 @@ The front cannot move at any speed we like. Faraday's law needs a moving $\mathb
 
 The step is a special pattern. Now take any pattern of the same kind: $\mathbf{E}$ along $x$ and $\mathbf{B}$ along $y$, with sizes that depend on $z$ and $t$ but not on $x$ or $y$,
 $$ \mathbf{E} = E_x(z, t)\,\hat{\mathbf{x}} , \qquad \mathbf{B} = B_y(z, t)\,\hat{\mathbf{y}} . $$
-The divergences are zero, because $E_x$ does not change along $x$ and $B_y$ does not change along $y$. In the curl of $\mathbf{E}$, written in components as in Chapter 12, the only term that is not zero is $\partial E_x/\partial z$, in the $y$ component. In the curl of $\mathbf{B}$ the only term is $-\partial B_y/\partial z$, in the $x$ component. So the two curl equations of @eq:emw-vacuum become
+The divergences are zero, because $E_x$ does not change along $x$ and $B_y$ does not change along $y$. In the curl of $\mathbf{E}$, written in components as in @eq:mxw-curl-cartesian, the only term that is not zero is $\partial E_x/\partial z$, in the $y$ component. In the curl of $\mathbf{B}$ the only term is $-\partial B_y/\partial z$, in the $x$ component. So the two curl equations of @eq:emw-vacuum become
 $$ \frac{\partial E_x}{\partial z} = -\frac{\partial B_y}{\partial t} , \qquad \frac{\partial B_y}{\partial z} = -\mu_0\varepsilon_0\,\frac{\partial E_x}{\partial t} . $$ {#eq:emw-curl-1d}
 Each equation says how a change in space of one field goes with a change in time of the other. We can remove $B_y$ from the pair.
 
@@ -109,6 +109,10 @@ The two curl equations @eq:emw-curl-1d say how each field changes in time from h
 
 ::: figure fig:emw-fdtd {fig=e1-13-fdtd width=1 interactive=maxwell1d}
 A pulse of $E_x$ computed with the method of Yee, at three times. Grey band: a slab in which $\varepsilon_0$ is replaced by $4\varepsilon_0$. (a) The pulse in vacuum. (b) The pulse has met the face of the slab. (c) Look at the sign of the pulse that goes back, and at the length of the pulse inside the slab.
+:::
+
+::: simulation sim:emw-maxwell1d (A pulse of light, step by step) {sim=maxwell1d}
+The program `sims/E1/maxwell1d` makes @fig:emw-fdtd. It has 1600 cells of \qty{1}{mm} and the step $c\,\Delta t = \Delta z/2$, and it starts a pulse 30 cells wide. In vacuum the pulse moves at 0.99990 of $c$: on the grid a short wave is a little slower than light. At the slab, the pulse that goes back has the height $-0.3337$, and the pulse that goes on has the height $0.6662$ and half the length. These are $-1/3$ and $2/3$. The two pulses carry 0.111 and 0.889 of the energy, which are $1/9$ and $8/9$, and the method keeps the sum to $3\times10^{-15}$. With $c\,\Delta t$ a little above $\Delta z$, at $1.001\,\Delta z$, a spike grows by a factor 1.044 in each step and is $3\times10^{7}$ times larger after 400 steps. Change the slab with the flags `-eps` and `-mu`, and the step with `-courant`.
 :::
 
 ::: check chk:emw-wave-equation
