@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E1-electricity-and-magnetism/02-electric-field/03-efl-dipole.md
-source_hash: "44d8878b"
+source_hash: "3ff1ed29"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -31,6 +31,10 @@ Quy đồng mẫu số hai phân số. Tử số là $(z + d/2)^2 - (z - d/2)^2 
 $$ E_z = \frac{2kqzd}{(z^2 - d^2/4)^2} . $$ {#eq:efl-dipole-axis-exact}
 Kết quả này là chính xác. Ở xa lưỡng cực, tại $z \gg d$, số hạng $d^2/4$ nhỏ so với $z^2$, và mẫu số gần bằng $z^4$. Với $p = qd$,
 $$ E_z \approx \frac{2kp}{z^3} . $$ {#eq:efl-dipole-axis}
+:::
+
+::: lean der:efl-dipole-axis
+Lean kiểm tra phép suy ra này với $z \ne 0$, $z - d/2 \ne 0$ và $z + d/2 \ne 0$. Nó chỉ ra rằng hai điện trường cho @eq:efl-dipole-axis-exact. Nó cũng chỉ ra rằng @eq:efl-dipole-axis-exact bằng $2kp/z^3$ nhân với $(z^2/(z^2 - d^2/4))^2$, với $p = qd$, và thừa số này tiến tới $1$ khi $z$ tiến tới vô cùng. Lean cũng kiểm tra @der:efl-dipole-bisector với $y \ne 0$, với $r = \sqrt{y^2 + d^2/4}$. Nó chỉ ra bước đầu của @eq:efl-dipole-bisector-exact, $2(kq/r^2)((d/2)/r) = kp/r^3$. Nó cũng chỉ ra rằng $kp/r^3$ bằng $kp/y^3$ nhân với $(y/r)^3$, và thừa số này tiến tới $1$ khi $y$ tiến tới vô cùng. Hướng của các điện trường là giả thiết trong Lean.
 :::
 
 [Điện trường ở xa]{.idx key="lưỡng cực điện!điện trường ở xa"} chỉ phụ thuộc vào $q$ và $d$ qua tích $p$ của chúng. Một lưỡng cực có điện tích gấp đôi và khoảng cách bằng một nửa có cùng điện trường ở xa. Vì thế $p$, chứ không phải $q$ hay $d$, mô tả một lưỡng cực: trong một phân tử, bạn thậm chí không thể nói các điện tích nằm ở đâu, nhưng bạn đo được $p$.

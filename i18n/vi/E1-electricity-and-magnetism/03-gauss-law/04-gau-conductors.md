@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn và định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/04-gau-conductors.md
-source_hash: "d5fd6394"
+source_hash: "59036aef"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -34,6 +34,10 @@ Ngay bên ngoài mặt, điện trường không thể có thành phần dọc t
 Lấy một hộp dẹt nhỏ cắt ngang mặt, có một mặt đáy diện tích $A$ trong không khí ngay bên ngoài và mặt đáy kia trong kim loại, @fig:gau-conductor-surface (b). Mặt đáy trong kim loại không có thông lượng, vì điện trường ở đó bằng không. Mặt bên không có thông lượng, vì nó ngắn, và điện trường bên ngoài nằm dọc theo nó. Mặt đáy ngoài có thông lượng $EA$, với $E$ là thành phần pháp tuyến của điện trường. Hộp dẹt bao điện tích $\sigma A$, nên $EA = \sigma A/\varepsilon_0$:
 $$ E = \frac{\sigma}{\varepsilon_0} . $$ {#eq:gau-conductor-surface}
 Điện trường hướng ra khỏi mặt ở chỗ $\sigma$ dương, và hướng vào mặt ở chỗ $\sigma$ âm.
+:::
+
+::: lean der:gau-conductor-surface
+Lean kiểm tra bước cuối của phép suy ra này với $\varepsilon_0 \ne 0$ và $A \ne 0$: từ $EA = \sigma A/\varepsilon_0$ nó chỉ ra @eq:gau-conductor-surface. Thông lượng $EA$ qua hộp dẹt là giả thiết trong Lean.
 :::
 
 So sánh kết quả này với điện trường $\sigma/(2\varepsilon_0)$ của một mặt phẳng tích điện, @eq:gau-plane. Với cùng điện tích trên một đơn vị diện tích, điện trường tại một vật dẫn lớn gấp đôi. Một mặt phẳng gửi một nửa thông lượng của nó về mỗi phía. Một vật dẫn không có điện trường bên trong, nên toàn bộ thông lượng đi ra ngoài. Các điện tích khác của vật dẫn cộng thêm vào điện trường của mảnh gần đó ở bên ngoài, và triệt tiêu nó ở bên trong. Ta đã dùng quy tắc này cho mặt đất trong @est:gau-earth-charge. @fig:gau-patch-rest tách điện trường tại mặt vật dẫn thành hai phần này.

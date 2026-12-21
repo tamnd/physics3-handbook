@@ -1,7 +1,7 @@
 ---
 title: Dùng tính đối xứng
 source: content/E1-electricity-and-magnetism/03-gauss-law/03-gau-symmetry.md
-source_hash: "d05188ff"
+source_hash: "7f719779"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -30,6 +30,10 @@ Ba mặt Gauss. (a) Với đối xứng cầu, một mặt cầu: điện trư�
 Một [vỏ cầu]{.idx} mỏng bán kính $R$ mang điện tích $Q$, phân bố đều. Theo tính đối xứng, điện trường hướng theo bán kính, $\mathbf{E} = E(r)\,\hat{\mathbf{r}}$. Lấy mặt Gauss là một mặt cầu bán kính $r$ cùng tâm. Trên mặt đó $\mathbf{E}\cdot\hat{\mathbf{n}} = E(r)$ không đổi, nên thông lượng là $E(r)\,4\pi r^2$. Bên ngoài vỏ, $r > R$, mặt cầu bao toàn bộ $Q$:
 $$ E(r)\,4\pi r^2 = \frac{Q}{\varepsilon_0} , \qquad E(r) = \frac{Q}{4\pi\varepsilon_0 r^2} . $$
 Bên trong, $r < R$, mặt cầu không bao điện tích nào, nên $E(r)\,4\pi r^2 = 0$ và $E(r) = 0$.
+:::
+
+::: lean der:gau-shell
+Lean kiểm tra, với $\varepsilon_0 \ne 0$, bước từ định luật Gauss tới điện trường trong phép suy ra này và trong hai phép suy ra khác. Với vỏ cầu và $r \ne 0$, từ $E(r)\,4\pi r^2 = Q/\varepsilon_0$ nó chỉ ra $E(r) = Q/(4\pi\varepsilon_0r^2)$, và từ $E(r)\,4\pi r^2 = 0$ nó chỉ ra $E(r) = 0$. Trong @der:gau-line, với $r \ne 0$ và $L \ne 0$, từ $E\,2\pi rL = \lambda L/\varepsilon_0$ nó chỉ ra @eq:gau-line. Trong @der:gau-plane, với $A \ne 0$, từ $2EA = \sigma A/\varepsilon_0$ nó chỉ ra @eq:gau-plane. Thông lượng qua các mặt Gauss đến từ tính đối xứng, và chúng là giả thiết trong Lean.
 :::
 
 Đây là câu trả lời cho câu hỏi của chương. Bên ngoài, vỏ cầu có điện trường của một điện tích điểm $Q$ đặt tại tâm, vì thông lượng qua một mặt cầu được xác định bởi điện tích bên trong, và tính đối xứng trải đều thông lượng đó trên mặt cầu. Một điện tích điểm ở tâm cho cùng thông lượng với cùng tính đối xứng, nên nó cho cùng điện trường. Bên trong, điện trường bằng không ở mọi chỗ, không chỉ ở tâm. Đây là kết quả mà phép thử của Cavendish ở Chương 1 và phép thử của @xp:gau-williams dựa vào.

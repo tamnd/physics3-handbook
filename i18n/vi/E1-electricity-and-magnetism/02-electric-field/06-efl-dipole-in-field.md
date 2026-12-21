@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/06-efl-dipole-in-field.md
-source_hash: "cf006a47"
+source_hash: "67816aca"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -15,6 +15,10 @@ Cho $\mathbf{p}$ hợp góc $\theta$ với điện trường đều $\mathbf{E}$
 $$ \tau = 2\,qE\,\frac{d}{2}\sin\theta = pE\sin\theta . $$
 Dưới dạng vectơ, với tích có hướng của M1, Chương 8,
 $$ \boldsymbol{\tau} = \mathbf{p} \times \mathbf{E} . $$ {#eq:efl-dipole-torque}
+:::
+
+::: lean der:efl-dipole-torque
+Lean kiểm tra phép suy ra này với mọi $q$, $d$, $E$ và $\theta$ thực. Nó chỉ ra rằng $2qE(d/2)\sin\theta = pE\sin\theta$, với $p = qd$. Nó cũng dùng tích có hướng của Mathlib cho các vectơ ba thành phần. Điện tích $q$ tại $(d/2)\mathbf{u}$ chịu lực $q\mathbf{E}$, và điện tích $-q$ tại $-(d/2)\mathbf{u}$ chịu lực $-q\mathbf{E}$. Lean chỉ ra rằng mômen lực tổng của hai điện tích là $qd\,\mathbf{u} \times \mathbf{E}$, với mọi vectơ $\mathbf{u}$ và $\mathbf{E}$. Với $\mathbf{p} = qd\,\mathbf{u}$, đây là @eq:efl-dipole-torque. Với $\mathbf{p}$ hợp góc $\theta$ với $\mathbf{E}$ trong mặt phẳng $xy$, nó cũng chỉ ra rằng $\mathbf{p} \times \mathbf{E}$ chỉ có thành phần $z$, bằng $-pE\sin\theta$.
 :::
 
 Mômen lực quay $\mathbf{p}$ về phía $\mathbf{E}$. Nó bằng không khi $\mathbf{p}$ cùng chiều $\mathbf{E}$ ($\theta = 0$) và khi $\mathbf{p}$ ngược chiều $\mathbf{E}$ ($\theta = 180^\circ$), và lớn nhất, bằng $pE$, khi chúng vuông góc.

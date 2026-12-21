@@ -1,7 +1,7 @@
 ---
 title: Điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/02-electric-field/04-efl-continuous.md
-source_hash: "7f99b4e7"
+source_hash: "73d65b19"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -40,6 +40,10 @@ Phần ở độ cao $y$ có điện tích $\mathrm{d}q = \lambda\,\mathrm{d}y$,
 $$ E_x = \int_{-L/2}^{L/2} \frac{k\lambda x\,\mathrm{d}y}{(x^2 + y^2)^{3/2}} . $$
 Phép đổi biến $y = x\tan\theta$ (math3:N1, Chương 12) cho $\int \mathrm{d}y/(x^2 + y^2)^{3/2} = y/(x^2\sqrt{x^2 + y^2})$; bạn có thể kiểm tra bằng cách lấy đạo hàm. Do đó
 $$ E_x = k\lambda x \left[\frac{y}{x^2\sqrt{x^2 + y^2}}\right]_{-L/2}^{L/2} = \frac{k\lambda L}{x\sqrt{x^2 + L^2/4}} = \frac{kQ}{x\sqrt{x^2 + L^2/4}} . $$ {#eq:efl-rod}
+:::
+
+::: lean der:efl-rod
+Lean kiểm tra phép suy ra này với $x > 0$ và mọi $k$, $\lambda$ và $L$. Với tích phân của Mathlib, nó chỉ ra rằng tích phân của $k\lambda x/(x^2 + y^2)^{3/2}$ từ $-L/2$ tới $L/2$ bằng $k\lambda L/(x\sqrt{x^2 + L^2/4})$, như trong @eq:efl-rod. Nó dùng đạo hàm của $y/(x^2\sqrt{x^2 + y^2})$. Lean cũng kiểm tra @der:efl-ring với $R \ne 0$, với điện tích $Q/(2\pi)$ trên một đơn vị góc. Trên vòng, nó chỉ ra rằng tích phân của các thành phần vuông góc với trục, tỉ lệ với $\cos\theta$ và $\sin\theta$, bằng $0$, và các thành phần dọc theo trục cộng lại thành $kQz/(z^2 + R^2)^{3/2}$, như trong @eq:efl-ring. Nó kiểm tra @der:efl-disc với $z > 0$: tích phân của các vòng từ $0$ tới $R$ bằng $2\pi k\sigma(1 - z/\sqrt{z^2 + R^2})$, và $2\pi k = 1/(2\varepsilon_0)$ với $k = 1/(4\pi\varepsilon_0)$ và $\varepsilon_0 \ne 0$. Điện trường của các phần là giả thiết trong Lean.
 :::
 
 Bước 5 kiểm tra kết quả. Ở xa thanh, khi $x \gg L$, căn bậc hai gần bằng $x$, và $E \approx kQ/x^2$: thanh trông như một điện tích điểm, đúng như phải thế. Ở gần thanh, khi $x \ll L$, căn bậc hai gần bằng $L/2$, và

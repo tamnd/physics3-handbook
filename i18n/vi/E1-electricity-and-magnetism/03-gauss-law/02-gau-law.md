@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/02-gau-law.md
-source_hash: "ce91be8c"
+source_hash: "906c0386"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -15,6 +15,10 @@ Một điện tích điểm $q$ nằm ở tâm của một mặt cầu bán kín
 $$ \mathbf{E} = \frac{q}{4\pi\varepsilon_0 r^2}\,\hat{\mathbf{r}} . $$
 Pháp tuyến hướng ra ngoài của mặt cầu là $\hat{\mathbf{n}} = \hat{\mathbf{r}}$, nên $\mathbf{E}\cdot\hat{\mathbf{n}} = q/(4\pi\varepsilon_0 r^2)$ tại mọi điểm của mặt cầu. Giá trị này như nhau tại mọi điểm, nên có thể đưa nó ra ngoài tích phân, và tích phân của $\mathrm{d}A$ trên mặt cầu là diện tích $4\pi r^2$ của nó:
 $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q}{4\pi\varepsilon_0 r^2}\,4\pi r^2 = \frac{q}{\varepsilon_0} . $$ {#eq:gau-sphere-flux}
+:::
+
+::: lean der:gau-sphere-flux
+Lean kiểm tra bước cuối của phép suy ra này với $\varepsilon_0 \ne 0$ và $r \ne 0$: $q/(4\pi\varepsilon_0r^2)$ nhân với $4\pi r^2$ bằng $q/\varepsilon_0$, như trong @eq:gau-sphere-flux. Điện trường theo định luật Coulomb và tích phân trên mặt cầu không có trong Lean.
 :::
 
 Bán kính đã biến mất. @fig:gau-sphere-flux cho thấy lí do. Trên một mặt cầu lớn gấp đôi, điện trường yếu đi bốn lần, nhưng diện tích lớn gấp bốn lần, và tích của chúng không đổi. Trong hình ảnh đường sức, mọi đường đi ra từ điện tích đều đi qua mỗi mặt cầu một lần, và không đường nào bắt đầu hoặc kết thúc giữa hai mặt cầu. Điều này đúng chỉ vì điện trường giảm theo $1/r^2$ và diện tích tăng theo $r^2$. Với một định luật lực $1/r^{2+\epsilon}$, thông lượng sẽ thay đổi theo $r$.

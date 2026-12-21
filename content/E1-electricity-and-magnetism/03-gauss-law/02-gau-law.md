@@ -13,6 +13,10 @@ The outward normal of the sphere is $\hat{\mathbf{n}} = \hat{\mathbf{r}}$, so $\
 $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q}{4\pi\varepsilon_0 r^2}\,4\pi r^2 = \frac{q}{\varepsilon_0} . $$ {#eq:gau-sphere-flux}
 :::
 
+::: lean der:gau-sphere-flux
+Lean checks the last step of this derivation for $\varepsilon_0 \ne 0$ and $r \ne 0$: $q/(4\pi\varepsilon_0r^2)$ times $4\pi r^2$ is $q/\varepsilon_0$, as in @eq:gau-sphere-flux. The field from Coulomb's law and the integral over the sphere are not in Lean.
+:::
+
 The radius has gone. @fig:gau-sphere-flux shows why. On a sphere twice as large the field is four times weaker, but the area is four times larger, and the product stays the same. In the line picture, all the lines that leave the charge cross each sphere once, and no line begins or ends between two spheres. This works only because the field falls as $1/r^2$ and the area grows as $r^2$. With a force law $1/r^{2+\epsilon}$ the flux would change with $r$.
 
 ::: figure fig:gau-sphere-flux {fig=e1-03-sphere-flux width=1}

@@ -28,6 +28,10 @@ $$ E(r)\,4\pi r^2 = \frac{Q}{\varepsilon_0} , \qquad E(r) = \frac{Q}{4\pi\vareps
 Inside, $r < R$, the sphere encloses no charge, so $E(r)\,4\pi r^2 = 0$ and $E(r) = 0$.
 :::
 
+::: lean der:gau-shell
+Lean checks, for $\varepsilon_0 \ne 0$, the step from Gauss's law to the field in this derivation and in two more. For the shell and $r \ne 0$, from $E(r)\,4\pi r^2 = Q/\varepsilon_0$ it shows $E(r) = Q/(4\pi\varepsilon_0r^2)$, and from $E(r)\,4\pi r^2 = 0$ it shows $E(r) = 0$. In @der:gau-line, for $r \ne 0$ and $L \ne 0$, from $E\,2\pi rL = \lambda L/\varepsilon_0$ it shows @eq:gau-line. In @der:gau-plane, for $A \ne 0$, from $2EA = \sigma A/\varepsilon_0$ it shows @eq:gau-plane. The fluxes through the Gaussian surfaces come from the symmetry, and they are assumptions in Lean.
+:::
+
 This is the answer to the question of the chapter. Outside, the shell has the field of a point charge $Q$ at its centre, because the flux through a sphere is fixed by the enclosed charge, and the symmetry spreads it evenly over the sphere. A point charge at the centre gives the same flux with the same symmetry, so it gives the same field. Inside, the field is zero everywhere, not only at the centre. This is the result that the test of Cavendish in Chapter 1 and the test of @xp:gau-williams rely on.
 
 A ball with charge spread through its volume is a set of nested shells. Outside, every shell acts as a point charge at the centre, so the whole ball does too. Inside, at the radius $r$, the shells outside $r$ give no field, and the shells inside $r$ act as a point charge equal to the charge inside $r$. @fig:gau-ball-enclosed shows this for a uniform ball.
