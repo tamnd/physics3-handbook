@@ -5,7 +5,7 @@ title: Misconceptions
 Five wrong ideas about electromagnetic waves are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:emw-needs-medium (Light needs a medium to travel in)
-Sound is a wave of the air and a wave on a string is a wave of the string, so it seems that light must be a wave of something. But the wave equation of @sec:emw-wave-equation came from the equations of Maxwell in empty space, with no charge and no matter: the field itself is what waves. The light of the Sun crosses 150 million kilometres of almost empty space, and the light of distant galaxies crosses much more. In the nineteenth century physicists looked for a medium, the ether, and the experiment of Michelson and Morley in 1887 found no sign of the motion of the Earth through it.
+Sound is a wave of the air and a wave on a string is a wave of the string, so it seems that light must be a wave of something. But the wave equation of @sec:emw-wave-equation came from the equations of Maxwell in empty space, with no charge and no matter: the field itself is what waves. The light of the Sun crosses 150 million kilometres of almost empty space, and the light of distant galaxies crosses much more. In the nineteenth century physicists looked for a medium, the [ether]{.idx}, and the experiment of [Michelson]{.idx key="Michelson, Albert A."} and [Morley]{.idx key="Morley, Edward W."} in 1887 found no sign of the motion of the Earth through it.
 :::
 
 ::: misconception mis:emw-out-of-phase (In a plane wave, E and B are out of phase)

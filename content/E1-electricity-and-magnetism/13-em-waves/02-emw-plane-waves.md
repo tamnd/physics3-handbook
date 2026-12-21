@@ -8,7 +8,7 @@ title: Plane waves and polarization
 
 Take the shape $f(s) = E_0\cos(ks)$ in @sec:emw-wave-equation, with $s = z - ct$. Then
 $$ E_x = E_0\cos(kz - \omega t) , \qquad B_y = \frac{E_0}{c}\cos(kz - \omega t) , \qquad \omega = ck . $$ {#eq:emw-sine}
-The constant $E_0$ is the *amplitude*, the largest value of the field. At one moment, the field repeats along $z$ after the *wavelength* $\lambda$, where $k\lambda = 2\pi$; the constant $k = 2\pi/\lambda$ is the *wave number*. At one point, the field repeats in time after the *period* $T$, where $\omega T = 2\pi$; the *frequency* is $f = 1/T = \omega/(2\pi)$. So $\omega = ck$ says
+The constant $E_0$ is the *amplitude*, the largest value of the field. At one moment, the field repeats along $z$ after the *wavelength* $\lambda$, where $k\lambda = 2\pi$; the constant $k = 2\pi/\lambda$ is the *[wave number]{.idx}*. At one point, the field repeats in time after the *period* $T$, where $\omega T = 2\pi$; the *frequency* is $f = 1/T = \omega/(2\pi)$. So $\omega = ck$ says
 $$ c = f\lambda . $$ {#eq:emw-c-f-lambda}
 In one period the wave moves by one wavelength. @fig:emw-sine shows the two views of the same wave: a snapshot along $z$ and a record in time at one point.
 
@@ -70,29 +70,29 @@ By @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, or \qty{
 
 ## Polarization
 
-The direction of $\mathbf{E}_0$ in @eq:emw-plane-wave is fixed. Such a wave is *linearly polarized*, and the direction of $\mathbf{E}$ is its direction of polarization. The tip of $\mathbf{E}$, seen at one point, goes back and forth along a line. For a wave along $z$, the field can be in any direction in the plane of $x$ and $y$.
+The direction of $\mathbf{E}_0$ in @eq:emw-plane-wave is fixed. Such a wave is *[linearly polarized]{.idx key="polarization!linear"}*, and the direction of $\mathbf{E}$ is its direction of polarization. The tip of $\mathbf{E}$, seen at one point, goes back and forth along a line. For a wave along $z$, the field can be in any direction in the plane of $x$ and $y$.
 
 Add two linearly polarized waves along $z$ with the same frequency, one polarized along $x$ and one along $y$. The sum is again a solution, because the equations are linear:
 $$ E_x = E_{0x}\cos(kz - \omega t) , \qquad E_y = E_{0y}\cos(kz - \omega t + \delta) . $$ {#eq:emw-two-components}
-If the phase difference $\delta$ is zero, the sum is polarized along a line between the axes. If $\delta = \pm 90°$ and $E_{0x} = E_{0y}$, the tip of $\mathbf{E}$ at one point goes round a circle, once in each period: the wave is *circularly polarized*. For other values the tip goes round an ellipse: the wave is *elliptically polarized*. @fig:emw-polarization shows the paths.
+If the phase difference $\delta$ is zero, the sum is polarized along a line between the axes. If $\delta = \pm 90°$ and $E_{0x} = E_{0y}$, the tip of $\mathbf{E}$ at one point goes round a circle, once in each period: the wave is *[circularly polarized]{.idx key="polarization!circular"}*. For other values the tip goes round an ellipse: the wave is *[elliptically polarized]{.idx key="polarization!elliptical"}*. @fig:emw-polarization shows the paths.
 
 ::: figure fig:emw-polarization {fig=e1-13-polarization width=1}
 The path of the tip of $\mathbf{E}$ at one point, seen with the wave coming toward you, for the sum @eq:emw-two-components. (a) Linear, $\delta = 0$. (b) Circular, $E_{0x} = E_{0y}$ and $\delta = 90°$. (c) Elliptical. (d) Unpolarized light: the direction changes at random, too fast for any sensor to follow.
 :::
 
 ::: definition def:emw-polarization (Polarization of a wave)
-The **polarization of a wave** of one frequency is the path that the tip of $\mathbf{E}$ follows at one point: a line, a circle or an ellipse. The light of the Sun and of a lamp is *unpolarized*: it is a sum of waves from a huge number of atoms with random directions and phases. Its direction of $\mathbf{E}$ changes at random every few femtoseconds, much faster than any eye or sensor can follow.
+The **polarization of a wave** of one frequency is the path that the tip of $\mathbf{E}$ follows at one point: a line, a circle or an ellipse. The light of the Sun and of a lamp is *[unpolarized]{.idx key="unpolarized light"}*: it is a sum of waves from a huge number of atoms with random directions and phases. Its direction of $\mathbf{E}$ changes at random every few femtoseconds, much faster than any eye or sensor can follow.
 :::
 
 ## Polarizers
 
-A *polarizer* passes the part of $\mathbf{E}$ along one direction, its axis, and stops the part at a right angle to it. The simplest one is a grid of parallel metal wires, spaced closer than the wavelength (@fig:emw-wire-grid). The part of $\mathbf{E}$ along the wires drives currents in them. The currents make their own wave, which cancels the incident wave behind the grid, and they lose energy as heat. The part of $\mathbf{E}$ across the wires cannot drive a current far, so it passes. The axis of a wire grid is at a right angle to the wires. A grid of wires a few centimetres apart is a polarizer for microwaves; Hertz used one in 1888.
+A *[polarizer]{.idx}* passes the part of $\mathbf{E}$ along one direction, its axis, and stops the part at a right angle to it. The simplest one is a grid of parallel metal wires, spaced closer than the wavelength (@fig:emw-wire-grid). The part of $\mathbf{E}$ along the wires drives currents in them. The currents make their own wave, which cancels the incident wave behind the grid, and they lose energy as heat. The part of $\mathbf{E}$ across the wires cannot drive a current far, so it passes. The axis of a [wire grid]{.idx key="polarizer!wire grid"} is at a right angle to the wires. A grid of wires a few centimetres apart is a polarizer for microwaves; [Hertz]{.idx key="Hertz, Heinrich"} used one in 1888.
 
 ::: figure fig:emw-wire-grid {fig=e1-13-wire-grid width=1}
 A grid of vertical wires as a polarizer. (a) A wave with $\mathbf{E}$ along the wires drives currents $I$ in them and does not pass. (b) A wave with $\mathbf{E}$ across the wires passes. Note that the axis of the polarizer is at a right angle to the wires.
 :::
 
-For light, the wires must be closer than a few hundred nanometres. Edwin Land made such a sheet in 1938: a plastic film that is stretched so that its long molecules line up, and dyed with iodine, which lets electrons move along the molecules [@land1951]. The film acts as a grid of molecular wires. It is in sunglasses, in camera filters, and in every liquid crystal display (LCD): the light that leaves an LCD has passed a polarizer last, so it is linearly polarized. Most OLED screens also have a polarizer on top, to cut the glare of room light.
+For light, the wires must be closer than a few hundred nanometres. [Edwin Land]{.idx key="Land, Edwin"} made such a sheet in 1938: a plastic film that is stretched so that its long molecules line up, and dyed with iodine, which lets electrons move along the molecules [@land1951]. The film acts as a grid of molecular wires. It is in sunglasses, in camera filters, and in every [liquid crystal display]{.idx} (LCD): the light that leaves an LCD has passed a polarizer last, so it is linearly polarized. Most OLED screens also have a polarizer on top, to cut the glare of room light.
 
 ::: derivation der:emw-malus (Malus's law)
 A linearly polarized wave with the amplitude $E_0$ falls on an ideal polarizer whose axis makes the angle $\theta$ with $\mathbf{E}_0$. Write $\mathbf{E}_0$ as a part $E_0\cos\theta$ along the axis and a part $E_0\sin\theta$ across it. Only the first passes. The intensity of a wave, the power per area, is proportional to the square of its amplitude (@sec:emw-energy shows this). So the intensity behind the polarizer is
@@ -100,7 +100,7 @@ $$ I = I_0\cos^2\theta , $$ {#eq:emw-malus}
 where $I_0$ is the intensity of the wave that falls on it. For unpolarized light, $\theta$ takes all values with equal weight. The mean of $\cos^2\theta$ over a full turn is $\tfrac{1}{2}$, so an ideal polarizer passes half of the intensity of unpolarized light, and the light behind it is polarized along the axis.
 :::
 
-Étienne-Louis Malus published the law in 1809, from light reflected by glass, long before anyone knew that light is a wave of fields. @fig:emw-polarizer shows two polarizers in a row, and @fig:emw-malus the law. With the two axes at a right angle, no light passes. Put a third polarizer between them at $45°$, and light passes again: each polarizer takes a new part of the field that passed the one before it (@exr:emw-three-polarizers).
+[Étienne-Louis Malus]{.idx key="Malus, Étienne-Louis"} published [the law]{.idx key="Malus's law"} in 1809, from light reflected by glass, long before anyone knew that light is a wave of fields. @fig:emw-polarizer shows two polarizers in a row, and @fig:emw-malus the law. With the two axes at a right angle, no light passes. Put a third polarizer between them at $45°$, and light passes again: each polarizer takes a new part of the field that passed the one before it (@exr:emw-three-polarizers).
 
 ::: figure fig:emw-polarizer {fig=e1-13-polarizer width=1}
 Unpolarized light passes the first polarizer, P1, and then a second polarizer, P2, whose axis is turned by the angle $\theta$. Short lines on each sheet show its axis. Between the sheets, the arrow shows $\mathbf{E}$ and its part along the axis of P2.

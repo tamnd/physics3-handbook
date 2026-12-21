@@ -1,7 +1,7 @@
 ---
 title: Sóng phẳng và sự phân cực
 source: content/E1-electricity-and-magnetism/13-em-waves/02-emw-plane-waves.md
-source_hash: "a02dfee5"
+source_hash: "9d20f5b0"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Lấy hình dạng $f(s) = E_0\cos(ks)$ ở @sec:emw-wave-equation, với $s = z - ct$. Khi đó
 $$ E_x = E_0\cos(kz - \omega t) , \qquad B_y = \frac{E_0}{c}\cos(kz - \omega t) , \qquad \omega = ck . $$ {#eq:emw-sine}
-Hằng số $E_0$ là *biên độ*, giá trị lớn nhất của trường. Tại một thời điểm, trường lặp lại dọc theo $z$ sau một *bước sóng* $\lambda$, với $k\lambda = 2\pi$; hằng số $k = 2\pi/\lambda$ là *số sóng*. Tại một điểm, trường lặp lại theo thời gian sau một *chu kì* $T$, với $\omega T = 2\pi$; *tần số* là $f = 1/T = \omega/(2\pi)$. Vậy $\omega = ck$ nói rằng
+Hằng số $E_0$ là *biên độ*, giá trị lớn nhất của trường. Tại một thời điểm, trường lặp lại dọc theo $z$ sau một *bước sóng* $\lambda$, với $k\lambda = 2\pi$; hằng số $k = 2\pi/\lambda$ là *[số sóng]{.idx}*. Tại một điểm, trường lặp lại theo thời gian sau một *chu kì* $T$, với $\omega T = 2\pi$; *tần số* là $f = 1/T = \omega/(2\pi)$. Vậy $\omega = ck$ nói rằng
 $$ c = f\lambda . $$ {#eq:emw-c-f-lambda}
 Trong một chu kì, sóng đi được một bước sóng. @fig:emw-sine cho hai cách nhìn của cùng một sóng: một ảnh chụp dọc theo $z$ và một bản ghi theo thời gian tại một điểm.
 
@@ -74,29 +74,29 @@ Theo @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, hay \q
 
 ## Sự phân cực
 
-Hướng của $\mathbf{E}_0$ trong @eq:emw-plane-wave cố định. Một sóng như vậy *phân cực thẳng*, và hướng của $\mathbf{E}$ là hướng phân cực của nó. Đầu mút của $\mathbf{E}$, nhìn tại một điểm, đi qua đi lại dọc theo một đường thẳng. Với một sóng truyền theo $z$, trường có thể theo bất kì hướng nào trong mặt phẳng của $x$ và $y$.
+Hướng của $\mathbf{E}_0$ trong @eq:emw-plane-wave cố định. Một sóng như vậy *[phân cực thẳng]{.idx key="phân cực!thẳng"}*, và hướng của $\mathbf{E}$ là hướng phân cực của nó. Đầu mút của $\mathbf{E}$, nhìn tại một điểm, đi qua đi lại dọc theo một đường thẳng. Với một sóng truyền theo $z$, trường có thể theo bất kì hướng nào trong mặt phẳng của $x$ và $y$.
 
 Cộng hai sóng phân cực thẳng truyền theo $z$ có cùng tần số, một sóng phân cực theo $x$ và một sóng theo $y$. Tổng lại là một nghiệm, vì các phương trình là tuyến tính:
 $$ E_x = E_{0x}\cos(kz - \omega t) , \qquad E_y = E_{0y}\cos(kz - \omega t + \delta) . $$ {#eq:emw-two-components}
-Nếu độ lệch pha $\delta$ bằng không, tổng phân cực theo một đường thẳng nằm giữa hai trục. Nếu $\delta = \pm 90°$ và $E_{0x} = E_{0y}$, đầu mút của $\mathbf{E}$ tại một điểm đi vòng trên một đường tròn, mỗi chu kì một vòng: sóng *phân cực tròn*. Với các giá trị khác, đầu mút đi vòng trên một elip: sóng *phân cực elip*. @fig:emw-polarization cho các đường đi.
+Nếu độ lệch pha $\delta$ bằng không, tổng phân cực theo một đường thẳng nằm giữa hai trục. Nếu $\delta = \pm 90°$ và $E_{0x} = E_{0y}$, đầu mút của $\mathbf{E}$ tại một điểm đi vòng trên một đường tròn, mỗi chu kì một vòng: sóng *[phân cực tròn]{.idx key="phân cực!tròn"}*. Với các giá trị khác, đầu mút đi vòng trên một elip: sóng *[phân cực elip]{.idx key="phân cực!elip"}*. @fig:emw-polarization cho các đường đi.
 
 ::: figure fig:emw-polarization {fig=e1-13-polarization width=1}
 Đường đi của đầu mút $\mathbf{E}$ tại một điểm, nhìn với sóng đi về phía bạn, cho tổng @eq:emw-two-components. (a) Thẳng, $\delta = 0$. (b) Tròn, $E_{0x} = E_{0y}$ và $\delta = 90°$. (c) Elip. (d) Ánh sáng không phân cực: hướng thay đổi ngẫu nhiên, quá nhanh để mọi cảm biến theo kịp.
 :::
 
 ::: definition def:emw-polarization (Sự phân cực của sóng)
-**Sự phân cực của sóng**, với một sóng có một tần số, là đường đi mà đầu mút của $\mathbf{E}$ vạch ra tại một điểm: một đường thẳng, một đường tròn hay một elip. Ánh sáng của Mặt Trời và của một ngọn đèn *không phân cực*: nó là tổng của các sóng từ một số rất lớn nguyên tử với hướng và pha ngẫu nhiên. Hướng của $\mathbf{E}$ của nó thay đổi ngẫu nhiên sau mỗi vài femtô giây, nhanh hơn nhiều so với mọi con mắt hay cảm biến có thể theo kịp.
+**Sự phân cực của sóng**, với một sóng có một tần số, là đường đi mà đầu mút của $\mathbf{E}$ vạch ra tại một điểm: một đường thẳng, một đường tròn hay một elip. Ánh sáng của Mặt Trời và của một ngọn đèn *[không phân cực]{.idx key="ánh sáng không phân cực"}*: nó là tổng của các sóng từ một số rất lớn nguyên tử với hướng và pha ngẫu nhiên. Hướng của $\mathbf{E}$ của nó thay đổi ngẫu nhiên sau mỗi vài femtô giây, nhanh hơn nhiều so với mọi con mắt hay cảm biến có thể theo kịp.
 :::
 
 ## Kính phân cực
 
-Một *kính phân cực* cho qua phần của $\mathbf{E}$ theo một hướng, là trục của nó, và chặn phần vuông góc với hướng đó. Loại đơn giản nhất là một lưới các dây kim loại song song, đặt gần nhau hơn bước sóng (@fig:emw-wire-grid). Phần của $\mathbf{E}$ dọc theo các dây làm dòng điện chạy trong chúng. Các dòng điện tạo ra sóng riêng của chúng, sóng này triệt tiêu sóng tới ở phía sau lưới, và chúng mất năng lượng dưới dạng nhiệt. Phần của $\mathbf{E}$ cắt ngang các dây không thể làm dòng điện chạy xa, nên nó đi qua. Trục của một lưới dây vuông góc với các dây. Một lưới dây cách nhau vài xentimét là một kính phân cực cho vi sóng; Hertz đã dùng một lưới như vậy năm 1888.
+Một *[kính phân cực]{.idx}* cho qua phần của $\mathbf{E}$ theo một hướng, là trục của nó, và chặn phần vuông góc với hướng đó. Loại đơn giản nhất là một lưới các dây kim loại song song, đặt gần nhau hơn bước sóng (@fig:emw-wire-grid). Phần của $\mathbf{E}$ dọc theo các dây làm dòng điện chạy trong chúng. Các dòng điện tạo ra sóng riêng của chúng, sóng này triệt tiêu sóng tới ở phía sau lưới, và chúng mất năng lượng dưới dạng nhiệt. Phần của $\mathbf{E}$ cắt ngang các dây không thể làm dòng điện chạy xa, nên nó đi qua. Trục của một [lưới dây]{.idx key="kính phân cực!lưới dây"} vuông góc với các dây. Một lưới dây cách nhau vài xentimét là một kính phân cực cho vi sóng; [Hertz]{.idx key="Hertz, Heinrich"} đã dùng một lưới như vậy năm 1888.
 
 ::: figure fig:emw-wire-grid {fig=e1-13-wire-grid width=1}
 Một lưới dây thẳng đứng làm kính phân cực. (a) Một sóng có $\mathbf{E}$ dọc theo các dây làm dòng điện $I$ chạy trong chúng và không đi qua. (b) Một sóng có $\mathbf{E}$ cắt ngang các dây thì đi qua. Lưu ý rằng trục của kính phân cực vuông góc với các dây.
 :::
 
-Với ánh sáng, các dây phải gần nhau hơn vài trăm nanômét. Edwin Land làm ra một tấm như vậy năm 1938: một màng nhựa được kéo căng để các phân tử dài của nó xếp thẳng hàng, rồi nhuộm iốt, chất cho phép electron chuyển động dọc theo các phân tử [@land1951]. Màng này hoạt động như một lưới dây phân tử. Nó có trong kính râm, trong kính lọc máy ảnh, và trong mọi màn hình tinh thể lỏng (LCD): ánh sáng rời một màn hình LCD đã đi qua một kính phân cực ở cuối cùng, nên nó phân cực thẳng. Phần lớn màn hình OLED cũng có một kính phân cực ở trên cùng, để giảm chói do ánh sáng trong phòng.
+Với ánh sáng, các dây phải gần nhau hơn vài trăm nanômét. [Edwin Land]{.idx key="Land, Edwin"} làm ra một tấm như vậy năm 1938: một màng nhựa được kéo căng để các phân tử dài của nó xếp thẳng hàng, rồi nhuộm iốt, chất cho phép electron chuyển động dọc theo các phân tử [@land1951]. Màng này hoạt động như một lưới dây phân tử. Nó có trong kính râm, trong kính lọc máy ảnh, và trong mọi [màn hình tinh thể lỏng]{.idx} (LCD): ánh sáng rời một màn hình LCD đã đi qua một kính phân cực ở cuối cùng, nên nó phân cực thẳng. Phần lớn màn hình OLED cũng có một kính phân cực ở trên cùng, để giảm chói do ánh sáng trong phòng.
 
 ::: derivation der:emw-malus (Định luật Malus)
 Một sóng phân cực thẳng có biên độ $E_0$ chiếu vào một kính phân cực lí tưởng có trục hợp với $\mathbf{E}_0$ một góc $\theta$. Viết $\mathbf{E}_0$ thành một phần $E_0\cos\theta$ dọc theo trục và một phần $E_0\sin\theta$ vuông góc với trục. Chỉ phần thứ nhất đi qua. Cường độ của một sóng, tức công suất trên một đơn vị diện tích, tỉ lệ với bình phương biên độ của nó (@sec:emw-energy chỉ ra điều này). Vậy cường độ phía sau kính phân cực là
@@ -104,7 +104,7 @@ $$ I = I_0\cos^2\theta , $$ {#eq:emw-malus}
 trong đó $I_0$ là cường độ của sóng chiếu vào nó. Với ánh sáng không phân cực, $\theta$ nhận mọi giá trị với trọng số như nhau. Giá trị trung bình của $\cos^2\theta$ trên một vòng đầy đủ là $\tfrac{1}{2}$, nên một kính phân cực lí tưởng cho qua một nửa cường độ của ánh sáng không phân cực, và ánh sáng phía sau nó phân cực theo trục.
 :::
 
-Étienne-Louis Malus công bố định luật này năm 1809, từ ánh sáng phản xạ trên thủy tinh, rất lâu trước khi người ta biết ánh sáng là một sóng của các trường. @fig:emw-polarizer cho hai kính phân cực đặt nối tiếp, và @fig:emw-malus cho định luật. Khi hai trục vuông góc, không có ánh sáng nào đi qua. Đặt một kính phân cực thứ ba ở giữa chúng ở góc $45°$, và ánh sáng lại đi qua: mỗi kính phân cực lấy một phần mới của trường đã đi qua kính trước nó (@exr:emw-three-polarizers).
+[Étienne-Louis Malus]{.idx key="Malus, Étienne-Louis"} công bố [định luật này]{.idx key="định luật Malus"} năm 1809, từ ánh sáng phản xạ trên thủy tinh, rất lâu trước khi người ta biết ánh sáng là một sóng của các trường. @fig:emw-polarizer cho hai kính phân cực đặt nối tiếp, và @fig:emw-malus cho định luật. Khi hai trục vuông góc, không có ánh sáng nào đi qua. Đặt một kính phân cực thứ ba ở giữa chúng ở góc $45°$, và ánh sáng lại đi qua: mỗi kính phân cực lấy một phần mới của trường đã đi qua kính trước nó (@exr:emw-three-polarizers).
 
 ::: figure fig:emw-polarizer {fig=e1-13-polarizer width=1}
 Ánh sáng không phân cực đi qua kính phân cực thứ nhất, P1, rồi qua kính phân cực thứ hai, P2, có trục xoay một góc $\theta$. Các vạch ngắn trên mỗi tấm cho trục của nó. Giữa hai tấm, mũi tên cho $\mathbf{E}$ và phần của nó dọc theo trục của P2.

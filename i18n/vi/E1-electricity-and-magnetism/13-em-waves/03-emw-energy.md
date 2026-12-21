@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và vectơ Poynting
 source: content/E1-electricity-and-magnetism/13-em-waves/03-emw-energy.md
-source_hash: "ef7ed1e5"
+source_hash: "a14e3b5d"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Dạng thứ hai dùng $B_0 = E_0/c$ và $c\varepsilon_0 = 1/(\mu_0 c)$.
 Cường độ tăng theo bình phương của biên độ. Đây là điều mà định luật Malus @eq:emw-malus đã dùng. Trường *căn quân phương* $E_\mathrm{rms} = E_0/\sqrt{2}$ cho $I = c\varepsilon_0E_\mathrm{rms}^2$, giống như điện áp hiệu dụng cho công suất của một mạch điện xoay chiều (Chương 11).
 
 ::: example ex:emw-sunlight (Các trường của ánh nắng)
-Phía trên khí quyển, ánh nắng ở khoảng cách của Trái Đất có cường độ $I = \qty{1361}{W/m^2}$ [@kopp2011]. Tìm biên độ của $\mathbf{E}$ và $\mathbf{B}$, nếu ta coi nó là một sóng phẳng.
+Phía trên khí quyển, [ánh nắng]{.idx sub="cường độ của"} ở khoảng cách của Trái Đất có cường độ $I = \qty{1361}{W/m^2}$ [@kopp2011]. Tìm biên độ của $\mathbf{E}$ và $\mathbf{B}$, nếu ta coi nó là một sóng phẳng.
 
 Từ @eq:emw-intensity,
 $$ E_0 = \sqrt{\frac{2I}{c\,\varepsilon_0}} = \sqrt{\frac{2 \times \qty{1361}{W/m^2}}{\const{c}\times\const{epsilon_0}}} = \qty{1.013e3}{V/m} , $$
@@ -56,7 +56,7 @@ $$ \mathbf{S} = \frac{1}{\mu_0}\,\mathbf{E}\times\mathbf{B} . $$ {#eq:emw-poynti
 Đơn vị của nó là $\mathrm{W/m^2}$. Nó hướng theo hướng mà năng lượng chảy, và độ lớn của nó là công suất trên một đơn vị diện tích qua một mặt vuông góc với nó. Cường độ của một sóng là giá trị trung bình theo thời gian của $|\mathbf{S}|$.
 :::
 
-John Henry Poynting tìm ra vectơ này năm 1884 [@poynting1884]. Ông chỉ ra rằng nó đúng cho mọi trường, không chỉ cho sóng, theo nghĩa của định lí dưới đây. Định lí này là định luật bảo toàn năng lượng cho các trường, có cùng dạng với định luật bảo toàn điện tích của @sec:mxw-conservation (@eq:mxw-continuity): một mật độ, một dòng và một nguồn.
+[John Henry Poynting]{.idx key="Poynting, John Henry"} tìm ra vectơ này năm 1884 [@poynting1884]. Ông chỉ ra rằng nó đúng cho mọi trường, không chỉ cho sóng, theo nghĩa của định lí dưới đây. Định lí này là định luật bảo toàn năng lượng cho các trường, có cùng dạng với định luật bảo toàn điện tích của @sec:mxw-conservation (@eq:mxw-continuity): một mật độ, một dòng và một nguồn.
 
 ::: derivation der:emw-poynting-theorem (Định lí Poynting)
 Lấy các phương trình Maxwell với một mật độ dòng điện $\mathbf{J}$: định luật Faraday $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, và định luật Ampère-Maxwell $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ của @eq:mxw-diff-ampere. Đạo hàm theo thời gian của @eq:emw-energy-density là
@@ -94,7 +94,7 @@ Một điện trở có dòng điện $I$. (a) Nhìn từ bên: $\mathbf{E}$ (m�
 ## Cường độ quanh ta
 
 ::: estimate est:emw-intensities (Cường độ từ một điện thoại đến Mặt Trời)
-Một nguồn nhỏ phát công suất $P$ đều theo mọi hướng trải nó trên một mặt cầu, nên ở khoảng cách $r$ nó cho $I = P/(4\pi r^2)$. Một nguồn \qty{1}{W} ở \qty{1}{m} cho $I = \qty{0.080}{W/m^2}$ và, theo @eq:emw-intensity, $E_0 = \qty{7.7}{V/m}$. Một bút laser \qty{1}{mW} với chùm tia rộng \qty{1}{mm} có $I = \qty{1.3e3}{W/m^2}$, ngang với ánh nắng, trong một chùm tia cỡ đầu ghim; $E_0 = \qty{0.98}{kV/m}$. Đó là lí do bạn không bao giờ được nhìn vào một chùm tia laser: thủy tinh thể của mắt hội tụ một chùm sáng song song thành một chấm rất nhỏ trên võng mạc. @fig:emw-sunlight đặt các giá trị này trên một thang.
+Một nguồn nhỏ phát công suất $P$ đều theo mọi hướng trải nó trên một mặt cầu, nên ở khoảng cách $r$ nó cho $I = P/(4\pi r^2)$. Một nguồn \qty{1}{W} ở \qty{1}{m} cho $I = \qty{0.080}{W/m^2}$ và, theo @eq:emw-intensity, $E_0 = \qty{7.7}{V/m}$. Một [bút laser]{.idx} \qty{1}{mW} với chùm tia rộng \qty{1}{mm} có $I = \qty{1.3e3}{W/m^2}$, ngang với ánh nắng, trong một chùm tia cỡ đầu ghim; $E_0 = \qty{0.98}{kV/m}$. Đó là lí do bạn không bao giờ được nhìn vào một chùm tia laser: thủy tinh thể của mắt hội tụ một chùm sáng song song thành một chấm rất nhỏ trên võng mạc. @fig:emw-sunlight đặt các giá trị này trên một thang.
 :::
 
 ::: figure fig:emw-sunlight {fig=e1-13-sunlight width=1}

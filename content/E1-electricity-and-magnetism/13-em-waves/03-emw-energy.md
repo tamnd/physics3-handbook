@@ -33,7 +33,7 @@ The second form uses $B_0 = E_0/c$ and $c\varepsilon_0 = 1/(\mu_0 c)$.
 The intensity grows as the square of the amplitude. This is the fact that Malus's law @eq:emw-malus used. The *root mean square* field $E_\mathrm{rms} = E_0/\sqrt{2}$ gives $I = c\varepsilon_0E_\mathrm{rms}^2$, as the rms voltage does for the power of an AC circuit (Chapter 11).
 
 ::: example ex:emw-sunlight (The fields of sunlight)
-Above the air, sunlight at the distance of the Earth has the intensity $I = \qty{1361}{W/m^2}$ [@kopp2011]. Find the amplitudes of $\mathbf{E}$ and $\mathbf{B}$, if we treat it as one plane wave.
+Above the air, [sunlight]{.idx sub="intensity of"} at the distance of the Earth has the intensity $I = \qty{1361}{W/m^2}$ [@kopp2011]. Find the amplitudes of $\mathbf{E}$ and $\mathbf{B}$, if we treat it as one plane wave.
 
 From @eq:emw-intensity,
 $$ E_0 = \sqrt{\frac{2I}{c\,\varepsilon_0}} = \sqrt{\frac{2 \times \qty{1361}{W/m^2}}{\const{c}\times\const{epsilon_0}}} = \qty{1.013e3}{V/m} , $$
@@ -52,7 +52,7 @@ $$ \mathbf{S} = \frac{1}{\mu_0}\,\mathbf{E}\times\mathbf{B} . $$ {#eq:emw-poynti
 Its unit is the $\mathrm{W/m^2}$. It points in the direction in which energy flows, and its size is the power per area through a surface at a right angle to it. The intensity of a wave is the mean of $|\mathbf{S}|$ over time.
 :::
 
-John Henry Poynting found the vector in 1884 [@poynting1884]. He showed that it holds for any fields, not only for waves, in the sense of the theorem below. The theorem is the law of conservation of energy for the fields, in the same form as the law of conservation of charge of @sec:mxw-conservation (@eq:mxw-continuity): a density, a flow and a source.
+[John Henry Poynting]{.idx key="Poynting, John Henry"} found the vector in 1884 [@poynting1884]. He showed that it holds for any fields, not only for waves, in the sense of the theorem below. The theorem is the law of conservation of energy for the fields, in the same form as the law of conservation of charge of @sec:mxw-conservation (@eq:mxw-continuity): a density, a flow and a source.
 
 ::: derivation der:emw-poynting-theorem (Poynting's theorem)
 Take the equations of Maxwell with a current density $\mathbf{J}$: Faraday's law $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, and the Ampère-Maxwell law $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ of @eq:mxw-diff-ampere. The derivative in time of @eq:emw-energy-density is
@@ -93,7 +93,7 @@ A resistor with the current $I$. (a) Side view: $\mathbf{E}$ (ink) along the wir
 ## Intensities around us
 
 ::: estimate est:emw-intensities (Intensities from a phone to the Sun)
-A small source that sends the power $P$ evenly in all directions spreads it over a sphere, so at the distance $r$ it gives $I = P/(4\pi r^2)$. A source of \qty{1}{W} at \qty{1}{m} gives $I = \qty{0.080}{W/m^2}$ and, by @eq:emw-intensity, $E_0 = \qty{7.7}{V/m}$. A laser pointer of \qty{1}{mW} with a beam of \qty{1}{mm} across has $I = \qty{1.3e3}{W/m^2}$, as much as sunlight, in a beam the size of a pinhead; $E_0 = \qty{0.98}{kV/m}$. That is why you must never look into a laser beam: the lens of the eye focuses a beam of parallel light to a tiny spot on the retina. @fig:emw-sunlight puts these values on one scale.
+A small source that sends the power $P$ evenly in all directions spreads it over a sphere, so at the distance $r$ it gives $I = P/(4\pi r^2)$. A source of \qty{1}{W} at \qty{1}{m} gives $I = \qty{0.080}{W/m^2}$ and, by @eq:emw-intensity, $E_0 = \qty{7.7}{V/m}$. A [laser pointer]{.idx} of \qty{1}{mW} with a beam of \qty{1}{mm} across has $I = \qty{1.3e3}{W/m^2}$, as much as sunlight, in a beam the size of a pinhead; $E_0 = \qty{0.98}{kV/m}$. That is why you must never look into a laser beam: the lens of the eye focuses a beam of parallel light to a tiny spot on the retina. @fig:emw-sunlight puts these values on one scale.
 :::
 
 ::: figure fig:emw-sunlight {fig=e1-13-sunlight width=1}

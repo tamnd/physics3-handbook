@@ -2,12 +2,12 @@
 title: Momentum and the pressure of light
 ---
 
-The tail of a comet points away from the Sun, whether the comet moves toward the Sun or away from it. Kepler saw this in 1619 and guessed that sunlight pushes the tail. The equations of Maxwell say that he was right: a wave carries momentum as well as energy, and a surface that stops the wave feels a push. This section finds the momentum from the force of the wave on a charge. Then it finds the pressure of light on a black sheet, on a mirror, on a solar sail and on the dust of a comet.
+The tail of a comet points away from the Sun, whether the comet moves toward the Sun or away from it. [Kepler]{.idx key="Kepler, Johannes"} saw this in 1619 and guessed that sunlight pushes the tail. The equations of Maxwell say that he was right: a wave carries momentum as well as energy, and a surface that stops the wave feels a push. This section finds the momentum from the force of the wave on a charge. Then it finds the pressure of light on a black sheet, on a mirror, on a [solar sail]{.idx} and on the dust of a [comet]{.idx sub="tail of"}.
 
 ## The push of a wave on a charge
 
 ::: derivation der:emw-momentum (The momentum of a wave)
-Take the plane wave of @sec:emw-plane-waves, with $E_x$ and $B_y = E_x/c$, moving along $+z$. It falls on a material that absorbs it, such as a black sheet. In the material, the field $E_x$ drives a charge $q$, and the collisions of the charge with the atoms around it turn the work of the field into heat. Let $\mathbf{v}$ be the velocity of the charge. The Lorentz force of Chapter 7 is
+Take the plane wave of @sec:emw-plane-waves, with $E_x$ and $B_y = E_x/c$, moving along $+z$. It falls on a material that absorbs it, such as a black sheet. In the material, the field $E_x$ drives a charge $q$, and the collisions of the charge with the atoms around it turn the work of the field into heat. Let $\mathbf{v}$ be the velocity of the charge. The [Lorentz force]{.idx sub="of a wave on a charge"} of Chapter 7 is
 $$ \mathbf{F} = q\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right) . $$
 The magnetic force is at a right angle to $\mathbf{v}$ and does no work, so the power that the wave gives the charge is $P = q\mathbf{E}\cdot\mathbf{v} = qE_xv_x$. $\mathbf{B}$ has only a $y$ component, and $\hat{\mathbf{x}}\times\hat{\mathbf{y}} = \hat{\mathbf{z}}$ while $\hat{\mathbf{z}}\times\hat{\mathbf{y}} = -\hat{\mathbf{x}}$, so the $z$ component of $\mathbf{v}\times\mathbf{B}$ is $v_xB_y$. With $B_y = E_x/c$,
 $$ F_z = qv_xB_y = \frac{qv_xE_x}{c} = \frac{P}{c} . $$
@@ -27,7 +27,7 @@ A wave moves to the right through a material that absorbs it. Its field $\mathbf
 The **radiation pressure** is the force per area that a wave exerts on a surface that absorbs or reflects it.
 
 ::: derivation der:emw-pressure (The pressure of a plane wave)
-Let a plane wave of intensity $I$ fall at a right angle on a black sheet of area $A$. In the time $\Delta t$ the sheet absorbs the energy $IA\,\Delta t$, and by @eq:emw-momentum the momentum $IA\,\Delta t/c$. The force on the sheet is the momentum it gains per time, $IA/c$, and the pressure is this force divided by $A$. A mirror sends the wave back with the same intensity. The momentum of the light changes from $p$ to $-p$, so the mirror takes $2p$ (@fig:emw-pressure), twice as much. So the pressure on a black sheet, on the left, and on a mirror, on the right, is
+Let a plane wave of intensity $I$ fall at a right angle on a black sheet of area $A$. In the time $\Delta t$ the sheet absorbs the energy $IA\,\Delta t$, and by @eq:emw-momentum the momentum $IA\,\Delta t/c$. The force on the sheet is the momentum it gains per time, $IA/c$, and the pressure is this force divided by $A$. A [mirror]{.idx sub="radiation pressure on"} sends the wave back with the same intensity. The momentum of the light changes from $p$ to $-p$, so the mirror takes $2p$ (@fig:emw-pressure), twice as much. So the pressure on a black sheet, on the left, and on a mirror, on the right, is
 $$ p_\mathrm{rad} = \frac{I}{c} , \qquad p_\mathrm{rad} = \frac{2I}{c} . $$ {#eq:emw-pressure}
 :::
 

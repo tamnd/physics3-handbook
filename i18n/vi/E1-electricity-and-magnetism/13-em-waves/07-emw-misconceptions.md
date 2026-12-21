@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/13-em-waves/07-emw-misconceptions.md
-source_hash: "69d65490"
+source_hash: "7df6c571"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Có năm ý tưởng sai về sóng điện từ hay gặp. Mỗi ý tưởng dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:emw-needs-medium (Ánh sáng cần một môi trường để truyền đi)
-Âm thanh là một sóng của không khí và sóng trên một sợi dây là sóng của sợi dây, nên có vẻ như ánh sáng phải là sóng của một thứ gì đó. Nhưng phương trình sóng của @sec:emw-wave-equation đến từ các phương trình Maxwell trong không gian trống, không có điện tích và không có vật chất: chính trường là thứ dao động. Ánh sáng của Mặt Trời đi qua 150 triệu kilômét không gian gần như trống rỗng, và ánh sáng của các thiên hà xa đi qua nhiều hơn thế. Vào thế kỉ mười chín, các nhà vật lí đã tìm một môi trường, ête, và thí nghiệm của Michelson và Morley năm 1887 không tìm thấy dấu hiệu nào về chuyển động của Trái Đất qua nó.
+Âm thanh là một sóng của không khí và sóng trên một sợi dây là sóng của sợi dây, nên có vẻ như ánh sáng phải là sóng của một thứ gì đó. Nhưng phương trình sóng của @sec:emw-wave-equation đến từ các phương trình Maxwell trong không gian trống, không có điện tích và không có vật chất: chính trường là thứ dao động. Ánh sáng của Mặt Trời đi qua 150 triệu kilômét không gian gần như trống rỗng, và ánh sáng của các thiên hà xa đi qua nhiều hơn thế. Vào thế kỉ mười chín, các nhà vật lí đã tìm một môi trường, [ête]{.idx}, và thí nghiệm của [Michelson]{.idx key="Michelson, Albert A."} và [Morley]{.idx key="Morley, Edward W."} năm 1887 không tìm thấy dấu hiệu nào về chuyển động của Trái Đất qua nó.
 :::
 
 ::: misconception mis:emw-out-of-phase (Trong một sóng phẳng, E và B lệch pha nhau)

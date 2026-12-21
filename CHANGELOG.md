@@ -13,6 +13,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Fixed
 
 - The Vietnamese text of E1 chapters 4, 5, 7, 10 and 12 has the 18 index marks that it lacked, so each file has as many marks as the English: Marshall, Stolzenburg, Peek's law, William Thomson, the absolute electrometer, the Van Allen belts, n-type, p-type, the Faraday disc, Westinghouse, Tesla, the mechanical model of the vacuum, Hertz, Dirac, special relativity, the galvanometer, Rosa and Dorsey. The text does not change.
+- E1 chapter 13 has its index marks, in English and Vietnamese: 35 in the seven sections (the equations of Maxwell in empty space, Fizeau and his toothed wheel, the Laplacian, the method of Yee, the wave number, linear, circular and elliptical polarization, unpolarized light, the polarizer and the wire grid, Hertz, Edwin Land, the liquid crystal display, Malus and his law, sunlight, Poynting, the laser pointer, Kepler, the solar sail, the comet, the Lorentz force of a wave, the mirror, ozone, the ionosphere, the microwave oven with its standing wave, turntable and magnetron, the ether, Michelson and Morley). The text does not change.
 
 ### Changed
 
