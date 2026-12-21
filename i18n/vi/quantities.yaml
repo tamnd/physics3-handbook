@@ -288,6 +288,7 @@ Coulomb constant: hằng số Coulomb
 number of elementary charges: số điện tích nguyên tố
 apparent charge of a drop: điện tích biểu kiến của một giọt
 change of the exponent of the force law: độ lệch của số mũ của định luật lực
+radius of a ring, a disc, a sphere, a coil or a plate: bán kính của một vòng, một đĩa, một quả cầu, một cuộn dây hoặc một bản
 electric field: điện trường
 electric dipole moment: mômen lưỡng cực điện
 linear charge density: mật độ điện tích dài
@@ -308,6 +309,8 @@ rate at which a field grows with the distance: tốc độ tăng của trường
 electric potential: điện thế
 electric potential energy: thế năng điện
 breakdown field of air: điện trường đánh thủng của không khí
+atomic number of a nucleus: số hiệu nguyên tử của một hạt nhân
+mass number of a nucleus: số khối của một hạt nhân
 electric current: dòng điện
 magnetic moment of a current loop: mômen từ của một vòng dòng điện
 number of turns on each metre of a solenoid: số vòng trên mỗi mét của ống dây
@@ -349,6 +352,9 @@ radius of a loop, an orbit or a disc: bán kính của một vòng dây, một q
 mass density: khối lượng riêng
 volume of a body or a region of matter: thể tích của một vật hoặc một vùng vật chất
 ratio of the magnetic energy of a moment to the thermal energy: tỉ số giữa năng lượng từ của một mômen và năng lượng nhiệt
+fine-structure constant: hằng số cấu trúc tinh tế
+relative uncertainty of a measured permittivity: độ bất định tương đối của một độ điện thẩm đo được
+relative uncertainty of a measured permeability: độ bất định tương đối của một độ từ thẩm đo được
 pressure of a gas: áp suất của chất khí
 width of the gap in a magnetic circuit: độ rộng của khe trong mạch từ
 power lost as heat in a core: công suất hao phí thành nhiệt trong lõi
