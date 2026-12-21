@@ -1,0 +1,11 @@
+key: boas2006
+type: book
+authors: [Mary L. Boas]
+title: Mathematical Methods in the Physical Sciences
+edition: 3
+publisher: Wiley
+address: Hoboken, NJ
+year: 2006
+isbn: 978-0-471-19826-0
+open: false
+note: The standard first course in the mathematics of physics. Chapter 5 uses multiple integrals for masses, centres of mass and moments of inertia, and Chapter 11 gives the gamma function, the error function and Stirling's formula.

@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-03-area-function.py in Vietnamese.
+'(a)~the area under the line': '(a)~diện tích dưới đường thẳng'
+'(b)~the area function': '(b)~hàm diện tích'
+'$\text{slope } F(x)$': '$\text{hệ số góc } F(x)$'
+'Two graphs. (a) The force F against x: a straight line from the origin. The area under it from 0 to a point x is shaded and labelled W of x. Next to it a thin strip of width d x, shaded darker, reaches up to the line and is labelled F of x d x. (b) The area W against the end point x: a curve that starts flat at the origin and bends up, as x squared. At the same x as in (a) a short straight line touches the curve, labelled with the slope F of x.': 'Hai đồ thị. (a) Lực F theo x: một đường thẳng đi từ gốc tọa độ. Diện tích dưới nó từ 0 đến một điểm x được tô màu và ghi W của x. Bên cạnh là một dải mỏng bề rộng d x, tô đậm hơn, chạm tới đường thẳng và được ghi F của x d x. (b) Diện tích W theo điểm cuối x: một đường cong bắt đầu nằm ngang ở gốc tọa độ rồi cong lên, như x bình phương. Ở cùng giá trị x như trong (a), một đoạn thẳng ngắn tiếp xúc với đường cong, được ghi hệ số góc F của x.'

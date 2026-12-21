@@ -83,16 +83,18 @@
 - id: mass-element
   term:
     en: mass element
+    vi: phần tử khối lượng
   forms:
     en: [mass elements]
-  home: F3/03-integrals
+  home: F3/03-integrals/02-itg-elements
   prerequisites: []
 - id: continuous-distribution
   term:
     en: continuous distribution
+    vi: phân bố liên tục
   forms:
     en: [continuous distributions]
-  home: F3/03-integrals
+  home: F3/03-integrals/02-itg-elements
   prerequisites: [mass-element]
 - id: area-element
   term:

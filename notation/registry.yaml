@@ -175,6 +175,8 @@ symbols:
     local:
       - scope: M2/03-resonance
         meaning: the transmissibility of a mount
+      - scope: F3/03-integrals
+        meaning: the trapezoid sum
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -341,6 +343,8 @@ symbols:
         meaning: the wavelength
       - scope: F3/01-vectors-complex
         meaning: the latitude
+      - scope: F3/03-integrals
+        meaning: the mass, or the charge, per unit length
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -428,6 +432,8 @@ symbols:
     local:
       - scope: F3/02-series
         meaning: the distance at which the Lennard-Jones potential is zero
+      - scope: F3/03-integrals
+        meaning: the standard deviation of a distribution
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -466,6 +472,8 @@ symbols:
     local:
       - scope: M2/03-resonance
         meaning: the modal mass of a structure
+      - scope: F3/03-integrals
+        meaning: the midpoint sum
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -485,6 +493,8 @@ symbols:
         meaning: a time constant
       - scope: M2
         meaning: the decay time of the energy of an oscillator
+      - scope: F3/03-integrals
+        meaning: the mean life of a decay
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -638,6 +648,8 @@ symbols:
     local:
       - scope: M2/07-travelling-waves
         meaning: the area that a wave crosses
+      - scope: F3/03-integrals
+        meaning: the Simpson sum
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -681,6 +693,8 @@ symbols:
         meaning: the magnetic moment of a magnet
       - scope: M2/06-wave-equation
         meaning: the mass per length of a string
+      - scope: F3/03-integrals
+        meaning: the mean of a distribution
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -826,6 +840,8 @@ symbols:
     local:
       - scope: F3/02-series
         meaning: the step of a finite difference
+      - scope: F3/03-integrals
+        meaning: the step of a numerical rule
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1100,4 +1116,70 @@ symbols:
   - latex: 'U_0'
     macro: 'U_0'
     meaning: the depth of the Lennard-Jones well
+    volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 3
+  - latex: '\int_a^b f(x)\,\mathrm{d}x'
+    macro: '\int_a^b f(x)\,\mathrm{d}x'
+    meaning: the definite integral of f from a to b
+    volume: F3
+  - latex: '\Delta x'
+    macro: '\Delta x'
+    meaning: the width of a strip
+    volume: F3
+  - latex: '\mathrm{d}x'
+    macro: '\mathrm{d}x'
+    meaning: the width of a strip in the limit
+    volume: F3
+  - latex: 'G'
+    macro: 'G'
+    meaning: an antiderivative of f
+    volume: F3
+  - latex: '\bar{f}'
+    macro: '\bar{f}'
+    meaning: the mean of f over an interval
+    volume: F3
+  - latex: '\mathrm{d}m'
+    macro: '\mathrm{d}m'
+    meaning: the mass element
+    concept: mass-element
+    volume: F3
+  - latex: '\mathrm{d}q'
+    macro: '\mathrm{d}q'
+    meaning: the charge element
+    volume: F3
+  - latex: '\rho'
+    macro: '\rho'
+    meaning: the density, mass per unit volume
+    volume: F3
+  - latex: 'x_\text{cm}'
+    macro: 'x_\text{cm}'
+    meaning: the position of the centre of mass
+    volume: F3
+  - latex: 'v_\text{esc}'
+    macro: 'v_\text{esc}'
+    meaning: the escape speed
+    volume: F3
+  - latex: 'p(x)'
+    macro: 'p(x)'
+    meaning: the normal distribution
+    volume: F3
+  - latex: '\operatorname{erf}'
+    macro: '\operatorname{erf}'
+    meaning: the error function
+    volume: F3
+  - latex: 'f(v)'
+    macro: 'f(v)'
+    meaning: the distribution of molecular speeds
+    volume: F3
+  - latex: 'v_\text{p}'
+    macro: 'v_\text{p}'
+    meaning: the most likely speed
+    volume: F3
+  - latex: '\bar{v}'
+    macro: '\bar{v}'
+    meaning: the mean speed
+    volume: F3
+  - latex: 'v_\text{rms}'
+    macro: 'v_\text{rms}'
+    meaning: the root mean square speed
     volume: F3

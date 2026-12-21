@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-03-error-step.py in Vietnamese.
+'$\text{midpoint}$': '$\text{điểm giữa}$'
+'$\text{trapezoid}$': '$\text{hình thang}$'
+'$\text{Simpson}$': '$\text{Simpson}$'
+'$\lvert \text{error} \rvert$': '$\lvert \text{sai số} \rvert$'
+'A graph on log-log axes of the size of the error, from 10 to the minus 9 to 10 to the minus 1, against the step h, from 0.03 to 1, for the three rules. The midpoint errors and the trapezoid errors fall along two parallel straight lines as h gets smaller, the trapezoid line a little above the midpoint line. The Simpson errors start highest at h = 1, then drop below both and fall along a steeper straight line, to about 4 times 10 to the minus 9 at the smallest step.': 'Một đồ thị trên trục log-log của độ lớn sai số, từ 10 mũ trừ 9 đến 10 mũ trừ 1, theo bước h, từ 0,03 đến 1, cho ba quy tắc. Sai số của quy tắc điểm giữa và của quy tắc hình thang giảm dọc theo hai đường thẳng song song khi h nhỏ dần, đường hình thang cao hơn đường điểm giữa một chút. Sai số của quy tắc Simpson bắt đầu cao nhất ở h = 1, rồi xuống dưới cả hai và giảm dọc theo một đường thẳng dốc hơn, tới khoảng 4 nhân 10 mũ trừ 9 ở bước nhỏ nhất.'

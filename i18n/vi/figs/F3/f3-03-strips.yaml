@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-03-strips.py in Vietnamese.
+'(a)~4 strips': '(a)~4 dải'
+'(b)~8 strips': '(b)~8 dải'
+'(c)~32 strips': '(c)~32 dải'
+'Three graphs side by side, each of the force F in newtons, from 0 to 20, against the stretch x in metres, from 0 to 0.10. In each, a straight line rises from the origin to 20 newtons at 0.10 metres, and shaded rectangles of equal width stand under it, each as tall as the line at its left edge, so that they form a staircase below the line. (a) 4 rectangles, with large triangles of gap above them. (b) 8 rectangles. (c) 32 rectangles, which fill almost all of the triangle under the line.': 'Ba đồ thị cạnh nhau, mỗi đồ thị là lực F tính bằng niutơn, từ 0 đến 20, theo độ giãn x tính bằng mét, từ 0 đến 0,10. Trong mỗi đồ thị, một đường thẳng đi lên từ gốc tọa độ đến 20 niutơn ở 0,10 mét, và các hình chữ nhật tô màu có cùng bề rộng đứng dưới nó, mỗi hình cao bằng đường thẳng ở mép trái của nó, nên chúng tạo thành một bậc thang dưới đường thẳng. (a) 4 hình chữ nhật, với những tam giác hở lớn phía trên. (b) 8 hình chữ nhật. (c) 32 hình chữ nhật, gần như lấp đầy tam giác dưới đường thẳng.'
