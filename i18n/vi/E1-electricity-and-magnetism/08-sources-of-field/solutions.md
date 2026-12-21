@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/08-sources-of-field/solutions.md
-source_hash: "a37b8084"
+source_hash: "88dd7e47"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
@@ -41,6 +41,18 @@ reviewed_by: ""
 2. Không. Đive của nó là $2B_0/L$, không bằng không.
 3. Có. Lưu số quanh mỗi đường tròn khác không, nên theo định lý Stokes rôta khác không ở đâu đó bên trong mỗi đường tròn. Nó có thể chỉ khác không trên trục, như với một dây dài.
 4. Các đường sức không thể kết thúc. Mỗi đường đi ra khỏi đầu bắc của ống dây phải quay trở lại, và bên ngoài ống dây là đường duy nhất để trở về đầu nam.
+:::
+
+::: answer chk:bsv-helmholtz
+1. Một cặp Helmholtz có $d = R$, nên hai cuộn dây cách nhau \qty{20}{cm}.
+2. Từ trường vẫn là $B_0$. Tại tâm $B_0 = (4/5)^{3/2}\mu_0 N I/R$, và thừa số 2 của $I$ triệt tiêu thừa số 2 của $R$.
+3. Bằng không: tại trung điểm hai từ trường có cùng độ lớn và ngược chiều nhau. Gần trung điểm từ trường tăng tỉ lệ với khoảng cách tới trung điểm, và có chiều ngược nhau ở hai phía. Một cặp như vậy cho một gradient đều của từ trường, chứ không cho một từ trường đều.
+:::
+
+::: answer chk:bsv-coil-lab
+1. Từ trường của cuộn dây đổi dấu theo dòng điện. Từ trường của Trái Đất và độ lệch của điện thoại thì không. Hiệu của hai số đọc bằng hai lần từ trường của cuộn dây, và phần còn lại triệt tiêu.
+2. Không. Hệ số góc là \qty{417.6}{\mu T}, thấp hơn giá trị dự đoán \qty{419}{\mu T} là \qty{1.4}{\mu T}, và sai số chuẩn của nó là \qty{2.2}{\mu T}. Một hiệu nhỏ hơn một sai số chuẩn là điều mà các sai số ngẫu nhiên của các số đọc tạo ra.
+3. Khe hở là sai số lớn nhất, và sai số của khe hở vẫn khoảng \qty{0.3}{mm}. Vì $F$ tỉ lệ nghịch với $d$, sai số này là 3 phần trăm của $\mu_0$ ở \qty{10}{mm} và 15 phần trăm ở \qty{2}{mm}. Ngoài ra, dải các vòng dây dày \qty{2}{mm}, nên ở khe hở \qty{2}{mm} các vòng dây không còn gần một đường tròn và mô hình hai đường tròn mảnh không còn đúng.
 :::
 
 ## Bài tập
