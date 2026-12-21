@@ -16,7 +16,7 @@ In @sec:gau-conductors Gauss's law told us that a charge well inside a closed me
 1. Cover the cut rim of the tin with tape. Stand the cup upside down on a table and the tin on the cup. Touch the tin with your hand to remove any charge, then do not touch it again during a run.
 2. Tape one short end of the foil strip to the outside of the tin, at half its height, so that the strip hangs down along the wall. Tape the protractor to a card behind the strip, with its centre at the top of the strip, and set the phone in front, so that the photo shows the strip and the protractor.
 3. Mark the straw every centimetre from one end, with the marks 0 to 10. Rub the last \qty{4}{cm} at the marked end with the wool, ten strokes.
-4. Hold the straw by its far end, vertical, on the axis of the tin. Start with the tip \qty{8}{cm} above the rim. Take a photo, then lower the straw by \qty{2}{cm} and take another. Go on until the tip is \qty{10}{cm} below the rim, near the bottom. Read the depth $d$ from the marks at the height of the rim. Keep your hand at least \qty{10}{cm} above the rim.
+4. Hold the straw by its far end, vertical, on the axis of the tin. Start with the tip \qty{8}{cm} above the rim. Take a photo, then lower the straw by \qty{2}{cm} and take another. Go on until the tip is \qty{10}{cm} below the rim, near the bottom. While the tip is below the rim, read the depth $d$ from the mark at the height of the rim; while it is above the rim, measure its height with the ruler. Keep your hand at least \qty{10}{cm} above the rim.
 5. With the tip at \qty{8}{cm} below the rim, move the straw to one side of the tin, then to the other side, without touching the walls. Take a photo at each place. Then pull the straw out and take a last photo.
 6. Optional, Faraday's test. Rub a balloon on the wool and touch it with the foil ball, which hangs on a thread. Lower the ball into the tin until it touches the bottom, and watch the leaf. Pull the ball out, and lower it again.
 7. From the photos, read the angle of the leaf from the vertical for each depth. Repeat the run two more times. Rub the straw again before each run.
@@ -32,9 +32,13 @@ Plot the angle of the leaf against $d$ for each run. The angle is not proportion
 
 How far in is "well inside"? The rubbed part of the straw is \qty{4}{cm} long, so its charge sits on average \qty{2}{cm} above the tip. All of it must go well inside. The model of @fig:gau-lab-pail (b) gives 99 percent of the charge on the outside when the tip is \qty{7.0}{cm} below the rim. For a charge at the tip only, it gives 99 percent at \qty{4.5}{cm}, a little more than one radius of the tin. Below these depths, the angle must stay the same within your reading error. That is the prediction of Gauss's law: the charge on the outside does not depend on the place of the charge inside.
 
-Step 5 tests the same prediction in another way. Moving the straw to one side changes the charge on the inner wall strongly, because the charge of the wall crowds on the near side, as in @fig:gau-cavity. It does not change the charge on the outer wall, so the leaf does not move. When you pull the straw out, the charge of the straw goes with it, and the leaf falls back.
+Step 5 tests the same prediction in another way. Moving the straw to one side changes strongly how the charge of the inner wall is spread, because that charge crowds on the near side, as in @fig:gau-cavity. It does not change the total charge of the inner wall, or the charge on the outer wall, so the leaf does not move. When you pull the straw out, the charge of the straw goes with it, and the leaf falls back.
 
-In step 6, the leaf rises as the ball goes in, and it does not move when the ball touches the bottom. The charge $q$ of the ball and the charge $-q$ on the inner wall cancel, and the $+q$ on the outer wall stays. The ball comes out with no charge: when you lower it again, the leaf does not move. This is Faraday's result of 1843 [@faraday1843].
+In step 6, the leaf rises as the ball goes in, and it does not move when the ball touches the bottom. The charge $q$ of the ball and the charge $-q$ on the inner wall cancel, and the $+q$ on the outer wall stays. The ball comes out with no charge: when you lower it again, the leaf does not move. @fig:gau-pail-touch shows the charges at the three stages. This is Faraday's result of 1843 [@faraday1843].
+
+::: figure fig:gau-pail-touch {fig=e1-03-pail-touch width=1}
+Faraday's test, step 6, in a cut through the tin. (a) The charged ball is inside: the inner wall carries $-q$ and the outer wall $+q$. (b) The ball touches the bottom: $q$ and $-q$ cancel, and the outer wall keeps $+q$. (c) The ball comes out with no charge, and the tin keeps $+q$. The leaf stands at the same angle in all three.
+:::
 
 ## The uncertainty
 

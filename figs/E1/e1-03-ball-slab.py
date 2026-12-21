@@ -39,14 +39,14 @@ def ballslab(a, b):
     f.curve(XS, UNI, color="ink", width=style.VECTOR, dash="dashed")
     f.curve(XS, RHO_R, color="accent")
     a.label(f(0.62, 0.62**2), r"\rho \propto r", pos="below right", color="accent", halo=True)
-    a.text(f(0.12, 0.8), "uniform", pos="right", color="ink")
+    a.text(f(0.86, 0.92), "uniform", pos="left", color="ink")   # left of the dashed line
     a.caption = r"a ball with $\rho \propto r$"
 
     g = Frame(b, (-1.5, 1.5), (-1.2, 1.2), (0, 0, 3.0, 2.3))
-    g.axes(r"z/d", r"E_z/(\rho d/2\varepsilon_0)", xticks=(-1.5, -0.5, 0.5, 1.5), yticks=(-1, 0, 1),
+    g.axes(r"z/d", r"E_z/(\rho d/2\varepsilon_0)", xticks=(-1, -0.5, 0.5, 1), yticks=(-1, 0, 1),
            xaxis_at=0)
     b.path([g(-0.5, -1.2), g(0.5, -1.2), g(0.5, 1.2), g(-0.5, 1.2)], color=None, closed=True,
            fill="accent!12", layer=0)
     g.curve(ZS, SLAB, color="accent")
-    b.text(g(0, -1.05), "slab", pos="center", color="mutedtext")
+    b.text(g(0, -1.2), "slab", pos="below", color="mutedtext")
     b.caption = "a thick slab"

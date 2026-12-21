@@ -45,6 +45,8 @@ def surfaces(a, b, c):
         ph = 2 * math.pi * (k + 0.25) / 6
         for z in (-0.4, 0.4):
             u = np.array([math.cos(ph), math.sin(ph), 0])
+            if abs(u @ b.camera.eye) > 0.8:  # nearly along the line of sight, it would look like an inward arrow
+                continue
             b.path([0.55 * u + [0, 0, z], 1.1 * u + [0, 0, z]], color="ink", width=style.VECTOR, arrow="->")
     side = b.camera.right
     b.label(0.55 * side + np.array([0, 0, 0.0]), "L", pos="right", color="accent")
@@ -60,5 +62,5 @@ def surfaces(a, b, c):
         c.path([(x, y, -0.45), (x, y, -1.0)], color="ink", width=style.VECTOR, arrow="->")
     c.label((-0.2, -0.15, 1.0), r"\mathbf{E}", pos="left", gap=4)
     c.label((s, s, 0), r"\sigma", pos="right", color="accent")
-    c.label(0.45 * c.camera.right + np.array([0, 0, 0.45]), "A", pos="right", color="accent")
+    c.label(0.45 * c.camera.right + np.array([0, 0, 0.45]), "A", pos="above right", color="accent")
     c.caption = "pillbox"

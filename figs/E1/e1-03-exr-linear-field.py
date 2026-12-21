@@ -1,5 +1,6 @@
 """E1, Chapter 3, exr:gau-linear-field. The field E = (E1 x/a, 0, 0) and a cube of side a with one face on the plane
-x = 0 (side view). Each arrow is centred on its point and has a length in proportion to E1 x/a: zero on the left face, three times as long at x = 1.5a as at x = 0.5a.
+x = 0 (side view). Each arrow is centred on its point and has a length in proportion to E1 x/a: zero on the left
+face, three times as long at x = 1.5a as at x = 0.5a.
 The flux through the cube is E1 a^2 (the right face minus the left face, assert), so the cube holds charge."""
 
 import numpy as np
@@ -7,7 +8,7 @@ import numpy as np
 from phb.figlib import figure, style, tint
 
 A = 1.0
-YS = np.linspace(-0.25, 1.25, 7)
+YS = np.linspace(-0.125, 1.125, 6)  # no row on the top and bottom edges of the square
 XS = (0.0, 0.5, 1.0, 1.5)
 SCALE = 0.30
 

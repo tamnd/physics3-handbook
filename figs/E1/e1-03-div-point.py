@@ -66,7 +66,8 @@ def point(a, b):
         a.arrow(1.45 * u, 1.55 * u, color="ink", width=style.CTRL)
     charge(a, (0, 0), 1, r=0.13)
     a.circle((0, 0), 0.4, color="accent", dash="dashed", width=style.VECTOR)
-    a.label((0.28, -0.28), r"q/\varepsilon_0", pos="below right", color="accent", halo=True)
+    a.path([(-0.42, 0), (-0.70, 0)], color="accent", width=style.CTRL)  # a leader along the gap between two lines
+    a.label((-0.70, 0), r"q/\varepsilon_0", pos="left", color="accent", halo=True, gap=2)
     a.path([(1.0, 0.1), (1.4, 0.1), (1.4, 0.5), (1.0, 0.5)], color="accent", width=style.VECTOR, closed=True)
     a.label((1.4, 0.5), r"\Phi = 0", pos="above right", color="accent", halo=True)
     a.caption = r"$\nabla\cdot\mathbf{E} = 0$ away from $q$"
@@ -83,6 +84,6 @@ def point(a, b):
         f.mark(a_, 1 / a_**2, color=col)
     b.label(f(1.0, 1.0), "a = 1", pos="above right", halo=True)
     b.label(f(0.7, 1 / 0.49), "a = 0.7", pos="above right", halo=True)
-    b.label(f(0.5, 4.0), "a = 0.5", pos="left", color="accent", halo=True)
+    b.label(f(0.5, 4.0), "a = 0.5", pos="above right", color="accent", halo=True)
     b.label(f(1.6, 1 / 1.6**2), r"1/r^2", pos="above right")
     b.caption = "the charge squeezes to a point"

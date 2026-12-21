@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.92pt" height="161.44pt" viewBox="0 0 378.92 161.44">
 <!-- figure e1-03-coax from figs/E1/e1-03-coax.py, function coax; fig:gau-coax -->
-<metadata id="m3-figure">{"name": "e1-03-coax", "source": "figs/E1/e1-03-coax.py", "function": "coax", "labels": ["fig:gau-coax"], "sha256": "3c294a7ddaba2cdcdba84b51ad79a7160176f4e5f9927b0216c865ad842115cd", "alt": "(a) The end view of a coaxial cable: a positive inner wire, a negative outer tube, two dashed circles, one between the conductors and one outside the tube, and field arrows that point outward from the wire to the tube and get shorter with distance. (b) A graph of the field against r from 0 to 5 millimetres: zero in the wire, about 90 kilonewtons per coulomb at its surface, falling as one over r to the tube, and zero outside."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-coax", "source": "figs/E1/e1-03-coax.py", "function": "coax", "labels": ["fig:gau-coax"], "sha256": "6d9a7deebc4c33ebc1021190c86078628c617cdb1dc62fbd85f0f1113e5e36fb", "alt": "(a) The end view of a coaxial cable: a positive inner wire, a negative outer tube, two dashed circles, one between the conductors and one outside the tube, and field arrows that point outward from the wire to the tube and get shorter with distance. (b) A graph of the field against r from 0 to 5 millimetres: zero in the wire, about 90 kilonewtons per coulomb at its surface, falling as one over r to the tube, and zero outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -180,40 +180,28 @@
 <use xlink:href="#glyph-0-1" x="72.449" y="74.294"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="128.55" y="56.564"/>
+<use xlink:href="#glyph-0-2" x="115.584" y="53.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="112.589" y="28.909"/>
+<use xlink:href="#glyph-0-2" x="88.267" y="25.914"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="84.934" y="12.948"/>
+<use xlink:href="#glyph-0-2" x="49.651" y="25.914"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="53.013" y="12.948"/>
+<use xlink:href="#glyph-0-2" x="22.363" y="53.231"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="25.357" y="28.909"/>
+<use xlink:href="#glyph-0-2" x="22.363" y="91.847"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="9.396" y="56.564"/>
+<use xlink:href="#glyph-0-2" x="49.651" y="119.136"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="9.396" y="88.485"/>
+<use xlink:href="#glyph-0-2" x="88.267" y="119.136"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="25.357" y="116.141"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="53.013" y="132.102"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="84.934" y="132.102"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="112.589" y="116.141"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="128.55" y="88.485"/>
+<use xlink:href="#glyph-0-2" x="115.584" y="91.847"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 105.28 95.66 L 97.24 95.66 C 96.69 95.66 96.25 96.11 96.25 96.65 L 96.25 105.41 C 96.25 105.96 96.69 106.41 97.24 106.41 L 105.28 106.41 C 105.83 106.41 106.27 105.96 106.27 105.41 L 106.27 96.65 C 106.27 96.11 105.83 95.66 105.28 95.66 Z M 105.28 95.66 "/>
 <g fill="#a1381b">
@@ -373,12 +361,12 @@
 <use xlink:href="#glyph-0-11" x="267.841" y="79.407"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-10" x="193.811" y="21.377"/>
-<use xlink:href="#glyph-2-9" x="200.485" y="21.377"/>
-<use xlink:href="#glyph-2-15" x="202.907" y="21.377"/>
+<use xlink:href="#glyph-2-10" x="190.873" y="20.727"/>
+<use xlink:href="#glyph-2-9" x="197.548" y="20.727"/>
+<use xlink:href="#glyph-2-15" x="199.969" y="20.727"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-5" x="206.168" y="21.377"/>
+<use xlink:href="#glyph-2-5" x="203.231" y="20.727"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-3" x="277.062" y="20.719"/>

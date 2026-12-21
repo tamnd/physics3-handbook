@@ -1,6 +1,6 @@
 # The labels of figs/E1/e1-03-coax.py in Vietnamese.
 '(a)~the end view': '(a)~nhìn từ đầu cáp'
 '(b)~the field': '(b)~điện trường'
-'wire': 'lõi'
-'tube': 'vỏ'
+'wire': 'lõi dây'
+'tube': 'ống'
 '(a) The end view of a coaxial cable: a positive inner wire, a negative outer tube, two dashed circles, one between the conductors and one outside the tube, and field arrows that point outward from the wire to the tube and get shorter with distance. (b) A graph of the field against r from 0 to 5 millimetres: zero in the wire, about 90 kilonewtons per coulomb at its surface, falling as one over r to the tube, and zero outside.': '(a) Cáp đồng trục nhìn từ đầu: lõi dương bên trong, vỏ ống âm bên ngoài, hai đường tròn nét đứt, một giữa hai vật dẫn và một ngoài vỏ, và các mũi tên điện trường hướng ra từ lõi đến vỏ, ngắn dần theo khoảng cách. (b) Đồ thị điện trường theo r từ 0 đến 5 milimét: bằng không trong lõi, khoảng 90 kilônewton trên coulomb ở mặt lõi, giảm theo một trên r đến vỏ, và bằng không bên ngoài.'

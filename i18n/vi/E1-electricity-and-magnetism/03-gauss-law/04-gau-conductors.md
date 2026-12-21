@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn và định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/04-gau-conductors.md
-source_hash: "6332d3f4"
+source_hash: "d5fd6394"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Số không này là một tổng: điện trường từ bên ngoài cộng đi
 Một quả cầu kim loại bán kính $R$ trong một điện trường đều $\mathbf{E}_0$. (a) Các đường sức, tính từ điện trường đều và điện trường của các điện tích mặt. Các đường kết thúc trên điện tích âm của nửa trái và lại bắt đầu trên điện tích dương của nửa phải. Chúng gặp mặt cầu theo góc vuông. Bên trong không có điện trường. (b) Điện tích trên một đơn vị diện tích của quả cầu theo góc $\theta$ so với hướng của $\mathbf{E}_0$. Nó bằng $\sigma = 3\varepsilon_0 E_0\cos\theta$.
 :::
 
-## Điện tích nằm ở mặt ngoài
+## Điện tích nằm trên mặt
 
 ::: derivation der:gau-conductor-charge (Điện tích của một vật dẫn nằm ở mặt của nó)
 Lấy một mặt kín nằm hoàn toàn trong vật liệu của một vật dẫn, như mặt nét đứt $S$ của @fig:gau-conductor-surface (a). Điện trường bằng không tại mọi điểm của $S$, nên thông lượng qua $S$ bằng không. Theo định luật Gauss, điện tích bao bởi $S$ bằng không. Điều này đúng với mọi mặt như vậy, kể cả một mặt gần mặt ngoài của kim loại bao nhiêu tuỳ ý. Vậy vật liệu của một vật dẫn không mang điện tích toàn phần, và toàn bộ điện tích của vật dẫn nằm ở mặt của nó.
@@ -36,9 +36,13 @@ $$ E = \frac{\sigma}{\varepsilon_0} . $$ {#eq:gau-conductor-surface}
 Điện trường hướng ra khỏi mặt ở chỗ $\sigma$ dương, và hướng vào mặt ở chỗ $\sigma$ âm.
 :::
 
-So sánh kết quả này với điện trường $\sigma/(2\varepsilon_0)$ của một mặt phẳng tích điện, @eq:gau-plane. Với cùng điện tích trên một đơn vị diện tích, điện trường tại một vật dẫn lớn gấp đôi. Một mặt phẳng gửi một nửa thông lượng của nó về mỗi phía. Một vật dẫn không có điện trường bên trong, nên toàn bộ thông lượng đi ra ngoài. Các điện tích khác của vật dẫn cộng thêm vào điện trường của mảnh gần đó ở bên ngoài, và triệt tiêu nó ở bên trong. Ta đã dùng quy tắc này cho mặt đất trong @est:gau-earth-charge.
+So sánh kết quả này với điện trường $\sigma/(2\varepsilon_0)$ của một mặt phẳng tích điện, @eq:gau-plane. Với cùng điện tích trên một đơn vị diện tích, điện trường tại một vật dẫn lớn gấp đôi. Một mặt phẳng gửi một nửa thông lượng của nó về mỗi phía. Một vật dẫn không có điện trường bên trong, nên toàn bộ thông lượng đi ra ngoài. Các điện tích khác của vật dẫn cộng thêm vào điện trường của mảnh gần đó ở bên ngoài, và triệt tiêu nó ở bên trong. Ta đã dùng quy tắc này cho mặt đất trong @est:gau-earth-charge. @fig:gau-patch-rest tách điện trường tại mặt vật dẫn thành hai phần này.
 
-Quy tắc này có tính cục bộ: điện trường tại một điểm của mặt đến từ điện tích trên một đơn vị diện tích tại điểm đó. Nhưng nó không cho ta biết điện tích phân bố trên mặt như thế nào. Điều đó phụ thuộc vào hình dạng của vật dẫn, và cần giải toàn bộ bài toán. @fig:gau-conductor-surface (a) cho thấy lời giải với một thanh dài có tiết diện bầu dục, từ một chương trình tìm các điện tích làm cho điện trường trong kim loại bằng không. Điện tích dồn ở hai đầu nhọn, nơi mặt cong nhiều nhất. Ở đó nó dày gấp 2,3 lần so với ở hai mặt phẳng, và theo @eq:gau-conductor-surface điện trường mạnh gấp 2,3 lần. Đây là lí do tia lửa điện phóng ra từ các đầu nhọn của kim loại, như Chương 5 giải thích.
+::: figure fig:gau-patch-rest {fig=e1-03-patch-rest width=1}
+Vì sao điện trường tại một vật dẫn bằng $\sigma/\varepsilon_0$. (a) Một mặt phẳng tích điện cho điện trường $\sigma/(2\varepsilon_0)$ ở mỗi phía, hướng ra xa mặt phẳng. (b) Ngay trên và ngay dưới mặt của một vật dẫn, mảnh gần đó tác dụng như một mặt phẳng. Các điện tích còn lại cho $\sigma/(2\varepsilon_0)$ hướng ra ngoài ở cả hai phía của mảnh. Tổng là $\sigma/\varepsilon_0$ ở bên ngoài và bằng không trong kim loại.
+:::
+
+Quy tắc này có tính cục bộ: điện trường tại một điểm của mặt được xác định bởi điện tích trên một đơn vị diện tích tại điểm đó. Nhưng nó không cho ta biết điện tích phân bố trên mặt như thế nào. Điều đó phụ thuộc vào hình dạng của vật dẫn, và cần giải toàn bộ bài toán. @fig:gau-conductor-surface (a) cho thấy lời giải với một thanh dài có tiết diện bầu dục, từ một chương trình tìm các điện tích làm cho điện trường trong kim loại bằng không. Điện tích dồn ở hai đầu nhọn, nơi mặt cong nhiều nhất. Ở đó nó dày gấp 2,3 lần so với ở hai mặt phẳng, và theo @eq:gau-conductor-surface điện trường mạnh gấp 2,3 lần. Đây là lí do tia lửa điện phóng ra từ các đầu nhọn của kim loại, như Chương 5 giải thích.
 
 ::: figure fig:gau-conductor-surface {fig=e1-03-conductor-surface width=1}
 (a) Mặt cắt của một thanh kim loại dài tích điện. Mỗi dấu cộng ứng với cùng một điện tích, và mỗi dấu là điểm bắt đầu của một đường sức. Điện tích đến từ một lời giải bằng máy tính làm cho điện trường trong kim loại bằng không. Nó dồn ở hai đầu nhọn, nơi nó dày gấp 2,3 lần so với ở hai mặt phẳng. Đường cong nét đứt $S$ là một mặt Gauss trong kim loại. (b) Một hộp dẹt cắt ngang mặt cho $E = \sigma/\varepsilon_0$.
@@ -58,16 +62,20 @@ Nửa kia mang $-Q_+$, và điện tích toàn phần bằng không.
 *Kiểm tra.* $Q_+$ bằng $\sigma_\text{max}$ nhân $\pi R^2$, diện tích bóng của quả cầu trong điện trường. Điều này đúng: $\cos\theta\,\mathrm{d}A$ là bóng của mảnh $\mathrm{d}A$. Đáp số nhỏ hơn ước lượng, vì $\cos\theta$ nhỏ hơn 1 trên phần lớn nửa quả cầu.
 :::
 
-Không khí dẫn điện khi điện trường trong nó lớn hơn khoảng $\qty{3e6}{N/C}$. Ở phía trước quả cầu, điện trường bằng $3E_0$, nên quả cầu gây ra tia lửa điện trong một điện trường bên ngoài $\qty{1e6}{N/C}$, yếu hơn ba lần so với điện trường mà không khí chịu được khi không có quả cầu. @exr:gau-sphere-breakdown dùng điều này.
+Không khí dẫn điện khi điện trường trong nó lớn hơn khoảng $\qty{3e6}{N/C}$. Ở chỗ $\cos\theta = \pm 1$, điện trường tại mặt bằng $3E_0$, nên quả cầu gây ra tia lửa điện trong một điện trường bên ngoài $\qty{1e6}{N/C}$, yếu hơn ba lần so với điện trường mà không khí chịu được khi không có quả cầu.
 
 ## Một hốc trong vật dẫn
 
-Bây giờ khoét một [lỗ]{.idx key="vật dẫn!hốc rỗng trong"} trong kim loại, không có điện tích trong lỗ. Lấy một mặt Gauss trong kim loại bao quanh lỗ. Điện trường trên mặt đó bằng không, nên thành lỗ không mang điện tích toàn phần. Định luật Gauss cho phép có điện tích dương trên một phần của thành và điện tích âm bằng thế trên một phần khác, với các đường sức đi ngang qua lỗ từ phần này sang phần kia. Chương 4 chỉ ra rằng điều này không thể xảy ra: một đường sức không thể bắt đầu và kết thúc trên cùng một vật dẫn. Vậy trong một lỗ rỗng của vật dẫn, điện trường bằng không, dù bên ngoài có những điện tích nào. Cavendish và sau đó Williams, Faller và Hill đã dùng kết quả này để kiểm tra định luật (@xp:gau-williams).
+Bây giờ khoét một [lỗ]{.idx key="vật dẫn!hốc rỗng trong"} trong kim loại, không có điện tích trong lỗ. Lấy một mặt Gauss trong kim loại bao quanh lỗ. Điện trường trên mặt đó bằng không, nên thành lỗ không mang điện tích toàn phần. Định luật Gauss cho phép có điện tích dương trên một phần của thành và điện tích âm bằng thế trên một phần khác, với các đường sức đi ngang qua lỗ từ phần này sang phần kia. Nhưng điều này không thể xảy ra. Điện thế của Chương 4 giảm dọc theo một đường sức (@sec:pot-equipotentials), và toàn bộ vật dẫn có cùng một điện thế, vì điện trường trong kim loại bằng không. Vậy một đường sức không thể bắt đầu và kết thúc trên cùng một vật dẫn. @fig:gau-empty-cavity vẽ một đường sức như vậy, cùng một đường quay về qua kim loại. Vậy trong một lỗ rỗng của vật dẫn, điện trường bằng không, dù bên ngoài có những điện tích nào. Cavendish và sau đó Williams, Faller và Hill đã dùng kết quả này để kiểm tra định luật (@xp:gau-williams).
 
-Bây giờ đặt một điện tích $q$ vào lỗ, @fig:gau-cavity. Một mặt Gauss trong kim loại bao quanh lỗ có thông lượng bằng không, nên nó bao điện tích bằng không: thành lỗ mang $-q$. Nếu vật dẫn không mang điện tích toàn phần, mặt ngoài của nó mang $+q$. Điện tích trên thành lỗ dồn về phía gần $q$, và nó thay đổi khi $q$ di chuyển. Điện tích trên mặt ngoài thì không. Điện tích $q$ và điện tích của thành lỗ cùng nhau cho điện trường bằng không ở mọi chỗ trong kim loại và bên ngoài nó. Vậy điện tích trên mặt ngoài phân bố như khi không có lỗ, đều quanh một vật dẫn tròn. Bên ngoài, điện trường là điện trường của $+q$ phân bố trên mặt ngoài, như nhau với mọi vị trí của $q$ trong lỗ.
+::: figure fig:gau-empty-cavity {fig=e1-03-empty-cavity width=1}
+Một lỗ rỗng trong một vật dẫn. (a) Điện trường trên mặt Gauss $S$ trong kim loại bằng không, nên thành lỗ không mang điện tích toàn phần. Định luật Gauss vẫn cho phép có điện tích dương trên một phần của thành và điện tích âm trên một phần khác. (b) Một đường sức ngang qua lỗ từ điện tích dương đến điện tích âm, và một đường quay về qua kim loại. Điện thế giảm dọc theo đường sức và không đổi dọc theo đường đi trong kim loại, nên vòng đi không thể trở về cùng điện thế. Không có đường sức nào như vậy.
+:::
+
+Bây giờ đặt một điện tích $q$ vào lỗ, @fig:gau-cavity. Một mặt Gauss trong kim loại bao quanh lỗ có thông lượng bằng không, nên nó bao điện tích bằng không: thành lỗ mang $-q$. Nếu vật dẫn không mang điện tích toàn phần, mặt ngoài của nó mang $+q$. Điện tích trên thành lỗ dồn về phía gần $q$, và nó thay đổi khi $q$ di chuyển. Điện tích trên mặt ngoài thì không. Điện tích $q$ và điện tích của thành lỗ cùng nhau cho điện trường bằng không ở mọi chỗ trong kim loại và bên ngoài nó. Vậy điện tích trên mặt ngoài phân bố như khi không có lỗ. Nếu không có điện tích nào khác ở gần, nó phân bố đều quanh một vật dẫn tròn. Bên ngoài, điện trường là điện trường của $+q$ phân bố trên mặt ngoài, như nhau với mọi vị trí của $q$ trong lỗ.
 
 ::: figure fig:gau-cavity {fig=e1-03-cavity width=0.8}
-Mặt cắt của một thanh kim loại dài có một lỗ lệch khỏi trục của thanh, và một dây dài tích điện $Q$ trong lỗ. Thanh không mang điện tích toàn phần. Trong lỗ, 16 đường sức đi từ dây đến thành lỗ, nơi điện tích âm dồn về phía gần dây. Trong kim loại không có điện trường. Bên ngoài, điện tích dương phân bố đều quanh thanh, và 16 đường rời thanh như từ một dây nằm trên trục của thanh. Điện trường trong lỗ được tính chính xác bằng một điện tích ảnh, một phương pháp của Chương 5.
+Mặt cắt của một thanh kim loại dài có một lỗ lệch khỏi trục của thanh, và một dây dài tích điện $q$ trong lỗ. Thanh không mang điện tích toàn phần. Trong lỗ, 16 đường sức đi từ dây đến thành lỗ, nơi điện tích âm dồn về phía gần dây. Trong kim loại không có điện trường. Bên ngoài, điện tích dương phân bố đều quanh thanh, và 16 đường rời thanh như từ một dây nằm trên trục của thanh. Điện trường trong lỗ được tính chính xác bằng một điện tích ảnh, một phương pháp của Chương 5.
 :::
 
 ## Lồng Faraday
@@ -80,13 +88,13 @@ Một chiếc lồng không cần là kim loại đặc. Một hộp làm bằng
 Một lồng gồm các dây dài song song nhìn từ đầu, trong một điện trường đều $\mathbf{E}_0$ vuông góc với chúng. Các dây được nối với nhau và không mang điện tích toàn phần; máy tính tìm điện tích của mỗi dây. (a) Các đường sức với 12 dây. Phần lớn các đường kết thúc trên các dây của nửa trái, và các đường mới bắt đầu trên các dây của nửa phải. Một vài đường đi qua lồng. (b) Điện trường tại tâm, tính theo phần của $E_0$, theo số dây $n$, với dây có bán kính $r_w$ bằng 0,005 và 0,02 lần bán kính của lồng. Chấm là chiếc lồng của (a).
 :::
 
-Điện trường của sóng vô tuyến đổi hướng hàng tỉ lần mỗi giây, nhưng một hộp kim loại cũng chặn được nó, nếu các lỗ của hộp nhỏ hơn nhiều so với bước sóng (Chương 13). Cửa lò vi sóng có một lưới kim loại với các lỗ cỡ vài milimét. Sóng trong lò có bước sóng \qty{12}{cm}, nên lưới giữ chúng ở bên trong, và bạn vẫn nhìn qua được.
+Điện trường của sóng vô tuyến đổi hướng hàng triệu hoặc hàng tỉ lần mỗi giây, nhưng một hộp kim loại cũng chặn được nó, nếu các lỗ của hộp nhỏ hơn nhiều so với bước sóng. Cửa lò vi sóng có một lưới kim loại với các lỗ cỡ vài milimét. Sóng trong lò có bước sóng \qty{12}{cm}, nên lưới giữ chúng ở bên trong, và bạn vẫn nhìn qua được.
 
 ## Thùng đá
 
 Năm 1843, Faraday thả một quả cầu kim loại tích điện treo trên một sợi tơ vào một [thùng đá]{.idx key="thí nghiệm thùng đá"} bằng kim loại. Thùng đặt trên một vật cách điện và có một dây nối đến một điện nghiệm [@faraday1843]. Khi quả cầu đi vào, các lá của điện nghiệm xoè ra. Khi quả cầu đã ở sâu bên trong, các lá giữ nguyên góc dù quả cầu treo ở đâu, và chúng vẫn giữ góc đó khi quả cầu chạm đáy. Sau đó quả cầu được lấy ra không còn điện tích.
 
-Định luật Gauss giải thích tất cả những điều này. Lấy một mặt Gauss trong kim loại của thành và đáy thùng, và khép nó ngang miệng thùng, @fig:gau-ice-pail (a). Khi quả cầu ở sâu bên trong, điện trường tại miệng nhỏ, nên thông lượng qua $S$ bằng không. Khi đó $S$ bao điện tích bằng không: thành trong mang $-q$. Thùng không mang điện tích toàn phần, nên thành ngoài của nó mang $+q$, và điện nghiệm chỉ $q$. Số chỉ không phụ thuộc vào vị trí của quả cầu. Khi quả cầu chạm đáy, điện tích $q$ của nó và điện tích $-q$ của thành trong triệt tiêu nhau. Điện tích bên ngoài vẫn còn, và số chỉ cũng vậy.
+Định luật Gauss giải thích tất cả những điều này. Lấy một mặt Gauss trong kim loại của thành và đáy thùng, và khép nó ngang miệng thùng, @fig:gau-ice-pail (a). Khi quả cầu ở sâu bên trong, điện trường tại miệng nhỏ, nên thông lượng qua $S$ gần bằng không. Khi đó $S$ bao điện tích gần bằng không: thành trong mang $-q$. Thùng không mang điện tích toàn phần, nên thành ngoài của nó mang $+q$, và điện nghiệm chỉ $q$. Số chỉ không phụ thuộc vào vị trí của quả cầu. Khi quả cầu chạm đáy, điện tích $q$ của nó và điện tích $-q$ của thành trong triệt tiêu nhau. Điện tích bên ngoài vẫn còn, và số chỉ cũng vậy.
 
 ::: figure fig:gau-ice-pail {fig=e1-03-ice-pail width=1}
 Thùng đá của Faraday. (a) Một quả cầu tích điện $q$ trong một thùng kim loại đặt trên vật cách điện, có dây nối đến một điện nghiệm. Thành trong mang $-q$ và thành ngoài mang $+q$. Mặt Gauss nét đứt $S$ chạy trong kim loại và khép lại ngang miệng thùng. (b) Điện tích ở mặt ngoài của một thùng bán kính $a$ và chiều cao $3a$, tính theo phần của $q$, theo độ sâu $d$ của quả cầu dưới miệng. Nó được tính với các điện tích trên thùng làm cho thùng thành một vật dẫn. Tại miệng tỉ số bằng 0,84; dưới miệng một bán kính nó bằng 0,98, và thấp hơn nữa nó bằng 1.

@@ -1,7 +1,7 @@
 ---
 title: Định luật Gauss
 source: content/E1-electricity-and-magnetism/03-gauss-law/02-gau-law.md
-source_hash: "f6f9e05f"
+source_hash: "49006185"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Bây giờ chúng ta tính thông lượng của điện trường của một �
 ::: derivation der:gau-sphere-flux (Thông lượng của một điện tích điểm qua một mặt cầu)
 Một điện tích điểm $q$ nằm ở tâm của một mặt cầu bán kính $r$. Theo định luật Coulomb (Chương 1), điện trường của nó tại mỗi điểm của mặt cầu là
 $$ \mathbf{E} = \frac{q}{4\pi\varepsilon_0 r^2}\,\hat{\mathbf{r}} . $$
-Pháp tuyến hướng ra ngoài của mặt cầu là $\hat{\mathbf{n}} = \hat{\mathbf{r}}$, nên $\mathbf{E}\cdot\hat{\mathbf{n}} = q/(4\pi\varepsilon_0 r^2)$ tại mọi điểm của mặt cầu. Giá trị này như nhau tại mọi điểm, nên nó ra được ngoài tích phân, và tích phân của $\mathrm{d}A$ trên mặt cầu là diện tích $4\pi r^2$ của nó:
+Pháp tuyến hướng ra ngoài của mặt cầu là $\hat{\mathbf{n}} = \hat{\mathbf{r}}$, nên $\mathbf{E}\cdot\hat{\mathbf{n}} = q/(4\pi\varepsilon_0 r^2)$ tại mọi điểm của mặt cầu. Giá trị này như nhau tại mọi điểm, nên có thể đưa nó ra ngoài tích phân, và tích phân của $\mathrm{d}A$ trên mặt cầu là diện tích $4\pi r^2$ của nó:
 $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q}{4\pi\varepsilon_0 r^2}\,4\pi r^2 = \frac{q}{\varepsilon_0} . $$ {#eq:gau-sphere-flux}
 :::
 
@@ -70,7 +70,7 @@ $$ \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \frac{q_\text{enc}}{\v
 
 Đây là **định luật Gauss**, mang tên Carl Friedrich Gauss, người đã dùng nó trong các công trình về lực hấp dẫn và về lực điện và lực từ vào nửa đầu thế kỉ mười chín. Hãy đọc nó cẩn thận. Vế trái chứa điện trường tổng, kể cả điện trường của các điện tích bên ngoài. Các điện tích đó làm thay đổi điện trường trên mặt, nhưng không làm thay đổi thông lượng tổng. Vế phải chỉ chứa các điện tích bên trong. Một điện tích nằm ngay trên mặt là một trường hợp giới hạn mà chúng ta tránh: chúng ta luôn chọn các mặt không đi qua một điện tích điểm.
 
-@fig:gau-lines-count cho thấy định luật với các đường sức điện của hai điện tích, $+2q$ và $-q$. Hình vẽ 8 đường cho mỗi đơn vị điện tích $q$, nên 16 đường đi ra từ $+2q$. Tám đường trong số đó kết thúc trên $-q$, và tám đường đi ra rất xa. Với mỗi đường cong kín, hãy đếm các đường đi ra và các đường đi vào. Số đi ra trừ số đi vào bằng 8 lần điện tích được bao quanh tính theo đơn vị $q$, dù đường cong có hình dạng nào. Bây giờ hãy trở lại @fig:gau-predict. Đường tròn $S_1$ và đường cong lượn sóng $S_2$ bao quanh cùng một điện tích, nên cả hai có cùng số đếm tổng: tất cả 16 đường đều đi ra. Hình lượn sóng không làm thay đổi con số đó. Đường cong $S_3$ không bao quanh điện tích nào. Mỗi đường đi vào nó đều đi ra trở lại, nên số đếm tổng của nó bằng không.
+@fig:gau-lines-count cho thấy định luật với các đường sức điện của hai điện tích, $+2q$ và $-q$. Hình vẽ 8 đường cho mỗi đơn vị điện tích $q$, nên 16 đường đi ra từ $+2q$. Tám đường trong số đó kết thúc trên $-q$, và tám đường đi ra rất xa. Với mỗi đường cong kín, hãy đếm các đường đi ra và các đường đi vào. Số đi ra trừ số đi vào bằng 8 lần điện tích được bao quanh tính theo đơn vị $q$, dù đường cong có hình dạng nào. Bây giờ hãy trở lại @fig:gau-predict, hình vẽ 16 đường cho điện tích $+q$ của nó: số đường cho mỗi đơn vị điện tích là do ta chọn, và nó phải giữ nguyên trong một hình. Đường tròn $S_1$ và đường cong lượn sóng $S_2$ bao quanh cùng một điện tích, nên cả hai có cùng số đếm tổng: tất cả 16 đường đều đi ra. Hình lượn sóng không làm thay đổi con số đó. Đường cong $S_3$ không bao quanh điện tích nào. Mỗi đường đi vào nó đều đi ra trở lại, nên số đếm tổng của nó bằng không.
 
 ::: figure fig:gau-lines-count {fig=e1-03-lines-count width=1 interactive=gauss-curve}
 Các đường sức điện được tính của $+2q$ và $-q$, với 8 đường cho mỗi đơn vị điện tích. Với mỗi đường cong kín, nhãn cho số đường đi ra, trừ số đường đi vào, và số tổng. $S_1$ bao quanh $+2q$, $S_2$ bao quanh $-q$, $S_3$ bao quanh cả hai, và $S_4$ không bao quanh điện tích nào. Trên trang web, bạn có thể kéo các điểm của một đường cong: số đếm tổng chỉ thay đổi khi một điện tích đi qua đường cong.
@@ -87,7 +87,7 @@ Khi điện tích ở tâm, sáu mặt đều giống nhau khi nhìn từ điệ
 $$ \Phi_E = \frac{q}{6\varepsilon_0} = \qty{18.8}{N m^2/C} . $$
 Khi điện tích ở một đỉnh, các tích phân khó, nhưng một lập luận đối xứng thì dễ. Hãy đặt tám hình lập phương bằng nhau quanh đỉnh đó. Chúng cùng nhau tạo thành một hình lập phương lớn có điện tích ở tâm. Mỗi mặt của hình lập phương lớn nhận $q/(6\varepsilon_0)$, và nó gồm bốn mặt nhỏ mà điện tích nhìn thấy theo cùng một cách. Mỗi mặt trong ba mặt xa của hình lập phương nhỏ đầu tiên là một trong các mặt đó, nên
 $$ \Phi_E = \frac{q}{24\varepsilon_0} = \qty{4.71}{N m^2/C} . $$
-Trên ba mặt gặp nhau tại đỉnh đó, điện trường chạy dọc theo mặt, và thông lượng bằng không.
+Trên ba mặt gặp nhau tại đỉnh đó, điện trường chạy dọc theo mặt, và thông lượng bằng không. Ở đây mặt của hình lập phương nhỏ đi qua điện tích, trường hợp giới hạn mà định luật Gauss tránh. Vì vậy ta tìm thông lượng của mỗi mặt từ hình lập phương lớn, chứ không từ định luật áp dụng cho hình lập phương nhỏ.
 
 *Kiểm tra.* Ba mặt xa cho $3 \times 4{,}71 = 14{,}1$, tính bằng $\mathrm{N\,m^2/C}$, tức một phần tám của $q/\varepsilon_0$. Điện tích ở đỉnh được chia cho tám hình lập phương, và mỗi hình lập phương chứa một phần tám góc khối quanh điện tích.
 :::
@@ -98,17 +98,17 @@ Trên ba mặt gặp nhau tại đỉnh đó, điện trường chạy dọc the
 
 ## Định luật được kiểm tra tốt đến mức nào?
 
-Định luật Gauss dựa trên số mũ 2 trong định luật Coulomb. Sự triệt tiêu của @fig:gau-sphere-flux cần đến nó, và sự triệt tiêu cho một điện tích bên ngoài cũng vậy. Vậy một phép kiểm tra định luật Gauss là một phép kiểm tra [định luật nghịch đảo bình phương]{.idx}. Phép kiểm tra nhạy nhất dùng một hệ quả mà @sec:gau-symmetry suy ra: một vỏ điện tích kín không có điện trường bên trong. @fig:gau-shell-test cho thấy một thay đổi nhỏ của số mũ sẽ gây ra điều gì. Lực đẩy của phần gần và phần xa của vỏ không còn triệt tiêu nhau, và một điện trường xuất hiện bên trong.
+Định luật Gauss dựa trên số mũ 2 trong định luật Coulomb. Sự triệt tiêu của @fig:gau-sphere-flux cần đến nó, và sự triệt tiêu cho một điện tích bên ngoài cũng vậy. Vậy một phép kiểm tra định luật Gauss là một phép kiểm tra [định luật tỉ lệ nghịch với bình phương khoảng cách]{.idx key="định luật nghịch đảo bình phương"}. Phép kiểm tra nhạy nhất dùng một hệ quả mà @sec:gau-symmetry suy ra cho một vỏ cầu tích điện và @sec:gau-conductors suy ra cho mọi vật dẫn kín: bên trong không có điện trường. @fig:gau-shell-test cho thấy một thay đổi nhỏ của số mũ sẽ gây ra điều gì. Lực đẩy của phần gần và phần xa của vỏ không còn triệt tiêu nhau, và một điện trường xuất hiện bên trong.
 
 ::: figure fig:gau-shell-test {fig=e1-03-shell-test width=0.9}
-Điện trường bên trong một vỏ tích điện dọc theo một đường kính, với định luật lực $1/r^{2+\epsilon}$, được cộng trên 20000 vòng của vỏ. Với $\epsilon = 0$, điện trường bằng không ở mọi chỗ bên trong. Với $\epsilon = +0{,}05$, nó hướng về phía tâm, và với $\epsilon = -0{,}05$, nó hướng ra xa tâm. Một phép kiểm tra thật tìm một điện trường nhỏ hơn thế này rất nhiều.
+Điện trường bên trong một vỏ cầu tích điện dương dọc theo một đường kính, với định luật lực $1/r^{2+\epsilon}$, được cộng trên 20000 vòng của vỏ. Với $\epsilon = 0$, điện trường bằng không ở mọi chỗ bên trong. Với $\epsilon = +0{,}05$, nó hướng về phía tâm, và với $\epsilon = -0{,}05$, nó hướng ra xa tâm. Một phép kiểm tra thật tìm một điện trường nhỏ hơn thế này rất nhiều.
 :::
 
 ::: experiment xp:gau-williams (Phép kiểm tra của Williams, Faller và Hill)
-Năm 1971, [Williams]{.idx key="Williams, E. R."}, [Faller]{.idx key="Faller, J. E."} và [Hill]{.idx key="Hill, H. A."} chế tạo năm vỏ kim loại lồng vào nhau, mỗi vỏ có dạng một khối hai mươi mặt [@williams1971]. Họ đặt một điện áp tần số vô tuyến, $\qty{4}{MHz}$, giữa hai vỏ ngoài. Với một định luật nghịch đảo bình phương chính xác, điện tích mà điện áp này dời lên các vỏ ngoài không tạo ra điện trường nào bên trong, và không có điện áp nào xuất hiện giữa các vỏ trong. Họ đo điện áp giữa hai vỏ trong bằng một bộ tách sóng khóa pha, và gửi số đọc ra ngoài bằng cáp quang, để không có dây dẫn nào mang được điện trường vào trong. Họ không tìm thấy gì. Biểu diễn thành một thay đổi của số mũ trong $1/r^{2+\epsilon}$, kết quả của họ là $\epsilon = (2{,}7 \pm 3{,}1) \times 10^{-16}$, bằng không trong phạm vi độ bất định của nó.
+Năm 1971, [Williams]{.idx key="Williams, E. R."}, [Faller]{.idx key="Faller, J. E."} và [Hill]{.idx key="Hill, H. A."} chế tạo năm vỏ kim loại lồng vào nhau, mỗi vỏ có dạng một khối hai mươi mặt [@williams1971]. Họ đặt một điện áp tần số vô tuyến, $\qty{4}{MHz}$, giữa hai vỏ ngoài. Với một định luật tỉ lệ nghịch với bình phương khoảng cách chính xác, điện tích mà điện áp này dời lên các vỏ ngoài không tạo ra điện trường nào bên trong, và không có điện áp nào xuất hiện giữa các vỏ trong. Họ đo điện áp giữa hai vỏ trong bằng một bộ tách sóng khóa pha, và gửi số đọc ra ngoài bằng cáp quang, để không có dây dẫn nào mang được điện trường vào trong. Họ không tìm thấy gì. Biểu diễn thành một thay đổi của số mũ trong $1/r^{2+\epsilon}$, kết quả của họ là $\epsilon = (2{,}7 \pm 3{,}1) \times 10^{-16}$, bằng không trong phạm vi độ bất định của nó.
 :::
 
-Chương 1 đã kể lịch sử của các phép kiểm tra này, từ phép kiểm tra đầu tiên của [Cavendish]{.idx key="Cavendish, Henry"} vào khoảng năm 1773. Kết quả của Williams, Faller và Hill có nghĩa là định luật Gauss đúng tới hơn một phần $10^{15}$ ở thang đo của phòng thí nghiệm. Định luật Gauss không chỉ là một cách phát biểu lại định luật Coulomb. Nó còn đúng với các điện tích chuyển động, khi định luật Coulomb không còn đúng. Chương 12 biến nó thành phương trình đầu tiên trong [các phương trình Maxwell]{.idx}.
+Chương 1 đã kể lịch sử của các phép kiểm tra này, từ phép kiểm tra đầu tiên của [Cavendish]{.idx key="Cavendish, Henry"} vào khoảng năm 1773. Kết quả của Williams, Faller và Hill có nghĩa là định luật Gauss đúng với sai lệch nhỏ hơn một phần $10^{15}$ ở thang đo của phòng thí nghiệm. Định luật Gauss không chỉ là một cách phát biểu lại định luật Coulomb. Nó còn đúng với các điện tích chuyển động, khi định luật Coulomb không còn đúng. Chương 12 biến nó thành phương trình đầu tiên trong [các phương trình Maxwell]{.idx}.
 
 ::: check chk:gau-law
 1. Một mặt kín bao quanh các điện tích $\qty{3.0}{nC}$ và $\qty{-5.0}{nC}$, và một điện tích $\qty{4.0}{nC}$ nằm bên ngoài nó. Thông lượng qua mặt là bao nhiêu?

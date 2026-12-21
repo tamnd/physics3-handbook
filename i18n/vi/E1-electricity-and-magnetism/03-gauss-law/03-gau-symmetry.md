@@ -1,7 +1,7 @@
 ---
 title: Dùng tính đối xứng
 source: content/E1-electricity-and-magnetism/03-gauss-law/03-gau-symmetry.md
-source_hash: "b15d6770"
+source_hash: "d05188ff"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 
 ## Tính đối xứng cho ta biết gì
 
-Lấy một quả cầu có điện tích phân bố trong nó sao cho mọi hướng đi ra từ tâm trông như nhau. Điện tích trên một đơn vị thể tích có thể thay đổi theo khoảng cách đến tâm, nhưng không thay đổi theo hướng. Ta nói điện tích có [đối xứng cầu]{.idx key="đối xứng!cầu"}. Điện trường tại một điểm $P$ ở bên ngoài có thể trông như thế nào? @fig:gau-symmetry (a) đưa ra lập luận. Giả sử điện trường tại $P$ có một thành phần vuông góc với đường thẳng nối tâm $O$ với $P$. Quay toàn bộ hình nửa vòng quanh đường thẳng $OP$. Điện tích trông vẫn như trước, nên điện trường cũng phải như trước. Nhưng phép quay đã đưa thành phần vuông góc với $OP$ sang phía bên kia. Vậy thành phần đó bằng không, và điện trường tại $P$ hướng dọc theo $OP$, thẳng ra xa tâm hoặc thẳng về phía tâm. Cũng theo lập luận đó, độ lớn của nó chỉ có thể phụ thuộc vào khoảng cách $r = OP$.
+Lấy một quả cầu có điện tích phân bố trong nó sao cho mọi hướng đi ra từ tâm trông như nhau. Điện tích trên một đơn vị thể tích có thể thay đổi theo khoảng cách đến tâm, nhưng không thay đổi theo hướng. Ta nói điện tích có [đối xứng cầu]{.idx key="đối xứng!cầu"}. Điện trường tại một điểm $P$ ở bên ngoài có thể trông như thế nào? @fig:gau-symmetry (a) đưa ra lập luận. Giả sử điện trường tại $P$ có một thành phần vuông góc với đường thẳng nối tâm $O$ với $P$. Quay toàn bộ hình nửa vòng quanh đường thẳng $OP$. Điện tích trông vẫn như trước, nên điện trường cũng phải như trước. Nhưng phép quay đã đưa thành phần vuông góc với $OP$ sang phía bên kia. Vậy thành phần đó bằng không, và điện trường tại $P$ hướng dọc theo $OP$, thẳng ra xa tâm hoặc thẳng về phía tâm. Phép quay quanh tâm cũng giữ nguyên điện tích, nên độ lớn của điện trường chỉ có thể phụ thuộc vào khoảng cách $r = OP$.
 
 ::: figure fig:gau-symmetry {fig=e1-03-symmetry width=1}
 Hai lập luận đối xứng. (a) Một quả cầu tích điện. Một điện trường tại $P$ có thành phần vuông góc với bán kính (màu xám, nét đứt) sẽ đổi chiều sau nửa vòng quay quanh đường thẳng $OP$, mà phép quay này không làm thay đổi điện tích. Vậy điện trường nằm dọc theo $OP$ (màu nhấn). (b) Một đường thẳng dài tích điện. Một điện trường tại $P$ có thành phần dọc theo đường thẳng sẽ đổi thành phần đó qua phép đối xứng gương qua mặt phẳng đi qua $P$ và vuông góc với đường thẳng, mà phép đối xứng này không làm thay đổi điện tích. Vậy điện trường hướng thẳng ra xa đường thẳng.
 :::
 
-Một đường thẳng dài tích điện, với cùng điện tích $\lambda$ trên mỗi mét, có hai tính đối xứng khác, @fig:gau-symmetry (b). Phép đối xứng gương qua một mặt phẳng vuông góc với đường thẳng giữ nguyên điện tích, nên điện trường không có thành phần dọc theo đường thẳng. Phép quay quanh đường thẳng giữ nguyên điện tích, nên điện trường không có thành phần vòng quanh đường thẳng, và độ lớn của nó chỉ phụ thuộc vào khoảng cách $r$ đến đường thẳng. Một mặt phẳng rộng có cùng điện tích trên mỗi mét vuông có các tính đối xứng của mặt phẳng. Điện trường của nó hướng thẳng ra xa mặt phẳng, với độ lớn chỉ có thể phụ thuộc vào khoảng cách đến mặt phẳng.
+Một đường thẳng dài tích điện, với cùng điện tích $\lambda$ trên mỗi mét, có hai tính đối xứng khác, @fig:gau-symmetry (b). Phép đối xứng gương qua một mặt phẳng vuông góc với đường thẳng giữ nguyên điện tích, nên điện trường không có thành phần dọc theo đường thẳng. Phép đối xứng gương qua mặt phẳng chứa đường thẳng và $P$ giữ nguyên điện tích, nên điện trường không có thành phần vòng quanh đường thẳng. Phép quay quanh đường thẳng giữ nguyên điện tích, nên độ lớn của điện trường chỉ phụ thuộc vào khoảng cách $r$ đến đường thẳng. Một mặt phẳng rộng có cùng điện tích trên mỗi mét vuông có các tính đối xứng của mặt phẳng. Điện trường của nó hướng thẳng ra xa mặt phẳng, với độ lớn chỉ có thể phụ thuộc vào khoảng cách đến mặt phẳng.
 
 Ba tính đối xứng này đi với ba mặt. Một **mặt Gauss** là một mặt kín mà ta chọn để áp dụng định luật Gauss. Nó không phải là một vật thật; nó là một mặt trong tưởng tượng của ta, và nó có thể đi qua vật chất hoặc khoảng không. Ta chọn nó sao cho trên mỗi phần của nó, điện trường hoặc dọc theo pháp tuyến với độ lớn không đổi, hoặc nằm dọc theo mặt. Khi đó tích phân thông lượng là một tích. @fig:gau-gauss-surfaces cho thấy ba mặt đó.
 
@@ -69,7 +69,7 @@ $$ E = \frac{Q}{4\pi\varepsilon_0 r^2} = \qty{1.80e4}{N/C} . $$
 $$ \oint_S \mathbf{g}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = -4\pi G M_\text{enc} , $$ {#eq:gau-gravity}
 trong đó $M_\text{enc}$ là khối lượng bên trong $S$, và dấu trừ cho biết trường hướng vào trong. Mọi điều ta đã suy ra cho vỏ cầu và quả cầu đều đúng cho lực hấp dẫn. Bên ngoài một hành tinh có đối xứng cầu, hành tinh tác dụng như một chất điểm ở tâm. Đây là định lí mà Newton đã chứng minh bằng hình học, và nó cho phép M1 coi Trái Đất như một điểm. Bên trong, chỉ có khối lượng ở bán kính nhỏ hơn hút.
 
-@fig:gau-earth-g dùng điều này để tìm $g$ bên trong Trái Đất. Với một Trái Đất đồng nhất, $g$ sẽ giảm theo đường thẳng về không ở tâm. Trái Đất thật có một lõi đặc hơn. Một mô hình đơn giản với lõi bán kính $\qty{3480}{km}$ và khối lượng $\qty{1.94e24}{kg}$ cho một $g$ tăng dần khi đi xuống qua lớp manti, đến khoảng $\qty{10.7}{m/s^2}$ ở đỉnh lõi. Chỉ dưới đó nó mới giảm. Các mô hình địa chấn của Trái Đất cho cùng dạng đường cong.
+@fig:gau-earth-g dùng điều này để tìm $g$ bên trong Trái Đất. Với một Trái Đất đồng nhất, $g$ sẽ giảm theo đường thẳng về không ở tâm. Trái Đất thật có một lõi đặc hơn. Một mô hình đơn giản có lõi bán kính $\qty{3480}{km}$ và khối lượng $\qty{1.94e24}{kg}$, cùng một lớp manti đồng nhất. Khi đi xuống, $g$ của mô hình này giảm đến khoảng $\qty{9.3}{m/s^2}$ ở giữa lớp manti, rồi tăng đến khoảng $\qty{10.7}{m/s^2}$ ở đỉnh lõi, lớn hơn ở mặt đất. Chỉ dưới đó nó mới giảm về không. Các mô hình địa chấn của Trái Đất, trong đó lớp manti đặc hơn ở dưới sâu, cũng cho $g$ lớn nhất ở đỉnh lõi.
 
 ::: figure fig:gau-earth-g {fig=e1-03-earth-g width=0.9}
 Trường hấp dẫn theo khoảng cách đến tâm Trái Đất, tính từ định luật Gauss cho lực hấp dẫn. Nét đứt: một Trái Đất đồng nhất. Màu nhấn: một Trái Đất có lõi đặc (bán kính $\qty{3480}{km}$, khối lượng $\qty{1.94e24}{kg}$) và lớp manti đồng nhất. Bên ngoài, cả hai đều cho $GM/r^2$.
@@ -123,20 +123,20 @@ Một [bản dày]{.idx key="bản dày tích điện"} bề dày $d$ có mật 
 
 ## Điện tích của Trái Đất
 
-Điện trường của mặt phẳng có một ví dụ lớn ngay dưới chân ta. Khi [trời quang]{.idx key="điện trường khi trời quang"}, xa các cơn bão, có một điện trường khoảng $\qty{130}{V/m}$ gần mặt đất, và nó hướng xuống. Vôn trên mét là đơn vị mà các nhà khí tượng dùng; Chương 4 cho thấy nó bằng niutơn trên culông. Bản ghi tốt nhất về điện trường này trên các đại dương đến từ con tàu nghiên cứu Carnegie, đã đo nó trong các chuyến đi biển cho đến năm 1929. @fig:gau-carnegie cho thấy điện trường trung bình của mỗi giờ trong ngày từ các phép đo này, theo cách [Harrison]{.idx key="Harrison, R. Giles"} phân tích lại chúng năm 2013 [@harrison2013]. Điện trường lớn nhất vào khoảng 19 giờ giờ quốc tế, tại mọi nơi trên các đại dương vào cùng một lúc. Đường cong hằng ngày này, [đường cong Carnegie]{.idx}, đi theo các cơn dông trên toàn thế giới, mạnh nhất vào buổi chiều trên châu Mĩ. Các cơn dông nạp điện cho Trái Đất, và không khí ở vùng trời quang từ từ để điện tích rò trở lại.
+Điện trường của mặt phẳng có một ví dụ lớn ngay dưới chân ta. Khi [trời quang]{.idx key="điện trường khi trời quang"}, xa các cơn bão, có một điện trường khoảng $\qty{130}{V/m}$ gần mặt đất, và nó hướng xuống. Vôn trên mét là đơn vị mà các nhà khí tượng dùng; Chương 4 cho thấy nó bằng niutơn trên culông. Bản ghi tốt nhất về điện trường này trên các đại dương đến từ con tàu nghiên cứu Carnegie, đã đo nó trong các chuyến đi biển cho đến năm 1929. @fig:gau-carnegie cho thấy điện trường trung bình của mỗi giờ trong ngày từ các phép đo này, theo cách [Harrison]{.idx key="Harrison, R. Giles"} phân tích lại chúng năm 2013 [@harrison2013]. Điện trường lớn nhất vào khoảng 19 giờ theo giờ quốc tế, tại mọi nơi trên các đại dương vào cùng một lúc. Đường cong hằng ngày này, [đường cong Carnegie]{.idx}, đi theo các cơn dông trên toàn thế giới, mạnh nhất vào buổi chiều trên châu Mĩ. Các cơn dông nạp điện cho Trái Đất, và không khí ở vùng trời quang từ từ để điện tích rò trở lại.
 
 ::: figure fig:gau-carnegie {fig=e1-03-carnegie width=0.9}
 Điện trường khi trời quang trên các đại dương theo giờ quốc tế, từ chuyến đi biển của tàu Carnegie năm 1928 và 1929 [@harrison2013]. Chấm: trung bình của mỗi giờ. Đường cong: đường khớp theo cả năm. Dải: khoảng biến thiên của các đường khớp theo mùa. Thang bên phải cho độ lớn của điện tích trên một đơn vị diện tích trên mặt biển, $\sigma = \varepsilon_0 E$.
 :::
 
-Gần mặt đất, Trái Đất gần như là một mặt phẳng. Nhưng khác với mặt phẳng của @eq:gau-plane, Trái Đất là một vật dẫn điện không có điện trường bên trong, nên toàn bộ thông lượng đi lên, và một hộp dẹt ở mặt đất cho $EA = \sigma A/\varepsilon_0$, tức là $\sigma = \varepsilon_0 E$. Ở phần sau của chương này, ta suy ra quy tắc này cho mọi vật dẫn điện. Điện trường hướng xuống, nên điện tích của mặt đất là âm.
+Gần mặt đất, Trái Đất gần như là một mặt phẳng. Nhưng khác với mặt phẳng của @eq:gau-plane, Trái Đất là một vật dẫn điện không có điện trường bên trong, nên toàn bộ thông lượng nằm trong không khí phía trên mặt đất. Khi đó một hộp dẹt ở mặt đất cho $EA = \sigma A/\varepsilon_0$, tức là $\sigma = \varepsilon_0 E$. Ở phần sau của chương này, ta suy ra quy tắc này cho mọi vật dẫn điện. Điện trường hướng xuống, nên điện tích của mặt đất là âm.
 
 ::: estimate est:gau-earth-charge (Điện tích của Trái Đất)
 Lấy giá trị trung bình của đường cong Carnegie, $E = \qty{132}{V/m}$, làm điện trường ở mọi nơi trên một Trái Đất hình cầu bán kính $R = \const[3]{R_E_mean}$. Một mặt cầu ở ngay trên mặt đất một chút bao điện tích của Trái Đất, và điện trường trên mặt cầu đó hướng vào trong, nên định luật Gauss cho độ lớn của điện tích:
 $$ Q = 4\pi\varepsilon_0 R^2 E = \qty{6e5}{C} . $$
 Điện tích trên một đơn vị diện tích là
 $$ \sigma = \varepsilon_0 E = \qty{1.2e-9}{C/m^2} , $$
-khoảng $7 \times 10^9$ êlectron thừa trên mỗi mét vuông mặt đất.
+khoảng $7 \times 10^9$ electron thừa trên mỗi mét vuông mặt đất.
 :::
 
 Nửa triệu culông nghe có vẻ lớn, nhưng nó trải trên toàn bộ Trái Đất, và điện trường nó tạo ra ở mặt đất nhỏ hơn nhiều so với điện trường $\qty{3e6}{N/C}$ mà tại đó không khí bị đánh thủng. Điện tích của không khí phía trên cân bằng với nó, nên Trái Đất và không khí cùng nhau trung hoà về điện. Điện trường giảm theo độ cao, và ở độ cao vài chục kilômét nó gần bằng không.

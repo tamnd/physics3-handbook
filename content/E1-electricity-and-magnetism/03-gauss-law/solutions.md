@@ -33,7 +33,7 @@ title: Solutions
 :::
 
 ::: answer chk:gau-conductors
-1. On its outer surface, spread evenly. The field at its centre is zero.
+1. On its outer surface. If no other charges are near, it spreads evenly. The field at its centre is zero.
 2. $\sigma = -\varepsilon_0 E = \qty{-4.43e-9}{C/m^2}$, about \qty{-4.4}{nC/m^2}. The charge is negative, because the field points into the surface.
 3. The inner surface carries \qty{-2}{nC} and the outer surface \qty{+2}{nC}.
 4. Between the wires there is no metal. The charges on the wires make the field zero in the wires, but they cannot cancel it at every point of the gaps, so some field goes in through them.
@@ -76,14 +76,6 @@ A net charge of \qty{2.0}{nC}. Yes: for example \qty{3.0}{nC} and \qty{-1.0}{nC}
 
 ::: solution exr:gau-count-lines
 The net number of lines that go out is $30 - 6 = 24$. At 12 lines for each nanocoulomb, the enclosed charge is $24/12 = 2.0$ nanocoulombs. The count gives only the net charge. Charges of \qty{3.0}{nC} and \qty{-1.0}{nC} give the same count: 36 lines start on the positive charge, 12 of them end on the negative charge inside, and 24 leave.
-:::
-
-::: answer exr:gau-can
-The ends: \qty{-9.42}{N m^2/C} where the field enters and \qty{+9.42}{N m^2/C} where it leaves. The side: zero. The total: zero.
-:::
-
-::: solution exr:gau-can
-Each end has the area $\pi r^2 = \qty{3.14e-2}{m^2}$. At the end where the field enters, the outward normal is against the field, and the flux is $-E\pi r^2 = \qty{-9.42}{N m^2/C}$. At the other end it is $+\qty{9.42}{N m^2/C}$. On the curved side the field runs along the surface, so $\mathbf{E}\cdot\hat{\mathbf{n}} = 0$. The total is zero, as for each closed surface in a uniform field.
 :::
 
 ::: answer exr:gau-off-centre
@@ -147,7 +139,7 @@ I: \qty{113}{N/C} to the left. II: \qty{226}{N/C} to the right. III: \qty{113}{N
 :::
 
 ::: solution exr:gau-two-sheets
-By @eq:gau-plane, sheet 1 makes a field of size $\sigma_1/(2\varepsilon_0) = \qty{169}{N/C}$ that points away from it on both sides. Sheet 2 makes $|\sigma_2|/(2\varepsilon_0) = \qty{56.5}{N/C}$ that points toward it on both sides. In region I, sheet 1 pushes to the left and sheet 2 pulls to the right: $169 - 56.5 = 113$ N/C to the left. In region II both point to the right: $169 + 56.5 = 226$ N/C. In region III sheet 1 points to the right and sheet 2 to the left: \qty{113}{N/C} to the right. Far from both sheets the field is the field of one sheet with $\sigma_1 + \sigma_2 = \qty{2.0}{nC/m^2}$, as it must be.
+By @eq:gau-plane, sheet 1 makes a field of size $\sigma_1/(2\varepsilon_0) = \qty{169.4}{N/C}$ that points away from it on both sides. Sheet 2 makes $|\sigma_2|/(2\varepsilon_0) = \qty{56.5}{N/C}$ that points toward it on both sides. In region I, sheet 1 pushes to the left and sheet 2 pulls to the right: $\qty{169.4}{N/C} - \qty{56.5}{N/C} = \qty{113}{N/C}$ to the left. In region II both point to the right: $\qty{169.4}{N/C} + \qty{56.5}{N/C} = \qty{226}{N/C}$. In region III sheet 1 points to the right and sheet 2 to the left: \qty{113}{N/C} to the right. In the regions I and III, outside the pair, the field is the field of one sheet with $\sigma_1 + \sigma_2 = \qty{2.0}{nC/m^2}$, as it must be.
 :::
 
 ::: answer exr:gau-wire-breakdown
@@ -182,14 +174,6 @@ As in @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ and $Q = 4\pi\varepsilon
 (a) $r^2 E_r = E_R r^4/R^2$, whose derivative is $4E_R r^3/R^2$. Divide by $r^2$: $\nabla\cdot\mathbf{E} = 4E_R r/R^2$, so $\rho = 4\varepsilon_0 E_R r/R^2$. This is the density $\rho_0 r/R$ of @exr:gau-rho-r with $\rho_0 = 4\varepsilon_0 E_R/R$; there Gauss's law gave the field $\propto r^2$ from the density, and here the divergence gives the density back from the field. (b) At $r = R$, $\rho = 4\varepsilon_0 E_R/R = 4 \times \const{epsilon_0} \times \qty{1.0e4}{N/C}/\qty{0.10}{m} = \qty{3.54e-6}{C/m^3}$. Gauss's law on the sphere of radius $R$ gives $Q = 4\pi\varepsilon_0 R^2 E_R = \qty{1.11e-8}{C}$. The integral of $\rho$ over the ball, $\int_0^R 4\varepsilon_0 E_R (r/R^2)\,4\pi r^2\,\mathrm{d}r$, gives the same value.
 :::
 
-::: answer exr:gau-sphere-breakdown
-(a) Above \qty{1.0e6}{N/C}. (b) $\sigma_\text{max} = \qty{1.33e-5}{C/m^2}$ and $Q_+ = \qty{1.67e-6}{C}$.
-:::
-
-::: solution exr:gau-sphere-breakdown
-(a) The field at the surface is largest at the front of the ball, where it is $3E_0$. Sparks start when $3E_0$ reaches \qty{3.0e6}{N/C}, at $E_0 = \qty{1.0e6}{N/C}$. (b) As in @ex:gau-sphere-in-field, $\sigma_\text{max} = 3\varepsilon_0 E_0 = 3 \times \const{epsilon_0} \times \qty{5.0e5}{N/C} = \qty{1.33e-5}{C/m^2}$, and $Q_+ = 3\pi\varepsilon_0 E_0 R^2 = \qty{1.67e-6}{C}$, about \qty{1.7}{µC}. The field at the front is $3E_0 = \qty{1.5e6}{N/C}$, half the breakdown field.
-:::
-
 ::: answer exr:gau-pail-lab
 (a) About \qty{4.5}{cm} for a small ball and about \qty{7}{cm} for the straw. (b) The charge of the straw is spread over \qty{4}{cm} above the tip. (c) For example, the leaf angle can be read only to about $2°$, and the last few percent of the charge move it less than that.
 :::
@@ -203,7 +187,7 @@ As in @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ and $Q = 4\pi\varepsilon
 :::
 
 ::: hint exr:gau-mine-gravity
-(a) Inside a uniform Earth, $g = g_0 r/R$, so the change is $g_0 d/R$. (b) Differentiate the product $GM(r) \times r^{-2}$. The mass of a thin shell is $\mathrm{d}M = 4\pi r^2\rho\,\mathrm{d}r$, and the mean density is defined by $M(r) = \frac{4}{3}\pi r^3\bar\rho$. (c) Compare $\rho$ with $\frac{2}{3}\bar\rho = \qty{3670}{kg/m^3}$. You should find $\mathrm{d}g/\mathrm{d}r$ near \qty{-8e-7}{s^-2}; a negative slope means that $g$ grows downward. The dense core of @fig:gau-earth-g is the same effect on a large scale.
+(a) Inside a uniform Earth, $g = g_0 r/R$, where $g_0 = \const{g}$ is the value at the surface, so the change is $g_0 d/R$. (b) Differentiate the product $GM(r) \times r^{-2}$. The mass of a thin shell is $\mathrm{d}M = 4\pi r^2\rho\,\mathrm{d}r$, and the mean density is defined by $M(r) = \frac{4}{3}\pi r^3\bar\rho$. (c) Compare $\rho$ with $\frac{2}{3}\bar\rho = \qty{3670}{kg/m^3}$. You should find $\mathrm{d}g/\mathrm{d}r$ near \qty{-8e-7}{s^-2}; a negative slope means that $g$ grows downward. The dense core of @fig:gau-earth-g is the same effect on a large scale.
 :::
 
 ::: answer exr:gau-disc-cone

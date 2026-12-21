@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/03-gauss-law/exercises.md
-source_hash: "b28d4e7d"
+source_hash: "ffa8e51b"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -16,10 +16,6 @@ Trên một mặt cầu bán kính \qty{0.25}{m}, điện trường hướng th�
 
 ::: exercise exr:gau-count-lines {level=1 kind=context}
 Bạn vẽ các đường sức điện như ở @fig:gau-lines-count, với 12 đường cho mỗi nanoculông điện tích. Một đường cong kín bao quanh một phần của hình vẽ có 30 đường đi ra và 6 đường đi vào. Bên trong nó có bao nhiêu điện tích? Bên trong nó có thể có một điện tích \qty{-1.0}{nC} cùng với các điện tích dương không?
-:::
-
-::: exercise exr:gau-can {level=1 kind=computation}
-Một hình trụ kín bán kính \qty{0.10}{m} đặt trong một điện trường đều \qty{300}{N/C}, với trục dọc theo điện trường. Tìm thông lượng qua mỗi đáy và qua mặt bên cong, và thông lượng tổng.
 :::
 
 ::: exercise exr:gau-off-centre {level=1 kind=context}
@@ -94,16 +90,12 @@ Một điện trường tăng dần theo $x$, và một hình lập phương.
 Trong một quả cầu bán kính $R$, điện trường hướng ra xa tâm và có độ lớn $E_r = E_R\,(r/R)^2$, với $r$ đến $R$. (a) Dùng @eq:gau-div-spherical để tìm điện tích trên một đơn vị thể tích $\rho(r)$. So sánh với @exr:gau-rho-r. (b) Lấy $E_R = \qty{1.0e4}{N/C}$ và $R = \qty{0.10}{m}$. Tìm $\rho$ tại mặt ngoài, và điện tích tổng của quả cầu từ định luật Gauss trên một mặt cầu bán kính $R$.
 :::
 
-::: exercise exr:gau-sphere-breakdown {level=2 kind=computation}
-Một quả cầu kim loại bán kính $R = \qty{0.20}{m}$ có điện tích tổng bằng không được đặt trong một điện trường đều $E_0$, như ở @ex:gau-sphere-in-field. (a) Không khí bị đánh thủng trong một điện trường khoảng \qty{3.0e6}{N/C}. Với $E_0$ lớn hơn giá trị nào thì tia lửa bắt đầu xuất hiện ở quả cầu? (b) Lấy $E_0 = \qty{5.0e5}{N/C}$. Tìm điện tích trên một đơn vị diện tích lớn nhất trên quả cầu, và điện tích trên nửa dương của nó.
-:::
-
 ::: exercise exr:gau-pail-lab {level=2 kind=data}
 Dùng kết quả của bạn trong @lab:gau-ice-pail và dự đoán của @fig:gau-lab-pail (b). (a) Dùng dự đoán cho một quả cầu nhỏ tích điện và cho ống hút đã cọ xát. Ở độ sâu nào dưới miệng thì điện tích ở mặt ngoài hộp thiếc đạt 99 phần trăm điện tích bên trong? (b) So sánh độ sâu mà tại đó lá ngừng chuyển động trong các lần đo của bạn với các giá trị này. Vì sao ống hút phải xuống sâu hơn quả cầu? (c) Một bạn đọc thấy lá ngừng chuyển động khi đầu ống chỉ ở dưới miệng \qty{3}{cm}. Nêu một lí do trong phép đo có thể giải thích điều này.
 :::
 
 ::: exercise exr:gau-mine-gravity {level=3 kind=derivation}
-(a) Dùng mô hình Trái Đất đồng nhất của @eq:gau-gravity để tìm $g$ giảm bao nhiêu ở đáy một mỏ có độ sâu \qty{3.9}{km}. (b) Trong các mỏ thật, $g$ tăng một chút theo độ sâu. Viết $g(r) = GM(r)/r^2$, với $M(r)$ là khối lượng bên trong $r$, và chứng tỏ rằng $\mathrm{d}g/\mathrm{d}r = 4\pi G(\rho - \tfrac{2}{3}\bar\rho)$, với $\rho$ là khối lượng riêng tại $r$ và $\bar\rho$ là khối lượng riêng trung bình bên trong $r$. (c) Đất đá gần bề mặt có $\rho = \qty{2700}{kg/m^3}$, và khối lượng riêng trung bình của Trái Đất là \qty{5510}{kg/m^3}. Khi bạn đi xuống, $g$ tăng hay giảm? Nó thay đổi bao nhiêu trong \qty{3.9}{km}? So sánh với @fig:gau-earth-g.
+(a) Dùng @eq:gau-gravity cho một Trái Đất đồng nhất để tìm $g$ giảm bao nhiêu ở đáy một mỏ có độ sâu \qty{3.9}{km}. (b) Trong các mỏ thật, $g$ tăng một chút theo độ sâu. Viết $g(r) = GM(r)/r^2$, với $M(r)$ là khối lượng bên trong $r$, và chứng tỏ rằng $\mathrm{d}g/\mathrm{d}r = 4\pi G(\rho - \tfrac{2}{3}\bar\rho)$, với $\rho$ là khối lượng riêng tại $r$ và $\bar\rho$ là khối lượng riêng trung bình bên trong $r$. (c) Đất đá gần bề mặt có $\rho = \qty{2700}{kg/m^3}$, và khối lượng riêng trung bình của Trái Đất là \qty{5510}{kg/m^3}. Khi bạn đi xuống, $g$ tăng hay giảm? Nó thay đổi bao nhiêu trong \qty{3.9}{km}? So sánh với @fig:gau-earth-g.
 :::
 
 ::: exercise exr:gau-disc-cone {level=3 kind=derivation}

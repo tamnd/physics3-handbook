@@ -23,7 +23,7 @@ ALT = ("A graph of the field inside a charged shell against the position along a
 
 @figure("e1-03-shell-test", size=(WIDE, 2.3), alt=ALT)
 def shell(c):
-    top = 0.04
+    top = 0.046                       # a margin above the ticks at 0.04, so the end labels clear the axis
     f = Frame(c, (-1, 1), (-top, top), (0, 0, 4.6, 2.5))
     f.axes(r"z/R", r"E_z/(kQ/R^2)", xticks=(-1, -0.5, 0, 0.5, 1), yticks=(-0.04, -0.02, 0, 0.02, 0.04), nd=2)
     f.curve(ZS, ZERO, color="ink", width=style.VECTOR)

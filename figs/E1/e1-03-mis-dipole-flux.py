@@ -53,11 +53,12 @@ def dipole(a, b):
     a.path(CIRCLE, color="accent", dash="dashed", width=style.VECTOR)
     charge(a, (D, 0), 1, r=0.12)
     charge(a, (-D, 0), -1, r=0.12)
-    a.label((R * 0.71, -R * 0.71), "S", pos="below right", color="accent", halo=True)
+    a.label((R, 0), "S", pos="right", color="accent", halo=True)
     a.caption = rf"{OUT} lines out, {IN} in"
 
     f = Frame(b, (0, 180), (-1.5, 1.5), (0, 0, 2.7, 2.2))
-    f.axes(r"\theta\ (°)", r"E_n/(kq/R^2)", xticks=(0, 90, 180), yticks=(-1, 0, 1), xaxis_at=0)
+    f.axes(r"\theta\ (°)", r"E_n/(kq/R^2)", xticks=(0, 90, 180), yticks=(-1, 0, 1), xaxis_at=0,
+           xticklabels=("", "90", "180"))   # the 0 of theta would sit on the E_n axis
     f.curve(np.degrees(TH), EN * R**2, color="accent")
-    b.label(f(100, 0.9), r"\Phi_E = 0", pos="right", halo=True)
+    b.label(f(120, 0.6), r"\Phi_E = 0", pos="right", halo=True)
     b.caption = "the normal field on the sphere"

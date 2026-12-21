@@ -1,6 +1,6 @@
 """E1, Chapter 3, fig:gau-ball-field. The field of a uniform ball and of a thin shell, both of radius R and charge
 Q, from Gauss's law: E = kQr/R^3 inside the ball, E = 0 inside the shell, and kQ/r^2 outside both. The dots are a test
-with Coulomb's law alone: the ball is filled with a cubic lattice of 4169 equal point charges (spacing R/10), and the
+with Coulomb's law only: the ball is filled with a cubic lattice of 4169 equal point charges (spacing R/10), and the
 field is summed at the centres of lattice cells on a diagonal, where no charge sits close. The sums agree with the
 line of Gauss's law to within the graininess of the lattice (assert, 1 percent)."""
 
@@ -46,5 +46,5 @@ def ball(c):
         f.mark(r, v, color="ink")
     c.label(f(0.55, 0.55), r"\frac{kQr}{R^3}", pos="above left", color="accent")
     c.label(f(1.7, 1 / 1.7**2), r"\frac{kQ}{r^2}", pos="above right", color="accent")
-    c.text(f(1.9, 0.0), "shell: E = 0 inside", pos="above", color="ink", size="small")
-    c.text(f(0.5, 0.3), "ball", pos="right", color="accent")
+    c.text(f(0.58, 0.0), "shell: $E = 0$", pos="above", color="ink", size="small")
+    c.text(f(0.32, 0.22), "ball", pos="right", color="accent")

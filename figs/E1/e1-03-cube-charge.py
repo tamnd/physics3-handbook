@@ -41,7 +41,7 @@ def cube(a, b):
     for f in box3((0, 0, 0), (1, 1, 1)):
         a.polygon3(f, fill="accent", k=0.9, opacity=0.5, edge=None)
     dot(a, (0.5, 0.5, 0.5))
-    a.label((0.5, 0.5, 0.5), "q", pos="above left", gap=6)
+    a.label((0.5, 0.5, 0.5), "q", pos="above", gap=3.5, halo=True)
     a.label((1.0, 0.5, 0.5), r"\frac{q}{6\varepsilon_0}", pos="right", color="accent", halo=True)
     a.label((0.5, 0.5, 1.0), r"\frac{q}{6\varepsilon_0}", pos="above", color="accent", halo=True)
     a.caption = "the charge at the centre"

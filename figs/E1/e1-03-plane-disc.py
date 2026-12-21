@@ -36,12 +36,12 @@ ALT = ("A graph of the field on the axis of a charged disc against the height ab
 @figure("e1-03-plane-disc", size=(WIDE, 2.4), alt=ALT)
 def plane(c):
     f = Frame(c, (-2, 2), (-1.2, 1.2), (0, 0, 4.4, 2.5))
-    f.axes(r"z/R", r"E_z\,/\,(\sigma/2\varepsilon_0)", xticks=(-2, -1, 0, 1, 2), yticks=(-1, -0.5, 0, 0.5, 1),
-           xaxis_at=0)
+    f.axes(r"z/R", r"E_z\,/\,(\sigma/2\varepsilon_0)", xticks=(-2, -1, 0, 1, 2), yticks=(-1, -0.5, 0, 0.5, 1))
+    f.hline(0, color="muted", width=style.CTRL)   # the axis sits at the bottom, clear of the curves; this is E = 0
     f.curve([-2, -1e-9], [-1, -1], color="ink", width=style.VECTOR, dash="dashed")
     f.curve([1e-9, 2], [1, 1], color="ink", width=style.VECTOR, dash="dashed")
     f.curve(ZS[ZS < 0], disc(ZS[ZS < 0]), color="accent")
     f.curve(ZS[ZS > 0], disc(ZS[ZS > 0]), color="accent")
     c.path([f(0, -1.2), f(0, 1.2)], color="accent", width=2.4, layer=1)
     c.text(f(1.2, 1.0), "infinite sheet", pos="above", color="ink")
-    c.text(f(1.25, disc(1.25)), "disc", pos="below left", color="accent")
+    c.text(f(0.6, disc(0.6)), "disc", pos="above right", color="accent")

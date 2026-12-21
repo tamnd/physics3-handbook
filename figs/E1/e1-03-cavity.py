@@ -1,10 +1,10 @@
 """E1, Chapter 3, fig:gau-cavity. The cut through a long metal rod (radius 2.2) with a long round hole (radius 1,
-centre at x = -0.6) off its axis, and a long charged wire (line charge lambda) in the hole at Q. The rod has no net
-charge. In the hole the field is that of the wire and of its image -lambda at the inverse point a^2/d, which makes
-the wall one equipotential (assert). The wall carries -lambda in total, crowded near the wire (assert, by a sum over
-the wall); the outer surface carries +lambda, spread evenly, whatever the place of the wire, so the field outside is
-that of a line charge lambda on the axis of the rod. Both sets of lines leave in equal numbers per charge: 16 lines
-end on the wall, and 16 leave the outer surface."""
+centre at x = -0.6) off its axis, and a long charged wire (line charge lambda, labelled q) in the hole at the point Q.
+The rod has no net charge. In the hole the field is that of the wire and of its image -lambda at the inverse
+point a^2/d, which makes the wall one equipotential (assert). The wall carries -lambda in total, crowded near
+the wire (assert, by a sum over the wall); the outer surface carries +lambda, spread evenly, whatever the place of
+the wire, so the field outside is that of a line charge lambda on the axis of the rod. Both sets of lines leave in
+equal numbers per charge: 16 lines end on the wall, and 16 leave the outer surface."""
 
 import math
 
@@ -82,6 +82,6 @@ def cavity(c):
         th = 2 * math.pi * (j + 0.5) / 16 + math.pi / 16
         c.label((0.92 * RO * math.cos(th), 0.92 * RO * math.sin(th)), "+", pos="center", color="accent", gap=0)
     charge(c, tuple(Q), 1, r=0.11)
-    c.label(tuple(Q), "Q", pos="below right", gap=5, halo=True)
+    c.label(tuple(Q), "q", pos="above left", gap=5, halo=True)
     c.label((1.25, -0.2), r"\mathbf{E} = 0", pos="center")
     c.text((1.25, 0.25), "metal", pos="center", color="mutedtext")

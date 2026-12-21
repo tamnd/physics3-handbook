@@ -59,5 +59,5 @@ def opening(a, b):
         f.mark(r, v, color="ink", r=1.6)
     b.label(f(1.55, 0.62), r"\dfrac{kQ}{r^2}", pos="right", color="accent")
     b.label(f(0.5, 0.05), r"E = 0", pos="above", color="accent")
-    b.text(f(1.0, 1.15), "surface", pos="left", color="mutedtext")
+    b.text(f(0.88, 1.15), "surface", pos="left", color="mutedtext")
     b.caption = "the field on a line from the centre"

@@ -27,9 +27,10 @@ ALT = ("An arrow map of a field in the plane over a square from minus 1 to 1 met
 @figure("e1-03-exr-div-field", size=(2.6, 2.4), alt=ALT)
 def divf(c):
     g = np.linspace(-0.9, 0.9, 6)
+    rows = (-0.85, -0.55, -0.25, 0.25, 0.55, 0.85)  # no row at y = +-0.18, where the arrows would hit the tick labels
     s = 0.15 / AL
     for x in g:
-        for y in g:
+        for y in rows:
             vx, vy = f(x, y)
             if abs(vx) + abs(vy) < 1e-9:
                 c.point((x, y), r=1.0)

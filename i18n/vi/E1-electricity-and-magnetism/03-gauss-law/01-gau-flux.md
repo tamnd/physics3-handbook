@@ -1,7 +1,7 @@
 ---
 title: Thông lượng
 source: content/E1-electricity-and-magnetism/03-gauss-law/01-gau-flux.md
-source_hash: "c2893275"
+source_hash: "837d94d6"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ $$ \Phi_E = \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A , $$
 đếm phần đi ra trừ phần đi vào. Vòng tròn trên dấu tích phân cho biết mặt là mặt kín. @fig:gau-closed-sign cho thấy một mặt kín trong một điện trường đều. Mọi đường sức đi vào mặt ở bên trái đều đi ra ở bên phải, nên phần âm và phần dương triệt tiêu nhau.
 
 ::: figure fig:gau-closed-sign {fig=e1-03-closed-sign width=0.9}
-Một mặt kín, nhìn theo một vết cắt, trong một điện trường đều. Ở phần bên phải, pháp tuyến hướng ra ngoài cùng chiều với điện trường, và thông lượng dương. Ở phần bên trái, pháp tuyến ngược chiều với điện trường, và thông lượng âm. Mỗi đường sức đi qua mặt hai lần, một lần vào và một lần ra, nên thông lượng tổng bằng không.
+Một mặt kín, nhìn theo một vết cắt, trong một điện trường đều. Ở phần bên phải, pháp tuyến hướng ra ngoài có một phần cùng chiều với điện trường, và thông lượng dương. Ở phần bên trái, pháp tuyến có một phần ngược chiều với điện trường, và thông lượng âm. Mỗi đường sức đi qua mặt hai lần, một lần vào và một lần ra, nên thông lượng tổng bằng không.
 :::
 
 ::: example ex:gau-cube-field (Hình lập phương trong điện trường đều)
@@ -67,7 +67,7 @@ Trên bốn mặt còn lại, pháp tuyến vuông góc với điện trường,
 :::
 
 ::: figure fig:gau-cube-uniform {fig=e1-03-cube-uniform width=0.8}
-Một hình lập phương cạnh $a$ trong một điện trường đều dọc theo $x$. Điện trường đi vào qua mặt sau (thông lượng $-Ea^2$), đi ra qua mặt trước (thông lượng $+Ea^2$), và chạy dọc theo bốn mặt còn lại (thông lượng 0).
+Một hình lập phương cạnh $a$ trong một điện trường đều dọc theo $x$. Điện trường đi vào qua mặt bên trái, tại $x = 0$ (thông lượng $-Ea^2$), đi ra qua mặt bên phải, tại $x = a$ (thông lượng $+Ea^2$), và chạy dọc theo bốn mặt còn lại (thông lượng 0).
 :::
 
 ::: example ex:gau-hemisphere (Thông lượng qua một mái vòm)
@@ -87,7 +87,7 @@ $$ \Phi_E = \pi R^2 E = \qty{62.8}{N m^2/C} . $$
 Một bán cầu bán kính $R$ trong một điện trường đều thẳng đứng. Mỗi đường sức đi qua đáy phẳng cũng đi qua mái vòm, nên cả hai có thông lượng $\pi R^2 E$. Chương trình của hình kiểm tra tích phân bằng một tổng trên các mảnh nhỏ.
 :::
 
-Phép kiểm tra cho mái vòm chứa một mẹo có ích. Khi hai mặt hở có cùng một mép, và không có điện tích nào nằm giữa chúng, cùng một thông lượng đi qua cả hai mặt. Bạn có thể thay một mặt khó bằng một mặt dễ có cùng mép. @sec:gau-law chỉ ra vì sao cách này đúng.
+Phép kiểm tra cho mái vòm chứa một mẹo có ích. Khi hai mặt hở có cùng một mép, pháp tuyến của chúng hướng về cùng một phía, và không có điện tích nào nằm giữa chúng, cùng một thông lượng đi qua cả hai mặt. Bạn có thể thay một mặt khó bằng một mặt dễ có cùng mép. @sec:gau-law chỉ ra vì sao cách này đúng.
 
 ::: check chk:gau-flux
 1. Một tấm phẳng $\qty{0.50}{m^2}$ đặt trong một điện trường đều $\qty{300}{N/C}$. Điện trường hợp góc $30°$ với tấm, không phải với pháp tuyến của tấm. Độ lớn của thông lượng là bao nhiêu?

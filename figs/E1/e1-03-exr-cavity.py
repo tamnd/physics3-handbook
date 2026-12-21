@@ -18,7 +18,7 @@ ALT = ("The cut through a thick metal spherical shell with centre O. A positive 
        "times the outer radius.")
 
 
-@figure("e1-03-exr-cavity", size=(3.4, 1.6), alt=ALT)
+@figure("e1-03-exr-cavity", size=(3.2, 1.5), alt=ALT)
 def cav(c):
     t = np.linspace(0, 2 * math.pi, 241)
     ring = np.stack([RO * np.cos(t), RO * np.sin(t)], axis=1)

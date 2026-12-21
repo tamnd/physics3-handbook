@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.76pt" height="163.93pt" viewBox="0 0 302.76 163.93">
 <!-- figure e1-03-div-box from figs/E1/e1-03-div-box.py, function divbox; fig:gau-div-box -->
-<metadata id="m3-figure">{"name": "e1-03-div-box", "source": "figs/E1/e1-03-div-box.py", "function": "divbox", "labels": ["fig:gau-div-box"], "sha256": "b5cd8fa5301a83eaa5389d4d74b6c06e1ec515f8e4e501e674b3b7f7af2a1e8d", "alt": "A small box with edges dx, dy and dz. A field that points along x enters the left face and leaves the right face; the arrows on the right face are longer, because the field grows with x. The left face is marked minus E x at x times dy dz and the right face plus E x at x plus dx times dy dz."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-div-box", "source": "figs/E1/e1-03-div-box.py", "function": "divbox", "labels": ["fig:gau-div-box"], "sha256": "36e72120e9a86c636e19211947f4c7752b5642b4108dbb43564c51657b6a299c", "alt": "A small box with edges dx, dy and dz. A field that points along x enters the left face and leaves the right face; the arrows on the right face are longer, because the field grows with x. The left face is marked minus E x at x times dy dz and the right face plus E x at x plus dx times dy dz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,41 +122,41 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="64.758" y="13.956"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 230.25 6.35 L 163.59 6.35 C 163.04 6.35 162.59 6.79 162.59 7.34 L 162.59 16.98 C 162.59 17.52 163.04 17.97 163.59 17.97 L 230.25 17.97 C 230.8 17.97 231.25 17.52 231.25 16.98 L 231.25 7.34 C 231.25 6.79 230.8 6.35 230.25 6.35 Z M 230.25 6.35 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 266.34 7 L 199.67 7 C 199.12 7 198.68 7.45 198.68 8 L 198.68 17.62 C 198.68 18.18 199.12 18.62 199.67 18.62 L 266.34 18.62 C 266.89 18.62 267.34 18.18 267.34 17.62 L 267.34 8 C 267.34 7.45 266.89 7 266.34 7 Z M 266.34 7 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-7" x="164.085" y="14.381"/>
-<use xlink:href="#glyph-1-1" x="169.89" y="14.381"/>
+<use xlink:href="#glyph-1-7" x="200.171" y="15.033"/>
+<use xlink:href="#glyph-1-1" x="205.977" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-0" x="174.684" y="16.263"/>
+<use xlink:href="#glyph-2-0" x="210.77" y="16.914"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-2" x="178.413" y="14.381"/>
-<use xlink:href="#glyph-1-3" x="181.602" y="14.381"/>
+<use xlink:href="#glyph-1-2" x="214.499" y="15.033"/>
+<use xlink:href="#glyph-1-3" x="217.689" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-7" x="188.438" y="14.381"/>
+<use xlink:href="#glyph-1-7" x="224.524" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-0" x="196.237" y="14.381"/>
+<use xlink:href="#glyph-3-0" x="232.323" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-3" x="200.77" y="14.381"/>
+<use xlink:href="#glyph-1-3" x="236.857" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-4" x="205.617" y="14.381"/>
+<use xlink:href="#glyph-1-4" x="241.704" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-0" x="210.3" y="14.381"/>
+<use xlink:href="#glyph-3-0" x="246.387" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-5" x="214.834" y="14.381"/>
+<use xlink:href="#glyph-1-5" x="250.92" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-0" x="221.165" y="14.381"/>
+<use xlink:href="#glyph-3-0" x="257.251" y="15.033"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="225.698" y="14.381"/>
+<use xlink:href="#glyph-1-6" x="261.785" y="15.033"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-0" x="90.461" y="160.231"/>
@@ -171,10 +171,10 @@
 <use xlink:href="#glyph-1-5" x="178.476" y="151.706"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="131.999" y="109.667"/>
+<use xlink:href="#glyph-3-0" x="33.373" y="123.206"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="136.533" y="109.667"/>
+<use xlink:href="#glyph-1-6" x="37.907" y="123.206"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-2" x="15.566" y="150.917"/>

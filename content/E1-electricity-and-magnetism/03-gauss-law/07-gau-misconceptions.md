@@ -9,7 +9,7 @@ Gauss's law holds for every closed surface and every set of charges at rest (@se
 :::
 
 ::: misconception mis:gau-zero-flux (Zero flux through a surface means zero field on it)
-Zero flux means that as much field goes out as comes in. @fig:gau-mis-dipole-flux shows a dipole in a Gaussian sphere. The enclosed charge is zero, so the flux is zero, but the field is not zero at any point of the sphere. It points out on one half and in on the other half. The flux of a uniform field through a closed surface is zero too (@ex:gau-cube-field in @sec:gau-flux). Only with symmetry, when the field has the same size at every point of the surface, does zero flux give zero field.
+Zero flux means that as much field goes out as comes in. @fig:gau-mis-dipole-flux shows a dipole in a Gaussian sphere. The enclosed charge is zero, so the flux is zero, but the field is not zero at any point of the sphere. It points out on one half and in on the other half. The flux of a uniform field through a closed surface is zero too (@ex:gau-cube-field in @sec:gau-flux). Only when symmetry makes the field normal to the surface and of the same size at every point of it does zero flux give zero field.
 :::
 
 ::: figure fig:gau-mis-dipole-flux {fig=e1-03-mis-dipole-flux width=1}

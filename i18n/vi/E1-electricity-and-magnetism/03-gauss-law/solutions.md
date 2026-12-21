@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/03-gauss-law/solutions.md
-source_hash: "c9cea845"
+source_hash: "333253ba"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gau-conductors
-1. Trên mặt ngoài của nó, trải đều. Điện trường tại tâm của nó bằng không.
+1. Trên mặt ngoài của nó. Nếu không có điện tích nào khác ở gần, nó trải đều. Điện trường tại tâm của nó bằng không.
 2. $\sigma = -\varepsilon_0 E = \qty{-4.43e-9}{C/m^2}$, khoảng \qty{-4.4}{nC/m^2}. Điện tích âm, vì điện trường hướng vào mặt.
 3. Mặt trong mang \qty{-2}{nC} và mặt ngoài mang \qty{+2}{nC}.
 4. Giữa các dây không có kim loại. Các điện tích trên dây làm điện trường bằng không trong dây, nhưng chúng không thể triệt tiêu nó tại mọi điểm của các khe, nên một phần điện trường đi vào qua các khe.
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gau-ice-pail-lab
-1. Cơ thể bạn là một vật dẫn. Một lần chạm để điện tích chạy giữa hộp thiếc và bạn, nên điện tích của hộp không còn bằng không, và lá không còn cho thấy điện tích của ống hút.
+1. Cơ thể bạn là một vật dẫn. Một lần chạm cho phép điện tích chạy giữa hộp thiếc và bạn, nên điện tích của hộp không còn bằng không, và lá không còn cho thấy điện tích của ống hút.
 2. Điện tích trên thành ngoài không phụ thuộc vào vị trí của ống hút bên trong, như định luật Gauss dự đoán.
 3. Điện tích của ống hút trải trên \qty{4}{cm} cuối của nó, nên đầu trên của phần tích điện ở trên đầu ống \qty{4}{cm}. Đầu đó cũng phải ở sâu bên trong.
 :::
@@ -80,14 +80,6 @@ Một điện tích tổng \qty{2.0}{nC}. Có: chẳng hạn \qty{3.0}{nC} và \
 
 ::: solution exr:gau-count-lines
 Số đường sức đi ra tính cả dấu là $30 - 6 = 24$. Với 12 đường cho mỗi nanoculông, điện tích được bao là $24/12 = 2{,}0$ nanoculông. Phép đếm chỉ cho điện tích tổng. Các điện tích \qty{3.0}{nC} và \qty{-1.0}{nC} cho cùng số đường: 36 đường bắt đầu trên điện tích dương, 12 đường trong số đó kết thúc trên điện tích âm ở bên trong, và 24 đường đi ra.
-:::
-
-::: answer exr:gau-can
-Hai đáy: \qty{-9.42}{N m^2/C} ở đáy điện trường đi vào và \qty{+9.42}{N m^2/C} ở đáy điện trường đi ra. Mặt bên: bằng không. Tổng: bằng không.
-:::
-
-::: solution exr:gau-can
-Mỗi đáy có diện tích $\pi r^2 = \qty{3.14e-2}{m^2}$. Ở đáy điện trường đi vào, pháp tuyến hướng ra ngược chiều điện trường, và thông lượng là $-E\pi r^2 = \qty{-9.42}{N m^2/C}$. Ở đáy kia nó là $+\qty{9.42}{N m^2/C}$. Trên mặt bên cong, điện trường chạy dọc theo mặt, nên $\mathbf{E}\cdot\hat{\mathbf{n}} = 0$. Tổng bằng không, như với mọi mặt kín trong một điện trường đều.
 :::
 
 ::: answer exr:gau-off-centre
@@ -119,7 +111,7 @@ $\nabla\cdot\mathbf{E} = \qty{2.0e3}{N/(C m)}$ và $\rho = \qty{1.77e-8}{C/m^3}$
 :::
 
 ::: solution exr:gau-div-plane
-Theo @eq:gau-div-cartesian, $\nabla\cdot\mathbf{E} = \alpha + \beta = \qty{3.0e3}{N/(C m)} - \qty{1.0e3}{N/(C m)} = \qty{2.0e3}{N/(C m)}$, như nhau tại mọi điểm. Theo @eq:gau-differential, $\rho = \varepsilon_0(\alpha + \beta) = \qty{1.77e-8}{C/m^3}$. Điện tích trên một đơn vị thể tích không phụ thuộc vào điện trường tại một điểm, mà vào cách điện trường thay đổi gần điểm đó. Tại gốc toạ độ điện trường bằng không, và điện tích trên một đơn vị thể tích bằng như ở mọi nơi khác.
+Theo @eq:gau-div-cartesian, $\nabla\cdot\mathbf{E} = \alpha + \beta = \qty{3.0e3}{N/(C m)} - \qty{1.0e3}{N/(C m)} = \qty{2.0e3}{N/(C m)}$, như nhau tại mọi điểm. Theo @eq:gau-differential, $\rho = \varepsilon_0(\alpha + \beta) = \qty{1.77e-8}{C/m^3}$. Điện tích trên một đơn vị thể tích không phụ thuộc vào điện trường tại một điểm, mà vào cách điện trường thay đổi gần điểm đó. Tại gốc toạ độ điện trường bằng không, và điện tích trên một đơn vị thể tích vẫn bằng giá trị ở mọi nơi khác.
 :::
 
 ::: answer exr:gau-edge-charge
@@ -151,7 +143,7 @@ I: \qty{113}{N/C} hướng sang trái. II: \qty{226}{N/C} hướng sang phải. 
 :::
 
 ::: solution exr:gau-two-sheets
-Theo @eq:gau-plane, tấm 1 tạo ra một điện trường có độ lớn $\sigma_1/(2\varepsilon_0) = \qty{169}{N/C}$ hướng ra xa nó ở cả hai phía. Tấm 2 tạo ra $|\sigma_2|/(2\varepsilon_0) = \qty{56.5}{N/C}$ hướng về phía nó ở cả hai phía. Trong miền I, tấm 1 đẩy sang trái và tấm 2 kéo sang phải: $169 - 56{,}5 = 113$ N/C hướng sang trái. Trong miền II cả hai hướng sang phải: $169 + 56{,}5 = 226$ N/C. Trong miền III tấm 1 hướng sang phải và tấm 2 hướng sang trái: \qty{113}{N/C} hướng sang phải. Ở xa cả hai tấm, điện trường là điện trường của một tấm với $\sigma_1 + \sigma_2 = \qty{2.0}{nC/m^2}$, đúng như phải thế.
+Theo @eq:gau-plane, tấm 1 tạo ra một điện trường có độ lớn $\sigma_1/(2\varepsilon_0) = \qty{169.4}{N/C}$ hướng ra xa nó ở cả hai phía. Tấm 2 tạo ra $|\sigma_2|/(2\varepsilon_0) = \qty{56.5}{N/C}$ hướng về phía nó ở cả hai phía. Trong miền I, tấm 1 đẩy sang trái và tấm 2 kéo sang phải: $\qty{169.4}{N/C} - \qty{56.5}{N/C} = \qty{113}{N/C}$ hướng sang trái. Trong miền II cả hai hướng sang phải: $\qty{169.4}{N/C} + \qty{56.5}{N/C} = \qty{226}{N/C}$. Trong miền III tấm 1 hướng sang phải và tấm 2 hướng sang trái: \qty{113}{N/C} hướng sang phải. Trong các miền I và III, ở ngoài cặp tấm, điện trường là điện trường của một tấm với $\sigma_1 + \sigma_2 = \qty{2.0}{nC/m^2}$, đúng như phải thế.
 :::
 
 ::: answer exr:gau-wire-breakdown
@@ -186,14 +178,6 @@ Như ở @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ và $Q = 4\pi\varepsi
 (a) $r^2 E_r = E_R r^4/R^2$, có đạo hàm là $4E_R r^3/R^2$. Chia cho $r^2$: $\nabla\cdot\mathbf{E} = 4E_R r/R^2$, nên $\rho = 4\varepsilon_0 E_R r/R^2$. Đây là mật độ $\rho_0 r/R$ của @exr:gau-rho-r với $\rho_0 = 4\varepsilon_0 E_R/R$; ở đó định luật Gauss cho điện trường $\propto r^2$ từ mật độ, còn ở đây divergence cho lại mật độ từ điện trường. (b) Tại $r = R$, $\rho = 4\varepsilon_0 E_R/R = 4 \times \const{epsilon_0} \times \qty{1.0e4}{N/C}/\qty{0.10}{m} = \qty{3.54e-6}{C/m^3}$. Định luật Gauss trên mặt cầu bán kính $R$ cho $Q = 4\pi\varepsilon_0 R^2 E_R = \qty{1.11e-8}{C}$. Tích phân của $\rho$ trên quả cầu, $\int_0^R 4\varepsilon_0 E_R (r/R^2)\,4\pi r^2\,\mathrm{d}r$, cho cùng giá trị đó.
 :::
 
-::: answer exr:gau-sphere-breakdown
-(a) Trên \qty{1.0e6}{N/C}. (b) $\sigma_\text{max} = \qty{1.33e-5}{C/m^2}$ và $Q_+ = \qty{1.67e-6}{C}$.
-:::
-
-::: solution exr:gau-sphere-breakdown
-(a) Điện trường ở mặt lớn nhất ở phía trước quả cầu, nơi nó bằng $3E_0$. Tia lửa bắt đầu khi $3E_0$ đạt \qty{3.0e6}{N/C}, tại $E_0 = \qty{1.0e6}{N/C}$. (b) Như ở @ex:gau-sphere-in-field, $\sigma_\text{max} = 3\varepsilon_0 E_0 = 3 \times \const{epsilon_0} \times \qty{5.0e5}{N/C} = \qty{1.33e-5}{C/m^2}$, và $Q_+ = 3\pi\varepsilon_0 E_0 R^2 = \qty{1.67e-6}{C}$, khoảng \qty{1.7}{µC}. Điện trường ở phía trước là $3E_0 = \qty{1.5e6}{N/C}$, bằng một nửa điện trường đánh thủng.
-:::
-
 ::: answer exr:gau-pail-lab
 (a) Khoảng \qty{4.5}{cm} với một quả cầu nhỏ và khoảng \qty{7}{cm} với ống hút. (b) Điện tích của ống hút trải trên \qty{4}{cm} phía trên đầu ống. (c) Chẳng hạn, góc của lá chỉ đọc được đến khoảng $2°$, và vài phần trăm điện tích cuối cùng làm nó dịch chuyển ít hơn thế.
 :::
@@ -207,7 +191,7 @@ Như ở @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ và $Q = 4\pi\varepsi
 :::
 
 ::: hint exr:gau-mine-gravity
-(a) Bên trong một Trái Đất đồng nhất, $g = g_0 r/R$, nên độ thay đổi là $g_0 d/R$. (b) Lấy đạo hàm của tích $GM(r) \times r^{-2}$. Khối lượng của một lớp vỏ mỏng là $\mathrm{d}M = 4\pi r^2\rho\,\mathrm{d}r$, và khối lượng riêng trung bình được định nghĩa bởi $M(r) = \frac{4}{3}\pi r^3\bar\rho$. (c) So sánh $\rho$ với $\frac{2}{3}\bar\rho = \qty{3670}{kg/m^3}$. Bạn sẽ tìm được $\mathrm{d}g/\mathrm{d}r$ gần \qty{-8e-7}{s^-2}; độ dốc âm nghĩa là $g$ tăng khi đi xuống. Lõi đặc của @fig:gau-earth-g là cùng hiệu ứng đó ở quy mô lớn.
+(a) Bên trong một Trái Đất đồng nhất, $g = g_0 r/R$, với $g_0 = \const{g}$ là giá trị ở bề mặt, nên độ thay đổi là $g_0 d/R$. (b) Lấy đạo hàm của tích $GM(r) \times r^{-2}$. Khối lượng của một lớp vỏ mỏng là $\mathrm{d}M = 4\pi r^2\rho\,\mathrm{d}r$, và khối lượng riêng trung bình được định nghĩa bởi $M(r) = \frac{4}{3}\pi r^3\bar\rho$. (c) So sánh $\rho$ với $\frac{2}{3}\bar\rho = \qty{3670}{kg/m^3}$. Bạn sẽ tìm được $\mathrm{d}g/\mathrm{d}r$ gần \qty{-8e-7}{s^-2}; độ dốc âm nghĩa là $g$ tăng khi đi xuống. Lõi đặc của @fig:gau-earth-g là cùng hiệu ứng đó ở quy mô lớn.
 :::
 
 ::: answer exr:gau-disc-cone

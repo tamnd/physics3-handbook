@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân
 source: content/E1-electricity-and-magnetism/03-gauss-law/05-gau-divergence.md
-source_hash: "f715a386"
+source_hash: "359a0ab7"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -69,7 +69,11 @@ Bước này cũng đi ngược lại được. Lấy tích phân @eq:gau-differ
 
 ## Các trường xuyên tâm
 
-Với một trường có đối xứng cầu, $\mathbf{E} = E_r(r)\,\hat{\mathbf{r}}$, hộp là một hình không phù hợp. Một vỏ cầu mỏng tốt hơn.
+Với một trường có đối xứng cầu, $\mathbf{E} = E_r(r)\,\hat{\mathbf{r}}$, hộp là một hình không phù hợp. Một vỏ cầu mỏng tốt hơn. @fig:gau-div-shell vẽ một vỏ như vậy bên trong và bên ngoài một quả cầu tích điện đều.
+
+::: figure fig:gau-div-shell {fig=e1-03-div-shell width=1}
+Vỏ mỏng giữa hai mặt cầu bán kính $r$ và $r + \mathrm{d}r$, trên một mặt cắt qua một quả cầu tích điện đều bán kính $R$. Các mũi tên chỉ $E_r$ trên hai mặt cầu. (a) Một vỏ bên trong quả cầu, $r = 0{,}5R$ và $r + \mathrm{d}r = 0{,}7R$: thông lượng ra bằng $(0{,}7/0{,}5)^3 = 2{,}74$ lần thông lượng vào, và divergence bằng $\rho/\varepsilon_0$. (b) Một vỏ bên ngoài quả cầu, $r = 1{,}25R$ và $r + \mathrm{d}r = 1{,}55R$: $r^2E_r$ như nhau trên hai mặt cầu, thông lượng ra bằng thông lượng vào, và divergence bằng không.
+:::
 
 ::: derivation der:gau-div-spherical (Divergence của một trường xuyên tâm) {lean="none: physics3-lean chưa phát biểu rằng trường tỉ lệ nghịch với bình phương khoảng cách có divergence bằng không ở ngoài gốc toạ độ; kết quả này đã được đề nghị"}
 Lấy vỏ giữa hai mặt cầu bán kính $r$ và $r + \mathrm{d}r$. Thông lượng ra qua mặt cầu ngoài là $E_r(r + \mathrm{d}r)\,4\pi(r + \mathrm{d}r)^2$. Thông lượng ra qua mặt cầu trong là $-E_r(r)\,4\pi r^2$, vì ở đó pháp tuyến hướng ra của vỏ hướng về tâm. Tổng là độ thay đổi của $4\pi r^2 E_r$ trên $\mathrm{d}r$, tức là $4\pi\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$ nhân $\mathrm{d}r$. Thể tích của vỏ là $4\pi r^2\,\mathrm{d}r$. Do tính đối xứng, divergence như nhau tại mọi điểm của vỏ, nên nó bằng thông lượng chia cho thể tích:
@@ -100,7 +104,7 @@ $$ \rho = 3\varepsilon_0 \gamma = \qty{5.31e-6}{C/m^3} . $$
 (a) Một điện tích điểm $q$. Một hộp nhỏ ở xa điện tích có thông lượng toàn phần bằng không, nên divergence bằng không ở đó. Một mặt cầu nhỏ bao quanh điện tích (nét đứt) có thông lượng $q/\varepsilon_0$, dù nó nhỏ đến đâu. (b) Điện trường của một quả cầu đều có điện tích $q$ và bán kính $a$, theo $r$, với $a$ bằng 1, 0,7 và 0,5. Bên trong, điện trường tăng theo đường thẳng; bên ngoài, cả ba theo $kq/r^2$. Khi $a$ co lại, điện tích trên một đơn vị thể tích tăng, và điện trường bên ngoài không đổi.
 :::
 
-@fig:gau-div-point (b) cho thấy cách nghĩ về điều này. Trải điện tích $q$ đều trong một quả cầu nhỏ bán kính $a$. Điện tích trên một đơn vị thể tích là $3q/(4\pi a^3)$, và bên ngoài quả cầu, điện trường là điện trường của điện tích điểm. Khi $a$ co lại, điện trường bên ngoài giữ nguyên, và $\rho$ trở nên lớn hơn trong một quả cầu nhỏ hơn, còn tích phân của nó vẫn là $q$. Trong giới hạn, $\rho$ bằng không ở mọi nơi trừ gốc toạ độ, nơi nó không có giá trị hữu hạn. Các nhà vật lí viết một mật độ như thế bằng hàm delta Dirac, $\rho = q\,\delta^3(\mathbf{r})$, một giới hạn của các hàm mà tích phân trên mọi miền bao quanh gốc toạ độ bằng 1. Khi đó @eq:gau-differential cũng đúng cho các điện tích điểm. Chương 4 dùng cùng ý tưởng này cho điện thế.
+@fig:gau-div-point (b) cho thấy cách nghĩ về điều này. Trải điện tích $q$ đều trong một quả cầu nhỏ bán kính $a$. Điện tích trên một đơn vị thể tích là $3q/(4\pi a^3)$, và bên ngoài quả cầu, điện trường là điện trường của điện tích điểm. Khi $a$ co lại, điện trường bên ngoài giữ nguyên, và $\rho$ trở nên lớn hơn trong một quả cầu nhỏ hơn, còn tích phân của nó vẫn là $q$. Trong giới hạn, $\rho$ bằng không ở mọi nơi trừ gốc toạ độ, nơi nó không có giá trị hữu hạn. Các nhà vật lí viết một mật độ như thế bằng hàm delta Dirac, $\rho = q\,\delta^3(\mathbf{r})$, một giới hạn của các hàm mà tích phân trên mọi miền bao quanh gốc toạ độ bằng 1. Khi đó @eq:gau-differential cũng đúng cho các điện tích điểm. Chương 4 gặp lại cùng giới hạn này: năng lượng của một điện tích trên một mặt cầu tăng không giới hạn khi mặt cầu co lại (@est:pot-electron-radius).
 
 ::: check chk:gau-divergence
 1. Một điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}}$ với $\alpha = \qty{3.0}{N/(C m)}$. Tìm divergence của nó và điện tích trên một đơn vị thể tích.
