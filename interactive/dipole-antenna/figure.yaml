@@ -1,0 +1,50 @@
+# E1, chapter 13, fig:emw-dipole-lines. The lines of E around a short dipole antenna, p(t) = p0 cos(wt), in the plane
+# of the antenna, as the curves psi = const of the flux function of the still program, figs/E1/e1-13-dipole-lines.py:
+# psi = sin^2(theta) [cos(wt - kr)/(kr) - sin(wt - kr)], lengths in wavelengths, the same six levels, and the region
+# r < 0.25 wavelength left out. The reader sets the time t as a part of the period T. The closed loops move outward;
+# the red dots mark the centre of one loop on each side, the point of the axis where psi is largest, and it moves out
+# by c t, that is t/T of a wavelength. The signs at the ends of the antenna follow p. At the start value t = 0 it is
+# the still picture.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: p
+    label:
+      en: "Dipole moment, <var>p</var>/<var>p</var><sub>0</sub>"
+      vi: "Mômen lưỡng cực, <var>p</var>/<var>p</var><sub>0</sub>"
+    digits: 2
+  - key: d
+    label:
+      en: "Distance moved by a loop, <var>ct</var>/<var>λ</var>"
+      vi: "Quãng đường một vòng đã đi, <var>ct</var>/<var>λ</var>"
+    digits: 2
+say:
+  up:
+    en: "The top end of the antenna is positive and the bottom end negative. Each closed loop has moved {d} of a wavelength outward, at the speed of light."
+    vi: "Đầu trên của ăng ten dương và đầu dưới âm. Mỗi vòng kín đã đi ra ngoài {d} bước sóng, với tốc độ ánh sáng."
+  down:
+    en: "The top end of the antenna is negative and the bottom end positive. Each closed loop has moved {d} of a wavelength outward, at the speed of light."
+    vi: "Đầu trên của ăng ten âm và đầu dưới dương. Mỗi vòng kín đã đi ra ngoài {d} bước sóng, với tốc độ ánh sáng."
+  zero:
+    en: "The charges are turning round, and the antenna has no charge at its ends. The lines near it pinch off into a new closed loop. Each loop has moved {d} of a wavelength outward."
+    vi: "Các điện tích đang đổi chiều, và hai đầu ăng ten không có điện tích. Các đường sức gần nó thắt lại thành một vòng kín mới. Mỗi vòng đã đi ra ngoài {d} bước sóng."
+# p = p0 cos(2 pi t/T): the ends change sign each half period. A loop moves c T = one wavelength in a period, so it
+# has moved t/T of a wavelength at the time t.
+checks:
+  - in: {t: 0}
+    out: {p: 1, d: 0, say: up}
+  - in: {t: 0.125}
+    out: {p: 0.7071067811865476, d: 0.125, say: up}
+  - in: {t: 0.25}
+    out: {p: 0, d: 0.25, say: zero}
+  - in: {t: 0.5}
+    out: {p: -1, d: 0.5, say: down}
+  - in: {t: 1}
+    out: {p: 1, d: 1, say: up}
