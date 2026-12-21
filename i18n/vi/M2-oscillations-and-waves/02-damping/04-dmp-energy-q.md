@@ -27,7 +27,7 @@ Lean kiểm tra phần chính xác của phép suy ra này cho mọi chuyển đ
 
 Năng lượng giảm với tốc độ $\gamma$, gấp đôi tốc độ $\gamma/2$ của biên độ, vì $E$ tỉ lệ với bình phương biên độ. Thời gian
 $$ \tau = \frac{1}{\gamma} $$ {#eq:dmp-tau}
-là [thời gian tắt dần]{.idx key="thời gian tắt dần!của năng lượng"} của năng lượng: trong thời gian $\tau$, năng lượng giảm đi $e$ lần. @fig:dmp-energy-log cho thấy năng lượng chính xác trên thang logarit. Nó giảm theo từng bậc, nhanh ở chỗ khối chuyển động nhanh và không giảm chút nào tại các điểm quay đầu, nơi $\dot{x} = 0$. Lấy trung bình qua các bậc, nó đi theo đường thẳng của @eq:dmp-energy-decay.
+là [thời gian tắt dần]{.idx key="thời gian tắt dần!của năng lượng"} của năng lượng: trong thời gian $\tau$, năng lượng giảm đi $e$ lần. @fig:dmp-energy-log cho thấy năng lượng chính xác trên thang logarit. Nó giảm theo từng bậc, nhanh ở chỗ khối chuyển động nhanh và không giảm chút nào tại các điểm quay lui, nơi $\dot{x} = 0$. Lấy trung bình qua các bậc, nó đi theo đường thẳng của @eq:dmp-energy-decay.
 
 ::: figure fig:dmp-energy-log {fig=m2-02-energy-log width=1}
 Năng lượng của một dao động tử tắt dần với $\gamma = \omega_0/10$, được thả không vận tốc đầu, trên thang logarit theo $t/T_0$, với $T_0 = 2\pi/\omega_0$. Đường liền là năng lượng chính xác $E = \tfrac12 m\dot{x}^2 + \tfrac12 kx^2$. Đường nét đứt là $E_0e^{-\gamma t}$. Tại $t = \tau = 1/\gamma = 1{,}59\,T_0$, năng lượng đã giảm còn $E_0/e$.
@@ -49,7 +49,7 @@ Thứ nhất, đếm chu kì. Trong $Q$ chu kì, thời gian là $t = Q \times 2
 Chuyển động khi thả không vận tốc đầu từ $x_0$, trong 12 chu kì, với $Q = 2$, 5, 20 và 100, đường bao vẽ nét đứt. Trong khoảng $Q$ chu kì, biên độ giảm còn $e^{-\pi} = 4{,}3\,\%$ giá trị ban đầu.
 :::
 
-Thứ hai, đo năng lượng mất đi trong một chu kì. Tại các điểm quay đầu, $\dot{x} = 0$, và năng lượng ở đó là $\tfrac12 kx^2$. Từ một cực đại tới cực đại tiếp theo, sau một chu kì $T_\mathrm{d}$, năng lượng được nhân đúng với $e^{-\gamma T_\mathrm{d}}$, nên phần mất đi trong một chu kì là
+Thứ hai, đo năng lượng mất đi trong một chu kì. Tại các điểm quay lui, $\dot{x} = 0$, và năng lượng ở đó là $\tfrac12 kx^2$. Từ một cực đại tới cực đại tiếp theo, sau một chu kì $T_\mathrm{d}$, năng lượng được nhân đúng với $e^{-\gamma T_\mathrm{d}}$, nên phần mất đi trong một chu kì là
 $$ \frac{\Delta E}{E} = 1 - e^{-\gamma T_\mathrm{d}} \approx \gamma T_\mathrm{d} \approx \frac{2\pi\gamma}{\omega_0} = \frac{2\pi}{Q} . $$
 Vậy khi tắt dần yếu
 $$ Q \approx 2\pi\,\frac{E}{\Delta E} , $$ {#eq:dmp-q-energy}

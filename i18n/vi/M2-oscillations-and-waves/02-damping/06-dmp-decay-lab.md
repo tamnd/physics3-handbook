@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: một con lắc trong không khí và trong nước"
 source: content/M2-oscillations-and-waves/02-damping/06-dmp-decay-lab.md
-source_hash: "ad3a2919"
+source_hash: "5d953c1c"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài thực hành này ghi lại sự tắt dần của một con lắc và dùng nó để kiểm tra các ý của @sec:dmp-energy-q và @sec:dmp-friction-laws. Một chai cát ướt treo trên một sợi dây. Trong không khí nó dao động nhiều phút; khi chai ở trong một xô nước, nó dừng lại trong vòng nửa phút. Một điện thoại quay phim mỗi lần chạy, và chương trình miễn phí [Tracker]{.idx} đọc các điểm quay đầu từ video. Từ biên độ của mỗi lần đưa, bạn tìm $Q$ trong không khí, bạn kiểm tra xem sự mất năng lượng có phải bậc nhất không, và bạn tìm [hệ số cản]{.idx} của chai trong nước. Chu kì cũng thay đổi, và sự thay đổi đó cho thấy phần nước chuyển động cùng chai. @fig:dmp-lab-setup cho thấy cách bố trí.
+Bài thực hành này ghi lại sự tắt dần của một con lắc và dùng nó để kiểm tra các ý của @sec:dmp-energy-q và @sec:dmp-friction-laws. Một chai cát ướt treo trên một sợi dây. Trong không khí nó dao động nhiều phút; khi chai ở trong một xô nước, nó dừng lại trong vòng nửa phút. Một điện thoại quay phim mỗi lần chạy, và chương trình miễn phí [Tracker]{.idx} đọc các điểm quay lui từ video. Từ biên độ của mỗi lần đưa, bạn tìm $Q$ trong không khí, bạn kiểm tra xem sự mất năng lượng có phải bậc nhất không, và bạn tìm [hệ số cản]{.idx} của chai trong nước. Chu kì cũng thay đổi, và sự thay đổi đó cho thấy phần nước chuyển động cùng chai. @fig:dmp-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:dmp-lab-setup {fig=m2-02-lab-setup width=1}
 Cách bố trí, đúng tỉ lệ, như điện thoại nhìn thấy. (a) Trong không khí: chai treo trên một sợi dây với tâm của nó ở dưới trục quay $L = \qty{1.00}{m}$, và một lá cờ bằng băng dính trên dây ở dưới trục quay $\ell_\mathrm{f} = \qty{0.60}{m}$. Một cây thước ở ngang tầm lá cờ cho thang đo. Chai được vẽ lúc được thả, lệch sang bên \qty{15}{cm}. (b) Trong nước: một cái xô lớn trên bàn giữ chai ở dưới mặt nước, với cùng trục quay và sợi dây.
@@ -29,8 +29,8 @@ Trong nước, chai khó nhìn thấy, và mặt nước làm lệch ánh sáng 
 4. Đặt điện thoại trước sợi dây khoảng \qty{1.5}{m}, ống kính ngang tầm lá cờ, vuông góc với mặt phẳng dao động.
 5. Lần chạy trong không khí. Kéo chai sang một bên \qty{15}{cm}, giữ yên, rồi thả ra mà không đẩy. Quay phim ít nhất \qty{210}{s}.
 6. Lần chạy trong nước. Đặt xô lên bàn dưới chai, và đổ nước đến khi chai treo dưới mặt nước ít nhất \qty{3}{cm} và cách xa đáy xô. Chờ đến khi nước đứng yên. Kéo chai sang bên \qty{8}{cm} rồi thả ra. Quay phim \qty{30}{s}.
-7. Trong Tracker, đặt thang đo bằng cây thước và theo dõi lá cờ. Đọc vị trí và thời điểm của mỗi điểm quay đầu của lá cờ. Lấy vị trí nghỉ từ những giây cuối của lần chạy trong nước, hoặc từ một khung hình tĩnh khi chai đứng yên.
-8. Nhân mỗi biên độ của lá cờ với $L/\ell_\mathrm{f}$. Trong không khí, dùng các điểm quay đầu ở phía thả; trong nước, dùng các điểm quay đầu ở cả hai phía.
+7. Trong Tracker, đặt thang đo bằng cây thước và theo dõi lá cờ. Đọc vị trí và thời điểm của mỗi điểm quay lui của lá cờ. Lấy vị trí nghỉ từ những giây cuối của lần chạy trong nước, hoặc từ một khung hình tĩnh khi chai đứng yên.
+8. Nhân mỗi biên độ của lá cờ với $L/\ell_\mathrm{f}$. Trong không khí, dùng các điểm quay lui ở phía thả; trong nước, dùng các điểm quay lui ở cả hai phía.
 
 ::: safety
 Để điện thoại, máy tính và mọi dây điện xa cái xô, và lau ngay nước đổ ra: sàn ướt rất trơn. Kiểm tra rằng cái móc và sợi dây chịu được hơn hai lần trọng lượng của chai trước lần chạy đầu tiên. Đứng ngoài đường đi của con lắc. Xô đầy nước rất nặng; đổ nước vào ngay tại chỗ đặt xô, và múc nước ra bằng một cái ca trước khi di chuyển xô.
@@ -60,7 +60,7 @@ Mô hình lấy một chai $m = \qty{0.950}{kg}$, rộng \qty{6.5}{cm} và cao \
 Một trăm lần đưa kéo dài \qty{200.61}{s}, nên $T = \qty{2.006}{s}$, chu kì $2\pi\sqrt{L/g}$ của Chương 1. Trong 100 lần đưa, biên độ chỉ giảm từ 151 xuống \qty{92}{mm}. @fig:dmp-lab-traces cho thấy số đọc của cả hai lần chạy.
 
 ::: figure fig:dmp-lab-traces {fig=m2-02-lab-traces width=1}
-Số đo mô phỏng của bài thực hành, không phải một phép đo. (a) Biên độ của chai trong không khí ở mỗi cực đại trong 101 cực đại ở phía thả. (b) Biên độ của chai trong nước ở mỗi điểm quay đầu trong 13 điểm, ở cả hai phía. Chú ý các thang thời gian khác nhau.
+Số đo mô phỏng của bài thực hành, không phải một phép đo. (a) Biên độ của chai trong không khí ở mỗi cực đại trong 101 cực đại ở phía thả. (b) Biên độ của chai trong nước ở mỗi điểm quay lui trong 13 điểm, ở cả hai phía. Chú ý các thang thời gian khác nhau.
 :::
 
 Cả 101 điểm của lần chạy trong không khí, khớp bằng một đường thẳng $\ln A$ theo $t$ trên @fig:dmp-lab-air (a), cho hệ số góc $\qty{-2.544e-3}{1/s}$, với sai số chuẩn $\qty{0.012e-3}{1/s}$. Mỗi điểm có trọng số theo sai số riêng của nó, $0{,}8/A$ trong $\ln A$. Theo @eq:dmp-underdamped, hệ số góc là $-\gamma/2$, nên $\gamma = \qty{5.09e-3}{1/s}$. Với $\omega_0 = 2\pi/T = \qty{3.132}{rad/s}$, @eq:dmp-q cho
@@ -75,7 +75,7 @@ Phép khớp trông tốt trong @fig:dmp-lab-air (a), nhưng các [phần dư]{.
 
 Khớp riêng hai nửa của lần chạy để thấy độ lớn của hiệu ứng. Các lần đưa từ 0 đến 50, với biên độ trung bình \qty{131}{mm}, cho giảm lượng lôga $\Lambda = 0{,}00548$, với sai số chuẩn 0,00006, và do đó $Q = \pi/\Lambda = 573$. Các lần đưa từ 50 đến 100, với biên độ trung bình \qty{102}{mm}, cho $\Lambda = 0{,}00474 \pm 0{,}00008$ và $Q = 663$. Hai giá trị của $\Lambda$ chênh nhau 7 lần sai số chuẩn của hiệu của chúng. $Q$ của con lắc trong không khí tăng khi biên độ của nó giảm, như @sec:dmp-friction-laws đã tìm ra với lực cản bậc hai.
 
-Tổng trong @sec:dmp-friction-laws tách sự mất năng lượng thành hai phần. Bỏ qua ma sát khô; khi đó giảm lượng lôga của mỗi nửa là $\Lambda = (\gamma/2 + \kappa\bar{A})\,T$, với $\bar{A}$ là biên độ trung bình của nửa đó. Hai nửa cho hai phương trình với hai ẩn: $\gamma/2 = \qty{0.0011}{1/s}$ và $\kappa = \qty{0.013}{1/(m s)}$, mỗi giá trị có sai số chuẩn khoảng 15 %. Theo @eq:dmp-kappa, $B = 3\pi m\kappa/4\omega_0 = \qty{0.0091}{kg/m}$. Chai đưa ra không khí diện tích $S = dh = \qty{0.013}{m^2}$, nên @eq:dmp-quadratic-drag cho $C_\mathrm{D} = B/(\tfrac12\rho S) = 1{,}2$ với khối lượng riêng của không khí $\rho = \qty{1.2}{kg/m^3}$. Phần bậc nhất cho $b = m\gamma = \qty{0.0021}{kg/s}$. Mô hình đã đặt vào $C_\mathrm{D} = 1{,}2$ và $b = \qty{0.0019}{kg/s}$, nên phương pháp tìm ra cả hai trong phạm vi sai số của nó. Ở \qty{13}{cm}, phần bậc hai chiếm khoảng 60 % sự mất năng lượng.
+Tổng trong @sec:dmp-friction-laws tách sự mất năng lượng thành hai phần. Bỏ qua ma sát khô; khi đó giảm lượng lôga của mỗi nửa là $\Lambda = (\gamma/2 + \kappa\bar{A})\,T$, với $\bar{A}$ là biên độ trung bình của nửa đó. Hai nửa cho hai phương trình với hai ẩn: $\gamma/2 = \qty{0.0011}{1/s}$ và $\kappa = \qty{0.013}{1/(m s)}$, mỗi giá trị có sai số chuẩn khoảng 15 %. Theo @eq:dmp-kappa, $B = 3\pi m\kappa/4\omega_0 = \qty{0.0090}{kg/m}$. Chai đưa ra không khí diện tích $S = dh = \qty{0.013}{m^2}$, nên @eq:dmp-quadratic-drag cho $C_\mathrm{D} = B/(\tfrac12\rho S) = 1{,}2$ với khối lượng riêng của không khí $\rho = \qty{1.2}{kg/m^3}$. Phần bậc nhất cho $b = m\gamma = \qty{0.0020}{kg/s}$. Mô hình đã đặt vào $C_\mathrm{D} = 1{,}2$ và $b = \qty{0.0019}{kg/s}$, nên phương pháp tìm ra cả hai trong phạm vi sai số của nó. Ở \qty{13}{cm}, phần bậc hai chiếm khoảng 60 % sự mất năng lượng.
 
 ## Phân tích trong nước
 

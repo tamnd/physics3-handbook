@@ -1,20 +1,20 @@
 ---
 title: Sự tắt dần
 source: content/M2-oscillations-and-waves/02-damping/index.md
-source_hash: "5e38838f"
+source_hash: "55cdd5b7"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: figure fig:dmp-opening {fig=m2-02-opening width=1}
-Ba dao động tắt dần, trên cùng một trục thời gian dài 20 s. Một chiếc xích đu có chiều dài 2,5 m còn giữ hai phần ba biên độ sau 20 s. Một dây đàn guitar ở 196 Hz dao động quá nhiều chu kì để vẽ được, nên dải nằm giữa hai đường bao của nó được tô màu; nốt nhạc gần như tắt hẳn sau 5 s. Thân một chiếc ô tô trên lò xo và giảm xóc của nó nảy lên một lần sau một cú xóc và đứng yên sau khoảng 1,5 s.
+Ba dao động tắt dần, trên cùng một trục thời gian dài 20 s. Một chiếc xích đu có chiều dài 2,5 m còn giữ gần hai phần ba biên độ sau 20 s. Một dây đàn guitar ở 196 Hz dao động quá nhiều chu kì để vẽ được, nên dải nằm giữa hai đường bao của nó được tô màu; nốt nhạc gần như tắt hẳn sau 5 s. Thân một chiếc ô tô trên lò xo và giảm xóc của nó nảy lên một lần sau một cú xóc và đứng yên sau khoảng 1,5 s.
 :::
 
 Đẩy một đứa trẻ trên xích đu rồi thôi đẩy. Chiếc xích đu còn đung đưa thêm một phút hay lâu hơn, nhưng mỗi lần đưa lại nhỏ hơn lần trước một chút, và cuối cùng nó treo yên. Một dây đàn guitar được gảy ngân lên trong vài giây. Một chiếc ô tô đi qua một cú xóc thì chòng chành một lần rồi dừng. Cả ba đều là dao động tử, và trong Chương 1 một dao động tử dao động mãi mãi. Trong mỗi trường hợp, có một thứ lấy năng lượng đi, và @fig:dmp-opening cho thấy tốc độ mất năng lượng của chúng khác nhau tới cả trăm lần.
 
 Câu hỏi của chương này là: vì sao một chiếc xích đu dừng lại, và làm sao một con số có thể cho biết nó dừng nhanh đến đâu?
 
-Trong @sec:dmp-decay, ta xem bản ghi của một chiếc xích đu đang tắt dần và các lực cản của M1, Chương 4, là những lực lấy năng lượng của nó. Trong @sec:dmp-equation, ta thêm một lực cản tỉ lệ với vận tốc vào dao động tử của Chương 1 và giải phương trình mới bằng một hàm mũ có số mũ phức. Trong @sec:dmp-regimes, ta tìm ra ba kiểu chuyển động: một sự tắt dần chậm với nhiều lần dao động, một sự trở về từ từ không dao động lần nào, và ranh giới giữa hai kiểu đó. Ta thấy vì sao bộ đóng cửa tự động và hệ thống treo của ô tô được chỉnh gần ranh giới đó. Trong @sec:dmp-energy-q, ta theo dõi năng lượng và tìm ra con số mà câu hỏi đòi hỏi, hệ số phẩm chất $Q$. Nó đếm số lần dao động mà một dao động tử thực hiện trước khi mất phần lớn năng lượng, từ dưới 1 với bộ đóng cửa tới vài tỉ với các gương của một máy dò sóng hấp dẫn. Trong @sec:dmp-friction-laws, ta chuyển sang ma sát khô và lực cản bậc hai, là những lực không lấy cùng một tỉ lệ trong mỗi lần đưa, và tìm cách dùng hình dạng của một bản ghi tắt dần để gọi tên lực. Trong @sec:dmp-decay-lab, một chai cát dao động trong không khí và trong nước, và các bản ghi tắt dần của nó cho thấy cả hai định luật. @sec:dmp-misconceptions gom lại năm quan niệm sai về sự tắt dần.
+Trong @sec:dmp-decay, ta xem bản ghi của một chiếc xích đu đang tắt dần và các lực cản của M1, Chương 4, là những lực lấy năng lượng của nó. Trong @sec:dmp-equation, ta thêm một lực cản tỉ lệ với vận tốc vào dao động tử của Chương 1 và giải phương trình mới bằng một hàm mũ có số mũ phức. Trong @sec:dmp-regimes, ta tìm ra ba kiểu chuyển động: một sự tắt dần chậm với nhiều lần dao động, một sự trở về từ từ không dao động lần nào, và ranh giới giữa hai kiểu đó. Ta thấy vì sao bộ đóng cửa tự động và hệ thống treo của ô tô được chỉnh gần ranh giới đó. Trong @sec:dmp-energy-q, ta theo dõi năng lượng và tìm ra con số mà câu hỏi đòi hỏi, hệ số phẩm chất $Q$. Nó đếm số lần dao động của một dao động tử trước khi mất phần lớn năng lượng, từ dưới 1 với bộ đóng cửa tới hàng tỉ với các sợi treo gương của một máy dò sóng hấp dẫn. Trong @sec:dmp-friction-laws, ta chuyển sang ma sát khô và lực cản bậc hai, là những lực không lấy cùng một tỉ lệ trong mỗi lần đưa, và tìm cách dùng hình dạng của một bản ghi tắt dần để gọi tên lực. Trong @sec:dmp-decay-lab, một chai cát dao động trong không khí và trong nước, và các bản ghi tắt dần của nó cho thấy cả hai định luật. @sec:dmp-misconceptions gom lại năm quan niệm sai về sự tắt dần.
 
 ## Mục tiêu
 

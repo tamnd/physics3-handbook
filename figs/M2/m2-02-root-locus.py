@@ -1,7 +1,8 @@
 """M2, Chapter 2, fig:dmp-root-locus. The two roots s of s^2 + gamma s + omega0^2 = 0 as gamma grows.
 
 In units of omega0. For gamma < 2 omega0 the roots are -gamma/2 +- i omega_d, a complex pair on the circle |s| = omega0
-(dashed), which they leave only at critical damping, gamma = 2 omega0, where they meet at s = -omega0. For gamma >
+(dashed), which they leave only at critical damping, gamma = 2 omega0, where they meet at s = -omega0. The ticks at -1 on the real axis and at +-1 on the imaginary
+axis have no number, because the curve and the dots cover that place; the dots name them. For gamma >
 2 omega0 they are real and move apart: one toward 0, slowly, the other toward minus infinity. The dots are the roots at
 gamma/omega0 = 0, 1, 2 and 3; at 3 they are -0.382 and -2.618.
 """
@@ -34,7 +35,7 @@ ALT = ("The complex plane of the root s, in units of omega zero. With no damping
 def root_locus(c):
     f = ph.Frame(c, (-4.3, 0.7), (-1.35, 1.35))
     f.axes(r"\mathrm{Re}\,s/\omega_0", r"\mathrm{Im}\,s/\omega_0", xticks=[-4, -3, -2, -1, 0], yticks=[-1, 1],
-           xat=0, yat=0, grid=False, over=0.2)
+           xticklabels=["-4", "-3", "-2", "", "0"], yticklabels=["", ""], xat=0, yat=0, grid=False, over=0.2)
     th = np.linspace(math.pi / 2, 3 * math.pi / 2, 100)
     c.path(np.c_[np.cos(th), np.sin(th)], color="muted", width=style.CTRL, dash="dashed")
     g = np.linspace(0, 2, 200)

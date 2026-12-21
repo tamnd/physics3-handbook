@@ -81,11 +81,11 @@ Các sợi silica treo gương của LIGO dao động như các dây đàn vĩ c
 ## Những định luật ma sát khác
 
 ::: exercise exr:dmp-coulomb-record {level=1 kind=computation}
-Một khối $\qty{0.20}{kg}$ gắn trên một lò xo $k = \qty{8.0}{N/m}$ trượt trên mặt bàn và được thả không vận tốc đầu tại $x = \qty{8.0}{cm}$. @fig:dmp-exr-coulomb là bản ghi chuyển động của nó. (a) Đọc các điểm quay đầu, và chứng tỏ rằng chúng giảm một lượng như nhau sau mỗi nửa lần dao động. (b) Tìm $x_\mathrm{f}$ và hệ số ma sát trượt $\mu_k$. (c) Khối dừng lại ở đâu và khi nào? (d) Chu kì dao động của nó là bao nhiêu?
+Một khối $\qty{0.20}{kg}$ gắn trên một lò xo $k = \qty{8.0}{N/m}$ trượt trên mặt bàn và được thả không vận tốc đầu tại $x = \qty{8.0}{cm}$. @fig:dmp-exr-coulomb là bản ghi chuyển động của nó. (a) Đọc các điểm quay lui, và chứng tỏ rằng chúng giảm một lượng như nhau sau mỗi nửa lần dao động. (b) Tìm $x_\mathrm{f}$ và hệ số ma sát trượt $\mu_k$. (c) Khối dừng lại ở đâu và khi nào? (d) Chu kì dao động của nó là bao nhiêu?
 :::
 
 ::: figure fig:dmp-exr-coulomb {fig=m2-02-exr-coulomb width=1}
-Bản ghi của một khối gắn lò xo trượt trên mặt bàn có ma sát khô, được thả không vận tốc đầu tại \qty{8.0}{cm}. Các chấm đánh dấu các điểm quay đầu (@exr:dmp-coulomb-record).
+Bản ghi của một khối gắn lò xo trượt trên mặt bàn có ma sát khô, được thả không vận tốc đầu tại \qty{8.0}{cm}. Các chấm đánh dấu các điểm quay lui (@exr:dmp-coulomb-record).
 :::
 
 ::: exercise exr:dmp-which-law {level=2 kind=computation}
@@ -109,7 +109,7 @@ Biên độ của ba sự tắt dần, cứ \qty{10}{s} một lần (@exr:dmp-wh
 :::
 
 ::: exercise exr:dmp-coulomb-period {level=2 kind=derivation}
-Một vật gắn lò xo trượt với lực ma sát khô $F_\mathrm{f}$. (a) Dùng @eq:dmp-coulomb-force để chứng tỏ rằng mỗi nửa lần dao động kéo dài đúng $\pi/\omega_0$, bất kể biên độ. (b) Chứng tỏ rằng các điểm quay đầu nằm trên hai đường thẳng có hệ số góc $\pm 2F_\mathrm{f}\omega_0/\pi k$. (c) Chứng tỏ rằng năng lượng mất đi trong một chu kì vào khoảng $4F_\mathrm{f}A$ khi $A \gg x_\mathrm{f}$, và $Q$ của chu kì đó, $2\pi E/\Delta E$, bằng $\pi A/4x_\mathrm{f}$.
+Một vật gắn lò xo trượt với lực ma sát khô $F_\mathrm{f}$. (a) Dùng @eq:dmp-coulomb-force để chứng tỏ rằng mỗi nửa lần dao động kéo dài đúng $\pi/\omega_0$, bất kể biên độ. (b) Chứng tỏ rằng các điểm quay lui nằm trên hai đường thẳng có hệ số góc $\pm 2F_\mathrm{f}\omega_0/\pi k$. (c) Chứng tỏ rằng năng lượng mất đi trong một chu kì vào khoảng $4F_\mathrm{f}A$ khi $A \gg x_\mathrm{f}$, và $Q$ của chu kì đó, $2\pi E/\Delta E$, bằng $\pi A/4x_\mathrm{f}$.
 :::
 
 ::: exercise exr:dmp-heavy-light {level=1 kind=estimation}
