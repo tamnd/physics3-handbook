@@ -15,10 +15,8 @@ Khai triển một đại lượng theo tham số nhỏ $\varepsilon$, và các 
 ## Trọng lực theo độ cao
 
 Gia tốc rơi tự do ở độ cao $h$ trên mặt đất là
-<!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 $$ g(h) = \frac{GM}{(R + h)^2} = \frac{g_0}{(1 + h/R)^2} , $$ {#eq:ser-gravity-height}
 trong đó $g_0 = GM/R^2$ là giá trị của nó ở mặt đất và $R$ là bán kính Trái Đất. Dạng thứ hai không có thứ nguyên: $g(h)/g_0$ chỉ phụ thuộc vào tham số nhỏ $h/R$. Chuỗi nhị thức @eq:ser-binomial với $n = -2$ cho
-<!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 $$ \frac{g(h)}{g_0} = 1 - 2\,\frac{h}{R} + 3\left(\frac{h}{R}\right)^2 - 4\left(\frac{h}{R}\right)^3 + \dots $$ {#eq:ser-gravity-series}
 Ở bậc nhất, $g$ giảm theo một đường thẳng với độ cao, 2 phần triệu cho mỗi \qty{6.4}{m}. Số hạng bậc hai cho biết đường cong thực uốn lên phía trên đường thẳng (@fig:ser-gravity-height).
 
@@ -27,20 +25,16 @@ $$ \frac{g(h)}{g_0} = 1 - 2\,\frac{h}{R} + 3\left(\frac{h}{R}\right)^2 - 4\left(
 :::
 
 ::: example ex:ser-iss-gravity (Trọng lực ở độ cao của ISS)
-<!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 Trạm Vũ trụ Quốc tế bay ở độ cao khoảng $h = \qty{400}{km}$ so với mặt đất. Lấy bán kính Trái Đất là $R = \qty{6371}{km}$ và $g_0 = \const{g}$. Tìm $g$ ở độ cao của trạm ở bậc nhất, và sai số của nó.
 
-<!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 *Ước lượng.* $h/R \approx 400/6400 = 1/16$, nên $g$ nhỏ hơn khoảng $2/16$, tức 12 phần trăm.
 
-<!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 *Tham số nhỏ.* $h/R = 400/6371 = 0{,}0628$.
 
 *Bậc nhất.* Theo @eq:ser-gravity-series, $g/g_0 \approx 1 - 2(0{,}0628) = 0{,}8744$, và giá trị bậc nhất là $g_1 = (0{,}8744)(\const{g}) = \qty{8.58}{m/s^2}$.
 
 *Giá trị chính xác.* Theo @eq:ser-gravity-height, $g/g_0 = 1/1{,}0628^2 = 0{,}8853$, và $g = \qty{8.68}{m/s^2}$. Giá trị bậc nhất thấp hơn 1,2 phần trăm.
 
-<!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 *Bậc hai.* Số hạng $3(h/R)^2 = 3(0{,}0628)^2 = 0{,}0118$ cho $g/g_0 = 0{,}8862$, cao hơn giá trị chính xác 0,1 phần trăm. Độ lớn của số hạng bậc hai, 0,0118, là một ước lượng tốt cho sai số của bậc nhất, 0,0109.
 
 *Kiểm tra.* Các phi hành gia trên trạm lơ lửng vì họ rơi cùng với trạm, không phải vì $g$ nhỏ: ở độ cao của họ, $g$ vẫn bằng 89 phần trăm giá trị của nó ở mặt đất.
@@ -65,7 +59,6 @@ Bậc dẫn đầu là trường xa của lưỡng cực, giảm như $1/r^3$, n
 ::: example ex:ser-dipole-five (Một lưỡng cực ở khoảng cách năm lần chiều dài của nó)
 Tìm điện trường trên trục của một lưỡng cực tại $r = 5d$ từ số hạng trường xa, và tìm sai số của nó.
 
-<!-- phb:allow N001 r = 5d is given in the question, so the ratio needs no value of d -->
 *Tham số nhỏ.* $\varepsilon = d/(2r) = 0{,}1$.
 
 *Trường xa.* Bậc dẫn đầu của @eq:ser-dipole-series là $E_\text{far} = 2p/(4\pi\varepsilon_0 r^3)$.

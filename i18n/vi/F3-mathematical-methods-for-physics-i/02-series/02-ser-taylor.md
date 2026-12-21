@@ -7,14 +7,12 @@ reviewed_by: ""
 ---
 
 Gần một điểm, một đường cong trơn trông giống một đường thẳng. Phóng to đồ thị của $\cos x$ gần $x = 0{,}5$, và khó phân biệt đường cong với tiếp tuyến của nó. Tiếp tuyến là đường thẳng tốt nhất đi qua điểm đó: nó có giá trị và hệ số góc của hàm tại đó,
-<!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ f(x) \approx f(a) + f'(a)\,(x - a) . $$ {#eq:ser-tangent-line}
 Đây là ý tưởng đầu tiên của chương. Một đường thẳng dễ dùng, và gần $a$ nó gần với hàm. Gần đến đâu? Và một đường cong tốt hơn có thể làm tốt hơn không?
 
 ## Đa thức tốt nhất gần một điểm
 
 Một đường thẳng khớp hai thứ tại $a$: giá trị và hệ số góc. Một parabol có thể khớp ba thứ: giá trị, hệ số góc và độ uốn, tức là đạo hàm bậc hai. Hãy thử $p(x) = c_0 + c_1(x - a) + c_2(x - a)^2$. Giá trị của nó tại $a$ là $c_0$, hệ số góc của nó tại $a$ là $c_1$, và đạo hàm bậc hai của nó bằng $2c_2$ ở mọi nơi. Để khớp với $f$, hãy lấy $c_0 = f(a)$, $c_1 = f'(a)$ và $c_2 = f''(a)/2$. Một đa thức bậc ba khớp cả đạo hàm bậc ba. Số hạng $c_3(x - a)^3$ của nó có đạo hàm bậc ba $6c_3 = 3!\,c_3$, nên $c_3 = f'''(a)/3!$. Quy luật cứ thế tiếp tục. Đa thức bậc $n$ khớp giá trị và $n$ đạo hàm đầu tiên của $f$ tại $a$ là
-<!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ f(x) \approx f(a) + f'(a)\,(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \dots + \frac{f^{(n)}(a)}{n!}(x - a)^n , $$ {#eq:ser-taylor}
 đa thức Taylor bậc $n$. Khi các số hạng tiếp tục không dừng và tổng của chúng tiến tới $f(x)$, tổng đó là chuỗi Taylor của $f$ tại $a$. Tại $a = 0$ nó còn được gọi là chuỗi Maclaurin. Math 3.0 cho biết khi nào chuỗi tiến tới hàm, trong math3:N1, các Chương 9 và 15; ở đây ta dùng nó.
 

@@ -67,7 +67,6 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ser-ball-video
-<!-- phb:allow U008 the slope of a fit to the heights of the exercise, not the constant g -->
 (a) Tại $t = \qty{0.1}{s}$, $(1{,}80 - 1{,}20)/(\qty{0.2}{s}) = \qty{3.00}{m/s}$, và cứ thế. (b) Tốc độ đổi dấu giữa $0{,}4$ và \qty{0.5}{s}, từ $+0{,}05$ đến \qty{-0.95}{m/s}. Một đường thẳng giữa hai giá trị cho số không tại $0{,}4 + 0{,}1 \times 0{,}05/1{,}00 = \qty{0.405}{s}$. (c) Tại $t = \qty{0.1}{s}$, $(1{,}80 - 2 \times 1{,}55 + 1{,}20)/(\qty{0.1}{s})^2 = \qty{-10}{m/s^2}$. Bảy giá trị là $-10$, $-9$, $-10$, $-11$, $-9$, $-9$ và $-11$. Mỗi độ cao được làm tròn đến $\delta = \qty{0.005}{m}$, và sai phân bậc hai biến điều đó thành một sai số đến $4\delta/h^2 = \qty{2}{m/s^2}$: một thay đổi một centimét ở một độ cao làm thay đổi kết quả \qty{1}{m/s^2}. (d) $(-2{,}85 - 3{,}00)/(\qty{0.6}{s}) = \qty{-9.75}{m/s^2}$, cách $-g$ không quá 1 phần trăm. Một hiệu số qua bước dài \qty{0.6}{s} để lọt ít nhiễu hơn các bước ngắn của (c). Khớp một parabol với cả chín độ cao cho \qty{-9.810}{m/s^2}.
 :::
 

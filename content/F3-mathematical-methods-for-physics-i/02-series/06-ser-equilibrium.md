@@ -9,10 +9,8 @@ A marble in a bowl, a pendulum, two atoms in a molecule and a bridge in the wind
 Take a body that moves along one coordinate $x$ in a potential energy $U(x)$, with a minimum at $x_0$. Expand $U$ about the minimum with @eq:ser-taylor:
 $$ U(x) = U(x_0) + U'(x_0)\,(x - x_0) + \frac12 U''(x_0)\,(x - x_0)^2 + \frac16 U'''(x_0)\,(x - x_0)^3 + \dots $$
 At a minimum the slope is zero, $U'(x_0) = 0$, so the term of first order is missing. The first term that changes with $x$ is the parabola. Close to the minimum, $x - x_0$ is small and the term of third order is small compared with it, so
-<!-- phb:allow U003 U''(x_0) is the second derivative, with the units of U divided by a length squared -->
 $$ U(x) \approx U(x_0) + \frac12 k\,(x - x_0)^2 , \qquad k = U''(x_0) . $$ {#eq:ser-harmonic}
 The force is $F = -\mathrm{d}U/\mathrm{d}x = -k(x - x_0)$, the law of a spring, and a mass $m$ on that spring oscillates with the angular frequency
-<!-- phb:allow U003 U''(x_0) is the second derivative, with the units of U divided by a length squared -->
 $$ \omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{U''(x_0)}{m}} . $$ {#eq:ser-omega}
 This is the **harmonic approximation**: near a minimum, replace the potential energy by the parabola of its Taylor series, and the motion becomes simple harmonic motion with the frequency of @eq:ser-omega. The curvature of the potential at the bottom sets the frequency, and nothing else about the potential matters for small oscillations.
 
@@ -51,7 +49,6 @@ Find the spring constant of the Lennard-Jones potential at its minimum, and the 
 
 *The minimum.* Set $U'(r) = 0$: $12\sigma^{12}/r^{13} = 6\sigma^6/r^7$, so $r_0 = 2^{1/6}\sigma = \qty{0.382}{nm}$, and $U(r_0) = -U_0$.
 
-<!-- phb:allow U003 U''(x_0) is the second derivative, with the units of U divided by a length squared -->
 *The curvature.* Differentiate twice and put in $r_0$: $U''(r_0) = 72U_0/(2^{1/3}\sigma^2) = 57.1\,U_0/\sigma^2$. With $U_0 = \qty{1.66e-21}{J}$ and $\sigma = \qty{0.34}{nm}$, $k = 57.1 \times \qty{1.66e-21}{J}/(\qty{0.34e-9}{m})^2 = \qty{0.82}{N/m}$.
 
 *The frequency.* Two atoms move against each other, so the mass in @eq:ser-omega is the reduced mass, half the mass of one atom: $\mu = \qty{3.32e-26}{kg}$. Then $\omega = \sqrt{k/\mu} = \qty{5.0e12}{rad/s}$, which is the value of M1, Chapter 6. The period is about \qty{1.3}{ps}.

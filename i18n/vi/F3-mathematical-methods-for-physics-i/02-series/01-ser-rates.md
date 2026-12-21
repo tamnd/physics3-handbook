@@ -1,7 +1,7 @@
 ---
 title: Tốc độ biến thiên
 source: content/F3-mathematical-methods-for-physics-i/02-series/01-ser-rates.md
-source_hash: "839f8ae1"
+source_hash: "c63a5159"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,6 @@ Cả hai đều tiến tới $f'(t)$ khi $h \to 0$, nhưng với một bước h
 :::
 
 Các sai số suy ra từ chuỗi Taylor của @sec:ser-taylor. Lúc này, hãy nhận lấy kết quả. Với một bước nhỏ,
-<!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ \frac{f(t + h) - f(t)}{h} - f'(t) \approx \frac{h}{2}\,f''(t) , \qquad \frac{f(t + h) - f(t - h)}{2h} - f'(t) \approx \frac{h^2}{6}\,f'''(t) . $$ {#eq:ser-difference-errors}
 Sai phân tiến có sai số tỉ lệ với $h$: giảm bước đi một nửa, và sai số giảm một nửa. Sai phân trung tâm có sai số tỉ lệ với $h^2$: giảm bước đi một nửa, và sai số giảm 4 lần. Sai số của sai phân trung tâm phụ thuộc vào đạo hàm bậc ba, bằng không với một parabol, nên nó chính xác ở đó. Sự rơi của một vật từ trạng thái nghỉ, $y = y_0 - \tfrac12 g t^2$, là một parabol, và sai phân trung tâm cho tốc độ của nó mà không có sai số nào do bước.
 
@@ -58,7 +57,6 @@ Dấu trừ cho biết độ cao giảm: điện thoại đi xuống với tốc
 :::
 
 Đạo hàm bậc hai được tính từ ba số đọc theo cùng cách đó:
-<!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ f''(t) \approx \frac{f(t + h) - 2f(t) + f(t - h)}{h^2} . $$ {#eq:ser-second-difference}
 Với các số đọc của @ex:ser-phone-speed, $(0{,}574 - 2 \times 0{,}807 + 1{,}015)/0{,}05^2 = \qty{-10.0}{m/s^2}$. Giá trị đúng là $-g = -\const{g}$. Sai số 2 phần trăm đến từ việc làm tròn các độ cao đến milimét: một sai số đọc $\delta$ cho một sai số lên đến $4\delta/h^2$, ở đây là $4 \times 0{,}0005 / 0{,}0025 = \qty{0.8}{m/s^2}$. Một đạo hàm bậc hai tính từ số liệu khuếch đại nhiễu nhiều hơn nhiều so với một đạo hàm bậc nhất. Để đo $g$ từ một video, thay vào đó hãy khớp một parabol với nhiều số đọc (@exr:ser-ball-video).
 
@@ -69,13 +67,11 @@ $$ \frac{\mathrm{d}f}{\mathrm{d}t} = \frac{\mathrm{d}f}{\mathrm{d}x} \, \frac{\m
 Hãy đọc nó như tích của hai tốc độ biến thiên. Nếu nhiệt độ của không khí giảm \qty{6.5}{K} sau mỗi kilômét độ cao, và một khí cầu bay lên với tốc độ \qty{5}{m/s}, thì khí cầu cảm thấy nhiệt độ giảm với tốc độ $(\qty{6.5}{K/km})(\qty{0.005}{km/s}) = \qty{0.033}{K/s}$, khoảng \qty{2}{K} mỗi phút.
 
 ::: example ex:ser-lift-pressure (Khí áp kế của một điện thoại trong thang máy)
-<!-- phb:allow U003 p is the pressure here, not a dipole moment -->
 Một điện thoại trong thang máy đọc áp suất không khí bằng khí áp kế của nó. Trong không khí lặng, áp suất giảm theo độ cao $z$ với tốc độ $\mathrm{d}p/\mathrm{d}z = -\rho g$, trong đó $\rho = \qty{1.20}{kg/m^3}$ là khối lượng riêng của không khí. Thang máy đi lên với tốc độ không đổi $v = \qty{3.0}{m/s}$. Số đọc giảm với tốc độ bao nhiêu? Nó giảm bao nhiêu trong một chuyến đi \qty{90}{m}?
 
 *Ước lượng.* Áp suất giảm khoảng $(\qty{1.2}{kg/m^3})(\qty{10}{m/s^2}) = \qty{12}{Pa/m}$ độ cao, và thang máy đi lên \qty{3}{m} mỗi giây, nên khoảng \qty{36}{Pa} mỗi giây.
 
 *Quy tắc đạo hàm hàm hợp.* Theo @eq:ser-chain,
-<!-- phb:allow U003 p is the pressure here, not a dipole moment -->
 $$ \frac{\mathrm{d}p}{\mathrm{d}t} = \frac{\mathrm{d}p}{\mathrm{d}z}\,\frac{\mathrm{d}z}{\mathrm{d}t} = -\rho g v = -(\qty{1.20}{kg/m^3})(\const{g})(\qty{3.0}{m/s}) = \qty{-35.3}{Pa/s} . $$
 Chuyến đi \qty{90}{m} mất \qty{30}{s} (@fig:ser-lift-pressure), và áp suất giảm $(\qty{1.20}{kg/m^3})(\const{g})(\qty{90}{m}) = \qty{1059}{Pa}$, khoảng \qty{10.6}{hPa}.
 

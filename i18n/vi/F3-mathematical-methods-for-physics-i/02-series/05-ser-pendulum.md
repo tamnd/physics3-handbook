@@ -84,7 +84,6 @@ Gần $180^\circ$ chuỗi thất bại. Một con lắc trên một thanh cứng
 Có một phương pháp nhanh để tính @eq:ser-period-integral với độ chính xác đầy đủ, do Gauss tìm ra. Bắt đầu với $a_0 = 1$ và $b_0 = \cos(\theta_0/2)$. Thay hai số bằng trung bình cộng và trung bình nhân của chúng:
 $$ a_{n+1} = \frac{a_n + b_n}{2} , \qquad b_{n+1} = \sqrt{a_n b_n} . $$ {#eq:ser-agm}
 Hai dãy gặp nhau ở một giới hạn chung, trung bình cộng-nhân $\mathrm{AGM}(1, \cos(\theta_0/2))$, và
-<!-- phb:allow U002 AGM is the arithmetic-geometric mean, a function, not a quantity -->
 $$ \frac{T}{T_0} = \frac{1}{\mathrm{AGM}(1, \cos(\theta_0/2))} . $$ {#eq:ser-period-agm}
 Tại $90^\circ$, $b_0 = 0{,}707107$. Bước đầu tiên cho $0{,}853553$ và $0{,}840896$, bước thứ hai cho $0{,}847225$ và $0{,}847201$, và bước thứ ba cho $0{,}8472131$ cho cả hai, đến mười chữ số. Vậy $T/T_0 = 1/0{,}8472131 = 1{,}180341$. Số chữ số đúng tăng gấp đôi sau mỗi bước. Ba bước cho mười chữ số tại $90^\circ$, và năm bước là đủ tại $170^\circ$. @exr:ser-go-period lập trình phương pháp này và kiểm tra nó với chuỗi.
 

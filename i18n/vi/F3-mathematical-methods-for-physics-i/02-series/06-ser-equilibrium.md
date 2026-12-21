@@ -1,7 +1,7 @@
 ---
 title: Gần vị trí cân bằng
 source: content/F3-mathematical-methods-for-physics-i/02-series/06-ser-equilibrium.md
-source_hash: "61b1500b"
+source_hash: "db925275"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,10 +13,8 @@ Một viên bi trong một cái bát, một con lắc, hai nguyên tử trong m�
 Xét một vật chuyển động dọc theo một tọa độ $x$ trong một thế năng $U(x)$ có cực tiểu tại $x_0$. Khai triển $U$ quanh cực tiểu bằng @eq:ser-taylor:
 $$ U(x) = U(x_0) + U'(x_0)\,(x - x_0) + \frac12 U''(x_0)\,(x - x_0)^2 + \frac16 U'''(x_0)\,(x - x_0)^3 + \dots $$
 Tại một cực tiểu, hệ số góc bằng không, $U'(x_0) = 0$, nên số hạng bậc nhất vắng mặt. Số hạng đầu tiên thay đổi theo $x$ là parabol. Sát cực tiểu, $x - x_0$ nhỏ và số hạng bậc ba nhỏ so với parabol, nên
-<!-- phb:allow U003 U''(x_0) is the second derivative, with the units of U divided by a length squared -->
 $$ U(x) \approx U(x_0) + \frac12 k\,(x - x_0)^2 , \qquad k = U''(x_0) . $$ {#eq:ser-harmonic}
 Lực là $F = -\mathrm{d}U/\mathrm{d}x = -k(x - x_0)$, định luật của lò xo, và một vật khối lượng $m$ gắn với lò xo đó dao động với tần số góc
-<!-- phb:allow U003 U''(x_0) is the second derivative, with the units of U divided by a length squared -->
 $$ \omega = \sqrt{\frac{k}{m}} = \sqrt{\frac{U''(x_0)}{m}} . $$ {#eq:ser-omega}
 Đây là **gần đúng điều hoà**: gần một cực tiểu, thay thế năng bằng parabol trong chuỗi Taylor của nó, và chuyển động trở thành dao động điều hoà với tần số của @eq:ser-omega. Độ cong của thế năng ở đáy quyết định tần số, và với các dao động nhỏ, không điều gì khác về thế năng là quan trọng.
 
@@ -55,7 +53,6 @@ Tìm độ cứng của thế Lennard-Jones tại cực tiểu của nó, và t�
 
 *Cực tiểu.* Đặt $U'(r) = 0$: $12\sigma^{12}/r^{13} = 6\sigma^6/r^7$, nên $r_0 = 2^{1/6}\sigma = \qty{0.382}{nm}$, và $U(r_0) = -U_0$.
 
-<!-- phb:allow U003 U''(x_0) is the second derivative, with the units of U divided by a length squared -->
 *Độ cong.* Lấy đạo hàm hai lần và thay $r_0$ vào: $U''(r_0) = 72U_0/(2^{1/3}\sigma^2) = 57{,}1\,U_0/\sigma^2$. Với $U_0 = \qty{1.66e-21}{J}$ và $\sigma = \qty{0.34}{nm}$, $k = 57{,}1 \times \qty{1.66e-21}{J}/(\qty{0.34e-9}{m})^2 = \qty{0.82}{N/m}$.
 
 *Tần số.* Hai nguyên tử chuyển động ngược nhau, nên khối lượng trong @eq:ser-omega là khối lượng rút gọn, bằng nửa khối lượng của một nguyên tử: $\mu = \qty{3.32e-26}{kg}$. Khi đó $\omega = \sqrt{k/\mu} = \qty{5.0e12}{rad/s}$, đúng là giá trị của M1, Chương 6. Chu kì vào khoảng \qty{1.3}{ps}.

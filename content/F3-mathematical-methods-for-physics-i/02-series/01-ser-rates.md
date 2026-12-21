@@ -25,7 +25,6 @@ Both tend to $f'(t)$ as $h \to 0$, but at a finite step they are not equally goo
 :::
 
 The errors follow from the Taylor series of @sec:ser-taylor. For now, take the result. For a small step,
-<!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ \frac{f(t + h) - f(t)}{h} - f'(t) \approx \frac{h}{2}\,f''(t) , \qquad \frac{f(t + h) - f(t - h)}{2h} - f'(t) \approx \frac{h^2}{6}\,f'''(t) . $$ {#eq:ser-difference-errors}
 The forward difference has an error in proportion to $h$: halve the step, and the error halves. The central difference has an error in proportion to $h^2$: halve the step, and the error falls by 4. The error of the central difference depends on the third derivative, which is zero for a parabola, so it is exact there. The fall of a body from rest, $y = y_0 - \tfrac12 g t^2$, is a parabola, and the central difference gives its speed with no error from the step.
 
@@ -54,7 +53,6 @@ The heights of the falling phone of @ex:ser-phone-speed at three frames, \qty{0.
 :::
 
 The second derivative comes from three readings in the same way:
-<!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ f''(t) \approx \frac{f(t + h) - 2f(t) + f(t - h)}{h^2} . $$ {#eq:ser-second-difference}
 With the readings of @ex:ser-phone-speed, $(0.574 - 2 \times 0.807 + 1.015)/0.05^2 = \qty{-10.0}{m/s^2}$. The true value is $-g = -\const{g}$. The error of 2 percent comes from the rounding of the heights to a millimetre: a reading error $\delta$ gives an error of up to $4\delta/h^2$, here $4 \times 0.0005 / 0.0025 = \qty{0.8}{m/s^2}$. A second derivative from data amplifies the noise much more than a first derivative does. To measure $g$ from a video, fit a parabola to many readings instead (@exr:ser-ball-video).
 
