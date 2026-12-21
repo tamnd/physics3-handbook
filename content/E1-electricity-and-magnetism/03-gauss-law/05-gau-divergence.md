@@ -33,6 +33,10 @@ $$ \nabla\cdot\mathbf{E} = \frac{\partial E_x}{\partial x} + \frac{\partial E_y}
 The field also changes a little across each face. This adds terms of the size $\mathrm{d}V$ times a small length, and they go to zero in the limit.
 :::
 
+::: lean der:gau-div-cartesian
+Lean checks this derivation for a cube of edge $h$ with a corner at the point, when $E_x$, $E_y$ and $E_z$ have derivatives along their own axes there. It takes the flux through each pair of faces as the change of that part times the area $h^2$, and it shows that the sum of the three fluxes divided by $h^3$ tends to @eq:gau-div-cartesian as $h$ tends to $0$. The change of the field across each face is not in Lean. Lean also checks @der:gau-differential. For a family of small surfaces, let the flux and the enclosed charge, divided by the volume, tend to $\nabla\cdot\mathbf{E}$ and $\rho$. If Gauss's law holds for each surface, Lean shows @eq:gau-differential. The step back with the divergence theorem is not in Lean. It checks @der:gau-div-spherical for $r \ne 0$ when $r^2E_r$ has a derivative: the flux out of the shell divided by $4\pi r^2\,\mathrm{d}r$ tends to @eq:gau-div-spherical. For $E_r = c/r^2$, Lean shows that $r^2E_r$ has the derivative $0$. In Cartesian coordinates, for $r = \sqrt{x^2 + y^2 + z^2} > 0$, it shows that $x/r^3$, $y/r^3$ and $z/r^3$ have the derivatives $(r^2 - 3x^2)/r^5$, $(r^2 - 3y^2)/r^5$ and $(r^2 - 3z^2)/r^5$ along their own axes, and that these add to $0$.
+:::
+
 ::: figure fig:gau-div-box {fig=e1-03-div-box width=0.85}
 A small box with edges $\mathrm{d}x$, $\mathrm{d}y$ and $\mathrm{d}z$, in a field along $x$ that grows with $x$. The field enters through the face at $x$ (grey) and leaves through the face at $x + \mathrm{d}x$ (colour). More leaves than enters, so the net flux out is positive.
 :::
@@ -72,7 +76,7 @@ For a field with spherical symmetry, $\mathbf{E} = E_r(r)\,\hat{\mathbf{r}}$, a 
 The thin shell between the spheres of radius $r$ and $r + \mathrm{d}r$, in a cut through a uniform charged ball of radius $R$. The arrows show $E_r$ on the two spheres. (a) A shell inside the ball, $r = 0.5R$ and $r + \mathrm{d}r = 0.7R$: the flux out is $(0.7/0.5)^3 = 2.74$ times the flux in, and the divergence is $\rho/\varepsilon_0$. (b) A shell outside the ball, $r = 1.25R$ and $r + \mathrm{d}r = 1.55R$: $r^2E_r$ is the same on both spheres, the flux out equals the flux in, and the divergence is zero.
 :::
 
-::: derivation der:gau-div-spherical (The divergence of a radial field) {lean="none: physics3-lean does not state that the inverse square field has zero divergence away from the origin yet; it is asked for"}
+::: derivation der:gau-div-spherical (The divergence of a radial field)
 Take the shell between the spheres of radius $r$ and $r + \mathrm{d}r$. The flux out through the outer sphere is $E_r(r + \mathrm{d}r)\,4\pi(r + \mathrm{d}r)^2$. The flux out through the inner sphere is $-E_r(r)\,4\pi r^2$, because there the outward normal of the shell points to the centre. The sum is the change of $4\pi r^2 E_r$ over $\mathrm{d}r$, which is $4\pi\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$ times $\mathrm{d}r$. The volume of the shell is $4\pi r^2\,\mathrm{d}r$. By the symmetry the divergence is the same at all points of the shell, so it is the flux divided by the volume:
 $$ \nabla\cdot\mathbf{E} = \frac{1}{r^2}\frac{\mathrm{d}}{\mathrm{d}r}\left(r^2 E_r\right) . $$ {#eq:gau-div-spherical}
 :::

@@ -42,6 +42,10 @@ From $r = 0$ to $R$,
 $$ U = \frac{3kQ^2}{R^6}\,\frac{R^5}{5} = \frac{3}{5}\frac{kQ^2}{R} . $$ {#eq:pot-ball-energy}
 :::
 
+::: lean der:pot-ball-energy
+Lean checks the integral of this derivation for $R \ne 0$. With the integral of Mathlib, it shows that the integral of $(kQr^2/R^3)(3Qr^2/R^3)$ from $0$ to $R$ is @eq:pot-ball-energy. The potential $kq/r$ at the surface of each layer is an assumption in Lean.
+:::
+
 For the same charge and radius the ball has $3/5$ and the shell $1/2$ of $kQ^2/R$. In the ball some of the charge sits close to the centre, near the rest of the charge, so it costs more to build. @fig:pot-build-sphere compares the two. The plastic ball of @ex:pot-ball has $U = 0.6 \times \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{4.3e-5}{J}$, a small energy.
 
 ::: figure fig:pot-build-sphere {fig=e1-04-build-sphere width=0.8}

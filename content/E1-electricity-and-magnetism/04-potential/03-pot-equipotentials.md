@@ -62,6 +62,10 @@ $$ \mathbf{E} = -\nabla\frac{kq}{r} = \frac{kq\,\mathbf{r}}{r^3} = \frac{kq}{r^2
 the field of a point charge of @eq:efl-point.
 :::
 
+::: lean der:pot-point-field
+Lean checks this derivation at each point with $x^2 + y^2 + z^2 > 0$. With $r = \sqrt{x^2 + y^2 + z^2}$, it shows that $kq/r$ has the partial derivatives $-kqx/r^3$, $-kqy/r^3$ and $-kqz/r^3$, so $-\nabla(kq/r) = kq\mathbf{r}/r^3$. It also shows that $kqx/r^3 = (kq/r^2)(x/r)$, which is the $x$ part of $(kq/r^2)\hat{\mathbf{r}}$.
+:::
+
 Three facts about $\mathbf{E} = -\nabla V$ are useful:
 
 - Where $V$ is zero, $\mathbf{E}$ need not be zero. Midway between $+q$ and $-q$, $V = 0$, but $V$ falls steeply from $+q$ to $-q$ there, so the field is strong. This answers the second question of the Predict list.

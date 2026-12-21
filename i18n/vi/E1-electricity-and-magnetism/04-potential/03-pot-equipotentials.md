@@ -1,7 +1,7 @@
 ---
 title: Mặt đẳng thế và gradient
 source: content/E1-electricity-and-magnetism/04-potential/03-pot-equipotentials.md
-source_hash: "3071f4d9"
+source_hash: "5b06055d"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,6 +64,10 @@ $$ \frac{\partial}{\partial x}\frac{1}{r} = -\frac{1}{r^2}\frac{\partial r}{\par
 và tương tự với $y$ và $z$. Vậy $\nabla(1/r) = -\mathbf{r}/r^3$, và
 $$ \mathbf{E} = -\nabla\frac{kq}{r} = \frac{kq\,\mathbf{r}}{r^3} = \frac{kq}{r^2}\,\hat{\mathbf{r}} , $$
 chính là điện trường của điện tích điểm ở @eq:efl-point.
+:::
+
+::: lean der:pot-point-field
+Lean kiểm tra phép suy ra này tại mọi điểm có $x^2 + y^2 + z^2 > 0$. Với $r = \sqrt{x^2 + y^2 + z^2}$, nó chỉ ra rằng $kq/r$ có các đạo hàm riêng $-kqx/r^3$, $-kqy/r^3$ và $-kqz/r^3$, nên $-\nabla(kq/r) = kq\mathbf{r}/r^3$. Nó cũng chỉ ra rằng $kqx/r^3 = (kq/r^2)(x/r)$, tức là thành phần $x$ của $(kq/r^2)\hat{\mathbf{r}}$.
 :::
 
 Ba điều sau về $\mathbf{E} = -\nabla V$ rất có ích:

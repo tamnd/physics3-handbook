@@ -16,6 +16,10 @@ $$ W_{AB} = \int_{r_A}^{r_B} \frac{kqQ}{r^2}\,\mathrm{d}r = kqQ\left[-\frac{1}{r
 Only the two distances $r_A$ and $r_B$ are in the result. The shape of the path is not.
 :::
 
+::: lean der:pot-path-independence
+Lean checks the integral of this derivation for $r_A > 0$ and $r_B > 0$. With the integral of Mathlib, it shows @eq:pot-work-point: the integral of $kqQ/r^2$ from $r_A$ to $r_B$ is $kqQ(1/r_A - 1/r_B)$. The step from $\hat{\mathbf{r}}\cdot\mathrm{d}\mathbf{l}$ to $\mathrm{d}r$ is not in Lean.
+:::
+
 @fig:pot-paths shows why. Any path is close to a staircase of small radial steps and small steps along circles round $Q$. The steps along circles do no work. The radial steps of two different paths between $A$ and $B$ cover the same distances from $Q$, so they do the same work.
 
 ::: figure fig:pot-paths {fig=e1-04-paths width=1}

@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân
 source: content/E1-electricity-and-magnetism/03-gauss-law/05-gau-divergence.md
-source_hash: "359a0ab7"
+source_hash: "8778f1b0"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -34,6 +34,10 @@ $$ \bigl(E_x(x + \mathrm{d}x) - E_x(x)\bigr)\,\mathrm{d}y\,\mathrm{d}z = \frac{\
 Các mặt vuông góc với $y$ và với $z$ cho $(\partial E_y/\partial y)\,\mathrm{d}V$ và $(\partial E_z/\partial z)\,\mathrm{d}V$, với $\mathrm{d}V = \mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$. Cộng ba cặp và chia cho $\mathrm{d}V$:
 $$ \nabla\cdot\mathbf{E} = \frac{\partial E_x}{\partial x} + \frac{\partial E_y}{\partial y} + \frac{\partial E_z}{\partial z} . $$ {#eq:gau-div-cartesian}
 Trường cũng thay đổi một chút trên mỗi mặt. Điều này thêm các số hạng cỡ $\mathrm{d}V$ nhân một độ dài nhỏ, và chúng tiến về không trong giới hạn.
+:::
+
+::: lean der:gau-div-cartesian
+Lean kiểm tra phép suy ra này cho một hình lập phương cạnh $h$ có một đỉnh tại điểm đó, khi $E_x$, $E_y$ và $E_z$ có đạo hàm theo trục của chính chúng tại đó. Nó lấy thông lượng qua mỗi cặp mặt bằng độ biến thiên của thành phần đó nhân với diện tích $h^2$, và chỉ ra rằng tổng ba thông lượng chia cho $h^3$ tiến tới @eq:gau-div-cartesian khi $h$ tiến tới $0$. Sự biến thiên của điện trường trên mỗi mặt không có trong Lean. Lean cũng kiểm tra @der:gau-differential. Với một họ các mặt kín nhỏ, cho thông lượng và điện tích bên trong, chia cho thể tích, tiến tới $\nabla\cdot\mathbf{E}$ và $\rho$. Nếu định luật Gauss đúng với mỗi mặt, Lean chỉ ra @eq:gau-differential. Bước ngược lại bằng định lí divergence không có trong Lean. Nó kiểm tra @der:gau-div-spherical với $r \ne 0$ khi $r^2E_r$ có đạo hàm: thông lượng ra khỏi lớp vỏ chia cho $4\pi r^2\,\mathrm{d}r$ tiến tới @eq:gau-div-spherical. Với $E_r = c/r^2$, Lean chỉ ra rằng $r^2E_r$ có đạo hàm bằng $0$. Trong toạ độ Descartes, với $r = \sqrt{x^2 + y^2 + z^2} > 0$, nó chỉ ra rằng $x/r^3$, $y/r^3$ và $z/r^3$ có đạo hàm theo trục của chính chúng là $(r^2 - 3x^2)/r^5$, $(r^2 - 3y^2)/r^5$ và $(r^2 - 3z^2)/r^5$, và tổng của chúng bằng $0$.
 :::
 
 ::: figure fig:gau-div-box {fig=e1-03-div-box width=0.85}
@@ -75,7 +79,7 @@ Với một trường có đối xứng cầu, $\mathbf{E} = E_r(r)\,\hat{\mathb
 Vỏ mỏng giữa hai mặt cầu bán kính $r$ và $r + \mathrm{d}r$, trên một mặt cắt qua một quả cầu tích điện đều bán kính $R$. Các mũi tên chỉ $E_r$ trên hai mặt cầu. (a) Một vỏ bên trong quả cầu, $r = 0{,}5R$ và $r + \mathrm{d}r = 0{,}7R$: thông lượng ra bằng $(0{,}7/0{,}5)^3 = 2{,}74$ lần thông lượng vào, và divergence bằng $\rho/\varepsilon_0$. (b) Một vỏ bên ngoài quả cầu, $r = 1{,}25R$ và $r + \mathrm{d}r = 1{,}55R$: $r^2E_r$ như nhau trên hai mặt cầu, thông lượng ra bằng thông lượng vào, và divergence bằng không.
 :::
 
-::: derivation der:gau-div-spherical (Divergence của một trường xuyên tâm) {lean="none: physics3-lean chưa phát biểu rằng trường tỉ lệ nghịch với bình phương khoảng cách có divergence bằng không ở ngoài gốc toạ độ; kết quả này đã được đề nghị"}
+::: derivation der:gau-div-spherical (Divergence của một trường xuyên tâm)
 Lấy vỏ giữa hai mặt cầu bán kính $r$ và $r + \mathrm{d}r$. Thông lượng ra qua mặt cầu ngoài là $E_r(r + \mathrm{d}r)\,4\pi(r + \mathrm{d}r)^2$. Thông lượng ra qua mặt cầu trong là $-E_r(r)\,4\pi r^2$, vì ở đó pháp tuyến hướng ra của vỏ hướng về tâm. Tổng là độ thay đổi của $4\pi r^2 E_r$ trên $\mathrm{d}r$, tức là $4\pi\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$ nhân $\mathrm{d}r$. Thể tích của vỏ là $4\pi r^2\,\mathrm{d}r$. Do tính đối xứng, divergence như nhau tại mọi điểm của vỏ, nên nó bằng thông lượng chia cho thể tích:
 $$ \nabla\cdot\mathbf{E} = \frac{1}{r^2}\frac{\mathrm{d}}{\mathrm{d}r}\left(r^2 E_r\right) . $$ {#eq:gau-div-spherical}
 :::
