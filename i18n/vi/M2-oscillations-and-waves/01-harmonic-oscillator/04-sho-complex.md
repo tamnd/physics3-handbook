@@ -1,7 +1,7 @@
 ---
 title: Biên độ phức
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/04-sho-complex.md
-source_hash: "72212bd8"
+source_hash: "9d52534c"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Viết $x(t) = 3\cos\omega t + 4\sin\omega t$, tính bằng xentimét, dưới d
 :::
 
 ::: figure fig:sho-complex-sum {fig=m2-01-complex-sum width=1 interactive=sho-complex-sum}
-(a) Các biên độ phức $\tilde{x}_1 = 3$ và $\tilde{x}_2 = -4i$, và tổng của chúng, vẽ nối đuôi nhau. (b) Hai dao động và tổng của chúng theo pha $\omega t$. Tổng đi qua không ở những chỗ mà không thành phần nào đi qua không. Trên trang web, người đọc kéo hai mũi tên; chúng quay cùng nhau, và mũi tên tổng cùng bóng của nó đi theo.
+(a) Các biên độ phức $\tilde{x}_1 = 3$ và $\tilde{x}_2 = -4i$, và tổng của chúng, vẽ nối đuôi nhau. (b) Hai dao động và tổng của chúng theo pha $\omega t$. Tổng đi qua không ở những chỗ mà không thành phần nào đi qua không. Trên trang web, người đọc đặt độ dài và góc của mỗi mũi tên và pha $\omega t$ bằng các thanh trượt; các mũi tên quay cùng nhau, và mũi tên tổng cùng bóng của nó đi theo.
 :::
 
 Các dao động có tần số khác nhau không cộng lại thành một dao động. Các mũi tên của chúng quay với tốc độ khác nhau, nên mũi tên tổng thay đổi độ lớn khi góc giữa chúng thay đổi. Chương 4 nghe điều này dưới dạng phách.

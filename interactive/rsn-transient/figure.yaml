@@ -1,0 +1,70 @@
+# M2, chapter 3, fig:rsn-beats. The start of the motion of a driven oscillator from rest: the beats of the steady
+# motion and the free motion, which fade into the steady state. The reader sets the drive frequency over the natural
+# frequency, u, and the quality factor Q, with f0 = 1 Hz. At the start values, u = 0.9 and Q = 30, the curve is the
+# one of the still picture, figs/M2/m2-03-beats.py.
+inputs:
+  - key: u
+    label:
+      en: "Drive frequency, <var>ω</var>/<var>ω</var><sub>0</sub>"
+      vi: "Tần số cưỡng bức, <var>ω</var>/<var>ω</var><sub>0</sub>"
+    min: 0.5
+    max: 1.5
+    step: 0.01
+    start: 0.9
+  - key: Q
+    label:
+      en: "Quality factor, <var>Q</var>"
+      vi: "Hệ số phẩm chất, <var>Q</var>"
+    min: 2
+    max: 60
+    step: 1
+    start: 30
+readout:
+  - key: A
+    label:
+      en: "steady amplitude"
+      vi: "biên độ ổn định"
+    unit: "<var>F</var><sub>0</sub>/<var>k</var>"
+    digits: 2
+  - key: Tb
+    label:
+      en: "beat period"
+      vi: "chu kỳ phách"
+    unit: "s"
+    digits: 2
+  - key: trise
+    label: "2<var>Q</var>/<var>ω</var><sub>0</sub>"
+    unit: "s"
+    digits: 2
+  - key: big
+    label:
+      en: "largest swing"
+      vi: "dao động lớn nhất"
+    unit: "<var>F</var><sub>0</sub>/<var>k</var>"
+    digits: 2
+  - key: ratio
+    label:
+      en: "largest swing / steady amplitude"
+      vi: "dao động lớn nhất / biên độ ổn định"
+    unit: ""
+    digits: 2
+say:
+  beats:
+    en: "The steady motion at the drive frequency and the free motion near the natural frequency beat once every {Tb} s. The beats fade on a time of about {trise} s. In the first 40 s the largest swing is {ratio} times the steady amplitude."
+    vi: "Dao động ổn định ở tần số cưỡng bức và dao động tự do gần tần số riêng tạo phách, mỗi {Tb} s một lần. Phách tắt dần trong khoảng thời gian cỡ {trise} s. Trong 40 s đầu, dao động lớn nhất gấp {ratio} lần biên độ ổn định."
+  settle:
+    en: "The free motion dies away before the two motions get out of step, so the beats do not show. The motion settles at the steady amplitude, {A} times the static stretch, in a few times {trise} s."
+    vi: "Dao động tự do tắt trước khi hai dao động kịp lệch pha, nên không thấy phách. Chuyển động ổn định ở biên độ gấp {A} lần độ giãn tĩnh, sau vài lần {trise} s."
+# The text and the still program: u = 0.9 and Q = 30 give the steady amplitude 5.199, the beat period 10.01 s, the
+# rise time 9.55 s and the largest swing 8.34, 1.6 times the steady amplitude (fig:rsn-beats). u = 1 and Q = 10 give
+# the rise time 2Q/omega0 = 3.18 s of fig:rsn-buildup. chk:rsn-transients: a drive at 0.95 Hz beats with a period of
+# about 20 s. _m2_03.py: at Q = 5, A(0.5) = 1.3216.
+checks:
+  - in: {u: 0.9, Q: 30}
+    out: {A: 5.198752449100365, Tb: 10.01390917316685, trise: 9.549296585513721, big: 8.342546842778571, ratio: 1.6047209257332948, say: beats}
+  - in: {u: 1, Q: 10}
+    out: {A: 10, trise: 3.183098861837907, say: settle}
+  - in: {u: 0.95, Q: 30}
+    out: {Tb: 20.055714186494153}
+  - in: {u: 0.5, Q: 5}
+    out: {A: 1.3216372009101796}

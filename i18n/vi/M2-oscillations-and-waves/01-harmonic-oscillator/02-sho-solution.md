@@ -1,7 +1,7 @@
 ---
 title: Biên độ, tần số và pha
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/02-sho-solution.md
-source_hash: "6fd9a65e"
+source_hash: "24eb71fd"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -76,7 +76,7 @@ Mặt phẳng pha của khối trong ví dụ: vận tốc theo vị trí. Mỗi
 Cho một điểm $P$ chuyển động ngược chiều kim đồng hồ trên một đường tròn bán kính $A$ với tốc độ góc không đổi $\omega_0$, và cho góc của nó so với trục $x$ là $\omega_0 t - \varphi$. Hình chiếu của $P$ trên trục $x$ ở $x = A\cos(\omega_0 t - \varphi)$, chính là @eq:sho-solution. Đường tròn này là **đường tròn tham chiếu** của chuyển động (@fig:sho-circle). Dao động tử chuyển động như hình chiếu của một điểm trên một đường tròn.
 
 ::: figure fig:sho-circle {fig=m2-01-circle width=1 interactive=sho-circle}
-(a) Điểm $P$ quay trên đường tròn tham chiếu với tốc độ góc $\omega_0$, và hình chiếu $Q$ của nó chuyển động trên trục $x$. Các mũi tên tại $P$ là vận tốc và gia tốc của nó; các mũi tên tại $Q$ là thành phần của chúng theo $x$. (b) Vị trí của hình chiếu theo thời gian. Trên trang web, người đọc đặt $A$, $\omega_0$ và $\varphi$ bằng các thanh trượt và xem hình chiếu vẽ nên đường cong.
+(a) Điểm $P$ quay trên đường tròn tham chiếu với tốc độ góc $\omega_0$, và hình chiếu $Q$ của nó chuyển động trên trục $x$. Các mũi tên tại $P$ là vận tốc và gia tốc của nó; các mũi tên tại $Q$ là thành phần của chúng theo $x$. (b) Vị trí của hình chiếu theo thời gian. Trên trang web, người đọc đặt $A$, $\omega_0$ và $\varphi$ bằng các thanh trượt, và dời thời gian bằng thanh trượt thứ tư để xem hình chiếu vẽ nên đường cong.
 :::
 
 Đường tròn cho vận tốc và gia tốc mà không cần giải tích. Điểm $P$ có tốc độ $A\omega_0$, theo tiếp tuyến của đường tròn. Gia tốc của nó là [gia tốc hướng tâm]{.idx} của Chương 2 của M1, $A\omega_0^2$, hướng về tâm (@eq:centripetal-acceleration). Hình chiếu có thành phần theo $x$ của cả hai:

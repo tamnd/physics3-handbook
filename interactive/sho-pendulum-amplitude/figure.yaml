@@ -1,0 +1,54 @@
+# M2, chapter 1, fig:sho-pendulum-amplitude. The period of a pendulum of length 1.000 m against its amplitude. The
+# reader sets the amplitude theta0. The exact period T = T0/agm(1, cos(theta0/2)) (@eq:period-integral) and the
+# small-angle period T0 = 2 pi sqrt(L/g) = 2.006 s are bars side by side, and the plot of T/T0 of the still picture
+# figs/M2/m2-01-pendulum-amplitude.py marks the live amplitude. At the start value, 60 degrees, the factor is 1.0732
+# and T = 2.153 s, as in ex:sho-pendulum-60.
+inputs:
+  - key: th0
+    label:
+      en: "Amplitude, <var>θ</var><sub>0</sub> (°)"
+      vi: "Biên độ, <var>θ</var><sub>0</sub> (°)"
+    min: 0
+    max: 150
+    step: 1
+    start: 60
+readout:
+  - key: T0
+    label: "<var>T</var><sub>0</sub>"
+    unit: "s"
+    digits: 3
+  - key: T
+    label: "<var>T</var>"
+    unit: "s"
+    digits: 3
+  - key: f
+    label: "<var>T</var>/<var>T</var><sub>0</sub>"
+    digits: 4
+  - key: ser
+    label: "1 + <var>θ</var><sub>0</sub><sup>2</sup>/16"
+    digits: 4
+say:
+  flat:
+    en: "As the amplitude goes to zero, the period comes to the small-angle period, {T0} s."
+    vi: "Khi biên độ giảm về không, chu kì tiến tới chu kì góc nhỏ, {T0} s."
+  small:
+    en: "At this amplitude, the exact period, {T} s, and the small-angle period, {T0} s, differ by less than 0.4 percent."
+    vi: "Ở biên độ này, chu kì chính xác, {T} s, và chu kì góc nhỏ, {T0} s, khác nhau chưa tới 0,4 phần trăm."
+  series:
+    en: "The swing takes {T} s, longer than the small-angle period, {T0} s. The two-term series gives the factor {ser}, close to the exact factor {f}."
+    vi: "Một dao động mất {T} s, lâu hơn chu kì góc nhỏ, {T0} s. Chuỗi hai số hạng cho hệ số {ser}, gần với hệ số chính xác {f}."
+  large:
+    en: "The swing takes {T} s, {pct} percent longer than a small swing. The two-term series gives {ser}, below the exact factor {f}, because the terms it leaves out are all positive."
+    vi: "Một dao động mất {T} s, lâu hơn {pct} phần trăm so với một dao động nhỏ. Chuỗi hai số hạng cho {ser}, thấp hơn hệ số chính xác {f}, vì các số hạng bị bỏ đi đều dương."
+# The text, ex:sho-pendulum-60: T0 = 2.006 s for 1.000 m; at 5 degrees the series adds 4.8e-4 and T = 2.007 s; at 60
+# degrees the series gives 1.0685, the exact factor is 1.0732 and T = 2.153 s, 7 percent longer than T0.
+checks:
+  - in: {th0: 60}
+    out: {T0: 2.0064092925890407, T: 2.153242351783843, f: 1.0731820071493645, ser: 1.0685389194520094, pct: 7,
+          say: series}
+  - in: {th0: 5}
+    out: {T: 2.0073646894898, ser: 1.0004759647184167, say: small}
+  - in: {th0: 150}
+    out: {f: 1.762203729503756, ser: 1.428368246575059, pct: 76, say: large}
+  - in: {th0: 0}
+    out: {f: 1, T: 2.0064092925890407, say: flat}

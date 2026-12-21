@@ -1,0 +1,56 @@
+# M2, chapter 2, fig:dmp-regimes. The motion released from rest at x0 for one damping, against omega0 t, and the two
+# roots of the characteristic equation in the complex plane. The reader sets gamma/omega0 from 0 to 5. At the start
+# value, 0.5, the red curve is the weak curve of the still picture, figs/M2/m2-02-regimes.py, and the grey curves are
+# its other two, gamma = 2 omega0 and 5 omega0.
+inputs:
+  - key: g
+    label:
+      en: "Damping, <var>γ</var>/<var>ω</var><sub>0</sub>"
+      vi: "Độ tắt dần, <var>γ</var>/<var>ω</var><sub>0</sub>"
+    min: 0
+    max: 5
+    step: 0.05
+    start: 0.5
+readout:
+  - key: wd
+    label: "<var>ω</var><sub>d</sub>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: rate
+    label:
+      en: "slow rate, −<var>s</var><sub>+</sub>/<var>ω</var><sub>0</sub>"
+      vi: "tốc độ chậm, −<var>s</var><sub>+</sub>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: x12
+    label:
+      en: "<var>x</var>/<var>x</var><sub>0</sub> at <var>ω</var><sub>0</sub><var>t</var> = 12"
+      vi: "<var>x</var>/<var>x</var><sub>0</sub> tại <var>ω</var><sub>0</sub><var>t</var> = 12"
+    unit: ""
+    digits: 3
+say:
+  none:
+    en: "With no damping the block swings for ever with the same amplitude. The two roots are on the imaginary axis, and the motion does not decay."
+    vi: "Khi không có tắt dần, vật dao động mãi với cùng một biên độ. Hai nghiệm nằm trên trục ảo, và chuyển động không tắt dần."
+  weak:
+    en: "The damping is weak. The two roots are a complex pair on the circle of radius omega zero, so the block swings through zero, and its swings shrink at the rate {rate} times omega zero."
+    vi: "Tắt dần yếu. Hai nghiệm là một cặp số phức trên đường tròn bán kính omega không, nên vật đi qua số không, và các dao động nhỏ dần với tốc độ {rate} lần omega không."
+  critical:
+    en: "The damping is critical. The two roots meet at minus omega zero, and the block comes back fastest of all the dampings without crossing zero."
+    vi: "Tắt dần tới hạn. Hai nghiệm gặp nhau tại âm omega không, và vật trở về nhanh nhất trong mọi mức tắt dần mà không đi qua số không."
+  strong:
+    en: "The damping is strong. The two roots are real, and the slow one sets a creep home at the rate {rate} times omega zero. At omega zero t equal to 12, the block is still at {x12} of its start."
+    vi: "Tắt dần mạnh. Hai nghiệm là số thực, và nghiệm chậm cho một sự trở về chậm với tốc độ {rate} lần omega không. Tại omega không nhân t bằng 12, độ dời của vật vẫn bằng {x12} lần độ dời ban đầu."
+# The text: at gamma = 4 omega0 the exact slow root is -0.268 omega0 (2 - sqrt 3); at gamma = 5 omega0 the strong
+# damping still has 9 % of its start at t = 12/omega0 (0.0854). The weak curve of the still has omega_d = sqrt(15)/4.
+checks:
+  - in: {g: 0.5}
+    out: {wd: 0.9682458365518543, rate: 0.25, x12: 0.01862755368329552, say: weak}
+  - in: {g: 2}
+    out: {wd: 0, rate: 1, x12: 7.987476059326673e-05, say: critical}
+  - in: {g: 4}
+    out: {wd: 0, rate: 0.2679491924311228, x12: 0.043244477693547244, say: strong}
+  - in: {g: 5}
+    out: {rate: 0.20871215252208009, x12: 0.08543428353891198, say: strong}
+  - in: {g: 0}
+    out: {wd: 1, rate: 0, x12: 0.8438539587324921, say: none}

@@ -1,0 +1,64 @@
+# M2, chapter 1, fig:sho-energy-bars. A block on a spring and the two stores of its energy. The reader sets the
+# amplitude A and the time t as a part of the period T. The block of ex:sho-pull-push (m = 0.50 kg, k = 20 N/m)
+# moves as x = A cos(2 pi t/T). At the start values, 4.36 cm and t = 0, the block is at the first of the eight
+# moments of the still picture figs/M2/m2-01-energy-bars.py, and E = kA^2/2 = 0.0190 J, the energy of the example.
+inputs:
+  - key: A
+    label:
+      en: "Amplitude, <var>A</var> (cm)"
+      vi: "Biên độ, <var>A</var> (cm)"
+    min: 1
+    max: 6
+    step: 0.01
+    start: 4.36
+  - key: tau
+    label:
+      en: "Time, <var>t</var>/<var>T</var>"
+      vi: "Thời gian, <var>t</var>/<var>T</var>"
+    min: 0
+    max: 1
+    step: 0.0125
+    start: 0
+readout:
+  - key: x
+    label: "<var>x</var>"
+    unit: "cm"
+    digits: 2
+  - key: K
+    label: "<var>K</var>"
+    unit: "mJ"
+    digits: 1
+  - key: U
+    label: "<var>U</var>"
+    unit: "mJ"
+    digits: 1
+  - key: E
+    label: "<var>E</var>"
+    unit: "mJ"
+    digits: 1
+say:
+  turn:
+    en: "The block is at a turning point and stops for an instant. All the energy, {E} mJ, is in the spring."
+    vi: "Khối ở một điểm quay lui và dừng lại trong một khoảnh khắc. Toàn bộ năng lượng, {E} mJ, nằm trong lò xo."
+  middle:
+    en: "The block passes the middle at its largest speed. The spring is relaxed, and all the energy, {E} mJ, is in the motion."
+    vi: "Khối đi qua vị trí giữa với tốc độ lớn nhất. Lò xo không biến dạng, và toàn bộ năng lượng, {E} mJ, nằm trong chuyển động."
+  equal:
+    en: "An eighth of a period from a turning point, the two stores are equal, {K} mJ each. Their sum stays {E} mJ."
+    vi: "Cách một điểm quay lui một phần tám chu kì, hai phần năng lượng bằng nhau, mỗi phần {K} mJ. Tổng của chúng vẫn là {E} mJ."
+  share:
+    en: "The spring holds {Up} percent of the energy and the motion holds {Kp} percent. The sum stays {E} mJ at every moment."
+    vi: "Lò xo giữ {Up} phần trăm năng lượng và chuyển động giữ {Kp} phần trăm. Tổng vẫn là {E} mJ ở mọi thời điểm."
+# The text: E = K + U = kA^2/2 (@eq:sho-energy); twice the amplitude stores four times the energy; ex:sho-pull-push
+# gives kA^2/2 = 0.0190 J for A = 4.36 cm and k = 20 N/m.
+checks:
+  - in: {A: 4.36, tau: 0}
+    out: {x: 4.36, K: 0, U: 19.0096, E: 19.0096, say: turn}
+  - in: {A: 4.36, tau: 0.125}
+    out: {K: 9.5048, U: 9.5048, E: 19.0096, say: equal}
+  - in: {A: 2, tau: 0.25}
+    out: {E: 4, K: 4, say: middle}
+  - in: {A: 4, tau: 0.75}
+    out: {E: 16, K: 16}
+  - in: {A: 4.36, tau: 0.3}
+    out: {Up: 10, Kp: 90, say: share}

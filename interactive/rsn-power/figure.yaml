@@ -1,0 +1,51 @@
+# M2, chapter 3, fig:rsn-sharp-slow. Sharp means slow: the width of the power curve and the time the amplitude needs
+# to build up after a drive at resonance starts. The reader sets the quality factor Q. At the start value, Q = 5, the
+# red curves are the solid curves of the still picture, figs/M2/m2-03-sharp-slow.py, and the grey ones are Q = 20.
+inputs:
+  - key: Q
+    label:
+      en: "Quality factor, <var>Q</var>"
+      vi: "Hệ số phẩm chất, <var>Q</var>"
+    min: 2
+    max: 40
+    step: 1
+    start: 5
+readout:
+  - key: width
+    label:
+      en: "width, Δ<var>ω</var>/<var>ω</var><sub>0</sub>"
+      vi: "độ rộng, Δ<var>ω</var>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: lo
+    label:
+      en: "half power at <var>ω</var>/<var>ω</var><sub>0</sub>"
+      vi: "nửa công suất tại <var>ω</var>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: hi
+    label:
+      en: "and"
+      vi: "và"
+    unit: ""
+    digits: 3
+  - key: t63
+    label:
+      en: "time to 63 %"
+      vi: "thời gian tới 63 %"
+    unit: "<var>T</var><sub>0</sub>"
+    digits: 2
+say:
+  rule:
+    en: "The power falls to one half at {lo} and {hi} times the natural frequency, so the peak has the width {width}. After a drive at resonance starts, the amplitude needs {t63} periods to reach 63 percent of its steady value. A peak that is twice as narrow takes twice as long."
+    vi: "Công suất giảm còn một nửa tại {lo} và {hi} lần tần số riêng, nên đỉnh có độ rộng {width}. Sau khi lực cưỡng bức ở tần số cộng hưởng bắt đầu, biên độ cần {t63} chu kỳ để đạt 63 phần trăm giá trị ổn định. Đỉnh hẹp gấp đôi thì cần thời gian dài gấp đôi."
+# The text and the still program: Q = 5 and Q = 20 have the widths 0.2 and 0.05 omega0, and reach 63 percent at
+# Q/pi = 1.59 and 6.37 periods (fig:rsn-sharp-slow: four times the Q, four times as narrow and four times as slow).
+# _m2_03.py: the lower half-power frequency of Q = 5 is 0.904988.
+checks:
+  - in: {Q: 5}
+    out: {width: 0.2, t63: 1.5915494309189535, lo: 0.9049875621120890, hi: 1.1049875621120890, say: rule}
+  - in: {Q: 20}
+    out: {width: 0.05, t63: 6.366197723675814}
+  - in: {Q: 2}
+    out: {width: 0.5}

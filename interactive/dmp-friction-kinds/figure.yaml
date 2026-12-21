@@ -1,0 +1,58 @@
+# M2, chapter 2, fig:dmp-friction-kinds. One oscillator, T = 1 s, released from rest at x0 under one of three kinds
+# of friction. The reader picks the kind and the rate at which the amplitude falls at the start. At the start values,
+# linear drag and 0.1 x0 per second, the picture is panel (b) of the still one, figs/M2/m2-02-friction-kinds.py;
+# dry friction at 0.096 x0 per second is its panel (a), and quadratic drag at 0.1 x0 per second its panel (c).
+inputs:
+  - key: kind
+    label:
+      en: "Friction: 1 dry, 2 linear drag, 3 quadratic drag"
+      vi: "Ma sát: 1 khô, 2 cản bậc nhất, 3 cản bậc hai"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: r
+    label:
+      en: "Fall of the amplitude at the start, in <var>x</var><sub>0</sub> per second"
+      vi: "Độ giảm biên độ lúc đầu, theo <var>x</var><sub>0</sub> mỗi giây"
+    min: 0.02
+    max: 0.2
+    step: 0.002
+    start: 0.1
+readout:
+  - key: a12
+    label:
+      en: "swing at <var>t</var> = 12 s"
+      vi: "biên độ tại <var>t</var> = 12 s"
+    unit: "<var>x</var><sub>0</sub>"
+    digits: 3
+  - key: stop
+    label:
+      en: "stop"
+      vi: "dừng"
+    unit: "s"
+    digits: 1
+say:
+  dry:
+    en: "Dry friction takes the same length from each swing, so the turning points fall on a straight line. The block stops after {stop} s, at the first turning point inside the band where friction holds it."
+    vi: "Ma sát khô lấy đi cùng một độ dài ở mỗi lần dao động, nên các điểm dừng nằm trên một đường thẳng. Vật dừng hẳn sau {stop} s, tại điểm dừng đầu tiên nằm trong vùng mà ma sát giữ được nó."
+  linear:
+    en: "Linear drag takes the same fraction of the energy from each swing, so the envelope is an exponential. The block never stops, and at 12 s the swing is still {a12} of its start."
+    vi: "Lực cản bậc nhất lấy đi cùng một phần năng lượng ở mỗi lần dao động, nên đường bao là một hàm mũ. Vật không bao giờ dừng hẳn, và ở 12 s biên độ vẫn bằng {a12} biên độ ban đầu."
+  quadratic:
+    en: "Quadratic drag takes much from a large swing and little from a small one. The envelope falls fast at first and then more and more slowly, and at 12 s the swing is still {a12} of its start."
+    vi: "Lực cản bậc hai lấy đi nhiều ở một dao động lớn và ít ở một dao động nhỏ. Đường bao lúc đầu giảm nhanh rồi mỗi lúc một chậm hơn, và ở 12 s biên độ vẫn bằng {a12} biên độ ban đầu."
+# The still program: dry friction x_f = 0.024 x0 (0.096 x0 per second) stops at its 21st turning point, at 10.5 s,
+# 0.008 x0 from the centre; linear drag gamma = 0.2 1/s has the envelope e^(-t/10), 0.301 at 12 s; quadratic drag
+# kappa = 0.1 has the envelope 1/(1 + 0.1 t), 0.455 at 12 s. The caption: the dry motion stops after about 10 s.
+checks:
+  - in: {kind: 2, r: 0.1}
+    out: {a12: 0.30119421191220214, stop: null, say: linear}
+  - in: {kind: 1, r: 0.096}
+    out: {a12: 0.008000000000000326, stop: 10.5, say: dry}
+  - in: {kind: 1, r: 0.1}
+    out: {stop: 10}
+  - in: {kind: 3, r: 0.1}
+    out: {a12: 0.45454545454545453, stop: null, say: quadratic}
+  - in: {kind: 3, r: 0.2}
+    out: {a12: 0.2941176470588235}

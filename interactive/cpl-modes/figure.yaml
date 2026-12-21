@@ -1,0 +1,79 @@
+# M2, chapter 4, fig:cpl-mode-traces. Two blocks of 0.50 kg with outer springs of 50 N/m and a coupling spring k_c
+# (ex:cpl-modes). The reader chooses the start (mode 1, mode 2, or block 1 pulled out), the coupling spring and the
+# time, and sees the blocks, x1, x2 and the normal coordinates q1 and q2. At the start values (mode 1, 10 N/m, 3 s)
+# the strips x1 and x2 are column (a) of the still picture, figs/M2/m2-04-mode-traces.py; the start 2 gives column (b).
+inputs:
+  - key: start
+    label:
+      en: "Start: 1 mode 1, 2 mode 2, 3 block 1 pulled out"
+      vi: "Cách bắt đầu: 1 mode 1, 2 mode 2, 3 kéo vật 1 ra"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: kc
+    label:
+      en: "Coupling spring, <var>k</var><sub>c</sub>"
+      vi: "Lò xo liên kết, <var>k</var><sub>c</sub>"
+    min: 0
+    max: 80
+    step: 1
+    start: 10
+  - key: t
+    label:
+      en: "Time, <var>t</var>"
+      vi: "Thời gian, <var>t</var>"
+    min: 0
+    max: 3
+    step: 0.01
+    start: 3
+readout:
+  - key: kc
+    label: "<var>k</var><sub>c</sub>"
+    unit: "N/m"
+    digits: 0
+  - key: w1
+    label: "<var>ω</var><sub>1</sub>"
+    unit: "rad/s"
+    digits: 2
+  - key: w2
+    label: "<var>ω</var><sub>2</sub>"
+    unit: "rad/s"
+    digits: 2
+  - key: tb
+    label: "<var>T</var><sub>b</sub>"
+    unit: "s"
+    digits: 2
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 2
+say:
+  mode1:
+    en: "The two blocks move together with the angular frequency {w1} rad/s. The coupling spring keeps its length, and the normal coordinate of mode 2 stays at zero."
+    vi: "Hai vật chuyển động cùng nhau với tần số góc {w1} rad/s. Lò xo liên kết giữ nguyên chiều dài, và tọa độ chuẩn của mode 2 luôn bằng không."
+  mode2:
+    en: "The two blocks move in opposite directions with the angular frequency {w2} rad/s. The middle of the coupling spring stays at rest, and the normal coordinate of mode 1 stays at zero."
+    vi: "Hai vật chuyển động ngược chiều nhau với tần số góc {w2} rad/s. Điểm giữa của lò xo liên kết đứng yên, và tọa độ chuẩn của mode 1 luôn bằng không."
+  beat:
+    en: "Block 1 starts at 2 cm and block 2 at rest, so both modes are present. The swings of block 1 die out at {th} s and grow back by {tb} s, while block 2 takes the motion."
+    vi: "Vật 1 bắt đầu ở 2 cm và vật 2 đứng yên, nên có cả hai mode. Dao động của vật 1 tắt dần tới không tại {th} s và lớn trở lại sau {tb} s, trong khi vật 2 nhận chuyển động."
+  free:
+    en: "With no coupling spring, block 1 swings by itself with {w1} rad/s, and block 2 stays at rest."
+    vi: "Khi không có lò xo liên kết, vật 1 tự dao động với {w1} rad/s, và vật 2 đứng yên."
+# ex:cpl-modes: omega1 = 10.0 rad/s, omega2 = sqrt(140) = 11.83 rad/s. The worked example of the beats: T_b = 3.43 s
+# and T_b/2 = 1.72 s. chk:cpl-mode-ratio: k_c = 75 N/m gives omega2 = 2 omega1 = 20 rad/s. The still picture: 2 cm
+# in both modes over 3 s.
+checks:
+  - in: {start: 1, kc: 10, t: 3}
+    out: {w1: 10, w2: 11.832159566199232, x1: 0.3085028997751681, x2: 0.3085028997751681, q2: 0, say: mode1}
+  - in: {start: 2, kc: 10, t: 3}
+    out: {x1: -1.1812559249352317, x2: 1.1812559249352317, q1: 0, say: mode2}
+  - in: {start: 3, kc: 10, t: 1.7}
+    out: {tb: 3.429387605258581, th: 1.7146938026292906, x1: 0.025779323703500667, x2: -0.5761059998066945, say: beat}
+  - in: {start: 3, kc: 10, t: 0}
+    out: {x1: 2, x2: 0, q1: 2, q2: 2}
+  - in: {start: 1, kc: 75, t: 0}
+    out: {w2: 20}
+  - in: {start: 3, kc: 0, t: 1}
+    out: {tb: null, x2: 0, say: free}

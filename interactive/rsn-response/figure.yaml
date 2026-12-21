@@ -1,0 +1,70 @@
+# M2, chapter 3, fig:rsn-amplitude. The amplitude and the lag of the steady state of a driven oscillator against the
+# drive frequency. The reader sets the drive frequency over the natural frequency, u, and the quality factor Q. At the
+# start values, u = 1 and Q = 5, the red curve is the thick curve of the still picture, figs/M2/m2-03-amplitude.py.
+inputs:
+  - key: u
+    label:
+      en: "Drive frequency, <var>ω</var>/<var>ω</var><sub>0</sub>"
+      vi: "Tần số cưỡng bức, <var>ω</var>/<var>ω</var><sub>0</sub>"
+    min: 0.05
+    max: 3
+    step: 0.001
+    start: 1
+  - key: Q
+    label:
+      en: "Quality factor, <var>Q</var>"
+      vi: "Hệ số phẩm chất, <var>Q</var>"
+    min: 1
+    max: 30
+    step: 1
+    start: 5
+readout:
+  - key: A
+    label: "<var>A</var>/(<var>F</var><sub>0</sub>/<var>k</var>)"
+    unit: ""
+    digits: 3
+  - key: d
+    label: "<var>δ</var>"
+    unit: "°"
+    digits: 1
+  - key: up
+    label:
+      en: "peak at <var>ω</var>/<var>ω</var><sub>0</sub>"
+      vi: "đỉnh tại <var>ω</var>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 4
+  - key: Ap
+    label:
+      en: "peak height"
+      vi: "chiều cao đỉnh"
+    unit: ""
+    digits: 3
+say:
+  stiff:
+    en: "Below resonance the spring force nearly balances the drive. The block moves {A} times the static stretch, and it lags the force by only {d} degrees."
+    vi: "Dưới cộng hưởng, lực lò xo gần như cân bằng lực cưỡng bức. Vật dao động với biên độ gấp {A} lần độ giãn tĩnh, và chỉ trễ sau lực {d} độ."
+  drag:
+    en: "Near resonance the spring force and the inertia term nearly cancel, and the drag balances the drive. The block moves {A} times the static stretch and lags the force by {d} degrees."
+    vi: "Gần cộng hưởng, lực lò xo và số hạng quán tính gần như triệt tiêu nhau, và lực cản cân bằng lực cưỡng bức. Vật dao động với biên độ gấp {A} lần độ giãn tĩnh và trễ sau lực {d} độ."
+  mass:
+    en: "Above resonance the inertia term nearly balances the drive. The block moves only {A} times the static stretch, and it lags the force by {d} degrees, almost opposite to it."
+    vi: "Trên cộng hưởng, số hạng quán tính gần như cân bằng lực cưỡng bức. Vật chỉ dao động với biên độ gấp {A} lần độ giãn tĩnh, và trễ sau lực {d} độ, gần như ngược chiều với lực."
+# The text and the still program: at omega0 the amplitude is Q and the lag 90 degrees; the peak of Q = 5 is at 0.990,
+# of height 5.025; Q = 1 peaks at 0.71 with 1.155, Q = 10 at 0.9975 with 1.0013 Q. ex:rsn-hand-spring (Q = 20): at
+# u = 0.497, A = 1.33 and delta = 1.9 degrees; at u = 1.99, A = 0.34 and delta = 178 degrees. _m2_03.py: at Q = 5,
+# A(0.5) = 1.3216 and delta(2) = 172.4 degrees.
+checks:
+  - in: {u: 1, Q: 5}
+    out: {A: 5, d: 90, up: 0.9899494936611666, Ap: 5.02518907629606, say: drag}
+  - in: {u: 1, Q: 1}
+    out: {A: 1, d: 90, up: 0.7071067811865476, Ap: 1.1547005383792517}
+  - in: {u: 1, Q: 10}
+    out: {A: 10, up: 0.9974968671630001, Ap: 10.012523486435178}
+  - in: {u: 0.497, Q: 20}
+    out: {A: 1.3273145197845746, d: 1.8901734084628887, say: stiff}
+  - in: {u: 1.99, Q: 20}
+    out: {A: 0.3376357342286657, d: 178.0748000444641, say: mass}
+  - in: {u: 0.5, Q: 5}
+    out: {A: 1.3216372009101796}
+  - in: {u: 2, Q: 5}
+    out: {d: 172.40535663140858}

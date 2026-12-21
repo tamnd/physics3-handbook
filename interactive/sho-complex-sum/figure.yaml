@@ -1,0 +1,98 @@
+# M2, chapter 1, fig:sho-complex-sum. Two oscillations of one frequency as two arrows that turn together, and their
+# sum (@eq:sho-sum). The reader sets the size and the angle of each complex amplitude and the phase omega t. At the
+# start values, x~1 = 3 and x~2 = -4i (in cm) at omega t = 0, the picture is the one of ex:sho-sum and of the still
+# picture figs/M2/m2-01-complex-sum.py.
+inputs:
+  - key: a1
+    label:
+      en: "Size of the first arrow, <var>A</var><sub>1</sub> (cm)"
+      vi: "Độ dài mũi tên thứ nhất, <var>A</var><sub>1</sub> (cm)"
+    min: 0
+    max: 4
+    step: 0.1
+    start: 3
+  - key: d1
+    label:
+      en: "Angle of the first arrow (°)"
+      vi: "Góc của mũi tên thứ nhất (°)"
+    min: -180
+    max: 180
+    step: 1
+    start: 0
+  - key: a2
+    label:
+      en: "Size of the second arrow, <var>A</var><sub>2</sub> (cm)"
+      vi: "Độ dài mũi tên thứ hai, <var>A</var><sub>2</sub> (cm)"
+    min: 0
+    max: 4
+    step: 0.1
+    start: 4
+  - key: d2
+    label:
+      en: "Angle of the second arrow (°)"
+      vi: "Góc của mũi tên thứ hai (°)"
+    min: -180
+    max: 180
+    step: 1
+    start: -90
+  - key: wt
+    label:
+      en: "Phase, <var>ωt</var> (°)"
+      vi: "Pha, <var>ωt</var> (°)"
+    min: 0
+    max: 360
+    step: 1
+    start: 0
+readout:
+  - key: A
+    label: "<var>A</var>"
+    unit: "cm"
+    digits: 2
+  - key: phi
+    label: "<var>φ</var>"
+    unit: "rad"
+    digits: 3
+  - key: x1
+    label: "<var>x</var><sub>1</sub>"
+    unit: "cm"
+    digits: 2
+  - key: x2
+    label: "<var>x</var><sub>2</sub>"
+    unit: "cm"
+    digits: 2
+  - key: x
+    label: "<var>x</var><sub>1</sub> + <var>x</var><sub>2</sub>"
+    unit: "cm"
+    digits: 2
+say:
+  sum:
+    en: "The two arrows turn together, so the sum arrow keeps its size, {A} cm, and turns with them. Its shadow on the real axis is the sum of the two oscillations, {x} cm."
+    vi: "Hai mũi tên quay cùng nhau, nên mũi tên tổng giữ nguyên độ dài, {A} cm, và quay theo chúng. Bóng của nó trên trục thực là tổng của hai dao động, {x} cm."
+  same:
+    en: "The two arrows point the same way, so their sizes add: the sum has the amplitude {A} cm."
+    vi: "Hai mũi tên cùng hướng, nên độ dài của chúng cộng lại: tổng có biên độ {A} cm."
+  one:
+    en: "One arrow has the size zero, so the sum is the other oscillation, of amplitude {A} cm."
+    vi: "Một mũi tên có độ dài bằng không, nên tổng là dao động còn lại, với biên độ {A} cm."
+  none:
+    en: "Both arrows have the size zero, so there is no oscillation."
+    vi: "Cả hai mũi tên có độ dài bằng không, nên không có dao động nào."
+  cancel:
+    en: "The two arrows have the same size and point in opposite directions. The sum is zero at every moment."
+    vi: "Hai mũi tên có cùng độ dài và ngược hướng nhau. Tổng bằng không ở mọi thời điểm."
+# The text: ex:sho-sum gives x~ = 3 - 4i, A = 5 and phi = 0.927 rad (53.1 degrees), and the sum is 3 at t = 0. The
+# questions of chk:sho-complex: 2 cos(omega t + pi/4) has the phase constant -pi/4, and 2 cos(omega t) +
+# 2 cos(omega t - 2 pi/3) is 2 cos(omega t - pi/3).
+checks:
+  - in: {a1: 3, d1: 0, a2: 4, d2: -90, wt: 0}
+    out: {A: 5, phi: 0.9272952180016122, phideg: 53.13010235415598, x1: 3, x2: 0, x: 3, say: sum}
+  - in: {a1: 3, d1: 0, a2: 4, d2: -90, wt: 90}
+    out: {x2: 4, x: 4}
+  - in: {a1: 2, d1: 0, a2: 2, d2: -120, wt: 0}
+    out: {A: 2, phi: 1.0471975511965976}
+  - in: {a1: 2, d1: 45, a2: 0, d2: -90, wt: 0}
+    out: {A: 2, phi: -0.7853981633974483, say: one}
+  - in: {a1: 1, d1: 30, a2: 2, d2: 30, wt: 0}
+    out: {A: 3, phi: -0.5235987755982988, say: same}
+  - in: {a1: 3, d1: 30, a2: 3, d2: -150, wt: 0}
+    out: {A: 0, say: cancel}
