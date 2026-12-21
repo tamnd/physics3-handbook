@@ -29,7 +29,7 @@ In the [Bohr model]{.idx} of hydrogen, the electron goes round a circle of radiu
 
 *Solution.* From @eq:mmt-orbit-current,
 $$ I = \frac{e v}{2\pi a_0} = \qty{1.05e-3}{A} . $$
-The area of the orbit is $\pi a_0^2 = \qty{8.79e-21}{m^2}$, so
+The area of the orbit is $\pi a_0^2 = \qty{8.80e-21}{m^2}$, so
 <!-- phb:allow U008 the moment of the orbit, found from I and a_0; the check compares it with mu_B -->
 $$ m = I\pi a_0^2 = \qty{9.27e-24}{A.m^2} . $$
 The angular momentum is

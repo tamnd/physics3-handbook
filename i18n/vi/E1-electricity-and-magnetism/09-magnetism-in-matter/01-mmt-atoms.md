@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử là những nam châm
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/01-mmt-atoms.md
-source_hash: "274c2f72"
+source_hash: "593ce76a"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Trong [mẫu Bohr]{.idx} của nguyên tử hiđrô, electron chuyển động t
 
 *Lời giải.* Từ @eq:mmt-orbit-current,
 $$ I = \frac{e v}{2\pi a_0} = \qty{1.05e-3}{A} . $$
-Diện tích quỹ đạo là $\pi a_0^2 = \qty{8.79e-21}{m^2}$, nên
+Diện tích quỹ đạo là $\pi a_0^2 = \qty{8.80e-21}{m^2}$, nên
 $$ m = I\pi a_0^2 = \qty{9.27e-24}{A.m^2} . $$
 Mômen động lượng là
 $$ L = m_\mathrm{e} v a_0 = \qty{1.055e-34}{J.s} , $$
