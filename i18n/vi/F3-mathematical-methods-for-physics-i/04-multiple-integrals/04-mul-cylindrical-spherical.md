@@ -1,7 +1,7 @@
 ---
 title: Tọa độ trụ và tọa độ cầu
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/04-mul-cylindrical-spherical.md
-source_hash: "fcc5269c"
+source_hash: "4f6c9e59"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ $$ I = \int_0^{2\pi} \int_0^\pi \int_0^R (r\sin\theta)^2 \rho\, r^2\sin\theta\,\
 *Kiểm tra.* Một con đường thứ hai cho hệ số mà không cần tích phân theo góc. Với mọi mẩu, $x^2 + y^2 + z^2 = r^2$, nên ba mômen quán tính đối với các trục $x$, $y$ và $z$ cộng lại bằng hai lần $\int r^2\,\mathrm{d}m$. Với một quả cầu đồng chất, tích phân đó là $\rho\,4\pi R^5/5 = \tfrac35 MR^2$, và ba mômen bằng nhau do tính đối xứng, nên mỗi mômen bằng một phần ba của $\tfrac65 MR^2$, tức là $\tfrac25 MR^2$. Cùng con đường đó cho một vỏ cầu mỏng, nơi mọi mẩu có $r = R$, cho $\tfrac13 \cdot 2MR^2 = \tfrac23 MR^2$.
 :::
 
-Hai kết quả của phần kiểm tra là những kết quả mà cuộc đua cần: một quả cầu đồng chất có $I = \tfrac25 MR^2$ và một vỏ cầu mỏng có $I = \tfrac23 MR^2$. Kết quả cho vỏ cầu cũng cho quy tắc mà @sec:mul-earth dùng cho Trái Đất: một vỏ cầu mỏng đồng chất bán kính $r$ và khối lượng $\mathrm{d}m$ đóng góp $\tfrac23 r^2\,\mathrm{d}m$ vào mômen quán tính đối với bất kì trục nào đi qua tâm của nó.
+Hai kết quả của phần kiểm tra là những kết quả mà cuộc đua cần: một quả cầu đồng chất có $I = \tfrac25 MR^2$ và một vỏ cầu mỏng có $I = \tfrac23 MR^2$. Kết quả cho vỏ cầu cũng cho quy tắc mà @sec:mul-earth dùng cho Trái Đất. Một vỏ cầu mỏng đồng chất bán kính $r$ và khối lượng $\mathrm{d}m$ đóng góp $\tfrac23 r^2\,\mathrm{d}m$ vào mômen quán tính đối với bất kì trục nào đi qua tâm của nó.
 
 ## Hệ số mômen quán tính
 

@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-04-exr-sector.py in Vietnamese.
+'half disc': 'nửa đĩa'
+'whole disc': 'cả đĩa'
+'(a)~the sector': '(a)~hình quạt'
+'(b)~the centre of mass': '(b)~khối tâm'
+'(a) A grey sector of a disc of radius R, with its tip at the left and symmetric about the horizontal x axis, opening by the angle alpha on each side of the axis, here 60 degrees. An accent dot on the axis marks the centre of mass, a little more than half way from the tip to the arc. (b) The distance of the centre of mass from the tip, in units of R, against alpha from 0 to pi radians. The curve starts at two thirds, at an open circle since alpha = 0 is excluded, falls slowly at first and then faster, passes 0.424 at pi over 2, a dot labelled half disc, and reaches 0 at pi, labelled whole disc.': '(a) Một hình quạt màu xám của một đĩa bán kính R, đỉnh ở bên trái và đối xứng qua trục x nằm ngang, mở một góc alpha ở mỗi bên trục, ở đây là 60 độ. Một chấm màu nhấn trên trục đánh dấu khối tâm, cách đỉnh hơn một nửa khoảng từ đỉnh đến cung một chút. (b) Khoảng cách từ đỉnh đến khối tâm, theo đơn vị R, theo alpha từ 0 đến pi radian. Đường cong bắt đầu ở hai phần ba, tại một vòng tròn rỗng vì alpha = 0 bị loại ra, lúc đầu giảm chậm rồi nhanh hơn, đi qua 0,424 ở pi trên 2, một chấm ghi nửa đĩa, và đạt 0 ở pi, ghi cả đĩa.'

@@ -71,7 +71,7 @@ $$ I = \int_0^{2\pi} \int_0^\pi \int_0^R (r\sin\theta)^2 \rho\, r^2\sin\theta\,\
 *Check.* A second route gives the factor without the angle. For any piece, $x^2 + y^2 + z^2 = r^2$, so the three moments of inertia about the $x$, $y$ and $z$ axes add up to twice $\int r^2\,\mathrm{d}m$. For a uniform ball that integral is $\rho\,4\pi R^5/5 = \tfrac35 MR^2$, and the three moments are equal by symmetry, so each is a third of $\tfrac65 MR^2$, which is $\tfrac25 MR^2$. The same route for a thin shell, where every piece has $r = R$, gives $\tfrac13 \cdot 2MR^2 = \tfrac23 MR^2$.
 :::
 
-The two results of the check are the ones the race needs: a uniform ball has $I = \tfrac25 MR^2$ and a thin spherical shell has $I = \tfrac23 MR^2$. The shell result also gives the rule that @sec:mul-earth uses for the Earth: a thin uniform shell of radius $r$ and mass $\mathrm{d}m$ adds $\tfrac23 r^2\,\mathrm{d}m$ to the moment of inertia about any axis through its centre.
+The two results of the check are the ones the race needs: a uniform ball has $I = \tfrac25 MR^2$ and a thin spherical shell has $I = \tfrac23 MR^2$. The shell result also gives the rule that @sec:mul-earth uses for the Earth. A thin uniform shell of radius $r$ and mass $\mathrm{d}m$ adds $\tfrac23 r^2\,\mathrm{d}m$ to the moment of inertia about any axis through its centre.
 
 ## The moment of inertia factor
 

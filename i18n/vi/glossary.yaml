@@ -2240,3 +2240,29 @@ entries:
     home: F3
     source: university textbooks
     note: the time from one perihelion of the Earth to the next, 365.2596 days
+  - en: centre of pressure
+    vi: tâm áp lực
+    home: F3
+    source: university textbooks
+    note: the point at which the total force of a fluid on a surface acts
+  - en: coefficient of static friction
+    vi: hệ số ma sát nghỉ
+    home: M1
+    source: GDPT 2018
+  - en: flattening
+    vi: độ dẹt
+    home: M1
+    source: university textbooks
+    note: f = (a − c)/a of an ellipsoid of revolution, 1/298.257223563 for WGS 84
+  - en: principal axis of inertia
+    vi: trục quán tính chính
+    home: M1
+    source: university textbooks
+  - en: tide
+    vi: thủy triều
+    home: M1
+    source: GDPT 2018
+  - en: statistical physics
+    vi: vật lí thống kê
+    home: T1
+    source: university textbooks

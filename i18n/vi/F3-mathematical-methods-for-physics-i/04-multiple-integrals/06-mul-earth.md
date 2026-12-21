@@ -1,7 +1,7 @@
 ---
 title: Bên trong Trái Đất
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/06-mul-earth.md
-source_hash: "6f76ab4d"
+source_hash: "b0202231"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Hệ số mômen quán tính $I/(MR^2)$ trên một thang từ 0 đến 0,7. M�
 
 ## Một cái nhân từ một con số
 
-Hãy thử Trái Đất đơn giản nhất có một cái nhân: một nhân có khối lượng riêng đồng đều $\rho_\mathrm{c}$ bên trong bán kính $r_\mathrm{c}$, và một lớp manti có khối lượng riêng đồng đều $\rho_\mathrm{m}$ bên ngoài nó. Sóng địa chấn xác định bán kính của nhân, vì sóng P chậm lại và bị bẻ cong khi đi vào nhân ngoài lỏng, để lại một vùng bóng từ khoảng \qty{104}{\degree} đến \qty{140}{\degree} tính từ trận động đất, và sóng S hoàn toàn không đi qua được nhân ngoài. Với khối lượng riêng trung bình $\bar\rho$ và phần vượt $\Delta\rho = \rho_\mathrm{c} - \rho_\mathrm{m}$ của nhân, @eq:mul-profile-mass và @eq:mul-profile-inertia cho, với hai lớp,
+Hãy thử Trái Đất đơn giản nhất có một cái nhân: một nhân có khối lượng riêng đồng đều $\rho_\mathrm{c}$ bên trong bán kính $r_\mathrm{c}$, và một lớp manti có khối lượng riêng đồng đều $\rho_\mathrm{m}$ bên ngoài nó. Sóng địa chấn xác định bán kính của nhân. Sóng P chậm lại và bị bẻ cong khi đi vào nhân ngoài lỏng, để lại một vùng bóng từ khoảng \qty{104}{\degree} đến \qty{140}{\degree} tính từ trận động đất, và sóng S hoàn toàn không đi qua được nhân ngoài. Với khối lượng riêng trung bình $\bar\rho$ và phần vượt $\Delta\rho = \rho_\mathrm{c} - \rho_\mathrm{m}$ của nhân, @eq:mul-profile-mass và @eq:mul-profile-inertia cho, với hai lớp,
 $$ M = \frac{4\pi}{3}R^3\left(\rho_\mathrm{m} + \Delta\rho\left(\frac{r_\mathrm{c}}{R}\right)^3\right) , \qquad I = \frac{8\pi}{15}R^5\left(\rho_\mathrm{m} + \Delta\rho\left(\frac{r_\mathrm{c}}{R}\right)^5\right) . $$
 Biểu thức trong ngoặc thứ nhất là khối lượng riêng trung bình. Chia phương trình thứ hai cho $MR^2$, và hệ số là
 $$ \beta = \frac25\,\frac{\rho_\mathrm{m} + \Delta\rho\,(r_\mathrm{c}/R)^5}{\bar\rho} . $$ {#eq:mul-two-layer}
@@ -84,7 +84,7 @@ Khi đó $\rho_\mathrm{m} = \bar\rho - \Delta\rho\,(r_\mathrm{c}/R)^3 = \qty{415
 
 Tại sao mô hình đơn giản sai theo chiều đó? Trong PREM, lớp manti không đồng chất. Đá của nó bị trọng lượng phía trên nén lại, và khối lượng riêng của nó tăng từ khoảng \qty{3400}{kg/m^3} dưới lớp vỏ đến \qty{5566}{kg/m^3} ở sát nhân. Điều đó đặt một phần khối lượng của lớp manti ở sâu bên dưới, gần nhân, nơi nó đóng góp ít vào $I$. Mô hình hai lớp không có sự linh hoạt đó, nên nó dồn phần khối lượng thừa vào nhân. Để kiểm tra, hãy lấy khối lượng riêng trung bình của PREM cho hai lớp của mô hình đơn giản: chúng cho $\beta = 0{,}346$, cao hơn hẳn giá trị đo được. Sự biến thiên khối lượng riêng bên trong các lớp đáng giá 0,015 trong hệ số, gần như toàn bộ là từ lớp manti. Riêng mômen quán tính không xác định được phân bố; nó xác định một giá trị trung bình có trọng số của phân bố, và địa chấn học cung cấp phần còn lại.
 
-Bản thân nhân chủ yếu là sắt. Sắt ở bề mặt có khối lượng riêng \qty{7870}{kg/m^3}. Nhân còn đặc hơn, từ \qty{9900}{kg/m^3} đến \qty{13000}{kg/m^3}, vì áp suất ở đó, hơn một triệu lần áp suất không khí, nén nó lại. Nhân ngoài nhẹ hơn sắt nguyên chất ở cùng áp suất và nhiệt độ khoảng 10 phần trăm, và nhân trong nhẹ hơn vài phần trăm, và sự thiếu hụt đó cho thấy có các nguyên tố nhẹ hơn hòa tan trong sắt [@hirose2013].
+Bản thân nhân chủ yếu là sắt. Sắt ở bề mặt có khối lượng riêng \qty{7870}{kg/m^3}. Nhân còn đặc hơn, từ \qty{9900}{kg/m^3} đến \qty{13000}{kg/m^3}, vì áp suất ở đó, hơn một triệu lần áp suất không khí, nén nó lại. Nhân ngoài nhẹ hơn sắt nguyên chất ở cùng áp suất và nhiệt độ khoảng 10 phần trăm, và nhân trong nhẹ hơn vài phần trăm. Sự thiếu hụt đó cho thấy có các nguyên tố nhẹ hơn hòa tan trong sắt [@hirose2013].
 
 ::: figure fig:mul-earth-layers {fig=f3-04-earth-layers width=1 interactive=earth-layers}
 Trái Đất hai lớp với khối lượng cố định. (a) Khối lượng riêng theo $r/R$ với một nhân bán kính \qty{3480}{km} và khối lượng riêng \qty{12505}{kg/m^3}, cùng khối lượng riêng của lớp manti \qty{4152}{kg/m^3} giữ nguyên khối lượng (nét liền), bên cạnh PREM (màu xám). (b) Hệ số $I/(MR^2)$ theo khối lượng riêng của nhân, với bán kính nhân \qty{3480}{km}. Đường cong cắt giá trị đo được 0,3307 (đường màu nhấn) tại \qty{12505}{kg/m^3}; khi không có nhân, nó bằng 0,4. Trên trang web, các thanh trượt đặt bán kính và khối lượng riêng của nhân, khối lượng riêng của lớp manti thay đổi theo để giữ nguyên khối lượng, và ô hiển thị cho hệ số bên cạnh 0,3307.
