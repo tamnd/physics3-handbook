@@ -98,6 +98,10 @@ A thin uniform spherical shell of mass $M$ and radius $R$ attracts a point at th
 
 ## Data and computation
 
+::: exercise exr:mul-lab-cm {level=2 kind=data}
+Use the simulated readings of @lab:mul-cardboard, or your own. (a) From the holes and the marks, find the point where the lines 1 and 2 cross. (b) Find the mean of the three crossing points and its standard uncertainty. (c) Suppose the card is thicker on the right, with the mass per area $\sigma = \sigma_0 (1 + 0.05\,x/\ell)$ and $\ell = \qty{24.0}{cm}$. By how much does the centre of mass move? Could the hanging see it? Could the count? (d) Why is a hole near the centre of mass a poor choice?
+:::
+
 ::: exercise exr:mul-prem-shells {level=2 kind=data}
 The file `prem-profile.csv` of the data set `prem` gives the density of PREM every \qty{10}{km}, with two rows at each boundary. (a) Find the mass, the moment of inertia and the factor of the Earth by the trapezoid rule, and compare with @ex:mul-earth-mass. (b) Find the radius of the ball that holds half the mass, and compare with a uniform Earth. (c) Repeat (a) with the rows every \qty{100}{km} and the row at the surface, first without the extra rows at the boundaries and then with them. Explain the difference.
 :::
@@ -108,4 +112,8 @@ The factor of a uniform disc, $\tfrac12$, is the mean of $(r/R)^2$ over the disc
 
 ::: figure fig:mul-exr-grid-mc {fig=f3-04-exr-grid-mc width=0.8}
 The error of the factor of a disc against the number of points, from $10^2$ to $10^7$, on logarithmic axes. The grid (dots, solid) falls from $8.0 \times 10^{-3}$ at 100 points to $3.7 \times 10^{-5}$ at $10^6$ and $1.9 \times 10^{-6}$ at $10^7$. The fall is uneven: a grid a little finer or coarser can miss by several times more, because the squares at the edge go in or out in jumps. The random points (open circles, the root mean square of 20 runs) fall along the dashed line $0.326/\sqrt{N}$ (accent), from $3.4 \times 10^{-2}$ to $9.7 \times 10^{-5}$.
+:::
+
+::: exercise exr:mul-card-pendulum {level=2 kind=context}
+The card of @lab:mul-cardboard swings on the pin through hole C. A body that swings on a pin at the distance $d$ from its centre of mass has the period $T = 2\pi\sqrt{I/(Mgd)}$ for small swings, with $I$ about the pin. (a) Find $I_\mathrm{cm}/M$ of the card about its centre of mass, with the notch as a negative mass and the rule of @exr:mul-parallel-axis. (b) Find the period about hole C. (c) Find the period of the uncut rectangle about the same point. (d) At which $d$ is the period shortest?
 :::

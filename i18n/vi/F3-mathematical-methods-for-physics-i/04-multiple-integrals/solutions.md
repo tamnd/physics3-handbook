@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/solutions.md
-source_hash: "ddc14c8d"
+source_hash: "78cf0cb4"
 translator: agent
 reviewed_by: ""
 ---
@@ -199,6 +199,14 @@ Một vành ở góc $\theta$ có khối lượng $\tfrac12 M\sin\theta\,\mathrm
 Dải ở $\theta$ chứa phần $\tfrac12\sin\theta\,\mathrm{d}\theta$ của vỏ cầu, tất cả ở cùng khoảng cách $\ell$ đến điểm. Lấy vi phân $\ell^2 = r^2 + R^2 - 2rR\cos\theta$ cho $\ell\,\mathrm{d}\ell = rR\sin\theta\,\mathrm{d}\theta$, nên $\mathrm{d}m/\ell = M\,\mathrm{d}\ell/(2rR)$, và $\Phi = -\frac{GM}{2rR}\int \mathrm{d}\ell$. Bên ngoài, $\ell$ chạy từ $r - R$ đến $r + R$, tích phân bằng $2R$, và $\Phi = -GM/r$, thế của một chất điểm. Bên trong, nó chạy từ $R - r$ đến $R + r$, tích phân bằng $2r$, và $\Phi = -GM/R$ tại mọi điểm: không có trường. Một quả cầu đồng chất là một chồng các vỏ cầu. Ở bán kính $r$, các vỏ ngoài không kéo gì cả, và các vỏ trong tác dụng như khối lượng $M r^3/R^3$ đặt ở tâm, nên trường là $GMr/R^3 = g\,r/R$, với $g = GM/R^2$ ở bề mặt. Nó tăng như lực của một lò xo, và hòn đá dao động điều hoà với $\omega^2 = g/R$. Thời gian đi và về là $2\pi\sqrt{R/g}$, với $R = \const{R_E_mean}$ và $g = \const{g}$, tức \qty{84.4}{min}, chu kì của một vệ tinh bay sát mặt đất. Trái Đất thực đặc hơn ở bên trong, nên thời gian của nó sẽ ngắn hơn.
 :::
 
+::: answer exr:mul-lab-cm
+(a) $(12{,}39;\ 10{,}74)$ cm. (b) $(12{,}55;\ 10{,}73)$ cm với \qty{0.08}{cm}. (c) $x_\mathrm{cm} = \qty{12.72}{cm}$, dời sang phải \qty{1.1}{mm}; phép treo chỉ thấy được nó ở khoảng một rưỡi độ bất định chuẩn, và phép đếm không thể thấy được nó.
+:::
+
+::: solution exr:mul-lab-cm
+(a) Đường 1 đi từ $(1{,}0;\ 5{,}0)$ theo hướng $(23{,}0;\ 11{,}60)$, đường 2 từ $(23{,}0;\ 5{,}0)$ theo hướng $(-23{,}0;\ 12{,}45)$. Giao điểm ở $(12{,}39;\ 10{,}74)$ cm, làm tròn thành giá trị trong bảng. (b) Ba giá trị $x$ là 12,40; 12,65 và 12,60, với trung bình 12,55 và độ lệch chuẩn 0,13. Ba giá trị $y$ là 10,75; 10,60 và 10,85, với trung bình 10,73 và độ lệch chuẩn 0,13. Chia cho $\sqrt3$, các độ bất định là 0,08, tính bằng centimét. (c) Khối lượng là $\sigma_0(A + 0{,}05\iint x\,\mathrm{d}A/\ell)$ và mômen là $\sigma_0(\iint x\,\mathrm{d}A + 0{,}05\iint x^2\,\mathrm{d}A/\ell)$. Với tấm bìa, $\iint x\,\mathrm{d}A = 4178{,}8$ và $\iint x^2\,\mathrm{d}A = 82944 - 100{,}53 \times (100 + 16) = 71282$, tính theo các lũy thừa của centimét, tích phân thứ hai lấy từ hình chữ nhật và nửa hình tròn. Vậy $x_\mathrm{cm} = \frac{4178{,}8 + 148{,}5}{331{,}47 + 8{,}71}\ \mathrm{cm} = \qty{12.72}{cm}$, thay cho \qty{12.61}{cm}. Độ dời, \qty{1.1}{mm}, bằng 1,4 lần độ bất định của phép treo. Nhiều lỗ hơn sẽ làm độ bất định nhỏ đi và có thể thấy được nó. Phép đếm giả thiết tấm bìa đồng chất và hoàn toàn không thể thấy nó; cân các dải cắt từ một tấm bìa thứ hai thì có thể. (d) Xoay tấm bìa lệch khỏi vị trí thực một góc nhỏ. Khối tâm nâng lên một lượng tỉ lệ với khoảng cách của nó đến ghim, nên mômen kéo tấm bìa trở lại nhỏ khi lỗ ở gần khối tâm. Khi đó ma sát của ghim giữ tấm bìa lệch xa hơn khỏi phương thẳng đứng.
+:::
+
 ::: answer exr:mul-prem-shells
 (a) \qty{5.9732e24}{kg}, \qty{8.0202e37}{kg m^2} và 0,3308. (b) Khoảng \qty{4480}{km}, 0,70 bán kính, so với 0,79 của một Trái Đất đồng chất. (c) Thấp 0,75 phần trăm khi không có các hàng ở ranh giới, cao 0,01 phần trăm khi có chúng.
 :::
@@ -231,4 +239,12 @@ return sum / float64(count), count
 ```
 
 (a) Với $n = 10$, có 80 ô nằm trong đĩa, $\pi$ ra 3,20, và hệ số là 0,5080. Với $n = 100$, hệ số là 0,5003755, và với $n = 1000$, nó là 0,5000368, từ 785456 ô. Sai số giảm khoảng 20 rồi 10 lần sau mỗi lần $n$ tăng 10 lần, không đều, vì các ô ở mép đi vào hoặc đi ra theo từng bước nhảy. (b) Hàm `MonteCarlo` gieo $N$ điểm. Sai số căn quân phương của 20 lần chạy là $3{,}4 \times 10^{-2}$ với $N = 100$, $3{,}8 \times 10^{-3}$ với $10^4$, $3{,}4 \times 10^{-4}$ với $10^6$ và $9{,}7 \times 10^{-5}$ với $10^7$. Nó theo $0{,}326/\sqrt{N}$: các giá trị của $r^2$ trong đĩa trải đều từ 0 đến 1, với độ lệch chuẩn $1/\sqrt{12} = 0{,}289$, và một phần $\pi/4$ số điểm rơi vào đĩa. Với $10^6$ điểm, lưới gần đúng hơn mười lần (@fig:mul-exr-grid-mc). Các điểm ngẫu nhiên chỉ thắng khi có nhiều chiều, nơi một lưới cần quá nhiều điểm. (c) Trong hàm `Rings`, khối lượng $\sum r_i\,\Delta r$ đúng bằng $\tfrac12$, vì quy tắc điểm giữa chính xác với một đường thẳng. Mômen $\sum r_i^3\,\Delta r$ hụt so với $\tfrac14$ đúng bằng sai số của quy tắc điểm giữa, $(\Delta r)^2 \int_0^1 6r\,\mathrm{d}r/24 = (\Delta r)^2/8$. Vậy hệ số là $\tfrac12 - 1/(4n^2)$, bằng 0,4975 với $n = 10$. Các vành dùng tính đối xứng của đĩa.
+:::
+
+::: answer exr:mul-card-pendulum
+(a) $I_\mathrm{cm}/M = \qty{77.5}{cm^2}$. (b) \qty{0.865}{s}. (c) \qty{0.836}{s}. (d) $d = \qty{8.81}{cm}$, với $T = \qty{0.842}{s}$.
+:::
+
+::: solution exr:mul-card-pendulum
+(a) Tính trên một đơn vị diện tích, theo các lũy thừa của centimét. Hình chữ nhật có $(24^2 + 18^2)/12 = 75$ đối với tâm của nó, và tâm của nó cách khối tâm của tấm bìa $(0{,}61;\ 1{,}70)$, điều này thêm $0{,}37 + 2{,}89$; nhân với 432, được 33807. Nửa hình tròn có $R^2/2 = 32$ đối với điểm giữa của cạnh thẳng, $32 - 3{,}395^2 = 20{,}47$ đối với tâm của chính nó, và $20{,}47 + 2{,}61^2 + 7{,}30^2 = 80{,}62$ đối với khối tâm của tấm bìa; nhân với 100,53, được 8105. Tấm bìa có $33807 - 8105 = 25702$ chia cho 331,47, nên $I_\mathrm{cm}/M = \qty{77.5}{cm^2}$. (b) Lỗ C cách khối tâm $d = \qty{6.33}{cm}$, và $I/M = (77{,}5 + 6{,}33^2)\ \mathrm{cm^2} = \qty{117.6}{cm^2}$. Vậy $T = 2\pi\sqrt{\qty{117.6}{cm^2}/(\const{g} \times \qty{6.33}{cm})} = \qty{0.865}{s}$. (c) Hình chữ nhật có $d = \qty{8.0}{cm}$ và $I/M = \qty{139}{cm^2}$, nên $T = \qty{0.836}{s}$. (d) $I/(Md) = I_\mathrm{cm}/(Md) + d$ nhỏ nhất tại $d = \sqrt{I_\mathrm{cm}/M} = \qty{8.81}{cm}$, ở đó nó bằng $2 \times \qty{8.81}{cm}$, và $T = \qty{0.842}{s}$. Lỗ C, gần hơn \qty{2.5}{cm}, chỉ dao động chậm hơn 3 phần trăm: gần cực tiểu, chu kì hầu như không phụ thuộc vào $d$.
 :::

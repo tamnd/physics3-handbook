@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/summary.md
-source_hash: "0a7d21fc"
+source_hash: "cbdac2ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,6 +14,7 @@ reviewed_by: ""
 - Một vật lăn không trượt xuống một con dốc có $a_\mathrm{cm} = g\sin\alpha/(1 + \beta)$. Khối lượng và bán kính triệt tiêu, nên chỉ cách khối lượng phân bố quyết định một cuộc đua. Trên một con dốc $10^\circ$ dài \qty{2.00}{m}, quả cầu mất \qty{1.81}{s}, đĩa \qty{1.88}{s}, vỏ cầu \qty{1.98}{s} và vành \qty{2.17}{s}.
 - Mọi phép đổi tọa độ nhân phần tử với độ lớn của Jacobian $J$, diện tích ảnh của một ô đơn vị. Các thừa số $r$, $s$ và $r^2\sin\theta$ là các Jacobian. Một phép kéo giãn theo $a$ và $b$ có $J = ab$, nên một elip có diện tích $\pi ab$.
 - Với một khối lượng riêng chỉ phụ thuộc vào $r$, khối lượng của Trái Đất là $\int 4\pi r^2\rho\,\mathrm{d}r$ và mômen quán tính của nó là $\tfrac{8\pi}{3}\int r^4\rho\,\mathrm{d}r$. PREM cho \qty{5.9732e24}{kg} và hệ số 0,3308, và quỹ đạo của các vệ tinh cùng chuyển động quay chậm của trục cho 0,3307. Một Trái Đất đồng chất sẽ có 0,4. Hai lớp khớp được cả hai con số với một nhân khoảng \qty{12500}{kg/m^3} nằm trong bán kính \qty{3480}{km}.
+- Trong bài thực hành, một tấm bìa có vết khoét được treo lần lượt ở ba lỗ. Khối tâm chính xác coi vết khoét là một nửa hình tròn có khối lượng âm. Trong các số đọc mô phỏng, trung bình các giao điểm của các dây dọi nằm cách nó không quá \qty{1}{mm}, và một phép đếm các ô \qty{1}{cm} cũng vậy.
 
 ## Kí hiệu
 

@@ -10,6 +10,7 @@ title: Summary
 - A body that rolls without slipping down a slope has $a_\mathrm{cm} = g\sin\alpha/(1 + \beta)$. The mass and the radius cancel, so only the way the mass is spread decides a race. On a slope of $10^\circ$ and \qty{2.00}{m}, the ball takes \qty{1.81}{s}, the disc \qty{1.88}{s}, the shell \qty{1.98}{s} and the ring \qty{2.17}{s}.
 - Any change of coordinates multiplies the element by the size of the Jacobian $J$, the area of the image of a unit cell. The factors $r$, $s$ and $r^2\sin\theta$ are Jacobians. A stretch by $a$ and $b$ has $J = ab$, so an ellipse has the area $\pi ab$.
 - With a density that depends only on $r$, the mass of the Earth is $\int 4\pi r^2\rho\,\mathrm{d}r$ and its moment of inertia is $\tfrac{8\pi}{3}\int r^4\rho\,\mathrm{d}r$. PREM gives \qty{5.9732e24}{kg} and the factor 0.3308, and the orbits of satellites and the slow turning of the axis give 0.3307. A uniform Earth would have 0.4. Two layers fit both numbers with a core of about \qty{12500}{kg/m^3} inside the radius \qty{3480}{km}.
+- In the lab, a notched card hung from three holes. The exact centre of mass treats the notch as a half disc of negative mass. In the simulated readings, the mean of the crossings of the plumb lines fell within \qty{1}{mm} of it, and so did a count of \qty{1}{cm} squares.
 
 ## Symbols
 
