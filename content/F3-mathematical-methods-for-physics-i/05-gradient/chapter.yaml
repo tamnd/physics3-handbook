@@ -1,0 +1,7 @@
+title: Fields and the gradient
+budget: 26
+concepts: [scalar-field, field-map, force-from-potential]
+figures: [f3-05-opening, f3-05-predict, f3-05-contour-maps, f3-05-surface, f3-05-partials, f3-05-wind, f3-05-river, f3-05-gravity, f3-05-steepest, f3-05-gradient-map, f3-05-room-gradient, f3-05-wall, f3-05-fall-lines, f3-05-cut, f3-05-hiker, f3-05-spring-2d, f3-05-parcel, f3-05-srtm-hill, f3-05-stencil, f3-05-exr-plate, f3-05-exr-field-lines, f3-05-exr-ski, f3-05-exr-isobars, f3-05-exr-grid, f3-05-exr-saddle, f3-05-exr-step]
+sims: []
+data: [elevation-hill]
+sources: [boas2006, riley2006, schey2005, feynman1963, fourier1822, humboldt1817, crowe1967, farr2007, nasajpl2013, tilezen2026]

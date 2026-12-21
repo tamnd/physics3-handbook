@@ -1,0 +1,12 @@
+key: riley2006
+type: book
+authors: [K. F. Riley, M. P. Hobson, S. J. Bence]
+title: Mathematical Methods for Physics and Engineering
+edition: 3
+publisher: Cambridge University Press
+address: Cambridge
+year: 2006
+isbn: 978-0-521-67971-8
+doi: 10.1017/CBO9780511810763
+open: false
+note: A large textbook of the mathematics of physics. Chapter 5 gives partial differentiation and Chapter 10 vector calculus, with the gradient, the divergence and the curl in several coordinate systems.

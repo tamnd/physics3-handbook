@@ -1,0 +1,11 @@
+key: schey2005
+type: book
+authors: [H. M. Schey]
+title: "Div, Grad, Curl, and All That: An Informal Text on Vector Calculus"
+edition: 4
+publisher: W. W. Norton
+address: New York
+year: 2005
+isbn: 978-0-393-92516-6
+open: false
+note: A short book that builds the gradient, the divergence and the curl from the electric field, with many problems. F3 Chapters 5 and 6 point to it for a second view of the operators.

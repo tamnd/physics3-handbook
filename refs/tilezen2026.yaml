@@ -1,0 +1,9 @@
+key: tilezen2026
+type: web
+authors: [Tilezen]
+title: Terrain Tiles on AWS, the Registry of Open Data on AWS
+url: https://registry.opendata.aws/terrain-tiles/
+year: 2026
+accessed: 2026-12-21
+open: true
+note: A free public copy of global height grids, served as tiles of one degree in the SRTM format (the skadi tiles). The data set elevation-hill of F3 Chapter 5 downloads its tile from here.

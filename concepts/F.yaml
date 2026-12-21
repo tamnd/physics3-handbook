@@ -120,21 +120,24 @@
 - id: scalar-field
   term:
     en: scalar field
+    vi: trường vô hướng
   forms:
     en: [scalar fields]
-  home: F3/05-gradient
+  home: F3/05-gradient/01-grd-scalar-fields
   prerequisites: []
 - id: field-map
   term:
     en: field map
+    vi: bản đồ trường
   forms:
     en: [field maps]
-  home: F3/05-gradient
+  home: F3/05-gradient/01-grd-scalar-fields
   prerequisites: [scalar-field]
 - id: force-from-potential
   term:
     en: force from a potential
-  home: F3/05-gradient
+    vi: lực suy ra từ thế năng
+  home: F3/05-gradient/05-grd-force-potential
   prerequisites: [scalar-field]
 - id: source-density
   term:

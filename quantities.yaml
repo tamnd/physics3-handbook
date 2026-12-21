@@ -457,6 +457,61 @@
   dim: 1
   unit: 1
   home: F3/04-multiple-integrals
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: F3/05-gradient
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F3/05-gradient
+- symbol: W
+  name: width of a river
+  dim: L
+  unit: m
+  home: F3/05-gradient
+- symbol: R
+  name: mean radius of the Earth
+  dim: L
+  unit: m
+  home: F3/05-gradient
+- symbol: \lambda
+  name: thermal conductivity
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: F3/05-gradient
+- symbol: q
+  name: heat flux density
+  dim: M T^-3
+  unit: W/m^2
+  home: F3/05-gradient
+- symbol: G
+  name: slope of a trail
+  dim: 1
+  unit: 1
+  home: F3/05-gradient
+- symbol: h
+  name: height of the ground
+  dim: L
+  unit: m
+  home: F3/05-gradient
+- symbol: U
+  name: potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: F3/05-gradient
+- symbol: k
+  name: spring constant
+  dim: M T^-2
+  unit: N/m
+  home: F3/05-gradient
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/05-gradient
 
 # M1 Mechanics
 

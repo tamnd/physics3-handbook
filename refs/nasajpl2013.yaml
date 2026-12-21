@@ -1,0 +1,10 @@
+key: nasajpl2013
+type: report
+authors: [NASA JPL]
+title: NASA Shuttle Radar Topography Mission Global 1 arc second, version 3 (SRTMGL1)
+publisher: NASA EOSDIS Land Processes Distributed Active Archive Center
+year: 2013
+number: SRTMGL1.003
+doi: 10.5067/MEaSUREs/SRTM/SRTMGL1.003
+open: true
+note: The SRTM height grid with a step of one second of arc and the gaps filled from other height models. Public domain; the data set elevation-hill of F3 Chapter 5 is a window of it.

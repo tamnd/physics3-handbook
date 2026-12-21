@@ -198,6 +198,8 @@ symbols:
         meaning: the transmissibility of a mount
       - scope: F3/03-integrals
         meaning: the trapezoid sum
+      - scope: F3/05-gradient
+        meaning: the temperature
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -380,6 +382,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the mass per length of a ring or a wire
+      - scope: F3/05-gradient
+        meaning: the thermal conductivity
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -651,6 +655,8 @@ symbols:
     local:
       - scope: E1/13-em-waves
         meaning: the momentum that a wave carries
+      - scope: F3/05-gradient
+        meaning: the pressure
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1214,6 +1220,9 @@ symbols:
     macro: '\Delta x'
     meaning: the width of a strip
     volume: F3
+    local:
+      - scope: F3/05-gradient
+        meaning: the step of a grid from west to east
   - latex: '\mathrm{d}x'
     macro: '\mathrm{d}x'
     meaning: the width of a strip in the limit
@@ -1222,6 +1231,9 @@ symbols:
     macro: 'G'
     meaning: an antiderivative of f
     volume: F3
+    local:
+      - scope: F3/05-gradient
+        meaning: the slope of a trail
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -1299,4 +1311,37 @@ symbols:
   - latex: 'x_\mathrm{cm}'
     macro: 'x_\mathrm{cm}'
     meaning: the x coordinate of the centre of mass
+    volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 5
+  - latex: '\partial f/\partial x'
+    macro: '\partial f/\partial x'
+    meaning: the partial derivative of f along x
+    volume: F3
+  - latex: '\mathbf{v}(x, y)'
+    macro: '\mathbf{v}(x, y)'
+    meaning: a vector field, as the velocity of a flow
+    volume: F3
+  - latex: '\mathbf{g}'
+    macro: '\mathbf{g}'
+    meaning: the field of gravity
+    volume: F3
+  - latex: '\nabla f'
+    macro: '\nabla f'
+    meaning: the gradient of f
+    volume: F3
+  - latex: '\mathrm{d}\mathbf{r}'
+    macro: '\mathrm{d}\mathbf{r}'
+    meaning: a small step
+    volume: F3
+  - latex: '\mathbf{q}'
+    macro: '\mathbf{q}'
+    meaning: the heat flux density
+    volume: F3
+  - latex: 'D_{\hat{\mathbf{u}}} f'
+    macro: 'D_{\hat{\mathbf{u}}} f'
+    meaning: the directional derivative of f along a unit vector
+    volume: F3
+  - latex: '\Delta y'
+    macro: '\Delta y'
+    meaning: the step of a grid from south to north
     volume: F3

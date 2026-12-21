@@ -2266,3 +2266,84 @@ entries:
     vi: vật lí thống kê
     home: T1
     source: university textbooks
+  # F3, chapter 5
+  - en: scalar field
+    vi: trường vô hướng
+    home: F3
+    source: university textbooks
+    note: a field with one number at each point, as the temperature of a room
+  - en: vector field
+    vi: trường vectơ
+    home: F3
+    source: university textbooks
+  - en: field map
+    vi: bản đồ trường
+    home: F3
+    source: university textbooks
+    note: a map of a field by contour lines, shading, arrows or field lines
+  - en: contour line
+    vi: đường đồng mức
+    home: F3
+    source: GDPT 2018
+    note: a line of equal height on a map; the same word serves for any scalar field
+  - en: contour interval
+    vi: khoảng cao đều
+    home: F3
+    source: GDPT 2018
+    note: the step in height between two contour lines of a map
+  - en: isotherm
+    vi: đường đẳng nhiệt
+    home: F3
+    source: GDPT 2018
+  - en: isobar
+    vi: đường đẳng áp
+    home: F3
+    source: GDPT 2018
+  - en: level surface
+    vi: mặt mức
+    home: F3
+    source: university textbooks
+  - en: partial derivative
+    vi: đạo hàm riêng
+    home: F3
+    source: university textbooks
+  - en: gradient
+    vi: gradient
+    home: F3
+    source: university textbooks
+    note: the English word is kept, as in the Vietnamese textbooks of analysis
+  - en: directional derivative
+    vi: đạo hàm theo hướng
+    home: F3
+    source: university textbooks
+  - en: fall line
+    vi: đường dốc nhất
+    home: F3
+    source: university textbooks
+    note: the path down the steepest slope of a hill, at a right angle to the contour lines
+  - en: streamline
+    vi: đường dòng
+    home: F3
+    source: university textbooks
+  - en: heat flux density
+    vi: mật độ dòng nhiệt
+    home: F3
+    source: university textbooks
+  - en: thermal conductivity
+    vi: hệ số dẫn nhiệt
+    home: F3
+    source: GDPT 2018
+  - en: thermal resistance
+    vi: nhiệt trở
+    home: F3
+    source: university textbooks
+  - en: force from a potential
+    vi: lực suy ra từ thế năng
+    home: F3
+    source: university textbooks
+    note: the force minus the gradient of a potential energy; a lực thế in the textbooks
+  - en: digital elevation model
+    vi: mô hình số độ cao
+    home: F3
+    source: university textbooks
+    note: a grid of the heights of the ground, as SRTM
