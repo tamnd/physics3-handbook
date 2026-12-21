@@ -6,6 +6,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
+- M2 ch10 `05-dsp-swell-wake.md`: an N001 allow for the two group velocities of the swell example, whose period in brackets is the argument of $v_\mathrm{g}$. It replaces the N002 allow that #528 removed.
 - `EDITION` pins physics3-agent v0.1.4 (#528). Its new checks: S012 (a character in math that KaTeX does not take) and S013 (a command in math that a build does not know) are faults, and N004 (a new value of a symbol in an example) is a warning. phb writes `\unit` for the PDF, the EPUB and the site. From v0.1.3: a unit takes the prefix macros of siunitx, as `\qty{20}{\micro T}`, and a `\qty` or a `\const` that phb cannot write (U005, U007) is a fault. `docs/content-format.md` section 6 tells the prefix macros and the two faults. The 63 `phb:allow` comments that allow nothing with v0.1.4 (S004) are gone: 53 in `content/` and 10 in `i18n/vi/`, and the vi files of the changed English files have the new `source_hash`. `scripts/prebuild.sh` stores the checks of the release (`phb release --stage check`), so that `phb release` does not check again.
 
 ## [0.1.6] - 2026-12-21

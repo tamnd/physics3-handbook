@@ -1,7 +1,7 @@
 ---
 title: Sóng lừng và vệt sóng sau tàu
 source: content/M2-oscillations-and-waves/10-dispersion/05-dsp-swell-wake.md
-source_hash: "b9344cab"
+source_hash: "9871daaa"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

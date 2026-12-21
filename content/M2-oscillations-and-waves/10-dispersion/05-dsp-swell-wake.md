@@ -34,6 +34,7 @@ A storm at $D = \qty{3000}{km}$ from a coast makes waves of all periods. When do
 *Estimate.* By the rule above, $v_\mathrm{g} \approx \qty{16}{m/s}$ for $\qty{20}{s}$, about $\qty{58}{km/h}$. That gives $3000/58 \approx 52$ hours, about two days.
 
 *Solution.* By @eq:dsp-swell-vg,
+<!-- phb:allow N001 the period in brackets is the argument of v_g, not a factor: T is 20 s in the first result and 14 s in the second -->
 $$ v_\mathrm{g}(\qty{20}{s}) = \frac{gT}{4\pi} = \qty{15.61}{m/s}, \qquad v_\mathrm{g}(\qty{14}{s}) = \qty{10.93}{m/s}. $$
 By @eq:dsp-swell-arrival the travel times are
 $$ t_{20} = \frac{\qty{3.0e6}{m}}{\qty{15.61}{m/s}} = \qty{1.922e5}{s} = \qty{53.4}{h}, \qquad t_{14} = \frac{\qty{3.0e6}{m}}{\qty{10.93}{m/s}} = \qty{2.745e5}{s} = \qty{76.2}{h}. $$
