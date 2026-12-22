@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.4pt" height="139.29pt" viewBox="0 0 267.4 139.29">
-<!-- figure a1-06-predict from figs/A1/a1-06-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "a1-06-predict", "source": "figs/A1/a1-06-predict.py", "function": "predict", "labels": [], "sha256": "18f7ed6d2cc930fe150080f370c2bf8ae20fcf9a76a1722b1dc0984be45b6508", "alt": "Two square photos of the same field of about forty stars, one taken in January and one in July, with north up and east left. All the stars are at the same places in the two photos except one star near the middle, which is a little to the right in July."}</metadata>
+<!-- figure a1-06-predict from figs/A1/a1-06-predict.py, function predict; fig:dst-predict -->
+<metadata id="m3-figure">{"name": "a1-06-predict", "source": "figs/A1/a1-06-predict.py", "function": "predict", "labels": ["fig:dst-predict"], "sha256": "fd2647436f1e1f8cb9ad7903aecb12eba5092cb8f9622cac77efd600b3e65b8c", "alt": "Two square photos of the same field of about forty stars, one taken in January and one in July, with north up and east left. All the stars are at the same places in the two photos except one star near the middle, which is a little to the right in July."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

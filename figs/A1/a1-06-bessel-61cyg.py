@@ -17,7 +17,7 @@ GA, GB = (float(S[n]["parallax_mas"]) / 1000 for n in ("61 Cygni A", "61 Cygni B
 EA, EB = (float(S[n]["parallax_error_mas"]) / 1000 for n in ("61 Cygni A", "61 Cygni B"))
 assert abs(GA - 0.286) < 0.001 and abs(GB - 0.286) < 0.001 and max(EA, EB) < 0.0001
 GAIA = (GA + GB) / 2
-ROWS = (("Bessel 1838, star a", 0.3690, 0.0283), ("Bessel 1838, star b", 0.2605, 0.0278),
+ROWS = (("Bessel 1838, from a", 0.3690, 0.0283), ("Bessel 1838, from b", 0.2605, 0.0278),
         ("Bessel 1838, a and b", 0.3136, 0.0202), ("Bessel 1840", 0.3483, 0.0141),
         ("Gaia DR3, 61 Cyg A", GA, EA), ("Gaia DR3, 61 Cyg B", GB, EB))
 OFF = [(p - GAIA) / e for _, p, e in ROWS[:4]]
