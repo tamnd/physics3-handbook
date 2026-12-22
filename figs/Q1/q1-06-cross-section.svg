@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.76pt" height="178.81pt" viewBox="0 0 366.76 178.81">
 <!-- figure q1-06-cross-section from figs/Q1/q1-06-cross-section.py, function cross_section; fig:rth-cross-section -->
-<metadata id="m3-figure">{"name": "q1-06-cross-section", "source": "figs/Q1/q1-06-cross-section.py", "function": "cross_section", "labels": ["fig:rth-cross-section"], "sha256": "70bd1925cf2377a2ecc84953b71f54f0405c1039ac144aa87f0ab2f4c874a4e1", "alt": "A plot of the differential cross section in barns per steradian on a logarithmic scale, from 0.1 to 100 000, against the angle theta from 0 to 180 degrees. A curve falls steeply from the top of the plot near 5.5 degrees, through about 9500 at 10 degrees, 120 at 30 degrees and 2.2 at 90 degrees, and flattens to about 0.55 at 180 degrees. Dots on the curve mark 10, 30 and 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-cross-section", "source": "figs/Q1/q1-06-cross-section.py", "function": "cross_section", "labels": ["fig:rth-cross-section"], "sha256": "41847dc095f6ad1d1993a259f9f904e6899eed45dbfb796b0b1437256143d08f", "alt": "A plot of the differential cross section in barns per steradian on a logarithmic scale, from 0.1 to 100 000, against the angle theta from 0 to 180 degrees. A curve falls steeply from the top of the plot near 5.5 degrees, through about 9500 at 10 degrees, 120 at 30 degrees and 2.2 at 90 degrees, and flattens to about 0.55 at 180 degrees. Dots on the curve mark 10, 30 and 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

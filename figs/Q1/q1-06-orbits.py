@@ -1,6 +1,6 @@
 """Q1, Chapter 6, fig:rth-orbits. Orbits of eq:rth-orbit near a fixed nucleus for one energy and seven impact
 parameters, in units of the distance of closest approach d. The dashed circle has the radius d; by eq:rth-rmin no
-orbit comes nearer than d. The moving figure orbit-impact lets the reader drag b and the energy."""
+orbit comes nearer than d. The moving figure orbit-impact lets the reader set b and the energy."""
 
 import math
 import sys

@@ -6,7 +6,7 @@ Rutherford's idea turns the scattering of an alpha particle into a problem of me
 
 ## The force and what it keeps
 
-Let a nucleus of charge $+Ze$ sit at rest at the origin. An alpha particle, or any particle of charge $+ze$ and mass $m$, comes in from far away. It has the speed $v_0$ and the kinetic energy $K = \frac{1}{2}mv_0^2$. Far from the nucleus it moves on a straight line that passes the origin at the distance $b$, the impact parameter, @fig:rth-orbit-geometry. At the distance $r$ the nucleus pushes it away with the force
+Section 2 asks for one large push, so follow a single particle past a single nucleus. Let a nucleus of charge $+Ze$ sit at rest at the origin. An alpha particle, or any particle of charge $+ze$ and mass $m$, comes in from far away. It has the speed $v_0$ and the kinetic energy $K = \frac{1}{2}mv_0^2$. Far from the nucleus it moves on a straight line that passes the origin at the distance $b$, the impact parameter, @fig:rth-orbit-geometry. At the distance $r$ the nucleus pushes it away with the force
 
 $$
 F = \frac{zZe^2}{4\pi\varepsilon_0}\,\frac{1}{r^2}.
@@ -99,7 +99,7 @@ At $180°$ this is $d$, as it must be, and at $90°$ it is $1.207d$. Does a part
 ::: example ex:rth-b90 (The impact parameter for 90°)
 An alpha particle of $\qty{7.7}{MeV}$ is turned through $90°$ by a gold nucleus. Find its impact parameter and its closest distance to the nucleus.
 
-With $\cot 45° = 1$, @eq:rth-impact gives $b = d/2 = \qty{14.77}{fm}$, half of the $\qty{29.55}{fm}$ of @ex:rth-closest. By @eq:rth-rmin, $r_\mathrm{min} = \qty{14.77}{fm} \times (1 + \sqrt{2}) = \qty{35.67}{fm}$. The impact parameter is 11 000 times smaller than the radius of the atom. An alpha particle of $\qty{5.0}{MeV}$ needs $b = \qty{22.75}{fm}$, and it comes no nearer than $\qty{54.93}{fm}$.
+With $\cot 45° = 1$, @eq:rth-impact gives $b = d/2 = \qty{14.77}{fm}$, half of the $\qty{29.55}{fm}$ of @ex:rth-closest. By @eq:rth-rmin, $r_\mathrm{min} = (d/2)(1 + \sqrt{2}) = \qty{35.67}{fm}$. The impact parameter is 11 000 times smaller than the radius of the atom. An alpha particle of $\qty{5.0}{MeV}$ needs $b = \qty{22.75}{fm}$, and it comes no nearer than $\qty{54.93}{fm}$.
 :::
 
 ## The recoil of the nucleus

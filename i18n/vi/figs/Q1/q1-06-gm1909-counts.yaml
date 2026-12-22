@@ -1,0 +1,11 @@
+# The labels of figs/Q1/q1-06-gm1909-counts.py in Vietnamese.
+'$\mathrm{counts\ per\ minute}$': '$\text{số đếm mỗi phút}$'
+'Pb': 'Pb'
+'Au': 'Au'
+'Pt': 'Pt'
+'Sn': 'Sn'
+'Ag': 'Ag'
+'Cu': 'Cu'
+'Fe': 'Fe'
+'Al': 'Al'
+'A plot of the counts per minute, from 0 to 80, against the atomic weight A, from 0 to 220. Eight dots, labelled Al, Fe, Cu, Ag, Sn, Pt, Au and Pb, rise from 3.4 at A equal to 27 to about 62 to 67 at A near 200. A curve that rises ever more steeply, labelled proportional to A to the power three halves, passes from the origin close to all the dots.': 'Đồ thị số đếm mỗi phút, từ 0 đến 80, theo nguyên tử khối A, từ 0 đến 220. Tám chấm có nhãn Al, Fe, Cu, Ag, Sn, Pt, Au và Pb đi lên từ 3,4 ở A bằng 27 tới khoảng 62 đến 67 ở A gần 200. Một đường cong ngày càng dốc, có nhãn tỉ lệ với A mũ ba phần hai, đi từ gốc toạ độ qua sát tất cả các chấm.'

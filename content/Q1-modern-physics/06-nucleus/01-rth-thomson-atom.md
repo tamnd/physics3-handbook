@@ -32,7 +32,7 @@ This chapter uses $R$ for the radius of Thomson's sphere in gold. Atoms in a sol
 
 ## The field inside the sphere
 
-A uniform ball of charge $Q$ and radius $R$ has a field that points out from its centre. By Gauss's law (@sec:gau-symmetry), its size at the distance $r$ from the centre is
+The push on the alpha particle comes from the field of the sphere, so start there. A uniform ball of charge $Q$ and radius $R$ has a field that points out from its centre. By Gauss's law (@sec:gau-symmetry), its size at the distance $r$ from the centre is
 
 $$
 E(r) = \frac{Q}{4\pi\varepsilon_0}\,\frac{r}{R^3} \quad (r \leq R), \qquad E(r) = \frac{Q}{4\pi\varepsilon_0}\,\frac{1}{r^2} \quad (r \geq R).
@@ -44,7 +44,7 @@ Inside the ball the field grows in proportion to $r$, as in @eq:gau-ball-inside,
 The field of a uniform ball of charge against the distance from its centre, @eq:rth-ball-field. The field grows linearly inside the ball and falls as $1/r^2$ outside. It is largest at the surface.
 :::
 
-The electrons have the opposite charge. In a neutral atom they cancel the field of the sphere outside it, and part of it inside. This section leaves the electrons out of the push of the sphere. That gives the largest push that the model allows, so it is fair to the model.
+In a neutral atom the electrons cancel the field of the sphere outside it, and part of it inside. This section leaves the electrons out of the push of the sphere. That gives the largest push that the model allows, so it is fair to the model.
 
 ## The push of one atom
 
@@ -54,13 +54,13 @@ $$
 F_\perp = 2e\,\frac{Ze}{4\pi\varepsilon_0}\,\frac{r}{R^3}\,\frac{b}{r} = \frac{2Ze^2}{4\pi\varepsilon_0}\,\frac{b}{R^3}.
 $$ {#eq:rth-thomson-force}
 
-The $r$ cancels, so the force across the line is the same at every point inside the sphere. The force along the line slows the particle on the way in and speeds it up again on the way out. Its effect cancels. The chord inside the sphere has the length $2\sqrt{R^2 - b^2}$, and the particle crosses it in the time $2\sqrt{R^2 - b^2}/v$. The push across the line is the force times this time. The angle is the push over the momentum $mv$, with $K = \frac{1}{2}mv^2$:
+The $r$ cancels, so the force across the line is the same at every point inside the sphere. The force along the line slows the particle on the way in and speeds it up again on the way out, so its effect cancels. The chord inside the sphere has the length $2\sqrt{R^2 - b^2}$, and the particle crosses it in the time $2\sqrt{R^2 - b^2}/v$. The push across the line is the force times this time. The angle is the push over the momentum $mv$, with $K = \frac{1}{2}mv^2$:
 
 $$
 \theta(b) = \frac{2Ze^2}{4\pi\varepsilon_0 K R}\,\frac{b}{R}\sqrt{1 - \frac{b^2}{R^2}}, \qquad b \leq R.
 $$ {#eq:rth-thomson-deflection}
 
-This holds while the angle is small, so that the path stays close to a straight line and the speed does not change. The answer shows that this is true. The factor $(b/R)\sqrt{1 - b^2/R^2}$ is zero at the centre and at the edge, and it has its largest value $\frac{1}{2}$ at $b = R/\sqrt{2}$, @fig:rth-one-atom. So no atom of the model turns an alpha particle by more than
+The result assumes a straight path at a constant speed, which holds while the angle is small, and the angle turns out tiny. The factor $(b/R)\sqrt{1 - b^2/R^2}$ is zero at the centre and at the edge, and it has its largest value $\frac{1}{2}$ at $b = R/\sqrt{2}$, @fig:rth-one-atom. So no atom of the model turns an alpha particle by more than
 
 $$
 \theta_\mathrm{max} = \frac{Ze^2}{4\pi\varepsilon_0 K R}.
@@ -120,7 +120,7 @@ $$
 P(>90°) = \mathrm{e}^{-5351} = 10^{-2324}.
 $$ {#eq:rth-thomson-90}
 
-This is not a small chance but no chance at all. A source of alpha particles sends out about $10^{11}$ particles per second for each gram of radium. Even a source that had run since the start of the universe would not give one particle beyond $90°$. Yet Geiger and Marsden had seen about one alpha particle in 20 000 come back from a gold foil of this thickness [@rutherford1911]. So the large angles cannot come from many small pushes. They must come from one large push. The next section follows this idea.
+This is not a small chance but no chance at all. A source of alpha particles sends out about $10^{11}$ particles per second for each gram of radium. Even a source that had run since the start of the universe would not give one particle beyond $90°$. Yet in the data of Geiger and Marsden, such a foil turned about one particle in 20 000 through some $90°$ [@rutherford1911]. So the large angles must come from one large push, not from many small ones. The next section follows this idea.
 
 ::: figure fig:rth-angle-tail {fig=q1-06-angle-tail width=1 alt="A plot of the base-ten logarithm of the share of alpha particles turned through more than theta, from 0 down to minus 30, against theta in degrees from 0 to 10. A curve starts at 0 on the left and falls ever faster, like a downward parabola: through about minus 2.6 at 3 degrees and minus 7.2 at 5 degrees, both marked by dots, to minus 28.7 at 10 degrees. A text at the lower left says that at 90 degrees the value is minus 2324."}
 The share of alpha particles turned through more than $\theta$ by many small pushes, @eq:rth-rayleigh, on a logarithmic scale. The width is the one that Geiger measured for gold, a most likely angle of $0.87°$. At $90°$ the share is $10^{-2324}$, far below the plot.

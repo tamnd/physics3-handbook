@@ -6,7 +6,7 @@ Section 3 links the angle to the impact parameter, but no one can aim an alpha p
 
 ## Beam, target and count
 
-A beam of $N_\mathrm{in}$ particles falls on a foil of thickness $t$ with $n$ nuclei per unit volume. Seen from the beam, the foil holds $nt$ nuclei per unit area. A particle is turned through more than $\theta$ when it passes a nucleus closer than $b(\theta)$ of @eq:rth-impact. So each nucleus offers a small disc of area $\pi b^2$ to the beam. A particle that falls into a disc is turned through more than $\theta$; a particle that misses every disc is not. The share of the foil covered by discs is $nt\pi b^2$, so
+One orbit gives one angle, but an experiment counts many particles at many impact parameters. A beam of $N_\mathrm{in}$ particles falls on a foil of thickness $t$ with $n$ nuclei per unit volume. Seen from the beam, the foil holds $nt$ nuclei per unit area. A particle is turned through more than $\theta$ when it passes a nucleus closer than $b(\theta)$ of @eq:rth-impact. So each nucleus offers a small disc of area $\pi b^2$ to the beam. A particle that falls into a disc is turned through more than $\theta$; a particle that misses every disc is not. The share of the foil covered by discs is $nt\pi b^2$, so
 
 $$
 \frac{N(>\theta)}{N_\mathrm{in}} = nt\,\sigma(>\theta), \qquad \sigma(>\theta) = \pi b(\theta)^2.
@@ -25,7 +25,7 @@ $$ {#eq:rth-sigma-beyond}
 ::: example ex:rth-fraction-90 (The share turned back by a gold foil)
 Alpha particles of $\qty{7.7}{MeV}$ fall on a gold foil $\qty{0.4}{\micro m}$ thick. What share of them is turned through more than $90°$?
 
-By @eq:rth-sigma-beyond with $\cot 45° = 1$, $\sigma(>90°) = \pi(\qty{14.77}{fm})^2 = \qty{685.7}{fm^2}$, or $\qty{6.857}{b}$. With @eq:rth-number-density, $nt = \qty{5.907e28}{m^{-3}} \times \qty{4e-7}{m} = \qty{2.363e22}{m^{-2}}$. So @eq:rth-count gives $nt\sigma = \qty{2.363e22}{m^{-2}} \times \qty{6.857e-28}{m^2} = 1.62 \times 10^{-5}$, one particle in 61 700. For alpha particles of $\qty{5.0}{MeV}$ the share is $(7.7/5.0)^2 = 2.37$ times larger, one in 26 000. Rutherford's account of the experiments of 1909 gives about one in 20 000 for a foil of this thickness [@rutherford1911]. Their alpha particles came from several sources and were slowed by the window and the foil, so their energies were lower and spread out.
+By @eq:rth-sigma-beyond with $\cot 45° = 1$, $\sigma(>90°) = \pi(d/2)^2 = \qty{685.7}{fm^2}$, or $\qty{6.857}{b}$. With @eq:rth-number-density, $nt = \qty{5.907e28}{m^{-3}} \times \qty{4e-7}{m} = \qty{2.363e22}{m^{-2}}$. So @eq:rth-count gives $nt\sigma = \qty{2.363e22}{m^{-2}} \times \qty{6.857e-28}{m^2} = 1.62 \times 10^{-5}$, one particle in 61 700. For alpha particles of $\qty{5.0}{MeV}$ the share is $(7.7/5.0)^2 = 2.37$ times larger, one in 26 000. Rutherford's account of the experiments of 1909 gives about one in 20 000 for a foil of this thickness [@rutherford1911]. Their alpha particles came from several sources and were slowed by the window and the foil, so their energies were lower and spread out.
 :::
 
 ## The ring and the cone
@@ -81,7 +81,7 @@ $$ {#eq:rth-rutherford}
 
 This is the law of **Rutherford scattering**, the scattering of charged particles by the Coulomb force with no other force. It makes three predictions that an experiment can test. The count grows as the square of the charge of the nucleus, so gold scatters $(79/13)^2 = 37$ times as much as aluminium per nucleus. It falls as the square of the energy. And it falls with the angle as $1/\sin^4(\theta/2)$, @fig:rth-cross-section. For alpha particles of $\qty{7.7}{MeV}$ on gold, $(d/4)^2 = \qty{0.5457}{b}$. The differential cross section falls from 9457 b/sr at $10°$ to 2.18 b/sr at $90°$ and 0.546 b/sr at $180°$. That is a factor of 17 000 between $10°$ and $180°$. Section 5 tests all three predictions with the counts of 1913.
 
-::: figure fig:rth-cross-section {fig=q1-06-cross-section width=1 interactive=rutherford-beam alt="A plot of the differential cross section in barns per steradian on a logarithmic scale, from 0.1 to 100 000, against the angle theta from 0 to 180 degrees. A curve falls steeply from the top of the plot near 5.5 degrees, through about 9500 at 10 degrees, 120 at 30 degrees and 2.2 at 90 degrees, and flattens to about 0.55 at 180 degrees. Dots on the curve mark 10, 30 and 90 degrees."}
+::: figure fig:rth-cross-section {fig=q1-06-cross-section width=1 interactive=rutherford-curve alt="A plot of the differential cross section in barns per steradian on a logarithmic scale, from 0.1 to 100 000, against the angle theta from 0 to 180 degrees. A curve falls steeply from the top of the plot near 5.5 degrees, through about 9500 at 10 degrees, 120 at 30 degrees and 2.2 at 90 degrees, and flattens to about 0.55 at 180 degrees. Dots on the curve mark 10, 30 and 90 degrees."}
 The Rutherford formula for alpha particles of $\qty{7.7}{MeV}$ on gold, @eq:rth-rutherford, on a logarithmic scale. Most particles are turned through small angles. The curve flattens towards $180°$, where it is $(d/4)^2 = \qty{0.546}{b/sr}$.
 :::
 

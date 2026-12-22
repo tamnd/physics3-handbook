@@ -56,6 +56,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the eccentricity of an orbit
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the eccentricity of the hyperbola'
   - latex: 'N'
     meaning: a whole number of elementary charges
     volume: E1
@@ -94,6 +97,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the number of teeth of Fizeau''s wheel'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the number of atoms crossed'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -376,6 +382,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the radius of a track'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the distance of a counter from the foil'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -555,6 +564,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the thickness of a beam'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the thickness of the foil'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -646,6 +658,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the volume that a source puts out per unit time and per unit depth'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the mass of the alpha particle'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -707,6 +722,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the order of a reflection
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the number of atoms per unit volume'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -855,6 +873,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the distance of a moon from Jupiter on the sky, in diameters of Jupiter
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'a share of the disc of the atom, $b^2/R^2$, or the inverse distance $1/r$'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -969,6 +990,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the stress'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the cross section'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1033,6 +1057,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the distance from the card to the disc'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the angular momentum about the nucleus'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1082,6 +1109,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the molar mass
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the molar mass, or the mass of the nucleus'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1277,6 +1307,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the atomic number of the target
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the charge number of the nucleus, or of Thomson''s sphere'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -1354,6 +1387,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the heat made by each kilogram of a body, as a power'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the parameter of the hyperbola, $2b^2/d$'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1876,6 +1912,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the atomic weight, or the area of a counter'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1895,6 +1934,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the angle of the recoil electron'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the polar angle around the nucleus'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -1939,6 +1981,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the take-off speed
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the speed of the particle far from the nucleus'
   - latex: 'E'
     meaning: the energy of the oscillator
     volume: M2
@@ -1985,6 +2030,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the Celsius temperature where the line of a gas meets zero pressure
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the root mean square angle after many atoms'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -2431,6 +2479,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the slope of a fitted line
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the impact parameter'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -2718,6 +2769,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the third unknown exponent'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the charge number of the particle, 2 for an alpha particle'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -4037,6 +4091,52 @@ symbols:
   - latex: 'u_L'
     macro: 'u_L'
     meaning: 'the standard uncertainty of the distance $L$'
+    volume: Q1
+  # Q1 Modern Physics, chapter 6
+  - latex: 'E(r)'
+    macro: 'E(r)'
+    meaning: 'the field of a uniform ball of charge at the distance $r$'
+    volume: Q1
+  - latex: 'F_\perp'
+    macro: 'F_\perp'
+    meaning: 'the force across the line of the particle'
+    volume: Q1
+  - latex: '\theta_\mathrm{max}'
+    macro: '\theta_\mathrm{max}'
+    meaning: 'the largest angle of turn by one Thomson atom'
+    volume: Q1
+  - latex: '\varphi_\infty'
+    macro: '\varphi_\infty'
+    meaning: 'the polar angle of an asymptote of a hyperbolic orbit'
+    volume: Q1
+  - latex: 'r_\mathrm{min}'
+    macro: 'r_\mathrm{min}'
+    meaning: 'the nearest distance of the particle to the nucleus'
+    volume: Q1
+  - latex: 'd_\mathrm{cm}'
+    macro: 'd_\mathrm{cm}'
+    meaning: 'the distance of closest approach in the centre-of-mass frame'
+    volume: Q1
+  - latex: '\theta_\mathrm{lab}'
+    macro: '\theta_\mathrm{lab}'
+    meaning: 'the angle of turn in the lab'
+    volume: Q1
+  - latex: 'N_\mathrm{in}'
+    macro: 'N_\mathrm{in}'
+    meaning: 'the number of particles in the beam'
+    volume: Q1
+  - latex: '\mathrm{d}\sigma/\mathrm{d}\Omega'
+    macro: '\mathrm{d}\sigma/\mathrm{d}\Omega'
+    meaning: 'the differential cross section'
+    concept: differential-cross-section
+    volume: Q1
+  - latex: '\Delta\Omega'
+    macro: '\Delta\Omega'
+    meaning: 'the solid angle of a counter'
+    volume: Q1
+  - latex: '\Delta N'
+    macro: '\Delta N'
+    meaning: 'the number of particles counted'
     volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'

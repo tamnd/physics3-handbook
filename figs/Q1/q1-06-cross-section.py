@@ -1,7 +1,7 @@
 """Q1, Chapter 6, fig:rth-cross-section. The Rutherford formula eq:rth-rutherford for alpha particles of 7.7 MeV on
 gold, (d/4)^2 / sin^4(theta/2) with d = 29.55 fm, on a logarithmic scale from 0.1 to 1e5 b/sr. The curve leaves the
-top of the plot near 5.5 degrees. The moving figure rutherford-beam builds a histogram of the angles of a random beam
-against this curve."""
+top of the plot near 5.5 degrees. The moving figure rutherford-curve lets the reader set the energy and the
+angle."""
 
 import math
 import sys

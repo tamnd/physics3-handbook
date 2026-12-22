@@ -53,7 +53,7 @@ An alpha particle of mass $m$ and kinetic energy $K$ is turned straight back by 
 ## The cross section
 
 ::: exercise exr:rth-hard-sphere (A hard sphere) {level=2 kind=derivation}
-A point particle bounces off a fixed hard sphere of radius $a$, and the bounce is elastic. (a) Show that it is turned through $\theta$ with $b = a\cos(\theta/2)$; compare @eq:hard-disc-angle. (b) Find $\mathrm{d}\sigma/\mathrm{d}\Omega$ with @eq:rth-dsdo-general, and the total cross section. (c) How would the counts of Geiger and Marsden against the angle look if a gold atom were a hard sphere?
+A point particle bounces off a fixed hard sphere of radius $a$, and the bounce is elastic. (a) Show that it is turned through $\theta$ with $b = a\cos(\theta/2)$; compare @eq:hard-disc-angle. (b) Find $\mathrm{d}\sigma/\mathrm{d}\Omega$ with @eq:rth-dsdo-general, and the total cross section. (c) How would the counts of Geiger and Marsden against the angle look if a gold nucleus were a hard sphere?
 :::
 
 ::: exercise exr:rth-counter (Counts per minute) {level=2 kind=computation}

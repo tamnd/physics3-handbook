@@ -111,7 +111,7 @@ With $z = 1$, @eq:rth-closest gives $d = 79 \times \qty{1.440}{MeV.fm}/\qty{5.0}
 :::
 
 ::: solution exr:rth-backscatter
-(a) On a line, an elastic collision with a body at rest gives the moving body the velocity $v' = v(m - M)/(m + M)$, as in @sec:collisions-in-1d. The kinetic energy goes with the square of the speed, so $K'/K = \left((M - m)/(M + m)\right)^2$. (b) For gold, $(196.92 - 4.0015)/(196.92 + 4.0015) = 0.96017$, whose square is 0.92192, so $K' = \qty{1.844}{MeV}$. For silicon, $23.9675/31.9705 = 0.74967$, whose square is 0.56201, so $K' = \qty{1.124}{MeV}$. The energy that comes back tells the mass of the nucleus that turned the particle.
+(a) On a line, an elastic collision with a body at rest gives the moving body the velocity $v' = v(m - M)/(m + M)$, as in @sec:collisions-in-1d. The kinetic energy goes with the square of the speed, so $K'/K = \left((M - m)/(M + m)\right)^2$. (b) For gold, $(196.92 - 4.0015)/(196.92 + 4.0015) = 0.96017$, whose square is 0.92192, so $K' = \qty{1.844}{MeV}$. For silicon, $23.9675/31.9705 = 0.74968$, whose square is 0.56201, so $K' = \qty{1.124}{MeV}$. The energy that comes back tells the mass of the nucleus that turned the particle.
 :::
 
 ::: answer exr:rth-hard-sphere

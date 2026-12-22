@@ -2,8 +2,7 @@
 Left: nine lines cross a uniform sphere and are turned by eq:rth-thomson-deflection with theta_max drawn as 4
 degrees, hundreds of times larger than for gold. Right: the same lines pass a point nucleus 0.02 below the middle
 line, on the hyperbolas of eq:rth-orbit with a distance of closest approach of 0.12 (the radius of the dashed circle
-is 1.8); the middle line turns back through 143 degrees and its two neighbours are turned through about 17 degrees.
-The moving figure thomson-vs-rutherford switches between the two atoms."""
+is 1.8); the middle line turns back through 143 degrees and its two neighbours are turned through about 17 degrees."""
 
 import math
 import sys
