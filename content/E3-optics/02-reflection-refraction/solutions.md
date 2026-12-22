@@ -229,13 +229,13 @@ Draw the line from $O$ to the point where the ray meets the outer surface, and t
 :::
 
 ::: solution exr:rfr-fibre-loss
-(a) $80 \times 0.20 + 2 \times 0.5 = 16 + 1 = \qty{17}{dB}$.
+(a) $80 \times 0.20 + 2 \times 0.5 = 16 + 1 = 17\ \mathrm{dB}$.
 
 (b) $10^{-1.7} = 0.020$, or 2.0 percent.
 
 (c) $\qty{2.0}{mW} \times 0.020 = \qty{40}{\micro W}$, forty times what the receiver needs. The link works.
 
-(d) The ratio $\qty{2.0}{mW}/\qty{1.0}{\micro W} = 2000$ allows $10\log_{10}2000 = \qty{33}{dB}$. Without the 1 dB of the connectors, 32 dB remain for the fibre, or $32/0.20 = \qty{160}{km}$.
+(d) The ratio $\qty{2.0}{mW}/\qty{1.0}{\micro W} = 2000$ allows $10\log_{10}2000 = 33\ \mathrm{dB}$. Without the 1 dB of the connectors, 32 dB remain for the fibre, or $32/0.20 = \qty{160}{km}$.
 :::
 
 ::: solution exr:rfr-lab-data

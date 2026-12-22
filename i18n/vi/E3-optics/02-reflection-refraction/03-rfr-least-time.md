@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Định luật phản xạ và định luật Snell trông như hai quy tắc riêng rẽ. Có ý tưởng nào đứng sau cả hai không? Có: ánh sáng đi từ điểm này tới điểm kia theo đường mất ít thời gian nhất. Cả hai định luật đều suy ra từ đó. Cũng ý tưởng ấy cho biết ánh sáng đi thế nào ở nơi chiết suất thay đổi dần từ chỗ này sang chỗ khác, như trong lớp không khí nóng trên mặt đường.
+Định luật phản xạ và định luật Snell trông như hai quy tắc riêng rẽ. Có ý tưởng nào đứng sau cả hai không? Có: ánh sáng đi từ điểm này tới điểm kia theo đường mất ít thời gian nhất. Cả hai định luật đều suy ra từ đó. Cũng ý tưởng ấy cho biết ánh sáng đi thế nào ở nơi chiết suất thay đổi dần từ chỗ này sang chỗ khác. Lớp không khí nóng trên mặt đường là một ví dụ.
 
 ## Phản xạ và đường đi ngắn nhất
 
@@ -25,14 +25,14 @@ Người cứu hộ cách mép nước \qty{20}{m}. Người bơi ở ngoài mé
 $$ T(x) = \frac{\sqrt{a^2 + x^2}}{v_1} + \frac{\sqrt{b^2 + (D - x)^2}}{v_2} , $$ {#eq:rfr-lifeguard}
 với $a = \qty{20}{m}$, $b = \qty{10}{m}$, $D = \qty{30}{m}$, $v_1 = \qty{6.0}{m/s}$ và $v_2 = \qty{1.5}{m/s}$. Đường thẳng gặp mép nước tại $x = 30 \times 20/30 = \qty{20}{m}$, và khi đó $T = 28{,}28/6{,}0 + 14{,}14/1{,}5 = \qty{14.14}{s}$. Thời gian ít nhất ứng với $x = \qty{27.9}{m}$ (@fig:rfr-time-curve), với $T = \qty{12.53}{s}$. Cô tiết kiệm được \qty{1.6}{s}, khoảng 11 phần trăm. Chạy tới điểm đối diện người bơi rồi bơi thẳng ra mất \qty{12.68}{s}, hơn thời gian ít nhất một chút.
 
-*Kiểm tra.* Tại điểm tốt nhất, hai đoạn đường của cô hợp với pháp tuyến của mép nước các góc $54{,}4^\circ$ trên cát và $11{,}7^\circ$ trong nước. Sin của chúng là $0{,}813$ và $0{,}203$, với tỉ số $4{,}0$, đúng bằng tỉ số hai tốc độ của cô.
+*Kiểm tra.* Tại điểm tốt nhất, xét góc giữa mỗi đoạn đường của cô và pháp tuyến của mép nước. Góc này bằng $54{,}4^\circ$ trên cát và $11{,}7^\circ$ trong nước. Sin của chúng là $0{,}813$ và $0{,}203$, với tỉ số $4{,}0$, đúng bằng tỉ số hai tốc độ của cô.
 :::
 
 ::: figure fig:rfr-lifeguard {fig=e3-02-lifeguard width=0.7}
 Người cứu hộ $L$ và người bơi $S$. Đường thẳng (nét đứt) là đường ngắn nhất. Đường nhanh nhất (nét liền) chạy xa hơn trên cát, nơi cô di chuyển nhanh, và xuống nước tại $x = \qty{27.9}{m}$. Các góc của nó so với pháp tuyến của mép nước là $\theta_1 = 54{,}4^\circ$ và $\theta_2 = 11{,}7^\circ$.
 :::
 
-Điểm tốt nhất tuân theo một quy tắc mà ta đọc được từ đường cong. Đường cong thời gian ở @fig:rfr-time-curve nằm ngang tại điểm thấp nhất, nên ở đó thay đổi nhỏ của $x$ hầu như không làm thời gian thay đổi. Vì vậy ta cho đạo hàm của @eq:rfr-lifeguard bằng không:
+Điểm tốt nhất tuân theo một quy tắc mà ta đọc được từ đường cong. Đường cong thời gian ở @fig:rfr-time-curve nằm ngang tại điểm thấp nhất. Ở đó, thay đổi nhỏ của $x$ hầu như không làm thời gian thay đổi. Vì vậy ta cho đạo hàm của @eq:rfr-lifeguard bằng không:
 $$ \frac{\mathrm{d}T}{\mathrm{d}x} = \frac{x}{v_1\sqrt{a^2 + x^2}} - \frac{D - x}{v_2\sqrt{b^2 + (D - x)^2}} = \frac{\sin\theta_1}{v_1} - \frac{\sin\theta_2}{v_2} = 0 . $$ {#eq:rfr-stationary}
 Đây là @eq:rfr-huygens, điều kiện mà Huygens tìm ra từ các mặt sóng, và với $v = c/n$ nó chính là định luật Snell. Vậy tia sáng tuân theo định luật Snell thì đi theo đường nhanh nhất. Người cứu hộ tiết kiệm được nhiều thời gian nhất cũng tuân theo định luật Snell, với $1/v$ thay cho chiết suất.
 
@@ -46,7 +46,7 @@ Fermat phát biểu ý tưởng này cho ánh sáng năm 1662. Để dùng nó, 
 $$ T = \frac{1}{c}\int n\,\mathrm{d}s = \frac{L_\mathrm{opt}}{c} . $$ {#eq:rfr-time-path}
 
 ::: definition def:rfr-least-time (Nguyên lí thời gian ngắn nhất)
-Theo **nguyên lí Fermat**, hay nguyên lí thời gian ngắn nhất, ánh sáng đi từ điểm này tới điểm kia theo đường có thời gian dừng so với các đường lân cận. Vì thời gian bằng $L_\mathrm{opt}/c$, quang lộ $L_\mathrm{opt}$ cũng dừng. Một thay đổi nhỏ của đường đi chỉ làm thời gian thay đổi một lượng bậc hai theo thay đổi đó.
+Nguyên lí thời gian ngắn nhất còn được gọi là **nguyên lí Fermat**. Theo nguyên lí này, ánh sáng đi từ điểm này tới điểm kia theo đường có thời gian dừng so với các đường lân cận. Vì thời gian bằng $L_\mathrm{opt}/c$, quang lộ $L_\mathrm{opt}$ cũng dừng. Một thay đổi nhỏ của đường đi chỉ làm thời gian thay đổi một lượng bậc hai theo thay đổi đó.
 :::
 
 Nguyên lí nói "dừng" chứ không nói "ngắn nhất" là có lí do. Trong phần lớn trường hợp, thời gian dừng là thời gian ngắn nhất, như với người cứu hộ. Nhưng với một số đường đi qua gương cong, nó lại là thời gian dài nhất. Dù thế nào, nguyên lí này cũng cho cả hai định luật của chương. Với một tốc độ, nó cho định luật phản xạ; với hai tốc độ, nó cho định luật Snell.

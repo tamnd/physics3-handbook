@@ -13,7 +13,7 @@ No force acts on light at the surface of water. Light bends because its waves ar
 :::
 
 ::: misconception mis:rfr-straw-bent (The straw in the glass is bent)
-Take the straw of @fig:rfr-opening out of the water, and it is straight. The rays from its lower part bend at the surface on their way to the eye. The eye draws them back in straight lines, so it places that part higher than it is (@fig:rfr-straw). The break moves when you move your head, and it is not there for an eye straight above the surface. A real bend in the straw would stay the same from all sides.
+Take the straw of @fig:rfr-opening out of the water, and it is straight. The rays from its lower part bend at the surface on their way to the eye. The eye draws them back in straight lines, so it places that part higher than it is (@fig:rfr-straw of @sec:rfr-snell). The break moves when you move your head, and it is not there for an eye straight above the surface. A real bend in the straw would stay the same from all sides.
 :::
 
 ::: misconception mis:rfr-shortest-path (Light takes the shortest path)

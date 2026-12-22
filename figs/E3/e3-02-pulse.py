@@ -91,7 +91,7 @@ def pulse(a, b, c):
         ray(a, p, q, width=style.VECTOR, at=0.3)
     mark(a, (0, 0), (1, 0), pts[1], r"\theta'", r=22)
     ph.dimension(a, (0, -B_CLAD), (XL, -B_CLAD), "L", offset=-0.3)
-    a.caption = "two paths in a step-index fibre"
+    a.caption = "a step-index fibre"
 
     # (b) the pulse spreads
     f = ph.Frame(b, (0, 6), (0, 1.15), box=(0.0, 0.0, 4.2, 2.4))
