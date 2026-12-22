@@ -67,7 +67,7 @@ Một máy rung cưỡng bức một vật nặng trên một lò xo ở \qty{50
 :::
 
 ::: figure fig:sod-exr-lag {fig=f3-13-exr-lag width=0.8}
-Lực của máy rung tính bằng newton (trên, màu nhạt) và vị trí của vật nặng tính bằng milimét (dưới, nét liền) của @exr:sod-lag-read theo cùng một thời gian, trên một lưới \qty{2.5}{ms}.
+Lực của máy rung tính bằng niutơn (trên, màu nhạt) và vị trí của vật nặng tính bằng milimét (dưới, nét liền) của @exr:sod-lag-read theo cùng một thời gian, trên một lưới \qty{2.5}{ms}.
 :::
 
 ::: exercise exr:sod-curve-read {level=2 kind=data}
