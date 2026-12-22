@@ -38,25 +38,25 @@ and $\phi = 17.5°$.
 :::
 
 ::: figure fig:bik-lean-speed {fig=b1-05-lean-speed width=0.8 interactive=bik-lean}
-The lean angle in a steady turn against the speed, from @eq:bik-lean, for turns of radius $\qty{5}{m}$, $\qty{10}{m}$ and $\qty{20}{m}$. The dashed line marks the largest lean on a dry road with $\mu_\mathrm{s} = 0.8$, a model value. In the moving figure you set the speed and the radius, and the lean and the forces change.
+The lean angle in a steady turn against the speed, from @eq:bik-lean, for turns of radius $\qty{5}{m}$, $\qty{10}{m}$ and $\qty{20}{m}$. The dashed line marks the largest lean on a dry road with $\mu_s = 0.8$, a model value. In the moving figure you set the speed and the radius, and the lean and the forces change.
 :::
 
 ## Friction and the largest lean
 
-The friction that holds the turn has a limit. Static friction can be at most $\mu_\mathrm{s}F_\mathrm{N}$ (@eq:static-friction), where $\mu_\mathrm{s}$ is the coefficient of static friction between the tyres and the road. With $F_\mathrm{f} = F_\mathrm{N}\tan\phi$, the turn holds only while
-$$ \tan\phi \le \mu_\mathrm{s} . $$ {#eq:bik-lean-limit}
-At a lean larger than $\arctan\mu_\mathrm{s}$ the tyres slide out and the bicycle falls. For a speed $v$, @eq:bik-lean then gives the smallest radius of a turn,
-$$ R_\mathrm{min} = \frac{v^2}{\mu_\mathrm{s}\const{g}} . $$ {#eq:bik-min-radius}
+The friction that holds the turn has a limit. Static friction can be at most $\mu_sF_\mathrm{N}$ (@eq:static-friction), where $\mu_s$ is the coefficient of static friction between the tyres and the road. With $F_\mathrm{f} = F_\mathrm{N}\tan\phi$, the turn holds only while
+$$ \tan\phi \le \mu_s . $$ {#eq:bik-lean-limit}
+At a lean larger than $\arctan\mu_s$ the tyres slide out and the bicycle falls. For a speed $v$, @eq:bik-lean then gives the smallest radius of a turn,
+$$ R_\mathrm{min} = \frac{v^2}{\mu_s\const{g}} . $$ {#eq:bik-min-radius}
 This is the flat curve of M1, @eq:flat-curve-vmax, solved for the radius. The conditions are those of @eq:bik-lean, and in addition the coefficient must be the same at both wheels. A bicycle that brakes or pedals hard in a turn uses a part of the friction along the road, and less is left for the turn.
 
 ::: example ex:bik-min-radius (The tightest turn at 20 km/h)
-A rider at $\qty{20}{km/h}$ meets a sharp bend on a dry road. Take $\mu_\mathrm{s} = 0.8$, a model value for a tyre on dry asphalt. Find the smallest radius of the turn and the lean in it. What changes on a wet road with half the coefficient?
+A rider at $\qty{20}{km/h}$ meets a sharp bend on a dry road. Take $\mu_s = 0.8$, a model value for a tyre on dry asphalt. Find the smallest radius of the turn and the lean in it. What changes on a wet road with half the coefficient?
 
-*Estimate.* $v^2 \approx 30$ and $\mu_\mathrm{s}\const{g} \approx 8$ in SI units, so $R_\mathrm{min}$ is about $\qty{4}{m}$.
+*Estimate.* $v^2 \approx 30$ and $\mu_s\const{g} \approx 8$ in SI units, so $R_\mathrm{min}$ is about $\qty{4}{m}$.
 
 *Solution.* By @eq:bik-min-radius,
 $$ R_\mathrm{min} = \frac{\qty{30.86}{m^2/s^2}}{0.8 \times \const{g}} = \qty{3.93}{m} , $$
-and by @eq:bik-lean-limit the lean is $\arctan 0.8 = 38.7°$. With $\mu_\mathrm{s} = 0.4$ the radius doubles to $\qty{7.86}{m}$, and the largest lean falls to $\arctan 0.4 = 21.8°$.
+and by @eq:bik-lean-limit the lean is $\arctan 0.8 = 38.7°$. With $\mu_s = 0.4$ the radius doubles to $\qty{7.86}{m}$, and the largest lean falls to $\arctan 0.4 = 21.8°$.
 
 *Check.* This turn has a smaller radius than the turn of $\qty{10}{m}$ of @ex:bik-lean-20, and it needs a larger lean, as it must. On a real bicycle a pedal at the bottom of its turn, or the frame, may touch the road before the tyres slide. Then the geometry of the bicycle, not friction, sets the largest lean.
 :::
