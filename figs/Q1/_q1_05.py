@@ -17,6 +17,8 @@ H = 6.62607015e-34              # J s, exact
 C = 299792458.0                 # m/s, exact
 E = 1.602176634e-19             # C, exact
 N_A = 6.02214076e23             # 1/mol, exact
+M_E = 9.1093837139e-31          # kg, the mass of the electron
+COMPTON = H / (M_E * C) * 1e12  # pm, the Compton wavelength h/(m c)
 HC = H * C / E * 1e9            # eV nm
 R_INF = 10973731.568157         # 1/m, the Rydberg constant
 NU_R = R_INF * C                # Hz, the Rydberg frequency
@@ -31,6 +33,35 @@ D_NACL = A_NACL / 2                                          # nm, the spacing o
 # The chamber angles 2 theta (degrees) of the peaks A, B and C of the Braggs (1913), rock salt, cube face
 BRAGG_PEAKS = {"A": 27.3, "B": 23.1, "C": 19.9}
 BRAGG_ORDERS = (23.1, 47.3, 73.3)           # the peak B in the orders 1, 2 and 3
+
+
+def compton(lam: float, deg: float) -> float:
+    """The wavelength (pm) of a photon of wavelength lam (pm) scattered by a free electron at rest through deg."""
+    return lam + COMPTON * (1 - math.cos(math.radians(deg)))
+
+
+def wavy(c, p, q, color: str = "accent", amp: float = 0.06, waves: float = 4.0, width: float = 0.5):
+    """A wavy arrow of light from p to q, drawn on the canvas c: a sine wave along the line, with a straight tip."""
+    dx, dy = q[0] - p[0], q[1] - p[1]
+    ln = math.hypot(dx, dy)
+    nx, ny = -dy / ln, dx / ln
+    m = 48
+    pts = [(p[0] + dx * s / m + amp * nx * math.sin(2 * math.pi * waves * s / m),
+            p[1] + dy * s / m + amp * ny * math.sin(2 * math.pi * waves * s / m)) for s in range(m + 1)]
+    c.path(pts[:-5], color=color, width=width)
+    c.arrow(pts[-6], q, color=color, width=width)
+
+
+def xaxis(c, g, ticks, name: str, unit: str, y: float | None = None, over: float = 0.25):
+    """The x axis alone of the frame g at the height y (default the bottom of its range): the arrow, the ticks with
+    their numbers, and the name of the quantity with its unit, as Frame.axes draws it."""
+    y = g.yr[0] if y is None else y
+    end = g(g.xr[1], y) + (over, 0)
+    c.path([g(g.xr[0], y), end], color="ink", width=0.5, arrow="->")
+    for t in ticks:
+        c.tick(g(t, y), (0, 1))
+        c.label(g(t, y), f"{t:g}", pos="below", size="footnotesize", gap=2.6, tick=True)
+    c.label(end, rf"{name}\;(\mathrm{{{unit}}})", pos="right", gap=3)
 
 
 def rows(name: str, file: str) -> list[dict]:
@@ -132,6 +163,7 @@ DH_SD = math.sqrt(sum((h - DH_H) ** 2 for _, _, h in DH) / (len(DH) - 1))
 DH_SLOPE = sum(v * lam for v, lam, _ in DH) / len(DH)        # kV pm, the mean of V0 lambda0
 FIT_NIST = lsq([z for _, z, _ in MK], [nist_sqrt_nu(s) for s, _, _ in MK])
 
+assert f"{COMPTON:.4f}" == "2.4263"
 assert f"{HC:.3f}" == "1239.842" and f"{RY:.4f}" == "13.6057"
 assert f"{A_NACL:.4f}" == "0.5639" and f"{D_NACL:.4f}" == "0.2819"
 assert f"{lmin(30):.2f}" == "41.33"
