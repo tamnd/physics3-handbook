@@ -1,7 +1,7 @@
 ---
 title: Hàm delta và phép biến đổi
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/04-dlt-fourier.md
-source_hash: "6227976e"
+source_hash: "727485d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ bằng $J$ tại $\omega = 0$ và có không điểm đầu tiên tại $\omega\
 :::
 
 ::: figure fig:dlt-click {fig=f4-04-click width=1}
-Phổ phẳng của xung hẹp. (a) Các cú gõ có xung lượng \qty{0.010}{N s} dạng nửa hình sin, dài \qty{1.0}{ms}, \qty{0.30}{ms} và \qty{0.10}{ms}, với các đỉnh \qty{15.7}{N}, \qty{52.4}{N} và \qty{157}{N}. (b) Độ lớn phổ $|\tilde{F}|$ của chúng tính bằng \unit{mN s} theo tần số tới \qty{5}{kHz}. Cú gõ càng ngắn thì phổ càng giữ phẳng xa ở mức \qty{10}{mN s}. Đường nét đứt đánh dấu \qty{880}{Hz}, nơi ba cú cho $0{,}443$, $0{,}936$ và $0{,}993$ của $J$.
+Phổ phẳng của xung hẹp. (a) Các cú gõ có xung lượng \qty{0.010}{N s} dạng nửa hình sin, dài \qty{1.0}{ms}, \qty{0.30}{ms} và \qty{0.10}{ms}, với các đỉnh \qty{15.7}{N}, \qty{52.4}{N} và \qty{157}{N}. (b) Độ lớn phổ $|\tilde{F}|$ của chúng tính bằng \unit{mN s} theo tần số tới \qty{5}{kHz}. Cú gõ càng ngắn thì phổ càng giữ phẳng xa ở mức \qty{10}{mN s}. Đường nét đứt đánh dấu \qty{880}{Hz}, nơi ba cú cho $0{,}443$, $0{,}936$ và $0{,}993$ của $J$. Trong hình động, thanh trượt đặt độ dài cú gõ.
 :::
 
 ## Phổ phẳng cho hàm delta
