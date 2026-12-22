@@ -87,7 +87,7 @@ title: Solutions
 
 (b) It is 1.8 standard uncertainties below the fit, $0.588 \pm 0.050$, and further below $\frac{2}{3}$. Two points give one line and no uncertainty, so the fit of all eight classes is the better value.
 
-(c) $284 \times (87/81)^{0.499} = \qty{294}{kg}$ and $284 \times (87/81)^{2/3} = \qty{298}{kg}$. The fit gives $10^{1.346} \times 87^{0.588} = \qty{306}{kg}$. The level of 294 kg is closest to the exponent of the two classes nearby, because the records grow slowly at large mass.
+(c) $284 \times (87/81)^{0.499} = \qty{294}{kg}$ and $284 \times (87/81)^{2/3} = \qty{298}{kg}$. The fitted line at 87 kg gives \qty{306}{kg}. The level of 294 kg is closest to the exponent of the two classes nearby, because the records grow slowly at large mass.
 :::
 
 ::: answer exr:scl-per-kg
@@ -97,7 +97,7 @@ title: Solutions
 ::: solution exr:scl-per-kg
 (a) $294/55 = 5.35$ and $435/109 = 3.99$.
 
-(b) $3.99/5.35 = 0.747$.
+(b) $(435/109)/(294/55) = 0.747$.
 
 (c) The total grows as $M^{2/3}$, so the total for each kilogram grows as $M^{-1/3}$: $(109/55)^{-1/3} = 0.796$. The records fall faster, in agreement with the fitted exponent of the men, which is less than $\frac{2}{3}$.
 :::

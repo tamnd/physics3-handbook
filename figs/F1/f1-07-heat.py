@@ -24,4 +24,4 @@ def heat(c):
     c.path([f(0.1, 1e-2), f(10, 1e2)], color="ink", width=1.0)
     f.mark(1, 1, color="ink", r=2.0)
     c.text(f(4.0, 4.0**3), "made in the volume", pos="above left", gap=6, color="accent")
-    c.text(f(0.4, 0.4**2), "lost through the surface", pos="above left", gap=6)
+    c.text(f(0.8, 0.8**2), "lost through the surface", pos="above left", gap=6)
