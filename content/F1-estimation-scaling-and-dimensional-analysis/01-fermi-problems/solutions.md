@@ -14,7 +14,7 @@ title: Solutions
 
 ::: answer chk:fer-first-estimate
 1. The city eats $2 \times 10^{6}$ kg in a day, which is 2000 tonnes.
-2. The new fraction is $\sqrt{\tfrac15 \times \tfrac13} = 0.258$, which is 4.47 times the old one, 0.0577. The estimate becomes $157 \times 4.47 = 701$, about 700 tuners.
+2. The new fraction is $\sqrt{\tfrac15 \times \tfrac13} = 0.258$, which is $\sqrt{20} = 4.472$ times the old one, $\sqrt{1/300} = 0.0577$. The estimate becomes $156.8 \times 4.472 = 701$, about 700 tuners.
 3. The check. The estimate has not yet been compared with data or with a second tree. @sec:fer-checking does it.
 :::
 

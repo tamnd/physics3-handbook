@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-14-co2-cycle.py in Vietnamese.
+'$\Delta\mathrm{CO_2}\;(\mu\mathrm{mol/mol})$': '$\Delta\mathrm{CO_2}\;(\mu\mathrm{mol/mol})$'
+'$\text{month}$': '$\text{tháng}$'
+'(a)~ten years folded into one': '(a)~mười năm gộp vào một năm'
+'$\text{amplitude}\;(\mu\mathrm{mol/mol})$': '$\text{biên độ}\;(\mu\mathrm{mol/mol})$'
+'(b)~the harmonics': '(b)~các hoạ âm'
+'Two panels. (a) Dots for the 120 detrended monthly values against the month of the year, in ten columns of points, one for each month. They rise from about 0 in January to a top of about 3 in May and fall to about minus 3.5 in September and October. A dashed sine, one harmonic, follows them roughly; the accent curve of two harmonics follows them closely, with a slow rise and a fast fall. (b) Four bars for the amplitudes of the harmonics 1 to 4: 2.93, 0.96, and two that are almost zero.': 'Hai ô. (a) Các chấm cho 120 giá trị hằng tháng đã bỏ xu hướng theo tháng trong năm, thành mười cột điểm, mỗi cột cho một tháng. Chúng tăng từ khoảng 0 vào tháng Một lên đỉnh khoảng 3 vào tháng Năm, rồi giảm xuống khoảng trừ 3,5 vào tháng Chín và tháng Mười. Một hàm sin nét đứt, một hoạ âm, theo chúng một cách gần đúng; đường cong màu nhấn của hai hoạ âm theo chúng sát hơn, với một sườn lên chậm và một sườn xuống nhanh. (b) Bốn cột cho biên độ của các hoạ âm 1 đến 4: 2,93, 0,96, và hai cột gần bằng không.'

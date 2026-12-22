@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-12-rc-switch.py in Vietnamese.
+'on': 'bật'
+'off': 'tắt'
+'A graph against the time from 0 to 9 seconds. A dashed line steps between 9 volts and zero: it is at 9 volts from 0 to 3 seconds, at zero from 3 to 5, at 9 again from 5 to 6 and at zero after 6. A smooth curve, the voltage of the capacitor, rises toward 9 volts, reaching about 8.6 at 3 seconds, then falls toward zero, to about 1.2 at 5 seconds, rises to about 6.1 at 6 seconds, and falls again. It bends at each switch but never jumps.': 'Đồ thị theo thời gian từ 0 đến 9 giây. Một đường nét đứt nhảy bậc giữa 9 vôn và không: nó ở 9 vôn từ 0 đến 3 giây, ở không từ 3 đến 5, lại ở 9 từ 5 đến 6 và ở không sau 6. Một đường cong trơn, hiệu điện thế của tụ điện, tăng về phía 9 vôn, đạt khoảng 8,6 tại 3 giây, rồi giảm về không, xuống khoảng 1,2 tại 5 giây, tăng tới khoảng 6,1 tại 6 giây, và lại giảm. Nó gãy khúc tại mỗi lần chuyển mạch nhưng không bao giờ nhảy.'

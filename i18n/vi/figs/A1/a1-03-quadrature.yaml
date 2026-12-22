@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-03-quadrature.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'opposition': 'xung đối'
+'$1\ \mathrm{au}$': '$1\ \mathrm{au}$'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'106 days later': '106 ngày sau'
+'A drawing from above, to scale, of the Sun at the centre with the circular orbits of the Earth, radius 1 au, and of Mars, radius a. At the top, the Earth and Mars are in a line with the Sun: this is opposition. Arrows along the orbits, marked 106 days later, lead anticlockwise to a second place of each. There the Earth has moved further than Mars, and the angle at the Earth between the Sun and Mars is a right angle: this is eastern quadrature. The angle at the Sun between the Earth and Mars is theta, with cos theta equal to 1 au divided by a.': 'Hình vẽ nhìn từ trên xuống, theo tỉ lệ, với Mặt Trời ở tâm cùng các quỹ đạo tròn của Trái Đất, bán kính 1 au, và của Sao Hỏa, bán kính a. Ở trên cùng, Trái Đất và Sao Hỏa thẳng hàng với Mặt Trời: đây là xung đối. Các mũi tên dọc theo quỹ đạo, ghi 106 ngày sau, dẫn ngược chiều kim đồng hồ đến vị trí thứ hai của mỗi hành tinh. Ở đó Trái Đất đã đi xa hơn Sao Hỏa, và góc tại Trái Đất giữa Mặt Trời và Sao Hỏa là góc vuông: đây là vuông góc phía đông. Góc tại Mặt Trời giữa Trái Đất và Sao Hỏa là theta, với cos theta bằng 1 au chia cho a.'

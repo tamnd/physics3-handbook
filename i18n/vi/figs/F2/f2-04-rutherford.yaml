@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-04-rutherford.py in Vietnamese.
+'(a)~intervals with k particles': '(a)~số khoảng có k hạt'
+'(b)~difference in standard deviations': '(b)~hiệu tính bằng độ lệch chuẩn'
+'Two panels. (a) Bars of the number of intervals against the count k from 0 to 14, rising to about 530 at k = 3 and 4 and falling to near zero by k = 11, with a dot on or near the top of each bar. (b) Points of the difference in standard deviations against k from 0 to 11, inside a shaded band from -2 to 2, except the point at k = 8, near -2.8, below the band.': 'Hai hình. (a) Các cột của số khoảng theo số đếm k từ 0 đến 14, tăng tới khoảng 530 tại k = 3 và 4 và giảm tới gần 0 ở k = 11, với một chấm trên hoặc gần đỉnh mỗi cột. (b) Các điểm của hiệu tính bằng độ lệch chuẩn theo k từ 0 đến 11, nằm trong một dải tô đậm từ -2 đến 2, trừ điểm tại k = 8, gần -2,8, nằm dưới dải.'

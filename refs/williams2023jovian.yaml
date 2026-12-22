@@ -1,0 +1,10 @@
+key: williams2023jovian
+type: web
+authors: [David R. Williams]
+title: Jovian Satellite Fact Sheet
+publisher: NASA Goddard Space Flight Center, NASA Space Science Data Coordinated Archive
+year: 2023
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/joviansatfact.html
+accessed: 2026-12-22
+open: true
+note: The bulk and orbital data of the moons of Jupiter, updated 6 December 2023. F1 takes from it the masses, the mean radii, the densities and the orbits of Io, Europa, Ganymede and Callisto (data/F1/nasa-planets).

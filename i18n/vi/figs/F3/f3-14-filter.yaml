@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-14-filter.py in Vietnamese.
+'$\text{filtered}$': '$\text{đã lọc}$'
+'(a)~near the jump': '(a)~gần bước nhảy'
+'$\text{factor}$': '$\text{hệ số}$'
+'(b)~the factors': '(b)~các hệ số'
+'Two panels. (a) The square wave near its jump at t = 0, from minus a quarter to a quarter of a period. The plain sum up to the 19th harmonic, a dashed curve, overshoots to 1.18 and ripples. The filtered sum, in the accent colour, rises a little more slowly through the jump and reaches only 1.02, with almost no ripple. (b) The factors for the odd harmonics 1 to 19: grey dots at 1 for the plain sum, and accent dots that fall from 1 at n = 1 to 0.05 at n = 19.': 'Hai ô. (a) Sóng vuông gần bước nhảy của nó tại t = 0, từ trừ một phần tư đến một phần tư chu kì. Tổng thường tới hoạ âm thứ 19, một đường cong nét đứt, vọt lên tới 1,18 và gợn. Tổng đã lọc, bằng màu nhấn, đi lên qua bước nhảy chậm hơn một chút và chỉ đạt 1,02, gần như không gợn. (b) Các hệ số cho các hoạ âm lẻ 1 đến 19: các chấm xám tại 1 cho tổng thường, và các chấm màu nhấn giảm từ 1 tại n = 1 xuống 0,05 tại n = 19.'

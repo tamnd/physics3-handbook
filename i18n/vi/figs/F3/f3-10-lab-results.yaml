@@ -1,0 +1,11 @@
+# The labels of figs/F3/f3-10-lab-results.py in Vietnamese.
+'simulated': 'số đọc'
+'readings': 'mô phỏng'
+'(a)~read against computed': '(a)~số đọc theo giá trị tính'
+'(b)~the difference': '(b)~độ chênh lệch'
+'marked values': 'giá trị ghi'
+'measured values': 'giá trị đo'
+'$I_\text{system}\;(\mathrm{mA})$': '$I_\text{hệ}\;(\mathrm{mA})$'
+'$I_\text{read}\;(\mathrm{mA})$': '$I_\text{đọc}\;(\mathrm{mA})$'
+'$\text{difference}\;(\text{percent})$': '$\text{chênh lệch}\;(\text{phần trăm})$'
+'Simulated readings, two graphs. (a) The current as read, in milliamperes from 0 to 4, against the current of the system, on the same scale. Eight dots in the accent colour, one for each resistor, lie on the dashed line y equals x; the lowest is R8 at 0.22 milliamperes. (b) The difference between the reading and the computed current, in percent, from minus 4 to 11, for the resistors R1 to R8. The accent dots of the system with the measured resistances all lie a little below zero, between minus 0.5 and minus 0.2. The hollow dots of the model with the marked resistances spread from minus 2.5 to 1.7, and the dot of R8 is far above at 10.4.': 'Số đọc mô phỏng, hai đồ thị. (a) Dòng điện như được đọc, tính bằng miliampe từ 0 đến 4, theo dòng điện của hệ, trên cùng một thang. Tám chấm màu nhấn, mỗi chấm cho một điện trở, nằm trên đường nét đứt y bằng x; chấm thấp nhất là R8 ở 0,22 miliampe. (b) Độ chênh lệch giữa số đọc và dòng điện tính được, tính bằng phần trăm, từ trừ 4 đến 11, cho các điện trở R1 đến R8. Các chấm màu nhấn của hệ với các điện trở đo được đều nằm hơi thấp hơn không, giữa trừ 0,5 và trừ 0,2. Các chấm rỗng của mô hình với các giá trị ghi trải từ trừ 2,5 đến 1,7, và chấm của R8 nằm cao hẳn lên ở 10,4.'

@@ -1,0 +1,3 @@
+# The labels of figs/F3/f3-12-predict.py in Vietnamese.
+'room': 'phòng'
+'A graph of the temperature of the coffee against the time from 0 to 30 minutes. Two dots mark 80 degrees at the start and 60 degrees at 10 minutes. A dashed straight line through the two dots goes on down to 40 degrees at 20 minutes. A dotted vertical line at 20 minutes carries a question mark. A dashed level at 20 degrees is the room.': 'Đồ thị của nhiệt độ của cà phê theo thời gian từ 0 đến 30 phút. Hai chấm đánh dấu 80 độ lúc đầu và 60 độ tại 10 phút. Một đường thẳng nét đứt qua hai chấm đi tiếp xuống 40 độ tại 20 phút. Một đường thẳng đứng chấm tại 20 phút mang một dấu hỏi. Một mức nét đứt ở 20 độ là căn phòng.'
