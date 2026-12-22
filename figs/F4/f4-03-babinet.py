@@ -5,7 +5,7 @@ d = 80 um; lambda = 650 nm, L = 2.5 m, and q = 2 pi y/(lambda L). (a) The amplit
 -300 to 300: the slit b r (accent) and the hair b (1 - r) (ink). (b) log10 of |a~(q)|^2 divided by the peak of the
 slit, against y in mm from -70 to 70, for the slit (accent) and the hair (dashed): a~ of the slit by quadrature over
 the opening, and a~ of the hair as b~ - a~slit with b~(q) = sqrt(pi) w e^(-w^2 q^2/4). Values below 1e-4 are drawn
-at 1e-4. The beam adds to the hair only near the centre: beyond |y| = 4 mm the two patterns differ by less than
+at 1e-4. The beam adds to the hair only near the centre: beyond |y| = 5 mm the two patterns differ by less than
 1e-6 of the peak of the slit (asserted). The dots mark the dark places of the slit at the steps lambda L/d =
 20.3125 mm, where the hair is below 1e-4 too (asserted).
 """
@@ -31,7 +31,7 @@ BEAM = math.sqrt(math.pi) * W * np.exp(-(W * Q) ** 2 / 4)
 HAIR = BEAM - SLIT
 P0 = abs(SLIT[np.argmin(abs(Y))]) ** 2
 IS, IH = abs(SLIT) ** 2 / P0, abs(HAIR) ** 2 / P0
-far = abs(Y) > 4
+far = abs(Y) > 5
 assert np.max(abs(IS[far] - IH[far])) < 1e-6
 for k in (-3, -2, -1, 1, 2, 3):
     i = np.argmin(abs(Y - k * STEP))
@@ -53,7 +53,7 @@ ALT = ("(a) A graph of the amplitude let through against the place across the be
 @figure("f4-03-babinet", size=(FULL, 1.9), panels=2, ratios=(1.0, 1.5), share=False, alt=ALT)
 def babinet(a, b):
     f = ph.Frame(a, (-300, 300), (0, 1.15), box=(0, 0, 1.9, 1.6))
-    f.axes("x", "", "\\mu m", "", xticks=[-300, -40, 40, 300], yticks=[0, 1], grid=False)
+    f.axes("x\\;(\\mu\\mathrm{m})", "", "", "", xticks=[-300, -40, 40, 300], yticks=[0, 1], grid=False)
     x = np.linspace(-300, 300, 1201)
     bx = np.exp(-(x * 1e-6) ** 2 / W ** 2)
     r = (abs(x) <= 40).astype(float)

@@ -50,5 +50,5 @@ def panel(c, xs, cap):
 
 @figure("f4-03-sample-copies", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def sample_copies(a, b):
-    panel(a, 2 * math.pi, "T_\\mathrm{s} = \\sigma")
-    panel(b, math.pi, "T_\\mathrm{s} = 2\\sigma")
+    panel(a, 2 * math.pi, "$T_\\mathrm{s} = \\sigma$")
+    panel(b, math.pi, "$T_\\mathrm{s} = 2\\sigma$")
