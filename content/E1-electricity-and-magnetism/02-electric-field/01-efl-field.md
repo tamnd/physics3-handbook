@@ -74,7 +74,7 @@ Top: at the midpoint of $+\qty{5.0}{nC}$ and $-\qty{5.0}{nC}$, both fields point
 
 ## How strong are fields?
 
-@fig:efl-field-ladder places some fields on one scale. The field \qty{1}{m} from a charge of \qty{1}{nC} is \qty{9.0}{N/C}. On a [fair day]{.idx key="fair-weather field"} the air near the ground has a field of about \qty{100}{N/C}, which points down [@feynman1964, Chapter 9]. The field of the proton at the electron of a hydrogen atom is $\qty{5e11}{N/C}$, and at the surface of a uranium nucleus the field is about $\qty{2e21}{N/C}$. Fields span more than twenty powers of ten.
+@fig:efl-field-ladder places some fields on one scale. The field \qty{1}{m} from a charge of \qty{1}{nC} is \qty{9.0}{N/C}. On a [fair day]{.idx key="fair-weather field"} the air near the ground has a field of about \qty{100}{N/C}, which points down [@feynman1964, Chapter 9]. This value is not fixed: over the oceans the mean field changes with the hour and the season, from about \qty{100}{N/C} to \qty{150}{N/C} [@harrison2013]. The field of the proton at the electron of a hydrogen atom is $\qty{5e11}{N/C}$, and at the surface of a uranium nucleus the field is about $\qty{2e21}{N/C}$. Fields span more than twenty powers of ten.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
 Electric fields on a scale of powers of ten. The field \qty{1}{m} from \qty{1}{nC}, the field of the proton in a hydrogen atom and the field at the surface of a uranium nucleus are computed with @eq:efl-point. The fair-weather field and the field at which air breaks down are measured values.
@@ -85,7 +85,7 @@ One value on the scale limits the fields that you can make in air. Air is a good
 ::: estimate est:efl-spark (How much charge makes a spark?)
 On a dry day you walk across a carpet and touch a metal door handle. A spark jumps from your knuckle when it is a few millimetres from the handle. As a crude model, treat the knuckle as a sphere of radius $R = \qty{1}{cm}$ with a charge $Q$ on it. Chapter 3 shows that outside a charged sphere the field is the field of a point charge at its centre, so at the surface $E = kQ/R^2$. The air breaks down when $E$ reaches $\qty{3e6}{N/C}$, at the charge
 $$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{8.99 \times 10^9}\ \mathrm{C} \approx \qty{3e-8}{C} , $$
-about \qty{30}{nC}, or $2 \times 10^{11}$ extra electrons. For the same charge, the field at the surface grows as $1/R^2$: a sharp point of radius \qty{1}{mm} needs only one hundredth of this charge. The handle makes the field in the small gap even stronger, because it pulls charges of the other sign to its near side. This is why the spark jumps from the point of a knuckle when it comes near the handle, and why lightning rods are pointed. Chapter 4 completes the estimate with the voltage of your body.
+about \qty{30}{nC}, or $2 \times 10^{11}$ extra electrons. For the same charge, the field at the surface grows as $1/R^2$: a sharp point of radius \qty{1}{mm} needs only one hundredth of this charge. The handle makes the field in the small gap even stronger, because it pulls charges of the other sign to its near side. This is why the spark jumps from the point of a knuckle when it comes near the handle. The field is strong at the tip of a pointed lightning rod too, and Chapter 5 returns to it. Chapter 4 completes the estimate with the voltage of your body.
 :::
 
 ## A field carries the news
