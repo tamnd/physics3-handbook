@@ -1,7 +1,7 @@
 ---
 title: Chuỗi Fourier
 source: content/M2-oscillations-and-waves/08-standing-waves/04-stw-fourier-series.md
-source_hash: "c27118cd"
+source_hash: "7bb44d55"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Mỗi số hạng bằng không tại $x = 0$ và tại $x = L$, nên tổng nà
 
 ## Tính trực giao {#sec:stw-orthogonality}
 
-Các hệ số đến từ một tính chất của các dạng mode. Tích phân của tích hai dạng mode khác nhau dọc theo dây bằng không.
+Chuỗi trộn tất cả các hệ số vào một tổng, còn ta muốn tìm từng hệ số một. Một tính chất của các dạng mode giúp ta tách chúng ra. Tích phân của tích hai dạng mode khác nhau dọc theo dây bằng không.
 
 ::: derivation der:stw-orthogonality (Các dạng mode trực giao với nhau)
 Lấy hai số nguyên $n \ge 1$ và $n' \ge 1$. Công thức $\sin\alpha\,\sin\beta = \tfrac12\left[\cos(\alpha - \beta) - \cos(\alpha + \beta)\right]$ cho
@@ -33,7 +33,7 @@ Với một số nguyên $j \ne 0$, tích phân của $\cos(j\pi x/L)$ từ $0$ 
 $$ \int_0^L \sin\frac{n\pi x}{L}\,\sin\frac{n'\pi x}{L}\,\mathrm{d}x = \begin{cases} L/2 & n = n' , \\ 0 & n \ne n' . \end{cases} $$ {#eq:stw-orthogonality}
 :::
 
-Các hàm mà tích của chúng có tích phân bằng không được gọi là trực giao. Từ này đến từ vectơ. Hai vectơ vuông góc có tích vô hướng bằng không, và tích phân của một tích đóng vai trò tích vô hướng cho các hàm (math3:A1). @fig:stw-orthogonality vẽ hai trường hợp: tích của hai mode khác nhau dương ở một số chỗ và âm ở những chỗ khác, và các diện tích triệt tiêu nhau đúng hoàn toàn. Tích của một mode với chính nó không bao giờ âm, và diện tích của nó bằng một nửa chiều dài dây nhân với một.
+Các hàm mà tích của chúng có tích phân bằng không được gọi là trực giao. Từ này được mượn từ vectơ. Hai vectơ vuông góc có tích vô hướng bằng không, và tích phân của một tích đóng vai trò tích vô hướng cho các hàm (math3:A1). @fig:stw-orthogonality vẽ hai trường hợp: tích của hai mode khác nhau dương ở một số chỗ và âm ở những chỗ khác, và các diện tích triệt tiêu nhau đúng hoàn toàn. Tích của một mode với chính nó không bao giờ âm, và diện tích của nó bằng một nửa chiều dài dây nhân với một.
 
 ::: figure fig:stw-orthogonality {fig=m2-08-orthogonality width=1}
 (a) Các mode 1 và 2 của một sợi dây (đường mảnh) và tích của chúng (đường đậm), với diện tích dưới đường tích được tô màu: phần nằm trên và phần nằm dưới trục bằng nhau. (b) Mode 2 và bình phương của nó, có diện tích bằng $L/2$. Hãy so sánh các diện tích tô màu ở trên và ở dưới trục trong mỗi hình.
@@ -43,7 +43,7 @@ Các hàm mà tích của chúng có tích phân bằng không được gọi l�
 
 Bây giờ nhân cả hai vế của @eq:stw-sine-series với $\sin(n'\pi x/L)$ rồi lấy tích phân từ $0$ đến $L$. Ở vế phải, mỗi số hạng của tổng cho một tích phân dạng @eq:stw-orthogonality. Tất cả chúng đều bằng không, trừ số hạng $n = n'$, cho $b_{n'} L/2$. Vậy hệ số của mode $n$ là
 $$ b_n = \frac{2}{L}\int_0^L y_0(x)\sin\frac{n\pi x}{L}\,\mathrm{d}x . $$ {#eq:stw-coefficients}
-Tích phân này đo xem hình dạng giống mode $n$ đến mức nào. Đây cũng chính là bước tìm thành phần của một vectơ theo một trục: lấy tích vô hướng với vectơ đơn vị của trục đó. Mỗi hệ số đến từ tích phân riêng của nó, nên việc thêm số hạng về sau không làm thay đổi các hệ số đã tìm được.
+Tích phân này đo xem hình dạng giống mode $n$ đến mức nào. Đây cũng chính là bước tìm thành phần của một vectơ theo một trục: lấy tích vô hướng với vectơ đơn vị của trục đó. Mỗi hệ số được tính bằng tích phân riêng của nó, nên việc thêm số hạng về sau không làm thay đổi các hệ số đã tìm được.
 
 ::: derivation der:stw-pluck-coefficients (Các hệ số của một dây được gảy)
 Một sợi dây bị kéo lệch tại $x = d$ tới độ cao $h$ và được giữ đứng yên. Hình dạng của nó là hai đoạn thẳng:
@@ -61,7 +61,7 @@ Có hai điều nổi bật trong @eq:stw-pluck-coefficients. Các hệ số gi�
 ::: example ex:stw-pluck-middle (Gảy ở chính giữa)
 Một sợi dây được gảy ở chính giữa, $d = L/2$, với độ cao $h = \qty{5.0}{mm}$. Khi đó $d(L - d) = L^2/4$ và @eq:stw-pluck-coefficients trở thành $b_n = (8h/(n^2\pi^2))\sin(n\pi/2)$. Hàm sin lần lượt bằng $1, 0, -1, 0, 1, \dots$, nên các mode chẵn không có mặt. Ước lượng trước: $8/\pi^2$ vào khoảng $0{,}8$, nên âm cơ bản có biên độ khoảng $\qty{4}{mm}$. Tính chi tiết,
 $$ b_1 = \frac{8h}{\pi^2} = \qty{4.05}{mm}, \qquad b_3 = -\frac{8h}{9\pi^2} = \qty{-0.450}{mm}, \qquad b_5 = \frac{8h}{25\pi^2} = \qty{0.162}{mm} . $$
-Tại chính giữa dây, $\sin(n\pi/2)$ bằng $1$, $-1$, $1$ với ba mode này, nên ba số hạng cộng lại thành $\qty{4.05}{mm} + \qty{0.450}{mm} + \qty{0.162}{mm} = \qty{4.66}{mm}$, đã bằng 93 phần trăm độ cao. Phần 7 phần trăm còn lại đến dần dần, từ rất nhiều số hạng nhỏ của các mode cao hơn.
+Tại chính giữa dây, $\sin(n\pi/2)$ bằng $1$, $-1$, $1$ với ba mode này, nên ba số hạng cộng lại thành $\qty{4.05}{mm} + \qty{0.450}{mm} + \qty{0.162}{mm} = \qty{4.66}{mm}$, đã bằng 93 phần trăm độ cao. Phần 7 phần trăm còn lại được bù dần bởi rất nhiều số hạng nhỏ của các mode cao hơn.
 :::
 
 @fig:stw-pluck-terms dựng hình tam giác từ các mode của nó, và @fig:stw-pluck-partial vẽ các tổng riêng cho một lần gảy tại một phần năm chiều dài. Ở xa góc gãy, tổng đã gần với hình dạng chỉ sau vài số hạng. Tại góc gãy, cần nhiều số hạng hơn hẳn, vì một góc gãy cần các sóng ngắn.
@@ -90,7 +90,7 @@ Các tổng riêng $S_N$ của chuỗi của hằng số $h$ trên $[0, L]$, v�
 Phần $0 \le x \le 0{,}15L$ của dây gần bước nhảy tại $x = 0$, với $N = 9$, $27$ và $81$. Đường chấm chấm ở mức $1{,}179h$. Hãy so sánh độ cao của ba đỉnh đầu tiên và khoảng cách của chúng tới bước nhảy.
 :::
 
-Chỗ vọt lố không có nghĩa là chuỗi thất bại. Tại mỗi điểm cố định $x$ bên trong dây, $S_N(x)$ tiến tới $h$ khi $N$ tăng: đỉnh dịch qua điểm đó về phía bước nhảy. Nhưng sai số lớn nhất trên toàn khoảng không tiến tới không. Một tổng các hàm sin trơn có thể tiến gần một bước nhảy bao nhiêu tuỳ ý tại từng điểm, nhưng không thể tại mọi điểm cùng một lúc.
+Chỗ vọt lố không có nghĩa là chuỗi sai. Tại mỗi điểm cố định $x$ bên trong dây, $S_N(x)$ tiến tới $h$ khi $N$ tăng: đỉnh dịch qua điểm đó về phía bước nhảy. Nhưng sai số lớn nhất trên toàn khoảng không tiến tới không. Một tổng các hàm sin trơn có thể tiến gần một bước nhảy bao nhiêu tùy ý tại từng điểm, nhưng không thể tại mọi điểm cùng một lúc.
 
 ## Khi nào chuỗi hội tụ {#sec:stw-convergence}
 
@@ -111,14 +111,14 @@ Mọi hình dạng mà một sợi dây thật có thể có đều liên tục 
 :::
 
 ::: simulation sim:stw-series (Tổng riêng và chỗ vọt lố) {sim=series}
-Chương trình `sims/M2/series` cộng chuỗi sin của sóng vuông và của lần gảy trên một dây dài 1 có hai đầu cố định, rồi so sánh các tổng riêng với các hình dạng. Với sóng vuông, đỉnh đầu tiên của tổng đến hoạ âm $n$ nằm tại $x = 1/(n + 1)$. Chỗ vọt lố bằng $0{,}137$ bước nhảy khi $n = 1$, $0{,}0912$ khi $n = 9$ và $0{,}0895$ khi $n = 199$ và $n = 999$. Giới hạn là $(2\,\mathrm{Si}(\pi)/\pi - 1)/2 = 0{,}0895$, trong đó $\mathrm{Si}(\pi) = 1{,}8519$ là tích phân sin. Sai số căn quân phương trên cả dây vẫn giảm: nó bằng $0{,}0450$ khi $n = 199$ và $0{,}0201$ khi $n = 999$, giảm $2{,}24 = \sqrt{999/199}$ lần. Vậy chuỗi hội tụ theo trung bình, như $n^{-1/2}$, nhưng không hội tụ đều gần bước nhảy. Trên $0{,}1 \le x \le 0{,}9$, xa các bước nhảy, sai số lớn nhất giảm gần như $1/n$, từ $0{,}0989$ khi $n = 20$ xuống $0{,}00206$ khi $n = 1000$. Với lần gảy tại $x = 0{,}2$, sai số lớn nhất nằm ở góc nhọn, bằng $0{,}0316$ khi $n = 20$ và $0{,}000633$ khi $n = 1000$. Với $10^6$ hoạ âm, @eq:stw-parseval cho $1{,}999999189$ với sóng vuông, so với giá trị đúng $2$, và phần đuôi còn thiếu vào khoảng $8/(\pi^2 n) = 8{,}1 \times 10^{-7}$. Hãy đổi các hoạ âm của các tổng bằng cờ `-square` và điểm gảy bằng `-p`.
+Chương trình `sims/M2/series` cộng chuỗi sin của sóng vuông và của lần gảy trên một dây dài 1 có hai đầu cố định, rồi so sánh các tổng riêng với các hình dạng. Với sóng vuông, đỉnh đầu tiên của tổng đến họa âm $n$ nằm tại $x = 1/(n + 1)$. Chỗ vọt lố bằng $0{,}137$ bước nhảy khi $n = 1$, $0{,}0912$ khi $n = 9$ và $0{,}0895$ khi $n = 199$ và $n = 999$. Giới hạn là $(2\,\mathrm{Si}(\pi)/\pi - 1)/2 = 0{,}0895$, trong đó $\mathrm{Si}(\pi) = 1{,}8519$ là tích phân sin. Sai số căn quân phương trên cả dây vẫn giảm: nó bằng $0{,}0450$ khi $n = 199$ và $0{,}0201$ khi $n = 999$, giảm $2{,}24 = \sqrt{999/199}$ lần. Vậy chuỗi hội tụ theo trung bình, như $n^{-1/2}$, nhưng không hội tụ đều gần bước nhảy. Trên $0{,}1 \le x \le 0{,}9$, xa các bước nhảy, sai số lớn nhất giảm gần như $1/n$, từ $0{,}0989$ khi $n = 20$ xuống $0{,}00206$ khi $n = 1000$. Với lần gảy tại $x = 0{,}2$, sai số lớn nhất nằm ở góc nhọn, bằng $0{,}0316$ khi $n = 20$ và $0{,}000633$ khi $n = 1000$. Với $10^6$ họa âm, @eq:stw-parseval cho $1{,}999999189$ với sóng vuông, so với giá trị đúng $2$, và phần đuôi còn thiếu vào khoảng $8/(\pi^2 n) = 8{,}1 \times 10^{-7}$. Hãy đổi các họa âm của các tổng bằng cờ `-square` và điểm gảy bằng `-p`.
 :::
 
 ## Đẳng thức Parseval {#sec:stw-parseval}
 
 Bình phương chuỗi rồi lấy tích phân dọc theo dây. Theo @eq:stw-orthogonality, mỗi tích của hai mode khác nhau cho không, và mỗi bình phương cho $L/2$. Vậy
 $$ \frac{2}{L}\int_0^L y_0(x)^2\,\mathrm{d}x = \sum_{n=1}^{\infty} b_n^2 . $$ {#eq:stw-parseval}
-Đây là đẳng thức Parseval. Trung bình bình phương của hình dạng được chia cho các mode, không có số hạng chéo nào. Với sóng vuông, vế trái là $2h^2$, và với @eq:stw-square-coefficients vế phải là $(16h^2/\pi^2)(1 + 1/9 + 1/25 + \dots)$. Như vậy đẳng thức cho ta tổng $1 + 1/3^2 + 1/5^2 + \dots = \pi^2/8$ như một món quà miễn phí. @sec:stw-timbre dùng @eq:stw-parseval để chia năng lượng của một sợi dây cho các mode của nó.
+Đây là đẳng thức Parseval. Trung bình bình phương của hình dạng được chia cho các mode, không có số hạng chéo nào. Với sóng vuông, vế trái là $2h^2$, và với @eq:stw-square-coefficients vế phải là $(16h^2/\pi^2)(1 + 1/9 + 1/25 + \dots)$. Như vậy đẳng thức còn cho ta tổng $1 + 1/3^2 + 1/5^2 + \dots = \pi^2/8$. @sec:stw-timbre dùng @eq:stw-parseval để chia năng lượng của một sợi dây cho các mode của nó.
 
 ::: check chk:stw-fourier-series
 1. Tìm các hệ số Fourier của $y_0(x) = \qty{2.0}{mm}\,\sin(3\pi x/L) + \qty{0.5}{mm}\,\sin(7\pi x/L)$ trên $[0, L]$ mà không cần tính tích phân.
