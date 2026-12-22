@@ -3517,6 +3517,51 @@
   dim: L
   unit: m
   home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{sid}
+  name: sidereal period of a planet
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: T_\mathrm{syn}
+  name: synodic period of a planet
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: T_\mathrm{yr}
+  name: length of the year
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: a
+  name: radius or semi-major axis of the orbit of a planet
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: a_\oplus
+  name: radius of the orbit of the Earth
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \varepsilon_\mathrm{max}
+  name: greatest elongation of an inner planet
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: \theta
+  name: angle at the Sun between the Earth and an outer planet
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: \Delta t
+  name: time from opposition to quadrature
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: \Delta\lambda
+  name: difference of the ecliptic longitudes of a planet and the Sun
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
 - symbol: I
   name: electric current
   dim: I
