@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cực
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/02-mul-polar.md
-source_hash: "0da8cea3"
+source_hash: "16d5d8dc"
 translator: agent
 reviewed_by: ""
 ---

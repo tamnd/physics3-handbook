@@ -7,8 +7,8 @@ A stone dropped from a bridge falls faster and faster, but a raindrop, a coffee 
 ## Two laws of drag
 
 A body of mass $m$ falls at the speed $v$ through still air. It feels its weight $mg$ down and the drag $F(v)$ up (@fig:fod-filter), so $m\,\mathrm{d}v/\mathrm{d}t = mg - F(v)$. Two forms of $F$ cover most cases. A small body that moves slowly through a sticky fluid, such as a droplet of fog, feels a drag in proportion to the speed, $F = bv$. For a sphere of radius $r$ in a fluid of viscosity $\eta$, Stokes' law gives $b = 6\pi\eta r$. A larger or faster body must push the air aside, and its drag grows as the square of the speed:
-$$ F = cv^2 , \qquad c = \tfrac12 C_\mathrm{d}\,\rho_\mathrm{air}A , $$
-with the area $A$ that the body shows to the flow, the density of the air $\rho_\mathrm{air}$, and a drag coefficient $C_\mathrm{d}$ near 1 for a blunt body. The Reynolds number $\rho_\mathrm{air}vd/\eta$ of a body of size $d$ decides between the two. The linear law holds when it is well below 1, and the square law for values from about $10^3$ to $10^5$. A coffee filter of \qty{0.10}{m} at \qty{1.2}{m/s} in air with $\eta = \qty{1.8e-5}{Pa.s}$ has about 8000.
+$$ F = cv^2 , \qquad c = \tfrac12 C_\mathrm{d}\,\rho_\text{air}A , $$
+with the area $A$ that the body shows to the flow, the density of the air $\rho_\text{air}$, and a drag coefficient $C_\mathrm{d}$ near 1 for a blunt body. The Reynolds number $\rho_\text{air}vd/\eta$ of a body of size $d$ decides between the two. The linear law holds when it is well below 1, and the square law for values from about $10^3$ to $10^5$. A coffee filter of \qty{0.10}{m} at \qty{1.2}{m/s} in air with $\eta = \qty{1.8e-5}{Pa.s}$ has about 8000.
 
 With linear drag the equation $\mathrm{d}v/\mathrm{d}t = g - (b/m)v$ is the RC equation @eq:fod-rc in other letters. From rest,
 $$ v = v_\mathrm{t}\left(1 - e^{-t/\tau}\right) , \qquad v_\mathrm{t} = \frac{mg}{b} , \quad \tau = \frac{m}{b} = \frac{v_\mathrm{t}}{g} . $$ {#eq:fod-linear-drag}

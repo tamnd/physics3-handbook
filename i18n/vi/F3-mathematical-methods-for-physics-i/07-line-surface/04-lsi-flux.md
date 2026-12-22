@@ -61,7 +61,7 @@ Một điện trường đều \qty{150}{N/C} hướng thẳng xuống. Một h�
 *Góc.* Pháp tuyến nghiêng một góc $30^\circ$ so với phương thẳng đứng, nên nó hợp với trường một góc $180^\circ - 30^\circ = 150^\circ$.
 
 *Thông lượng.* Theo @eq:lsi-flux với một trường đều,
-$$ \Phi = EA\cos 150^\circ = (\qty{150}{N/C})(\qty{4.0}{m^2})(-0{,}866) = \qty{-519.6}{N m^2/C} . $$
+$$ \Phi = EA\cos 150^\circ = (\qty{150}{N/C})(\qty{4.0}{m^2})(-0.866) = \qty{-519.6}{N m^2/C} . $$
 
 *Kiểm tra.* Bóng của hình vuông trên mặt đất, theo phương của trường, có diện tích $\qty{4.0}{m^2} \times \cos 30^\circ = \qty{3.464}{m^2}$, và $\qty{150}{N/C} \times \qty{3.464}{m^2} = \qty{519.6}{N m^2/C}$.
 :::

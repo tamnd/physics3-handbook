@@ -1,7 +1,7 @@
 ---
 title: Các lượng tử của Planck
 source: content/Q1-modern-physics/03-heat-radiation/04-bbr-planck.md
-source_hash: "939aca85"
+source_hash: "16b795dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ {#eq:bbr-levels}
 trong đó $h$ là một hằng số mới của tự nhiên, **hằng số Planck**. Bậc $h\nu$ là **lượng tử năng lượng** của dao động tử. Ở trạng thái cân bằng tại nhiệt độ $T$, xác suất của mức $n$ tỉ lệ với $e^{-nh\nu/(k_\mathrm{B}T)}$, @fig:bbr-levels.
 
 ::: figure fig:bbr-levels {fig=q1-03-levels width=0.8 interactive=oscillator-levels}
-Các mức $0, h\nu, 2h\nu, \ldots$ của một dao động tử, với xác suất của mỗi mức là độ dài của một thanh, cho $h\nu = k_\mathrm{B}T$ (trái) và $h\nu = 3k_\mathrm{B}T$ (phải). Đường nét đứt là năng lượng trung bình $\bar{\varepsilon}$. Khi bậc lớn so với $k_\mathrm{B}T$, gần như toàn bộ xác suất nằm ở mức thấp nhất. Trong bản động, bạn đặt $h\nu/(k_\mathrm{B}T)$ bằng một thanh trượt.
+Các mức $0, h\nu, 2h\nu, \ldots$ của một dao động tử, với xác suất của mỗi mức là độ dài của một thanh, cho $h\nu = k_\mathrm{B}T$ (trái) và $h\nu = 3k_\mathrm{B}T$ (phải). Đường nét đứt là năng lượng trung bình $\bar{\varepsilon}$. Khi bậc lớn so với $k_\mathrm{B}T$, gần như toàn bộ xác suất nằm ở mức thấp nhất. Trong bản động, bạn đặt $h\nu/(k_\mathrm{B}T)$ từ 0,2 đến 5. Đồ thị thứ hai cho $\bar{\varepsilon}/(k_\mathrm{B}T)$, đại lượng này tiến tới 1 khi bậc nhỏ.
 :::
 
 ::: derivation der:bbr-mean-energy (Năng lượng trung bình của một dao động tử có các bậc)

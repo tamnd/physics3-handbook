@@ -99,10 +99,10 @@ A ring, a disc, a thin spherical shell and a uniform ball start together from re
 *Accelerations.* By @eq:mul-rolling, with $g = \const{g}$ and $g\sin\alpha = \qty{1.703}{m/s^2}$, the accelerations are $g\sin\alpha/2 = \qty{0.852}{m/s^2}$ for the ring, $g\sin\alpha/(3/2) = \qty{1.136}{m/s^2}$ for the disc, $g\sin\alpha/(5/3) = \qty{1.022}{m/s^2}$ for the shell and $g\sin\alpha/(7/5) = \qty{1.217}{m/s^2}$ for the ball.
 
 *Times.* From rest the distance rolled is $\tfrac12 a_\mathrm{cm} t^2$, so the time to roll $d$ is $\sqrt{2d(1 + \beta)/(g\sin\alpha)}$:
-$$ t_\mathrm{ring} = \sqrt{\frac{2d \cdot 2}{g\sin\alpha}} = \qty{2.17}{s} , \qquad t_\mathrm{disc} = \sqrt{\frac{2d \cdot 3/2}{g\sin\alpha}} = \qty{1.88}{s} , $$
-$$ t_\mathrm{shell} = \sqrt{\frac{2d \cdot 5/3}{g\sin\alpha}} = \qty{1.98}{s} , \qquad t_\mathrm{ball} = \sqrt{\frac{2d \cdot 7/5}{g\sin\alpha}} = \qty{1.81}{s} . $$
+$$ t_\text{ring} = \sqrt{\frac{2d \cdot 2}{g\sin\alpha}} = \qty{2.17}{s} , \qquad t_\text{disc} = \sqrt{\frac{2d \cdot 3/2}{g\sin\alpha}} = \qty{1.88}{s} , $$
+$$ t_\text{shell} = \sqrt{\frac{2d \cdot 5/3}{g\sin\alpha}} = \qty{1.98}{s} , \qquad t_\text{ball} = \sqrt{\frac{2d \cdot 7/5}{g\sin\alpha}} = \qty{1.81}{s} . $$
 
-*Check.* The order is the order of $\beta$: the ball first, then the disc, the shell and the ring. When the disc arrives, the ring has rolled $\tfrac12 (g\sin\alpha/2)\,t_\mathrm{disc}^2 = \qty{1.50}{m}$, three quarters of the way, as in @fig:mul-opening. The ratio of the times of the ring and the disc is $\sqrt{2/(3/2)} = 1.155$, the same on any slope.
+*Check.* The order is the order of $\beta$: the ball first, then the disc, the shell and the ring. When the disc arrives, the ring has rolled $\tfrac12 (g\sin\alpha/2)\,t_\text{disc}^2 = \qty{1.50}{m}$, three quarters of the way, as in @fig:mul-opening. The ratio of the times of the ring and the disc is $\sqrt{2/(3/2)} = 1.155$, the same on any slope.
 :::
 
 ::: figure fig:mul-rolling-race {fig=f3-04-rolling-race width=1 interactive=rolling-race}
