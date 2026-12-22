@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-02-wall-force.py in Vietnamese.
+'(a)~a thin gas': '(a)~một chất khí loãng'
+'(b)~100 times as dense': '(b)~đặc gấp 100 lần'
+'Two graphs of the force on a small part of a wall, in units of its mean, against time. (a) A thin gas: separate rectangular spikes of different heights, up to about 9 where two hits overlap, with long gaps of zero force between them. (b) A gas 100 times as dense: the force wobbles a little about the value 1, shown by a dashed line.': 'Hai đồ thị của lực lên một phần nhỏ của thành bình, tính theo đơn vị là giá trị trung bình của nó, theo thời gian. (a) Một chất khí loãng: các xung hình chữ nhật tách rời, cao thấp khác nhau, cao tới khoảng 9 ở những chỗ hai cú va chạm chồng lên nhau, với những khoảng dài lực bằng không giữa chúng. (b) Một chất khí đặc gấp 100 lần: lực dao động nhẹ quanh giá trị 1, được chỉ bằng một đường nét đứt.'

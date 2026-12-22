@@ -1,12 +1,12 @@
 ---
 title: Lực thế và thế năng
 source: content/M1-mechanics/06-work-and-energy/03-conservative-forces.md
-source_hash: "3301b4f1"
+source_hash: "4fac02af"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
 
-@sec:work đã cho thấy hai loại lực. Công của trọng lực từ A đến B như nhau trên mọi đường đi. Công của lực ma sát phụ thuộc vào đường đi, và tăng theo chiều dài đường đi. Loại lực thứ nhất cho phép ta tích trữ công rồi lấy lại. Bạn nhấc một cuốn sách lên giá, và sau đó cuốn sách rơi xuống, trả lại đúng công ấy dưới dạng động năng. Loại lực thứ hai không bao giờ trả lại công. Mục này làm cho sự khác nhau đó trở nên chính xác và định nghĩa thế năng.
+Khi bạn nhấc một cuốn sách lên giá, công của bạn không mất đi. Nếu sau này cuốn sách rơi xuống, trọng lực trả lại đúng lượng công ấy dưới dạng động năng. Bây giờ hãy đẩy cuốn sách trượt trên mặt bàn. Bạn cũng tốn công, nhưng khi bạn buông tay, cuốn sách nằm yên tại chỗ: lực ma sát không trả lại gì. @sec:work đã cho thấy sự khác nhau này từ đâu mà có. Công của trọng lực từ A đến B như nhau trên mọi đường đi, còn công của lực ma sát tăng theo chiều dài đường đi. Mục này nói rõ sự khác nhau đó bằng toán học và định nghĩa thế năng.
 
 ## Công không phụ thuộc vào đường đi
 
@@ -15,7 +15,7 @@ Cho một lực $\mathbf{F}(\mathbf{r})$ chỉ phụ thuộc vào vị trí củ
 $$ \oint \mathbf{F}\cdot\mathrm{d}\mathbf{r} = 0 . $$ {#eq:closed-path}
 :::
 
-Hai cách phát biểu này nói cùng một điều. Lấy hai đường đi từ A đến B, gọi là đường 1 và đường 2, rồi ghép thành một vòng kín: đi theo đường 1 và quay về theo đường 2. Khi đi ngược lại trên một đường, mỗi $\mathrm{d}\mathbf{r}$ đổi chiều và công đổi dấu. Vậy công trên vòng kín bằng $W_1 - W_2$, và công này bằng không chỉ khi $W_1 = W_2$. @fig:conservative-loop-test minh hoạ phép thử này.
+Để thấy vì sao cách phát biểu thứ hai suy ra từ cách thứ nhất, hãy lấy hai đường đi từ A đến B, gọi là đường 1 và đường 2. Ghép chúng thành một vòng kín: đi theo đường 1 và quay về theo đường 2. Khi đi ngược lại trên một đường, mỗi $\mathrm{d}\mathbf{r}$ đổi chiều và công đổi dấu. Vậy công trên vòng kín bằng $W_1 - W_2$, và công này bằng không chỉ khi $W_1 = W_2$. @fig:conservative-loop-test minh họa phép thử này.
 
 ::: figure fig:conservative-loop-test {fig=m1-06-conservative-loop-test width=1}
 Phép thử đường đi kín. (a) Hai đường đi từ A đến B tạo thành một vòng kín. Khi lực là lực thế, công trên đường 1 bằng công trên đường 2, và công trên vòng kín bằng không. (b) Lực ma sát trên một vòng kín: mỗi đoạn của vòng cho một công âm, nên tổng không thể bằng không.
@@ -24,7 +24,7 @@ Phép thử đường đi kín. (a) Hai đường đi từ A đến B tạo thà
 Trọng lực gần mặt đất vượt qua phép thử: theo @eq:work-gravity, công của nó trên một vòng kín bằng $-mg$ nhân với tổng độ biến thiên độ cao, mà tổng này bằng không. Lực đàn hồi của lò xo $F_x = -kx$ cũng vượt qua: công của nó từ $x_A$ đến $x_B$ là $-\tfrac12 k(x_B^2 - x_A^2)$ và chỉ phụ thuộc vào hai điểm đầu và cuối. Lực ma sát trượt không vượt qua, vì nó luôn hướng ngược chiều chuyển động. Lực cản của không khí cũng không vượt qua, vì cùng lí do đó. Phản lực pháp tuyến của một mặt cố định là một trường hợp đặc biệt. Nó vuông góc với chuyển động và hoàn toàn không thực hiện công, nên nó không có mặt trong bảng cân đối năng lượng.
 
 ::: example ex:loop-test (Hai trường lực trong mặt phẳng)
-Tìm công của lực $\mathbf{F}_1 = c\,(y, x)$ và của lực $\mathbf{F}_2 = c\,(-y, x)$, với $c = \qty{1}{N/m}$, trên đường tròn bán kính $R = \qty{1}{m}$ tâm tại gốc toạ độ, đi một vòng ngược chiều kim đồng hồ.
+Tìm công của lực $\mathbf{F}_1 = c\,(y, x)$ và của lực $\mathbf{F}_2 = c\,(-y, x)$, với $c = \qty{1}{N/m}$, trên đường tròn bán kính $R = \qty{1}{m}$ tâm tại gốc tọa độ, đi một vòng ngược chiều kim đồng hồ.
 
 *Lời giải.* Viết đường tròn dưới dạng $x = R\cos u$, $y = R\sin u$ với $0 \le u \le 2\pi$, nên $\mathrm{d}x = -R\sin u\,\mathrm{d}u$ và $\mathrm{d}y = R\cos u\,\mathrm{d}u$. Với $\mathbf{F}_1$,
 $$ \oint (y\,\mathrm{d}x + x\,\mathrm{d}y) = \int_0^{2\pi} R^2\left(-\sin^2 u + \cos^2 u\right)\mathrm{d}u = \int_0^{2\pi} R^2\cos 2u\,\mathrm{d}u = 0 . $$
@@ -50,7 +50,7 @@ $$ W_{A\to B} = -\left[U(\mathbf{r}_B) - U(\mathbf{r}_A)\right] = -\Delta U . $$
 
 Dấu trừ là một lựa chọn giúp việc tính toán dễ đọc. Khi trọng lực thực hiện công dương lên một quả bóng đang rơi, thế năng giảm, và động năng tăng đúng bằng lượng đó. Công mà lực thực hiện được lấy từ $U$.
 
-Chỉ hiệu của các giá trị $U$ mới có ý nghĩa. Một điểm mốc mới cộng thêm cùng một hằng số vào $U$ ở mọi nơi và giữ nguyên mọi $\Delta U$. Trọng lực gần mặt đất minh hoạ rõ điều này.
+Chỉ hiệu của các giá trị $U$ mới có ý nghĩa. Một điểm mốc mới cộng thêm cùng một hằng số vào $U$ ở mọi nơi và giữ nguyên mọi $\Delta U$. Trọng lực gần mặt đất minh họa rõ điều này.
 
 ::: derivation der:u-gravity (Thế năng của trọng lực gần mặt đất)
 Chọn trục $y$ hướng lên và điểm mốc tại $y = 0$. Theo @eq:work-gravity, công của trọng lực từ $y = 0$ đến độ cao $y$ là $-mgy$. Vậy
@@ -68,7 +68,7 @@ Một quả bóng \qty{0.50}{kg} rơi từ một cái giá ở độ cao \qty{1.
 :::
 
 ::: derivation der:u-spring (Thế năng của lò xo)
-Một lò xo tuân theo $F_x = -kx$, trong đó $x$ là độ dãn so với chiều dài tự nhiên. Chọn điểm mốc tại $x = 0$. Khi đó
+Một lò xo tuân theo $F_x = -kx$, trong đó $x$ là độ giãn so với chiều dài tự nhiên. Chọn điểm mốc tại $x = 0$. Khi đó
 $$ U_s(x) = -\int_0^x (-kx')\,\mathrm{d}x' = \tfrac12 k x^2 . $$ {#eq:u-spring}
 :::
 
@@ -76,7 +76,7 @@ $$ U_s(x) = -\int_0^x (-kx')\,\mathrm{d}x' = \tfrac12 k x^2 . $$ {#eq:u-spring}
 Lean kiểm tra @eq:u-spring với cùng định nghĩa của thế năng, $U(x) = -\int_0^x F(x')\,\mathrm{d}x'$, cho lực $F_x = -kx$.
 :::
 
-Lò xo có một gốc tự nhiên: chiều dài khi không bị biến dạng. Lò xo bị nén và lò xo bị dãn đều tích trữ năng lượng, nên $U_s$ như nhau với $+x$ và $-x$. @fig:spring-u cho thấy đường parabol và lực tại ba điểm.
+Lò xo có một gốc tự nhiên: chiều dài khi không bị biến dạng. Lò xo bị nén và lò xo bị giãn đều tích trữ năng lượng, nên $U_s$ như nhau với $+x$ và $-x$. @fig:spring-u cho thấy đường parabol và lực tại ba điểm.
 
 ::: figure fig:spring-u {fig=m1-06-spring-u width=0.9}
 Thế năng $U_s = \tfrac12 kx^2$ của một lò xo. Các mũi tên chỉ lực $F_x = -kx$: lực hướng xuống theo sườn dốc của $U$, về phía $x = 0$, và lớn nhất ở nơi sườn dốc nhất.
@@ -86,7 +86,7 @@ Thế năng $U_s = \tfrac12 kx^2$ của một lò xo. Các mũi tên chỉ lực
 
 @eq:potential-energy cho phép tìm $U$ từ $\mathbf{F}$. Ta cũng có thể đi ngược lại và tìm $\mathbf{F}$ từ $U$. Dịch chuyển vật dọc theo trục $x$ một đoạn ngắn $\mathrm{d}x$. Công của lực là $F_x\,\mathrm{d}x$, và công này bằng $-\mathrm{d}U$. Vậy
 $$ F_x = -\frac{\mathrm{d}U}{\mathrm{d}x} . $$ {#eq:force-from-u}
-Lực bằng số đối của độ dốc của đường cong thế năng, như @fig:u-from-f cho thấy. Ở nơi $U$ tăng về phía phải, lực hướng sang trái. Ở nơi $U$ nằm ngang, lực bằng không. Kiểm tra với lò xo: $-\mathrm{d}(\tfrac12kx^2)/\mathrm{d}x = -kx$. Với trọng lực: $-\mathrm{d}(mgy)/\mathrm{d}y = -mg$, một lực hướng xuống.
+Lực bằng số đối của hệ số góc của đường cong thế năng, như @fig:u-from-f cho thấy. Ở nơi $U$ tăng về phía phải, lực hướng sang trái. Ở nơi $U$ nằm ngang, lực bằng không. Kiểm tra với lò xo: $-\mathrm{d}(\tfrac12kx^2)/\mathrm{d}x = -kx$. Với trọng lực: $-\mathrm{d}(mgy)/\mathrm{d}y = -mg$, một lực hướng xuống.
 
 ::: figure fig:u-from-f {fig=m1-06-u-from-f width=1}
 (a) Một đường cong thế năng $U(x)$ với tiếp tuyến tại ba điểm. (b) Lực $F_x = -\mathrm{d}U/\mathrm{d}x$. Ở nơi $U$ tăng, $F_x$ âm; ở nơi $U$ có cực tiểu hay cực đại, $F_x$ bằng không.
@@ -100,10 +100,10 @@ Bây giờ ta có thể hoàn tất @ex:loop-test. Lực $\mathbf{F}_1 = c\,(y, 
 
 ## Phép thử không cần vòng kín: rot (curl)
 
-Bạn không thể kiểm tra lần lượt từng vòng kín. Có một phép thử cục bộ. Lấy một vòng kín hình vuông nhỏ có các cạnh $\mathrm{d}x$ và $\mathrm{d}y$ trong mặt phẳng. Đi quanh vòng đó ngược chiều kim đồng hồ và cộng công trên bốn cạnh. Cạnh dưới cho $F_x(x, y)\,\mathrm{d}x$, còn cạnh trên, đi theo chiều ngược lại, cho $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Gộp lại, hai cạnh này cho $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. Tương tự, cạnh phải và cạnh trái cho $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. Vậy công của $\mathbf{F}$ trên hình vuông là $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. Tổ hợp này là thành phần $z$ của [rot]{.idx} của $\mathbf{F}$, kí hiệu $\nabla\times\mathbf{F}$. Với $\mathbf{F}_1$, nó bằng $c - c = 0$. Với $\mathbf{F}_2$, nó bằng $c - (-c) = 2c$. Nhân $2c$ với diện tích $\pi R^2$ của hình tròn, bạn được đúng $2\pi\,\mathrm{J}$ của @ex:loop-test. Định lí đứng sau điều này nằm trong math3:N2, Chương 15: trên một miền không có lỗ thủng, một lực có rot bằng không ở mọi nơi thì có thế năng, và do đó là lực thế. @fig:field-arrows-curl cho thấy hai trường lực. @exr:curl-free-potential yêu cầu bạn chứng minh định lí đó trong mặt phẳng.
+Bạn không thể kiểm tra lần lượt từng vòng kín, nhưng có thể kiểm tra trường lực tại từng điểm. Lấy một vòng kín hình vuông nhỏ có các cạnh $\mathrm{d}x$ và $\mathrm{d}y$ trong mặt phẳng. Đi quanh vòng đó ngược chiều kim đồng hồ và cộng công trên bốn cạnh. Cạnh dưới cho $F_x(x, y)\,\mathrm{d}x$, còn cạnh trên, đi theo chiều ngược lại, cho $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Gộp lại, hai cạnh này cho $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. Tương tự, cạnh phải và cạnh trái cho $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. Vậy công của $\mathbf{F}$ trên hình vuông là $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. Tổ hợp này là thành phần $z$ của [rot]{.idx} của $\mathbf{F}$, kí hiệu $\nabla\times\mathbf{F}$. Với $\mathbf{F}_1$, nó bằng $c - c = 0$. Với $\mathbf{F}_2$, nó bằng $c - (-c) = 2c$. Nhân $2c$ với diện tích $\pi R^2$ của hình tròn, bạn được đúng $2\pi\,\mathrm{J}$ của @ex:loop-test. Định lí đứng sau điều này nằm trong math3:N2, Chương 15: trên một miền không có lỗ thủng, một lực có rot bằng không ở mọi nơi thì có thế năng, và do đó là lực thế. @fig:field-arrows-curl cho thấy hai trường lực. @exr:curl-free-potential yêu cầu bạn chứng minh định lí đó trong mặt phẳng.
 
 ::: figure fig:field-arrows-curl {fig=m1-06-field-arrows-curl width=1}
-Hai trường lực trong mặt phẳng. (a) $\mathbf{F}_1 = c\,(y, x)$ có rot bằng không và là lực thế; các đường cong mảnh là các đường trên đó $U = -cxy$ không đổi, và các mũi tên cắt chúng theo góc vuông. (b) $\mathbf{F}_2 = c\,(-y, x)$ xoay quanh gốc toạ độ. Rot của nó bằng $2c$ ở mọi nơi, và công của nó trên đường tròn khác không.
+Hai trường lực trong mặt phẳng. (a) $\mathbf{F}_1 = c\,(y, x)$ có rot bằng không và là lực thế; các đường cong mảnh là các đường trên đó $U = -cxy$ không đổi, và các mũi tên cắt chúng theo góc vuông. (b) $\mathbf{F}_2 = c\,(-y, x)$ xoay quanh gốc tọa độ. Rot của nó bằng $2c$ ở mọi nơi, và công của nó trên đường tròn khác không.
 :::
 
 Thế năng thuộc về một [cặp vật]{.idx key="thế năng!của một cặp vật"}, không phải của một vật. Năng lượng $mgy$ là năng lượng của quả bóng và Trái Đất cùng nhau, được lưu giữ nhờ lực giữa chúng. Ta nói “thế năng của quả bóng” cho gọn. @sec:energy-of-systems sẽ trở lại vấn đề này.

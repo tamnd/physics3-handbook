@@ -173,7 +173,7 @@ Lấy tích phân trong suốt thời gian đốt. Số hạng thứ nhất cho 
 :::
 
 ::: solution exr:lab-run-one
-(a) $\Delta p_A = (\qty{0.152}{kg})(0{,}32 - 0{,}65)\ \mathrm{m/s} = -\qty{0.050}{kg m/s}$ và $\Delta p_B = (\qty{0.148}{kg})(0{,}32 - 0{,}03)\ \mathrm{m/s} = +\qty{0.043}{kg m/s}$. Tổng của chúng, $-\qty{0.007}{kg m/s}$, chính là tổng động lượng sau trừ tổng động lượng trước, $0{,}096 - 0{,}103$ trong bảng của bài thực hành. Độ bất định của hiệu này là $\sqrt{0{,}004^2 + 0{,}006^2} = \qty{0.007}{kg m/s}$. Vậy hai độ biến thiên bằng nhau và ngược chiều trong phạm vi một độ bất định tổng hợp, đúng như định luật thứ ba.
+(a) $\Delta p_A = (\qty{0.152}{kg})(0{,}32 - 0{,}65)\ \mathrm{m/s} = -\qty{0.050}{kg m/s}$ và $\Delta p_B = (\qty{0.148}{kg})(0{,}32 - 0{,}03)\ \mathrm{m/s} = +\qty{0.043}{kg m/s}$. Tổng của chúng, $-\qty{0.007}{kg m/s}$, chính là tổng động lượng sau trừ tổng động lượng trước, $0{,}096 - 0{,}103$ trong bảng của bài thực hành. Độ bất định của hiệu này là $\sqrt{0{,}004^2 + 0{,}006^2} = \qty{0.007}{kg m/s}$. Vậy hai độ biến thiên bằng nhau và ngược chiều trong phạm vi một độ bất định tổng hợp, đúng như định luật 3 Newton.
 
 (b) Lực trung bình lên mỗi xe là độ biến thiên động lượng của nó chia cho thời gian. Lấy trung bình của hai độ lớn, $F \approx (\qty{0.046}{kg m/s})/(\qty{0.012}{s}) = \qty{3.9}{N}$, khoảng $\qty{4}{N}$. Đó là trọng lượng của $\qty{0.4}{kg}$, lớn hơn trọng lượng của cả hai xe cộng lại.
 
