@@ -104,9 +104,11 @@ def opening(a, b, c):
     f.curve((W, -N.imag), color="accent", width=style.CURVE)
     b.caption = "index and extinction"
 
-    c.view(-1.7, 2.3, -0.8, 1.15)
-    c.axes(-1.5, 1.5, -0.6, 0.8, xlabel="\\mathrm{Re}\\,\\omega/\\omega_0", ylabel="\\mathrm{Im}\\,\\omega/\\omega_0",
-           xticks=[-1, 1], yticks=[STRETCH * G], yticklabels=["0.05"], over=0.15)
+    c.view(-1.6, 2.6, -0.8, 1.25)
+    c.axes(-1.5, 1.5, -0.6, 0.8, xlabel="", ylabel="", xticks=[-1, 1], yticks=[STRETCH * G], yticklabels=["0.05"],
+           over=0.15)
+    c.label((1.65, 0.0), "\\mathrm{Re}\\,\\omega/\\omega_0", pos="right", gap=2)
+    c.label((0.0, 0.95), "\\mathrm{Im}\\,\\omega/\\omega_0", pos="above", gap=2)
     for p in (WD, -WD):
         c.point((p, STRETCH * G), r=2.0)
     c.caption = "the poles"
