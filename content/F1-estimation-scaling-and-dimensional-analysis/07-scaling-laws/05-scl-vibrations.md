@@ -30,7 +30,7 @@ The number 0.162 comes from the theory of a bending beam. Dimensional analysis b
 The lowest mode of vibration of a string held at its two ends, and of a beam held at one end. The beam bends with the largest motion at its free end. Not to scale.
 :::
 
-What exponent does a beam then have? It depends on how it grows, and two cases give two exponents.
+The exponent of a beam then depends on how it grows, and two cases give two exponents.
 
 - *Isometric scaling.* When $t$ and $L$ grow by one factor, $t/L^{2} \propto 1/L$, and $f \propto 1/L$ as for a string. A large bell of one shape sounds lower in proportion to its size.
 - *The same thickness.* When only $L$ changes, as for a ruler that you push further over the edge of a table, $f \propto L^{-2}$.

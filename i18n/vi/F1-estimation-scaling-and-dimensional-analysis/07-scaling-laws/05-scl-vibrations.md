@@ -1,7 +1,7 @@
 ---
 title: "Tần số và kích thước"
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/05-scl-vibrations.md
-source_hash: "6f498536"
+source_hash: "e88cf8e7"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Con số 0,162 đến từ lí thuyết thanh bị uốn. Riêng phân tích th�
 Dạng dao động thấp nhất của một sợi dây được giữ ở hai đầu, và của một thanh được giữ ở một đầu. Thanh uốn với chuyển động lớn nhất ở đầu tự do. Không theo tỉ lệ.
 :::
 
-Vậy thanh có số mũ nào? Điều đó tùy cách nó lớn lên, và hai trường hợp cho hai số mũ.
+Số mũ của thanh khi đó tùy vào cách nó lớn lên, và hai trường hợp cho hai số mũ.
 
 - *Tỉ lệ đẳng cự.* Khi $t$ và $L$ tăng theo cùng một thừa số, $t/L^{2} \propto 1/L$, và $f \propto 1/L$ như với một sợi dây. Một quả chuông lớn cùng hình dạng kêu trầm hơn theo tỉ lệ với kích thước của nó.
 - *Cùng bề dày.* Khi chỉ $L$ thay đổi, như với một cái thước mà bạn đẩy ra xa hơn khỏi mép bàn, $f \propto L^{-2}$.
