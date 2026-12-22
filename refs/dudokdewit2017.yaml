@@ -1,0 +1,12 @@
+key: dudokdewit2017
+type: article
+authors: [Thierry Dudok de Wit, Greg Kopp, Claus Fröhlich, Micha Schöll]
+title: "Methodology to create a new total solar irradiance record: Making a composite out of multiple data records"
+journal: Geophysical Research Letters
+volume: 44
+number: 3
+year: 2017
+pages: "1196-1203"
+doi: 10.1002/2016GL071866
+open: false
+note: The method of the community-consensus composite of the total solar irradiance, which weights all the instruments by a noise model that changes with time and scale. A1 Chapter 7 uses the composite through the data set tsi-composite.

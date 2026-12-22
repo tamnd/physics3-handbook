@@ -1,0 +1,10 @@
+key: sdo2026
+type: web
+authors: [NASA Goddard Space Flight Center]
+title: "Solar Dynamics Observatory: AIA/HMI Browse Data"
+publisher: NASA Goddard Space Flight Center
+year: 2026
+url: https://sdo.gsfc.nasa.gov/data/
+accessed: 2026-12-22
+open: true
+note: The browse images of SDO (HMI intensitygrams of 4 to 12 May 2024 and an AIA 171 image of 8 May 2024, with the active region NOAA 13664), fetched by data/A1/sdo-hmi/fetch.py. Not copyrighted; credit "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams". The Rules of the Road say browse products are not meant for science analysis or publication without the consent of the PI.

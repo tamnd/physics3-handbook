@@ -1,0 +1,13 @@
+# The labels of figs/S14/s14-08-exr-wrong-fbd.py in Vietnamese.
+'(a)': '(a)'
+'(b)': '(b)'
+'(c)': '(c)'
+'motion': 'chuyển động'
+'at rest': 'đứng yên'
+'weight': 'trọng lượng'
+'push of the road': 'lực đẩy của mặt đường'
+'friction of the road': 'lực ma sát của mặt đường'
+'resistance': 'lực cản'
+'push of the floor': 'lực đẩy của sàn'
+'friction of the floor': 'lực ma sát của sàn'
+'Three free-body diagrams in three rows, each with a dot for the body. (a) Motion to the right. The dot has an arrow up, marked push of the road, an arrow down, marked weight, a long arrow to the right, marked friction of the road, and a shorter arrow to the left, marked resistance. (b) Motion to the right. The dot has an arrow up, marked push of the floor, an arrow down, marked weight, and an arrow to the right, marked friction of the floor. (c) At rest. The dot has an arrow up, marked push of the floor, and an arrow down of the same length, marked weight.': 'Ba giản đồ lực trên ba hàng, mỗi giản đồ có một chấm cho vật. (a) Chuyển động sang phải. Chấm có một mũi tên hướng lên, ghi lực đẩy của mặt đường, một mũi tên hướng xuống, ghi trọng lượng, một mũi tên dài hướng sang phải, ghi lực ma sát của mặt đường, và một mũi tên ngắn hơn hướng sang trái, ghi lực cản. (b) Chuyển động sang phải. Chấm có một mũi tên hướng lên, ghi lực đẩy của sàn, một mũi tên hướng xuống, ghi trọng lượng, và một mũi tên hướng sang phải, ghi lực ma sát của sàn. (c) Đứng yên. Chấm có một mũi tên hướng lên, ghi lực đẩy của sàn, và một mũi tên hướng xuống cùng độ dài, ghi trọng lượng.'

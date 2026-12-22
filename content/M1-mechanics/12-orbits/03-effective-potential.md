@@ -14,7 +14,7 @@ $$ \frac{\mathrm{d}E}{\mathrm{d}t} = m\,\mathbf{v} \cdot \dot{\mathbf{v}} + \fra
 By @eq:kepler-force, $m\dot{\mathbf{v}} = -(GMm/r^3)\,\mathbf{r}$, and the two terms cancel. So $\mathrm{d}E/\mathrm{d}t = 0$ and $E$ is constant.
 :::
 
-Now split the kinetic energy into its radial and transverse parts with @eq:polar-velocity: $v^2 = \dot r^2 + r^2\dot\theta^2$. The transverse part comes from the angular momentum, since $r\dot\theta = L/(mr)$ by @eq:L-polar.
+Now split the kinetic energy into its radial and transverse parts with @eq:polar-velocity: $v^2 = \dot r^2 + r^2\dot\theta^2$. The transverse part comes from the angular momentum, since $r\dot\theta = L/(mr)$ by @eq:l-polar.
 
 ::: derivation der:effective-potential (The radial energy equation)
 Put $v^2 = \dot r^2 + r^2\dot\theta^2$ and $r^2\dot\theta^2 = L^2/(m^2r^2)$ into @eq:orbit-energy:
