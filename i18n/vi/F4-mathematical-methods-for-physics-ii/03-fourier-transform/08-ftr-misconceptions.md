@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/08-ftr-misconceptions.md
-source_hash: "215572e4"
+source_hash: "b9fcda64"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Tín hiệu thực có biến đổi mà giá trị tại $\omega$ và $-\omega$
 :::
 
 ::: misconception mis:ftr-burst-one-frequency (Đoạn âm một tần số chỉ chứa đúng tần số đó)
-Âm \qty{1.0}{kHz} kéo dài \qty{2.0}{ms} có phổ với các điểm không đầu tiên tại \qty{0.5}{kHz} và \qty{1.5}{kHz} (@exr:ftr-predict-check). Chỉ âm kéo dài mãi mới có đúng một tần số. Theo quy tắc điều biến @eq:ftr-modulation, đoạn âm có phổ của hình chữ nhật dời tới $\pm\qty{1.0}{kHz}$, và đoạn âm càng ngắn thì phổ ấy càng rộng.
+Âm \qty{1.0}{kHz} kéo dài \qty{2.0}{ms} có phổ với các điểm không đầu tiên tại \qty{0.5}{kHz} và \qty{1.5}{kHz} (@exr:ftr-predict-check). Chỉ âm kéo dài mãi mới có đúng một tần số. Quy tắc điều biến @eq:ftr-modulation ở @sec:ftr-rules dời phổ của hình chữ nhật bao đoạn âm tới $\pm\qty{1.0}{kHz}$. Đoạn âm càng ngắn thì phổ ấy càng rộng.
 :::
 
 ::: misconception mis:ftr-width-rule-quantum (Quy tắc độ rộng là định luật của vật lí lượng tử)
@@ -21,7 +21,7 @@ Quy tắc $\Delta t\,\Delta\omega \ge 1/2$ là tính chất của phép biến �
 :::
 
 ::: misconception mis:ftr-narrow-slit-narrow-pattern (Khe hẹp hơn cho hình hẹp hơn)
-Hình của khe rộng $d$ có các chỗ tối cách nhau $\lambda L/d$ trên tường (@eq:ftr-slit). Thu hẹp khe một nửa làm khoảng cách tăng gấp đôi, đó là quy tắc co giãn @eq:ftr-scaling trong không gian: lỗ mở hẹp có biến đổi rộng. Lỗ kim làm ánh sáng loe thành đĩa rộng, còn chùm tia rộng thì vẫn hẹp (@eq:ftr-beam-spread).
+Hình của khe rộng $d$ có các chỗ tối cách nhau $\lambda L/d$ trên tường (@eq:ftr-slit ở @sec:ftr-diffraction). Thu hẹp khe một nửa làm khoảng cách tăng gấp đôi, đó là quy tắc co giãn @eq:ftr-scaling trong không gian: lỗ mở hẹp có biến đổi rộng. Lỗ kim làm ánh sáng loe thành đĩa rộng, còn chùm tia rộng thì vẫn hẹp (@eq:ftr-beam-spread).
 :::
 
 ::: misconception mis:ftr-hair-opposite (Sợi tóc cho hình ngược với khe, tối ở nơi khe sáng)

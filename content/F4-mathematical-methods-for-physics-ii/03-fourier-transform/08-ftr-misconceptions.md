@@ -9,7 +9,7 @@ A real signal has a transform whose values at $\omega$ and $-\omega$ are complex
 :::
 
 ::: misconception mis:ftr-burst-one-frequency (A burst of a tone at one frequency holds only that frequency)
-A tone of \qty{1.0}{kHz} that lasts \qty{2.0}{ms} has a spectrum with its first zeros at \qty{0.5}{kHz} and \qty{1.5}{kHz} (@exr:ftr-predict-check). Only a tone that never ends has one frequency. By the modulation rule @eq:ftr-modulation the burst has the spectrum of its rectangle moved to $\pm\qty{1.0}{kHz}$, and the shorter the burst, the wider that spectrum.
+A tone of \qty{1.0}{kHz} that lasts \qty{2.0}{ms} has a spectrum with its first zeros at \qty{0.5}{kHz} and \qty{1.5}{kHz} (@exr:ftr-predict-check). Only a tone that never ends has one frequency. The modulation rule @eq:ftr-modulation of @sec:ftr-rules moves the spectrum of the rectangle of the burst to $\pm\qty{1.0}{kHz}$. The shorter the burst, the wider that spectrum.
 :::
 
 ::: misconception mis:ftr-width-rule-quantum (The width rule is a law of quantum physics)
@@ -17,7 +17,7 @@ The rule $\Delta t\,\Delta\omega \ge 1/2$ is a property of the transform, true o
 :::
 
 ::: misconception mis:ftr-narrow-slit-narrow-pattern (A narrower slit gives a narrower pattern)
-The pattern of a slit of width $d$ has its dark places $\lambda L/d$ apart on the wall (@eq:ftr-slit). Halving the slit doubles the spacing, which is the scaling rule @eq:ftr-scaling in space: a narrow aperture has a wide transform. A pinhole spreads the light into a wide disc, and a wide beam stays narrow (@eq:ftr-beam-spread).
+The pattern of a slit of width $d$ has its dark places $\lambda L/d$ apart on the wall (@eq:ftr-slit in @sec:ftr-diffraction). Halving the slit doubles the spacing, which is the scaling rule @eq:ftr-scaling in space: a narrow aperture has a wide transform. A pinhole spreads the light into a wide disc, and a wide beam stays narrow (@eq:ftr-beam-spread).
 :::
 
 ::: misconception mis:ftr-hair-opposite (A hair gives the opposite pattern to a slit, dark where the slit is bright)
