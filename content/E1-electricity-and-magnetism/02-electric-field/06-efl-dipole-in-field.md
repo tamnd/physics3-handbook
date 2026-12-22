@@ -2,7 +2,7 @@
 title: A dipole in a field
 ---
 
-A dipole has no net charge, so a uniform field gives it no net force: the force $q\mathbf{E}$ on $+q$ and the force $-q\mathbf{E}$ on $-q$ cancel. But the two forces act at different points, and they turn the dipole.
+A compass needle turns to the north, but it does not travel there. An electric dipole in a uniform electric field behaves in the same way. It has no net charge, so the field gives it no net force: the force $q\mathbf{E}$ on $+q$ and the force $-q\mathbf{E}$ on $-q$ cancel. But the two forces act at different points, and they turn the dipole.
 
 ## The torque
 
@@ -46,7 +46,7 @@ $$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z
 A dipole in the field of a positive charge $Q$, with $\mathbf{p}$ along $\mathbf{E}$. The pull $F_-$ on the nearer charge is larger than the push $F_+$ on the farther one, so the net force points toward the stronger field.
 :::
 
-A field turns a dipole along itself and then pulls it toward the stronger field. This is why a charged comb picks up bits of paper and bends a thin stream of water: the field first lines up or makes the dipoles, and then pulls them. Near an ion the field is strong and changes fast. A sodium ion $\mathrm{Na}^+$ at \qty{0.50}{nm} from a water molecule makes the field $ke/r^2 = \qty{5.8e9}{N/C}$ there, and the energy $pE = \qty{3.6e-20}{J}$ is about 9 times $k_B T$. Here the field wins over the collisions: in water, each ion holds a shell of molecules turned toward it. This shell is why salt dissolves.
+A field turns a dipole along itself and then pulls it toward the stronger field. This is why a charged comb picks up bits of paper and bends a thin stream of water: the field first lines up or makes the dipoles, and then pulls them. Near an ion the field is strong and changes fast. A sodium ion $\mathrm{Na}^+$ at \qty{0.50}{nm} from a water molecule makes the field $ke/r^2 = \qty{5.8e9}{N/C}$ there, and the energy $pE = \qty{3.6e-20}{J}$ is about 9 times $k_B T$. Here the field wins over the collisions: in water, each ion holds a shell of molecules turned toward it. This shell is one reason why salt dissolves in water.
 
 A [microwave oven]{.idx} uses the torque. Its field turns back and forth $2.45 \times 10^9$ times each second, and the water dipoles in the food try to follow it. They bump into their neighbours as they turn, and the energy of the field becomes heat. Chapter 13 describes the waves in the oven.
 

@@ -521,6 +521,55 @@ symbols:
     concept: ""
     volume: F4/03-fourier-transform
     local: true
+  # Sections 3.5 and 3.6 add diffraction and sampling. L, d, s, w and T_s are local to the chapter.
+  - latex: 'a(x)'
+    macro: ""
+    meaning: amplitude that a screen lets through at the height x
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: distance from the screen to the wall
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: width of a slit or a hair
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: distance between the centres of two slits
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: radius of a Gaussian beam
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 'T_\mathrm{s}'
+    macro: ""
+    meaning: step between samples
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\omega_\mathrm{s}'
+    macro: ""
+    meaning: angular sampling rate 2 pi/T_s
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: false
+  - latex: 'F_k'
+    macro: ""
+    meaning: discrete transform of N samples
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: false
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck

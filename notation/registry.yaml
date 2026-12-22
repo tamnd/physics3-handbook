@@ -189,6 +189,10 @@ symbols:
     macro: '\hat{\mathbf{n}}'
     meaning: the unit normal of a surface, outward on a closed surface
     volume: E1
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the unit normal of a surface'
   - latex: '\Phi_E'
     macro: '\Phi_E'
     meaning: the electric flux
@@ -417,6 +421,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the thermodynamic temperature
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the time along a path'
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the period of a train of pulses'
@@ -479,6 +486,12 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance of the object from the hole'
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the width of a slit or a hair'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the true depth'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a diameter'
@@ -557,6 +570,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: a point of the plane of the values, $w = u + iv$
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the radius of a Gaussian beam'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the work of one push of each kilogram of muscle'
@@ -576,6 +592,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the delay that a wave would give
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the thickness of a plate'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the thickness of a beam'
@@ -1069,6 +1088,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the distance from the screen to the wall'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the side of a cubic box
@@ -1275,9 +1297,15 @@ symbols:
         meaning: the standard deviation of the residuals of a fit
       - scope: B1/03-bounces-and-collisions
         meaning: the distance of the hit from the centre of mass
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the sideways shift of a ray through a plate'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the constant for the sex in the formula of the basal rate
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the distance between the centres of two slits'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
@@ -1439,6 +1467,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the power that an aperture collects
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'a point source in front of a mirror'
       # A1 chapter 5, index and sections 05 and 07 (part C)
       - scope: A1/05-spectra
         meaning: the period of the turn of the Sun, or of the orbit of a double star
@@ -1700,6 +1731,10 @@ symbols:
     macro: 'T_\mathrm{s}'
     meaning: the temperature of the skin
     volume: B1
+    local:
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the step between samples'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -1936,6 +1971,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the area that a beam falls on'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the apex angle of a prism'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the area of the skin
@@ -2171,6 +2209,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the half-width of a peak time set by the noise
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the deviation of a ray by a prism'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the extra length of a beam from its clamp'
@@ -2282,6 +2323,9 @@ symbols:
         meaning: 'the width of a hole or a slit'
       - scope: B1/03-bounces-and-collisions
         meaning: 'the rim speed $R\omega$, positive for topspin'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance of the lifeguard from the waterline'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the age of a person
@@ -2509,6 +2553,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the blur of a pinhole image'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance of the swimmer from the waterline'
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the slope of a fitted line
@@ -2742,6 +2789,10 @@ symbols:
     macro: '\hat{\mathbf{u}}'
     meaning: a unit vector
     volume: F3
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the direction of the incident ray'
   - latex: 'a_u'
     macro: 'a_u'
     meaning: the component of a vector along a unit vector
@@ -2826,6 +2877,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the ecliptic latitude of a star
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the angle between two mirrors'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a number that depends on the shape and on the state'
@@ -3165,6 +3219,9 @@ symbols:
         meaning: the number $hc/(\lambda k_\mathrm{B} T)$; in the lab of section 06, the pixel of a line, counted along a row of the photo
       - scope: B1/03-bounces-and-collisions
         meaning: the squash, the distance the centre has moved since the first touch
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance along the shore to the point where the path crosses the waterline'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -3180,6 +3237,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the angle by which a mirror turns; the angle of a ray from the horizontal'
       # A1 chapter 5, sections 01 and 02 (part A) and section 06 (part D)
       - scope: A1/05-spectra
         meaning: the angle that the Sun spans; in the lab of section 06, the angle between the light from the slit and the normal of the grating
@@ -4186,6 +4246,9 @@ symbols:
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the diameter of the aperture
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance along the shore from the lifeguard to the swimmer'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -4654,6 +4717,10 @@ symbols:
     macro: 'd'''
     meaning: 'the distance of the screen from the hole'
     volume: E3
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the apparent depth'
   - latex: 'f_1'
     macro: 'f_1'
     meaning: 'the rate of the wheel at the first dark'
@@ -4688,6 +4755,59 @@ symbols:
   - latex: 'I_\mathrm{v}'
     macro: 'I_\mathrm{v}'
     meaning: 'the luminous intensity'
+    volume: E3
+  # E3 Optics, chapter 2
+  - latex: '\theta_\mathrm{i}'
+    macro: '\theta_\mathrm{i}'
+    meaning: 'the angle of incidence, from the normal'
+    volume: E3
+  - latex: '\theta_\mathrm{r}'
+    macro: '\theta_\mathrm{r}'
+    meaning: 'the angle of reflection, from the normal'
+    volume: E3
+  - latex: '\hat{\mathbf{u}}'''
+    macro: '\hat{\mathbf{u}}'''
+    meaning: 'the direction of the reflected ray'
+    volume: E3
+  - latex: 'P'''
+    macro: 'P'''
+    meaning: 'the image of a point'
+    volume: E3
+  - latex: 'n_1'
+    macro: 'n_1'
+    meaning: 'the index on the side of the incident ray'
+    volume: E3
+  - latex: 'n_2'
+    macro: 'n_2'
+    meaning: 'the index on the side of the refracted ray'
+    volume: E3
+  - latex: '\theta_1'
+    macro: '\theta_1'
+    meaning: 'the angle of the incident ray from the normal'
+    volume: E3
+  - latex: '\theta_2'
+    macro: '\theta_2'
+    meaning: 'the angle of the refracted ray from the normal'
+    volume: E3
+  - latex: 'v_1'
+    macro: 'v_1'
+    meaning: 'the speed of light on the side of the incident ray'
+    volume: E3
+  - latex: 'v_2'
+    macro: 'v_2'
+    meaning: 'the speed of light on the side of the refracted ray'
+    volume: E3
+  - latex: '\theta_3'
+    macro: '\theta_3'
+    meaning: 'the angle of the ray inside a prism from the normal of the second face'
+    volume: E3
+  - latex: '\theta_4'
+    macro: '\theta_4'
+    meaning: 'the angle of the ray that leaves a prism from the normal of the second face'
+    volume: E3
+  - latex: '\delta_\mathrm{m}'
+    macro: '\delta_\mathrm{m}'
+    meaning: 'the angle of minimum deviation of a prism'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
@@ -4728,6 +4848,18 @@ symbols:
   - latex: '\Delta\nu_{1/2}'
     macro: '\Delta\nu_{1/2}'
     meaning: 'the full width at half maximum of a spectrum'
+    volume: F4
+  - latex: 'a(x)'
+    macro: 'a(x)'
+    meaning: 'the amplitude that a screen lets through at the height $x$'
+    volume: F4
+  - latex: '\omega_\mathrm{s}'
+    macro: '\omega_\mathrm{s}'
+    meaning: 'the angular sampling rate $2\pi/T_\mathrm{s}$'
+    volume: F4
+  - latex: 'F_k'
+    macro: 'F_k'
+    meaning: 'the discrete transform of $N$ samples'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'

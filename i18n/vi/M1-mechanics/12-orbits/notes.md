@@ -1,14 +1,14 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/12-orbits/notes.md
-source_hash: "1e7bcd82"
+source_hash: "2d45374b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Tycho Brahe đo vị trí các hành tinh trong hai mươi năm bằng những dụng cụ lớn và mắt thường, chính xác đến khoảng 2 phút góc. Johannes Kepler đến làm việc với ông ở Praha năm 1600 và nhận nghiên cứu quỹ đạo của Sao Hỏa. Mô hình đường tròn tốt nhất của Kepler lệch khỏi một số vị trí đến 8 phút góc. Kepler tin số liệu hơn tin các đường tròn và tiếp tục làm việc. Trong cuốn *Astronomia nova* năm 1609, ông đưa ra elip và định luật diện tích [@kepler1609]. Ông tìm ra định luật III ngày 15 tháng 5 năm 1618 và công bố nó trong cuốn *Harmonices mundi* năm 1619 [@kepler1619]. Kepler không có nguyên nhân đúng cho định luật nào trong ba định luật.
+Tycho Brahe đo vị trí các hành tinh trong hai mươi năm bằng những dụng cụ lớn và mắt thường, chính xác đến khoảng 2 phút góc. Johannes Kepler đến làm việc với ông ở Praha năm 1600 và nhận nghiên cứu quỹ đạo của Sao Hỏa. Mô hình đường tròn tốt nhất của Kepler lệch khỏi một số vị trí đến 8 phút góc. Người khác có lẽ đã đổ lỗi cho số liệu. Kepler tin số liệu hơn tin các đường tròn và tiếp tục làm việc. Trong cuốn *Astronomia nova* năm 1609, ông đưa ra elip và định luật diện tích [@kepler1609]. Ông tìm ra định luật 3 ngày 15 tháng 5 năm 1618 và công bố nó trong cuốn *Harmonices mundi* năm 1619 [@kepler1619]. Kepler không có nguyên nhân đúng cho định luật nào trong ba định luật.
 
 Trong các lá thư từ tháng 11 năm 1679 đến tháng 1 năm 1680, Robert Hooke hỏi Isaac Newton về chuyển động của một hành tinh, xem nó như một chuyển động thẳng bị lực hút về Mặt Trời bẻ cong. Trong một lá thư ngày 6 tháng 1 năm 1680, ông đề xuất một lực hút giảm theo nghịch đảo bình phương khoảng cách, và trong một lá thư sau đó ông hỏi quỹ đạo là gì. Newton không trả lời các lá thư tháng 1, nhưng về sau ông nói rằng ông đã làm phép tính ngay khi ấy. Tháng 8 năm 1684, Edmond Halley đến Cambridge gặp Newton với cùng câu hỏi, và Newton nói rằng quỹ đạo là một elip. Tháng 11 năm 1684, ông gửi cho Halley một bản viết ngắn, *De motu*, và từ đó hình thành cuốn *Principia*, ra đời tháng 7 năm 1687 bằng tiền của Halley [@newton1687].
 
@@ -20,13 +20,13 @@ Chứng minh định luật diện tích của Newton, Mệnh đề 1 của Quy�
 
 ## Ứng dụng ngày nay
 
-- Mỗi vệ tinh GPS đi hai vòng quanh Trái Đất trong một ngày sao, trên quỹ đạo bán kính $26\,562\ \mathrm{km}$ mà @sec:gps tìm được từ định luật III. Máy thu tính vị trí của từng vệ tinh từ các yếu tố quỹ đạo mà vệ tinh phát xuống, gồm $a$, $e$ và các góc của chương này, cùng với những hiệu chỉnh nhỏ.
-- Năm 1995, Michel Mayor và Didier Queloz thấy ngôi sao 51 Pegasi lúc tiến lại gần ta, lúc lùi ra xa, với chu kì 4,2293 ngày và tốc độ khoảng 59 m/s [@mayor1995]. Định luật III, cùng với khối lượng của ngôi sao, đặt hành tinh của nó ở khoảng 0,05 au, chưa đến một phần bảy khoảng cách từ Sao Thủy đến Mặt Trời. Từ đó, hàng nghìn hành tinh của các ngôi sao khác đã được tìm thấy bằng cùng phương pháp này, và bằng sự mờ đi của ngôi sao khi một hành tinh đi ngang qua nó.
-- Gần như mọi khối lượng trong hệ Mặt Trời đều tìm được từ một quỹ đạo và định luật III: khối lượng Mặt Trời từ các hành tinh, khối lượng Sao Mộc từ các vệ tinh của nó (@exr:ganymede-jupiter), và khối lượng một tiểu hành tinh từ một tàu vũ trụ bay ngang qua hay bay quanh nó.
+- Mỗi vệ tinh GPS đi hai vòng quanh Trái Đất trong một ngày sao, trên quỹ đạo bán kính $26\,562\ \mathrm{km}$ mà @sec:gps tìm được từ định luật 3. Máy thu tính vị trí của từng vệ tinh từ các yếu tố quỹ đạo mà vệ tinh phát xuống, gồm $a$, $e$ và các góc của chương này, cùng với những hiệu chỉnh nhỏ.
+- Năm 1995, Michel Mayor và Didier Queloz thấy ngôi sao 51 Pegasi lúc tiến lại gần ta, lúc lùi ra xa, với chu kì 4,2293 ngày và tốc độ khoảng 59 m/s [@mayor1995]. Định luật 3, cùng với khối lượng của ngôi sao, đặt hành tinh của nó ở khoảng 0,05 au, chưa đến một phần bảy khoảng cách từ Sao Thủy đến Mặt Trời. Từ đó, hàng nghìn hành tinh của các ngôi sao khác đã được tìm thấy bằng cùng phương pháp này, và bằng sự mờ đi của ngôi sao khi một hành tinh đi ngang qua nó.
+- Gần như mọi khối lượng trong hệ Mặt Trời đều tìm được từ một quỹ đạo và định luật 3: khối lượng Mặt Trời từ các hành tinh, khối lượng Sao Mộc từ các vệ tinh của nó (@exr:ganymede-jupiter), và khối lượng một tiểu hành tinh từ một tàu vũ trụ bay ngang qua hay bay quanh nó.
 
 ## Đi tiếp đến đâu
 
-Các mục 12.5 đến 12.7 cho vật trung tâm chuyển động, điều này đưa cả hai khối lượng vào định luật III. Các mục này cũng dùng năng lượng của quỹ đạo cho sự thoát, cho việc chuyển từ quỹ đạo này sang quỹ đạo khác và cho các vệ tinh của Trái Đất. Chương 13 xét các hệ quy chiếu quay. Một người quan sát quay cùng vật thấy một lực li tâm $m\dot\theta^2 r = L^2/(mr^3)$, chính là lực ứng với số hạng $L^2/(2mr^2)$ trong thế năng hiệu dụng. Tập M3 (Cơ học giải tích) suy ra $\mathbf{L}$ không đổi và vectơ tâm sai không đổi từ các đối xứng của bài toán Kepler, bằng định lí Noether và phương pháp Hamilton và Jacobi. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) thêm lực hút của các hành tinh khác và khớp quỹ đạo với số liệu theo dõi. Trong Tập Q2 (Cơ học lượng tử), cùng thế năng hiệu dụng đó, với $L^2$ thay bằng $\ell(\ell+1)\hbar^2$, cho các mức năng lượng của nguyên tử hiđrô. Ở đó vectơ tâm sai giải thích vì sao các mức có $\ell$ khác nhau và cùng $n$ có cùng năng lượng. Trong Tập R2 (Thuyết tương đối rộng), thế năng hiệu dụng có thêm một số hạng theo $1/r^3$, và elip quay chậm; với Sao Thủy góc quay là 43″ mỗi thế kỉ.
+Các mục 12.5 đến 12.7 cho vật trung tâm chuyển động, điều này đưa cả hai khối lượng vào định luật 3. Các mục này cũng dùng năng lượng của quỹ đạo cho sự thoát, cho việc chuyển từ quỹ đạo này sang quỹ đạo khác và cho các vệ tinh của Trái Đất. Chương 13 xét các hệ quy chiếu quay. Một người quan sát quay cùng vật thấy một lực li tâm $m\dot\theta^2 r = L^2/(mr^3)$, chính là lực ứng với số hạng $L^2/(2mr^2)$ trong thế năng hiệu dụng. Tập M3 (Cơ học giải tích) suy ra $\mathbf{L}$ không đổi và vectơ tâm sai không đổi từ các đối xứng của bài toán Kepler, bằng định lí Noether và phương pháp Hamilton và Jacobi. Tập M9 (Cơ học thiên thể và Động lực học du hành vũ trụ) thêm lực hút của các hành tinh khác và khớp quỹ đạo với số liệu theo dõi. Trong Tập Q2 (Cơ học lượng tử), cùng thế năng hiệu dụng đó, với $L^2$ thay bằng $\ell(\ell+1)\hbar^2$, cho các mức năng lượng của nguyên tử hiđrô. Ở đó vectơ tâm sai giải thích vì sao các mức có $\ell$ khác nhau và cùng $n$ có cùng năng lượng. Trong Tập R2 (Thuyết tương đối rộng), thế năng hiệu dụng có thêm một số hạng theo $1/r^3$, và elip quay chậm; với Sao Thủy góc quay là 43″ mỗi thế kỉ.
 
 ## Sách tham khảo khác
 
