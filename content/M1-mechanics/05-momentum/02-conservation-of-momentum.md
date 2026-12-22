@@ -29,11 +29,11 @@ Lean checks the statement for two bodies A and B of fixed masses $m_A$ and $m_B$
 
 In the language of impulse: the impulse of B on A and the impulse of A on B are the areas of the two curves of @fig:two-body-forces. The curves are mirror images, so the areas are equal and opposite. Whatever momentum A loses, B gains. We do not need to know the shape of the force, nor how long the collision lasts.
 
-For the cars of the opening, car A of $\qty{0.152}{kg}$ moves at $\qty{0.80}{m/s}$ toward car B of $\qty{0.148}{kg}$, at rest. The total momentum before the collision is $(\qty{0.152}{kg})(\qty{0.80}{m/s}) = \qty{0.1216}{kg m/s}$. After it, the cars move together at a speed $v$, with the total momentum $(\qty{0.300}{kg})\,v$. The two are equal, so $v = \qty{0.1216}{kg m/s}/\qty{0.300}{kg} = \qty{0.405}{m/s}$. The measured speed after the collision agrees with this within its error bar of $\qty{0.02}{m/s}$.
+Try this on the cars of the opening. Car A of $\qty{0.152}{kg}$ moves at $\qty{0.80}{m/s}$ toward car B of $\qty{0.148}{kg}$, at rest. So the total momentum before the collision is $(\qty{0.152}{kg})(\qty{0.80}{m/s}) = \qty{0.1216}{kg m/s}$. After it, the cars move together at a speed $v$, with the total momentum $(\qty{0.300}{kg})\,v$. The two are equal, so $v = \qty{0.1216}{kg m/s}/\qty{0.300}{kg} = \qty{0.405}{m/s}$. The measured speed after the collision agrees with this within its error bar of $\qty{0.02}{m/s}$.
 
 ## Systems and their boundary
 
-The argument works for any number of bodies. First we choose a *[system]{.idx key="system of bodies"}*: a set of bodies that we draw inside a boundary, as in @fig:isolated-system-boundary. A force between two bodies of the system is an internal force. A force from a body outside the boundary on a body inside is an external force. The choice is ours, and a good choice makes the problem easy.
+The argument works for any number of bodies, but then there are many forces, and we must say which ones cancel. So we first choose a *[system]{.idx key="system of bodies"}*: a set of bodies that we draw inside a boundary, as in @fig:isolated-system-boundary. A force between two bodies of the system is an internal force. A force from a body outside the boundary on a body inside is an external force. The choice is ours, and a good choice makes the problem easy.
 
 ::: figure fig:isolated-system-boundary {fig=m1-05-isolated-system-boundary width=1}
 The system of two cars inside a dashed boundary. The forces of the cars on each other are internal, and they cancel in pairs. The weights and the normal forces of the floor are external; on a level floor they add to zero.
@@ -57,19 +57,19 @@ Let $\mathbf{F}_{ji}$ be the force of particle $j$ on particle $i$, and $\mathbf
 Lean checks the two parts for a system of a finite number of particles. Particle $i$ obeys the second law with the net force $\sum_j \mathbf{F}_{ji} + \mathbf{F}^\text{ext}_i$, and the internal forces obey the third law, $\mathbf{F}_{ji} = -\mathbf{F}_{ij}$. Then the derivative of $\mathbf{p}_\text{tot}$ at each time is the sum of the external forces. When all the external forces are zero, $\mathbf{p}_\text{tot}$ at each time is equal to its value at $t = 0$.
 :::
 
-This is the **conservation of momentum**. It holds for each component on its own. When only the vertical external forces fail to cancel, as for bodies on a level track or in free fall, the horizontal component of $\mathbf{p}_\text{tot}$ still stays the same.
+This is the **conservation of momentum**. It holds for each component on its own. For bodies on a level track or in free fall, only the vertical external forces fail to cancel. Then the horizontal component of $\mathbf{p}_\text{tot}$ still stays the same.
 
-The law does not care what the internal forces are. Springs, clay, glue, friction between the bodies and explosions all cancel in pairs. In a collision where the bodies stick and get warm, the energy of motion is lost, but the momentum is not. The chapter on collisions uses both facts together.
+The law holds whatever the internal forces are. Springs, clay, glue, friction between the bodies and explosions all cancel in pairs. In a collision where the bodies stick and get warm, energy of motion is lost, but momentum is not. The chapter on collisions uses both facts together.
 
 ## Short events
 
-No real system is isolated. The cars of the opening roll with a little friction, and a football in a kick feels its weight. Still, @eq:system-momentum gives the change of $\mathbf{p}_\text{tot}$ in a time $\Delta t$ as the external impulse $\mathbf{F}_\text{ext}\,\Delta t$, at most. In a short event the internal forces are large and the time is small. The external forces stay at their usual size, so their impulse in the short time is small.
+No real system is isolated. The cars of the opening roll with a little friction, and a football in a kick feels its weight. May we use the law for them at all? For a short event we may. By @eq:system-momentum, the change of $\mathbf{p}_\text{tot}$ in a time $\Delta t$ is the external impulse, at most $\mathbf{F}_\text{ext}\,\Delta t$. In a short event the internal forces are large, but the external forces stay at their usual size. So their impulse in the short time is small.
 
 For the kick, @ex:kick-impulse found the impulse of the weight to be 0.3 percent of the impulse of the foot. For the cars, the rolling friction of the floor slows them by about $\qty{0.02}{m/s^2}$. In the $\qty{0.6}{s}$ of the record it changes $p_\text{tot}$ by $(\qty{0.300}{kg})(\qty{0.02}{m/s^2})(\qty{0.6}{s}) = \qty{0.0036}{kg m/s}$, which is 3 percent and about one error bar of the sum. During the collision itself, which lasts at most about $\qty{12}{ms}$ (@lab:toy-car-collisions), the change is at least fifty times smaller. So we use the conservation of momentum across a short event, from the instant before it to the instant after it, even when outside forces act.
 
 ## Recoil
 
-Before a gun fires, the gun and the bullet are at rest, and the total momentum is zero. The powder gas pushes the bullet forward and the gun back, with internal forces. The instant after the shot the total momentum is still zero, so the gun moves back. This is **recoil**. @fig:recoil-gun shows the momenta of a rifle and its bullet.
+Fire a rifle, and it kicks back against your shoulder. Before the shot, the gun and the bullet are at rest, and the total momentum is zero. The powder gas pushes the bullet forward and the gun back, but these are internal forces. So the instant after the shot the total momentum is still zero. The bullet carries momentum forward, so the gun must carry the same amount back. This is **recoil**. @fig:recoil-gun shows the momenta of a rifle and its bullet.
 
 ::: figure fig:recoil-gun {fig=m1-05-recoil-gun width=1}
 A rifle and its bullet before and after the shot. Before, the total momentum is zero. After, the momentum of the bullet to the right and the momentum of the rifle to the left have the same size, $\qty{8}{kg m/s}$, and they still add to zero.
@@ -85,7 +85,7 @@ With the numbers, $v_r = -(\qty{0.010}{kg})(\qty{800}{m/s})/(\qty{4.0}{kg}) = -\
 A person of mass $\qty{60}{kg}$ stands at rest on smooth ice and throws a ball of $\qty{5.0}{kg}$ forward at $\qty{8.0}{m/s}$. The ice gives almost no horizontal force, so the horizontal momentum stays zero: $(\qty{60}{kg})\,v + (\qty{5.0}{kg})(\qty{8.0}{m/s}) = 0$. The person slides back at $v = -\qty{0.67}{m/s}$.
 :::
 
-Now return to the prediction of the person on the skateboard. The person moves backward. The two momenta are equal and opposite, so the speeds are in the inverse ratio of the masses. A person of $\qty{60}{kg}$ who throws a ball of $\qty{10}{kg}$ moves at one sixth of the speed of the ball. A heavier ball sends the person back faster, as @fig:skater-throws-ball shows. The person and the ball together keep a total momentum of zero, and the point between them that @sec:centre-of-mass calls the centre of mass does not move.
+Now return to your prediction for the person on the skateboard. The person moves backward. The two momenta are equal and opposite, so the speeds are in the inverse ratio of the masses. A person of $\qty{60}{kg}$ who throws a ball of $\qty{10}{kg}$ moves at one sixth of the speed of the ball. A heavier ball at the same speed sends the person back faster, as @fig:skater-throws-ball shows. The person and the ball together keep a total momentum of zero. The point between them that @sec:centre-of-mass calls the centre of mass does not move.
 
 ::: figure fig:skater-throws-ball {fig=m1-05-skater-throws-ball interactive=skater-throws-ball width=1}
 A person of $\qty{60}{kg}$ on a skateboard throws a ball at $\qty{3}{m/s}$, for three masses of the ball: $\qty{2}{kg}$, $\qty{10}{kg}$ and $\qty{30}{kg}$. The drawing shows the positions one second after the throw. The person rolls back at $\qty{0.1}{m/s}$, $\qty{0.5}{m/s}$ and $\qty{1.5}{m/s}$. The dashed line, at the centre of mass of the person and the ball, does not move. On the site you set the two masses and the speed of the throw.

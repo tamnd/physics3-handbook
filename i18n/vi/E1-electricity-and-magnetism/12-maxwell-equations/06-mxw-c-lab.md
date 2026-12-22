@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: tốc độ ánh sáng trên bàn học"
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/06-mxw-c-lab.md
-source_hash: "3bf7d3a6"
+source_hash: "c8dbef66"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Weber và Kohlrausch tìm $1/\sqrt{\mu_0\varepsilon_0}$ từ một điện tích được đo theo hai cách. Bạn có thể tìm nó từ hai bài thực hành của tập này. Tụ điện lá nhôm của Chương 5 cho $\varepsilon_0$ từ một điện dung, và các cuộn dây của Chương 8 cho $\mu_0$ từ một từ trường hoặc một lực. Không bài nào dùng ánh sáng, và không bài nào đo một tốc độ.
+Weber và Kohlrausch tìm $1/\sqrt{\mu_0\varepsilon_0}$ từ một điện tích được đo theo hai cách. Nếu đã làm hai bài thực hành của tập này, bạn cũng đã đo nó rồi, có lẽ mà không để ý. Tụ điện lá nhôm của Chương 5 cho $\varepsilon_0$ từ một điện dung, và các cuộn dây của Chương 8 cho $\mu_0$ từ một từ trường hoặc một lực. Không bài nào dùng ánh sáng, và không bài nào đo một tốc độ. Ghép hai kết quả lại, ta được một tốc độ.
 
 ::: lab lab:mxw-speed-of-light (Tốc độ ánh sáng từ hai bài thực hành trên bàn) {kind=home kit=maker}
 *Dụng cụ.* Kết quả $\varepsilon_0$ của bạn từ tụ điện lá nhôm (@lab:cap-epsilon0), kèm độ bất định của nó. Kết quả $\mu_0$ của bạn từ từ trường của một cuộn dây (@lab:bsv-coil-field) hoặc từ cân cuộn dây (@lab:bsv-coil-balance), cũng kèm độ bất định. Một máy tính bỏ túi. @fig:mxw-lab-setup nhắc lại hai cách bố trí.
@@ -30,12 +30,12 @@ Hai bài thực hành trên bàn, vẽ dưới dạng sơ đồ và không theo 
 
 ## Sự lan truyền của độ bất định
 
-Kết quả phụ thuộc vào hai đại lượng đầu vào qua các lũy thừa, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. Với một tích các lũy thừa, độ bất định tương đối của kết quả suy ra từ độ bất định tương đối của các đầu vào. Ta dùng [phương pháp delta]{.idx} của thống kê (math3:P2, Chương 2).
+Bạn biết tốc độ này chính xác đến đâu? Nó phụ thuộc vào hai đại lượng đầu vào qua các lũy thừa, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. Với một tích các lũy thừa, độ bất định tương đối của kết quả suy ra từ độ bất định tương đối của các đầu vào. Ta dùng [phương pháp delta]{.idx} của thống kê (math3:P2, Chương 2).
 
 ::: derivation der:mxw-c-uncertainty (Độ bất định của tốc độ)
 Lấy logarit: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. Một thay đổi nhỏ $\delta\varepsilon_0$ làm $\ln\varepsilon_0$ thay đổi $\delta\varepsilon_0/\varepsilon_0$, nên nó làm $\ln c_\text{lab}$, tức là thay đổi tương đối của $c_\text{lab}$, thay đổi $-\tfrac12 u_\varepsilon$. Tương tự, $\delta\mu_0$ làm nó thay đổi $-\tfrac12 u_\mu$. Hai bài thực hành tách biệt nhau, nên sai số của chúng độc lập, và các sai số độc lập cộng theo bình phương:
 $$ \frac{\delta c_\text{lab}}{c_\text{lab}} = \frac12\sqrt{u_\varepsilon^2 + u_\mu^2} . $$ {#eq:mxw-c-uncertainty}
-Căn bậc hai làm mỗi độ bất định tương đối giảm một nửa. Một tốc độ tính từ hai đầu vào, mỗi đầu vào biết đến 4 phần trăm, được biết đến 2,8 phần trăm.
+Căn bậc hai làm mỗi độ bất định tương đối giảm một nửa. Vậy tốc độ được biết chính xác hơn các đầu vào: nếu mỗi đầu vào có độ bất định 4 phần trăm thì tốc độ có độ bất định 2,8 phần trăm.
 :::
 
 ::: lean der:mxw-c-uncertainty
@@ -67,10 +67,10 @@ $$ c_\text{lab} = \qty{3.00(6)e8}{m/s} . $$
 @fig:mxw-lab-budget cho thấy tụ điện lá nhôm quyết định độ bất định: phần của nó lớn hơn phần của mỗi bài thực hành với cuộn dây. Muốn làm tốt hơn, hãy cải thiện $\varepsilon_0$ trước. Trong bài thực hành của Chương 5, khe giữa hai lá là điểm yếu, nên một miếng đệm dày hơn với độ dày đã biết, như một tấm kính, giúp ích nhiều nhất.
 
 ::: figure fig:mxw-lab-budget {fig=e1-12-lab-budget width=1}
-(a) Độ bất định của $c_\text{lab}$ đến từ đâu: phần của mỗi đầu vào, bằng một nửa độ bất định tương đối của nó, và tổng cho mỗi cặp bài thực hành. (b) Hai kết quả thực hành cho $c$ và kết quả của Weber và Kohlrausch, kèm độ bất định, so với giá trị chính xác.
+(a) Độ bất định của $c_\text{lab}$ do đâu mà có: phần của mỗi đầu vào, bằng một nửa độ bất định tương đối của nó, và tổng cho mỗi cặp bài thực hành. (b) Hai kết quả thực hành cho $c$ và kết quả của Weber và Kohlrausch, kèm độ bất định, so với giá trị chính xác.
 :::
 
-Bài thực hành đo một tốc độ từ một điện dung và một lực từ, như Weber và Kohlrausch đã làm. Ý nghĩa của nó thay đổi năm 2019. Từ năm 1983, mét được định nghĩa sao cho $c$ là chính xác, và từ năm 2019 điện tích nguyên tố cũng chính xác (@sec:bsv-parallel-wires). Vì vậy bây giờ $\mu_0$ được đo, và $\varepsilon_0 = 1/(\mu_0 c^2)$ suy ra từ nó. Bài thực hành của bạn giờ là một phép kiểm tra các phương trình Maxwell, vốn gắn tốc độ ánh sáng với hai hằng số của các lực, chứ không phải một phép đo $c$.
+Bạn đã tìm ra một tốc độ từ một điện dung và một từ trường hoặc một lực từ, gần giống như Weber và Kohlrausch tìm ra nó từ một điện tích. Nhưng ý nghĩa của một bài thực hành như vậy đã thay đổi. Từ năm 1983, mét được định nghĩa sao cho $c$ là chính xác, và từ năm 2019 điện tích nguyên tố cũng chính xác (@sec:bsv-parallel-wires). Vì vậy bây giờ $\mu_0$ được đo, và $\varepsilon_0 = 1/(\mu_0 c^2)$ suy ra từ nó. Bài thực hành của bạn giờ là một phép kiểm tra các phương trình Maxwell, vốn gắn tốc độ ánh sáng với hai hằng số của các lực, chứ không phải một phép đo $c$.
 
 ::: check chk:mxw-c-lab
 1. $\varepsilon_0$ của bạn có độ bất định 6 phần trăm và $\mu_0$ của bạn có độ bất định 2 phần trăm. Độ bất định của $c_\text{lab}$ là bao nhiêu?

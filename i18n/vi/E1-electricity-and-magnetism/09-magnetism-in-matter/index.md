@@ -1,31 +1,31 @@
 ---
 title: Từ tính của vật chất
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/index.md
-source_hash: "dda78a21"
+source_hash: "b4f88587"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
 ::: figure fig:mmt-opening {fig=e1-09-opening width=1}
-(a) Một ống hút được cân bằng trên một cây kim, mỗi đầu gắn một quả nho, nhìn từ trên xuống. Một chồng bốn nam châm đĩa được đưa lại gần một quả nho, và quả nho dịch ra xa nó; đường viền nét đứt chỉ vị trí của ống hút sau khi quay. (b) Cũng chồng nam châm đó nhấc một cây đinh sắt. Hình vẽ theo đúng tỉ lệ.
+(a) Một ống hút được cân bằng trên một đầu ghim, mỗi đầu gắn một quả nho, nhìn từ trên xuống. Một chồng bốn nam châm đĩa được đưa lại gần một quả nho, và quả nho dịch ra xa nó; đường viền nét đứt chỉ vị trí của ống hút sau khi quay. (b) Cũng chồng nam châm đó nhấc một cây đinh sắt. Hình vẽ theo đúng tỉ lệ.
 :::
 
-Đưa một nam châm mạnh lại gần một cây đinh sắt, cây đinh nhảy tới nó. Đưa nó lại gần một đồng xu bằng đồng, dường như không có gì xảy ra. Bây giờ hãy cân bằng một ống hút trên một cây kim, gắn một quả nho vào mỗi đầu, và đưa nam châm lại gần một quả nho. Quả nho từ từ dịch ra xa, như @fig:mmt-opening cho thấy. Quả nho phần lớn là nước, và nam châm đẩy nước ra xa. Nam châm không chỉ hút sắt: nó tác dụng lên mọi vật chất, nhưng với hầu hết vật chất thì yếu đến mức bạn cần một cái cân thật nhạy và yên tĩnh mới thấy được.
+Đưa một nam châm mạnh lại gần một cây đinh sắt, cây đinh nhảy tới nó. Đưa nó lại gần một đồng xu bằng đồng, dường như không có gì xảy ra. Bây giờ hãy cân bằng một ống hút trên một đầu ghim, gắn một quả nho vào mỗi đầu, và đưa nam châm lại gần một quả nho. Quả nho từ từ dịch ra xa, như @fig:mmt-opening cho thấy. Quả nho phần lớn là nước, và nam châm đẩy nước ra xa. Nam châm không chỉ hút sắt: nó tác dụng lên mọi vật chất, nhưng với hầu hết vật chất, tác dụng ấy yếu đến mức phải có một cái cân thật nhạy và đứng yên mới thấy được.
 
-Câu hỏi của chương này là: vì sao nam châm hút được sắt mà không hút đồng, và vì sao một quả nho dịch ra xa một nam châm mạnh? Câu trả lời nằm ở các nguyên tử. Các electron của nguyên tử chuyển động, và điện tích chuyển động là một dòng điện. Chương 7 và Chương 8 đã chỉ ra rằng dòng điện tạo ra từ trường và từ trường tác dụng lên dòng điện. Vậy mỗi nguyên tử là một vòng dòng điện rất nhỏ, một nam châm nhỏ, và một mẩu vật chất là một tập hợp khoảng $10^{23}$ nam châm như thế. Nam châm tác dụng lên vật chất thế nào là tuỳ vào cách các nam châm nhỏ này đáp ứng với từ trường của nó: chúng có thể quay ngược lại từ trường, như trong nước, quay theo nó một chút, như trong nhôm, hoặc xếp thẳng hàng theo nó và theo nhau, như trong sắt.
+Vậy vì sao nam châm hút được sắt mà không hút đồng, và vì sao một quả nho dịch ra xa một nam châm mạnh? Câu trả lời nằm ở các nguyên tử. Các electron của nguyên tử chuyển động, và điện tích chuyển động là một dòng điện. Chương 7 và Chương 8 đã chỉ ra rằng dòng điện tạo ra từ trường và từ trường tác dụng lên dòng điện. Vậy một nguyên tử có thể là một vòng dòng điện rất nhỏ, tức một nam châm nhỏ, và một mẩu vật chất chứa khoảng $10^{23}$ nguyên tử. Nam châm tác dụng lên vật chất thế nào là tùy vào cách các nguyên tử phản ứng với từ trường của nó. Trong nước, chúng không có mômen riêng, và từ trường tạo ra cho chúng một mômen nhỏ ngược hướng với nó. Trong nhôm, từ trường làm các nam châm nhỏ quay theo nó một chút. Trong sắt, chúng xếp thẳng hàng theo từ trường và theo nhau.
 
-Chương này đi từ các nguyên tử lên đến khối vật chất. Nó định nghĩa độ từ hoá $\mathbf{M}$, tức mômen từ trên một đơn vị thể tích, chỉ ra rằng một vật bị từ hoá tác dụng đúng như một tập hợp dòng điện trên bề mặt của nó, và đưa vào trường $\mathbf{H}$, chỉ phụ thuộc vào các dòng điện mà ta điều khiển được. Sau đó nó chia vật chất thành ba loại theo cách đáp ứng: nghịch từ, thuận từ và sắt từ.
+Chương này đi từ các nguyên tử lên đến khối vật chất. Nó định nghĩa độ từ hóa $\mathbf{M}$, tức mômen từ trên một đơn vị thể tích, chỉ ra rằng một vật bị từ hóa tác dụng đúng như một tập hợp dòng điện trên bề mặt của nó, và đưa vào trường $\mathbf{H}$, chỉ phụ thuộc vào các dòng điện mà ta điều khiển được. Sau đó nó chia vật chất thành ba loại theo cách phản ứng: nghịch từ, thuận từ và sắt từ.
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
-- mô hình hoá một nguyên tử như một vòng dòng điện có mômen từ, liên hệ mômen với mômen động lượng, và nói mô hình cổ điển này sai ở đâu;
+- mô hình hóa một nguyên tử như một vòng dòng điện có mômen từ, liên hệ mômen với mômen động lượng, và nói mô hình cổ điển này sai ở đâu;
 - tính từ trường của một lưỡng cực từ và nói nó giảm nhanh thế nào theo khoảng cách;
 - định nghĩa $\mathbf{M}$, dòng điện liên kết, $\mathbf{H}$, $\chi_m$ và $\mu_r$, và tính các trường trong một thanh vật chất dài đặt trong một ống dây;
 - phân biệt tính nghịch từ, thuận từ và sắt từ theo dấu và độ lớn của $\chi_m$ và theo ảnh hưởng của nhiệt độ;
 - ước lượng lực của một nam châm lên một quả nho, và từ trường nâng được một con ếch;
-- đọc một chu trình từ trễ: từ dư, lực kháng từ và năng lượng mất đi trong mỗi chu trình;
+- đọc một chu trình từ trễ: cảm ứng từ dư, lực kháng từ và năng lượng mất đi trong mỗi chu trình;
 - đo mômen của một nam châm đĩa bằng điện thoại từ sự giảm theo $1/r^3$ của từ trường của nó.
 
 ## Bạn đã sẵn sàng chưa?
@@ -36,7 +36,7 @@ Chương này dùng từ trường của dòng điện, lực và mômen lực c
 1. Một vòng dây tròn bán kính $\qty{2.0}{cm}$ mang dòng điện $\qty{3.0}{A}$. Mômen từ của nó bằng bao nhiêu, và hướng theo chiều nào? (Chương 7)
 2. Một ống dây dài có 800 vòng trên chiều dài $\qty{0.40}{m}$ và mang dòng $\qty{0.50}{A}$. Từ trường bên trong nó bằng bao nhiêu? (@sec:bsv-ampere)
 3. Từ trường trên trục của một vòng dây tròn bán kính $a$ mang dòng $I$, tại khoảng cách $z$ tính từ tâm của nó, bằng bao nhiêu? (@sec:bsv-biot-savart)
-4. Một mômen từ $\mathbf{m}$ nằm trong một từ trường đều $\mathbf{B}$. Năng lượng của nó bằng bao nhiêu, và nó có xu hướng quay theo chiều nào? (Chương 7)
+4. Một mômen từ $\mathbf{m}$ nằm trong một từ trường đều $\mathbf{B}$. Năng lượng của nó bằng bao nhiêu, và từ trường làm nó quay theo chiều nào? (Chương 7)
 5. Ở xa một lưỡng cực điện, độ lớn điện trường của nó thay đổi thế nào khi khoảng cách tăng gấp đôi? (Chương 2)
 :::
 

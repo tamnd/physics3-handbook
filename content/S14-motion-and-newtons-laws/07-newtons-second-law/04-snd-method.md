@@ -68,7 +68,7 @@ Bolt's mean speed over each 10 m of the Berlin final, plotted at the middle of i
 ::: example ex:snd-skater (The force that stops a skater)
 A skater of mass $m = \qty{60}{kg}$ glides at \qty{5.0}{m/s} on level ice. She turns her blades across her path and stops in \qty{2.0}{s}. Assume a constant net force. Find it, and find how far she slides as she stops.
 
-*One body:* the skater. *Its forces:* along the ice, the push of the ice on her blades, backward. Up and down, her weight and the push of the ice up, which balance, @fig:snd-skater. *An axis:* along her path, positive forward.
+*One body:* the skater. *Its forces:* along the ice, the friction of the ice on her blades, backward (Chapter 10). Up and down, her weight and the push of the ice up, which balance, @fig:snd-skater. *An axis:* along her path, positive forward.
 
 Her velocity changes from $v_0 = \qty{5.0}{m/s}$ to $v = 0$ in $t = \qty{2.0}{s}$, so by @eq:acc-definition
 $$ a = \frac{v - v_0}{t} = \frac{0 - \qty{5.0}{m/s}}{\qty{2.0}{s}} = \qty{-2.5}{m/s^2}. $$
@@ -79,7 +79,7 @@ Check: the net force points backward, against her velocity, so she slows down, a
 :::
 
 ::: figure fig:snd-skater {fig=s14-07-skater width=1}
-The skater of @ex:snd-skater. (a) She slides forward (open arrow), and the push of the ice on her blades points backward, so her acceleration (thin arrow) points backward too. Her weight and the push of the ice up balance. (b) Her velocity against the time falls in a straight line to zero; the shaded triangle is the distance she slides.
+The skater of @ex:snd-skater. (a) She slides forward (open arrow), and her acceleration (thin arrow) points backward. (b) The forces on her: the friction of the ice on her blades points backward, and her weight and the push of the ice up balance. (c) Her velocity against the time falls in a straight line to zero; the shaded triangle is the distance she slides.
 :::
 
 ## A sled pulled on snow

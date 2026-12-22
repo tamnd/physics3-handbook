@@ -1,22 +1,22 @@
 ---
 title: Cân Trái Đất
 source: content/M1-mechanics/11-gravitation/06-cavendish.md
-source_hash: "450cc1a8"
+source_hash: "2b74edaa"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Trường tại mặt đất cho tích $GM_\oplus = g_\text{s}R_\oplus^2$, và quỹ đạo của các vệ tinh cho tích này với rất nhiều chữ số. Muốn tìm riêng khối lượng $M_\oplus$, hay [khối lượng riêng trung bình của Trái Đất]{.idx key="khối lượng riêng của Trái Đất"}, ta phải biết $G$. Để tìm $G$, ta phải đo lực hút giữa hai vật có khối lượng đã biết trong phòng thí nghiệm. @ex:two-balls đã cho thấy lực hút này chỉ vào khoảng một phần tỉ trọng lượng của các vật. [Henry Cavendish]{.idx key="Cavendish, Henry"} đã đo nó vào năm 1798 bằng một chiếc cân do [John Michell]{.idx key="Michell, John"} thiết kế và chế tạo [@cavendish1798]. Mục này giải thích chiếc cân của ông, tìm $G$ từ nó, và cho biết vì sao đến nay $G$ vẫn là hằng số cơ bản được biết kém chính xác nhất.
+Làm sao cân được Trái Đất? Ta không thể đặt nó lên một cái cân. Trường tại mặt đất chỉ cho tích $GM_\oplus = g_\text{s}R_\oplus^2$, và quỹ đạo của các vệ tinh cũng cho chính tích ấy, với rất nhiều chữ số. Muốn có riêng khối lượng $M_\oplus$, hay [khối lượng riêng trung bình của Trái Đất]{.idx key="khối lượng riêng của Trái Đất"}, ta phải biết $G$. Nghĩa là ta phải đo lực hút giữa hai vật có khối lượng đã biết, ngay trong phòng thí nghiệm. @ex:two-balls đã cho thấy lực hút này nhỏ đến mức nào: khoảng một phần tỉ trọng lượng của các vật. [Henry Cavendish]{.idx key="Cavendish, Henry"} đã đo nó vào năm 1798 bằng một chiếc cân do [John Michell]{.idx key="Michell, John"} thiết kế và chế tạo [@cavendish1798]. Mục này giải thích chiếc cân của ông, tìm $G$ từ nó, và cho biết vì sao đến nay $G$ vẫn là hằng số cơ bản được biết kém chính xác nhất.
 
 ## Cân xoắn
 
-Một thanh nhẹ được treo tại điểm giữa vào một sợi dây mảnh thẳng đứng. Mỗi đầu thanh mang một quả cầu nhỏ. Đó là một **cân xoắn**. Khi một mômen lực làm thanh quay một góc $\theta$ quanh sợi dây, sợi dây bị xoắn, và nó tác dụng ngược lại một mômen lực
+Muốn cảm nhận một lực rất nhỏ, ta cần một thứ dễ bị lực làm lệch đi. Hãy treo một thanh nhẹ tại điểm giữa vào một sợi dây mảnh thẳng đứng, mỗi đầu thanh gắn một quả cầu nhỏ. Đó là một **cân xoắn**. Khi một mômen lực làm thanh quay một góc $\theta$ quanh sợi dây, sợi dây bị xoắn, và nó tác dụng ngược lại một mômen lực
 $$ \tau = -\kappa\theta , $$ {#eq:torsion-torque}
 trong đó $\kappa$ là hằng số xoắn của sợi dây. Một sợi dây dài và mảnh có $\kappa$ nhỏ, nên một mômen lực nhỏ cũng cho một góc lớn.
 
-Bạn không cần biết sợi dây để tìm $\kappa$. Hãy quay thanh đi một chút rồi buông ra. Với @eq:torsion-torque, định luật chuyển động quay của Chương 8, $\tau = I\alpha$, cho $I\ddot\theta = -\kappa\theta$, phương trình của dao động điều hòa. Thanh dao động quanh vị trí cân bằng với chu kì
+Bạn không cần biết gì về sợi dây để tìm $\kappa$. Hãy quay thanh đi một chút rồi buông ra. Với @eq:torsion-torque, định luật chuyển động quay của Chương 8, $\tau = I\alpha$, cho $I\ddot\theta = -\kappa\theta$, phương trình của dao động điều hòa. Thanh dao động quanh vị trí cân bằng với chu kì
 $$ T = 2\pi\sqrt{\frac{I}{\kappa}} , \qquad \text{so} \qquad \kappa = \frac{4\pi^2 I}{T^2} . $$ {#eq:torsion-period}
-Ở đây $I$ là mômen quán tính của thanh và hai quả cầu nhỏ đối với sợi dây. Với hai quả cầu nhỏ khối lượng $m$ ở hai đầu một thanh dài $L$, bỏ qua khối lượng của thanh, $I = 2m(L/2)^2 = \tfrac12 mL^2$. Vậy chu kì, một khoảng thời gian mà đồng hồ đo được chính xác, cho ta hằng số xoắn.
+Ở đây $I$ là mômen quán tính của thanh và hai quả cầu nhỏ đối với sợi dây. Với hai quả cầu nhỏ khối lượng $m$ ở hai đầu một thanh dài $L$, bỏ qua khối lượng của thanh, $I = 2m(L/2)^2 = \tfrac12 mL^2$. Đồng hồ đo chu kì rất chính xác, và chu kì cho ta hằng số xoắn.
 
 ## Thí nghiệm của Cavendish
 
@@ -55,12 +55,12 @@ Góc quay của thanh theo thời gian, với các số liệu của @ex:cavendi
 
 ## Khối lượng riêng của Trái Đất
 
-Cavendish không phát biểu kết quả của mình dưới dạng một giá trị của $G$. Ông so sánh lực hút của các quả cầu lớn với lực hút của Trái Đất lên chính các quả cầu nhỏ đó, và tìm được khối lượng riêng của Trái Đất so với nước. Hai dạng này là cùng một kết quả. Với một Trái Đất hình cầu có khối lượng riêng trung bình $\rho$, $g_\text{s} = GM_\oplus/R^2$ với $M_\oplus = \tfrac43\pi R^3\rho$, nên
+Cavendish không phát biểu kết quả của mình dưới dạng một giá trị của $G$. Ông so sánh lực hút của các quả cầu lớn với lực hút của Trái Đất lên chính các quả cầu nhỏ đó, và tìm được khối lượng riêng của Trái Đất so với nước. Hai cách nói này chỉ là một kết quả. Với một Trái Đất hình cầu có khối lượng riêng trung bình $\rho$, $g_\text{s} = GM_\oplus/R^2$ với $M_\oplus = \tfrac43\pi R^3\rho$, nên
 $$ \rho = \frac{3g_\text{s}}{4\pi G R} \qquad\text{and}\qquad G = \frac{3g_\text{s}}{4\pi \rho R} . $$ {#eq:density-earth}
 
 Cavendish đã thực hiện 29 phép đo. @fig:cavendish-29-values trình bày chúng, theo bảng của Stigler [@stigler1977]. Giá trị trung bình của chúng bằng 5,448 lần khối lượng riêng của nước, và độ lệch chuẩn của chúng là 0,22. Vậy độ bất định chuẩn của giá trị trung bình là $0{,}22/\sqrt{29} = 0{,}041$, và kết quả là
 $$ \rho = \qty{5448(41)}{kg/m^3} . $$
-Cavendish công bố giá trị trung bình là 5,48. Nếu đọc giá trị thứ ba, 4,88, thành 5,88, thì giá trị trung bình của 29 số là 5,48. Vậy giá trị trung bình được công bố có một lỗi tính toán, và giá trị trung bình của chính các số liệu của ông là 5,448.
+Cavendish công bố giá trị trung bình là 5,48. Nếu đọc giá trị thứ ba, 4,88, thành 5,88, thì giá trị trung bình của 29 số là 5,48. Vậy giá trị được công bố có một lỗi tính toán nhỏ. Giá trị trung bình của chính các số liệu của ông là 5,448.
 
 ::: figure fig:cavendish-29-values {fig=m1-11-cavendish-29-values width=0.9}
 Hai mươi chín giá trị khối lượng riêng của Trái Đất, so với nước, mà Cavendish đo được năm 1798, theo đúng thứ tự [@cavendish1798; @stigler1977]. Đường liền nét là giá trị trung bình của chúng, 5,448. Dải tô màu rộng một độ bất định chuẩn của giá trị trung bình, 0,041, về mỗi phía. Đường nét đứt là giá trị ngày nay, 5,513. Sau giá trị thứ sáu, Cavendish đổi sang một sợi dây cứng hơn.
@@ -84,11 +84,11 @@ Từ năm 1798 đến nay, nhiều phòng thí nghiệm đã đo $G$, bằng câ
 $$ G = \const[full]{G} , $$
 với độ bất định chuẩn tương đối 2,2 phần trên $10^5$ [@mohr2025]. Khối lượng của electron và của proton được biết với độ bất định khoảng 3 phần trên $10^{10}$, chính xác hơn trên mười nghìn lần. Ba điều làm cho $G$ khó đo.
 
-- Lực rất nhỏ. Lực hút giữa các vật đặt trên bàn có cỡ $10^{-9}$ trọng lượng của chúng. Vì thế những lực nhỏ do dòng không khí, điện tích, nam châm và sự thay đổi nhiệt độ cạnh tranh với nó.
-- Không gì che chắn được lực hấp dẫn. Mọi khối lượng gần chiếc cân, từ các bức tường, người đọc số đến nước trong lòng đất, cũng hút các quả cầu. Người làm thí nghiệm phải tính hoặc triệt tiêu tất cả các lực hút này.
+- Lực rất nhỏ. Giữa các vật đặt trên bàn, lực hút chỉ cỡ $10^{-9}$ trọng lượng của chúng. Vì thế những lực nhỏ do dòng không khí, điện tích, nam châm và sự thay đổi nhiệt độ có thể sánh với nó.
+- Không gì che chắn được lực hấp dẫn. Mọi khối lượng gần chiếc cân, từ các bức tường, người làm thí nghiệm đến nước trong lòng đất, cũng hút các quả cầu. Người làm thí nghiệm phải tính hoặc triệt tiêu tất cả các lực hút này.
 - Một sợi dây thật không phải là một lò xo lí tưởng. Hằng số xoắn của nó thay đổi một chút theo tốc độ xoắn, nên $\kappa$ tìm từ chu kì không đúng hẳn bằng $\kappa$ của một độ lệch chậm.
 
-Các giá trị của những thí nghiệm tốt nhất trong vài thập kỉ gần đây khác nhau nhiều hơn độ bất định mà chúng công bố. Vì thế CODATA tăng độ bất định của các phép đo trước khi lấy trung bình [@mohr2025]. Vậy độ bất định của $G$ không do một thí nghiệm riêng lẻ nào quyết định. Nó phản ánh sự bất đồng giữa các thí nghiệm.
+Ngay cả những thí nghiệm tốt nhất trong vài thập kỉ gần đây cũng cho kết quả khác nhau nhiều hơn độ bất định mà chúng công bố. Vì thế CODATA tăng độ bất định của các phép đo trước khi lấy trung bình [@mohr2025]. Vậy độ bất định của $G$ không do một thí nghiệm riêng lẻ nào quyết định. Nó phản ánh sự bất đồng giữa các thí nghiệm.
 
 ::: check chk:cavendish
 1. Hai cân xoắn giống hệt nhau, chỉ khác là sợi dây của cân thứ hai có $\kappa$ lớn gấp bốn. Chu kì và độ lệch của chúng so với nhau thế nào?

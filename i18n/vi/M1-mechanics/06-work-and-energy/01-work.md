@@ -1,7 +1,7 @@
 ---
 title: Công
 source: content/M1-mechanics/06-work-and-energy/01-work.md
-source_hash: "950e4be8"
+source_hash: "64cfdd17"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ $$ W = \mathbf{F}\cdot\Delta\mathbf{r} = F\,\lvert\Delta\mathbf{r}\rvert\cos\the
 trong đó $\theta$ là góc giữa $\mathbf{F}$ và $\Delta\mathbf{r}$. Đơn vị SI của công là [jun]{.idx}: $\qty{1}{J} = \qty{1}{N m} = \qty{1}{kg m^2/s^2}$.
 :::
 
-Hai dạng của @eq:work-constant nói cùng một điều. Tích vô hướng trong math3:S23, Chương 3, bằng độ dài của một vectơ nhân với độ dài cái bóng của vectơ kia trên nó. Vậy $W$ bằng độ lớn của độ dịch chuyển nhân với phần $F\cos\theta$ của lực dọc theo độ dịch chuyển, hoặc bằng độ lớn của lực nhân với phần của độ dịch chuyển dọc theo lực. Theo các thành phần, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
+Cả hai dạng của @eq:work-constant đều chỉ tính phần lực dọc theo chuyển động, đúng như ta muốn. Tích vô hướng trong math3:S23, Chương 3, bằng độ dài của một vectơ nhân với độ dài cái bóng của vectơ kia trên nó. Vậy $W$ bằng độ lớn của độ dịch chuyển nhân với phần $F\cos\theta$ của lực dọc theo độ dịch chuyển, hoặc bằng độ lớn của lực nhân với phần của độ dịch chuyển dọc theo lực. Theo các thành phần, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
 
 Công là một số, không phải một vectơ, và công có dấu. @fig:work-sign cho thấy ba trường hợp. Khi lực có một phần dọc theo chuyển động ($\theta < 90^\circ$), công dương: lực có xu hướng làm vật nhanh lên. Khi lực vuông góc với chuyển động, công bằng không: lực có thể làm vật đổi hướng nhưng không làm thay đổi tốc độ của vật. Khi lực có một phần ngược chiều chuyển động ($\theta > 90^\circ$), công âm: lực có xu hướng làm vật chậm lại. Vật có nhanh lên hay không còn tùy vào tất cả các lực cùng tác dụng. Trong @ex:sledge-work dưới đây, dây kéo thực hiện công dương, nhưng xe trượt vẫn giữ nguyên tốc độ. @sec:kinetic-energy làm cho điều này trở nên chính xác.
 
@@ -28,7 +28,7 @@ Công là một số, không phải một vectơ, và công có dấu. @fig:work
 Dấu của công. (a) Một lực có một phần dọc theo độ dịch chuyển thực hiện công dương. (b) Một lực vuông góc với độ dịch chuyển không thực hiện công. (c) Một lực có một phần ngược chiều độ dịch chuyển thực hiện công âm.
 :::
 
-Công gắn với một lực và một vật. Một vật chịu bốn lực thì có bốn công thực hiện lên nó, và tổng của chúng là [công toàn phần]{.idx} $W_\text{net}$. Vì tích vô hướng có tính tuyến tính, khi các lực không đổi thì công toàn phần cũng là công của hợp lực: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
+Mỗi lực tác dụng lên vật thực hiện công riêng của mình, nên hãy luôn nói rõ công của lực nào, lên vật nào. Xe trượt tuyết chịu bốn lực, vậy có bốn công. Tổng của chúng là [công toàn phần]{.idx} $W_\text{net}$. Vì tích vô hướng có tính tuyến tính, khi các lực không đổi thì công toàn phần cũng là công của hợp lực: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
 
 ::: example ex:sledge-work (Công lên chiếc xe trượt tuyết)
 Bạn kéo một chiếc xe trượt tuyết khối lượng $m = \qty{20}{kg}$ đi được $d = \qty{50}{m}$ trên mặt tuyết phẳng với tốc độ không đổi. Sợi dây hợp với mặt tuyết góc $\theta = 30^\circ$, và $\mu_k = 0{,}10$. Tìm lực căng và công của từng lực.
@@ -44,7 +44,7 @@ Công của lực căng là $W_T = F_T d\cos\theta = 21{,}4 \times 50 \times \qt
 
 ## Công của lực thay đổi
 
-Phần lớn các lực thay đổi khi vật chuyển động. Lò xo càng bị kéo dãn thì kéo lại càng mạnh, và một chiếc ô tô trên đường đồi chịu trọng lượng của nó theo một góc khác so với mặt đường tại mỗi điểm. Ta chia đường đi thành những đoạn ngắn, đủ nhỏ để lực gần như không đổi trên mỗi đoạn. Công trên đoạn $\Delta\mathbf{r}_i$ xấp xỉ bằng $\mathbf{F}_i\cdot\Delta\mathbf{r}_i$, và công trên toàn bộ đường đi xấp xỉ bằng tổng của các công đó. Khi các đoạn nhỏ dần, tổng trở thành một tích phân dọc theo đường đi.
+Phần lớn các lực thay đổi khi vật chuyển động. Lò xo càng bị kéo giãn thì kéo lại càng mạnh, và một chiếc ô tô trên đường đồi chịu trọng lượng của nó theo một góc khác so với mặt đường tại mỗi điểm. Ta chia đường đi thành những đoạn ngắn, đủ nhỏ để lực gần như không đổi trên mỗi đoạn. Công trên đoạn $\Delta\mathbf{r}_i$ xấp xỉ bằng $\mathbf{F}_i\cdot\Delta\mathbf{r}_i$, và công trên toàn bộ đường đi xấp xỉ bằng tổng của các công đó. Khi các đoạn nhỏ dần, tổng trở thành một tích phân dọc theo đường đi.
 
 ::: definition def:work-line-integral (Công trên một đường đi)
 Một lực $\mathbf{F}(\mathbf{r})$ tác dụng lên một vật chuyển động dọc theo đường đi $C$ từ điểm A đến điểm B. Công của lực là [tích phân đường]{.idx}
@@ -56,11 +56,11 @@ $$ W = \int_{x_A}^{x_B} F_x(x)\,\mathrm{d}x , $$ {#eq:work-one-dimension}
 và công là diện tích có dấu dưới đồ thị của $F_x$ theo $x$, như @fig:force-distance-area cho thấy. Phần diện tích phía trên trục được tính là dương, phần phía dưới trục được tính là âm.
 
 ::: figure fig:force-distance-area {fig=m1-06-force-distance-area width=1}
-(a) Công của một lực thay đổi dọc theo trục $x$ là diện tích dưới đồ thị của $F_x(x)$. Các dải mảnh là các số hạng $F_x\,\Delta x$ của tổng. (b) Lực $kx$ của bàn tay kéo dãn một lò xo có $k = \qty{200}{N/m}$ là một đường thẳng. Công mà bàn tay thực hiện từ \qty{0.10}{m} đến \qty{0.30}{m} là diện tích của hình thang được tô đậm, bằng \qty{8.0}{J}.
+(a) Công của một lực thay đổi dọc theo trục $x$ là diện tích dưới đồ thị của $F_x(x)$. Các dải mảnh là các số hạng $F_x\,\Delta x$ của tổng. (b) Lực $kx$ của bàn tay kéo giãn một lò xo có $k = \qty{200}{N/m}$ là một đường thẳng. Công mà bàn tay thực hiện từ \qty{0.10}{m} đến \qty{0.30}{m} là diện tích của hình thang được tô đậm, bằng \qty{8.0}{J}.
 :::
 
-::: example ex:spring-work (Công để kéo dãn một lò xo)
-Một lò xo có $k = \qty{200}{N/m}$ đang bị kéo dãn một đoạn $x_1 = \qty{0.10}{m}$. Bạn kéo dãn nó thêm, thật chậm, đến $x_2 = \qty{0.30}{m}$. Bạn thực hiện một công bằng bao nhiêu, và lò xo thực hiện lên tay bạn một công bằng bao nhiêu?
+::: example ex:spring-work (Công để kéo giãn một lò xo)
+Một lò xo có $k = \qty{200}{N/m}$ đang bị kéo giãn một đoạn $x_1 = \qty{0.10}{m}$. Bạn kéo giãn nó thêm, thật chậm, đến $x_2 = \qty{0.30}{m}$. Bạn thực hiện một công bằng bao nhiêu, và lò xo thực hiện lên tay bạn một công bằng bao nhiêu?
 
 *Ước lượng.* Lực tăng từ \qty{20}{N} lên \qty{60}{N}, nên giá trị trung bình của lực vào khoảng \qty{40}{N}, trên quãng đường \qty{0.20}{m}: khoảng \qty{8}{J}.
 
@@ -71,11 +71,11 @@ Theo định luật 3 Newton, lò xo kéo tay bạn với lực $-kx$, và thự
 *Kiểm tra.* $\mathrm{N/m}\times\mathrm{m^2} = \mathrm{N\,m} = \mathrm{J}$. Kết quả là diện tích của hình thang trên @fig:force-distance-area(b), và nó khớp với ước lượng vì lực tuyến tính theo $x$.
 :::
 
-Chú ý rằng công từ \qty{0.10}{m} đến \qty{0.30}{m} không phải gấp đôi công từ 0 đến \qty{0.10}{m}. Nó gấp tám lần, vì lò xo càng dài thì lực càng lớn.
+Từ \qty{0.10}{m} đến \qty{0.30}{m}, lò xo giãn thêm một đoạn gấp đôi đoạn từ 0 đến \qty{0.10}{m}. Thế nhưng công không chỉ gấp đôi. Công lớn gấp tám lần, vì lò xo càng dài thì lực càng lớn.
 
 ## Công của trọng lực trên một đường đi bất kì
 
-Gần mặt đất, trọng lượng $\mathbf{F}_g = m\mathbf{g} = -mg\,\hat{\mathbf{y}}$ như nhau tại mọi điểm. Một quả bóng đi từ A đến B theo một đường bất kì, như trên @fig:work-gravity-path. Trên mỗi đoạn ngắn $\mathrm{d}\mathbf{r} = (\mathrm{d}x, \mathrm{d}y, \mathrm{d}z)$, công bằng $\mathbf{F}_g\cdot\mathrm{d}\mathbf{r} = -mg\,\mathrm{d}y$, vì trọng lượng không có thành phần theo $x$ hay $z$. Cộng các đoạn lại:
+Lên đồi theo con đường dài và thoai thoải có tốn ít công chống lại trọng lực hơn theo con đường ngắn và dốc không? Gần mặt đất, trọng lượng $\mathbf{F}_g = m\mathbf{g} = -mg\,\hat{\mathbf{y}}$ như nhau tại mọi điểm. Một quả bóng đi từ A đến B theo một đường bất kì, như trên @fig:work-gravity-path. Trên mỗi đoạn ngắn $\mathrm{d}\mathbf{r} = (\mathrm{d}x, \mathrm{d}y, \mathrm{d}z)$, công bằng $\mathbf{F}_g\cdot\mathrm{d}\mathbf{r} = -mg\,\mathrm{d}y$, vì trọng lượng không có thành phần theo $x$ hay $z$. Cộng các đoạn lại:
 $$ W_g = \int_C (-mg)\,\mathrm{d}y = -mg\,(y_B - y_A) = -mg\,\Delta y . $$ {#eq:work-gravity}
 Các phần đi ngang của đường đi không được tính. Một quả bóng rơi thẳng xuống \qty{2}{m} và một quả bóng lăn xuống \qty{2}{m} theo một máng nghiêng dài uốn khúc nhận cùng một công của trọng lực, bằng $mg \times \qty{2}{m}$. Một đường đi lên rồi đi xuống trở lại nhận công dương trên đoạn đi xuống và một công âm có cùng độ lớn trên đoạn đi lên.
 
@@ -85,9 +85,9 @@ Hai đường đi từ A đến B trong một mặt phẳng thẳng đứng. Tr�
 
 ## Công của lực ma sát phụ thuộc vào đường đi
 
-[Lực ma sát trượt]{.idx key="ma sát!công của"} hành xử theo một cách khác. Trên sàn phẳng, độ lớn của nó là $F_{f,k} = \mu_k F_N$, và nó luôn hướng ngược chiều vận tốc. Trên mỗi đoạn của đường đi, nó thực hiện công $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, trong đó $\mathrm{d}s$ là chiều dài của đoạn. Khi $F_{f,k}$ như nhau tại mọi điểm,
+Bạn hãy đẩy một cái hộp nặng sang đầu kia căn phòng, rồi đẩy nó trở lại. Hộp nằm đúng chỗ cũ, nhưng cả hai lượt bạn đều phải tốn công để thắng ma sát. Khác với công của trọng lực, công của [lực ma sát trượt]{.idx key="ma sát!công của"} không triệt tiêu khi vật quay về. Trên sàn nằm ngang, độ lớn của lực này là $F_{f,k} = \mu_k F_N$, và nó luôn hướng ngược chiều vận tốc. Trên mỗi đoạn của đường đi, nó thực hiện công $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, trong đó $\mathrm{d}s$ là chiều dài của đoạn. Khi $F_{f,k}$ như nhau tại mọi điểm,
 $$ W_f = -F_{f,k}\,s , $$ {#eq:work-friction}
-trong đó $s$ là quãng đường đi được dọc theo đường đi, không phải độ lớn của độ dịch chuyển. @fig:work-friction-path cho thấy một cái hộp được đẩy trên sàn từ A đến B theo hai đường. Đường dài hơn tốn nhiều công chống lại ma sát hơn. Một đường đi vòng rồi trở về A có độ dịch chuyển bằng không, nhưng lực ma sát vẫn thực hiện công âm trên từng đoạn của nó.
+trong đó $s$ là quãng đường đi được dọc theo đường đi, không phải độ lớn của độ dịch chuyển. @fig:work-friction-path cho thấy một cái hộp được đẩy trên sàn từ A đến B theo hai đường. Đi đường dài hơn thì tốn nhiều công hơn để thắng ma sát. Khi hộp trở về A, độ dịch chuyển của nó bằng không, nhưng lực ma sát đã thực hiện công âm trên từng đoạn của đường đi.
 
 ::: figure fig:work-friction-path {fig=m1-06-work-friction-path width=1}
 Một cái hộp được dịch chuyển trên sàn nhám từ A đến B, nhìn từ trên xuống. Đường thẳng dài \qty{4}{m}, còn đường gấp khúc dài \qty{6}{m}. Lực ma sát thực hiện công tỉ lệ với chiều dài đường đi: $-F_{f,k} s$.

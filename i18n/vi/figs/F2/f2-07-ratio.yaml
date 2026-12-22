@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-07-ratio.py in Vietnamese.
+'(a)~the two masses': '(a)~hai khối lượng'
+'$0.031\ \text{at}\ r = 0.9986$': '$0.031\ \text{tại}\ r = 0.9986$'
+'(b)~the ratio': '(b)~tỉ số'
+'Two panels. (a) Two upright bars, m 1 and m 2, on an axis of mass in grams from 0 to 300: 250.0 g and 100.0 g. A shaded band about the top of each bar shows plus or minus 0.58 percent of its height, drawn ten times wider. (b) The relative standard uncertainty of the ratio in percent, on a log scale from 0.01 to 2, against r from 0 to 1. The curve starts at 0.817 at r = 0, stays near it until r is close to 1, and then drops steeply to a marked dot at r = 0.9986, labelled 0.031.': 'Hai hình. (a) Hai thanh đứng, m 1 và m 2, trên một trục khối lượng tính bằng gam từ 0 đến 300: 250,0 g và 100,0 g. Một dải tô màu quanh đỉnh mỗi thanh thể hiện cộng trừ 0,58 phần trăm chiều cao của nó, vẽ rộng gấp mười lần. (b) Độ bất định tương đối của tỉ số tính bằng phần trăm, trên thang logarit từ 0,01 đến 2, theo r từ 0 đến 1. Đường cong bắt đầu tại 0,817 khi r = 0, giữ gần giá trị đó cho đến khi r gần 1, rồi giảm dốc tới một chấm được đánh dấu tại r = 0,9986, ghi 0,031.'

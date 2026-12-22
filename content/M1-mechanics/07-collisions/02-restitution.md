@@ -2,7 +2,7 @@
 title: The coefficient of restitution
 ---
 
-Most collisions lie between the two limits of @sec:collisions-in-1d. Some kinetic energy is lost, but the bodies do not stick. For such a collision we need one more number, and @eq:relative-velocity-reverses suggests which one. In an elastic collision the bodies move apart as fast as they came together. In a sticky collision they do not move apart at all. In between, they move apart more slowly than they came together.
+Drop a tennis ball on a stone floor. It does not stick to the floor, and it does not come back all the way to your hand. Most collisions are like this: they lie between the two limits of @sec:collisions-in-1d. To describe such a collision we need one more number, and @eq:relative-velocity-reverses suggests which one. In an elastic collision the bodies move apart as fast as they came together. In a sticky collision they do not move apart at all. In between, they move apart more slowly than they came together.
 
 ## The definition
 
@@ -70,7 +70,7 @@ The times make a [geometric series]{.idx}, and their logarithms lie on a straigh
 The times $\tau_n$ between the bounces of @fig:bounce-heights against the number $n$ of the bounce, on a log scale. The points lie on a straight line with slope $\ln e$ per bounce. A ball with a smaller $e$ gives a steeper line; the line for $e = 0.60$ is shown for comparison.
 :::
 
-The ball bounces again and again, and yet it comes to rest after a finite time. Add the times.
+In this model the ball never makes a last bounce, and yet it comes to rest after a finite time. To see how, add the times.
 
 ::: derivation der:total-bounce-time (The total time of the bounces)
 The ball falls for $t_0$ and then flies for $\tau_1, \tau_2, \dots$ The total time is
@@ -95,9 +95,9 @@ The model breaks down for the last bounces, before the infinite number is reache
 
 ## What sets the value of e
 
-The coefficient of restitution is a property of the collision, not a constant of nature. It depends on several things.
+The same ball jumps back from tiles and hardly bounces on a carpet. So the coefficient of restitution belongs to the collision, not to the ball. It depends on several things.
 
-- *The materials of both bodies.* A ball keeps its $e$ only on a floor that is hard and heavy. On a carpet or on a thin board that bends, more energy goes into the floor.
+- *The materials of both bodies.* On a carpet or on a thin board that bends, much of the energy goes into the floor. A value of $e$ that is measured on stone holds only for floors that are as hard and as heavy.
 - *The speed of the collision.* At higher speeds the bodies bend more, and more of the work goes into internal energy. For most balls $e$ falls slowly as the speed of the collision grows. @fig:restitution-vs-speed shows the shape of this fall for a simple model of a ball.
 - *The temperature.* A cold [squash ball]{.idx} hardly bounces. Players warm it up by hitting it for a few minutes before a game, and its $e$ goes up.
 - *The air pressure in a ball.* Most tennis balls hold air at a pressure above that of the air outside. Where the air is thin, at high altitude, the difference is larger and the ball bounces higher. So the rules of tennis allow a second kind of ball for play at high altitude [@itf2024]. Its bounce height in the test must be from \qty{121.92}{cm} to \qty{134.62}{cm}.

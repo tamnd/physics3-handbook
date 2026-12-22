@@ -2,7 +2,7 @@
 title: The spectrum and its sources
 ---
 
-Radio waves, light and X-rays obey the same equations and move at the same speed. They differ only in the wavelength, and the wavelength decides how a wave is made, how it is detected and what it does to matter. This section orders the waves by wavelength, shows how an antenna makes them, and shows which of them get through the air.
+Point the remote control of a television at the camera of a phone, and press a button. With many phones the screen shows a small light that blinks, while your eye sees nothing at the remote control itself. The lamp in it sends infrared, a wave a little too long for the eye. Radio waves, infrared, light and X-rays obey the same equations and move at the same speed. They differ only in the wavelength, and the wavelength decides how a wave is made, how it is detected and what it does to matter. This section orders the waves by wavelength, shows how an antenna makes them, and shows which of them get through the air.
 
 ## From radio to gamma rays
 
@@ -26,7 +26,7 @@ What makes a wave? A charge at rest has a field $\mathbf{E}$ that does not chang
 
 ## The dipole antenna
 
-A dipole antenna is a straight metal rod, cut in the middle and fed there by an alternating voltage. Charge runs up and down the rod. At one moment the top end is positive and the bottom end negative; half a period later it is the other way round. The rod is an electric dipole (Chapter 2) whose moment swings as $p_0\cos\omega t$.
+To send a steady wave, charges must turn round again and again. A dipole antenna makes them do so. It is a straight metal rod, cut in the middle and fed there by an alternating voltage. Charge runs up and down the rod. At one moment the top end is positive and the bottom end negative; half a period later it is the other way round. The rod is an electric dipole (Chapter 2) whose moment swings as $p_0\cos\omega t$.
 
 Close to the rod, the lines of $\mathbf{E}$ start on the positive end and end on the negative end, as for a static dipole. Each time the charges turn round, the lines near the rod pinch off and close on themselves, and the closed loops move outward at $c$ (@fig:emw-dipole-lines). At a few wavelengths from the rod the loops are the crests of a wave. There, $\mathbf{E}$ lies in the plane of the rod and is at a right angle to the line from the rod; $\mathbf{B}$ circles the rod, and $\mathbf{E}\times\mathbf{B}$ points away from it.
 
@@ -48,7 +48,7 @@ A rod sends and receives best when its length is about half a wavelength. Then t
 
 ## The windows of the air
 
-The air absorbs most of the spectrum (@fig:emw-windows). [Ozone]{.idx sub="absorption of ultraviolet by"}, oxygen and nitrogen absorb all the ultraviolet below about \qty{300}{nm}, and with it the X-rays and gamma rays. Water vapour and carbon dioxide absorb most of the infrared. Two broad windows remain: the visible window, from about \qty{300}{nm} to \qty{1}{\mu m}, and the radio window, from about \qty{1}{cm} to about \qty{20}{m}. Waves longer than that are reflected by the [ionosphere]{.idx}, the layer of charged gas high above the ground, and short-wave radio uses this to reach round the Earth. So astronomers watch the sky in light and in radio from the ground, and they send their X-ray, ultraviolet and far infrared telescopes into space.
+You can see the stars from the ground, so the air lets visible light through. It absorbs most of the rest of the spectrum (@fig:emw-windows). [Ozone]{.idx sub="absorption of ultraviolet by"}, oxygen and nitrogen absorb all the ultraviolet below about \qty{300}{nm}, and with it the X-rays and gamma rays. Water vapour and carbon dioxide absorb most of the infrared. Two broad windows remain: the visible window, from about \qty{300}{nm} to \qty{1}{\mu m}, and the radio window, from about \qty{1}{cm} to about \qty{20}{m}. Waves longer than that are reflected by the [ionosphere]{.idx}, the layer of charged gas high above the ground, and short-wave radio uses this to reach round the Earth. So astronomers watch the sky in light and in radio from the ground, and they send their X-ray, ultraviolet and far infrared telescopes into space.
 
 ::: figure fig:emw-windows {fig=e1-13-windows width=1}
 How much of the light from space reaches the ground, against the wavelength. The curve is a sketch: the real curve has many narrow lines. The air lets through two broad windows, visible light and radio, and a few narrow windows in the infrared. The labels under the curve name what blocks the rest.

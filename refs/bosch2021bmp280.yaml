@@ -1,6 +1,7 @@
 key: bosch2021bmp280
 type: report
 authors: [Bosch Sensortec]
+last_names: [Bosch Sensortec]
 title: "BMP280: digital pressure sensor, data sheet"
 publisher: Bosch Sensortec GmbH
 year: 2021

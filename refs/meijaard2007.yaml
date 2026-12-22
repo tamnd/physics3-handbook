@@ -1,0 +1,13 @@
+key: meijaard2007
+type: article
+authors: [J. P. Meijaard, Jim M. Papadopoulos, Andy Ruina, A. L. Schwab]
+title: "Linearized dynamics equations for the balance and steer of a bicycle: a benchmark and review"
+journal: "Proceedings of the Royal Society A"
+volume: 463
+number: 2084
+year: 2007
+pages: "1955-1982"
+doi: 10.1098/rspa.2007.1857
+url: http://ruina.tam.cornell.edu/research/topics/bicycle_mechanics/%2AFinalBicyclePaperv45wAppendix.pdf
+open: true
+note: The linear equations of the Whipple bicycle model, checked by independent methods, with the benchmark bicycle (wheelbase 1.02 m, trail 0.08 m, head angle 72 degrees) and its weave and capsize speeds, 4.292 m/s and 6.024 m/s. The appendix reviews the history, with the experiments of Jones. The url is the authors' copy. B1 chapter 5 uses it for the trail and the benchmark bicycle.

@@ -55,15 +55,15 @@ Dòng điện của một cuộn dây tắt dần qua $\qty{50}{\Omega}$, đọc
 :::
 
 ::: exercise exr:lac-switch {level=2 kind=computation}
-Trong @fig:lac-exr-switch, pin có $\mathcal{E} = \qty{9.0}{V}$, $R_1 = \qty{10}{\Omega}$, $R_2 = \qty{30}{\Omega}$, và cuộn dây có $L = \qty{0.20}{H}$ và không có điện trở. Khoá $S$ đóng tại $t = 0$. (a) Tìm dòng điện qua pin ngay sau khi $S$ đóng, và một thời gian dài sau đó. (b) Tìm hằng số thời gian của sự tăng dòng điện của cuộn dây. (Gợi ý: nhìn từ cuộn dây, pin và hai điện trở hoạt động như một pin có điện trở $R_1R_2/(R_1 + R_2)$.) (c) Một thời gian dài sau đó, $S$ mở ra. Tìm điện áp giữa hai đầu $R_2$ ngay sau khi khoá mở, và hằng số thời gian của sự tắt dần. Vì sao điện áp này có thể lớn hơn $\mathcal{E}$?
+Trong @fig:lac-exr-switch, pin có $\mathcal{E} = \qty{9.0}{V}$, $R_1 = \qty{10}{\Omega}$, $R_2 = \qty{30}{\Omega}$, và cuộn dây có $L = \qty{0.20}{H}$ và không có điện trở. Khóa $S$ đóng tại $t = 0$. (a) Tìm dòng điện qua pin ngay sau khi $S$ đóng, và một thời gian dài sau đó. (b) Tìm hằng số thời gian của sự tăng dòng điện của cuộn dây. (Gợi ý: nhìn từ cuộn dây, pin và hai điện trở hoạt động như một pin có điện trở $R_1R_2/(R_1 + R_2)$.) (c) Một thời gian dài sau đó, $S$ mở ra. Tìm điện áp giữa hai đầu $R_2$ ngay sau khi khóa mở, và hằng số thời gian của sự tắt dần. Vì sao điện áp này có thể lớn hơn $\mathcal{E}$?
 :::
 
 ::: figure fig:lac-exr-switch {fig=e1-11-exr-switch width=0.7}
-Một pin, một khoá $S$ và một điện trở $R_1$ cấp điện cho một cuộn dây $L$ và một điện trở $R_2$ mắc song song (@exr:lac-switch).
+Một pin, một khóa $S$ và một điện trở $R_1$ cấp điện cho một cuộn dây $L$ và một điện trở $R_2$ mắc song song (@exr:lac-switch).
 :::
 
 ::: exercise exr:lac-lamps-open {level=2 kind=context}
-Quay lại @ex:lac-two-lamps và @fig:lac-predict. Khoá đã đóng trong một thời gian dài, và cả hai bóng đèn có dòng điện $\qty{0.30}{A}$. Bây giờ khoá mở. (a) Dòng điện của cuộn dây còn có thể chạy quanh vòng mạch nào? (b) Ngay sau khi khoá mở, dòng điện trong bóng đèn B bằng bao nhiêu, và nó chạy theo chiều nào? (c) Tìm hằng số thời gian của sự tắt dần. Bóng đèn B có tắt ngay không?
+Quay lại @ex:lac-two-lamps và @fig:lac-predict. Khóa đã đóng trong một thời gian dài, và cả hai bóng đèn có dòng điện $\qty{0.30}{A}$. Bây giờ khóa mở. (a) Dòng điện của cuộn dây còn có thể chạy quanh vòng mạch nào? (b) Ngay sau khi khóa mở, dòng điện trong bóng đèn B bằng bao nhiêu, và nó chạy theo chiều nào? (c) Tìm hằng số thời gian của sự tắt dần. Bóng đèn B có tắt ngay không?
 :::
 
 ::: exercise exr:lac-relay-spark {level=3 kind=estimation}

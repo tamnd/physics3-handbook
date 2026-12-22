@@ -2,13 +2,13 @@
 title: The shell theorem
 ---
 
-The law of gravitation of @sec:law-of-gravitation is for point masses. The Earth is not a point. Its radius is \const{R_E_mean}, and an apple on the ground is much closer to some parts of the Earth than to others. Yet the Moon test used the distance from the centre of the Earth, as if all its mass were at the centre. This section shows that this is correct for a ball whose density depends only on the distance from its centre. Newton proved it in the [Principia]{.idx} [@newton1999, Book 1, Propositions 70 to 76], and it took him years to find the proof.
+An apple lies on the ground. The soil below it is a few centimetres away, and the far side of the Earth is two radii away, with a radius of \const{R_E_mean}. Each part of the Earth pulls the apple. Yet the Moon test used one distance only, the distance from the centre of the Earth, as if all its mass were there. This section shows that this is correct for a ball whose density depends only on the distance from its centre. Newton proved it in the [Principia]{.idx} [@newton1999, Book 1, Propositions 70 to 76], and it took him years to find the proof.
 
 ## The field of a thin shell
 
 Take a thin spherical shell of radius $R$ and mass $M$, with the mass spread uniformly over its surface. The mass per unit area is $M/(4\pi R^2)$. We want the field at a point P at the distance $r$ from the centre O. By symmetry the field at P points along the line OP. For each small piece of the shell there is a piece in the mirror position across the line OP, and the parts of their pulls across the line cancel.
 
-To add the pulls, cut the shell into rings around the line OP, as in @fig:shell-ring-slicing. All the points of one ring are at the same distance $s$ from P, so the ring is easy to add up.
+To add the pulls, cut the shell into rings around the line OP, as in @fig:shell-ring-slicing. Why rings? All the points of one ring are at the same distance $s$ from P. So a whole ring is as easy to add as one point.
 
 ::: figure fig:shell-ring-slicing {fig=m1-11-shell-ring-slicing width=0.85}
 A thin shell of radius $R$ cut into rings around the line from its centre O to the point P. The ring at the angle $\theta$ has the radius $R\sin\theta$ and the width $R\,\mathrm{d}\theta$. Each point of the ring is at the distance $s$ from P, and the line to it makes the angle $\alpha$ with the line PO.
@@ -50,7 +50,7 @@ The field of a thin uniform shell against the distance from its centre, in units
 
 ## Why the field is zero inside
 
-Newton gave a short picture of the result inside. Put P anywhere inside the shell and draw a thin double cone with its tip at P, as in @fig:inside-shell-cones. The cone cuts two small patches out of the shell, at the distances $r_1$ and $r_2$ from P. The area of each patch is proportional to the square of its distance, so the masses of the patches are in the ratio $r_1^2 : r_2^2$. The pull of each patch is its mass divided by the square of its distance. So the two pulls are equal, and they point in opposite directions. Every double cone through P gives such a pair, so the whole shell gives zero.
+The integral gives zero, but it does not show why. Newton had a short picture for that. Put P anywhere inside the shell and draw a thin double cone with its tip at P, as in @fig:inside-shell-cones. The cone cuts two small patches out of the shell, at the distances $r_1$ and $r_2$ from P. The area of each patch is proportional to the square of its distance, so the masses of the patches are in the ratio $r_1^2 : r_2^2$. The pull of each patch is its mass divided by the square of its distance. So the two pulls are equal, and they point in opposite directions. Every double cone through P gives such a pair, so the whole shell gives zero.
 
 ::: figure fig:inside-shell-cones {fig=m1-11-inside-shell-cones width=0.5}
 A thin double cone from a point P inside a shell. The near patch is small and close; the far patch is large and far. Their masses are in the ratio $r_1^2 : r_2^2$, and their pulls on P are equal and opposite.
@@ -70,7 +70,7 @@ toward the centre. At $r = \qty{1.00}{m}$ the point is inside, and $g = 0$.
 
 ## The solid ball
 
-A solid ball is a set of thin shells, one inside the other. If the density depends only on the distance from the centre, each shell is uniform, and the shell theorem holds for each one. Add the fields of all the shells.
+Think of an onion. A solid ball is a set of thin shells, one inside the other. If the density depends only on the distance from the centre, each shell is uniform, and the shell theorem holds for each one. Add the fields of all the shells.
 
 - At a point outside the ball, every shell pulls as if its mass were at the centre. So the ball pulls as if its whole mass $M$ were at the centre: $g = GM/r^2$.
 - At a point inside the ball, at the distance $r$ from the centre, the shells outside $r$ give zero. The shells inside $r$ pull as if their mass were at the centre. So
@@ -87,7 +87,7 @@ where $g_\text{s} = GM/R^2$ is the field at the surface. Inside a uniform ball t
 
 The Earth is not uniform. Its mean density is \qty{5513}{kg/m^3}, but the rocks at the surface have about \qty{2700}{kg/m^3}. The waves of earthquakes that pass through the Earth show that the density rises with depth, and that it jumps at the boundary of the iron core, \qty{3480}{km} from the centre. The [Preliminary Reference Earth Model]{.idx}, PREM, gives the density as a function of $r$ [@dziewonski1981]. With @eq:field-inside-ball we can find $g(r)$ from it: add up the mass of the shells to get $m(r)$, and divide by $r^2$.
 
-@fig:field-inside-earth shows the result. The field does not fall as you go down from the surface. It stays near \qty{10}{m/s^2} through the mantle and reaches its largest value, \qty{10.7}{m/s^2}, at the top of the core. The reason is the dense core. It holds 32 percent of the mass of the Earth in 16 percent of its volume. As you go down through the mantle, $r^2$ gets smaller faster than $m(r)$, so the field grows a little. Only inside the core does the field fall to zero at the centre.
+You may expect the field to fall as you go down from the surface, as in a uniform ball. In @fig:field-inside-earth it does not. It stays near \qty{10}{m/s^2} through the mantle and reaches its largest value, \qty{10.7}{m/s^2}, at the top of the core. The cause is the dense core, which holds 32 percent of the mass of the Earth in 16 percent of its volume. As you go down through the mantle, $r^2$ gets smaller faster than $m(r)$, so the field grows a little. Only inside the core does the field fall to zero at the centre.
 
 ::: figure fig:field-inside-earth {fig=m1-11-field-inside-earth width=0.9}
 The field $g$ against the distance $r$ from the centre of the Earth. Dashed: a uniform ball with the mass and the radius of the Earth, @eq:field-uniform-ball inside. Solid: the density of PREM [@dziewonski1981] put into @eq:field-inside-ball. Outside the Earth the two are the same, $GM_\oplus/r^2$. The peak of PREM, \qty{10.7}{m/s^2}, is at the boundary of the core and the mantle.
@@ -99,7 +99,7 @@ Now we can answer the question of the opening. Dig a straight [tunnel]{.idx key=
 $$ F_x = -\frac{m g_\text{s}}{R}\,x . $$ {#eq:tunnel-force}
 This is the force of a spring with the constant $k = m g_\text{s}/R$, and the second law gives @eq:oscillator of Chapter 4. So by @der:oscillator-solution the ball moves in simple harmonic motion, $x = R\cos(\omega t)$ when it starts from rest at $x = R$, with the angular frequency $\omega = \sqrt{k/m}$ and the period
 $$ \omega = \sqrt{\frac{g_\text{s}}{R}} , \qquad T = 2\pi\sqrt{\frac{R}{g_\text{s}}} . $$ {#eq:tunnel-period}
-The pull is largest at the ends of the tunnel and zero at the centre. The ball speeds up all the way to the centre, passes it at its largest speed, slows down, and stops at the far end. Then it comes back. Without friction it moves to and fro for ever.
+So the pull is largest at the ends of the tunnel and zero at the centre. But the ball does not stop there. It speeds up all the way to the centre, passes it at its largest speed, slows down, and stops at the far end. Then it comes back. Without friction it moves to and fro for ever.
 
 A tunnel that misses the centre gives the same period. Let $d$ be the distance of the tunnel from the centre, and $x$ the position along the tunnel from its middle. The field points to the centre with the size $g_\text{s} r/R$. Its part along the tunnel is $g_\text{s} (r/R)(x/r) = g_\text{s} x/R$, the same as in @eq:tunnel-force. @fig:tunnel-components shows the two parts of the field. The walls of the tunnel take the part across it. So every straight tunnel through a uniform Earth takes the same time, whatever its length. @fig:tunnel-through-earth shows such a tunnel.
 
@@ -115,14 +115,14 @@ $$ T = 2\pi\sqrt{\frac{R}{g_\text{s}}} = \qty{5.06e3}{s} , $$
 about 84 minutes. The ball reaches the far side after half a period, about 42 minutes. In simple harmonic motion the largest speed is $\omega$ times the amplitude, so at the centre
 $$ v = \omega R = \sqrt{g_\text{s} R} = \qty{7.91e3}{m/s} . $$
 
-*Check.* These are the period and the speed of a satellite in a circular orbit close above the ground, from @sec:law-of-gravitation. That is not a chance: the motion of the satellite, seen from the side, is the same simple harmonic motion along one line.
+*Check.* These are the period and the speed of a satellite in a circular orbit close above the ground, from @sec:law-of-gravitation. That is no accident: the motion of the satellite, seen from the side, is the same simple harmonic motion along one line.
 :::
 
 ::: figure fig:tunnel-through-earth {fig=m1-11-tunnel-through-earth width=1 interactive=tunnel-through-earth}
 A ball dropped into a tunnel through the Earth, with no friction. (a) A tunnel at the distance $d$ from the centre. The dots show the ball at equal times, $T/16$ apart, in a uniform Earth: close together near the ends, where the ball is slow, and far apart in the middle. (b) The position $x$ along a tunnel through the centre, in units of $R$, against the time. For a uniform Earth the ball reaches the far side after 42.2 minutes. For the Earth of PREM it arrives after 38.2 minutes.
 :::
 
-The real Earth is faster. With the field of PREM the pull stays near \qty{10}{m/s^2} far down, so the ball gains more speed. A computer that steps the motion forward in time, with the field of @eq:field-inside-ball, finds that the ball reaches the far side after 38.2 minutes, and passes the centre at \qty{9.9}{km/s}.
+Through the real Earth the trip is shorter. With the field of PREM the pull stays near \qty{10}{m/s^2} far down, so the ball gains more speed. A computer that steps the motion forward in time, with the field of @eq:field-inside-ball, finds that the ball reaches the far side after 38.2 minutes, and passes the centre at \qty{9.9}{km/s}.
 
 ::: remark rem:gauss-gravity (The field equation)
 The shell theorem has a short local form. For any distribution of mass with the density $\rho(\mathbf{r})$, the field obeys

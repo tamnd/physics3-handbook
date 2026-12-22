@@ -1,12 +1,12 @@
 ---
 title: Các quan niệm sai
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/06-mmt-misconceptions.md
-source_hash: "4fe890da"
+source_hash: "aad5be34"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Có năm ý sai phổ biến về từ tính của vật chất. Mỗi ý dưới đây đi kèm với bằng chứng chống lại nó.
+Hầu hết chúng ta biết đến nam châm lần đầu như một món đồ chơi, và các trò chơi đó để lại một số ý nghĩ sai. Năm ý sai dưới đây là phổ biến, và mỗi ý đi kèm với bằng chứng bác bỏ nó.
 
 ::: misconception mis:mmt-all-metals (Nam châm hút mọi kim loại)
 Nam châm hút mạnh sắt, niken, coban và một số hợp kim của chúng, vì chúng là các chất sắt từ. Đồng, vàng, bạc và bismut bị đẩy, còn nhôm và platin bị hút, nhưng các lực này yếu (@fig:mmt-chi-scale, @sec:mmt-dia-para). Độ cảm từ của chúng nhỏ hơn của sắt một triệu lần, nên một sợi chỉ hay ma sát che mất lực. Một đồng xu bằng đồng không dính vào nam châm. Nhiều loại thép dùng trong bếp cũng không phải là sắt từ: nam châm không bám vào một bồn rửa bằng loại [thép không gỉ]{.idx} thông dụng.
@@ -17,15 +17,15 @@ Mọi vật liệu đều phản ứng với từ trường, vì từ trường 
 :::
 
 ::: misconception mis:mmt-cut-magnet (Cắt đôi một nam châm sẽ được một cực bắc và một cực nam riêng rẽ)
-Mỗi mẩu của một nam châm bị cắt là một nam châm hoàn chỉnh, có một đầu bắc và một đầu nam (@fig:mmt-mis-cut). Một nam châm là một tập hợp các vòng dòng điện, và từ trường của nó đến từ dòng điện liên kết trên mặt bên (@sec:mmt-magnetization). Cắt nam châm, và mỗi mẩu có dòng điện liên kết riêng trên mặt bên của nó, với cùng $M$. Chưa ai tìm thấy một cực từ đơn lẻ, trong vật chất hay ở bất cứ đâu.
+Mỗi mẩu của một nam châm bị cắt là một nam châm hoàn chỉnh, có một đầu bắc và một đầu nam (@fig:mmt-mis-cut). Một nam châm là một tập hợp các vòng dòng điện, và từ trường của nó do dòng điện liên kết trên mặt bên tạo ra (@sec:mmt-magnetization). Khi cắt nam châm, mỗi mẩu có dòng điện liên kết riêng trên mặt bên của nó, với cùng $M$. Chưa ai tìm thấy một cực từ đơn lẻ, trong vật chất hay ở bất cứ đâu.
 :::
 
 ::: figure fig:mmt-mis-cut {fig=e1-09-mis-cut width=1}
-(a) Một nam châm thẳng với dòng điện liên kết trên mặt bên. (b) Cùng nam châm đó cắt làm đôi: mỗi nửa có một dòng điện liên kết quanh mặt bên của nó và là một nam châm hoàn chỉnh, có một đầu bắc và một đầu nam. Hai đầu mới đối diện nhau, một đầu bắc đối với một đầu nam, nên hai nửa hút nhau trở lại.
+(a) Một nam châm thẳng với dòng điện liên kết trên mặt bên. (b) Cùng nam châm đó cắt làm đôi: mỗi nửa có một dòng điện liên kết quanh mặt bên của nó và là một nam châm hoàn chỉnh, có một đầu bắc và một đầu nam. Hai đầu mới đối diện nhau, một đầu bắc đối với một đầu nam, nên hai nửa hút nhau và chập lại.
 :::
 
 ::: misconception mis:mmt-h-zero (Khi không có dòng điện tự do, H bằng không)
-Định luật Ampère cho $\mathbf{H}$ chỉ cố định tích phân đường của $\mathbf{H}$ quanh một vòng khép kín (@eq:mmt-ampere-h). Một nam châm thẳng không có dòng điện tự do, nhưng bên trong nó $\mathbf{H}$ ngược hướng với $\mathbf{M}$ và khác không (@fig:mmt-bhm, @sec:mmt-magnetization). Chỉ trong một thanh dài, hoặc trong một vòng xuyến khép kín, $\mathbf{H}$ mới bằng không khi không có dòng điện tự do.
+Định luật Ampère cho $\mathbf{H}$ chỉ xác định tích phân đường của $\mathbf{H}$ quanh một vòng khép kín (@eq:mmt-ampere-h). Một nam châm thẳng không có dòng điện tự do, nhưng bên trong nó $\mathbf{H}$ ngược hướng với $\mathbf{M}$ và khác không (@fig:mmt-bhm, @sec:mmt-magnetization). Chỉ trong một thanh dài, hoặc trong một vòng xuyến khép kín, $\mathbf{H}$ mới bằng không khi không có dòng điện tự do.
 :::
 
 ::: misconception mis:mmt-one-atom (Một nguyên tử sắt đơn lẻ là một chất sắt từ)

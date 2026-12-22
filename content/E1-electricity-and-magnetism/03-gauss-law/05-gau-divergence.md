@@ -2,7 +2,7 @@
 title: The differential form
 ---
 
-Gauss's law in the form @eq:gau-law is about a whole surface. It gives the flux through a closed surface from the charge inside it, and it says nothing about the field at one point. In this section we make the surface small. Then the law becomes a statement about one point: how the field changes near a point tells us the charge per volume at that point. This form of the law is the one that the equations of Maxwell use (Chapter 12).
+Suppose that you know the flux out of a closed box. By @eq:gau-law you then know how much charge is inside, but not where in the box it sits. With a smaller box you know the place better. In this section we let the box shrink to a point. Then the law becomes a statement about that point: how the field changes near it tells us the charge per volume there. Maxwell's equations use the law in this form (Chapter 12).
 
 ## Flux per volume
 
@@ -18,7 +18,7 @@ The divergence is a scalar. Its unit is the unit of the field divided by a metre
 The divergence tells us whether more field goes out of a small region than comes in. @fig:gau-div-signs shows three fields in a plane, each with a small dashed box. In (a) the field spreads out from the centre, and the flux out of the box is positive. In (b) the field comes in at the top and the bottom and goes out at the sides, and the two fluxes cancel. In (c) all the arrows point to the right, but the field is weaker on the right side of the box than on the left. Less flux leaves than comes in, so the divergence is negative. A field can point in one direction everywhere and still have a divergence. What counts is how the field changes from one face to the opposite face.
 
 ::: figure fig:gau-div-signs {fig=e1-03-div-signs width=1 interactive=div-drag}
-Three fields in a plane, with a small dashed box at the centre. (a) $\mathbf{E} = (x, y)$ spreads out: the divergence is $+2$. (b) $\mathbf{E} = (x, -y)$ comes in at the top and the bottom and goes out at the sides: the divergence is $0$. (c) $\mathbf{E} = (1 - 0.4x, 0)$ points to the right and gets weaker along $x$: the divergence is $-0.4$. On the site the reader drags the box through a field, and the box shows the net flux out.
+Three fields in a plane, with a small dashed box at the centre. (a) $\mathbf{E} = (x, y)$ spreads out: the divergence is $+2$. (b) $\mathbf{E} = (x, -y)$ comes in at the top and the bottom and goes out at the sides: the divergence is $0$. (c) $\mathbf{E} = (1 - 0.4x, 0)$ points to the right and gets weaker along $x$: the divergence is $-0.4$. On the site you can drag the box through a field, and the box shows the net flux out.
 :::
 
 ## The divergence in Cartesian coordinates
@@ -52,7 +52,7 @@ For a region $V$ with the closed surface $S$, and a field $\mathbf{E}$ whose der
 $$ \oint_S \mathbf{E}\cdot\hat{\mathbf{n}}\,\mathrm{d}A = \int_V \nabla\cdot\mathbf{E}\,\mathrm{d}V . $$ {#eq:gau-div-theorem}
 :::
 
-The argument above is not a full proof, because a curved surface does not fit exactly into boxes. Math 3.0 gives the proof (math3:N2, Chapter 15). Gauss used special cases of it in 1813, and Ostrogradsky proved it in general in 1826, so some books call it Gauss's theorem and others Ostrogradsky's theorem. In @fig:gau-div-theorem the region is itself a staircase of 64 squares. The program sums the flux out of each square and gets 4.00, the same as the flux out of the staircase edge.
+The argument above is not a full proof, because a curved surface does not fit exactly into boxes. Math 3.0 gives the proof (math3:N2, Chapter 15). Gauss used special cases of it in 1813, and Ostrogradsky proved it in general in 1826, so some books call it Gauss's theorem and others Ostrogradsky's theorem. In @fig:gau-div-theorem the region is itself a staircase of 64 squares. A program sums the flux out of each square and gets 4.00, the same as the flux out of the staircase edge.
 
 ::: figure fig:gau-div-theorem {fig=e1-03-div-theorem width=1}
 The divergence theorem as a sum over small boxes, drawn as squares in a cut. (a) Two boxes that share a face. The flux out of the left box through the shared face is the flux into the right box, so it cancels in the sum. (b) A region of 64 squares in the field $\mathbf{E} = (0.5x + 0.3x^2, 0.5y)$. The sum of the fluxes out of the squares is equal to the flux out of the outer edge (colour), 4.00 in the units of the drawing.
@@ -66,7 +66,7 @@ $$ \nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0} . $$ {#eq:gau-differential
 The step also goes back. Integrate @eq:gau-differential over a region $V$ and use the divergence theorem: the flux out of $S$ is the integral of $\rho/\varepsilon_0$ over $V$, which is $q_\text{enc}/\varepsilon_0$. So the two forms say the same thing.
 :::
 
-@eq:gau-differential is local. The field near a point and the charge at that point appear in it, and nothing else. Where $\rho$ is positive, field lines start; where $\rho$ is negative, they end. In empty space the divergence is zero, and the lines neither start nor end. This does not mean that the field is zero there. The field of a charge outside a region has zero divergence at every point of the region.
+@eq:gau-differential is local. The field near a point and the charge at that point appear in it, and nothing else. Where $\rho$ is positive, field lines start; where $\rho$ is negative, they end. In empty space the divergence is zero, and the lines neither start nor end. This does not mean that the field is zero there. A charge outside a region gives a field with zero divergence at every point of the region.
 
 ## Radial fields
 
@@ -77,7 +77,7 @@ The thin shell between the spheres of radius $r$ and $r + \mathrm{d}r$, in a cut
 :::
 
 ::: derivation der:gau-div-spherical (The divergence of a radial field)
-Take the shell between the spheres of radius $r$ and $r + \mathrm{d}r$. The flux out through the outer sphere is $E_r(r + \mathrm{d}r)\,4\pi(r + \mathrm{d}r)^2$. The flux out through the inner sphere is $-E_r(r)\,4\pi r^2$, because there the outward normal of the shell points to the centre. The sum is the change of $4\pi r^2 E_r$ over $\mathrm{d}r$, which is $4\pi\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$ times $\mathrm{d}r$. The volume of the shell is $4\pi r^2\,\mathrm{d}r$. By the symmetry the divergence is the same at all points of the shell, so it is the flux divided by the volume:
+Take the shell between the spheres of radius $r$ and $r + \mathrm{d}r$. The flux out through the outer sphere is $E_r(r + \mathrm{d}r)\,4\pi(r + \mathrm{d}r)^2$. Through the inner sphere it is $-E_r(r)\,4\pi r^2$, because there the outward normal of the shell points to the centre. Their sum is the change of $4\pi r^2 E_r$ over $\mathrm{d}r$, which is $4\pi\,\mathrm{d}(r^2 E_r)/\mathrm{d}r$ times $\mathrm{d}r$. The volume of the shell is $4\pi r^2\,\mathrm{d}r$. By the symmetry the divergence is the same at all points of the shell, so it is the flux divided by the volume:
 $$ \nabla\cdot\mathbf{E} = \frac{1}{r^2}\frac{\mathrm{d}}{\mathrm{d}r}\left(r^2 E_r\right) . $$ {#eq:gau-div-spherical}
 :::
 

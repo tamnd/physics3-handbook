@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-02-lab-setup.py in Vietnamese.
+'syringe': 'xilanh'
+'bottle': 'lọ'
+'BMP280': 'BMP280'
+'Arduino': 'Arduino'
+'A sketch. A plastic syringe lies on its side, with its plunger pulled part way out on the left. Its tip on the right is joined by a short tube to the lid of a small bottle. Inside the bottle a small pressure sensor board hangs from a cable, which passes through the sealed lid to an Arduino board. The air in the syringe is marked V s, and the air in the tube and the bottle V d.': 'Hình phác. Xilanh nhựa nằm ngang, pit-tông kéo ra một phần ở bên trái. Đầu xilanh bên phải nối qua một ống ngắn vào nắp một lọ nhỏ. Trong lọ, bảng mạch cảm biến áp suất nhỏ treo trên sợi cáp; cáp đi qua nắp đã bịt kín, tới bảng Arduino. Không khí trong xilanh được ghi là V s, còn không khí trong ống và lọ là V d.'

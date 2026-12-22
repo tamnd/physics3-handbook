@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Each block below states a common wrong idea, says why it seems right, and gives the physics that replaces it.
+Your own body is the source of some of the ideas below. In a curve you feel a push outward that no body gives, and in free fall you feel nothing although gravity acts. Each block states a common wrong idea, says why it seems right, and gives the physics that replaces it.
 
 ::: misconception mis:centrifugal-in-inertial-frame (The centrifugal force throws a stone outward)
 *The idea.* A stone that turns on a string pulls outward because the centrifugal force acts on it. When the string breaks, this force throws the stone straight out, away from the centre.
