@@ -115,10 +115,10 @@ phbFigure("bik-braking", (function () {
         pf.push(f(QX(q)) + "," + f(QY(M * G - nr))); pr.push(f(QX(q)) + "," + f(QY(nr)));
       }
       out.push('<polyline class="path" fill="none" points="' + pf.join(" ") + '"/>', '<polyline class="alt" fill="none" points="' + pr.join(" ") + '"/>');
-      // each name beside its own line near a = 4, away from the crossing at a = 0.9: F_N,F above the rising line,
-      // F_N,R above the falling one
-      var n4 = M * (G * B - 4 * HC) / WB;
-      out.push(ts("lab", QX(4) - 2, QY(M * G - n4) - 4, F("N,F"), 19, "end"), ts("lab", QX(4) + 4, QY(n4) - 7, F("N,R"), 19, "start"));
+      // each name beside its own line from a = 1.1 to 2.7, away from the crossing at a = 0.9 and left of both limit
+      // lines (mu_s g is 2.94 m/s^2 or more, g b/h is 5.35 m/s^2): F_N,F above the rising line, F_N,R below the falling one
+      var n27 = M * (G * B - 2.7 * HC) / WB;
+      out.push(ts("lab", QX(2.7), QY(M * G - n27) - 4, F("N,F"), 19, "end"), ts("lab", QX(1.1), QY(n27) + 12, F("N,R"), 19, "start"));
       out.push('<circle class="dot-a" cx="' + f(QX(m.ae)) + '" cy="' + f(QY(m.nf)) + '" r="3"/>', '<circle class="dot-a" cx="' + f(QX(m.ae)) + '" cy="' + f(QY(m.nr)) + '" r="3"/>');
       return out.join("");
     },

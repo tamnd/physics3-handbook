@@ -22,6 +22,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the speed of the flow'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the heat flux, the power per unit area
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -51,6 +54,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the volume flow rate, the cardiac output
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the heat taken to warm a body
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the quality factor of an oscillator'
@@ -185,6 +191,9 @@ symbols:
         meaning: the wavelength for each pixel of a calibration, the slope of the fit
       - scope: B1/03-bounces-and-collisions
         meaning: the stiffness of the spring of the model ball
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the thermal conductivity
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the level of a tube in a network'
@@ -399,6 +408,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the head angle, between the steering axis and the ground
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the part of the step of temperature still to come
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -447,6 +459,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of the front wheel with its tyre
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the distance from the centre of the egg
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -553,6 +568,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the fork offset
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the thickness of a wall
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the spacing of the planes of a crystal
@@ -768,6 +786,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the volume that a source puts out per unit time and per unit depth'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the mass of a piece of food
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the mass of the alpha particle'
@@ -909,6 +930,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the trail
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the specific heat capacity
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1235,6 +1259,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the spin angular momentum of the front wheel
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the thickness of a slab
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1331,6 +1358,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the torque about the steering axis
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the time constant of a sphere, R^2/(pi^2 D)
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the length of a rectangular pulse'
@@ -1468,6 +1498,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the factor of a change of scale
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the standard deviation of the residuals'
@@ -1807,6 +1840,10 @@ symbols:
     macro: 'T_1'
     meaning: 'the period of the pendulum of 1 m in a fit'
     volume: F1
+    local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the temperature of the lower face of a wall
   - latex: 'L_1'
     macro: 'L_1'
     meaning: 'the length 1 m'
@@ -1927,6 +1964,9 @@ symbols:
     meaning: the temperature of the skin
     volume: B1
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the temperature at which the faces of the food are held
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the step between samples'
@@ -1945,6 +1985,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the period of the weave
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the temperature of the water around an egg
   - latex: '\dot m_\mathrm{sw}'
     macro: '\dot m_\mathrm{sw}'
     meaning: the sweat rate, the mass of water that evaporates each second
@@ -2308,6 +2351,9 @@ symbols:
       # A1 chapter 5, index and sections 05 and 07 (part C)
       - scope: A1/05-spectra
         meaning: the period of the light that a star sends out, in the frame of the star
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the temperature of the food at the start
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -2908,6 +2954,10 @@ symbols:
     meaning: the beat period
     concept: beats
     volume: M2
+    local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the boiling point of water
   - latex: 'f_\mathrm{b}'
     macro: 'f_\mathrm{b}'
     meaning: the beat frequency
@@ -4284,6 +4334,23 @@ symbols:
     macro: 'A_2'
     meaning: the size of the second peak of the roll rate
     volume: B1
+  # B1 Physics of Everyday Things, chapter 6
+  - latex: 'c_p'
+    macro: 'c_p'
+    meaning: the specific heat capacity at constant pressure
+    volume: B1
+  - latex: 'x_\mathrm{w}'
+    macro: 'x_\mathrm{w}'
+    meaning: the mass fraction of water in a food
+    volume: B1
+  - latex: 'c_{p,\mathrm{w}}'
+    macro: 'c_{p,\mathrm{w}}'
+    meaning: the specific heat capacity of water
+    volume: B1
+  - latex: 'c_{p,\mathrm{d}}'
+    macro: 'c_{p,\mathrm{d}}'
+    meaning: the specific heat capacity of the dry part of a food
+    volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
     macro: 'v_\mathrm{rms}'
@@ -4649,6 +4716,9 @@ symbols:
     macro: 'T_\mathrm{c}'
     meaning: 'the temperature at the centre'
     volume: A1
+    local:
+      - scope: B1
+        meaning: the temperature at the centre of a piece of food
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
@@ -4846,6 +4916,9 @@ symbols:
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the diameter of the aperture
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the thermal diffusivity, k/(rho c_p)
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the distance along the shore from the lifeguard to the swimmer'
@@ -5417,6 +5490,13 @@ symbols:
     macro: '\theta_\mathrm{c}'
     meaning: 'the critical angle'
     volume: E3
+    local:
+      - scope: B1
+        meaning: the part of the step still to come at the centre
+  - latex: 'T_2'
+    macro: 'T_2'
+    meaning: the temperature of the upper face of a wall
+    volume: B1
   - latex: '\theta'''
     macro: '\theta'''
     meaning: 'the angle of the ray in the core, from the axis'
