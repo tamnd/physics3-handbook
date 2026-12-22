@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/03-heat-radiation/summary.md
-source_hash: "2f53e269"
+source_hash: "6b5cd71d"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 | $\varepsilon_\nu$ | hệ số phát xạ ở tần số $\nu$ | @sec:bbr-black-body |
 | $\varepsilon$ | hệ số phát xạ, như nhau ở mọi tần số | @sec:bbr-black-body |
 | $B_\nu$ | độ chói phổ: công suất trên một đơn vị diện tích, một đơn vị tần số và một đơn vị góc khối | @sec:bbr-black-body |
-| $B_\lambda$ | độ chói phổ trên một đơn vị bước sóng | @sec:bbr-black-body |
+| $B_\lambda$ | độ chói phổ: công suất trên một đơn vị diện tích, một đơn vị bước sóng và một đơn vị góc khối | @sec:bbr-black-body |
 | $u_\nu$ | năng lượng trên một đơn vị thể tích và trên một đơn vị tần số trong một hốc | @sec:bbr-black-body |
 | $M_\nu$ | độ trưng trên một đơn vị tần số | @sec:bbr-black-body |
 | $M$ | độ trưng tổng trên mọi tần số | @sec:bbr-black-body |

@@ -15,7 +15,7 @@ title: Summary
 | $\varepsilon_\nu$ | emissivity at the frequency $\nu$ | @sec:bbr-black-body |
 | $\varepsilon$ | emissivity, the same at all frequencies | @sec:bbr-black-body |
 | $B_\nu$ | spectral radiance: the power per unit area, unit frequency and unit solid angle | @sec:bbr-black-body |
-| $B_\lambda$ | spectral radiance per unit wavelength | @sec:bbr-black-body |
+| $B_\lambda$ | spectral radiance: the power per unit area, unit wavelength and unit solid angle | @sec:bbr-black-body |
 | $u_\nu$ | energy per unit volume and per unit frequency in a cavity | @sec:bbr-black-body |
 | $M_\nu$ | exitance per unit frequency | @sec:bbr-black-body |
 | $M$ | exitance summed over all frequencies | @sec:bbr-black-body |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="115.86pt" viewBox="0 0 376.25 115.86">
 <!-- figure q1-03-two-peaks from figs/Q1/q1-03-two-peaks.py, function two_peaks; fig:bbr-two-peaks -->
-<metadata id="m3-figure">{"name": "q1-03-two-peaks", "source": "figs/Q1/q1-03-two-peaks.py", "function": "two_peaks", "labels": ["fig:bbr-two-peaks"], "sha256": "7d3fdbb41ab47239c04707c3c8f9fcd4420d732ca1cb642b838aed1a0307fa36", "sidecar": "4821f8baa0d710a093ceee4a72d385b28bc2415462ff708d75383c50f571d3eb", "alt": "Two plots side by side for a black body at 5772 K, each scaled to 1 at its peak. Left: radiance per unit frequency against frequency from 0 to 1500 THz, a hump with its peak at 339 THz, marked by a dashed line and labelled 883 nm, the wavelength of that light. Right: radiance per unit wavelength against wavelength from 0 to 2000 nm, a hump with its peak at 502 nm, marked by a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "q1-03-two-peaks", "source": "figs/Q1/q1-03-two-peaks.py", "function": "two_peaks", "labels": ["fig:bbr-two-peaks"], "sha256": "c9cedad48aa20d8557d8564cec8dacd855f7242c449a5f9e27d5f64a40a7f53b", "sidecar": "b781cec0629be6058e985945621f5bb3490ac29fb93d608f39fcf36a5d561f40", "alt": "Two plots side by side for a black body at 5772 K, each scaled to 1 at its peak. Left: radiance per unit frequency against frequency from 0 to 1500 THz, a hump with its peak at 339 THz, marked by a dashed line and labelled 339 THz (883 nm). Right: radiance per unit wavelength against wavelength from 0 to 2000 nm, a hump with its peak at 502 nm, marked by a dashed line and labelled 502 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

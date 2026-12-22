@@ -1,7 +1,7 @@
 ---
 title: Vật đen và hốc
 source: content/Q1-modern-physics/03-heat-radiation/01-bbr-black-body.md
-source_hash: "cf89cb99"
+source_hash: "f4169ba4"
 translator: agent
 reviewed_by: ""
 ---

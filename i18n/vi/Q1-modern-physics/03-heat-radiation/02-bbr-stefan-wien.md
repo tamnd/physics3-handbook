@@ -1,7 +1,7 @@
 ---
 title: Các định luật Stefan và Wien
 source: content/Q1-modern-physics/03-heat-radiation/02-bbr-stefan-wien.md
-source_hash: "5bc0b2d4"
+source_hash: "bb1e1aa3"
 translator: agent
 reviewed_by: ""
 ---
