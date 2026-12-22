@@ -2,7 +2,7 @@
 title: The Doppler shift
 ---
 
-In the laboratory, the line H$\alpha$ of hydrogen sits at $\qty{656.28}{nm}$ in air, whatever lamp gives it. Each line of an element has such a fixed wavelength. In the spectrum of a star the same pattern of lines appears, but each line sits a little to one side. The pattern still tells which element it is (@sec:spc-lines). The shift tells something new: how the star moves. This section measures that motion with the Doppler effect of Volume M2 (@sec:wsp-light-doppler).
+In the laboratory, the line H$\alpha$ of hydrogen sits at $\qty{656.28}{nm}$ in air, whatever lamp gives it. Each line of an element has such a fixed wavelength. In the spectrum of a star the same pattern of lines appears, but each line sits a little to one side. The pattern still tells which element it is (@sec:spc-lines), and the shift tells something new: how the star moves. This section measures that motion with the Doppler effect of Volume M2 (@sec:wsp-light-doppler).
 
 ## The shift of a line
 
@@ -22,7 +22,7 @@ The speed of a source along the line of sight is its **radial velocity** $v_\mat
 $$ v_\mathrm{r} = c\,\frac{\Delta\lambda}{\lambda_0} , \qquad \Delta\lambda = \lambda - \lambda_0 . $$ {#eq:spc-radial-velocity}
 So a source that moves away has $\Delta\lambda > 0$, and its lines move to the red. The lines of a source that comes closer move to the blue, @fig:spc-doppler-lines.
 
-How far can we trust @eq:spc-radial-velocity? It holds for $v_\mathrm{r} \ll c$, because it is the first term of the exact formula of relativity, which Volume R1 derives. The next term is of the order $(v_\mathrm{r}/c)^2$. At $\qty{3000}{km/s}$, a hundredth of the speed of light, the formula is off by less than half a percent. The stars of the Galaxy move far slower. A motion across the line of sight gives no shift at this order. One more care: take $\lambda$ and $\lambda_0$ both in air or both in vacuum. The ratio $\Delta\lambda/\lambda_0$ is then the same in both.
+How far can we trust @eq:spc-radial-velocity? It holds for $v_\mathrm{r} \ll c$, because it is the first term of the exact formula of relativity, which Volume R1 derives. The next term is of the order $(v_\mathrm{r}/c)^2$. At $\qty{3000}{km/s}$, a hundredth of the speed of light, the formula is off by less than half a percent. The stars of the Galaxy move far slower. A motion across the line of sight gives no shift at this order. One more care: take $\lambda$ and $\lambda_0$ both in air or both in vacuum, and the ratio $\Delta\lambda/\lambda_0$ is then the same in both.
 
 ::: figure fig:spc-doppler-lines {fig=a1-05-doppler-lines width=1}
 The line H$\alpha$ near $\qty{656.28}{nm}$ in three spectra, drawn as strips. Top: a star that comes closer at $\qty{100}{km/s}$. Middle: the line at rest, with a dashed line through its place. Bottom: a star that moves away at $\qty{100}{km/s}$. By @eq:spc-radial-velocity each shift is $\qty{0.219}{nm}$. The width of the line and the colours only show where the line is; they are no model of a star.
@@ -36,23 +36,23 @@ $$ v_\mathrm{r} = c\,\frac{\Delta\lambda}{\lambda_0} = \const[4]{c} \times \frac
 The shift is to the red, so the star moves away from us at about $\qty{100}{km/s}$. The shift is known to two digits, and so is the speed. The speed is far below $c$, so the formula holds.
 :::
 
-Read the other way, the same formula gives the shift from the speed. Barnard's star has $v_\mathrm{r} = \qty{-110.47}{km/s}$ in Gaia DR3 [@vallenari2023], so its H$\alpha$ line is shifted by $\qty{-0.2418}{nm}$, to $\qty{656.04}{nm}$. The shift is small, but a good spectrograph measures it to a small fraction of itself. And astronomers do not rely on one line. They measure many lines at once, and the mean of their shifts is more precise than the shift of any one line.
+Read the other way, the same formula gives the shift from the speed. Barnard's star has $v_\mathrm{r} = \qty{-110.47}{km/s}$ in Gaia DR3 [@vallenari2023], so its H$\alpha$ line is shifted by $\qty{-0.2418}{nm}$, to $\qty{656.04}{nm}$. The shift is small, but a good spectrograph measures it to a small fraction of itself. Astronomers also measure many lines at once, and the mean of their shifts is more precise than the shift of any one line.
 
 ## The redshift
 
-Every line of a moving source shifts, but the red lines shift by more nanometres than the blue ones. One number serves for all of them. Divide the shift of a line by its wavelength at rest. The ratio is the **redshift** $z$ of the source:
+Every line of a moving source shifts, but the red lines shift by more nanometres than the blue ones. One number serves for all of them: divide the shift of a line by its wavelength at rest. The ratio is the **redshift** $z$ of the source:
 $$ z = \frac{\Delta\lambda}{\lambda_0} = \frac{\lambda - \lambda_0}{\lambda_0} . $$ {#eq:spc-redshift}
-For $v_\mathrm{r} \ll c$, @eq:spc-radial-velocity says $z = v_\mathrm{r}/c$. So $z$ depends on the motion, not on the line: every line of the source has the same $z$. The shift in nanometres then grows with the wavelength, @fig:spc-redshift-comb. A source that comes closer has $z < 0$, a blueshift.
+For $v_\mathrm{r} \ll c$, @eq:spc-radial-velocity says $z = v_\mathrm{r}/c$, so $z$ depends on the motion, not on the line: every line of the source has the same $z$. The shift in nanometres then grows with the wavelength, @fig:spc-redshift-comb. A source that comes closer has $z < 0$, a blueshift.
 
 ::: figure fig:spc-redshift-comb {fig=a1-05-redshift-comb width=1 interactive=spc-doppler}
 Four Balmer lines of hydrogen at rest (top) and with the redshift $z = 0.02$ (bottom), with their wavelengths in air [@kramida2026]. Each line moves by $z\lambda_0$: H$\delta$ by $\qty{8.2}{nm}$ and H$\alpha$ by $\qty{13.1}{nm}$. The redder the line, the larger its shift in nanometres, but $z$ is the same for all four.
 :::
 
-The common $z$ also gives a test. A pattern of lines that is shifted as a whole keeps the ratios of its wavelengths. So if the four lines of @fig:spc-redshift-comb all give $z = 0.02$, they are the Balmer lines of one source that moves. If they gave four different values of $z$, the pattern would belong to another element, or to no single source. And which bodies move so fast? A redshift of 0.02 means $v_\mathrm{r} = \qty{6.0e3}{km/s}$, far more than any star of the Galaxy. Such speeds belong to other galaxies. Chapter 11 uses their redshifts to find how the galaxies move. Chapter 12 shows why a large redshift needs more than the formula of this section.
+The common $z$ also gives a test, because a pattern of lines that is shifted as a whole keeps the ratios of its wavelengths. So if the four lines of @fig:spc-redshift-comb all give $z = 0.02$, they are the Balmer lines of one source that moves. If they gave four different values of $z$, the pattern would belong to another element, or to no single source. A redshift of 0.02 means $v_\mathrm{r} = \qty{6.0e3}{km/s}$, far more than any star of the Galaxy, so such speeds belong to other galaxies. Chapter 11 uses their redshifts to find how the galaxies move. Chapter 12 shows why a large redshift needs more than the formula of this section.
 
 ## How large the shifts are
 
-How small a shift must a spectrograph see? @fig:spc-shift-scale puts the speeds of this chapter and of Chapter 6 on one scale. At H$\alpha$ the shifts run from a few thousandths of a nanometre at the edge of the Sun to over ten nanometres for a galaxy. To see a speed $v_\mathrm{r}$, a spectrograph must separate two wavelengths that differ by $\lambda v_\mathrm{r}/c$. For $\qty{2}{km/s}$ that is one part in 150 000. So the resolving power $\lambda/\Delta\lambda$ of @sec:spc-prism-grating must be larger than 150 000.
+A spectrograph measures a speed only if it can see the shift, so we need the size of the shifts. @fig:spc-shift-scale puts the speeds of this chapter and of Chapter 6 on one scale. At H$\alpha$ the shifts run from a few thousandths of a nanometre at the edge of the Sun to over ten nanometres for a galaxy. To see a speed $v_\mathrm{r}$, a spectrograph must separate two wavelengths that differ by $\lambda v_\mathrm{r}/c$. For $\qty{2}{km/s}$ that is one part in 150 000, so the resolving power $\lambda/\Delta\lambda$ of @sec:spc-prism-grating must be larger than 150 000.
 
 ::: figure fig:spc-shift-scale {fig=a1-05-shift-scale width=1}
 The size of some speeds along the line of sight, on a log scale (bottom), and the shift of H$\alpha$ that each gives by @eq:spc-radial-velocity (top). From left to right: the edge of the Sun (@ex:spc-sun-edge), the Earth on its orbit (@ex:sky-orbit-speed), the Hyades and Barnard's star from Gaia DR3 [@vallenari2023] (@sec:dst-motions), and a galaxy with $z = 0.02$. Only the size of each speed counts here. Beyond a tenth of the speed of light (shaded) the formula of first order fails.
@@ -77,7 +77,7 @@ Half the difference of the two shifts is $\qty{0.0044}{nm}$. Any shift that the 
 $$ v = c\,\frac{\Delta\lambda}{\lambda_0} = \const[4]{c} \times \frac{\qty{0.0044}{nm}}{\qty{656.28}{nm}} = \qty{2.0}{km/s} . $$
 The edge goes once around a circle of radius $R_\odot = \const{R_sun}$ in the time
 $$ P = \frac{2\pi R_\odot}{v} = \frac{2\pi \times \const{R_sun}}{\qty{2.0}{km/s}} = \qty{2.2e6}{s} = \qty{25}{d} . $$
-The table of Fraknoi and his co-authors gives 24 days 16 hours for the equator, from sunspots and from the Doppler shift at the edge of the Sun [@fraknoi2022, Table 15.1]. Both round to 25 days.
+The table of Fraknoi and his co-authors gives 24 days 16 hours for the equator [@fraknoi2022, Table 15.1]. It comes from sunspots and from the Doppler shift at the edge of the Sun. Both round to 25 days.
 :::
 
 Sunspots show the rotation too, as they cross the disk. Why, then, use the Doppler shift? It needs no spot, and it works for other stars as well. A distant star shows no edges, but its rotation widens each line. One side of the star shifts the line to the blue, and the other side to the red. So the width gives the speed of the edge of the star along the line of sight.
