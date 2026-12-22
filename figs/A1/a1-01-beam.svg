@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.86pt" height="112.33pt" viewBox="0 0 287.86 112.33">
 <!-- figure a1-01-beam from figs/A1/a1-01-beam.py, function beam; fig:sky-beam -->
-<metadata id="m3-figure">{"name": "a1-01-beam", "source": "figs/A1/a1-01-beam.py", "function": "beam", "labels": ["fig:sky-beam"], "sha256": "7a4942c59b11a6e5393bebb747e838d9b834587f41327b41d791c5f185924d09", "alt": "Two panels drawn to scale, seen from the east, with south on the left and north on the right. Each shows a beam of sunlight 1 metre wide falling on level ground at noon in Hanoi. In June the Sun is at 87.6 degrees, a little north of the zenith, and the beam falls almost straight down and covers 1.00 metre of ground. In December the Sun is at 45.5 degrees in the south, and the same beam falls at a slant and covers 1.40 metres."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-beam", "source": "figs/A1/a1-01-beam.py", "function": "beam", "labels": ["fig:sky-beam"], "sha256": "1c2c73fc076fb315b22c58d2e041154ee9cff5342bcdacb399ee6e352a3a516d", "alt": "Two panels drawn to scale, seen from the east, with south on the left and north on the right. Each shows a beam of sunlight 1 metre wide falling on level ground at noon in Hanoi. In June the Sun is at 87.6 degrees, a little north of the zenith, and the beam falls almost straight down and covers 1.00 metre of ground. In December the Sun is at 45.5 degrees in the south, and the same beam falls at a slant and covers 1.40 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
