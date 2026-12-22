@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.18pt" height="81.31pt" viewBox="0 0 377.18 81.31">
 <!-- figure a1-05-colour-temperature from figs/A1/a1-05-colour-temperature.py, function colour_temperature; fig:spc-colour-temperature -->
-<metadata id="m3-figure">{"name": "a1-05-colour-temperature", "source": "figs/A1/a1-05-colour-temperature.py", "function": "colour_temperature", "labels": ["fig:spc-colour-temperature"], "sha256": "6ceb7f380b8fc4a1700e44c20aa339794c84c57a180eff9eaacff4240d708a47", "alt": "A horizontal strip of colour against the temperature of a black body from 1000 to 12 000 kelvin. It runs from deep red at 1000 kelvin through orange and pale yellow to white near 6000 kelvin and pale blue at 12 000 kelvin. Marks above the strip show a lamp filament at 2800 kelvin, Betelgeuse at 3650 kelvin, the Sun at 5772 kelvin and Rigel at 12 000 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-colour-temperature", "source": "figs/A1/a1-05-colour-temperature.py", "function": "colour_temperature", "labels": ["fig:spc-colour-temperature"], "sha256": "bacb9e7d903115c16b19089a9a8645ddcfd7041dade9c4767e64a0b9175821f4", "alt": "A horizontal strip of colour against the temperature of a black body from 1000 to 12 000 kelvin. It runs from red at 1000 kelvin through orange and pale yellow to white near 6000 kelvin and pale blue at 12 000 kelvin. Marks above the strip show a lamp filament at 2800 kelvin, Betelgeuse at 3650 kelvin, the Sun at 5772 kelvin and Rigel at 12 000 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

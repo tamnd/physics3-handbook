@@ -6,17 +6,17 @@ The light of the Sun, of a lamp or of a star is a mixture of many wavelengths. T
 
 ## Newton's prism
 
-Early in 1666 Isaac Newton, at Cambridge, bought a glass prism "to try therewith the celebrated Phaenomena of Colours" [@newton1672]. He darkened his room and made a small round hole in the window shutter. He set the prism in the beam of sunlight behind the hole. On the far wall the light made a band of colours, red at one end and violet at the other, @fig:spc-newton-prism.
+Early in 1666 Isaac Newton procured a triangular glass prism "to try therewith the celebrated Phænomena of Colours" [@newton1672]. He darkened his room and made a small round hole in the window shutter. He set the prism in the beam of sunlight behind the hole. On the far wall the light made a band of colours, red at one end and violet at the other, @fig:spc-newton-prism.
 
 ::: figure fig:spc-newton-prism {fig=a1-05-newton-prism width=1}
-Newton's prism, seen from above and not to scale. A narrow beam of sunlight comes through a hole in the shutter and passes through a glass prism. The glass bends violet light more than red light, so the beam fans out into a band of colours on the far wall, from red to violet. The bends are drawn larger than for real glass.
+Newton's prism, not to scale. A narrow beam of sunlight comes through a hole in the shutter and passes through a glass prism. The glass bends violet light more than red light, so the beam fans out into a band of colours on the far wall, from red to violet. The bends are drawn larger than for real glass.
 :::
 
-Newton expected a round spot, the image of the round hole and the round Sun. The patch was oblong instead. The wall was 22 feet from the prism, and the band was $13\tfrac{1}{4}$ inches long and $2\tfrac{5}{8}$ inches wide. Its length was "about five times greater" than its breadth [@newton1672]. The breadth fits the angle of the Sun, as @exr:spc-newton-band shows. The length needed a new idea.
+Newton expected a round spot, the image of the round hole and the round Sun. The patch was oblong instead. The wall was 22 feet from the prism, and the band was $13\tfrac{1}{4}$ inches long and $2\tfrac{5}{8}$ inches wide. Newton compared "the length of this coloured Spectrum with its breadth" and found it "about five times greater" [@newton1672]. The breadth fits the angle of the Sun, as @exr:spc-newton-band shows. The length needed a new idea.
 
 Newton tested the idea with a second prism. A board with a small hole let through only one colour of the band, and a second board 12 feet away let it pass to a second prism [@newton1672]. The second prism bent that light again, by the same angle for the same colour, and made no new colours. Violet light was always bent more than red light. Newton concluded that white light is "a Heterogeneous mixture of differently refrangible Rays" [@newton1672]: each colour is bent by its own angle.
 
-In the language of M2, the speed of light in glass depends on the wavelength, and so does the refractive index of the glass, which is larger for short wavelengths. This is [[dispersion]], as for the waves on the open sea in Chapter 10 of M2. The band of light spread out by wavelength is the spectrum of the light. Newton called his band the "coloured Spectrum" [@newton1672].
+In the language of M2, the speed of light in glass depends on the wavelength, and so does the refractive index of the glass, which is larger for short wavelengths. This is dispersion, as for the waves on the open sea in Chapter 10 of M2. The band of light spread out by wavelength is the spectrum of the light, Newton's word for his band.
 
 An instrument that spreads light into its spectrum, so that an eye or a detector can look at each wavelength, is a **spectroscope**. Newton's hole, prism and wall were a spectroscope. A prism has two faults for measurement. The angle by which it bends each wavelength depends on the glass, and has no simple rule, so each prism must be calibrated with lines of known wavelength. And ordinary glass absorbs the ultraviolet. The grating has neither fault.
 
@@ -34,7 +34,7 @@ A grating, not to scale. A plane wave falls square onto clear strips that are $d
 
 In the direction $\theta = 0$, the order $m = 0$, all wavelengths are in phase, and the grating passes white light straight through. In every other order the angle grows with the wavelength, so red light leaves at a larger angle than violet light. A prism does the opposite, and bends violet the most. The grating also has a simple rule: from a measured angle and a known spacing, @eq:spc-grating gives the wavelength with no calibration. A reflection grating, a mirror ruled with grooves, obeys the same rule for light that falls square to it.
 
-::: example ex:spc-h-alpha (The red line of hydrogen on a grating)
+::: example ex:spc-grating-h-alpha (The red line of hydrogen on a grating)
 The red line of hydrogen, H-alpha, has the wavelength $\lambda = \qty{656.279}{nm}$ in air [@kramida2026]. Find the angles at which a grating of 600 lines per millimetre, in air, sends it in the first, second and third orders.
 
 The spacing is $d = \qty{1666.7}{nm}$. The light is in air and NIST gives the wavelength in air, so @eq:spc-grating applies with this value. For $m = 1$,
@@ -63,10 +63,10 @@ The peak of the second line, by @eq:spc-grating, lies at $\sin\theta = m(\lambda
 $$ R = \frac{\lambda}{\Delta\lambda} = m N . $$ {#eq:spc-resolving-power}
 :::
 
-The number $R$ is the resolving power. It grows with the number of lit lines and with the order, and it does not depend on the spacing. @fig:spc-resolving shows two yellow lines of mercury, at $\qty{576.961}{nm}$ and $\qty{579.067}{nm}$ in air [@kramida2026]. They are $\qty{2.106}{nm}$ apart, so they need $R = \qty{578.01}{nm}/\qty{2.106}{nm} = 274$. A beam $\qty{2}{mm}$ wide on a grating of 600 lines per millimetre lights 1200 lines, and gives $R = 1200$ in the first order. That separates the pair with room to spare.
+The number $R$ is the resolving power. It grows with the number of lit lines and with the order, and it does not depend on the spacing. @fig:spc-resolving shows two yellow lines of mercury, at $\qty{576.961}{nm}$ and $\qty{579.067}{nm}$ in air [@kramida2026]. They are $\qty{2.106}{nm}$ apart, so they need $R = \qty{578.01}{nm}/\qty{2.106}{nm} = 274.5$, at least 275 lit lines in the first order. A beam $\qty{2}{mm}$ wide on a grating of 600 lines per millimetre lights 1200 lines, and gives $R = 1200$ in the first order. That separates the pair with room to spare.
 
 ::: figure fig:spc-resolving {fig=a1-05-resolving width=0.8}
-The two yellow lines of mercury, 576.961 nm and 579.067 nm in air [@kramida2026], in the first order of a grating with $N$ lit lines, computed from the pattern of M2 (@eq:itf-many-intensity) for equal lines. The horizontal axis is the wavelength that @eq:spc-grating gives for each angle. With $N = 100$ ($R = 100$) the two peaks merge into one. With $N = 275$ they are at the limit of being resolved, and with $N = 1200$ they stand clear apart.
+The two yellow lines of mercury, 576.961 nm and 579.067 nm in air [@kramida2026], in the first order of a grating with $N$ lit lines. The curves come from the pattern of M2 (@eq:itf-many-intensity), for lines of equal strength. The horizontal axis is the wavelength that @eq:spc-grating gives for each angle. With $N = 100$ ($R = 100$) the two peaks merge into one. With $N = 275$ they are at the limit of being resolved, and with $N = 1200$ they stand clear apart.
 :::
 
 ## The spectrograph of a telescope
@@ -79,7 +79,7 @@ The spectrograph at the focus of a telescope, seen from the side, not to scale. 
 
 Each wavelength makes an image of the slit at its own place, so a spectral line is an image of the slit. A narrow slit gives sharp lines, and a wide one lets in more light; the astronomer chooses between them. By @eq:tel-image-scale, the camera of focal length $f$ puts the direction $\theta$ at the distance $f\theta$ on the detector. A change of wavelength $\Delta\lambda$ turns the direction by $\Delta\theta = m\,\Delta\lambda/(d\cos\theta)$, from @eq:spc-grating for small changes.
 
-Take a grating of 600 lines per millimetre in the first order near H-alpha, where $\cos\theta = \cos\qty{23.19}{°} = 0.919$. One nanometre turns the beam by $1/(\qty{1666.7}{nm} \times 0.919) = \qty{6.53e-4}{rad}$. A camera of focal length $\qty{0.5}{m}$ spreads each nanometre over $\qty{0.326}{mm}$ of the detector. A pixel $\qty{15}{\mu m}$ wide then covers $\qty{0.046}{nm}$. @sec:spc-doppler turns shifts of lines of this size into speeds of stars.
+Take a grating of 600 lines per millimetre in the first order near H-alpha, where $\cos\theta = \cos\qty{23.19}{°} = 0.919$. One nanometre turns the beam by $1/(\qty{1666.7}{nm} \times 0.919) = \qty{6.529e-4}{rad}$. A camera of focal length $\qty{0.5}{m}$ spreads each nanometre over $\qty{0.326}{mm}$ of the detector. A pixel $\qty{15}{\mu m}$ wide then covers $\qty{0.046}{nm}$. @sec:spc-doppler turns shifts of lines of this size into speeds of stars.
 
 The spectrum spreads the light of a star over many pixels, so each pixel gets little of it. A spectrum needs far more light than a photo of the same star. This is one reason for the large mirrors of Chapter 4.
 

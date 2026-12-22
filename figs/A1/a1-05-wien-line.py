@@ -32,7 +32,7 @@ def wien_line(c):
     f = ph.Frame(c, XR, YR, box=(0, 0, 6.5, 4.6))
     c.polygon([f(0, 400), f(4.2, 400), f(4.2, 700), f(0, 700)], fill="series3!18", color=None)
     c.text(f(4.1, 550), "visible", pos="left", gap=0, size="footnotesize", color="muted")
-    c.text(f(4.1, 1100), "infrared", pos="left", gap=0, size="footnotesize", color="muted")
+    c.text(f(4.1, 880), "infrared", pos="left", gap=0, size="footnotesize", color="muted")
     c.text(f(4.1, 200), "ultraviolet", pos="left", gap=0, size="footnotesize", color="muted")
     f.axes(r"1/T", r"\lambda_\mathrm{max}", r"10^{-4}\,K^{-1}", "nm", xticks=[0, 1, 2, 3, 4],
            yticks=[0, 200, 400, 600, 800, 1000, 1200])
