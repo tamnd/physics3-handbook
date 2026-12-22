@@ -26,7 +26,7 @@ ALT = ("A graph on log axes of the radius R in metres, from 8 to 300 up, against
 @figure("f1-05-trinity-loglog", size=(FULL, 2.8), alt=ALT)
 def trinity_loglog(c):
     f = Frame(c, XR, YR, (0, 0, 4.3, 2.2), logx=True, logy=True)
-    f.axes(xlabel="t (ms)", ylabel="R (m)", xticks=[0.1, 1, 10, 100], yticks=[10, 30, 100, 300],
+    f.axes(xlabel=r"$t$ (ms)", ylabel=r"$R$ (m)", xticks=[0.1, 1, 10, 100], yticks=[10, 30, 100, 300],
            xticklabels=["0.1", "1", "10", "100"], yticklabels=["10", "30", "100", "300"])
     c.path([f(0.2, law(0.2)), f(70, law(70))], color="accent", width=1.0)
     c.text(f(5, law(5)), "slope 2/5", pos="above left", gap=8, color="accent")

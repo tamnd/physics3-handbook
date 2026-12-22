@@ -10,7 +10,7 @@ The rows are $\mathsf{L}$, $\mathsf{M}$ and $\mathsf{T}$. A problem with $n$ qua
 
 A product of powers $T^{x_1} L^{x_2} m^{x_3} g^{x_4} \theta_0^{x_5}$ has a vector of exponents, $\mathbf{x} = (x_1, \dots, x_5)$. The exponent of $\mathsf{L}$ in the product is the first row of $\mathbf{D}$ times $\mathbf{x}$, and the same holds for $\mathsf{M}$ and $\mathsf{T}$. So the product is a group when
 $$ \mathbf{D}\mathbf{x} = \mathbf{0} . $$ {#eq:bpi-null}
-The groups of a problem are the vectors that the matrix sends to zero. These vectors make the **null space** of the matrix, and a basis of the null space gives a basis of the groups. A sum of two exponent vectors is the product of two groups, and a multiple of a vector is a power of a group.
+The groups of a problem are the vectors that the matrix sends to zero. These vectors make the null space of the matrix, and a basis of the null space gives a basis of the groups. A sum of two exponent vectors is the product of two groups, and a multiple of a vector is a power of a group.
 
 ::: example ex:bpi-pendulum-null (The groups of the pendulum from the null space)
 Solve $\mathbf{D}\mathbf{x} = \mathbf{0}$ for the matrix of @eq:bpi-pendulum-matrix.
@@ -32,7 +32,7 @@ The dimension matrix of the pendulum, with a column for each quantity and a row 
 
 ## The rank
 
-The **rank** $r$ of the matrix is the number of its rows that are linearly independent, which is also the number of its independent columns. For the pendulum the columns of $T$, $m$ and $L$ are $(0, 0, 1)$, $(0, 1, 0)$ and $(1, 0, 0)$, and they are independent, so $r = 3$. The rank is the number of independent equations that the exponents of a group must obey. In the example three equations fixed three exponents, and the other two stayed free.
+The rank $r$ of the matrix is the number of its rows that are linearly independent, which is also the number of its independent columns. For the pendulum the columns of $T$, $m$ and $L$ are $(0, 0, 1)$, $(0, 1, 0)$ and $(1, 0, 0)$, and they are independent, so $r = 3$. The rank is the number of independent equations that the exponents of a group must obey. In the example three equations fixed three exponents, and the other two stayed free.
 
 The rank is not always the number of base dimensions. If $\mathsf{M}$ and $\mathsf{T}$ come only in the combination $\mathsf{M}\mathsf{T}^{-2}$, the row of $\mathsf{T}$ is $-2$ times the row of $\mathsf{M}$, and the rank is 2. @sec:bpi-theorem gives such a problem.
 

@@ -23,7 +23,7 @@ ALT = ("A graph on log axes of the time to empty in seconds, from 40 to 200 up, 
 @figure("f1-05-exr-tin", size=(WIDE, 2.5), alt=ALT)
 def exr_tin(c):
     f = Frame(c, XR, YR, (0, 0, 3.3, 2.0), logx=True, logy=True)
-    f.axes(xlabel="H (m)", ylabel="t (s)", xticks=[0.03, 0.1, 0.3], yticks=[50, 100, 200],
+    f.axes(xlabel=r"$H$ (m)", ylabel=r"$t$ (s)", xticks=[0.03, 0.1, 0.3], yticks=[50, 100, 200],
            xticklabels=["0.03", "0.1", "0.3"], yticklabels=["50", "100", "200"])
     c.path([f(0.035, line(0.035)), f(0.25, line(0.25))], color="accent", width=1.0)
     for h, t in TIN:

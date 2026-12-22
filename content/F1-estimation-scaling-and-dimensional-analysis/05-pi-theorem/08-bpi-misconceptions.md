@@ -25,5 +25,5 @@ Taylor used the published photographs, the density of the air and the groups of 
 :::
 
 ::: misconception mis:bpi-small-group (A dimensionless group is a small number)
-A group has no unit, but its value can be of any size. The car of @ex:bpi-car-drag has $\mathrm{Re} = 9.0 \times 10^{6}$, and a sphere at $\mathrm{Re} = 0.1$ has $C_\mathrm{D} = 240$. The size of a group tells which effect wins: a large $\mathrm{Re}$ means that inertia wins over viscosity.
+A group has no unit, but its value can be of any size. The car of @ex:bpi-car-drag has $\mathrm{Re} = 9.0 \times 10^{6}$, and a sphere at $\mathrm{Re} = 0.1$ has $C_\mathrm{D} = 240$. The size of a group tells which effect wins: a large $\mathrm{Re}$ means that inertia wins over viscosity (@sec:bpi-choosing).
 :::

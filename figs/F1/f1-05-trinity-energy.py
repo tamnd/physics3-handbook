@@ -21,7 +21,7 @@ ALT = ("A graph of energy in kilotons, from 0 to 30 up, against time in millisec
 @figure("f1-05-trinity-energy", size=(FULL, 2.7), alt=ALT)
 def trinity_energy(c):
     f = Frame(c, XR, YR, (0, 0, 4.3, 2.1), logx=True)
-    f.axes(xlabel="t (ms)", ylabel="E (kt)", xticks=[0.1, 1, 10, 100], yticks=[0, 10, 20, 30],
+    f.axes(xlabel=r"$t$ (ms)", ylabel=r"$E$ (kt)", xticks=[0.1, 1, 10, 100], yticks=[0, 10, 20, 30],
            xticklabels=["0.1", "1", "10", "100"], yticklabels=["0", "10", "20", "30"])
     lo, hi = SELBY_KT - SELBY_ERR, SELBY_KT + SELBY_ERR
     c.region([f(XR[0], lo), f(XR[1], lo), f(XR[1], hi), f(XR[0], hi)], color="accent", k=0.8)

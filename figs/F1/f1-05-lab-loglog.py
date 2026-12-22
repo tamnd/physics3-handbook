@@ -26,7 +26,7 @@ ALT = ("A graph on log axes of the drain time in seconds, from 12 to 120 up, aga
 @figure("f1-05-lab-loglog", size=(WIDE, 2.6), alt=ALT)
 def lab_loglog(c):
     f = Frame(c, XR, YR, (0, 0, 3.3, 2.1), logx=True, logy=True)
-    f.axes(xlabel="d (mm)", ylabel=r"$t_\text{d}$ (s)", xticks=[3, 4, 5, 6, 8], yticks=[20, 50, 100],
+    f.axes(xlabel=r"$d$ (mm)", ylabel=r"$t_\text{d}$ (s)", xticks=[3, 4, 5, 6, 8], yticks=[20, 50, 100],
            xticklabels=["3", "4", "5", "6", "8"], yticklabels=["20", "50", "100"])
     c.path([f(2.7, T4 * (2.7 / 4) ** -2), f(7.5, T4 * (7.5 / 4) ** -2)], color="muted", width=0.8, dash="dashed")
     c.path([f(2.7, line(2.7)), f(7.5, line(7.5))], color="accent", width=1.0)

@@ -15,8 +15,9 @@ RES = [10 ** (-1 + 7 * i / 280) for i in range(281)]
 ALT = ("A graph on log axes of the drag coefficient C D, from 0.05 to 1000 up, against the Reynolds number Re, from "
        "0.1 to 10 to the 6 across. A curve in the accent falls steeply from the upper left, follows a dashed black "
        "line marked Stokes, 24 over Re, up to about Re = 1, then bends and flattens near 0.4 to 0.5 between 1000 "
-       "and a few hundred thousand. Near the right end it drops to about 0.1, marked drag crisis. A dot on the flat "
-       "part near Re = 10 to the 5 is marked ball in air or in water.")
+       "and a few hundred thousand. Near the right end it drops to about 0.1, and the words drag crisis stand to the "
+       "left of the drop, under the flat part. A dot on the flat part near Re = 10 to the 5 is marked ball in air or "
+       "in water.")
 
 
 @figure("f1-05-drag-curve", size=(FULL, 2.8), alt=ALT)
