@@ -1,11 +1,11 @@
 title: Đơn vị và thứ nguyên
-budget: 18
+budget: 20
 concepts: [base-quantity, dimension, dimensional-homogeneity, dimensionless-quantity]
 figures: [f1-03-opening, f1-03-si-constants, f1-03-unit-chain, f1-03-columns, f1-03-column-sum, f1-03-homogeneity, f1-03-radian-strain, f1-03-lab-rule, f1-03-lab-loglog, f1-03-exr-columns, f1-03-exr-sin-degrees]
 sims: []
 data: [highway-code-stopping]
 sources: [bipm2019, fourier1822, bridgman1922, lemons2017, dft-highway-code, mcomib1999]
 source: content/F1-estimation-scaling-and-dimensional-analysis/03-units-and-dimensions/chapter.yaml
-source_hash: "515470e0"
+source_hash: "b43a944e"
 translator: agent:f1
 reviewed_by: ""
