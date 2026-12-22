@@ -1,7 +1,7 @@
 ---
 title: Rẽ và nghiêng
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/02-bik-turning.md
-source_hash: "ab0c3951"
+source_hash: "c6037da2"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Góc nghiêng không đổi, nên các mômen lực đối với khối tâm tri
 $$ \tan\phi = \frac{F_\mathrm{f}}{F_\mathrm{N}} = \frac{v^2}{\const{g}R} . $$ {#eq:bik-lean}
 :::
 
-@eq:bik-lean nói gì với ta? Khối lượng và độ cao khối tâm đều mất đi. Vậy người nặng hay người nhẹ, xe cao hay xe thấp, trong cùng khúc rẽ đều nghiêng cùng một góc. Phương trình có dạng của khúc cua nghiêng trong M1, @eq:banked-curve, và vì cùng lí do. Trên đường nghiêng không ma sát, lực của mặt đường vuông góc với mặt đường. Ở đây lực của mặt đất chạy dọc theo xe, tới khối tâm. Trong cả hai trường hợp, lực đi qua khối tâm nên không có mômen đối với khối tâm.
+Trong @eq:bik-lean, khối lượng và độ cao khối tâm đều mất đi. Vậy người nặng hay người nhẹ, xe cao hay xe thấp, trong cùng khúc rẽ đều nghiêng cùng một góc. Phương trình có dạng của khúc cua nghiêng trong M1, @eq:banked-curve, và vì cùng lí do. Trên đường nghiêng không ma sát, lực của mặt đường vuông góc với mặt đường. Ở đây lực của mặt đất chạy dọc theo xe, tới khối tâm. Trong cả hai trường hợp, lực đi qua khối tâm nên không có mômen đối với khối tâm.
 
 Kết quả này đúng cho lần rẽ đều trên mặt đất bằng với lốp mỏng, và điều kiện nào cũng quan trọng. Ta còn bỏ qua các mômen lực nhỏ do bánh xe quay, vì chúng đổi hướng khi rẽ. Bán kính $R$ là bán kính quỹ đạo của khối tâm. Các điểm tiếp xúc chạy trên đường tròn lớn hơn một đoạn $h\sin\phi$, nhỏ khi $R$ lớn hơn nhiều so với $h$. Vậy $\phi$ là góc nghiêng nào? Đó là góc nghiêng của đường nối đường tiếp xúc với khối tâm chung của xe và người. Đó không phải góc nghiêng của khung xe. Vì thế người đi xe nghiêng người sâu hơn vào khúc rẽ thì có thể giữ xe đứng thẳng hơn. Một bài toán cuối chương tìm xem thẳng hơn bao nhiêu. Khi nghiêng, lốp rộng chạm đất ở phía trong mặt phẳng bánh xe. Khi đó bánh xe phải nghiêng hơn $\phi$ một chút.
 
@@ -75,7 +75,7 @@ Lần rẽ trái có đánh lái ngược, tính từ mô hình của @eq:bik-st
 
 Phần lớn người đi xe đánh lái ngược mà không hay biết [@fajans2000]. Bạn có thể tự cảm nhận khi đi khá nhanh trên con đường vắng, không có xe cộ. Bỏ tay trái khỏi tay lái, rồi dùng lòng bàn tay phải mở đẩy đầu phải của tay lái về phía trước. Bàn tay mở chỉ có thể xoay tay lái sang trái, thế mà xe lại đi sang phải [@fajans2000]. Đánh lái ngược cũng giải thích vì sao khó đạp xe sát một bờ vỉa hè cao. Muốn rời xa mép, trước hết bạn phải lái về phía mép [@fajans2000].
 
-Cú lái đầu tiên lớn cỡ nào? @eq:bik-steer-lean cho ta biết. Người đi xe ở $\qty{20}{km/h}$, tức $v^2 = \qty{30.86}{m^2/s^2}$, lái sang phải $2° = \qty{0.0349}{rad}$. Lúc đầu xe đứng thẳng, nên số hạng $\const{g}\phi$ bằng không, và
+@eq:bik-steer-lean cho biết cú lái đầu tiên lớn cỡ nào. Người đi xe ở $\qty{20}{km/h}$, tức $v^2 = \qty{30.86}{m^2/s^2}$, lái sang phải $2° = \qty{0.0349}{rad}$. Lúc đầu xe đứng thẳng, nên số hạng $\const{g}\phi$ bằng không, và
 $$ \ddot\phi = \frac{v^2\delta}{hw} = \frac{\qty{30.86}{m^2/s^2} \times 0.0349}{\qty{1.1}{m} \times \qty{1.0}{m}} = \qty{0.979}{rad/s^2} $$
 hướng sang trái, với các giá trị mô hình $h = \qty{1.1}{m}$ và $w = \qty{1.0}{m}$. Sau $\qty{0.20}{s}$, góc nghiêng chừng $\tfrac12 \times \qty{0.979}{rad/s^2} \times (\qty{0.20}{s})^2 = \qty{0.020}{rad}$, hơn $1°$ một chút. Rồi trọng lực làm góc nghiêng lớn dần, như ở @sec:bik-balance-by-steering, và người đi xe lái vào khúc rẽ. Với khúc rẽ của @ex:bik-lean-20, góc lái ổn định là $\delta = w/R = \qty{1.0}{m}/\qty{10}{m} = \qty{0.10}{rad}$, tức $5{,}7°$, theo @eq:bik-turn-radius. Chỉ một cú lái ngắn $2°$ sai hướng đã mở đầu cho lần rẽ cần $5{,}7°$ đúng hướng.
 

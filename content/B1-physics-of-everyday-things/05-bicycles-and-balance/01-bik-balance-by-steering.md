@@ -58,7 +58,7 @@ So how does a rider stop the fall? A rider cannot push on the air. The only side
 Balance by steering, seen from above (top) and from behind (bottom). (a) The bicycle leans to the left: the centre of mass is to the left of the contact line. (b) The rider steers to the left, and the bicycle runs on a curve to the left. The contact line moves to the left, under the centre of mass. (c) The bicycle is upright again.
 :::
 
-How much must the rider steer? When the front wheel is turned by a small steer angle $\delta$ from straight ahead, the bicycle runs on a circle. Take the steering axis to be vertical, and let the tyres roll without sliding to the side. Then each wheel moves along its own plane, and the centre of the circle lies where the two axles, drawn out to the side, meet. For a small $\delta$ in radians the radius is
+To find how much the rider must steer, we need the path first. When the front wheel is turned by a small steer angle $\delta$ from straight ahead, the bicycle runs on a circle. Take the steering axis to be vertical, and let the tyres roll without sliding to the side. Then each wheel moves along its own plane, and the centre of the circle lies where the two axles, drawn out to the side, meet. For a small $\delta$ in radians the radius is
 $$ R = \frac{w}{\delta} , $$ {#eq:bik-turn-radius}
 where $w$ is the wheelbase, the distance between the two contacts. The contacts then move on the circle at the speed $v$, so they have the sideways acceleration $v^2/R = v^2\delta/w$ (@eq:centripetal-acceleration).
 
@@ -69,7 +69,7 @@ For small angles, $\sin\phi \approx \phi$ and $\cos\phi \approx 1$, and
 $$ h\,\ddot\phi = \const{g}\phi - \frac{v^2}{w}\,\delta . $$ {#eq:bik-steer-lean}
 :::
 
-What does @eq:bik-steer-lean tell the rider? Its first term is the fall of a still bicycle. The second term is the rider's tool. A steer to the side of the lean, $\delta > 0$ when $\phi > 0$, slows the fall or turns it back. The steer that holds a lean $\phi$ fixed, with $\ddot\phi = 0$, is
+@eq:bik-steer-lean shows the choice that the rider has. Its first term is the fall of a still bicycle. The second term is the rider's tool. A steer to the side of the lean, $\delta > 0$ when $\phi > 0$, slows the fall or turns it back. The steer that holds a lean $\phi$ fixed, with $\ddot\phi = 0$, is
 $$ \delta = \frac{\const{g}w\phi}{v^2} . $$
 Take a wheelbase of $w = \qty{1.0}{m}$, a model value, and a lean of $5° = \qty{0.0873}{rad}$. At $\qty{2.0}{m/s}$, a slow walk beside the bicycle, the steer is $\const{g} \times \qty{1.0}{m} \times 0.0873/(\qty{2.0}{m/s})^2 = \qty{0.214}{rad}$, or $12.3°$. At $\qty{20}{km/h}$, $\qty{5.56}{m/s}$, it is $\qty{0.0277}{rad}$, or $1.59°$. A fast bicycle needs only small turns of the handlebars to stay up, and a slow one needs large ones. At $v = 0$ no steer helps at all. This is why a still bicycle falls and a moving one need not.
 

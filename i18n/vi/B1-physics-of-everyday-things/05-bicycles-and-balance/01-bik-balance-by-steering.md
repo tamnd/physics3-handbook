@@ -1,7 +1,7 @@
 ---
 title: Giữ thăng bằng bằng cách lái
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/01-bik-balance-by-steering.md
-source_hash: "2906765d"
+source_hash: "c1f0c66a"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Vậy người đi xe chặn cú đổ bằng cách nào? Người đi xe không
 Giữ thăng bằng bằng cách lái, nhìn từ trên xuống (hàng trên) và từ phía sau (hàng dưới). (a) Xe nghiêng sang trái: khối tâm nằm bên trái đường tiếp xúc. (b) Người đi xe lái sang trái, và xe chạy theo đường cong sang trái. Đường tiếp xúc dịch sang trái, về dưới khối tâm. (c) Xe lại đứng thẳng.
 :::
 
-Phải lái bao nhiêu? Khi bánh trước xoay khỏi hướng thẳng một góc lái nhỏ $\delta$, xe chạy trên đường tròn. Coi trục lái là thẳng đứng, và lốp lăn không trượt ngang. Khi đó mỗi bánh chuyển động trong mặt phẳng của chính nó. Tâm đường tròn nằm ở chỗ hai trục bánh, kéo dài sang bên, cắt nhau. Với $\delta$ nhỏ tính bằng radian, bán kính là
+Muốn biết phải lái bao nhiêu, trước hết ta cần quỹ đạo của xe. Khi bánh trước xoay khỏi hướng thẳng một góc lái nhỏ $\delta$, xe chạy trên đường tròn. Coi trục lái là thẳng đứng, và lốp lăn không trượt ngang. Khi đó mỗi bánh chuyển động trong mặt phẳng của chính nó. Tâm đường tròn nằm ở chỗ hai trục bánh, kéo dài sang bên, cắt nhau. Với $\delta$ nhỏ tính bằng radian, bán kính là
 $$ R = \frac{w}{\delta} , $$ {#eq:bik-turn-radius}
 trong đó $w$ là chiều dài cơ sở, tức khoảng cách giữa hai điểm tiếp xúc. Các điểm tiếp xúc chạy trên đường tròn với tốc độ $v$, nên có gia tốc ngang $v^2/R = v^2\delta/w$ (@eq:centripetal-acceleration).
 
@@ -73,7 +73,7 @@ Với góc nhỏ, $\sin\phi \approx \phi$ và $\cos\phi \approx 1$, nên
 $$ h\,\ddot\phi = \const{g}\phi - \frac{v^2}{w}\,\delta . $$ {#eq:bik-steer-lean}
 :::
 
-@eq:bik-steer-lean nói gì với người đi xe? Số hạng thứ nhất là cú đổ của xe đứng yên. Số hạng thứ hai là công cụ của người đi xe. Lái về phía xe đang nghiêng, tức $\delta > 0$ khi $\phi > 0$, sẽ làm cú đổ chậm lại hoặc đảo chiều. Góc lái giữ góc nghiêng $\phi$ không đổi, ứng với $\ddot\phi = 0$, là
+@eq:bik-steer-lean cho thấy người đi xe có thể chọn gì. Số hạng thứ nhất là cú đổ của xe đứng yên. Số hạng thứ hai là công cụ của người đi xe. Lái về phía xe đang nghiêng, tức $\delta > 0$ khi $\phi > 0$, sẽ làm cú đổ chậm lại hoặc đảo chiều. Góc lái giữ góc nghiêng $\phi$ không đổi, ứng với $\ddot\phi = 0$, là
 $$ \delta = \frac{\const{g}w\phi}{v^2} . $$
 Lấy chiều dài cơ sở $w = \qty{1.0}{m}$, là giá trị mô hình, và góc nghiêng $5° = \qty{0.0873}{rad}$. Ở $\qty{2.0}{m/s}$, bằng tốc độ dắt xe đi bộ chậm, góc lái là $\const{g} \times \qty{1.0}{m} \times 0{,}0873/(\qty{2.0}{m/s})^2 = \qty{0.214}{rad}$, tức $12{,}3°$. Ở $\qty{20}{km/h}$, tức $\qty{5.56}{m/s}$, góc lái chỉ còn $\qty{0.0277}{rad}$, tức $1{,}59°$. Xe chạy nhanh chỉ cần xoay tay lái chút ít để đứng vững, còn xe chạy chậm phải xoay nhiều. Ở $v = 0$ thì lái kiểu gì cũng vô ích. Vì thế xe đứng yên thì đổ, còn xe đang chạy thì không nhất thiết đổ.
 
