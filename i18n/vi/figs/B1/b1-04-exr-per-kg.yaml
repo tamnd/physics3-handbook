@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-exr-per-kg.py in Vietnamese.
+'$\text{mouse}$': '$\text{chuột}$'
+'$\text{person}$': '$\text{người}$'
+? 'A graph with logarithmic axes of the basal power per kilogram, in watts per kilogram, from 0.1 to 100, against the body mass in kilograms, from 0.01 to 10 000. A shaded band covers the masses from 0.15 to 679 kilograms. A straight line falls from about 11 at 0.01 kilograms to about 0.35 at 10 000 kilograms. A dot on the line at 0.025 kilograms is labelled mouse, and a dot at 70 kilograms is labelled person.'
+: 'Một đồ thị với các trục logarit của công suất cơ bản trên mỗi kilôgam, tính bằng oát trên kilôgam, từ 0,1 tới 100, theo khối lượng cơ thể tính bằng kilôgam, từ 0,01 tới 10 000. Một dải tô bóng phủ các khối lượng từ 0,15 tới 679 kilôgam. Một đường thẳng đi xuống từ khoảng 11 ở 0,01 kilôgam tới khoảng 0,35 ở 10 000 kilôgam. Một chấm trên đường ở 0,025 kilôgam được ghi chuột, và một chấm ở 70 kilôgam được ghi người.'
