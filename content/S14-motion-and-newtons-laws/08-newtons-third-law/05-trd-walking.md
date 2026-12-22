@@ -6,17 +6,17 @@ A walker, a swimmer and a rocket all start from rest and speed up. Each needs a 
 
 ## The push of the ground on a foot
 
-When you walk, your back foot pushes on the ground, down and backward. By the third law, the ground pushes on your foot up and forward, with a force of the same size. @fig:trd-walk-foot shows the two forces of this pair. Only the push of the ground acts on you. The push of your foot acts on the ground, and the ground is part of the Earth.
+When you walk, your back foot pushes on the ground, down and backward. By the third law, the ground pushes on your foot up and forward, with a force of the same size. @fig:trd-opening shows the two forces of this pair. Only the push of the ground acts on you. The push of your foot acts on the ground, and the ground is part of the Earth.
 
-The push of the ground on the foot has two parts. The part at right angles to the ground is the up push of the surface; Chapter 9 names it the normal force. The part along the ground is friction (Chapter 10). Friction acts where two surfaces touch, and it opposes their sliding over each other. Your foot tries to slide backward over the ground. So the friction of the ground on your foot points forward, in the direction in which you walk.
+The push of the ground on the foot has two parts. The part at right angles to the ground is the up push of the surface; Chapter 9 names it the normal force. The part along the ground is friction (Chapter 10). Friction acts where two surfaces touch, and it opposes their sliding over each other. Your foot tries to slide backward over the ground. So the friction of the ground on your foot points forward, in the direction in which you walk, @fig:trd-walk-foot.
 
 ::: figure fig:trd-walk-foot {fig=s14-08-walk-foot width=1}
-The push of the ground on a foot, and its partner. (a) The back foot of a walker. Look at the two arrows of the pair: the push of the ground on the foot points up and forward, and the push of the foot on the ground points down and backward, with the same length. (b) The push of the ground on the foot in its two parts: the up push of the surface, and the friction of the ground, forward. The dashed arrow shows how the foot would slide on smooth ice.
+The push of the ground on a bare foot, in its two parts: the up push of the surface and the friction of the ground. Not to scale. (a) At the push-off, the foot would slide backward, so the friction points forward. (b) Just after the landing, the foot would slide forward, so the friction points backward. Look at each dashed arrow: it shows the slide on smooth ice, and the friction points the other way.
 :::
 
 The partner of the forward friction is the friction of your foot on the ground, backward. It acts on the Earth. The Earth gets the same push as you, but its mass is about $10^{23}$ times larger, so its acceleration is too small to notice (@sec:trd-third-law).
 
-On smooth ice the friction is small. The foot slides backward, as the dashed arrow in @fig:trd-walk-foot shows, and you cannot get a large forward push. So it is hard to start walking on ice, and hard to stop.
+On smooth ice the friction is small. The foot slides backward, as the dashed arrow in @fig:trd-walk-foot (a) shows, and you cannot get a large forward push. So it is hard to start walking on ice, and hard to stop.
 
 ## A force plate
 
@@ -25,7 +25,7 @@ A force plate is a flat plate in the floor with force sensors under it. When a f
 @fig:trd-walk-grf shows real data from a laboratory of walking [@fukuchi2018]. A man of mass \qty{74.3}{kg} walked barefoot along a walkway at \qty{1.21}{m/s}, his own comfortable speed. His left foot landed on a force plate. The foot stayed on the plate for \qty{0.673}{s}. The graphs show the up part and the forward part of the push of the plate on his foot, against the time from the landing. His weight is $m\const{g} = \qty{74.3}{kg} \times \const{g} = \qty{728.9}{N}$ (Chapter 9).
 
 ::: figure fig:trd-walk-grf {fig=s14-08-walk-grf width=1}
-The push of the ground on the left foot of a walker of \qty{74.3}{kg}, measured with a force plate during one step [@fukuchi2018]. (a) The up part, with the weight of the walker as a dashed line. (b) The forward part. Look at the two shaded areas: the backward push comes first, when the foot lands, and the forward push comes last, when the foot pushes off. The dashed vertical line marks the landing of the right foot. The dot marks the instant of @ex:trd-walker.
+The push of the ground on the left foot of a walker of \qty{74.3}{kg}, measured with a force plate during one step [@fukuchi2018]. Top: the up part, with the weight of the walker as a dashed line. Bottom: the forward part. Look at the two shaded areas: the backward push comes first, when the foot lands, and the forward push comes last, when the foot pushes off. The dashed vertical line marks the landing of the right foot. The dot marks the instant of @ex:trd-walker.
 :::
 
 Read the up part first. It has two humps, of \qty{833.2}{N} at \qty{0.143}{s} and \qty{754.3}{N} at \qty{0.497}{s}, with a dip to \qty{562.1}{N} between them. For most of the step this is the only foot on the ground. Then, while the up push is larger than the weight, the net force on the walker points up, and his velocity changes upward. In the dip the net force points down. The body of a walker rises and falls a little at each step.
@@ -51,7 +51,7 @@ Check: the forward push is $\qty{84.6}{N} / \qty{728.9}{N} = 0.116$ times the we
 :::
 
 ::: figure fig:trd-walk-fbd {fig=s14-08-walk-fbd width=1}
-The walker of @ex:trd-walker at \qty{0.500}{s}, with the left foot on the force plate. (a) The walker. (b) His free-body diagram, to scale: the weight, the up push of the ground and the friction of the ground, forward. Look at the up push and the weight: they have nearly the same length, so the net force points mostly forward.
+The walker of @ex:trd-walker at \qty{0.500}{s}, with the left foot on the force plate. (a) The walker. (b) His free-body diagram, to scale, with the walker drawn as a dot: the weight, the up push of the ground and the friction of the ground, forward. Look at the up push and the weight: they have nearly the same length, so the net force points mostly forward.
 :::
 
 ## Swimming

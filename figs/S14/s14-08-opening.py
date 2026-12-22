@@ -39,7 +39,7 @@ def opening(a, b):
     gy, fy = 0.0, 0.42            # the top of the ground and the sole of the foot, pulled apart
     b.path([(0.0, gy), (1.5, gy), (1.5, gy - 0.28), (0.0, gy - 0.28)], color="ink", width=style.VECTOR, closed=True,
            fill="muted!15")
-    for x in np.arange(0.08, 1.5, 0.16):
+    for x in np.arange(0.16, 1.5, 0.16):
         b.path([(x, gy - 0.05), (x - 0.1, gy - 0.2)], color="muted", width=style.CONSTR)
     shoe(b, 0.45, fy)
     p_foot, p_ground = np.array([0.72, fy]), np.array([0.72, gy])

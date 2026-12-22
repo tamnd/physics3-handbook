@@ -221,10 +221,10 @@ def rocket(c, tail, L=1.0, r=0.12, fill="muted!30"):
     return np.array([x + L, y])
 
 
-def gas_cloud(c, p, L=0.6, r=0.1):
-    """Puffs of gas that leave a nozzle at p and spread to the left."""
+def gas_cloud(c, p, L=0.8, r=0.13):
+    """Puffs of gas that leave a nozzle at p and spread to the left over the length L."""
     from phb.figlib import style
     x, y = p
-    for k, (dx, dy, rr) in enumerate([(0.1, 0.0, 0.6), (0.28, 0.06, 0.8), (0.3, -0.08, 0.75), (0.5, 0.02, 1.0),
-                                      (0.52, -0.14, 0.8), (0.55, 0.16, 0.8)]):
-        c.circle((x - dx * L / 0.6, y + dy), rr * r, color="muted", width=style.CTRL, fill="muted!15")
+    for dx, dy, rr in [(0.12, 0.0, 0.55), (0.3, 0.07, 0.75), (0.32, -0.08, 0.7), (0.55, 0.02, 0.95), (0.6, -0.15, 0.8),
+                       (0.62, 0.17, 0.8), (0.85, 0.08, 0.9), (0.88, -0.1, 0.9)]:
+        c.circle((x - dx * L, y + dy), rr * r, color="muted", width=style.CTRL, fill="muted!12")
