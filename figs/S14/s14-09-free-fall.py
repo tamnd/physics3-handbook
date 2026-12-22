@@ -35,10 +35,9 @@ def free_fall(a, b):
     b.caption = "cable broken"
     floor = lift(b, 0.0, 0.15, w=0.9, h=1.05, cable=0.0)
     x = 0.45
-    b.path([(x, 1.2), (x, 1.36)], color="ink", width=style.CURVE)           # the end of the broken cable
-    b.path([(x - 0.04, 1.36), (x, 1.4), (x + 0.04, 1.36)], color="ink", width=style.CTRL)
-    b.path([(x - 0.02, 1.72), (x, 1.62), (x + 0.02, 1.72)], color="ink", width=style.CTRL)
-    b.path([(x, 1.72), (x, 1.95)], color="ink", width=style.CURVE)
+    b.path([(x, 1.2), (x, 1.34), (x - 0.03, 1.37), (x + 0.03, 1.41), (x, 1.44)], color="ink",
+           width=style.CURVE)                                               # the two ends of the broken cable
+    b.path([(x, 1.95), (x, 1.76), (x + 0.03, 1.73), (x - 0.03, 1.69), (x, 1.66)], color="ink", width=style.CURVE)
     top = bath_scale(b, floor, w=0.36)
     ph.person(b, (top[0], top[1] + 0.07), h=0.68, arm=-40)
     acc_arrow(b, (1.05, 1.0), (1.05, 0.55), label=r"\mathbf{a} = \mathbf{g}", pos="below")

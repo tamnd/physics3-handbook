@@ -14,14 +14,14 @@ ALT = ("Empty axes. The horizontal axis is the time t in seconds, with no number
        "Two thin vertical lines split the time into three parts, named starts up, moves up steadily and stops.")
 
 
-@figure("s14-09-predict", size=(4.7, 1.9), aspect="auto", alt=ALT)
+@figure("s14-09-predict", size=(4.3, 1.9), aspect="auto", alt=ALT)
 def predict(c):
-    f = ph.Frame(c, (0.0, 10.0), (40.0, 80.0), box=(0.0, 0.0, 4.0, 1.5))
+    f = ph.Frame(c, (0.0, 10.0), (40.0, 80.0), box=(0.0, 0.0, 3.8, 1.5))
     f.axes("t", "", "s", "", xticks=[], yticks=[60.0], yticklabels=[LIFT_READ[1].split()[0]], grid=False, over=0.15)
     c.text(tuple(f(0.0, 80.0) + (0.0, 0.25)), "reading (kg)", pos="right", gap=4)
     c.path([tuple(f(0.0, 60.0)), tuple(f(10.0, 60.0))], color="muted", width=style.CTRL, dash="dashed")
-    c.text(tuple(f(10.0, 60.0)), "at rest", pos="right", gap=4)
-    for t in (2.0, 8.0):
+    c.text(tuple(f(10.0, 60.0)), "at rest", pos="above left", gap=3)
+    for t in (2.8, 7.2):
         c.path([tuple(f(t, 40.0)), tuple(f(t, 80.0))], color="muted", width=style.CONSTR)
-    for t0, t1, name in ((0.0, 2.0, "starts up"), (2.0, 8.0, "moves up steadily"), (8.0, 10.0, "stops")):
+    for t0, t1, name in ((0.0, 2.8, "starts up"), (2.8, 7.2, "moves up steadily"), (7.2, 10.0, "stops")):
         c.text(tuple(f((t0 + t1) / 2, 77.0)), name, pos="center")

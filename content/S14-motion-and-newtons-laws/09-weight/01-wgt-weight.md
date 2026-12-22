@@ -25,7 +25,7 @@ The value of $g$ also has a second meaning. Divide @eq:wgt-weight by the mass: $
 As a field strength, $g$ has the unit N/kg. As an acceleration, it has the unit m/s². The two units are the same, because $\mathrm{1\,N = 1\,kg\,m/s^2}$, so $\mathrm{1\,N/kg = 1\,m/s^2}$. Use N/kg when you think of the pull on each kilogram, and m/s² when you think of a fall.
 
 ::: figure fig:wgt-field {fig=s14-09-field width=1}
-(a) People at four places on the Earth, which is not to scale. The weight of each one points toward the centre of the Earth. (b) Three bodies of \qty{1}{kg}, \qty{2}{kg} and \qty{3}{kg} near the ground. Look at the weight of each kilogram: it is the same for all three.
+(a) Small bodies at four places on the Earth, which is not to scale. The weight of each one points toward the centre of the Earth. (b) Three bodies of \qty{1}{kg}, \qty{2}{kg} and \qty{3}{kg} near the ground. Look at the weight of each kilogram: it is the same for all three.
 :::
 
 The pull of the Earth acts across empty space, at any distance. It gets weaker far from the Earth. At the height of the International Space Station it is still almost nine tenths of its value on the ground. @sec:wgt-lifts uses this value.

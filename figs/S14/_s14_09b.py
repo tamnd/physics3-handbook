@@ -107,6 +107,7 @@ P0 = 100840.0            # Pa, at the start
 RHO = 1.20               # kg/m^3, the air
 DPDH = RHO * G           # Pa for each metre up
 LAB_OFFSET, LAB_SA, LAB_SP = 0.03, 0.05, 1.0
+RHO_20C = P0 / (287.05 * 293.15)  # kg/m^3, dry air at 20 C and the pressure P0 (R of dry air 287.05 J/(kg K))
 assert f"{LAB_HOLD:.4f} {LAB_D:.4f} {LAB_CRUISE:.4f} {LAB_STOP:.3f} {DPDH:.2f}" == "1.1778 2.3778 7.6222 15.378 11.77"
 
 
@@ -196,9 +197,9 @@ LAB_HP = (P_START - LAB_P) / DPDH                    # the height of each readin
 # the app: the international barometric formula, from the first reading (p in hPa)
 LAB_HAPP = -44330.769230769 * ((LAB_P / 100 / 1013.25) ** 0.190294957 - (LAB_P[0] / 100 / 1013.25) ** 0.190294957)
 # the steady speed from the heights at two readings inside the steady part
-I0, I1 = 6, 11                                       # the readings at 6.5 s and 11.5 s
+I0, I1 = 6, 12                                       # the readings at 6.5 s and 12.5 s, both in the steady part
+assert LAB_T0 + LAB_D < LAB_TP[I0] - 0.5 and LAB_TP[I1] + 0.5 <= LAB_T1
 LAB_VH = (LAB_HP[I1] - LAB_HP[I0]) / (LAB_TP[I1] - LAB_TP[I0])
-assert WIN["steady"][0] < LAB_TP[I0] - 0.5 and LAB_TP[I1] + 0.5 < WIN["steady"][1] + 0.5
 
 
 # ------------------------------------------------------------------------------------------------ section 6
@@ -218,7 +219,7 @@ if __name__ == "__main__":
     print(f"ride: v {RIDE_V} d {RIDE_D} end {RIDE_END}; stages {RIDE_STAGES}")
     print(f"iss: ratio {ISS_RATIO:.5f} g {ISS_G:.4f} W {ISS_W:.2f} (ground {FN_STEADY:.1f})")
     print(f"lab true: hold {LAB_HOLD:.4f} D {LAB_D:.4f} cruise {LAB_CRUISE:.4f} T1 {LAB_T1:.4f} stop {LAB_STOP:.4f}; "
-          f"rho g {DPDH:.4f} Pa/m; dp total {DPDH * LAB_H:.2f} Pa")
+          f"rho g {DPDH:.4f} Pa/m; dp total {DPDH * LAB_H:.2f} Pa; rho of dry air at 20 C {RHO_20C:.4f}")
     print("lab means (mean, n):", {k: (round(v[0], 4), v[1]) for k, v in LAB_MEANS.items()})
     print(f"  offset {OFF} a up {A_UP:.2f} steady {A_STEADY:.2f} slow {A_SLOW:.2f}")
     print(f"  FN {[round(f, 2) for f in LAB_FN]} kg {[round(k, 2) for k in LAB_KG]}; v from area {LAB_VAREA:.3f}")

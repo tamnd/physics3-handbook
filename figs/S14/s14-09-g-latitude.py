@@ -15,7 +15,7 @@ ALT = ("A graph of the acceleration of free fall g in metres per second squared,
        "and the North Pole.")
 
 PLACES = (("Ho Chi Minh City", "below right"), ("Hanoi", "above left"), ("Oslo", "above left"),
-          ("North Pole", "below left"))
+          ("North Pole", "left"))
 
 
 @figure("s14-09-g-latitude", size=(5.2, 2.4), aspect="auto", alt=ALT)
@@ -29,4 +29,7 @@ def g_latitude(c):
     for name, pos in PLACES:
         x, y = GAMMA_PLACE[name]
         c.point(tuple(f(x, y)), r=2.0)
-        c.text(tuple(f(x, y)), name, pos=pos, gap=4)
+        if name == "North Pole":
+            c.text(tuple(f(x, y - 0.0075)), name, pos=pos, gap=3)
+        else:
+            c.text(tuple(f(x, y)), name, pos=pos, gap=4)

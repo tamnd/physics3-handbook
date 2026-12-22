@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-09-lab-accel.py in Vietnamese.
+'at rest': 'đứng yên'
+'speeding up': 'nhanh dần'
+'steady': 'đều'
+'slowing': 'chậm dần'
+'A graph of the acceleration in metres per second squared, from minus 1.2 to 1.2, against the time in seconds, from 0 to 20. A thin jagged line stays near 0 for the first 3 seconds, marked at rest. It then rises to a flat top near 0.9, marked speeding up, and falls back to near 0. It stays near 0 until 13 seconds, marked steady. Then it falls to a flat bottom near minus 0.9, marked slowing, comes back to near 0 at about 15 seconds, and stays there, marked at rest. A short thick line lies along the middle of each stage.': 'Một đồ thị của gia tốc tính bằng mét trên giây bình phương, từ âm 1,2 đến 1,2, theo thời gian tính bằng giây, từ 0 đến 20. Một đường mảnh gồ ghề nằm gần 0 trong 3 giây đầu, ghi đứng yên. Sau đó nó tăng lên một đỉnh phẳng gần 0,9, ghi nhanh dần, rồi giảm về gần 0. Nó nằm gần 0 đến 13 giây, ghi đều. Rồi nó giảm xuống một đáy phẳng gần âm 0,9, ghi chậm dần, trở về gần 0 vào khoảng 15 giây, và nằm ở đó, ghi đứng yên. Một đoạn đậm ngắn nằm dọc giữa mỗi giai đoạn.'

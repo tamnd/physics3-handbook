@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.53pt" height="214.57pt" viewBox="0 0 350.53 214.57">
 <!-- figure s14-09-lift-ride from figs/S14/s14-09-lift-ride.py, function lift_ride; fig:wgt-lift-ride -->
-<metadata id="m3-figure">{"name": "s14-09-lift-ride", "source": "figs/S14/s14-09-lift-ride.py", "function": "lift_ride", "labels": ["fig:wgt-lift-ride"], "sha256": "65057a8ef36393dd2045b2fe4c8627b67fcc8aacbc9dbf9f04222c610c08e29a", "sidecar": "18d0ecb23e63269c90edccbd67419b75f61c7466e08b37e41ce53533d2144ca5", "alt": "Two graphs, one above the other, against the time in seconds from 0 to 27. (a) The velocity in metres per second: it rises in a straight line from 0 to 1.8, stays flat, falls back to 0 near 12 seconds, stays at 0 for 3 seconds, falls to minus 1.8, stays flat, and rises back to 0 at 26 seconds. The two humps are marked up and down. (b) The reading of the scale in newtons, from 450 to 700, made of flat steps, with a dashed line marked weight at 588.6. From the start, the steps are on the line, above it, on it, below it, on it, below it, on it, above it and on it again."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-lift-ride", "source": "figs/S14/s14-09-lift-ride.py", "function": "lift_ride", "labels": ["fig:wgt-lift-ride"], "sha256": "a072559925f6648a3e9677b6565811976659d1c25e000727deff3d50718f1fc1", "sidecar": "18d0ecb23e63269c90edccbd67419b75f61c7466e08b37e41ce53533d2144ca5", "alt": "Two graphs, one above the other, against the time in seconds from 0 to 27. (a) The velocity in metres per second: it rises in a straight line from 0 to 1.8, stays flat, falls back to 0 near 12 seconds, stays at 0 for 3 seconds, falls to minus 1.8, stays flat, and rises back to 0 at 26 seconds. The two humps are marked up and down. (b) The reading of the scale in newtons, from 450 to 700, made of flat steps, with a dashed line marked weight at 588.6. From the start, the steps are on the line, above it, on it, below it, on it, below it, on it, above it and on it again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -247,15 +247,15 @@
 <use xlink:href="#glyph-2-6" x="94.835" y="12.383"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="216.382" y="76.624"/>
-<use xlink:href="#glyph-2-3" x="220.91" y="76.624"/>
+<use xlink:href="#glyph-2-2" x="216.382" y="58.774"/>
+<use xlink:href="#glyph-2-3" x="220.91" y="58.774"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="225.572" y="76.624"/>
-<use xlink:href="#glyph-2-8" x="229.957" y="76.624"/>
-<use xlink:href="#glyph-2-9" x="234.708" y="76.624"/>
-<use xlink:href="#glyph-2-6" x="239.218" y="76.624"/>
-<use xlink:href="#glyph-2-10" x="244.068" y="76.624"/>
+<use xlink:href="#glyph-2-7" x="225.572" y="58.774"/>
+<use xlink:href="#glyph-2-8" x="229.957" y="58.774"/>
+<use xlink:href="#glyph-2-9" x="234.708" y="58.774"/>
+<use xlink:href="#glyph-2-6" x="239.218" y="58.774"/>
+<use xlink:href="#glyph-2-10" x="244.068" y="58.774"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-11" x="164.491" y="97.816"/>

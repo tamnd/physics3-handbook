@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.47pt" height="214.57pt" viewBox="0 0 336.47 214.57">
 <!-- figure s14-09-lift-ride from figs/S14/s14-09-lift-ride.py, function lift_ride; fig:wgt-lift-ride -->
-<metadata id="m3-figure">{"name": "s14-09-lift-ride", "source": "figs/S14/s14-09-lift-ride.py", "function": "lift_ride", "labels": ["fig:wgt-lift-ride"], "sha256": "65057a8ef36393dd2045b2fe4c8627b67fcc8aacbc9dbf9f04222c610c08e29a", "alt": "Two graphs, one above the other, against the time in seconds from 0 to 27. (a) The velocity in metres per second: it rises in a straight line from 0 to 1.8, stays flat, falls back to 0 near 12 seconds, stays at 0 for 3 seconds, falls to minus 1.8, stays flat, and rises back to 0 at 26 seconds. The two humps are marked up and down. (b) The reading of the scale in newtons, from 450 to 700, made of flat steps, with a dashed line marked weight at 588.6. From the start, the steps are on the line, above it, on it, below it, on it, below it, on it, above it and on it again."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-lift-ride", "source": "figs/S14/s14-09-lift-ride.py", "function": "lift_ride", "labels": ["fig:wgt-lift-ride"], "sha256": "a072559925f6648a3e9677b6565811976659d1c25e000727deff3d50718f1fc1", "alt": "Two graphs, one above the other, against the time in seconds from 0 to 27. (a) The velocity in metres per second: it rises in a straight line from 0 to 1.8, stays flat, falls back to 0 near 12 seconds, stays at 0 for 3 seconds, falls to minus 1.8, stays flat, and rises back to 0 at 26 seconds. The two humps are marked up and down. (b) The reading of the scale in newtons, from 450 to 700, made of flat steps, with a dashed line marked weight at 588.6. From the start, the steps are on the line, above it, on it, below it, on it, below it, on it, above it and on it again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -233,12 +233,12 @@
 <use xlink:href="#glyph-2-3" x="89.494" y="10.406"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="222.163" y="76.472"/>
-<use xlink:href="#glyph-2-5" x="226.691" y="76.472"/>
+<use xlink:href="#glyph-2-4" x="222.163" y="60.788"/>
+<use xlink:href="#glyph-2-5" x="226.691" y="60.788"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="231.148" y="76.472"/>
-<use xlink:href="#glyph-2-7" x="237.832" y="76.472"/>
+<use xlink:href="#glyph-2-6" x="231.148" y="60.788"/>
+<use xlink:href="#glyph-2-7" x="237.832" y="60.788"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-8" x="164.447" y="97.816"/>

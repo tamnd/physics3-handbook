@@ -27,7 +27,7 @@ def lift_ride(a, b):
     f.axes("t", "v", "s", "m/s", xticks=range(0, 28, 3), yticks=[-1.8, 0, 1.8], over=(0.05, 0.08))
     f.curve(([t for t in TS], [ride_v(t) for t in TS]), color="accent")
     a.text(f(6.5, 1.8), "up", pos="above", gap=3)
-    a.text(f(20.5, -1.8), "down", pos="below", gap=3)
+    a.text(f(20.5, -1.8), "down", pos="above", gap=3)
 
     g = ph.Frame(b, (0, 28), (450, 700), box=(0.0, 0.0, 3.9, 1.15))
     g.axes("t", "F_N", "s", "N", xticks=range(0, 28, 3), yticks=[500, 550, 600, 650, 700], over=(0.05, 0.08))

@@ -10,41 +10,43 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 FG = 0.55                     # the length of the weight, the same in both panels
-R = 0.1                       # the stone in the scene
+R = 0.12                      # the stone in the scene
 D = 0.06                      # the stone in the force diagram
 
-ALT = ("Two panels. (a) On the left a stone in the air, with two faint copies of it higher up. On the right a small "
-       "circle with one arrow down from it, marked weight, and a thin arrow beside it pointing down, marked a = g. "
+ALT = ("Two panels. (a) On the left a stone in the air, with two faint copies of it higher up, and a thin "
+       "arrow beside it pointing down, marked a = g. On the right a small circle with one arrow down from it, marked "
+       "weight. "
        "(b) On the left the stone lies on an open hand. On the right a small circle with an arrow up, marked push of "
        "the hand, and an arrow down of the same length, marked weight.")
 
 
 def hand(c, x, y):
-    """An open hand from the left, palm up, with the top of the palm at height y and its tip at x."""
-    c.path([(x - 0.75, y - 0.16), (x - 0.38, y - 0.12), (x - 0.38, y - 0.1), (x - 0.75, y - 0.06)], color="ink",
-           width=style.CTRL, closed=True, fill="muted!15")
-    c.rounded_rect(x - 0.42, y - 0.15, x, y, 0.045, color="ink", width=style.CTRL, fill="muted!15")
-    c.path([(x - 0.3, y - 0.02), (x - 0.22, y + 0.05), (x - 0.16, y + 0.04), (x - 0.2, y - 0.02)], color="ink",
-           width=style.CTRL, closed=True, fill="muted!15")
+    """An open hand from the left, palm up, side view: the top of the palm at height y, under the point x. The
+    fingers curl up a little at the right; the forearm leaves at the lower left."""
+    pts = [(x - 0.5, y - 0.2), (x - 0.36, y - 0.06), (x - 0.18, y - 0.005), (x + 0.1, y), (x + 0.2, y + 0.025),
+           (x + 0.26, y + 0.07), (x + 0.3, y + 0.06), (x + 0.29, y + 0.0), (x + 0.22, y - 0.07),
+           (x + 0.05, y - 0.11), (x - 0.2, y - 0.14), (x - 0.4, y - 0.27)]
+    c.path(pts, color="ink", width=style.CTRL, fill="muted!15", smooth=True)
+    c.path([(x - 0.08, y - 0.035), (x + 0.05, y - 0.045)], color="ink", width=style.CONSTR)
 
 
-@figure("s14-09-fall-rest", size=(4.6, 2.0), panels=2, alt=ALT)
+@figure("s14-09-fall-rest", size=(4.6, 2.1), panels=2, alt=ALT)
 def fall_rest(a, b):
     a.caption = "falls"
     s = np.array([0.0, 0.95])
-    for k, dy in ((40, 0.5), (60, 0.26)):
+    for k, dy in ((40, 0.6), (60, 0.3)):
         a.circle(tuple(s + (0.0, dy)), R, color=f"muted!{k}", width=style.CONSTR)
     ph.ball(a, tuple(s), r=R)
-    p = np.array([0.75, 1.0])
+    a.arrow((0.3, 1.1), (0.3, 0.75), color="ink", width=style.CTRL, label="a = g", pos="right")
+    p = np.array([1.05, 1.1])
     a.circle(tuple(p), D, color="ink", width=style.CTRL, fill="muted!35")
     ph.force(a, p - (0.0, D), (0.0, -FG), kind="weight")
     a.text(tuple(p - (0.0, D + FG / 2)), "weight", pos="right", gap=4, color="series1")
-    a.arrow((1.45, 1.15), (1.45, 0.75), color="ink", width=style.CTRL, label="a = g", pos="right")
 
     b.caption = "rests on a hand"
-    hand(b, 0.18, 0.84)
-    ph.ball(b, (0.0, 0.84 + R), r=R)
-    p = np.array([0.75, 1.0])
+    hand(b, 0.0, 0.95 - R)
+    ph.ball(b, (0.0, 0.95), r=R)
+    p = np.array([0.85, 1.1])
     b.circle(tuple(p), D, color="ink", width=style.CTRL, fill="muted!35")
     ph.force(b, p + (0.0, D), (0.0, FG), kind="push")
     ph.force(b, p - (0.0, D), (0.0, -FG), kind="weight")

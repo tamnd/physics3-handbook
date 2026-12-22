@@ -16,7 +16,7 @@ BARS = (("Earth", W_EARTH, "490.5 N", G), ("Mars", W_MARS, "185 N", G_MARS), ("M
 
 @figure("s14-09-weight-bars", size=(4.2, 2.1), aspect="auto", alt=ALT)
 def bars(c):
-    f = ph.Frame(c, (0.0, 3.0), (0.0, 500.0), box=(0.0, 0.0, 3.0, 1.6))
+    f = ph.Frame(c, (0.0, 3.0), (0.0, 560.0), box=(0.0, 0.0, 3.0, 1.6))
     f.axes("", "F_g", "", "N", xticks=[], yticks=[0, 100, 200, 300, 400, 500], grid=True, over=0.12)
     for i, (name, w, lab, g) in enumerate(BARS):
         x0, x1 = i + 0.25, i + 0.75
@@ -25,4 +25,4 @@ def bars(c):
         c.text(tuple(f(i + 0.5, w)), lab, pos="above", gap=3)
         c.text(tuple(f(i + 0.5, 0.0)), name, pos="below", gap=4)
         c.label(tuple(f(i + 0.5, 0.0) - (0.0, 0.2)), f"{g:g}\\,\\mathrm{{N/kg}}", pos="below", gap=4)
-    c.text(tuple(f(3.0, 500.0)), f"mass {STUDENT_M:.0f} kg", pos="left", gap=2)
+    c.text(tuple(f(3.0, 530.0)), f"mass {STUDENT_M:.0f} kg", pos="left", gap=2)
