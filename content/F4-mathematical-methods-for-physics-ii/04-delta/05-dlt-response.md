@@ -16,7 +16,7 @@ The free motion that starts at $x = 0$ with the velocity $J/m$ is a damped sine.
 $$ h(t) = \Theta(t)\,\frac{e^{-\gamma t}\sin\omega_\mathrm{d}t}{m\,\omega_\mathrm{d}} , \qquad \omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} , $$ {#eq:dlt-impulse-response}
 where the step $\Theta(t)$ says that nothing happens before the kick. A kick of the impulse $J$ gives $J\,h(t)$. The units of $h$ are metres per newton second, a displacement for each unit of impulse.
 
-::: example ex:dlt-ring (The ring after a kick)
+::: example ex:dlt-kick-ring (The ring after a kick)
 A model mode has $f_0 = \qty{880}{Hz}$, $Q = 50$ and the mass $m = \qty{0.10}{kg}$. The kick of @ex:dlt-tap, $J = \qty{0.010}{N s}$, starts it from rest. Find the speed after the kick and the first amplitude. In what time does the amplitude fall by $e$, and how many cycles fit in it?
 
 *Estimate.* The speed is $J/m = \qty{0.1}{m/s}$. The mass then swings out to about $v/\omega_0 = 0.1/5500$ metres, near \qty{20}{\mu m}. A mode with $Q = 50$ rings for some tens of cycles.
@@ -27,7 +27,7 @@ A model mode has $f_0 = \qty{880}{Hz}$, $Q = 50$ and the mass $m = \qty{0.10}{kg
 :::
 
 ::: figure fig:dlt-kicked {fig=f4-04-kicked width=1}
-The kicked oscillator of @ex:dlt-ring. (a) The velocity in the first \qty{0.6}{ms}, for half-sine pushes of the impulse \qty{0.010}{N s} that last \qty{0.30}{ms} (dashed) and \qty{0.10}{ms} (dotted). The kick (accent) makes it jump to \qty{0.100}{m/s} at once. (b) The ring $J\,h(t)$ in micrometres over \qty{50}{ms}, with the first amplitude \qty{18.087}{\mu m} and the envelope $\pm\qty{18.087}{\mu m}\,e^{-\gamma t}$ (dashed).
+The kicked oscillator of @ex:dlt-kick-ring. (a) The velocity in the first \qty{0.6}{ms}, for half-sine pushes of the impulse \qty{0.010}{N s} that last \qty{0.30}{ms} (dashed) and \qty{0.10}{ms} (dotted). The kick (accent) makes it jump to \qty{0.100}{m/s} at once. (b) The ring $J\,h(t)$ in micrometres over \qty{50}{ms}, with the first amplitude \qty{18.087}{\mu m} and the envelope $\pm\qty{18.087}{\mu m}\,e^{-\gamma t}$ (dashed).
 :::
 
 The kick is a model of a push that is short next to the period. For the lead tap of @ex:dlt-click, the two rings differ by less than $1\,\%$ (@exr:dlt-half-sine-ring).
@@ -47,7 +47,7 @@ Kicks add. An oscillator with $Q = 10$ gets three equal kicks, at $t = 0$, $T_0$
 :::
 
 ::: example ex:dlt-square-push (A steady push of fixed length)
-The model mode of @ex:dlt-ring feels a steady force $F_0 = \qty{1.0}{N}$ from $t = 0$ to $t = T$, and none after. How large is the ring after the push, when $T$ is half a period and when it is a whole period?
+The model mode of @ex:dlt-kick-ring feels a steady force $F_0 = \qty{1.0}{N}$ from $t = 0$ to $t = T$, and none after. How large is the ring after the push, when $T$ is half a period and when it is a whole period?
 
 *Estimate.* A steady force moves the centre of the swing to $F_0/k$, with $k = m\omega_0^2$. Starting at rest from $0$, the mass swings about that centre between $0$ and $2F_0/k$. After half a period it is at $2F_0/k$ and at rest, and when the force stops it swings about $0$ with the amplitude $2F_0/k$. After a whole period it is back at $0$ and at rest, and there is almost no ring.
 
@@ -59,14 +59,14 @@ After the push the two damped waves join into one ring. Its amplitude at the end
 :::
 
 ::: figure fig:dlt-square-push {fig=f4-04-square-push width=1}
-The answer to a steady push of \qty{1.0}{N} on the mode of @ex:dlt-ring, in micrometres against the time in milliseconds. (a) The push lasts half a period, \qty{0.568}{ms} (shaded): the mass swings out to \qty{0.644}{\mu m} and keeps ringing with that amplitude. (b) The push lasts a whole period, \qty{1.136}{ms}: the mass comes back to rest, and the ring that is left is \qty{0.020}{\mu m}. The dashed line is the centre $F_0/k = \qty{0.327}{\mu m}$ while the force acts.
+The answer to a steady push of \qty{1.0}{N} on the mode of @ex:dlt-kick-ring, in micrometres against the time in milliseconds. (a) The push lasts half a period, \qty{0.568}{ms} (shaded): the mass swings out to \qty{0.644}{\mu m} and keeps ringing with that amplitude. (b) The push lasts a whole period, \qty{1.136}{ms}: the mass comes back to rest, and the ring that is left is \qty{0.020}{\mu m}. The dashed line is the centre $F_0/k = \qty{0.327}{\mu m}$ while the force acts.
 :::
 
 ## The ring and its spectrum
 
 What decides which notes a tap brings out? The convolution rule @eq:ftr-convolution-rule turns @eq:dlt-convolution into a product of transforms:
 $$ \tilde{x}(\omega) = \tilde{h}(\omega)\,\tilde{F}(\omega) , \qquad \tilde{h}(\omega) = \frac{1}{m\,(\omega_0^2 - \omega^2 + 2i\gamma\omega)} . $$ {#eq:dlt-transfer}
-The factor $\tilde{h}$, the transform of the impulse response, is the transfer function of the oscillator. It peaks near $\omega_0$ at the height $Q/m\omega_0^2$, and its square falls to half within $\pm\gamma$ of the peak. For the mode of @ex:dlt-ring the peak is \qty{16.35}{\mu m/N} high and \qty{17.6}{Hz} wide.
+The factor $\tilde{h}$, the transform of the impulse response, is the transfer function of the oscillator. It peaks near $\omega_0$ at the height $Q/m\omega_0^2$, and its square falls to half within $\pm\gamma$ of the peak. For the mode of @ex:dlt-kick-ring the peak is \qty{16.35}{\mu m/N} high and \qty{17.6}{Hz} wide.
 
 A kick has the flat spectrum $J$, so the ring after a kick has the spectrum $J\,\tilde{h}$, the resonance curve of the mode. A glass has many modes, and the ring after a click holds a peak for each, at its own frequency and with its own width. The tap does not choose those frequencies. It sets only their weights, through $\tilde{F}$ at each frequency and through the place where it strikes. A tap with the rubber end, \qty{1.0}{ms} long, gives $0.443$ of $J$ at \qty{880}{Hz} but $0.0275$ at \qty{2311}{Hz}. The lead tip gives $0.993$ and $0.951$. So the soft tap leaves the higher mode almost silent, and the glass sounds dull. The lab of @sec:dlt-tap-lab reads the frequencies and the decay times of a real glass from its ring.
 
