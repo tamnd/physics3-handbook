@@ -8,7 +8,7 @@ instruments, and the numbers of the definitions are in the text.
 
 import numpy as np
 
-from phb.figlib import FULL, figure, style
+from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 ALT = ("Three panels. (a) An atom drawn as a dot with a ring sends a wave to a clock face. (b) A lamp sends a beam of "
@@ -16,7 +16,7 @@ ALT = ("Three panels. (a) An atom drawn as a dot with a ring sends a wave to a c
        "between two magnets on the other side.")
 
 
-@figure("s14-01-base-units", size=(FULL, 1.9), panels=3, alt=ALT)
+@figure("s14-01-base-units", size=(5.1, 1.9), panels=3, alt=ALT)
 def base_units(a, b, c):
     # (a) the second
     a.circle((0, 0), 0.32, color="ink", width=style.VECTOR)
