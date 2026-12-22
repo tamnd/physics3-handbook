@@ -139,12 +139,14 @@
 - id: countersteering
   term:
     en: countersteering
-  home: B1/05-bicycles-and-balance
+    vi: đánh lái ngược
+  home: B1/05-bicycles-and-balance/02-bik-turning
   prerequisites: [torque, centripetal-force]
 - id: trail
   term:
     en: trail
-  home: B1/05-bicycles-and-balance
+    vi: khoảng vết
+  home: B1/05-bicycles-and-balance/03-bik-steering-geometry
   prerequisites: [torque]
 - id: self-stability
   term:

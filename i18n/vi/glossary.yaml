@@ -3984,6 +3984,37 @@ entries:
     home: B1
     source: university textbooks
     note: the heat taken from the skin by the evaporation of sweat
+  # B1, chapter 5
+  - en: countersteering
+    vi: đánh lái ngược
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the first steer away from a turn, which makes the bicycle lean into the turn
+  - en: trail
+    vi: khoảng vết
+    home: B1
+    source: translation of the English term
+    note: the distance on the ground from the point where the steering axis meets the ground back to the contact point of the front wheel; the motorcycle press often keeps the English word
+  - en: normal trail
+    vi: khoảng vết pháp tuyến
+    home: B1
+    source: translation of the English term
+    note: the distance of the contact point of the front wheel from the steering axis, at right angles to the axis; also called the mechanical trail
+  - en: head angle
+    vi: góc cổ lái
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the angle between the steering axis and the ground
+  - en: fork offset
+    vi: độ lệch phuộc
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the distance of the front axle ahead of the steering axis, at right angles to the axis
+  - en: wheelbase
+    vi: chiều dài cơ sở
+    home: B1
+    source: Vietnamese vehicle standards
+    note: the distance between the contact points of the front and the back wheel
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1

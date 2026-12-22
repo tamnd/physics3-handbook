@@ -4780,3 +4780,108 @@
   dim: M L^-1 T^-2
   unit: J/m^3
   home: B1/04-the-body-as-an-engine
+- symbol: \phi
+  name: lean angle of a bicycle
+  dim: 1
+  unit: rad
+  home: B1/05-bicycles-and-balance
+- symbol: h
+  name: distance of the centre of mass from the contact line
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: T_\mathrm{f}
+  name: time constant of the fall of a still bicycle
+  dim: T
+  unit: s
+  home: B1/05-bicycles-and-balance
+- symbol: \phi_0
+  name: lean at the start of a fall
+  dim: 1
+  unit: rad
+  home: B1/05-bicycles-and-balance
+- symbol: \phi_1
+  name: lean at the end of a fall
+  dim: 1
+  unit: rad
+  home: B1/05-bicycles-and-balance
+- symbol: t_1
+  name: time to fall from one lean to another
+  dim: T
+  unit: s
+  home: B1/05-bicycles-and-balance
+- symbol: \delta
+  name: steer angle of the front wheel
+  dim: 1
+  unit: rad
+  home: B1/05-bicycles-and-balance
+- symbol: w
+  name: wheelbase
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: R
+  name: radius of a turn
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: F_\mathrm{N}
+  name: vertical force of the ground on the two wheels
+  dim: M L T^-2
+  unit: N
+  home: B1/05-bicycles-and-balance
+- symbol: F_\mathrm{f}
+  name: friction force of the ground across the wheels
+  dim: M L T^-2
+  unit: N
+  home: B1/05-bicycles-and-balance
+- symbol: \mu_s
+  name: coefficient of static friction
+  dim: 1
+  unit: 1
+  home: B1/05-bicycles-and-balance
+- symbol: R_\mathrm{min}
+  name: smallest radius of a turn at a speed
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: \theta
+  name: head angle of a bicycle
+  dim: 1
+  unit: rad
+  home: B1/05-bicycles-and-balance
+- symbol: d
+  name: fork offset
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: r
+  name: radius of the front wheel with its tyre
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: c
+  name: trail of a bicycle
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: c_\mathrm{n}
+  name: normal trail of a bicycle
+  dim: L
+  unit: m
+  home: B1/05-bicycles-and-balance
+- symbol: F_\mathrm{N,F}
+  name: vertical force of the ground on the front wheel
+  dim: M L T^-2
+  unit: N
+  home: B1/05-bicycles-and-balance
+- symbol: F_\mathrm{f,F}
+  name: friction force of the ground on the front wheel
+  dim: M L T^-2
+  unit: N
+  home: B1/05-bicycles-and-balance
+- symbol: \tau
+  name: torque about the steering axis
+  dim: M L^2 T^-2
+  unit: N m
+  home: B1/05-bicycles-and-balance
