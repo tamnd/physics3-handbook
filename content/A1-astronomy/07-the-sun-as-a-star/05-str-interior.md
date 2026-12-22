@@ -65,7 +65,7 @@ Each helium nucleus made by fusion gives two neutrinos, @sec:str-fusion. A neutr
 ::: example ex:str-neutrinos (Neutrinos through a fingernail)
 How many neutrinos from the Sun pass through a fingernail of $\qty{1}{cm^2}$ each second? Each helium nucleus leaves on average $\qty{26.2}{MeV} = \qty{4.20e-12}{J}$ in the Sun as heat and light, and the two neutrinos carry off the rest.
 
-The Sun makes $\qty{3.828e26}{W} / \qty{4.20e-12}{J} = 9.1 \times 10^{37}$ helium nuclei each second, and twice as many neutrinos. At $\qty{1}{au}$ they spread over a sphere, so the number through each square metre each second is
+The Sun makes $\qty{3.828e26}{W} / \qty{4.20e-12}{J} = \qty{9.1e37}{s^-1}$ helium nuclei each second, and twice as many neutrinos. At $\qty{1}{au}$ they spread over a sphere, so the number through each square metre each second is
 $$ \Phi = \frac{2 L_\odot}{4\pi d^2 E} = \frac{2 \times \qty{3.828e26}{W}}{4\pi \times (\qty{1.496e11}{m})^2 \times \qty{4.20e-12}{J}} = \qty{6.5e14}{m^-2 s^-1} . $$
 That is $\qty{6.5e10}{cm^-2 s^-1}$, some 65 billion through a fingernail each second, day and night. At night they come up through the Earth.
 :::
@@ -78,7 +78,7 @@ The predicted spectrum of the neutrinos of the Sun at the Earth, for each reacti
 
 ## The missing neutrinos
 
-Catching a neutrino needs a huge target. In the 1960s Raymond Davis put about 600 tonnes of cleaning fluid, rich in chlorine, deep in the Homestake gold mine in South Dakota. Now and then a neutrino turns an atom of chlorine-37 into argon-37. Every two months or so Davis swept out the argon and counted its few atoms one by one. Chlorine sees only neutrinos above $\qty{0.814}{MeV}$, mostly those of boron-8 and beryllium-7. Over more than twenty years from 1970, Homestake measured a third of the predicted rate [@cleveland1998].
+Catching a neutrino needs a huge target. In the 1960s Raymond Davis put about 600 tonnes of cleaning fluid, rich in chlorine, 1500 metres underground in the Homestake gold mine in South Dakota. Now and then a neutrino turns an atom of chlorine-37 into argon-37. Every two months or so Davis swept out the argon and counted its few atoms one by one. Chlorine sees only neutrinos above $\qty{0.814}{MeV}$, mostly those of boron-8 and beryllium-7. Over more than twenty years from 1970, Homestake measured a third of the predicted rate [@cleveland1998].
 
 For thirty years this was the solar neutrino problem. Either the model of the Sun was wrong, or something happened to the neutrinos on the way. Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it counted a little over half of the predicted rate [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande are tanks of pure water in Japan. They saw the neutrinos of boron-8 come from the direction of the Sun, and found about half or less [@fukuda1996; @hosaka2006].
 

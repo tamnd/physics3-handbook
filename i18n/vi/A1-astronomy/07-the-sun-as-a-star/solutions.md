@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/07-the-sun-as-a-star/solutions.md
-source_hash: 87bdd022
+source_hash: 6c7d4992
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -212,6 +212,10 @@ Tích phân bằng $\frac{1}{15} - \frac{1}{18} - \frac{1}{24} + \frac{1}{28} = 
 
 ::: answer exr:str-homestake
 (a) $2.17 \times 10^{30}$. (b) Khoảng 0,48 nguyên tử mỗi ngày. (c) Agon phân rã; sau vài chu kì bán rã, số nguyên tử phân rã bằng số nguyên tử được tạo ra.
+:::
+
+::: hint exr:str-homestake
+Trước hết hãy tìm số mol $\mathrm{C_2Cl_4}$; mỗi phân tử có bốn nguyên tử clo. Một SNU trên $N$ nguyên tử cho $10^{-36} N$ lần bắt mỗi giây, và một ngày có $\qty{86400}{s}$.
 :::
 
 ::: solution exr:str-homestake

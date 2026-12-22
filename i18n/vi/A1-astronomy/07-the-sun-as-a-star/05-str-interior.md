@@ -1,7 +1,7 @@
 ---
 title: Bên trong Mặt Trời
 source: content/A1-astronomy/07-the-sun-as-a-star/05-str-interior.md
-source_hash: a405c69a
+source_hash: 399e42ac
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Mỗi hạt nhân heli do nhiệt hạch tạo ra cho hai neutrino, @sec:str-fus
 ::: example ex:str-neutrinos (Neutrino xuyên qua móng tay)
 Mỗi giây có bao nhiêu neutrino từ Mặt Trời đi qua móng tay rộng $\qty{1}{cm^2}$? Trung bình mỗi hạt nhân heli để lại trong Mặt Trời $\qty{26.2}{MeV} = \qty{4.20e-12}{J}$ dưới dạng nhiệt và ánh sáng, còn hai neutrino mang đi phần còn lại.
 
-Mỗi giây Mặt Trời tạo ra $\qty{3.828e26}{W} / \qty{4.20e-12}{J} = 9.1 \times 10^{37}$ hạt nhân heli, và số neutrino gấp đôi. Ở khoảng cách $\qty{1}{au}$, chúng trải đều trên mặt cầu, nên số neutrino đi qua mỗi mét vuông trong mỗi giây là
+Mỗi giây Mặt Trời tạo ra $\qty{3.828e26}{W} / \qty{4.20e-12}{J} = \qty{9.1e37}{s^-1}$ hạt nhân heli, và số neutrino gấp đôi. Ở khoảng cách $\qty{1}{au}$, chúng trải đều trên mặt cầu, nên số neutrino đi qua mỗi mét vuông trong mỗi giây là
 $$ \Phi = \frac{2 L_\odot}{4\pi d^2 E} = \frac{2 \times \qty{3.828e26}{W}}{4\pi \times (\qty{1.496e11}{m})^2 \times \qty{4.20e-12}{J}} = \qty{6.5e14}{m^-2 s^-1} . $$
 Tức là $\qty{6.5e10}{cm^-2 s^-1}$, khoảng 65 tỉ neutrino đi qua móng tay mỗi giây, cả ngày lẫn đêm. Ban đêm, chúng xuyên qua Trái Đất từ dưới lên.
 :::
@@ -82,7 +82,7 @@ Phổ dự đoán của neutrino Mặt Trời ở Trái Đất, theo từng ph�
 
 ## Những neutrino bị thiếu
 
-Muốn bắt được neutrino, cần bia rất lớn. Vào những năm 1960, Raymond Davis đặt khoảng 600 tấn dung dịch tẩy rửa giàu clo sâu trong mỏ vàng Homestake ở Nam Dakota. Thỉnh thoảng một neutrino biến một nguyên tử clo-37 thành agon-37. Cứ khoảng hai tháng, Davis lại gom agon ra và đếm từng nguyên tử trong số ít ỏi nguyên tử ấy. Clo chỉ thấy neutrino có năng lượng trên $\qty{0.814}{MeV}$, chủ yếu là neutrino của bo-8 và berili-7. Trong hơn hai mươi năm kể từ 1970, Homestake chỉ đo được một phần ba tốc độ dự đoán [@cleveland1998].
+Muốn bắt được neutrino, cần bia rất lớn. Vào những năm 1960, Raymond Davis đặt khoảng 600 tấn dung dịch tẩy rửa giàu clo xuống độ sâu 1500 mét trong mỏ vàng Homestake ở Nam Dakota. Thỉnh thoảng một neutrino biến một nguyên tử clo-37 thành agon-37. Cứ khoảng hai tháng, Davis lại gom agon ra và đếm từng nguyên tử trong số ít ỏi nguyên tử ấy. Clo chỉ thấy neutrino có năng lượng trên $\qty{0.814}{MeV}$, chủ yếu là neutrino của bo-8 và berili-7. Trong hơn hai mươi năm kể từ 1970, Homestake chỉ đo được một phần ba tốc độ dự đoán [@cleveland1998].
 
 Suốt ba mươi năm, đó là bài toán neutrino Mặt Trời. Hoặc mô hình Mặt Trời sai, hoặc có chuyện gì đó xảy ra với neutrino trên đường đi. Các máy dò về sau đều xác nhận sự thiếu hụt, @fig:str-nu-experiments. Gali thấy được cả neutrino của bước đầu, và đếm được hơn một nửa số dự đoán một chút [@altmann2005; @abdurashitov2009]. Kamiokande và Super-Kamiokande là những bể nước tinh khiết ở Nhật Bản. Chúng thấy neutrino của bo-8 đến từ hướng Mặt Trời, nhưng chỉ đếm được khoảng một nửa hoặc ít hơn [@fukuda1996; @hosaka2006].
 

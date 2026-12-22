@@ -210,6 +210,10 @@ The integral is $\frac{1}{15} - \frac{1}{18} - \frac{1}{24} + \frac{1}{28} = \fr
 (a) $2.17 \times 10^{30}$. (b) About 0.48 atoms each day. (c) The argon decays; after a few half-lives as much decays as is made.
 :::
 
+::: hint exr:str-homestake
+Find the moles of $\mathrm{C_2Cl_4}$ first; each molecule holds four chlorine atoms. One SNU on $N$ atoms gives $10^{-36} N$ captures each second, and a day has $\qty{86400}{s}$.
+:::
+
 ::: solution exr:str-homestake
 (a) $\qty{615e6}{g} / \qty{165.8}{g/mol} = \qty{3.71e6}{mol}$ of molecules, with four chlorine atoms each, so $\qty{1.48e7}{mol}$ of chlorine. Of it $0.242 \times 1.48 \times 10^7 \times 6.022 \times 10^{23} = 2.17 \times 10^{30}$ atoms are chlorine-37. (b) $2.56 \times 10^{-36} \times 2.17 \times 10^{30} = 5.5 \times 10^{-6}$ each second, or 0.48 each day. (c) The argon decays while it gathers. After a few half-lives as many atoms decay each day as are made, so the count settles at about $0.48 \times 35/\ln 2 = 24$ atoms, and waiting longer adds nothing. Davis swept the tank every two months or so.
 :::

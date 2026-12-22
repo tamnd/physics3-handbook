@@ -56,7 +56,8 @@ title: Summary
 | $\Delta m$ | the mass lost when four protons make helium-4 | @sec:str-fusion |
 | $P$ | the pressure of the gas at the radius $r$ | @sec:str-interior |
 | $m$ | the mass inside the radius $r$ | @sec:str-interior |
-| $P_\mathrm{c}$, $T_\mathrm{c}$ | the pressure and the temperature at the centre | @sec:str-interior |
+| $P_\mathrm{c}$ | the pressure at the centre | @sec:str-interior |
+| $T_\mathrm{c}$ | the temperature at the centre | @sec:str-interior |
 | $\bar m$ | the mean mass of a particle of a gas | @sec:str-interior |
 | $\ell$ | the step of a photon between two scatterings | @sec:str-interior |
 | $N$ | the number of steps of a random walk | @sec:str-interior |

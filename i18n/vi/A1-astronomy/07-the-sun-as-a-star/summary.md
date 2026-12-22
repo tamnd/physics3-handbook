@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/07-the-sun-as-a-star/summary.md
-source_hash: 9b42c685
+source_hash: cc8613c9
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,7 +60,8 @@ reviewed_by: ""
 | $\Delta m$ | khối lượng mất đi khi bốn proton tạo thành heli-4 | @sec:str-fusion |
 | $P$ | áp suất của khí ở bán kính $r$ | @sec:str-interior |
 | $m$ | khối lượng nằm trong bán kính $r$ | @sec:str-interior |
-| $P_\mathrm{c}$, $T_\mathrm{c}$ | áp suất và nhiệt độ ở tâm | @sec:str-interior |
+| $P_\mathrm{c}$ | áp suất ở tâm | @sec:str-interior |
+| $T_\mathrm{c}$ | nhiệt độ ở tâm | @sec:str-interior |
 | $\bar m$ | khối lượng trung bình của một hạt khí | @sec:str-interior |
 | $\ell$ | độ dài bước của photon giữa hai lần tán xạ | @sec:str-interior |
 | $N$ | số bước của bước ngẫu nhiên | @sec:str-interior |
