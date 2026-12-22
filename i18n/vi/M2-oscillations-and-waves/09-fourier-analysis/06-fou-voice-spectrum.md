@@ -78,7 +78,7 @@ Cách lắp đặt, theo đúng tỉ lệ. (a) Điện thoại trên một chồ
 @fig:fou-lab-vowels cho thấy ba trong số các phổ. Độ cao không giống nhau ở năm nguyên âm, dù người đọc đã cố giữ một nốt: nó trải từ \qty{122.4}{Hz} đến \qty{129.2}{Hz}. Vậy nửa độ cao, tức sai số của một formant, nằm giữa \qty{61}{Hz} và \qty{65}{Hz}.
 
 ::: figure fig:fou-lab-vowels {fig=m2-09-lab-vowels width=1}
-Các vạch của ba nguyên âm trong số đọc mô phỏng, tính bằng decibel dưới vạch mạnh nhất. Chấm rỗng đánh dấu vạch 10, và hai vạch có màu là các số đọc của $F_1$ và $F_2$, với tần số của chúng tính bằng hertz. Hãy đếm các vạch từ không đến chấm rỗng trong mỗi phổ.
+Các vạch của ba nguyên âm trong số đọc mô phỏng, tính bằng decibel dưới vạch mạnh nhất. Chấm rỗng đánh dấu vạch 10, và hai vạch có màu là các số đọc của $F_1$ và $F_2$, với tần số của chúng tính bằng héc. Hãy đếm các vạch từ không đến chấm rỗng trong mỗi phổ.
 :::
 
 @fig:fou-lab-formants đặt năm số đọc vào mặt phẳng của các formant. Mỗi số đọc nằm trong khoảng \qty{45}{Hz} quanh giá trị trung bình của Peterson và Barney cho cùng từ. Với năm từ theo thứ tự của bảng, $F_1$ lệch \qty{4}{Hz}, \qty{-29}{Hz}, \qty{-12}{Hz}, \qty{44}{Hz} và \qty{-45}{Hz}. $F_2$ lệch \qty{11}{Hz}, \qty{41}{Hz}, \qty{36}{Hz}, \qty{20}{Hz} và \qty{23}{Hz}. Cả mười độ lệch đều nhỏ hơn nửa độ cao, nên các nguyên âm của người đọc nằm đúng chỗ các nguyên âm của nam giới. Mặt phẳng phân biệt được năm nguyên âm. Cặp gần nhau nhất, hod và hawed, cách nhau \qty{120}{Hz} theo $F_1$ và \qty{241}{Hz} theo $F_2$, gấp hai và bốn lần sai số.
@@ -104,7 +104,7 @@ Người đọc mô hình có $F_1 = \qty{760}{Hz}$, \qty{560}{Hz}, \qty{290}{Hz
 | $f_w$ (Hz) | 100,0 | 40,0 | 20,0 | 10,0 | 4,57 |
 | $t_wf_w$ | 2,00 | 2,00 | 2,00 | 2,00 | 2,29 |
 
-Với bốn đoạn ngắn hơn, tích bằng 2,00, như @eq:fou-lab-width dự đoán, và @fig:fou-lab-whistle-string (a) cho thấy chúng nằm trên đường thẳng. Một đoạn ngắn hơn mười lần cho một vạch rộng hơn mười lần: đây là @sec:fou-bursts với chính tiếng huýt sáo của bạn. Đoạn dài nhất cho \qty{4.57}{Hz} thay vì \qty{4.00}{Hz}. Trong nửa giây, tiếng huýt sáo trôi dạt vài hertz, và đỉnh cho thấy cả sự trôi dạt lẫn độ dài của đoạn.
+Với bốn đoạn ngắn hơn, tích bằng 2,00, như @eq:fou-lab-width dự đoán, và @fig:fou-lab-whistle-string (a) cho thấy chúng nằm trên đường thẳng. Một đoạn ngắn hơn mười lần cho một vạch rộng hơn mười lần: đây là @sec:fou-bursts với chính tiếng huýt sáo của bạn. Đoạn dài nhất cho \qty{4.57}{Hz} thay vì \qty{4.00}{Hz}. Trong nửa giây, tiếng huýt sáo trôi dạt vài héc, và đỉnh cho thấy cả sự trôi dạt lẫn độ dài của đoạn.
 
 *Phần ba, cách làm.*
 
