@@ -1,7 +1,7 @@
 """B1, Chapter 6: the models that the figures of the chapter share.
 
 Water: the density, the heat capacity and the conductivity at 20 °C and 60 °C, from data/B1/water-properties (NIST
-WebBook, IAPWS-95), and the diffusivity D = lambda / (rho c_p).
+WebBook, IAPWS-95), and the diffusivity D = k / (rho c_p).
 
 The slab: a slab of thickness L, at T0 everywhere at t = 0, with both faces held at Ts from t = 0. With x from the
 centre and theta = (T - Ts) / (T0 - Ts),

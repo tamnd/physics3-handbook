@@ -6,4 +6,4 @@ publisher: Firmin Didot
 address: Paris
 year: 1822
 open: true
-note: The book on the flow of heat in which Fourier expands a function into a series of sines and cosines and gives the coefficients as integrals. M2 Chapter 8 cites it for the Fourier series. In Section 9 of Chapter 2, article 160, Fourier also gives each quantity its exponents of dimension in length, time and temperature, and requires the same exponents in each term of an equation; F1 Chapter 3 cites it for that rule.
+note: The book on the flow of heat in which Fourier expands a function into a series of sines and cosines and gives the coefficients as integrals. M2 Chapter 8 cites it for the Fourier series. In Section 9 of Chapter 2, article 160, Fourier also gives each quantity its exponents of dimension in length, time and temperature, and requires the same exponents in each term of an equation; F1 Chapter 3 cites it for that rule. B1 Chapter 6 cites it for the law of conduction and the heat equation.

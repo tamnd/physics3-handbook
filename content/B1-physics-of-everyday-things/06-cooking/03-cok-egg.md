@@ -27,7 +27,7 @@ $$ t = \frac{R^2}{\pi^2 D}\,\ln\frac{2\,(T_\mathrm{w} - T_0)}{T_\mathrm{w} - T_\
 @eq:cok-egg-time holds for a sphere with a uniform start, a surface held at a fixed temperature and a constant $D$, when the time it gives is longer than $\tau$. @fig:cok-egg-centre compares it with the full series. Like the slab, the time grows as $R^2$; the logarithm holds the temperatures.
 
 ::: figure fig:cok-egg-centre {fig=b1-06-egg-centre width=0.8}
-The temperature at the centre of the model egg of $\qty{60}{g}$ in boiling water, from $\qty{4}{°C}$, against the time. The solid curve is the full series of @eq:cok-sphere-series, the dashed curve its first term. The two agree after about $\tau = \qty{6.6}{min}$.
+The temperature at the centre of the model egg of $\qty{60}{g}$ in boiling water, from $\qty{4}{°C}$, against the time. The solid curve is the full series of @eq:cok-sphere-series, the dashed curve its first term. The two differ by $\qty{3.5}{K}$ at $t = \tau = \qty{6.6}{min}$ and by less than $\qty{0.5}{K}$ after $1.5\tau$.
 :::
 
 ## A soft yolk and a hard one

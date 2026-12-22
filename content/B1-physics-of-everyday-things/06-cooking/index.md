@@ -3,7 +3,7 @@ title: Cooking
 ---
 
 ::: figure fig:cok-opening {fig=b1-06-opening width=1}
-Three eggs of $\qty{60}{g}$ cut in half after 3, 6 and 9 minutes in boiling water, from the fridge at $\qty{4}{°C}$. The shaded layer is the part above $\qty{63}{°C}$, and the dashed circle is the edge of the yolk. The pictures are drawn from the model of @sec:cok-egg, not photographed: each egg is a sphere, and the colour marks the temperature, not the texture.
+Three eggs of $\qty{60}{g}$ cut in half after 3, 6 and 9 minutes in boiling water, from the fridge at $\qty{4}{°C}$. The shaded layer is the part above $\qty{63}{°C}$, and the dashed circle is the edge of the yolk. The pictures are drawn from the model of @sec:cok-egg, not photographed: each egg is a sphere, and the colour marks the temperature, not the texture. The number under each egg is the temperature at its centre.
 :::
 
 Put an egg from the fridge into boiling water and take it out after three minutes. Cut it in half, and the outside is hot while the middle is still cold. Wait six or nine minutes, and the hot layer grows inward toward the yolk (@fig:cok-opening). The water outside is at $\qty{100}{°C}$ the whole time. The time goes into carrying heat from the shell to the centre.
@@ -17,7 +17,7 @@ First we describe the flow of heat through a pan and into food with the thermal 
 After this chapter you can:
 
 - describe heat flow by conduction with the thermal conductivity, find the heat flux through a pan, and find the energy to warm a piece of food from its heat capacity;
-- get the heat equation from the energy balance of a slab, combine $\lambda$, $\rho$ and $c_p$ into the thermal diffusivity, and explain from the units and from a change of scale why the cooking time grows as the square of the size;
+- get the heat equation from the energy balance of a slab, combine $k$, $\rho$ and $c_p$ into the thermal diffusivity, and explain from the units and from a change of scale why the cooking time grows as the square of the size;
 - compute the time to cook the centre of an egg from the first term of the series for a sphere, and state its conditions;
 - use the boiling point of water at a height to find how much longer an egg takes on a mountain.
 
@@ -26,7 +26,7 @@ After this chapter you can:
 This chapter uses Fourier's law from F3, the exponential and the logarithm, and power as energy per time. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:cok-ready
-1. A wall of thickness $\qty{0.20}{m}$ has $\qty{10}{K}$ across it and conducts with $\lambda = \qty{0.80}{W/(m K)}$. What is the heat flux through it? (F3, @eq:grd-fourier)
+1. A wall of thickness $\qty{0.20}{m}$ has $\qty{10}{K}$ across it and conducts with $k = \qty{0.80}{W/(m K)}$. What is the heat flux through it? (F3, @eq:grd-fourier)
 2. A cup of tea cools as $T = T_\mathrm{a} + (T_0 - T_\mathrm{a})\,e^{-t/\tau}$. After how many time constants is the difference $T - T_\mathrm{a}$ one tenth of its start? (F3, @eq:fod-cooling-solution)
 3. Find $\ln 8$ and $e^{-2}$.
 4. A kettle of $\qty{2.0}{kW}$ runs for $\qty{90}{s}$. How much energy does it give? (@eq:bdy-mean-power)

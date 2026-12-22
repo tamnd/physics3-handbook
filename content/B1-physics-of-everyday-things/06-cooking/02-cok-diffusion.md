@@ -17,17 +17,17 @@ The layer has the mass $\rho A\,\Delta x$. In the time $\Delta t$ its temperatur
 $$ \rho c_p\,\frac{\Delta T}{\Delta t} = -\frac{q(x + \Delta x) - q(x)}{\Delta x} . $$
 In the limit of a thin layer and a short time, the two ratios become derivatives. The temperature depends on $x$ and $t$, so we write them as partial derivatives:
 $$ \rho c_p\,\frac{\partial T}{\partial t} = -\frac{\partial q}{\partial x} . $$
-Fourier's law along $x$ is $q = -\lambda\,\partial T/\partial x$ (@eq:grd-fourier). With a constant $\lambda$,
+Fourier's law along $x$ is $q = -k\,\partial T/\partial x$ (@eq:grd-fourier). With a constant $k$,
 $$ \frac{\partial T}{\partial t} = D\,\frac{\partial^2 T}{\partial x^2} , $$ {#eq:cok-heat-equation}
-$$ D = \frac{\lambda}{\rho c_p} . $$ {#eq:cok-diffusivity}
+$$ D = \frac{k}{\rho c_p} . $$ {#eq:cok-diffusivity}
 :::
 
-@eq:cok-heat-equation is the **heat equation** in one dimension. It says that a layer warms when its neighbours are on average warmer than it is, which is when the curve of $T$ against $x$ bends upward. The number $D$ is the **thermal diffusivity**. Its unit is $\unit{W/(m K)}$ over $\unit{kg/m^3}$ times $\unit{J/(kg K)}$, which is $\unit{m^2/s}$. The equation holds when $\lambda$, $\rho$ and $c_p$ do not change with the temperature or the place, when no heat is made inside the food, and when nothing flows. In a soup the liquid moves and carries the heat, and the equation of a solid does not apply.
+@eq:cok-heat-equation is the **heat equation** in one dimension. It says that a layer warms when its neighbours are on average warmer than it is, which is when the curve of $T$ against $x$ bends upward. The number $D$ is the **thermal diffusivity**. Its unit is $\unit{W/(m K)}$ over $\unit{kg/m^3}$ times $\unit{J/(kg K)}$, which is $\unit{m^2/s}$. The equation holds when $k$, $\rho$ and $c_p$ do not change with the temperature or the place, when no heat is made inside the food, and when nothing flows. In a soup the liquid moves and carries the heat, and the equation of a solid does not apply.
 
-A material with a large $D$ passes heat on fast and needs little to warm. A large $\lambda$ makes $D$ large, and a large $\rho c_p$, the heat capacity of a unit volume, makes it small.
+A material with a large $D$ passes heat on fast and needs little to warm. A large $k$ makes $D$ large, and a large $\rho c_p$, the heat capacity of a unit volume, makes it small.
 
 ::: example ex:cok-water-d (The thermal diffusivity of water)
-Find $D$ for water at $\qty{20}{°C}$ and at $\qty{60}{°C}$. The data set `water-properties` gives, at the pressure of one atmosphere [@lemmon2026]: at $\qty{20}{°C}$, $\lambda = \qty{0.59801}{W/(m K)}$, $\rho = \qty{998.21}{kg/m^3}$ and $c_p = \qty{4184.1}{J/(kg K)}$; at $\qty{60}{°C}$, $\lambda = \qty{0.65100}{W/(m K)}$, $\rho = \qty{983.20}{kg/m^3}$ and $c_p = \qty{4185.0}{J/(kg K)}$.
+Find $D$ for water at $\qty{20}{°C}$ and at $\qty{60}{°C}$. The data set `water-properties` gives, at the pressure of one atmosphere [@lemmon2026]: at $\qty{20}{°C}$, $k = \qty{0.59801}{W/(m K)}$, $\rho = \qty{998.21}{kg/m^3}$ and $c_p = \qty{4184.1}{J/(kg K)}$; at $\qty{60}{°C}$, $k = \qty{0.65100}{W/(m K)}$, $\rho = \qty{983.20}{kg/m^3}$ and $c_p = \qty{4185.0}{J/(kg K)}$.
 
 *Estimate.* $0.6/(1000 \times 4000) = \qty{1.5e-7}{m^2/s}$.
 
@@ -49,14 +49,14 @@ The units only say that a pure number is missing. A change of scale shows the la
 ## A slab heated from both faces
 
 A steak in a water bath is a slab of thickness $L$. It starts at $T_0$ everywhere, and from $t = 0$ the water holds both faces at $T_\mathrm{s}$. Write $\theta = (T - T_\mathrm{s})/(T_0 - T_\mathrm{s})$ for the part of the step still to come, 1 at the start and 0 at the end. With $x$ measured from the centre, the solution of @eq:cok-heat-equation is the series
-$$ \theta = \sum_{k=0}^{\infty} \frac{4\,(-1)^k}{(2k+1)\pi}\,\cos\frac{(2k+1)\pi x}{L}\,e^{-(2k+1)^2\pi^2 Dt/L^2} . $$ {#eq:cok-slab-series}
+$$ \theta = \sum_{n=0}^{\infty} \frac{4\,(-1)^n}{(2n+1)\pi}\,\cos\frac{(2n+1)\pi x}{L}\,e^{-(2n+1)^2\pi^2 Dt/L^2} . $$ {#eq:cok-slab-series}
 We state it without proof; it comes from the separation of variables (math3:N9). Each term solves @eq:cok-heat-equation and is zero at the faces, $x = \pm L/2$, and at $t = 0$ the terms add up to 1 inside the slab. @fig:cok-slab-profiles shows $\theta$ at five times.
 
 ::: figure fig:cok-slab-profiles {fig=b1-06-slab-profiles width=0.8}
 The temperature in a slab whose two faces are held at $T_\mathrm{s}$ from $t = 0$, at five times, from @eq:cok-slab-series. The axis across is the place from one face to the other, in units of $L$. The step reaches the centre last, and the curves become arches of the cosine.
 :::
 
-The higher terms die out fast, because their rates grow as $(2k+1)^2$. Once the centre has warmed a little, only the first term is left. At the centre, $x = 0$, it gives $\theta_\mathrm{c} = (4/\pi)\,e^{-\pi^2 Dt/L^2}$. Solve for the time at which the centre reaches $T_\mathrm{c}$:
+The higher terms die out fast, because their rates grow as $(2n+1)^2$. Once the centre has warmed a little, only the first term is left. At the centre, $x = 0$, it gives $\theta_\mathrm{c} = (4/\pi)\,e^{-\pi^2 Dt/L^2}$. Solve for the time at which the centre reaches $T_\mathrm{c}$:
 $$ t = \frac{L^2}{\pi^2 D}\,\ln\!\left(\frac{4}{\pi}\,\frac{T_\mathrm{s} - T_0}{T_\mathrm{s} - T_\mathrm{c}}\right) . $$ {#eq:cok-slab-time}
 This form holds when $\theta_\mathrm{c}$ is below about 0.9. The second term is then less than 1 percent of the first. It needs a uniform start, both faces held at the same fixed temperature, and a constant $D$.
 
@@ -79,7 +79,7 @@ $$ \theta = \operatorname{erf}\frac{x}{2\sqrt{Dt}} , $$ {#eq:cok-erf}
 where $\operatorname{erf}$ is the error function, $\operatorname{erf} z = (2/\sqrt{\pi})\int_0^z e^{-u^2}\,\mathrm{d}u$. It rises from 0 at $z = 0$ to near 1 above $z = 2$. We state @eq:cok-erf without proof (math3:N9). The change of scale of the last subsection explains its form: a solution of a problem with no length of its own can depend on $x$ and $t$ only through $x/\sqrt{Dt}$.
 
 ::: figure fig:cok-collapse {fig=b1-06-collapse width=1}
-(a) The temperature near a face held at $T_\mathrm{s}$ from $t = 0$, at five times from $\qty{1}{min}$ to $\qty{60}{min}$, from @eq:cok-erf with $D = \qty{1.4e-7}{m^2/s}$. (b) The same five curves against $x/\sqrt{Dt}$ fall onto one curve.
+(a) The temperature near a face held at $T_\mathrm{s}$ from $t = 0$, at five times from $\qty{1}{min}$ to $\qty{60}{min}$, from @eq:cok-erf with $D = \qty{1.4e-7}{m^2/s}$. (b) The same values, as dots, against $x/\sqrt{Dt}$ fall onto one curve.
 :::
 
 @fig:cok-collapse shows the result. Half of the step has arrived where $\operatorname{erf} z = 0.5$, at $z = 0.477$, so at the depth $x = 0.954\sqrt{Dt}$. With $D = \qty{1.4e-7}{m^2/s}$, this depth is $\qty{2.8}{mm}$ after a minute, $\qty{8.7}{mm}$ after ten minutes and $\qty{21}{mm}$ after an hour. To go three times as deep the heat needs nine times as long. That is why a thin slice fries in a minute while a roast needs hours.
@@ -99,7 +99,7 @@ The roasting time of a whole turkey without stuffing at $\qty{163}{°C}$ against
 The slope agrees with $2/3$ within its uncertainty. A turkey twice as heavy needs $2^{2/3} = 1.59$ times as long, not twice as long. The agreement is better than the model has a right to expect. An oven does not hold the surface at a fixed temperature; hot air brings the heat in slowly through a thin layer at the surface. A turkey has bones, skin and a hollow inside, and the table rounds its times to quarter hours. The times are a guide, and the leaflet asks the cook to check the end with a thermometer.
 
 ::: check chk:cok-diffusion
-1. Show that $\lambda/(\rho c_p)$ has the unit $\unit{m^2/s}$.
+1. Show that $k/(\rho c_p)$ has the unit $\unit{m^2/s}$.
 2. A slab $\qty{3.0}{cm}$ thick takes $\qty{20}{min}$ to cook in a water bath. How long does a slab $\qty{1.5}{cm}$ thick take, from the same start in the same bath?
 3. By @eq:cok-mass-law, how much longer does a turkey of $\qty{9}{kg}$ need than one of $\qty{6}{kg}$?
 :::
