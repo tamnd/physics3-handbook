@@ -1,0 +1,12 @@
+key: hale1973
+type: article
+authors: [George M. Hale, Marvin R. Querry]
+title: Optical constants of water in the 200-nm to 200-μm wavelength region
+journal: Applied Optics
+volume: 12
+number: 3
+year: 1973
+pages: "555-563"
+doi: 10.1364/AO.12.000555
+open: false
+note: A table of the index n and the extinction coefficient κ of liquid water at 25 °C from 0.2 μm to 200 μm, put together from many measurements. The Segelstein table used in the water lab of F4 Chapter 2 builds on it.

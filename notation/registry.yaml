@@ -622,6 +622,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power of ten
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the refractive index'
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the exponent of a power law in a fit'
@@ -1054,6 +1057,9 @@ symbols:
     local:
       - scope: M2
         meaning: the angular frequency of a damped oscillator
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: '$\sqrt{\omega_0^2 - \gamma^2}$, the real part of a pole'
   - latex: 's'
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
@@ -1620,6 +1626,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the irradiance of sunlight above the air at 1 au
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the strength of a line'
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the entropy of radiation
@@ -1737,6 +1746,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the mass attenuation coefficient of the air
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the extinction index'
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the constant of aberration, v over c
@@ -2407,6 +2419,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the constant of gravitation'
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the answer to a kick of unit impulse'
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the magnitude in the band $G$ of Gaia
@@ -2586,6 +2601,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the impulse of the ground force over the push
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the impulse of a kick'
   - latex: 'R'
     macro: 'R'
     meaning: the radius of a body
@@ -3554,6 +3572,30 @@ symbols:
   - latex: 'C_R'
     macro: 'C_R'
     meaning: 'the closing half circle'
+    volume: F4
+  - latex: '\chi'
+    macro: '\chi'
+    meaning: 'the response function, $\chi'' - i\chi''''$'
+    volume: F4
+  - latex: '\chi'''
+    macro: '\chi'''
+    meaning: 'the in-phase part of $\chi$'
+    volume: F4
+  - latex: '\chi'''''
+    macro: '\chi'''''
+    meaning: 'the absorbing part of $\chi$'
+    volume: F4
+  - latex: '\mathrm{P}\!\int'
+    macro: '\mathrm{P}\!\int'
+    meaning: 'the principal value of an integral'
+    volume: F4
+  - latex: '\omega_\mathrm{p}'
+    macro: '\omega_\mathrm{p}'
+    meaning: 'the plasma frequency, set by the number of charges'
+    volume: F4
+  - latex: 'N_\mathrm{e}'
+    macro: 'N_\mathrm{e}'
+    meaning: 'the number of electrons in a unit volume'
     volume: F4
   - latex: 'b_n'
     macro: 'b_n'

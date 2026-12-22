@@ -54,7 +54,9 @@ def deform(a, b):
     a.caption = "a path and a circle"
 
     b.view(-1.5, 1.6, -1.5, 1.5)
-    zaxes(b, -1.3, 1.3, -1.3, 1.3, xticks=[-1, 1], yticks=[])
+    zaxes(b, -1.3, 1.3, -1.3, 1.3, xticks=[-1, 1], yticks=[], xticklabels=["", ""])
+    b.label((-1.0, 0.0), "-1", pos="below left", gap=3)      # outside the circle, which passes through -1 and 1
+    b.label((1.0, 0.0), "1", pos="below right", gap=3)
     b.path(xy(UPPER), color="accent", width=style.CURVE)
     b.path(xy(LOWER), color="ink", width=style.CURVE)
     along(b, xy(UPPER), 0.5, color="accent", width=style.CURVE)

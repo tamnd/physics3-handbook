@@ -970,7 +970,7 @@
     vi: hệ thức Kramers-Kronig
   forms:
     en: [Kramers-Kronig relations]
-  home: F4/02-contour
+  home: F4/02-contour/06-ctr-kramers-kronig
   prerequisites: [causal-response]
 - id: pulse-spectrum
   term:
