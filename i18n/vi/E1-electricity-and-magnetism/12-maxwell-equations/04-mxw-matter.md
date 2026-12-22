@@ -6,7 +6,7 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Các phương trình của @sec:mxw-equations đúng ở mọi nơi, cả bên trong thuỷ tinh, nước và sắt. Ở đó mật độ điện tích $\rho$ và mật độ dòng điện $\mathbf{J}$ phải tính mọi điện tích, cả những điện tích bị liên kết trong các phân tử. Khó biết từng [điện tích liên kết]{.idx} một. Trong mục này, chúng ta giấu chúng vào hai trường mới, $\mathbf{D}$ và $\mathbf{H}$. Rồi ta viết các phương trình chỉ với các điện tích tự do và các dòng điện tự do, những thứ mà ta điều khiển và đo được.
+Các phương trình của @sec:mxw-equations đúng ở mọi nơi, cả bên trong thủy tinh, nước và sắt. Ở đó mật độ điện tích $\rho$ và mật độ dòng điện $\mathbf{J}$ phải tính mọi điện tích, cả những điện tích bị liên kết trong các phân tử. Khó biết từng [điện tích liên kết]{.idx} một. Trong mục này, chúng ta giấu chúng vào hai trường mới, $\mathbf{D}$ và $\mathbf{H}$. Rồi ta viết các phương trình chỉ với các điện tích tự do và các dòng điện tự do, những thứ mà ta điều khiển và đo được.
 
 ## Điện tích liên kết và dòng điện phân cực
 
@@ -17,7 +17,7 @@ Một tấm bị phân cực được chia thành bốn ô. Mỗi ô có điện
 :::
 
 ::: derivation der:mxw-bound-density (Mật độ điện tích liên kết và dòng điện phân cực)
-Trong lúc vectơ phân cực tăng từ không đến $\mathbf{P}$, điện tích liên kết $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ đi qua mỗi mảnh nhỏ $\mathrm{d}\mathbf{A}$ của một mặt, như trên mặt của tấm điện môi ở Chương 5. Vậy điện tích liên kết đi ra khỏi một mặt kín $S$ là $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. Lúc đầu thể tích $V$ bên trong trung hoà, nên điện tích liên kết còn lại trong nó là
+Trong lúc vectơ phân cực tăng từ không đến $\mathbf{P}$, điện tích liên kết $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ đi qua mỗi mảnh nhỏ $\mathrm{d}\mathbf{A}$ của một mặt, như trên mặt của tấm điện môi ở Chương 5. Vậy điện tích liên kết đi ra khỏi một mặt kín $S$ là $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. Lúc đầu thể tích $V$ bên trong trung hòa, nên điện tích liên kết còn lại trong nó là
 $$ Q_\mathrm{b} = -\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A} = -\int_V \nabla\cdot\mathbf{P}\,\mathrm{d}V , $$
 theo định lí divergence. Điều này đúng với mọi thể tích, nên mật độ điện tích liên kết là
 $$ \rho_\mathrm{b} = -\nabla\cdot\mathbf{P} . $$ {#eq:mxw-bound-density}
@@ -32,10 +32,10 @@ $\mathbf{J}_\mathrm{p}$ là **dòng điện phân cực**. Nó là một dòng �
 Một điện môi giữa hai bản của một tụ điện đang tích điện. (a) Các phân tử là các lưỡng cực, và mỗi phân tử giãn thêm một chút trong lúc điện trường tăng. (b) Điện tích liên kết trên các mặt của tấm điện môi tăng lên, và các điện tích chuyển động bên trong mang dòng điện phân cực $\partial\mathbf{P}/\partial t$ qua mọi mặt phẳng trong tấm.
 :::
 
-Chất từ có các [dòng điện liên kết]{.idx} của riêng nó. Chương 9 mô tả một chất bị từ hoá bằng vectơ từ hoá $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào. @fig:mxw-mag-current cho thấy dòng điện này chạy ở đâu trong một thanh bị từ hoá đều: các vòng nguyên tử triệt tiêu nhau ở bên trong, và một dòng điện còn lại trên bề mặt.
+Chất từ có các [dòng điện liên kết]{.idx} của riêng nó. Chương 9 mô tả một chất bị từ hóa bằng vectơ từ hóa $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào. @fig:mxw-mag-current cho thấy dòng điện này chạy ở đâu trong một thanh bị từ hóa đều: các vòng nguyên tử triệt tiêu nhau ở bên trong, và một dòng điện còn lại trên bề mặt.
 
 ::: figure fig:mxw-mag-current {fig=e1-12-mag-current width=1}
-Dòng điện liên kết của một thanh bị từ hoá. (a) Trong một mặt cắt ngang, với $\mathbf{M}$ hướng ra khỏi trang, các dòng điện nguyên tử của những ô cạnh nhau chạy ngược chiều nhau dọc theo mỗi cạnh bên trong và triệt tiêu nhau. Quanh mép thì không có gì triệt tiêu. (b) Thanh nhìn từ bên cạnh: dòng điện liên kết chạy quanh bề mặt của nó, như dòng điện của một ống dây. Bên trong một $\mathbf{M}$ đều, rôta bằng không.
+Dòng điện liên kết của một thanh bị từ hóa. (a) Trong một mặt cắt ngang, với $\mathbf{M}$ hướng ra khỏi trang, các dòng điện nguyên tử của những ô cạnh nhau chạy ngược chiều nhau dọc theo mỗi cạnh bên trong và triệt tiêu nhau. Quanh mép thì không có gì triệt tiêu. (b) Thanh nhìn từ bên cạnh: dòng điện liên kết chạy quanh bề mặt của nó, như dòng điện của một ống dây. Bên trong một $\mathbf{M}$ đều, rôta bằng không.
 :::
 
 ## Điện tích tự do và các trường D và H
@@ -105,7 +105,7 @@ Thời gian $\tau$ chỉ phụ thuộc vào chất. Diện tích và khe triệt
 
 *Từ trường.* Tại mỗi điểm trong khe, $\partial D/\partial t = (\mathrm{d}Q/\mathrm{d}t)/A = -J_\mathrm{f}$. Dòng điện tự do chạy từ bản dương sang bản âm, và dòng điện dịch chạy ngược lại. Tổng của chúng bằng không, nên vế phải của @eq:mxw-matter-ampere bằng không và sự rò không tạo ra từ trường, như với quả cầu trong @ex:mxw-leaking-sphere.
 
-*Số liệu.* Với thuỷ tinh cửa sổ, $\kappa = 7$ và $\sigma = \qty{1e-12}{S/m}$ như trong @fig:mxw-ratio, ta có $\tau = \qty{62}{s}$. Với nước biển, $\kappa = 80$ và $\sigma = \qty{5}{S/m}$, ta có $\tau = \qty{1.4e-10}{s}$. Một điện tích đặt vào nước biển lan ra bề mặt của nó trong một phần nhỏ của một nanô giây.
+*Số liệu.* Với thủy tinh cửa sổ, $\kappa = 7$ và $\sigma = \qty{1e-12}{S/m}$ như trong @fig:mxw-ratio, ta có $\tau = \qty{62}{s}$. Với nước biển, $\kappa = 80$ và $\sigma = \qty{5}{S/m}$, ta có $\tau = \qty{1.4e-10}{s}$. Một điện tích đặt vào nước biển lan ra bề mặt của nó trong một phần nhỏ của một nanô giây.
 :::
 
 ::: figure fig:mxw-leaky {fig=e1-12-leaky width=0.8}
@@ -118,6 +118,6 @@ Xét một chất đồng nhất không có điện tích tự do và dòng đi�
 
 ::: check chk:mxw-matter
 1. Trong một điện môi, vectơ phân cực là $\mathbf{P} = (\qty{2.0e-6}{C/m^3})\,x\,\hat{\mathbf{x}}$. Mật độ điện tích liên kết là bao nhiêu?
-2. Một tụ điện lấp đầy thuỷ tinh, $\kappa = 7$, được tích điện bởi một dòng điện $I$. Dòng điện phân cực chiếm bao nhiêu phần của dòng điện dịch trong thuỷ tinh?
+2. Một tụ điện lấp đầy thủy tinh, $\kappa = 7$, được tích điện bởi một dòng điện $I$. Dòng điện phân cực chiếm bao nhiêu phần của dòng điện dịch trong thủy tinh?
 3. Các phương trình trong môi trường vật chất chỉ dùng điện tích tự do. Vậy các điện tích liên kết có bị bỏ ra khỏi vật lí không?
 :::

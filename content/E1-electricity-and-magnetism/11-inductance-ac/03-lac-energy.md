@@ -2,7 +2,7 @@
 title: Magnetic energy
 ---
 
-To start a current in a coil, a source must push against the emf of the coil. It does work, and the work does not turn into heat. When the source is gone, the coil gives the work back: it drives the current on for a time, @eq:lac-lr-fall, or it makes a spark. In this section we find how much energy a coil stores, and show that the energy sits in the magnetic field.
+The spark at a switch gives light, heat and a small crack of sound, and all this takes energy. But the open switch has cut off the battery, so the energy must come from the coil. It went in when the current started: the source had to push against the emf of the coil, and this work did not turn into heat. In this section we find how much energy a coil stores, and show that the energy sits in the magnetic field.
 
 ## The energy of a coil
 
@@ -24,7 +24,7 @@ Lean checks the integral of @eq:lac-inductor-energy, $\int_0^I LI'\,\mathrm{d}I'
 The power in the LR circuit of @fig:lac-lr-circuit while the current grows, in units of $\mathcal{E}I_\mathrm{f}$. The battery gives $\mathcal{E}I$ (solid) and the resistor takes $I^2R$ (dashed). The shaded area between the curves is the energy that goes into the coil, $\tfrac12 LI_\mathrm{f}^2$.
 :::
 
-@eq:lac-inductor-energy has the form of the [kinetic energy]{.idx sub="analogy with a coil"} $\tfrac12 mv^2$ of M1 Mechanics, with $L$ in place of the mass and $I$ in place of the speed. The analogy goes further. A mass resists a change of its speed, and a coil resists a change of its current. A mass in motion keeps moving with no force, and a current in a coil with no resistance keeps flowing with no source. @sec:lac-lc uses this analogy.
+@eq:lac-inductor-energy has the form of the [kinetic energy]{.idx sub="analogy with a coil"} $\tfrac12 mv^2$ of M1 Mechanics, with $L$ in place of the mass and $I$ in place of the speed. So the trolley of @sec:lac-lr was a fair picture. A mass resists a change of its speed, and a coil resists a change of its current. A mass in motion keeps moving with no force, and a current in a coil with no resistance keeps flowing with no source. @sec:lac-lc uses this analogy.
 
 ## The energy is in the field
 
@@ -37,7 +37,7 @@ The volume of the field is $A\ell$. So the energy per volume is
 $$ u_B = \frac{B^2}{2\mu_0} . $$ {#eq:lac-energy-density}
 :::
 
-We found @eq:lac-energy-density for one shape of field, the uniform field of a solenoid. The result is general: a magnetic field $B$ at a point in a vacuum has the **energy density of the magnetic field** $u_B = B^2/(2\mu_0)$ there, for every shape of field. The general proof uses Maxwell's equations [@griffiths2017]. For a field that is not uniform, the energy of the field is the integral of $u_B$ over the volume, and it is equal to $\tfrac12 LI^2$.
+We found @eq:lac-energy-density for one shape of field, the uniform field of a solenoid, but it holds for every shape. A magnetic field $B$ at a point in a vacuum has the **energy density of the magnetic field** $u_B = B^2/(2\mu_0)$ there. The general proof uses Maxwell's equations [@griffiths2017]. For a field that is not uniform, the energy of the field is the integral of $u_B$ over the volume, and it is equal to $\tfrac12 LI^2$.
 
 ::: figure fig:lac-energy-density {fig=e1-11-energy-density width=1}
 (a) A long solenoid cut along its axis. The field $\mathbf{B}$ is uniform in the shaded volume, of cross-section $A$ and length $\ell$, and close to zero outside. So the energy $\tfrac12 LI^2$ fills the volume $A\ell$. (b) The energy per volume of four fields, on a log scale. The fields are the magnetic field of the Earth, the electric field at which dry air breaks down, a magnetic field of $\qty{1}{T}$, and the field of an MRI magnet.
@@ -65,7 +65,7 @@ about 280 km/h. The coil has no resistance, so the current flows for years with 
 
 ## Two coils and the symmetry of M
 
-@sec:lac-inductance stated that $M_{12} = M_{21}$. The energy of the field shows why.
+@sec:lac-inductance stated that $M_{12} = M_{21}$, and no symmetry of the two coils explains it: one can be large and the other small. The energy of the field shows why it is true.
 
 ::: derivation der:lac-mutual-symmetry (Why the two mutual inductances are equal)
 Two coils start with no current. We bring them to the currents $I_1$ and $I_2$ in two orders, @fig:lac-two-orders.

@@ -33,12 +33,12 @@ Check the unit of $\omega_0$: $\mathrm{H\,F} = (\mathrm{V\,s/A})(\mathrm{C/V}) =
 (a) The charge $q$ and the current $I$ of an LC circuit, each over its largest value, against $t/T$. The current is a quarter of a period ahead of the charge. (b) The energy of the capacitor, $U_E$ (solid), and of the coil, $U_B$ (dashed), over the total. They take turns, and their sum stays the same.
 :::
 
-The table lists the analogy between the LC circuit and a [mass on a spring]{.idx sub="and the LC circuit"} (M1, Chapter 6). Each line of the mechanics becomes a line of the circuit.
+You have met this motion before: it is the motion of a [mass on a spring]{.idx sub="and the LC circuit"} (M1, Chapter 6). In the table each line of the mechanics becomes a line of the circuit.
 
 | Mass on a spring | LC circuit |
 |---|---|
 | position $x$ | charge $q$ |
-| speed $v = \dot{x}$ | current $I = \dot{q}$ |
+| velocity $v = \dot{x}$ | current $I = \dot{q}$ |
 | mass $m$ | inductance $L$ |
 | spring constant $k$ | $1/C$ |
 | kinetic energy $\tfrac12 mv^2$ | energy of the coil $\tfrac12 LI^2$ |
@@ -89,7 +89,7 @@ an oscillation whose amplitude falls as $e^{-\gamma t}$. The constants $q_0$ and
 [Over damped]{.idx key="overdamped motion"}, $\gamma > \omega_0$. Both values of $s$ are real and negative. The charge creeps back to zero with no swing, at the slower rate $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
 :::
 
-@fig:lac-rlc-regimes shows the three cases. The critical case returns fastest with no overshoot. It needs $\gamma = \omega_0$, so $R = 2\sqrt{L/C}$. A larger resistance gives a slower creep, not a faster one: at large $\gamma$ the slow rate is close to $\omega_0^2/(2\gamma)$, which falls as $R$ grows. @fig:lac-roots shows the two values of $s$ in the complex plane as $R$ grows.
+@fig:lac-rlc-regimes shows the three cases. The critical case returns fastest with no overshoot. It needs $\gamma = \omega_0$, so $R = 2\sqrt{L/C}$. You might expect a still larger resistance to stop the charge sooner, but it gives a slower creep. At large $\gamma$ the slow rate is close to $\omega_0^2/(2\gamma)$, which falls as $R$ grows, because a large resistance lets little current flow. @fig:lac-roots shows the two values of $s$ in the complex plane as $R$ grows.
 
 ::: figure fig:lac-rlc-regimes {fig=e1-11-rlc-regimes width=0.8 interactive=rlc-regimes}
 The charge of a series RLC circuit that starts with $q_0$ and no current, against $\omega_0t$. Under damped, $\gamma = 0.1\,\omega_0$ (colour): it swings with an amplitude that falls. Critically damped, $\gamma = \omega_0$ (solid): the fastest return with no overshoot. Over damped, $\gamma = 3\,\omega_0$ (dashed): a slow creep.
@@ -101,7 +101,7 @@ The two values of $s$ in @eq:lac-rlc-roots in the complex plane, in units of $\o
 
 ## The quality factor
 
-A good tuned circuit swings many times before the swing dies away. One number measures this. The [quality factor]{.idx sub="of an RLC circuit"} of a series RLC circuit is
+A good tuned circuit swings many times before the swing dies away, as a good bell rings for a long time. One number measures this. The [quality factor]{.idx sub="of an RLC circuit"} of a series RLC circuit is
 $$ Q = \frac{\omega_0}{2\gamma} = \frac{\omega_0L}{R} . $$ {#eq:lac-q}
 It is a pure number. @sec:dmp-energy-q defines the quality factor of every damped oscillator by @eq:dmp-q. Its $\gamma$ is the rate at which the energy falls, twice the $\gamma$ of the circuit, so the two forms agree.
 

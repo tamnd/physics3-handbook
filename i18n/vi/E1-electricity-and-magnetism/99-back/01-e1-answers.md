@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Bạn đã sẵn sàng chưa?
 
-Đây là đáp án của @sec:e1-are-you-ready ở đầu sách. Sau mỗi đáp án, phần trong ngoặc nêu chương của M1 Cơ học hoặc của Math 3.0 dạy kỹ năng đó. Nếu bạn làm sai một câu, hãy đọc chương đó, rồi làm lại câu hỏi.
+Đây là đáp án của @sec:e1-are-you-ready ở đầu sách. Sau mỗi đáp án, phần trong ngoặc nêu chương của M1 Cơ học hoặc của Math 3.0 dạy kĩ năng đó. Nếu bạn làm sai một câu, hãy đọc chương đó, rồi làm lại câu hỏi.
 
 1. Ba lực tác dụng lên hộp: trọng lực $mg$ hướng xuống, phản lực pháp tuyến vuông góc với mặt phẳng nghiêng, và lực ma sát hướng lên dọc theo mặt phẳng nghiêng. Theo phương pháp tuyến, $F_\mathrm{N} = mg\cos 30^\circ = \qty{17}{N}$. Dọc theo mặt phẳng nghiêng, lực ma sát cân bằng thành phần của trọng lực hướng xuống dọc mặt phẳng: $f = mg\sin 30^\circ = \qty{9.8}{N}$. (M1, Chương 4.)
 2. Sợi dây cung cấp lực hướng tâm: $T = mv^2/r = \qty{3.0}{N}$, dọc theo sợi dây và hướng về tâm của đường tròn. (M1, Chương 2.)
@@ -23,5 +23,5 @@ reviewed_by: ""
 11. Trên đoạn thẳng $\mathbf{r}(t) = (t, t, 0)$ với $0 \le t \le 1$, tích phân bằng $\int_0^1 (t + t)\,\mathrm{d}t = 1$. $\mathbf{F} = \nabla(xy)$, nên tích phân dọc theo mọi đường từ $(0, 0, 0)$ đến $(1, 1, 0)$ bằng $xy$ ở điểm cuối trừ $xy$ ở điểm đầu, tức là 1. (math3:N2, Chương 12.)
 12. Trên mặt cầu $\mathbf{F} \cdot \hat{\mathbf{n}} = R$, nên thông lượng là $R \cdot 4\pi R^2 = 4\pi R^3$. Divergence bằng 3, và $3 \cdot \tfrac43 \pi R^3 = 4\pi R^3$ cho cùng giá trị. (math3:N2, Chương 14 và 15.)
 13. $M = \int_0^R \rho_0 (r/R)\, 4\pi r^2 \,\mathrm{d}r = \pi \rho_0 R^3$. (math3:N2, Chương 10 và 11.)
-14. $\nabla \cdot \mathbf{F} = 0$ và $\nabla \times \mathbf{F} = (0, 0, 2)$. Trên đường tròn $\mathbf{r} = (a\cos\theta, a\sin\theta, 0)$, $\mathbf{F} \cdot \mathrm{d}\mathbf{r} = a^2\,\mathrm{d}\theta$, nên tích phân đường bằng $2\pi a^2$. Định lý Stokes cho curl nhân với diện tích của hình tròn: $2 \cdot \pi a^2$. (math3:N2, Chương 12 và 15.)
+14. $\nabla \cdot \mathbf{F} = 0$ và $\nabla \times \mathbf{F} = (0, 0, 2)$. Trên đường tròn $\mathbf{r} = (a\cos\theta, a\sin\theta, 0)$, $\mathbf{F} \cdot \mathrm{d}\mathbf{r} = a^2\,\mathrm{d}\theta$, nên tích phân đường bằng $2\pi a^2$. Định lí Stokes cho curl nhân với diện tích của hình tròn: $2 \cdot \pi a^2$. (math3:N2, Chương 12 và 15.)
 15. Với $u = r^2 + z^2$, tích phân bằng $2\pi\left(\frac{1}{z} - \frac{1}{\sqrt{R^2 + z^2}}\right)$. Khi $R \to \infty$ nó tiến tới $2\pi/z$. Chương 2 dùng tích phân này cho điện trường của một đĩa tích điện. (math3:N1, Chương 12.)

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/10-faraday-law/notes.md
-source_hash: "a40d8f66"
+source_hash: "b037a602"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Năm 1824, François Arago phát hiện rằng một đĩa đồng quay bên dư
 
 ## Ứng dụng ngày nay
 
-Gần như toàn bộ điện năng trên thế giới đến từ các máy phát điện: những cuộn dây và nam châm lớn được một tua bin quay với 50 hay 60 vòng mỗi giây, nhờ hơi nước, nước hay gió. Pin mặt trời là ngoại lệ chính. Cùng định luật đó hoạt động theo chiều ngược lại trong các cảm biến nhỏ. Bộ thu âm của một cây đàn ghita điện là một cuộn dây quấn quanh một nam châm, và một dây đàn bằng thép dao động gần nó làm từ thông biến thiên và tạo ra một suất điện động có tần số của nốt nhạc. Một micrô điện động là một cuộn dây gắn trên một màng rung trong từ trường của một nam châm. Một máy dò kim loại tạo ra một từ trường biến thiên trong lòng đất và cảm nhận từ trường của các dòng điện mà nó cảm ứng trong các mẩu kim loại. Một thẻ ngân hàng mà bạn giữ trên đầu đọc và một chiếc điện thoại trên đế sạc nhận năng lượng từ một từ trường biến thiên qua một cuộn dây phẳng. Các mục sau của chương này bổ sung dòng điện Foucault (dòng xoáy) của bếp từ và phanh từ, và các máy biến áp của lưới điện. Phanh dòng điện Foucault làm chậm tàu hoả, xe tải và các toa tàu lượn siêu tốc mà không bị mòn, vì không có gì chạm vào nhau. Chúng không thể giữ một phương tiện đứng yên, vì lực giảm về không cùng với tốc độ, nên một phanh ma sát làm nốt phần cuối. Các nhà máy tách lon nhôm ra khỏi rác bằng một nam châm quay nhanh đặt dưới một băng chuyền, nam châm này hất các mảnh vật dẫn tốt ra khỏi băng chuyền.
+Phần lớn điện năng trên thế giới do các máy phát điện tạo ra: những cuộn dây và nam châm lớn được quay bằng tua bin, còn tua bin quay nhờ hơi nước, nước hay gió. Pin mặt trời là ngoại lệ chính. Cùng định luật đó hoạt động theo chiều ngược lại trong các cảm biến nhỏ. Bộ thu âm của một cây đàn ghita điện là một cuộn dây quấn quanh một nam châm, và một dây đàn bằng thép dao động gần nó làm từ thông biến thiên và tạo ra một suất điện động có tần số của nốt nhạc. Một micrô điện động là một cuộn dây gắn trên một màng rung trong từ trường của một nam châm. Một máy dò kim loại tạo ra một từ trường biến thiên trong lòng đất và cảm nhận từ trường của các dòng điện mà nó cảm ứng trong các mẩu kim loại. Một thẻ ngân hàng mà bạn giữ trên đầu đọc và một chiếc điện thoại trên đế sạc nhận năng lượng từ một từ trường biến thiên qua một cuộn dây phẳng. Phanh từ làm chậm tàu hỏa, xe tải và các toa tàu lượn siêu tốc mà không bị mòn, vì không có gì chạm vào nhau. Chúng không thể giữ một phương tiện đứng yên, vì lực giảm về không cùng với tốc độ, nên một phanh ma sát làm nốt phần cuối. Các nhà máy tách lon nhôm ra khỏi rác bằng một nam châm quay nhanh đặt dưới một băng chuyền, nam châm này hất các mảnh vật dẫn tốt ra khỏi băng chuyền.
 
 ## Các sách khác
 
@@ -28,10 +28,10 @@ Purcell và Morin trình bày hiện tượng cảm ứng ở Chương 7 của h
 
 ## Thảo luận
 
-- Định luật Faraday có một phương trình cho hai nguyên nhân khác nhau: một vòng chuyển động qua một từ trường, và một từ trường biến thiên qua một vòng đứng yên. Trong trường hợp thứ nhất, lực từ thực hiện công; trong trường hợp thứ hai, một điện trường thực hiện công. Đây có phải là một sự trùng hợp không? Một người chuyển động cùng nam châm sẽ nói gì?
+- Định luật Faraday có một phương trình cho hai nguyên nhân khác nhau: một vòng chuyển động qua một từ trường, và một từ trường biến thiên qua một vòng đứng yên. Trong trường hợp thứ nhất, lực từ đẩy các điện tích chạy quanh vòng; trong trường hợp thứ hai, một điện trường làm việc đó. Đây có phải là một sự trùng hợp không? Một người chuyển động cùng nam châm sẽ nói gì?
 - Một máy biến áp, một máy phát điện và một bộ thu âm của đàn ghita đều cần một từ thông biến thiên. Có thiết bị nào lấy được năng lượng từ một từ trường không đổi, mà không có gì chuyển động không?
 - Điện trường cảm ứng không có điện thế. Vậy một vôn kế chỉ gì khi hai đầu đo của nó chạm vào hai điểm của một mạch ở gần một từ trường biến thiên? Vị trí đặt các dây đo có quan trọng không?
 
 ## Đi tiếp về đâu
 
-Các mục sau của chương này áp dụng định luật cho các khối kim loại đặc, nơi nó tạo ra dòng điện Foucault, và cho hai cuộn dây trên cùng một lõi sắt, tức là máy biến áp. Sau đó một bài thực hành đo thời gian một nam châm rơi qua các ống đồng và ống nhôm. Chương 11 áp dụng định luật Faraday cho một cuộn dây và từ trường của chính dòng điện của nó. Đó là hiện tượng tự cảm, và nó cho năng lượng tích trữ trong từ trường và các mạch điện xoay chiều mà máy phát điện của @sec:far-motional cung cấp điện. Chương 12 bổ sung một định luật thứ hai có cùng dạng, một điện trường biến thiên tạo ra một từ trường, và cùng với @eq:far-curl viết ra các phương trình Maxwell. Chương 13 cho thấy hai định luật cùng nhau cho phép một sự biến thiên của các trường truyền đi trong chân không như một sóng, và ánh sáng là một sóng như vậy.
+Chương 11 áp dụng định luật Faraday cho một cuộn dây và từ trường của chính dòng điện của nó. Đó là hiện tượng tự cảm, và nó cho năng lượng tích trữ trong từ trường và các mạch điện xoay chiều mà máy phát điện của @sec:far-motional cung cấp điện. Chương 12 bổ sung một định luật thứ hai có cùng dạng, một điện trường biến thiên tạo ra một từ trường, và cùng với @eq:far-curl viết ra các phương trình Maxwell. Chương 13 cho thấy hai định luật cùng nhau cho phép một sự biến thiên của các trường truyền đi trong chân không như một sóng, và ánh sáng là một sóng như vậy.
