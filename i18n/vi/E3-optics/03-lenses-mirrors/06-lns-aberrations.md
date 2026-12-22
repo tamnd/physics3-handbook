@@ -1,7 +1,7 @@
 ---
 title: Quang sai
 source: content/E3-optics/03-lenses-mirrors/06-lns-aberrations.md
-source_hash: "9cb019c1"
+source_hash: "e3811f70"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Người làm thủy tinh đo độ tán sắc của chiết suất bằng số 
 $$ V_\mathrm{d} = \frac{n_\mathrm{d} - 1}{n_\mathrm{F} - n_\mathrm{C}} , $$ {#eq:lns-abbe}
 với các chiết suất ở vạch vàng d của heli (\qty{587.6}{nm}), vạch lam F của hiđrô (\qty{486.1}{nm}) và vạch đỏ C của hiđrô (\qty{656.3}{nm}). $V_\mathrm{d}$ nhỏ nghĩa là tán sắc mạnh. Vì $1/f$ tỉ lệ với $n - 1$, tiêu cự với ánh sáng lam và đỏ chênh nhau
 $$ \Delta f = \frac{f}{V_\mathrm{d}} . $$ {#eq:lns-chromatic}
-Thủy tinh crown N-BK7 có $V_\mathrm{d} = 64{,}17$ [@schott2014nbk7]. Vậy thấu kính N-BK7 có $f = \qty{100}{mm}$ hội tụ ánh sáng lam gần hơn ánh sáng đỏ \qty{1.56}{mm}.
+Thủy tinh crown N-BK7 có $V_\mathrm{d} = 64{,}17$ [@schott2014nbk7]. Vậy thấu kính N-BK7 có $f = \qty{100}{mm}$ hội tụ ánh sáng lam gần hơn ánh sáng đỏ \qty{1.56}{mm} (@fig:lns-chromatic).
 
 ::: figure fig:lns-chromatic {fig=e3-03-chromatic width=1}
 (a) Thấu kính đơn bằng thủy tinh crown đưa ánh sáng lam (F, \qty{486.1}{nm}) tới tiêu điểm gần hơn ánh sáng đỏ (C, \qty{656.3}{nm}). Hình vẽ phóng đại độ chênh. (b) Thấu kính tiêu sắc: thấu kính hội tụ bằng thủy tinh crown dán với thấu kính phân kì yếu hơn bằng thủy tinh flint. Tia lam và tia đỏ gặp nhau tại một tiêu điểm.

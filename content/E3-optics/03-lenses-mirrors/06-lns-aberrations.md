@@ -42,7 +42,7 @@ Glass makers measure the spread of the index with the Abbe number,
 $$ V_\mathrm{d} = \frac{n_\mathrm{d} - 1}{n_\mathrm{F} - n_\mathrm{C}} , $$ {#eq:lns-abbe}
 where the indices are those at the yellow helium line d (\qty{587.6}{nm}), the blue hydrogen line F (\qty{486.1}{nm}) and the red hydrogen line C (\qty{656.3}{nm}). A small $V_\mathrm{d}$ means a large spread. With $1/f$ proportional to $n - 1$, the focal lengths in blue and red light differ by
 $$ \Delta f = \frac{f}{V_\mathrm{d}} . $$ {#eq:lns-chromatic}
-N-BK7 crown glass has $V_\mathrm{d} = 64.17$ [@schott2014nbk7]. So a lens of N-BK7 with $f = \qty{100}{mm}$ focuses blue light \qty{1.56}{mm} closer than red.
+N-BK7 crown glass has $V_\mathrm{d} = 64.17$ [@schott2014nbk7]. So a lens of N-BK7 with $f = \qty{100}{mm}$ focuses blue light \qty{1.56}{mm} closer than red (@fig:lns-chromatic).
 
 ::: figure fig:lns-chromatic {fig=e3-03-chromatic width=1}
 (a) A single lens of crown glass brings blue light (F, \qty{486.1}{nm}) to a focus closer than red light (C, \qty{656.3}{nm}). The figure exaggerates the spread. (b) An achromat: a converging lens of crown glass cemented to a weaker diverging lens of flint glass. The blue and the red rays meet at one focus.

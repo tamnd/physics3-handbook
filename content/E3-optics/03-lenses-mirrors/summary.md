@@ -16,7 +16,7 @@ title: Summary
 - A projector puts its slide a little outside $F$. With $f = \qty{100}{mm}$ and a screen at \qty{3.0}{m}, the slide is at \qty{103.4}{mm} and $m = -29.0$.
 - A curved mirror obeys the same equation with $f = -R/2$ and $s_\mathrm{i} > 0$ for a real image in front of it. A concave mirror has $f > 0$, a convex one $f < 0$, and $|f| = |R|/2$.
 - A shaving mirror with $f = \qty{0.25}{m}$ shows a face at \qty{0.15}{m} upright and 2.5 times as large, \qty{0.375}{m} behind the mirror. A convex car mirror with $f = -\qty{0.60}{m}$ shows a car at \qty{10}{m} 0.0566 times as large, so it seems about \qty{28}{m} away.
-- In the paraxial approximation a ray is a column of its height $h$ and its angle $\alpha$, and each gap, surface or lens is a matrix of two rows and two columns. A gap has $\mathsf{T}(d)$ with $M_{12} = d$, and a thin lens has $\mathsf{L}(f)$ with $M_{21} = -1/f$.
+- In the paraxial approximation a ray is a column of its height $h$ and its angle $\alpha$. Each gap, surface or lens is a matrix of two rows and two columns. A gap has $\mathsf{T}(d)$ with $M_{12} = d$, and a thin lens has $\mathsf{L}(f)$ with $M_{21} = -1/f$.
 - The matrices of a system multiply from right to left, in the order in which the light meets the parts. A system in air has a matrix with the determinant 1.
 - A system acts as one thin lens with $1/f = -M_{21}$. From an object to its image $M_{12} = 0$, and $M_{11}$ is the magnification.
 - Two thin lenses at the distance $d$ have $1/f = 1/f_1 + 1/f_2 - d/(f_1 f_2)$. Two lenses with $f = \qty{50}{mm}$, \qty{20}{mm} apart, give $f = \qty{31.25}{mm}$ and a focus \qty{18.75}{mm} behind the second lens.
