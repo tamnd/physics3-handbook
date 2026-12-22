@@ -1,16 +1,16 @@
 ---
 title: Hai nguồn
 source: content/M2-oscillations-and-waves/12-interference/01-itf-two-sources.md
-source_hash: "254bdf30"
+source_hash: "9b23e6d6"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hai cái loa phát cùng một âm. Hãy đi dọc theo một đường thẳng trước chúng, và âm thanh lúc to lúc nhỏ: có những chỗ âm to và những chỗ âm nhỏ. Mục này tìm xem các chỗ đó ở đâu. Cả hai sóng tới mỗi điểm, và [nguyên lí chồng chất]{.idx key="chồng chất, nguyên lí"} (@sec:weq-linearity) cộng chúng lại. Tổng của chúng phụ thuộc vào quãng đường mà mỗi sóng đã đi. Kết quả là một hình ảnh cố định gồm các đường âm to và các đường âm nhỏ, và một công thức cho cường độ tại mỗi điểm. Phần cuối cho thấy các chỗ âm nhỏ không phá huỷ năng lượng.
+Cho hai loa phát cùng một âm đều, rồi đi ngang qua trước chúng theo một đường thẳng. Âm to lên, nhỏ đi gần như tắt hẳn, rồi lại to lên, dù không ai đụng tới nút âm lượng. Mục này tìm xem các chỗ âm to và các chỗ âm nhỏ nằm ở đâu. Cả hai sóng đều tới mỗi điểm, và [nguyên lí chồng chất]{.idx key="chồng chất, nguyên lí"} (@sec:weq-linearity) cho phép ta cộng chúng lại. Tổng của chúng phụ thuộc vào quãng đường mà mỗi sóng đã đi. Kết quả là một hình ảnh cố định gồm các đường âm to và các đường âm nhỏ, cùng với một công thức cho cường độ tại mỗi điểm. Phần cuối cho thấy năng lượng không mất đi ở các chỗ âm nhỏ.
 
 ## Hiệu đường đi {#sec:itf-path-difference}
 
-Lấy hai nguồn nhỏ $S_1$ và $S_2$ cách nhau một khoảng $d$, như trên @fig:itf-two-paths. Chúng phát ra các sóng cùng tần số $f$, nên cùng bước sóng $\lambda = v/f$. Chúng cùng pha: hai nguồn đạt đỉnh sóng tại cùng một thời điểm. Môi trường đứng yên, và các biên độ nhỏ, nên các sóng tuân theo phương trình sóng và cộng với nhau mà không làm thay đổi nhau. Một điểm $P$ cách $S_1$ một khoảng $r_1$ và cách $S_2$ một khoảng $r_2$. Ta coi hai biên độ tại $P$ bằng nhau, bằng $A$. Điều này đúng khi $r_1$ và $r_2$ khác nhau một phần nhỏ, vì biên độ của một sóng cầu chỉ giảm theo $1/r$ (@eq:wsp-spherical-wave). Khi đó hai sóng tại $P$ là
+Lấy hai nguồn nhỏ $S_1$ và $S_2$ cách nhau một khoảng $d$, như trên @fig:itf-two-paths. Chúng phát ra các sóng cùng tần số $f$, nên cùng bước sóng $\lambda = v/f$. Chúng cùng pha: hai nguồn đạt đỉnh sóng tại cùng một thời điểm. Môi trường đứng yên, và các biên độ nhỏ, nên các sóng tuân theo phương trình sóng và cộng với nhau mà không làm thay đổi nhau. Một điểm $P$ cách $S_1$ một khoảng $r_1$ và cách $S_2$ một khoảng $r_2$. Ta coi hai biên độ tại $P$ bằng nhau, bằng $A$. Điều này đúng khi $r_1$ và $r_2$ chỉ khác nhau một phần nhỏ, vì biên độ của một sóng cầu chỉ giảm theo $1/r$ (@eq:wsp-spherical-wave). Khi đó hai sóng tại $P$ là
 
 $$ \psi_1 = A\cos(\omega t - k r_1), \qquad \psi_2 = A\cos(\omega t - k r_2), $$ {#eq:itf-two-waves}
 
@@ -34,13 +34,13 @@ Một chỗ âm nhỏ chỉ im lặng hẳn khi hai biên độ bằng nhau. Ph�
 
 ## Các đường âm to và các đường âm nhỏ {#sec:itf-hyperbolas}
 
-Mọi điểm có cùng một giá trị $\Delta$ nằm trên một đường cong. Trên đường đó, hiệu các khoảng cách tới hai điểm cố định không đổi. Đây chính là định nghĩa của một [hypebol]{.idx key="hypebol!của các điểm yên lặng"} nhận hai nguồn làm hai tiêu điểm. Trong không gian, mặt ứng với một giá trị $\Delta$ là mặt mà hypebol này tạo ra khi quay quanh đường thẳng $S_1 S_2$. Trong mỗi mặt phẳng đi qua hai nguồn, nó là một hypebol. Giá trị $\Delta = 0$ cho một đường thẳng, đường trung trực. Đặt $O$ ở gốc toạ độ, trục $x$ dọc theo đường trung trực và $S_1$ tại $(0, d/2)$; khi đó nhánh ở phía $S_1$ là
+Mọi điểm có cùng một giá trị $\Delta$ nằm trên một đường cong. Trên đường đó, hiệu các khoảng cách tới hai điểm cố định không đổi. Đây chính là định nghĩa của một [hypebol]{.idx key="hypebol!của các điểm âm nhỏ"} nhận hai nguồn làm hai tiêu điểm. Trong không gian, mặt ứng với một giá trị $\Delta$ là mặt mà hypebol này tạo ra khi quay quanh đường thẳng $S_1 S_2$. Trong mỗi mặt phẳng đi qua hai nguồn, nó là một hypebol. Giá trị $\Delta = 0$ cho một đường thẳng, đường trung trực. Đặt $O$ ở gốc tọa độ, trục $x$ dọc theo đường trung trực và $S_1$ tại $(0, d/2)$; khi đó nhánh ở phía $S_1$ là
 
 $$ \frac{y^2}{(\Delta/2)^2} - \frac{x^2}{d^2/4 - \Delta^2/4} = 1, \qquad y > 0. $$ {#eq:itf-hyperbola}
 
 Độ lớn của $\Delta$ không bao giờ vượt quá $d$, vì một cạnh của tam giác $S_1 S_2 P$ không bao giờ dài hơn tổng hai cạnh kia. Vậy số đường âm to và đường âm nhỏ là hữu hạn. Một đường âm to có $|n| \le d/\lambda$. Hai nguồn cách nhau chưa tới nửa bước sóng thì không có đường âm nhỏ nào.
 
-@fig:itf-two-sources cho thấy hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers. Hình bên trái là tổng của hai sóng tại một thời điểm. Một [khay gợn sóng]{.idx} cho thấy cùng hình ảnh đó trên mặt nước: hai cần rung gõ nhẹ vào mặt nước cùng pha, và một ngọn đèn phía trên khay chiếu các đỉnh sóng thành những vạch sáng lên một màn bên dưới. Các vòng sóng của hai cần rung cắt nhau. Dọc theo một số đường cong, một đỉnh sóng của hệ này luôn gặp một hõm sóng của hệ kia, và nước ở đó không dao động. Đó là các đường âm nhỏ, và chúng toả ra từ khoảng giữa hai cần rung. Hình bên phải cho thấy cường độ trung bình, đại lượng mà micrô hay tai đo được.
+@fig:itf-two-sources cho thấy hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers. Hình bên trái là tổng của hai sóng tại một thời điểm. Một [khay sóng nước]{.idx} cho thấy cùng hình ảnh đó trên mặt nước: hai cần rung gõ nhẹ vào mặt nước cùng pha, và một ngọn đèn phía trên khay chiếu các đỉnh sóng thành những vạch sáng lên một màn bên dưới. Các vòng sóng của hai cần rung cắt nhau. Dọc theo một số đường cong, một đỉnh sóng của hệ này luôn gặp một hõm sóng của hệ kia, và nước ở đó không dao động. Đó là các đường âm nhỏ, và chúng tỏa ra từ khoảng giữa hai cần rung. Hình bên phải cho thấy cường độ trung bình, đại lượng mà micro hay tai đo được.
 
 ::: figure fig:itf-two-sources {fig=m2-12-two-sources width=1 interactive=itf-two-sources}
 Hai nguồn cùng pha, nhìn từ trên xuống. (a) Hãy tìm các đường cong ở đó đỉnh sóng (màu đỏ) của sóng này gặp hõm sóng (màu xám) của sóng kia, và mặt nước giữ phẳng. (b) Hãy đi theo một đường âm nhỏ đứt nét hay một đường âm to liền nét ra xa các nguồn: mỗi đường là một hypebol, và ở xa mỗi đường trở thành một đường thẳng. Trong hình động, hãy thay đổi khoảng cách giữa hai nguồn hay tần số, và quan sát các đường dịch chuyển.
@@ -79,11 +79,11 @@ $$ n = 0:\ \sin\theta = 0.2522,\ \theta = \qty{14.6}{°}; \qquad n = 1:\ \sin\th
 
 Với $n = 2$, $\sin\theta = 1{,}261$, không góc nào có giá trị sin như vậy. Các giá trị âm của $n$ cho cùng các góc đó ở phía bên kia. Vậy có bốn đường âm nhỏ, hai đường ở mỗi bên đường trung trực. Các hướng âm to là $\theta = 0$ và $\sin\theta = \pm 0{,}5044$, $\theta = \pm\qty{30.3}{°}$. Với $n = 2$, $\sin\theta = 1{,}009$, cũng không góc nào có giá trị sin như vậy.
 
-*Kiểm tra.* Số đường phù hợp với $|\Delta| \le d$: các bội bán nguyên của $\lambda$ nhỏ hơn $d = 1{,}98\lambda$ là $\lambda/2$ và $3\lambda/2$, ở mỗi bên. @fig:itf-far-intensity cho thấy cường độ theo góc, tính từ @eq:itf-two-intensity ở dưới. Các điểm không của nó rơi đúng vào bốn góc âm nhỏ. Ngoài trời, mặt đất phản xạ một phần âm, nên các chỗ âm nhỏ không hoàn toàn im lặng.
+*Kiểm tra.* Số đường phù hợp với $|\Delta| \le d$: các bội bán nguyên của $\lambda$ nhỏ hơn $d = 1{,}98\lambda$ là $\lambda/2$ và $3\lambda/2$, ở mỗi bên. @fig:itf-far-intensity cho thấy cường độ theo góc, tính từ @eq:itf-two-intensity ở dưới. Các cực tiểu của nó rơi đúng vào bốn góc âm nhỏ. Ngoài trời, mặt đất phản xạ một phần âm, nên các chỗ âm nhỏ không hoàn toàn im lặng.
 :::
 
 ::: figure fig:itf-far-intensity {fig=m2-12-far-intensity width=1}
-Cường độ ở xa hai loa theo góc. Hãy so sánh đường cong với đường đứt nét: ở một số góc đường cong vượt lên trên tổng cường độ của hai nguồn, và ở các góc khác nó xuống dưới tổng đó.
+Cường độ ở xa hai loa theo góc. Hãy so sánh đường cong với đường nét đứt: ở một số góc đường cong vượt lên trên tổng cường độ của hai nguồn, và ở các góc khác nó xuống dưới tổng đó.
 :::
 
 Góc ở xa cũng là hướng của đường tiệm cận của mỗi hypebol. Khi $x$ lớn, @eq:itf-hyperbola cho $y \approx x\,\Delta/\sqrt{d^2 - \Delta^2}$, một đường thẳng qua $O$ với góc $\tan\theta = \Delta/\sqrt{d^2 - \Delta^2}$. Khi đó $\sin\theta = \Delta/d$, giống như @eq:itf-far-delta.
@@ -106,7 +106,7 @@ Hai đường âm nhỏ đầu tiên ở phía $S_1$, cùng các đường tiệ
 
 ## Cường độ của hai sóng {#sec:itf-two-intensity}
 
-Âm to tới mức nào ở giữa các chỗ âm to và các chỗ âm nhỏ? Micrô hay tai phản ứng với giá trị trung bình của $\psi^2$ trong một chu kì. Với một sóng chạy, cường độ của Chương 7 tỉ lệ với giá trị trung bình này. Ở xa hai nguồn, hai sóng truyền theo gần như cùng một hướng, và điều đó cũng đúng cho tổng của chúng. Gọi $I_1$ là cường độ mà một nguồn tạo ra tại $P$ khi nguồn kia tắt. Số phức cho cường độ của tổng chỉ trong vài dòng.
+Ở khoảng giữa một chỗ âm to và một chỗ âm nhỏ, âm to tới mức nào? Micro hay tai phản ứng với giá trị trung bình của $\psi^2$ trong một chu kì. Với một sóng chạy, cường độ của Chương 7 tỉ lệ với giá trị trung bình này. Ở xa hai nguồn, hai sóng truyền theo gần như cùng một hướng, và điều đó cũng đúng cho tổng của chúng. Gọi $I_1$ là cường độ mà một nguồn tạo ra tại $P$ khi nguồn kia tắt. Số phức cho cường độ của tổng chỉ trong vài dòng.
 
 ::: derivation der:itf-phasor-two (Tổng của hai sóng cùng tần số)
 Như ở Chương 1 (@eq:sho-complex), viết mỗi sóng là phần thực của một sóng phức: $\psi_j = \mathrm{Re}\,[A e^{i(\omega t - kr_j)}]$. Đặt $\alpha = -kr_1$ và $\beta = -kr_2$. Khi đó tổng là $\psi = \mathrm{Re}\,[A(e^{i\alpha} + e^{i\beta})\,e^{i\omega t}]$, một sóng cùng tần số với biên độ phức $A(e^{i\alpha} + e^{i\beta})$. Bình phương độ lớn của nó bằng $A^2$ nhân với
@@ -133,9 +133,9 @@ trong đó $I_2$ là cường độ mà nguồn thứ hai tạo ra tại điểm
 
 ## Năng lượng không mất đi {#sec:itf-energy}
 
-Trên một đường âm nhỏ, cường độ bằng không. Trên một đường âm to, cường độ bằng $4I_1$, gấp đôi tổng $I_1 + I_2 = 2I_1$ của hai nguồn. Các đường âm nhỏ không phá huỷ năng lượng. Hai sóng đưa năng lượng đi dọc các đường âm to thay vì các đường âm nhỏ. Giá trị trung bình của $\cos^2$ trong một chu kì trọn vẹn là $1/2$, nên giá trị trung bình của @eq:itf-two-intensity trong một chu kì trọn vẹn của $\phi$ là $2I_1$. Trong một vùng mà ở đó $\phi$ chạy qua nhiều chu kì, cường độ trung bình bằng tổng của hai cường độ. Điều này cũng đúng cho giá trị trung bình theo mọi hướng ở xa, khi hai nguồn cách nhau nhiều bước sóng. Với hai loa của @ex:itf-two-speakers, $kd = 12{,}5$, và giá trị trung bình theo mọi hướng khác $2I_1$ chưa tới \qty{1}{%}. Khi $d$ nhỏ hơn khoảng một bước sóng, giá trị trung bình theo mọi hướng không bằng $2I_1$: khi đó mỗi nguồn đẩy ngược lại áp suất của nguồn kia, và công suất của các nguồn thay đổi [@pierce2019]. Một bài tập ở cuối chương tính trường hợp này.
+Trên một đường âm nhỏ, cường độ bằng không. Trên một đường âm to, cường độ bằng $4I_1$, gấp đôi tổng $I_1 + I_2 = 2I_1$ của hai nguồn. Năng lượng không bị mất trên các đường âm nhỏ. Hai sóng mang nó đi dọc theo các đường âm to thay vì các đường âm nhỏ. Giá trị trung bình của $\cos^2$ trong một chu kì trọn vẹn là $1/2$, nên giá trị trung bình của @eq:itf-two-intensity trong một chu kì trọn vẹn của $\phi$ là $2I_1$. Trong một vùng mà ở đó $\phi$ chạy qua nhiều chu kì, cường độ trung bình bằng tổng của hai cường độ. Điều này cũng đúng cho giá trị trung bình theo mọi hướng ở xa, khi hai nguồn cách nhau nhiều bước sóng. Với hai loa của @ex:itf-two-speakers, $kd = 12{,}5$, và giá trị trung bình theo mọi hướng khác $2I_1$ chưa tới \qty{1}{%}. Khi $d$ nhỏ hơn khoảng một bước sóng, giá trị trung bình theo mọi hướng không bằng $2I_1$: khi đó mỗi nguồn đẩy ngược lại áp suất của nguồn kia, và công suất của các nguồn thay đổi [@pierce2019]. Một bài tập ở cuối chương tính trường hợp này.
 
-Ở gần các nguồn, một chỗ âm nhỏ thì nhỏ, nhưng không im lặng. Hai khoảng cách khác nhau, nên hai biên độ khác nhau, và @eq:itf-two-general cho cường độ nhỏ nhất $(\sqrt{I_1} - \sqrt{I_2})^2$, khác không. Tại điểm âm nhỏ của @ex:itf-quiet-near, $r_1 = \qty{3.014}{m}$ và $r_2 = r_1 + \Delta = \qty{3.266}{m}$. Các biên độ giảm theo $1/r$, nên $A_2/A_1 = r_1/r_2 = 0{,}923$, và $I/I_1 = (1 - 0{,}923)^2 = 0{,}006$. Mức này thấp hơn mức của một loa khoảng 22 dB. Trong một căn phòng, tiếng vọng từ các bức tường lấp đầy các chỗ âm nhỏ nhiều hơn thế rất nhiều.
+Ở gần các nguồn, một chỗ âm nhỏ chỉ có âm rất yếu chứ không im lặng. Hai khoảng cách khác nhau, nên hai biên độ khác nhau, và @eq:itf-two-general cho cường độ nhỏ nhất $(\sqrt{I_1} - \sqrt{I_2})^2$, khác không. Tại điểm âm nhỏ của @ex:itf-quiet-near, $r_1 = \qty{3.014}{m}$ và $r_2 = r_1 + \Delta = \qty{3.266}{m}$. Các biên độ giảm theo $1/r$, nên $A_2/A_1 = r_1/r_2 = 0{,}923$, và $I/I_1 = (1 - 0{,}923)^2 = 0{,}006$. Mức này thấp hơn mức của một loa khoảng 22 dB. Trong một căn phòng, tiếng vọng từ các bức tường còn làm các chỗ âm nhỏ to lên nhiều hơn thế rất nhiều.
 
 ::: check chk:itf-two-sources
 1. Hai nguồn cùng pha phát các sóng có $\lambda = \qty{0.50}{m}$. Một điểm cách một nguồn $\qty{3.20}{m}$ và cách nguồn kia $\qty{3.95}{m}$. Tại điểm đó âm to hay nhỏ?

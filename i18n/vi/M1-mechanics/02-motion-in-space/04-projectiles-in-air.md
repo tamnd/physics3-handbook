@@ -15,7 +15,7 @@ Ném một quả bóng bàn với tốc độ $\qty{20}{m/s}$ theo góc 45°. Th
 ::: model mod:air-drag (Lực cản tuyến tính và lực cản bậc hai)
 Một vật chuyển động trong không khí đứng yên với vận tốc $\mathbf{v}$ và tốc độ $v$. Gia tốc của nó là $\mathbf{g}$ cộng với một phần do không khí, hướng ngược với $\mathbf{v}$. Độ lớn của phần này tăng theo tốc độ, theo một trong hai cách:
 
-$$ \mathbf{a} = \mathbf{g} - \frac{g}{v_t}\,\mathbf{v} \quad \text{(linear drag)}, \qquad \mathbf{a} = \mathbf{g} - \frac{g}{v_t^2}\,v\,\mathbf{v} \quad \text{(quadratic drag)}. $$ {#eq:drag-laws}
+$$ \mathbf{a} = \mathbf{g} - \frac{g}{v_t}\,\mathbf{v} \quad \text{(lực cản tuyến tính)}, \qquad \mathbf{a} = \mathbf{g} - \frac{g}{v_t^2}\,v\,\mathbf{v} \quad \text{(lực cản bậc hai)}. $$ {#eq:drag-laws}
 
 Hằng số $v_t$ là tốc độ giới hạn của vật (Chương 4). Một vật rơi thẳng xuống với tốc độ $v_t$ có $\mathbf{a} = 0$, vì không khí triệt tiêu $\mathbf{g}$, và nó giữ nguyên tốc độ này.
 
@@ -106,7 +106,7 @@ Trong chân không, góc 45° cho tầm xa lớn nhất. Trong không khí, mộ
 
 Với lực cản tuyến tính và $v_0 \ll v_t$, đưa @eq:linear-drag-range vào điều kiện $\mathrm{d}R/\mathrm{d}\theta = 0$ và đặt $\theta = 45° + \delta$ với $\delta$ nhỏ. Đến bậc một, $\delta = -v_0/(3\sqrt{2}\,v_t)$ radian. Vậy góc tốt nhất là
 
-$$ \theta_\text{best} \approx 45° - 13.5° \times \frac{v_0}{v_t} \quad \text{(linear drag)}. $$ {#eq:best-angle-linear}
+$$ \theta_\text{best} \approx 45° - 13.5° \times \frac{v_0}{v_t} \quad \text{(lực cản tuyến tính)}. $$ {#eq:best-angle-linear}
 
 Với lực cản bậc hai, nghiệm số cho kết quả trên @fig:best-angle-vs-drag. Góc tốt nhất của quả bóng golf ở $\qty{20}{m/s}$ là 43,1°, và của quả bóng bàn là 34,8°. Một quả bóng golf thật còn xoáy ngược, nên nó chịu thêm một lực nâng [@bearman1976], và góc tốt nhất lại thay đổi.
 

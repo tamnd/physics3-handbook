@@ -12,7 +12,7 @@ The sign decides the force. A material with $\chi_m > 0$ is pulled toward a stro
 
 ## Diamagnetism
 
-The molecules of water have no moment that a magnet could turn, and still the magnet pushes the grape. The field itself gives each molecule a small moment, which points against the field. This response is **diamagnetism**, and all matter has it. In a material whose atoms have no moment of their own, such as water or copper, it is the only response, and the material is diamagnetic.
+The molecules of water have no moment that a magnet could turn, and still the magnet pushes the grape. The field itself gives each molecule a small moment, which points against the field. This response is **diamagnetism**, and all matter has it. In a material whose atoms have no moment of their own, such as water, it is the only response, and the material is diamagnetic. In copper the free electrons add a small paramagnetism, weaker than the diamagnetism, so copper is diamagnetic too.
 
 ::: derivation der:mmt-diamagnetic (The moment that a field adds to an orbit)
 An electron goes round a nucleus on a circle of radius $r$ at the speed $v$. The pull of the nucleus, $F_\mathrm{e}$, keeps it on the circle: $F_\mathrm{e} = m_\mathrm{e} v^2/r$. Now a field $\mathbf{B}$ at right angles to the orbit is switched on, and we assume that the radius does not change. The magnetic force $-e\mathbf{v}\times\mathbf{B}$ has the size $evB$ and points along the radius: toward the centre or away from it, depending on the sense of the orbit. For the orbit of @fig:mmt-dia-orbit (a), it points toward the centre, so a larger force now keeps the electron on the same circle, and the electron must go faster:

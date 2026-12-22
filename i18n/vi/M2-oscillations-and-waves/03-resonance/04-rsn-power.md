@@ -1,12 +1,12 @@
 ---
 title: Công suất và độ rộng của một cộng hưởng
 source: content/M2-oscillations-and-waves/03-resonance/04-rsn-power.md
-source_hash: "6eed05ba"
+source_hash: "8d426eb1"
 translator: agent
 reviewed_by: ""
 ---
 
-Một dao động tử cưỡng bức ở trạng thái ổn định không nhận thêm cũng không mất năng lượng sau mỗi chu kì. Bao nhiêu năng lượng lực cưỡng bức đưa vào thì lực cản lấy ra bấy nhiêu. Trong mục này, ta tìm lượng năng lượng đó, và từ đó tìm độ rộng của cộng hưởng, con số cho biết một dao động tử chọn tần số của nó sắc nét đến đâu.
+Vặn núm một chiếc radio cũ, bạn nghe rõ một đài trong khi các đài bên cạnh im lặng. Một dao động tử có thể chọn tần số của nó sắc nét đến đâu? Để độ sắc nét ấy thành một con số, ta theo dõi năng lượng. Một dao động tử cưỡng bức ở trạng thái ổn định không nhận thêm cũng không mất năng lượng sau mỗi chu kì. Bao nhiêu năng lượng lực cưỡng bức đưa vào thì lực cản lấy ra bấy nhiêu. Trong mục này, ta tìm lượng năng lượng đó, và từ đó tìm độ rộng của cộng hưởng.
 
 ## Công suất trung bình
 
@@ -17,7 +17,7 @@ Trong một chu kì, giá trị trung bình của $\cos\omega t\sin\omega t$ là
 $$ \langle P\rangle = \tfrac12F_0\omega A\sin\delta . $$ {#eq:rsn-power-lag}
 Chỉ phần chuyển động trễ sau lực một phần tư chu kì, tức là cùng pha với vận tốc, mới lấy năng lượng từ lực cưỡng bức. Phần cùng pha với lực nhận năng lượng trong một nửa chu kì và trả lại nó trong nửa kia. Dưới và trên cộng hưởng, $\sin\delta$ nhỏ, và lực cưỡng bức chủ yếu đẩy lò xo hay khối lượng qua lại mà không sinh công thực.
 
-Trong @fig:rsn-phasor, cạnh lực cản của tam giác là $\gamma\omega A$ và cạnh lực là $F_0/m$, nên $\sin\delta = m\gamma\omega A/F_0$. Khi đó @eq:rsn-power-lag trở thành $\langle P\rangle = \tfrac12m\gamma\omega^2A^2 = \tfrac12b\omega^2A^2$. Đây là giá trị trung bình của $bv^2$, tốc độ mà lực cản biến năng lượng thành nhiệt (@eq:dmp-energy-rate). Công suất vào bằng công suất ra, đúng như phải thế. Với $A$ từ @eq:rsn-amplitude,
+Trong @fig:rsn-phasor, cạnh lực cản của tam giác là $\gamma\omega A$ và cạnh lực là $F_0/m$, nên $\sin\delta = m\gamma\omega A/F_0$. Khi đó @eq:rsn-power-lag trở thành $\langle P\rangle = \tfrac12m\gamma\omega^2A^2 = \tfrac12b\omega^2A^2$. Đây là giá trị trung bình của $bv^2$, tốc độ mà lực cản biến năng lượng thành nhiệt (@eq:dmp-energy-rate). Công suất vào bằng công suất ra, và điều đó phải như vậy. Với $A$ từ @eq:rsn-amplitude,
 $$ \langle P\rangle = \frac{F_0^2}{2m}\,\frac{\gamma\omega^2}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2} . $$ {#eq:rsn-power}
 :::
 
@@ -51,7 +51,7 @@ Công suất trung bình mà lực cưỡng bức truyền cho vật, theo đơn
 $$ Q = \frac{\omega_0}{\Delta\omega} = \frac{f_0}{\Delta f} . $$ {#eq:rsn-q-width}
 :::
 
-Điều này cho một cách thứ hai để đo $Q$. Chương 2 đo nó từ dao động tắt dần tự do, bằng cách đếm số lần dao động. Ở đây ta cưỡng bức dao động tử ở một dải tần số, tìm đỉnh công suất của nó và [hai điểm mà tại đó công suất lớn bằng một nửa]{.idx key="điểm nửa công suất"}, rồi chia. Hai cách phải cho cùng kết quả, vì cả hai đều đo cùng một $\gamma$. Bài thí nghiệm của chương này làm cả hai cách với một chiếc li rượu thủy tinh.
+Điều này cho một cách thứ hai để đo $Q$. Chương 2 đo nó từ dao động tắt dần tự do, bằng cách đếm số lần dao động. Ở đây ta cưỡng bức dao động tử ở một dải tần số, tìm đỉnh công suất của nó và [hai điểm mà tại đó công suất lớn bằng một nửa]{.idx key="điểm nửa công suất"}, rồi chia. Hai cách phải cho cùng kết quả, vì cả hai đều đo cùng một $\gamma$. Bài thực hành của chương này làm cả hai cách với một chiếc li rượu thủy tinh.
 
 E1, Chương 11, đã tìm ra cùng độ rộng đó cho một mạch RLC nối tiếp, $\Delta\omega = R/L = \omega_0/Q$. Chương đó viết $\gamma$ cho $R/2L$, tốc độ giảm của biên độ, và các điểm nửa công suất của nó có dạng $\sqrt{\omega_0^2 + \gamma^2} \pm \gamma$. $\gamma$ của ta là tốc độ giảm của năng lượng, lớn gấp đôi, nên hai dạng là như nhau.
 
@@ -67,7 +67,7 @@ Một đường cong có dạng này là một **đường Lorentz**. Nó đối
 
 ## Độ rộng của đường cong biên độ
 
-Độ rộng của @eq:rsn-width là độ rộng của đường cong công suất. Ta cũng có thể đo độ rộng của đường cong biên độ giữa hai điểm mà tại đó $A$ bằng $1/\sqrt{2}$ giá trị đỉnh, vì công suất tỉ lệ với $A^2$ nhân $\omega^2$. Với một cộng hưởng nhọn, thừa số $\omega^2$ hầu như không đổi trên toàn đỉnh, và hai độ rộng trùng nhau. Với một cộng hưởng rộng thì không, như @fig:rsn-width cho thấy. Dưới $Q = 1{,}31$, biên độ không bao giờ giảm tới $1/\sqrt{2}$ giá trị đỉnh ở phía tần số thấp, vì nó bắt đầu ở $F_0/k$, lớn hơn mức đó, và độ rộng này không xác định. Độ rộng công suất là chính xác với mọi $Q$, nên ta dùng nó để định nghĩa $Q$.
+Độ rộng của @eq:rsn-width là độ rộng của đường cong công suất. Ta cũng có thể đo độ rộng của đường cong biên độ giữa hai điểm mà tại đó $A$ bằng $1/\sqrt{2}$ giá trị đỉnh, vì công suất tỉ lệ với $A^2$ nhân $\omega^2$. Với một cộng hưởng nhọn, thừa số $\omega^2$ hầu như không đổi trong phạm vi của đỉnh, và hai độ rộng trùng nhau. Với một cộng hưởng rộng thì không, như @fig:rsn-width cho thấy. Dưới $Q = 1{,}31$, biên độ không bao giờ giảm tới $1/\sqrt{2}$ giá trị đỉnh ở phía tần số thấp, vì nó bắt đầu ở $F_0/k$, lớn hơn mức đó, và độ rộng này không xác định. Độ rộng công suất là chính xác với mọi $Q$, nên ta dùng nó để định nghĩa $Q$.
 
 ::: figure fig:rsn-width {fig=m2-03-width width=0.8}
 Độ rộng toàn phần của một cộng hưởng, theo đơn vị $\omega_0$, theo $1/Q$. Độ rộng của đường cong công suất ở nửa đỉnh đúng bằng $\gamma = \omega_0/Q$ (đường liền). Độ rộng của đường cong biên độ ở $1/\sqrt{2}$ đỉnh (nét đứt) trùng với nó khi $Q$ lớn và tăng nhanh hơn khi $Q$ nhỏ. Nó kết thúc ở $Q = 1{,}31$, nơi phía tần số thấp của đường cong biên độ không còn giảm tới mức đó.
@@ -76,11 +76,11 @@ Một đường cong có dạng này là một **đường Lorentz**. Nó đối
 ::: example ex:rsn-quartz (Âm thoa thạch anh của đồng hồ)
 Một chiếc [đồng hồ thạch anh]{.idx} giữ nhịp thời gian bằng một [âm thoa thạch anh]{.idx} nhỏ có $f_0 = \qty{32768}{Hz}$, tức là $2^{15}$ héc, nên 15 lần chia đôi tần số cho một tiếng tích mỗi giây. [Blaauwgeers]{.idx key="Blaauwgeers, R."} và cộng sự đã đo cộng hưởng của các âm thoa như vậy [@blaauwgeers2007]. Trong chân không của vỏ kín, một âm thoa ở nhiệt độ phòng có độ rộng khoảng $\Delta f = \qty{1.2}{Hz}$. Khi vỏ được mở ra không khí trong phòng, độ rộng tăng lên khoảng $\qty{4.3}{Hz}$. Tìm $Q$ trong mỗi trường hợp, và thời gian $1/\gamma$ để năng lượng của âm thoa tự do giảm đi $e$ lần.
 
-Theo @eq:rsn-q-width, $Q = 32768/1{,}2 = 2{,}7\times10^4$ trong chân không và $32768/4{,}3 = 7600$ trong không khí. Tốc độ giảm của năng lượng là $\gamma = \Delta\omega = 2\pi\Delta f$. Vậy $1/\gamma = 1/(2\pi\times\qty{1.2}{Hz}) = \qty{0.13}{s}$ trong chân không, và $\qty{37}{ms}$ trong không khí. Một cộng hưởng nhọn là điều một chiếc đồng hồ cần: âm thoa chỉ đáp lại một dải tần số hẹp quanh tần số của nó, và mạch của đồng hồ khóa theo nó. Không khí lấy đi phần lớn năng lượng, vì thế âm thoa được bịt kín trong một vỏ đã hút hết không khí.
+Theo @eq:rsn-q-width, $Q = 32768/1{,}2 = 2{,}7\times10^4$ trong chân không và $32768/4{,}3 = 7600$ trong không khí. Tốc độ giảm của năng lượng là $\gamma = \Delta\omega = 2\pi\Delta f$. Vậy $1/\gamma = 1/(2\pi\times\qty{1.2}{Hz}) = \qty{0.13}{s}$ trong chân không, và $\qty{37}{ms}$ trong không khí. Một cộng hưởng nhọn là điều một chiếc đồng hồ cần: âm thoa chỉ đáp lại một dải tần số hẹp quanh tần số của nó, và mạch của đồng hồ chạy theo đúng tần số ấy. Không khí lấy đi phần lớn năng lượng, vì thế âm thoa được đặt trong một vỏ kín đã hút hết không khí.
 :::
 
 ::: simulation sim:rsn-driven (Một dao động tử cưỡng bức) {sim=driven}
-Chương trình tích phân phương trình chuyển động bằng phương pháp Runge-Kutta bậc 4, với 200 bước trong mỗi chu kì, từ trạng thái nghỉ. Với mỗi tần số cưỡng bức, nó chạy cho tới khi quá trình quá độ đã tắt, rồi tìm biên độ, độ trễ và công suất trung bình của trạng thái ổn định. Chúng khớp với @eq:rsn-scaled và @eq:rsn-power tới vài phần $10^7$. Chương trình tìm các điểm nửa công suất, và khoảng cách giữa chúng bằng $\omega_0/Q$ với mỗi $Q$. Bạn đặt $Q$ và tần số cưỡng bức, và thấy các đường cong đáp ứng của mục này và sự bắt đầu của chuyển động trong @sec:rsn-transients.
+Chương trình tích phân phương trình chuyển động bằng phương pháp Runge-Kutta bậc 4, với 200 bước trong mỗi chu kì, từ trạng thái nghỉ. Với mỗi tần số cưỡng bức, nó chạy cho tới khi quá trình quá độ đã tắt, rồi tìm biên độ, độ trễ và công suất trung bình của trạng thái ổn định. Chúng khớp với @eq:rsn-scaled và @eq:rsn-power tới vài phần trong $10^7$ phần. Chương trình tìm các điểm nửa công suất, và khoảng cách giữa chúng bằng $\omega_0/Q$ với mỗi $Q$. Bạn đặt $Q$ và tần số cưỡng bức, và thấy các đường cong đáp ứng của mục này và sự bắt đầu của chuyển động trong @sec:rsn-transients.
 :::
 
 ::: check chk:rsn-power

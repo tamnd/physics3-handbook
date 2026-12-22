@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: sóng dừng và tốc độ âm"
 source: content/M2-oscillations-and-waves/08-standing-waves/06-stw-string-tube-lab.md
-source_hash: "5b420bbf"
+source_hash: "19e8cc67"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra hai kết quả chính của chương bằng những đồ vật trong bếp. Trong phần một, một chiếc [loa nhỏ]{.idx key="loa"} rung một sợi dây được một chai nước kéo căng. Ở một số tần số nhất định, sợi dây dao động thành các múi, và các tần số đó cho tốc độ của sóng trên dây, mà bạn so sánh với $\sqrt{F_\mathrm{T}/\mu}$ của Chương 6. Trong phần hai, một ống trong suốt đứng trong một xô nước, và một âm đều vang lên ở miệng ống. Ở một số chiều dài nhất định của cột không khí, ống kêu to, và các chiều dài đó cho tốc độ âm. Bạn so sánh nó với tốc độ mà công thức của [Cramer]{.idx key="Cramer, Owen"} cho ở nhiệt độ phòng của bạn. Các bảng và đồ thị của bài thực hành này là số đo mô phỏng, không phải một phép đo.
+Bạn có thể nhìn thấy một sóng dừng trên sợi dây, và nghe thấy một sóng dừng trong ống. Bài thực hành này kiểm tra hai kết quả chính của chương bằng những đồ vật trong bếp. Trong phần một, một chiếc [loa nhỏ]{.idx key="loa"} làm rung một sợi dây được một chai nước kéo căng. Ở một số tần số nhất định, sợi dây dao động thành các múi, và các tần số đó cho tốc độ của sóng trên dây, mà bạn so sánh với $\sqrt{F_\mathrm{T}/\mu}$ của Chương 6. Trong phần hai, một ống trong suốt đứng trong một xô nước, và một âm đều vang lên ở miệng ống. Ở một số chiều dài nhất định của cột không khí, ống kêu to, và các chiều dài đó cho tốc độ âm. Bạn so sánh nó với tốc độ mà công thức của [Cramer]{.idx key="Cramer, Owen"} cho ở nhiệt độ phòng của bạn. Các bảng và đồ thị của bài thực hành này là số đọc mô phỏng, không phải một phép đo.
 
 ## Sợi dây và cái ống {#sec:stw-lab-models}
 
@@ -44,7 +44,7 @@ Sợi dây, cái loa và cái chai, vẽ đúng tỉ lệ nhìn từ bên cạnh
 4. Đi ngược xuống qua sáu mode và đọc lại từng tần số. Dùng trung bình của hai lần đọc.
 
 ::: figure fig:stw-lab-loops {fig=m2-08-lab-loops width=0.9}
-Sợi dây ở sáu mode đầu tiên, vẽ từ mô hình cho sợi dây của số đo mô phỏng, không phải ảnh chụp. Mỗi mode được vẽ ở hai vị trí biên của nó, với tần số của số đo bên cạnh. Hãy đếm các nút giữa hai đầu của mỗi mode.
+Sợi dây ở sáu mode đầu tiên, vẽ từ mô hình cho sợi dây của các số đọc mô phỏng, không phải ảnh chụp. Mỗi mode được vẽ ở hai vị trí biên của nó, với tần số đọc được ghi bên cạnh. Hãy đếm các nút giữa hai đầu của mỗi mode.
 :::
 
 *Phần một, phân tích.*
@@ -53,7 +53,7 @@ Sợi dây ở sáu mode đầu tiên, vẽ từ mô hình cho sợi dây của 
 2. Vẽ $f_n$ theo $n$, và khớp một đường thẳng. Tung độ gốc phải bằng không trong phạm vi độ bất định của nó.
 3. Tìm $v$ từ hệ số góc bằng @eq:stw-lab-string, cùng độ bất định của nó do phép khớp và do $L$.
 
-*Phần một, số đo mô phỏng.* Các con số dưới đây là số đo mô phỏng cho một sợi dây giãn ra 0,2 phần trăm dưới tải, với sai số ngẫu nhiên \qty{1}{Hz} trên mỗi tần số. Chúng không phải một phép đo. Đoạn dây \qty{20.0}{m} có khối lượng \qty{24}{g}, nên $\mu = \qty{1.20}{g/m}$. Chai có $m = \qty{1.046}{kg}$, và $L = \qty{0.600}{m}$.
+*Phần một, số đọc mô phỏng.* Các con số dưới đây là số đọc mô phỏng cho một sợi dây giãn ra 0,2 phần trăm dưới tải, với sai số ngẫu nhiên \qty{1}{Hz} trên mỗi tần số. Chúng không phải một phép đo. Đoạn dây \qty{20.0}{m} có khối lượng \qty{24}{g}, nên $\mu = \qty{1.20}{g/m}$. Chai có $m = \qty{1.046}{kg}$, và $L = \qty{0.600}{m}$.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,10 +62,10 @@ Sợi dây ở sáu mode đầu tiên, vẽ từ mô hình cho sợi dây của 
 Lực căng là $F_\mathrm{T} = mg = (\qty{1.046}{kg})(\const{g}) = \qty{10.26}{N}$. Khi đó $\sqrt{F_\mathrm{T}/\mu} = \sqrt{(\qty{10.26}{N})/(\qty{1.20e-3}{kg/m})} = \qty{92.47}{m/s}$. Một cái cân đọc đến \qty{1}{g} cho \qty{24}{g} dây với sai số \qty{0.5}{g}, tức 2,1 phần trăm. Tốc độ tỉ lệ với $\mu^{-1/2}$, nên độ bất định của nó bằng một nửa, 1,0 phần trăm, và $\sqrt{F_\mathrm{T}/\mu} = \qty{92.5(10)}{m/s}$. Phép khớp một đường thẳng với sáu điểm của bảng cho hệ số góc $f_1 = \qty{77.14}{Hz}$ với độ bất định \qty{0.51}{Hz}, và tung độ gốc \qty{-0.3}{Hz} với độ bất định \qty{2.0}{Hz}. Vậy @eq:stw-lab-string cho $v = 2(\qty{0.600}{m})(\qty{77.14}{Hz}) = \qty{92.57}{m/s}$. Độ bất định của nó là 0,66 phần trăm do hệ số góc và 0,33 phần trăm do sai số \qty{2}{mm} trên $L$, tổng cộng 0,74 phần trăm, nên $v = \qty{92.6(7)}{m/s}$. @fig:stw-lab-string-fit cho thấy các điểm và đường thẳng.
 
 ::: figure fig:stw-lab-string-fit {fig=m2-08-lab-string-fit width=0.6}
-Tần số của mỗi mode theo số múi, cho số đo mô phỏng của phần một, không phải một phép đo. Đường thẳng là phép khớp. Hãy nhìn chỗ đường thẳng gặp trục $f_n$.
+Tần số của mỗi mode theo số múi, cho số đọc mô phỏng của phần một, không phải một phép đo. Đường thẳng là phép khớp. Hãy nhìn chỗ đường thẳng gặp trục $f_n$.
 :::
 
-Hai tốc độ khác nhau \qty{0.1}{m/s}, nhỏ hơn nhiều so với cả hai độ bất định. Các múi xác nhận $v = \sqrt{F_\mathrm{T}/\mu}$ đến khoảng một phần trăm, và $f_n = nf_1$ cho sáu mode. Điểm yếu là cái cân. Một sợi dây giãn ra dưới tải thì nhẹ hơn một chút trên mỗi mét so với khi nằm trên cân, nên $v$ ra nhanh hơn $\sqrt{F_\mathrm{T}/\mu}$ từ cái cân vài phần mười phần trăm. Mức đó nhỏ hơn độ bất định ở đây.
+Hai tốc độ khác nhau \qty{0.1}{m/s}, nhỏ hơn nhiều so với cả hai độ bất định. Các múi xác nhận $v = \sqrt{F_\mathrm{T}/\mu}$ với độ chính xác khoảng một phần trăm, và $f_n = nf_1$ cho sáu mode. Điểm yếu là cái cân. Một sợi dây giãn ra dưới tải thì nhẹ hơn một chút trên mỗi mét so với khi nằm trên cân, nên $v$ tìm được lớn hơn $\sqrt{F_\mathrm{T}/\mu}$ từ cái cân vài phần mười phần trăm. Mức đó nhỏ hơn độ bất định ở đây.
 
 *Phần hai, lắp đặt.* @fig:stw-lab-tube-setup cho thấy cách lắp đặt theo đúng tỉ lệ.
 
@@ -95,7 +95,7 @@ Cái ống trong xô, vẽ đúng tỉ lệ, ở chiều dài kêu to thứ hai 
 4. Tra tốc độ âm ở nhiệt độ phòng trong tệp `extract/speed.csv` của bộ dữ liệu `speed-of-sound-air`, và so sánh.
 5. So sánh $\Delta L$ với $0{,}6r$ của @eq:stw-end-correction.
 
-*Phần hai, số đo mô phỏng.* Đây là số đo mô phỏng cho một ống có $r = \qty{13.0}{mm}$, không phải một phép đo. Chúng được tính từ @eq:stw-lab-tube với tốc độ của bộ dữ liệu ở \qty{22}{°C} và độ ẩm 50 phần trăm, \qty{345.24}{m/s}, và với $\Delta L = 0{,}61r$ [@levine1948]. Mỗi chiều dài có sai số ngẫu nhiên \qty{2}{mm}. Phòng ở \qty{22}{°C}, và ống dài \qty{30}{cm}, nên chiều dài kêu to thứ ba chỉ vừa với hai âm cao nhất.
+*Phần hai, số đọc mô phỏng.* Đây là số đọc mô phỏng cho một ống có $r = \qty{13.0}{mm}$, không phải một phép đo. Chúng được tính từ @eq:stw-lab-tube với tốc độ của bộ dữ liệu ở \qty{22}{°C} và độ ẩm 50 phần trăm, \qty{345.24}{m/s}, và với $\Delta L = 0{,}61r$ [@levine1948]. Mỗi chiều dài có sai số ngẫu nhiên \qty{2}{mm}. Phòng ở \qty{22}{°C}, và ống dài \qty{30}{cm}, nên chiều dài kêu to thứ ba chỉ vừa với hai âm cao nhất.
 
 | $f$ (Hz) | $L_1$ (mm) | $L_2$ (mm) | $L_3$ (mm) | $2f(L_2 - L_1)$ (m/s) |
 | --- | --- | --- | --- | --- |
@@ -108,13 +108,13 @@ Cái ống trong xô, vẽ đúng tỉ lệ, ở chiều dài kêu to thứ hai 
 Năm tốc độ từ hai chiều dài đầu tiên phân tán từ \qty{338}{m/s} đến \qty{355}{m/s}. Một sai số \qty{2}{mm} trên mỗi chiều dài trong hai chiều dài gây ra sai số khoảng \qty{3}{mm} trên hiệu của chúng, tức 2 phần trăm của một hiệu \qty{140}{mm}. Trung bình của chúng là \qty{345.4}{m/s}, và độ phân tán cho nó độ bất định \qty{3.8}{m/s}. Phép khớp @eq:stw-lab-tube dùng cả mười hai chiều dài. Nó cho $v = \qty{345.5(20)}{m/s}$ và $\Delta L = \qty{7.9(10)}{mm}$. @fig:stw-lab-tube-fit cho thấy phép khớp và năm tốc độ.
 
 ::: figure fig:stw-lab-tube-fit {fig=m2-08-lab-tube-fit width=1}
-Số đo mô phỏng của phần hai, không phải một phép đo. (a) Các chiều dài kêu to theo $t_j$, với đường thẳng khớp; hình nhỏ cho thấy mỗi điểm nằm cách đường thẳng bao xa. (b) Tốc độ từ hai chiều dài đầu tiên ở mỗi âm, với thanh sai số của nó, và tốc độ từ phép khớp dưới dạng một dải xám. Hãy so sánh bề rộng của dải với các thanh sai số.
+Số đọc mô phỏng của phần hai, không phải một phép đo. (a) Các chiều dài kêu to theo $t_j$, với đường thẳng khớp; hình nhỏ cho thấy mỗi điểm nằm cách đường thẳng bao xa. (b) Tốc độ từ hai chiều dài đầu tiên ở mỗi âm, với thanh sai số của nó, và tốc độ từ phép khớp dưới dạng một dải xám. Hãy so sánh bề rộng của dải với các thanh sai số.
 :::
 
 Bộ dữ liệu, tính từ công thức của Cramer [@cramer1993], cho \qty{344.52}{m/s} trong không khí khô ở \qty{22}{°C}, \qty{345.24}{m/s} ở độ ẩm 50 phần trăm và \qty{345.95}{m/s} ở 100 phần trăm. Phép khớp phù hợp với cả ba, như @fig:stw-lab-sound-speed cho thấy. Toàn bộ khoảng độ ẩm chỉ trải \qty{1.4}{m/s}, nhỏ hơn độ bất định của phép khớp, nên cái ống không phân biệt được không khí khô với không khí ẩm. Nhiệt độ quan trọng hơn. Tốc độ tăng khoảng \qty{0.6}{m/s} cho mỗi độ gần \qty{22}{°C}, nên một nhiệt kế sai \qty{2}{°C} làm phép so sánh lệch khoảng \qty{1.2}{m/s}. Phần hiệu chỉnh đầu ống của phép khớp phù hợp với $0{,}6r = \qty{7.8}{mm}$.
 
 ::: figure fig:stw-lab-sound-speed {fig=m2-08-lab-sound-speed width=0.9}
-Tốc độ âm trong không khí từ bộ dữ liệu `speed-of-sound-air`, tính bằng công thức của Cramer ở áp suất mực nước biển: không khí khô (màu mực), độ ẩm 50 phần trăm (màu xám) và độ ẩm 100 phần trăm (màu nhấn). Điểm với thanh sai số là phép khớp của phần hai ở \qty{22}{°C}, từ số đo mô phỏng. Hãy so sánh thanh sai số với khoảng cách giữa các đường cong.
+Tốc độ âm trong không khí từ bộ dữ liệu `speed-of-sound-air`, tính bằng công thức của Cramer ở áp suất mực nước biển: không khí khô (màu mực), độ ẩm 50 phần trăm (màu xám) và độ ẩm 100 phần trăm (màu nhấn). Điểm với thanh sai số là phép khớp của phần hai ở \qty{22}{°C}, từ số đọc mô phỏng. Hãy so sánh thanh sai số với khoảng cách giữa các đường cong.
 :::
 
 *Ghi chép của bạn.* Lập hai bảng và ba đồ thị. Nếu tung độ gốc của phần một cách xa không, có thể bạn đã bỏ sót mode đầu tiên. Khi đó mỗi $n$ trong bảng của bạn nhỏ hơn một đơn vị, như @exr:stw-lab-loop-count cho thấy. Nếu các múi bị lệch, vòng trên loa đang đẩy sợi dây lên hoặc kéo nó xuống. Hãy chỉnh lại độ cao của nút buộc. Trong phần hai, chiều dài đầu tiên ở mỗi âm khó tìm nhất, vì phần lớn ống nằm dưới nước. Nếu phép khớp của phần hai cho một $\Delta L$ âm hay lớn hơn $r$, hãy kiểm tra điểm không của thang đo ở miệng ống.

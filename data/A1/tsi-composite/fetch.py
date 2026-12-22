@@ -43,7 +43,7 @@ ROB_URL = "https://www.sidc.be/users/stevend/ROB_TSI_composite_latest.txt"
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "tsi-composite")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 START = dt.date(1978, 11, 16)
 ROB_FROM = dt.date(2003, 1, 1)
 # Minima of the 13-month smoothed sunspot number (SILSO, cycles 21-25), year and month.

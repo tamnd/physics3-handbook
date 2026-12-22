@@ -61,7 +61,7 @@ Vậy xung dài có phổ hẹp: biến đổi có bề rộng $1/\sigma$ khi xu
 ## Hàm mũ tắt dần và vạch Lorentz
 
 Nguyên tử bị kích thích tại $t = 0$ phát ra sóng có tần số $\omega_0$ của dịch chuyển. Sóng tắt dần khi nguyên tử trở về trạng thái cơ bản. Viết sóng đó dưới dạng
-$$ f(t) = e^{-\gamma t}\,e^{i\omega_0 t} \quad \text{for } t \ge 0 , \qquad f(t) = 0 \quad \text{for } t < 0 , $$
+$$ f(t) = e^{-\gamma t}\,e^{i\omega_0 t} \quad \text{với } t \ge 0 , \qquad f(t) = 0 \quad \text{với } t < 0 , $$
 với tốc độ tắt dần $\gamma$ của biên độ. Biến đổi của nó là tích phân của một hàm mũ:
 $$ \tilde{f}(\omega) = \int_0^\infty e^{-(\gamma + i(\omega - \omega_0))t}\,\mathrm{d}t = \frac{1}{\gamma + i(\omega - \omega_0)} . $$ {#eq:ftr-decay}
 Năng lượng mà sóng mang ở mỗi tần số biến thiên như
@@ -77,7 +77,7 @@ Biến đổi @eq:ftr-decay chính là đáp ứng của Chương 2, gặp lại
 ## Bề rộng của một vạch và thời gian sống của một trạng thái
 
 Vì sao có vạch phổ sắc nét, có vạch lại rộng? Câu trả lời nằm ở sự phân rã. Năng lượng của sóng biến thiên như $|f|^2 = e^{-2\gamma t}$, nên nó tắt dần với tốc độ $A = 2\gamma$, và trạng thái kích thích sống trung bình $1/A$. Bề rộng toàn phần của vạch theo tần số góc là $2\gamma = A$:
-$$ \Delta\omega_{1/2} = A = \frac{1}{\text{life of the state}} . $$ {#eq:ftr-natural-width}
+$$ \Delta\omega_{1/2} = A = \frac{1}{\text{thời gian sống của trạng thái}} . $$ {#eq:ftr-natural-width}
 Trạng thái sống lâu cho vạch hẹp, còn trạng thái phân rã nhanh cho vạch rộng. Bề rộng này chỉ do sự phân rã quyết định, và được gọi là bề rộng tự nhiên của vạch. Ở đèn khí, vạch rộng hơn vì hai lí do. Nguyên tử chuyển động làm dịch tần số theo hiệu ứng Doppler, còn va chạm cắt ngắn các sóng (@exr:ftr-doppler).
 
 ::: example ex:ftr-sodium (Bề rộng của vạch D của natri)

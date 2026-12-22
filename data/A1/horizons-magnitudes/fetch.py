@@ -38,7 +38,7 @@ def query(name: str, cmd: str, step: str) -> list[tuple[str, float]]:
              "EPHEM_TYPE": "'OBSERVER'", "CENTER": "'500@399'", "START_TIME": "'2027-01-01'",
              "STOP_TIME": "'2028-01-01'", "STEP_SIZE": f"'{step}'", "QUANTITIES": "'9'", "CSV_FORMAT": "'YES'"}
         req = urllib.request.Request(API + "?" + urllib.parse.urlencode(q),
-                                     headers={"User-Agent": "physics3-handbook data"})
+                                     headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     text = json.load(open(path, encoding="utf-8"))["result"]

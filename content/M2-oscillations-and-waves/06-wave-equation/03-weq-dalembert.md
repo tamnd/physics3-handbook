@@ -2,7 +2,7 @@
 title: d'Alembert's solution
 ---
 
-The wave equation has a simple general solution: any shape that moves to the right at $v$, plus any shape that moves to the left at $v$. This section shows that these are all the solutions, and finds the two shapes from the shape and the velocity of the string at one time. The method gives the motion of a [plucked string]{.idx key="string!plucked"} and of a [struck string]{.idx key="string!struck"} with no more than a pencil.
+Pull a long rope up at one point into a small peak, hold it, and let go. You might expect the peak to drop where it is. Instead it splits into two peaks of half the height, which run off to the two sides. The reason is that the wave equation has a simple general solution. It is any shape that moves to the right at $v$, plus any shape that moves to the left at $v$. In this section we show that these are all the solutions. Then we find the two shapes from the shape and the velocity of the string at one time. The method gives the motion of a [plucked string]{.idx key="string!plucked"} and of a [struck string]{.idx key="string!struck"} with no more than a pencil.
 
 ## Shapes that move
 
@@ -21,7 +21,7 @@ So $\partial^2 y/\partial t^2 = v^2\,\partial^2 y/\partial x^2$, for every funct
 $$ y(x, t) = f(x - vt) + g(x + vt) $$ {#eq:weq-general}
 solves @eq:weq-wave for every pair of functions $f$ and $g$. This is **d'Alembert's solution**. He found it in 1747 for the vibrating string [@dalembert1747].
 
-Now the second question of @fig:weq-predict has its answer. The shape $f$ can be wide or narrow; it moves at $v$ in each case. The wide pulse and the narrow pulse move at the same speed. A string remembers neither how quickly nor how hard its end was shaken. Only $F_\mathrm{T}$ and $\mu$ set the speed.
+Now the second question of @fig:weq-predict has its answer. The shape $f$ can be wide or narrow; it moves at $v$ in each case. The wide pulse and the narrow pulse move at the same speed. The speed of a pulse does not tell you how quickly or how hard the end was shaken. Only $F_\mathrm{T}$ and $\mu$ set the speed.
 
 ::: derivation der:weq-general (Every solution has d'Alembert's form)
 Use the new variables $\xi = x - vt$ and $\eta = x + vt$, and write the solution as a function $\psi(\xi, \eta)$. By the chain rule, with $\partial\xi/\partial x = \partial\eta/\partial x = 1$, $\partial\xi/\partial t = -v$ and $\partial\eta/\partial t = v$,

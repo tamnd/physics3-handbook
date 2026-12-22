@@ -1,0 +1,95 @@
+# B1, chapter 4, fig:bdy-heart-pv. The model loop of one beat of the left heart of figs/B1/b1-04-heart-pv.py, which
+# says that this moving figure lets the reader change the pressures and the volumes: the smallest and the largest
+# volume of the heart, the pressure between beats and the peak pressure, and also the heart rate of
+# eq:bdy-cardiac-output. The filling stays at 5 to 10 mmHg, and the ejection keeps the shape of the program, scaled
+# from the low to the peak pressure. The readout gives the stroke volume, the cardiac output, the area of the loop,
+# the power, and Delta p V_s with the mean arterial pressure of sec:bdy-heart-and-breath. At the start values it is
+# the still picture, 50 to 120 mL and 120/80 mmHg, with the axes made larger.
+inputs:
+  - key: esv
+    label:
+      en: "Smallest volume of the heart (mL)"
+      vi: "Thể tích nhỏ nhất của tim (mL)"
+    min: 20
+    max: 70
+    step: 1
+    start: 50
+  - key: edv
+    label:
+      en: "Largest volume of the heart (mL)"
+      vi: "Thể tích lớn nhất của tim (mL)"
+    min: 90
+    max: 160
+    step: 1
+    start: 120
+  - key: pd
+    label:
+      en: "Pressure between beats (mmHg)"
+      vi: "Áp suất giữa các nhịp (mmHg)"
+    min: 50
+    max: 100
+    step: 1
+    start: 80
+  - key: ps
+    label:
+      en: "Peak pressure (mmHg)"
+      vi: "Áp suất đỉnh (mmHg)"
+    min: 100
+    max: 180
+    step: 1
+    start: 120
+  - key: fh
+    label:
+      en: "Heart rate, <var>f</var><sub>H</sub> (per minute)"
+      vi: "Nhịp tim, <var>f</var><sub>H</sub> (lần mỗi phút)"
+    min: 40
+    max: 180
+    step: 1
+    start: 75
+readout:
+  - key: vs
+    label: "<var>V</var><sub>s</sub>"
+    unit: "mL"
+    digits: 0
+  - key: q
+    label: "<var>Q</var> = <var>f</var><sub>H</sub><var>V</var><sub>s</sub>"
+    unit: "L/min"
+    digits: 2
+  - key: w
+    label:
+      en: "<var>W</var>, area of the loop"
+      vi: "<var>W</var>, diện tích của vòng"
+    unit: "J"
+    digits: 2
+  - key: p
+    label: "<var>P</var> = <var>W</var><var>f</var><sub>H</sub>"
+    unit: "W"
+    digits: 2
+  - key: wm
+    label:
+      en: "Δ<var>p</var> <var>V</var><sub>s</sub>, mean pressure"
+      vi: "Δ<var>p</var> <var>V</var><sub>s</sub>, áp suất trung bình"
+    unit: "J"
+    digits: 3
+say:
+  low:
+    en: "The heart pumps about {qr} L of blood a minute, less than the 5.25 L/min of a resting adult."
+    vi: "Tim bơm khoảng {qr} L máu mỗi phút, ít hơn 5,25 L/min của một người lớn khi nghỉ."
+  rest:
+    en: "The heart pumps about {qr} L of blood a minute, near the 5.25 L/min of a resting adult."
+    vi: "Tim bơm khoảng {qr} L máu mỗi phút, gần 5,25 L/min của một người lớn khi nghỉ."
+  hard:
+    en: "The heart pumps about {qr} L of blood a minute, more than at rest. In hard exercise the flow can reach about 19.5 L/min."
+    vi: "Tim bơm khoảng {qr} L máu mỗi phút, nhiều hơn khi nghỉ. Khi gắng sức mạnh, lưu lượng có thể đạt khoảng 19,5 L/min."
+# sec:bdy-heart-and-breath: a resting adult has V_s = 70 mL and 75 beats a minute, so Q = 5.25 L/min; the caption of
+# fig:bdy-heart-pv and the text below it give the area of the loop, 0.95 J (0.9454 here, as in the program), and
+# Delta p V_s = 0.871 J with the mean pressure 93.3 mmHg (ex:bdy-heart-power). The answer of chk:bdy-heart-and-breath,
+# item 2: 60 beats a minute of 80 mL give 4.8 L/min. Hard exercise in the text: Q = 19.5 L/min, here 150 beats a
+# minute of 130 mL.
+checks:
+  - in: {esv: 50, edv: 120, pd: 80, ps: 120, fh: 75}
+    out: {vs: 70, q: 5.25, w: 0.9453555409563932, wm: 0.871039597778, say: rest}
+  - in: {esv: 40, edv: 120, pd: 80, ps: 120, fh: 60}
+    out: {vs: 80, q: 4.8, say: rest}
+  - in: {esv: 30, edv: 160, pd: 80, ps: 120, fh: 150}
+    out: {vs: 130, q: 19.5, qr: 20, say: hard}

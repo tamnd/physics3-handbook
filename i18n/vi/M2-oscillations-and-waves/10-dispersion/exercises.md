@@ -77,7 +77,7 @@ Một cơn bão tạo ra sóng lừng chu kì $\qty{16}{s}$ ở cách bờ biể
 :::
 
 ::: exercise exr:dsp-two-buoys {level=2 kind=computation}
-@fig:dsp-exr-two-buoys vẽ tần số đường gờ của sóng lừng tại hai phao A và B, do cùng một cơn bão, với thời gian tính bằng ngày kể từ 00:00 UTC ngày 1 tháng 3. (a) Tìm độ dốc của mỗi đường theo héc mỗi ngày, và khoảng cách từ cơn bão tới mỗi phao. (b) Kéo dài mỗi đường tới $f = 0$ và tìm thời điểm có bão. Việc hai đường cho cùng một thời điểm cho em biết điều gì? (c) Sóng lừng chu kì $\qty{20}{s}$ tới phao A vào ngày 3,625. Chỉ dùng các khoảng cách ở câu (a) và thời điểm ở câu (b), hãy tìm lúc nó tới phao B. Sau đó kiểm tra lại đáp số trên đường B.
+@fig:dsp-exr-two-buoys vẽ tần số đường gờ của sóng lừng tại hai phao A và B, do cùng một cơn bão, với thời gian tính bằng ngày kể từ 00:00 UTC ngày 1 tháng 3. (a) Tìm độ dốc của mỗi đường theo héc mỗi ngày, và khoảng cách từ cơn bão tới mỗi phao. (b) Kéo dài mỗi đường tới $f = 0$ và tìm thời điểm có bão. Việc hai đường cho cùng một thời điểm cho bạn biết điều gì? (c) Sóng lừng chu kì $\qty{20}{s}$ tới phao A vào ngày 3,625. Chỉ dùng các khoảng cách ở câu (a) và thời điểm ở câu (b), hãy tìm lúc nó tới phao B. Sau đó kiểm tra lại đáp số trên đường B.
 :::
 
 ::: figure fig:dsp-exr-two-buoys {fig=m2-10-exr-two-buoys width=0.85 alt="Tần số của đỉnh phổ sóng lừng theo thời gian tại hai phao A và B, cùng một cơn bão. Tại phao A, tần số leo theo một đường thẳng từ 0,040 héc vào ngày 3,0 đến 0,080 héc vào ngày 5,5. Tại phao B, nó leo theo một đường thoải hơn từ 0,040 héc vào ngày 5,5 đến 0,080 héc vào ngày 10,5."}
@@ -85,11 +85,11 @@ Một cơn bão tạo ra sóng lừng chu kì $\qty{16}{s}$ ở cách bờ biể
 :::
 
 ::: exercise exr:dsp-buoy-data {level=2 kind=data}
-Dùng sóng lừng tại phao 46086 của @ex:dsp-swell-buoy. Trên đường khớp của @fig:dsp-buoy-fit, tần số đường gờ là $\qty{0.0521}{Hz}$ lúc 12:00 UTC ngày 27 tháng 11 năm 2024 và $\qty{0.0656}{Hz}$ lúc 12:00 UTC ngày 29 tháng 11. (a) Từ hai giá trị này, tìm khoảng cách $D$ tới cơn bão. (b) Tìm thời điểm có bão. (c) Đọc tệp `extract/spectra.csv` của bộ dữ liệu `data/M2/ndbc-spectra`. Tìm đường gờ như ở @sec:dsp-swell-buoy rồi khớp nó từ $t = \qty{30}{h}$ đến $t = \qty{108}{h}$, với $t = 0$ lúc 00:00 UTC ngày 26 tháng 11 năm 2024. $D$ thay đổi bao nhiêu, và sự thay đổi đó cho em biết điều gì?
+Dùng sóng lừng tại phao 46086 của @ex:dsp-swell-buoy. Trên đường khớp của @fig:dsp-buoy-fit, tần số đường gờ là $\qty{0.0521}{Hz}$ lúc 12:00 UTC ngày 27 tháng 11 năm 2024 và $\qty{0.0656}{Hz}$ lúc 12:00 UTC ngày 29 tháng 11. (a) Từ hai giá trị này, tìm khoảng cách $D$ tới cơn bão. (b) Tìm thời điểm có bão. (c) Đọc tệp `extract/spectra.csv` của bộ dữ liệu `data/M2/ndbc-spectra`. Tìm đường gờ như ở @sec:dsp-swell-buoy rồi khớp nó từ $t = \qty{30}{h}$ đến $t = \qty{108}{h}$, với $t = 0$ lúc 00:00 UTC ngày 26 tháng 11 năm 2024. $D$ thay đổi bao nhiêu, và sự thay đổi đó cho bạn biết điều gì?
 :::
 
 ::: exercise exr:dsp-wake-photo {level=3 kind=context}
-@fig:dsp-exr-wake-photo vẽ vệt sóng sau một chiếc thuyền nhỏ trên nước sâu, nhìn từ trên xuống, kèm một thước tỉ lệ. (a) Các đỉnh sóng ngang đường đi cách nhau $\qty{8.0}{m}$. Tìm tốc độ của thuyền. (b) Một người bạn đo được góc toàn phần của vệt sóng là $39^\circ$ và muốn tìm tốc độ của thuyền từ góc đó. Hãy giải thích vì sao cách này không dùng được ở nước sâu. (c) Thuyền dài $\qty{5}{m}$. Nó tăng tốc lên $\qty{10}{m/s}$. Tìm khoảng cách mới giữa các đỉnh sóng ngang đường đi, và cho biết kết quả của Rabaud và Moisy [@rabaud2013] khiến em chờ đợi điều gì về góc của các đỉnh sóng sáng nhất.
+@fig:dsp-exr-wake-photo vẽ vệt sóng sau một chiếc thuyền nhỏ trên nước sâu, nhìn từ trên xuống, kèm một thước tỉ lệ. (a) Các đỉnh sóng ngang đường đi cách nhau $\qty{8.0}{m}$. Tìm tốc độ của thuyền. (b) Một người bạn đo được góc toàn phần của vệt sóng là $39^\circ$ và muốn tìm tốc độ của thuyền từ góc đó. Hãy giải thích vì sao cách này không dùng được ở nước sâu. (c) Thuyền dài $\qty{5}{m}$. Nó tăng tốc lên $\qty{10}{m/s}$. Tìm khoảng cách mới giữa các đỉnh sóng ngang đường đi, và cho biết kết quả của Rabaud và Moisy [@rabaud2013] khiến bạn chờ đợi điều gì về góc của các đỉnh sóng sáng nhất.
 :::
 
 ::: figure fig:dsp-exr-wake-photo {fig=m2-10-exr-wake-photo width=0.85 alt="Hình nhìn từ trên xuống các sóng phía sau một chiếc thuyền đi sang phải trên nước sâu. Các đỉnh sóng cong lấp đầy một hình nêm phía sau thuyền. Trên đường đi, các đỉnh sóng ngang đường đi cách nhau 8,0 mét. Một thước tỉ lệ chỉ 10 mét."}

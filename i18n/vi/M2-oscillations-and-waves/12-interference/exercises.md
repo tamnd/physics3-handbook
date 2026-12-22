@@ -11,11 +11,11 @@ Lấy tốc độ âm $v = \qty{343}{m/s}$ và không khí lặng, trừ khi bà
 ## Hai nguồn
 
 ::: exercise exr:itf-ripple-speed {level=1 kind=computation}
-Hai cần rung cách nhau $\qty{4.0}{cm}$ gõ vào mặt nước của một khay gợn sóng cùng pha, với tần số $\qty{10.0}{Hz}$. @fig:itf-exr-ripple cho thấy các gợn sóng nhìn từ trên xuống. Ở xa hai cần rung, các đường nước đứng yên đầu tiên ở mỗi bên hợp với đường giữa một góc $\qty{17}{°}$. (a) Tìm bước sóng của các gợn sóng. (b) Tìm tốc độ của chúng. (c) Ở xa hai cần rung, mỗi bên đường giữa có bao nhiêu đường nước đứng yên, và chúng ở những góc nào?
+Hai cần rung cách nhau $\qty{4.0}{cm}$ gõ vào mặt nước của một khay sóng nước cùng pha, với tần số $\qty{10.0}{Hz}$. @fig:itf-exr-ripple cho thấy các gợn sóng nhìn từ trên xuống. Ở xa hai cần rung, các đường nước đứng yên đầu tiên ở mỗi bên hợp với đường giữa một góc $\qty{17}{°}$. (a) Tìm bước sóng của các gợn sóng. (b) Tìm tốc độ của chúng. (c) Ở xa hai cần rung, mỗi bên đường giữa có bao nhiêu đường nước đứng yên, và chúng ở những góc nào?
 :::
 
 ::: figure fig:itf-exr-ripple {fig=m2-12-exr-ripple width=0.78}
-Các gợn sóng từ hai cần rung tại một thời điểm, nhìn từ trên xuống. Các đường đứt nét đi theo các đường nước đứng yên đầu tiên ở xa hai cần rung.
+Các gợn sóng từ hai cần rung tại một thời điểm, nhìn từ trên xuống. Các đường nét đứt đi theo các đường nước đứng yên đầu tiên ở xa hai cần rung.
 :::
 
 ::: exercise exr:itf-hyperbola-equation {level=2 kind=derivation}
@@ -31,25 +31,25 @@ Hai loa ở hai bên sân khấu và ghế của bạn, nhìn từ trên xuống
 :::
 
 ::: exercise exr:itf-unequal {level=1 kind=computation}
-Hai sóng âm cùng tần số tới một micrô. Biên độ áp suất của chúng tại đó là $\qty{0.30}{Pa}$ và $\qty{0.20}{Pa}$, và độ lệch pha của chúng là $\qty{60}{°}$. (a) Tìm biên độ của tổng. (b) Cường độ tỉ lệ với bình phương biên độ. Tìm cường độ của tổng, tính theo tổng của hai cường độ. (c) Độ lệch pha có thể nhận mọi giá trị. Tìm biên độ lớn nhất và nhỏ nhất của tổng.
+Hai sóng âm cùng tần số tới một micro. Biên độ áp suất của chúng tại đó là $\qty{0.30}{Pa}$ và $\qty{0.20}{Pa}$, và độ lệch pha của chúng là $\qty{60}{°}$. (a) Tìm biên độ của tổng. (b) Cường độ tỉ lệ với bình phương biên độ. Tìm cường độ của tổng, tính theo tổng của hai cường độ. (c) Độ lệch pha có thể nhận mọi giá trị. Tìm biên độ lớn nhất và nhỏ nhất của tổng.
 :::
 
 ::: exercise exr:itf-energy-sphere {level=3 kind=derivation}
-Hai nguồn nhỏ cùng pha, cách nhau $d$, mỗi nguồn phát công suất $P_1$ đều theo mọi hướng khi nguồn kia tắt. Ở xa, @eq:itf-two-intensity cùng với @eq:itf-far-delta cho cường độ theo mỗi hướng. (a) Gọi $u$ là côsin của góc giữa một hướng và đường thẳng $S_1 S_2$. Chứng minh rằng $\sin\theta = u$, và $u$ phân bố đều từ $-1$ tới $1$ trên các hướng trong không gian. (b) Chứng minh rằng tổng công suất ở xa là $2P_1[1 + \sin(kd)/(kd)]$. (c) Tính giá trị trong ngoặc vuông cho hai loa của @ex:itf-two-speakers. (d) Khi $d \ll \lambda$, công suất tiến tới $4P_1$, không phải $2P_1$. Công suất thêm đó đến từ đâu?
+Hai nguồn nhỏ cùng pha, cách nhau $d$, mỗi nguồn phát công suất $P_1$ đều theo mọi hướng khi nguồn kia tắt. Ở xa, @eq:itf-two-intensity cùng với @eq:itf-far-delta cho cường độ theo mỗi hướng. (a) Gọi $u$ là côsin của góc giữa một hướng và đường thẳng $S_1 S_2$. Chứng minh rằng $\sin\theta = u$, và $u$ phân bố đều từ $-1$ tới $1$ trên các hướng trong không gian. (b) Chứng minh rằng tổng công suất ở xa là $2P_1[1 + \sin(kd)/(kd)]$. (c) Tính giá trị trong ngoặc vuông cho hai loa của @ex:itf-two-speakers. (d) Khi $d \ll \lambda$, công suất tiến tới $4P_1$, không phải $2P_1$. Phần công suất tăng thêm đó được lấy từ đâu?
 :::
 
 ## Tính kết hợp
 
 ::: exercise exr:itf-reversed-bass {level=2 kind=context}
-Hai loa của một dàn âm thanh gia đình đặt cách nhau $\qty{2.0}{m}$, và hai dây của một loa bị đấu ngược. Lấy $v = \qty{343}{m/s}$, ngoài trời và cùng biên độ từ mỗi loa. (a) Với một nốt trầm $\qty{50}{Hz}$, tìm $I/I_1$ ở xa tại $\theta = 0$, $\qty{30}{°}$ và $\qty{90}{°}$, và so sánh với cách đấu đúng. (b) Với một nốt $\qty{2.0}{kHz}$, $d$ bằng bao nhiêu bước sóng? Việc đấu ngược làm gì với cường độ trung bình trên một khoảng hướng? (c) Giải thích vì sao người nghe nhận ra việc đấu ngược rõ nhất ở âm trầm.
+Hai loa của một dàn âm thanh gia đình đặt cách nhau $\qty{2.0}{m}$, và hai dây của một loa bị đấu ngược. Lấy $v = \qty{343}{m/s}$, ngoài trời và cùng biên độ từ mỗi loa. (a) Với một nốt trầm $\qty{50}{Hz}$, tìm $I/I_1$ ở xa tại $\theta = 0$, $\qty{30}{°}$ và $\qty{90}{°}$, và so sánh với cách đấu đúng. (b) Với một nốt $\qty{2.0}{kHz}$, $d$ bằng bao nhiêu bước sóng? Việc đấu ngược ảnh hưởng thế nào tới cường độ trung bình trên một khoảng hướng? (c) Giải thích vì sao người nghe nhận ra việc đấu ngược rõ nhất ở âm trầm.
 :::
 
 ::: exercise exr:itf-phone-clocks {level=2 kind=data}
-Hai điện thoại phát cùng một âm thử $\qty{2.000}{kHz}$ từ một tệp âm thanh. Một micrô đặt giữa chúng ghi biên độ của độ thay đổi áp suất trong một phút, @fig:itf-exr-record. Mỗi điện thoại có đồng hồ riêng. (a) Đọc các thời điểm cực tiểu, và tìm hiệu của hai tần số. (b) Tìm độ lệch của hai đồng hồ dưới dạng một tỉ số (tính bằng phần triệu). (c) Tìm biên độ mà mỗi điện thoại tạo ra tại micrô. (d) Giải thích vì sao các cực tiểu nhọn còn các cực đại thì rộng. (e) Trong một bài thực hành, bạn vẽ bản đồ các chỗ âm nhỏ của hai điện thoại, và hình ảnh giao thoa không được dịch quá một phần mười chu kì trong một lần đọc. Một lần đọc được phép kéo dài bao lâu?
+Hai điện thoại phát cùng một âm thử $\qty{2.000}{kHz}$ từ một tệp âm thanh. Một micro đặt giữa chúng ghi biên độ của độ thay đổi áp suất trong một phút, @fig:itf-exr-record. Mỗi điện thoại có đồng hồ riêng. (a) Đọc các thời điểm cực tiểu, và tìm hiệu của hai tần số. (b) Tìm độ lệch của hai đồng hồ dưới dạng một tỉ số (tính bằng phần triệu). (c) Tìm biên độ mà mỗi điện thoại tạo ra tại micro. (d) Giải thích vì sao các cực tiểu nhọn còn các cực đại thì rộng. (e) Trong một bài thực hành, bạn vẽ bản đồ các chỗ âm nhỏ của hai điện thoại, và hình ảnh giao thoa không được dịch quá một phần mười chu kì trong một lần đọc. Một lần đọc được phép kéo dài bao lâu?
 :::
 
 ::: figure fig:itf-exr-record {fig=m2-12-exr-record width=0.85}
-Biên độ mà micrô ghi được trong một phút.
+Biên độ mà micro ghi được trong một phút.
 :::
 
 ::: exercise exr:itf-two-fans {level=1 kind=computation}
@@ -63,7 +63,7 @@ Hai cái quạt gây tiếng ồn trong một căn phòng. Tại một cái bàn
 ## Nhiều nguồn
 
 ::: exercise exr:itf-three-phasors {level=2 kind=derivation}
-Ba nguồn nhỏ nằm trên một đường thẳng phát sóng cùng tần số và cùng biên độ, cùng pha. Ở xa, bước pha từ một nguồn sang nguồn kế tiếp là $\phi$, và riêng một nguồn cho cường độ $I_1$. (a) Cộng ba mũi tên của @fig:itf-exr-three-phasors. Lấy mũi tên ở giữa làm mốc, và chứng minh rằng $I = I_1(1 + 2\cos\phi)^2$. (b) Tìm các điểm không giữa $\phi = 0$ và $\phi = 2\pi$. (c) Tìm cường độ của đỉnh phụ tại $\phi = \pi$, tính theo phần của đỉnh chính. (d) Chứng minh rằng kết quả của bạn khớp với @eq:itf-many-intensity khi $N = 3$.
+Ba nguồn nhỏ nằm trên một đường thẳng phát sóng cùng tần số và cùng biên độ, cùng pha. Ở xa, bước pha từ một nguồn sang nguồn kế tiếp là $\phi$, và riêng một nguồn cho cường độ $I_1$. (a) Cộng ba mũi tên của @fig:itf-exr-three-phasors. Lấy mũi tên ở giữa làm mốc, và chứng minh rằng $I = I_1(1 + 2\cos\phi)^2$. (b) Tìm các cực tiểu giữa $\phi = 0$ và $\phi = 2\pi$. (c) Tìm cường độ của đỉnh phụ tại $\phi = \pi$, tính theo phần của đỉnh chính. (d) Chứng minh rằng kết quả của bạn khớp với @eq:itf-many-intensity khi $N = 3$.
 :::
 
 ::: figure fig:itf-exr-three-phasors {fig=m2-12-exr-three-phasors width=0.5}
@@ -71,7 +71,7 @@ Ba mũi tên của @exr:itf-three-phasors nối đầu với đuôi, mỗi mũi 
 :::
 
 ::: exercise exr:itf-column-speaker {level=1 kind=context}
-Một loa cột nhỏ cho một phòng giảng có sáu loa con trên một đường thẳng đứng, cách nhau $d = \qty{0.15}{m}$, như trên @fig:itf-exr-column. Mọi loa con phát cùng pha. (a) Ở $\qty{1.0}{kHz}$, tìm góc so với phương ngang của điểm không đầu tiên ở xa. (b) Trên tần số nào thì loa cột phát một chùm sóng chính thứ hai? (c) Ở $\qty{4.0}{kHz}$, chùm sóng thứ hai này đi theo hướng nào? Vì sao đó là một lỗi của loa trong phòng giảng?
+Một loa cột nhỏ cho một phòng giảng có sáu loa con trên một đường thẳng đứng, cách nhau $d = \qty{0.15}{m}$, như trên @fig:itf-exr-column. Mọi loa con phát cùng pha. (a) Ở $\qty{1.0}{kHz}$, tìm góc so với phương ngang của cực tiểu đầu tiên ở xa. (b) Trên tần số nào thì loa cột phát một chùm sóng chính thứ hai? (c) Ở $\qty{4.0}{kHz}$, chùm sóng thứ hai này đi theo hướng nào? Vì sao đó là một lỗi của loa trong phòng giảng?
 :::
 
 ::: figure fig:itf-exr-column {fig=m2-12-exr-column width=0.6}
@@ -79,7 +79,7 @@ Loa cột của @exr:itf-column-speaker và một người nghe ở xa, tại g�
 :::
 
 ::: exercise exr:itf-five-g-panel {level=2 kind=computation}
-Một trạm gốc 5G có một tấm phẳng gồm các ăng ten cho $f = \qty{3.5}{GHz}$. Sóng truyền với tốc độ $c = \const{c}$. Một hàng của tấm phải lái chùm sóng tới mọi hướng lệch tới $\qty{60}{°}$ ở mỗi bên đường trung trực, mà không có búp cách tử. (a) Tìm khoảng cách lớn nhất giữa các ăng ten trong hàng. (b) Hàng dùng $d = \qty{4.5}{cm}$. Hàng cần bao nhiêu ăng ten để, khi mọi ăng ten cùng pha, điểm không đầu tiên cạnh chùm sóng cách chùm sóng ít hơn $\qty{7}{°}$?
+Một trạm gốc 5G có một tấm phẳng gồm các ăng ten cho $f = \qty{3.5}{GHz}$. Sóng truyền với tốc độ $c = \const{c}$. Một hàng của tấm phải lái chùm sóng tới mọi hướng lệch tới $\qty{60}{°}$ ở mỗi bên đường trung trực, mà không có búp cách tử. (a) Tìm khoảng cách lớn nhất giữa các ăng ten trong hàng. (b) Hàng dùng $d = \qty{4.5}{cm}$. Hàng cần bao nhiêu ăng ten để, khi mọi ăng ten cùng pha, cực tiểu đầu tiên cạnh chùm sóng cách chùm sóng ít hơn $\qty{7}{°}$?
 :::
 
 ::: exercise exr:itf-phase-vs-delay {level=2 kind=context}
@@ -93,11 +93,11 @@ Một dãy $N$ nguồn cùng pha và cùng biên độ cho cường độ của 
 ## Nhiễu xạ
 
 ::: exercise exr:itf-ripple-gap {level=1 kind=computation}
-Trong một khay gợn sóng, các ngọn sóng thẳng cách nhau $\lambda = \qty{1.5}{cm}$ đi thẳng tới một vách chắn có một khe, như trên @fig:itf-exr-ripple-gap. Một học sinh thử các độ rộng khe $a = \qty{1.0}{cm}$, $\qty{3.0}{cm}$ và $\qty{6.0}{cm}$. (a) Với mỗi độ rộng, tìm góc của các điểm không đầu tiên ở xa sau khe, hoặc nói rằng không có. (b) Với mỗi độ rộng, học sinh phải nhìn cách sau khe bao xa để thấy hình ảnh ở xa? (c) Độ rộng nào cho thấy rõ nhất rằng một khe nhỏ hoạt động như một nguồn mới?
+Trong một khay sóng nước, các đỉnh sóng thẳng cách nhau $\lambda = \qty{1.5}{cm}$ đi thẳng tới một vách chắn có một khe, như trên @fig:itf-exr-ripple-gap. Một học sinh thử các độ rộng khe $a = \qty{1.0}{cm}$, $\qty{3.0}{cm}$ và $\qty{6.0}{cm}$. (a) Với mỗi độ rộng, tìm góc của các cực tiểu đầu tiên ở xa sau khe, hoặc cho biết rằng không có. (b) Với mỗi độ rộng, học sinh phải nhìn cách sau khe bao xa để thấy hình ảnh ở xa? (c) Độ rộng nào cho thấy rõ nhất rằng một khe nhỏ hoạt động như một nguồn mới?
 :::
 
 ::: figure fig:itf-exr-ripple-gap {fig=m2-12-exr-ripple-gap width=0.6}
-Khay gợn sóng của @exr:itf-ripple-gap, nhìn từ trên xuống, với khe vẽ cho $a = \qty{3.0}{cm}$. Sóng làm gì sau vách chắn?
+Khay sóng nước của @exr:itf-ripple-gap, nhìn từ trên xuống, với khe vẽ cho $a = \qty{3.0}{cm}$. Sóng làm gì sau vách chắn?
 :::
 
 ::: exercise exr:itf-foil-slit {level=1 kind=computation}
@@ -119,7 +119,7 @@ Số đọc mô phỏng của @lab:itf-two-speakers cho $v = \qty{340(4)}{m/s}$.
 :::
 
 ::: exercise exr:itf-lab-reversed {level=2 kind=computation}
-Trong @lab:itf-two-speakers, dây của một cái loa bị đấu ngược, nên hai loa ngược pha. Mọi thứ khác như trong phần lắp đặt: $d = \qty{0.50}{m}$, $L = \qty{2.00}{m}$ và $\lambda = \qty{0.1715}{m}$. (a) Những hiệu đường đi nào bây giờ cho chỗ âm nhỏ? (b) Tìm mọi chỗ âm nhỏ trên dây thừng ở phía $S_1$, bằng @eq:itf-hyperbola. (c) Phải thay đổi đồ thị ở bước 3 của phần xử lí số liệu như thế nào?
+Trong @lab:itf-two-speakers, dây của một loa bị đấu ngược, nên hai loa ngược pha. Mọi thứ khác như trong phần lắp đặt: $d = \qty{0.50}{m}$, $L = \qty{2.00}{m}$ và $\lambda = \qty{0.1715}{m}$. (a) Những hiệu đường đi nào bây giờ cho chỗ âm nhỏ? (b) Tìm mọi chỗ âm nhỏ trên dây thừng ở phía $S_1$, bằng @eq:itf-hyperbola. (c) Phải thay đổi đồ thị ở bước 3 của phần xử lí số liệu như thế nào?
 :::
 
 ::: exercise exr:itf-lab-low-tone {level=2 kind=computation}

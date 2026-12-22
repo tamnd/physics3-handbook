@@ -42,7 +42,7 @@ ZONES = [
 def fetch() -> list[float]:
     path = os.path.join(RAW, "sbdb-a-numbered.json")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=600) as r, open(path, "wb") as f:
             f.write(r.read())
     d = json.load(open(path, encoding="utf-8"))

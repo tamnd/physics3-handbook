@@ -16,7 +16,7 @@ For $T = \qty{10}{s}$, $\omega = \qty{0.628}{rad/s}$, $k = \omega^2/g = \qty{0.0
 Deep water. Left: the phase velocity $v_\mathrm{p} = gT/(2\pi)$ and the group velocity $v_\mathrm{g} = gT/(4\pi)$ against the period $T$. Waves of long period are fast, and the energy always moves at half the speed of the crests. Right: the wavelength $\lambda = gT^2/(2\pi)$ grows as the square of the period.
 :::
 
-Water is deep for a wave when the depth is more than about half the wavelength (@sec:dsp-water). A swell of $\qty{20}{s}$ has $\lambda = \qty{625}{m}$, so it is in deep water over the open ocean, which is about $\qty{4}{km}$ deep. It feels the bottom only near the coast.
+Water is deep for a wave when the depth is more than about half the wavelength (@sec:dsp-water). A swell of $\qty{20}{s}$ has $\lambda = \qty{625}{m}$, so it is in deep water over the open ocean, which is about $\qty{4}{km}$ deep. Only near the coast does the bottom begin to change it.
 
 ## A far storm sorts its waves {#sec:dsp-swell-sorting}
 

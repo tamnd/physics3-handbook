@@ -2,7 +2,7 @@
 title: Energy and the quality factor
 ---
 
-The damping rate $\gamma$ says how fast an oscillator loses its energy, in units of one per second. A more useful number compares the loss with the oscillation itself: how many swings does the oscillator make before its energy is gone? This number is the answer to the question of the chapter.
+Take a pendulum and a guitar string with the same damping rate $\gamma$. Both lose their energy in the same time, but in that time the pendulum makes a few swings and the string makes hundreds. The rate does not show this difference, because it counts in seconds. A more useful number counts in swings: how many does the oscillator make before its energy is gone? This number is the answer to the question of the chapter.
 
 ## The energy falls exponentially
 
@@ -13,7 +13,7 @@ Differentiate $E$ with respect to time:
 $$ \frac{\mathrm{d}E}{\mathrm{d}t} = m\dot{x}\ddot{x} + kx\dot{x} = \dot{x}\,(m\ddot{x} + kx) . $$
 By @eq:dmp-equation, $m\ddot{x} + kx = -b\dot{x}$, so
 $$ \frac{\mathrm{d}E}{\mathrm{d}t} = -b\dot{x}^2 \le 0 . $$ {#eq:dmp-energy-rate}
-The energy never grows, and it falls at the rate at which the drag force does work, $Fv = -bv^2$. For weak damping, average over one cycle. The kinetic energy is on average half of $E$, as in Chapter 1, so the mean of $\tfrac12 m\dot{x}^2$ is $E/2$ and the mean of $b\dot{x}^2$ is $(b/m)E = \gamma E$. Then $\mathrm{d}E/\mathrm{d}t \approx -\gamma E$, and
+The energy never grows. It falls at the rate at which the drag force takes it away, for the power of that force is $Fv = -bv^2$. For weak damping, average over one cycle. The kinetic energy is on average half of $E$, as in Chapter 1, so the mean of $\tfrac12 m\dot{x}^2$ is $E/2$ and the mean of $b\dot{x}^2$ is $(b/m)E = \gamma E$. Then $\mathrm{d}E/\mathrm{d}t \approx -\gamma E$, and
 $$ E \approx E_0\,e^{-\gamma t} . $$ {#eq:dmp-energy-decay}
 :::
 
@@ -37,7 +37,7 @@ $$ Q = \frac{\omega_0}{\gamma} = \omega_0\tau . $$ {#eq:dmp-q}
 It has no unit.
 :::
 
-$Q$ is the decay time of the energy measured in radians of the oscillation. Three readings of it are useful.
+$Q$ is the decay time of the energy measured in radians of the oscillation. There are three useful ways to read it.
 
 First, count cycles. In $Q$ periods the time is $t = Q \times 2\pi/\omega_0 = 2\pi/\gamma$, and the amplitude $e^{-\gamma t/2}$ has fallen to $e^{-\pi} = 0.043$. So $Q$ is the number of cycles in which the amplitude falls to about 4 % of its start, @fig:dmp-q-family. At $Q = 2$ that takes two cycles, and at $Q = 100$ the amplitude still has 69 % of its start after 12 cycles.
 
@@ -116,7 +116,7 @@ In vacuum, $\gamma = \omega_0/Q = 2\pi \times \qty{32768}{Hz}/10^4 = \qty{20.6}{
 Quality factors of real oscillators on a logarithmic scale, from a door closer at critical damping to a superconducting cavity.
 :::
 
-The values span ten powers of ten. A car is tuned near $Q = 1$ so that it bounces only once. The mirrors of the [Advanced LIGO]{.idx key="LIGO"} gravitational wave detectors hang on fibres of [fused silica]{.idx}, and each fibre vibrates like a violin string. [Cumming]{.idx key="Cumming, A. V."} and his colleagues measured $Q$ up to $2 \times 10^9$ for these modes [@cumming2020]. At $\qty{500}{Hz}$ such a $Q$ means an energy decay time $\tau = Q/\omega_0 = \qty{6.4e5}{s}$, more than a week. A high $Q$ crowds the thermal motion of each fibre into a narrow band of frequency round its modes, and leaves the other frequencies quieter. Chapter 3 shows why. The [superconducting cavities]{.idx key="superconducting cavity"} built for the [TESLA accelerator]{.idx} hold a microwave field at $\qty{1.3}{GHz}$ with $Q$ of at least $5 \times 10^9$ [@aune2000]. With no power fed in, a field in such a cavity would ring for $\tau = \qty{0.61}{s}$, almost a billion cycles.
+From the first row to the last, $Q$ grows by ten powers of ten. A car is tuned near $Q = 1$ so that it bounces only once. The mirrors of the [Advanced LIGO]{.idx key="LIGO"} gravitational wave detectors hang on fibres of [fused silica]{.idx}, and each fibre vibrates like a violin string. [Cumming]{.idx key="Cumming, A. V."} and his colleagues measured $Q$ up to $2 \times 10^9$ for these modes [@cumming2020]. At $\qty{500}{Hz}$ such a $Q$ means an energy decay time $\tau = Q/\omega_0 = \qty{6.4e5}{s}$, more than a week. A high $Q$ crowds the thermal motion of each fibre into a narrow band of frequency round its modes, and leaves the other frequencies quieter. Chapter 3 shows why. The [superconducting cavities]{.idx key="superconducting cavity"} built for the [TESLA accelerator]{.idx} hold a microwave field at $\qty{1.3}{GHz}$ with $Q$ of at least $5 \times 10^9$ [@aune2000]. With no power fed in, a field in such a cavity would ring for $\tau = \qty{0.61}{s}$, almost a billion cycles.
 
 $Q$ belongs to the whole oscillator, not only to its material. The fork has one $Q$ in its can and another in air, and a string has one $Q$ on a guitar and another on a steel bar.
 

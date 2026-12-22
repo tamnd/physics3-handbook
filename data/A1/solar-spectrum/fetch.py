@@ -34,7 +34,7 @@ WINDOWS = [("Na D", 588.70, 589.90), ("H-alpha", 656.00, 657.20)]
 def load() -> list[float]:
     path = os.path.join(RAW, "solarfluxintwl.asc")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=600) as r, open(path + ".part", "wb") as f:
             f.write(r.read())
         os.replace(path + ".part", path)
