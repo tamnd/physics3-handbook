@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.08pt" height="164.08pt" viewBox="0 0 289.08 164.08">
 <!-- figure f2-08-birge-n from figs/F2/f2-08-birge-n.py, function birge_n; fig:cmb-birge-n -->
-<metadata id="m3-figure">{"name": "f2-08-birge-n", "source": "figs/F2/f2-08-birge-n.py", "function": "birge_n", "labels": ["fig:cmb-birge-n"], "sha256": "f16b5f743dbaea32b1abe853a5bf6188fbcbb3fd0b07c8469979ebc5b43d6399", "alt": "A plot of the Birge ratio R_B, from 0 to 3, against the number of results n from 2 to 20. Above each n a column of 40 grey dots shows the values of R_B: at n = 2 they spread from near 0 to about 2.5, and as n grows the columns shrink toward 1. A solid curve, labelled median, rises from about 0.67 at n = 2 toward 1. A dashed curve, labelled 95th percentile, falls from 1.96 at n = 2 through 1.61 at n = 4 to 1.29 at n = 16, each of these three points marked and labelled with its value."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-birge-n", "source": "figs/F2/f2-08-birge-n.py", "function": "birge_n", "labels": ["fig:cmb-birge-n"], "sha256": "2868d97420da2199b5b3c0aefd2a20d4ee24792f279e76cab04989b8aa62b25d", "alt": "A plot of the Birge ratio R_B, from 0 to 3, against the number of results n from 2 to 20. Above each n a column of 40 grey dots shows the values of R_B: at n = 2 they spread from near 0 to about 2.5, and as n grows the columns shrink toward 1. A solid curve, labelled median, rises from about 0.67 at n = 2 toward 1. A dashed curve, labelled 95th percentile, falls from 1.96 at n = 2 through 1.61 at n = 4 to 1.29 at n = 16, each of these three points marked and labelled with its value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="99.84pt" viewBox="0 0 376.53 99.84">
 <!-- figure f2-08-difference from figs/F2/f2-08-difference.py, function difference; fig:cmb-difference -->
-<metadata id="m3-figure">{"name": "f2-08-difference", "source": "figs/F2/f2-08-difference.py", "function": "difference", "labels": ["fig:cmb-difference"], "sha256": "0abe5e516aedbadb1f4fe0456e5667afd88af56f41eba281619954201358059b", "alt": "Two panels, each with an axis of d in m/s^2 from -0.20 to 0.04 and a dashed vertical line at 0. In each a dot at -0.1180 has a horizontal bar labelled plus or minus 2u(d) that ends short of the dashed line. (a) Treated as independent: notes read u(d) = 0.0348 and zeta = -3.39. (b) With the shared tape: notes read u(d) = 0.0342 and zeta = -3.45. The two bars look almost the same."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-difference", "source": "figs/F2/f2-08-difference.py", "function": "difference", "labels": ["fig:cmb-difference"], "sha256": "f8944d192a9c2c299c8e896c964947096b7272aee32cdb8f876c5d46d8db747c", "alt": "Two panels, each with an axis of d in m/s^2 from -0.20 to 0.04 and a dashed vertical line at 0. In each a dot at -0.1180 has a horizontal bar labelled plus or minus 2u(d) that ends short of the dashed line. (a) Treated as independent: notes read u(d) = 0.0348 and zeta = -3.39. (b) With the shared tape: notes read u(d) = 0.0342 and zeta = -3.45. The two bars look almost the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

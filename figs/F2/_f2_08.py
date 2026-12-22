@@ -159,6 +159,7 @@ W3 = [1 / v ** 2 for v in U3]
 SW3 = sum(W3)
 WM3, UWM3, CHI2_3, RB3 = wmean(X3, U3)
 PM3, UPM3 = plain_mean(X3)
+UPM3P = math.sqrt(sum(v * v for v in U3)) / len(U3)   # u of the plain mean, propagated from the three u (mis:cmb-plain-mean)
 P_CHI2_3 = chi2_sf(CHI2_3, 2)
 SHARE3 = [w / SW3 for w in W3]
 
@@ -424,7 +425,7 @@ _is(U_D_IND, 0.0348, 4); _is(U_D_COV, 0.0342, 4); _is(Z_AB, 0.34, 2); _is(G_B, 9
 _is(G_UR_MIN * 1e5, 1.2, 1); _is(G_RANGE_REL * 1e4, 5.5, 1)
 # sec:cmb-weighted-mean
 _is(A_BEST, 0.238, 3); _is(100 * (1 - A_BEST), 76, 0); _is(U_MIN_AB, 0.00942, 5); _is(U_HALF_AB, 0.0111, 4)
-_is(PM3, 9.8012, 4); _is(UPM3, 0.0113, 4)
+_is(PM3, 9.8012, 4); _is(UPM3P, 0.0138, 4)
 _is(U_A, 0.019300867, 9); _is(W3[0], 2684.3946, 4); _is(W3[1], 8573.3882, 4); _is(W3[2], 816.3265, 4)
 _is(SW3, 12074.1093, 4); _is(WSUM3, 118469.104, 3); _is(WM3, 9.81183, 5); _is(UWM3, 0.009101, 6)
 _is(100 * SHARE3[0], 22.2, 1); _is(100 * SHARE3[1], 71.0, 1); _is(100 * SHARE3[2], 6.8, 1)

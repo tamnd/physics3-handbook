@@ -18,7 +18,7 @@ Vì sao là $n - 1$ mà không phải $n$? Mỗi số hạng sẽ có giá trị
 
 Tỉ số giữa giá trị quan sát và giá trị kì vọng dễ đọc hơn bản thân $\chi^2$. **Tỉ số Birge** là
 $$ R_\mathrm{B} = \sqrt{\frac{\chi^2}{n - 1}} . $$ {#eq:cmb-birge}
-Với các kết quả nhất quán có độ bất định đúng, tỉ số này nằm gần 1. Nó là hệ số cho biết độ tản của các giá trị lớn hơn bao nhiêu lần so với mức mà độ bất định của chúng dự báo. Với hai kết quả độc lập, $\chi^2 = \zeta^2$, nên $R_\mathrm{B} = \lvert \zeta \rvert$, và ta trở lại phép thử của @sec:cmb-two-results.
+Với các kết quả nhất quán có độ bất định đúng, tỉ số này nằm gần 1. Nó là hệ số cho biết độ tản của các giá trị lớn hơn bao nhiêu lần so với mức mà độ bất định của chúng dự báo. Với hai kết quả độc lập, $\chi^2 = \zeta^2$, nên $R_\mathrm{B} = \lvert \zeta \rvert$, và ta trở lại phép kiểm tra của @sec:cmb-two-results.
 
 ::: figure fig:cmb-chi-square {fig=f2-08-chi-square width=1}
 Phân bố khi bình phương và hai giá trị quan sát. (a) Hai bậc tự do, cho ba kết quả. Đường cong giảm dần từ đỉnh tại số không, và giá trị 1,06 của ba giá trị của $g$ nằm trong phần thân của nó. Diện tích phía ngoài giá trị đó, được tô màu, là 0,59. (b) Ba bậc tự do, cho bốn kết quả. Giá trị 17,05 của bốn giá trị của $g$ nằm xa trong phần đuôi, nơi diện tích phía ngoài nó là 0,0007.
@@ -51,24 +51,24 @@ Một $R_\mathrm{B}$ lớn cho biết có điều kiện nào đó không đư�
 - *Đừng bao giờ bỏ một kết quả vì giá trị của nó.* Một kết quả nằm xa các kết quả khác có thể lại là kết quả đúng. Bỏ các giá trị ngoại lai làm phần còn lại trông nhất quán và độ bất định trông nhỏ, dù sự thật thế nào. Chỉ bỏ một kết quả vì một nguyên nhân mà bạn nêu được mà không cần nhìn vào giá trị của nó.
 
 ::: example ex:cmb-far-off (Trung bình có trọng số với một kết quả nằm xa)
-Thêm quả bóng rơi của @ex:cmb-difference, $\qty{9.690463}{m/s^2}$ với độ bất định chuẩn $\qty{0.02895252}{m/s^2}$ (mô phỏng), vào ba giá trị của $g$. Tìm trung bình có trọng số, $u$ của nó, $\chi^2$ và $R_\mathrm{B}$. Trung bình đó có phải là một giá trị tốt của $g$ không?
+Thêm viên bi rơi của @ex:cmb-difference, $\qty{9.690463}{m/s^2}$ với độ bất định chuẩn $\qty{0.02895252}{m/s^2}$ (mô phỏng), vào ba giá trị của $g$. Tìm trung bình có trọng số, $u$ của nó, $\chi^2$ và $R_\mathrm{B}$. Trung bình đó có phải là một giá trị tốt của $g$ không?
 
-*Ước lượng.* Quả bóng nằm thấp hơn các kết quả khác khoảng 0,12 m/s², cỡ bốn lần $u$ của chính nó. Số hạng của nó trong $\chi^2$ sẽ vào khoảng 15, cao hơn nhiều so với giá trị kì vọng 3 của cả bốn.
+*Ước lượng.* Viên bi nằm thấp hơn các kết quả khác khoảng 0,12 m/s², cỡ bốn lần $u$ của chính nó. Số hạng của nó trong $\chi^2$ sẽ vào khoảng 15, cao hơn nhiều so với giá trị kì vọng 3 của cả bốn.
 
 *Giải.* Trọng số mới là $1/0{,}02895252^2 = 1192{,}9638$ theo $\mathrm{s^4/m^2}$, nên $W = 12074{,}1093 + 1192{,}9638 = 13267{,}0731$. Tổng có trọng số tăng lên $118469{,}104 + 1192{,}9638 \times 9{,}690463 = 130029{,}48$, theo $\mathrm{s^2/m}$. Vậy
 $$ \bar{g}_\mathrm{w} = \frac{130029.48}{13267.0731}\ \mathrm{m/s^2} = \qty{9.80092}{m/s^2} , \qquad u(\bar{g}_\mathrm{w}) = \frac{1}{\sqrt{13267.0731}}\ \mathrm{m/s^2} = \qty{0.008682}{m/s^2} . $$
-Các độ lệch theo đơn vị $u$ là 0,393, 1,397, $-0{,}626$ và $-3{,}815$, lần lượt cho con lắc điện thoại, con lắc của bạn cùng lớp, điện thoại nằm yên và quả bóng. Tổng bình phương của chúng là $\chi^2 = 17{,}05$ với 3 bậc tự do, nên $R_\mathrm{B} = \sqrt{17{,}05/3} = 2{,}38$.
+Các độ lệch theo đơn vị $u$ là 0,393, 1,397, $-0{,}626$ và $-3{,}815$, lần lượt cho con lắc điện thoại, con lắc của bạn cùng lớp, điện thoại nằm yên và viên bi. Tổng bình phương của chúng là $\chi^2 = 17{,}05$ với 3 bậc tự do, nên $R_\mathrm{B} = \sqrt{17{,}05/3} = 2{,}38$.
 
-*Kiểm tra.* Với bốn kết quả nhất quán, $R_\mathrm{B}$ nằm dưới 1,61 trong 95 phần trăm số tập. Một $\chi^2$ bằng 17,05 trở lên xuất hiện với xác suất 0,0007 (@fig:cmb-chi-square, hình b). Quả bóng đóng góp 14,55 trong 17,05.
+*Kiểm tra.* Với bốn kết quả nhất quán, $R_\mathrm{B}$ nằm dưới 1,61 trong 95 phần trăm số tập. Một $\chi^2$ bằng 17,05 trở lên xuất hiện với xác suất 0,0007 (@fig:cmb-chi-square, hình b). Viên bi đóng góp 14,55 trong 17,05.
 
-*Ý nghĩa.* Ở đây một điều kiện của trung bình có trọng số không được thỏa mãn: bốn kết quả không tương thích. Vì vậy 9,8009 m/s² với độ bất định chuẩn $\qty{0.0087}{m/s^2}$ không phải là một giá trị của $g$ được biết tới 0,0087 m/s². Quả bóng đã kéo trung bình xuống 0,0109 m/s², bằng 1,2 lần $u$ của ba kết quả kia. Mở rộng mọi $u$ theo hệ số 2,38 cho $u(\bar{g}_\mathrm{w}) = \qty{0.0207}{m/s^2}$ (@fig:cmb-expanded). Cách đó trung thực về độ tản, nhưng trung bình vẫn mang sai số của quả bóng. Bước tốt hơn là quy tắc thứ nhất: tìm nguyên nhân. @sec:cmb-free-fall-lab tìm ra nó, và @exr:cmb-lab-result hiệu chính quả bóng, để kết quả này được đưa vào trung bình.
+*Ý nghĩa.* Ở đây một điều kiện của trung bình có trọng số không được thỏa mãn: bốn kết quả không tương thích. Vì vậy 9,8009 m/s² với độ bất định chuẩn $\qty{0.0087}{m/s^2}$ không phải là một giá trị của $g$ được biết tới 0,0087 m/s². Viên bi đã kéo trung bình xuống 0,0109 m/s², bằng 1,2 lần $u$ của ba kết quả kia. Mở rộng mọi $u$ theo hệ số 2,38 cho $u(\bar{g}_\mathrm{w}) = \qty{0.0207}{m/s^2}$ (@fig:cmb-expanded). Cách đó trung thực về độ tản, nhưng trung bình vẫn mang sai số của viên bi. Bước tốt hơn là quy tắc thứ nhất: tìm nguyên nhân. @sec:cmb-free-fall-lab tìm ra nó, và @exr:cmb-lab-result hiệu chính viên bi, để kết quả này được đưa vào trung bình.
 :::
 
 ::: figure fig:cmb-expanded {fig=f2-08-expanded width=1}
-Bốn giá trị của $g$ tính bằng m/s², mỗi giá trị có một thanh dài bằng một độ bất định chuẩn. Con lắc điện thoại, con lắc của bạn cùng lớp và điện thoại nằm yên nằm gần 9,81, còn quả bóng rơi nằm tại 9,6905. Trừ giá trị đầu tiên, tất cả đều là mô phỏng. (a) Như đã công bố: trung bình có trọng số của cả bốn, 9,8009, với dải $\pm 0{,}0087$, và trung bình có trọng số của ba giá trị đầu, 9,8118, là đường nét đứt. (b) Mọi thanh được mở rộng theo tỉ số Birge 2,38: trung bình vẫn ở 9,8009, và dải của nó rộng ra thành $\pm 0{,}0207$.
+Bốn giá trị của $g$ tính bằng m/s², mỗi giá trị có một thanh dài bằng một độ bất định chuẩn. Con lắc điện thoại, con lắc của bạn cùng lớp và điện thoại nằm yên nằm gần 9,81, còn viên bi rơi nằm tại 9,6905. Trừ giá trị đầu tiên, tất cả đều là mô phỏng. (a) Như đã công bố: trung bình có trọng số của cả bốn, 9,8009, với dải $\pm 0{,}0087$, và trung bình có trọng số của ba giá trị đầu, 9,8118, là đường nét đứt. (b) Mọi thanh được mở rộng theo tỉ số Birge 2,38: trung bình vẫn ở 9,8009, và dải của nó rộng ra thành $\pm 0{,}0207$.
 :::
 
-Bỏ quả bóng vì nó nằm xa các kết quả khác thì ở đây sẽ cho đáp án đúng, nhưng với lí do sai. Trong @sec:cmb-big-g, kết quả nằm xa nhất không được biết là sai, và cùng thói quen đó sẽ quyết định giá trị của một hằng số bằng biểu quyết.
+Bỏ viên bi vì nó nằm xa các kết quả khác thì ở đây sẽ cho đáp án đúng, nhưng với lí do sai. Trong @sec:cmb-big-g, kết quả nằm xa nhất không được biết là sai, và cùng thói quen đó sẽ quyết định giá trị của một hằng số bằng biểu quyết.
 
 ::: check chk:cmb-consistency
 1. Năm kết quả cho $\chi^2 = 12$. Tìm $R_\mathrm{B}$.

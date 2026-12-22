@@ -5,7 +5,7 @@ title: Misconceptions
 Combining results looks like arithmetic, and the arithmetic is short, so the mistakes come from the conditions. Here are six wrong ideas that turn up in lab reports and in the news, each with the evidence that settles it. Together they answer the Predict.
 
 ::: misconception mis:cmb-plain-mean (The plain mean is the fair way to combine results)
-The plain mean gives a poor result as much say as a good one, and that is not fair to the good one. With the weights $1/u^2$ of @sec:cmb-weighted-mean, a result with half the uncertainty counts four times. This answers the first question of the Predict. The pendulum, 9.81 m/s² with $u = 0.02$, and the phone at rest, 9.78 m/s² with $u = 0.04$, combine to 9.804 m/s², near the pendulum (@exr:cmb-predict-check). For the three values of $g$ the plain mean has $u = \qty{0.0113}{m/s^2}$, worse than the classmate's pendulum by itself, and the weighted mean has 0.0091 m/s².
+The plain mean gives a poor result as much say as a good one, and that is not fair to the good one. With the weights $1/u^2$ of @sec:cmb-weighted-mean, a result with half the uncertainty counts four times. This answers the first question of the Predict. The pendulum, 9.81 m/s² with $u = 0.02$, and the phone at rest, 9.78 m/s² with $u = 0.04$, combine to 9.804 m/s², near the pendulum (@exr:cmb-predict-check). For the three values of $g$ the plain mean has $u = \qty{0.0138}{m/s^2}$, worse than the classmate's pendulum by itself, and the weighted mean has 0.0091 m/s².
 :::
 
 ::: misconception mis:cmb-large-u-useless (A result with a large uncertainty adds nothing)

@@ -49,4 +49,4 @@ def exr_lab(c):
     for t, name in ((LAND, r"\text{ball lands}"), (STOP, r"\text{clock stops}")):
         c.point((V(t), Y2), color="ink")
         c.label((V(t), Y2), f"{t:.1f}", pos="below", gap=3)
-        c.label((V(t), Y2), name, pos="above", gap=16)
+        c.label((V(t), Y2), name, pos="below", gap=15)     # below the number, clear of the dashed zoom lines

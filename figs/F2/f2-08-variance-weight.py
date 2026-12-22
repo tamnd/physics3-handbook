@@ -32,7 +32,7 @@ def variance_weight(c):
     f.point(0, U_B, color="ink", r=1.6)
     c.label(f(0, U_B), r"\text{classmate}", pos="above right", gap=7)
     f.point(1, U_A, color="ink", r=1.6)
-    c.label(f(1, U_A), r"\text{phone}", pos="left", gap=4)
+    c.label(f(1, U_A), r"\text{phone}", pos="right", gap=4)
     f.point(A_BEST, U_MIN_AB, color="accent", r=2.2)
     c.label(f(A_BEST, U_MIN_AB), rf"a = {A_BEST:.3f},\ u = {U_MIN_AB:.5f}", pos="below", gap=5)
     f.point(0.5, U_HALF_AB, color="ink", hollow=True, r=2.2)

@@ -76,7 +76,7 @@ say:
     vi: "Tính từ công thức. |ζ| = |d|/u(d) không lớn hơn 2: hai kết quả tương thích."
   conflict:
     en: "Computed from a formula. |ζ| = |d|/u(d) is more than 2: the two results are not compatible, a signal to look for a cause. A positive r makes u(d) smaller and the test stricter."
-    vi: "Tính từ công thức. |ζ| = |d|/u(d) lớn hơn 2: hai kết quả không tương thích, một tín hiệu để đi tìm nguyên nhân. Một r dương làm u(d) nhỏ hơn và phép thử chặt hơn."
+    vi: "Tính từ công thức. |ζ| = |d|/u(d) lớn hơn 2: hai kết quả không tương thích, một tín hiệu để đi tìm nguyên nhân. Một r dương làm u(d) nhỏ hơn và phép kiểm tra chặt hơn."
 checks:
   # the start: panels (a) and (b) of the still picture, u(d) = 0.0348 and 0.0342, zeta = -3.39 and -3.45
   - in: {}

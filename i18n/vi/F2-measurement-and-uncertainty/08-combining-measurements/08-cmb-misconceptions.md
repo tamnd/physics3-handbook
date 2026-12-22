@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/08-combining-measurements/08-cmb-misconceptions.md
-source_hash: "aabe9701"
+source_hash: "e9edb06c"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Gộp các kết quả trông như phép tính số học, và phép tính thì ngắn, nên các sai lầm đến từ các điều kiện. Dưới đây là sáu ý sai hay gặp trong báo cáo thực hành và trên báo chí, mỗi ý kèm bằng chứng bác bỏ nó. Gộp lại, chúng trả lời phần Dự đoán.
 
 ::: misconception mis:cmb-plain-mean (Trung bình cộng là cách gộp kết quả công bằng)
-Trung bình cộng cho một kết quả kém tiếng nói ngang với một kết quả tốt, và như thế không công bằng với kết quả tốt. Với các trọng số $1/u^2$ của @sec:cmb-weighted-mean, kết quả có độ bất định bằng một nửa được tính gấp bốn. Đây là lời giải cho câu hỏi thứ nhất của phần Dự đoán. Con lắc, 9,81 m/s² với $u = 0{,}02$, và điện thoại nằm yên, 9,78 m/s² với $u = 0{,}04$, gộp lại thành 9,804 m/s², gần con lắc (@exr:cmb-predict-check). Với ba giá trị của $g$, trung bình cộng có $u = \qty{0.0113}{m/s^2}$, kém hơn riêng con lắc của bạn cùng lớp, còn trung bình có trọng số có 0,0091 m/s².
+Trung bình cộng cho một kết quả kém tiếng nói ngang với một kết quả tốt, và như thế không công bằng với kết quả tốt. Với các trọng số $1/u^2$ của @sec:cmb-weighted-mean, kết quả có độ bất định bằng một nửa được tính gấp bốn. Đây là lời giải cho câu hỏi thứ nhất của phần Dự đoán. Con lắc, 9,81 m/s² với $u = 0{,}02$, và điện thoại nằm yên, 9,78 m/s² với $u = 0{,}04$, gộp lại thành 9,804 m/s², gần con lắc (@exr:cmb-predict-check). Với ba giá trị của $g$, trung bình cộng có $u = \qty{0.0138}{m/s^2}$, kém hơn riêng con lắc của bạn cùng lớp, còn trung bình có trọng số có 0,0091 m/s².
 :::
 
 ::: misconception mis:cmb-large-u-useless (Một kết quả có độ bất định lớn không đóng góp gì)

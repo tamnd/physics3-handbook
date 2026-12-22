@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.93pt" height="164.31pt" viewBox="0 0 265.93 164.31">
 <!-- figure f2-08-exr-resistors from figs/F2/f2-08-exr-resistors.py, function exr_resistors; fig:cmb-exr-resistors -->
-<metadata id="m3-figure">{"name": "f2-08-exr-resistors", "source": "figs/F2/f2-08-exr-resistors.py", "function": "exr_resistors", "labels": ["fig:cmb-exr-resistors"], "sha256": "90df11166f955a8c6f22b749b6ee49dd70dfb09d21a322459bae5a65f3c8fb62", "alt": "A plot of R in Ω, from 99.7 to 100.4, against the student, from 1 to 5. Five dots with vertical error bars. The first, second, third and fifth lie between 99.79 and 99.90; the fourth, labelled 100.31, lies well above them, and its bar does not reach theirs."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-exr-resistors", "source": "figs/F2/f2-08-exr-resistors.py", "function": "exr_resistors", "labels": ["fig:cmb-exr-resistors"], "sha256": "a449e08a5fffafcccf34ce3b23ecbbab78fd505d453c7bbf2ab6dbb38718aa48", "alt": "A plot of R in Ω, from 99.7 to 100.4, against the student, from 1 to 5. Five dots with vertical error bars. The first, second, third and fifth lie between 99.79 and 99.90; the fourth, labelled 100.31, lies well above them, and its bar does not reach theirs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

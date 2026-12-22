@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="109.49pt" viewBox="0 0 302.16 109.49">
 <!-- figure f2-08-exr-scales from figs/F2/f2-08-exr-scales.py, function exr_scales; fig:cmb-exr-scales -->
-<metadata id="m3-figure">{"name": "f2-08-exr-scales", "source": "figs/F2/f2-08-exr-scales.py", "function": "exr_scales", "labels": ["fig:cmb-exr-scales"], "sha256": "5e5b5e83f7747e5001a87484d4de33e0feecf84c9b2a7c9d594435517c098c84", "sidecar": "14b3a670f887c33a2af9270bcdffb7fce48315f158acbd49605ec3b94f8034bc", "alt": "Two kitchen scales side by side, labelled 1 and 2 below. Each is a low box with a display window in its front and a flat pan on top, and on each pan sits the same parcel, a box tied with a cross of string. The display of the first reads 1.254 kg and that of the second 1.262 kg."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-exr-scales", "source": "figs/F2/f2-08-exr-scales.py", "function": "exr_scales", "labels": ["fig:cmb-exr-scales"], "sha256": "77781271ecdc9d6a2aa4422d9db2e4b0349c73239b2dea780e2054a40762ebf1", "sidecar": "14b3a670f887c33a2af9270bcdffb7fce48315f158acbd49605ec3b94f8034bc", "alt": "Two kitchen scales side by side, labelled 1 and 2 below. Each is a low box with a display window in its front and a flat pan on top, and on each pan sits the same parcel, a box tied with a cross of string. The display of the first reads 1.254 kg and that of the second 1.262 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

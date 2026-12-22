@@ -170,13 +170,13 @@ say:
     vi: "Không có giá trị nào được bật. Hãy bật ít nhất hai giá trị để thấy trung bình có trọng số và tỉ số Birge của chúng."
   one:
     en: "One value is on: the mean is that value, and with no second value there is no scatter to test."
-    vi: "Chỉ một giá trị được bật: trung bình là chính giá trị đó, và khi không có giá trị thứ hai thì không có độ phân tán nào để kiểm tra."
+    vi: "Chỉ một giá trị được bật: trung bình là chính giá trị đó, và khi không có giá trị thứ hai thì không có độ tản nào để kiểm tra."
   consistent:
     en: "Computed from a formula. R_B = {rb} is below {rb95}: the values that are on scatter as their uncertainties allow."
-    vi: "Tính từ công thức. R_B = {rb} nhỏ hơn {rb95}: các giá trị được bật phân tán trong mức mà độ bất định của chúng cho phép."
+    vi: "Tính từ công thức. R_B = {rb} nhỏ hơn {rb95}: các giá trị được bật tản trong mức mà độ bất định của chúng cho phép."
   scatter:
     en: "Computed from a formula. R_B = {rb} is above {rb95}, which 95 percent of consistent sets stay below: the values scatter more than their uncertainties allow, and chance does not explain it."
-    vi: "Tính từ công thức. R_B = {rb} lớn hơn {rb95}, mức mà 95 phần trăm các bộ nhất quán không vượt quá: các giá trị phân tán nhiều hơn mức độ bất định của chúng cho phép, và sự ngẫu nhiên không giải thích được điều đó."
+    vi: "Tính từ công thức. R_B = {rb} lớn hơn {rb95}, mức mà 95 phần trăm các bộ nhất quán không vượt quá: các giá trị tản nhiều hơn mức độ bất định của chúng cho phép, và sự ngẫu nhiên không giải thích được điều đó."
 checks:
   # the start, all sixteen on (G_M, G_UM, G_CHI2, G_RB and RB95[16] of figs/F2/_f2_08.py)
   - in: {}

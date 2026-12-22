@@ -18,7 +18,7 @@ The sixteen values of $G$ from `codata-g`, in units of $10^{-11}\ \mathrm{m^3\,k
 
 ## What CODATA did
 
-Each team has searched its own experiment and found no cause of the spread, so each budget still stands. CODATA therefore followed the second and third rules of @sec:cmb-consistency: it kept all sixteen values and expanded their uncertainties. It multiplied every $u$ by 3.9. That is close to the smallest factor that brings every residual to 2 or less: $7.748/2 = 3.87$ for BIPM-14. The covariances grow by $3.9^2$, so the mean does not move, and its uncertainty grows 3.9 times, to 0.000148. After the expansion, $\chi^2 = 12.9$, $R_\mathrm{B} = 0.93$, and the chance of so large a $\chi^2$ is 0.61. The recommended value of CODATA 2022 is
+Each laboratory has searched its own experiments and found no cause of the spread, so each budget still stands. CODATA therefore followed the second and third rules of @sec:cmb-consistency: it kept all sixteen values and expanded their uncertainties. It multiplied every $u$ by 3.9. That is close to the smallest factor that brings every residual to 2 or less: $7.748/2 = 3.87$ for BIPM-14. The covariances grow by $3.9^2$, so the mean does not move, and its uncertainty grows 3.9 times, to 0.000148. After the expansion, $\chi^2 = 12.9$, $R_\mathrm{B} = 0.93$, and the chance of so large a $\chi^2$ is 0.61. The recommended value of CODATA 2022 is
 $$ G = 6.674\,30(15) \times 10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}} , $$
 with the relative standard uncertainty $2.2 \times 10^{-5}$ [@mohr2025].
 

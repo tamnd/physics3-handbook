@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.34pt" height="132.92pt" viewBox="0 0 356.34 132.92">
 <!-- figure f2-08-three-means from figs/F2/f2-08-three-means.py, function three_means; fig:cmb-three-means -->
-<metadata id="m3-figure">{"name": "f2-08-three-means", "source": "figs/F2/f2-08-three-means.py", "function": "three_means", "labels": ["fig:cmb-three-means"], "sha256": "8d9239c8acfed20f73c848d61900726c223eb5e305e2c512ca963c02eda37847", "sidecar": "cc31ce0612053f5b060f4ccaa3fdd79d990aaab1f3ef78c7572c499804fb7eb6", "alt": "An axis of g in m/s^2 from 9.735 to 9.855 and three rows, each with a dot and a horizontal error bar: phone pendulum, 9.8085; classmate, simulated, 9.8160; and phone at rest, simulated, 9.7790, whose bar is the longest. A shaded vertical band from 9.8027 to 9.8209 is labelled weighted mean, and a dashed vertical line at 9.8012 is labelled plain mean."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-three-means", "source": "figs/F2/f2-08-three-means.py", "function": "three_means", "labels": ["fig:cmb-three-means"], "sha256": "6de2aadd60d2fc54819040c5708bed891ca53b4eb201c8e280c1f1261c78416c", "sidecar": "cc31ce0612053f5b060f4ccaa3fdd79d990aaab1f3ef78c7572c499804fb7eb6", "alt": "An axis of g in m/s^2 from 9.735 to 9.855 and three rows, each with a dot and a horizontal error bar: phone pendulum, 9.8085; classmate, simulated, 9.8160; and phone at rest, simulated, 9.7790, whose bar is the longest. A shaded vertical band from 9.8027 to 9.8209 is labelled weighted mean, and a dashed vertical line at 9.8012 is labelled plain mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

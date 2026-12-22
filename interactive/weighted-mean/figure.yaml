@@ -88,7 +88,7 @@ readout:
 say:
   agree:
     en: "Computed from a formula. The values scatter about the weighted mean by about their own uncertainties, so its u stands."
-    vi: "Tính từ công thức. Các giá trị phân tán quanh trung bình có trọng số khoảng bằng độ bất định của chính chúng, nên u của trung bình đứng vững."
+    vi: "Tính từ công thức. Các giá trị tản quanh trung bình có trọng số khoảng bằng độ bất định của chính chúng, nên u của trung bình đứng vững."
   disagree:
     en: "Computed from a formula. A chi-square this large turns up by chance in fewer than 1 set in 20: the values are not compatible, and the u of the weighted mean promises too much. Look for a cause first."
     vi: "Tính từ công thức. Một chi bình phương lớn như thế này xuất hiện ngẫu nhiên ở ít hơn 1 bộ trong 20: các giá trị không tương thích, và u của trung bình có trọng số hứa quá nhiều. Trước hết hãy tìm nguyên nhân."

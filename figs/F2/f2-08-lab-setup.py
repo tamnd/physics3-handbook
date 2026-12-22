@@ -50,7 +50,7 @@ def scene(c, ball=True):
 
 def drop(c):
     scene(c)
-    c.label((RX0 + 0.08, TOP + RT), r"\text{ruler}", pos="above", gap=3)
+    c.label((RX0 + 0.02, TOP + RT), r"\text{ruler}", pos="above", gap=3)
     c.label((XB, FF_H + 2 * R), r"\text{ball}", pos="above", gap=3)
     c.arrow((RX1 + 0.17, TOP + RT / 2), (RX1 + 0.02, TOP + RT / 2), color="accent", width=style.VECTOR)
     c.label((RX1 + 0.17, TOP + RT / 2), r"\text{flick}", pos="right", gap=3, color="accent")
@@ -73,8 +73,9 @@ def listen(c):
     for r in (0.09, 0.13):                           # the landing on the floor
         c.arc((XB, 0.0), r, 30, 150, color="accent", width=style.CTRL)
     c.arrow((XB - 0.06, 0.16), (mic[0] + 0.03, mic[1] - 0.05), color="accent", width=style.VECTOR, dash="dashed")
-    mid = ((XB - 0.06 + mic[0]) / 2, (0.16 + mic[1]) / 2)
-    c.label(mid, r"\text{about } 1\ \mathrm{m}", pos="left", gap=4)
+    y = 0.30                                         # the label sits right of the arrow, clear of the legs
+    xa = XB - 0.06 + (mic[0] - XB + 0.06) * (y - 0.16) / (mic[1] - 0.05 - 0.16)
+    c.label((xa, y), r"\text{about } 1\ \mathrm{m}", pos="right", gap=6)
     assert math.dist((XB, 0.0), mic) < 1.15
 
 
@@ -86,7 +87,7 @@ def tape(c):
         y = 0.1 * k
         c.segment((x0, y), (x0 + (0.02 if k % 5 == 0 else 0.012), y), color="ink", width=style.CONSTR)
     c.segment((XB, FF_H), (x0 + w, FF_H), color="muted", width=style.CTRL, dash="dotted")
-    c.label((x0, 0.55), r"\text{tape}", pos="left", gap=3)
+    c.label((x0 + w / 2, top), r"\text{tape}", pos="above", gap=3)   # above the tape, clear of the legs
     ph.dimension(c, (x0 + w, 0), (x0 + w, FF_H), "H", offset=-0.14, color="ink")
 
 

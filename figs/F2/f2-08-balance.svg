@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.23pt" height="141.83pt" viewBox="0 0 333.23 141.83">
 <!-- figure f2-08-balance from figs/F2/f2-08-balance.py, function balance; fig:cmb-balance -->
-<metadata id="m3-figure">{"name": "f2-08-balance", "source": "figs/F2/f2-08-balance.py", "function": "balance", "labels": ["fig:cmb-balance"], "sha256": "8875880893566dc796fc6d422118783e448ee8da2215b15e30f57055e9ffa31f", "alt": "A balance. A thin horizontal rod with ticks every 0.01 m/s^2; a scale below gives the numbers 9.76 to 9.83. Three square blocks sit on the rod: a small one at 9.7790 labelled phone at rest, 6.8 percent; a middle one at 9.8085 labelled phone pendulum, 22.2 percent; and the largest at 9.8160 labelled classmate, 71.0 percent. A filled triangle under the rod at 9.8118 is labelled weighted mean, and a hollow triangle at 9.8012 is labelled plain mean."}</metadata>
+<metadata id="m3-figure">{"name": "f2-08-balance", "source": "figs/F2/f2-08-balance.py", "function": "balance", "labels": ["fig:cmb-balance"], "sha256": "e7fd5b127cc257914c8260a5aa2309a964872955a24dddca5529c775299075a9", "alt": "A balance. A thin horizontal rod with ticks every 0.01 m/s^2; a scale below gives the numbers 9.76 to 9.83. Three square blocks sit on the rod: a small one at 9.7790 labelled phone at rest, 6.8 percent; a middle one at 9.8085 labelled phone pendulum, 22.2 percent; and the largest at 9.8160 labelled classmate, 71.0 percent. A filled triangle under the rod at 9.8118 is labelled weighted mean, and a hollow triangle at 9.8012 is labelled plain mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

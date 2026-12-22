@@ -47,4 +47,5 @@ def exr_tree(c):
         c.angle((x, YE), (XT, YE), (XT, YT), None, r=r)
     for x, d, off in zip(XS, D, (-0.18, -0.42, -0.66), strict=True):
         ph.dimension(c, (x, 0), (XT, 0), rf"{d:.0f}\,\mathrm{{m}}", offset=off)
-    ph.dimension(c, (XS[-1], 0), (XS[-1], YE), r"h_\mathrm{e}", offset=0.2)
+    ph.dimension(c, (XS[-1], 0), (XS[-1], YE), None, offset=0.2)
+    c.label((XS[-1] - 0.2, YE), r"h_\mathrm{e}", pos="above", gap=3)   # above the arrow, clear of the ground

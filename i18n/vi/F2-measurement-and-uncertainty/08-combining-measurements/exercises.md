@@ -35,7 +35,7 @@ Bể nước của @exr:cmb-thermometers, có que khuấy và ba nhiệt kế c�
 ## Sự nhất quán
 
 ::: exercise exr:cmb-birge-two {level=2 kind=derivation}
-Hai kết quả độc lập $x_1$ và $x_2$ có các độ bất định chuẩn $u_1$ và $u_2$. (a) Chứng minh rằng $\chi^2$ của chúng quanh trung bình có trọng số bằng $(x_2 - x_1)^2/(u_1^2 + u_2^2)$. (b) Kết luận rằng $R_\mathrm{B} = \lvert \zeta \rvert$. (c) Kiểm tra (b) với con lắc và quả bóng rơi của bài thí nghiệm, coi là độc lập: $\zeta = -3{,}39$ và $R_\mathrm{B} = 3{,}39$.
+Hai kết quả độc lập $x_1$ và $x_2$ có các độ bất định chuẩn $u_1$ và $u_2$. (a) Chứng minh rằng $\chi^2$ của chúng quanh trung bình có trọng số bằng $(x_2 - x_1)^2/(u_1^2 + u_2^2)$. (b) Kết luận rằng $R_\mathrm{B} = \lvert \zeta \rvert$. (c) Kiểm tra (b) với con lắc và viên bi rơi của bài thực hành, coi là độc lập: $\zeta = -3{,}39$ và $R_\mathrm{B} = 3{,}39$.
 :::
 
 ::: exercise exr:cmb-resistors {level=2 kind=computation}
@@ -61,17 +61,17 @@ Cho $x_1, \ldots, x_n$ có sai số độc lập với kì vọng bằng không 
 :::
 
 ::: exercise exr:cmb-tree {level=2 kind=data}
-Bài thí nghiệm của @sec:prp-height-lab cho ba chiều cao của cùng một cái cây, $\qty{16.803}{m}$, $\qty{16.595}{m}$ và $\qty{16.328}{m}$, từ khoảng cách 8, 15 và 40 m, với $u_\mathrm{c} = \qty{0.169}{m}$, $\qty{0.143}{m}$ và $\qty{0.269}{m}$ (@fig:cmb-exr-tree). Cả ba có chung chiều cao mắt, với $u = \qty{0.02}{m}$ và hệ số 1, và có chung điểm không của độ nghiêng, với $u = 0{,}3^\circ/\sqrt{3}$. Các hệ số của góc là $\qty{37.271}{m/rad}$, $\qty{30.190}{m/rad}$ và $\qty{45.497}{m/rad}$. (a) Tìm ba hiệp phương sai. (b) Dùng bảng tính hoặc một chương trình ngắn, tìm các trọng số, giá trị trung bình và $u$ của nó bằng quy tắc ma trận của @sec:cmb-correlated. (c) Tìm trung bình có trọng số và $u$ của nó khi coi các chiều cao là độc lập. (d) Cái cây mô phỏng cao 16,50 m. Mỗi giá trị trung bình cách giá trị này bao xa, tính theo $u$ của chính nó?
+Bài thực hành của @sec:prp-height-lab cho ba chiều cao của cùng một cái cây, $\qty{16.803}{m}$, $\qty{16.595}{m}$ và $\qty{16.328}{m}$, từ khoảng cách 8, 15 và 40 m, với $u_\mathrm{c} = \qty{0.169}{m}$, $\qty{0.143}{m}$ và $\qty{0.269}{m}$ (@fig:cmb-exr-tree). Cả ba có chung chiều cao mắt, với $u = \qty{0.02}{m}$ và hệ số 1, và có chung điểm không của độ nghiêng, với $u = 0{,}3^\circ/\sqrt{3}$. Các hệ số của góc là $\qty{37.271}{m/rad}$, $\qty{30.190}{m/rad}$ và $\qty{45.497}{m/rad}$. (a) Tìm ba hiệp phương sai. (b) Dùng bảng tính hoặc một chương trình ngắn, tìm các trọng số, giá trị trung bình và $u$ của nó bằng quy tắc ma trận của @sec:cmb-correlated. (c) Tìm trung bình có trọng số và $u$ của nó khi coi các chiều cao là độc lập. (d) Cái cây mô phỏng cao 16,50 m. Mỗi giá trị trung bình cách giá trị này bao xa, tính theo $u$ của chính nó?
 :::
 
 ::: figure fig:cmb-exr-tree {fig=f2-08-exr-tree width=0.9}
 Cái cây của @exr:cmb-tree được ngắm từ 8 m, 15 m và 40 m. Ba đường ngắm xuất phát từ cùng một chiều cao mắt, và ba góc được đọc bằng cùng một điện thoại với cùng một điểm không.
 :::
 
-## G, h và bài thí nghiệm
+## G, h và bài thực hành
 
 ::: exercise exr:cmb-g-subset {level=2 kind=data}
-Dùng `codata-g` (bảng nằm trong `data/F2/codata-g/extract/`) và một chương trình ngắn. (a) Bỏ BIPM-14 và JILA-18, rồi tìm trung bình có trọng số của mười bốn giá trị còn lại cùng các tương quan của chúng, $u$ của nó, $\chi^2$ và $R_\mathrm{B}$. So $R_\mathrm{B}$ với 1,31, giới hạn 95 phần trăm cho mười bốn kết quả. (b) Chia mười sáu giá trị thành mười hai giá trị từ cân xoắn và bốn giá trị từ các phương pháp khác. Tìm giá trị trung bình và $R_\mathrm{B}$ của mỗi nhóm, và $\zeta$ của hai giá trị trung bình. (c) Kết quả (a) và (b) nói gì về nguyên nhân của độ phân tán?
+Dùng `codata-g` (bảng nằm trong `data/F2/codata-g/extract/`) và một chương trình ngắn. (a) Bỏ BIPM-14 và JILA-18, rồi tìm trung bình có trọng số của mười bốn giá trị còn lại cùng các tương quan của chúng, $u$ của nó, $\chi^2$ và $R_\mathrm{B}$. So $R_\mathrm{B}$ với 1,31, giới hạn 95 phần trăm cho mười bốn kết quả. (b) Chia mười sáu giá trị thành mười hai giá trị từ cân xoắn và bốn giá trị từ các phương pháp khác. Tìm giá trị trung bình và $R_\mathrm{B}$ của mỗi nhóm, và $\zeta$ của hai giá trị trung bình. (c) Kết quả (a) và (b) nói gì về nguyên nhân của độ tản?
 :::
 
 ::: exercise exr:cmb-planck-ccm {level=1 kind=data}
@@ -79,13 +79,13 @@ Dùng `planck-2017`. (a) Từ cột độ bất định chuẩn tương đối, 
 :::
 
 ::: exercise exr:cmb-lab-result {level=2 kind=computation}
-Hiệu chính kết quả mô phỏng của bài thí nghiệm cho âm thanh đến trễ (@fig:cmb-exr-lab). Thời gian trung bình là $\bar{t} = \qty{0.4543}{s}$ với $u = \qty{0.61554}{ms}$, và $H = \qty{1.000}{m}$ với $u(H) = \qty{1.2583}{mm}$. Âm thanh lúc chạm sàn đến trễ $\qty{2.91545}{ms}$, biết được trong khoảng $\pm\qty{0.3}{ms}$. (a) Tìm thời gian đã hiệu chính và $u$ của nó. (b) Tìm $g$ và $u(g)$. (c) Kiểm tra tính tương thích của giá trị $g$ này với con lắc, $\qty{9.808494}{m/s^2}$ với $u = \qty{0.019301}{m/s^2}$; bỏ qua thước dây dùng chung. (d) Nếu phép kiểm tra đạt, tìm trung bình có trọng số của hai kết quả, $u$ của nó, và $R_\mathrm{B}$.
+Hiệu chính kết quả mô phỏng của bài thực hành cho âm thanh đến trễ (@fig:cmb-exr-lab). Thời gian trung bình là $\bar{t} = \qty{0.4543}{s}$ với $u = \qty{0.61554}{ms}$, và $H = \qty{1.000}{m}$ với $u(H) = \qty{1.2583}{mm}$. Âm thanh lúc chạm sàn đến trễ $\qty{2.91545}{ms}$, biết được trong khoảng $\pm\qty{0.3}{ms}$. (a) Tìm thời gian đã hiệu chính và $u$ của nó. (b) Tìm $g$ và $u(g)$. (c) Kiểm tra tính tương thích của giá trị $g$ này với con lắc, $\qty{9.808494}{m/s^2}$ với $u = \qty{0.019301}{m/s^2}$; bỏ qua thước dây dùng chung. (d) Nếu phép kiểm tra đạt, tìm trung bình có trọng số của hai kết quả, $u$ của nó, và $R_\mathrm{B}$.
 :::
 
 ::: figure fig:cmb-exr-lab {fig=f2-08-exr-lab width=0.9}
-Trục thời gian của lần thả trung bình mô phỏng trong @exr:cmb-lab-result, tính bằng ms. Tiếng gõ khởi động đồng hồ tại 0. Quả bóng chạm sàn ở 451,4 ms, và âm thanh của nó đến điện thoại muộn hơn 2,9 ms, ở 454,3 ms, khi đồng hồ dừng.
+Trục thời gian của lần thả trung bình mô phỏng trong @exr:cmb-lab-result, tính bằng ms. Tiếng gõ khởi động đồng hồ tại 0. Viên bi chạm sàn ở 451,4 ms, và âm thanh của nó đến điện thoại muộn hơn 2,9 ms, ở 454,3 ms, khi đồng hồ dừng.
 :::
 
 ::: exercise exr:cmb-lab-own {level=2 kind=context}
-Làm bài thí nghiệm của @sec:cmb-free-fall-lab bằng điện thoại của chính bạn. (a) Báo cáo $g$ cùng bảng tổng hợp độ bất định, và kiểm tra nó với con lắc của bạn ở Chương 5. (b) Sau đó đặt điện thoại ở độ cao giữa quãng rơi, cạnh đường rơi, để cả hai âm thanh đi một quãng gần bằng nhau. Thả lại và kiểm tra lại. (c) Chỉ gộp hai kết quả bằng trung bình có trọng số nếu phép kiểm tra đạt, và nêu những điều kiện bạn đã kiểm tra.
+Làm bài thực hành của @sec:cmb-free-fall-lab bằng điện thoại của chính bạn. (a) Báo cáo $g$ cùng bảng tổng hợp độ bất định, và kiểm tra nó với con lắc của bạn ở Chương 5. (b) Sau đó đặt điện thoại ở độ cao giữa quãng rơi, cạnh đường rơi, để cả hai âm thanh đi một quãng gần bằng nhau. Thả lại và kiểm tra lại. (c) Chỉ gộp hai kết quả bằng trung bình có trọng số nếu phép kiểm tra đạt, và nêu những điều kiện bạn đã kiểm tra.
 :::

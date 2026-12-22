@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ## Đi tiếp về đâu
 
-Trung bình có trọng số là phép khớp bình phương tối thiểu có trọng số đơn giản nhất: khớp một hằng số với các điểm có độ bất định khác nhau. Chương 9 khớp đường thẳng theo cùng quy tắc, và độ dốc với tung độ gốc ra tương quan. Chương 10 biến khi bình phương của chương này thành phép kiểm tra độ khớp cho mọi mô hình, cùng phân bố và xác suất của nó. Chương 12 hiệu chính âm thanh đến muộn của viên bi rơi, và hỏi độ tản của $G$ và $h$ nói gì về các sai số hệ thống. Chương 13 báo cáo giá trị $g$ của điện thoại với một độ bất định mở rộng và so sánh nó với một mô hình trọng trường của Trái Đất.
+Trung bình có trọng số là phép khớp bình phương tối thiểu có trọng số đơn giản nhất: khớp một hằng số với các điểm có độ bất định khác nhau. Chương 9 khớp đường thẳng theo cùng quy tắc, và hệ số góc với tung độ gốc ra tương quan. Chương 10 biến khi bình phương của chương này thành phép kiểm tra độ khớp cho mọi mô hình, cùng phân bố và xác suất của nó. Chương 12 hiệu chính âm thanh đến muộn của viên bi rơi, và hỏi độ tản của $G$ và $h$ nói gì về các sai số hệ thống. Chương 13 báo cáo giá trị $g$ của điện thoại với một độ bất định mở rộng và so sánh nó với một mô hình trọng trường của Trái Đất.
 
 ## Các sách khác
 

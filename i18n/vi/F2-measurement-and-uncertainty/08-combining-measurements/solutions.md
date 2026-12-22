@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:cmb-consistency
 1. $R_\mathrm{B} = \sqrt{12/4} = 1{,}73$.
 2. Nhân với 2. Giá trị trung bình không dịch chuyển.
-3. Với 16 kết quả, $R_\mathrm{B}$ phân tán ít hơn quanh 1, và giới hạn 95 phần trăm của nó là 1,29; với 4 kết quả giới hạn là 1,61. Vì vậy 1,5 là một lời cảnh báo với 16 kết quả nhưng là bình thường với 4.
+3. Với 16 kết quả, $R_\mathrm{B}$ tản ít hơn quanh 1, và giới hạn 95 phần trăm của nó là 1,29; với 4 kết quả giới hạn là 1,61. Vì vậy 1,5 là một lời cảnh báo với 16 kết quả nhưng là bình thường với 4.
 :::
 
 ::: answer chk:cmb-correlated
@@ -47,24 +47,24 @@ reviewed_by: ""
 
 ::: answer chk:cmb-planck
 1. $1{,}7 \times 0{,}000\,000\,037\,6 = 0{,}000\,000\,064$, theo đơn vị $10^{-34}$ J s.
-2. Một sai số chung cho mọi kết quả của một phương pháp làm chúng dịch chuyển cùng nhau. Nó không làm thay đổi độ phân tán của chúng quanh giá trị trung bình riêng, và chỉ lộ ra khi so với phương pháp kia.
+2. Một sai số chung cho mọi kết quả của một phương pháp làm chúng dịch chuyển cùng nhau. Nó không làm thay đổi độ tản của chúng quanh giá trị trung bình riêng, và chỉ lộ ra khi so với phương pháp kia.
 3. Ba cân cùng loại có thể có chung một sai số của phương pháp, và sự phù hợp giữa chúng sẽ không để lộ sai số ấy. Hai phương pháp có sai số khác nhau thì kiểm tra lẫn nhau.
 :::
 
 ::: answer chk:cmb-lab
 1. Thời gian. Vì $g = 2H/t^2$, độ bất định tương đối của $t$ được tính hai lần trong độ bất định của $g$.
-2. Độ trễ như nhau trong mọi lần thả, nên nó cũng có mặt trong giá trị trung bình. Lấy trung bình chỉ làm giảm độ phân tán.
+2. Độ trễ như nhau trong mọi lần thả, nên nó cũng có mặt trong giá trị trung bình. Lấy trung bình chỉ làm giảm độ tản.
 3. Cạnh đường rơi, ở giữa độ cao, nơi tiếng gõ và tiếng chạm sàn cách đều điện thoại.
 :::
 
 ## Hai kết quả và trung bình có trọng số
 
 ::: answer exr:cmb-predict-check
-(a) $\qty{9.804}{m/s^2}$ với $u = \qty{0.0179}{m/s^2}$, gần con lắc hơn; $\zeta = -0{,}67$. (b) $\zeta^2 = 1 + 2u_1u_2/(u_1^2 + u_2^2)$. (c) Quả bóng rơi trong @ex:cmb-far-off.
+(a) $\qty{9.804}{m/s^2}$ với $u = \qty{0.0179}{m/s^2}$, gần con lắc hơn; $\zeta = -0{,}67$. (b) $\zeta^2 = 1 + 2u_1u_2/(u_1^2 + u_2^2)$. (c) Viên bi rơi trong @ex:cmb-far-off.
 :::
 
 ::: solution exr:cmb-predict-check
-(a) Các trọng số là $1/0{,}02^2 = 2500$ và $1/0{,}04^2 = 625$, nên $W = 3125$ và $\bar{g}_\mathrm{w} = (2500 \times 9{,}81 + 625 \times 9{,}78)/3125 = \qty{9.804}{m/s^2}$, với $u = 1/\sqrt{3125} = \qty{0.0179}{m/s^2}$. Hiệu bằng $-0{,}03$ với $u(d) = \sqrt{0{,}02^2 + 0{,}04^2} = 0{,}0447$, nên $\zeta = -0{,}67$, và hai kết quả tương thích. (b) Hai thanh chạm nhau thì $\lvert d \rvert = u_1 + u_2$, nên $\zeta^2 = (u_1 + u_2)^2/(u_1^2 + u_2^2) = 1 + 2u_1u_2/(u_1^2 + u_2^2)$. Vì $0 < 2u_1u_2 \le u_1^2 + u_2^2$, $\zeta^2$ lớn hơn 1 và không quá 2. (c) Một kết quả mới cộng thêm một trọng số dương vào $W$, nên $1/\sqrt{W}$ giảm. Trong @ex:cmb-far-off quả bóng rơi làm $u$ theo công thức giảm từ 0,0091 xuống 0,0087 m/s². Nhưng bốn giá trị không nhất quán, và $u$ trung thực, mở rộng theo $R_\mathrm{B}$, là 0,0207 m/s².
+(a) Các trọng số là $1/0{,}02^2 = 2500$ và $1/0{,}04^2 = 625$, nên $W = 3125$ và $\bar{g}_\mathrm{w} = (2500 \times 9{,}81 + 625 \times 9{,}78)/3125 = \qty{9.804}{m/s^2}$, với $u = 1/\sqrt{3125} = \qty{0.0179}{m/s^2}$. Hiệu bằng $-0{,}03$ với $u(d) = \sqrt{0{,}02^2 + 0{,}04^2} = 0{,}0447$, nên $\zeta = -0{,}67$, và hai kết quả tương thích. (b) Hai thanh chạm nhau thì $\lvert d \rvert = u_1 + u_2$, nên $\zeta^2 = (u_1 + u_2)^2/(u_1^2 + u_2^2) = 1 + 2u_1u_2/(u_1^2 + u_2^2)$. Vì $0 < 2u_1u_2 \le u_1^2 + u_2^2$, $\zeta^2$ lớn hơn 1 và không quá 2. (c) Một kết quả mới cộng thêm một trọng số dương vào $W$, nên $1/\sqrt{W}$ giảm. Trong @ex:cmb-far-off viên bi rơi làm $u$ theo công thức giảm từ 0,0091 xuống 0,0087 m/s². Nhưng bốn giá trị không nhất quán, và $u$ trung thực, mở rộng theo $R_\mathrm{B}$, là 0,0207 m/s².
 :::
 
 ::: answer exr:cmb-scales
@@ -102,7 +102,7 @@ vì $\sum_i w_i = W$ và $\sum_i e_i = 0$. (c) Tổng cuối không bao giờ â
 ::: solution exr:cmb-birge-two
 (a) Từ @eq:cmb-wmean, $x_1 - \bar{x}_\mathrm{w} = w_2(x_1 - x_2)/W$ và $x_2 - \bar{x}_\mathrm{w} = w_1(x_2 - x_1)/W$. Vì vậy
 $$ \chi^2 = \frac{w_1 w_2^2 + w_2 w_1^2}{W^2}(x_2 - x_1)^2 = \frac{w_1 w_2}{W}(x_2 - x_1)^2 = \frac{(x_2 - x_1)^2}{u_1^2 + u_2^2} , $$
-vì $w_1 w_2/(w_1 + w_2) = 1/(1/w_1 + 1/w_2)$. (b) Với $n = 2$, $R_\mathrm{B} = \sqrt{\chi^2/1}$, và theo (a) đó là $\lvert d \rvert/u(d) = \lvert \zeta \rvert$ với các kết quả độc lập. (c) Trung bình có trọng số của con lắc và quả bóng có $R_\mathrm{B} = 3{,}39$, và $\zeta$ khi coi là độc lập bằng $-3{,}39$ (@sec:cmb-free-fall-lab).
+vì $w_1 w_2/(w_1 + w_2) = 1/(1/w_1 + 1/w_2)$. (b) Với $n = 2$, $R_\mathrm{B} = \sqrt{\chi^2/1}$, và theo (a) đó là $\lvert d \rvert/u(d) = \lvert \zeta \rvert$ với các kết quả độc lập. (c) Trung bình có trọng số của con lắc và viên bi có $R_\mathrm{B} = 3{,}39$, và $\zeta$ khi coi là độc lập bằng $-3{,}39$ (@sec:cmb-free-fall-lab).
 :::
 
 ::: answer exr:cmb-resistors
@@ -128,7 +128,7 @@ Dùng đồng nhất thức của @exr:cmb-least-squares với $c = \mu$: $\chi^
 :::
 
 ::: solution exr:cmb-corr-derive
-(a) Độ dốc là $2a u_1^2 - 2(1 - a)u_2^2 + 2(1 - 2a)u_{12}$. Cho nó bằng không ta được $a(u_1^2 + u_2^2 - 2u_{12}) = u_2^2 - u_{12}$, trọng số của @eq:cmb-corr-mean. Thay $a$ và $1 - a = (u_1^2 - u_{12})/(u_1^2 + u_2^2 - 2u_{12})$ trở lại $u^2(\bar{x})$; các số hạng gom lại thành $(u_1^2 u_2^2 - u_{12}^2)/(u_1^2 + u_2^2 - 2u_{12})$. (b) Mẫu số là $u^2(d) > 0$. Với $u_{12} = r u_1 u_2$, tử số là $u_2(u_2 - r u_1)$, âm khi $r > u_2/u_1$. (c) Với $u_{12} = u_1 u_2$ tử số của $u^2(\bar{x})$ bằng không, còn mẫu số là $(u_1 - u_2)^2 > 0$. Mô hình khẳng định rằng sai số của $x_1$ luôn bằng $u_1/u_2$ lần sai số của $x_2$, nên khoảng cách giữa hai giá trị xác định chính xác sai số. Kết quả thực luôn có một phần độc lập, và một thay đổi nhỏ của $r$ gần 1 làm giá trị trung bình dịch chuyển xa, nên kết quả không tốt hơn giá trị của $r$.
+(a) Hệ số góc là $2a u_1^2 - 2(1 - a)u_2^2 + 2(1 - 2a)u_{12}$. Cho nó bằng không ta được $a(u_1^2 + u_2^2 - 2u_{12}) = u_2^2 - u_{12}$, trọng số của @eq:cmb-corr-mean. Thay $a$ và $1 - a = (u_1^2 - u_{12})/(u_1^2 + u_2^2 - 2u_{12})$ trở lại $u^2(\bar{x})$; các số hạng gom lại thành $(u_1^2 u_2^2 - u_{12}^2)/(u_1^2 + u_2^2 - 2u_{12})$. (b) Mẫu số là $u^2(d) > 0$. Với $u_{12} = r u_1 u_2$, tử số là $u_2(u_2 - r u_1)$, âm khi $r > u_2/u_1$. (c) Với $u_{12} = u_1 u_2$ tử số của $u^2(\bar{x})$ bằng không, còn mẫu số là $(u_1 - u_2)^2 > 0$. Mô hình khẳng định rằng sai số của $x_1$ luôn bằng $u_1/u_2$ lần sai số của $x_2$, nên khoảng cách giữa hai giá trị xác định chính xác sai số. Kết quả thực luôn có một phần độc lập, và một thay đổi nhỏ của $r$ gần 1 làm giá trị trung bình dịch chuyển xa, nên kết quả không tốt hơn giá trị của $r$.
 :::
 
 ::: answer exr:cmb-tree
@@ -139,14 +139,14 @@ Dùng đồng nhất thức của @exr:cmb-least-squares với $c = \mu$: $\chi^
 (a) Điểm không có $u = 0{,}3^\circ/\sqrt{3} = \qty{0.0030230}{rad}$. Mỗi hiệp phương sai bằng $0{,}02^2 + c_i c_j \times 0{,}0030230^2$: với 8 m và 15 m, $0{,}0004 + 37{,}271 \times 30{,}190 \times 9{,}1385 \times 10^{-6} = \qty{0.010683}{m^2}$; với 8 m và 40 m, $\qty{0.015896}{m^2}$; với 15 m và 40 m, $\qty{0.012952}{m^2}$. Các hệ số tương quan là 0,44, 0,35 và 0,34. (b) Nghịch đảo $\mathsf{V}$, cộng các hàng của nó, rồi chia cho tổng mọi phần tử: các trọng số là 0,334, 0,617 và 0,049. Giá trị trung bình là $\qty{16.651}{m}$, và $u = \qty{0.130}{m}$. (c) Với các trọng số $1/u^2$ và không có hiệp phương sai, giá trị trung bình là $\qty{16.632}{m}$ với $u = \qty{0.101}{m}$. (d) Giá trị trung bình có hiệp phương sai cách 16,50 m một khoảng 1,16 lần $u$ của nó, và giá trị kia 1,30 lần. Các hiệp phương sai làm $u$ tăng 28 phần trăm: điểm không dùng chung có mặt trong mọi chiều cao, và ba lần ngắm không trung bình hóa nó đi được. Giá trị $u$ bằng 0,130 m chỉ thấp hơn chút ít so với 0,143 m của chiều cao đơn lẻ tốt nhất.
 :::
 
-## G, h và bài thí nghiệm
+## G, h và bài thực hành
 
 ::: answer exr:cmb-g-subset
 (a) $6{,}674267$ với $u = 0{,}000039$, $\chi^2 = 88{,}7$, $R_\mathrm{B} = 2{,}61$. (b) Cân xoắn: $6{,}674355$, $R_\mathrm{B} = 3{,}59$. Các phương pháp khác: $6{,}673921$, $R_\mathrm{B} = 3{,}64$. $\zeta = 3{,}80$.
 :::
 
 ::: solution exr:cmb-g-subset
-(a) Lập ma trận của mười bốn giá trị cùng ba tương quan, cả ba vẫn còn, và áp dụng quy tắc ma trận của @sec:cmb-correlated. Theo đơn vị $10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$, giá trị trung bình là 6,674267 với $u = 0{,}000039$, và $\chi^2 = 88{,}7$ với 13 bậc tự do, nên $R_\mathrm{B} = 2{,}61$, gấp đôi giới hạn 1,31. (b) Mười hai cân xoắn cho $6{,}674355$ với $u = 0{,}000041$ và $R_\mathrm{B} = 3{,}59$. Bốn giá trị còn lại cho $6{,}673921$ với $u = 0{,}000107$ và $R_\mathrm{B} = 3{,}64$. Hai nhóm không có cặp tương quan nào chung, nên $u(d) = 0{,}000114$ và $\zeta = 3{,}80$. (c) Không có giá trị hay cặp giá trị đơn lẻ nào gây ra độ phân tán, và cũng không có phương pháp đơn lẻ nào. Các giá trị trong mỗi loại thí nghiệm bất đồng với nhau mạnh như cả tập, và các loại cũng bất đồng với nhau. Nhiều thí nghiệm hẳn có những sai số mà bảng tổng hợp độ bất định của chúng không bao gồm.
+(a) Lập ma trận của mười bốn giá trị cùng ba tương quan, cả ba vẫn còn, và áp dụng quy tắc ma trận của @sec:cmb-correlated. Theo đơn vị $10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}}$, giá trị trung bình là 6,674267 với $u = 0{,}000039$, và $\chi^2 = 88{,}7$ với 13 bậc tự do, nên $R_\mathrm{B} = 2{,}61$, gấp đôi giới hạn 1,31. (b) Mười hai cân xoắn cho $6{,}674355$ với $u = 0{,}000041$ và $R_\mathrm{B} = 3{,}59$. Bốn giá trị còn lại cho $6{,}673921$ với $u = 0{,}000107$ và $R_\mathrm{B} = 3{,}64$. Hai nhóm không có cặp tương quan nào chung, nên $u(d) = 0{,}000114$ và $\zeta = 3{,}80$. (c) Không có giá trị hay cặp giá trị đơn lẻ nào gây ra độ tản, và cũng không có phương pháp đơn lẻ nào. Các giá trị trong mỗi loại thí nghiệm bất đồng với nhau mạnh như cả tập, và các loại cũng bất đồng với nhau. Nhiều thí nghiệm hẳn có những sai số mà bảng tổng hợp độ bất định của chúng không bao gồm.
 :::
 
 ::: answer exr:cmb-planck-ccm
@@ -162,7 +162,7 @@ Dùng đồng nhất thức của @exr:cmb-least-squares với $c = \mu$: $\chi^
 :::
 
 ::: solution exr:cmb-lab-result
-(a) $t = 0{,}4543 - 0{,}00291545 = \qty{0.45138455}{s}$. Coi độ trễ có phân bố chữ nhật thì $u = 0{,}3/\sqrt{3} = \qty{0.173205}{ms}$, nên $u(t) = \sqrt{0{,}61554^2 + 0{,}173205^2} = \qty{0.63944}{ms}$. (b) $g = 2 \times 1{,}000/0{,}45138455^2 = \qty{9.816047}{m/s^2}$. Các hệ số độ nhạy là $2/t^2 = \qty{9.81605}{s^{-2}}$ và $-4H/t^3 = \qty{-43.4931}{m/s^3}$, nên các thành phần là $\qty{0.012352}{m/s^2}$ từ $H$ và $\qty{0.027811}{m/s^2}$ từ $t$, và $u(g) = \qty{0.030431}{m/s^2}$. (c) $d = 9{,}816047 - 9{,}808494 = \qty{0.007553}{m/s^2}$, và $u(d) = \sqrt{0{,}030431^2 + 0{,}019301^2} = \qty{0.036036}{m/s^2}$, nên $\zeta = 0{,}21$. (d) Các trọng số là $1/0{,}019301^2 = 2684$ và $1/0{,}030431^2 = 1080$, nên giá trị trung bình là $\qty{9.8107}{m/s^2}$ với $u = \qty{0.0163}{m/s^2}$, và $R_\mathrm{B} = \lvert \zeta \rvert = 0{,}21$ (@exr:cmb-birge-two). Quả bóng đã hiệu chính góp 29 phần trăm trọng số. Chương 12 thực hiện đầy đủ phép hiệu chính này.
+(a) $t = 0{,}4543 - 0{,}00291545 = \qty{0.45138455}{s}$. Coi độ trễ có phân bố chữ nhật thì $u = 0{,}3/\sqrt{3} = \qty{0.173205}{ms}$, nên $u(t) = \sqrt{0{,}61554^2 + 0{,}173205^2} = \qty{0.63944}{ms}$. (b) $g = 2 \times 1{,}000/0{,}45138455^2 = \qty{9.816047}{m/s^2}$. Các hệ số độ nhạy là $2/t^2 = \qty{9.81605}{s^{-2}}$ và $-4H/t^3 = \qty{-43.4931}{m/s^3}$, nên các thành phần là $\qty{0.012352}{m/s^2}$ từ $H$ và $\qty{0.027811}{m/s^2}$ từ $t$, và $u(g) = \qty{0.030431}{m/s^2}$. (c) $d = 9{,}816047 - 9{,}808494 = \qty{0.007553}{m/s^2}$, và $u(d) = \sqrt{0{,}030431^2 + 0{,}019301^2} = \qty{0.036036}{m/s^2}$, nên $\zeta = 0{,}21$. (d) Các trọng số là $1/0{,}019301^2 = 2684$ và $1/0{,}030431^2 = 1080$, nên giá trị trung bình là $\qty{9.8107}{m/s^2}$ với $u = \qty{0.0163}{m/s^2}$, và $R_\mathrm{B} = \lvert \zeta \rvert = 0{,}21$ (@exr:cmb-birge-two). Viên bi đã hiệu chính góp 29 phần trăm trọng số. Chương 12 thực hiện đầy đủ phép hiệu chính này.
 :::
 
 ::: answer exr:cmb-lab-own

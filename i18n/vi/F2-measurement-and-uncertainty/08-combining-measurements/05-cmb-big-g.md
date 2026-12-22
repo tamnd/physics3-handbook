@@ -1,7 +1,7 @@
 ---
 title: Hằng số hấp dẫn
 source: content/F2-measurement-and-uncertainty/08-combining-measurements/05-cmb-big-g.md
-source_hash: "0defe960"
+source_hash: "153f623d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Mười sáu giá trị của $G$ từ `codata-g`, theo đơn vị $10^{-11}\ \m
 
 ## CODATA đã làm gì
 
-Mỗi nhóm đã rà soát thí nghiệm của mình mà không tìm ra nguyên nhân của khoảng trải, nên mọi bảng tổng hợp độ bất định vẫn đứng vững. Vì thế CODATA theo quy tắc thứ hai và thứ ba của @sec:cmb-consistency: giữ cả mười sáu giá trị và mở rộng độ bất định của chúng. CODATA nhân mọi $u$ với 3,9. Con số này gần với hệ số nhỏ nhất đưa mọi phần dư về 2 hoặc thấp hơn: $7{,}748/2 = 3{,}87$ cho BIPM-14. Các hiệp phương sai tăng theo $3{,}9^2$, nên giá trị trung bình không dịch chuyển, còn độ bất định của nó tăng 3,9 lần, thành 0,000148. Sau khi mở rộng, $\chi^2 = 12{,}9$, $R_\mathrm{B} = 0{,}93$, và xác suất gặp một $\chi^2$ lớn như thế là 0,61. Giá trị khuyến nghị của CODATA 2022 là
+Mỗi phòng thí nghiệm đã rà soát các thí nghiệm của mình mà không tìm ra nguyên nhân của khoảng trải, nên mọi bảng tổng hợp độ bất định vẫn đứng vững. Vì thế CODATA theo quy tắc thứ hai và thứ ba của @sec:cmb-consistency: giữ cả mười sáu giá trị và mở rộng độ bất định của chúng. CODATA nhân mọi $u$ với 3,9. Con số này gần với hệ số nhỏ nhất đưa mọi phần dư về 2 hoặc thấp hơn: $7{,}748/2 = 3{,}87$ cho BIPM-14. Các hiệp phương sai tăng theo $3{,}9^2$, nên giá trị trung bình không dịch chuyển, còn độ bất định của nó tăng 3,9 lần, thành 0,000148. Sau khi mở rộng, $\chi^2 = 12{,}9$, $R_\mathrm{B} = 0{,}93$, và xác suất gặp một $\chi^2$ lớn như thế là 0,61. Giá trị khuyến nghị của CODATA 2022 là
 $$ G = 6.674\,30(15) \times 10^{-11}\ \mathrm{m^3\,kg^{-1}\,s^{-2}} , $$
 với độ bất định chuẩn tương đối $2{,}2 \times 10^{-5}$ [@mohr2025].
 
