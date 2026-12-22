@@ -1,0 +1,12 @@
+key: taylor1950b
+type: article
+authors: [G. I. Taylor]
+title: "The formation of a blast wave by a very intense explosion. II. The atomic explosion of 1945"
+journal: Proceedings of the Royal Society of London. Series A, Mathematical and Physical Sciences
+volume: 201
+number: 1065
+year: 1950
+pages: 175-186
+doi: 10.1098/rspa.1950.0050
+open: false
+note: Taylor measured the radius of the fireball of the Trinity test on the photographs of J. E. Mack and gave 25 values of the radius against the time in Table 1. He found that the fifth power of the radius grows as the square of the time from 20 m to 185 m, and his estimate of the energy for a ratio of heat capacities of 1.4 was 16 800 tons of TNT. He also gave a second estimate, 23 700 tons, which he said probably overestimates the energy. F1 Chapter 5 cites it for the table, which is the data set taylor-trinity, and for the two estimates.

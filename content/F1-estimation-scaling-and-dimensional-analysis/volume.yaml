@@ -5,8 +5,8 @@ description: >-
 slug: estimation-scaling-and-dimensional-analysis
 level: undergraduate
 year: 1
-budget: 284
-# Budget by the rule of #390: chapter 1 has 34 pages, chapter 2 has 24 pages, chapter 3 has 20 pages and chapter 4 has 22 pages in the draft builds of 2026-12-22.
+budget: 288
+# Budget by the rule of #390: chapter 1 has 34 pages, chapter 2 has 24 pages, chapter 3 has 20 pages, chapter 4 has 22 pages and chapter 5 has 26 pages in the draft builds of 2026-12-22.
 prerequisites: [S15]
 math3: [A1, N1]
 units: SI

@@ -538,6 +538,22 @@ length of a source of light: chiều dài của một nguồn sáng
 # A1 chapter 4, section 05 (part C)
 mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
 mass attenuation coefficient: hệ số suy giảm khối lượng
+# A1 chapter 6, sections 05 and 07 (part C)
+absolute magnitude in the band X: cấp sao tuyệt đối trong dải X
+absolute magnitude in the band V: cấp sao tuyệt đối trong dải V
+absolute magnitude of the Sun in the band X: cấp sao tuyệt đối của Mặt Trời trong dải X
+absolute magnitude of the Sun in the band V: cấp sao tuyệt đối của Mặt Trời trong dải V
+luminosity in the band X: độ trưng trong dải X
+luminosity in the band V: độ trưng trong dải V
+luminosity of the Sun in the band X: độ trưng của Mặt Trời trong dải X
+luminosity of the Sun in the band V: độ trưng của Mặt Trời trong dải V
+flux in the band X: thông lượng trong dải X
+flux in the band X at 10 parsecs: thông lượng trong dải X ở 10 parsec
+zero point of the band V: điểm không của dải V
+flux in the band V: thông lượng trong dải V
+dimming by dust in the band X, in magnitudes: độ suy giảm do bụi trong dải X, tính bằng cấp sao
+dimming by dust in the band V, in magnitudes: độ suy giảm do bụi trong dải V, tính bằng cấp sao
+standard error of the parallax: sai số chuẩn của thị sai
 
 # B1 Physics of Everyday Things
 
@@ -624,3 +640,40 @@ thermometric property, as a number in its own unit: đại lượng nhiệt kế
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
 second coefficient of the curve of a platinum sensor: hệ số thứ hai của đường cong của cảm biến platin
+# A1 chapter 6, section 06 (part D)
+pixels from the hill to the tower in the photo from A: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ A
+pixels from the hill to the tower in the photo from B: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ B
+angular scale of a camera, the angle of one pixel: thang góc của máy ảnh, góc của một điểm ảnh
+pixels spanned by an object of known size: số điểm ảnh mà một vật có kích thước đã biết chiếm
+length of an object of known size: chiều dài của một vật có kích thước đã biết
+distance of an object of known size: khoảng cách đến một vật có kích thước đã biết
+distance of the far hill: khoảng cách đến ngọn đồi xa
+distance without the correction for the hill: khoảng cách chưa hiệu chỉnh cho ngọn đồi
+distance read from a map: khoảng cách đọc trên bản đồ
+width of a photo in pixels: chiều rộng của ảnh tính bằng điểm ảnh
+field of view across the width of a photo: trường nhìn theo chiều rộng của ảnh
+angle of a baseline from square on: góc lệch của đường đáy so với phương vuông góc
+angle of a direction from the axis of a camera: góc của một hướng so với trục của máy ảnh
+# A1 chapter 6, sections 03 and 04 (part B)
+proper motion: chuyển động riêng
+tangential velocity: vận tốc tiếp tuyến
+radial velocity: vận tốc xuyên tâm
+space velocity: vận tốc không gian
+angle between the velocity of a star and the line of sight: góc giữa vận tốc của một ngôi sao và đường ngắm
+uncertainty of a parallax: độ bất định của một thị sai
+true parallax of a star: thị sai thật của một ngôi sao
+mean parallax of a sample of stars: thị sai trung bình của một mẫu sao
+parallax zero point: điểm không của thị sai
+standard deviation of a set of parallaxes: độ lệch chuẩn của một tập thị sai
+magnitude in the band G of Gaia: cấp sao trong dải G của Gaia
+number of stars or of photons: số ngôi sao hoặc số photon
+relative error of a parallax: sai số tương đối của một thị sai
+relative error of one measured parallax: sai số tương đối của một thị sai đo được
+closest distance of a star to the Sun: khoảng cách gần nhất của một ngôi sao đến Mặt Trời
+# A1 chapter 6, sections 01 and 02 and index (part A)
+
+parallax of a star: thị sai của một ngôi sao
+distance to a star: khoảng cách tới một ngôi sao
+baseline of a parallax: đường đáy của thị sai
+constant of aberration: hằng số quang sai
+ecliptic latitude: vĩ độ hoàng đạo

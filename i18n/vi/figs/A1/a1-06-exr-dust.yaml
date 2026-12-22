@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-06-exr-dust.py in Vietnamese.
+'$m_V - M_V\;(\mathrm{mag})$': '$m_V - M_V\;(\mathrm{cấp})$'
+'no dust': 'không có bụi'
+'1 mag per kpc': '1 cấp sao mỗi kpc'
+'A graph of apparent minus absolute magnitude, from 4 to 14, against distance on a log scale from 100 to 2000 parsecs. A solid line, space with no dust, rises from 5 at 100 parsecs to 11.5 at 2000 parsecs. A dashed curve, dust that dims by 1 magnitude per kiloparsec, starts a little above it and bends further up. A level line at 10 meets the dashed curve at 718 parsecs and the solid line at 1000 parsecs; dotted lines drop from the two crossings to the distance axis.': 'Đồ thị cấp sao biểu kiến trừ cấp sao tuyệt đối, từ 4 đến 14, theo khoảng cách trên thang lôgarit từ 100 đến 2000 parsec. Một đường liền, không gian không có bụi, đi lên từ 5 ở 100 parsec đến 11,5 ở 2000 parsec. Một đường cong đứt nét, bụi làm mờ 1 cấp sao mỗi kiloparsec, bắt đầu cao hơn nó một chút và uốn lên nhiều hơn. Một đường ngang ở 10 gặp đường cong đứt nét ở 718 parsec và đường liền ở 1000 parsec; các đường chấm chấm đi xuống từ hai giao điểm đến trục khoảng cách.'

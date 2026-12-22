@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/03-heat-radiation/solutions.md
-source_hash: "804ca403"
+source_hash: "94fc2125"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,12 @@ reviewed_by: ""
 1. Hiệu của hai phổ gần bằng nhau gần như không phụ thuộc vào sự hiệu chuẩn của đầu thu. Một phép đo chỉ riêng bầu trời sẽ cần độ nhạy tuyệt đối của đầu thu ở mỗi tần số, một đại lượng khó biết chính xác.
 2. $\qty{7.6}{\micro K}$ là độ bất định thống kê của phép khớp trên thang của tệp. $\qty{0.57}{mK}$ bao gồm sai số hệ thống của sự hiệu chuẩn các nhiệt kế, vốn chung cho mọi điểm và không lộ ra trong độ phân tán của chúng.
 3. Kéo dài các bước sóng và tăng thể tích biến một phổ Planck ở $T$ thành một phổ Planck ở $T/s$ (@ex:bbr-redshift-shape). Một bóng đèn phát ra hệ số phát xạ của nó nhân với phổ Planck, và hệ số phát xạ là một tính chất của vật liệu ở mỗi bước sóng. Phổ bị kéo dài mang hệ số phát xạ sang các bước sóng khác, nên nó không phải là phổ của cùng bóng đèn đó ở bất kì nhiệt độ nào.
+:::
+
+::: answer chk:bbr-solids
+1. Khi $k_\mathrm{B}T$ lớn so với bậc $h\nu_\mathrm{E}$, nhiều mức của mỗi dao động tử được lấp đầy, và năng lượng trung bình của nó tiến đến $k_\mathrm{B}T$, như sự phân bố đều nói. Khi đó $U \to 3RT$ và $C_V \to 3R$. Giá trị của $\Theta_\mathrm{E}$ chỉ đặt nhiệt độ mà tại đó điều này xảy ra.
+2. Kim cương. $\Theta_\mathrm{E} = \qty{1296}{K}$ của nó đặt nhiệt độ phòng tại $T/\Theta_\mathrm{E} = 0{,}23$, nơi $C_V = 0{,}25 \times 3R$. Chì, với $\Theta_\mathrm{E} = \qty{50}{K}$, ở $T/\Theta_\mathrm{E} = 6$ và gần $3R$. Các liên kết cứng và các nguyên tử nhẹ cho kim cương một bậc $h\nu_\mathrm{E}$ lớn.
+3. Độ bất định hình thức giả thiết rằng các phần dư là tản mát ngẫu nhiên quanh một đường cong đúng. Một quy luật cho thấy đường cong có hình dạng sai, nên các phần dư không độc lập, và giá trị của $\Theta_\mathrm{E}$ phụ thuộc vào các điểm bạn dùng: $\qty{1296}{K}$ từ cả mười hai điểm, $\qty{1302}{K}$ khi bỏ một điểm, và $\qty{1317}{K}$ từ một điểm.
 :::
 
 ## Bài tập
@@ -244,4 +250,56 @@ Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}
 
 ::: solution exr:bbr-firas-chi2
 (a) Với mô hình tuyến tính, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Cực tiểu của nó ở $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, chính là @eq:bbr-fit-t, và phép bổ sung bình phương cho $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. Tổng cuối là $1/\sigma_T^2$. Tại $\qty{2.725}{K}$, $(15{,}33/7{,}578)^2 = 4{,}09$, bằng $49{,}19 - 45{,}10$. Đây là quy tắc của @fig:bbr-firas-fit: $\chi^2$ tăng 1 khi cách cực tiểu một $\sigma_T$. (b) Khi mọi $\sigma_i$ tăng gấp đôi, mọi trọng số nhân với $1/4$. $T$ tốt nhất là tỉ số của hai tổng có trọng số và giữ nguyên. $\sigma_T$ tăng gấp đôi thành $\qty{15.16}{\micro K}$, và $\chi^2_\mathrm{min}$ thành $45{,}10/4 = 11{,}3$. Với 42 bậc tự do, một $\chi^2$ gần 11 nói rằng các điểm phân tán ít hơn nhiều so với độ bất định của chúng, và các độ bất định khi đó là quá lớn. (c) Phép khớp cho $T = \qty{2.7250003}{K}$ và $\chi^2 = 45{,}02$. Sự thay đổi của $c_2$ thay đổi mọi giá trị của mô hình giống như một thay đổi $\qty{15}{\micro K}$ của $T$, nên phép khớp đưa thay đổi đó vào $T$, và các phần dư gần như giữ nguyên. Một sai số tác động như một độ dịch của tham số của phép khớp không lộ ra trong $\chi^2$. Chỉ một phép so sánh với một thang độc lập, ở đây là các hằng số ngày nay, mới tìm ra nó.
+:::
+
+::: answer exr:bbr-einstein-limits
+(b) Tại $y = 1$: chính xác $0{,}9207$, gần đúng $0{,}9167$. Tại $y = 5$: chính xác $0{,}1707$, gần đúng $0{,}1684$. (c) $y = 2{,}983$, nên $T/\Theta_\mathrm{E} = 0{,}3352$.
+:::
+
+::: solution exr:bbr-einstein-limits
+(a) Với $u = y/2$ nhỏ, $\sinh u = u(1 + u^2/6 + \ldots)$, nên $(u/\sinh u)^2 = (1 + u^2/6)^{-2} \approx 1 - u^2/3 = 1 - y^2/12$. Với $y$ lớn, $e^{y} - 1 \approx e^{y}$, và dạng thứ nhất cho $y^2e^{y}/e^{2y} = y^2e^{-y}$. (b) Tại $y = 1$ giá trị chính xác là $e/(e - 1)^2 = 0{,}9207$ và $1 - 1/12 = 0{,}9167$. Tại $y = 5$ giá trị chính xác là $25e^{5}/(e^{5} - 1)^2 = 0{,}1707$ và $25e^{-5} = 0{,}1684$, thấp hơn 1,3 phần trăm. (c) Giải $y^2e^{y}/(e^{y} - 1)^2 = 0{,}5$: $g(2{,}9) = 0{,}5182$ và $g(3{,}0) = 0{,}4963$ kẹp nghiệm, và phương pháp Newton cho $y = 2{,}983$. Vậy $C_V = 3R/2$ tại $T = \Theta_\mathrm{E}/2{,}983 = 0{,}3352\,\Theta_\mathrm{E}$.
+:::
+
+::: answer exr:bbr-copper-theta
+(a) $\Theta_\mathrm{E} = \qty{235.7}{K}$. (b) $\qty{22.25}{J/(mol.K)}$ và $\qty{23.70}{J/(mol.K)}$, thấp hơn JANAF 1,7 phần trăm và 3,1 phần trăm.
+:::
+
+::: solution exr:bbr-copper-theta
+(a) $C/3R = 16{,}010/24{,}943 = 0{,}6419$. Với $g(y) = y^2e^{y}/(e^{y} - 1)^2$, $g(2{,}3) = 0{,}6552$ và $g(2{,}4) = 0{,}6320$. Một đường thẳng giữa chúng cho $y = 2{,}3574$, và phương pháp Newton giữ nguyên bốn chữ số đó. Vậy $\Theta_\mathrm{E} = 2{,}3574 \times \qty{100}{K} = \qty{235.7}{K}$. (b) Tại $\qty{200}{K}$, $y = 1{,}1787$ và $C_V = \qty{22.25}{J/(mol.K)}$; tại $\qty{300}{K}$, $y = 0{,}7858$ và $C_V = \qty{23.70}{J/(mol.K)}$. JANAF cho $C_p$, lớn hơn $C_V$ vài phần trăm đối với một kim loại gần nhiệt độ phòng, và một tần số duy nhất của mô hình không chính xác (@sec:bbr-solids).
+:::
+
+::: answer exr:bbr-einstein-weber
+(a) $\Theta_\mathrm{E} = \qty{1296}{K}$, căn quân phương của phần dư $\qty{0.50}{J/(mol.K)}$. (b) $\qty{1302}{K}$. (c) $\qty{15}{K}$.
+:::
+
+::: hint exr:bbr-einstein-weber
+(a) Tính $S$ trên một lưới các giá trị $\Theta_\mathrm{E}$: $S(\qty{1250}{K}) = 5{,}70$, $S(\qty{1296}{K}) = 2{,}95$ và $S(\qty{1350}{K}) = 6{,}40$, theo $(\mathrm{J/(mol\,K)})^2$. Sau đó tinh chỉnh gần cực tiểu. (c) Với $J_i = \partial C_V(T_i)/\partial\Theta_\mathrm{E}$ và $s^2 = S_\mathrm{min}/(12 - 1)$, độ bất định chuẩn là $s/\sqrt{\sum J_i^2}$.
+:::
+
+::: solution exr:bbr-einstein-weber
+(a) Cực tiểu của $S$ ở $\Theta_\mathrm{E} = \qty{1296.0}{K}$, với $S_\mathrm{min} = 2{,}953\ (\mathrm{J/(mol\,K)})^2$. Căn quân phương của phần dư là $\sqrt{2{,}953/12} = \qty{0.50}{J/(mol.K)}$. (b) Không có điểm tại $\qty{879.7}{K}$, cực tiểu dịch đến $\qty{1301.9}{K}$. (c) Phép khớp có $12 - 1 = 11$ bậc tự do, nên $s = \sqrt{2{,}953/11} = \qty{0.518}{J/(mol.K)}$. Các đạo hàm $J_i$, tính với một bước nhỏ của $\Theta_\mathrm{E}$, cho $s/\sqrt{\sum J_i^2} = \qty{14.7}{K}$. Con số này giả thiết rằng các phần dư tản mát ngẫu nhiên quanh một đường cong đúng. Các phần dư của @fig:bbr-einstein-solid có một quy luật, nên mô hình có hình dạng sai, và kết quả phụ thuộc vào các điểm bạn dùng. Độ phân tán của các giá trị, $\qty{1296}{K}$, $\qty{1302}{K}$ và $\qty{1317}{K}$ từ một điểm, cho thấy mô hình xác định $\Theta_\mathrm{E}$ đến mức nào.
+:::
+
+::: answer exr:bbr-filament-slope
+(a) $4{,}784 \pm 0{,}019$. (b) $4{,}987$. (c) Hệ số góc thay đổi ít hơn $0{,}001$.
+:::
+
+::: solution exr:bbr-filament-slope
+(a) Với $x = \ln(T/\mathrm{K})$ và $y = \ln(P/\mathrm{W})$, đường bình phương tối thiểu có hệ số góc $4{,}784$, và các phần dư cho sai số chuẩn $0{,}019$. (b) Phép khớp của $\ln W'$ cho hệ số góc $4{,}987$. Bức xạ đi theo $\varepsilon(T)T^4$, và hệ số phát xạ của vonfram tăng gần tỉ lệ với $T$, từ 0,195 tại $\qty{1500}{K}$ đến 0,286 tại $\qty{2200}{K}$, nên công suất đi gần theo $T^5$. Hệ số góc của bóng đèn nhỏ hơn vì các dây dẫn lấy một phần công suất lớn hơn ở nhiệt độ thấp. (c) Với $R_{295}$ lớn hơn 1 phần trăm, mọi tỉ số $R_\mathrm{f}/R_{295}$ nhỏ hơn 1 phần trăm, và sáu nhiệt độ trở thành 1483,2, 1647,6, 1746,6, 1955,8, 2128,5 và $\qty{2213.0}{K}$, mỗi giá trị thấp hơn khoảng 0,8 phần trăm. Một thay đổi của mọi $T$ theo gần cùng một thừa số cộng gần cùng một hằng số vào mỗi $\ln T$. Nó làm dịch đường thẳng nhưng không làm thay đổi hệ số góc của nó: phép khớp cho $4{,}7837$ thay cho $4{,}7838$.
+:::
+
+::: answer exr:bbr-filament-size
+(a) $d = \qty{39.9}{\micro m}$, $L = \qty{1.573}{cm}$. (b) $I = \qty{0.304}{A}$ và $V_\mathrm{b} = \qty{2.54}{V}$, gần định mức.
+:::
+
+::: solution exr:bbr-filament-size
+(a) Theo xentimét, $R_\mathrm{f} = R'L/d^2$ và $W = W'Ld$. Chia biểu thức thứ hai cho biểu thức thứ nhất: $d^3 = (W/W')(R'/R_\mathrm{f}) = (0{,}750/119{,}5)(84{,}40 \times 10^{-6}/8{,}34) = 6{,}351 \times 10^{-8}\ \mathrm{cm^3}$, nên $d = 3{,}990 \times 10^{-3}\ \mathrm{cm} = \qty{39.9}{\micro m}$. Khi đó $L = W/(W'd) = 0{,}750/(119{,}5 \times 3{,}990 \times 10^{-3}) = \qty{1.573}{cm}$. (b) Công suất điện là $P = 0{,}750/0{,}97 = \qty{0.7732}{W}$. Với $P = I^2R_\mathrm{f}$, $I = \sqrt{0{,}7732/8{,}34} = \qty{0.304}{A}$, và $V_\mathrm{b} = IR_\mathrm{f} = \qty{2.54}{V}$. Dây tóc của mô hình chạy gần $\qty{2200}{K}$ ở định mức của nó.
+:::
+
+::: answer exr:bbr-spectrum-ratio
+(a) $T_4 = \qty{1960}{K}$. (b) Đáp ứng của camera.
+:::
+
+::: solution exr:bbr-spectrum-ratio
+(a) $\ln(118/65) = 0{,}5963$ và $\ln(970/983) = -0{,}0133$. Với $1/\lambda = 2{,}2222$ và $\qty{1.5385}{\micro m^-1}$, hệ số góc là $(0{,}5963 + 0{,}0133)/(2{,}2222 - 1{,}5385) = \qty{0.8916}{\micro m}$. Khi đó $1/T_4 = 1/2231{,}5 + 0{,}8916/14388$, và $T_4 = \qty{1960}{K}$, gần giá trị $\qty{1963}{K}$ của phép khớp với năm bước sóng. (b) Định luật Wien phải đúng, $c_2/(\lambda T)$ lớn, điều này đúng ở đây đến 1 phần $10^4$. Hệ số phát xạ tại mỗi bước sóng phải thay đổi giữa hai nhiệt độ theo cùng một thừa số, hoặc sự thay đổi của nó phải được biết. Điện thoại không được di chuyển giữa các ảnh, để mỗi bước sóng rơi vào cùng các điểm ảnh. Đáp ứng của camera tại mỗi bước sóng triệt tiêu trong tỉ số của hai số đọc tại cùng một bước sóng, và thời gian phơi sáng cũng vậy trong số hạng không phụ thuộc vào $\lambda$.
 :::

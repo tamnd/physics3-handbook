@@ -1,7 +1,7 @@
 ---
 title: Bức xạ nhiệt và định luật Planck
 source: content/Q1-modern-physics/03-heat-radiation/index.md
-source_hash: "db0b2cd3"
+source_hash: "d71437a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,6 +28,8 @@ Ba mục đầu thu thập các sự kiện mà mọi lí thuyết về bức x�
 - Suy ra năng lượng trung bình của một dao động tử có các bậc $h\nu$, và từ đó định luật Planck và hai giới hạn của nó.
 - Tìm $\sigma$ từ tích phân $\pi^4/15$, và $b$ từ nghiệm của $x = 5(1 - e^{-x})$.
 - Làm khớp định luật Planck với số liệu FIRAS bằng bình phương tối thiểu, và phân biệt độ bất định thống kê của phép khớp với độ bất định hệ thống của nhiệt độ.
+- Suy ra nhiệt dung của một chất rắn theo Einstein, làm khớp nhiệt độ Einstein với kim cương của Weber, và nói mô hình sai ở đâu.
+- Đo nhiệt độ của dây tóc một bóng đèn từ điện trở của nó, kiểm tra công suất của nó tăng theo nhiệt độ như thế nào, và kiểm tra nhiệt độ bằng hai phổ.
 
 ## Kiến thức cần có
 

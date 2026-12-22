@@ -1,0 +1,23 @@
+{
+  "source": "Forsythe and Worthing 1925, Astrophys. J. 61, 146-185, Table I-C on page 154 (doi:10.1086/142880)",
+  "wire": "tungsten, 1 cm long and 1 cm in diameter, in a vacuum, with no heat lost to the leads",
+  "scaling": {
+    "R": "R' L/d^2",
+    "V": "V' L/d^(1/2)",
+    "I": "I' d^(3/2)",
+    "W": "W' L d",
+    "units": "L and d in cm"
+  },
+  "below_1000_K": "values from measurements of Dr. Jones of Schenectady (page 157)",
+  "lumens": "as measured through clear glass bulbs",
+  "columns": {
+    "T_K": "temperature",
+    "R_1e-6_ohm": "resistance R' in 1e-6 ohm",
+    "V_1e-3_V": "voltage V' in 1e-3 V",
+    "I_1e3_A": "current I' in 1e3 A",
+    "W_W": "power W' sent out, in W",
+    "C_cd": "candle power C' at right angles to the wire, in candles",
+    "lumens": "light output in lumens"
+  },
+  "rows": 34
+}

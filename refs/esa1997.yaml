@@ -1,0 +1,10 @@
+key: esa1997
+type: report
+authors: [European Space Agency]
+title: "The Hipparcos and Tycho Catalogues"
+publisher: ESA Publications Division
+number: ESA SP-1200
+year: 1997
+url: "https://cdsarc.cds.unistra.fr/viz-bin/cat/I/239"
+open: true
+note: The catalogue of the Hipparcos mission, 118218 stars with positions, parallaxes, proper motions and magnitudes (CDS catalogue I/239). A1 Chapter 6 takes from it the median uncertainty of the parallaxes, about 1 mas, from the column e_Plx of the main table, and data/A1/nearby-stars takes from it the V magnitudes, HD numbers and spectral types of its bright stars.

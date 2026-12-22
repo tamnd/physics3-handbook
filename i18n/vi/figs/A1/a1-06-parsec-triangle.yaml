@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-06-parsec-triangle.py in Vietnamese.
+'not to scale': 'không theo tỉ lệ'
+'$1\ \mathrm{pc} = 206\,265\ \mathrm{au}$': '$1\ \mathrm{pc} = 206\,265\ \mathrm{au}$'
+'$1\ \mathrm{au}$': '$1\ \mathrm{au}$'
+'Sun': 'Mặt Trời'
+'Earth': 'Trái Đất'
+'star': 'ngôi sao'
+'A long thin right triangle. At its left the Sun, and above it the Earth, 1 au away; the right angle is at the Sun. Far to the right is a star, where the two long sides meet at an angle of 1 arcsecond. The long side from the Sun to the star is 1 parsec, 206 265 au. The figure is not to scale.': 'Một tam giác vuông dài và mảnh. Ở bên trái là Mặt Trời, và phía trên nó là Trái Đất, cách 1 au; góc vuông ở Mặt Trời. Xa về bên phải là một ngôi sao, nơi hai cạnh dài gặp nhau dưới góc 1 giây cung. Cạnh dài từ Mặt Trời đến ngôi sao là 1 parsec, 206 265 au. Hình không theo tỉ lệ.'
