@@ -1,0 +1,12 @@
+key: tamura2018
+type: article
+authors: [Yoshiaki Tamura, Hirotaka Sakuma, Keisei Morita, Masato Suzuki, Yoshinori Yamamoto, Kensaku Shimada, Yuya Honma, Kazuyuki Sohma, Takashi Fujii, Takemi Hasegawa]
+title: The first 0.14-dB/km loss optical fiber and its impact on submarine transmission
+journal: Journal of Lightwave Technology
+volume: 36
+number: 1
+year: 2018
+pages: "44-49"
+doi: 10.1109/JLT.2018.2796647
+open: true
+note: A fibre with a core of pure silica and fluorine, without germanium, with a loss of 0.1419 dB/km at 1560 nm and 0.1424 dB/km at 1550 nm, the lowest reported at the time. The paper estimates what this gives for long submarine cables, such as 7% fewer repeaters.

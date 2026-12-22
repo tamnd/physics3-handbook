@@ -47,7 +47,7 @@ def exr_lever(c):
         c.segment((-L, y), (-L + 0.1, y), color="ink", width=style.CONSTR)
     c.text((-L, 1.9), "scale", pos="left")
     c.circle(LAMP, 0.12, color="ink", fill="white")
-    c.text(LAMP, "lamp", pos="below")
+    c.text(LAMP - np.array([0.14, 0.0]), "lamp", pos="left")
     for n, dash in ((N0, "dashed"), (N1, "solid")):
         t = np.array([-n[1], n[0]])
         c.segment(M - 0.55 * t, M + 0.55 * t, color="ink" if dash == "solid" else "muted",

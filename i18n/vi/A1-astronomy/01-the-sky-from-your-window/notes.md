@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/01-the-sky-from-your-window/notes.md
-source_hash: "1d76a0aa"
+source_hash: "58c2877a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Thiên cầu là một trong những mô hình lâu đời nhất của vật l�
 
 Các nhà thiên văn Trung Hoa đã đo bầu trời trong một hệ tọa độ xích đạo từ rất sớm. Họ chia bầu trời bằng các vòng giờ đi qua 28 tú, tức nhị thập bát tú, và đo khoảng cách của một ngôi sao đến thiên cực, gần với xích kinh và xích vĩ của chúng ta. Lịch của Trung Quốc, Triều Tiên và Việt Nam bắt nguồn từ truyền thống này. Đó là các lịch âm dương: các tháng đi theo Mặt Trăng, và các tháng nhuận giữ cho chúng khớp với các điểm chí. Một bộ lịch kiểu này phụ thuộc vào múi giờ. Năm 1967, miền Bắc Việt Nam bắt đầu tính lịch theo kinh tuyến của UTC+7 chứ không theo kinh tuyến của Bắc Kinh. Năm 1968, trăng non của năm mới rơi vào gần nửa đêm, nên miền Bắc đón Tết vào ngày 29 tháng 1, còn miền Nam, vẫn theo cách tính cũ, đón Tết vào ngày 30 tháng 1.
 
-Người Hy Lạp đã biết sự khác nhau giữa giờ mặt trời và giờ sao. Nó trở thành một công cụ làm việc nhờ các đồng hồ của thế kỉ mười bảy. Tại Đài thiên văn Hoàng gia ở Greenwich, được thành lập năm 1675, John Flamsteed chỉnh các đồng hồ của mình theo các ngôi sao, và dùng phương trình thời gian để so sánh chúng với Mặt Trời. Các thị trấn giữ giờ mặt trời trung bình của riêng mình cho đến khi đường sắt cần một giờ chung cho cả một nước. Năm 1884, Hội nghị Kinh tuyến Quốc tế ở Washington chọn kinh tuyến Greenwich làm kinh độ không, và các múi giờ rộng một giờ ra đời trong những thập kỉ tiếp theo.
+Người Hy Lạp đã biết sự khác nhau giữa giờ mặt trời và giờ sao, nhưng nó chỉ trở thành một công cụ làm việc nhờ các đồng hồ của thế kỉ mười bảy. Tại Đài thiên văn Hoàng gia ở Greenwich, được thành lập năm 1675, John Flamsteed chỉnh các đồng hồ của mình theo các ngôi sao, và dùng phương trình thời gian để so sánh chúng với Mặt Trời. Các thị trấn giữ giờ mặt trời trung bình của riêng mình cho đến khi đường sắt cần một giờ chung cho cả một nước. Năm 1884, Hội nghị Kinh tuyến Quốc tế ở Washington chọn kinh tuyến Greenwich làm kinh độ không, và các múi giờ rộng một giờ ra đời trong những thập kỉ tiếp theo.
 
-Newton giải thích tuế sai trong cuốn *Principia* năm 1687, bằng lực hút của Mặt Trời và Mặt Trăng lên phần phình của Trái Đất. Ước lượng của ông về độ lớn của phần phình còn thô, và tốc độ tuế sai ông tính ra đúng một phần là nhờ may mắn. Năm 1749, Jean le Rond d'Alembert đưa ra cách xử lí đầy đủ đầu tiên, coi Trái Đất là một vật rắn đang quay. Ông cũng giải thích sự gật gù của trục mà James Bradley đã công bố năm 1748.
+Newton giải thích tuế sai trong cuốn *Principia* năm 1687, bằng lực hút của Mặt Trời và Mặt Trăng lên phần phình của Trái Đất. Ước lượng của ông về độ lớn của phần phình còn thô, nên tốc độ tuế sai ông tính ra đúng một phần là nhờ may mắn. Năm 1749, Jean le Rond d'Alembert đưa ra cách xử lí đầy đủ đầu tiên, coi Trái Đất là một vật rắn đang quay. Ông cũng giải thích sự gật gù của trục mà James Bradley đã công bố năm 1748.
 
 ## Ứng dụng ngày nay
 

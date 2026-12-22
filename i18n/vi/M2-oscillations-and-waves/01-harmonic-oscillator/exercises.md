@@ -43,7 +43,7 @@ Một khối khối lượng $m$ được gắn vào hai lò xo có độ cứng
 :::
 
 ::: exercise exr:sho-u-tube {level=2 kind=derivation}
-Một ống chữ U có tiết diện đều chứa một cột chất lỏng có tổng chiều dài $\ell$. Thổi vào một nhánh rồi thôi: chất lỏng chuyển động qua lại. Khi mặt chất lỏng ở một nhánh cao hơn vị trí đứng yên của nó một đoạn $x$, mặt chất lỏng ở nhánh kia thấp hơn vị trí đó một đoạn $x$ (@fig:sho-exr-u-tube). Bỏ qua ma sát với thành ống. (a) Chứng minh rằng chất lỏng chuyển động với $\omega_0^2 = 2g/\ell$. (b) Tìm chu kì với $\ell = \qty{40}{cm}$. (c) Kết quả có phụ thuộc vào khối lượng riêng của chất lỏng, hay vào tiết diện của ống không?
+Một ống chữ U có diện tích mặt cắt đều chứa một cột chất lỏng có tổng chiều dài $\ell$. Thổi vào một nhánh rồi thôi: chất lỏng chuyển động qua lại. Khi mặt chất lỏng ở một nhánh cao hơn vị trí đứng yên của nó một đoạn $x$, mặt chất lỏng ở nhánh kia thấp hơn vị trí đó một đoạn $x$ (@fig:sho-exr-u-tube). Bỏ qua ma sát với thành ống. (a) Chứng minh rằng chất lỏng chuyển động với $\omega_0^2 = 2g/\ell$. (b) Tìm chu kì với $\ell = \qty{40}{cm}$. (c) Kết quả có phụ thuộc vào khối lượng riêng của chất lỏng, hay vào tiết diện của ống không?
 :::
 
 ::: figure fig:sho-exr-u-tube {fig=m2-01-exr-u-tube width=0.5}
@@ -51,7 +51,7 @@ Chất lỏng trong một ống chữ U. Đường nét đứt là mức chất 
 :::
 
 ::: exercise exr:sho-tunnel {level=2 kind=derivation}
-Hãy tưởng tượng một đường hầm thẳng, không có không khí và không có ma sát, nối hai thành phố, xuyên qua một Trái Đất đồng nhất (@fig:sho-exr-tunnel). Bên trong một quả cầu đồng nhất bán kính $R$, trọng lực hướng về tâm và có độ lớn $mgr/R$ ở khoảng cách $r$ tới tâm. (a) Chứng minh rằng một vật được thả ở một đầu chuyển động điều hoà dọc theo đường hầm, với $T = 2\pi\sqrt{R/g}$ cho mọi đường hầm. (b) Tìm thời gian đi từ thành phố này tới thành phố kia. (c) Tìm tốc độ lớn nhất cho một đường hầm đi qua tâm. So sánh chu kì với chu kì của một vệ tinh bay sát mặt đất.
+Hãy tưởng tượng một đường hầm thẳng, không có không khí và không có ma sát, nối hai thành phố, xuyên qua một Trái Đất đồng nhất (@fig:sho-exr-tunnel). Bên trong một quả cầu đồng nhất bán kính $R$, trọng lực hướng về tâm và có độ lớn $mgr/R$ ở khoảng cách $r$ tới tâm. (a) Chứng minh rằng một vật được thả ở một đầu chuyển động điều hòa dọc theo đường hầm, với $T = 2\pi\sqrt{R/g}$ cho mọi đường hầm. (b) Tìm thời gian đi từ thành phố này tới thành phố kia. (c) Tìm tốc độ lớn nhất cho một đường hầm đi qua tâm. So sánh chu kì với chu kì của một vệ tinh bay sát mặt đất.
 :::
 
 ::: figure fig:sho-exr-tunnel {fig=m2-01-exr-tunnel width=0.55}
@@ -83,7 +83,7 @@ Trên quỹ đạo, một cái cân không thể cân một nhà du hành, nhưn
 :::
 
 ::: exercise exr:sho-isotope {level=2 kind=computation}
-Trong một phân tử deuteri clorua, nguyên tử hiđrô của @ex:sho-hcl được thay bằng một nguyên tử deuteri \qty{2.0141}{u}. Giếng thế của phân tử không đổi, vì nó đến từ các electron. Tìm tần số của những dao động nhỏ và bước sóng của ánh sáng có cùng tần số.
+Trong một phân tử deuteri clorua, nguyên tử hiđrô của @ex:sho-hcl được thay bằng một nguyên tử deuteri \qty{2.0141}{u}. Giếng thế của phân tử không đổi, vì nó do các electron tạo ra. Tìm tần số của những dao động nhỏ và bước sóng của ánh sáng có cùng tần số.
 :::
 
 ::: exercise exr:sho-clock {level=2 kind=estimation}
@@ -95,7 +95,7 @@ Bạn phải rót bao nhiêu nước vào chai rượu vang của @sec:sho-examp
 :::
 
 ::: exercise exr:sho-cubic {level=2 kind=derivation}
-Một vật khối lượng $m$ chuyển động dưới tác dụng của lực $F_x = -k_3 x^3$, không có phần tuyến tính. (a) Dùng đơn vị để chứng minh rằng chu kì của nó có dạng $T = C\sqrt{m/k_3}/A$, với $C$ là một số thuần tuý. (b) Vật được thả từ trạng thái nghỉ ở $x = A$, rồi ở $x = 2A$. So sánh các chu kì và các tốc độ lớn nhất. (c) Phác hoạ giếng năng lượng, và từ đó giải thích vì sao ở đây một dao động lớn hơn mất ít thời gian hơn, còn với một con lắc thì mất nhiều thời gian hơn.
+Một vật khối lượng $m$ chuyển động dưới tác dụng của lực $F_x = -k_3 x^3$, không có phần tuyến tính. (a) Dùng đơn vị để chứng minh rằng chu kì của nó có dạng $T = C\sqrt{m/k_3}/A$, với $C$ là một số thuần túy. (b) Vật được thả từ trạng thái nghỉ ở $x = A$, rồi ở $x = 2A$. So sánh các chu kì và các tốc độ lớn nhất. (c) Phác họa giếng năng lượng, và từ đó giải thích vì sao ở đây một dao động lớn hơn mất ít thời gian hơn, còn với một con lắc thì mất nhiều thời gian hơn.
 :::
 
 ::: exercise exr:sho-lab-band {level=2 kind=data}

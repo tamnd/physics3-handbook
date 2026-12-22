@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.92pt" height="131.17pt" viewBox="0 0 198.92 131.17">
 <!-- figure e3-02-exr-lever from figs/E3/e3-02-exr-lever.py, function exr_lever; fig:rfr-exr-lever -->
-<metadata id="m3-figure">{"name": "e3-02-exr-lever", "source": "figs/E3/e3-02-exr-lever.py", "function": "exr_lever", "labels": ["fig:rfr-exr-lever"], "sha256": "eec8d526ea110b39b9776082ae2d59b2e100b679510471770674886806203c7b", "alt": "An optical lever seen from above. A lamp at the lower left sends a beam to a small mirror on a wire at the right. The beam reflects back to a scale on the left, 1.00 metre from the mirror. The mirror is drawn in its first position, dashed, and turned by the angle alpha. The reflected beam turns by two alpha, and its spot moves up the scale."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-exr-lever", "source": "figs/E3/e3-02-exr-lever.py", "function": "exr_lever", "labels": ["fig:rfr-exr-lever"], "sha256": "358625af7c7c661f3a3c7e04422081699ab4ea752de6d7f0b25c2dfcf4d9b429", "alt": "An optical lever seen from above. A lamp at the lower left sends a beam to a small mirror on a wire at the right. The beam reflects back to a scale on the left, 1.00 metre from the mirror. The mirror is drawn in its first position, dashed, and turned by the angle alpha. The reflected beam turns by two alpha, and its spot moves up the scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -101,10 +101,10 @@
 <use xlink:href="#glyph-1-4" x="25.181" y="9.687"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="23.972" y="112.973"/>
-<use xlink:href="#glyph-1-2" x="26.325" y="112.973"/>
-<use xlink:href="#glyph-1-5" x="30.396" y="112.973"/>
-<use xlink:href="#glyph-1-6" x="37.435" y="112.973"/>
+<use xlink:href="#glyph-1-3" x="6.429" y="104.969"/>
+<use xlink:href="#glyph-1-2" x="8.781" y="104.969"/>
+<use xlink:href="#glyph-1-5" x="12.853" y="104.969"/>
+<use xlink:href="#glyph-1-6" x="19.892" y="104.969"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="169.317" y="37.495"/>

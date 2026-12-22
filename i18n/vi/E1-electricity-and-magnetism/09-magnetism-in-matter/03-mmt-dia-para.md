@@ -1,7 +1,7 @@
 ---
 title: Nghịch từ và thuận từ
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/03-mmt-dia-para.md
-source_hash: "6f44e117"
+source_hash: "16eba732"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Dấu quyết định lực. Một vật liệu có $\chi_m > 0$ bị hút về 
 
 ## Nghịch từ
 
-Các phân tử nước không có mômen nào để nam châm làm quay, thế mà nam châm vẫn đẩy quả nho. Chính từ trường tạo ra cho mỗi phân tử một mômen nhỏ, ngược hướng với từ trường. Phản ứng này là **tính nghịch từ**, và mọi vật chất đều có nó. Trong một vật liệu mà các nguyên tử không có mômen riêng, như nước hay đồng, đó là phản ứng duy nhất, và vật liệu là nghịch từ.
+Các phân tử nước không có mômen nào để nam châm làm quay, thế mà nam châm vẫn đẩy quả nho. Chính từ trường tạo ra cho mỗi phân tử một mômen nhỏ, ngược hướng với từ trường. Phản ứng này là **tính nghịch từ**, và mọi vật chất đều có nó. Trong một vật liệu mà các nguyên tử không có mômen riêng, như nước, đó là phản ứng duy nhất, và vật liệu là nghịch từ. Ở đồng, các electron tự do góp thêm một tính thuận từ nhỏ, yếu hơn tính nghịch từ, nên đồng cũng là chất nghịch từ.
 
 ::: derivation der:mmt-diamagnetic (Mômen mà từ trường thêm vào một quỹ đạo)
 Một electron chuyển động quanh hạt nhân trên một đường tròn bán kính $r$ với tốc độ $v$. Lực hút của hạt nhân, $F_\mathrm{e}$, giữ nó trên đường tròn: $F_\mathrm{e} = m_\mathrm{e} v^2/r$. Bây giờ bật một từ trường $\mathbf{B}$ vuông góc với quỹ đạo, và ta giả sử bán kính không đổi. Lực từ $-e\mathbf{v}\times\mathbf{B}$ có độ lớn $evB$ và hướng dọc theo bán kính: về phía tâm hoặc ra xa tâm, tùy theo chiều của quỹ đạo. Với quỹ đạo của @fig:mmt-dia-orbit (a), nó hướng về phía tâm, nên bây giờ một lực lớn hơn giữ electron trên cùng đường tròn, và electron phải chuyển động nhanh hơn:

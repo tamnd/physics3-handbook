@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/05-compton-effect/solutions.md
-source_hash: "9aa0c413"
+source_hash: "09c3515b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,24 @@ reviewed_by: ""
 1. $E = \qty{10.2043}{eV} \times 27^2 = \qty{7439}{eV}$, tức $\qty{7.44}{keV}$. Giá trị trung bình của NIST là $\qty{7.47}{keV}$.
 2. $(Z - 1)^2 = 17440/10{,}2043 = 1709{,}1$, nên $Z - 1 = 41{,}34$ và $Z = 42{,}3$. Số nguyên gần nhất là 42, tức molypđen. Phần lẻ 0,3 lớn hơn so với crom ở @ex:xry-identify, vì định luật kém chính xác hơn ở $Z$ lớn.
 3. Nếu xếp theo khối lượng, $\sqrt{\nu}$ sẽ giảm khi đi từ nguyên tố này sang nguyên tố kế tiếp. Còn mọi bước khác đều tăng cùng một lượng. Xếp theo hoá học thì mọi bước đều đều đặn. Phổ đi theo một số nguyên mà khối lượng không cho ta: điện tích hạt nhân.
+:::
+
+::: answer chk:xry-shift
+1. Theo @eq:xry-compton, $\Delta\lambda = \qty{2.4263}{pm} \times (1 - 0{,}5) = \qty{1.2132}{pm}$ ở $60°$, và $\qty{2.4263}{pm} \times 2 = \qty{4.8526}{pm}$ ở $180°$.
+2. Ở đây $\varepsilon = 100/510{,}999 = 0{,}19570$ và $1 - \cos 90° = 1$. Theo @eq:xry-recoil, $K = \qty{100}{keV} \times 0{,}19570/1{,}19570 = \qty{16.37}{keV}$.
+3. Độ dịch sinh ra từ cân bằng năng lượng và động lượng với electron. Nó chỉ chứa khối lượng electron và góc, không chứa bước sóng. Bước sóng ngắn hơn vẫn được cộng thêm cùng độ dịch ấy, nên độ dịch chiếm phần lớn hơn trong bước sóng.
+:::
+
+::: answer chk:xry-data
+1. $\theta_\mathrm{B} = 6{,}7033°$ và $\theta_\mathrm{B}' = 6{,}9317°$, nên $\lambda' = \qty{71.07}{pm} \times \sin(6{,}9317°)/\sin(6{,}7033°) = \qty{73.479}{pm}$, tức độ dịch $\qty{2.409}{pm}$.
+2. Cả hai đỉnh đều phản xạ trên cùng tinh thể, ở cùng bậc, nên @eq:xry-ratio chỉ chứa tỉ số của hai sin, và $d$ triệt tiêu.
+3. Theo lí thuyết ấy, electron giật lùi và tia tán xạ không sinh ra cùng lúc. Hai ống đếm chỉ đếm trùng nhau do tình cờ, với tần suất như hai ống đếm độc lập.
+:::
+
+::: answer chk:xry-pair
+1. Photon có $E = pc$. Cặp hạt có cùng động lượng thì có năng lượng ít nhất $\sqrt{(pc)^2 + (2m_\mathrm{e}c^2)^2}$, lớn hơn $pc$, với mọi năng lượng photon. Phải có hạt nhân nhận bớt một phần động lượng.
+2. $\qty{5}{MeV} - \qty{1.022}{MeV} = \qty{3.978}{MeV}$.
+3. Theo @eq:xry-pet, $\Delta x = c\Delta t/2 = (\qty{2.998e8}{m/s} \times \qty{0.2e-9}{s})/2 = \qty{3.0}{cm}$, về phía máy dò ghi được trước.
 :::
 
 ## Bài tập
@@ -106,4 +124,72 @@ Dùng @eq:xry-z0-var cho độ bất định của $Z_0$, với $\operatorname{c
 
 ::: solution exr:xry-moseley-l
 (a) Với $\sqrt{\nu}$ theo đơn vị $\qty{1e8}{Hz^{1/2}}$, phép khớp cho $a = -1{,}504 \pm 0{,}016$, $b = 0{,}21240 \pm 0{,}00027$ và độ lệch chuẩn của phần dư $s = 0{,}017$. (b) $Z_0 = -a/b = 7{,}08$. Theo @eq:xry-z0-var, có hiệp phương sai thì $\sigma_{Z_0} = 0{,}067$; không có thì 0,077. (c) $\sqrt{\frac{5}{36}\nu_\mathrm{R}} = 0{,}21376$, nên $b$ thấp hơn 0,64 phần trăm, tức năm lần sai số chuẩn. Giá trị 7,4 của Moseley lấy từ tỉ số $Q_\mathrm{L}$ của từng nguyên tố, với hệ số góc cố định bằng giá trị Bohr; để hệ số góc tự do thì điểm cắt dịch đi. (d) Phần dư là $+0{,}023$ ở zirconi, âm từ thiếc đến gađolini, xuống tới $-0{,}022$, rồi lại dương từ tantan, lên tới $+0{,}030$ ở bạch kim. Phần dư có quy luật như vậy, giống ở dãy K, nghĩa là đường thẳng chỉ là gần đúng. Khi đó sai số chuẩn của phép khớp đánh giá thấp độ bất định của $b$ và $Z_0$.
+:::
+
+::: answer exr:xry-cs-60
+$\lambda = \qty{1.873}{pm}$, $\lambda' = \qty{3.086}{pm}$, $E' = \qty{401.8}{keV}$ và $K = \qty{260.2}{keV}$.
+:::
+
+::: solution exr:xry-cs-60
+$\lambda = \qty{1239.842}{keV.pm}/\qty{662}{keV} = \qty{1.8729}{pm}$. Ở $60°$, độ dịch là $\lambda_\mathrm{C}/2 = \qty{1.2132}{pm}$, nên $\lambda' = \qty{3.0860}{pm}$ và $E' = \qty{1239.842}{keV.pm}/\qty{3.0860}{pm} = \qty{401.76}{keV}$. Electron nhận $K = 662 - 401{,}76 = \qty{260.24}{keV}$. Ở năng lượng này, độ dịch lớn hơn cả bước sóng ban đầu, và photon mất 39 phần trăm năng lượng.
+:::
+
+::: answer exr:xry-electron-angle
+(b) $\varphi = \qty{44.04}{°}$. (c) $\varphi = \qty{37.04}{°}$.
+:::
+
+::: solution exr:xry-electron-angle
+(a) Theo phương chùm tia, $p = p'\cos\theta + p_\mathrm{e}\cos\varphi$; theo phương vuông góc, $0 = p'\sin\theta - p_\mathrm{e}\sin\varphi$. Vậy $\cot\varphi = (p - p'\cos\theta)/(p'\sin\theta) = (\lambda'/\lambda - \cos\theta)/\sin\theta$. Theo @eq:xry-compton, $\lambda'/\lambda = 1 + \varepsilon(1 - \cos\theta)$, vì $\lambda_\mathrm{C}/\lambda = \varepsilon$. Do đó $\cot\varphi = (1 + \varepsilon)(1 - \cos\theta)/\sin\theta = (1 + \varepsilon)\tan(\theta/2)$. (b) Với K-alpha của molypđen, $\varepsilon = 17{,}445/510{,}999 = 0{,}03414$, và ở $90°$ thì $\tan 45° = 1$, nên $\cot\varphi = 1{,}03414$ và $\varphi = \qty{44.04}{°}$, như trong ví dụ. (c) $\varepsilon = 1{,}2955$ và $\tan 30° = 0{,}57735$, nên $\cot\varphi = 1{,}3253$ và $\varphi = \qty{37.04}{°}$.
+:::
+
+::: answer exr:xry-co60-edge
+Hai mép ở $\qty{963.4}{keV}$ và $\qty{1118.1}{keV}$, thấp hơn năng lượng toàn phần $\qty{209.8}{keV}$ và $\qty{214.4}{keV}$.
+:::
+
+::: solution exr:xry-co60-edge
+Electron nhận nhiều nhất khi photon bật thẳng trở lại, $\theta = 180°$. Khi đó @eq:xry-recoil cho $K_\mathrm{max} = E\,2\varepsilon/(1 + 2\varepsilon)$. Với $\qty{1173.2}{keV}$, $\varepsilon = 2{,}2959$ và $K_\mathrm{max} = \qty{963.4}{keV}$; với $\qty{1332.5}{keV}$, $\varepsilon = 2{,}6076$ và $K_\mathrm{max} = \qty{1118.1}{keV}$. Khoảng cách đến năng lượng toàn phần là năng lượng của photon bật lại, $E/(1 + 2\varepsilon)$: $\qty{209.8}{keV}$ và $\qty{214.4}{keV}$. Ở năng lượng cao, nó tiến tới $m_\mathrm{e}c^2/2 = \qty{255.5}{keV}$.
+:::
+
+::: answer exr:xry-compton-two
+(a) $\lambda_\mathrm{C} = \qty{2.427}{pm}$. (b) $\qty{0.010}{pm}$ từ độ tản mạn, $\qty{0.038}{pm}$ từ sai số đọc; nên tin con số thứ hai. (c) Có, nếu lí do được nêu trước khi khớp: ở $45°$ hai đỉnh chồng lên nhau.
+:::
+
+::: hint exr:xry-compton-two
+Hệ số góc của đường qua gốc là $\sum x_i\Delta\lambda_i/\sum x_i^2$, và $\sum x_i^2 = 1 + 1{,}7071^2$. Với hai điểm và một tham số, độ tản mạn chỉ có một bậc tự do. Một con số đơn lẻ ước lượng độ lệch chuẩn tốt đến đâu?
+:::
+
+::: solution exr:xry-compton-two
+(a) Độ dịch ở $90°$ và $135°$ là $\qty{2.4092}{pm}$ và $\qty{4.1536}{pm}$, ứng với $x = 1$ và $x = 1{,}7071$. Vậy $\sum x_i^2 = 3{,}9142$ và $\lambda_\mathrm{C} = (2{,}4092 + 1{,}7071 \times 4{,}1536)/3{,}9142 = \qty{2.4270}{pm}$, cao hơn CODATA $\qty{0.0007}{pm}$ [@mohr2025]. (b) Các phần dư là $\qty{-0.0178}{pm}$ và $\qty{0.0104}{pm}$, nên $s = \qty{0.021}{pm}$ với một bậc tự do, và sai số chuẩn là $s/\sqrt{3{,}9142} = \qty{0.010}{pm}$. Với một bậc tự do, bản thân $s$ đã bất định khoảng 70 phần trăm, và hai điểm có thể khớp nhau do may mắn. Sai số đọc cho $\qty{0.075}{pm}/\sqrt{3{,}9142} = \qty{0.038}{pm}$, con số này không dựa vào may mắn. Hãy ghi $\lambda_\mathrm{C} = (2{,}427 \pm 0{,}038)\ \mathrm{pm}$. (c) Ở $45°$, lí thuyết chỉ cho độ dịch $\qty{0.711}{pm}$, và hai đỉnh chồng lên nhau, như @lab:xry-compton-fit đã ghi. Mỗi đỉnh bị kéo về phía đỉnh kia, nên độ dịch đọc từ hai đỉnh nhỏ quá. Đây là lí do vật lí, biết trước khi khớp, nên có thể bỏ điểm này. Bỏ một điểm chỉ vì nó nằm xa đường thẳng thì không công bằng.
+:::
+
+::: answer exr:xry-pair-tracks
+Mỗi hạt có $K = \qty{0.489}{MeV}$ và $pc = \qty{0.860}{MeV}$; bán kính vết là $\qty{1.9}{mm}$.
+:::
+
+::: solution exr:xry-pair-tracks
+Cặp hạt lấy $\qty{1.022}{MeV}$ làm năng lượng nghỉ, nên mỗi hạt có $K = (2{,}0 - 1{,}022)/2 = \qty{0.489}{MeV}$ và năng lượng toàn phần $E = \qty{1.000}{MeV}$. Khi đó $pc = \sqrt{E^2 - (m_\mathrm{e}c^2)^2} = \qty{0.860}{MeV}$. Vì $pc$ tính bằng MeV bằng $299{,}79$ lần $Br$ tính bằng tesla mét, ta có $Br = \qty{2.87e-3}{T.m}$ và $r = \qty{1.9}{mm}$ ở $\qty{1.5}{T}$. Hai vết cuộn theo hai chiều ngược nhau thành những vòng xoắn nhỏ.
+:::
+
+::: answer exr:xry-threshold-electron
+$E_\gamma = 4m_\mathrm{e}c^2 = \qty{2.044}{MeV}$, trùng với @eq:xry-pair-threshold khi $M = m_\mathrm{e}$.
+:::
+
+::: solution exr:xry-threshold-electron
+Trước va chạm, photon và electron có năng lượng tổng $E_\gamma + m_\mathrm{e}c^2$ và động lượng $E_\gamma/c$. Vậy $E^2 - (pc)^2 = (E_\gamma + m_\mathrm{e}c^2)^2 - E_\gamma^2 = 2E_\gamma m_\mathrm{e}c^2 + (m_\mathrm{e}c^2)^2$. Sau va chạm, ba hạt khối lượng $m_\mathrm{e}$ chuyển động cùng nhau, và $E^2 - (pc)^2 = (3m_\mathrm{e}c^2)^2$. Cho hai giá trị bằng nhau, ta được $2E_\gamma m_\mathrm{e}c^2 = 8(m_\mathrm{e}c^2)^2$, nên $E_\gamma = 4m_\mathrm{e}c^2$. @eq:xry-pair-threshold với $M = m_\mathrm{e}$ cho $2m_\mathrm{e}c^2(1 + 1)$, cùng kết quả.
+:::
+
+::: answer exr:xry-dvd-green
+(a) $\theta_1 = \qty{45.97}{°}$ và $D_1 = \qty{124.1}{mm}$. (b) Không.
+:::
+
+::: solution exr:xry-dvd-green
+(a) $\sin\theta_1 = 0{,}532/0{,}74 = 0{,}7189$, nên $\theta_1 = \qty{45.97}{°}$ và $D_1 = 2L\tan\theta_1 = 2 \times \qty{60}{mm} \times 1{,}0344 = \qty{124.1}{mm}$. (b) Bậc hai cần $\sin\theta_2 = 2 \times 0{,}405/0{,}74 = 1{,}095$, lớn hơn 1, nên không có bậc hai. Bậc một của ánh sáng tím ra ở $\qty{33.18}{°}$.
+:::
+
+::: answer exr:xry-cd-distance
+(a) 1,57 phần trăm. (b) Nó giảm theo $1/L$; ở $L = \qty{334}{mm}$ nó còn 0,38 phần trăm. (c) Bước sóng góp 1,54 phần trăm ở mọi $L$.
+:::
+
+::: solution exr:xry-cd-distance
+(a) Ở đây $\theta_1 = \qty{23.97}{°}$, $\tan\theta_1 = 0{,}4446$ và $\cos^2\theta_1 = 0{,}8350$. Khi $L = \qty{80}{mm}$, $D_1 = \qty{71.1}{mm}$, và @eq:xry-cd-uncertainty cho $u_d/d = 0{,}8350\sqrt{(1/71{,}1)^2 + (1/80)^2} = 1{,}57$ phần trăm. (b) $D_1 = 2L\tan\theta_1$ tăng theo $L$, nên cả hai số hạng đều giảm theo $1/L$. Hai vết còn nằm vừa khi $2L\tan\theta_1 \leq \qty{297}{mm}$, tức $L \leq \qty{334}{mm}$, và khi đó $u_d/d = 0{,}38$ phần trăm. (c) Bước sóng góp $10/650 = 1{,}54$ phần trăm ở mọi $L$. Ở $\qty{80}{mm}$ hai phần góp bằng nhau, còn ở $\qty{334}{mm}$ bước sóng chiếm phần lớn. Đặt $L$ xa hơn chỉ có ích khi bước sóng đã được đo tốt hơn.
 :::

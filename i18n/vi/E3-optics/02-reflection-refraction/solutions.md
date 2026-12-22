@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/02-reflection-refraction/solutions.md
-source_hash: "33045ce1"
+source_hash: "6d9428d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,10 +42,32 @@ reviewed_by: ""
 
 ::: answer chk:rfr-plates-prisms
 1. $12/1{,}333 = \qty{9.0}{cm}$.
-2. Con cá thấy các tia từ con chim bị bẻ lại gần pháp tuyến, nên con chim có vẻ ở xa hơn: ở trên mặt nước $1{,}333 \times 2{,}0 = \qty{2.7}{m}$.
+2. Con cá thấy các tia từ con chim bị bẻ lại gần pháp tuyến. Vì vậy con chim có vẻ ở xa hơn: ở trên mặt nước $1{,}333 \times 2{,}0 = \qty{2.7}{m}$.
 3. Bằng không: tia đi dọc pháp tuyến không bị bẻ cong.
 4. $n = \sin(48{,}6^\circ)/\sin(30^\circ) = 0{,}7501/0{,}500 = 1{,}500$.
 5. Đường cong góc lệch nằm ngang tại cực tiểu. Vì vậy sai số nhỏ của góc tới không làm thay đổi góc lệch mà bạn đọc được.
+:::
+
+::: answer chk:rfr-tir
+1. $\sin\theta_\mathrm{c} = 1{,}333/1{,}52 = 0{,}8770$, nên $\theta_\mathrm{c} = 61{,}3^\circ$.
+2. Không. Từ không khí vào nước, $n_2/n_1 = 1{,}333$ lớn hơn 1, và không góc nào có sin như thế. Tia luôn đi vào nước và bị bẻ lại gần pháp tuyến.
+3. $3{,}0 \times \tan 48{,}6^\circ = 3{,}0 \times 1{,}134 = \qty{3.4}{m}$.
+4. Tia gặp mặt dài dưới góc $45^\circ$. Nó chỉ bị phản xạ toàn phần khi $45^\circ > \theta_\mathrm{c}$, tức $\sin 45^\circ > 1/n$ và $n > 1/0{,}7071 = 1{,}414$.
+5. Góc giới hạn của thủy tinh là $41{,}1^\circ$, còn tia gặp mặt sau dưới góc $40^\circ$, nhỏ hơn góc đó. Vì vậy phần lớn ánh sáng thoát ra phía sau thay vì ló ra ở mặt trên.
+:::
+
+::: answer chk:rfr-fibres
+1. Lớp vỏ giữ mặt phản xạ ở bên trong thủy tinh, nơi bụi bẩn, nước và vết xước không chạm tới. Phản xạ toàn phần chỉ xảy ra khi ánh sáng tới mặt phân cách với môi trường có chiết suất nhỏ hơn, nên $n_2 < n_1$.
+2. $\mathrm{NA} = \sqrt{1{,}50^2 - 1{,}48^2} = \sqrt{0{,}0596} = 0{,}244$, nên $\theta_\mathrm{a} = 14{,}1^\circ$.
+3. Độ giãn tăng theo chiều dài: $2{,}0 \times \qty{67.6}{ns} = \qty{135}{ns}$.
+4. $10^{-2{,}5} = 0{,}0032$, tức 0,32 phần trăm.
+5. Các tia đi xa trục có đường đi dài hơn, nhưng chúng đi qua thủy tinh chiết suất nhỏ hơn, nơi ánh sáng nhanh hơn. Vì vậy mọi tia tới nơi gần như cùng lúc.
+:::
+
+::: answer chk:rfr-tank-lab
+1. Các giá trị sin nằm trên đường thẳng qua gốc tọa độ với hệ số góc $1/n$, theo @eq:rfr-lab-line. Các góc nằm trên đường cong, khó khớp và khó kiểm tra hơn.
+2. Ở $\theta_1 = 10^\circ$, góc $\theta_2 = 7{,}5^\circ$ nhỏ, nên sai số đọc $0{,}5^\circ$ là phần đáng kể của nó. Sai số này làm tỉ số các sin thay đổi khoảng 0,08.
+3. $\sin\theta_2 = 0{,}7506 \times 0{,}7071 = 0{,}5308$, nên $\theta_2 = 32{,}1^\circ$.
 :::
 
 ## Bài tập
@@ -63,13 +85,13 @@ reviewed_by: ""
 
 (b) $0{,}5 \times 10^{-3}/(2 \times 1{,}00) = \qty{2.5e-4}{rad}$, tức khoảng 0,9 phút cung.
 
-(c) Chùm sáng không có khối lượng, nên nó không thêm trọng lượng hay quán tính nào cho sợi dây, và nó không bị uốn cong. Nó còn quay góc gấp đôi góc của gương, nên số đọc được gấp đôi so với kim chỉ cùng chiều dài.
+(c) Chùm sáng không có khối lượng, nên nó không thêm trọng lượng hay quán tính nào cho sợi dây. Nó cũng không bị uốn cong. Nó còn quay góc gấp đôi góc của gương, nên số đọc được gấp đôi so với kim chỉ cùng chiều dài.
 :::
 
 ::: solution exr:rfr-corner-proof
 (a) Với $\hat{\mathbf{n}} = \hat{\mathbf{x}}$, $\hat{\mathbf{u}} \cdot \hat{\mathbf{n}} = u_x$, và @eq:rfr-reflection-vector cho $\hat{\mathbf{u}}' = (u_x, u_y, u_z) - 2u_x(1, 0, 0) = (-u_x, u_y, u_z)$.
 
-(b) Tia trong mặt phẳng $xy$ có $u_z = 0$. Gương thứ nhất đổi dấu một thành phần, gương thứ hai đổi dấu thành phần kia, theo thứ tự nào cũng vậy, nên hướng thành $(-u_x, -u_y, 0) = -\hat{\mathbf{u}}$.
+(b) Tia trong mặt phẳng $xy$ có $u_z = 0$. Gương thứ nhất đổi dấu một thành phần, gương thứ hai đổi dấu thành phần kia, theo thứ tự nào cũng vậy. Vì thế hướng thành $(-u_x, -u_y, 0) = -\hat{\mathbf{u}}$.
 
 (c) Mỗi gương đổi dấu một thành phần và giữ nguyên hai thành phần kia. Ba lần đổi dấu không phụ thuộc nhau, nên theo thứ tự nào kết quả cũng là $(-u_x, -u_y, -u_z) = -\hat{\mathbf{u}}$.
 
@@ -101,7 +123,7 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 ::: solution exr:rfr-diver
 (a) Tia đi sát mặt nước có $\theta_1 = 90^\circ$, nên trong nước $\sin\theta_2 = 1/1{,}333 = 0{,}750$ và $\theta_2 = 48{,}6^\circ$. Cô thấy Mặt Trời đang lặn ở góc $48{,}6^\circ$ so với phương thẳng đứng.
 
-(b) Mọi tia từ bầu trời tới cô dưới góc nhỏ hơn $48{,}6^\circ$ so với phương thẳng đứng. Vì vậy cô thấy toàn bộ bầu trời trong một vòng tròn, tức một hình nón có nửa góc ở đỉnh $48{,}6^\circ$ quanh phương thẳng đứng.
+(b) Mọi tia từ bầu trời tới cô dưới góc nhỏ hơn $48{,}6^\circ$ so với phương thẳng đứng. Vì vậy cô thấy toàn bộ bầu trời trong một vòng tròn. Đó là hình nón có nửa góc ở đỉnh $48{,}6^\circ$ quanh phương thẳng đứng.
 
 (c) Không có tia nào từ không khí tới cô dưới góc $60^\circ$. Theo hướng đó, cô thấy ánh sáng từ phần nước dưới mặt nước, bị mặt nước phản xạ như gương. @sec:rfr-tir giải thích sự phản xạ này.
 :::
@@ -121,9 +143,9 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 
 (b) Như trong @ex:rfr-mirage, $\Delta n = n\alpha^2/2 = (3{,}0 \times 10^{-3})^2/2 = 4{,}5 \times 10^{-6}$.
 
-(c) $n - 1$ tỉ lệ với $1/T$. Ở mặt đường, nó bằng $2{,}73 \times 10^{-4} - 4{,}5 \times 10^{-6} = 2{,}685 \times 10^{-4}$, nên $T = 293 \times 2{,}73/2{,}685 = \qty{298}{K}$: ấm hơn không khí ở tầm mắt khoảng \qty{5}{K}. Mặt đường dưới nắng nóng hơn thế nhiều. Không khí ở vài xentimét sát mặt đường có thể ấm hơn lớp không khí phía trên từ \qty{10}{K} tới \qty{30}{K}, nên \qty{5}{K} rất dễ đạt được.
+(c) $n - 1$ tỉ lệ với $1/T$. Ở mặt đường, nó bằng $2{,}73 \times 10^{-4} - 4{,}5 \times 10^{-6} = 2{,}685 \times 10^{-4}$, nên $T = 293 \times 2{,}73/2{,}685 = \qty{298}{K}$: ấm hơn không khí ở tầm mắt khoảng \qty{5}{K}. Mặt đường dưới nắng nóng hơn thế nhiều. Không khí ở vài xentimét sát mặt đường có thể ấm hơn lớp không khí phía trên từ \qty{10}{K} tới \qty{30}{K}. Vì vậy chênh lệch \qty{5}{K} rất dễ đạt được.
 
-(d) Ảo ảnh bắt đầu ở nơi đường thẳng nghiêng góc $\alpha$ từ mắt cô gặp mặt đường. Góc này chỉ phụ thuộc các nhiệt độ, nên điểm bắt đầu của ảo ảnh luôn ở phía trước xe \qty{400}{m}, dù xe chạy bao xa.
+(d) Ảo ảnh bắt đầu ở nơi đường thẳng nghiêng góc $\alpha$ từ mắt cô gặp mặt đường. Góc này chỉ phụ thuộc các nhiệt độ. Vì vậy điểm bắt đầu của ảo ảnh luôn ở phía trước xe \qty{400}{m}, dù xe chạy bao xa.
 :::
 
 ::: solution exr:rfr-block
@@ -154,4 +176,78 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 
 ::: hint exr:rfr-prism-index
 Tính lại $n$ với $\delta_\mathrm{m}$ lớn hơn $0{,}1^\circ$, rồi với $A$ lớn hơn $0{,}1^\circ$.
+:::
+
+::: solution exr:rfr-critical-angles
+(a) $\sin\theta_\mathrm{c} = 1/1{,}31 = 0{,}763$, nên $\theta_\mathrm{c} = 49{,}8^\circ$.
+
+(b) $\sin\theta_\mathrm{c} = 1{,}333/1{,}52 = 0{,}877$, nên $\theta_\mathrm{c} = 61{,}3^\circ$.
+
+(c) $\sin\theta_\mathrm{c} = 1{,}333/2{,}42 = 0{,}551$, nên $\theta_\mathrm{c} = 33{,}4^\circ$.
+
+(d) Dưới nước, góc giới hạn của kim cương tăng từ $24{,}4^\circ$ lên $33{,}4^\circ$. Nhiều tia bên trong viên đá hơn gặp mặt sau dưới góc nhỏ hơn góc giới hạn. Chúng thoát ra phía sau chứ không ló ra ở mặt trên.
+:::
+
+::: solution exr:rfr-pool-lamp
+(a) Ánh sáng chỉ ló ra ở nơi nó gặp mặt nước trong phạm vi $\theta_\mathrm{c} = 48{,}6^\circ$ quanh phương thẳng đứng. Vậy bán kính là $2{,}0 \times \tan 48{,}6^\circ = \qty{2.27}{m}$.
+
+(b) Tấm thảm phải che toàn bộ vòng tròn, nên đường kính của nó ít nhất là \qty{4.5}{m}.
+
+(c) $3{,}0 \times \tan 48{,}6^\circ = \qty{3.40}{m}$. Bán kính tăng tỉ lệ với độ sâu.
+
+(d) Hai hình cho thấy cùng các tia, chỉ đảo chiều. Các tia từ đèn ló khỏi nước chính là các tia từ không khí tới được đèn. Cả hai đều lấp đầy hình nón có nửa góc ở đỉnh $\theta_\mathrm{c}$, nên cả hai vòng tròn có bán kính $h\tan\theta_\mathrm{c}$.
+:::
+
+::: solution exr:rfr-prism-water
+(a) Chùm sáng gặp mặt dài dưới góc $45^\circ$, còn góc giới hạn của thủy tinh với không khí là $41{,}1^\circ$. Vì $45^\circ > 41{,}1^\circ$, chùm sáng bị phản xạ toàn phần.
+
+(b) Với nước, $\sin\theta_\mathrm{c} = 1{,}333/1{,}52 = 0{,}877$, nên $\theta_\mathrm{c} = 61{,}3^\circ$. Chùm sáng gặp mặt dưới góc $45^\circ$, nhỏ hơn góc này, nên ánh sáng đi tiếp vào nước dưới góc $\theta_2$ với $1{,}333\sin\theta_2 = 1{,}52\sin 45^\circ$. Khi đó $\sin\theta_2 = 0{,}806$, và $\theta_2 = 53{,}7^\circ$.
+
+(c) Chùm sáng chỉ bị phản xạ toàn phần khi $\sin 45^\circ > n/1{,}52$, tức $n < 1{,}52 \times 0{,}7071 = 1{,}075$. Mọi chất lỏng có $n > 1{,}075$ đều để ánh sáng thoát ra. Nước, dầu và da đều như vậy.
+
+(d) Các đường vân da chạm vào thủy tinh, và ở đó ánh sáng thoát khỏi lăng kính, nên chùm phản xạ tối. Giữa các đường vân còn lớp không khí mỏng, và chùm sáng bị phản xạ toàn phần, nên sáng. Hình các đường vân hiện ra trong chùm phản xạ.
+:::
+
+::: solution exr:rfr-bent-jet
+(a) Lúc đầu, tia vuông góc với bán kính kẻ từ $O$, nên đường thẳng chứa tia cách $O$ một khoảng $r_0$. Tia gặp mặt ngoài ở khoảng cách $R + a$ tính từ $O$. Pháp tuyến ở đó hướng về $O$. Trong tam giác vuông có cạnh huyền $R + a$ và cạnh $r_0$, góc tại điểm gặp là $\theta$, với $\sin\theta = r_0/(R + a)$.
+
+(b) Tia có $r_0$ nhỏ nhất, ở mặt trong, nơi $r_0 = R - a$. Nó gặp mặt ngoài dưới góc nhỏ nhất.
+
+(c) Mọi tia đều bị phản xạ toàn phần nếu tia bất lợi nhất bị phản xạ toàn phần: $(R - a)/(R + a) \ge 1/n$. Khi đó $n(R - a) \ge R + a$, nên $R(n - 1) \ge a(n + 1)$, và $R/a \ge (n + 1)/(n - 1)$. Mỗi lần gặp mặt ngoài sau đó lặp lại lần đầu, dưới cùng góc. Lí do là tia phản xạ đi qua $O$ với cùng khoảng cách nhỏ nhất $r_0$.
+
+(d) Với nước, $(n + 1)/(n - 1) = 2{,}333/0{,}333 = 7{,}0$, và với $a = \qty{2.0}{mm}$, $R \ge \qty{14}{mm}$. Với thủy tinh, $2{,}52/0{,}52 = 4{,}85$, nên $R \ge \qty{9.7}{mm}$.
+:::
+
+::: hint exr:rfr-bent-jet
+Vẽ đường thẳng từ $O$ tới điểm tia gặp mặt ngoài, và đường thẳng từ $O$ vuông góc với tia. Sau mỗi lần phản xạ, tia vẫn cách $O$ cùng một khoảng nhỏ nhất.
+:::
+
+::: solution exr:rfr-plastic-fibre
+(a) $\mathrm{NA} = \sqrt{1{,}49^2 - 1{,}40^2} = \sqrt{0{,}2601} = 0{,}510$, nên $\theta_\mathrm{a} = 30{,}7^\circ$.
+
+(b) Trong nước, tia ở đầu sợi tuân theo $1{,}333\sin\theta = n_1\sin\theta'$, nên $\sin\theta_\mathrm{a} = 0{,}510/1{,}333 = 0{,}383$ và $\theta_\mathrm{a} = 22{,}5^\circ$.
+
+(c) Theo @eq:rfr-pulse-spread, $\Delta t = 50 \times 1{,}49 \times 0{,}09/(1{,}40 \times 2{,}998 \times 10^8)\ \mathrm{s} = \qty{16.0}{ns}$. Các xung phải cách nhau ít nhất \qty{16}{ns}, nên mỗi giây sợi mang được khoảng $6 \times 10^7$ xung.
+
+(d) Sợi thủy tinh làm xung giãn \qty{67.6}{ns} trên \qty{1000}{m}, nên giãn \qty{3.4}{ns} trên \qty{50}{m}, ít hơn gần năm lần. Khẩu độ số lớn đến từ hiệu chiết suất lớn. Nó cho các tia dốc đi vào, và đường đi của chúng dài hơn nhiều so với trục.
+:::
+
+::: solution exr:rfr-fibre-loss
+(a) $80 \times 0{,}20 + 2 \times 0{,}5 = 16 + 1 = 17\ \mathrm{dB}$.
+
+(b) $10^{-1{,}7} = 0{,}020$, tức 2,0 phần trăm.
+
+(c) $\qty{2.0}{mW} \times 0{,}020 = \qty{40}{\micro W}$, gấp bốn mươi lần mức máy thu cần. Tuyến hoạt động.
+
+(d) Tỉ số $\qty{2.0}{mW}/\qty{1.0}{\micro W} = 2000$ cho phép $10\log_{10}2000 = 33\ \mathrm{dB}$. Trừ 1 dB của các đầu nối, còn 32 dB cho sợi quang, tức $32/0{,}20 = \qty{160}{km}$.
+:::
+
+::: solution exr:rfr-lab-data
+(a) Trung bình của các tỉ số là 1,3309, độ lệch chuẩn của chúng là 0,0064, và sai số chuẩn của trung bình là $0{,}0064/\sqrt{8} = 0{,}0023$.
+
+(b) Ở $10^\circ$, $\sin 10^\circ/\sin 8{,}0^\circ = 1{,}248$ thay vì 1,330, thay đổi 0,08. Ở $80^\circ$, $\sin 80^\circ/\sin 48{,}5^\circ = 1{,}315$ thay vì 1,325, thay đổi 0,010.
+
+(c) Các hàng có sai số khác nhau, còn trung bình cộng đơn thuần gán cho mỗi hàng cùng trọng số. Các hàng ở góc nhỏ có sai số lớn nhất. Hệ số góc của đường thẳng gán cho chúng trọng số nhỏ hơn, vì sin của chúng nhỏ. Với các số đọc này, hai cách phù hợp nhau trong phạm vi sai số: $1{,}3309 \pm 0{,}0023$ và $1{,}3323 \pm 0{,}0023$. Dù vậy, phép khớp là phương pháp an toàn hơn.
+
+(d) $\theta_\mathrm{c} = \arcsin 0{,}7506 = 48{,}6^\circ$. Số đọc $48{,}5^\circ \pm 0{,}5^\circ$ phù hợp với giá trị này.
 :::
