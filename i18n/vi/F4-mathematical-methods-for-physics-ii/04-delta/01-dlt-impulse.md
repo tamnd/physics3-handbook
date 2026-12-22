@@ -1,7 +1,7 @@
 ---
 title: Cú đẩy không có bề dài
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/01-dlt-impulse.md
-source_hash: "36bb5be5"
+source_hash: "ab09dbf8"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hình dạng của cú đẩy ngắn quan trọng đến đâu? Gậy đánh và
 
 ## Xung lượng
 
-Lực $F(t)$ tác dụng lên vật từ thời điểm $t_1$ đến thời điểm $t_2$. Theo định luật II Newton, động lượng thay đổi một lượng
+Lực $F(t)$ tác dụng lên vật từ thời điểm $t_1$ đến thời điểm $t_2$. Theo định luật 2 Newton, động lượng thay đổi một lượng
 $$ \Delta p = \int_{t_1}^{t_2} F(t)\,\mathrm{d}t = J , $$ {#eq:dlt-impulse}
 gọi là xung lượng của lực (M1, Chương 5). Tích phân này là diện tích dưới đường $F$ theo $t$. Nhiều lực có chung diện tích ấy, dù yếu mà lâu hay mạnh mà ngắn, dù là hình chữ nhật, tam giác hay nửa hình sin. Lực nào cũng làm động lượng thay đổi cùng một lượng $J$.
 
@@ -21,7 +21,7 @@ Trong lúc cú đẩy ngắn tác dụng, vật hầu như không dịch chuyể
 
 *Ước lượng.* Động lượng của bút đổi chiều, nên xung lượng vào khoảng hai lần $\qty{5}{g} \times \qty{1}{m/s}$, tức \qty{0.01}{N s}. Trải trên \qty{1}{ms}, đó là lực cỡ \qty{10}{N}, bằng trọng lượng của một lít nước.
 
-*Lời giải.* Động lượng của bút đổi từ $mv$ thành $-mv$, nên ly truyền cho bút xung lượng $-2mv$. Theo định luật III Newton, ly nhận
+*Lời giải.* Động lượng của bút đổi từ $mv$ thành $-mv$, nên ly truyền cho bút xung lượng $-2mv$. Theo định luật 3 Newton, ly nhận
 $$ J = 2mv = 2 \times \qty{5.0e-3}{kg} \times \qty{1.0}{m/s} = \qty{0.010}{N s} . $$
 Lực trung bình trong $\tau = \qty{1.0}{ms}$ là $J/\tau = \qty{10}{N}$. Hình chữ nhật có độ cao bằng giá trị trung bình, \qty{10}{N}. Nửa hình sin $F_0\sin(\pi t/\tau)$ với $0 < t < \tau$ có diện tích $2F_0\tau/\pi$, nên $F_0 = \pi J/2\tau = \qty{15.708}{N}$. Hình tam giác có diện tích $F_0\tau/2$, nên $F_0 = 2J/\tau = \qty{20}{N}$.
 
@@ -35,11 +35,11 @@ Ba mô hình lực của cú gõ trong @ex:dlt-tap theo thời gian, mỗi mô h
 ## Các xung hẹp có diện tích cố định
 
 Có thể làm cú đẩy ngắn mãi mà vẫn giữ diện tích không? Lấy xung có diện tích $1$, ép nó theo thời gian bởi một thừa số và nâng nó lên cũng bởi thừa số đó. Diện tích vẫn là $1$, bề rộng co lại còn đỉnh cao lên. Ba họ xung như thế là
-$$ \delta_\varepsilon(x) = \frac{1}{\varepsilon\sqrt{2\pi}}\,e^{-x^2/2\varepsilon^2} , \qquad \frac{1}{\varepsilon}\ \text{for}\ |x| < \frac{\varepsilon}{2} , \qquad \frac{\varepsilon/\pi}{x^2 + \varepsilon^2} , $$ {#eq:dlt-families}
+$$ \delta_\varepsilon(x) = \frac{1}{\varepsilon\sqrt{2\pi}}\,e^{-x^2/2\varepsilon^2} , \qquad \frac{1}{\varepsilon}\ \text{với}\ |x| < \frac{\varepsilon}{2} , \qquad \frac{\varepsilon/\pi}{x^2 + \varepsilon^2} , $$ {#eq:dlt-families}
 tức hàm Gauss, hình chữ nhật và hàm Lorentz, mỗi họ có diện tích $1$ với mọi bề rộng $\varepsilon$. Khi $\varepsilon$ co lại, họ nào cũng cao hơn và hẹp hơn (@fig:dlt-narrow-pulses). Tại mỗi $x \ne 0$ cố định, họ nào cũng giảm về không, còn tại $x = 0$ họ nào cũng tăng không giới hạn.
 
 ::: figure fig:dlt-narrow-pulses {fig=f4-04-narrow-pulses width=1}
-Các xung hẹp có diện tích cố định. (a) Hàm Gauss $\delta_\varepsilon$ của @eq:dlt-families với $\varepsilon = 1$, $0{,}5$, $0{,}25$ và $0{,}125$, có các đỉnh $0{,}399$, $0{,}798$, $1{,}596$ và $3{,}192$. (b) Diện tích tích lũy của chúng từ $-\infty$ đến $x$: mỗi đường tăng từ $0$ đến $1$, và xung càng hẹp thì đường tăng càng dốc. Trong hình động, thanh trượt đặt $\varepsilon$, còn tích phân với một hàm trơn vẫn giữ nguyên giá trị của hàm tại $0$.
+Các xung hẹp có diện tích cố định. (a) Hàm Gauss $\delta_\varepsilon$ của @eq:dlt-families với $\varepsilon = 1$, $0{,}5$, $0{,}25$ và $0{,}125$, có các đỉnh $0{,}399$, $0{,}798$, $1{,}596$ và $3{,}192$. (b) Diện tích tích lũy của chúng từ $-\infty$ đến $x$: mỗi đường tăng từ $0$ đến $1$, và xung càng hẹp thì đường tăng càng dốc.
 :::
 
 Giới hạn này không phải là hàm số: không hàm nào bằng không ở mọi nơi trừ một điểm mà vẫn có diện tích $1$. Cái mà họ xung có là giới hạn của tích phân với mọi hàm trơn $f$. Trên bề rộng của xung hẹp, $f$ hầu như không đổi, nên

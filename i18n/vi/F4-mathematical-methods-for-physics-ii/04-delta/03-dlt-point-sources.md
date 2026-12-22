@@ -1,7 +1,7 @@
 ---
 title: Nguồn điểm
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/03-dlt-point-sources.md
-source_hash: "24bd6cd7"
+source_hash: "edb62d3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ $$ \nabla^2\frac{1}{\sqrt{r^2 + \varepsilon^2}} = -\frac{3\varepsilon^2}{(r^2 + 
 tức một bướu trơn bề rộng $\varepsilon$ có tích phân thể tích $-\int_0^\infty 4\pi r^2\,3\varepsilon^2(r^2 + \varepsilon^2)^{-5/2}\,\mathrm{d}r$ bằng $-4\pi$ với mọi $\varepsilon$ (@fig:dlt-cloud). Khi $\varepsilon$ co lại, bướu hẹp dần mà tích phân không đổi, và đó lại là hàm delta.
 
 ::: figure fig:dlt-cloud {fig=f4-04-cloud width=0.8}
-Các lớp vỏ của bướu với $\varepsilon = 1$, $0{,}5$ và $0{,}25$, theo $r$. Mỗi đường là toán tử Laplace của hàm đã làm tròn $1/\sqrt{r^2 + \varepsilon^2}$ nhân $-4\pi r^2$, để diện tích dưới nó bằng tích phân thể tích chia $4\pi$. Diện tích ấy bằng $1$ với mọi đường, và phần $2^{-3/2} = 0{,}354$ của nó nằm trong $r = \varepsilon$.
+Các lớp vỏ của bướu với $\varepsilon = 1$, $0{,}5$ và $0{,}25$, theo $r$. Mỗi đường là toán tử Laplace của hàm đã làm tròn $1/\sqrt{r^2 + \varepsilon^2}$ nhân $-r^2$, để diện tích dưới nó bằng tích phân thể tích chia $-4\pi$. Diện tích ấy bằng $1$ với mọi đường, và phần $2^{-3/2} = 0{,}354$ của nó nằm trong $r = \varepsilon$.
 :::
 
 Với @eq:dlt-laplacian, điện thế của điện tích điểm thỏa phương trình Poisson cả tại chính điện tích. Điện thế $\phi = q/4\pi\varepsilon_0 r$ có

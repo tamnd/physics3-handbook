@@ -46,7 +46,7 @@ $$ \nabla^2\frac{1}{\sqrt{r^2 + \varepsilon^2}} = -\frac{3\varepsilon^2}{(r^2 + 
 a smooth bump of width $\varepsilon$ whose volume integral, $-\int_0^\infty 4\pi r^2\,3\varepsilon^2(r^2 + \varepsilon^2)^{-5/2}\,\mathrm{d}r$, is $-4\pi$ for every $\varepsilon$ (@fig:dlt-cloud). As $\varepsilon$ shrinks the bump narrows at fixed integral, which is a delta again.
 
 ::: figure fig:dlt-cloud {fig=f4-04-cloud width=0.8}
-Shells of the bump for $\varepsilon = 1$, $0.5$ and $0.25$, against $r$. Each curve is the Laplacian of the rounded $1/\sqrt{r^2 + \varepsilon^2}$ times $-4\pi r^2$, so that its area is the volume integral over $4\pi$. That area is $1$ for each curve, and $2^{-3/2} = 0.354$ of it lies inside $r = \varepsilon$.
+Shells of the bump for $\varepsilon = 1$, $0.5$ and $0.25$, against $r$. Each curve is the Laplacian of the rounded $1/\sqrt{r^2 + \varepsilon^2}$ times $-r^2$, so that its area is the volume integral over $-4\pi$. That area is $1$ for each curve, and $2^{-3/2} = 0.354$ of it lies inside $r = \varepsilon$.
 :::
 
 With @eq:dlt-laplacian the potential of a point charge solves the Poisson equation at the charge too. The potential $\phi = q/4\pi\varepsilon_0 r$ has

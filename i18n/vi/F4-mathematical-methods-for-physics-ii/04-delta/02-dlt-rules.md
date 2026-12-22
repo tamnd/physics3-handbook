@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc của hàm delta
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/02-dlt-rules.md
-source_hash: "4bbf9152"
+source_hash: "28219142"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Các xung hẹp cho thấy điều đó. Diện tích tích lũy của xung Gaus
 Hàm bậc thang và đạo hàm của nó. (a) Các bậc thang trơn, tức diện tích tích lũy của xung Gauss $\delta_\varepsilon$, với $\varepsilon = 0{,}4$, $0{,}15$ và $0{,}05$, cùng hàm bậc thang $\Theta$ (màu mực). (b) Độ dốc của chúng, chính là các xung $\delta_\varepsilon$, có các đỉnh $0{,}997$, $2{,}660$ và $7{,}979$. Mỗi xung có diện tích $1$, bằng độ cao của bước nhảy.
 :::
 
-Vậy hàm có bước nhảy thì đạo hàm của nó chứa hàm delta, với trọng số là độ lớn của bước nhảy. Vật khối lượng $m$ đang đứng yên nhận cú hích $J$ tại $t_0$ có tốc độ $v(t) = (J/m)\,\Theta(t - t_0)$. Gia tốc khi đó là $(J/m)\,\delta(t - t_0)$, và định luật Newton $m\dot{v} = J\,\delta(t - t_0)$ lại chính là @eq:dlt-kick. Dòng điện bật lên tại $t = 0$ trong cuộn cảm cho điện áp $L\,\mathrm{d}I/\mathrm{d}t$ là một hàm delta: tia lửa ở công tắc.
+Vậy hàm có bước nhảy thì đạo hàm của nó chứa hàm delta, với trọng số là độ lớn của bước nhảy. Vật khối lượng $m$ đang đứng yên nhận cú hích $J$ tại $t_0$ có tốc độ $v(t) = (J/m)\,\Theta(t - t_0)$. Gia tốc khi đó là $(J/m)\,\delta(t - t_0)$, và định luật Newton $m\dot{v} = J\,\delta(t - t_0)$ lại chính là @eq:dlt-kick. Dòng điện $I$ trong cuộn cảm bị ngắt tức thì tại $t = 0$ cho điện áp $-L\,\mathrm{d}I/\mathrm{d}t = LI\,\delta(t)$, là hàm delta có trọng số $LI$. Vì thế công tắc tóe lửa khi mở ra.
 
 ## Hàm delta trong ba chiều
 

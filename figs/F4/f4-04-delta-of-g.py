@@ -37,7 +37,7 @@ def delta_of_g(a, b):
     a.caption = "the function $g(x) = x^2 - 4$"
 
     g = ph.Frame(b, (-3, 3), (0, 1.0), box=(0, 0, 2.3, 1.6))
-    g.axes("x", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
+    g.axes("x", "\\delta_\\varepsilon(g)", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
     g.curve((X[::6], D[::6]), color="accent", width=style.CURVE)
     b.label(g(2.3, 0.75), "\\text{area } 0.2515", pos="right", size="small")
     b.caption = "the pulse $\\delta_\\varepsilon(g(x))$"

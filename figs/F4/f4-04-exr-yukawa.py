@@ -33,7 +33,7 @@ ALT = ("(a) Two curves against r from 0 to 4 that both rise steeply near 0: a da
 @figure("f4-04-exr-yukawa", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def exr_yukawa(a, b):
     f = ph.Frame(a, (0, 4), (0, 5.5), box=(0, 0, 2.3, 1.6))
-    f.axes("r", "", xticks=[0, 1, 2, 3, 4], yticks=[0, 1, 2, 3, 4, 5], grid=False)
+    f.axes("r", "\\phi", xticks=[0, 1, 2, 3, 4], yticks=[0, 1, 2, 3, 4, 5], grid=False)
     rr = np.linspace(0.18, 4, 761)
     f.curve((rr, 1 / rr), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((rr, np.exp(-rr) / rr), color="accent", width=style.CURVE)

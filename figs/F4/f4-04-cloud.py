@@ -38,7 +38,7 @@ ALT = ("A graph against r from 0 to 4 of three humps that start at 0, rise to a 
 @figure("f4-04-cloud", size=(WIDE, 1.8), alt=ALT)
 def cloud(c):
     f = ph.Frame(c, (0, 4), (0, 2.4), box=(0, 0, 3.6, 1.6))
-    f.axes("r", "", xticks=[0, 1, 2, 3, 4], yticks=[0, 1, 2], grid=False)
+    f.axes("r", "-r^2\\nabla^2(\\ldots)", xticks=[0, 1, 2, 3, 4], yticks=[0, 1, 2], grid=False)
     for i, e in enumerate(EPS):
         f.curve((R, shell(R, e)), color=f"series{i + 1}", width=style.CURVE, dash=style.SERIES_DASH[i])
     for e, x, y in ((1.0, 1.3, 0.62), (0.5, 0.75, 1.2), (0.25, 0.35, 2.2)):

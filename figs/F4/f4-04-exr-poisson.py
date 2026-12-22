@@ -35,14 +35,14 @@ ALT = ("(a) A narrow bell of height 1 centred on 0 against t from minus 3.5 to 3
 @figure("f4-04-exr-poisson", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def exr_poisson(a, b):
     f = ph.Frame(a, (-3.5, 3.5), (0, 1.15), box=(0, 0, 2.3, 1.6))
-    f.axes("t", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
+    f.axes("t", "f(t)", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
     f.curve((T, np.exp(-T ** 2 / (2 * SIG ** 2))), color="ink", width=style.CURVE)
     for n in range(-3, 4):
         f.point(n, math.exp(-n * n / (2 * SIG ** 2)), r=1.6)
     a.caption = "the samples"
 
     g = ph.Frame(b, (-2, 2), (0, 1.45), box=(0, 0, 2.3, 1.6))
-    g.axes("\\omega/2\\pi", "", xticks=[-2, -1, 0, 1, 2], yticks=[0, 0.5, 1], grid=False)
+    g.axes("\\omega/2\\pi", "\\tilde{f}", xticks=[-2, -1, 0, 1, 2], yticks=[0, 0.5, 1], grid=False)
     g.curve((U, ONE * np.exp(-SIG ** 2 * (2 * math.pi * U) ** 2 / 2)), color="ink", width=style.VECTOR,
             dash="dashed")
     g.curve((U, copies(2 * math.pi * U)), color="accent", width=style.CURVE)

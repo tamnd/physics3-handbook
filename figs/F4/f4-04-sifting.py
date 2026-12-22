@@ -35,7 +35,8 @@ def sifting(a, b):
     f.curve((X, np.cos(X)), color="ink", width=style.CURVE)
     f.curve((X, P3), color="accent", width=style.CURVE)
     f.point(1.0, math.cos(1.0), r=1.8)
-    a.label(f(0.97, 0.42), "f(1)", pos="below", size="small")
+    a.path([f(1.04, 0.55), f(1.5, 0.66)], color="ink", width=style.CTRL)
+    a.label(f(1.5, 0.66), "f(1)", pos="right", size="small")
     a.label(f(-0.4, math.cos(-0.4)), "\\cos x", pos="above", size="small")
     a.label(f(1.25, 1.2), "\\delta_\\varepsilon(x - 1)", pos="right", size="small")
     a.caption = "the function and the pulse"

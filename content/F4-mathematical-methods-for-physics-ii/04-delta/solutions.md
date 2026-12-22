@@ -116,7 +116,7 @@ The sign of $a$ goes into the order of the limits, and turning them back gives t
 $$ \delta(E - p^2/2m) = \frac{m}{p_0}\bigl[\delta(p - p_0) + \delta(p + p_0)\bigr] , $$
 and the sifting rule gives $m[f(p_0) + f(-p_0)]/p_0$.
 
-(b) With $f = 1$ the result is $2m/p_0$. Since $p_0 = mv$, this is $2/v$. A slow particle passes each energy slowly, so more states of the line crowd near that energy.
+(b) With $f = 1$ the result is $2m/p_0$. Since $p_0 = mv$, this is $2/v$. The formula counts the momenta in a small step $\mathrm{d}E$ of energy. Since $\mathrm{d}E = v\,\mathrm{d}p$, the step covers $\mathrm{d}p = \mathrm{d}E/v$ on each of the two sides. A slow particle therefore has a wider range of momentum in the same step of energy.
 
 (c) For an electron of \qty{1.0}{eV}, $v = \sqrt{2E/m_\mathrm{e}} = \sqrt{2\times\qty{1.602e-19}{J}/\const[4]{m_e}} = \qty{5.931e5}{m/s}$, and $2/v = \qty{3.372e-6}{s/m}$. The units check: $\delta(E)$ is in \unit{J^{-1}} and $\mathrm{d}p$ in \unit{kg.m/s}, and \unit{kg.m/s} divided by \unit{J} is \unit{s/m}.
 :::
