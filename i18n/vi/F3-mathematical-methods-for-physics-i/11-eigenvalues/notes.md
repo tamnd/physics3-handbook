@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/notes.md
-source_hash: "ac40cb2c"
+source_hash: "4d06c4d9"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Bài toán trị riêng ra đời từ cơ học và thiên văn học. Vào nh�
 
 ## Đi tiếp về đâu
 
-Chương 13 giải phương trình của một dao động tử có tắt dần và có lực cưỡng bức. Mỗi mode của chương này là một dao động tử như vậy, nên một tòa tháp bị rung ở chân đáp ứng mạnh nhất gần các tần số mode của nó. Ở Chương 14, một tổng các hàm sin dựng nên mọi tín hiệu tuần hoàn, như một tổng các mode dựng nên mọi chuyển động ở đây. Bài thực hành ở các trang tiếp theo đo các mode của tòa tháp trong @sec:eig-tower. Ngoài tập này, các mức năng lượng của một hệ lượng tử là các trị riêng của một ma trận, và các trạng thái là các vectơ riêng của nó. Các kĩ sư tìm các mode của một tòa nhà, một cây cầu hay một thân xe ô tô bằng cùng phương pháp đó, với hàng nghìn tầng và lò xo.
+Chương 13 giải phương trình của một dao động tử có tắt dần và có lực cưỡng bức. Mỗi mode của chương này là một dao động tử như vậy, nên một tòa tháp bị rung ở chân đáp ứng mạnh nhất gần các tần số mode của nó. Ở Chương 14, một tổng các hàm sin dựng nên mọi tín hiệu tuần hoàn, như một tổng các mode dựng nên mọi chuyển động ở đây. @lab:eig-tower đo các mode của tòa tháp trong @sec:eig-tower trên video. Ngoài tập này, các mức năng lượng của một hệ lượng tử là các trị riêng của một ma trận, và các trạng thái là các vectơ riêng của nó. Các kĩ sư tìm các mode của một tòa nhà, một cây cầu hay một thân xe ô tô bằng cùng phương pháp đó, với hàng nghìn tầng và lò xo.
 
 ## Máy tính tìm trị riêng như thế nào
 

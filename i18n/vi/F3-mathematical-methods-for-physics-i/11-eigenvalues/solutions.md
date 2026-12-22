@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/solutions.md
-source_hash: "bbd4f31f"
+source_hash: "2d3ad5bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -190,4 +190,39 @@ for k := 0; k < n; k++ {
 (b) Với mười tầng, ba tần số thấp nhất là 1,50; 4,48 và \qty{7.35}{Hz}, nên $f_2/f_1 = 2{,}98$ và $f_3/f_1 = 4{,}89$.
 
 (c) Các tỉ số của tòa tháp mười tầng gần với $3$ và $5$. Một bức tường biến dạng do cắt là giới hạn của một tòa tháp có rất nhiều tầng mỏng. Các mode thấp nhất của một tòa tháp nhiều tầng biến đổi chậm từ tầng này sang tầng khác, nên chúng không nhận ra rằng khối lượng tập trung thành từng khối riêng. Với ba tầng, mode thứ hai và mode thứ ba đổi dấu từ tầng này sang tầng kế tiếp, việc khối lượng tập trung thành khối trở nên quan trọng, và các tỉ số giảm xuống 2,80 và 4,05.
+:::
+
+## Thực hành tòa tháp
+
+::: answer exr:eig-lab-predict
+(a) \qty{4.480(56)}{Hz}, \qty{12.55(16)}{Hz} và \qty{18.14(23)}{Hz}. (b) $-1{,}1$, $-1{,}2$ và $-1{,}4$ lần độ bất định. (c) \qty{205.4}{g}, nhiều hơn khoảng \qty{5}{g}, gần với \qty{6.0}{g} trung bình của các cột.
+:::
+
+::: solution exr:eig-lab-predict
+(a) Với $k = \qty{800}{N/m}$ và $m = \qty{0.200}{kg}$, @ex:eig-tower cho 4,480; 12,552 và \qty{18.138}{Hz}. Mỗi $f$ tỉ lệ với $\sqrt{k}$, nên một sai số \qty{2.5}{\%} của $k$, chung cho tất cả, cho \qty{1.25}{\%} trên mỗi tần số: \qty{4.480(56)}{Hz}, \qty{12.55(16)}{Hz} và \qty{18.14(23)}{Hz}. (b) Các khoảng chênh là $-0{,}060$, $-0{,}182$ và \qty{-0.318}{Hz}, tức $-1{,}1$, $-1{,}2$ và $-1{,}4$ lần độ bất định: mỗi giá trị đều khớp, dù cả ba đều thấp. (c) $f$ tỉ lệ với $1/\sqrt{m}$, nên $m = \qty{200}{g} \times (4{,}480/4{,}42)^2 = \qty{205.4}{g}$, nhiều hơn khoảng \qty{5}{g} trên mỗi tầng. Các cột thêm 7,2; 7,2 và \qty{3.6}{g} vào ba tầng, trung bình \qty{6.0}{g}, đủ để giải thích khoảng chênh.
+:::
+
+::: answer exr:eig-lab-ratios
+(b) Mỗi $k$ nhỏ hơn \qty{2}{\%}, các tần số thấp hơn \qty{1}{\%}, các tỉ số không đổi. (c) Tầng cột 1: 2,779 và 3,970; tầng cột 2: 2,771 và 4,092; tầng cột 3: 2,858 và 4,102; có.
+:::
+
+::: solution exr:eig-lab-ratios
+(a) $\mathsf{K}$ trở thành $s\mathsf{K}$ và $\mathsf{M}$ trở thành $\mu\mathsf{M}$, nên $s\mathsf{K}\mathbf{a} = \omega'^2\mu\mathsf{M}\mathbf{a}$ đúng với các dạng mode cũ, với $\omega'^2 = (s/\mu)\,\omega^2$. Mọi tần số được nhân với $\sqrt{s/\mu}$, và hệ số này bị triệt tiêu trong một tỉ số. (b) Các độ dời tầng cột lớn hơn \qty{2}{\%}, nên mỗi $k = F/d$ nhỏ hơn \qty{2}{\%}, $s = 0{,}98$. Các tần số của mô hình giảm \qty{1}{\%}, khoảng $\sqrt{0{,}98} = 0{,}990$; các tỉ số không đổi. (c) Chương trình cho:
+
+| Tầng cột cứng | $f_1$ (Hz) | $f_2/f_1$ | $f_3/f_1$ |
+| --- | --- | --- | --- |
+| không có | 4,480 | 2,802 | 4,049 |
+| 1 | 4,594 | 2,779 | 3,970 |
+| 2 | 4,552 | 2,771 | 4,092 |
+| 3 | 4,502 | 2,858 | 4,102 |
+
+Mỗi lựa chọn làm các tỉ số dịch đi từ 0,8 đến \qty{2.0}{\%}, mỗi lựa chọn theo một kiểu riêng, nên các tỉ số đo tới \qty{0.1}{\%} phân biệt được ba trường hợp. Một chân tháp cứng làm giảm cả hai tỉ số; một đỉnh tháp cứng làm tăng cả hai.
+:::
+
+::: answer exr:eig-lab-shape
+(a) $(0{,}439, 0{,}802, 1)$ và $(0{,}775, 1, 0{,}463)$. (b) Từ pha của mỗi tầng tại đỉnh của mode 3. (c) Cửa sổ nhân mọi tầng với cùng một hệ số.
+:::
+
+::: solution exr:eig-lab-shape
+(a) Mode 1: $(765{,}2, 1396{,}6, 1742{,}3)/1742{,}3 = (0{,}439, 0{,}802, 1)$, so với $(0{,}445, 0{,}802, 1)$. Mode 3: $(50{,}5, 65{,}2, 30{,}2)/65{,}2 = (0{,}775, 1, 0{,}463)$, so với $(0{,}802, 1, 0{,}445)$ cho độ lớn các thành phần của $\mathbf{a}_3$. Các dạng mode khớp nhau tới khoảng 0,03; mode 3 kém chắc chắn hơn, vì các đỉnh của nó nhỏ, từ 30 đến \qty{65}{\mu m}, và nhiễu làm chúng dịch nhiều hơn. (b) So sánh các tầng theo thời gian. Lọc mỗi bản ghi trong một dải hẹp quanh đỉnh của mode 3, hoặc lấy pha của phép biến đổi Fourier tại đỉnh đó trên mỗi tầng: các tầng chuyển động cùng pha có cùng pha, và các tầng chuyển động ngược nhau lệch nhau nửa vòng. Tầng giữa chuyển động ngược với các tầng 1 và 3, nên $\mathbf{a}_3 = (0{,}802, -1, 0{,}445)$, sai khác một dấu. (c) Cửa sổ nhân bản ghi của mọi tầng với cùng một hàm của thời gian. Trong một mode, mọi tầng chuyển động với cùng một thừa số thời gian, nên cửa sổ làm thấp đỉnh của mode đó trên mọi tầng theo cùng một hệ số, và hệ số này bị triệt tiêu khi dạng mode được chia tỉ lệ.
 :::
