@@ -29,7 +29,7 @@ Sau chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Một mặt dốc nghiêng 30°. Một lực 10 N hướng thẳng xuống. Thành phần của nó dọc theo mặt dốc và vuông góc với mặt dốc bằng bao nhiêu? Tập S14 của bậc phổ thông, Chương 10, phân tích một lực thành các thành phần; math3:S23, Chương 3, cho thành phần theo một phương.
-2. Một lò xo dãn 2,0 cm dưới tải 1,0 N. Dưới tải 3,0 N nó dãn bao nhiêu? Đọc S14, Chương 12, về định luật Hooke.
+2. Một lò xo giãn 2,0 cm dưới tải 1,0 N. Dưới tải 3,0 N nó giãn bao nhiêu? Đọc S14, Chương 12, về định luật Hooke.
 3. Một hộp 4,0 kg chịu hai lực nằm ngang, 10 N hướng sang phải và 6 N hướng sang trái. Vẽ giản đồ lực của hộp và tìm gia tốc của nó. Chương 3 cho phương pháp.
 4. Một ô tô chạy trên một đường tròn bán kính 50 m với tốc độ 10 m/s. Gia tốc của nó lớn bao nhiêu, và hướng về đâu? Chương 2 trình bày chuyển động tròn.
 

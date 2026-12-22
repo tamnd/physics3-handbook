@@ -85,11 +85,11 @@ Khối lượng triệt tiêu. Một điện thoại có khối lượng gấp �
 
 ## Khi nào mô hình sai
 
-Mô hình ma sát khô là một mô tả ban đầu tốt cho kim loại, gỗ, đá, nhựa và giấy ở trạng thái khô. Ngay cả với chúng, các hệ số cũng không phải là hằng số chính xác. Với nhiều vật liệu, $\mu_k$ thay đổi ở chữ số thập phân thứ hai khi tốc độ thay đổi mười lần, và $\mu_s$ tăng chậm theo thời gian hai bề mặt nằm yên tiếp xúc với nhau [@persson2000]. Mô hình hoàn toàn sai trong một số trường hợp quan trọng trong đời sống và trong kỹ thuật.
+Mô hình ma sát khô là một mô tả ban đầu tốt cho kim loại, gỗ, đá, nhựa và giấy ở trạng thái khô. Ngay cả với chúng, các hệ số cũng không phải là hằng số chính xác. Với nhiều vật liệu, $\mu_k$ thay đổi ở chữ số thập phân thứ hai khi tốc độ thay đổi mười lần, và $\mu_s$ tăng chậm theo thời gian hai bề mặt nằm yên tiếp xúc với nhau [@persson2000]. Mô hình hoàn toàn sai trong một số trường hợp quan trọng trong đời sống và trong kĩ thuật.
 
-- *Cao su.* Lốp xe hay đế giày đều mềm. Cao su chảy vào các chỗ gồ ghề của mặt đường, và lực ma sát của nó tăng theo diện tích tiếp xúc, thay đổi theo tốc độ và nhiệt độ. Vì lý do này mà xe đua dùng lốp rộng. Cao su có hệ số ma sát lớn hơn 1 là chuyện bình thường.
+- *Cao su.* Lốp xe hay đế giày đều mềm. Cao su chảy vào các chỗ gồ ghề của mặt đường, và lực ma sát của nó tăng theo diện tích tiếp xúc, thay đổi theo tốc độ và nhiệt độ. Vì lí do này mà xe đua dùng lốp rộng. Cao su có hệ số ma sát lớn hơn 1 là chuyện bình thường.
 - *[Dính và trượt]{.idx key="dính và trượt"}.* Với nhiều cặp bề mặt, lực ma sát trượt ở tốc độ nhỏ lớn hơn ở tốc độ lớn. Khi đó sự trượt không êm: hai bề mặt dính lại, trượt đi, rồi lại dính. Vĩ kéo trên dây đàn violin, cánh cửa kêu cót két và viên phấn rít trên bảng đều hoạt động theo cách này. Cũng hiện tượng dính và trượt ấy, ở quy mô một đứt gãy trong vỏ Trái Đất, gây ra động đất.
-- *[Chất bôi trơn]{.idx key="chất bôi trơn"}.* Một lớp dầu hay nước ngăn cách hai bề mặt. Khi đó lực ma sát phụ thuộc vào tốc độ và độ nhớt của lớp chất lỏng nhiều hơn là vào $F_N$. Nước đá gần điểm nóng chảy trơn vì được phủ một lớp mỏng nước hoặc phân tử lỏng lẻo; các nhà vật lý vẫn đang nghiên cứu lớp này hình thành như thế nào.
+- *[Chất bôi trơn]{.idx key="chất bôi trơn"}.* Một lớp dầu hay nước ngăn cách hai bề mặt. Khi đó lực ma sát phụ thuộc vào tốc độ và độ nhớt của lớp chất lỏng nhiều hơn là vào $F_N$. Nước đá gần điểm nóng chảy trơn vì được phủ một lớp mỏng nước hoặc phân tử lỏng lẻo; các nhà vật lí vẫn đang nghiên cứu lớp này hình thành như thế nào.
 - *Bề mặt sạch trong chân không.* Hai miếng kim loại cùng loại, sạch, đặt trong chân không có thể hàn dính vào nhau ở chỗ chúng chạm nhau, và $\mu$ có thể lớn hơn 1 rất nhiều.
 
 Trong mỗi trường hợp, lực vẫn có phương dọc theo bề mặt và ngược chiều với sự trượt, nhưng các quy tắc đơn giản @eq:static-friction và @eq:kinetic-friction không còn cho đúng độ lớn của nó.

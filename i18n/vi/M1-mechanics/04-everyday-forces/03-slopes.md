@@ -28,7 +28,7 @@ Trọng lượng trên mặt phẳng nghiêng góc $\theta$, được phân tíc
 
 *Không có ma sát.* Trên mặt băng chỉ có trọng lượng và phản lực pháp tuyến. Định luật 2 Newton theo trục $y$ cho $F_N - mg\cos\theta = 0$, và theo trục $x$ cho $mg\sin\theta = m a_x$. Vậy
 $$ F_N = mg\cos\theta, \qquad a = g\sin\theta. $$ {#eq:slope-frictionless}
-Phản lực pháp tuyến nhỏ hơn trọng lượng, và càng nhỏ khi mặt nghiêng càng dốc. Gia tốc không phụ thuộc vào khối lượng. [Galileo]{.idx} đã dùng kết quả này: một quả bóng lăn trên mặt nghiêng thoai thoải "rơi" đủ chậm để đo được thời gian. (Quả bóng lăn chậm hơn một chút so với khối gỗ trượt, vì một phần chuyển động của nó là chuyển động quay; Chương 8 cho hệ số này.)
+Phản lực pháp tuyến nhỏ hơn trọng lượng, và càng nhỏ khi mặt nghiêng càng dốc. Gia tốc không phụ thuộc vào khối lượng. [Galilei]{.idx key="Galileo"} đã dùng kết quả này: một quả bóng lăn trên mặt nghiêng thoai thoải "rơi" đủ chậm để đo được thời gian. (Quả bóng lăn chậm hơn một chút so với khối gỗ trượt, vì một phần chuyển động của nó là chuyển động quay; Chương 8 cho hệ số này.)
 
 *Có ma sát, vật đứng yên.* Khối gỗ đứng yên khi $F_{f,s} = mg\sin\theta$ và $F_{f,s} \le \mu_s F_N = \mu_s mg\cos\theta$. Giống như ở Mục 4.2, điều này cho $\tan\theta \le \mu_s$.
 

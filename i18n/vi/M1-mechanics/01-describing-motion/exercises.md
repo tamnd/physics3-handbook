@@ -70,8 +70,8 @@ Cây thước rơi dùng để đo thời gian phản ứng. Lúc đầu vạch 
 Cho $x(t) = x_0 + v_0 t + \tfrac12 a t^2$. Chứng tỏ rằng sai phân trung tâm $[x(t + \Delta t) - x(t - \Delta t)]/(2\,\Delta t)$ bằng $v(t)$ với mọi $\Delta t$, và sai phân tiến $[x(t + \Delta t) - x(t)]/\Delta t$ lớn hơn $v(t)$ một lượng $\tfrac12 a\,\Delta t$. Sai phân tiến cho đúng vận tốc tại thời điểm nào?
 :::
 
-::: exercise exr:galileo-odd (Các số lẻ của Galileo) {level=2 kind=data}
-Trên một trang ghi chép, tờ 107v, Galileo ghi lại các quãng đường của một quả cầu lăn từ trạng thái nghỉ xuống một mặt dốc, trong tám khoảng thời gian bằng nhau. Các quãng đường tính từ điểm xuất phát, theo đơn vị riêng của ông là punto, là 33, 130, 298, 526, 824, 1192, 1620 và 2104 [@drake1978]. (a) Tìm quãng đường đi được trong từng khoảng và chia cho quãng đường của khoảng đầu tiên. Bạn được những số nào? (b) Chia mỗi quãng đường tính từ điểm xuất phát cho $n^2$, với $n$ là số khoảng thời gian. (c) Các số liệu này ủng hộ quy luật chuyển động nào?
+::: exercise exr:galileo-odd (Các số lẻ của Galilei) {level=2 kind=data}
+Trên một trang ghi chép, tờ 107v, Galilei ghi lại các quãng đường của một quả cầu lăn từ trạng thái nghỉ xuống một mặt dốc, trong tám khoảng thời gian bằng nhau. Các quãng đường tính từ điểm xuất phát, theo đơn vị riêng của ông là punto, là 33, 130, 298, 526, 824, 1192, 1620 và 2104 [@drake1978]. (a) Tìm quãng đường đi được trong từng khoảng và chia cho quãng đường của khoảng đầu tiên. Bạn được những số nào? (b) Chia mỗi quãng đường tính từ điểm xuất phát cho $n^2$, với $n$ là số khoảng thời gian. (c) Các số liệu này ủng hộ quy luật chuyển động nào?
 :::
 
 ::: exercise exr:trapezoid-program (Tích phân một bản ghi bằng Go) {level=2 kind=computation}
