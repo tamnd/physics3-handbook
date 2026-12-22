@@ -1,0 +1,114 @@
+# F1, chapter 5, fig:bpi-matrix. The dimension matrix of the pendulum, as figs/F1/f1-05-matrix.py: a column for each
+# quantity of the list and a row for each of L, M and T, with the rank r, and under the line a basis of the null space
+# with the group of each vector. The reader puts each of T, L, m, g and theta_0 on the list or takes it off, and may
+# add the density rho and the viscosity eta of the air. The rank, the count k = n - r and the basis change with the
+# list. At the start values, the list T, L, m, g, theta_0, the picture is the still picture.
+inputs:
+  - key: uT
+    label:
+      en: "period <var>T</var> on the list (1) or not (0)"
+      vi: "chu kì <var>T</var> có trong danh sách (1) hay không (0)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: uL
+    label:
+      en: "length <var>L</var> on the list"
+      vi: "độ dài <var>L</var> có trong danh sách"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: um
+    label:
+      en: "mass <var>m</var> on the list"
+      vi: "khối lượng <var>m</var> có trong danh sách"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: ug
+    label:
+      en: "acceleration of free fall <var>g</var> on the list"
+      vi: "gia tốc rơi tự do <var>g</var> có trong danh sách"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: ut
+    label:
+      en: "amplitude <var>θ</var><sub>0</sub> on the list"
+      vi: "biên độ <var>θ</var><sub>0</sub> có trong danh sách"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: ur
+    label:
+      en: "density of the air <var>ρ</var> on the list"
+      vi: "khối lượng riêng của không khí <var>ρ</var> có trong danh sách"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: ue
+    label:
+      en: "viscosity of the air <var>η</var> on the list"
+      vi: "độ nhớt của không khí <var>η</var> có trong danh sách"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: n
+    label:
+      en: "quantities on the list, <var>n</var>"
+      vi: "số đại lượng trong danh sách, <var>n</var>"
+    unit: ""
+    digits: 0
+  - key: r
+    label:
+      en: "rank of the matrix, <var>r</var>"
+      vi: "hạng của ma trận, <var>r</var>"
+    unit: ""
+    digits: 0
+  - key: k
+    label:
+      en: "groups, <var>k</var> = <var>n</var> − <var>r</var>"
+      vi: "số nhóm, <var>k</var> = <var>n</var> − <var>r</var>"
+    unit: ""
+    digits: 0
+say:
+  count:
+    en: "The matrix has {n} columns and the rank {r}, so a basis of the null space has {k} vectors. A group holds T, so the period follows from the other quantities up to a function of the other groups."
+    vi: "Ma trận có {n} cột và hạng {r}, nên một cơ sở của không gian không gồm {k} vectơ. Một nhóm chứa T, nên chu kì suy ra từ các đại lượng khác, sai khác một hàm của các nhóm còn lại."
+  lost:
+    en: "The rank is {r} and there are {k} groups, but no group holds T. No other quantity on the list has the dimension T, so the list cannot give the period. Put g back."
+    vi: "Hạng là {r} và có {k} nhóm, nhưng không nhóm nào chứa T. Không đại lượng nào khác trong danh sách có thứ nguyên T, nên danh sách không cho được chu kì. Hãy đặt g trở lại."
+  noT:
+    en: "The period T is not on the list. The rank is {r} and there are {k} groups, but none of them can give the period."
+    vi: "Chu kì T không có trong danh sách. Hạng là {r} và có {k} nhóm, nhưng không nhóm nào cho được chu kì."
+  none:
+    en: "The rank {r} is equal to the number of columns, so the null space holds only the zero vector. The list has no group."
+    vi: "Hạng {r} bằng số cột, nên không gian không của ma trận chỉ chứa vectơ không. Danh sách không có nhóm nào."
+checks:
+  # The start values: eq:bpi-pendulum-matrix and ex:bpi-pendulum-null, the rank r = 3 and the two vectors
+  # (2, -1, 0, 1, 0) and (0, 0, 0, 0, 1), the groups T^2 g/L and theta_0
+  - in: {}
+    out: {n: 5, r: 3, k: 2, say: count}
+  # Without theta_0: the one group T^2 g/L of sec:bpi-pendulum-groups
+  - in: {ut: 0}
+    out: {n: 4, r: 3, k: 1, say: count}
+  # Without g: only theta_0 is left as a group, and T cannot be found
+  - in: {ug: 0}
+    out: {n: 4, r: 3, k: 1, say: lost}
+  # Without T: the groups of the other quantities only
+  - in: {uT: 0}
+    out: {n: 4, r: 3, k: 1, say: noT}
+  # With the density and the viscosity of the air: seven quantities, the rank 3 and four groups
+  - in: {ur: 1, ue: 1}
+    out: {n: 7, r: 3, k: 4, say: count}
+  # The three quantities T, L, m: the rank 3 and no group
+  - in: {ug: 0, ut: 0}
+    out: {n: 3, r: 3, k: 0, say: none}
