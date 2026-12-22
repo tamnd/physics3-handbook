@@ -452,19 +452,29 @@
 - id: proper-motion
   term:
     en: proper motion
+    vi: chuyển động riêng
   forms:
     en: [proper motions]
-  home: A1/06-distances-to-the-stars
+    vi: [các chuyển động riêng]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: []
 - id: tangential-velocity
   term:
     en: tangential velocity
-  home: A1/06-distances-to-the-stars
+    vi: vận tốc tiếp tuyến
+  forms:
+    en: [tangential velocities]
+    vi: [các vận tốc tiếp tuyến]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: [proper-motion, parallax]
 - id: space-velocity
   term:
     en: space velocity
-  home: A1/06-distances-to-the-stars
+    vi: vận tốc không gian
+  forms:
+    en: [space velocities]
+    vi: [các vận tốc không gian]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: [tangential-velocity, radial-velocity]
 # A1 chapter 6, sections 05 and 07 (part C)
 - id: absolute-magnitude

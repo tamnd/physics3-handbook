@@ -3925,6 +3925,81 @@
   name: standard error of the parallax
   dim: 1
   unit: rad
+# A1 chapter 6, sections 03 and 04 (part B)
+- symbol: \mu
+  name: proper motion
+  dim: T^-1
+  unit: rad/s
+  home: A1/06-distances-to-the-stars
+- symbol: v_\mathrm{t}
+  name: tangential velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: v_\mathrm{r}
+  name: radial velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: v
+  name: space velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: \theta
+  name: angle between the velocity of a star and the line of sight
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \sigma_\varpi
+  name: uncertainty of a parallax
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \varpi_0
+  name: true parallax of a star
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \bar\varpi
+  name: mean parallax of a sample of stars
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: Z
+  name: parallax zero point
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: s
+  name: standard deviation of a set of parallaxes
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: G
+  name: magnitude in the band G of Gaia
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: N
+  name: number of stars or of photons
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: f
+  name: relative error of a parallax
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \varepsilon
+  name: relative error of one measured parallax
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{min}
+  name: closest distance of a star to the Sun
+  dim: L
+  unit: m
   home: A1/06-distances-to-the-stars
 - symbol: I
   name: electric current

@@ -644,3 +644,19 @@ width of a photo in pixels: chiều rộng của ảnh tính bằng điểm ản
 field of view across the width of a photo: trường nhìn theo chiều rộng của ảnh
 angle of a baseline from square on: góc lệch của đường đáy so với phương vuông góc
 angle of a direction from the axis of a camera: góc của một hướng so với trục của máy ảnh
+# A1 chapter 6, sections 03 and 04 (part B)
+proper motion: chuyển động riêng
+tangential velocity: vận tốc tiếp tuyến
+radial velocity: vận tốc xuyên tâm
+space velocity: vận tốc không gian
+angle between the velocity of a star and the line of sight: góc giữa vận tốc của một ngôi sao và đường ngắm
+uncertainty of a parallax: độ bất định của một thị sai
+true parallax of a star: thị sai thật của một ngôi sao
+mean parallax of a sample of stars: thị sai trung bình của một mẫu sao
+parallax zero point: điểm không của thị sai
+standard deviation of a set of parallaxes: độ lệch chuẩn của một tập thị sai
+magnitude in the band G of Gaia: cấp sao trong dải G của Gaia
+number of stars or of photons: số ngôi sao hoặc số photon
+relative error of a parallax: sai số tương đối của một thị sai
+relative error of one measured parallax: sai số tương đối của một thị sai đo được
+closest distance of a star to the Sun: khoảng cách gần nhất của một ngôi sao đến Mặt Trời
