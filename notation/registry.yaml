@@ -115,6 +115,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the number of turns of the tube
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the yearly number of earthquakes of magnitude M or more'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -185,6 +188,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the level of a tube in a network'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'a factor by which x grows'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -473,6 +479,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the period of a train of pulses'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the period of an orbit, or the return time of earthquakes'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -662,6 +671,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the thickness of the foil'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'Student''s factor for a band of 95 %'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -771,6 +783,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the mass of an animal'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the mass of an animal'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -844,6 +859,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the number of atoms per unit volume'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the number of points of the data'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -959,6 +977,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: an eigenvalue, the rate of a motion
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the wavelength of a wave on water'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1004,6 +1025,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'a share of the disc of the atom, $b^2/R^2$, or the inverse distance $1/r$'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the standard uncertainty of a fitted value'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1079,6 +1103,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the constant of an allometric law'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the constant of a power law'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1277,6 +1304,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the molar mass
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the magnitude of an earthquake'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1443,6 +1473,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the standard deviation of the residuals'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the standard deviation of the residuals'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1478,6 +1511,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the logarithm of the mass in the lab'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the logarithm of x'
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -1625,6 +1661,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the metabolic rate'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the power of an animal at rest'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2206,6 +2245,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the sum of the squares of the residuals'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the sum of the squares of the residuals'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -2245,6 +2287,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon before the collision'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the energy of an earthquake'
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -2533,6 +2578,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the intercept of a fitted line'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the size of an orbit, or the intercept of a fitted line'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -2561,6 +2609,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the mass of the large claw of a crab'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the second quantity of a power law'
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -2616,6 +2667,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the logarithm of the power in the lab'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the logarithm of y'
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -2781,6 +2835,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the impact parameter'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the slope of a fitted line, or the b-value of earthquakes'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -3497,6 +3554,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the mass of the body of a crab without the large claw'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the first quantity of a power law'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -3530,6 +3590,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the exponent of an allometric law'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the exponent of a power law'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -5544,4 +5607,21 @@ symbols:
   - latex: 'S_{XX}'
     macro: 'S_{XX}'
     meaning: 'the sum of the squares of the deviations of X from its mean'
+    volume: F1
+    local:
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the sum of the squares of the deviations of X from its mean'
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 9
+  - latex: '\alpha_\text{loc}'
+    macro: '\alpha_\text{loc}'
+    meaning: 'the local slope of a curve on a log-log plot'
+    volume: F1
+  - latex: 'S_{XY}'
+    macro: 'S_{XY}'
+    meaning: 'the sum of the products of the deviations of X and Y from their means'
+    volume: F1
+  - latex: 'r_i'
+    macro: 'r_i'
+    meaning: 'the residual of a point'
     volume: F1

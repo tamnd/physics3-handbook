@@ -52,7 +52,7 @@ So a straight line on a log-log plot is evidence of a power law, but weak eviden
 
 ## The range of a law
 
-No power law in nature holds for all $x$. Waves on water have a speed that grows as $\lambda^{1/2}$ for long waves and falls as $\lambda^{-1/2}$ for short ripples, and the two laws meet at 17 mm (@sec:dan-waves). Chapter 8 found that the exponent of the power of mammals rises from about 0.5 for a shrew to about 1 for an elephant. A power law is a model of the data over a range, and its exponent belongs to that range.
+No power law in nature holds for all $x$. The speed of waves on water grows as $\lambda^{1/2}$ for long waves and falls as $\lambda^{-1/2}$ for short ripples. The two laws meet at 17 mm (@sec:dan-waves). Chapter 8 found that the exponent of the power of mammals rises from about 0.6 for a shrew to about 1 for an elephant. A power law is a model of the data over a range, and its exponent belongs to that range.
 
 The counts of @fig:pwl-opening show both ends of a range. Below magnitude 4.4 they fall, because the catalogue misses many small earthquakes, not because nature changes. Gutenberg and Richter found that the counts of the largest earthquakes, above magnitude 8.5, fall faster than their law [@gutenberg1949]. So write each power law with the range of its data, and do not use it far outside that range.
 

@@ -188,7 +188,7 @@
     vi: luật lũy thừa
   forms:
     en: [power laws]
-  home: F1/09-power-laws
+  home: F1/09-power-laws/01-pwl-log-log
   prerequisites: [scaling-exponent, logarithmic-scale]
 - id: power-law-tail
   term:
@@ -200,7 +200,7 @@
   term:
     en: Gutenberg-Richter law
     vi: định luật Gutenberg-Richter
-  home: F1/09-power-laws
+  home: F1/09-power-laws/03-pwl-gutenberg-richter
   prerequisites: [power-law-tail]
 - id: fractal-dimension
   term:

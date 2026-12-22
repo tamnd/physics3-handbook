@@ -8,7 +8,7 @@ Small earthquakes are common and large ones are rare. Seismologists need to know
 
 The size of an earthquake is given by its magnitude $M$. A step of one unit of magnitude means about ten times the amplitude of the waves, and about 32 times the energy [@usgs2017comcat]. So the magnitude is a logarithm of the energy $E$ of the earthquake:
 $$ \log_{10} E = 1.5 \, M + \text{const} , $$ {#eq:pwl-energy}
-because $10^{1.5} = 31.6$. There are several types of magnitude, each found from a different kind of wave. They agree within a few tenths for earthquakes of middle size, but can differ by more than a unit for very small and very large ones [@usgs2017comcat]. For large earthquakes the catalogue prefers the moment magnitude $M_\text{w}$. It comes from the area of the fault that slipped and the mean distance of the slip [@usgs2017comcat].
+because $10^{1.5} = 31.6$. There are several types of magnitude, each found from a different kind of wave. They agree within a few tenths for earthquakes of middle size, but can differ by more than a unit for the smallest and the largest ones [@usgs2017comcat]. For large earthquakes the catalogue prefers the moment magnitude $M_\text{w}$. It comes from the area of the fault that slipped and the mean distance of the slip [@usgs2017comcat].
 
 The data set `usgs-comcat` holds five years of ComCat, the catalogue of the earthquakes of the world of the U.S. Geological Survey [@usgs2017comcat]. It has 76 783 earthquakes of magnitude 4.0 or more from 2019 to 2023, and 8840 of magnitude 5.0 or more. @fig:pwl-map shows where the largest of them happened.
 
@@ -62,7 +62,7 @@ The $b$-value of the world is near 1, a little above the 0.90 of Gutenberg and R
 
 The fit gave $b = 1.030 \pm 0.007$. Is the uncertainty right? Look at the points of the fit. Each point counts all the earthquakes of magnitude $M$ or more. So the point at 6.0 holds every earthquake of the point at 6.1, and 31 more. The points share their data, and their scatter is not independent. This breaks condition 2 of @sec:pwl-least-squares.
 
-The data show the effect. Fit each year of the catalogue alone, from 5.5 to 7.0. The five years give $b$-values from 0.94 to 1.13, and least squares gives each of them an uncertainty of only 0.01 to 0.03. The five values have a standard deviation of 0.08, about five times the typical uncertainty of one of them. Clauset, Shalizi and Newman warn that the uncertainty of a least-squares fit to a cumulative count is often far too small [@clauset2009]. A later section of this chapter gives a better method, the method of maximum likelihood, with an honest uncertainty.
+The data show the effect. Fit each year of the catalogue by itself, from 5.5 to 7.0. The five years give $b$-values from 0.94 to 1.13, and least squares gives each of them an uncertainty of only 0.01 to 0.03. The five values have a standard deviation of 0.08, about five times the typical uncertainty of one of them. Clauset, Shalizi and Newman warn that the uncertainty of a least-squares fit to a cumulative count is often far too small [@clauset2009]. A later section of this chapter gives a better method, the method of maximum likelihood, with an honest uncertainty.
 
 ## The return time
 
