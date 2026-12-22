@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.16] - 2026-12-23
+
 ### Added
 
 - B1 chapter 5, "Bicycles and balance", part A (en, vi) (#716): the opening and three sections on the bicycle as an upside down pendulum with the time to fall, steering the contacts under the centre of mass and the rule of the two tracks, the steady turn with its free-body diagram, $\tan\phi = v^2/(\const{g}R)$, friction and the largest lean, countersteering, and the steering geometry with the head angle, the fork offset, the trail and the normal trail, the steer torque of a lean and negative trail; 13 exercises with solutions, 17 figures, and the vi text and figures.
