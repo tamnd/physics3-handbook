@@ -1,7 +1,7 @@
 ---
 title: Tiết diện tán xạ
 source: content/Q1-modern-physics/06-nucleus/04-rth-cross-section.md
-source_hash: "0b0ae826"
+source_hash: "f9b17655"
 translator: agent
 reviewed_by: ""
 ---
