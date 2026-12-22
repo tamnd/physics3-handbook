@@ -236,6 +236,9 @@ symbols:
       # F1 chapter 6, Similarity and models
       - scope: F1/06-similarity
         meaning: 'the weight of a stack of cases'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the sum of the weights $w_i$'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -726,6 +729,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the half-width of a strip'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the distance from the top of the bag to the centre of mass'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -745,6 +751,10 @@ symbols:
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
     volume: E1
+    local:
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the slope of a line forced through the origin'
   - latex: '\lambda'
     meaning: the linear charge density
     volume: E1
@@ -993,6 +1003,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the measured length, pivot to the top of the bag'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1172,6 +1185,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the scatter of the points about the line, $\sqrt{\sum d_i^2/(n - 2)}$'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1792,6 +1808,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the intercept of the fitted line'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1835,6 +1854,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the entropy of radiation
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the sum of the squared residuals'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -1842,6 +1864,9 @@ symbols:
     local:
       - scope: F3/02-series
         meaning: the position of a stable equilibrium
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'a chosen value of $x$'
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -2189,6 +2214,10 @@ symbols:
     macro: 'y_0'
     meaning: the shape of a string at the start
     volume: M2
+    local:
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the value of the fitted line at $x_0$'
   - latex: 'u_0'
     macro: 'u_0'
     meaning: the velocity of a string at the start
@@ -2252,6 +2281,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the length of a simple pendulum, pivot to centre of mass'
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -3290,6 +3322,9 @@ symbols:
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the $i$th result of one measurand'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the $x$ of the $i$th point of a straight-line fit'
   - latex: '\delta_\mathrm{c}'
     macro: '\delta_\mathrm{c}'
     meaning: 'the class correction of a tape'
@@ -3351,6 +3386,10 @@ symbols:
     meaning: 'the weighted mean of results'
     concept: weighted-mean
     volume: F2
+    local:
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the weighted mean of the $x_i$, the centroid of a fit'
   - latex: 'R_\mathrm{B}'
     macro: 'R_\mathrm{B}'
     meaning: 'the Birge ratio, $\sqrt{\chi^2/(n - 1)}$'
@@ -3551,6 +3590,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the second coefficient of the curve of a platinum sensor
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the slope of the fitted line'
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -4037,11 +4079,18 @@ symbols:
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the correlation coefficient of two estimates'
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the correlation coefficient of the intercept and the slope'
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'
     meaning: 'the standard uncertainty of $x$; with two arguments, the covariance of their errors'
     concept: measurement-uncertainty-f2
     volume: F2
+    local:
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: 'the covariance of the intercept and the slope'
   - latex: '\Delta\nu_\mathrm{Cs}'
     meaning: the hyperfine transition frequency of caesium-133
     concept: si-defining-constant
@@ -4262,3 +4311,19 @@ symbols:
     macro: 't_\text{push}'
     meaning: 'the time of the push of a jump'
     volume: F1
+  # F2 Measurement and Uncertainty, chapter 9
+  - latex: 'y_i'
+    meaning: 'the $y$ of the $i$th point of a straight-line fit'
+    volume: F2
+  - latex: 'd_i'
+    meaning: 'the residual of the $i$th point, $y_i - A - Bx_i$'
+    volume: F2
+  - latex: '\bar{y}_\mathrm{w}'
+    meaning: 'the weighted mean of the $y_i$, the centroid of a fit'
+    volume: F2
+  - latex: 'S_{xx}'
+    meaning: 'the weighted sum of squares of $x_i - \bar{x}_\mathrm{w}$'
+    volume: F2
+  - latex: 'u_\mathrm{eff}'
+    meaning: 'the effective standard uncertainty of a point with errors in $x$ and $y$'
+    volume: F2
