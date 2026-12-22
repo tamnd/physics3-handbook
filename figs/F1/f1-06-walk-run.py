@@ -28,8 +28,8 @@ def walk_run_fig(c):
            xticklabels=["0", "2", "4", "6", "8", "10"], yticklabels=["0", "1", "2", "3"])
     c.path([f(g, walk_run(LEG_KRAM, g)) for g in GS], color="accent", width=1.2)
     c.path([f(g, walk_run(LEG_KRAM, g, 1.0)) for g in GS], color="ink", width=0.9, dash="dashed")
-    c.text(f(10, walk_run(LEG_KRAM, 10)), r"$\mathrm{Fr} = 0.5$", pos="below left", gap=6)
-    c.text(f(8.6, walk_run(LEG_KRAM, 8.6, 1.0)), r"$\mathrm{Fr} = 1$", pos="above left", gap=5)
+    c.text(f(10, walk_run(LEG_KRAM, 10)), r"$\mathrm{Fr} = 0.5$", pos="right", gap=4, color="accent")
+    c.text(f(10, walk_run(LEG_KRAM, 10, 1.0)), r"$\mathrm{Fr} = 1$", pos="right", gap=4)
     for frac, v, _ in KRAM:
         f.mark(frac * G_KRAM, v, color="ink", r=2.2)
     c.path([f(G_MOON, DEWITT_V - DEWITT_SD), f(G_MOON, DEWITT_V + DEWITT_SD)], color="ink", width=0.7)

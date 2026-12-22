@@ -1,7 +1,7 @@
 """F1, Chapter 6, fig:smy-ship-drag. Froude's method on the friction line of towing tanks. The line is the ITTC 1957
 line C_F = 0.075/(log10 Re - 2)^2. The model of sec:smy-model-tests and its ship have one Froude number, so they have
-one residual part C_R; each total C_T = C_F + C_R sits C_R above the line at its own Re. The value of C_R, 0.0010, is
-chosen for the drawing.
+one residual part C_R; each total C_T = C_F + C_R sits C_R above the line at its own Re. C_R is the value of
+ex:smy-froude-method, from the measured drag of the model.
 """
 
 import math
@@ -9,10 +9,9 @@ import math
 from phb.figlib import FULL, figure
 
 from _f1_01 import Frame, log_ticks
-from _f1_06 import RE_MODEL, RE_SHIP, cf_ittc
+from _f1_06 import C_R, RE_MODEL, RE_SHIP, cf_ittc
 
 XR, YR = (1e6, 1e10), (0.0, 0.006)
-C_R = 0.0010
 RES = [10 ** (6 + 4 * k / 120) for k in range(121)]
 
 ALT = ("A graph of a drag coefficient C, from 0 to 0.006 up, against the Reynolds number Re on a log axis from 10 to "

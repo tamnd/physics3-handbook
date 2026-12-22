@@ -102,11 +102,19 @@ def cf_ittc(re: float) -> float:
 
 assert abs(cf_ittc(RE_MODEL) - 0.00299) < 5e-6 and abs(cf_ittc(RE_SHIP) - 0.00134) < 5e-6
 
-# the car of Chapter 5 (4.5 m at 30 m/s) as a model 1:4 in the same air
-CAR_L, CAR_V, CAR_LAM = 4.5, 30.0, 4.0
-CAR_VM = CAR_V * CAR_LAM
-assert CAR_VM == 120 and abs(CAR_VM / C_SOUND - 0.35) < 5e-3
-assert abs(reynolds(CAR_V, CAR_L, NU_AIR) - 8.98e6) < 5e3
+# Froude's method for the ship: wetted area 12 500 m^2, the model's measured drag 29.0 N in fresh water at 20 C
+S_SHIP, F_MODEL, RHO_FRESH, RHO_SEA = 12500.0, 29.0, 998.0, 1025.0
+S_MODEL = S_SHIP / LAM**2
+CT_MODEL = F_MODEL / (0.5 * RHO_FRESH * MODEL_V**2 * S_MODEL)
+C_R = CT_MODEL - cf_ittc(RE_MODEL)
+CT_SHIP = cf_ittc(RE_SHIP) + C_R
+F_SHIP = CT_SHIP * 0.5 * RHO_SEA * SHIP_V**2 * S_SHIP
+F_NAIVE = F_MODEL * (RHO_SEA / RHO_FRESH) * LAM**3              # all of the drag scaled as if it were C_R
+assert S_MODEL == 5.0 and abs(CT_MODEL - 0.00404) < 5e-6 and abs(C_R - 0.00104) < 5e-6
+assert abs(CT_SHIP - 0.00238) < 5e-6 and abs(F_SHIP - 2.20e6) < 5e3 and abs(F_SHIP * SHIP_V - 26.4e6) < 5e4
+assert abs(F_NAIVE - 3.72e6) < 5e3 and abs(F_NAIVE / F_SHIP - 1.69) < 5e-3
+assert abs(1.526e-3 / 13534 - 1.1e-7) < 5e-9 and abs(cf_ittc(1e8) - 0.00208) < 5e-6
+
 
 # ------------------------------------------------------------------------------------------ rowing, McMahon (1971)
 ROWING_CSV = os.path.join(HERE, "..", "..", "data", "F1", "rowing-times", "extract", "times.csv")
@@ -127,7 +135,12 @@ ROW_FIT_W = fit([math.log10(n) for n, _ in ROW_W], [math.log10(v) for _, v in RO
 assert [n for n, _ in ROW_M] == [1, 2, 4, 8] and abs(ROW_M[0][1] - 5.118) < 5e-4 and abs(ROW_M[-1][1] - 6.294) < 5e-4
 assert abs(ROW_FIT_M[0] - 0.102) < 5e-4 and abs(ROW_FIT_M[1] - 0.0055) < 5e-5
 assert abs(ROW_FIT_W[0] - 0.098) < 5e-4 and abs(ROW_FIT_W[1] - 0.0097) < 5e-5
-assert abs(ROW_M[-1][1] / ROW_M[0][1] - 1.23) < 5e-3 and abs(8 ** (1 / 9) - 1.26) < 5e-3 and abs(8 ** (1 / 7) - 1.35) < 5e-3
+ROW_T8 = 2000 / ROW_M[0][1] / 8 ** (1 / 9)                       # the eight predicted from the single, in s
+assert abs(ROW_T8 - 310.1) < 0.05 and abs(2000 / ROW_M[-1][1] / ROW_T8 - 1.025) < 5e-4
+assert abs((1 / 9 - ROW_FIT_M[0]) / ROW_FIT_M[1] - 1.65) < 5e-3
+assert abs((1 / 9 - ROW_FIT_W[0]) / ROW_FIT_W[1] - 1.31) < 5e-3
+assert abs(ROW_M[-1][1] / ROW_M[0][1] - 1.23) < 5e-3
+assert abs(8 ** (1 / 9) - 1.26) < 5e-3 and abs(8 ** (1 / 7) - 1.35) < 5e-3
 
 # ------------------------------------------------------------------------------------------ the lab: paper cases
 # SIMULATED readings: quadratic drag with v_t = 1.05 m/s for one case and v_t = 1.05 sqrt(n) m/s for n cases,
@@ -161,3 +174,10 @@ LAB_AT1M9 = math.sqrt(1 - math.exp(-2 * G_N * 1.0 / (3 * LAB_VT1) ** 2))
 assert abs(LAB_PTS[0][1] - 1.054) < 5e-4 and abs(LAB_PTS[-1][1] - 3.04) < 5e-3
 assert abs(LAB_FIT[0] - 0.484) < 5e-4 and abs(LAB_FIT[1] - 0.007) < 5e-4
 assert abs(LAB_FIT4[0] - 0.50) < 5e-3 and abs(LAB_LAST9 - 0.969) < 5e-4 and abs(LAB_AT1M9 - 0.928) < 5e-4
+assert abs(math.sqrt(1 - math.exp(-2 * G_N * 0.2 / 1.0)) - 0.99) < 5e-3 and abs(1.0 / (2 * G_N) - 0.05) < 5e-3
+assert abs((3 * LAB_VT1) ** 2 / (2 * G_N) - 0.51) < 5e-3 and abs(reynolds(1.0, 0.07, NU_AIR) - 4.7e3) < 50
+assert all(1.0 / (fall_time(2.0, LAB_VT1 * math.sqrt(n)) - fall_time(1.0, LAB_VT1 * math.sqrt(n)))
+           / (LAB_VT1 * math.sqrt(n)) > 0.998 for n in (1, 2, 4))
+assert abs((0.5 - LAB_FIT[0]) / LAB_FIT[1] - 2.3) < 0.05
+assert abs(RE_LADDER['ball'] / RE_LADDER['fly'] - 150) < 0.5
+assert abs(RE_LADDER['swimmer'] / RE_LADDER['car'] - 0.30) < 5e-3
