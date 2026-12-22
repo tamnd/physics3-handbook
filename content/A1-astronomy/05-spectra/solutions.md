@@ -79,7 +79,7 @@ Observer 1 sees the hot star through the cooler gas: the continuous spectrum of 
 ## Lab: a DVD spectroscope
 
 ::: answer exr:spc-lab-grating
-(a) $\alpha = \qty{33.37}{°}$. (b) At $\qty{-8.63}{°}$ and $\qty{8.63}{°}$, 910 pixels apart. (c) No, but only just.
+(a) $\alpha = \qty{33.37}{°}$. (b) At $\qty{-8.63}{°}$ and $\qty{8.63}{°}$, 910 pixels apart. (c) No, by about 30 pixels.
 :::
 
 ::: solution exr:spc-lab-grating
@@ -100,10 +100,14 @@ Observer 1 sees the hot star through the cooler gas: the continuous spectrum of 
 (d) The yellow line of helium, D3 at $\qty{587.562}{nm}$, lies $\qty{1.433}{nm}$ from D2 at $\qty{588.995}{nm}$. That is $1.433/0.244 = 5.9$ pixels, more than the width of a line, about 4 pixels, so the photo shows two lines. In the same photo both lines use the same calibration at nearly the same pixel, so only the two reading errors count in their separation: $\sigma = \qty{0.244}{nm} \times \sqrt{2} = \qty{0.35}{nm}$. The readings 2262 and 2268 give $6 \times \qty{0.24410}{nm} = \qty{1.46}{nm} \pm \qty{0.35}{nm}$, which agrees with NIST.
 :::
 
+::: answer exr:spc-lab-doppler
+(a) $\qty{111.5}{km/s}$. (b) 0.018 pixel. (c) 0.27 pixel; about a hundred photos, with the phone kept still to much less than $\qty{0.005}{°}$.
+:::
+
 ::: hint exr:spc-lab-doppler
 (a) Set the shift $\lambda v_\mathrm{r}/c$ equal to the step $k$ of one pixel. (c) The mean of $N$ readings, each with the error $\sigma$, has the error $\sigma/\sqrt{N}$.
 :::
 
 ::: solution exr:spc-lab-doppler
-(a) One pixel is $k = \qty{0.2441}{nm}$, so $v_\mathrm{r} = c\,k/\lambda = \qty{299792}{km/s} \times \qty{0.2441}{nm}/\qty{656.279}{nm} = \qty{111.5}{km/s}$, with $c = \const{c}$. (b) $\qty{2}{km/s}$ is $2/111.5 = 0.018$ pixel, far less than the width of a line. No single photo shows it. (c) The shift is $\qty{656.279}{nm} \times \qty{29.8}{km/s}/\qty{299792}{km/s} = \qty{0.0652}{nm}$, or $0.0652/0.2441 = 0.27$ pixel. A third of it is 0.089 pixel, so $1/\sqrt{N} = 0.089$ and $N = 126$, of the order of a hundred photos. A turn of the phone by the angle $\Delta\theta$ moves every line by $f\,\Delta\theta$ pixels, so the shift itself, 0.27 pixel, is a turn of $0.27/3000 = \qty{9e-5}{rad}$, or $\qty{0.005}{°}$. Between the photos the phone must keep still to much less than this, or each photo needs its own lamp of mercury for a new calibration.
+(a) One pixel is $k = \qty{0.2441}{nm}$, so $v_\mathrm{r} = c\,k/\lambda = \const{c} \times \qty{0.2441}{nm}/\qty{656.279}{nm} = \qty{111.5}{km/s}$. (b) $\qty{2}{km/s}$ is $2/111.5 = 0.018$ pixel, far less than the width of a line. No single photo shows it. (c) The shift is $\qty{656.279}{nm} \times \qty{29.8}{km/s}/\const{c} = \qty{0.0652}{nm}$, or $0.0652/0.2441 = 0.27$ pixel. A third of it is 0.089 pixel, so $1/\sqrt{N} = 0.089$ and $N = 126$, of the order of a hundred photos. A turn of the phone by the angle $\Delta\theta$ moves every line by $f\,\Delta\theta$ pixels, so the shift itself, 0.27 pixel, is a turn of $0.27/3000 = \qty{9e-5}{rad}$, or $\qty{0.005}{°}$. Between the photos the phone must keep still to much less than this, or each photo needs its own lamp of mercury for a new calibration.
 :::
