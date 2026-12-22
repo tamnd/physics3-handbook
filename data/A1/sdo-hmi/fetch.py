@@ -75,7 +75,7 @@ OTHER = 13667  # the other spot, where it is on the disk (within 75 degrees of t
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "sdo-hmi")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 UMBRA, MIN_PX, MIN_PX_256 = 0.7, 20, 2
 
 # Where IPv6 does not work, urllib waits for its time-out before it tries IPv4. So try IPv4 first.

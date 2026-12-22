@@ -18,7 +18,7 @@ $$ w_\mathrm{i} + w_\mathrm{r} = w_\mathrm{t} . $$
 Điều kiện thứ hai là [định luật 2 Newton]{.idx} cho nút. Nút không có khối lượng, nên hợp lực tác dụng lên nó bằng không. Dọc theo $x$, hai lực kéo đều bằng $F_\mathrm{T}$ và triệt tiêu nhau. Dọc theo $y$, sợi dây bên phải kéo nút với lực $F_\mathrm{T}\,\partial y/\partial x$ ở phía của nó, và sợi dây bên trái với lực $-F_\mathrm{T}\,\partial y/\partial x$ ở phía của nó. Vậy độ dốc ở hai phía là như nhau.
 
 Bây giờ viết mỗi độ dốc theo một vận tốc. Một sóng chuyển động sang phải có $\partial y/\partial x = -(1/v)\,\partial y/\partial t$, và một sóng chuyển động sang trái có $\partial y/\partial x = +(1/v)\,\partial y/\partial t$. Các độ dốc bằng nhau cho
-$$ \frac{F_\mathrm{T}}{v_1}\,(w_\mathrm{i} - w_\mathrm{r}) = \frac{F_\mathrm{T}}{v_2}\,w_\mathrm{t} , \qquad\text{that is,}\qquad Z_1\,(w_\mathrm{i} - w_\mathrm{r}) = Z_2\,w_\mathrm{t} , $$
+$$ \frac{F_\mathrm{T}}{v_1}\,(w_\mathrm{i} - w_\mathrm{r}) = \frac{F_\mathrm{T}}{v_2}\,w_\mathrm{t} , \qquad\text{tức là}\qquad Z_1\,(w_\mathrm{i} - w_\mathrm{r}) = Z_2\,w_\mathrm{t} , $$
 với $Z = F_\mathrm{T}/v$ từ @eq:trw-z. Thay $w_\mathrm{t}$ từ điều kiện thứ nhất vào điều kiện thứ hai: $Z_1(w_\mathrm{i} - w_\mathrm{r}) = Z_2(w_\mathrm{i} + w_\mathrm{r})$. Giải ra $w_\mathrm{r}$, rồi dùng điều kiện thứ nhất để tìm $w_\mathrm{t}$.
 :::
 
@@ -49,7 +49,7 @@ Chương trình `sims/M2/join` giải từng bước phương trình sóng trên
 ## Năng lượng tại chỗ nối
 
 Nút không có khối lượng, nên nó không tích trữ năng lượng. Toàn bộ công suất đi vào phải đi ra trong hai sóng kia. @sec:trw-impedance đã tìm ra rằng một sóng trên sợi dây mang công suất $Zw^2$, trong đó $w$ là vận tốc mà nó truyền cho sợi dây. Vậy
-$$ Z_1 w_\mathrm{i}^2 = Z_1 w_\mathrm{r}^2 + Z_2 w_\mathrm{t}^2 , \qquad\text{that is,}\qquad \mathcal{R}^2 + \frac{Z_2}{Z_1}\,\mathcal{T}^2 = 1 . $$ {#eq:trw-energy}
+$$ Z_1 w_\mathrm{i}^2 = Z_1 w_\mathrm{r}^2 + Z_2 w_\mathrm{t}^2 , \qquad\text{tức là}\qquad \mathcal{R}^2 + \frac{Z_2}{Z_1}\,\mathcal{T}^2 = 1 . $$ {#eq:trw-energy}
 Hãy kiểm tra nó bằng @eq:trw-coefficients: $(Z_1 - Z_2)^2 + 4Z_1Z_2 = (Z_1 + Z_2)^2$. Các hệ số [bảo toàn năng lượng]{.idx key="năng lượng!bảo toàn tại chỗ nối"}, dù không có điều kiện năng lượng nào được đưa vào chúng. Một xung truyền qua cao hơn xung tới không tạo ra năng lượng: khi $Z_2 < Z_1$, thừa số $Z_2/Z_1$ làm phần của nó nhỏ hơn 1.
 
 @fig:trw-rt-ratio và @fig:trw-energy-fractions vẽ @eq:trw-coefficients và @eq:trw-energy. Các phần năng lượng như nhau với $Z_2/Z_1$ và với $Z_1/Z_2$: trên thang logarit các đường cong đối xứng qua tỉ số 1. Một sóng đi qua nút từ sợi dây nặng sang sợi dây nhẹ mất một phần năng lượng bằng phần mà một sóng đi theo chiều ngược lại mất. Các hệ số thì không đối xứng: chỉ dấu của $\mathcal{R}$ cho biết sợi dây nào nặng hơn.

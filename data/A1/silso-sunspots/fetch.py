@@ -37,7 +37,7 @@ END = (2026, 11)            # the last month in the files on 2026-12-22
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "silso-sunspots")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 
 
 def get(key: str) -> str:

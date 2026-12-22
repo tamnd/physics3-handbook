@@ -72,7 +72,7 @@ $$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{y_0w_0}{\sqrt{w_0^2 + 
 Tại $t = 0$ biểu thức này là @eq:dsp-gauss-packet, điều đó kiểm tra lại các biên độ ở @eq:dsp-gauss-spectrum. Đường bao là độ lớn của số phức trong ngoặc. Độ lớn của $e^{z}$ là $e^{\mathrm{Re}\,z}$, và
 $$ \mathrm{Re}\,\frac{1}{w_0^2 + 2i\omega''t} = \frac{w_0^2}{w_0^4 + 4\omega''^2t^2}. $$
 Vậy đường bao là một hàm Gauss $e^{-\xi^2/w^2}$ với
-$$ w^2 = \frac{w_0^4 + 4\omega''^2t^2}{w_0^2}, \qquad\text{that is}\qquad w(t) = w_0\sqrt{1 + \left(\frac{t}{t_\mathrm{s}}\right)^2}, \quad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|}. $$ {#eq:dsp-packet-width}
+$$ w^2 = \frac{w_0^4 + 4\omega''^2t^2}{w_0^2}, \qquad\text{tức là}\qquad w(t) = w_0\sqrt{1 + \left(\frac{t}{t_\mathrm{s}}\right)^2}, \quad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|}. $$ {#eq:dsp-packet-width}
 Độ lớn của $w_0^2 + 2i\omega''t$ là $\sqrt{w_0^4 + 4\omega''^2t^2} = w_0w$, nên độ cao của đường bao tại tâm là $y_0w_0/\sqrt{w_0w} = y_0\sqrt{w_0/w}$.
 :::
 

@@ -37,7 +37,7 @@ Một dao động tử có $f_0 = \qty{1}{Hz}$ và $Q = 30$, đang đứng yên,
 ## Nhọn nghĩa là chậm
 
 Độ rộng của đường cong công suất là $\Delta\omega = \gamma$ theo @eq:rsn-width. Thời gian tắt dần của năng lượng là $\tau = 1/\gamma$ theo @eq:dmp-tau, và biên độ tăng lên hay tắt đi trong thời gian $2\tau$. Tích của độ rộng và thời gian không phụ thuộc vào dao động tử:
-$$ \Delta\omega\,\tau = 1 , \qquad \text{or} \qquad \Delta f\,\tau = \frac{1}{2\pi} . $$ {#eq:rsn-width-time}
+$$ \Delta\omega\,\tau = 1 , \qquad \text{hay} \qquad \Delta f\,\tau = \frac{1}{2\pi} . $$ {#eq:rsn-width-time}
 @fig:rsn-sharp-slow cho thấy hai mặt của quy tắc này với $Q = 5$ và $Q = 20$. Dao động tử có $Q$ gấp bốn lần có cộng hưởng hẹp hơn bốn lần, và cần thời gian dài gấp bốn lần để đáp ứng.
 
 ::: figure fig:rsn-sharp-slow {fig=m2-03-sharp-slow width=1 interactive=rsn-power}

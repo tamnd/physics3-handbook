@@ -58,7 +58,7 @@ def main() -> None:
         sys.exit("use: python3 -I fetch.py DIR")
     path = os.path.join(sys.argv[1], "air.html")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     rows = rows_of(open(path, encoding="latin-1").read())

@@ -56,7 +56,7 @@ Góc quay của thanh theo thời gian, với các số liệu của @ex:cavendi
 ## Khối lượng riêng của Trái Đất
 
 Cavendish không phát biểu kết quả của mình dưới dạng một giá trị của $G$. Ông so sánh lực hút của các quả cầu lớn với lực hút của Trái Đất lên chính các quả cầu nhỏ đó, và tìm được khối lượng riêng của Trái Đất so với nước. Hai cách nói này chỉ là một kết quả. Với một Trái Đất hình cầu có khối lượng riêng trung bình $\rho$, $g_\text{s} = GM_\oplus/R^2$ với $M_\oplus = \tfrac43\pi R^3\rho$, nên
-$$ \rho = \frac{3g_\text{s}}{4\pi G R} \qquad\text{and}\qquad G = \frac{3g_\text{s}}{4\pi \rho R} . $$ {#eq:density-earth}
+$$ \rho = \frac{3g_\text{s}}{4\pi G R} \qquad\text{và}\qquad G = \frac{3g_\text{s}}{4\pi \rho R} . $$ {#eq:density-earth}
 
 Cavendish đã thực hiện 29 phép đo. @fig:cavendish-29-values trình bày chúng, theo bảng của Stigler [@stigler1977]. Giá trị trung bình của chúng bằng 5,448 lần khối lượng riêng của nước, và độ lệch chuẩn của chúng là 0,22. Vậy độ bất định chuẩn của giá trị trung bình là $0{,}22/\sqrt{29} = 0{,}041$, và kết quả là
 $$ \rho = \qty{5448(41)}{kg/m^3} . $$
