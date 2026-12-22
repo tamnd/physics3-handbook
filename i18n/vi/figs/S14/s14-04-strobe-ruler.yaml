@@ -1,0 +1,13 @@
+# The labels of figs/S14/s14-04-strobe-ruler.py in Vietnamese.
+'cm': 'cm'
+'$t = 0.1\,\mathrm{s}$': '$t = 0{,}1\,\mathrm{s}$'
+'$t = 0.2\,\mathrm{s}$': '$t = 0{,}2\,\mathrm{s}$'
+'$t = 0.3\,\mathrm{s}$': '$t = 0{,}3\,\mathrm{s}$'
+'$t = 0.4\,\mathrm{s}$': '$t = 0{,}4\,\mathrm{s}$'
+'$t = 0.5\,\mathrm{s}$': '$t = 0{,}5\,\mathrm{s}$'
+'$4.9\,\mathrm{cm}$': '$4{,}9\,\mathrm{cm}$'
+'$14.7\,\mathrm{cm}$': '$14{,}7\,\mathrm{cm}$'
+'$24.5\,\mathrm{cm}$': '$24{,}5\,\mathrm{cm}$'
+'$34.3\,\mathrm{cm}$': '$34{,}3\,\mathrm{cm}$'
+'$44.1\,\mathrm{cm}$': '$44{,}1\,\mathrm{cm}$'
+'An upright ruler marked in centimetres from 0 at the top to 130 at the bottom, with a number every 20 cm. Beside it six balls lie one under the other, at 0, 4.9, 19.6, 44.1, 78.5 and 122.6 cm, marked on the left t = 0, 0.1 s, 0.2 s, 0.3 s, 0.4 s and 0.5 s. Braces on the right mark the gaps between them: 4.9 cm, 14.7 cm, 24.5 cm, 34.3 cm and 44.1 cm. On the far left a short arrow from the top ball points up, marked y, with 0 at the ball.': 'Một thước thẳng đứng chia xentimét từ 0 ở trên đến 130 ở dưới, cứ 20 cm có một số. Cạnh thước, sáu quả bóng nằm cái này dưới cái kia, tại 0; 4,9; 19,6; 44,1; 78,5 và 122,6 cm, bên trái ghi t = 0; 0,1 s; 0,2 s; 0,3 s; 0,4 s và 0,5 s. Các dấu ngoặc nhọn bên phải đánh dấu các khoảng cách giữa chúng: 4,9 cm; 14,7 cm; 24,5 cm; 34,3 cm và 44,1 cm. Ở xa bên trái, một mũi tên ngắn từ quả bóng trên cùng chỉ lên, ghi y, với 0 tại quả bóng.'

@@ -462,6 +462,9 @@ symbols:
     local:
       - scope: F3/07-line-surface
         meaning: the volume of rain per volume of air
+      # S14 chapter 4, Free fall
+      - scope: S14/04-falling-bodies
+        meaning: speed of sound in air, 343 m/s at 20 °C
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1155,6 +1158,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the second Cartesian coordinate
+      # S14 chapter 4, Free fall
+      - scope: S14/04-falling-bodies
+        meaning: vertical position, on an axis that points up
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -1227,6 +1233,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2
         meaning: the Planck constant
+      # S14 chapter 4, Free fall
+      - scope: S14/04-falling-bodies
+        meaning: height of a fall from rest, or maximum height of a throw above the point of release
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1450,6 +1459,10 @@ symbols:
     macro: 'a_y'
     meaning: the component of a vector along y
     volume: F3
+    local:
+      # S14 chapter 4, Free fall
+      - scope: S14/04-falling-bodies
+        meaning: acceleration along the axis y; a_y = -g in free fall
   - latex: 'a_z'
     macro: 'a_z'
     meaning: the component of a vector along z
@@ -1650,6 +1663,14 @@ symbols:
   - latex: 't_r'
     macro: 't_r'
     meaning: thinking time of the driver, from seeing a hazard to the start of braking
+    volume: S14
+  - latex: 'v_y'
+    macro: 'v_y'
+    meaning: velocity along the axis y, positive up
+    volume: S14
+  - latex: 'g_\mathrm{M}'
+    macro: 'g_\mathrm{M}'
+    meaning: acceleration of free fall on the Moon, 1.62 m/s^2
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'

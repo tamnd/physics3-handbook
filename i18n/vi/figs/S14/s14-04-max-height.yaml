@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-04-max-height.py in Vietnamese.
+'$1.83$': '$1{,}83$'
+'$7.34$': '$7{,}34$'
+'A graph of the height h in metres, from 0 to 21, against the launch speed v_0 in metres per second, from 0 to 20. A curve starts flat at the origin and bends up more and more steeply, to about 20.4 m at 20 m/s. Dashed lines mark two points on it: 6 m/s with 1.83 m, and 12 m/s with 7.34 m.': 'Một đồ thị độ cao h tính bằng mét, từ 0 đến 21, theo tốc độ ném v_0 tính bằng mét trên giây, từ 0 đến 20. Một đường cong bắt đầu nằm ngang tại gốc và cong lên ngày càng dốc, đến khoảng 20,4 m tại 20 m/s. Các đường đứt nét đánh dấu hai điểm trên đường cong: 6 m/s với 1,83 m, và 12 m/s với 7,34 m.'

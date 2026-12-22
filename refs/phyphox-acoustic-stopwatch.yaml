@@ -1,0 +1,9 @@
+key: phyphox-acoustic-stopwatch
+type: web
+authors: [phyphox team, RWTH Aachen University]
+title: "Experiment: Acoustic Stopwatch"
+url: https://phyphox.org/wiki/index.php/Experiment:_Acoustic_Stopwatch
+year: 2017
+accessed: 2026-12-22
+open: true
+note: The page of the phyphox wiki on the acoustic stopwatch, last edited 21 November 2017. Any sound above a threshold starts or stops the clock, a second trigger waits at least 100 ms, and the sound is sampled at 48 kHz. For a free fall it puts the object on a ruler that sticks out over the edge of a table and hits the ruler from the side, so that the hit starts the clock and the landing stops it. It says that the speed of sound matters in precise measurements over larger distances. Used in the lab of S14 Chapter 4.
