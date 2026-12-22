@@ -46,7 +46,7 @@ On an arc of radius $L$ at the speed $v$, the hip needs the acceleration $v^{2}/
 $$ \frac{v^{2}}{gL} \le 1 . $$ {#eq:smy-walk-limit}
 At a higher speed the body leaves the ground, and the walk becomes a run. The limit holds for a straight leg and a hip that moves on a circle. Real people change to a run sooner, near $\mathrm{Fr} = 0.5$. Animals of many sizes, from small birds to horses, change gait at similar values of $\mathrm{Fr}$, a result that Alexander uses to compare the gaits of animals [@alexander2003].
 
-If the change from a walk to a run comes at one value of $\mathrm{Fr}$, then in a weaker gravity it must come at a lower speed, as $\sqrt{g}$. Kram, Domingo and Ferris tested this [@kram1997]. Nine people walked on a treadmill while a harness pulled them up with a constant force, to simulate a smaller $g$. @fig:smy-walk-run shows their results.
+If the change from a walk to a run comes at one value of $\mathrm{Fr}$, then in a weaker gravity it must come at a lower speed, as $\sqrt{g}$. Kram, Domingo and Ferris tested this [@kram1997]. Nine people walked on a treadmill while a set of straps pulled them up with a constant force, to simulate a smaller $g$. @fig:smy-walk-run shows their results.
 
 ::: figure fig:smy-walk-run {fig=f1-06-walk-run width=1 interactive=smy-walk-run}
 The speed of the change from a walk to a run against the acceleration of gravity. Dots: the means of the nine people in simulated gravity. Hollow dot: the mean of eight people in the gravity of the Moon, with a bar of one standard deviation. Curves: @eq:smy-fr with the mean leg of the nine people.
@@ -61,7 +61,7 @@ The mean leg of the nine people was $L = \qty{0.89}{m}$, measured from the floor
 
 *The test.* In the simulated gravity, the measured $\mathrm{Fr}$ stays between 0.45 and 0.56 down to 0.4 of the gravity of the Earth [@kram1997]. Below that it rises, to 0.83 at 0.2 and 1.13 at 0.1. De Witt and colleagues measured eight people in the true gravity of the Moon, in an aircraft on a curved path [@dewitt2014]. The mean speed of the change was $\qty{1.42}{m/s}$, with a standard deviation of $\qty{0.24}{m/s}$. That is 1.67 times the prediction.
 
-*Meaning.* The law $\mathrm{Fr} = \text{constant}$ holds from the Earth down to about 0.4 of its gravity, and fails below that. A failure of a law of similarity means that the list left out a quantity.
+*Meaning.* The law of one $\mathrm{Fr}$ at the change of gait holds from the Earth down to about 0.4 of its gravity, and fails below that. A failure of a law of similarity means that the list left out a quantity.
 :::
 
 Kram and his colleagues note that in low gravity, a leg would swing forward more slowly if it were a passive pendulum [@kram1997]. People then swing the leg with their muscles. The force of the muscles is not on the list $v$, $g$, $L$, and in low gravity it changes the result. The astronauts of Apollo on the Moon often used a third gait, a kind of hop that studies call loping [@carr2009].

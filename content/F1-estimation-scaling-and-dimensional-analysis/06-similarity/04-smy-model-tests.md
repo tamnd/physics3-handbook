@@ -60,7 +60,7 @@ The ship has the wetted area $S = \qty{12500}{m^2}$, so the model has $S_\text{m
 
 ## Other groups
 
-A model must match every group that matters for its body, and only those. Two more groups often appear. The Mach number $\mathrm{Ma} = v/c$, the speed over the speed of sound $c$, matters when the fluid is squeezed: in air, above about $\mathrm{Ma} = 0.3$. The Weber number $\mathrm{We} = \rho v^{2} L/\gamma_\mathrm{s}$ compares inertia with the surface tension $\gamma_\mathrm{s}$. It matters for drops, sprays and ripples, and for very small models in tanks, where the ripples of @sec:dan-waves appear on the model but not on the ship.
+A model must match every group that matters for its body, and only those. Two more groups often appear. The Mach number $\mathrm{Ma} = v/c$, the speed over the speed of sound $c$, matters when the fluid is squeezed: in air, above about $\mathrm{Ma} = 0.3$. The Weber number $\mathrm{We} = \rho v^{2} L/\gamma_\mathrm{s}$ compares inertia with the surface tension $\gamma_\mathrm{s}$. It matters for drops, sprays and ripples, and for small models in tanks, where the ripples of @sec:dan-waves appear on the model but not on the ship.
 
 | Group | Form | Ratio of forces | Matters for |
 |---|---|---|---|

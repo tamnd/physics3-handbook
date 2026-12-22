@@ -59,6 +59,6 @@ Each uncertainty is the standard uncertainty of the mean of five drops, carried 
 The speeds of @lab:smy-paper-cases over the last metre against the number of cases, on log-log axes, with bars of one standard uncertainty and the line of the fit. The readings are simulated. The dashed line has the slope $\frac{1}{2}$ of @eq:smy-cases.
 :::
 
-*The condition.* The low slope comes from the heavy stacks. With $v_\text{t} = \qty{3.15}{m/s}$, the stack of 9 has $v_\text{t}^{2}/(2g) = \qty{0.51}{m}$. By @eq:smy-cases-speed it has only 0.928 of $v_\text{t}$ when it passes the strip at 1.00 m, and its mean speed over the last metre is 0.969 of $v_\text{t}$. The stacks of 1, 2 and 4 are within 0.2 % of their $v_\text{t}$. The fit of these three points alone gives the slope $0.499 \pm 0.002$.
+*The condition.* The low slope comes from the heavy stacks. With $v_\text{t} = \qty{3.15}{m/s}$, the stack of 9 has $v_\text{t}^{2}/(2g) = \qty{0.51}{m}$. By @eq:smy-cases-speed it has only 0.928 of $v_\text{t}$ when it passes the strip at 1.00 m, and its mean speed over the last metre is 0.969 of $v_\text{t}$. The stacks of 1, 2 and 4 are within 0.2 % of their $v_\text{t}$. The fit of only these three points gives the slope $0.499 \pm 0.002$.
 
 *What the lab shows.* The stacks follow the law of similarity where its condition holds, and they leave it where the condition fails. A slope that differs from the prediction is a reason to check each condition, before a new law is sought.

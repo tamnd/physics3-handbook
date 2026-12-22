@@ -18,7 +18,7 @@ In 1971 Thomas McMahon, who studied the mechanics of living things, published hi
 
 ## Uses today
 
-Every large ship is designed with tests of models in towing tanks, and the method of Froude, with corrections, is still the standard of the towing tanks of the world [@ittc2021]. Engineers test models of dams and harbours at the same $\mathrm{Fr}$, and models of aircraft and cars at the largest $\mathrm{Re}$ that their tunnels can give. Biologists compare the gaits of animals of very different sizes at one Froude number [@alexander2003]. Space agencies study how people move in low gravity before they plan walks on the Moon and on Mars.
+Every large ship is designed with tests of models in towing tanks, and the method of Froude, with corrections, is still the standard of the towing tanks of the world [@ittc2021]. Engineers test models of dams and harbours at the same $\mathrm{Fr}$, and models of aircraft and cars at the largest $\mathrm{Re}$ that their tunnels can give. Biologists compare the gaits of animals of widely different sizes at one Froude number [@alexander2003]. Space agencies study how people move in low gravity before they plan walks on the Moon and on Mars.
 
 ## Where it goes
 

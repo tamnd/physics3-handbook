@@ -27,7 +27,7 @@ A swimmer 1.8 m long swims in a pool of honey with $\nu = \qty{7e-3}{m^2/s}$. (a
 ## Ships and models
 
 ::: exercise exr:smy-kayak {level=2 kind=context}
-A racing kayak is 5.2 m long. (a) Find its hull speed with @eq:smy-hull, in metres per second and in knots. (b) In a race it reaches 5.0 m/s. Find its $\mathrm{Fr}$, and compare it with the value of the hull speed. (c) A kayak is long and very narrow, so it pushes little water aside and makes small waves. Use @fig:smy-hull-wave to say why it can pass its hull speed, while a wide ship that floats on its volume seldom does.
+A racing kayak is 5.2 m long. (a) Find its hull speed with @eq:smy-hull, in metres per second and in knots. (b) In a race it reaches 5.0 m/s. Find its $\mathrm{Fr}$, and compare it with the value of the hull speed. (c) A kayak is long and narrow, so it pushes little water aside and makes small waves. Use @fig:smy-hull-wave to say why it can pass its hull speed, while a wide ship that floats on its volume seldom does.
 :::
 
 ::: exercise exr:smy-ferry-drag {level=3 kind=computation}
