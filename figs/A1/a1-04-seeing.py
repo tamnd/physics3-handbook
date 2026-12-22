@@ -19,7 +19,7 @@ import math
 
 import numpy as np
 
-from phb.figlib import FULL, figure, style, tint
+from phb.figlib import figure, style, tint
 from phb.figlib import physics as ph
 
 N, DPIX, R0 = 256, 48, 4.8                     # grid, opening and r0 in grid points
@@ -111,7 +111,7 @@ def panel(c, img, caption):
     c.caption = caption
 
 
-@figure("a1-04-seeing", size=(FULL, 1.75), panels=4, alt=ALT)
+@figure("a1-04-seeing", size=(5.2, 1.75), panels=4, alt=ALT)
 def seeing(a, b, c, d):
     panel(a, PERFECT, "no air")
     panel(b, SHORT, "short exposure")

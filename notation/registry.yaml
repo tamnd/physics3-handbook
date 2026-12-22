@@ -78,6 +78,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # A1 chapter 4, Light and telescopes
+      - scope: A1/04-light-and-telescopes
+        meaning: the dimming by the air per airmass, in magnitudes
       - scope: E1/13-em-waves
         meaning: the wave number, 2 pi over the wavelength
       - scope: E1/11-inductance-ac
@@ -662,6 +665,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # A1 chapter 4, Light and telescopes
+      - scope: A1/04-light-and-telescopes
+        meaning: the luminosity
       - scope: E1/07-magnetic-field
         meaning: the angular momentum of a charge on an orbit
       - scope: M2/05-many-oscillators
@@ -833,6 +839,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # A1 chapter 4, Light and telescopes
+      - scope: A1/04-light-and-telescopes
+        meaning: the airmass
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the position of a line on a photo, in pixels
@@ -1002,15 +1011,24 @@ symbols:
     macro: 'h_\odot'
     meaning: the range of the tide from the Sun
     volume: A1
+  # A1 chapter 4, the symbols of the summary
+  - latex: '\nu'
+    macro: '\nu'
+    meaning: the frequency of light
+    volume: A1
+  - latex: 'm_X'
+    macro: 'm_X'
+    meaning: the apparent magnitude in the band $X$
+    volume: A1
+  - latex: 'F_{X,0}'
+    macro: 'F_{X,0}'
+    meaning: the zero point of the band $X$
+    volume: A1
+  - latex: 'm_{V,0}'
+    macro: 'm_{V,0}'
+    meaning: the magnitude in the band $V$ above the air
+    volume: A1
   # A1 chapter 4, sections 03 and 04 (part B)
-  - latex: 'F'
-    macro: 'F'
-    meaning: the flux of starlight at the aperture
-    volume: A1
-  - latex: 'D'
-    macro: 'D'
-    meaning: the diameter of the aperture of a telescope
-    volume: A1
   - latex: 'f_e'
     macro: 'f_e'
     meaning: the focal length of the eyepiece
@@ -1634,6 +1652,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # A1 chapter 4, Light and telescopes
+      - scope: A1/04-light-and-telescopes
+        meaning: the angle from the zenith
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the third Cartesian coordinate, along the axis of a body
@@ -2110,6 +2131,9 @@ symbols:
     meaning: a force
     volume: Q1
     local:
+      # A1 chapter 4, Light and telescopes
+      - scope: A1/04-light-and-telescopes
+        meaning: the flux
       - scope: Q1/02-light-and-fast-particles
         meaning: the force of light on a surface
       # F1 chapter 2, Orders of magnitude
@@ -2140,6 +2164,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of the Sun
+      # A1 chapter 4, Light and telescopes
+      - scope: A1/04-light-and-telescopes
+        meaning: the diameter of the aperture
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale

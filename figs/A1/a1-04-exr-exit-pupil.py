@@ -46,5 +46,5 @@ def exit_pupil(c):
     c.label((-0.6, 0.35), "D", pos="left", gap=2)
     ph.dimension(c, (xe + 0.45, -h), (xe + 0.45, h), None)
     c.label((xe + 0.45, h), "d", pos="above", gap=2)
-    c.label((xe, 0.45), "pupil", pos="above", gap=2)
+    c.text((xe, 0.45), "pupil", pos="above", gap=2)
     c.text((-1.2, -H - 0.25), "not to scale", pos="right", color="muted")
