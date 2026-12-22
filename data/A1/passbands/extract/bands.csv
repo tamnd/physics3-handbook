@@ -1,0 +1,8 @@
+# pivot wavelength and effective width in nm, zero point of the Vega system in Jy, and the mean flux of the Sun at 1 au per nm at the band (Fsun of the SVO, W m^-2 nm^-1), from the SVO
+band,svo_id,pivot_nm,width_eff_nm,zero_point_jy,fsun_w_m2_nm
+U,Generic/Bessell.U,358.5,64.0,1699.7,1.0703
+B,Generic/Bessell.B,437.1,95.9,3908.5,1.7667
+V,Generic/Bessell.V,547.8,89.3,3630.2,1.8417
+R,Generic/Bessell.R,649.8,159.1,3056.9,1.5619
+I,Generic/Bessell.I,802.0,149.5,2415.6,1.1220
+G,GAIA/GAIA3.G,621.8,405.3,3228.7,1.4644

@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-14-co2-record.py in Vietnamese.
+'$\mathrm{CO_2}\;(\mu\mathrm{mol/mol})$': '$\mathrm{CO_2}\;(\mu\mathrm{mol/mol})$'
+'$\text{year}$': '$\text{năm}$'
+'(a)~the monthly means and the line': '(a)~các giá trị trung bình hằng tháng và đường thẳng'
+'(b)~the record minus the line, and the cycle': '(b)~chuỗi số liệu trừ đường thẳng, và chu kì'
+'(c)~the residuals': '(c)~các phần dư'
+'Three graphs against the year, from 2015 to 2025. (a) The monthly mean of carbon dioxide, rising from 400 to 427 micromoles per mole with a yearly wiggle, and a straight line through it in the accent colour. (b) The same data minus the line: dots with small error bars that swing up and down by about 3 each year, with a smooth curve of two harmonics in the accent colour through them. (c) The dots minus the curve, the residuals, which stay between minus 1.2 and 1.4 and drift slowly from year to year.': 'Ba đồ thị theo năm, từ 2015 đến 2025. (a) Giá trị trung bình hằng tháng của khí cacbon điôxit, tăng từ 400 lên 427 micrômol trên mol với một dao động nhỏ hằng năm, và một đường thẳng qua nó bằng màu nhấn. (b) Cùng dữ liệu đó trừ đường thẳng: các chấm với thanh sai số nhỏ, lên xuống khoảng 3 mỗi năm, với một đường cong trơn của hai hoạ âm bằng màu nhấn đi qua chúng. (c) Các chấm trừ đường cong, tức các phần dư, nằm giữa trừ 1,2 và 1,4 và trôi chậm từ năm này sang năm khác.'

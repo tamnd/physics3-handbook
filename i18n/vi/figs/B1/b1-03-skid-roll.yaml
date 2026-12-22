@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-03-skid-roll.py in Vietnamese.
+'$\text{speed}\;(\mathrm{m/s})$': '$\text{tốc độ}\;(\mathrm{m/s})$'
+'$(0.291\ \mathrm{s},\ 1.43\ \mathrm{m/s})$': '$(0.291\ \mathrm{s};\ 1.43\ \mathrm{m/s})$'
+? 'A graph of speed in metres per second, from 0 to 2.5, against the time t in seconds, from 0 to 0.5. A line labelled v falls from 2.0 at time zero, and a line labelled R omega rises from zero. They meet at a dot at 0.291 seconds and 1.43 metres per second, and from there one level line goes on to 0.5 seconds. A dashed vertical line from the dot to the time axis marks the end of the skid.'
+: 'Một đồ thị của tốc độ tính bằng mét trên giây, từ 0 tới 2,5, theo thời gian t tính bằng giây, từ 0 tới 0,5. Một đường ghi v đi xuống từ 2,0 ở thời điểm không, và một đường ghi R omega đi lên từ không. Chúng gặp nhau ở một chấm ở 0,291 giây và 1,43 mét trên giây, và từ đó một đường nằm ngang đi tiếp tới 0,5 giây. Một đường thẳng đứng nét đứt từ chấm xuống trục thời gian đánh dấu lúc kết thúc sự trượt.'

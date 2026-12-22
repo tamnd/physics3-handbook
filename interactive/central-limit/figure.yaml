@@ -1,0 +1,88 @@
+# F2, chapter 4, fig:dis-dice-sums. The central limit theorem in simulated sums, not measured ones. For each kind of
+# input a seeded generator in figure.js makes 4000 rows of 30 inputs; the sum of n inputs of a row is its running
+# sum. Each sum is standardized with the exact centre and scale of its kind, and the histogram of the 4000 is drawn
+# as a density under the standard normal density. Kinds 1 to 3 meet the three conditions of the section (independent,
+# finite variance, none dominant) and approach the curve as n grows. Kind 4 adds n small uniform errors to one ten
+# times wider, as in panel (a) of fig:dis-no-bell: the wide one holds 100/(n + 100) of the variance, and the top stays
+# flat. Kind 5 is Cauchy, scaled by the median and the interquartile range: 0.622 of the sums lie within +-1 and
+# 0.141 beyond +-3 at every n, as in panel (b) of fig:dis-no-bell. With dice the figure is the still picture
+# figs/F2/f2-04-dice-sums.py at n = 1, 2, 5 and 20.
+inputs:
+  - key: kind
+    label:
+      en: "Input: 1 uniform, 2 die, 3 exponential, 4 one dominant, 5 Cauchy"
+      vi: "Đầu vào: 1 đều, 2 xúc xắc, 3 mũ, 4 một sai số trội, 5 Cauchy"
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: n
+    label:
+      en: "Number of inputs in each sum, <var>n</var>"
+      vi: "Số đầu vào trong mỗi tổng, <var>n</var>"
+    min: 1
+    max: 30
+    step: 1
+    start: 5
+readout:
+  - key: n
+    label: "<var>n</var>"
+    digits: 0
+  - key: within
+    label:
+      en: "fraction within ±1 (normal: 0.683)"
+      vi: "tỉ lệ trong ±1 (phân bố chuẩn: 0,683)"
+    digits: 3
+  - key: beyond
+    label:
+      en: "fraction beyond ±3 (normal: 0.0027)"
+      vi: "tỉ lệ ngoài ±3 (phân bố chuẩn: 0,0027)"
+    digits: 4
+say:
+  uniform:
+    en: "Simulated sums, not measured: 4000 sums of {n} uniform errors, standardized. {within} of them lie within ±1, against 0.683 for the normal distribution. The inputs are independent, each has a finite variance and none dominates: the conditions of the central limit theorem hold."
+    vi: "Tổng mô phỏng, không phải số đo: 4000 tổng của {n} sai số phân bố đều, đã chuẩn hoá. Có {within} số tổng nằm trong ±1, so với 0,683 của phân bố chuẩn. Các đầu vào độc lập, mỗi đầu vào có phương sai hữu hạn và không đầu vào nào trội: các điều kiện của định lí giới hạn trung tâm được thoả mãn."
+  die:
+    en: "Simulated sums, not measured: 4000 sums of {n} throws of a fair die, standardized. {within} of them lie within ±1, against 0.683 for the normal distribution. The throws are independent, each has a finite variance and none dominates: the conditions of the central limit theorem hold."
+    vi: "Tổng mô phỏng, không phải số đo: 4000 tổng của {n} lần gieo một xúc xắc cân đối, đã chuẩn hoá. Có {within} số tổng nằm trong ±1, so với 0,683 của phân bố chuẩn. Các lần gieo độc lập, mỗi lần có phương sai hữu hạn và không lần nào trội: các điều kiện của định lí giới hạn trung tâm được thoả mãn."
+  skewed:
+    en: "Simulated sums, not measured: 4000 sums of {n} exponential inputs, which are skewed, standardized. {within} of them lie within ±1, against 0.683 for the normal distribution. The conditions of the central limit theorem hold, but the skew fades only slowly, as 1/√n."
+    vi: "Tổng mô phỏng, không phải số đo: 4000 tổng của {n} đầu vào phân bố mũ, vốn lệch, đã chuẩn hoá. Có {within} số tổng nằm trong ±1, so với 0,683 của phân bố chuẩn. Các điều kiện của định lí giới hạn trung tâm được thoả mãn, nhưng độ lệch chỉ giảm chậm, theo 1/√n."
+  dominant:
+    en: "Simulated sums, not measured: 4000 sums of {n} small uniform errors and one ten times wider, standardized. {within} of them lie within ±1, against 0.683. The inputs are independent with finite variances, but the wide one holds {share} of the variance. It dominates, so a condition of the central limit theorem fails, and the top stays flat."
+    vi: "Tổng mô phỏng, không phải số đo: 4000 tổng của {n} sai số đều nhỏ và một sai số rộng gấp 10, đã chuẩn hoá. Có {within} số tổng nằm trong ±1, so với 0,683. Các đầu vào độc lập và có phương sai hữu hạn, nhưng sai số rộng chiếm {share} phương sai. Nó trội, nên một điều kiện của định lí giới hạn trung tâm không thoả mãn, và đỉnh vẫn phẳng."
+  cauchy:
+    en: "Simulated sums, not measured: 4000 sums of {n} Cauchy inputs, scaled by the median and the interquartile range. {within} of them lie within ±1, against 0.683. The inputs have no finite variance, so a condition of the central limit theorem fails. The sums keep the shape of one input, and {beyond} lie beyond ±3, against 0.0027."
+    vi: "Tổng mô phỏng, không phải số đo: 4000 tổng của {n} đầu vào Cauchy, chuẩn hoá theo trung vị và khoảng tứ phân vị. Có {within} số tổng nằm trong ±1, so với 0,683. Các đầu vào không có phương sai hữu hạn, nên một điều kiện của định lí giới hạn trung tâm không thoả mãn. Các tổng giữ hình dạng của một đầu vào, và {beyond} số tổng nằm ngoài ±3, so với 0,0027."
+checks:
+  # the start, five dice: 0.684 within +-1, 0.002 beyond +-3
+  - in: {}
+    out: {n: 5, within: 0.68425, beyond: 0.002, say: die}
+  # one die: six equal bars, standardized
+  - in: {n: 1}
+    out: {within: 0.68225, beyond: 0, say: die}
+  # thirty dice
+  - in: {n: 30}
+    out: {within: 0.68825, beyond: 0.0015}
+  # one uniform error: flat, 0.577 within +-1 (exactly 1/sqrt 3)
+  - in: {kind: 1, n: 1}
+    out: {within: 0.57575, beyond: 0, say: uniform}
+  - in: {kind: 1, n: 30}
+    out: {within: 0.68075, beyond: 0.00225}
+  # one exponential input: skewed, 0.86 within +-1 (exactly 1 - e^-2 = 0.865)
+  - in: {kind: 3, n: 1}
+    out: {within: 0.86025, beyond: 0.01525, say: skewed}
+  - in: {kind: 3, n: 30}
+    out: {within: 0.68275, beyond: 0.00425}
+  # one small and one wide uniform error: flat top
+  - in: {kind: 4, n: 1}
+    out: {within: 0.592, beyond: 0, say: dominant}
+  # thirty small errors and the wide one, which still holds 77 percent of the variance: no tail beyond +-3
+  - in: {kind: 4, n: 30}
+    out: {within: 0.629, beyond: 0, say: dominant}
+  # one Cauchy input: 0.622 within +-1 and 0.141 beyond +-3 in theory
+  - in: {kind: 5, n: 1}
+    out: {within: 0.62275, beyond: 0.1475, say: cauchy}
+  # thirty Cauchy inputs: the same shape
+  - in: {kind: 5, n: 30}
+    out: {within: 0.62425, beyond: 0.139, say: cauchy}

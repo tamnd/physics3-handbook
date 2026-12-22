@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-lab-ppg.py in Vietnamese.
+'$\text{brightness}$': '$\text{độ sáng}$'
+'simulated': 'mô phỏng'
+? 'A graph of the brightness of the light through a fingertip, relative, from 0.6 to 1.1, against the time in seconds, from 0 to 6. The trace stays near 1 and dips sharply seven times, at even intervals, each time recovering more slowly. Dots mark the bottom of each dip. The trace is simulated.'
+: 'Một đồ thị của độ sáng tương đối của ánh sáng qua một đầu ngón tay, từ 0,6 tới 1,1, theo thời gian tính bằng giây, từ 0 tới 6. Đường ghi ở gần 1 và tụt xuống mạnh bảy lần, cách đều nhau, mỗi lần hồi lại chậm hơn. Các chấm đánh dấu đáy của mỗi lần tụt. Đường ghi là mô phỏng.'

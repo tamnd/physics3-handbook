@@ -1,0 +1,107 @@
+# F2, chapter 5, fig:bdg-before-after. The uncertainty budget of the phone pendulum as bars of the contributions to g,
+# computed from the measurement model of eq:bdg-pendulum-model with the estimates and standard uncertainties of
+# figs/F2/_f2_05.py, not simulated. The slider "budget" loads the BEFORE values (0: d = 0.1000 m, u(d) = 5.774 mm) or
+# the AFTER values (1: d = 0.0960 m, u(d) = 1.258 mm). Six sliders scale each standard uncertainty u(x_i) by a factor,
+# 1 for the values of the text. At the start (AFTER, all factors 1): g = 9.808494 m/s^2, u_c = 0.018651 m/s^2; at
+# BEFORE: g = 9.857140 m/s^2, u_c = 0.071020 m/s^2.
+inputs:
+  - key: stage
+    label:
+      en: "Budget: 0 before the pencil, 1 after"
+      vi: "Ngân sách: 0 trước bút chì, 1 sau"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: fell
+    label:
+      en: "<var>u</var>(<var>ℓ</var>) × factor"
+      vi: "<var>u</var>(<var>ℓ</var>) × hệ số"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: fd
+    label:
+      en: "<var>u</var>(<var>d</var>) × factor"
+      vi: "<var>u</var>(<var>d</var>) × hệ số"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: fT
+    label:
+      en: "<var>u</var>(<var>T</var>) × factor"
+      vi: "<var>u</var>(<var>T</var>) × hệ số"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: fth
+    label:
+      en: "<var>u</var>(<var>θ</var><sub>0</sub>) × factor"
+      vi: "<var>u</var>(<var>θ</var><sub>0</sub>) × hệ số"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: fk2
+    label:
+      en: "<var>u</var>(<var>r</var><sub>g</sub><sup>2</sup>) × factor"
+      vi: "<var>u</var>(<var>r</var><sub>g</sub><sup>2</sup>) × hệ số"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+  - key: fcair
+    label:
+      en: "<var>u</var>(<var>C</var><sub>b</sub>) × factor"
+      vi: "<var>u</var>(<var>C</var><sub>b</sub>) × hệ số"
+    min: 0
+    max: 2
+    step: 0.05
+    start: 1
+readout:
+  - key: g
+    label: "<var>g</var>"
+    unit: "m/s²"
+    digits: 6
+  - key: uc
+    label: "<var>u</var><sub>c</sub>(<var>g</var>)"
+    unit: "m/s²"
+    digits: 6
+  - key: share
+    label:
+      en: "share of the largest"
+      vi: "phần của thành phần lớn nhất"
+    unit: "%"
+    digits: 1
+say:
+  after:
+    en: "Computed from the model, after the pencil. The largest contribution is that of {name}, with {share} percent of the variance; u_c = {uc} m/s²."
+    vi: "Tính từ mô hình, sau bút chì. Thành phần độ bất định lớn nhất là của {name}, với {share} phần trăm của phương sai; u_c = {uc} m/s²."
+  before:
+    en: "Computed from the model, before the pencil. The largest contribution is that of {name}, with {share} percent of the variance; u_c = {uc} m/s²."
+    vi: "Tính từ mô hình, trước bút chì. Thành phần độ bất định lớn nhất là của {name}, với {share} phần trăm của phương sai; u_c = {uc} m/s²."
+  zero:
+    en: "Every standard uncertainty is set to zero, so u_c is zero."
+    vi: "Mọi độ bất định chuẩn đều bằng không, nên u_c bằng không."
+checks:
+  # the start, AFTER: g = 9.808494 m/s^2, u_c = 0.018651 m/s^2, d largest with 67.3 percent
+  - in: {}
+    out: {g: 9.808493914182916, uc: 0.0186513764708918, cd: 0.01530276158649535, ck2: 0.007943490754591664, cell: 0.0060806773840855755, share: 67.31592962154762, say: after, name: d}
+  # BEFORE: g = 9.857140 m/s^2, u_c = 0.071020 m/s^2, d with 97.8 percent
+  - in: {stage: 0}
+    out: {g: 9.857140197212464, uc: 0.07101986848447506, cd: 0.07021830382671013, share: 97.75544153725534, say: before, name: d}
+  # halving u(d) after the pencil: 0.013124 m/s^2 (ex:bdg-improve), and r_g^2 becomes the largest
+  - in: {fd: 0.5}
+    out: {uc: 0.013124122260373055, share: 36.63382393485171, name: "r_g²"}
+  # removing d: the floor of the other five, 0.0107 m/s^2
+  - in: {fd: 0}
+    out: {uc: 0.010662988890823177, cd: 0}
+  # u(d) divided by 4 and u(r_g^2) by 2: 0.0090 m/s^2, under the target 0.0098 m/s^2; ell is now the largest
+  - in: {fd: 0.25, fk2: 0.5}
+    out: {uc: 0.009000600778909467, name: "ℓ"}
+  # every uncertainty zero
+  - in: {fell: 0, fd: 0, fT: 0, fth: 0, fk2: 0, fcair: 0}
+    out: {uc: 0, share: 0, say: zero}

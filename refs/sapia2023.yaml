@@ -1,0 +1,13 @@
+key: sapia2023
+type: article
+authors: [P. Sapia, A. Bonanno, G. Bozzo]
+title: "Newton's cradle and Astro-Blaster: toy hybridization for studying chain collisions"
+journal: European Journal of Physics
+volume: 44
+number: 4
+pages: "045004"
+year: 2023
+doi: 10.1088/1361-6404/acd66b
+url: https://iopscience.iop.org/article/10.1088/1361-6404/acd66b
+open: true
+note: Builds a chain of colliding balls from two toys, a Newton's cradle and an Astro-Blaster, and measures how kinetic energy passes along the chain; a second experiment uses the stacked balls as a model of the bounce of a supernova core after gravitational collapse, with the fast top ball standing for the outer layers thrown off. B1 Chapter 3 uses it for the link between the stacked ball launch and a supernova.

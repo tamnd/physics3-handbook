@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-06-exr-cases.py in Vietnamese.
+'$y$ (m)': '$y$ (m)'
+'$v/v_\text{t}$': '$v/v_\text{t}$'
+'$n = 1$': '$n = 1$'
+'$n = 4$': '$n = 4$'
+'$n = 9$': '$n = 9$'
+'0.99': '0,99'
+'A graph of v over v t, from 0 to 1.1 up, against the distance of the fall y in metres on a log axis, from 0.01 to 3 across. Three curves of the same shape rise from left to right and bend over towards 1, each one further to the right: the curve marked n = 1 is nearly at 1 after about 0.2 metres, the curve marked n = 4 after about 0.9 metres, and the curve marked n = 9 after about 2 metres. A horizontal dashed line is at 0.99.': 'Đồ thị của v chia cho v t, từ 0 đến 1,1 theo chiều dọc, theo quãng đường rơi y tính bằng mét trên một trục logarit, từ 0,01 đến 3 theo chiều ngang. Ba đường cong cùng hình dạng đi lên từ trái sang phải và uốn dần về phía 1, đường sau nằm xa hơn về bên phải đường trước: đường cong ghi n = 1 gần bằng 1 sau khoảng 0,2 mét, đường cong ghi n = 4 sau khoảng 0,9 mét, và đường cong ghi n = 9 sau khoảng 2 mét. Một đường nét đứt nằm ngang ở 0,99.'

@@ -1,0 +1,11 @@
+# The labels of figs/E3/e3-01-n-kappa.py in Vietnamese.
+'chlorobenzene': 'clobenzen'
+'1,2-dichloroethane': '1,2-đicloetan'
+'acetone': 'axeton'
+'ethanol': 'etanol'
+'methanol': 'metanol'
+'nitrobenzene': 'nitrobenzen'
+'glycerol': 'glixerol'
+'water': 'nước'
+'no dipole': 'không có lưỡng cực'
+'A graph of the refractive index of eleven liquids, from 1.30 to 1.60, against the square root of their dielectric constant, from 1 to 9.5. A steep line marks where the two are equal. Three liquids with no dipole, cyclohexane, carbon tetrachloride and benzene, lie on the line near 1.4 to 1.5. The polar liquids lie far to the right: chlorobenzene at 2.4, 1,2-dichloroethane at 3.2, acetone and ethanol near 4.7, methanol at 5.7, nitrobenzene at 5.9, glycerol at 6.5 and water at 8.9, all with indices between 1.33 and 1.56.': 'Đồ thị của chiết suất của mười một chất lỏng, từ 1,30 đến 1,60, theo căn bậc hai của hằng số điện môi của chúng, từ 1 đến 9,5. Một đường dốc đánh dấu nơi hai đại lượng bằng nhau. Ba chất lỏng không có lưỡng cực, xyclohexan, cacbon tetraclorua và benzen, nằm trên đường này, gần 1,4 đến 1,5. Các chất lỏng phân cực nằm xa về bên phải: clobenzen tại 2,4, 1,2-đicloetan tại 3,2, axeton và etanol gần 4,7, metanol tại 5,7, nitrobenzen tại 5,9, glixerol tại 6,5 và nước tại 8,9, tất cả có chiết suất từ 1,33 đến 1,56.'

@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-14-predict.py in Vietnamese.
+'(a)~sines': '(a)~các hàm sin'
+'(b)~the same harmonics, shifted': '(b)~cùng các hoạ âm, đã dịch'
+'Two graphs of a signal over two periods. (a) A square wave with rounded corners and small ripples, between about plus and minus 1.2. (b) A signal made of the same eight sines, each shifted: it has a tall narrow spike up to 2.6 at the start of each period and a spike down to minus 2.6 in the middle, with small ripples between them.': 'Hai đồ thị của một tín hiệu trên hai chu kì. (a) Một sóng vuông có các góc tròn và các gợn nhỏ, giữa khoảng cộng và trừ 1,2. (b) Một tín hiệu tạo bởi cùng tám hàm sin, mỗi hàm đã dịch: nó có một gai cao và hẹp lên tới 2,6 ở đầu mỗi chu kì và một gai xuống tới trừ 2,6 ở giữa, với các gợn nhỏ giữa chúng.'

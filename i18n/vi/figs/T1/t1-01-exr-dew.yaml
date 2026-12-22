@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-01-exr-dew.py in Vietnamese.
+'saturated': 'bão hòa'
+'sealed vapour': 'hơi trong bình'
+'A graph of pressure in kilopascals, from 0 to 4.5, against the Celsius temperature, from 0 to 30. A curve, the saturated vapour pressure of water, rises ever faster from 0.6 at 0 degrees to 4.2 at 30 degrees. A nearly flat line, the pressure of the water vapour sealed in the jar, falls slowly from 1.03 at 30 degrees to 0.93 at 0 degrees and crosses the curve at a few degrees above zero.': 'Một đồ thị của áp suất tính bằng kilôpascal, từ 0 đến 4,5, theo nhiệt độ Celsius, từ 0 đến 30. Một đường cong, áp suất hơi bão hòa của nước, tăng ngày càng nhanh từ 0,6 ở 0 độ đến 4,2 ở 30 độ. Một đường gần như nằm ngang, áp suất của hơi nước bị nhốt trong bình, giảm chậm từ 1,03 ở 30 độ đến 0,93 ở 0 độ và cắt đường cong ở vài độ trên không.'

@@ -1,0 +1,72 @@
+# F2, chapter 6, fig:prp-best-angle. The height of a tree, H = d tan(theta), and its uncertainty (ex:prp-tree),
+# computed from a formula, not simulated: c_d = tan(theta), c_theta = d / cos^2(theta), u(d) = 0.02 m and
+# u(theta) = 0.5 degree held fixed, u_c(H) by eq:prp-law. The relative contribution of the angle is
+# 2 u(theta) / sin(2 theta) (eq:prp-best-angle), a U with its minimum 1.745 percent at 45 degrees; the distance gives the
+# level line u(d)/d. The start, d = 20.00 m and theta = 40 degrees, is the tree marked in the still picture
+# figs/F2/f2-06-best-angle.py: H = 16.782 m, u_c(H) = 0.298 m, 1.78 percent.
+inputs:
+  - key: d
+    label:
+      en: "Distance to the tree, <var>d</var> in m"
+      vi: "Khoảng cách tới cây, <var>d</var> theo m"
+    min: 5
+    max: 40
+    step: 0.1
+    start: 20
+  - key: th
+    label:
+      en: "Angle of sight, <var>θ</var> in degrees"
+      vi: "Góc ngắm, <var>θ</var> theo độ"
+    min: 5
+    max: 85
+    step: 0.5
+    start: 40
+readout:
+  - key: H
+    label: "<var>H</var>"
+    unit: "m"
+    digits: 3
+  - key: uc
+    label: "<var>u</var><sub>c</sub>(<var>H</var>)"
+    unit: "m"
+    digits: 3
+  - key: rel
+    label: "<var>u</var><sub>c</sub>(<var>H</var>)/<var>H</var>"
+    unit: "%"
+    digits: 2
+  - key: relTh
+    label:
+      en: "angle, 2<var>u</var>(<var>θ</var>)/sin 2<var>θ</var>"
+      vi: "góc, 2<var>u</var>(<var>θ</var>)/sin 2<var>θ</var>"
+    unit: "%"
+    digits: 2
+  - key: d45
+    label:
+      en: "distance for 45°"
+      vi: "khoảng cách cho 45°"
+    unit: "m"
+    digits: 2
+say:
+  flat:
+    en: "Computed from a formula. The angle contributes {relTh} percent, inside the flat bottom of the U from 30 to 60 degrees, where it is at most 2.02 percent. Standing at {d45} m, at 45 degrees, would give {rel45} percent."
+    vi: "Tính từ công thức. Góc đóng góp {relTh} phần trăm, trong đáy phẳng của chữ U từ 30 đến 60 độ, nơi nó không quá 2,02 phần trăm. Đứng cách {d45} m, ở góc 45 độ, sẽ cho {rel45} phần trăm."
+  steep:
+    en: "Computed from a formula. Outside 30 to 60 degrees the U rises: the angle contributes {relTh} percent. Standing at {d45} m, at 45 degrees, would give {rel45} percent."
+    vi: "Tính từ công thức. Ngoài khoảng 30 đến 60 độ chữ U đi lên: góc đóng góp {relTh} phần trăm. Đứng cách {d45} m, ở góc 45 độ, sẽ cho {rel45} phần trăm."
+checks:
+  # the start, ex:prp-tree: d = 20.00 m, theta = 40 degrees
+  - in: {}
+    out: {H: 16.781992623545598, ud: 0.0167819926235456, uth: 0.29741949678034374, uc: 0.2978925852408711, rel: 1.7750727933399255, relTh: 1.7722537689776838, relD: 0.1, d45: 16.781992623545598, rel45: 1.7493933131579356, say: flat}
+  # the check of ex:prp-tree: the same tree from d = 16.782 m, at 45 degrees
+  - in: {d: 16.782, th: 45}
+    out: {uc: 0.293583185215294, rel: 1.7493933095894056, relTh: 1.7453292519943295, say: flat}
+  # the edges of the flat bottom: 2.0153 percent at 30 and at 60 degrees
+  - in: {th: 60}
+    out: {H: 34.641016151377535, uc: 0.6989906091348677, rel: 2.0178120817251823, relTh: 2.0153326269269085, say: flat}
+  - in: {d: 10, th: 30}
+    out: {H: 5.773502691896256, uc: 0.11692683748333277, rel: 2.0252322328948145, relTh: 2.015332626926909, relD: 0.2, say: flat}
+  # far from 45 degrees: three times the minimum
+  - in: {th: 10}
+    out: {H: 3.5265396141692995, uc: 0.1799939142698596, rel: 5.103981068202417, relTh: 5.103001346714371, say: steep}
+  - in: {th: 80}
+    out: {H: 113.42563639235415, uc: 5.789223007953864, rel: 5.1039810682024145, relTh: 5.103001346714368, say: steep}

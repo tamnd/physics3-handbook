@@ -1,7 +1,7 @@
 ---
 title: Rơi tự do
 source: content/M1-mechanics/01-describing-motion/05-free-fall.md
-source_hash: "6cfeaf06"
+source_hash: "f205fe81"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -87,13 +87,13 @@ Harnsoongnoen và ba đồng nghiệp đã đo $g$ bằng một chiếc điện 
 
 Cách đơn giản là dùng $H = \tfrac12 g t^2$ ở mỗi độ cao, nên $g = 2H/t^2$. [Độ bất định chuẩn]{.idx} của giá trị trung bình của ba thời gian là SD chia cho $\sqrt 3$. Thời gian được bình phương, nên độ bất định tương đối của nó được tính hai lần:
 $$ \frac{\delta g}{g} = \sqrt{\left( \frac{\delta H}{H} \right)^2 + \left( 2\,\frac{\delta t}{t} \right)^2}. $$ {#eq:uncertainty-of-g}
-Ở \qty{1.00}{m}, $\delta t = 0{,}012/\sqrt \qty{3}{s} = \qty{0.0069}{s}$, tức 1,5 phần trăm của $t$. Một độ cao biết chính xác đến \qty{1}{mm} hầu như không thêm gì, nên $\delta g/g = 3{,}1$ phần trăm và $g = 10{,}0 \pm 0{,}3\ \mathrm{m/s^2}$. Cột cuối của bảng cho cả năm kết quả, và @fig:fall-g-per-height vẽ chúng.
+Ở \qty{1.00}{m}, $\delta t = \qty{0.012}{s}/\sqrt 3 = \qty{0.0069}{s}$, tức 1,5 phần trăm của $t$. Một độ cao biết chính xác đến \qty{1}{mm} hầu như không thêm gì, nên $\delta g/g = 3{,}1$ phần trăm và $g = 10{,}0 \pm 0{,}3\ \mathrm{m/s^2}$. Cột cuối của bảng cho cả năm kết quả, và @fig:fall-g-per-height vẽ chúng.
 
 ::: figure fig:fall-g-per-height {fig=m1-01-fall-g-per-height width=0.8}
 Giá trị $g = 2H/t^2$ từ mỗi độ cao trong bảng, cùng độ bất định của nó. Đường nằm ngang là giá trị $g$ tại phòng thí nghiệm, $\qty{9.784}{m/s^2}$. Cả năm điểm đều nằm phía trên đường đó, và điểm cao nhất ứng với lần rơi ngắn nhất.
 :::
 
-Bây giờ hãy so sánh với giá trị tại chỗ. Phòng thí nghiệm ở Thái Lan, tại vĩ độ 16 độ và độ cao \qty{176}{m}, nơi công thức của @moritz2000 cho $g = \qty{9.784}{m/s^2}$. Cả năm giá trị đều quá cao, và hai giá trị tốt nhất cao hơn quá 10 lần độ bất định của chúng. [Sai số ngẫu nhiên]{.idx key="sai số ngẫu nhiên"} không gây ra điều đó. Các điểm cho thấy một quy luật: lần rơi ngắn nhất cho giá trị cao nhất, và hai lần rơi dài nhất cho các giá trị phù hợp với nhau. Đây là dấu hiệu của một [sai số hệ thống]{.idx}, một sai số như nhau ở mọi lần thả. Giả sử mỗi thời gian đo được đều ngắn đi cùng vài mili giây, hoặc mỗi độ cao đều dài thêm cùng vài xentimét. Khi đó sai số lớn nhất ở lần rơi ngắn nhất, như trên hình.
+Bây giờ hãy so sánh với giá trị tại chỗ. Phòng thí nghiệm ở Thái Lan, tại vĩ độ 16 độ và độ cao \qty{176}{m}, nơi công thức của @moritz2000 cho $g = \qty{9.784}{m/s^2}$. Cả năm giá trị đều quá cao, và hai giá trị tốt nhất cao hơn khoảng 10 lần độ bất định của chúng. [Sai số ngẫu nhiên]{.idx key="sai số ngẫu nhiên"} không gây ra điều đó. Các điểm cho thấy một quy luật: lần rơi ngắn nhất cho giá trị cao nhất, và hai lần rơi dài nhất cho các giá trị phù hợp với nhau. Đây là dấu hiệu của một [sai số hệ thống]{.idx}, một sai số như nhau ở mọi lần thả. Giả sử mỗi thời gian đo được đều ngắn đi cùng vài mili giây, hoặc mỗi độ cao đều dài thêm cùng vài xentimét. Khi đó sai số lớn nhất ở lần rơi ngắn nhất, như trên hình.
 
 Một cách phân tích tốt hơn để số liệu tự tìm ra sai số như vậy. Viết $H = \tfrac12 g t^2 + H_0$, trong đó hằng số $H_0$ chứa một sai số của độ cao như nhau ở mọi lần thả, chẳng hạn một độ cao đo từ một điểm sai. Khi đó $H$ là một đường thẳng theo $t^2$, với độ dốc $\tfrac12 g$. Một sai số không đổi làm dịch đường thẳng nhưng không thay đổi độ dốc của nó. Khớp bình phương tối thiểu năm điểm, mỗi điểm có cùng trọng số, cho
 $$ g = 9.81 \pm 0.37\ \mathrm{m/s^2}, \qquad H_0 = 5.0 \pm 3.8\ \mathrm{cm}. $$
@@ -107,7 +107,7 @@ Vì sao mỗi điểm có cùng trọng số? Bản thân SD của ba lần th�
 
 ## Độ bất định và chữ số có nghĩa {#sec:significant-figures}
 
-Máy tính cho kết quả khớp $g = 9{,}8135 \pm 0{,}3747\ \mathrm{m/s^2}$. Phần lớn các chữ số này không có ý nghĩa. Bản thân độ bất định chỉ được biết với sai số khoảng 40 phần trăm, nên hãy ghi nó với một hoặc hai [chữ số có nghĩa]{.idx}, và làm tròn giá trị đến cùng hàng thập phân:
+Máy tính cho kết quả khớp $g = 9{,}8135 \pm 0{,}3747\ \mathrm{m/s^2}$. Phần lớn các chữ số này không có ý nghĩa. Bản thân độ bất định chỉ được biết với sai số khoảng 40 phần trăm: năm điểm trừ đi hai số được khớp còn lại 3 bậc tự do, và $1/\sqrt{2 \times 3} \approx 0{,}4$. Vì vậy hãy ghi nó với một hoặc hai [chữ số có nghĩa]{.idx}, và làm tròn giá trị đến cùng hàng thập phân:
 $$ g = 9.8 \pm 0.4\ \mathrm{m/s^2}. $$
 Cùng quy tắc đó cho $10{,}0 \pm 0{,}3$ trong bảng, và $10{,}33 \pm 0{,}05$ cho độ cao \qty{1.20}{m}. Một kết quả không có độ bất định không phải là một phép đo. Một kết quả có quá nhiều chữ số khẳng định một độ chính xác mà số liệu không có. Một cách viết gọn đặt độ bất định của các chữ số cuối trong ngoặc: $9{,}8(4)\ \mathrm{m/s^2}$ nghĩa là $9{,}8 \pm 0{,}4\ \mathrm{m/s^2}$, và $9{,}807(3)$ nghĩa là $9{,}807 \pm 0{,}003$.
 

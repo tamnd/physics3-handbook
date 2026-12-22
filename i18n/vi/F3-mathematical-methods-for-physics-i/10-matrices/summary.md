@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/summary.md
-source_hash: "c3672d1a"
+source_hash: "c9d54be5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,7 @@ reviewed_by: ""
 - Một giàn cho một phương trình cân bằng lực theo $x$ và một theo $y$ tại mỗi khớp. Giàn ba thanh với một tải \qty{10}{kN} có các lực trong thanh \qty{-9.01}{kN}, \qty{-5.59}{kN} và \qty{5.00}{kN}. Định thức bằng không nghĩa là một cơ cấu không thể chịu tải.
 - Đường thẳng bình phương tối thiểu là nghiệm của hệ phương trình chuẩn $\mathsf{X}^\mathsf{T}\mathsf{X}\,\mathbf{p} = \mathsf{X}^\mathsf{T}\mathbf{y}$. Khí cacbon điôxit ở Mauna Loa từ 1990 tới 2020 cho hệ số góc \qty{2.01}{µmol/mol} mỗi năm, và đường cong trong các phần dư cho thấy mức tăng ngày càng nhanh hơn.
 - Số điều kiện $\kappa = \sigma_\mathrm{max}/\sigma_\mathrm{min}$ chặn trên mức một sai số tương đối của dữ liệu tăng lên trong nghiệm. Hai đường thẳng gần song song cho $\kappa = 402$, và một thay đổi 1 phần trăm của dữ liệu dời nghiệm đi 201 phần trăm. Một phần dư nhỏ không chứng tỏ một nghiệm tốt. Hãy lấy điểm giữa của dữ liệu làm gốc của một phép khớp.
+- Trong @lab:mtx-network, các số đọc mô phỏng của một đồng hồ vạn năng khớp với hệ của mạng điện mở đầu trong phạm vi 0,6 phần trăm, khi hệ có các điện trở đo được và cục pin khi có tải. Với các giá trị ghi, dòng điện trong $R_8$, hiệu của hai dòng điện vòng khoảng \qty{4.6}{mA}, lệch 10 phần trăm.
 
 ## Kí hiệu
 

@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-05-wien-line.py in Vietnamese.
+'visible': 'nhìn thấy'
+'infrared': 'hồng ngoại'
+'ultraviolet': 'tử ngoại'
+'lamp filament': 'dây tóc đèn'
+'Betelgeuse': 'Betelgeuse'
+'Sun': 'Mặt Trời'
+'Rigel': 'Rigel'
+'A graph of the wavelength of the peak, from 0 to 1200 nanometres, against one over the temperature, from 0 to 4.2 times ten to the minus 4 per kelvin. A straight line rises from the origin. A shaded band from 400 to 700 nanometres marks visible light. Dots on the line mark Rigel at 241 nanometres below the band, the Sun at 502 nanometres inside it, and Betelgeuse at 794 nanometres and a lamp filament at 1035 nanometres above it.': 'Đồ thị bước sóng của đỉnh, từ 0 đến 1200 nanômét, theo một chia cho nhiệt độ, từ 0 đến 4,2 nhân mười mũ âm 4 trên kelvin. Một đường thẳng đi lên từ gốc toạ độ. Một dải tô mờ từ 400 đến 700 nanômét đánh dấu ánh sáng nhìn thấy. Các chấm trên đường thẳng đánh dấu Rigel ở 241 nanômét dưới dải, Mặt Trời ở 502 nanômét trong dải, và Betelgeuse ở 794 nanômét và một dây tóc đèn ở 1035 nanômét trên dải.'

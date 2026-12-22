@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-03-opening.py in Vietnamese.
+'(a)~single timings': '(a)~từng lần bấm giờ'
+'(b)~means of ten': '(b)~trung bình của mười lần'
+'Simulated data, in two panels on one horizontal scale of time from 1.55 s to 1.95 s. (a) Twenty dots, one for each timing of one swing, stacked where they are close, spread from 1.59 s to 1.91 s. (b) Twenty dots, one for each mean of ten timings, spread over a range about three times narrower near 1.80 s. A dashed vertical line at 1.795 s crosses both panels.': 'Số liệu mô phỏng, trong hai hình trên cùng một thang thời gian nằm ngang từ 1,55 s đến 1,95 s. (a) Hai mươi chấm, mỗi chấm cho một lần bấm giờ một dao động, xếp chồng ở chỗ chúng gần nhau, trải từ 1,59 s đến 1,91 s. (b) Hai mươi chấm, mỗi chấm cho giá trị trung bình của mười lần bấm giờ, trải trên một khoảng hẹp hơn chừng ba lần quanh 1,80 s. Một đường thẳng đứng nét đứt ở 1,795 s cắt qua cả hai hình.'

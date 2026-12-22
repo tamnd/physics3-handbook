@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-06-model-speeds.py in Vietnamese.
+'$\lambda$': '$\lambda$'
+'$v_\text{m}/v$': '$v_\text{m}/v$'
+'same $\mathrm{Re}$': 'cùng $\mathrm{Re}$'
+'same $\mathrm{Fr}$': 'cùng $\mathrm{Fr}$'
+'A graph on log axes of the ratio v m over v, from 0.05 to 200 up, against the scale factor lambda, from 1 to 100 across. A line in the accent rises with slope 1 from the value 1 at lambda = 1 to 100 at lambda = 100, marked same Re. A black line falls with slope minus one half from 1 to 0.1, marked same Fr. A dot sits on each line at lambda = 50, near 50 and near 0.14.': 'Đồ thị trên các trục logarit của tỉ số v m chia cho v, từ 0,05 đến 200 theo chiều dọc, theo hệ số tỉ lệ lambda, từ 1 đến 100 theo chiều ngang. Một đường thẳng màu nhấn đi lên với độ dốc 1 từ giá trị 1 tại lambda = 1 đến 100 tại lambda = 100, ghi cùng Re. Một đường thẳng màu đen đi xuống với độ dốc trừ một phần hai từ 1 đến 0,1, ghi cùng Fr. Mỗi đường có một chấm tại lambda = 50, gần 50 và gần 0,14.'

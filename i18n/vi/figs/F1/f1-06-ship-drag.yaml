@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-06-ship-drag.py in Vietnamese.
+'$\mathrm{Re}$': '$\mathrm{Re}$'
+'$C$': '$C$'
+'$C_\mathrm{F}$, ITTC 1957': '$C_\mathrm{F}$, ITTC 1957'
+'model': 'mô hình'
+'ship': 'tàu'
+'A graph of a drag coefficient C, from 0 to 0.006 up, against the Reynolds number Re on a log axis from 10 to the 6 to 10 to the 10 across. A falling curve in the accent is marked C F, ITTC 1957. A dashed curve runs parallel to it, a fixed step higher. A dot on the dashed curve near Re = 10 to the 7 is marked model, and a dot near Re = 3 times 10 to the 9 is marked ship. Under each dot a brace from the solid curve up to the dot is marked C R, of the same length for the two dots.': 'Đồ thị của một hệ số lực cản C, từ 0 đến 0,006 theo chiều dọc, theo số Reynolds Re trên một trục logarit từ 10 mũ 6 đến 10 mũ 10 theo chiều ngang. Một đường cong đi xuống màu nhấn được ghi C F, ITTC 1957. Một đường cong nét đứt chạy song song với nó, cao hơn một bậc cố định. Một chấm trên đường cong nét đứt gần Re = 10 mũ 7 được ghi mô hình, và một chấm gần Re = 3 nhân 10 mũ 9 được ghi tàu. Dưới mỗi chấm, một dấu ngoặc nhọn từ đường cong liền lên đến chấm được ghi C R, có cùng độ dài ở hai chấm.'

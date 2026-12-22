@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-05-mis-doppler-colour.py in Vietnamese.
+'visible': 'nhìn thấy'
+'at rest': 'đứng yên'
+'moving away at 100 km/s': 'đang ra xa với 100 km/s'
+'redshift $z = 0.1$': 'dịch chuyển đỏ $z = 0.1$'
+? 'A graph of the brightness of a blackbody at 5772 kelvin, each curve divided by its own peak, against the wavelength from 200 to 1600 nm, with the band from 380 to 750 nm shaded as the visible light. The curve at rest, solid, peaks near 502 nm. The dashed curve, for a source moving away at 100 km/s, lies on top of it. The dotted curve, for the redshift z = 0.1, is shifted to the right and peaks near 552 nm.'
+: 'Đồ thị độ sáng của một vật đen ở 5772 kelvin, mỗi đường cong chia cho đỉnh của chính nó, theo bước sóng từ 200 đến 1600 nm, với dải từ 380 đến 750 nm được tô làm ánh sáng nhìn thấy. Đường cong khi đứng yên, nét liền, có đỉnh gần 502 nm. Đường nét đứt, cho một nguồn đang ra xa với 100 km/s, nằm chồng lên nó. Đường chấm chấm, cho dịch chuyển đỏ z = 0,1, bị dời sang phải và có đỉnh gần 552 nm.'

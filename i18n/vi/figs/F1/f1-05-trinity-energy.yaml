@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-05-trinity-energy.py in Vietnamese.
+'$t$ (ms)': '$t$ (ms)'
+'$E$ (kt)': '$E$ (kt)'
+'Selby and colleagues 2021': 'Selby và cộng sự 2021'
+'Taylor 1950': 'Taylor 1950'
+'mean of 24 points': 'trung bình của 24 điểm'
+'A graph of energy in kilotons, from 0 to 30 up, against time in milliseconds on a log axis, from 0.05 to 100 across. A hollow dot at 0.1 ms lies near 5. The other dots start near 15 at 0.24 ms, rise to about 22 between 0.5 and 2 ms, and fall slowly to about 16 at 60 ms. A dashed line in the accent near 19.5, marked mean of 24 points, crosses the graph. A dotted black line near 17 is marked Taylor 1950. A shaded band from about 23 to 27 is marked Selby and colleagues 2021.': 'Đồ thị của năng lượng tính bằng kilôtấn, từ 0 đến 30 theo chiều dọc, theo thời gian tính bằng miligiây trên một trục logarit, từ 0,05 đến 100 theo chiều ngang. Một chấm rỗng tại 0,1 ms nằm gần 5. Các chấm khác bắt đầu gần 15 tại 0,24 ms, đi lên đến khoảng 22 giữa 0,5 và 2 ms, rồi giảm chậm đến khoảng 16 tại 60 ms. Một đường nét đứt màu nhấn gần 19,5, ghi trung bình của 24 điểm, chạy ngang đồ thị. Một đường chấm màu đen gần 17 được ghi Taylor 1950. Một dải tô bóng từ khoảng 23 đến 27 được ghi Selby và cộng sự 2021.'
