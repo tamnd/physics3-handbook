@@ -15,7 +15,7 @@ $$ v_\mathrm{cm} = \omega R , \qquad a_\mathrm{cm} = \alpha R . $$ {#eq:rolling-
 
 @eq:rolling-condition looks like @eq:v-omega-r, but it says something different. In @eq:v-omega-r the axis is fixed and $v$ is the speed of a point of the rim. Here the axis moves, and $v_\mathrm{cm}$ is the speed of the axis. A wheel that spins on ice, or a car that skids with its wheels locked, does not obey @eq:rolling-condition.
 
-The velocity of each point of a rolling body is the sum of two parts, as @fig:rolling-contact-point shows. The first part is the velocity $\mathbf{v}_\mathrm{cm}$ of the centre, the same for all points. The second part is the velocity of the turn about the centre: its size is $\omega r'$ at the distance $r'$ from the centre, and it is at right angles to the radius. At the bottom of the body the two parts are opposite, and they cancel: $v_\mathrm{cm} - \omega R = 0$. At the top they are in the same direction, and the speed is $2v_\mathrm{cm}$. The top of the wheel of a bicycle moves twice as fast as the bicycle, which is why the top spokes look blurred in a photo while the bottom spokes are sharp.
+The velocity of each point of a rolling body is the sum of two parts, as @fig:rolling-contact-point shows. One is the velocity $\mathbf{v}_\mathrm{cm}$ of the centre, the same for all points. The other is the velocity of the turn about the centre: its size is $\omega r'$ at the distance $r'$ from the centre, and it is at right angles to the radius. At the bottom of the body the two parts are opposite, and they cancel: $v_\mathrm{cm} - \omega R = 0$. At the top they are in the same direction, and the speed is $2v_\mathrm{cm}$. The top of the wheel of a bicycle moves twice as fast as the bicycle, which is why the top spokes look blurred in a photo while the bottom spokes are sharp.
 
 ::: figure fig:rolling-contact-point {fig=m1-08-rolling-contact-point width=1 interactive=rolling-contact-point}
 The velocities of four points of the rim of a rolling wheel. (a) The motion of the centre: all points move with $\mathbf{v}_\mathrm{cm}$. (b) The turn about the centre: each point of the rim moves with the speed $\omega R = v_\mathrm{cm}$ along the rim. (c) The sum: the contact point P is at rest, the top moves at $2v_\mathrm{cm}$, and each velocity is at right angles to the line from P.
@@ -84,7 +84,7 @@ The speeds at the end are $v = at$: $\qty{1.56}{m/s}$ for the ball and $\qty{1.3
 
 ## The friction that rolling needs
 
-A ball that rolls down a slope turns faster and faster, so a torque must act on it. The weight acts at the centre and has no torque about it. The normal force points at the centre, so it has no torque about it either. The friction is the only force with a torque about the centre, so a body on a slope without friction cannot start to turn. The friction must point up the slope, so that its torque speeds up the turn.
+A ball that rolls down a slope turns faster and faster, so a torque must act on it. The weight acts at the centre and has no torque about it. The normal force points at the centre, so it has no torque about it either. Only the friction has a torque about the centre, so a body on a slope without friction cannot start to turn. For its torque to speed up the turn, the friction must point up the slope.
 
 The second law along the slope, @eq:cm-motion, gives $Mg\sin\theta - F_f = Ma_\mathrm{cm}$. With @eq:rolling-acceleration,
 $$ F_f = Mg\sin\theta - Ma_\mathrm{cm} = \frac{I_\mathrm{cm}/MR^2}{1 + I_\mathrm{cm}/MR^2}\,Mg\sin\theta . $$ {#eq:rolling-friction}

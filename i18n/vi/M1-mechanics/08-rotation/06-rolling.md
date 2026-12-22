@@ -1,7 +1,7 @@
 ---
 title: Chuyển động lăn
 source: content/M1-mechanics/08-rotation/06-rolling.md
-source_hash: "7ce31703"
+source_hash: "7481b1b8"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
