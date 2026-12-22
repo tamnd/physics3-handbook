@@ -1,12 +1,12 @@
 ---
 title: Những quan niệm sai về chuyển động quay
 source: content/M1-mechanics/08-rotation/09-rotation-misconceptions.md
-source_hash: "dc8f8dce"
+source_hash: "ff4b7150"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Chuyển động quay trông giống chuyển động của một vật trên đường thẳng, và mỗi khái niệm của chuyển động thẳng có một khái niệm tương ứng trong chuyển động quay. Nhưng các cặp tương ứng đó không hành xử giống nhau, và những sinh viên thuộc công thức vẫn thường giữ những ý mà công thức không ủng hộ. Một nghiên cứu về sinh viên trong các khoá học cơ học thấy rằng nhiều người trong số họ nhầm lẫn lực với mômen lực. Ít người trong số họ nêu được tốc độ của các điểm trên một bánh xe đang lăn, hay hướng của lực ma sát tác dụng lên nó [@rimoldini2005]. Mỗi khung nêu tên một quan niệm, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
+Trong chương này, mỗi đại lượng của chuyển động thẳng có một đại lượng tương ứng: góc ứng với vị trí, mômen lực ứng với lực, mômen quán tính ứng với khối lượng. Sự tương ứng này giúp bạn nhớ công thức, nhưng hai đại lượng trong một cặp không giống nhau về mọi mặt. Nhiều sinh viên thuộc công thức mà vẫn giữ những ý nghĩ trái với công thức. Một nghiên cứu về sinh viên các lớp cơ học thấy rằng nhiều người nhầm lực với mômen lực. Ít người nêu được tốc độ của các điểm trên một bánh xe đang lăn, hay hướng của lực ma sát tác dụng lên nó [@rimoldini2005]. Mỗi khung dưới đây nêu một quan niệm, nói vì sao nó sai và chỉ ra mục giải thích điều đó.
 
 ::: misconception mis:heavier-rolls-faster (Vật nặng hơn lăn xuống nhanh hơn)
 "Một quả cầu nặng thắng một quả cầu nhẹ trong cuộc đua." Với một vật lăn không trượt, @eq:rolling-acceleration cho $a = g\sin\theta/(1 + I_\mathrm{cm}/MR^2)$. Khối lượng và bán kính triệt tiêu nhau: chỉ còn lại tỉ số $I_\mathrm{cm}/MR^2$, và tỉ số đó chỉ phụ thuộc vào hình dạng. Mọi quả cầu đặc, lớn hay nhỏ, nặng hay nhẹ, đều về đích cùng lúc, và mọi vành mỏng cùng về đích sau chúng. @fig:misconception-heavier-rolls-faster cho thấy bốn cuộc đua như vậy. Vật thắng là vật giữ khối lượng của nó gần trục. Quan niệm này có vẻ đúng vì một vật nặng rơi trong không khí nhanh hơn một chiếc lông chim nhẹ. Nhưng điều đó là do lực cản của không khí, không phải do trọng lượng. Xem @sec:rolling và @lab:rolling-race.
@@ -25,7 +25,7 @@ Thời gian lăn $\qty{1}{m}$ xuống một dốc $\qty{10}{°}$ của các qu�
 :::
 
 ::: misconception mis:torque-is-energy (Mômen lực là một năng lượng)
-"Mômen lực là $\qty{50}{N m}$, vậy động cơ cho 50 jun." Mômen lực và công có cùng đơn vị, niutơn mét, nhưng chúng là những thứ khác nhau. Mômen lực là tích của một lực với một cánh tay đòn, ở một thời điểm, không cần chuyển động. Công thì cần một chuyển động quay: nó bằng mômen lực nhân với góc tính bằng radian, theo @eq:work-torque. Một cờ lê giữ một bulông bị kẹt với $\qty{50}{N m}$ không sinh công lên bulông. Ta viết mômen lực bằng $\mathrm{N\,m}$ và năng lượng bằng jun, để hai đại lượng không bị lẫn với nhau. Xem @sec:work-in-rotation.
+"Mômen lực là $\qty{50}{N m}$, vậy động cơ cho 50 jun." Mômen lực và công có cùng đơn vị, niutơn mét, nhưng chúng là những thứ khác nhau. Mômen lực là tích của lực với cánh tay đòn ở một thời điểm, và không cần có chuyển động. Muốn có công thì vật phải quay: một mômen lực không đổi sinh công bằng mômen lực nhân với góc quay tính bằng radian, theo @eq:work-torque. Một cờ lê giữ một bulông bị kẹt với $\qty{50}{N m}$ không sinh công lên bulông. Ta viết mômen lực bằng $\mathrm{N\,m}$ và năng lượng bằng jun, để hai đại lượng không bị lẫn với nhau. Xem @sec:work-in-rotation.
 :::
 
 ::: misconception mis:friction-always-slows (Ma sát luôn làm chậm một vật đang lăn)

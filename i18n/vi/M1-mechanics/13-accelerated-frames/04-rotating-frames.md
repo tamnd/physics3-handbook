@@ -1,12 +1,12 @@
 ---
 title: Hệ quy chiếu quay
 source: content/M1-mechanics/13-accelerated-frames/04-rotating-frames.md
-source_hash: "5eb15dce"
+source_hash: "a51b3927"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mặt đất dưới chân bạn quay. Trái Đất quay một vòng so với các ngôi sao trong một ngày sao dài 86164 s, nên nó quay với $\Omega = 2\pi/\qty{86164}{s} = \qty{7.292e-5}{rad/s}$. Một [vòng quay ngựa gỗ]{.idx}, một bàn xoay và lồng của một máy giặt quay nhanh hơn nhiều. Trong mỗi trường hợp, các dụng cụ đo, con người và các bản đồ thời tiết quay cùng hệ quy chiếu. Mục này tìm phương trình chuyển động trong một hệ quy chiếu quay. Hệ quy chiếu của Mục 13.1 có gia tốc theo một đường thẳng và các trục của nó giữ nguyên hướng. Bây giờ các trục quay, và quy tắc lấy đạo hàm thay đổi.
+Mặt đất dưới chân bạn quay. Trái Đất quay một vòng so với các ngôi sao trong một ngày sao dài 86164 s, nên nó quay với $\Omega = 2\pi/\qty{86164}{s} = \qty{7.292e-5}{rad/s}$. Một [vòng quay ngựa gỗ]{.idx}, một bàn xoay và lồng của một máy giặt quay nhanh hơn nhiều. Ai đo đạc từ một hệ quy chiếu như vậy thì quay cùng với nó, và các dụng cụ đo cũng vậy. Ở Mục 13.1, hệ quy chiếu có gia tốc theo một đường thẳng và các trục của nó giữ nguyên hướng. Bây giờ các trục quay, nên quy tắc lấy đạo hàm thay đổi. Mục này tìm quy tắc mới, và từ đó tìm phương trình chuyển động.
 
 ## Đạo hàm trong một hệ quy chiếu quay {#sec:rotating-derivative}
 
@@ -54,7 +54,7 @@ $$ \mathbf{a} = \left(\frac{\mathrm{d}}{\mathrm{d}t}\right)_{S'}\!\left(\mathbf{
 *Bước 4: gom các số hạng.* Số hạng $\boldsymbol{\Omega} \times \mathbf{v}'$ xuất hiện một lần từ Bước 3 và một lần từ số hạng thứ hai của Bước 2:
 $$ \mathbf{a} = \mathbf{a}' + 2\boldsymbol{\Omega} \times \mathbf{v}' + \boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) + \dot{\boldsymbol{\Omega}} \times \mathbf{r}. $$ {#eq:rotating-acceleration}
 
-*Bước 5: định luật II Newton.* Trong $S$, $m\mathbf{a} = \mathbf{F}$, tổng các lực do các vật khác tác dụng. Giải @eq:rotating-acceleration để tìm $m\mathbf{a}'$:
+*Bước 5: định luật 2 Newton.* Trong $S$, $m\mathbf{a} = \mathbf{F}$, tổng các lực do các vật khác tác dụng. Giải @eq:rotating-acceleration để tìm $m\mathbf{a}'$:
 $$ m\mathbf{a}' = \mathbf{F} - 2m\boldsymbol{\Omega} \times \mathbf{v}' - m\boldsymbol{\Omega} \times (\boldsymbol{\Omega} \times \mathbf{r}) - m\dot{\boldsymbol{\Omega}} \times \mathbf{r}. $$ {#eq:rotating-newton}
 :::
 
@@ -82,7 +82,7 @@ Lực Coriolis chỉ tác dụng lên một vật chuyển động trong $S'$. N
 
 Lực Euler chỉ tác dụng khi tốc độ quay hoặc trục quay thay đổi. Trên một bàn xoay đang quay nhanh dần, nó hướng dọc theo đường tròn, ngược chiều quay. Đó là cú đẩy mà bạn cảm thấy trên vòng quay ngựa gỗ khi nó bắt đầu quay.
 
-Không lực nào trong ba lực này tác dụng trong một hệ quy chiếu quán tính. Mỗi lực đến từ sự quay của hệ quy chiếu, và không có vật nào khác tác dụng nó.
+Không lực nào trong ba lực này tác dụng trong một hệ quy chiếu quán tính. Mỗi lực là do sự quay của hệ quy chiếu, chứ không do vật nào khác tác dụng.
 
 ::: example ex:turntable-earth-terms (Độ lớn của các số hạng trên một bàn xoay và trên Trái Đất)
 Một bàn xoay đĩa hát quay 33⅓ vòng mỗi phút, tức là với $\Omega = \qty{3.491}{rad/s}$. Một miếng trượt trên đó ở cách trục $\rho = \qty{0.15}{m}$ và trượt ra ngoài với $v' = \qty{0.40}{m/s}$. Tìm gia tốc quán tính li tâm và gia tốc Coriolis. So sánh với gia tốc quán tính li tâm tại xích đạo của Trái Đất, với $\Omega_E = \qty{7.292e-5}{rad/s}$ và $R = \const{R_E}$.
@@ -93,7 +93,7 @@ Cả hai đều là một phần đáng kể của $g$: bạn có thể thấy c
 $$ a_{\text{cf},E} = \Omega_E^2 R = \qty{0.0339}{m/s^2}, $$
 bằng 0,35 phần trăm của $g$.
 
-*Kiểm tra.* Hai tốc độ quay khác nhau một thừa số $3{,}491/(7{,}292 \times 10^{-5}) = 4{,}8 \times 10^4$. Với số hạng quán tính li tâm, bán kính Trái Đất bù lại phần lớn thừa số này. Với số hạng Coriolis thì không: một vật chuyển động với 0,40 m/s trên mặt đất chỉ chịu $2\Omega_E v' = \qty{5.8e-5}{m/s^2}$. @fig:turntable-earth-terms so sánh bốn gia tốc này với $g$.
+*Kiểm tra.* Hai tốc độ quay chênh nhau $3{,}491/(7{,}292 \times 10^{-5}) = 4{,}8 \times 10^4$ lần. Với số hạng quán tính li tâm, bán kính Trái Đất bù lại phần lớn chênh lệch này. Với số hạng Coriolis thì không: một vật chuyển động với 0,40 m/s trên mặt đất chỉ chịu $2\Omega_E v' = \qty{5.8e-5}{m/s^2}$. @fig:turntable-earth-terms so sánh bốn gia tốc này với $g$.
 :::
 
 ::: figure fig:turntable-earth-terms {fig=m1-13-turntable-earth-terms width=1.0 alt="Bên trái: một bàn xoay đĩa hát nhìn từ trên xuống, quay theo chiều kim đồng hồ. Một miếng trượt trên đó, cách trục 0,15 mét, trượt ra ngoài. Hai mũi tên trên miếng trượt, đúng tỉ lệ: gia tốc li tâm, 1,83 mét trên giây bình phương, chỉ ra ngoài, và gia tốc Coriolis, 2,79, chỉ sang bên trái của chuyển động. Bên phải: năm cột trên thang logarit. Cột trên cùng là g, 9,81. Trên bàn xoay, hai gia tốc là 1,83 và 2,79. Trên Trái Đất, gia tốc li tâm là 0,0339 và gia tốc Coriolis là 0,000058."}
@@ -102,7 +102,7 @@ bằng 0,35 phần trăm của $g$.
 
 ## Một quả bóng trên vòng quay ngựa gỗ
 
-Lực Coriolis là lực làm người ta ngạc nhiên nhất. @fig:turntable-paths vẽ một cú ném trên vòng quay ngựa gỗ trong cả hai hệ quy chiếu.
+Hãy đứng ở tâm một vòng quay ngựa gỗ và ném một quả bóng thẳng tới người bạn ở mép. Bạn ném trượt, dù đã nhắm đúng. @fig:turntable-paths vẽ một cú ném như vậy trong cả hai hệ quy chiếu.
 
 ::: figure fig:turntable-paths {fig=m1-13-turntable-paths width=1.0 interactive=turntable-paths}
 Một quả bóng được ném từ tâm của một vòng quay ngựa gỗ bán kính 2,0 m quay ngược chiều kim đồng hồ với 1,0 rad/s. Nó rời tay với 3,0 m/s về phía một người bạn ở mép. Các chấm cách nhau những khoảng thời gian bằng nhau. (a) Trong hệ quy chiếu gắn với mặt đất, quả bóng chuyển động trên một đường thẳng, và người bạn đi được 38,2 độ quanh mép trước khi quả bóng tới. (b) Trong hệ quy chiếu gắn với vòng quay, người bạn đứng yên và đường đi của quả bóng cong về bên phải. Nó tới mép ở cách người bạn 1,33 m. Trên trang web, bạn đặt tốc độ quay và ném quả bóng.
@@ -121,10 +121,10 @@ $$ \phi = \Omega t = \qty{38.2}{\degree}, $$
 $$ y = \tfrac12 (2\Omega v)\, t^2 = \qty{1.33}{m}, $$
 cũng là 1,33 m.
 
-*Kiểm tra.* Hai hệ quy chiếu cho cùng kết quả, như chúng phải thế. Độ dời ngang trong hệ thứ hai là $\Omega v t^2 = \Omega t \cdot vt = \Omega t \cdot R$, chính là cung của hệ thứ nhất. Em bé phải nhắm về phía trước người bạn: @exr:merry-go-round-aim tìm xem trước bao nhiêu.
+*Kiểm tra.* Hai hệ quy chiếu cho cùng kết quả, đúng như phải có. Độ dời ngang trong hệ thứ hai là $\Omega v t^2 = \Omega t \cdot vt = \Omega t \cdot R$, chính là cung của hệ thứ nhất. Em bé phải nhắm về phía trước người bạn: @exr:merry-go-round-aim tìm xem trước bao nhiêu.
 :::
 
-Lực quán tính li tâm không làm thay đổi thời gian bay. Trong hệ quy chiếu gắn với vòng quay, nó đẩy quả bóng ra ngoài, và lực Coriolis tác dụng lên phần ngang của vận tốc kéo nó vào trong. Cùng với độ cong của đường đi, hai lực này giữ tốc độ hướng ra ngoài ở 3,0 m/s. Trong hệ quy chiếu gắn với mặt đất, điều này hiển nhiên: quả bóng chuyển động với 3,0 m/s trên một đường thẳng đi ra từ tâm.
+Ví dụ này không dùng đến lực quán tính li tâm. Lực đó cũng tác dụng, nhưng không làm thay đổi thời gian bay. Trong hệ quy chiếu gắn với vòng quay, nó đẩy quả bóng ra ngoài, và lực Coriolis tác dụng lên phần ngang của vận tốc kéo nó vào trong. Cùng với độ cong của đường đi, hai lực này giữ tốc độ hướng ra ngoài ở 3,0 m/s. Trong hệ quy chiếu gắn với mặt đất, điều này hiển nhiên: quả bóng chuyển động với 3,0 m/s trên một đường thẳng đi ra từ tâm.
 
 Một ví dụ thứ hai, với @fig:fixed-point-rotating, cho thấy hai lực này cùng tác dụng như thế nào lên một vật đứng yên trong hệ quy chiếu gắn với mặt đất.
 

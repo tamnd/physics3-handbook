@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-07-stress-size.py in Vietnamese.
+'$H$ (m)': '$H$ (m)'
+'$\sigma$ (MPa)': '$\sigma$ (MPa)'
+'person': 'người'
+'giant': 'người khổng lồ'
+"Haldane's estimate": 'ước lượng của Haldane'
+'A graph on log axes of the stress sigma in the thigh bone in megapascals, from 0.05 to 200 up, against the height H in metres, from 0.1 to 40 across. A straight line in the accent rises from the lower left to the upper right. A dot on it is marked person, and a dot further up is marked giant. A dashed grey horizontal line, marked Haldane''s estimate, passes through the dot of the giant.': 'Đồ thị trên các trục logarit của ứng suất sigma trong xương đùi tính bằng megapascal, từ 0,05 đến 200 theo chiều dọc, theo chiều cao H tính bằng mét, từ 0,1 đến 40 theo chiều ngang. Một đường thẳng màu nhấn đi lên từ góc dưới bên trái đến góc trên bên phải. Một chấm trên đường được ghi người, và một chấm cao hơn được ghi người khổng lồ. Một đường ngang nét đứt màu xám, ghi ước lượng của Haldane, đi qua chấm của người khổng lồ.'

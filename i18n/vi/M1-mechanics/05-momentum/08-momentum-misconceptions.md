@@ -29,7 +29,7 @@ Một xe tải $\qty{10000}{kg}$ và một ô tô $\qty{1000}{kg}$ va chạm tr�
 :::
 
 ::: misconception mis:rocket-needs-air (Tên lửa cần không khí để đẩy vào)
-*Quan niệm.* Tên lửa bay lên vì khí phụt của nó đẩy vào không khí hay vào mặt đất. Trong không gian trống rỗng nó sẽ không có gì để đẩy.
+*Quan niệm.* Tên lửa bay lên vì khí phụt của nó đẩy vào không khí hay vào mặt đất. Trong không gian trống không, nó sẽ không có gì để đẩy vào.
 
 *Vì sao có vẻ đúng.* Người bơi đẩy vào nước, ô tô đẩy vào mặt đường. Mọi lực đẩy ta gặp hằng ngày đều là đẩy vào một vật nào đó.
 
@@ -49,9 +49,9 @@ Hai vật có khối tâm nằm ngoài phần vật chất. Bên trái: một ch
 :::
 
 ::: misconception mis:gains-mass-speeds-up (Vật nhận thêm khối lượng thì nhanh lên)
-*Quan niệm.* Một xe goòng hứng đầy nước mưa thì nặng hơn, nên có nhiều động lượng hơn và chạy nhanh hơn. Một xe chảy bớt nước thì nhẹ đi và nhanh lên.
+*Quan niệm.* Một xe hở hứng đầy nước mưa thì nặng hơn, nên có nhiều động lượng hơn và chạy nhanh hơn. Một xe chảy bớt nước thì nhẹ đi và nhanh lên.
 
-*Vì sao có vẻ đúng.* Vật nặng hơn có vẻ có nhiều sức đẩy hơn, và vật nhẹ hơn có vẻ dễ chuyển động hơn.
+*Vì sao có vẻ đúng.* Vật nặng hơn có vẻ lao tới mạnh hơn, và vật nhẹ hơn có vẻ dễ chuyển động hơn.
 
 *Vật lí.* Khối lượng nhập vào vật ở trạng thái đứng yên không mang theo động lượng nào. Xe phải kéo khối lượng mới lên tốc độ của chính nó, nên nó chậm lại. Khối lượng rời đi với vận tốc của vật thì mang đi đúng phần động lượng của nó, và tốc độ không đổi. @sec:changing-mass tìm ra cả hai kết quả từ một quy tắc duy nhất cho một tập hợp hạt cố định.
 :::

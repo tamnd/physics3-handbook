@@ -1,0 +1,69 @@
+# F1, chapter 4, fig:dan-exponents. The exponents of the pendulum as a linear system, as figs/F1/f1-04-exponents.py:
+# the columns of L, m and g, the right side T, and the equation of each row. The reader sets the powers x, y and z of
+# L^x m^y g^z. Each row shows whether it balances, and under the table the law T = C sqrt(L/g) appears when all three
+# rows balance; otherwise the dimension of the product. At the start values, x = 1/2, y = 0 and z = -1/2, the
+# picture is the still picture.
+inputs:
+  - key: x
+    label:
+      en: "Power of <var>L</var>, <var>x</var>"
+      vi: "Số mũ của <var>L</var>, <var>x</var>"
+    min: -2
+    max: 2
+    step: 0.5
+    start: 0.5
+  - key: y
+    label:
+      en: "Power of <var>m</var>, <var>y</var>"
+      vi: "Số mũ của <var>m</var>, <var>y</var>"
+    min: -2
+    max: 2
+    step: 0.5
+    start: 0
+  - key: z
+    label:
+      en: "Power of <var>g</var>, <var>z</var>"
+      vi: "Số mũ của <var>g</var>, <var>z</var>"
+    min: -2
+    max: 2
+    step: 0.5
+    start: -0.5
+readout:
+  - key: dL
+    label:
+      en: "exponent of L in the product, <var>x</var> + <var>z</var>"
+      vi: "số mũ của L trong tích, <var>x</var> + <var>z</var>"
+    unit: ""
+    digits: 1
+  - key: dM
+    label:
+      en: "exponent of M, <var>y</var>"
+      vi: "số mũ của M, <var>y</var>"
+    unit: ""
+    digits: 1
+  - key: dT
+    label:
+      en: "exponent of T, −2<var>z</var>"
+      vi: "số mũ của T, −2<var>z</var>"
+    unit: ""
+    digits: 1
+say:
+  solved:
+    en: "Each row balances: the product has the exponents 0, 0 and 1 of L, M and T, the dimension of a time. This is the law T = C√(L/g)."
+    vi: "Mỗi hàng đều cân bằng: tích có các số mũ 0, 0 và 1 của L, M và T, thứ nguyên của thời gian. Đó là định luật T = C√(L/g)."
+  open:
+    en: "The product has the exponents {dL}, {dM} and {dT} of L, M and T, not 0, 0 and 1. Change x, y and z until each row balances."
+    vi: "Tích có các số mũ {dL}, {dM} và {dT} của L, M và T, không phải 0, 0 và 1. Hãy đổi x, y và z cho đến khi mỗi hàng đều cân bằng."
+checks:
+  # The start values, ex:dan-pendulum-exponents: x = 1/2, y = 0, z = -1/2 solve the three rows
+  - in: {}
+    out: {dL: 0, dM: 0, dT: 1, say: solved}
+  # The length by itself has the dimension L: the rows of L and T do not balance
+  - in: {x: 1, y: 0, z: 0}
+    out: {dL: 1, dM: 0, dT: 0, say: open}
+  # A mass in the product leaves the row of M out of balance
+  - in: {y: 1}
+    out: {dL: 0, dM: 1, dT: 1, say: open}
+  # L/g has the dimension T^2, the square of the time
+  - in: {x: 1, z: -1}
+    out: {dL: 0, dM: 0, dT: 2, say: open}

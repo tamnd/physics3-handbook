@@ -2,7 +2,7 @@
 title: "Lab: the moment of a magnet"
 ---
 
-@sec:mmt-atoms showed that the field on the axis of a small magnet falls as the inverse cube of the distance, @eq:mmt-dipole-axis, and that its size gives the moment $m$. Most phones have a [magnetometer]{.idx sub="of a phone"}, a sensor that reads the three components of $\mathbf{B}$, for the compass. With a phone, a ruler and a disc magnet you can test the fall and measure $m$. @fig:mmt-lab-setup shows the set-up.
+You cannot see the currents in the atoms of a magnet, but you can measure their total moment on a kitchen table. All you need is a phone, a ruler and a disc magnet. Most phones have a [magnetometer]{.idx sub="of a phone"}, a sensor that measures the three components of $\mathbf{B}$, for the compass. @sec:mmt-atoms showed that the field on the axis of a small magnet falls as the inverse cube of the distance, @eq:mmt-dipole-axis. The size of the field gives the moment $m$. Here you test the fall and measure $m$. @fig:mmt-lab-setup shows the set-up.
 
 ::: figure fig:mmt-lab-setup {fig=e1-09-lab-setup width=1}
 (a) The set-up, seen from above. The phone lies flat on a table. A ruler lies along the line through the sensor, and the magnet stands on its edge on the ruler, with its axis along the ruler. The distance $z$ is from the centre of the magnet to the sensor. (b) The prediction for a moment of $\qty{0.40}{A.m^2}$, on log-log axes: a line of slope $-3$, from $\qty{640}{\mu T}$ at $\qty{5}{cm}$ to $\qty{10}{\mu T}$ at $\qty{20}{cm}$. The band below $\qty{50}{\mu T}$ is about the size of the field of the Earth.
@@ -39,7 +39,7 @@ Take the mean of the two sizes at each distance, from steps 5 and 6. The mean re
 $$ m = \frac{2\pi}{\mu_0}\times\text{slope} . $$
 For an NdFeB disc of the size of the kit, expect a moment near the $\qty{0.40}{A.m^2}$ of @ex:mmt-ndfeb. A fridge magnet has a much smaller moment, and its field falls to the size of the background at a much shorter distance.
 
-Near the magnet, the points leave the line. @fig:mmt-dipole-fall (b) shows why: the dipole field is the field far from the source. For a disc $\qty{10}{mm}$ across, the dipole field is within a few percent of the exact field beyond about $\qty{5}{cm}$.
+Near the magnet, the points leave the line, because the dipole field is the field far from the source (@fig:mmt-dipole-fall (b)). For a disc $\qty{10}{mm}$ across, the dipole field is within a few percent of the exact field beyond about $\qty{5}{cm}$.
 
 In step 7 the straw should turn slowly away from the magnet: the grape is pushed, as @est:mmt-grape predicts. One disc gives $\qty{0.21}{T}$ at $\qty{3}{mm}$ from its face, against $\qty{0.30}{T}$ for the stack of four, so the push is about half as large. Friction at the pin can hide it; a sharper pin and a lighter straw help. If the straw turns toward the magnet, check for iron in the pin or the table, and test the magnet with a straw that holds no grapes.
 

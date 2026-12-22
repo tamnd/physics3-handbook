@@ -85,7 +85,7 @@ A block of mass $M$ slides on a floor and stops after the distance $s$, as in @f
 (a) A block slides on a rough floor and stops after the distance $s$. The friction $\mathbf{F}_{f,k}$ of the floor on the block and the equal and opposite force of the block on the floor act on the rough contact. (b) The energy bars before and after: the kinetic energy $K$ of the block becomes the internal energy of the block and the floor together. Mechanics does not tell how it splits between them (dashed line).
 :::
 
-How the energy $F_{f,k} s$ splits between the block and the floor is not a question that the centre-of-mass equation can answer. It depends on the contact of the two rough surfaces, on how fast heat flows in each material, and on the time. The volume T1 takes it up. A car that brakes is the same. The brakes turn the kinetic energy of the car into internal energy of the discs and the pads. The road gets almost none of it, because its force on the rolling tyres does no work.
+The centre-of-mass equation cannot tell you how the energy $F_{f,k} s$ splits between the block and the floor. That depends on the contact of the two rough surfaces, on how fast heat flows in each material, and on the time. The volume T1 takes it up. A car that brakes is the same. The brakes turn the kinetic energy of the car into internal energy of the discs and the pads. The road gets almost none of it, because its force on the rolling tyres does no work.
 
 ::: check chk:energy-of-systems
 1. A skater pushes off a wall and glides away. Does the wall do work on her? Where does her kinetic energy come from?

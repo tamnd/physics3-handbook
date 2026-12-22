@@ -1,7 +1,7 @@
 ---
 title: Tĩnh học
 source: content/M1-mechanics/10-statics/index.md
-source_hash: "0aeaab3a"
+source_hash: "d6943e6b"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 Một cây thước dài $\qty{30}{cm}$ dựa vào thành một cái hộp đặt trên một tờ giấy, ở năm góc khác nhau so với mặt bàn. Từ $75^\circ$ xuống đến $55^\circ$, thước đứng yên ở chỗ bạn đặt. Ở $48^\circ$, chân thước trượt ra và thước đổ. Với hệ số ma sát $\mu_f = 0{,}35$ ở chân thước và $\mu_w = 0{,}30$ ở thành hộp, mô hình của @sec:ladder dự đoán rằng một cây thước đồng chất sẽ trượt khi góc nhỏ hơn $52^\circ$. Dải tô màu trên thang chia độ đánh dấu các góc nhỏ hơn giới hạn đó.
 :::
 
-Hãy dựa một cây thước vào thành một cái hộp, như @fig:opening-ladder-angles cho thấy. Khi dựng dốc, thước đứng yên. Hạ đầu trên của thước xuống từng chút một, đến một góc nào đó chân thước trượt ra và thước đổ nằm xuống. Một cái thang dựa vào tường cũng như vậy, và ngã từ thang là một trong những tai nạn thường gặp nhất trong nhà. Ở góc nào thì cái thang bị trượt? Vì sao một người đứng cao trên thang làm thang dễ trượt hơn, còn cũng người đó đứng ở bậc thấp nhất thì không?
+Hãy dựa một cây thước vào thành một cái hộp, như @fig:opening-ladder-angles cho thấy. Dựng gần thẳng đứng, thước đứng yên. Hạ dần đầu trên của thước, đến một góc nào đó chân thước trượt ra và thước đổ xuống bàn. Thang dựa vào tường cũng vậy, và ngã thang có thể làm bạn bị thương nặng. Vì thế nên biết thang bắt đầu trượt ở góc nào. Vì sao thang dễ trượt hơn khi có người đứng trên cao, mà cũng người đó đứng ở bậc thấp nhất thì lại không?
 
-Trong chương này không có gì chuyển động, và đó chính là chủ đề của chương. Một vật đứng yên có gia tốc bằng không, nên các định luật Newton cho ta các phương trình, chứ không cho chuyển động. Các lực tác dụng lên vật phải có tổng bằng không, và tác dụng làm quay của chúng, tức các mômen lực, cũng phải có tổng bằng không. Trong mặt phẳng, đó là ba phương trình. Với ba phương trình này, bạn tìm được lực trong sợi cáp giữ một tấm biển, tải trọng trên mỗi gối đỡ của một cây cầu và lực kéo của cơ trong cánh tay bạn. Bạn cũng tìm được góc mà tại đó cây thước bị trượt. Cũng các phương trình đó cho thấy chúng dừng lại ở đâu: một cái bàn bốn chân có nhiều lực chưa biết hơn số phương trình, và mô hình vật rắn của chương này không thể cho biết các chân chia nhau tải trọng như thế nào.
+Trong chương này không có gì chuyển động, và đó chính là chủ đề của chương. Vật đứng yên có gia tốc bằng không, nên các định luật Newton cho ta các phương trình, chứ không cho chuyển động. Các lực tác dụng lên vật phải có tổng bằng không, và tác dụng làm quay của chúng, tức các mômen lực, cũng phải có tổng bằng không. Trong mặt phẳng, đó là ba phương trình. Với ba phương trình này, bạn tìm được lực trong sợi cáp giữ một tấm biển, tải mà mỗi gối đỡ của một cây cầu phải chịu và lực kéo của cơ trong cánh tay bạn. Bạn cũng tìm được góc mà tại đó cây thước bắt đầu trượt. Các phương trình đó cũng cho thấy giới hạn của chính chúng. Bàn bốn chân có số lực chưa biết nhiều hơn số phương trình, nên mô hình vật rắn của chương này không cho biết các chân chia nhau tải như thế nào.
 
-Câu hỏi cuối cùng là một vật đang đứng yên có còn đứng yên sau một cú đẩy nhẹ hay không. Một cái hộp bị nghiêng ít sẽ ngả trở lại; một cái hộp bị nghiêng nhiều sẽ đổ. Độ cao của trọng tâm quyết định trường hợp nào xảy ra, thông qua giản đồ năng lượng của Chương 6. Tháp nghiêng Pisa nghiêng dần thêm suốt tám thế kỉ. Tháp đã gần sụp đổ ở một độ nghiêng thấp hơn nhiều so với giới hạn của một tòa tháp cứng, vì lớp đất dưới tháp bị lún.
+Câu hỏi cuối cùng là một vật đang đứng yên có còn đứng yên sau một cú đẩy nhẹ hay không. Cái hộp bị nghiêng ít thì ngả trở lại; bị nghiêng nhiều thì đổ. Độ cao của trọng tâm quyết định trường hợp nào xảy ra, thông qua giản đồ năng lượng của Chương 6. Tháp nghiêng Pisa nghiêng dần thêm suốt tám thế kỉ. Tháp đã gần sụp đổ ở độ nghiêng nhỏ hơn nhiều so với giới hạn của một tòa tháp cứng, vì lớp đất dưới tháp bị lún.
 
 ## Mục tiêu
 
@@ -24,8 +24,8 @@ Sau chương này, bạn có thể:
 - chứng minh rằng mômen lực của một hệ lực có tổng bằng không là như nhau đối với mọi điểm, và dùng điều này để chọn điểm làm cho các phương trình ngắn gọn;
 - tìm trọng tâm của một vật bằng thí nghiệm, với một dây dọi hay hai cái cân, và bằng tính toán;
 - tìm các lực đỡ của dầm, đòn bẩy, dầm công xôn và giàn đơn giản, và lực của một cơ;
-- nhận biết khi nào một bài toán là siêu tĩnh, và vì sao mô hình vật rắn không dùng được ở đó;
-- dự đoán góc mà tại đó một cái thang bị trượt từ các hệ số ma sát đo được, với sai số trong phạm vi $3^\circ$;
+- nhận biết khi nào một bài toán là siêu tĩnh, và vì sao khi đó mô hình vật rắn không còn đủ;
+- dự đoán góc mà tại đó một cái thang bị trượt từ các hệ số ma sát đo được, với sai lệch không quá $3^\circ$;
 - xác định một vị trí cân bằng có bền hay không từ độ cao của trọng tâm, và tìm góc mà tại đó một vật bị lật.
 
 ## Bạn đã sẵn sàng chưa?

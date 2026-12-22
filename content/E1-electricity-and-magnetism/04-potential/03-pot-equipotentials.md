@@ -81,7 +81,7 @@ The field points from the positive plate to the negative plate, @fig:pot-uniform
 ::: example ex:pot-uniform (The field between two plates)
 Two metal plates $\qty{1.0}{cm}$ apart are joined to the terminals of a $\qty{9.0}{V}$ battery. What is the field between them? What work does the field do on an electron that crosses from the negative plate to the positive plate?
 
-By @eq:pot-uniform, $E = \qty{9.0}{V}/\qty{0.010}{m} = \qty{900}{V/m}$, from the positive plate toward the negative plate. The force on the electron, $-e\mathbf{E}$, points toward the positive plate, along its motion. The field does the positive work $W = -\Delta U = -(-e)(\qty{9.0}{V}) = \qty{9.0}{eV} = \qty{1.44e-18}{J}$ on the electron. The result does not depend on the distance between the plates.
+By @eq:pot-uniform, $E = \qty{9.0}{V}/\qty{0.010}{m} = \qty{900}{V/m}$, from the positive plate toward the negative plate. The force on the electron, $-e\mathbf{E}$, points toward the positive plate, along its motion. The field does the positive work $W = -\Delta U = -(-e)(\qty{9.0}{V}) = \qty{9.0}{eV} = \qty{1.44e-18}{J}$ on the electron. This result does not depend on the distance between the plates.
 :::
 
 ::: figure fig:pot-uniform-field {fig=e1-04-uniform-field width=1}

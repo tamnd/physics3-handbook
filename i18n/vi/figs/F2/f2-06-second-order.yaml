@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-06-second-order.py in Vietnamese.
+'$\text{law}$': '$\text{định luật}$'
+'$\text{median}\ 57.11$': '$\text{trung vị}\ 57.11$'
+'$\text{mean}\ 57.71$': '$\text{trung bình}\ 57.71$'
+'$\text{simulated}$': '$\text{mô phỏng}$'
+'$\text{second order}$': '$\text{quy tắc bậc hai}$'
+'$\text{simulation}$': '$\text{mô phỏng}$'
+'Simulated data, in two panels. (a) A histogram of heights H in m from 40 to 80, a hump that peaks near 56 m and falls more slowly to the right than to the left. A smooth bell curve labelled law is drawn over it, centred at 57.15 m. Two close vertical lines are labelled median, 57.11, and mean, 57.71. (b) Three horizontal bars of the standard deviation in m: law, 5.74; second order, 5.97; simulation, 6.01.': 'Số liệu mô phỏng, trong hai hình. (a) Một biểu đồ tần suất của các chiều cao H tính bằng m từ 40 đến 80, một cái bướu đạt đỉnh gần 56 m và giảm chậm hơn ở bên phải so với bên trái. Một đường cong hình chuông trơn ghi định luật được vẽ chồng lên, có tâm ở 57,15 m. Hai đường thẳng đứng sát nhau ghi trung vị, 57,11, và trung bình, 57,71. (b) Ba cột nằm ngang của độ lệch chuẩn tính bằng m: định luật, 5,74; quy tắc bậc hai, 5,97; mô phỏng, 6,01.'

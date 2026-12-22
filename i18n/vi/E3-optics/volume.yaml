@@ -1,0 +1,30 @@
+source: content/E3-optics/volume.yaml
+source_hash: "d72c117d"
+translator: agent
+reviewed_by: ""
+code: E3
+title: Quang học
+description: >-
+  Ánh sáng mang gần như mọi điều mà bạn biết về vũ trụ, và cuốn sách này cho thấy bằng cách nào. Sách bắt đầu với các tia sáng: bóng đổ và máy ảnh lỗ kim, việc đo thời gian của ánh sáng từ các vệ tinh của Sao Mộc đến cảm biến của một chiếc điện thoại, chiếc ống hút trông như bị gãy và chùm tia bị giữ lại trong một sợi quang, các thấu kính của máy ảnh và của mắt, kính thiên văn và kính hiển vi. Sau đó sách xem ánh sáng như một sóng vectơ: kính phân cực và bản sóng trong ngôn ngữ của Jones, và các công thức Fresnel quyết định ánh chói trên mặt hồ và góc Brewster. Tiếp theo là giao thoa, từ màng xà phòng đến các giao thoa kế Michelson và Fabry-Pérot, cùng tính kết hợp quyết định khi nào hai chùm tia có thể tạo ra vân. Nhiễu xạ dẫn đến quang học Fourier, nơi một thấu kính tính một phép biến đổi, và đến cách tử và phổ học. Chương cuối gắn các electron vào lò xo để giải thích chiết suất của thủy tinh, lăng kính và bầu trời xanh. Mỗi ý tưởng kết thúc bằng một con số mà bạn kiểm tra được, và các bài thực hành dùng một điện thoại, màn hình của một máy tính xách tay, một bút laser cấp 2 và một đĩa DVD. Cuối sách, bạn so sánh các ảnh nhiễu xạ của một khe, một cách tử và một sợi tóc với các biến đổi Fourier của chúng, và bạn tách hai vạch vàng của natri trên một máy quang phổ mà bạn tự làm ở nhà.
+slug: optics
+level: undergraduate
+year: 2
+budget: 434
+prerequisites: [M2, E1]
+math3: []
+units: SI
+status: draft
+chapters:
+  - 01-what-light-is
+  - 02-reflection-refraction
+  - 03-lenses-mirrors
+  - 04-instruments
+  - 05-polarization
+  - 06-fresnel
+  - 07-interference
+  - 08-coherence
+  - 09-fabry-perot
+  - 10-diffraction
+  - 11-fourier-optics
+  - 12-gratings
+  - 13-light-in-matter

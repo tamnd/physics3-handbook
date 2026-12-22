@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-04-day-power.py in Vietnamese.
+'sleep': 'ngủ'
+'sit': 'ngồi'
+'stand': 'đứng'
+'clean': 'dọn dẹp'
+'walk': 'đi bộ'
+'cycle': 'đạp xe'
+? 'A bar chart of power in watts, from 0 to 500, against the time of day in hours, from 0 to 24. Six bars stand side by side, each as wide as the time of an activity: sleep, 8 hours at 70 watts; sit, 9 hours at 70 watts; stand, 3 hours at 91 watts; clean, 1.5 hours at 174 watts; walk, 1.5 hours at 265 watts; cycle, 1 hour at 474 watts. A dashed level line marks the mean power of 108 watts.'
+: 'Một biểu đồ thanh của công suất tính bằng oát, từ 0 tới 500, theo thời gian trong ngày tính bằng giờ, từ 0 tới 24. Sáu thanh đứng cạnh nhau, mỗi thanh rộng bằng thời gian của một hoạt động: ngủ, 8 giờ ở 70 oát; ngồi, 9 giờ ở 70 oát; đứng, 3 giờ ở 91 oát; dọn dẹp, 1,5 giờ ở 174 oát; đi bộ, 1,5 giờ ở 265 oát; đạp xe, 1 giờ ở 474 oát. Một đường nằm ngang nét đứt đánh dấu công suất trung bình 108 oát.'

@@ -2,7 +2,7 @@
 title: When L and ω differ in direction
 ---
 
-Section 9.2 found $\mathbf{L} = I\boldsymbol{\omega}$ for a body that is symmetric about its axis. Here is a body that is not. Take a light rod with a small mass $m$ at each end. Fix it to an axle through its centre, so that the rod makes the angle $\theta$ with the axle. Each mass is at the distance $r$ from the centre. Two bearings hold the axle, and the body turns at the constant angular velocity $\boldsymbol{\omega}$, as @fig:dumbbell-tilted shows.
+In a car with a badly balanced wheel, the steering wheel shakes in your hands when you drive fast. One cause can be an angular momentum that does not point along the axle. Section 9.2 found $\mathbf{L} = I\boldsymbol{\omega}$ for a body that is symmetric about its axis, and the simplest body that is not is a tilted dumbbell. Take a light rod with a small mass $m$ at each end. Fix it to an axle through its centre, so that the rod makes the angle $\theta$ with the axle. Each mass is at the distance $r$ from the centre. Two bearings hold the axle, and the body turns at the constant angular velocity $\boldsymbol{\omega}$, as @fig:dumbbell-tilted shows.
 
 ## L turns with the body
 

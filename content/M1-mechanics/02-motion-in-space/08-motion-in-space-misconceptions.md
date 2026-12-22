@@ -2,14 +2,14 @@
 title: Misconceptions
 ---
 
-Each block below states a common wrong idea, says why it seems right, and gives the physics that replaces it. Halloun and Hestenes found such ideas in many students at the start of a college course, and found that a usual course changed few of them [@halloun1985].
+If you believe one of the ideas below, you are in good company. Halloun and Hestenes found such ideas in many students at the start of a college course. A usual course changed few of them [@halloun1985]. So each block gives the wrong idea first, then the reason why it seems right, and then the physics that replaces it. Say what you think yourself before you read the third part.
 
 ::: misconception mis:force-of-the-throw (A thrown ball keeps the force of the hand)
 *The idea.* After a ball leaves the hand, a force from the throw keeps pushing it forward. The force gets used up, and then the ball falls.
 
 *Why it seems right.* The ball goes on moving after the push, so something seems to carry it. Gunners before Galileo drew the path of a shot as a straight line, then a bend, then a vertical fall, as the notes of this chapter tell.
 
-*The physics.* After the ball leaves the hand, the hand does not touch it, and no force of the throw acts. With no air, the acceleration is $\mathbf{g}$ at every point of the path, as @mod:projectile in @sec:projectile-model says. The horizontal velocity stays the same, because nothing changes it, and the path is one parabola. A body needs no force to keep moving: Chapter 3 makes this the first law of motion.
+*The physics.* The hand can push the ball only while it touches it. Once the ball has left, no force of the throw acts. With no air, the acceleration is $\mathbf{g}$ at every point of the path, as @mod:projectile in @sec:projectile-model says. The horizontal velocity stays the same, because nothing changes it, and the path is one parabola. A body needs no force to keep moving: Chapter 3 makes this the first law of motion.
 :::
 
 ::: misconception mis:horizontal-ball-later (The ball thrown sideways lands later)
@@ -43,7 +43,7 @@ A curved tube on a table, seen from above. The ball leaves the end of the tube o
 ::: misconception mis:no-acceleration-circle (Uniform circular motion has no acceleration)
 *The idea.* A body that goes round a circle at a constant speed does not accelerate, because its speed does not change.
 
-*Why it seems right.* In daily speech, acceleration means speeding up. On a line, as in Chapter 1, the acceleration changes only the speed.
+*Why it seems right.* In daily speech, acceleration means speeding up. On a line, as in Chapter 1, a body with an acceleration does speed up or slow down.
 
 *The physics.* The acceleration is the rate of change of the velocity, and the velocity is a vector. On a circle its direction changes all the time, so the body accelerates, toward the centre, with $a = v^2/r$, as @der:centripetal-acceleration shows. In @lab:salad-spinner the phone measures this acceleration. The basket slows only a little in each turn, so nearly all of $\mathbf{a}$ points to the axis.
 :::

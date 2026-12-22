@@ -1,11 +1,11 @@
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/chapter.yaml
-source_hash: "f1f863fc"
+source_hash: "d5b954c9"
 translator: agent
 reviewed_by: ""
 title: Tích phân chu tuyến
-budget: 35
+budget: 36
 concepts: [response-function, causal-response, kramers-kronig-relation]
-figures: [f4-02-opening, f4-02-predict, f4-02-paths, f4-02-circle-square, f4-02-deform, f4-02-mean-value, f4-02-sin-growth, f4-02-laurent-rings, f4-02-poles, f4-02-closing, f4-02-cos-integral, f4-02-exr-poles]
+figures: [f4-02-opening, f4-02-predict, f4-02-paths, f4-02-circle-square, f4-02-deform, f4-02-mean-value, f4-02-sin-growth, f4-02-laurent-rings, f4-02-poles, f4-02-closing, f4-02-cos-integral, f4-02-exr-poles, f4-02-response, f4-02-impulse, f4-02-kk-path, f4-02-kk-lorentz, f4-02-sum-rule, f4-02-water-nk, f4-02-water-kk, f4-02-exr-debye, f4-02-exr-glass]
 sims: []
-data: []
-sources: [needham1997, boas2006, riley2006, arfken2013, stone2009, cauchy1825, cauchy1826]
+data: [water-optical]
+sources: [needham1997, boas2006, riley2006, arfken2013, stone2009, cauchy1825, cauchy1826, kronig1926, kramers1927, segelstein1981, polyanskiy2024, hale1973, jackson1999, landau1984]
