@@ -21,7 +21,7 @@ The sodium D lines in the Kitt Peak atlas of the Sun seen as a star, at its full
 :::
 
 ::: misconception mis:spc-doppler-colour (A star that moves away looks redder)
-"A star that moves away from us looks redder, and one that comes nearer looks bluer." The Doppler shift multiplies every wavelength by the same factor $1 + z$, and the glow of a star is a broad curve. At $\qty{100}{km/s}$, close to the radial velocity of Barnard's star, $z = 3.3 \times 10^{-4}$. The peak of a 5772 K black body then moves from $\qty{502.0}{nm}$ to $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. The eye cannot see that. The shift shows in the narrow lines, measured with a spectrograph, @sec:spc-doppler.
+"A star that moves away from us looks redder, and one that comes nearer looks bluer." The Doppler shift multiplies every wavelength by $1 + z$, and the glow of a star is a broad curve. At $\qty{100}{km/s}$, close to the radial velocity of Barnard's star, $z = 3.3 \times 10^{-4}$. The peak of a 5772 K black body then moves from $\qty{502.0}{nm}$ to $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. The eye cannot see that. The shift shows in the narrow lines, measured with a spectrograph, @sec:spc-doppler.
 :::
 
 ::: figure fig:spc-mis-doppler-colour {fig=a1-05-mis-doppler-colour width=1}

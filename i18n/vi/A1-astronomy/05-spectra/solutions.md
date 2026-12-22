@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/05-spectra/solutions.md
-source_hash: "70d1bf74"
+source_hash: "4220360a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -67,5 +67,5 @@ reviewed_by: ""
 :::
 
 ::: solution exr:spc-sun-synodic
-(a) Vận tốc của Trái Đất vuông góc với đường đến tâm Mặt Trời. Đường đến một mép lệch khỏi nó một góc nhỏ $R_\odot/d$, nên thành phần của $v_\mathrm{E}$ dọc theo nó là $v_\mathrm{E} \sin(R_\odot/d) = v_\mathrm{E} R_\odot/d$. Trái Đất tiến về phía một mép và ra xa mép kia, điều này cộng thêm $\mp v_\mathrm{E} R_\odot/d$ vào vận tốc xuyên tâm của chúng. Nhìn từ phía bắc, cả quỹ đạo lẫn sự quay của Mặt Trời đều ngược chiều kim đồng hồ. Khi đó Trái Đất tiến về phía mép đang đi ra xa nó, nên cả hai mép có vẻ chậm hơn một lượng $v_\mathrm{E} R_\odot/d$. (b) Trái Đất đi được $2\pi d$ trong một năm, nên $v_\mathrm{E} = 2\pi d/(\qty{1}{yr})$ và $v_\mathrm{E} R_\odot/d = 2\pi R_\odot/(\qty{1}{yr}) = 2\pi \times \qty{6.957e5}{km}/(\qty{3.156e7}{s}) = \qty{0.139}{km/s}$. (c) Hai mép cho tốc độ $v - 2\pi R_\odot/(\qty{1}{yr})$, trong đó $v = 2\pi R_\odot/T_\mathrm{sid}$ là tốc độ so với các sao. Chia $2\pi R_\odot$ cho tốc độ đó: $1/T_\mathrm{syn} = 1/T_\mathrm{sid} - 1/(\qty{1}{yr})$. Đó là chu kì trong hệ quy chiếu quay cùng Trái Đất, cũng là hệ thức giữa ngày mặt trời và ngày sao. (d) $1/T_\mathrm{sid} = 1/\qty{25.2}{d} + 1/\qty{365.25}{d}$ cho $T_\mathrm{sid} = \qty{23.6}{d}$.
+(a) Vận tốc của Trái Đất vuông góc với đường đến tâm Mặt Trời. Đường đến một mép lệch khỏi nó một góc nhỏ $R_\odot/d$, nên thành phần của $v_\mathrm{E}$ dọc theo nó là $v_\mathrm{E} \sin(R_\odot/d) = v_\mathrm{E} R_\odot/d$. Trái Đất tiến về phía một mép và ra xa mép kia, điều này cộng thêm $\mp v_\mathrm{E} R_\odot/d$ vào vận tốc xuyên tâm của chúng. Nhìn từ phía bắc, cả quỹ đạo lẫn sự quay của Mặt Trời đều ngược chiều kim đồng hồ. Khi đó Trái Đất tiến về phía mép đang đi ra xa nó, nên cả hai mép có vẻ chậm hơn một lượng $v_\mathrm{E} R_\odot/d$. (b) Trái Đất đi được $2\pi d$ trong một năm, nên $v_\mathrm{E} = 2\pi d/(\qty{1}{yr})$ và $v_\mathrm{E} R_\odot/d = 2\pi R_\odot/(\qty{1}{yr}) = 2\pi \times \const{R_sun}/(\qty{3.156e7}{s}) = \qty{0.139}{km/s}$. (c) Hai mép cho tốc độ $v - 2\pi R_\odot/(\qty{1}{yr})$, trong đó $v = 2\pi R_\odot/T_\mathrm{sid}$ là tốc độ so với các sao. Chia $2\pi R_\odot$ cho tốc độ đó: $1/T_\mathrm{syn} = 1/T_\mathrm{sid} - 1/(\qty{1}{yr})$. Đó là chu kì trong hệ quy chiếu quay cùng Trái Đất, cũng là hệ thức giữa ngày mặt trời và ngày sao. (d) $1/T_\mathrm{sid} = 1/\qty{25.2}{d} + 1/\qty{365.25}{d}$ cho $T_\mathrm{sid} = \qty{23.6}{d}$.
 :::
