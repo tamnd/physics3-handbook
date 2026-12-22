@@ -105,9 +105,10 @@ def opening(a, b, c):
     b.caption = "index and extinction"
 
     c.view(-1.6, 2.6, -0.8, 1.25)
-    c.axes(-1.5, 1.5, -0.6, 0.8, xlabel="", ylabel="", xticks=[-1, 1], yticks=[STRETCH * G], yticklabels=["0.05"],
+    c.axes(-1.5, 1.5, -0.6, 0.8, xlabel="", ylabel="", xticks=[-1, 1], yticks=[STRETCH * G], yticklabels=[""],
            over=0.15)
     c.label((1.65, 0.0), "\\mathrm{Re}\\,\\omega/\\omega_0", pos="right", gap=2)
+    c.label((0.0, STRETCH * G), "0.05", pos="right", size="footnotesize", gap=2.6)
     c.label((0.0, 0.95), "\\mathrm{Im}\\,\\omega/\\omega_0", pos="above", gap=2)
     for p in (WD, -WD):
         c.point((p, STRETCH * G), r=2.0)

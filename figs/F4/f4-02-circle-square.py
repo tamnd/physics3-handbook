@@ -43,8 +43,8 @@ ALT = ("(a) A plane with axes x and y: a circle of radius 1 round the origin, a 
        "plus and minus 1 round the origin, and a dashed square to the right, from 2 to 4 in x, which leaves the "
        "origin outside; arrows point counterclockwise, and a dot marks the origin. (b) A graph of the angle turned "
        "against the fraction of the length of the path, from 0 to 1. The circle gives a straight line from 0 to "
-       "2 pi. The coloured square gives a wavy staircase that rises by pi over 2 on each quarter and ends at 2 pi. "
-       "The dashed square gives a small hump that rises to about 0.9 and falls back to 0.")
+       "2 pi. The coloured square gives an almost straight line close to it, which rises by pi over 2 on each "
+       "quarter and ends at 2 pi. The dashed square gives a small hump that rises to about 0.9 and falls back to 0.")
 
 
 @figure("f4-02-circle-square", size=(FULL, 2.2), panels=2, ratios=(1.25, 1.0), share=False, alt=ALT)
