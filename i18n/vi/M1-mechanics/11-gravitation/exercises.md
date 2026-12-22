@@ -30,7 +30,7 @@ Hãy làm phép thử Mặt Trăng cho Sao Hỏa. Vệ tinh Phobos của nó chu
 Khối lượng của Mặt Trời gấp 332 946 lần khối lượng của Trái Đất, và khoảng cách giữa chúng là $\const[3]{au}$. (a) Tìm điểm trên đường thẳng nối chúng tại đó trường của hai vật triệt tiêu nhau. (b) So sánh khoảng cách từ điểm đó đến Trái Đất với khoảng cách đến Mặt Trăng, \qty{3.84e8}{m}. (c) Mặt Trăng luôn ở xa hơn điểm này. Vì sao Mặt Trăng vẫn quay quanh Trái Đất? Hãy trả lời ngắn gọn bằng lời; Chương 13 sẽ xét đầy đủ câu hỏi này.
 :::
 
-## Định lý vỏ cầu và trường bên trong một vật
+## Định lí vỏ cầu và trường bên trong một vật
 
 ::: exercise exr:ring-axis {level=2 kind=derivation}
 Một vành mỏng đồng nhất có khối lượng $M$ và bán kính $a$. (a) Chứng tỏ rằng trường tại một điểm trên trục của vành, cách tâm của nó một khoảng $z$, hướng về tâm và có độ lớn
@@ -67,7 +67,7 @@ Một quả bóng được ném thẳng đứng lên từ bề mặt của một
 ## g trên Trái Đất thật và phép cân Trái Đất
 
 ::: exercise exr:plane-weight {level=2 kind=context}
-Một hành khách \qty{70}{kg} đứng trên một cái cân sức khỏe trên mặt đất. Sau đó cô ấy đứng trên cùng cái cân đó trong một máy bay bay ngang với tốc độ không đổi ở độ cao \qty{10}{km} so với mặt đất. Bỏ qua sự quay của Trái Đất và độ cong của đường bay. (a) Trọng lượng của cô ấy trong máy bay nhỏ hơn bao nhiêu niutơn? (b) Số chỉ của cân giảm bao nhiêu kilôgam? (c) Cô ấy có thể thấy sự thay đổi này trên một cái cân sức khỏe đọc được đến \qty{0.1}{kg} không?
+Một hành khách \qty{70}{kg} đứng trên một cái cân sức khỏe trên mặt đất. Sau đó cô ấy đứng trên cùng cái cân đó trong một máy bay bay ngang với tốc độ không đổi ở độ cao \qty{10}{km} so với mặt đất. Bỏ qua sự quay của Trái Đất và độ cong của đường bay. (a) Trọng lượng của cô ấy trong máy bay nhỏ hơn bao nhiêu niutơn? (b) Số chỉ của cân giảm bao nhiêu kilôgam? (c) Cô ấy có thể thấy sự thay đổi này trên một cái cân sức khỏe có vạch chia \qty{0.1}{kg} không?
 :::
 
 ::: exercise exr:pendulum-clock {level=2 kind=context}

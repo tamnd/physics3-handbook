@@ -1,11 +1,11 @@
 title: Các hành tinh và các định luật Kepler
-budget: 48
-concepts: [retrograde-motion, conjunction, opposition, elongation, synodic-period, sidereal-period, astronomical-unit, transit-of-venus]
-figures: [a1-03-opening, a1-03-evening, a1-03-configurations, a1-03-loop-geometry, a1-03-synodic-curve, a1-03-opposition-gaps, a1-03-venus-elongation, a1-03-elongation-geometry, a1-03-mercury-elongations, a1-03-quadrature, a1-03-quadrature-times, a1-03-sun-speed, a1-03-third-law, a1-03-transit-chords, a1-03-radar-echo, a1-03-masses]
+budget: 46
+concepts: [retrograde-motion, conjunction, opposition, elongation, synodic-period, sidereal-period, astronomical-unit, transit-of-venus, dwarf-planet, asteroid-belt, kuiper-belt, oort-cloud]
+figures: [a1-03-opening, a1-03-evening, a1-03-configurations, a1-03-loop-geometry, a1-03-synodic-curve, a1-03-opposition-gaps, a1-03-venus-elongation, a1-03-elongation-geometry, a1-03-mercury-elongations, a1-03-quadrature, a1-03-quadrature-times, a1-03-sun-speed, a1-03-third-law, a1-03-transit-chords, a1-03-radar-echo, a1-03-masses, a1-03-densities, a1-03-kirkwood, a1-03-scales, a1-03-lab-setup, a1-03-lab-results, a1-03-galileo, a1-03-exr-callisto]
 sims: [skychart]
-data: [horizons-sky]
-sources: [horizons2026, hoffleit1991, ptolemy1998, standish2026, copernicus1543, goldstein2002, kepler1609, kepler1619, sbdb2026, sbdb2026kep, vanhelden1985, halley1716, teets2003, muhleman1962, pitjeva2009, iau2012, newton1999, mohr2025, prsa2016, jplplanphys2026, jplsatphys2026, jplsatelem2026, christy1978]
+data: [horizons-sky, sbdb-asteroids]
+sources: [horizons2026, hoffleit1991, ptolemy1998, standish2026, copernicus1543, goldstein2002, kepler1609, kepler1619, sbdb2026, sbdb2026kep, vanhelden1985, halley1716, teets2003, muhleman1962, pitjeva2009, iau2012, newton1999, mohr2025, prsa2016, jplplanphys2026, jplsatphys2026, jplsatelem2026, christy1978, sbdb2026ast, kirkwood1867, jewitt1993, oort1950, iau2006, galilei1880]
 source: content/A1-astronomy/03-planets-and-keplers-laws/chapter.yaml
-source_hash: "0859e3b7"
+source_hash: "1eb98edf"
 translator: agent:m1ch08
 reviewed_by: ""

@@ -1,12 +1,12 @@
 ---
 title: Độ tự cảm
 source: content/E1-electricity-and-magnetism/11-inductance-ac/01-lac-inductance.md
-source_hash: "fb26ed37"
+source_hash: "3a1b9cf5"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 10 cho thấy rằng một từ thông biến thiên qua một vòng dây sinh ra một suất điện động trong vòng dây đó. Từ thông có thể đến từ một nam châm, từ một mạch khác, hoặc từ chính dòng điện của vòng dây. Dòng điện trong một cuộn dây tạo ra một từ trường, và các đường sức của từ trường đó đi qua các vòng của chính cuộn dây ấy, như trong @fig:lac-self-flux. Khi dòng điện thay đổi, từ thông này thay đổi, và định luật Faraday sinh ra một suất điện động trong cuộn dây. Trong mục này, ta đo hiệu ứng đó bằng một con số, độ tự cảm.
+Khi bạn đẩy một nam châm vào cuộn dây, từ thông biến thiên sinh ra suất điện động trong các vòng dây (Chương 10). Nhưng một cuộn dây có dòng điện cũng là một nam châm, và các đường sức của nó đi qua chính các vòng dây của nó, như trong @fig:lac-self-flux. Vì vậy bạn không cần thêm nam châm nào. Chỉ cần dòng điện thay đổi, từ thông của cuộn dây qua chính nó cũng thay đổi, và theo định luật Faraday, trong cuộn dây xuất hiện một suất điện động. Trong mục này, ta đo hiệu ứng đó bằng một con số, độ tự cảm.
 
 ::: figure fig:lac-self-flux {fig=e1-11-self-flux width=0.7}
 Một cuộn dây ngắn gồm 8 vòng, cắt dọc theo trục của nó. Dòng điện $I$ đi ra khỏi trang giấy ở hàng dây phía trên và đi vào trang giấy ở hàng dây phía dưới. Các đường sức của từ trường $\mathbf{B}$ của nó đi qua các vòng của chính cuộn dây đó. Khi $I$ thay đổi, từ thông qua các vòng dây thay đổi theo.
@@ -42,10 +42,10 @@ Dấu của điện áp giữa hai đầu một cuộn dây có dòng điện $I
 Khi dòng điện tăng, đầu mà nó đi vào có điện thế cao hơn, như ở một điện trở. Khi dòng điện giảm, đầu đó có điện thế thấp hơn, và cuộn dây đóng vai trò một nguồn điện. Một dòng điện không đổi, dù lớn đến đâu, không cho điện áp nào cả.
 
 ::: model mod:lac-ideal-inductor (Cuộn cảm lí tưởng) {lean="none: a model of a circuit part, defined by its equation"}
-Một cuộn cảm lí tưởng là một phần tử của mạch điện có độ tự cảm $L$, không có điện trở, không có điện dung, và không có từ trường bên ngoài nó. Điện áp giữa hai đầu nó là @eq:lac-inductor-voltage. Một cuộn dây thật là một [cuộn cảm lí tưởng]{.idx key="cuộn cảm!lí tưởng"} mắc nối tiếp với điện trở $R$ của dây quấn. Mô hình này sai ở tần số cao, nơi điện dung giữa các vòng dây có ảnh hưởng, và với một lõi sắt ở gần từ thông lớn nhất của nó.
+Một cuộn cảm lí tưởng là một phần tử của mạch điện có độ tự cảm $L$, không có điện trở, không có điện dung, và không có từ trường bên ngoài nó. Điện áp giữa hai đầu nó là @eq:lac-inductor-voltage. Một cuộn dây thật là một [cuộn cảm lí tưởng]{.idx key="cuộn cảm!lí tưởng"} mắc nối tiếp với điện trở $R$ của dây quấn. Mô hình này không còn đúng ở tần số cao, khi điện dung giữa các vòng dây có ảnh hưởng, và với một lõi sắt đã gần đạt từ thông lớn nhất của nó.
 :::
 
-@eq:lac-inductor-voltage có một hệ quả mạnh. Dòng điện trong một cuộn cảm không thể nhảy vọt. Một bước nhảy là một $\mathrm{d}I/\mathrm{d}t$ vô hạn, và nó cần một điện áp vô hạn. Mọi nguồn thật đều cho một điện áp hữu hạn, nên dòng điện của một cuộn dây thay đổi liên tục. Điều này trả lời phần đầu của câu hỏi của chương: một cuộn dây không cản trở dòng điện, nó cản trở sự thay đổi của dòng điện.
+@eq:lac-inductor-voltage có một hệ quả quan trọng: dòng điện trong một cuộn cảm không thể nhảy vọt. Nếu nó nhảy vọt, $\mathrm{d}I/\mathrm{d}t$ sẽ vô hạn, và điện áp cũng phải vô hạn. Mọi nguồn thật đều chỉ cho điện áp hữu hạn, nên dòng điện của cuộn dây thay đổi liên tục. Điều này trả lời phần đầu của câu hỏi của chương: một cuộn dây không cản trở dòng điện, nó cản trở sự thay đổi của dòng điện.
 
 ## Độ tự cảm của một ống dây
 
@@ -58,7 +58,7 @@ Theo @eq:lac-inductance,
 $$ L = \frac{\mu_0 N^2 A}{\ell} . $$ {#eq:lac-solenoid}
 :::
 
-Độ tự cảm tăng theo $N^2$. Tăng gấp đôi số vòng trên cùng chiều dài, từ trường tăng gấp đôi, và nó đi qua số vòng gấp đôi. Đơn vị là đúng: $\mathrm{N/A^2}$ nhân $\mathrm{m^2/m}$ là $\mathrm{N\,m/A^2} = \mathrm{J/A^2}$, và $\mathrm{J/A^2} = \mathrm{V\,s/A} = \mathrm{H}$.
+Độ tự cảm tăng theo $N^2$. Nếu số vòng tăng gấp đôi trên cùng chiều dài, từ trường tăng gấp đôi, và nó lại đi qua số vòng gấp đôi. Đơn vị cũng đúng: $\mathrm{N/A^2}$ nhân $\mathrm{m^2/m}$ là $\mathrm{N\,m/A^2} = \mathrm{J/A^2}$, và $\mathrm{J/A^2} = \mathrm{V\,s/A} = \mathrm{H}$.
 
 Một cuộn dây ngắn có độ tự cảm nhỏ hơn giá trị của @eq:lac-solenoid. Gần hai đầu, từ trường yếu hơn, và một số đường sức đi ra qua thành bên của cuộn dây và không đi qua các vòng cuối. Năm 1909, [Nagaoka]{.idx key="Nagaoka, Hantaro"} đã tính hệ số hiệu chỉnh cho một cuộn dây quấn như một lớp dòng điện mỏng [@nagaoka1909]. @fig:lac-solenoid (b) vẽ hệ số đó theo tỉ số giữa đường kính $d$ và chiều dài $\ell$.
 
@@ -85,7 +85,7 @@ $$ L_\mathrm{c} = 0.920\,L = \qty{0.908}{mH} . $$
 Một [cuộn dây hình xuyến]{.idx sub="độ tự cảm của"} là một ống dây được uốn thành một vòng, như trong @fig:lac-toroid. Các đường sức của nó là những vòng tròn bên trong vòng xuyến, và nó không có từ trường bên ngoài, nên mô hình cuộn cảm lí tưởng rất hợp với nó.
 
 ::: figure fig:lac-toroid {fig=e1-11-toroid width=1}
-Một cuộn dây hình xuyến có tiết diện hình chữ nhật. (a) Nhìn từ trên xuống: $N$ vòng quấn đều quanh một vòng xuyến có bán kính trong $a$ và bán kính ngoài $b$. Một đường sức là một vòng tròn bên trong vòng xuyến (nét đứt). (b) Mặt cắt qua vòng xuyến: một hình chữ nhật từ $r = a$ tới $r = b$, chiều cao $h$, với một dải mỏng bề rộng $\mathrm{d}r$ tại bán kính $r$.
+Một cuộn dây hình xuyến có mặt cắt hình chữ nhật. (a) Nhìn từ trên xuống: $N$ vòng quấn đều quanh một vòng xuyến có bán kính trong $a$ và bán kính ngoài $b$. Một đường sức là một vòng tròn bên trong vòng xuyến (nét đứt). (b) Mặt cắt qua vòng xuyến: một hình chữ nhật từ $r = a$ tới $r = b$, chiều cao $h$, với một dải mỏng bề rộng $\mathrm{d}r$ tại bán kính $r$.
 :::
 
 ::: derivation der:lac-toroid (Độ tự cảm của một cuộn dây hình xuyến)
@@ -100,7 +100,7 @@ $$ L = \frac{\mu_0 N^2 h}{2\pi}\ln\frac{b}{a} . $$ {#eq:lac-toroid}
 ::: example ex:lac-toroid (Một cuộn dây hình xuyến nhỏ)
 Một cuộn dây hình xuyến có $N = 1000$ vòng trên một vòng xuyến với $a = \qty{2.0}{cm}$, $b = \qty{3.0}{cm}$ và $h = \qty{1.0}{cm}$. Ước lượng trước bằng @eq:lac-solenoid: mặt cắt là $\qty{1.0}{cm^2}$ và vòng tròn trung bình dài khoảng $\qty{16}{cm}$, nên ước lượng cỡ $\qty{0.8}{mH}$. @eq:lac-toroid cho
 $$ L = \frac{\mu_0 N^2 h}{2\pi}\ln\frac{b}{a} = \qty{0.811}{mH} . $$
-Đơn vị là đơn vị của @eq:lac-solenoid, vì $\ln(b/a)$ là một số thuần tuý.
+Đơn vị là đơn vị của @eq:lac-solenoid, vì $\ln(b/a)$ là một số thuần túy.
 :::
 
 ## Hỗ cảm
@@ -119,7 +119,7 @@ Tương tự, $M_{12} = \Phi_{12}/I_2$. Đơn vị của nó là henry.
 
 Khi đó, một dòng điện biến thiên trong cuộn 1 sinh ra một suất điện động trong cuộn 2, dù không có dây dẫn nào nối chúng:
 $$ \mathcal{E}_2 = -M_{21}\frac{\mathrm{d}I_1}{\mathrm{d}t} . $$ {#eq:lac-mutual-emf}
-Trong @sec:lac-energy, ta chứng tỏ rằng $M_{12} = M_{21}$ với mọi cặp cuộn dây, nên ta thường viết $M$ cho cả hai. Đây là một kết quả bất ngờ. Từ thông của một cuộn nhỏ qua một cuộn lớn thường khó tính hơn nhiều so với từ thông của cuộn lớn qua cuộn nhỏ, nhưng hai tỉ số bằng nhau.
+Trong @sec:lac-energy, ta chứng tỏ rằng $M_{12} = M_{21}$ với mọi cặp cuộn dây, nên ta thường viết $M$ cho cả hai. Kết quả này bất ngờ và cũng rất có ích. Từ thông của một cuộn nhỏ qua một cuộn lớn thường khó tính. Nhưng bạn có thể tính từ thông của cuộn lớn qua cuộn nhỏ, thường dễ hơn nhiều, và tỉ số vẫn như nhau.
 
 ::: example ex:lac-coaxial (Một cuộn nhỏ trong một ống dây dài)
 Một ống dây dài có $N_1 = 800$ vòng trên $\ell = \qty{40}{cm}$. Ở giữa nó có một cuộn nhỏ gồm $N_2 = 50$ vòng, bán kính $r_2 = \qty{1.0}{cm}$, trên cùng trục, như trong @fig:lac-coaxial. Tìm $M_{21}$, và suất điện động trong cuộn nhỏ khi dòng điện trong ống dây tăng với tốc độ $\qty{100}{A/s}$.

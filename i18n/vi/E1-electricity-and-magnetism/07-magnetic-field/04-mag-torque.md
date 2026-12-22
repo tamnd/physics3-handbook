@@ -1,12 +1,12 @@
 ---
 title: Mômen lực tác dụng lên một vòng dây
 source: content/E1-electricity-and-magnetism/07-magnetic-field/04-mag-torque.md
-source_hash: "dcce78bc"
+source_hash: "cc0235c0"
 translator: agent
 reviewed_by: ""
 ---
 
-Một từ trường đều không tác dụng hợp lực nào lên một vòng dây có dòng điện (@prop:mag-closed-loop), nhưng hình (a) của @fig:mag-loop-uniform đã cho thấy hai lực không tác dụng dọc theo cùng một đường thẳng. Chúng làm quay vòng dây. Mômen lực này làm quay cuộn dây của mọi động cơ điện, và nó làm quay kim la bàn về phía bắc. Mục này tính mômen lực đó, và thấy rằng trong từ trường một vòng dây xử sự giống như lưỡng cực điện của Chương 2.
+Dùng ngón tay xoay kim la bàn lệch khỏi hướng bắc rồi thả ra. Kim quay trở lại, nhưng nó không trôi về phía bắc: từ trường của Trái Đất làm kim quay mà không tác dụng hợp lực nào lên kim. Một vòng dây có dòng điện trong một từ trường đều cũng vậy. Nó không chịu hợp lực nào (@prop:mag-closed-loop), nhưng hình (a) của @fig:mag-loop-uniform đã cho thấy hai lực không tác dụng dọc theo cùng một đường thẳng. Hai lực đó làm quay vòng dây, và cũng theo cách đó chúng làm quay cuộn dây của mọi động cơ điện. Mục này tính mômen lực, và cho thấy rằng trong từ trường một vòng dây xử sự giống như lưỡng cực điện của Chương 2.
 
 ## Mômen lực tác dụng lên một vòng dây hình chữ nhật
 
@@ -24,7 +24,7 @@ Mômen lực lớn nhất, bằng $IAB$, khi mặt phẳng của vòng dây nằ
 
 ## Mômen lưỡng cực từ
 
-@eq:mag-loop-torque có cùng dạng với mômen lực $pE\sin\theta$ tác dụng lên một lưỡng cực điện (@eq:efl-dipole-torque). Dòng điện và diện tích chỉ có mặt qua tích của chúng, và hướng đáng kể là pháp tuyến của vòng dây. Hãy gộp chúng vào một vectơ.
+@eq:mag-loop-torque có cùng dạng với mômen lực $pE\sin\theta$ tác dụng lên một lưỡng cực điện (@eq:efl-dipole-torque). Dòng điện và diện tích chỉ xuất hiện dưới dạng tích, và hướng cần biết là hướng của pháp tuyến của vòng dây. Hãy gộp chúng vào một vectơ.
 
 ::: definition def:mag-dipole-moment (Mômen lưỡng cực từ)
 Một vòng dây phẳng có diện tích $A$ và dòng điện $I$ có **mômen lưỡng cực từ**
@@ -43,7 +43,7 @@ $$ U = -mB\cos\theta = -\mathbf{m}\cdot\mathbf{B} . $$ {#eq:mag-dipole-energy}
 Năng lượng nhỏ nhất khi $\mathbf{m}$ cùng chiều với $\mathbf{B}$ và lớn nhất khi $\mathbf{m}$ ngược chiều với $\mathbf{B}$ (@fig:mag-dipole-energy). Ở cả hai vị trí, mômen lực bằng không, nhưng chúng không giống nhau. Quay mômen lệch khỏi $\mathbf{B}$ một chút, thì mômen lực quay nó trở lại: vị trí này là bền. Quay nó lệch một chút khỏi vị trí ngược chiều với $\mathbf{B}$, thì mômen lực quay nó ra xa hơn nữa: vị trí này là không bền. Một vòng dây quay tự do sẽ quay về phía vị trí bền và dao động quanh vị trí đó, cho tới khi ma sát làm nó dừng lại.
 
 ::: figure fig:mag-dipole-energy {fig=e1-07-dipole-energy width=0.7}
-Năng lượng $U$ (nét liền) và mômen lực $\tau$ (nét đứt) của một lưỡng cực từ theo góc $\theta$ giữa $\mathbf{m}$ và $\mathbf{B}$, tính theo đơn vị $mB$. Một mômen lực dương quay mômen về phía $\theta$ lớn hơn. Mômen lực bằng trừ độ dốc của năng lượng, nên nó bằng không tại năng lượng thấp nhất và tại năng lượng cao nhất. Điểm thấp nhất là bền và điểm cao nhất là không bền.
+Năng lượng $U$ (nét liền) và mômen lực $\tau$ (nét đứt) của một lưỡng cực từ theo góc $\theta$ giữa $\mathbf{m}$ và $\mathbf{B}$, tính theo đơn vị $mB$. Một mômen lực dương quay mômen về phía $\theta$ lớn hơn. Mômen lực bằng trừ hệ số góc của đường năng lượng, nên nó bằng không tại năng lượng thấp nhất và tại năng lượng cao nhất. Điểm thấp nhất là bền và điểm cao nhất là không bền.
 :::
 
 Kim la bàn là một nam châm nhỏ, và một nam châm có mômen lưỡng cực từ, giống như một cuộn dây (Chương 9 cho thấy mômen đó từ đâu mà có). Từ trường của Trái Đất làm quay kim cho tới khi mômen của nó hướng theo phần nằm ngang của $\mathbf{B}$. Đầu kim ở phía đầu mũi tên của $\mathbf{m}$ là cực bắc của nó. Đây là chuyển động quay mà Oersted đã thấy trong @fig:mag-opening: dây dẫn tạo ra một từ trường tại chỗ kim, và kim quay theo tổng của từ trường đó và từ trường của Trái Đất.
@@ -74,7 +74,7 @@ Mômen lực trung bình là $\tau = (2/\pi)mB = (2/\pi) \times \qty{6.0e-3}{N m
 
 Mômen lực tác dụng lên một cuộn dây cũng dùng để đo dòng điện. Trong một **điện kế** khung quay, một cuộn dây nhẹ treo giữa hai cực cong của một nam châm, với một lõi sắt non hình trụ bên trong cuộn dây (@fig:mag-galvanometer). Từ trường trong khe hướng dọc theo bán kính ở mọi nơi, nên mặt phẳng của cuộn dây luôn nằm dọc theo $\mathbf{B}$ khi cuộn dây quay, và mômen lực bằng $NIAB$ ở mọi góc. Một lò xo xoắn ốc mảnh quay cuộn dây trở lại với mômen lực $k_\mathrm{t}\varphi$, trong đó $\varphi$ là góc quay và $k_\mathrm{t}$ là hằng số xoắn của lò xo. Cuộn dây dừng lại ở vị trí mà hai mômen lực bằng nhau:
 $$ \varphi = \frac{NAB}{k_\mathrm{t}}\,I . $$ {#eq:mag-galvanometer}
-Góc quay tỉ lệ với cường độ dòng điện, nên thang đo của dụng cụ là thang tuyến tính. Các [ampe kế]{.idx} và [vôn kế]{.idx} của thế kỉ hai mươi là những điện kế có một điện trở mắc song song hoặc nối tiếp (Chương 6). Một đồng hồ vạn năng số đo điện áp bằng mạch điện tử thay vào đó, nhưng khung quay vẫn có mặt trong nhiều đồng hồ đo gắn trên bảng điều khiển.
+Góc quay tỉ lệ với cường độ dòng điện, nên thang đo của dụng cụ là thang tuyến tính. Các [ampe kế]{.idx} và [vôn kế]{.idx} của thế kỉ hai mươi là những điện kế có một điện trở mắc song song hoặc nối tiếp (Chương 6). Đồng hồ vạn năng số thì đo điện áp bằng mạch điện tử, nhưng khung quay vẫn có mặt trong nhiều đồng hồ đo gắn trên bảng điều khiển.
 
 ::: figure fig:mag-galvanometer {fig=e1-07-galvanometer width=0.6}
 Một điện kế khung quay nhìn dọc theo trục của cuộn dây. Hai cực N và S có dạng cong, và một lõi sắt non hình trụ lấp đầy bên trong cuộn dây, nên từ trường trong khe hướng dọc theo bán kính. Hai cạnh của cuộn dây luôn vuông góc với $\mathbf{B}$, và các lực tác dụng lên chúng tạo ra mômen lực $NIAB$ ở mọi góc. Một lò xo, không được vẽ, quay cuộn dây trở lại.
@@ -83,7 +83,7 @@ Một điện kế khung quay nhìn dọc theo trục của cuộn dây. Hai c�
 ::: example ex:mag-galvanometer (Độ nhạy của một dụng cụ đo)
 Một điện kế có một cuộn dây 200 vòng, kích thước $\qty{1.0}{cm}$ nhân $\qty{1.5}{cm}$, trong một từ trường xuyên tâm $\qty{0.15}{T}$. Toàn thang đo ứng với góc quay $90^\circ$ khi dòng điện là $\qty{100}{\mu A}$. Tìm hằng số xoắn của lò xo.
 
-Mômen lực ở toàn thang đo là $NIAB = 200 \times \qty{1.0e-4}{A} \times \qty{1.5e-4}{m^2} \times \qty{0.15}{T} = \qty{4.5e-7}{N m}$. Theo @eq:mag-galvanometer, $k_\mathrm{t} = NIAB/\varphi = \qty{4.5e-7}{N m}/(\pi/2) = \qty{2.9e-7}{N m/rad}$. Đây là một lò xo yếu, một dây tóc mảnh bằng đồng thanh, và cuộn dây phải quay trên các ổ đỡ bằng đá quý gần như không có ma sát.
+Mômen lực ở toàn thang đo là $NIAB = 200 \times \qty{1.0e-4}{A} \times \qty{1.5e-4}{m^2} \times \qty{0.15}{T} = \qty{4.5e-7}{N m}$. Theo @eq:mag-galvanometer, $k_\mathrm{t} = NIAB/\varphi = \qty{4.5e-7}{N m}/(\pi/2) = \qty{2.9e-7}{N m/rad}$. Đây là một lò xo yếu, một lò xo tóc mảnh bằng đồng thanh, và cuộn dây phải quay trên các ổ đỡ bằng đá quý gần như không có ma sát.
 :::
 
 ## Nguyên tử như một vòng dây nhỏ
@@ -96,7 +96,7 @@ trong đó $L = m_\mathrm{e}vr$ là mômen động lượng của electron. Đi�
 Một electron trên một đường tròn. Vận tốc $\mathbf{v}$ của nó đi quanh đường tròn theo một chiều, và dòng điện $I$ đi theo chiều kia vì điện tích âm. Mômen động lượng $\mathbf{L}$ hướng lên, và mômen từ $\mathbf{m}$ hướng xuống.
 :::
 
-Hình ảnh này là một mô hình, và cơ học lượng tử làm thay đổi nó, nhưng nó cho đúng độ lớn. Ở trạng thái cơ bản trong mẫu Bohr của nguyên tử hiđrô, mômen động lượng là $L = \hbar$, và mômen là $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, gọi là [magneton Bohr]{.idx}. Mômen của các nguyên tử có độ lớn cỡ này. Electron cũng có một mômen riêng của nó, gần bằng một magneton Bohr, mà không thể hình dung như một vòng dây. Chương 9 dùng các mômen này để giải thích vì sao sắt có từ tính.
+Hình ảnh này là một mô hình, và cơ học lượng tử làm thay đổi nó, nhưng nó cho đúng độ lớn. Ở trạng thái cơ bản trong mẫu Bohr của nguyên tử hiđrô, mômen động lượng là $L = \hbar$, và mômen là $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, gọi là [magneton Bohr]{.idx}. Mômen của các nguyên tử có độ lớn cỡ này. Electron còn có một mômen riêng, gần bằng một magneton Bohr, và không thể hình dung mômen này như của một vòng dây. Chương 9 dùng các mômen này để giải thích vì sao sắt có từ tính.
 
 ::: check chk:mag-torque
 1. Một vòng dây nằm phẳng trên mặt bàn, với dòng điện chạy ngược chiều kim đồng hồ khi nhìn từ trên xuống. Mômen $\mathbf{m}$ của nó hướng về phía nào?

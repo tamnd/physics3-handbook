@@ -6,7 +6,7 @@ translator: agent:m1ch02
 reviewed_by: ""
 ---
 
-Dùng $g = \const{g}$ và bỏ qua không khí, trừ khi bài toán nói khác.
+Dùng $g = \const{g}$ và bỏ qua không khí, trừ khi đề bài nói khác.
 
 ::: exercise exr:hiker-displacement {level=1 kind=computation}
 Một người đi bộ đi $\qty{4.0}{km}$ về phía đông trên mặt đất phẳng. Sau đó cô đi $\qty{3.0}{km}$ theo hướng tây lệch bắc 60°, đo trên bản đồ, và trên chặng này cô lên cao $\qty{0.50}{km}$. Lấy $\hat{\mathbf{x}}$ hướng đông, $\hat{\mathbf{y}}$ hướng bắc và $\hat{\mathbf{z}}$ hướng lên.
@@ -16,7 +16,7 @@ Một người đi bộ đi $\qty{4.0}{km}$ về phía đông trên mặt đất
 :::
 
 ::: exercise exr:range-30-60 {level=1 kind=computation}
-Một hòn đá rời mặt đất phẳng với $\qty{20}{m/s}$. Tìm thời gian bay, tầm xa và độ cao lớn nhất khi ném theo góc 30° và khi ném theo góc 60°. Những con số nào như nhau với hai góc, và những con số nào khác nhau?
+Một hòn đá rời mặt đất phẳng với tốc độ $\qty{20}{m/s}$. Tìm thời gian bay, tầm xa và độ cao lớn nhất khi ném theo góc 30° và khi ném theo góc 60°. Những con số nào như nhau với hai góc, và những con số nào khác nhau?
 :::
 
 ::: exercise exr:velocity-from-position {level=1 kind=computation}
@@ -28,7 +28,7 @@ Một drone có vị trí $\mathbf{r}(t) = (1{,}5\,t^2)\,\hat{\mathbf{x}} + (4{,
 :::
 
 ::: exercise exr:air-one-percent {level=1 kind=computation}
-Một quả bóng có tốc độ giới hạn $\qty{20}{m/s}$. Dưới lực cản bậc hai, đến tốc độ nào thì gia tốc do không khí nhỏ hơn 1 phần trăm của $g$? Nhỏ hơn 10 phần trăm?
+Một quả bóng có tốc độ giới hạn $\qty{20}{m/s}$. Dưới lực cản bậc hai, ở những tốc độ nào thì gia tốc do không khí gây ra nhỏ hơn 1 phần trăm của $g$? Nhỏ hơn 10 phần trăm?
 :::
 
 ::: exercise exr:washing-machine {level=1 kind=computation}
@@ -36,11 +36,11 @@ Lồng của một máy giặt có bán kính $\qty{0.25}{m}$ và quay 1400 vòn
 :::
 
 ::: exercise exr:plane-crosswind {level=1 kind=computation}
-Một máy bay nhỏ bay với $\qty{70}{m/s}$ so với không khí. Gió thổi về phía đông nam với $\qty{15}{m/s}$. Phi công muốn bay thẳng về phía bắc đến một thị trấn cách $\qty{300}{km}$. Máy bay phải hướng mũi theo phương nào? Tìm tốc độ của nó so với mặt đất và thời gian bay.
+Một máy bay nhỏ bay với tốc độ $\qty{70}{m/s}$ so với không khí. Gió thổi về phía đông nam với tốc độ $\qty{15}{m/s}$. Phi công muốn bay thẳng về phía bắc đến một thị trấn cách $\qty{300}{km}$. Máy bay phải hướng mũi theo phương nào? Tìm tốc độ của nó so với mặt đất và thời gian bay.
 :::
 
 ::: exercise exr:clear-the-wall {level=2 kind=computation}
-Một quả bóng được sút từ mặt đất với $\qty{18}{m/s}$ về phía một bức tường cao $\qty{4.0}{m}$ và cách $\qty{20}{m}$, như trên @fig:exr-wall. Với những góc ném nào thì quả bóng bay qua tường? Coi quả bóng là một chất điểm.
+Một quả bóng được sút từ mặt đất với tốc độ $\qty{18}{m/s}$ về phía một bức tường cao $\qty{4.0}{m}$ và cách $\qty{20}{m}$, như trong @fig:exr-wall. Với những góc ném nào thì quả bóng bay qua tường? Coi quả bóng là một chất điểm.
 :::
 
 ::: figure fig:exr-wall {fig=m1-02-exr-wall width=0.6}
@@ -48,15 +48,15 @@ Quả bóng của @exr:clear-the-wall và bức tường, cách $\qty{20}{m}$ v�
 :::
 
 ::: exercise exr:stone-from-cliff {level=2 kind=computation}
-Một hòn đá được ném từ đỉnh một vách đá cao $\qty{25}{m}$ với $\qty{12}{m/s}$ theo góc 30° phía trên phương ngang, như trên @fig:exr-cliff. Mặt đất bên dưới phẳng.
+Một hòn đá được ném từ đỉnh một vách đá cao $\qty{25}{m}$ với tốc độ $\qty{12}{m/s}$ theo góc 30° phía trên phương ngang, như trên @fig:exr-cliff. Mặt đất bên dưới phẳng.
 
 1. Hòn đá ở trong không khí bao lâu, và nó chạm đất cách chân vách đá bao xa?
 2. Tìm tốc độ và hướng vận tốc của nó khi chạm đất.
-3. Kiểm tra tốc độ bằng các sự kiện: $v_x$ không đổi và $v_y^2 = v_{0y}^2 + 2g \times \qty{25}{m}$.
+3. Kiểm tra lại tốc độ bằng hai điều đã biết: $v_x$ không đổi và $v_y^2 = v_{0y}^2 + 2g \times \qty{25}{m}$.
 :::
 
 ::: figure fig:exr-cliff {fig=m1-02-exr-cliff width=0.55}
-Hòn đá của @exr:stone-from-cliff rời đỉnh vách đá cao $\qty{25}{m}$ với $\qty{12}{m/s}$ theo góc 30° phía trên phương ngang.
+Hòn đá của @exr:stone-from-cliff rời đỉnh vách đá cao $\qty{25}{m}$ với tốc độ $\qty{12}{m/s}$ theo góc 30° phía trên phương ngang.
 :::
 
 ::: exercise exr:curvature-top {level=2 kind=derivation}
@@ -64,11 +64,11 @@ Một vật được ném với tốc độ $v_0$ theo góc $\theta$.
 
 1. Dùng @eq:acceleration-parts để chứng tỏ rằng bán kính cong ở đỉnh đường đi là $\rho = v_0^2\cos^2\theta/g$, như trên @fig:exr-curvature-top.
 2. Chứng tỏ rằng bán kính cong tại điểm ném là $v_0^2/(g\cos\theta)$.
-3. Tính cả hai với $\qty{20}{m/s}$ và 60°. Đường đi cong gấp hơn ở đâu?
+3. Tính cả hai với tốc độ $\qty{20}{m/s}$ và 60°. Đường đi cong gấp hơn ở đâu?
 :::
 
 ::: figure fig:exr-curvature-top {fig=m1-02-exr-curvature-top width=0.55}
-Một đường đi với $\qty{20}{m/s}$ và 60°, theo tỉ lệ, cùng đường tròn khớp nhất với nó ở đỉnh. Ở đỉnh, $\mathbf{v}$ nằm ngang và $\mathbf{g}$ hướng về tâm của đường tròn.
+Một đường đi với tốc độ $\qty{20}{m/s}$ và 60°, theo tỉ lệ, cùng đường tròn khớp nhất với nó ở đỉnh. Ở đỉnh, $\mathbf{v}$ nằm ngang và $\mathbf{g}$ hướng về tâm của đường tròn.
 :::
 
 ::: exercise exr:galileo-folio {level=2 kind=data}
@@ -76,11 +76,11 @@ Dùng các con số của Galilei ở @sec:galileo-folio.
 
 1. Galilei có thể kiểm tra quy luật của ông mà không cần khớp đường. Lấy cặp số đầu làm chuẩn: nếu $d \propto \sqrt{h}$, thì $d = 800\sqrt{h/300}$ punti. Tính giá trị này với bốn độ cao còn lại và so sánh với các khoảng cách đo được. Cho mỗi hiệu số theo phần trăm.
 2. Phép khớp cho $A = 47{,}09(26)$ punti$^{1/2}$. Nếu quả cầu lăn không trượt, $A = 2\sqrt{5H/7}$. Phép khớp suy ra chiều cao $H$ của bàn là bao nhiêu? So sánh nó với 828 punti.
-3. Là một phép thử của parabol, bạn tin cách nào hơn, phép so sánh ở phần 1 hay phép khớp? Nêu một lý do cho mỗi cách.
+3. Để kiểm tra parabol, bạn tin cách nào hơn, phép so sánh ở phần 1 hay phép khớp? Nêu một lí do cho mỗi cách.
 :::
 
 ::: exercise exr:fire-hose {level=2 kind=context}
-Một lính cứu hỏa phải đưa nước qua một cửa sổ đang mở. Cô cầm vòi phun cao $\qty{1.0}{m}$ so với mặt đất, cách tường $\qty{15}{m}$, và bậu cửa sổ cao $\qty{10}{m}$ so với mặt đất (@fig:exr-fire-hose). Nước rời vòi phun với $\qty{18}{m/s}$. Bỏ qua không khí. Cô phải hướng vòi theo những góc nào để nước đến được bậu cửa? Góc nào tốt hơn, và vì sao? Hãy xét thời gian nước đi và hướng chuyển động của nước tại cửa sổ.
+Một lính cứu hỏa phải đưa nước qua một cửa sổ đang mở. Cô cầm vòi phun cao $\qty{1.0}{m}$ so với mặt đất, cách tường $\qty{15}{m}$, và bậu cửa sổ cao $\qty{10}{m}$ so với mặt đất (@fig:exr-fire-hose). Nước rời vòi phun với tốc độ $\qty{18}{m/s}$. Bỏ qua không khí. Cô phải hướng vòi theo những góc nào để nước đến được bậu cửa? Góc nào tốt hơn, và vì sao? Hãy xét thời gian nước đi và hướng chuyển động của nước tại cửa sổ.
 :::
 
 ::: figure fig:exr-fire-hose {fig=m1-02-exr-fire-hose width=0.55}
@@ -100,7 +100,7 @@ Trong vòng quay cuối cùng trước khi buông, quả tạ xích chuyển đ�
 :::
 
 ::: exercise exr:roundabout {level=2 kind=computation}
-Một ô tô đi quanh một vòng xuyến ngược chiều kim đồng hồ với $\qty{12}{m/s}$. Gia tốc của nó có độ lớn $\qty{4.0}{m/s^2}$ và hợp với đường thẳng từ ô tô đến tâm một góc 40°, lệch về phía sau ô tô, như trong @fig:exr-roundabout. Tìm bán kính của vòng xuyến và độ biến thiên $\mathrm{d}v/\mathrm{d}t$ của tốc độ theo thời gian. Ô tô đang nhanh dần hay chậm dần?
+Một ô tô đi quanh một vòng xuyến ngược chiều kim đồng hồ với tốc độ $\qty{12}{m/s}$. Gia tốc của nó có độ lớn $\qty{4.0}{m/s^2}$ và hợp với đường thẳng từ ô tô đến tâm một góc 40°, lệch về phía sau ô tô, như trong @fig:exr-roundabout. Tìm bán kính của vòng xuyến và độ biến thiên $\mathrm{d}v/\mathrm{d}t$ của tốc độ theo thời gian. Ô tô đang nhanh dần hay chậm dần?
 :::
 
 ::: figure fig:exr-roundabout {fig=m1-02-exr-roundabout width=0.5}
@@ -124,7 +124,7 @@ Một vật chuyển động trong một mặt phẳng, và $r(t)$, $\theta(t)$ 
 :::
 
 ::: exercise exr:rain-streaks {level=2 kind=data}
-Bạn ngồi trên một đoàn tàu chạy trên đường ray bằng phẳng với $\qty{15.0}{m/s}$ và chụp ảnh cửa kính bên trong mưa. Không có gió. Các vệt của giọt mưa trên kính xiên về phía sau một góc $\beta = 66^\circ$ so với phương thẳng đứng, như trên @fig:exr-rain-streaks.
+Bạn ngồi trên một đoàn tàu chạy trên đường ray bằng phẳng với tốc độ $\qty{15.0}{m/s}$ và chụp ảnh cửa kính bên trong mưa. Không có gió. Các vệt của giọt mưa trên kính xiên về phía sau một góc $\beta = 66^\circ$ so với phương thẳng đứng, như trên @fig:exr-rain-streaks.
 
 1. Tìm tốc độ rơi của các giọt mưa.
 2. Bạn đọc được $\beta$ trên ảnh với sai số $\pm 2^\circ$. Tìm khoảng tốc độ rơi mà điều này cho phép.

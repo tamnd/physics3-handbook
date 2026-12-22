@@ -2,11 +2,11 @@
 title: Uniform circular motion
 ---
 
-A point on a turning wheel, a phone in a salad spinner and the Moon on its orbit all move on circles, or nearly so. Their speed can stay constant, but the direction of their velocity changes all the time, so they accelerate. @sec:velocity-and-acceleration-vectors found this acceleration as $a_\perp = v^2/\rho$. This section finds it again from the circle itself, with coordinates that suit the circle. Then it lets the speed change.
+The basket of a salad spinner turns at a steady rate, so a leaf at its rim keeps the same speed. Even so, its acceleration can be many times that of a falling stone, because the direction of its velocity changes all the time. The same holds for a point on a turning wheel, and nearly so for the Moon on its orbit. @sec:velocity-and-acceleration-vectors found this acceleration as $a_\perp = v^2/\rho$. This section finds it again from the circle itself, with coordinates that suit the circle. Then it lets the speed change.
 
 ## Plane polar coordinates {#sec:polar-coordinates}
 
-Put the origin at the centre of the circle and the $x$ and $y$ axes in its plane. A point $P$ of the plane has the distance $r = \lvert\mathbf{r}\rvert$ from the origin and the angle $\theta$ from the $x$ axis, measured counterclockwise. These are its [plane polar coordinates]{.idx}, and
+When a body moves on a circle, $x$ and $y$ both change, but the distance from the centre does not. Coordinates that use this distance make the work short. Put the origin at the centre of the circle and the $x$ and $y$ axes in its plane. A point $P$ of the plane has the distance $r = \lvert\mathbf{r}\rvert$ from the origin and the angle $\theta$ from the $x$ axis, measured counterclockwise. These are its [plane polar coordinates]{.idx}, and
 
 $$ x = r\cos\theta, \qquad y = r\sin\theta. $$ {#eq:polar-to-cartesian}
 
@@ -22,7 +22,7 @@ The plane polar coordinates $r$ and $\theta$ of a point $P$. At $P$ the unit vec
 
 ## The unit vectors turn {#sec:turning-unit-vectors}
 
-The vectors $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$ are fixed. The vectors $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ depend on $\theta$, so they turn when a body moves round the origin. This is the main difference between the two sets of unit vectors.
+The vectors $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$ are fixed. The vectors $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ depend on $\theta$, so they turn when a body moves round the origin. That is the price of the short coordinates: when we differentiate, the unit vectors have derivatives too.
 
 ::: proposition prop:polar-unit-derivatives (The derivatives of the polar unit vectors)
 If the angle $\theta(t)$ of a moving point changes with time, then
@@ -34,7 +34,7 @@ $$ \frac{\mathrm{d}\hat{\mathbf{r}}}{\mathrm{d}t} = \dot{\theta}\,\hat{\boldsymb
 Differentiate @eq:polar-unit-vectors component by component, as @prop:vector-derivative allows, with the chain rule. Then $\mathrm{d}\hat{\mathbf{r}}/\mathrm{d}t = \dot{\theta}\,(-\sin\theta\,\hat{\mathbf{x}} + \cos\theta\,\hat{\mathbf{y}}) = \dot{\theta}\,\hat{\boldsymbol{\theta}}$, and $\mathrm{d}\hat{\boldsymbol{\theta}}/\mathrm{d}t = \dot{\theta}\,(-\cos\theta\,\hat{\mathbf{x}} - \sin\theta\,\hat{\mathbf{y}}) = -\dot{\theta}\,\hat{\mathbf{r}}$.
 :::
 
-The result has a picture. A unit vector cannot change its length, so its change is perpendicular to it. In a short time $\mathrm{d}t$, the vector $\hat{\mathbf{r}}$ turns by the angle $\mathrm{d}\theta$, and its tip moves the distance $1 \times \mathrm{d}\theta$ in the direction of $\hat{\boldsymbol{\theta}}$. The vector $\hat{\boldsymbol{\theta}}$ turns by the same angle, and its tip moves toward $-\hat{\mathbf{r}}$. @fig:unit-vector-derivative shows the two unit vectors at four places on a circle.
+You can also see this result in a picture. A unit vector cannot change its length, so its change is perpendicular to it. In a short time $\mathrm{d}t$, the vector $\hat{\mathbf{r}}$ turns by the angle $\mathrm{d}\theta$, and its tip moves the distance $1 \times \mathrm{d}\theta$ in the direction of $\hat{\boldsymbol{\theta}}$. The vector $\hat{\boldsymbol{\theta}}$ turns by the same angle, and its tip moves toward $-\hat{\mathbf{r}}$. @fig:unit-vector-derivative shows the two unit vectors at four places on a circle.
 
 ::: figure fig:unit-vector-derivative {fig=m1-02-unit-vector-derivative interactive=unit-vector-derivative width=0.75}
 A body moves counterclockwise on a circle at constant speed. At four places the figure shows $\hat{\mathbf{r}}$ and $\hat{\boldsymbol{\theta}}$ (grey), the velocity $\mathbf{v}$ along $\hat{\boldsymbol{\theta}}$, and the acceleration $\mathbf{a}$ along $-\hat{\mathbf{r}}$. All four vectors turn with the body. In the online book you move the body round the circle.
@@ -96,7 +96,7 @@ The period is $T = 27.3217 \times \qty{86400}{s} = \qty{2.3606e6}{s}$, so $\omeg
 
 ## Circular motion with changing speed {#sec:changing-speed}
 
-Let the body stay on the circle of radius $r$, but let its speed change. It moves counterclockwise, so $\dot{\theta} > 0$ and $v = r\dot{\theta}$. Differentiate $\mathbf{v} = r\dot{\theta}\,\hat{\boldsymbol{\theta}}$ with the product rule and @eq:polar-unit-derivatives:
+A car that brakes on a roundabout stays on its circle, but its motion is no longer uniform. Let the body stay on the circle of radius $r$, and let its speed change. It moves counterclockwise, so $\dot{\theta} > 0$ and $v = r\dot{\theta}$. Differentiate $\mathbf{v} = r\dot{\theta}\,\hat{\boldsymbol{\theta}}$ with the product rule and @eq:polar-unit-derivatives:
 
 $$ \mathbf{a} = r\ddot{\theta}\,\hat{\boldsymbol{\theta}} - r\dot{\theta}^2\,\hat{\mathbf{r}} = \frac{\mathrm{d}v}{\mathrm{d}t}\,\hat{\boldsymbol{\theta}} - \frac{v^2}{r}\,\hat{\mathbf{r}}. $$ {#eq:circular-acceleration}
 

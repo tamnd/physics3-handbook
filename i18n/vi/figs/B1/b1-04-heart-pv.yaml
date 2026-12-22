@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-04-heart-pv.py in Vietnamese.
+'filling': 'đầy máu'
+'squeeze': 'ép'
+'ejection': 'tống máu'
+'relax': 'giãn'
+? 'A graph of the pressure in the left heart in millimetres of mercury, from 0 to 140, against its volume in millilitres, from 40 to 130. A closed loop runs anticlockwise: along the bottom from 50 to 120 millilitres at 5 to 10 millimetres of mercury, labelled filling; straight up at 120 millilitres to 80, labelled squeeze; along a hump over the top from 120 back to 50 millilitres, peaking at 120 millimetres of mercury, labelled ejection; and straight down at 50 millilitres, labelled relax. The inside is shaded and labelled W = 0.95 J.'
+: 'Một đồ thị của áp suất trong tim trái tính bằng milimét thuỷ ngân, từ 0 tới 140, theo thể tích của nó tính bằng mililít, từ 40 tới 130. Một vòng kín chạy ngược chiều kim đồng hồ: dọc theo phía dưới từ 50 tới 120 mililít ở 5 đến 10 milimét thuỷ ngân, được ghi đầy máu; thẳng lên ở 120 mililít tới 80, được ghi ép; theo một cái bướu ở phía trên từ 120 trở lại 50 mililít, đỉnh ở 120 milimét thuỷ ngân, được ghi tống máu; và thẳng xuống ở 50 mililít, được ghi giãn. Phía trong được tô bóng và được ghi W = 0,95 J.'

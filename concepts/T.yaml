@@ -76,29 +76,34 @@
 - id: pressure
   term:
     en: pressure
-  home: T1/02-the-ideal-gas
+    vi: áp suất
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [force]
 - id: amount-of-substance
   term:
     en: amount of substance
-  home: T1/02-the-ideal-gas
+    vi: lượng chất
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: []
 - id: equation-of-state
   term:
     en: equation of state
+    vi: phương trình trạng thái
   forms:
     en: [equations of state]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [temperature, pressure]
 - id: boyles-law
   term:
     en: "Boyle's law"
-  home: T1/02-the-ideal-gas
+    vi: định luật Boyle
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [pressure]
 - id: charles-law
   term:
     en: "Charles's law"
-  home: T1/02-the-ideal-gas
+    vi: định luật Charles
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [temperature]
 - id: ideal-gas
   term:
@@ -106,33 +111,37 @@
     vi: khí lí tưởng
   forms:
     en: [ideal gases]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: [temperature]
 - id: ideal-gas-law
   term:
     en: ideal gas law
-  home: T1/02-the-ideal-gas
+    vi: định luật khí lí tưởng
+  forms:
+    en: [ideal-gas law]
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: [ideal-gas, amount-of-substance, equation-of-state]
 - id: kinetic-theory-of-gases
   term:
     en: kinetic theory of gases
+    vi: thuyết động học chất khí
   forms:
     en: [kinetic theory]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/03-gas-kinetic-pressure
   prerequisites: [ideal-gas, momentum, kinetic-energy]
 - id: rms-speed
   term:
     en: root-mean-square speed
   forms:
     en: [rms speed]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/04-gas-kinetic-temperature
   prerequisites: [kinetic-theory-of-gases]
 - id: partial-pressure
   term:
     en: partial pressure
   forms:
     en: [partial pressures]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/05-gas-mixtures
   prerequisites: [pressure, ideal-gas-law]
 # Chapter 3, 03-heat-and-work
 - id: internal-energy

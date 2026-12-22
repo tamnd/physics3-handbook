@@ -2,7 +2,7 @@
 title: g on the real Earth
 ---
 
-Chapters 1 to 10 used one number, $g = \const{g}$, for the acceleration of free fall at every place. A good phone pendulum or a gravimeter shows that $g$ changes from place to place. It falls with the height. It is about \qty{0.05}{m/s^2} larger at the poles than at the equator, because the Earth turns and is not round. And it changes a little near a dense rock or a cave. This section finds the size of each effect.
+Carry a good pendulum clock from the equator to the far north, keep it at the same temperature, and it runs fast. Nothing in the clock has changed. What has changed is $g$. Chapters 1 to 10 used one value, $g = \const{g}$, at every place. But a gravimeter, or a careful phone pendulum, shows that $g$ falls with the height. It is about \qty{0.05}{m/s^2} larger at the poles than at the equator, because the Earth turns and is not round. And it changes a little near a dense rock or a cave. How large is each effect?
 
 ## g falls with the height
 
@@ -30,7 +30,7 @@ The field $g = g_\text{s}R^2/(R + h)^2$ against the height $h$ above the ground.
 
 ## The rotation and the shape of the Earth
 
-The Earth turns once in a [sidereal day]{.idx} with the angular speed $\omega = \qty{7.292115e-5}{rad/s}$. A body at rest on the ground at the latitude $\lambda$ moves on a circle of radius $R\cos\lambda$ about the axis. It has an acceleration $\omega^2 R\cos\lambda$ toward the axis, and a part of the pull of gravity must give it. What is left is the force that a spring scale reads and the acceleration of free fall that a pendulum measures relative to the ground. So the measured $g$ is the field of gravity minus the centripetal acceleration of the place, as vectors. At the equator the two are on one line, and $g$ is smaller by
+Stand still on the ground, and you still go around the axis of the Earth. The Earth turns once in a [sidereal day]{.idx} with the angular speed $\omega = \qty{7.292115e-5}{rad/s}$. A body at rest on the ground at the latitude $\lambda$ moves on a circle of radius $R\cos\lambda$ about the axis. It has an acceleration $\omega^2 R\cos\lambda$ toward the axis, and a part of the pull of gravity must give it. What is left is the force that a spring scale reads and the acceleration of free fall that a pendulum measures relative to the ground. So the measured $g$ is the field of gravity minus the centripetal acceleration of the place, as vectors. At the equator the two are on one line, and $g$ is smaller by
 $$ \omega^2 R_\text{eq} = \qty{0.0339}{m/s^2} , $$
 with $R_\text{eq} = \const[4]{R_E}$. At the poles the circle has zero radius, and the rotation changes nothing. Between them the centripetal acceleration points to the axis, not to the centre, so the measured $g$ does not point exactly to the centre of the Earth. On a round Earth that turns, a plumb line would hang off the line to the centre by up to about $0.1^\circ$. @fig:plumb-line-tilt shows this angle. Chapter 13 treats the same effect in a frame that turns with the Earth.
 
@@ -62,9 +62,9 @@ The normal gravity $g$ at sea level against the latitude $\lambda$, from the for
 
 ## Local masses and gravimetry
 
-The normal gravity is the field of a smooth Earth. The real Earth has mountains, dense ores, salt domes, caves and the water under the ground. Each of them adds its own small field to the normal one. The difference between the measured $g$ and the normal $g$ at the same place and height is a [gravity anomaly]{.idx}. Instruments that measure $g$, called [gravimeters]{.idx}, find these anomalies. Geologists use them to look for ore, oil and caves, and to see how the water under the ground changes.
+A smooth Earth would have exactly the normal gravity as its field. The real Earth has mountains, dense ores, salt domes, caves and the water under the ground. Each of them adds its own small field to the normal one. The difference between the measured $g$ and the normal $g$ at the same place and height is a [gravity anomaly]{.idx}. Instruments that measure $g$, called [gravimeters]{.idx}, find these anomalies. Geologists use them to look for ore, oil and caves, and to see how the water under the ground changes.
 
-A buried ball is the simplest case. Take a ball of rock whose density is larger than the rock around it by $\Delta\rho$. By the shell theorem the extra mass $\Delta M = \tfrac43\pi r_0^3\Delta\rho$ of a ball of radius $r_0$ pulls as a point mass at its centre, at the depth $d$. At a point on the ground at the distance $x$ along the ground from the point above the centre, the vertical part of its field is
+How large is such a field? A buried ball is the simplest case. Take a ball of rock whose density is larger than the rock around it by $\Delta\rho$. By the shell theorem the extra mass $\Delta M = \tfrac43\pi r_0^3\Delta\rho$ of a ball of radius $r_0$ pulls as a point mass at its centre, at the depth $d$. At a point on the ground at the distance $x$ along the ground from the point above the centre, the vertical part of its field is
 $$ \Delta g(x) = \frac{G\,\Delta M\,d}{(x^2 + d^2)^{3/2}} . $$ {#eq:buried-ball}
 It is largest right above the ball, $\Delta g = G\,\Delta M/d^2$, and falls to half of that at $x = 0.766d$. So the width of the bump tells the depth of the ball.
 

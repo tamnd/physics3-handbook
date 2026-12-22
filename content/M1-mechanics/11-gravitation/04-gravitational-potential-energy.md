@@ -2,7 +2,7 @@
 title: Gravitational potential energy
 ---
 
-Chapter 6 gave the potential energy $mgy$ of a body near the ground, where the field is uniform. Far from the ground the field falls as $1/r^2$, and $mgy$ is no longer correct. This section finds the potential energy for the full law of gravitation from the work of the force. It then defines the potential, the energy per unit mass, and finds the least speed that a body needs to leave a planet for good.
+Throw a stone straight up, and it comes back. Throw it faster, and it goes higher before it comes back. With the potential energy $mgy$ of Chapter 6 this has no end: at any speed the stone would return. But $mgy$ holds only near the ground, where the field is uniform. Far away the field falls as $1/r^2$, and each further metre costs less energy than the one before. So there may be a speed at which the stone never returns. To find it we need the potential energy for the full law of gravitation, and we get it from the work of the force.
 
 ## The work of gravity
 
@@ -12,7 +12,7 @@ The body moves from a point A at the distance $r_A$ to a point B at the distance
 $$ \mathbf{F}\cdot\mathrm{d}\mathbf{r} = -\frac{GMm}{r^2}\,\mathrm{d}r . $$
 A step across the radius, on a sphere about the centre, does no work. @fig:work-integral-steps shows a path cut into such steps. The work from A to B is
 $$ W_{A\to B} = -\int_{r_A}^{r_B} \frac{GMm}{r^2}\,\mathrm{d}r = GMm\left(\frac{1}{r_B} - \frac{1}{r_A}\right) . $$ {#eq:work-gravitation}
-The work depends only on the distances of the end points, not on the path. So gravity is a [[conservative-force|conservative force]], and it has a potential energy.
+Nothing of the path is left in this result, only the distances of its end points. So gravity is a [[conservative-force|conservative force]], and it has a potential energy.
 
 ::: figure fig:work-integral-steps {fig=m1-11-work-integral-steps width=0.6}
 A path from A to B near a mass $M$, replaced by small steps along the radius and across it. On a step across the radius the force is at right angles to the step and does no work. The steps along the radius add up to the change of $r$ from $r_A$ to $r_B$, whatever the path.
@@ -32,7 +32,7 @@ Lean checks @der:gravitational-potential-energy for all $G$, $M$ and $m$, with $
 
 This is the **gravitational potential energy** of the pair. It belongs to the two bodies together, not to the small body. It is negative at every finite distance, because the zero is at infinity and the force pulls in: a body far away loses potential energy as it falls in. This book puts the zero of $U$ at infinity for the law of gravitation, and at a stated height for $mgy$ near the ground.
 
-@fig:u-of-r draws $U(r)$. The curve rises toward zero, steeply near the planet and slowly far away. Its slope at each $r$ is the size of the force, $GMm/r^2$.
+In @fig:u-of-r the curve of $U(r)$ rises toward zero, steeply near the planet and slowly far away. Its slope at each $r$ is the size of the force, $GMm/r^2$.
 
 ::: figure fig:u-of-r {fig=m1-11-u-of-r width=0.85}
 The potential energy $U = -GMm/r$ of a body of mass $m$ and the Earth, against the distance $r$ from the centre, for $r \ge R_\oplus$. The straight line is the tangent at the surface. Its slope is $mg_\text{s}$, so along it $U$ grows as $mg_\text{s}h$ with the height $h$. Near the ground the line and the curve agree; at $h = R_\oplus$ the line gives twice the true change.
@@ -44,7 +44,7 @@ Lift the body from the surface, $r = R$, to the height $h$, so $r = R + h$. By @
 $$ \Delta U = \frac{GMm}{R} - \frac{GMm}{R + h} = \frac{GMm}{R^2}\,\frac{h}{1 + h/R} . $$
 The field at the surface is $g_\text{s} = GM/R^2$. For $h \ll R$, expand $1/(1 + h/R)$ as a geometric series:
 $$ \Delta U = m g_\text{s} h \left(1 - \frac{h}{R} + \frac{h^2}{R^2} - \cdots\right) . $$ {#eq:mgh-series}
-The first term is $mg_\text{s}h$, the potential energy of Chapter 6. The next term tells how good it is: the relative error of $mgh$ is about $h/R$. For a hill of \qty{1}{km} that is 0.016 percent. At the height of the International Space Station it is several percent.
+You know the first term: $mg_\text{s}h$ is the potential energy of Chapter 6. The next term tells how good it is: the relative error of $mgh$ is about $h/R$. For a hill of \qty{1}{km} that is 0.016 percent. At the height of the International Space Station it is several percent.
 
 ::: example ex:lift-to-iss (The energy to lift a body to the ISS)
 Find the change of the potential energy when a body of $m = \qty{1.00}{kg}$ goes from the ground to the height $h = \qty{4.20e5}{m}$ of the International Space Station. Use $M = \qty{5.972e24}{kg}$ and $R = \const{R_E_mean}$, and compare with $mg_\text{s}h$.
@@ -58,7 +58,7 @@ The field at the surface is $g_\text{s} = GM/R^2 = \qty{9.82}{m/s^2}$, and the f
 
 ## The gravitational potential
 
-The potential energy of @eq:gravitational-potential-energy is proportional to the mass $m$ of the small body, as the force is. Divide by $m$, and what is left depends only on the place.
+Like the force, the potential energy of @eq:gravitational-potential-energy is proportional to the mass $m$ of the small body. Divide by $m$, and what is left depends only on the place.
 
 ::: definition def:gravitational-potential (Gravitational potential)
 The **gravitational potential** at a point is the potential energy of a small test body at that point, divided by the mass of the test body:
@@ -70,7 +70,7 @@ For a point mass or a spherical body of mass $M$, outside it,
 $$ \Phi(r) = -\frac{GM}{r} . $$ {#eq:potential-point-mass}
 At the surface of the Earth, $\Phi = -GM_\oplus/R_\oplus = \qty{-6.26e7}{J/kg}$. The potential of many masses is the sum of their potentials. That sum is easier than the sum of fields of @eq:gravitation-sum, because the potentials are numbers, not vectors.
 
-The field follows from the potential. Along a line the field is the negative of the slope of $\Phi$: $g_r = -\mathrm{d}\Phi/\mathrm{d}r = -GM/r^2$ for @eq:potential-point-mass. In three dimensions the field is the negative of the gradient,
+If you know the potential, you also know the field. Along a line the field is the negative of the slope of $\Phi$: $g_r = -\mathrm{d}\Phi/\mathrm{d}r = -GM/r^2$ for @eq:potential-point-mass. In three dimensions the field is the negative of the gradient,
 $$ \mathbf{g} = -\nabla\Phi = -\left(\frac{\partial\Phi}{\partial x}, \frac{\partial\Phi}{\partial y}, \frac{\partial\Phi}{\partial z}\right) . $$ {#eq:field-from-potential}
 This is the rule of a conservative field in math3:N2, Chapter 12. The surfaces of constant $\Phi$ are the equipotential surfaces. The field is at right angles to them and points toward lower $\Phi$. For one ball they are spheres about its centre. The surface of a calm sea is an equipotential surface, of gravity and of the rotation of the Earth together, as @sec:g-on-the-earth explains.
 
@@ -80,7 +80,7 @@ At the centre $\Phi = -\tfrac32\,GM/R$. A ball dropped into the tunnel of @fig:t
 
 ## The escape speed
 
-A body moves near a planet of mass $M$, which we take as fixed, with no force on it except the pull of the planet. Its mechanical energy is constant:
+Now back to the stone that is thrown up. It moves near a planet of mass $M$, which we take as fixed, with no force on it except the pull of the planet. Its mechanical energy is constant:
 $$ E = \tfrac12 m v^2 - \frac{GMm}{r} . $$ {#eq:energy-gravity}
 @fig:potential-well-earth draws the potential energy as a well, with three values of $E$. The kinetic energy is never negative, so the body can only be where $U(r) \le E$. If $E < 0$, the line of $E$ meets the curve of $U$ at $r = GMm/(-E)$, and the body can never go beyond this distance. It is bound to the planet. If $E \ge 0$, the line lies above the curve at every $r$, and nothing stops the body from going out for ever.
 
@@ -95,7 +95,7 @@ So the body escapes when its speed is at least
 $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 :::
 
-This least speed is the **escape speed** from the distance $r$. It does not depend on the mass of the body, nor on the direction of the velocity, because the energy has neither. A body thrown up at $v_\text{esc}$ and a body thrown sideways at $v_\text{esc}$ both escape, if the sideways path does not hit the ground. Their paths differ. @fig:escape-directions shows three of them. The body thrown up moves out on a straight line. Chapter 12 shows that the body thrown sideways moves on a parabola, and that a body with less energy moves on an ellipse. The escape speed is $\sqrt2$ times the speed of a circular orbit at the same $r$, which was $\sqrt{g_\text{s}R_\oplus}$ close above the ground in @sec:law-of-gravitation.
+This least speed is the **escape speed** from the distance $r$. It does not depend on the mass of the body, nor on the direction of the velocity, because the energy has neither. A body thrown up at $v_\text{esc}$ and a body thrown sideways at $v_\text{esc}$ both escape, if the sideways path does not hit the ground. Their paths differ, as @fig:escape-directions shows for three directions. Straight up, the body moves out on a straight line. Chapter 12 shows that the body thrown sideways moves on a parabola, and that a body with less energy moves on an ellipse. The escape speed is $\sqrt2$ times the speed of a circular orbit at the same $r$, which was $\sqrt{g_\text{s}R_\oplus}$ close above the ground in @sec:law-of-gravitation.
 
 ::: figure fig:escape-directions {fig=m1-11-escape-directions width=1.0 alt="(a) A planet as a disc of radius R, and three paths that start at the top of it with the escape speed: one straight up, one at 45 degrees from the vertical and one sideways. The path straight up is a straight line; the other two curve to the right and away from the planet. None comes back. (b) A graph of the speed, in units of the escape speed at the ground, against the distance from the centre, from R to 3 R. The speeds on the three paths lie on one curve, the square root of R over r, which falls to 0.577 at 3 R."}
 Three bodies leave the top of a planet with the escape speed: straight up, at $45^\circ$ from the vertical, and sideways. (a) Their paths are different, but none comes back. (b) The energy does not depend on the direction, so at each distance $r$ the three bodies have the same speed, $v_\text{esc}\sqrt{R/r}$. At each distance the three markers lie on top of each other.

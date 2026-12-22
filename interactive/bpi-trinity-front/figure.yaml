@@ -1,0 +1,59 @@
+# F1, chapter 5, fig:bpi-trinity-loglog. The radius of the Trinity fireball against the time, from Table 1 of Taylor
+# (data/F1/taylor-trinity), on log-log axes as figs/F1/f1-05-trinity-loglog.py, with the line of slope 2/5 and the
+# energy of the geometric mean of ex:bpi-trinity-energy. The reader sets the time t through lg(t/1 ms) and the energy
+# E. The law R = (E t^2/rho_0)^(1/5) of eq:bpi-blast with that E is a thin dashed line, a ring moves on it, and on the
+# left the front is a half circle on the ground to scale. At the start values, 25.1 ms and 19.5 kt, the graph is the
+# still picture with the ring near the point (25 ms, 130 m).
+inputs:
+  - key: e
+    label:
+      en: "Time, lg(<var>t</var>/1 ms)"
+      vi: "Thời gian, lg(<var>t</var>/1 ms)"
+    min: -1
+    max: 1.8
+    step: 0.01
+    start: 1.4
+  - key: E
+    label:
+      en: "Energy, <var>E</var> (kt)"
+      vi: "Năng lượng, <var>E</var> (kt)"
+    min: 5
+    max: 50
+    step: 0.5
+    start: 19.5
+readout:
+  - key: t
+    label:
+      en: "time, <var>t</var>"
+      vi: "thời gian, <var>t</var>"
+    unit: "ms"
+    digits: 2
+  - key: R
+    label:
+      en: "radius of the front, <var>R</var>"
+      vi: "bán kính của mặt sóng, <var>R</var>"
+    unit: "m"
+    digits: 1
+say:
+  law:
+    en: "At {t} ms the law gives R = {R} m. The radius goes as t^(2/5) and as E^(1/5): 32 times the energy doubles the radius."
+    vi: "Tại {t} mili giây, định luật cho R = {R} mét. Bán kính tỉ lệ với t^(2/5) và với E^(1/5): năng lượng gấp 32 lần làm bán kính gấp đôi."
+  early:
+    en: "At {t} ms the law gives R = {R} m. This is before the first point of Taylor, 0.10 ms, which lies far below the line: the condition of a point release does not hold well this early."
+    vi: "Tại {t} mili giây, định luật cho R = {R} mét. Thời điểm này ở trước điểm đầu tiên của Taylor, 0,10 mili giây, là điểm nằm thấp hơn nhiều so với đường thẳng: điều kiện giải phóng tại một điểm không đúng tốt sớm như vậy."
+checks:
+  # The start values: the line of the still with E = 19.5 kt, the geometric mean of the 24 points of the fit
+  # (ex:bpi-trinity-energy), and the ring near the point (25 ms, 130 m) of the table
+  - in: {}
+    out: {t: 25.118864315095795, R: 133.81013480833022, say: law}
+  # ex:bpi-trinity-energy: R = 130 m at t = 25.0 ms gives E = 7.13e13 J = 17.0 kt, so the law with 17.0 kt gives 130 m
+  - in: {e: 1.3979400086720377, E: 17.0}
+    out: {t: 25.000000000000007, R: 129.9414993723715, say: law}
+  # sec The constant and the yield: the time goes as R^(5/2), so a front at 25 m at 0.38 ms comes to 50 m at 2.15 ms
+  - in: {e: -0.42021640338318983, E: 19.5}
+    out: {t: 0.38, R: 25.0266342607994, say: law}
+  - in: {e: 0.33243845991560533, E: 19.5}
+    out: {t: 2.15, R: 50.0569509158711, say: law}
+  # The first point of the table, 11.1 m at 0.10 ms, before the range of the law
+  - in: {e: -1}
+    out: {t: 0.1, R: 14.671989524031433, say: early}

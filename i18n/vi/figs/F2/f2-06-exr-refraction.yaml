@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-06-exr-refraction.py in Vietnamese.
+'$\text{air}$': '$\text{không khí}$'
+'$\text{glass}$': '$\text{thủy tinh}$'
+'A glass block seen from the side, its flat top face level, with air above. A ray comes down from the upper left and meets the top face at a point, where a dashed normal stands upright through the face. Inside the glass the ray goes on down to the right, closer to the normal. The angle between the ray and the normal in the air is marked i, and the angle between the ray and the normal in the glass is marked r.': 'Một khối thủy tinh nhìn ngang, mặt trên phẳng nằm ngang, phía trên là không khí. Một tia sáng đi xuống từ phía trên bên trái và gặp mặt trên tại một điểm, nơi một pháp tuyến nét đứt dựng thẳng đứng qua mặt. Trong thủy tinh tia sáng đi tiếp xuống về bên phải, gần pháp tuyến hơn. Góc giữa tia sáng và pháp tuyến trong không khí ghi i, và góc giữa tia sáng và pháp tuyến trong thủy tinh ghi r.'

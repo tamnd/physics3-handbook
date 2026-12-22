@@ -2,7 +2,7 @@
 title: The law of gravitation
 ---
 
-@sec:moon-test showed that the acceleration toward the Earth falls as $1/r^2$. This section finds the force that gives this acceleration, states it as a law for any two bodies, and adds the pulls of many bodies.
+An apple falls because the Earth pulls it. By Newton's third law the apple then pulls the Earth with a force of the same size. It is easy to pass over this remark, but it holds half of the law of gravitation. The other half is the result of @sec:moon-test: the acceleration toward the Earth falls as $1/r^2$. We now put the two halves together, first for two bodies and then for many.
 
 ## From the acceleration to the force
 
@@ -12,7 +12,7 @@ Three facts fix the form of the force.
 2. The Moon test shows that the acceleration toward the Earth is $C/r^2$, with a constant $C$ that is the same for every body. So the pull of the Earth on a body of mass $m$ at the distance $r$ from the centre of the Earth is $mC/r^2$, proportional to $m/r^2$.
 3. By the third law, the body pulls the Earth with a force of the same size. Newton saw no reason why the Earth should play a special part. If the pull of the Earth is proportional to the mass of the body, the pull of the body must be proportional to the mass of the Earth.
 
-So the size of the force between two bodies is proportional to the product of their masses and to the inverse square of their distance. Newton took the last step and said that this holds for every pair of bodies in the universe, not only for the Earth and the bodies near it.
+So the size of the force between two bodies is proportional to the product of their masses and to the inverse square of their distance. Then Newton took the largest step. He said that this holds for every pair of bodies in the universe, not only for the Earth and the bodies near it.
 
 ::: law law:gravitation (Newton's law of gravitation) {evidence=xp:moon-test lean="none: an empirical law; the evidence is the Moon test, the orbits of Chapter 12 and the Cavendish experiment"}
 Two point masses $m_1$ and $m_2$ at the distance $r$ attract each other. Let $\hat{\mathbf{r}}$ be the unit vector from body 1 to body 2. The force of body 1 on body 2 is
@@ -20,7 +20,7 @@ $$ \mathbf{F}_\text{1 on 2} = -\frac{G m_1 m_2}{r^2}\,\hat{\mathbf{r}} , $$ {#eq
 and the force of body 2 on body 1 is $\mathbf{F}_\text{2 on 1} = -\mathbf{F}_\text{1 on 2}$. The constant $G$ is the same for all pairs of bodies.
 :::
 
-This statement is the **law of universal gravitation**. The minus sign says that the force on body 2 points back toward body 1: gravity always attracts. @fig:force-pair-gravity shows the two forces. They are an interaction pair of the third law: equal in size, opposite in direction, on the line that joins the bodies, and on different bodies.
+This statement is the **law of universal gravitation**. Look at the minus sign: the force on body 2 points back toward body 1, because gravity always attracts. The two forces of @fig:force-pair-gravity are an interaction pair of the third law: equal in size, opposite in direction, on the line that joins the bodies, and on different bodies.
 
 ::: figure fig:force-pair-gravity {fig=m1-11-force-pair-gravity width=0.8}
 The law of gravitation for two point masses. The unit vector $\hat{\mathbf{r}}$ points from body 1 to body 2. The force of 1 on 2 points against $\hat{\mathbf{r}}$, toward body 1, and the force of 2 on 1 is equal and opposite.
@@ -30,7 +30,7 @@ The constant $G$ is the **gravitational constant**. Its value today is
 $$ G = \const{G} , $$
 from the CODATA adjustment of 2022 [@mohr2025]. @sec:cavendish tells how it is measured, and why it is the least well known of the fundamental constants. Check the unit: $Gm_1m_2/r^2$ has the unit $\mathrm{m^3\,kg^{-1}\,s^{-2}} \times \mathrm{kg^2}/\mathrm{m^2} = \mathrm{kg\,m/s^2}$, a newton.
 
-The law holds for point masses. A real body has a size, and each small part of it pulls each part of the other body. @sec:shell-theorem shows that a ball whose density depends only on the distance from its centre pulls a body outside as if all its mass were at the centre. So for the Earth, the Moon and the Sun, $r$ is the distance between the centres.
+As it stands, the law is for point masses. A real body has a size, and each small part of it pulls each part of the other body. @sec:shell-theorem shows that a ball whose density depends only on the distance from its centre pulls a body outside as if all its mass were at the centre. So for the Earth, the Moon and the Sun, $r$ is the distance between the centres.
 
 ::: example ex:two-balls (The pull between two small balls)
 Two steel balls of $m_1 = \qty{1.00}{kg}$ and $m_2 = \qty{1.00}{kg}$ lie with their centres $r = \qty{0.100}{m}$ apart. Find the force between them, and compare it with the weight of one ball.
@@ -42,11 +42,11 @@ The weight of one ball is about \qty{9.8}{N}, more than a thousand million times
 *Check.* The force is the weight of a grain of dust of about $\qty{6.8e-10}{kg}$, less than a microgram. You cannot feel it. Cavendish measured forces only about 20 times larger, with the balance of @sec:cavendish.
 :::
 
-Gravity is the weakest force that you know. It rules the motion of planets and stars for two reasons. Every mass attracts every other mass, so the pulls of all the parts of a large body add up. And large bodies carry almost no net electric charge, so the much stronger electric forces between their parts cancel.
+Gravity is the weakest force that you know, and yet it rules the motion of planets and stars. There are two reasons. Every mass attracts every other mass, so the pulls of all the parts of a large body add up. And large bodies carry almost no net electric charge, so the much stronger electric forces between their parts cancel.
 
 ## Many bodies: the sum of the forces
 
-When several bodies pull one body, each pull follows @eq:gravitation as if the others were not there. The net force is the vector sum of the pulls. This is the [principle of superposition]{.idx}. It is a fact of the data, not of logic: the pull of the Sun on the Moon does not change when the Earth is near. @fig:superposition-three-masses shows the sum for three point masses.
+The Moon feels the pull of the Earth and also the pull of the Sun. When several bodies pull one body, each pull follows @eq:gravitation as if the others were not there. The net force is the vector sum of the pulls. This is the [principle of superposition]{.idx}. It is a fact of the data, not of logic: the pull of the Sun on the Moon does not change when the Earth is near. @fig:superposition-three-masses shows the sum for three point masses.
 
 ::: figure fig:superposition-three-masses {fig=m1-11-superposition-three-masses width=0.85}
 Three point masses $m$, $2m$ and $3m$ pull a test mass at P. Each arrow is the pull of one mass, $Gm_im_P/d_i^2$ toward it. On the right the three arrows are put tip to tail, and the net force goes from the start of the first arrow to the tip of the last.
@@ -66,7 +66,7 @@ $$ \mathbf{g}(\mathbf{r}) = \frac{\mathbf{F}}{m} . $$ {#eq:gravitational-field}
 Its unit is $\mathrm{N/kg}$, which is the same as $\mathrm{m/s^2}$.
 :::
 
-The test body must be small, so that it does not move the other masses. The field of one point mass $M$ at the origin is
+Why a small test body? A large one would move the other masses. The field of one point mass $M$ at the origin is
 $$ \mathbf{g}(\mathbf{r}) = -\frac{GM}{r^2}\,\hat{\mathbf{r}} , $$ {#eq:field-point-mass}
 where $\hat{\mathbf{r}}$ points from the origin to the point. The field points toward the mass and falls as $1/r^2$. @fig:field-arrows-earth shows it around the Earth. Near the ground, over a few kilometres, the field is almost the same at every point. That is the uniform field $g$ of Chapters 1 to 10.
 
@@ -74,7 +74,7 @@ where $\hat{\mathbf{r}}$ points from the origin to the point. The field points t
 The gravitational field of the Earth. (a) At each point of a grid the arrow points to the centre of the Earth, and its length falls as $1/r^2$. (b) In a box \qty{10}{km} wide at the ground the arrows are almost parallel and of one length: the field is close to uniform. At the sides of the box they lean in by only about $0.05^\circ$.
 :::
 
-A body in free fall has the acceleration $\mathbf{g}$, whatever its mass. If the Earth is a ball, the size of the field at its surface is $GM_\oplus/R_\oplus^2$. So the measured $g$ and the radius of the Earth give the product $GM_\oplus$, after small corrections for the rotation and the shape of the Earth (@sec:g-on-the-earth). To get the mass $M_\oplus$ by itself you need $G$, and that is the experiment of Cavendish in @sec:cavendish.
+In free fall a body has the acceleration $\mathbf{g}$, whatever its mass. If the Earth is a ball, the size of the field at its surface is $GM_\oplus/R_\oplus^2$. So the measured $g$ and the radius of the Earth give the product $GM_\oplus$, after small corrections for the rotation and the shape of the Earth (@sec:g-on-the-earth). To get the mass $M_\oplus$ by itself you need $G$, and that is the experiment of Cavendish in @sec:cavendish.
 
 The field of many masses is the sum of their fields. Near the Earth and the Moon the two fields point in opposite directions on the line between the bodies, and at one point they cancel. @fig:field-lines-two-bodies shows the field of the pair.
 
@@ -100,9 +100,9 @@ The difference of the field across a body matters too. The Moon pulls the side o
 
 ## Gravitational and inertial mass
 
-The mass appears twice in the motion of a falling body. In the law of gravitation, $m$ says how strongly the Earth pulls the body. In the second law, $\mathbf{F} = m\mathbf{a}$, $m$ says how strongly the body resists a change of its velocity. The first is the gravitational mass and the second is the inertial mass. Nothing in the logic of mechanics says that the two are equal. If they were not, the acceleration of a falling body would be $(m_\text{grav}/m_\text{inert})\,g$, and bodies of different materials would fall at different rates.
+One letter $m$ does two different jobs in the motion of a falling body. In the law of gravitation, $m$ says how strongly the Earth pulls the body. In the second law, $\mathbf{F} = m\mathbf{a}$, $m$ says how strongly the body resists a change of its velocity. The first is the gravitational mass and the second is the inertial mass. Nothing in the logic of mechanics says that the two are equal. If they were not, the acceleration of a falling body would be $(m_\text{grav}/m_\text{inert})\,g$, and bodies of different materials would fall at different rates.
 
-All experiments find them equal. Newton timed pendulums with bobs of gold, silver, lead, glass, sand, salt, wood, water and wheat, and found the same period to one part in a thousand [@newton1999, Book 3, Proposition 6]. The satellite MICROSCOPE compared the fall of titanium and platinum in orbit and found no difference to a few parts in $10^{15}$ [@touboul2022]. We call this the **equality of gravitational and inertial mass**. With it, the acceleration of a body in the field $\mathbf{g}$ is $\mathbf{g}$ for every body, and $m$ drops out of the equation of motion. @fig:equivalence-teaser shows the result where no air hides it.
+All experiments find them equal. Newton timed pendulums with bobs of nine materials: gold, silver, lead, glass, sand, salt, wood, water and wheat. He found the same period to one part in a thousand [@newton1999, Book 3, Proposition 6]. The satellite MICROSCOPE compared the fall of titanium and platinum in orbit and found no difference to a few parts in $10^{15}$ [@touboul2022]. We call this the **equality of gravitational and inertial mass**. With it, the acceleration of a body in the field $\mathbf{g}$ is $\mathbf{g}$ for every body, and $m$ drops out of the equation of motion. @fig:equivalence-teaser shows the result where no air hides it.
 
 ::: figure fig:equivalence-teaser {fig=m1-11-equivalence-teaser width=0.5}
 A hammer and a feather fall together where there is no air, as on the Moon in 1971. The pictures are every \qty{0.4}{s} with the field of the Moon, \qty{1.62}{m/s^2}. At each time the two bodies are at the same height.

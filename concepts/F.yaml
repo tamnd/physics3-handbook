@@ -147,7 +147,8 @@
 - id: square-cube-law
   term:
     en: square-cube law
-  home: F1/07-scaling-laws
+    vi: định luật bình phương-lập phương
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [dimension]
 - id: scaling-exponent
   term:
@@ -155,12 +156,13 @@
     vi: số mũ tỉ lệ
   forms:
     en: [scaling exponents]
-  home: F1/07-scaling-laws
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [dimensional-analysis]
 - id: isometric-scaling
   term:
     en: isometric scaling
-  home: F1/07-scaling-laws
+    vi: tỉ lệ đẳng cự
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [scaling-exponent]
 - id: allometric-scaling
   term:
@@ -522,42 +524,48 @@
 - id: sensitivity-coefficient
   term:
     en: sensitivity coefficient
+    vi: hệ số độ nhạy
   forms:
     en: [sensitivity coefficients]
-  home: F2/06-propagation
+  home: F2/06-propagation/02-prp-law
   prerequisites: [measurement-model, input-quantity]
 - id: law-of-propagation-of-uncertainty
   term:
     en: law of propagation of uncertainty
-  home: F2/06-propagation
+    vi: định luật lan truyền độ bất định
+  home: F2/06-propagation/02-prp-law
   prerequisites: [sensitivity-coefficient, combined-standard-uncertainty]
 - id: relative-standard-uncertainty
   term:
     en: relative standard uncertainty
+    vi: độ bất định chuẩn tương đối
   forms:
     en: [relative standard uncertainties]
-  home: F2/06-propagation
+  home: F2/06-propagation/03-prp-products
   prerequisites: [standard-uncertainty]
 - id: correlated-inputs
   term:
     en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
   forms:
     en: [correlated inputs]
-  home: F2/07-correlation
+  home: F2/07-correlation/01-cov-shared-error
   prerequisites: [input-quantity, measurement-error]
 - id: covariance-of-estimates
   term:
     en: estimated covariance
+    vi: hiệp phương sai ước lượng
   forms:
     en: [estimated covariances]
-  home: F2/07-correlation
+  home: F2/07-correlation/02-cov-covariance
   prerequisites: [correlated-inputs, standard-uncertainty]
 - id: covariance-matrix-of-estimates
   term:
     en: uncertainty matrix
+    vi: ma trận độ bất định
   forms:
     en: [uncertainty matrices]
-  home: F2/07-correlation
+  home: F2/07-correlation/05-cov-matrix
   prerequisites: [covariance-of-estimates]
 - id: metrological-compatibility
   term:
@@ -967,25 +975,36 @@
     vi: hệ thức Kramers-Kronig
   forms:
     en: [Kramers-Kronig relations]
-  home: F4/02-contour
+  home: F4/02-contour/06-ctr-kramers-kronig
   prerequisites: [causal-response]
 - id: pulse-spectrum
   term:
     en: pulse spectrum
+    vi: phổ của xung
   forms:
     en: [pulse spectra]
-  home: F4/03-fourier-transform
+  home: F4/03-fourier-transform/02-ftr-pulses
   prerequisites: [harmonic-amplitude]
 - id: time-bandwidth-product
   term:
     en: time-bandwidth product
-  home: F4/03-fourier-transform
+    vi: tích thời gian và băng thông
+  forms:
+    en: [time-bandwidth products]
+  home: F4/03-fourier-transform/04-ftr-widths
   prerequisites: [pulse-spectrum]
 - id: diffraction-as-a-transform
   term:
     en: diffraction as a transform
+    vi: nhiễu xạ như một phép biến đổi
   home: F4/03-fourier-transform
   prerequisites: [pulse-spectrum]
+- id: sampling-theorem
+  term:
+    en: sampling theorem
+    vi: định lí lấy mẫu
+  home: F4/03-fourier-transform/06-ftr-sampling
+  prerequisites: [pulse-spectrum, nyquist-frequency]
 - id: impulse-response
   term:
     en: impulse response

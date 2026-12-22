@@ -1,11 +1,11 @@
 source: content/T1-thermal-physics/01-temperature/chapter.yaml
-source_hash: "62674ecc"
+source_hash: "27ec0366"
 translator: agent
 reviewed_by: ""
 title: Nhiệt độ
-budget: 30
+budget: 40
 concepts: [thermal-equilibrium, zeroth-law, temperature, thermometric-property, temperature-scale, constant-volume-gas-thermometer, ideal-gas-temperature-scale, absolute-zero, international-temperature-scale]
-figures: [t1-01-opening, t1-01-predict, t1-01-three-bowls, t1-01-walls, t1-01-probe-lag, t1-01-zeroth, t1-01-isotherms, t1-01-thermometers, t1-01-scales-disagree, t1-01-water-volume, t1-01-gas-thermometer, t1-01-gas-limit, t1-01-absolute-zero, t1-01-jar-extrapolate, t1-01-three-scales, t1-01-exr-column, t1-01-exr-bath-data]
+figures: [t1-01-opening, t1-01-predict, t1-01-three-bowls, t1-01-walls, t1-01-probe-lag, t1-01-zeroth, t1-01-isotherms, t1-01-thermometers, t1-01-scales-disagree, t1-01-water-volume, t1-01-gas-thermometer, t1-01-gas-limit, t1-01-absolute-zero, t1-01-jar-extrapolate, t1-01-three-scales, t1-01-ladder, t1-01-not-speed, t1-01-lab-setup, t1-01-lab-fit, t1-01-misc-cup, t1-01-exr-column, t1-01-exr-bath-data, t1-01-exr-dew, t1-01-exr-probe-cal, t1-01-exr-leak]
 sims: []
 data: []
-sources: [chang2004, schroeder2000, blundell2010, locke1690, fowler1939, fahrenheit1724, thomson1848, prestonthomas1990, bipm2019, iec60751, burns1993, tanaka2001, dymond1980]
+sources: [chang2004, schroeder2000, blundell2010, locke1690, fowler1939, fahrenheit1724, thomson1848, prestonthomas1990, bipm2019, iec60751, burns1993, tanaka2001, dymond1980, leanhardt2003, anderson1995, fixsen2009, prsa2016, williams2024sun, bosch2021bmp280, maxim2019ds18b20]
