@@ -1021,3 +1021,736 @@
     vi: bộ lọc thông thấp
   home: E1/06-current/05-cur-rc
   prerequisites: [time-constant]
+# E3 Optics
+# The optical ideas of E3 (docs/plan/volumes/E3.md). Each home is a chapter folder until the chapter is written. The
+# Fraunhofer lines have their home in A1 and the Rayleigh limit of a round aperture in F4 (airy-resolution-limit).
+- id: ray-model-of-light
+  term:
+    en: ray model
+    vi: mô hình tia sáng
+  home: E3/01-what-light-is/01-lit-rays
+  prerequisites: [speed-of-light]
+- id: pinhole-camera
+  term:
+    en: pinhole camera
+    vi: máy ảnh lỗ kim
+  forms:
+    en: [pinhole cameras]
+  home: E3/01-what-light-is/01-lit-rays
+  prerequisites: [ray-model-of-light]
+- id: light-time
+  term:
+    en: light time
+    vi: thời gian truyền sáng
+  forms:
+    en: [light times]
+  home: E3/01-what-light-is/02-lit-speed
+  prerequisites: [speed-of-light]
+- id: time-of-flight-ranging
+  term:
+    en: time-of-flight ranging
+    vi: đo khoảng cách bằng thời gian bay
+  home: E3/01-what-light-is/02-lit-speed
+  prerequisites: [light-time]
+- id: wave-model-of-light
+  term:
+    en: wave model
+    vi: mô hình sóng
+  home: E3/01-what-light-is/03-lit-waves
+  prerequisites: [interference, diffraction, ray-model-of-light]
+- id: law-of-reflection
+  term:
+    en: law of reflection
+    vi: định luật phản xạ ánh sáng
+  home: E3/02-reflection-refraction
+  prerequisites: [ray-model-of-light]
+- id: refraction
+  term:
+    en: refraction
+    vi: sự khúc xạ ánh sáng
+  home: E3/02-reflection-refraction
+  prerequisites: [ray-model-of-light, wave-model-of-light]
+- id: snells-law
+  term:
+    en: "Snell's law"
+    vi: định luật khúc xạ ánh sáng
+  home: E3/02-reflection-refraction
+  prerequisites: [refraction]
+- id: principle-of-least-time
+  term:
+    en: principle of least time
+    vi: nguyên lý Fermat
+  home: E3/02-reflection-refraction
+  prerequisites: [snells-law, light-time]
+- id: apparent-depth
+  term:
+    en: apparent depth
+    vi: độ sâu biểu kiến
+  home: E3/02-reflection-refraction
+  prerequisites: [snells-law]
+- id: angle-of-minimum-deviation
+  term:
+    en: angle of minimum deviation
+    vi: góc lệch cực tiểu
+  home: E3/02-reflection-refraction
+  prerequisites: [snells-law]
+- id: total-internal-reflection
+  term:
+    en: total internal reflection
+    vi: phản xạ toàn phần
+  home: E3/02-reflection-refraction
+  prerequisites: [snells-law]
+- id: critical-angle
+  term:
+    en: critical angle
+    vi: góc giới hạn phản xạ toàn phần
+  forms:
+    en: [critical angles]
+  home: E3/02-reflection-refraction
+  prerequisites: [total-internal-reflection]
+- id: optical-fibre
+  term:
+    en: optical fibre
+    vi: sợi quang
+  forms:
+    en: [optical fibres]
+  home: E3/02-reflection-refraction
+  prerequisites: [total-internal-reflection]
+- id: numerical-aperture
+  term:
+    en: numerical aperture
+    vi: khẩu độ số
+  home: E3/02-reflection-refraction
+  prerequisites: [critical-angle, optical-fibre]
+- id: paraxial-approximation
+  term:
+    en: paraxial approximation
+    vi: gần đúng cận trục
+  home: E3/03-lenses-mirrors
+  prerequisites: [snells-law]
+- id: focal-length
+  term:
+    en: focal length
+    vi: tiêu cự
+  forms:
+    en: [focal lengths]
+  home: E3/03-lenses-mirrors
+  prerequisites: [paraxial-approximation]
+- id: optical-power
+  term:
+    en: optical power
+    vi: độ tụ
+  home: E3/03-lenses-mirrors
+  prerequisites: [focal-length]
+- id: thin-lens-equation
+  term:
+    en: thin lens equation
+    vi: công thức thấu kính mỏng
+  home: E3/03-lenses-mirrors
+  prerequisites: [focal-length]
+- id: real-image
+  term:
+    en: real image
+    vi: ảnh thật
+  forms:
+    en: [real images]
+  home: E3/03-lenses-mirrors
+  prerequisites: [thin-lens-equation]
+- id: virtual-image
+  term:
+    en: virtual image
+    vi: ảnh ảo
+  forms:
+    en: [virtual images]
+  home: E3/03-lenses-mirrors
+  prerequisites: [thin-lens-equation]
+- id: lateral-magnification
+  term:
+    en: lateral magnification
+    vi: số phóng đại ảnh
+  home: E3/03-lenses-mirrors
+  prerequisites: [thin-lens-equation]
+- id: ray-transfer-matrix
+  term:
+    en: ray transfer matrix
+    vi: ma trận truyền tia
+  forms:
+    en: [ray transfer matrices]
+  home: E3/03-lenses-mirrors
+  prerequisites: [paraxial-approximation]
+- id: principal-planes
+  term:
+    en: principal planes
+    vi: mặt phẳng chính
+  home: E3/03-lenses-mirrors
+  prerequisites: [ray-transfer-matrix, focal-length]
+- id: spherical-aberration
+  term:
+    en: spherical aberration
+    vi: quang sai cầu
+  home: E3/03-lenses-mirrors
+  prerequisites: [paraxial-approximation]
+- id: chromatic-aberration
+  term:
+    en: chromatic aberration
+    vi: sắc sai
+  home: E3/03-lenses-mirrors
+  prerequisites: [focal-length]
+- id: accommodation
+  term:
+    en: accommodation
+    vi: sự điều tiết của mắt
+  home: E3/04-instruments
+  prerequisites: [focal-length]
+- id: near-point
+  term:
+    en: near point
+    vi: điểm cực cận
+  home: E3/04-instruments
+  prerequisites: [accommodation]
+- id: angular-magnification
+  term:
+    en: angular magnification
+    vi: số bội giác
+  home: E3/04-instruments
+  prerequisites: [near-point]
+- id: aperture-stop
+  term:
+    en: aperture stop
+  forms:
+    en: [aperture stops]
+  home: E3/04-instruments
+  prerequisites: [real-image]
+- id: exit-pupil
+  term:
+    en: exit pupil
+    vi: đồng tử ra
+  forms:
+    en: [exit pupils]
+  home: E3/04-instruments
+  prerequisites: [aperture-stop]
+- id: f-number
+  term:
+    en: f-number
+  forms:
+    en: [f-numbers]
+  home: E3/04-instruments
+  prerequisites: [focal-length, aperture-stop]
+- id: depth-of-field
+  term:
+    en: depth of field
+    vi: độ sâu trường ảnh
+  home: E3/04-instruments
+  prerequisites: [f-number]
+- id: field-of-view
+  term:
+    en: field of view
+    vi: thị trường
+  home: E3/04-instruments
+  prerequisites: [aperture-stop]
+- id: linear-polarization
+  term:
+    en: linear polarization
+    vi: phân cực thẳng
+  home: E3/05-polarization
+  prerequisites: [polarization-of-light]
+- id: circular-polarization
+  term:
+    en: circular polarization
+    vi: phân cực tròn
+  home: E3/05-polarization
+  prerequisites: [linear-polarization]
+- id: elliptical-polarization
+  term:
+    en: elliptical polarization
+    vi: phân cực elip
+  home: E3/05-polarization
+  prerequisites: [circular-polarization]
+- id: unpolarized-light
+  term:
+    en: unpolarized light
+    vi: ánh sáng không phân cực
+  home: E3/05-polarization
+  prerequisites: [polarization-of-light]
+- id: polarizer
+  term:
+    en: polarizer
+    vi: kính phân cực
+  forms:
+    en: [polarizers]
+  home: E3/05-polarization
+  prerequisites: [linear-polarization]
+- id: malus-law
+  term:
+    en: "Malus's law"
+    vi: định luật Malus
+  home: E3/05-polarization
+  prerequisites: [polarizer]
+- id: jones-vector
+  term:
+    en: Jones vector
+    vi: vectơ Jones
+  forms:
+    en: [Jones vectors]
+  home: E3/05-polarization
+  prerequisites: [elliptical-polarization]
+- id: jones-matrix
+  term:
+    en: Jones matrix
+    vi: ma trận Jones
+  forms:
+    en: [Jones matrices]
+  home: E3/05-polarization
+  prerequisites: [jones-vector]
+- id: birefringence
+  term:
+    en: birefringence
+    vi: lưỡng chiết
+  home: E3/05-polarization
+  prerequisites: [linear-polarization]
+- id: optic-axis
+  term:
+    en: optic axis
+    vi: quang trục của tinh thể
+  home: E3/05-polarization
+  prerequisites: [birefringence]
+- id: wave-plate
+  term:
+    en: wave plate
+  forms:
+    en: [wave plates]
+  home: E3/05-polarization
+  prerequisites: [birefringence, jones-matrix]
+- id: boundary-conditions-for-light
+  term:
+    en: boundary conditions for light
+  home: E3/06-fresnel
+  prerequisites: [plane-wave, refraction]
+- id: s-polarization
+  term:
+    en: s-polarization
+    vi: phân cực s
+  home: E3/06-fresnel
+  prerequisites: [boundary-conditions-for-light]
+- id: p-polarization
+  term:
+    en: p-polarization
+    vi: phân cực p
+  home: E3/06-fresnel
+  prerequisites: [boundary-conditions-for-light]
+- id: fresnel-equations
+  term:
+    en: Fresnel equations
+    vi: công thức Fresnel
+  home: E3/06-fresnel
+  prerequisites: [s-polarization, p-polarization]
+- id: reflectance
+  term:
+    en: reflectance
+    vi: độ phản xạ
+  home: E3/06-fresnel
+  prerequisites: [fresnel-equations]
+- id: transmittance
+  term:
+    en: transmittance
+    vi: độ truyền qua
+  home: E3/06-fresnel
+  prerequisites: [fresnel-equations]
+- id: brewster-angle
+  term:
+    en: Brewster angle
+    vi: góc Brewster
+  home: E3/06-fresnel
+  prerequisites: [fresnel-equations]
+- id: evanescent-wave
+  term:
+    en: evanescent wave
+  forms:
+    en: [evanescent waves]
+  home: E3/06-fresnel
+  prerequisites: [total-internal-reflection, fresnel-equations]
+- id: frustrated-total-internal-reflection
+  term:
+    en: frustrated total internal reflection
+  home: E3/06-fresnel
+  prerequisites: [evanescent-wave]
+- id: two-beam-interference
+  term:
+    en: two-beam interference
+    vi: giao thoa hai chùm
+  home: E3/07-interference
+  prerequisites: [interference]
+- id: fringe-visibility
+  term:
+    en: fringe visibility
+    vi: độ rõ của vân
+  home: E3/07-interference
+  prerequisites: [two-beam-interference]
+- id: wavefront-division
+  term:
+    en: wavefront division
+    vi: chia mặt sóng
+  home: E3/07-interference
+  prerequisites: [two-beam-interference]
+- id: amplitude-division
+  term:
+    en: amplitude division
+    vi: chia biên độ
+  home: E3/07-interference
+  prerequisites: [two-beam-interference]
+- id: thin-film-interference
+  term:
+    en: thin-film interference
+    vi: giao thoa trên bản mỏng
+  home: E3/07-interference
+  prerequisites: [amplitude-division]
+- id: newtons-rings
+  term:
+    en: "Newton's rings"
+    vi: vân tròn Newton
+  home: E3/07-interference
+  prerequisites: [thin-film-interference]
+- id: anti-reflection-coating
+  term:
+    en: anti-reflection coating
+    vi: lớp chống phản xạ
+  forms:
+    en: [anti-reflection coatings]
+  home: E3/07-interference
+  prerequisites: [thin-film-interference, reflectance]
+- id: michelson-interferometer
+  term:
+    en: Michelson interferometer
+    vi: giao thoa kế Michelson
+  forms:
+    en: [Michelson interferometers]
+  home: E3/07-interference
+  prerequisites: [amplitude-division]
+- id: wave-train
+  term:
+    en: wave train
+    vi: đoàn sóng
+  forms:
+    en: [wave trains]
+  home: E3/08-coherence
+  prerequisites: [harmonic-wave]
+- id: coherence-time
+  term:
+    en: coherence time
+    vi: thời gian kết hợp
+  home: E3/08-coherence
+  prerequisites: [wave-train, coherence]
+- id: coherence-length
+  term:
+    en: coherence length
+    vi: độ dài kết hợp
+  home: E3/08-coherence
+  prerequisites: [coherence-time]
+- id: temporal-coherence
+  term:
+    en: temporal coherence
+    vi: tính kết hợp theo thời gian
+  home: E3/08-coherence
+  prerequisites: [coherence-time]
+- id: degree-of-coherence
+  term:
+    en: degree of coherence
+    vi: độ kết hợp
+  home: E3/08-coherence
+  prerequisites: [temporal-coherence, fringe-visibility]
+- id: fourier-transform-spectroscopy
+  term:
+    en: Fourier transform spectroscopy
+    vi: phổ học biến đổi Fourier
+  home: E3/08-coherence
+  prerequisites: [michelson-interferometer, fourier-transform]
+- id: spatial-coherence
+  term:
+    en: spatial coherence
+    vi: tính kết hợp theo không gian
+  home: E3/08-coherence
+  prerequisites: [coherence]
+- id: coherence-width
+  term:
+    en: coherence width
+  home: E3/08-coherence
+  prerequisites: [spatial-coherence]
+- id: speckle
+  term:
+    en: speckle
+    vi: đốm sáng
+  home: E3/08-coherence
+  prerequisites: [spatial-coherence]
+- id: airy-transmission-function
+  term:
+    en: Airy transmission function
+  home: E3/09-fabry-perot
+  prerequisites: [thin-film-interference]
+- id: coefficient-of-finesse
+  term:
+    en: coefficient of finesse
+  home: E3/09-fabry-perot
+  prerequisites: [airy-transmission-function]
+- id: fabry-perot-interferometer
+  term:
+    en: Fabry-Pérot interferometer
+    vi: giao thoa kế Fabry-Pérot
+  forms:
+    en: [Fabry-Pérot interferometers]
+  home: E3/09-fabry-perot
+  prerequisites: [airy-transmission-function]
+- id: free-spectral-range
+  term:
+    en: free spectral range
+  home: E3/09-fabry-perot
+  prerequisites: [fabry-perot-interferometer]
+- id: finesse
+  term:
+    en: finesse
+  home: E3/09-fabry-perot
+  prerequisites: [coefficient-of-finesse, free-spectral-range]
+- id: dielectric-mirror
+  term:
+    en: dielectric mirror
+    vi: gương điện môi
+  forms:
+    en: [dielectric mirrors]
+  home: E3/09-fabry-perot
+  prerequisites: [thin-film-interference]
+- id: interference-filter
+  term:
+    en: interference filter
+    vi: kính lọc giao thoa
+  forms:
+    en: [interference filters]
+  home: E3/09-fabry-perot
+  prerequisites: [fabry-perot-interferometer]
+- id: optical-cavity
+  term:
+    en: optical cavity
+    vi: hốc cộng hưởng quang học
+  forms:
+    en: [optical cavities]
+  home: E3/09-fabry-perot
+  prerequisites: [fabry-perot-interferometer]
+- id: longitudinal-mode
+  term:
+    en: longitudinal mode
+  forms:
+    en: [longitudinal modes]
+  home: E3/09-fabry-perot
+  prerequisites: [optical-cavity, standing-wave]
+- id: huygens-fresnel-principle
+  term:
+    en: Huygens-Fresnel principle
+    vi: nguyên lý Huygens-Fresnel
+  home: E3/10-diffraction
+  prerequisites: [huygens-principle, interference]
+- id: fresnel-number
+  term:
+    en: Fresnel number
+    vi: số Fresnel
+  forms:
+    en: [Fresnel numbers]
+  home: E3/10-diffraction
+  prerequisites: [huygens-fresnel-principle]
+- id: fraunhofer-diffraction
+  term:
+    en: Fraunhofer diffraction
+    vi: nhiễu xạ Fraunhofer
+  home: E3/10-diffraction
+  prerequisites: [fresnel-number]
+- id: single-slit-pattern
+  term:
+    en: single-slit pattern
+    vi: ảnh nhiễu xạ qua một khe
+  forms:
+    en: [single-slit patterns]
+  home: E3/10-diffraction
+  prerequisites: [fraunhofer-diffraction]
+- id: airy-pattern
+  term:
+    en: Airy pattern
+    vi: ảnh nhiễu xạ Airy
+  forms:
+    en: [Airy patterns]
+  home: E3/10-diffraction
+  prerequisites: [fraunhofer-diffraction]
+- id: babinet-principle
+  term:
+    en: "Babinet's principle"
+    vi: nguyên lý Babinet
+  home: E3/10-diffraction
+  prerequisites: [fraunhofer-diffraction]
+- id: fresnel-diffraction
+  term:
+    en: Fresnel diffraction
+    vi: nhiễu xạ Fresnel
+  home: E3/10-diffraction
+  prerequisites: [fresnel-number]
+- id: fresnel-zone
+  term:
+    en: Fresnel zone
+    vi: đới Fresnel
+  forms:
+    en: [Fresnel zones]
+  home: E3/10-diffraction
+  prerequisites: [fresnel-diffraction]
+- id: zone-plate
+  term:
+    en: zone plate
+    vi: bản đới Fresnel
+  forms:
+    en: [zone plates]
+  home: E3/10-diffraction
+  prerequisites: [fresnel-zone]
+- id: spatial-frequency
+  term:
+    en: spatial frequency
+    vi: tần số không gian
+  forms:
+    en: [spatial frequencies]
+  home: E3/11-fourier-optics
+  prerequisites: [wave-number, fourier-transform]
+- id: fourier-transform-by-a-lens
+  term:
+    en: Fourier transform by a lens
+  home: E3/11-fourier-optics
+  prerequisites: [fraunhofer-diffraction, focal-length]
+- id: fourier-plane
+  term:
+    en: Fourier plane
+    vi: mặt phẳng Fourier
+  home: E3/11-fourier-optics
+  prerequisites: [fourier-transform-by-a-lens]
+- id: four-f-system
+  term:
+    en: 4f system
+    vi: hệ 4f
+  forms:
+    en: [4f systems]
+  home: E3/11-fourier-optics
+  prerequisites: [fourier-plane]
+- id: spatial-filtering
+  term:
+    en: spatial filtering
+    vi: lọc không gian
+  home: E3/11-fourier-optics
+  prerequisites: [four-f-system, spatial-frequency]
+- id: abbe-imaging-theory
+  term:
+    en: Abbe theory of imaging
+    vi: lý thuyết tạo ảnh Abbe
+  home: E3/11-fourier-optics
+  prerequisites: [spatial-frequency, fourier-plane]
+- id: optical-transfer-function
+  term:
+    en: optical transfer function
+    vi: hàm truyền quang học
+  forms:
+    en: [optical transfer functions]
+  home: E3/11-fourier-optics
+  prerequisites: [spatial-frequency, transfer-function]
+- id: diffraction-grating
+  term:
+    en: diffraction grating
+    vi: cách tử nhiễu xạ
+  forms:
+    en: [diffraction gratings]
+  home: E3/12-gratings
+  prerequisites: [interference, diffraction]
+- id: grating-equation
+  term:
+    en: grating equation
+    vi: phương trình cách tử
+  home: E3/12-gratings
+  prerequisites: [diffraction-grating]
+- id: diffraction-order
+  term:
+    en: diffraction order
+    vi: bậc nhiễu xạ
+  forms:
+    en: [diffraction orders]
+  home: E3/12-gratings
+  prerequisites: [grating-equation]
+- id: angular-dispersion
+  term:
+    en: angular dispersion
+    vi: độ tán sắc góc
+  home: E3/12-gratings
+  prerequisites: [grating-equation]
+- id: chromatic-resolving-power
+  term:
+    en: chromatic resolving power
+    vi: năng suất phân giải của cách tử
+  home: E3/12-gratings
+  prerequisites: [diffraction-grating]
+- id: blazed-grating
+  term:
+    en: blazed grating
+  forms:
+    en: [blazed gratings]
+  home: E3/12-gratings
+  prerequisites: [diffraction-grating]
+- id: spectrometer-calibration
+  term:
+    en: spectrometer calibration
+    vi: hiệu chuẩn máy quang phổ
+  home: E3/12-gratings
+  prerequisites: [grating-equation]
+- id: lorentz-oscillator-model
+  term:
+    en: Lorentz oscillator model
+    vi: mẫu dao động tử Lorentz
+  home: E3/13-light-in-matter
+  prerequisites: [driven-oscillator]
+- id: complex-refractive-index
+  term:
+    en: complex refractive index
+    vi: chiết suất phức
+  home: E3/13-light-in-matter
+  prerequisites: [lorentz-oscillator-model]
+- id: normal-dispersion
+  term:
+    en: normal dispersion
+    vi: tán sắc thường
+  home: E3/13-light-in-matter
+  prerequisites: [lorentz-oscillator-model, dispersion]
+- id: anomalous-dispersion
+  term:
+    en: anomalous dispersion
+    vi: tán sắc dị thường
+  home: E3/13-light-in-matter
+  prerequisites: [lorentz-oscillator-model, dispersion]
+- id: sellmeier-equation
+  term:
+    en: Sellmeier equation
+    vi: công thức Sellmeier
+  home: E3/13-light-in-matter
+  prerequisites: [normal-dispersion]
+- id: abbe-number
+  term:
+    en: Abbe number
+    vi: số Abbe
+  forms:
+    en: [Abbe numbers]
+  home: E3/13-light-in-matter
+  prerequisites: [normal-dispersion]
+- id: beer-lambert-law
+  term:
+    en: Beer-Lambert law
+    vi: định luật Beer-Lambert
+  home: E3/13-light-in-matter
+  prerequisites: [complex-refractive-index]
+- id: group-index
+  term:
+    en: group index
+    vi: chiết suất nhóm
+  home: E3/13-light-in-matter
+  prerequisites: [group-velocity]
+- id: plasma-frequency
+  term:
+    en: plasma frequency
+    vi: tần số plasma
+  home: E3/13-light-in-matter
+  prerequisites: [lorentz-oscillator-model]
