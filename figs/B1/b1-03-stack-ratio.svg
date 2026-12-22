@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.46pt" height="164.41pt" viewBox="0 0 296.46 164.41">
-<!-- figure b1-03-stack-ratio from figs/B1/b1-03-stack-ratio.py, function stack_ratio; no label -->
-<metadata id="m3-figure">{"name": "b1-03-stack-ratio", "source": "figs/B1/b1-03-stack-ratio.py", "function": "stack_ratio", "labels": [], "sha256": "5e9bbc2583f53a50ab37fe8d0f95056d9b9b82053a1b5fd5db3d9b228978edd0", "alt": "A graph of H over h, from 0 to 9, against the mass ratio r, from 0 to 1. Three curves fall from left to right. The top one starts at 9 and ends at 1. The middle one starts near 6.8, and the lowest starts near 5.0; both end below 1. A legend at the upper right names them, each in the colour of its curve, from top to bottom: e = 1, e = 0.9 and e = 0.8."}</metadata>
+<!-- figure b1-03-stack-ratio from figs/B1/b1-03-stack-ratio.py, function stack_ratio; fig:bnc-stack-ratio -->
+<metadata id="m3-figure">{"name": "b1-03-stack-ratio", "source": "figs/B1/b1-03-stack-ratio.py", "function": "stack_ratio", "labels": ["fig:bnc-stack-ratio"], "sha256": "5e9bbc2583f53a50ab37fe8d0f95056d9b9b82053a1b5fd5db3d9b228978edd0", "alt": "A graph of H over h, from 0 to 9, against the mass ratio r, from 0 to 1. Three curves fall from left to right. The top one starts at 9 and ends at 1. The middle one starts near 6.8, and the lowest starts near 5.0; both end below 1. A legend at the upper right names them, each in the colour of its curve, from top to bottom: e = 1, e = 0.9 and e = 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

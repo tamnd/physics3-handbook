@@ -1,5 +1,5 @@
 """B1, Chapter 3, fig:bnc-percussion, Section 4 (bats and rackets). The impulse at the hand J_P/J against the point of
-the hit q/L for a uniform rod held at one end, from eq:bnc-hand-impulse with I_P = m L^2/3 and h = L/2:
+the hit q/L for a uniform rod held at one end, from eq:bnc-hand-impulse with I_P = m L^2/3 and d = L/2:
 J_P/J = 3q/(2L) - 1. It is zero at the centre of percussion q = 2L/3. The dots are the hits of ex:bnc-rod-percussion,
 at the middle (-0.25) and at the far end (+0.5)."""
 

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-03-exr-best-point.py in Vietnamese.
+'$v_\mathrm{out}\;(\mathrm{m/s})$': '$v_\mathrm{out}\;(\mathrm{m/s})$'
+'$\text{centre of mass}$': '$\text{khối tâm}$'
+'$\text{fastest}$': '$\text{nhanh nhất}$'
+? 'A graph of v out in metres per second, from minus 10 to 50, against z in metres, from 0 to 0.84. A curve starts near minus 4 at 0, rises to a broad top near 44 at about 0.58 and falls to about 34 at the right end. Three dots on the curve have dotted lines down to the z axis: one at 0.42, near 39, labelled centre of mass; one at 0.56, with the label 2L/3 on its dotted line; and one a little to the right of it at the top of the curve, labelled fastest.'
+: 'Một đồ thị của v out tính bằng mét trên giây, từ trừ 10 tới 50, theo z tính bằng mét, từ 0 tới 0,84. Một đường cong bắt đầu gần trừ 4 ở 0, đi lên tới một đỉnh rộng gần 44 ở khoảng 0,58 và đi xuống tới khoảng 34 ở đầu phải. Ba chấm trên đường cong có các đường chấm chấm đi xuống trục z: một chấm ở 0,42, gần 39, ghi khối tâm; một chấm ở 0,56, với nhãn 2L/3 trên đường chấm chấm của nó; và một chấm hơi về bên phải của nó ở đỉnh của đường cong, ghi nhanh nhất.'

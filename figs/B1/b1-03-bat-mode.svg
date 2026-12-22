@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.96pt" height="85.19pt" viewBox="0 0 334.96 85.19">
-<!-- figure b1-03-bat-mode from figs/B1/b1-03-bat-mode.py, function bat_mode; no label -->
-<metadata id="m3-figure">{"name": "b1-03-bat-mode", "source": "figs/B1/b1-03-bat-mode.py", "function": "bat_mode", "labels": [], "sha256": "62383e218c8ca4816d514f5ced8a3f4acc2a95f104dd73268f758fe8523a63a6", "alt": "A straight dashed bar, the bar at rest, and over it a solid curve, the bent bar: its two ends are moved up and its middle down. The curve crosses the dashed bar at two dots, the nodes, each marked 0.224 L from its end with a dimension arrow below the bar. A dimension arrow above the bar marks its length L."}</metadata>
+<!-- figure b1-03-bat-mode from figs/B1/b1-03-bat-mode.py, function bat_mode; fig:bnc-bat-mode -->
+<metadata id="m3-figure">{"name": "b1-03-bat-mode", "source": "figs/B1/b1-03-bat-mode.py", "function": "bat_mode", "labels": ["fig:bnc-bat-mode"], "sha256": "62383e218c8ca4816d514f5ced8a3f4acc2a95f104dd73268f758fe8523a63a6", "alt": "A straight dashed bar, the bar at rest, and over it a solid curve, the bent bar: its two ends are moved up and its middle down. The curve crosses the dashed bar at two dots, the nodes, each marked 0.224 L from its end with a dimension arrow below the bar. A dimension arrow above the bar marks its length L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
