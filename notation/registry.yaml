@@ -94,6 +94,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the number of teeth of Fizeau''s wheel'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the number of molecules
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -652,6 +655,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the volume that a source puts out per unit time and per unit depth'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the mass of a molecule
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -707,6 +713,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the number of atoms per unit volume
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the amount of substance
       # E3 chapter 1, part 2
       - scope: E3
         meaning: 'the refractive index'
@@ -1036,6 +1045,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the side of a cubic box
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
@@ -1088,6 +1100,9 @@ symbols:
         meaning: the power that each square metre of a black body sends out
       - scope: B1/03-bounces-and-collisions
         meaning: the mass of the large ball
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the molar mass
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1286,6 +1301,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the sum of the Boltzmann weights of the levels of an oscillator'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the compressibility factor of a gas
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -1876,6 +1894,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the frontal area of a body'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: an area
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the area that a beam falls on'
@@ -2275,6 +2296,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of a function
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the speed of a molecule
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the speed of light in a material'
@@ -2362,6 +2386,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the height of an object; the Planck constant'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the height of a column of mercury or water
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -2959,6 +2986,9 @@ symbols:
     local:
       - scope: B1/03-bounces-and-collisions
         meaning: the speed along the floor before the bounce
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the component of the velocity of a molecule along $x$
   - latex: '\mathbf{v}_\text{BG}'
     macro: '\mathbf{v}_\text{BG}'
     meaning: velocity of B relative to G; the letters name the body and the observer
@@ -3044,6 +3074,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the molar gas constant
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -3465,6 +3498,10 @@ symbols:
   - latex: 'x_i'
     meaning: 'the estimate of the input quantity $X_i$'
     volume: F2
+    local:
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the mole fraction of gas $i$ of a mixture
   - latex: '\delta_\mathrm{c}'
     macro: '\delta_\mathrm{c}'
     meaning: 'the class correction of a tape'
@@ -3499,6 +3536,13 @@ symbols:
   - latex: 'p_i'
     meaning: 'the power of the input $X_i$ in a product of powers'
     volume: F2
+    local:
+      - scope: T1
+        meaning: the partial pressure of gas $i$ of a mixture
+  - latex: 'V_\mathrm{d}'
+    macro: 'V_\mathrm{d}'
+    meaning: the hidden volume of the bottle and the tube of a syringe
+    volume: T1
   - latex: 'h_\mathrm{e}'
     macro: 'h_\mathrm{e}'
     meaning: 'the height of the phone at the eye above the ground'
@@ -3712,6 +3756,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the second coefficient of the curve of a platinum sensor
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the second virial coefficient of a gas
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -3847,6 +3894,9 @@ symbols:
     meaning: the voltage across a series resistor
     volume: Q1
     local:
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the reading of the scale of a syringe
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the stroke volume of the heart
@@ -4360,6 +4410,12 @@ symbols:
   - latex: 'k_\mathrm{B}'
     macro: 'k_\mathrm{B}'
     meaning: the Boltzmann constant
+    volume: T1
+  # T1 Thermal Physics, chapter 2
+  - latex: '\overline{v^2}'
+    macro: '\overline{v^2}'
+    meaning: the mean of the square of the speed of the molecules
+    concept: kinetic-theory-of-gases
     volume: T1
   # A1 chapter 6, section 06 (part D)
   - latex: '\Delta n'

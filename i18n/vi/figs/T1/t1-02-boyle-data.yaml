@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-02-boyle-data.py in Vietnamese.
+'$p\;(\mathrm{in\ Hg})$': '$p\;(\text{insơ Hg})$'
+'(a)~against the length': '(a)~theo chiều dài'
+'(b)~against one over the length': '(b)~theo nghịch đảo của chiều dài'
+'Two graphs of Boyle''s 25 readings of 1662. (a) The pressure of the trapped air in inches of mercury, from 29 to 118, against the length of the air in quarter inches, from 12 to 48: the points fall along a hyperbola. (b) The same pressures against one over the length: the points lie close to a straight line through the origin.': 'Hai đồ thị của 25 số đọc của Boyle năm 1662. (a) Áp suất của không khí bị nhốt tính bằng insơ thủy ngân, từ 29 đến 118, theo chiều dài của cột không khí tính bằng phần tư insơ, từ 12 đến 48: các điểm nằm dọc một hipebol. (b) Cũng các áp suất đó theo nghịch đảo của chiều dài: các điểm nằm sát một đường thẳng đi qua gốc tọa độ.'
