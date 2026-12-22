@@ -8,7 +8,7 @@ eq:ctr-opening-response, n - i kappa = sqrt(1 + chi), with omega_p = 0.6 omega_0
 0 <= omega/omega_0 <= 2: n rises from 1.166 at omega = 0 to its peak 1.799 at 0.964 omega_0 and falls to 0.420 at
 1.136 omega_0; kappa has its peak 1.278 near omega_0 (asserted). (c) The plane of a complex omega/omega_0 with the
 two poles of chi, the zeros of omega_0^2 - omega^2 + 2 i gamma omega, at +-omega_d + i gamma with
-omega_d = sqrt(omega_0^2 - gamma^2) = 0.99875 omega_0 (dots, asserted); the imaginary axis is stretched 15 times.
+omega_d = sqrt(omega_0^2 - gamma^2) = 0.99875 omega_0 (dots, asserted); the imaginary axis is stretched 10 times.
 """
 
 import math
@@ -20,6 +20,7 @@ from phb.figlib import physics as ph
 
 WP, G = 0.6, 0.05
 WD = math.sqrt(1 - G * G)
+STRETCH = 10.0          # the imaginary axis of panel (c) is stretched 10 times
 
 
 def index(w):
@@ -103,9 +104,9 @@ def opening(a, b, c):
     f.curve((W, -N.imag), color="accent", width=style.CURVE)
     b.caption = "index and extinction"
 
-    g = ph.Frame(c, (-1.5, 1.5), (-0.1, 0.1), box=(0, 0, 2.0, 1.9))
-    g.axes("\\mathrm{Re}\\,\\omega/\\omega_0", "\\mathrm{Im}\\,\\omega/\\omega_0", xticks=[-1, 1],
-           yticks=[-0.05, 0, 0.05], grid=False, xat=0.0)
+    c.view(-1.7, 2.3, -0.8, 1.15)
+    c.axes(-1.5, 1.5, -0.6, 0.8, xlabel="\\mathrm{Re}\\,\\omega/\\omega_0", ylabel="\\mathrm{Im}\\,\\omega/\\omega_0",
+           xticks=[-1, 1], yticks=[STRETCH * G], yticklabels=["0.05"], over=0.15)
     for p in (WD, -WD):
-        g.point(p, G, r=2.0)
+        c.point((p, STRETCH * G), r=2.0)
     c.caption = "the poles"
