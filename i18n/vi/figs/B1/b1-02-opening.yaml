@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-02-opening.py in Vietnamese.
+'still': 'đứng yên'
+'dip': 'nhún'
+'push': 'đẩy'
+'flight': 'bay'
+'landing': 'tiếp đất'
+? 'A graph of the force of the floor on the feet, divided by the weight, from 0 to 4, against the time in seconds, from 0 to 2.2. The force stays at 1 while the person stands still, falls to about 0.3 in the dip, rises to about 2.6 in the push and falls to zero at take-off near 1.1 seconds. It stays at zero during the flight of about 0.57 seconds, then jumps to a peak near 4 at the landing and settles back to 1. Above the graph, five stick figures show the phases: standing still, crouched at the bottom of the dip, stretched on the toes at take-off, in the air, and landing with bent knees.'
+: 'Một đồ thị của lực của sàn lên bàn chân, chia cho trọng lượng, từ 0 tới 4, theo thời gian tính bằng giây, từ 0 tới 2,2. Lực giữ ở 1 khi người đứng yên, giảm xuống khoảng 0,3 trong pha nhún, tăng lên khoảng 2,6 trong pha đẩy và giảm về không lúc rời đất, gần 1,1 giây. Lực giữ ở không trong pha bay dài khoảng 0,57 giây, rồi vọt lên một đỉnh gần 4 lúc tiếp đất và trở về 1. Phía trên đồ thị, năm hình người que cho thấy các pha: đứng yên, khuỵu gối ở đáy của pha nhún, duỗi thẳng trên mũi chân lúc rời đất, ở trên không, và tiếp đất với đầu gối gập.'

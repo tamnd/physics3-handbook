@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-05-landing-velocity.py in Vietnamese.
+'$v_x = 1.5\,\mathrm{m/s}$': '$v_x = 1{,}5\,\mathrm{m/s}$'
+'$v_y = -3.96\,\mathrm{m/s}$': '$v_y = -3{,}96\,\mathrm{m/s}$'
+'$v = 4.24\,\mathrm{m/s}$': '$v = 4{,}24\,\mathrm{m/s}$'
+'The end of the path of a ball as a dashed curve that comes down steeply from the upper left to a ball. From the ball an open arrow points right, marked v_x = 1.5 m/s. From its tip a longer open arrow points straight down, marked v_y = -3.96 m/s, with a right angle mark at the corner. A third open arrow goes from the ball to the tip of the downward arrow, steeply down and to the right, along the path, marked v = 4.24 m/s.': 'Phần cuối đường đi của một quả bóng là một đường cong nét đứt đi xuống dốc từ phía trên bên trái đến quả bóng. Từ quả bóng, một mũi tên rỗng hướng sang phải, ghi v_x = 1,5 m/s. Từ đầu mũi tên đó, một mũi tên rỗng dài hơn hướng thẳng xuống, ghi v_y = -3,96 m/s, với một dấu góc vuông ở góc. Một mũi tên rỗng thứ ba đi từ quả bóng đến đầu của mũi tên hướng xuống, dốc xuống về bên phải, dọc theo đường đi, ghi v = 4,24 m/s.'
