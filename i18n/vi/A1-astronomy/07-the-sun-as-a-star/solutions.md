@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/07-the-sun-as-a-star/solutions.md
-source_hash: 6c7d4992
+source_hash: 0523fb81
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -211,7 +211,7 @@ Tích phân bằng $\frac{1}{15} - \frac{1}{18} - \frac{1}{24} + \frac{1}{28} = 
 :::
 
 ::: answer exr:str-homestake
-(a) $2.17 \times 10^{30}$. (b) Khoảng 0,48 nguyên tử mỗi ngày. (c) Agon phân rã; sau vài chu kì bán rã, số nguyên tử phân rã bằng số nguyên tử được tạo ra.
+(a) $2.16 \times 10^{30}$. (b) Khoảng 0,48 nguyên tử mỗi ngày. (c) Agon phân rã; sau vài chu kì bán rã, số nguyên tử phân rã bằng số nguyên tử được tạo ra.
 :::
 
 ::: hint exr:str-homestake
@@ -219,7 +219,7 @@ Trước hết hãy tìm số mol $\mathrm{C_2Cl_4}$; mỗi phân tử có bốn
 :::
 
 ::: solution exr:str-homestake
-(a) $\qty{615e6}{g} / \qty{165.8}{g/mol} = \qty{3.71e6}{mol}$ phân tử, mỗi phân tử có bốn nguyên tử clo, nên có $\qty{1.48e7}{mol}$ clo. Trong đó $0.242 \times 1.48 \times 10^7 \times 6.022 \times 10^{23} = 2.17 \times 10^{30}$ nguyên tử là clo-37. (b) $2.56 \times 10^{-36} \times 2.17 \times 10^{30} = 5.5 \times 10^{-6}$ mỗi giây, tức 0,48 mỗi ngày. (c) Agon phân rã ngay trong lúc tích tụ. Sau vài chu kì bán rã, số nguyên tử trong bể dừng ở mức mà mỗi ngày số phân rã bằng số được tạo ra, khoảng $0.48 \times 35/\ln 2 = 24$ nguyên tử, và chờ lâu hơn cũng không thêm được gì. Davis gom agon khỏi bể khoảng hai tháng một lần.
+(a) $\qty{615e6}{g} / \qty{165.8}{g/mol} = \qty{3.71e6}{mol}$ phân tử, mỗi phân tử có bốn nguyên tử clo, nên có $\qty{1.484e7}{mol}$ clo. Trong đó $0.242 \times 1.484 \times 10^7 \times 6.022 \times 10^{23} = 2.16 \times 10^{30}$ nguyên tử là clo-37. (b) $2.56 \times 10^{-36} \times 2.16 \times 10^{30} = 5.53 \times 10^{-6}$ mỗi giây, tức 0,48 mỗi ngày. (c) Agon phân rã ngay trong lúc tích tụ. Sau vài chu kì bán rã, số nguyên tử trong bể dừng ở mức mà mỗi ngày số phân rã bằng số được tạo ra, khoảng $0.48 \times 35/\ln 2 = 24$ nguyên tử, và chờ lâu hơn cũng không thêm được gì. Davis gom agon khỏi bể khoảng hai tháng một lần.
 :::
 
 ::: answer exr:str-sno
