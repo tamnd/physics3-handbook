@@ -51,7 +51,7 @@ title: Solutions
 :::
 
 ::: solution exr:bnc-energy-kept
-(a) Each bounce keeps the fraction $e^2$ of the kinetic energy: $0.94^2 = 0.884$ for the ping-pong ball, $0.745^2 = 0.555$ for the tennis ball, $0.767^2 = 0.588$ for the basketball and $0.35^2 = 0.123$ for the squash ball. (b) The height after $n$ bounces is $h_n = e^{2n}h_0$. It falls below $0.01\,h_0$ when $n > \ln 0.01/(2\ln e)$. This is $37.2$ for the ping-pong ball, $7.82$ for the tennis ball, $8.68$ for the basketball and $2.19$ for the squash ball, so the first bounce below $1$ percent is the bounce $38$, $8$, $9$ and $3$. (c) The heights fall by a constant factor at each bounce. On a logarithmic axis each ball then gives points on a straight line, with the slope $2\log_{10} e$ per bounce, and the four balls fit on one figure although their heights differ by many powers of ten.
+(a) Each bounce keeps the fraction $e^2$ of the kinetic energy: $0.94^2 = 0.884$ for the ping-pong ball, $0.745^2 = 0.555$ for the tennis ball, $0.767^2 = 0.588$ for the basketball and $0.35^2 = 0.123$ for the squash ball. (b) The height after $n$ bounces is $h_n = e^{2n}h_0$. It falls below $0.01\,h_0$ when $n > \ln 0.01/(2\ln e)$. This is $37.2$ for the ping-pong ball, $7.82$ for the tennis ball, $8.68$ for the basketball and $2.19$ for the squash ball. So the first bounce below $1$ percent is the bounce $38$, $8$, $9$ and $3$. (c) The heights fall by a constant factor at each bounce. On a logarithmic axis each ball then gives points on a straight line, with the slope $2\log_{10} e$ per bounce. The four balls fit on one figure although their heights differ by many powers of ten.
 :::
 
 ::: answer exr:bnc-height-unc

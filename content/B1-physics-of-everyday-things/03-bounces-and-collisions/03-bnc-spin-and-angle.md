@@ -52,7 +52,7 @@ A real ball does not follow this model exactly. The bottom of a ball bends durin
 
 ## The superball
 
-A superball is a small ball of hard, elastic rubber. It grips the floor well and loses little energy. Garwin made a model of it [@garwin1969]. In his model the ball loses no energy, and at the end of the contact the bottom of the ball moves along the floor at the speed it had before, but in the opposite direction: $u' = -u$. The bent rubber at the contact stores the energy of the sliding and gives it back.
+A superball is a small ball of hard, elastic rubber. It grips the floor well and loses little energy. Garwin made a model of it [@garwin1969]. In his model the ball loses no energy. At the end of the contact the bottom of the ball moves along the floor at the speed it had before, but in the opposite direction: $u' = -u$. The bent rubber at the contact stores the energy of the sliding and gives it back.
 
 ::: derivation der:bnc-superball (The bounce of a superball with no spin)
 The angular momentum about the contact point gives $v_x + \frac25 a = v_x' + \frac25 a'$, as before. Garwin's rule gives $v_x' - a' = -(v_x - a)$. For a ball with no spin, $a = 0$:

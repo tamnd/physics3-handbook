@@ -19,7 +19,7 @@ After this chapter you can:
 - measure the coefficient of restitution of a ball from the heights and from the times between bounces, and find the uncertainty of each;
 - model a bounce as a mass on a spring with a damper, and find the contact time and the energy lost from the model;
 - explain where the lost energy of a bounce goes, and why the bounce of a squash ball depends on its temperature;
-- explain the bounce of a ball that hits the ground at an angle, with spin or with no spin, and why a ball that starts to roll leaves at 5/7 of its speed along the ground;
+- explain the bounce of a ball that hits the ground at an angle, with or without spin, and why a rolling ball leaves at 5/7 of its speed along the ground;
 - find the centre of percussion of a bat or a rod, and explain the sweet spot;
 - find the speed of a small ball that bounces from a large one, and state the limits of the elastic model.
 

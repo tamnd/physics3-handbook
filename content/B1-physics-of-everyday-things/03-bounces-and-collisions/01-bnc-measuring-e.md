@@ -2,7 +2,7 @@
 title: Measuring the bounce
 ---
 
-Every ball game fixes how well its ball may bounce. The rules do not use the word restitution. They give a drop test: drop the ball from a fixed height onto a fixed surface, and the bounce must reach a height inside a band. In this section we turn these tests into values of the coefficient of restitution $e$ of M1, we find the uncertainty of $e$ from a measured height, and we see that the air changes the result for a light ball.
+Every ball game fixes how well its ball may bounce. The rules do not use the word restitution. They give a drop test: drop the ball from a fixed height onto a fixed surface, and the bounce must reach a height inside a band. In this section we turn these tests into values of the coefficient of restitution $e$ of M1. We find the uncertainty of $e$ from a measured height, and we see that the air changes the result for a light ball.
 
 ## The drop tests of four sports
 
@@ -33,7 +33,6 @@ Third, the squash rule has two temperatures, and the warm ball must bounce about
 ## The uncertainty of e from two heights
 
 In a drop test you read two heights, $h_0$ and $h_1$, and each has an uncertainty. The drop height is set with a ruler and is known well. The top of the bounce lasts only a moment, and a video frame or the eye finds it with a larger error. If the two readings have independent errors $\sigma_0$ and $\sigma_1$, the rule for a product of powers in M1 gives for $e = (h_1/h_0)^{1/2}$
-<!-- phb:allow U003 sigma_e is the uncertainty of the pure number e; sigma_0 and sigma_1 are lengths divided by lengths -->
 $$ \frac{\sigma_e}{e} = \frac12\,\sqrt{\left(\frac{\sigma_1}{h_1}\right)^2 + \left(\frac{\sigma_0}{h_0}\right)^2} . $$ {#eq:bnc-e-heights-unc}
 
 The factor $\frac12$ comes from the square root: a relative error of $2$ percent in the ratio of the heights gives $1$ percent in $e$. A tape measure that reads $1$ percent long makes both heights $1$ percent too large, and the error cancels in the ratio. Such a scale error is common to both readings, so it does not enter @eq:bnc-e-heights-unc. Only the errors of reading each height do, and these are independent.

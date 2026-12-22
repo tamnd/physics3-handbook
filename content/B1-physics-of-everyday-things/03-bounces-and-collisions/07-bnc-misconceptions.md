@@ -17,7 +17,7 @@ Everyone has dropped a ball and watched it bounce. Each box below names a common
 :::
 
 ::: misconception mis:bnc-centre-sweet (The sweet spot is the centre of the racket)
-"Hit the ball in the middle of the strings and it feels best." A racket has more than one special point. The centre of percussion, where the hand feels no jolt, and the node of the main vibration, where the hand feels no sting, are not at the centre of the strings, and the point of the fastest rebound is not either (@sec:bnc-bats-and-rackets). Players call the region round these points the sweet spot.
+"Hit the ball in the middle of the strings and it feels best." A racket has more than one special point. The centre of percussion, where the hand feels no jolt, and the node of the main vibration, where the hand feels no sting, are not at the centre of the strings. The point of the fastest rebound is not there either (@sec:bnc-bats-and-rackets). Players call the region round these points the sweet spot.
 :::
 
 ::: misconception mis:bnc-spin-kept (A spinning ball keeps its spin after a bounce)

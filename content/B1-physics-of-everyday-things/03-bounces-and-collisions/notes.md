@@ -33,7 +33,7 @@ title: Notes
 
 - **Ball tests.** The bodies that run each sport test balls with drop tests and squeeze tests before a ball may be used in play. Makers of balls tune the rubber and the pressure so that a ball passes at the temperature of play.
 - **Bats and rackets.** Makers of rackets and bats place mass in the frame or the barrel to move the centre of percussion and the nodes toward the region where players hit. Some rackets have dampers in the strings to take out the vibration.
-- **Contact and impact.** The spring and damper model and the Hertz law are used to model impacts in machines, in the packing of goods and in computer simulations of many grains, such as sand or pills in a mixer.
+- **Contact and impact.** Engineers use the spring and damper model and the Hertz law for impacts in machines and in the packing of goods. Computer simulations of many grains, such as sand or pills in a mixer, use them too.
 - **Floors of sport.** Sports floors and running tracks are tested by dropping a mass and a ball on them, and the rebound tells how much energy the floor gives back.
 
 ## Talk about it
@@ -47,4 +47,4 @@ Show a friend: drop a ping-pong ball held on top of a basketball from the height
 
 ## Where it goes
 
-The bounce of a ball is a short collision, and the same ideas come back in the rest of this volume. Chapter 5 uses the friction at the contact of a wheel on the road, where the wheel rolls without slipping as the ball of @sec:bnc-spin-and-angle does at the end of its slide. Chapter 9 hears the modes of strings and pipes; the bending mode of a bat in @sec:bnc-bats-and-rackets is a mode of the same kind. Chapter 12 asks why a helmet works: it makes the contact time of a crash longer and so the peak force smaller, the idea of @eq:mean-contact-force. Hysteresis comes back in E1, as the loop of a magnet. The stack of balls has a large cousin: in a model of a supernova, the core of a star collapses and bounces, and the outer layers leave fast, like the top ball of a stack [@sapia2023].
+The bounce of a ball is a short collision, and the same ideas come back in the rest of this volume. Chapter 5 uses the friction at the contact of a wheel on the road, where the wheel rolls without slipping as the ball of @sec:bnc-spin-and-angle does at the end of its slide. Chapter 9 hears the modes of strings and pipes; the bending mode of a bat in @sec:bnc-bats-and-rackets is a mode of the same kind. Chapter 12 asks why a helmet works: it makes the contact time of a crash longer and so the peak force smaller, the idea of @eq:mean-contact-force. Hysteresis comes back in E1, as the loop of a magnet. The stack of balls has a large cousin. In a model of a supernova, the core of a star collapses and bounces, and the outer layers leave fast, like the top ball of a stack [@sapia2023].

@@ -28,11 +28,10 @@ The squash ball lab. The ball rests in the fridge, in the room or in a closed ba
 *Analysis.* The first click is the first impact, at the speed $v_0 = \sqrt{2gh_0}$. The ball leaves it at $e_0 v_0$ and flies for $\tau_1 = 2e_0 v_0/g$. So the first interval and the drop height give $e$ of the first bounce:
 $$ e_0 = \frac{g\tau_1}{2\sqrt{2gh_0}} = \tau_1\sqrt{\frac{g}{8h_0}} . $$ {#eq:bnc-e-first-interval}
 The interval $\tau_1$ is the difference of two click times, each with an error $\sigma$, so its error is $\sqrt2\,\sigma$. The drop height enters as $h_0^{-1/2}$. The two errors are independent, and
-<!-- phb:allow U003 sigma_e0 is the uncertainty of the pure number e_0; sigma is a time and sigma_h0 a length, each divided by a quantity of its own kind -->
 $$ \frac{\sigma_{e_0}}{e_0} = \sqrt{\left(\frac{\sqrt2\,\sigma}{\tau_1}\right)^2 + \left(\frac{\sigma_{h_0}}{2h_0}\right)^2} . $$
 The later bounces give $e_n = \tau_{n+1}/\tau_n$ at the speed $v_n = g\tau_n/2$ by @eq:e-from-intervals, with the uncertainty of @eq:e-uncertainty. A cold squash ball gives only three or four clicks, because each flight is about $e^2 \approx 0.1$ times as high as the one before. Set the threshold of phyphox low enough to catch the quiet last clicks, but above the noise of the room.
 
-*Sample record.* The record below is simulated, not measured. It comes from a model of a ball whose $e$ at the first impact is $0.30$, $0.38$ and $0.54$ at the three temperatures and grows a little at lower speeds, with a random error of $\qty{1}{ms}$ in each click time. Use it to test your analysis before you take your own data. The click times, in seconds after the first click, are:
+*Sample record.* The record below is simulated, not measured. It comes from a model of a ball whose $e$ at the first impact is $0.30$, $0.38$ and $0.54$ at the three temperatures and grows a little at lower speeds. Each click time has a random error of $\qty{1}{ms}$. Use it to test your analysis before you take your own data. The click times, in seconds after the first click, are:
 
 | Ball | Click times (s) |
 | --- | --- |

@@ -2,7 +2,7 @@
 title: Stacked balls
 ---
 
-Hold a ping-pong ball on top of a basketball and drop the two together. The basketball bounces from the floor and at once hits the ping-pong ball, which still moves down. The small ball flies up far above the height of the drop. M1 has this experiment as an exercise for elastic collisions of points: in the limit of a top ball with almost no mass it leaves at three times its speed of arrival and rises to nine times the height of the drop (M1, Chapter 7). Here we add the losses of real balls and the drag of the air.
+Hold a ping-pong ball on top of a basketball and drop the two together. The basketball bounces from the floor and at once hits the ping-pong ball, which still moves down. The small ball flies up far above the height of the drop. M1 has this experiment as an exercise for elastic collisions of points (M1, Chapter 7). In the limit of a top ball with almost no mass, it leaves at three times its speed of arrival and rises to nine times the height of the drop. Here we add the losses of real balls and the drag of the air.
 
 ::: figure fig:bnc-stack {fig=b1-03-stack width=1}
 Two stacked balls in three frames. (a) The balls fall together and reach the floor at the speed $v$. (b) The large ball has bounced from the floor and moves up at $ev$; the small ball still moves down at $v$. (c) After their collision the small ball moves up fast and the large ball moves up slowly. A small gap between the balls is drawn to show the order of the collisions.
