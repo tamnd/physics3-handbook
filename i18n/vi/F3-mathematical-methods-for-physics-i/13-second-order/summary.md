@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/summary.md
-source_hash: "00000000"
+source_hash: "cf8ee027"
 translator: agent
 reviewed_by: ""
 ---

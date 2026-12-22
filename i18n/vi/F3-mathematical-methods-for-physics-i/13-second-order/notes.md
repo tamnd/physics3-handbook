@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/notes.md
-source_hash: "00000000"
+source_hash: "ac634ab1"
 translator: agent
 reviewed_by: ""
 ---

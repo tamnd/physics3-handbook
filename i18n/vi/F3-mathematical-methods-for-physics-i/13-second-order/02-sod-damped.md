@@ -1,7 +1,7 @@
 ---
 title: Dao động tử tắt dần
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/02-sod-damped.md
-source_hash: "00000000"
+source_hash: "28182a29"
 translator: agent
 reviewed_by: ""
 ---

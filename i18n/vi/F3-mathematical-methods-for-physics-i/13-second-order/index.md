@@ -1,7 +1,7 @@
 ---
 title: Phương trình tuyến tính cấp hai
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/index.md
-source_hash: "00000000"
+source_hash: "94612054"
 translator: agent
 reviewed_by: ""
 ---

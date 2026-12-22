@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-13-lab-fits.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'$0.8$': '$0{,}8$'
+'$1.6$': '$1{,}6$'
+'$2.4$': '$2{,}4$'
+'$3.2$': '$3{,}2$'
+'(a) Dots of the logarithm of 5 minus the voltage against the time from 0 to 2.5 seconds, falling in a straight row from about 1.6 to about minus 1, with a straight line through them. (b) Dots of the capacitor voltage of the RLC circuit against the time from 0 to 3.2 milliseconds. They rise from zero to nearly 9 volts, swing back to about 1 volt, and ring about 5 volts with a shrinking swing. A dashed line marks the final value near 5 volts and two solid curves above and below it close in on it and touch the extremes.': '(a) Các chấm của lôgarit của 5 trừ hiệu điện thế theo thời gian từ 0 đến 2,5 giây, đi xuống thành một hàng thẳng từ khoảng 1,6 tới khoảng âm 1, với một đường thẳng đi qua chúng. (b) Các chấm của hiệu điện thế trên tụ điện của mạch RLC theo thời gian từ 0 đến 3,2 mili giây. Chúng đi lên từ không tới gần 9 vôn, quay lại khoảng 1 vôn, rồi dao động quanh 5 vôn với biên độ nhỏ dần. Một đường nét đứt đánh dấu giá trị cuối gần 5 vôn, và hai đường cong liền ở trên và ở dưới nó khép dần vào nó và chạm các cực trị.'

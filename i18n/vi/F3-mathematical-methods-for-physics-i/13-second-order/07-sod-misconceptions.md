@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/07-sod-misconceptions.md
-source_hash: "00000000"
+source_hash: "f7cf9b8f"
 translator: agent
 reviewed_by: ""
 ---

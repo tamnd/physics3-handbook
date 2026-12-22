@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí chồng chất
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/05-sod-superposition.md
-source_hash: "00000000"
+source_hash: "fdf4399d"
 translator: agent
 reviewed_by: ""
 ---

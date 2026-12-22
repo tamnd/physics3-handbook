@@ -1,7 +1,7 @@
 ---
 title: Hệ số hằng
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/01-sod-constant-coefficients.md
-source_hash: "00000000"
+source_hash: "866a1d45"
 translator: agent
 reviewed_by: ""
 ---

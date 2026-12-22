@@ -1,7 +1,7 @@
 ---
 title: Đường cong cộng hưởng
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/04-sod-resonance.md
-source_hash: "00000000"
+source_hash: "63e159fd"
 translator: agent
 reviewed_by: ""
 ---
