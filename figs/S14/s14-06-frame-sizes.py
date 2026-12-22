@@ -1,6 +1,6 @@
-"""S14, Chapter 6, fig:fst-frame-sizes. The accelerations of some frames on a log scale (SIZES of _s14_06a, in
-m/s^2, as the text gives them): the turn of the Earth at the equator, about 0.03 (ex:fst-earth-spin); the orbit of
-the Earth round the Sun, about 0.005; the braking bus of sec:fst-frames, 3.0; free fall, 9.81. Bars from 10^-3.
+"""S14, Chapter 6, fig:inr-frame-sizes. The accelerations of some frames on a log scale (SIZES of _s14_06a, in
+m/s^2, as the text gives them): the turn of the Earth at the equator, about 0.03 (ex:inr-earth-spin); the orbit of
+the Earth round the Sun, about 0.005; the braking bus of sec:inr-frames, 3.0; free fall, 9.81. Bars from 10^-3.
 """
 
 import math

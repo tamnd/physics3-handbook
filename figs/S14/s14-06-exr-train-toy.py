@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-train-toy. The toy car of exr:fst-train-toy (TRAIN_* of _s14_06c, made up). (a) A
+"""S14, Chapter 6, fig:inr-exr-train-toy. The toy car of exr:inr-train-toy (TRAIN_* of _s14_06c, made up). (a) A
 carriage seen from the side, with a toy car on its floor and the axis x' fixed to the carriage, from the first place of
 the toy toward the front of the train. (b) The place x' of the toy against the time, every 0.5 s from 0 to 3.0 s:
 zero until 1.0 s, then -0.5 a (t - 1 s)^2 with a = 0.40 m/s^2, down to -0.80 m at 3.0 s. Dots only, no line.

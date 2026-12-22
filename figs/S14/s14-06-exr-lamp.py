@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-lamp. The lamp of exr:fst-lamp (LAMP_* of _s14_06c, made up). (a) Two cords from the
+"""S14, Chapter 6, fig:inr-exr-lamp. The lamp of exr:inr-lamp (LAMP_* of _s14_06c, made up). (a) Two cords from the
 ceiling meet at the lamp at a right angle, each at 45 degrees from the vertical (they fall as far as they run across),
 with the right angle marked. (b) The forces on the lamp from the point where the cords meet: the weight down and the
 pull of each cord along its cord, to scale (the pull of each cord is the weight divided by the square root of 2). No

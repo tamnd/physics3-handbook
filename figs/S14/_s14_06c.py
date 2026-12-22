@@ -1,31 +1,31 @@
 """S14, Chapter 6, the problems (part W3): the numbers of exercises.md and solutions.md, and the drawing helpers shared
 by the figures s14-06-exr-.... All the numbers are made up for the problems, except the Voyager 1 rows (JPL Horizons,
-data/S14/voyager1-speed) and the lab means of 05-fst-coasting-lab (simulated readings, _s14_06b). Run this file to
+data/S14/voyager1-speed) and the lab means of 05-inr-coasting-lab (simulated readings, _s14_06b). Run this file to
 print every number that the problems and the solutions give.
 
-WARDROBE (exr:fst-wardrobe): on one line, positive forward: the pull of the strap +140 N, the push of the hands
+WARDROBE (exr:inr-wardrobe): on one line, positive forward: the pull of the strap +140 N, the push of the hands
 +190 N, the friction of the floor -300 N: net +30 N. Without the push: -160 N. A push of 160 N balances.
-BARGE (exr:fst-barge): the pull of the tow rope 1200 N east, the push of the wind 500 N north: 1300 N, 5 north for
+BARGE (exr:inr-barge): the pull of the tow rope 1200 N east, the push of the wind 500 N north: 1300 N, 5 north for
 12 east (22.6 degrees from east). Scale 1 cm for 200 N: 6.0 cm, 2.5 cm and 6.5 cm.
-GALILEO (exr:fst-galileo-slopes): a start 0.30 m high; slopes that rise 1 for 4, 1 for 20 and 1 for 1000 along the
+GALILEO (exr:inr-galileo-slopes): a start 0.30 m high; slopes that rise 1 for 4, 1 for 20 and 1 for 1000 along the
 ramp: 1.2 m, 6.0 m and 300 m. A real ball that rises 0.27 m on the first: 1.08 m.
-CLOTH (exr:fst-tablecloth): the cloth speeds the plate up by 3.0 m/s each second for 0.10 s: 0.30 m/s and 1.5 cm;
+CLOTH (exr:inr-tablecloth): the cloth speeds the plate up by 3.0 m/s each second for 0.10 s: 0.30 m/s and 1.5 cm;
 then the table slows it by 4.0 m/s each second: 1.125 cm more; 2.625 cm in all.
-TRAIN (exr:fst-train-toy): the place x' of a toy car relative to the carriage, every 0.5 s: 0 until 1.0 s, then
+TRAIN (exr:inr-train-toy): the place x' of a toy car relative to the carriage, every 0.5 s: 0 until 1.0 s, then
 -0.5 a (t - 1)^2 with a = 0.40 m/s^2.
-PEN (exr:fst-pen-car, estimate): a pen dropped from 0.80 m above the floor of a car that brakes at 6.0 m/s^2;
+PEN (exr:inr-pen-car, estimate): a pen dropped from 0.80 m above the floor of a car that brakes at 6.0 m/s^2;
 it falls for 0.40 s and lands h a / g = 0.49 m ahead of the point below the hand. Range: h 0.5 to 1.0 m, a 4 to 8.
-CABIN (exr:fst-cabin-test): a drift of 1 cm in 2.0 s shows an acceleration of 0.005 m/s^2.
-TUG (exr:fst-tug-of-war): left 260, 310, 240 and 190 N; right 350, 330 N and the missing pull 320 N.
-LAMP (exr:fst-lamp): 2.0 kg, weight 19.62 N; two cords at a right angle, each 45 degrees from the vertical, pull
+CABIN (exr:inr-cabin-test): a drift of 1 cm in 2.0 s shows an acceleration of 0.005 m/s^2.
+TUG (exr:inr-tug-of-war): left 260, 310, 240 and 190 N; right 350, 330 N and the missing pull 320 N.
+LAMP (exr:inr-lamp): 2.0 kg, weight 19.62 N; two cords at a right angle, each 45 degrees from the vertical, pull
 19.62 / sqrt(2) = 13.87 N each. Scale 1 cm for 5 N: 3.9 cm and 2.8 cm.
-CRATE (exr:fst-crate): 60 kg, ropes 150 N east and 80 N north, steady velocity: friction 170 N, 8 south for 15 west;
+CRATE (exr:inr-crate): 60 kg, ropes 150 N east and 80 N north, steady velocity: friction 170 N, 8 south for 15 west;
 the push of the floor 588.6 N.
-RING (exr:fst-three-forces): 0.9 N east and 1.2 N north need a third pull of 1.5 N, 4 south for 3 west.
-VINYL (exr:fst-lab-fourth, SIMULATED): -0.168, -0.183 and -0.161 m/s^2: mean -0.1707, half range 0.011.
-GLIDER (exr:fst-air-track, SIMULATED): a glider on a level air track, v0 = 0.452 m/s, a = -0.012 m/s^2, readings every
+RING (exr:inr-three-forces): 0.9 N east and 1.2 N north need a third pull of 1.5 N, 4 south for 3 west.
+VINYL (exr:inr-lab-fourth, SIMULATED): -0.168, -0.183 and -0.161 m/s^2: mean -0.1707, half range 0.011.
+GLIDER (exr:inr-air-track, SIMULATED): a glider on a level air track, v0 = 0.452 m/s, a = -0.012 m/s^2, readings every
 0.25 s from 0 to 2.0 s with a normal scatter of 0.003 m/s, read to 0.001 m/s; numpy default_rng(637).
-VOYAGER (exr:fst-voyager-drop): the rows 1990, 1995, 2020 and 2025 of the data set.
+VOYAGER (exr:inr-voyager-drop): the rows 1990, 1995, 2020 and 2025 of the data set.
 """
 
 import csv
@@ -114,7 +114,7 @@ VINYL = [-0.168, -0.183, -0.161]
 VINYL_MEAN = sum(VINYL) / 3
 VINYL_HALF = (max(VINYL) - min(VINYL)) / 2
 assert f"{VINYL_MEAN:.4f} {VINYL_MEAN:.3f} {VINYL_HALF:.4f}" == "-0.1707 -0.171 0.0110", (VINYL_MEAN, VINYL_HALF)
-LAB_MEANS = {"carpet": -0.811, "wood": -0.251, "table": -0.097}      # the printed means of 05-fst-coasting-lab
+LAB_MEANS = {"carpet": -0.811, "wood": -0.251, "table": -0.097}      # the printed means of 05-inr-coasting-lab
 assert f"{LAB_MEANS['wood'] - VINYL_MEAN:.3f} {VINYL_MEAN - LAB_MEANS['table']:.3f}" == "-0.080 -0.074"
 
 GLIDE_V0, GLIDE_A, GLIDE_SD, GLIDE_SEED = 0.452, -0.012, 0.003, 637

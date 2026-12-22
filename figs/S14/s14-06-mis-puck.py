@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-mis-puck. A puck that slides to the right on ice, for mis:fst-force-of-motion.
+"""S14, Chapter 6, fig:inr-mis-puck. A puck that slides to the right on ice, for mis:inr-force-of-motion.
 
 (a) The wrong idea: a dashed arrow forward, a "force of motion" in the puck, with the velocity of the puck (open
 arrow). (b) The forces that act: the weight down and the push of the ice up, with the same length, and a small

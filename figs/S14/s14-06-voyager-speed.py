@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-voyager-speed. The speed of Voyager 1 relative to the Sun on 1 January of each year from 1990
+"""S14, Chapter 6, fig:inr-voyager-speed. The speed of Voyager 1 relative to the Sun on 1 January of each year from 1990
 to 2025 (36 values, VOY_YEAR and VOY_SPEED of _s14_06b, read from data/S14/voyager1-speed/extract/voyager1.csv, JPL
 Horizons). (a) On a speed scale from 0 to 20 km/s: the dots lie on an almost flat line. (b) The same dots on a scale
 from 16.8 to 18.0 km/s: the speed falls every year, and the drop from one year to the next gets smaller.

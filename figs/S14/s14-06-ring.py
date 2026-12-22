@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-ring. Forces add as vectors. (a) Three spring scales pull a small ring on a table, seen
+"""S14, Chapter 6, fig:inr-ring. Forces add as vectors. (a) Three spring scales pull a small ring on a table, seen
 from above, at equal angles (RING_DIRS of _s14_06a), each reading RING_F = 2.0 N; the ring stays at rest. (b) The
 three pulls drawn head to tail close a triangle, so their vector sum is zero. Both panels on one scale: the arrows of
 (b) are 0.65 units for each newton.

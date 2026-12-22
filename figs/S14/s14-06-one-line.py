@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-one-line. Two forces on a box on one line (ONE_LINE of _s14_06a), the positive direction
+"""S14, Chapter 6, fig:inr-one-line. Two forces on a box on one line (ONE_LINE of _s14_06a), the positive direction
 to the right: (a) 30 N and 20 N to the right, net +50 N; (b) 30 N to the right and 20 N to the left, net +10 N;
 (c) 30 N each way, net 0 (balanced). Left: the box with the two forces from its middle (drawn a little apart so that
 they do not cover each other). Right: the same forces head to tail, and the net force in the accent. One canvas, in

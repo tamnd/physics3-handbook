@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-eq-parachute. A parachutist at a steady 5.0 m/s straight down (ex:fst-parachute, made-up
+"""S14, Chapter 6, fig:inr-eq-parachute. A parachutist at a steady 5.0 m/s straight down (ex:inr-parachute, made-up
 values: PARA_M = 75 kg, PARA_V = 5.0 m/s of _s14_06b, weight 736 N).
 
 (a) The parachute, its lines and the parachutist, with her velocity (open arrow). (b) The parachutist as a box, with

@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-lurch. The lurch, seen from the road (an inertial frame). (a) Before the brakes act: a
+"""S14, Chapter 6, fig:inr-lurch. The lurch, seen from the road (an inertial frame). (a) Before the brakes act: a
 standing passenger moves with the floor of the bus; the open arrows of the passenger (above the head) and of the floor
 (below it) are equal. (b) While the bus brakes: the floor is slower (a shorter arrow); the friction of the floor on
 the shoes points back (a solid force arrow at the feet); the upper body keeps its velocity (the same arrow as in (a)),

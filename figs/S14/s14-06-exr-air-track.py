@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-air-track. The glider of exr:fst-air-track: its velocity against the time, every
+"""S14, Chapter 6, fig:inr-exr-air-track. The glider of exr:inr-air-track: its velocity against the time, every
 0.25 s from 0 to 2.0 s, with error bars of 0.003 m/s (SIMULATED readings, simulate_glider of _s14_06c: a true
 acceleration of -0.012 m/s^2 from 0.452 m/s, a normal scatter of 0.003 m/s, default_rng(637)). The velocity axis runs
 from 0.42 to 0.46 m/s, not from zero, so that the slow fall shows. No line: the problem asks the reader to lay one.

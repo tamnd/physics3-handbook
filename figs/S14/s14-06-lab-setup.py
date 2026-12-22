@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-lab-setup. The set-up of lab:fst-coasting-cart, seen from above and not to scale: the
+"""S14, Chapter 6, fig:inr-lab-setup. The set-up of lab:inr-coasting-cart, seen from above and not to scale: the
 surface (carpet, wooden floor or table), the start line of masking tape, the cart and its velocity (open arrow), the
 metre stick beside the path, the phone on books about 1.5 m from the path, at right angles to it, with its field of
 view (dashed), and the friend at the end of the path who catches the cart.

@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-voyager-coast. Voyager 1 far from the Sun, not to scale: the Sun, a long dashed line with a
+"""S14, Chapter 6, fig:inr-voyager-coast. Voyager 1 far from the Sun, not to scale: the Sun, a long dashed line with a
 break (the distance, about 166 au in 2025, is far too large to draw), the probe, its velocity away from the Sun (open
 arrow) and the small pull of the Sun on it, back toward the Sun.
 """

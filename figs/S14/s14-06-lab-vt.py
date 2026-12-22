@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-lab-vt. The velocity of the coasting cart of lab:fst-coasting-cart against the time, for the
+"""S14, Chapter 6, fig:inr-lab-vt. The velocity of the coasting cart of lab:inr-coasting-cart against the time, for the
 first run on each surface (SIMULATED readings, simulate_lab of _s14_06b: true accelerations -0.80, -0.25 and -0.10
 m/s^2, a normal scatter of 0.02 m/s on each reading, default_rng(606)). Dots with error bars of 0.02 m/s every 0.1 s,
 and the straight line fitted to each run: v = 0.968 - 0.820 t (carpet, to 0.8 s), 0.786 - 0.249 t (wooden floor) and

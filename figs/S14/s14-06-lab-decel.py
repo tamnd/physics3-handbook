@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-lab-decel. The size of the mean acceleration of the coasting cart of lab:fst-coasting-cart
+"""S14, Chapter 6, fig:inr-lab-decel. The size of the mean acceleration of the coasting cart of lab:inr-coasting-cart
 on the three surfaces, in the order from rough to smooth (SIMULATED readings, LAB_MEAN of _s14_06b: 0.811, 0.251 and
 0.097 m/s^2), with error bars of LAB_UNC = 0.012 m/s^2. An open circle at zero in a fourth place marks the prediction
 of the first law for a surface with no friction. A dashed line joins the points only to show the direction of the

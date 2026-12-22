@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-predict. The prediction of the chapter: a stick has hit a puck, which slides on across the
+"""S14, Chapter 6, fig:inr-predict. The prediction of the chapter: a stick has hit a puck, which slides on across the
 ice of a lake with nobody to push it. The open arrow is its velocity; the dashed line and the question mark ask what
 happens next. No scale.
 """

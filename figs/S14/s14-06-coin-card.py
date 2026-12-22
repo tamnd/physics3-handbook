@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-coin-card. Inertia with a coin. (a) A coin rests on a playing card that lies on a glass,
+"""S14, Chapter 6, fig:inr-coin-card. Inertia with a coin. (a) A coin rests on a playing card that lies on a glass,
 and a finger is about to flick the card (the arrow of the flick). (b) The card flies off to the right, tilting; the coin
 keeps its velocity of zero along the table and drops straight down into the glass (its first place dashed, its path
 dotted). A sketch from the side, no scale.

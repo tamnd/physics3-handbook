@@ -1,5 +1,5 @@
 """Fetch the heliocentric positions and velocities of Voyager 1 from JPL Horizons and write the extract of S14
-Chapter 6 (sec:fst-equilibrium): the distance from the Sun and the speed relative to the Sun, once a year.
+Chapter 6 (sec:inr-equilibrium): the distance from the Sun and the speed relative to the Sun, once a year.
 
 Source: JPL Horizons, the API of the Solar System Dynamics group of the Jet Propulsion Laboratory
 (https://ssd.jpl.nasa.gov/api/horizons.api; documentation at https://ssd-api.jpl.nasa.gov/doc/horizons.html).

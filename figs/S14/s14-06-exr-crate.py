@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-crate. The crate of exr:fst-crate seen from above (CRATE_* of _s14_06c, made up). Two
+"""S14, Chapter 6, fig:inr-exr-crate. The crate of exr:inr-crate seen from above (CRATE_* of _s14_06c, made up). Two
 ropes, one to the east and one to the north, with the pull of each on the crate from the point where it is tied, to
 one scale (one unit of the drawing for 150 N). A north arrow. The friction of the floor is not drawn: the problem asks
 for it.

@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-galileo-ramps (the still of the interactive fst-galileo-ramps). Galileo's two ramps
+"""S14, Chapter 6, fig:inr-galileo-ramps (the still of the interactive inr-galileo-ramps). Galileo's two ramps
 [galilei1914, p. 217]: a ball starts from rest on the left ramp at the height H and rolls up a second ramp to the same
 height, whatever its slope. Three second ramps reach the height H at the run RUNS (the first has the slope of the
 left ramp); the flat fourth ramp never reaches it, and the ball rolls on. No friction, a sketch (no scale).

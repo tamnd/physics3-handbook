@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-box-forces. Forces as arrows, each named by the body that exerts it. (a) A person pushes a
+"""S14, Chapter 6, fig:inr-box-forces. Forces as arrows, each named by the body that exerts it. (a) A person pushes a
 box along a floor; the open arrow is the velocity of the box. (b) The box with the four forces on it, drawn from its
 middle: the push of the hand (forward), the friction of the floor (back), the pull of the Earth (down) and the push of
 the floor (up). The lengths are a sketch, not a scale: the pull of the Earth and the push of the floor are equal, and

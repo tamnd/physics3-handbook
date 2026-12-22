@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-wardrobe. The wardrobe of exr:fst-wardrobe (WARD of _s14_06c, made up). (a) The scene
+"""S14, Chapter 6, fig:inr-exr-wardrobe. The wardrobe of exr:inr-wardrobe (WARD of _s14_06c, made up). (a) The scene
 from the side: one friend pulls a strap ahead of the wardrobe, the other pushes it from behind; a thin arrow marks
 forward. (b) The wardrobe as a box with the three forces along the floor, drawn to scale from near its centre (one unit
 of the drawing for 160 N), each value beside the part of its arrow outside the box: the pull of the strap 140 N and the push of the hands 190 N forward, the friction of the

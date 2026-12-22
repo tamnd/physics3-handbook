@@ -1,5 +1,5 @@
-"""S14, Chapter 6, fig:fst-bus-frames (the still of the interactive fst-bus-frames). A bus 12 m long at 12 m/s brakes
-at 3.0 m/s^2; a toy cart with light, free wheels on its floor keeps its velocity (BUS of _s14_06a; ex:fst-cart-bus).
+"""S14, Chapter 6, fig:inr-bus-frames (the still of the interactive inr-bus-frames). A bus 12 m long at 12 m/s brakes
+at 3.0 m/s^2; a toy cart with light, free wheels on its floor keeps its velocity (BUS of _s14_06a; ex:inr-cart-bus).
 Rows at t = 0, 0.5 s and 1.0 s (BUS_TS). (a) The frame of the road: the bus at bus_x(t), the cart at cart_x(t); open
 arrows for the velocity of the bus (above the roof, ink) and of the cart (accent). The dotted line through the cart is
 straight: equal steps in equal times. (b) The frame of the bus: the bus stands still and the cart moves forward from

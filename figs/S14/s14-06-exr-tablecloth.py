@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-tablecloth. The tablecloth trick of exr:fst-tablecloth, seen from the side (made up).
+"""S14, Chapter 6, fig:inr-exr-tablecloth. The tablecloth trick of exr:inr-tablecloth, seen from the side (made up).
 (a) Before the pull: a plate on a cloth that covers the table and hangs over its right edge; the distance of 30 cm from
 the plate to the edge is marked; a hand pulls the hanging end of the cloth down (the arrow of the pull). (b) While the
 cloth slides out: most of the cloth has gone over the edge, and its end is still under the plate; the plate has moved a little toward the edge (its first

@@ -1,19 +1,19 @@
 """S14, Chapter 6, sections 1 to 3 (part W1): the numbers and the drawing helpers shared by the figures s14-06-... of
-the opening and of sec:fst-force, sec:fst-inertia and sec:fst-frames. All the numbers are made up for the text; none
+the opening and of sec:inr-force, sec:inr-inertia and sec:inr-frames. All the numbers are made up for the text; none
 of them is a measurement, except the radius of the Earth (constants.yaml, R_E) and the length of a turn of the Earth.
 
 APPLE: a small apple of 0.100 kg needs about 0.981 N, so about 1 N, to hold it up (with g = 9.81 m/s^2).
 ONE_LINE: two pushes on a box on one line: 30 N and 20 N the same way give 50 N; 30 N and 20 N opposite give 10 N;
 30 N and 30 N opposite give 0 (balanced).
-SLED: ex:fst-sled, three pulls on a sled on ice, +60 N, +45 N and -80 N: the net force is +25 N.
+SLED: ex:inr-sled, three pulls on a sled on ice, +60 N, +45 N and -80 N: the net force is +25 N.
 RING: three spring scales pull a ring at equal angles (120 degrees apart), each with 2.0 N: head to tail the three
 arrows close an equilateral triangle, so the vector sum is zero, while the sizes add to 6.0 N.
-RIGHT: ex:fst-right-angle, 30 N east and 40 N north: 50 N, 4 north for 3 east, 53.13 degrees from east.
-NET: the moving figure fst-net-force, a box shown at equal times. Speeds in squares for each step: 2 at the start, and
+RIGHT: ex:inr-right-angle, 30 N east and 40 N north: 50 N, 4 north for 3 east, 53.13 degrees from east.
+NET: the moving figure inr-net-force, a box shown at equal times. Speeds in squares for each step: 2 at the start, and
 an acceleration of 0, +0.5 and -0.5 squares for each step squared.
 PUCK: the same puck slides off at 2.0 m/s on sand, carpet and ice, and slows at 6.0, 3.0 and 0.50 m/s^2: it stops
 after v^2/(2a) = 0.333, 0.667 and 4.00 m.
-BUS: ex:fst-cart-bus. A bus at 12 m/s brakes at 3.0 m/s^2 (it stops in 4.0 s, over 24 m). A toy cart with light,
+BUS: ex:inr-cart-bus. A bus at 12 m/s brakes at 3.0 m/s^2 (it stops in 4.0 s, over 24 m). A toy cart with light,
 free wheels rolls on its floor with no force along the road and keeps 12 m/s. At t = 0.50 s and 1.0 s the bus has
 moved 5.625 m and 10.5 m, the cart 6.0 m and 12 m: the cart is 0.375 m and 1.5 m ahead of its place in the bus. From the middle of a bus 12 m long, 6.0 m from
 the front wall, it reaches the wall when 1.5 t^2 = 6, at t = 2.0 s.
@@ -109,7 +109,7 @@ ORBIT_A = math.sqrt(2) * ORBIT_V / (YEAR / 4)
 assert f"{ORBIT_A:.4f} {ORBIT_V ** 2 / AU:.4f}" == "0.0053 0.0059"
 assert round(BUS_A / EARTH_A) == 98 and round(G / EARTH_A) == 321
 
-# The bars of fig:fst-frame-sizes: the steady values, in m/s^2, as the text gives them (about 0.03 and 0.005).
+# The bars of fig:inr-frame-sizes: the steady values, in m/s^2, as the text gives them (about 0.03 and 0.005).
 SIZES = [("the turn of the Earth", 0.03), ("the orbit of the Earth", 0.005), ("a bus that brakes", BUS_A),
          ("free fall", G)]
 

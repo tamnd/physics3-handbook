@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-right-angle. The box of ex:fst-right-angle (RIGHT_E = 30 N to the east, RIGHT_N = 40 N to
+"""S14, Chapter 6, fig:inr-right-angle. The box of ex:inr-right-angle (RIGHT_E = 30 N to the east, RIGHT_N = 40 N to
 the north, net 50 N at 53 degrees from east toward north). (a) Seen from above: the box, the two ropes, and the pull of
 each rope from the point where it is tied. (b) The scale drawing on squared paper, one square (Q units) for 10 N:
 3 squares east, then 4 squares north, and the net force in the accent from the tail of the first to the head of the

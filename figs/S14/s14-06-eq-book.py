@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-eq-book. A book at rest on a table (sec:fst-equilibrium).
+"""S14, Chapter 6, fig:inr-eq-book. A book at rest on a table (sec:inr-equilibrium).
 
 (a) The book on the table, seen from the side. (b) The book by itself, with the two forces on it drawn from its centre:
 the push of the table up and the weight down, with the same length, because the book is in equilibrium. The colours

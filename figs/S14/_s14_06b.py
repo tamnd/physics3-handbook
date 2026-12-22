@@ -1,21 +1,21 @@
 """S14, Chapter 6, sections 4 to 6 (part W2): the numbers shared by the figures s14-06-eq-..., s14-06-voyager-...,
 s14-06-lab-... and s14-06-mis-....
 
-CAR (ex:fst-car, made-up values close to a real car): a car of 1300 kg at a steady 100 km/h on a straight, level road.
+CAR (ex:inr-car, made-up values close to a real car): a car of 1300 kg at a steady 100 km/h on a straight, level road.
 The road pushes it forward with 450 N, the rolling resistance is 130 N, so the drag of the air is 450 - 130 = 320 N.
 Its weight m g = 1300 x 9.81 = 12 753 N, about 1.28e4 N, and the push of the road up has the same size.
 
-PARACHUTE (ex:fst-parachute, made up): a parachutist of 75 kg (with her harness) falls at a steady 5.0 m/s under an
+PARACHUTE (ex:inr-parachute, made up): a parachutist of 75 kg (with her harness) falls at a steady 5.0 m/s under an
 open parachute. Her weight is 75 x 9.81 = 735.75 N, printed 736 N; with the push of the air on her body left out, the
 pull of the lines of the parachute up is the same 736 N.
 
-VOYAGER (ex:fst-voyager, fig:fst-voyager-speed): the speed of Voyager 1 relative to the Sun on 1 January of each year
+VOYAGER (ex:inr-voyager, fig:inr-voyager-speed): the speed of Voyager 1 relative to the Sun on 1 January of each year
 from 1990 to 2025, from data/S14/voyager1-speed (JPL Horizons, refs/horizons2026.yaml). The mean of the eleven speeds
 of 2015 to 2025 is 16.963 km/s, and half their range is 0.049 km/s. At 16.96 km/s, light-year / speed = c / v years
 = 17 676 years, printed 1.77e4 yr. In one year (365.25 d) the craft goes 5.35e11 m, 3.58 au; the data show the
 distance from the Sun growing by 3.57 au a year from 2015 to 2025.
 
-The lab of 05-fst-coasting-lab: SIMULATED readings. A toy cart is pushed once on three surfaces and coasts. True
+The lab of 05-inr-coasting-lab: SIMULATED readings. A toy cart is pushed once on three surfaces and coasts. True
 decelerations 0.80 (carpet), 0.25 (wooden floor) and 0.10 m/s^2 (smooth table), constant in each run. Three runs on
 each surface, with start speeds LAB_V0. Tracker gives the velocity every 0.1 s, from t = 0 to 0.8 s on the carpet and
 to 1.5 s on the other two surfaces, with a normal scatter of 0.02 m/s (standard deviation), read to 0.01 m/s;
@@ -23,7 +23,7 @@ numpy default_rng(606). A least-squares line through each run gives its decelera
 decelerations (m/s^2): carpet 0.820, 0.805, 0.807 (mean 0.811); wooden floor 0.249, 0.263, 0.242 (mean 0.251); smooth
 table 0.094, 0.110, 0.087 (mean 0.097). Half the ranges, from these printed values: 0.0075, 0.0105 and 0.0115; the
 largest, 0.0115 (0.0116 unrounded), gives the uncertainty 0.012 m/s^2 of each mean. The first run of each surface is
-the one of fig:fst-lab-vt: lines v = 0.968 - 0.820 t, 0.786 - 0.249 t and 0.648 - 0.094 t (m/s, s).
+the one of fig:inr-lab-vt: lines v = 0.968 - 0.820 t, 0.786 - 0.249 t and 0.648 - 0.094 t (m/s, s).
 """
 
 import csv
@@ -126,7 +126,7 @@ assert [[f"{x:.3f}" for x in d] for d in LAB_DEC] == [["0.820", "0.805", "0.807"
 assert [f"{x:.3f}" for x in LAB_MEAN] == ["0.811", "0.251", "0.097"], LAB_MEAN
 assert [f"{x:.3f}" for x in LAB_HALF] == ["0.008", "0.011", "0.012"], LAB_HALF
 assert f"{LAB_UNC:.3f}" == "0.012"
-LAB_SHOW = 0                                   # the run of each surface that fig:fst-lab-vt shows
+LAB_SHOW = 0                                   # the run of each surface that fig:inr-lab-vt shows
 assert [f"{runs[LAB_SHOW][3]:.3f} {runs[LAB_SHOW][2]:.3f}" for runs in LAB_RUNS] == [
     "0.968 -0.820", "0.786 -0.249", "0.648 -0.094"]
 

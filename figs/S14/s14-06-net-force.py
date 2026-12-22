@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-net-force (the still of the interactive fst-net-force). A box slides on a smooth floor,
+"""S14, Chapter 6, fig:inr-net-force (the still of the interactive inr-net-force). A box slides on a smooth floor,
 drawn at equal steps of time (NET_STEPS pictures), with the open arrow of its velocity on each picture. On the left of
 each row the box with its two forces (sketch lengths): (a) balanced, the steps are equal; (b) the net force points
 forward, the steps grow; (c) the net force points backward, the steps shrink. The places and speeds come from net_x

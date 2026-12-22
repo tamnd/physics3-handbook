@@ -1,5 +1,5 @@
-"""S14, Chapter 6, fig:fst-exr-coin-toss. Three students' drawings of the forces on a coin that rises after a toss
-(exr:fst-coin-toss, the idea of mis:fst-force-direction). In each panel a coin, its velocity (an open arrow, up) on the
+"""S14, Chapter 6, fig:inr-exr-coin-toss. Three students' drawings of the forces on a coin that rises after a toss
+(exr:inr-coin-toss, the idea of mis:inr-force-direction). In each panel a coin, its velocity (an open arrow, up) on the
 left, and the forces drawn from the coin. (a) the weight down (W units) and a longer arrow up, "force of the toss".
 (b) two arrows of equal length, up and down. (c) the weight only. Drawn as the students drew them, no scale; two of the
 drawings are wrong, and the problem asks which.

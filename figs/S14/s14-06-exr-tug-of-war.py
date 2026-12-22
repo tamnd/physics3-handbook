@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-tug-of-war. The tug of war of exr:fst-tug-of-war seen from above (TUG_* of _s14_06c,
+"""S14, Chapter 6, fig:inr-exr-tug-of-war. The tug of war of exr:inr-tug-of-war seen from above (TUG_* of _s14_06c,
 made up). A rope along the page with a knot in its middle; four people on the left and three on the right, each a
 circle (a head seen from above) beside the rope, on alternate sides. The pull of each person on the rope is an arrow
 from the point where the hands hold it, on the other side of the rope from the head, to one scale (one unit of the drawing for 600 N); the pull of

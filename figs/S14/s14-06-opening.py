@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-opening. A bus brakes on a level road (the question of the chapter). The side of the bus is
+"""S14, Chapter 6, fig:inr-opening. A bus brakes on a level road (the question of the chapter). The side of the bus is
 cut open so that three standing passengers show: two who hold nothing lean forward, and one who holds the rail leans
 less. The axis x is fixed to the road, the axis x' to the bus. The open arrow is the velocity of the bus relative to
 the road. No scale: a picture, not a measurement.

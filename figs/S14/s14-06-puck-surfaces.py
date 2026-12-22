@@ -1,5 +1,5 @@
-"""S14, Chapter 6, fig:fst-puck-surfaces. The same puck starts at PUCK_V = 2.0 m/s on sand, carpet and ice
-(PUCK_SURF of _s14_06a) and stops after PUCK_D = 0.33 m, 0.67 m and 4.0 m (made-up decelerations; ex:fst-puck). Each
+"""S14, Chapter 6, fig:inr-puck-surfaces. The same puck starts at PUCK_V = 2.0 m/s on sand, carpet and ice
+(PUCK_SURF of _s14_06a) and stops after PUCK_D = 0.33 m, 0.67 m and 4.0 m (made-up decelerations; ex:inr-puck). Each
 row: the floor of its kind, a faint puck at the start with an open arrow for its velocity, the puck where it stops,
 and the distance. One unit for each metre.
 """

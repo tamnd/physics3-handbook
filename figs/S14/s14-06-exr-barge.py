@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-exr-barge. The barge of exr:fst-barge seen from above (BARGE_* of _s14_06c, made up). A
+"""S14, Chapter 6, fig:inr-exr-barge. The barge of exr:inr-barge seen from above (BARGE_* of _s14_06c, made up). A
 straight canal runs east between two banks; a tug ahead tows the barge on a rope. Two forces on the barge, to one
 scale (one unit of the drawing for 1200 N): the pull of the tow rope, 1200 N to the east, from the bow; the push of
 the wind, 500 N to the north, from the middle of its north side. A north arrow. The push of the water is not drawn: the problem asks

@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-eq-car. A car at a steady 100 km/h on a straight, level road (ex:fst-car, made-up values).
+"""S14, Chapter 6, fig:inr-eq-car. A car at a steady 100 km/h on a straight, level road (ex:inr-car, made-up values).
 
 (a) The car on the road with its velocity (open arrow). (b) The car as a box, with the forces on it drawn from its
 centre. Along the road the arrows are to scale, from CAR_* of _s14_06b: the forward push of the road 450 N, the drag

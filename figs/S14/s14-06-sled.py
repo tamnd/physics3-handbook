@@ -1,4 +1,4 @@
-"""S14, Chapter 6, fig:fst-sled. The sled of ex:fst-sled (SLED of _s14_06a: 60 N and 45 N to the right, 80 N to the
+"""S14, Chapter 6, fig:inr-sled. The sled of ex:inr-sled (SLED of _s14_06a: 60 N and 45 N to the right, 80 N to the
 left, net 25 N to the right). (a) Seen from above: the sled, the three ropes to the children (circles), and the pull
 of each rope from the point where the rope is tied. (b) The three pulls head to tail on one line (drawn on rows one
 below the other so that they do not cover each other), and the net force in the accent. One canvas with both panels (the letters drawn as words), one scale:
