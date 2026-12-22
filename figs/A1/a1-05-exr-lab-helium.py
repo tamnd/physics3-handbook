@@ -29,7 +29,7 @@ def row(x):
 
 ALT = ("A simulated row of a photo, not a measurement: brightness against the pixel X from 1400 to 2800, dark "
        "except for four narrow peaks, marked with their pixels: 1690, of medium height; 1912, low; 2262, the "
-       "highest; and 2598, very low.")
+       "highest; and 2598, the lowest.")
 
 
 @figure("a1-05-exr-lab-helium", size=(FULL, 1.9), aspect="auto", alt=ALT)

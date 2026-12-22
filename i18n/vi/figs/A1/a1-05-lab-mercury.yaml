@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-05-lab-mercury.py in Vietnamese.
+'brightness': 'độ sáng'
+'photo': 'ảnh'
+'phosphor': 'bột huỳnh quang'
+'$404.7$': '$404{,}7$'
+'$435.8$': '$435{,}8$'
+'$546.1$': '$546{,}1$'
+'$577.0,\ 579.1$': '$577{,}0;\ 579{,}1$'
+'$2220,\ 2228$': '$2220;\ 2228$'
+'A simulated row of a photo, not a measurement: brightness against the pixel X from 1400 to 2800. Five narrow peaks are marked with their wavelengths in nanometres and their pixels: 404.7 at 1512, 435.8 at 1643, 546.1 at 2091, the highest, and the close pair 577.0 and 579.1 at 2220 and 2228. Lower unmarked peaks of the phosphor stand near 1853, 2082 (beside the green line) and 2259, and a tall one near 2361, with a low broad band near 1700. Above the plot a strip shows the same row in colour, from violet on the left to red on the right, bright at the peaks and pale between them.': 'Một hàng mô phỏng của một bức ảnh, không phải số đo: độ sáng theo điểm ảnh X từ 1400 đến 2800. Năm đỉnh hẹp được ghi bước sóng tính bằng nanômét và điểm ảnh của chúng: 404,7 tại 1512, 435,8 tại 1643, 546,1 tại 2091, đỉnh cao nhất, và cặp sát nhau 577,0 và 579,1 tại 2220 và 2228. Các đỉnh thấp hơn, không ghi, của bột huỳnh quang nằm gần 1853, 2082 (cạnh vạch lục) và 2259, một đỉnh cao nằm gần 2361, và một dải rộng thấp nằm gần 1700. Phía trên đồ thị, một dải cho thấy cùng hàng đó bằng màu, từ tím bên trái đến đỏ bên phải, sáng ở các đỉnh và nhạt giữa chúng.'

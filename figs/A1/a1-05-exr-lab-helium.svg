@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.77pt" height="128.4pt" viewBox="0 0 377.77 128.4">
 <!-- figure a1-05-exr-lab-helium from figs/A1/a1-05-exr-lab-helium.py, function helium; no label -->
-<metadata id="m3-figure">{"name": "a1-05-exr-lab-helium", "source": "figs/A1/a1-05-exr-lab-helium.py", "function": "helium", "labels": [], "sha256": "bfd863f98690c1694fecf806d67a00cbab8d67651a62acbb650a4ac66645a2c9", "alt": "A simulated row of a photo, not a measurement: brightness against the pixel X from 1400 to 2800, dark except for four narrow peaks, marked with their pixels: 1690, of medium height; 1912, low; 2262, the highest; and 2598, very low."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-exr-lab-helium", "source": "figs/A1/a1-05-exr-lab-helium.py", "function": "helium", "labels": [], "sha256": "c753d557ac4c0b9cdb228b1985a97368fa4386f4c2550a5457daac1e878d4842", "alt": "A simulated row of a photo, not a measurement: brightness against the pixel X from 1400 to 2800, dark except for four narrow peaks, marked with their pixels: 1690, of medium height; 1912, low; 2262, the highest; and 2598, the lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
