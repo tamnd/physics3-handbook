@@ -1,7 +1,7 @@
 ---
 title: Độ bền và kích thước
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/02-scl-strength.md
-source_hash: "47628828"
+source_hash: "b55f81ae"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Một người có khối lượng 70 kg đứng trên một chân. Thành xươ
 *Ý nghĩa.* Haldane kể câu chuyện này về hai người khổng lồ cao gấp 10 lần một người [@haldane1926]. Mỗi đơn vị diện tích xương của họ mang trọng lượng gấp 10 lần. Ông ghi nhận rằng một xương đùi người gãy dưới khoảng 10 lần trọng lượng của cơ thể. Vậy những người khổng lồ đó sẽ gãy xương đùi ở mỗi bước đi.
 :::
 
-Cần hiểu con số của Haldane cho đúng. Người khổng lồ của ông gãy xương ở 17 MPa. Nhưng trong các thí nghiệm, những mẩu xương đặc nhỏ lấy từ đùi người, bị nén dọc theo xương, chịu được đến khoảng 150 MPa đến 205 MPa [@morgan2018]. Như vậy là gấp khoảng mười lần. Vì sao hai con số lại xa nhau đến thế? Chân đang hoạt động không phải là một cây cột chỉ đỡ trọng lượng. Khi bạn đi hay chạy, các cú va chạm và các cơ ép lên xương và uốn nó. Khi đó ứng suất trong thành xương lớn hơn nhiều so với trọng lượng chia cho diện tích. Điều này không cứu được người khổng lồ, vì theo @eq:scl-stress-size, ứng suất do mỗi kiểu tải đều tăng theo $L$.
+Cần hiểu con số của Haldane cho đúng. Theo ước lượng của ông, xương gãy khi ứng suất gấp 10 lần lúc đứng, tức ở 17 MPa. Nhưng trong các thí nghiệm, những mẩu xương đặc nhỏ lấy từ đùi người, bị nén dọc theo xương, chịu được đến khoảng 150 MPa đến 205 MPa [@morgan2018]. Như vậy là gấp khoảng mười lần. Vì sao hai con số lại xa nhau đến thế? Chân đang hoạt động không phải là một cây cột chỉ đỡ trọng lượng. Khi bạn đi hay chạy, các cú va chạm và các cơ ép lên xương và uốn nó. Khi đó ứng suất trong thành xương lớn hơn nhiều so với trọng lượng chia cho diện tích. Điều này không cứu được người khổng lồ, vì theo @eq:scl-stress-size, ứng suất do mỗi kiểu tải đều tăng theo $L$.
 
 Nếu ứng suất tăng theo kích thước, làm sao con ngựa chạy được? Biewener đo ứng suất trong xương chân của các loài thú từ 0,1 kg đến 300 kg khi vận động mạnh [@biewener1989]. Ứng suất cực đại không tăng theo kích thước. Ở mọi loài, xương chịu được gấp 2 đến 4 lần ứng suất cực đại đó rồi mới gãy. Tỉ số này là hệ số an toàn. Các loài thú lớn có được nó nhờ tư thế: chúng đứng và chạy với chân thẳng hơn. Khi đó lực của mặt đất đi qua gần các khớp hơn, nên cơ và xương chịu lực nhỏ hơn. Chính sự thay đổi hình dạng, chứ không phải vật liệu bền hơn, đã cứu các loài thú lớn.
 
