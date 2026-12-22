@@ -1,0 +1,70 @@
+# F2, chapter 8, fig:cmb-correlated. Two correlated values of g, from a short and a long pendulum read with one bent
+# tape hook (sec:cmb-correlated, ex:cmb-correlated; the values are simulated), combined with their covariance, computed
+# from a formula. g_1 = 9.7905 m/s^2 with u_1 = 0.0226565 m/s^2 and g_2 = 9.8062 m/s^2 with u_2 = 0.00519907 m/s^2 are
+# fixed; the slider sets the correlation coefficient r, the covariance is r u_1 u_2, and eq:cmb-corr-mean gives
+# a = (u_2^2 - u_12)/(u_1^2 + u_2^2 - 2 u_12), the mean a g_1 + (1 - a) g_2 and
+# u^2 = (u_1^2 u_2^2 - u_12^2)/(u_1^2 + u_2^2 - 2 u_12). Above r = u_2/u_1 = 0.229 the weight a is negative and the mean
+# lies outside the interval between the two values. The start, r = 0.764, is the still picture
+# figs/F2/f2-08-correlated.py: the mean with the covariance 9.8089 with u = 0.0040, and without it 9.8054 with u = 0.0051.
+inputs:
+  - key: r
+    label:
+      en: "Correlation coefficient of the two values, <var>r</var>"
+      vi: "Hệ số tương quan của hai giá trị, <var>r</var>"
+    min: -0.5
+    max: 0.99
+    step: 0.001
+    start: 0.764
+readout:
+  - key: a
+    label:
+      en: "weight of <var>g</var><sub>1</sub>, <var>a</var>"
+      vi: "trọng số của <var>g</var><sub>1</sub>, <var>a</var>"
+    digits: 4
+  - key: mean
+    label:
+      en: "mean with the covariance"
+      vi: "trung bình có hiệp phương sai"
+    unit: "m/s²"
+    digits: 4
+  - key: um
+    label:
+      en: "its standard uncertainty"
+      vi: "độ bất định chuẩn của nó"
+    unit: "m/s²"
+    digits: 4
+  - key: mind
+    label:
+      en: "mean that ignores the covariance"
+      vi: "trung bình bỏ qua hiệp phương sai"
+    unit: "m/s²"
+    digits: 4
+  - key: edge
+    label: "<var>u</var><sub>2</sub>/<var>u</var><sub>1</sub>"
+    digits: 3
+say:
+  independent:
+    en: "Computed from a formula. With r = 0 the mean is the weighted mean with the weights 1/u², between the two values."
+    vi: "Tính từ công thức. Với r = 0 giá trị trung bình là trung bình có trọng số với các trọng số 1/u², nằm giữa hai giá trị."
+  inside:
+    en: "Computed from a formula. Here r is below u₂/u₁, so the weight a of g₁ is not negative and the mean lies between the two values."
+    vi: "Tính từ công thức. Ở đây r nhỏ hơn u₂/u₁, nên trọng số a của g₁ không âm và giá trị trung bình nằm giữa hai giá trị."
+  outside:
+    en: "Computed from a formula. Here r is above u₂/u₁, so the weight a of g₁ is negative and the mean lies beyond g₂, outside the interval: the gap between the values shows the shared error, and the mean corrects for it."
+    vi: "Tính từ công thức. Ở đây r lớn hơn u₂/u₁, nên trọng số a của g₁ âm và giá trị trung bình nằm ngoài g₂, ngoài khoảng giữa hai giá trị: khoảng cách giữa hai giá trị cho thấy sai số chung, và giá trị trung bình hiệu chỉnh nó."
+checks:
+  # the start, r = 0.764, the still picture: 9.8089 with u = 0.0040; without the covariance 9.8054 with u = 0.0051
+  - in: {}
+    out: {a: -0.17472354870853943, mean: 9.808943159714724, um: 0.004003642241560304, mind: 9.805414621637393, edge: 0.22947392597890234, say: outside}
+  # ex:cmb-correlated with the unrounded r of figs/F2/_f2_08.py (CR_R): a = -0.1748, 9.80894 with u = 0.00400
+  - in: {r: 0.7641163631497081}
+    out: {a: -0.1747748805586962, mean: 9.80894396562477, um: 0.00400293936976183, say: outside}
+  # r = 0: the weights 1/u^2, 9.80541 with u = 0.00507 (CR_M_IND, CR_UM_IND)
+  - in: {r: 0}
+    out: {a: 0.05002409952914354, mean: 9.805414621637393, um: 0.0050673588958953944, say: independent}
+  # r = u_2/u_1: the weight of g_1 is zero, the mean is g_2 and its u is u_2
+  - in: {r: 0.22947392597890234}
+    out: {a: 0, mean: 9.8062, um: 0.005199066474618304, say: inside}
+  # a negative r: the mean moves toward g_1
+  - in: {r: -0.5}
+    out: {a: 0.13056005032863185, mean: 9.804150207209842, um: 0.003976395712400588, say: inside}

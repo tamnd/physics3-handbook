@@ -260,6 +260,9 @@ symbols:
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the sum of the weights $w_i$'
       - scope: B1/02-running-and-jumping
         meaning: the weight of the runner
       # F1 chapter 1, Fermi problems
@@ -474,6 +477,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the difference of two results, $x_2 - x_1$'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the distance along the ground to the point under the top'
@@ -611,6 +617,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the time of fall of a ball'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the error of a mean in units of $s(\bar{q})$'
@@ -739,6 +748,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the number of results'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the number of periods timed in one run'
@@ -2352,6 +2364,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the weight of the first of two results'
       # A1 chapter 6, section 06 (part D)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle of a direction from the axis of a camera
@@ -3021,6 +3036,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the Newtonian constant of gravitation'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the Newtonian constant of gravitation'
@@ -3476,6 +3494,9 @@ symbols:
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the normalized difference, $d/u(d)$'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the Riemann zeta function'
@@ -3755,6 +3776,9 @@ symbols:
     meaning: 'the estimate of the input quantity $X_i$'
     volume: F2
     local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the $i$th result of one measurand'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the mole fraction of gas $i$ of a mixture
@@ -3816,6 +3840,23 @@ symbols:
   - latex: '\mathbf{c}'
     macro: '\mathbf{c}'
     meaning: 'the column of sensitivity coefficients'
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 8
+  - latex: 'w_i'
+    meaning: 'the weight of the result $x_i$ in a weighted mean, $1/u^2(x_i)$'
+    volume: F2
+  - latex: '\bar{x}_\mathrm{w}'
+    macro: '\bar{x}_\mathrm{w}'
+    meaning: 'the weighted mean of results'
+    concept: weighted-mean
+    volume: F2
+  - latex: 'R_\mathrm{B}'
+    macro: 'R_\mathrm{B}'
+    meaning: 'the Birge ratio, $\sqrt{\chi^2/(n - 1)}$'
+    concept: birge-ratio
+    volume: F2
+  - latex: 'u_{12}'
+    meaning: 'the covariance of two results, $u(x_1, x_2)$'
     volume: F2
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
@@ -4152,6 +4193,10 @@ symbols:
     macro: '\chi^2'
     meaning: the weighted sum of the squared residuals of a fit
     volume: Q1
+    local:
+      # F2 chapter 8, Combining measurements
+      - scope: F2/08-combining-measurements
+        meaning: 'the weighted sum of the squared residuals of a weighted mean'
   # Q1 Modern Physics, chapter 3
   - latex: '\alpha_\nu'
     macro: '\alpha_\nu'

@@ -1,0 +1,92 @@
+# F2, chapter 8, fig:cmb-difference. The compatibility of two results of g that share an error (sec:cmb-two-results,
+# ex:cmb-difference), computed from a formula, not simulated. x_1 is the phone pendulum, 9.808494 m/s^2 with
+# u = 0.0193009 m/s^2, and x_2 the falling ball of the lab, 9.690463 m/s^2 with u = 0.0289525 m/s^2 (simulated readings);
+# they share the class error of one steel tape, r = 0.0351. The covariance is r u_1 u_2, u^2(d) = u_1^2 + u_2^2 - 2 r u_1 u_2
+# (eq:cmb-u-difference) and zeta = d/u(d) (eq:cmb-zeta); the test is |zeta| <= 2 (eq:cmb-compatible). Unlike
+# compatible-results of Chapter 1, the figure has the correlation r, and it draws the bar for r = 0 beside the bar for
+# the r of the slider. The start, 9.80849 and 9.69046 m/s^2 with u = 0.0193 and 0.02895 m/s^2 and r = 0.035, is panels
+# (a) and (b) of the still picture figs/F2/f2-08-difference.py: u(d) = 0.0348 and 0.0342 m/s^2, zeta = -3.39 and -3.45.
+inputs:
+  - key: x1
+    label:
+      en: "Pendulum, <var>x</var><sub>1</sub> in m/s²"
+      vi: "Con lắc, <var>x</var><sub>1</sub> theo m/s²"
+    min: 9.6
+    max: 9.9
+    step: 0.00001
+    start: 9.80849
+  - key: u1
+    label:
+      en: "Standard uncertainty of <var>x</var><sub>1</sub>, <var>u</var><sub>1</sub> in m/s²"
+      vi: "Độ bất định chuẩn của <var>x</var><sub>1</sub>, <var>u</var><sub>1</sub> theo m/s²"
+    min: 0.001
+    max: 0.06
+    step: 0.00001
+    start: 0.0193
+  - key: x2
+    label:
+      en: "Falling ball, <var>x</var><sub>2</sub> in m/s²"
+      vi: "Bi rơi, <var>x</var><sub>2</sub> theo m/s²"
+    min: 9.6
+    max: 9.9
+    step: 0.00001
+    start: 9.69046
+  - key: u2
+    label:
+      en: "Standard uncertainty of <var>x</var><sub>2</sub>, <var>u</var><sub>2</sub> in m/s²"
+      vi: "Độ bất định chuẩn của <var>x</var><sub>2</sub>, <var>u</var><sub>2</sub> theo m/s²"
+    min: 0.001
+    max: 0.06
+    step: 0.00001
+    start: 0.02895
+  - key: r
+    label:
+      en: "Correlation coefficient of the shared error, <var>r</var>"
+      vi: "Hệ số tương quan của sai số chung, <var>r</var>"
+    min: -0.5
+    max: 0.95
+    step: 0.001
+    start: 0.035
+readout:
+  - key: d
+    label: "<var>d</var>"
+    unit: "m/s²"
+    digits: 4
+  - key: uind
+    label:
+      en: "<var>u</var>(<var>d</var>) for <var>r</var> = 0"
+      vi: "<var>u</var>(<var>d</var>) khi <var>r</var> = 0"
+    unit: "m/s²"
+    digits: 4
+  - key: ud
+    label: "<var>u</var>(<var>d</var>)"
+    unit: "m/s²"
+    digits: 4
+  - key: zind
+    label:
+      en: "<var>ζ</var> for <var>r</var> = 0"
+      vi: "<var>ζ</var> khi <var>r</var> = 0"
+    digits: 2
+  - key: zeta
+    label: "<var>ζ</var>"
+    digits: 2
+say:
+  compatible:
+    en: "Computed from a formula. |ζ| = |d|/u(d) is not more than 2: the two results are compatible."
+    vi: "Tính từ công thức. |ζ| = |d|/u(d) không lớn hơn 2: hai kết quả tương thích."
+  conflict:
+    en: "Computed from a formula. |ζ| = |d|/u(d) is more than 2: the two results are not compatible, a signal to look for a cause. A positive r makes u(d) smaller and the test stricter."
+    vi: "Tính từ công thức. |ζ| = |d|/u(d) lớn hơn 2: hai kết quả không tương thích, một tín hiệu để đi tìm nguyên nhân. Một r dương làm u(d) nhỏ hơn và phép kiểm tra chặt hơn."
+checks:
+  # the start: panels (a) and (b) of the still picture, u(d) = 0.0348 and 0.0342, zeta = -3.39 and -3.45
+  - in: {}
+    out: {d: -0.11803000000000097, uind: 0.034793569808227495, ud: 0.03422690535236862, zind: -3.392293479816805, zeta: -3.4484566683687303, say: conflict}
+  # ex:cmb-difference from the unrounded values of figs/F2/_f2_08.py: U_D_IND, U_D_COV and their zeta
+  - in: {x1: 9.808493914182916, u1: 0.019300867255377552, x2: 9.690462874165123, u2: 0.028952519406183607, r: 0.03514883512006452}
+    out: {d: -0.11803104001779374, uind: 0.03479614715417705, ud: 0.03422702009643043, zind: -3.392072101971924, zeta: -3.44847549349186, say: conflict}
+  # fig:cmb-two-results (a): the classmate's pendulum, 9.8160 with u = 0.0108, independent: zeta = 0.34
+  - in: {x1: 9.808493914182916, u1: 0.019300867255377552, x2: 9.816, u2: 0.0108, r: 0}
+    out: {ud: 0.022117040417056377, zeta: 0.3393802098085304, say: compatible}
+  # chk:cmb-two-results question 2: u_1 = 3, u_2 = 4 and r = 0.5 give u(d) = sqrt(13) = 3.61, against 5 for r = 0
+  - in: {x1: 9.7, u1: 0.03, x2: 9.7, u2: 0.04, r: 0.5}
+    out: {ud: 0.03605551275463989, uind: 0.05, zeta: 0, say: compatible}
