@@ -86,7 +86,7 @@ say:
   lost:
     en: "The rank is {r} and there are {k} groups, but no group holds T. No other quantity on the list has the dimension T, so the list cannot give the period. Put g back."
     vi: "Hạng là {r} và có {k} nhóm, nhưng không nhóm nào chứa T. Không đại lượng nào khác trong danh sách có thứ nguyên T, nên danh sách không cho được chu kì. Hãy đặt g trở lại."
-  noT:
+  without-t:
     en: "The period T is not on the list. The rank is {r} and there are {k} groups, but none of them can give the period."
     vi: "Chu kì T không có trong danh sách. Hạng là {r} và có {k} nhóm, nhưng không nhóm nào cho được chu kì."
   none:
@@ -105,7 +105,7 @@ checks:
     out: {n: 4, r: 3, k: 1, say: lost}
   # Without T: the groups of the other quantities only
   - in: {uT: 0}
-    out: {n: 4, r: 3, k: 1, say: noT}
+    out: {n: 4, r: 3, k: 1, say: without-t}
   # With the density and the viscosity of the air: seven quantities, the rank 3 and four groups
   - in: {ur: 1, ue: 1}
     out: {n: 7, r: 3, k: 4, say: count}

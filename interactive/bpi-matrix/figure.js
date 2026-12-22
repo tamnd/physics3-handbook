@@ -78,7 +78,7 @@ phbFigure("bpi-matrix", (function () {
       var s = solve(v), iT = s.cols.map(function (q) { return q[1]; }).indexOf("T");
       var withT = iT >= 0 && s.basis.some(function (x) { return x[iT] !== 0; });
       return { n: s.n, r: s.r, k: s.n - s.r,
-        say: s.n - s.r === 0 ? "none" : iT < 0 ? "noT" : withT ? "count" : "lost" };
+        say: s.n - s.r === 0 ? "none" : iT < 0 ? "without-t" : withT ? "count" : "lost" };
     },
     draw: function (v, m, t) {
       var en = t.lang !== "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
