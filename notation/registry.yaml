@@ -218,6 +218,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the width of a room or of a beach
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the weight of a stack of cases'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -607,6 +610,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the number of quantities'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the number of rowers, or of paper cases in a stack'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the number of photons per unit volume'
@@ -698,6 +704,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the wavelength of a wave on water'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the scale factor, the length of the body over the length of the model'
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: an eigenvalue
@@ -1362,6 +1371,19 @@ symbols:
     macro: 'h_2'
     meaning: 'the height of the lower mark above the hole'
     volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 6
+  - latex: 'L_\text{m}'
+    macro: 'L_\text{m}'
+    meaning: 'the length of a model'
+    volume: F1
+  - latex: 'v_\text{m}'
+    macro: 'v_\text{m}'
+    meaning: 'the speed of a model'
+    volume: F1
+  - latex: 'F_\text{m}'
+    macro: 'F_\text{m}'
+    meaning: 'the force on a model'
+    volume: F1
   - latex: 'R_\oplus'
     macro: 'R_\oplus'
     meaning: the equatorial radius of the Earth
@@ -1378,6 +1400,40 @@ symbols:
     local:
       - scope: F2
         meaning: the degrees of freedom of an uncertainty
+      - scope: F1
+        meaning: the kinematic viscosity of a fluid, its viscosity over its density
+  - latex: '\mathrm{Ma}'
+    macro: '\mathrm{Ma}'
+    meaning: 'the Mach number'
+    volume: F1
+  - latex: '\mathrm{Fr}'
+    macro: '\mathrm{Fr}'
+    meaning: 'the Froude number'
+    volume: F1
+  - latex: 'v_\text{hull}'
+    macro: 'v_\text{hull}'
+    meaning: 'the hull speed of a ship'
+    volume: F1
+  - latex: 'C_\mathrm{T}'
+    macro: 'C_\mathrm{T}'
+    meaning: 'the total drag coefficient of a hull, with the wetted area'
+    volume: F1
+  - latex: 'C_\mathrm{F}'
+    macro: 'C_\mathrm{F}'
+    meaning: 'the friction part of the drag coefficient of a hull'
+    volume: F1
+  - latex: 'C_\mathrm{R}'
+    macro: 'C_\mathrm{R}'
+    meaning: 'the residual part of the drag coefficient of a hull'
+    volume: F1
+  - latex: '\mathrm{We}'
+    macro: '\mathrm{We}'
+    meaning: 'the Weber number'
+    volume: F1
+  - latex: 'v_\text{t}'
+    macro: 'v_\text{t}'
+    meaning: 'the terminal speed'
+    volume: F1
   - latex: 'm_X'
     macro: 'm_X'
     meaning: the apparent magnitude in the band $X$
@@ -1518,6 +1574,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the dimensionless constant of the blast law'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the wetted area of a hull'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the irradiance of sunlight above the air at 1 au
