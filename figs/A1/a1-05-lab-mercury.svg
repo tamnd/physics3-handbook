@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.85pt" height="179.57pt" viewBox="0 0 374.85 179.57">
 <!-- figure a1-05-lab-mercury from figs/A1/a1-05-lab-mercury.py, function mercury; fig:spc-lab-mercury -->
-<metadata id="m3-figure">{"name": "a1-05-lab-mercury", "source": "figs/A1/a1-05-lab-mercury.py", "function": "mercury", "labels": ["fig:spc-lab-mercury"], "sha256": "8ae5ad7c60da2bc460547088b3a6f6ca8b3676bf9bf4bb942e7c45dd1d548b16", "alt": "A simulated row of a photo, not a measurement: brightness against the pixel x from 1400 to 2800. Five narrow peaks are marked with their wavelengths in nanometres and their pixels: 404.7 at 1512, 435.8 at 1643, 546.1 at 2091, the highest, and the close pair 577.0 and 579.1 at 2220 and 2228. Lower unmarked peaks of the phosphor stand near 1853, 2082 (beside the green line) and 2259, and a tall one near 2361, with a low broad band near 1700. Above the plot a strip shows the same row in colour, from violet on the left to red on the right, bright at the peaks and pale between them."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-lab-mercury", "source": "figs/A1/a1-05-lab-mercury.py", "function": "mercury", "labels": ["fig:spc-lab-mercury"], "sha256": "a6253ca6405a453669b945805a0db88851342090cc3a0d4d473d25f6641ec31f", "alt": "A simulated row of a photo, not a measurement: brightness against the pixel x from 1400 to 2800. Five narrow peaks are marked with their wavelengths in nanometres and their pixels: 404.7 at 1512, 435.8 at 1643, 546.1 at 2091, the highest, and the close pair 577.0 and 579.1 at 2220 and 2228. Lower unmarked peaks of the phosphor stand near 1853, 2082 (beside the green line) and 2259, and a tall one near 2361, with a low broad band near 1700. Above the plot a strip shows the same row in colour, from violet on the left to red on the right, bright at the peaks and pale between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -550,17 +550,17 @@
 <use xlink:href="#glyph-2-11" x="20.641" y="15.032"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-3" x="33.296" y="132.016"/>
-<use xlink:href="#glyph-1-4" x="37.455" y="132.016"/>
-<use xlink:href="#glyph-1-3" x="41.615" y="132.016"/>
-<use xlink:href="#glyph-1-5" x="45.774" y="132.016"/>
-<use xlink:href="#glyph-1-6" x="47.742" y="132.016"/>
+<use xlink:href="#glyph-1-3" x="44.995" y="122.769"/>
+<use xlink:href="#glyph-1-4" x="49.155" y="122.769"/>
+<use xlink:href="#glyph-1-3" x="53.314" y="122.769"/>
+<use xlink:href="#glyph-1-5" x="57.474" y="122.769"/>
+<use xlink:href="#glyph-1-6" x="59.441" y="122.769"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-7" x="32.012" y="137.212"/>
-<use xlink:href="#glyph-1-8" x="36.171" y="137.212"/>
-<use xlink:href="#glyph-1-7" x="40.331" y="137.212"/>
-<use xlink:href="#glyph-1-9" x="44.49" y="137.212"/>
+<use xlink:href="#glyph-1-7" x="45.979" y="130.535"/>
+<use xlink:href="#glyph-1-8" x="50.139" y="130.535"/>
+<use xlink:href="#glyph-1-7" x="54.298" y="130.535"/>
+<use xlink:href="#glyph-1-9" x="58.458" y="130.535"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-3" x="73.642" y="81.103"/>

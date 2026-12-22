@@ -41,4 +41,4 @@ def balmer_inverse(c):
     for n, x, y in zip((3, 4, 5, 6), XS[:4], YS[:4], strict=True):
         c.label(g(x, y), rf"n = {n}", pos="above right", size="footnotesize")
     c.point(g(0, ICEPT), r=2.2, color="accent")
-    c.label(g(0, ICEPT), r"1/B", pos="right", color="accent", gap=5)
+    c.label(g(0, ICEPT), r"1/B", pos="above right", color="accent", gap=7)

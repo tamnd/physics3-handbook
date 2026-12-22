@@ -82,17 +82,17 @@ def newton_prism(c):
     c.path([(HOLE_X, HOLE[1] + 0.05), (HOLE_X, 1.4)], color="ink", width=2.0)
     c.text((HOLE_X, 1.4), "shutter", pos="above", gap=2)
     start = HOLE - 0.7 * D_IN
-    c.path([start, P_IN], color="series4", width=1.6)
+    c.path([start, P_IN], color="ink", width=1.6)
     c.text(start, "sunlight", pos="left", gap=3)
     c.text((HOLE_X, HOLE[1] - 0.05), "hole", pos="below right", gap=2)
     # the prism
     c.polygon([A, B, C], fill="series1!12", color="ink", width=style.VECTOR)
-    c.text(C, "prism", pos="right", gap=4)
+    c.text((B + C) / 2, "prism", pos="below", gap=4)
     # the rays inside and beyond
     for nm in WAVES:
         q, w = RAYS[nm]
         col = s.spectrum_colour(nm)
-        c.path([P_IN, q], color=col, width=0.5)
+        c.path([P_IN, q], color="ink!45", width=0.5)
         c.path([q, w], color=col, width=0.7)
     # the wall and the band of colours on it
     lo, hi = RAYS[400][1][1], RAYS[700][1][1]

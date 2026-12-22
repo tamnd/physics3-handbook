@@ -16,7 +16,7 @@ L = letters()
 HL = {int(r["n_upper"]): r["obs_wl_nm"] for r in h_lines("Balmer")}
 MARKS = [("K", L["K"]), ("H", L["H"]), ("h", HL[6]), ("F", HL[4]), ("b", L["b2"]), ("E", L["E2"]),
          ("D", L["D2"]), ("C", HL[3]), ("B (air)", 686.9)]
-SIDE = {"K": "above left", "H": "above right"}  # the two letters 3.5 nm apart
+SIDE = {"K": "above", "H": "above right"}  # the two letters 3.5 nm apart
 ROWS = [(380.0, 540.0), (540.0, 700.0)]
 DATA = [atlas(lo, hi, 0.05) for lo, hi in ROWS]
 
@@ -44,5 +44,6 @@ def fraunhofer_solar(c):
         g.curve((xs, ys), color="ink", width=0.35)
         for name, w in MARKS:
             if lo <= w <= hi:
-                c.segment(g(w, 1.04), g(w, 1.12), color="accent", width=style.CTRL)
-                c.text(g(w, 1.12), name, pos=SIDE.get(name, "above"), gap=1, color="accent")
+                b0 = 1.12 if k == 0 else 1.04  # above the label of the axis in the top row
+                c.segment(g(w, b0), g(w, b0 + 0.08), color="accent", width=style.CTRL)
+                c.text(g(w, b0 + 0.08), name, pos=SIDE.get(name, "above"), gap=1, color="accent")

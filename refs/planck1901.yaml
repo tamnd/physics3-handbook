@@ -1,6 +1,6 @@
 key: planck1901
 type: article
-authors: [Max Planck]
+authors: [M. Planck]
 title: "Ueber das Gesetz der Energieverteilung im Normalspectrum"
 journal: Annalen der Physik
 volume: 309
@@ -9,4 +9,4 @@ year: 1901
 pages: 553-563
 doi: 10.1002/andp.19013090310
 open: true
-note: "Planck's derivation of his law of the spectrum of a black body, with the energy of a resonator in elements h nu. A1 Chapter 5 cites it for the law of the curve of a black body. Public domain."
+note: "The full paper of the law of radiation, with the first values of h and k from the measurements of Lummer and Pringsheim and of Kurlbaum, and the values of the Avogadro constant and the elementary charge that follow. Public domain."

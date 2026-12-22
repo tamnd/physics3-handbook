@@ -47,7 +47,7 @@ def mercury(c):
     c.polygon([g(X0, 0) + (0, y0), g(X1, 0) + (0, y0), g(X1, 0) + (0, y1), g(X0, 0) + (0, y1)], color="ink",
               width=style.AXIS)
     c.text(g(X0, 0) + (0, (y0 + y1) / 2), "photo", pos="left", gap=3)
-    tags = (("404.7", "left"), ("435.8", "above"), ("546.1", "above"))
+    tags = (("404.7", "above"), ("435.8", "above"), ("546.1", "above"))
     for (t, pos), x in zip(tags, k.HG_READ):
         top = float(k.tube(np.array([float(x)]))[0]) / TOP * 0.82
         if pos == "left":

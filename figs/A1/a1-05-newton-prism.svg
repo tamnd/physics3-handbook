@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.32pt" height="137.11pt" viewBox="0 0 323.32 137.11">
 <!-- figure a1-05-newton-prism from figs/A1/a1-05-newton-prism.py, function newton_prism; fig:spc-newton-prism -->
-<metadata id="m3-figure">{"name": "a1-05-newton-prism", "source": "figs/A1/a1-05-newton-prism.py", "function": "newton_prism", "labels": ["fig:spc-newton-prism"], "sha256": "738edc44eae4aed61d672867331a20568f7bdf7d00c9f9cf1f1f332981423db8", "alt": "A sketch, not to scale. A narrow beam of sunlight enters a dark room through a small hole in the shutter on the left and rises to a triangular glass prism. Inside the prism the beam splits a little, and beyond it the colours fan out downwards to the far wall on the right, where they make a band from red at the top to violet at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-newton-prism", "source": "figs/A1/a1-05-newton-prism.py", "function": "newton_prism", "labels": ["fig:spc-newton-prism"], "sha256": "0431d2bb3faf8be9feb34ade53d5b03fcb201ea03cff272eac6d2cec600a4e70", "alt": "A sketch, not to scale. A narrow beam of sunlight enters a dark room through a small hole in the shutter on the left and rises to a triangular glass prism. Inside the prism the beam splits a little, and beyond it the colours fan out downwards to the far wall on the right, where they make a band from red at the top to violet at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,23 +62,23 @@
 </defs>
 <path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 88.41 -91.39 L 88.41 -67.1 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 88.41 -63.89 L 88.41 -14.4 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="1.594" stroke="#86198f" stroke-miterlimit="10" d="M 67.3 -73.19 L 165.4 -37.47 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="1.594" stroke="#1f2328" stroke-miterlimit="10" d="M 67.3 -73.19 L 165.4 -37.47 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="#e4eafa" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 175.04 -20.81 L 155.79 -54.14 L 194.29 -54.14 Z M 175.04 -20.81 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#6e00a6" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.93 -37.96 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.93 -37.96 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#6e00a6" stroke-miterlimit="10" d="M 184.93 -37.96 L 322.64 -106.47 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#0033ff" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.82 -37.73 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.82 -37.73 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#0033ff" stroke-miterlimit="10" d="M 184.82 -37.73 L 322.64 -97.34 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#00ffff" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.74 -37.61 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.74 -37.61 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#00ffff" stroke-miterlimit="10" d="M 184.74 -37.61 L 322.64 -92.38 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#49ff00" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.68 -37.5 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.68 -37.5 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#49ff00" stroke-miterlimit="10" d="M 184.68 -37.5 L 322.64 -88.7 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#dbff00" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.62 -37.42 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.62 -37.42 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#dbff00" stroke-miterlimit="10" d="M 184.62 -37.42 L 322.64 -85.86 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#ff8900" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.6 -37.36 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.6 -37.36 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#ff8900" stroke-miterlimit="10" d="M 184.6 -37.36 L 322.64 -83.62 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#ff0000" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.57 -37.3 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.57 -37.3 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#ff0000" stroke-miterlimit="10" d="M 184.57 -37.3 L 322.64 -81.81 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
-<path fill="none" stroke-width="0.498" stroke="#ff0000" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.54 -37.25 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
+<path fill="none" stroke-width="0.498" stroke="#9a9c9e" stroke-miterlimit="10" d="M 165.4 -37.47 L 184.54 -37.25 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="0.697" stroke="#ff0000" stroke-miterlimit="10" d="M 184.54 -37.25 L 322.64 -80.02 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 322.64 -135.35 L 322.64 -51.14 " transform="matrix(0.994, 0, 0, -0.994, -28.19, -0.829)"/>
 <path fill="#6e00a6" d="M 289.81 104.95 L 292.37 104.95 L 292.37 104.45 L 289.81 104.45 Z M 289.81 104.95 "/>
@@ -167,11 +167,11 @@
 <use xlink:href="#glyph-0-4" x="74.379" y="75.144"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="170.5" y="54.804"/>
-<use xlink:href="#glyph-0-5" x="175.123" y="54.804"/>
-<use xlink:href="#glyph-0-8" x="178.437" y="54.804"/>
-<use xlink:href="#glyph-0-0" x="180.852" y="54.804"/>
-<use xlink:href="#glyph-0-12" x="184.326" y="54.804"/>
+<use xlink:href="#glyph-0-11" x="135.291" y="64.382"/>
+<use xlink:href="#glyph-0-5" x="139.914" y="64.382"/>
+<use xlink:href="#glyph-0-8" x="143.228" y="64.382"/>
+<use xlink:href="#glyph-0-0" x="145.643" y="64.382"/>
+<use xlink:href="#glyph-0-12" x="149.117" y="64.382"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="284.658" y="46.218"/>

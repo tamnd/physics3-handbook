@@ -29,7 +29,7 @@ Các vạch D của natri trong atlas Kitt Peak của Mặt Trời nhìn như m�
 :::
 
 ::: figure fig:spc-mis-doppler-colour {fig=a1-05-mis-doppler-colour width=1}
-Ánh sáng phát ra của một vật đen ở 5772 K theo định luật Planck, mỗi đường cong chia cho đỉnh của chính nó, theo bước sóng. Đường cong của một nguồn đi ra xa với tốc độ $\qty{100}{km/s}$ nằm trùng lên đường cong khi đứng yên: đỉnh của nó chỉ dời $\qty{0.2}{nm}$. Chỉ một dịch chuyển đỏ 0,1, như với một thiên hà ở xa, mới dời đỉnh đi $\qty{50}{nm}$, từ $\qty{502}{nm}$ đến $\qty{552}{nm}$. Dải tô màu là ánh sáng khả kiến.
+Ánh sáng phát ra của một vật đen ở 5772 K theo định luật Planck, mỗi đường cong chia cho đỉnh của chính nó, theo bước sóng. Đường cong của một nguồn đi ra xa với tốc độ $\qty{100}{km/s}$ nằm trùng lên đường cong khi đứng yên: đỉnh của nó chỉ dời $\qty{0.2}{nm}$. Chỉ một dịch chuyển đỏ 0,1, như với một thiên hà ở xa, mới dời đỉnh đi $\qty{50}{nm}$, từ $\qty{502}{nm}$ đến $\qty{552}{nm}$. Dải tô màu là ánh sáng nhìn thấy.
 :::
 
 ::: misconception mis:spc-hot-gas (Một chất khí nóng luôn cho một quang phổ liên tục)

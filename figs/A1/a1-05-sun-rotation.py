@@ -43,7 +43,7 @@ def sun_rotation(c):
     f = ph.Frame(c, (X0, X1), (Y0, Y1), box=(2.3, -0.9, 4.7, 0.85))
     f.axes(r"\lambda", "F", "nm", "", xticks=[656.20, 656.24, 656.28, 656.32, 656.36],
            xticklabels=["656.20", "656.24", "656.28", "656.32", "656.36"], yticks=[0.2, 0.3, 0.4, 0.5, 0.6], over=0.12)
-    c.path([f(CORE[0], Y0), f(CORE[0], Y1)], color="muted", width=0.6, dash="dashed")
+    c.path([f(CORE[0], Y0), f(CORE[0], 0.48)], color="muted", width=0.6, dash="dashed")
     for s, col, dash in ((-DL, "series1", "solid"), (DL, "series2", "dashed")):
         pts = [(x + s, y) for x, y in SEL if X0 <= x + s <= X1 and y <= Y1]
         c.path(f.pts([p[0] for p in pts], [p[1] for p in pts]), color=col, width=1.0, dash=dash)
