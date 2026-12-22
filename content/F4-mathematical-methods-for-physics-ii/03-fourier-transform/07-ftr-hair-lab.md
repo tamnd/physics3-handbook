@@ -2,7 +2,7 @@
 title: "Lab: the width of a hair"
 ---
 
-The opening asked what the row of spots behind a hair can tell. This lab measures the width of a hair from the spacing of its dark spots. It needs a pointer, a tape measure and a sheet of paper. By @eq:ftr-slit and Babinet's principle of @sec:ftr-diffraction, the dark spots lie at
+The opening asked what the row of spots behind a hair can tell. One answer is the width of the hair. This lab measures it from the spacing of the dark spots, with a pointer, a tape measure and a sheet of paper. By @eq:ftr-slit and Babinet's principle of @sec:ftr-diffraction, the dark spots lie at
 $$ y_n = n\,\frac{\lambda L}{d} , \qquad n = \pm 1, \pm 2, \dots , $$ {#eq:ftr-hair-spots}
 if the wall is in the far field and the angles are small. The slope of $y_n$ against $n$ gives $d$, and a second distance $L$ tests the rule itself.
 
@@ -51,7 +51,7 @@ The relative standard uncertainties are $0.0019$ from the slope, $0.0020$ from $
 
 ## What the lab shows
 
-The ratio of the slopes is $22.626/13.615 = 1.6618$, and the ratio of the distances is $2.500/1.500 = 1.6667$. They differ by $0.29\,\%$. The wavelength cancels in the ratio, so its uncertainty comes only from the slopes and the distances: $0.48\,\%$ in all. The spacing grows in proportion to $L$ within the uncertainty, as the far field @eq:ftr-fraunhofer says. The wall at \qty{1.5}{m} is some 190 times $d^2/\lambda = \qty{7.9}{mm}$, so both distances are far.
+The ratio of the slopes, $22.626/13.615 = 1.6618$, differs by $0.29\,\%$ from the ratio of the distances, $2.500/1.500 = 1.6667$. The wavelength cancels in the ratio, so its uncertainty comes only from the slopes and the distances: $0.48\,\%$ in all. The spacing grows in proportion to $L$ within the uncertainty, as the far field @eq:ftr-fraunhofer says. The wall at \qty{1.5}{m} is some 190 times $d^2/\lambda = \qty{7.9}{mm}$, so both distances are far.
 
 The width of the hair is known to $1.6\,\%$, and almost all of it comes from the wavelength on the label. A pointer of \qty{650}{nm} may be off by \qty{10}{nm}, and nothing in the pattern can tell. A wavelength measured with a grating of known spacing would bring the uncertainty down to that of the fit and of $L$, near $0.3\,\%$. The intercepts show where the eye put the centre, less than a millimetre off, and the fit does not care.
 

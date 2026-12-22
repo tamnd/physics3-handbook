@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about the transform, about diffraction and about samples are common. Each one below comes with the evidence against it.
+Six wrong ideas about the transform, about diffraction and about samples are common, so each one below comes with the evidence against it.
 
 ::: misconception mis:ftr-real-signal (A real signal has a real transform)
 A real signal has a transform whose values at $\omega$ and $-\omega$ are complex conjugates (@eq:ftr-real). The transform is real only when the signal is also even in $t$. The decay $e^{-\gamma t}$ from $t = 0$ has $1/(\gamma + i\omega)$, which is complex at every $\omega \ne 0$ (@sec:ftr-pulses). A delay of an even pulse multiplies its real transform by $e^{-i\omega t_0}$ (@eq:ftr-shift): the size stays and the phase turns.
@@ -17,7 +17,7 @@ The rule $\Delta t\,\Delta\omega \ge 1/2$ is a property of the transform, true o
 :::
 
 ::: misconception mis:ftr-narrow-slit-narrow-pattern (A narrower slit gives a narrower pattern)
-The pattern of a slit of width $d$ has its dark places $\lambda L/d$ apart on the wall (@eq:ftr-slit). Halving the slit doubles the spacing. This is the scaling rule @eq:ftr-scaling in space: a narrow aperture has a wide transform. A pinhole spreads the light into a wide disc, and a wide beam stays narrow (@eq:ftr-beam-spread).
+The pattern of a slit of width $d$ has its dark places $\lambda L/d$ apart on the wall (@eq:ftr-slit). Halving the slit doubles the spacing, which is the scaling rule @eq:ftr-scaling in space: a narrow aperture has a wide transform. A pinhole spreads the light into a wide disc, and a wide beam stays narrow (@eq:ftr-beam-spread).
 :::
 
 ::: misconception mis:ftr-hair-opposite (A hair gives the opposite pattern to a slit, dark where the slit is bright)
@@ -25,5 +25,5 @@ The amplitude behind a hair is the beam minus the amplitude of a slit, by @eq:ft
 :::
 
 ::: misconception mis:ftr-samples-lose-between (Samples always lose what happens between them)
-A signal with no frequency at or above half the sampling rate is fixed at every time by its samples. The sum of sincs @eq:ftr-reconstruction gives it. What the samples lose is the part of the spectrum above half the rate, which folds back onto the band (@sec:ftr-sampling). For a Gaussian pulse sampled at steps of $\sigma$, the sum of the samples gives the area to $5 \times 10^{-9}$ (@ex:ftr-gauss-sampling).
+A signal with no frequency at or above half the sampling rate is fixed at every time by its samples, through @eq:ftr-reconstruction. What the samples lose is the part of the spectrum above half the rate, which folds back onto the band (@sec:ftr-sampling). For a Gaussian pulse sampled at steps of $\sigma$, the sum of the samples gives the area to $5 \times 10^{-9}$ (@ex:ftr-gauss-sampling).
 :::

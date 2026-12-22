@@ -2,11 +2,11 @@
 title: Diffraction as a transform
 ---
 
-The chapter began with a hair in a laser beam and a row of spots on the wall. Why should that row be a Fourier transform? The answer needs only the sum of waves of the opening and the integral @eq:ftr-transform. The place across the beam takes the role of the time. E3, Chapter 10 treats diffraction as optics. Here we read the same patterns as transforms, so that the rules of @sec:ftr-rules give them in a line or two.
+The chapter began with a hair in a laser beam and a row of spots on the wall. Why should that row be a Fourier transform? The answer needs only a sum of waves and the integral @eq:ftr-transform, with the place across the beam in the role of the time. E3, Chapter 10 treats diffraction as optics. Here we read the same patterns as transforms, and the rules of @sec:ftr-rules give each of them in a line or two.
 
 ## The far field is a transform
 
-Let a plane wave of the wavelength $\lambda$ fall on a screen across its path. The screen lets through the amplitude $a(x)$ at the height $x$. A slit has $a = 1$ in the opening and $0$ elsewhere. Each strip $\mathrm{d}x$ of the opening sends a wave towards a far point in the direction $\theta$ (@fig:ftr-fraunhofer). The path from the height $x$ is shorter than the path from $x = 0$ by $x\sin\theta$. For a wave $e^{ikr}$, with $k = 2\pi/\lambda$, that brings the factor $e^{-ikx\sin\theta}$. Adding the strips gives
+Let a plane wave of the wavelength $\lambda$ fall on a screen that lets through the amplitude $a(x)$ at the height $x$. A slit, for instance, has $a = 1$ in the opening and $0$ elsewhere. Each strip $\mathrm{d}x$ of the opening sends a wave towards a far point in the direction $\theta$ (@fig:ftr-fraunhofer). The path from $x$ is shorter by $x\sin\theta$ than the path from $x = 0$, which brings the factor $e^{-ikx\sin\theta}$ for a wave $e^{ikr}$ with $k = 2\pi/\lambda$. Adding the strips gives
 $$ E(\theta) \propto \int_{-\infty}^{\infty} a(x)\,e^{-ikx\sin\theta}\,\mathrm{d}x = \tilde{a}(k\sin\theta) , \qquad I(\theta) \propto |\tilde{a}(k\sin\theta)|^2 . $$ {#eq:ftr-fraunhofer}
 The light far away is the transform of the screen, read at the wave number $q = k\sin\theta$. A fine detail of the screen, of a high wave number, sends light to a large angle. On a wall at the distance $L$, the place $y = L\tan\theta$ is close to $L\sin\theta$ for small angles, so the wall shows $|\tilde{a}|^2$ at $q = 2\pi y/(\lambda L)$.
 
@@ -14,7 +14,7 @@ The light far away is the transform of the screen, read at the wave number $q = 
 The waves from two strips of a screen, at the heights $0$ and $x$, towards a far point in the direction $\theta$. The path from $x$ is shorter by $x\sin\theta$ (the short side of the shaded triangle), so its phase differs by $kx\sin\theta$.
 :::
 
-The sum treats the waves from the strips as parallel, so it holds when the wall is far away. A screen of width $d$ needs $L \gg d^2/\lambda$. For the hair of the opening, $d^2/\lambda$ is about \qty{1}{cm}, and a wall at \qty{2.5}{m} is far enough. A lens brings the far field to its focal plane at any distance, and E3, Chapter 11 builds Fourier optics on that.
+The sum treats the waves from the strips as parallel, so it holds only on a far wall: $L \gg d^2/\lambda$ for a screen of width $d$. For the hair of the opening $d^2/\lambda$ is about \qty{1}{cm}, and a wall at \qty{2.5}{m} is far enough. A lens brings the far field to its focal plane at any distance, and E3, Chapter 11 builds Fourier optics on that.
 
 ## One slit and one hair
 
@@ -22,7 +22,7 @@ A slit of width $d$ has the aperture of a rectangle, so by @eq:ftr-rect
 $$ \tilde{a}(q) = d\operatorname{sinc}\frac{qd}{2} , \qquad I(\theta) = I_0\operatorname{sinc}^2\frac{\pi d\sin\theta}{\lambda} . $$ {#eq:ftr-slit}
 The dark places fall where $\sin\theta = n\lambda/d$ for $n = \pm 1, \pm 2, \dots$, and on the wall they lie $\lambda L/d$ apart. This is the pattern of @fig:ftr-opening. The narrower the slit, the wider the pattern, as the scaling rule @eq:ftr-scaling says.
 
-A hair is the opposite of a slit. It stops the light in a strip of width $d$ and lets the rest of the beam pass. If the beam has the profile $b(x)$, the hair leaves $a = b - b\,r$, where $r$ is the rectangle of the slit. The beam hardly changes across the hair, so $b\,r$ is close to $b(0)\,r$, and by linearity
+A hair is the opposite of a slit, stopping the light in a strip of width $d$ and letting the rest of the beam by. If the beam has the profile $b(x)$, the hair leaves $a = b - b\,r$, where $r$ is the rectangle of the slit. The beam hardly changes across the hair, so $b\,r$ is close to $b(0)\,r$, and by linearity
 $$ \tilde{a}_{\text{hair}}(q) \approx \tilde{b}(q) - b(0)\,d\operatorname{sinc}\frac{qd}{2} . $$ {#eq:ftr-babinet}
 The beam is wide, a millimetre or more, so $\tilde{b}$ is narrow and gives only the bright spot in the middle of the wall. Away from it the hair and the slit have the same $|\tilde{a}|^2$: the same dark places, $\lambda L/d$ apart (@fig:ftr-babinet). This is Babinet's principle, and it is why a hair can stand in for a slit.
 
@@ -58,7 +58,7 @@ The two slits are a convolution: one slit convolved with two points $s$ apart. I
 
 ## The spread of a beam
 
-The width rule @eq:ftr-width-rule holds in space for $a(x)$ and $\tilde{a}(q)$: $\Delta x\,\Delta q \ge 1/2$. With $q = k\sin\theta$, a beam that is narrow across must spread in angle. A laser beam has a Gaussian profile, the shape with the least spread. If its intensity falls as $e^{-2x^2/w^2}$, the amplitude is a Gaussian with $\sigma = w/\sqrt{2}$, and @eq:ftr-gaussian gives the intensity in the far field as $e^{-w^2q^2/2}$. This falls to $e^{-2}$ of its peak at $q = 2/w$, so the beam spreads at the angle
+The width rule @eq:ftr-width-rule holds in space for $a(x)$ and $\tilde{a}(q)$: $\Delta x\,\Delta q \ge 1/2$. A beam that is narrow across must therefore spread in angle, since $q = k\sin\theta$. A laser beam has a Gaussian profile, the shape with the least spread. If its intensity falls as $e^{-2x^2/w^2}$, the amplitude is a Gaussian with $\sigma = w/\sqrt{2}$, and @eq:ftr-gaussian gives the intensity in the far field as $e^{-w^2q^2/2}$. This falls to $e^{-2}$ of its peak at $q = 2/w$, so the beam spreads at the angle
 $$ \theta \approx \frac{\lambda}{\pi w} . $$ {#eq:ftr-beam-spread}
 A pointer with $w = \qty{0.5}{mm}$ at \qty{650}{nm} spreads at $\qty{4.1e-4}{rad}$, so the radius of its spot grows by about \qty{1}{mm} on a wall at \qty{2.5}{m}. That spot is the bright middle of the hair pattern in @fig:ftr-babinet. A wider beam spreads less, and @exr:ftr-beam-moon sends one to the Moon.
 

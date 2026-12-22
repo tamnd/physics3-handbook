@@ -12,7 +12,7 @@ Which periodic function is it? Add up the copies of the true spectrum, $P(\omega
 $$ \frac{1}{\omega_\mathrm{s}}\int_{0}^{\omega_\mathrm{s}} P(\omega)\,e^{i\omega nT_\mathrm{s}}\,\mathrm{d}\omega = \frac{1}{\omega_\mathrm{s}}\int_{-\infty}^{\infty}\tilde{f}(\omega)\,e^{i\omega nT_\mathrm{s}}\,\mathrm{d}\omega = \frac{2\pi}{\omega_\mathrm{s}}\,f(nT_\mathrm{s}) = T_\mathrm{s}f_n . $$
 The second step is the inverse @eq:ftr-inverse at $t = nT_\mathrm{s}$. So the series of $P$ is $T_\mathrm{s}S$:
 $$ T_\mathrm{s}\sum_{n} f(nT_\mathrm{s})\,e^{-i\omega nT_\mathrm{s}} = \sum_{m} \tilde{f}(\omega - m\omega_\mathrm{s}) . $$ {#eq:ftr-copies}
-The samples know the spectrum only through the sum of its copies, $\omega_\mathrm{s}$ apart (@fig:ftr-sample-copies). This is the mirror of @sec:ftr-series-to-transform. There a pulse repeated in the time gave lines in the frequency. Here samples taken in the time repeat the spectrum.
+The samples know the spectrum only through the sum of its copies, $\omega_\mathrm{s}$ apart (@fig:ftr-sample-copies). This mirrors @sec:ftr-series-to-transform, where a pulse repeated in the time gave lines in the frequency; here samples taken in the time repeat the spectrum.
 
 ::: figure fig:ftr-sample-copies {fig=f4-03-sample-copies width=1}
 The spectrum of samples of the Gaussian pulse $e^{-t^2/2\sigma^2}$, the right side of @eq:ftr-copies divided by $\sigma\sqrt{2\pi}$, against $\omega\sigma$. (a) With $T_\mathrm{s} = \sigma$ the copies (thin) lie $2\pi/\sigma$ apart and hardly touch. Their sum (accent) equals the true spectrum (dashed) between the marks at $\pm\omega_\mathrm{s}/2$. (b) With $T_\mathrm{s} = 2\sigma$ the copies lie $\pi/\sigma$ apart and overlap, and the sum stands above the true spectrum near $\pm\omega_\mathrm{s}/2$.
@@ -20,15 +20,15 @@ The spectrum of samples of the Gaussian pulse $e^{-t^2/2\sigma^2}$, the right si
 
 ## The sampling theorem
 
-Suppose the spectrum is zero for $|\omega| \ge \omega_\mathrm{max}$, and the rate is high enough that $\omega_\mathrm{s} > 2\omega_\mathrm{max}$. Then the copies do not overlap. Between $-\omega_\mathrm{s}/2$ and $\omega_\mathrm{s}/2$ only the copy with $m = 0$ is present, so $\tilde{f} = T_\mathrm{s}S$ there and zero outside. The inverse @eq:ftr-inverse now gives $f$ at every time:
+When can the copies be pulled apart again? They do not overlap when the spectrum is zero for $|\omega| \ge \omega_\mathrm{max}$ and the rate is high enough that $\omega_\mathrm{s} > 2\omega_\mathrm{max}$. Between $-\omega_\mathrm{s}/2$ and $\omega_\mathrm{s}/2$ only the copy with $m = 0$ is present, so $\tilde{f} = T_\mathrm{s}S$ there and zero outside. The inverse @eq:ftr-inverse now gives $f$ at every time:
 $$ f(t) = \frac{T_\mathrm{s}}{2\pi}\sum_{n} f_n\int_{-\omega_\mathrm{s}/2}^{\omega_\mathrm{s}/2} e^{i\omega(t - nT_\mathrm{s})}\,\mathrm{d}\omega = \sum_{n} f(nT_\mathrm{s})\,\operatorname{sinc}\frac{\pi(t - nT_\mathrm{s})}{T_\mathrm{s}} . $$ {#eq:ftr-reconstruction}
-The integral is the one of the rectangle in @eq:ftr-rect, with the time and the frequency swapped. Each sample carries a sinc that is $1$ at its own time and $0$ at every other sample time. The sincs add up to the curve between the samples (@fig:ftr-reconstruct). In the frequency $\nu$ the condition reads $\nu_\mathrm{s} > 2\nu_\mathrm{max}$. A signal with no frequency at or above half the sampling rate is fixed by its samples. This is the **sampling theorem**, which Shannon stated for engineers in 1949 [@shannon1949].
+The integral is the one of the rectangle in @eq:ftr-rect, with the time and the frequency swapped. Each sample carries a sinc that is $1$ at its own time and $0$ at every other sample time. The sincs add up to the curve between the samples (@fig:ftr-reconstruct). In the frequency $\nu$ the condition reads $\nu_\mathrm{s} > 2\nu_\mathrm{max}$: a signal with no frequency at or above half the sampling rate is fixed by its samples. This is the **sampling theorem**, which Shannon stated for engineers in 1949 [@shannon1949].
 
 ::: figure fig:ftr-reconstruct {fig=f4-03-reconstruct width=1}
 The sum @eq:ftr-reconstruction for a signal with no frequency at or above $\nu_\mathrm{s}/2$, against $t/T_\mathrm{s}$. (a) The samples (dots) and the sinc that each one carries (thin). (b) The sum of the sincs (accent) passes through every sample and follows the signal (dashed) between them.
 :::
 
-The sincs fall only as $1/t$, so a sample far away still counts. A real recorder never has the whole sum. It uses a filter that falls faster, and a rate a little above $2\nu_\mathrm{max}$ gives the filter room. A CD samples at \qty{44.1}{kHz} for sound up to about \qty{20}{kHz}, which leaves a gap of \qty{2.05}{kHz} below half the rate.
+The sincs fall only as $1/t$, so a sample far away still counts, and a real recorder never has the whole sum. It uses a filter that falls faster instead, and a rate a little above $2\nu_\mathrm{max}$ gives the filter room. A CD samples at \qty{44.1}{kHz} for sound up to about \qty{20}{kHz}, which leaves a gap of \qty{2.05}{kHz} below half the rate.
 
 ## Aliasing as overlapping copies
 
@@ -50,9 +50,9 @@ The rate must be above $\nu_\mathrm{s} = \qty{1.673}{kHz}$. (b) At $\omega = 0$,
 
 A computer has $N$ samples, $f_0$ to $f_{N-1}$, and computes the discrete transform $F_k = \sum_{n=0}^{N-1} f_n\,e^{-2\pi ikn/N}$ of M2, Chapter 9. Compare it with $S(\omega)$ at the frequencies $\omega_k = 2\pi k/(NT_\mathrm{s})$, which have $e^{-i\omega_k nT_\mathrm{s}} = e^{-2\pi ikn/N}$. If the signal is zero outside the record, the two sums are the same, and @eq:ftr-copies gives
 $$ T_\mathrm{s}F_k = \sum_{m}\tilde{f}(\omega_k - m\omega_\mathrm{s}) \approx \tilde{f}(\omega_k) , \qquad \omega_k = \frac{2\pi k}{NT_\mathrm{s}} . $$ {#eq:ftr-dft-samples}
-The discrete transform, times the step, samples the transform. The length $NT_\mathrm{s}$ of the record sets the spacing $2\pi/(NT_\mathrm{s})$ of these samples in $\omega$. The step sets the range $\omega_\mathrm{s}$ before the copies repeat. The values with $k > N/2$ stand for the negative frequencies $\omega_k - \omega_\mathrm{s}$.
+The discrete transform, times the step, samples the transform. The length $NT_\mathrm{s}$ of the record sets their spacing $2\pi/(NT_\mathrm{s})$ in $\omega$, and the step sets the range $\omega_\mathrm{s}$ before the copies repeat. The values with $k > N/2$ stand for the negative frequencies $\omega_k - \omega_\mathrm{s}$.
 
-Two conditions hide in the $\approx$. The copies must be small, as in @ex:ftr-gauss-sampling. And the signal must fit in the record. A signal cut off at the ends of the record has the spectrum of the cut, which is the leakage of M2, Chapter 9. One more point matters at a jump. The inverse transform gives the mean of the two sides there, so a sample taken at the jump should count half (@exr:ftr-dft-decay).
+Two conditions hide in the $\approx$: the copies must be small, as in @ex:ftr-gauss-sampling, and the signal must fit in the record. A signal cut off at the ends of the record has the spectrum of the cut, which is the leakage of M2, Chapter 9. One more point matters at a jump, where the inverse transform gives the mean of the two sides. A sample taken there should count half (@exr:ftr-dft-decay).
 
 ::: figure fig:ftr-dft-samples {fig=f4-03-dft-samples width=1}
 The discrete transform of a Gaussian pulse with $\sigma = \qty{1.0}{ms}$, from $N = 32$ samples \qty{0.5}{ms} apart over a record from \qty{-8}{ms} to \qty{8}{ms}. (a) The pulse (dashed) and its samples (dots). (b) The values $T_\mathrm{s}F_k$ divided by $\sigma\sqrt{2\pi}$ (dots), at the frequencies $k \times \qty{62.5}{Hz}$, on the transform @eq:ftr-gaussian (accent), against $\nu$ from \qty{-1}{kHz} to \qty{1}{kHz}. The values with $k > 16$ are drawn at the negative frequencies they stand for.
