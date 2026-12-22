@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M2-oscillations-and-waves/05-many-oscillators/notes.md
-source_hash: "5f18e258"
+source_hash: "ed672bc6"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -24,10 +24,10 @@ French trình bày các chuỗi vật nặng và các sợi dây xâu hạt, v�
 
 ## Thảo luận
 
-- Một chuỗi $N$ vật nặng có $N$ mode, còn một sợi dây có vô số mode. Các mode thêm của sợi dây đến từ đâu, và một sợi dây thật có tất cả các mode đó không?
+- Một chuỗi $N$ vật nặng có $N$ mode, còn một sợi dây có vô số mode. Các mode thêm của sợi dây từ đâu mà có, và một sợi dây thật có tất cả các mode đó không?
 - Sợi dây xâu hạt của @ex:chn-ten-nuts theo định luật của sợi dây trơn ở các mode thấp, nhưng không theo ở các mode cao. Một dây đàn guitar được làm từ các nguyên tử. Ở tần số nào thì các nguyên tử của nó sẽ lộ ra?
 - Sự chồng phổ nói rằng một sóng ngắn hơn $2a$ giống với một sóng dài hơn. Có thí nghiệm nào trên các vật có thể phân biệt được hai sóng này không?
-- Một cú gảy đối xứng không đặt năng lượng vào các mode chẵn. Một cú gảy thật không bao giờ đối xứng hoàn toàn. Sai lệch phải nhỏ đến mức nào để bạn thấy các mode chẵn?
+- Một cú gảy đối xứng không đặt năng lượng vào các mode chẵn. Một cú gảy thật không bao giờ đối xứng hoàn toàn. Một sai lệch nhỏ cỡ nào đã đủ để bạn thấy các mode chẵn?
 
 ## Đi tiếp đến đâu
 

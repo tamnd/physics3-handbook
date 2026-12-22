@@ -1,7 +1,7 @@
 ---
 title: Phương trình sóng
 source: content/M2-oscillations-and-waves/06-wave-equation/index.md
-source_hash: "7c744904"
+source_hash: "bcf48259"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -12,18 +12,18 @@ Một xung trên một lò xo mềm dài nằm căng trên một sàn nhẵn, nh
 
 Hãy kéo căng một lò xo mềm dài trên một sàn nhẵn, và giật nhanh một đầu của nó sang bên. Một chỗ nhô chạy dọc theo lò xo tới đầu kia. @fig:weq-opening cho thấy nó trong tám khung hình. Hãy nhìn hai điều. Chỗ nhô đi cùng một quãng từ khung này sang khung sau, nên nó có tốc độ không đổi. Nó cũng giữ nguyên hình dạng. Bây giờ hãy nhìn vòng được đánh dấu. Vòng đó chuyển động sang bên rồi trở về, nhưng nó không đi theo chỗ nhô. Cái chuyển động dọc theo lò xo là một hình dạng, không phải các vòng.
 
-Chương 5 đã tìm các mode của một chuỗi hạt nối với nhau bằng các lò xo. Một lò xo thật, một sợi dây thừng hay một dây đàn ghi ta không phải là vài hạt mà là rất nhiều hạt, gần nhau tới mức ta không thấy được chúng. Chương này hỏi điều gì xảy ra với các phương trình của chuỗi khi số hạt trở nên vô hạn. Câu trả lời là một phương trình cho độ dịch chuyển $y(x, t)$ của mọi điểm của dây tại mọi thời điểm: phương trình sóng. Trong nó có tốc độ của chỗ nhô, và tốc độ đó đến từ hai số, lực căng và mật độ khối lượng dài.
+Chương 5 đã tìm các mode của một chuỗi hạt nối với nhau bằng các lò xo. Một lò xo thật, một sợi dây thừng hay một dây đàn guitar không phải là vài hạt mà là rất nhiều hạt, gần nhau tới mức ta không thấy được chúng. Chương này hỏi điều gì xảy ra với các phương trình của chuỗi khi số hạt trở nên vô hạn. Câu trả lời là một phương trình cho độ dịch chuyển $y(x, t)$ của mọi điểm của dây tại mọi thời điểm: phương trình sóng. Phương trình này chứa tốc độ của chỗ nhô, và hai số quyết định tốc độ đó: lực căng và mật độ khối lượng dài.
 
-Phương trình sóng là phương trình đầu tiên trong sách này có hai biến độc lập, vị trí $x$ và thời gian $t$. Các nghiệm của nó là những hình dạng chuyển động với cùng một tốc độ sang trái và sang phải. d'Alembert đã tìm ra chúng vào năm 1747. Từ chúng ta có chuyển động của một dây bị gảy, các sóng điều hoà mà phần còn lại của tập sách dùng, và quy tắc rằng hai sóng đi xuyên qua nhau mà không thay đổi. Chương kết thúc ở nơi phương trình không còn đúng nữa, với một cú gảy mạnh và tiếng nổ của một cái roi. Trong bài thực hành, bạn đo tốc độ của một xung trên một sợi dây thừng với năm lực căng.
+Phương trình sóng là phương trình đầu tiên trong sách này có hai biến độc lập, vị trí $x$ và thời gian $t$. Các nghiệm của nó là những hình dạng chuyển động với cùng một tốc độ sang trái và sang phải. d'Alembert đã tìm ra chúng vào năm 1747. Từ chúng ta có chuyển động của một dây bị gảy, các sóng điều hòa mà phần còn lại của tập sách dùng, và quy tắc rằng hai sóng đi xuyên qua nhau mà không thay đổi. Chương kết thúc ở nơi phương trình không còn đúng nữa, với một cú gảy mạnh và tiếng nổ của một cái roi. Trong bài thực hành, bạn đo tốc độ của một xung trên một sợi dây thừng với năm lực căng.
 
 ## Mục tiêu
 
 Sau chương này, bạn có thể:
 
-- lấy giới hạn liên tục của một chuỗi hạt, và suy ra phương trình sóng của một sợi dây từ định luật hai Newton cho một đoạn nhỏ;
+- lấy giới hạn liên tục của một chuỗi hạt, và suy ra phương trình sóng của một sợi dây từ định luật 2 Newton cho một đoạn nhỏ;
 - tìm tốc độ truyền sóng $v = \sqrt{F_\mathrm{T}/\mu}$ của một sợi dây, và tốc độ của một sóng dọc trên một lò xo và trong một thanh;
 - giải phương trình sóng bằng phương pháp d'Alembert, và vẽ chuyển động của một sợi dây từ hình dạng và vận tốc của nó tại một thời điểm;
-- mô tả một sóng điều hoà bằng biên độ, số sóng và tần số góc của nó, và dùng $\omega = vk$;
+- mô tả một sóng điều hòa bằng biên độ, số sóng và tần số góc của nó, và dùng $\omega = vk$;
 - cộng hai sóng, và nói khi nào phương trình sóng tuyến tính không còn đúng;
 - đo tốc độ của một xung trên một sợi dây thừng với vài lực căng, và tìm mật độ khối lượng dài từ đường khớp.
 

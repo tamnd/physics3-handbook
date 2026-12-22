@@ -1,7 +1,7 @@
 ---
 title: Nhiều dao động tử liên kết
 source: content/M2-oscillations-and-waves/05-many-oscillators/index.md
-source_hash: "c15c8c90"
+source_hash: "b2fadacf"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Năm đai ốc buộc cách đều nhau trên một sợi dây chun căng, chụ
 
 Hãy buộc năm đai ốc lên một sợi dây chun, cách nhau một bàn tay, và căng sợi dây giữa hai chiếc ghế. Lắc nhẹ một đầu lên xuống, và tăng dần tần số. Ở hầu hết các tần số, các đai ốc chỉ dịch chuyển một chút và không theo một dạng rõ ràng nào. Ở năm tần số, sợi dây có một dạng ổn định và các đai ốc lắc rộng. Đầu tiên tất cả các đai ốc chuyển động cùng nhau thành một vòm, sau đó sợi dây lắc thành hai nửa, rồi thành ba phần, như trong @fig:chn-opening, và cứ thế cho đến năm phần. Trên tần số thứ năm, sợi dây hầu như không chuyển động, dù bạn lắc mạnh đến đâu.
 
-Chương 4 đã tìm được hai mode cho hai dao động tử liên kết. Năm đai ốc cho năm mode, và một chuỗi $N$ vật nặng cho $N$ mode. Vậy câu hỏi của chương là: các mode của một chuỗi $N$ vật nặng là gì?
+Chương 4 đã tìm được hai mode cho hai dao động tử liên kết. Năm đai ốc cho năm mode, và $N$ vật nặng cho $N$ mode. Các mode này có dạng thế nào, và dao động với tần số nào?
 
 Câu trả lời ngắn gọn. Dạng của mỗi mode là một đường sin đọc tại các vật nặng, và các tần số nằm trên một đường cong, hệ thức tán sắc của chuỗi. Đường cong này có một tần số cao nhất, và đó là lí do sợi dây ngừng chuyển động khi bạn lắc nó quá nhanh. Mọi chuyển động của chuỗi là tổng của các mode của nó. Cùng một chuỗi mô tả các nguyên tử của một tinh thể, một hàng con lắc liên kết, và một sợi dây, tức là một chuỗi có các vật nặng quá gần nhau để nhìn thấy. Chương 6 thực hiện bước cuối đó (@sec:weq-continuum). Chương này chỉ nghiên cứu các chuỗi trên một đường thẳng. Tập M3 Cơ học giải tích nghiên cứu các dao động nhỏ của mọi hệ trong nhiều chiều.
 
