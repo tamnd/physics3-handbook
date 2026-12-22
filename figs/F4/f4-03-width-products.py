@@ -75,11 +75,11 @@ def width_products(a, b, c):
     h.axes("", "", xticks=[0, 0.5], yticks=[], grid=False)
     c.path([h(0.5, 0), h(0.5, 4)], color="ink", width=style.CTRL, dash="dashed")
     for i, (p, (col, dash), name) in enumerate(zip(PROD, STY, NAMES)):
-        y0, y1 = 3.1 - i, 3.45 - i
+        y0, y1 = 3.0 - i, 3.3 - i
         c.path([h(0, y0), h(p, y0), h(p, y1), h(0, y1)], color=col, width=style.CURVE, dash=dash, closed=True)
         c.label(h(p, (y0 + y1) / 2), "%.3f" % p, pos="right", gap=2)
         if name == "cos^2":
-            c.label(h(0, y1), "\cos^2", pos="above right", gap=1)
+            c.label(h(0, y1), "\\cos^2", pos="above right", gap=2)
         else:
-            c.text(h(0, y1), name, pos="above right", gap=1)
+            c.text(h(0, y1), name, pos="above right", gap=2)
     c.caption = "the products $\\Delta t\\,\\Delta\\omega$"

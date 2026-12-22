@@ -50,7 +50,8 @@ def column(c, T):
     f.curve((np.array(xs), np.array(ys)), color="ink", width=style.CURVE)
 
     g = ph.Frame(c, (-3, 3), (-0.3, 1.1), box=(0, 0, 2.0, 1.15))
-    g.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], grid=False, xat=-0.3)
+    g.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3],
+           xticklabels=["", "-2", "", "0", "", "2", ""], yticks=[0, 1], grid=False, xat=-0.3)
     c.path([g(-3, 0.0), g(3, 0.0)], color="muted", width=style.GRID)
     u = np.linspace(-3, 3, 1201)
     g.curve((u, sinc(math.pi * u)), color="ink", width=style.CTRL, dash="dashed")

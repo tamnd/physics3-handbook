@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-03-convolution.py in Vietnamese.
+'(a)~a shift of $0.4\tau$': '(a)~dịch đi $0{,}4\tau$'
+'(b)~the overlap': '(b)~phần chồng lên nhau'
+'(c)~the transforms': '(c)~các biến đổi'
+'(a) Two rectangles of height 1 that overlap: a dark one centred at 0 and a coloured one shifted to the right by 0.4; the overlap is shaded. (b) A triangle from minus 1 to 1 with its peak 1 at 0, and a dot on its right side at 0.4. (c) Two curves against the frequency from minus 3 to 3: a dark one with a central peak and ripples that go below zero, and a coloured one, its square, that stays at or above zero.': '(a) Hai hình chữ nhật cao 1 chồng lên nhau: một hình sẫm có tâm tại 0 và một hình có màu dịch sang phải 0,4; phần chồng lên nhau được tô màu. (b) Một tam giác từ âm 1 tới 1 có đỉnh 1 tại 0, và một chấm trên cạnh phải của nó tại 0,4. (c) Hai đường theo tần số từ âm 3 tới 3: một đường sẫm có một đỉnh ở giữa và các gợn đi xuống dưới không, và một đường có màu, bình phương của nó, luôn ở trên hoặc bằng không.'

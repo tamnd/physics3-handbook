@@ -51,7 +51,8 @@ def convolution(a, b, c):
     b.caption = "the overlap"
 
     h = ph.Frame(c, (-3, 3), (-0.3, 1.1), box=(0, 0, 1.9, 1.5))
-    h.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], grid=False, xat=-0.3)
+    h.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3],
+            xticklabels=["", "-2", "", "0", "", "2", ""], yticks=[0, 1], grid=False, xat=-0.3)
     c.path([h(-3, 0.0), h(3, 0.0)], color="muted", width=style.GRID)
     u = np.linspace(-3, 3, 1201)
     h.curve((u, sinc(math.pi * u)), color="ink", width=style.CURVE)

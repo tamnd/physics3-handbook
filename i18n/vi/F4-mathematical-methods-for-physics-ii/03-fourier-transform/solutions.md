@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/solutions.md
-source_hash: "5b25c69e"
+source_hash: "2f4f98d1"
 translator: agent
 reviewed_by: ""
 ---

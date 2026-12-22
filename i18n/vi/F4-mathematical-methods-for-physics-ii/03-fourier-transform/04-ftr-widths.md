@@ -1,7 +1,7 @@
 ---
 title: Độ rộng và băng thông
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/04-ftr-widths.md
-source_hash: "4f47acff"
+source_hash: "cb0b7c0b"
 translator: agent
 reviewed_by: ""
 ---

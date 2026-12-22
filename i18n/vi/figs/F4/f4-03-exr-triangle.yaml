@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-03-exr-triangle.py in Vietnamese.
+'(a)~the triangle': '(a)~tam giác'
+'(b)~its derivative': '(b)~đạo hàm của nó'
+'(a) A triangle of height 1 from minus 1 to 1 against t over a. (b) A step function: zero, then plus 1 from minus 1 to 0, then minus 1 from 0 to 1, then zero again.': '(a) Một tam giác cao 1 từ âm 1 tới 1 theo t chia a. (b) Một hàm bậc thang: bằng không, rồi cộng 1 từ âm 1 tới 0, rồi âm 1 từ 0 tới 1, rồi lại bằng không.'
