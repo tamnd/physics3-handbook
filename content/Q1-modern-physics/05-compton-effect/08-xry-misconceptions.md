@@ -8,7 +8,7 @@ Six wrong ideas about X-rays, the Compton effect and pairs come up again and aga
 The shift $\Delta\lambda = \lambda_\mathrm{C}(1 - \cos\theta)$ contains no $\lambda$ (@eq:xry-compton, @sec:xry-compton-shift). Scattered at $90°$ by a free electron at rest, every photon gets $\qty{2.426}{pm}$ longer, from a gamma ray to a radio wave. What depends on the wavelength is the share of it. For the molybdenum line at $\qty{71.07}{pm}$ the shift is 3.4 percent, and the photon gives $\qty{0.576}{keV}$ to the electron (@ex:xry-shift-90). For green light at $\qty{500}{nm}$ the same shift is $5 \times 10^{-6}$ of the wavelength, too small to see in a spectrum. Compton's three angles fit one line through the origin with the slope $\lambda_\mathrm{C}$ (@lab:xry-compton-fit).
 :::
 
-::: misconception mis:xry-different-kind (X-rays are a different kind of thing from light)
+::: misconception mis:xry-different-kind (X-rays are not the same thing as light)
 X-rays are light of short wavelength. They are electromagnetic waves, and they come in photons of energy $hc/\lambda$, as visible light does (@sec:xry-xrays). Laue's crystal diffracted them as a grating diffracts light, and Bragg's law is the grating condition for planes in depth (@sec:xry-bragg). The CD of @lab:xry-cd-grating does for red light what rock salt does for X-rays, at a similar ratio $\lambda/d$. The names X-ray and gamma ray tell where a photon comes from, not what it is.
 :::
 

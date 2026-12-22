@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/05-compton-effect/08-xry-misconceptions.md
-source_hash: "3300c793"
+source_hash: "361ae1d2"
 translator: agent
 reviewed_by: ""
 ---
