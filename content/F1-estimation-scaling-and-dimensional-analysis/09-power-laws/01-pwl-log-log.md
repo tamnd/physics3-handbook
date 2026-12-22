@@ -44,7 +44,7 @@ Three made-up laws: a power law, a log-normal curve and a power law with an expo
 
 Over the decade from 1 to 10, the three curves differ by less than 12 % at every point. On log axes 12 % is 0.05 in $\log_{10} y$, a small fraction of the decade. So all three look straight, with nearly the same slope. Over four decades the difference is large. At $x = 10^{4}$ the log-normal curve lies 44 times below the power law, and the cut-off curve has dropped off the graph.
 
-The **local slope** of a curve on a log-log plot is the slope of its tangent,
+The *local slope* of a curve on a log-log plot is the slope of its tangent,
 $$ \alpha_\text{loc} = \frac{d \ln y}{d \ln x} . $$ {#eq:pwl-local-slope}
 It is the same at every $x$ only for a power law. For the log-normal curve of the figure it is $-1 - (\ln x)/9$. It changes from $-1$ at $x = 1$ to $-1.26$ at $x = 10$, and the eye does not see the bend. Clauset, Shalizi and Newman found that a log-normal can look like a power law over several decades, and that the two are hard to tell apart in data [@clauset2009].
 

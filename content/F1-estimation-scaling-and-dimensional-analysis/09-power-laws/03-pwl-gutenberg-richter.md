@@ -20,9 +20,15 @@ The earthquakes are not spread over the Earth. They lie along narrow belts, the 
 
 ## The law
 
-In 1949 Gutenberg and Richter counted the large earthquakes of the world from 1904 on. They fitted the yearly number in each tenth of magnitude by least squares to a law of the form $\log_{10} N = a - b M$. For the shallow earthquakes they found $b = 0.90 \pm 0.02$ [@gutenberg1949]. In southern California and in New Zealand, the law held down to magnitude 4 at least. It is now called the **Gutenberg-Richter law**.
+How do you test such a law? You need many earthquakes, and so a catalogue of the whole world over many years.
 
-::: law law:pwl-gutenberg-richter (Gutenberg-Richter law) {lean="none: an empirical law fitted to data"}
+::: experiment xp:pwl-gutenberg-richter (The count of Gutenberg and Richter)
+In 1949 Gutenberg and Richter counted the large earthquakes of the world from 1904 on. They fitted the yearly number in each tenth of magnitude by least squares to a law of the form $\log_{10} N = a - b M$. For the shallow earthquakes they found $b = 0.90 \pm 0.02$ [@gutenberg1949]. In southern California and in New Zealand, the law held down to magnitude 4 at least.
+:::
+
+The law that they found is now called the **Gutenberg-Richter law**.
+
+::: law law:pwl-gutenberg-richter (Gutenberg-Richter law) {evidence=xp:pwl-gutenberg-richter lean="none: an empirical law fitted to data"}
 In a region and a time, the number of earthquakes of magnitude $M$ or more falls by a constant factor $10^{b}$ for each unit of $M$. The $b$-value is near 1. The law holds above the magnitude below which the catalogue misses earthquakes.
 :::
 
@@ -66,7 +72,7 @@ The data show the effect. Fit each year of the catalogue by itself, from 5.5 to 
 
 ## The return time
 
-The yearly number of @eq:pwl-gr gives the mean time between two earthquakes of magnitude $M$ or more, the **return time** $T = 1/N$. The fit gives 13.1 earthquakes of magnitude 7 or more each year, so their return time is about 4 weeks. For magnitude 8 or more it is about 10 months, and the five years of the catalogue gave 15 months.
+The yearly number of @eq:pwl-gr gives the mean time between two earthquakes of magnitude $M$ or more, the *return time* $T = 1/N$. The fit gives 13.1 earthquakes of magnitude 7 or more each year, so their return time is about 4 weeks. For magnitude 8 or more it is about 10 months, and the five years of the catalogue gave 15 months.
 
 A return time is a mean over many earthquakes. It does not say when the next one comes. The law counts earthquakes; it does not predict them.
 

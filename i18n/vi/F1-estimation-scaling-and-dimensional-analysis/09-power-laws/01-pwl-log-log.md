@@ -1,7 +1,7 @@
 ---
 title: Đọc một đồ thị log-log
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/01-pwl-log-log.md
-source_hash: "3e1edb82"
+source_hash: "2f223041"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Ba luật bịa ra: một luật lũy thừa, một đường log-chuẩn và m�
 
 Trên bậc mười từ 1 đến 10, ba đường cong lệch nhau chưa đến 12 % ở mọi điểm. Trên các trục logarit, 12 % là 0,05 trong $\log_{10} y$, một phần nhỏ của một bậc mười. Vậy cả ba trông đều thẳng, với gần như cùng độ dốc. Trên bốn bậc mười thì độ lệch lớn. Ở $x = 10^{4}$ đường log-chuẩn nằm dưới luật lũy thừa 44 lần, còn đường có ngưỡng cắt đã rơi khỏi đồ thị.
 
-**Độ dốc cục bộ** của một đường cong trên đồ thị log-log là độ dốc của tiếp tuyến của nó,
+*Độ dốc cục bộ* của một đường cong trên đồ thị log-log là độ dốc của tiếp tuyến của nó,
 $$ \alpha_\text{loc} = \frac{d \ln y}{d \ln x} . $$ {#eq:pwl-local-slope}
 Nó như nhau ở mọi $x$ chỉ với một luật lũy thừa. Với đường log-chuẩn của hình, nó bằng $-1 - (\ln x)/9$. Nó đổi từ $-1$ ở $x = 1$ đến $-1.26$ ở $x = 10$, và mắt không thấy chỗ cong. Clauset, Shalizi và Newman thấy rằng một đường log-chuẩn có thể trông như một luật lũy thừa trên vài bậc mười, và trong dữ liệu khó phân biệt hai luật này [@clauset2009].
 

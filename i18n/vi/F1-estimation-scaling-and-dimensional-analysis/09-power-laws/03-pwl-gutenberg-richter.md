@@ -1,7 +1,7 @@
 ---
 title: Định luật Gutenberg-Richter
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/03-pwl-gutenberg-richter.md
-source_hash: "a9793921"
+source_hash: "10d4e2ba"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -24,9 +24,15 @@ Các trận động đất không trải đều trên Trái Đất. Chúng nằm
 
 ## Định luật
 
-Năm 1949 Gutenberg và Richter đếm các trận động đất lớn của thế giới từ năm 1904 trở đi. Họ khớp số trận mỗi năm trong mỗi khoảng một phần mười độ lớn bằng bình phương tối thiểu với một luật dạng $\log_{10} N = a - b M$. Với các trận động đất nông, họ được $b = 0.90 \pm 0.02$ [@gutenberg1949]. Ở miền nam California và ở New Zealand, luật này đúng ít nhất đến độ lớn 4. Ngày nay nó được gọi là **định luật Gutenberg-Richter**.
+Làm sao kiểm tra một luật như vậy? Bạn cần nhiều trận động đất, nên cần một danh mục của cả thế giới qua nhiều năm.
 
-::: law law:pwl-gutenberg-richter (Định luật Gutenberg-Richter) {lean="none: an empirical law fitted to data"}
+::: experiment xp:pwl-gutenberg-richter (Phép đếm của Gutenberg và Richter)
+Năm 1949 Gutenberg và Richter đếm các trận động đất lớn của thế giới từ năm 1904 trở đi. Họ khớp số trận mỗi năm trong mỗi khoảng một phần mười độ lớn bằng bình phương tối thiểu với một luật dạng $\log_{10} N = a - b M$. Với các trận động đất nông, họ được $b = 0.90 \pm 0.02$ [@gutenberg1949]. Ở miền nam California và ở New Zealand, luật này đúng ít nhất đến độ lớn 4.
+:::
+
+Luật mà họ tìm ra ngày nay được gọi là **định luật Gutenberg-Richter**.
+
+::: law law:pwl-gutenberg-richter (Định luật Gutenberg-Richter) {evidence=xp:pwl-gutenberg-richter lean="none: an empirical law fitted to data"}
 Trong một vùng và một khoảng thời gian, số trận động đất có độ lớn từ $M$ trở lên giảm đi một số lần không đổi $10^{b}$ với mỗi đơn vị của $M$. Giá trị $b$ gần bằng 1. Luật đúng ở trên độ lớn mà dưới đó danh mục bỏ sót động đất.
 :::
 
@@ -70,7 +76,7 @@ Dữ liệu cho thấy hệ quả. Hãy khớp riêng từng năm của danh m�
 
 ## Chu kì lặp lại
 
-Số trận mỗi năm của @eq:pwl-gr cho thời gian trung bình giữa hai trận động đất có độ lớn từ $M$ trở lên, gọi là **chu kì lặp lại** $T = 1/N$. Phép khớp cho 13,1 trận động đất có độ lớn từ 7 trở lên mỗi năm, nên chu kì lặp lại của chúng khoảng 4 tuần. Với độ lớn từ 8 trở lên nó khoảng 10 tháng, còn năm năm của danh mục cho 15 tháng.
+Số trận mỗi năm của @eq:pwl-gr cho thời gian trung bình giữa hai trận động đất có độ lớn từ $M$ trở lên, gọi là *chu kì lặp lại* $T = 1/N$. Phép khớp cho 13,1 trận động đất có độ lớn từ 7 trở lên mỗi năm, nên chu kì lặp lại của chúng khoảng 4 tuần. Với độ lớn từ 8 trở lên nó khoảng 10 tháng, còn năm năm của danh mục cho 15 tháng.
 
 Chu kì lặp lại là một giá trị trung bình trên nhiều trận động đất. Nó không cho biết khi nào trận tiếp theo đến. Định luật đếm các trận động đất; nó không dự báo chúng.
 
