@@ -1,7 +1,7 @@
 ---
 title: Hình học của bộ lái
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/03-bik-steering-geometry.md
-source_hash: "7f82b187"
+source_hash: "b81d940d"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ $$ c = \frac{r\cos\theta - d}{\sin\theta} . $$ {#eq:bik-trail}
 $$ c_\mathrm{n} = c\sin\theta = r\cos\theta - d . $$ {#eq:bik-normal-trail}
 :::
 
-@eq:bik-trail cho ta biết gì? Khoảng vết tăng khi bánh xe lớn hơn và khi độ lệch phuộc nhỏ hơn. Nó cũng tăng khi góc cổ lái nhỏ hơn, vì khi đó trục lái ngả về sau nhiều hơn. Phuộc có độ lệch lớn có thể đẩy điểm tiếp xúc ra trước trục lái. Điều này xảy ra khi $d > r\cos\theta$, và khi đó khoảng vết âm. Phương trình đúng cho lốp mỏng chạm đất ngay dưới trục bánh. Xe phải đứng thẳng, bánh hướng thẳng về phía trước.
+@eq:bik-trail cho thấy thiết kế quyết định khoảng vết ra sao. Khoảng vết tăng khi bánh xe lớn hơn và khi độ lệch phuộc nhỏ hơn. Nó cũng tăng khi góc cổ lái nhỏ hơn, vì khi đó trục lái ngả về sau nhiều hơn. Phuộc có độ lệch lớn có thể đẩy điểm tiếp xúc ra trước trục lái. Điều này xảy ra khi $d > r\cos\theta$, và khi đó khoảng vết âm. Phương trình đúng cho lốp mỏng chạm đất ngay dưới trục bánh. Xe phải đứng thẳng, bánh hướng thẳng về phía trước.
 
 ::: example ex:bik-trail (Khoảng vết của một chiếc xe đạp đường trường)
 Xe đạp đường trường có góc cổ lái $\theta = 73°$ và độ lệch phuộc $d = \qty{45}{mm}$. Bánh trước tính cả lốp có bán kính $r = \qty{0.34}{m}$. Đây là các giá trị mô hình. Hãy tìm khoảng vết và khoảng vết pháp tuyến.
@@ -50,7 +50,7 @@ Khoảng vết theo góc cổ lái, với bánh xe bán kính $\qty{0.34}{m}$ v�
 
 ## Các mômen lực lên bánh trước
 
-Vì sao khoảng vết quan trọng? Bánh trước và phuộc quay quanh trục lái. Lực tác dụng lên lốp tại điểm tiếp xúc có mômen đối với trục này (@eq:torque). Chỉ thành phần vuông góc với mặt phẳng bánh xe mới có tác dụng. Khi bánh hướng thẳng về phía trước, cánh tay đòn của thành phần đó là khoảng vết pháp tuyến $c_\mathrm{n}$. Khoảng vết đặt điểm tiếp xúc ở sau trục lái. Vì vậy lực đẩy điểm tiếp xúc sang một bên sẽ làm đầu bánh xe quay sang bên kia.
+Khoảng vết quan trọng vì bánh trước và phuộc quay quanh trục lái. Lực tác dụng lên lốp tại điểm tiếp xúc có mômen đối với trục này (@eq:torque). Chỉ thành phần vuông góc với mặt phẳng bánh xe mới có tác dụng. Khi bánh hướng thẳng về phía trước, cánh tay đòn của thành phần đó là khoảng vết pháp tuyến $c_\mathrm{n}$. Khoảng vết đặt điểm tiếp xúc ở sau trục lái. Vì vậy lực đẩy điểm tiếp xúc sang một bên sẽ làm đầu bánh xe quay sang bên kia.
 
 Trước hết, xét lực ngang của mặt đất lên lốp. Cơn gió giật đẩy xe tạo ra lực như vậy, ma sát khi rẽ cũng thế. Điểm tiếp xúc bị đẩy sang một bên, và bánh xe quay tới khi lăn theo hướng bị đẩy. Bánh xe đẩy siêu thị cũng làm đúng như thế. Trục bánh nằm sau chốt xoay, nên bánh tự xếp thẳng theo hướng chuyển động.
 
@@ -68,11 +68,11 @@ Mômen này lớn cỡ nào? Lấy người và xe đạp đường trường c�
 $$ \tau = \qty{314}{N} \times \qty{0.0544}{m} \times \sin 5° = \qty{1.49}{N m} . $$
 Bàn tay đặt trên tay lái, cách trục lái $\qty{0.25}{m}$, giữ được mômen này bằng lực $\qty{1.49}{N m}/\qty{0.25}{m} = \qty{6.0}{N}$, cỡ trọng lượng của $\qty{0.6}{kg}$. Mômen nhỏ, nhưng phuộc quay rất nhẹ, nên vẫn đủ để lái bánh xe.
 
-Khi rẽ, người đi xe có phải ghì tay lái chống lại mômen này không? Không, vì khi rẽ đều thì hai mômen triệt tiêu nhau. Tổng lực của mặt đất chạy dọc theo xe tới khối tâm (@sec:bik-turning). Coi lực lên bánh trước cũng theo đúng hướng đó. Điều này đúng khi mỗi bánh nhận phần ma sát tỉ lệ với tải trọng nó chịu. Khi đó lực nằm trong mặt phẳng bánh xe. Thành phần vuông góc với mặt phẳng là $F_\mathrm{N,F}\sin\phi - F_\mathrm{f,F}\cos\phi$, với $F_\mathrm{f,F} = F_\mathrm{N,F}\tan\phi$ là lực ma sát lên bánh trước. Thành phần này bằng không, nên lực không có mômen đối với trục lái. Trong mô hình này, khi rẽ đều người đi xe chỉ cần cầm hờ tay lái.
+Khi rẽ đều, người đi xe không cần ghì tay lái chống lại mômen này, vì lúc ấy hai mômen triệt tiêu nhau. Tổng lực của mặt đất chạy dọc theo xe tới khối tâm (@sec:bik-turning). Coi lực lên bánh trước cũng theo đúng hướng đó. Điều này đúng khi mỗi bánh nhận phần ma sát tỉ lệ với tải trọng nó chịu. Khi đó lực nằm trong mặt phẳng bánh xe. Thành phần vuông góc với mặt phẳng là $F_\mathrm{N,F}\sin\phi - F_\mathrm{f,F}\cos\phi$, với $F_\mathrm{f,F} = F_\mathrm{N,F}\tan\phi$ là lực ma sát lên bánh trước. Thành phần này bằng không, nên lực không có mômen đối với trục lái. Trong mô hình này, khi rẽ đều người đi xe chỉ cần cầm hờ tay lái.
 
 ## Khoảng vết âm
 
-Nếu khoảng vết âm thì sao? Khi đó điểm tiếp xúc nằm trước trục lái. Xe nghiêng thì bánh trước quay ra khỏi phía nghiêng, và cú đẩy ngang làm bánh quay lệch khỏi hướng chuyển động. Trong các thí nghiệm năm 1970, Jones thấy người đi xe có thể giữ thăng bằng hầu hết mọi xe đạp bằng cách lái bằng tay. Nhưng ông không học được cách buông tay lái trên xe có khoảng vết âm [@meijaard2007; @jones1970]. Xe đạp chuẩn, với khoảng vết $\qty{80}{mm}$, tự chạy vững trong một khoảng tốc độ [@meijaard2007]. Dời trục lái của nó về sau cho tới khi khoảng vết âm, giữ nguyên mọi thứ khác, thì mô hình mất khoảng tốc độ này [@kooijman2011].
+Khi khoảng vết âm, điểm tiếp xúc nằm trước trục lái. Xe nghiêng thì bánh trước quay ra khỏi phía nghiêng, và cú đẩy ngang làm bánh quay lệch khỏi hướng chuyển động. Trong các thí nghiệm năm 1970, Jones thấy người đi xe có thể giữ thăng bằng hầu hết mọi xe đạp bằng cách lái bằng tay. Nhưng ông không học được cách buông tay lái trên xe có khoảng vết âm [@meijaard2007; @jones1970]. Xe đạp chuẩn, với khoảng vết $\qty{80}{mm}$, tự chạy vững trong một khoảng tốc độ [@meijaard2007]. Dời trục lái của nó về sau cho tới khi khoảng vết âm, giữ nguyên mọi thứ khác, thì mô hình mất khoảng tốc độ này [@kooijman2011].
 
 Vậy có phải khoảng vết giữ cho xe đạp đứng được? Tự nó thì không. Năm 2011, Kooijman và các đồng nghiệp chế tạo một xe đạp có khoảng vết $\qty{-4}{mm}$. Cạnh mỗi bánh xe có thêm một bánh phụ quay ngược chiều, để triệt tiêu chuyển động quay của các bánh. Xe vẫn tự chạy vững khi được đẩy đi, nhờ cách phân bố khối lượng [@kooijman2011]. Vậy khoảng vết có giúp, nhưng nó phối hợp với khối lượng phần đầu xe và các chi tiết thiết kế khác. Một mục sau của chương sẽ bàn về chiếc xe này và các tốc độ mà xe đạp tự chạy vững.
 
