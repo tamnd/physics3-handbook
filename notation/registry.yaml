@@ -995,14 +995,6 @@ symbols:
     meaning: the difference of the ecliptic longitudes of a planet and the Sun
     concept: elongation
     volume: A1
-  - latex: '\Delta t'
-    macro: '\Delta t'
-    meaning: an interval of time
-    volume: A1
-    local:
-      # A1 chapter 3, Planets and Kepler's laws
-      - scope: A1/03-planets-and-keplers-laws
-        meaning: the time from opposition to quadrature
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
@@ -1726,6 +1718,10 @@ symbols:
     macro: '\Delta t'
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
+    local:
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the time from opposition to quadrature
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
