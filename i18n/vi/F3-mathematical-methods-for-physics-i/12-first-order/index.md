@@ -1,7 +1,7 @@
 ---
 title: Phương trình vi phân cấp một
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/index.md
-source_hash: "384b9a4d"
+source_hash: "7343c0bf"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy rót một cốc cà phê, đặt một nhiệt kế vào trong và đọc 
 
 Câu đó là một quy tắc cho một tốc độ. Nó nói nhiệt độ thay đổi nhanh thế nào tại mỗi thời điểm, khi biết nhiệt độ tại thời điểm đó, và nó không nói trực tiếp gì về nhiệt độ ở một thời điểm sau. Một phương trình loại này, nối một đại lượng với đạo hàm cấp một của chính nó, là một phương trình vi phân cấp một. Nhiều định luật của vật lí có dạng này: một mẫu radon phân rã với tốc độ tỉ lệ với lượng radon còn lại, không khí loãng dần theo độ cao với tốc độ tỉ lệ với chính áp suất của nó, một tụ điện tích điện với tốc độ do hiệu điện thế còn thiếu quyết định, và một tờ giấy lọc cà phê đang rơi tăng tốc với tốc độ do lực cản mà nó chưa có quyết định.
 
-Chương này biến các quy tắc như vậy thành các hàm của thời gian. Chương bắt đầu với quy tắc và hình ảnh của nó, một trường các độ dốc, và hỏi khi nào quy tắc xác định một nghiệm duy nhất. Sau đó chương giải hai loại phương trình bao gồm phần lớn vật lí ở trình độ này, loại tách biến và loại tuyến tính, và đọc hằng số thời gian và chu kì bán rã từ chúng. Lực cản lên một vật rơi cần một phương trình tách biến có một bình phương trong đó. Khi không có công thức, máy tính bước theo các độ dốc, và phần cuối của chương đo sai số của các bước đó giảm thế nào theo độ dài của chúng. Một phần sau của chương đo một cốc thật trong bếp của bạn và hỏi quy tắc của Newton sai ở đâu.
+Chương này biến các quy tắc như vậy thành các hàm của thời gian. Chương bắt đầu với quy tắc và hình ảnh của nó, một trường các độ dốc, và hỏi khi nào quy tắc xác định một nghiệm duy nhất. Sau đó chương giải hai loại phương trình bao gồm phần lớn vật lí ở trình độ này, loại tách biến và loại tuyến tính, và đọc hằng số thời gian và chu kì bán rã từ chúng. Lực cản lên một vật rơi cần một phương trình tách biến có một bình phương trong đó. Khi không có công thức, máy tính bước theo các độ dốc, và chương đo sai số của các bước đó giảm thế nào theo độ dài của chúng. Các phần cuối hỏi quy tắc của Newton sai ở đâu (@sec:fod-limits) và đo hằng số thời gian của một cốc thật trong bếp của bạn (@lab:fod-cooling-mug).
 
 Math 3.0 cho các chứng minh. Phương trình vi phân cấp một có trong math3:N1, Chương 17, và math3:N4, Chương 1; sự tồn tại và duy nhất của nghiệm trong math3:N4, Chương 3; và các phương pháp số trong math3:N1, Chương 13, và math3:C1. Ở đây mỗi phương pháp bắt đầu từ một quy tắc của vật lí và kết thúc bằng một con số mà bạn có thể kiểm tra, bằng cách đặt nghiệm trở lại phương trình của nó.
 
@@ -27,7 +27,8 @@ Sau chương này bạn có thể:
 - giải các phương trình cấp một tách biến và tuyến tính, và kiểm tra mỗi nghiệm bằng cách đặt nó trở lại;
 - đọc hằng số thời gian từ một phương trình và từ một đường cong, và dùng chu kì bán rã;
 - tìm tốc độ giới hạn của một vật rơi và thời gian để đạt tới nó;
-- giải một phương trình bằng phương pháp Euler và bằng phương pháp Euler cải tiến, và chỉ ra sai số của chúng giảm thế nào theo bước.
+- giải một phương trình bằng phương pháp Euler và bằng phương pháp Euler cải tiến, và chỉ ra sai số của chúng giảm thế nào theo bước;
+- nói khi nào định luật làm nguội Newton không còn đúng, và đo hằng số thời gian của một chiếc cốc cùng độ bất định của nó từ một đồ thị logarit và các phần dư của nó.
 
 ## Bạn đã sẵn sàng chưa?
 

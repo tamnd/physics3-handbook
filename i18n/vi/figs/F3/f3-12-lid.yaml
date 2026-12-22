@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-12-lid.py in Vietnamese.
+'lid': 'có nắp'
+'open': 'để hở'
+'room': 'phòng'
+'(a)~the temperature': '(a)~nhiệt độ'
+'(b)~the log of the excess': '(b)~logarit của phần vượt'
+'(a) A graph of the temperature against the time from 0 to 60 minutes for two cups that start at 80 degrees in a room at 20 degrees, shown by a dashed level. The open cup falls faster at first, to about 59 degrees at 10 minutes and 40 degrees near 29 minutes; the cup with a lid falls more slowly and reaches 40 degrees near 44 minutes. (b) The logarithm of the excess over the room, as a fraction of its start, against the time: for the lid a straight line that falls to minus 1.5 at 60 minutes; for the open cup a curve that starts twice as steep and bends toward a slope a little steeper than the line, reaching about minus 2.1 at 60 minutes.': '(a) Đồ thị của nhiệt độ theo thời gian từ 0 đến 60 phút của hai cốc bắt đầu ở 80 độ trong một căn phòng ở 20 độ, biểu diễn bằng một mức nét đứt. Cốc để hở lúc đầu giảm nhanh hơn, còn khoảng 59 độ tại 10 phút và 40 độ gần 29 phút; cốc có nắp giảm chậm hơn và đạt 40 độ gần 44 phút. (b) Logarit của phần vượt trên nhiệt độ phòng, tính theo phần của giá trị ban đầu, theo thời gian: với cốc có nắp là một đường thẳng giảm tới âm 1,5 tại 60 phút; với cốc để hở là một đường cong lúc đầu dốc gấp đôi rồi uốn về một độ dốc dốc hơn đường thẳng một chút, đạt khoảng âm 2,1 tại 60 phút.'
