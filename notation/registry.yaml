@@ -117,6 +117,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of uranium-238 to uranium-235'
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the scale factor of a tape'
@@ -214,6 +217,9 @@ symbols:
     concept: electric-potential-energy
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the gravitational potential energy of a ball of gas'
       - scope: E1/07-magnetic-field
         meaning: the potential energy of a magnetic dipole in a field
       - scope: F3/02-series
@@ -983,6 +989,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the luminosity of a star'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the luminosity
@@ -1046,6 +1055,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the mass of a star or a ball of gas'
       - scope: M2/03-resonance
         meaning: the modal mass of a structure
       - scope: F3/03-integrals
@@ -1987,6 +1999,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of uranium-238 to lead-204 in a body today'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the mean of a distribution'
@@ -2214,6 +2229,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of lead-207 to lead-204 in a body'
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the estimate of the output quantity $Y$'
@@ -3031,6 +3049,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of lead-206 to lead-204 in a body'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: position on a line, with a sign
@@ -3855,6 +3876,24 @@ symbols:
     macro: 'R_\odot'
     meaning: the radius of the Sun
     volume: A1
+  - latex: 'T_\mathrm{eff}'
+    macro: 'T_\mathrm{eff}'
+    meaning: 'the effective temperature of a star'
+    concept: effective-temperature
+    volume: A1
+  - latex: 't_\mathrm{KH}'
+    macro: 't_\mathrm{KH}'
+    meaning: 'the Kelvin-Helmholtz time of a star'
+    concept: kelvin-helmholtz-time
+    volume: A1
+  - latex: '\lambda_8'
+    macro: '\lambda_8'
+    meaning: 'the decay constant of uranium-238'
+    volume: A1
+  - latex: '\lambda_5'
+    macro: '\lambda_5'
+    meaning: 'the decay constant of uranium-235'
+    volume: A1
   - latex: 'K_\mathrm{A}'
     macro: 'K_\mathrm{A}'
     meaning: the half swing of the radial velocity of the star A of a double star
@@ -4468,6 +4507,12 @@ symbols:
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
     volume: F4
+  # A1 Astronomy, chapter 7
+  - latex: 'F_\oplus'
+    macro: 'F_\oplus'
+    meaning: 'the solar constant, the flux of sunlight above the air at 1 au'
+    concept: solar-constant
+    volume: A1
   # F4 Mathematical Methods for Physics II, chapter 3
   - latex: '\tilde{f}'
     macro: '\tilde{f}'
