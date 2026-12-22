@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.93pt" height="126.21pt" viewBox="0 0 367.93 126.21">
 <!-- figure q1-02-masses from figs/Q1/q1-02-masses.py, function masses; fig:fst-masses -->
-<metadata id="m3-figure">{"name": "q1-02-masses", "source": "figs/Q1/q1-02-masses.py", "function": "masses", "labels": ["fig:fst-masses"], "sha256": "53cfe56e37b4cad9046abf84d8b067ca831c13822f47fe0a361a9004f50804cf", "alt": "A horizontal bar chart of the rest energy m c squared in MeV, on a log axis from 0.1 to 1 000 000 MeV. From the bottom: electron 0.511, muon 105.7, charged pion 139.6, proton 938.3, neutron 939.6, alpha particle 3727, W boson 80 369, Z boson 91 188, Higgs boson 125 200 and top quark 172 570. The bars of the proton and the neutron have nearly the same length."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-masses", "source": "figs/Q1/q1-02-masses.py", "function": "masses", "labels": ["fig:fst-masses"], "sha256": "d1c7c9bc7c032f4c1c06a152829c39c9e963cc83acdecee0fa13852ae2c40ea0", "alt": "A horizontal bar chart of the rest energy m c squared in MeV, on a log axis from 0.1 to 1 000 000 MeV. From the bottom: electron 0.511, muon 105.7, charged pion 139.6, proton 938.3, neutron 939.6, alpha particle 3727, W boson 80 369, Z boson 91 188, Higgs boson 125 200 and top quark 172 570. The bars of the proton and the neutron have nearly the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

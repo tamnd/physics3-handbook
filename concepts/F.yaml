@@ -38,7 +38,7 @@
     vi: bậc độ lớn
   forms:
     en: [orders of magnitude]
-  home: F1/02-orders-of-magnitude
+  home: F1/02-orders-of-magnitude/01-oom-powers-of-ten
   prerequisites: []
 - id: logarithmic-scale
   term:
@@ -46,13 +46,13 @@
     vi: thang logarit
   forms:
     en: [logarithmic scales]
-  home: F1/02-orders-of-magnitude
+  home: F1/02-orders-of-magnitude/02-oom-log-scales
   prerequisites: [order-of-magnitude]
 - id: planck-units
   term:
     en: Planck units
     vi: đơn vị Planck
-  home: F1/02-orders-of-magnitude
+  home: F1/02-orders-of-magnitude/04-oom-natural-scales
   prerequisites: [order-of-magnitude]
 - id: base-quantity
   term:

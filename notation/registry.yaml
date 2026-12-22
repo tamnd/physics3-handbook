@@ -55,6 +55,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the quantity that an estimate gives, as a count
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the count of heartbeats
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -183,6 +186,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: a volume
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the volume of a grain of sand
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -245,6 +251,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the ratio of the water of a city to the water of its homes
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the size of the region of an electron; the distance to the Sun
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -262,6 +271,9 @@ symbols:
         meaning: the length of a human life
       - scope: F3/10-matrices
         meaning: the force of a bar, positive for tension
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the age of the universe
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -300,6 +312,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 3
       - scope: S14/03-acceleration-on-a-line
         meaning: stopping distance of a car, thinking distance plus braking distance
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the diameter of a grain of sand; the diameter of the image of the Sun
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -312,6 +327,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the moment of inertia of a body
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the intensity of a sound
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -418,6 +436,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2
         meaning: a mass
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the mass of a grain of sand; the magnitude of a star
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -440,6 +461,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the number of large pipes; the number of factors
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the exponent of a power of ten
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -650,6 +674,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the length of a flight path; the length of Einstein's box
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the sound level in decibels; the distance from the pinhole to the card
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -676,6 +703,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the mass of Einstein's box
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the mass of a planet, a moon or a star
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -768,6 +798,9 @@ symbols:
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the standard deviation of the residuals of a fit
+      # Q1 chapter 2, Energy and momentum of light and fast particles
+      - scope: Q1/02-light-and-fast-particles
+        meaning: the slope of the fit of $\gamma - 1$ against $K$
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -818,6 +851,10 @@ symbols:
     macro: 'I_0'
     meaning: the amplitude of a current
     volume: E1
+    local:
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the reference intensity, $10^{-12}$ W/m²
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -842,6 +879,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the momentum of a body or of light
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the exponent of a power law; the size of a pinhole
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -960,6 +1000,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: an area
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the factor of a power law
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1171,6 +1214,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 3
       - scope: S14
         meaning: acceleration on a line, with a sign
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the coefficient of a number in scientific notation
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1729,6 +1775,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: a measured value
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: a positive quantity
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -2117,15 +2166,34 @@ symbols:
     local:
       - scope: Q1/02-light-and-fast-particles
         meaning: the force of light on a surface
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the flux of light from a star
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
     concept: unified-atomic-mass-unit
     volume: Q1
+  - latex: '\sigma_t'
+    macro: '\sigma_t'
+    meaning: the standard uncertainty of a time of flight
+    volume: Q1
+  - latex: '\sigma_\gamma'
+    macro: '\sigma_\gamma'
+    meaning: the standard uncertainty of the Lorentz factor
+    volume: Q1
+  - latex: '\chi^2'
+    macro: '\chi^2'
+    meaning: the weighted sum of the squared residuals of a fit
+    volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
     meaning: the number of hairs on each square centimetre
     volume: F1
+    local:
+      # F1 chapter 2, Orders of magnitude
+      - scope: F1/02-orders-of-magnitude
+        meaning: the diameter of the Sun
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -2156,6 +2224,32 @@ symbols:
     macro: 'b_2'
     meaning: a coefficient of a calibration
     volume: Q1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 2
+  - latex: 'a_0'
+    macro: 'a_0'
+    meaning: the Bohr radius
+    concept: bohr-radius
+    volume: F1
+  - latex: 'l_\mathrm{P}'
+    macro: 'l_\mathrm{P}'
+    meaning: the Planck length
+    concept: planck-units
+    volume: F1
+  - latex: 't_\mathrm{P}'
+    macro: 't_\mathrm{P}'
+    meaning: the Planck time
+    concept: planck-units
+    volume: F1
+  - latex: 'm_\mathrm{P}'
+    macro: 'm_\mathrm{P}'
+    meaning: the Planck mass
+    concept: planck-units
+    volume: F1
+  - latex: 'E_\mathrm{P}'
+    macro: 'E_\mathrm{P}'
+    meaning: the Planck energy
+    concept: planck-units
+    volume: F1
   # F3 Mathematical Methods for Physics I, chapter 10
   - latex: 'I_k'
     macro: 'I_k'

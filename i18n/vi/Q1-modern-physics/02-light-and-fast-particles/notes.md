@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/02-light-and-fast-particles/notes.md
-source_hash: "b66dd647"
+source_hash: "755505b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các công thức của thuyết tương đối có mặt trong thiết kế c�
 
 ## Sách khác
 
-Krane suy ra động lượng và năng lượng tương đối tính ở đầu cuốn vật lí hiện đại của ông, với số liệu của Bertozzi và tam giác của $E$, $pc$ và $mc^2$ [@krane2019]. Eisberg và Resnick đặt hệ thức giữa năng lượng và động lượng trong một phụ lục và dùng nó trong mỗi chương [@eisberg1985]. Cuốn cơ học của French, viết ở MIT trong cùng những năm với thí nghiệm, đặt mỗi định luật chuyển động bên cạnh các thí nghiệm làm nền cho nó và bàn về phép đo giới hạn của tốc độ của Bertozzi [@french1971].
+Krane suy ra động lượng và năng lượng tương đối tính ở đầu cuốn vật lí hiện đại của ông, với số liệu của Bertozzi và tam giác của $E$, $pc$ và $mc^2$ [@krane2019]. Eisberg và Resnick đặt hệ thức giữa năng lượng và động lượng trong một phụ lục và dùng nó trong mỗi chương [@eisberg1985]. Cuốn cơ học của French, viết ở MIT trong cùng những năm với thí nghiệm, đặt mỗi định luật chuyển động bên cạnh các thí nghiệm làm nền cho nó và bàn về phép đo giới hạn của tốc độ của Bertozzi [@french1971]. Okun giải thích vì sao các nhà vật lí ngày nay chỉ dùng một khối lượng $m$, như nhau ở mọi tốc độ, chứ không dùng một khối lượng tăng theo tốc độ [@okun1989].
 
 ## Thảo luận
 
