@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-04-adiabat.py in Vietnamese.
+'isotherm': 'đường đẳng nhiệt'
+'adiabat': 'đường đoạn nhiệt'
+'A graph of the pressure, from 0 to 300 kilopascals, against the volume, from 0 to 2.2 litres. Two curves pass through the marked state at 1.0 litre and 100 kilopascals. The isotherm falls gently, to 200 kilopascals at 0.5 litre and 50 at 2.0 litres. The adiabat, for air with gamma equal to 1.40, is steeper: it reaches 264 kilopascals at 0.5 litre and 38 at 2.0 litres.': 'Đồ thị áp suất, từ 0 đến 300 kilôpascan, theo thể tích, từ 0 đến 2,2 lít. Hai đường cong đi qua trạng thái được đánh dấu ở 1,0 lít và 100 kilôpascan. Đường đẳng nhiệt giảm thoai thoải, còn 200 kilôpascan ở 0,5 lít và 50 ở 2,0 lít. Đường đoạn nhiệt của không khí, với gamma bằng 1,40, dốc hơn: nó đạt 264 kilôpascan ở 0,5 lít và 38 ở 2,0 lít.'
