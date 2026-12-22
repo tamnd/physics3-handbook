@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-04-glass-decay.py in Vietnamese.
+'(a)~$\ln A$ and the fits': '(a)~$\ln A$ và các đường khớp'
+'(b)~the residuals': '(b)~phần dư'
+'$\text{residual}$': '$\text{phần dư}$'
+'(a) The logarithm of the amplitude against time from 0 to 1 second. Ten dots fall on a straight line from 0 to about minus 2.2; eleven open circles fall on a steeper line from about minus 0.9 at the start to about minus 4.3 at 0.55 seconds. (b) The residuals of both fits scattered about zero, all within 0.07, with no trend.': '(a) Lôgarit của biên độ theo thời gian từ 0 tới 1 giây. Mười chấm nằm trên một đường thẳng từ 0 xuống khoảng âm 2,2; mười một vòng tròn rỗng nằm trên một đường dốc hơn, từ khoảng âm 0,9 lúc đầu xuống khoảng âm 4,3 tại 0,55 giây. (b) Phần dư của cả hai phép khớp rải quanh không, tất cả trong khoảng 0,07, không có xu hướng nào.'
