@@ -1,4 +1,5 @@
 # The labels of figs/F4/f4-04-narrow-pulses.py in Vietnamese.
 '(a)~pulses of area 1': '(a)~các xung có diện tích 1'
 '(b)~their running areas': '(b)~diện tích tích lũy'
+'$\text{area}$': '$\text{diện tích}$'
 '(a) Four bell-shaped curves centred on 0, against x from minus 3 to 3: the widest is lowest, with the peak 0.4, and each narrower one is twice as tall, up to a peak of about 3.2. (b) Their running areas: four S-shaped curves that rise from 0 on the left to 1 on the right, the steepest for the narrowest pulse.': '(a) Bốn đường hình chuông có tâm tại 0, theo x từ âm 3 tới 3: đường rộng nhất thấp nhất, đỉnh 0,4, và mỗi đường hẹp hơn cao gấp đôi, tới đỉnh khoảng 3,2. (b) Diện tích tích lũy của chúng: bốn đường hình chữ S tăng từ 0 bên trái lên 1 bên phải, dốc nhất với xung hẹp nhất.'

@@ -35,15 +35,15 @@ ALT = ("(a) Three curves against x from minus 2 to 2, each with a tall central p
 @figure("f4-04-sinc", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def sinc(a, b):
     f = ph.Frame(a, (-2, 2), (-10, 42), box=(0, 0, 2.3, 1.6))
-    f.axes("x", "", xticks=[-2, -1, 0, 1, 2], yticks=[0, 20, 40], grid=False, xat=-10)
+    f.axes("x", "2\\sin(Kx)/x", xticks=[-2, -1, 0, 1, 2], yticks=[0, 20, 40], grid=False, xat=-10)
     a.path([f(-2, 0.0), f(2, 0.0)], color="muted", width=style.GRID)
     g = ph.Frame(b, (-2, 2), (0, 1.2), box=(0, 0, 2.3, 1.6))
-    g.axes("x", "", xticks=[-2, -1, 0, 1, 2], yticks=[0, 0.5, 1], grid=False)
+    g.axes("x", "\\text{area}/2\\pi", xticks=[-2, -1, 0, 1, 2], yticks=[0, 0.5, 1], grid=False)
     for i, k in enumerate(KS):
         col, dash = f"series{i + 1}", style.SERIES_DASH[i]
         f.curve((X, 2 * k * np.sinc(k * X / math.pi)), color=col, width=style.VECTOR, dash=dash)
         g.curve((X, 0.5 + si(k * X) / math.pi), color=col, width=style.CURVE, dash=dash)
-    for k in KS:
-        a.label(f(0.12, 2 * k), f"K = {k}", pos="right", size="small")
+    for k, (x, y, pos) in zip(KS, ((0.35, 10.0, "right"), (-0.12, 20.0, "left"), (0.12, 40.0, "right")), strict=True):
+        a.label(f(x, y), f"K = {k}", pos=pos, size="small")
     a.caption = "the cut-off integral"
     b.caption = "its running area over $2\\pi$"

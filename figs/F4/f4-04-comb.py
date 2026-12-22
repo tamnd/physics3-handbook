@@ -37,7 +37,8 @@ def teeth(c, xs, h, xname, yname, yticks, cap):
 @figure("f4-04-comb", size=(FULL, 2.9), panels=4, cols=2, share=False, alt=ALT)
 def comb(a, b, c, d):
     ts, ws = "t/T_\\mathrm{s}", "\\omega/\\omega_\\mathrm{s}"
-    teeth(a, range(-3, 4), 1.0, ts, "", [0, 1], "kicks every $T_\\mathrm{s}$")
-    teeth(b, range(-3, 4), 1.0, ws, "", [0, 0.5, 1], "their transform")
-    teeth(c, (-2, 0, 2), 1.0, ts, "", [0, 1], "kicks every $2T_\\mathrm{s}$")
-    teeth(d, np.arange(-3, 3.5, 0.5), 0.5, ws, "", [0, 0.5, 1], "their transform")
+    wt, wo = "\\text{weight}", "\\text{weight}/\\omega_\\mathrm{s}"
+    teeth(a, range(-3, 4), 1.0, ts, wt, [0, 1], "kicks every $T_\\mathrm{s}$")
+    teeth(b, range(-3, 4), 1.0, ws, wo, [0, 0.5, 1], "their transform")
+    teeth(c, (-2, 0, 2), 1.0, ts, wt, [0, 1], "kicks every $2T_\\mathrm{s}$")
+    teeth(d, np.arange(-3, 3.5, 0.5), 0.5, ws, wo, [0, 0.5, 1], "their transform")

@@ -44,7 +44,7 @@ The narrow pulses show it. The running area of the Gaussian pulse $\delta_\varep
 The step and its derivative. (a) Smooth steps, the running areas of the Gaussian pulse $\delta_\varepsilon$, for $\varepsilon = 0.4$, $0.15$ and $0.05$, and the step $\Theta$ (ink). (b) Their slopes, the pulses $\delta_\varepsilon$ themselves, with the peaks $0.997$, $2.660$ and $7.979$. Each has the area $1$, the height of the jump.
 :::
 
-So a function with a jump has a delta in its derivative, with the size of the jump as its weight. A body of mass $m$ at rest that gets the kick $J$ at $t_0$ has the speed $v(t) = (J/m)\,\Theta(t - t_0)$. Its acceleration is $(J/m)\,\delta(t - t_0)$, and Newton's law $m\dot{v} = J\,\delta(t - t_0)$ is @eq:dlt-kick again. A current switched on at $t = 0$ in a coil gives a voltage $L\,\mathrm{d}I/\mathrm{d}t$ that is a delta: the spark at a switch.
+So a function with a jump has a delta in its derivative, with the size of the jump as its weight. A body of mass $m$ at rest that gets the kick $J$ at $t_0$ has the speed $v(t) = (J/m)\,\Theta(t - t_0)$. Its acceleration is $(J/m)\,\delta(t - t_0)$, and Newton's law $m\dot{v} = J\,\delta(t - t_0)$ is @eq:dlt-kick again. A current $I$ in a coil switched off at once at $t = 0$ gives the voltage $-L\,\mathrm{d}I/\mathrm{d}t = LI\,\delta(t)$, a delta of the weight $LI$. This is why a switch sparks when it opens.
 
 ## The delta in three dimensions
 

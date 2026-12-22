@@ -31,7 +31,7 @@ def narrow_pulses(a, b):
     f = ph.Frame(a, (-3, 3), (0, 3.4), box=(0, 0, 2.3, 1.6))
     f.axes("x", "\\delta_\\varepsilon", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1, 2, 3], grid=False)
     g = ph.Frame(b, (-3, 3), (0, 1.1), box=(0, 0, 2.3, 1.6))
-    g.axes("x", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
+    g.axes("x", "\\text{area}", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
     for i, e in enumerate(EPS):
         col, dash = f"series{i + 1}", style.SERIES_DASH[i]
         f.curve((X[::3], pulse(X[::3], e)), color=col, width=style.CURVE, dash=dash)

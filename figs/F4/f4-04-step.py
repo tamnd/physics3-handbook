@@ -28,9 +28,9 @@ ALT = ("(a) Three S-shaped curves against x from minus 1.5 to 1.5 that rise from
 @figure("f4-04-step", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def step_fig(a, b):
     f = ph.Frame(a, (-1.5, 1.5), (0, 1.15), box=(0, 0, 2.3, 1.6))
-    f.axes("x", "", xticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5], yticks=[0, 0.5, 1], grid=False)
+    f.axes("x", "\\text{step}", xticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5], yticks=[0, 0.5, 1], grid=False)
     g = ph.Frame(b, (-1.5, 1.5), (0, 8.5), box=(0, 0, 2.3, 1.6))
-    g.axes("x", "", xticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5], yticks=[0, 2, 4, 6, 8], grid=False)
+    g.axes("x", "\\delta_\\varepsilon", xticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5], yticks=[0, 2, 4, 6, 8], grid=False)
     f.curve((np.array([-1.5, 0.0]), np.array([0.0, 0.0])), color="ink", width=style.CURVE)
     f.curve((np.array([0.0, 1.5]), np.array([1.0, 1.0])), color="ink", width=style.CURVE)
     for i, e in enumerate(EPS):
