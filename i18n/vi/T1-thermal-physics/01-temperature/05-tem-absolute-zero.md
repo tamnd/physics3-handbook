@@ -1,7 +1,7 @@
 ---
 title: Độ không tuyệt đối và kelvin
 source: content/T1-thermal-physics/01-temperature/05-tem-absolute-zero.md
-source_hash: "d2d4c528"
+source_hash: "be960a98"
 translator: agent
 reviewed_by: ""
 ---

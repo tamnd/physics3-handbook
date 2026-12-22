@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/01-temperature/exercises.md
-source_hash: "f7430b33"
+source_hash: "dd2029a3"
 translator: agent
 reviewed_by: ""
 ---

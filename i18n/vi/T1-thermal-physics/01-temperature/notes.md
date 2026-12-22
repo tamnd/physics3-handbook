@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/01-temperature/notes.md
-source_hash: "9fce5278"
+source_hash: "20a1eb2e"
 translator: agent
 reviewed_by: ""
 ---

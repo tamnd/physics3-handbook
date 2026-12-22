@@ -1,7 +1,7 @@
 ---
 title: Nhiệt độ đo cái gì
 source: content/T1-thermal-physics/01-temperature/06-tem-molecules.md
-source_hash: "00000000"
+source_hash: "e9e5a7e2"
 translator: agent
 reviewed_by: ""
 ---

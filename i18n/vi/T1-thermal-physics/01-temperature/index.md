@@ -1,7 +1,7 @@
 ---
 title: Nhiệt độ
 source: content/T1-thermal-physics/01-temperature/index.md
-source_hash: "5e708f87"
+source_hash: "0ee8fa6c"
 translator: agent
 reviewed_by: ""
 ---

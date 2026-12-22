@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/01-temperature/solutions.md
-source_hash: "df88faf9"
+source_hash: "0e9871c7"
 translator: agent
 reviewed_by: ""
 ---

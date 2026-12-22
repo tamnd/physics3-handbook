@@ -1,7 +1,7 @@
 ---
 title: Nóng, lạnh và cân bằng nhiệt
 source: content/T1-thermal-physics/01-temperature/01-tem-equilibrium.md
-source_hash: "a5f7f40b"
+source_hash: "6347583d"
 translator: agent
 reviewed_by: ""
 ---
