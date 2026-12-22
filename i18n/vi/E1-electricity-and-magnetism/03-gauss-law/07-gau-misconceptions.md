@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/03-gauss-law/07-gau-misconceptions.md
-source_hash: "1431d6ec"
+source_hash: "6895eaee"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Thông lượng bằng không nghĩa là lượng điện trường đi ra bằn
 :::
 
 ::: misconception mis:gau-outside-charges (Các điện tích ngoài mặt không làm thay đổi điện trường trên mặt)
-Các điện tích bên ngoài không làm thay đổi thông lượng, nhưng chúng làm thay đổi điện trường. Điện trường trong định luật Gauss là điện trường tổng của mọi điện tích, bên trong và bên ngoài. Một điện tích bên ngoài thêm vào điện trường đi vào ở một phía của mặt và đi ra ở phía kia, với thông lượng toàn phần bằng không (@fig:gau-charge-outside và @sec:gau-law). Đây là lí do ta cần tính đối xứng để tìm điện trường: một điện tích bên ngoài có thể phá vỡ tính đối xứng và làm thay đổi điện trường ở mọi chỗ trên mặt, trong khi thông lượng vẫn như cũ.
+Các điện tích bên ngoài không làm thay đổi thông lượng, nhưng chúng làm thay đổi điện trường. Điện trường trong định luật Gauss là điện trường tổng của mọi điện tích, bên trong và bên ngoài. Một điện tích bên ngoài thêm vào điện trường đi vào ở một phía của mặt và đi ra ở phía kia, với thông lượng tổng bằng không (@fig:gau-charge-outside và @sec:gau-law). Đây là lí do ta cần tính đối xứng để tìm điện trường: một điện tích bên ngoài có thể phá vỡ tính đối xứng và làm thay đổi điện trường ở mọi chỗ trên mặt, trong khi thông lượng vẫn như cũ.
 :::
 
 ::: misconception mis:gau-conductor-empty (Điện trường trong vật dẫn bằng không vì không còn điện tích)
@@ -29,5 +29,5 @@ Kim loại chứa đầy điện tích: các electron và hạt nhân của các
 :::
 
 ::: misconception mis:gau-surface-real (Mặt Gauss phải là một vật thật)
-Mặt Gauss là một mặt trong suy nghĩ của ta. Nó có thể đi qua khoảng không, qua kim loại hay qua chính điện tích, như mặt cầu bên trong quả cầu của @fig:gau-ball-enclosed. Không có gì về các điện tích thay đổi khi ta chọn nó. Ta chọn nó sao cho tích phân dễ tính (@sec:gau-symmetry).
+Mặt Gauss là một mặt tưởng tượng. Nó có thể đi qua khoảng không, qua kim loại hay qua chính điện tích, như mặt cầu bên trong quả cầu của @fig:gau-ball-enclosed. Không có gì về các điện tích thay đổi khi ta chọn nó. Ta chọn nó sao cho tích phân dễ tính (@sec:gau-symmetry).
 :::

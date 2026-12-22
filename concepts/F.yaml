@@ -1000,6 +1000,12 @@
     vi: nhiễu xạ như một phép biến đổi
   home: F4/03-fourier-transform
   prerequisites: [pulse-spectrum]
+- id: sampling-theorem
+  term:
+    en: sampling theorem
+    vi: định lí lấy mẫu
+  home: F4/03-fourier-transform/06-ftr-sampling
+  prerequisites: [pulse-spectrum, nyquist-frequency]
 - id: impulse-response
   term:
     en: impulse response

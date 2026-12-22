@@ -1,11 +1,11 @@
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/chapter.yaml
-source_hash: "a0110741"
+source_hash: "d4d86309"
 translator: agent
 reviewed_by: ""
 title: Phép biến đổi Fourier
-budget: 35
-concepts: [pulse-spectrum, time-bandwidth-product, diffraction-as-a-transform]
-figures: [f4-03-opening, f4-03-predict, f4-03-series-transform, f4-03-rect-sinc, f4-03-gauss-path, f4-03-exp-lorentz, f4-03-shift, f4-03-scaling, f4-03-tails, f4-03-convolution, f4-03-parseval, f4-03-gauss-widths, f4-03-width-products, f4-03-laser-pulse, f4-03-exr-sinc-path, f4-03-exr-filter, f4-03-exr-main-lobe, f4-03-exr-two-pulses, f4-03-exr-triangle, f4-03-exr-wave-packet]
+budget: 40
+concepts: [pulse-spectrum, time-bandwidth-product, diffraction-as-a-transform, sampling-theorem]
+figures: [f4-03-opening, f4-03-predict, f4-03-series-transform, f4-03-rect-sinc, f4-03-gauss-path, f4-03-exp-lorentz, f4-03-shift, f4-03-scaling, f4-03-tails, f4-03-convolution, f4-03-parseval, f4-03-gauss-widths, f4-03-width-products, f4-03-laser-pulse, f4-03-exr-sinc-path, f4-03-exr-filter, f4-03-exr-main-lobe, f4-03-exr-two-pulses, f4-03-exr-triangle, f4-03-exr-wave-packet, f4-03-fraunhofer, f4-03-babinet, f4-03-two-slits, f4-03-sample-copies, f4-03-reconstruct, f4-03-dft-samples, f4-03-hair-lab, f4-03-exr-grating, f4-03-exr-alias-tone, f4-03-exr-dft-decay]
 sims: []
 data: []
-sources: [bracewell2000, boas2006, riley2006, arfken2013, fourier1822, gabor1946, kramida2026]
+sources: [bracewell2000, boas2006, riley2006, arfken2013, fourier1822, gabor1946, kramida2026, hecht2017, shannon1949, cooley1965]

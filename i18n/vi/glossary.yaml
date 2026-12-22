@@ -1484,7 +1484,7 @@ entries:
     source: university textbooks
     note: The field at which an insulator breaks down.
   - en: stray capacitance
-    vi: điện dung ký sinh
+    vi: điện dung kí sinh
     home: E1
     source: university textbooks
   - en: residual
@@ -1677,7 +1677,7 @@ entries:
     home: E1
     source: GDPT 2018
   - en: charge quantization
-    vi: sự lượng tử hoá điện tích
+    vi: sự lượng tử hóa điện tích
     home: E1
     source: university textbooks
   - en: conductor
@@ -4593,7 +4593,7 @@ entries:
     home: E3
     source: GDPT 2018
   - en: principle of least time
-    vi: nguyên lý Fermat
+    vi: nguyên lí Fermat
     home: E3
     source: university textbooks
   - en: apparent depth
@@ -4817,7 +4817,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
     home: E3
     source: university textbooks
   - en: Fresnel number
@@ -4833,7 +4833,7 @@ entries:
     home: E3
     source: university textbooks
   - en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
     home: E3
     source: university textbooks
   - en: Fresnel diffraction

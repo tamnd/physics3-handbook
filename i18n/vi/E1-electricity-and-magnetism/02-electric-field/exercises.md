@@ -103,7 +103,7 @@ Một gauss cho $B = 10^{-4}\ \mathrm{T}$, và một đơn vị của $F$ bằng
 ## Lưỡng cực trong điện trường
 
 ::: exercise exr:efl-dipole-flip {level=1 kind=computation}
-Một phân tử có mômen lưỡng cực điện $p = \qty{5.0e-30}{C m}$. (a) Tìm mômen lực lên nó và năng lượng của nó khi nó hợp góc $45^\circ$ với điện trường $\qty{2.0e6}{N/C}$. (b) Công nào quay nó từ cùng chiều điện trường sang ngược chiều? (c) Trong điện trường nào công này bằng $k_B T = \qty{4.1e-21}{J}$? Điện trường trong không khí có thể đạt giá trị này không?
+Một phân tử có mômen lưỡng cực điện $p = \qty{5.0e-30}{C m}$. (a) Tìm mômen lực lên nó và năng lượng của nó khi nó hợp góc $45^\circ$ với điện trường $\qty{2.0e6}{N/C}$. (b) Cần công bao nhiêu để quay nó từ cùng chiều điện trường sang ngược chiều? (c) Trong điện trường nào công này bằng $k_B T = \qty{4.1e-21}{J}$? Điện trường trong không khí có thể đạt giá trị này không?
 :::
 
 ::: exercise exr:efl-dipole-oscillation {level=3 kind=derivation}
