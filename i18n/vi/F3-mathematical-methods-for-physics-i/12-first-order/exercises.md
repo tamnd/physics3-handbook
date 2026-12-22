@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/exercises.md
-source_hash: "3cdee3ec"
+source_hash: "c13df8cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,4 +84,18 @@ Làm ba bước Euler với $h = \qty{0.05}{s}$ cho tờ giấy lọc của @ex:
 
 ::: exercise exr:fod-stable {level=2 kind=computation}
 Một chương trình theo dõi cà phê của @ex:fod-coffee trong một giờ, và cả số đọc của một đầu đo trong cà phê, tuân theo $\mathrm{d}T_\mathrm{p}/\mathrm{d}t = -(T_\mathrm{p} - T)/\tau_\mathrm{p}$ với $\tau_\mathrm{p} = \qty{7.5}{s}$. Chương trình dùng phương pháp Euler với một bước $h$ chung cho cả hai. (a) Bước dài nhất để một sai số trong số đọc của đầu đo không tăng là bao nhiêu, và bước dài nhất để nó không dao động là bao nhiêu? (b) Một giờ cần bao nhiêu bước với bước ổn định dài nhất? (c) Với $h = \qty{1}{min}$, một sai số trong số đọc của đầu đo tăng theo thừa số nào trong mỗi bước, và trong mười bước? (d) Riêng cà phê thì cho phép các bước nhiều phút. Điều gì quyết định bước?
+:::
+
+## Giới hạn và bài thực hành
+
+::: exercise exr:fod-convection {level=3 kind=derivation}
+Một chiếc cốc chỉ mất nhiệt bằng đối lưu tự nhiên tuân theo @eq:fod-convection. (a) Tách biến và chứng tỏ rằng $\Delta = \Delta_0\,(1 + t/(4\tau_0))^{-4}$. (b) Với $\Delta_0 = \qty{60}{°C}$ và $\tau_0 = \qty{20}{min}$, tìm các thời điểm mà phần vượt bằng \qty{30}{°C}, \qty{15}{°C} và \qty{7.5}{°C}, và ba thời gian giảm một nửa. (c) Chứng tỏ rằng mỗi thời gian giảm một nửa bằng $2^{1/4}$ lần thời gian trước nó. (d) So sánh phần vượt ở \qty{60}{min} với phần vượt theo định luật Newton với $\tau = \tau_0$, và giải thích vì sao chiếc cốc đối lưu tự nhiên ấm hơn ở mọi thời điểm sau lúc bắt đầu.
+:::
+
+::: exercise exr:fod-two-mugs {level=2 kind=data}
+Một chiếc cốc thứ hai, giống chiếc cốc của @lab:fod-cooling-mug nhưng được đậy một chiếc đĩa lót làm nắp, trong cùng căn phòng ở \qty{21.4}{°C}, cho các số đọc mô phỏng \qty{78.0}{°C}, \qty{65.5}{°C}, \qty{55.7}{°C}, \qty{48.1}{°C} và \qty{42.2}{°C} tại các phút 0, 10, 20, 30 và 40. (a) Tìm hằng số thời gian từ mỗi cặp số đọc liền nhau. (b) Tìm hằng số đó cho chiếc cốc để hở của bài thực hành từ các số đọc của nó tại phút 0 và 10 và tại phút 30 và 40. (c) Nắp đậy thay đổi điều gì, và điều đó nói gì về sự bay hơi? (d) Khi nào mỗi chiếc cốc đạt \qty{50}{°C}?
+:::
+
+::: exercise exr:fod-room-error {level=2 kind=computation}
+Trong @lab:fod-cooling-mug, giả sử nhiệt độ phòng được đọc là \qty{22.4}{°C}, cao quá \qty{1.0}{°C}. (a) Điều đó làm $\ln(T - T_\mathrm{a})$ thay đổi bao nhiêu tại các phút 0, 20 và 40? (b) Từ (a), ước lượng độ dốc mới của đường thẳng qua các phút từ 20 đến 40 và hằng số thời gian của nó. (c) Sai số này làm đồ thị logarit cong về phía nào, và làm sao phân biệt nó với sự bay hơi?
 :::

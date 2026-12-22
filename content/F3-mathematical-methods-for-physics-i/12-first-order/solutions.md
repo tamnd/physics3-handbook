@@ -215,7 +215,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 :::
 
 ::: solution exr:fod-euler-hand
-The slope is $f(v) = g(1 - v^2/v_\mathrm{t}^2)$. From $v_0 = 0$: $f = \const{g}$, $v_1 = \qty{0.4905}{m/s}$. Then $f = 9.81(1 - 0.16708) = \qty{8.1710}{m/s^2}$ and $v_2 = 0.4905 + 0.4085 = \qty{0.8990}{m/s}$. Then $f = 9.81(1 - 0.56131) = \qty{4.3035}{m/s^2}$ and $v_3 = 0.8990 + 0.2152 = \qty{1.1142}{m/s}$. @eq:fod-tanh gives \qty{0.4649}{m/s}, \qty{0.8084}{m/s} and \qty{1.0098}{m/s} at 0.05, 0.10 and \qty{0.15}{s}, so the chain is high by 0.026, 0.091 and \qty{0.104}{m/s}.
+The slope is $f(v) = g(1 - v^2/v_\mathrm{t}^2)$. From $v_0 = 0$: $f = \const{g}$, $v_1 = \qty{0.4905}{m/s}$. Then $f = g(1 - 0.16708) = \qty{8.1710}{m/s^2}$ and $v_2 = 0.4905 + 0.4085 = \qty{0.8990}{m/s}$. Then $f = g(1 - 0.56131) = \qty{4.3035}{m/s^2}$ and $v_3 = 0.8990 + 0.2152 = \qty{1.1142}{m/s}$. @eq:fod-tanh gives \qty{0.4649}{m/s}, \qty{0.8084}{m/s} and \qty{1.0098}{m/s} at 0.05, 0.10 and \qty{0.15}{s}, so the chain is high by 0.026, 0.091 and \qty{0.104}{m/s}.
 
 The speed curve bends down: its slope $f$ falls as $v$ grows. A step that keeps the slope of its start climbs too steeply and lands above the curve. The coffee curve bends up: its slope is negative and rises toward zero, so a step with the slope of its start falls too steeply and lands below. In both cases each step lies along the tangent at its start. With $h = \qty{0.05}{s}$, $h/(v_\mathrm{t}/g) = 0.41$, a large step, and the error is large.
 :::
@@ -252,4 +252,49 @@ Write $k_1$, the trial value $y_n + hk_1$ at the end of the step and $k_2$, each
 (c) $1 - \qty{60}{s}/\qty{7.5}{s} = -7$. After ten steps an error has grown by $7^{10} = 2.8 \times 10^8$, and the chain is nonsense.
 
 (d) The fastest time constant in the problem, the \qty{7.5}{s} of the probe, sets the step for the whole chain, although the coffee changes over half an hour. Equations whose time constants lie far apart are called stiff, and they need methods made for them.
+:::
+
+
+::: answer exr:fod-convection
+(b) \qty{15.14}{min}, \qty{33.14}{min} and \qty{54.54}{min}; the halving times are \qty{15.14}{min}, \qty{18.00}{min} and \qty{21.41}{min}. (d) \qty{6.40}{°C} against \qty{2.99}{°C}.
+:::
+
+::: hint exr:fod-convection
+Write the equation as $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\Delta_0^{1/4})$; the integral of $\Delta^{-5/4}$ is $-4\Delta^{-1/4}$.
+:::
+
+::: solution exr:fod-convection
+(a) Separating, $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\Delta_0^{1/4})$. Integrating from $0$ to $t$, $-4\Delta^{-1/4} + 4\Delta_0^{-1/4} = -t/(\tau_0\Delta_0^{1/4})$, so $\Delta^{-1/4} = \Delta_0^{-1/4}\bigl(1 + t/(4\tau_0)\bigr)$ and $\Delta = \Delta_0(1 + t/(4\tau_0))^{-4}$. Check: the derivative is $-\Delta_0(1 + t/(4\tau_0))^{-5}/\tau_0 = -(\Delta/\tau_0)(\Delta/\Delta_0)^{1/4}$.
+
+(b) $\Delta = \Delta_0/2^n$ when $1 + t/(4\tau_0) = 2^{n/4}$, at $t_n = 4\tau_0(2^{n/4} - 1)$. With $4\tau_0 = \qty{80}{min}$: $t_1 = 80 \times 0.189207 = \qty{15.14}{min}$, $t_2 = 80 \times 0.414214 = \qty{33.14}{min}$, $t_3 = 80 \times 0.681793 = \qty{54.54}{min}$. The halving times are \qty{15.14}{min}, \qty{18.00}{min} and \qty{21.41}{min}.
+
+(c) $t_n - t_{n-1} = 4\tau_0\,2^{(n-1)/4}(2^{1/4} - 1)$, so each is $2^{1/4} = 1.189$ times the one before: $15.14 \times 1.189 = 18.00$ and $18.00 \times 1.189 = 21.41$.
+
+(d) Free convection: $60 \times 1.75^{-4} = \qty{6.40}{°C}$. Newton: $60\,e^{-3} = \qty{2.99}{°C}$. Both start with the same rate, but the local time constant of free convection, $\tau_0(\Delta_0/\Delta)^{1/4}$, is longer than $\tau_0$ once $\Delta < \Delta_0$, so its rate of loss is the smaller at every excess below the start, and its excess stays above that of Newton's law.
+:::
+
+::: answer exr:fod-two-mugs
+(a) \qty{40.07}{min}, \qty{39.79}{min}, \qty{39.92}{min} and \qty{40.05}{min}. (b) \qty{23.03}{min} and \qty{30.02}{min}. (d) The open mug at \qty{16.6}{min}, the covered one at \qty{27.3}{min}.
+:::
+
+::: solution exr:fod-two-mugs
+(a) Between two readings ten minutes apart, $\tau = \qty{10}{min}/\ln(\Delta_1/\Delta_2)$ with $\Delta = T - \qty{21.4}{°C}$. The excesses are 56.6, 44.1, 34.3, 26.7 and \qty{20.8}{°C}, which give $10/\ln(56.6/44.1) = \qty{40.07}{min}$, then \qty{39.79}{min}, \qty{39.92}{min} and \qty{40.05}{min}. A reading error of \qty{0.05}{°C} changes each by up to about \qty{0.5}{min}, so the four agree.
+
+(b) Open: $10/\ln(56.5/36.6) = \qty{23.03}{min}$ from 0 to 10 minutes and $10/\ln(18.0/12.9) = \qty{30.02}{min}$ from 30 to 40 minutes.
+
+(c) The time constant of the covered mug is constant, so it follows Newton's law over the run, with $\tau$ near \qty{40}{min}. The open mug starts with a time constant near 0.6 of that and ends with three quarters of it. The lid stops the evaporation and changes little else, so the extra loss of the open mug, largest when it is hot, is evaporation. In these simulated readings that is the model of @sec:fod-limits; with real mugs the same comparison measures it.
+
+(d) Covered: from the readings at 0 and 40 minutes, $\tau = \qty{40}{min}/\ln(56.6/20.8) = \qty{39.96}{min}$, and $T = \qty{50}{°C}$ when $\Delta = \qty{28.6}{°C}$, at $39.96\ln(56.6/28.6) = \qty{27.3}{min}$. Open: the table passes \qty{50}{°C} between \qty{50.7}{°C} at 16 minutes and \qty{49.6}{°C} at 17, at $16 + 0.7/1.1 = \qty{16.6}{min}$. The lid keeps the drink hot more than ten minutes longer.
+:::
+
+::: answer exr:fod-room-error
+(a) $-0.0177$, $-0.0395$ and $-0.0775$. (b) About $-0.0356$ per minute and \qty{28.1}{min}, against \qty{29.71}{min}. (c) Down at the end.
+:::
+
+::: solution exr:fod-room-error
+(a) $\ln(T - T_\mathrm{a} - \delta) - \ln(T - T_\mathrm{a}) \approx -\delta/(T - T_\mathrm{a})$. With $\delta = \qty{1.0}{°C}$ and the excesses 56.5, 25.3 and \qty{12.9}{°C}: $-0.0177$, $-0.0395$ and $-0.0775$.
+
+(b) The points at 20 and 40 minutes move down by 0.0395 and 0.0775, so the slope changes by about $(-0.0775 + 0.0395)/20 = -0.0019$ per minute, from $-0.03366$ to $-0.0356$, and $\tau = 1/0.0356 = \qty{28.1}{min}$. A full fit with $T_\mathrm{a} = \qty{22.4}{°C}$ gives \qty{28.04}{min}.
+
+(c) A room read too high pulls the late points down, more as the excess shrinks, so the plot bends down at the end, and the time constant from the end comes out too short. Evaporation bends the plot at the start instead: it makes the early slope steeper and leaves the late points on a line. A room read too low bends the end up.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/solutions.md
-source_hash: "cb73282b"
+source_hash: "aa99fa54"
 translator: agent
 reviewed_by: ""
 ---
@@ -219,7 +219,7 @@ Viết $s = t - \qty{15}{h}$ và thử $T = 28 + A\cos\omega s + B\sin\omega s$.
 :::
 
 ::: solution exr:fod-euler-hand
-Độ dốc là $f(v) = g(1 - v^2/v_\mathrm{t}^2)$. Từ $v_0 = 0$: $f = \const{g}$, $v_1 = \qty{0.4905}{m/s}$. Rồi $f = 9{,}81(1 - 0{,}16708) = \qty{8.1710}{m/s^2}$ và $v_2 = 0{,}4905 + 0{,}4085 = \qty{0.8990}{m/s}$. Rồi $f = 9{,}81(1 - 0{,}56131) = \qty{4.3035}{m/s^2}$ và $v_3 = 0{,}8990 + 0{,}2152 = \qty{1.1142}{m/s}$. @eq:fod-tanh cho \qty{0.4649}{m/s}, \qty{0.8084}{m/s} và \qty{1.0098}{m/s} tại 0,05, 0,10 và \qty{0.15}{s}, nên chuỗi cao hơn 0,026, 0,091 và \qty{0.104}{m/s}.
+Độ dốc là $f(v) = g(1 - v^2/v_\mathrm{t}^2)$. Từ $v_0 = 0$: $f = \const{g}$, $v_1 = \qty{0.4905}{m/s}$. Rồi $f = g(1 - 0{,}16708) = \qty{8.1710}{m/s^2}$ và $v_2 = 0{,}4905 + 0{,}4085 = \qty{0.8990}{m/s}$. Rồi $f = g(1 - 0{,}56131) = \qty{4.3035}{m/s^2}$ và $v_3 = 0{,}8990 + 0{,}2152 = \qty{1.1142}{m/s}$. @eq:fod-tanh cho \qty{0.4649}{m/s}, \qty{0.8084}{m/s} và \qty{1.0098}{m/s} tại 0,05, 0,10 và \qty{0.15}{s}, nên chuỗi cao hơn 0,026, 0,091 và \qty{0.104}{m/s}.
 
 Đường cong tốc độ uốn xuống: độ dốc $f$ của nó giảm khi $v$ tăng. Một bước giữ độ dốc ở đầu của nó leo quá dốc và rơi xuống phía trên đường cong. Đường cong cà phê uốn lên: độ dốc của nó âm và tăng về không, nên một bước với độ dốc ở đầu của nó đi xuống quá dốc và rơi xuống phía dưới. Trong cả hai trường hợp mỗi bước nằm dọc theo tiếp tuyến ở đầu của nó. Với $h = \qty{0.05}{s}$, $h/(v_\mathrm{t}/g) = 0{,}41$, một bước lớn, và sai số lớn.
 :::
@@ -256,4 +256,48 @@ Viết $k_1$, giá trị thử $y_n + hk_1$ ở cuối bước và $k_2$, mỗi 
 (c) $1 - \qty{60}{s}/\qty{7.5}{s} = -7$. Sau mười bước một sai số đã tăng $7^{10} = 2{,}8 \times 10^8$ lần, và chuỗi trở nên vô nghĩa.
 
 (d) Hằng số thời gian nhanh nhất trong bài toán, \qty{7.5}{s} của đầu đo, quyết định bước cho cả chuỗi, dù cà phê thay đổi trong nửa giờ. Các phương trình có các hằng số thời gian cách xa nhau được gọi là phương trình cứng, và chúng cần các phương pháp được làm riêng cho chúng.
+:::
+
+::: answer exr:fod-convection
+(b) \qty{15.14}{min}, \qty{33.14}{min} và \qty{54.54}{min}; các thời gian giảm một nửa là \qty{15.14}{min}, \qty{18.00}{min} và \qty{21.41}{min}. (d) \qty{6.40}{°C} so với \qty{2.99}{°C}.
+:::
+
+::: hint exr:fod-convection
+Viết phương trình thành $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\Delta_0^{1/4})$; tích phân của $\Delta^{-5/4}$ là $-4\Delta^{-1/4}$.
+:::
+
+::: solution exr:fod-convection
+(a) Tách biến, $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\Delta_0^{1/4})$. Lấy tích phân từ $0$ tới $t$, $-4\Delta^{-1/4} + 4\Delta_0^{-1/4} = -t/(\tau_0\Delta_0^{1/4})$, nên $\Delta^{-1/4} = \Delta_0^{-1/4}\bigl(1 + t/(4\tau_0)\bigr)$ và $\Delta = \Delta_0(1 + t/(4\tau_0))^{-4}$. Kiểm tra: đạo hàm là $-\Delta_0(1 + t/(4\tau_0))^{-5}/\tau_0 = -(\Delta/\tau_0)(\Delta/\Delta_0)^{1/4}$.
+
+(b) $\Delta = \Delta_0/2^n$ khi $1 + t/(4\tau_0) = 2^{n/4}$, tại $t_n = 4\tau_0(2^{n/4} - 1)$. Với $4\tau_0 = \qty{80}{min}$: $t_1 = 80 \times 0{,}189207 = \qty{15.14}{min}$, $t_2 = 80 \times 0{,}414214 = \qty{33.14}{min}$, $t_3 = 80 \times 0{,}681793 = \qty{54.54}{min}$. Các thời gian giảm một nửa là \qty{15.14}{min}, \qty{18.00}{min} và \qty{21.41}{min}.
+
+(c) $t_n - t_{n-1} = 4\tau_0\,2^{(n-1)/4}(2^{1/4} - 1)$, nên mỗi thời gian bằng $2^{1/4} = 1{,}189$ lần thời gian trước nó: $15{,}14 \times 1{,}189 = 18{,}00$ và $18{,}00 \times 1{,}189 = 21{,}41$.
+
+(d) Đối lưu tự nhiên: $60 \times 1{,}75^{-4} = \qty{6.40}{°C}$. Newton: $60\,e^{-3} = \qty{2.99}{°C}$. Cả hai bắt đầu với cùng một tốc độ, nhưng hằng số thời gian cục bộ của đối lưu tự nhiên, $\tau_0(\Delta_0/\Delta)^{1/4}$, dài hơn $\tau_0$ khi $\Delta < \Delta_0$, nên tốc độ mất nhiệt của nó nhỏ hơn ở mọi phần vượt dưới giá trị ban đầu, và phần vượt của nó luôn ở trên phần vượt theo định luật Newton.
+:::
+
+::: answer exr:fod-two-mugs
+(a) \qty{40.07}{min}, \qty{39.79}{min}, \qty{39.92}{min} và \qty{40.05}{min}. (b) \qty{23.03}{min} và \qty{30.02}{min}. (d) Cốc để hở sau \qty{16.6}{min}, cốc có nắp sau \qty{27.3}{min}.
+:::
+
+::: solution exr:fod-two-mugs
+(a) Giữa hai số đọc cách nhau mười phút, $\tau = \qty{10}{min}/\ln(\Delta_1/\Delta_2)$ với $\Delta = T - \qty{21.4}{°C}$. Các phần vượt là 56,6, 44,1, 34,3, 26,7 và \qty{20.8}{°C}, cho $10/\ln(56{,}6/44{,}1) = \qty{40.07}{min}$, rồi \qty{39.79}{min}, \qty{39.92}{min} và \qty{40.05}{min}. Một sai số đọc \qty{0.05}{°C} làm mỗi giá trị thay đổi tới khoảng \qty{0.5}{min}, nên bốn giá trị này khớp nhau.
+
+(b) Cốc để hở: $10/\ln(56{,}5/36{,}6) = \qty{23.03}{min}$ từ phút 0 tới phút 10 và $10/\ln(18{,}0/12{,}9) = \qty{30.02}{min}$ từ phút 30 tới phút 40.
+
+(c) Hằng số thời gian của cốc có nắp không đổi, nên nó tuân theo định luật Newton trong suốt lần đo, với $\tau$ gần \qty{40}{min}. Cốc để hở bắt đầu với một hằng số thời gian gần 0,6 lần giá trị đó và kết thúc ở ba phần tư giá trị đó. Nắp đậy chặn sự bay hơi và thay đổi ít điều khác, nên phần mất nhiệt thêm của cốc để hở, lớn nhất khi nó nóng, là sự bay hơi. Trong các số đọc mô phỏng này đó là mô hình của @sec:fod-limits; với những chiếc cốc thật, cùng phép so sánh đó đo được nó.
+
+(d) Cốc có nắp: từ các số đọc tại phút 0 và 40, $\tau = \qty{40}{min}/\ln(56{,}6/20{,}8) = \qty{39.96}{min}$, và $T = \qty{50}{°C}$ khi $\Delta = \qty{28.6}{°C}$, tại $39{,}96\ln(56{,}6/28{,}6) = \qty{27.3}{min}$. Cốc để hở: bảng số đi qua \qty{50}{°C} giữa \qty{50.7}{°C} ở phút 16 và \qty{49.6}{°C} ở phút 17, tại $16 + 0{,}7/1{,}1 = \qty{16.6}{min}$. Nắp đậy giữ đồ uống nóng lâu hơn hơn mười phút.
+:::
+
+::: answer exr:fod-room-error
+(a) $-0{,}0177$, $-0{,}0395$ và $-0{,}0775$. (b) Khoảng $-0{,}0356$ trên phút và \qty{28.1}{min}, so với \qty{29.71}{min}. (c) Cong xuống ở cuối.
+:::
+
+::: solution exr:fod-room-error
+(a) $\ln(T - T_\mathrm{a} - \delta) - \ln(T - T_\mathrm{a}) \approx -\delta/(T - T_\mathrm{a})$. Với $\delta = \qty{1.0}{°C}$ và các phần vượt 56,5, 25,3 và \qty{12.9}{°C}: $-0{,}0177$, $-0{,}0395$ và $-0{,}0775$.
+
+(b) Các điểm tại phút 20 và 40 dịch xuống 0,0395 và 0,0775, nên độ dốc thay đổi khoảng $(-0{,}0775 + 0{,}0395)/20 = -0{,}0019$ trên phút, từ $-0{,}03366$ thành $-0{,}0356$, và $\tau = 1/0{,}0356 = \qty{28.1}{min}$. Một phép khớp đầy đủ với $T_\mathrm{a} = \qty{22.4}{°C}$ cho \qty{28.04}{min}.
+
+(c) Nhiệt độ phòng đọc cao quá kéo các điểm cuối xuống, càng nhiều khi phần vượt càng nhỏ, nên đồ thị cong xuống ở cuối, và hằng số thời gian tính từ phần cuối ra ngắn quá. Sự bay hơi thì làm đồ thị cong ở phần đầu: nó làm độ dốc ban đầu dốc hơn và để các điểm cuối nằm trên một đường thẳng. Nhiệt độ phòng đọc thấp quá làm phần cuối cong lên.
 :::

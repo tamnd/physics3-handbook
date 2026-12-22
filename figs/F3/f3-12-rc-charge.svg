@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.58pt" height="147.08pt" viewBox="0 0 367.58 147.08">
 <!-- figure f3-12-rc-charge from figs/F3/f3-12-rc-charge.py, function rc_charge; fig:fod-rc-charge -->
-<metadata id="m3-figure">{"name": "f3-12-rc-charge", "source": "figs/F3/f3-12-rc-charge.py", "function": "rc_charge", "labels": ["fig:fod-rc-charge"], "sha256": "a04b789c8f6b9dc4226c3c07ff2b49bcd36cd8b1f2d89002b3088f1e472e3e96", "alt": "(a) A circuit of one loop: a battery on the left side, a closed switch and a resistor R along the top, and a capacitor C on the right side. (b) A graph of the voltage of the capacitor against the time from 0 to 5 seconds. The curve starts at zero, rises steeply and then levels off toward a dashed line at 9 volts. A dashed straight line, the tangent at the start, reaches 9 volts at 1 second. A dot on the curve at 1 second marks 5.69 volts."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-rc-charge", "source": "figs/F3/f3-12-rc-charge.py", "function": "rc_charge", "labels": ["fig:fod-rc-charge"], "sha256": "cd31f466a2dd4124eb7995a48b30e6e559d16b2d0169e8b820b83cba3a78612a", "alt": "(a) A circuit of one loop: a battery on the left side, a closed switch and a resistor R along the top, and a capacitor C on the right side. (b) A graph of the voltage of the capacitor against the time from 0 to 5 seconds. The curve starts at zero, rises steeply and then levels off toward a dashed line at 9 volts. A dashed straight line, the tangent at the start, reaches 9 volts at 1 second. A dot on the curve at 1 second marks 5.69 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
