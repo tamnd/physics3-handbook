@@ -1,7 +1,7 @@
 ---
 title: Số rất lớn và số rất nhỏ
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/02-msr-powers-of-ten.md
-source_hash: "e395177a"
+source_hash: "7f71ec0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một **tiền tố** đặt trước một đơn vị nhân đơn vị đó v�
 
 ## Từ một cái chớp mắt đến một năm
 
-@fig:msr-time-ladder đặt một số thời gian của cuốn sách này trên một trục. Đó là màn trập của một máy ảnh nhanh, \qty{1}{ms}; phản xạ của Bolt lúc xuất phát ở Berlin, \qty{0.146}{s}; một cái chớp mắt, vài phần mười giây; 100 m của Bolt, \qty{9.58}{s}; một tiết học 45 phút; một ngày; và một năm. Mỗi bước dọc theo trục nhân thời gian với 10, nên các bước bằng nhau là các thừa số bằng nhau. Một trục kiểu này là một *thang lôga*. Một phần nghìn giây và một năm nằm vừa trên một trang, dù cái sau lớn gấp khoảng $3 \times 10^{10}$ lần cái trước.
+@fig:msr-time-ladder đặt một số thời gian của cuốn sách này trên một trục. Đó là màn trập của một máy ảnh nhanh, \qty{1}{ms}; phản xạ của Bolt lúc xuất phát ở Berlin, \qty{0.146}{s}; và một cái chớp mắt, vài phần mười giây. Sau đó là 100 m của Bolt, \qty{9.58}{s}; một tiết học 45 phút; một ngày; và một năm. Mỗi bước dọc theo trục nhân thời gian với 10, nên các bước bằng nhau là các thừa số bằng nhau. Một trục kiểu này là một *thang lôga*. Một phần nghìn giây và một năm nằm vừa trên một trang, dù cái sau lớn gấp khoảng $3 \times 10^{10}$ lần cái trước.
 
 ::: figure fig:msr-time-ladder {fig=s14-01-time-ladder width=1 interactive=msr-powers-of-ten}
 Các thời gian từ \qty{1}{ms} đến một năm trên một thang lôga, trong đó mỗi bước nhân thời gian với 10. Các dấu là màn trập máy ảnh, phản xạ của Bolt lúc xuất phát, một cái chớp mắt, 100 m của Bolt, một tiết học, một ngày và một năm. Trên trang web, bạn có thể phóng to dọc theo trục, và thời gian dưới con trỏ hiện ra bằng kí hiệu khoa học.

@@ -34,7 +34,7 @@ To change a prefix, replace it by its power of ten: $\qty{250}{ms} = 250 \times 
 
 ## From a blink to a year
 
-@fig:msr-time-ladder puts some times of this volume on one axis. They are a fast camera shutter, \qty{1}{ms}; the reaction of Bolt at the start in Berlin, \qty{0.146}{s}; a blink of the eye, a few tenths of a second; the 100 m of Bolt, \qty{9.58}{s}; a school lesson of 45 min; a day; and a year. Each step along the axis multiplies the time by 10, so equal steps are equal factors. An axis of this kind is a *log scale*. A thousandth of a second and a year fit on one page, although one is about $3 \times 10^{10}$ times the other.
+@fig:msr-time-ladder puts some times of this volume on one axis. They are a fast camera shutter, \qty{1}{ms}; the reaction of Bolt at the start in Berlin, \qty{0.146}{s}; and a blink of the eye, a few tenths of a second. Then come the 100 m of Bolt, \qty{9.58}{s}; a school lesson of 45 min; a day; and a year. Each step along the axis multiplies the time by 10, so equal steps are equal factors. An axis of this kind is a *log scale*. A thousandth of a second and a year fit on one page, although one is about $3 \times 10^{10}$ times the other.
 
 ::: figure fig:msr-time-ladder {fig=s14-01-time-ladder width=1 interactive=msr-powers-of-ten}
 Times from \qty{1}{ms} to one year on a log scale, where each step multiplies the time by 10. The marks are a camera shutter, the reaction of Bolt at the start, a blink, the 100 m of Bolt, a school lesson, a day and a year. On the site you can zoom along the axis, and the time under the cursor shows in scientific notation.
