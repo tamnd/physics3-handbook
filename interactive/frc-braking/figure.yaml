@@ -54,7 +54,7 @@ readout:
   - key: think
     label:
       en: "Thinking distance"
-      vi: "Quãng đường phản ứng"
+      vi: "Quãng đường phản xạ"
     unit: "m"
     digits: 1
   - key: brake

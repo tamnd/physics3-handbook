@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.76pt" height="82.67pt" viewBox="0 0 370.76 82.67">
 <!-- figure s14-10-opening from figs/S14/s14-10-opening.py, function opening; fig:frc-opening -->
-<metadata id="m3-figure">{"name": "s14-10-opening", "source": "figs/S14/s14-10-opening.py", "function": "opening", "labels": ["fig:frc-opening"], "sha256": "4e77c5066d78eb9c38f099c2553a4a71b44204e37b4ed121a1237f426c57c3eb", "alt": "Three panels. In each, a thin board rests with its lower end on the floor and its upper end on a block, and a book lies on the board. From (a) to (c) the board is steeper. In (a) and (b) the book lies in the middle of the board. In (c) the book is lower on the board, with short lines behind it that show that it slides down."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-opening", "source": "figs/S14/s14-10-opening.py", "function": "opening", "labels": ["fig:frc-opening"], "sha256": "a4b9672f830ef30b630c641a8f7bb36583ff1bc6a9390270d1e0c92fb8db3052", "alt": "Three panels. In each, a thin board rests with its lower end on the floor and its upper end on a block, and a book lies on the board. From (a) to (c) the board is steeper. In (a) and (b) the book lies in the middle of the board. In (c) the book is lower on the board, with short lines behind it that show that it slides down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

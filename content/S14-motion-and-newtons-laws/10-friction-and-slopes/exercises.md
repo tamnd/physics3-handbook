@@ -26,7 +26,7 @@ A force probe pushes a block along a level table (made up, @exr:frc-probe). (a) 
 :::
 
 ::: exercise exr:frc-broom (Push down or pull up?) {level=2 kind=computation}
-A box of \qty{15}{kg} stands on a level floor, with $\mu_s = 0.40$ and $\mu_k = 0.30$. (a) A cleaner pushes on the box with a broom, @fig:frc-exr-broom (a). The broom pushes \qty{50}{N} along the floor and \qty{30}{N} down. Find the normal force and the limit of static friction. Does the box move? Find the friction on it. (b) Then the cleaner pulls a stiff handle on the front of the box, @fig:frc-exr-broom (b). The handle pulls \qty{50}{N} along the floor and \qty{30}{N} up. Find the normal force, and show that the box slides. Find its acceleration. (c) Explain in words why a pull that points a little up moves a heavy box more easily than a push that points a little down.
+A box of \qty{15}{kg} stands on a level floor, with $\mu_s = 0.40$ and $\mu_k = 0.30$. (a) A cleaner pushes on the box with a broom, @fig:frc-exr-broom (a). The broom pushes \qty{50}{N} along the floor and \qty{30}{N} down. Find the normal force and the limit of static friction. Does the box move? Find the friction on it. (b) Then the cleaner pulls a stiff handle on the front of the box, @fig:frc-exr-broom (b). The handle pulls \qty{50}{N} along the floor and \qty{30}{N} up. Find the normal force, and show that the box slides. Find its acceleration. (c) Explain why a pull that points a little up moves a heavy box more easily than a push that points a little down.
 :::
 
 ::: figure fig:frc-exr-broom {fig=s14-10-exr-broom width=1}

@@ -26,7 +26,7 @@ Friction is not always a nuisance. Shoes, tyres and the brakes of a bicycle need
 ## Talk about it
 
 - You push a heavy wardrobe across a floor. Why is it harder to start it than to keep it moving? What happens to the push when it starts?
-- A cup of tea stands on the dashboard of a bus that speeds up. Which way does the friction of the dashboard on the cup point? What happens if the bus speeds up very hard?
+- A cup of tea stands on the dashboard of a bus that speeds up. Which way does the friction of the dashboard on the cup point? What happens if the bus speeds up much harder?
 - Racing cars use wide, smooth tyres on a dry track, but cars on the road use tyres with grooves. Why are grooves useful on a wet road?
 - Two boxes of the same kind, one full and one empty, sit on the same tilted board. Which starts to slide first as you tilt the board more?
 - A cyclist brakes hard with the front brake only. Why can this be more dangerous than braking with both brakes, even though the front brake is the stronger one?

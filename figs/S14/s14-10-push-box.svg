@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.12pt" height="182.03pt" viewBox="0 0 230.12 182.03">
 <!-- figure s14-10-push-box from figs/S14/s14-10-push-box.py, function push_box; fig:frc-push-box -->
-<metadata id="m3-figure">{"name": "s14-10-push-box", "source": "figs/S14/s14-10-push-box.py", "function": "push_box", "labels": ["fig:frc-push-box"], "sha256": "ab364555eb5a0176927785722499af2cb36773ed6e9c47e77e73780de7505b4f", "alt": "Three panels, one below the other. In each, a hand on the left pushes a box to the right along a level floor. To the right of the box is a dot with two arrows: one to the right, marked push of the hand, and one to the left, marked friction of the floor. (a) The two arrows are short and of equal length. (b) The two arrows are longer and of equal length. (c) The push is as long as in (b), the friction is shorter, and short lines behind the box show that it slides."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-push-box", "source": "figs/S14/s14-10-push-box.py", "function": "push_box", "labels": ["fig:frc-push-box"], "sha256": "8887d3914e90c3c86eafa888de0aea6f2f48e48463b50607ac8f0ed5004ed79d", "alt": "Three panels, one below the other. In each, a hand on the left pushes a box to the right along a level floor. To the right of the box is a dot with two arrows: one to the right, marked push of the hand, and one to the left, marked friction of the floor. (a) The two arrows are short and of equal length. (b) The two arrows are longer and of equal length. (c) The push is as long as in (b), the friction is shorter, and short lines behind the box show that it slides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

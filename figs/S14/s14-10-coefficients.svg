@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.09pt" height="179.91pt" viewBox="0 0 359.09 179.91">
 <!-- figure s14-10-coefficients from figs/S14/s14-10-coefficients.py, function coefficients; fig:frc-coefficients -->
-<metadata id="m3-figure">{"name": "s14-10-coefficients", "source": "figs/S14/s14-10-coefficients.py", "function": "coefficients", "labels": ["fig:frc-coefficients"], "sha256": "ccf49e7a044d3f79ac633448be1140ab223501e6ad505a915cc8b2330ac8a90a", "alt": "A bar chart of the coefficient of friction, from 0 to 1, for seven pairs of surfaces, one below the other: rubber on dry concrete, shoes on wood, steel on steel dry, wood on wood, shoes on ice, steel on ice, and Teflon on steel. Each pair has a dark bar for static friction and a light bar under it for kinetic friction. The bars are long for rubber on dry concrete and shoes on wood, and short for the pairs with ice and for Teflon on steel."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-coefficients", "source": "figs/S14/s14-10-coefficients.py", "function": "coefficients", "labels": ["fig:frc-coefficients"], "sha256": "4874068c51761027a18ada085d5630f74e44e2733684096b06d22a3ddd6ddf8e", "alt": "A bar chart of the coefficient of friction, from 0 to 1, for seven pairs of surfaces, one below the other: rubber on dry concrete, shoes on wood, steel on steel dry, wood on wood, shoes on ice, steel on ice, and Teflon on steel. Each pair has a dark bar for static friction and a light bar under it for kinetic friction. The bars are long for rubber on dry concrete and shoes on wood, and short for the pairs with ice and for Teflon on steel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

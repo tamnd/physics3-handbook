@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.76pt" height="103.82pt" viewBox="0 0 326.76 103.82">
 <!-- figure s14-10-predict from figs/S14/s14-10-predict.py, function predict; fig:frc-predict -->
-<metadata id="m3-figure">{"name": "s14-10-predict", "source": "figs/S14/s14-10-predict.py", "function": "predict", "labels": ["fig:frc-predict"], "sha256": "ff0f482dd52c44c9406d85742f096b73d86f530bd8d338077f77739f700860bd", "sidecar": "3824a713cbc6b0499aec5810f75501d4ff76be847856411711c3f11e7bf67c08", "alt": "Two panels. In each, a thin board rests with its lower end on the floor, at the same small tilt, and an arrow points up at its upper end, marked lift slowly. (a) One book lies on the board. (b) Two books of the same kind lie on the board, one on top of the other."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-predict", "source": "figs/S14/s14-10-predict.py", "function": "predict", "labels": ["fig:frc-predict"], "sha256": "1d4b6881a1a6514c01bdcb0604916ac6dabe9d1daf9741fda04df9d89ec7b17b", "sidecar": "3824a713cbc6b0499aec5810f75501d4ff76be847856411711c3f11e7bf67c08", "alt": "Two panels. In each, a thin board rests with its lower end on the floor, at the same small tilt, and an arrow points up at its upper end, marked lift slowly. (a) One book lies on the board. (b) Two books of the same kind lie on the board, one on top of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

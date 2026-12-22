@@ -30,7 +30,7 @@ Lực ma sát không phải lúc nào cũng gây phiền toái. Giày, lốp xe 
 ## Thảo luận
 
 - Bạn đẩy cái tủ quần áo nặng trên sàn. Vì sao làm nó bắt đầu chuyển động khó hơn giữ cho nó tiếp tục chuyển động? Lực đẩy thay đổi thế nào khi tủ bắt đầu chuyển động?
-- Cốc trà đặt trên bảng táp-lô của xe buýt đang tăng tốc. Lực ma sát của bảng táp-lô lên cốc hướng về đâu? Điều gì xảy ra nếu xe buýt tăng tốc thật mạnh?
+- Cốc trà đặt trên bảng táp-lô của xe buýt đang tăng tốc. Lực ma sát của bảng táp-lô lên cốc hướng về đâu? Điều gì xảy ra nếu xe buýt tăng tốc mạnh hơn nhiều?
 - Xe đua dùng lốp rộng, trơn trên đường đua khô, còn ô tô trên đường phố dùng lốp có rãnh. Vì sao rãnh hữu ích trên đường ướt?
 - Hai cái hộp cùng loại, một hộp đầy và một hộp rỗng, nằm trên cùng tấm ván nghiêng. Khi bạn nâng tấm ván dốc dần lên, hộp nào bắt đầu trượt trước?
 - Người đi xe đạp phanh gấp chỉ bằng phanh trước. Vì sao cách này có thể nguy hiểm hơn phanh bằng cả hai phanh, dù phanh trước là phanh mạnh hơn?

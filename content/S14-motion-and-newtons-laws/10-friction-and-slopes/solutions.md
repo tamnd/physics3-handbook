@@ -9,7 +9,7 @@ title: Solutions
 2. Zero. The sled moves at a steady speed in a straight line, so it is in equilibrium. The friction of the snow pulls back with \qty{40}{N}.
 3. $a = F_\text{net} / m = \qty{3.0}{N} / \qty{2.0}{kg} = \qty{1.5}{m/s^2}$.
 4. $\sqrt{(\qty{0.60}{m})^2 + (\qty{0.80}{m})^2} = \qty{1.0}{m}$.
-5. A box with four arrows: the pull of the Earth, down; the push of the floor, up; the push of the hand, forward; and the friction of the floor, backward.
+5. A box with four arrows. The pull of the Earth points down, and the push of the floor points up. The push of the hand points forward, and the friction of the floor points backward.
 :::
 
 ::: answer chk:frc-friction

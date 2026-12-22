@@ -17,7 +17,7 @@ phbFigure("frc-braking", (function () {
   var NAMES = {
     code: [["Highway Code"], ["Bộ luật Giao thông", "Đường bộ Anh"]],
     none: ["no row of the code at this speed", "bảng của luật không có tốc độ này"],
-    think: ["thinking distance", "quãng đường phản ứng"],
+    think: ["thinking distance", "quãng đường phản xạ"],
     brake: ["braking distance", "quãng đường phanh"],
     dist: ["distance (m)", "quãng đường (m)"],
     cases: [["dry, rolling", "khô, bánh lăn"], ["dry, locked", "khô, bánh bó cứng"],
