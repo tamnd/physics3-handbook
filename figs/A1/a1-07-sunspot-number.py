@@ -40,10 +40,10 @@ ALT = ("A graph of the sunspot number from 1749 to 2026. A thin grey line of mon
 
 @figure("a1-07-sunspot-number", size=(FULL, 1.85), alt=ALT, aspect="auto")
 def sunspot_number(c):
-    f = Frame(c, (1745, 2030), (0, 420), box=(0, 0, 5.0, 1.45))
+    f = Frame(c, (1745, 2030), (0, 480), box=(0, 0, 5.0, 1.45))
     f.axes("", "", xticks=range(1750, 2030, 25), yticks=(0, 100, 200, 300, 400), grid=False,
            over=(0.08, 0.08))
-    c.text(f(1745, 420) + (0.08, 0.06), "sunspot number", pos="right", gap=4)
+    c.text(f(1745, 480) + (0.08, 0.06), "sunspot number", pos="right", gap=4)
     f.curve(([r["decimal_year"] for r in MON], [r["sn"] for r in MON]), color="muted", width=style.CONSTR)
     f.curve(([r["decimal_year"] for r in SMO], [r["sn_smoothed"] for r in SMO]), color="accent", width=style.VECTOR)
     for r in CYC:

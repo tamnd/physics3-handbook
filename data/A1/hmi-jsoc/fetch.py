@@ -55,7 +55,7 @@ SPOT_R = (0.1562, -0.3059)        # NOAA 13664 on 2024-05-08 at 0h UT, ../sdo-hm
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "hmi-jsoc")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 BOX_W, BOX_H, MBOX_W, MBOX_H = 640, 384, 160, 96
 
 _getaddrinfo = socket.getaddrinfo

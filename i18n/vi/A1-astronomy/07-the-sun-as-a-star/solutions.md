@@ -129,7 +129,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:str-hot-star
-(a) Theo @eq:str-teff, $T_\mathrm{eff} \propto L^{1/4} R^{-1/2}$, nên $T_\mathrm{eff} = \qty{5772}{K} \times 25^{1/4} / 1.7^{1/2} = \qty{5772}{K} \times 2.236/1.304 = \qty{9900}{K}$. (b) $\lambda = \qty{2.898e-3}{m K} / \qty{9900}{K} = \qty{293}{nm}$, thuộc vùng tử ngoại. Trong vùng khả kiến, ánh sáng của sao giảm từ lam sang đỏ dốc hơn của Mặt Trời, nên sao trông trắng xanh.
+(a) Theo @eq:str-teff, $T_\mathrm{eff} \propto L^{1/4} R^{-1/2}$, nên $T_\mathrm{eff} = \qty{5772}{K} \times 25^{1/4} / 1.7^{1/2} = \qty{5772}{K} \times 2.236/1.304 = \qty{9900}{K}$. (b) $\lambda = \qty{2.898e-3}{m K} / \qty{9900}{K} = \qty{293}{nm}$, thuộc vùng tử ngoại. Trong vùng nhìn thấy, ánh sáng của sao giảm từ lam sang đỏ dốc hơn của Mặt Trời, nên sao trông trắng xanh.
 :::
 
 ::: answer exr:str-black-earth

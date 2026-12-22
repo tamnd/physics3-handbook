@@ -81,7 +81,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TYPED = os.path.join(HERE, "solar-neutrino-experiments-typed.csv")
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "solar-neutrinos")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 
 AU = 1.495978707e13  # cm
 KINDS = ["pp", "pep", "hep", "7Be", "8B", "13N", "15O", "17F"]

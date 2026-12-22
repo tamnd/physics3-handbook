@@ -69,7 +69,7 @@ PAPER_SHA = "3597e0c3a4091bb8619f54afa1651258d76d7625ee1dff899c0e95572ea258b4"
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "ssm-profile")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 
 R_SUN = 6.9598e10      # cm
 M_SUN = 1.989e33       # g

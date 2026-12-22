@@ -20,7 +20,7 @@ inputs:
   - key: seed
     label:
       en: "Walk number, to try another walk"
-      vi: "Số thứ tự của bước ngẫu nhiên, để thử một bước ngẫu nhiên khác"
+      vi: "Số thứ tự của cuộc đi, để thử một cuộc đi khác"
     min: 1
     max: 1000
     step: 1
@@ -55,7 +55,7 @@ readout:
   - key: rmsr
     label:
       en: "Root mean square of 1000 walks, over √<var>N</var> <var>ℓ</var>"
-      vi: "Căn quân phương của 1000 bước ngẫu nhiên, chia cho √<var>N</var> <var>ℓ</var>"
+      vi: "Căn quân phương của 1000 cuộc đi, chia cho √<var>N</var> <var>ℓ</var>"
     unit: ""
     digits: 3
   - key: ty
@@ -69,10 +69,10 @@ readout:
 say:
   inside:
     en: "After {path} steps of length ℓ, laid end to end {path} ℓ, this walk ends only {d} ℓ from the start, inside the circle of radius √N ℓ = {sq} ℓ. In the Sun, with steps of {l} mm, a photon needs N = (R⊙/ℓ)² = {nsun_en} steps to get out, and takes t = R⊙²/(ℓc) = {t_en} s, about {ty_en} years."
-    vi: "Sau {path} bước dài ℓ, nối thẳng hàng thì dài {path} ℓ, bước ngẫu nhiên này chỉ kết thúc cách điểm xuất phát {d} ℓ, bên trong đường tròn bán kính √N ℓ = {sq} ℓ. Trong Mặt Trời, với bước dài {l} mm, photon cần N = (R⊙/ℓ)² = {nsun_vi} bước để thoát ra, và mất t = R⊙²/(ℓc) = {t_vi} s, khoảng {ty_vi} năm."
+    vi: "Sau {path} bước dài ℓ, nối thẳng hàng thì dài {path} ℓ, cuộc đi này chỉ kết thúc cách điểm xuất phát {d} ℓ, bên trong đường tròn bán kính √N ℓ = {sq} ℓ. Trong Mặt Trời, với bước dài {l} mm, photon cần N = (R⊙/ℓ)² = {nsun_vi} bước để thoát ra, và mất t = R⊙²/(ℓc) = {t_vi} s, khoảng {ty_vi} năm."
   outside:
     en: "After {path} steps of length ℓ, laid end to end {path} ℓ, this walk ends {d} ℓ from the start, outside the circle of radius √N ℓ = {sq} ℓ but far short of {path} ℓ. In the Sun, with steps of {l} mm, a photon needs N = (R⊙/ℓ)² = {nsun_en} steps to get out, and takes t = R⊙²/(ℓc) = {t_en} s, about {ty_en} years."
-    vi: "Sau {path} bước dài ℓ, nối thẳng hàng thì dài {path} ℓ, bước ngẫu nhiên này kết thúc cách điểm xuất phát {d} ℓ, bên ngoài đường tròn bán kính √N ℓ = {sq} ℓ nhưng còn rất xa {path} ℓ. Trong Mặt Trời, với bước dài {l} mm, photon cần N = (R⊙/ℓ)² = {nsun_vi} bước để thoát ra, và mất t = R⊙²/(ℓc) = {t_vi} s, khoảng {ty_vi} năm."
+    vi: "Sau {path} bước dài ℓ, nối thẳng hàng thì dài {path} ℓ, cuộc đi này kết thúc cách điểm xuất phát {d} ℓ, bên ngoài đường tròn bán kính √N ℓ = {sq} ℓ nhưng còn rất xa {path} ℓ. Trong Mặt Trời, với bước dài {l} mm, photon cần N = (R⊙/ℓ)² = {nsun_vi} bước để thoát ra, và mất t = R⊙²/(ℓc) = {t_vi} s, khoảng {ty_vi} năm."
 checks:
   # The start values, the still (fig:str-random-walk): N = 400, so sqrt(N) l = 20 l, and walk 27 ends near the
   # circle, as the still's walk does (its program asks 0.9 to 1.1 of sqrt(N) l). Over the 1000 walks the mean of

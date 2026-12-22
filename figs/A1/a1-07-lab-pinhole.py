@@ -55,5 +55,6 @@ def pinhole(c):
     c.point(ic + (-0.1, 0.06), r=1.1)
     c.segment(low + (0.06, 0.0), ic - (0.33, 0.0), color="muted", width=style.CONSTR)
     c.text(ic - (0, 0.35), "image, 9 mm", pos="below", gap=1)
-    c.rounded_rect(1.55, 1.95, 4.5, 2.4, 0.05, color="accent", width=style.VECTOR, fill="white")
-    c.text((3.025, 2.175), "Never look at the Sun. Look only at the card.", pos="center", color="accent")
+    c.rounded_rect(1.85, 1.9, 4.2, 2.42, 0.05, color="accent", width=style.VECTOR, fill="white")
+    c.text((3.025, 2.27), "Never look at the Sun.", pos="center", color="accent")
+    c.text((3.025, 2.05), "Look only at the card.", pos="center", color="accent")

@@ -130,7 +130,7 @@ phbFigure("str-random-walk", (function () {
       var rc = s * m.sq, a50 = 50 * Math.PI / 180;
       out.push(tx("lab", CX + (rc + 6) * Math.cos(a50), CY - (rc + 6) * Math.sin(a50),
         "√" + it("N") + " " + it("ℓ") + " = " + t.num(m.sq, 1) + " " + it("ℓ"), "start"));
-      out.push(tx("lab", CX, 24, it("N") + " = " + N + (vi ? " bước, bước ngẫu nhiên số " : " steps, walk ") + v.seed));
+      out.push(tx("lab", CX, 24, it("N") + " = " + N + (vi ? " bước, cuộc đi số " : " steps, walk ") + v.seed));
       // one step, to show its length
       var bx = CX - RPX + 4, by = CY + RPX + 14, bl = Math.max(s, 1.5);
       out.push(ln("line", bx, by, bx + bl, by), ln("tick", bx, by - 3, bx, by + 3), ln("tick", bx + bl, by - 3, bx + bl, by + 3));
@@ -163,10 +163,10 @@ phbFigure("str-random-walk", (function () {
       out.push(circ("dot-a", X(N), Y(m.d), 3.5));
       // the key, above the plot
       var KX = PX0 - 32;
-      out.push(ln("path", KX, 15, KX + 18, 15), tx("lab", KX + 24, 19, vi ? "bước ngẫu nhiên này" : "this walk", "start"));
+      out.push(ln("path", KX, 15, KX + 18, 15), tx("lab", KX + 24, 19, vi ? "cuộc đi này" : "this walk", "start"));
       out.push(ln("line", KX, 32, KX + 18, 32), tx("lab", KX + 24, 36, "√" + it("n") + " " + it("ℓ"), "start"));
       out.push(ln("alt", KX, 49, KX + 18, 49), tx("lab", KX + 24, 53, vi ? "căn quân phương của " + WALKS +
-        " bước ngẫu nhiên" : "root mean square of walks 1 to " + WALKS, "start"));
+        " cuộc đi" : "root mean square of walks 1 to " + WALKS, "start"));
       return out.join("");
     },
   };

@@ -67,7 +67,7 @@ C_FIRST, C_JOIN, C_LAST = 276, 2182, 2317      # rotations kept; the SRS are use
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "sunspot-latitudes")
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook-data/1.0"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 NOAA_FACTOR, NOAA_FROM = 1.4, 1977
 CENTRES = list(range(-59, 60, 2))
 

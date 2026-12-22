@@ -13,7 +13,7 @@ Mặt Trời là ngôi sao duy nhất ta thấy mỗi ngày, và chính cái nh�
 :::
 
 ::: misconception mis:str-yellow (Mặt Trời màu vàng)
-"Mặt Trời là một ngôi sao màu vàng." Phía trên không khí, ánh sáng Mặt Trời trải khắp vùng khả kiến, từ tím đến đỏ, không có màu nào trội hẳn lên. Mắt thấy tổng ấy là màu trắng, @sec:str-size-mass-temp. Đỉnh của phổ nằm gần $\qty{502}{nm}$, trong vùng lam lục, vậy mà Mặt Trời không trông màu lục. Gần đường chân trời, ánh sáng của nó đi qua nhiều không khí hơn hẳn, lớp không khí này tán xạ bớt màu lam, nên Mặt Trời lúc thấp trông vàng hoặc đỏ.
+"Mặt Trời là một ngôi sao màu vàng." Phía trên không khí, ánh sáng Mặt Trời trải khắp vùng nhìn thấy, từ tím đến đỏ, không có màu nào trội hẳn lên. Mắt thấy tổng ấy là màu trắng, @sec:str-size-mass-temp. Đỉnh của phổ nằm gần $\qty{502}{nm}$, trong vùng lam lục, vậy mà Mặt Trời không trông màu lục. Gần đường chân trời, ánh sáng của nó đi qua nhiều không khí hơn hẳn, lớp không khí này tán xạ bớt màu lam, nên Mặt Trời lúc thấp trông vàng hoặc đỏ.
 :::
 
 ::: misconception mis:str-supernova (Mặt Trời sẽ nổ thành siêu tân tinh)

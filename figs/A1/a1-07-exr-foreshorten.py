@@ -55,5 +55,8 @@ def foreshorten(c):
         x = math.sin(math.radians(lon))
         if lon == 60:
             c.text((x, RS + 0.04), f"{lon}°", pos="above", gap=2)
+        elif lon == 80:
+            c.segment((x, -RS - 0.02), (1.06, -RS - 0.12), color="muted", width=style.CONSTR)
+            c.text((1.06, -RS - 0.12), f"{lon}°", pos="below right", gap=1)
         else:
             c.text((x, -RS - 0.04), f"{lon}°", pos="below", gap=2)
