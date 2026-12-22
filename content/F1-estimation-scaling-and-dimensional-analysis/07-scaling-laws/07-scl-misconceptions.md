@@ -21,7 +21,7 @@ A string at one stress and a body scaled in all its lengths have $f \propto 1/L$
 :::
 
 ::: misconception mis:scl-bigger-higher (A larger animal jumps higher)
-A larger animal of one shape and one kind of muscle jumps to about the same height. Its work and its weight both grow as $L^{3}$. A small animal loses part of its height to the air and must push in a very short time (@sec:scl-jumping).
+A larger animal of one shape and one kind of muscle jumps to about the same height. Its work and its weight both grow as $L^{3}$. A small animal loses part of its height to the air and must push in a short time (@sec:scl-jumping).
 :::
 
 ::: misconception mis:scl-model-bridge (A small model of a bridge holds like the bridge)

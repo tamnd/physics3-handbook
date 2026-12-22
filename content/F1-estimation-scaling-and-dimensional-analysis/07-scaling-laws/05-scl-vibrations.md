@@ -24,7 +24,7 @@ The strings of a violin vibrate over a length of about 33 cm, and those of a cel
 
 A ruler held at one end, or the prong of a tuning fork, is a beam that bends. The stiffness of the material against bending, the modulus of Young $E$, pulls it back, and its density $\rho$ gives it inertia. For a beam of thickness $t$ in the direction of the bending and of length $L$, held at one end, the lowest frequency is
 $$ f = 0.162\,\frac{t}{L^{2}}\sqrt{\frac{E}{\rho}} . $$ {#eq:scl-beam}
-The theory of a bending beam gives the number 0.162. Dimensional analysis alone does not give the form, because $t$ and $L$ are two lengths. The physics of bending does. The stiffness of a beam at its free end grows as $t^{3}$, and its mass grows as $t$, so the frequency grows as $\sqrt{t^{3}/t} = t$. The stiffness falls as $1/L^{3}$ and the mass grows as $L$, so $f$ falls as $\sqrt{1/L^{4}} = 1/L^{2}$. @fig:scl-modes shows the two shapes of vibration.
+The theory of a bending beam gives the number 0.162. Dimensional analysis by itself does not give the form, because $t$ and $L$ are two lengths. The physics of bending does. The stiffness of a beam at its free end grows as $t^{3}$, and its mass grows as $t$, so the frequency grows as $\sqrt{t^{3}/t} = t$. The stiffness falls as $1/L^{3}$ and the mass grows as $L$, so $f$ falls as $\sqrt{1/L^{4}} = 1/L^{2}$. @fig:scl-modes shows the two shapes of vibration.
 
 ::: figure fig:scl-modes {fig=f1-07-modes width=1 interactive=scl-ruler-modes}
 The lowest mode of vibration of a string held at its two ends, and of a beam held at one end. The beam bends with the largest motion at its free end. Not to scale.
@@ -45,7 +45,7 @@ A ruler of steel with $t = \qty{0.80}{mm}$ is held at one end. Its free length i
 *Meaning.* Halving the length raises the pitch by two octaves. A ruler of the same shape at half the size, half as thick too, would rise by one octave only.
 :::
 
-Other bodies follow other laws. A pendulum has $f \propto L^{-1/2}$ (Chapter 4), and the frequency of a wave on deep water falls as the inverse square root of its wavelength. A string, a bell and a pendulum all vibrate, but the forces that pull them back differ, and so do the exponents.
+Other bodies follow other laws. A pendulum has $f \propto L^{-1/2}$ (Chapter 4), and the frequency of a wave on water much deeper than its wavelength falls as the inverse square root of that wavelength. A string, a bell and a pendulum all vibrate, but the forces that pull them back differ, and so do the exponents.
 
 ::: check chk:scl-vibrations
 1. A guitar string vibrates over 65 cm at 110 Hz. You press it down so that it vibrates over 52 cm at the same tension. Find the new frequency.

@@ -22,7 +22,7 @@ After this chapter you can:
 - find how the stress in a leg grows with size, and say why large animals and tall towers have limits;
 - test the law of strength on the world records of weightlifting;
 - find how the heat loss and the time to cool change with size, and say which law applies;
-- say why animals of very different size jump to similar heights, and where the rule fails;
+- say why animals of widely different size jump to similar heights, and where the rule fails;
 - find how the frequency of a string and of a beam changes with their size, and measure the law of a beam with a ruler and a phone.
 
 ## Are you ready?

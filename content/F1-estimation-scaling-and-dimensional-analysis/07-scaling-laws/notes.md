@@ -13,16 +13,16 @@ In 1680 the book *De motu animalium* of Giovanni Borelli came out, a year after 
 :::
 
 ::: note {for=history}
-In 1926 the biologist J. B. S. Haldane wrote a short essay for a magazine, "On being the right size" [@haldane1926]. It tells of the giants in a book that he read as a child, of the fall of a mouse and a horse down a mine, and of the insect that water holds at its surface. Each story is the square-cube law at work.
+In 1926 the biologist J. B. S. Haldane wrote a short essay for a magazine, "On being the right size" [@haldane1926]. It tells of the giants in a book that he read as a child. It tells of a mouse and a horse that fall down a mine, and of the insect that water holds at its surface. Each story is the square-cube law at work.
 :::
 
 ## Uses today
 
-Engineers test models of dams, foundations and slopes of soil in large centrifuges, so that the stress from the weight in the model is the stress in the real structure. Makers of instruments use the scaling of frequency with length and thickness when they design a family of instruments, from the violin to the double bass, and the bars of a xylophone. Cooks and food engineers use the time to heat a body as the square of its size. Biologists compare the bones, the muscles and the jumps of animals of very different size with the laws of this chapter as the starting point [@biewener1989].
+Engineers test models of dams, foundations and slopes of soil in large centrifuges, so that the stress from the weight in the model is the stress in the real structure. Makers of instruments use the scaling of frequency with length and thickness when they design a family of instruments, from the violin to the double bass, and the bars of a xylophone. Cooks and food engineers use the time to heat a body as the square of its size. Biologists compare the bones, the muscles and the jumps of animals of widely different size with the laws of this chapter as the starting point [@biewener1989].
 
 ## Where it goes
 
-Chapter 8 measures how real animals depart from isometric scaling: the scaling exponent of the shape of the bones, and the use of energy against the mass, where the exponent is not the $\frac{2}{3}$ of @sec:scl-heat. Chapter 9 fits power laws to data with more care. M2 Oscillations and Waves derives the frequencies of a string and of a beam. T1 Thermal Physics treats the flow of heat by conduction, and Chapter 6 of B1 uses it in the kitchen. In Math 3.0, math3:N1 treats areas and volumes under a change of scale and power functions on log axes.
+Chapter 8 measures how real animals depart from isometric scaling. It finds the scaling exponents of the shape of the bones and of the use of energy, which is not the $\frac{2}{3}$ of @sec:scl-heat. Chapter 9 fits power laws to data with more care. M2 Oscillations and Waves derives the frequencies of a string and of a beam. T1 Thermal Physics treats the flow of heat by conduction, and Chapter 6 of B1 uses it in the kitchen. In Math 3.0, math3:N1 treats areas and volumes under a change of scale and power functions on log axes.
 
 ## Other books
 

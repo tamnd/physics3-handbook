@@ -12,7 +12,7 @@ Take a body and make every length of it larger by the same factor $\lambda$, wit
 Cubes of side 1, 2 and 3, each made of cubes of side 1. Under each cube: its area, its volume and the area over the volume.
 :::
 
-The same holds for every shape, not only for cubes. Cut the body into very small cubes. Under isometric scaling, each small cube becomes a cube $\lambda$ times larger, so each part of the surface grows by $\lambda^{2}$ and each part of the volume by $\lambda^{3}$. For a body of size $L$ in a fixed shape, its area $A$ and its volume $V$ obey the **square-cube law**:
+The same holds for every shape, not only for cubes. Cut the body into small cubes. Under isometric scaling, each small cube becomes a cube $\lambda$ times larger, so each part of the surface grows by $\lambda^{2}$ and each part of the volume by $\lambda^{3}$. For a body of size $L$ in a fixed shape, its area $A$ and its volume $V$ obey the **square-cube law**:
 $$ A \propto L^{2} , \qquad V \propto L^{3} , \qquad \frac{A}{V} \propto \frac{1}{L} . $$ {#eq:scl-square-cube}
 The size $L$ can be any length of the body, as its height or its width, because under isometric scaling all lengths change by the same factor. The law has two conditions. The shape stays the same, and the area and the volume are those of one body, not of a body that grows by new parts. For a body of one material, the mass $M$ and the weight $Mg$ grow as $V$, so $L \propto M^{1/3}$ and $A \propto M^{2/3}$.
 

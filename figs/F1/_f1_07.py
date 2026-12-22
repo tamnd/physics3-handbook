@@ -92,7 +92,7 @@ T_POT = FO_90 * POT_R**2 / KAPPA_POTATO / 60                     # min
 T_POT2 = FO_90 * (2 * POT_R) ** 2 / KAPPA_POTATO / 60
 
 # ------------------------------------------------------------------------------------------ jumping
-V_FLEA, H_FLEA_SEEN = 1.0, 0.035                                 # Bennet-Clark and Alder (1967)
+V_FLEA, H_FLEA_SEEN = 1.0, 0.035                                 # Bennet-Clark and Lucey (1967)
 V_LOCUST = 3.2                                                   # Bennet-Clark (1975)
 H_PERSON = 0.50                                                  # m, a good standing jump, an input
 H_FLEA, H_LOCUST = V_FLEA**2 / (2 * G_N), V_LOCUST**2 / (2 * G_N)

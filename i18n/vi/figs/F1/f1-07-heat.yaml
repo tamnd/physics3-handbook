@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-07-heat.py in Vietnamese.
+'$L$': '$L$'
+'$P$': '$P$'
+'0.1': '0,1'
+'made in the volume': 'sinh ra trong thể tích'
+'lost through the surface': 'mất qua bề mặt'
+'A graph on log axes of a power P, from 10 to the minus 3 up to 1000, against the size L, from 0.1 to 10 across, both in relative units. A steep straight line in the accent, marked made in the volume, and a less steep black line, marked lost through the surface, cross at a dot at L = 1. To the left of the crossing the black line is higher; to the right the accent line is higher.': 'Đồ thị trên các trục logarit của một công suất P, từ 10 mũ trừ 3 đến 1000 theo chiều dọc, theo kích thước L, từ 0,1 đến 10 theo chiều ngang, cả hai theo đơn vị tương đối. Một đường thẳng dốc màu nhấn, ghi sinh ra trong thể tích, và một đường đen ít dốc hơn, ghi mất qua bề mặt, cắt nhau tại một chấm ở L = 1. Bên trái chỗ cắt, đường đen cao hơn; bên phải, đường màu nhấn cao hơn.'

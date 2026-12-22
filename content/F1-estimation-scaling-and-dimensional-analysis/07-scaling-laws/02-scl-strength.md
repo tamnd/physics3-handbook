@@ -13,7 +13,7 @@ $$ \sigma \propto \frac{L^{3}}{L^{2}} = L . $$ {#eq:scl-stress-size}
 The law holds for isometric scaling in one material, under the same gravity, and for the same kind of load. A body twice as tall has twice the stress in its bones. The strength of bone does not change with size, so the margin to failure gets smaller as the body grows (@fig:scl-stress-size).
 
 ::: figure fig:scl-stress-size {fig=f1-07-stress-size width=1}
-The stress in the thigh bone of a person on one leg, scaled to other heights in the same shape, on log axes. The band shows the range of peak stresses that make the safety factor of a person in hard exercise 2 to 4, scaled in the same way.
+The stress in the thigh bone of a person who stands on one leg, scaled to other heights in the same shape, on log axes. The dashed line is the stress at which the bone breaks, by the estimate of Haldane. The dots mark the person and the giant of @ex:scl-giant.
 :::
 
 ::: example ex:scl-giant (The leg of a giant)
@@ -52,7 +52,7 @@ For wood, with a strength of about 40 MPa along the grain and $\rho = \qty{500}{
 
 The force of a muscle grows with its cross-section, as a rope does. For lifters of one shape, the force of the muscles and the mass that they can lift should grow as $L^{2}$, so as $M^{2/3}$, where $M$ is the mass of the body. A heavier lifter lifts more, but less for each kilogram of the body. This is Galileo's small dog that carries two or three dogs of its size, against the horse that cannot carry one [@galilei1914].
 
-The International Weightlifting Federation (IWF) holds its contests in classes of body mass. The data set `iwf-records` has the world records of the total, the sum of the two lifts, in the classes of 2018 to 2025 [@iwf2025]. @fig:scl-records shows the records against the upper limit of each class.
+The International Weightlifting Federation (IWF) holds its contests in classes of body mass. The data set `iwf-records` has the world records of the total in the classes of 2018 to 2025 [@iwf2025]. The total is the sum of the two lifts. @fig:scl-records shows the records against the upper limit of each class.
 
 ::: figure fig:scl-records {fig=f1-07-records width=1 interactive=scl-records}
 The world records of the total in weightlifting against the upper limit of the class, on log axes, for men and for women, 2018 to 2025. Each horizontal bar spans the range of body mass of the class. The lines are the fits by least squares; the dashed line has the slope 2/3.
