@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.45pt" height="172.22pt" viewBox="0 0 370.45 172.22">
 <!-- figure a1-07-model from figs/A1/a1-07-model.py, function model; fig:str-model -->
-<metadata id="m3-figure">{"name": "a1-07-model", "source": "figs/A1/a1-07-model.py", "function": "model", "labels": ["fig:str-model"], "sha256": "33e88a08edff4060e99819726e8ece206c366b5c962ed28956d109f7c2d06f56", "alt": "A plot against the radius from the centre to the surface of the Sun, with four curves that each run from 0 to 1. The temperature falls from its central value of 15.6 million kelvin smoothly to near 0 at the surface. The density falls much faster, to a tenth of its central value by 0.3 of the radius. The mass inside the radius rises from 0 and reaches a half near 0.26 of the radius. The luminosity rises faster still and is complete by about 0.26 of the radius. A shaded band from 0.71 of the radius to the surface marks the convection zone."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-model", "source": "figs/A1/a1-07-model.py", "function": "model", "labels": ["fig:str-model"], "sha256": "28b95eab3999f448e1fd6ebef152483c7967919f4fcee969871c15b1c5e9d920", "alt": "A plot against the radius from the centre to the surface of the Sun, with four curves that each run from 0 to 1. The temperature falls from its central value of 15.6 million kelvin smoothly to near 0 at the surface. The density falls much faster, to a tenth of its central value by 0.3 of the radius. The mass inside the radius rises from 0 and reaches a half near 0.26 of the radius. The luminosity rises faster still and is complete by about 0.26 of the radius. A shaded band from 0.71 of the radius to the surface marks the convection zone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -204,14 +204,14 @@
 <use xlink:href="#glyph-4-0" x="87.56" y="56.862"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="40.426" y="105.292"/>
+<use xlink:href="#glyph-2-4" x="122.654" y="144.109"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="45.3" y="105.292"/>
-<use xlink:href="#glyph-2-4" x="49.986" y="105.292"/>
+<use xlink:href="#glyph-2-1" x="127.527" y="144.109"/>
+<use xlink:href="#glyph-2-4" x="132.213" y="144.109"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-0" x="54.467" y="107.167"/>
+<use xlink:href="#glyph-4-0" x="136.694" y="145.984"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-5" x="153.299" y="52.409"/>

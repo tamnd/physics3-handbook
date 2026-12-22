@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.69pt" height="181.95pt" viewBox="0 0 173.69 181.95">
 <!-- figure a1-07-shell from figs/A1/a1-07-shell.py, function shell; fig:str-shell -->
-<metadata id="m3-figure">{"name": "a1-07-shell", "source": "figs/A1/a1-07-shell.py", "function": "shell", "labels": ["fig:str-shell"], "sha256": "d44b324a82d1fb2e67e6c3a89ca1bbdc8449e5bd1cfb69b77906eff2d9ca3ede", "sidecar": "ae5d8010d3830904dfbca7915d15cdd619eb13fa3607c77ab90ba292550f57b9", "alt": "A quarter of a star with its centre at the lower left. A small block of gas sits at the radius r, with its top a little farther out than its bottom. An arrow from below pushes the block outward, labelled P of r times A. A shorter arrow from above pushes it inward, labelled P of r plus d r times A. A third arrow from its centre points to the centre of the star, labelled with its weight. The sphere inside r is shaded and holds the mass m of r."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-shell", "source": "figs/A1/a1-07-shell.py", "function": "shell", "labels": ["fig:str-shell"], "sha256": "5d0207a7d89134bd4ed7068db00849a514cb990eab97fc67f61920d53206a5d9", "sidecar": "ae5d8010d3830904dfbca7915d15cdd619eb13fa3607c77ab90ba292550f57b9", "alt": "A quarter of a star with its centre at the lower left. A small block of gas sits at the radius r, with its top a little farther out than its bottom. An arrow from below pushes the block outward, labelled P of r times A. A shorter arrow from above pushes it inward, labelled P of r plus d r times A. A third arrow from its centre points to the centre of the star, labelled with its weight. The sphere inside r is shaded and holds the mass m of r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,6 +123,7 @@
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-5" x="86.873" y="127.149"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 154.27 76.23 L 112.66 76.23 C 112.11 76.23 111.67 76.67 111.67 77.22 L 111.67 86.41 C 111.67 86.96 112.11 87.41 112.66 87.41 L 154.27 87.41 C 154.82 87.41 155.27 86.96 155.27 86.41 L 155.27 77.22 C 155.27 76.67 154.82 76.23 154.27 76.23 Z M 154.27 76.23 "/>
 <g fill="#a1381b">
 <use xlink:href="#glyph-0-4" x="113.158" y="84.251"/>
 </g>
