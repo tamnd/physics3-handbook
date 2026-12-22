@@ -19,6 +19,9 @@ symbols:
         meaning: the perihelion distance
       - scope: B1/03-bounces-and-collisions
         meaning: the distance of the hit from the hand
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the speed of the flow'
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -85,6 +88,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the number of stars of a sample, or of photons in an image
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the number of teeth of Fizeau''s wheel'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -209,6 +215,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: an expanded uncertainty
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the speed of the stream far away'
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -218,6 +227,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the width of a room or of a beach
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the weight of a stack of cases'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -236,6 +248,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the volume of a grain of sand
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the volume of a gas
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -269,6 +284,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the angle of sight above the horizontal'
       - scope: E1/07-magnetic-field
         meaning: the angle between the velocity, or the wire, and the magnetic field
       - scope: E1/13-em-waves
@@ -288,6 +306,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the angle of a star from the axis of the telescope
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the Celsius temperature
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle between the velocity of a star and the line of sight
@@ -353,6 +374,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the age of the universe
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the thermodynamic temperature
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -375,6 +399,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the distance along the ground to the point under the top'
       - scope: E1/07-magnetic-field
         meaning: the pitch of a helix
       - scope: M2/07-travelling-waves
@@ -403,6 +430,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the distance of the object from the hole'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -418,6 +448,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the intensity of a sound
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the current of a phototube, or the intensity of the light
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the intensity in the image of a star
@@ -476,6 +509,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings of a piano in a year
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the delay that a wave would give
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -488,6 +524,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the height of a top above the phone'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the depth of the water in a tank
@@ -541,6 +580,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2
         meaning: a mass
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: 'mass of a body; its weight is $mg$'
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a grain of sand; the magnitude of a star
@@ -555,6 +597,9 @@ symbols:
         meaning: the magnitude of a star
       - scope: B1/03-bounces-and-collisions
         meaning: the mass of the small ball
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the volume that a source puts out per unit time and per unit depth'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -568,6 +613,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the number of periods timed in one run'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the number of readings
@@ -583,18 +631,27 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power of ten
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the refractive index'
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the exponent of a power law in a fit'
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the number of quantities'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the number of rowers, or of paper cases in a stack'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the number of photons per unit volume'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the MET value of an activity
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the number of atoms per unit volume
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -636,6 +693,9 @@ symbols:
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: the coupling of two oscillators
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the half-width of a strip'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -648,6 +708,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the rest energy mc^2 of a body
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the amplitude of the electric field of the wave
   - latex: 'B_0'
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
@@ -674,12 +737,18 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the wavelength of a wave on water'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the scale factor, the length of the body over the length of the model'
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: an eigenvalue
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the wavelength
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the wavelength of light in vacuum'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -719,6 +788,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the wind speed at 10 m in kilometres per hour, as a pure number
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the distance of a moon from Jupiter on the sky, in diameters of Jupiter
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -778,6 +850,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a correction
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'a path in the complex plane'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -873,6 +948,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the length of the leg
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the distance to the far mirror; the distance to a screen'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -948,6 +1026,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the time from a radar pulse to its echo
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: a time constant
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -994,6 +1075,9 @@ symbols:
     local:
       - scope: M2
         meaning: the angular frequency of a damped oscillator
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: '$\sqrt{\omega_0^2 - \gamma^2}$, the real part of a pole'
   - latex: 's'
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
@@ -1066,6 +1150,9 @@ symbols:
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the position of a line on a photo, in pixels
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: a thermometric property
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -1095,6 +1182,10 @@ symbols:
     macro: 'V_0'
     meaning: the amplitude of a voltage
     volume: E1
+    local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the stopping potential
   - latex: 'I_0'
     macro: 'I_0'
     meaning: the amplitude of a current
@@ -1139,6 +1230,12 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the pressure of the air
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the order of a pole'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the pressure
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1328,6 +1425,19 @@ symbols:
     macro: 'h_2'
     meaning: 'the height of the lower mark above the hole'
     volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 6
+  - latex: 'L_\text{m}'
+    macro: 'L_\text{m}'
+    meaning: 'the length of a model'
+    volume: F1
+  - latex: 'v_\text{m}'
+    macro: 'v_\text{m}'
+    meaning: 'the speed of a model'
+    volume: F1
+  - latex: 'F_\text{m}'
+    macro: 'F_\text{m}'
+    meaning: 'the force on a model'
+    volume: F1
   - latex: 'R_\oplus'
     macro: 'R_\oplus'
     meaning: the equatorial radius of the Earth
@@ -1344,6 +1454,159 @@ symbols:
     local:
       - scope: F2
         meaning: the degrees of freedom of an uncertainty
+      - scope: F1
+        meaning: the kinematic viscosity of a fluid, its viscosity over its density
+  - latex: '\mathrm{Ma}'
+    macro: '\mathrm{Ma}'
+    meaning: 'the Mach number'
+    volume: F1
+  - latex: '\mathrm{Fr}'
+    macro: '\mathrm{Fr}'
+    meaning: 'the Froude number'
+    volume: F1
+    local:
+      - scope: B1
+        meaning: the Froude number $v^2/(gL)$
+  - latex: 'v_\mathrm{max}'
+    macro: 'v_\mathrm{max}'
+    meaning: the fastest walk of the pendulum model
+    volume: B1
+  - latex: 'P_\mathrm{conv}'
+    macro: 'P_\mathrm{conv}'
+    meaning: the heat flow out of the body by convection
+    volume: B1
+  - latex: 'P_\mathrm{rad}'
+    macro: 'P_\mathrm{rad}'
+    meaning: the heat flow out of the body by radiation
+    volume: B1
+  - latex: 'P_\mathrm{evap}'
+    macro: 'P_\mathrm{evap}'
+    meaning: the heat flow out of the body by evaporation
+    volume: B1
+  - latex: 'P_\mathrm{store}'
+    macro: 'P_\mathrm{store}'
+    meaning: the rate at which the body gains heat
+    volume: B1
+  - latex: 'h_\mathrm{c}'
+    macro: 'h_\mathrm{c}'
+    meaning: the convective heat transfer coefficient
+    volume: B1
+  - latex: 'h_\mathrm{r}'
+    macro: 'h_\mathrm{r}'
+    meaning: the radiative heat transfer coefficient
+    volume: B1
+  - latex: 'A_\mathrm{r}'
+    macro: 'A_\mathrm{r}'
+    meaning: the radiating area of the skin
+    volume: B1
+  - latex: 'T_\mathrm{s}'
+    macro: 'T_\mathrm{s}'
+    meaning: the temperature of the skin
+    volume: B1
+  - latex: 'T_\mathrm{a}'
+    macro: 'T_\mathrm{a}'
+    meaning: the temperature of the air
+    volume: B1
+  - latex: 'T_\mathrm{w}'
+    macro: 'T_\mathrm{w}'
+    meaning: the temperature of the walls
+    volume: B1
+  - latex: '\dot m_\mathrm{sw}'
+    macro: '\dot m_\mathrm{sw}'
+    meaning: the sweat rate, the mass of water that evaporates each second
+    volume: B1
+  - latex: 'L_\mathrm{v}'
+    macro: 'L_\mathrm{v}'
+    meaning: the latent heat of evaporation of water
+    volume: B1
+  - latex: 'R_\mathrm{cl}'
+    macro: 'R_\mathrm{cl}'
+    meaning: the thermal resistance of the clothes
+    volume: B1
+  - latex: 'T_\mathrm{wc}'
+    macro: 'T_\mathrm{wc}'
+    meaning: the wind chill
+    volume: B1
+  - latex: 'v_{10}'
+    macro: 'v_{10}'
+    meaning: the wind speed at a height of 10 m
+    volume: B1
+  - latex: '\Delta p'
+    macro: '\Delta p'
+    meaning: the pressure difference across a pump
+    volume: B1
+  - latex: 'f_\mathrm{H}'
+    macro: 'f_\mathrm{H}'
+    meaning: the heart rate
+    volume: B1
+  - latex: '\mathrm{RQ}'
+    macro: '\mathrm{RQ}'
+    meaning: the respiratory quotient
+    volume: B1
+  - latex: '\dot V_{\mathrm{O_2}}'
+    macro: '\dot V_{\mathrm{O_2}}'
+    meaning: the volume of oxygen used each second
+    volume: B1
+  - latex: '\dot V_{\mathrm{CO_2}}'
+    macro: '\dot V_{\mathrm{CO_2}}'
+    meaning: the volume of carbon dioxide given off each second
+    volume: B1
+  - latex: 'e_{\mathrm{O_2}}'
+    macro: 'e_{\mathrm{O_2}}'
+    meaning: the energy set free by each litre of oxygen
+    volume: B1
+  - latex: 'f_\mathrm{rest}'
+    macro: 'f_\mathrm{rest}'
+    meaning: the heart rate at rest
+    volume: B1
+  - latex: 'f_\mathrm{walk}'
+    macro: 'f_\mathrm{walk}'
+    meaning: the heart rate after brisk walking
+    volume: B1
+  - latex: 'f_\mathrm{step}'
+    macro: 'f_\mathrm{step}'
+    meaning: the heart rate after the stepping
+    volume: B1
+  - latex: 'P_\mathrm{rest}'
+    macro: 'P_\mathrm{rest}'
+    meaning: the metabolic power at rest, 1.0 MET
+    volume: B1
+  - latex: 'P_\mathrm{walk}'
+    macro: 'P_\mathrm{walk}'
+    meaning: the metabolic power of brisk walking, 4.8 MET
+    volume: B1
+  - latex: 'P_\mathrm{net}'
+    macro: 'P_\mathrm{net}'
+    meaning: the metabolic power above rest
+    volume: B1
+  - latex: '\eta_\mathrm{net}'
+    macro: '\eta_\mathrm{net}'
+    meaning: the net efficiency
+    volume: B1
+  - latex: 'v_\text{hull}'
+    macro: 'v_\text{hull}'
+    meaning: 'the hull speed of a ship'
+    volume: F1
+  - latex: 'C_\mathrm{T}'
+    macro: 'C_\mathrm{T}'
+    meaning: 'the total drag coefficient of a hull, with the wetted area'
+    volume: F1
+  - latex: 'C_\mathrm{F}'
+    macro: 'C_\mathrm{F}'
+    meaning: 'the friction part of the drag coefficient of a hull'
+    volume: F1
+  - latex: 'C_\mathrm{R}'
+    macro: 'C_\mathrm{R}'
+    meaning: 'the residual part of the drag coefficient of a hull'
+    volume: F1
+  - latex: '\mathrm{We}'
+    macro: '\mathrm{We}'
+    meaning: 'the Weber number'
+    volume: F1
+  - latex: 'v_\text{t}'
+    macro: 'v_\text{t}'
+    meaning: 'the terminal speed'
+    volume: F1
   - latex: 'm_X'
     macro: 'm_X'
     meaning: the apparent magnitude in the band $X$
@@ -1418,6 +1681,19 @@ symbols:
     macro: '\sigma_\varpi'
     meaning: the uncertainty of a parallax
     volume: A1
+  # A1 chapter 3, the symbols of the summary of part 3
+  - latex: 'a_\mathrm{J}'
+    macro: 'a_\mathrm{J}'
+    meaning: the semi-major axis of the orbit of Jupiter
+    volume: A1
+  - latex: 'T_\mathrm{J}'
+    macro: 'T_\mathrm{J}'
+    meaning: the period of Jupiter about the Sun
+    volume: A1
+  - latex: 'D_\mathrm{J}'
+    macro: 'D_\mathrm{J}'
+    meaning: the equatorial diameter of Jupiter
+    volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
@@ -1447,6 +1723,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the area of a ball across the flow'
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the first coefficient of the curve of a platinum sensor
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the frontal area of a body'
@@ -1484,9 +1763,18 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the dimensionless constant of the blast law'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the wetted area of a hull'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the irradiance of sunlight above the air at 1 au
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the strength of a line'
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the entropy of radiation
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -1531,6 +1819,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the angle of the leg from the vertical at touch-down
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the Celsius temperature where the line of a gas meets zero pressure
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -1598,6 +1889,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the mass attenuation coefficient of the air
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the extinction index'
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the constant of aberration, v over c
@@ -1630,6 +1924,9 @@ symbols:
         meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the depth of an electron below the top of the sea
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the shift of Venus on the face of the Sun
@@ -1715,6 +2012,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the radiation constant $4\sigma/c$
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the area of the surface per atom
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the acceleration of a body on a line'
@@ -1730,6 +2030,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the width of a slit
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the width of a hole or a slit'
       - scope: B1/03-bounces-and-collisions
         meaning: 'the rim speed $R\omega$, positive for topspin'
       # B1 chapter 4, The human body as an engine
@@ -1739,6 +2042,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the estimate of the output quantity $Y$'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the second Cartesian coordinate
@@ -1787,6 +2093,10 @@ symbols:
   - latex: 'Y'
     meaning: Young's modulus
     volume: M2
+    local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the output quantity of a measurement model'
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -1844,10 +2154,16 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the Planck constant'
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the height of an object'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the length of the thread, from the pivot to the top of the bag'
       - scope: B1/02-running-and-jumping
         meaning: the length of the arched body
       # A1 chapter 6, section 06 (part D)
@@ -1904,6 +2220,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: 'the baseline of a parallax: 1 au for a star, or the distance between the eyes'
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the blur of a pinhole image'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -2063,6 +2382,10 @@ symbols:
     meaning: the cut-off angular frequency of a chain
     concept: cut-off-frequency
     volume: M2
+    local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the peak angular velocity of a swing'
   - latex: 'q_n'
     macro: 'q_n'
     meaning: the normal coordinate of mode n
@@ -2237,11 +2560,17 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the Newtonian constant of gravitation'
       - scope: F3/05-gradient
         meaning: the slope of a trail
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the constant of gravitation'
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the answer to a kick of unit impulse'
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the magnitude in the band $G$ of Gaia
@@ -2266,6 +2595,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the mean density of the Earth'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the correlation coefficient of two readings
@@ -2327,6 +2659,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the time from opposition to quadrature
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'a light time or a round-trip time'
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
@@ -2389,6 +2724,24 @@ symbols:
     macro: '\mathbf{v}_\text{BG}'
     meaning: velocity of B relative to G; the letters name the body and the observer
     volume: S14
+  # S14 Motion and Newton's Laws, chapter 6
+  - latex: '\mathbf{F}'
+    macro: '\mathbf{F}'
+    meaning: a force, a vector; bold upright
+    volume: S14
+  - latex: '\mathbf{F}_\text{net}'
+    macro: '\mathbf{F}_\text{net}'
+    meaning: net force, the vector sum of all the forces on one body
+    volume: S14
+  - latex: 'F_\text{net}'
+    macro: 'F_\text{net}'
+    meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 7
+  - latex: '\propto'
+    macro: '\propto'
+    meaning: is proportional to
+    volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
     macro: 'J'
@@ -2397,11 +2750,17 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the impulse of the ground force over the push
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the impulse of a kick'
   - latex: 'R'
     macro: 'R'
     meaning: the radius of a body
     volume: F3
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the mean radius of the Earth'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'a rate of events'
@@ -2419,6 +2778,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 5
       - scope: S14/05-two-dimensions
         meaning: range of a horizontal launch, from the point below the launch point to the landing point
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the resistance of a sensor
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -2442,6 +2804,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the number $c_2/(\lambda T)$
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: 'the ratio $e\lvert V\rvert/K_\mathrm{max}$'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
@@ -2532,6 +2897,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the work function of a metal
       - scope: B1/02-running-and-jumping
         meaning: the fraction of the body mass in the jump muscles
       # F4 chapter 1, Analytic functions
@@ -2567,6 +2935,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the relative error of a parallax
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the rate of the wheel'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -2803,6 +3174,51 @@ symbols:
   - latex: 't_\mathrm{b}'
     meaning: 'the counting time of the background'
     volume: F2
+  # F2 Measurement and Uncertainty, chapter 5
+  - latex: 'X_i'
+    meaning: 'an input quantity of a measurement model'
+    volume: F2
+  - latex: 'x_i'
+    meaning: 'the estimate of the input quantity $X_i$'
+    volume: F2
+  - latex: '\delta_\mathrm{c}'
+    macro: '\delta_\mathrm{c}'
+    meaning: 'the class correction of a tape'
+    volume: F2
+  - latex: 'C_\mathrm{b}'
+    macro: 'C_\mathrm{b}'
+    meaning: 'the correction factor of a pendulum for the buoyancy of the air'
+    volume: F2
+  - latex: '\rho_\mathrm{a}'
+    macro: '\rho_\mathrm{a}'
+    meaning: 'the density of the air'
+    volume: F2
+  - latex: '\rho_\mathrm{p}'
+    macro: '\rho_\mathrm{p}'
+    meaning: 'the density of the bob of a pendulum, the phone'
+    volume: F2
+  - latex: 'u_\mathrm{c}(y)'
+    meaning: 'the combined standard uncertainty of $y$'
+    volume: F2
+  - latex: 'c_i'
+    meaning: 'the change of $y$ per unit change of $x_i$'
+    concept: sensitivity-coefficient
+    volume: F2
+  - latex: 'u_i(y)'
+    meaning: 'the contribution of the input $X_i$ to the uncertainty of $y$'
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 6
+  - latex: 'u_\mathrm{r}(x)'
+    meaning: 'the relative standard uncertainty of $x$'
+    concept: relative-standard-uncertainty
+    volume: F2
+  - latex: 'p_i'
+    meaning: 'the power of the input $X_i$ in a product of powers'
+    volume: F2
+  - latex: 'h_\mathrm{e}'
+    macro: 'h_\mathrm{e}'
+    meaning: 'the height of the phone at the eye above the ground'
+    volume: F2
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
     meaning: the step length
@@ -2946,126 +3362,6 @@ symbols:
     macro: 'P_\mathrm{mech}'
     meaning: the mechanical power on the outside
     volume: B1
-  - latex: '\mathrm{Fr}'
-    macro: '\mathrm{Fr}'
-    meaning: 'the Froude number $v^2/(gL)$'
-    volume: B1
-  - latex: 'v_\mathrm{max}'
-    macro: 'v_\mathrm{max}'
-    meaning: the fastest walk of the pendulum model
-    volume: B1
-  - latex: 'P_\mathrm{conv}'
-    macro: 'P_\mathrm{conv}'
-    meaning: the heat flow out of the body by convection
-    volume: B1
-  - latex: 'P_\mathrm{rad}'
-    macro: 'P_\mathrm{rad}'
-    meaning: the heat flow out of the body by radiation
-    volume: B1
-  - latex: 'P_\mathrm{evap}'
-    macro: 'P_\mathrm{evap}'
-    meaning: the heat flow out of the body by evaporation
-    volume: B1
-  - latex: 'P_\mathrm{store}'
-    macro: 'P_\mathrm{store}'
-    meaning: the rate at which the body gains heat
-    volume: B1
-  - latex: 'h_\mathrm{c}'
-    macro: 'h_\mathrm{c}'
-    meaning: the convective heat transfer coefficient
-    volume: B1
-  - latex: 'h_\mathrm{r}'
-    macro: 'h_\mathrm{r}'
-    meaning: the radiative heat transfer coefficient
-    volume: B1
-  - latex: 'A_\mathrm{r}'
-    macro: 'A_\mathrm{r}'
-    meaning: the radiating area of the skin
-    volume: B1
-  - latex: 'T_\mathrm{s}'
-    macro: 'T_\mathrm{s}'
-    meaning: the temperature of the skin
-    volume: B1
-  - latex: 'T_\mathrm{a}'
-    macro: 'T_\mathrm{a}'
-    meaning: the temperature of the air
-    volume: B1
-  - latex: 'T_\mathrm{w}'
-    macro: 'T_\mathrm{w}'
-    meaning: the temperature of the walls
-    volume: B1
-  - latex: '\dot m_\mathrm{sw}'
-    macro: '\dot m_\mathrm{sw}'
-    meaning: the sweat rate, the mass of water that evaporates each second
-    volume: B1
-  - latex: 'L_\mathrm{v}'
-    macro: 'L_\mathrm{v}'
-    meaning: the latent heat of evaporation of water
-    volume: B1
-  - latex: 'R_\mathrm{cl}'
-    macro: 'R_\mathrm{cl}'
-    meaning: the thermal resistance of the clothes
-    volume: B1
-  - latex: 'T_\mathrm{wc}'
-    macro: 'T_\mathrm{wc}'
-    meaning: the wind chill
-    volume: B1
-  - latex: 'v_{10}'
-    macro: 'v_{10}'
-    meaning: the wind speed at a height of 10 m
-    volume: B1
-  - latex: '\Delta p'
-    macro: '\Delta p'
-    meaning: the pressure difference across a pump
-    volume: B1
-  - latex: 'f_\mathrm{H}'
-    macro: 'f_\mathrm{H}'
-    meaning: the heart rate
-    volume: B1
-  - latex: '\mathrm{RQ}'
-    macro: '\mathrm{RQ}'
-    meaning: the respiratory quotient
-    volume: B1
-  - latex: '\dot V_{\mathrm{O_2}}'
-    macro: '\dot V_{\mathrm{O_2}}'
-    meaning: the volume of oxygen used each second
-    volume: B1
-  - latex: '\dot V_{\mathrm{CO_2}}'
-    macro: '\dot V_{\mathrm{CO_2}}'
-    meaning: the volume of carbon dioxide given off each second
-    volume: B1
-  - latex: 'e_{\mathrm{O_2}}'
-    macro: 'e_{\mathrm{O_2}}'
-    meaning: the energy set free by each litre of oxygen
-    volume: B1
-  - latex: 'f_\mathrm{rest}'
-    macro: 'f_\mathrm{rest}'
-    meaning: the heart rate at rest
-    volume: B1
-  - latex: 'f_\mathrm{walk}'
-    macro: 'f_\mathrm{walk}'
-    meaning: the heart rate after brisk walking
-    volume: B1
-  - latex: 'f_\mathrm{step}'
-    macro: 'f_\mathrm{step}'
-    meaning: the heart rate after the stepping
-    volume: B1
-  - latex: 'P_\mathrm{rest}'
-    macro: 'P_\mathrm{rest}'
-    meaning: the metabolic power at rest, 1.0 MET
-    volume: B1
-  - latex: 'P_\mathrm{walk}'
-    macro: 'P_\mathrm{walk}'
-    meaning: the metabolic power of brisk walking, 4.8 MET
-    volume: B1
-  - latex: 'P_\mathrm{net}'
-    macro: 'P_\mathrm{net}'
-    meaning: the metabolic power above rest
-    volume: B1
-  - latex: '\eta_\mathrm{net}'
-    macro: '\eta_\mathrm{net}'
-    meaning: the net efficiency
-    volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
     macro: 'v_\mathrm{rms}'
@@ -3112,6 +3408,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the baseline of an interferometer
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the second coefficient of the curve of a platinum sensor
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -3239,6 +3538,28 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the stroke volume of the heart
+  # Q1 Modern Physics, chapter 4
+  - latex: 'I_\mathrm{s}'
+    macro: 'I_\mathrm{s}'
+    meaning: the saturation current of a phototube
+    volume: Q1
+  - latex: '\nu_0'
+    macro: '\nu_0'
+    meaning: the threshold frequency of a metal
+    concept: threshold-frequency
+    volume: Q1
+  - latex: '\lambda_0'
+    macro: '\lambda_0'
+    meaning: 'the threshold wavelength of a metal, $hc/\phi$'
+    volume: Q1
+  - latex: '\bar{K}'
+    macro: '\bar{K}'
+    meaning: the mean kinetic energy of a free electron shaken by a wave
+    volume: Q1
+  - latex: '\mathcal{V}'
+    macro: '\mathcal{V}'
+    meaning: the volume that radiation fills
+    volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
     meaning: the number of hairs on each square centimetre
@@ -3423,6 +3744,41 @@ symbols:
     macro: 'a_n'
     meaning: 'the Fourier coefficient of $\cos n\omega t$'
     volume: F3
+    local:
+      - scope: F4
+        meaning: the coefficient of $(z - z_0)^n$ in a Laurent series
+  - latex: '\operatorname{Res}_{z_0} f'
+    macro: '\operatorname{Res}_{z_0} f'
+    meaning: 'the residue of $f$ at $z_0$'
+    volume: F4
+  - latex: 'C_R'
+    macro: 'C_R'
+    meaning: 'the closing half circle'
+    volume: F4
+  - latex: '\chi'
+    macro: '\chi'
+    meaning: 'the response function, $\chi'' - i\chi''''$'
+    volume: F4
+  - latex: '\chi'''
+    macro: '\chi'''
+    meaning: 'the in-phase part of $\chi$'
+    volume: F4
+  - latex: '\chi'''''
+    macro: '\chi'''''
+    meaning: 'the absorbing part of $\chi$'
+    volume: F4
+  - latex: '\mathrm{P}\!\int'
+    macro: '\mathrm{P}\!\int'
+    meaning: 'the principal value of an integral'
+    volume: F4
+  - latex: '\omega_\mathrm{p}'
+    macro: '\omega_\mathrm{p}'
+    meaning: 'the plasma frequency, set by the number of charges'
+    volume: F4
+  - latex: 'N_\mathrm{e}'
+    macro: 'N_\mathrm{e}'
+    meaning: 'the number of electrons in a unit volume'
+    volume: F4
   - latex: 'b_n'
     macro: 'b_n'
     meaning: 'the Fourier coefficient of $\sin n\omega t$'
@@ -3539,6 +3895,37 @@ symbols:
     macro: 'a_\mathrm{T}'
     meaning: the half-width of a triangular distribution
     volume: F2
+  # T1 Thermal Physics, chapter 1
+  - latex: 'X_0'
+    macro: 'X_0'
+    meaning: the value of a thermometric property in melting ice
+    volume: T1
+  - latex: 'X_{100}'
+    macro: 'X_{100}'
+    meaning: the value of a thermometric property in boiling water
+    volume: T1
+  - latex: '\theta_X'
+    macro: '\theta_X'
+    meaning: the reading on the two-point scale of the property $X$
+    concept: temperature-scale
+    volume: T1
+  - latex: 'T^*'
+    macro: 'T^*'
+    meaning: the reading of a gas thermometer
+    concept: constant-volume-gas-thermometer
+    volume: T1
+  - latex: 'p_\mathrm{tp}'
+    macro: 'p_\mathrm{tp}'
+    meaning: the pressure of a gas thermometer at the triple point of water
+    volume: T1
+  - latex: 'T_\mathrm{tp}'
+    macro: 'T_\mathrm{tp}'
+    meaning: the temperature of the triple point of water
+    volume: T1
+  - latex: 'k_\mathrm{B}'
+    macro: 'k_\mathrm{B}'
+    meaning: the Boltzmann constant
+    volume: T1
   # A1 chapter 6, section 06 (part D)
   - latex: '\Delta n'
     macro: '\Delta n'
@@ -3598,4 +3985,38 @@ symbols:
   - latex: 'f''(z)'
     macro: 'f''(z)'
     meaning: the complex derivative
+    volume: F4
+  - latex: 'C'''
+    macro: 'C'''
+    meaning: the capacitance per unit length
+    volume: F4
+  # E3 Optics, chapter 1
+  - latex: '\alpha_\odot'
+    macro: '\alpha_\odot'
+    meaning: 'the angle of the Sun''s disc, seen from the Earth'
+    volume: E3
+  - latex: 'h'''
+    macro: 'h'''
+    meaning: 'the height of the image'
+    volume: E3
+  - latex: 'd'''
+    macro: 'd'''
+    meaning: 'the distance of the screen from the hole'
+    volume: E3
+  - latex: 'f_1'
+    macro: 'f_1'
+    meaning: 'the rate of the wheel at the first dark'
+    volume: E3
+  # F4 Mathematical Methods for Physics II, chapter 2
+  - latex: '\oint'
+    macro: '\oint'
+    meaning: 'an integral once round a closed path, counterclockwise'
+    volume: F4
+  - latex: 'z_0'
+    macro: 'z_0'
+    meaning: 'a point inside a closed path'
+    volume: F4
+  - latex: 'f^{(n)}'
+    macro: 'f^{(n)}'
+    meaning: 'the derivative of order $n$'
     volume: F4

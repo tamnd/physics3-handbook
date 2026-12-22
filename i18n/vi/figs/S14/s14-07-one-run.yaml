@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-07-one-run.py in Vietnamese.
+'$\text{mean } 0.295\,\mathrm{N}$': '$\text{trung bình } 0{,}295\,\mathrm{N}$'
+'$\text{slope } 0.60\,\mathrm{m/s^2}$': '$\text{độ dốc } 0{,}60\,\mathrm{m/s^2}$'
+'Two graphs against the time t in seconds, from 0 to 2. (a) The force F in newtons, from 0 to 0.4: eighteen dots wobble a little about a dashed level line marked mean 0.295 N. (b) The velocity v in metres per second, from 0 to 1.2: eighteen dots lie close to a straight line from the origin, marked slope 0.60 m/s squared.': 'Hai đồ thị theo thời gian t tính bằng giây, từ 0 đến 2. (a) Lực F tính bằng niutơn, từ 0 đến 0,4: mười tám dấu chấm dao động nhẹ quanh một đường nằm ngang nét đứt ghi trung bình 0,295 N. (b) Vận tốc v tính bằng mét trên giây, từ 0 đến 1,2: mười tám dấu chấm nằm sát một đường thẳng đi từ gốc tọa độ, ghi độ dốc 0,60 m/s bình phương.'

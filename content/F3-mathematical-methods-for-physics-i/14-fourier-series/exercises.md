@@ -91,3 +91,17 @@ Take 12 samples a year at the middles of the months, $t_k = (k - 1/2)/12$ in yea
 ::: exercise exr:fsr-co2-quadratic {level=3 kind=data}
 Use the 120 monthly means of `mauna-loa-co2` from 2015 to 2024. (a) Fit the parabola $a + bx + cx^2$, with $x = t - 2020$ in years, by least squares. (b) Remove the parabola, and find $A_1$ and $A_2$ with @eq:fsr-sampled-coefficients. Compare them with @ex:fsr-co2-cycle. (c) Find the rms of the residuals after the two harmonics, and the mean residual of each year. (d) Chapter 10 found a clear curve in the yearly means from 1990 to 2020. Is the curve clear over these ten years? What do the residuals show instead?
 :::
+
+## The lab
+
+::: exercise exr:fsr-lab-predict {level=1 kind=computation}
+Before you play the square wave of @lab:fsr-square-wave, the sines give the mean heights $H_1 = 9.16$, $H_3 = 89.7$, $H_5 = 106.0$ and $H_7 = 96.9$. (a) Predict the ratio $P_3/P_1$ of the lines of the square wave, and give it in decibels. (b) Which line of the spectrum is the highest? (c) Compare (a) with the measured $3.207(5)$.
+:::
+
+::: exercise exr:fsr-lab-sawtooth {level=2 kind=computation}
+Phone A of @lab:fsr-square-wave plays a sawtooth of \qty{200}{Hz} with the same peak and at the same volume. Its coefficients are $\lvert b_n\rvert = 2A/(n\pi)$ for every $n$. (a) Which lines appear in the spectrum? (b) A sine of peak $A$ gives the height $H_n$, so the harmonic $n$ gives $P_n = (\lvert b_n\rvert/A)\,H_n$. Predict $P_1$ and $P_3$ with the heights of @exr:fsr-lab-predict, and compare them with those of the square wave. (c) Show that $P_3/P_1$ is the same for the two waves. What on the screen tells the two waves apart?
+:::
+
+::: exercise exr:fsr-lab-bins {level=2 kind=context}
+Phone B of @lab:fsr-square-wave takes 4096 samples at 48000 samples per second, and its spectrum has points \qty{11.72}{Hz} apart. (a) How long is one record, and how many periods of \qty{200}{Hz} does it hold? (b) Where do 200, 600, 1000 and \qty{1400}{Hz} fall, counted in steps of \qty{11.72}{Hz}? (c) With a Hann window, as in @fig:fsr-lab-spectrum, a line that falls a part $\delta$ of a step from the nearest point reads too low by the factor $\operatorname{sinc}\delta/(1 - \delta^2)$, with $\operatorname{sinc}\delta = \sin(\pi\delta)/(\pi\delta)$. Find the factor at \qty{200}{Hz} and at \qty{1400}{Hz}, and its effect on $P_7/P_1$. (d) Why does @eq:fsr-lab-ratio take this error out? (e) Which tone near \qty{200}{Hz} puts every harmonic on a point?
+:::

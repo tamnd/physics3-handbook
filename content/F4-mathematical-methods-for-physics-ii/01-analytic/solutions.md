@@ -34,6 +34,24 @@ title: Solutions
 4. The flux is $\psi(\theta = 0) - \psi(\theta = \pi/2) = (\lambda/2\pi\varepsilon_0)(\pi/2) = \lambda/(4\varepsilon_0) = \qty{28.2352}{V}$, a quarter of $\lambda/\varepsilon_0$.
 :::
 
+::: answer chk:anf-flows
+1. $\Phi = -(\qty{0.010}{m^2/s}/2\pi)\ln(z - 1)$, with the speed $\qty{0.010}{m^2/s}/(2\pi \times \qty{0.10}{m}) = \qty{0.0159155}{m/s}$ toward the sink.
+2. $2U\sin 45^\circ = \sqrt{2}\,U = 1.41421U$.
+3. $\Gamma/(2\pi s) = \qty{0.20}{m^2/s}/(2\pi \times \qty{0.050}{m}) = \qty{0.63662}{m/s}$.
+:::
+
+::: answer chk:anf-conformal
+1. $w = z^3$, which triples angles. The flow is $\Phi = Az^3$.
+2. $2a + a/2 = 2.5a$, and $ia + a^2/(ia) = ia - ia = 0$.
+3. $2A \times \qty{0.050}{m} = \qty{0.010}{m/s}$, down along the wall.
+:::
+
+::: answer chk:anf-edges
+1. A corner of $180^\circ$ is a flat surface: $n = 1$, and the field does not depend on $s$.
+2. By the factor $\sqrt{10} = 3.16228$.
+3. $C' = 2\pi\varepsilon_0/\ln e = \qty{55.6325}{pF/m}$.
+:::
+
 ## Exercises
 
 ::: answer exr:anf-predict-check
@@ -127,7 +145,7 @@ The derivative is $e^{z_0} = e^2\,e^{0.5i}$: the stretch is $e^2$ and the turn $
 
 (b) $\Phi' = -2Kz/(z^2 - a^2)$, which is zero at $z = 0$. The two wires push a test charge at the midpoint equally hard in opposite directions.
 
-(c) At $z = ia$, $z^2 - a^2 = -2a^2$ and $\Phi' = -2K(ia)/(-2a^2) = iK/a$. By @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: the field points straight up, with the size $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Check: each wire is $\sqrt{2}\,a = \qty{0.070711}{m}$ from $ia$ and gives $K/(\sqrt{2}\,a) = \qty{508.413}{V/m}$, pointing away from it along $(\pm 1, 1)/\sqrt{2}$. The $x$ parts cancel and the $y$ parts add to $2 \times 508.413/\sqrt{2} = \qty{719.004}{V/m}$.
+(c) At $z = ia$, $z^2 - a^2 = -2a^2$ and $\Phi' = -2K(ia)/(-2a^2) = iK/a$. By @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: the field points straight up, with the size $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Check: each wire is $\sqrt{2}\,a = \qty{0.070711}{m}$ from $ia$ and gives $K/(\sqrt{2}\,a) = \qty{508.4129}{V/m}$, pointing away from it along $(\pm 1, 1)/\sqrt{2}$. The $x$ parts cancel and the $y$ parts add to $2 \times 508.4129/\sqrt{2} = \qty{719.004}{V/m}$.
 
 (d) @eq:anf-orthogonal says that the level curves cross at right angles where the gradients are not zero, and the gradients have the size $|\Phi'|$, which is zero at the origin. Near the origin, $\ln(z^2 - a^2) = \ln(-a^2) + \ln(1 - z^2/a^2) \approx \ln(-a^2) - z^2/a^2$, so $\Phi \approx \text{const} + Kz^2/a^2$: the potential looks like $z^2$, which doubles angles at its zero. Its level curves through the origin are the lines $y = \pm x$, and its field lines there are the axes, as in @fig:anf-harmonic-pair.
 :::
@@ -164,4 +182,99 @@ By the chain rule in two variables (math3:N2), with $x = r\cos\theta$ and $y = r
 (b) For $\ln z$, $u = \ln r$ and $v = \theta$ off the cut. Then $u_r = 1/r$ and $v_\theta/r = 1/r$; $v_r = 0$ and $-u_\theta/r = 0$. Both equations hold, with continuous partial derivatives off the cut and away from $0$, so $\ln z$ is analytic there, and $(\ln z)' = e^{-i\theta}(1/r) = 1/(re^{i\theta}) = 1/z$.
 
 (c) For $\sqrt{z}$, $u = \sqrt{r}\cos(\theta/2)$ and $v = \sqrt{r}\sin(\theta/2)$. Then $u_r = \cos(\theta/2)/(2\sqrt{r})$ and $v_\theta/r = \sqrt{r}\cos(\theta/2)/(2r)$, the same; $v_r = \sin(\theta/2)/(2\sqrt{r})$ and $-u_\theta/r = \sqrt{r}\sin(\theta/2)/(2r)$, the same. So $\sqrt{z}$ is analytic off its cut, and $(\sqrt{z})' = e^{-i\theta}\,e^{i\theta/2}/(2\sqrt{r}) = e^{-i\theta/2}/(2\sqrt{r}) = 1/(2\sqrt{z})$.
+:::
+
+::: answer exr:anf-half-body
+(a) $\Phi = Uz + (m/2\pi)\ln z$, with the stagnation point at $z = -m/(2\pi U) = \qty{-1.59155}{cm}$. (b) $\psi = m/2 = \qty{0.010}{m^2/s}$ on the upper half of the wall, and $-m/2$ on the lower half. (c) \qty{2.50}{cm} at $x = 0$, and the width $m/U = \qty{10.0}{cm}$ far downstream.
+:::
+
+::: solution exr:anf-half-body
+(a) $\Phi' = U + m/(2\pi z)$ is zero at $z = -m/(2\pi U) = -\qty{0.020}{m^2/s}/(2\pi \times \qty{0.20}{m/s}) = \qty{-0.0159155}{m}$, on the axis upstream of the source.
+
+(b) $\psi = Uy + m\theta/2\pi$. At the stagnation point $y = 0$ and $\theta = \pi$, so $\psi = m/2$. Below the axis the principal angle is close to $-\pi$, so the lower half of the same wall has $\psi = -m/2$: the jump $m$ across the cut is the volume that the source puts out.
+
+(c) At $x = 0$ on the upper wall, $\theta = \pi/2$ and $Uy + m/4 = m/2$, so $y = m/(4U) = \qty{0.0250}{m}$. Far downstream $\theta \to 0$ and $Uy = m/2$, so $y = m/(2U) = \qty{0.050}{m}$ and the width is $m/U = \qty{0.100}{m}$, twice the width at $x = 0$. Check: far downstream all the volume $m$ of the source moves inside the body at the speed $U$, and $U \times m/U = m$.
+:::
+
+::: answer exr:anf-lift
+(a) $\Phi' = ie^{-i\theta}\bigl(2U\sin\theta + \Gamma/(2\pi a)\bigr)$ on the wall. (b) $p = p_\infty + \tfrac{1}{2}\rho U^2 - \tfrac{1}{2}\rho\bigl(2U\sin\theta + \Gamma/(2\pi a)\bigr)^2$. (c) $F_x = 0$, $F_y = \rho U\Gamma$. (d) \qty{37.6991}{N/m}, upward.
+:::
+
+::: hint exr:anf-lift
+In (c) the terms of $p$ that do not depend on $\theta$ or that hold $\sin^2\theta$ give nothing; only the term in $\sin\theta$ survives, and $\int_0^{2\pi}\sin^2\theta\,\mathrm{d}\theta = \pi$.
+:::
+
+::: solution exr:anf-lift
+(a) $\Phi' = U(1 - a^2/z^2) + i\Gamma/(2\pi z)$. At $z = ae^{i\theta}$, $U(1 - e^{-2i\theta}) = 2iUe^{-i\theta}\sin\theta$ and $i\Gamma/(2\pi a e^{i\theta}) = ie^{-i\theta}\,\Gamma/(2\pi a)$. The sum is $ie^{-i\theta}\bigl(2U\sin\theta + \Gamma/(2\pi a)\bigr)$, of size $q = |2U\sin\theta + \Gamma/(2\pi a)|$.
+
+(b) By @eq:anf-pressure, $p = p_\infty + \tfrac{1}{2}\rho U^2 - \tfrac{1}{2}\rho q^2$, with $q^2 = 4U^2\sin^2\theta + 2U\Gamma\sin\theta/(\pi a) + \Gamma^2/(4\pi^2 a^2)$.
+
+(c) $F_x = -a\int_0^{2\pi} p\cos\theta\,\mathrm{d}\theta$. The terms of $p$ are a constant, a multiple of $\sin^2\theta$ and a multiple of $\sin\theta$; times $\cos\theta$ each integrates to zero over a full turn, so $F_x = 0$. For $F_y = -a\int_0^{2\pi} p\sin\theta\,\mathrm{d}\theta$, the constant and the $\sin^3\theta$ terms integrate to zero, and the remaining term gives
+$$ F_y = -a\int_0^{2\pi}\Bigl(-\frac{\rho U\Gamma}{\pi a}\sin\theta\Bigr)\sin\theta\,\mathrm{d}\theta = \frac{\rho U\Gamma}{\pi} \times \pi = \rho U\Gamma . $$
+
+(d) $\Gamma = 2\pi \times \qty{10}{m/s} \times \qty{0.050}{m} = \qty{3.14159}{m^2/s}$, and $F_y = \qty{1.20}{kg/m^3} \times \qty{10}{m/s} \times \qty{3.14159}{m^2/s} = \qty{37.6991}{N/m}$. The force is upward, toward the side where the liquid moves faster.
+:::
+
+::: answer exr:anf-outside-corner
+(a) $\psi = As^{2/3}\sin(2\theta/3)$, which is zero at $\theta = 0$ and $\theta = 270^\circ$. (b) \qty{1.07722}{m/s} and \qty{2.32079}{m/s}. (c) \qty{2568.04}{Pa}.
+:::
+
+::: solution exr:anf-outside-corner
+(a) $z^{2/3} = s^{2/3}e^{2i\theta/3}$, so $\psi = As^{2/3}\sin(2\theta/3)$. It is zero at $\theta = 0$ and at $\theta = 3\pi/2$, where $2\theta/3 = \pi$, so both walls are streamlines.
+
+(b) The speed is $|\Phi'| = \tfrac{2}{3}A s^{-1/3}$, in proportion to $s^{-1/3}$. Going ten times closer multiplies it by $10^{1/3} = 2.15443$: \qty{1.07722}{m/s} at \qty{1.0}{mm} and $0.50 \times 10^{2/3} = \qty{2.32079}{m/s}$ at \qty{0.10}{mm}.
+
+(c) By Bernoulli's law the pressure is lower by $\tfrac{1}{2}\rho(q_2^2 - q_1^2) = 500 \times (5.38609 - 0.25)\,\unit{Pa} = \qty{2568.04}{Pa}$. Past the corner the liquid slows down again, and the pressure rises along the wall. The layer next to the wall, slowed by the viscosity that the ideal flow leaves out, cannot climb this rise of pressure; it stops and leaves the wall, as behind the cylinder of @sec:anf-flows.
+:::
+
+::: answer exr:anf-joukowski-ellipse
+(a) The ellipse with the half-axes \qty{2.05}{cm} along $u$ and \qty{0.45}{cm} along $v$. (b) $2U/1.64 = 1.21951U$.
+:::
+
+::: solution exr:anf-joukowski-ellipse
+(a) On the circle $z = 1.25e^{i\theta}$ in \unit{cm}, $w = 1.25e^{i\theta} + 0.8e^{-i\theta} = 2.05\cos\theta + 0.45i\sin\theta$: an ellipse with the half-axes \qty{2.05}{cm} and \qty{0.45}{cm}.
+
+(b) The speed in the $w$ plane is $|\mathrm{d}\Phi/\mathrm{d}w| = |\Phi'(z)|/|w'(z)|$. The top of the ellipse, $w = 0.45i$, is the image of $z = 1.25i$. There $\Phi'(z) = U(1 - R^2/z^2) = 2U$ and $w'(z) = 1 - a^2/z^2 = 1 + 0.64 = 1.64$, so the speed is $2U/1.64 = 1.21951U$. Far away $w \approx z$, so the stream has the speed $U$ in both planes. Check: the thin ellipse speeds the stream up by $1 + 0.45/2.05 = 1.21951$, the result for an ellipse along the stream, and less than the factor $2$ of a cylinder.
+:::
+
+::: answer exr:anf-coax-field
+(a) $E(a) = V/\bigl(a\ln(b/a)\bigr)$. (b) $a = b/e$. (c) $eV/b = \qty{1.84917}{MV/m}$ at $a = \qty{0.540783}{mm}$, against \qty{1.87724}{MV/m} for $a = \qty{0.45}{mm}$, \qty{1.5}{\%} more.
+:::
+
+::: solution exr:anf-coax-field
+(a) Between the conductors $E = \lambda/(2\pi\varepsilon_0\varepsilon_\mathrm{r}s)$, and @eq:anf-coax gives $\lambda/(2\pi\varepsilon_0\varepsilon_\mathrm{r}) = V/\ln(b/a)$, so $E(s) = V/\bigl(s\ln(b/a)\bigr)$, and at the inner surface $E(a) = V/\bigl(a\ln(b/a)\bigr)$.
+
+(b) The field is least where $g(a) = a\ln(b/a)$ is largest. $g'(a) = \ln(b/a) - 1 = 0$ at $a = b/e$, where $g = b/e$ and $E = eV/b$. A thinner inner conductor has a larger curvature, and a thicker one leaves a smaller gap; $b/e$ balances the two.
+
+(c) $E_\mathrm{min} = e \times \qty{1000}{V}/\qty{1.47e-3}{m} = \qty{1.84917e6}{V/m}$ at $a = \qty{0.540783}{mm}$. With $a = \qty{0.45}{mm}$, $E(a) = \qty{1000}{V}/(\qty{0.45e-3}{m} \times 1.18377) = \qty{1.87724e6}{V/m}$, 1.0152 times the least field. The minimum is flat, so a cable can be built for other reasons near it.
+:::
+
+::: answer exr:anf-graphite-current
+(a) $R = R_\mathrm{s}\ln(b/a)/2\pi$. (b) $R = \qty{17190.5}{\ohm}$ and $R_\mathrm{s} = \qty{46908.6}{\ohm}$, about \qty{47}{k\ohm} to the two figures of the current. (c) \qty{0.600884}{mA}, about \qty{0.60}{mA}.
+:::
+
+::: solution exr:anf-graphite-current
+(a) The map $w = \ln z$ sends the ring $a < |z| < b$ onto the rectangle $\ln a < u < \ln b$, $-\pi < v \le \pi$, and the electrodes onto its two long sides, as in @fig:anf-coax. It keeps the voltages and the current through each line between the electrodes, so it keeps the resistance, as it keeps the capacitance in @sec:anf-edges. The rectangle has the length $\ln(b/a)$ along the current and the width $2\pi$, so $R = R_\mathrm{s}\ln(b/a)/2\pi$.
+
+(b) The voltage across the sheet is $V_a - V_b = \qty{7.22}{V}$, so $R = \qty{7.22}{V}/\qty{0.42e-3}{A} = \qty{17190.5}{\ohm}$ and $R_\mathrm{s} = 2\pi R/\ln 10 = \qty{46908.6}{\ohm}$.
+
+(c) With $a = \qty{1.0}{cm}$, $\ln(b/a) = \ln 5$, so the resistance is $R\ln 5/\ln 10 = \qty{17190.5}{\ohm} \times 0.698970 = \qty{12015.6}{\ohm}$, and the current at the same voltage is $I\ln 10/\ln 5 = \qty{0.42}{mA} \times 1.430677 = \qty{0.600884}{mA}$. The larger disc shortens the path, and the current grows by the factor 1.430677.
+:::
+
+::: answer exr:anf-strip-charge
+(a) $E = \lambda/\bigl(2\pi\varepsilon_0\sqrt{c^2 - x^2}\bigr)$, at right angles to the strip and away from it. (b) $\sigma = \lambda/\bigl(\pi\sqrt{c^2 - x^2}\bigr)$. (c) $\int_{-c}^{c}\sigma\,\mathrm{d}x = \lambda$. (d) \qty{31.8310}{nC/m^2} and \qty{225.644}{nC/m^2}.
+:::
+
+::: hint exr:anf-strip-charge
+Write $\sqrt{z^2 - c^2} = \sqrt{z - c}\,\sqrt{z + c}$ with principal roots, and use $\sigma = \varepsilon_0|\mathbf{E}|$ on each face.
+:::
+
+::: solution exr:anf-strip-charge
+(a) At $z = x + i0$ with $|x| < c$, $z - c$ is a negative number approached from above, so $\sqrt{z - c} = i\sqrt{c - x}$, and $\sqrt{z + c} = \sqrt{c + x}$. The product is $i\sqrt{c^2 - x^2}$. With $K = \lambda/(2\pi\varepsilon_0)$, $\Phi' = -K/\sqrt{z^2 - c^2} = iK/\sqrt{c^2 - x^2}$, and by @eq:anf-field $E_x - iE_y = -iK/\sqrt{c^2 - x^2}$: $E_x = 0$ and $E_y = K/\sqrt{c^2 - x^2}$, up and away from the strip. Below the strip the field has the same size and points down.
+
+(b) On each face $\sigma = \varepsilon_0 |\mathbf{E}| = \lambda/\bigl(2\pi\sqrt{c^2 - x^2}\bigr)$, so both faces together carry $\lambda/\bigl(\pi\sqrt{c^2 - x^2}\bigr)$ per unit area.
+
+(c) With $x = c\sin t$, $\int_{-c}^{c}\mathrm{d}x/\sqrt{c^2 - x^2} = \int_{-\pi/2}^{\pi/2}\mathrm{d}t = \pi$, so the charge adds up to $\lambda$.
+
+(d) At the middle, $\lambda/(\pi c) = \qty{1.0e-9}{C/m}/(\pi \times \qty{0.010}{m}) = \qty{3.18310e-8}{C/m^2}$. At \qty{0.10}{mm} from an edge, $c^2 - x^2 = 2cd - d^2 = \qty{1.99e-6}{m^2}$, and $\sigma = \qty{1.0e-9}{C/m}/(\pi \times \qty{1.41067e-3}{m}) = \qty{2.25644e-7}{C/m^2}$, 7.0888 times the value at the middle: the charge crowds at the edges.
 :::

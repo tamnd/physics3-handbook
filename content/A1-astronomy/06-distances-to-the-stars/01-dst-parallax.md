@@ -56,7 +56,7 @@ Between two photos six months apart the star moves by $2\varpi$. Over the whole 
 
 The shape of the path depends on where the star lies. Give the place of a star by its ecliptic longitude, along the ecliptic as for the Sun in Chapter 1 (@sec:sky-sun-year), and its ecliptic latitude $\beta$, its angle from the ecliptic. A star at the pole of the ecliptic, $\beta = \qty{90}{°}$, looks down on the orbit from above. It sees the orbit as a circle, and it traces a circle of radius $\varpi$. A star on the ecliptic sees the orbit edge on, and it moves back and forth on a line of half-length $\varpi$. In between, the path is an ellipse, @fig:dst-parallax-ellipse. Its semi-axis along the ecliptic is $\varpi$, and its semi-axis across the ecliptic is $\varpi \sin\beta$.
 
-::: figure fig:dst-parallax-ellipse {fig=a1-06-parallax-ellipse width=1}
+::: figure fig:dst-parallax-ellipse {fig=a1-06-parallax-ellipse width=1 interactive=dst-parallax}
 The path of a near star against the far stars over a year, in units of its parallax $\varpi$, for three ecliptic latitudes $\beta$. East is on the left and the north pole of the ecliptic up. The star lies at the ecliptic longitude that the Sun passes about 21 December, and the dots are its places on the 21st day of each month. At the pole of the ecliptic the path is a circle of radius $\varpi$. At $\beta = \qty{30}{°}$ it is an ellipse half as tall as it is wide, and on the ecliptic it is a line.
 :::
 

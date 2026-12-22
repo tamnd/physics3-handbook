@@ -39,9 +39,7 @@ def filament_power(c):
     g.curve(lambda u: MY + B * (u - MX), lx[0] + 0.03, lx[1] - 0.03, color="series1", width=style.VECTOR)
     for x, y in zip(X, Y):
         g.point(x, y, color="ink", r=1.9)
-    c.text(g(math.log10(2300), MY + B * (math.log10(2300) - MX)), "slope 4.78", pos="right", size="footnotesize",
-           color="series1")
-    c.text(g(math.log10(2330), MY + 4 * (math.log10(2330) - MX)), "slope 4", pos="below right", size="footnotesize",
-           color="series2")
+    c.text(g(math.log10(1820), math.log10(0.75)), "slope 4.78", pos="right", size="footnotesize", color="series1")
+    c.text(g(math.log10(2020), math.log10(0.40)), "slope 4", pos="right", size="footnotesize", color="series2")
     c.text(g(math.log10(1600), MY + 5 * (math.log10(1600) - MX)), "slope 5", pos="below right", size="footnotesize",
            color="series4")

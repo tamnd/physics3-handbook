@@ -1,0 +1,11 @@
+key: polyanskiy2024
+type: article
+authors: [Mikhail N. Polyanskiy]
+title: Refractiveindex.info database of optical constants
+journal: Scientific Data
+volume: 11
+year: 2024
+pages: "94"
+doi: 10.1038/s41597-023-02898-2
+open: true
+note: Describes the open database of refractive indices behind refractiveindex.info, its file format and its sources. The data set water-optical of F4 takes the Segelstein table of water from it.

@@ -1,7 +1,7 @@
 ---
 title: Hàm giải tích
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/index.md
-source_hash: "1884bd82"
+source_hash: "ee0ef232"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Nước chảy dọc theo một sàn và gặp một bức tường phải rẽ 
 
 F3 dùng các số phức $z = x + iy$ cho các dao động: một mũi tên quay mà bóng của nó là chuyển động. Ở đây một số phức là một điểm của mặt phẳng, và một hàm $w = f(z)$ chuyển mỗi điểm tới một điểm mới. Một hàm loại này, có đạo hàm như nhau theo mọi hướng, là một *hàm giải tích* (math3:N5). Yêu cầu này nghe có vẻ yếu, nhưng nó mạnh: phần thực và phần ảo của hàm đều phải thỏa mãn phương trình Laplace của F3, và các đường mức của chúng phải cắt nhau theo góc vuông. Đó là hai tính chất của một thế và các đường sức của nó trong một miền không có điện tích, hoặc của thế và các đường dòng của một dòng chảy êm. Một hàm giải tích cho cả hai họ cùng một lúc.
 
-Chương này trước hết vẽ các hàm như các ánh xạ của mặt phẳng và hỏi một đạo hàm phức phải là gì (@sec:anf-maps, @sec:anf-derivative). Sau đó chương biến đạo hàm thành các phương trình Cauchy-Riemann và tìm điện trường của các điện tích dây bằng một công thức, thế phức (@sec:anf-potentials). Nửa sau của chương dựng các dòng nước quanh một hình trụ, mang một trường đã giải sang một hình dạng mới bằng một ánh xạ bảo giác, tìm điện trường ở một mép và trong một cáp đồng trục, và đo bản đồ của một thế trên một tờ giấy phủ than chì.
+Chương này trước hết vẽ các hàm như các ánh xạ của mặt phẳng và hỏi một đạo hàm phức phải là gì (@sec:anf-maps, @sec:anf-derivative). Sau đó chương biến đạo hàm thành các phương trình Cauchy-Riemann và tìm điện trường của các điện tích dây bằng một công thức, thế phức (@sec:anf-potentials). Nửa sau của chương dựng các dòng nước quanh một hình trụ (@sec:anf-flows), mang một trường đã giải sang một hình dạng mới bằng một ánh xạ bảo giác (@sec:anf-conformal), tìm điện trường ở một mép và trong một cáp đồng trục (@sec:anf-edges), và đo bản đồ của một thế trên một tờ giấy phủ than chì (@lab:anf-graphite-potential).
 
 Math 3.0 cho các chứng minh. Hàm giải tích, các phương trình Cauchy-Riemann và ánh xạ bảo giác có trong math3:N5, phương trình Laplace trong mặt phẳng có trong math3:N9, và quy tắc dây chuyền cho hai biến có trong math3:N2. Ở đây mỗi kết quả đi kèm một hình hoặc một lập luận ngắn, và mỗi phương pháp kết thúc bằng một con số mà bạn có thể kiểm tra.
 

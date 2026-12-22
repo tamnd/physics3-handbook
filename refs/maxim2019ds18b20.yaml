@@ -1,0 +1,11 @@
+key: maxim2019ds18b20
+type: report
+authors: [Maxim Integrated]
+title: "DS18B20: programmable resolution 1-Wire digital thermometer, data sheet"
+publisher: Maxim Integrated Products
+year: 2019
+number: 19-7487, revision 6
+url: https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf
+accessed: 2026-12-22
+open: true
+note: The data sheet of a digital temperature sensor, often sold sealed in a steel tube as a waterproof probe. It gives the accuracy ±0.5 °C from -10 °C to +85 °C and the resolution of 0.0625 °C at 12 bits. Chapter 1 of T1 uses it for the uncertainty of the probe in the jar lab.

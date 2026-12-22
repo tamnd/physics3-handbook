@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-04-phototube.py in Vietnamese.
+'vacuum': 'chân không'
+'light': 'ánh sáng'
+'cathode': 'catốt'
+'anode': 'anốt'
+'electrons': 'electron'
+'A scheme of a glass vacuum tube with a metal plate on the left, the cathode, and a metal plate on the right, the anode. Wavy lines of light come down from the upper left through the glass and fall on the cathode. Three electrons leave the cathode and fly to the anode. Below the tube a wire joins the cathode through a current meter, labelled I, and a source of variable voltage, labelled V, to the anode.': 'Một sơ đồ của một ống chân không bằng thuỷ tinh có một tấm kim loại bên trái, catốt, và một tấm kim loại bên phải, anốt. Các đường lượn sóng của ánh sáng đi xuống từ phía trên bên trái qua thuỷ tinh và chiếu vào catốt. Ba electron rời catốt và bay tới anốt. Bên dưới ống, một dây dẫn nối catốt qua một đồng hồ đo dòng điện, có nhãn I, và một nguồn có hiệu điện thế thay đổi được, có nhãn V, tới anốt.'
