@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/summary.md
-source_hash: "73d24cfc"
+source_hash: "7b2aeef8"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,7 @@ reviewed_by: ""
 - Định lí Stokes nói rằng lưu số quanh một đường cong kín $C$ bằng thông lượng của rôta qua mọi mặt định hướng $S$ có $C$ làm biên. Trường phải có các đạo hàm bậc nhất liên tục trên $S$ và $C$. Pháp tuyến và chiều dọc theo $C$ tuân theo quy tắc bàn tay phải. Hai mặt có cùng một biên có cùng thông lượng của rôta, vì một rôta có divergence bằng không. Một mâm quay bán kính \qty{0.15}{m} quay 33⅓ vòng mỗi phút có lưu số \qty{0.4935}{m^2/s} tại vành.
 - Định luật Faraday, và định luật Ampère cho dòng điện không đổi, đều có một dạng tích phân, quanh một vòng, và một dạng vi phân, tại một điểm, và định lí Stokes biến dạng này thành dạng kia. Một từ trường tăng với tốc độ \qty{0.50}{T/s} bên trong một ống dây dài tạo ra \qty{0.010}{V/m} tại \qty{4.0}{cm} tính từ trục của nó. Một dây dẫn mang \qty{10}{A} có \qty{4.00e-5}{T} tại \qty{5.0}{cm}, dù dòng điện phân bố thế nào ở bên trong dây, nếu sự phân bố có tính đối xứng trụ. Trường $(-y, x)/(x^2 + y^2)$ có rôta bằng không ở xa trục nhưng có lưu số $2\pi$ quanh trục, vì mọi mặt có vòng làm biên đều bị trục cắt qua.
 - Từ trường có thông lượng bằng không ra khỏi mọi mặt kín, và $\nabla\cdot\mathbf{B} = 0$. Trên mặt cầu của Mô hình Từ trường Thế giới năm 2025, trường đi ra khỏi các ô với thông lượng \qty{7.8555e9}{Wb}, phần lớn các ô đó ở nửa nam. Cùng thông lượng đó đi vào qua các ô còn lại, và thông lượng tổng giảm tới không khi lưới mịn dần.
+- Trong @lab:ith-magnet-box, từ kế của một điện thoại đọc từ trường của một nam châm trong một hộp tại 150 điểm trên các mặt của hộp (số đọc mô phỏng). Từ thông tổng là \qty{-0.013(61)}{\mu Wb}, bằng không trong phạm vi độ bất định của nó, trong khi riêng mặt đáy có \qty{-1.273(36)}{\mu Wb}. Vị trí của cảm biến, không phải nhiễu của nó, giới hạn kết quả. Hộp kiểm tra dạng tích phân của định luật, không kiểm tra định luật tại một điểm.
 
 ## Kí hiệu
 

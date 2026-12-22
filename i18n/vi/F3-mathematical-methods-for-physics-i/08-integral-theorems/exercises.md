@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/exercises.md
-source_hash: "f8c1b268"
+source_hash: "391d3b61"
 translator: agent
 reviewed_by: ""
 ---
@@ -116,4 +116,20 @@ Viết một chương trình tìm thông lượng của một trường ra khỏ
 
 ::: figure fig:ith-exr-go-cube {fig=f3-08-exr-go-cube width=0.8}
 Sai số của hai tổng trên hình lập phương theo số phần $n$ dọc theo một cạnh, từ 2 đến 64, trên các trục logarit. Tổng của divergence của $(x^3, y^3, z^3)$ hụt so với 24 một lượng $24/n^2$, từ 6 đến $5{,}9 \times 10^{-3}$ (các chấm). Thông lượng của một điện tích điểm qua các mặt lệch khỏi $4\pi$ 0,564 tại $n = 2$ và $7{,}6 \times 10^{-4}$ tại $n = 64$ (các hình vuông màu nhấn). Cả hai đều theo độ dốc nét đứt của $1/n^2$.
+:::
+
+## Bài thực hành hộp nam châm
+
+::: exercise exr:ith-lab-earth {level=1 kind=estimation}
+Từ trường của Trái Đất trong @lab:ith-magnet-box có độ lớn \qty{50}{\mu T} và hướng xuống 60° dưới phương nằm ngang, và mỗi mặt của hộp có diện tích \qty{0.01}{m^2}. (a) Giữ hộp đứng yên và mang điện thoại quanh nó, với mặt lưng của điện thoại lần lượt áp lên từng mặt. Chứng tỏ rằng từ trường của Trái Đất cộng thêm một từ thông vào mỗi mặt nhưng không thêm gì vào từ thông tổng. (b) Trong bài thực hành, hộp xoay và điện thoại nằm phẳng ở trên. Từ trường của Trái Đất cộng thêm bao nhiêu từ thông vào mỗi mặt, và vào từ thông tổng, nếu bạn không trừ nền? So sánh với độ bất định \qty{0.061}{\mu Wb} của bài thực hành. (c) Một điện thoại đọc thừa \qty{5}{\mu T} dọc theo trục $z$ của nó, do một mẩu thép bên trong nó. Điều này làm gì với từ thông tổng theo cách của (a), và theo cách của bài thực hành? Bước nào của bài thực hành loại bỏ nó?
+:::
+
+::: exercise exr:ith-lab-touch {level=2 kind=derivation}
+Bạn dán nam châm của @lab:ith-magnet-box nằm phẳng ở phía trong của mặt đáy, với trục của nó dọc theo pháp tuyến hướng ra ngoài. Mô hình hóa nó như một lưỡng cực điểm có mômen $m = \qty{0.25}{A.m^2}$ ở độ sâu $d = \qty{6}{mm}$ dưới mặt ngoài của mặt đáy; ở gần như vậy, đây là một mô hình thô. Dùng $\mu_0 = \const{mu_0}$. Coi mặt đáy là một mặt phẳng, với pháp tuyến $\hat{\mathbf{z}}$ hướng ra khỏi hộp. Tại khoảng cách $s$ tính từ điểm nằm ngay trên nam châm, thành phần pháp tuyến của trường trên mặt phẳng là
+$$ B_z = \frac{\mu_0 m}{4\pi}\,\frac{2d^2 - s^2}{(s^2 + d^2)^{5/2}} . $$
+(a) Chứng tỏ rằng từ thông đi ra qua đĩa bán kính $s$ quanh điểm đó là $\Phi(s) = \mu_0 m s^2/\bigl(2(s^2 + d^2)^{3/2}\bigr)$. (b) Tìm bán kính tại đó $\Phi(s)$ lớn nhất, và giá trị lớn nhất đó. Tìm trường tại tâm của đĩa, và so sánh nó với thang đo của một điện thoại, vài nghìn micrôtesla. (c) Khi $s$ lớn, $\Phi(s)$ thay đổi thế nào? Vì sao từ thông tổng ra khỏi hộp vẫn bằng không, dù nam châm chạm vào một mặt? (d) Một lưới mịn cho từ thông \qty{9.57}{\mu Wb} qua ô \qty{2}{cm} nằm trên nam châm. Quy tắc điểm giữa cho gì với ô này, và điều đó nói gì về bài thực hành?
+:::
+
+::: exercise exr:ith-lab-grid {level=3 kind=computation}
+Lấy mô hình của @lab:ith-magnet-box không có nhiễu và không có sai số vị trí. Một lưỡng cực \qty{0.25}{A.m^2}, nghiêng 30° từ $+z$ về phía $+x$, nằm tại $(1{,}5;\ 0{,}5;\ -1{,}0)$ cm tính từ tâm hộp. Lấy hình vuông cạnh \qty{10}{cm} nằm ở \qty{4}{mm} bên ngoài mặt $-z$; một lưới mịn cho từ thông qua nó là \qty{-1.26275}{\mu Wb}. (a) Viết một chương trình tìm từ thông bằng quy tắc điểm giữa trên $n$ nhân $n$ ô, với $n = 5$, 10 và 20, và sai số của mỗi kết quả. Sai số giảm theo thừa số nào mỗi khi $n$ tăng gấp đôi? (b) Mỗi điểm lưới có một sai số vị trí \qty{2}{mm} theo mỗi hướng. Chứng tỏ rằng phần của độ bất định đến từ sai số đó giảm theo $1/n$, và tìm nó với $n = 10$ và 20 từ \qty{0.038}{\mu Wb} tại $n = 5$. (c) Bạn có thời gian cho 600 số đọc. So sánh một lưới 10 nhân 10 điểm trên mỗi mặt với lưới 5 nhân 5 điểm đọc bốn lần, mỗi lần đặt lại điện thoại. Dùng các phần của từ thông tổng trong bảng của bài thực hành. Lựa chọn nào làm độ bất định của từ thông tổng giảm một nửa?
 :::

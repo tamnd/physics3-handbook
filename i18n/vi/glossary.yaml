@@ -3584,3 +3584,27 @@ entries:
     home: F3
     source: university textbooks
     note: a support that gives a force in any direction and no torque
+  # F3, chapter 8
+  - en: point dipole
+    vi: lưỡng cực điểm
+    home: F3
+    source: university textbooks
+    note: a dipole whose size is small next to the distances at which its field is read
+  - en: weber
+    vi: vêbe
+    home: F3
+    source: TCVN
+    note: the SI unit of magnetic flux, Wb, a tesla times a square metre
+  - en: neodymium magnet
+    vi: nam châm neodymi
+    home: F3
+    source: university textbooks
+  - en: ferrite magnet
+    vi: nam châm ferit
+    home: F3
+    source: university textbooks
+  - en: add in quadrature
+    vi: cộng theo căn bậc hai của tổng bình phương
+    home: F3
+    source: university textbooks
+    note: to combine independent uncertainties as the square root of the sum of their squares

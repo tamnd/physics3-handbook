@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/solutions.md
-source_hash: "a2e9c35b"
+source_hash: "3abe6aec"
 translator: agent
 reviewed_by: ""
 ---
@@ -229,4 +229,34 @@ return sum
 ```
 
 (a) Trên các mặt $x = \pm 1$, thành phần pháp tuyến của $(x^3, y^3, z^3)$ bằng 1 tại mọi điểm, nên (i) cho $6 \times 4 = 24$ với mọi $n$. Tổng (ii) cho cùng kết quả đến sai số làm tròn, với trường này và với mọi trường khác, ở mọi $n$. Mỗi mặt bên trong của lưới thuộc về hai hình lập phương nhỏ, với các pháp tuyến ngược nhau và cùng một giá trị tại tâm của nó. Vậy thông lượng của nó triệt tiêu, và cái còn lại là các mặt ngoài, được lấy như trong (i). Đây là lập luận của @sec:ith-gauss-theorem, được làm chính xác cho các tổng. Divergence $3(x^2 + y^2 + z^2)$ tại các tâm cho 18, 23,625 và 23,977 với $n = 2$, 8 và 32. (b) Quy tắc điểm giữa hụt so với $\int_{-1}^1 x^2\,\mathrm{d}x = \tfrac23$ một lượng $h^2/6$ với $h = 2/n$, và tổng (iii) hụt so với 24 đúng một lượng $24/n^2$. Thông lượng của một hình lập phương nhỏ, chia cho thể tích của nó, khác divergence tại tâm của nó một số hạng bậc $h^2$, và các số hạng này không triệt tiêu nhau. (c) Các mặt cho 12,7645 với $n = 4$, 12,5785 với $n = 16$ và 12,5671 với $n = 64$, với các sai số 0,198, 0,0121 và $7{,}6 \times 10^{-4}$, giảm theo $1/n^2$. Tổng (iii) cho 0 với mọi $n$, vì divergence bằng không tại mỗi tâm. Định lí đòi hỏi một trường có các đạo hàm liên tục trong toàn miền, còn trường này vô hạn tại $\mathbf{p}$. Tổng (ii) vẫn bằng (i). Các hình lập phương nhỏ gần $\mathbf{p}$ cho những giá trị lớn mang cả hai dấu, và chúng mang phần $4\pi$. Với $n = 8$, hình lập phương chứa điện tích cho 47,75 và hình lập phương kề nó cho $-33{,}04$.
+:::
+
+::: answer exr:ith-lab-earth
+(a) Các mặt đối diện nhận các từ thông ngược dấu, nên tổng bằng không. (b) \qty{-0.433}{\mu Wb} trên mỗi mặt và \qty{-2.60}{\mu Wb} tất cả, hơn 40 lần độ bất định. (c) \qty{0.30}{\mu Wb} theo cả hai cách; nền của bước 3 loại bỏ nó.
+:::
+
+::: solution exr:ith-lab-earth
+(a) Từ trường của Trái Đất như nhau tại mọi điểm của hộp. Trên mặt $+x$ nó cộng thêm $B_x A$, và trên mặt $-x$, có pháp tuyến $-\hat{\mathbf{x}}$, nó cộng thêm $-B_x A$; điều tương tự đúng với $y$ và $z$. Sáu số hạng triệt tiêu nhau từng cặp. Đây là định lí divergence cho một trường đều, có divergence bằng không. Một mặt riêng lẻ có thể nhận tới $\qty{50}{\mu T} \times \qty{0.01}{m^2} = \qty{0.50}{\mu Wb}$, bằng cỡ từ thông của nam châm qua các mặt. (b) Điện thoại nằm phẳng, nên nó đọc thành phần thẳng đứng của trường, $-\qty{50}{\mu T} \times \sin 60° = \qty{-43.3}{\mu T}$, trên mọi mặt. Mỗi mặt nhận $\qty{-43.3}{\mu T} \times \qty{0.01}{m^2} = \qty{-0.433}{\mu Wb}$, và sáu mặt cho \qty{-2.60}{\mu Wb}, gấp 43 lần độ bất định của bài thực hành. Các số đọc mô phỏng cho \qty{-2.61}{\mu Wb}, tức cùng giá trị đó cộng với từ thông tổng của nam châm. Các từ thông không còn triệt tiêu nhau vì hộp xoay còn trường thì không: pháp tuyến của mỗi mặt lần lượt hướng lên. (c) Độ lệch nằm dọc theo trục $z$ của điện thoại, và theo cả hai cách, trục đó hướng dọc theo pháp tuyến hướng ra ngoài của mặt mà điện thoại nằm trên. Vậy mỗi mặt nhận $\qty{5}{\mu T} \times \qty{0.01}{m^2} = \qty{0.050}{\mu Wb}$ và từ thông tổng là \qty{0.30}{\mu Wb}, gấp năm lần độ bất định. Một sai số xoay theo pháp tuyến thì không triệt tiêu. Các số đọc khi nam châm ở xa, trong bước 3, chứa độ lệch cũng như từ trường của Trái Đất, và trừ chúng đi sẽ loại bỏ cả hai.
+:::
+
+::: answer exr:ith-lab-touch
+(a) Lấy tích phân của $B_z\,2\pi s\,\mathrm{d}s$. (b) Tại $s = \sqrt{2}\,d = \qty{8.5}{mm}$, $\Phi = \mu_0 m/(3\sqrt{3}\,d) = \qty{10.1}{\mu Wb}$; trường tại tâm là \qty{0.23}{T}, gấp 50 đến 100 lần thang đo. (c) $\Phi(s)$ giảm tới không; hộp chứa toàn bộ nam châm. (d) \qty{93}{\mu Wb}, lớn gấp mười lần.
+:::
+
+::: solution exr:ith-lab-touch
+(a) Vành khăn giữa $s$ và $s + \mathrm{d}s$ có diện tích $2\pi s\,\mathrm{d}s$, nên $\Phi(s) = \int_0^s B_z\,2\pi s'\,\mathrm{d}s'$. Đạo hàm của $s^2/(s^2 + d^2)^{3/2}$ là
+$$ \frac{2s}{(s^2 + d^2)^{3/2}} - \frac{3s^3}{(s^2 + d^2)^{5/2}} = \frac{s\,(2d^2 - s^2)}{(s^2 + d^2)^{5/2}} , $$
+và $\mu_0 m/2$ nhân với nó bằng $2\pi s\,B_z$. Tại $s = 0$ cả hai vế bằng không, nên $\Phi(s) = \mu_0 m s^2/\bigl(2(s^2 + d^2)^{3/2}\bigr)$. (b) $\Phi$ tăng khi $B_z > 0$, cho đến $s = \sqrt{2}\,d = \qty{8.5}{mm}$, tại đó $\Phi = \mu_0 m \cdot 2d^2/\bigl(2(3d^2)^{3/2}\bigr) = \mu_0 m/(3\sqrt{3}\,d)$. Với $m = \qty{0.25}{A.m^2}$ và $d = \qty{0.006}{m}$, $\Phi = \qty{1.01e-5}{Wb}$, khoảng \qty{10.1}{\mu Wb}, gấp tám lần từ thông lớn nhất qua một mặt trong bài thực hành. Trường tại tâm là $B_z = \mu_0 m/(2\pi d^3) = \qty{0.23}{T}$, gấp 50 đến 100 lần một thang đo vài nghìn micrôtesla, nên điện thoại bị bão hòa ở đó. (c) Khi $s \gg d$, $\Phi \approx \mu_0 m/(2s)$, giảm tới không: từ thông rời khỏi vùng bán kính \qty{8.5}{mm} quay vào trở lại qua phần còn lại của mặt phẳng, nơi $B_z < 0$. Trên hộp, nó quay vào trở lại qua phần còn lại của mặt đáy và qua các mặt khác. Mặt của hộp không cắt qua nam châm, nên nó chứa toàn bộ nam châm, và mỗi đường sức rời khỏi hộp đều quay vào trở lại hộp. Định luật không quan tâm nam châm ở gần đến đâu. (d) Quy tắc điểm giữa lấy trường tại tâm cho cả ô: $\qty{0.23}{T} \times \qty{4e-4}{m^2} = \qty{93}{\mu Wb}$, gấp mười lần giá trị đúng \qty{9.57}{\mu Wb}. Trường thay đổi trên \qty{8.5}{mm}, ít hơn một ô, nên lưới không theo kịp nó, và cảm biến cũng bị bão hòa. Một nam châm sát một mặt làm hỏng phép đo, không làm hỏng định luật. Đó là lí do bài thực hành giữ nó cách mỗi mặt hơn \qty{3}{cm}.
+:::
+
+::: hint exr:ith-lab-grid
+Viết trường của lưỡng cực như một hàm của một điểm, và cộng $B_z$ nhân với $(L/n)^2$ trên các tâm của các ô, với $L = \qty{0.10}{m}$. Với (b), sai số của $n^2$ điểm là độc lập, và mỗi sai số được nhân với một diện tích $(L/n)^2$.
+:::
+
+::: answer exr:ith-lab-grid
+(a) Các sai số là \qty{-0.0130}{\mu Wb}, \qty{-0.0034}{\mu Wb} và \qty{-0.0008}{\mu Wb}; chúng giảm theo thừa số khoảng 4. (b) \qty{0.019}{\mu Wb} và \qty{0.0095}{\mu Wb}. (c) Lưới mịn hơn cho khoảng \qty{0.029}{\mu Wb}, một nửa; bốn số đọc ở mỗi điểm cho \qty{0.036}{\mu Wb}, vì phần lưới giữ nguyên.
+:::
+
+::: solution exr:ith-lab-grid
+(a) Các tổng là \qty{-1.27570}{\mu Wb}, \qty{-1.26611}{\mu Wb} và \qty{-1.26359}{\mu Wb} với $n = 5$, 10 và 20, nên các sai số là \qty{-0.01295}{\mu Wb}, \qty{-0.00337}{\mu Wb} và \qty{-0.00085}{\mu Wb}. Mỗi khi $n$ tăng gấp đôi, sai số giảm 3,8 lần rồi 4,0 lần, như với quy tắc điểm giữa, có sai số tỉ lệ với bình phương của bước. Tại $n = 5$ nó khoảng một phần ba phần vị trí, \qty{0.038}{\mu Wb}, nên lưới của bài thực hành đủ mịn trên mặt này. (b) Một độ dời làm số đọc của một điểm thay đổi khoảng $g\,\delta$, với $g$ là gradient và $\delta = \qty{2}{mm}$, và làm từ thông thay đổi $g\,\delta\,(L/n)^2$. Các sai số của $n^2$ điểm là độc lập, nên chúng cộng theo căn bậc hai của tổng bình phương thành $\sqrt{n^2}\,\bar{g}\,\delta\,(L/n)^2 = \bar{g}\,\delta L^2/n$, với $\bar{g}$ là căn bậc hai của trung bình bình phương của gradient trên mặt. Vậy phần vị trí giảm theo $1/n$: \qty{0.019}{\mu Wb} tại $n = 10$ và \qty{0.0095}{\mu Wb} tại $n = 20$. Mô hình, với gradient chính xác, cho 0,0187 và \qty{0.0093}{\mu Wb}. (c) Với từ thông tổng, bài thực hành có nhiễu \qty{0.004}{\mu Wb}, vị trí \qty{0.056}{\mu Wb} và lưới \qty{0.023}{\mu Wb}, tất cả là \qty{0.061}{\mu Wb}. Lưới 10 nhân 10 làm phần vị trí giảm một nửa, còn \qty{0.028}{\mu Wb}, và làm phần lưới giảm bốn lần, còn khoảng \qty{0.006}{\mu Wb}. Nhiễu vẫn nhỏ, nên tổng khoảng \qty{0.029}{\mu Wb}, một nửa. Bốn số đọc ở mỗi điểm, mỗi lần ở một vị trí mới, cũng làm phần vị trí giảm một nửa, vì trung bình của bốn sai số độc lập có sai số bằng một nửa. Nhưng phần lưới vẫn là \qty{0.023}{\mu Wb}, và tổng khoảng \qty{0.036}{\mu Wb}. Lưới mịn hơn tốt hơn, vì nó giảm cả hai phần lớn.
 :::
