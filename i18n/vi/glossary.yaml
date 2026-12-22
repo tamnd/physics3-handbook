@@ -1484,7 +1484,7 @@ entries:
     source: university textbooks
     note: The field at which an insulator breaks down.
   - en: stray capacitance
-    vi: điện dung ký sinh
+    vi: điện dung kí sinh
     home: E1
     source: university textbooks
   - en: residual

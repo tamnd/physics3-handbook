@@ -1,16 +1,16 @@
 ---
 title: Suất điện động và công suất
 source: content/E1-electricity-and-magnetism/06-current/03-cur-emf.md
-source_hash: "8ff5addf"
+source_hash: "f9969c07"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong một dây dẫn có dòng điện, điện trường đẩy điện tích từ nơi có điện thế cao về nơi có điện thế thấp, và các va chạm ở mục trước lấy đi năng lượng của nó. Trên một mạch kín, điện trường của các điện tích đứng yên không sinh công (@eq:pot-loop). Vì vậy, riêng trường này không thể duy trì một dòng điện chạy vòng quanh mạch: điện tích sẽ chạy xuống nơi có điện thế thấp rồi dừng lại. Phải có một thứ gì đó trong mạch nâng điện tích trở lên. Mục này đặt tên cho thứ đó, giải thích vì sao hiệu điện thế của một viên pin thật giảm xuống khi nó cho dòng điện chạy qua, và tìm xem năng lượng đi đâu.
+Trên cầu trượt ở sân chơi, trọng lực kéo một em bé trượt xuống, nhưng muốn trượt lần nữa thì em phải leo thang lên. Điện tích trong một mạch điện cũng giống em bé. Điện trường đẩy nó từ nơi có điện thế cao về nơi có điện thế thấp, và các va chạm ở mục trước lấy đi năng lượng của nó. Trên cả một mạch kín, điện trường của các điện tích đứng yên không sinh công (@eq:pot-loop). Vì vậy, riêng điện trường này không thể duy trì một dòng điện chạy vòng quanh mạch: điện tích sẽ chạy xuống nơi có điện thế thấp rồi dừng lại. Phải có một thứ gì đó trong mạch nâng điện tích trở lên. Mục này đặt tên cho thứ đó, giải thích vì sao hiệu điện thế của một viên pin thật giảm xuống khi nó cho dòng điện chạy qua, và tìm xem năng lượng đi đâu.
 
 ## Suất điện động
 
-Chương 4 đã cho thấy con số "1,5 V" trên một viên pin là năng lượng trên một đơn vị điện tích: các phản ứng hoá học trong pin đẩy mỗi culông từ cực âm sang cực dương và cho nó $\qty{1.5}{J}$. Lực mà các phản ứng tác dụng lên điện tích không phải là lực điện của các điện tích đứng yên, nên công của nó trên một vòng kín không nhất thiết bằng không. Các nguồn khác cũng làm như vậy bằng những lực khác. Trong pin mặt trời, năng lượng đến từ ánh sáng; trong cặp nhiệt điện, từ nhiệt; và trong máy phát điện, từ lực từ tác dụng lên các điện tích chuyển động của một dây dẫn (Chương 10).
+Chương 4 đã cho thấy con số "1,5 V" trên một viên pin là năng lượng trên một đơn vị điện tích: các phản ứng hóa học trong pin đẩy mỗi culông từ cực âm sang cực dương và cho nó $\qty{1.5}{J}$. Lực mà các phản ứng tác dụng lên điện tích không phải là lực điện của các điện tích đứng yên, nên công của nó trên một vòng kín không nhất thiết bằng không. Các nguồn khác cũng làm như vậy bằng những lực khác. Trong pin mặt trời, năng lượng lấy từ ánh sáng; trong cặp nhiệt điện, từ nhiệt; và trong máy phát điện, nhờ lực từ tác dụng lên các điện tích chuyển động của một dây dẫn (Chương 10).
 
 ::: definition def:cur-emf (Suất điện động)
 Một nguồn đưa điện tích $q$ đi qua bên trong nó từ cực âm sang cực dương, và các lực không phải lực điện của nguồn sinh công $W_\mathrm{ne}$ lên điện tích đó. **Suất điện động** của nguồn là công này tính trên một đơn vị điện tích,
@@ -24,14 +24,14 @@ Khi không có dòng điện, các điện tích trong pin ở trạng thái câ
 
 ## Điện trở trong
 
-Bây giờ ta mắc một điện trở $R$ vào giữa hai cực. Một dòng điện $I$ chạy qua điện trở và cũng chạy qua chính viên pin, qua các hoá chất và các phần kim loại của nó. Các phần này cũng có điện trở. Ta gọi đó là **điện trở trong** $r$ của nguồn. Một mô hình đơn giản của nguồn thật là một suất điện động lí tưởng $\mathcal{E}$ mắc nối tiếp với một điện trở $r$, cả hai nằm trong một hộp, như ở @fig:cur-battery-model.
+Bây giờ ta mắc một điện trở $R$ vào giữa hai cực. Một dòng điện $I$ chạy qua điện trở và cũng chạy qua chính viên pin, qua các hóa chất và các phần kim loại của nó. Các phần này cũng có điện trở. Ta gọi đó là **điện trở trong** $r$ của nguồn. Một mô hình đơn giản của nguồn thật là một suất điện động lí tưởng $\mathcal{E}$ mắc nối tiếp với một điện trở $r$, cả hai nằm trong một hộp, như ở @fig:cur-battery-model.
 
 ::: figure fig:cur-battery-model {fig=e1-06-battery-model width=1 interactive=battery-load}
 (a) Mô hình của một viên pin thật: một suất điện động lí tưởng $\mathcal{E}$ và một điện trở trong $r$ nằm trong hộp nét đứt, có hai cực $a$ và $b$, được mắc với một tải $R$. (b) Điện thế dọc theo mạch, từ $b$ đi một vòng về lại $b$, với $\mathcal{E} = \qty{1.5}{V}$, $r = \qty{0.5}{Ω}$ và $R = \qty{2.5}{Ω}$. Suất điện động nâng điện thế lên một lượng $\mathcal{E}$, điện trở trong lấy đi $Ir$, và tải lấy phần còn lại, $IR$. Phiên bản động cho phép bạn thay đổi $R$ và $r$.
 :::
 
 ::: derivation der:cur-loop (Dòng điện của một viên pin và một tải)
-Đi một vòng quanh mạch của @fig:cur-battery-model, từ $b$ qua nguồn tới $a$, rồi qua tải trở về $b$. Lực không phải lực điện của nguồn sinh công $\mathcal{E}$ lên mỗi đơn vị điện tích đi hết một vòng. Theo @eq:pot-loop, lực điện của các điện tích nằm trên dây dẫn và trên hai cực không sinh công toàn phần trên cả vòng. Với dòng điện không đổi, động năng của điện tích không thay đổi từ vòng này sang vòng sau. Vì vậy, toàn bộ công $\mathcal{E}$ trên một đơn vị điện tích phải đi vào hai điện trở, nơi các va chạm lấy đi $Ir$ và $IR$. Do đó
+Đi một vòng quanh mạch của @fig:cur-battery-model, từ $b$ qua nguồn tới $a$, rồi qua tải trở về $b$. Lực không phải lực điện của nguồn sinh công $\mathcal{E}$ lên mỗi đơn vị điện tích đi hết một vòng. Theo @eq:pot-loop, lực điện của các điện tích nằm trên dây dẫn và trên hai cực sinh công tổng bằng không trên cả vòng. Với dòng điện không đổi, động năng của điện tích không thay đổi từ vòng này sang vòng sau. Vì vậy, toàn bộ công $\mathcal{E}$ trên một đơn vị điện tích phải đi vào hai điện trở, nơi các va chạm lấy đi $Ir$ và $IR$. Do đó
 $$ \mathcal{E} = Ir + IR , \qquad I = \frac{\mathcal{E}}{R + r} . $$ {#eq:cur-loop-current}
 **Hiệu điện thế giữa hai cực** của nguồn chính là độ giảm điện thế trên tải:
 $$ V = IR = \mathcal{E} - Ir . $$ {#eq:cur-terminal}
@@ -48,7 +48,7 @@ Một viên pin có $\mathcal{E} = \qty{1.5}{V}$ và $r = \qty{0.5}{Ω}$. Một 
 
 (a) Theo @eq:cur-loop-current, $I = \qty{1.5}{V}/(\qty{2.5}{Ω} + \qty{0.5}{Ω}) = \qty{0.50}{A}$.
 
-(b) Theo @eq:cur-terminal, $V = \qty{1.5}{V} - \qty{0.50}{A} \times \qty{0.5}{Ω} = \qty{1.25}{V}$. Giá trị này cũng bằng $IR = \qty{0.50}{A} \times \qty{2.5}{Ω}$, đúng như phải thế. Một vôn kế mắc vào viên pin để hở chỉ $\qty{1.5}{V}$, còn khi pin đang thắp sáng bóng đèn thì vôn kế chỉ $\qty{1.25}{V}$.
+(b) Theo @eq:cur-terminal, $V = \qty{1.5}{V} - \qty{0.50}{A} \times \qty{0.5}{Ω} = \qty{1.25}{V}$. Giá trị này cũng bằng $IR = \qty{0.50}{A} \times \qty{2.5}{Ω}$, như ta chờ đợi. Một vôn kế mắc vào viên pin để hở chỉ $\qty{1.5}{V}$, còn khi pin đang thắp sáng bóng đèn thì vôn kế chỉ $\qty{1.25}{V}$.
 
 (c) Lúc này $I = \qty{1.5}{V}/(\qty{2.5}{Ω} + \qty{2.5}{Ω}) = \qty{0.30}{A}$, và $V = IR = \qty{0.30}{A} \times \qty{2.5}{Ω} = \qty{0.75}{V}$. Suất điện động của viên pin cũ vẫn gần bằng $\qty{1.5}{V}$, nên một vôn kế mắc vào pin để hở cho thấy pin vẫn tốt. Nhưng khi thắp đèn, pin chỉ cho một nửa suất điện động của nó, và đèn sáng yếu. Muốn kiểm tra một viên pin, hãy đo hiệu điện thế của nó trong lúc nó đang cho dòng điện chạy qua.
 :::
@@ -107,7 +107,7 @@ Như vậy có hai mục đích khác nhau. Một nhà máy điện và viên pi
 ::: lab lab:cur-cell-resistance (Điện trở trong của một viên pin) {kind=home kit=maker}
 *Mục tiêu.* Đo suất điện động và điện trở trong của một viên pin AA, và xem điện trở trong thay đổi thế nào theo tuổi của pin.
 
-*Dụng cụ.* Một viên pin kiềm AA mới và một viên đã cũ, mỗi viên đặt trong một đế pin có dây nối. Đồng hồ vạn năng của bộ dụng cụ maker. Ba điện trở khoảng $\qty{10}{Ω}$, $\qty{4.7}{Ω}$ và $\qty{2.2}{Ω}$, mỗi cái chịu được ít nhất $\qty{1}{W}$; một điện trở nhỏ loại $\qty{0.25}{W}$ sẽ quá nóng. Một công tắc nhấn, hoặc một sợi dây mà bạn chạm tay vào một cực. Thí nghiệm này không có phiên bản cho bộ dụng cụ điện thoại, vì điện thoại không đo được hiệu điện thế. Bản ghi mẫu dưới đây có thể dùng thay.
+*Dụng cụ.* Một viên pin kiềm AA mới và một viên đã cũ, mỗi viên đặt trong một đế pin có dây nối. Đồng hồ vạn năng của bộ dụng cụ chế tạo. Ba điện trở khoảng $\qty{10}{Ω}$, $\qty{4.7}{Ω}$ và $\qty{2.2}{Ω}$, mỗi cái chịu được ít nhất $\qty{1}{W}$; một điện trở nhỏ loại $\qty{0.25}{W}$ sẽ quá nóng. Một công tắc nhấn, hoặc một sợi dây mà bạn chạm tay vào một cực. Thí nghiệm này không có phiên bản cho bộ dụng cụ điện thoại, vì điện thoại không đo được hiệu điện thế. Bản ghi mẫu dưới đây có thể dùng thay.
 
 *Lắp đặt.* @fig:cur-cell-lab cho thấy mạch điện.
 
@@ -143,7 +143,7 @@ Mạch điện của thí nghiệm. Vôn kế luôn được mắc vào hai cự
 
 Ba giá trị phù hợp với nhau trong phạm vi độ bất định, và điện trở nhỏ nhất cho giá trị tốt nhất, vì nó cho độ giảm $\mathcal{E} - V$ lớn nhất. Một đường thẳng qua bốn điểm cho $\mathcal{E} = \qty{1.582}{V}$ và $r = \qty{0.161}{Ω}$. Điện trở của đế pin và các lò xo của nó là một phần của $r$ này. Một viên pin có $r = \qty{0.16}{Ω}$ có thể cho dòng điện $\mathcal{E}/r = \qty{10}{A}$ khi bị đoản mạch.
 
-*Bản ghi của bạn.* Lập bảng cho viên pin mới và viên pin cũ của bạn. Phần lớn các viên pin cũ vẫn chỉ gần $\qty{1.5}{V}$ khi để hở, nhưng điện trở trong của chúng lớn hơn nhiều lần. Số chỉ khi công tắc đóng có giảm dần trong lúc bạn chờ không? Nếu có, viên pin không phải là một $\mathcal{E}$ và $r$ cố định: các hoá chất gần hai cực thay đổi khi có dòng điện chạy qua, và chúng hồi phục khi dòng điện ngừng.
+*Bản ghi của bạn.* Lập bảng cho viên pin mới và viên pin cũ của bạn. Phần lớn các viên pin cũ vẫn chỉ gần $\qty{1.5}{V}$ khi để hở, nhưng điện trở trong của chúng lớn hơn nhiều lần. Số chỉ khi công tắc đóng có giảm dần trong lúc bạn chờ không? Nếu có, viên pin không phải là một $\mathcal{E}$ và $r$ cố định: các hóa chất gần hai cực thay đổi khi có dòng điện chạy qua, và chúng hồi phục khi dòng điện ngừng.
 
 ::: safety
 Chỉ đóng công tắc trong vài giây. Không bao giờ nối hai cực của pin bằng một sợi dây trần: một viên pin AA cho dòng điện khoảng $\qty{10}{A}$, sợi dây nóng tới mức có thể làm bỏng ngón tay, và pin có thể bị chảy dịch. Không dùng pin lithium-ion hay pin điện thoại cho thí nghiệm này. Chúng cho dòng điện lớn hơn nhiều và có thể bốc cháy. Không mở vỏ pin.
