@@ -73,3 +73,23 @@ A proton of the Large Hadron Collider has $K = \qty{6.8}{TeV}$ and goes round th
 ::: exercise exr:fst-which-range (Newton or relativity?) {level=2 kind=context}
 For each particle, find $K/(mc^2)$ and say which of the three ranges of @sec:fst-units it is in: (a) an electron of $\qty{100}{eV}$ in an electron microscope for surfaces; (b) a neutron of $\qty{2}{MeV}$ from the fission of uranium; (c) a proton of $\qty{200}{MeV}$ in a machine for the treatment of cancer; (d) an electron of $\qty{1}{GeV}$ in a synchrotron.
 :::
+
+## The data lab
+
+::: exercise exr:fst-lab-one-run (One run at a time) {level=2 kind=data}
+Take $\sigma_t = \qty{0.05e-8}{s}$, as in @lab:fst-bertozzi. (a) Find, from the run of $\qty{1.5}{MeV}$ only, $mc^2 = K/(\gamma - 1)$ and its uncertainty. (b) Do the same for the run of $\qty{4.5}{MeV}$. (c) For the run of $\qty{4.5}{MeV}$, find $\beta$ for a time shorter by one $\sigma_t$. What does this say about the uncertainty that you found in (b)?
+:::
+
+::: exercise exr:fst-lab-newton-mass (Newton's mass from relativity) {level=2 kind=derivation}
+(a) Suppose that $K = (\gamma - 1)mc^2$ holds. Show that the value that Newton's rule gives, $m_\mathrm{N}c^2 = 2K/\beta^2$, is $2(\gamma - 1)mc^2/\beta^2$, and that it is $mc^2\left(1 + \frac{3}{4}\beta^2\right)$ to the first order at low speed. (b) With $mc^2 = \qty{0.511}{MeV}$, find $m_\mathrm{N}c^2$ for the five energies of Bertozzi and compare with the values from the times in @lab:fst-bertozzi.
+:::
+
+::: exercise exr:fst-lab-long-path (A race that the clock can see) {level=2 kind=computation}
+The electron of $\qty{15}{MeV}$ reaches the end of Bertozzi's path only $\qty{1.5e-11}{s}$ after light would. (a) With the time uncertainty $\sigma_t = \qty{0.05e-8}{s}$, how long must the path be for the delay behind light to be $3\sigma_t$? (b) On the path of $\qty{8.4}{m}$, what time uncertainty would make the delay $3\sigma_t$?
+:::
+
+## Wrong ideas
+
+::: exercise exr:fst-constant-force (An electron in a constant field) {level=2 kind=computation}
+An electron starts from rest in a uniform electric field of $\qty{1}{MV/m}$, so a constant force of $\qty{1}{MeV/m}$ acts on it. (a) Use $p = Ft$ and @eq:fst-velocity to show that $v/c = Ft/\sqrt{(Ft)^2 + (mc)^2}$. (b) Find the time and the distance that the electron needs to reach $0.99c$. (c) Compare with Newton's time and distance for the same speed.
+:::
