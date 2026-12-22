@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-02-shapes.py in Vietnamese.
+'(a)~rectangular': '(a)~chữ nhật'
+'(b)~triangular': '(b)~tam giác'
+'(c)~U-shaped': '(c)~hình chữ U'
+'(d)~normal': '(d)~chuẩn'
+'Four graphs at one scale, each against x from -a to a with 0 in the middle. Rectangular: a flat top from -a to a, labelled u = 0.577a. Triangular: a peak at 0 falling to zero at -a and a, labelled u = 0.408a. U-shaped: lowest at 0 and rising steeply at -a and a, labelled u = 0.707a. Normal: a bell centred on 0, nearly zero at -a and a, labelled u = a/3. On each, the band from -u to u under the curve is shaded.': 'Bốn đồ thị cùng một tỉ lệ, mỗi đồ thị theo x từ -a đến a với 0 ở giữa. Chữ nhật: một đỉnh phẳng từ -a đến a, ghi u = 0,577a. Tam giác: một đỉnh tại 0 giảm về không tại -a và a, ghi u = 0,408a. Hình chữ U: thấp nhất tại 0 và dựng đứng lên tại -a và a, ghi u = 0,707a. Chuẩn: một hình chuông có tâm tại 0, gần bằng không tại -a và a, ghi u = a/3. Trên mỗi đồ thị, dải từ -u đến u dưới đường cong được tô màu.'

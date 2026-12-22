@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-06-sphere.py in Vietnamese.
+'(a)~the ball and a shell': '(a)~quả cầu và một lớp vỏ'
+'(b)~the relative uncertainties': '(b)~các độ bất định tương đối'
+'Two panels. (a) A disc labelled with its diameter D inside a shaded ring, the shell, whose thickness is labelled delta over 2 and whose outer diameter is labelled D + delta. Below: the shell is pi D squared times delta over 2, which is 3 delta over D times V. (b) Two horizontal bars of relative standard uncertainty in percent: D, 0.079, and V, 0.236, three times as long.': 'Hai hình. (a) Một hình tròn ghi đường kính D nằm trong một vành tô màu, lớp vỏ, có độ dày ghi delta chia 2 và đường kính ngoài ghi D + delta. Bên dưới: lớp vỏ bằng pi D bình phương nhân delta chia 2, tức là 3 delta chia D nhân V. (b) Hai thanh nằm ngang của độ bất định chuẩn tương đối tính bằng phần trăm: D, 0,079, và V, 0,236, dài gấp ba.'

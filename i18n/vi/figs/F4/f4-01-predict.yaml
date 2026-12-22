@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-01-predict.py in Vietnamese.
+'(a)~the z plane': '(a)~mặt phẳng z'
+'(b)~the w plane': '(b)~mặt phẳng w'
+'(a) The z plane, with axes x and y. A vertical line crosses the x axis at 1, and a small shaded square sits on it at the height 0.5. (b) The w plane, with axes u and v, marked from minus 2 to 2. Only one point is drawn, at u = 1 on the real axis, and a large question mark stands in the upper left.': '(a) Mặt phẳng z, với các trục x và y. Một đường thẳng đứng cắt trục x tại 1, và một hình vuông nhỏ tô bóng nằm trên nó ở độ cao 0,5. (b) Mặt phẳng w, với các trục u và v, đánh dấu từ âm 2 tới 2. Chỉ có một điểm được vẽ, tại u = 1 trên trục thực, và một dấu hỏi lớn đặt ở phía trên bên trái.'

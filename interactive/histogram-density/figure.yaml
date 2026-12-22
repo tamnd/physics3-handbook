@@ -1,0 +1,81 @@
+# F2, chapter 4, fig:dis-bin-widths. From a histogram to a probability density, with simulated readings, not
+# measured ones: the z axis of a phone accelerometer at rest, mu = 9.806 m/s^2 and sigma = 1.3 mg = 0.012749 m/s^2,
+# the noise of the BMI160 at 100 Hz (data/F2/accelerometer-specs). A seeded generator in figure.js makes 10 000
+# normal readings once; N readings are the first N. The reader sets N = 10^k and the bin width Delta (key w). Each
+# bar has the height count/(N Delta) (eq:dis-density-estimate), and the normal density of the
+# simulation, with its peak 31.29 per m/s^2, is drawn over the bars. The still picture is figs/F2/f2-04-bin-widths.py.
+inputs:
+  - key: k
+    label:
+      en: "Number of readings, <var>N</var> = 10<sup><var>k</var></sup>"
+      vi: "Số lần đọc, <var>N</var> = 10<sup><var>k</var></sup>"
+    min: 1
+    max: 4
+    step: 0.5
+    start: 3
+  - key: w
+    label:
+      en: "Bin width, <var>Δ</var>"
+      vi: "Độ rộng khoảng, <var>Δ</var>"
+    min: 0.001
+    max: 0.025
+    step: 0.001
+    start: 0.005
+readout:
+  - key: N
+    label: "<var>N</var>"
+    digits: 0
+  - key: mean
+    label:
+      en: "mean"
+      vi: "trung bình"
+    unit: "m/s<sup>2</sup>"
+    digits: 4
+  - key: s
+    label: "<var>s</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 4
+  - key: top
+    label:
+      en: "tallest bar"
+      vi: "cột cao nhất"
+    unit: "1/(m/s<sup>2</sup>)"
+    digits: 1
+say:
+  hist:
+    en: "Simulated readings, not measured: {N} readings of a phone accelerometer at rest, with the mean {mean} m/s² and s = {s} m/s². Each bar has the height count/(NΔ), so its area is the fraction of the readings in its bin. The curve is the normal density used in the simulation."
+    vi: "Số đọc mô phỏng, không phải số đo: {N} số đọc của gia tốc kế điện thoại nằm yên, có trung bình {mean} m/s² và s = {s} m/s². Mỗi cột cao số đếm/(NΔ), nên diện tích cột là tỉ lệ số đọc trong khoảng của nó. Đường cong là mật độ xác suất của phân bố chuẩn dùng trong mô phỏng."
+  ragged:
+    en: "Simulated readings, not measured: {N} readings of a phone accelerometer at rest, with the mean {mean} m/s² and s = {s} m/s². Each bar has the height count/(NΔ). So few readings fall in each bin that the heights scatter widely about the curve."
+    vi: "Số đọc mô phỏng, không phải số đo: {N} số đọc của gia tốc kế điện thoại nằm yên, có trung bình {mean} m/s² và s = {s} m/s². Mỗi cột cao số đếm/(NΔ). Mỗi khoảng có quá ít số đọc, nên chiều cao các cột tản mát rộng quanh đường cong."
+  wide:
+    en: "Simulated readings, not measured: {N} readings of a phone accelerometer at rest, with the mean {mean} m/s² and s = {s} m/s². Each bar has the height count/(NΔ). These bins are as wide as σ or wider: they flatten the peak and hide the shape."
+    vi: "Số đọc mô phỏng, không phải số đo: {N} số đọc của gia tốc kế điện thoại nằm yên, có trung bình {mean} m/s² và s = {s} m/s². Mỗi cột cao số đếm/(NΔ). Các khoảng này rộng bằng σ hoặc hơn: chúng làm đỉnh thấp xuống và che mất hình dạng."
+checks:
+  # the start, N = 1000 and Delta = 0.005 m/s^2: s = 0.0125 m/s^2 against sigma = 0.0127 m/s^2
+  - in: {}
+    out: {N: 1000, mean: 9.80582512270575, s: 0.012479977179674681, top: 32.8, say: hist}
+  # the fewest readings, N = 10: the bars jump
+  - in: {k: 1}
+    out: {N: 10, mean: 9.802879664920415, s: 0.013407215873026736, top: 60, say: ragged}
+  # N = 100: still ragged in bins of 0.005 m/s^2
+  - in: {k: 2}
+    out: {N: 100, mean: 9.803845393623881, s: 0.011016782762971042, top: 42, say: ragged}
+  # the most readings, N = 10 000: the tallest bar 31.4 against the peak 31.29
+  - in: {k: 4}
+    out: {N: 10000, mean: 9.805926788058855, s: 0.012633903134324337, top: 31.36, say: hist}
+  # the narrowest bins at N = 1000
+  - in: {w: 0.001}
+    out: {top: 42, say: hist}
+  # the widest bins, 0.025 m/s^2, about 2 sigma: the peak is flattened
+  - in: {w: 0.025}
+    out: {top: 27.28, say: wide}
+  # the four corners
+  - in: {k: 1, w: 0.001}
+    out: {top: 100, say: ragged}
+  - in: {k: 4, w: 0.001}
+    out: {top: 35.7, say: hist}
+  - in: {k: 4, w: 0.025}
+    out: {top: 27.072, say: wide}
+  - in: {k: 1, w: 0.025}
+    out: {N: 10, say: wide}

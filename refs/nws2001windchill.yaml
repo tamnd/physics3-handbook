@@ -1,0 +1,10 @@
+key: nws2001windchill
+type: web
+authors: [National Weather Service]
+title: Wind Chill Chart
+publisher: National Oceanic and Atmospheric Administration
+url: https://www.weather.gov/media/safety/windchillchart3.pdf
+accessed: 2026-12-22
+year: 2001
+open: true
+note: A one-page chart of the wind chill temperature in °F against air temperature in °F and wind speed in mph, marked effective 11/01/01. It prints the formula 35.74 + 0.6215 T - 35.75 V^0.16 + 0.4275 T V^0.16 and shades the cells where frostbite occurs in 30, 10 or 5 minutes. Volume B1 Chapter 4 uses it for the wind chill formula in °F and the times to frostbite.

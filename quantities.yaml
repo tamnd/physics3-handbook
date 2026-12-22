@@ -156,6 +156,36 @@
   dim: M L^2 T^-3
   unit: W
   home: F2/01-why-measure
+- symbol: 'f_\mathrm{s}'
+  name: sampling rate
+  dim: T^-1
+  unit: Hz
+  home: F2/02-reading-an-instrument
+- symbol: '\Delta t'
+  name: sampling interval
+  dim: T
+  unit: s
+  home: F2/02-reading-an-instrument
+- symbol: A
+  name: amplitude of the acceleration of a swing
+  dim: L T^-2
+  unit: m/s^2
+  home: F2/02-reading-an-instrument
+- symbol: '\omega'
+  name: angular frequency of a swing
+  dim: T^-1
+  unit: rad/s
+  home: F2/02-reading-an-instrument
+- symbol: '\sigma'
+  name: RMS noise of an accelerometer
+  dim: L T^-2
+  unit: m/s^2
+  home: F2/02-reading-an-instrument
+- symbol: '\delta'
+  name: half-width of a peak time set by the noise
+  dim: T
+  unit: s
+  home: F2/02-reading-an-instrument
 
 # F1 Estimation, Scaling and Dimensional Analysis, chapter 1, Fermi problems
 
@@ -3335,6 +3365,79 @@
   unit: V/T
   home: E1/07-magnetic-field
 
+# E3 Optics, chapter 1, What light is
+
+- symbol: '\alpha_\odot'
+  name: 'angle of the Sun''s disc'
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: 'h'
+  name: height of an object
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'h'''
+  name: height of an image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'
+  name: distance of an object from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'''
+  name: distance of a screen from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'a'
+  name: width of a hole or a slit
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'b'
+  name: blur of a pinhole image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'N'
+  name: number of teeth of a wheel
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'f'
+  name: rate of a toothed wheel
+  dim: T^-1
+  unit: s^{-1}
+  home: E3/01-what-light-is
+- symbol: 'L'
+  name: distance to the far mirror
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\omega'
+  name: angular speed of a turning mirror
+  dim: T^-1
+  unit: rad/s
+  home: E3/01-what-light-is
+- symbol: '\theta'
+  name: angle
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: '\nu'
+  name: frequency of light
+  dim: T^-1
+  unit: Hz
+  home: E3/01-what-light-is
+
 # A1 Astronomy
 
 - symbol: h
@@ -3517,6 +3620,460 @@
   dim: L
   unit: m
   home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{sid}
+  name: sidereal period of a planet
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: T_\mathrm{syn}
+  name: synodic period of a planet
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: T_\mathrm{yr}
+  name: length of the year
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: a
+  name: radius or semi-major axis of an orbit
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: a_\oplus
+  name: radius of the orbit of the Earth
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \varepsilon_\mathrm{max}
+  name: greatest elongation of an inner planet
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: \theta
+  name: angle at the Sun between the Earth and an outer planet
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: \Delta t
+  name: time from opposition to quadrature
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: \Delta\lambda
+  name: difference of the ecliptic longitudes of a planet and the Sun
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: q
+  name: perihelion distance
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: Q
+  name: aphelion distance
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \pi_\odot
+  name: solar parallax
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: B
+  name: distance between two observers across the line of sight
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \delta
+  name: shift of Venus on the face of the Sun
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+# A1 chapter 4, index and sections 01 and 02 (part A)
+- symbol: F
+  name: flux, the power on a unit area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: L
+  name: luminosity
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/04-light-and-telescopes
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/04-light-and-telescopes
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: A1/04-light-and-telescopes
+- symbol: r
+  name: distance from a point source
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: c
+  name: speed of light
+  dim: L T^-1
+  unit: m/s
+  home: A1/04-light-and-telescopes
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: \nu
+  name: frequency of light or of a mode
+  dim: T^-1
+  unit: Hz
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: intensity of a wave, power per area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: a
+  name: semi-major axis of an orbit
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: m_X
+  name: apparent magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{X,1}
+  name: apparent magnitude of the first star in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{X,2}
+  name: apparent magnitude of the second star in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_V
+  name: apparent magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,1}
+  name: apparent magnitude of the first star in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,2}
+  name: apparent magnitude of the second star in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_B
+  name: apparent magnitude in the band B
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: N
+  name: number of stars
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: \alpha
+  name: half angle of a cone of light
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: \ell
+  name: length of a source of light
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+# A1 chapter 4, sections 03 and 04 (part B)
+- symbol: D
+  name: diameter of the aperture
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: m
+  name: magnitude of a star
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: f
+  name: focal length of the objective
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: f_e
+  name: focal length of the eyepiece
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: M
+  name: magnification of a telescope
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: a
+  name: width of a slit
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: \theta
+  name: angle of a star from the axis of the telescope
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: x
+  name: variable of the Airy pattern, pi D sin(theta)/lambda
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: u
+  name: angle in units of lambda/D, D sin(theta)/lambda
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: J_1
+  name: Bessel function of order one
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: intensity in the image of a star
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: I_0
+  name: intensity at the centre of the image of a star
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: \theta_\mathrm{R}
+  name: Rayleigh limit
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: \theta_\mathrm{s}
+  name: width of the image of a star in seeing
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: r_0
+  name: Fried parameter
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: B
+  name: baseline of an interferometer
+  dim: L
+  unit: m
+# A1 chapter 4, lab (part D)
+- symbol: X
+  name: airmass
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: z
+  name: angle from the zenith
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: k
+  name: dimming by the air per airmass, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,0}
+  name: magnitude in the band V above the air
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: E_\mathrm{v}
+  name: illuminance
+  dim: L^-2 J
+  unit: lx
+  home: A1/04-light-and-telescopes
+# A1 chapter 4, section 05 (part C)
+- symbol: \Sigma
+  name: mass of the air above a unit area
+  dim: L^-2 M
+  unit: kg/m^2
+  home: A1/04-light-and-telescopes
+- symbol: \kappa
+  name: mass attenuation coefficient
+  dim: L^2 M^-1
+  unit: m^2/kg
+  home: A1/04-light-and-telescopes
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: A1/04-light-and-telescopes
+# A1 chapter 6, sections 05 and 07 (part C)
+- symbol: m_X
+  name: apparent magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: m_V
+  name: apparent magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_X
+  name: absolute magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_V
+  name: absolute magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_{X,\odot}
+  name: absolute magnitude of the Sun in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_{V,\odot}
+  name: absolute magnitude of the Sun in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: L_X
+  name: luminosity in the band X
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_V
+  name: luminosity in the band V
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_{X,\odot}
+  name: luminosity of the Sun in the band X
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_{V,\odot}
+  name: luminosity of the Sun in the band V
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: F_X
+  name: flux in the band X
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_{X,10}
+  name: flux in the band X at 10 parsecs
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_{V,0}
+  name: zero point of the band V
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_V
+  name: flux in the band V
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: A_X
+  name: dimming by dust in the band X, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: A_V
+  name: dimming by dust in the band V, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \sigma_\varpi
+  name: standard error of the parallax
+  dim: 1
+  unit: rad
+# A1 chapter 6, sections 03 and 04 (part B)
+- symbol: \mu
+  name: proper motion
+  dim: T^-1
+  unit: rad/s
+  home: A1/06-distances-to-the-stars
+- symbol: v_\mathrm{t}
+  name: tangential velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: v_\mathrm{r}
+  name: radial velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: v
+  name: space velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: \theta
+  name: angle between the velocity of a star and the line of sight
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \sigma_\varpi
+  name: uncertainty of a parallax
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \varpi_0
+  name: true parallax of a star
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \bar\varpi
+  name: mean parallax of a sample of stars
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: Z
+  name: parallax zero point
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: s
+  name: standard deviation of a set of parallaxes
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: G
+  name: magnitude in the band G of Gaia
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: N
+  name: number of stars or of photons
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: f
+  name: relative error of a parallax
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \varepsilon
+  name: relative error of one measured parallax
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{min}
+  name: closest distance of a star to the Sun
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
 - symbol: I
   name: electric current
   dim: I
@@ -3664,6 +4221,82 @@
   dim: 1
   unit: 1
   home: B1/01-kicks-and-throws
+- symbol: L_\mathrm{s}
+  name: step length of a run
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: f_\mathrm{s}
+  name: step frequency of a run
+  dim: T^-1
+  unit: 1/s
+  home: B1/02-running-and-jumping
+- symbol: L_\mathrm{c}
+  name: contact length of a step
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: L_0
+  name: rest length of the leg
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: L
+  name: length of the leg
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+  chapters: [B1/04-the-body-as-an-engine]
+- symbol: W
+  name: weight of the runner
+  dim: L M T^-2
+  unit: N
+  home: B1/02-running-and-jumping
+- symbol: A
+  name: amplitude of the motion on the leg
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: k_\mathrm{leg}
+  name: leg stiffness of a runner
+  dim: M T^-2
+  unit: N/m
+  home: B1/02-running-and-jumping
+- symbol: k_\mathrm{vert}
+  name: vertical stiffness of a runner
+  dim: M T^-2
+  unit: N/m
+  home: B1/02-running-and-jumping
+- symbol: w
+  name: work of one kilogram of jump muscle
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/02-running-and-jumping
+- symbol: \phi
+  name: fraction of the body mass in the jump muscles
+  dim: 1
+  unit: 1
+  home: B1/02-running-and-jumping
+- symbol: \alpha
+  name: half angle of an arched body
+  dim: 1
+  unit: rad
+  home: B1/02-running-and-jumping
+- symbol: \delta
+  name: gap from the top of the arc to the centre of mass
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: R_i
+  name: reading of the phone along y
+  dim: L T^-2
+  unit: m/s^2
+  home: B1/02-running-and-jumping
+- symbol: R_0
+  name: still reading of the phone
+  dim: L T^-2
+  unit: m/s^2
+  home: B1/02-running-and-jumping
 
 # Q1 Modern Physics
 
@@ -3833,3 +4466,439 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+
+# T1 Thermal Physics
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: '\theta'
+  name: Celsius temperature
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: T1
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: T1
+
+# T1 chapter 1, Temperature
+- symbol: X
+  name: thermometric property, as a number in its own unit
+  dim: 1
+  unit: 1
+  home: T1/01-temperature
+- symbol: R
+  name: resistance of a sensor
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: T1/01-temperature
+- symbol: A
+  name: first coefficient of the curve of a platinum sensor
+  dim: Θ^-1
+  unit: 1/K
+  home: T1/01-temperature
+- symbol: B
+  name: second coefficient of the curve of a platinum sensor
+  dim: Θ^-2
+  unit: 1/K^2
+  home: T1/01-temperature
+# A1 chapter 6, section 06 (part D)
+- symbol: n_\mathrm{A}
+  name: pixels from the hill to the tower in the photo from A
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{B}
+  name: pixels from the hill to the tower in the photo from B
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \theta_\mathrm{px}
+  name: angular scale of a camera, the angle of one pixel
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{c}
+  name: pixels spanned by an object of known size
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \ell
+  name: length of an object of known size
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{c}
+  name: distance of an object of known size
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{H}
+  name: distance of the far hill
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_0
+  name: distance without the correction for the hill
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{map}
+  name: distance read from a map
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{w}
+  name: width of a photo in pixels
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \theta_\mathrm{w}
+  name: field of view across the width of a photo
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \alpha
+  name: angle of a baseline from square on
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: a
+  name: angle of a direction from the axis of a camera
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+# A1 chapter 6, sections 01 and 02 and index (part A)
+- symbol: \varpi
+  name: parallax of a star
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: d
+  name: distance to a star
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: b
+  name: baseline of a parallax
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: \kappa
+  name: constant of aberration
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \beta
+  name: ecliptic latitude
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: e
+  name: coefficient of restitution of a bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_e
+  name: standard uncertainty of the coefficient of restitution
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_0
+  name: standard uncertainty of the drop height
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_1
+  name: standard uncertainty of the bounce height
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: h_0
+  name: drop height of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: h_1
+  name: bounce height of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: v_t
+  name: terminal speed of a ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: "v'"
+  name: speed of a ball at the end of a bounce
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: x
+  name: squash of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: x_\mathrm{m}
+  name: largest squash of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: k
+  name: stiffness of the spring of a model ball
+  dim: M T^-2
+  unit: N/m
+  home: B1/03-bounces-and-collisions
+- symbol: b
+  name: constant of the damper of a model ball
+  dim: M T^-1
+  unit: N s/m
+  home: B1/03-bounces-and-collisions
+- symbol: \gamma
+  name: damping rate of a model ball
+  dim: T^-1
+  unit: 1/s
+  home: B1/03-bounces-and-collisions
+- symbol: K
+  name: constant of the Hertz law
+  dim: M L^-1/2 T^-2
+  unit: N m^-3/2
+  home: B1/03-bounces-and-collisions
+- symbol: Q
+  name: heat made in a ball
+  dim: M L^2 T^-2
+  unit: J
+  home: B1/03-bounces-and-collisions
+- symbol: T
+  name: temperature of a ball
+  dim: Θ
+  unit: K
+  home: B1/03-bounces-and-collisions
+- symbol: c
+  name: specific heat capacity of a ball
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: B1/03-bounces-and-collisions
+- symbol: a
+  name: rim speed of a spinning ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: u
+  name: slip speed of the bottom of a ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: \mu
+  name: coefficient of friction of a bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \kappa
+  name: ratio of the moment of inertia of a ball to mR^2
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: J
+  name: impulse on a bat
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_x
+  name: friction impulse of the floor
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_y
+  name: normal impulse of the floor
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_\mathrm{P}
+  name: impulse at the hand
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: L
+  name: length of a bat
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: q
+  name: distance of the hit from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: d
+  name: distance of the centre of mass of a bat from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: s
+  name: distance of the hit from the centre of mass of a bat
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: q_\mathrm{c}
+  name: distance of the centre of percussion from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: I_\mathrm{P}
+  name: moment of inertia of a bat about the hand
+  dim: M L^2
+  unit: kg m^2
+  home: B1/03-bounces-and-collisions
+- symbol: m_\mathrm{eff}
+  name: effective mass of a bat at the hit
+  dim: M
+  unit: kg
+  home: B1/03-bounces-and-collisions
+- symbol: r
+  name: mass ratio of two stacked balls
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: H
+  name: rise of the top ball of a stack
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: v_\mathrm{top}
+  name: speed of the top ball of a stack
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: \tau_n
+  name: time between two clicks of a bounce
+  dim: T
+  unit: s
+  home: B1/03-bounces-and-collisions
+- symbol: e_0
+  name: coefficient of restitution of the first bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: f_i
+  name: energy factor of nutrient i, the food energy of each gram
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: a
+  name: age of a person
+  dim: T
+  unit: s
+  home: B1/04-the-body-as-an-engine
+- symbol: s
+  name: constant for the sex in the formula of the basal rate
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: n
+  name: MET value of an activity
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \eta
+  name: muscle efficiency
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{Fr}
+  name: Froude number of a walk
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: T
+  name: temperature, a mean of the skin and the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{s}
+  name: temperature of the skin
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{a}
+  name: temperature of the air
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{w}
+  name: temperature of the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{wc}
+  name: wind chill
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{c}
+  name: convective heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{r}
+  name: radiative heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: \varepsilon
+  name: emissivity of the skin
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: L_\mathrm{v}
+  name: latent heat of evaporation of water
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: R_\mathrm{cl}
+  name: thermal resistance of the clothes
+  dim: M^-1 T^3 Θ
+  unit: m^2 K/W
+  home: B1/04-the-body-as-an-engine
+- symbol: \theta
+  name: air temperature in degrees Celsius, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: u
+  name: wind speed at 10 m in kilometres per hour, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: p
+  name: pressure of the blood
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: B1/04-the-body-as-an-engine
+- symbol: Q
+  name: volume flow rate, the cardiac output
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{RQ}
+  name: respiratory quotient
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: e_{\mathrm{O_2}}
+  name: energy set free by each litre of oxygen
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: B1/04-the-body-as-an-engine

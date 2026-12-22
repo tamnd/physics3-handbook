@@ -267,6 +267,174 @@ symbols:
     concept: harmonic-amplitude
     volume: F3/14-fourier-series
     local: false
+  # F4 Mathematical Methods for Physics II
+  # Chapter 1 reads the plane as the complex plane. Its letters are local to the chapter, so that u, v, w, Phi, phi
+  # and psi keep their meanings in the other volumes.
+  - latex: 'z'
+    macro: ""
+    meaning: complex variable; point of the plane z = x + iy
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: image of z under a map; w = u + iv
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: real part of a complex function
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: 'v'
+    macro: ""
+    meaning: imaginary part of a complex function
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: '\Phi'
+    macro: ""
+    meaning: complex potential
+    concept: complex-potential
+    volume: F4/01-analytic
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: potential of a plane field
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: '\psi'
+    macro: ""
+    meaning: stream function
+    concept: stream-function
+    volume: F4/01-analytic
+    local: true
+  # Chapter 2 integrates along paths in the complex plane. C is a path and p the order of a pole in the chapter.
+  - latex: 'C'
+    macro: ""
+    meaning: path in the complex plane
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\oint'
+    macro: ""
+    meaning: integral once round a closed path, counterclockwise
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'z_0'
+    macro: ""
+    meaning: point inside a closed path
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'f^{(n)}'
+    macro: ""
+    meaning: derivative of order n
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'a_n'
+    macro: ""
+    meaning: coefficient of (z - z_0)^n in a Laurent series
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: order of a pole
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\operatorname{Res}_{z_0} f'
+    macro: ""
+    meaning: residue of f at z_0
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'C_R'
+    macro: ""
+    meaning: closing half circle
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  # Chapter 2, second half: the response of a linear system and the Kramers-Kronig relations. G, J, n, kappa,
+  # S and omega_d are local to the chapter.
+  - latex: '\chi'
+    macro: ""
+    meaning: response function; chi = chi' - i chi''
+    concept: response-function
+    volume: F4/02-contour
+    local: false
+  - latex: '\chi'''
+    macro: ""
+    meaning: in-phase part of the response
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: '\chi'''''
+    macro: ""
+    meaning: absorbing part of the response
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'G'
+    macro: ""
+    meaning: answer to a kick of unit impulse
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'J'
+    macro: ""
+    meaning: impulse of a kick
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\omega_\mathrm{d}'
+    macro: ""
+    meaning: real part of a pole of the oscillator, sqrt(omega_0^2 - gamma^2)
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: refractive index
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\kappa'
+    macro: ""
+    meaning: extinction index
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\mathrm{P}\!\int'
+    macro: ""
+    meaning: principal value of an integral
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'S'
+    macro: ""
+    meaning: strength of a line
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\omega_\mathrm{p}'
+    macro: ""
+    meaning: plasma frequency
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'N_\mathrm{e}'
+    macro: ""
+    meaning: number of electrons in a unit volume
+    concept: ""
+    volume: F4/02-contour
+    local: false
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck

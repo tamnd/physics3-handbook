@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-06-absolute-apparent.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'Proxima': 'Proxima'
+'Wolf 359': 'Wolf 359'
+'Rigel': 'Rigel'
+'Deneb': 'Deneb'
+'Sirius': 'Sirius'
+'the 20 nearest': '20 sao gần nhất'
+'the 22 brightest': '22 sao sáng nhất'
+'A graph of absolute magnitude, from minus 8 at the top to 17 at the bottom, against apparent magnitude from minus 2 to 14. Four parallel lines rising to the left mark the distances 1, 10, 100 and 1000 parsecs, and a dashed level line marks the Sun at 4.81. The 20 nearest stars, filled blue dots, spread from Sirius at absolute magnitude 1.4 down to Proxima at 15.6 and Wolf 359 at 16.6, between the 1 and 10 parsec lines. The 22 brightest stars of the sky, hollow amber circles, all have apparent magnitudes between minus 1.5 and 1.5 but absolute magnitudes from 4.4 up to minus 7, Rigel and Deneb, between the 1 and 1000 parsec lines; short error bars show on Deneb, Betelgeuse and Antares.': 'Đồ thị cấp sao tuyệt đối, từ âm 8 ở trên cùng đến 17 ở dưới cùng, theo cấp sao biểu kiến từ âm 2 đến 14. Bốn đường song song đi lên về bên trái đánh dấu các khoảng cách 1, 10, 100 và 1000 parsec, và một đường ngang đứt nét đánh dấu Mặt Trời ở 4,81. 20 ngôi sao gần nhất, các chấm đặc màu xanh lam, trải từ Sirius ở cấp sao tuyệt đối 1,4 xuống Proxima ở 15,6 và Wolf 359 ở 16,6, giữa các đường 1 và 10 parsec. 22 ngôi sao sáng nhất của bầu trời, các vòng rỗng màu hổ phách, đều có cấp sao biểu kiến giữa âm 1,5 và 1,5 nhưng cấp sao tuyệt đối từ 4,4 lên đến âm 7, Rigel và Deneb, giữa các đường 1 và 1000 parsec; các thanh sai số ngắn hiện ra ở Deneb, Betelgeuse và Antares.'

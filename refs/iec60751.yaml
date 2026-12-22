@@ -1,0 +1,8 @@
+key: iec60751
+type: standard
+title: Industrial platinum resistance thermometers and platinum temperature sensors
+publisher: International Electrotechnical Commission
+year: 2022
+number: IEC 60751:2022
+open: false
+note: The standard curve of a Pt100 sensor, with the coefficients A = 3.9083e-3 per kelvin and B = -5.775e-7 per square kelvin above 0 degrees Celsius, and its classes of tolerance.

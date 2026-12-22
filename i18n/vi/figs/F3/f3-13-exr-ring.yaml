@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-13-exr-ring.py in Vietnamese.
+'$0.3$': '$0{,}3$'
+'$0.6$': '$0{,}6$'
+'$0.9$': '$0{,}9$'
+'$1.2$': '$1{,}2$'
+'$1.5$': '$1{,}5$'
+'$1.8$': '$1{,}8$'
+'$2.1$': '$2{,}1$'
+'A graph of the voltage in volts against the time from 0 to 2.1 milliseconds on a fine grid. The curve starts at a peak of 2 volts and swings about zero, seven full swings in all, each peak lower than the one before: about 1 volt at 0.9 milliseconds and 0.5 volts at 1.8 milliseconds.': 'Đồ thị hiệu điện thế, tính bằng vôn, theo thời gian từ 0 đến 2,1 mili giây trên một lưới mịn. Đường cong bắt đầu ở một đỉnh 2 vôn và dao động quanh không, tất cả bảy dao động trọn vẹn, mỗi đỉnh thấp hơn đỉnh trước: khoảng 1 vôn tại 0,9 mili giây và 0,5 vôn tại 1,8 mili giây.'

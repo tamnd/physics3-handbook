@@ -1,0 +1,52 @@
+# F2, chapter 5, fig:bdg-pencil. Finding the centre of mass of the phone with a round pencil, drawn from a rule, not
+# simulated. The phone, 160 mm long, lies in its bag from 20 mm to 180 mm below the top of the bag; the centre of mass
+# is at 96 mm. The slider x is the line of contact, from the top of the bag. The phone tips toward the side of the
+# centre of mass unless the contact is within +-2 mm of it. beyond = 96 mm - x is how far the centre of mass lies beyond
+# the contact, positive toward the bottom of the bag.
+inputs:
+  - key: x
+    label:
+      en: "Pencil from the top of the bag, <var>x</var> (mm)"
+      vi: "Bút chì cách đỉnh túi, <var>x</var> (mm)"
+    min: 60
+    max: 140
+    step: 0.5
+    start: 96
+readout:
+  - key: x
+    label: "<var>x</var>"
+    unit: "mm"
+    digits: 1
+  - key: beyond
+    label:
+      en: "centre of mass beyond the pencil"
+      vi: "khối tâm vượt quá bút chì"
+    unit: "mm"
+    digits: 1
+say:
+  balance:
+    en: "The pencil is {x} mm from the top of the bag, within 2 mm of the centre of mass, and the phone balances. Read d here."
+    vi: "Bút chì cách đỉnh túi {x} mm, trong khoảng 2 mm quanh khối tâm, và điện thoại cân bằng. Đọc d ở đây."
+  tips-bottom:
+    en: "The centre of mass lies {dist} mm beyond the pencil, toward the bottom of the bag: the weight turns the phone that way and it tips."
+    vi: "Khối tâm nằm vượt quá bút chì {dist} mm, về phía đáy túi: trọng lực làm điện thoại quay về phía đó và nó nghiêng."
+  tips-top:
+    en: "The centre of mass lies on the side of the top of the bag, {dist} mm from the pencil: the weight turns the phone that way and it tips."
+    vi: "Khối tâm nằm về phía đỉnh túi, cách bút chì {dist} mm: trọng lực làm điện thoại quay về phía đó và nó nghiêng."
+checks:
+  # the start, panel (a): the contact under the centre of mass, 96 mm
+  - in: {}
+    out: {x: 96, beyond: 0, say: balance}
+  # within 2 mm on either side the phone stays balanced
+  - in: {x: 97.5}
+    out: {beyond: -1.5, say: balance}
+  - in: {x: 94}
+    out: {beyond: 2, say: balance}
+  # 2.5 mm off: the centre of mass lies beyond the pencil toward the bottom of the bag, and the phone tips that way
+  - in: {x: 93.5}
+    out: {beyond: 2.5, dist: 2.5, say: tips-bottom}
+  - in: {x: 91}
+    out: {beyond: 5, dist: 5, say: tips-bottom}
+  # contact 5 mm below the centre of mass: it tips toward the top of the bag
+  - in: {x: 101}
+    out: {beyond: -5, dist: 5, say: tips-top}
