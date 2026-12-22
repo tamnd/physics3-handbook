@@ -20,7 +20,7 @@ The IAU nominal values of 2015 are units, not measurements. Prša and his collea
 
 The lower value of the TIM moved the climate models too. Kopp and Lean explain the evidence for $\qty{1360.8}{W/m^2}$ and what a shift of $\qty{4.6}{W/m^2}$ in the input of the models means for them [@kopp2011]. The record of TSIS-1 continues that of SORCE, with an overlap of two years in which the two were compared [@kopp2021].
 
-Before the cause of the difference of 0.35 percent was found, Butler and his colleagues listed the ways in which the radiometers of different missions could disagree, from the apertures to the cavities, and proposed to compare them in one laboratory [@butler2008]. The tests that followed found the scattered light of @sec:str-solar-constant [@kopp2011].
+Before the cause of the difference of 0.34 percent was found, Butler and his colleagues listed the ways in which the radiometers of different missions could disagree, from the apertures to the cavities, and proposed to compare them in one laboratory [@butler2008]. The tests that followed found the scattered light of @sec:str-solar-constant [@kopp2011].
 
 The lead isochron is still the clock for the oldest solids. Connelly and his colleagues dated the white inclusions of meteorites with lead-lead ages corrected for the measured ratio $k$ of uranium-238 to uranium-235 of each sample [@connelly2012]. The zircons of the Jack Hills in Western Australia are dated with the uranium-lead clock in each grain [@wilde2001].
 
@@ -34,7 +34,7 @@ The lead isochron is still the clock for the oldest solids. Connelly and his col
 ## Talk about it
 
 - The solar constant changes by 0.1 percent over a cycle and by 7 percent over the year as seen from the Earth. Is "constant" a good name? What name would you give it?
-- Two good instruments differed by 0.34 percent, seven times their uncertainties. How would you decide which one to trust before the laboratory tests?
+- Two good instruments differed by 0.34 percent, nine times the uncertainty of the newer one. How would you decide which one to trust before the laboratory tests?
 - A nominal value is fixed and never changes, while a measurement improves. Why would astronomers want both?
 - The Sun gives out less power for each kilogram than a person. Why does it feel so hot?
 - Kelvin was right in his physics and wrong in his answer. What did he not know? Is there a lesson for physics today?

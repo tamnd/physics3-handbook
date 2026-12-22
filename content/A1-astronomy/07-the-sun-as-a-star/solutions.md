@@ -73,7 +73,7 @@ title: Solutions
 :::
 
 ::: answer exr:str-earth-share
-(a) About $\qty{3.4e3}{s}$, an hour. (b) For example: the Earth reflects about 30 percent of the sunlight, the air takes in a part, and most of the light falls on the oceans or at night on the other side, and no panel turns it all into useful energy.
+(a) About $\qty{3.4e3}{s}$, an hour. (b) For example: the Earth reflects about 30 percent of the sunlight, the air takes in a part, and most of the rest falls on the oceans, and no panel turns it all into useful energy.
 :::
 
 ::: solution exr:str-earth-share

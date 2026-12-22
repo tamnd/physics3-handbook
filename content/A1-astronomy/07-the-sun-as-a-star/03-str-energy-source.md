@@ -99,7 +99,7 @@ Eddington knew where the energy could come from, but not how. Two protons repel 
 ::: check chk:str-energy-source
 1. In @eq:str-isochron, what is the slope of the line for a body that formed a short time ago, with $t$ near zero?
 2. Why does the lead of iron meteorites mark the start of the line?
-3. Coal gives $\qty{3e7}{J/kg}$. How many joules is that for each atom of carbon, in electronvolts? Take the mass of a carbon atom as $12\,m_\mathrm{u}$.
+3. Coal gives $\qty{3e7}{J/kg}$. How much energy is that for each atom of carbon, in joules and in electronvolts? Take the mass of a carbon atom as $12\,m_\mathrm{u}$.
 4. By how much does the Kelvin-Helmholtz time change if a star of the same mass and radius is ten times as luminous?
 5. Why could the shrinking of the Sun by $\qty{74}{m}$ a year not be seen in the nineteenth century?
 6. How much mass does the Sun turn into energy each second?
