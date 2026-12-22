@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/02-light-and-fast-particles/solutions.md
-source_hash: "TODO"
+source_hash: "5c027e23"
 translator: agent
 reviewed_by: ""
 ---

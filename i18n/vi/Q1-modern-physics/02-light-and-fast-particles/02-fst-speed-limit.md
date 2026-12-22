@@ -1,7 +1,7 @@
 ---
 title: Giới hạn của tốc độ
 source: content/Q1-modern-physics/02-light-and-fast-particles/02-fst-speed-limit.md
-source_hash: "TODO"
+source_hash: "7bfbdcc4"
 translator: agent
 reviewed_by: ""
 ---

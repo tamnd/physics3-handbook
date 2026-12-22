@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/02-light-and-fast-particles/notes.md
-source_hash: "TODO"
+source_hash: "b66dd647"
 translator: agent
 reviewed_by: ""
 ---

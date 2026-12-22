@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng mang động lượng
 source: content/Q1-modern-physics/02-light-and-fast-particles/01-fst-momentum-of-light.md
-source_hash: "TODO"
+source_hash: "791d3936"
 translator: agent
 reviewed_by: ""
 ---

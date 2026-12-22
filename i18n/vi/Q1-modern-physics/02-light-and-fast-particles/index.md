@@ -1,7 +1,7 @@
 ---
 title: Năng lượng và động lượng của ánh sáng và của các hạt nhanh
 source: content/Q1-modern-physics/02-light-and-fast-particles/index.md
-source_hash: "TODO"
+source_hash: "6eb1e2f5"
 translator: agent
 reviewed_by: ""
 ---

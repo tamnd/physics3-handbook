@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/02-light-and-fast-particles/summary.md
-source_hash: "TODO"
+source_hash: "f6a50963"
 translator: agent
 reviewed_by: ""
 ---

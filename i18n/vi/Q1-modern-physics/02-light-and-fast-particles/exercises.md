@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/02-light-and-fast-particles/exercises.md
-source_hash: "TODO"
+source_hash: "f7902fe0"
 translator: agent
 reviewed_by: ""
 ---

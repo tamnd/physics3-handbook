@@ -1,7 +1,7 @@
 ---
 title: Hệ thức giữa năng lượng và động lượng
 source: content/Q1-modern-physics/02-light-and-fast-particles/04-fst-energy-momentum.md
-source_hash: "TODO"
+source_hash: "4c536aa3"
 translator: agent
 reviewed_by: ""
 ---
