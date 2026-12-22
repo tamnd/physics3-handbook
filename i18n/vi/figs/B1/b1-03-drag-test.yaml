@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-03-drag-test.py in Vietnamese.
+'no air': 'không có không khí'
+'drag': 'có lực cản'
+? 'A graph of the bounce height h 1 in millimetres, from 200 to 310, against e from 0.85 to 1. Two rising lines, close to straight: the upper one, marked no air, goes from about 220 to 305, and the lower one, marked drag, goes from about 205 to 281. A grey band runs across from 240 to 260. A dashed line at 250 meets the upper line at a dot and the lower line at a dot. Dashed lines go down from the dots to the e axis and are labelled 0.905 and 0.941.'
+: 'Một đồ thị của độ cao nảy h 1 tính bằng milimét, từ 200 tới 310, theo e từ 0,85 tới 1. Hai đường đi lên, gần như thẳng: đường trên, ghi không có không khí, đi từ khoảng 220 tới 305, và đường dưới, ghi có lực cản, đi từ khoảng 205 tới 281. Một dải xám chạy ngang từ 240 tới 260. Một đường nét đứt ở 250 gặp đường trên ở một chấm và đường dưới ở một chấm. Các đường nét đứt đi xuống từ các chấm tới trục e và được ghi 0,905 và 0,941.'
