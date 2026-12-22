@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: kích thước của Mặt Trời qua một lỗ kim"
 source: content/F1-estimation-scaling-and-dimensional-analysis/02-orders-of-magnitude/05-oom-pinhole-lab.md
-source_hash: "ec06a806"
+source_hash: "97dd243a"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Mặt Trời có bề ngang $10^{9}$ m, trên nấc của thang độ dài nằm giữa Trái Đất và quỹ đạo của Trái Đất. Bài thực hành này tìm nấc đó bằng một cái kim, một mảnh giấy nhôm và một cây thước. Một lỗ nhỏ tạo ra một ảnh của Mặt Trời trên một tấm bìa. Ảnh có bề ngang vài milimét, và kích thước của nó cho góc trông của Mặt Trời trên bầu trời. Cùng với khoảng cách đến Mặt Trời, góc đó cho đường kính.
+Mặt Trời có bề ngang $10^{9}$ m, trên nấc của thang độ dài nằm giữa Trái Đất và quỹ đạo của Trái Đất. Bài thực hành này tìm nấc đó bằng một cái kim, một mảnh giấy nhôm và một cây thước.
 
 ## Các tam giác đồng dạng
 
@@ -71,8 +71,8 @@ Hệ số góc là góc trông: $\theta = 9.10 \times 10^{-3}$ rad. Với $r = 1
 $$ D = \theta r = (1.361 \pm 0.040) \times 10^{9} \ \mathrm{m} . $$
 Đường kính thật là $2 R_\odot = 1.391 \times 10^{9}$ m. Kết quả bằng 0,978 lần giá trị đó, và chênh lệch nhỏ hơn một độ bất định. Hệ số góc và tung độ gốc của một đường khớp có sai số tương quan, ở đây với hệ số tương quan $-0.91$. Đường kính chỉ dùng hệ số góc, nên nó không cần số hạng hiệp phương sai. Một giá trị của $d$ dự đoán ở một khoảng cách từ cả hai đại lượng thì sẽ cần số hạng đó.
 
-Tỉ số đơn lẻ ở 1,00 m, 10,0 mm/m, cho $1.50 \times 10^{9}$ m, lớn quá 8 %. Đường khớp loại bỏ sai số của lỗ kim. Đó là lí do bài thực hành dùng bốn khoảng cách.
+Tỉ số đơn lẻ ở 1,00 m, 10,0 mm/m, cho $1.50 \times 10^{9}$ m, lớn quá 8 %. Đường khớp loại bỏ sai số của lỗ kim.
 
 *Tờ giấy.* Chồng 100 tờ dày 10,4 mm (mô phỏng), nên một tờ dày 0,104 mm, tức là $1.04 \times 10^{-4}$ m. Một ram 500 tờ giấy văn phòng dày gần 50 mm, tức là 0,10 mm mỗi tờ, nên số đọc phù hợp. Cùng mẹo đó đo được mọi vật mỏng mà bạn có thể xếp chồng hay đếm. Ví dụ là một đồng xu, một sợi tóc quấn quanh một cây bút chì, hay các hạt gạo xếp thành một hàng.
 
-*Bài thực hành cho thấy gì.* Một cái kim và một cây thước đạt tới nấc $10^{9}$ m với sai lệch trong khoảng 3 %. Phương pháp có hai phần sẽ lặp lại trong tập sách này. Các tam giác đồng dạng biến một độ dài mà bạn không với tới thành một tỉ số mà bạn đo được. Một đường khớp ở nhiều khoảng cách tách đại lượng mà bạn cần khỏi một sai số không đổi của bộ dụng cụ.
+*Bài thực hành cho thấy gì.* Một cái kim và một cây thước đạt tới nấc $10^{9}$ m với sai lệch trong khoảng 3 %. Các tam giác đồng dạng biến một độ dài mà bạn không với tới thành một tỉ số mà bạn đo được. Một đường khớp ở nhiều khoảng cách tách đại lượng mà bạn cần khỏi một sai số không đổi của bộ dụng cụ.

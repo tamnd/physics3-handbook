@@ -1,7 +1,7 @@
 ---
 title: Các bậc độ lớn trong tự nhiên
 source: content/F1-estimation-scaling-and-dimensional-analysis/02-orders-of-magnitude/index.md
-source_hash: "736382c9"
+source_hash: "75c236d5"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Thang độ dài trên một trục logarit, từ proton đến vũ trụ quan s
 
 Một proton có bề ngang khoảng $10^{-15}$ m. Phần vũ trụ mà ta nhìn thấy có bề ngang khoảng $10^{27}$ m. Giữa hai giá trị đó là 42 thừa số mười, và mọi thứ bạn biết đều nằm trong khoảng ấy: nguyên tử, tế bào, con người, hành tinh, ngôi sao và thiên hà. Một cây thước có các bước bằng nhau không thể cho thấy tất cả chúng. Nếu một proton dài 1 mm trên cây thước đó, cây thước sẽ dài $10^{39}$ m. Vì vậy vật lí dùng một cây thước loại khác, trên đó mỗi bước là một thừa số mười. Trên thước này, proton và vũ trụ nằm vừa trên một trang, như ở @fig:oom-opening.
 
-Cây thước của các lũy thừa của mười là chỗ tự nhiên cho các ước lượng của Chương 1. Một ước lượng đúng trong phạm vi một thừa số vài lần, nên câu hỏi đầu tiên của nó là lũy thừa của mười, không phải các chữ số. Khối lượng không khí trong một phòng là 2 kg, 200 kg hay 20 tấn? Mỗi đáp số là một nấc khác nhau của một cái thang. Chương này dựng các thang của độ dài, thời gian, khối lượng và năng lượng. Chương cũng chỉ cách đọc và vẽ các thang logarit mang chúng.
+Cây thước của các lũy thừa của mười là chỗ tự nhiên cho các ước lượng của Chương 1. Một ước lượng đúng trong phạm vi một thừa số vài lần, nên câu hỏi đầu tiên của nó là lũy thừa của mười, không phải các chữ số. Khối lượng không khí trong một phòng là 2 kg, 200 kg hay 20 tấn? Mỗi đáp số là một nấc khác nhau của một cái thang.
 
-Một số nấc của các thang không phải do ngẫu nhiên. Kích thước của một nguyên tử suy ra từ ba hằng số: khối lượng của electron, điện tích của nó và hằng số Planck. Các hằng số của hấp dẫn, của ánh sáng và của vật lí lượng tử cùng nhau cho một độ dài, một thời gian và một khối lượng. Chúng đánh dấu nơi các lí thuyết của ta dừng lại. Bạn gặp cả hai điều này trong chương, và phương pháp đằng sau chúng có ở Chương 4. Trong bài thực hành, bạn đo kích thước của Mặt Trời bằng một lỗ kim trên một mảnh giấy nhôm và một cây thước.
+Một số nấc của các thang không phải do ngẫu nhiên: kích thước của một nguyên tử và thang mà ở đó các lí thuyết của ta dừng lại suy ra từ các hằng số của tự nhiên. Phương pháp đằng sau chúng có ở Chương 4.
 
 Math 3.0 cho các quy tắc của lũy thừa và logarit ở math3:N1, Chương 16. Chương này dùng chúng cho những con số của tự nhiên.
 

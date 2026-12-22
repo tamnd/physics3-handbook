@@ -2,7 +2,7 @@
 title: "Lab: the size of the Sun with a pinhole"
 ---
 
-The Sun is $10^{9}$ m across, on the rung of the ladder of lengths between the Earth and the orbit of the Earth. This lab finds that rung with a pin, a piece of foil and a ruler. A small hole makes an image of the Sun on a card. The image is a few millimetres across, and its size gives the angle of the Sun in the sky. With the distance to the Sun, the angle gives the diameter.
+The Sun is $10^{9}$ m across, on the rung of the ladder of lengths between the Earth and the orbit of the Earth. This lab finds that rung with a pin, a piece of foil and a ruler.
 
 ## The similar triangles
 
@@ -67,8 +67,8 @@ The slope is the angle: $\theta = 9.10 \times 10^{-3}$ rad. With $r = 1.496 \tim
 $$ D = \theta r = (1.361 \pm 0.040) \times 10^{9} \ \mathrm{m} . $$
 The true diameter is $2 R_\odot = 1.391 \times 10^{9}$ m. The result is 0.978 of it, and the difference is less than one uncertainty. The slope and the intercept of a fit have correlated errors, here with the correlation $-0.91$. The diameter uses the slope only, so it needs no covariance term. A value of $d$ predicted at one distance from both would need it.
 
-The single ratio at 1.00 m, 10.0 mm/m, gives $1.50 \times 10^{9}$ m, 8 % too large. The fit removes the error of the pinhole. That is why the lab uses four distances.
+The single ratio at 1.00 m, 10.0 mm/m, gives $1.50 \times 10^{9}$ m, 8 % too large. The fit removes the error of the pinhole.
 
 *The sheet.* The stack of 100 sheets was 10.4 mm thick (simulated), so one sheet is 0.104 mm, or $1.04 \times 10^{-4}$ m. A ream of 500 sheets of office paper is near 50 mm, or 0.10 mm a sheet, so the reading agrees. The same trick measures any thin thing that you can stack or count: a coin, a hair wound on a pencil, or a grain of rice in a line.
 
-*What the lab shows.* A pin and a ruler reach the rung of $10^{9}$ m to within 3 %. The method has two parts that recur in this volume. Similar triangles turn a length that you cannot reach into a ratio that you can measure. A fit at several distances separates the quantity that you want from a constant error of the kit.
+*What the lab shows.* A pin and a ruler reach the rung of $10^{9}$ m to within 3 %. Similar triangles turn a length that you cannot reach into a ratio that you can measure. A fit at several distances separates the quantity that you want from a constant error of the kit.
