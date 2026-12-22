@@ -27,9 +27,9 @@ ALT = ("Two graphs, one above the other, with the mass m in kilograms on a log a
        "upper graph has the power P in watts on a log axis from 0.5 to 700. Ten black dots and three hollow dots rise "
        "from about 1 W at 0.15 kg, marked ring dove, through hen and man, to about 400 W at 679 kg, marked steer. "
        "They lie close to a straight line in the accent marked fit. A dashed grey line marked slope 2/3 lies above "
-       "the dots at the ends and below them in the middle. The lower graph has the residual from minus 0.3 to 0.3. "
-       "The dots of the fit stay within 0.06 of zero. Grey crosses for the line of slope 2/3 go from about plus 0.2 "
-       "at the small birds down to minus 0.1 near 1 kg and back up to about plus 0.2 at the steers.")
+       "the dots at the small masses and below them at the large masses. The lower graph has the residual from "
+       "minus 0.3 to 0.3. The dots of the fit stay within about 0.06 of zero. Grey crosses for the line of slope 2/3 "
+       "lie near minus 0.1 up to 2 kg, near zero at the dogs, and between plus 0.02 and plus 0.17 above 40 kg.")
 
 
 @figure("f1-08-kleiber", size=(FULL, 3.6), alt=ALT)

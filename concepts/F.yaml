@@ -167,19 +167,20 @@
 - id: allometric-scaling
   term:
     en: allometric scaling
-  home: F1/08-biological-scaling
+    vi: tỉ lệ dị tốc
+  home: F1/08-biological-scaling/01-bio-allometry
   prerequisites: [isometric-scaling]
 - id: metabolic-rate
   term:
     en: metabolic rate
     vi: tốc độ trao đổi chất
-  home: F1/08-biological-scaling
+  home: F1/08-biological-scaling/02-bio-kleiber
   prerequisites: []
 - id: kleiber-law
   term:
     en: Kleiber's law
     vi: định luật Kleiber
-  home: F1/08-biological-scaling
+  home: F1/08-biological-scaling/02-bio-kleiber
   prerequisites: [allometric-scaling, metabolic-rate]
 - id: power-law
   term:
