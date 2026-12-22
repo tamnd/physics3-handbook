@@ -1,0 +1,7 @@
+title: Motion in two dimensions
+budget: 32
+concepts: [scalar, vector, vector-sum, perpendicular-parts, relative-velocity-s14, projectile, range-of-a-projectile-s14]
+figures: [s14-05-opening, s14-05-predict, s14-05-map-walk, s14-05-head-to-tail, s14-05-subtract, s14-05-walk-345, s14-05-grid-parts, s14-05-direction, s14-05-boat, s14-05-plane, s14-05-rain, s14-05-two-balls, s14-05-xy-time, s14-05-range-height, s14-05-parabola, s14-05-landing-velocity, s14-05-folio, s14-05-lab-setup, s14-05-lab-graph, s14-05-mis-tube, s14-05-exr-two-arrows, s14-05-exr-orienteering, s14-05-exr-rain-streaks, s14-05-exr-strobe, s14-05-exr-stairs, s14-05-exr-folio, s14-05-exr-swim, s14-05-exr-lab-second]
+sims: []
+data: [galileo-folio-116v]
+sources: [drake1973, naylor1976, galilei1914, newton1999, crowe1967, mccloskey1980, ling2016]
