@@ -1,7 +1,7 @@
 ---
 title: Số liệu từ cảm biến
 source: content/M1-mechanics/01-describing-motion/06-sensor-data.md
-source_hash: "35f9801a"
+source_hash: "38ca2134"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ Gia tốc của một chiếc điện thoại trong một cú chạm kéo dài \
 
 ## Đạo hàm của số liệu có nhiễu {#sec:derivatives-of-noisy-data}
 
-Từ một danh sách vị trí $x_k$, bạn tính được vận tốc bằng một hiệu. [Sai phân tiến]{.idx} $(x_{k+1} - x_k)/\Delta t$ là hệ số góc của một cát tuyến. Nó cho vận tốc ở giữa bước chứ không phải tại $t_k$, nên khi gia tốc không đổi, nó sai tại $t_k$ một lượng $\tfrac12 a\,\Delta t$. Sai phân trung tâm của @eq:central-difference dùng hai mẫu nằm hai bên, $v_k \approx (x_{k+1} - x_{k-1})/(2\,\Delta t)$. Khi đó mẫu đang xét nằm ở chính giữa, và với gia tốc không đổi, vận tốc tại $t_k$ là chính xác, như @exr:central-difference-exact chỉ ra. Còn gia tốc thì lấy từ sai phân cấp hai, $a_k \approx (x_{k+1} - 2x_k + x_{k-1})/\Delta t^2$.
+Từ một danh sách vị trí $x_k$, bạn tính được vận tốc bằng một hiệu. [Sai phân tiến]{.idx} $(x_{k+1} - x_k)/\Delta t$ là hệ số góc của một cát tuyến. Nó cho vận tốc ở giữa bước chứ không phải tại $t_k$, nên khi gia tốc không đổi, nó sai tại $t_k$ một lượng $\tfrac12 a\,\Delta t$. Sai phân trung tâm của @eq:central-difference dùng hai mẫu nằm hai bên, $v_k \approx (x_{k+1} - x_{k-1})/(2\,\Delta t)$. Khi đó mẫu đang xét nằm ở chính giữa, và với gia tốc không đổi, vận tốc tại $t_k$ là chính xác, như @exr:central-difference-exact chỉ ra. Còn gia tốc thì lấy từ sai phân bậc hai, $a_k \approx (x_{k+1} - 2x_k + x_{k-1})/\Delta t^2$.
 
 Sai số của vị trí ảnh hưởng thế nào đến vận tốc? Giả sử các sai số là ngẫu nhiên, có độ lệch chuẩn $\sigma_x$, và độc lập giữa các mẫu. Hiệu của hai vị trí có sai số $\sqrt2\,\sigma_x$, rồi ta chia nó cho $\Delta t$, nên bước càng ngắn thì sai số càng lớn. Với sai phân tiến,
 $$ \sigma_v = \frac{\sqrt2\,\sigma_x}{\Delta t}. $$ {#eq:derivative-noise}
-Lấy một video 240 khung hình mỗi giây, trong đó bạn xác định vị trí quả bóng chính xác đến \qty{1}{mm}. Các khung hình kề nhau cho vận tốc có sai số $\sqrt2 \times \qty{1}{mm} \times \qty{240}{s^-1} = \qty{0.34}{m/s}$, tức là lớn so với tốc độ của quả bóng, \qty{3}{m/s}. Nếu lấy các bước 10 khung hình, sai số giảm còn \qty{0.034}{m/s}. Sai phân cấp hai còn tệ hơn, vì nó chia cho $\Delta t$ hai lần. Sai số của nó là $\sqrt6\,\sigma_x/\Delta t^2$, tức $\qty{141}{m/s^2}$ với các khung hình kề nhau và $\qty{1.4}{m/s^2}$ với các bước 10 khung hình.
+Lấy một video 240 khung hình mỗi giây, trong đó bạn xác định vị trí quả bóng chính xác đến \qty{1}{mm}. Các khung hình kề nhau cho vận tốc có sai số $\sqrt2 \times \qty{1}{mm} \times \qty{240}{s^-1} = \qty{0.34}{m/s}$, tức là lớn so với tốc độ của quả bóng, \qty{3}{m/s}. Nếu lấy các bước 10 khung hình, sai số giảm còn \qty{0.034}{m/s}. Sai phân bậc hai còn tệ hơn, vì nó chia cho $\Delta t$ hai lần. Sai số của nó là $\sqrt6\,\sigma_x/\Delta t^2$, tức $\qty{141}{m/s^2}$ với các khung hình kề nhau và $\qty{1.4}{m/s^2}$ với các bước 10 khung hình.
 
 Vậy sao không luôn lấy bước dài? Vì bước dài làm giảm nhiễu, nhưng lại làm tăng sai số của cát tuyến. Bước tốt nhất nằm ở giữa, và một phân tích tốt luôn nói rõ đã dùng bước nào. @fig:numeric-derivative-noise vẽ kết quả của một bước ngắn và một bước dài cho một lần rơi mô phỏng. Dù chọn bước nào, lấy đạo hàm của số liệu đo cũng làm nhiễu lớn lên.
 

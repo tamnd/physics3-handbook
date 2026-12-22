@@ -1,7 +1,7 @@
 ---
 title: Rơi tự do
 source: content/M1-mechanics/01-describing-motion/05-free-fall.md
-source_hash: "f205fe81"
+source_hash: "53518221"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

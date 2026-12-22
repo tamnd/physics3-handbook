@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: thang máy và viên bi rơi"
 source: content/M1-mechanics/01-describing-motion/07-lab.md
-source_hash: "e145f7cd"
+source_hash: "7e166d56"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

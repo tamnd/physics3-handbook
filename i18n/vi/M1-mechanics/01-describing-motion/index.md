@@ -1,7 +1,7 @@
 ---
 title: Mô tả chuyển động
 source: content/M1-mechanics/01-describing-motion/index.md
-source_hash: "1e613ef6"
+source_hash: "ce577858"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

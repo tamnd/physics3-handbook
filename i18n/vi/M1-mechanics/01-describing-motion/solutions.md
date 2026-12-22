@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Độ dịch chuyển là $\qty{30}{km} - \qty{10}{km} = \qty{20}{km}$ về phía bắc trong \qty{0.5}{h}, nên vận tốc trung bình là $+\qty{40}{km/h}$, hướng về phía bắc. Quãng đường đi được là \qty{40}{km}, nên tốc độ trung bình là \qty{80}{km/h}.
 2. $v = \mathrm{d}x/\mathrm{d}t = 4 - 2t$, tính bằng m/s. Lúc \qty{1}{s}, $v = \qty{2}{m/s}$; lúc \qty{3}{s}, $v = -\qty{2}{m/s}$. Chất điểm đứng yên tại $t = \qty{2}{s}$, khi nó quay đầu tại $x = \qty{4}{m}$.
 3. $\qty{50}{m} / (\qty{9.58}{s} - \qty{5.47}{s}) = \qty{50}{m} / \qty{4.11}{s} = \qty{12.2}{m/s}$. Sai số \qty{0.028}{s} trên \qty{4.11}{s} là 0,7 phần trăm, tức \qty{0.08}{m/s}.
-4. $[d(\qty{0.40}{s}) - d(\qty{0.20}{s})] / \qty{0.20}{s} = (\qty{0.7848}{m} - \qty{0.1962}{m}) / 0{,}20\ \mathrm{s} = \qty{2.943}{m/s}$. Đây đúng là vận tốc $g t$. Giá trị trung bình về phía trước với cùng $\Delta t$, \qty{3.43}{m/s}, lớn hơn 17 phần trăm.
+4. $[d(\qty{0.40}{s}) - d(\qty{0.20}{s})] / \qty{0.20}{s} = (\qty{0.7848}{m} - \qty{0.1962}{m}) / 0{,}20\ \mathrm{s} = \qty{2.943}{m/s}$. Đây đúng là vận tốc $g t$. Giá trị trung bình trên khoảng ngay sau đó với cùng $\Delta t$, \qty{3.43}{m/s}, lớn hơn 17 phần trăm.
 :::
 
 ::: answer chk:acceleration
@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:free-fall
 1. $d = \tfrac12 g t^2 = \tfrac12 \times \const{g} \times (\qty{2.0}{s})^2 = \qty{19.6}{m}$, khoảng \qty{20}{m}. Độ sâu thật nhỏ hơn, vì một phần của \qty{2.0}{s} là thời gian âm thanh đi lên. Với tốc độ âm thanh \qty{343}{m/s}, hòn đá rơi trong \qty{1.95}{s}, và độ sâu khoảng \qty{18.6}{m}.
 2. Quả bóng lên đến điểm cao nhất sau $\qty{8.0}{m/s} / \const{g} = \qty{0.82}{s}$. Điểm cao nhất ở trên bàn tay $(\qty{8.0}{m/s})^2 / (2 \times \const{g}) = \qty{3.3}{m}$.
-3. $g = 2H/t^2 = \qty{1.200}{m} / (\qty{0.348}{s})^2 = \qty{9.909}{m/s^2}$. Độ bất định tương đối là $2 \times 0{,}005/0{,}348 = 2{,}9$ phần trăm, và độ cao hầu như không thêm gì. Vậy $\delta g = \qty{0.28}{m/s^2}$, và $g = 9{,}9 \pm 0{,}3\ \mathrm{m/s^2}$.
+3. $g = 2H/t^2 = \qty{1.200}{m} / (\qty{0.348}{s})^2 = \qty{9.909}{m/s^2}$. Độ bất định tương đối là $2 \times 0{,}005/0{,}348 = 2{,}9$ phần trăm, còn độ cao hầu như không góp thêm gì. Vậy $\delta g = \qty{0.28}{m/s^2}$, và $g = 9{,}9 \pm 0{,}3\ \mathrm{m/s^2}$.
 4. Tốc độ có thứ nguyên $\mathrm{L\,T^{-1}}$. Tích $g h$ có thứ nguyên $\mathrm{L^2\,T^{-2}}$, nên $\sqrt{gh}$ là một tốc độ, và khối lượng không thể có mặt. Phương trình thứ ba của @eq:free-fall-equations với $v_{0y} = 0$ cho $v_y^2 = 2gh$, nên $C = \sqrt2$.
 :::
 
@@ -57,7 +57,7 @@ $+\qty{5.0}{m/s}$, $0$ và $-\qty{5.0}{m/s}$; độ dịch chuyển \qty{900}{m}
 :::
 
 ::: solution exr:cyclist-graph
-Mỗi vận tốc là độ dốc của một đoạn thẳng trên đồ thị. Đoạn đầu cho $\qty{1200}{m} / \qty{240}{s} = \qty{5.0}{m/s}$. Trong lúc chờ, độ dốc bằng không. Đoạn thứ ba cho $-\qty{300}{m} / \qty{60}{s} = -\qty{5.0}{m/s}$; dấu trừ cho biết bạn ấy đạp xe quay lại. Chuyến đi kết thúc lúc 7 phút tại $x = \qty{900}{m}$, nên độ dịch chuyển là \qty{900}{m}. Quãng đường là $\qty{1200}{m} + \qty{300}{m} = \qty{1500}{m}$. Vận tốc trung bình là $\qty{900}{m} / \qty{420}{s} = \qty{2.1}{m/s}$, nhỏ hơn tốc độ đạp xe của bạn ấy vì có lúc chờ và đoạn quay lại.
+Mỗi vận tốc là hệ số góc của một đoạn thẳng trên đồ thị. Đoạn đầu cho $\qty{1200}{m} / \qty{240}{s} = \qty{5.0}{m/s}$. Trong lúc chờ, hệ số góc bằng không. Đoạn thứ ba cho $-\qty{300}{m} / \qty{60}{s} = -\qty{5.0}{m/s}$; dấu trừ cho biết bạn ấy đạp xe quay lại. Chuyến đi kết thúc lúc 7 phút tại $x = \qty{900}{m}$, nên độ dịch chuyển là \qty{900}{m}. Quãng đường là $\qty{1200}{m} + \qty{300}{m} = \qty{1500}{m}$. Vận tốc trung bình là $\qty{900}{m} / \qty{420}{s} = \qty{2.1}{m/s}$, nhỏ hơn tốc độ đạp xe của bạn ấy vì có lúc chờ và đoạn quay lại.
 :::
 
 ::: answer exr:stopping-distance-wet
@@ -69,11 +69,11 @@ Tốc độ là $\qty{50}{km/h} = \qty{13.9}{m/s}$. Trong thời gian phản ứ
 :::
 
 ::: answer exr:integrate-6t
-$v = 3t^2 - 3$ và $x = t^3 - 3t$, theo đơn vị SI. Hạt đổi chiều tại $t = \qty{1}{s}$, ở $x = -\qty{2}{m}$.
+$v = 3t^2 - 3$ và $x = t^3 - 3t$, theo đơn vị SI. Chất điểm đổi chiều tại $t = \qty{1}{s}$, ở $x = -\qty{2}{m}$.
 :::
 
 ::: solution exr:integrate-6t
-Lấy tích phân một lần: $v(t) = -3 + \int_0^t 6t'\,\mathrm{d}t' = 3t^2 - 3$. Lấy tích phân lần nữa: $x(t) = \int_0^t (3t'^2 - 3)\,\mathrm{d}t' = t^3 - 3t$. Kiểm tra: $\mathrm{d}x/\mathrm{d}t = 3t^2 - 3$ và $\mathrm{d}v/\mathrm{d}t = 6t$. Hạt đổi chiều khi $v = 0$, tức là $t^2 = 1$ và $t = \qty{1}{s}$. Khi đó $x = 1 - 3 = -\qty{2}{m}$. Trước \qty{1}{s} hạt chuyển động theo chiều âm của $x$; sau \qty{1}{s} nó chuyển động theo chiều dương của $x$.
+Lấy tích phân một lần: $v(t) = -3 + \int_0^t 6t'\,\mathrm{d}t' = 3t^2 - 3$. Lấy tích phân lần nữa: $x(t) = \int_0^t (3t'^2 - 3)\,\mathrm{d}t' = t^3 - 3t$. Kiểm tra: $\mathrm{d}x/\mathrm{d}t = 3t^2 - 3$ và $\mathrm{d}v/\mathrm{d}t = 6t$. Chất điểm đổi chiều khi $v = 0$, tức là $t^2 = 1$ và $t = \qty{1}{s}$. Khi đó $x = 1 - 3 = -\qty{2}{m}$. Trước \qty{1}{s} chất điểm chuyển động theo chiều âm của $x$; sau \qty{1}{s} nó chuyển động theo chiều dương của $x$.
 :::
 
 ::: answer exr:dimensions
@@ -89,7 +89,7 @@ Khoảng \qty{60}{m} nếu mắt rời mặt đường \qty{2}{s}; từ \qty{30}
 :::
 
 ::: solution exr:eyes-off-the-road
-Số liệu đầu vào: \qty{100}{km/h} là \qty{28}{m/s}, và đọc một tin nhắn ngắn mất khoảng \qty{2}{s}, trong khoảng từ \qty{1}{s} đến \qty{4}{s}. Ô tô chuyển động với vận tốc không đổi, nên quãng đường là $\qty{28}{m/s} \times \qty{2}{s} \approx \qty{56}{m}$, tức khoảng \qty{60}{m} với một chữ số có nghĩa. Đó là nửa chiều dài một sân bóng đá, đi qua mà không nhìn đường.
+Số liệu đầu vào: \qty{100}{km/h} là \qty{28}{m/s}, và đọc một tin nhắn ngắn mất khoảng \qty{2}{s}, trong khoảng từ \qty{1}{s} đến \qty{4}{s}. Ô tô chuyển động với vận tốc không đổi, nên quãng đường là $\qty{28}{m/s} \times \qty{2}{s} \approx \qty{56}{m}$, tức khoảng \qty{60}{m} với một chữ số có nghĩa. Như vậy xe chạy hết nửa chiều dài một sân bóng đá trong khi người lái không nhìn đường.
 :::
 
 ::: answer exr:bolt-ends
@@ -105,7 +105,7 @@ Quả bóng chạm đất \qty{3.04}{s} sau khi ném, với tốc độ \qty{19.
 :::
 
 ::: solution exr:balcony-throw
-Với $y_0 = \qty{15}{m}$, $v_0 = \qty{10}{m/s}$ và $a = -g$: $y = 15 + 10t - 4{,}905t^2$. Đặt $y = 0$ và giải phương trình bậc hai: $t = (\qty{10}{m/s} + \sqrt{(\qty{10}{m/s})^2 + 2 \times \const{g} \times \qty{15}{m}})/\const{g} = (\qty{10}{m/s} + \qty{19.86}{m/s})/\const{g} = \qty{3.04}{s}$. Nghiệm còn lại âm và không có ý nghĩa ở đây. Tốc độ suy ra từ $v^2 = v_0^2 + 2a(y - y_0) = (\qty{10}{m/s})^2 + 2 \times \const{g} \times \qty{15}{m} = \qty{394}{m^2/s^2}$, nên $\lvert v \rvert = \qty{19.9}{m/s}$. Đồ thị $y$-$t$ là một parabol có đỉnh tại $t = \qty{10}{m/s} / \const{g} = \qty{1.02}{s}$ và $y = 15 + 100/19{,}62 = \qty{20.1}{m}$. Đồ thị $v$-$t$ là một đường thẳng đi từ $+10$ đến $-\qty{19.9}{m/s}$ với độ dốc $-g$.
+Với $y_0 = \qty{15}{m}$, $v_0 = \qty{10}{m/s}$ và $a = -g$: $y = 15 + 10t - 4{,}905t^2$. Đặt $y = 0$ và giải phương trình bậc hai: $t = (\qty{10}{m/s} + \sqrt{(\qty{10}{m/s})^2 + 2 \times \const{g} \times \qty{15}{m}})/\const{g} = (\qty{10}{m/s} + \qty{19.86}{m/s})/\const{g} = \qty{3.04}{s}$. Nghiệm còn lại âm và không có ý nghĩa ở đây. Tốc độ suy ra từ $v^2 = v_0^2 + 2a(y - y_0) = (\qty{10}{m/s})^2 + 2 \times \const{g} \times \qty{15}{m} = \qty{394}{m^2/s^2}$, nên $\lvert v \rvert = \qty{19.9}{m/s}$. Đồ thị $y$-$t$ là một parabol có đỉnh tại $t = \qty{10}{m/s} / \const{g} = \qty{1.02}{s}$ và $y = 15 + 100/19{,}62 = \qty{20.1}{m}$. Đồ thị $v$-$t$ là một đường thẳng đi từ $+10$ đến $-\qty{19.9}{m/s}$ với hệ số góc $-g$.
 :::
 
 ::: answer exr:two-trains
@@ -113,7 +113,7 @@ Hai tàu gặp nhau \qty{272.5}{s} sau khi tàu A rời ga, cách P \qty{6.81}{k
 :::
 
 ::: solution exr:two-trains
-Chọn $t = 0$ khi tàu A rời P, và trục $x$ từ P hướng về Q. Khi đó $x_A = 25t$, và với $t \ge \qty{60}{s}$, $x_B = 10\,000 - 15(t - 60)$, tính bằng mét và giây. Hai tàu gặp nhau khi $x_A = x_B$: $25t = 10\,900 - 15t$, nên $t = \qty{272.5}{s}$ và $x = \qty{6812}{m}$. Trên đồ thị $x$-$t$, tàu A là một đường thẳng đi lên từ gốc tọa độ với độ dốc \qty{25}{m/s}. Tàu B nằm ngang tại \qty{10}{km} đến \qty{60}{s} rồi đi xuống với độ dốc $-\qty{15}{m/s}$. Giao điểm của hai đường là chỗ gặp nhau.
+Chọn $t = 0$ khi tàu A rời P, và trục $x$ từ P hướng về Q. Khi đó $x_A = 25t$, và với $t \ge \qty{60}{s}$, $x_B = 10\,000 - 15(t - 60)$, tính bằng mét và giây. Hai tàu gặp nhau khi $x_A = x_B$: $25t = 10\,900 - 15t$, nên $t = \qty{272.5}{s}$ và $x = \qty{6812}{m}$. Trên đồ thị $x$-$t$, tàu A là một đường thẳng đi lên từ gốc tọa độ với hệ số góc \qty{25}{m/s}. Tàu B nằm ngang tại \qty{10}{km} đến \qty{60}{s} rồi đi xuống với hệ số góc $-\qty{15}{m/s}$. Giao điểm của hai đường là chỗ gặp nhau.
 :::
 
 ::: answer exr:lift-record
@@ -169,11 +169,11 @@ Mô hình: bàn tay cho quả bóng một gia tốc không đổi từ trạng t
 :::
 
 ::: solution exr:phone-on-the-floor
-(a) Đặt $X = \sqrt{H}$: 0,6325, 0,8367, 1,0000, 1,1180 và 1,2247 tính bằng $\sqrt{\mathrm{m}}$. Phép khớp bình phương tối thiểu cho $\beta = 0{,}4448 \pm 0{,}0028\ \mathrm{s/\sqrt{m}}$ và $\tau = 0{,}009 \pm 0{,}003\ \mathrm{s}$, với độ bất định lấy từ độ phân tán của năm điểm quanh đường thẳng. Khi đó $g = 2/\beta^2 = \qty{10.11}{m/s^2}$ và $\delta g = g \times 2\,\delta\beta/\beta = \qty{0.13}{m/s^2}$.
+(a) Đặt $X = \sqrt{H}$: 0,6325; 0,8367; 1,0000; 1,1180 và 1,2247, tính bằng $\sqrt{\mathrm{m}}$. Phép khớp bình phương tối thiểu cho $\beta = 0{,}4448 \pm 0{,}0028\ \mathrm{s/\sqrt{m}}$ và $\tau = 0{,}009 \pm 0{,}003\ \mathrm{s}$, với độ bất định lấy từ độ phân tán của năm điểm quanh đường thẳng. Khi đó $g = 2/\beta^2 = \qty{10.11}{m/s^2}$ và $\delta g = g \times 2\,\delta\beta/\beta = \qty{0.13}{m/s^2}$.
 
 (b) Độ chênh lệch so với giá trị tại chỗ là $10{,}11 - 9{,}787 = \qty{0.32}{m/s^2}$, bằng 2,5 lần độ bất định chuẩn. Một độ chênh lệch ngẫu nhiên lớn như vậy là hiếm gặp, nên nhiều khả năng có một sai số hệ thống.
 
-(c) Điện thoại nằm trên sàn. Tiếng cách của thước phát ra ở độ cao $H$, và cần thời gian $H/(\qty{343}{m/s})$ để đến điện thoại. Tiếng chạm ván phát ra ngay cạnh điện thoại. Vậy đồng hồ bắt đầu muộn, và mỗi thời gian bị ngắn đi $H/(\qty{343}{m/s})$: \qty{1.2}{ms} ở \qty{0.4}{m} và \qty{4.4}{ms} ở \qty{1.5}{m}. Sai số này tăng theo $H$, nên nó làm đổi hệ số góc chứ không chỉ đổi tung độ gốc. Cộng $H/(\qty{343}{m/s})$ vào mỗi thời gian: 0,2922, 0,3820, 0,4569, 0,5116 và \qty{0.5574}{s}. Phép khớp mới cho $\beta = 0{,}4501 \pm 0{,}0029\ \mathrm{s/\sqrt{m}}$, $\tau = \qty{0.007}{s}$ và $g = 9{,}87 \pm 0{,}13\ \mathrm{m/s^2}$. Nó chênh với $\qty{9.787}{m/s^2}$ một lượng $\qty{0.08}{m/s^2}$, nhỏ hơn một độ bất định chuẩn. Khi điện thoại ở nửa độ cao, như bài thực hành yêu cầu, hai độ trễ triệt tiêu nhau.
+(c) Điện thoại nằm trên sàn. Tiếng cách của thước phát ra ở độ cao $H$, và cần thời gian $H/(\qty{343}{m/s})$ để đến điện thoại. Tiếng chạm ván phát ra ngay cạnh điện thoại. Vậy đồng hồ bắt đầu muộn, và mỗi thời gian bị ngắn đi $H/(\qty{343}{m/s})$: \qty{1.2}{ms} ở \qty{0.4}{m} và \qty{4.4}{ms} ở \qty{1.5}{m}. Sai số này tăng theo $H$, nên nó làm đổi hệ số góc chứ không chỉ đổi tung độ gốc. Cộng $H/(\qty{343}{m/s})$ vào mỗi thời gian: 0,2922; 0,3820; 0,4569; 0,5116 và \qty{0.5574}{s}. Phép khớp mới cho $\beta = 0{,}4501 \pm 0{,}0029\ \mathrm{s/\sqrt{m}}$, $\tau = \qty{0.007}{s}$ và $g = 9{,}87 \pm 0{,}13\ \mathrm{m/s^2}$. Nó chênh với $\qty{9.787}{m/s^2}$ một lượng $\qty{0.08}{m/s^2}$, nhỏ hơn một độ bất định chuẩn. Khi điện thoại ở nửa độ cao, như thí nghiệm yêu cầu, hai độ trễ triệt tiêu nhau.
 :::
 
 ::: answer exr:mean-speed-of-a-fall

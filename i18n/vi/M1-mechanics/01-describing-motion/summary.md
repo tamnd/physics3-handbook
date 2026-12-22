@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/M1-mechanics/01-describing-motion/summary.md
-source_hash: "f3e4b70d"
+source_hash: "a378ad0b"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ gia tốc
 source: content/M1-mechanics/01-describing-motion/04-motion-from-acceleration.md
-source_hash: "7c64c0f3"
+source_hash: "f5ff6890"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

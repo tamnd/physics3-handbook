@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/01-describing-motion/notes.md
-source_hash: "d194b97b"
+source_hash: "35c44f98"
 translator: agent:m1ch01
 reviewed_by: ""
 ---

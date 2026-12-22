@@ -1,7 +1,7 @@
 ---
 title: Vận tốc
 source: content/M1-mechanics/01-describing-motion/02-velocity.md
-source_hash: "f61191bf"
+source_hash: "13af146e"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -123,5 +123,5 @@ Xe trong @ex:cart. (a) Vận tốc $v(t)$ âm giữa \qty{2}{s} và \qty{6}{s}, 
 1. Một ô tô đi \qty{30}{km} về phía bắc trong 20 phút rồi \qty{10}{km} về phía nam trong 10 phút. Chọn chiều dương hướng về phía bắc. Tìm vận tốc trung bình và tốc độ trung bình của xe trong 30 phút đó, theo km/h.
 2. Một chất điểm có vị trí $x(t) = 4t - t^2$, với $x$ tính bằng mét và $t$ tính bằng giây. Tìm vận tốc của nó lúc \qty{1}{s} và lúc \qty{3}{s}. Khi nào nó đứng yên?
 3. Từ bảng ở @sec:position-and-time, tìm vận tốc trung bình của Bolt từ mốc \qty{50}{m} đến mốc \qty{100}{m}.
-4. Dùng sai phân trung tâm với $\Delta t = \qty{0.1}{s}$ để tìm vận tốc của quả bóng rơi lúc \qty{0.30}{s}. So sánh với giá trị trung bình về phía trước trong bảng.
+4. Dùng sai phân trung tâm với $\Delta t = \qty{0.1}{s}$ để tìm vận tốc của quả bóng rơi lúc \qty{0.30}{s}. So sánh với giá trị trung bình trên khoảng ngay sau thời điểm đó, cho trong bảng.
 :::
