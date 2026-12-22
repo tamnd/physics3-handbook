@@ -6,7 +6,7 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Khi đã biết kích thước của Trái Đất, người Hi Lạp hỏi tiếp Mặt Trăng và Mặt Trời ở xa bao nhiêu. Aristarchus ở Samos, vào khoảng năm 280 TCN, dùng trăng bán nguyệt và bóng của Trái Đất. Hipparchus, vào khoảng năm 130 TCN, dùng các lần thực. Khoảng cách tới Mặt Trăng mà họ tìm được khá sát, nhưng khoảng cách tới Mặt Trời thì quá nhỏ. Chúng ta đi theo cả hai lập luận và tìm chỗ mỗi lập luận thất bại. Mục này kết thúc với thị sai và tia laser.
+Khi đã biết kích thước của Trái Đất, người Hy Lạp hỏi tiếp Mặt Trăng và Mặt Trời ở xa bao nhiêu. Aristarchus ở Samos, vào khoảng năm 280 TCN, dùng trăng bán nguyệt và bóng của Trái Đất. Hipparchus, vào khoảng năm 130 TCN, dùng các lần thực. Khoảng cách tới Mặt Trăng mà họ tìm được khá sát, nhưng khoảng cách tới Mặt Trời thì quá nhỏ. Chúng ta đi theo cả hai lập luận và tìm chỗ mỗi lập luận thất bại. Mục này kết thúc với thị sai và tia laser.
 
 ## Góc nhỏ
 

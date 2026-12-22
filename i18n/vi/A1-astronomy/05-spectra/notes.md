@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/05-spectra/notes.md
-source_hash: "10132f87"
+source_hash: "56a8e4d6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Newton mô tả lăng kính của ông trong một bức thư mà Hội Hoàng gia in năm 1672 [@newton1672]. Dải màu trên bức tường của ông dài gấp khoảng năm lần bề rộng. Từ đó ông kết luận rằng ánh sáng trắng là "một hỗn hợp Không đồng nhất của các Tia có độ khúc xạ khác nhau".
 
-Năm 1860 Kirchhoff chứng minh rằng ở cùng nhiệt độ và cùng bước sóng, tỉ số giữa sự phát xạ và sự hấp thụ của một vật là như nhau với mọi vật [@kirchhoff1860]. Tỉ số này bằng sự phát xạ của vật đen. Vì thế việc đi tìm đường cong của vật đen bắt đầu từ định luật này.
+Năm 1860 Kirchhoff chứng minh rằng ở cùng nhiệt độ và cùng bước sóng, tỉ số giữa sự phát xạ và sự hấp thụ của một vật là như nhau với mọi vật [@kirchhoff1860]. Tỉ số này bằng sự phát xạ của vật đen, nên việc đi tìm đường cong của vật đen bắt đầu từ định luật này.
 
 Năm 1879, từ các phép đo của những người khác, Stefan tìm ra rằng công suất của vật nóng tăng theo lũy thừa bậc bốn của nhiệt độ tuyệt đối [@stefan1879]. Năm 1884 Boltzmann rút ra định luật này từ nhiệt động lực học và áp suất của ánh sáng [@boltzmann1884]. Rồi năm 1893 Wien chỉ ra rằng đỉnh của đường cong dịch chuyển theo $1/T$ [@wien1893].
 

@@ -6,12 +6,12 @@ Can you see the lines of this chapter for yourself? A box, a piece of a DVD and 
 
 ## The DVD at a slant
 
-Why tilt the DVD? A DVD stores its data along a spiral whose turns lie $d = \qty{740}{nm}$ apart, as in Q1. So a small piece of it acts as a grating of 1351 lines per millimetre (@sec:spc-prism-grating). Light that meets it at right angles leaves it at large angles. By @eq:spc-grating with $m = 1$, the green line of mercury at $\qty{546.1}{nm}$ leaves at $\qty{47.6}{°}$, and red light of $\qty{700}{nm}$ at $\qty{71.1}{°}$. A camera that faces the DVD square on sees none of it.
+The tilt follows from the way a DVD spreads light. A DVD stores its data along a spiral whose turns lie $d = \qty{740}{nm}$ apart, as in Q1. So a small piece of it acts as a grating of 1351 lines per millimetre (@sec:spc-prism-grating). Light that meets it at right angles leaves it at large angles. By @eq:spc-grating with $m = 1$, the green line of mercury at $\qty{546.1}{nm}$ leaves at $\qty{47.6}{°}$, and red light of $\qty{700}{nm}$ at $\qty{71.1}{°}$. A camera that faces the DVD square on sees none of it.
 
 So let the light of the slit come in at the angle $\alpha$ to the normal of the DVD, @fig:spc-lab-setup. The grating equation then gains a term.
 
 ::: derivation der:spc-lab-oblique (The grating at a slant)
-Take two neighbouring lines of the grating, a distance $d$ apart, and call A the one nearer the slit. The light of the slit reaches A first, ahead of its neighbour by the path $d\sin\alpha$. Light that leaves at the angle $\theta$ from the normal, tilted towards the side the light comes from, has a path from A shorter again, by $d\sin\theta$. The waves of all the lines add up when the whole lead is a whole number $m$ of wavelengths:
+Take two neighbouring lines of the grating, a distance $d$ apart, and call A the one nearer the slit. The light of the slit reaches A first, ahead of its neighbour by the path $d\sin\alpha$. Let the light leave at the angle $\theta$ from the normal, tilted towards the side the light comes from. Its path from A is then shorter again, by $d\sin\theta$. The waves of all the lines add up when the whole lead is a whole number $m$ of wavelengths:
 $$ d\,(\sin\alpha + \sin\theta) = m\lambda . $$ {#eq:spc-lab-oblique}
 An angle $\theta$ on the other side of the normal counts as negative. For $\alpha = 0$ this is @eq:spc-grating.
 :::
@@ -22,7 +22,7 @@ The slant changes this. In the first order, the wavelength $\lambda = d\sin\alph
 The DVD spectroscope seen from above, a sketch not to scale. The light of the slit comes down the tube and meets the piece of DVD at $\alpha = \qty{45}{°}$ to its normal. The first order leaves at $\theta$, @eq:spc-lab-oblique, drawn at the true angles from $\qty{405}{nm}$ to $\qty{700}{nm}$, into the camera of the phone, which looks along the normal. The zero order misses the phone.
 :::
 
-Can another order spoil the photo? The slant also makes room for a second order, where $d\,(\sin\alpha + \sin\theta) = 2\lambda$. Since $\sin\theta$ is at most 1, it exists only for wavelengths below $d\,(\sin\alpha + 1)/2 = \qty{631.6}{nm}$. Inside the photo it holds only violet and blue light below $\qty{466.9}{nm}$, and that falls beyond the red end of the first order. The zero order, at $\qty{-45}{°}$, misses the photo. So no two orders overlap in it.
+Can another order spoil the photo? The slant also makes room for a second order, where $d\,(\sin\alpha + \sin\theta) = 2\lambda$. Since $\sin\theta$ is at most 1, it exists only for wavelengths below $d\,(\sin\alpha + 1)/2 = \qty{631.6}{nm}$. Inside the photo it holds only violet and blue light below $\qty{466.9}{nm}$, and that falls beyond the red end of the first order. The zero order, at $\qty{-45}{°}$, misses the photo, so no two orders overlap in it.
 
 ## From pixels to wavelengths
 
@@ -30,7 +30,7 @@ The photo records directions, not wavelengths, so we need the link between the t
 $$ x = x_0 + f\tan\theta , $$ {#eq:spc-lab-pixel}
 counted along a row of the photo, where $x_0$ is the pixel of the axis and $f$ the focal length of the camera in pixels. Near the middle of the photo $\theta$ is small, so $\sin\theta$ is close to $\tan\theta$. Then the first order of @eq:spc-lab-oblique becomes a straight line, $\lambda \approx d\sin\alpha + (d/f)(x - x_0)$.
 
-The slope $d/f$ is the step in wavelength from one pixel to the next. For the DVD and the model phone, with $f = 3000$ pixels, it is $\qty{0.2467}{nm}$ per pixel, and $\qty{400}{nm}$ to $\qty{700}{nm}$ cover 1245 pixels. But the steps are not all equal: farther out they shrink. Why? A small turn by the angle $\Delta\theta$ moves a line by $f\,\Delta\theta/\cos^2\theta$ pixels and its wavelength by $d\cos\theta\,\Delta\theta$. So one pixel covers $(d/f)\cos^3\theta$. At $\qty{700}{nm}$, where $\theta = \qty{13.8}{°}$, that is $\qty{0.2259}{nm}$, 8 percent less than in the middle.
+The slope $d/f$ is the step in wavelength from one pixel to the next. For the DVD and the model phone, with $f = 3000$ pixels, it is $\qty{0.2467}{nm}$ per pixel, and $\qty{400}{nm}$ to $\qty{700}{nm}$ cover 1245 pixels. But the steps are not all equal: farther out they shrink. A small turn by the angle $\Delta\theta$ moves a line by $f\,\Delta\theta/\cos^2\theta$ pixels and its wavelength by $d\cos\theta\,\Delta\theta$. So one pixel covers $(d/f)\cos^3\theta$. At $\qty{700}{nm}$, where $\theta = \qty{13.8}{°}$, that is $\qty{0.2259}{nm}$, 8 percent less than in the middle.
 
 So a straight line through the lines of mercury is a model of the calibration, not an exact law. In the model of this lab it is good to about $\qty{0.5}{nm}$ between $\qty{405}{nm}$ and $\qty{579}{nm}$, and worse beyond them. But it has one gain: you need not know $d$, $\alpha$, $f$ or $x_0$, because the lines of mercury fix the line.
 
@@ -74,13 +74,13 @@ NIST gives the D lines of sodium at $\qty{588.995}{nm}$ and $\qty{589.592}{nm}$ 
 
 1. Find the mean pixel $\bar{x}$ and the mean wavelength $\bar{\lambda}$ of the five lines of mercury, and fit the straight line
 $$ \lambda = \bar{\lambda} + k\,(x - \bar{x}) , $$ {#eq:spc-lab-line}
-by least squares, with a spreadsheet or a calculator. The residuals are the wavelengths less the line. Their standard deviation $s$ is the square root of the sum of their squares over $5 - 2 = 3$, since the line has two parameters, and the slope has the uncertainty $\sigma_k = s/\sqrt{\sum (x - \bar{x})^2}$, summed over the five lines.
+by least squares, with a spreadsheet or a calculator. The residuals are the wavelengths less the line. Their standard deviation $s$ is the square root of the sum of their squares over $5 - 2 = 3$, since the line has two parameters. The slope has the uncertainty $\sigma_k = s/\sqrt{\sum (x - \bar{x})^2}$, summed over the five lines.
 2. A line at the pixel $x$, read with the error $\sigma_x$, then has the uncertainty $\sigma_\lambda$ with
 $$ \sigma_\lambda^2 = \frac{s^2}{5} + (x - \bar{x})^2\,\sigma_k^2 + k^2\sigma_x^2 . $$ {#eq:spc-lab-sigma}
-The first term is the uncertainty of the line at its mean point, the second that of its slope, and the third that of the reading. @eq:spc-lab-sigma holds when the five readings have independent errors of the same size and the calibration is straight. Written about the mean, $\bar{\lambda}$ and $k$ are uncorrelated, so it needs no covariance term.
+The first term is the uncertainty of the line at its mean point, the second that of its slope, the third that of the reading. @eq:spc-lab-sigma holds when the five readings have independent errors of the same size and the calibration is straight. Written about the mean, $\bar{\lambda}$ and $k$ are uncorrelated, so it needs no covariance term.
 3. Compare the wavelengths with those of NIST, in air, and say whether each agrees within its uncertainty.
 
-*A sample record.* The readings below are simulated, not measured. They come from a model DVD with $d = \qty{740}{nm}$ at $\alpha = \qty{45}{°}$ in front of the model phone, with lines 4 pixels wide and a random reading error of 1 pixel. Your phone and your box differ, so your numbers will too.
+*A sample record.* The readings below are simulated, not measured. They come from a model DVD with $d = \qty{740}{nm}$ at $\alpha = \qty{45}{°}$ in front of the model phone. The lines in the photo are 4 pixels wide, and each reading has a random error of 1 pixel. Your phone and your box differ, so your numbers will too.
 
 | line of mercury, in air (nm) | 404.6565 | 435.8335 | 546.0750 | 576.9610 | 579.0670 |
 | --- | --- | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ The calibration of the sample record, from simulated readings. (a) The wavelengt
 
 The low-pressure sodium lamp gives one line at pixel 2268, $329.2$ pixels beyond $\bar{x}$. By @eq:spc-lab-line it lies at $\qty{508.519}{nm} + \qty{0.24410}{nm} \times 329.2 = \qty{588.88}{nm}$. By @eq:spc-lab-sigma, with $\sigma_x = 1$ pixel,
 $$ \sigma_\lambda^2 = (\qty{0.189}{nm})^2 + (329.2 \times \qty{0.000627}{nm})^2 + (\qty{0.244}{nm})^2 = \qty{0.138}{nm^2} , $$
-so $\lambda = \qty{588.88}{nm} \pm \qty{0.37}{nm}$. It agrees with D2 at $\qty{588.995}{nm}$, and the two D lines merge into it. Why write the line about its mean point? Written with its intercept at pixel 0, the same line has an intercept 1939 pixels from the data. That intercept is correlated with the slope, with the coefficient $-0.988$, so the covariance term is needed. Without it, the uncertainty from the fit at the sodium line would come out as $\qty{1.88}{nm}$ instead of $\qty{0.28}{nm}$.
+so $\lambda = \qty{588.88}{nm} \pm \qty{0.37}{nm}$. It agrees with D2 at $\qty{588.995}{nm}$, and the two D lines merge into it. The line is written about its mean point to avoid a covariance term. Written with its intercept at pixel 0, the same line has an intercept 1939 pixels from the data. That intercept is correlated with the slope, with the coefficient $-0.988$, so the covariance term is needed. Without it, the uncertainty from the fit at the sodium line would come out as $\qty{1.88}{nm}$ instead of $\qty{0.28}{nm}$.
 
 The other lights of the sample record, with the uncertainty of @eq:spc-lab-sigma:
 
@@ -113,7 +113,7 @@ The other lights of the sample record, with the uncertainty of @eq:spc-lab-sigma
 
 The blue peak of the LED agrees with Q1, and the dips b and D agree with NIST [@kramida2026]. But F and C lie 2.3 and 2.4 standard deviations high. Why? The calibration bends, and the straight line does not. In the model of this lab the straight line reads $\qty{0.51}{nm}$ long at $\qty{486}{nm}$, and $\qty{1.32}{nm}$ long at $\qty{656}{nm}$, beyond the last line of mercury. Less the bend, F and C differ by $\qty{0.20}{nm}$ and $\qty{-0.14}{nm}$, and they agree.
 
-The spectra of the lamps show how each one makes its light, @fig:spc-lab-lamps. A low-pressure sodium lamp looks a pure yellow, because nearly all its light is in the D lines. A high-pressure sodium lamp is different: it gives a broad band with a dark gap at $\qty{589}{nm}$. The pressure widens the D lines. Then the cooler sodium near the wall of the lamp absorbs their middle, by the third of Kirchhoff's laws (@sec:spc-lines). Most of the light leaves in the red wing [@nijdam2022]. The white LED gives a narrow blue peak from its chip and a broad band from its phosphor. A street lamp of white LEDs gives the same spectrum, with no sodium line.
+The spectra of the lamps show how each one makes its light, @fig:spc-lab-lamps. A low-pressure sodium lamp looks a pure yellow, because nearly all its light is in the D lines. A high-pressure sodium lamp is different: it gives a broad band with a dark gap at $\qty{589}{nm}$. The pressure widens the D lines, and the cooler sodium near the lamp wall then absorbs their middle, by the third of Kirchhoff's laws (@sec:spc-lines). Most of the light leaves in the red wing [@nijdam2022]. The white LED gives a narrow blue peak from its chip and a broad band from its phosphor. A street lamp of white LEDs gives the same spectrum, with no sodium line.
 
 ::: figure fig:spc-lab-lamps {fig=a1-05-lab-lamps width=1}
 Simulated spectra as the model phone records them, not measurements, each scaled to its own top. (a) A low-pressure sodium lamp with one line at $\qty{589}{nm}$, and a model of a high-pressure lamp [@nijdam2022], dashed. (b) A white LED. (c) The blue sky: the atlas of the Sun [@kurucz2005] times a blackbody at $\qty{5772}{K}$ and $\lambda^{-4}$ for the scattering by the air, smoothed to $\qty{1}{nm}$, with the dips F, b, D and C.
@@ -124,7 +124,7 @@ Simulated spectra as the model phone records them, not measurements, each scaled
 *What the method cannot do.* A line is about $\qty{1}{nm}$ wide, so the spectroscope cannot split the D lines or measure the Doppler shift of a star (@exr:spc-lab-doppler). The straight line bends away from the true calibration by about $\qty{0.5}{nm}$ between the lines of mercury, and by more beyond them. To do better, fit @eq:spc-lab-oblique and @eq:spc-lab-pixel with $\alpha$, $f$ and $x_0$ as unknowns. The camera adds its own response, which shifts the peak of a broad band but not the centre of a narrow line. The sky shows only the strongest dark lines of the Sun, and not the bands A and B of the oxygen of the air. These lie at the red end, where the camera records little (@sec:spc-sun-lines).
 
 ::: safety
-Never point the spectroscope or the phone at the Sun, and never look at the Sun through it. Point it at the blue sky well away from the Sun. Use the fluorescent lamp only in its fitting, and do not open or break it, because it holds a small amount of mercury. If a lamp breaks, open a window, leave the room for 15 minutes, and collect the pieces with stiff card and tape, not with a vacuum cleaner. The edges of the cut DVD are sharp: cut it on a board, away from your hand. At night, read the street lamp from the pavement, away from traffic, and go with another person.
+Never point the spectroscope or the phone at the Sun, and never look at the Sun through it. Point it at the blue sky well away from the Sun. Use the fluorescent lamp only in its fitting, and do not open or break it, because it holds a small amount of mercury. If a lamp breaks, open a window and leave the room for 15 minutes. Collect the pieces with stiff card and tape, not with a vacuum cleaner. The edges of the cut DVD are sharp: cut it on a board, away from your hand. At night, read the street lamp from the pavement, away from traffic, and go with another person.
 :::
 :::
 
