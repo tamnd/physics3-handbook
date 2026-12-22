@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.03pt" height="90.53pt" viewBox="0 0 347.03 90.53">
 <!-- figure s14-10-faces from figs/S14/s14-10-faces.py, function faces; fig:frc-faces -->
-<metadata id="m3-figure">{"name": "s14-10-faces", "source": "figs/S14/s14-10-faces.py", "function": "faces", "labels": ["fig:frc-faces"], "sha256": "495b25b3a36fa96651c0e33c2dd0444b264e7b0fc97cc95099dc99bc9b5aaa71", "alt": "Two panels. In each, a brick stands on a level floor, and a force meter pulls it to the right from a hook low on its right side. (a) The brick lies flat on its large face. (b) The brick stands on its small face. The face that touches the floor is marked in colour. The pointers of the two force meters are in the same place."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-faces", "source": "figs/S14/s14-10-faces.py", "function": "faces", "labels": ["fig:frc-faces"], "sha256": "19ff23da8f95ccaba196599add973c9ce02d1915b1a0f9a47d9ab3242f61aca2", "alt": "Two panels. In each, a brick stands on a level floor, and a force meter pulls it to the right from a hook low on its right side. (a) The brick lies flat on its large face. (b) The brick stands on its small face. The face that touches the floor is marked in colour. The pointers of the two force meters are in the same place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

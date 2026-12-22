@@ -58,7 +58,7 @@ At 70 mph, \qty{31.29}{m/s}, the Highway Code gives a braking distance of $\Delt
 *Result.* The braking distance is $\Delta x = v^2/(2a)$, so
 $$ a = \frac{v^2}{2\,\Delta x} = \frac{(\qty{31.29}{m/s})^2}{2 \times \qty{75}{m}} = \qty{6.527}{m/s^2}. $$
 By @eq:frc-braking, the coefficient is
-$$ \frac{a}{g} = \frac{\qty{6.527}{m/s^2}}{\qty{9.81}{m/s^2}} = \qty{0.6653}{}. $$
+$$ \frac{a}{g} = \frac{\qty{6.527}{m/s^2}}{\qty{9.81}{m/s^2}} = 0.6653. $$
 
 To two figures, as the distance of \qty{75}{m}, the deceleration is \qty{6.5}{m/s^2} and the coefficient is 0.67, near the estimate.
 

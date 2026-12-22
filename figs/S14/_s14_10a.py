@@ -28,6 +28,8 @@ import math
 
 import numpy as np
 
+from _s14_09a import HAND
+
 from phb.figlib import style
 from phb.figlib import physics as ph
 
@@ -109,6 +111,13 @@ CR_FK = CR_MUK * CR_PERP
 CR_PUSH = CR_PAR + CR_FK
 assert abs(CR_PUSH - 221.857) < 1e-3
 
+# SCALE: a person of 70 kg on a bathroom scale on a slope that rises 7 m over 25 m of its length; the scale reads
+# F_perp / g = m d / L in kilograms
+SC_M, SC_L, SC_H = 70.0, 25.0, 7.0
+SC_D = math.sqrt(SC_L ** 2 - SC_H ** 2)
+SC_READ = SC_M * SC_D / SC_L
+assert abs(SC_D - 24.0) < 1e-12 and abs(SC_READ - 67.2) < 1e-9
+
 # COEFFICIENTS (ling2016, Table 6.1): surfaces, mu_s, mu_k
 COEFFS = (("rubber on dry concrete", 1.0, 0.7), ("shoes on wood", 0.9, 0.7), ("steel on steel, dry", 0.6, 0.3),
           ("wood on wood", 0.5, 0.3), ("shoes on ice", 0.1, 0.05), ("steel on ice", 0.04, 0.02),
@@ -189,6 +198,19 @@ def slope_forces(c, b, s, k, fg, fn, ff, ff_up=True, names=None, gap=0.03):
     return tw, tn, tf
 
 
+def hand_along(c, p, s, size=0.5):
+    """An open hand pressed flat on the lower face of a body on the slope s, with the middle of its palm at p,
+    fingers up and the forearm off below: the hand of _s14_09a turned "right", then tilted with the slope, so that
+    it pushes up the slope."""
+    t = math.radians(s.tilt)
+    ct, st = math.cos(t), math.sin(t)
+    pts = []
+    for u, v in HAND:
+        x, y = min(v, 0.0), u            # the palm on a wall to the right: (u, v) -> (v, u) with v <= 0
+        pts.append((p[0] + size * (ct * x - st * y), p[1] + size * (st * x + ct * y)))
+    c.path(pts, color="ink", width=style.CTRL, fill="muted!15", smooth=True)
+
+
 if __name__ == "__main__":
     print(f"box: F_N {BOX_FN:.4f} N, limit {BOX_LIM:.4f} N, kinetic {BOX_KIN:.4f} N, push {BOX_PUSH} N -> friction "
           f"{BOX_PUSH} N; net after slip {BOX_NET:.4f} N, a {BOX_A:.4f} m/s^2")
@@ -203,3 +225,6 @@ if __name__ == "__main__":
           f"a {PAR_A:.4f} m/s^2 = g x {PAR_A / G:.4f}")
     print(f"crate: F_g {CR_FG:.4f} N, F_par {CR_PAR:.4f} N, F_perp {CR_PERP:.4f} N, friction {CR_FK:.4f} N, "
           f"push {CR_PUSH:.4f} N, push/F_g {CR_PUSH / CR_FG:.4f}")
+    print(f"scale: d {SC_D:.4f} m, d/L {SC_D / SC_L:.4f}, reading {SC_READ:.4f} kg; "
+          f"the parcel starts by itself if mu_s < h/d = {PAR_H / PAR_D:.4f}; no friction: a = g h / L = "
+          f"{G * PAR_H / PAR_L:.4f} m/s^2")

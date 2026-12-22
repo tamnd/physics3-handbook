@@ -26,7 +26,7 @@ What happens to the friction once the box slides? The floor still pulls back on 
 
 $$ F_{f,k} = \mu_k F_N . $$ {#eq:frc-kinetic}
 
-The numbers $\mu_s$ and $\mu_k$ are the **coefficients of friction** of the two surfaces, static and kinetic. They are ratios of two forces, so they have no unit. For most pairs of surfaces $\mu_k$ is smaller than $\mu_s$. This is why the box starts with a jerk: at the moment it starts to slide, your push equals the limit, which is larger than the kinetic friction. The net force then speeds the box up, unless you ease off.
+The numbers $\mu_s$ and $\mu_k$ are the **coefficients of friction** of the two surfaces, static and kinetic. They are ratios of two forces, so they have no unit. For most pairs of surfaces $\mu_k$ is smaller than $\mu_s$. This is why the box starts with a jerk. At the moment it starts to slide, your push equals the limit, which is larger than the kinetic friction. The net force then speeds the box up, unless you ease off.
 
 @fig:frc-friction-graph puts the whole story on one graph. While the box stays at rest, the friction equals the push, so the graph is a straight line through zero. At the limit the box slides, the friction drops to $\mu_k F_N$, and it stays there however hard you push.
 

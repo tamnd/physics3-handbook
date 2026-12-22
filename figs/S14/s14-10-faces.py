@@ -1,7 +1,8 @@
 """S14, Chapter 10, fig:frc-faces (sec:frc-friction, why the area matters little). The same brick (seen from the
 side, 0.66 by 0.2 units, about 22 cm by 6.5 cm) pulled at a steady speed along the same floor by a force meter.
-(a) It lies on its large face. (b) It stands on its small face (seen from the side, 0.3 by 0.66 units). The face in contact is drawn in the accent. The two
-force meters show the same reading (the pointers are drawn alike). No numbers.
+(a) It lies on its large face. (b) It stands on its small face (seen from the side, 0.3 by 0.66 units). The face
+in contact is drawn in the accent. The two force meters show the same reading (the pointers are drawn alike). No
+numbers.
 """
 
 from _s14_08b import spring_scale

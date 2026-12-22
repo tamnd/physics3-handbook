@@ -32,4 +32,5 @@ def slope_tilts(a, b, c):
         ph.force(p, q, (0.0, -W), kind="weight")
         ph.components(p, q, (0.0, -W), labels=(r"F_\parallel", r"F_\perp"), axis=s.tilt, color="series1",
                       pos=("left", "right"))
-        p.label(tuple(q + (0.0, -W)), "F_g", pos="below" if p is a else "left", gap=3, color="series1")
+        where = "below" if p is a else ("left" if p is b else "right")
+        p.label(tuple(q + (0.0, -W)), "F_g", pos=where, gap=3, color="series1")

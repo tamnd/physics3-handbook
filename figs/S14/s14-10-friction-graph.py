@@ -9,11 +9,11 @@ from _s14_10a import BOX_KIN, BOX_LIM
 from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
-ALT = ("A graph of the friction F f against the push, both in newtons, from 0 to 80 newtons across. A straight line rises "
-       "from zero, with the friction equal to the push, up to a dot at the limit, marked mu s F N. A dashed line drops "
-       "from the dot to a lower level, marked mu k F N, and the graph stays flat at this level to the right. A dotted "
-       "line up from the dot splits the graph into two parts, marked box at rest on the left and box slides on the "
-       "right.")
+ALT = ("A graph of the friction F f against the push, both in newtons, from 0 to 80 newtons across. A straight "
+       "line rises from zero, with the friction equal to the push, up to a dot at the limit, marked mu s F N. "
+       "A dashed line drops from the dot to a lower level, marked mu k F N, and the graph stays flat at this "
+       "level to the right. A dotted line up from the dot splits the graph into two parts, marked box at rest "
+       "on the left and box slides on the right.")
 
 
 @figure("s14-10-friction-graph", size=(4.7, 2.3), aspect="auto", alt=ALT)
