@@ -2,7 +2,7 @@
 title: Transformers
 ---
 
-A generator in a power station gives an emf of some \qty{20}{kV}. The power lines carry \qty{400}{kV} or more, and the socket in a house gives \qty{230}{V} (\qty{220}{V} in Vietnam and some other countries; \qty{120}{V} in North America). A phone charger needs \qty{5}{V}. Each change of voltage is made by Faraday's law, in a transformer.
+Your phone charges at \qty{5}{V}, but the socket in the wall gives \qty{230}{V} (\qty{220}{V} in Vietnam and some other countries; \qty{120}{V} in North America). The long power lines carry \qty{400}{kV} or more, and the generator in the power station gives an emf of some \qty{20}{kV}. Between one voltage and the next there is a transformer, and it works by Faraday's law.
 
 ## Two coils on one core
 
@@ -23,7 +23,7 @@ Lean checks this derivation for $N_\text{p} \ne 0$, $N_\text{s} \ne 0$ and a rat
 
 A secondary with more turns than the primary [steps the voltage up]{.idx key="transformer!step-up"}, and one with fewer turns [steps it down]{.idx key="transformer!step-down"}. With a steady current in the primary the flux does not change, and the secondary gets no emf at all. A transformer works only with AC, or with a current that changes in some other way.
 
-What fixes the currents? The ideal transformer loses no energy, so the power that goes in equals the power that comes out, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, and the currents are in the inverse ratio of the turns. Lenz's law gives the mechanism. With no load, a small primary current makes the flux that the supply voltage needs. When the secondary drives a current, the field of that current opposes the change of the flux. The flux must still give the emf that balances the supply, so the primary takes more current, until its extra field cancels the field of the secondary current. The supply feels the load through the core.
+What fixes the currents? The ideal transformer loses no energy, so the power that goes in equals the power that comes out, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, and the currents are in the inverse ratio of the turns. Lenz's law gives the mechanism. With no load, a small primary current makes the flux that the supply voltage needs. When the secondary drives a current, the field of that current opposes the change of the flux. The flux must still give the emf that balances the supply, so the primary takes more current, until its extra field cancels the field of the secondary current. The power passes from the supply to the load through the changing field in the core, with no wire between the two coils.
 
 ::: example ex:far-transformer (A transformer from 230 V to 12 V)
 The core of a small transformer has the cross-section $A = \qty{4.0}{cm^2}$, and the field in the iron may swing to a peak of $B_0 = \qty{1.2}{T}$ before the iron saturates (Chapter 9). Find the numbers of turns for $\qty{230}{V}$ to $\qty{12}{V}$ at $\qty{50}{Hz}$. The labels of AC devices give the rms values of Chapter 11, which are the peak values divided by $\sqrt2$.

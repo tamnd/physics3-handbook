@@ -60,6 +60,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the number of steps of a random walk'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the number of readings, or a count of events'
@@ -656,6 +659,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the mass inside the radius $r$'
       - scope: E1/10-faraday-law
         meaning: the mass of a rod or a loop
       # F3 chapter 4, Multiple integrals
@@ -1450,6 +1456,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the pressure of the gas at the radius $r$'
       - scope: E1/06-current
         meaning: the power
       # Q1 chapter 1, The problems of 1900
@@ -2482,6 +2491,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the step of a photon between two scatterings'
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the length of the thread, from the pivot to the top of the bag'
@@ -3227,6 +3239,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the fine-structure constant'
       - scope: B1/02-running-and-jumping
         meaning: half of the angle that the arc spans
       # A1 chapter 6, section 06 (part D)
@@ -4105,6 +4120,30 @@ symbols:
   - latex: '\lambda_5'
     macro: '\lambda_5'
     meaning: 'the decay constant of uranium-235'
+    volume: A1
+  - latex: 'm_\mathrm{p}'
+    macro: 'm_\mathrm{p}'
+    meaning: 'the mass of a proton'
+    volume: A1
+  - latex: 'm_\alpha'
+    macro: 'm_\alpha'
+    meaning: 'the mass of a helium-4 nucleus'
+    volume: A1
+  - latex: '\Delta m'
+    macro: '\Delta m'
+    meaning: 'the mass lost when four protons make helium-4'
+    volume: A1
+  - latex: 'P_\mathrm{c}'
+    macro: 'P_\mathrm{c}'
+    meaning: 'the pressure at the centre'
+    volume: A1
+  - latex: 'T_\mathrm{c}'
+    macro: 'T_\mathrm{c}'
+    meaning: 'the temperature at the centre'
+    volume: A1
+  - latex: '\bar m'
+    macro: '\bar m'
+    meaning: 'the mean mass of a particle of a gas'
     volume: A1
   - latex: 'K_\mathrm{A}'
     macro: 'K_\mathrm{A}'

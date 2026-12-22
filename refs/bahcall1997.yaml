@@ -1,0 +1,13 @@
+key: bahcall1997
+type: article
+authors: [John N. Bahcall]
+title: "Gallium solar neutrino experiments: Absorption cross sections, neutrino spectra, and predicted event rates"
+journal: Physical Review C
+volume: 56
+number: 6
+year: 1997
+pages: "3391-3409"
+doi: 10.1103/PhysRevC.56.3391
+url: https://arxiv.org/abs/hep-ph/9710491
+open: true
+note: Tables of the pp, 13N, 15O and 17F neutrino spectra, the 7Be and pep line energies in the Sun, and the neutrino absorption cross sections of gallium-71 (threshold 233.2 keV). Source of the spectra in data/A1/solar-neutrinos.
