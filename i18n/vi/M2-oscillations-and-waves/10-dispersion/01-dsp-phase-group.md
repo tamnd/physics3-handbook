@@ -1,12 +1,12 @@
 ---
 title: Vận tốc pha và vận tốc nhóm
 source: content/M2-oscillations-and-waves/10-dispersion/01-dsp-phase-group.md
-source_hash: "3d3009ee"
+source_hash: "b5ee6a23"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Một sóng điều hòa $y = A\cos(\omega t - kx)$ có biên độ $A$, số sóng $k = 2\pi/\lambda$, với $\lambda$ là bước sóng, và tần số góc $\omega$. Một môi trường không cho phép mọi cặp $k$ và $\omega$. Với mỗi số sóng, nó chỉ cho phép một tần số góc, và quy tắc $\omega(k)$ là [hệ thức tán sắc]{.idx} của môi trường (Chương 5). Trên một sợi dây có lực căng $F_\mathrm{T}$ và khối lượng trên một đơn vị dài $\mu$, Chương 6 đã tìm được $\omega = vk$ với $v = \sqrt{F_\mathrm{T}/\mu}$: đồ thị của $\omega(k)$ là một đường thẳng đi qua gốc tọa độ. Trên [chuỗi hạt]{.idx key="chuỗi hạt!tán sắc của"} của Chương 5, đồ thị bị uốn cong. Mục này cho thấy chỗ uốn cong đó làm gì với một sóng.
+Hãy giật nhẹ một đầu sợi dây, như ở Chương 6: xung tới đầu kia mà hình dạng không đổi. Bây giờ làm như vậy với chuỗi hạt của Chương 5. Lần này, theo sau xung là một dãy gợn nhỏ, và dãy gợn ấy dài dần ra khi xung chạy đi. Để hiểu các gợn đó do đâu mà có, ta xét những sóng mà mỗi môi trường truyền được. Một sóng điều hòa $y = A\cos(\omega t - kx)$ có biên độ $A$, số sóng $k = 2\pi/\lambda$, với $\lambda$ là bước sóng, và tần số góc $\omega$. Không phải cặp $k$ và $\omega$ nào cũng truyền được trong một môi trường. Với mỗi số sóng, môi trường chỉ cho phép một tần số góc, và quy tắc $\omega(k)$ là [hệ thức tán sắc]{.idx} của môi trường (Chương 5). Trên một sợi dây có lực căng $F_\mathrm{T}$ và khối lượng trên một đơn vị chiều dài $\mu$, Chương 6 đã tìm được $\omega = vk$ với $v = \sqrt{F_\mathrm{T}/\mu}$: đồ thị của $\omega(k)$ là một đường thẳng đi qua gốc tọa độ. Trên [chuỗi hạt]{.idx key="chuỗi hạt!tán sắc của"} của Chương 5, đồ thị bị uốn cong. Mục này cho thấy đồ thị cong như vậy thì sóng thay đổi ra sao.
 
 ## Tốc độ của một đỉnh sóng {#sec:dsp-phase-velocity}
 
@@ -18,7 +18,7 @@ $$ v_\mathrm{p} = \frac{\omega}{k}. $$ {#eq:dsp-phase-velocity}
 Một môi trường có **tán sắc** khi vận tốc pha phụ thuộc vào số sóng.
 :::
 
-Trên sợi dây, $v_\mathrm{p} = vk/k = v$ với mọi số sóng: sợi dây không có tán sắc. Một sóng có hình dạng bất kì là tổng của các sóng điều hòa (Chương 8 và Chương 9), và trên sợi dây tất cả các sóng đó chạy cùng một tốc độ. Vậy tổng của chúng cũng chạy với tốc độ đó, và một xung giữ nguyên hình dạng. Khi các sóng điều hòa chạy với tốc độ khác nhau, tổng của chúng thay đổi hình dạng trong khi chạy. Tổng đơn giản nhất cho thấy điều đó xảy ra thế nào.
+Trên sợi dây, $v_\mathrm{p} = vk/k = v$ với mọi số sóng: sợi dây không có tán sắc. Một sóng có hình dạng bất kì là tổng của các sóng điều hòa (Chương 8 và Chương 9), và trên sợi dây tất cả các sóng đó chạy cùng một tốc độ. Vậy tổng của chúng cũng chạy với tốc độ đó, và một xung giữ nguyên hình dạng. Khi các sóng điều hòa chạy với tốc độ khác nhau, tổng của chúng thay đổi hình dạng trong khi chạy. Ta xem điều đó xảy ra thế nào ở tổng đơn giản nhất.
 
 ## Hai sóng có số sóng gần nhau {#sec:dsp-two-waves}
 
@@ -33,7 +33,7 @@ Cộng hai sóng điều hòa có cùng biên độ $A$ và các số sóng gầ
 ::: derivation der:dsp-group-velocity (Tốc độ của các nhóm sóng)
 Hai sóng là $y_1 = A\cos(\omega_1t - k_1x)$ và $y_2 = A\cos(\omega_2t - k_2x)$. Viết các giá trị trung bình và các hiệu của chúng là
 $$ \bar{k} = \frac{k_1 + k_2}{2}, \quad \bar{\omega} = \frac{\omega_1 + \omega_2}{2}, \quad \Delta k = k_2 - k_1, \quad \Delta\omega = \omega_2 - \omega_1. $$
-Chương 4 đã dùng đẳng thức biến tổng của hai cosin thành tích: $\cos\theta_1 + \cos\theta_2$ bằng hai lần cosin của nửa hiệu nhân với cosin của nửa tổng. Ở đây $\theta_1 = \omega_1t - k_1x$ và $\theta_2 = \omega_2t - k_2x$. Nửa tổng của chúng là $\bar{\omega}t - \bar{k}x$, và nửa hiệu là $(\Delta k\,x - \Delta\omega\,t)/2$. Hàm cosin là hàm chẵn nên dấu không quan trọng, và
+Chương 4 đã dùng đẳng thức biến tổng của hai côsin thành tích: $\cos\theta_1 + \cos\theta_2$ bằng hai lần côsin của nửa hiệu nhân với côsin của nửa tổng. Ở đây $\theta_1 = \omega_1t - k_1x$ và $\theta_2 = \omega_2t - k_2x$. Nửa tổng của chúng là $\bar{\omega}t - \bar{k}x$, và nửa hiệu là $(\Delta k\,x - \Delta\omega\,t)/2$. Hàm côsin là hàm chẵn nên dấu không quan trọng, và
 $$ y_1 + y_2 = 2A\cos\left(\frac{\Delta k\,x - \Delta\omega\,t}{2}\right)\cos(\bar{\omega}t - \bar{k}x). $$ {#eq:dsp-two-wave-sum}
 Thừa số thứ hai là [sóng mang]{.idx key="bó sóng!sóng mang"}: một sóng điều hòa có số sóng trung bình. Các đỉnh của nó chạy với tốc độ $\bar{\omega}/\bar{k}$, chính là vận tốc pha tại $\bar{k}$ khi $\Delta k$ nhỏ. Thừa số thứ nhất thay đổi chậm theo $x$ vì $\Delta k$ nhỏ. Đó là [đường bao]{.idx key="bó sóng!đường bao"}, và nó quyết định độ cao của sóng mang tại mỗi chỗ. Đường bao chỉ phụ thuộc vào $x$ và $t$ qua tổ hợp $\Delta k\,x - \Delta\omega\,t$. Vậy một điểm có độ cao cố định trên đường bao, chẳng hạn một nút, giữ $\Delta k\,x - \Delta\omega\,t$ không đổi, và nó chuyển động với tốc độ $\Delta\omega/\Delta k$.
 
@@ -91,18 +91,18 @@ Vận tốc nhóm suy ra từ quy tắc đạo hàm hàm hợp: đạo hàm củ
 
 Hãy đọc ba vùng của đồ thị.
 
-- Sóng dài, $ka \ll 1$. Khi đó $\sin(ka/2) \approx ka/2$ và $\cos(ka/2) \approx 1$, nên $v_\mathrm{p} \approx v_\mathrm{g} \approx a\sqrt{\kappa/m}$. Một sóng dài gấp nhiều lần khoảng cách giữa các hạt không cảm thấy chuỗi được làm từ các hạt. Nó chạy như trên một sợi dây đồng chất có $\mu = m/a$ và $F_\mathrm{T} = \kappa a$, và $\sqrt{F_\mathrm{T}/\mu} = a\sqrt{\kappa/m}$ là cùng một tốc độ.
+- Sóng dài, $ka \ll 1$. Khi đó $\sin(ka/2) \approx ka/2$ và $\cos(ka/2) \approx 1$, nên $v_\mathrm{p} \approx v_\mathrm{g} \approx a\sqrt{\kappa/m}$. Khi bước sóng gấp nhiều lần khoảng cách giữa các hạt, những khoảng trống giữa các hạt không còn ảnh hưởng gì. Sóng chạy như trên một sợi dây đồng chất có $\mu = m/a$ và $F_\mathrm{T} = \kappa a$, và $\sqrt{F_\mathrm{T}/\mu} = a\sqrt{\kappa/m}$ là cùng một tốc độ.
 - Sóng ngắn hơn. Hàm sin tăng chậm hơn đối số của nó, nên đồ thị uốn cong xuống và $v_\mathrm{g} < v_\mathrm{p}$. Sóng ngắn chạy chậm hơn sóng dài.
 - Sóng ngắn nhất, $k = \pi/a$ và $\lambda = 2a$. Mỗi hạt chuyển động ngược chiều với hai hạt bên cạnh, như ở @fig:dsp-chain-model (c). Vận tốc pha là $2a\sqrt{\kappa/m}/\pi$, nhưng vận tốc nhóm là $a\sqrt{\kappa/m}\cos(\pi/2) = 0$. Hình ảnh đó là một sóng dừng, và không có năng lượng nào truyền dọc theo chuỗi.
 
-Tần số góc lớn nhất là $2\sqrt{\kappa/m}$. Kích thích một đầu chuỗi nhanh hơn thế thì không có sóng nào truyền đi: các hạt gần nguồn kích thích rung lên, và chuyển động tắt dần dọc theo chuỗi.
+Tần số góc lớn nhất là $2\sqrt{\kappa/m}$. Kích thích một đầu chuỗi với tần số cao hơn thế thì không có sóng nào truyền đi: các hạt gần nguồn kích thích rung lên, và chuyển động tắt dần dọc theo chuỗi.
 
 Mô phỏng `chain` (sims/M2/chain) kích thích một đầu của một chuỗi 400 hạt theo cách đó. Trong hệ đơn vị với $m = \kappa = a = 1$, tần số cắt là $\qty{2}{rad/s}$. Ở $\qty{1}{rad/s}$, mặt đầu của sóng chuyển động với 0,835 khoảng cách hạt mỗi giây, gần với vận tốc nhóm 0,866 từ @eq:dsp-chain-velocities. Ở $\qty{2.5}{rad/s}$, không có mặt đầu nào chuyển động dọc theo chuỗi: biên độ giảm theo hệ số 0,25 từ mỗi hạt sang hạt kế tiếp, và mỗi hạt chuyển động ngược chiều với các hạt bên cạnh.
 
 ::: example ex:dsp-beads (Sóng trên một sợi dây xâu đai ốc)
-Một sợi dây mang các đai ốc khối lượng $m = \qty{10}{g}$, cứ $a = \qty{10}{cm}$ một cái, và được căng với lực căng $F_\mathrm{T} = \qty{20}{N}$, như ở Chương 5. (a) Tìm tần số cao nhất có thể truyền dọc theo sợi dây. (b) Tìm vận tốc pha và vận tốc nhóm của sóng có bước sóng $\lambda = \qty{40}{cm}$. (c) So sánh chúng với tốc độ trên một sợi dây có cùng khối lượng trên một đơn vị dài nhưng không có hạt. @fig:dsp-beads-example vẽ hệ thức tán sắc.
+Một sợi dây mang các đai ốc khối lượng $m = \qty{10}{g}$, cứ $a = \qty{10}{cm}$ một cái, và được căng với lực căng $F_\mathrm{T} = \qty{20}{N}$, như ở Chương 5. (a) Tìm tần số cao nhất có thể truyền dọc theo sợi dây. (b) Tìm vận tốc pha và vận tốc nhóm của sóng có bước sóng $\lambda = \qty{40}{cm}$. (c) So sánh chúng với tốc độ trên một sợi dây có cùng khối lượng trên một đơn vị chiều dài nhưng không có hạt. @fig:dsp-beads-example vẽ hệ thức tán sắc.
 
-*Ước lượng.* Một sợi dây không có hạt với khối lượng trên một đơn vị dài $\mu = m/a = \qty{0.10}{kg/m}$ truyền sóng với tốc độ $\sqrt{F_\mathrm{T}/\mu} \approx \qty{14}{m/s}$. Một sóng dài \qty{40}{cm} chỉ trải qua bốn hạt, nên nó sẽ cảm thấy các hạt và chạy chậm hơn một chút.
+*Ước lượng.* Một sợi dây không có hạt với khối lượng trên một đơn vị chiều dài $\mu = m/a = \qty{0.10}{kg/m}$ truyền sóng với tốc độ $\sqrt{F_\mathrm{T}/\mu} \approx \qty{14}{m/s}$. Một sóng dài \qty{40}{cm} chỉ trải trên bốn hạt, nên các hạt phải có ảnh hưởng, và sóng sẽ chạy chậm hơn một chút.
 
 *Lời giải.* Mỗi đoạn dây đóng vai trò một lò xo có $\kappa = F_\mathrm{T}/a = \qty{200}{N/m}$, nên $\sqrt{\kappa/m} = \qty{141.4}{rad/s}$.
 

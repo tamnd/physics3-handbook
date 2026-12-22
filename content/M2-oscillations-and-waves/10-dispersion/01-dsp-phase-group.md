@@ -2,7 +2,7 @@
 title: Phase and group velocity
 ---
 
-A harmonic wave $y = A\cos(\omega t - kx)$ has the amplitude $A$, the wave number $k = 2\pi/\lambda$, where $\lambda$ is the wavelength, and the angular frequency $\omega$. A medium does not carry every pair of $k$ and $\omega$. For each wave number it allows one angular frequency, and the rule $\omega(k)$ is the [dispersion relation]{.idx} of the medium (Chapter 5). On a string with the tension $F_\mathrm{T}$ and the mass per length $\mu$, Chapter 6 found $\omega = vk$ with $v = \sqrt{F_\mathrm{T}/\mu}$: the graph of $\omega(k)$ is a straight line through the origin. On the [chain of beads]{.idx key="chain of beads!dispersion of"} of Chapter 5 the graph bends. This section shows what the bend does to a wave.
+Flick the end of a string, as in Chapter 6, and the pulse reaches the far end with its shape unchanged. Do the same with the chain of beads of Chapter 5. Now a trail of small wiggles follows the pulse, and the trail grows longer as the pulse travels. To see where the wiggles come from, look at the waves that each medium can carry. A harmonic wave $y = A\cos(\omega t - kx)$ has the amplitude $A$, the wave number $k = 2\pi/\lambda$, where $\lambda$ is the wavelength, and the angular frequency $\omega$. A medium does not carry every pair of $k$ and $\omega$. For each wave number it allows one angular frequency, and the rule $\omega(k)$ is the [dispersion relation]{.idx} of the medium (Chapter 5). On a string with the tension $F_\mathrm{T}$ and the mass per length $\mu$, Chapter 6 found $\omega = vk$ with $v = \sqrt{F_\mathrm{T}/\mu}$: the graph of $\omega(k)$ is a straight line through the origin. On the [chain of beads]{.idx key="chain of beads!dispersion of"} of Chapter 5 the graph bends. This section shows what the bend does to a wave.
 
 ## The speed of a crest {#sec:dsp-phase-velocity}
 
@@ -87,18 +87,18 @@ The group velocity follows from the chain rule: the derivative of $\sin(ka/2)$ w
 
 Read the three regions of the graph.
 
-- Long waves, $ka \ll 1$. Then $\sin(ka/2) \approx ka/2$ and $\cos(ka/2) \approx 1$, so $v_\mathrm{p} \approx v_\mathrm{g} \approx a\sqrt{\kappa/m}$. A wave many beads long does not feel that the chain is made of beads. It moves as on a uniform string with $\mu = m/a$ and $F_\mathrm{T} = \kappa a$, and $\sqrt{F_\mathrm{T}/\mu} = a\sqrt{\kappa/m}$ is the same speed.
+- Long waves, $ka \ll 1$. Then $\sin(ka/2) \approx ka/2$ and $\cos(ka/2) \approx 1$, so $v_\mathrm{p} \approx v_\mathrm{g} \approx a\sqrt{\kappa/m}$. When a wave is many beads long, the gaps between the beads make no difference. It moves as on a uniform string with $\mu = m/a$ and $F_\mathrm{T} = \kappa a$, and $\sqrt{F_\mathrm{T}/\mu} = a\sqrt{\kappa/m}$ is the same speed.
 - Shorter waves. The sine grows more slowly than its argument, so the graph bends down and $v_\mathrm{g} < v_\mathrm{p}$. Short waves are slower than long ones.
 - The shortest wave, $k = \pi/a$ and $\lambda = 2a$. Each bead moves opposite to its neighbours, as in @fig:dsp-chain-model (c). The phase velocity is $2a\sqrt{\kappa/m}/\pi$, but the group velocity is $a\sqrt{\kappa/m}\cos(\pi/2) = 0$. The pattern is a standing wave, and no energy moves along the chain.
 
-The largest angular frequency is $2\sqrt{\kappa/m}$. Drive one end of the chain faster than that and no wave travels: the beads near the drive shake, and the motion dies out along the chain.
+The largest angular frequency is $2\sqrt{\kappa/m}$. Drive one end of the chain at a higher frequency than that and no wave travels. The beads near the drive shake, and the motion dies out along the chain.
 
 The simulation `chain` (sims/M2/chain) drives one end of a chain of 400 beads in this way. In units with $m = \kappa = a = 1$ the cut-off is $\qty{2}{rad/s}$. At $\qty{1}{rad/s}$ the front of the wave moves at 0.835 bead spacings per second, close to the group velocity 0.866 from @eq:dsp-chain-velocities. At $\qty{2.5}{rad/s}$ no front moves along the chain: the amplitude falls by the factor 0.25 from each bead to the next, and each bead moves opposite to its neighbours.
 
 ::: example ex:dsp-beads (Waves on a cord of nuts)
 A cord carries nuts of mass $m = \qty{10}{g}$, one every $a = \qty{10}{cm}$, and is stretched to the tension $F_\mathrm{T} = \qty{20}{N}$, as in Chapter 5. (a) Find the highest frequency that can travel along the cord. (b) Find the phase velocity and the group velocity of waves of wavelength $\lambda = \qty{40}{cm}$. (c) Compare them with the speed on a cord of the same mass per length without beads. @fig:dsp-beads-example shows the dispersion relation.
 
-*Estimate.* A cord with no beads and the mass per length $\mu = m/a = \qty{0.10}{kg/m}$ carries waves at $\sqrt{F_\mathrm{T}/\mu} \approx \qty{14}{m/s}$. A wave \qty{40}{cm} long spans only four beads, so it should feel the beads and move somewhat more slowly.
+*Estimate.* A cord with no beads and the mass per length $\mu = m/a = \qty{0.10}{kg/m}$ carries waves at $\sqrt{F_\mathrm{T}/\mu} \approx \qty{14}{m/s}$. A wave \qty{40}{cm} long spans only four beads, so the beads should matter, and the wave should move somewhat more slowly.
 
 *Solution.* Each length of cord acts as a spring with $\kappa = F_\mathrm{T}/a = \qty{200}{N/m}$, so $\sqrt{\kappa/m} = \qty{141.4}{rad/s}$.
 

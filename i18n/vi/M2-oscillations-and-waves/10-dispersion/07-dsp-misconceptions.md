@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/M2-oscillations-and-waves/10-dispersion/07-dsp-misconceptions.md
-source_hash: "60a4fb10"
+source_hash: "99205b58"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về tán sắc"} thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về tán sắc"} hay gặp, giải thích vì sao nó có vẻ đúng, rồi trình bày cách hiểu đúng.
 
 ::: misconception mis:dsp-energy-with-crests (Năng lượng của sóng chạy cùng các đỉnh sóng)
 *Quan niệm.* Một sóng mang năng lượng của nó về phía trước cùng với các đỉnh sóng. Nếu các đỉnh của một đợt sóng lừng chạy với tốc độ $\qty{15.6}{m/s}$, năng lượng tới bờ với tốc độ $\qty{15.6}{m/s}$.
@@ -37,7 +37,7 @@ Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sa
 
 *Vì sao có vẻ đúng.* Phim và ảnh cho thấy sóng thần như những bức tường nước, và đó là những hình ảnh chụp từ bờ.
 
-*Vật lí.* Trên đại dương mở, sóng thần thường cao chưa đến một mét, và bước sóng của nó dài hàng trăm kilômét. Ở @ex:dsp-tsunami, chu kì 20 phút trên $\qty{4000}{m}$ nước cho $\lambda = \qty{238}{km}$, gấp 60 lần độ sâu. Vậy cả đại dương là nông đối với sóng này, theo nghĩa của @sec:dsp-deep-shallow, và @fig:dsp-mis-tsunami-scale vẽ nó đúng tỉ lệ. Một con tàu cảm thấy mặt nước dâng lên chưa đến một mét trong mười phút và không nhận ra điều đó. Gần bờ, độ sâu giảm, sóng chậm lại từ $\qty{198}{m/s}$ xuống $\qty{10}{m/s}$ hoặc ít hơn, phần sau của sóng đuổi kịp phần trước, và chiều cao tăng lên. Bức tường nước chỉ hình thành ở đó.
+*Vật lí.* Trên đại dương mở, sóng thần thường cao chưa đến một mét, và bước sóng của nó dài hàng trăm kilômét. Ở @ex:dsp-tsunami, chu kì 20 phút trên $\qty{4000}{m}$ nước cho $\lambda = \qty{238}{km}$, gấp 60 lần độ sâu. Vậy cả đại dương là nông đối với sóng này, theo nghĩa của @sec:dsp-deep-shallow, và @fig:dsp-mis-tsunami-scale vẽ nó đúng tỉ lệ. Trong mười phút, một con tàu được nâng lên chưa đến một mét, và không ai trên tàu nhận ra điều đó. Gần bờ, độ sâu giảm, sóng chậm lại từ $\qty{198}{m/s}$ xuống $\qty{10}{m/s}$ hoặc ít hơn, phần sau của sóng đuổi kịp phần trước, và chiều cao tăng lên. Bức tường nước chỉ hình thành ở đó.
 :::
 
 ::: figure fig:dsp-mis-tsunami-scale {fig=m2-10-mis-tsunami-scale width=1.0}
