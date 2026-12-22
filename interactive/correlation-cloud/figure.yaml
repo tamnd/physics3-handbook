@@ -1,0 +1,70 @@
+# F2, chapter 7, fig:cov-clouds. Simulated pairs of errors (delta_1, delta_2) with the correlation coefficient r
+# (sec:cov-covariance, eq:cov-r). 400 pairs of standard normal numbers (z_1, z_2) come from a fixed seed (20261405, a
+# mulberry32 generator and the Box-Muller method), so the cloud is the same each time; delta_1 = z_1 and
+# delta_2 = r z_1 + sqrt(1 - r^2) z_2 give each error the standard deviation 1 and the correlation r. The dashed ellipse
+# is delta_1^2 - 2 r delta_1 delta_2 + delta_2^2 = 1 - r^2, which encloses the probability 1 - exp(-1/2), about 39
+# percent; the points inside are those with z_1^2 + z_2^2 <= 1, the same for every r. Panel (b) gives the standard
+# deviations of delta_1 + delta_2 and delta_1 - delta_2, sqrt(2(1 + r)) and sqrt(2(1 - r)) (eq:cov-sum-difference).
+# The start, r = 0.93, is panel (d) of the still picture figs/F2/f2-07-clouds.py.
+inputs:
+  - key: r
+    label:
+      en: "Correlation coefficient, <var>r</var>"
+      vi: "Hệ số tương quan, <var>r</var>"
+    min: -1
+    max: 1
+    step: 0.01
+    start: 0.93
+readout:
+  - key: rs
+    label:
+      en: "<var>r</var> of the 400 simulated pairs"
+      vi: "<var>r</var> của 400 cặp mô phỏng"
+    digits: 3
+  - key: inside
+    label:
+      en: "points inside the ellipse"
+      vi: "số điểm trong elip"
+    unit: "%"
+    digits: 1
+  - key: usum
+    label:
+      en: "standard deviation of <var>δ</var><sub>1</sub> + <var>δ</var><sub>2</sub>"
+      vi: "độ lệch chuẩn của <var>δ</var><sub>1</sub> + <var>δ</var><sub>2</sub>"
+    digits: 3
+  - key: udif
+    label:
+      en: "standard deviation of <var>δ</var><sub>1</sub> − <var>δ</var><sub>2</sub>"
+      vi: "độ lệch chuẩn của <var>δ</var><sub>1</sub> − <var>δ</var><sub>2</sub>"
+    digits: 3
+say:
+  line:
+    en: "Simulated. With r = {r} one error is nearly a fixed multiple of the other, and the cloud is close to a line. The 400 pairs give r = {rs}."
+    vi: "Mô phỏng. Với r = {r} một sai số gần như là một bội cố định của sai số kia, và đám điểm gần thành một đường thẳng. 400 cặp cho r = {rs}."
+  up:
+    en: "Simulated. With r = {r} the errors tend to have the same sign: the cloud is an oval tilted up, and the sum of the errors spreads more than the difference. The 400 pairs give r = {rs}."
+    vi: "Mô phỏng. Với r = {r} hai sai số thường cùng dấu: đám điểm là một hình bầu dục nghiêng lên, và tổng hai sai số tản mát hơn hiệu. 400 cặp cho r = {rs}."
+  down:
+    en: "Simulated. With r = {r} the errors tend to have opposite signs: the cloud runs down to the right, and the difference of the errors spreads more than the sum. The 400 pairs give r = {rs}."
+    vi: "Mô phỏng. Với r = {r} hai sai số thường trái dấu: đám điểm đi xuống về bên phải, và hiệu hai sai số tản mát hơn tổng. 400 cặp cho r = {rs}."
+  round:
+    en: "Simulated. With r = {r} the sign of one error says almost nothing about the other, and the cloud is round. The 400 pairs give r = {rs}, not exactly zero."
+    vi: "Mô phỏng. Với r = {r} dấu của một sai số gần như không cho biết gì về sai số kia, và đám điểm tròn. 400 cặp cho r = {rs}, không đúng bằng không."
+checks:
+  # the start, panel (d): r = 0.93
+  - in: {}
+    out: {r: 0.93, rs: 0.9278324481040645, inside: 39.75, usum: 1.9646882704388502, udif: 0.374165738677394, say: up}
+  # panel (a): r = -0.8
+  - in: {r: -0.8}
+    out: {r: -0.8, rs: -0.7922137905363035, usum: 0.6324555320336758, udif: 1.8973665961010275, say: down}
+  # panel (b): r = 0
+  - in: {r: 0}
+    out: {r: 0, rs: 0.008277869540915257, usum: 1.4142135623730951, udif: 1.4142135623730951, say: round}
+  # panel (c): r = 0.5
+  - in: {r: 0.5}
+    out: {usum: 1.7320508075688772, udif: 1, say: up}
+  # the ends: a line
+  - in: {r: 1}
+    out: {rs: 1, usum: 2, udif: 0, say: line}
+  - in: {r: -1}
+    out: {usum: 0, udif: 2, say: line}

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/exercises.md
-source_hash: "781a1e1c"
+source_hash: "4fbf9908"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Một con mèo $\qty{4.0}{kg}$ nhảy từ tư thế thu mình. Khối tâm củ
 :::
 
 ::: exercise exr:jmp-beamon-altitude (Không khí loãng của Thành phố Mexico) {level=2 kind=context}
-Bob Beamon nhảy được $\qty{8.90}{m}$ ở Thành phố Mexico năm 1968 (@sec:jmp-scaling). Ở đó $g = \qty{9.777}{m/s^2}$ và không khí có $\rho = \qty{0.98}{kg/m^3}$, so với $\const{g}$ và $\qty{1.2}{kg/m^3}$ ở mực nước biển. (a) Với cùng tốc độ và góc rời đất, tầm xa của pha bay tỉ lệ với $1/g$. $g$ nhỏ hơn đã thêm bao nhiêu? (b) Lấy giá trị mô hình: không khí lấy đi 2 phần trăm tầm xa ở mực nước biển, tỉ lệ với khối lượng riêng. Không khí loãng hơn đã thêm bao nhiêu? (c) Ở mực nước biển, cú nhảy sẽ dài bao nhiêu? Hai hiệu ứng giải thích được phần nào của phần vượt $\qty{0.55}{m}$ so với kỉ lục cũ? Mô hình này bỏ qua những gì?
+Bob Beamon nhảy được $\qty{8.90}{m}$ ở Thành phố Mexico năm 1968 (@sec:jmp-scaling). Thành phố nằm ở độ cao $\qty{2240}{m}$ [@olympedia1968marathon], ở vĩ độ khoảng $19^\circ$ bắc. Ở đó công thức trọng trường chuẩn của @moritz2000, trừ đi $\qty{3.086e-6}{m/s^2}$ cho mỗi mét độ cao, cho $g = \qty{9.779}{m/s^2}$. Khí quyển chuẩn cho không khí ở đó khối lượng riêng $\rho = \qty{0.982}{kg/m^3}$, so với $\qty{1.225}{kg/m^3}$ ở mực nước biển [@ussa1976]. Ở mực nước biển lấy $\const{g}$. (a) Với cùng tốc độ và góc rời đất, tầm xa của pha bay tỉ lệ với $1/g$. $g$ nhỏ hơn đã thêm bao nhiêu? (b) Lấy giá trị mô hình: không khí lấy đi 2 phần trăm tầm xa ở mực nước biển, tỉ lệ với khối lượng riêng. Không khí loãng hơn đã thêm bao nhiêu? (c) Ở mực nước biển, cú nhảy sẽ dài bao nhiêu? Hai hiệu ứng giải thích được phần nào của phần vượt $\qty{0.55}{m}$ so với kỉ lục cũ? Mô hình này bỏ qua những gì?
 :::
 
 ::: exercise exr:jmp-arch-trunk (Một thân nặng trong kiểu nhảy Fosbury) {level=3 kind=derivation}

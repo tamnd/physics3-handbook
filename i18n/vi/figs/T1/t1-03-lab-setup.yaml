@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-03-lab-setup.py in Vietnamese.
+'(a)~the tube': '(a)~cái ống'
+'(b)~the reading': '(b)~đọc nhiệt độ'
+'turn over': 'lật ngược'
+'steel shot': 'bi thép'
+'foam cup': 'cốc xốp'
+'DS18B20': 'DS18B20'
+'Arduino': 'Arduino'
+'A sketch in two panels. (a) A tall tube stands upright, closed by a cap at each end. Steel shot lies in a heap at the bottom. A brace on the left marks the inner length L of the tube. On the right, one brace marks the length l of the heap of shot, and another the height h from the top of the heap to the top cap. A curved arrow over the top of the tube says turn over, and a dashed arrow inside it points down. (b) A foam cup full of steel shot has a lid of card. A probe passes through the lid into the middle of the shot, and its cable leads to an Arduino board.': 'Một hình phác gồm hai hình. (a) Một ống dài dựng đứng, mỗi đầu đậy một nắp. Bi thép nằm thành đống ở đáy. Một dấu ngoặc nhọn bên trái chỉ chiều dài trong L của ống. Bên phải, một dấu ngoặc chỉ chiều cao l của đống bi, một dấu ngoặc khác chỉ độ cao h từ mặt đống bi đến nắp trên. Một mũi tên cong phía trên đầu ống ghi lật ngược, và một mũi tên nét đứt trong ống chỉ xuống dưới. (b) Một cốc xốp đầy bi thép, có nắp bằng bìa. Một đầu dò xuyên qua nắp vào giữa đống bi, và cáp của nó nối tới một bo mạch Arduino.'

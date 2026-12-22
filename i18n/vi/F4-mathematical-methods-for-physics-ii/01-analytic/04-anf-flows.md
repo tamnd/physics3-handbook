@@ -29,7 +29,7 @@ $$ q = 2U|\sin\theta| , $$ {#eq:anf-cylinder-speed}
 gấp đôi tốc độ của dòng chảy ở đỉnh và ở đáy (@fig:anf-cylinder).
 
 Áp suất suy ra từ định luật Bernoulli. Trong một dòng chảy lí tưởng dừng không có xoáy, $p + \tfrac{1}{2}\rho q^2$ có cùng một giá trị tại mọi điểm, nên với áp suất $p_\infty$ của dòng chảy ở xa,
-$$ p - p_\infty = \tfrac{1}{2}\rho\,(U^2 - q^2) = \tfrac{1}{2}\rho U^2\,(1 - 4\sin^2\theta) \quad\text{on the wall} . $$ {#eq:anf-pressure}
+$$ p - p_\infty = \tfrac{1}{2}\rho\,(U^2 - q^2) = \tfrac{1}{2}\rho U^2\,(1 - 4\sin^2\theta) \quad\text{trên thành} . $$ {#eq:anf-pressure}
 Áp suất cao nhất tại các điểm dừng và thấp nhất ở đỉnh và ở đáy. Nó có cùng giá trị tại $\theta$ và tại $\pi - \theta$, phía trước và phía sau. Vậy áp suất đẩy vào mặt trước của hình trụ mạnh đúng bằng nó đẩy vào mặt sau, và lực tổng hợp dọc theo dòng chảy bằng không. Kết quả này của dòng chảy lí tưởng, do d'Alembert tìm ra [@dalembert1752], mâu thuẫn với mọi dòng chảy thật, nơi một hình trụ chịu một lực cản (@mis:anf-pushes-cylinder). Dòng chảy lí tưởng bỏ qua lớp mỏng sát thành, nơi độ nhớt tác dụng, và sau một hình trụ thật, dòng chảy tách khỏi thành và áp suất ở phía sau vẫn thấp.
 
 ::: figure fig:anf-cylinder {fig=f4-01-cylinder width=1}

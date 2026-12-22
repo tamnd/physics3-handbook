@@ -2,7 +2,7 @@
 title: Magnetization and the H field
 ---
 
-A piece of iron the size of a sugar cube has about $10^{23}$ atoms. We cannot follow the moment of each one. As Chapter 5 does for the electric dipoles of a dielectric, we describe the matter by its moment per volume, and we find the field that these moments make by a trick: we replace them by currents.
+A piece of iron the size of a sugar cube has about $10^{23}$ atoms. We cannot follow the moment of each one, and we do not need to. As Chapter 5 does for the electric dipoles of a dielectric, we describe the matter by its moment per volume. Then we find the field of all these moments by a trick: we replace them by currents.
 
 ## Magnetization
 
@@ -24,7 +24,7 @@ This is about half of the $4\,\mu_\mathrm{B}$ of a free iron atom (@fig:mmt-shel
 
 ## Bound currents
 
-What field does a magnetized body make? We could add the dipole fields of all its atoms. There is a simpler way. Each atom is a small current loop. Inside the body, the loops cancel each other, and only a current on the surface is left.
+What field does a magnetized body make? We could add the dipole fields of all its atoms, but there is a simpler way. Each atom is a small current loop. Inside the body, neighbouring loops cancel each other, and only a current on the surface is left.
 
 ::: derivation der:mmt-bound-current (The bound current of a uniformly magnetized body)
 Cut a slab of uniform magnetization $\mathbf{M}$, which points out of the page, into small cubes of side $a$, as in @fig:mmt-many-loops (a). Each cube has the moment $Ma^3$. Replace it by a square loop of current round its four side faces: the moment of the loop is the current times the area, $Ia^2$, so the current must be
@@ -38,7 +38,7 @@ It flows round the body, at right angles to $\mathbf{M}$, in the sense given by 
 (a) A slab with a uniform magnetization out of the page, cut into small squares, each replaced by a current loop. Where two loops touch, their currents are opposite and cancel. (b) What is left: a current on the edge of the slab, with the current per length $K_\mathrm{b} = M$.
 :::
 
-This current is the **bound current**. It is not a current of free charges: no charge moves along the surface from one place to another. It is the sum of the motions of the electrons in the atoms of the surface layer. But for the field that it makes, it is a current like any other, and Biot and Savart's law applies to it.
+This current is the **bound current**. It is not a current of free charges: no charge moves along the surface from one place to another. It is the sum of the motions of the electrons in the atoms of the surface layer. But it makes a field as any other current does, and Biot and Savart's law applies to it.
 
 For a long rod magnetized along its axis, the bound current goes round the side of the rod, as in @fig:mmt-rod-current. That is exactly the current of a long solenoid with $N/\ell$ turns per length and the current $I$, if $(N/\ell)I = M$. @sec:bsv-ampere found the field inside a long solenoid, $\mu_0 (N/\ell) I$. So the field inside a long uniformly magnetized rod is
 $$ B = \mu_0 M . $$ {#eq:mmt-rod-field}
@@ -87,7 +87,7 @@ A cut through the right side of a magnetized rod. The bound current flows into t
 
 Ampère's law, @eq:bsv-ampere, holds for all currents, free and bound:
 $$ \oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0\left(I_\mathrm{free} + I_\mathrm{b}\right) . $$
-We control the free current, in the wires. We do not control the bound current: it depends on the matter and on the field. So we put the bound current on the left with @eq:mmt-bound-loop:
+We control the free current, in the wires, but not the bound current, which depends on the matter and on the field. So we put the bound current on the left with @eq:mmt-bound-loop:
 $$ \oint_C \left(\frac{\mathbf{B}}{\mu_0} - \mathbf{M}\right)\cdot\mathrm{d}\boldsymbol{\ell} = I_\mathrm{free} . $$
 
 ::: definition def:mmt-h-field (The field H)
@@ -131,7 +131,7 @@ Without the rod, $B = \mu_0 H = \qty{1.01e-3}{T}$.
 *Check.* The bound current per length on the rod is $K_\mathrm{b} = M = \qty{7.99e5}{A/m}$, 999 times the free current per length $(N/\ell)I = \qty{800}{A/m}$. The total current per length is 1000 times the free one, and so is $B$. $M$ is about half the saturation magnetization of iron, so the value $\mu_r = 1000$ is still reasonable.
 :::
 
-@fig:mmt-rod-solenoid shows the result. The iron does almost all the work: a small free current lines up the atomic moments, and their bound current makes a field a thousand times larger. This is why the cores of [electromagnets]{.idx key="electromagnet!iron core of"}, transformers and motors are made of iron.
+@fig:mmt-rod-solenoid shows the result. Almost all of the field comes from the iron. A small free current lines up the atomic moments, and their bound current makes a field a thousand times larger. This is why the cores of [electromagnets]{.idx key="electromagnet!iron core of"}, transformers and motors are made of iron.
 
 ::: figure fig:mmt-rod-solenoid {fig=e1-09-rod-solenoid width=1}
 A long solenoid with an iron rod, cut along its axis. The free current in the wire (the marks of the coil) and the bound current on the surface of the rod (the smaller marks) go round in the same sense. Inside the rod, $\mathbf{H}$, $\mathbf{M}$ and $\mathbf{B}$ point along the axis. The arrows are not to scale: in @ex:mmt-iron-rod, $M$ is 999 times $H$.

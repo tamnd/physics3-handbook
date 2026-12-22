@@ -1,0 +1,13 @@
+key: gonzalo2024
+type: article
+authors: [Tomás E. Gonzalo, Michele Lucente]
+title: "PEANUTS: a software for the automatic computation of solar neutrino flux and its propagation within Earth"
+journal: The European Physical Journal C
+volume: 84
+number: 2
+year: 2024
+pages: "119"
+doi: 10.1140/epjc/s10052-024-12423-3
+url: https://arxiv.org/abs/2303.15527
+open: true
+note: The paper of the PEANUTS code (https://github.com/michelelucente/PEANUTS, GPL-3.0). data/A1/ssm-profile and data/A1/solar-neutrinos read its copies of the B16 neutrino files and of Bahcall's hep spectrum (commit d41ee99), since the authors' pages could not be reached; the data belong to their authors.

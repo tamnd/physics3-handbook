@@ -1,0 +1,12 @@
+key: ecma130
+type: standard
+authors: [Ecma International]
+title: "Data interchange on read-only 120 mm optical data disks (CD-ROM)"
+edition: 2
+publisher: Ecma International
+year: 1996
+number: ECMA-130
+url: https://ecma-international.org/publications-and-standards/standards/ecma-130/
+accessed: 2026-12-23
+open: true
+note: "The standard of the CD-ROM. Its clause 11.3 says that the spiral track shall have a pitch of 1.6 micrometres plus or minus 0.1 micrometre. Q1 Chapter 5 compares the track spacing of the CD lab with it."

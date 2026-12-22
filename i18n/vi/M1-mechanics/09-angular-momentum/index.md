@@ -1,7 +1,7 @@
 ---
 title: Mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/index.md
-source_hash: "6921888f"
+source_hash: "d017662b"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 Một người ngồi trên ghế xoay, mỗi tay cầm một chai nước, dang tay ra và quay chậm (a). Ở thời điểm $t = \qty{4}{s}$, người đó kéo hai chai sát vào ngực (b). Chiếc điện thoại đặt trên ngực ghi tốc độ quay $\omega_z$ bằng con quay hồi chuyển của nó (c). Trong chưa đến nửa giây, tốc độ quay tăng từ $1{,}9$ lên $\qty{4.4}{rad/s}$. Trước và sau khi kéo tay vào, ma sát ở ổ trục làm ghế quay chậm lại một chút. Số liệu này là số liệu mô phỏng: nó được tính từ một mô hình của một lần quay như vậy, với các số liệu của @lab:swivel-chair. Đây không phải là kết quả đo, và bài thực hành giúp bạn có số liệu của riêng mình.
 :::
 
-Bạn hãy ngồi trên một chiếc ghế xoay, mỗi tay cầm một chai nước đầy. Dang thẳng tay giữ hai chai ra xa, và nhờ một người bạn quay ghế chậm. Rồi kéo hai chai sát vào ngực. Ghế lập tức quay nhanh hơn, dù người bạn không đẩy thêm và sàn nhà cũng không đẩy gì. Đưa hai chai ra xa trở lại, ghế quay chậm đi. Vận động viên trượt băng nghệ thuật dùng chính mẹo này ở cuối một vòng xoay, còn vận động viên nhảy cầu và thể dục dụng cụ dùng nó khi đang ở trên không.
+Bạn hãy ngồi lên một chiếc ghế xoay, mỗi tay cầm một chai đầy nước. Dang thẳng hai tay để giữ chai ra xa, và nhờ một người bạn quay ghế thật chậm. Rồi kéo hai chai sát vào ngực. Ghế lập tức quay nhanh hơn, dù người bạn không đẩy thêm và sàn nhà cũng không đẩy gì. Đưa hai chai ra xa trở lại, ghế quay chậm đi. Vận động viên trượt băng nghệ thuật dùng chính mẹo này ở cuối một vòng xoay, còn vận động viên nhảy cầu và thể dục dụng cụ dùng nó khi đang ở trên không.
 
-@fig:opening-chair-gyro cho thấy con quay hồi chuyển của chiếc điện thoại trên ngực bạn ghi được gì. Tốc độ quay tăng hơn gấp đôi khi hai chai được kéo vào. Không có ngoại lực nào tác dụng theo hướng quay, và không có gì từ bên ngoài đẩy vào ghế. Vậy cái gì làm ghế quay nhanh hơn? Hơn nữa, động năng của ghế và người ngồi tăng hơn hai lần. Năng lượng đó từ đâu ra?
+@fig:opening-chair-gyro cho thấy con quay hồi chuyển của chiếc điện thoại trên ngực bạn ghi được gì. Tốc độ quay tăng hơn gấp đôi khi hai chai được kéo vào. Không có gì ở bên ngoài đẩy cho ghế quay. Vậy cái gì làm ghế quay nhanh hơn? Động năng của ghế và người ngồi cũng tăng hơn gấp đôi. Năng lượng đó từ đâu ra?
 
 Chương này trả lời cả hai câu hỏi bằng một đại lượng mới, mômen động lượng. Với một hạt, mômen động lượng đối với một điểm đã chọn là tích có hướng của vectơ vị trí và động lượng, $\mathbf{L} = \mathbf{r}\times\mathbf{p}$. Mômen lực làm thay đổi mômen động lượng, giống như lực làm thay đổi động lượng. Các nội lực của một hệ không thể làm thay đổi mômen động lượng toàn phần của hệ, nên một vật kéo khối lượng của nó lại gần trục thì phải quay nhanh hơn. Cũng định luật này giải thích vì sao một con quay quay nhanh không bị đổ, và vì sao trục của Trái Đất quay trên một mặt nón với chu kì 26 000 năm. Nó còn giải thích vì sao ngày dài thêm khi Mặt Trăng lùi ra xa.
 

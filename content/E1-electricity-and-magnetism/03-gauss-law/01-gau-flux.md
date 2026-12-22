@@ -2,13 +2,13 @@
 title: Flux
 ---
 
-Gauss's law is a statement about flux. Before we state it, we define flux and learn to compute it. The idea comes from a [flow of water]{.idx key="flux!of a flow of water"}, so we start there.
+Hold a fishing net in a stream. Much water goes through it when it faces the stream, and none when you turn it edge on. Gauss's law asks the same of the electric field: how much of it goes through a surface. This quantity is the flux. The idea comes from a [flow of water]{.idx key="flux!of a flow of water"}, so we start there.
 
 ## Water through a loop
 
 Water flows in a wide channel with the same velocity $\mathbf{v}$ everywhere. Hold a wire loop of area $A$ in the flow, with its plane at a right angle to the flow. In a time $\mathrm{d}t$ the water that crosses the loop fills a box of base $A$ and length $v\,\mathrm{d}t$. So the volume that crosses the loop per second is $vA$.
 
-Now tilt the loop, so that its plane is no longer at a right angle to the flow. Less water goes through it. @fig:gau-water-loop shows why: the flow sees the loop from the side, and the loop blocks a smaller part of the flow. If the normal to the loop makes the angle $\theta$ with the flow, the loop blocks the area $A\cos\theta$, and the volume per second is $vA\cos\theta$. At $\theta = 90°$ the loop lies along the flow and no water crosses it.
+Now tilt the loop, so that its plane is no longer at a right angle to the flow. Less water goes through it. @fig:gau-water-loop shows why: seen along the flow, a tilted loop is narrower, so it blocks a smaller part of the flow. If the normal to the loop makes the angle $\theta$ with the flow, the loop blocks the area $A\cos\theta$, and the volume per second is $vA\cos\theta$. At $\theta = 90°$ the loop lies along the flow and no water crosses it.
 
 ::: figure fig:gau-water-loop {fig=e1-03-water-loop width=1}
 Water flows to the right through a loop, seen from the side. (a) The loop faces the flow, and 10 of the evenly spaced flow lines go through it. (b) The same loop tilted by $55°$ blocks a smaller part of the flow, and 6 lines go through it. The number of lines falls as $\cos\theta$: $10\cos 55° = 5.7$.

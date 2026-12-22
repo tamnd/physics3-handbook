@@ -1,0 +1,11 @@
+# B16-GS98 neutrino fluxes at 1 au (fluxes_b16.dat; Table 6 of Vinyoles et al. 2017 has 5.29e6 for 17F), mean neutrino energy and energy left in the Sun per neutrino (Bahcall 2002, PRC 65, 025801, Table I)
+# r10, r50, r90: radius inside which 10, 50, 90 percent of the neutrinos of the kind are made
+source,flux_cm2_s,frac_unc_1sigma,mean_E_nu_MeV,alpha_MeV,r10_R,r50_R,r90_R
+pp,5.980e+10,0.006,0.2668,13.0987,0.055,0.111,0.186
+pep,1.440e+08,0.01,1.445,11.9193,0.047,0.097,0.162
+hep,7.980e+03,0.3,9.628,3.737,0.070,0.136,0.222
+7Be,4.930e+09,0.06,0.814,12.6008,0.033,0.067,0.113
+8B,5.460e+06,0.12,6.735,6.6305,0.024,0.049,0.080
+13N,2.780e+08,0.15,0.706,3.4577,0.028,0.064,0.172
+15O,2.050e+08,0.17,0.996,21.5706,0.025,0.052,0.088
+17F,5.280e+06,0.2,0.998,2.363,0.024,0.050,0.084

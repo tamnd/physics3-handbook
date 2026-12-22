@@ -1,0 +1,67 @@
+# F2, chapter 6, fig:prp-power-rule. The power rule u_r(y) = |p| u_r(x) for y = x^p (eq:prp-power), computed from a
+# formula, not simulated. On log-log axes x^p is a straight line of slope p, so a band of +-u_r(x) about x = 1 becomes a
+# band of +-|p| u_r(x) of y; the steps of the curve itself, (1 + u_r)^p - 1 and 1 - (1 - u_r)^p, are shown beside it.
+# The start, p = 2 with u_r(x) = 5 percent, is the steepest line of panel (a) of the still picture
+# figs/F2/f2-06-power-rule.py: +-10 percent of y. Panel (b), the V of |p| against p, is drawn per unit of u_r(x).
+inputs:
+  - key: p
+    label:
+      en: "Power, <var>p</var>"
+      vi: "Số mũ, <var>p</var>"
+    min: -3
+    max: 3
+    step: 0.05
+    start: 2
+  - key: ur
+    label:
+      en: "Relative standard uncertainty of the input, <var>u</var><sub>r</sub>(<var>x</var>) in %"
+      vi: "Độ bất định chuẩn tương đối của đại lượng vào, <var>u</var><sub>r</sub>(<var>x</var>) theo %"
+    min: 0
+    max: 10
+    step: 0.5
+    start: 5
+readout:
+  - key: ury
+    label: "<var>u</var><sub>r</sub>(<var>y</var>) = |<var>p</var>| <var>u</var><sub>r</sub>(<var>x</var>)"
+    unit: "%"
+    digits: 2
+  - key: hi
+    label: "|(1 + <var>u</var><sub>r</sub>)<sup><var>p</var></sup> − 1|"
+    unit: "%"
+    digits: 2
+  - key: lo
+    label: "|1 − (1 − <var>u</var><sub>r</sub>)<sup><var>p</var></sup>|"
+    unit: "%"
+    digits: 2
+say:
+  up:
+    en: "Computed from a formula. On log axes y = x^p is a line of slope {p}, so a band of ±{ur} percent of x becomes ±{ury} percent of y. The curve itself gives steps of {hi} and {lo} percent."
+    vi: "Tính từ công thức. Trên trục logarit, y = x^p là đường thẳng có hệ số góc {p}, nên dải ±{ur} phần trăm của x thành ±{ury} phần trăm của y. Chính đường cong cho các bước {hi} và {lo} phần trăm."
+  down:
+    en: "Computed from a formula. A negative power gives a falling line of slope {p}, but the relative uncertainty is still |p| times: ±{ur} percent of x becomes ±{ury} percent of y. The curve itself gives steps of {hi} and {lo} percent."
+    vi: "Tính từ công thức. Số mũ âm cho một đường đi xuống có hệ số góc {p}, nhưng độ bất định tương đối vẫn nhân với |p|: ±{ur} phần trăm của x thành ±{ury} phần trăm của y. Chính đường cong cho các bước {hi} và {lo} phần trăm."
+  flat:
+    en: "With p = 0, y = 1 whatever x is, and the input contributes nothing."
+    vi: "Với p = 0, y = 1 với mọi x, và đại lượng vào không đóng góp gì."
+  none:
+    en: "With u_r(x) = 0 there is no band, and u_r(y) = 0."
+    vi: "Với u_r(x) = 0 không có dải nào, và u_r(y) = 0."
+checks:
+  # the start, panel (a): p = 2, +-5 percent of x becomes +-10 percent of y
+  - in: {}
+    out: {ury: 10, hi: 10.250000000000004, lo: 9.750000000000004, say: up}
+  # the other two lines of panel (a): p = 1/2 and p = 1
+  - in: {p: 0.5}
+    out: {ury: 2.5, hi: 2.469507659595993, lo: 2.5320565519103666, say: up}
+  - in: {p: 1}
+    out: {ury: 5, hi: 5.000000000000004, lo: 5.000000000000004, say: up}
+  # panel (b), u_r(x) = 1 percent: the V has the value |p| percent; the period of g = 4 pi^2 L / T^2 has p = -2
+  - in: {p: -2, ur: 1}
+    out: {ury: 2, hi: 1.9703950593079167, lo: 2.030405060708085, say: down}
+  - in: {p: 3, ur: 1}
+    out: {ury: 3, hi: 3.0301000000000133, lo: 2.9700999999999977, say: up}
+  # p = 0 and u_r(x) = 0
+  - in: {p: 0}
+    out: {ury: 0, hi: 0, lo: 0, say: flat}
+  - in: {ur: 0}
+    out: {ury: 0, hi: 0, lo: 0, say: none}

@@ -1,20 +1,20 @@
 ---
 title: Va chạm
 source: content/M1-mechanics/07-collisions/index.md
-source_hash: "37093477"
+source_hash: "8ce25efc"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
 ::: figure fig:opening-bounce-sound {fig=m1-07-opening-bounce-sound width=1}
-(a) Âm thanh của một quả bóng nảy trên sàn cứng, do một điện thoại ghi lại. Mỗi lần nảy tạo ra một tiếng tách. Các tiếng tách đến ngày càng sát nhau và dừng lại sau khoảng \qty{4}{s}. (b) Khoảng thời gian giữa một tiếng tách và tiếng tách tiếp theo, theo số thứ tự của lần nảy. Mỗi khoảng thời gian bằng cùng một phần, 0,85, của khoảng thời gian trước nó, nên các khoảng thời gian lập thành một cấp số nhân. Trục đứng có thang logarit, nên các điểm nằm trên một đường thẳng. Bản ghi được tính từ mô hình một quả bóng có $e = 0{,}85$ thả từ độ cao \qty{0.50}{m}; bài thí nghiệm của chương này cho bạn một bản ghi của chính bạn.
+(a) Âm thanh của một quả bóng nảy trên sàn cứng, do một điện thoại ghi lại. Mỗi lần nảy tạo ra một tiếng gõ. Các tiếng gõ đến ngày càng sát nhau và dừng lại sau khoảng \qty{4}{s}. (b) Khoảng thời gian giữa một tiếng gõ và tiếng gõ tiếp theo, theo số thứ tự của lần nảy. Mỗi khoảng thời gian bằng cùng một phần, 0,85, của khoảng thời gian trước nó, nên các khoảng thời gian lập thành một cấp số nhân. Trục đứng có thang logarit, nên các điểm nằm trên một đường thẳng. Bản ghi được tính từ mô hình một quả bóng có $e = 0{,}85$ thả từ độ cao \qty{0.50}{m}; bài thí nghiệm của chương này cho bạn một bản ghi của chính bạn.
 :::
 
-Hãy thả một quả bóng xuống sàn cứng và lắng nghe. Quả bóng nảy lên với một tiếng tách, bay lên, rơi xuống và lại kêu tách. Mỗi lần nảy thấp hơn lần trước, và các tiếng tách đến ngày càng nhanh, như một hồi trống dồn dập dần. Sau vài giây, quả bóng nằm yên. Một điện thoại có ứng dụng phyphox ghi lại các tiếng tách và cho thời điểm của từng tiếng, như trên @fig:opening-bounce-sound.
+Hãy thả một quả bóng xuống sàn cứng và lắng nghe. Quả bóng nảy lên với một tiếng gõ, bay lên, rơi xuống và lại gõ một tiếng. Mỗi lần nảy thấp hơn lần trước, và các tiếng gõ đến ngày càng nhanh, như một hồi trống mỗi lúc một dồn dập. Sau vài giây, quả bóng nằm yên. Một điện thoại có ứng dụng phyphox ghi lại các tiếng gõ và cho thời điểm của từng tiếng, như trên @fig:opening-bounce-sound.
 
-Các khoảng thời gian giữa các tiếng tách tuân theo một quy luật đơn giản. Mỗi khoảng thời gian bằng cùng một phần của khoảng thời gian trước nó. Với quả bóng trong hình, phần đó là 0,85, ở lần nảy thứ nhất cũng như ở lần nảy thứ mười. Quả bóng không mất cùng một lượng tốc độ sau mỗi lần nảy. Nó giữ lại cùng một tỉ lệ tốc độ của mình. Phần năng lượng còn lại đi đâu? Vì sao tỉ lệ đó như nhau ở mỗi lần nảy? Và làm sao một quả bóng có thể nảy vô số lần chỉ trong vài giây?
+Các khoảng thời gian giữa các tiếng gõ tuân theo một quy luật đơn giản. Mỗi khoảng thời gian bằng cùng một phần của khoảng thời gian trước nó. Với quả bóng trong hình, phần đó là 0,85, ở lần nảy thứ nhất cũng như ở lần nảy thứ mười. Quả bóng không mất cùng một lượng tốc độ sau mỗi lần nảy. Nó giữ lại cùng một tỉ lệ của tốc độ. Trong mô hình đơn giản nhất, nó thậm chí nảy vô số lần, vậy mà vẫn nằm yên sau vài giây. Ta sẽ thấy vì sao có thể như vậy. Nhưng phần năng lượng mà quả bóng mất sau mỗi lần nảy đi đâu?
 
-Một lần nảy là một va chạm của quả bóng với sàn. Ở Chương 5, bạn đã thấy rằng động lượng toàn phần của hai vật như nhau trước và sau va chạm. Đó là một quy luật, nhưng một va chạm của hai vật trên một đường thẳng có hai tốc độ chưa biết sau va chạm. Quy luật thứ hai liên quan đến năng lượng. Trong một số va chạm, động năng như nhau trước và sau va chạm. Trong phần lớn các va chạm thì không, và phần động năng mất đi trở thành âm thanh, dao động và nội năng của các vật. Chương này đo phần mất mát đó bằng một con số, hệ số phục hồi, và tìm mất mát lớn nhất mà định luật bảo toàn động lượng cho phép. Một hệ quy chiếu chuyển động cùng khối tâm làm cho mỗi va chạm trở nên đơn giản. Cũng những ý tưởng đó giải thích trợ lực hấp dẫn của một tàu thăm dò vũ trụ, và cú đẩy mà tàu vũ trụ DART truyền cho một tiểu hành tinh năm 2022.
+Một lần nảy là một va chạm của quả bóng với sàn. Ở Chương 5, bạn đã thấy rằng động lượng toàn phần của hai vật như nhau trước và sau va chạm. Đó là một quy luật. Một quy luật thì chưa đủ, vì sau va chạm trên một đường thẳng có hai tốc độ chưa biết. Quy luật thứ hai liên quan đến năng lượng. Trong một số va chạm, động năng như nhau trước và sau va chạm. Trong phần lớn các va chạm thì không, và phần động năng mất đi trở thành âm thanh, dao động và nội năng của các vật. Chương này đo phần mất mát đó bằng một con số, hệ số phục hồi, và tìm mất mát lớn nhất mà định luật bảo toàn động lượng cho phép. Một hệ quy chiếu chuyển động cùng khối tâm làm cho mỗi va chạm trở nên đơn giản. Cũng những ý tưởng đó giải thích trợ lực hấp dẫn của một tàu thăm dò vũ trụ, và cú đẩy mà tàu vũ trụ DART truyền cho một tiểu hành tinh năm 2022.
 
 ## Mục tiêu
 
@@ -46,4 +46,4 @@ Một quả bi-a lăn về phía một quả bi thứ hai cùng khối lượng 
 Một quả bi-a đang chuyển động va vào một quả bi cùng khối lượng đang đứng yên, hơi lệch tâm. Hai quả bi rời đi theo hai đường. Góc giữa hai đường đó bằng bao nhiêu?
 :::
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Góc giữa hai đường đi nhỏ hơn $90^\circ$, bằng đúng góc đó, hay lớn hơn? Góc đó có phụ thuộc vào việc quả bi thứ nhất va lệch tâm bao nhiêu không? @sec:collisions-in-2d trả lời cả hai câu hỏi bằng một lập luận ngắn về năng lượng và động lượng.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Góc giữa hai đường đi nhỏ hơn, bằng hay lớn hơn $90^\circ$? Góc đó có phụ thuộc vào việc quả bi thứ nhất va lệch tâm bao nhiêu không? @sec:collisions-in-2d trả lời cả hai câu hỏi bằng một lập luận ngắn về năng lượng và động lượng.

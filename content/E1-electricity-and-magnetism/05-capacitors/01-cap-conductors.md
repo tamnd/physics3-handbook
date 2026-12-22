@@ -2,7 +2,7 @@
 title: Conductors in equilibrium
 ---
 
-In a conductor some charges are free to move (Chapter 1). Put charge on a metal body, or bring a charge near it, and the free electrons move. In a metal they stop again in much less than a microsecond, and then nothing moves.
+Touch a charged metal ball with a finger, and the whole ball loses its charge. A charged plastic ball loses it only at the place that you touch, because in a conductor some charges are free to move (Chapter 1). Put charge on a metal body, or bring a charge near it, and the free electrons move. They stop again in much less than a microsecond, and then nothing moves.
 
 ::: definition def:cap-equilibrium (Electrostatic equilibrium)
 A conductor is in **electrostatic equilibrium** when no charge in it moves.
@@ -21,7 +21,7 @@ where $\sigma$ is the charge on each unit of area of the surface and $\hat{\math
 A small part of the surface of a charged conductor. Inside the metal the field is zero. Immediately outside, the field points straight out of the surface, with the size $\sigma/\varepsilon_0$. A field along the surface, crossed out, cannot exist in equilibrium, because it would move the surface charges.
 :::
 
-These are the [boundary conditions]{.idx key="boundary conditions!of a conductor"} of a conductor. Note the reason for fact 1. The field inside is zero, but not because no charges are there. The free charges of the metal are there, and their field cancels the field of the outside charges.
+These are the [boundary conditions]{.idx key="boundary conditions!of a conductor"} of a conductor. Note the reason for fact 1. It is not that no charges are there: the free charges of the metal are there, and their field cancels the field of the outside charges.
 
 ## Charge collects at sharp points
 
@@ -62,7 +62,7 @@ The computed field near a grounded rod under a negative cloud, in a plane throug
 
 ## One answer only
 
-Suppose that you know all the charges outside the conductors, and the potential or the charge of each conductor. Then only one field satisfies the conditions of this section. In words: if two fields satisfied them, their difference would be the field of conductors that each have zero potential or zero net charge, with no other charges anywhere, and that field is zero. Chapter 4 states this for the equation of the potential, and math3:N9 gives a proof. The result is useful: if you can guess a field that satisfies all the conditions, then it is the answer. The next section uses this idea.
+Suppose that you know all the charges outside the conductors, and the potential or the charge of each conductor. Then only one field satisfies the conditions of this section. In words: if two fields satisfied them, their difference would be the field of conductors that each have zero potential or zero net charge, with no other charges anywhere, and that field is zero. Chapter 4 states this for the equation of the potential, and math3:N9 gives a proof. This helps in practice: if you can guess a field that satisfies all the conditions, then it is the answer. We use this idea in the next section.
 
 ::: check chk:cap-conductors
 1. A metal sphere of radius \qty{5.0}{cm} carries \qty{10}{nC}. Find the surface density $\sigma$ and the field immediately outside.

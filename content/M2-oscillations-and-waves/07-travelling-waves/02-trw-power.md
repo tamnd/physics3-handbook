@@ -2,7 +2,7 @@
 title: Power and intensity
 ---
 
-@sec:trw-energy found that the energy of a wave moves along the string. Energy moves only when a force does work, so some force must carry it. This section finds that force and the rate at which it does work, the power of the wave. Then it takes the same idea to waves in space.
+When there is no hose, people stand in a row and pass buckets of water to a fire from hand to hand. Nobody walks, and still the water arrives. A string passes on the energy of @sec:trw-energy in the same way. Each piece does work on the next one, so some force must act between them. In this section we find that force and the rate at which it does work, the power of the wave. Then we take the same idea to waves in space.
 
 ## The force that carries the energy
 

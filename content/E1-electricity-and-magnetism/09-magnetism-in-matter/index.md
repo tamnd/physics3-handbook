@@ -8,7 +8,7 @@ title: Magnetism in matter
 
 Hold a strong magnet near an iron nail and the nail jumps to it. Hold it near a copper coin and nothing seems to happen. Now balance a drinking straw on a pin, put a grape on each end, and bring the magnet close to one grape. The grape moves slowly away, as @fig:mmt-opening shows. A grape is mostly water, and the magnet pushes water away. A magnet does not only pull iron: it acts on all matter, but on most matter so weakly that you need a quiet balance to see it.
 
-The question of this chapter is: why does a magnet pick up iron but not copper, and why does a grape move away from a strong magnet? The answer is in the atoms. The electrons of an atom move, and moving charge is a current. Chapters 7 and 8 showed that a current makes a magnetic field and that a field acts on a current. So each atom is a current loop of atomic size, a small magnet, and a piece of matter is a set of about $10^{23}$ of them. What a magnet does to the matter depends on how these small magnets respond to its field: they can turn against it, as in water, turn with it a little, as in aluminium, or line up with it and with each other, as in iron.
+So why does a magnet pick up iron but not copper, and why does a grape move away from a strong magnet? The answer is in the atoms. The electrons of an atom move, and moving charge is a current. Chapters 7 and 8 showed that a current makes a magnetic field and that a field acts on a current. So an atom can act as a current loop of atomic size, a small magnet, and a piece of matter holds about $10^{23}$ atoms. What a magnet does to the matter depends on how the atoms respond to its field. In water they have no moment of their own, and the field gives them a small one that points against it. In aluminium the field turns small magnets along it a little. In iron they line up with it and with each other.
 
 This chapter takes the step from the atoms to the bulk. It defines the magnetization $\mathbf{M}$, the magnetic moment per volume, shows that a magnetized body acts exactly as a set of currents on its surface, and introduces the field $\mathbf{H}$, which depends only on the currents that we control. Then it sorts matter into three kinds by its response: diamagnetic, paramagnetic and ferromagnetic.
 
@@ -32,7 +32,7 @@ This chapter uses the magnetic field of a current, the force and the torque of a
 1. A circular loop of radius $\qty{2.0}{cm}$ carries the current $\qty{3.0}{A}$. What is its magnetic moment, and in which direction does it point? (Chapter 7)
 2. A long solenoid has 800 turns on a length of $\qty{0.40}{m}$ and carries $\qty{0.50}{A}$. What is the field inside it? (@sec:bsv-ampere)
 3. What is the field on the axis of a circular loop of radius $a$ with the current $I$, at the distance $z$ from its centre? (@sec:bsv-biot-savart)
-4. A magnetic moment $\mathbf{m}$ sits in a uniform field $\mathbf{B}$. What is its energy, and in which direction does it want to turn? (Chapter 7)
+4. A magnetic moment $\mathbf{m}$ sits in a uniform field $\mathbf{B}$. What is its energy, and in which direction does the field turn it? (Chapter 7)
 5. Far from an electric dipole, how does the size of its field change when the distance doubles? (Chapter 2)
 :::
 

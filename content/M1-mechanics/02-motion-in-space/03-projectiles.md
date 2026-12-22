@@ -2,7 +2,7 @@
 title: Projectiles
 ---
 
-A ball that leaves a hand or a table moves on a curve and then lands. Near the ground, and while the air does not matter, its acceleration is the same at every point of the path: $\mathbf{g}$, straight down. This section uses the vectors of @sec:vectors-for-motion and @sec:velocity-and-acceleration-vectors to find the path, the range and the height of such a body. At the end we test the result against numbers that Galileo wrote down near 1608, and you repeat his test with a marble.
+When you throw a ball to a friend, you pick an angle and a speed that are about right, without a calculation. This section does the calculation. Near the ground, and while the air does not matter, the ball has the same acceleration at every point of its path: $\mathbf{g}$, straight down. With the vectors of @sec:vectors-for-motion and @sec:velocity-and-acceleration-vectors that is enough to find the path, the range and the height. At the end we test the result against numbers that Galileo wrote down near 1608, and you repeat his test with a marble.
 
 ## The model {#sec:projectile-model}
 
@@ -29,7 +29,7 @@ Lean states this model as a structure. A projectile has the size $g > 0$ of the 
 
 ## The two components do not affect each other {#sec:independent-components}
 
-Put the $x$ axis horizontal and the $y$ axis up, with the origin at the launch point, so that $\mathbf{g} = -g\,\hat{\mathbf{y}}$. A projectile has $\mathbf{a} = \mathbf{g}$, so by @prop:vector-derivative its components are $a_x = 0$ and $a_y = -g$. Each component is a motion on a line with constant acceleration, and Chapter 1 gives its solution. The body leaves the origin at $t = 0$ with the speed $v_0$ at the angle $\theta$ above the horizontal, so $v_{0x} = v_0\cos\theta$ and $v_{0y} = v_0\sin\theta$. Then
+We choose the axes so that gravity acts along only one of them. Put the $x$ axis horizontal and the $y$ axis up, with the origin at the launch point, so that $\mathbf{g} = -g\,\hat{\mathbf{y}}$. A projectile has $\mathbf{a} = \mathbf{g}$, so by @prop:vector-derivative its components are $a_x = 0$ and $a_y = -g$. Each component is a motion on a line with constant acceleration, and you know its solution from Chapter 1. The body leaves the origin at $t = 0$ with the speed $v_0$ at the angle $\theta$ above the horizontal, so $v_{0x} = v_0\cos\theta$ and $v_{0y} = v_0\sin\theta$. Then
 
 $$ x(t) = v_0\cos\theta\; t, \qquad y(t) = v_0\sin\theta\; t - \tfrac12 g t^2, $$ {#eq:projectile-position}
 
@@ -45,7 +45,7 @@ Now we can answer the Predict question of the opening. A ball thrown horizontall
 
 ## The path is a parabola
 
-Eliminate $t$ from @eq:projectile-position. For $\cos\theta \neq 0$, $t = x/(v_0\cos\theta)$, and
+The equations for $x(t)$ and $y(t)$ say where the ball is at each instant. The shape of the path does not need the time, so we eliminate $t$ from @eq:projectile-position. For $\cos\theta \neq 0$, $t = x/(v_0\cos\theta)$, and
 
 $$ y = x\tan\theta - \frac{g}{2v_0^2\cos^2\theta}\,x^2. $$ {#eq:projectile-path}
 
@@ -69,7 +69,7 @@ For $0 < \theta < \pi/2$, $\sin 2\theta \leq 1$, with equality only at $2\theta 
 Lean checks this derivation in the model of @mod:projectile, for $v_0 > 0$ and $0 < \theta < \pi/2$. For $t > 0$ the height is zero only at $t_\text{f}$, and the three results of @eq:projectile-range hold. At $t_\text{f}/2$ the vertical velocity is zero, and at no time is the height above $y_\text{max}$. Lean also shows $R \le v_0^2/g$, with equality only at $\theta = \pi/4$, and that the angle $\pi/2 - \theta$ gives the same range.
 :::
 
-@fig:range-vs-angle plots the range against the angle. Near 45° the curve is flat: at 40° or 50° the range is $\sin 80^\circ = 0.985$ of its largest value. A small error in the angle near 45° costs little range. @fig:same-range-pairs shows two pairs of angles that land at the same point. The steeper path of each pair stays longer in the air and rises higher.
+@fig:range-vs-angle plots the range against the angle. Near 45° the curve is flat: at 40° or 50° the range is $\sin 80^\circ = 0.985$ of its largest value. So you lose little range when you miss 45° by a few degrees. @fig:same-range-pairs shows two pairs of angles that land at the same point. The steeper path of each pair stays longer in the air and rises higher.
 
 ::: figure fig:range-vs-angle {fig=m1-02-range-vs-angle width=0.6}
 The range in units of $v_0^2/g$ against the launch angle: $R/(v_0^2/g) = \sin 2\theta$. The curve is symmetric about 45°, and the dashed lines show that 30° and 60° give the same range, 0.87.
@@ -84,16 +84,16 @@ A football leaves the ground at $\qty{25}{m/s}$ at 35° above the horizontal. Ig
 
 First estimate. The largest range is $v_0^2/g \approx (\qty{25}{m/s})^2/(\qty{10}{m/s^2}) \approx \qty{60}{m}$, and 35° is not far from 45°, so expect a little less than $\qty{60}{m}$. Now @eq:projectile-range gives the range $R = (\qty{25}{m/s})^2 \sin 70^\circ/(\const{g}) = \qty{59.9}{m}$ and the time of flight $t_\text{f} = 2 \times \qty{25}{m/s} \times \sin 35^\circ/(\const{g}) = \qty{2.92}{s}$. The greatest height is $y_\text{max} = (\qty{25}{m/s} \times \sin 35^\circ)^2/(2 \times \const{g}) = \qty{10.5}{m}$.
 
-Is the model good here? The model of @sec:projectiles-in-air gives a football a terminal speed of about $\qty{19}{m/s}$, below the launch speed. At $\qty{25}{m/s}$ the drag of the air is then about $(25/19)^2 \approx 1.7$ times the weight of the ball. So the air is far from negligible, and a real kick at this speed lands well short of $\qty{60}{m}$. The model gives an upper bound, not a prediction to 1 percent.
+Do not trust this number for a real kick. The model of @sec:projectiles-in-air gives a football a terminal speed of about $\qty{19}{m/s}$, below the launch speed. At $\qty{25}{m/s}$ the drag of the air is then about $(25/19)^2 \approx 1.7$ times the weight of the ball. So the air is far from negligible, and a real kick at this speed lands well short of $\qty{60}{m}$. The model gives an upper bound, not a prediction to 1 percent.
 :::
 
 ## Hitting a target {#sec:hitting-a-target}
 
-To hit a point $(x, y)$ at a given speed, we solve @eq:projectile-path for the angle. Write $1/\cos^2\theta = 1 + \tan^2\theta$. Then the equation is a quadratic in $\tan\theta$:
+A player knows where the target is and how fast she can throw, and she needs the angle. To hit a point $(x, y)$ at a given speed, we solve @eq:projectile-path for the angle. Write $1/\cos^2\theta = 1 + \tan^2\theta$. Then the equation is a quadratic in $\tan\theta$:
 
 $$ \frac{gx^2}{2v_0^2}\tan^2\theta - x\tan\theta + \left(y + \frac{gx^2}{2v_0^2}\right) = 0. $$ {#eq:aim-quadratic}
 
-A quadratic has two real roots, one double root, or none. So there are two angles that hit the target, or one, or none.
+A quadratic has two real roots, one double root, or none. So there are two angles that hit the target, or one, or none when the target is out of reach.
 
 ::: example ex:target-angle (The angle to hit a target)
 You throw a ball at $\qty{15}{m/s}$ at a target $\qty{12}{m}$ away and $\qty{5.0}{m}$ up. At what angle must you throw?

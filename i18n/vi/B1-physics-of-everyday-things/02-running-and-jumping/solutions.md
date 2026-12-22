@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/solutions.md
-source_hash: "4a1eba33"
+source_hash: "df9aca8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -152,11 +152,11 @@ Chia @eq:jmp-contact-exact cho $\pi\sqrt{m/k}$, và viết $mg/(F_\mathrm{max} -
 :::
 
 ::: answer exr:jmp-beamon-altitude
-(a) $\qty{3.0}{cm}$. (b) $\qty{3.3}{cm}$. (c) $\qty{8.84}{m}$; hai hiệu ứng giải thích được $\qty{6.3}{cm}$, khoảng 11 phần trăm của phần vượt.
+(a) $\qty{2.8}{cm}$. (b) $\qty{3.6}{cm}$. (c) $\qty{8.84}{m}$; hai hiệu ứng giải thích được $\qty{6.4}{cm}$, khoảng 12 phần trăm của phần vượt.
 :::
 
 ::: solution exr:jmp-beamon-altitude
-(a) Ở mực nước biển, cùng pha bay đó sẽ đi tới $\qty{8.90}{m} \times \qty{9.777}{m/s^2}/\const{g} = \qty{8.870}{m}$, nên $g$ nhỏ hơn đã thêm $\qty{2.99}{cm}$. (b) Ở Thành phố Mexico, không khí lấy đi $2 \times 0{,}98/1{,}2 = 1{,}63$ phần trăm tầm xa. Ở mực nước biển nó sẽ lấy đi 2 phần trăm, nên cú nhảy sẽ là $\qty{8.870}{m} \times 0{,}98/0{,}9837 = \qty{8.837}{m}$. Không khí loãng hơn đã thêm $\qty{3.3}{cm}$. (c) Ở mực nước biển, cú nhảy sẽ dài khoảng $\qty{8.84}{m}$, vẫn vượt kỉ lục cũ $\qty{8.35}{m}$ là $\qty{0.49}{m}$. Hai hiệu ứng giải thích được $\qty{6.3}{cm}$ của $\qty{0.55}{m}$, khoảng 11 phần trăm. Mô hình bỏ qua đà chạy nhanh hơn mà không khí loãng cho phép, gió và tư thế của vận động viên, và bản thân giá trị 2 phần trăm là một giá trị mô hình.
+(a) Ở mực nước biển, cùng pha bay đó sẽ đi tới $\qty{8.90}{m} \times \qty{9.779}{m/s^2}/\const{g} = \qty{8.872}{m}$, nên $g$ nhỏ hơn đã thêm $\qty{2.8}{cm}$. (b) Ở Thành phố Mexico, không khí lấy đi $2 \times 0{,}982/1{,}225 = 1{,}60$ phần trăm tầm xa. Ở mực nước biển nó sẽ lấy đi 2 phần trăm, nên cú nhảy sẽ là $\qty{8.872}{m} \times 0{,}98/0{,}9840 = \qty{8.836}{m}$. Không khí loãng hơn đã thêm $\qty{3.6}{cm}$. (c) Ở mực nước biển, cú nhảy sẽ dài khoảng $\qty{8.84}{m}$, vẫn vượt kỉ lục cũ $\qty{8.35}{m}$ là $\qty{0.49}{m}$. Hai hiệu ứng giải thích được $\qty{8.90}{m} - \qty{8.836}{m} = \qty{6.4}{cm}$ của $\qty{0.55}{m}$, khoảng 12 phần trăm. Mô hình bỏ qua đà chạy nhanh hơn mà không khí loãng cho phép, gió và tư thế của vận động viên, và bản thân giá trị 2 phần trăm là một giá trị mô hình. Phần lớn sự thay đổi của $g$ đến từ vĩ độ, không phải từ độ cao: ở mực nước biển ở $19^\circ$ bắc, trọng trường chuẩn đã là $\qty{9.786}{m/s^2}$.
 :::
 
 ::: answer exr:jmp-arch-trunk

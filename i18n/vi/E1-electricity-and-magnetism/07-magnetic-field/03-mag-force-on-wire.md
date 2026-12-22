@@ -1,12 +1,12 @@
 ---
 title: Lực tác dụng lên dòng điện
 source: content/E1-electricity-and-magnetism/07-magnetic-field/03-mag-force-on-wire.md
-source_hash: "f43f71dc"
+source_hash: "42be75ff"
 translator: agent
 reviewed_by: ""
 ---
 
-Dòng điện trong một dây dẫn là một dòng các điện tích chuyển động, nên một dây dẫn có dòng điện đặt trong một từ trường chịu tổng các lực tác dụng lên các điện tích chuyển động của nó. Lực này làm chạy mọi [động cơ điện]{.idx} và mọi chiếc loa. [Ampère]{.idx key="Ampère, André-Marie"} đã tìm ra các lực tác dụng lên dòng điện vào mùa thu năm 1820, chỉ vài tuần sau khi có tin về chiếc kim nam châm của Oersted. Mục này tìm lực tác dụng lên một đoạn dây ngắn, rồi lên một dây thẳng, một dây cong và một vòng dây kín.
+Đặt nhẹ một ngón tay lên màng của một chiếc loa đang phát một nốt trầm, bạn sẽ thấy màng loa rung. Phía sau màng, một cuộn dây mang dòng điện của bản nhạc nằm trong một từ trường, và từ trường đẩy cuộn dây. Lực này cũng làm quay mọi [động cơ điện]{.idx}. Nó không phải là một lực mới: dòng điện trong dây là một dòng các điện tích chuyển động, nên dây chịu tổng các lực tác dụng lên các điện tích đó. [Ampère]{.idx key="Ampère, André-Marie"} đã tìm ra các lực tác dụng lên dòng điện vào mùa thu năm 1820, chỉ vài tuần sau khi có tin về chiếc kim nam châm của Oersted. Mục này tìm lực tác dụng lên một đoạn dây ngắn, rồi lên một dây thẳng, một dây cong và một vòng dây kín.
 
 ## Lực tác dụng lên một đoạn dây
 
@@ -17,7 +17,7 @@ Một dây dẫn treo giữa hai cực của một nam châm hình chữ U, nơi
 :::
 
 ::: derivation der:mag-wire-force (Lực tác dụng lên một phần tử dòng điện)
-Lấy một đoạn dây ngắn có chiều dài $\mathrm{d}\ell$ và tiết diện $A$, trong một từ trường $\mathbf{B}$. Nó chứa $n$ hạt tải điện trong một đơn vị thể tích, mỗi hạt có điện tích $q$, và chúng chuyển động dọc theo dây với vận tốc trung bình $\mathbf{v}_\mathrm{d}$, vận tốc trôi của Chương 6. Tính trung bình, mỗi hạt tải điện chịu lực $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$. Đoạn dây chứa $nA\,\mathrm{d}\ell$ hạt tải điện, nên lực tác dụng lên tất cả chúng là
+Lấy một đoạn dây ngắn có chiều dài $\mathrm{d}\ell$ và diện tích mặt cắt $A$, trong một từ trường $\mathbf{B}$. Nó chứa $n$ hạt tải điện trong một đơn vị thể tích, mỗi hạt có điện tích $q$, và chúng chuyển động dọc theo dây với vận tốc trung bình $\mathbf{v}_\mathrm{d}$, vận tốc trôi của Chương 6. Tính trung bình, mỗi hạt tải điện chịu lực $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$. Đoạn dây chứa $nA\,\mathrm{d}\ell$ hạt tải điện, nên lực tác dụng lên tất cả chúng là
 $$ \mathrm{d}\mathbf{F} = nA\,\mathrm{d}\ell\; q\mathbf{v}_\mathrm{d}\times\mathbf{B} . $$
 Cường độ dòng điện trong dây là $I = nqv_\mathrm{d}A$ (Chương 6). Gọi $\mathrm{d}\boldsymbol{\ell}$ là vectơ có độ dài $\mathrm{d}\ell$ dọc theo dây, theo chiều dòng điện. Với các hạt tải điện dương, vectơ này hướng theo $\mathbf{v}_\mathrm{d}$, nên $nAq\,\mathrm{d}\ell\,\mathbf{v}_\mathrm{d} = I\,\mathrm{d}\boldsymbol{\ell}$, và
 $$ \mathrm{d}\mathbf{F} = I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B} . $$ {#eq:mag-wire-element}
@@ -52,7 +52,7 @@ Phần hướng về phía bắc là $F_\mathrm{N} = I\ell B_\mathrm{d} = \qty{4
 
 ## Một dây dẫn giữa hai cực của một nam châm
 
-Lực tác dụng lên một dây dẫn cho ta một cách đơn giản để đo từ trường. Đặt một nam châm lên một chiếc cân nhà bếp, và giữ cố định một dây thẳng trong khe giữa hai cực của nó, vuông góc với từ trường, như trong @fig:mag-balance. Khi có dòng điện chạy qua, từ trường đẩy dây lên hoặc xuống với lực $I\ell B$. Theo định luật III Newton, dây đẩy nam châm theo chiều ngược lại với một lực có cùng độ lớn, và số chỉ của cân thay đổi.
+Với một chiếc cân nhà bếp, bạn có thể đo từ trường. Đặt một nam châm lên cân, và giữ cố định một dây thẳng trong khe giữa hai cực của nó, vuông góc với từ trường, như trong @fig:mag-balance. Khi có dòng điện chạy qua, từ trường đẩy dây lên hoặc xuống với lực $I\ell B$. Theo định luật 3 Newton, dây đẩy nam châm theo chiều ngược lại với một lực có cùng độ lớn, và số chỉ của cân thay đổi.
 
 ::: figure fig:mag-balance {fig=e1-07-balance width=0.85}
 Một nam châm đặt trên một chiếc cân, và một dây dẫn được giữ bởi một giá đỡ đi qua khe giữa hai cực của nó, vuông góc với từ trường. (a) Các lực: từ trường đẩy dây lên với $I\boldsymbol{\ell}\times\mathbf{B}$, và dây đẩy nam châm xuống với một lực có cùng độ lớn. (b) Độ thay đổi của số chỉ theo cường độ dòng điện, với $B = \qty{0.20}{T}$ trên một đoạn $\ell = \qty{4.0}{cm}$. Đó là một đường thẳng đi qua gốc.
@@ -63,7 +63,7 @@ Trong cách bố trí của @fig:mag-balance, từ trường bao phủ một đo
 
 Lực tác dụng lên dây là
 $$ F = I\ell B = \qty{12}{mN} . $$
-Một chiếc cân hiển thị một lực dưới dạng khối lượng có trọng lượng bằng lực đó, nên số chỉ thay đổi $\Delta m = F/g = \qty{1.22}{g}$. Một chiếc cân nhà bếp có độ phân giải $\qty{0.01}{g}$ thấy rõ sự thay đổi này. Đảo ngược câu hỏi: từ độ thay đổi của số chỉ, cường độ dòng điện và chiều dài, $B = g\,\Delta m/(I\ell)$ cho ta từ trường.
+Một chiếc cân hiển thị một lực dưới dạng khối lượng có trọng lượng bằng lực đó, nên số chỉ thay đổi $\Delta m = F/g = \qty{1.22}{g}$. Một chiếc cân nhà bếp có độ phân giải $\qty{0.01}{g}$ thấy rõ sự thay đổi này. Ngược lại, khi biết độ thay đổi của số chỉ, cường độ dòng điện và chiều dài, ta tìm được từ trường $B = g\,\Delta m/(I\ell)$.
 :::
 
 ## Dây dẫn cong và vòng dây kín
@@ -93,7 +93,7 @@ Với một vòng dây hình chữ nhật, kết quả này dễ thấy (@fig:ma
 Một vòng dây hình chữ nhật có dòng điện $I$ trong một từ trường đều. (a) $\mathbf{B}$ nằm trong mặt phẳng của vòng dây, hướng sang phải. Các cạnh dọc theo $\mathbf{B}$ không chịu lực. Cạnh trái chịu một lực hướng ra khỏi trang giấy và cạnh phải chịu một lực hướng vào trong trang giấy. Hợp lực bằng không, nhưng hai lực làm quay vòng dây. (b) $\mathbf{B}$ hướng ra khỏi trang giấy, vuông góc với vòng dây. Bốn lực hướng ra ngoài trong mặt phẳng và cộng lại bằng không.
 :::
 
-Trong một từ trường không đều, các lực tác dụng lên hai cạnh của một vòng dây không bằng nhau, và còn lại một hợp lực. Đây là cách một nam châm kéo một vòng dây, và kéo một nam châm khác. Chương 9 dùng điều này để giải thích vì sao một nam châm hút được sắt.
+Trong một từ trường không đều, các lực tác dụng lên hai cạnh của một vòng dây không bằng nhau, và còn lại một hợp lực. Đây là cách một nam châm hút một vòng dây, và hút một nam châm khác. Chương 9 dùng điều này để giải thích vì sao một nam châm hút được sắt.
 
 ## Loa
 
@@ -102,7 +102,7 @@ $$ F = I\ell B = 2\pi a N I B . $$ {#eq:mag-loudspeaker}
 Cuộn dây được dán vào một màng loa hình nón nhẹ bằng giấy. Khi dòng điện của bản nhạc thay đổi, lực thay đổi theo, và màng loa đẩy không khí.
 
 ::: figure fig:mag-loudspeaker {fig=e1-07-loudspeaker width=0.95}
-(a) Một chiếc loa bị cắt đôi. Một nam châm hình vành khuyên có lõi sắt tạo ra một từ trường dọc theo bán kính trong một khe hẹp. Cuộn dây loa nằm trong khe và được gắn với màng loa. (b) Cuộn dây nhìn từ phía trước. Từ trường hướng ra ngoài tại mỗi điểm, dòng điện chạy quanh cuộn dây theo chiều kim đồng hồ, và $I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B}$ hướng ra khỏi trang giấy tại mọi đoạn. Các lực cộng lại thành một lực dọc theo trục.
+(a) Một chiếc loa được cắt đôi. Một nam châm hình vành khuyên có lõi sắt tạo ra một từ trường dọc theo bán kính trong một khe hẹp. Cuộn dây loa nằm trong khe và được gắn với màng loa. (b) Cuộn dây nhìn từ phía trước. Từ trường hướng ra ngoài tại mỗi điểm, dòng điện chạy quanh cuộn dây theo chiều kim đồng hồ, và $I\,\mathrm{d}\boldsymbol{\ell}\times\mathbf{B}$ hướng ra khỏi trang giấy tại mọi đoạn. Các lực cộng lại thành một lực dọc theo trục.
 :::
 
 ::: example ex:mag-loudspeaker (Lực tác dụng lên cuộn dây loa)

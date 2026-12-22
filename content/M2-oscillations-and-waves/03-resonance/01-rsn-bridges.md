@@ -2,7 +2,7 @@
 title: Two bridges
 ---
 
-Two bridges set the problem of this chapter. Each one moved far more than its designers expected, and in each the motion came at one of its natural frequencies.
+Before we look for a cause, we collect what people saw and measured on the two bridges. Each one moved far more than its designers expected. And in each, the motion came at one of its natural frequencies.
 
 ## The Millennium Bridge
 
@@ -12,9 +12,9 @@ The sway did not go on all the time. It built up when many people were on a span
 
 How far did the deck move? A sway $x = X\cos\omega t$ has the acceleration $-\omega^2X\cos\omega t$, so its largest acceleration is $\omega^2X$. On the south span, at $f = \qty{0.8}{Hz}$, an acceleration of $\qty{2.0}{m/s^2}$ means
 $$ X = \frac{a}{(2\pi f)^2} = \frac{\qty{2.0}{m/s^2}}{(2\pi \times \qty{0.8}{Hz})^2} = \qty{8}{cm} . $$
-A sway of 8 cm each way is not dangerous for the steel of a bridge. It is a great deal for a person who tries to walk on it.
+A sway of 8 cm each way is not dangerous for the steel of a bridge. But it is a great deal for a person who tries to walk on it.
 
-The engineers measured the damping of the sideways modes and found 0.6 to 0.8 % of critical damping [@dallard2001]. In the language of Chapter 2, the ratio $b/b_\mathrm{c} = \gamma/2\omega_0$ is about 0.007, so $Q = \omega_0/\gamma \approx 70$. Such a deck, once pushed, sways for about 70 cycles before its energy falls by the factor $e^{-2\pi}$. That is light damping, typical of a steel structure.
+The engineers measured the damping of the sideways modes and found 0.6 to 0.8 % of critical damping [@dallard2001]. In the language of Chapter 2, the ratio $b/b_\mathrm{c} = \gamma/2\omega_0$ is about 0.007, so $Q = \omega_0/\gamma \approx 70$. Such a deck, once pushed, sways for about 70 cycles before its energy falls to $e^{-2\pi}$ of its start. That is light damping, typical of a steel structure.
 
 What pushed it? A walker pushes on the ground with each step, down and also a little to the side: to the left with the left foot and to the right with the right foot. The vertical push comes once per step, near 2.0 Hz for a normal walk. The sideways push repeats only once in two steps, so its frequency is half the rate of the steps, near 1 Hz [@dallard2001]. @fig:rsn-bridge-frequencies puts these numbers on one axis. The sideways push of the walkers lies close to the 0.8 Hz and 1.0 Hz modes, but far from the first mode of the central span at 0.48 Hz, which swayed too.
 

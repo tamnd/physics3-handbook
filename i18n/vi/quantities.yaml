@@ -108,7 +108,7 @@ force of a hinge on a body: lực của bản lề lên một vật
 place of a person along a ladder, as a fraction of its length from the foot: vị trí của người trên thang, tính theo phần chiều dài của thang từ chân thang
 width of the base of a box: chiều rộng của đáy hộp
 number of books at the top of a stack: số cuốn sách ở đỉnh một chồng sách
-angle at the field point in the shell theorem: góc tại điểm xét trường trong định lý vỏ cầu
+angle at the field point in the shell theorem: góc tại điểm xét trường trong định lí vỏ cầu
 torsion constant of a wire: hằng số xoắn của sợi dây
 length of the rod of a torsion balance or of a pendulum: chiều dài của thanh cân xoắn hoặc của con lắc
 semi-major axis of an orbit: bán trục lớn của quỹ đạo
@@ -566,6 +566,37 @@ length of a source of light: chiều dài của một nguồn sáng
 # A1 chapter 4, section 05 (part C)
 mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
 mass attenuation coefficient: hệ số suy giảm khối lượng
+# A1 chapter 5, sections 03 and 04 (part B)
+energy of the level n of hydrogen: năng lượng của mức n của hiđrô
+number of a level of hydrogen: số thứ tự của một mức của hiđrô
+mass fraction of hydrogen: tỉ lệ khối lượng của hiđrô
+mass fraction of helium: tỉ lệ khối lượng của heli
+mass fraction of the elements heavier than helium: tỉ lệ khối lượng của các nguyên tố nặng hơn heli
+# A1 chapter 5, sections 01 and 02 (part A)
+order of a grating spectrum: bậc của phổ cách tử
+number of lit lines of a grating: số vạch được chiếu sáng của cách tử
+resolving power of a grating: năng suất phân giải của cách tử
+difference of phase between the waves from neighbouring lines of a grating: độ lệch pha giữa các sóng từ hai vạch kề nhau của cách tử
+angle of a diffracted beam from the straight beam: góc của một chùm nhiễu xạ so với chùm đi thẳng
+focal length of the camera of a spectrograph: tiêu cự của buồng ảnh của máy chụp phổ
+Planck constant: hằng số Planck
+number hc/(lambda k_B T): số hc/(lambda k_B T)
+'function x^5/(e^x - 1) of the derivation of Wien''s law': hàm x^5/(e^x - 1) trong cách suy ra định luật Wien
+power that each square metre of a black body sends out: công suất mà mỗi mét vuông của vật đen phát ra
+Stefan-Boltzmann constant: hằng số Stefan-Boltzmann
+Wien displacement constant: hằng số dịch chuyển Wien
+spectral radiance, the power per unit area, unit wavelength and unit solid angle: độ chói phổ, công suất trên một đơn vị diện tích, một đơn vị bước sóng và một đơn vị góc khối
+wavelength of the peak of a black-body spectrum: bước sóng tại đỉnh của phổ vật đen
+smallest difference of wavelength that a grating separates: hiệu bước sóng nhỏ nhất mà cách tử tách được
+angle that the Sun spans: góc mà Mặt Trời chắn
+# A1 chapter 5, index and sections 05 and 07 (part C)
+wavelength of a line at rest: bước sóng của một vạch khi đứng yên
+redshift: dịch chuyển đỏ
+period of the light that a star sends out: chu kì của ánh sáng mà một ngôi sao phát ra
+period of a turn or of an orbit: chu kì quay hoặc chu kì của một quỹ đạo
+radius of the Sun: bán kính của Mặt Trời
+# A1 chapter 5, section 06 (part D)
+wavelength for each pixel of a calibration: bước sóng ứng với mỗi điểm ảnh của một phép hiệu chuẩn
 # A1 chapter 6, sections 05 and 07 (part C)
 absolute magnitude in the band X: cấp sao tuyệt đối trong dải X
 absolute magnitude in the band V: cấp sao tuyệt đối trong dải V
@@ -664,6 +695,8 @@ standard deviation of the residuals of a fit: độ lệch chuẩn của các ph
 thermodynamic temperature: nhiệt độ nhiệt động lực học
 Celsius temperature: nhiệt độ Celsius
 pressure: áp suất
+heat: nhiệt lượng
+internal energy: nội năng
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
@@ -742,3 +775,65 @@ rise of the top ball of a stack: độ cao nảy lên của quả bóng trên c�
 speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
 time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
 coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên
+
+# A1 chapter 7, sections 01 to 03 (part A)
+
+solar constant: hằng số mặt trời
+effective temperature of a star: nhiệt độ hiệu dụng của ngôi sao
+ratio of lead-206 to lead-204: tỉ số chì-206 trên chì-204
+ratio of lead-207 to lead-204: tỉ số chì-207 trên chì-204
+ratio of uranium-238 to lead-204 today: tỉ số urani-238 trên chì-204 ngày nay
+ratio of uranium-238 to uranium-235 today: tỉ số urani-238 trên urani-235 ngày nay
+decay constant of uranium-238: hằng số phóng xạ của urani-238
+decay constant of uranium-235: hằng số phóng xạ của urani-235
+Kelvin-Helmholtz time: thời gian Kelvin-Helmholtz
+
+# A1 chapter 7, sections 04 and 05 (part B)
+
+pressure of a gas in a star: áp suất của khí trong ngôi sao
+mean mass of a particle of a gas: khối lượng trung bình của một hạt khí
+number of steps of a random walk: số bước của bước ngẫu nhiên
+flux of neutrinos, the number through a unit area each second: thông lượng neutrino, số hạt qua một đơn vị diện tích mỗi giây
+energy factor of nutrient i, the food energy of each gram: hệ số năng lượng của chất dinh dưỡng i, năng lượng thực phẩm của mỗi gam
+age of a person: tuổi của một người
+constant for the sex in the formula of the basal rate: hằng số theo giới tính trong công thức của mức chuyển hoá cơ bản
+MET value of an activity: giá trị MET của một hoạt động
+muscle efficiency: hiệu suất của cơ
+Froude number of a walk: số Froude của một bước đi
+temperature, a mean of the skin and the walls: nhiệt độ, trung bình của da và tường
+temperature of the skin: nhiệt độ của da
+temperature of the air: nhiệt độ của không khí
+temperature of the walls: nhiệt độ của tường
+wind chill: chỉ số gió lạnh
+convective heat transfer coefficient: hệ số truyền nhiệt đối lưu
+radiative heat transfer coefficient: hệ số truyền nhiệt bức xạ
+emissivity of the skin: độ phát xạ của da
+latent heat of evaporation of water: nhiệt hoá hơi riêng của nước
+thermal resistance of the clothes: nhiệt trở của quần áo
+air temperature in degrees Celsius, as a pure number: nhiệt độ không khí theo độ C, dưới dạng một số thuần
+wind speed at 10 m in kilometres per hour, as a pure number: tốc độ gió ở độ cao 10 m theo kilômét trên giờ, dưới dạng một số thuần
+pressure of the blood: áp suất của máu
+volume flow rate, the cardiac output: lưu lượng thể tích, cung lượng tim
+respiratory quotient: thương số hô hấp
+energy set free by each litre of oxygen: năng lượng giải phóng bởi mỗi lít oxi
+lean angle of a bicycle: góc nghiêng của xe đạp
+distance of the centre of mass from the contact line: khoảng cách từ khối tâm đến đường tiếp xúc
+time constant of the fall of a still bicycle: hằng số thời gian của sự đổ của xe đạp đứng yên
+lean at the start of a fall: góc nghiêng lúc bắt đầu đổ
+lean at the end of a fall: góc nghiêng lúc kết thúc đổ
+time to fall from one lean to another: thời gian đổ từ một góc nghiêng đến góc nghiêng khác
+steer angle of the front wheel: góc lái của bánh trước
+wheelbase: chiều dài cơ sở
+radius of a turn: bán kính của một khúc cua
+vertical force of the ground on the two wheels: lực thẳng đứng của mặt đất lên hai bánh xe
+friction force of the ground across the wheels: lực ma sát của mặt đất theo phương ngang bánh xe
+smallest radius of a turn at a speed: bán kính nhỏ nhất của khúc cua ở một tốc độ
+head angle of a bicycle: góc cổ lái của xe đạp
+fork offset: độ lệch phuộc
+radius of the front wheel with its tyre: bán kính của bánh trước cùng lốp
+trail of a bicycle: khoảng vết của xe đạp
+normal trail of a bicycle: khoảng vết pháp tuyến của xe đạp
+vertical force of the ground on the front wheel: lực thẳng đứng của mặt đất lên bánh trước
+friction force of the ground on the front wheel: lực ma sát của mặt đất lên bánh trước
+torque about the steering axis: mômen lực quanh trục lái
+coefficient of static friction: hệ số ma sát nghỉ

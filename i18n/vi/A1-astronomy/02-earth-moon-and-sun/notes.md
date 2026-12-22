@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/02-earth-moon-and-sun/notes.md
-source_hash: "442980cb"
+source_hash: "b5bdd03e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,17 +10,17 @@ reviewed_by: ""
 
 Các phép đo của chương này nằm trong số những phép đo đầu tiên mà con người dùng hình học để vươn tới những gì nằm ngoài tầm tay. Eratosthenes làm việc ở Alexandria vào thế kỉ thứ ba trước Công nguyên. Cuốn sách của chính ông đã mất, và chúng ta biết phương pháp của ông qua Cleomedes, người viết sau đó vài thế kỉ [@bowen2004]. Cleomedes cũng thuật lại phép đo của Posidonius dựa vào ngôi sao Canopus, chủ đề của @exr:ems-posidonius.
 
-Chuyên luận ngắn của Aristarchus, *On the Sizes and Distances of the Sun and Moon* (Về kích thước và khoảng cách của Mặt Trời và Mặt Trăng), vẫn còn, và Heath giới thiệu nó bằng tiếng Hy Lạp và tiếng Anh [@heath1913]. Nó xuất phát từ sáu giả thiết, trong đó có góc $\qty{87}{°}$ lúc trăng bán nguyệt, và từ đó suy ra các cận cho các tỉ số với toàn bộ sự chặt chẽ của hình học Hy Lạp. Công trình của Hipparchus về khoảng cách tới Mặt Trăng cũng đã mất. Toomer đã ghép lại nó từ những gì Ptolemy và Pappus thuật lại [@toomer1974].
+Chuyên luận ngắn của Aristarchus, *On the Sizes and Distances of the Sun and Moon* (Về kích thước và khoảng cách của Mặt Trời và Mặt Trăng), vẫn còn, và Heath giới thiệu nó bằng tiếng Hy Lạp và tiếng Anh [@heath1913]. Nó xuất phát từ sáu giả thiết, trong đó có góc $\qty{87}{°}$ lúc trăng bán nguyệt. Từ đó nó suy ra các cận cho các tỉ số với toàn bộ sự chặt chẽ của hình học Hy Lạp. Công trình của Hipparchus về khoảng cách tới Mặt Trăng cũng đã mất. Toomer đã ghép lại nó từ những gì Ptolemy và Pappus thuật lại [@toomer1974].
 
-Các khoảng cách của người Hy Lạp được dùng trong gần hai nghìn năm. Van Helden kể lại câu chuyện từ Aristarchus đến Halley [@vanhelden1985]. Khoảng cách tới Mặt Trời vẫn ở quanh 1200 lần bán kính Trái Đất cho đến khi kính thiên văn và thị sai của Sao Hỏa trong những năm 1670 cho thấy nó lớn hơn khoảng hai mươi lần.
+Các khoảng cách của người Hy Lạp được dùng trong gần hai nghìn năm. Van Helden kể lại câu chuyện từ Aristarchus đến Halley [@vanhelden1985]. Khoảng cách tới Mặt Trời vẫn ở quanh 1200 lần bán kính Trái Đất cho đến những năm 1670. Khi đó kính thiên văn và thị sai của Sao Hỏa cho thấy nó lớn hơn khoảng hai mươi lần.
 
 Sự thay đổi chậm của độ dài ngày hiện ra trong các lần nhật thực và nguyệt thực cổ. Các ghi chép của Babylon, Trung Hoa, thế giới Ả Rập và châu Âu cho tốc độ trung bình $\qty{1.8}{ms}$ mỗi thế kỉ [@stephenson2016]. Năm 1963, John Wells đọc ra số ngày trong một năm của kỉ Devon từ các vạch tăng trưởng của san hô [@wells1963].
 
 ## Ứng dụng ngày nay
 
-Mọi lần nhật thực và nguyệt thực của thế kỉ này đều đã được tính trước, kèm theo một bản đồ đường đi của nó. Trang web về nhật thực, nguyệt thực của NASA liệt kê chúng cùng các bản đồ và thời điểm [@espenak2026]. Những chương trình này dùng cùng các quỹ đạo và cùng hình học của các bóng như ở @sec:ems-eclipses, với hình dạng chính xác hơn của Trái Đất và của mép Mặt Trăng.
+Mọi lần nhật thực và nguyệt thực của thế kỉ này đều đã được tính trước, kèm theo một bản đồ đường đi của nó. Trang web về nhật thực, nguyệt thực của NASA liệt kê chúng cùng các bản đồ và thời điểm [@espenak2026]. Những chương trình này dùng cùng các quỹ đạo và cùng hình học của các bóng như ở @sec:ems-eclipses. Chúng thêm hình dạng chính xác hơn cho Trái Đất và cho mép Mặt Trăng.
 
-Các bảng thủy triều cộng các sóng của Mặt Trăng và của Mặt Trời trong @eq:ems-tide-sum, cùng hàng chục sóng nhỏ hơn, với biên độ và pha được khớp theo bản ghi của từng cảng. Các bảng này báo trước nhiều tháng những lần triều cường cao gần điểm cận địa, như vào tháng 1 năm 2027.
+Các bảng thủy triều cộng các sóng của Mặt Trăng và của Mặt Trời trong @eq:ems-tide-sum với hàng chục sóng nhỏ hơn. Biên độ và pha của chúng được khớp theo bản ghi của từng cảng. Các bảng này báo trước nhiều tháng những lần triều cường cao gần điểm cận địa, như vào tháng 1 năm 2027.
 
 Phép đo khoảng cách Mặt Trăng bằng laser vẽ nên quỹ đạo của Mặt Trăng. Các phép đo thời gian xác định quỹ đạo chính xác đến xentimét và hơn nữa, và cho các tốc độ thay đổi do thủy triều của quỹ đạo và của độ dài ngày [@williams2016]. Kích thước của Trái Đất ở @sec:ems-size-of-earth ngày nay được đo bằng vệ tinh. Elipxoit quy chiếu của GPS có bán kính xích đạo \const{R_E}.
 

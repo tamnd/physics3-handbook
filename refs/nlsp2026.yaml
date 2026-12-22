@@ -1,0 +1,10 @@
+key: nlsp2026
+type: web
+authors: [NASA Life Sciences Portal]
+title: "Space Linear Acceleration Mass Measurement Device (SLAMMD)"
+publisher: National Aeronautics and Space Administration
+year: 2026
+url: https://nlsp.nasa.gov/search/data/details/IDP-LSDA_HARDWARE-0000000000000097?dataType=HARDWARE
+accessed: 2026-12-22
+open: true
+note: The hardware record of SLAMMD, the device in the Human Research Facility rack of the International Space Station that measures the mass of a crew member by m = F/a. Two springs and a cam pull the guide arm inward with a constant force of 5.25 lb (23.3 N); an optical sensor records the position of the arm against the time, and a regression gives the mean acceleration. The range is 90 to 240 lb, the accuracy 0.5 lb, and it is calibrated with an 18 lb mass. S14 Chapter 7 uses it for the mass of an astronaut.

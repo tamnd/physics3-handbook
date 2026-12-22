@@ -2,11 +2,11 @@
 title: The Biot-Savart law
 ---
 
-In April 1820 [Hans Christian Oersted]{.idx key="Oersted, Hans Christian"} in Copenhagen put a [compass]{.idx sub="turned by a current"} under a wire and closed the circuit. The needle turned and stood across the wire. His report reached Paris in September. In October [Jean-Baptiste Biot]{.idx key="Biot, Jean-Baptiste"} and [Félix Savart]{.idx key="Savart, Félix"} hung a small magnet near a long vertical wire and timed its swings. A magnet swings faster in a stronger field, so the times gave the field at each distance. They found that the field of a long wire falls as $1/r$, where $r$ is the distance from the wire [@biot1820]. [Laplace]{.idx key="Laplace, Pierre-Simon"} then asked which law for a small piece of wire gives this $1/r$ when you add the pieces. This section states that law, the **Biot-Savart law**, and adds the pieces for a straight wire and for a loop.
+Turn a compass needle a little to one side and let it go. It swings back and forth before it comes to rest, and it swings faster where the field is stronger. So you can measure a magnetic field with a needle and a clock. In April 1820 [Hans Christian Oersted]{.idx key="Oersted, Hans Christian"} had seen a current turn a [compass]{.idx sub="turned by a current"}. In October [Jean-Baptiste Biot]{.idx key="Biot, Jean-Baptiste"} and [Félix Savart]{.idx key="Savart, Félix"} hung a small magnet near a long vertical wire and timed its swings at several distances. They found that the field of a long wire falls as $1/r$, where $r$ is the distance from the wire [@biot1820]. [Laplace]{.idx key="Laplace, Pierre-Simon"} then asked which law for a small piece of wire gives this $1/r$ when you add the pieces. This section states that law, the **Biot-Savart law**, and adds the pieces for a straight wire and for a loop.
 
 ## The law
 
-A current $I$ in a thin wire flows along the wire. Cut the wire into short pieces. A piece of length $\mathrm{d}\ell$ has the vector $\mathrm{d}\boldsymbol{\ell}$, which points along the wire in the direction of the current. The product $I\,\mathrm{d}\boldsymbol{\ell}$ is the **current element**. It plays the part that a small charge $\mathrm{d}q$ plays in Coulomb's law.
+To add up the field of a wire you need the field of a small piece of it. A current $I$ in a thin wire flows along the wire. Cut the wire into short pieces. A piece of length $\mathrm{d}\ell$ has the vector $\mathrm{d}\boldsymbol{\ell}$, which points along the wire in the direction of the current. The product $I\,\mathrm{d}\boldsymbol{\ell}$ is the **current element**. It plays the part that a small charge $\mathrm{d}q$ plays in Coulomb's law.
 
 ::: law law:bsv-biot-savart (The Biot-Savart law) {evidence=xp:bsv-oscillations lean="none: an empirical law; the evidence is the field of wires and coils, measured since 1820"}
 A current element $I\,\mathrm{d}\boldsymbol{\ell}$ at the point $\mathbf{r}'$ makes at the point $\mathbf{r}$ the magnetic field
@@ -51,7 +51,7 @@ For a long wire, $\beta_1 \to -90^\circ$ and $\beta_2 \to +90^\circ$, so the bra
 ::: derivation der:bsv-long-wire (The field of a long straight wire)
 At the distance $r$ from a long straight wire with the current $I$,
 $$ B = \frac{\mu_0 I}{2\pi r} . $$ {#eq:bsv-wire}
-The field lines are circles round the wire, in planes at right angles to it. The direction follows the [right-hand rule]{.idx sub="for a current"}: point the thumb of the right hand along the current, and the fingers curl in the direction of $\mathbf{B}$.
+The field lines are circles round the wire, in planes at right angles to it. Their direction follows the [right-hand rule]{.idx sub="for a current"}: point the thumb of the right hand along the current, and the fingers curl in the direction of $\mathbf{B}$.
 :::
 
 ::: experiment xp:bsv-oscillations (The swings of a magnet near a wire)

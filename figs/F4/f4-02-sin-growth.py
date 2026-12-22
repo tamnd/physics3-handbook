@@ -51,7 +51,10 @@ def sin_growth(a, b):
 
     box = (-math.pi, math.pi, -2.4, 2.4)
     b.view(-3.6, 3.9, -2.7, 2.9)
-    zaxes(b, -3.3, 3.3, -2.5, 2.5, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2])
+    zaxes(b, -3.3, 3.3, -2.5, 2.5, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], yticklabels=["", "", "", ""],
+          zero="")
+    b.label((0.0, 2.0), "2", pos="below right", gap=2)   # the zero at 0 has its dot; the level 4 passes at y = 2.09
+    b.label((0.0, -2.0), "-2", pos="above right", gap=2)
     for lev in LEVELS:
         for pts in ph.contour(mod2, box, lev * lev, n=240):
             b.path(pts, color="accent" if lev == 1 else "ink", width=style.VECTOR)

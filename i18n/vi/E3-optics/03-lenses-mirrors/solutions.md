@@ -139,7 +139,7 @@ Các số hạng $fx_\mathrm{o}$ và $fx_\mathrm{i}$ triệt tiêu, một số h
 
 ::: solution exr:lns-bessel
 (a) Với $s_\mathrm{i} = L - s_\mathrm{o}$,
-$$ \frac{1}{s_\mathrm{o}} + \frac{1}{L - s_\mathrm{o}} = \frac{1}{f} , \qquad \text{so} \qquad s_\mathrm{o}^2 - Ls_\mathrm{o} + fL = 0 . $$
+$$ \frac{1}{s_\mathrm{o}} + \frac{1}{L - s_\mathrm{o}} = \frac{1}{f} , \qquad \text{nên} \qquad s_\mathrm{o}^2 - Ls_\mathrm{o} + fL = 0 . $$
 Các nghiệm chỉ là số thực nếu $L^2 - 4fL \ge 0$, tức $L \ge 4f$.
 
 (b) Các nghiệm là $s_\mathrm{o} = (L \pm d)/2$ với $d = \sqrt{L^2 - 4fL}$, và $d$ là hiệu của chúng. Khi đó $d^2 = L^2 - 4fL$, nên $f = (L^2 - d^2)/(4L)$.
@@ -161,7 +161,7 @@ Thay $s_\mathrm{i} = L - s_\mathrm{o}$ vào công thức thấu kính mỏng. B�
 
 ::: solution exr:lns-mirror-surface
 (a) Với $n_2 = -n_1$ và $-s_\mathrm{i}$ ở chỗ của $s_\mathrm{i}$, @eq:lns-surface trở thành
-$$ \frac{n_1}{s_\mathrm{o}} + \frac{-n_1}{-s_\mathrm{i}} = \frac{-n_1 - n_1}{R} , \qquad \text{so} \qquad \frac{1}{s_\mathrm{o}} + \frac{1}{s_\mathrm{i}} = -\frac{2}{R} . $$
+$$ \frac{n_1}{s_\mathrm{o}} + \frac{-n_1}{-s_\mathrm{i}} = \frac{-n_1 - n_1}{R} , \qquad \text{nên} \qquad \frac{1}{s_\mathrm{o}} + \frac{1}{s_\mathrm{i}} = -\frac{2}{R} . $$
 Đây là @eq:lns-mirror với $f = -R/2$.
 
 (b) Với $R \to \infty$, vế phải bằng không, nên $s_\mathrm{i} = -s_\mathrm{o}$ và $m = +1$. Ảnh là ảnh ảo, ở sau gương xa bằng vật ở trước gương, cùng chiều và cùng độ lớn, như ở Chương 2.

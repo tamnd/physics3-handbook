@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-04-delta-of-g.py in Vietnamese.
+'(a)~the function $g(x) = x^2 - 4$': '(a)~hàm $g(x) = x^2 - 4$'
+'(b)~the pulse $\delta_\varepsilon(g(x))$': '(b)~xung $\delta_\varepsilon(g(x))$'
+'$\text{slope } 4$': '$\text{độ dốc } 4$'
+'$\text{area } 0.2515$': '$\text{diện tích } 0.2515$'
+'(a) A parabola against x from minus 3 to 3 that dips to minus 4 at x equals 0 and crosses zero at minus 2 and 2, marked by dots, with a dashed tangent line at each crossing. (b) Two narrow coloured bumps, one at x equals minus 2 and one at x equals 2, each about 0.2 high.': '(a) Đường parabol theo x từ âm 3 tới 3, xuống tới âm 4 tại x bằng 0 và cắt không tại âm 2 và 2, đánh dấu bằng chấm, với một tiếp tuyến nét đứt tại mỗi giao điểm. (b) Hai bướu hẹp có màu, một tại x bằng âm 2 và một tại x bằng 2, mỗi bướu cao khoảng 0,2.'
