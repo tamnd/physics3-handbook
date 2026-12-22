@@ -41,7 +41,7 @@ A body of \qty{0.20}{kg} on a spring of \qty{80}{N/m} with a damper of \qty{0.80
 
 *From rest.* By @eq:sod-general-driven the motion is $X\cos(\omega t - \varphi) + e^{-\gamma t}(A\cos\omega_\mathrm{d}t + B\sin\omega_\mathrm{d}t)$ with $\omega_\mathrm{d} = \sqrt{396}\,\unit{s^{-1}} = \qty{19.8997}{s^{-1}}$. The position at $t = 0$ gives $A = -X\cos\varphi = \qty{-11.598}{mm}$; the velocity gives $X\omega\sin\varphi - \gamma A + \omega_\mathrm{d} B = 0$, so $B = (\gamma A - X\omega\sin\varphi)/\omega_\mathrm{d} = \qty{-5.310}{mm}$. The transient falls by $e^{-6} = 0.0025$ in \qty{3}{s}, and after that the motion is the steady state to within \qty{0.04}{mm}.
 
-*Check.* In the steady state the drive does work on the body at the mean rate $\tfrac{1}{2}F_0 X\omega\sin\varphi = \qty{16.49}{mW}$, and the damper turns energy into heat at the mean rate $\tfrac{1}{2}b(X\omega)^2 = \qty{16.49}{mW}$. The two must agree, because the energy of the swing stays the same, and they do. The amplitude is 2.54 times the static stretch of \qty{5}{mm}, as the estimate expected.
+*Check.* In the steady state the drive does work on the body at the mean rate $\tfrac{1}{2}F_0 X\omega\sin\varphi = \qty{16.49}{mW}$. The damper turns energy into heat at the mean rate $\tfrac{1}{2}b(X\omega)^2 = \qty{16.49}{mW}$. The two must agree, because the energy of the swing stays the same, and they do. The amplitude is 2.54 times the static stretch of \qty{5}{mm}, as the estimate expected.
 :::
 
 ::: check chk:sod-driven

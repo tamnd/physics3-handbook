@@ -20,7 +20,7 @@ Tap a wine glass, and it rings for a while. A circuit with a coil and a capacito
 7. Run it, copy the readings, and double each voltage to get the voltage of the capacitor. Repeat the run three times to see that the ring repeats.
 
 ::: safety
-Power the board only from the USB port of a laptop, never from a wall supply. Do not join the 5 V pin to ground. Keep a resistor of at least \qty{100}{Ω} in series with pin 8 in both circuits. An electrolytic capacitor must sit with its stripe to ground and must be rated for at least \qty{16}{V}. The wrong way round it can heat and burst. The ring lifts the capacitor of the RLC circuit to nearly \qty{9}{V} for a moment, so use a film capacitor rated for at least \qty{50}{V} there. Before you touch or move a capacitor, empty it through a resistor of \qty{1}{kΩ} for a few seconds.
+Power the board only from the USB port of a laptop, never from a wall supply. Do not join the 5 V pin to ground. Keep a resistor of at least \qty{100}{Ω} in series with pin 8 in both circuits. An electrolytic capacitor must sit with its stripe to ground and must be rated for at least \qty{16}{V}. The wrong way round it can heat and burst. The ring lifts the capacitor of the RLC circuit to nearly \qty{9}{V} for a moment. So use a film capacitor rated for at least \qty{50}{V} there. Before you touch or move a capacitor, empty it through a resistor of \qty{1}{kΩ} for a few seconds.
 :::
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/solutions.md
-source_hash: "4d7ba1b2"
+source_hash: "a2fa6dcc"
 translator: agent
 reviewed_by: ""
 ---

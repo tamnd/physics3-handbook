@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một mạch RC và một mạch RLC"
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/06-sod-rlc-lab.md
-source_hash: "c9b0d192"
+source_hash: "42a02566"
 translator: agent
 reviewed_by: ""
 ---

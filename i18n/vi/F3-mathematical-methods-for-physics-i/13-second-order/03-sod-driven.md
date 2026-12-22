@@ -1,7 +1,7 @@
 ---
 title: Dao động tử cưỡng bức
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/03-sod-driven.md
-source_hash: "04547716"
+source_hash: "b7db7e83"
 translator: agent
 reviewed_by: ""
 ---

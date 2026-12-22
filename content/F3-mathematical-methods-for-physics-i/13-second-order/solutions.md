@@ -22,7 +22,7 @@ title: Solutions
 ::: answer chk:sod-damped
 1. $\gamma = b/2m = \qty{4.0}{s^{-1}}$ and $\omega_0 = \sqrt{400} = \qty{20}{s^{-1}}$: underdamped.
 2. $\gamma = \ln(12/9.0)/\qty{0.40}{s} = \qty{0.719}{s^{-1}}$.
-3. The inductance: it resists a change of the current as a mass resists a change of the velocity, and it stores the energy $\tfrac12 LI^2$ as a mass stores $\tfrac12 mv^2$.
+3. The inductance: it resists a change of the current as a mass resists a change of the velocity. And it stores the energy $\tfrac12 LI^2$ as a mass stores $\tfrac12 mv^2$.
 4. $R_\mathrm{c} = 2\sqrt{L/C} = 2\sqrt{(\qty{0.10}{H})/(\qty{4.0e-5}{F})} = \qty{100}{Ω}$.
 :::
 
@@ -36,7 +36,7 @@ title: Solutions
 ::: answer chk:sod-resonance
 1. At $\omega = \omega_0$, where the real part of the denominator is zero, for every damping.
 2. $Q = 50/2.0 = 25$, and $2\gamma = 2\pi \times \qty{2.0}{Hz}$ gives $\gamma = \qty{6.28}{s^{-1}}$.
-3. For $\gamma \ge \omega_0/\sqrt 2$, that is $Q \le 1/\sqrt 2$, the amplitude falls from $F_0/k$ at every frequency, since the peak of @sec:sod-resonance lies at $\sqrt{\omega_0^2 - 2\gamma^2}$, which is then not real.
+3. For $\gamma \ge \omega_0/\sqrt 2$, that is $Q \le 1/\sqrt 2$, the amplitude falls from $F_0/k$ at every frequency. The peak of @sec:sod-resonance lies at $\sqrt{\omega_0^2 - 2\gamma^2}$, and this is then not real.
 4. $f \propto 1/\sqrt C$, so the capacitance must fall to a quarter.
 :::
 
@@ -126,7 +126,7 @@ Put $x = e^{st}$ into each equation and solve the quadratic.
 
 (b) A fall to a tenth takes $\ln 10/\delta$ periods: $2.3026/1.8971 = 1.21$ when new and $2.3026/0.9177 = 2.51$ when worn. The worn car bounces about twice as long.
 
-(c) $\omega_\mathrm{d}/\omega_0 = \sqrt{1 - (\gamma/\omega_0)^2}$, and $(\gamma/\omega_0)^2$ is small in both cases: $0.0835$ new and $0.0209$ worn. The ratio goes from 0.957 to 0.990, and the period from \qty{0.840}{s} to \qty{0.813}{s}, while the decay per period changes by more than a factor of two.
+(c) $\omega_\mathrm{d}/\omega_0 = \sqrt{1 - (\gamma/\omega_0)^2}$, and $(\gamma/\omega_0)^2$ is small in both cases: $0.0835$ new and $0.0209$ worn. The ratio goes from 0.957 to 0.990, and the period from \qty{0.840}{s} to \qty{0.813}{s}. The decay per period changes far more, by more than a factor of two.
 :::
 
 ::: answer exr:sod-ring-trace
@@ -150,7 +150,7 @@ Write $x = a\,e^{-\gamma t}\cos(\omega_\mathrm{d} t - \alpha)$, and treat $e^{-\
 :::
 
 ::: solution exr:sod-energy-q
-(a) Take $x = a\,e^{-\gamma t}\cos\psi$ with $\psi = \omega_\mathrm{d} t - \alpha$. Then $\dot x = -a\,e^{-\gamma t}(\gamma\cos\psi + \omega_\mathrm{d}\sin\psi)$. For $\gamma \ll \omega_0$, drop $\gamma$ next to $\omega_\mathrm{d}$ and take $\omega_\mathrm{d} \approx \omega_0$. The energy is then $\tfrac12 m a^2 \omega_0^2 e^{-2\gamma t}\sin^2\psi + \tfrac12 k a^2 e^{-2\gamma t}\cos^2\psi = \tfrac12 k a^2 e^{-2\gamma t}$, since $m\omega_0^2 = k$. The terms dropped are of the size $\gamma/\omega_0$ and swing with $2\psi$, so their mean over a period is small, and the mean energy falls as $e^{-2\gamma t}$, twice as fast as the amplitude.
+(a) Take $x = a\,e^{-\gamma t}\cos\psi$ with $\psi = \omega_\mathrm{d} t - \alpha$. Then $\dot x = -a\,e^{-\gamma t}(\gamma\cos\psi + \omega_\mathrm{d}\sin\psi)$. For $\gamma \ll \omega_0$, drop $\gamma$ next to $\omega_\mathrm{d}$ and take $\omega_\mathrm{d} \approx \omega_0$. The energy is then $\tfrac12 m a^2 \omega_0^2 e^{-2\gamma t}\sin^2\psi + \tfrac12 k a^2 e^{-2\gamma t}\cos^2\psi = \tfrac12 k a^2 e^{-2\gamma t}$, since $m\omega_0^2 = k$. The terms dropped are of the size $\gamma/\omega_0$ and swing with $2\psi$, so their mean over a period is small. The mean energy then falls as $e^{-2\gamma t}$, twice as fast as the amplitude.
 
 (b) In one period the energy falls by the factor $e^{-2\gamma T_\mathrm{d}}$, so the fraction lost is $1 - e^{-2\gamma T_\mathrm{d}}$. For small $u = 2\gamma T_\mathrm{d}$ this is close to $u$, and with $T_\mathrm{d} \approx 2\pi/\omega_0$ and $\gamma = \omega_0/(2Q)$ it is $2\gamma(2\pi/\omega_0) = 2\pi/Q$.
 
