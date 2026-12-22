@@ -8,7 +8,7 @@ What does the glass do in the second after the tap? The tap is over before the g
 
 Model one mode of the glass as a damped oscillator (M2, Chapter 2). It has the mass $m$, the angular frequency $\omega_0$ and the quality factor $Q$:
 $$ m\ddot{x} + 2m\gamma\dot{x} + m\omega_0^2 x = F(t) , \qquad \gamma = \frac{\omega_0}{2Q} . $$ {#eq:dlt-oscillator}
-Let the force be a kick $J\,\delta(t)$, with the oscillator at rest before it. Integrate the equation over a short interval round $t = 0$. The position and the velocity stay finite, so the last two terms on the left give integrals that shrink with the interval. The first term gives the jump of $m\dot{x}$, and the right side gives $J$:
+Let the force be a kick $J\,\delta(t)$ on the oscillator at rest, and integrate the equation over a short interval round $t = 0$. The position and the velocity stay finite, so the last two terms on the left give integrals that shrink with the interval. The first term gives the jump of $m\dot{x}$, and the right side gives $J$:
 $$ x(0^+) = 0 , \qquad \dot{x}(0^+) = \frac{J}{m} . $$ {#eq:dlt-jump}
 The kick does not move the mass, but it sets it going, as the impulse of M1 says. After the kick the force is zero, and the oscillator rings freely from these two starting values (@fig:dlt-kicked).
 
@@ -68,7 +68,7 @@ What decides which notes a tap brings out? The convolution rule @eq:ftr-convolut
 $$ \tilde{x}(\omega) = \tilde{h}(\omega)\,\tilde{F}(\omega) , \qquad \tilde{h}(\omega) = \frac{1}{m\,(\omega_0^2 - \omega^2 + 2i\gamma\omega)} . $$ {#eq:dlt-transfer}
 The factor $\tilde{h}$, the transform of the impulse response, is the transfer function of the oscillator. It peaks near $\omega_0$ at the height $Q/m\omega_0^2$, and its square falls to half within $\pm\gamma$ of the peak. For the mode of @ex:dlt-kick-ring the peak is \qty{16.35}{\mu m/N} high and \qty{17.6}{Hz} wide.
 
-A kick has the flat spectrum $J$, so the ring after a kick has the spectrum $J\,\tilde{h}$, the resonance curve of the mode. A glass has many modes, and the ring after a click holds a peak for each, at its own frequency and with its own width. The tap does not choose those frequencies. It sets only their weights, through $\tilde{F}$ at each frequency and through the place where it strikes. A tap with the rubber end, \qty{1.0}{ms} long, gives $0.443$ of $J$ at \qty{880}{Hz} but $0.0275$ at \qty{2311}{Hz}. The lead tip gives $0.993$ and $0.951$. So the soft tap leaves the higher mode almost silent, and the glass sounds dull. The lab of @sec:dlt-tap-lab reads the frequencies and the decay times of a real glass from its ring.
+A kick has the flat spectrum $J$, so the ring after a kick has the spectrum $J\,\tilde{h}$, the resonance curve of the mode. A glass has many modes, and the ring after a click holds a peak for each, at its own frequency and with its own width. The tap does not choose those frequencies; it sets only their weights, through $\tilde{F}$ at each frequency and through the place where it strikes. A tap with the rubber end, \qty{1.0}{ms} long, gives $0.443$ of $J$ at \qty{880}{Hz} but $0.0275$ at \qty{2311}{Hz}. The lead tip gives $0.993$ and $0.951$. So the soft tap leaves the higher mode almost silent, and the glass sounds dull. The lab of @sec:dlt-tap-lab reads the frequencies and the decay times of a real glass from its ring.
 
 ::: check chk:dlt-response
 1. An oscillator of \qty{0.20}{kg} at rest gets the kick \qty{0.050}{N s}. What are its position and its velocity right after the kick?

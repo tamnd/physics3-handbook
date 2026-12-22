@@ -8,13 +8,13 @@ Is the delta a function? So far it has been the limit of narrow pulses, and ever
 
 Suppose $\delta$ were an ordinary function, zero at every $x \neq 0$. Its integral against any $f$ would then be zero, whatever its value at the single point $0$, since one point has no width. The sifting rule asks for $f(0)$, so no function obeys it. The pulses $\delta_\varepsilon$ escape this because each is a function, and only their integrals have a limit. At each $x \neq 0$ the pulses tend to $0$, at $x = 0$ they grow without bound, and $\int\delta_\varepsilon f\,\mathrm{d}x$ tends to $f(0)$.
 
-So the numbers that keep a meaning are the integrals, not the values. The way out, found by Laurent Schwartz, is to make those integrals the definition. The delta is not a curve. It is what it does to the functions it meets.
+So the numbers that keep a meaning are the integrals, not the values. The way out, found by Laurent Schwartz, is to make those integrals the definition. The delta is not a curve but what it does to the functions it meets.
 
 ## Test functions
 
 The functions that the delta meets must be gentle enough for every step to work. A test function is smooth, with derivatives of every order, and zero outside some bounded interval. A standard one is the bump
 $$ \varphi(x) = \begin{cases} e^{-1/(1 - x^2)} , & \lvert x\rvert < 1 , \\ 0 , & \lvert x\rvert \ge 1 , \end{cases} $$ {#eq:dlt-bump}
-with $\varphi(0) = e^{-1} = 0.367879$. Near $x = \pm 1$ the exponent tends to $-\infty$. The bump and all its derivatives go to zero there, so they join the zero outside without a kink. A shift, a stretch and a product with any smooth function give new test functions.
+with $\varphi(0) = e^{-1} = 0.367879$. Near $x = \pm 1$ the exponent tends to $-\infty$, so the bump and all its derivatives go to zero and join the zero outside without a kink. A shift, a stretch and a product with any smooth function give new test functions.
 
 A distribution is a rule $T$ that gives each test function $\varphi$ a number $\langle T, \varphi\rangle$, linear in $\varphi$. The rule is also continuous: test functions that tend to $\varphi$ with all their derivatives give numbers that tend to $\langle T, \varphi\rangle$. An ordinary function $f$ that can be integrated is the distribution $\langle f, \varphi\rangle = \int f\varphi\,\mathrm{d}x$. The delta is the rule
 $$ \langle \delta, \varphi\rangle = \varphi(0) , $$ {#eq:dlt-distribution}
@@ -64,7 +64,7 @@ The point dipole gives $U = pV'(0) = pV_0/a = \qty{2.0e-8}{J}$. The two differ b
 The dipole as the derivative of a delta. (a) Pairs of charges $\pm q$ with the fixed moment $p = qd = 1$ and the separations $d = 0.4$, $0.2$ and $0.1$. Each charge is a Gaussian pulse of the width $0.05$, and the ink curve is $-p\,\delta_\varepsilon'$. (b) The energy of the pair of @ex:dlt-dipole in the field of a sine, as a fraction of $pV_0/a$, against $d/a$ (series 1). The point dipole is at $1$ (dashed), and the pair of the example at $d/a = 0.2$ (dot). In the moving figure, the slider sets $d$, and the pair closes on the shape of $-p\,\delta'$.
 :::
 
-Math 3.0 builds the rest of the theory, with the proofs, in math3:N7 and math3:N8. A physicist needs three rules from this section. A distribution acts on test functions, and two distributions are equal when they act alike. A derivative moves onto the test function with a minus sign.
+Math 3.0 builds the rest of the theory, with the proofs, in math3:N7 and math3:N8. A physicist needs three rules from this section. A distribution acts on test functions; two distributions are equal when they act alike; a derivative moves onto the test function with a minus sign.
 
 ::: check chk:dlt-distributions
 1. Why can no function that is zero away from $0$ obey the sifting rule?

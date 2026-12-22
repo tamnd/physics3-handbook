@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about the delta and about kicks are common. Each one below comes with the section or the lab that answers it.
+Why do the delta and the kick mislead so often? The delta looks like a function, and a kick looks like any other push. Six common wrong ideas grow from this, and each one below comes with the section or the lab that answers it.
 
 ::: misconception mis:dlt-infinite-function (The delta is a function that is infinite at $0$ and zero elsewhere)
 A function that is zero away from one point has the integral $0$, whatever value it takes at that point, so it cannot sift (@sec:dlt-distributions). The delta is the limit of narrow pulses of the area $1$, and only their integrals against smooth functions have a limit (@sec:dlt-impulse). As a distribution it is the rule $\langle\delta, \varphi\rangle = \varphi(0)$, with no values at points at all.

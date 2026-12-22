@@ -1,7 +1,7 @@
 ---
 title: Hàm delta và phép biến đổi
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/04-dlt-fourier.md
-source_hash: "6227976e"
+source_hash: "098771e1"
 translator: agent
 reviewed_by: ""
 ---

@@ -1003,6 +1003,7 @@
 - id: impulse-response
   term:
     en: impulse response
+    vi: đáp ứng xung
   forms:
     en: [impulse responses]
   home: F4/04-delta/05-dlt-response
@@ -1018,6 +1019,7 @@
 - id: response-by-convolution
   term:
     en: response by convolution
+    vi: đáp ứng bằng tích chập
   home: F4/04-delta/05-dlt-response
   prerequisites: [impulse-response]
 - id: transfer-function
