@@ -6,3 +6,10 @@ figures: [a1-05-kirchhoff-cases, a1-05-balmer-inverse, a1-05-photon-energy, a1-0
 sims: []
 data: [nist-h-lines, nist-hg-lines, nist-lines, solar-spectrum]
 sources: [kirchhoff1860b, kirchhoff1861, kirchhoff1860, fraknoi2022, kramida2026, balmer1885, bohr1913, wollaston1802, fraunhofer1817, kurucz2005, launay2021, lockyer1868, jensen2004, ramsay1895, asplund2021, carroll2007]
+# A1 chapter 5, index and sections 05 and 07 (part C). YAML allows each key once, so the lists of part C are in
+# comments here; the lead merges them into the lists above.
+# concepts: [radial-velocity, redshift]
+# figures: [a1-05-opening, a1-05-predict, a1-05-doppler-crests, a1-05-doppler-lines, a1-05-redshift-comb, a1-05-shift-scale, a1-05-sun-rotation, a1-05-mis-line-depth, a1-05-mis-doppler-colour, a1-05-exr-earth-orbit, a1-05-exr-binary]
+# sims: []
+# data: [solar-spectrum, nist-lines, nist-h-lines]
+# sources: [hearnshaw2010, huggins1868, doppler1842, kurucz2005, kramida2026, vallenari2023, fraknoi2022, hoffleit1991, mayor1995, carroll2007]

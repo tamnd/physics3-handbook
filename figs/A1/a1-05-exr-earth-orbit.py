@@ -35,6 +35,6 @@ def exr_earth_orbit(c):
         c.arrow(p, (p[0] - 0.35 * math.sin(t), p[1] + 0.35 * math.cos(t)), color="ink", width=0.8)
         out = {"A": "below right", "B": "above right", "C": "above left", "D": "below left"}[name]
         c.label(p, name, pos=out, gap=3)
-    c.arrow((R + 0.25, 0), (R + 1.0, 0), color="ink", width=0.6)
-    c.text((R + 1.0, 0), "to the star", pos="above left", gap=3)
+    c.arrow((R + 0.25, 0), (R + 1.1, 0), color="ink", width=0.6)
+    c.text((R + 1.1, 0), "to the star", pos="above left", gap=3)
     k.not_to_scale(c, (0, -R - 0.32))

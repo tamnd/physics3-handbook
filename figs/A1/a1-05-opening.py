@@ -25,7 +25,7 @@ MARKS = [("K", L["K"]), ("H", L["H"]), ("h", HL[6]), ("F", HL[4]), ("b", L["b2"]
          ("D", L["D2"]), ("C", HL[3]), ("B (air)", 686.9)]
 assert all(min(y for x, y in zip(XS, YS) if abs(x - w) < 0.15) < 0.5 for _, w in MARKS)
 ROWS = [(380.0 + 64.0 * i, 444.0 + 64.0 * i) for i in range(5)]
-W, HS, PITCH = 4.8, 0.36, 0.76          # the width and height of a strip and the distance between rows, inches
+W, HS, PITCH = 4.8, 0.32, 0.70          # the width and height of a strip and the distance between rows, inches
 
 
 ALT = ("The spectrum of the Sun from 380 to 700 nm in five rows, each a strip of colour 64 nm long, violet and blue "
@@ -35,7 +35,7 @@ ALT = ("The spectrum of the Sun from 380 to 700 nm in five rows, each a strip of
        "b near 517 nm, E at 527 nm, D at 589 nm, C at 656 nm, and B near 687 nm, a band of the Earth's air.")
 
 
-@figure("a1-05-opening", size=(FULL, 3.85), alt=ALT)
+@figure("a1-05-opening", size=(FULL, 3.6), alt=ALT)
 def opening(c):
     for i, (lo, hi) in enumerate(ROWS):
         y0 = -i * PITCH

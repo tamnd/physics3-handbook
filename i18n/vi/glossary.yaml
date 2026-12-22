@@ -3287,6 +3287,32 @@ entries:
     home: A1
     source: university textbooks
     note: the part of the mass of a body that one element, or a group of elements, makes up
+  # A1 chapter 5, index and sections 05 and 07 (part C)
+  - en: radial velocity
+    vi: vận tốc xuyên tâm
+    home: A1
+    source: university textbooks
+    note: the part of the velocity of a source along the line of sight, positive when it moves away
+  - en: redshift
+    vi: dịch chuyển đỏ
+    home: A1
+    source: university textbooks
+    note: the shift of a line divided by its wavelength at rest, z; positive towards the red
+  - en: blueshift
+    vi: dịch chuyển xanh
+    home: A1
+    source: university textbooks
+    note: a shift of the lines to shorter wavelengths, from a source that comes closer
+  - en: Doppler shift
+    vi: dịch chuyển Doppler
+    home: A1
+    source: university textbooks
+    note: the change of the wavelength of a line from the motion of its source along the line of sight
+  - en: rest wavelength
+    vi: bước sóng khi đứng yên
+    home: A1
+    source: university textbooks
+    note: the wavelength of a line from a source at rest, as measured in the laboratory
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
