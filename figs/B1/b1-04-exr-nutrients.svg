@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.02pt" height="129.15pt" viewBox="0 0 305.02 129.15">
-<!-- figure b1-04-exr-nutrients from figs/B1/b1-04-exr-nutrients.py, function nutrients; no label -->
-<metadata id="m3-figure">{"name": "b1-04-exr-nutrients", "source": "figs/B1/b1-04-exr-nutrients.py", "function": "nutrients", "labels": [], "sha256": "f3d8fccea9bdd1db34d5a3f41d4b9636a392960449b95885adb8afab84041297", "alt": "Two horizontal stacked bars of food energy in kilojoules, on an axis from 0 to 3000. The upper bar, butter, is nearly all fat, with a thin part of protein at its end; it ends at 3015, and a tick for the table value stands at 3000. The lower bar, egg, has a part of fat of 352, a part of protein of 214 and a thin part of carbohydrate of 12; it ends at 578, and a tick for the table value stands at 599. A key above the bars names the colours of fat, protein and carbohydrate."}</metadata>
+<!-- figure b1-04-exr-nutrients from figs/B1/b1-04-exr-nutrients.py, function nutrients; fig:bdy-exr-nutrients -->
+<metadata id="m3-figure">{"name": "b1-04-exr-nutrients", "source": "figs/B1/b1-04-exr-nutrients.py", "function": "nutrients", "labels": ["fig:bdy-exr-nutrients"], "sha256": "f3d8fccea9bdd1db34d5a3f41d4b9636a392960449b95885adb8afab84041297", "alt": "Two horizontal stacked bars of food energy in kilojoules, on an axis from 0 to 3000. The upper bar, butter, is nearly all fat, with a thin part of protein at its end; it ends at 3015, and a tick for the table value stands at 3000. The lower bar, egg, has a part of fat of 352, a part of protein of 214 and a thin part of carbohydrate of 12; it ends at 578, and a tick for the table value stands at 599. A key above the bars names the colours of fat, protein and carbohydrate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

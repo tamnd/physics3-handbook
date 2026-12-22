@@ -57,7 +57,7 @@ A person of $\qty{70}{kg}$ runs for $\qty{30}{min}$. The Compendium gives 9.3 ME
 
 *Solution.* By @eq:bdy-met,
 $$ P_\mathrm{m} = 1.162 \times 10 \times \qty{70}{kg}\ \unit{W/kg} = \qty{813.4}{W} . $$
-In $\qty{30}{min} = \qty{1800}{s}$ the body uses $E = \qty{813.4}{W} \times \qty{1800}{s} = \qty{1.464}{MJ}$, or $\qty{1464}{kJ}/4.184 = \qty{350}{kcal}$.
+In $\qty{1800}{s}$, half an hour, the body uses $E = \qty{813.4}{W} \times \qty{1800}{s} = \qty{1.464}{MJ}$, or $\qty{350}{kcal}$, since $1464/4.184 = 350$.
 
 *Check.* The run uses the food energy of $\qty{1464}{kJ}/\qty{5.44}{kJ/g} = \qty{269}{g}$ of cooked rice. At rest, near 1 MET, the body would use a tenth of this in the same half hour.
 :::

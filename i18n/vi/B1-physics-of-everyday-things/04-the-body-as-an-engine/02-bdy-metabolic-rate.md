@@ -1,7 +1,7 @@
 ---
 title: Tốc độ chuyển hoá
 source: content/B1-physics-of-everyday-things/04-the-body-as-an-engine/02-bdy-metabolic-rate.md
-source_hash: "8b7cefd0"
+source_hash: "f618ab13"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Một người $\qty{70}{kg}$ chạy trong $\qty{30}{min}$. Compendium cho 9,3 M
 
 *Lời giải.* Theo @eq:bdy-met,
 $$ P_\mathrm{m} = 1.162 \times 10 \times \qty{70}{kg}\ \unit{W/kg} = \qty{813.4}{W} . $$
-Trong $\qty{30}{min} = \qty{1800}{s}$ cơ thể dùng $E = \qty{813.4}{W} \times \qty{1800}{s} = \qty{1.464}{MJ}$, hay $\qty{1464}{kJ}/4{,}184 = \qty{350}{kcal}$.
+Trong $\qty{1800}{s}$, tức nửa giờ, cơ thể dùng $E = \qty{813.4}{W} \times \qty{1800}{s} = \qty{1.464}{MJ}$, hay $\qty{350}{kcal}$, vì $1464/4{,}184 = 350$.
 
 *Kiểm tra.* Lần chạy dùng năng lượng thức ăn của $\qty{1464}{kJ}/\qty{5.44}{kJ/g} = \qty{269}{g}$ cơm. Khi nghỉ, gần 1 MET, cơ thể sẽ dùng một phần mười lượng này trong cùng nửa giờ.
 :::

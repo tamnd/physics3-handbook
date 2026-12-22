@@ -32,7 +32,7 @@ title: Solutions
 
 ::: answer chk:bdy-keeping-warm
 1. Convection, radiation and evaporation. When the air and the walls are warmer than the skin, only evaporation still takes heat away.
-2. A fan raises $h_\mathrm{c}$. At $\qty{25}{°C}$ the skin is warmer than the air, so the fan makes the flow of heat out of the body larger. At $\qty{40}{°C}$ the air is warmer than the skin, so the fan makes the flow of heat into the body larger; it helps only if it makes more sweat evaporate than the heat it brings in.
+2. A fan raises $h_\mathrm{c}$. At $\qty{25}{°C}$ the skin is warmer than the air, so the fan makes the flow of heat out of the body larger. At $\qty{40}{°C}$ the air is warmer than the skin, so the fan makes the flow of heat into the body larger. It helps only if it makes more sweat evaporate than the heat it brings in.
 3. No. Light and dark skin both have the emissivity $0.98 \pm 0.01$ in the infrared [@steketee1973].
 4. Each kilogram of water takes its latent heat only when it turns into vapour. Water that drips off leaves as a liquid at about the temperature of the skin, and it takes almost no heat with it.
 5. Water fills the spaces between the fibres in place of still air, and water conducts heat far better than still air. So $R_\mathrm{cl}$ falls, and by @eq:bdy-clothes the heat flow grows. The water that evaporates from the shirt also takes heat.
@@ -85,7 +85,7 @@ title: Solutions
 :::
 
 ::: solution exr:bdy-walk-net
-(a) By @eq:bdy-met, $P_\mathrm{m} = 4.8 \times \qty{1.162}{W/kg} \times \qty{60}{kg} = \qty{334.7}{W}$. In $\qty{1800}{s}$ this is $\qty{602.4}{kJ}$, and $\qty{602.4}{kJ}/4.184 = \qty{144}{kcal}$. (b) Above rest the power is $(4.8 - 1) \times \qty{1.162}{W/kg} \times \qty{60}{kg} = \qty{264.9}{W}$, and the energy is $\qty{264.9}{W} \times \qty{1800}{s} = \qty{476.9}{kJ}$, or $\qty{114}{kcal}$. (c) $t = \qty{437.8}{kJ}/\qty{264.9}{W} = \qty{1653}{s}$, about 28 minutes.
+(a) By @eq:bdy-met, $P_\mathrm{m} = 4.8 \times \qty{1.162}{W/kg} \times \qty{60}{kg} = \qty{334.7}{W}$. In $\qty{1800}{s}$ this is $4.8 \times 1.162 \times 60 \times \qty{1800}{J} = \qty{602.4}{kJ}$, or $\qty{144}{kcal}$, since $602.4/4.184 = 144$. (b) Above rest the power is $(4.8 - 1) \times \qty{1.162}{W/kg} \times \qty{60}{kg} = \qty{264.9}{W}$, and the energy is $\qty{264.9}{W} \times \qty{1800}{s} = \qty{476.8}{kJ}$, or $\qty{114}{kcal}$. (c) $t = \qty{437.8}{kJ}/\qty{264.9}{W} = \qty{1653}{s}$, about 28 minutes.
 :::
 
 ::: answer exr:bdy-mouse-food
@@ -93,7 +93,7 @@ title: Solutions
 :::
 
 ::: solution exr:bdy-mouse-food
-(a) $0.025^{3/4} = 0.06287$, so $P_\mathrm{B} = 71.8 \times 0.06287 = \qty{4.514}{kcal/d}$. This is $4.514 \times \qty{4.184}{kJ} = \qty{18.89}{kJ}$ a day, or $\qty{18.89}{kJ}/\qty{86400}{s} = \qty{0.219}{W}$. (b) $\qty{18.89}{kJ}/\qty{24.20}{kJ/g} = \qty{0.78}{g}$ a day, which is $0.78/25 = 3.1$ percent of the mass of the mouse. (c) For $\qty{70}{kg}$, @sec:bdy-metabolic-rate gives $\qty{1738}{kcal/d}$, which is $\qty{7270}{kJ/d}$. This is $\qty{7270}{kJ}/\qty{24.20}{kJ/g} = \qty{300}{g}$ of almonds, $300/70\,000 = 0.43$ percent of the mass. (d) The mouse has $\qty{0.219}{W}/\qty{0.025}{kg} = \qty{8.74}{W/kg}$, the person $\qty{84.1}{W}/\qty{70}{kg} = \qty{1.20}{W/kg}$. The ratio is $(70/0.025)^{1/4} = 7.27$. (e) No. The data of Kleiber start at $\qty{0.150}{kg}$, six times the mass of the mouse. For the mouse the rule is used outside the range in which it was found, so the answers are estimates.
+(a) $0.025^{3/4} = 0.06287$, so $P_\mathrm{B} = 71.8 \times 0.06287 = \qty{4.514}{kcal/d}$. This is $4.514 \times \qty{4.184}{kJ} = \qty{18.89}{kJ}$ a day, or $\qty{18.89}{kJ}/\qty{86400}{s} = \qty{0.219}{W}$. (b) $\qty{18.89}{kJ}/\qty{24.20}{kJ/g} = \qty{0.78}{g}$ a day, which is $0.78/25 = 3.1$ percent of the mass of the mouse. (c) For $\qty{70}{kg}$, @sec:bdy-metabolic-rate gives $\qty{1738}{kcal/d}$, which is $\qty{7270}{kJ/d}$. This is $\qty{7270}{kJ}/\qty{24.20}{kJ/g} = \qty{300}{g}$ of almonds, $300/70\,000 = 0.43$ percent of the mass. (d) The mouse has $\qty{0.219}{W}/\qty{0.025}{kg} = \qty{8.76}{W/kg}$, the person $\qty{84.1}{W}/\qty{70}{kg} = \qty{1.20}{W/kg}$. The ratio is $(70/0.025)^{1/4} = 7.27$. (e) No. The data of Kleiber start at $\qty{0.150}{kg}$, six times the mass of the mouse. For the mouse the rule is used outside the range in which it was found, so the answers are estimates.
 :::
 
 ::: answer exr:bdy-met-mass
@@ -157,7 +157,7 @@ title: Solutions
 :::
 
 ::: solution exr:bdy-sitting-cold
-(a) At 1 MET, $P_\mathrm{m} = \qty{81.3}{W}$, and the dry heat flow is $0.76 \times \qty{81.3}{W} = \qty{61.8}{W}$. By @eq:bdy-clothes, the whole resistance is $\qty{1.85}{m^2} \times \qty{33}{K}/\qty{61.8}{W} = \qty{0.988}{m^2 K/W}$. The air takes $1/(\qty{7.9}{W/(m^2 K)}) = \qty{0.127}{m^2 K/W}$, so $R_\mathrm{cl} = \qty{0.861}{m^2 K/W}$, which is $0.861/0.155 = 5.6$ clo. This is a thick suit for the polar cold, which is why people who sit still in the cold freeze in normal clothes. (b) $h_\mathrm{c} = 10.3 \times 1.1^{0.6} = \qty{10.9}{W/(m^2 K)}$, so $h_\mathrm{c} + h_\mathrm{r} = \qty{15.4}{W/(m^2 K)}$, and the air takes $\qty{0.065}{m^2 K/W}$. The dry heat flow is $\qty{1.85}{m^2} \times \qty{33}{K}/(\qty{0.926}{m^2 K/W}) = \qty{65.9}{W}$. The clothes set most of the resistance, so the wind changes little. (c) The walk makes $P_\mathrm{m} = 3.0 \times \qty{1.162}{W/kg} \times \qty{70}{kg} = \qty{244.0}{W}$. A walk on the level does almost no work on the outside, so nearly all of it is heat. Evaporation takes $0.24 \times \qty{244.0}{W} = \qty{58.6}{W}$, and $\qty{244.0}{W} - \qty{65.9}{W} - \qty{58.6}{W} = \qty{119.6}{W}$ is left. The body must sweat more or store it and warm up. A walker opens the coat or takes off a layer, which lowers $R_\mathrm{cl}$.
+(a) At 1 MET, $P_\mathrm{m} = \qty{81.3}{W}$, and the dry heat flow is $0.76 \times \qty{81.3}{W} = \qty{61.8}{W}$. By @eq:bdy-clothes, the whole resistance is $\qty{1.85}{m^2} \times \qty{33}{K}/\qty{61.8}{W} = \qty{0.988}{m^2 K/W}$. The air takes $1/(\qty{7.9}{W/(m^2 K)}) = \qty{0.127}{m^2 K/W}$, so $R_\mathrm{cl} = \qty{0.861}{m^2 K/W}$, which is $0.861/0.155 = 5.6$ clo. This is a thick suit for the polar cold, which is why people who sit still in the cold freeze in normal clothes. (b) $h_\mathrm{c} = 10.3 \times 1.1^{0.6} = \qty{10.9}{W/(m^2 K)}$, so $h_\mathrm{c} + h_\mathrm{r} = \qty{15.4}{W/(m^2 K)}$, and the air takes $\qty{0.065}{m^2 K/W}$. The dry heat flow is $\qty{1.85}{m^2} \times \qty{33}{K}/(\qty{0.926}{m^2 K/W}) = \qty{65.9}{W}$. The clothes set most of the resistance, so the wind changes little. (c) The walk makes $P_\mathrm{m} = 3.0 \times \qty{1.162}{W/kg} \times \qty{70}{kg} = \qty{244.0}{W}$. A walk on the level does almost no work on the outside, so nearly all of it is heat. Evaporation takes $0.24 \times \qty{244.0}{W} = \qty{58.6}{W}$, and $\qty{244.0}{W} - \qty{65.9}{W} - \qty{58.6}{W} = \qty{119.5}{W}$ is left. The body must sweat more or store it and warm up. A walker opens the coat or takes off a layer, which lowers $R_\mathrm{cl}$.
 :::
 
 ::: answer exr:bdy-radiation-error

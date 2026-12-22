@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.29pt" height="164.3pt" viewBox="0 0 281.29 164.3">
-<!-- figure b1-04-exr-heat-store from figs/B1/b1-04-exr-heat-store.py, function heat_store; no label -->
-<metadata id="m3-figure">{"name": "b1-04-exr-heat-store", "source": "figs/B1/b1-04-exr-heat-store.py", "function": "heat_store", "labels": [], "sha256": "1743f193b20567a6d4d61bbb990d4d3536fdce03b79dbe209cc0395ca8c3f982", "alt": "A graph of the rise of the temperature of the body in kelvins, from 0 to 5, against the time in minutes, from 0 to 30. Two straight lines start at the origin. The steeper one, labelled no evaporation, reaches 4.65 kelvins at 30 minutes. The other, labelled half evaporated, reaches 2.3 kelvins at 30 minutes. A dashed horizontal line at 2 kelvins crosses the steeper line near 13 minutes and the other near 26 minutes."}</metadata>
+<!-- figure b1-04-exr-heat-store from figs/B1/b1-04-exr-heat-store.py, function heat_store; fig:bdy-exr-heat-store -->
+<metadata id="m3-figure">{"name": "b1-04-exr-heat-store", "source": "figs/B1/b1-04-exr-heat-store.py", "function": "heat_store", "labels": ["fig:bdy-exr-heat-store"], "sha256": "1743f193b20567a6d4d61bbb990d4d3536fdce03b79dbe209cc0395ca8c3f982", "alt": "A graph of the rise of the temperature of the body in kelvins, from 0 to 5, against the time in minutes, from 0 to 30. Two straight lines start at the origin. The steeper one, labelled no evaporation, reaches 4.65 kelvins at 30 minutes. The other, labelled half evaporated, reaches 2.3 kelvins at 30 minutes. A dashed horizontal line at 2 kelvins crosses the steeper line near 13 minutes and the other near 26 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.59pt" height="164.78pt" viewBox="0 0 277.59 164.78">
-<!-- figure b1-04-exr-pendulum-angle from figs/B1/b1-04-exr-pendulum-angle.py, function pendulum_angle; no label -->
-<metadata id="m3-figure">{"name": "b1-04-exr-pendulum-angle", "source": "figs/B1/b1-04-exr-pendulum-angle.py", "function": "pendulum_angle", "labels": [], "sha256": "b434137f2d69124d0f273de32884883039b9e9446d837a7e2cb7313f49bd0b34", "alt": "A graph of the largest allowed value of v nought squared over g L, from 0 to 1, against the angle theta nought in degrees, from 0 to 50. A curve starts at 1 at 0 degrees and falls ever faster to 0 near 48 degrees. A dashed horizontal line at 0.5 is labelled Fr = 0.5."}</metadata>
+<!-- figure b1-04-exr-pendulum-angle from figs/B1/b1-04-exr-pendulum-angle.py, function pendulum_angle; fig:bdy-exr-pendulum-angle -->
+<metadata id="m3-figure">{"name": "b1-04-exr-pendulum-angle", "source": "figs/B1/b1-04-exr-pendulum-angle.py", "function": "pendulum_angle", "labels": ["fig:bdy-exr-pendulum-angle"], "sha256": "b434137f2d69124d0f273de32884883039b9e9446d837a7e2cb7313f49bd0b34", "alt": "A graph of the largest allowed value of v nought squared over g L, from 0 to 1, against the angle theta nought in degrees, from 0 to 50. A curve starts at 1 at 0 degrees and falls ever faster to 0 near 48 degrees. A dashed horizontal line at 0.5 is labelled Fr = 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

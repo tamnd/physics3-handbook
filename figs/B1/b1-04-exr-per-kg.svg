@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.49pt" height="178.93pt" viewBox="0 0 283.49 178.93">
-<!-- figure b1-04-exr-per-kg from figs/B1/b1-04-exr-per-kg.py, function per_kg; no label -->
-<metadata id="m3-figure">{"name": "b1-04-exr-per-kg", "source": "figs/B1/b1-04-exr-per-kg.py", "function": "per_kg", "labels": [], "sha256": "ca989eecb91b66e8dc2a664afcf9e7d7479e38c45a0e173dce26d68a24ece57b", "alt": "A graph with logarithmic axes of the basal power per kilogram, in watts per kilogram, from 0.1 to 100, against the body mass in kilograms, from 0.01 to 10 000. A shaded band covers the masses from 0.15 to 679 kilograms. A straight line falls from about 11 at 0.01 kilograms to about 0.35 at 10 000 kilograms. A dot on the line at 0.025 kilograms is labelled mouse, and a dot at 70 kilograms is labelled person."}</metadata>
+<!-- figure b1-04-exr-per-kg from figs/B1/b1-04-exr-per-kg.py, function per_kg; fig:bdy-exr-per-kg -->
+<metadata id="m3-figure">{"name": "b1-04-exr-per-kg", "source": "figs/B1/b1-04-exr-per-kg.py", "function": "per_kg", "labels": ["fig:bdy-exr-per-kg"], "sha256": "ca989eecb91b66e8dc2a664afcf9e7d7479e38c45a0e173dce26d68a24ece57b", "alt": "A graph with logarithmic axes of the basal power per kilogram, in watts per kilogram, from 0.1 to 100, against the body mass in kilograms, from 0.01 to 10 000. A shaded band covers the masses from 0.15 to 679 kilograms. A straight line falls from about 11 at 0.01 kilograms to about 0.35 at 10 000 kilograms. A dot on the line at 0.025 kilograms is labelled mouse, and a dot at 70 kilograms is labelled person."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.63pt" height="178.82pt" viewBox="0 0 282.63 178.82">
-<!-- figure b1-04-exr-lab-cal from figs/B1/b1-04-exr-lab-cal.py, function lab_cal; no label -->
-<metadata id="m3-figure">{"name": "b1-04-exr-lab-cal", "source": "figs/B1/b1-04-exr-lab-cal.py", "function": "lab_cal", "labels": [], "sha256": "5e8eac343064b581feb4c69a16be43349ae270ab6b28119acec175f6c5b51588", "alt": "A graph of the metabolic power in watts, from 0 to 500, against the heart rate per minute, from 60 to 130. A straight line rises through two solid dots: rest at 68 per minute and 81 watts, and walk at 112 per minute and 390 watts. Two hollow dots on the line, beyond the walk, are labelled 0.20 metre at 114 per minute and 404 watts, and 0.25 metre at 124 per minute and 475 watts."}</metadata>
+<!-- figure b1-04-exr-lab-cal from figs/B1/b1-04-exr-lab-cal.py, function lab_cal; fig:bdy-exr-lab-cal -->
+<metadata id="m3-figure">{"name": "b1-04-exr-lab-cal", "source": "figs/B1/b1-04-exr-lab-cal.py", "function": "lab_cal", "labels": ["fig:bdy-exr-lab-cal"], "sha256": "5e8eac343064b581feb4c69a16be43349ae270ab6b28119acec175f6c5b51588", "alt": "A graph of the metabolic power in watts, from 0 to 500, against the heart rate per minute, from 60 to 130. A straight line rises through two solid dots: rest at 68 per minute and 81 watts, and walk at 112 per minute and 390 watts. Two hollow dots on the line, beyond the walk, are labelled 0.20 metre at 114 per minute and 404 watts, and 0.25 metre at 124 per minute and 475 watts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -29,15 +29,15 @@ A model label of a cereal bar, of the kind printed on packets in Europe. It stat
 ::: example ex:bdy-label (Check a label)
 @fig:bdy-food-label shows a model label of a cereal bar. For each $\qty{100}{g}$ it states $\qty{12}{g}$ of fat, $\qty{55}{g}$ of carbohydrate, $\qty{4.0}{g}$ of fibre and $\qty{8.0}{g}$ of protein. Find the food energy from the factors, in kilojoules and in kilocalories, and compare it with the label.
 
-*Estimate.* Fat gives about $\qty{40}{kJ/g}$ and the other nutrients about $\qty{20}{kJ/g}$. So $12 \times 40 + 67 \times 20 \approx \qty{1800}{kJ}$, a little above the label, since some of the 67 grams is fibre.
+*Estimate.* Fat gives about $\qty{40}{kJ/g}$ and the other nutrients about $\qty{20}{kJ/g}$. So $(12 \times 40 + 67 \times 20)\,\unit{kJ} \approx \qty{1800}{kJ}$, a little above the label, since some of the 67 grams is fibre.
 
 *Solution.* By @eq:bdy-food-energy with the factors in kilojoules,
-$$ E = 37 \times 12 + 17 \times 55 + 8 \times 4.0 + 17 \times 8.0 = 444 + 935 + 32 + 136 = \qty{1547}{kJ} . $$
+$$ E = (37 \times 12 + 17 \times 55 + 8 \times 4.0 + 17 \times 8.0)\,\unit{kJ} = (444 + 935 + 32 + 136)\,\unit{kJ} = \qty{1547}{kJ} . $$
 With the factors in kilocalories,
-$$ E = 9 \times 12 + 4 \times 55 + 2 \times 4.0 + 4 \times 8.0 = 108 + 220 + 8 + 32 = \qty{368}{kcal} . $$
+$$ E = (9 \times 12 + 4 \times 55 + 2 \times 4.0 + 4 \times 8.0)\,\unit{kcal} = (108 + 220 + 8 + 32)\,\unit{kcal} = \qty{368}{kcal} . $$
 Both agree with the label. The sugars and the saturates add nothing more, because they are a part of the carbohydrate and of the fat. Salt gives no energy.
 
-*Check.* $\qty{368}{kcal} \times 4.184 = \qty{1540}{kJ}$, not $\qty{1547}{kJ}$. The two columns of a label need not agree to the last digit, because the factors in kilocalories are rounded: $37/4.184 = 8.84$, not 9.
+*Check.* $\qty{368}{kcal}$ is $368 \times \qty{4.184}{kJ} = \qty{1540}{kJ}$, not $\qty{1547}{kJ}$. The two columns of a label need not agree to the last digit, because the factors in kilocalories are rounded: $37/4.184 = 8.84$, not 9.
 :::
 
 The tables of a food agency do not use the mean factors of the rules for labels. They use factors for each kind of food. Take a banana. The tables of the US Department of Agriculture state, for each $\qty{100}{g}$, $\qty{22.8}{g}$ of carbohydrate, of which $\qty{2.6}{g}$ is fibre, $\qty{1.09}{g}$ of protein and $\qty{0.33}{g}$ of fat [@usda2019sr]. Without the fibre, the carbohydrate is $\qty{20.2}{g}$. With the mean factors,
@@ -57,7 +57,7 @@ A person of $\qty{60}{kg}$ eats a medium banana of $\qty{118}{g}$ and climbs the
 
 *Solution.* The banana has
 $$ E = 1.18 \times \qty{371}{kJ} = \qty{437.8}{kJ} , $$
-or $\qty{437.8}{kJ}/4.184 = \qty{105}{kcal}$. By @eq:bdy-climb,
+or $\qty{105}{kcal}$, since $437.8/4.184 = 105$. By @eq:bdy-climb,
 $$ h = \frac{0.25 \times \qty{437.8}{kJ}}{\qty{60}{kg} \times \const{g}} = \qty{186}{m} . $$
 This is $\qty{186}{m}/\qty{3}{m} = 62$ floors.
 

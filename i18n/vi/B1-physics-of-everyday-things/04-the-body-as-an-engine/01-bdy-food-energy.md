@@ -1,7 +1,7 @@
 ---
 title: Năng lượng thức ăn
 source: content/B1-physics-of-everyday-things/04-the-body-as-an-engine/01-bdy-food-energy.md
-source_hash: "87f76d41"
+source_hash: "4c957348"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,15 +33,15 @@ Một nhãn mô hình của một thanh ngũ cốc, thuộc loại được in t
 ::: example ex:bdy-label (Kiểm tra một nhãn)
 @fig:bdy-food-label cho thấy một nhãn mô hình của một thanh ngũ cốc. Cho mỗi $\qty{100}{g}$ nó ghi $\qty{12}{g}$ chất béo, $\qty{55}{g}$ cacbohiđrat, $\qty{4.0}{g}$ chất xơ và $\qty{8.0}{g}$ protein. Hãy tìm năng lượng thức ăn từ các hệ số, theo kilôjun và theo kilôcalo, và so sánh nó với nhãn.
 
-*Ước lượng.* Chất béo cho khoảng $\qty{40}{kJ/g}$ và các chất dinh dưỡng khác khoảng $\qty{20}{kJ/g}$. Vậy $12 \times 40 + 67 \times 20 \approx \qty{1800}{kJ}$, hơi cao hơn nhãn, vì một phần của 67 gam là chất xơ.
+*Ước lượng.* Chất béo cho khoảng $\qty{40}{kJ/g}$ và các chất dinh dưỡng khác khoảng $\qty{20}{kJ/g}$. Vậy $(12 \times 40 + 67 \times 20)\,\unit{kJ} \approx \qty{1800}{kJ}$, hơi cao hơn nhãn, vì một phần của 67 gam là chất xơ.
 
 *Lời giải.* Theo @eq:bdy-food-energy với các hệ số theo kilôjun,
-$$ E = 37 \times 12 + 17 \times 55 + 8 \times 4.0 + 17 \times 8.0 = 444 + 935 + 32 + 136 = \qty{1547}{kJ} . $$
+$$ E = (37 \times 12 + 17 \times 55 + 8 \times 4.0 + 17 \times 8.0)\,\unit{kJ} = (444 + 935 + 32 + 136)\,\unit{kJ} = \qty{1547}{kJ} . $$
 Với các hệ số theo kilôcalo,
-$$ E = 9 \times 12 + 4 \times 55 + 2 \times 4.0 + 4 \times 8.0 = 108 + 220 + 8 + 32 = \qty{368}{kcal} . $$
+$$ E = (9 \times 12 + 4 \times 55 + 2 \times 4.0 + 4 \times 8.0)\,\unit{kcal} = (108 + 220 + 8 + 32)\,\unit{kcal} = \qty{368}{kcal} . $$
 Cả hai đều khớp với nhãn. Đường và chất béo bão hoà không cộng thêm gì, vì chúng là một phần của cacbohiđrat và của chất béo. Muối không cho năng lượng.
 
-*Kiểm tra.* $\qty{368}{kcal} \times 4{,}184 = \qty{1540}{kJ}$, không phải $\qty{1547}{kJ}$. Hai cột của một nhãn không nhất thiết khớp nhau đến chữ số cuối cùng, vì các hệ số theo kilôcalo được làm tròn: $37/4{,}184 = 8{,}84$, không phải 9.
+*Kiểm tra.* $\qty{368}{kcal}$ là $368 \times \qty{4.184}{kJ} = \qty{1540}{kJ}$, không phải $\qty{1547}{kJ}$. Hai cột của một nhãn không nhất thiết khớp nhau đến chữ số cuối cùng, vì các hệ số theo kilôcalo được làm tròn: $37/4{,}184 = 8{,}84$, không phải 9.
 :::
 
 Các bảng của một cơ quan thực phẩm không dùng các hệ số trung bình của quy định về nhãn. Chúng dùng các hệ số riêng cho từng loại thức ăn. Lấy ví dụ một quả chuối. Các bảng của Bộ Nông nghiệp Hoa Kỳ ghi, cho mỗi $\qty{100}{g}$, $\qty{22.8}{g}$ cacbohiđrat, trong đó $\qty{2.6}{g}$ là chất xơ, $\qty{1.09}{g}$ protein và $\qty{0.33}{g}$ chất béo [@usda2019sr]. Không tính chất xơ, cacbohiđrat là $\qty{20.2}{g}$. Với các hệ số trung bình,
@@ -61,7 +61,7 @@ Một người $\qty{60}{kg}$ ăn một quả chuối cỡ vừa $\qty{118}{g}$ 
 
 *Lời giải.* Quả chuối có
 $$ E = 1.18 \times \qty{371}{kJ} = \qty{437.8}{kJ} , $$
-hay $\qty{437.8}{kJ}/4{,}184 = \qty{105}{kcal}$. Theo @eq:bdy-climb,
+hay $\qty{105}{kcal}$, vì $437{,}8/4{,}184 = 105$. Theo @eq:bdy-climb,
 $$ h = \frac{0.25 \times \qty{437.8}{kJ}}{\qty{60}{kg} \times \const{g}} = \qty{186}{m} . $$
 Đó là $\qty{186}{m}/\qty{3}{m} = 62$ tầng.
 

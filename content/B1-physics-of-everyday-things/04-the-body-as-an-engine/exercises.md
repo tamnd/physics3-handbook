@@ -55,7 +55,7 @@ A mask measures the oxygen use of a cyclist. At rest it is $\qty{0.25}{L/min}$. 
 :::
 
 ::: exercise exr:bdy-kram-gravity (Walking in low gravity) {level=1 kind=data}
-In the tests of Kram and his colleagues, nine persons with a mean leg length of $\qty{0.89}{m}$ changed from a walk to a run at $\qty{1.98}{m/s}$ at the gravity of the Earth, at $\qty{1.39}{m/s}$ at $0.4$ of it, and at $\qty{0.97}{m/s}$ at $0.1$ of it [@kram1997]. (a) Find the Froude number at the change at each level of gravity with the mean leg length and $\const{g}$ for the Earth. (b) If the Froude number at the change stayed at its value on the Earth, at what speeds would they change at $0.4$ and $0.1$ of the gravity of the Earth? Compare with @fig:bdy-froude. (c) At $0.1$ of the gravity of the Earth, compare the speed at the change with $v_\mathrm{max}$ of @eq:bdy-walk-limit. What does this tell you about the model of @der:bdy-walk-limit?
+Kram and his colleagues tested nine persons with a mean leg length of $\qty{0.89}{m}$. They changed from a walk to a run at $\qty{1.98}{m/s}$ at the gravity of the Earth, at $\qty{1.39}{m/s}$ at $0.4$ of it, and at $\qty{0.97}{m/s}$ at $0.1$ of it [@kram1997]. (a) Find the Froude number at the change at each level of gravity with the mean leg length and $\const{g}$ for the Earth. (b) If the Froude number at the change stayed at its value on the Earth, at what speeds would they change at $0.4$ and $0.1$ of the gravity of the Earth? Compare with @fig:bdy-froude. (c) At $0.1$ of the gravity of the Earth, compare the speed at the change with $v_\mathrm{max}$ of @eq:bdy-walk-limit. What does this tell you about the model of @der:bdy-walk-limit?
 :::
 
 ::: exercise exr:bdy-pendulum-angle (The fastest walk with long steps) {level=3 kind=derivation}
@@ -63,7 +63,7 @@ In @der:bdy-walk-limit the condition $v^2/L \le g$ is applied at the top of the 
 :::
 
 ::: figure fig:bdy-exr-pendulum-angle {fig=b1-04-exr-pendulum-angle width=0.75}
-The largest value of $v_0^2/(gL)$ at the top of the arc for which a point mass on a stiff leg stays on the circle over the whole step, against the angle $\theta_0$ of the leg at the end of the step. The dashed line is $\mathrm{Fr} = 0.5$.
+The largest value of $v_0^2/(gL)$ at the top of the arc for which a point mass on a stiff leg stays on the circle over the whole step. It is plotted against the angle $\theta_0$ of the leg at the end of the step. The dashed line is $\mathrm{Fr} = 0.5$.
 :::
 
 ## Keeping warm
@@ -91,7 +91,7 @@ A person of $\qty{70}{kg}$ with a skin area of $\qty{1.85}{m^2}$ sits at rest, a
 ## The heart and the breath
 
 ::: exercise exr:bdy-heart-exercise (The heart in a race) {level=2 kind=computation}
-@fig:bdy-exr-pv-loop shows a model loop of the left heart of an athlete in hard exercise. The heart fills from $\qty{60}{mL}$ to $\qty{150}{mL}$ while the pressure rises from 8 to $\qty{12}{mmHg}$, squeezes at a fixed volume to $\qty{90}{mmHg}$, pushes out the blood while the pressure rises to $\qty{150}{mmHg}$ at $\qty{120}{mL}$ and falls to $\qty{120}{mmHg}$ at $\qty{60}{mL}$, and relaxes at a fixed volume. The heart beats 170 times a minute. All values are model values. (a) Find the stroke volume and the cardiac output. (b) Find the work of one beat from the area of the loop, and the power of the left heart. (c) Find the power by @eq:bdy-heart-power with a mean arterial pressure of $\qty{110}{mmHg}$, a model value, and compare. (d) What fraction is the power of (b) of a metabolic power of $\qty{1.2}{kW}$?
+@fig:bdy-exr-pv-loop shows a model loop of the left heart of an athlete in hard exercise. The heart fills from $\qty{60}{mL}$ to $\qty{150}{mL}$ while the pressure rises from 8 to $\qty{12}{mmHg}$, and squeezes at a fixed volume to $\qty{90}{mmHg}$. It pushes out the blood while the pressure rises to $\qty{150}{mmHg}$ at $\qty{120}{mL}$ and falls to $\qty{120}{mmHg}$ at $\qty{60}{mL}$, and then relaxes at a fixed volume. The heart beats 170 times a minute. All values are model values. (a) Find the stroke volume and the cardiac output. (b) Find the work of one beat from the area of the loop, and the power of the left heart. (c) Find the power by @eq:bdy-heart-power with a mean arterial pressure of $\qty{110}{mmHg}$, a model value, and compare. (d) What fraction is the power of (b) of a metabolic power of $\qty{1.2}{kW}$?
 :::
 
 ::: figure fig:bdy-exr-pv-loop {fig=b1-04-exr-pv-loop width=0.75}
@@ -105,7 +105,7 @@ The model person of @lab:bdy-step-test, of $\qty{70}{kg}$, repeats the stepping 
 :::
 
 ::: figure fig:bdy-exr-lab-cal {fig=b1-04-exr-lab-cal width=0.75}
-The calibration of the step lab for the model person of $\qty{70}{kg}$: the metabolic power against the heart rate, a straight line through rest, $\qty{81.3}{W}$ at 68 per minute, and the brisk walk, $\qty{390.4}{W}$ at 112 per minute. The hollow dots are the stepping on a step of $\qty{0.25}{m}$, at 124 per minute, and on a step of $\qty{0.20}{m}$, at 114 per minute. The heart rates are simulated, not measured.
+The calibration of the step lab for the model person of $\qty{70}{kg}$. The metabolic power against the heart rate is a straight line through rest, $\qty{81.3}{W}$ at 68 per minute, and the brisk walk, $\qty{390.4}{W}$ at 112 per minute. The hollow dots are the stepping on a step of $\qty{0.25}{m}$, at 124 per minute, and on a step of $\qty{0.20}{m}$, at 114 per minute. The heart rates are simulated, not measured.
 :::
 
 ## The body as a heater

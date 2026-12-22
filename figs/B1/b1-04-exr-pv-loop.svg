@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.71pt" height="178.94pt" viewBox="0 0 285.71 178.94">
-<!-- figure b1-04-exr-pv-loop from figs/B1/b1-04-exr-pv-loop.py, function pv_loop; no label -->
-<metadata id="m3-figure">{"name": "b1-04-exr-pv-loop", "source": "figs/B1/b1-04-exr-pv-loop.py", "function": "pv_loop", "labels": [], "sha256": "02e2d08bd572c8ef80e2967cb962b520de0d0b1adbafa79df81bd167059c32f1", "alt": "A graph of the pressure in the left heart in millimetres of mercury, from 0 to 160, against its volume in millilitres, from 40 to 160. A closed loop with straight sides joins five dots: 60 millilitres at 8, 150 millilitres at 12, 150 millilitres at 90, 120 millilitres at 150 and 60 millilitres at 120 millimetres of mercury, and back to the first dot. The inside is shaded."}</metadata>
+<!-- figure b1-04-exr-pv-loop from figs/B1/b1-04-exr-pv-loop.py, function pv_loop; fig:bdy-exr-pv-loop -->
+<metadata id="m3-figure">{"name": "b1-04-exr-pv-loop", "source": "figs/B1/b1-04-exr-pv-loop.py", "function": "pv_loop", "labels": ["fig:bdy-exr-pv-loop"], "sha256": "02e2d08bd572c8ef80e2967cb962b520de0d0b1adbafa79df81bd167059c32f1", "alt": "A graph of the pressure in the left heart in millimetres of mercury, from 0 to 160, against its volume in millilitres, from 40 to 160. A closed loop with straight sides joins five dots: 60 millilitres at 8, 150 millilitres at 12, 150 millilitres at 90, 120 millilitres at 150 and 60 millilitres at 120 millimetres of mercury, and back to the first dot. The inside is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

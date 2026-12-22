@@ -4173,6 +4173,7 @@
   dim: L
   unit: m
   home: B1/02-running-and-jumping
+  chapters: [B1/04-the-body-as-an-engine]
 - symbol: W
   name: weight of the runner
   dim: L M T^-2
@@ -4669,3 +4670,113 @@
   dim: 1
   unit: 1
   home: B1/03-bounces-and-collisions
+- symbol: f_i
+  name: energy factor of nutrient i, the food energy of each gram
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: a
+  name: age of a person
+  dim: T
+  unit: s
+  home: B1/04-the-body-as-an-engine
+- symbol: s
+  name: constant for the sex in the formula of the basal rate
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: n
+  name: MET value of an activity
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \eta
+  name: muscle efficiency
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{Fr}
+  name: Froude number of a walk
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: T
+  name: temperature, a mean of the skin and the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{s}
+  name: temperature of the skin
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{a}
+  name: temperature of the air
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{w}
+  name: temperature of the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{wc}
+  name: wind chill
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{c}
+  name: convective heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{r}
+  name: radiative heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: \varepsilon
+  name: emissivity of the skin
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: L_\mathrm{v}
+  name: latent heat of evaporation of water
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: R_\mathrm{cl}
+  name: thermal resistance of the clothes
+  dim: M^-1 T^3 Θ
+  unit: m^2 K/W
+  home: B1/04-the-body-as-an-engine
+- symbol: \theta
+  name: air temperature in degrees Celsius, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: u
+  name: wind speed at 10 m in kilometres per hour, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: p
+  name: pressure of the blood
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: B1/04-the-body-as-an-engine
+- symbol: Q
+  name: volume flow rate, the cardiac output
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{RQ}
+  name: respiratory quotient
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: e_{\mathrm{O_2}}
+  name: energy set free by each litre of oxygen
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: B1/04-the-body-as-an-engine

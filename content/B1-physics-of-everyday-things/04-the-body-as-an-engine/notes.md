@@ -9,7 +9,7 @@ title: Notes
 
 **The rule of 3/4.** Before 1932 many physiologists expected the basal rate of an animal to follow the area of its surface. Kleiber put the data of 13 groups of animals, from a ring dove to a steer, in one table [@kleiber1932]. The rate for each unit of $m^{3/4}$ varied less from group to group than the rate for each square metre of surface. This is the rule of @eq:bdy-kleiber.
 
-**Oxygen as a meter of power.** In 1949 Weir showed that the energy set free in the body follows from the volumes of oxygen used and of carbon dioxide given off, with a small term for protein [@weir1949]. His formula lets a mask on the face measure the metabolic power, as in @sec:bdy-heart-and-breath.
+**Oxygen as a meter of power.** In 1949 Weir showed that the energy set free in the body follows from the volumes of oxygen used and of carbon dioxide given off [@weir1949]. His formula has a small term for protein. His formula lets a mask on the face measure the metabolic power, as in @sec:bdy-heart-and-breath.
 :::
 
 ## Sources and further reading
@@ -38,7 +38,7 @@ title: Notes
 
 - **Food labels and diets.** Food labels in many countries print the energy from the factors of @sec:bdy-food-energy. Dietitians start from a formula of the basal rate and from MET values to find the energy that a person needs in a day.
 - **Watches and phones.** Sports watches and phone apps estimate the energy of a workout from the heart rate, the speed and the body mass. They use a calibration of the kind of @lab:bdy-step-test, so their numbers hold to some tens of percent.
-- **Measuring the power of the body.** Hospitals and sports laboratories measure the oxygen and the carbon dioxide in the breath with a mask or a hood, and find the metabolic power by the formula of Weir.
+- **Measuring the power of the body.** Hospitals and sports laboratories measure the oxygen and the carbon dioxide in the breath with a mask or a hood. They find the metabolic power by the formula of Weir.
 - **Clothes and buildings.** Makers of outdoor clothes test them on heated manikins and give their insulation in clo. Engineers who design the heating and the cooling of buildings use the met and the clo to set the comfort of the people inside.
 - **Weather warnings.** Weather services publish the wind chill in winter and warnings of humid heat in summer, when sweat cannot cool the body.
 
