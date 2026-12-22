@@ -215,7 +215,11 @@ assert (f(PLANE_A, 1), f(7e4 * 2.1 / 1e5, 1), f(PLANE_F / 1e5, 1), f(75 * 2.1, -
 assert round(75 * 2.1, -1) == 160 and round(PASS_F, -1) == 160 and round(_lo, -4) == 7e4 and round(_hi, -5) == 3e5
 assert TWO_READ == [[3.03, 2.87, 3.07], [1.85, 1.89, 1.94], [1.47, 1.54, 1.49]]
 assert [f(x, 3) for x in TWO_MEAN] == ["2.990", "1.893", "1.500"] and [f(x, 2) for x in TWO_MA] == ["2.43", "2.30", "2.41"]
-assert (f(TWO_MA_MEAN, 2), f(2.38 / 1.18, 2), f(100 * (2.40 - 2.38) / 2.40, 1)) == ("2.38", "2.02", "0.8")
+assert (f(TWO_MA_MEAN, 2), f(2.38 / 1.18, 2)) == ("2.38", "2.02")
+# solutions.md compares with twice the bottle of sec:snd-cart-lab: 2 x 0.122 kg x g = 2 x 1.197 N = 2.39 N
+TWO_BOTTLE2 = 2 * 0.122 * G
+assert (f(TWO_BOTTLE2 / 2, 3), f(TWO_BOTTLE2, 2)) == ("1.197", "2.39")
+assert abs(2.38 / 2.39 - 1) < 0.01 and abs(TWO_MA_MEAN / TWO_BOTTLE2 - 1) < 0.01
 assert (f(BIKE_A, 2), f(BIKE_PUSH, 0), f(BIKE_X, 1)) == ("0.60", "69", "27.5")
 assert f(9.81 / 1.62, 1) == "6.1" and f(MOON_PUSH / MOON_M, 2) == "0.50"
 
