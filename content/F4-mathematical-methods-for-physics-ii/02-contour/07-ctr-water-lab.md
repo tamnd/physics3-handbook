@@ -40,7 +40,7 @@ The relation is exact; the table is not. At \qty{0.106}{\mu m} the table has $\k
 
 ## The subtracted relation
 
-Step 6 gives $n = 1.3303$, $0.0033$ below the table, an error of 0.25 %. With $\kappa$ lower by 10 % below \qty{0.2}{\mu m} it gives $1.3297$: the change of the far ultraviolet that moved the direct result by $0.038$ moves this one by $0.0006$. The anchor carries what the far bands add at both wave numbers. Another anchor gives a similar result: at \qty{2.000}{\mu m} it gives $1.3264$, and at \qty{0.400}{\mu m} $1.3378$.
+Step 6 gives $n = 1.3303$, $0.0033$ below the table, an error of 0.25 %. With $\kappa$ lower by 10 % below \qty{0.2}{\mu m} it gives $1.3297$: the change of the far ultraviolet that moved the direct result by $0.038$ moves this one by $0.0006$. The anchor carries what the far bands add at both wave numbers. Panel (b) of @fig:ctr-water-kk shows the shift: in the direct relation the wavelengths below \qty{0.2}{\mu m} give all of $n - 1$, and in the subtracted one they give two thirds of the much smaller $n - n(\tilde\nu_1) = 0.0086$, and the infrared bands between \qty{2}{\mu m} and \qty{10}{\mu m} give a quarter. Another anchor gives a similar result: at \qty{2.000}{\mu m} it gives $1.3264$, and at \qty{0.400}{\mu m} $1.3378$.
 
 The level comes out right; the slope less so. Step 7 gives $n = 1.3422$ at \qty{0.400}{\mu m} and $1.3271$ at \qty{0.700}{\mu m}, a drop of $0.0151$, where the table drops by $0.0210$ from $1.3498$ to $1.3288$. The dispersion in the visible comes mainly from the edge of the ultraviolet band, near \qty{0.17}{\mu m}, the closest strong absorption above the visible, and the subtracted relation does not remove the weight of that edge.
 
