@@ -1,0 +1,7 @@
+title: Bounces and collisions
+budget: 36
+concepts: [contact-time, centre-of-percussion, sweet-spot]
+figures: [b1-03-opening, b1-03-predict, b1-03-ball-rules, b1-03-drag-test, b1-03-spring-damper, b1-03-hysteresis, b1-03-contact-time, b1-03-damper-e, b1-03-oblique, b1-03-three-spins, b1-03-superball, b1-03-skid-roll, b1-03-percussion, b1-03-bat-mode, b1-03-stack, b1-03-stack-ratio, b1-03-lab-setup, b1-03-lab-record, b1-03-exr-energy-kept, b1-03-exr-loop, b1-03-exr-cooling, b1-03-exr-table, b1-03-exr-bat, b1-03-exr-best-point]
+sims: []
+data: []
+sources: [itf2024, ittf2014t3, fiba2024, wsf2021squashball, kagan2004, cross1999, hertz1882, johnson1985, lewis2011, bekkedahl1935, garwin1969, cross2002, cross2005, mathavan2009, wpbsa2022, cross1998, brody1981, fletcher1998, ittf2022, mellen1968, harter1971, sapia2023, staacks2018]
