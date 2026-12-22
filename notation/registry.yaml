@@ -456,6 +456,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 3, Repeated measurements
+      - scope: F2/03-repeated-measurements
+        meaning: the number of readings
       - scope: E1/07-magnetic-field
         meaning: the number of charge carriers per unit volume
       - scope: E1/06-current
@@ -639,6 +642,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F2 chapter 3, Repeated measurements
+      - scope: F2/03-repeated-measurements
+        meaning: the standard deviation of the distribution of readings
       - scope: F3/02-series
         meaning: the distance at which the Lennard-Jones potential is zero
       - scope: F3/03-integrals
@@ -1083,6 +1089,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F2 chapter 3, Repeated measurements
+      - scope: F2/03-repeated-measurements
+        meaning: the centre of the distribution of readings
       - scope: E1/10-faraday-law
         meaning: the magnetic moment of a magnet
       - scope: M2/06-wave-equation
@@ -1352,6 +1361,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F2 chapter 3, Repeated measurements
+      - scope: F2/03-repeated-measurements
+        meaning: a shared error of every timing
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a plate or the semi-minor axis of an ellipse
@@ -1676,6 +1688,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F2 chapter 3, Repeated measurements
+      - scope: F2/03-repeated-measurements
+        meaning: the correlation coefficient of two readings
       - scope: E1/06-current
         meaning: the resistivity
   - latex: 'x_\text{cm}'
@@ -2252,4 +2267,20 @@ symbols:
   - latex: 'f_\mathrm{s}'
     macro: 'f_\mathrm{s}'
     meaning: a sampling rate
+    volume: F2
+  - latex: 'q_k'
+    meaning: 'the $k$th of $n$ repeated readings'
+    volume: F2
+  - latex: '\bar{q}'
+    meaning: 'the mean of repeated readings'
+    volume: F2
+  - latex: 'S(c)'
+    meaning: 'the sum of squared deviations from a trial value $c$'
+    volume: F2
+  - latex: 's(x)'
+    meaning: 'the experimental standard deviation of $x$, as $s(q_k)$ of single readings and $s(\bar{q})$ of the mean'
+    volume: F2
+  - latex: '\sigma_\mathrm{c}'
+    macro: '\sigma_\mathrm{c}'
+    meaning: 'the standard deviation of the error of one click'
     volume: F2

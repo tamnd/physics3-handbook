@@ -1,0 +1,78 @@
+# F2, chapter 3, fig:rep-law-fails. Three ways the 1/sqrt(n) law fails, in units of the scatter sigma of a single
+# reading, with the root-mean-square error of the mean of n readings computed from formulas in figure.js: (1) a display
+# step of 4 sigma with true values spread over one step, which levels off at a floor of 0.26 sigma; (2) a drift of
+# sigma/10 per reading, with the error taken from the value at the start, which turns up after n = 6; (3) errors that
+# keep 80 percent of the last one, which lie above sigma/sqrt(n) by a factor that tends to 3 (eq:rep-var-mean-rho has
+# the case of equal correlations). A simulation of 20 000 means agrees within 1 percent at n = 1, 10 and 100. The still
+# picture figs/F2/f2-03-law-fails.py shows the three cases in three panels.
+inputs:
+  - key: kind
+    label:
+      en: "Case: 1 display step, 2 drift, 3 correlated errors"
+      vi: "Trường hợp: 1 bước hiển thị, 2 trôi, 3 sai số tương quan"
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: n
+    label:
+      en: "Number of readings, <var>n</var>"
+      vi: "Số lần đọc, <var>n</var>"
+    min: 1
+    max: 1000
+    step: 1
+    start: 100
+readout:
+  - key: rms
+    label:
+      en: "error of the mean"
+      vi: "sai số của trung bình"
+    unit: "<var>σ</var>"
+    digits: 3
+  - key: law
+    label: "1/√<var>n</var>"
+    unit: "<var>σ</var>"
+    digits: 3
+  - key: ratio
+    label:
+      en: "ratio"
+      vi: "tỉ số"
+    unit: ""
+    digits: 2
+say:
+  floor:
+    en: "A display step of 4σ: the mean of {n} readings is off by {rms}σ, {ratio} times σ/√n. The rounding errors do not average away, and the error cannot fall below {floor}σ."
+    vi: "Bước hiển thị 4σ: trung bình của {n} lần đọc lệch {rms}σ, gấp {ratio} lần σ/√n. Sai số làm tròn không triệt tiêu khi lấy trung bình, và sai số không thể giảm dưới {floor}σ."
+  drift:
+    en: "A drift of σ/10 per reading: the mean of {n} readings is off by {rms}σ from the value at the start, {ratio} times σ/√n. Beyond about 6 readings, more readings make it worse."
+    vi: "Trôi σ/10 mỗi lần đọc: trung bình của {n} lần đọc lệch {rms}σ so với giá trị lúc đầu, gấp {ratio} lần σ/√n. Sau khoảng 6 lần đọc, đọc thêm chỉ làm tệ hơn."
+  corr:
+    en: "Each error keeps 80 percent of the last: the mean of {n} readings is off by {rms}σ, {ratio} times σ/√n. For large n the factor tends to 3."
+    vi: "Mỗi sai số giữ 80 phần trăm sai số trước: trung bình của {n} lần đọc lệch {rms}σ, gấp {ratio} lần σ/√n. Khi n lớn, hệ số này tiến tới 3."
+checks:
+  # the start, correlated errors and n = 100: 0.293 sigma, 2.93 times sigma/sqrt(n), as the text says
+  - in: {}
+    out: {kind: 3, n: 100, rms: 0.2932575659736929, law: 0.1, ratio: 2.932575659736929, say: corr}
+  # one reading has the error sigma
+  - in: {n: 1}
+    out: {rms: 0.9999999999999991}
+  # a thousand correlated readings: the factor is 2.99
+  - in: {n: 1000}
+    out: {ratio: 2.9933259094191538}
+  # the display step, one reading: sqrt(16/12 + 1) = 1.528 sigma
+  - in: {kind: 1, n: 1}
+    out: {rms: 1.5275254831058782, floor: 0.2622038695187948, say: floor}
+  # the display step: 10, 100 and 1000 readings level off at the floor 0.262 sigma
+  - in: {kind: 1, n: 10}
+    out: {rms: 0.5433315676687218}
+  - in: {kind: 1, n: 100}
+    out: {rms: 0.30231887389658846}
+  - in: {kind: 1, n: 1000}
+    out: {rms: 0.2664872462670144, ratio: 8.427066655899692}
+  # the drift: 1, 10 and 100 readings; at 100 the bias 0.1 x 101/2 = 5.05 sigma dominates
+  - in: {kind: 2, n: 1}
+    out: {rms: 1.004987562112089, say: drift}
+  - in: {kind: 2, n: 10}
+    out: {rms: 0.6344288770224761, ratio: 2.006240264773888}
+  - in: {kind: 2, n: 100}
+    out: {rms: 5.050990001969912}
