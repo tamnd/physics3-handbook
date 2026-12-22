@@ -8,7 +8,6 @@ place. The strips show only where the lines are; the widths of the lines and the
 """
 
 import _a1_05 as k
-from _a1_05 import colour_c as wl_colour  # noqa: F401  (the colour scale of the chapter, through k.WL_COLOUR)
 from phb.figlib import FULL, figure
 from phb.figlib import physics as ph
 

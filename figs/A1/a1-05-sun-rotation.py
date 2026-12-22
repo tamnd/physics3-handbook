@@ -31,7 +31,7 @@ ALT = ("Two parts. On the left, the disk of the Sun with north up and east on th
 @figure("a1-05-sun-rotation", size=(FULL, 2.2), alt=ALT)
 def sun_rotation(c):
     R = 0.75
-    c.circle((0, 0), R, color="ink", width=0.8, fill=k.darker("#FFE9A8", 0.0))
+    c.circle((0, 0), R, color="ink", width=0.8, fill="ink!6")
     c.path([(0, -R - 0.15), (0, R + 0.15)], color="muted", width=0.5, dash="dashed")
     c.arc((0, 0.35), 0.62, 200, 340, n=50, color="ink", width=1.0, arrow="->")
     c.text((-R, 0), "E", pos="left", gap=4)

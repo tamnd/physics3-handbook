@@ -274,10 +274,8 @@ def level(n: float) -> float:
 # The colour of a wavelength, the strips of the spectra, and the data of the figures of the index, of the Doppler
 # shift (sec:spc-doppler) and of the misconceptions (sec:spc-misconceptions).
 #
-# colour_c: the usual piecewise-linear approximation of the colours of the spectrum (after D. Bruton), from 380 to
-# 780 nm, with the light falling off at the two ends of the range of the eye and a gamma of 0.8. It only draws
-# strips; it is no measurement of colour. The figures of part C take it through the one name WL_COLOUR, so that the
-# chapter can switch to a shared colour scale by changing the line WL_COLOUR = colour_c.
+# WL_COLOUR(nm, light) is the shared colour scale of the chapter, spectrum_colour of part A, mixed with white by the
+# share light (0 the full colour, 1 white) for the pale strips. It only draws strips; it is no measurement of colour.
 #
 # The data: the Balmer lines of H I from data/Q1/nist-h-lines, the Fraunhofer letters from data/A1/nist-lines and
 # the Kitt Peak flux atlas of the Sun (Kurucz 2005) from data/A1/solar-spectrum. All wavelengths are in air, in nm.
@@ -287,38 +285,13 @@ FRAUNHOFER = os.path.join(ROOT, "data", "A1", "nist-lines", "extract", "fraunhof
 H_ALPHA = 656.28             # nm in air: the H-alpha line that the text of sec:spc-doppler uses (NIST 656.279)
 
 
-def colour_c(nm: float, light: float = 0.0) -> str:
-    """A hex colour that looks like light of the wavelength nm (380 to 780 nm), mixed with white by the share light
-    (0 the full colour, 1 white). Outside 380 to 780 nm it gives a grey."""
-    x = nm
-    if x < 380 or x > 780:
-        r, g, b = 0.3, 0.3, 0.3
-    elif x < 440:
-        r, g, b = (440 - x) / 60, 0.0, 1.0
-    elif x < 490:
-        r, g, b = 0.0, (x - 440) / 50, 1.0
-    elif x < 510:
-        r, g, b = 0.0, 1.0, (510 - x) / 20
-    elif x < 580:
-        r, g, b = (x - 510) / 70, 1.0, 0.0
-    elif x < 645:
-        r, g, b = 1.0, (645 - x) / 65, 0.0
-    else:
-        r, g, b = 1.0, 0.0, 0.0
-    if 380 <= x < 420:
-        f = 0.3 + 0.7 * (x - 380) / 40
-    elif 700 < x <= 780:
-        f = 0.3 + 0.7 * (780 - x) / 80
-    else:
-        f = 1.0
-    out = []
-    for v in (r, g, b):
-        v = (v * f) ** 0.8 if v > 0 else 0.0
-        out.append(v + (1 - v) * light)
-    return "#" + "".join(f"{round(255 * min(1.0, max(0.0, v))):02X}" for v in out)
-
-
-WL_COLOUR = colour_c
+def WL_COLOUR(nm: float, light: float = 0.0) -> str:
+    """The colour spectrum_colour(nm) of part A, mixed with white by the share light (0 the full colour, 1 white)."""
+    h = spectrum_colour(nm)
+    if light <= 0:
+        return h
+    rgb = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(255 * (v + (1 - v) * min(1.0, light))):02X}" for v in rgb)
 
 
 def darker(hexcol: str, k: float) -> str:

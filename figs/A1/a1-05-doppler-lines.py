@@ -8,7 +8,6 @@ of the dark line (0.06 nm) and the colour of the strips only show where the line
 """
 
 import _a1_05 as k
-from _a1_05 import colour_c as wl_colour  # noqa: F401  (the colour scale of the chapter, through k.WL_COLOUR)
 from phb.figlib import FULL, figure
 from phb.figlib import physics as ph
 
@@ -38,7 +37,7 @@ def doppler_lines(c):
         k.frame_box_c(c, g, X0, X1, 0, 1)
         c.text(g(X0, 0.5), words, pos="left", gap=6)
         lab = r"v_\mathrm{r} = 0" if v == 0 else rf"v_\mathrm{{r}} = {v:+.0f}\ \mathrm{{km/s}}"
-        c.label(g(X1, 0.5), lab.replace("+", "+"), pos="right", gap=6)
+        c.label(g(X1, 0.5), lab, pos="right", gap=6)
         if v:
             ya = y0 + H + 0.09
             c.arrow((g(L0, 0)[0], ya), (g(k.shifted_c(L0, v), 0)[0], ya), color="accent", width=0.9)
