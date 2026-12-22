@@ -27,7 +27,7 @@ $$ \tilde{a}_{\text{hair}}(q) \approx \tilde{b}(q) - b(0)\,d\operatorname{sinc}\
 The beam is wide, a millimetre or more, so $\tilde{b}$ is narrow and gives only the bright spot in the middle of the wall. Away from it the hair and the slit have the same $|\tilde{a}|^2$: the same dark places, $\lambda L/d$ apart (@fig:ftr-babinet). This is Babinet's principle, and it is why a hair can stand in for a slit.
 
 ::: figure fig:ftr-babinet {fig=f4-03-babinet width=1}
-A slit and a hair of the same width $d = \qty{80}{\mu m}$ in a Gaussian beam of the radius $w = \qty{0.5}{mm}$, for $\lambda = \qty{650}{nm}$ and $L = \qty{2.5}{m}$. (a) The amplitude let through by the slit (accent) and by the hair (ink) across the beam, near the centre. (b) The light on the wall, on a logarithmic scale, against $y$. The hair (ink) adds the narrow spot of the beam in the middle. Away from it the two patterns lie on top of each other, with the same dark places (dots).
+A slit and a hair of the same width $d = \qty{80}{\mu m}$ in a Gaussian beam of the radius $w = \qty{0.5}{mm}$, for $\lambda = \qty{650}{nm}$ and $L = \qty{2.5}{m}$. (a) The amplitude let through by the slit (accent) and by the hair (ink) across the beam, near the centre. (b) The light on the wall, on a logarithmic scale, against $y$. The hair (dashed) adds the narrow spot of the beam in the middle. Away from it the two patterns lie on top of each other, with the same dark places (dots).
 :::
 
 ::: example ex:ftr-hair-width (The width of a hair from its spots)
