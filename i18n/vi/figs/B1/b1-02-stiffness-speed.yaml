@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-02-stiffness-speed.py in Vietnamese.
+'$k_\mathrm{vert}$': '$k_\mathrm{vert}$'
+'$k_\mathrm{leg}$': '$k_\mathrm{leg}$'
+? 'Two graphs against the forward speed from 2 to 7 metres per second. The upper one shows the stiffness in kilonewtons per metre, from 0 to 60: the vertical stiffness rises from about 16 at 2 metres per second to about 57 at 7, and the leg stiffness stays level at 10. The lower one shows the contact time in seconds, falling from 0.33 at 2 metres per second to 0.15 at 7.'
+: 'Hai đồ thị theo tốc độ về phía trước từ 2 tới 7 mét trên giây. Đồ thị trên cho độ cứng tính bằng kilônewton trên mét, từ 0 tới 60: độ cứng thẳng đứng tăng từ khoảng 16 ở 2 mét trên giây lên khoảng 57 ở 7, và độ cứng của chân giữ nguyên ở 10. Đồ thị dưới cho thời gian tiếp xúc tính bằng giây, giảm từ 0,33 ở 2 mét trên giây xuống 0,15 ở 7.'
