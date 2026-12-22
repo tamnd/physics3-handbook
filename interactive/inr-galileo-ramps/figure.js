@@ -8,7 +8,7 @@
    The drawing is to scale (PX px for each metre). The first ramp, a wedge of the floor, goes down to the bottom at
    XB; the second ramp is a line from there; the dashed line is the height of the start, as in the still
    figs/S14/s14-06-galileo-ramps.py. The ramps of the exercise and the ramp as steep as the first are drawn thin, as
-   the other ramps of the still. A ball stops on the dashed line where the ramp reaches it; when that point is off
+   the other ramps of the still; the gentlest is left out when the ramp set is as gentle. A ball stops on the dashed line where the ramp reaches it; when that point is off
    the drawing, a note at the right gives its distance. On a flat ramp the ball has an open arrow: it rolls on. */
 phbFigure("inr-galileo-ramps", (function () {
   var HM = 0.30, S1 = 0.6, TOL = 1e-9;
@@ -73,7 +73,7 @@ phbFigure("inr-galileo-ramps", (function () {
       out.push(ball("fill-ink", b0[0], b0[1]), tx("lab", b0[0], b0[1] - R - 5, vi ? "xuất phát" : "start"));
       // the other ramps of the still and of the exercise, thin
       GHOSTS.forEach(function (g) {
-        if (Math.abs(g - s) < 1e-6) return;
+        if (Math.abs(g - s) < 1e-6 || (g < 0.1 && s < 0.1)) return;
         var e = end(g);
         out.push(ln("muted", XB, GY, e[0], e[1]));
       });
