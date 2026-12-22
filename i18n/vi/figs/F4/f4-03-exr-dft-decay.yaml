@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-03-exr-dft-decay.py in Vietnamese.
+'(a)~the samples': '(a)~các mẫu'
+'(b)~the real part of the transform': '(b)~phần thực của biến đổi'
+'(a) A graph against the time times the rate from minus 1 to 5: a dashed curve is zero before 0, jumps to 1 and decays; dots sit on it every 0.1, and the first one, at the jump, is an open circle. (b) A graph against the frequency over the rate from 0 to 10: a coloured bell that falls from 1, with dots a little above it and open circles on it.': '(a) Đồ thị theo thời gian nhân tốc độ từ âm 1 tới 5: đường nét đứt bằng không trước 0, nhảy lên 1 rồi giảm dần; các chấm nằm trên đó cứ mỗi 0,1, và chấm đầu, tại chỗ nhảy, là vòng tròn rỗng. (b) Đồ thị theo tần số chia tốc độ từ 0 tới 10: một chuông có màu giảm từ 1, với các chấm hơi cao hơn nó và các vòng tròn rỗng nằm trên nó.'

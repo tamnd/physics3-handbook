@@ -1,7 +1,7 @@
 ---
 title: Mạch LC và mạch RLC
 source: content/E1-electricity-and-magnetism/11-inductance-ac/04-lac-lc.md
-source_hash: "70300dd8"
+source_hash: "7fb683cc"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,12 +36,12 @@ Kiểm tra đơn vị của $\omega_0$: $\mathrm{H\,F} = (\mathrm{V\,s/A})(\math
 (a) Điện tích $q$ và dòng điện $I$ của một mạch LC, mỗi đại lượng chia cho giá trị lớn nhất của nó, theo $t/T$. Dòng điện sớm hơn điện tích một phần tư chu kì. (b) Năng lượng của tụ điện, $U_E$ (nét liền), và của cuộn dây, $U_B$ (nét đứt), chia cho tổng năng lượng. Chúng thay phiên nhau, và tổng của chúng không đổi.
 :::
 
-Bảng dưới đây liệt kê sự tương tự giữa mạch LC và một [vật nặng gắn vào lò xo]{.idx sub="và mạch LC"} (M1, Chương 6). Mỗi dòng của cơ học trở thành một dòng của mạch điện.
+Bạn đã gặp chuyển động này: đó là chuyển động của một [vật nặng gắn vào lò xo]{.idx sub="và mạch LC"} (M1, Chương 6). Trong bảng, mỗi dòng của cơ học ứng với một dòng của mạch điện.
 
 | Vật nặng gắn vào lò xo | Mạch LC |
 |---|---|
 | vị trí $x$ | điện tích $q$ |
-| tốc độ $v = \dot{x}$ | dòng điện $I = \dot{q}$ |
+| vận tốc $v = \dot{x}$ | dòng điện $I = \dot{q}$ |
 | khối lượng $m$ | độ tự cảm $L$ |
 | độ cứng của lò xo $k$ | $1/C$ |
 | động năng $\tfrac12 mv^2$ | năng lượng của cuộn dây $\tfrac12 LI^2$ |
@@ -63,7 +63,7 @@ $$ T = \frac{1}{f} = \qty{1.99}{\mu s} . $$
 Một [máy thu thanh]{.idx sub="dò đài"} dò đài bằng một tụ điện thay đổi được, thường từ khoảng $\qty{30}{pF}$ tới $\qty{365}{pF}$. Với cuộn dây này, tần số khi đó đi từ $\qty{919}{kHz}$ xuống $\qty{263}{kHz}$. Tần số thay đổi theo $1/\sqrt{C}$, nên một khoảng điện dung gấp 12 lần chỉ cho một khoảng tần số gấp 3,5 lần.
 :::
 
-[Dải sóng trung]{.idx key="dải sóng trung"} của phát thanh đi từ $\qty{531}{kHz}$ tới $\qty{1602}{kHz}$ ở châu Âu, châu Phi, châu Á và châu Úc [@itu1975]. Cuộn dây của @ex:lac-radio bỏ lỡ phần lớn dải này. Một cuộn dây $\qty{0.246}{mH}$ đặt điện dung lớn nhất, $\qty{365}{pF}$, tại $\qty{531}{kHz}$, và nó cần $\qty{40.1}{pF}$ cho $\qty{1602}{kHz}$, @fig:lac-radio-tuning. Tỉ số của hai tần số là 3,02, nên tỉ số của hai điện dung phải là bình phương của nó, 9,10.
+[Dải sóng trung]{.idx key="dải sóng trung"} của phát thanh đi từ $\qty{531}{kHz}$ tới $\qty{1602}{kHz}$ ở châu Âu, châu Phi, châu Á và châu Úc [@itu1975]. Với cuộn dây của @ex:lac-radio, máy không bắt được phần lớn dải này. Với cuộn dây $\qty{0.246}{mH}$, điện dung lớn nhất, $\qty{365}{pF}$, ứng với $\qty{531}{kHz}$, và mạch cần $\qty{40.1}{pF}$ cho $\qty{1602}{kHz}$, @fig:lac-radio-tuning. Tỉ số của hai tần số là 3,02, nên tỉ số của hai điện dung phải là bình phương của nó, 9,10.
 
 ::: figure fig:lac-radio-tuning {fig=e1-11-radio-tuning width=0.8}
 Tần số $f = 1/(2\pi\sqrt{LC})$ của một mạch LC theo $C$, với một cuộn dây $\qty{1.0}{mH}$ (nét đứt) và $\qty{0.246}{mH}$ (nét liền). Dải tô màu là dải sóng trung, $\qty{531}{kHz}$ tới $\qty{1602}{kHz}$. Với $\qty{0.246}{mH}$, một tụ điện từ $\qty{40.1}{pF}$ tới $\qty{365}{pF}$ phủ hết dải này.
@@ -88,13 +88,13 @@ một dao động có biên độ giảm theo $e^{-\gamma t}$. Các hằng số 
 
 [Tắt dần tới hạn]{.idx key="tắt dần tới hạn"}, $\gamma = \omega_0$. Hai giá trị của $s$ bằng nhau, và các nghiệm là $e^{-\omega_0t}$ và $te^{-\omega_0t}$. Điện tích trở về không mà không dao động.
 
-[Tắt dần mạnh]{.idx key="tắt dần mạnh"}, $\gamma > \omega_0$. Cả hai giá trị của $s$ đều thực và âm. Điện tích trườn dần về không mà không dao động, với tốc độ chậm hơn $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
+[Tắt dần mạnh]{.idx key="tắt dần mạnh"}, $\gamma > \omega_0$. Cả hai giá trị của $s$ đều thực và âm. Điện tích giảm từ từ về không mà không dao động, với tốc độ chậm hơn $\gamma - \sqrt{\gamma^2 - \omega_0^2}$.
 :::
 
-@fig:lac-rlc-regimes vẽ ba trường hợp. Trường hợp tới hạn trở về nhanh nhất mà không vượt quá. Nó cần $\gamma = \omega_0$, nên $R = 2\sqrt{L/C}$. Một điện trở lớn hơn cho sự trườn về chậm hơn, không nhanh hơn: khi $\gamma$ lớn, tốc độ chậm gần bằng $\omega_0^2/(2\gamma)$, giảm khi $R$ tăng. @fig:lac-roots vẽ hai giá trị của $s$ trong mặt phẳng phức khi $R$ tăng.
+@fig:lac-rlc-regimes vẽ ba trường hợp. Ở trường hợp tới hạn, điện tích trở về không nhanh nhất mà không vượt quá. Trường hợp này cần $\gamma = \omega_0$, nên $R = 2\sqrt{L/C}$. Có thể bạn nghĩ rằng điện trở lớn hơn nữa sẽ làm điện tích về không sớm hơn, nhưng nó lại về chậm hơn. Khi $\gamma$ lớn, tốc độ giảm chậm gần bằng $\omega_0^2/(2\gamma)$, càng nhỏ khi $R$ càng lớn, vì điện trở lớn chỉ cho dòng điện nhỏ chạy qua. @fig:lac-roots vẽ hai giá trị của $s$ trong mặt phẳng phức khi $R$ tăng.
 
 ::: figure fig:lac-rlc-regimes {fig=e1-11-rlc-regimes width=0.8 interactive=rlc-regimes}
-Điện tích của một mạch RLC nối tiếp bắt đầu với $q_0$ và không có dòng điện, theo $\omega_0t$. Tắt dần yếu, $\gamma = 0{,}1\,\omega_0$ (đường màu): nó dao động với biên độ giảm dần. Tắt dần tới hạn, $\gamma = \omega_0$ (nét liền): trở về nhanh nhất mà không vượt quá. Tắt dần mạnh, $\gamma = 3\,\omega_0$ (nét đứt): trườn về chậm.
+Điện tích của một mạch RLC nối tiếp bắt đầu với $q_0$ và không có dòng điện, theo $\omega_0t$. Tắt dần yếu, $\gamma = 0{,}1\,\omega_0$ (đường màu): nó dao động với biên độ giảm dần. Tắt dần tới hạn, $\gamma = \omega_0$ (nét liền): trở về nhanh nhất mà không vượt quá. Tắt dần mạnh, $\gamma = 3\,\omega_0$ (nét đứt): trở về chậm.
 :::
 
 ::: figure fig:lac-roots {fig=e1-11-roots width=0.8}
@@ -103,11 +103,11 @@ Hai giá trị của $s$ trong @eq:lac-rlc-roots trên mặt phẳng phức, the
 
 ## Hệ số phẩm chất
 
-Một mạch cộng hưởng tốt dao động nhiều lần trước khi dao động tắt hẳn. Một con số đo điều này. [Hệ số phẩm chất]{.idx key="hệ số phẩm chất!của mạch RLC"} của một mạch RLC nối tiếp là
+Một mạch cộng hưởng tốt dao động nhiều lần trước khi dao động tắt hẳn, như một quả chuông tốt ngân rất lâu. Ta đo điều này bằng một con số. [Hệ số phẩm chất]{.idx key="hệ số phẩm chất!của mạch RLC"} của một mạch RLC nối tiếp là
 $$ Q = \frac{\omega_0}{2\gamma} = \frac{\omega_0L}{R} . $$ {#eq:lac-q}
-Nó là một số thuần tuý. @sec:dmp-energy-q định nghĩa hệ số phẩm chất của mọi vật dao động tắt dần bằng @eq:dmp-q. Ở đó $\gamma$ là tốc độ giảm của năng lượng, gấp đôi $\gamma$ của mạch điện, nên hai dạng này trùng nhau.
+Nó là một số thuần túy. @sec:dmp-energy-q định nghĩa hệ số phẩm chất của mọi vật dao động tắt dần bằng @eq:dmp-q. Ở đó $\gamma$ là tốc độ giảm của năng lượng, gấp đôi $\gamma$ của mạch điện, nên hai dạng này trùng nhau.
 
-Khi tắt dần yếu, $Q \gg 1$, năng lượng tỉ lệ với bình phương biên độ, nên nó giảm theo $e^{-2\gamma t}$. Trong một chu kì $2\pi/\omega_0$, nó mất một phần $2\gamma\times2\pi/\omega_0 = 2\pi/Q$. Vậy $Q$ bằng $2\pi$ nhân với tỉ số giữa năng lượng tích trữ và năng lượng mất đi trong một chu kì, đúng dạng @eq:dmp-q-energy áp dụng cho mọi vật dao động tắt dần yếu. Biên độ giảm đi $e$ lần trong thời gian $1/\gamma$, tức là $Q/\pi$ chu kì. Một mạch có $Q = 100$ dao động khoảng 30 chu kì, và một mạch có $Q = 0{,}5$ là tắt dần tới hạn. @sec:lac-ac cho thấy cùng hệ số $Q$ đó quyết định một mạch được kích thích chọn một tần số sắc nét đến mức nào.
+Khi tắt dần yếu, $Q \gg 1$, năng lượng tỉ lệ với bình phương biên độ, nên nó giảm theo $e^{-2\gamma t}$. Trong một chu kì $2\pi/\omega_0$, nó mất một phần $2\gamma\times2\pi/\omega_0 = 2\pi/Q$. Vậy $Q$ bằng $2\pi$ nhân với tỉ số giữa năng lượng tích trữ và năng lượng mất đi trong một chu kì, đúng dạng @eq:dmp-q-energy áp dụng cho mọi vật dao động tắt dần yếu. Biên độ giảm đi $e$ lần trong thời gian $1/\gamma$, tức là $Q/\pi$ chu kì. Một mạch có $Q = 100$ dao động khoảng 30 chu kì, và một mạch có $Q = 0{,}5$ là tắt dần tới hạn. @sec:lac-ac cho thấy cũng hệ số $Q$ đó quyết định một mạch được kích thích chọn lọc tần số tốt đến mức nào.
 
 ::: example ex:lac-ringing (Một mạch dao động)
 Một cuộn dây $L = \qty{10}{mH}$ có điện trở $R = \qty{2.0}{\Omega}$ được nối với một tụ điện đã tích điện $C = \qty{1.0}{\mu F}$. Tìm tần số, hệ số tắt dần, hệ số phẩm chất, và điện trở làm cho mạch tắt dần tới hạn.

@@ -2,7 +2,7 @@
 title: The induced electric field
 ---
 
-In @sec:far-motional the wire moved, and the magnetic force $q\mathbf{v}\times\mathbf{B}$ on its charges was the emf. But in Faraday's ring the coil B is at rest, and so are the charges in its wire, before the current starts. The magnetic force on a charge at rest is zero. Yet a current starts in coil B when the field through it changes. Some force pushes charges that are at rest, and the only force that acts on a charge at rest, apart from gravity, is an electric force. So a changing magnetic field must make an electric field.
+In @sec:far-motional the wire moved, and the magnetic force $q\mathbf{v}\times\mathbf{B}$ on its charges made the emf. But in Faraday's ring the coil B is at rest, and so are the charges in its wire, before the current starts. The magnetic force on a charge at rest is zero. Yet a current starts in coil B when the field through it changes. Some force pushes charges that are at rest, and the only force that acts on a charge at rest, apart from gravity, is an electric force. So a changing magnetic field must make an electric field.
 
 ## The law for the field
 
@@ -16,7 +16,7 @@ The direction round $C$ and the normal $\hat{\mathbf{n}}$ of $S$ go together by 
 
 The electric field of @eq:far-integral is the **induced electric field**. The path $C$ does not have to be a wire. It can be any closed curve, in a metal, in glass or in empty space. The field is there whether or not a wire is there to carry a current. A wire only shows it: its free charges move under the field, and a meter in the wire measures the current. This was Maxwell's view of Faraday's law, and it is one of the four equations of the field of Chapter 12.
 
-Compare @eq:far-integral with @eq:pot-loop of Chapter 4. For the field of charges at rest the work round every closed path is zero, and the field is [conservative]{.idx key="conservative field"}. For the induced field the work round a path that encloses a changing flux is not zero. A charge that goes once round such a path gains energy, and a charge that goes round again gains it again. So the induced field is not conservative, and it has no potential: the voltage between two points depends on the path between them. Chapter 4 saw this coming: a field whose lines close on themselves.
+Compare @eq:far-integral with @eq:pot-loop of Chapter 4. For the field of charges at rest the work round every closed path is zero, and the field is [conservative]{.idx key="conservative field"}. For the induced field the work round a path that encloses a changing flux is not zero. A charge that goes once round such a path gains energy, and a charge that goes round again gains it again. So the induced field is not conservative, and it has no potential: the voltage between two points depends on the path between them. This is the field that Chapter 4 left for later, one whose lines close on themselves.
 
 @fig:far-curl-e shows the two kinds side by side. Both kinds push on a charge with the force $q\mathbf{E}$, and a charge cannot tell them apart at one point. The difference is in the pattern. The total electric field is the sum of the two. In a wire with a current, both are often present: the induced field drives the current, and charges on the surface of the wire make a conservative field that guides the current along the wire.
 
@@ -51,7 +51,7 @@ The two agree at the winding. By Lenz's law, the field points round the axis in 
 Lean checks the two results for a solenoid of radius $R$ and a circle of radius $r > 0$. It takes the flux through the disc as $\pi r^2B$ for $r \le R$ and $\pi R^2B$ for $r \ge R$. When $B$ has a derivative, Lean shows that the flux has the derivative $\pi r^2\,\mathrm{d}B/\mathrm{d}t$ inside and $\pi R^2\,\mathrm{d}B/\mathrm{d}t$ outside. With $E \cdot 2\pi r$ equal to this rate, it shows @eq:far-e-inside for $r \le R$ and @eq:far-e-outside for $r \ge R$, and that $E$ is a continuous function of $r$, so the two agree at the winding. The left side of @eq:far-integral and the direction of $\mathbf{E}$ are assumptions in Lean.
 :::
 
-Inside, the field grows in proportion to the distance from the axis, as the speed of a point on a turning wheel does. Outside, it falls as $1/r$. Note the outside: there is no magnetic field there, but there is an electric field. A ring of wire round a solenoid, outside it, gets the emf $\pi R^2\,\mathrm{d}B/\mathrm{d}t$ whatever its size, although the field $\mathbf{B}$ is zero all along the wire. What the law needs is the flux through the ring, not the field at the wire.
+Inside, the field grows in proportion to the distance from the axis, as the speed of a point on a turning wheel does. Outside, it falls as $1/r$. Note the outside: there is no magnetic field there, but there is an electric field. A ring of wire round a solenoid, outside it, gets the emf $\pi R^2\,\mathrm{d}B/\mathrm{d}t$ whatever its size, although the field $\mathbf{B}$ is zero all along the wire. What counts in the law is the flux through the ring, not the field at the wire.
 
 ::: example ex:far-solenoid (The induced field of a solenoid)
 <!-- phb:allow U003 R is the radius of the solenoid here, not a resistance -->

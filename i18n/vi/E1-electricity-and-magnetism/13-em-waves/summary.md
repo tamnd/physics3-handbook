@@ -6,10 +6,10 @@ translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-- Trong không gian trống, định luật Faraday và định luật Ampère-Maxwell gắn hai trường với nhau: một $\mathbf{B}$ thay đổi tạo ra $\mathbf{E}$, và một $\mathbf{E}$ thay đổi tạo ra $\mathbf{B}$. Một mặt đầu sóng có các trường đều chỉ thỏa mãn cả hai định luật nếu nó chuyển động, với tốc độ $1/\sqrt{\mu_0\varepsilon_0}$, và $E = vB$.
+- Trong chân không, định luật Faraday và định luật Ampère-Maxwell gắn hai trường với nhau: một $\mathbf{B}$ thay đổi tạo ra $\mathbf{E}$, và một $\mathbf{E}$ thay đổi tạo ra $\mathbf{B}$. Một mặt đầu sóng có các trường đều chỉ thỏa mãn cả hai định luật nếu nó chuyển động, với tốc độ $1/\sqrt{\mu_0\varepsilon_0}$, và $E = vB$.
 - Với các trường $E_x(z, t)$ và $B_y(z, t)$, hai phương trình rôta cho phương trình sóng $\partial^2E_x/\partial z^2 = \mu_0\varepsilon_0\,\partial^2E_x/\partial t^2$, và phương trình giống hệt cho $B_y$. Trong ba chiều, rôta của một rôta và $\nabla\cdot\mathbf{E} = 0$ cho $\nabla^2\mathbf{E} = \mu_0\varepsilon_0\,\partial^2\mathbf{E}/\partial t^2$.
 - Mọi khuôn mẫu $f(z - ct)$ đều là nghiệm của phương trình sóng và chuyển động theo $+z$ với tốc độ $c$ mà không đổi hình dạng; $g(z + ct)$ chuyển động theo $-z$. Với một sóng truyền theo $+z$, $B_y = E_x/c$; với một sóng truyền theo $-z$, $B_y = -E_x/c$.
-- Tốc độ $c = 1/\sqrt{\mu_0\varepsilon_0} = \const[4]{c}$ đến từ hai hằng số đo được bằng điện tích và dòng điện, và nó là tốc độ ánh sáng. Ánh sáng là một sóng điện từ.
+- Tốc độ $c = 1/\sqrt{\mu_0\varepsilon_0} = \const[4]{c}$ được tính từ hai hằng số đo bằng điện tích và dòng điện, và nó là tốc độ ánh sáng. Ánh sáng là một sóng điện từ.
 - Máy tính có thể cho hai phương trình rôta tiến từng bước theo thời gian trên một lưới (phương pháp của Yee). Trong một vật liệu có $4\varepsilon_0$ thay cho $\varepsilon_0$, sóng chuyển động với tốc độ $c/2$.
 - Một sóng sin $E_0\cos(kz - \omega t)$ có số sóng $k = 2\pi/\lambda$, tần số góc $\omega = 2\pi f$, và $\omega = ck$, nên $c = f\lambda$.
 - Trong một sóng phẳng $\mathbf{E}_0\cos(\mathbf{k}\cdot\mathbf{r} - \omega t)$, các phương trình Maxwell đòi hỏi $\mathbf{k}\cdot\mathbf{E}_0 = 0$ và $\mathbf{B}_0 = \hat{\mathbf{k}}\times\mathbf{E}_0/c$. $\mathbf{E}$, $\mathbf{B}$ và $\hat{\mathbf{k}}$ vuông góc với nhau từng đôi một, $\mathbf{E}\times\mathbf{B}$ hướng theo $\hat{\mathbf{k}}$, $E = cB$, và hai trường cùng pha.
@@ -22,7 +22,7 @@ reviewed_by: ""
 - Khi chiếu vuông góc, một sóng ép với áp suất $p_\mathrm{rad} = I/c$ lên một bề mặt đen và $2I/c$ lên một gương. Ánh nắng ở Trái Đất cho \qty{4.5e-6}{Pa} lên một bề mặt đen. Một cánh buồm Mặt Trời tăng tốc mà không cần nhiên liệu, và ánh nắng thổi các hạt nhỏ của một sao chổi thành đuôi bụi cong của nó.
 - Với một hạt đen bán kính $s$ và khối lượng riêng $\rho$, tỉ số giữa lực đẩy của ánh nắng và lực hút của Mặt Trời là $\beta = 3L_\odot/(16\pi GM_\odot c\rho s)$, như nhau ở mọi khoảng cách. Với $\rho = \qty{1000}{kg/m^3}$, $\beta = (\qty{0.57}{\mu m})/s$.
 - Sóng vô tuyến, vi sóng, hồng ngoại, ánh sáng nhìn thấy (\qty{400}{nm} đến \qty{700}{nm}), tử ngoại, tia X và tia gamma là cùng một loại sóng, trải hơn mười tám bậc của mười về bước sóng.
-- Các điện tích có gia tốc phát ra sóng. Ở xa một ăng ten ngắn, $E$ đi theo $\sin\theta/r$ và cường độ đi theo $\sin^2\theta/r^2$: không có sóng nào đi ra dọc theo thanh, và $\mathbf{E}$ nằm trong mặt phẳng chứa thanh. Một ăng ten nửa sóng dài nửa bước sóng.
+- Các điện tích có gia tốc phát ra sóng. Ở xa một ăng ten ngắn, $E$ tỉ lệ với $\sin\theta/r$ và cường độ tỉ lệ với $\sin^2\theta/r^2$: không có sóng nào đi ra dọc theo thanh, và $\mathbf{E}$ nằm trong mặt phẳng chứa thanh. Một ăng ten nửa sóng dài nửa bước sóng.
 - Không khí cho qua ánh sáng nhìn thấy và sóng vô tuyến từ khoảng \qty{1}{cm} đến \qty{20}{m}. Nó hấp thụ tia gamma, tia X, tử ngoại và phần lớn hồng ngoại.
 - Trong một lò vi sóng, sóng dừng có các điểm nóng cách nhau nửa bước sóng, nên khoảng cách $d$ giữa chúng và tần số $f$ cho $c = 2df$.
 

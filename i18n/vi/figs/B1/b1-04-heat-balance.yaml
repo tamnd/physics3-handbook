@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-04-heat-balance.py in Vietnamese.
+'$\text{(c) 37 °C, dry}$': '$\text{(c) 37 °C, khô}$'
+'$\text{(d) 37 °C, humid}$': '$\text{(d) 37 °C, ẩm}$'
+'$P_\mathrm{conv}$': '$P_\mathrm{conv}$'
+'$P_\mathrm{rad}$': '$P_\mathrm{rad}$'
+'$P_\mathrm{evap}$': '$P_\mathrm{evap}$'
+'$P_\mathrm{store}$': '$P_\mathrm{store}$'
+? 'A bar chart of heat flows in watts, from minus 150 to 150, for four kinds of weather, with four bars each: convection, radiation, evaporation and storage. (a) Air at 20 °C: 81.8, 108.2, 19.5 and minus 128.2 watts. (b) Air at 29 °C: 25.2, 33.3, 19.5 and 3.3 watts. (c) Dry air at 37 °C: minus 25.2, minus 33.3, 139.8 and 0 watts. (d) Humid air at 37 °C: minus 25.2, minus 33.3, 0 and 139.8 watts. A legend names the four colours.'
+: 'Một biểu đồ cột của các dòng nhiệt tính bằng oát, từ âm 150 tới 150, cho bốn kiểu thời tiết, mỗi kiểu có bốn cột: đối lưu, bức xạ, bay hơi và tích trữ. (a) Không khí ở 20 °C: 81,8, 108,2, 19,5 và âm 128,2 oát. (b) Không khí ở 29 °C: 25,2, 33,3, 19,5 và 3,3 oát. (c) Không khí khô ở 37 °C: âm 25,2, âm 33,3, 139,8 và 0 oát. (d) Không khí ẩm ở 37 °C: âm 25,2, âm 33,3, 0 và 139,8 oát. Một chú giải ghi tên bốn màu.'

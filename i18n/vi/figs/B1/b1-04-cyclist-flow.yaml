@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-04-cyclist-flow.py in Vietnamese.
+'$\text{food}\ 833\ \mathrm{W}$': '$\text{thức ăn}\ 833\ \mathrm{W}$'
+'$\text{work on the pedals}\ 200\ \mathrm{W}$': '$\text{công lên bàn đạp}\ 200\ \mathrm{W}$'
+'$\text{heat}\ 633\ \mathrm{W}$': '$\text{nhiệt}\ 633\ \mathrm{W}$'
+? 'A band diagram. A wide band labelled food, 833 W, enters from the left. It splits in two: a narrow dark band of about one quarter of the width goes straight on to the right and is labelled work on the pedals, 200 W; a wide light band of about three quarters of the width bends down and is labelled heat, 633 W.'
+: 'Một biểu đồ dải. Một dải rộng ghi thức ăn, 833 W, đi vào từ bên trái. Nó tách làm hai: một dải hẹp màu đậm rộng khoảng một phần tư đi thẳng sang phải và được ghi công lên bàn đạp, 200 W; một dải rộng màu nhạt rộng khoảng ba phần tư uốn cong xuống dưới và được ghi nhiệt, 633 W.'

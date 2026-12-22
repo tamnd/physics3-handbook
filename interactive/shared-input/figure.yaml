@@ -1,0 +1,97 @@
+# F2, chapter 7, fig:cov-shared-input. Two lengths read with one tape (sec:cov-shared-error, eq:cov-tape-errors),
+# computed from a formula, not simulated. L_1 = 1.200 m and L_2 = 0.800 m share the scale factor k of the tape, which is
+# within +-a of true, so u(k) = a/sqrt(3); each length also has an independent reading error u_read. The shared parts
+# are L_1 u(k) and L_2 u(k), u(L_i) = sqrt((L_i u(k))^2 + u_read^2), u(L_1, L_2) = L_1 L_2 u^2(k) (eq:cov-shared) and
+# r = u(L_1, L_2)/[u(L_1) u(L_2)] (eq:cov-r). The start, a = 0.2 percent and u_read = 0.3 mm, is panel (a) of the still
+# picture figs/F2/f2-07-shared-input.py: 1.3856 and 0.9238 mm, u = 1.4177 and 0.9713 mm, 1.280 mm^2 and r = 0.930.
+# Panel (b) is fixed, with no slider: the coin of ex:cov-caliper on one caliper, D = 21.21 mm and H = 1.95 mm, each with
+# the shared part 0.0115 mm and the reading part 0.0029 mm (0.054 percent of D and 0.59 percent of H).
+inputs:
+  - key: a
+    label:
+      en: "Tolerance of the tape, ±<var>a</var> in percent"
+      vi: "Dung sai của thước dây, ±<var>a</var> theo phần trăm"
+    min: 0
+    max: 0.5
+    step: 0.01
+    start: 0.2
+  - key: ur
+    label:
+      en: "Reading error of each length, <var>u</var> in mm"
+      vi: "Sai số đọc của mỗi chiều dài, <var>u</var> theo mm"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0.3
+readout:
+  - key: s1
+    label:
+      en: "shared part of <var>L</var><sub>1</sub>"
+      vi: "phần chung của <var>L</var><sub>1</sub>"
+    unit: "mm"
+    digits: 4
+  - key: s2
+    label:
+      en: "shared part of <var>L</var><sub>2</sub>"
+      vi: "phần chung của <var>L</var><sub>2</sub>"
+    unit: "mm"
+    digits: 4
+  - key: u1
+    label: "<var>u</var>(<var>L</var><sub>1</sub>)"
+    unit: "mm"
+    digits: 4
+  - key: u2
+    label: "<var>u</var>(<var>L</var><sub>2</sub>)"
+    unit: "mm"
+    digits: 4
+  - key: cov
+    label: "<var>u</var>(<var>L</var><sub>1</sub>, <var>L</var><sub>2</sub>)"
+    unit: "mm²"
+    digits: 3
+  - key: r
+    label: "<var>r</var>(<var>L</var><sub>1</sub>, <var>L</var><sub>2</sub>)"
+    digits: 3
+  - key: share1
+    label:
+      en: "shared part of <var>u</var>(<var>L</var><sub>1</sub>)<sup>2</sup>"
+      vi: "phần chung trong <var>u</var>(<var>L</var><sub>1</sub>)<sup>2</sup>"
+    unit: "%"
+    digits: 1
+  - key: share2
+    label:
+      en: "shared part of <var>u</var>(<var>L</var><sub>2</sub>)<sup>2</sup>"
+      vi: "phần chung trong <var>u</var>(<var>L</var><sub>2</sub>)<sup>2</sup>"
+    unit: "%"
+    digits: 1
+say:
+  shared:
+    en: "Computed from a formula. The scale factor gives most of each uncertainty, and the same error enters both lengths: the covariance is {cov} mm² and r = {r}. The two lengths move together."
+    vi: "Tính từ công thức. Hệ số thang đo đóng góp phần lớn mỗi độ bất định, và cùng một sai số đi vào cả hai chiều dài: hiệp phương sai là {cov} mm² và r = {r}. Hai chiều dài thay đổi cùng nhau."
+  apart:
+    en: "Computed from a formula. The reading errors, one for each length, give most of each uncertainty, so the lengths move mostly apart: the covariance is {cov} mm² and r = {r}."
+    vi: "Tính từ công thức. Các sai số đọc, mỗi chiều dài một sai số, đóng góp phần lớn mỗi độ bất định, nên hai chiều dài phần lớn thay đổi riêng rẽ: hiệp phương sai là {cov} mm² và r = {r}."
+  independent:
+    en: "With a = 0 the tape is exact, nothing is shared, and the two lengths are independent: r = 0."
+    vi: "Với a = 0 thước dây là chính xác, không có gì chung, và hai chiều dài độc lập: r = 0."
+  one:
+    en: "With no reading error, the whole of each uncertainty is the shared scale factor: the error of L₂ is 2/3 of that of L₁, and r = 1."
+    vi: "Khi không có sai số đọc, toàn bộ mỗi độ bất định là hệ số thang đo chung: sai số của L₂ bằng 2/3 sai số của L₁, và r = 1."
+  zero:
+    en: "Both uncertainties are zero: an exact tape read without error."
+    vi: "Cả hai độ bất định bằng không: một thước dây chính xác được đọc không có sai số."
+checks:
+  # the start, sec:cov-shared-error: a = 0.2 percent, u = 0.3 mm
+  - in: {}
+    out: {s1: 1.3856406460551018, s2: 0.9237604307034013, u1: 1.4177446878757824, u2: 0.9712534856222311, cov: 1.28, r: 0.9295641165401864, share1: 95.52238805970151, share2: 90.45936395759716, say: shared}
+  # a poor reading and a good tape: the lengths move mostly apart
+  - in: {a: 0.05, ur: 1}
+    out: {s1: 0.34641016151377546, s2: 0.23094010767585033, cov: 0.08, say: apart}
+  # an exact tape
+  - in: {a: 0}
+    out: {s1: 0, s2: 0, u1: 0.3, u2: 0.3, cov: 0, r: 0, say: independent}
+  # no reading error: r = 1
+  - in: {ur: 0}
+    out: {u1: 1.3856406460551018, u2: 0.9237604307034013, cov: 1.28, r: 1, say: one}
+  # nothing at all
+  - in: {a: 0, ur: 0}
+    out: {u1: 0, u2: 0, cov: 0, r: 0, say: zero}

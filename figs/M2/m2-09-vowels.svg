@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.52pt" height="145.33pt" viewBox="0 0 377.52 145.33">
 <!-- figure m2-09-vowels from figs/M2/m2-09-vowels.py, function vowels; fig:fou-vowels -->
-<metadata id="m3-figure">{"name": "m2-09-vowels", "source": "figs/M2/m2-09-vowels.py", "function": "vowels", "labels": ["fig:fou-vowels"], "sha256": "0df60fa4439b20efbbc73f96321f21149364fdb53be6fc7ff9265cc1f9e97694", "alt": "(a) Two line spectra from 0 to 4 kilohertz, one for the vowel i and one for the vowel u, at the same pitch. For i the lines are strong near 0.3 kilohertz and again near 2.3 to 3 kilohertz. For u the strong lines are all below 1 kilohertz. (b) Ten dots, one for each vowel, with the second formant across from 0.8 to 2.4 kilohertz and the first formant up from 0.2 to 0.8 kilohertz. Heed sits at the far right and low, who'd at the left and low, and hod near the top."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-vowels", "source": "figs/M2/m2-09-vowels.py", "function": "vowels", "labels": ["fig:fou-vowels"], "sha256": "ad4b64448163f981a81fa5833d75f87951315b44face64179adc0bbd93170e33", "alt": "(a) Two line spectra from 0 to 4 kilohertz, one for the vowel i and one for the vowel u, at the same pitch. For i the lines are strong near 0.3 kilohertz and again near 2.3 to 3 kilohertz. For u the strong lines are all below 1 kilohertz. (b) Ten dots, one for each vowel, with the second formant across from 0.8 to 2.4 kilohertz and the first formant up from 0.2 to 0.8 kilohertz. Heed sits at the far right and low, who'd at the left and low, and hod near the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

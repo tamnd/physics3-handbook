@@ -6,14 +6,14 @@ Go back to the wheel of @fig:predict-wheel. When the hand lets go, the wheel doe
 
 ## The torque turns L
 
-Put the point $O$ where the string holds the axle. The wheel has the mass $M$ and the moment of inertia $I$ about its axle, and it spins with the angular velocity $\omega$. Its centre is at the distance $d$ from $O$ along the axle. Two forces act on the wheel: its weight $Mg$ at the centre and the pull of the string at $O$. The pull of the string acts at $O$, so it gives no torque about $O$. The weight gives a torque of size $Mgd$ about $O$. This torque is horizontal and at right angles to the axle, as @fig:gyroscope-vectors shows.
+Put the point $O$ where the string holds the axle. The wheel has the mass $M$ and the moment of inertia $I$ about its axle, and it spins with the angular velocity $\omega$. Its centre is at the distance $d$ from $O$ along the axle. Two forces act on the wheel: its weight $Mg$ at the centre and the pull of the string at $O$. Because the pull of the string acts at $O$, it gives no torque about $O$. The weight does give one, of size $Mgd$. It is horizontal and at right angles to the axle, as @fig:gyroscope-vectors shows.
 
 The wheel is symmetric about its axle, so by Section 9.2 its spin angular momentum is $\mathbf{L} = I\boldsymbol{\omega}$, along the axle. Section 9.1 showed what a torque at right angles to $\mathbf{L}$ does (@fig:torque-changes-l). It turns $\mathbf{L}$ and does not change its size.
 
 ::: derivation der:precession-rate (The rate of precession)
 Assume that the spin is fast, so that the angular momentum about $O$ is only the spin angular momentum, of size $L = I\omega$. In a short time $\mathrm{d}t$, @eq:torque-angular-momentum-system adds to $\mathbf{L}$ the change
 $$ \mathrm{d}\mathbf{L} = \boldsymbol{\tau}\,\mathrm{d}t . $$
-The torque is horizontal and at right angles to $\mathbf{L}$. So $\mathrm{d}\mathbf{L}$ is at right angles to $\mathbf{L}$, and to first order the size of $\mathbf{L}$ does not change. The tip of $\mathbf{L}$ moves sideways by $|\mathrm{d}\mathbf{L}| = Mgd\,\mathrm{d}t$, and $\mathbf{L}$ turns about the vertical through the angle
+This torque is horizontal and at right angles to $\mathbf{L}$. So $\mathrm{d}\mathbf{L}$ is at right angles to $\mathbf{L}$, and to first order the size of $\mathbf{L}$ does not change. The tip of $\mathbf{L}$ moves sideways by $|\mathrm{d}\mathbf{L}| = Mgd\,\mathrm{d}t$, and $\mathbf{L}$ turns about the vertical through the angle
 $$ \mathrm{d}\phi = \frac{|\mathrm{d}\mathbf{L}|}{L} = \frac{Mgd\,\mathrm{d}t}{I\omega} . $$
 The [rate of precession]{.idx key="precession!rate of"} is $\Omega = \mathrm{d}\phi/\mathrm{d}t$:
 $$ \Omega = \frac{Mgd}{I\omega} . $$ {#eq:precession-rate}
@@ -30,7 +30,7 @@ Why does the axle not fall? The torque has no vertical part, so by @eq:torque-an
 
 ## The condition of fast spin
 
-The derivation took only the spin angular momentum $I\omega$. But the precession is a turn too. The wheel also turns about the vertical at the rate $\Omega$, and this turn has an angular momentum of its own, about $I'\Omega$. Here $I'$ is the moment of inertia of the wheel about the vertical line through $O$. For a wheel, $I'$ and $I$ are of the same size. So the extra angular momentum is small when $\Omega \ll \omega$. With @eq:precession-rate this condition is
+The derivation took only the spin angular momentum $I\omega$. But the precession is a turn too, and we left it out. The wheel also turns about the vertical at the rate $\Omega$, and this turn has an angular momentum of its own, about $I'\Omega$. Here $I'$ is the moment of inertia of the wheel about the vertical line through $O$. For a wheel, $I'$ and $I$ are of the same size. So the extra angular momentum is small when $\Omega \ll \omega$. With @eq:precession-rate this condition is
 $$ \frac{\Omega}{\omega} = \frac{Mgd}{I\omega^2} \ll 1 . $$
 In words, $I\omega^2$, twice the kinetic energy of the spin, must be much larger than $Mgd$, the work that gravity does if the wheel falls through the distance $d$. @fig:precession-rate-vs-spin shows $\Omega$ against $\omega$ for the wheel of the next example. For a fast spin the curve is a hyperbola. For a slow spin @eq:precession-rate fails: the wheel falls, wobbles and swings on the string.
 
@@ -60,7 +60,7 @@ The path of the free end of the axle for the wheel of @ex:bicycle-wheel-precessi
 
 ## The precession of the Earth's axis
 
-[The Earth is a gyroscope too]{.idx key="precession!of the Earth's axis"}. Its axis is tilted by $\qty{23.4}{°}$ from the line at right angles to the plane of its orbit. The spin makes the Earth [bulge at the equator]{.idx key="equatorial bulge"}: its radius there is $\qty{21}{km}$ larger than at the poles. The Sun and the Moon pull harder on the near side of the bulge than on the far side. These pulls give a torque that tries to bring the equator into the plane of the orbit. The torque is at right angles to $\mathbf{L}$, so the axis does not stand up. It precesses on a cone of half angle $\qty{23.4}{°}$, the opposite way to the spin, as @fig:earth-precession shows. The Moon gives about two thirds of the torque, because it is much closer.
+[The Earth is a gyroscope too]{.idx key="precession!of the Earth's axis"}. Its axis is tilted by $\qty{23.4}{°}$ from the line at right angles to the plane of its orbit. The spin makes the Earth [bulge at the equator]{.idx key="equatorial bulge"}: its radius there is $\qty{21}{km}$ larger than at the poles. The Sun and the Moon pull harder on the near side of the bulge than on the far side. These pulls give a torque that tries to bring the equator into the plane of the orbit. But this torque is at right angles to $\mathbf{L}$, so the axis does not stand up. It precesses on a cone of half angle $\qty{23.4}{°}$, the opposite way to the spin, as @fig:earth-precession shows. The Moon gives about two thirds of the torque, because it is much closer.
 
 The [general precession]{.idx} is $\qty{5028.796}{″}$ in a Julian century of $\qty{36525}{d}$ [@capitaine2003]. This is $\qty{50.288}{″}$ in a year, so a full turn of $\qty{1296000}{″}$ takes about $\qty{25800}{yr}$. The precession rate is $\Omega = \qty{7.73e-12}{rad/s}$. With $L = \qty{5.86e33}{kg m^2/s}$ from @ex:earth-spin-l, the mean torque is $\Omega L\sin\qty{23.4}{°} = \qty{1.8e22}{N m}$. This torque is large, but the angular momentum of the Earth is larger still, so the turn is slow.
 

@@ -18,7 +18,7 @@ reviewed_by: ""
 
 ::: answer chk:sho-restoring-force
 1. Theo @eq:sho-sag, $T = 2\pi\sqrt{(\qty{0.040}{m})/\const{g}} = \qty{0.401}{s}$.
-2. $-5x$ quanh $x = 0$, và $-5x + 2$ quanh $x = \qty{0.4}{m}$, nơi lực bằng không. Lực $-5x^3$ kéo vật về, nhưng nó không tuyến tính, nên chuyển động tuần hoàn nhưng không điều hoà. Lực $5x$ đẩy vật ra xa, và không có dao động.
+2. $-5x$ quanh $x = 0$, và $-5x + 2$ quanh $x = \qty{0.4}{m}$, nơi lực bằng không. Lực $-5x^3$ kéo vật về, nhưng nó không tuyến tính, nên chuyển động tuần hoàn nhưng không điều hòa. Lực $5x$ đẩy vật ra xa, và không có dao động.
 3. Mỗi nửa giãn ra một nửa dưới cùng một lực, nên độ cứng của nó là $2k$. Chu kì giảm đi $\sqrt{2}$ lần.
 :::
 
@@ -115,7 +115,7 @@ Các biên độ phức là $2$ và $3e^{-i\pi/3} = 1{,}5 - 2{,}598i$. Tổng c�
 :::
 
 ::: solution exr:sho-u-tube
-(a) Gọi khối lượng của cả cột chất lỏng là $m$. Mọi phần của cột dịch chuyển một đoạn $x$ dọc theo ống, nên toàn bộ khối lượng chuyển động với tốc độ $\dot{x}$. Hai mặt chất lỏng chênh nhau một độ cao $2x$. Phần chất lỏng dư ở bên cao là một cột dài $2x$, có trọng lượng $(2x/\ell)mg$. Không có gì ở bên kia cân bằng nó, và nó đẩy cả cột trở lại. Vậy $m\ddot{x} = -(2mg/\ell)x$, và $\omega_0^2 = 2g/\ell$. (b) $T = 2\pi\sqrt{(\qty{0.40}{m})/(2\,\const{g})} = \qty{0.897}{s}$. (c) Khối lượng riêng và tiết diện chỉ làm thay đổi khối lượng $m$, đại lượng này có mặt trong độ cứng và trong quán tính, và bị triệt tiêu. Chuyển động giống một con lắc có chiều dài $\ell/2$.
+(a) Gọi khối lượng của cả cột chất lỏng là $m$. Mọi phần của cột dịch chuyển một đoạn $x$ dọc theo ống, nên toàn bộ khối lượng chuyển động với tốc độ $\dot{x}$. Hai mặt chất lỏng chênh nhau một độ cao $2x$. Phần chất lỏng dư ở bên cao là một cột dài $2x$, có trọng lượng $(2x/\ell)mg$. Không có gì ở bên kia cân bằng nó, và nó đẩy cả cột trở lại. Vậy $m\ddot{x} = -(2mg/\ell)x$, và $\omega_0^2 = 2g/\ell$. (b) $T = 2\pi\sqrt{(\qty{0.40}{m})/(2\,\const{g})} = \qty{0.897}{s}$. (c) Khối lượng riêng và diện tích mặt cắt chỉ làm thay đổi khối lượng $m$, đại lượng này có mặt trong độ cứng và trong quán tính, và bị triệt tiêu. Chuyển động giống một con lắc có chiều dài $\ell/2$.
 :::
 
 ::: answer exr:sho-tunnel
@@ -171,7 +171,7 @@ Khoảng \qty{15}{s} mỗi ngày. Một con lắc \qty{1}{m} dài quá \qty{0.34
 :::
 
 ::: solution exr:sho-clock
-Theo @eq:sho-pendulum-correction, độ thay đổi tương đối của chu kì là $(\theta_1^2 - \theta_0^2)/16$. Với $\theta_0 = \qty{0.0698}{rad}$ và $\theta_1 = \qty{0.0873}{rad}$, nó bằng $1{,}71 \times 10^{-4}$. Đồng hồ đếm số dao động, nên nó chạy chậm đúng phần này của mỗi ngày: $1{,}71 \times 10^{-4} \times \qty{86400}{s} = \qty{14.8}{s}$. Vì $T \propto \sqrt{L}$, cùng sai số đó đến từ độ thay đổi tương đối của chiều dài $2 \times 1{,}71 \times 10^{-4}$, tức \qty{0.34}{mm} với một con lắc \qty{0.994}{m}.
+Theo @eq:sho-pendulum-correction, độ thay đổi tương đối của chu kì là $(\theta_1^2 - \theta_0^2)/16$. Với $\theta_0 = \qty{0.0698}{rad}$ và $\theta_1 = \qty{0.0873}{rad}$, nó bằng $1{,}71 \times 10^{-4}$. Đồng hồ đếm số dao động, nên nó chạy chậm đúng phần này của mỗi ngày: $1{,}71 \times 10^{-4} \times \qty{86400}{s} = \qty{14.8}{s}$. Vì $T \propto \sqrt{L}$, cùng sai số đó xuất hiện khi chiều dài thay đổi tương đối $2 \times 1{,}71 \times 10^{-4}$, tức \qty{0.34}{mm} với một con lắc \qty{0.994}{m}.
 :::
 
 ::: answer exr:sho-bottle-note
@@ -219,5 +219,5 @@ Viết phương trình cho hiệu của hai nghiệm, rồi lấy đạo hàm n�
 :::
 
 ::: solution exr:sho-damped-unique
-Phương trình vẫn tuyến tính, nên hiệu $d = x_1 - x_2$ của hai nghiệm có cùng trạng thái đầu thoả mãn $m\ddot{d} = -kd - b\dot{d}$, với $d = \dot{d} = 0$ tại $t = 0$. Với $E_d = \tfrac12 m\dot{d}^2 + \tfrac12 kd^2$ như trước, $\dot{E}_d = \dot{d}(m\ddot{d} + kd) = -b\dot{d}^2 \le 0$. Bước này thay đổi: đạo hàm không bằng không, nhưng nó không bao giờ dương. Vậy $E_d$ không bao giờ tăng, theo định lí giá trị trung bình. Nó bắt đầu từ không và không bao giờ âm, nên nó luôn bằng không, và $d = 0$ với mọi $t \ge 0$. Chứng minh chỉ cần lực thêm vào lấy năng lượng đi, không bao giờ cung cấp năng lượng.
+Phương trình vẫn tuyến tính, nên hiệu $d = x_1 - x_2$ của hai nghiệm có cùng trạng thái đầu thỏa mãn $m\ddot{d} = -kd - b\dot{d}$, với $d = \dot{d} = 0$ tại $t = 0$. Với $E_d = \tfrac12 m\dot{d}^2 + \tfrac12 kd^2$ như trước, $\dot{E}_d = \dot{d}(m\ddot{d} + kd) = -b\dot{d}^2 \le 0$. Bước này thay đổi: đạo hàm không bằng không, nhưng nó không bao giờ dương. Vậy $E_d$ không bao giờ tăng, theo định lí giá trị trung bình. Nó bắt đầu từ không và không bao giờ âm, nên nó luôn bằng không, và $d = 0$ với mọi $t \ge 0$. Chứng minh chỉ cần lực thêm vào lấy năng lượng đi, không bao giờ cung cấp năng lượng.
 :::

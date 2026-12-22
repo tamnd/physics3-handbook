@@ -2,7 +2,7 @@
 title: Normal modes
 ---
 
-The system of @mod:cpl-two-masses is symmetric. Exchange the two blocks, and reflect the picture in the vertical line through its centre, and you get the same system. So we look for motions that keep this symmetry, or that change only their sign under it. There are two such motions, and every other motion of the system is built from them.
+Hold a drawing of the two blocks and their three springs in front of a mirror. The blocks change places, and you see the same system again. A system with such a symmetry, like @mod:cpl-two-masses, lets us guess its simplest motions. We look for motions that stay the same in the mirror, or that change only their sign. There are two of them, and every other motion of the system is built from these two.
 
 ## Two motions with one frequency
 
@@ -22,7 +22,7 @@ A **normal mode** of a system of coupled oscillators is a motion in which every 
 The two normal modes of two blocks and three springs. In mode 1 (top), the blocks move together, and the coupling spring keeps its length. In mode 2 (bottom), they move in opposite directions, and the centre of the coupling spring, marked by a dot, stays at rest. The arrows show the displacements at one instant; half a period later they point the other way.
 :::
 
-In a normal mode the system acts as one oscillator. Each block goes through equilibrium at the same instants as the other block, and reaches its largest displacement at the same instants. Nothing changes from one swing to the next. In mode 1 the ratio $x_2/x_1$ is $+1$, and in mode 2 it is $-1$.
+In a normal mode the system acts as one oscillator. Each block goes through equilibrium at the same instants as the other block, and reaches its largest displacement at the same instants. So nothing changes from one swing to the next. In mode 1 the ratio $x_2/x_1$ is $+1$, and in mode 2 it is $-1$.
 
 ::: example ex:cpl-modes (Two blocks of 0.5 kg)
 Two blocks of $m = \qty{0.50}{kg}$ are joined by outer springs of $k = \qty{50}{N/m}$ and a coupling spring of $k_\mathrm{c} = \qty{10}{N/m}$. Find the normal frequencies and the periods of the two modes.
@@ -65,7 +65,7 @@ Solve @eq:cpl-normal-coordinates for the displacements, and you get the general 
 $$ x_1 = \tfrac12(q_1 + q_2), \qquad x_2 = \tfrac12(q_1 - q_2). $$ {#eq:cpl-general}
 The four constants $C_1$, $C_2$, $\varphi_1$ and $\varphi_2$ come from the four values $x_1(0)$, $x_2(0)$, $\dot x_1(0)$ and $\dot x_2(0)$. Each motion of the system is a sum of the two normal modes. A pure mode 1 has $C_2 = 0$, and a pure mode 2 has $C_1 = 0$.
 
-For example, let block 1 start at \qty{2}{cm} and block 2 at zero, both at rest. Then $q_1(0) = q_2(0) = \qty{2}{cm}$, both velocities are zero, and so $\varphi_1 = \varphi_2 = 0$. @eq:cpl-general gives
+For example, let block 1 start at \qty{2}{cm} and block 2 at zero, both at rest. Then $q_1(0) = q_2(0) = \qty{2}{cm}$, and both velocities are zero, so $\varphi_1 = \varphi_2 = 0$. @eq:cpl-general gives
 $$ x_1 = (\qty{1}{cm})(\cos\omega_1 t + \cos\omega_2 t), \qquad x_2 = (\qty{1}{cm})(\cos\omega_1 t - \cos\omega_2 t). $$
 This start excites both modes with the same amplitude. @sec:cpl-beats follows the motion that this sum gives.
 

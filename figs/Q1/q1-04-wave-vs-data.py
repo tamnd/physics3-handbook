@@ -18,7 +18,7 @@ def wave_vs_data(a, b):
     g = ph.Frame(a, (0, 1), (0, 1), box=(0, 0, 3.4, 2.4))
     g.axes("I", r"K_\mathrm{max}", xticks=[], yticks=[], grid=False)
     g.curve(lambda x: 0.9 * x, 0, 1, color="series2", width=style.VECTOR, dash="dashed")
-    a.text(g(0.95, 0.86), "wave", pos="left", color="series2")
+    a.text(g(0.62, 0.72), "wave", pos="left", color="series2")
     g.curve(lambda x: 0.45, 0, 1, color="series1")
     a.text(g(1.0, 0.45), "measured", pos="below left", color="series1")
     a.caption = "against the intensity"
@@ -28,5 +28,5 @@ def wave_vs_data(a, b):
     h.curve(lambda x: min(1.0, 0.03 / x ** 2), 0.17, 1, color="series2", width=style.VECTOR, dash="dashed")
     b.text(h(0.3, 0.45), "wave", pos="right", color="series2")
     h.curve(lambda x: max(0.0, 1.3 * (x - 0.35)), 0, 1, color="series1", n=400)
-    b.text(h(0.75, 0.52), "measured", pos="left", color="series1")
+    b.text(h(0.6, 0.28), "measured", pos="below right", color="series1")
     b.caption = "against the frequency"

@@ -1,7 +1,7 @@
 ---
 title: Định luật Faraday
 source: content/E1-electricity-and-magnetism/10-faraday-law/index.md
-source_hash: "b531a6cd"
+source_hash: "3f478cea"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 Một nam châm rơi qua một ống đồng. (a) Ống được cắt ra. Các đường $\mathbf{B}$ của nam châm (tính toán) cắt qua thành ống. Bên dưới nam châm, từ thông qua ống tăng khi nam châm tới gần, và một vòng dòng điện chạy theo một chiều. Bên trên nó, từ thông giảm, và một vòng dòng điện chạy theo chiều kia. Cả hai vòng đều đẩy ngược lại chuyển động của nam châm. (b) Quãng đường rơi theo thời gian của cùng một nam châm trong một ống nhựa và trong một ống đồng, dài \qty{1.0}{m}. Trong ống nhựa nó rơi tự do và mất \qty{0.45}{s}. Trong ống đồng nó sớm đạt tốc độ giới hạn khoảng \qty{0.11}{m/s} và mất \qty{9.2}{s}.
 :::
 
-Hãy giữ một nam châm mạnh phía trên một ống đồng rồi thả ra. Nó không hút vào ống: đồng không có từ tính, và một nam châm tủ lạnh trượt khỏi một cái chảo đồng. Thế nhưng nam châm không rơi qua ống như một hòn đá. Nó chìm xuống chậm chạp, như qua mật ong, và ra khỏi đáy một ống dài \qty{1.0}{m} sau khoảng chín giây. Cùng nam châm đó rơi qua một ống nhựa cùng cỡ trong chưa tới nửa giây. @fig:far-opening cho thấy hai lần rơi. Trong cả hai ống không có gì chạm vào nam châm, và không khí trong hai ống như nhau.
+Hãy giữ một nam châm mạnh phía trên một ống đồng rồi thả ra. Nó không dính vào ống: đồng không có từ tính, và nam châm tủ lạnh đặt lên chảo đồng thì trượt xuống. Thế nhưng nam châm không rơi qua ống như một hòn đá. Nó chìm xuống chậm chạp, như trong mật ong, và ra khỏi đáy một ống dài \qty{1.0}{m} sau khoảng chín giây. Cùng nam châm đó rơi qua một ống nhựa cùng cỡ trong chưa tới nửa giây. @fig:far-opening cho thấy hai lần rơi. Trong cả hai ống không có gì chạm vào nam châm, và không khí trong hai ống như nhau.
 
-Câu hỏi của chương này là: vì sao một nam châm rơi chậm qua một ống đồng mà nó không hút vào?
+Câu hỏi của chương này là: vì sao một nam châm rơi chậm qua một ống đồng, dù nó không dính vào ống?
 
-Câu trả lời là định luật mà Michael Faraday tìm ra năm 1831. Một từ trường biến thiên tạo ra một điện trường, và trong kim loại điện trường đó đẩy một dòng điện chạy. Các dòng điện trong thành ống tự chúng là những nam châm, và chúng đẩy ngược lại nam châm đang rơi. Trong @sec:far-induction, ta theo các thí nghiệm của Faraday và phát biểu định luật của ông. Trong @sec:far-lenz, ta tìm chiều của dòng điện cảm ứng, và cùng với nó là lí do vì sao ống hãm nam châm lại chứ không làm nó nhanh thêm. Trong @sec:far-motional, một thanh trượt trên hai thanh ray, rồi một cuộn dây quay trong từ trường, tạo ra một suất điện động: đó là cách gần như toàn bộ điện năng của chúng ta được tạo ra. Trong @sec:far-induced-field, ta gặp một loại điện trường mới, có các đường sức khép kín, và dùng nó để tăng tốc electron. Các mục sau của chương bàn về các dòng điện trong ống, máy biến áp, và một bài thực hành trong đó bạn đo thời gian rơi của nam châm bằng điện thoại.
+Câu trả lời là định luật mà Michael Faraday tìm ra năm 1831. Một từ trường biến thiên tạo ra một điện trường, và trong kim loại điện trường đó làm dòng điện chạy. Các dòng điện trong thành ống tác dụng như những nam châm, và chúng đẩy ngược lại nam châm đang rơi. Trong @sec:far-induction, ta theo các thí nghiệm của Faraday và phát biểu định luật của ông. Trong @sec:far-lenz, ta tìm chiều của dòng điện cảm ứng, và cùng với nó là lí do vì sao ống hãm nam châm lại chứ không làm nó nhanh thêm. Trong @sec:far-motional, một thanh trượt trên hai thanh ray, rồi một cuộn dây quay trong từ trường, tạo ra một suất điện động: phần lớn điện năng của chúng ta được tạo ra theo cách này. Trong @sec:far-induced-field, ta gặp một loại điện trường mới, có các đường sức khép kín, và dùng nó để tăng tốc electron. @sec:far-eddy trở lại với các dòng điện trong ống và tìm xem nam châm rơi nhanh bao nhiêu. @sec:far-transformer giải thích máy biến áp, và trong @sec:far-pipe-lab bạn đo thời gian rơi của nam châm bằng điện thoại.
 
 ## Mục tiêu
 
@@ -50,5 +50,5 @@ Ba ống cùng cỡ, dựng thẳng đứng: ống nhựa, ống đồng, và �
 :::
 
 1. Trả lời câu hỏi của @fig:far-predict.
-2. Một nam châm mạnh nằm yên bên trong một cuộn dây có hai đầu nối với một đồng hồ đo nhạy. Đồng hồ có chỉ một dòng điện không? Nó có chỉ dòng điện không nếu bạn giữ nam châm đứng yên và thay vào đó di chuyển cuộn dây?
+2. Một nam châm mạnh nằm yên bên trong một cuộn dây có hai đầu nối với một đồng hồ đo nhạy. Đồng hồ có chỉ một dòng điện không? Nếu bạn giữ nam châm đứng yên và di chuyển cuộn dây, đồng hồ có chỉ dòng điện không?
 3. Một vòng đồng và một vòng nhựa cùng cỡ nằm trong cùng một từ trường, và từ trường tăng lên. Trong vòng nào có một điện trường đẩy điện tích chạy quanh vòng?

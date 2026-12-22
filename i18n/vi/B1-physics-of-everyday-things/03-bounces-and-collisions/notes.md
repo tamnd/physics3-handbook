@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/notes.md
-source_hash: "ad5d7baf"
+source_hash: "bd24167f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: note {for=history}
 **Một quả bóng quay trở lại.** Quả bóng siêu nảy (superball) là một quả bóng nhỏ bằng cao su tổng hợp cứng, mất ít năng lượng trong một lần nảy. Năm 1969 Richard Garwin đưa ra mô hình của @sec:bnc-spin-and-angle, trong đó quả bóng không mất năng lượng và chiều trượt của đáy nó đảo ngược ở mỗi lần nảy [@garwin1969]. Mô hình của ông giải thích vì sao một quả bóng siêu nảy ném xuống gầm bàn lại quay về tay người ném.
 
-**Các quả bóng xếp chồng.** Năm 1968 Walter Mellen mô tả các quả bóng siêu nảy thả chồng lên nhau, giữ thẳng hàng, như những "đạn bật ngược" [@mellen1968]. Ba năm sau, William Harter đo độ tăng tốc độ của một vật nhẹ đặt trên một quả bóng siêu nảy với nhiều tỉ số khối lượng, và so sánh nó với một lí thuyết đơn giản và một mô hình đầy đủ hơn [@harter1971]. Món đồ chơi bán với tên "Astro-Blaster" là một chồng bóng kiểu này xâu trên một cây que.
+**Các quả bóng xếp chồng.** Năm 1968 Walter Mellen công bố một ghi chú dài một trang với tiêu đề "Superball rebound projectiles" (Đạn bật ngược bằng bóng siêu nảy) [@mellen1968]. Ba năm sau, William Harter đo độ tăng tốc độ của một vật nhẹ đặt trên một quả bóng siêu nảy với nhiều tỉ số khối lượng, và so sánh nó với một lí thuyết đơn giản và một mô hình đầy đủ hơn [@harter1971]. Món đồ chơi bán với tên "Astro-Blaster" là một chồng bóng kiểu này xâu trên một cây que.
 :::
 
 ## Nguồn và tài liệu đọc thêm

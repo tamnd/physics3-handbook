@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-04-comb.py in Vietnamese.
+'(a)~kicks every $T_\mathrm{s}$': '(a)~cú hích sau mỗi $T_\mathrm{s}$'
+'(b)~their transform': '(b)~biến đổi của chúng'
+'(c)~kicks every $2T_\mathrm{s}$': '(c)~cú hích sau mỗi $2T_\mathrm{s}$'
+'(d)~their transform': '(d)~biến đổi của chúng'
+'$\text{weight}/\omega_\mathrm{s}$': '$\text{trọng số}/\omega_\mathrm{s}$'
+'$\text{weight}$': '$\text{trọng số}$'
+'Four graphs with arrows standing on a horizontal axis. (a) Seven arrows of height 1, one at each whole number from minus 3 to 3 of the time over the spacing. (b) Seven arrows of height 1 at the whole numbers of the frequency over the sampling frequency. (c) Arrows of height 1 at minus 2, 0 and 2. (d) Arrows of height one half at every half from minus 3 to 3.': 'Bốn đồ thị với các mũi tên đứng trên một trục ngang. (a) Bảy mũi tên cao 1, mỗi mũi tên tại một số nguyên từ âm 3 tới 3 của thời gian chia khoảng cách. (b) Bảy mũi tên cao 1 tại các số nguyên của tần số chia tần số lấy mẫu. (c) Các mũi tên cao 1 tại âm 2, 0 và 2. (d) Các mũi tên cao một nửa tại mỗi nửa đơn vị từ âm 3 tới 3.'

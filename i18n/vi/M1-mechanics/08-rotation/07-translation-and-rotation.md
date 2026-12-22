@@ -1,12 +1,12 @@
 ---
 title: Chuyển động tịnh tiến và chuyển động quay cùng lúc
 source: content/M1-mechanics/08-rotation/07-translation-and-rotation.md
-source_hash: "29bd8631"
+source_hash: "7af94b46"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Một chiếc cờ lê bị ném đi lộn vòng trong không khí, và một con [yo-yo]{.idx} quay tít khi rơi theo sợi dây của nó. Không vật nào quay quanh một trục cố định. Tuy vậy, chuyển động của mỗi vật lại đơn giản nếu ta nhìn nó theo đúng cách. Khối tâm chuyển động như một chất điểm, theo Chương 5, và vật quay quanh khối tâm của nó. Mục này cho thấy hai chuyển động tuân theo hai định luật riêng, và động năng tách thành hai phần riêng.
+Ném một chiếc cờ lê, nó lộn vòng trong không khí. Thả một con [yo-yo]{.idx}, nó vừa quay tít vừa tụt xuống theo sợi dây. Không vật nào quay quanh một trục cố định. Tuy vậy, nếu nhìn đúng cách thì chuyển động của mỗi vật lại đơn giản. Khối tâm chuyển động như một chất điểm, theo Chương 5, còn vật quay quanh khối tâm của nó. Mục này cho thấy hai chuyển động ấy tuân theo hai định luật riêng, và động năng tách thành hai phần riêng.
 
 ## Hai chuyển động của một vật rắn
 
@@ -14,7 +14,7 @@ Ta xét một vật rắn chuyển động trong một mặt phẳng: mỗi hạ
 
 **Chuyển động của tâm.** Khối tâm chuyển động như một chất điểm khối lượng $M$ dưới tác dụng của tổng các ngoại lực, @eq:cm-motion:
 $$ M\mathbf{a}_\mathrm{cm} = \mathbf{F}_\text{ext} . $$
-Định luật này không quan tâm các lực đặt ở đâu trên vật. Một lực đặt ở vành và cùng lực đó đặt ở tâm cho khối tâm cùng một gia tốc.
+Trong định luật này, lực đặt ở đâu trên vật cũng không quan trọng. Cùng một lực, dù đặt ở vành hay ở tâm, đều cho khối tâm cùng một gia tốc.
 
 **Động năng.** @eq:k-cm-rel của Chương 6 tách động năng của một hệ bất kì thành hai phần. Đó là năng lượng $\tfrac12Mv_\mathrm{cm}^2$ của chuyển động của khối tâm và năng lượng $K_\text{rel}$ của chuyển động so với khối tâm. Với một vật rắn, chuyển động so với khối tâm là chuyển động quay quanh nó, nên $K_\text{rel} = \sum_i \tfrac12m_i\omega^2r_{\perp i}'^2 = \tfrac12I_\mathrm{cm}\omega^2$. Vậy
 $$ K = \tfrac12Mv_\mathrm{cm}^2 + \tfrac12I_\mathrm{cm}\omega^2 . $$ {#eq:kinetic-energy-split}
@@ -40,9 +40,9 @@ Gia tốc của khối tâm biến mất nhờ một tính chất của khối t
 ## Ba ví dụ
 
 ::: example ex:yo-yo (Con yo-yo)
-Một con yo-yo khối lượng $M = \qty{0.050}{kg}$ gần giống một đĩa đồng chất bán kính $R = \qty{3.0}{cm}$. Dây của nó quấn quanh một trục bán kính $r = \qty{0.50}{cm}$, và đầu trên của dây được giữ yên. Con yo-yo rơi từ trạng thái nghỉ, và dây tháo ra mà không trượt, như trong @fig:yo-yo-fbd. Tìm gia tốc của con yo-yo, lực căng của dây, và tốc độ cùng tốc độ quay sau khi rơi được $\qty{0.80}{m}$.
+Một con yo-yo khối lượng $M = \qty{0.050}{kg}$ gần giống một đĩa đồng chất bán kính $R = \qty{3.0}{cm}$. Dây của nó quấn quanh một trục bán kính $r = \qty{0.50}{cm}$, và đầu trên của dây được giữ yên. Con yo-yo rơi từ trạng thái nghỉ, và dây tháo ra mà không trượt, như trong @fig:yo-yo-fbd. Tìm gia tốc của con yo-yo, lực căng của dây, cùng với tốc độ và tốc độ quay sau khi rơi được $\qty{0.80}{m}$.
 
-*Lời giải.* Có hai lực tác dụng: trọng lực $Mg$ hướng xuống đặt tại tâm, và lực căng $F_T$ hướng lên, ở khoảng cách $r$ đến tâm. Chọn chiều dương hướng xuống. @eq:cm-motion và @eq:tau-cm cho
+*Lời giải.* Có hai lực tác dụng: trọng lượng $Mg$ hướng xuống đặt tại tâm, và lực căng $F_T$ hướng lên, ở khoảng cách $r$ đến tâm. Chọn chiều dương hướng xuống. @eq:cm-motion và @eq:tau-cm cho
 $$ Mg - F_T = Ma , \qquad F_Tr = I_\mathrm{cm}\alpha . $$
 Dây không trượt trên trục, và đầu trên của nó cố định. Vậy con yo-yo lăn xuống theo dây giống như một bánh xe bán kính $r$ lăn trên mặt đất, và $a = \alpha r$. Với $I_\mathrm{cm} = \tfrac12MR^2$, phương trình thứ hai cho $F_T = \tfrac12(R/r)^2Ma$, và phương trình thứ nhất cho
 $$ a = \frac{g}{1 + I_\mathrm{cm}/Mr^2} = \frac{g}{1 + \tfrac12(R/r)^2} = \frac{\const{g}}{19} = \qty{0.516}{m/s^2} . $$
@@ -52,7 +52,7 @@ Lực căng là $F_T = M(g - a) = \qty{0.050}{kg} \times (\const{g} - \qty{0.516
 :::
 
 ::: figure fig:yo-yo-fbd {fig=m1-08-yo-yo-fbd width=0.8}
-(a) Một con yo-yo rơi khi dây của nó tháo ra khỏi trục bán kính $r$. (b) Giản đồ lực của nó: trọng lực $M\mathbf{g}$ tại tâm và lực căng $\mathbf{F}_T$ ở khoảng cách $r$ đến tâm.
+(a) Một con yo-yo rơi khi dây của nó tháo ra khỏi trục bán kính $r$. (b) Giản đồ lực của nó: trọng lượng $M\mathbf{g}$ tại tâm và lực căng $\mathbf{F}_T$ ở khoảng cách $r$ đến tâm.
 :::
 
 Ví dụ tiếp theo là [một quả cầu bị trượt]{.idx key="sự trượt của quả cầu"}. Ở đây điểm tiếp xúc trượt, nên lực ma sát là ma sát trượt, và @eq:rolling-condition không đúng cho đến khi sự trượt dừng lại.
@@ -71,7 +71,7 @@ Khi đó $v_1 = v_0 - \mu_kgt_1 = \tfrac57v_0 = \qty{5.7}{m/s}$. Quả bóng đ�
 Một quả bóng bowling được ném với tốc độ $\qty{8.0}{m/s}$ không quay, với $\mu_k = \qty{0.10}{}$. Tốc độ $v$ của tâm giảm, và tốc độ $\omega R$ của vành quanh tâm tăng, cả hai đều tuyến tính. Chúng gặp nhau tại $t_1$, ở $\tfrac57v_0$. Từ đó trở đi quả bóng lăn không trượt với tốc độ không đổi.
 :::
 
-Trên một mặt dốc, lực ma sát có thêm một việc. @fig:slip-then-roll cho thấy cùng quả bóng đó được đặt xuống với tốc độ $\qty{3.0}{m/s}$ không quay trên một dốc $\qty{10}{°}$, với $\mu_k = \qty{0.10}{}$. Khi quả bóng trượt, lực ma sát hướng lên dốc. Khi đó tâm chỉ tăng tốc với gia tốc $g(\sin\theta - \mu_k\cos\theta)$, còn $\omega R$ tăng với tốc độ $\tfrac52\mu_kg\cos\theta$. Hai đại lượng gặp nhau tại $t_1 = \qty{1.79}{s}$, ở $\qty{4.32}{m/s}$. Từ đó trở đi quả bóng lăn với gia tốc $\tfrac57g\sin\theta$ của @eq:rolling-acceleration. Lực ma sát biến $\qty{2.59}{J}$ cho mỗi kilôgam của quả bóng thành nhiệt, tất cả trước $t_1$. Chương trình sims/M1/slip-roll tính chuyển động này từng bước một.
+Trên mặt dốc, lực ma sát còn có thêm một tác dụng. @fig:slip-then-roll cho thấy cùng quả bóng đó được đặt xuống với tốc độ $\qty{3.0}{m/s}$ không quay trên một dốc $\qty{10}{°}$, với $\mu_k = \qty{0.10}{}$. Khi quả bóng trượt, lực ma sát hướng lên dốc. Khi đó tâm chỉ tăng tốc với gia tốc $g(\sin\theta - \mu_k\cos\theta)$, còn $\omega R$ tăng với tốc độ $\tfrac52\mu_kg\cos\theta$. Hai đại lượng gặp nhau tại $t_1 = \qty{1.79}{s}$, ở $\qty{4.32}{m/s}$. Từ đó trở đi quả bóng lăn với gia tốc $\tfrac57g\sin\theta$ của @eq:rolling-acceleration. Lực ma sát biến $\qty{2.59}{J}$ cho mỗi kilôgam của quả bóng thành nhiệt, tất cả trước $t_1$. Chương trình sims/M1/slip-roll tính chuyển động này từng bước một.
 
 ::: figure fig:slip-then-roll {fig=m1-08-slip-then-roll width=1}
 Một quả bóng bowling $\qty{7}{kg}$ được đặt xuống không quay trên một dốc $\qty{10}{°}$. (a) Tốc độ $v$ của tâm và tốc độ $\omega R$ của vành quanh tâm gặp nhau tại $t_1$, rồi quả bóng lăn. (b) Động năng tịnh tiến và động năng quay, và năng lượng mà lực ma sát biến thành nhiệt. Sự mất năng lượng dừng tại $t_1$.
@@ -82,7 +82,7 @@ Ví dụ cuối cùng có một trục cố định, bản lề của một cây
 ::: example ex:falling-stick (Cây thước rơi nhanh hơn hòn đá)
 Một [cây thước mét]{.idx key="cây thước rơi"} khối lượng $M = \qty{0.10}{kg}$ và chiều dài $L = \qty{1.00}{m}$ quay trên một bản lề ở một đầu, như trong @fig:falling-stick. Bạn giữ nó nằm ngang rồi thả ra. Tìm gia tốc của đầu tự do và lực của bản lề tại thời điểm đầu tiên.
 
-*Lời giải.* Trọng lực đặt tại tâm, cách bản lề $L/2$, và @eq:tau-i-alpha đối với bản lề cho $Mg\,L/2 = \tfrac13ML^2\alpha$. Vậy $\alpha = 3\const{g}/(2L) = \qty{14.7}{rad/s^2}$. Tại thời điểm đầu tiên $\omega = 0$, nên cây thước không có gia tốc hướng về bản lề. Đầu tự do có gia tốc $\alpha L = \tfrac32\const{g} = \qty{14.7}{m/s^2}$, hướng thẳng xuống. Tâm có gia tốc $\alpha L/2 = \tfrac34g$, và @eq:cm-motion cho lực $F$ của bản lề, hướng lên: $Mg - F = M\,\tfrac34g$, nên $F = \tfrac14M\const{g} = \qty{0.25}{N}$.
+*Lời giải.* Trọng lượng đặt tại tâm, cách bản lề $L/2$, và @eq:tau-i-alpha đối với bản lề cho $Mg\,L/2 = \tfrac13ML^2\alpha$. Vậy $\alpha = 3\const{g}/(2L) = \qty{14.7}{rad/s^2}$. Tại thời điểm đầu tiên $\omega = 0$, nên cây thước không có gia tốc hướng về bản lề. Đầu tự do có gia tốc $\alpha L = \tfrac32\const{g} = \qty{14.7}{m/s^2}$, hướng thẳng xuống. Tâm có gia tốc $\alpha L/2 = \tfrac34g$, và @eq:cm-motion cho lực $F$ của bản lề, hướng lên: $Mg - F = M\,\tfrac34g$, nên $F = \tfrac14M\const{g} = \qty{0.25}{N}$.
 
 *Kiểm tra.* Đầu cây thước rơi nhanh hơn một hòn đá rơi tự do. Một đồng xu đặt ở đầu thước bị bỏ lại phía sau, và nó rơi tự do trong khi cây thước rơi xa khỏi nó. Tâm rơi chậm hơn $g$, vì bản lề đỡ cây thước với một phần tư trọng lượng của nó.
 :::
@@ -91,7 +91,7 @@ Một [cây thước mét]{.idx key="cây thước rơi"} khối lượng $M = \
 (a) Một cây thước trên bản lề, được thả từ trạng thái nghỉ ở góc $\varphi$ phía trên phương ngang. (b) Gia tốc hướng xuống của đầu tự do tại thời điểm đầu tiên, $\tfrac32g\cos^2\varphi$, theo $\varphi$. Dưới $\qty{35}{°}$, đầu thước rơi nhanh hơn $g$.
 :::
 
-Nếu cây thước bắt đầu từ trạng thái nghỉ ở góc $\varphi$ phía trên phương ngang, cánh tay đòn của trọng lực là $\tfrac12L\cos\varphi$, và đầu thước chuyển động vuông góc với thước với gia tốc $\tfrac32g\cos\varphi$. Thành phần hướng xuống của nó là $\tfrac32g\cos^2\varphi$. Thành phần này lớn hơn $g$ nếu $\cos^2\varphi > \tfrac23$, tức là khi $\varphi < \qty{35.3}{°}$.
+Nếu cây thước bắt đầu từ trạng thái nghỉ ở góc $\varphi$ phía trên phương ngang, cánh tay đòn của trọng lượng là $\tfrac12L\cos\varphi$, và đầu thước chuyển động vuông góc với thước với gia tốc $\tfrac32g\cos\varphi$. Thành phần hướng xuống của nó là $\tfrac32g\cos^2\varphi$. Thành phần này lớn hơn $g$ nếu $\cos^2\varphi > \tfrac23$, tức là khi $\varphi < \qty{35.3}{°}$.
 
 ::: check chk:translation-and-rotation
 1. Một chiếc cờ lê trượt trên một mặt bàn nhẵn và quay. Điểm nào của nó chuyển động thẳng đều?

@@ -1,0 +1,12 @@
+key: daimon2007
+type: article
+authors: [Masahiko Daimon, Akira Masumura]
+title: Measurement of the refractive index of distilled water from the near-infrared region to the ultraviolet region
+journal: Applied Optics
+volume: 46
+number: 18
+year: 2007
+pages: "3811-3820"
+doi: 10.1364/AO.46.003811
+open: false
+note: The index of distilled water from 182 nm to 1129 nm at four temperatures, with a Sellmeier formula of four terms for each. The data set refractive-index of E3 takes the formula at 20.0 C through the refractiveindex.info database.

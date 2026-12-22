@@ -1,7 +1,7 @@
 ---
 title: Mặt đẳng thế và gradient
 source: content/E1-electricity-and-magnetism/04-potential/03-pot-equipotentials.md
-source_hash: "5b06055d"
+source_hash: "8ef133ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Mặt cắt qua hai bản phẳng dài song song mang điện tích bằng nhau 
 $$ \mathrm{d}V = -\mathbf{E}\cdot\mathrm{d}\mathbf{l} = -(E_x\,\mathrm{d}x + E_y\,\mathrm{d}y + E_z\,\mathrm{d}z) . $$
 Một đoạn dịch chỉ theo $x$ cho $E_x = -\partial V/\partial x$, và tương tự với $y$ và $z$. Dùng gradient của math3:N2, Chương 4,
 $$ \mathbf{E} = -\nabla V = -\left(\frac{\partial V}{\partial x}, \frac{\partial V}{\partial y}, \frac{\partial V}{\partial z}\right) . $$ {#eq:pot-gradient}
-Vectơ $\nabla V$ là **gradient điện thế**. Nó chỉ theo hướng mà $V$ tăng nhanh nhất, và độ lớn của nó là tốc độ tăng đó. Vậy trên bản đồ của $V$, điện trường chỉ thẳng xuống dốc, và độ lớn của nó là độ dốc của sườn. Trong một chiều, $E_x = -\mathrm{d}V/\mathrm{d}x$: điện trường bằng trừ hệ số góc của đồ thị $V$.
+Vectơ $\nabla V$ là **gradient điện thế**. Nó chỉ theo hướng mà $V$ tăng nhanh nhất, và độ lớn của nó là tốc độ tăng đó. Vậy trên bản đồ của $V$, điện trường chỉ thẳng xuống dốc, và độ lớn của nó là độ dốc của sườn dốc đó. Trong một chiều, $E_x = -\mathrm{d}V/\mathrm{d}x$: điện trường bằng trừ hệ số góc của đồ thị $V$.
 
 @fig:pot-hill cho thấy điều này trên một bản đồ. Các đường đẳng thế là các đường đồng mức của "ngọn đồi" $V(x, y)$. @fig:pot-gradient đọc điện trường tại một điểm $P$ trên bản đồ của một lưỡng cực, từ bước $\Delta V$ giữa hai đường và khoảng cách $\Delta s$ giữa chúng.
 
@@ -97,7 +97,7 @@ Xét hai điện tích dương trên trục $x$ và hai điện tích âm trên 
 
 Theo @eq:pot-gradient,
 $$ E_x = -\frac{\partial V}{\partial x} = -2ax , \qquad E_y = -\frac{\partial V}{\partial y} = 2ay . $$
-Tại điểm đó, $E_x = -2 \times \qty{200}{V/m^2} \times \qty{0.10}{m} = \qty{-40}{V/m}$ và $E_y = \qty{80}{V/m}$, và độ lớn của điện trường là $\sqrt{40^2 + 80^2}\ \mathrm{V/m} = \qty{89}{V/m}$. Điện trường hướng ra xa các điện tích dương trên trục $x$ và hướng về các điện tích âm trên trục $y$, đúng như phải thế. Các đường đẳng thế là các hypebol $x^2 - y^2 = \text{hằng số}$, @fig:pot-saddle. Mặt $V$ có dạng yên ngựa: tâm là điểm cực tiểu theo $x$ và cực đại theo $y$, nên một điện tích đặt ở tâm không nằm cân bằng bền. Ở phần sau của chương này ta sẽ chứng tỏ rằng điều đó đúng với mọi điện thế trong một miền không có điện tích.
+Tại điểm đó, $E_x = -2 \times \qty{200}{V/m^2} \times \qty{0.10}{m} = \qty{-40}{V/m}$ và $E_y = \qty{80}{V/m}$, và độ lớn của điện trường là $\sqrt{40^2 + 80^2}\ \mathrm{V/m} = \qty{89}{V/m}$. Điện trường hướng ra xa các điện tích dương trên trục $x$ và hướng về các điện tích âm trên trục $y$, đúng như ta chờ đợi. Các đường đẳng thế là các hypebol $x^2 - y^2 = \text{hằng số}$, @fig:pot-saddle. Mặt $V$ có dạng yên ngựa: tâm là điểm cực tiểu theo $x$ và cực đại theo $y$, nên một điện tích đặt ở tâm không nằm cân bằng bền. Ở phần sau của chương này ta sẽ chứng tỏ rằng điều đó đúng với mọi điện thế trong một miền không có điện tích.
 :::
 
 ::: figure fig:pot-saddle {fig=e1-04-saddle width=0.8}

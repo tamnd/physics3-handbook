@@ -1,0 +1,76 @@
+# F1, chapter 7, fig:scl-cooling. The part of the change of temperature at the centre of a ball against time, as
+# figs/F1/f1-07-cooling.py, for balls of one material whose surfaces are put at a new temperature at t = 0 (the series
+# of a sphere of figs/F1/_f1_07.py, kappa = 1.4e-7 m^2/s of ex:scl-potato). The ball of radius R = 2.5 cm stays; the
+# reader sets the radius of the second ball and a time t. The dots at 90 percent of the change are at 0.304 R^2/kappa,
+# so the times differ by the square of the ratio of the radii (eq:scl-cooling). At the start values, 5 cm (2R) and
+# t = 0, the graph is the still picture.
+inputs:
+  - key: R2
+    label:
+      en: "Radius of the second ball (cm)"
+      vi: "Bán kính của quả cầu thứ hai (cm)"
+    min: 1
+    max: 5.5
+    step: 0.1
+    start: 5
+  - key: t
+    label:
+      en: "Time, <var>t</var> (min)"
+      vi: "Thời gian, <var>t</var> (phút)"
+    min: 0
+    max: 120
+    step: 1
+    start: 0
+readout:
+  - key: t1
+    label:
+      en: "time to 90 % of the change, ball of radius 2.5 cm"
+      vi: "thời gian đến 90 % của sự thay đổi, quả cầu bán kính 2,5 cm"
+    unit: "min"
+    digits: 1
+  - key: t2
+    label:
+      en: "time to 90 % of the change, second ball"
+      vi: "thời gian đến 90 % của sự thay đổi, quả cầu thứ hai"
+    unit: "min"
+    digits: 1
+  - key: q2
+    label:
+      en: "ratio of the times, the square of the ratio of the radii"
+      vi: "tỉ số các thời gian, bằng bình phương tỉ số các bán kính"
+    unit: ""
+    digits: 2
+  - key: p1
+    label:
+      en: "part of the change at <var>t</var>, ball of radius 2.5 cm"
+      vi: "phần thay đổi tại <var>t</var>, quả cầu bán kính 2,5 cm"
+    unit: "%"
+    digits: 1
+  - key: p2
+    label:
+      en: "part of the change at <var>t</var>, second ball"
+      vi: "phần thay đổi tại <var>t</var>, quả cầu thứ hai"
+    unit: "%"
+    digits: 1
+say:
+  times:
+    en: "The centre of the second ball needs {q2} times as long as that of the ball of radius 2.5 cm: {t2} min against {t1} min. This is the square of the ratio of the radii."
+    vi: "Tâm của quả cầu thứ hai cần thời gian gấp {q2} lần tâm của quả cầu bán kính 2,5 xentimét: {t2} phút so với {t1} phút. Đây là bình phương của tỉ số các bán kính."
+  at-t:
+    en: "After {t} min, the centre of the ball of radius 2.5 cm has reached {p1} % of the change, and the centre of the second ball {p2} %."
+    vi: "Sau {t} phút, tâm của quả cầu bán kính 2,5 xentimét đã đạt {p1} % của sự thay đổi, còn tâm của quả cầu thứ hai đạt {p2} %."
+checks:
+  # The start values, the radii R = 2.5 cm and 2R: ex:scl-potato, 22.6 min and 90.3 min, 2^2 = 4 times longer
+  - in: {}
+    out: {t1: 22.584162189884076, t2: 90.3366487595363, q2: 4, p1: 0, p2: 0, say: times}
+  # ex:scl-potato at t = 30 min: the small ball is past 90 % and the large one is not (the curves of fig:scl-cooling)
+  - in: {t: 30}
+    out: {t1: 22.584162189884076, t2: 90.3366487595363, q2: 4, p1: 96.26074521365537, p2: 29.758123619370693, say: at-t}
+  # eq:scl-cooling: two balls of one size need the same time
+  - in: {R2: 2.5, t: 10}
+    out: {t2: 22.584162189884076, q2: 1, p1: 47.90889305852958, p2: 47.90889305852958, say: at-t}
+  # The ends of the slider: eq:scl-cooling with the ratios 0.4 and 2.2, so 0.16 and 4.84 times 22.6 min
+  - in: {R2: 1, t: 120}
+    out: {t2: 3.6134659503814524, q2: 0.15999999999999998, p2: 100, say: at-t}
+  - in: {R2: 5.5, t: 120}
+    out: {t2: 109.30734499903892, q2: 4.839999999999999, p1: 99.99997556222853, p2: 92.54052602492845, say: at-t}

@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-07-sv.py in Vietnamese.
+'$s$ (m)': '$s$ (m)'
+'$A/V$ ($\mathrm{m^{-1}}$)': '$A/V$ ($\mathrm{m^{-1}}$)'
+'bacterium': 'vi khuẩn'
+'fly': 'ruồi'
+'swimmer': 'người bơi'
+'whale': 'cá voi'
+'A graph on log axes of the area over the volume A/V of a cube, in units of one over a metre, from below 10 to the minus 2 up to above 10 to the 6, against its side s in metres, from below 10 to the minus 6 to above 100. A straight line in the accent falls from the upper left to the lower right. Four dots on the line are marked bacterium, fly, swimmer and whale, from left to right.': 'Đồ thị trên các trục logarit của diện tích chia thể tích A/V của một hình lập phương, tính bằng một trên mét, từ dưới 10 mũ trừ 2 đến trên 10 mũ 6 theo chiều dọc, theo cạnh s tính bằng mét, từ dưới 10 mũ trừ 6 đến trên 100 theo chiều ngang. Một đường thẳng màu nhấn đi xuống từ góc trên bên trái đến góc dưới bên phải. Bốn chấm trên đường được ghi vi khuẩn, ruồi, người bơi và cá voi, từ trái sang phải.'

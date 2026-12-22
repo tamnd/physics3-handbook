@@ -6,7 +6,7 @@ translator: agent:m1ch06
 reviewed_by: ""
 ---
 
-Năng lượng là một từ của đời sống hằng ngày, và đời sống hằng ngày gán cho nó những nghĩa mà vật lí không có. Các nghiên cứu về sinh viên trong những khoá học cơ học đã gặp nhiều quan niệm dưới đây, thường nằm ngay cạnh những công thức đúng [@lawson1987; @lindsey2009]. Mỗi khung nêu tên một quan niệm, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
+Năng lượng là một từ của đời sống hằng ngày, và đời sống hằng ngày gán cho nó những nghĩa mà vật lí không có. Các nghiên cứu về sinh viên trong những khóa học cơ học đã gặp nhiều quan niệm dưới đây, thường nằm ngay cạnh những công thức đúng [@lawson1987; @lindsey2009]. Mỗi khung nêu tên một quan niệm, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
 
 ::: misconception mis:energy-used-up (Năng lượng bị dùng hết)
 "Chiếc ô tô đã dùng hết năng lượng của nó khi phanh." Động năng của ô tô đã mất, nhưng năng lượng thì không. Giờ đây nó là nội năng của phanh, của lốp xe và của không khí, những thứ này nóng lên một chút. Trong một hệ kín, năng lượng toàn phần trước và sau như nhau. @fig:misconception-energy-used-up cho thấy điều này với một quả bóng nảy cho đến khi nằm yên. Thứ bị dùng hết là năng lượng ở dạng mà ta dùng được: phanh nóng không thể đẩy xe đi tiếp. @sec:energy-of-systems cho phép cân bằng có kể đến nội năng.
@@ -17,7 +17,7 @@ Một quả bóng được thả rơi trên một mặt sàn cứng, mỗi lần
 :::
 
 ::: misconception mis:work-whenever-force (Lực nào cũng thực hiện công)
-"Bạn thực hiện công lên một cái túi nặng khi bạn giữ yên nó." Theo @def:work, một lực chỉ thực hiện công khi điểm đặt của nó dịch chuyển theo phương của lực. Bàn tay giữ một cái túi đứng yên không thực hiện công lên cái túi. Cánh tay bạn vẫn mỏi, vì cơ bắp phải dùng năng lượng hoá học chỉ để duy trì một lực. Phản lực pháp tuyến tác dụng lên một khối trượt trên sàn phẳng cũng không thực hiện công, và sợi dây quay một hòn đá theo đường tròn cũng vậy. Xem @sec:work.
+"Bạn thực hiện công lên một cái túi nặng khi bạn giữ yên nó." Theo @def:work, một lực chỉ thực hiện công khi điểm đặt của nó dịch chuyển theo phương của lực. Bàn tay giữ một cái túi đứng yên không thực hiện công lên cái túi. Cánh tay bạn vẫn mỏi, vì cơ bắp phải dùng năng lượng hóa học chỉ để duy trì một lực. Phản lực pháp tuyến tác dụng lên một khối trượt trên sàn nằm ngang cũng không thực hiện công, và sợi dây quay một hòn đá theo đường tròn cũng vậy. Xem @sec:work.
 :::
 
 ::: misconception mis:pe-of-one-body (Thế năng thuộc về một vật)
@@ -29,7 +29,7 @@ Một quả bóng được thả rơi trên một mặt sàn cứng, mỗi lần
 :::
 
 ::: misconception mis:floor-does-work (Mặt sàn thực hiện công lên người nhảy)
-"Mặt sàn đẩy người nhảy lên, nên nó cho cô ấy năng lượng." Mặt sàn có đẩy, nhưng lòng bàn chân không dịch chuyển trong lúc sàn đẩy, nên lực của sàn không thực hiện công. Năng lượng đến từ năng lượng hoá học của cơ bắp. Phương trình khối tâm vẫn cho đúng tốc độ lúc rời sàn từ lực của sàn. Lí do là phương trình này dùng chuyển động của khối tâm, không dùng công của sàn. Xem @sec:energy-of-systems và @ex:jumper.
+"Mặt sàn đẩy người nhảy lên, nên nó cho cô ấy năng lượng." Mặt sàn có đẩy, nhưng lòng bàn chân không dịch chuyển trong lúc sàn đẩy, nên lực của sàn không thực hiện công. Năng lượng đến từ năng lượng hóa học của cơ bắp. Phương trình khối tâm vẫn cho đúng tốc độ lúc rời sàn từ lực của sàn. Lí do là phương trình này dùng chuyển động của khối tâm, không dùng công của sàn. Xem @sec:energy-of-systems và @ex:jumper.
 :::
 
 ::: misconception mis:double-speed-double-distance (Tốc độ gấp đôi thì quãng đường dừng gấp đôi)

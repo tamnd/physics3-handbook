@@ -1,0 +1,53 @@
+# Q1, chapter 6, fig:rth-orbits. An alpha particle of kinetic energy K passes a fixed gold nucleus with the impact
+# parameter b, on a hyperbola of eq:rth-orbit. The reader sets K and b and sees the orbit, the distance of closest
+# approach d of eq:rth-closest, the angle of eq:rth-impact and the nearest distance of eq:rth-rmin. A lower energy
+# makes d larger and bends every orbit more. At the start values the seven thin orbits are those of the still
+# picture figs/Q1/q1-06-orbits.py, and the orbit in colour is close to the one at b = 0.5 d.
+inputs:
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var> (MeV)"
+      vi: "Động năng, <var>K</var> (MeV)"
+    min: 2
+    max: 10
+    step: 0.1
+    start: 7.7
+  - key: b
+    label:
+      en: "Impact parameter, <var>b</var> (fm)"
+      vi: "Tham số va chạm, <var>b</var> (fm)"
+    min: 1
+    max: 150
+    step: 1
+    start: 15
+readout:
+  - key: d
+    label: "<var>d</var>"
+    unit: "fm"
+    digits: 1
+  - key: th
+    label: "<var>θ</var>"
+    unit: "°"
+    digits: 1
+  - key: rmin
+    label: "<var>r</var><sub>min</sub>"
+    unit: "fm"
+    digits: 1
+say:
+  forward:
+    en: "The particle is turned through {th}° and goes on forward. It comes no nearer to the nucleus than {rmin} fm."
+    vi: "Hạt bị lệch {th}° và vẫn đi về phía trước. Nó không đến gần hạt nhân hơn {rmin} fm."
+  back:
+    en: "The particle is turned through {th}°, so it comes back towards the source. It comes no nearer than {rmin} fm, which is never less than d."
+    vi: "Hạt bị lệch {th}°, nên nó quay lại phía nguồn. Nó không đến gần hơn {rmin} fm, không bao giờ nhỏ hơn d."
+checks:
+  # d = 2 x 79 x 1.43996 MeV fm / 7.7 MeV = 29.547 fm, eq:rth-closest; theta and r_min of eq:rth-impact and
+  # eq:rth-rmin, computed in Python
+  - in: {}
+    out: {d: 29.547324468175514, th: 89.12889796162943, rmin: 35.82742901836916, say: forward}
+  - in: {b: 1}
+    out: {th: 172.25533724199477, rmin: 29.581129803085194, say: back}
+  - in: {K: 2, b: 150}
+    out: {d: 113.75719920247573, th: 41.53251947019641, rmin: 217.3004656064615, say: forward}
+  - in: {K: 10, b: 150}
+    out: {d: 22.751439840495145, th: 8.673806390706893, rmin: 161.80645814785822}

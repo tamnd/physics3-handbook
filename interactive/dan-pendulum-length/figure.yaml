@@ -1,0 +1,55 @@
+# F1, chapter 4, fig:dan-lab-loglog. The periods of lab:dan-pendulum-exponent (simulated readings) against the length,
+# on log-log axes as figs/F1/f1-04-lab-loglog.py, with the line of the fit (slope 0.497) and the guide to T_1 at 1 m.
+# The reader sets the length L. The pendulum on the left hangs at that length, drawn at the ends of a swing of 10
+# degrees, and a ring moves along the line of the fit. At the start value, 1 m, the graph is the still picture with
+# the ring at T_1.
+inputs:
+  - key: L
+    label:
+      en: "Length of the pendulum, <var>L</var> (m)"
+      vi: "Độ dài của con lắc, <var>L</var> (m)"
+    min: 0.15
+    max: 2
+    step: 0.01
+    start: 1
+readout:
+  - key: T
+    label:
+      en: "period on the line of the fit, <var>T</var>"
+      vi: "chu kì trên đường khớp, <var>T</var>"
+    unit: "s"
+    digits: 3
+  - key: t10
+    label:
+      en: "time of 10 swings, <var>t</var><sub>10</sub>"
+      vi: "thời gian của 10 dao động, <var>t</var><sub>10</sub>"
+    unit: "s"
+    digits: 2
+  - key: Tg
+    label:
+      en: "law of the text, 2π√(<var>L</var>/<var>g</var>)"
+      vi: "định luật của bài, 2π√(<var>L</var>/<var>g</var>)"
+    unit: "s"
+    digits: 3
+say:
+  inside:
+    en: "The line of the fit gives a period of {T} s, so 10 swings take {t10} s. Four times the length gives twice the period."
+    vi: "Đường khớp cho chu kì {T} giây, nên 10 dao động mất {t10} giây. Độ dài gấp bốn lần cho chu kì gấp đôi."
+  outside:
+    en: "This length is outside the readings, from 0.2 to 1.5 m, so the line of the fit is extended here. It gives a period of {T} s."
+    vi: "Độ dài này nằm ngoài các số đọc, từ 0,2 đến 1,5 mét, nên đường khớp được kéo dài ra ở đây. Nó cho chu kì {T} giây."
+checks:
+  # The start value, 1 m: sec The value of g, T_1 = 2.012 s on the line, so g = 4 pi^2 x 1 m/T_1^2 = 9.75 m/s^2; the
+  # fit has the slope n = 0.497 (sec The analysis). The law 2 pi sqrt(L/g) gives 2.006 s.
+  - in: {}
+    out: {T: 2.011948592543405, t10: 20.11948592543405, Tg: 2.0064092925890407, say: inside}
+  # sec The analysis, the table: the lengths 0.200 m and 1.500 m, with the readings 0.907 s and 2.470 s
+  - in: {L: 0.2}
+    out: {T: 0.9035710033891243, t10: 9.035710033891243, Tg: 0.8972935137832719, say: inside}
+  - in: {L: 1.5}
+    out: {T: 2.4615087016886865, t10: 24.615087016886864, Tg: 2.4573394910108535, say: inside}
+  # The ends of the slider, outside the readings
+  - in: {L: 0.15}
+    out: {T: 0.7831051804119742, t10: 7.831051804119742, Tg: 0.7770789775873157, say: outside}
+  - in: {L: 2}
+    out: {T: 2.8401649523833217, t10: 28.401649523833218, Tg: 2.8374912332508284, say: outside}

@@ -2,7 +2,7 @@
 title: Oscillators everywhere
 ---
 
-@eq:sho appears wherever a system has a stable position of equilibrium and moves a little from it. Each example of this section follows the same four steps. Choose one coordinate that describes the motion. Find the position of equilibrium. Write the restoring force, or the energy, for a small displacement, and keep only the first power of the displacement. Then read off $\omega_0^2$ as the stiffness divided by the inertia. When the energy has the form $\tfrac12 M\dot{q}^2 + \tfrac12 K q^2$ for a coordinate $q$, the motion is simple harmonic with $\omega_0^2 = K/M$.
+A lamp on a long cord, a bottle that floats in the bath and the air in an empty wine bottle do not look alike. But each has a stable position of equilibrium, and after a small push each moves back and forth about it. So each obeys @eq:sho, and the same four steps give its period. Choose one coordinate that describes the motion. Find the position of equilibrium. Write the restoring force, or the energy, for a small displacement, and keep only the first power of the displacement. Then read off $\omega_0^2$ as the stiffness divided by the inertia. When the energy has the form $\tfrac12 M\dot{q}^2 + \tfrac12 K q^2$ for a coordinate $q$, the motion is simple harmonic with $\omega_0^2 = K/M$.
 
 ## The simple pendulum
 

@@ -160,7 +160,7 @@ Khi ghép nối tiếp, hai tụ điện mang cùng điện tích nếu lúc đ�
 
 (b) $h = U/(mg) = \qty{36.5}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{3.7}{m}$.
 
-(c) $\qty{36.5}{J}/\qty{6.5}{J} = 5{,}6$. Siêu tụ điện chứa điện tích gấp 680 lần tụ điện của đèn chớp, nhưng ở hiệu điện thế nhỏ hơn 120 lần. Năng lượng tỉ lệ với $QV$, nên nó chỉ chứa nhiều hơn vài lần.
+(c) $\qty{36.5}{J}/\qty{6.5}{J} = 5{,}6$. Siêu tụ điện chứa điện tích gấp 680 lần tụ điện của đèn flash, nhưng ở hiệu điện thế nhỏ hơn 120 lần. Năng lượng tỉ lệ với $QV$, nên nó chỉ chứa nhiều hơn vài lần.
 :::
 
 ::: answer exr:cap-constant-v

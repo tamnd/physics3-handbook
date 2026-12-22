@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:acc-opening {fig=s14-03-opening width=1}
-Một chiếc ô tô rời đèn đỏ và nhanh dần trên một con đường thẳng (bịa ra, không theo tỉ lệ). Mặt đồng hồ phía trên mỗi chiếc xe là đồng hồ tốc độ của nó tại thời điểm đó. Hãy nhìn các khoảng cách giữa các xe, và các chấm của đồ thị dưới con đường: mỗi mặt đồng hồ ứng với một chấm.
+Một chiếc ô tô rời đèn đỏ và nhanh dần trên một con đường thẳng (tình huống giả định, không theo tỉ lệ). Mặt đồng hồ phía trên mỗi chiếc xe là đồng hồ tốc độ của nó tại thời điểm đó. Hãy nhìn các khoảng cách giữa các xe, và các chấm của đồ thị dưới con đường: mỗi mặt đồng hồ ứng với một chấm.
 :::
 
 Đèn giao thông chuyển sang xanh, và một chiếc ô tô rời vạch dừng, @fig:acc-opening. Hai giây sau, đồng hồ tốc độ của nó chỉ \qty{18}{km/h}, và sau tám giây nó chỉ \qty{72}{km/h}. Số chỉ tăng thêm \qty{18}{km/h} trong mỗi hai giây. Người ngồi trong xe cảm thấy sự thay đổi này như một lực đẩy vào ghế. Nhưng mỗi mặt đồng hồ chỉ cho biết tốc độ tại một thời điểm. Nó không cho biết tốc độ thay đổi nhanh đến đâu, và nó không cho biết chiều chuyển động.

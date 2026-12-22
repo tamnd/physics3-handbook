@@ -2,7 +2,7 @@
 title: Jets and streams
 ---
 
-A stream of water, air or sand carries momentum with it. When the stream turns or stops, its momentum changes, and something must push on it. By the third law the stream pushes back. The method of @sec:changing-mass gives the force at once: choose a fixed set of particles, and find how fast its momentum changes.
+Hold your hand in the stream of a garden hose, and the water pushes it away. A stream of water, air or sand carries momentum with it. When the stream turns or stops, its momentum changes, so something must push on it. By the third law the stream pushes back. The method of @sec:changing-mass gives the force at once: choose a fixed set of particles, and find how fast its momentum changes.
 
 ## A jet on a plate
 
@@ -19,11 +19,11 @@ $$ F = \dot{m} v. $$ {#eq:jet-force}
 A jet brings $\dot{m} = \qty{2.0}{kg/s}$ of water at $v = \qty{10}{m/s}$ onto a flat plate. By @eq:jet-force it pushes the plate with $F = (\qty{2.0}{kg/s})(\qty{10}{m/s}) = \qty{20}{N}$, about the weight of $\qty{2}{kg}$. If a cup turns the water back at the same speed, each kilogram changes its momentum by $2v$, and the force is $\qty{40}{N}$. The wheels of the Pelton turbine have cups of this shape for this reason.
 :::
 
-The force depends on the product $\dot{m} v$. A jet that is twice as fast brings twice the mass each second through the same nozzle, and each kilogram brings twice the momentum. So the force grows as $v^2$.
+The product $\dot{m} v$ hides something. A jet that is twice as fast brings twice the mass each second through the same nozzle, and each kilogram brings twice the momentum. So the force grows as $v^2$.
 
 ## The push of a hose
 
-Water enters a hose slowly from the tap and leaves the nozzle fast. Each second the hose gives the water the momentum $\dot{m} v$, so by the third law the water pushes the nozzle back with $\dot{m} v$. A firefighter feels this push, as in @fig:hose-push.
+Water enters a hose slowly from the tap and leaves the nozzle fast, so it gains momentum on the way. Each second the hose gives the water the momentum $\dot{m} v$, so by the third law the water pushes the nozzle back with $\dot{m} v$. A firefighter feels this push, as in @fig:hose-push.
 
 ::: figure fig:hose-push {fig=m1-05-hose-push width=1}
 A fire hose throws $1000$ litres of water each minute at $\qty{30}{m/s}$. The water gains momentum at the rate $\dot{m} v$, so it pushes the nozzle back with about $\qty{500}{N}$. Two firefighters hold the nozzle and lean forward against the push.
@@ -33,4 +33,4 @@ A garden hose that throws $\qty{0.25}{kg/s}$ at $\qty{10}{m/s}$ pushes back with
 
 ## Momentum flow
 
-The jet of @fig:jet-on-plate shows a new way to see momentum. A stream of density $\rho$ that moves at the speed $v$ through an area $A$ carries the mass $\rho A v$ each second, and each kilogram carries the momentum $v$. So the stream carries the momentum $\rho v^2 A$ each second, and $\rho v^2$ through each square metre. This [momentum flow]{.idx} has the unit of a pressure, $\mathrm{N/m^2}$. When the stream stops at a wall and flows away along it, the wall feels the force $\rho v^2 A$. The wind on the face of a cyclist pushes with a pressure of the same order. Momentum flows through space as mass does, and a force on a body is the rate at which momentum flows into it. Volume M5, Fluid Mechanics, writes the second law for a fluid as a balance of the momentum that flows into a fixed box and out of it. The volumes on electromagnetism, from E1 on, show that light carries momentum too, and that sunlight pushes on a mirror with a small pressure.
+The jet of @fig:jet-on-plate shows a new way to see momentum: as something that flows. A stream of density $\rho$ that moves at the speed $v$ through an area $A$ carries the mass $\rho A v$ each second, and each kilogram carries the momentum $v$. So the stream carries the momentum $\rho v^2 A$ each second, and $\rho v^2$ through each square metre. This [momentum flow]{.idx} has the unit of a pressure, $\mathrm{N/m^2}$. When the stream stops at a wall and flows away along it, the wall feels the force $\rho v^2 A$. The wind on the face of a cyclist pushes with a pressure of the same order. Momentum flows through space as mass does, and a force on a body is the rate at which momentum flows into it. Volume M5, Fluid Mechanics, writes the second law for a fluid as a balance of the momentum that flows into a fixed box and out of it. The volumes on electromagnetism, from E1 on, show that light carries momentum too, and that sunlight pushes on a mirror with a small pressure.

@@ -1,0 +1,11 @@
+source: content/F2-measurement-and-uncertainty/08-combining-measurements/chapter.yaml
+source_hash: "b3578f4a"
+translator: agent
+reviewed_by: ""
+title: Kết hợp các phép đo
+budget: 32  # set from the draft build of phb v0.1.7
+concepts: [metrological-compatibility, weighted-mean, birge-ratio]
+figures: [f2-08-opening, f2-08-two-results, f2-08-difference, f2-08-variance-weight, f2-08-balance, f2-08-three-means, f2-08-chi-square, f2-08-birge-n, f2-08-expanded, f2-08-correlated, f2-08-g-methods, f2-08-planck, f2-08-lab-setup, f2-08-lab-results, f2-08-bars, f2-08-exr-scales, f2-08-exr-thermometers, f2-08-exr-resistors, f2-08-exr-tree, f2-08-exr-lab]
+sims: []
+data: [codata-g, planck-2017]
+sources: [jcgm2012vim, birge1932, tiesinga2021, mohr2025, newell2018, ccm2013, bipm2019, phyphox-acoustic-stopwatch, staacks2018, taylor1997, hughes2010]

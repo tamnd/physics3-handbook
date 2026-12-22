@@ -1,0 +1,51 @@
+# A1, chapter 5, fig:spc-kirchhoff-cases. Kirchhoff's laws of spectra, a sketch not to scale, after the still
+# program figs/A1/a1-05-kirchhoff-cases.py. On the left a hot dense body with a cloud of cooler thin gas in front of
+# its lower half, as in exr:spc-kirchhoff-cloud; on the right the three strips of the still, from 380 to 700 nm: the
+# continuous spectrum, the bright lines and the dark lines of hydrogen at its four visible Balmer lines in air from
+# the NIST ASD (data/Q1/nist-h-lines). The reader moves the eye up and down. Its horizontal line of sight meets the
+# body only (a continuous spectrum), the body through the gas (an absorption spectrum) or only the gas against the
+# dark sky (an emission spectrum), and the strip that the eye sees is framed. At the start value the eye looks
+# through the gas at the body, and the strips are those of the still.
+inputs:
+  - key: h
+    label:
+      en: "Height of the eye"
+      vi: "Độ cao của mắt"
+    min: 0
+    max: 10
+    step: 0.1
+    start: 6.5
+say:
+  continuous:
+    en: "The eye looks at the hot dense body above the cloud, with no gas in the way. It sees a continuous spectrum, every colour and no lines: the first law."
+    vi: "Mắt nhìn vào vật nóng và đặc phía trên đám mây, không có khí nào chắn đường. Mắt thấy một quang phổ liên tục, đủ mọi màu và không có vạch: định luật thứ nhất."
+  absorption:
+    en: "The eye looks at the hot body through the cooler thin gas. The gas takes light out at its own wavelengths, 410, 434, 486 and 656 nm. The eye sees an absorption spectrum of dark lines: the third law."
+    vi: "Mắt nhìn vào vật nóng qua lớp khí loãng nguội hơn. Khí lấy bớt ánh sáng ở chính các bước sóng của nó, 410, 434, 486 và 656 nanômét. Mắt thấy một quang phổ hấp thụ với các vạch tối: định luật thứ ba."
+  emission:
+    en: "The eye looks at the gas below the hot body, with dark sky behind it. The gas is hot against the dark sky and gives bright lines at 410, 434, 486 and 656 nm. The eye sees an emission spectrum: the second law."
+    vi: "Mắt nhìn vào lớp khí bên dưới vật nóng, phía sau là bầu trời tối. Khí nóng hơn bầu trời tối và cho các vạch sáng ở 410, 434, 486 và 656 nanômét. Mắt thấy một quang phổ phát xạ: định luật thứ hai."
+checks:
+  # The start value: the eye looks at the hot body through the cooler gas, the bottom row of fig:spc-kirchhoff-cases
+  # and observer 1 of exr:spc-kirchhoff-cloud, whose answer is an absorption spectrum. The lines are the four visible
+  # Balmer lines in air of the caption, 656.279, 486.135, 434.0472 and 410.1734 nm (the 656, 486, 434 and 410 nm
+  # that the still program asserts).
+  - in: {}
+    out: {lamp: 1, cloud: 1, l3: 656.279, l4: 486.135, l5: 434.0472, l6: 410.1734, say: absorption}
+  # Above the cloud the eye sees only the body: the top row of fig:spc-kirchhoff-cases, and observer 3 of
+  # exr:spc-kirchhoff-cloud, whose answer is a continuous spectrum. The top of the slider is the same.
+  - in: {h: 9}
+    out: {lamp: 1, cloud: 0, say: continuous}
+  - in: {h: 10}
+    out: {lamp: 1, cloud: 0, say: continuous}
+  # Below the body the eye sees the gas against the dark sky: the middle row of fig:spc-kirchhoff-cases, and
+  # observer 2 of exr:spc-kirchhoff-cloud, whose answer is an emission spectrum. The bottom of the slider is the same.
+  - in: {h: 2}
+    out: {lamp: 0, cloud: 1, say: emission}
+  - in: {h: 0}
+    out: {lamp: 0, cloud: 1, say: emission}
+  # The edges: a line of sight that grazes the bottom of the body (5) or the top of the cloud (8) misses it.
+  - in: {h: 5}
+    out: {lamp: 0, cloud: 1, say: emission}
+  - in: {h: 8}
+    out: {lamp: 1, cloud: 0, say: continuous}

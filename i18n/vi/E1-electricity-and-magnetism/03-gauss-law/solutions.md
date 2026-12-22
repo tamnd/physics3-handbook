@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/03-gauss-law/solutions.md
-source_hash: "333253ba"
+source_hash: "bb212df0"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:gau-symmetry
 1. Bằng không tại $R/2$. Tại $2R$ điện trường là $kQ/(2R)^2 = kQ/(4R^2)$, hướng ra xa tâm nếu $Q > 0$.
-2. Thông lượng của một đường thẳng đi qua mặt bên của một hình trụ, có diện tích tăng theo $r$, nên $E \propto 1/r$. Thông lượng của một mặt phẳng đi qua hai đáy của một hộp dẹt, có diện tích không đổi theo khoảng cách, nên $E$ không đổi. Trong hình ảnh đường sức, các đường sức từ một đường thẳng chỉ toả ra theo một chiều, còn các đường sức từ một mặt phẳng không toả ra.
+2. Thông lượng của một đường thẳng đi qua mặt bên của một hình trụ, có diện tích tăng theo $r$, nên $E \propto 1/r$. Thông lượng của một mặt phẳng đi qua hai đáy của một hộp dẹt, có diện tích không đổi theo khoảng cách, nên $E$ không đổi. Trong hình ảnh đường sức, các đường sức từ một đường thẳng chỉ tỏa ra theo một chiều, còn các đường sức từ một mặt phẳng không tỏa ra.
 3. Không. Hình lập phương không có tính đối xứng nào cố định hướng của $\mathbf{E}$ và làm cho độ lớn của nó không đổi trên một mặt kín. Định luật vẫn đúng, nhưng nó không cho $E$.
 4. Gần đỉnh của lõi, ở khoảng $0{,}55R_\oplus$. Ở đó mô hình Trái Đất đồng nhất cho khoảng $0{,}55\,g_0$, còn Trái Đất có lõi đặc cho khoảng $1{,}09\,g_0$.
 :::
@@ -83,7 +83,7 @@ Số đường sức đi ra tính cả dấu là $30 - 6 = 24$. Với 12 đườ
 :::
 
 ::: answer exr:gau-off-centre
-Thông lượng không đổi. Điện trường trên mặt cầu thay đổi. Không, một mình định luật Gauss không cho điện trường đó.
+Thông lượng không đổi. Điện trường trên mặt cầu thay đổi. Không, chỉ với định luật Gauss ta không tìm được điện trường đó.
 :::
 
 ::: solution exr:gau-off-centre
@@ -107,11 +107,11 @@ Trên mặt ngoài. $\sigma = \qty{1.06e-7}{C/m^2}$, $E = \qty{1.20e4}{N/C}$ nga
 :::
 
 ::: answer exr:gau-div-plane
-$\nabla\cdot\mathbf{E} = \qty{2.0e3}{N/(C m)}$ và $\rho = \qty{1.77e-8}{C/m^3}$, như nhau tại mọi điểm. Có, tại gốc toạ độ có điện tích.
+$\nabla\cdot\mathbf{E} = \qty{2.0e3}{N/(C m)}$ và $\rho = \qty{1.77e-8}{C/m^3}$, như nhau tại mọi điểm. Có, tại gốc tọa độ có điện tích.
 :::
 
 ::: solution exr:gau-div-plane
-Theo @eq:gau-div-cartesian, $\nabla\cdot\mathbf{E} = \alpha + \beta = \qty{3.0e3}{N/(C m)} - \qty{1.0e3}{N/(C m)} = \qty{2.0e3}{N/(C m)}$, như nhau tại mọi điểm. Theo @eq:gau-differential, $\rho = \varepsilon_0(\alpha + \beta) = \qty{1.77e-8}{C/m^3}$. Điện tích trên một đơn vị thể tích không phụ thuộc vào điện trường tại một điểm, mà vào cách điện trường thay đổi gần điểm đó. Tại gốc toạ độ điện trường bằng không, và điện tích trên một đơn vị thể tích vẫn bằng giá trị ở mọi nơi khác.
+Theo @eq:gau-div-cartesian, $\nabla\cdot\mathbf{E} = \alpha + \beta = \qty{3.0e3}{N/(C m)} - \qty{1.0e3}{N/(C m)} = \qty{2.0e3}{N/(C m)}$, như nhau tại mọi điểm. Theo @eq:gau-differential, $\rho = \varepsilon_0(\alpha + \beta) = \qty{1.77e-8}{C/m^3}$. Điện tích trên một đơn vị thể tích không phụ thuộc vào điện trường tại một điểm, mà vào cách điện trường thay đổi gần điểm đó. Tại gốc tọa độ điện trường bằng không, và điện tích trên một đơn vị thể tích vẫn bằng giá trị ở mọi nơi khác.
 :::
 
 ::: answer exr:gau-edge-charge
@@ -203,9 +203,9 @@ Như ở @est:gau-earth-charge, $\sigma = \varepsilon_0 E$ và $Q = 4\pi\varepsi
 :::
 
 ::: answer exr:gau-div-point-cart
-(a) $\nabla\cdot\mathbf{E} = 0$ với $r \neq 0$. (b) Điện trường không xác định tại gốc toạ độ, nên định lí không đúng cho một miền chứa gốc toạ độ. (c) Bằng không.
+(a) $\nabla\cdot\mathbf{E} = 0$ với $r \neq 0$. (b) Điện trường không xác định tại gốc tọa độ, nên định lí không đúng cho một miền chứa gốc tọa độ. (c) Bằng không.
 :::
 
 ::: hint exr:gau-div-point-cart
-(a) $\partial r/\partial x = x/r$, nên $\partial(x/r^3)/\partial x = 1/r^3 - 3x^2/r^5$. Cộng ba số hạng và dùng $x^2 + y^2 + z^2 = r^2$. (b) Định lí divergence cần một trường có các đạo hàm liên tục trên cả miền. Hãy coi điện tích điểm là giới hạn của quả cầu nhỏ ở @fig:gau-div-point. (c) Với một miền không chứa gốc toạ độ, định lí đúng, và divergence bằng không trong miền đó.
+(a) $\partial r/\partial x = x/r$, nên $\partial(x/r^3)/\partial x = 1/r^3 - 3x^2/r^5$. Cộng ba số hạng và dùng $x^2 + y^2 + z^2 = r^2$. (b) Định lí divergence cần một trường có các đạo hàm liên tục trên cả miền. Hãy coi điện tích điểm là giới hạn của quả cầu nhỏ ở @fig:gau-div-point. (c) Với một miền không chứa gốc tọa độ, định lí đúng, và divergence bằng không trong miền đó.
 :::

@@ -6,17 +6,17 @@ title: Notes
 
 The measurements of this chapter are among the first in which people used geometry to reach beyond what they could touch. Eratosthenes worked in Alexandria in the third century BCE. His own book is lost, and we know his method from Cleomedes, who wrote some centuries later [@bowen2004]. Cleomedes also reports the measurement of Posidonius from the star Canopus, the subject of @exr:ems-posidonius.
 
-The short treatise of Aristarchus, *On the Sizes and Distances of the Sun and Moon*, survives, and Heath gives it in Greek and in English [@heath1913]. It starts from six assumptions, among them the angle of $\qty{87}{°}$ at half Moon, and derives bounds on the ratios from them with the full rigour of Greek geometry. The work of Hipparchus on the distance of the Moon is lost too. Toomer pieced it together from the reports of Ptolemy and Pappus [@toomer1974].
+The short treatise of Aristarchus, *On the Sizes and Distances of the Sun and Moon*, survives, and Heath gives it in Greek and in English [@heath1913]. It starts from six assumptions, among them the angle of $\qty{87}{°}$ at half Moon. From them it derives bounds on the ratios with the full rigour of Greek geometry. The work of Hipparchus on the distance of the Moon is lost too. Toomer pieced it together from the reports of Ptolemy and Pappus [@toomer1974].
 
-The distances of the Greeks held for almost two thousand years. Van Helden follows the story from Aristarchus to Halley [@vanhelden1985]. The distance of the Sun stayed near 1200 radii of the Earth until telescopes and the parallax of Mars in the 1670s showed that it is about twenty times larger.
+The distances of the Greeks held for almost two thousand years. Van Helden follows the story from Aristarchus to Halley [@vanhelden1985]. The distance of the Sun stayed near 1200 radii of the Earth until the 1670s. Then telescopes and the parallax of Mars showed that it is about twenty times larger.
 
 The slow change of the day shows in old eclipses. The records of Babylon, China, the Arab world and Europe give the mean rate of $\qty{1.8}{ms}$ a century [@stephenson2016]. John Wells read the days of the Devonian year from the growth lines of corals in 1963 [@wells1963].
 
 ## Uses today
 
-Every eclipse of this century has been computed in advance, with a map of its path. The NASA eclipse web site lists them with maps and times [@espenak2026]. The same orbits and the same geometry of shadows as in @sec:ems-eclipses run in these programs, with a better shape of the Earth and the edge of the Moon.
+Every eclipse of this century has been computed in advance, with a map of its path. The NASA eclipse web site lists them with maps and times [@espenak2026]. These programs use the same orbits and the same geometry of shadows as @sec:ems-eclipses. They add a better shape for the Earth and for the edge of the Moon.
 
-Tide tables add the waves of the Moon and the Sun of @eq:ems-tide-sum, and dozens of smaller waves, with amplitudes and phases fitted to the record of each port. The tables give the high spring tides near a perigee, as in January 2027, months ahead.
+Tide tables add the waves of the Moon and the Sun of @eq:ems-tide-sum and dozens of smaller waves. Their amplitudes and phases are fitted to the record of each port. The tables give the high spring tides near a perigee, as in January 2027, months ahead.
 
 Lunar laser ranging maps the orbit of the Moon. The timings fix the orbit to centimetres and less, and give the tidal rates of the orbit and of the day [@williams2016]. The size of the Earth of @sec:ems-size-of-earth is now measured by satellites. The reference ellipsoid of GPS has the equatorial radius \const{R_E}.
 
