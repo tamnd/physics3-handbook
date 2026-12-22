@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về lực ma sát
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/06-frc-misconceptions.md
-source_hash: "00000000"
+source_hash: "35fe5dd3"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Ngày nào ta cũng cảm thấy lực ma sát, nhưng không bao giờ nhìn thấy nó. Ta chỉ thấy việc nó làm: cái hộp không nhúc nhích, ô tô dừng lại, quyển sách nằm yên trên mặt dốc. Phần lớn các ý sai về lực ma sát coi nó là lực cố định, luôn ngược hướng chuyển động. Mỗi khung dưới đây nêu một ý sai, đưa ra bằng chứng phản bác, và chỉ tới mục giải quyết nó.
 
 ::: misconception mis:frc-opposes-motion (Lực ma sát luôn ngược hướng chuyển động)
-"Lực ma sát luôn hướng ra sau, ngược với hướng vật chuyển động." Chương 8 đã cho thấy ý này sai với bàn chân của người đi bộ, @mis:trd-friction-opposes. Quyển sách đứng yên trên tấm ván nghiêng không hề chuyển động. Vậy mà lực ma sát của tấm ván lên nó hướng lên dốc, @fig:frc-mis-direction (a). Thùng hàng trên thùng xe phẳng của xe tải đang tăng tốc chuyển động tới trước cùng xe tải. Lực ma sát của thùng xe lên thùng hàng cũng hướng tới trước, và chính lực này làm thùng hàng tăng tốc, @fig:frc-mis-direction (b). Trên thùng xe phủ băng trơn, thùng hàng sẽ tụt lại và trượt ra sau dọc theo thùng xe. Bánh chủ động của ô tô hay xe đạp cũng cho thấy như vậy: lực ma sát của mặt đường lên nó hướng tới trước, @fig:frc-wheel-friction. Nhiều sinh viên vật lí không biết lực ma sát tác dụng thế nào lên bánh xe đang lăn [@rimoldini2005]. Quy tắc đúng là: lực ma sát chống lại sự trượt của hai bề mặt lên nhau. Để tìm hướng của nó trên một vật, hãy hình dung hai bề mặt hoàn toàn không có ma sát. Lực ma sát ngược với hướng mà vật khi đó sẽ trượt trên bề mặt kia.
+"Lực ma sát luôn hướng ra sau, ngược với hướng vật chuyển động." Chương 8 đã cho thấy ý này sai với bàn chân người đi bộ, @mis:trd-friction-opposes. Quyển sách đứng yên trên tấm ván nghiêng không hề chuyển động. Vậy mà lực ma sát của tấm ván lên nó hướng lên dốc, @fig:frc-mis-direction (a). Thùng hàng trên thùng xe phẳng của xe tải đang tăng tốc chuyển động tới trước cùng xe tải. Lực ma sát của thùng xe lên thùng hàng cũng hướng tới trước, và chính lực này làm thùng hàng tăng tốc, @fig:frc-mis-direction (b). Trên thùng xe phủ băng trơn, thùng hàng sẽ tụt lại và trượt ra sau dọc theo thùng xe. Bánh chủ động của ô tô hay xe đạp cũng cho thấy như vậy: lực ma sát của mặt đường lên nó hướng tới trước, @fig:frc-wheel-friction. Nhiều sinh viên vật lí không biết lực ma sát tác dụng thế nào lên bánh xe đang lăn [@rimoldini2005]. Quy tắc đúng là: lực ma sát chống lại sự trượt của hai bề mặt lên nhau. Để tìm hướng của nó trên một vật, hãy hình dung hai bề mặt hoàn toàn không có ma sát. Lực ma sát ngược với hướng mà vật khi đó sẽ trượt trên bề mặt kia.
 :::
 
 ::: figure fig:frc-mis-direction {fig=s14-10-mis-direction width=1}

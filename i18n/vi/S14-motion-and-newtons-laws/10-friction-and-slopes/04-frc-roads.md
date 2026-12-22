@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát trên mặt đường
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/04-frc-roads.md
-source_hash: "00000000"
+source_hash: "61e6a42c"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Mặt đường đẩy lốp theo hướng nào? Điều đó phụ thuộc vào
 
 Ở bánh chủ động, động cơ làm bánh xe quay, @fig:frc-wheel-friction (a). Đáy lốp đẩy mặt đường về phía sau, như bàn chân của người đi bộ (@sec:trd-walking). Nếu không có ma sát, lốp sẽ quay tít và trượt ra sau trên mặt đường. Thay vào đó, theo định luật 3, mặt đường đẩy lốp tới trước, và lực ma sát hướng tới trước này làm ô tô tăng tốc. Đó là lực ma sát nghỉ, vì lốp không trượt.
 
-Ở bánh đang phanh, phanh làm bánh quay chậm lại, @fig:frc-wheel-friction (b). Giờ đáy lốp có xu hướng trượt tới trước trên mặt đường. Lực ma sát nghỉ của mặt đường lên lốp hướng ra sau, và lực này làm ô tô chậm lại. Vậy lực ma sát hướng tới trước ở bánh này và hướng ra sau ở bánh kia, trong khi ô tô đều chuyển động tới trước. Trong mỗi trường hợp, lực ma sát ngược hướng với sự trượt sẽ xảy ra nếu không có nó, chứ không ngược hướng chuyển động của ô tô.
+Ở bánh đang phanh, phanh làm bánh quay chậm lại, @fig:frc-wheel-friction (b). Giờ đáy lốp có xu hướng trượt tới trước trên mặt đường. Lực ma sát nghỉ của mặt đường lên lốp hướng ra sau, và lực này làm ô tô chậm lại. Vậy lực ma sát hướng tới trước ở bánh này và hướng ra sau ở bánh kia, dù ô tô đều đi tới trước. Trong mỗi trường hợp, lực ma sát ngược với sự trượt sẽ xảy ra nếu không có nó. Nó không ngược hướng chuyển động của ô tô.
 
 ::: figure fig:frc-wheel-friction {fig=s14-10-wheel-friction width=1}
 Lực ma sát của mặt đường lên lốp khi ô tô chuyển động sang phải. (a) Động cơ làm bánh xe quay. (b) Phanh làm bánh xe quay chậm lại. Hãy so sánh hướng của lực ma sát với hướng chuyển động.
@@ -42,9 +42,9 @@ Bánh bị bó cứng còn gây nguy hiểm thứ hai. Lực ma sát lên lốp 
 
 ## Phanh tốt nhất trên đường nằm ngang
 
-Xét ô tô khối lượng $m$ phanh trên đường nằm ngang, @fig:frc-braking-fbd. Ô tô không có gia tốc hướng lên hay xuống, nên phản lực pháp tuyến của mặt đường lên bốn lốp cộng lại bằng trọng lượng: tổng cộng $F_N = mg$. Khi ô tô phanh, các lốp trước ép mạnh hơn và các lốp sau ép nhẹ hơn, nhưng tổng vẫn là $mg$. Dọc theo mặt đường, gọi $a$ là độ lớn của gia tốc hãm. Khi phanh tốt nhất, mỗi lốp cho lực ma sát nghỉ cực đại của nó. Vậy lực ma sát của mặt đường cộng lại bằng $\mu_s F_N = \mu_s m g$. Định luật 2 (@law:snd-second-law) cho $\mu_s m g = m a$. Khối lượng bị triệt tiêu:
+Xét ô tô khối lượng $m$ phanh trên đường nằm ngang, @fig:frc-braking-fbd. Ô tô không có gia tốc hướng lên hay xuống. Vì vậy phản lực pháp tuyến của mặt đường lên bốn lốp cộng lại bằng trọng lượng, $F_N = mg$. Khi ô tô phanh, các lốp trước ép mạnh hơn và các lốp sau ép nhẹ hơn, nhưng tổng vẫn là $mg$. Dọc theo mặt đường, gọi $a$ là độ lớn của gia tốc hãm. Khi phanh tốt nhất, mỗi lốp cho lực ma sát nghỉ cực đại của nó. Vậy lực ma sát của mặt đường cộng lại bằng $\mu_s F_N = \mu_s m g$. Định luật 2 (@law:snd-second-law) cho $\mu_s m g = m a$. Khối lượng bị triệt tiêu:
 $$ a = \mu_s g. $$ {#eq:frc-braking}
-Với bánh bị bó cứng, $\mu_k$ thay cho $\mu_s$. Quy tắc này đúng trên đường nằm ngang khi mọi lốp có cùng hệ số ma sát và lực cản của không khí nhỏ so với lực ma sát. Hệ số ma sát cũng phải không đổi ở mọi tốc độ, như mô hình của @sec:frc-friction nói. Khi đó gia tốc hãm không đổi cho tới khi xe dừng, và quãng đường phanh là $v^2/(2a)$ (@sec:acc-stopping). Ô tô nặng và ô tô nhẹ có cùng loại lốp, trên cùng mặt đường, dừng lại trong cùng một quãng đường.
+Với bánh bị bó cứng, $\mu_k$ thay cho $\mu_s$. Quy tắc này đúng trên đường nằm ngang, khi mọi lốp có cùng hệ số ma sát. Lực cản của không khí cũng phải nhỏ so với lực ma sát. Hệ số ma sát cũng phải không đổi ở mọi tốc độ, như mô hình của @sec:frc-friction nói. Khi đó gia tốc hãm không đổi cho tới khi xe dừng, và quãng đường phanh là $v^2/(2a)$ (@sec:acc-stopping). Ô tô nặng và ô tô nhẹ có cùng loại lốp, trên cùng mặt đường, dừng lại trong cùng một quãng đường.
 
 ::: figure fig:frc-braking-fbd {fig=s14-10-braking-fbd width=1}
 Ô tô phanh trên đường nằm ngang, với mức tốt nhất mà mặt đường cho phép. (a) Ô tô chuyển động sang phải, và gia tốc của nó hướng sang trái. (b) Giản đồ lực của ô tô, vẽ theo tỉ lệ với $a/g = 0{,}67$. Hãy so sánh lực ma sát của mặt đường với trọng lượng.
@@ -84,7 +84,7 @@ Nước trên mặt đường làm giảm lực ma sát giữa lốp và mặt �
 | quãng đường dừng xe (m) | 70,9 | 92,3 | 104,2 | 145,8 |
 
 ::: figure fig:frc-braking {fig=s14-10-braking width=1 interactive=frc-braking}
-Quãng đường dừng xe của ô tô ở 70 mph trong bốn trường hợp, tính từ @eq:frc-braking với các hệ số ma sát của cao su trên bê tông. Mỗi thanh gồm quãng đường phản xạ (màu xám) và quãng đường phanh (tô đậm). Thanh trên cùng là quãng đường dừng xe của Bộ luật Giao thông Đường bộ Anh. Hãy so sánh bánh bị bó cứng với bánh lăn, và đường ướt với đường khô.
+Quãng đường dừng xe của ô tô ở 70 mph trong bốn trường hợp. Chúng được tính từ @eq:frc-braking với hệ số ma sát của cao su trên bê tông. Mỗi thanh gồm quãng đường phản xạ (màu xám) và quãng đường phanh (tô đậm). Thanh trên cùng là quãng đường dừng xe của Bộ luật Giao thông Đường bộ Anh. Hãy so sánh bánh bị bó cứng với bánh lăn, và đường ướt với đường khô.
 :::
 
 Bánh bị bó cứng thêm hơn \qty{20}{m} trên đường khô và hơn \qty{40}{m} trên đường ướt. Quy tắc 227 của Bộ luật nói rằng khi trời ướt, quãng đường dừng xe sẽ dài ít nhất gấp đôi so với trên đường khô [@dft-highway-code-weather]. Với các giá trị ở giữa của bảng, quãng đường phanh tăng khoảng 1,7 lần. Với các đầu dưới của khoảng đường ướt, 0,5 và 0,3, nó tăng 2,0 lần với bánh lăn và 2,3 lần với bánh bị bó cứng. Quãng đường phản xạ giữ nguyên, nên quãng đường dừng xe tăng ít hơn. Ở đây Bộ luật cũng nghiêng về phía an toàn.

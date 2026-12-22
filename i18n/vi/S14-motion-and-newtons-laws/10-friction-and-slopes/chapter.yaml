@@ -6,6 +6,6 @@ sims: []
 data: [highway-code-stopping]
 sources: [ling2016, persson2000, bowden2001, dft-highway-code, dft-highway-code-weather, rimoldini2005, staacks2018, sokoloff1997, hestenes1992, hutchings2016, feynman1963]
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/chapter.yaml
-source_hash: "00000000"
+source_hash: "46479162"
 translator: agent
 reviewed_by: ""

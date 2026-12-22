@@ -73,7 +73,7 @@ phbFigure("frc-slope", (function () {
       out.push(ln("line", 6, Y0, 236, Y0));
       for (k = 0; k < 19; k++) out.push(ln("tick", 12 + 12 * k, Y0, 6 + 12 * k, Y0 + 6));
       if (h > TOL) out.push(poly("ground", [[X0, Y0], [tx0, Y0], [tx0, ty0]]));
-      if (h > 0.04) out.push(tx("lab", tx0 + 6, Y0 - S * h / 2 + 4, '<tspan class="it">h</tspan>', "start"));
+      if (h > 0.04) out.push(tx("lab", tx0 + 6, Y0 - 0.3 * S * h + 4, '<tspan class="it">h</tspan>', "start"));
       out.push(tx("lab", X0 + 0.3 * S * d, Y0 + 19, '<tspan class="it">d</tspan>'));
       // the block, its base at 0.7 of the way up the slope, as in the still
       var bx = X0 + AT * S * ux, by = Y0 + AT * S * uy;
@@ -95,7 +95,10 @@ phbFigure("frc-slope", (function () {
       out.push(arrow("vel", cx, cy, px, py, THIN), arrow("vel", cx, cy, qx, qy, THIN));
       out.push(arrow("vel", cx, cy, gx, gy, WIDE));
       if (m.par * K > 6) out.push(tx("lab", px - 6, py + 4, Fs("∥"), "end"));
-      out.push(tx("lab", qx + 7, qy + (h > 0.5 ? 0 : 8), Fs("⊥"), "start"));
+      // F_perp: right of its tip on a gentle slope; on a steeper one under the tip, or right of the side h
+      if (h <= 0.5) out.push(tx("lab", qx + 7, qy + 8, Fs("⊥"), "start"));
+      else if (qx + 16 < tx0 - 2) out.push(tx("lab", qx + 1, qy + 16, Fs("⊥"), "start"));
+      else out.push(tx("lab", tx0 + 5, qy + 4, Fs("⊥"), "start"));
       out.push(tx("lab", gx + 5, gy + 12, Fs("g"), "start"));
       out.push(tx(slips ? "lab a" : "lab", 236, 22, slips ? NAMES.slides[vi] : NAMES.rests[vi], "end"));
       // the graph: F_par = F_g h / L and the limit mu_s F_N = mu_s F_g d / L against h

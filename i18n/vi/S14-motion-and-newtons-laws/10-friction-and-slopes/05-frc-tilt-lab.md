@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: khi nào vật trượt?"
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/05-frc-tilt-lab.md
-source_hash: "00000000"
+source_hash: "f645610e"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,11 +37,11 @@ Nâng tấm ván từ từ, phía trên bề mặt mềm như tấm thảm hay c
 :::
 :::
 
-Hãy viết dự đoán trước, trước lần trượt đầu tiên. Ở những lớp học sinh viết dự đoán trước mỗi thí nghiệm ngắn về lực và chuyển động, các em học được nhiều hơn so với giờ giảng thông thường [@sokoloff1997].
+Hãy viết dự đoán trước, trước lần trượt đầu tiên. Có những lớp học mà học sinh viết dự đoán trước mỗi thí nghiệm ngắn về lực và chuyển động. Ở đó các em học được nhiều hơn so với giờ giảng thông thường [@sokoloff1997].
 
 ## Kết quả
 
-Các số đọc trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy bài thực hành này cho kết quả ra sao. Máy lấy tấm ván dài \qty{1.000}{m}. Với bìa sách, máy lấy hệ số ma sát 0,35 trên gỗ, 0,45 trên giấy và 0,60 trên vải, các giá trị điển hình của những bề mặt này. Từ lần trượt này sang lần khác, máy thay đổi hệ số ma sát khoảng 0,015, như bề mặt thật thay đổi theo từng chỗ. Máy cộng vào mỗi số đọc $h$ và $d$ độ phân tán khoảng \qty{2}{mm}. Số đọc của chính bạn sẽ khác.
+Các số đọc trong mục này là số đọc mô phỏng. Máy tính tạo ra chúng để cho thấy bài thực hành này cho kết quả ra sao. Máy lấy tấm ván dài \qty{1.000}{m}. Với bìa sách, máy lấy hệ số ma sát 0,35 trên gỗ, 0,45 trên giấy và 0,60 trên vải. Đó là các giá trị điển hình của những bề mặt này. Từ lần trượt này sang lần khác, máy thay đổi hệ số ma sát khoảng 0,015, như bề mặt thật thay đổi theo từng chỗ. Máy cộng vào mỗi số đọc $h$ và $d$ độ phân tán khoảng \qty{2}{mm}. Số đọc của chính bạn sẽ khác.
 
 Bảng thứ nhất cho năm lần trượt trên mặt gỗ trần. Mỗi cặp số đọc đều qua phép kiểm tra ở bước 4: $\sqrt{h^2 + d^2}$ nằm trong khoảng từ \qty{0.997}{m} tới \qty{1.000}{m}.
 
@@ -51,7 +51,7 @@ Bảng thứ nhất cho năm lần trượt trên mặt gỗ trần. Mỗi cặp
 | $d$ (m) | 0,951 | 0,946 | 0,940 | 0,940 | 0,943 |
 | $h/d$ | 0,326 | 0,336 | 0,361 | 0,354 | 0,349 |
 
-Năm tỉ số trên gỗ không bằng nhau. Tỉ số nào là $\mu_s$? Không tỉ số riêng lẻ nào cả: trung bình của năm tỉ số là giá trị tốt nhất, và nửa khoảng biến thiên của chúng cho độ bất định, @ex:frc-lab-mu.
+Năm tỉ số trên gỗ không bằng nhau. Tỉ số nào là $\mu_s$? Không tỉ số riêng lẻ nào cả. Trung bình của năm tỉ số là giá trị tốt nhất, và nửa khoảng biến thiên của chúng cho độ bất định, @ex:frc-lab-mu.
 
 Bảng thứ hai cho tỉ số $h/d$ của cả bốn loạt, với trung bình và kết quả của mỗi loạt.
 

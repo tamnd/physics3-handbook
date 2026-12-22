@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/notes.md
-source_hash: "00000000"
+source_hash: "3c1dc7cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Lực ma sát không phải lúc nào cũng gây phiền toái. Giày, lốp xe 
 
 ## Sách khác
 
-- Cuốn sách miễn phí của OpenStax trình bày lực ma sát ở Mục 6.2, với bảng hệ số ma sát và mặt dốc tính bằng góc [@ling2016].
+- Sách miễn phí của OpenStax trình bày lực ma sát ở Mục 6.2. Sách có bảng hệ số ma sát và tính mặt dốc bằng góc [@ling2016].
 - Các bài giảng Feynman bàn về lực ma sát ở Mục 12-2. Feynman giải thích vì sao các quy tắc đơn giản chỉ đúng gần đúng, và vì sao khó hiểu lực ma sát từ các nguyên tử [@feynman1963].
 
 ## Thảo luận
