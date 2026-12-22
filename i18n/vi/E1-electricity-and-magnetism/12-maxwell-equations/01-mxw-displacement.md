@@ -118,7 +118,7 @@ Từ trường của Trái Đất, khoảng \qty{50}{\mu T}, lớn hơn 25 000 l
 Trong mạch điện thực, hiệu điện thế không tăng với tốc độ cố định. Hãy nạp tụ điện của @ex:mxw-one-nanofarad từ một pin \qty{10}{V} qua một điện trở \qty{10}{k\ohm}. Hằng số thời gian là $\tau = \qty{10}{k\ohm} \times \qty{0.99}{nF} = \qty{9.9}{\mu s}$, và hiệu điện thế bắt đầu tăng với tốc độ $\qty{10}{V}/\qty{9.9}{\mu s} = \qty{1.0e6}{V/s}$, đúng tốc độ của ví dụ. @fig:mxw-rc cho thấy dòng điện dịch trong khe bằng dòng điện trong dây ở mọi thời điểm. Cả hai giảm về không khi tụ điện đầy, và từ trường giữa hai bản giảm theo chúng.
 
 ::: figure fig:mxw-rc {fig=e1-12-rc width=1}
-Tụ điện của @ex:mxw-one-nanofarad, được nạp từ một pin qua một điện trở. (a) Tiếp tuyến nét đứt ở lúc bắt đầu đạt tới hiệu điện thế của pin sau một hằng số thời gian $\tau$. (b) Hãy nhìn các chấm tròn: dòng điện dịch $C\,\mathrm{d}V/\mathrm{d}t$ trong khe nằm trên đường cong của dòng điện trong dây ở mọi thời điểm, và cả hai cùng giảm.
+Tụ điện của @ex:mxw-one-nanofarad, được nạp từ một pin qua một điện trở. (a) Tiếp tuyến nét đứt ở lúc bắt đầu đạt tới hiệu điện thế của pin sau một hằng số thời gian $\tau$. (b) Hãy nhìn các vòng tròn: dòng điện dịch $C\,\mathrm{d}V/\mathrm{d}t$ trong khe nằm trên đường cong của dòng điện trong dây ở mọi thời điểm, và cả hai cùng giảm.
 :::
 
 Khó đo được một từ trường cỡ vài nanôtesla bên cạnh từ trường của Trái Đất, nên phép kiểm tra trực tiếp phải làm thật cẩn thận.

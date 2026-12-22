@@ -9,7 +9,7 @@ Sound is a wave of the air and a wave on a string is a wave of the string, so it
 :::
 
 ::: misconception mis:emw-out-of-phase (In a plane wave, E and B are out of phase)
-The picture of a pendulum, with the energy going back and forth between $\mathbf{E}$ and $\mathbf{B}$, is wrong for a wave that moves. In a plane wave in vacuum (@sec:emw-plane-waves), $B = E/c$ at every point and every time (@eq:emw-b-equals-e-over-c): the two fields are zero together and largest together, and the energy moves forward with the wave. The fields are a quarter period apart only in a standing wave (@exr:emw-standing), which is two waves that move in opposite directions.
+The picture of a pendulum, with the energy going back and forth between $\mathbf{E}$ and $\mathbf{B}$, is wrong for a wave that moves. In a plane wave in vacuum (@sec:emw-plane-waves), $B = E/c$ at every point and every time (@eq:emw-b-equals-e-over-c): the two fields are zero together and largest together, and the energy moves forward with the wave. In a standing wave the fields are a quarter period apart (@exr:emw-standing), but a standing wave is two waves that move in opposite directions.
 :::
 
 ::: misconception mis:emw-no-momentum (A wave carries energy but no momentum)
