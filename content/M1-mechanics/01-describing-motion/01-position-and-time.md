@@ -36,7 +36,7 @@ The source gives an uncertainty of \qty{0.02}{s} for each time. Note that Bolt d
 The position of Usain Bolt at each \qty{10}{m} mark of the \qty{100}{m} final in Berlin, 2009, against the time from the gun [@graubner2011]. The bars show the uncertainty of \qty{0.02}{s} on each time. The arrow marks the start of his motion, \qty{0.146}{s} after the gun.
 :::
 
-Read the graph before you compute anything. Near the start the points climb slowly, then they climb faster, and after about \qty{5}{s} they lie close to a straight line. The table says the same in numbers: Bolt covers the first \qty{10}{m} in \qty{1.88}{s}, and each later \qty{10}{m} in less than \qty{1}{s}. So he speeds up and then runs at a steady rate, and @sec:velocity says how fast that is.
+Read the graph before you compute anything. Near the start the points climb slowly, then they climb faster, and after about \qty{5}{s} they lie close to a straight line. The table says the same in numbers: Bolt covers the first \qty{10}{m} in \qty{1.88}{s}, and each later \qty{10}{m} in \qty{1}{s} or less. So he speeds up and then runs at a steady rate, and @sec:velocity says how fast that is.
 
 You may want to join the points with a smooth curve and read the position between them. But the table says where Bolt was at eleven instants and no more, so between them a curve is a guess. The guess is good here, because a runner cannot change his rate all at once.
 

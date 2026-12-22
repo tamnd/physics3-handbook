@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/01-describing-motion/notes.md
-source_hash: "35c44f98"
+source_hash: "40b55ee8"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Quả bóng ném xiên vừa đi lên vừa đi về phía trước, nên một 
 
 - **Chiếc điện thoại trong túi bạn.** Gia tốc kế của nó là một khối nhỏ gắn trên lò xo, được cắt từ silicon. Khi điện thoại có gia tốc, khối này dịch đi một chút và làm thay đổi một điện dung. Ứng dụng phyphox lấy số liệu của gia tốc kế, cùng với micrô và khí áp kế, và xuất ra các số liệu [@staacks2018].
 - **Dẫn đường không cần bản đồ.** Máy bay, tàu thủy, tàu ngầm và tàu vũ trụ mang theo gia tốc kế và con quay hồi chuyển, và lấy tích phân bản ghi của chúng hai lần. Vì tích phân như vậy bị trôi, chúng phải hiệu chỉnh vị trí theo vệ tinh hoặc theo các vì sao.
-- **An toàn trong ô tô.** Gia tốc kế của túi khí ghi nhận gia tốc âm lớn của một vụ va chạm và bung túi khí trong vòng vài mili giây.
+- **An toàn trong ô tô.** Gia tốc kế của túi khí ghi nhận gia tốc rất lớn của một vụ va chạm và bung túi khí trong vòng vài mili giây.
 - **Đo g.** Một trọng lực kế tuyệt đối thả một gương rơi trong chân không và đo thời gian rơi của nó bằng laser. Nó đo $g$ với độ chính xác khoảng một phần $10^{8}$ hoặc tốt hơn, đủ để thấy mặt đất nâng lên và hạ xuống theo thủy triều và để tìm đá đặc hay hang rỗng dưới mặt đất.
 - **Thể thao.** Thời gian từng chặng lấy từ video và laser, như cuộc chạy của Bolt trong chương này [@graubner2011], cho thấy vận động viên tăng tốc độ và mất tốc độ ở đâu. Helene và Yamashita khớp một mô hình của lực và công suất với cùng cuộc đua này [@helene2010].
 
