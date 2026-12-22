@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-03-column-sum.py in Vietnamese.
+'force': 'lực'
+'length': 'độ dài'
+'energy': 'năng lượng'
+'time': 'thời gian'
+'power': 'công suất'
+'Five groups of three bars in a row, for L, M and T, with signs between them: force 1, 1, minus 2, times length 1, 0, 0, equals energy 2, 1, minus 2, divided by time 0, 0, 1, equals power 2, 1, minus 3. The groups of the energy and the power are in the accent; the force, the length and the time are grey.': 'Năm nhóm ba thanh xếp thành một hàng, cho L, M và T, với các dấu phép tính giữa chúng: lực 1, 1, trừ 2, nhân với độ dài 1, 0, 0, bằng năng lượng 2, 1, trừ 2, chia cho thời gian 0, 0, 1, bằng công suất 2, 1, trừ 3. Các nhóm của năng lượng và công suất có màu nhấn; lực, độ dài và thời gian có màu xám.'

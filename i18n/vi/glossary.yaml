@@ -89,6 +89,20 @@ entries:
     vi: phân tích thứ nguyên
     home: F1
     source: university textbooks
+  - en: base quantity
+    vi: đại lượng cơ bản
+    home: F1
+    source: GDPT 2018
+    note: one of the seven quantities of the SI from which the others are made
+  - en: dimensional homogeneity
+    vi: tính đồng nhất thứ nguyên
+    home: F1
+    source: university textbooks
+    note: the rule that each term of an equation has one dimension
+  - en: dimensionless quantity
+    vi: đại lượng không thứ nguyên
+    home: F1
+    source: university textbooks
   # M1, motion and its laws
   - en: particle
     vi: chất điểm
