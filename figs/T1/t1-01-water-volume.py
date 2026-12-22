@@ -41,4 +41,4 @@ def water_volume(c):
     f.point(0, vol(0), r=2.0)
     f.point(lo, vol(0), r=2.0)
     f.point(TMIN, vol(TMIN), color="accent", r=2.2)
-    c.label(f(TMIN, vol(TMIN)), r"3.98\,^\circ\mathrm{C}", pos="below", gap=3)
+    c.label(f(TMIN, vol(TMIN)), r"3.98\,^\circ\mathrm{C}", pos="above", gap=4)

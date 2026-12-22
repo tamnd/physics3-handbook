@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.97pt" height="164.54pt" viewBox="0 0 281.97 164.54">
 <!-- figure t1-01-water-volume from figs/T1/t1-01-water-volume.py, function water_volume; fig:tem-water-volume -->
-<metadata id="m3-figure">{"name": "t1-01-water-volume", "source": "figs/T1/t1-01-water-volume.py", "function": "water_volume", "labels": ["fig:tem-water-volume"], "sha256": "f7cc0eef5083a24f0aac6acae1f7d9788a3608dd9cce6c14a0b02c3219faf03d", "alt": "A graph of the volume of one gram of water in cubic centimetres, from 1.0000 to 1.0005, against the temperature from 0 to 12 degrees Celsius. The curve falls from 1.00016 at 0 degrees to a minimum of 1.00003 at 3.98 degrees, and rises again to 1.0005 at 12 degrees. A dashed level line joins the points at 0 and near 8 degrees, which have the same volume."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-water-volume", "source": "figs/T1/t1-01-water-volume.py", "function": "water_volume", "labels": ["fig:tem-water-volume"], "sha256": "19af29ecc133cdee3dfa3e89eb242d68ea269afe419212d703b8cf183e3a7bea", "alt": "A graph of the volume of one gram of water in cubic centimetres, from 1.0000 to 1.0005, against the temperature from 0 to 12 degrees Celsius. The curve falls from 1.00016 at 0 degrees to a minimum of 1.00003 at 3.98 degrees, and rises again to 1.0005 at 12 degrees. A dashed level line joins the points at 0 and near 8 degrees, which have the same volume."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,15 +210,15 @@
 <use xlink:href="#glyph-1-2" x="59.711" y="10.464"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="87.095" y="155.271"/>
-<use xlink:href="#glyph-1-5" x="91.253" y="155.271"/>
-<use xlink:href="#glyph-1-6" x="93.22" y="155.271"/>
-<use xlink:href="#glyph-1-7" x="97.378" y="155.271"/>
+<use xlink:href="#glyph-1-4" x="87.095" y="138.948"/>
+<use xlink:href="#glyph-1-5" x="91.253" y="138.948"/>
+<use xlink:href="#glyph-1-6" x="93.22" y="138.948"/>
+<use xlink:href="#glyph-1-7" x="97.378" y="138.948"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="103.026" y="151.917"/>
+<use xlink:href="#glyph-2-0" x="103.026" y="135.595"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="105.609" y="155.271"/>
+<use xlink:href="#glyph-3-0" x="105.609" y="138.948"/>
 </g>
 </svg>

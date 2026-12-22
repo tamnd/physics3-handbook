@@ -8,7 +8,7 @@ The words "hot" and "cold" are older than physics, and each of us has a sense fo
 
 In 1690 John Locke described a test that anyone can do [@locke1690, Book 2, Chapter 8]. Fill three bowls with water: hot water on the left, cold water on the right and water at room temperature in the middle. Put the left hand in the hot bowl and the right hand in the cold one for a minute. Then put both hands in the middle bowl. The water feels cold to the left hand and warm to the right hand at the same moment (@fig:tem-three-bowls). One bowl of water cannot be warm and cold at once, so the hands are not reporting a property of the water. Each hand reports how its own skin is changing.
 
-::: figure fig:tem-three-bowls {fig=t1-01-three-bowls width=0.8}
+::: figure fig:tem-three-bowls {fig=t1-01-three-bowls width=1}
 Locke's test with three bowls. (a) The left hand rests in hot water, the right hand in cold water. (b) Both hands go into the middle bowl at room temperature. The middle water feels cold to the left hand, which loses energy to it, and warm to the right hand, which gains energy from it.
 :::
 

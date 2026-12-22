@@ -8,7 +8,7 @@ from the left hand into the water, and from the water into the right hand. Not t
 
 import math
 
-from phb.figlib import WIDE, figure, style, tint
+from phb.figlib import FULL, figure, style, tint
 
 BOWLS = [(-1.25, "hot", "series2"), (0.0, "room", "muted"), (1.25, "cold", "series1")]
 W, H = 0.5, 0.42                  # the half width and the depth of a bowl
@@ -36,7 +36,7 @@ def hand(c, x, tilt=0.0):
     c.path([(x + 0.07, 0.08), (x + 0.07 + tilt, 0.75)], color="ink", width=style.VECTOR)
 
 
-@figure("t1-01-three-bowls", size=(WIDE, 2.9), panels=2, cols=1, alt=ALT)
+@figure("t1-01-three-bowls", size=(FULL, 1.9), panels=2, alt=ALT)
 def three_bowls(a, b):
     for c in (a, b):
         for x, name, col in BOWLS:
@@ -51,6 +51,6 @@ def three_bowls(a, b):
     hand(b, 0.17, tilt=0.45)
     b.arrow((-0.28, -0.12), (-0.46, -0.12), color="series2", width=style.VECTOR)
     b.arrow((0.46, -0.12), (0.28, -0.12), color="series2", width=style.VECTOR)
-    b.text((-0.62, 0.75), "feels cold", pos="above", gap=2, size="footnotesize")
-    b.text((0.62, 0.75), "feels warm", pos="above", gap=2, size="footnotesize")
+    b.text((-0.62, 0.75), "feels cold", pos="above left", gap=2, size="footnotesize")
+    b.text((0.62, 0.75), "feels warm", pos="above right", gap=2, size="footnotesize")
     b.caption = "both hands in the middle bowl"

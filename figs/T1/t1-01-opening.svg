@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.71pt" height="184.99pt" viewBox="0 0 316.71 184.99">
 <!-- figure t1-01-opening from figs/T1/t1-01-opening.py, function opening; fig:tem-opening -->
-<metadata id="m3-figure">{"name": "t1-01-opening", "source": "figs/T1/t1-01-opening.py", "function": "opening", "labels": ["fig:tem-opening"], "sha256": "b93aedfb1572422d1a31e8bc3114b42eda3fde8a5dca817180c2730f6d4c0748", "alt": "A cup of warm water, drawn not to scale, with three thermometers in it. On the left a glass bulb of gas sits in the water, joined by a thin tube to a gauge that reads 50.00 degrees Celsius. In the middle a platinum sensor, a thin rod with a coil at its tip, is wired to a meter that reads 50.37 degrees Celsius. On the right a thermocouple, two wires of different metals joined at their tips in the water, is wired to a meter that reads 49.39 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-opening", "source": "figs/T1/t1-01-opening.py", "function": "opening", "labels": ["fig:tem-opening"], "sha256": "6527f5e718c4130c760cf71c69594c4b238161bfc057eef2b46916e0976d688c", "alt": "A cup of warm water, drawn not to scale, with three thermometers in it. On the left a glass bulb of gas sits in the water, joined by a thin tube to a gauge that reads 50.00 degrees Celsius. In the middle a platinum sensor, a thin rod with a coil at its tip, is wired to a meter that reads 50.37 degrees Celsius. On the right a thermocouple, two wires of different metals joined at their tips in the water, is wired to a meter that reads 49.39 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -22,7 +22,7 @@ Hãy vẽ đường thẳng cho ba bầu khí với các lượng khí nạp kh�
 **Độ không tuyệt đối** là nhiệt độ $T = 0$ của thang khí lí tưởng, tại đó áp suất của một khí lí tưởng ở thể tích cố định sẽ giảm về không. Nó bằng \qty{-273.15}{°C}.
 :::
 
-Không chất khí nào đạt đến độ không tuyệt đối. Mọi chất khí thực đều ngưng tụ thành chất lỏng trên đường đi, và đường thẳng của @fig:tem-absolute-zero thôi là một đường thẳng từ lâu trước khi đến không. Độ không tuyệt đối là một giới hạn của thang đo, không phải một trạng thái mà một vật đạt đến. Chương 14 cho nó một ý nghĩa không cần đến chất khí: trạng thái có năng lượng thấp nhất, với các phân tử đứng yên nhất mà vật lí lượng tử cho phép. Các phòng thí nghiệm đã làm lạnh nguyên tử xuống dưới một nanokelvin, nhưng chưa bao giờ đến không.
+Không chất khí nào đạt đến độ không tuyệt đối. Mọi chất khí thực đều ngưng tụ thành chất lỏng trên đường đi, và đường thẳng của @fig:tem-absolute-zero thôi là một đường thẳng từ lâu trước khi đến không. Độ không tuyệt đối là một giới hạn của thang đo, không phải một trạng thái mà một vật đạt đến. Chương 14 cho nó một ý nghĩa không cần đến chất khí: trạng thái có năng lượng thấp nhất, với các phân tử đứng yên nhất mà vật lí lượng tử cho phép. Các phòng thí nghiệm đã làm lạnh nguyên tử xuống dưới một nanôkelvin, nhưng chưa bao giờ đến không.
 
 ## Độ không tuyệt đối từ hai số đọc
 

@@ -6,11 +6,11 @@ The scales of @sec:tem-thermometers disagree because each depends on the way one
 
 ## The constant-volume gas thermometer
 
+A **constant-volume gas thermometer** is a bulb of gas held at a fixed volume, with a gauge that reads the pressure of the gas (@fig:tem-gas-thermometer). Its thermometric property is that pressure. In the classic form the bulb is joined by a thin tube to a column of mercury. Before each reading the observer raises or lowers a reservoir of mercury until the mercury in the column touches a mark. The gas then fills the same volume as before, and its pressure is the pressure of the air plus that of the mercury above the mark. A modern instrument replaces the mercury with an electronic pressure gauge and a small, rigid volume. Chapter 2 shows that the pressure of a gas is the force of its molecules on the walls; this chapter uses the pressure as a reading.
+
 ::: figure fig:tem-gas-thermometer {fig=t1-01-gas-thermometer width=0.8}
 A constant-volume gas thermometer. The bulb holds a fixed amount of gas in the bath. A thin tube joins it to a column of mercury. Before each reading the reservoir moves up or down until the mercury touches the mark, so that the gas has the same volume. The pressure of the gas is the pressure of the air plus the pressure of the column of height $h$.
 :::
-
-A **constant-volume gas thermometer** is a bulb of gas held at a fixed volume, with a gauge that reads the pressure of the gas (@fig:tem-gas-thermometer). Its thermometric property is that pressure. In the classic form the bulb is joined by a thin tube to a column of mercury. Before each reading the observer raises or lowers a reservoir of mercury until the mercury in the column touches a mark. The gas then fills the same volume as before, and its pressure is the pressure of the air plus that of the mercury above the mark. A modern instrument replaces the mercury with an electronic pressure gauge and a small, rigid volume. Chapter 2 shows that the pressure of a gas is the force of its molecules on the walls; this chapter uses the pressure as a reading.
 
 A gas thermometer needs only one fixed point, not two, because its scale starts from a ratio of pressures. The fixed point is the triple point of water: the one state in which ice, liquid water and water vapour are in equilibrium together, at a pressure of \qty{611.657}{Pa}. A sealed glass cell of pure water reaches it, and it can be made again to a tenth of a millikelvin. Fill the bulb with gas, put it in a triple-point cell, and read the pressure $p_\mathrm{tp}$. In a bath, read the pressure $p$. The reading of the gas thermometer is
 $$ T^* = T_\mathrm{tp} \frac{p}{p_\mathrm{tp}} , \qquad T_\mathrm{tp} = \qty{273.16}{K} , $$

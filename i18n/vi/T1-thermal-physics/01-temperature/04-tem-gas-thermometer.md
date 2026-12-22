@@ -1,7 +1,7 @@
 ---
 title: Nhiệt kế khí
 source: content/T1-thermal-physics/01-temperature/04-tem-gas-thermometer.md
-source_hash: "9f55c74b"
+source_hash: "c38bcd5f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Các thang của @sec:tem-thermometers không khớp nhau vì mỗi thang phụ 
 
 ## Nhiệt kế khí đẳng tích
 
+Một **nhiệt kế khí đẳng tích** là một bầu khí giữ ở thể tích cố định, với một đồng hồ đo đọc áp suất của khí (@fig:tem-gas-thermometer). Tính chất nhiệt kế của nó là áp suất đó. Ở dạng cổ điển, bầu được nối bằng một ống mảnh với một cột thủy ngân. Trước mỗi lần đọc, người quan sát nâng lên hoặc hạ xuống một bình chứa thủy ngân cho đến khi thủy ngân trong cột chạm một vạch. Khi đó khí chiếm cùng thể tích như trước, và áp suất của nó bằng áp suất của không khí cộng với áp suất của thủy ngân phía trên vạch. Một dụng cụ hiện đại thay thủy ngân bằng một đồng hồ đo áp suất điện tử và một thể tích nhỏ, cứng. Chương 2 cho thấy áp suất của một chất khí là lực của các phân tử của nó lên các thành bình. Chương này dùng áp suất như một số đọc.
+
 ::: figure fig:tem-gas-thermometer {fig=t1-01-gas-thermometer width=0.8}
 Một nhiệt kế khí đẳng tích. Bầu chứa một lượng khí cố định nằm trong bể. Một ống mảnh nối bầu với một cột thủy ngân. Trước mỗi lần đọc, bình chứa được nâng lên hoặc hạ xuống cho đến khi thủy ngân chạm vạch, để khí có cùng một thể tích. Áp suất của khí bằng áp suất của không khí cộng với áp suất của cột có chiều cao $h$.
 :::
-
-Một **nhiệt kế khí đẳng tích** là một bầu khí giữ ở thể tích cố định, với một đồng hồ đo đọc áp suất của khí (@fig:tem-gas-thermometer). Tính chất nhiệt kế của nó là áp suất đó. Ở dạng cổ điển, bầu được nối bằng một ống mảnh với một cột thủy ngân. Trước mỗi lần đọc, người quan sát nâng lên hoặc hạ xuống một bình chứa thủy ngân cho đến khi thủy ngân trong cột chạm một vạch. Khi đó khí chiếm cùng thể tích như trước, và áp suất của nó bằng áp suất của không khí cộng với áp suất của thủy ngân phía trên vạch. Một dụng cụ hiện đại thay thủy ngân bằng một đồng hồ đo áp suất điện tử và một thể tích nhỏ, cứng. Chương 2 cho thấy áp suất của một chất khí là lực của các phân tử của nó lên các thành bình. Chương này dùng áp suất như một số đọc.
 
 Một nhiệt kế khí chỉ cần một điểm cố định, không cần hai, vì thang của nó bắt đầu từ một tỉ số áp suất. Điểm cố định đó là điểm ba của nước: trạng thái duy nhất mà nước đá, nước lỏng và hơi nước cùng cân bằng với nhau, ở áp suất \qty{611.657}{Pa}. Một bình thủy tinh kín chứa nước tinh khiết đạt đến trạng thái đó, và có thể tạo lại nó chính xác đến một phần mười milikelvin. Đổ khí vào bầu, đặt bầu vào một bình điểm ba, và đọc áp suất $p_\mathrm{tp}$. Trong một bể, đọc áp suất $p$. Số đọc của nhiệt kế khí là
 $$ T^* = T_\mathrm{tp} \frac{p}{p_\mathrm{tp}} , \qquad T_\mathrm{tp} = \qty{273.16}{K} , $$

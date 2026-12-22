@@ -1,7 +1,7 @@
 ---
 title: Nóng, lạnh và cân bằng nhiệt
 source: content/T1-thermal-physics/01-temperature/01-tem-equilibrium.md
-source_hash: "c9e637c3"
+source_hash: "a5f7f40b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Các từ "nóng" và "lạnh" có trước vật lí, và mỗi chúng ta đề
 
 Năm 1690 John Locke mô tả một thí nghiệm mà ai cũng làm được [@locke1690, Book 2, Chapter 8]. Đổ nước vào ba cái bát: nước nóng ở bên trái, nước lạnh ở bên phải và nước ở nhiệt độ phòng ở giữa. Đặt tay trái vào bát nóng và tay phải vào bát lạnh trong một phút. Rồi đặt cả hai tay vào bát ở giữa. Cùng một lúc, nước có cảm giác lạnh với tay trái và ấm với tay phải (@fig:tem-three-bowls). Một bát nước không thể vừa ấm vừa lạnh, nên hai bàn tay không báo một tính chất của nước. Mỗi bàn tay báo làn da của chính nó đang thay đổi thế nào.
 
-::: figure fig:tem-three-bowls {fig=t1-01-three-bowls width=0.8}
+::: figure fig:tem-three-bowls {fig=t1-01-three-bowls width=1}
 Thí nghiệm ba cái bát của Locke. (a) Tay trái đặt trong nước nóng, tay phải trong nước lạnh. (b) Cả hai tay cho vào bát ở giữa, có nhiệt độ phòng. Nước ở giữa có cảm giác lạnh với tay trái, tay này mất năng lượng cho nước, và ấm với tay phải, tay này nhận năng lượng từ nước.
 :::
 
