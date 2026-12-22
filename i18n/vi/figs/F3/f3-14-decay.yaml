@@ -1,0 +1,10 @@
+# The labels of figs/F3/f3-14-decay.py in Vietnamese.
+'$\text{square}$': '$\text{sóng vuông}$'
+'$\text{sawtooth}$': '$\text{sóng răng cưa}$'
+'$\text{triangle}$': '$\text{sóng tam giác}$'
+'(a)~the coefficients': '(a)~các hệ số'
+'$\text{rms error}$': '$\text{sai số hiệu dụng}$'
+'$\text{slope }{-1/2}$': '$\text{độ dốc }{-1/2}$'
+'$\text{slope }{-3/2}$': '$\text{độ dốc }{-3/2}$'
+'(b)~the error of $S_N$': '(b)~sai số của $S_N$'
+'Two log-log graphs. (a) The size of the coefficients against the harmonic number n from 1 to 50: the dots of the square wave (blue) and of the sawtooth (green) lie on parallel lines of slope minus 1, and the dots of the triangle (orange) on a steeper line of slope minus 2. (b) The rms error of the partial sum, as a fraction of the wave, against N from 1 to 1000: the square and the sawtooth fall slowly, along slope minus one half, to about 0.02 at N = 1000; the triangle falls fast, along slope minus three halves, to 0.00001.': 'Hai đồ thị log-log. (a) Độ lớn của các hệ số theo bậc hoạ âm n từ 1 đến 50: các chấm của sóng vuông (xanh lam) và của sóng răng cưa (xanh lục) nằm trên hai đường song song có độ dốc trừ 1, và các chấm của sóng tam giác (cam) nằm trên một đường dốc hơn, có độ dốc trừ 2. (b) Sai số hiệu dụng của tổng riêng, tính theo phần của sóng, theo N từ 1 đến 1000: sóng vuông và sóng răng cưa giảm chậm, theo độ dốc trừ một nửa, tới khoảng 0,02 tại N = 1000; sóng tam giác giảm nhanh, theo độ dốc trừ ba phần hai, tới 0,00001.'

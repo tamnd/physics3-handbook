@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, and the spectrum of the Sun is in `data/Q1/solar-am0/`.
+Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, the spectrum of the Sun is in `data/Q1/solar-am0/`, and the spectrum of FIRAS is in `data/Q1/cobe-firas/`.
 
 ## Black bodies and cavities
 
@@ -64,4 +64,46 @@ Use `rubens-kurlbaum1901/extract/fluorspar.csv`. (a) Show that on the scale of @
 
 ::: exercise exr:bbr-rubens-line (A straight line through the hot readings) {level=3 kind=data}
 Use `rubens-kurlbaum1901/extract/rocksalt.csv`. (a) Fit a straight line by least squares to the six readings from $\qty{523}{K}$ to $\qty{1773}{K}$, with equal weights. Give the slope, the temperature at which the line gives 0, and the largest residual. (b) Compare the slope with the slope $132/(\qty{980}{K})$ of the Rayleigh-Jeans law. (c) The line gives 0 at a temperature a few kelvin below $\qty{293}{K}$. By how much does a shift of the zero to $\qty{293}{K}$, with the same slope, change the line? Compare this with the residuals.
+:::
+
+## Planck's quanta
+
+::: exercise exr:bbr-mean-energy-values (The mean energy at three sizes of step) {level=1 kind=computation}
+Find the mean energy @eq:bbr-mean-energy of an oscillator, in units of $k_\mathrm{B}T$, for $y = h\nu/(k_\mathrm{B}T) = 0.1$, 1 and 10. Compare each value with the classical value.
+:::
+
+::: exercise exr:bbr-planck-limits (How fast the classical limit comes) {level=2 kind=derivation}
+(a) Show that @eq:bbr-planck-lambda divided by @eq:bbr-rj-lambda is $x/(e^{x} - 1)$ with $x = c_2/(\lambda T)$, and that $x/(e^{x} - 1) = 1 - x/2 + x^2/12 + \ldots$ for small $x$. (b) Find the value of $x$ at which the Rayleigh-Jeans law is 10 percent too high, and the product $\lambda T$ there. (c) Compare the three terms of the series in (a) at $x = 0.19$ with the exact value.
+:::
+
+::: exercise exr:bbr-planck-constants (Planck's calculation with today's numbers) {level=2 kind=computation}
+Do the calculation of @ex:bbr-planck-numbers with $b = \const{b}$, $\sigma = \const{sigma}$ and the root $4.9651142$ of @eq:bbr-root-five. Use @eq:bbr-sigma in place of the constant $a$. Give $h/k_\mathrm{B}$, $k_\mathrm{B}$ and $h$ to six digits, and explain why you get the exact values of $h$ and $k_\mathrm{B}$ back.
+:::
+
+::: exercise exr:bbr-rk-planck (Planck's law against the readings of rock salt) {level=3 kind=data}
+Use `rubens-kurlbaum1901/extract/rocksalt.csv` and $\theta = c_2/\lambda = \qty{281.0}{K}$. (a) Compute Planck's law on the scale of @eq:bbr-isochromat at the nine temperatures of the readings, and the residuals, reading minus law. Do the same for the Rayleigh-Jeans line. (b) Give the root mean square of the nine residuals of each law. (c) Which reading tells the two laws apart, and by how much does each law miss it?
+:::
+
+## Stefan's constant from Planck's law
+
+::: exercise exr:bbr-band-fraction (The part of the power below a wavelength) {level=2 kind=derivation}
+(a) Show that the part of the exitance of a black body at the wavelengths below $\lambda$ is $F(x_0) = (15/\pi^4)\int_{x_0}^{\infty}x^3\,\mathrm{d}x/(e^{x} - 1)$ with $x_0 = c_2/(\lambda T)$. (b) Expand $1/(e^{x} - 1)$ as in @der:bbr-zeta-four, and show that $F(x_0) = (15/\pi^4)\sum_{n=1}^{\infty}e^{-nx_0}(x_0^3/n + 3x_0^2/n^2 + 6x_0/n^3 + 6/n^4)$. (c) For a black body at $\qty{5772}{K}$, find the parts of the power below $\qty{400}{nm}$ and above $\qty{700}{nm}$. How close to the sum is the first term at $\qty{400}{nm}$?
+:::
+
+::: exercise exr:bbr-wien-iteration (A root with no derivative) {level=2 kind=computation}
+Solve @eq:bbr-root-five by the iteration $x_{k+1} = 5(1 - e^{-x_k})$ from $x_0 = 5$. After how many steps are six digits correct? Show that the error becomes smaller by the factor $5e^{-x}$ at the root, about 0.035, at each step, and compare with Newton's method in @ex:bbr-newton-root.
+:::
+
+## The cosmic microwave background
+
+::: exercise exr:bbr-penzias (The point of Penzias and Wilson) {level=1 kind=computation}
+Penzias and Wilson measured $\qty{3.5}{K}$ at $\qty{4.08}{GHz}$. Take the sky as a black body at $\qty{3.5}{K}$. (a) Find the wavelength and $y = h\nu/(k_\mathrm{B}T)$ at this frequency. (b) By what factor is Planck's law below the Rayleigh-Jeans law there? (c) Find the frequency of the peak of $B_\nu$. Why could their one point not show that the radiation has the spectrum of a black body?
+:::
+
+::: exercise exr:bbr-firas-three (Three points near the peak) {level=2 kind=data}
+Use the three points of `cobe-firas/extract/firas-monopole.csv` at $\qty{4.99}{cm^-1}$, $\qty{5.45}{cm^-1}$ and $\qty{5.90}{cm^-1}$. (a) Fit $T$ with @eq:bbr-fit-t from $T_0 = \qty{2.725}{K}$, and give $\sigma_T$ and $\chi^2$. (b) The 43 points give $\sigma_T = \qty{7.578e-6}{K}$. If all the points had the same weight, three points would give a $\sigma_T$ larger by $\sqrt{43/3} = 3.79$. Why is the ratio smaller? (c) Is the $\chi^2$ of the three points reasonable?
+:::
+
+::: exercise exr:bbr-firas-chi2 (What chi squared shows and what it does not show) {level=3 kind=data}
+(a) Use the linear model of @lab:bbr-firas-fit to show that $\chi^2(T) = \chi^2_\mathrm{min} + ((T - T_\mathrm{best})/\sigma_T)^2$ near the minimum. Check it at $T = \qty{2.725}{K}$, with $T_\mathrm{best} - \qty{2.725}{K} = \qty{15.33}{\micro K}$, $\sigma_T = \qty{7.578}{\micro K}$, $\chi^2_\mathrm{min} = 45.10$ and $\chi^2(\qty{2.725}{K}) = 49.19$. (b) If every $\sigma_i$ were twice as large, what would $T_\mathrm{best}$, $\sigma_T$ and $\chi^2_\mathrm{min}$ be, and what would you conclude from this $\chi^2$? (c) Make the intensities again as $B_\nu(\nu_i, \qty{2.725}{K})$ with today's $h$ and $k_\mathrm{B}$, plus the residuals of the file, and fit them. Compare $T$ and $\chi^2$ with the lab, and explain why $\chi^2$ did not show the shift of $\qty{15}{\micro K}$.
 :::

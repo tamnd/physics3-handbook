@@ -69,3 +69,17 @@ A square plate about its corner, for @exr:eig-plate-square, with the diagonal th
 ::: exercise exr:eig-go-tower {level=2 kind=computation}
 The Go package `examples/F3/towermodes` finds the modes of a tower of $n$ equal floors by the rotations of Jacobi, and `numpy.linalg.eigh` does the same in Python. (a) Run it for $n = 3$ with the tower of @ex:eig-tower, and check the three frequencies. (b) Run it for $n = 10$ floors of \qty{0.200}{kg} on storeys of \qty{800}{N/m}, and find the ratios $f_2/f_1$ and $f_3/f_1$. (c) A tall wall that bends only by shear has its mode frequencies in the ratio $1 : 3 : 5$. Compare with (b), and explain why the tower of 3 floors is further from it.
 :::
+
+## The tower lab
+
+::: exercise exr:eig-lab-predict {level=1 kind=computation}
+In @lab:eig-tower a reader finds the same stiffness \qty{800(20)}{N/m} for each storey, with one error common to all three, and weighs each floor at \qty{200}{g}. (a) From @ex:eig-tower, give the three mode frequencies with their uncertainties. (b) The video gives 4.42, 12.37 and \qty{17.82}{Hz}. How many uncertainties from the prediction is each? (c) What mass on each floor would bring the lowest frequency down to \qty{4.42}{Hz}? Compare the extra mass with the columns, \qty{7.2}{g} a storey.
+:::
+
+::: exercise exr:eig-lab-ratios {level=2 kind=derivation}
+(a) Show that if every storey stiffness of a tower is multiplied by the same factor $s$ and every floor mass by the same factor $\mu$, each mode frequency is multiplied by $\sqrt{s/\mu}$, and the ratios $f_2/f_1$ and $f_3/f_1$ do not change. (b) In @lab:eig-tower the mm paper stands a little behind the marks, so that every shift is read \qty{2}{\%} too large. What does this do to the three $k$, to the model frequencies and to the ratios? (c) A tower has floors of \qty{200}{g} and storeys of \qty{800}{N/m}, except one storey of \qty{880}{N/m}. With a program, find the ratios for each choice of the stiff storey, and compare them with 2.802 and 4.049 for equal storeys. Can ratios measured to \qty{0.1}{\%} tell which storey is stiffer?
+:::
+
+::: exercise exr:eig-lab-shape {level=2 kind=data}
+Tracker follows all three floors of @lab:eig-tower, so each peak has a height on each floor. After the tap on floor 3 the peak of mode 1 is 765.2, 1396.6 and \qty{1742.3}{\mu m} high on floors 1, 2 and 3. After the tap on floor 1 the peak of mode 3 is 50.5, 65.2 and \qty{30.2}{\mu m} high. (a) Scale each set so that its largest entry is 1, and compare with the shapes $\mathbf{a}_1$ and $\mathbf{a}_3$ of @ex:eig-tower. (b) The heights carry no signs. How can you find from the video which floors move against each other in mode 3? (c) The Hann window lowers each peak. Why does it not change the shape found in (a)?
+:::

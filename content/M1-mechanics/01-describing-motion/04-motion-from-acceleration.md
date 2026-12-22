@@ -29,7 +29,7 @@ You can check the areas with the formula of the cart. From $v(t) = 0.75\,t^2 - 6
 Motion with **constant acceleration** has the same $a$ at each instant. Then the two integrals are easy, and they give [the three equations]{.idx key="constant acceleration!equations of"} that you met at school.
 
 ::: derivation der:constant-acceleration (The equations of constant acceleration)
-Let $a$ be constant, and let $v_0$ and $x_0$ be the velocity and the position at $t = 0$. From @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Put this into @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Take $t = (v - v_0)/a$ from the first result and put it into the second; the terms in $v_0 v$ cancel, and what remains is the third equation:
+Let $a$ be constant, and let $v_0$ and $x_0$ be the velocity and the position at $t = 0$. From @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Put this into @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Take $t = (v - v_0)/a$ from the first result and put it into the second: $x - x_0 = v_0 (v - v_0)/a + (v - v_0)^2/(2a)$. Over the common denominator $2a$ the terms in $v_0 v$ cancel, and what remains is the third equation:
 $$ v = v_0 + a t, $$ {#eq:const-a-velocity}
 $$ x = x_0 + v_0 t + \tfrac12 a t^2, $$ {#eq:const-a-position}
 $$ v^2 = v_0^2 + 2 a (x - x_0). $$ {#eq:const-a-speed}
@@ -68,7 +68,7 @@ $$ v(t) = \int_0^t a_0 \cos \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega} \sin \o
 The velocity swings between $\pm a_0/\omega = \pm 0.32\ \mathrm{m/s}$. The position swings between $0$ and $2a_0/\omega^2 = \qty{10.1}{cm}$, and the phone never goes far. @fig:changing-acceleration shows the three graphs. The units check: $a_0/\omega$ is $(\mathrm{m/s^2})/(\mathrm{1/s}) = \mathrm{m/s}$.
 
 ::: figure fig:changing-acceleration {fig=m1-01-changing-acceleration width=0.85}
-A phone on a shaking table, from rest. The acceleration is $a_0 \cos \omega t$, the velocity $(a_0/\omega) \sin \omega t$ and the position $(a_0/\omega^2)(1 - \cos \omega t)$. Each graph is the area under the graph below it, read from the bottom up. The dashed line in the top graph starts with $v(0) = \qty{0.05}{m/s}$ instead of zero, and it drifts away.
+A phone on a shaking table, from rest. The acceleration is $a_0 \cos \omega t$, the velocity $(a_0/\omega) \sin \omega t$ and the position $(a_0/\omega^2)(1 - \cos \omega t)$. Each graph is the area under the graph below it, read from the bottom up. The dashed line in the top graph is the position computed with $v(0) = \qty{0.05}{m/s}$ instead of zero, and it drifts away.
 :::
 
 The starting values matter here too. Suppose you take $v(0) = \qty{0.05}{m/s}$ by mistake. Then @eq:position-from-velocity adds $\qty{0.05}{m/s} \times t$ to each position. After \qty{10}{s} the phone seems to be \qty{50}{cm} from its true place, five times its real swing. A small error at the start of an integral does not stay small. @sec:sensor-data meets the same effect in each record of a phone.

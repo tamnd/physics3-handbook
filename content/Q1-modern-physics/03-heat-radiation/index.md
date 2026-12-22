@@ -12,7 +12,7 @@ The question of this chapter: the Sun, a lamp and the sky at $\qty{2.7}{K}$ send
 
 The answer came in 1900 from Max Planck. He found a formula that fits all the measurements, and to derive it he had to give the oscillators that send out the light energies in steps of $h\nu$. The constant $h$ that he found is the constant of all of quantum physics.
 
-This first part of the chapter collects the facts that any theory of heat radiation must explain. It defines a black body, shows that a hole in a hot cavity is one, and gives the measure of the light that a surface sends out, the spectral radiance (@sec:bbr-black-body). The laws of Stefan and Wien describe how the total power and the peak of the spectrum change with the temperature, and they give the temperature of the Sun (@sec:bbr-stefan-wien). The modes of Chapter 1 then meet the measurements of 1900: the Rayleigh-Jeans law fits at long wavelengths, Wien's law fits at short wavelengths, and neither fits everywhere (@sec:bbr-modes). The later parts of the chapter derive Planck's law and get the constants of Stefan and Wien from it. They fit the law to the FIRAS data, apply the same steps of energy to the heat capacity of solids, and measure the temperature of a lamp filament in a home lab.
+The first three sections collect the facts that any theory of heat radiation must explain. It defines a black body, shows that a hole in a hot cavity is one, and gives the measure of the light that a surface sends out, the spectral radiance (@sec:bbr-black-body). The laws of Stefan and Wien describe how the total power and the peak of the spectrum change with the temperature, and they give the temperature of the Sun (@sec:bbr-stefan-wien). The modes of Chapter 1 then meet the measurements of 1900: the Rayleigh-Jeans law fits at long wavelengths, Wien's law fits at short wavelengths, and neither fits everywhere (@sec:bbr-modes). With the energy quantum $h\nu$ Planck's law follows, and it fits the readings at all temperatures (@sec:bbr-planck). Its integral gives the constant of Stefan, and the root of one equation gives the constant of Wien (@sec:bbr-integrals). A fit of the law to the FIRAS data measures the temperature of the sky, and shows the difference of a statistical and a systematic uncertainty (@sec:bbr-cmb). The last part of the chapter applies the same steps of energy to the heat capacity of solids, and measures the temperature of a lamp filament in a home lab.
 
 ## Goals
 
@@ -21,6 +21,9 @@ This first part of the chapter collects the facts that any theory of heat radiat
 - Use the laws of Stefan and Wien to get the temperature of the Sun and the power that a body sends out.
 - Explain why the peak of a spectrum depends on the variable of the plot.
 - Compare the Rayleigh-Jeans law and Wien's law of 1896 with the measurements of Rubens and Kurlbaum, and say where each fails.
+- Derive the mean energy of an oscillator with steps $h\nu$, and from it Planck's law and its two limits.
+- Get $\sigma$ from the integral $\pi^4/15$, and $b$ from the root of $x = 5(1 - e^{-x})$.
+- Fit Planck's law to the FIRAS data by least squares, and tell the statistical uncertainty of the fit from the systematic uncertainty of the temperature.
 
 ## Prerequisites
 

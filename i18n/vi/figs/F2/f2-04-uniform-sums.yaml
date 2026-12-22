@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-04-uniform-sums.py in Vietnamese.
+'(a)~one rounding': '(a)~một lần làm tròn'
+'(b)~sums of roundings': '(b)~tổng các lần làm tròn'
+'Two panels of densities against the error in units of a. (a) A flat rectangle of height one half from -1 to 1, with the band from -0.577 to 0.577 shaded and labelled 0.577. (b) Three curves: the same flat rectangle, a triangle from -2 to 2 with its peak of one half at 0, and a rounded hump from -3 to 3 with its peak of 0.375 at 0. A dashed bell curve lies close to the rounded hump.': 'Hai hình của mật độ theo sai số tính bằng đơn vị a. (a) Một hình chữ nhật phẳng cao một nửa từ -1 đến 1, với dải từ -0,577 đến 0,577 được tô đậm và ghi 0,577. (b) Ba đường: cùng hình chữ nhật phẳng đó, một tam giác từ -2 đến 2 có đỉnh bằng một nửa tại 0, và một hình gò tròn từ -3 đến 3 có đỉnh 0,375 tại 0. Một đường cong hình chuông nét đứt nằm sát hình gò tròn.'

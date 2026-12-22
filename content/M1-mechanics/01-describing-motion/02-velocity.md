@@ -75,7 +75,7 @@ Secants from $P$, at $t = \qty{0.30}{s}$, to points \qty{0.15}{s}, \qty{0.10}{s}
 
 With a list of data you cannot let $\Delta t$ go to zero. The smallest interval is the time step of the record, and a short interval makes the errors large. In @ex:bolt-intervals an error of \qty{0.028}{s} on an interval of \qty{0.81}{s} gave 3.5 percent. On an interval of \qty{1}{m}, about \qty{0.08}{s} for Bolt, the same error would give about 35 percent. Two ideas help. The first is the [central difference]{.idx}, the average over the interval from $t - \Delta t$ to $t + \Delta t$:
 $$ v(t) \approx \frac{x(t + \Delta t) - x(t - \Delta t)}{2\,\Delta t}. $$ {#eq:central-difference}
-For the falling ball it gives $g t$ for each $\Delta t$, with no error at all, because the terms in $\Delta t^2$ cancel. For other motions its error shrinks as $\Delta t^2$, much faster than the error of the forward secant. The second idea is a smooth model fitted to many points, and @sec:measuring-g uses it.
+For the falling ball it gives $g t$ for each $\Delta t$, with no error at all, because the terms in $\Delta t^2$ cancel. For other motions its error shrinks as $\Delta t^2$, much faster than the error of the forward secant, which shrinks only as $\Delta t$ (the term $\tfrac12 g\,\Delta t$ above). The second idea is a smooth model fitted to many points, and @sec:measuring-g uses it.
 
 ## Speed {#sec:speed}
 

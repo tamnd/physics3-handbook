@@ -52,6 +52,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the number of readings, or a count of events'
       - scope: E1/07-magnetic-field
         meaning: the number of turns of a coil
       - scope: E1/08-sources-of-field
@@ -91,6 +94,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the number of events in one interval'
       - scope: B1/02-running-and-jumping
         meaning: the stiffness of the spring leg
       # A1 chapter 4, Light and telescopes
@@ -267,6 +273,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the centre of a rectangular distribution, the reading'
       - scope: E1/06-current
         meaning: the internal resistance of a source
       - scope: E1/07-magnetic-field
@@ -288,6 +297,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the distance between two masses; the radius of a circle'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the radius of the bob of a pendulum'
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a reading of an instrument
@@ -416,6 +428,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the error of a mean in units of $s(\bar{q})$'
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings of a piano in a year
@@ -485,6 +500,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a grain of sand; the magnitude of a star
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the mass of the bob of a pendulum'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnitude of a star
@@ -516,6 +534,12 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power of ten
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the exponent of a power law in a fit'
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the number of photons per unit volume'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -589,6 +613,9 @@ symbols:
         meaning: the length of a zigzag of a knuckleball
       - scope: F3/05-gradient
         meaning: the thermal conductivity
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the wavelength of a wave on water'
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: an eigenvalue
@@ -679,6 +706,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the circumference of the Earth
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the dimensionless constant of a law'
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a correction
@@ -704,6 +734,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the standard deviation of a distribution'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the standard deviation of the distribution of readings
@@ -765,6 +798,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the length of a pendulum'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the length of a pendulum'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -794,6 +830,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a planet, a moon or a star
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the mass of the central body of an orbit'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: exitance summed over all frequencies
@@ -859,11 +898,17 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the half-width of a Cauchy distribution'
       - scope: M2
         meaning: the damping rate of an oscillator
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the Lorentz factor 1/\sqrt{1 - v^2/c^2}
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the ratio of the two heat capacities of a gas'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -901,6 +946,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the slope of the fit of $\gamma - 1$ against $K$
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the factor by which every wavelength is stretched'
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the distance of a body on a line; the length of an arc'
@@ -942,6 +990,9 @@ symbols:
         meaning: the downward part of the field of the Earth
       - scope: M2/03-resonance
         meaning: the amplitude of a seismometer's mass relative to its case
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the sum of the Boltzmann weights of the levels of an oscillator'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -994,6 +1045,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power law; the size of a pinhole
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the pressure of a gas'
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the pressure of the air
@@ -1126,6 +1180,26 @@ symbols:
     macro: 'M_\odot'
     meaning: the mass of the Sun
     volume: A1
+  - latex: 'M_\text{J}'
+    macro: 'M_\text{J}'
+    meaning: 'the mass of Jupiter'
+    volume: F1
+  - latex: '\gamma_\mathrm{s}'
+    macro: '\gamma_\mathrm{s}'
+    meaning: 'the surface tension of water'
+    volume: F1
+  - latex: 'T_1'
+    macro: 'T_1'
+    meaning: 'the period of the pendulum of 1 m in a fit'
+    volume: F1
+  - latex: 'L_1'
+    macro: 'L_1'
+    meaning: 'the length 1 m'
+    volume: F1
+  - latex: 't_{10}'
+    macro: 't_{10}'
+    meaning: 'the time of 10 swings'
+    volume: F1
   - latex: 'R_\oplus'
     macro: 'R_\oplus'
     meaning: the equatorial radius of the Earth
@@ -1179,6 +1253,10 @@ symbols:
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
     volume: M2
+    local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the width of a bin'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -1197,6 +1275,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the factor of a power law
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the area of a ball across the flow'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1280,6 +1361,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the mean of a distribution'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the centre of the distribution of readings
@@ -1443,6 +1527,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the acceleration of a body on a line'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the size of an orbit, the semi-major axis'
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: the half-width of the interval behind a reading
@@ -1462,6 +1549,12 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: vertical position, on an axis that points up
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the second unknown exponent'
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the number $h\nu/(k_\mathrm{B}T)$'
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a corrected result
@@ -1543,6 +1636,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: height of a fall from rest, or maximum height of a throw above the point of release
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the Planck constant'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1759,6 +1855,10 @@ symbols:
     macro: 'E_n'
     meaning: the energy of mode n
     volume: M2
+    local:
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the energy of the level $n$ of an oscillator'
   # F3 Mathematical Methods for Physics I, chapter 1
   - latex: '\lvert \mathbf{a} \rvert'
     macro: '\lvert \mathbf{a} \rvert'
@@ -1840,6 +1940,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the distance from the mean in units of $\sigma$, $(x - \mu)/\sigma$'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the angle from the zenith
@@ -1849,6 +1952,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the angle of the noon Sun from the zenith
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the third unknown exponent'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -1913,6 +2019,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the constant of gravitation'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the constant of gravitation'
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -1960,6 +2069,10 @@ symbols:
     macro: 'f(v)'
     meaning: the distribution of molecular speeds
     volume: F3
+    local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the probability density of a reading $x$'
   - latex: 'v_\text{p}'
     macro: 'v_\text{p}'
     meaning: the most likely speed
@@ -2058,6 +2171,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'a rate of events'
       - scope: E1/06-current
         meaning: the resistance of a body or a load
       # Q1 chapter 1, The problems of 1900
@@ -2086,6 +2202,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: a positive quantity
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the first unknown exponent'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the number $c_2/(\lambda T)$
@@ -2180,6 +2299,10 @@ symbols:
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
+    local:
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: 'the Riemann zeta function'
   - latex: 'f'
     macro: 'f'
     meaning: a function
@@ -2187,6 +2310,9 @@ symbols:
     local:
       - scope: F3/06-divergence-curl
         meaning: twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$
+      # F3 chapter 14, Fourier series
+      - scope: F3/14-fourier-series
+        meaning: 'the frequency of the fundamental, $1/T$'
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the factor of uncertainty, $\mathrm{e}^{s}$
@@ -2397,6 +2523,30 @@ symbols:
     macro: '\sigma_\mathrm{c}'
     meaning: 'the standard deviation of the error of one click'
     volume: F2
+  - latex: 'n_j'
+    meaning: 'the number of readings in bin $j$'
+    volume: F2
+  - latex: '\hat{f}_j'
+    meaning: 'the estimate of the density in bin $j$'
+    volume: F2
+  - latex: 'P(k)'
+    meaning: 'the probability of $k$ events in one interval'
+    volume: F2
+  - latex: '\bar{k}'
+    meaning: 'the mean of a set of counts'
+    volume: F2
+  - latex: 'N_\mathrm{s}'
+    meaning: 'the count with the source'
+    volume: F2
+  - latex: 't_\mathrm{s}'
+    meaning: 'the counting time with the source'
+    volume: F2
+  - latex: 'N_\mathrm{b}'
+    meaning: 'the count of the background'
+    volume: F2
+  - latex: 't_\mathrm{b}'
+    meaning: 'the counting time of the background'
+    volume: F2
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
     meaning: the step length
@@ -2587,6 +2737,18 @@ symbols:
     macro: 'c_2'
     meaning: 'the second constant of Wien''s law, $hc/k_\mathrm{B}$'
     volume: Q1
+  - latex: '\bar{\varepsilon}'
+    macro: '\bar{\varepsilon}'
+    meaning: 'the mean energy of an oscillator or a mode at the temperature $T$'
+    volume: Q1
+  - latex: '\sigma_T'
+    macro: '\sigma_T'
+    meaning: 'the standard uncertainty of a fitted temperature'
+    volume: Q1
+  - latex: 'N_\mathrm{A}'
+    macro: 'N_\mathrm{A}'
+    meaning: 'the Avogadro constant'
+    volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
     meaning: the number of hairs on each square centimetre
@@ -2759,6 +2921,48 @@ symbols:
     macro: 'R(\mathbf{x})'
     meaning: the Rayleigh quotient
     volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 14
+  - latex: 'a_n'
+    macro: 'a_n'
+    meaning: 'the Fourier coefficient of $\cos n\omega t$'
+    volume: F3
+  - latex: 'b_n'
+    macro: 'b_n'
+    meaning: 'the Fourier coefficient of $\sin n\omega t$'
+    volume: F3
+  - latex: 'A_n'
+    macro: 'A_n'
+    meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
+    concept: harmonic-amplitude
+    volume: F3
+  - latex: '\varphi_n'
+    macro: '\varphi_n'
+    meaning: 'the phase of the harmonic $n$'
+    volume: F3
+  - latex: 'S_N(t)'
+    macro: 'S_N(t)'
+    meaning: 'the partial sum of a Fourier series up to the harmonic $N$'
+    volume: F3
+  - latex: 'c_n'
+    macro: 'c_n'
+    meaning: 'the complex Fourier coefficient of $e^{in\omega t}$'
+    volume: F3
+  - latex: '\sigma_n'
+    macro: '\sigma_n'
+    meaning: 'the factor of the harmonic $n$ in a smooth filter'
+    volume: F3
+  - latex: '\overline{s^2}'
+    macro: '\overline{s^2}'
+    meaning: 'the mean of $s^2$ over a period'
+    volume: F3
+  - latex: 'L_n'
+    macro: 'L_n'
+    meaning: 'the level of the harmonic $n$ in decibels'
+    volume: F3
+  - latex: 'r(t)'
+    macro: 'r(t)'
+    meaning: the record minus its trend
+    volume: F3
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'
     meaning: 'the standard uncertainty of $x$; with two arguments, the covariance of their errors'
@@ -2822,6 +3026,11 @@ symbols:
   - latex: 'a_\text{b}'
     macro: 'a_\text{b}'
     meaning: 'the braking deceleration of a car'
+    volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 4
+  - latex: 'c_\text{s}'
+    macro: 'c_\text{s}'
+    meaning: 'the speed of sound in a gas'
     volume: F1
   # F2 Measurement and Uncertainty, chapter 2
   - latex: '\delta x'
