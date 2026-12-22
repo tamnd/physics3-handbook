@@ -749,6 +749,9 @@ symbols:
         meaning: the real part of a function
       - scope: B1/03-bounces-and-collisions
         meaning: 'the slip speed of the bottom of the ball, $v_x - a$'
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the distance of a moon from Jupiter on the sky, in diameters of Jupiter
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1507,6 +1510,19 @@ symbols:
   - latex: '\sigma_\varpi'
     macro: '\sigma_\varpi'
     meaning: the uncertainty of a parallax
+    volume: A1
+  # A1 chapter 3, the symbols of the summary of part 3
+  - latex: 'a_\mathrm{J}'
+    macro: 'a_\mathrm{J}'
+    meaning: the semi-major axis of the orbit of Jupiter
+    volume: A1
+  - latex: 'T_\mathrm{J}'
+    macro: 'T_\mathrm{J}'
+    meaning: the period of Jupiter about the Sun
+    volume: A1
+  - latex: 'D_\mathrm{J}'
+    macro: 'D_\mathrm{J}'
+    meaning: the equatorial diameter of Jupiter
     volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
