@@ -6,18 +6,18 @@ title: Eigenvalues
 A tower of three floors of plasticine on two ruler columns, \qty{0.200}{kg} on each floor, with each storey \qty{800}{N/m} stiff to a sideways push. (a) A push on the lowest floor sets the top floor moving in a mess, a sum of three motions. (b) The three motions, the modes of the tower, each with its shape and its frequency: \qty{4.48}{Hz}, \qty{12.55}{Hz} and \qty{18.14}{Hz}. In each mode all floors move at one frequency, with the sizes that the shape gives.
 :::
 
-Push a tower of rulers at its base and let go. The top floor shakes in a mess, with no single period, as in @fig:eig-opening (a). Film it, and the mess looks different each time you push. Yet the tower has a few clean motions. In each of them every floor swings at the same frequency, and the floors keep fixed ratios of their sizes. The mess is a sum of these motions. What are the natural motions of a system, and how do you find them?
+Push a tower of rulers at its base and let go. The top floor shakes in a mess, with no single period, as in @fig:eig-opening (a). Film it, and the mess looks different each time you push. Yet the tower has a few clean motions. In each of them every floor swings at the same frequency, and one floor always moves the same number of times as far as another. The mess is a sum of these motions. How do you find the clean ones inside it?
 
-A matrix answers this. The tower obeys $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$, where $\mathbf{x}$ lists the sideways shifts of the floors, $\mathsf{M}$ holds the masses and $\mathsf{K}$ the stiffnesses. A clean motion is a shape $\mathbf{a}$ that the matrix $\mathsf{K}$ does not turn: $\mathsf{K}\mathbf{a}$ points along $\mathbf{a}$. Such a direction is an eigenvector of the matrix, and the factor by which the matrix stretches it is an eigenvalue. The eigenvalues give the frequencies, and the eigenvectors give the shapes of the modes.
+They are hidden in a matrix. The tower obeys $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$, where $\mathbf{x}$ lists the sideways shifts of the floors, $\mathsf{M}$ holds the masses and $\mathsf{K}$ the stiffnesses. When all floors have the same mass, a clean motion is a shape $\mathbf{a}$ that the matrix $\mathsf{K}$ does not turn: $\mathsf{K}\mathbf{a}$ points along $\mathbf{a}$. Such a direction is an eigenvector of the matrix, and the factor by which the matrix stretches it is an eigenvalue. The eigenvalues give the frequencies, and the eigenvectors give the shapes of the modes.
 
-M2 met the modes of two blocks and of a chain in its Chapters 4 and 5. This chapter gives the method behind them: how to find the eigenvalues and eigenvectors of any small matrix, why a symmetric matrix always has real ones at right angles, and how to check them. It uses the method on a tower, on a molecule of carbon dioxide and on the turning of a flat plate. Math 3.0 gives the proofs in math3:A1, Chapters 8 and 12.
+You met the modes of two blocks and of a chain in M2, Chapters 4 and 5. Here you learn the method behind them. You will find the eigenvalues and eigenvectors of small matrices and check them. You will also see why a symmetric matrix always has real eigenvalues, with eigenvectors at right angles. The same method then works for a tower, for a molecule of carbon dioxide and for a flat plate that turns. Math 3.0 gives the proofs in math3:A1, Chapters 8 and 12.
 
 ## Goals
 
 After this chapter you can:
 
 - find the eigenvalues and eigenvectors of a 2 by 2 and a 3 by 3 matrix, by hand and by computer;
-- write the motion of coupled oscillators as $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$, and find its normal modes as the eigenvectors of the problem;
+- write the motion of coupled oscillators as $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$, and find their normal modes as eigenvectors;
 - diagonalize a symmetric matrix, and write any motion as a sum of modes;
 - check eigenvalues with the trace and the determinant, and find the principal axes of a body;
 - measure the three mode frequencies of a tower of rulers on phone video and compare them with the eigenvalues, in the lab at the end of the chapter.
