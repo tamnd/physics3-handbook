@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/solutions.md
-source_hash: "415d9e13"
+source_hash: "951e5acc"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,18 @@ reviewed_by: ""
 1. $r\cos\theta = \qty{340}{mm} \times 0{,}3420 = \qty{116.3}{mm}$, nên $c_\mathrm{n} = \qty{116.3}{mm} - \qty{50}{mm} = \qty{66.3}{mm}$ và $c = \qty{66.3}{mm}/0{,}9397 = \qty{70.6}{mm}$.
 2. Khoảng vết bằng không khi $d = r\cos\theta = \qty{340}{mm} \times 0{,}2924 = \qty{99.4}{mm}$.
 3. Khi bánh trước nghiêng, lực thẳng đứng của mặt đất có thành phần vuông góc với bánh, hướng ra phía ngược chiều nghiêng. Lực này đặt tại điểm tiếp xúc, nằm sau trục lái đúng bằng khoảng vết pháp tuyến. Vì thế nó xoay đầu bánh sang trái, tức là vào chiều nghiêng.
+:::
+
+::: answer chk:bik-self-stability
+1. $T_\mathrm{w} = 2\pi/\qty{5.877}{s^{-1}} = \qty{1.07}{s}$.
+2. Chuyển động giảm theo $e^{-0{,}323t}$, nên nó còn $1/e$ sau $1/\qty{0.323}{s^{-1}} = \qty{3.10}{s}$.
+3. Bánh xe của xe đạp đứng yên không quay, nên không có mômen động lượng. Ngay cả khi bánh có quay, nó cũng chỉ xoay tay lái vào chiều nghiêng, mà xoay tay lái thì không tạo lực ngang nào khi $v = 0$.
+:::
+
+::: answer chk:bik-power-and-braking
+1. $v = \qty{2.778}{m/s}$, nên $F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{7.716}{m^2/s^2} = \qty{1.85}{N}$. Khi đó $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{2.778}{m/s} = \qty{16.0}{W}$, và lực cản không khí chiếm $1{,}85/5{,}77 = 0{,}32$ của công suất này.
+2. Phần lăn $C_\mathrm{rr}\,m\const{g}v$ tăng gấp đôi. Phần cản không khí giữ nguyên, nên xe đạp đôi mất nhiều hơn ở tốc độ thấp so với ở tốc độ cao.
+3. $a_\mathrm{max} = \const{g} \times \qty{0.4}{m}/\qty{0.7}{m} = \qty{5.61}{m/s^2}$.
 :::
 
 ## Bài tập
@@ -175,4 +187,104 @@ còn độ lệch chỉ xuất hiện trong $-d/\sin\theta$, nên $\mathrm{d}c/\
 (b) $\tau = \qty{314}{N} \times \qty{0.0694}{m} \times \sin 5° = \qty{1.90}{N m}$. So với phuộc thẳng, tỉ số là $1{,}90/1{,}49 = 1{,}28$, đúng bằng tỉ số hai khoảng vết pháp tuyến.
 
 (c) Khi xe nghiêng, bánh trước xoay vào chiều nghiêng với mômen lớn hơn, nên tay lái nặng hơn. Muốn lái ngược chiều nghiêng, như khi đánh lái ngược, người lái phải đẩy tay lái mạnh hơn. Chỗ cong thật cũng làm góc cổ lái đổi chút ít, điều ta đã bỏ qua.
+:::
+
+::: answer exr:bik-weave-6
+(a) $\qty{1.07}{s}$ và $\qty{6.41}{m}$. (b) $\qty{1.51}{s}$. (c) $\qty{6.73}{s}$, so với $\qty{0.441}{s}$ của xe đứng yên, chậm hơn khoảng 15 lần.
+:::
+
+::: solution exr:bik-weave-6
+(a) Phần ảo là tần số góc, nên $T_\mathrm{w} = 2\pi/\qty{5.877}{s^{-1}} = \qty{1.069}{s}$. Trong thời gian này xe lăn được $\qty{6.0}{m/s} \times \qty{1.069}{s} = \qty{6.41}{m}$.
+
+(b) Biên độ lắc biến đổi theo $e^{-1{,}526t}$. Nó giảm còn một phần mười khi $1{,}526t = \ln 10 = 2{,}303$, tức $t = \qty{1.51}{s}$, chưa tới hai lần lắc.
+
+(c) Góc nghiêng nhỏ tăng theo $e^{0{,}103t}$ và gấp đôi khi $t = \ln 2/\qty{0.103}{s^{-1}} = \qty{6.73}{s}$. Xe đứng yên có $T_\mathrm{f} = \sqrt{\qty{1.1}{m}/\const{g}} = \qty{0.335}{s}$, nên góc nghiêng của nó gấp đôi sau $\qty{0.335}{s} \times \operatorname{arcosh} 2 = \qty{0.335}{s} \times 1{,}317 = \qty{0.441}{s}$. Tỉ số là $6{,}73/0{,}441 = 15$. Trên tốc độ lật nghiêng xe vẫn đổ, nhưng chậm tới mức người lái sửa được bằng một cú lái nhỏ.
+:::
+
+::: answer exr:bik-still-eigen
+(a) Xem lời giải. (b) $h = \qty{1.00}{m}$. (c) $\qty{3.38}{s^{-1}}$. Khối lượng của xe trải rộng, và đầu xe xoay trong lúc xe đổ.
+:::
+
+::: solution exr:bik-still-eigen
+(a) Với $\phi = \phi_0 e^{\lambda t}$ thì $\ddot\phi = \lambda^2\phi$. Khi đó @eq:bik-fall cho $\lambda^2\phi = (\const{g}/h)\phi$, nên $\lambda^2 = \const{g}/h$ và $\lambda = \pm\sqrt{\const{g}/h} = \pm 1/T_\mathrm{f}$. Dấu cộng ứng với cú đổ, còn dấu trừ ứng với chuyển động tắt dần.
+
+(b) $h = \const{g}/\lambda^2 = \const{g}/(\qty{3.13}{s^{-1}})^2 = \qty{1.00}{m}$.
+
+(c) $\sqrt{\const{g}/\qty{0.861}{m}} = \qty{3.38}{s^{-1}}$, lớn hơn $\qty{3.13}{s^{-1}}$. Thứ nhất, khối lượng trải rộng, nên mômen quán tính quanh đường tiếp xúc lớn hơn $mh^2$, như ở @exr:bik-spread-mass. Thứ hai, đầu xe đạp chuẩn xoay quanh trục lái trong lúc xe đổ, nên xe không phải một vật rắn duy nhất. Cả hai đều làm cú đổ chậm hơn cú đổ của một chất điểm.
+:::
+
+::: answer exr:bik-gyro-child
+(a) $I \approx \qty{0.032}{kg\,m^2}$, $L = \qty{0.48}{kg\,m^2/s}$. (b) $\qty{0.096}{N m}$, nhỏ hơn $\qty{0.8}{N m}$ khoảng 8 lần. (c) Không cần con quay hồi chuyển để đi xe.
+:::
+
+::: solution exr:bik-gyro-child
+(a) Với khối lượng dồn gần vành, $I \approx mr^2 = \qty{0.8}{kg} \times (\qty{0.20}{m})^2 = \qty{0.032}{kg\,m^2}$. Bánh xe quay với $v/r = (\qty{3}{m/s})/(\qty{0.20}{m}) = \qty{15}{rad/s}$, nên $L = \qty{0.032}{kg\,m^2} \times \qty{15}{rad/s} = \qty{0.48}{kg\,m^2/s}$.
+
+(b) $L\dot\phi = \qty{0.48}{kg\,m^2/s} \times \qty{0.2}{rad/s} = \qty{0.096}{N m}$. Tỉ số là $0{,}8/0{,}096 = 8{,}3$.
+
+(c) Bánh xe nhỏ ở tốc độ thấp hầu như không tạo mômen con quay hồi chuyển, nhưng trẻ em vẫn giữ được thăng bằng. Các em lái để đưa các điểm tiếp xúc trở lại dưới khối tâm, như ở @sec:bik-balance-by-steering. Vậy con quay hồi chuyển giúp một chút, nhưng xe đạp vẫn đi được khi không có nó.
+:::
+
+::: answer exr:bik-tuck
+(a) $\qty{200.1}{W}$. (b) $\qty{34.8}{km/h}$. (c) 9,4 phần trăm.
+:::
+
+::: solution exr:bik-tuck
+(a) $v = \qty{8.833}{m/s}$, nên $F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{78.03}{m^2/s^2} = \qty{18.73}{N}$. Khi đó $P = (\qty{3.92}{N} + \qty{18.73}{N}) \times \qty{8.833}{m/s} = \qty{200.1}{W}$.
+
+(b) Khi khom người, $\tfrac12 C_\mathrm{D}A\rho = \qty{0.18}{kg/m}$. Ở $\qty{34.7}{km/h}$, $v = \qty{9.639}{m/s}$, $F_\mathrm{D} = \qty{16.72}{N}$ và $P = \qty{199.0}{W}$. Ở $\qty{34.8}{km/h}$, $v = \qty{9.667}{m/s}$, $F_\mathrm{D} = \qty{16.82}{N}$ và $P = \qty{200.5}{W}$. Vậy tốc độ là $\qty{34.8}{km/h}$, lấy ba chữ số.
+
+(c) $34{,}8/31{,}8 = 1{,}094$, nên khom người cho thêm 9,4 phần trăm tốc độ với cùng lực đạp. Muốn có mức tăng này bằng cách đạp mạnh hơn, @eq:bik-power cần khoảng $\qty{255}{W}$.
+:::
+
+::: answer exr:bik-hill
+(a) $\qty{31.39}{N}$. (b) $\qty{164.5}{W}$. (c) $0{,}795$, khoảng bốn phần năm.
+:::
+
+::: solution exr:bik-hill
+(a) Con dốc có $\sin\theta = 4/100 = 0{,}04$, nên phần trọng lực dọc theo đường là $m\const{g}\sin\theta = \qty{80}{kg} \times \const{g} \times 0{,}04 = \qty{31.39}{N}$.
+
+(b) $v = \qty{15}{km/h} = \qty{4.167}{m/s}$, và lực cản không khí là $\tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{17.36}{m^2/s^2} = \qty{4.17}{N}$. Người đi xe đạp chống lại cả ba lực:
+$$ P = (\qty{3.92}{N} + \qty{4.17}{N} + \qty{31.39}{N}) \times \qty{4.167}{m/s} = \qty{164.5}{W} . $$
+
+(c) Việc nâng lên chiếm $31{,}39/39{,}48 = 0{,}795$ của công suất. Khi leo dốc, không khí hầu như không đáng kể, và khối lượng của người cùng xe quan trọng nhất.
+:::
+
+::: answer exr:bik-headwind
+(a) $\qty{233.0}{W}$ lượt đi, $\qty{40.1}{W}$ lượt về. (b) $\qty{136.6}{W}$, hơn 27 phần trăm so với khi không có gió. (c) Lực cản tăng theo bình phương tốc độ so với không khí.
+:::
+
+::: solution exr:bik-headwind
+(a) Lượt đi, tốc độ so với không khí là $\qty{25}{km/h} + \qty{15}{km/h} = \qty{40}{km/h} = \qty{11.11}{m/s}$, nên $F_\mathrm{D} = \qty{0.24}{kg/m} \times \qty{123.46}{m^2/s^2} = \qty{29.63}{N}$. Người đi xe vẫn chuyển động $\qty{6.944}{m/s}$ so với mặt đường, nên $P = (\qty{3.92}{N} + \qty{29.63}{N}) \times \qty{6.944}{m/s} = \qty{233.0}{W}$. Lượt về, tốc độ so với không khí là $\qty{10}{km/h} = \qty{2.778}{m/s}$, nên $F_\mathrm{D} = \qty{1.85}{N}$ và $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{6.944}{m/s} = \qty{40.1}{W}$.
+
+(b) Với thời gian bằng nhau, công suất trung bình là $(\qty{233.0}{W} + \qty{40.1}{W})/2 = \qty{136.6}{W}$. Con số này gấp $136{,}6/107{,}6 = 1{,}27$ lần công suất khi không có gió.
+
+(c) Lực cản tỉ lệ với bình phương tốc độ so với không khí. Gió cộng thêm $\qty{15}{km/h}$ ở lượt đi và bớt đi $\qty{15}{km/h}$ ở lượt về, mà $40^2 - 25^2 = 975$ lớn hơn $25^2 - 10^2 = 525$. Vậy gió thổi theo cả hai chiều luôn làm người đi xe tốn thêm sức.
+:::
+
+::: answer exr:bik-rear-brake
+(a) Xem lời giải. (b) $\qty{2.50}{m/s^2}$, bằng $0{,}47$ của $a_\mathrm{max}$. (c) Tải dồn lên bánh trước.
+:::
+
+::: solution exr:bik-rear-brake
+(a) Chỉ lốp sau phanh, nên lực ma sát của nó tạo ra toàn bộ gia tốc hãm: $ma \le \mu_s F_\mathrm{N,R}$. Lực ma sát vẫn đặt tại mặt đất, thấp hơn khối tâm một đoạn $h$, nên @eq:bik-rear-load vẫn đúng. Ở giới hạn
+$$ ma = \mu_s\,\frac{m(\const{g}b - ah)}{w} , \qquad a(w + \mu_s h) = \mu_s\const{g}b , \qquad a = \frac{\mu_s\const{g}b}{w + \mu_s h} . $$
+
+(b) $a = 0{,}8 \times \const{g} \times \qty{0.6}{m}/(\qty{1.0}{m} + 0{,}8 \times \qty{1.1}{m}) = \qty{4.709}{m/s^2}/1{,}88 = \qty{2.50}{m/s^2}$. Giá trị này bằng $2{,}50/5{,}35 = 0{,}47$ của $a_\mathrm{max}$, chưa tới một nửa.
+
+(c) Xe hãm càng mạnh thì theo @eq:bik-rear-load tải lên bánh sau càng nhỏ, nên lốp sau tạo được ít ma sát hơn. Người lái phanh càng gấp thì bánh sau càng ít bám đường, và nó trượt.
+:::
+
+::: answer exr:bik-lab-weave
+(a) $\qty{4.34}{m/s}$, cao hơn $v_\mathrm{w}$ 1 phần trăm. (b) $\qty{4.51}{m/s}$; xe chậm lại trước khi đo các lần lắc. (c) $\qty{33.0}{m}$, khớp với bản ghi.
+:::
+
+::: solution exr:bik-lab-weave
+(a) Đường thẳng qua hai điểm gặp $\sigma = 0$ tại
+$$ v = \qty{3.79}{m/s} + \qty{1.07}{m/s} \times \frac{0.673}{0.673 + 0.641} = \qty{4.34}{m/s} . $$
+Giá trị này gấp $4{,}34/4{,}29 = 1{,}01$ lần tốc độ lắc của mô hình.
+
+(b) Với các tốc độ lúc thả, $v = \qty{4.0}{m/s} + \qty{1.0}{m/s} \times 0{,}673/1{,}314 = \qty{4.51}{m/s}$, cao quá 5 phần trăm. Xe chậm dần trong lúc lăn, nên khi đo các lần lắc nó chậm hơn tốc độ lúc thả. Tốc độ của các lần lắc được đo mới là tốc độ đúng để dùng.
+
+(c) Tốc độ giảm từ $\qty{5.0}{m/s}$ xuống $\qty{4.29}{m/s}$ trong $(\qty{0.71}{m/s})/(\qty{0.10}{m/s^2}) = \qty{7.1}{s}$. Trong thời gian này xe lăn được $(v_0^2 - v_\mathrm{w}^2)/(2a) = (\qty{25.0}{m^2/s^2} - \qty{18.40}{m^2/s^2})/\qty{0.20}{m/s^2} = \qty{33.0}{m}$. Chỉ sau đó dao động lắc mới bắt đầu lớn dần, khi đã qua cuối đường chạy $\qty{30}{m}$. Vậy bản ghi, không có cú đổ nào trong $\qty{30}{m}$, là khớp.
 :::

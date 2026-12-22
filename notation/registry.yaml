@@ -212,6 +212,10 @@ symbols:
     meaning: the solid angle
     concept: solid-angle
     volume: E1
+    local:
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the rate of precession
   - latex: 'q_\text{enc}'
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
@@ -528,6 +532,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3
         meaning: 'the irradiance'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the moment of inertia of the front wheel about its axle
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -874,6 +881,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the scale factor, the factor by which every length grows'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: an eigenvalue, the rate of a motion
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -936,6 +946,10 @@ symbols:
     meaning: the magnetization, the magnetic moment per volume
     concept: magnetization
     volume: E1
+    local:
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the matrix of the masses and the moments of inertia of the benchmark bicycle
   - latex: 'K_\mathrm{b}'
     macro: 'K_\mathrm{b}'
     meaning: the bound current per length on the surface of a magnetized body
@@ -1033,6 +1047,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the stress'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the real part of an eigenvalue, the rate of growth of a swing
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1103,6 +1120,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the spin angular momentum of the front wheel
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1752,6 +1772,10 @@ symbols:
     macro: 'T_\mathrm{w}'
     meaning: the temperature of the walls
     volume: B1
+    local:
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the period of the weave
   - latex: '\dot m_\mathrm{sw}'
     macro: '\dot m_\mathrm{sw}'
     meaning: the sweat rate, the mass of water that evaporates each second
@@ -2338,6 +2362,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the age of a person
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the deceleration
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the side of the cubic cell, or the intercept of a fitted line'
@@ -2565,6 +2592,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the blur of a pinhole image'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the distance of the centre of mass behind the front contact
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the distance of the swimmer from the waterline'
@@ -3298,6 +3328,10 @@ symbols:
     macro: '\mathbf{q}'
     meaning: the heat flux density
     volume: F3
+    local:
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the column of the lean and the steer
   - latex: 'D_{\hat{\mathbf{u}}} f'
     macro: 'D_{\hat{\mathbf{u}}} f'
     meaning: the directional derivative of f along a unit vector
@@ -3877,6 +3911,54 @@ symbols:
   - latex: 'F_\mathrm{f,F}'
     macro: 'F_\mathrm{f,F}'
     meaning: the friction force of the ground on the front wheel
+    volume: B1
+  - latex: '\mathbf{C}_1'
+    macro: '\mathbf{C}_1'
+    meaning: 'the matrix of the terms in $v$ of the benchmark bicycle'
+    volume: B1
+  - latex: '\mathbf{K}_0'
+    macro: '\mathbf{K}_0'
+    meaning: the matrix of the torques of the weight of the benchmark bicycle
+    volume: B1
+  - latex: '\mathbf{K}_2'
+    macro: '\mathbf{K}_2'
+    meaning: 'the matrix of the terms in $v^2$ of the benchmark bicycle'
+    volume: B1
+  - latex: 'v_\mathrm{w}'
+    macro: 'v_\mathrm{w}'
+    meaning: the weave speed
+    volume: B1
+  - latex: 'v_\mathrm{c}'
+    macro: 'v_\mathrm{c}'
+    meaning: the capsize speed
+    volume: B1
+  - latex: 'F_\mathrm{r}'
+    macro: 'F_\mathrm{r}'
+    meaning: the rolling resistance
+    volume: B1
+  - latex: 'C_\mathrm{rr}'
+    macro: 'C_\mathrm{rr}'
+    meaning: the coefficient of rolling resistance
+    volume: B1
+  - latex: 'C_\mathrm{D}A'
+    macro: 'C_\mathrm{D}A'
+    meaning: the drag coefficient times the front area
+    volume: B1
+  - latex: 'F_\mathrm{N,R}'
+    macro: 'F_\mathrm{N,R}'
+    meaning: the vertical force of the ground on the back wheel
+    volume: B1
+  - latex: 'a_\mathrm{max}'
+    macro: 'a_\mathrm{max}'
+    meaning: the largest deceleration before the back wheel lifts
+    volume: B1
+  - latex: 'A_1'
+    macro: 'A_1'
+    meaning: the size of the first peak of the roll rate
+    volume: B1
+  - latex: 'A_2'
+    macro: 'A_2'
+    meaning: the size of the second peak of the roll rate
     volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
