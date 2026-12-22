@@ -33,7 +33,7 @@ A resistor carries five currents set by a supply, and a voltmeter reads the volt
 :::
 
 ::: figure fig:lsq-exr-ohm {fig=f2-09-exr-ohm width=0.8}
-A circuit of @exr:lsq-ohm: a supply, an ammeter and a resistor in a loop, with a voltmeter across the resistor. Beside it, the five simulated readings of voltage against current, from 10 mA to 50 mA, with bars of $\pm \qty{0.010}{V}$, too short to show beyond the dots.
+The circuit of @exr:lsq-ohm: a supply, an ammeter and a resistor in a loop, with a voltmeter across the resistor. Beside it, the five simulated readings of voltage against current, from 10 mA to 50 mA, with bars of $\pm \qty{0.010}{V}$, too short to show beyond the dots.
 :::
 
 ::: exercise exr:lsq-cooling {level=2 kind=data}

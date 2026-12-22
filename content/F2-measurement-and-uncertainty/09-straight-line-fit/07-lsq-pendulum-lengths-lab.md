@@ -2,7 +2,7 @@
 title: "Lab: a pendulum at six lengths"
 ---
 
-In Chapter 5 you timed one pendulum. You needed the centre of mass of the phone, and you found it by balancing the phone on a pencil. A fit at several lengths finds that position by itself, from the intercept (@fig:lsq-lab-setup). Can one line give both $g$ and the hidden length, each with its uncertainty?
+In Chapter 5 you timed one pendulum, and you found the centre of mass of the phone by balancing it on a pencil. A fit at several lengths finds that position by itself, from the intercept (@fig:lsq-lab-setup). Can one line give both $g$ and the hidden length, each with its uncertainty?
 
 ::: figure fig:lsq-lab-setup {fig=f2-09-lab-setup width=1}
 The set-up of the lab, not to scale. (a) A heavy book holds the thread on a shelf, and the thread runs over the sharp edge. The phone in its zip bag hangs below and swings in a plane. A tape measures $L$ from the edge to the top of the bag. The centre of mass of the phone, marked by a cross, lies a distance $c$ below the top of the bag. (b) The six lengths, from 0.300 m to 1.500 m in steps of 0.240 m, drawn side by side as six threads of different length.
@@ -31,7 +31,7 @@ Hold the thread with a heavy book that cannot slide, and keep the cushion under 
 
 ## The analysis
 
-*Simulated readings.* The readings of this section are simulated readings, not a measurement. They were made for $g = \qty{9.8100}{m/s^2}$ and $c = \qty{0.0800}{m}$, with a scatter of 0.010 s in each period and of 0.5 mm in each length. The simulation ignores the size of the phone and the amplitude of the swing. The mean periods are those of @sec:lsq-linear-laws:
+*Simulated readings.* The readings of this section are simulated, not measured. They were made for $g = \qty{9.8100}{m/s^2}$ and $c = \qty{0.0800}{m}$, with a scatter of 0.010 s in each period and of 0.5 mm in each length. The simulation ignores the size of the phone and the amplitude of the swing. The mean periods are those of @sec:lsq-linear-laws:
 
 | $L$ (m) | $\bar{T}$ (s) | $s$ (ms) | $u(\bar{T})$ (ms) | $u_\mathrm{eff}(T^2)$ (s²) |
 | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Hold the thread with a heavy book that cannot slide, and keep the cushion under 
 | 1.260 | 2.32310 | 9.92 | 2.22 | 0.01050 |
 | 1.500 | 2.52130 | 7.96 | 1.78 | 0.00920 |
 
-@fig:lsq-lab-periods shows the 20 periods at each length. The spread is about the same at every length, as the simulation assumed. In your own record, look for a spread that changes with $L$, or for a drift within one run.
+@fig:lsq-lab-periods shows the 20 periods at each length, with about the same spread at every length, as the simulation assumed. In your own record, look for a spread that changes with $L$ or a drift within one run.
 
 ::: figure fig:lsq-lab-periods {fig=f2-09-lab-periods width=1}
 The 20 simulated periods at each of the six lengths, as dots, each minus the mean period at its length, in milliseconds. A short bar marks $\pm u(\bar{T})$ about zero at each length. The dots spread over about $\pm 20$ ms at every length.
@@ -56,7 +56,7 @@ with $u(A, B) = \qty{-4.2515e-5}{s^4/m}$, so $r(A, B) = -0.881$. The residuals l
 
 *The offset c.* $c = A/B = \qty{0.081308}{m}$. It depends on both $A$ and $B$, so its uncertainty needs their covariance. With $\partial c/\partial A = 1/B$ and $\partial c/\partial B = -c/B$, @eq:cov-law gives
 $$ u^2(c) = \frac{u^2(A) + c^2 u^2(B) - 2c\, u(A, B)}{B^2} , $$ {#eq:lsq-u-c}
-and $u(c) = \qty{1.73}{mm}$. Without the covariance the result would be 1.60 mm. The covariance is negative, and the minus sign in front of it adds, so the honest uncertainty is larger. So $c = 81.3(1.7)$ mm.
+and $u(c) = \qty{1.73}{mm}$, against 1.60 mm without the covariance. The covariance is negative, so the term with the minus sign adds, and the honest uncertainty is larger: $c = 81.3(1.7)$ mm.
 
 *The covariance of g and c.* Both come from the same line, so they are correlated. Their correlation coefficient is $+0.90$: a fit that gives too large a $g$ tends to give too large a $c$ as well. @fig:lsq-lab-result shows the pair as an ellipse.
 
@@ -68,12 +68,12 @@ The result of the simulated lab in the plane of $g$ (horizontal) and $c$ (vertic
 
 ## Comparison and limits
 
-The simulated readings return $g$ within 0.28 of its standard uncertainty of the value used to make them, and $c$ within 0.76. One at a time, both are close. As a pair they lie just outside the ellipse of @fig:lsq-lab-result: with a correlation of $+0.90$, a $c$ that is 0.76 of its uncertainty low should come with a $g$ about 0.68 of its uncertainty low, not 0.28. With real readings, compare $g$ with your pendulum of Chapter 5 and the falling ball of Chapter 8, by the test of compatibility. Compare $c$ with the balance line of Chapter 5.
+The simulated readings return $g$ within 0.28 standard uncertainties of the value used to make them, and $c$ within 0.76. One at a time, both are close. As a pair they lie just outside the ellipse of @fig:lsq-lab-result. With the correlation $+0.90$, a $c$ 0.76 of its $u$ low should come with a $g$ about 0.68 of its $u$ low, not 0.28. With real readings, compare $g$ with your pendulum of Chapter 5 and the falling ball of Chapter 8, by the test of compatibility. Compare $c$ with the balance line of Chapter 5.
 
 The fit rests on a model, and the model has limits:
 
-- The phone is not a point. A rigid body of radius of gyration $k$ adds $k^2/\ell$ to the length, most at the shortest length; @exr:lsq-phone-size estimates the size. A curve in the residuals at short lengths is the sign.
+- The phone is not a point. A rigid body with the radius of gyration $k$ adds $k^2/\ell$ to the length, most at the shortest length. A curve in the residuals there is the sign, and @exr:lsq-phone-size estimates the size.
 - The period grows with the amplitude, by about $\theta_0^2/16$ for a swing of $\theta_0$ radians. At 3 degrees that is 0.017 percent, and it lowers $g$ by 0.034 percent if every swing has that amplitude.
-- One tape reads all six lengths. An error in its scale changes every $L$ in proportion, and the fit cannot see it, because the errors of the $x_i$ are not independent. It moves $g$ by the same relative amount, so add it as a Type B input.
+- One tape reads all six lengths, so an error in its scale changes every $L$ in proportion. The fit cannot see it, because such errors of the $x_i$ are shared, not independent. It moves $g$ by the same relative amount, so add it as a Type B input.
 
 A result far from the accepted value is not a failed lab. Look at the residual plot first: it tells you whether the problem is in one point, in the model, or in the uncertainties.

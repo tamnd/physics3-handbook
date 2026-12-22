@@ -10,7 +10,7 @@ Adrien-Marie Legendre published the method of least squares in 1805, in an appen
 
 ## Where it goes
 
-Chapter 10 turns the $\chi^2$ of a fit into a test of goodness of fit, with its distribution and its probability. It also makes the residual plot a tool. It also fits curves that cannot be made into lines, where the normal equations have no closed form and a program searches for the minimum. With more than two parameters, $u(A, B)$ grows into a covariance matrix, which math3:A1, Chapters 10 and 11, write as a projection. Volume Q1 uses the line of @sec:lsq-millikan for Planck's constant. CODATA finds the constants of physics by one large weighted least-squares fit of all the measurements at once.
+Chapter 10 turns the $\chi^2$ of a fit into a test of goodness of fit, with its distribution and its probability. It makes the residual plot a tool. It also fits curves that cannot be made into lines, where the normal equations have no closed form and a program searches for the minimum. With more than two parameters, $u(A, B)$ grows into a covariance matrix, which math3:A1, Chapters 10 and 11, write as a projection. Volume Q1 uses the line of @sec:lsq-millikan for Planck's constant. CODATA finds the constants of physics by one large weighted least-squares fit of all the measurements at once.
 
 ## Other books
 
