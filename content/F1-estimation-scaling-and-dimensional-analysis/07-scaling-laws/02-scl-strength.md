@@ -13,7 +13,7 @@ $$ \sigma \propto \frac{L^{3}}{L^{2}} = L . $$ {#eq:scl-stress-size}
 The law holds for isometric scaling in one material, under the same gravity, and for the same kind of load. A body twice as tall has twice the stress in its bones. The strength of bone does not change with size, so the margin to failure gets smaller as the body grows (@fig:scl-stress-size).
 
 ::: figure fig:scl-stress-size {fig=f1-07-stress-size width=1}
-The stress in the thigh bone of a person who stands on one leg, scaled to other heights in the same shape, on log axes. The dashed line is the stress at which the bone breaks, by the estimate of Haldane. The dots mark the person and the giant of @ex:scl-giant.
+The stress in the thigh bone of a person who stands on one leg, scaled to other heights in the same shape, on log axes. The dashed line is the estimate of Haldane for the stress at which the bone breaks. Tests on compact bone give a much higher strength. The dots mark the person and the giant of @ex:scl-giant.
 :::
 
 ::: example ex:scl-giant (The leg of a giant)
@@ -26,7 +26,9 @@ A person of mass 70 kg stands on one leg. The bone wall of the shaft of the thig
 *Meaning.* Haldane told this story of two giants 10 times as tall as a person [@haldane1926]. Each square unit of their bone carries 10 times the weight. He noted that a human thigh bone breaks under about 10 times the weight of the body. So the giants would break their thighs at each step.
 :::
 
-Real animals do better than this simple law. Biewener measured the stress in the leg bones of mammals from 0.1 kg to 300 kg in hard exercise [@biewener1989]. The peak stress did not depend on the size, and the bones had a safety factor of 2 to 4 in all of them. Large mammals stand and run with straighter legs. Then the force of the ground passes closer to the joints, and the muscles and the bones carry less force. A change of shape, not a stronger material, saves the large animal.
+By the estimate of Haldane, the bone breaks at 10 times the stress of standing, at 17 MPa. This is not the strength of bone. Small pieces of the compact bone of the human thigh, pushed along the bone in tests, break at about 150 MPa to 205 MPa [@morgan2018]. This is about 10 times more. The two values differ because a leg bone in use is not a column that carries only the weight. When a person walks or runs, the impacts and the muscles push on the bone and bend it, so the stress in its wall is much more than the weight over the area. The giants still break their thighs, because the stress from each kind of load grows as $L$ by @eq:scl-stress-size.
+
+Real animals do better than this simple law. Biewener measured the stress in the leg bones of mammals from 0.1 kg to 300 kg in hard exercise [@biewener1989]. The peak stress did not depend on the size, and the bones had a safety factor of 2 to 4 in all of them. For a human thigh bone with the strength of the tests above, a safety factor of 2 to 4 means a peak stress of about 40 MPa to 100 MPa in hard exercise. This is 20 to 60 times the stress of a person who stands on one leg. Large mammals stand and run with straighter legs. Then the force of the ground passes closer to the joints, and the muscles and the bones carry less force. A change of shape, not a stronger material, saves the large animal.
 
 A person of a fixed shape has a safety factor of 2 to 4 in hard exercise. By @eq:scl-stress-size, a person 2 to 4 times larger in the same shape and posture would have a safety factor of 1, and the bones would break in hard exercise.
 

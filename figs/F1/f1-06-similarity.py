@@ -34,7 +34,8 @@ def body(c, x0, y0, s):
 
 
 def streamlines(c, x0, y0, s, half_w, half_h):
-    for psi in (-1.2, -0.75, -0.35, 0.35, 0.75, 1.2):
+    # the lines psi = +-1.2 cross the box only in one corner, so they are left out
+    for psi in (-0.75, -0.35, 0.35, 0.75):
         lo, hi = (0.01, math.pi - 0.01) if psi > 0 else (math.pi + 0.01, 2 * math.pi - 0.01)
         runs, pts = [], []
         for k in range(401):

@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/solutions.md
-source_hash: "5008d4a6"
+source_hash: "46b9dded"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -197,7 +197,7 @@ Trọng lượng của khối lập phương là $\rho L^{3} g$. Hãy chia lực
 :::
 
 ::: answer exr:scl-legs-program
-(a) Khoảng $\lambda = 33$: chiều cao khoảng 58 m và khối lượng khoảng $\qty{2.5e6}{kg}$. (b) Khoảng $\lambda = 1.1 \times 10^{3}$. (c) $\lambda = 33.0$ và $\lambda = 33.0^{2} = 1090$.
+(a) Khoảng $\lambda = 33$: chiều cao khoảng 58 m và khối lượng khoảng $\qty{2.5e6}{kg}$. (b) Khoảng $\lambda = 1.1 \times 10^{3}$. (c) $\lambda = 33.0$ và $\lambda = 33.0^{2} = 1090$. (d) Chương trình có hệ số an toàn 33 ở $\lambda = 1$. Sự uốn và các cơ làm ứng suất cực đại thật khi chạy lớn hơn 8 đến 17 lần.
 :::
 
 ::: hint exr:scl-legs-program

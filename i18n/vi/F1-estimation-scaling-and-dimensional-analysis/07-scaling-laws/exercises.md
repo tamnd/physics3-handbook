@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/exercises.md
-source_hash: "a0e16e7f"
+source_hash: "62f32067"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Dây buông cao nhất của một cây vĩ cầm, dây G, dao động trên m�
 :::
 
 ::: exercise exr:scl-legs-program {level=3 kind=computation}
-Hãy viết một chương trình ngắn để phóng to một người 70 kg và cao 1,75 m theo hệ số $\lambda$, với các bước 1 %. Xương đùi có tiết diện $\qty{4.0}{cm^2}$ của @ex:scl-giant (@fig:scl-exr-legs). Khi chạy, một chân mang 3 lần trọng lượng, và xương gãy ở 170 MPa. Hãy coi đây là các giá trị thô. (a) Với mỗi $\lambda$, hãy tìm ứng suất trong xương khi chạy, và tìm $\lambda$ đầu tiên mà ở đó xương gãy. Hãy cho chiều cao và khối lượng ở $\lambda$ đó. (b) Hãy sửa chương trình để đường kính của xương tăng theo $L^{5/4}$. Bây giờ xương gãy ở đâu? (c) Hãy kiểm tra cả hai đáp số bằng tay.
+Hãy viết một chương trình ngắn để phóng to một người 70 kg và cao 1,75 m theo hệ số $\lambda$, với các bước 1 %. Xương đùi có tiết diện $\qty{4.0}{cm^2}$ của @ex:scl-giant (@fig:scl-exr-legs). Khi chạy, một chân mang 3 lần trọng lượng, và xương gãy ở 170 MPa. Hãy coi đây là các giá trị thô, và coi xương là một cột không bị uốn. (a) Với mỗi $\lambda$, hãy tìm ứng suất trong xương khi chạy, và tìm $\lambda$ đầu tiên mà ở đó xương gãy. Hãy cho chiều cao và khối lượng ở $\lambda$ đó. (b) Hãy sửa chương trình để đường kính của xương tăng theo $L^{5/4}$. Bây giờ xương gãy ở đâu? (c) Hãy kiểm tra cả hai đáp số bằng tay. (d) Hệ số an toàn từ 2 đến 4 của Biewener trong @sec:scl-strength cho một $\lambda$ nhỏ hơn nhiều. Vì sao?
 :::
 
 ::: figure fig:scl-exr-legs {fig=f1-07-exr-legs width=1}

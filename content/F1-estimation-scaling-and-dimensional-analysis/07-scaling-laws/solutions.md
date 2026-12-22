@@ -193,7 +193,7 @@ At one thickness, $f \propto L^{-2}$, so $L \propto f^{-1/2}$. The prongs must b
 :::
 
 ::: answer exr:scl-legs-program
-(a) About $\lambda = 33$: a height of about 58 m and a mass of about $\qty{2.5e6}{kg}$. (b) About $\lambda = 1.1 \times 10^{3}$. (c) $\lambda = 33.0$ and $\lambda = 33.0^{2} = 1090$.
+(a) About $\lambda = 33$: a height of about 58 m and a mass of about $\qty{2.5e6}{kg}$. (b) About $\lambda = 1.1 \times 10^{3}$. (c) $\lambda = 33.0$ and $\lambda = 33.0^{2} = 1090$. (d) The program has a safety factor of 33 at $\lambda = 1$. The bending and the muscles make the real peak stress in a run 8 to 17 times more.
 :::
 
 ::: hint exr:scl-legs-program

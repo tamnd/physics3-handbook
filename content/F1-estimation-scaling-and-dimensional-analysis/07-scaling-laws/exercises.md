@@ -77,7 +77,7 @@ The fit of $1/\sqrt{\bar f}$ against $L$ in @lab:scl-singing-ruler has the slope
 :::
 
 ::: exercise exr:scl-legs-program {level=3 kind=computation}
-Write a short program that scales a person of 70 kg and 1.75 m by the factor $\lambda$, in steps of 1 %. The thigh bone has the cross-section $\qty{4.0}{cm^2}$ of @ex:scl-giant (@fig:scl-exr-legs). In a run, one leg carries 3 times the weight, and the bone fails at 170 MPa. Take these as rough values. (a) For each $\lambda$, find the stress in the bone in a run, and find the first $\lambda$ at which the bone fails. Give the height and the mass at that $\lambda$. (b) Change the program so that the diameter of the bone grows as $L^{5/4}$. Where does the bone fail now? (c) Check both answers by hand.
+Write a short program that scales a person of 70 kg and 1.75 m by the factor $\lambda$, in steps of 1 %. The thigh bone has the cross-section $\qty{4.0}{cm^2}$ of @ex:scl-giant (@fig:scl-exr-legs). In a run, one leg carries 3 times the weight, and the bone fails at 170 MPa. Take these as rough values, and take the bone as a column that does not bend. (a) For each $\lambda$, find the stress in the bone in a run, and find the first $\lambda$ at which the bone fails. Give the height and the mass at that $\lambda$. (b) Change the program so that the diameter of the bone grows as $L^{5/4}$. Where does the bone fail now? (c) Check both answers by hand. (d) The safety factor of 2 to 4 of Biewener in @sec:scl-strength gives a much smaller $\lambda$. Why?
 :::
 
 ::: figure fig:scl-exr-legs {fig=f1-07-exr-legs width=1}
