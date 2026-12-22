@@ -1,0 +1,13 @@
+key: kooijman2011
+type: article
+authors: [J. D. G. Kooijman, J. P. Meijaard, Jim M. Papadopoulos, Andy Ruina, A. L. Schwab]
+title: "A bicycle can be self-stable without gyroscopic or caster effects"
+journal: "Science"
+volume: 332
+number: 6027
+year: 2011
+pages: "339-342"
+doi: 10.1126/science.1201959
+url: http://ruina.tam.cornell.edu/research/topics/bicycle_mechanics/stablebicycle/1201959SOMtext.pdf
+open: false
+note: A bicycle with a trail of -4 mm and an extra wheel beside each wheel that turns the other way still rides on its own. The url is the open supplement, which describes the balance by steering after Rankine (1869) and shows that the benchmark bicycle loses its stable range when its trail is made negative. B1 chapter 5 uses it.

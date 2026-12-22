@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-02-predict.py in Vietnamese.
+'eye': 'mắt'
+'coin': 'đồng xu'
+'$8.0\ \mathrm{cm}$': '$8{,}0\ \mathrm{cm}$'
+'A mug drawn in cross-section, 8 centimetres deep and 8 centimetres wide inside, with a coin on its bottom towards the far wall. An eye at the upper left looks down past the near rim at 45 degrees. The line of sight reaches the bottom only at the far corner, so the near wall hides the coin.': 'Mặt cắt của một chiếc cốc, bên trong sâu 8 xentimét và rộng 8 xentimét, có đồng xu ở đáy về phía thành xa. Mắt ở phía trên bên trái nhìn xuống qua mép gần dưới góc 45 độ. Đường nhìn chỉ chạm đáy ở góc xa, nên thành gần che mất đồng xu.'

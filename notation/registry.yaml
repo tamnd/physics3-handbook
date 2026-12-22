@@ -189,6 +189,10 @@ symbols:
     macro: '\hat{\mathbf{n}}'
     meaning: the unit normal of a surface, outward on a closed surface
     volume: E1
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the unit normal of a surface'
   - latex: '\Phi_E'
     macro: '\Phi_E'
     meaning: the electric flux
@@ -346,6 +350,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the air temperature in degrees Celsius, as a pure number
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the head angle, between the steering axis and the ground
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -385,6 +392,9 @@ symbols:
         meaning: a reading of an instrument
       - scope: B1/03-bounces-and-collisions
         meaning: 'the mass ratio $m/M$'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the radius of the front wheel with its tyre
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -411,6 +421,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the thermodynamic temperature
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the time along a path'
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the period of a train of pulses'
@@ -473,9 +486,15 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance of the object from the hole'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the true depth'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a diameter'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the fork offset
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the spacing of the planes of a crystal
@@ -551,6 +570,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the work of one push of each kilogram of muscle'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the wheelbase, the distance between the two contacts
   - latex: 't'
     meaning: time
     volume: E1
@@ -564,6 +586,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the delay that a wave would give
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the thickness of a plate'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the thickness of a beam'
@@ -775,6 +800,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the half-width of a strip'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the trail
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1150,6 +1178,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: a time constant
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the torque about the steering axis
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the length of a rectangular pulse'
@@ -1257,6 +1288,9 @@ symbols:
         meaning: the standard deviation of the residuals of a fit
       - scope: B1/03-bounces-and-collisions
         meaning: the distance of the hit from the centre of mass
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the sideways shift of a ray through a plate'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the constant for the sex in the formula of the basal rate
@@ -1421,6 +1455,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the power that an aperture collects
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'a point source in front of a mirror'
       # A1 chapter 5, index and sections 05 and 07 (part C)
       - scope: A1/05-spectra
         meaning: the period of the turn of the Sun, or of the orbit of a double star
@@ -1918,6 +1955,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the area that a beam falls on'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the apex angle of a prism'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the area of the skin
@@ -2153,9 +2193,15 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the half-width of a peak time set by the noise
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the deviation of a ray by a prism'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the extra length of a beam from its clamp'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the steer angle of the front wheel
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -2261,6 +2307,9 @@ symbols:
         meaning: 'the width of a hole or a slit'
       - scope: B1/03-bounces-and-collisions
         meaning: 'the rim speed $R\omega$, positive for topspin'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance of the lifeguard from the waterline'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the age of a person
@@ -2407,6 +2456,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the height of an object; the Planck constant'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the distance of the centre of mass from the contact line
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the height of a column of mercury or water
@@ -2485,6 +2537,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the blur of a pinhole image'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance of the swimmer from the waterline'
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the slope of a fitted line
@@ -2718,6 +2773,10 @@ symbols:
     macro: '\hat{\mathbf{u}}'
     meaning: a unit vector
     volume: F3
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the direction of the incident ray'
   - latex: 'a_u'
     macro: 'a_u'
     meaning: the component of a vector along a unit vector
@@ -2802,6 +2861,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the ecliptic latitude of a star
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the angle between two mirrors'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a number that depends on the shape and on the state'
@@ -3098,6 +3160,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the radius of a turn
       # T1 Thermal Physics
       - scope: T1
         meaning: the molar gas constant
@@ -3138,6 +3203,9 @@ symbols:
         meaning: the number $hc/(\lambda k_\mathrm{B} T)$; in the lab of section 06, the pixel of a line, counted along a row of the photo
       - scope: B1/03-bounces-and-collisions
         meaning: the squash, the distance the centre has moved since the first touch
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance along the shore to the point where the path crosses the waterline'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -3153,6 +3221,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the angle by which a mirror turns; the angle of a ray from the horizontal'
       # A1 chapter 5, sections 01 and 02 (part A) and section 06 (part D)
       - scope: A1/05-spectra
         meaning: the angle that the Sun spans; in the lab of section 06, the angle between the light from the slit and the normal of the grating
@@ -3243,6 +3314,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the part of the mass in the jumping muscles'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the lean angle of the bicycle and the rider from the vertical
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -3436,6 +3510,10 @@ symbols:
     meaning: the vertical force of the ground on the feet
     concept: ground-reaction-force
     volume: B1
+    local:
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the vertical force of the ground on the two wheels
   - latex: 't_\mathrm{p}'
     macro: 't_\mathrm{p}'
     meaning: the push time of a jump
@@ -3727,6 +3805,47 @@ symbols:
   - latex: 'P_\mathrm{mech}'
     macro: 'P_\mathrm{mech}'
     meaning: the mechanical power on the outside
+    volume: B1
+  # B1 Physics of Everyday Things, chapter 5
+  - latex: 'T_\mathrm{f}'
+    macro: 'T_\mathrm{f}'
+    meaning: the time constant of the fall of a still bicycle
+    volume: B1
+  - latex: '\phi_0'
+    macro: '\phi_0'
+    meaning: the lean at the start of a fall
+    volume: B1
+  - latex: '\phi_1'
+    macro: '\phi_1'
+    meaning: the lean at the end of a fall
+    volume: B1
+  - latex: 't_1'
+    macro: 't_1'
+    meaning: the time to fall from one lean to another
+    volume: B1
+  - latex: 'F_\mathrm{f}'
+    macro: 'F_\mathrm{f}'
+    meaning: the friction force of the ground across the wheels
+    volume: B1
+  - latex: '\mu_s'
+    macro: '\mu_s'
+    meaning: the coefficient of static friction
+    volume: M1
+  - latex: 'R_\mathrm{min}'
+    macro: 'R_\mathrm{min}'
+    meaning: the smallest radius of a turn at a speed
+    volume: B1
+  - latex: 'c_\mathrm{n}'
+    macro: 'c_\mathrm{n}'
+    meaning: the normal trail, the distance of the contact point from the steering axis
+    volume: B1
+  - latex: 'F_\mathrm{N,F}'
+    macro: 'F_\mathrm{N,F}'
+    meaning: the vertical force of the ground on the front wheel
+    volume: B1
+  - latex: 'F_\mathrm{f,F}'
+    macro: 'F_\mathrm{f,F}'
+    meaning: the friction force of the ground on the front wheel
     volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
@@ -4111,6 +4230,9 @@ symbols:
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the diameter of the aperture
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the distance along the shore from the lifeguard to the swimmer'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -4579,6 +4701,10 @@ symbols:
     macro: 'd'''
     meaning: 'the distance of the screen from the hole'
     volume: E3
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the apparent depth'
   - latex: 'f_1'
     macro: 'f_1'
     meaning: 'the rate of the wheel at the first dark'
@@ -4613,6 +4739,59 @@ symbols:
   - latex: 'I_\mathrm{v}'
     macro: 'I_\mathrm{v}'
     meaning: 'the luminous intensity'
+    volume: E3
+  # E3 Optics, chapter 2
+  - latex: '\theta_\mathrm{i}'
+    macro: '\theta_\mathrm{i}'
+    meaning: 'the angle of incidence, from the normal'
+    volume: E3
+  - latex: '\theta_\mathrm{r}'
+    macro: '\theta_\mathrm{r}'
+    meaning: 'the angle of reflection, from the normal'
+    volume: E3
+  - latex: '\hat{\mathbf{u}}'''
+    macro: '\hat{\mathbf{u}}'''
+    meaning: 'the direction of the reflected ray'
+    volume: E3
+  - latex: 'P'''
+    macro: 'P'''
+    meaning: 'the image of a point'
+    volume: E3
+  - latex: 'n_1'
+    macro: 'n_1'
+    meaning: 'the index on the side of the incident ray'
+    volume: E3
+  - latex: 'n_2'
+    macro: 'n_2'
+    meaning: 'the index on the side of the refracted ray'
+    volume: E3
+  - latex: '\theta_1'
+    macro: '\theta_1'
+    meaning: 'the angle of the incident ray from the normal'
+    volume: E3
+  - latex: '\theta_2'
+    macro: '\theta_2'
+    meaning: 'the angle of the refracted ray from the normal'
+    volume: E3
+  - latex: 'v_1'
+    macro: 'v_1'
+    meaning: 'the speed of light on the side of the incident ray'
+    volume: E3
+  - latex: 'v_2'
+    macro: 'v_2'
+    meaning: 'the speed of light on the side of the refracted ray'
+    volume: E3
+  - latex: '\theta_3'
+    macro: '\theta_3'
+    meaning: 'the angle of the ray inside a prism from the normal of the second face'
+    volume: E3
+  - latex: '\theta_4'
+    macro: '\theta_4'
+    meaning: 'the angle of the ray that leaves a prism from the normal of the second face'
+    volume: E3
+  - latex: '\delta_\mathrm{m}'
+    macro: '\delta_\mathrm{m}'
+    meaning: 'the angle of minimum deviation of a prism'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
