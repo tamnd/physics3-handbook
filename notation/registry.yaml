@@ -1432,6 +1432,8 @@ symbols:
   - latex: '\sigma_\varpi'
     macro: '\sigma_\varpi'
     meaning: the uncertainty of a parallax
+    volume: A1
+  # A1 chapter 3, the symbols of the summary of part 3
   - latex: 'a_\mathrm{J}'
     macro: 'a_\mathrm{J}'
     meaning: the semi-major axis of the orbit of Jupiter
