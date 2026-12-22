@@ -26,7 +26,7 @@ ALT = ("Two graphs side by side, each against the amplitude in degrees from 0 to
 @figure("f1-05-collapse", size=(FULL, 2.5), alt=ALT)
 def collapse(c):
     a = Frame(c, (0, 120), (0, 8), (0, 0, 2.05, 1.9))
-    a.axes(xlabel=r"$\theta_0$ (°)", ylabel="T (s)", xticks=[0, 30, 60, 90, 120], yticks=[0, 2, 4, 6, 8],
+    a.axes(xlabel=r"$\theta_0$ (°)", ylabel=r"$T$ (s)", xticks=[0, 30, 60, 90, 120], yticks=[0, 2, 4, 6, 8],
            xticklabels=["0", "30", "60", "90", "120"], yticklabels=["0", "2", "4", "6", "8"])
     for (L, g), name, sh in zip(PEND, NAMES, SHAPES):
         c.path([a(th, pend_period(L, g, th)) for th in THS], color="muted", width=0.8)

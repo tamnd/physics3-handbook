@@ -13,7 +13,7 @@ XR, YR = (0.05, 100), (0, 30)
 
 ALT = ("A graph of energy in kilotons, from 0 to 30 up, against time in milliseconds on a log axis, from 0.05 to 100 "
        "across. A hollow dot at 0.1 ms lies near 5. The other dots start near 15 at 0.24 ms, rise to about 22 between "
-       "0.5 and 2 ms, and fall slowly to about 16 at 60 ms. A dashed line in the accent near 19, marked mean of 24 "
+       "0.5 and 2 ms, and fall slowly to about 16 at 60 ms. A dashed line in the accent near 19.5, marked mean of 24 "
        "points, crosses the graph. A dotted black line near 17 is marked Taylor 1950. A shaded band from about 23 to "
        "27 is marked Selby and colleagues 2021.")
 

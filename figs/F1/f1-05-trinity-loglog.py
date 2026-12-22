@@ -18,7 +18,7 @@ def law(t_ms):
 
 ALT = ("A graph on log axes of the radius R in metres, from 8 to 300 up, against the time t in milliseconds, from "
        "0.05 to 100 across. Twenty-five dots rise from the lower left to the upper right: one hollow dot at 0.1 ms "
-       "and 11 m, then a close group of fourteen dots from 0.24 to 1.9 ms, six dots from 3 to 5 ms, and five dots "
+       "and 11 m, then a close group of thirteen dots from 0.24 to 1.9 ms, six dots from 3 to 5 ms, and five dots "
        "from 15 to 62 ms up to 185 m. A straight line in the accent, marked slope 2/5, runs through the dots from "
        "0.2 ms to 70 ms. The hollow dot lies well below the line.")
 

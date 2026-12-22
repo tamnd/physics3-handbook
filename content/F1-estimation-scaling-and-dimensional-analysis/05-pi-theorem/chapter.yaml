@@ -1,0 +1,7 @@
+title: The Buckingham pi theorem
+budget: 22
+concepts: [dimensionless-group, dimension-matrix, buckingham-pi-theorem]
+figures: [f1-05-opening, f1-05-collapse, f1-05-matrix, f1-05-capillary, f1-05-bases, f1-05-drag-curve, f1-05-trinity-loglog, f1-05-trinity-energy, f1-05-lab-setup, f1-05-lab-loglog, f1-05-exr-pipe, f1-05-exr-ship, f1-05-exr-tin]
+sims: []
+data: [taylor-trinity]
+sources: [buckingham1914, rayleigh1915, taylor1950a, taylor1950b, selby2021, morrison2016, barenblatt2003, bridgman1922]

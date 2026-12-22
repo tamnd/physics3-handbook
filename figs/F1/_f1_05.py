@@ -71,6 +71,11 @@ E_SD = math.sqrt(sum((x - math.log10(E_MEAN)) ** 2 for x in _L) / (len(_L) - 1))
 E_SEM = E_SD / math.sqrt(len(_L))
 E_25 = energy(0.025, 130.0)
 TAYLOR_KT, SELBY_KT, SELBY_ERR = 16.8, 24.8, 2.0
+assert abs(T_SLOPE - 0.390) < 5e-4 and abs(T_ERR - 0.002) < 5e-4 and abs(A_SLOPE - 0.406) < 5e-4
+assert abs(E_MEAN - 8.15e13) < 5e10 and abs(E_MEAN / KT - 19.5) < 0.05 and abs(10**E_SD - 1.12) < 5e-3
+assert abs(E_MEAN / KT * math.log(10) * E_SEM - 0.5) < 0.05 and abs(E_25 - 7.13e13) < 5e10 and abs(E_25 / KT - 17.0) < 0.05
+assert abs(SELBY_KT / (E_MEAN / KT) - 1.27) < 5e-3 and abs((E_MEAN / KT / SELBY_KT) ** 0.2 - 0.95) < 5e-3
+assert abs(energy(1.93e-3, 48.7) / KT - 21.1) < 0.05 and abs(130 * 4**0.4 - 226) < 0.5
 
 # ------------------------------------------------------------------------------------------ the lab, simulated
 BOTTLE_D, H1, H2 = 0.088, 0.200, 0.100           # m: the inner diameter, the two marks above the hole
@@ -86,7 +91,10 @@ LAB_T = [(d, round(sum(r) / 3, 1)) for d, r in LAB]
 D_SLOPE, D_ERR, D_ICPT, D_ICPT_ERR = fit([math.log10(d) for d, _ in LAB_T], [math.log10(t) for _, t in LAB_T])
 CC = [torricelli(d * 1e-3, 1.0) / t for d, t in LAB_T]
 CC_MEAN = sum(CC) / len(CC)
+assert LAB_T == [(3.0, 80.8), (4.0, 47.9), (5.0, 29.4), (6.0, 21.1)]
+assert abs(D_SLOPE + 1.96) < 5e-3 and abs(D_ERR - 0.05) < 5e-3 and abs(CC_MEAN - 0.61) < 5e-3
 
 # ------------------------------------------------------------------------------------------ the tin, simulated
 TIN = [(0.04, 57.6), (0.08, 83.1), (0.12, 100.2), (0.16, 117.4), (0.20, 129.8)]
 H_SLOPE, H_ERR, H_ICPT, _ = fit([math.log10(h) for h, _ in TIN], [math.log10(t) for _, t in TIN])
+assert abs(H_SLOPE - 0.505) < 5e-4 and abs(H_ERR - 0.007) < 5e-4
