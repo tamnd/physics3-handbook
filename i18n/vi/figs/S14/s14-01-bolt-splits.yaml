@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-01-bolt-splits.py in Vietnamese.
+'$5.77\,\mathrm{m/s}$': '$5{,}77\,\mathrm{m/s}$'
+'$12.27\,\mathrm{m/s}$': '$12{,}27\,\mathrm{m/s}$'
+'reaction time': 'thời gian phản xạ'
+'A graph of position x from 0 to 100 metres against time t from 0 to 10 seconds. Eleven points: the first is at 0 m and about 0.15 s, the last at 100 m and 9.58 s. The points curve up at the start and then lie nearly on a straight line. A dashed line joins the points at 0 m and 10 m and is marked 5.77 m/s. A second dashed line joins the points at 60 m and 80 m and is marked 12.27 m/s.': 'Đồ thị vị trí x từ 0 đến 100 mét theo thời gian t từ 0 đến 10 giây. Mười một điểm: điểm đầu ở 0 m và khoảng 0,15 s, điểm cuối ở 100 m và 9,58 s. Lúc đầu các điểm cong lên, sau đó nằm gần trên một đường thẳng. Một đường nét đứt nối các điểm ở 0 m và 10 m và ghi 5,77 m/s. Một đường nét đứt thứ hai nối các điểm ở 60 m và 80 m và ghi 12,27 m/s.'

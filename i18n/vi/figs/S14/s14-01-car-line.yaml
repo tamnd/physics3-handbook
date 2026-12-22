@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-01-car-line.py in Vietnamese.
+'$\text{run } 4.0\,\mathrm{s}$': '$\text{khoảng ngang } 4{,}0\,\mathrm{s}$'
+'$\text{rise } 2.00\,\mathrm{m}$': '$\text{độ tăng } 2{,}00\,\mathrm{m}$'
+'A graph of position x in metres from 0 to 2.5 against time t in seconds from 0 to 5. Four points at 1, 2, 3 and 4 seconds with short error bars lie on a straight rising line. Two hollow points on the line, at 0.5 s and 4.5 s, are joined by a dashed run of 4.0 s and a dashed rise of 2.00 m.': 'Đồ thị vị trí x tính bằng mét từ 0 đến 2,5 theo thời gian t tính bằng giây từ 0 đến 5. Bốn điểm ở 1, 2, 3 và 4 giây có thanh sai số ngắn nằm trên một đường thẳng đi lên. Hai điểm rỗng trên đường thẳng, ở 0,5 s và 4,5 s, được nối bằng một khoảng ngang nét đứt 4,0 s và một độ tăng nét đứt 2,00 m.'
