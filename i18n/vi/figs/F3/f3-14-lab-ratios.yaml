@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-14-lab-ratios.py in Vietnamese.
+'$\text{peak (dB)}$': '$\text{đỉnh (dB)}$'
+'(a)~the chain, from the sines': '(a)~chuỗi đo, từ các sóng sin'
+'$\text{as read}$': '$\text{như đọc được}$'
+'$\text{divided by the chain}$': '$\text{chia cho chuỗi đo}$'
+'(b)~the harmonics': '(b)~các hoạ âm'
+'Simulated readings, two graphs. (a) The response of the speaker and the microphone: the peak of a sine in decibels below the peak at 1000 hertz, against the frequency. Four dots with small error bars: minus 21 decibels at 200 hertz, near minus 1.4 at 600, 0 at 1000 and minus 0.8 at 1400. (b) The ratio of the harmonic n to the fundamental against n from 1 to 7, on log-log axes. Open circles, the ratios as read, lie high, at 3.2, 2.3 and 1.5. Dots with error bars, the ratios after the response is divided out, lie on a falling line 1 over n, at 0.33, 0.20 and 0.14.': 'Số đọc mô phỏng, hai đồ thị. (a) Đáp ứng của loa và micrô: đỉnh của một sóng sin tính bằng đêxiben dưới đỉnh ở 1000 héc, theo tần số. Bốn chấm với thanh sai số nhỏ: trừ 21 đêxiben ở 200 héc, gần trừ 1,4 ở 600, 0 ở 1000 và trừ 0,8 ở 1400. (b) Tỉ số của hoạ âm n với hoạ âm cơ bản theo n từ 1 đến 7, trên trục log-log. Các vòng tròn rỗng, là các tỉ số như đọc được, nằm cao, ở 3,2, 2,3 và 1,5. Các chấm có thanh sai số, là các tỉ số sau khi chia bỏ đáp ứng, nằm trên một đường giảm 1 chia n, ở 0,33, 0,20 và 0,14.'

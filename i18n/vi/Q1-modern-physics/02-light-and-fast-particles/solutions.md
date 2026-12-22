@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/02-light-and-fast-particles/solutions.md
-source_hash: "5c027e23"
+source_hash: "76e2faf0"
 translator: agent
 reviewed_by: ""
 ---
@@ -166,4 +166,36 @@ Theo @eq:fst-energy-momentum, $E = \sqrt{(pc)^2 + (m_\mathrm{p}c^2)^2} = \sqrt{1
 
 ::: solution exr:fst-which-range
 (a) $\qty{1.0e-4}{MeV}/\qty{0.511}{MeV} = 2{,}0 \times 10^{-4}$; theo @eq:fst-newton-error sai số của Newton là 0,03 phần trăm. (b) $2/939{,}6 = 2{,}1 \times 10^{-3}$; sai số là $1{,}5 \times 2{,}1 \times 10^{-3} = 0{,}3$ phần trăm, dưới giới hạn 1 phần trăm. (c) $200/938{,}3 = 0{,}213$, so sánh được với 1; Newton lệch 33 phần trăm, nên dùng thuyết tương đối. (d) $1000/0{,}511 = 1960$; electron nằm trong miền $K \gg mc^2$, với $1 - v/c = 1{,}3 \times 10^{-7}$ theo @eq:fst-near-c.
+:::
+
+::: answer exr:fst-lab-one-run
+(a) $\qty{0.59(16)}{MeV}$. (b) $\qty{0.88(67)}{MeV}$. (c) $\beta = 1{,}0043$, lớn hơn 1: xem lời giải.
+:::
+
+::: solution exr:fst-lab-one-run
+(a) Bảng của @lab:fst-bertozzi cho $\gamma - 1 = 2{,}553$ và $\sigma_\gamma = 0{,}707$. Khi đó $mc^2 = \qty{1.5}{MeV}/2{,}553 = \qty{0.588}{MeV}$, và độ bất định tương đối của nó bằng độ bất định tương đối của $\gamma - 1$, $0{,}707/2{,}553 = 0{,}277$, nên $\sigma = \qty{0.163}{MeV}$. (b) $\gamma - 1 = 5{,}129$ và $\sigma_\gamma = 3{,}94$ cho $mc^2 = \qty{0.877}{MeV}$ và $\sigma = 0{,}877 \times 3{,}94/5{,}129 = \qty{0.675}{MeV}$. (c) $t = \qty{2.79e-8}{s}$ cho $ct = \qty{8.364}{m}$ và $\beta = 8{,}4/8{,}364 = 1{,}0043$: không có $\gamma$ nào cả. Một thời gian ngắn hơn một $\sigma_t$ đưa lần chạy vượt quá tốc độ ánh sáng, nên độ bất định của $\gamma$ không nhỏ so với $\gamma - 1$, và @eq:fst-lab-sigma, một công thức bậc một, không đúng. Độ bất định ở (b) chỉ là một chỉ dẫn thô. Đây là thêm một lí do khiến phép khớp cho lần chạy này ít trọng số.
+:::
+
+::: answer exr:fst-lab-newton-mass
+(a) Xem lời giải. (b) $\qty{1.34}{MeV}$, $\qty{2.26}{MeV}$, $\qty{3.21}{MeV}$, $\qty{9.09}{MeV}$ và $\qty{30.0}{MeV}$, so với $\qty{1.33}{MeV}$, $\qty{2.42}{MeV}$, $\qty{3.26}{MeV}$, $\qty{9.25}{MeV}$ và $\qty{29.96}{MeV}$ suy từ thời gian.
+:::
+
+::: solution exr:fst-lab-newton-mass
+(a) Thay $K = (\gamma - 1)mc^2$ vào $2K/\beta^2$. Ở tốc độ thấp, chuỗi của @eq:fst-k-series cho $(\gamma - 1) = \frac{1}{2}\beta^2 + \frac{3}{8}\beta^4 + \cdots$, nên $2(\gamma - 1)/\beta^2 = 1 + \frac{3}{4}\beta^2 + \cdots$. (b) Với mỗi $K$, $\gamma = 1 + K/(\qty{0.511}{MeV})$ và $\beta^2 = 1 - 1/\gamma^2$. Với $\qty{0.5}{MeV}$, $\gamma = 1{,}978$, $\beta^2 = 0{,}7445$ và $2K/\beta^2 = \qty{1.343}{MeV}$. Các năng lượng khác cho $\qty{2.258}{MeV}$, $\qty{3.207}{MeV}$, $\qty{9.09}{MeV}$ và $\qty{30.03}{MeV}$. Các giá trị suy từ thời gian đi theo các tiên đoán này: hiệu lớn nhất, ở $\qty{1.0}{MeV}$, đến từ lần chạy chậm $\qty{0.10e-8}{s}$. "Khối lượng" của Newton tăng theo năng lượng vì quy tắc sai, không phải vì khối lượng thay đổi.
+:::
+
+::: answer exr:fst-lab-long-path
+(a) Khoảng $\qty{830}{m}$. (b) $\qty{5.1e-12}{s}$.
+:::
+
+::: solution exr:fst-lab-long-path
+(a) $\gamma = 1 + 15/0{,}511 = 30{,}35$ và $\beta = \sqrt{1 - 1/\gamma^2} = 0{,}999457$. Độ chậm so với ánh sáng trên quãng đường $L$ là $\Delta t = (L/c)(1/\beta - 1)$, với $1/\beta - 1 = 5{,}43 \times 10^{-4}$. Với $L = \qty{8.4}{m}$, đó là $\qty{1.52e-11}{s}$. Để $\Delta t = 3\sigma_t = \qty{1.5e-9}{s}$, quãng đường phải là $L = c\,\Delta t/(1/\beta - 1) = \qty{828}{m}$. (b) $\sigma_t = \qty{1.52e-11}{s}/3 = \qty{5.1e-12}{s}$, tốt hơn đồng hồ của năm 1964 một trăm lần.
+:::
+
+::: answer exr:fst-constant-force
+(a) Xem lời giải. (b) $\qty{11.96}{ns}$ và $\qty{3.11}{m}$. (c) Newton: $\qty{1.69}{ns}$ và $\qty{0.250}{m}$.
+:::
+
+::: solution exr:fst-constant-force
+(a) Theo @eq:fst-velocity, $v/c = pc/E$ với $E = \sqrt{(pc)^2 + (mc^2)^2}$. Thay $p = Ft$ và chia cả tử và mẫu cho $c$. (b) Ở $\beta = 0{,}99$, $\gamma = 7{,}089$. Động lượng là $pc = \gamma\beta mc^2 = \qty{3.586}{MeV}$, và $t = p/F = \qty{3.586}{MeV}/(c \times \qty{1}{MeV/m}) = \qty{3.586}{m}/c = \qty{11.96}{ns}$. Lực thực hiện công $Fx$, bằng động năng $(\gamma - 1)mc^2 = \qty{3.111}{MeV}$, nên $x = \qty{3.11}{m}$. (c) Công thức $v = Ft/m$ của Newton cho $t = 0{,}99\,mc/F = 0{,}99 \times \qty{0.511}{m}/c = \qty{1.69}{ns}$, và $x = \frac{1}{2}mv^2/F = \qty{0.250}{m}$. Thời gian thật dài hơn 7,1 lần và quãng đường thật dài hơn 12 lần.
 :::

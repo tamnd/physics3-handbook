@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.36pt" height="139.73pt" viewBox="0 0 375.36 139.73">
 <!-- figure q1-02-k-v from figs/Q1/q1-02-k-v.py, function k_v; fig:fst-k-v -->
-<metadata id="m3-figure">{"name": "q1-02-k-v", "source": "figs/Q1/q1-02-k-v.py", "function": "k_v", "labels": ["fig:fst-k-v"], "sha256": "852c976ec10c295f62485b19076c5420b9dde29c0abc04000a751dc574e3208f", "alt": "Two plots against v over c from 0 to 1. Left: the kinetic energy in units of m c squared. A dashed curve labelled Newton rises to 0.5 at v over c equal to 1. A solid curve labelled relativity lies on it at low speed, rises above it after about 0.4, and grows without limit near 1. Right: the ratio of the two kinetic energies, relativity over Newton. It starts at 1, is 1.07 at 0.3 and 1.24 at 0.5, and rises steeply near 1; points mark 0.3, 0.5 and 0.9, where it is 3.20."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-k-v", "source": "figs/Q1/q1-02-k-v.py", "function": "k_v", "labels": ["fig:fst-k-v"], "sha256": "b9850f8d87ae758c593ccb9b357ca01f869285a58ecce370ed93064b6f1673bb", "alt": "Two plots against v over c from 0 to 1. Left: the kinetic energy in units of m c squared. A dashed curve labelled Newton rises to 0.5 at v over c equal to 1. A solid curve labelled relativity lies on it at low speed, rises above it after about 0.4, and grows without limit near 1. Right: the ratio of the two kinetic energies, relativity over Newton. It starts at 1, is 1.07 at 0.3 and 1.24 at 0.5, and rises steeply near 1; points mark 0.3, 0.5 and 0.9, where it is 3.20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

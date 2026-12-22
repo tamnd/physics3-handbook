@@ -1,0 +1,10 @@
+key: burns1993
+type: report
+authors: [G. W. Burns, M. G. Scroger, G. F. Strouse, M. C. Croarkin, W. F. Guthrie]
+title: Temperature-Electromotive Force Reference Functions and Tables for the Letter-Designated Thermocouple Types Based on the ITS-90
+publisher: National Institute of Standards and Technology
+year: 1993
+number: NIST Monograph 175
+doi: 10.6028/NIST.MONO.175
+open: true
+note: The reference functions of the thermocouples, among them type K, with the voltage against the ITS-90 temperature for a reference junction at 0 degrees Celsius.

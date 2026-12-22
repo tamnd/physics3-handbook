@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-04-lab-results.py in Vietnamese.
+'(a)~readings at rest': '(a)~số đọc khi đứng yên'
+'(b)~blocks of 100': '(b)~các khối 100'
+'(c)~clicks on the jar': '(c)~tiếng tách trên lọ'
+'Simulated data, in three panels. (a) A histogram of acceleration from 9.76 m/s^2 to 9.85 m/s^2 drawn as a density, with a bell curve over it that the bars follow. (b) Bars of the fraction of blocks against the count from 0 to 7, highest at 2 near 0.29, with a dot near the top of each bar. (c) Bars of the fraction of intervals against the count from 5 to 35, scattered about a bell of dots that peaks near 0.095 at 17.': 'Số liệu mô phỏng, trong ba hình. (a) Một biểu đồ tần số của gia tốc từ 9,76 m/s^2 đến 9,85 m/s^2 vẽ dưới dạng mật độ, với một đường cong hình chuông vẽ chồng lên mà các cột bám theo. (b) Các cột của tỉ lệ số khối theo số đếm từ 0 đến 7, cao nhất tại 2, gần 0,29, với một chấm gần đỉnh mỗi cột. (c) Các cột của tỉ lệ số khoảng theo số đếm từ 5 đến 35, tản quanh một hình chuông gồm các chấm có đỉnh gần 0,095 tại 17.'

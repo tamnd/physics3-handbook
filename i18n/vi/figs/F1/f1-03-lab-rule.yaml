@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-03-lab-rule.py in Vietnamese.
+'v (mph)': 'v (mph)'
+'d (ft)': 'd (ft)'
+'braking part': 'phần phanh'
+'A graph of the stopping distance d in feet, from 0 to 350 up, against the speed v in mph, from 0 to 80 across. Six dots at 20, 30, 40, 50, 60 and 70 mph rise from 40 to 315 feet. A curve in the accent, marked d equals v plus v squared over 20, starts at zero and passes through all six dots. A dashed straight line from zero, marked d equals v, reaches 70 feet at 70 mph. A double arrow between the line and the curve at 60 mph is marked braking part.': 'Một đồ thị của quãng đường dừng xe d theo foot, từ 0 đến 350 theo chiều dọc, theo tốc độ v theo mph, từ 0 đến 80 theo chiều ngang. Sáu chấm ở 20, 30, 40, 50, 60 và 70 mph đi lên từ 40 đến 315 foot. Một đường cong màu nhấn, ghi d bằng v cộng v bình phương chia 20, bắt đầu từ không và đi qua cả sáu chấm. Một đường thẳng nét đứt từ không, ghi d bằng v, đạt 70 foot ở 70 mph. Một mũi tên hai đầu giữa đường thẳng và đường cong ở 60 mph ghi phần phanh.'

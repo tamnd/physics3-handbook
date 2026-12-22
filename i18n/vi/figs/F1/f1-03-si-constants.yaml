@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-03-si-constants.py in Vietnamese.
+'base units': 'đơn vị cơ bản'
+'constants': 'hằng số'
+'$\mathrm{mol}$': '$\mathrm{mol}$'
+'A grid of seven rows and seven columns. The rows are the constants Delta nu sub Cs, c, h, e, k sub B, N sub A and K sub cd; the columns are the units s, m, kg, A, K, mol and cd. Dots mark the constants used by each unit. The column s has one dot, at Delta nu. The column m has dots at Delta nu and c; kg at Delta nu, c and h; A at Delta nu and e; K at Delta nu, h and k sub B; mol only at N sub A; cd at Delta nu, h and K sub cd. On the diagonal, the dot of each constant in its own unit is in the accent and larger.': 'Một lưới bảy hàng và bảy cột. Các hàng là các hằng số Delta nu chỉ số Cs, c, h, e, k chỉ số B, N chỉ số A và K chỉ số cd; các cột là các đơn vị s, m, kg, A, K, mol và cd. Các chấm đánh dấu các hằng số mà mỗi đơn vị dùng. Cột s có một chấm, ở Delta nu. Cột m có chấm ở Delta nu và c; kg ở Delta nu, c và h; A ở Delta nu và e; K ở Delta nu, h và k chỉ số B; mol chỉ ở N chỉ số A; cd ở Delta nu, h và K chỉ số cd. Trên đường chéo, chấm của mỗi hằng số ở đơn vị của chính nó có màu nhấn và lớn hơn.'

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-02-lab-heights.py in Vietnamese.
+'$\text{jump}$': '$\text{lượt}$'
+'from the flight time': 'từ thời gian bay'
+'from the integral': 'từ tích phân'
+? 'A graph of the height of the jump in centimetres, from 33 to 44, for the jumps 1 to 5. Each jump has two points: one from the flight time and one from the take-off speed of the integral. The points from the flight time lie between about 38 and 42 centimetres, around a dashed line at 39.9. The points from the integral lie between about 35 and 40 centimetres, around a dashed line at 37.7. For every jump the point from the flight time is the higher one. A dot beside each of the two names gives the colour of its points.'
+: 'Một đồ thị của độ cao của cú nhảy tính bằng xentimét, từ 33 tới 44, cho các cú nhảy 1 tới 5. Mỗi cú nhảy có hai điểm: một điểm từ thời gian bay và một điểm từ tốc độ rời đất của tích phân. Các điểm từ thời gian bay nằm trong khoảng từ 38 tới 42 xentimét, quanh một đường nét đứt ở 39,9. Các điểm từ tích phân nằm trong khoảng từ 35 tới 40 xentimét, quanh một đường nét đứt ở 37,7. Với mọi cú nhảy, điểm từ thời gian bay là điểm cao hơn. Một dấu chấm bên cạnh mỗi tên trong hai tên cho màu của các điểm của nó.'

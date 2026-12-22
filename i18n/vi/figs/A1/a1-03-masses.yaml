@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-03-masses.py in Vietnamese.
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'Earth': 'Trái Đất'
+'Pluto': 'Pluto'
+'today': 'ngày nay'
+'Newton, 1726': 'Newton, 1726'
+'A chart with four rows, Jupiter, Saturn, the Earth and Pluto, on a logarithmic scale of the mass as a fraction of the mass of the Sun, from one billionth to one hundredth. Dots give the values of today: Jupiter near one thousandth, Saturn near three ten-thousandths, the Earth near three millionths and Pluto near seven billionths. Open circles give Newton''s values of 1726: on top of the dots for Jupiter and Saturn, and at twice the value of today for the Earth. Pluto has no open circle.': 'Biểu đồ bốn hàng, Sao Mộc, Sao Thổ, Trái Đất và Pluto, trên thang logarit của khối lượng tính theo phần của khối lượng Mặt Trời, từ một phần tỉ đến một phần trăm. Các chấm đặc cho giá trị ngày nay: Sao Mộc gần một phần nghìn, Sao Thổ gần ba phần mười nghìn, Trái Đất gần ba phần triệu và Pluto gần bảy phần tỉ. Các vòng tròn rỗng cho giá trị của Newton năm 1726: trùng với các chấm của Sao Mộc và Sao Thổ, và bằng hai lần giá trị ngày nay cho Trái Đất. Pluto không có vòng tròn rỗng.'

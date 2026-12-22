@@ -67,37 +67,44 @@
 - id: ground-reaction-force
   term:
     en: ground reaction force
-  home: B1/02-running-and-jumping
+    vi: phản lực của mặt đất
+  home: B1/02-running-and-jumping/01-jmp-standing-jump
   prerequisites: [normal-force, impulse]
 - id: flight-time
   term:
     en: flight time
-  home: B1/02-running-and-jumping
+    vi: thời gian bay
+  home: B1/02-running-and-jumping/01-jmp-standing-jump
   prerequisites: [projectile-motion]
 - id: spring-mass-model
   term:
     en: spring-mass model
-  home: B1/02-running-and-jumping
+    vi: mô hình lò xo khối lượng
+  home: B1/02-running-and-jumping/04-jmp-legs-as-springs
   prerequisites: [spring-constant, simple-harmonic-motion]
 - id: leg-stiffness
   term:
     en: leg stiffness
-  home: B1/02-running-and-jumping
+    vi: độ cứng của chân
+  home: B1/02-running-and-jumping/04-jmp-legs-as-springs
   prerequisites: [spring-mass-model]
 - id: contact-time
   term:
     en: contact time
-  home: B1/03-bounces-and-collisions
+    vi: thời gian tiếp xúc
+  home: B1/03-bounces-and-collisions/02-bnc-where-energy-goes
   prerequisites: [coefficient-of-restitution, impulse]
 - id: centre-of-percussion
   term:
     en: centre of percussion
-  home: B1/03-bounces-and-collisions
+    vi: tâm va chạm
+  home: B1/03-bounces-and-collisions/04-bnc-bats-and-rackets
   prerequisites: [moment-of-inertia, impulse]
 - id: sweet-spot
   term:
     en: sweet spot
-  home: B1/03-bounces-and-collisions
+    vi: điểm ngọt
+  home: B1/03-bounces-and-collisions/04-bnc-bats-and-rackets
   prerequisites: [centre-of-percussion]
 - id: food-energy
   term:

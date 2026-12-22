@@ -1,0 +1,7 @@
+title: Heat radiation and Planck's law
+budget: 52
+concepts: [absorptance, blackbody, kirchhoffs-law-of-radiation, emissivity, spectral-radiance, radiant-exitance, stefan-boltzmann-law, wien-displacement-law, planck-constant, energy-quantum, planck-law, einstein-solid]
+figures: [q1-03-opening, q1-03-cavity-hole, q1-03-kirchhoff, q1-03-radiance, q1-03-jacobian, q1-03-planck-family, q1-03-two-peaks, q1-03-solar, q1-03-reststrahlen, q1-03-isochromat, q1-03-levels, q1-03-mean-energy, q1-03-three-laws, q1-03-planck-fit, q1-03-integrand, q1-03-roots, q1-03-firas-fit, q1-03-einstein-solid, q1-03-three-solids, q1-03-filament-circuit, q1-03-tungsten-resistance, q1-03-filament-power, q1-03-filament-spectra, q1-03-misc-glow, q1-03-misc-band]
+sims: []
+data: [cobe-firas, solar-am0, rubens-kurlbaum1901, weber1875-diamond, janaf-heat-capacities, forsythe-worthing1925]
+sources: [fixsen1996, fixsen2009, kirchhoff1860, lummer1895, stefan1879, boltzmann1884, wien1893, wien1896, kopp2011, prsa2016, astm2000, rayleigh1900, jeans1905, lummer1900, rubens1901, kragh2000, krane2019, eisberg1985, planck1900a, planck1900b, planck1901, penzias1965, dicke1965, fixsen2002, einstein1907, weber1875, chase1998, debye1912, forsythe1925, desai1984a, ehrenfest1911]

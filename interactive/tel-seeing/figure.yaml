@@ -1,0 +1,165 @@
+# A1, chapter 4, fig:tel-seeing. The still program figs/A1/a1-04-seeing.py shows a computed model of the image of one
+# star through a telescope of diameter D = 10 r0 at 500 nm: (a) with no air, the Airy pattern, with a bar of
+# 10 lambda/D; (b) one short exposure through a Kolmogorov phase screen, a cloud of speckles; (c) the mean of 100
+# short exposures, a smooth blur; (d) one short exposure with adaptive optics that removes the wide wrinkles, one
+# actuator for each r0 across. The reader sets the Fried parameter r0 at 500 nm, the wavelength lambda, the aperture
+# D, the frame k of the short exposures and the actuators n across one r0 (0 turns the correction off). The model
+# gives r0 at lambda, r0 (lambda/500 nm)^(6/5) (exr:tel-seeing-ao); the diffraction limit 1.22 lambda/D
+# (eq:tel-rayleigh); the seeing lambda/r0 (eq:tel-seeing); their ratio; D/r0, about the speckles across the cloud;
+# and (D/r0)^2, the patches of size r0 on the mirror (exr:tel-seeing-ao). From the picture it gives the width of (c)
+# at half its peak in lambda/r0 and the peaks of (c) and (d) against the peak of (a). The picture is the model of the
+# still: phase screens with power as f^(-11/3), scaled so that the phase differs by 6.88 rad^2 in the mean between
+# points r0 apart, |FT|^2 of the light over the opening, the mean of 100 frames, and for (d) the screen without the
+# Fourier components of period longer than two actuator spacings. The opening is 48 points across, half the 96 of the still.
+# The grid resolves r0 down to 4 points: past D/r0 = 12 the panels and the three readouts of the picture stay at
+# D/r0 = 12, and the figure says so; the readouts of the text use the true D/r0. Below D/r0 = 1 the aperture is no
+# wider than r0, eq:tel-seeing no longer applies, and the figure says that the image is a sharp spot that moves.
+# The width of (c) is read on points 3 lambda/(8D) apart, so for a spot near the diffraction limit it gives about
+# 0.9 lambda/D for the true 1.03 lambda/D. The random numbers of the screens come from a fixed seed but not from
+# numpy, so the speckles are other dots than in the still. At the start values (r0 = 10 cm, lambda = 500 nm,
+# D = 1 m, so D = 10 r0; frame 1; n = 1) panel (a) is the one of the still, and (b), (c) and (d) are the same kind of
+# picture with the same parameters: (c) is 0.95 lambda/r0 wide with a peak of 1.0 percent, and (d) has a peak of
+# 0.70, inside the bounds that the still asserts and as the text says.
+inputs:
+  - key: r0
+    label:
+      en: "Fried parameter at 500 nm, <var>r</var><sub>0</sub> (cm)"
+      vi: "Tham số Fried ở 500 nm, <var>r</var><sub>0</sub> (cm)"
+    min: 2
+    max: 30
+    step: 0.5
+    start: 10
+  - key: lam
+    label:
+      en: "Wavelength, <var>λ</var> (µm)"
+      vi: "Bước sóng, <var>λ</var> (µm)"
+    min: 0.4
+    max: 2.5
+    step: 0.01
+    start: 0.5
+  - key: D
+    label:
+      en: "Aperture, <var>D</var> (m)"
+      vi: "Khẩu độ, <var>D</var> (m)"
+    min: 0.05
+    max: 40
+    step: 0.05
+    start: 1
+  - key: k
+    label:
+      en: "Short exposure number, <var>k</var>"
+      vi: "Số thứ tự lần phơi sáng ngắn, <var>k</var>"
+    min: 1
+    max: 100
+    step: 1
+    start: 1
+  - key: n
+    label:
+      en: "Actuators across one <var>r</var><sub>0</sub>, <var>n</var> (0: off)"
+      vi: "Số bộ chấp hành trên một <var>r</var><sub>0</sub>, <var>n</var> (0: tắt)"
+    min: 0
+    max: 2
+    step: 0.25
+    start: 1
+readout:
+  - key: r0l
+    label:
+      en: "Fried parameter at <var>λ</var>, <var>r</var><sub>0</sub>"
+      vi: "Tham số Fried ở <var>λ</var>, <var>r</var><sub>0</sub>"
+    unit: "cm"
+    digits: 1
+  - key: thR
+    label:
+      en: "Diffraction limit, 1.22 <var>λ</var>/<var>D</var> (″)"
+      vi: "Giới hạn nhiễu xạ, 1,22 <var>λ</var>/<var>D</var> (″)"
+    unit: ""
+    digits: 4
+  - key: thS
+    label:
+      en: "Seeing, <var>λ</var>/<var>r</var><sub>0</sub> (″)"
+      vi: "Độ nhòe khí quyển, <var>λ</var>/<var>r</var><sub>0</sub> (″)"
+    unit: ""
+    digits: 2
+  - key: ratio
+    label:
+      en: "Seeing over the diffraction limit"
+      vi: "Độ nhòe khí quyển chia cho giới hạn nhiễu xạ"
+    unit: ""
+    digits: 1
+  - key: q
+    label:
+      en: "<var>D</var>/<var>r</var><sub>0</sub>, about the speckles across"
+      vi: "<var>D</var>/<var>r</var><sub>0</sub>, cỡ số đốm sáng trên bề ngang"
+    unit: ""
+    digits: 1
+  - key: np
+    label:
+      en: "Patches of size <var>r</var><sub>0</sub> on the mirror, (<var>D</var>/<var>r</var><sub>0</sub>)<sup>2</sup>"
+      vi: "Số mảng cỡ <var>r</var><sub>0</sub> trên gương, (<var>D</var>/<var>r</var><sub>0</sub>)<sup>2</sup>"
+    unit: ""
+    digits: 0
+  - key: fw
+    label:
+      en: "In the picture: width of (c) at half its peak, in <var>λ</var>/<var>r</var><sub>0</sub>"
+      vi: "Trong hình: bề rộng của (c) ở nửa độ cao đỉnh, theo <var>λ</var>/<var>r</var><sub>0</sub>"
+    unit: ""
+    digits: 2
+  - key: pk
+    label:
+      en: "In the picture: peak of (c) against the peak with no air"
+      vi: "Trong hình: đỉnh của (c) so với đỉnh khi không có không khí"
+    unit: ""
+    digits: 3
+  - key: sao
+    label:
+      en: "In the picture: peak of (d) against the peak with no air"
+      vi: "Trong hình: đỉnh của (d) so với đỉnh khi không có không khí"
+    unit: ""
+    digits: 2
+say:
+  small:
+    en: "The aperture is no wider than r₀, with D/r₀ = {q}. The image stays a sharp spot near the diffraction limit of {thR}″, but it moves and flickers. The long exposure keeps {pk} of the peak with no air."
+    vi: "Khẩu độ không rộng hơn r₀, với D/r₀ = {q}. Ảnh vẫn là một chấm sắc nét gần giới hạn nhiễu xạ {thR}″, nhưng nó di chuyển và chập chờn độ sáng. Lần phơi sáng dài giữ {pk} đỉnh khi không có không khí."
+  seeing:
+    en: "The aperture spans D/r₀ = {q} patches of size r₀, so a short exposure is a cloud of speckles. The seeing, {thS}″, is {ratio} times the diffraction limit of {thR}″. The adaptive optics brings the peak back to {sao} of its value with no air."
+    vi: "Khẩu độ trải qua D/r₀ = {q} mảng cỡ r₀, nên một lần phơi sáng ngắn là một đám đốm sáng. Độ nhòe khí quyển {thS}″ gấp {ratio} lần giới hạn nhiễu xạ {thR}″. Quang học thích ứng đưa đỉnh trở lại {sao} giá trị khi không có không khí."
+  seeing-off:
+    en: "The aperture spans D/r₀ = {q} patches of size r₀, so a short exposure is a cloud of speckles. The seeing, {thS}″, is {ratio} times the diffraction limit of {thR}″. With no correction, panel (d) is panel (b)."
+    vi: "Khẩu độ trải qua D/r₀ = {q} mảng cỡ r₀, nên một lần phơi sáng ngắn là một đám đốm sáng. Độ nhòe khí quyển {thS}″ gấp {ratio} lần giới hạn nhiễu xạ {thR}″. Không có hiệu chỉnh, ô (d) giống ô (b)."
+  wide:
+    en: "The aperture spans D/r₀ = {q} patches of size r₀, {np} in all. The seeing, {thS}″, is {ratio} times the diffraction limit of {thR}″. The panels show D/r₀ = 12, the most the model grid resolves."
+    vi: "Khẩu độ trải qua D/r₀ = {q} mảng cỡ r₀, tổng cộng {np} mảng. Độ nhòe khí quyển {thS}″ gấp {ratio} lần giới hạn nhiễu xạ {thR}″. Các ô vẽ ở D/r₀ = 12, mức lớn nhất lưới mô hình phân giải được."
+checks:
+  # The start values, the still picture: r0 = 10 cm at 500 nm gives the seeing 1.03″ (eq:tel-seeing and the text after
+  # it), against 0.126″ for D = 1 m (eq:tel-rayleigh), with D = 10 r0 (the caption of fig:tel-seeing). In the model
+  # the long exposure is about lambda/r0 wide at half its peak, with a peak below 3 percent of the peak with no air
+  # (the text before fig:tel-seeing), and the adaptive optics brings the peak back to about 0.7 (section Resolution,
+  # "Adaptive optics", the paragraph after fig:tel-ao-loop).
+  - in: {}
+    out: {r0l: 10, thR: 0.12582153181072878, thS: 1.0313240312354817, ratio: 8.19672131147541, q: 10, np: 100, fw: 0.9509048516782028, pk: 0.010400418101976573, sao: 0.6988535041007266, say: seeing}
+  # The telescope of 10 m of the text after eq:tel-seeing and of exr:tel-seeing-ao (b) and (c): the diffraction limit
+  # 0.0126″, 82 times smaller than the seeing of 1.03″, and 10 000 patches.
+  - in: {D: 10}
+    out: {thR: 0.01258215318107288, thS: 1.0313240312354817, ratio: 81.96721311475407, q: 100, np: 10000, say: wide}
+  # exr:tel-seeing-ao at 2.2 µm: (a) r0 = 0.59 m (0.592 in the solution), (b) 0.77″ against 0.055″, 14 times
+  # smaller, (c) about 290 patches, 35 times fewer than the 10 000 at 500 nm.
+  - in: {D: 10, lam: 2.2}
+    out: {r0l: 59.175673811989626, thR: 0.055361473996720666, thS: 0.7668397240145508, ratio: 13.851504821926788, q: 16.89883588275068, np: 285.570654192142, say: wide}
+  # ex:tel-hubble: Hubble, D = 2.4 m at 500 nm, resolves 0.052″.
+  - in: {D: 2.4}
+    out: {thR: 0.05242563825447033, say: wide}
+  # chk:tel-resolution, item 2 of its solution: 4 m at 550 nm gives 0.035″. The seeing of 0.8″ there is near
+  # r0 = 12.5 cm at 500 nm (0.81″), 23 times the diffraction limit.
+  - in: {D: 4, lam: 0.55, r0: 12.5}
+    out: {thR: 0.03460092124795042, thS: 0.8094808657056822, ratio: 23.394777841460847, say: wide}
+  # The text after eq:tel-seeing: a telescope of 10 cm, D = r0, is limited by diffraction, 1.26″ against the seeing
+  # of 1.03″, so the 10 m telescope shows about as much detail as one of 10 cm. The aperture smaller than r0 sees a
+  # sharp image that moves (the text before eq:tel-seeing).
+  - in: {D: 0.1}
+    out: {thR: 1.2582153181072877, thS: 1.0313240312354817, ratio: 0.8196721311475409, q: 1, np: 1, fw: 1.1691981068397328, pk: 0.4782976503552518, sao: 0.7520697148964586, say: small}
+  # Panel (d) of fig:tel-seeing with the correction off: the short exposure of (b), its peak a few percent.
+  - in: {n: 0}
+    out: {sao: 0.034171592332365865, say: seeing-off}
+  # Another frame of fig:tel-seeing: the corrected peak stays near the 0.7 of the text after fig:tel-ao-loop.
+  - in: {k: 2}
+    out: {fw: 0.9509048516782028, pk: 0.010400418101976573, sao: 0.6268469127366464, say: seeing}

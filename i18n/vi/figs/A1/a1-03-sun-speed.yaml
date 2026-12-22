@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-03-sun-speed.py in Vietnamese.
+'Jan': 'T1'
+'Apr': 'T4'
+'Jul': 'T7'
+'Oct': 'T10'
+'mean': 'trung bình'
+'perihelion': 'cận nhật'
+'aphelion': 'viễn nhật'
+'186.4 d': '186,4 ngày'
+'178.8 d': '178,8 ngày'
+'A graph of the daily motion of the Sun along the ecliptic, in degrees a day, through the months of 2025. The curve is highest at the start of January, near 1.019 degrees, falls to its lowest at the start of July, near 0.953 degrees, and rises again to the end of the year. A dashed line marks the mean, 0.986 degrees a day. The part of the year from the March equinox to the September equinox is shaded; it holds the low part of the curve and is the longer part of the year.': 'Đồ thị chuyển động hằng ngày của Mặt Trời dọc theo hoàng đạo, tính bằng độ mỗi ngày, qua các tháng của năm 2025. Đường cong cao nhất vào đầu tháng 1, gần 1,019 độ, giảm xuống thấp nhất vào đầu tháng 7, gần 0,953 độ, rồi lại tăng đến cuối năm. Một đường nét đứt đánh dấu giá trị trung bình, 0,986 độ mỗi ngày. Phần của năm từ điểm xuân phân đến điểm thu phân được tô đậm; nó chứa phần thấp của đường cong và là phần dài hơn của năm.'

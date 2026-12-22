@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-03-ball-rules.py in Vietnamese.
+'$\text{tennis}$': '$\text{quần vợt}$'
+'$\text{table tennis}$': '$\text{bóng bàn}$'
+'$\text{basketball}$': '$\text{bóng rổ}$'
+'$\text{squash, }45\ ^\circ\mathrm{C}$': '$\text{bóng quần, }45\ ^\circ\mathrm{C}$'
+'$\text{squash, }23\ ^\circ\mathrm{C}$': '$\text{bóng quần, }23\ ^\circ\mathrm{C}$'
+? 'A horizontal axis of e from 0.3 to 1, with five rows above it, each named on the left. Tennis: a box from about 0.73 to 0.76. Table tennis: a box from about 0.89 to 0.92. Basketball: a narrow box from about 0.76 to 0.78. Squash at 45 degrees Celsius: a box from 0.50 to about 0.55. Squash at 23 degrees Celsius: a dot at about 0.35 with an arrow to the right.'
+: 'Một trục nằm ngang của e từ 0,3 tới 1, với năm hàng phía trên, mỗi hàng có tên ở bên trái. Quần vợt: một hộp từ khoảng 0,73 tới 0,76. Bóng bàn: một hộp từ khoảng 0,89 tới 0,92. Bóng rổ: một hộp hẹp từ khoảng 0,76 tới 0,78. Bóng quần ở 45 độ C: một hộp từ 0,50 tới khoảng 0,55. Bóng quần ở 23 độ C: một chấm ở khoảng 0,35 với một mũi tên hướng sang phải.'

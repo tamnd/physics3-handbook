@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-11-lab-static.py in Vietnamese.
+'storey 1: $k$ = 797(16) N/m': 'tầng cột 1: $k$ = 797(16) N/m'
+'storey 2: $k$ = 804(20) N/m': 'tầng cột 2: $k$ = 804(20) N/m'
+'storey 3: $k$ = 803(24) N/m': 'tầng cột 3: $k$ = 803(24) N/m'
+'Simulated readings. A graph of the shift of each storey, in millimetres from 0 to 7, against the pull on the top floor, in newtons from 0 to 5. Five points for each of the three storeys, in three colours, lie close to three almost equal straight lines through the origin; at 4.9 newtons each storey has shifted about 6 millimetres. The labels give the slopes as stiffnesses: storey 1, 797(16) newtons per metre; storey 2, 804(20); storey 3, 803(24).': 'Số đọc mô phỏng. Đồ thị độ dời của mỗi tầng cột, tính bằng milimét từ 0 đến 7, theo lực kéo lên tầng trên cùng, tính bằng niutơn từ 0 đến 5. Năm điểm của mỗi tầng cột trong ba tầng cột, với ba màu, nằm gần ba đường thẳng gần như bằng nhau đi qua gốc; tại 4,9 niutơn mỗi tầng cột đã dời khoảng 6 milimét. Các nhãn cho hệ số góc dưới dạng độ cứng: tầng cột 1, 797(16) niutơn trên mét; tầng cột 2, 804(20); tầng cột 3, 803(24).'
