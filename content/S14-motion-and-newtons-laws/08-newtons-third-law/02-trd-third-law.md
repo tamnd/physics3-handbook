@@ -24,7 +24,7 @@ The minus sign gives the opposite direction. The size of the two forces is the s
 
 Note what the law does not need. It holds at every instant, while the forces grow or shrink, as the skaters push apart. It holds for bodies at rest and for bodies in motion, fast or slow, light or heavy. It holds for pushes of contact and for pulls at a distance, such as the pull of gravity. You never need to know which body "started" the interaction.
 
-Two of the examples of Newton are these [@newton1999, p. 417]. If you press a stone with your finger, the stone presses your finger. If a horse pulls a stone with a rope, the rope pulls the horse back toward the stone, as much as it pulls the stone forward.
+Two of the examples of Newton are these [@newton1999, p. 417]. If you press a stone with your finger, the stone presses your finger. If a horse pulls a stone with a rope, the rope also pulls the horse back toward the stone. It pulls the horse back as much as it pulls the stone forward.
 
 ## The truck and the fly
 

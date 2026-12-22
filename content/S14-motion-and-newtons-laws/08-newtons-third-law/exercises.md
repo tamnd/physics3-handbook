@@ -65,13 +65,13 @@ A girl pulls two sleds along level snow (made up, @exr:trd-sleds). A second rope
 :::
 
 ::: exercise exr:trd-heavy-rope (A rope that is not light) {level=3 kind=derivation}
-A rope of mass $M$ and length $L$ lies straight on smooth ice. A boy pulls its front end along the rope with a force $F$, and the whole rope speeds up. (a) Find the acceleration of the rope. (b) Take as a system the back part of the rope, of length $x$. Show that the pull of the front part on it is $T = F x / L$. (c) Find the pull at the middle of the rope and at \qty{2.0}{m} from its back end for $M = \qty{12}{kg}$, $L = \qty{8.0}{m}$ and $F = \qty{30}{N}$. (d) In @exr:trd-sleds the ropes are light. Use the system of a short piece of rope to explain why the pull is the same along a light rope, even while it speeds up.
+A rope of mass $M$ and length $L$ lies straight on smooth ice. A boy pulls its front end along the rope with a force $F$, and the whole rope speeds up. (a) Find the acceleration of the rope. (b) Take as a system the back part of the rope, of length $x$. Show that the pull of the front part on it is $T = F x / L$. (c) Find the pull at the middle of the rope and at \qty{2.0}{m} from its back end for $M = \qty{12}{kg}$, $L = \qty{8.0}{m}$ and $F = \qty{30}{N}$. (d) In @exr:trd-sleds the ropes are light. Why is the pull the same all along a light rope, even while it speeds up? Explain with the system of a short piece of rope.
 :::
 
 ## Walking, swimming and rockets
 
 ::: exercise exr:trd-walk-data (The walker slows down) {level=2 kind=data}
-The table gives three more readings of the force plate of @fig:trd-walk-grf [@fukuchi2018]. They are the push of the ground on the left foot of the walker of @ex:trd-walker, and at these times it is the only foot on the ground. The walker has a mass of \qty{74.3}{kg} and a weight of \qty{728.9}{N}. Leave out the air and the small sideways push.
+The table gives three more readings of the force plate of @fig:trd-walk-grf [@fukuchi2018]. They are the push of the ground on the left foot of the walker of @ex:trd-walker. At these times it is the only foot on the ground. The walker has a mass of \qty{74.3}{kg} and a weight of \qty{728.9}{N}. Leave out the air and the small sideways push.
 
 | time (s) | 0.200 | 0.300 | 0.400 |
 | --- | --- | --- | --- |

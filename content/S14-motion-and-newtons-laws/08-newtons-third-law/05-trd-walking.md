@@ -2,7 +2,7 @@
 title: Walking, swimming and rockets
 ---
 
-A walker, a swimmer and a rocket all start from rest and speed up. Each needs a forward force from another body, because no body can push on itself. This section finds that body each time. The answer is always the same: the walker, the swimmer or the rocket pushes something backward, and by the third law that thing pushes it forward (@law:trd-third-law).
+A walker, a swimmer and a rocket all start from rest and speed up. Each needs a forward force from another body, because no body can push on itself. This section finds that body each time. The answer is always the same. The walker, the swimmer or the rocket pushes something backward, and by the third law that thing pushes it forward (@law:trd-third-law).
 
 ## The push of the ground on a foot
 
@@ -20,17 +20,17 @@ On smooth ice the friction is small. The foot slides backward, as the dashed arr
 
 ## A force plate
 
-A force plate is a flat plate in the floor with force sensors under it. When a foot stands on the plate, the sensors measure the push of the foot on the plate, in three directions. The third law then gives the push of the plate on the foot: the same size, the other direction. So a force plate measures the forces of the ground on a walker.
+How can you measure the push of the ground on a foot? You use a force plate: a flat plate in the floor with force sensors under it. When a foot stands on the plate, the sensors measure the push of the foot on the plate, in three directions. The third law then gives the push of the plate on the foot: the same size, the other direction. So a force plate measures the forces of the ground on a walker.
 
 @fig:trd-walk-grf shows real data from a laboratory of walking [@fukuchi2018]. A man of mass \qty{74.3}{kg} walked barefoot along a walkway at \qty{1.21}{m/s}, his own comfortable speed. His left foot landed on a force plate. The foot stayed on the plate for \qty{0.673}{s}. The graphs show the up part and the forward part of the push of the plate on his foot, against the time from the landing. His weight is $m\const{g} = \qty{74.3}{kg} \times \const{g} = \qty{728.9}{N}$ (Chapter 9).
 
 ::: figure fig:trd-walk-grf {fig=s14-08-walk-grf width=1}
-The push of the ground on the left foot of a walker of \qty{74.3}{kg}, measured with a force plate during one step [@fukuchi2018]. Top: the up part, with the weight of the walker as a dashed line. Bottom: the forward part. Look at the two shaded areas: the backward push comes first, when the foot lands, and the forward push comes last, when the foot pushes off. The dashed vertical line marks the landing of the right foot. The dot marks the instant of @ex:trd-walker.
+The push of the ground on the left foot of a walker of \qty{74.3}{kg}, measured with a force plate during one step [@fukuchi2018]. Top: the up part, with the weight of the walker as a dashed line. Bottom: the forward part. Look at the two shaded areas. The backward push comes first, when the foot lands, and the forward push comes last, when the foot pushes off. The dashed vertical line marks the landing of the right foot. The dot marks the instant of @ex:trd-walker.
 :::
 
 Read the up part first. It has two humps, of \qty{833.2}{N} at \qty{0.143}{s} and \qty{754.3}{N} at \qty{0.497}{s}, with a dip to \qty{562.1}{N} between them. For most of the step this is the only foot on the ground. Then, while the up push is larger than the weight, the net force on the walker points up, and his velocity changes upward. In the dip the net force points down. The body of a walker rises and falls a little at each step.
 
-Now read the forward part. Soon after the landing it is negative: the ground pushes the foot backward, because the foot lands in front of the body and tries to slide forward. The friction opposes this sliding, as always. At \qty{0.380}{s} the force turns forward, and the foot pushes off.
+Now read the forward part. Soon after the landing it is negative, so the ground pushes the foot backward. Why? The foot lands in front of the body and tries to slide forward. The friction opposes this sliding, as always. At \qty{0.380}{s} the force turns forward, and the foot pushes off.
 
 A force graph tells how the velocity changes. In @sec:snd-changing-force the area under the acceleration-time graph gave the change of velocity. The acceleration graph of a force has the same shape as the force graph, divided by the mass. The net force along the walkway is the sum of the pushes of the ground on both feet (the push of the air is small). So the push of each foot adds its own area. The areas in @fig:trd-walk-grf are \qty{-22.12}{N s} for the backward part and \qty{22.01}{N s} for the forward part. Divided by the mass, they give
 $$ \Delta v_\text{back} = \frac{\qty{-22.12}{N s}}{\qty{74.3}{kg}} = \qty{-0.298}{m/s}, \qquad \Delta v_\text{forward} = \frac{\qty{22.01}{N s}}{\qty{74.3}{kg}} = \qty{0.296}{m/s}. $$
@@ -51,7 +51,7 @@ Check: the forward push is $\qty{84.6}{N} / \qty{728.9}{N} = 0.116$ times the we
 :::
 
 ::: figure fig:trd-walk-fbd {fig=s14-08-walk-fbd width=1}
-The walker of @ex:trd-walker at \qty{0.500}{s}, with the left foot on the force plate. (a) The walker. (b) His free-body diagram, to scale, with the walker drawn as a dot: the weight, the up push of the ground and the friction of the ground, forward. Look at the up push and the weight: they have nearly the same length, so the net force points mostly forward.
+The walker of @ex:trd-walker at \qty{0.500}{s}, with the left foot on the force plate. (a) The walker. (b) His free-body diagram to scale, with the walker as a dot. It shows the weight, the up push of the ground and the friction of the ground, forward. Look at the up push and the weight: they have nearly the same length, so the net force points mostly forward.
 :::
 
 ## Swimming

@@ -24,7 +24,7 @@ title: Solutions
 1. When body P exerts a force on body Q, body Q exerts a force on body P. The two forces have the same size and opposite directions, they are of the same type, and they act on different bodies: $\mathbf{F}_\text{QP} = -\mathbf{F}_\text{PQ}$.
 2. The two forces have the same size and opposite directions. The car has the smaller mass, so it has the larger acceleration, in the inverse ratio of the masses.
 3. \qty{200}{N} on the foot, opposite to the force on the ball. The mass of the ball does not change this answer.
-4. The two forces act on different bodies: the pull of the horse acts on the cart, and the pull of the cart acts on the horse. Only forces on one body can cancel. The cart speeds up when the pull of the horse on it is larger than the backward forces on the cart, @mis:trd-pair-cancels.
+4. The two forces act on different bodies. The pull of the horse acts on the cart, and the pull of the cart acts on the horse. Only forces on one body can cancel. The cart speeds up when the pull of the horse on it is larger than the backward forces on the cart, @mis:trd-pair-cancels.
 5. The ball pulls the Earth with \qty{19.6}{N}, so $a = \qty{19.6}{N} / \qty{5.97e24}{kg} = \qty{3.3e-24}{m/s^2}$, toward the ball.
 :::
 
@@ -40,8 +40,8 @@ title: Solutions
 1. An internal force is a force of one part of the system on another part of it. An external force is a force of a body in the surroundings on a part of the system. Each internal force has its partner inside the system, of the same size and opposite direction, so the internal forces add to zero.
 2. Internal: her hands and the wall are both parts of the system. No external force acts on the system along the floor, so the net external force along the floor is zero. The cart does not start to move.
 3. The system of both carts: $a = \qty{15}{N} / (\qty{1.0}{kg} + \qty{4.0}{kg}) = \qty{3.0}{m/s^2}$. The system of the \qty{4.0}{kg} cart: the push of the other cart is $\qty{4.0}{kg} \times \qty{3.0}{m/s^2} = \qty{12}{N}$. Check: $\qty{15}{N} - \qty{12}{N} = \qty{3.0}{N} = \qty{1.0}{kg} \times \qty{3.0}{m/s^2}$.
-4. The coupling between the engine and the first wagon. Take the two wagons as the system: this coupling is its only external force along the track, and it gives both wagons the acceleration $a$, so it pulls with $2 m a$. The coupling between the wagons gives only the back wagon this acceleration, so it pulls with $m a$. The first coupling pulls twice as hard.
-5. No. For the system of your body, the pull of your hands on your hair and the pull of your hair on your hands are internal, and they add to zero. The external forces, your weight and the push of the ground, stay the same. So you cannot lift yourself.
+4. The coupling between the engine and the first wagon. Take the two wagons as the system. This coupling is its only external force along the track, and it gives both wagons the acceleration $a$, so it pulls with $2 m a$. The coupling between the wagons gives only the back wagon this acceleration, so it pulls with $m a$. The first coupling pulls twice as hard.
+5. No. Take your body as the system. The pull of your hands on your hair and the pull of your hair on your hands are internal, and they add to zero. The external forces, your weight and the push of the ground, stay the same. So you cannot lift yourself.
 :::
 
 ::: answer chk:trd-walking
@@ -67,7 +67,7 @@ title: Solutions
 :::
 
 ::: solution exr:trd-toy-cart
-(a) Each force has the body that exerts it in its name. The weight is the pull of the Earth on the cart. The push of the floor and the rolling resistance are two parts of the push of the floor on the cart, one up and one backward. The pull of the string is the pull of the string on the cart.
+(a) Each force has the body that exerts it in its name. The weight is the pull of the Earth on the cart. The push of the floor and the rolling resistance are two parts of one push of the floor on the cart. One part points up, and one backward. The pull of the string is the pull of the string on the cart.
 
 (b) Swap the two bodies in each name. The partner of the weight is the pull of the cart on the Earth: it acts on the Earth and points up. The partner of the push of the floor is the push of the cart on the floor, down, on the floor. The partner of the rolling resistance is the push of the cart on the floor along the floor, forward, on the floor. The partner of the pull of the string is the pull of the cart on the string, backward, on the string.
 
@@ -103,7 +103,7 @@ title: Solutions
 
 (d) By the third law, the Moon pulls the Earth with the same \qty{1.98e20}{N}. The larger body does not pull harder. It only gets the smaller acceleration. This is the idea of @mis:trd-bigger-pushes.
 
-(e) $\qty{3.32e-5}{m/s^2} / \qty{3.3e-25}{m/s^2} = 1.0 \times 10^{20}$. The pull of the Moon on the Earth is about $10^{20}$ times the pull of the apple, so the acceleration of the Earth is $10^{20}$ times larger too. It is still small, but it is not too small to matter: the Earth and the Moon both move about a point between them.
+(e) $\qty{3.32e-5}{m/s^2} / \qty{3.3e-25}{m/s^2} = 1.0 \times 10^{20}$. The pull of the Moon on the Earth is about $10^{20}$ times the pull of the apple. So the acceleration of the Earth is $10^{20}$ times larger too. It is still small, but it is not too small to matter: the Earth and the Moon both move about a point between them.
 :::
 
 ::: answer exr:trd-wrong-fbd
@@ -115,11 +115,11 @@ title: Solutions
 
 (b) The box moves to the right and slows down, so its acceleration points to the left. By the second law, the net force points to the left too. The friction of the floor is the only force along the floor, so it must point to the left. Friction opposes the sliding of the box over the floor.
 
-(c) The hand touches the box, so it pushes on it: the push of the hand on the box points down, and the diagram has no arrow for it. Use the rule of @sec:trd-fbd: follow the line around the body, and give each body that touches it a force. The box is at rest, so the push of the floor up is the weight plus the push of the hand. Its arrow must be longer than the weight.
+(c) The hand touches the box, so it pushes on it. This push of the hand on the box points down, and the diagram has no arrow for it. Use the rule of @sec:trd-fbd: follow the line around the body, and give each body that touches it a force. The box is at rest, so the push of the floor up is the weight plus the push of the hand. Its arrow must be longer than the weight.
 :::
 
 ::: answer exr:trd-stack
-(b) \qty{6.0}{N} up; \qty{46}{N} up. (c) The force in the diagram of the box that comes from the book is the push of the book on the box, \qty{6.0}{N} down, not the weight of the book. (d) \qty{2.0}{N} and \qty{42}{N}.
+(b) \qty{6.0}{N} up; \qty{46}{N} up. (c) From the book, the box feels the push of the book on the box, \qty{6.0}{N} down, not the weight of the book. (d) \qty{2.0}{N} and \qty{42}{N}.
 :::
 
 ::: solution exr:trd-stack
@@ -152,7 +152,7 @@ The force that comes from the book is the push of the book on the box. The weigh
 
 (d) Each crate needs a net force to speed up. Crate 2 pushes back on crate 1 with \qty{32}{N}, so only \qty{8.0}{N} of the push of the worker is left to speed up crate 1. Each push between two crates speeds up only the crates in front of it, so the pushes fall along the row.
 
-(e) The acceleration is \qty{2.0}{m/s^2} in every order. The push across a contact is the mass in front of it times \qty{2.0}{m/s^2}. The first contact has the most mass in front of it, so it has the largest push: the total mass less the first crate, times \qty{2.0}{m/s^2}. With the \qty{10}{kg} crate first, this push is $\qty{10}{kg} \times \qty{2.0}{m/s^2} = \qty{20}{N}$. With the \qty{6.0}{kg} crate first it is \qty{28}{N}, and with the \qty{4.0}{kg} crate first \qty{32}{N}.
+(e) The acceleration is \qty{2.0}{m/s^2} in every order. The push across a contact is the mass in front of it times \qty{2.0}{m/s^2}. The first contact has the most mass in front of it, so it has the largest push. This push is the total mass less the first crate, times \qty{2.0}{m/s^2}. With the \qty{10}{kg} crate first, this push is $\qty{10}{kg} \times \qty{2.0}{m/s^2} = \qty{20}{N}$. With the \qty{6.0}{kg} crate first it is \qty{28}{N}, and with the \qty{4.0}{kg} crate first \qty{32}{N}.
 :::
 
 ::: answer exr:trd-sleds
@@ -164,13 +164,13 @@ The force that comes from the book is the push of the book on the box. The weigh
 
 (b) The system of the back sled: the rope pulls it forward, and the snow holds it back with \qty{6.0}{N}. The net force is $\qty{12}{kg} \times \qty{2.5}{m/s^2} = \qty{30}{N}$, so the pull of the rope is $\qty{30}{N} + \qty{6.0}{N} = \qty{36}{N}$.
 
-(c) The front sled: her pull, \qty{60}{N} forward; the friction, \qty{4.0}{N} backward; and the pull of the rope between the sleds, \qty{36}{N} backward, by the third law. The net force is \qty{20}{N}, and $\qty{8.0}{kg} \times \qty{2.5}{m/s^2} = \qty{20}{N}$.
+(c) The front sled: her pull, \qty{60}{N} forward; the friction, \qty{4.0}{N} backward; and the pull of the back rope, \qty{36}{N} backward, by the third law. The net force is \qty{20}{N}, and $\qty{8.0}{kg} \times \qty{2.5}{m/s^2} = \qty{20}{N}$.
 
 (d) For a pull $P$, (a) gives $a = (P - \qty{10}{N}) / \qty{20}{kg}$, and (b) gives the pull of the rope $T = \qty{6.0}{N} + \qty{12}{kg} \times a$. Together, $T = 0.60\,P$: the friction on each sled is \qty{0.50}{N} for each kilogram, so the back sled always takes 12/20 of her pull. $T = \qty{45}{N}$ gives $P = \qty{45}{N} / 0.60 = \qty{75}{N}$. Check: $a = \qty{65}{N} / \qty{20}{kg} = \qty{3.25}{m/s^2}$, and $\qty{6.0}{N} + \qty{12}{kg} \times \qty{3.25}{m/s^2} = \qty{45}{N}$.
 :::
 
 ::: answer exr:trd-heavy-rope
-(a) $a = F/M$. (b) $T = F x / L$. (c) \qty{2.5}{m/s^2}; \qty{15}{N} at the middle and \qty{7.5}{N} at \qty{2.0}{m} from the back end. (d) A piece of a light rope has almost no mass, so the net force on it is almost zero: the pulls at its two ends are equal.
+(a) $a = F/M$. (b) $T = F x / L$. (c) \qty{2.5}{m/s^2}; \qty{15}{N} at the middle and \qty{7.5}{N} at \qty{2.0}{m} from the back end. (d) A piece of a light rope has almost no mass, so the net force on it is almost zero. So the pulls at its two ends are equal.
 :::
 
 ::: hint exr:trd-heavy-rope
@@ -200,9 +200,9 @@ The force that comes from the book is the push of the book on the box. The weigh
 
 (b) The push of the water on the blades, forward. The water exerts it. The rower pushes the water, but the force that moves the boat comes from the water.
 
-(c) At a steady speed the net force is zero on average (@law:inr-first-law). So on average the forward push of the water on the blades is as large as the drag of the water on the boat, plus the small drag of the air.
+(c) At a steady speed the net force is zero on average (@law:inr-first-law). So on average, the forward push of the water on the blades balances two drags. They are the drag of the water on the boat and the small drag of the air.
 
-(d) The oar pushes the dock, so by the third law the dock pushes the oar, away from the dock, with a force of the same size. The boat and the rower have a small mass, and the water holds the boat back only a little, so the boat speeds up. The dock is fixed to the ground, so it can move only with the whole Earth.
+(d) The oar pushes the dock. So by the third law the dock pushes the oar away from the dock, with a force of the same size. The boat and the rower have a small mass, and the water holds the boat back only a little, so the boat speeds up. The dock is fixed to the ground, so it can move only with the whole Earth.
 :::
 
 ::: answer exr:trd-rocket
@@ -224,7 +224,7 @@ With \qty{60}{kg}, \qty{2.5}{m/s} and \qty{0.25}{s}: (a) about \qty{10}{m/s^2}. 
 :::
 
 ::: hint exr:trd-jump
-Fair choices are a mass of 40 to \qty{90}{kg}, a speed of 2 to \qty{3}{m/s}, and a push of 0.2 to \qty{0.4}{s}. (a) Take the acceleration as steady: $a = v / t$. (b) Two forces act on you: your weight, $m\const{g}$ down, and the push of the floor, up. Their sum is $m a$. (c) Your body exerts two forces on the Earth: the push of your feet, down, and the pull of your body on the Earth, up, the partner of your weight. (d) In (b) the push of the floor is larger than your weight. Compare it with the door of @lab:trd-two-scales.
+Fair choices are a mass of 40 to \qty{90}{kg}, a speed of 2 to \qty{3}{m/s}, and a push of 0.2 to \qty{0.4}{s}. (a) Take the acceleration as steady: $a = v / t$. (b) Two forces act on you: your weight, $m\const{g}$ down, and the push of the floor, up. Their sum is $m a$. (c) Your body exerts two forces on the Earth. They are the push of your feet, down, and the pull of your body on the Earth, up, the partner of your weight. (d) In (b) the push of the floor is larger than your weight. Compare it with the door of @lab:trd-two-scales.
 :::
 
 ::: answer exr:trd-lab-swap

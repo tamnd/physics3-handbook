@@ -8,7 +8,7 @@ Two skaters stand at rest on smooth ice, face to face, with their hands together
 Two skaters on smooth ice. (a) A pushes on B, and B pushes back on A. The two arrows are drawn a little apart so that both can be seen. (b) A moment later both skaters slide apart, and the open arrows are their velocities. Look at which skater moves faster.
 :::
 
-This section shows that every force comes with a second force, and it gives a name to each of the two.
+Does every force come with a second force in this way? This section shows that it does. It also gives each of the two forces a name, so that you can keep them apart.
 
 ## Interactions
 

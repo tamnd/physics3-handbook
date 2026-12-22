@@ -2,7 +2,7 @@
 title: Free-body diagrams
 ---
 
-The second law needs the forces on one body, and only those (@sec:snd-method). The third law says that each of these forces has a partner, and the partner acts on another body. It is easy to mix up the two forces of a pair. A drawing of one body with its forces keeps them apart.
+Which forces go into the sum of the second law? Only the forces on one body (@sec:snd-method). But the third law gives each of these forces a partner, and the partner acts on another body. So each force that you need comes with one that you do not need, and the two are easy to mix up. A drawing of one body with its forces keeps them apart.
 
 ## Drawing a free-body diagram
 
@@ -14,7 +14,7 @@ A **free-body diagram** is a drawing of one body, cut free from everything aroun
 2. *Find the forces.* Start with the weight: the Earth pulls every body near it. Then follow the line around the body. Each body that touches it can push or pull on it: a surface, a rope, a hand. Apart from the weight, and the pull of a magnet if there is one, each force needs contact. In (a) the line cuts the hand and the table.
 3. *Draw the dot.* Draw the body as a dot, and draw each force as an arrow from the dot, in the direction of the force. Give the arrows lengths in proportion to the sizes of the forces, when you know them.
 4. *Name each force.* Write the name of each arrow with the body that exerts it, as "push of the hand" or "weight".
-5. *Add the acceleration beside it.* If you know the direction of the acceleration, draw it as a thin arrow beside the diagram, not from the dot. It is not a force.
+5. *Add the acceleration beside it.* If you know its direction, draw it as a thin arrow beside the diagram, not from the dot. It is not a force.
 
 ::: figure fig:trd-fbd-steps {fig=s14-08-fbd-steps width=1 interactive=trd-fbd-builder}
 The free-body diagram of a book that a hand pushes along a table. (a) The dashed line marks the one body. It cuts the hand and the table, the two bodies that touch the book. (b) The book as a dot, with its four forces. The acceleration is drawn beside the dot, because it is not a force.
@@ -32,7 +32,7 @@ The push of the table and the friction of the table both come from the table. Th
 - *A force that the body exerts.* A book rests on a table (b). The book pushes down on the table, but this push acts on the table. It belongs in the free-body diagram of the table. The two forces of a pair never appear in one free-body diagram.
 - *A force from a body that has left.* A ball flies through the air after a throw (c). The hand no longer touches it, so the hand cannot push it. Leave out the air: the weight is then the only force, even while the ball still rises.
 
-A fourth error is to draw $m\mathbf{a}$ as an arrow. The product $m\mathbf{a}$ is not a force: by the second law it is equal to the net force, the sum of the forces of the diagram. Ask of each arrow: which body exerts this force? If no body does, the arrow does not belong.
+A fourth error is to draw $m\mathbf{a}$ as an arrow. The product $m\mathbf{a}$ is not a force. By the second law it is equal to the net force, the sum of the forces of the diagram. Ask of each arrow: which body exerts this force? If no body does, the arrow does not belong.
 
 ::: figure fig:trd-fbd-errors {fig=s14-08-fbd-errors width=1}
 Three wrong arrows, each drawn dashed and crossed out. (a) A puck that slides to the right has no "force of motion". (b) The push of the book on the table acts on the table, not on the book. (c) A ball in flight has no push of the hand. The air is left out.
@@ -63,7 +63,7 @@ The lamp of @ex:trd-lamp. (a) The lamp hangs from the ceiling on a light cord. (
 ::: check chk:trd-fbd
 1. What does a free-body diagram show? Name two things that it never shows.
 2. A ball rolls at a steady speed along a level floor. Leave out the air. Draw its free-body diagram, and name each force by the body that exerts it.
-3. A student draws the free-body diagram of a book at rest on a table with three arrows: the weight, the push of the table and the push of the book on the table. Which arrow is wrong? In which free-body diagram does it belong?
+3. A book rests on a table. A student draws its free-body diagram with three arrows: the weight, the push of the table and the push of the book on the table. Which arrow is wrong? In which free-body diagram does it belong?
 4. A ball is thrown straight up, and it is still on its way up. Leave out the air. Draw its free-body diagram. Is there an upward force on the ball?
 5. A picture with a weight of \qty{20}{N} hangs at rest on one vertical wire. Draw the free-body diagram of the picture. Find the pull of the wire on the picture and the pull of the picture on the wire, each with its direction.
 :::

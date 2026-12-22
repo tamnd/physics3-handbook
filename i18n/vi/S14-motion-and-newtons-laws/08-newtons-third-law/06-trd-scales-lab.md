@@ -80,7 +80,7 @@ Số chỉ của hai lực kế khớp nhau tại mọi thời điểm, trong ph
 
 Lần chạy thứ nhất cho thấy một cánh cửa có thể kéo lại mạnh bằng bạn kéo, mặc dù nó không làm gì cả. Lực kế B, được cánh cửa giữ, kéo lực kế A mạnh bằng lực kế A kéo nó. Một vật không cần phải sống hoặc phải "cố gắng" để kéo lại.
 
-Lần chạy thứ ba cho thấy định luật đúng trong khi các vật tăng tốc, và trong khi một người "thắng". Bạn kéo người bạn về phía trước, nhưng cô ấy kéo bạn về phía sau mạnh đúng bằng thế. Người bạn tăng tốc vì các lực tác dụng lên cô ấy: lực kéo của lực kế lớn hơn lực đẩy về phía sau của sàn nhà lên bàn chân cô ấy. Bạn tăng tốc vì lực đẩy về phía trước của sàn nhà lên bàn chân bạn lớn hơn lực kéo của lực kế lên bạn, @sec:trd-walking. Hai lực của cặp tác dụng lên hai vật khác nhau, nên bạn không thể so sánh chúng để tìm ra ai thắng. @mis:trd-bigger-pushes quay lại ý này.
+Lần chạy thứ ba cho thấy định luật đúng trong khi các vật tăng tốc, và trong khi một người "thắng". Bạn kéo người bạn về phía trước, nhưng cô ấy kéo bạn về phía sau mạnh như thế. Người bạn tăng tốc vì các lực tác dụng lên cô ấy: lực kéo của lực kế lớn hơn lực đẩy về phía sau của sàn nhà lên bàn chân cô ấy. Bạn tăng tốc vì lực đẩy về phía trước của sàn nhà lên bàn chân bạn lớn hơn lực kéo của lực kế lên bạn, @sec:trd-walking. Hai lực của cặp tác dụng lên hai vật khác nhau, nên bạn không thể so sánh chúng để tìm ra ai thắng. @mis:trd-bigger-pushes quay lại ý này.
 
 Ba hiệu ứng có thể làm mọi số chỉ của một lần chạy thay đổi theo cùng một cách. Chúng là sai số hệ thống, và thêm nhiều số chỉ không loại bỏ được chúng.
 

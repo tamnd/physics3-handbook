@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.39pt" height="178.81pt" viewBox="0 0 251.39 178.81">
 <!-- figure s14-08-scales-fit from figs/S14/s14-08-scales-fit.py, function scales_fit; fig:trd-scales-fit -->
-<metadata id="m3-figure">{"name": "s14-08-scales-fit", "source": "figs/S14/s14-08-scales-fit.py", "function": "scales_fit", "labels": ["fig:trd-scales-fit"], "sha256": "a5ae6eedd8e51645c5d62d496c01c27bbb55db3a996720eb36193e19b1600887", "alt": "A graph of the reading of scale B in newtons, from 0 to 40, against the reading of scale A in newtons, from 0 to 40. Many dots lie along a straight line through the origin at 45 degrees, marked equal readings. The dots spread along the whole line, and each lies close to it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-scales-fit", "source": "figs/S14/s14-08-scales-fit.py", "function": "scales_fit", "labels": ["fig:trd-scales-fit"], "sha256": "da7b34eb2729c4b613953f55d08e932fd9eaeab1036c8825b757c57e3a11fc5e", "alt": "A graph of the reading of scale B in newtons, from 0 to 40, against the reading of scale A in newtons, from 0 to 40. Many dots lie along a straight line through the origin at 45 degrees, marked equal readings. The dots spread along the whole line, and each lies close to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

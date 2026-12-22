@@ -1,0 +1,11 @@
+title: Định luật 3 Newton và giản đồ lực
+budget: 24
+concepts: [interaction, interaction-pair-s14, newtons-third-law-s14, free-body-diagram-s14, system-and-surroundings, internal-force-s14, external-force-s14]
+figures: [s14-08-opening, s14-08-predict, s14-08-skaters, s14-08-interactions, s14-08-book-pairs, s14-08-scales, s14-08-truck-fly, s14-08-apple-earth, s14-08-push-box, s14-08-fbd-steps, s14-08-fbd-errors, s14-08-lamp, s14-08-internal, s14-08-two-blocks, s14-08-car-trailer, s14-08-walk-foot, s14-08-walk-grf, s14-08-walk-fbd, s14-08-swim-rocket, s14-08-scales-setup, s14-08-scales-trace, s14-08-scales-fit, s14-08-mis-crash, s14-08-mis-book, s14-08-exr-toy-cart, s14-08-exr-skateboard, s14-08-exr-wrong-fbd, s14-08-exr-stack, s14-08-exr-crates, s14-08-exr-sleds, s14-08-exr-rocket, s14-08-exr-lab-swap, s14-08-exr-tug-of-war]
+sims: []
+data: [walking-grf]
+sources: [newton1999, maloney1984, hestenes1992, fukuchi2018, sokoloff1997, williams2024, feynman1963, ling2016]
+source: content/S14-motion-and-newtons-laws/08-newtons-third-law/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""

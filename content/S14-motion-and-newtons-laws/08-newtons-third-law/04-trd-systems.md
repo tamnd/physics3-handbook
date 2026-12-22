@@ -14,7 +14,7 @@ Each force on a part of the system is of one of two kinds.
 - An **external force** is a force of a body in the surroundings on a part of the system. The weight of each part is external, because the Earth is outside the system.
 
 ::: figure fig:trd-internal {fig=s14-08-internal width=1}
-One push, two systems (H for the hands, W for the wall, C for the cart). (a) The system is the girl and the cart. The push of her hands on the wall, $\mathbf{F}_\text{HW}$, and the push of the wall on her hands, $\mathbf{F}_\text{WH}$, are both inside the boundary, so they are internal. (b) The system is the cart. The girl stands outside it, so the push of her hands on the cart, $\mathbf{F}_\text{HC}$, is external, and the cart speeds up.
+One push, two systems (H for the hands, W for the wall, C for the cart). (a) The system is the girl and the cart. The push of her hands on the wall, $\mathbf{F}_\text{HW}$, and the push of the wall on her hands, $\mathbf{F}_\text{WH}$, are both inside the boundary. So they are internal. (b) The system is the cart. The girl stands outside it, so the push of her hands on the cart, $\mathbf{F}_\text{HC}$, is external, and the cart speeds up.
 :::
 
 Internal forces come in pairs. By the third law, each internal force has a partner of the same size and the opposite direction. The partner acts on another part of the same system, so it is internal too. So the internal forces of a system add to zero, and only the external forces are left in the sum.
@@ -25,18 +25,18 @@ In @sec:trd-third-law the two forces of a pair did not cancel, because they act 
 
 ## The second law for a system
 
-The second law holds for a system as for one body, if all its parts move together with the same acceleration $a$. Along an axis, the net force is now the sum of the external forces only, and the mass is the total mass of the system:
+Why treat a group as one body? Because its internal forces drop out of the sum, so you need not know them. The second law holds for a system as for one body, if all its parts move together with the same acceleration $a$. Along an axis, the net force is now the sum of the external forces only, and the mass is the total mass of the system:
 
 $$ F_\text{net} = (m_1 + m_2 + \dots)\,a. $$ {#eq:trd-system}
 
-The free-body diagram of the system shows the system as one dot, or one small box, with its external forces. The internal forces are not in it, so we need not know them. In this chapter, the parts of each system move together.
+The free-body diagram of the system shows the system as one dot, or one small box, with its external forces. The internal forces are not in it. In this chapter, the parts of each system move together.
 
 The choice of the system is up to you. A good choice holds the bodies whose motion you know, and it leaves inside the forces that you do not need. To find a force between two bodies, move the boundary between them. The force then becomes external to one of the two systems, and the second law gives it.
 
 ## Two blocks pushed together
 
 ::: example ex:trd-blocks (Two blocks pushed together)
-Two blocks stand side by side on a smooth floor: block A of mass $m_\text{A} = \qty{2.0}{kg}$ on the left, and block B of mass $m_\text{B} = \qty{3.0}{kg}$ on its right. A hand pushes A to the right with \qty{10}{N}. Leave out friction and the air. Find the acceleration of the blocks and the push of A on B.
+Two blocks stand side by side on a smooth floor. Block A of mass $m_\text{A} = \qty{2.0}{kg}$ on the left, and block B of mass $m_\text{B} = \qty{3.0}{kg}$ on its right. A hand pushes A to the right with \qty{10}{N}. Leave out friction and the air. Find the acceleration of the blocks and the push of A on B.
 
 *The system of A and B*, @fig:trd-two-blocks (a). The boundary goes around both blocks. Along the floor, the only external force is the push of the hand, \qty{10}{N} to the right. The push of A on B and the push of B on A are internal, so they cancel. Up and down, the weights and the pushes of the floor balance. Take the axis along the floor, positive to the right. The blocks move together, so by @eq:trd-system
 $$ a = \frac{F_\text{net}}{m_\text{A} + m_\text{B}} = \frac{\qty{10}{N}}{\qty{2.0}{kg} + \qty{3.0}{kg}} = \qty{2.0}{m/s^2}. $$
@@ -66,7 +66,7 @@ Check with the system of the car (d). By the third law, the trailer pulls the ca
 :::
 
 ::: figure fig:trd-car-trailer {fig=s14-08-car-trailer width=1}
-The car and the trailer of @ex:trd-trailer. (a) The car tows the trailer on a tow bar, and both speed up forward. (b) to (d) The forces along the road on three systems, to one scale. The forces up and down balance and are not drawn. The two arrows with one stroke are an interaction pair: the pull of the bar on the trailer and the pull of the trailer on the car.
+The car and the trailer of @ex:trd-trailer. (a) The car tows the trailer on a tow bar, and both speed up forward. (b) to (d) The forces along the road on three systems, to one scale. The forces up and down balance and are not drawn. The two arrows with one stroke are an interaction pair. They are the pull of the bar on the trailer and the pull of the trailer on the car.
 :::
 
 The road pushes the whole train, so its push is the largest force. The bar pulls only the trailer, so its pull is much smaller. Chapter 13 solves more problems of bodies that move together, with ropes and pulleys.

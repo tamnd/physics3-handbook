@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="164.31pt" viewBox="0 0 322.51 164.31">
 <!-- figure s14-08-scales-trace from figs/S14/s14-08-scales-trace.py, function scales_trace; fig:trd-scales-trace -->
-<metadata id="m3-figure">{"name": "s14-08-scales-trace", "source": "figs/S14/s14-08-scales-trace.py", "function": "scales_trace", "labels": ["fig:trd-scales-trace"], "sha256": "0004c3da942cf32152b14c1031245fd10d78e5b9b38522d3cbcdb74adcdb4d1a", "alt": "A graph of the force in newtons, from 0 to 40, against the time in seconds, from 0 to 12. Filled dots mark the readings of scale A and rings mark the readings of scale B, every half second. The pull rises from zero in the first two seconds, rises and falls between about 14 and 35 newtons, and falls to zero at 12 seconds. At each time the ring and the dot lie at nearly the same height."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-scales-trace", "source": "figs/S14/s14-08-scales-trace.py", "function": "scales_trace", "labels": ["fig:trd-scales-trace"], "sha256": "8280ce56b3730313ec7c83845cadde6fe48ab208093efd81d8b7c72c0ed8c6a9", "alt": "A graph of the force in newtons, from 0 to 40, against the time in seconds, from 0 to 12. Filled dots mark the readings of scale A and rings mark the readings of scale B, every half second. The pull rises from zero in the first two seconds, rises and falls between about 14 and 35 newtons, and falls to zero at 12 seconds. At each time the ring and the dot lie at nearly the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
