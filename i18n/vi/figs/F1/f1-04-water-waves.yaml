@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-04-water-waves.py in Vietnamese.
+'wavelength': 'bước sóng'
+'speed (m/s)': 'tốc độ (m/s)'
+'ripples, slope $-1/2$': 'gợn sóng, độ dốc $-1/2$'
+'gravity waves, slope $1/2$': 'sóng trọng lực, độ dốc $1/2$'
+'A graph on log axes of speed in metres per second, from 0.1 to 30 up, against wavelength, from 1 mm to 100 m across. A grey dashed line falls from the upper left, marked ripples, slope minus 1/2, and a grey dashed line rises to the upper right, marked gravity waves, slope 1/2. The two lines cross near 2 cm. A curve in the accent follows the falling line at the left and the rising line at the right, and passes above the crossing. Its lowest point, marked with a dot, is just above the crossing.': 'Đồ thị trên các trục logarit của tốc độ tính bằng mét trên giây, từ 0,1 đến 30 theo chiều dọc, theo bước sóng, từ 1 mm đến 100 m theo chiều ngang. Một đường nét đứt màu xám đi xuống từ góc trên bên trái, ghi gợn sóng, độ dốc trừ 1/2, và một đường nét đứt màu xám đi lên về góc trên bên phải, ghi sóng trọng lực, độ dốc 1/2. Hai đường cắt nhau gần 2 cm. Một đường cong màu nhấn đi theo đường đi xuống ở bên trái và đường đi lên ở bên phải, và đi qua phía trên chỗ cắt nhau. Điểm thấp nhất của nó, đánh dấu bằng một chấm, nằm ngay trên chỗ cắt nhau.'

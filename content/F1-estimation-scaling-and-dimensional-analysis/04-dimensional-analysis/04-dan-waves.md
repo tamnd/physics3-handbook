@@ -39,7 +39,7 @@ Each term has the form that the method found, with a constant that it did not fi
 ::: example ex:dan-ocean-wave (The speed of a swell)
 Find the speed of a gravity wave of 100 m on water deeper than 50 m, with $g = \const{g_n}$.
 
-*The method alone.* With $C = 1$, $\sqrt{g\lambda} = \sqrt{9.80665 \times 100} = 31.3$ m/s.
+*The method with $C = 1$.* With $C = 1$, $\sqrt{g\lambda} = \sqrt{9.80665 \times 100} = 31.3$ m/s.
 
 *With the constant.* The first term of @eq:dan-water gives $C = 1/\sqrt{2\pi} = 0.399$. So $v = 0.399 \times 31.3 = 12.5$ m/s, which is 45 km/h. The second term adds less than one part in a million at this wavelength.
 :::
@@ -61,7 +61,7 @@ Use @eq:dan-water to find the wavelength at which the two terms are equal for wa
 :::
 
 ::: figure fig:dan-water-waves {fig=f1-04-water-waves width=1 interactive=dan-water-waves}
-The speed of waves on water against the wavelength, on log-log axes. The dashed lines are the two terms of @eq:dan-water: the ripples, of slope $-1/2$, and the gravity waves, of slope $1/2$. The curve is the full relation. Its lowest point is where the two lines cross.
+The speed of waves on water against the wavelength, on log-log axes. The dashed lines are the two terms of @eq:dan-water: the ripples, of slope $-1/2$, and the gravity waves, of slope $1/2$. The curve is the full relation. Its lowest point is at the wavelength where the two lines cross.
 :::
 
 ::: check chk:dan-waves

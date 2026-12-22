@@ -251,6 +251,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the distance between two masses; the radius of a circle'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the radius of the bob of a pendulum'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -434,6 +437,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a grain of sand; the magnitude of a star
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the mass of the bob of a pendulum'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -457,6 +463,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power of ten
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the exponent of a power law in a fit'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -527,6 +536,9 @@ symbols:
         meaning: the length of a zigzag of a knuckleball
       - scope: F3/05-gradient
         meaning: the thermal conductivity
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the wavelength of a wave on water'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -605,6 +617,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the circumference of the Earth
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the dimensionless constant of a law'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -676,6 +691,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the length of a pendulum'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the length of a pendulum'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -705,6 +723,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a planet, a moon or a star
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the mass of the central body of an orbit'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -763,6 +784,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the Lorentz factor 1/\sqrt{1 - v^2/c^2}
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the ratio of the two heat capacities of a gas'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -882,6 +906,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power law; the size of a pinhole
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the pressure of a gas'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1003,6 +1030,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the factor of a power law
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the area of a ball across the flow'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1212,6 +1242,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the acceleration of a body on a line'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the size of an orbit, the semi-major axis'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1222,6 +1255,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: vertical position, on an axis that points up
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the second unknown exponent'
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -1586,6 +1622,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the angle of the noon Sun from the zenith
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the third unknown exponent'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -1649,6 +1688,9 @@ symbols:
         meaning: the slope of a trail
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
+        meaning: 'the constant of gravitation'
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
         meaning: 'the constant of gravitation'
   - latex: '\bar{f}'
     macro: '\bar{f}'
@@ -1775,6 +1817,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: a positive quantity
+      # F1 chapter 4, Dimensional analysis
+      - scope: F1/04-dimensional-analysis
+        meaning: 'the first unknown exponent'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -2266,4 +2311,33 @@ symbols:
   - latex: 'a_\text{b}'
     macro: 'a_\text{b}'
     meaning: 'the braking deceleration of a car'
+    volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 4
+  - latex: 'c_\text{s}'
+    macro: 'c_\text{s}'
+    meaning: 'the speed of sound in a gas'
+    volume: F1
+  - latex: 'M_\odot'
+    macro: 'M_\odot'
+    meaning: 'the mass of the Sun'
+    volume: F1
+  - latex: 'M_\text{J}'
+    macro: 'M_\text{J}'
+    meaning: 'the mass of Jupiter'
+    volume: F1
+  - latex: '\gamma_\mathrm{s}'
+    macro: '\gamma_\mathrm{s}'
+    meaning: 'the surface tension of water'
+    volume: F1
+  - latex: 'T_1'
+    macro: 'T_1'
+    meaning: 'the period of the pendulum of 1 m in a fit'
+    volume: F1
+  - latex: 'L_1'
+    macro: 'L_1'
+    meaning: 'the length 1 m'
+    volume: F1
+  - latex: 't_{10}'
+    macro: 't_{10}'
+    meaning: 'the time of 10 swings'
     volume: F1

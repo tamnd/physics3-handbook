@@ -25,5 +25,5 @@ An angle is dimensionless, so the method cannot find its power. It puts the angl
 :::
 
 ::: misconception mis:dan-heavy-faster (A heavier bob swings faster)
-The heavier bob has a larger weight, and it also has a larger inertia. Dimensional analysis says that $m$ cannot enter the period, because no other quantity of the list has a mass. Swing one nut and then two nuts on a thread of one length, and compare the times of 10 swings. Air drag slows a light bob of large size more, so use small, dense bobs for the test.
+The heavier bob has a larger weight, and it also has a larger inertia. Dimensional analysis says that $m$ cannot enter the period, because no other quantity of the list has a mass (@sec:dan-pendulum). Swing one nut and then two nuts on a thread of one length, and compare the times of 10 swings. Air drag slows a light bob of large size more, so use small, dense bobs for the test.
 :::

@@ -10,7 +10,7 @@ The method never finds the pure number $C$. In this chapter the constants were $
 
 ## A function of a pure number
 
-A pure number on the list can enter in any way. The amplitude $\theta_0$ of the pendulum entered @eq:dan-pendulum as a function $f(\theta_0)$ that the method cannot give. The equation of motion gives it, and @fig:dan-amplitude plots it. At 10° the period is 0.19 % longer than for very small swings, and at 90° it is 18 % longer. The method says only that the period of a pendulum of any length grows with the amplitude in the same way.
+A pure number on the list can enter in any way. The amplitude $\theta_0$ of the pendulum entered @eq:dan-pendulum as a function $f(\theta_0)$ that the method cannot give. The equation of motion gives it, and @fig:dan-amplitude plots it. At 10° the period is 0.19 % longer than in the limit of small swings, and at 90° it is 18 % longer. The method says only that the period of a pendulum of any length grows with the amplitude in the same way.
 
 ::: figure fig:dan-amplitude {fig=f1-04-amplitude width=0.8}
 The period of a pendulum divided by its period for small swings, against the amplitude $\theta_0$, from the equation of motion. The curve is the function $f(\theta_0)$ of @eq:dan-pendulum divided by $2\pi$. Below about 20° it is flat to within one percent.

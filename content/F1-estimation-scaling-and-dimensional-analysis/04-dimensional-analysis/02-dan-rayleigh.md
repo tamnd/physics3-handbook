@@ -53,6 +53,6 @@ A ball at twice the speed feels 4 times the drag. The list left out the viscosit
 
 ::: check chk:dan-rayleigh
 1. A stone falls from rest through the height $h$. The time $t$ of the fall can depend on $h$, $g$ and the mass $m$ of the stone. Find the form of $t$.
-2. Why can the speed of sound not depend on the pressure $p$ alone?
+2. Why can the speed of sound not depend only on the pressure $p$?
 3. In the drag law, by what factor does the drag grow when the diameter of the ball doubles at one speed?
 :::
