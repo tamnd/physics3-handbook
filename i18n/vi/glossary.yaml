@@ -3353,6 +3353,21 @@ entries:
     home: A1
     source: university textbooks
     note: the wavelength of a line from a source at rest, as measured in the laboratory
+  - en: line spectrum
+    vi: quang phổ vạch
+    home: A1
+    source: GDPT 2018
+    note: a spectrum of separate lines, bright or dark, as against a continuous spectrum
+  - en: abundance
+    vi: độ phổ biến
+    home: A1
+    source: university textbooks
+    note: the number of atoms of an element for each atom of hydrogen, often on a log scale
+  - en: helioseismology
+    vi: nhật chấn học
+    home: A1
+    source: university textbooks
+    note: the study of the sound waves that cross the Sun
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính

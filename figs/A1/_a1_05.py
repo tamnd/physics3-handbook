@@ -198,25 +198,9 @@ RYDBERG_EV = 13.6        # eV, the binding energy of hydrogen in its ground stat
 HC_EV_NM = 1239.84198    # eV nm, h c from the exact SI values of h, c and e
 
 
-def wl_colour_b(lam_nm: float) -> str:
-    """The colour of light of wavelength lam_nm (nm) for a spectrum strip, as #RRGGBB: the scale of
-    figs/Q1/_q1_01.py (wl_rgb), dimmed towards 380 nm and 750 nm. The figures of part B import it as wl_colour,
-    so one line in each switches them to the shared scale of the chapter."""
-    x = lam_nm
-    if x < 440:
-        r, g, b = (440 - x) / 60, 0.0, 1.0
-    elif x < 490:
-        r, g, b = 0.0, (x - 440) / 50, 1.0
-    elif x < 510:
-        r, g, b = 0.0, 1.0, (510 - x) / 20
-    elif x < 580:
-        r, g, b = (x - 510) / 70, 1.0, 0.0
-    elif x < 645:
-        r, g, b = 1.0, (645 - x) / 65, 0.0
-    else:
-        r, g, b = 1.0, 0.0, 0.0
-    f = 0.3 + 0.7 * (x - 380) / 40 if x < 420 else (0.3 + 0.7 * (750 - x) / 50 if x > 700 else 1.0)
-    return "#" + "".join(f"{round(255 * min(1.0, max(0.0, v * f))):02X}" for v in (r, g, b))
+# wl_colour_b is the colour of a wavelength in the figures of part B, which import it as wl_colour: the colour scale
+# of the whole chapter, spectrum_colour of part A (the same scale as wl_rgb of figs/Q1/_q1_01.py).
+wl_colour_b = spectrum_colour   # the one switch for the colour of a wavelength in the figures of part B
 
 
 def strength(s) -> float:

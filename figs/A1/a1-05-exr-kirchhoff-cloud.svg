@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.35pt" height="164.24pt" viewBox="0 0 271.35 164.24">
 <!-- figure a1-05-exr-kirchhoff-cloud from figs/A1/a1-05-exr-kirchhoff-cloud.py, function exr_kirchhoff_cloud; fig:spc-exr-kirchhoff-cloud -->
-<metadata id="m3-figure">{"name": "a1-05-exr-kirchhoff-cloud", "source": "figs/A1/a1-05-exr-kirchhoff-cloud.py", "function": "exr_kirchhoff_cloud", "labels": ["fig:spc-exr-kirchhoff-cloud"], "sha256": "6f2e5395cfcb2255c09aa817b6b048e94038ce8287c2a92a78e342593c39bed9", "alt": "A sketch, not to scale. A sun-like star sits in the middle of a large pale cloud of gas, which has a narrow gap on the upper right. Three arrows point to three observers. Arrow 1 goes from the star to the left, through the cloud. Arrow 2 starts in the cloud below the star, away from the star, and goes down to the lower right. Arrow 3 goes from the star up to the right through the gap in the cloud."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-exr-kirchhoff-cloud", "source": "figs/A1/a1-05-exr-kirchhoff-cloud.py", "function": "exr_kirchhoff_cloud", "labels": ["fig:spc-exr-kirchhoff-cloud"], "sha256": "9eaed077aebec49cfd10ae30f3fb7f77b702e12a1caec4556b3fe74ec7c1d4ac", "alt": "A sketch, not to scale. A sun-like star sits in the middle of a large pale cloud of gas, which has a narrow gap on the upper right. Three arrows point to three observers. Arrow 1 goes from the star to the left, through the cloud. Arrow 2 starts in the cloud below the star, away from the star, and goes down to the lower right. Arrow 3 goes from the star up to the right through the gap in the cloud."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
