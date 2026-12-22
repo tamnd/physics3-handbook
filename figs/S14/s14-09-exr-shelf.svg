@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.08pt" height="146.11pt" viewBox="0 0 294.08 146.11">
 <!-- figure s14-09-exr-shelf from figs/S14/s14-09-exr-shelf.py, function shelf; fig:wgt-exr-shelf -->
-<metadata id="m3-figure">{"name": "s14-09-exr-shelf", "source": "figs/S14/s14-09-exr-shelf.py", "function": "shelf", "labels": ["fig:wgt-exr-shelf"], "sha256": "2b0e49633ec78d40918dd252db3c8d1220074f3f7fc733cfa9e790364d2eaae9", "alt": "Two drawings of a stick girl who stands on a bathroom scale on a hatched floor, with one arm raised in front of her. (a) Her hand presses up on the bottom of a shelf fixed to a wall in front of her. An arrow points up from the top of the shelf, marked push of the hands, 90 N. (b) Her hand holds a long bar fixed to a wall further in front of her. An arrow points down from the bar, a little in front of her hand, marked pull of the hands, 120 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-exr-shelf", "source": "figs/S14/s14-09-exr-shelf.py", "function": "shelf", "labels": ["fig:wgt-exr-shelf"], "sha256": "2dd9d651e7933423593bf885faede01536e4b91b5531c53344b7d3002ee68a6a", "alt": "Two drawings of a stick girl who stands on a bathroom scale on a hatched floor, with one arm raised in front of her. (a) Her hand presses up on the bottom of a shelf fixed to a wall in front of her. An arrow points up from the top of the shelf, marked push of the hands, 90 N. (b) Her hand holds a long bar fixed to a wall further in front of her. An arrow points down from the bar, a little in front of her hand, marked pull of the hands, 120 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -398,34 +398,34 @@
 <use xlink:href="#glyph-0-2" x="15.293" y="9.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="9.479" y="15.281"/>
-<use xlink:href="#glyph-0-4" x="14.105" y="15.281"/>
-<use xlink:href="#glyph-0-5" x="18.837" y="15.281"/>
-<use xlink:href="#glyph-0-6" x="22.313" y="15.281"/>
+<use xlink:href="#glyph-0-3" x="57.997" y="24.076"/>
+<use xlink:href="#glyph-0-4" x="62.623" y="24.076"/>
+<use xlink:href="#glyph-0-5" x="67.355" y="24.076"/>
+<use xlink:href="#glyph-0-6" x="70.831" y="24.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="29.335" y="15.281"/>
-<use xlink:href="#glyph-0-8" x="33.827" y="15.281"/>
+<use xlink:href="#glyph-0-7" x="77.853" y="24.076"/>
+<use xlink:href="#glyph-0-8" x="82.345" y="24.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="38.818" y="15.281"/>
-<use xlink:href="#glyph-0-6" x="41.634" y="15.281"/>
-<use xlink:href="#glyph-0-10" x="46.429" y="15.281"/>
+<use xlink:href="#glyph-0-9" x="87.336" y="24.076"/>
+<use xlink:href="#glyph-0-6" x="90.152" y="24.076"/>
+<use xlink:href="#glyph-0-10" x="94.947" y="24.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="52.641" y="15.281"/>
-<use xlink:href="#glyph-0-1" x="57.435" y="15.281"/>
-<use xlink:href="#glyph-0-11" x="61.508" y="15.281"/>
-<use xlink:href="#glyph-0-12" x="66.338" y="15.281"/>
-<use xlink:href="#glyph-0-5" x="70.848" y="15.281"/>
-<use xlink:href="#glyph-0-13" x="74.324" y="15.281"/>
+<use xlink:href="#glyph-0-6" x="101.158" y="24.076"/>
+<use xlink:href="#glyph-0-1" x="105.953" y="24.076"/>
+<use xlink:href="#glyph-0-11" x="110.026" y="24.076"/>
+<use xlink:href="#glyph-0-12" x="114.856" y="24.076"/>
+<use xlink:href="#glyph-0-5" x="119.366" y="24.076"/>
+<use xlink:href="#glyph-0-13" x="122.842" y="24.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="78.512" y="15.281"/>
-<use xlink:href="#glyph-0-15" x="82.657" y="15.281"/>
+<use xlink:href="#glyph-0-14" x="127.03" y="24.076"/>
+<use xlink:href="#glyph-0-15" x="131.174" y="24.076"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="89.029" y="15.281"/>
+<use xlink:href="#glyph-0-16" x="137.547" y="24.076"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="120.518" y="9.772"/>

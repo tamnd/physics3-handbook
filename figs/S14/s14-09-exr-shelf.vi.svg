@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.08pt" height="146.11pt" viewBox="0 0 294.08 146.11">
 <!-- figure s14-09-exr-shelf from figs/S14/s14-09-exr-shelf.py, function shelf; fig:wgt-exr-shelf -->
-<metadata id="m3-figure">{"name": "s14-09-exr-shelf", "source": "figs/S14/s14-09-exr-shelf.py", "function": "shelf", "labels": ["fig:wgt-exr-shelf"], "sha256": "2b0e49633ec78d40918dd252db3c8d1220074f3f7fc733cfa9e790364d2eaae9", "sidecar": "a6f4b4b7e8aa159fd7f3af2828cd8e364af1ee366901ea7a852bf4141c39a3d3", "alt": "Two drawings of a stick girl who stands on a bathroom scale on a hatched floor, with one arm raised in front of her. (a) Her hand presses up on the bottom of a shelf fixed to a wall in front of her. An arrow points up from the top of the shelf, marked push of the hands, 90 N. (b) Her hand holds a long bar fixed to a wall further in front of her. An arrow points down from the bar, a little in front of her hand, marked pull of the hands, 120 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-exr-shelf", "source": "figs/S14/s14-09-exr-shelf.py", "function": "shelf", "labels": ["fig:wgt-exr-shelf"], "sha256": "2dd9d651e7933423593bf885faede01536e4b91b5531c53344b7d3002ee68a6a", "sidecar": "a6f4b4b7e8aa159fd7f3af2828cd8e364af1ee366901ea7a852bf4141c39a3d3", "alt": "Two drawings of a stick girl who stands on a bathroom scale on a hatched floor, with one arm raised in front of her. (a) Her hand presses up on the bottom of a shelf fixed to a wall in front of her. An arrow points up from the top of the shelf, marked push of the hands, 90 N. (b) Her hand holds a long bar fixed to a wall further in front of her. An arrow points down from the bar, a little in front of her hand, marked pull of the hands, 120 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -404,39 +404,39 @@
 <use xlink:href="#glyph-0-2" x="15.293" y="9.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="6.975" y="15.299"/>
-<use xlink:href="#glyph-0-4" x="9.328" y="15.299"/>
-<use xlink:href="#glyph-0-5" x="14.06" y="15.299"/>
+<use xlink:href="#glyph-0-3" x="57.997" y="24.334"/>
+<use xlink:href="#glyph-0-4" x="60.35" y="24.334"/>
+<use xlink:href="#glyph-0-5" x="65.082" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="20.103" y="15.299"/>
-<use xlink:href="#glyph-0-7" x="24.612" y="15.299"/>
-<use xlink:href="#glyph-0-8" x="28.685" y="15.299"/>
+<use xlink:href="#glyph-0-6" x="71.125" y="24.334"/>
+<use xlink:href="#glyph-0-7" x="75.634" y="24.334"/>
+<use xlink:href="#glyph-0-8" x="79.707" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="35.503" y="15.299"/>
-<use xlink:href="#glyph-0-9" x="39.317" y="15.299"/>
-<use xlink:href="#glyph-0-1" x="44.049" y="15.299"/>
+<use xlink:href="#glyph-0-5" x="86.525" y="24.334"/>
+<use xlink:href="#glyph-0-9" x="90.339" y="24.334"/>
+<use xlink:href="#glyph-0-1" x="95.072" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="50.35" y="15.299"/>
-<use xlink:href="#glyph-0-11" x="54.744" y="15.299"/>
-<use xlink:href="#glyph-0-12" x="58.817" y="15.299"/>
+<use xlink:href="#glyph-0-10" x="101.372" y="24.334"/>
+<use xlink:href="#glyph-0-11" x="105.766" y="24.334"/>
+<use xlink:href="#glyph-0-12" x="109.839" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="65.875" y="15.299"/>
-<use xlink:href="#glyph-0-1" x="68.691" y="15.299"/>
-<use xlink:href="#glyph-0-8" x="72.764" y="15.299"/>
+<use xlink:href="#glyph-0-13" x="116.897" y="24.334"/>
+<use xlink:href="#glyph-0-1" x="119.713" y="24.334"/>
+<use xlink:href="#glyph-0-8" x="123.786" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="76.837" y="15.299"/>
+<use xlink:href="#glyph-0-14" x="127.859" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="81.017" y="15.299"/>
-<use xlink:href="#glyph-0-16" x="85.161" y="15.299"/>
+<use xlink:href="#glyph-0-15" x="132.039" y="24.334"/>
+<use xlink:href="#glyph-0-16" x="136.183" y="24.334"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="91.533" y="15.299"/>
+<use xlink:href="#glyph-0-17" x="142.555" y="24.334"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="120.518" y="9.772"/>

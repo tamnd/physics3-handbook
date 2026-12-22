@@ -42,7 +42,7 @@ def shelf(c):
     c.path([(hx - 0.1, hy), (xw, hy), (xw, hy + 0.06), (hx - 0.1, hy + 0.06)], color="ink", width=style.CTRL,
            closed=True, fill="muted!35")
     tip = ph.force(c, (hx, hy + 0.06), (0.0, L), kind="push")
-    c.text(tuple(tip), "push of the hands, 90 N", pos="above", gap=3)
+    c.text(tuple(tip), "push of the hands, 90 N", pos="right", gap=4)
 
     c.text((X2 - 0.45, 2.0), "(b)", pos="right")
     xw = X2 + 2.15
