@@ -1621,3 +1621,28 @@ symbols:
     meaning: the time constant of a circuit
     concept: time-constant
     volume: E1
+  # F3 Mathematical Methods for Physics I, chapter 8
+  - latex: '\oint_S'
+    macro: '\oint_S'
+    meaning: an integral over a closed surface S
+    volume: F3
+  - latex: '\rho_q'
+    macro: '\rho_q'
+    meaning: the charge density, charge per unit volume
+    volume: F3
+  - latex: 'Q_\text{enc}'
+    macro: 'Q_\text{enc}'
+    meaning: the charge inside a closed surface
+    volume: F3
+  - latex: 'M_\text{enc}'
+    macro: 'M_\text{enc}'
+    meaning: the mass inside a closed surface
+    volume: F3
+  - latex: '\mathrm{d}\Omega'
+    macro: '\mathrm{d}\Omega'
+    meaning: a small solid angle
+    volume: F3
+  - latex: '\dot{m}'
+    macro: '\dot{m}'
+    meaning: the mass per unit time through a cut of a pipe
+    volume: F3
