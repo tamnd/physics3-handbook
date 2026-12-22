@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-02-story-graph.py in Vietnamese.
+'$v = 1.5\,\mathrm{m/s}$': '$v = 1{,}5\,\mathrm{m/s}$'
+'$v = -2.0\,\mathrm{m/s}$': '$v = -2{,}0\,\mathrm{m/s}$'
+'A graph of position x from 0 to 35 metres against time t from 0 to 50 seconds. A straight line rises from 0 m at 0 s to 30 m at 20 s and is marked v = 1.5 m/s. A flat line at 30 m runs from 20 s to 30 s and is marked v = 0. A straight line falls from 30 m at 30 s to 0 m at 45 s and is marked v = -2.0 m/s.': 'Đồ thị vị trí x từ 0 đến 35 mét theo thời gian t từ 0 đến 50 giây. Một đường thẳng đi lên từ 0 m tại 0 s đến 30 m tại 20 s và được ghi v = 1,5 m/s. Một đường nằm ngang ở 30 m kéo dài từ 20 s đến 30 s và được ghi v = 0. Một đường thẳng đi xuống từ 30 m tại 30 s đến 0 m tại 45 s và được ghi v = -2,0 m/s.'
