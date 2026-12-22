@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F3-mathematical-methods-for-physics-i/00-front/01-f3-how-to-use.md
-source_hash: "92631a03"
+source_hash: "7a79b866"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ Chương nào cũng có các phần sau.
 9. Bài tập, chia thành ba bậc. Bài một sao (★) áp dụng trực tiếp một mục. Bài hai sao (★★) đòi hỏi bạn chọn phương pháp hoặc kết hợp hai mục. Bài ba sao (★★★) cần một ý tưởng, và phần lớn có gợi ý. Bài tập có năm loại: ước lượng, suy dẫn, tính toán, bài tập với dữ liệu và bài tập từ đời sống và công nghệ. Lời giải các bài một sao và hai sao và gợi ý cho các bài ba sao nằm ở cuối chương.
 10. Ghi chú: lịch sử của các phương pháp kèm những bài báo gốc, các ứng dụng ngày nay, các sách khác, và những câu hỏi để bàn với bạn bè hoặc với cả lớp.
 
-Một số hình có bản chuyển động trên trang web của sách. Ở đó bạn có thể kéo các vectơ của một tổng, di chuyển một điểm trên bản đồ đường đồng mức để xem gradient thay đổi theo, và đẩy một mặt qua một trường để xem thông lượng thay đổi. Bạn cũng có thể cho một tòa tháp dao động theo một mode, và cộng dần từng hàm sin để dựng một sóng vuông. Sách in chỉ cho thấy một trạng thái của mỗi hình đó.
+Một số hình có bản chuyển động trên trang web của sách. Ở đó bạn có thể kéo các vectơ của một tổng, thêm dần từng số hạng của một chuỗi, cho hai con lắc dao động cạnh nhau, và xếp ngày càng nhiều dải dưới một đường cong. Bạn cũng có thể cộng dần từng hàm sin để dựng một sóng vuông. Sách in chỉ cho thấy một trạng thái của mỗi hình đó.
 
 Các hộp có tên "Trong Lean" nối một bước toán học với một chứng minh đã được máy tính kiểm tra bằng chương trình Lean. Bạn có thể bỏ qua các hộp này. Một định luật vật lí không phải là một định lí: chỗ dựa của định luật là thí nghiệm, còn Lean chỉ kiểm tra phần toán học suy ra từ định luật.
 

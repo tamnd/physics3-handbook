@@ -54,7 +54,7 @@ Each chapter has the same parts.
 9. Problems on a ladder of three steps. One star (★) is a direct use of one section. Two stars (★★) need a choice of method or two sections together. Three stars (★★★) need an idea, and most of them have a hint. The problems are of five kinds: estimates, derivations, computations, data problems and problems from daily life and technology. Solutions to the one-star and two-star problems and hints for the three-star problems are at the end of the chapter.
 10. Notes: the history of the methods with the original papers, the uses today, other books, and questions to talk about with a friend or a class.
 
-Some figures have a moving form on the website of the book. There you can drag the vectors of a sum, move a point on a contour map and see the gradient follow, push a surface through a field and see the flux change, start a tower in one of its modes, and add sines one by one to build a square wave. The printed book shows one state of each moving figure.
+Some figures have a moving form on the website of the book. There you can drag the vectors of a sum, add the terms of a series one by one, let two pendulums swing side by side, and lay more and more strips under a curve. You can also add sines one by one to build a square wave. The printed book shows one state of each moving figure.
 
 Boxes with the name "In Lean" connect a mathematical step to a proof that a computer has checked in the program Lean. You can skip these boxes. A law of physics is not a theorem: experiments support it, and Lean checks only the mathematics that follows from it.
 
