@@ -22,7 +22,7 @@ reviewed_by: ""
 - Ma sát khô có độ lớn không đổi $F_\mathrm{f}$ lấy đi cùng một lượng, $2F_\mathrm{f}/k$, ở mỗi điểm quay lui. Đường bao là một đường thẳng, chu kì không đổi, và chuyển động dừng lại trong vùng chết $|x| \le x_\mathrm{f} = F_\mathrm{f}/k$ sau một số hữu hạn lần dao động.
 - Lực cản bậc hai $-B\dot{x}|\dot{x}|$ lấy đi $\tfrac83 B\omega_0^2A^3$ trong một chu kì. Khi đó $\mathrm{d}A/\mathrm{d}t = -\kappa A^2$ với $\kappa = 4B\omega_0/3\pi m$, và $1/A = 1/A_0 + \kappa t$: mỗi lần biên độ giảm một nửa mất thời gian gấp đôi lần trước.
 - Năng lượng mất trong một chu kì tăng theo $A^p$ thì $Q \propto A^{2-p}$. Chỉ lực cản bậc nhất cho một $Q$ không phụ thuộc biên độ. Đồ thị nào trong ba đồ thị $A$, $\ln A$ và $1/A$ theo thời gian là đường thẳng thì cho biết đó là lực nào: ma sát khô, lực cản bậc nhất hay lực cản bậc hai.
-- Trong bài thực hành, các số đo mô phỏng của một chai cát treo trên một sợi dây cho $Q \approx 620$ trong không khí, với một phần bậc hai nhỏ mà các phần dư làm lộ ra. Trong nước $1/A$ là đường thẳng, và hệ số góc cho $C_\mathrm{D} \approx 1{,}3$. Chu kì trong nước gấp 1,8 lần chu kì trong không khí, do lực đẩy Archimedes và khối lượng kèm theo của nước.
+- Trong bài thực hành, các số đọc mô phỏng của một chai cát treo trên một sợi dây cho $Q \approx 620$ trong không khí, với một phần bậc hai nhỏ mà các phần dư làm lộ ra. Trong nước $1/A$ là đường thẳng, và hệ số góc cho $C_\mathrm{D} \approx 1{,}3$. Chu kì trong nước gấp 1,8 lần chu kì trong không khí, do lực đẩy Archimedes và khối lượng kèm theo của nước.
 
 ## Kí hiệu
 

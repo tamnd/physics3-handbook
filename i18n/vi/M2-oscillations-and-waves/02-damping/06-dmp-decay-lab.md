@@ -39,7 +39,7 @@ Trong nước, chai khó nhìn thấy, và mặt nước làm lệch ánh sáng 
 
 ## Phân tích trong không khí
 
-*Số đo mô phỏng.* Các con số trong mục này và mục sau là số đo mô phỏng, không phải một phép đo. Chúng được tính từ một mô hình của con lắc, với các sai số ngẫu nhiên, bằng chương trình của bộ dữ liệu `dmp-pendulum-decay`. Số liệu của một lần đo thật cần thay thế chúng, và phần nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự đo và dùng số liệu của chính bạn.
+*Số đọc mô phỏng.* Các con số trong mục này và mục sau là số đọc mô phỏng, không phải một phép đo. Chúng được tính từ một mô hình của con lắc, với các sai số ngẫu nhiên, bằng chương trình của bộ dữ liệu `dmp-pendulum-decay`. Số liệu của một lần đo thật cần thay thế chúng, và phần nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự đo và dùng số liệu của chính bạn.
 
 Mô hình lấy một chai $m = \qty{0.950}{kg}$, rộng \qty{6.5}{cm} và cao \qty{20}{cm}, trên một sợi dây với $L = \qty{1.000}{m}$. Trong không khí nó có một sự mất năng lượng bậc nhất nhỏ, $b = \qty{0.0019}{kg/s}$, cho sợi dây bị uốn ở trục quay, và lực cản bậc hai @eq:dmp-quadratic-drag của không khí với $C_\mathrm{D} = 1{,}2$. Mỗi số đọc của lá cờ có một sai số ngẫu nhiên \qty{0.5}{mm}, nên mỗi biên độ của chai có sai số \qty{0.8}{mm}. Bảng dưới đây ghi lại lần chạy mô phỏng trong không khí, cứ mười lần đưa lấy một lần.
 
@@ -60,7 +60,7 @@ Mô hình lấy một chai $m = \qty{0.950}{kg}$, rộng \qty{6.5}{cm} và cao \
 Một trăm lần đưa kéo dài \qty{200.61}{s}, nên $T = \qty{2.006}{s}$, chu kì $2\pi\sqrt{L/g}$ của Chương 1. Trong 100 lần đưa, biên độ chỉ giảm từ 151 xuống \qty{92}{mm}. @fig:dmp-lab-traces cho thấy số đọc của cả hai lần chạy.
 
 ::: figure fig:dmp-lab-traces {fig=m2-02-lab-traces width=1}
-Số đo mô phỏng của bài thực hành, không phải một phép đo. (a) Biên độ của chai trong không khí ở mỗi cực đại trong 101 cực đại ở phía thả. (b) Biên độ của chai trong nước ở mỗi điểm quay lui trong 13 điểm, ở cả hai phía. Chú ý các thang thời gian khác nhau.
+Số đọc mô phỏng của bài thực hành, không phải một phép đo. (a) Biên độ của chai trong không khí ở mỗi cực đại trong 101 cực đại ở phía thả. (b) Biên độ của chai trong nước ở mỗi điểm quay lui trong 13 điểm, ở cả hai phía. Chú ý các thang thời gian khác nhau.
 :::
 
 Cả 101 điểm của lần chạy trong không khí, khớp bằng một đường thẳng $\ln A$ theo $t$ trên @fig:dmp-lab-air (a), cho hệ số góc $\qty{-2.544e-3}{1/s}$, với sai số chuẩn $\qty{0.012e-3}{1/s}$. Mỗi điểm có trọng số theo sai số riêng của nó, $0{,}8/A$ trong $\ln A$. Theo @eq:dmp-underdamped, hệ số góc là $-\gamma/2$, nên $\gamma = \qty{5.09e-3}{1/s}$. Với $\omega_0 = 2\pi/T = \qty{3.132}{rad/s}$, @eq:dmp-q cho
@@ -68,7 +68,7 @@ $$ Q = \frac{\omega_0}{\gamma} = \frac{\qty{3.132}{rad/s}}{\qty{5.09e-3}{1/s}} \
 Năng lượng giảm còn $1/e$ trong $\tau = 1/\gamma = \qty{196}{s}$, khoảng 100 lần đưa. Con lắc mất 1 % năng lượng trong mỗi lần đưa.
 
 ::: figure fig:dmp-lab-air {fig=m2-02-lab-air width=1}
-Số đo mô phỏng của lần chạy trong không khí, không phải một phép đo. (a) $\ln(A/\unit{mm})$ theo thời gian, với đường thẳng khớp nhất; hệ số góc của nó cho $Q \approx 620$. (b) Các phần dư, $\ln A$ trừ đường thẳng, tính bằng phần nghìn. Các chấm nhỏ là từng lần đưa, và các chấm lớn là trung bình của mười lần đưa. Các phần dư cong thành hình cung: dương ở hai đầu và âm ở giữa.
+Số đọc mô phỏng của lần chạy trong không khí, không phải một phép đo. (a) $\ln(A/\unit{mm})$ theo thời gian, với đường thẳng khớp nhất; hệ số góc của nó cho $Q \approx 620$. (b) Các phần dư, $\ln A$ trừ đường thẳng, tính bằng phần nghìn. Các chấm nhỏ là từng lần đưa, và các chấm lớn là trung bình của mười lần đưa. Các phần dư cong thành hình cung: dương ở hai đầu và âm ở giữa.
 :::
 
 Phép khớp trông tốt trong @fig:dmp-lab-air (a), nhưng các [phần dư]{.idx} trong (b) không ngẫu nhiên. Chúng dương lúc đầu, âm ở giữa và lại dương ở cuối. Tổng bình phương các phần dư, mỗi phần dư chia cho bình phương sai số của nó, là 180, trong khi một mô hình tốt sẽ cho khoảng 99, số điểm trừ hai. Hình cung cho biết phần biên độ mất đi trong mỗi lần đưa lúc đầu lớn hơn lúc cuối. Một sự mất năng lượng bậc nhất sẽ giữ phần đó không đổi, nên sự mất năng lượng trong không khí không hoàn toàn là bậc nhất.
@@ -79,7 +79,7 @@ Tổng trong @sec:dmp-friction-laws tách sự mất năng lượng thành hai p
 
 ## Phân tích trong nước
 
-Trong mô hình, chai trong nước chịu [lực đẩy Archimedes]{.idx} $\rho Vg$, với $V = \qty{0.50}{L}$, và lực cản @eq:dmp-quadratic-drag của nước với cùng $C_\mathrm{D} = 1{,}2$ và $\rho = \qty{1000}{kg/m^3}$, cùng một sự mất năng lượng bậc nhất $b = \qty{0.030}{kg/s}$. Phần nước mà chai đẩy ra cũng phải chuyển động, nên nó cộng thêm vào khối lượng chuyển động. Mô hình lấy **khối lượng kèm theo** này là $m_\mathrm{a} = \rho V = \qty{0.50}{kg}$. Nó bỏ qua thành xô và đoạn dây ở dưới mặt nước. Bảng dưới đây cho tất cả các số đo mô phỏng.
+Trong mô hình, chai trong nước chịu [lực đẩy Archimedes]{.idx} $\rho Vg$, với $V = \qty{0.50}{L}$, và lực cản @eq:dmp-quadratic-drag của nước với cùng $C_\mathrm{D} = 1{,}2$ và $\rho = \qty{1000}{kg/m^3}$, cùng một sự mất năng lượng bậc nhất $b = \qty{0.030}{kg/s}$. Phần nước mà chai đẩy ra cũng phải chuyển động, nên nó cộng thêm vào khối lượng chuyển động. Mô hình lấy **khối lượng kèm theo** này là $m_\mathrm{a} = \rho V = \qty{0.50}{kg}$. Nó bỏ qua thành xô và đoạn dây ở dưới mặt nước. Bảng dưới đây cho tất cả các số đọc mô phỏng.
 
 | nửa lần dao động $n$ | $t$ (s) | $A$ (mm) | $1/A$ (1/m) |
 | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ Trong mô hình, chai trong nước chịu [lực đẩy Archimedes]{.idx} $\rho
 Nửa lần dao động đầu tiên lấy đi 38 % biên độ, và những nửa lần sau lấy đi mỗi lúc một ít hơn. @fig:dmp-lab-water (a) cho thấy $\ln A$ khác xa một đường thẳng: đường thẳng khớp nhất lệch khỏi các điểm nhiều lần sai số của chúng. Trong (b), $1/A$ theo $t$ nằm trên một đường thẳng, như @eq:dmp-quadratic-envelope tiên đoán cho lực cản bậc hai. Với mỗi điểm có trọng số theo sai số của nó, hệ số góc là $\kappa = \qty{4.29}{1/(m s)}$, với sai số chuẩn $\qty{0.08}{1/(m s)}$. Các phần dư phân tán ở hai bên đường thẳng mà không có quy luật, và tổng bình phương có trọng số của chúng là 12 với 11 [bậc tự do]{.idx key="bậc tự do!của một phép khớp"}.
 
 ::: figure fig:dmp-lab-water {fig=m2-02-lab-water width=1}
-Số đo mô phỏng của lần chạy trong nước, không phải một phép đo. (a) $\ln(A/\unit{mm})$ theo thời gian bị cong, và đường thẳng khớp nhất lệch khỏi hầu hết các điểm. (b) $1/A$ theo thời gian nằm trên một đường thẳng, dấu hiệu của lực cản bậc hai. Hệ số góc của nó là $\kappa = \qty{4.29}{1/(m s)}$.
+Số đọc mô phỏng của lần chạy trong nước, không phải một phép đo. (a) $\ln(A/\unit{mm})$ theo thời gian bị cong, và đường thẳng khớp nhất lệch khỏi hầu hết các điểm. (b) $1/A$ theo thời gian nằm trên một đường thẳng, dấu hiệu của lực cản bậc hai. Hệ số góc của nó là $\kappa = \qty{4.29}{1/(m s)}$.
 :::
 
 Mười hai nửa lần dao động kéo dài \qty{21.70}{s}, nên chu kì trong nước là $T_\mathrm{w} = \qty{3.617}{s}$ và $\omega_\mathrm{w} = \qty{1.737}{rad/s}$. Trong @eq:dmp-kappa, khối lượng $m$ là khối lượng chuyển động, trong nước là $m + m_\mathrm{a} = \qty{1.45}{kg}$. Khi đó
