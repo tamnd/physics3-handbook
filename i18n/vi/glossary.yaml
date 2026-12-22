@@ -4018,6 +4018,93 @@ entries:
     home: F2
     source: university textbooks
     note: the GUM name is experimental standard deviation of the mean
+  # F2, chapter 4
+  - en: histogram
+    vi: biểu đồ tần số
+    home: F2
+    source: GDPT 2018
+    note: the bars of the counts of readings in bins; Toán 11 has biểu đồ tần số ghép nhóm for grouped data
+  - en: bin
+    vi: khoảng
+    home: F2
+    source: translation of the English term
+    note: one interval of a histogram; Toán 11 (GDPT 2018) calls the class of grouped data a nhóm
+  - en: probability density
+    vi: mật độ xác suất
+    home: F2
+    source: university textbooks
+  - en: Gaussian distribution
+    vi: phân bố Gauss
+    home: F2
+    source: university textbooks
+    note: the same density as the normal distribution, phân bố chuẩn
+  - en: standard normal distribution
+    vi: phân bố chuẩn tắc
+    home: F2
+    source: university textbooks
+    note: the Gaussian with mean 0 and standard deviation 1
+  - en: central limit theorem
+    vi: định lí giới hạn trung tâm
+    home: F2
+    source: university textbooks
+  - en: Poisson distribution
+    vi: phân bố Poisson
+    home: F2
+    source: university textbooks
+  - en: Student t distribution
+    vi: phân bố t Student
+    home: F2
+    source: university textbooks
+    note: the distribution of the mean of a few readings with an estimated standard deviation; phân bố Student is also met
+  - en: heavy tail
+    vi: đuôi nặng
+    home: F2
+    source: translation of the English term
+    note: a distribution whose tails fall more slowly than the Gaussian; short tail is đuôi ngắn
+  - en: normal probability plot
+    vi: đồ thị xác suất chuẩn
+    home: F2
+    source: translation of the English term
+    note: the readings in order against the Gaussian quantiles
+  - en: quantile
+    vi: phân vị
+    home: F2
+    source: university textbooks
+    note: Toán 10 (GDPT 2018) has tứ phân vị for the quartiles
+  - en: skewness
+    vi: độ xiên
+    home: F2
+    source: university textbooks
+    note: the mean of (x - μ)³/σ³; hệ số bất đối xứng is also met
+  - en: full width at half maximum
+    vi: độ rộng toàn phần tại nửa chiều cao đỉnh
+    home: F2
+    source: translation of the English term
+    note: the width of a peak at half its height, 2.355σ for a Gaussian
+  - en: background count
+    vi: số đếm phông
+    home: F2
+    source: university textbooks
+    note: the counts with no source present, from cosmic rays and the rocks and air around
+  - en: count rate
+    vi: tốc độ đếm
+    home: F2
+    source: university textbooks
+  - en: net count rate
+    vi: tốc độ ròng
+    home: F2
+    source: translation of the English term
+    note: the count rate with the background rate subtracted; tốc độ đếm ròng in full
+  - en: dead time
+    vi: thời gian chết
+    home: F2
+    source: university textbooks
+    note: the time after each count in which a counter cannot record another event
+  - en: scintillation
+    vi: sự nhấp nháy
+    home: F2
+    source: university textbooks
+    note: the flash of light that a particle makes in a phosphor such as zinc sulfide
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
