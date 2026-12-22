@@ -45,3 +45,31 @@ def beta_rel(k_over_mc2: float) -> float:
 def beta_newton(k_over_mc2: float) -> float:
     """v/c of a body with the kinetic energy K = x m c^2 by Newton, sqrt(2 x)."""
     return math.sqrt(2 * k_over_mc2)
+
+
+SIGMA_T = 0.05e-8               # s, the time uncertainty of each run that the data lab assumes (not from the paper)
+
+
+def lab_points(sigma_t: float = SIGMA_T, path: float = L_PATH) -> list[dict]:
+    """The runs of the data lab: K (MeV), beta = L/(c t), x = gamma - 1 and its uncertainty gamma^3 beta^2 sigma_t / t
+    from the time only. A run with beta >= 1 has x = None."""
+    out = []
+    for r in runs():
+        b = path / (C * r["t"])
+        if b >= 1:
+            out.append({"K": r["K"], "beta": b, "x": None, "sx": None})
+            continue
+        g = gamma(b)
+        out.append({"K": r["K"], "beta": b, "x": g - 1, "sx": g ** 3 * b * b * sigma_t / r["t"]})
+    return out
+
+
+def lab_fit(points: list[dict]) -> dict:
+    """The weighted fit of x = s K through the origin to the points with an x: s, its uncertainty, m c^2 = 1/s with
+    its uncertainty, chi^2 and the number of points."""
+    pts = [p for p in points if p["x"] is not None]
+    sw = sum(p["K"] ** 2 / p["sx"] ** 2 for p in pts)
+    s = sum(p["K"] * p["x"] / p["sx"] ** 2 for p in pts) / sw
+    ss = 1 / math.sqrt(sw)
+    chi2 = sum((p["x"] - s * p["K"]) ** 2 / p["sx"] ** 2 for p in pts)
+    return {"s": s, "ss": ss, "mc2": 1 / s, "smc2": ss / s ** 2, "chi2": chi2, "n": len(pts)}

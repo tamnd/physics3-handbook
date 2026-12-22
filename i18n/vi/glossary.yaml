@@ -3494,6 +3494,16 @@ entries:
     home: F3
     source: university textbooks
     note: the mass per unit time and unit area, rho v
+  - en: mode shape
+    vi: dạng mode
+    home: F3
+    source: university textbooks
+    note: the pattern of the sizes of the shifts in a normal mode (mode chuẩn of M2); dạng dao động is also in use
+  - en: zero mode
+    vi: mode không
+    home: F3
+    source: university textbooks
+    note: a mode of zero frequency, a motion of the whole body with no restoring force
   - en: steady flow
     vi: dòng chảy ổn định
     home: F3
@@ -3558,6 +3568,26 @@ entries:
     source: translation of the English term
     note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
   # F1, chapter 1
+  - en: ground reaction force
+    vi: phản lực của mặt đất
+    home: B1
+    source: Vietnamese sports science texts
+    note: the force of the ground on the feet; a force plate measures its vertical part
+  - en: flight time
+    vi: thời gian bay
+    home: B1
+    source: university textbooks
+    note: of a jump, from take-off to landing; the same Vietnamese term as time of flight in M1
+  - en: spring-mass model
+    vi: mô hình lò xo khối lượng
+    home: B1
+    source: translation of the English term
+    note: a point mass on a massless linear spring leg, the model of running and hopping
+  - en: leg stiffness
+    vi: độ cứng của chân
+    home: B1
+    source: translation of the English term
+    note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1
@@ -3573,6 +3603,32 @@ entries:
     home: F1
     source: university textbooks
     note: the factor e^s by which an estimate can be off; hệ số is the word of the textbooks for a multiplying number
+  # F1, chapter 2
+  - en: logarithmic scale
+    vi: thang logarit
+    home: F1
+    source: university textbooks
+    note: a scale on which equal steps are equal ratios
+  - en: Planck units
+    vi: đơn vị Planck
+    home: F1
+    source: university textbooks
+    note: the units of length, time, mass and energy made from G, hbar and c
+  - en: sound level
+    vi: mức cường độ âm
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the lesson on sound; ten times the log of I/I_0, in decibels
+  - en: decibel
+    vi: đêxiben
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the unit dB of the sound level
+  - en: log-log plot
+    vi: đồ thị log-log
+    home: F1
+    source: university textbooks
+    note: a graph with log axes on both sides, on which a power law is a straight line
   # F3, chapter 10
   - en: loop current method
     vi: phương pháp dòng điện vòng

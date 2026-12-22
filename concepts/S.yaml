@@ -224,13 +224,13 @@
   term:
     en: free fall
     vi: rơi tự do
-  home: S14/04-falling-bodies
+  home: S14/04-falling-bodies/01-ffa-galileo
   prerequisites: [acceleration-s14]
 - id: acceleration-of-free-fall
   term:
     en: acceleration of free fall
     vi: gia tốc rơi tự do
-  home: S14/04-falling-bodies
+  home: S14/04-falling-bodies/02-ffa-g
   prerequisites: [free-fall-s14]
 - id: scalar
   term:
