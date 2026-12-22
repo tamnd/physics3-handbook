@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-12-exr-house.py in Vietnamese.
+'outside': 'bên ngoài'
+'inside': 'bên trong'
+'A graph of temperature against the time over two days, from 0 to 48 hours. A wave of the air outside swings between 22 and 34 degrees, warmest in the middle of the afternoon. A smaller wave of the air inside swings about the same middle, 28 degrees, by about half as much, and its peaks come a few hours later.': 'Đồ thị của nhiệt độ theo thời gian trong hai ngày, từ 0 đến 48 giờ. Một sóng của không khí bên ngoài dao động giữa 22 và 34 độ, ấm nhất vào giữa buổi chiều. Một sóng nhỏ hơn của không khí bên trong dao động quanh cùng giá trị giữa, 28 độ, với biên độ khoảng một nửa, và các đỉnh của nó đến muộn hơn vài giờ.'

@@ -1,0 +1,7 @@
+title: First-order differential equations
+budget: 26
+concepts: [newtons-law-of-cooling, exponential-relaxation]
+figures: [f3-12-opening, f3-12-predict, f3-12-direction-field, f3-12-uniqueness, f3-12-time-constant, f3-12-decay, f3-12-pressure, f3-12-rc-charge, f3-12-rc-switch, f3-12-lag, f3-12-drag, f3-12-filter, f3-12-euler-steps, f3-12-euler-error, f3-12-exr-probe, f3-12-exr-house, f3-12-exr-square]
+sims: []
+data: [ussa1976]
+sources: [newton1701, euler1768, chiste2010, ussa1976, boas2006, riley2006, krane1988]
