@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/solutions.md
-source_hash: "dabff44a"
+source_hash: "90e75cad"
 translator: agent
 reviewed_by: ""
 ---
@@ -268,4 +268,42 @@ Với $x$ từ $-15$ đến 15, mỗi tổng của một lũy thừa lẻ của 
 (b) $a = 11811{,}87/31 = 381{,}03$ và $b = 4995{,}74/2480 = 2{,}014$. Độ dốc giống như ở @ex:mtx-co2, và $381{,}03 - 15 \times 2{,}014 = 350{,}81$ là tung độ gốc khi gốc của $x$ ở năm 1990. Đó là cùng một đường thẳng, với gốc của $x$ dời đi 15 năm.
 
 (c) Ma trận của @ex:mtx-co2 có các trị riêng 9478 và 8,1, nên $\kappa = 1170$. Ma trận đường chéo có $\kappa = 2480/31 = 80$.
+:::
+
+## Bài thực hành với mạng điện
+
+::: answer exr:mtx-lab-analysis
+(a) Cột $V/R$ của bảng. (b) Các dòng điện vòng là \qty{3.729}{mA}, \qty{2.524}{mA}, \qty{4.554}{mA}, \qty{4.772}{mA} và \qty{6.640}{mA}, và các số đọc thấp hơn từ 0,24 đến 0,51 phần trăm. (c) Mạch vòng 5 lệch \qty{0.030}{V}, các mạch vòng khác lệch \qty{0.008}{V} hoặc ít hơn; hãy đo lại cục pin.
+:::
+
+::: solution exr:mtx-lab-analysis
+(a) Chẳng hạn $\qty{3.68}{V}/\qty{0.990}{kΩ} = \qty{3.717}{mA}$ với $R_1$, và $\qty{1.432}{V}/\qty{6.61}{kΩ} = \qty{0.217}{mA}$ với $R_8$.
+
+(b) Với các giá trị đo được, đường chéo của ma trận là 6,713; 5,503; 10,301; 14,72 và 4,871. Các phần tử ngoài đường chéo là $-1{,}013$, $-4{,}71$, $-2{,}22$, $-6{,}61$, $-1{,}471$ và $-3{,}40$, ở cùng các vị trí như trong @eq:mtx-opening-system. Phép khử cho các dòng điện vòng của đáp số. Khi đó $R_8$ mang $I_4 - I_3 = \qty{0.218}{mA}$, $R_3$ mang $I_5 - I_3 = \qty{2.086}{mA}$, và cứ thế, như trong cột "Hệ". Mỗi số đọc thấp hơn hệ, trung bình 0,38 phần trăm.
+
+(c) Quanh mạch vòng 1, $V_1 + V_6 - V_5 = 3{,}68 + 1{,}218 - 4{,}89 = \qty{0.008}{V}$. Các mạch vòng 2, 3 và 4 cho $-0{,}008$, $-0{,}002$ và \qty{-0.008}{V}. Quanh mạch vòng 5, $9{,}42 - 6{,}33 - 3{,}06 = \qty{0.030}{V}$, gần gấp bốn lần giá trị lớn nhất của các mạch vòng khác. Ở tâm, \qty{2.240}{mA} đi vào và \qty{2.240}{mA} đi ra. Hãy đo lại hiệu điện thế của cục pin, rồi $V_3$ và $V_4$.
+:::
+
+::: answer exr:mtx-lab-tolerance
+(a) $-1{,}27$ phần trăm với $R_3$; $-0{,}71$ phần trăm với $R_1$, và $-0{,}47$ phần trăm trong dòng điện của $R_1$. (b) \qty{0.131}{mA} và \qty{0.248}{mA}, $-30$ và $+32$ phần trăm.
+:::
+
+::: solution exr:mtx-lab-tolerance
+(a) Với $R_3 = \qty{1.515}{kΩ}$, các phần tử $A_{33}$ và $A_{55}$ tăng 0,015, và $A_{35}$ và $A_{53}$ giảm 0,015. Dòng điện trong $R_8$ giảm 1,27 phần trăm. Với $R_1 = \qty{1.01}{kΩ}$ chỉ $A_{11}$ thay đổi. Dòng điện trong $R_8$ giảm 0,71 phần trăm, và dòng điện trong $R_1$ giảm 0,47 phần trăm.
+
+(b) Tìm dấu của độ thay đổi với mỗi điện trở như trong (a). Dòng điện trong $R_8$ giảm khi $R_1$, $R_3$, $R_5$, $R_6$ hay $R_8$ tăng và khi $R_2$, $R_4$ hay $R_7$ giảm. Với mỗi điện trở lệch 5 phần trăm theo chiều làm giảm nó, dòng điện là \qty{0.131}{mA}, thấp hơn 30 phần trăm. Theo các chiều ngược lại, nó là \qty{0.248}{mA}, cao hơn 32 phần trăm.
+
+(c) Dòng điện trong $R_8$ là $I_4 - I_3$, hiệu của \qty{4.59}{mA} và \qty{4.41}{mA}. Một thay đổi 1 phần trăm chỉ riêng trong $I_3$, tức \qty{0.044}{mA}, bằng 23 phần trăm của hiệu. Dòng điện trong $R_1$ là dòng điện vòng $I_1$, và sai số tương đối của nó là sai số tương đối của $I_1$.
+:::
+
+::: answer exr:mtx-lab-ammeter
+(a) Chỉ $A_{11}$, tăng 0,010. (b) \qty{3.589}{mA} khi không có và \qty{3.572}{mA} khi có đồng hồ, ít hơn 0,47 phần trăm. (c) Lớn bằng các độ chênh lệch của bài thực hành, nên có.
+:::
+
+::: solution exr:mtx-lab-ammeter
+(a) $R_1$ chỉ nằm trong mạch vòng 1, nên đồng hồ thêm \qty{0.010}{kΩ} vào tổng quanh mạch vòng 1. Phần tử $A_{11}$ tăng từ 6,7 lên 6,71, và không phần tử nào khác thay đổi.
+
+(b) Khi không có đồng hồ, $I_1 = \qty{3.589}{mA}$, như trong @sec:mtx-elimination. Giải lại với $A_{11} = 6{,}71$: $I_1 = \qty{3.572}{mA}$. Dòng điện ít hơn 0,47 phần trăm.
+
+(c) Các độ chênh lệch giữa số đọc và hệ trong @lab:mtx-network là từ 0,24 đến 0,51 phần trăm. Đồng hồ ở thang đo dòng điện làm thay đổi dòng điện mà nó đo đúng cỡ đó. Vì vậy bài thực hành đo $V$ bằng vôn kế, vốn lấy ít hơn \qty{1}{µA}, và tìm $I$ bằng $V/R$.
 :::
