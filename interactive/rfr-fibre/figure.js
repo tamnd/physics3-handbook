@@ -2,9 +2,9 @@
    0.6 between two bands of cladding of index n2, out to the half-width 1.05, with the flat end at x = 0 in air. A ray
    from below on the left meets the end at the axis at theta from the axis and goes on in the core at theta', with
    sin(theta) = n1 sin(theta'). It meets the boundary at 90 - theta' from the normal. If n1 cos(theta') >= n2 it is
-   totally reflected and zig-zags along the core. Otherwise most of it leaves into the cladding at phi from the normal,
-   n1 cos(theta') = n2 sin(phi) (drawn dashed in the accent), and the thin part that is reflected goes on grey and
-   dashed. The thin dashed lines in the air show the acceptance cone of half-angle theta_a, sin(theta_a) =
+   totally reflected and zig-zags along the core. Otherwise a part of it leaves into the cladding at each meeting, at
+   phi from the normal, n1 cos(theta') = n2 sin(phi) (drawn dashed in the accent at the first meeting), and the part
+   that is reflected goes on grey and dashed, fading along the fibre. The thin dashed lines in the air show the acceptance cone of half-angle theta_a, sin(theta_a) =
    sqrt(n1^2 - n2^2). The coordinates are those of the still picture, figs/E3/e3-02-fibre.py; the names of the core
    and the cladding sit where no ray can go, so that a moving ray never crosses them. */
 phbFigure("rfr-fibre", (function () {

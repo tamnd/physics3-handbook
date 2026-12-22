@@ -49,8 +49,8 @@ say:
     en: "The ray meets the boundary at {bnd}° from the normal, more than the critical angle of {tc}°. It is totally reflected at each meeting and stays in the core."
     vi: "Tia gặp mặt phân cách ở góc {bnd}° so với pháp tuyến, lớn hơn góc giới hạn {tc}°. Tia phản xạ toàn phần ở mỗi lần gặp và ở lại trong lõi."
   lost:
-    en: "The ray meets the boundary at {bnd}° from the normal, less than the critical angle of {tc}°. Most of its light leaves the core at the first meeting, and the thin part that is reflected loses more at each meeting."
-    vi: "Tia gặp mặt phân cách ở góc {bnd}° so với pháp tuyến, nhỏ hơn góc giới hạn {tc}°. Phần lớn ánh sáng ra khỏi lõi ở lần gặp đầu tiên, và phần mảnh bị phản xạ mất thêm ánh sáng ở mỗi lần gặp sau."
+    en: "The ray meets the boundary at {bnd}° from the normal, less than the critical angle of {tc}°. At every meeting a part of its light leaves the core, so the ray fades away along the fibre."
+    vi: "Tia gặp mặt phân cách ở góc {bnd}° so với pháp tuyến, nhỏ hơn góc giới hạn {tc}°. Ở mỗi lần gặp, một phần ánh sáng ra khỏi lõi, nên tia yếu dần dọc theo sợi."
 # The still picture: the kept ray enters at 27.2 degrees and runs at 18.0 degrees in the core, the drawn critical
 # angle is 55.0 degrees and the drawn acceptance angle 58.1 degrees; the steeper ray enters at 75 degrees and runs at
 # 40.7 degrees. The text: n2 = 1.460 gives theta_c = 80.6 degrees, NA = 0.242 and theta_a = 14.0 degrees.
