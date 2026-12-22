@@ -1,21 +1,21 @@
 ---
 title: Mômen động lượng và năng lượng
 source: content/M1-mechanics/09-angular-momentum/03-angular-momentum-and-energy.md
-source_hash: "7efe42cf"
+source_hash: "7358145b"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
-Vận động viên trượt băng ở Mục 9.2 quay nhanh hơn khi cô thu tay vào, và mômen động lượng của cô giữ nguyên. Động năng của cô thì không. Động năng tăng lên đúng bằng số lần tăng của vận tốc góc. Năng lượng đó từ đâu ra? Và khi một viên đạn bắn vào cánh cửa rồi cắm lại trong đó, ta dùng những đại lượng nào để tìm cánh cửa quay nhanh đến đâu? Mục này đặt mômen động lượng cạnh năng lượng của Chương 6 và động lượng của Chương 5, và chỉ ra trong mỗi bài toán đại lượng nào trong ba đại lượng đó được bảo toàn.
+Vận động viên trượt băng ở Mục 9.2 quay nhanh hơn khi cô thu tay vào, và mômen động lượng của cô giữ nguyên. Động năng của cô thì không. Vận tốc góc tăng bao nhiêu lần thì động năng cũng tăng bấy nhiêu lần. Năng lượng đó từ đâu ra? Viên đạn bắn vào cánh cửa rồi cắm lại trong gỗ là trường hợp ngược lại. Mômen động lượng đối với bản lề giữ nguyên, nhưng gần như toàn bộ động năng bị mất. Mục này đặt mômen động lượng cạnh năng lượng và động lượng của Chương 6 và Chương 5, rồi chỉ ra trong mỗi bài toán đại lượng nào được bảo toàn.
 
 ## Động năng của chuyển động quay
 
 Một vật rắn quay với vận tốc góc $\omega$ quanh một trục cố định có động năng $K = \tfrac12 I\omega^2$, như Chương 8 đã chỉ ra. Theo @eq:l-i-omega, $\omega = L_z/I$, nên
 $$ K = \tfrac12 I\omega^2 = \frac{L_z^2}{2I} . $$ {#eq:k-rot-l}
-Đây là dạng quay của biểu thức $K = p^2/(2m)$ cho một hạt. Khi $L_z$ không đổi và $I$ giảm, $K$ tăng. Năng lượng không tự nhiên mà có. Vận động viên dùng cơ bắp sinh công để kéo tay vào, vì hai bàn tay của cô, đang chạy trên đường tròn, cần một lực hướng vào trục thì mới dịch vào trong được. Lực đó là nội lực, nên không gây ra mômen lực tổng hợp. Nhưng nó tác dụng dọc theo đường đi của bàn tay, nên nó sinh công. Nội lực không làm thay đổi được mômen động lượng toàn phần, nhưng có thể làm thay đổi động năng.
+Đây là dạng quay của biểu thức $K = p^2/(2m)$ cho một hạt. Khi $L_z$ không đổi và $I$ giảm, $K$ tăng. Năng lượng không tự nhiên mà có. Vận động viên dùng cơ bắp sinh công để kéo tay vào, vì hai bàn tay của cô, đang chạy trên đường tròn, cần một lực hướng vào trục thì mới dịch vào trong được. Lực đó là nội lực, nên mômen toàn phần của các nội lực bằng không. Nhưng nó tác dụng dọc theo đường đi của bàn tay, nên nó sinh công. Nội lực không làm thay đổi được mômen động lượng toàn phần, nhưng có thể làm thay đổi động năng.
 
 ::: example ex:skater-energy (Công của đôi tay vận động viên trượt băng)
-Xét vận động viên trượt băng ở @ex:skater-spin: $I_1 = \qty{3.5}{kg m^2}$ khi quay với $f_1 = \qty{1.5}{Hz}$, sau đó $I_2 = \qty{1.2}{kg m^2}$. Tìm động năng của cô trước và sau, và công của cơ bắp.
+Xét vận động viên trượt băng ở @ex:skater-spin: $I_1 = \qty{3.5}{kg m^2}$ khi quay với tần số $f_1 = \qty{1.5}{Hz}$, sau đó $I_2 = \qty{1.2}{kg m^2}$. Tìm động năng của cô trước và sau, và công của cơ bắp.
 
 *Ước lượng.* $L$ không đổi và $I$ giảm khoảng 3 lần, nên $K$ tăng khoảng 3 lần. $\omega_1 \approx \qty{9}{rad/s}$, nên $K_1 \approx \tfrac12\times\qty{3.5}{kg m^2}\times(\qty{9}{rad/s})^2 \approx \qty{140}{J}$, và công vào khoảng $\qty{300}{J}$.
 
@@ -23,7 +23,7 @@ Xét vận động viên trượt băng ở @ex:skater-spin: $I_1 = \qty{3.5}{kg
 $$ K_1 = \frac{L^2}{2I_1} = \frac{(\qty{32.99}{kg m^2/s})^2}{2\times\qty{3.5}{kg m^2}} = \qty{155}{J}, \qquad K_2 = \frac{L^2}{2I_2} = \frac{(\qty{32.99}{kg m^2/s})^2}{2\times\qty{1.2}{kg m^2}} = \qty{453}{J} . $$
 Cơ bắp của cô sinh công $W = K_2 - K_1 = \qty{298}{J}$.
 
-*Kiểm tra.* $K_2/K_1 = 2{,}92 = I_1/I_2$, đúng như @eq:k-rot-l. Nếu cô thu tay trong $\qty{0.5}{s}$ thì công suất trung bình là $\qty{600}{W}$: một nỗ lực mạnh nhưng ngắn, giống như chạy nhanh lên cầu thang. Khi cô dang tay ra trở lại, năng lượng quay về cơ bắp và biến thành nhiệt.
+*Kiểm tra.* $K_2/K_1 = 2{,}92 = I_1/I_2$, đúng như @eq:k-rot-l cho biết. Nếu cô thu tay trong $\qty{0.5}{s}$ thì công suất trung bình là $\qty{600}{W}$: một nỗ lực mạnh nhưng ngắn, giống như chạy nhanh lên cầu thang. Khi cô dang tay ra trở lại, năng lượng quay về cơ bắp và biến thành nhiệt.
 :::
 
 @fig:skater-energy biểu diễn $\omega$ và $K$ theo $I$ khi $L$ không đổi. Hai đường cong là $\omega = L/I$ và $K = L^2/(2I)$: cả hai đều tăng khi $I$ giảm.
@@ -90,10 +90,10 @@ Ba định luật bảo toàn của tập sách này có ba điều kiện. Đ�
 | Người đi trên bàn xoay | không bảo toàn: trục đẩy | bảo toàn đối với trục | tăng: người sinh công |
 | Sao chổi trên quỹ đạo | không bảo toàn: Mặt Trời hút | bảo toàn đối với Mặt Trời | bảo toàn |
 
-Động lượng và mômen động lượng là vectơ, và mỗi đại lượng có thể được bảo toàn theo một phương nhưng không theo phương khác. Năng lượng là một số. Các nội lực triệt tiêu nhau từng đôi trong động lượng và mômen động lượng, nhưng chúng vẫn có thể sinh công và làm thay đổi năng lượng. Khi bắt đầu một bài toán, hãy lần lượt đặt ba câu hỏi đó.
+Động lượng và mômen động lượng là vectơ, và mỗi đại lượng có thể được bảo toàn theo một phương nhưng không theo phương khác. Năng lượng là một số. Các nội lực triệt tiêu nhau từng đôi trong động lượng và mômen động lượng, nhưng chúng vẫn có thể sinh công và làm thay đổi năng lượng. Khi bắt đầu một bài toán, hãy lần lượt xét ba điều kiện đó.
 
 ::: check chk:l-and-energy
-1. Một bánh xe có $I = \qty{0.50}{kg m^2}$ quay với $\qty{10}{rad/s}$. Tìm $L$ và $K$.
+1. Một bánh xe có $I = \qty{0.50}{kg m^2}$ quay với vận tốc góc $\qty{10}{rad/s}$. Tìm $L$ và $K$.
 2. Một bánh xe thứ hai đang đứng yên, có cùng $I$, lắp trên cùng trục, rơi xuống bánh thứ nhất và hai bánh dính vào nhau. Tìm $\omega$ sau đó, và phần $K$ còn lại.
 3. Trong @ex:bullet-door, viên đạn chạm cửa ở $\qty{0.30}{m}$ tính từ bản lề thay vì $\qty{0.80}{m}$. Cánh cửa quay nhanh hơn hay chậm hơn?
 4. Khi vận động viên trượt băng dang tay ra trở lại, cô sinh công dương hay âm? Năng lượng đi đâu?

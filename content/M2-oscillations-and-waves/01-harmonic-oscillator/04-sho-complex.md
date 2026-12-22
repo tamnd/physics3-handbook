@@ -2,7 +2,7 @@
 title: The complex amplitude
 ---
 
-The circle of reference turns an oscillation into a point that goes round a circle. Complex numbers turn the same picture into algebra. In this volume each oscillation, and later each wave, is written as the real part of a complex number that turns. The reason is practical: a derivative of such a number is a product, so a differential equation becomes an equation of algebra. Chapter 3 shows how much work this saves. This section sets up the method on the simple oscillator, where you can check each step against the results of @sec:sho-solution.
+Cosines are awkward to calculate with. A derivative turns a cosine into a sine, and the sum of two cosines with different phases takes several lines of trigonometry. The circle of reference shows an easier way, because it turns an oscillation into a point that goes round a circle. Complex numbers turn this picture into algebra. So in this volume we write each oscillation, and later each wave, as the real part of a complex number that turns. A derivative of such a number is a product, and a differential equation becomes an equation of algebra. Chapter 3 shows how much work this saves. This section sets up the method on the simple oscillator, where you can check each step against the results of @sec:sho-solution.
 
 ## Arrows that turn
 

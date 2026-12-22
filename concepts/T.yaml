@@ -76,29 +76,34 @@
 - id: pressure
   term:
     en: pressure
-  home: T1/02-the-ideal-gas
+    vi: áp suất
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [force]
 - id: amount-of-substance
   term:
     en: amount of substance
-  home: T1/02-the-ideal-gas
+    vi: lượng chất
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: []
 - id: equation-of-state
   term:
     en: equation of state
+    vi: phương trình trạng thái
   forms:
     en: [equations of state]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [temperature, pressure]
 - id: boyles-law
   term:
     en: "Boyle's law"
-  home: T1/02-the-ideal-gas
+    vi: định luật Boyle
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [pressure]
 - id: charles-law
   term:
     en: "Charles's law"
-  home: T1/02-the-ideal-gas
+    vi: định luật Charles
+  home: T1/02-the-ideal-gas/01-gas-laws
   prerequisites: [temperature]
 - id: ideal-gas
   term:
@@ -106,84 +111,94 @@
     vi: khí lí tưởng
   forms:
     en: [ideal gases]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: [temperature]
 - id: ideal-gas-law
   term:
     en: ideal gas law
-  home: T1/02-the-ideal-gas
+    vi: định luật khí lí tưởng
+  forms:
+    en: [ideal-gas law]
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: [ideal-gas, amount-of-substance, equation-of-state]
 - id: kinetic-theory-of-gases
   term:
     en: kinetic theory of gases
+    vi: thuyết động học chất khí
   forms:
     en: [kinetic theory]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/03-gas-kinetic-pressure
   prerequisites: [ideal-gas, momentum, kinetic-energy]
 - id: rms-speed
   term:
     en: root-mean-square speed
   forms:
     en: [rms speed]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/04-gas-kinetic-temperature
   prerequisites: [kinetic-theory-of-gases]
 - id: partial-pressure
   term:
     en: partial pressure
   forms:
     en: [partial pressures]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/05-gas-mixtures
   prerequisites: [pressure, ideal-gas-law]
 # Chapter 3, 03-heat-and-work
 - id: internal-energy
   term:
     en: internal energy
     vi: nội năng
-  home: T1/03-heat-and-work
+  home: T1/03-heat-and-work/01-hwk-internal-energy
   prerequisites: [energy, temperature]
 - id: heat
   term:
     en: heat
     vi: nhiệt lượng
-  home: T1/03-heat-and-work
+  home: T1/03-heat-and-work/02-hwk-heat-and-work
   prerequisites: [internal-energy, work]
 - id: first-law-of-thermodynamics
   term:
     en: first law of thermodynamics
-  home: T1/03-heat-and-work
+    vi: nguyên lí thứ nhất của nhiệt động lực học
+  home: T1/03-heat-and-work/03-hwk-first-law
   prerequisites: [internal-energy, heat, work]
 - id: function-of-state
   term:
     en: function of state
+    vi: hàm trạng thái
   forms:
     en: [functions of state, state function]
-  home: T1/03-heat-and-work
+  home: T1/03-heat-and-work/01-hwk-internal-energy
   prerequisites: [internal-energy]
 - id: quasi-static-process
   term:
     en: quasi-static process
+    vi: quá trình chuẩn tĩnh
   forms:
     en: [quasi-static processes]
-  home: T1/03-heat-and-work
+  home: T1/03-heat-and-work/05-hwk-pv-work
   prerequisites: [thermal-equilibrium]
 - id: isothermal-process
   term:
     en: isothermal process
+    vi: quá trình đẳng nhiệt
   forms:
     en: [isothermal processes]
-  home: T1/03-heat-and-work
+  home: T1/03-heat-and-work/05-hwk-pv-work
   prerequisites: [quasi-static-process, temperature]
 - id: adiabatic-process
   term:
     en: adiabatic process
+    vi: quá trình đoạn nhiệt
   forms:
     en: [adiabatic processes]
-  home: T1/03-heat-and-work
+  home: T1/03-heat-and-work/05-hwk-pv-work
   prerequisites: [quasi-static-process, heat]
 - id: mechanical-equivalent-of-heat
   term:
     en: mechanical equivalent of heat
-  home: T1/03-heat-and-work
+    vi: đương lượng cơ của nhiệt
+  home: T1/03-heat-and-work/04-hwk-joule
   prerequisites: [heat, work]
 # Chapter 4, 04-heat-capacity-and-latent-heat
 - id: heat-capacity

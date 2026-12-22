@@ -32,7 +32,7 @@ The next modes are at three and five times $f_1$, near \qty{860}{Hz} and \qty{14
 
 ## The end correction {#sec:stw-end-correction}
 
-Outside an open end, the air near the opening still moves with the air inside, so the antinode lies a little beyond the end. For a narrow tube of radius $r$ with a thin wall, [Levine]{.idx key="Levine, Harold"} and [Schwinger]{.idx key="Schwinger, Julian"} computed in 1948 that the antinode lies $0.61r$ outside the end [@levine1948]. A tube then sounds as if it were longer by about $0.6r$ at each open end, and the formulas above hold with the length
+A real tube sounds a little lower than these formulas say, as if it were longer than it is. The reason is at the open end. The air near the opening, outside the tube, still moves with the air inside, so the antinode lies a little beyond the end. For a narrow tube of radius $r$ with a thin wall, [Levine]{.idx key="Levine, Harold"} and [Schwinger]{.idx key="Schwinger, Julian"} computed in 1948 that the antinode lies $0.61r$ outside the end [@levine1948]. So the tube acts as if it were longer by about $0.6r$ at each open end, and the formulas above hold with the length
 $$ L_\mathrm{eff} = L + 0.6r $$ {#eq:stw-end-correction}
 for a tube with one open end, and $L + 1.2r$ for a tube with two. For the test tube of @ex:stw-closed-tube, $L_\mathrm{eff} = \qty{0.306}{m}$ and the fundamental is $v/(4L_\mathrm{eff}) = \qty{280}{Hz}$. @lab:stw-string-tube measures the lengths at which a tube is loud, for several tones. The correction is the same at all of them, so it drops out of the difference of two lengths, and a fit to all the lengths finds it. @fig:stw-end-correction shows where the antinode lies.
 

@@ -267,7 +267,7 @@ Một chuyển động tự do có biên độ $e^{-\gamma_\mathrm{eff}t/2}$, n�
 ::: solution exr:rsn-glass-data
 (a) Các giá trị của $\ln a$ là $-0{,}025$, $-0{,}565$, $-1{,}106$, $-1{,}711$, $-2{,}241$, $-2{,}781$ và $-3{,}347$, và chúng nằm trên một đường thẳng. Đường thẳng khớp tốt nhất qua bảy điểm này có hệ số góc $\qty{-5.55}{1/s}$. Riêng hai điểm đầu cuối cho $(-3{,}347 + 0{,}025)/\qty{0.6}{s} = \qty{-5.54}{1/s}$.
 
-(b) Hệ số góc bằng $-\gamma/2$, nên, như trong bài thực hành, $Q = \pi f_0/|\text{slope}| = \pi\times\qty{1240}{Hz}/\qty{5.55}{1/s} = 702$, trong đó slope là hệ số góc. Độ rộng là $\Delta f = f_0/Q = \qty{1.77}{Hz}$. 13 số đo của bộ dữ liệu cho hệ số góc $\qty{-5.53}{1/s}$ và $Q = 704$. Mô hình tạo ra các số đo đã đặt vào $Q = 700$.
+(b) Hệ số góc bằng $-\gamma/2$, nên, như trong bài thực hành, $Q = \pi f_0/|\text{slope}| = \pi\times\qty{1240}{Hz}/\qty{5.55}{1/s} = 702$, trong đó slope là hệ số góc. Độ rộng là $\Delta f = f_0/Q = \qty{1.77}{Hz}$. 13 số đọc của bộ dữ liệu cho hệ số góc $\qty{-5.53}{1/s}$ và $Q = 704$. Mô hình tạo ra các số đọc đã đặt vào $Q = 700$.
 
 (c) Theo @exr:rsn-sweep, lần quét phải chậm hơn nhiều so với $\pi\Delta f^2 = \pi\times(\qty{1.77}{Hz})^2 = \qty{9.8}{Hz/s}$. Chiếc li này có cộng hưởng rộng hơn chiếc li của bài thực hành và có thể được quét nhanh gấp bốn lần.
 :::

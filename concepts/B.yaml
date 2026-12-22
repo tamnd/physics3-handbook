@@ -139,22 +139,26 @@
 - id: countersteering
   term:
     en: countersteering
-  home: B1/05-bicycles-and-balance
+    vi: đánh lái ngược
+  home: B1/05-bicycles-and-balance/02-bik-turning
   prerequisites: [torque, centripetal-force]
 - id: trail
   term:
     en: trail
-  home: B1/05-bicycles-and-balance
+    vi: khoảng vết
+  home: B1/05-bicycles-and-balance/03-bik-steering-geometry
   prerequisites: [torque]
 - id: self-stability
   term:
     en: self-stability
-  home: B1/05-bicycles-and-balance
+    vi: tự ổn định
+  home: B1/05-bicycles-and-balance/04-bik-self-stability
   prerequisites: [trail, gyroscope]
 - id: rolling-resistance
   term:
     en: rolling resistance
-  home: B1/05-bicycles-and-balance
+    vi: lực cản lăn
+  home: B1/05-bicycles-and-balance/05-bik-power-and-braking
   prerequisites: [normal-force, rolling-without-slipping]
 - id: thermal-diffusivity
   term:

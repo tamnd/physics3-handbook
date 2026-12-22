@@ -2,7 +2,7 @@
 title: Impedance
 ---
 
-To make a wave you must move the end of the string, and the string pushes back. This section finds how hard it pushes back. The answer is one number for each string, its impedance. The impedance sets the power that a source puts into a string, and @sec:trw-reflection shows that it also decides what happens where two strings meet.
+Shake the end of a thin cord, and then the end of a heavy rope, in the same rhythm. Both push back on your hand, and the heavy rope pushes back harder. In this section we find how hard. The answer is one number for each string, its impedance. The impedance sets the power that a source puts into a string, and @sec:trw-reflection shows that it also decides what happens where two strings meet.
 
 ## Driving the end of a string
 
@@ -39,7 +39,7 @@ For a dashpot this power becomes heat. For a string it goes away along the strin
 The string does not know what moves its end. It needs the force $Zw$ from a hand, a motor or another string. The reverse is also true. If a dashpot with $b = Z$ holds the end of a string, it pushes on the end exactly as more string would. A wave that reaches the dashpot then goes into it as if the string went on, and nothing comes back. @sec:trw-reflection checks this.
 
 ::: example ex:trw-guitar-z (The impedance of a guitar string)
-The [plain steel string]{.idx key="guitar string"} of @ex:weq-guitar has $\mu = \qty{5.55e-4}{kg/m}$ and $F_\mathrm{T} = \qty{70}{N}$. Find its impedance. A driver moves one end of it up and down at a velocity of amplitude \qty{0.20}{m/s}. Take it that no wave comes back from the far end. Find the amplitude of the force on the string, and the mean power that goes into it.
+The [plain steel string]{.idx key="guitar string"} of @ex:weq-guitar has $\mu = \qty{5.55e-4}{kg/m}$ and $F_\mathrm{T} = \qty{70}{N}$. Find its impedance. A driver moves one end of it up and down at a velocity of amplitude \qty{0.20}{m/s}. Assume that no wave comes back from the far end. Find the amplitude of the force on the string, and the mean power that goes into it.
 
 *Solution.* By @eq:trw-z,
 $$ Z = \sqrt{F_\mathrm{T}\mu} = \sqrt{(\qty{70}{N})\,(\qty{5.55e-4}{kg/m})} = \qty{0.197}{kg/s} . $$

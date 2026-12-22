@@ -79,7 +79,7 @@ Một ô tô chở người lái $\qty{75}{kg}$ đâm vào tường với tốc 
 :::
 
 ::: exercise exr:rain-cart {level=2 kind=context}
-Một xe goòng hở miệng nặng $\qty{2.0}{kg}$ lăn với tốc độ $\qty{0.50}{m/s}$ trên một đường ray nằm ngang, nhẵn, như trên @fig:rain-cart. Mưa rơi thẳng đứng vào xe, và mỗi giây xe hứng thêm $\qty{10}{g}$ nước. (a) Tìm tốc độ của xe sau $\qty{100}{s}$ và sau $\qty{200}{s}$. (b) Sau $\qty{200}{s}$ mưa tạnh, và nước chảy ra qua một lỗ ở đáy xe với tốc độ $\qty{10}{g}$ mỗi giây. Trong khi chảy nước, xe có tốc độ bao nhiêu? (c) Cần một lực ngang bằng bao nhiêu để giữ xe chạy đều $\qty{0.50}{m/s}$ trong mưa?
+Một xe hở khối lượng $\qty{2.0}{kg}$ lăn với tốc độ $\qty{0.50}{m/s}$ trên một đường ray nằm ngang, nhẵn, như trên @fig:rain-cart. Mưa rơi thẳng đứng vào xe, và mỗi giây xe hứng thêm $\qty{10}{g}$ nước. (a) Tìm tốc độ của xe sau $\qty{100}{s}$ và sau $\qty{200}{s}$. (b) Sau $\qty{200}{s}$ mưa tạnh, và nước chảy ra qua một lỗ ở đáy xe với tốc độ $\qty{10}{g}$ mỗi giây. Trong khi chảy nước, xe có tốc độ bao nhiêu? (c) Cần một lực ngang bằng bao nhiêu để giữ xe chạy đều $\qty{0.50}{m/s}$ trong mưa?
 :::
 
 ::: exercise exr:rocket-gravity {level=2 kind=derivation}
@@ -103,7 +103,7 @@ Một tên lửa có khối lượng ban đầu $m_0$ và khối lượng cuối
 :::
 
 ::: exercise exr:falling-chain {level=3 kind=derivation}
-Một sợi xích dài $L$, khối lượng $M$, được treo ở đầu trên, đầu dưới vừa chạm trên đĩa của một cái cân, như trên @fig:prob-falling-chain. Bạn thả đầu trên ra. Mỗi mắt xích rơi tự do cho đến khi chạm đĩa cân và dừng lại. Chứng minh rằng khi một đoạn xích dài $x$ đã nằm trên đĩa, cân chỉ gấp ba lần trọng lượng của phần xích trên đĩa, tức $3 M g x/L$. Cân chỉ bao nhiêu ngay trước khi mắt xích cuối cùng chạm đĩa, và ngay sau đó?
+Một sợi xích dài $L$, khối lượng $M$, được treo ở đầu trên, đầu dưới ở ngay phía trên đĩa của một cái cân, như trên @fig:prob-falling-chain. Bạn thả đầu trên ra. Mỗi mắt xích rơi tự do cho đến khi chạm đĩa cân và dừng lại. Chứng minh rằng khi một đoạn xích dài $x$ đã nằm trên đĩa, cân chỉ gấp ba lần trọng lượng của phần xích trên đĩa, tức $3 M g x/L$. Cân chỉ bao nhiêu ngay trước khi mắt xích cuối cùng chạm đĩa, và ngay sau đó?
 :::
 
 ::: figure fig:prob-falling-chain {fig=m1-05-prob-falling-chain width=1}

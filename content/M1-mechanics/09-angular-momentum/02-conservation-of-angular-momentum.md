@@ -2,7 +2,7 @@
 title: Conservation of angular momentum
 ---
 
-A [skater]{.idx} turns slowly with her arms out. She pulls her arms in, and she turns three or four times faster. No one pushed her, and the ice gives almost no torque. A [diver]{.idx} leaves the board with a slow turn and tucks, and the turn becomes fast enough for two and a half somersaults. This section shows that a body made of many particles obeys the angular momentum theorem of Section 9.1 too, with only the external torques. When there are none, the total angular momentum stays the same, and the body can change its speed of turning only by changing its shape.
+A [skater]{.idx} turns slowly with her arms out. She pulls her arms in, and she turns three or four times faster. No one pushed her, and the ice gives almost no torque. A [diver]{.idx} leaves the board with a slow turn and tucks, and the turn becomes fast enough for two and a half somersaults. A skater is not one particle but a great many, and they pull and push on each other all the time. This section shows that all these internal forces drop out: only external torques can change the total angular momentum. When there are none, it stays the same, and the body can change its speed of turning only by changing its shape.
 
 ## Many particles
 
@@ -78,7 +78,7 @@ $$ \frac{\qty{2.66e40}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = 4.5\times10^{6} . $
 
 When the external torque about the axis is zero, $I\omega$ is constant. A body that changes its moment of inertia from $I_1$ to $I_2$ changes its angular velocity from $\omega_1$ to
 $$ \omega_2 = \frac{I_1}{I_2}\,\omega_1 . $$ {#eq:i-omega-constant}
-A smaller moment of inertia gives a faster turn. @fig:skater-arms shows a skater.
+A smaller moment of inertia gives a faster turn, as @fig:skater-arms shows for the skater of the opening.
 
 ::: figure fig:skater-arms {fig=m1-09-skater-arms width=1 interactive=skater-arms}
 A skater seen from above with her arms out (a) and in (b), and her angular velocity against time (c). She pulls her arms in between $t = \qty{1.0}{s}$ and $t = \qty{1.5}{s}$. Her moment of inertia falls from $\qty{3.5}{kg m^2}$ to $\qty{1.2}{kg m^2}$, and her angular velocity grows by the same factor. The product $I\omega$, the grey line, does not change. On the site you set the position of her arms, and $\omega$ follows.

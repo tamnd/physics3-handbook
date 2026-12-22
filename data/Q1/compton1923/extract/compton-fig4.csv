@@ -1,0 +1,6 @@
+# Compton (1923), Fig. 4: tops of the peaks read from the scan, minutes of arc after 6 deg 30 min
+panel,angle_deg,unmodified_arcmin,modified_arcmin,line_P_arcmin,line_T_arcmin
+A,0,12.5,,12.1,
+B,45,12.0,15.1,12.1,16.1
+C,90,12.2,25.9,12.1,25.7
+D,135,11.8,35.4,12.1,35.4

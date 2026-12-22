@@ -2,7 +2,7 @@
 title: Energy
 ---
 
-An oscillator moves its energy back and forth between two stores. At a turning point the body is at rest and all the energy is in the spring. In the middle the spring is relaxed and all the energy is in the motion. This section computes the two stores, shows that their sum stays the same, and finds their means over a period.
+Pull a block on a spring to one side and let it go. For an instant it is at rest, and then it moves faster and faster. The energy of this motion was in the stretched spring. In the middle the spring is relaxed, and all the energy is in the motion. At the next turning point the block is at rest again, and the spring has the energy back. This section computes the two stores, shows that their sum stays the same, and finds their means over a period.
 
 ## Kinetic and potential energy
 

@@ -1,0 +1,13 @@
+key: bahcall2006
+type: article
+authors: [John N. Bahcall, Aldo M. Serenelli, Sarbani Basu]
+title: "10,000 Standard Solar Models: A Monte Carlo Simulation"
+journal: The Astrophysical Journal Supplement Series
+volume: 165
+number: 1
+year: 2006
+pages: "400-431"
+doi: 10.1086/504043
+url: https://arxiv.org/abs/astro-ph/0511337
+open: true
+note: The BS05(OP) standard solar models and their uncertainties; for GS98 abundances Cl 8.12 SNU, Ga 126.08 SNU, 8B flux 5.69e6 cm^-2 s^-1, CNO cycle 0.78 percent of the luminosity.

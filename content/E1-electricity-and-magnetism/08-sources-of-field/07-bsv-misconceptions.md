@@ -9,7 +9,7 @@ The lines of $\mathbf{B}$ have no ends, because $\nabla\cdot\mathbf{B} = 0$ (@eq
 :::
 
 ::: misconception mis:bsv-field-in-front (A current makes a field only ahead of it)
-The field of a current element is largest at right angles to the element and zero straight ahead and straight behind it, @eq:bsv-law (@sec:bsv-biot-savart). A wire makes a field all round it, in circles, and the field at the side of a wire is the field that a compass under a power line feels.
+The field of a current element is largest at right angles to the element and zero straight ahead and straight behind it, @eq:bsv-law (@sec:bsv-biot-savart). A wire makes a field all round it, in circles. Oersted's compass was under the wire, at the side of the current and not ahead of it, and its needle turned.
 :::
 
 ::: misconception mis:bsv-ampere-only-symmetric (Ampère's law holds only for symmetric currents)
@@ -21,5 +21,5 @@ The field inside a long solenoid is $\mu_0 n I$ (@eq:bsv-solenoid, @sec:bsv-ampe
 :::
 
 ::: misconception mis:bsv-parallel-repel (Parallel currents repel, as like charges do)
-Currents in the same direction attract, and currents in opposite directions repel (@sec:bsv-parallel-wires). The rule is the reverse of the rule for charges. The force comes from the field of one current acting on the moving charges of the other, $I\mathbf{L}\times\mathbf{B}$, and not from a push between like things.
+Currents in the same direction attract, and currents in opposite directions repel (@sec:bsv-parallel-wires). The rule is the reverse of the rule for charges. It is not a push between like things: the field of one current acts on the moving charges of the other, with the force $I\mathbf{L}\times\mathbf{B}$.
 :::

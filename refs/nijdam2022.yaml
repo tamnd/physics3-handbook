@@ -1,0 +1,12 @@
+key: nijdam2022
+type: article
+authors: [Sander Nijdam, Kavita V. Desai, Sung-Jin Park, Peter P. Sun, Osamu Sakai, Graeme Lister, J. Gary Eden]
+title: "Foundations of plasma photonics: lamps, lasers, and electromagnetic devices"
+journal: Plasma Sources Science and Technology
+volume: 31
+number: 12
+year: 2022
+pages: "123001"
+doi: 10.1088/1361-6595/ac8448
+open: true
+note: "A review of light sources made of plasmas, open under CC BY 4.0. Its section 2.2.1 on lamps of high pressure says that most of the visible light of a high-pressure sodium lamp lies in the red wings of the D2 and D1 lines, which are broadened by the pressure and self-reversed, and that almost no light leaves at the lines themselves. A1 chapter 5 uses it for the model of the high-pressure sodium lamp of its lab."

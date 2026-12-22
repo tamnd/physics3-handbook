@@ -55,7 +55,7 @@ MOONS = [
 
 def get(url: str, params: dict) -> str:
     q = urllib.parse.urlencode(params, quote_via=urllib.parse.quote)
-    req = urllib.request.Request(url + "?" + q, headers={"User-Agent": "physics3-handbook figure data"})
+    req = urllib.request.Request(url + "?" + q, headers={"User-Agent": "Mozilla/5.0 (data check)"})
     with urllib.request.urlopen(req, timeout=300) as r:
         return r.read().decode()
 

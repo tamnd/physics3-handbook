@@ -2,7 +2,7 @@
 title: The modes are sines
 ---
 
-A computer gives the modes of any chain, but it does not tell us why they have their shapes. For the uniform chain with fixed ends we can find all the modes by hand. We guess the shapes from the small chains, and then we show that the guess is correct for every $N$.
+The computer gives us the modes of any chain as lists of numbers. It does not tell us why mode 1 is an arch, or why each mode has one more change of sign than the one before. For the uniform chain with fixed ends we can see why, and we can find all the modes by hand. We guess the shapes from the small chains, and then we show that the guess is correct for every $N$.
 
 ## A guess from the small chains
 
@@ -43,7 +43,7 @@ Check it against @ex:chn-three. For $N = 3$, $2\sin(\pi/8) = 0.765$, $2\sin(2\pi
 
 ## Only N modes
 
-The formula seems to allow any whole number $n$. It does not give new modes. For $n = 0$ and $n = N + 1$ every $u_j$ is zero, which is no motion. For $n = 2(N + 1) - n'$,
+The formula seems to allow any whole number $n$, but the other numbers give no new modes. For $n = 0$ and $n = N + 1$ every $u_j$ is zero, which is no motion. For $n = 2(N + 1) - n'$,
 $$ \sin\frac{j\,(2(N + 1) - n')\,\pi}{N + 1} = \sin\left(2j\pi - \frac{jn'\pi}{N + 1}\right) = -\sin\frac{jn'\pi}{N + 1}, $$
 which is mode $n'$ with the sign changed, and $n + 2(N + 1)$ repeats mode $n$. So $n = 1$ to $N$ give all the modes, as the spectral theorem says. @sec:chn-dispersion shows what the repeats mean.
 

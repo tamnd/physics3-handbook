@@ -2,7 +2,7 @@
 title: Reflection and transmission
 ---
 
-Now we return to the [knot]{.idx key="knot between two strings"} of @fig:trw-opening. A wave comes along one string and reaches a second string with a different impedance. This section finds the waves that leave the join, from two conditions at the knot. Then it takes the limits of a fixed end, a free end and an end held by a dashpot.
+Now we return to the [knot]{.idx key="knot between two strings"} of @fig:trw-opening. A wave comes along one string and reaches a second string with a different impedance. How much of it goes on, and how much comes back? Two conditions at the knot are enough to answer. After that we take the limits of a fixed end, a free end and an end held by a dashpot.
 
 ## Two strings joined at a knot
 

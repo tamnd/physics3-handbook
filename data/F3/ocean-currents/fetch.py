@@ -38,7 +38,7 @@ def fetch() -> str:
     path = os.path.join(RAW, "oscar-2012-07-02.csv")
     if not os.path.exists(path):
         url = SERVER + urllib.parse.quote(QUERY, safe="?,=")
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data fetch"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=120) as r:
             text = r.read().decode("utf-8")
         os.makedirs(RAW, exist_ok=True)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.86pt" height="157.09pt" viewBox="0 0 268.86 157.09">
 <!-- figure e3-01-pinhole-blur from figs/E3/e3-01-pinhole-blur.py, function blur; fig:lit-pinhole-blur -->
-<metadata id="m3-figure">{"name": "e3-01-pinhole-blur", "source": "figs/E3/e3-01-pinhole-blur.py", "function": "blur", "labels": ["fig:lit-pinhole-blur"], "sha256": "8d74d2197940f84099c502ed13ac7e769aac2ede7f2886830d5a960f6e9ac5aa", "alt": "A graph of the blur in millimetres against the width of the hole in millimetres, from 0.2 to 4. A straight dashed line rises as the hole: the geometric patch. A dashed curve falls as one over the hole: the diffraction spot. Their sum, a solid curve, has a lowest point of 2.32 millimetres at a hole of 1.16 millimetres, marked with a dot."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-pinhole-blur", "source": "figs/E3/e3-01-pinhole-blur.py", "function": "blur", "labels": ["fig:lit-pinhole-blur"], "sha256": "ecffee9f581ef7a583b3ad046aa45a63723ec50daca4bc39bc5b26d303fe75f7", "alt": "A graph of the blur in millimetres against the width of the hole in millimetres, from 0.2 to 4. A straight dashed line rises as the hole: the geometric patch. A dashed curve falls as one over the hole: the diffraction spot. Their sum, a solid curve, has a lowest point of 2.32 millimetres at a hole of 1.16 millimetres, marked with a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

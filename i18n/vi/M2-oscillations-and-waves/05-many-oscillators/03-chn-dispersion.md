@@ -1,12 +1,12 @@
 ---
 title: Hệ thức tán sắc của một mạng
 source: content/M2-oscillations-and-waves/05-many-oscillators/03-chn-dispersion.md
-source_hash: "14bcf7a2"
+source_hash: "27e7c12c"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-@eq:chn-omega-n cho các tần số của một chuỗi. Mục này viết chúng dưới một dạng không phụ thuộc vào chiều dài của chuỗi hay vào hai đầu của nó. Khi đó các mode của mọi chuỗi có cùng các vật nặng và cùng các lò xo nằm trên một đường cong, và đường cong này cho biết chuỗi có thể truyền những sóng nào.
+Hãy trở lại với năm đai ốc trên sợi dây chun căng giữa hai chiếc ghế. Khi bạn lắc đầu dây nhanh hơn, dạng ổn định tiếp theo có nhiều vòm hơn, và mỗi vòm ngắn hơn. Mỗi tần số có bước sóng riêng. Trong mục này, ta viết @eq:chn-omega-n thành một quy tắc nối hai đại lượng đó. Quy tắc này không phụ thuộc vào chiều dài của chuỗi hay vào hai đầu của nó. Vì vậy các mode của mọi chuỗi có cùng các vật nặng và cùng các lò xo nằm trên một đường cong, và đường cong này cho ta biết một chuỗi có thể truyền những sóng nào.
 
 ## Số sóng
 
@@ -20,7 +20,7 @@ $$ k = \frac{2\pi}{\lambda}. $$
 Nó là độ thay đổi pha trên mỗi mét dọc theo đường cong, tính bằng radian trên mét (rad/m).
 :::
 
-Số sóng đối với không gian giống như tần số góc đối với thời gian. Một hàm côsin $\cos\omega t$ đi qua $\omega$ radian pha trong một giây, và $\sin kx$ đi qua $k$ radian trong một mét. Một $k$ lớn là một sóng ngắn. @fig:chn-wave-number đánh dấu $k$ và $\lambda$ trên một mode.
+Số sóng có vai trò đối với không gian như tần số góc đối với thời gian. Một hàm côsin $\cos\omega t$ đi qua $\omega$ radian pha trong một giây, và $\sin kx$ đi qua $k$ radian trong một mét. Số $k$ lớn nghĩa là sóng ngắn. @fig:chn-wave-number đánh dấu $k$ và $\lambda$ trên một mode.
 
 ::: figure fig:chn-wave-number {fig=m2-05-wave-number width=1}
 Mode 3 của một chuỗi mười vật nặng, tại một thời điểm. Các chấm là các vật, và đường cong đi qua chúng là $\sin kx$ với $k = 3\pi/L$. Một bước sóng $\lambda = 2L/3$ được đánh dấu, và pha $kx$ tăng thêm $ka$ từ một vật sang vật tiếp theo.
@@ -36,13 +36,13 @@ Dấu giá trị tuyệt đối giữ cho $\omega$ dương khi @sec:chn-symmetry
 **Hệ thức tán sắc** của một môi trường cho tần số góc $\omega$ của các sóng trong môi trường đó như một hàm của số sóng $k$ của chúng.
 :::
 
-@eq:chn-dispersion đúng với mọi [sóng sin trên chuỗi]{.idx key="chuỗi hạt!tán sắc của"}, không chỉ với các mode của một chiều dài. Nó chứa $\kappa$, $m$ và $a$, nhưng không chứa $N$ hay $L$. Hai đầu chỉ chọn những số sóng nào vừa khít: một chuỗi có hai đầu cố định có các mode tại $k = n\pi/L$. @fig:chn-dispersion vẽ đường cong, với năm mode của một chuỗi năm vật nặng nằm trên nó.
+@eq:chn-dispersion đúng với mọi [sóng sin trên chuỗi]{.idx key="chuỗi hạt!tán sắc của"}, không chỉ với các mode của một chiều dài. Nó chứa $\kappa$, $m$ và $a$, nhưng không chứa $N$ hay $L$. Hai đầu chỉ quyết định những số sóng nào vừa khít: một chuỗi có hai đầu cố định có các mode tại $k = n\pi/L$. @fig:chn-dispersion vẽ đường cong, với năm mode của một chuỗi năm vật nặng nằm trên nó.
 
 ::: figure fig:chn-dispersion {fig=m2-05-dispersion width=0.9}
 Hệ thức tán sắc @eq:chn-dispersion của một chuỗi, $\omega/\omega_0$ theo $ka$ từ 0 đến $\pi$. Các chấm là năm mode của một chuỗi năm vật nặng, tại $ka = n\pi/6$. Đường nét đứt $\omega = vk$ của các sóng dài tách khỏi đường cong khi $k$ lớn. Đường nằm ngang đánh dấu tần số cắt $2\omega_0$, và đường thẳng đứng đánh dấu biên $k = \pi/a$.
 :::
 
-Cái tên này đến từ quang học. Thủy tinh [tán sắc]{.idx} ánh sáng trắng thành các màu, vì các sóng ánh sáng có bước sóng khác nhau truyền qua thủy tinh với tốc độ khác nhau. @sec:dsp-packets cho thấy rằng sóng trên mọi môi trường có hệ thức tán sắc không phải là một đường thẳng đều tản ra theo cùng một cách.
+Tên gọi này bắt nguồn từ quang học. Thủy tinh [tán sắc]{.idx} ánh sáng trắng thành các màu, vì các sóng ánh sáng có bước sóng khác nhau truyền qua thủy tinh với tốc độ khác nhau. @sec:dsp-packets cho thấy rằng sóng trên mọi môi trường có hệ thức tán sắc không phải là một đường thẳng đều tản ra theo cùng một cách.
 
 ## Sóng dài
 
@@ -75,22 +75,22 @@ Hàm sin trong @eq:chn-dispersion không bao giờ lớn hơn 1, nên không só
 $$ \omega_\mathrm{max} = 2\sqrt{\frac{\kappa}{m}}. $$ {#eq:chn-cut-off}
 :::
 
-Hãy lắc đầu của một chuỗi dài nhanh hơn $\omega_\mathrm{max}$, và [chuyển động không truyền đi]{.idx key="tần số cắt!kích thích trên"}. Thử chuyển động $y_j = A(-r)^j\cos\omega t$, trong đó mỗi vật chuyển động ngược chiều với vật bên cạnh với biên độ bằng $r$ lần biên độ của vật đó. Khi đó @eq:chn-chain cho $-m\omega^2 = \kappa(-r - 2 - 1/r)$, hay
+Hãy lắc đầu của một chuỗi dài nhanh hơn $\omega_\mathrm{max}$, và [chuyển động không truyền đi]{.idx key="tần số cắt!lực cưỡng bức trên"}. Thử chuyển động $y_j = A(-r)^j\cos\omega t$, trong đó mỗi vật chuyển động ngược chiều với vật bên cạnh với biên độ bằng $r$ lần biên độ của vật đó. Khi đó @eq:chn-chain cho $-m\omega^2 = \kappa(-r - 2 - 1/r)$, hay
 $$ \frac{\omega^2}{\omega_0^2} = 2 + r + \frac{1}{r}. $$
-Vế phải ít nhất bằng 4, nên chuyển động này chỉ tồn tại tại tần số cắt hoặc trên nó. Trong hai nghiệm, nghiệm có $r < 1$ tắt dần khi ra xa nguồn kích thích. Tại $\omega = 2.5\,\omega_0$, $r + 1/r = 4.25$ và $r = 0.25$: mỗi vật dao động với biên độ bằng một phần tư biên độ của vật trước. @fig:chn-above-cutoff cho thấy điều này từ chương trình `chain`, chương trình kích thích đầu của một chuỗi 400 vật nặng.
+Vế phải ít nhất bằng 4, nên chuyển động này chỉ tồn tại tại tần số cắt hoặc trên nó. Trong hai nghiệm, nghiệm có $r < 1$ giảm dần khi ra xa đầu bị lắc. Tại $\omega = 2.5\,\omega_0$, $r + 1/r = 4.25$ và $r = 0.25$: mỗi vật dao động với biên độ bằng một phần tư biên độ của vật trước. @fig:chn-above-cutoff cho thấy điều này từ chương trình `chain`, trong đó đầu của một chuỗi 400 vật nặng được lắc.
 
 ::: figure fig:chn-above-cutoff {fig=m2-05-above-cutoff width=0.8}
-Biên độ dừng của 12 vật đầu tiên của một chuỗi dài có đầu được kích thích với biên độ 1, từ chương trình `chain`, theo thang logarit. Tại $\omega = \omega_0$ và $1.8\,\omega_0$, dưới tần số cắt, một sóng truyền đi và mọi vật dao động với biên độ 1. Tại $2.5\,\omega_0$, trên tần số cắt, biên độ giảm theo thừa số 0,25 từ mỗi vật sang vật tiếp theo, trên đường của công thức, cho đến vật 7, nơi nó bằng $6 \times 10^{-5}$. Xa hơn, chương trình chạm tới giới hạn độ chính xác của nó, nên hình bỏ qua các vật đó.
+Biên độ ở trạng thái ổn định của 12 vật đầu tiên của một chuỗi dài có đầu được lắc với biên độ 1, từ chương trình `chain`, theo thang logarit. Tại $\omega = \omega_0$ và $1.8\,\omega_0$, dưới tần số cắt, một sóng truyền đi và mọi vật dao động với biên độ 1. Tại $2.5\,\omega_0$, trên tần số cắt, biên độ giảm theo thừa số 0,25 từ mỗi vật sang vật tiếp theo, trên đường của công thức, cho đến vật 7, nơi nó bằng $6 \times 10^{-5}$. Xa hơn, chương trình chạm tới giới hạn độ chính xác của nó, nên hình bỏ qua các vật đó.
 :::
 
-Tần số cắt đặt ra tần số cao nhất của âm thanh trong một chất rắn. Các nguyên tử của một [tinh thể]{.idx key="tinh thể!dao động của"} là các vật nặng, và các lực giữa các nguyên tử kề nhau hoạt động như các lò xo.
+Tần số cắt quyết định tần số cao nhất của âm trong một chất rắn. Các nguyên tử của một [tinh thể]{.idx key="tinh thể!dao động của"} là các vật nặng, và các lực giữa các nguyên tử kề nhau hoạt động như các lò xo.
 
 ::: example ex:chn-lattice (Tần số cao nhất của một tinh thể)
 Một mô hình của một hàng nguyên tử có $m = \qty{1.0e-25}{kg}$, khoảng 60 lần khối lượng của một nguyên tử hiđrô, và $\kappa = \qty{10}{N/m}$. Tìm tần số cắt của nó.
 
 *Ước lượng.* Một nguyên tử nhẹ trên một liên kết yếu chuyển động nhanh. Một nguyên tử trên một liên kết có $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{1e13}{rad/s}$.
 
-*Lời giải.* @eq:chn-cut-off cho $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, và $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, khoảng 3 terahéc. Ánh sáng hồng ngoại có tần số cỡ này. Không sóng âm nào trong tinh thể có thể nhanh hơn, và tập C1 Vật lí chất rắn đo các tần số cắt như vậy trong các tinh thể thật.
+*Lời giải.* @eq:chn-cut-off cho $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, và $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, khoảng 3 terahéc. Ánh sáng hồng ngoại có tần số cỡ này. Không sóng âm nào trong tinh thể có thể có tần số cao hơn, và tập C1 Vật lí chất rắn đo các tần số cắt như vậy trong các tinh thể thật.
 :::
 
 ## Sự chồng phổ
@@ -104,7 +104,7 @@ vì $\cos$ có chu kì $2\pi$. Hai sóng có cùng các độ dịch chuyển t�
 :::
 
 ::: figure fig:chn-aliasing {fig=m2-05-aliasing width=1 interactive=chn-aliasing}
-Hai đường côsin đi qua cùng các vật: bước sóng $4a$ (nét liền, $ka = \pi/2$) và bước sóng $4a/3$ (nét đứt, $ka = 3\pi/2$). Các vật không thể phân biệt chúng mang sóng nào. Trên trang web, một thanh trượt dịch $k$ qua $\pi/a$, và các vật chuyển động như với số sóng nhỏ hơn.
+Hai đường côsin đi qua cùng các vật: bước sóng $4a$ (nét liền, $ka = \pi/2$) và bước sóng $4a/3$ (nét đứt, $ka = 3\pi/2$). Nhìn các vật thì không thể biết chúng mang sóng nào. Trên trang web, một thanh trượt dịch $k$ qua $\pi/a$, và các vật chuyển động như với số sóng nhỏ hơn.
 :::
 
 Vậy hệ thức tán sắc của một chuỗi chỉ cần khoảng $0 \le k \le \pi/a$. Chương 9 gặp cùng hiệu ứng này theo thời gian: một tín hiệu được [lấy mẫu]{.idx} với một tốc độ cố định không thể thể hiện các tần số lớn hơn một nửa tốc độ đó. Tại biên, các đỉnh sóng chuyển động với tốc độ $\omega/k = 2\omega_0 a/\pi = 0.637\,v$, nhưng dạng sóng này không mang năng lượng dọc theo chuỗi. @sec:dsp-chain tìm tốc độ của năng lượng từ độ dốc của đường cong.

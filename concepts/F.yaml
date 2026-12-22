@@ -983,36 +983,50 @@
 - id: pulse-spectrum
   term:
     en: pulse spectrum
+    vi: phổ của xung
   forms:
     en: [pulse spectra]
-  home: F4/03-fourier-transform
+  home: F4/03-fourier-transform/02-ftr-pulses
   prerequisites: [harmonic-amplitude]
 - id: time-bandwidth-product
   term:
     en: time-bandwidth product
-  home: F4/03-fourier-transform
+    vi: tích thời gian và băng thông
+  forms:
+    en: [time-bandwidth products]
+  home: F4/03-fourier-transform/04-ftr-widths
   prerequisites: [pulse-spectrum]
 - id: diffraction-as-a-transform
   term:
     en: diffraction as a transform
+    vi: nhiễu xạ như một phép biến đổi
   home: F4/03-fourier-transform
   prerequisites: [pulse-spectrum]
+- id: sampling-theorem
+  term:
+    en: sampling theorem
+    vi: định lí lấy mẫu
+  home: F4/03-fourier-transform/06-ftr-sampling
+  prerequisites: [pulse-spectrum, nyquist-frequency]
 - id: impulse-response
   term:
     en: impulse response
   forms:
     en: [impulse responses]
-  home: F4/04-delta
+  home: F4/04-delta/05-dlt-response
   prerequisites: [transient-response]
 - id: point-source-density
   term:
     en: point-source density
-  home: F4/04-delta
+    vi: mật độ của nguồn điểm
+  forms:
+    en: [point-source densities]
+  home: F4/04-delta/03-dlt-point-sources
   prerequisites: [source-density]
 - id: response-by-convolution
   term:
     en: response by convolution
-  home: F4/04-delta
+  home: F4/04-delta/05-dlt-response
   prerequisites: [impulse-response]
 - id: transfer-function
   term:

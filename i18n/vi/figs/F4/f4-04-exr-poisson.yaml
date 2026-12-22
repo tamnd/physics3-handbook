@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-exr-poisson.py in Vietnamese.
+'(a)~the samples': '(a)~các mẫu'
+'(b)~the copies of the transform': '(b)~các bản sao của biến đổi'
+'(a) A narrow bell of height 1 centred on 0 against t from minus 3.5 to 3.5, with dots at the whole numbers: one dot at the top, two low dots at minus 1 and 1, and the others on the axis. (b) A dashed bell centred on 0 against the frequency, and a coloured curve that follows it near 0 but repeats it at every whole number, so that it never falls to zero.': '(a) Một chuông hẹp cao 1 có tâm tại 0 theo t từ âm 3,5 tới 3,5, với các chấm tại các số nguyên: một chấm ở đỉnh, hai chấm thấp tại âm 1 và 1, còn lại nằm trên trục. (b) Một chuông nét đứt có tâm tại 0 theo tần số, và một đường có màu bám theo nó gần 0 nhưng lặp lại nó tại mỗi số nguyên, nên không bao giờ giảm về không.'

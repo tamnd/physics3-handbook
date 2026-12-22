@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-01-square-law.py in Vietnamese.
+'(a)~the field': '(a)~trường'
+'(b)~its square and its mean': '(b)~bình phương và giá trị trung bình'
+'(c)~half the amplitude': '(c)~nửa biên độ'
+'Three graphs against the time from 0 to 8.7 femtoseconds. (a) The field of red light, a cosine wave between minus 1 and 1 in units of its amplitude, through four periods. (b) Its square, a wave between 0 and 1 with eight humps, and a dashed line at one half, its mean. (c) The square of a wave of half the amplitude, with humps up to one quarter and a dashed mean at one eighth.': 'Ba đồ thị theo thời gian từ 0 đến 8,7 femtô giây. (a) Trường của ánh sáng đỏ, một sóng cosin giữa âm 1 và 1 theo đơn vị biên độ của nó, qua bốn chu kì. (b) Bình phương của nó, một sóng giữa 0 và 1 với tám bướu, và một đường nét đứt tại một nửa, giá trị trung bình của nó. (c) Bình phương của một sóng có biên độ bằng một nửa, với các bướu cao tới một phần tư và giá trị trung bình nét đứt tại một phần tám.'
