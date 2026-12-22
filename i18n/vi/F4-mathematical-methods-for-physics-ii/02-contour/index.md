@@ -1,7 +1,7 @@
 ---
 title: Tích phân chu tuyến
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/index.md
-source_hash: "a7efa044"
+source_hash: "22782c99"
 translator: agent
 reviewed_by: ""
 ---
