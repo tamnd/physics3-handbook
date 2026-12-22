@@ -24,7 +24,7 @@ ALT = ("A plane of complex numbers, with ticks at minus 20 and 20 across and min
 def conjugate_field(c):
     c.view(-27, 27, -21, 21)
     zaxes(c, -25, 25, -19, 19, xticks=[-20, 20], yticks=[-15, 15],
-          names=("\\operatorname{Re}", "\\operatorname{Im}"))
+          names=("\\operatorname{Re}", "\\operatorname{Im}"), zero="")
     c.helper((D.real, D.imag), (D.real, -D.imag))
     c.arrow((0, 0), (D.real, D.imag), color="ink", width=style.VECTOR, label="\\Phi'", pos="below left")
     c.arrow((0, 0), (D.real, -D.imag), color="ink", width=style.VECTOR, label="\\overline{\\Phi'}",

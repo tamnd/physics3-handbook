@@ -27,9 +27,7 @@ ALT = ("(a) A tall strip of the z plane between the dashed lines y = minus pi an
 
 @figure("f4-01-exp-map", size=(WIDE, 2.4), panels=2, ratios=(0.55, 1.0), share=False, alt=ALT)
 def exp_map(a, b):
-    a.view(-1.5, 1.6, -3.6, 3.75)
-    zaxes(a, -1.3, 1.3, -3.4, 3.4, xticks=[-1, 1], yticks=[-math.pi, math.pi],
-          yticklabels=["-\\pi", "\\pi"])
+    a.view(-1.75, 1.75, -3.85, 3.8)
     for y in (-math.pi, math.pi):
         a.segment((-1.3, y), (1.3, y), color="ink", width=style.VECTOR, dash="dashed")
     for x in XS:
@@ -37,10 +35,17 @@ def exp_map(a, b):
         a.segment((x, -math.pi), (x, math.pi), color=col, width=wd)
     for y in YS:
         a.segment((-1.3, y), (1.3, y), color="muted", width=style.CTRL)
+    for x in (-1, 0, 1):
+        a.label((x, -math.pi), f"{x:d}", pos="below", size="footnotesize", gap=2.6, tick=True)
+    a.label((1.3, -math.pi), "x", pos="below right")
+    a.label((-1.3, math.pi), "\\pi", pos="left", size="footnotesize", tick=True)
+    a.label((-1.3, -math.pi), "-\\pi", pos="left", size="footnotesize", tick=True)
+    a.label((-1.3, 0.0), "0", pos="left", size="footnotesize", tick=True)
+    a.label((-1.3, math.pi), "y", pos="above left")
     a.caption = "the z plane"
 
     b.view(-3.1, 3.1, -3.1, 3.1)
-    zaxes(b, -2.9, 2.9, -2.9, 2.9, xticks=[-2, -1, 1, 2], yticks=[-2, -1, 1, 2], names=("u", "v"))
+    zaxes(b, -2.9, 2.9, -2.9, 2.9, xticks=[-2, 2], yticks=[-2, 2], names=("u", "v"), zero="")
     for x in XS:
         col, wd = ("accent", style.CURVE) if x == 0 else ("muted", style.CTRL)
         b.circle((0.0, 0.0), math.exp(x), color=col, width=wd)

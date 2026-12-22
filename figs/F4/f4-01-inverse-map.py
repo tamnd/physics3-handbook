@@ -30,7 +30,7 @@ ALT = ("(a) The z plane, with three vertical lines in colour at x = 0.5, 1 and 2
 @figure("f4-01-inverse-map", size=(WIDE, 2.0), panels=2, share=False, alt=ALT)
 def inverse_map(a, b):
     a.view(-0.45, 2.6, -0.45, 2.6)
-    zaxes(a, -0.3, 2.35, -0.3, 2.35, xticks=[1, 2], yticks=[1, 2])
+    zaxes(a, -0.3, 2.35, -0.3, 2.35, zero="")
     for cc in VALS:
         a.segment((cc, -0.3), (cc, 2.35), color="accent", width=style.CURVE)
         a.segment((-0.3, cc), (2.35, cc), color="ink", width=style.VECTOR)
@@ -38,9 +38,11 @@ def inverse_map(a, b):
     a.caption = "the z plane"
 
     b.view(-0.45, 2.25, -2.25, 0.45)
-    zaxes(b, -0.3, 2.1, -2.1, 0.3, xticks=[1, 2], yticks=[-2, -1], names=("u", "v"))
+    zaxes(b, -0.3, 2.1, -2.1, 0.3, names=("u", "v"), zero="")
     for cc in VALS:
         b.circle((1 / (2 * cc), 0.0), 1 / (2 * cc), color="accent", width=style.CURVE)
         b.circle((0.0, -1 / (2 * cc)), 1 / (2 * cc), color="ink", width=style.VECTOR)
-    b.point((0.5, -0.5), "\\tfrac{1}{2}(1 - i)", pos="below right", r=2.0)
+    b.helper((0.5, -0.5), (1.35, -1.2))
+    b.point((0.5, -0.5), r=2.0)
+    b.label((1.35, -1.2), "\\tfrac{1}{2}(1 - i)", pos="below right")
     b.caption = "its image under 1/z"

@@ -32,9 +32,10 @@ def dphi(z):
 assert abs(dphi(P) / K - (-20 - 15j)) < 1e-9
 
 
-def zaxes(c, x0, x1, y0, y1, xticks=(), yticks=(), names=("x", "y"), xticklabels=None, yticklabels=None):
+def zaxes(c, x0, x1, y0, y1, xticks=(), yticks=(), names=("x", "y"), xticklabels=None, yticklabels=None,
+          zero="0"):
     c.axes(x0, x1, y0, y1, xlabel=names[0], ylabel=names[1], xticks=xticks, yticks=yticks,
-           xticklabels=xticklabels, yticklabels=yticklabels, over=0.06 * (x1 - x0))
+           xticklabels=xticklabels, yticklabels=yticklabels, over=0.06 * (x1 - x0), zero=zero)
 
 
 def seg(z0, z1, n: int = 200):

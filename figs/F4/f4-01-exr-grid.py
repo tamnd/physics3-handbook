@@ -2,8 +2,8 @@
 
 (a) The square of side 0.2 centred on z0 = 1 + i, with its bottom side h1 (arrow), on a grid of 0.1. (b) Its image
 under w = 1/z, on a grid of 0.05: a near-square of side close to 0.1 centred near (1 - i)/2, turned a quarter turn
-counterclockwise, since f'(z0) = -1/z0^2 = i/2 (asserted). The image of h1 is drawn as an arrow. The map is not named
-in the figure; the exercise asks the reader to find it.
+counterclockwise, since f'(z0) = -1/z0^2 = i/2 (asserted). The image of h1 is drawn as a curved arrow. The map is not
+named in the figure; the exercise asks the reader to find it.
 """
 
 import numpy as np
@@ -47,6 +47,5 @@ def exr_grid(a, b):
         b.label((0.4, v), f"{v:g}", pos="left", size="footnotesize", tick=True)
     pts = np.concatenate([seg(p, q, 20) for p, q in zip(CORNERS, CORNERS[1:] + CORNERS[:1])])
     b.region(xy(f(pts)), color="accent", k=0.75, edge="ink")
-    w0, w1 = f(CORNERS[0]), f(CORNERS[1])
-    b.arrow((w0.real, w0.imag), (w1.real, w1.imag), color="ink", width=style.CURVE)
+    b.path(xy(f(seg(CORNERS[0], CORNERS[1], 40))), color="ink", width=style.CURVE, arrow="->")
     b.caption = "the w plane"

@@ -29,7 +29,7 @@ ALT = ("(a) The z plane with a thick coloured line along the negative real axis,
 @figure("f4-01-log-cut", size=(WIDE, 1.9), panels=2, ratios=(0.8, 1.2), share=False, alt=ALT)
 def log_cut(a, b):
     a.view(-1.85, 1.75, -1.6, 1.75)
-    zaxes(a, -1.6, 1.5, -1.4, 1.4, xticks=[-1, 1], yticks=[-1, 1])
+    zaxes(a, -1.6, 1.5, -1.4, 1.4, zero="")
     a.segment((-1.6, 0.0), (0.0, 0.0), color="accent", width=2.0)
     a.circle((0.0, 0.0), 1.0, color="ink", width=style.VECTOR)
     t = np.radians(np.linspace(20, 40, 10))

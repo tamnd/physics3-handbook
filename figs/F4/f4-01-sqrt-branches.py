@@ -24,24 +24,24 @@ ALT = ("(a) The z plane with the unit circle, an arrow running counterclockwise 
 
 @figure("f4-01-sqrt-branches", size=(WIDE, 1.9), panels=2, share=True, alt=ALT)
 def sqrt_branches(a, b):
-    a.view(-1.6, 1.6, -1.5, 1.6)
-    zaxes(a, -1.4, 1.4, -1.3, 1.3, xticks=[-1, 1], yticks=[-1, 1])
+    a.view(-1.6, 1.8, -1.5, 1.6)
+    zaxes(a, -1.4, 1.4, -1.3, 1.3, zero="")
     a.segment((-1.4, 0.0), (0.0, 0.0), color="accent", width=2.0)
     a.circle((0.0, 0.0), 1.0, color="ink", width=style.VECTOR)
     t = np.radians(np.linspace(20, 40, 10))
     a.path(np.stack([np.cos(t), np.sin(t)], 1), color="ink", width=style.VECTOR, arrow="->")
-    a.point((1.0, 0.0), "z = 1", pos="below right", r=2.0)
+    a.point((1.0, 0.0), "z = 1", pos="above right", r=2.0)
     a.caption = "one round in the z plane"
 
-    b.view(-1.6, 1.6, -1.5, 1.6)
+    b.view(-1.8, 1.8, -1.5, 1.6)
     b.region([(0.015, -1.3), (1.4, -1.3), (1.4, 1.3), (0.015, 1.3)], color="accent", k=0.88)
-    zaxes(b, -1.4, 1.4, -1.3, 1.3, xticks=[-1, 1], yticks=[-1, 1], names=("u", "v"))
+    zaxes(b, -1.4, 1.4, -1.3, 1.3, names=("u", "v"), zero="")
     t = np.linspace(0, math.pi, 100)
     b.path(np.stack([np.cos(t), np.sin(t)], 1), color="accent", width=style.CURVE)
     t2 = np.linspace(math.pi, 2 * math.pi, 100)
     b.path(np.stack([np.cos(t2), np.sin(t2)], 1), color="ink", width=style.VECTOR, dash="dashed")
     tt = np.linspace(0.45, 0.6, 8) * math.pi
     b.path(np.stack([np.cos(tt), np.sin(tt)], 1), color="accent", width=style.CURVE, arrow="->")
-    b.point((1.0, 0.0), "w = 1", pos="below right", r=2.0)
-    b.point((-1.0, 0.0), "w = -1", pos="below left", r=2.0, color="accent", lcolor="accent")
+    b.point((1.0, 0.0), "w = 1", pos="above right", r=2.0)
+    b.point((-1.0, 0.0), "w = -1", pos="above left", r=2.0, color="accent", lcolor="accent")
     b.caption = "the root in the w plane"

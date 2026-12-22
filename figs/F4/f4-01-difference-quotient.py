@@ -39,14 +39,14 @@ def difference_quotient(a, b):
     a.caption = "steps from one point"
 
     b.view(-1.6, 2.65, -1.5, 1.85)
-    zaxes(b, -1.4, 2.4, -1.3, 1.6, xticks=[-1, 1, 2], yticks=[-1, 1])
+    zaxes(b, -1.4, 2.4, -1.3, 1.6, zero="")
     b.circle((0.0, 0.0), 1.0, color="ink", width=style.VECTOR)
-    for q in QBAR:
-        b.point((q.real, q.imag), r=2.0)
+    for q, name, pos in zip(QBAR, ["1", "-i", "-1"], ["below right", "below right", "below left"]):
+        b.point((q.real, q.imag), name, pos=pos, r=2.0)
     b.circle((2.0, 1.0), R, color="muted", width=style.CTRL, dash="dashed")
     for q in QSQ:
         b.point((q.real, q.imag), r=2.0, color="accent")
     b.point((2.0, 1.0), r=1.2, color="accent", hollow=True)
     b.label((2.0, 1.25), "f = z^2", pos="above", color="accent")
-    b.label((-0.75, -0.75), "f = \\bar{z}", pos="below left")
+    b.label((-0.8, 0.8), "f = \\bar{z}", pos="above left")
     b.caption = "the quotients"
