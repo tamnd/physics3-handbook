@@ -1,0 +1,10 @@
+key: esa1997
+type: report
+authors: [European Space Agency]
+title: "The Hipparcos and Tycho Catalogues"
+journal: ESA SP-1200
+publisher: ESA Publications Division
+year: 1997
+url: "https://cdsarc.cds.unistra.fr/viz-bin/cat/I/239"
+open: true
+note: The catalogue of the Hipparcos mission, 118218 stars with positions, parallaxes and proper motions. A1 Chapter 6 takes the median uncertainty of the parallaxes, about 1 mas, from the column e_Plx of the main table through VizieR (I/239).
