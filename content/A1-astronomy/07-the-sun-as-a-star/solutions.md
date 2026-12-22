@@ -14,7 +14,7 @@ title: Solutions
 :::
 
 ::: answer chk:str-solar-constant
-1. The air takes away all the ultraviolet below about $\qty{300}{nm}$ and whole bands of the infrared, which no measurement on the ground can see, and its water vapour changes during the day, so the line back to zero air mass is not exact.
+1. The air takes away all the ultraviolet below about $\qty{300}{nm}$ and whole bands of the infrared, so no measurement on the ground can see them. Its water vapour also changes during the day, so the line back to zero air mass is not exact.
 2. $F = \qty{68.0e-3}{W} / \qty{0.500e-4}{m^2} = \qty{1360}{W/m^2}$.
 3. $L_\odot = \qty{2.8123e23}{m^2} \times \qty{1365.4}{W/m^2} = \qty{3.840e26}{W}$, 0.34 percent above the value of the TIM.
 4. More. The flux goes as $1/r^2$, so it is larger by $(1.0167/0.9833)^2 = 1.069$, or 6.9 percent, in early January than in early July.
@@ -73,7 +73,7 @@ title: Solutions
 :::
 
 ::: answer exr:str-earth-share
-(a) About $\qty{3.4e3}{s}$, an hour. (b) For example: the Earth reflects about 30 percent of the sunlight, the air takes in a part, and most of the rest falls on the oceans, and no panel turns it all into useful energy.
+(a) About $\qty{3.4e3}{s}$, an hour. (b) For example: the Earth reflects about 30 percent of the sunlight, and the air takes in a part. Most of the rest falls on the oceans, and no panel turns it all into useful energy.
 :::
 
 ::: solution exr:str-earth-share

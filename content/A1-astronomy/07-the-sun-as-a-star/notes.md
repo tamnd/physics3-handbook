@@ -8,7 +8,7 @@ Pouillet published his measurements of sunlight with the pyrheliometer in 1838. 
 
 Helmholtz proposed the contraction of the Sun in a popular lecture in Königsberg in 1854. Kragh follows the theory from Helmholtz and Kelvin to its end, with the meteoric theory before it and the radioactive and subatomic ideas after it [@kragh2016]. Kelvin's article of 1862 on the age of the Sun's heat appeared in *Macmillan's Magazine*, for the general reader [@thomson1862sun].
 
-England, Molnar and Richter retell the debate on the age of the Earth from Kelvin's side and from Perry's, and show that Perry's objection of 1895 was right in its physics: a hotter, flowing interior makes the Earth much older than a solid cooling ball [@england2007]. Darwin's estimate for the Weald is in Chapter 9 of the first edition of the *Origin*, on the imperfection of the geological record [@darwin1859].
+England, Molnar and Richter retell the debate on the age of the Earth from Kelvin's side and from Perry's. They show that Perry's objection of 1895 was right in its physics: a hotter, flowing interior makes the Earth much older than a solid cooling ball [@england2007]. Darwin's estimate for the Weald is in Chapter 9 of the first edition of the *Origin*, on the imperfection of the geological record [@darwin1859].
 
 Patterson's paper of 1956 gives the five meteorites, the lead of the ocean floor and the age in eight pages [@patterson1956]; his value still stands within 1 percent. Dalrymple tells how the age grew from Holmes to Patterson, and why the Earth and the meteorites share one age [@dalrymple2001].
 
@@ -16,11 +16,11 @@ Aston's masses of 1920 [@aston1920] and Eddington's address at Cardiff [@eddingt
 
 ## Uses today
 
-The IAU nominal values of 2015 are units, not measurements. Prša and his colleagues give the reason: authors used different values for the Sun, so radii and luminosities of stars given in solar units could not be compared to the precision of today's measurements [@prsa2016]. A star given as "2 nominal solar radii" now means the same length in every paper.
+The IAU nominal values of 2015 are units, not measurements. Prša and his colleagues give the reason. Authors used different values for the Sun, so radii and luminosities in solar units could not be compared to the precision of today's measurements [@prsa2016]. A star given as "2 nominal solar radii" now means the same length in every paper.
 
 The lower value of the TIM moved the climate models too. Kopp and Lean explain the evidence for $\qty{1360.8}{W/m^2}$ and what a shift of $\qty{4.6}{W/m^2}$ in the input of the models means for them [@kopp2011]. The record of TSIS-1 continues that of SORCE, with an overlap of two years in which the two were compared [@kopp2021].
 
-Before the cause of the difference of 0.34 percent was found, Butler and his colleagues listed the ways in which the radiometers of different missions could disagree, from the apertures to the cavities, and proposed to compare them in one laboratory [@butler2008]. The tests that followed found the scattered light of @sec:str-solar-constant [@kopp2011].
+Before the cause of the difference of 0.34 percent was found, Butler and his colleagues listed the ways in which radiometers could disagree, from the apertures to the cavities. They proposed to compare them in one laboratory [@butler2008]. The tests that followed found the scattered light of @sec:str-solar-constant [@kopp2011].
 
 The lead isochron is still the clock for the oldest solids. Connelly and his colleagues dated the white inclusions of meteorites with lead-lead ages corrected for the measured ratio $k$ of uranium-238 to uranium-235 of each sample [@connelly2012]. The zircons of the Jack Hills in Western Australia are dated with the uranium-lead clock in each grain [@wilde2001].
 
@@ -45,4 +45,4 @@ The lead isochron is still the clock for the oldest solids. Connelly and his col
 
 ## Where it goes
 
-The next section follows the fusion of hydrogen into helium in the core, the proton-proton chain and the lifetime of the Sun, and @sec:str-energy-source gives the need of $\qty{2.8e13}{J/kg}$ that it must meet. The section after it looks inside the Sun with the balance of pressure and weight, and A2 derives that the shrinking ball radiates half of the energy it frees. Chapter 8 uses $L = 4\pi R^2\sigma T_\mathrm{eff}^4$ to place lines of equal radius on the Hertzsprung-Russell diagram, and the Kelvin-Helmholtz time returns in Chapter 9 for stars that shrink once their hydrogen runs out.
+The next section follows the fusion of hydrogen into helium in the core, the proton-proton chain and the lifetime of the Sun, and @sec:str-energy-source gives the need of $\qty{2.8e13}{J/kg}$ that it must meet. The section after it looks inside the Sun with the balance of pressure and weight, and A2 shows that the shrinking ball radiates half of the energy it frees. Chapter 8 uses $L = 4\pi R^2\sigma T_\mathrm{eff}^4$ to place lines of equal radius on the Hertzsprung-Russell diagram, and the Kelvin-Helmholtz time returns in Chapter 9 for stars that shrink once their hydrogen runs out.
