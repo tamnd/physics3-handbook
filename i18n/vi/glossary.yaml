@@ -3005,6 +3005,176 @@ entries:
     home: A1
     source: university textbooks
     note: the time between two like configurations, such as two oppositions
+  # A1, chapter 4 (part A)
+  - en: flux
+    vi: thông lượng bức xạ
+    home: A1
+    source: university textbooks
+    note: the power of light on a unit area held square on to it; short form thông lượng when the sense is clear
+  - en: luminosity
+    vi: độ trưng
+    home: A1
+    source: university textbooks
+    note: the whole power that a star sends out as light
+  - en: apparent magnitude
+    vi: cấp sao biểu kiến
+    home: A1
+    source: university textbooks
+  - en: photometric band
+    vi: dải trắc quang
+    home: A1
+    source: university textbooks
+  - en: colour index
+    vi: chỉ số màu
+    home: A1
+    source: university textbooks
+  - en: illuminance
+    vi: độ rọi
+    home: A1
+    source: TCVN
+  - en: ultraviolet
+    vi: tử ngoại
+    home: A1
+    source: GDPT 2018
+  - en: infrared
+    vi: hồng ngoại
+    home: A1
+    source: GDPT 2018
+  - en: radio wave
+    vi: sóng vô tuyến
+    home: A1
+    source: GDPT 2018
+  # A1 chapter 4, sections 03 and 04 (part B)
+  - en: aperture
+    vi: khẩu độ
+    home: A1
+    source: university textbooks
+    note: the opening that collects the light; for a telescope, the diameter of its main lens or mirror
+  - en: light-gathering power
+    vi: khả năng thu ánh sáng
+    home: A1
+    source: university textbooks
+  - en: limiting magnitude
+    vi: cấp sao giới hạn
+    home: A1
+    source: university textbooks
+    note: the faintest magnitude seen with an instrument under a given sky
+  - en: pupil
+    vi: đồng tử
+    home: A1
+    source: university textbooks
+  - en: exit pupil
+    vi: đồng tử ra
+    home: A1
+    source: university textbooks
+    note: the beam that leaves the eyepiece
+  - en: refractor
+    vi: kính thiên văn khúc xạ
+    home: A1
+    source: university textbooks
+  - en: reflector
+    vi: kính thiên văn phản xạ
+    home: A1
+    source: university textbooks
+  - en: objective
+    vi: vật kính
+    home: A1
+    source: university textbooks
+  - en: eyepiece
+    vi: thị kính
+    home: A1
+    source: university textbooks
+  - en: focal length
+    vi: tiêu cự
+    home: A1
+    source: university textbooks
+  - en: focal plane
+    vi: mặt phẳng tiêu
+    home: A1
+    source: university textbooks
+  - en: image scale
+    vi: tỉ lệ ảnh
+    home: A1
+    source: university textbooks
+  - en: chromatic aberration
+    vi: sắc sai
+    home: A1
+    source: university textbooks
+  - en: quantum efficiency
+    vi: hiệu suất lượng tử
+    home: A1
+    source: university textbooks
+  - en: Airy pattern
+    vi: ảnh nhiễu xạ Airy
+    home: A1
+    source: university textbooks
+  - en: angular resolution
+    vi: độ phân giải góc
+    home: A1
+    source: university textbooks
+  - en: Rayleigh criterion
+    vi: tiêu chuẩn Rayleigh
+    home: A1
+    source: university textbooks
+  - en: diffraction limit
+    vi: giới hạn nhiễu xạ
+    home: A1
+    source: university textbooks
+  - en: seeing
+    vi: độ nhòe khí quyển
+    home: A1
+    source: university textbooks
+    note: the blur of the image of a star by the moving air; astronomers in Vietnam also keep the English word seeing
+  - en: Fried parameter
+    vi: tham số Fried
+    home: A1
+    source: university textbooks
+  - en: speckle
+    vi: đốm sáng
+    home: A1
+    source: university textbooks
+  - en: adaptive optics
+    vi: quang học thích ứng
+    home: A1
+    source: university textbooks
+  - en: deformable mirror
+    vi: gương biến dạng
+    home: A1
+    source: university textbooks
+  - en: wavefront sensor
+    vi: cảm biến mặt sóng
+    home: A1
+    source: university textbooks
+  - en: guide star
+    vi: sao dẫn
+    home: A1
+    source: university textbooks
+  - en: interferometer
+    vi: giao thoa kế
+    home: A1
+    source: university textbooks
+  - en: baseline
+    vi: đường đáy
+    home: A1
+    source: university textbooks
+    note: the distance between the telescopes of an interferometer
+  # A1 chapter 4, lab (part D)
+  - en: airmass
+    vi: khối khí quyển
+    home: A1
+    source: university textbooks
+    note: the length of the path of light through the air, in units of the path straight up
+  - en: civil twilight
+    vi: chạng vạng dân sự
+    home: A1
+    source: university textbooks
+    note: the Sun from 0 to 6 degrees below the horizon; hàng hải for nautical (to 12 degrees), thiên văn for astronomical (to 18 degrees)
+  # A1, chapter 4, section 05 (part C)
+  - en: atmospheric window
+    vi: cửa sổ khí quyển
+    home: A1
+    source: university textbooks
+    note: a band of wavelengths that the air lets through to the ground
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
