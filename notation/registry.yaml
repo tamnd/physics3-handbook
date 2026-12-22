@@ -121,6 +121,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: a coverage factor
+      # A1 chapter 5, section 06 (part D)
+      - scope: A1/05-spectra
+        meaning: the wavelength for each pixel of a calibration, the slope of the fit
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -925,6 +928,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the standard deviation of a set of parallaxes
+      # A1 chapter 5, section 06 (part D)
+      - scope: A1/05-spectra
+        meaning: the standard deviation of the residuals of a fit
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1303,6 +1309,9 @@ symbols:
     local:
       - scope: F3/02-series
         meaning: the position of a stable equilibrium
+      # A1 chapter 5, section 06 (part D)
+      - scope: A1/05-spectra
+        meaning: the pixel of the axis of a camera, along a row of the photo
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -2198,6 +2207,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
+      # A1 chapter 5, section 06 (part D)
+      - scope: A1/05-spectra
+        meaning: the pixel of a line, counted along a row of the photo
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -2213,6 +2225,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # A1 chapter 5, section 06 (part D)
+      - scope: A1/05-spectra
+        meaning: the angle between the light from the slit and the normal of the grating
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -2308,6 +2323,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the relative error of a parallax
+      # A1 chapter 5, section 06 (part D)
+      - scope: A1/05-spectra
+        meaning: the focal length of a camera, in pixels
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -2998,4 +3016,25 @@ symbols:
     macro: '\varpi'
     meaning: the parallax of a star
     concept: parallax
+    volume: A1
+  # A1 chapter 5, section 06 (part D)
+  - latex: '\bar{x}'
+    macro: '\bar{x}'
+    meaning: the mean pixel of the lines of a calibration
+    volume: A1
+  - latex: '\bar{\lambda}'
+    macro: '\bar{\lambda}'
+    meaning: the mean wavelength of the lines of a calibration
+    volume: A1
+  - latex: '\sigma_k'
+    macro: '\sigma_k'
+    meaning: the uncertainty of the slope k of a calibration
+    volume: A1
+  - latex: '\sigma_\lambda'
+    macro: '\sigma_\lambda'
+    meaning: the uncertainty of a calibrated wavelength
+    volume: A1
+  - latex: '\sigma_x'
+    macro: '\sigma_x'
+    meaning: the reading error of the pixel of a line
     volume: A1

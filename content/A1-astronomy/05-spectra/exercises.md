@@ -37,3 +37,21 @@ A sodium street lamp sends out light with the power $\qty{18}{W}$, nearly all of
 ::: exercise exr:spc-helium-mass (Helium by number and by mass) {level=3 kind=derivation}
 Astronomers give the abundance of an element on a log scale: 12 plus the logarithm to base 10 of the number of its atoms for each atom of hydrogen. Hydrogen itself has 12. Asplund and co-workers give helium the abundance 10.914 [@asplund2021]. (a) How many helium atoms are there for each hydrogen atom? How many hydrogen atoms for each helium atom? (b) An atom of helium has 3.971 times the mass of an atom of hydrogen. Find the ratio $Y/X$ of the mass fractions. (c) With $Z = 0.0139$ and $X + Y + Z = 1$, find $X$ and $Y$, and compare them with the values of @sec:spc-sun-lines. (d) What fraction of the atoms of the Sun is hydrogen, if you leave out the heavier elements?
 :::
+
+## Lab: a DVD spectroscope
+
+::: exercise exr:spc-lab-grating (A grating of 1000 lines) {level=1 kind=computation}
+In the spectroscope of @lab:spc-dvd-spectroscope you replace the DVD with a transmission grating of 1000 lines per millimetre. (a) At what angle $\alpha$ must the light of the slit meet the grating, so that $\qty{550}{nm}$ leaves along the normal in the first order? (b) At what angles do $\qty{400}{nm}$ and $\qty{700}{nm}$ leave? How many pixels apart do they fall in the model phone, with $f = 3000$ pixels? (c) Does the second order of violet light at $\qty{380}{nm}$ overlap the first order of red light at $\qty{750}{nm}$?
+:::
+
+::: exercise exr:spc-lab-helium (Helium in the spectroscope) {level=2 kind=data}
+@fig:spc-exr-lab-helium shows a row of the photo of a helium lamp, taken with the spectroscope of the sample record of @lab:spc-dvd-spectroscope. (a) Use the calibration of the sample record to find the wavelengths of the four lines, with their uncertainties. (b) NIST gives the brightest visible lines of He I at $\qty{447.148}{nm}$, $\qty{501.568}{nm}$, $\qty{587.562}{nm}$ and $\qty{667.815}{nm}$ in air [@kramida2026]. Match each line, and say which agree within two standard deviations. (c) Why does the last line read long? (d) In one photo of a helium lamp beside a low-pressure sodium lamp, could you tell the yellow line of helium from the D lines?
+:::
+
+::: figure fig:spc-exr-lab-helium {fig=a1-05-exr-lab-helium width=1}
+A simulated row of the photo of a helium lamp through the spectroscope of the sample record, not a measurement: the brightness against the pixel $x$, with the readings of the four brightest lines (@exr:spc-lab-helium).
+:::
+
+::: exercise exr:spc-lab-doppler (A Doppler shift in pixels) {level=3 kind=estimation}
+A source with the radial velocity $v_\mathrm{r}$, much less than $c$, shifts a line of wavelength $\lambda$ by $\lambda v_\mathrm{r}/c$ (@eq:spc-radial-velocity). (a) What radial velocity shifts H$\alpha$ at $\qty{656.279}{nm}$ by one pixel of the sample record? (b) How many pixels does a radial velocity of $\qty{2}{km/s}$ shift H$\alpha$? (c) The Earth moves on its orbit at $\qty{29.8}{km/s}$. How far does this speed shift H$\alpha$, in pixels? Estimate how many photos, each read to 1 pixel, would measure this shift to a third of itself, and how far the phone may turn between them.
+:::

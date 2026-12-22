@@ -20,6 +20,12 @@ title: Solutions
 5. $Z = 0.0139$, or 1.4 percent. Oxygen has the largest share, 0.6 percent of the mass of the Sun, about 40 percent of $Z$.
 :::
 
+::: answer chk:spc-lab
+1. Here the light of the slit meets the DVD at $\alpha = \qty{45}{°}$, so by @eq:spc-lab-oblique the first order of $\qty{523.3}{nm}$ leaves along the normal, and the green line at $\qty{546.1}{nm}$ leaves at $\qty{1.8}{°}$. In Q1 the light meets the DVD at right angles, and the green line leaves at $\qty{47.6}{°}$.
+2. $\lambda = \qty{508.519}{nm} + \qty{0.24410}{nm} \times (2400 - 1938.8) = \qty{621.10}{nm}$, and $\sigma_\lambda^2 = (\qty{0.189}{nm})^2 + (461.2 \times \qty{0.000627}{nm})^2 + (\qty{0.244}{nm})^2 = \qty{0.179}{nm^2}$, so $\lambda = \qty{621.10}{nm} \pm \qty{0.42}{nm}$.
+3. No. They lie $0.4/0.244 = 1.6$ pixels apart, less than the width of a line, about 4 pixels, so they merge into one.
+:::
+
 ## Problems
 
 ::: answer exr:spc-paschen
@@ -68,4 +74,36 @@ Observer 1 sees the hot star through the cooler gas: the continuous spectrum of 
 
 ::: solution exr:spc-helium-mass
 (a) $10^{-1.086} = 0.08204$ helium atoms for each hydrogen atom, or $1/0.08204 = 12.2$ hydrogen atoms for each helium atom. (b) $Y/X = 0.08204 \times 3.971 = 0.3258$. (c) $X = (1 - 0.0139)/(1 + 0.3258) = 0.9861/1.3258 = 0.7438$, and $Y = 0.9861 - 0.7438 = 0.2423$. These are the values of @sec:spc-sun-lines, as they should be: Asplund and co-workers found the abundance of helium from $Y$ in the same way. (d) Of every $1 + 0.08204 = 1.08204$ atoms, 1 is hydrogen, so $1/1.08204 = 0.924$, or 92.4 percent. Helium is 7.6 percent of the atoms but 24 percent of the mass, because each helium atom is four times as heavy.
+:::
+
+## Lab: a DVD spectroscope
+
+::: answer exr:spc-lab-grating
+(a) $\alpha = \qty{33.37}{°}$. (b) At $\qty{-8.63}{°}$ and $\qty{8.63}{°}$, 910 pixels apart. (c) No, but only just.
+:::
+
+::: solution exr:spc-lab-grating
+(a) The grating has $d = \qty{1000}{nm}$. Along the normal $\theta = 0$, so @eq:spc-lab-oblique with $m = 1$ gives $\sin\alpha = \qty{550}{nm}/\qty{1000}{nm} = 0.55$ and $\alpha = \qty{33.37}{°}$. (b) For $\qty{400}{nm}$, $\sin\theta = 0.400 - 0.55 = -0.15$ and $\theta = \qty{-8.63}{°}$. For $\qty{700}{nm}$, $\sin\theta = 0.15$ and $\theta = \qty{8.63}{°}$. By @eq:spc-lab-pixel they fall $3000 \times \tan\qty{8.63}{°} = 455$ pixels on each side of the axis, 910 pixels apart. The DVD spreads the same range over 1245 pixels, since its lines are closer together. (c) The second order of $\qty{380}{nm}$ has $\sin\theta = 2 \times 0.380 - 0.55 = 0.21$, so $\theta = \qty{12.12}{°}$. The first order of $\qty{750}{nm}$ has $\sin\theta = 0.75 - 0.55 = 0.20$, so $\theta = \qty{11.54}{°}$. The second order starts $\qty{0.58}{°}$ beyond the red end of the first, about 30 pixels, so the two do not overlap. A camera that records light beyond $\qty{760}{nm}$ would see them overlap, since the first order of $2 \times \qty{380}{nm}$ falls on the second order of $\qty{380}{nm}$.
+:::
+
+::: answer exr:spc-lab-helium
+(a) $\qty{447.79}{nm} \pm \qty{0.35}{nm}$, $\qty{501.98}{nm} \pm \qty{0.31}{nm}$, $\qty{587.41}{nm} \pm \qty{0.37}{nm}$ and $\qty{669.43}{nm} \pm \qty{0.52}{nm}$. (b) The first three agree within two standard deviations, the last does not. (c) It lies beyond the last line of mercury, where the calibration bends. (d) Yes.
+:::
+
+::: solution exr:spc-lab-helium
+(a) The figure gives the pixels 1690, 1912, 2262 and 2598. For the first, $x - \bar{x} = 1690 - 1938.8 = -248.8$, so by @eq:spc-lab-line $\lambda = \qty{508.519}{nm} - \qty{0.24410}{nm} \times 248.8 = \qty{447.79}{nm}$. By @eq:spc-lab-sigma, $\sigma_\lambda^2 = (\qty{0.189}{nm})^2 + (248.8 \times \qty{0.000627}{nm})^2 + (\qty{0.244}{nm})^2 = \qty{0.120}{nm^2}$, and $\sigma_\lambda = \qty{0.35}{nm}$. The other three follow in the same way, with $x - \bar{x} = -26.8$, $323.2$ and $659.2$ pixels.
+
+(b) The differences from NIST are $\qty{0.64}{nm}$, $\qty{0.41}{nm}$, $\qty{-0.15}{nm}$ and $\qty{1.61}{nm}$, or 1.8, 1.3, 0.4 and 3.1 standard deviations. The first three agree within two standard deviations. The last does not.
+
+(c) The line at $\qty{667.8}{nm}$ lies far beyond the reddest line of mercury at $\qty{579.1}{nm}$. There the true calibration bends away from the straight line, since one pixel covers $(d/f)\cos^3\theta$. In the model of the lab the straight line reads $\qty{1.86}{nm}$ long at $\qty{667.8}{nm}$. Less this bend, the difference is $\qty{1.61}{nm} - \qty{1.86}{nm} = \qty{-0.25}{nm}$, which agrees. @eq:spc-lab-sigma leaves the bend out, so it gives too small an uncertainty for a line outside the lines of mercury.
+
+(d) The yellow line of helium, D3 at $\qty{587.562}{nm}$, lies $\qty{1.433}{nm}$ from D2 at $\qty{588.995}{nm}$. That is $1.433/0.244 = 5.9$ pixels, more than the width of a line, about 4 pixels, so the photo shows two lines. In the same photo both lines use the same calibration at nearly the same pixel, so only the two reading errors count in their separation: $\sigma = \qty{0.244}{nm} \times \sqrt{2} = \qty{0.35}{nm}$. The readings 2262 and 2268 give $6 \times \qty{0.24410}{nm} = \qty{1.46}{nm} \pm \qty{0.35}{nm}$, which agrees with NIST.
+:::
+
+::: hint exr:spc-lab-doppler
+(a) Set the shift $\lambda v_\mathrm{r}/c$ equal to the step $k$ of one pixel. (c) The mean of $N$ readings, each with the error $\sigma$, has the error $\sigma/\sqrt{N}$.
+:::
+
+::: solution exr:spc-lab-doppler
+(a) One pixel is $k = \qty{0.2441}{nm}$, so $v_\mathrm{r} = c\,k/\lambda = \qty{299792}{km/s} \times \qty{0.2441}{nm}/\qty{656.279}{nm} = \qty{111.5}{km/s}$, with $c = \const{c}$. (b) $\qty{2}{km/s}$ is $2/111.5 = 0.018$ pixel, far less than the width of a line. No single photo shows it. (c) The shift is $\qty{656.279}{nm} \times \qty{29.8}{km/s}/\qty{299792}{km/s} = \qty{0.0652}{nm}$, or $0.0652/0.2441 = 0.27$ pixel. A third of it is 0.089 pixel, so $1/\sqrt{N} = 0.089$ and $N = 126$, of the order of a hundred photos. A turn of the phone by the angle $\Delta\theta$ moves every line by $f\,\Delta\theta$ pixels, so the shift itself, 0.27 pixel, is a turn of $0.27/3000 = \qty{9e-5}{rad}$, or $\qty{0.005}{°}$. Between the photos the phone must keep still to much less than this, or each photo needs its own lamp of mercury for a new calibration.
 :::
