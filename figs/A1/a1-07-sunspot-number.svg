@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.1pt" height="124.85pt" viewBox="0 0 376.1 124.85">
-<!-- figure a1-07-sunspot-number from figs/A1/a1-07-sunspot-number.py, function sunspot_number; no label -->
-<metadata id="m3-figure">{"name": "a1-07-sunspot-number", "source": "figs/A1/a1-07-sunspot-number.py", "function": "sunspot_number", "labels": [], "sha256": "d4fcb7b1d2598326cd0f6bdb04ac259becd031be11a56efb1809168e2dd1e984", "alt": "A graph of the sunspot number from 1749 to 2026. A thin grey line of monthly values rises and falls in about 25 humps, and a smooth red line follows its middle. The humps come about every 11 years and differ in height: low ones around 1800 to 1820, a high one near 1958 with a smoothed peak near 285, a low one in 2014 and a moderate one in 2024. Each hump is numbered from 1, in 1761, to 25, in 2024."}</metadata>
+<!-- figure a1-07-sunspot-number from figs/A1/a1-07-sunspot-number.py, function sunspot_number; fig:str-sunspot-number -->
+<metadata id="m3-figure">{"name": "a1-07-sunspot-number", "source": "figs/A1/a1-07-sunspot-number.py", "function": "sunspot_number", "labels": ["fig:str-sunspot-number"], "sha256": "d4fcb7b1d2598326cd0f6bdb04ac259becd031be11a56efb1809168e2dd1e984", "alt": "A graph of the sunspot number from 1749 to 2026. A thin grey line of monthly values rises and falls in about 25 humps, and a smooth red line follows its middle. The humps come about every 11 years and differ in height: low ones around 1800 to 1820, a high one near 1958 with a smoothed peak near 285, a low one in 2014 and a moderate one in 2024. Each hump is numbered from 1, in 1761, to 25, in 2024."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

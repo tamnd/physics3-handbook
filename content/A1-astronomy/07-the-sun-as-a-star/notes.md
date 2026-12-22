@@ -59,7 +59,6 @@ SILSO revised the whole sunspot number in 2015, after it found jumps where the m
 - Patterson's line has five points and no error bars. How sure can we be of an age from five points?
 - Eddington guessed the source of the Sun's power twenty years before anyone knew the reactions. Was his argument a proof? What made it convincing?
 - A "Sun of coal" would have burnt out in a few thousand years. Who might have found that number reassuring in the eighteenth century, and why?
-
 - Galileo saw the spots move across the disk and change their shape near the edge. Why did that show that they lie on the Sun, and not between the Sun and the Earth?
 - The sunspot number counts ten for each group and one for each spot. Why would a rule like that be useful for a record kept by many observers over centuries?
 

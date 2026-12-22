@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.37pt" height="142.97pt" viewBox="0 0 299.37 142.97">
-<!-- figure a1-07-lab-fit from figs/A1/a1-07-lab-fit.py, function lab_fit; no label -->
-<metadata id="m3-figure">{"name": "a1-07-lab-fit", "source": "figs/A1/a1-07-lab-fit.py", "function": "lab_fit", "labels": [], "sha256": "dfa7fecfe83429bf01bdc0f497251f298007fac0bee39d5fedd34683fab97827", "alt": "A graph of the longitude of the spot, in degrees from the central meridian, against the time in days from 4 May. Five points climb from minus 40 degrees at day 0 to plus 60 degrees at day 8, and a straight line runs through all of them. Its slope is 12.6 degrees a day."}</metadata>
+<!-- figure a1-07-lab-fit from figs/A1/a1-07-lab-fit.py, function lab_fit; fig:str-lab-fit -->
+<metadata id="m3-figure">{"name": "a1-07-lab-fit", "source": "figs/A1/a1-07-lab-fit.py", "function": "lab_fit", "labels": ["fig:str-lab-fit"], "sha256": "dfa7fecfe83429bf01bdc0f497251f298007fac0bee39d5fedd34683fab97827", "alt": "A graph of the longitude of the spot, in degrees from the central meridian, against the time in days from 4 May. Five points climb from minus 40 degrees at day 0 to plus 60 degrees at day 8, and a straight line runs through all of them. Its slope is 12.6 degrees a day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.58pt" height="150.22pt" viewBox="0 0 343.58 150.22">
-<!-- figure a1-07-limb from figs/A1/a1-07-limb.py, function limb; no label -->
-<metadata id="m3-figure">{"name": "a1-07-limb", "source": "figs/A1/a1-07-limb.py", "function": "limb", "labels": [], "sha256": "b868faaadf08acbc4c06c1aad209a67fb110c2ea15f4f146da63f2e19a692e77", "alt": "Two panels. a, the Sun in visible light in eight shades of grey: the centre of the disk is the palest, and the shades darken in rings towards the edge, which is a dark grey rim. A few small dark spots lie on the disk, the largest group below and right of the centre. b, a graph of the brightness, as a fraction of the centre, against the distance from the centre as a fraction of the radius. The curve starts flat at 1, falls slowly to 0.92 at half the radius and 0.76 at 0.8, then drops steeply to 0.4 at the edge."}</metadata>
+<!-- figure a1-07-limb from figs/A1/a1-07-limb.py, function limb; fig:str-limb -->
+<metadata id="m3-figure">{"name": "a1-07-limb", "source": "figs/A1/a1-07-limb.py", "function": "limb", "labels": ["fig:str-limb"], "sha256": "89c289fdeb704c9bbce97df0c79e3de54b6383a5fafb269a3e557d36e38a326f", "alt": "Two panels. a, the Sun in visible light in eight shades of grey: the centre of the disk is the palest, and the shades darken in rings towards the edge, which is a dark grey rim. A few small dark spots lie on the disk, the largest group below and right of the centre. b, a graph of the brightness, as a fraction of the centre, against the distance from the centre as a fraction of the radius. The curve starts flat at 1, falls slowly to 0.92 at half the radius and 0.76 at 0.8, then drops steeply to 0.4 at the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -6461,20 +6461,20 @@
 <use xlink:href="#glyph-2-10" x="318.969" y="83.18"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="195.356" y="69.499"/>
-<use xlink:href="#glyph-0-17" x="200.325" y="69.499"/>
-<use xlink:href="#glyph-0-17" x="204.838" y="69.499"/>
-<use xlink:href="#glyph-0-18" x="209.352" y="69.499"/>
-<use xlink:href="#glyph-0-8" x="211.769" y="69.499"/>
-<use xlink:href="#glyph-0-19" x="216.604" y="69.499"/>
-<use xlink:href="#glyph-0-3" x="221.064" y="69.499"/>
-<use xlink:href="#glyph-0-20" x="223.883" y="69.499"/>
-<use xlink:href="#glyph-0-8" x="228.378" y="69.499"/>
+<use xlink:href="#glyph-0-16" x="210.275" y="73.87"/>
+<use xlink:href="#glyph-0-17" x="215.243" y="73.87"/>
+<use xlink:href="#glyph-0-17" x="219.757" y="73.87"/>
+<use xlink:href="#glyph-0-18" x="224.27" y="73.87"/>
+<use xlink:href="#glyph-0-8" x="226.687" y="73.87"/>
+<use xlink:href="#glyph-0-19" x="231.522" y="73.87"/>
+<use xlink:href="#glyph-0-3" x="235.982" y="73.87"/>
+<use xlink:href="#glyph-0-20" x="238.801" y="73.87"/>
+<use xlink:href="#glyph-0-8" x="243.297" y="73.87"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="235.443" y="69.499"/>
-<use xlink:href="#glyph-0-1" x="237.798" y="69.499"/>
-<use xlink:href="#glyph-0-22" x="241.874" y="69.499"/>
+<use xlink:href="#glyph-0-21" x="250.361" y="73.87"/>
+<use xlink:href="#glyph-0-1" x="252.716" y="73.87"/>
+<use xlink:href="#glyph-0-22" x="256.793" y="73.87"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="200.831" y="142.037"/>

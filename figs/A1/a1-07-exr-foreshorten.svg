@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.89pt" height="158.2pt" viewBox="0 0 174.89 158.2">
-<!-- figure a1-07-exr-foreshorten from figs/A1/a1-07-exr-foreshorten.py, function foreshorten; no label -->
-<metadata id="m3-figure">{"name": "a1-07-exr-foreshorten", "source": "figs/A1/a1-07-exr-foreshorten.py", "function": "foreshorten", "labels": [], "sha256": "a4575be016c3f9348f1f0771bc65839a2876d16200aeefea3cf1a005d78dc277", "alt": "The disk of the Sun with its equator drawn across it and four copies of one round spot on the equator, at longitudes 0, 30, 60 and 80 degrees towards the right-hand edge. The spot at the centre is a circle; the others are narrower ovals, squeezed from side to side, and the one at 80 degrees is a thin sliver near the edge."}</metadata>
+<!-- figure a1-07-exr-foreshorten from figs/A1/a1-07-exr-foreshorten.py, function foreshorten; fig:str-exr-foreshorten -->
+<metadata id="m3-figure">{"name": "a1-07-exr-foreshorten", "source": "figs/A1/a1-07-exr-foreshorten.py", "function": "foreshorten", "labels": ["fig:str-exr-foreshorten"], "sha256": "a4575be016c3f9348f1f0771bc65839a2876d16200aeefea3cf1a005d78dc277", "alt": "The disk of the Sun with its equator drawn across it and four copies of one round spot on the equator, at longitudes 0, 30, 60 and 80 degrees towards the right-hand edge. The spot at the centre is a circle; the others are narrower ovals, squeezed from side to side, and the one at 80 degrees is a thin sliver near the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

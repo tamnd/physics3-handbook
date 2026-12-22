@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-07-limb.py in Vietnamese.
+'(a)~the Sun, 8 May 2024': '(a)~Mặt Trời, 8 tháng 5 năm 2024'
+'Eddington law': 'gần đúng Eddington'
+'(b)~brightness across the disk': '(b)~độ sáng dọc theo đĩa'
+'$0.92$': '$0{,}92$'
+'$0.76$': '$0{,}76$'
+'$0.4$': '$0{,}4$'
+'Two panels. a, the Sun in visible light in eight shades of grey: the centre of the disk is the palest, and the shades darken in rings towards the edge, which is a dark grey rim. A few small dark spots lie on the disk, the largest group below and right of the centre. b, a graph of the brightness, as a fraction of the centre, against the distance from the centre as a fraction of the radius. The curve starts flat at 1, falls slowly to 0.92 at half the radius and 0.76 at 0.8, then drops steeply to 0.4 at the edge.': 'Hai phần. a, Mặt Trời trong ánh sáng khả kiến, vẽ bằng tám sắc xám: tâm đĩa nhạt nhất, và các sắc xám đậm dần theo từng vòng về phía mép, nơi có một viền xám đậm. Vài vết đen nhỏ nằm trên đĩa, nhóm lớn nhất ở dưới và bên phải tâm. b, đồ thị độ sáng, tính theo tỉ số với độ sáng ở tâm, theo khoảng cách đến tâm, tính theo tỉ số với bán kính. Đường cong bắt đầu nằm ngang ở 1, giảm chậm xuống 0,92 ở nửa bán kính và 0,76 ở 0,8, rồi tụt dốc xuống 0,4 ở mép.'

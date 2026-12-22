@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.5pt" height="150.02pt" viewBox="0 0 300.5 150.02">
-<!-- figure a1-07-exr-cycle from figs/A1/a1-07-exr-cycle.py, function cycle; no label -->
-<metadata id="m3-figure">{"name": "a1-07-exr-cycle", "source": "figs/A1/a1-07-exr-cycle.py", "function": "cycle", "labels": [], "sha256": "1acb1fca87f9dfe59f33d4767fa88a5a2b75c407735e47ddc979097d29d04ea0", "alt": "A graph of the smoothed sunspot number from 1950 to 2026 on a fine grid. The curve has seven smooth humps about eleven years apart. The first, near 1958, is the highest, near 285; the one near 2014 is the lowest, near 116; the last, near the end of 2024, reaches about 160."}</metadata>
+<!-- figure a1-07-exr-cycle from figs/A1/a1-07-exr-cycle.py, function cycle; fig:str-exr-cycle -->
+<metadata id="m3-figure">{"name": "a1-07-exr-cycle", "source": "figs/A1/a1-07-exr-cycle.py", "function": "cycle", "labels": ["fig:str-exr-cycle"], "sha256": "1acb1fca87f9dfe59f33d4767fa88a5a2b75c407735e47ddc979097d29d04ea0", "alt": "A graph of the smoothed sunspot number from 1950 to 2026 on a fine grid. The curve has seven smooth humps about eleven years apart. The first, near 1958, is the highest, near 285; the one near 2014 is the lowest, near 116; the last, near the end of 2024, reaches about 160."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

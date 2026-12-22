@@ -549,16 +549,19 @@
 - id: photosphere
   term:
     en: photosphere
+    vi: quang quyển
   home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [effective-temperature]
 - id: limb-darkening
   term:
     en: limb darkening
+    vi: hiện tượng tối dần về phía mép
   home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: sunspot
   term:
     en: sunspot
+    vi: vết đen Mặt Trời
   forms:
     en: [sunspots]
   home: A1/07-the-sun-as-a-star/06-str-surface
@@ -566,16 +569,19 @@
 - id: solar-cycle
   term:
     en: solar cycle
+    vi: chu kì Mặt Trời
   home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [sunspot]
 - id: corona
   term:
     en: corona
+    vi: vành nhật hoa
   home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-wind
   term:
     en: solar wind
+    vi: gió Mặt Trời
   home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [corona]
 - id: colour-index

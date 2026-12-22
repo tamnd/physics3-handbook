@@ -42,7 +42,7 @@ A spot is dark only beside the brighter photosphere around it. The umbra is at a
 $$ \left( \frac{\qty{3800}{K}}{\qty{5800}{K}} \right)^4 = 0.18 $$
 of the power of the photosphere. Cut out and seen on its own, the umbra would still shine brightly.
 
-Why are the spots cooler? In 1896 Pieter Zeeman found that a magnetic field splits a spectral line into several lines [@fraknoi2022, Section 15.2]. The size of the split gives the strength of the field, and the polarisation of the light shows its direction. Measured this way, every spot holds a strong magnetic field. The field slows the rising gas under the spot, so less heat reaches its surface. Panel (b) of @fig:str-sunspot shows this field. Over the umbrae of 13664 the field along the line of sight reaches $\qty{0.19}{T}$. Over most of the quiet photosphere it stays below $\qty{0.01}{T}$. The field points out of the Sun in some spots and into it in others, so a group holds patches of both signs.
+The spots are cooler because of a magnetic field. In 1896 Pieter Zeeman found that a magnetic field splits a spectral line into several lines [@fraknoi2022, Section 15.2]. The size of the split gives the strength of the field, and the polarisation of the light shows its direction. Measured this way, every spot holds a strong magnetic field. The field slows the rising gas under the spot, so less heat reaches its surface. Panel (b) of @fig:str-sunspot shows this field. Over the umbrae of 13664 the field along the line of sight reaches $\qty{0.19}{T}$. Over most of the quiet photosphere it stays below $\qty{0.01}{T}$. The field points out of the Sun in some spots and into it in others, so a group holds patches of both signs.
 
 ## The eleven-year cycle
 

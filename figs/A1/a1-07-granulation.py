@@ -94,7 +94,7 @@ def granulation(a, b):
                        smooth=True, arrow="->", color="muted", width=style.VECTOR)
     for xe in lanes[1:-1]:
         b.arrow((xe, -350), (xe, -1700), color="ink", width=style.CURVE)
-    b.text(((lanes[0] + lanes[1]) / 2, 300), "hot gas rises", pos="above", color="accent")
+    b.text(((lanes[0] + lanes[1]) / 2, -1720), "hot gas rises", pos="below", gap=2, color="accent")
     b.text((lanes[2], 300), "cooler gas sinks", pos="above")
     b.segment((lanes[2], 280), (lanes[2], 40), color="ink", width=style.CTRL)
     g0, g1 = lanes[3] + 60, lanes[4] - 60

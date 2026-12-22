@@ -1,7 +1,7 @@
 ---
 title: Kích thước, khối lượng và nhiệt độ
 source: content/A1-astronomy/07-the-sun-as-a-star/02-str-size-mass-temp.md
-source_hash: 6d53aade
+source_hash: dc433b3a
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Con số này bằng 332 946 lần khối lượng Trái Đất, và 1048 lần 
 
 ## Khối lượng riêng trung bình
 
-Mặt Trời làm bằng đá, chất lỏng hay chất khí? Khối lượng riêng trung bình cho ta gợi ý đầu tiên.
+Khối lượng riêng trung bình cho ta gợi ý đầu tiên về chất làm nên Mặt Trời: đá, chất lỏng hay chất khí.
 
 ::: example ex:str-density (Khối lượng riêng trung bình của Mặt Trời)
 Tìm khối lượng riêng trung bình của Mặt Trời từ $M_\odot = \qty{1.988e30}{kg}$ và $R_\odot = \qty{6.957e8}{m}$, rồi so sánh với nước, $\qty{1000}{kg/m^3}$, và với Trái Đất, $\qty{5514}{kg/m^3}$.

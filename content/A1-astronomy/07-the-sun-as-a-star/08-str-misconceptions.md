@@ -21,7 +21,7 @@ The Sun is the one star we see every day, and the daily view gives some wrong id
 :::
 
 ::: misconception mis:str-spots-cold (Sunspots are cold and dark)
-"Sunspots are cold holes in the Sun." The umbra of a spot is at about $\qty{3800}{K}$ [@fraknoi2022, Section 15.2]. Each square metre of it sends out $\sigma T^4 = \qty{1.2e7}{W}$, nearly 9000 times the solar constant at the Earth. It looks dark only beside the photosphere at $\qty{5800}{K}$, which sends out 5.5 times as much, @sec:str-surface. The strong magnetic field of the spot holds back the rising hot gas, and that makes it cooler.
+"Sunspots are cold holes in the Sun." The umbra of a spot is at about $\qty{3800}{K}$ [@fraknoi2022, Section 15.2]. Each square metre of it sends out $\sigma T^4 = \qty{1.2e7}{W}$, nearly 9000 times the solar constant at the Earth. It looks dark only beside the photosphere at $\qty{5800}{K}$, which sends out 5.4 times as much, @sec:str-surface. The strong magnetic field of the spot holds back the rising hot gas, and that makes it cooler.
 :::
 
 ::: misconception mis:str-unusual (The Sun is a large and unusual star)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.56pt" height="190.74pt" viewBox="0 0 246.56 190.74">
 <!-- figure a1-07-sphere from figs/A1/a1-07-sphere.py, function sphere; fig:str-sphere -->
-<metadata id="m3-figure">{"name": "a1-07-sphere", "source": "figs/A1/a1-07-sphere.py", "function": "sphere", "labels": ["fig:str-sphere"], "sha256": "51ed3a577377f43e45fe6e610965a4ea62a76d3157b761e6297d489264c7237c", "alt": "The Sun at the centre of a large dashed circle of radius 1 au, not to scale. Thin arrows go out from the Sun in all directions. A short thick arc on the circle is labelled one square metre, which gets F earth. A small disk on the circle is the Earth, which takes in the light on its disk of area pi R earth squared. A label gives the area of the whole sphere, 4 pi times 1 au squared."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-sphere", "source": "figs/A1/a1-07-sphere.py", "function": "sphere", "labels": ["fig:str-sphere"], "sha256": "4454413d2446b13df7ef2815a616643a1223a4b66c1b23f3cfc58f584f8fb544", "alt": "The Sun at the centre of a large dashed circle of radius 1 au, not to scale. Thin arrows go out from the Sun in all directions. A short thick arc on the circle is labelled one square metre, which gets F earth. A small disk on the circle is the Earth, which takes in the light on its disk of area pi R earth squared. A label gives the area of the whole sphere, 4 pi times 1 au squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

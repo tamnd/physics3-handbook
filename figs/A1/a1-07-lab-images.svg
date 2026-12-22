@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.06pt" viewBox="0 0 378.1 79.06">
-<!-- figure a1-07-lab-images from figs/A1/a1-07-lab-images.py, function lab_images; no label -->
-<metadata id="m3-figure">{"name": "a1-07-lab-images", "source": "figs/A1/a1-07-lab-images.py", "function": "lab_images", "labels": [], "sha256": "5c8e4b8bd8a4313dd32a891844f40dc1bda44ac9af0814c6efd9b81581eaeefe", "alt": "Five small images of the Sun in a row, two days apart, from 4 to 12 May 2024. Each is a pale disk with a few dark spots. A red ring marks one group of spots below the centre. On 4 May it is well left of the centre, near the edge; day by day it moves right at the same height, and on 12 May it is near the right edge, squeezed thin."}</metadata>
+<!-- figure a1-07-lab-images from figs/A1/a1-07-lab-images.py, function lab_images; fig:str-lab-images -->
+<metadata id="m3-figure">{"name": "a1-07-lab-images", "source": "figs/A1/a1-07-lab-images.py", "function": "lab_images", "labels": ["fig:str-lab-images"], "sha256": "5c8e4b8bd8a4313dd32a891844f40dc1bda44ac9af0814c6efd9b81581eaeefe", "alt": "Five small images of the Sun in a row, two days apart, from 4 to 12 May 2024. Each is a pale disk with a few dark spots. A red ring marks one group of spots below the centre. On 4 May it is well left of the centre, near the edge; day by day it moves right at the same height, and on 12 May it is near the right edge, squeezed thin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

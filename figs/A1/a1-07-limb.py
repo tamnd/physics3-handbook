@@ -70,5 +70,5 @@ def limb(a, b):
     b.label(f(0.5, law(0.5)), "0.92", pos="below left")
     b.label(f(0.8, law(0.8)), "0.76", pos="below left")
     b.label(f(1.0, law(1.0)), "0.4", pos="right")
-    b.text(f(0.3, 0.55), "Eddington law", pos="center")
+    b.text(f(0.42, 0.5), "Eddington law", pos="center")
     b.caption = "brightness across the disk"

@@ -90,7 +90,7 @@ In August 1920 Arthur Eddington took this up in his address to the British Assoc
 
 @fig:str-timescales sets the three sources side by side, each as the time it could feed the Sun at today's power.
 
-::: figure fig:str-timescales {fig=a1-07-timescales width=1 interactive=str-timescales}
+::: figure fig:str-timescales {fig=a1-07-timescales width=1}
 How long each source could keep the Sun shining at today's power, on a log scale of time in years. A Sun of coal lasts a few thousand years (@ex:str-coal), and the shrinking Sun tens of millions of years (@ex:str-kh). The fusion of hydrogen into helium in a tenth of its mass lasts about 10 billion years. The age of the Earth and of the oldest grains of the Solar System, 4.5 to 4.6 billion years, is marked for comparison [@connelly2012].
 :::
 

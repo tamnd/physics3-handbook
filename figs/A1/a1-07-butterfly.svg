@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="124.97pt" viewBox="0 0 377.56 124.97">
-<!-- figure a1-07-butterfly from figs/A1/a1-07-butterfly.py, function wings; no label -->
-<metadata id="m3-figure">{"name": "a1-07-butterfly", "source": "figs/A1/a1-07-butterfly.py", "function": "wings", "labels": [], "sha256": "a06e81d95e42dc129021b4f3ec9f04d863e8087dd25dbc59bd55169405eb63d7", "alt": "A diagram of latitude, from 60 degrees south to 60 degrees north, against the year from 1874 to 2026. The spots form a row of wing shapes, two for each 11-year cycle, one north and one south of the equator, like the wings of butterflies. Each wing starts at about 30 degrees and slants towards the equator over the cycle, and the next cycle starts again at high latitude before the last one has ended. Almost nothing lies beyond 40 degrees."}</metadata>
+<!-- figure a1-07-butterfly from figs/A1/a1-07-butterfly.py, function wings; fig:str-butterfly -->
+<metadata id="m3-figure">{"name": "a1-07-butterfly", "source": "figs/A1/a1-07-butterfly.py", "function": "wings", "labels": ["fig:str-butterfly"], "sha256": "a06e81d95e42dc129021b4f3ec9f04d863e8087dd25dbc59bd55169405eb63d7", "alt": "A diagram of latitude, from 60 degrees south to 60 degrees north, against the year from 1874 to 2026. The spots form a row of wing shapes, two for each 11-year cycle, one north and one south of the equator, like the wings of butterflies. Each wing starts at about 30 degrees and slants towards the equator over the cycle, and the next cycle starts again at high latitude before the last one has ended. Almost nothing lies beyond 40 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
