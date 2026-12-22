@@ -46,7 +46,7 @@ With one harmonic, the rms of the residuals is \qty{0.86}{µmol/mol}. With two, 
 
 @fig:fsr-co2-record c shows what they are. They change slowly: neighbouring months have residuals of the same sign. The mean residual of each year is \qty{-0.67}{µmol/mol} in 2015, \qty{+0.28}{µmol/mol} in 2016 and \qty{+0.81}{µmol/mol} in 2024, with smaller values between. So the rise is not the same each year. The yearly mean went up by \qty{3.40}{µmol/mol} from 2015 to 2016 and by \qty{3.52}{µmol/mol} from 2023 to 2024, but by only \qty{1.96}{µmol/mol} from 2017 to 2018. The mean rise is \qty{2.46}{µmol/mol} per year. Over these ten years a parabola in place of the line changes the residuals little, as @exr:fsr-co2-quadratic shows. A Fourier series with the period of one year describes what repeats each year. The residuals keep the changes from one year to the next.
 
-Two programs of Math 2.0 do these sums for you. The simulation `series` of M2, Chapter 8 computes the partial sums of the square wave and of a pluck, with the Gibbs overshoot and Parseval's identity. The simulation `fourier` of M2, Chapter 9 finds the spectrum of a sampled signal, such as a month of the tides at Boston. Run them to check the numbers of this chapter.
+Two programs of M2 do these sums for you. The simulation `series` of M2, Chapter 8 computes the partial sums of the square wave and of a pluck, with the Gibbs overshoot and Parseval's identity. The simulation `fourier` of M2, Chapter 9 finds the spectrum of a sampled signal, such as a month of the tides at Boston. Run them to check the numbers of this chapter.
 
 ::: check chk:fsr-seasons
 1. The first harmonic has $a_1 = -0.86$ and $b_1 = 2.80$. In which month is it highest?

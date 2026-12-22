@@ -17,7 +17,7 @@ assert abs(triangle(-T0) - triangle(T0)) < 1e-12 and abs(square(-T0) + square(T0
 
 ALT = ("Two graphs over two periods centred on t = 0. (a) A triangle wave with a peak at t = 0; two dots at the "
        "same height at t = minus 0.3 T and plus 0.3 T, joined by a dashed horizontal line. (b) A square wave "
-       "that is plus 1 just after t = 0 and minus 1 just before; two dots at plus 1 and minus 1, at t = plus and "
+       "that is plus 1 right after t = 0 and minus 1 right before; two dots at plus 1 and minus 1, at t = plus and "
        "minus 0.3 T, joined by a dashed line through the origin.")
 
 

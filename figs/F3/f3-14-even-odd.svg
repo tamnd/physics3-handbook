@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="144.07pt" viewBox="0 0 376.62 144.07">
 <!-- figure f3-14-even-odd from figs/F3/f3-14-even-odd.py, function even_odd; fig:fsr-even-odd -->
-<metadata id="m3-figure">{"name": "f3-14-even-odd", "source": "figs/F3/f3-14-even-odd.py", "function": "even_odd", "labels": ["fig:fsr-even-odd"], "sha256": "922939b27e8f59b88f013e9e345d792ec0c22cb798865710561194b572d2207e", "alt": "Two graphs over two periods centred on t = 0. (a) A triangle wave with a peak at t = 0; two dots at the same height at t = minus 0.3 T and plus 0.3 T, joined by a dashed horizontal line. (b) A square wave that is plus 1 just after t = 0 and minus 1 just before; two dots at plus 1 and minus 1, at t = plus and minus 0.3 T, joined by a dashed line through the origin."}</metadata>
+<metadata id="m3-figure">{"name": "f3-14-even-odd", "source": "figs/F3/f3-14-even-odd.py", "function": "even_odd", "labels": ["fig:fsr-even-odd"], "sha256": "1b4341283c0de8fca9e43d8f943eea8fa79b6a60585a51978f5c7f6989664e72", "alt": "Two graphs over two periods centred on t = 0. (a) A triangle wave with a peak at t = 0; two dots at the same height at t = minus 0.3 T and plus 0.3 T, joined by a dashed horizontal line. (b) A square wave that is plus 1 right after t = 0 and minus 1 right before; two dots at plus 1 and minus 1, at t = plus and minus 0.3 T, joined by a dashed line through the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

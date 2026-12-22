@@ -171,7 +171,7 @@ The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ 
 ::: solution exr:fsr-clipped
 (a) The output is odd, $v(-t) = -v(t)$, so it has only sines. It also has half-wave symmetry, $v(t + T/2) = -v(t)$, so it has only odd harmonics.
 
-(b) $L_3 = 20\log_{10}(0.176/1.171) = 20\log_{10}0.150 = -16.5 dB$.
+(b) $L_3 = 20\log_{10}(0.176/1.171) = 20\log_{10}0.150 = -16.5$ dB.
 
 (c) The input is a pure sine and has no harmonics. The clipped output has the harmonics 3, 5, 7 and more, which a pure tone does not have. The flat tops are near a square wave. They make the sound buzz, and with a chord the many harmonics of the notes clash.
 :::

@@ -16,7 +16,7 @@ _t = np.linspace(-0.5, 0.5, 100001)
 assert abs(np.abs(partial("triangle", 1, _t) - WAVES["triangle"](_t)).max() - 0.1894) < 1e-4
 assert abs(np.abs(partial("triangle", 9, _t) - WAVES["triangle"](_t)).max() - 0.0404) < 1e-4
 
-ALT = ("Three graphs, each over one and a half periods. In each, the wave in grey, the first harmonic alone as a "
+ALT = ("Three graphs, each over one and a half periods. In each, the wave in grey, only the first harmonic as a "
        "dashed curve, and the sum up to the ninth harmonic in the accent colour. (a) The square wave: the sum is "
        "flat with ripples, and overshoots at each jump. (b) The triangle wave: the sum lies on the triangle "
        "except for slightly rounded corners. (c) The sawtooth, which rises along a straight line and drops back at "
