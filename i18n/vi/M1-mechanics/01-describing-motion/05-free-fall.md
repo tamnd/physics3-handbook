@@ -96,7 +96,7 @@ Giá trị $g = 2H/t^2$ từ mỗi độ cao trong bảng, cùng độ bất đ�
 Bây giờ hãy so sánh với giá trị tại chỗ. Phòng thí nghiệm ở Thái Lan, tại vĩ độ 16 độ và độ cao \qty{176}{m}, nơi công thức của @moritz2000 cho $g = \qty{9.784}{m/s^2}$. Cả năm giá trị đều quá cao, và hai giá trị tốt nhất cao hơn đến khoảng 10 lần độ bất định của chúng. Không thể coi đó là ngẫu nhiên, vì [sai số ngẫu nhiên]{.idx key="sai số ngẫu nhiên"} rơi về cả hai phía của giá trị thật. Hãy nhìn quy luật của các điểm: lần rơi ngắn nhất cho giá trị cao nhất, còn hai lần rơi dài nhất cho hai giá trị phù hợp với nhau. Đây là dấu hiệu của [sai số hệ thống]{.idx}, tức sai số như nhau ở mọi lần thả. Giả sử thời gian đo được lần nào cũng ngắn hơn thật vài mili giây, hoặc độ cao lần nào cũng dài hơn thật vài xentimét. Khi đó sai số lớn nhất ở lần rơi ngắn nhất, đúng như trên hình.
 
 Ta có thể để số liệu tự tìm ra sai số ấy. Hãy viết $H = \tfrac12 g t^2 + H_0$. Hằng số $H_0$ nhận lấy phần sai số của độ cao như nhau ở mọi lần thả, chẳng hạn khi ta đo độ cao từ sai điểm. Khi đó $H$ là một đường thẳng theo $t^2$, với hệ số góc $\tfrac12 g$. Sai số không đổi làm đường thẳng dịch đi nhưng không làm đổi hệ số góc, nên không làm đổi $g$. Khớp bình phương tối thiểu với năm điểm có cùng trọng số cho
-$$ g = 9{,}81 \pm 0{,}37\ \mathrm{m/s^2}, \qquad H_0 = 5{,}0 \pm 3{,}8\ \mathrm{cm}. $$
+$$ g = 9.81 \pm 0.37\ \mathrm{m/s^2}, \qquad H_0 = 5.0 \pm 3.8\ \mathrm{cm}. $$
 @fig:fall-data-fit vẽ đường khớp. Giá trị này phù hợp với giá trị tại chỗ $\qty{9.784}{m/s^2}$. Nhưng độ bất định lại lớn hơn so với khi dùng một độ cao, vì bây giờ ta rút ra hai số từ năm điểm. Bài báo cũng khớp đường thẳng này và công bố $\qty{9.827}{m/s^2}$.
 
 ::: figure fig:fall-data-fit {fig=m1-01-fall-data-fit width=0.8}
@@ -108,7 +108,7 @@ Vì sao mọi điểm có cùng trọng số? Vì SD của ba lần thả cũng 
 ## Độ bất định và chữ số có nghĩa {#sec:significant-figures}
 
 Máy tính cho kết quả khớp là $g = 9{,}8135 \pm 0{,}3747\ \mathrm{m/s^2}$. Phần lớn các chữ số này không có ý nghĩa. Chính độ bất định cũng chỉ được biết với sai số khoảng 40 phần trăm: năm điểm trừ đi hai số được khớp còn 3 bậc tự do, và $1/\sqrt{2 \times 3} \approx 0{,}4$. Vì vậy hãy ghi độ bất định với một hoặc hai [chữ số có nghĩa]{.idx}, rồi làm tròn giá trị đến cùng hàng thập phân:
-$$ g = 9{,}8 \pm 0{,}4\ \mathrm{m/s^2}. $$
+$$ g = 9.8 \pm 0.4\ \mathrm{m/s^2}. $$
 Cũng theo quy tắc này, ta có $10{,}0 \pm 0{,}3$ trong bảng, và $10{,}33 \pm 0{,}05$ cho độ cao \qty{1.20}{m}. Viết quá nhiều chữ số là khẳng định một độ chính xác mà số liệu không có, còn kết quả không có độ bất định thì chưa phải là một phép đo. Bạn cũng sẽ gặp một cách viết gọn, đặt độ bất định của các chữ số cuối trong ngoặc: $9{,}8(4)\ \mathrm{m/s^2}$ nghĩa là $9{,}8 \pm 0{,}4\ \mathrm{m/s^2}$, và $9{,}807(3)$ nghĩa là $9{,}807 \pm 0{,}003$.
 
 Bình phương trong @eq:uncertainty-of-g còn giúp bạn lên kế hoạch cho phép đo. Thời gian quan trọng gấp đôi độ cao, nên hãy dồn công sức vào việc đo thời gian. Đồng hồ bấm giây bằng tay có sai số khoảng \qty{0.05}{s}, tức 11 phần trăm thời gian rơi từ độ cao \qty{1}{m} và 22 phần trăm của $g$. Dùng âm thanh ghi bằng điện thoại thì sai số chỉ còn vài mili giây, nên @lab:free-fall-g làm theo cách này. @fig:timing-error cho độ bất định của $g$ với hai cách đo thời gian.
