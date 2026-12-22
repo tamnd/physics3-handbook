@@ -12,7 +12,7 @@ Each rule of the circuit gives a linear equation: a sum of the unknown currents,
 
 The array $\mathsf{A}$ of the numbers in front of the unknowns is a matrix. You solve the system by elimination, by hand for three unknowns and by a computer program for more. A matrix also acts on vectors: it turns, stretches or flattens them. The determinant of a matrix tells how much a map changes areas and volumes. It is zero when the system has no single answer. A rotation is a matrix that keeps each length. At the end you see why some systems are fragile, and a small error in the data gives a large error in the answer.
 
-Math 3.0 gives the proofs. Linear systems and elimination are in math3:A1, Chapter 2, matrices in Chapter 3, linear maps in Chapter 6, determinants in Chapter 7 and least squares in Chapter 11. Here each system comes from a circuit, a structure or a set of data. In the lab you build a network with three loops, measure it, and compare the currents with the solution of its system.
+Math 3.0 gives the proofs. Linear systems and elimination are in math3:A1, Chapter 2, matrices in Chapter 3, linear maps in Chapter 6, determinants in Chapter 7 and least squares in Chapter 11. Here each system comes from a circuit, a structure or a set of data. In the lab you build the network of the opening, measure it with a multimeter, and compare the currents with the solution of its system.
 
 ## Goals
 

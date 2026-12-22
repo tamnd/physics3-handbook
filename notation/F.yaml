@@ -267,6 +267,51 @@ symbols:
     concept: harmonic-amplitude
     volume: F3/14-fourier-series
     local: false
+  # F4 Mathematical Methods for Physics II
+  # Chapter 1 reads the plane as the complex plane. Its letters are local to the chapter, so that u, v, w, Phi, phi
+  # and psi keep their meanings in the other volumes.
+  - latex: 'z'
+    macro: ""
+    meaning: complex variable; point of the plane z = x + iy
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: 'w'
+    macro: ""
+    meaning: image of z under a map; w = u + iv
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: 'u'
+    macro: ""
+    meaning: real part of a complex function
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: 'v'
+    macro: ""
+    meaning: imaginary part of a complex function
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: '\Phi'
+    macro: ""
+    meaning: complex potential
+    concept: complex-potential
+    volume: F4/01-analytic
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: potential of a plane field
+    concept: ""
+    volume: F4/01-analytic
+    local: true
+  - latex: '\psi'
+    macro: ""
+    meaning: stream function
+    concept: stream-function
+    volume: F4/01-analytic
+    local: true
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck

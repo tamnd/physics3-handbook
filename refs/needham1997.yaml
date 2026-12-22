@@ -1,0 +1,11 @@
+key: needham1997
+type: book
+authors: [Tristan Needham]
+title: Visual Complex Analysis
+publisher: Oxford University Press
+address: Oxford
+year: 1997
+isbn: 978-0-19-853447-1
+doi: 10.1093/oso/9780198534471.001.0001
+open: false
+note: Complex analysis taught through pictures. Chapter 2 shows complex functions as maps of the plane, Chapter 4 reads the derivative as a turn and a stretch at each point, and Chapter 12 gives flows and harmonic functions.

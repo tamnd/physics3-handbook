@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-03-mercury-elongations.py in Vietnamese.
+'perihelion, 0.307 au': 'cận nhật, 0,307 au'
+'aphelion, 0.467 au': 'viễn nhật, 0,467 au'
+'A graph of the greatest elongations of Mercury, in degrees, against the year, from 2010 to 2035. There are 164 points, filled for the eastern elongations and hollow for the western ones. They lie between two dashed lines, at 17.9 degrees, marked perihelion, and at 27.8 degrees, marked aphelion, and they fill the band between them in a pattern that repeats every few years.': 'Đồ thị các ly giác cực đại của Sao Thủy, tính bằng độ, theo năm, từ 2010 đến 2035. Có 164 điểm, tô đặc cho các ly giác phía đông và để rỗng cho các ly giác phía tây. Chúng nằm giữa hai đường nét đứt, ở 17,9 độ, ghi cận nhật, và ở 27,8 độ, ghi viễn nhật, và lấp đầy dải giữa hai đường theo một hình mẫu lặp lại sau vài năm.'

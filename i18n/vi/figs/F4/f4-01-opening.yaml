@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-01-opening.py in Vietnamese.
+'floor': 'sàn'
+'wall': 'tường'
+'(a)~a flow into a corner': '(a)~một dòng chảy vào một góc'
+'plate': 'tấm'
+'(b)~a field at the edge of a plate': '(b)~điện trường ở mép một tấm'
+'(a) A right-angled corner between a floor along the bottom and a wall on the left. Curved streamlines come down beside the wall, turn and leave along the floor, each one a hyperbola; arrows show the direction of the flow, and a dot marks the corner, where the fluid is at rest. (b) A thin plate lies along the left half of the horizontal axis and ends at the origin. Dashed parabolas wrap round the edge of the plate: the equipotentials. Solid parabolas with arrows leave both faces of the plate and bend to the right: the field lines. They start closer together near the edge.': '(a) Một góc vuông giữa một sàn dọc phía dưới và một tường bên trái. Các đường dòng cong đi xuống bên cạnh tường, rẽ và rời đi dọc theo sàn, mỗi đường là một hypebol; các mũi tên chỉ hướng của dòng chảy, và một chấm đánh dấu góc, nơi chất lưu đứng yên. (b) Một tấm mỏng nằm dọc nửa trái của trục nằm ngang và kết thúc tại gốc tọa độ. Các parabol nét đứt bao quanh mép của tấm: các mặt đẳng thế. Các parabol nét liền có mũi tên rời cả hai mặt của tấm và uốn sang phải: các đường sức. Chúng bắt đầu sát nhau hơn ở gần mép.'

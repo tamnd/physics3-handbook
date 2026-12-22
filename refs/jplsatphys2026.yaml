@@ -1,0 +1,9 @@
+key: jplsatphys2026
+type: web
+title: Planetary Satellite Physical Parameters
+publisher: NASA Jet Propulsion Laboratory, Solar System Dynamics group
+year: 2026
+url: https://ssd.jpl.nasa.gov/sats/phys_par/
+accessed: 2026-12-22
+open: true
+note: The GM, the radii and the densities of the moons of the planets and of Pluto. A1 Chapter 3 takes from it the GM of Charon, 106.1 km3/s2. NASA data are in the public domain.

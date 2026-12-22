@@ -1,0 +1,5 @@
+# The vibrations of CO2 from the NIST CCCBDB (SRD 101, Release 22; values of Herzberg 1945), by data/F3/co2-vibrations/fetch.py; wave numbers in cm^-1
+mode,symmetry,fundamental_cm1,harmonic_cm1,reference,comment,description
+1,Σg,1333,1351,1945Herzberg,unperturbed value,CO2 s-stretch
+2,Σu,2349,2396,1945Herzberg,,CO2 a-stretch
+3,Πu,667,672,1945Herzberg,,bend

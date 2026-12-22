@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-04-exr-spring.py in Vietnamese.
+'m (kg)': 'm (kg)'
+'T (s)': 'T (s)'
+'fit': 'đường khớp'
+'simulated readings': 'số đọc mô phỏng'
+'A graph on log axes of the period in seconds, from 0.25 to 1.5 up, against the mass in kilograms, from 0.04 to 0.7 across. Five dots at 0.05, 0.1, 0.2, 0.3 and 0.5 kilograms lie on a straight line in the accent marked fit, which rises from near 0.3 seconds to near 1 second. The words simulated readings are at the lower right.': 'Đồ thị trên các trục logarit của chu kì tính bằng giây, từ 0,25 đến 1,5 theo chiều dọc, theo khối lượng tính bằng kilôgam, từ 0,04 đến 0,7 theo chiều ngang. Năm điểm tại 0,05, 0,1, 0,2, 0,3 và 0,5 kilôgam nằm trên một đường thẳng màu nhấn ghi đường khớp, đường này đi lên từ gần 0,3 giây đến gần 1 giây. Dòng chữ số đọc mô phỏng nằm ở góc dưới bên phải.'

@@ -140,7 +140,7 @@ Mặt Trời phát ra công suất $\qty{3.828e26}{W}$ dưới dạng ánh sáng
 Trong một giây Mặt Trời phát ra năng lượng $\qty{3.828e26}{J}$, nên nó mất khối lượng $\qty{3.828e26}{J}/(\const{c})^2 = \qty{4.26e9}{kg}$, bốn triệu tấn mỗi giây. Khối lượng của Mặt Trời là $\qty{1.988e30}{kg}$. Trong $4{,}6 \times 10^9$ năm, với cùng công suất, nó mất $\qty{4.26e9}{kg/s} \times \qty{1.45e17}{s} = \qty{6.2e26}{kg}$, một phần $3{,}1 \times 10^{-4}$ khối lượng của nó. Năng lượng đến từ phản ứng tổng hợp hiđrô trong lõi, chủ đề của Chương 6.
 :::
 
-Trong hoá học, thay đổi của khối lượng quá nhỏ để cân được. Đốt $\qty{1}{kg}$ mêtan cho khoảng $\qty{50}{MJ}$ nhiệt, và các sản phẩm nhẹ hơn nhiên liệu và ôxi một lượng $\qty{50e6}{J}/(\const{c})^2 = \qty{5.6e-10}{kg}$, chưa đến một microgam.
+Trong hoá học, thay đổi của khối lượng quá nhỏ để cân được. Đốt $\qty{1}{kg}$ mêtan cho khoảng $\qty{50}{MJ}$ nhiệt, và các sản phẩm nhẹ hơn nhiên liệu và ôxi một lượng $\qty{50e6}{J}/(\const{c})^2 = \qty{5.6e-10}{kg}$, chưa đến một micrôgam.
 
 ::: check chk:fst-momentum-energy
 1. Tìm $\gamma$ ở $v = 0{,}6c$, và động lượng của một proton ở tốc độ đó theo đơn vị $m_\mathrm{p}c$.
