@@ -2,7 +2,7 @@
 title: Drag
 ---
 
-A body that moves through air or water pushes the fluid out of its way, and the fluid pushes back. This force is drag. It points against the velocity of the body relative to the fluid, and it grows with the speed. Drag sets the top speed of a falling raindrop, of a skydiver and of the coffee filters of the Predict question.
+Drop a stone and a paper coffee filter, and the stone is on the floor while the filter still drifts down. The difference is the air. A body that moves through air or water pushes the fluid out of its way, and the fluid pushes back. This force is drag. It points against the velocity of the body relative to the fluid, and it grows with the speed. Drag sets the top speed of a falling raindrop, of a skydiver and of the coffee filters of the Predict question.
 
 ## Two laws of drag
 
@@ -13,7 +13,7 @@ For a small body that moves slowly, the drag is linear in the speed:
 $$ F_D = bv. $$ {#eq:drag-linear}
 For a sphere of diameter $d$ in a fluid of [viscosity]{.idx} $\eta$, [Stokes]{.idx key="Stokes' law"} found $b = 3\pi\eta d$. For a large body that moves fast, the drag is quadratic in the speed:
 $$ F_D = \tfrac12 C_\mathrm{D}\rho A v^2. $$ {#eq:drag-quadratic}
-Here $\rho$ is the density of the fluid, $A$ is the area of the body seen from the front, and the [drag coefficient]{.idx} $C_\mathrm{D}$ is a number that depends on the shape. For a sphere $C_\mathrm{D} \approx 0.47$, and for a person in free fall $C_\mathrm{D}$ is about 0.6 to 1. The models assume a body in a fluid at rest far from it, with a steady flow around it.
+Here $\rho$ is the density of the fluid, $A$ is the area of the body seen from the front, and the [drag coefficient]{.idx} $C_\mathrm{D}$ is a number that depends on the shape. For a sphere $C_\mathrm{D} \approx 0.47$, and for a falling person $C_\mathrm{D}$ is about 0.6 to 1. The models assume a body in a fluid at rest far from it, with a steady flow around it.
 :::
 
 The two laws come from two different processes. [Linear drag]{.idx} comes from the viscosity of the fluid: the layers of fluid near the body slide past each other, and they resist the sliding, as honey does. [Quadratic drag]{.idx} comes from the inertia of the fluid: each second the body pushes a fluid mass $\rho A v$ to a speed of the order $v$, and this takes a force of the order $\rho A v^2$. @fig:stokes-vs-quadratic compares the two laws for a ball of 1 cm in air.
@@ -89,7 +89,7 @@ In 1949 [Ross Gunn and Gilbert Kinzer]{.idx key="Gunn and Kinzer"} measured the 
 The terminal speed of water drops in still air at 20 °C and $\const[4]{atm}$ against their diameter: the 34 values of Gunn and Kinzer [@gunn1949]. The error bars of 0.7 percent show the accuracy that the paper gives, and most are smaller than the dots. The models: linear (Stokes) drag, which fits only below 0.1 mm and rises off the graph, and quadratic drag with $C_\mathrm{D} = 0.5$, which fits within 2 percent from about 2 mm to 3 mm. Larger drops flatten as they fall, so their drag grows faster and the speed levels off at 9.2 m/s.
 :::
 
-The data show the two laws and their limits. The smallest drops, at $\mathrm{Re} \approx 2$, fall a little slower than the Stokes law says, because inertia starts to add to the drag. A drop of 1 mm already falls at 4.0 m/s, while the Stokes law gives 30 m/s. From about 2 mm to 3 mm the quadratic law with $C_\mathrm{D} = 0.5$ fits within 2 percent, and $v_t$ grows as $\sqrt{d}$, as @eq:terminal-speed says for a sphere. Smaller drops have a smaller Reynolds number and a larger drag coefficient. At 1 mm, $C_\mathrm{D}$ is about 0.67 (@exr:raindrops), and the model with $C_\mathrm{D} = 0.5$ gives a speed that is 16 percent too high. Above 3 mm the drops flatten into the shape of a bun, their area grows, and the speed levels off near 9 m/s. Drops much larger than 6 mm are rare, because they break up as they fall. A raindrop is not tear-shaped, as many drawings show.
+The data show the two laws and their limits. The smallest drops, at $\mathrm{Re} \approx 2$, fall a little slower than the Stokes law says, because inertia starts to add to the drag. A drop of 1 mm already falls at 4.0 m/s, while the Stokes law gives 30 m/s. From about 2 mm to 3 mm the quadratic law with $C_\mathrm{D} = 0.5$ fits within 2 percent, and $v_t$ grows as $\sqrt{d}$, as @eq:terminal-speed says for a sphere. Smaller drops have a smaller Reynolds number and a larger drag coefficient. At 1 mm, $C_\mathrm{D}$ is about 0.67 (@exr:raindrops), and the model with $C_\mathrm{D} = 0.5$ gives a speed that is 16 percent too high. Above 3 mm the drops flatten into the shape of a bun, their area grows, and the speed levels off near 9 m/s. Drops much larger than 6 mm are rare, because they break up as they fall. Many drawings show raindrops in the shape of a tear, and they are wrong.
 
 ::: check chk:drag
 1. A ball falls at its terminal speed. What is the net force on it? Does it still accelerate?

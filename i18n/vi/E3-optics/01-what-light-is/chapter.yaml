@@ -1,11 +1,11 @@
 source: content/E3-optics/01-what-light-is/chapter.yaml
-source_hash: "25b74106"
+source_hash: "e3004205"
 translator: agent
 reviewed_by: ""
 title: Ánh sáng là gì
-budget: 30
-concepts: [ray-model-of-light, pinhole-camera, light-time, time-of-flight-ranging, wave-model-of-light]
-figures: [e3-01-opening, e3-01-predict, e3-01-shadows, e3-01-pinhole, e3-01-pinhole-blur, e3-01-romer, e3-01-io-delay, e3-01-fizeau, e3-01-fizeau-curve, e3-01-foucault, e3-01-light-times, e3-01-edge-fringes, e3-01-rays-or-waves, e3-01-visible, e3-01-exr-shadow, e3-01-exr-michelson]
+budget: 44  # the draft build of phb v0.1.7 counts 44 pages; the figures stay
+concepts: [ray-model-of-light, pinhole-camera, light-time, time-of-flight-ranging, wave-model-of-light, irradiance, square-law-detector, refractive-index, optical-path-length, illuminance, luminous-efficacy]
+figures: [e3-01-opening, e3-01-predict, e3-01-shadows, e3-01-pinhole, e3-01-pinhole-blur, e3-01-romer, e3-01-io-delay, e3-01-fizeau, e3-01-fizeau-curve, e3-01-foucault, e3-01-light-times, e3-01-edge-fringes, e3-01-rays-or-waves, e3-01-visible, e3-01-fields, e3-01-square-law, e3-01-photons, e3-01-into-water, e3-01-optical-path, e3-01-n-kappa, e3-01-vlambda, e3-01-inverse-square, e3-01-lab-setup, e3-01-lab-record, e3-01-exr-shadow, e3-01-exr-michelson, e3-01-exr-window, e3-01-exr-taylor, e3-01-exr-routes, e3-01-exr-desk-lamp]
 sims: []
-data: []
-sources: [hecht2017, pedrotti2017, feynman1963, galileo1638, romer1676, huygens1690, fizeau1849, foucault1850, foucault1862, michelson1880, cgpm1983, murphy2013, newton1704, grimaldi1665, young1804, fresnel1826]
+data: [cie-vlambda]
+sources: [hecht2017, pedrotti2017, feynman1963, galileo1638, romer1676, huygens1690, fizeau1849, foucault1850, foucault1862, michelson1880, cgpm1983, murphy2013, newton1704, grimaldi1665, young1804, fresnel1826, maxwell1865, hertz1888, kopp2011, taylor1909, haynes2016, maryott1951, cie2019, bipm2019, staacks2018]

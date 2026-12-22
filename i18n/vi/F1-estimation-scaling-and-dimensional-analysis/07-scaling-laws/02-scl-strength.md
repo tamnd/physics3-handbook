@@ -1,20 +1,20 @@
 ---
 title: Độ bền và kích thước
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/02-scl-strength.md
-source_hash: "e2d7b013"
+source_hash: "b55f81ae"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Một chiếc xương, một sợi dây hay một cột bị hỏng khi lực trên mỗi đơn vị mặt cắt của nó trở nên quá lớn. Lực chia cho diện tích đó là ứng suất,
+Người khổng lồ trong truyện có hình dạng như người thường nhưng cao gấp mười lần. Đôi chân ấy có đỡ nổi thân mình không? Muốn trả lời, ta cần một con số cho biết chân chịu tải nặng đến mức nào. Chân to chịu tải dễ hơn chân nhỏ, vì mỗi xentimét vuông xương phải gánh ít hơn. Vậy ta chia lực $F$ cho diện tích mặt cắt $A$. Kết quả là ứng suất,
 $$ \sigma = \frac{F}{A} , $$ {#eq:scl-stress}
-tính bằng pascal. Một vật liệu có một độ bền, tức ứng suất tại đó nó gãy hoặc biến dạng không trở lại. Độ bền là một tính chất của vật liệu, không phải của kích thước của chi tiết.
+tính bằng pascal. Vật liệu nào cũng gãy hoặc biến dạng không trở lại ở một ứng suất nào đó, và ứng suất ấy là độ bền của nó. Độ bền là tính chất của vật liệu, không phụ thuộc chi tiết to hay nhỏ. Dây thép to chịu được lực lớn hơn dây thép nhỏ, nhưng cả hai đứt ở cùng một ứng suất.
 
 ## Ứng suất tăng theo kích thước
 
-Một vật có một hình dạng và một vật liệu mang trọng lượng của chính nó trên các chân của nó. Trọng lượng tăng theo $L^{3}$, và mặt cắt của một chân tăng theo $L^{2}$. Vậy ứng suất trong chân tăng theo
+Bây giờ cho cơ thể lớn lên mà giữ nguyên hình dạng và vật liệu. Trọng lượng tăng theo $L^{3}$, nhưng mặt cắt của chân chỉ tăng theo $L^{2}$. Vậy ứng suất trong chân tăng theo
 $$ \sigma \propto \frac{L^{3}}{L^{2}} = L . $$ {#eq:scl-stress-size}
-Định luật đúng cho tỉ lệ đẳng cự trong một vật liệu, dưới cùng một trọng lực, và với cùng một kiểu tải. Một vật cao gấp đôi có ứng suất gấp đôi trong xương của nó. Độ bền của xương không thay đổi theo kích thước, nên khoảng cách đến lúc gãy nhỏ đi khi vật lớn lên (@fig:scl-stress-size).
+Cơ thể cao gấp đôi thì ứng suất trong xương cũng gấp đôi. Bản thân xương không bền hơn trước, nên cơ thể càng lớn càng gần đến lúc gãy xương (@fig:scl-stress-size). Định luật đúng cho tỉ lệ đẳng cự với cùng một vật liệu, trong cùng một trọng trường và với cùng một kiểu tải.
 
 ::: figure fig:scl-stress-size {fig=f1-07-stress-size width=1}
 Ứng suất trong xương đùi của một người đứng trên một chân, đổi tỉ lệ sang các chiều cao khác với cùng hình dạng, trên các trục logarit. Đường nét đứt là ước lượng của Haldane cho ứng suất tại đó xương gãy. Các thí nghiệm trên xương đặc cho một độ bền cao hơn nhiều. Các chấm đánh dấu người và người khổng lồ của @ex:scl-giant.
@@ -30,15 +30,15 @@ Một người có khối lượng 70 kg đứng trên một chân. Thành xươ
 *Ý nghĩa.* Haldane kể câu chuyện này về hai người khổng lồ cao gấp 10 lần một người [@haldane1926]. Mỗi đơn vị diện tích xương của họ mang trọng lượng gấp 10 lần. Ông ghi nhận rằng một xương đùi người gãy dưới khoảng 10 lần trọng lượng của cơ thể. Vậy những người khổng lồ đó sẽ gãy xương đùi ở mỗi bước đi.
 :::
 
-Theo ước lượng của Haldane, xương gãy ở ứng suất gấp 10 lần ứng suất khi đứng, tức ở 17 MPa. Đây không phải là độ bền của xương. Trong các thí nghiệm, các mẩu nhỏ của xương đặc ở đùi người, bị nén dọc theo xương, gãy ở khoảng 150 MPa đến 205 MPa [@morgan2018]. Giá trị này lớn hơn khoảng 10 lần. Hai giá trị khác nhau vì một xương chân khi dùng không phải là một cột chỉ mang trọng lượng. Khi một người đi hoặc chạy, các cú va chạm và các cơ đẩy lên xương và uốn nó, nên ứng suất trong thành xương lớn hơn nhiều so với trọng lượng chia cho diện tích. Những người khổng lồ vẫn gãy xương đùi, vì ứng suất từ mỗi kiểu tải tăng theo $L$ theo @eq:scl-stress-size.
+Cần hiểu con số của Haldane cho đúng. Theo ước lượng của ông, xương gãy khi ứng suất gấp 10 lần lúc đứng, tức ở 17 MPa. Nhưng trong các thí nghiệm, những mẩu xương đặc nhỏ lấy từ đùi người, bị nén dọc theo xương, chịu được đến khoảng 150 MPa đến 205 MPa [@morgan2018]. Như vậy là gấp khoảng mười lần. Vì sao hai con số lại xa nhau đến thế? Chân đang hoạt động không phải là một cây cột chỉ đỡ trọng lượng. Khi bạn đi hay chạy, các cú va chạm và các cơ ép lên xương và uốn nó. Khi đó ứng suất trong thành xương lớn hơn nhiều so với trọng lượng chia cho diện tích. Điều này không cứu được người khổng lồ, vì theo @eq:scl-stress-size, ứng suất do mỗi kiểu tải đều tăng theo $L$.
 
-Các động vật thật làm tốt hơn định luật đơn giản này. Biewener đo ứng suất trong xương chân của các loài thú từ 0,1 kg đến 300 kg khi vận động mạnh [@biewener1989]. Ứng suất cực đại không phụ thuộc vào kích thước, và xương có hệ số an toàn từ 2 đến 4 ở tất cả các loài. Với một xương đùi người có độ bền của các thí nghiệm ở trên, một hệ số an toàn từ 2 đến 4 nghĩa là ứng suất cực đại khoảng 40 MPa đến 100 MPa khi vận động mạnh. Giá trị này gấp 20 đến 60 lần ứng suất của một người đứng trên một chân. Các loài thú lớn đứng và chạy với chân thẳng hơn. Khi đó lực của mặt đất đi qua gần các khớp hơn, và cơ và xương mang lực nhỏ hơn. Một sự thay đổi hình dạng, không phải một vật liệu bền hơn, cứu động vật lớn.
+Nếu ứng suất tăng theo kích thước, làm sao con ngựa chạy được? Biewener đo ứng suất trong xương chân của các loài thú từ 0,1 kg đến 300 kg khi vận động mạnh [@biewener1989]. Ứng suất cực đại không tăng theo kích thước. Ở mọi loài, xương chịu được gấp 2 đến 4 lần ứng suất cực đại đó rồi mới gãy. Tỉ số này là hệ số an toàn. Các loài thú lớn có được nó nhờ tư thế: chúng đứng và chạy với chân thẳng hơn. Khi đó lực của mặt đất đi qua gần các khớp hơn, nên cơ và xương chịu lực nhỏ hơn. Chính sự thay đổi hình dạng, chứ không phải vật liệu bền hơn, đã cứu các loài thú lớn.
 
-Một người có một hình dạng cố định có hệ số an toàn từ 2 đến 4 khi vận động mạnh. Theo @eq:scl-stress-size, một người lớn hơn từ 2 đến 4 lần với cùng hình dạng và tư thế sẽ có hệ số an toàn bằng 1, và xương sẽ gãy khi vận động mạnh.
+Người khổng lồ không có lợi thế đó, vì vẫn giữ hình dạng và tư thế của người thường. Lấy độ bền đo được ở trên và hệ số an toàn từ 2 đến 4 khi vận động mạnh. Khi đó ứng suất cực đại trong xương đùi của bạn là khoảng 40 MPa đến 100 MPa. Giá trị này gấp 20 đến 60 lần ứng suất khi bạn đứng trên một chân. Theo @eq:scl-stress-size, một người chỉ cần lớn hơn 2 đến 4 lần là dùng hết phần dự trữ này, và xương sẽ gãy khi vận động mạnh. Người khổng lồ lớn gấp mười lần thì đã vượt xa kích thước đó.
 
 ## Những chiếc xương của Galileo
 
-Galileo vẽ một chiếc xương và một chiếc xương dài hơn 3 lần làm cùng việc đó cho một động vật lớn hơn 3 lần [@galilei1914]. Để có cùng ứng suất, mặt cắt phải tăng theo trọng lượng, nên $d^{2} \propto L^{3}$ với một đường kính $d$, và
+Xương của người khổng lồ phải to đến mức nào? Galileo đặt câu hỏi này cho một con vật lớn gấp 3 lần, và ông vẽ luôn câu trả lời: một chiếc xương nhỏ, bên cạnh là chiếc xương dài gấp 3 lần làm cùng việc đó trong con vật lớn [@galilei1914]. Để ứng suất không đổi, mặt cắt phải tăng theo trọng lượng, nên $d^{2} \propto L^{3}$ với đường kính $d$, và
 $$ d \propto L^{3/2} . $$ {#eq:scl-bone}
 Một chiếc xương dài hơn 3 lần phải dày hơn $3^{3/2} = 5.2$ lần, không phải 3 lần (@fig:scl-galileo-bones). Khi đó tỉ số giữa độ dày và chiều dài của nó lớn hơn $\sqrt{3} = 1.7$ lần so với chiếc xương nhỏ. Chiếc xương lớn trông nặng nề và thô so với chiều dài của nó, như Galileo đã nói.
 
@@ -48,7 +48,7 @@ Hai chiếc xương của Galileo, vẽ lại. Bên trái: một chiếc xương
 
 ## Một cột có thể cao đến đâu?
 
-Một cột có chiều cao $h$ và một mặt cắt mang trọng lượng của chính nó. Ứng suất tại chân cột là trọng lượng chia cho diện tích, $\rho g h$. Cột vỡ khi ứng suất này bằng độ bền $\sigma_\text{max}$ của vật liệu, nên chiều cao của nó nhiều nhất là
+Hãy xếp đá chồng lên đá thành một cột thẳng. Đến một độ cao nào đó, trọng lượng của cột sẽ nghiền vỡ đá ở chân cột. Để tìm độ cao này, xét một cột cao $h$ có mặt cắt như nhau từ chân đến đỉnh. Ứng suất tại chân cột là trọng lượng chia cho diện tích, $\rho g h$. Cột vỡ khi ứng suất này bằng độ bền $\sigma_\text{max}$ của vật liệu, nên cột chỉ có thể cao nhất là
 $$ h_\text{max} = \frac{\sigma_\text{max}}{\rho g} . $$ {#eq:scl-column}
 Với đá granit có $\sigma_\text{max} = \qty{200}{MPa}$ và $\rho = \qty{2700}{kg/m^3}$, $h_\text{max} = \qty{7.6}{km}$. Định luật đúng cho một cột không bị uốn. Một cột mảnh bị uốn sang bên và đổ rất lâu trước khi chân của nó bị nghiền vỡ. Một cột rộng hơn ở chân có thể cao hơn, vì mỗi tầng chỉ mang trọng lượng phía trên nó trên diện tích của chính nó.
 
@@ -56,7 +56,7 @@ Với gỗ, có độ bền khoảng 40 MPa dọc theo thớ và $\rho = \qty{50
 
 ## Các kỉ lục cử tạ
 
-Lực của một cơ tăng theo mặt cắt của nó, giống như một sợi dây. Gọi $M$ là khối lượng của cơ thể. Với các vận động viên cử tạ có một hình dạng, lực của các cơ và khối lượng mà họ nâng được phải tăng theo $L^{2}$, tức theo $M^{2/3}$. Một vận động viên nặng hơn nâng được nhiều hơn, nhưng ít hơn cho mỗi kilôgam của cơ thể. Đây là con chó nhỏ của Galileo mang được hai hoặc ba con chó cỡ của nó, so với con ngựa không mang nổi một con ngựa [@galilei1914].
+Định luật về độ bền có đúng với con người không? Cử tạ là một phép thử tốt, vì những người có tầm vóc rất khác nhau cùng thực hiện một động tác với toàn bộ sức lực. Lực của cơ tăng theo mặt cắt của nó, giống như ở sợi dây. Vậy nếu các vận động viên có cùng hình dạng, khối lượng mà họ nâng được phải tăng theo $L^{2}$, tức theo $M^{2/3}$, với $M$ là khối lượng cơ thể. Người nặng hơn nâng được nhiều hơn, nhưng tính trên mỗi kilôgam cơ thể thì ít hơn. Galileo thấy điều tương tự ở loài vật: con chó nhỏ mang được hai, ba con chó cỡ nó, còn con ngựa không mang nổi dù chỉ một con ngựa [@galilei1914].
 
 Liên đoàn Cử tạ Quốc tế (IWF) tổ chức các cuộc thi theo các hạng cân của cơ thể. Bộ dữ liệu `iwf-records` có các kỉ lục thế giới của tổng cử trong các hạng cân từ 2018 đến 2025 [@iwf2025]. Tổng cử là tổng của hai bài cử. @fig:scl-records cho các kỉ lục theo giới hạn trên của mỗi hạng cân.
 
