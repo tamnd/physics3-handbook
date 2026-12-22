@@ -7,6 +7,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - F4 "Mathematical Methods for Physics II" (en, vi) (#667): the plan `docs/plan/volumes/F4.md` (13 chapters in four parts, with budgets, figures, labs, sources and Lean targets), the volume skeleton (volume.yaml, front and back matter, the chapter graph) and chapter 1, "Analytic functions", part 1: functions as maps ($z^2$, $1/z$, $e^z$, the branch cut of $\ln z$ and the two branches of $\sqrt{z}$), the complex derivative with the Cauchy-Riemann equations and the turn and stretch of a small square, and harmonic pairs with the complex potential of a line charge and of a pair of line charges, with 15 figures, exercises and solutions.
+- F4 chapter 1, "Analytic functions", part 2 (en, vi) (#678): flows in the plane (uniform flow, source, vortex, the cylinder with Bernoulli's pressure, circulation and lift), conformal maps (the corner flow and the Joukowski map from circle to plate, ellipse and wing), fields at edges and in gaps (the corner law, the charged strip, the coaxial cable through $\ln z$), the lab "A potential on paper" with pencil graphite, and six misconceptions, with 8 figures, 7 exercises and solutions; the chapter budget is 38 pages by the #390 rule.
 
 ## [0.1.9] - 2026-12-22
 
