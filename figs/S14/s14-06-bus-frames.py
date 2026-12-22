@@ -4,7 +4,7 @@ Rows at t = 0, 0.5 s and 1.0 s (BUS_TS). (a) The frame of the road: the bus at b
 arrows for the velocity of the bus (above the roof, ink) and of the cart (accent). The dotted line through the cart is
 straight: equal steps in equal times. (b) The frame of the bus: the bus stands still and the cart moves forward from
 the middle by 0, 0.375 and 1.5 m, with its velocity relative to the bus (0, 1.5 and 3.0 m/s); the dotted line bends.
-To scale in metres, but the cart is drawn larger than a real toy (1.0 m by 0.45 m) so that it shows. Velocities:
+To scale in metres, but the cart is drawn larger than a real toy (1.4 m by 0.6 m) so that it shows. Velocities:
 KV metres of arrow for each m/s.
 """
 
@@ -14,9 +14,9 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 H = 3.0             # the height of the bus
-ROW = 4.6           # the distance between the rows
-KV = 0.28           # metres of arrow for each m/s
-CW, CH = 1.0, 0.45  # the cart, drawn larger than a real toy
+ROW = 5.6           # the distance between the rows
+KV = 0.25           # metres of arrow for each m/s
+CW, CH = 1.4, 0.6   # the cart, drawn larger than a real toy
 
 ALT = ("Two panels, each with three rows at the times 0, 0.5 s and 1.0 s, a bus that brakes with a toy cart on its "
        "floor. (a) Seen from the road: the bus moves to the right by smaller and smaller steps, and its velocity arrow "
@@ -27,10 +27,10 @@ ALT = ("Two panels, each with three rows at the times 0, 0.5 s and 1.0 s, a bus 
 
 def toy(c, x, floor):
     """The cart with its rear at x on the floor."""
-    r = 0.12
+    r = 0.16
     c.path([(x, floor + 2 * r), (x + CW, floor + 2 * r), (x + CW, floor + CH), (x, floor + CH)], color="ink",
            width=style.CTRL, closed=True, fill="accent!25")
-    for xx in (x + 0.22, x + CW - 0.22):
+    for xx in (x + 0.3, x + CW - 0.3):
         c.circle((xx, floor + r), r, color="ink", width=style.CTRL, fill="white")
 
 
@@ -46,7 +46,7 @@ def row(c, y, x_bus, x_cart, v_bus, v_cart, road):
         p = x_cart + CW / 2 + 0.15
         open_arrow(c, (p, floor + 0.3), (p + KV * v_cart, floor + 0.3), w=0.12, head=min(0.7, 0.6 * KV * v_cart))
     if v_bus > 0:
-        open_arrow(c, (x_bus + 0.5, y + H + 0.95), (x_bus + 0.5 + KV * v_bus, y + H + 0.95), color="ink", w=0.12,
+        open_arrow(c, (x_bus + 0.5, y + H + 1.3), (x_bus + 0.5 + KV * v_bus, y + H + 1.3), color="ink", w=0.12,
                    head=0.7)
     return floor
 
