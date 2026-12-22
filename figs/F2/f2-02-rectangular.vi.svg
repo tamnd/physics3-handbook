@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.3pt" height="129.23pt" viewBox="0 0 292.3 129.23">
 <!-- figure f2-02-rectangular from figs/F2/f2-02-rectangular.py, function rectangular; fig:ins-rectangular -->
-<metadata id="m3-figure">{"name": "f2-02-rectangular", "source": "figs/F2/f2-02-rectangular.py", "function": "rectangular", "labels": ["fig:ins-rectangular"], "sha256": "677d5cab699c8d49f2c4cf2e520ed6ab8b0e93dc228f1a645f4b6f566ceb3ec2", "alt": "A rectangle on a horizontal axis x, from r - a to r + a, with the height 1/(2a) marked on the vertical axis p(x). The band from r - u to r + u inside the rectangle is shaded and labelled 57.7%. Below the axis, a double arrow from r - 2u to r + 2u, wider than the rectangle at both ends, is labelled r ± 2u, 100%."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-rectangular", "source": "figs/F2/f2-02-rectangular.py", "function": "rectangular", "labels": ["fig:ins-rectangular"], "sha256": "677d5cab699c8d49f2c4cf2e520ed6ab8b0e93dc228f1a645f4b6f566ceb3ec2", "sidecar": "78ac11965b8becd24e327a9829bee77329774193b307d63f6c01f8220e7327d1", "alt": "A rectangle on a horizontal axis x, from r - a to r + a, with the height 1/(2a) marked on the vertical axis p(x). The band from r - u to r + u inside the rectangle is shaded and labelled 57.7%. Below the axis, a double arrow from r - 2u to r + 2u, wider than the rectangle at both ends, is labelled r ± 2u, 100%."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

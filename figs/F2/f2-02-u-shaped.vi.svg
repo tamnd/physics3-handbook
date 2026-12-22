@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.62pt" height="139.2pt" viewBox="0 0 356.62 139.2">
 <!-- figure f2-02-u-shaped from figs/F2/f2-02-u-shaped.py, function u_shaped; fig:ins-u-shaped -->
-<metadata id="m3-figure">{"name": "f2-02-u-shaped", "source": "figs/F2/f2-02-u-shaped.py", "function": "u_shaped", "labels": ["fig:ins-u-shaped"], "sha256": "e340807884c91cf93253718a55f4f44831027c1e8e89b1cb015615d1fad241b4", "alt": "Two graphs. (a) The temperature in degrees Celsius, from 19 to 21, against time: a sine wave over three periods between 19 and 21, with 40 dots on it, most of them near the tops and bottoms of the wave. (b) The density of the readings against the temperature from 19 to 21 degrees Celsius: a U-shaped curve, lowest at 20 and rising steeply at 19 and 21, with the band between 20 - u and 20 + u shaded and labelled u = 0.71 K."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-u-shaped", "source": "figs/F2/f2-02-u-shaped.py", "function": "u_shaped", "labels": ["fig:ins-u-shaped"], "sha256": "e340807884c91cf93253718a55f4f44831027c1e8e89b1cb015615d1fad241b4", "sidecar": "ff6bba942ed8df0b04f23ad2520263aef827f7980aaed197a0d1fe1adca3f041", "alt": "Two graphs. (a) The temperature in degrees Celsius, from 19 to 21, against time: a sine wave over three periods between 19 and 21, with 40 dots on it, most of them near the tops and bottoms of the wave. (b) The density of the readings against the temperature from 19 to 21 degrees Celsius: a U-shaped curve, lowest at 20 and rising steeply at 19 and 21, with the band between 20 - u and 20 + u shaded and labelled u = 0.71 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

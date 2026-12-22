@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.16pt" height="120.72pt" viewBox="0 0 330.16 120.72">
 <!-- figure f2-02-triangular-sum from figs/F2/f2-02-triangular-sum.py, function triangular_sum; fig:ins-triangle -->
-<metadata id="m3-figure">{"name": "f2-02-triangular-sum", "source": "figs/F2/f2-02-triangular-sum.py", "function": "triangular_sum", "labels": ["fig:ins-triangle"], "sha256": "f78b229dabf564f1fd5e40d9d8e26f34e3d3d9b94b5825779b2c8b3bcb81ab1c", "alt": "Two graphs at one scale, against the error in millimetres from -1 to 1. (a) A rectangle from -0.5 to 0.5 with the height 1 per millimetre, labelled each end. (b) A histogram of 20 bars, labelled 10 000 simulated pairs, highest near 0 and falling off evenly to zero at -1 and +1, with a triangle drawn over it that has its peak of 1 per millimetre at 0 and its feet at -1 and +1."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-triangular-sum", "source": "figs/F2/f2-02-triangular-sum.py", "function": "triangular_sum", "labels": ["fig:ins-triangle"], "sha256": "f78b229dabf564f1fd5e40d9d8e26f34e3d3d9b94b5825779b2c8b3bcb81ab1c", "sidecar": "5bb4a3d8344f7cbfd1939bd4bd52f3c8c4551e2eb098185ab6b271b231b58e36", "alt": "Two graphs at one scale, against the error in millimetres from -1 to 1. (a) A rectangle from -0.5 to 0.5 with the height 1 per millimetre, labelled each end. (b) A histogram of 20 bars, labelled 10 000 simulated pairs, highest near 0 and falling off evenly to zero at -1 and +1, with a triangle drawn over it that has its peak of 1 per millimetre at 0 and its feet at -1 and +1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

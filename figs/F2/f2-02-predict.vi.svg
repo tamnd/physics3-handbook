@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.69pt" height="104.88pt" viewBox="0 0 364.69 104.88">
 <!-- figure f2-02-predict from figs/F2/f2-02-predict.py, function predict; fig:ins-predict -->
-<metadata id="m3-figure">{"name": "f2-02-predict", "source": "figs/F2/f2-02-predict.py", "function": "predict", "labels": ["fig:ins-predict"], "sha256": "bfba4d1782e6d19a3829fab49f5963c78ff78a0989d0404fc3f5e62af7ad5058", "alt": "Three panels. (a) A ruler with a mark at each millimetre and the numbers 20 to 26, and a block lying on it whose right edge is between the marks for 23 and 24. (b) A digital thermometer with a probe; its display shows 21.4 °C. (c) A round stopwatch with a button on top; its display shows 9.87 s."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-predict", "source": "figs/F2/f2-02-predict.py", "function": "predict", "labels": ["fig:ins-predict"], "sha256": "bfba4d1782e6d19a3829fab49f5963c78ff78a0989d0404fc3f5e62af7ad5058", "sidecar": "1ce990aaaf41d73a72000b5944a5370d7ef206cc478b9f8eb94e47d17434dbb3", "alt": "Three panels. (a) A ruler with a mark at each millimetre and the numbers 20 to 26, and a block lying on it whose right edge is between the marks for 23 and 24. (b) A digital thermometer with a probe; its display shows 21.4 °C. (c) A round stopwatch with a button on top; its display shows 9.87 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

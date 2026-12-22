@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.19pt" height="179.29pt" viewBox="0 0 316.19 179.29">
 <!-- figure f2-02-shapes from figs/F2/f2-02-shapes.py, function shapes; fig:ins-shapes -->
-<metadata id="m3-figure">{"name": "f2-02-shapes", "source": "figs/F2/f2-02-shapes.py", "function": "shapes", "labels": ["fig:ins-shapes"], "sha256": "c0c04d6f25165a061a1873451e397c0bf29293f3174246d63d3af171eaa22528", "alt": "Four graphs at one scale, each against x from -a to a with 0 in the middle. Rectangular: a flat top from -a to a, labelled u = 0.577a. Triangular: a peak at 0 falling to zero at -a and a, labelled u = 0.408a. U-shaped: lowest at 0 and rising steeply at -a and a, labelled u = 0.707a. Normal: a bell centred on 0, nearly zero at -a and a, labelled u = a/3. On each, the band from -u to u under the curve is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-shapes", "source": "figs/F2/f2-02-shapes.py", "function": "shapes", "labels": ["fig:ins-shapes"], "sha256": "c0c04d6f25165a061a1873451e397c0bf29293f3174246d63d3af171eaa22528", "sidecar": "3ab8873d395a2335e33d563180077b374049fe65a88416f02ea7554d222cee0f", "alt": "Four graphs at one scale, each against x from -a to a with 0 in the middle. Rectangular: a flat top from -a to a, labelled u = 0.577a. Triangular: a peak at 0 falling to zero at -a and a, labelled u = 0.408a. U-shaped: lowest at 0 and rising steeply at -a and a, labelled u = 0.707a. Normal: a bell centred on 0, nearly zero at -a and a, labelled u = a/3. On each, the band from -u to u under the curve is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
