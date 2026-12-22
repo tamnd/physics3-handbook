@@ -1,0 +1,9 @@
+id,source,method,quantity,value,uncertainty,ur_printed,h_J_s,u_h_J_s
+NIST-15,Schlamminger et al 2015,Kibble balance,h,6.6260693600e-34,3.80e-41,5.7e-8,6.6260693600e-34,3.80e-41
+NRC-17,Wood et al 2017,Kibble balance,h,6.6260701330e-34,6.00e-42,9.1e-9,6.6260701330e-34,6.00e-42
+NIST-17,Haddad et al 2017,Kibble balance,h,6.6260699340e-34,8.80e-42,1.3e-8,6.6260699340e-34,8.80e-42
+LNE-17,Thomas et al 2017,Kibble balance,h,6.6260704000e-34,3.80e-41,5.7e-8,6.6260704000e-34,3.80e-41
+IAC-11,Azuma et al 2015,XRCD,N_A,6.0221409500e+23,1.80e+16,3.0e-8,6.6260699409e-34,1.98e-41
+IAC-15,Azuma et al 2015,XRCD,N_A,6.0221407000e+23,1.20e+16,2.0e-8,6.6260702160e-34,1.32e-41
+IAC-17,Bartl et al 2017,XRCD,N_A,6.0221405260e+23,7.00e+15,1.2e-8,6.6260704075e-34,7.70e-42
+NMIJ-17,Kuramoto et al 2017,XRCD,N_A,6.0221407800e+23,1.50e+16,2.4e-8,6.6260701280e-34,1.65e-41

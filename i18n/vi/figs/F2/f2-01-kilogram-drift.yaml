@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-01-kilogram-drift.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'prototype': 'mẫu gốc'
+'mean of the copies': 'trung bình các bản sao'
+'spread': 'độ phân tán'
+'A sketch, not data': 'Một phác họa, không phải dữ liệu'
+'A sketch, not data. A plot of the mass of the copies of the kilogram minus the mass of the prototype, in micrograms, against the year, from 1880 to 2000, with ticks at the comparisons of 1889, 1946 and 1991. A dashed line at zero is the prototype. A line rises from zero in 1889 to about 50 micrograms in 1991, inside a grey band that widens from nothing in 1889 to about 25 micrograms on each side in 1991.': 'Một phác họa, không phải dữ liệu. Một đồ thị của khối lượng các bản sao của kilôgam trừ khối lượng của mẫu gốc, tính bằng micrôgam, theo năm, từ 1880 đến 2000, với các vạch tại các lần so sánh năm 1889, 1946 và 1991. Một đường nét đứt tại số không là mẫu gốc. Một đường đi lên từ số không năm 1889 tới khoảng 50 micrôgam năm 1991, nằm trong một dải xám rộng dần từ không năm 1889 tới khoảng 25 micrôgam mỗi bên năm 1991.'

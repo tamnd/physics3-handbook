@@ -1,0 +1,61 @@
+# F2, chapter 1, fig:msr-compatible. Two independent results x1 = 0 and x2 = d with the standard uncertainties u1 and
+# u2, and their difference with u(d) = sqrt(u1^2 + u2^2) (eq:msr-u-difference). The results are compatible when
+# |d| <= 2 u(d) (eq:msr-compatible). At the start values, d = 4 and u1 = u2 = 2.5, the picture is panel (a) of the
+# still picture figs/F2/f2-01-compatible.py; d = 4 and u1 = u2 = 1 is its panel (b).
+inputs:
+  - key: d
+    label:
+      en: "Difference of the results, <var>d</var> = <var>x</var><sub>2</sub> − <var>x</var><sub>1</sub>"
+      vi: "Hiệu của hai kết quả, <var>d</var> = <var>x</var><sub>2</sub> − <var>x</var><sub>1</sub>"
+    min: 0
+    max: 8
+    step: 0.1
+    start: 4
+  - key: u1
+    label:
+      en: "Standard uncertainty of <var>x</var><sub>1</sub>, <var>u</var><sub>1</sub>"
+      vi: "Độ bất định chuẩn của <var>x</var><sub>1</sub>, <var>u</var><sub>1</sub>"
+    min: 0.2
+    max: 3.5
+    step: 0.1
+    start: 2.5
+  - key: u2
+    label:
+      en: "Standard uncertainty of <var>x</var><sub>2</sub>, <var>u</var><sub>2</sub>"
+      vi: "Độ bất định chuẩn của <var>x</var><sub>2</sub>, <var>u</var><sub>2</sub>"
+    min: 0.2
+    max: 3.5
+    step: 0.1
+    start: 2.5
+readout:
+  - key: ud
+    label: "<var>u</var>(<var>d</var>)"
+    unit: ""
+    digits: 2
+  - key: ratio
+    label: "|<var>d</var>|/<var>u</var>(<var>d</var>)"
+    unit: ""
+    digits: 2
+say:
+  compatible:
+    en: "|d| = {ad} is not more than 2u(d) = {lim}: the two results are compatible. The difference is {ratio} times its standard uncertainty."
+    vi: "|d| = {ad} không lớn hơn 2u(d) = {lim}: hai kết quả tương thích. Hiệu bằng {ratio} lần độ bất định chuẩn của nó."
+  conflict:
+    en: "|d| = {ad} is more than 2u(d) = {lim}: the two results are not compatible. The difference is {ratio} times its standard uncertainty, a signal to look for a cause."
+    vi: "|d| = {ad} lớn hơn 2u(d) = {lim}: hai kết quả không tương thích. Hiệu bằng {ratio} lần độ bất định chuẩn của nó, một tín hiệu để đi tìm nguyên nhân."
+checks:
+  # panel (a): u(d) = sqrt(2.5^2 + 2.5^2) = 3.5355, |d|/u(d) = 1.1314
+  - in: {}
+    out: {ud: 3.5355339059327378, ratio: 1.131370849898476, lim: 7.0710678118654755, say: compatible}
+  # panel (b): u(d) = sqrt(2) = 1.4142, |d|/u(d) = 2.8284
+  - in: {u1: 1, u2: 1}
+    out: {ud: 1.4142135623730951, ratio: 2.8284271247461903, lim: 2.8284271247461903, say: conflict}
+  # ex:msr-three-scales: 497 g and 503 g, each with 3 g: u(d) = 4.24 g, the ratio 1.41
+  - in: {d: 6, u1: 3, u2: 3}
+    out: {ud: 4.242640687119285, ratio: 1.414213562373095, lim: 8.48528137423857, say: compatible}
+  # the check of the section, question 2: 250.4(2) g and 250.9(2) g, d = 0.5 g, u(d) = 0.28 g, the ratio 1.77
+  - in: {d: 0.5, u1: 0.2, u2: 0.2}
+    out: {ud: 0.28284271247461906, ratio: 1.7677669529663684, say: compatible}
+  # equal results: the ratio is 0
+  - in: {d: 0}
+    out: {ratio: 0, say: compatible}

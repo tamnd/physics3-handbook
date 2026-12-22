@@ -15,6 +15,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Fixed
 
 - The Vietnamese text of S14 chapter 1 writes the unit kelvin as "kelvin", by the rule of the unit names in WRITER.md, in place of "kenvin" (I007 of phb v0.1.7). Part of #44.
+- F2 chapter 1, "Why measure" (en, vi): eight sections on the measurand and the result, error and uncertainty, the SI and its seven defining constants, the kilogram from the Planck constant, traceability, g from a phone, the lab `lab:msr-scale-check` (a kitchen scale against coins, with simulated readings marked as such) and six misconceptions, with 8 worked examples, 7 checks, 22 exercises with their answers and solutions, a summary and notes. It has 23 figures, four of them planned as moving figures (compatible-results, kibble-balance, planck-values and traceability-ladder), the data set `data/F2/planck-2017` (the values of h that fixed the 2019 SI), the homes of 6 concepts at their sections, the quantities and the symbols of the chapter in `quantities.yaml` and `notation/registry.yaml`, the references davis2016, newell2018, quinn2012, taylor1997, hughes2010 and tcvn2009vim, the Vietnamese translation of the chapter and its figure labels, and 33 terms of measurement in the Vietnamese glossary with their sources (TCVN 6165:2009, the Vietnamese VIM; TCVN 6910-1:2001; GDPT 2018). Part of #57.
 
 ## [0.1.7] - 2026-12-22
 

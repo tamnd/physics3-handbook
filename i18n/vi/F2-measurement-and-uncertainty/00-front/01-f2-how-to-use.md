@@ -106,7 +106,7 @@ Các bài thực hành của các cuốn sách khác của năm thứ nhất dù
 
 ## Con số, đơn vị và hằng số
 
-Cuốn sách dùng đơn vị SI trong mọi chương. Các hằng số lấy từ bộ giá trị CODATA 2022 của các hằng số cơ bản [@mohr2025], và bảy hằng số định nghĩa của SI có giá trị chính xác. Một ví dụ giải mẫu mang tất cả các chữ số của mỗi bước và chỉ làm tròn kết quả mà nó in ra. Khi nó in một giá trị đã làm tròn ở giữa chừng, bước tiếp theo nói rằng nó dùng giá trị chưa làm tròn. Vì vậy khi làm lại phép tính, bạn nhận được kết quả in ra tới chữ số cuối cùng. Một kết quả có số chữ số mà độ bất định của nó cho phép, và Chương 13 đưa ra quy tắc.
+Cuốn sách dùng đơn vị SI trong mọi chương. Các hằng số lấy từ bộ giá trị CODATA 2022 của các hằng số cơ bản [@mohr2025], và bảy hằng số xác định của SI có giá trị chính xác. Một ví dụ giải mẫu mang tất cả các chữ số của mỗi bước và chỉ làm tròn kết quả mà nó in ra. Khi nó in một giá trị đã làm tròn ở giữa chừng, bước tiếp theo nói rằng nó dùng giá trị chưa làm tròn. Vì vậy khi làm lại phép tính, bạn nhận được kết quả in ra tới chữ số cuối cùng. Một kết quả có số chữ số mà độ bất định của nó cho phép, và Chương 13 đưa ra quy tắc.
 
 ## Kí hiệu
 

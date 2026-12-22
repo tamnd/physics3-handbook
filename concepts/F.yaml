@@ -272,42 +272,48 @@
 - id: measurand
   term:
     en: measurand
+    vi: đại lượng đo
   forms:
     en: [measurands]
-  home: F2/01-why-measure
+  home: F2/01-why-measure/01-msr-measurement
   prerequisites: []
 - id: measurement-result
   term:
     en: measurement result
+    vi: kết quả đo
   forms:
     en: [measurement results, result of a measurement]
-  home: F2/01-why-measure
+  home: F2/01-why-measure/01-msr-measurement
   prerequisites: [measurand]
 - id: measurement-error
   term:
     en: measurement error
+    vi: sai số đo
   forms:
     en: [measurement errors, error of measurement]
-  home: F2/01-why-measure
+  home: F2/01-why-measure/02-msr-error-uncertainty
   prerequisites: [measurand, measurement-result]
 - id: measurement-uncertainty-f2
   term:
     en: measurement uncertainty
+    vi: độ bất định
   forms:
     en: [uncertainty of measurement]
-  home: F2/01-why-measure
+  home: F2/01-why-measure/02-msr-error-uncertainty
   prerequisites: [measurement-result]
 - id: si-defining-constant
   term:
     en: defining constant
+    vi: hằng số xác định
   forms:
     en: [defining constants, defining constant of the SI, defining constants of the SI]
-  home: F2/01-why-measure
+  home: F2/01-why-measure/03-msr-si
   prerequisites: []
 - id: metrological-traceability
   term:
     en: metrological traceability
-  home: F2/01-why-measure
+    vi: liên kết chuẩn đo lường
+  home: F2/01-why-measure/05-msr-traceability
   prerequisites: [measurement-result, measurement-uncertainty-f2]
 - id: instrument-resolution
   term:
