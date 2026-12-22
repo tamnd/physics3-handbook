@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-10-lines.py in Vietnamese.
+'(a)~one answer': '(a)~một nghiệm'
+'(b)~no answer': '(b)~không có nghiệm'
+'(c)~a line of answers': '(c)~một đường thẳng nghiệm'
+'Three small graphs, each with the axes x and y from 0 to 3. (a) Two lines cross: one falls and one rises, and they meet at a dot at the point 2, 1, marked one answer. (b) Two parallel falling lines that never meet, marked 0 equals 1. (c) Two equations that give the same falling line, drawn one on the other, marked 0 equals 0.': 'Ba đồ thị nhỏ, mỗi đồ thị có các trục x và y từ 0 đến 3. (a) Hai đường thẳng cắt nhau: một đường đi xuống và một đường đi lên, và chúng gặp nhau tại một chấm ở điểm 2, 1, với chú thích một nghiệm. (b) Hai đường thẳng song song đi xuống, không bao giờ gặp nhau, được ghi 0 bằng 1. (c) Hai phương trình cho cùng một đường thẳng đi xuống, vẽ chồng lên nhau, được ghi 0 bằng 0.'

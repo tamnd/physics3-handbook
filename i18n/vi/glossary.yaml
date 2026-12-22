@@ -3399,3 +3399,29 @@ entries:
     home: F1
     source: university textbooks
     note: the factor e^s by which an estimate can be off; hệ số is the word of the textbooks for a multiplying number
+  # F3, chapter 10
+  - en: loop current method
+    vi: phương pháp dòng điện vòng
+    home: F3
+    source: university textbooks
+    note: a current for each loop of a network, so that the junction rule holds by itself; also called phương pháp dòng mắt lưới
+  - en: loop current
+    vi: dòng điện vòng
+    home: F3
+    source: university textbooks
+    note: the current that goes round one loop of a network
+  - en: truss
+    vi: giàn
+    home: F3
+    source: university textbooks
+    note: a frame of straight bars joined by pins at their ends
+  - en: roller support
+    vi: gối con lăn
+    home: F3
+    source: university textbooks
+    note: a support that gives a force at right angles to its floor only
+  - en: pin support
+    vi: gối cố định
+    home: F3
+    source: university textbooks
+    note: a support that gives a force in any direction and no torque
