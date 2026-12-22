@@ -79,3 +79,35 @@ Use @eq:str-kh and ratios to the Sun, with $t_\mathrm{KH} = \qty{3.14e7}{yr}$ fo
 ::: exercise exr:str-condensed (A ball denser at the centre) {level=3 kind=derivation}
 A ball of mass $M$ and radius $R$ has the density $\rho(r) = \rho_\mathrm{c}(1 - r/R)$, highest at the centre and zero at the edge. (a) Find its mass $m(r)$ inside the radius $r$, and show that $M = \pi \rho_\mathrm{c} R^3/3$. (b) Build the ball shell by shell as in @der:str-contraction, and show that $U = -\frac{26}{35} G M^2/R$. (c) Compare the factor with $\frac{3}{5}$ for a uniform ball. For how long could the Sun shine at $L_\odot$ by shrinking to this shape, if half of $|U|$ is radiated?
 :::
+
+## Fusion in the core
+
+::: exercise exr:str-barrier-heat (Climbing the wall by heat) {level=1 kind=computation}
+Two protons must come within $\qty{2}{fm}$ to fuse, where the energy of their repulsion is $\qty{1.15e-13}{J}$ (@eq:str-coulomb-barrier). (a) At what temperature would $k_\mathrm{B} T$ equal this energy? (b) How many times hotter is that than the centre of the Sun, $\qty{1.56e7}{K}$? (c) What lets the Sun fuse hydrogen at its real temperature?
+:::
+
+::: exercise exr:str-pp-energy (The energy of a kilogram of hydrogen) {level=2 kind=computation}
+The atom of hydrogen-1 has the mass $\qty{1.00782503}{u}$ and the atom of helium-4 $\qty{4.00260325}{u}$, and $\qty{1}{u}$ is worth $\qty{931.494}{MeV}$. (a) Find the energy given out when four atoms of hydrogen become one of helium, in MeV. (b) What fraction of the mass is it? (c) Find the energy from $\qty{1}{kg}$ of hydrogen, in joules, and compare it with the $\qty{3e7}{J/kg}$ of coal.
+:::
+
+::: exercise exr:str-ms-lifetimes (Lifetimes on the main sequence) {level=2 kind=estimation}
+For stars on the main sequence the luminosity grows roughly as $L \propto M^{3.5}$. Each star burns the same fraction of its mass as the Sun, which lasts $\qty{1.05e10}{yr}$ (@ex:str-lifetime). (a) Show that the lifetime goes as $M^{-2.5}$. (b) Find the lifetimes of stars of 0.5, 2 and 10 solar masses. (c) Which of them could have formed with the first galaxies, more than 13 billion years ago, and still burn hydrogen in its core today?
+:::
+
+## Inside the Sun
+
+::: exercise exr:str-model-balance (A model in balance) {level=2 kind=data}
+Three rows of the model B16-GS98 [@vinyoles2017] give the pressure $\qty{4.434e13}{Pa}$ at $r = 0.540\,R_\odot$ and $\qty{3.926e13}{Pa}$ at $0.550\,R_\odot$. Between them, at $0.545\,R_\odot$, the mass inside is $0.9175\,M_\odot$ and the density is $\qty{862}{kg/m^3}$. The model takes $R_\odot = \qty{6.9598e8}{m}$ and $M_\odot = \qty{1.989e30}{kg}$. (a) Find $\mathrm{d}P/\mathrm{d}r$ from the two pressures. (b) Find $G m \rho / r^2$ at $0.545\,R_\odot$. (c) Does the model obey @eq:str-hydrostatic? How close?
+:::
+
+::: exercise exr:str-photon-walk (Long and short steps) {level=2 kind=computation}
+(a) How many steps does a photon need to walk out of the Sun if each step is $\qty{1}{cm}$ long, and how long does that take? (b) Repeat for a step of $\qty{0.1}{mm}$. (c) Models give about 170 000 years. What mean step does that time imply?
+:::
+
+::: exercise exr:str-homestake (Argon atoms at Homestake) {level=3 kind=estimation}
+The tank at Homestake held $\qty{615}{t}$ of tetrachloroethylene, $\mathrm{C_2Cl_4}$, of molar mass $\qty{165.8}{g/mol}$. Of the chlorine atoms, 24.2 percent are chlorine-37. The measured rate was $\qty{2.56}{SNU}$, where one solar neutrino unit is $10^{-36}$ captures for each target atom each second [@cleveland1998]. (a) How many atoms of chlorine-37 were in the tank? (b) How many atoms of argon-37 did the neutrinos make each day? (c) Argon-37 decays with a half-life of 35 days. Why did Davis not wait a year before each count?
+:::
+
+::: exercise exr:str-sno (What SNO counted) {level=1 kind=computation}
+SNO found the flux of boron-8 neutrinos $\qty{1.76e6}{cm^-2 s^-1}$ by the reaction that sees only electron neutrinos and $\qty{5.09e6}{cm^-2 s^-1}$ by the reaction that sees all kinds [@ahmad2002]. (a) What fraction of the neutrinos reach the Earth as electron neutrinos? (b) What flux arrives as the two other kinds? (c) The model predicts $\qty{5.46e6}{cm^-2 s^-1}$ with an error of 12 percent. Does the Sun make as many neutrinos as the model says?
+:::

@@ -523,21 +523,25 @@
 - id: proton-proton-chain
   term:
     en: proton-proton chain
+    vi: chuỗi proton-proton
   home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: cno-cycle
   term:
     en: CNO cycle
+    vi: chu trình CNO
   home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: main-sequence-lifetime
   term:
     en: main-sequence lifetime
+    vi: thời gian sống trên dãy chính
   home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [luminosity, proton-proton-chain]
 - id: solar-neutrino
   term:
     en: solar neutrino
+    vi: neutrino Mặt Trời
   forms:
     en: [solar neutrinos]
   home: A1/07-the-sun-as-a-star/05-str-interior
