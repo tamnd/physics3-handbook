@@ -1,12 +1,12 @@
 ---
 title: Mômen quán tính
 source: content/M1-mechanics/08-rotation/02-moment-of-inertia.md
-source_hash: "5bb501b6"
+source_hash: "e6a17dcf"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Một vật đang quay có động năng, dù khối tâm của nó có thể đứng yên. Mỗi phần của vật chuyển động trên đường tròn của nó, và mỗi phần có động năng $\tfrac12 mv^2$ theo @def:kinetic-energy. Trong mục này ta cộng các động năng đó lại. Tổng cho một đại lượng mới, mômen quán tính, cho biết việc làm thay đổi chuyển động quay của một vật khó đến mức nào.
+Tắt quạt đi, cánh quạt vẫn còn quay thêm vài giây. Trong suốt thời gian đó, ma sát và không khí lấy dần năng lượng của quạt. Vậy quạt phải có sẵn năng lượng, dù khối tâm của nó đứng yên. Năng lượng ấy nằm ở từng phần của quạt. Mỗi phần chuyển động trên đường tròn của mình, và có động năng $\tfrac12 mv^2$ theo @def:kinetic-energy. Trong mục này ta cộng các động năng đó lại. Tổng cho ta một đại lượng mới, mômen quán tính, cho biết làm thay đổi chuyển động quay của một vật khó đến mức nào.
 
 ## Động năng của một vật quay
 
@@ -28,9 +28,9 @@ $$ I = \sum_i m_i r_i^2 . $$ {#eq:moment-of-inertia}
 
 Với @def:moment-of-inertia, động năng của một vật quay quanh một trục cố định là
 $$ K = \tfrac12 I\omega^2 . $$ {#eq:rotational-kinetic-energy}
-Ta gọi nó là **động năng quay**. Đây không phải là một dạng năng lượng mới. Nó là tổng các động năng $\tfrac12 mv^2$ của các phần, được viết bằng vận tốc góc thay cho các tốc độ. So sánh @eq:rotational-kinetic-energy với $K = \tfrac12 mv^2$. Vận tốc góc $\omega$ thay cho $v$, và $I$ thay cho $m$. Khối lượng cho biết một vật có bao nhiêu năng lượng ở một tốc độ cho trước. Mômen quán tính cho biết vật có bao nhiêu năng lượng ở một tốc độ quay cho trước.
+Ta gọi nó là **động năng quay**. Đây không phải là một dạng năng lượng mới. Nó là tổng các động năng $\tfrac12 mv^2$ của các phần, được viết bằng vận tốc góc thay cho các tốc độ. So sánh @eq:rotational-kinetic-energy với $K = \tfrac12 mv^2$. Vận tốc góc $\omega$ thay cho $v$, và $I$ thay cho $m$. Khối lượng cho biết vật có bao nhiêu năng lượng khi chuyển động với một tốc độ cho trước. Mômen quán tính cho biết vật có bao nhiêu năng lượng khi quay với một tốc độ góc cho trước.
 
-Mômen quán tính không chỉ phụ thuộc vào khối lượng. Nó phụ thuộc vào vị trí của khối lượng. Một phần ở xa trục gấp đôi đóng góp vào $I$ gấp bốn lần. @fig:ring-vs-disc-energy so sánh một vành mỏng và một đĩa phẳng có cùng khối lượng và cùng bán kính. Ở vành, toàn bộ khối lượng nằm trên chu vi, nên $I = MR^2$. Ở đĩa, phần lớn khối lượng ở gần trục, và dưới đây ta tìm được $I = \tfrac12 MR^2$. Với cùng $\omega$, vành có động năng gấp đôi đĩa.
+Chỉ biết khối lượng thì chưa tìm được mômen quán tính: bạn còn phải biết khối lượng nằm ở đâu. Một phần ở xa trục gấp đôi thì chuyển động nhanh gấp đôi. Vì thế động năng của nó lớn gấp bốn, và nó đóng góp vào $I$ gấp bốn lần. @fig:ring-vs-disc-energy so sánh một vành mỏng và một đĩa phẳng có cùng khối lượng và cùng bán kính. Ở vành, toàn bộ khối lượng nằm trên chu vi, nên $I = MR^2$. Ở đĩa, phần lớn khối lượng ở gần trục, và dưới đây ta tìm được $I = \tfrac12 MR^2$. Với cùng $\omega$, vành có động năng gấp đôi đĩa.
 
 ::: figure fig:ring-vs-disc-energy {fig=m1-08-ring-vs-disc-energy width=0.85}
 Một vành mỏng và một đĩa có cùng khối lượng $M$ và bán kính $R$ quay với cùng vận tốc góc. Mọi điểm của vành chuyển động với tốc độ $\omega R$; các điểm của đĩa chuyển động chậm dần khi càng gần tâm. Các cột so sánh động năng quay của chúng.
@@ -49,7 +49,7 @@ $$ K = \tfrac12 I\omega^2 = \tfrac12 \times \qty{0.098}{kg m^2} \times (\qty{30.
 
 ## Từ tổng đến tích phân
 
-Một vật thật không phải là một tập hợp điểm. Khối lượng của nó phân bố trên thể tích. Chia vật thành các phần có khối lượng $\mathrm{d}m$, mỗi phần ở khoảng cách $r$ đến trục, và cho các phần nhỏ dần. Tổng trong @eq:moment-of-inertia trở thành một tích phân trên toàn vật:
+Một vật thật không phải là một tập hợp điểm: khối lượng của nó phân bố trong cả thể tích. Chia vật thành các phần có khối lượng $\mathrm{d}m$, mỗi phần ở khoảng cách $r$ đến trục, và cho các phần nhỏ dần. Tổng trong @eq:moment-of-inertia trở thành một tích phân trên toàn vật:
 $$ I = \int r^2\,\mathrm{d}m . $$ {#eq:moment-of-inertia-integral}
 Để tính tích phân, ta chọn các phần mà toàn bộ khối lượng của chúng ở cùng một khoảng cách đến trục, hoặc gần như vậy. Với một vật đồng chất, khối lượng của một phần bằng khối lượng riêng nhân với độ dài, diện tích hoặc thể tích của nó. Tính đối xứng của vật cho ta biết cách chia vật.
 
@@ -104,20 +104,20 @@ Mômen quán tính của mười vật đồng chất khối lượng $M$ đối
 
 ## Bán kính quán tính
 
-Ta có thể viết mômen quán tính của mọi vật dưới dạng của một vành mỏng.
+Đôi khi ta muốn có một độ dài cho biết khối lượng của vật ở cách trục bao xa. Hãy tưởng tượng dồn toàn bộ khối lượng vào một vành mỏng, và chọn bán kính của vành sao cho $I$ không đổi.
 
 ::: definition def:radius-of-gyration (Bán kính quán tính)
 **Bán kính quán tính** $k$ của một vật khối lượng $M$ đối với một trục là bán kính của một vành mỏng có cùng khối lượng và cùng mômen quán tính:
 $$ I = Mk^2 , \qquad k = \sqrt{I/M} . $$ {#eq:radius-of-gyration}
 :::
 
-Với một đĩa, $k = \sqrt{1/2}\,R = 0{,}71R$: một vành bán kính $0{,}71R$ có khối lượng bằng khối lượng của đĩa thì có cùng $I$ với đĩa, như @fig:radius-of-gyration (a) cho thấy. Với một quả cầu đặc, $k = \sqrt{2/5}\,R = 0{,}63R$. Tỉ số $k/R$ là một con số duy nhất cho biết khối lượng của một vật ở xa trục đến mức nào.
+Với một đĩa, $k = \sqrt{1/2}\,R = 0{,}71R$: một vành bán kính $0{,}71R$ có khối lượng bằng khối lượng của đĩa thì có cùng $I$ với đĩa, như @fig:radius-of-gyration (a) cho thấy. Với một quả cầu đặc, $k = \sqrt{2/5}\,R = 0{,}63R$. Tỉ số $k/R$ giúp ta so sánh các vật có kích thước khác nhau: tỉ số càng nhỏ, khối lượng càng gần trục.
 
 ::: figure fig:radius-of-gyration {fig=m1-08-radius-of-gyration width=0.9}
 (a) Một đĩa bán kính $R$ và một vành mỏng bán kính $k = 0{,}71R$ có cùng khối lượng và cùng mômen quán tính. (b) Tỉ số $k/R$ của năm vật. Trái Đất có giá trị thấp nhất, vì khối lượng của nó tập trung về phía tâm.
 :::
 
-[Trái Đất]{.idx key="mômen quán tính!của Trái Đất"} là một phép thử tốt. Nếu Trái Đất có cùng khối lượng riêng ở mọi nơi, mômen quán tính đối với trục của nó sẽ là $0{,}4MR^2$. Nhưng lõi sắt đặc hơn nhiều so với đá của lớp phủ. Mô hình PREM về cấu trúc bên trong Trái Đất [@dziewonski1981] cho khối lượng riêng ở mỗi độ sâu. Tích phân của @der:ball-inertia với khối lượng riêng này cho $I = 0{,}331MR^2$, tức $k = 0{,}575R$. Các nhà thiên văn tìm được giá trị gần như vậy từ độ dẹt của Trái Đất và sự tuế sai chậm của trục quay, một chủ đề của Chương 9. Vậy mômen quán tính cho ta biết về bên trong Trái Đất, nơi không ai có thể đến.
+[Trái Đất]{.idx key="mômen quán tính!của Trái Đất"} là một phép thử tốt. Nếu Trái Đất có cùng khối lượng riêng ở mọi nơi, mômen quán tính đối với trục của nó sẽ là $0{,}4MR^2$. Nhưng lõi sắt đặc hơn nhiều so với đá của lớp phủ. Mô hình PREM về cấu trúc bên trong Trái Đất [@dziewonski1981] cho khối lượng riêng ở mỗi độ sâu. Tích phân của @der:ball-inertia với khối lượng riêng này cho $I = 0{,}331MR^2$, tức $k = 0{,}575R$. Các nhà thiên văn tìm được giá trị gần như vậy từ độ dẹt của Trái Đất và sự tuế sai chậm của trục quay, một chủ đề của Chương 9. Vậy mômen quán tính cho ta biết về phần bên trong Trái Đất, nơi không ai có thể đến.
 
 ::: check chk:moment-of-inertia
 1. Hai quả cầu nhỏ, mỗi quả $\qty{0.50}{kg}$, gắn ở hai đầu một thanh nhẹ dài $\qty{0.60}{m}$. Tìm $I$ đối với trục đi qua tâm của thanh và vuông góc với thanh.

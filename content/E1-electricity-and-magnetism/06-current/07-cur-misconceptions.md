@@ -9,7 +9,7 @@ The current that leaves a lamp equals the current that enters it. In a steady cu
 :::
 
 ::: misconception mis:cur-fast-electrons (The electrons race round the circuit)
-The electrons in a copper wire drift at less than a millimetre per second (@ex:cur-drift-copper). A lamp lights at once because the wire is full of free electrons from end to end, and the field that pushes them is set up in the whole circuit at almost the speed of light (@fig:cur-speeds). The electrons do move fast, at about $\qty{1e6}{m/s}$, but in random directions, and this motion carries no net charge along the wire (@sec:cur-ohm).
+In a copper wire the electrons drift at less than a millimetre per second (@ex:cur-drift-copper). A lamp lights at once because the wire is full of free electrons from end to end, and the field that pushes them is set up in the whole circuit at almost the speed of light (@fig:cur-speeds). The electrons do move fast, at about $\qty{1e6}{m/s}$, but in random directions, and this motion carries no net charge along the wire (@sec:cur-ohm).
 :::
 
 ::: misconception mis:cur-battery-charge (A battery stores charge and gives it out)

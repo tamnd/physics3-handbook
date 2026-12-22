@@ -1,18 +1,18 @@
 ---
 title: "Thí nghiệm: một kính quang phổ bằng đĩa DVD"
 source: content/A1-astronomy/05-spectra/06-spc-dvd-lab.md
-source_hash: "2a880b37"
+source_hash: "1b933ea0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Một cái hộp, một mảnh đĩa DVD và một chiếc điện thoại làm thành một kính quang phổ cho thấy các vạch sáng của @sec:spc-lines và các vạch tối của @sec:spc-sun-lines. Q1 làm một chiếc trong đó ánh sáng chiếu vuông góc vào đĩa DVD và camera xoay đi $\qty{50}{°}$ (@lab:cri-phone-spectrometer). Thí nghiệm này thay vào đó đặt nghiêng đĩa DVD, để điện thoại nhìn thẳng vào nó. Bạn hiệu chuẩn các điểm ảnh trên các vạch của thuỷ ngân trong một đèn huỳnh quang. Rồi bạn đọc vạch của một đèn đường natri, đỉnh của một đèn LED trắng và các vạch tối của bầu trời.
+Bạn có thể tự mình thấy các vạch của chương này không? Một cái hộp, một mảnh đĩa DVD và một chiếc điện thoại đủ làm thành kính quang phổ cho thấy các vạch sáng của @sec:spc-lines và các vạch tối của @sec:spc-sun-lines. Q1 làm một chiếc trong đó ánh sáng chiếu vuông góc vào đĩa DVD còn camera xoay đi $\qty{50}{°}$ (@lab:cri-phone-spectrometer). Thí nghiệm này thì đặt nghiêng đĩa DVD, để điện thoại có thể nhìn thẳng vào nó. Trước hết bạn hiệu chuẩn các điểm ảnh trên các vạch thuỷ ngân của đèn huỳnh quang. Sau đó bạn đọc vạch của đèn đường natri, đỉnh phổ của đèn LED trắng và các vạch tối của bầu trời.
 
 ## Đĩa DVD đặt nghiêng
 
-Một đĩa DVD lưu dữ liệu dọc theo một đường xoắn ốc có các vòng cách nhau $d = \qty{740}{nm}$, như ở Q1, nên một mảnh nhỏ của nó hoạt động như một cách tử có 1351 vạch trên một milimét (@sec:spc-prism-grating). Với ánh sáng chiếu vuông góc vào nó, @eq:spc-grating với $m = 1$ đưa vạch lục của thuỷ ngân ở $\qty{546.1}{nm}$ ra ở $\qty{47.6}{°}$, và ánh sáng đỏ $\qty{700}{nm}$ ra ở $\qty{71.1}{°}$. Một camera nhìn thẳng vào đĩa DVD không thấy chút ánh sáng nào trong số đó.
+Vì sao phải đặt nghiêng đĩa DVD? Đĩa DVD lưu dữ liệu dọc theo một đường xoắn ốc có các vòng cách nhau $d = \qty{740}{nm}$, như ở Q1. Vì thế một mảnh nhỏ của đĩa hoạt động như cách tử có 1351 vạch trên một milimét (@sec:spc-prism-grating). Ánh sáng chiếu vuông góc vào đĩa sẽ đi ra dưới những góc lớn. Theo @eq:spc-grating với $m = 1$, vạch lục của thuỷ ngân ở $\qty{546.1}{nm}$ đi ra ở $\qty{47.6}{°}$, còn ánh sáng đỏ $\qty{700}{nm}$ ở $\qty{71.1}{°}$. Camera nhìn thẳng vào đĩa DVD sẽ không thấy chút ánh sáng nào trong số đó.
 
-Thay vào đó, hãy để ánh sáng của khe tới dưới góc $\alpha$ so với pháp tuyến của đĩa DVD, @fig:spc-lab-setup. Khi đó phương trình cách tử có thêm một số hạng.
+Vậy hãy cho ánh sáng của khe tới dưới góc $\alpha$ so với pháp tuyến của đĩa DVD, @fig:spc-lab-setup. Khi đó phương trình cách tử có thêm một số hạng.
 
 ::: derivation der:spc-lab-oblique (Cách tử đặt nghiêng)
 Lấy hai vạch kề nhau của cách tử, cách nhau $d$, và gọi A là vạch gần khe hơn. Ánh sáng của khe tới A trước, sớm hơn vạch bên cạnh một quãng đường $d\sin\alpha$. Ánh sáng đi ra dưới góc $\theta$ so với pháp tuyến, nghiêng về phía ánh sáng tới, có đường đi từ A ngắn hơn nữa, thêm $d\sin\theta$. Sóng của mọi vạch cộng lại khi toàn bộ độ sớm này bằng một số nguyên $m$ lần bước sóng:
@@ -20,25 +20,25 @@ $$ d\,(\sin\alpha + \sin\theta) = m\lambda . $$ {#eq:spc-lab-oblique}
 Một góc $\theta$ ở phía bên kia pháp tuyến được tính là âm. Với $\alpha = 0$, đây là @eq:spc-grating.
 :::
 
-Ở bậc không, $m = 0$, ánh sáng đi thẳng qua đĩa DVD ở $\theta = -\alpha$. Ở bậc một, bước sóng $\lambda = d\sin\alpha$ đi ra dọc theo pháp tuyến. Với $\alpha = \qty{45}{°}$ bước sóng này là $\qty{523.3}{nm}$, một màu lục. Theo @eq:spc-lab-oblique, vạch tím của thuỷ ngân ở $\qty{404.7}{nm}$ đi ra ở $\theta = \qty{-9.2}{°}$, vạch lục ở $\qty{1.8}{°}$ và ánh sáng đỏ $\qty{700}{nm}$ ở $\qty{13.8}{°}$. Điện thoại mô hình của thí nghiệm ở Chương 6 nhìn được $\qty{33.7}{°}$ về mỗi phía của trục, nên cả quang phổ nhìn thấy nằm vừa ở giữa ảnh của nó.
+Độ nghiêng làm thay đổi điều đó. Ở bậc một, bước sóng $\lambda = d\sin\alpha$ giờ đi ra dọc theo pháp tuyến. Với $\alpha = \qty{45}{°}$ bước sóng này là $\qty{523.3}{nm}$, một màu lục, và các bước sóng lân cận đi ra dưới những góc nhỏ. Theo @eq:spc-lab-oblique, vạch tím của thuỷ ngân ở $\qty{404.7}{nm}$ đi ra ở $\theta = \qty{-9.2}{°}$, vạch lục ở $\qty{1.8}{°}$ và ánh sáng đỏ $\qty{700}{nm}$ ở $\qty{13.8}{°}$. Điện thoại mô hình của thí nghiệm ở Chương 6 nhìn được $\qty{33.7}{°}$ về mỗi phía của trục. Nhờ vậy cả quang phổ nhìn thấy nằm vừa ở giữa ảnh. Ở bậc không, $m = 0$, ánh sáng đi thẳng qua đĩa DVD ở $\theta = -\alpha$.
 
 ::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.9}
 Kính quang phổ bằng đĩa DVD nhìn từ trên xuống, hình vẽ không theo tỉ lệ. Ánh sáng của khe đi dọc theo ống và gặp mảnh DVD dưới góc $\alpha = \qty{45}{°}$ so với pháp tuyến của nó. Bậc một đi ra dưới góc $\theta$, @eq:spc-lab-oblique, vẽ đúng góc từ $\qty{405}{nm}$ đến $\qty{700}{nm}$, vào camera của điện thoại, vốn nhìn dọc theo pháp tuyến. Bậc không không tới điện thoại.
 :::
 
-Độ nghiêng cũng tạo chỗ cho một bậc hai, nơi $d\,(\sin\alpha + \sin\theta) = 2\lambda$. Vì $\sin\theta$ không quá 1, bậc này chỉ có với các bước sóng dưới $d\,(\sin\alpha + 1)/2 = \qty{631.6}{nm}$. Trong ảnh nó chỉ chứa ánh sáng tím và lam dưới $\qty{466.9}{nm}$, và phần đó nằm ngoài đầu đỏ của bậc một. Bậc không, ở $\qty{-45}{°}$, không vào ảnh, nên trong ảnh không có hai bậc nào chồng lên nhau.
+Liệu một bậc khác có làm hỏng ảnh không? Độ nghiêng cũng tạo chỗ cho bậc hai, nơi $d\,(\sin\alpha + \sin\theta) = 2\lambda$. Vì $\sin\theta$ không quá 1, bậc này chỉ có với các bước sóng dưới $d\,(\sin\alpha + 1)/2 = \qty{631.6}{nm}$. Trong ảnh, bậc hai chỉ chứa ánh sáng tím và lam dưới $\qty{466.9}{nm}$, và phần đó nằm ngoài đầu đỏ của bậc một. Bậc không, ở $\qty{-45}{°}$, không vào ảnh. Vì thế trong ảnh không có hai bậc nào chồng lên nhau.
 
 ## Từ điểm ảnh đến bước sóng
 
-Camera biến mỗi hướng thành một điểm ảnh. Như trong thí nghiệm ở Chương 6, ánh sáng dưới góc $\theta$ so với trục của camera rơi vào điểm ảnh
+Ảnh ghi lại các hướng chứ không ghi bước sóng, nên ta cần mối liên hệ giữa hai thứ đó. Như trong thí nghiệm ở Chương 6, ánh sáng đi dưới góc $\theta$ so với trục camera rơi vào điểm ảnh
 $$ x = x_0 + f\tan\theta , $$ {#eq:spc-lab-pixel}
-đếm dọc theo một hàng của ảnh, trong đó $x_0$ là điểm ảnh của trục và $f$ là tiêu cự của camera tính bằng điểm ảnh. Gần giữa ảnh $\theta$ nhỏ và $\sin\theta$ gần bằng $\tan\theta$. Khi đó bậc một của @eq:spc-lab-oblique trở thành một đường thẳng, $\lambda \approx d\sin\alpha + (d/f)(x - x_0)$.
+đếm dọc theo một hàng của ảnh, trong đó $x_0$ là điểm ảnh của trục và $f$ là tiêu cự của camera tính bằng điểm ảnh. Gần giữa ảnh $\theta$ nhỏ, nên $\sin\theta$ gần bằng $\tan\theta$. Khi đó bậc một của @eq:spc-lab-oblique trở thành một đường thẳng, $\lambda \approx d\sin\alpha + (d/f)(x - x_0)$.
 
-Hệ số góc $d/f$ là bước tăng của bước sóng từ một điểm ảnh sang điểm ảnh kế tiếp. Với đĩa DVD và điện thoại mô hình, có $f = 3000$ điểm ảnh, nó bằng $\qty{0.2467}{nm}$ trên một điểm ảnh, và từ $\qty{400}{nm}$ đến $\qty{700}{nm}$ trải trên 1245 điểm ảnh. Càng xa ra ngoài các bước càng nhỏ lại. Một góc quay nhỏ $\Delta\theta$ dời một vạch đi $f\,\Delta\theta/\cos^2\theta$ điểm ảnh và dời bước sóng của nó đi $d\cos\theta\,\Delta\theta$, nên một điểm ảnh ứng với $(d/f)\cos^3\theta$. Ở $\qty{700}{nm}$, nơi $\theta = \qty{13.8}{°}$, giá trị này là $\qty{0.2259}{nm}$, ít hơn 8 phần trăm so với ở giữa.
+Hệ số góc $d/f$ là bước tăng của bước sóng từ một điểm ảnh sang điểm ảnh kế tiếp. Với đĩa DVD và điện thoại mô hình, có $f = 3000$ điểm ảnh, bước này bằng $\qty{0.2467}{nm}$ trên một điểm ảnh, và khoảng từ $\qty{400}{nm}$ đến $\qty{700}{nm}$ trải trên 1245 điểm ảnh. Nhưng các bước không đều nhau: càng ra xa, chúng càng nhỏ lại. Vì sao? Một góc quay nhỏ $\Delta\theta$ dời vạch đi $f\,\Delta\theta/\cos^2\theta$ điểm ảnh và dời bước sóng đi $d\cos\theta\,\Delta\theta$. Vậy mỗi điểm ảnh ứng với $(d/f)\cos^3\theta$. Ở $\qty{700}{nm}$, nơi $\theta = \qty{13.8}{°}$, giá trị này là $\qty{0.2259}{nm}$, ít hơn 8 phần trăm so với ở giữa.
 
-Vì vậy một đường thẳng qua các vạch của thuỷ ngân là một mô hình của phép hiệu chuẩn. Trong mô hình của thí nghiệm này nó tốt đến khoảng $\qty{0.5}{nm}$ giữa $\qty{405}{nm}$ và $\qty{579}{nm}$, và kém hơn ra ngoài khoảng đó. Bạn không cần biết $d$, $\alpha$, $f$ hay $x_0$: các vạch của thuỷ ngân xác định đường thẳng.
+Vì vậy đường thẳng qua các vạch thuỷ ngân chỉ là một mô hình của phép hiệu chuẩn, không phải định luật chính xác. Trong mô hình của thí nghiệm này, nó tốt đến khoảng $\qty{0.5}{nm}$ giữa $\qty{405}{nm}$ và $\qty{579}{nm}$, và kém hơn ra ngoài khoảng đó. Nhưng nó có một cái lợi: bạn không cần biết $d$, $\alpha$, $f$ hay $x_0$, vì các vạch thuỷ ngân đã xác định đường thẳng.
 
-Một vạch trên ảnh là một ảnh của khe (@sec:spc-prism-grating). Một khe rộng $\qty{0.3}{mm}$ cách đĩa DVD $\qty{15}{cm}$ chắn một góc $\qty{0.002}{rad}$. Với một bước sóng, @eq:spc-lab-oblique biến một thay đổi nhỏ của $\alpha$ thành một thay đổi của $\theta$ nhỏ hơn theo thừa số $\cos\alpha/\cos\theta$. Vì vậy gần giữa ảnh, ảnh của khe rộng 4,2 điểm ảnh, khoảng $\qty{1.0}{nm}$. Cặp vạch vàng của thuỷ ngân, cách nhau $\qty{2.11}{nm}$, nằm cách nhau 8,6 điểm ảnh và hiện thành hai vạch. Các vạch D của natri, cách nhau $\qty{0.60}{nm}$, nằm cách nhau 2,5 điểm ảnh và nhập thành một. Độ phân giải khoảng $\qty{1}{nm}$ này phù hợp với máy quang phổ của Q1.
+Hai vạch phải cách nhau bao xa thì mới hiện thành hai? Mỗi vạch trên ảnh là ảnh của khe (@sec:spc-prism-grating). Khe rộng $\qty{0.3}{mm}$ đặt cách đĩa DVD $\qty{15}{cm}$ chắn một góc $\qty{0.002}{rad}$. Với một bước sóng cho trước, @eq:spc-lab-oblique biến một thay đổi nhỏ của $\alpha$ thành một thay đổi của $\theta$ nhỏ hơn theo thừa số $\cos\alpha/\cos\theta$. Vì vậy gần giữa ảnh, ảnh của khe rộng 4,2 điểm ảnh, khoảng $\qty{1.0}{nm}$. Cặp vạch vàng của thuỷ ngân cách nhau $\qty{2.11}{nm}$, tức 8,6 điểm ảnh, nên hiện thành hai vạch. Còn các vạch D của natri cách nhau $\qty{0.60}{nm}$, chỉ 2,5 điểm ảnh, nên nhập thành một. Độ phân giải khoảng $\qty{1}{nm}$ này phù hợp với máy quang phổ của Q1.
 
 ::: example ex:spc-lab-sodium (Một đèn natri từ hai vạch)
 Một bức ảnh đầu tiên cho thấy vạch tím của thuỷ ngân, $\qty{404.6565}{nm}$ trong không khí, ở điểm ảnh 1512 và vạch lục, $\qty{546.0750}{nm}$, ở điểm ảnh 2091 [@kramida2026]. Một đèn đường natri áp suất thấp cho một vạch vàng ở điểm ảnh 2268. Mỗi điểm ảnh được đọc với sai số 1 điểm ảnh. Coi phép hiệu chuẩn là thẳng. Bước sóng của vạch vàng là bao nhiêu?
@@ -103,7 +103,7 @@ Phép hiệu chuẩn của bản ghi mẫu, từ các số đọc mô phỏng. (
 
 Đèn natri áp suất thấp cho một vạch ở điểm ảnh 2268, cách $\bar{x}$ là $329{,}2$ điểm ảnh. Theo @eq:spc-lab-line nó nằm ở $\qty{508.519}{nm} + \qty{0.24410}{nm} \times 329{,}2 = \qty{588.88}{nm}$. Theo @eq:spc-lab-sigma, với $\sigma_x = 1$ điểm ảnh,
 $$ \sigma_\lambda^2 = (\qty{0.189}{nm})^2 + (329.2 \times \qty{0.000627}{nm})^2 + (\qty{0.244}{nm})^2 = \qty{0.138}{nm^2} , $$
-nên $\lambda = \qty{588.88}{nm} \pm \qty{0.37}{nm}$. Giá trị này phù hợp với D2 ở $\qty{588.995}{nm}$, và hai vạch D nhập vào nó. Nếu viết với tung độ gốc tại điểm ảnh 0, cùng đường thẳng đó có tung độ gốc cách số liệu 1939 điểm ảnh, tương quan với hệ số góc theo hệ số tương quan $-0{,}988$. Khi đó cần số hạng hiệp phương sai: thiếu nó, độ bất định do phép khớp ở vạch natri sẽ ra $\qty{1.88}{nm}$ thay vì $\qty{0.28}{nm}$.
+nên $\lambda = \qty{588.88}{nm} \pm \qty{0.37}{nm}$. Giá trị này phù hợp với D2 ở $\qty{588.995}{nm}$, và hai vạch D nhập vào nó. Vì sao lại viết đường thẳng quanh điểm trung bình? Nếu viết với tung độ gốc tại điểm ảnh 0, cùng đường thẳng đó có tung độ gốc cách số liệu 1939 điểm ảnh. Tung độ gốc ấy tương quan với hệ số góc theo hệ số tương quan $-0{,}988$, nên cần đến số hạng hiệp phương sai. Thiếu số hạng này, độ bất định do phép khớp ở vạch natri sẽ ra $\qty{1.88}{nm}$ thay vì $\qty{0.28}{nm}$.
 
 Các nguồn sáng khác của bản ghi mẫu, với độ bất định của @eq:spc-lab-sigma:
 
@@ -115,9 +115,9 @@ Các nguồn sáng khác của bản ghi mẫu, với độ bất định của 
 | bầu trời, D | 2268 | $588{,}88 \pm 0{,}37$ | 588,995, D2 của natri | $-0{,}12$ |
 | bầu trời, C | 2549 | $657{,}47 \pm 0{,}49$ | 656,279, H$\alpha$ | $+1{,}19$ |
 
-Đỉnh lam của LED phù hợp với Q1. Các chỗ lõm b và D phù hợp với NIST [@kramida2026]. F và C cao hơn 2,3 và 2,4 độ lệch chuẩn. Đó là độ cong của phép hiệu chuẩn: trong mô hình của thí nghiệm này, đường thẳng đọc dài hơn $\qty{0.51}{nm}$ ở $\qty{486}{nm}$, và dài hơn $\qty{1.32}{nm}$ ở $\qty{656}{nm}$, ngoài vạch thuỷ ngân cuối cùng. Trừ đi độ cong, F và C lệch $\qty{0.20}{nm}$ và $\qty{-0.14}{nm}$ và phù hợp.
+Đỉnh lam của LED phù hợp với Q1, và các chỗ lõm b và D phù hợp với NIST [@kramida2026]. Nhưng F và C cao hơn 2,3 và 2,4 độ lệch chuẩn. Vì sao? Phép hiệu chuẩn thật thì cong, còn đường khớp thì thẳng. Trong mô hình của thí nghiệm này, đường thẳng đọc dài hơn $\qty{0.51}{nm}$ ở $\qty{486}{nm}$, và dài hơn $\qty{1.32}{nm}$ ở $\qty{656}{nm}$, ngoài vạch thuỷ ngân cuối cùng. Trừ đi phần cong ấy, F và C chỉ lệch $\qty{0.20}{nm}$ và $\qty{-0.14}{nm}$, tức là phù hợp.
 
-@fig:spc-lab-lamps cho thấy các quang phổ. Một đèn natri áp suất thấp có màu vàng thuần, vì gần như toàn bộ ánh sáng của nó nằm trong các vạch D. Một đèn natri áp suất cao cho một dải rộng có một khoảng tối ở $\qty{589}{nm}$. Áp suất làm các vạch D rộng ra, và natri lạnh hơn gần thành đèn hấp thụ phần giữa của chúng, theo định luật thứ ba của Kirchhoff (@sec:spc-lines). Phần lớn ánh sáng đi ra ở cánh đỏ [@nijdam2022]. Đèn LED trắng cho một đỉnh lam hẹp từ chip của nó và một dải rộng từ bột huỳnh quang. Một đèn đường LED trắng cho quang phổ này và không có vạch natri.
+Quang phổ của mỗi đèn cho thấy đèn tạo ra ánh sáng như thế nào, @fig:spc-lab-lamps. Đèn natri áp suất thấp có màu vàng thuần, vì gần như toàn bộ ánh sáng của nó nằm trong các vạch D. Đèn natri áp suất cao thì khác: nó cho một dải rộng có khoảng tối ở $\qty{589}{nm}$. Áp suất làm các vạch D rộng ra, và natri lạnh hơn ở gần thành đèn hấp thụ phần giữa của chúng, theo định luật thứ ba của Kirchhoff (@sec:spc-lines). Phần lớn ánh sáng đi ra ở cánh đỏ [@nijdam2022]. Đèn LED trắng cho một đỉnh lam hẹp từ chip và một dải rộng từ bột huỳnh quang. Đèn đường bằng LED trắng cũng cho quang phổ như thế, không có vạch natri.
 
 ::: figure fig:spc-lab-lamps {fig=a1-05-lab-lamps width=1}
 Các quang phổ mô phỏng như điện thoại mô hình ghi lại, không phải phép đo, mỗi quang phổ chia cho đỉnh của chính nó. (a) Một đèn natri áp suất thấp với một vạch ở $\qty{589}{nm}$, và một mô hình đèn áp suất cao [@nijdam2022], nét đứt. (b) Một đèn LED trắng. (c) Bầu trời xanh: atlas của Mặt Trời [@kurucz2005] nhân với một vật đen ở $\qty{5772}{K}$ và với $\lambda^{-4}$ cho sự tán xạ bởi không khí, làm trơn đến $\qty{1}{nm}$, với các chỗ lõm F, b, D và C.
@@ -125,7 +125,7 @@ Các quang phổ mô phỏng như điện thoại mô hình ghi lại, không ph
 
 *Bản ghi của bạn.* Lập các bảng như vậy từ ảnh của bạn. Ghi điểm ảnh của các vạch thuỷ ngân, và phép khớp với $\bar{x}$, $\bar{\lambda}$, $k$, $s$ và $\sigma_k$. Ghi bước sóng của mỗi nguồn sáng cùng độ bất định của nó và giá trị bạn so sánh.
 
-*Những gì phương pháp không làm được.* Một vạch rộng khoảng $\qty{1}{nm}$, nên kính quang phổ không tách được các vạch D hay đo được độ dịch Doppler của một ngôi sao (@exr:spc-lab-doppler). Đường thẳng lệch khỏi phép hiệu chuẩn thật khoảng $\qty{0.5}{nm}$ giữa các vạch thuỷ ngân và nhiều hơn ra ngoài chúng. Để làm tốt hơn, hãy khớp @eq:spc-lab-oblique và @eq:spc-lab-pixel với $\alpha$, $f$ và $x_0$ là các ẩn. Camera thêm vào độ nhạy riêng của nó, làm dời đỉnh của một dải rộng nhưng không dời tâm của một vạch hẹp. Bầu trời chỉ cho thấy các vạch tối mạnh nhất của Mặt Trời. Các dải A và B của oxi trong không khí nằm ở đầu đỏ, nơi camera ghi được ít (@sec:spc-sun-lines).
+*Những gì phương pháp không làm được.* Mỗi vạch rộng khoảng $\qty{1}{nm}$, nên kính quang phổ không tách được các vạch D, cũng không đo được độ dịch Doppler của một ngôi sao (@exr:spc-lab-doppler). Đường thẳng lệch khỏi phép hiệu chuẩn thật khoảng $\qty{0.5}{nm}$ giữa các vạch thuỷ ngân, và lệch nhiều hơn ra ngoài chúng. Muốn làm tốt hơn, hãy khớp @eq:spc-lab-oblique và @eq:spc-lab-pixel với $\alpha$, $f$ và $x_0$ là các ẩn. Camera có độ nhạy riêng, làm dời đỉnh của một dải rộng nhưng không dời tâm của một vạch hẹp. Bầu trời chỉ cho thấy các vạch tối mạnh nhất của Mặt Trời, không cho thấy các dải A và B của oxi trong không khí. Các dải này nằm ở đầu đỏ, nơi camera ghi được ít (@sec:spc-sun-lines).
 
 ::: safety
 Đừng bao giờ hướng kính quang phổ hay điện thoại về phía Mặt Trời, và đừng bao giờ nhìn Mặt Trời qua nó. Hướng nó về bầu trời xanh ở xa Mặt Trời. Chỉ dùng đèn huỳnh quang trong máng đèn của nó, và đừng mở hay làm vỡ nó, vì nó chứa một lượng nhỏ thuỷ ngân. Nếu một đèn bị vỡ, hãy mở cửa sổ, ra khỏi phòng trong 15 phút, và gom các mảnh vỡ bằng bìa cứng và băng dính, không dùng máy hút bụi. Mép của mảnh DVD đã cắt sắc: hãy cắt nó trên một tấm ván, xa tay bạn. Vào ban đêm, đọc đèn đường từ vỉa hè, xa dòng xe, và đi cùng một người khác.

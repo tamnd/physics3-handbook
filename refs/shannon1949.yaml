@@ -1,0 +1,12 @@
+key: shannon1949
+type: article
+authors: [Claude E. Shannon]
+title: "Communication in the Presence of Noise"
+journal: Proceedings of the IRE
+volume: 37
+number: 1
+year: 1949
+pages: 10-21
+doi: 10.1109/JRPROC.1949.232969
+open: false
+note: States the sampling theorem, that a signal with no frequency above W is fixed by its values at the steps 1/(2W), and proves it with the sum of sinc functions. F4 Chapter 3 uses it for the sampling theorem.

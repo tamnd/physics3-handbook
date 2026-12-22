@@ -714,7 +714,7 @@ entries:
     home: M1
     source: university textbooks
   - en: shell theorem
-    vi: định lý vỏ cầu
+    vi: định lí vỏ cầu
     home: M1
     source: university textbooks
   - en: equality of gravitational and inertial mass
@@ -1484,7 +1484,7 @@ entries:
     source: university textbooks
     note: The field at which an insulator breaks down.
   - en: stray capacitance
-    vi: điện dung ký sinh
+    vi: điện dung kí sinh
     home: E1
     source: university textbooks
   - en: residual
@@ -1677,7 +1677,7 @@ entries:
     home: E1
     source: GDPT 2018
   - en: charge quantization
-    vi: sự lượng tử hoá điện tích
+    vi: sự lượng tử hóa điện tích
     home: E1
     source: university textbooks
   - en: conductor
@@ -4463,6 +4463,26 @@ entries:
     home: F2
     source: TCVN 9595-3:2013 (GUM), 5.1.2
     note: the rule u_c^2(y) = sum of c_i^2 u^2(x_i) for independent inputs; độ bất định as in the other F2 terms
+  - en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2; input quantities whose estimates share a cause of error; đại lượng đầu vào as in TCVN 6165:2009 (VIM), 2.50
+  - en: estimated covariance
+    vi: hiệp phương sai ước lượng
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; u(x_i, x_j), the covariance of the errors of two estimates
+  - en: correlation coefficient
+    vi: hệ số tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; r(x_i, x_j) = u(x_i, x_j)/[u(x_i) u(x_j)]
+  - en: uncertainty matrix
+    vi: ma trận độ bất định
+    home: F2
+    source: university textbooks
+    note: JCGM 102:2011 (GUM Supplement 2); the covariance matrix of the estimates of the inputs; ma trận hiệp phương sai is the general term
   - en: correction factor
     vi: hệ số hiệu chính
     home: F2
@@ -4593,7 +4613,7 @@ entries:
     home: E3
     source: GDPT 2018
   - en: principle of least time
-    vi: nguyên lý Fermat
+    vi: nguyên lí Fermat
     home: E3
     source: university textbooks
   - en: apparent depth
@@ -4817,7 +4837,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
     home: E3
     source: university textbooks
   - en: Fresnel number
@@ -4833,7 +4853,7 @@ entries:
     home: E3
     source: university textbooks
   - en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
     home: E3
     source: university textbooks
   - en: Fresnel diffraction

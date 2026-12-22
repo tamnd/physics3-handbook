@@ -9,7 +9,7 @@ The potential energy $U$ belongs to a charge in a place, and it is measured in j
 :::
 
 ::: misconception mis:pot-zero-field (Where the potential is zero, the field is zero)
-The field depends on how fast $V$ changes, not on its value, $\mathbf{E} = -\nabla V$ (@sec:pot-equipotentials). @fig:pot-mis-zero shows the two cases. Midway between $+q$ and $-q$ the potential is zero, but the field is strong: both charges push a test charge the same way. Midway between two equal charges the field is zero, but the potential is twice that of one charge. The value of $V$ at one point also depends on where we put the zero, while the field does not.
+A field depends on how fast $V$ changes, not on its value, $\mathbf{E} = -\nabla V$ (@sec:pot-equipotentials). @fig:pot-mis-zero shows the two cases. Midway between $+q$ and $-q$ the potential is zero, but the field is strong: both charges push a test charge the same way. Midway between two equal charges the field is zero, but the potential is twice that of one charge. The value of $V$ at one point also depends on where we put the zero, while the field does not.
 :::
 
 ::: figure fig:pot-mis-zero {fig=e1-04-mis-zero width=1}
@@ -33,5 +33,5 @@ A spark from the dome of @exr:pot-dome-spark (colour) and the mains at \qty{230}
 :::
 
 ::: misconception mis:pot-battery-charge (A battery stores charge)
-The "9 V" on a battery is a difference of potential between its terminals (@sec:pot-potential), and the battery holds equal amounts of positive and negative charge, like any body. It stores chemical energy, and it uses that energy to lift each coulomb that passes through it by \qty{9}{J}. A flat battery has the same charge as a new one. What it has lost is the chemicals that do the lifting.
+The "9 V" on a battery is a difference of potential between its terminals (@sec:pot-potential), and the battery holds equal amounts of positive and negative charge, like any neutral body. It stores chemical energy, and it uses that energy to lift each coulomb that passes through it by \qty{9}{J}. A flat battery has the same charge as a new one. What it has lost is the chemicals that do the lifting.
 :::

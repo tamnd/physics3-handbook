@@ -1104,43 +1104,43 @@
   term:
     en: law of reflection
     vi: định luật phản xạ ánh sáng
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/01-rfr-reflection
   prerequisites: [ray-model-of-light]
 - id: refraction
   term:
     en: refraction
     vi: sự khúc xạ ánh sáng
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/02-rfr-snell
   prerequisites: [refractive-index]
 - id: snells-law
   term:
     en: "Snell's law"
     vi: định luật khúc xạ ánh sáng
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/02-rfr-snell
   prerequisites: [refraction, refractive-index]
 - id: principle-of-least-time
   term:
     en: principle of least time
-    vi: nguyên lý Fermat
-  home: E3/02-reflection-refraction
+    vi: nguyên lí Fermat
+  home: E3/02-reflection-refraction/03-rfr-least-time
   prerequisites: [optical-path-length]
 - id: apparent-depth
   term:
     en: apparent depth
     vi: độ sâu biểu kiến
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/04-rfr-plates-prisms
   prerequisites: [snells-law]
 - id: angle-of-minimum-deviation
   term:
     en: angle of minimum deviation
     vi: góc lệch cực tiểu
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/04-rfr-plates-prisms
   prerequisites: [snells-law]
 - id: total-internal-reflection
   term:
     en: total internal reflection
     vi: phản xạ toàn phần
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/05-rfr-tir
   prerequisites: [snells-law]
 - id: critical-angle
   term:
@@ -1148,7 +1148,7 @@
     vi: góc giới hạn phản xạ toàn phần
   forms:
     en: [critical angles]
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/05-rfr-tir
   prerequisites: [total-internal-reflection]
 - id: optical-fibre
   term:
@@ -1156,13 +1156,13 @@
     vi: sợi quang
   forms:
     en: [optical fibres]
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/06-rfr-fibres
   prerequisites: [total-internal-reflection]
 - id: numerical-aperture
   term:
     en: numerical aperture
     vi: khẩu độ số
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/06-rfr-fibres
   prerequisites: [critical-angle, optical-fibre]
 - id: paraxial-approximation
   term:
@@ -1585,7 +1585,7 @@
 - id: huygens-fresnel-principle
   term:
     en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
   home: E3/10-diffraction
   prerequisites: [huygens-principle, interference]
 - id: fresnel-number
@@ -1621,7 +1621,7 @@
 - id: babinet-principle
   term:
     en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
   home: E3/10-diffraction
   prerequisites: [fraunhofer-diffraction]
 - id: fresnel-diffraction

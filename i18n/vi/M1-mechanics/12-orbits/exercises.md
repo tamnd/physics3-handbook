@@ -11,7 +11,7 @@ Lấy $G = \const[4]{G}$, $GM_\odot = \const[4]{GM_sun}$, $GM_\oplus = \const[4]
 ## Các định luật Kepler
 
 ::: exercise exr:venus-period {level=1 kind=computation}
-Sao Kim chuyển động trên một quỹ đạo gần tròn với bán trục lớn $a = 0{,}7233\ \mathrm{au}$. Dùng định luật III ở dạng tỉ số như trong @ex:mars-period, lấy quỹ đạo của Trái Đất làm mốc, để tìm chu kì của Sao Kim tính bằng ngày. So sánh với chu kì đo được là 224,70 ngày.
+Sao Kim chuyển động trên một quỹ đạo gần tròn với bán trục lớn $a = 0{,}7233\ \mathrm{au}$. Dùng định luật 3 ở dạng tỉ số như trong @ex:mars-period, lấy quỹ đạo của Trái Đất làm mốc, để tìm chu kì của Sao Kim tính bằng ngày. So sánh với chu kì đo được là 224,70 ngày.
 :::
 
 ::: exercise exr:ganymede-jupiter {level=1 kind=data source=horizons2026}
@@ -19,7 +19,7 @@ Ganymede, vệ tinh lớn nhất của Sao Mộc, chuyển động trên một q
 :::
 
 ::: exercise exr:mercury-apsides {level=1 kind=computation}
-Sao Thủy đến gần Mặt Trời nhất ở $0{,}3075\ \mathrm{au}$ tại điểm cận nhật và ra xa nhất ở $0{,}4667\ \mathrm{au}$ tại điểm viễn nhật, như trên @fig:exr-mercury-apsides. Tìm (a) $a$ và $e$, (b) $b$ và $p$, (c) tỉ số $v_p/v_a$ của tốc độ tại hai điểm đó, và (d) chu kì của nó tính bằng ngày. Ở câu (d), dùng định luật III với $a$ thay cho $r$.
+Sao Thủy đến gần Mặt Trời nhất ở $0{,}3075\ \mathrm{au}$ tại điểm cận nhật và ra xa nhất ở $0{,}4667\ \mathrm{au}$ tại điểm viễn nhật, như trên @fig:exr-mercury-apsides. Tìm (a) $a$ và $e$, (b) $b$ và $p$, (c) tỉ số $v_p/v_a$ của tốc độ tại hai điểm đó, và (d) chu kì của nó tính bằng ngày. Ở câu (d), dùng định luật 3 với $a$ thay cho $r$.
 :::
 
 ::: figure fig:exr-mercury-apsides {fig=m1-12-exr-mercury-apsides width=0.5 alt="Một elip gần như một đường tròn. Mặt Trời nằm trên trục dài, ở bên phải tâm. Các đường nét đứt dọc theo trục đánh dấu khoảng cách ngắn r_p từ Mặt Trời đến đầu bên phải và khoảng cách dài r_a từ Mặt Trời đến đầu bên trái."}
@@ -80,7 +80,7 @@ Một vật chuyển động trên một đường tròn bán kính $R$ đi qua 
 Một quỹ đạo tròn đi qua tâm lực, cho @exr:circle-through-centre. Góc tại $P$ trong tam giác $OPD$ là góc vuông, vì $OD$ là một đường kính.
 :::
 
-## Hai vật và định luật thứ ba
+## Hai vật và định luật 3
 
 ::: exercise exr:phobos-mars {level=1 kind=data source=horizons2026}
 Phobos, vệ tinh trong của Sao Hỏa, chuyển động trên một quỹ đạo gần tròn với $a = 9379\ \mathrm{km}$ và chu kì $27\,576\ \mathrm{s}$ [@horizons2026]. (a) Tìm $GM$ của Sao Hỏa và khối lượng của Sao Hỏa. Khối lượng của Phobos nhỏ hơn $10^{-7}$ khối lượng của Sao Hỏa, nên bỏ qua nó. (b) Sao Hỏa tự quay một vòng trong $88\,643\ \mathrm{s}$. Tìm bán kính của quỹ đạo mà trên đó một vệ tinh sẽ ở yên trên một điểm của xích đạo Sao Hỏa. (c) Phobos ở trong hay ngoài quỹ đạo đó? Nó đi qua bầu trời Sao Hỏa theo chiều nào?
@@ -111,5 +111,5 @@ Lấy kết quả của @lab:mars-orbit, $a = 1{,}523\,69\ \mathrm{au}$ và $e =
 :::
 
 ::: exercise exr:pendulum-lab-areas {level=2 kind=data}
-Bản ghi mẫu của @lab:spherical-pendulum có bốn vòng. (a) Chứng tỏ rằng đường đi $x = A\cos\omega t$, $y = B\sin\omega t$ quét diện tích quanh $O$ với tốc độ không đổi $\tfrac12 AB\omega$, nên mỗi phần mười chu kì quét được $\pi AB/10$. (b) So sánh điều này với các diện tích của bản ghi, cho cả bốn vòng. (c) Nếu lực tác dụng lên chai giảm theo $1/r^2$, điểm nghỉ sẽ ở một tiêu điểm của đường đi. Khi đó nó sẽ cách tâm bao xa với mỗi vòng?
+Bản ghi mẫu của @lab:spherical-pendulum có bốn vòng. (a) Chứng tỏ rằng đường đi $x = A\cos\omega t$, $y = B\sin\omega t$ quét diện tích quanh $O$ với tốc độ không đổi $\tfrac12 AB\omega$, nên mỗi phần mười chu kì quét được $\pi AB/10$. (b) So sánh điều này với các diện tích của bản ghi, cho cả bốn vòng. (c) Nếu lực tác dụng lên chai giảm theo $1/r^2$, vị trí cân bằng sẽ ở một tiêu điểm của đường đi. Khi đó nó sẽ cách tâm bao xa với mỗi vòng?
 :::

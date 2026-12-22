@@ -2,7 +2,7 @@
 title: The Coriolis force
 ---
 
-A body that moves over the ground feels the Coriolis force $-2m\boldsymbol{\Omega} \times \mathbf{v}'$ of Section 13.4. On the Earth it is small: at most $2\Omega v' = \qty{1.46e-4}{m/s^2}$ for each metre per second of the speed. In daily life the friction of the road, the push of a hand or the wind hides it. But it acts all the time and always to one side. Over a long fall, a long flight or a slow swing, it adds up. This section finds its direction on the ground and follows it in a falling stone, in the winds, in a sink, in the flight of a shell and in the pendulum of Foucault.
+Hang a heavy ball on a long wire and let it swing along a line that you marked on the floor. Come back an hour later. Unless you live at the equator, the ball no longer swings along that line, though you see nothing that pushed it aside. What turned it is the Coriolis force $-2m\boldsymbol{\Omega} \times \mathbf{v}'$ of Section 13.4, which acts on a body that moves over the ground. It is small: at most $2\Omega v' = \qty{1.46e-4}{m/s^2}$ for each metre per second of the speed. In daily life the friction of the road, the push of a hand or the wind hides it. But it acts all the time and always to one side. Over a long fall, a long flight or a slow swing, it adds up. This section finds its direction on the ground and follows it in a falling stone, in the winds, in a sink, in the flight of a shell and in the pendulum of Foucault.
 
 ## The Coriolis force on the ground {#sec:coriolis-ground}
 
@@ -44,7 +44,7 @@ The car of @ex:car-coriolis, which drives north at 30 m/s at the latitude $45^\c
 
 ## A falling stone {#sec:falling-body}
 
-Now the answer to the Predict question at the start of the chapter. A stone falls from rest from the height $H$. Its vertical velocity is $v'_z = -g t$, as in Chapter 1. The Coriolis force changes this velocity only a little, so take $v'_z = -gt$ in @eq:coriolis-local. The acceleration to the east is $2\Omega g t\cos\lambda$. Integrate twice from rest: the stone moves to the east by $\tfrac13\Omega g t^3\cos\lambda$. It falls for the time $t = \sqrt{2H/g}$, so it lands to the east of the point straight below the release, by
+Now you can answer the Predict question at the start of the chapter. A stone falls from rest from the height $H$. Its vertical velocity is $v'_z = -g t$, as in Chapter 1. The Coriolis force changes this velocity only a little, so take $v'_z = -gt$ in @eq:coriolis-local. The acceleration to the east is $2\Omega g t\cos\lambda$. Integrate twice from rest: the stone moves to the east by $\tfrac13\Omega g t^3\cos\lambda$. It falls for the time $t = \sqrt{2H/g}$, so it lands to the east of the point straight below the release, by
 
 $$ x = \tfrac13\Omega g t^3\cos\lambda = \tfrac13\Omega\sqrt{8H^3/g}\,\cos\lambda. $$ {#eq:eastward-deflection}
 
@@ -59,7 +59,7 @@ At the equator, $\cos\lambda = 1$, and @eq:eastward-deflection gives
 
 $$ x = \tfrac13\Omega g t^3 = \qty{22.0}{mm}, $$
 
-to the east. At $45^\circ$ the deflection is smaller by $\cos 45^\circ$: 15.5 mm.
+to the east. At $45^\circ$ the deflection is smaller by the factor $\cos 45^\circ$: 15.5 mm.
 
 *Check.* In the frame of the stars, the top of the tower is 100 m farther from the axis of the Earth than its foot, so it moves to the east faster by $\Omega H = \qty{7.29}{mm/s}$. The stone starts with the speed of the top, so it must get ahead of the foot. The answer to the Predict is: to the east, by about 2.2 cm.
 :::
@@ -88,7 +88,7 @@ the [Rossby number]{.idx}. For the wind around a low at $45^\circ$, with $v = \q
 
 ## The sink myth {#sec:sink-myth}
 
-Many people say that the water in a [sink]{.idx} drains anticlockwise in the northern half of the Earth and clockwise in the southern half. Apply @eq:rossby-number to a sink. The water moves at about $v = \qty{0.1}{m/s}$ over the size $L = \qty{0.3}{m}$, so the ratio is about 3200 at $45^\circ$. The Coriolis acceleration is about $\qty{1e-5}{m/s^2}$. The water in a sink still moves from the filling, the basin is not round, and the plug hole is not at the centre. Each of these gives accelerations hundreds or thousands of times larger. @fig:sink-myth-numbers compares the sizes. The sense of the turn in a sink comes from the way you filled it, and it can be either one.
+You may have heard that the water in a [sink]{.idx} drains anticlockwise in the northern half of the Earth and clockwise in the southern half. Apply @eq:rossby-number to a sink. The water moves at about $v = \qty{0.1}{m/s}$ over the size $L = \qty{0.3}{m}$, so the ratio is about 3200 at $45^\circ$. The Coriolis acceleration is about $\qty{1e-5}{m/s^2}$. The water in a sink still moves from the filling, the basin is not round, and the plug hole is not at the centre. Each of these gives accelerations hundreds or thousands of times larger. @fig:sink-myth-numbers compares the sizes. The sense of the turn in a sink comes from the way you filled it, and it can be either one.
 
 ::: figure fig:sink-myth-numbers {fig=m1-13-sink-myth-numbers width=1.0}
 Accelerations in a sink and in the weather, on a log scale, in m/s². For the sink, water at 0.1 m/s across 0.3 m; for the weather, wind at 10 m/s around a low 1000 km across; both at the latitude $45^\circ$. In the sink, the acceleration $v^2/L$ of the turn of the flow is 3200 times the Coriolis acceleration. In the weather, the Coriolis acceleration is ten times $v^2/L$.

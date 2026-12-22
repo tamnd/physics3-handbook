@@ -46,7 +46,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:relative-motion
-1. $\mathbf{v}_\mathrm{BA} = \mathbf{v}_\mathrm{B} - \mathbf{v}_\mathrm{A}$: $\qty{35}{m/s}$ về phía tây. A chuyển động so với B với $\qty{35}{m/s}$ về phía đông.
+1. $\mathbf{v}_\mathrm{BA} = \mathbf{v}_\mathrm{B} - \mathbf{v}_\mathrm{A}$: $\qty{35}{m/s}$ về phía tây. A chuyển động so với B với tốc độ $\qty{35}{m/s}$ về phía đông.
 2. $\mathbf{v}' = \mathbf{v} - \mathbf{v}_0 = (2{,}0;\ 4{,}0)\ \mathrm{m/s}$. Gia tốc như cũ, $(0;\ -9{,}8)\ \mathrm{m/s^2}$, theo @prop:same-acceleration.
 3. Nó rơi trở lại tay bạn: trong hệ quy chiếu của tàu, nó chuyển động thẳng lên rồi thẳng xuống. Trong hệ quy chiếu của mặt đất, nó chuyển động trên một parabol, tiến về phía trước cùng tàu, và bạn cũng tiến về phía trước cùng nó.
 :::
@@ -110,7 +110,7 @@ Quả bóng sượt qua đỉnh tường khi đường đi đi qua điểm $(20;
 :::
 
 ::: answer exr:stone-from-cliff
-Hòn đá chạm đất sau $\qty{2.95}{s}$, cách chân vách đá $\qty{30.7}{m}$, với $\qty{25.2}{m/s}$ và hướng 65,6° dưới phương ngang.
+Hòn đá chạm đất sau $\qty{2.95}{s}$, cách chân vách đá $\qty{30.7}{m}$, với tốc độ $\qty{25.2}{m/s}$ và hướng 65,6° dưới phương ngang.
 :::
 
 ::: solution exr:stone-from-cliff
@@ -178,7 +178,7 @@ Phần của $\mathbf{a}$ hướng về tâm là $v^2/r = \qty{4.0}{m/s^2} \time
 ::: solution exr:polar-acceleration
 1. Lấy đạo hàm $\mathbf{v} = \dot{r}\,\hat{\mathbf{r}} + r\dot{\theta}\,\hat{\boldsymbol{\theta}}$ từng số hạng với quy tắc đạo hàm của tích và @eq:polar-unit-derivatives: $\mathbf{a} = \ddot{r}\,\hat{\mathbf{r}} + \dot{r}\dot{\theta}\,\hat{\boldsymbol{\theta}} + (\dot{r}\dot{\theta} + r\ddot{\theta})\,\hat{\boldsymbol{\theta}} - r\dot{\theta}^2\,\hat{\mathbf{r}}$. Gom các số hạng lại.
 2. Với $\dot{r} = \ddot{r} = 0$, $\mathbf{a} = -r\dot{\theta}^2\,\hat{\mathbf{r}} + r\ddot{\theta}\,\hat{\boldsymbol{\theta}}$, chính là @eq:circular-acceleration với $v = r\dot{\theta}$.
-3. Với $\dot{r} = u$, $\ddot{r} = 0$, $\dot{\theta} = \omega$ và $\ddot{\theta} = 0$, $\mathbf{a} = -r\omega^2\,\hat{\mathbf{r}} + 2u\omega\,\hat{\boldsymbol{\theta}}$. Phần dọc theo $\hat{\boldsymbol{\theta}}$ có hai nguyên nhân bằng nhau. Hạt cườm đi ra ngoài, nên tốc độ của nó theo phương ngang qua thanh, $\omega r$, tăng với tốc độ $\omega u$. Vận tốc của nó dọc theo thanh, $u\,\hat{\mathbf{r}}$, quay cùng với thanh, và điều này làm vận tốc thay đổi với tốc độ $u\omega$ dọc theo $\hat{\boldsymbol{\theta}}$.
+3. Với $\dot{r} = u$, $\ddot{r} = 0$, $\dot{\theta} = \omega$ và $\ddot{\theta} = 0$, $\mathbf{a} = -r\omega^2\,\hat{\mathbf{r}} + 2u\omega\,\hat{\boldsymbol{\theta}}$. Phần dọc theo $\hat{\boldsymbol{\theta}}$ có hai nguyên nhân, đóng góp bằng nhau. Hạt cườm đi ra ngoài, nên tốc độ của nó theo phương vuông góc với thanh, $\omega r$, tăng thêm $\omega u$ mỗi đơn vị thời gian. Vận tốc của nó dọc theo thanh, $u\,\hat{\mathbf{r}}$, quay cùng với thanh, và điều này cũng làm vận tốc thay đổi $u\omega$ mỗi đơn vị thời gian dọc theo $\hat{\boldsymbol{\theta}}$.
 :::
 
 ::: answer exr:rain-streaks

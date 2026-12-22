@@ -2,7 +2,7 @@
 title: The torque on a loop
 ---
 
-A uniform field gives a loop with a current no net force (@prop:mag-closed-loop), but panel (a) of @fig:mag-loop-uniform showed two forces that do not act along one line. They turn the loop. This torque turns the coil of every electric motor, and it turns a compass needle toward the north. This section computes it, and finds that a loop behaves in a field like the electric dipole of Chapter 2.
+Turn a compass needle away from the north with a finger and let it go. It swings back, but it does not move off toward the north. The field of the Earth turns the needle and gives it no net force. A loop with a current in a uniform field does the same. It feels no net force (@prop:mag-closed-loop), but panel (a) of @fig:mag-loop-uniform showed two forces that do not act along one line. They turn the loop, and in this way they turn the coil of every electric motor. This section computes the torque, and finds that a loop behaves in a field like the electric dipole of Chapter 2.
 
 ## The torque on a rectangular loop
 
@@ -16,11 +16,11 @@ where $A = ab$ is the area of the loop. The forces on the two sides of length $b
 (a) A rectangular loop with the current $I$ in a uniform field $\mathbf{B}$ toward the right. The loop can turn about the dashed axis. The forces on the two sides of length $a$ are opposite. (b) The same loop seen along the axis. The two sides are two dots, one with the current out of the page and one into the page. Each force $IaB$ has the lever arm $(b/2)\sin\theta$, and the torque turns the normal $\hat{\mathbf{n}}$ toward $\mathbf{B}$.
 :::
 
-The torque is largest, $IAB$, when the plane of the loop is along $\mathbf{B}$, so that $\theta = 90^\circ$. It is zero when the loop faces the field, $\theta = 0$, as in panel (b) of @fig:mag-loop-uniform.
+This torque is largest, $IAB$, when the plane of the loop is along $\mathbf{B}$, so that $\theta = 90^\circ$. It is zero when the loop faces the field, $\theta = 0$, as in panel (b) of @fig:mag-loop-uniform.
 
 ## The magnetic dipole moment
 
-@eq:mag-loop-torque has the same form as the torque $pE\sin\theta$ on an electric dipole (@eq:efl-dipole-torque). The current and the area enter only as their product, and the direction that matters is the normal of the loop. Put them into one vector.
+@eq:mag-loop-torque has the same form as the torque $pE\sin\theta$ on an electric dipole (@eq:efl-dipole-torque). Current and area enter only as their product, and the direction that matters is the normal of the loop. Put them into one vector.
 
 ::: definition def:mag-dipole-moment (Magnetic dipole moment)
 A flat loop of area $A$ with the current $I$ has the **magnetic dipole moment**

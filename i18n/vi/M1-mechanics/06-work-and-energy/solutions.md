@@ -53,13 +53,13 @@ reviewed_by: ""
 
 ::: answer chk:power
 1. $P = mgv = \qty{500}{kg} \times \const{g} \times \qty{0.40}{m/s} = \qty{2.0}{kW}$.
-2. Công suất chống lại không khí tăng theo $v^3$, tức tăng 8 lần. Công suất chống lại lực cản lăn tăng theo $v$, tức tăng 2 lần.
+2. Công suất để thắng lực cản của không khí tăng theo $v^3$, tức tăng 8 lần. Công suất để thắng lực cản lăn tăng theo $v$, tức tăng 2 lần.
 3. Bằng không. Phản lực pháp tuyến vuông góc với vận tốc, nên $\mathbf{F}_N\cdot\mathbf{v} = 0$.
 4. Động cơ tiêu thụ $\qty{400}{W}/0{,}80 = \qty{500}{W}$. \qty{100}{W} còn lại biến thành nội năng, và động cơ nóng lên.
 :::
 
 ::: answer chk:energy-of-systems
-1. Không. Hai tay cô đẩy vào bức tường, và bức tường không dịch chuyển. Động năng của cô đến từ năng lượng hoá học trong các cơ của cô.
+1. Không. Hai tay cô đẩy vào bức tường, và bức tường không dịch chuyển. Động năng của cô đến từ năng lượng hóa học trong các cơ của cô.
 2. Khối tâm đứng yên, nên $K_\mathrm{cm} = 0$ và $K_\text{rel} = K = 2 \times \tfrac12 \times 2{,}0 \times 3{,}0^2\,\mathrm{J} = \qty{18}{J}$. Một va chạm có thể biến cả \qty{18}{J} thành nội năng, nếu hai quả bóng dính vào nhau và dừng lại.
 3. Trọng lượng, lực của ghế lên mông và lực của sàn lên bàn chân. Các điểm mà ghế và sàn đẩy lên không dịch chuyển, nên các lực này không thực hiện công. Trọng lượng thực hiện công âm, $-mg\,\Delta y$, khi khối tâm đi lên.
 4. Không có ngoại lực nào tác dụng lên hệ đó, nên $W_\text{ext} = 0$. Thế năng giảm, còn động năng của vật và nội năng của vật và mặt dốc tăng, với $\Delta K + \Delta U + \Delta E_\text{int} = 0$.
@@ -96,7 +96,7 @@ Chỉ có trọng lượng thực hiện công, nên $\tfrac12 mv^2 = \tfrac12 m
 ::: solution exr:spring-energy-ratio
 (a) $k = 2U/x^2 = 2 \times 0{,}10/0{,}020^2\,\mathrm{N/m} = \qty{500}{N/m}$.
 
-(b) $U$ tăng theo $x^2$, nên độ dãn gấp ba thì năng lượng tích trữ gấp chín: \qty{0.90}{J}.
+(b) $U$ tăng theo $x^2$, nên độ giãn gấp ba thì năng lượng tích trữ gấp chín: \qty{0.90}{J}.
 
 (c) $W = \qty{0.90}{J} - \qty{0.10}{J} = \qty{0.80}{J}$.
 :::
@@ -137,7 +137,7 @@ $K \approx \qty{6}{kJ}$ (\qty{5760}{J}), tức \qty{1.4}{kcal}. Các cơ dùng k
 :::
 
 ::: solution exr:sprinter-energy
-$K = \tfrac12 \times 80 \times 12^2\,\mathrm{J} = \qty{5760}{J}$, khoảng \qty{6}{kJ}, tức \qty{1.4}{kcal}. Vì chỉ một phần tư năng lượng thức ăn được biến thành công, các cơ dùng khoảng \qty{5.5}{kcal}. Đó là khoảng 5 phần trăm của một quả chuối. Phần lớn năng lượng thức ăn của một lần chạy nước rút biến thành nhiệt trong các cơ, và thành công của từng sải chân, mà hai chân phải thực hiện lặp đi lặp lại.
+$K = \tfrac12 \times 80 \times 12^2\,\mathrm{J} = \qty{5760}{J}$, khoảng \qty{6}{kJ}, tức \qty{1.4}{kcal}. Vì chỉ một phần tư năng lượng thức ăn được biến thành công, các cơ dùng khoảng \qty{5.5}{kcal}. Đó là khoảng 5 phần trăm của một quả chuối. Phần lớn năng lượng thức ăn của một lần chạy như vậy biến thành nhiệt trong các cơ, và thành công của từng sải chân, mà hai chân phải thực hiện lặp đi lặp lại.
 :::
 
 ::: answer exr:block-spring-rough

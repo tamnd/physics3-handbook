@@ -2,7 +2,7 @@
 title: "Lab: a ruler that sings"
 ---
 
-Hold a ruler flat on a table with part of it over the edge, and pluck the free end. It vibrates and makes a low buzz. The shorter the free part, the higher the note. By @eq:scl-beam, the ruler is a beam of one thickness, and its frequency should fall as $L^{-2}$ with the free length $L$. This lab tests the exponent.
+Can a ruler test a scaling law? Hold it flat on a table with part of it over the edge, and pluck the free end. It vibrates with a low buzz, and the shorter the free part, the higher the note. The ruler is a beam of one thickness, so by @eq:scl-beam its frequency should fall as $L^{-2}$ with the free length $L$. This lab tests that exponent.
 
 ::: lab lab:scl-singing-ruler (A ruler that sings) {kind=home kit=phone}
 *Goal.* Measure the lowest frequency of a steel ruler at five free lengths from 5 cm to 10 cm. Find the exponent of $L$ from a fit on log axes, and compare it with $-2$.
@@ -19,7 +19,7 @@ Hold a ruler flat on a table with part of it over the edge, and pluck the free e
 6. Find the mean $\bar f$ of the five readings at each length and its standard uncertainty. Plot $\log \bar f$ against $\log L$, fit a line, and find its slope.
 
 ::: safety
-The book must hold the ruler firmly. Keep your face, and the faces of others, out of the path of the free end, and do not bend the ruler by more than 1 cm. A ruler with a sharp or broken end can cut: use a ruler with a smooth end.
+The book must hold the ruler firmly. Keep your face, and the faces of others, out of the path of the free end. Do not bend the ruler by more than 1 cm. A ruler with a sharp or broken end can cut: use a ruler with a smooth end.
 :::
 :::
 
@@ -29,7 +29,7 @@ The set-up of @lab:scl-singing-ruler. A book holds the ruler on the table, and t
 
 ## The analysis
 
-*Simulated readings.* The readings of this section are simulated, not measured. Use your own readings. They come from @eq:scl-beam for a ruler of thickness 0.80 mm, with a length 4 mm longer than the free length, as the next part explains, and a random scatter of 1 %.
+*Simulated readings.* The readings of this section are simulated, not measured, so use your own. They come from @eq:scl-beam for a ruler of thickness 0.80 mm with a random scatter of 1 %. The length in the formula is 4 mm longer than the free length, for a reason the next part gives.
 
 | $L$ (cm) | Five readings (Hz) | $\bar f$ (Hz) |
 | --- | --- | --- |
@@ -39,14 +39,14 @@ The set-up of @lab:scl-singing-ruler. A book holds the ruler on the table, and t
 | 8.0 | 91.8, 92.9, 91.1, 93.4, 92.0 | 92.2 ± 0.4 |
 | 10.0 | 60.4, 59.6, 61.0, 60.0, 59.3 | 60.1 ± 0.3 |
 
-Each uncertainty is the standard uncertainty of the mean of five readings. The fit by least squares to the five points of $\log \bar f$ against $\log L$ gives the slope $-1.881 \pm 0.011$ (@fig:scl-lab-loglog). That is 11 standard uncertainties above $-2$.
+Each uncertainty is the standard uncertainty of the mean of five readings. A least-squares fit to the five points of $\log \bar f$ against $\log L$ gives the slope $-1.881 \pm 0.011$ (@fig:scl-lab-loglog). That is 11 standard uncertainties above $-2$, so something is missing.
 
 ::: figure fig:scl-lab-loglog {fig=f1-07-lab-loglog width=0.8}
 The frequencies of @lab:scl-singing-ruler against the free length, on log axes, with bars of one standard uncertainty and the line of the fit. The readings are simulated. The dashed line has the slope $-2$ of @eq:scl-beam.
 :::
 
-*The condition.* @eq:scl-beam holds for a beam that is held rigidly at the point where its free length starts. A table and a book do not hold it rigidly. The ruler bends a little under the book and behind the edge, so it vibrates as if it were a little longer, with the length $L + \delta$. The extra length $\delta$ is the same at each $L$, so it matters most for the short lengths, and it makes the slope less steep.
+*The condition.* @eq:scl-beam holds for a beam held rigidly at the point where its free length starts. A table and a book do not hold it rigidly. The ruler bends a little under the book, behind the edge, so it vibrates as if it were a little longer, with the length $L + \delta$. The extra length $\delta$ is the same at each $L$. So it matters most for the short lengths, and it makes the slope less steep.
 
-*A test of the condition.* If $f = C/(L+\delta)^{2}$, then $1/\sqrt{f} = (L + \delta)/\sqrt{C}$, a straight line against $L$. The fit of $1/\sqrt{\bar f}$ against $L$ meets the axis at $L = -\delta$, and it gives $\delta = \qty{4.3}{mm} \pm \qty{0.2}{mm}$. The uncertainty uses the covariance of the slope and the intercept of the fit, because the two come from the same points. With $L + \delta$ in place of $L$, the fit on log axes gives the slope $-1.998 \pm 0.004$, 0.5 standard uncertainties from $-2$. This is a test of consistency only, because the fit for $\delta$ assumed the exponent $-2$.
+*A test of the condition.* How can we find $\delta$? If $f = C/(L+\delta)^{2}$, then $1/\sqrt{f} = (L + \delta)/\sqrt{C}$, a straight line against $L$. The fit of $1/\sqrt{\bar f}$ against $L$ meets the axis at $L = -\delta$, and gives $\delta = \qty{4.3}{mm} \pm \qty{0.2}{mm}$. The slope and the intercept come from the same points, so the uncertainty uses their covariance. With $L + \delta$ in place of $L$, the fit on log axes gives the slope $-1.998 \pm 0.004$, 0.5 standard uncertainties from $-2$. But the fit for $\delta$ assumed the exponent $-2$, so this is a test of consistency only.
 
-*What the lab shows.* The law $f \propto L^{-2}$ holds for a beam with a rigid clamp. A real clamp adds a small, fixed length, and that length changes the fitted exponent much more than the scatter of the readings does. A fit of the extra length tests the condition, and the law then holds.
+*What the lab shows.* The law $f \propto L^{-2}$ holds for a beam with a rigid clamp. A real clamp adds a small, fixed length, which changes the fitted exponent much more than the scatter of the readings does. A fit of the extra length tests this condition, and with that length the law holds.
