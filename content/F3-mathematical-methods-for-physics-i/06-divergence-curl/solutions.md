@@ -61,7 +61,7 @@ title: Solutions
 
 (b) In flow (a), $v_y$ depends only on $x$, so $\nabla \cdot \mathbf{v} = \partial v_y/\partial y = 0$ and $(\nabla \times \mathbf{v})_z = \partial v_y/\partial x = s = \qty{0.20}{s^{-1}}$. In flow (b), both are zero off the axis, as @sec:dvc-examples shows. In flow (c), by @ex:dvc-rigid, the divergence is zero and the curl is $2\Omega = \qty{1.0}{s^{-1}}$.
 
-(c) By @eq:dvc-paddle the wheel turns at half the curl. In flow (a), \qty{0.10}{rad/s} counterclockwise: the water on the right of the wheel moves up faster than on its left. In flow (b), the wheel goes round the centre without turning. In flow (c), it turns counterclockwise at \qty{0.50}{rad/s}, once for each trip round the centre. The straight flow turns the wheel, and one of the two curved flows does not.
+(c) By @eq:dvc-paddle the wheel turns at half the curl. In flow (a), \qty{0.10}{rad/s} counterclockwise: the water on the right of the wheel moves up faster than on its left. In flow (b), the wheel goes round the centre without turning. In flow (c), it turns counterclockwise at \qty{0.50}{rad/s}, once for each trip round the centre. So the straight flow turns the wheel, and one of the two curved flows does not.
 :::
 
 ::: answer exr:dvc-div-practice
@@ -75,7 +75,7 @@ title: Solutions
 
 (c) $\partial(e^x\cos y)/\partial x = e^x\cos y$ and $\partial(e^x\sin y)/\partial y = e^x\cos y$, so $\nabla \cdot \mathbf{v} = 2e^x\cos y$, and 2 at the origin.
 
-(d) $\partial(x/r)/\partial x = 1/r - x \cdot x/r^3$, by the quotient rule with $\partial r/\partial x = x/r$. The three terms add to $3/r - (x^2 + y^2 + z^2)/r^3 = 3/r - 1/r = 2/r$. The arrows all have the length 1, and still the field has sources everywhere: a sphere of radius $r$ lets out the flow $4\pi r^2$, which grows with $r$.
+(d) $\partial(x/r)/\partial x = 1/r - x \cdot x/r^3$, by the quotient rule with $\partial r/\partial x = x/r$. The three terms add to $3/r - (x^2 + y^2 + z^2)/r^3 = 3/r - 1/r = 2/r$. The arrows all have the length 1, and still the field has sources everywhere: the flow out of a sphere of radius $r$ is $4\pi r^2$, which grows with $r$.
 :::
 
 ::: answer exr:dvc-curl-practice
@@ -87,7 +87,7 @@ title: Solutions
 
 (b) By @eq:dvc-curl, the $x$ component is $\partial y/\partial y - \partial x/\partial z = 1$, the $y$ component is $\partial z/\partial z - \partial y/\partial x = 1$, and the $z$ component is $\partial x/\partial x - \partial z/\partial y = 1$.
 
-(c) Only $v_z$ is not zero, so the curl is $(\partial v_z/\partial y)\,\hat{\mathbf{x}} - (\partial v_z/\partial x)\,\hat{\mathbf{y}} = 2y\,\hat{\mathbf{x}} - 2x\,\hat{\mathbf{y}}$. At $(1, 0, 0)$ it is $-2\,\hat{\mathbf{y}}$. A paddle wheel there with its axis along $y$ has the faster flow on its side farther from the $z$ axis, at larger $x$, and turns clockwise as seen from positive $y$, as the sign says.
+(c) Only $v_z$ is not zero, so the curl is $(\partial v_z/\partial y)\,\hat{\mathbf{x}} - (\partial v_z/\partial x)\,\hat{\mathbf{y}} = 2y\,\hat{\mathbf{x}} - 2x\,\hat{\mathbf{y}}$. At $(1, 0, 0)$ it is $-2\,\hat{\mathbf{y}}$. Put a paddle wheel there with its axis along $y$. The flow is faster on its side at larger $x$, and the wheel turns clockwise as seen from positive $y$, as the sign says.
 :::
 
 ::: answer exr:dvc-wall-flow
@@ -97,7 +97,7 @@ title: Solutions
 ::: solution exr:dvc-wall-flow
 (a) $\nabla \cdot \mathbf{v} = a - a = 0$, and $(\nabla \times \mathbf{v})_z = \partial(-ay)/\partial x - \partial(ax)/\partial y = 0$.
 
-(b) A line of the flow has the slope $\mathrm{d}y/\mathrm{d}x = v_y/v_x = -y/x$. The curves $xy = C$ have $x\,\mathrm{d}y + y\,\mathrm{d}x = 0$, the same slope. They are hyperbolas, with the axes as the lines through the point where the jet lands.
+(b) A line of the flow has the slope $\mathrm{d}y/\mathrm{d}x = v_y/v_x = -y/x$. The curves $xy = C$ have $x\,\mathrm{d}y + y\,\mathrm{d}x = 0$, the same slope. They are hyperbolas. The two axes are the lines of the flow through the point where the jet lands.
 
 (c) The two sides at $x$ and $x + \Delta x$ move at $ax$ and $a(x + \Delta x)$, so the width grows at $\mathrm{d}(\Delta x)/\mathrm{d}t = a\,\Delta x$, and $\Delta x = \Delta x_0 e^{at}$. In the same way $\Delta y = \Delta y_0 e^{-at}$, and the area $\Delta x\,\Delta y$ stays the same, as a zero divergence requires. The width grows ten times when $e^{at} = 10$, at $t = \ln 10/a = \qty{4.61}{s}$.
 
@@ -113,7 +113,7 @@ title: Solutions
 
 (b) On the bottom side, $y = 0$, $v_x = 0$, and the side adds nothing. On the right side, $x = L$, $v_y = aL^2$ along the whole side, which adds $aL^2 \cdot L = aL^3$. On the top side, $y = L$, the step is along $-\hat{\mathbf{x}}$ and $v_x = -aL^2$, which adds $(-aL^2)(-L) = aL^3$. On the left side, $x = 0$, $v_y = 0$. The circulation is $2aL^3 = 2(\qty{0.20}{m^{-1} s^{-1}})(\qty{0.50}{m})^3 = \qty{0.050}{m^2/s}$.
 
-(c) At the centre $(L/2, L/2)$ the curl is $2a(L/2 + L/2) = 2aL$, and times the area $L^2$ it gives $2aL^3$, the same. The curl grows in proportion to $x + y$, so over the square its mean equals its value at the centre, for a square of any size. For a curl that does not change linearly, the two agree only in the limit of a small square.
+(c) At the centre $(L/2, L/2)$ the curl is $2a(L/2 + L/2) = 2aL$, and times the area $L^2$ it gives $2aL^3$, the same. The curl grows in proportion to $x + y$, so over the square its mean equals its value at the centre, for a square of any size. For most other fields, the two agree only in the limit of a small square.
 :::
 
 ::: answer exr:dvc-sector
@@ -125,7 +125,7 @@ title: Solutions
 
 (b) The arcs now add $\Omega r_2 \cdot r_2\,\Delta\theta$ and $-\Omega r_1 \cdot r_1\,\Delta\theta$, so the circulation is $\Omega\,\Delta\theta\,(r_2^2 - r_1^2)$. The area between the arcs is $\tfrac12\Delta\theta\,(r_2^2 - r_1^2)$, and the circulation is $2\Omega$ times it.
 
-(c) Shrink the loop to a point. The circulation per unit area is zero for the vortex and $2\Omega$ for the rigid rotation, at every point that the loop can surround without enclosing the axis. These are the curls of @sec:dvc-examples, found without differentiating.
+(c) Shrink the loop to a point. The circulation per unit area is zero for the vortex and $2\Omega$ for the rigid rotation, at every point that the loop can surround without enclosing the axis. These are the curls of @sec:dvc-examples, and you found them without taking a derivative.
 :::
 
 ::: answer exr:dvc-tornado
@@ -189,9 +189,9 @@ The force has the form of the vortex of @eq:dvc-vortex. On a circle of radius $r
 
 (b) On a ring of radius $r$ the force points along the ring, counterclockwise, with the size $k/r$, so the work once round is $(k/r)(2\pi r) = 2\pi k = \qty{1.257}{J}$, the same for both rings. Each trip round adds \qty{1.257}{J} to the kinetic energy of the bead.
 
-(c) The test of @sec:dvc-identities runs one way: a force from a potential has no curl. The way back needs a region in which every loop can shrink to a point. The force is not defined at the origin, and the region of all other points has a hole there: a ring round the origin cannot shrink to a point without crossing it. So a zero curl off the origin does not make $\mathbf{F}$ a gradient there, and the work round the ring need not be zero. Any two rings round the origin give the same work, since the loop made of the two rings, joined by a cut, encloses no curl.
+(c) The test of @sec:dvc-identities runs one way: a force from a potential has no curl. The reverse needs a region in which every loop can shrink to a point. The force is not defined at the origin, and the region of all other points has a hole there: a ring round the origin cannot shrink to a point without crossing it. So a zero curl off the origin does not make $\mathbf{F}$ a gradient there, and the work round the ring need not be zero. The work is the same for any two rings round the origin, because there is no curl between them.
 
-(d) In the half plane $x > 0$ every loop can shrink to a point, so a potential exists. The polar angle $\theta = \arctan(y/x)$ has $\nabla\theta = (-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})/r^2$, so $\mathbf{F} = k\,\nabla\theta$ and $U = -k\theta = -k\arctan(y/x)$, plus a constant. Round the whole origin, $\theta$ grows by $2\pi$ and does not come back to its first value: $U$ cannot be a single function there.
+(d) In the half plane $x > 0$ every loop can shrink to a point, so a potential exists. The polar angle $\theta = \arctan(y/x)$ has $\nabla\theta = (-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})/r^2$, so $\mathbf{F} = k\,\nabla\theta$ and $U = -k\theta = -k\arctan(y/x)$, plus a constant. Round the whole origin, $\theta$ grows by $2\pi$ and does not come back to its first value, so $U$ cannot have a single value at each point there.
 :::
 
 ::: answer exr:dvc-plate
@@ -199,7 +199,7 @@ The force has the form of the vortex of @eq:dvc-vortex. On a circle of radius $r
 :::
 
 ::: solution exr:dvc-plate
-(a) $\nabla^2 T = 2a - 2a = 0$. At the point, $T = \qty{50}{°C} + (\qty{200}{K/m^2})\bigl((\qty{0.10}{m})^2 - (\qty{0.05}{m})^2\bigr) = \qty{51.5}{°C}$. The neighbours at $x \pm h$ add $2ah^2$ to the sum of the two, and the neighbours at $y \pm h$ add $-2ah^2$, so the mean of the four is \qty{51.5}{°C}, the value at the point, with no error, since the temperature has no terms of higher order.
+(a) $\nabla^2 T = 2a - 2a = 0$. At the point, $T = \qty{50}{°C} + (\qty{200}{K/m^2})\bigl((\qty{0.10}{m})^2 - (\qty{0.05}{m})^2\bigr) = \qty{51.5}{°C}$. The neighbours at $x \pm h$ add $2ah^2$ to the sum of the two, and the neighbours at $y \pm h$ add $-2ah^2$. So the mean of the four is \qty{51.5}{°C}, the value at the point. It is exact here, because the temperature has no terms of higher order.
 
 (b) $\nabla^2 T = -2b - 2b = -4b = \qty{-2000}{K/m^2}$. The flow of heat has $\nabla \cdot \mathbf{q} = -\lambda\nabla^2 T = (\qty{50}{W/(m K)})(\qty{2000}{K/m^2}) = \qty{1.0e5}{W/m^3}$. In a steady state the heat that leaves each small box each second must be made inside it, so the current makes \qty{1.0e5}{W/m^3}: the divergence of $\mathbf{q}$ is the source density of heat.
 
@@ -247,7 +247,7 @@ and $\zeta = \qty{-2.0252e-5}{s^{-1}} - \qty{9.272e-6}{s^{-1}} = \qty{-2.952e-5}
 
 (c) $f = 2\Omega\sin\varphi = 2(\qty{7.2921e-5}{rad/s})(0.6472) = \qty{9.439e-5}{s^{-1}}$, so $\zeta/f = -0.313$. The water turns at $|\zeta|/2 = \qty{1.476e-5}{rad/s}$, once in \qty{4.26e5}{s}, or 4.93 days.
 
-(d) This ring turns the other way from the eddy south of the stream, at a similar rate: $|\zeta|$ is \qty{2.95e-5}{s^{-1}} here and \qty{3.31e-5}{s^{-1}} there, and both Rossby numbers are near a third. Both values come from a grid only a few cells across each feature, so both are lower bounds on the turning of the cores.
+(d) This ring turns the other way from the eddy south of the stream, at a similar rate: $|\zeta|$ is \qty{2.95e-5}{s^{-1}} here and \qty{3.31e-5}{s^{-1}} there, and both Rossby numbers are near a third. On this grid each eddy is only a few cells across, so both cores probably turn faster than these values say.
 :::
 
 ::: answer exr:dvc-lab-layer
@@ -255,7 +255,7 @@ and $\zeta = \qty{-2.0252e-5}{s^{-1}} - \qty{9.272e-6}{s^{-1}} = \qty{-2.952e-5}
 :::
 
 ::: solution exr:dvc-lab-layer
-(a) In the table layer, $\partial B_x/\partial x \approx (36.7 - 105.7)/(\qty{4.0}{cm}) = \qty{-17.25}{\mu T/cm}$ and $\partial B_y/\partial y \approx (15.8 + 14.1)/(\qty{4.0}{cm}) = \qty{7.475}{\mu T/cm}$, with the sum \qty{-9.775}{\mu T/cm}. In the block layer, $(33.5 - 89.3)/4.0 = -13.95$ and $(11.8 + 11.9)/4.0 = 5.925$, with the sum \qty{-8.025}{\mu T/cm}. (b) The field of the magnet is not a field in a plane: the lines that weaken along $x$ also spread out along $z$, above and below the plane of the magnet. The sum in the plane leaves out $\partial B_z/\partial z$, which the two layers give as \qty{6.90}{\mu T/cm}. With it the divergence is $(-9.775 - 8.025)/2 + 6.90 = \qty{-2.00}{\mu T/cm}$, within the errors of zero and of the grid. A map in one layer cannot test $\nabla \cdot \mathbf{B} = 0$; it needs a second layer.
+(a) In the table layer, $\partial B_x/\partial x \approx (36.7 - 105.7)/(\qty{4.0}{cm}) = \qty{-17.25}{\mu T/cm}$ and $\partial B_y/\partial y \approx (15.8 + 14.1)/(\qty{4.0}{cm}) = \qty{7.475}{\mu T/cm}$, with the sum \qty{-9.775}{\mu T/cm}. In the block layer, $(33.5 - 89.3)/4.0 = -13.95$ and $(11.8 + 11.9)/4.0 = 5.925$, with the sum \qty{-8.025}{\mu T/cm}. (b) The field of the magnet is not a field in a plane: while it weakens along $x$, its lines also spread out along $z$, above and below the plane of the magnet. The sum in the plane leaves out $\partial B_z/\partial z$, which the two layers give as \qty{6.90}{\mu T/cm}. With it the divergence is $(-9.775 - 8.025)/2 + 6.90 = \qty{-2.00}{\mu T/cm}$, within the errors of zero and of the grid. A map in one layer cannot test $\nabla \cdot \mathbf{B} = 0$; it needs a second layer.
 :::
 
 ::: answer exr:dvc-lab-earth
@@ -263,7 +263,7 @@ and $\zeta = \qty{-2.0252e-5}{s^{-1}} - \qty{9.272e-6}{s^{-1}} = \qty{-2.952e-5}
 :::
 
 ::: solution exr:dvc-lab-earth
-(a) The field of the Earth is the same at every point of the grid, so it adds the same amount to each reading and drops out of every difference of @eq:dvc-central: the divergence and the curl do not change. The arrows do, since each one is then the sum of the field of the magnet and of the Earth, \qty{19.4}{\mu T} in the plane. (b) In axes turned counterclockwise by $\alpha$, the components are $B_x' = B_x\cos\alpha + B_y\sin\alpha$ and $B_y' = -B_x\sin\alpha + B_y\cos\alpha$. With $\cos 2.0^\circ = 0.99939$ and $\sin 2.0^\circ = 0.034899$, $B_x' = 55.066 - 0.161 = \qty{54.906}{\mu T}$ and $B_y' = -1.923 - 4.597 = \qty{-6.520}{\mu T}$: the changes are \qty{-0.19}{\mu T} and \qty{-1.92}{\mu T}. The Earth taken away was measured with the phone straight, so the changes stay in the reading. The reading at $(14, 0)$ is the E neighbour of $(12, 0)$. In the curl of the table layer it enters as $B_{y,\mathrm{E}}/(\qty{4.0}{cm})$, a change of \qty{-0.480}{\mu T/cm}, and the curl of the lab is the mean of two layers, so it changes by \qty{-0.240}{\mu T/cm}, from 0.76 to \qty{0.52}{\mu T/cm}. This is less than $\sigma_\mathrm{curl} = \qty{0.61}{\mu T/cm}$: one turned reading would not show. In the divergence the change of $B_x$ enters as $-0.194/4.0/2 = \qty{-0.024}{\mu T/cm}$. A turn of the phone moves mostly the component across the field, and so the curl more than the divergence.
+(a) The field of the Earth is the same at every point of the grid, so it adds the same amount to each reading and drops out of every difference of @eq:dvc-central. The divergence and the curl do not change. The arrows do, because each one is then the sum of the field of the magnet and the field of the Earth, \qty{19.4}{\mu T} in the plane. (b) In axes turned counterclockwise by $\alpha$, the components are $B_x' = B_x\cos\alpha + B_y\sin\alpha$ and $B_y' = -B_x\sin\alpha + B_y\cos\alpha$. With $\cos 2.0^\circ = 0.99939$ and $\sin 2.0^\circ = 0.034899$, $B_x' = 55.066 - 0.161 = \qty{54.906}{\mu T}$ and $B_y' = -1.923 - 4.597 = \qty{-6.520}{\mu T}$: the changes are \qty{-0.19}{\mu T} and \qty{-1.92}{\mu T}. The field of the Earth that you take away was measured with the phone straight, so the changes stay in the reading. The reading at $(14, 0)$ is the E neighbour of $(12, 0)$. In the curl of the table layer it enters as $B_{y,\mathrm{E}}/(\qty{4.0}{cm})$, a change of \qty{-0.480}{\mu T/cm}, and the curl of the lab is the mean of two layers, so it changes by \qty{-0.240}{\mu T/cm}, from 0.76 to \qty{0.52}{\mu T/cm}. This is less than $\sigma_\mathrm{curl} = \qty{0.61}{\mu T/cm}$: one turned reading would not show. In the divergence the change of $B_x$ enters as $-0.194/4.0/2 = \qty{-0.024}{\mu T/cm}$. A turn of the phone moves mostly the component across the field, and so the curl more than the divergence.
 :::
 
 ::: answer exr:dvc-lab-step
@@ -283,7 +283,7 @@ Set the derivative of $E^2 = a^2h^4 + b^2/h^2$ with respect to $h$ to zero. At t
 :::
 
 ::: solution exr:dvc-misc-zero
-(a) $\nabla \cdot \mathbf{v} = \partial(bx)/\partial x = b = \qty{0.40}{s^{-1}}$ at every point, the plane $x = 0$ included, where the flow is zero; the curl is zero, since $v_x$ depends only on $x$. This answers "the divergence is zero where the field is zero": the flow spreads out from the plane on both sides. (b) The divergence is $0 + 0 = 0$, and by @eq:dvc-curl-z the curl is $\Omega + \Omega = 2\Omega = \qty{0.40}{s^{-1}}$ along $z$, on the axis too, where the flow is zero: the same misconception, for the curl. (c) $\nabla \cdot \mathbf{v} = a + a - 2a = 0$, and every component depends only on its own coordinate, so the curl is zero. The flow comes in along $z$ and leaves along $x$ and $y$; along the $z$ axis it gets weaker toward the origin and still has no divergence, which answers "a field that gets weaker has a negative divergence".
+(a) $\nabla \cdot \mathbf{v} = \partial(bx)/\partial x = b = \qty{0.40}{s^{-1}}$ at every point, the plane $x = 0$ included, where the flow is zero; the curl is zero, since $v_x$ depends only on $x$. This answers "the divergence is zero where the field is zero": the flow spreads out from the plane on both sides. (b) The divergence is $0 + 0 = 0$, and by @eq:dvc-curl-z the curl is $\Omega + \Omega = 2\Omega = \qty{0.40}{s^{-1}}$ along $z$, on the axis too, where the flow is zero. This answers the same misconception, for the curl. (c) $\nabla \cdot \mathbf{v} = a + a - 2a = 0$, and every component depends only on its own coordinate, so the curl is zero. The flow comes in along $z$ and leaves along $x$ and $y$; along the $z$ axis it gets weaker toward the origin and still has no divergence, which answers "a field that gets weaker has a negative divergence".
 :::
 
 ::: answer exr:dvc-two-parts
