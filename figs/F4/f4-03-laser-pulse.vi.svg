@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.09pt" height="123.81pt" viewBox="0 0 380.09 123.81">
 <!-- figure f4-03-laser-pulse from figs/F4/f4-03-laser-pulse.py, function laser_pulse; fig:ftr-laser-pulse -->
-<metadata id="m3-figure">{"name": "f4-03-laser-pulse", "source": "figs/F4/f4-03-laser-pulse.py", "function": "laser_pulse", "labels": ["fig:ftr-laser-pulse"], "sha256": "d1efd6edf4f25e8e94a13ca99f81c7361ddda13d3d168027421f089731be5b86", "sidecar": "c9a0f111a65e2e02fd3b68cc19dd77c99236a88039339051da118253e6fcfdaf", "alt": "(a) A coloured wave of about fifteen fast oscillations against the time from minus 20 to 20 femtoseconds, tallest in the middle, inside a dashed bell-shaped envelope and its mirror. (b) A single peak against the wavelength from 650 to 1000 nanometres, with its top at 800 nanometres and dots at half height near 756 and 850 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-laser-pulse", "source": "figs/F4/f4-03-laser-pulse.py", "function": "laser_pulse", "labels": ["fig:ftr-laser-pulse"], "sha256": "d1efd6edf4f25e8e94a13ca99f81c7361ddda13d3d168027421f089731be5b86", "sidecar": "0eb40b9ca7ffeeff280201d37e811e5de42d6c7a106823d13a2aa3dd50b0d19f", "alt": "(a) A coloured wave of about fifteen fast oscillations against the time from minus 20 to 20 femtoseconds, tallest in the middle, inside a dashed bell-shaped envelope and its mirror. (b) A single peak against the wavelength from 650 to 1000 nanometres, with its top at 800 nanometres and dots at half height near 756 and 850 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

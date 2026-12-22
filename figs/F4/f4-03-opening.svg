@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.83pt" height="132.81pt" viewBox="0 0 380.83 132.81">
 <!-- figure f4-03-opening from figs/F4/f4-03-opening.py, function opening; fig:ftr-opening -->
-<metadata id="m3-figure">{"name": "f4-03-opening", "source": "figs/F4/f4-03-opening.py", "function": "opening", "labels": ["fig:ftr-opening"], "sha256": "abd9098f6328f08e844a7bde46754ce46ec90024a668f98c7ab5d1bd129125c5", "alt": "(a) A sketch from the side: a laser pointer on the left sends a coloured beam to the right, past a dot that marks a hair, to a wall at the distance L of 2.5 metres; on the wall a row of short marks shows the spots. (b) A graph of the light on the wall against the place from minus 70 to 70 millimetres. A tall central peak of height 1 is flanked by smaller and smaller side peaks, with the dark places, marked by dots, about 20 millimetres apart on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-opening", "source": "figs/F4/f4-03-opening.py", "function": "opening", "labels": ["fig:ftr-opening"], "sha256": "db667cdbd31c776317889afe7ea2d917b3fec32da1db08f731fc9b75b5ad38ac", "alt": "(a) A sketch from the side: a laser pointer on the left sends a coloured beam to the right, past a dot that marks a hair, to a wall at the distance L of 2.5 metres; on the wall a row of short marks shows the spots. (b) A graph of the light on the wall against the place from minus 70 to 70 millimetres. A tall central peak of height 1 is flanked by smaller and smaller side peaks, with the dark places, marked by dots, about 20 millimetres apart on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,13 +123,13 @@
 <path fill="#e1e3e6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 11.03 -60.89 L 41.27 -60.89 L 41.27 -48.79 L 11.03 -48.79 Z M 11.03 -60.89 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 41.27 -54.85 L 142.08 -54.85 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 142.08 -88.44 L 142.08 -21.23 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -84.08 L 144.77 -80.05 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -75.01 L 144.77 -70.95 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -65.93 L 144.77 -61.88 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -58.54 L 144.77 -51.14 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -47.79 L 144.77 -43.74 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -38.72 L 144.77 -34.67 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
-<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 144.77 -29.65 L 144.77 -25.6 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -84.08 L 139.38 -80.05 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -75.01 L 139.38 -70.95 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -65.93 L 139.38 -61.88 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -58.54 L 139.38 -51.14 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -47.79 L 139.38 -43.74 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -38.72 L 139.38 -34.67 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
+<path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 139.38 -29.65 L 139.38 -25.6 " transform="matrix(0.999, 0, 0, -0.999, -1.56, 1.515)"/>
 <g fill="#000000">
 <use xlink:href="#glyph-0-0" x="82.836" y="94.581"/>
 </g>

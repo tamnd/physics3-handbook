@@ -71,11 +71,11 @@ def width_products(a, b, c):
         g.curve((W, spectrum(p)), color=col, width=style.CURVE, dash=dash)
     b.caption = "the energy spectra"
 
-    h = ph.Frame(c, (0, 0.75), (0, 4), box=(0, 0, 1.3, 1.6))
+    h = ph.Frame(c, (0, 1.05), (0, 4.4), box=(0, 0, 1.5, 1.6))
     h.axes("", "", xticks=[0, 0.5], yticks=[], grid=False)
-    c.path([h(0.5, 0), h(0.5, 4)], color="ink", width=style.CTRL, dash="dashed")
+    c.path([h(0.5, 0), h(0.5, 4.4)], color="ink", width=style.CTRL, dash="dashed")
     for i, (p, (col, dash), name) in enumerate(zip(PROD, STY, NAMES)):
-        y0, y1 = 3.0 - i, 3.3 - i
+        y0, y1 = 3.4 - i, 3.7 - i
         c.path([h(0, y0), h(p, y0), h(p, y1), h(0, y1)], color=col, width=style.CURVE, dash=dash, closed=True)
         c.label(h(p, (y0 + y1) / 2), "%.3f" % p, pos="right", gap=2)
         if name == "cos^2":

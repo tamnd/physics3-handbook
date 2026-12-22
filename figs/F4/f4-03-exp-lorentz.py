@@ -35,7 +35,8 @@ ALT = ("(a) A graph of a wave against the time from minus 1 to 5 decay times: ze
 @figure("f4-03-exp-lorentz", size=(FULL, 1.9), panels=2, ratios=(1.3, 1.0), share=False, alt=ALT)
 def exp_lorentz(a, b):
     f = ph.Frame(a, (-1, 5), (-1.1, 1.1), box=(0, 0, 3.0, 1.6))
-    f.axes("\\gamma t", "", xticks=[-1, 0, 1, 2, 3, 4, 5], yticks=[-1, 0, 1], grid=False, xat=0.0)
+    f.axes("\\gamma t", "", xticks=[-1, 0, 1, 2, 3, 4, 5], yticks=[-1, 0, 1], grid=False, xat=-1.1)
+    a.path([f(-1, 0.0), f(5, 0.0)], color="muted", width=style.GRID)
     t = np.linspace(0, 5, 4001)
     for s in (1, -1):
         f.curve((t, s * np.exp(-t)), color="ink", width=style.CTRL, dash="dashed")

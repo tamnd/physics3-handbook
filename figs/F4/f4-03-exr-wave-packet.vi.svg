@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.36pt" height="125.46pt" viewBox="0 0 373.36 125.46">
 <!-- figure f4-03-exr-wave-packet from figs/F4/f4-03-exr-wave-packet.py, function exr_wave_packet; fig:ftr-exr-wave-packet -->
-<metadata id="m3-figure">{"name": "f4-03-exr-wave-packet", "source": "figs/F4/f4-03-exr-wave-packet.py", "function": "exr_wave_packet", "labels": ["fig:ftr-exr-wave-packet"], "sha256": "e7b9afa610302862fc6c3cacbded807513386b41d47d5af4aa87994933898e63", "sidecar": "04e69a507b6646d04e0a3f81efeee3ff54c18c3f5ee9313205ca93d346758d4a", "alt": "(a) A wave of fast oscillations against x over s from minus 5 to 5, tallest at 0, inside a dashed bell-shaped envelope and its mirror. (b) A coloured bell of height 1 against the offset of the wave number from minus 2 to 2, with dots at plus and minus one half where it has fallen to about 0.6."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-exr-wave-packet", "source": "figs/F4/f4-03-exr-wave-packet.py", "function": "exr_wave_packet", "labels": ["fig:ftr-exr-wave-packet"], "sha256": "e7b9afa610302862fc6c3cacbded807513386b41d47d5af4aa87994933898e63", "sidecar": "6920e0e50aef9d534b09400ae55c7415ef554808632fe121a71295865ea7e260", "alt": "(a) A wave of fast oscillations against x over s from minus 5 to 5, tallest at 0, inside a dashed bell-shaped envelope and its mirror. (b) A coloured bell of height 1 against the offset of the wave number from minus 2 to 2, with dots at plus and minus one half where it has fallen to about 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

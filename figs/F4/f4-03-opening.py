@@ -1,10 +1,11 @@
 """F4, Chapter 3, fig:ftr-opening. A hair in a laser beam and the row of spots on the wall.
 
 (a) A red laser pointer, a hair across its beam (dot, the hair seen end on) and the wall at L = 2.5 m, with the row
-of spots on the wall. (b) The light on the wall for a strip of width d = 80 um in light of lambda = 650 nm, the
-pattern of a single slit, I/I_0 = sinc^2(pi d y/(lambda L)) (accent), against the place y on the wall from -70 mm to
-70 mm. The dark spots (dots) fall at the steps lambda L/d = 20.3125 mm, 20.3 mm to three figures (asserted), on both
-sides of the centre. By Babinet's principle a hair of the same width gives the same pattern away from the centre.
+of spots on the side of the wall that faces the laser; the middle spot is the beam itself. (b) The light on the wall
+for a strip of width d = 80 um in light of lambda = 650 nm, the pattern of a single slit, I/I_0 = sinc^2(pi d
+y/(lambda L)) (accent), against the place y on the wall from -70 mm to 70 mm. The dark spots (dots) fall at the
+steps lambda L/d = 20.3125 mm, 20.3 mm to three figures (asserted), on both sides of the centre. By Babinet's
+principle a hair of the same width gives the same pattern away from the centre.
 """
 
 import math
@@ -42,7 +43,7 @@ def opening(a, b):
     a.text((3.9, 1.15), "wall")
     for k in range(-3, 4):
         h = 0.11 if k == 0 else 0.06
-        a.path([(3.98, 0.27 * k - h), (3.98, 0.27 * k + h)], color="accent", width=style.CURVE)
+        a.path([(3.82, 0.27 * k - h), (3.82, 0.27 * k + h)], color="accent", width=style.CURVE)
     a.brace((3.9, -0.75), (1.5, -0.75), "L = 2.5\\,\\mathrm{m}")
     a.caption = "the set-up"
 

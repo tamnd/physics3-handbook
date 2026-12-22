@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.47pt" height="131.24pt" viewBox="0 0 375.47 131.24">
 <!-- figure f4-03-shift from figs/F4/f4-03-shift.py, function shift; fig:ftr-shift -->
-<metadata id="m3-figure">{"name": "f4-03-shift", "source": "figs/F4/f4-03-shift.py", "function": "shift", "labels": ["fig:ftr-shift"], "sha256": "84fe7d26053707cbd612536af65fcf7526feb2d575ed774c81c0255e7b564591", "sidecar": "e79e5538639a6ef2351ccfed36939af2f61a40e48ca7c79ddb1946c5e459f834", "alt": "(a) Two bell-shaped pulses of height 1 against the time: a dashed one centred at 0 and a dark one centred at 3. (b) A coloured curve that oscillates between two dashed bell curves, the upper one of height 1 and its mirror below, against a horizontal axis from minus 3 to 3; hollow dots mark where it crosses zero on the right."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-shift", "source": "figs/F4/f4-03-shift.py", "function": "shift", "labels": ["fig:ftr-shift"], "sha256": "84fe7d26053707cbd612536af65fcf7526feb2d575ed774c81c0255e7b564591", "sidecar": "9c256759c581d076f91e8dddfa363ac418dce388b74e4cf8fd53936450619984", "alt": "(a) Two bell-shaped pulses of height 1 against the time: a dashed one centred at 0 and a dark one centred at 3. (b) A coloured curve that oscillates between two dashed bell curves, the upper one of height 1 and its mirror below, against a horizontal axis from minus 3 to 3; hollow dots mark where it crosses zero on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

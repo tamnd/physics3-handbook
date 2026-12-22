@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.97pt" height="121.95pt" viewBox="0 0 322.97 121.95">
 <!-- figure f4-03-exr-two-pulses from figs/F4/f4-03-exr-two-pulses.py, function exr_two_pulses; fig:ftr-exr-two-pulses -->
-<metadata id="m3-figure">{"name": "f4-03-exr-two-pulses", "source": "figs/F4/f4-03-exr-two-pulses.py", "function": "exr_two_pulses", "labels": ["fig:ftr-exr-two-pulses"], "sha256": "624318103d27b43d19e65858460d1cd86de04a10422ca3ffc8b15872dffc6466", "sidecar": "6b82a35a6da35d1a8969819ca90676ce66abcc7c2d0b660df7489e25cee2f59d", "alt": "A graph against the offset of the frequency from minus 4 to 4 terahertz, on a grid. A dashed bell of height 1 at 0 encloses a coloured curve of fringes: peaks at 0 and near each whole terahertz, which touch the dashed bell and shrink with it, and zeros halfway between them."}</metadata>
+<metadata id="m3-figure">{"name": "f4-03-exr-two-pulses", "source": "figs/F4/f4-03-exr-two-pulses.py", "function": "exr_two_pulses", "labels": ["fig:ftr-exr-two-pulses"], "sha256": "624318103d27b43d19e65858460d1cd86de04a10422ca3ffc8b15872dffc6466", "sidecar": "4f2d96f07c0aa7920a09da107bdcb58ea9403ecfa50c0338b166fd1f5f815a26", "alt": "A graph against the offset of the frequency from minus 4 to 4 terahertz, on a grid. A dashed bell of height 1 at 0 encloses a coloured curve of fringes: peaks at 0 and near each whole terahertz, which touch the dashed bell and shrink with it, and zeros halfway between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
