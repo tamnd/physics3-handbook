@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cốc giấy rơi"
 source: content/F1-estimation-scaling-and-dimensional-analysis/06-similarity/06-smy-cases-lab.md
-source_hash: "7641c32e"
+source_hash: "cd58820f"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ $$ v = v_\text{t}\sqrt{1 - e^{-2gy/v_\text{t}^{2}}} . $$ {#eq:smy-cases-speed}
 Độ dài $v_\text{t}^{2}/(2g)$ đặt ra thang đo. Một cốc đơn với $v_\text{t} = \qty{1}{m/s}$ có $v_\text{t}^{2}/(2g) = \qty{0.05}{m}$, và sau khi rơi 0,2 m nó có 0,99 của $v_\text{t}$. Một chồng nặng hơn 9 lần thì nhanh hơn 3 lần, và độ dài $v_\text{t}^{2}/(2g)$ của nó dài hơn 9 lần. Một chồng nhẹ đạt tốc độ giới hạn sau một quãng rơi ngắn, nhưng một chồng nặng cần một quãng rơi dài.
 
 ::: lab lab:smy-paper-cases (Cốc giấy rơi) {kind=home kit=phone}
-*Mục tiêu.* Đo tốc độ của các chồng 1, 2, 4, 6 và 9 cốc giấy trên mét cuối của một quãng rơi 2,0 m, tìm số mũ của $n$ từ một phép khớp log-log, và so sánh nó với $\frac{1}{2}$.
+*Mục tiêu.* Đo tốc độ của các chồng 1, 2, 4, 6 và 9 cốc giấy trên mét cuối của một quãng rơi 2,0 m. Tìm số mũ của $n$ từ một phép khớp log-log, và so sánh nó với $\frac{1}{2}$.
 
 *Dụng cụ.* Một gói ít nhất 9 cốc giấy nướng bánh, tất cả cùng một cỡ. Một thước dây và băng dính giấy. Một bức tường với sàn trống phía trước. Một điện thoại quay chậm ở 240 khung hình mỗi giây, và một giá đỡ hoặc một chồng sách cho nó. Một cái ghế bậc chắc chắn, và một người thứ hai.
 

@@ -19,7 +19,7 @@ $$ v = v_\text{t}\sqrt{1 - e^{-2gy/v_\text{t}^{2}}} . $$ {#eq:smy-cases-speed}
 The length $v_\text{t}^{2}/(2g)$ sets the scale. A single case with $v_\text{t} = \qty{1}{m/s}$ has $v_\text{t}^{2}/(2g) = \qty{0.05}{m}$, and after a fall of 0.2 m it has 0.99 of $v_\text{t}$. A stack 9 times heavier is 3 times faster, and its length is 9 times longer. A light stack is at its terminal speed after a short fall, but a heavy stack needs a long one.
 
 ::: lab lab:smy-paper-cases (Falling paper cases) {kind=home kit=phone}
-*Goal.* Measure the speed of stacks of 1, 2, 4, 6 and 9 paper cases over the last metre of a fall of 2.0 m, find the exponent of $n$ from a log-log fit, and compare it with $\frac{1}{2}$.
+*Goal.* Measure the speed of stacks of 1, 2, 4, 6 and 9 paper cases over the last metre of a fall of 2.0 m. Find the exponent of $n$ from a log-log fit, and compare it with $\frac{1}{2}$.
 
 *Kit.* A pack of at least 9 paper cases for baking, all of one size. A tape measure and masking tape. A wall with a clear floor in front of it. A phone that films slow motion at 240 frames per second, and a stand or a pile of books for it. A sturdy step stool, and a second person.
 

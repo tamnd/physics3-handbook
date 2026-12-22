@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F1-estimation-scaling-and-dimensional-analysis/06-similarity/exercises.md
-source_hash: "b7c0d209"
+source_hash: "59722ed7"
 translator: agent:f1
 reviewed_by: ""
 ---

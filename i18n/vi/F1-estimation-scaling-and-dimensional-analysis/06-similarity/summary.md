@@ -1,12 +1,12 @@
 ---
 title: "Tóm tắt"
 source: content/F1-estimation-scaling-and-dimensional-analysis/06-similarity/summary.md
-source_hash: "b4b7683a"
+source_hash: "ffd39155"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-- Một mô hình và vật của nó có thể có ba loại đồng dạng: hình học, cùng hình dạng; động học, cùng kiểu dòng chảy; động lực học, cùng tỉ số của các lực. Định luật đồng dạng: nếu danh sách của một định luật đầy đủ và mô hình có cùng hình dạng và cùng giá trị của mọi nhóm độc lập, nó có cùng giá trị của nhóm chứa đại lượng chưa biết. Khi đó các lực có tỉ số $\rho v^{2} L^{2}$. Hai quạt cùng một hình dạng tuân theo định luật này: một quạt lớn gấp đôi quay với 0,75 tốc độ đẩy lượng không khí gấp 6 lần với công suất gấp 13,5 lần.
+- Một mô hình và vật của nó có thể có ba loại đồng dạng: hình học, cùng hình dạng; động học, cùng kiểu dòng chảy; động lực học, cùng tỉ số của các lực. Định luật đồng dạng có hai điều kiện: danh sách của định luật đầy đủ, và mô hình có cùng hình dạng và cùng giá trị của mọi nhóm độc lập. Khi đó mô hình có cùng giá trị của nhóm chứa đại lượng chưa biết. Khi đó các lực có tỉ số $\rho v^{2} L^{2}$. Hai quạt cùng một hình dạng tuân theo định luật này: một quạt lớn gấp đôi quay với 0,75 tốc độ đẩy lượng không khí gấp 6 lần với công suất gấp 13,5 lần.
 - Số Reynolds $\mathrm{Re} = vL/\nu$ là bậc độ lớn của tỉ số giữa quán tính và độ nhớt. Độ nhớt thắng khi $\mathrm{Re} \ll 1$. Vệt sau một hình trụ dài ổn định dưới $\mathrm{Re} = 49$ và tạo ra một dãy xoáy ở trên giá trị đó. Các vật chuyển động trải dài 14 bậc lũy thừa của 10 của $\mathrm{Re}$. Một vi khuẩn tắt động cơ của nó trôi được $\qty{6.6e-12}{m}$. Một mô hình máy bay với $\lambda = 5$ cần tốc độ gấp 5 lần trong cùng không khí, và khi đó số Mach làm thay đổi dòng chảy.
 - Số Froude $\mathrm{Fr} = v^{2}/(gL)$ là bậc độ lớn của tỉ số giữa quán tính và trọng lực, với các dòng chảy có mặt thoáng. Một con tàu gặp sóng mũi của chính nó ở tốc độ thân tàu, $\mathrm{Fr} = 1/(2\pi)$: 21,6 m/s với 300 m. Đi bộ là một con lắc lộn ngược và cần $\mathrm{Fr} \le 1$. Người ta chuyển sang chạy ở gần $\mathrm{Fr} = 0.5$ xuống đến 0,4 trọng trường của Trái Đất. Trong trọng trường của Mặt Trăng, họ chuyển ở tốc độ gấp 1,67 lần tốc độ mà quy tắc dự đoán.
 - Lực cản của một con tàu tuân theo $C_\mathrm{T} = f(\mathrm{Re}, \mathrm{Fr})$. Một mô hình với $\lambda = 50$ cần 1,70 m/s để có cùng $\mathrm{Fr}$ nhưng cần 506 m/s để có cùng $\mathrm{Re}$, nên không mô hình nào trong nước có cả hai. Phương pháp Froude chia $C_\mathrm{T}$ thành một phần ma sát lấy từ đường ITTC 1957 và một phần dư mà mô hình cho. Với tàu container nó cho 2,20 MN và 26,4 MW, trong khi việc chia tỉ lệ toàn bộ lực cản theo $\lambda^{3}$ cho giá trị lớn hơn 1,69 lần. Số Mach và số Weber cùng với $\mathrm{Re}$ và $\mathrm{Fr}$ dùng cho các dòng khí nhanh và cho sức căng bề mặt.

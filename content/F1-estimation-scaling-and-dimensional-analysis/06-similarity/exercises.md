@@ -5,7 +5,7 @@ title: Exercises
 ## Similarity and the groups
 
 ::: exercise exr:smy-scale-ratios {level=1 kind=derivation}
-A model with the scale factor $\lambda$ has the same $\mathrm{Fr}$ as its body, in the same fluid and under the same $g$. Show that every time of the model is $\lambda^{1/2}$ times shorter, every flow of volume per second is $\lambda^{5/2}$ times smaller, every force is $\lambda^{3}$ times smaller and every power is $\lambda^{7/2}$ times smaller than on the body.
+A model with the scale factor $\lambda$ has the same $\mathrm{Fr}$ as its body, in the same fluid and under the same $g$. Show that every time of the model is $\lambda^{1/2}$ times shorter and every flow of volume per second is $\lambda^{5/2}$ times smaller than on the body. Show also that every force is $\lambda^{3}$ times smaller and every power is $\lambda^{7/2}$ times smaller.
 :::
 
 ::: exercise exr:smy-spillway {level=2 kind=computation}
@@ -17,7 +17,7 @@ A model of a dam with a spillway, in cross-section, for @exr:smy-spillway. Not t
 :::
 
 ::: exercise exr:smy-three-re {level=1 kind=estimation}
-Find $\mathrm{Re}$ for (a) a raindrop of diameter 2.0 mm that falls at 6.5 m/s in air, (b) a cyclist with a length of 1.7 m at 10 m/s in air, (c) a red blood cell of 8 µm that moves at 1 mm/s through blood plasma with $\nu = \qty{1.2e-6}{m^2/s}$. Use the $\nu$ of air of @sec:smy-reynolds. For each one, say which force wins.
+Find $\mathrm{Re}$ for three cases. (a) A raindrop of diameter 2.0 mm that falls at 6.5 m/s in air. (b) A cyclist with a length of 1.7 m at 10 m/s in air. (c) A red blood cell of 8 µm that moves at 1 mm/s through blood plasma with $\nu = \qty{1.2e-6}{m^2/s}$. Use the $\nu$ of air of @sec:smy-reynolds. For each one, say which force wins.
 :::
 
 ::: exercise exr:smy-honey-swimmer {level=2 kind=estimation}
