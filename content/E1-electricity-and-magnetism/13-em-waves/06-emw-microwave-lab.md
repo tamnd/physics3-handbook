@@ -2,7 +2,7 @@
 title: "Lab: the speed of light from a microwave oven"
 ---
 
-A [microwave oven]{.idx} is a metal box filled with a wave of about \qty{12}{cm}. The walls reflect the wave, and the waves that go back and forth make a [standing wave]{.idx sub="in a microwave oven"}, as in @exr:emw-standing. Where the field is large, food heats fast; where it is small, food stays cold. That is why an oven has a [turntable]{.idx key="microwave oven!turntable of"}: it carries the food through the hot and the cold places. Take the turntable out, and a bar of chocolate melts in spots. The spots are half a wavelength apart, and the label of the oven gives the frequency. Together they give the speed of light.
+Take the turntable out of a [microwave oven]{.idx}, and a bar of chocolate melts in spots, with hard chocolate between them. The oven is a metal box filled with a wave of about \qty{12}{cm}. Its walls reflect the wave, and the waves that go back and forth make a [standing wave]{.idx sub="in a microwave oven"}, as in @exr:emw-standing. Where the field is large, food heats fast; where it is small, food stays cold. That is why an oven has a [turntable]{.idx key="microwave oven!turntable of"}: it carries the food through the hot and the cold places. The spots are half a wavelength apart, and the label of the oven gives the frequency. Together they give the speed of light.
 
 ## Hot spots half a wavelength apart
 

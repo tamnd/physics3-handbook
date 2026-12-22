@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/solutions.md
-source_hash: "2f4f98d1"
+source_hash: "eaf2126f"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,26 @@ reviewed_by: ""
 2. Không: tích bằng $0{,}3$, dưới cận $0{,}5$.
 3. Phổ của nó chỉ giảm như $1/\omega$, nên $\omega^2|\tilde{f}|^2$ không giảm khi $\omega$ lớn, và tích phân định nghĩa $\Delta\omega$ tăng không giới hạn.
 4. Theo @eq:ftr-fwhm-product, $0{,}441/\qty{10}{THz} = \qty{44.1}{fs}$.
+:::
+
+::: answer chk:ftr-diffraction
+1. Khoảng cách là $\lambda L/d$, nên tăng gấp đôi thành \qty{24}{mm}.
+2. Sợi tóc để lại chùm tia trừ đi một khe. Chùm tia rộng, nên biến đổi của chùm hẹp và chỉ chiếu sáng phần giữa. Ở chỗ khác chỉ còn khe, và dấu trừ không làm đổi $|\tilde{a}|^2$.
+3. Các bậc $\pm 3$, $\pm 6$ và mọi bội số khác không của 3.
+4. Góc giảm một nửa, vì $\theta \approx \lambda/(\pi w)$.
+:::
+
+::: answer chk:ftr-sampling
+1. $1/\qty{0.10}{ms} = \qty{10}{kHz}$.
+2. Mọi tốc độ trên \qty{6}{kHz}.
+3. $\qty{10}{kHz}/1000 = \qty{10}{Hz}$, tức nghịch đảo độ dài \qty{0.1}{s} của bản ghi.
+4. Sai số là tổng các bản sao tại $\omega = 0$, và ở đó phổ Gauss gần như bằng không: $2e^{-2\pi^2} = 5{,}35 \times 10^{-9}$ với $T_\mathrm{s} = \sigma$.
+:::
+
+::: answer chk:ftr-hair-lab
+1. Đặt sai tâm thì mọi $y_n$ cùng cộng thêm một lượng như nhau. Điều đó đổi tung độ gốc $a$ của đường khớp và giữ nguyên độ dốc.
+2. $d = \lambda L/b$ tỉ lệ với $\lambda$, nên thành $\qty{71.8}{\mu m} \times 635/650 = \qty{70.2}{\mu m}$.
+3. $\qty{650e-9}{m} \times \qty{4.0}{m}/\qty{71.8e-6}{m} = \qty{36.2}{mm}$.
 :::
 
 ## Bài tập
@@ -235,4 +255,132 @@ $$ \tilde{\psi}(k) = 2s\sqrt{\pi}\,e^{-s^2(k - k_0)^2} . $$
 Khi đó $|\tilde{\psi}|^2 \propto e^{-2s^2(k - k_0)^2}$, một hàm Gauss có phương sai $1/(4s^2)$, nên $\Delta k = 1/(2s)$ và $\Delta x\,\Delta k = 1/2$: bó sóng đạt tới cận.
 
 (c) $\Delta p = \hbar\,\Delta k = \hbar/(2s) = \qty{1.0546e-34}{J.s}/(\qty{2.0e-10}{m}) = \qty{5.27e-25}{kg.m/s}$. Chia cho khối lượng của electron, \qty{9.109e-31}{kg}, độ tản mát tốc độ là \qty{5.79e5}{m/s}, khoảng $0{,}2\,\%$ tốc độ ánh sáng: một electron bị giữ trong một nguyên tử chuyển động nhanh chính vì nó bị giữ.
+:::
+
+::: answer exr:ftr-slit-width
+(a) \qty{81.8}{\mu m}. (b) $d^2/\lambda = \qty{12.6}{mm}$, nhỏ hơn nhiều so với \qty{2.0}{m}. (c) \qty{15.9}{mm}.
+:::
+
+::: solution exr:ftr-slit-width
+(a) Hai vết tối đầu tiên nằm tại $\pm\lambda L/d$, nên $\lambda L/d = \qty{26.0}{mm}/2 = \qty{13.0}{mm}$ và
+$$ d = \frac{\qty{532e-9}{m} \times \qty{2.0}{m}}{\qty{0.0130}{m}} = \qty{81.8}{\mu m} . $$
+(b) $d^2/\lambda = (\qty{81.8e-6}{m})^2/\qty{532e-9}{m} = \qty{12.6}{mm}$, và bức tường xa hơn 160 lần.
+
+(c) Khoảng cách tăng theo $\lambda$: $\qty{13.0}{mm} \times 650/532 = \qty{15.9}{mm}$.
+:::
+
+::: answer exr:ftr-far-field
+(a) \qty{0.385}{m} và \qty{6.15}{m}. (b) Khe \qty{0.5}{mm}. (c) Một thấu kính, với bức tường đặt ở mặt phẳng tiêu.
+:::
+
+::: solution exr:ftr-far-field
+(a) $(\qty{0.5e-3}{m})^2/\qty{650e-9}{m} = \qty{0.385}{m}$, và $(\qty{2e-3}{m})^2/\qty{650e-9}{m} = \qty{6.15}{m}$.
+
+(b) Căn phòng dài gấp 21 lần \qty{0.385}{m}, nên khe hẹp cho thấy trường xa. Với khe rộng, \qty{8}{m} chỉ bằng 1,3 lần $d^2/\lambda$. Hình nhiễu xạ ở đó còn thay đổi theo khoảng cách và chưa có các không điểm của @eq:ftr-slit.
+
+(c) Thấu kính hội tụ các tia song song về một điểm trên mặt phẳng tiêu. Vì thế mỗi hướng $\theta$ của trường xa rơi vào một chỗ ở đó. E3, Chương 11 xây dựng tiếp trên điều này.
+:::
+
+::: answer exr:ftr-grating
+(b) Các đỉnh tại $\sin\theta = m\lambda/s$, gấp $N^2$ lần đỉnh của một khe. (c) Không điểm đầu tiên cách đỉnh $\lambda/(Ns)$, tức \qty{0.65}{mm} trên tường của @fig:ftr-exr-grating.
+:::
+
+::: solution exr:ftr-grating
+(a) Độ mở là $\sum_{n=0}^{N-1} r(x - ns)$, tức khe $r$ tích chập với $N$ điểm cách nhau $s$. Theo quy tắc dịch, mỗi bản sao mang thừa số $e^{-iqns}$, nên
+$$ \tilde{a}(q) = d\operatorname{sinc}\frac{qd}{2}\sum_{n=0}^{N-1} e^{-iqns} = d\operatorname{sinc}\frac{qd}{2}\,\frac{1 - e^{-iNqs}}{1 - e^{-iqs}} . $$
+Dùng $|1 - e^{-i\alpha}| = 2|\sin(\alpha/2)|$ cho từng thừa số, $|\tilde{a}|^2$ bằng $d^2\operatorname{sinc}^2(qd/2)$ nhân với $\sin^2(Nqs/2)/\sin^2(qs/2)$.
+
+(b) Khi $qs = 2\pi m$, mọi số hạng của tổng bằng $1$, nên tổng bằng $N$ và bình phương bằng $N^2$. Với $q = k\sin\theta = 2\pi\sin\theta/\lambda$, điều kiện thành $\sin\theta = m\lambda/s$.
+
+(c) Tử số bằng không khi $Nqs/2$ là bội số của $\pi$, nên các không điểm cách nhau $2\pi/(Ns)$ theo $q$, hay $\lambda/(Ns)$ theo $\sin\theta$. Không điểm đầu tiên cạnh một đỉnh cách đỉnh đúng khoảng ấy. Giữa hai đỉnh, tử số có $N - 1$ không điểm, và giữa hai không điểm liền nhau có một đỉnh yếu, tổng cộng $N - 2$ đỉnh. Với $N = 5$ có ba đỉnh yếu, và các không điểm cách nhau $\lambda L/(Ns) = \qty{0.65}{mm}$ trên tường.
+:::
+
+::: answer exr:ftr-two-slit-orders
+(a) \qty{2.66}{mm} và \qty{7.98}{mm}. (b) Các bậc $\pm 3$, $\pm 6$, v.v. (c) Năm.
+:::
+
+::: solution exr:ftr-two-slit-orders
+(a) Theo @eq:ftr-two-slits, các vân cách nhau $\lambda L/s = \qty{532e-9}{m} \times \qty{1.5}{m}/\qty{0.30e-3}{m} = \qty{2.66}{mm}$. Đường bao có không điểm đầu tiên tại $\lambda L/d = \qty{7.98}{mm}$.
+
+(b) $s/d = 3$, nên vân bậc 3 rơi đúng vào không điểm đầu tiên của đường bao. Mọi bậc là bội số của 3 đều rơi vào một không điểm.
+
+(c) Búp giữa trải từ \qty{-7.98}{mm} tới \qty{7.98}{mm} và chứa các bậc từ $-2$ tới $2$, tức năm vân sáng.
+:::
+
+::: answer exr:ftr-beam-moon
+(a) Khoảng \qty{160}{km}. (b) Khoảng \qty{130}{m}. (c) Khoảng \qty{1.9}{km}, do không khí quyết định.
+:::
+
+::: solution exr:ftr-beam-moon
+(a) $\theta = \qty{650e-9}{m}/(\pi \times \qty{0.5e-3}{m}) = \qty{4.14e-4}{rad}$. Ở khoảng cách \qty{3.844e8}{m}, bán kính là $\theta L = \qty{1.59e5}{m}$, cỡ \qty{160}{km}.
+
+(b) $\theta = \qty{532e-9}{m}/(\pi \times \qty{0.5}{m}) = \qty{3.39e-7}{rad}$, và $\theta L = \qty{130}{m}$. Chùm tia rộng gấp nghìn lần và ánh sáng xanh hơn, nên nó loe ra ít hơn 1220 lần.
+
+(c) Một giây cung bằng $\pi/(180 \times 3600) = \qty{4.85e-6}{rad}$, và ở Mặt Trăng góc ấy ứng với \qty{1.86}{km}. Không khí làm chùm loe ra gấp 14 lần so với kính thiên văn, nên không khí quyết định kích thước vệt sáng.
+:::
+
+::: answer exr:ftr-lab-green
+(a) \qty{2.73}{m}. (b) \qty{18.52}{mm}. (c) $d = \qty{72.3}{\mu m}$, và bút đỏ có bước sóng \qty{654}{nm}.
+:::
+
+::: solution exr:ftr-lab-green
+(a) Từ $n = -6$ tới $n = 6$ có mười hai bước, nên mỗi bước nhiều nhất là $\qty{297}{mm}/12 = \qty{24.75}{mm}$. Với $b = \lambda L/d$,
+$$ L \le \frac{\qty{24.75e-3}{m} \times \qty{71.8e-6}{m}}{\qty{650e-9}{m}} = \qty{2.73}{m} . $$
+(b) $b = \qty{532e-9}{m} \times \qty{2.500}{m}/\qty{71.8e-6}{m} = \qty{18.52}{mm}$.
+
+(c) Độ dốc với ánh sáng xanh cho $d = \qty{532e-9}{m} \times \qty{2.500}{m}/\qty{18.40e-3}{m} = \qty{72.3}{\mu m}$. Khi đó độ dốc với ánh sáng đỏ cho $\lambda = bd/L = \qty{22.626e-3}{m} \times \qty{72.28e-6}{m}/\qty{2.500}{m} = \qty{654}{nm}$. Bề rộng sợi tóc bị triệt tiêu trong $\lambda_\text{red} = \qty{532}{nm} \times 22.626/18.40$, nên bút xanh hiệu chuẩn bút đỏ. Giờ bề rộng chỉ còn sai số của các đường khớp và của $L$, không còn sai số của nhãn bút đỏ.
+:::
+
+::: answer exr:ftr-alias-tone
+(a) Tại $\mp\qty{14.1}{kHz}$. (b) Một âm \qty{14.1}{kHz}. (c) Mọi tốc độ trên \qty{60}{kHz}.
+:::
+
+::: solution exr:ftr-alias-tone
+(a) Theo @eq:ftr-copies, các mẫu mang mọi vạch dời đi những bội số của $\nu_\mathrm{s} = \qty{44.1}{kHz}$. Vạch tại \qty{30}{kHz} có bản sao tại $\qty{30}{kHz} - \qty{44.1}{kHz} = \qty{-14.1}{kHz}$, và vạch tại \qty{-30}{kHz} có bản sao tại \qty{14.1}{kHz}. Không bản sao nào khác rơi vào giữa $\pm\qty{22.05}{kHz}$.
+
+(b) Khi phát lại, tín hiệu được dựng từ dải giữa $\pm\qty{22.05}{kHz}$, nên người nghe nghe thấy âm \qty{14.1}{kHz} chưa từng được phát.
+
+(c) Các vạch phải nằm trong $\pm\nu_\mathrm{s}/2$, nên $\nu_\mathrm{s} > \qty{60}{kHz}$. Máy ghi ở \qty{44.1}{kHz} thì thay vào đó lọc bỏ âm này trước khi lấy mẫu.
+:::
+
+::: answer exr:ftr-dft-decay
+(a) $\gamma T_\mathrm{s}F_0 = 1{,}0508332$, cao hơn $5{,}1\,\%$. (b) $1{,}0008332$, cao hơn $0{,}083\,\%$. (c) Phần còn lại là các bản sao của đuôi giảm chậm $1/(\gamma + i\omega)$: $\gamma^2T_\mathrm{s}^2/12 = 8{,}33 \times 10^{-4}$.
+:::
+
+::: solution exr:ftr-dft-decay
+(a) Các mẫu là $e^{-\gamma nT_\mathrm{s}}$, một cấp số nhân:
+$$ T_\mathrm{s}F_0 = T_\mathrm{s}\sum_{n=0}^{\infty} e^{-\gamma nT_\mathrm{s}} = \frac{T_\mathrm{s}}{1 - e^{-\gamma T_\mathrm{s}}} , \qquad \gamma T_\mathrm{s}F_0 = \frac{0.1}{1 - e^{-0.1}} = 1.0508332 . $$
+(b) Bớt đi nửa mẫu đầu là trừ $\gamma T_\mathrm{s}/2 = 0{,}05$, còn lại $1{,}0008332$. Khi suy ra @eq:ftr-copies, ta dùng biến đổi ngược tại các thời điểm lấy mẫu. Tại chỗ nhảy $t = 0$, biến đổi ngược cho trung bình hai phía, $1/2$, chứ không phải $1$.
+
+(c) Với nửa mẫu, @eq:ftr-copies tại $\omega = 0$ nói rằng $\gamma T_\mathrm{s}F_0 - 1$ bằng tổng các bản sao, $\sum_{m \ne 0}\gamma/(\gamma + im\omega_\mathrm{s})$. Hai số hạng $m$ và $-m$ cộng lại thành $2\gamma^2/(\gamma^2 + m^2\omega_\mathrm{s}^2)$, gần bằng $2\gamma^2/(m^2\omega_\mathrm{s}^2)$. Với $\sum 1/m^2 = \pi^2/6$, tổng bằng $\gamma^2T_\mathrm{s}^2/12 = 8{,}33 \times 10^{-4}$, đúng phần còn lại thấy ở (b). Chỗ nhảy làm phổ chỉ giảm như $1/\omega$, nên các bản sao còn ở mức này. Hàm Gauss không có đuôi như vậy.
+:::
+
+::: answer exr:ftr-fft-cost
+(a) Khoảng \qty{1100}{s}, cỡ 18 phút. (b) \qty{0.021}{s}. (c) Khoảng $52\,000$ lần.
+:::
+
+::: solution exr:ftr-fft-cost
+(a) $N^2 = 2^{40} = 1{,}10 \times 10^{12}$ phép nhân mất \qty{1100}{s}.
+
+(b) $N\log_2 N = 2^{20} \times 20 = 2{,}10 \times 10^{7}$ phép nhân mất \qty{0.021}{s}.
+
+(c) $N/\log_2 N = 2^{20}/20 = 52\,428{,}8$. Biến đổi nhanh biến một phần tư giờ chờ đợi thành một thoáng.
+:::
+
+::: hint exr:ftr-sinc-energy
+Với (a), đọc ngược @eq:ftr-reconstruction: hàm sinc là biến đổi ngược của một hình chữ nhật. Với (b), áp dụng @eq:ftr-parseval cho $s_n + s_m$ và cho $s_n + is_m$; từ đó có $\int f\bar{g}\,\mathrm{d}t = (1/2\pi)\int\tilde{f}\,\overline{\tilde{g}}\,\mathrm{d}\omega$.
+:::
+
+::: answer exr:ftr-sinc-energy
+(a) $\tilde{s}_n(\omega) = T_\mathrm{s}e^{-i\omega nT_\mathrm{s}}$ khi $|\omega| < \omega_\mathrm{s}/2$, bằng không bên ngoài. (b) $T_\mathrm{s}$ khi $n = m$, $0$ trong các trường hợp khác. (c) Khai triển $f$ theo các hàm sinc.
+:::
+
+::: solution exr:ftr-sinc-energy
+(a) Trong @eq:ftr-reconstruction, $(T_\mathrm{s}/2\pi)\int_{-\omega_\mathrm{s}/2}^{\omega_\mathrm{s}/2} e^{i\omega(t - nT_\mathrm{s})}\,\mathrm{d}\omega = s_n(t)$. Đó là phép nghịch đảo @eq:ftr-inverse của hàm $T_\mathrm{s}e^{-i\omega nT_\mathrm{s}}$ trên $|\omega| < \omega_\mathrm{s}/2$, bằng không bên ngoài, nên hàm này chính là $\tilde{s}_n$.
+
+(b) Đẳng thức Parseval dưới dạng của gợi ý cho
+$$ \int s_n s_m\,\mathrm{d}t = \frac{T_\mathrm{s}^2}{2\pi}\int_{-\pi/T_\mathrm{s}}^{\pi/T_\mathrm{s}} e^{-i\omega(n - m)T_\mathrm{s}}\,\mathrm{d}\omega . $$
+Khi $n = m$, tích phân bằng $2\pi/T_\mathrm{s}$ và kết quả là $T_\mathrm{s}$. Khi $n \ne m$, hàm dưới dấu tích phân quay trọn $n - m$ vòng, nên tích phân bằng không.
+
+(c) Theo @eq:ftr-reconstruction, $f = \sum_n f_n s_n$. Khi đó $\int|f|^2\,\mathrm{d}t = \sum_n\sum_m f_n\bar{f}_m\int s_n s_m\,\mathrm{d}t$, và chỉ còn các số hạng có $n = m$, mỗi số hạng mang $T_\mathrm{s}$. Vậy $\int|f|^2\,\mathrm{d}t = T_\mathrm{s}\sum_n|f_n|^2$. Các hàm sinc là một cơ sở trực giao cho tín hiệu có dải giới hạn, và các mẫu là tọa độ.
 :::

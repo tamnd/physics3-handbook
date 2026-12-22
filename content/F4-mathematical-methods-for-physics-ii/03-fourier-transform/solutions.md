@@ -40,6 +40,26 @@ title: Solutions
 4. By @eq:ftr-fwhm-product, $0.441/\qty{10}{THz} = \qty{44.1}{fs}$.
 :::
 
+::: answer chk:ftr-diffraction
+1. The spacing is $\lambda L/d$, so it doubles to \qty{24}{mm}.
+2. The hair leaves the beam minus a slit. The beam is wide, so its transform is narrow and lights only the middle. Elsewhere only the slit counts, and its minus sign does not change $|\tilde{a}|^2$.
+3. The orders $\pm 3$, $\pm 6$ and every other nonzero multiple of 3.
+4. It halves, since $\theta \approx \lambda/(\pi w)$.
+:::
+
+::: answer chk:ftr-sampling
+1. $1/\qty{0.10}{ms} = \qty{10}{kHz}$.
+2. Any rate above \qty{6}{kHz}.
+3. $\qty{10}{kHz}/1000 = \qty{10}{Hz}$, one over the length \qty{0.1}{s} of the record.
+4. The error is the sum of the copies at $\omega = 0$, and a Gaussian spectrum is tiny there: $2e^{-2\pi^2} = 5.35 \times 10^{-9}$ for $T_\mathrm{s} = \sigma$.
+:::
+
+::: answer chk:ftr-hair-lab
+1. A wrong centre adds the same amount to every $y_n$. It changes the intercept $a$ of the fit and leaves the slope.
+2. $d = \lambda L/b$ is in proportion to $\lambda$, so it becomes $\qty{71.8}{\mu m} \times 635/650 = \qty{70.2}{\mu m}$.
+3. $\qty{650e-9}{m} \times \qty{4.0}{m}/\qty{71.8e-6}{m} = \qty{36.2}{mm}$.
+:::
+
 ## Exercises
 
 ::: answer exr:ftr-predict-check
@@ -231,4 +251,132 @@ $$ \tilde{\psi}(k) = 2s\sqrt{\pi}\,e^{-s^2(k - k_0)^2} . $$
 Then $|\tilde{\psi}|^2 \propto e^{-2s^2(k - k_0)^2}$, a Gaussian with the variance $1/(4s^2)$, so $\Delta k = 1/(2s)$ and $\Delta x\,\Delta k = 1/2$: the packet reaches the bound.
 
 (c) $\Delta p = \hbar\,\Delta k = \hbar/(2s) = \qty{1.0546e-34}{J.s}/(\qty{2.0e-10}{m}) = \qty{5.27e-25}{kg.m/s}$. Divided by the mass of the electron, \qty{9.109e-31}{kg}, the spread of the speed is \qty{5.79e5}{m/s}, about $0.2\,\%$ of the speed of light: an electron held in an atom moves fast because it is held.
+:::
+
+::: answer exr:ftr-slit-width
+(a) \qty{81.8}{\mu m}. (b) $d^2/\lambda = \qty{12.6}{mm}$, far below \qty{2.0}{m}. (c) \qty{15.9}{mm}.
+:::
+
+::: solution exr:ftr-slit-width
+(a) The first dark spots lie at $\pm\lambda L/d$, so $\lambda L/d = \qty{26.0}{mm}/2 = \qty{13.0}{mm}$ and
+$$ d = \frac{\qty{532e-9}{m} \times \qty{2.0}{m}}{\qty{0.0130}{m}} = \qty{81.8}{\mu m} . $$
+(b) $d^2/\lambda = (\qty{81.8e-6}{m})^2/\qty{532e-9}{m} = \qty{12.6}{mm}$, and the wall is 160 times farther.
+
+(c) The spacing grows with $\lambda$: $\qty{13.0}{mm} \times 650/532 = \qty{15.9}{mm}$.
+:::
+
+::: answer exr:ftr-far-field
+(a) \qty{0.385}{m} and \qty{6.15}{m}. (b) The slit of \qty{0.5}{mm}. (c) A lens, with the wall in its focal plane.
+:::
+
+::: solution exr:ftr-far-field
+(a) $(\qty{0.5e-3}{m})^2/\qty{650e-9}{m} = \qty{0.385}{m}$, and $(\qty{2e-3}{m})^2/\qty{650e-9}{m} = \qty{6.15}{m}$.
+
+(b) The room is 21 times \qty{0.385}{m}, so the narrow slit shows its far field. For the wide slit \qty{8}{m} is only 1.3 times $d^2/\lambda$. Its pattern there is still changing with the distance and does not have the zeros of @eq:ftr-slit.
+
+(c) A lens brings parallel rays to one point of its focal plane. So each direction $\theta$ of the far field lands at one place there. E3, Chapter 11 builds on this.
+:::
+
+::: answer exr:ftr-grating
+(b) Peaks at $\sin\theta = m\lambda/s$, $N^2$ times one slit. (c) The first zero lies $\lambda/(Ns)$ from a peak, \qty{0.65}{mm} on the wall of @fig:ftr-exr-grating.
+:::
+
+::: solution exr:ftr-grating
+(a) The aperture is $\sum_{n=0}^{N-1} r(x - ns)$, one slit $r$ convolved with $N$ points $s$ apart. By the shift rule each copy brings the factor $e^{-iqns}$, so
+$$ \tilde{a}(q) = d\operatorname{sinc}\frac{qd}{2}\sum_{n=0}^{N-1} e^{-iqns} = d\operatorname{sinc}\frac{qd}{2}\,\frac{1 - e^{-iNqs}}{1 - e^{-iqs}} . $$
+With $|1 - e^{-i\alpha}| = 2|\sin(\alpha/2)|$ for each factor, $|\tilde{a}|^2$ is $d^2\operatorname{sinc}^2(qd/2)$ times $\sin^2(Nqs/2)/\sin^2(qs/2)$.
+
+(b) Where $qs = 2\pi m$, every term of the sum is $1$, and the sum is $N$. Its square is $N^2$. With $q = k\sin\theta = 2\pi\sin\theta/\lambda$ the condition reads $\sin\theta = m\lambda/s$.
+
+(c) The numerator is zero where $Nqs/2$ is a multiple of $\pi$, so the zeros lie $2\pi/(Ns)$ apart in $q$, or $\lambda/(Ns)$ in $\sin\theta$. The first one beside a peak lies this far from it. Between two peaks the numerator has $N - 1$ zeros, and between each two zeros lies a weak peak, $N - 2$ in all. For $N = 5$ there are three, and the zeros lie $\lambda L/(Ns) = \qty{0.65}{mm}$ apart on the wall.
+:::
+
+::: answer exr:ftr-two-slit-orders
+(a) \qty{2.66}{mm} and \qty{7.98}{mm}. (b) The orders $\pm 3$, $\pm 6$ and so on. (c) Five.
+:::
+
+::: solution exr:ftr-two-slit-orders
+(a) By @eq:ftr-two-slits the fringes lie $\lambda L/s = \qty{532e-9}{m} \times \qty{1.5}{m}/\qty{0.30e-3}{m} = \qty{2.66}{mm}$ apart. The envelope has its first zero at $\lambda L/d = \qty{7.98}{mm}$.
+
+(b) $s/d = 3$, so the fringe of order 3 falls on the first zero of the envelope. Every order that is a multiple of 3 falls on a zero.
+
+(c) The central lobe runs from \qty{-7.98}{mm} to \qty{7.98}{mm} and holds the orders $-2$ to $2$, five bright fringes.
+:::
+
+::: answer exr:ftr-beam-moon
+(a) About \qty{160}{km}. (b) About \qty{130}{m}. (c) About \qty{1.9}{km}, set by the air.
+:::
+
+::: solution exr:ftr-beam-moon
+(a) $\theta = \qty{650e-9}{m}/(\pi \times \qty{0.5e-3}{m}) = \qty{4.14e-4}{rad}$. At \qty{3.844e8}{m} the radius is $\theta L = \qty{1.59e5}{m}$, some \qty{160}{km}.
+
+(b) $\theta = \qty{532e-9}{m}/(\pi \times \qty{0.5}{m}) = \qty{3.39e-7}{rad}$, and $\theta L = \qty{130}{m}$. The beam is a thousand times wider and its light is bluer, so it spreads 1220 times less.
+
+(c) One second of arc is $\pi/(180 \times 3600) = \qty{4.85e-6}{rad}$, and at the Moon that is \qty{1.86}{km}. The air spreads the beam 14 times more than the telescope does, so the air sets the size of the spot.
+:::
+
+::: answer exr:ftr-lab-green
+(a) \qty{2.73}{m}. (b) \qty{18.52}{mm}. (c) $d = \qty{72.3}{\mu m}$, and the red pointer has \qty{654}{nm}.
+:::
+
+::: solution exr:ftr-lab-green
+(a) From $n = -6$ to $n = 6$ there are twelve steps, so the step must be at most $\qty{297}{mm}/12 = \qty{24.75}{mm}$. With $b = \lambda L/d$,
+$$ L \le \frac{\qty{24.75e-3}{m} \times \qty{71.8e-6}{m}}{\qty{650e-9}{m}} = \qty{2.73}{m} . $$
+(b) $b = \qty{532e-9}{m} \times \qty{2.500}{m}/\qty{71.8e-6}{m} = \qty{18.52}{mm}$.
+
+(c) The green slope gives $d = \qty{532e-9}{m} \times \qty{2.500}{m}/\qty{18.40e-3}{m} = \qty{72.3}{\mu m}$. The red slope then gives $\lambda = bd/L = \qty{22.626e-3}{m} \times \qty{72.28e-6}{m}/\qty{2.500}{m} = \qty{654}{nm}$. The width cancels in $\lambda_\text{red} = \qty{532}{nm} \times 22.626/18.40$, so the green pointer calibrates the red one. The width is now known to the uncertainty of the fits and of $L$, not of the red label.
+:::
+
+::: answer exr:ftr-alias-tone
+(a) At $\mp\qty{14.1}{kHz}$. (b) A tone of \qty{14.1}{kHz}. (c) Any rate above \qty{60}{kHz}.
+:::
+
+::: solution exr:ftr-alias-tone
+(a) By @eq:ftr-copies the samples carry every line moved by multiples of $\nu_\mathrm{s} = \qty{44.1}{kHz}$. The line at \qty{30}{kHz} has a copy at $\qty{30}{kHz} - \qty{44.1}{kHz} = \qty{-14.1}{kHz}$, and the line at \qty{-30}{kHz} has one at \qty{14.1}{kHz}. No other copy falls between $\pm\qty{22.05}{kHz}$.
+
+(b) Playback rebuilds the signal from the band between $\pm\qty{22.05}{kHz}$, so the listener hears a tone of \qty{14.1}{kHz} that was never played.
+
+(c) The lines must stay inside $\pm\nu_\mathrm{s}/2$, so $\nu_\mathrm{s} > \qty{60}{kHz}$. A recorder at \qty{44.1}{kHz} instead removes the tone with a filter before sampling.
+:::
+
+::: answer exr:ftr-dft-decay
+(a) $\gamma T_\mathrm{s}F_0 = 1.0508332$, $5.1\,\%$ high. (b) $1.0008332$, $0.083\,\%$ high. (c) The rest is the copies of the slow tail $1/(\gamma + i\omega)$: $\gamma^2T_\mathrm{s}^2/12 = 8.33 \times 10^{-4}$.
+:::
+
+::: solution exr:ftr-dft-decay
+(a) The samples are $e^{-\gamma nT_\mathrm{s}}$, a geometric series:
+$$ T_\mathrm{s}F_0 = T_\mathrm{s}\sum_{n=0}^{\infty} e^{-\gamma nT_\mathrm{s}} = \frac{T_\mathrm{s}}{1 - e^{-\gamma T_\mathrm{s}}} , \qquad \gamma T_\mathrm{s}F_0 = \frac{0.1}{1 - e^{-0.1}} = 1.0508332 . $$
+(b) Subtracting half of the first sample takes away $\gamma T_\mathrm{s}/2 = 0.05$, which leaves $1.0008332$. The derivation of @eq:ftr-copies used the inverse transform at the sample times. At the jump $t = 0$ that gives the mean of the two sides, $1/2$, not $1$.
+
+(c) With the half sample, @eq:ftr-copies at $\omega = 0$ says that $\gamma T_\mathrm{s}F_0 - 1$ is the sum of the copies, $\sum_{m \ne 0}\gamma/(\gamma + im\omega_\mathrm{s})$. The terms $m$ and $-m$ add to $2\gamma^2/(\gamma^2 + m^2\omega_\mathrm{s}^2)$, close to $2\gamma^2/(m^2\omega_\mathrm{s}^2)$. With $\sum 1/m^2 = \pi^2/6$ the sum is $\gamma^2T_\mathrm{s}^2/12 = 8.33 \times 10^{-4}$, the rest seen in (b). The jump makes the spectrum fall only as $1/\omega$, so its copies stay at this level. A Gaussian has no such tail.
+:::
+
+::: answer exr:ftr-fft-cost
+(a) About \qty{1100}{s}, some 18 minutes. (b) \qty{0.021}{s}. (c) About $52\,000$.
+:::
+
+::: solution exr:ftr-fft-cost
+(a) $N^2 = 2^{40} = 1.10 \times 10^{12}$ products take \qty{1100}{s}.
+
+(b) $N\log_2 N = 2^{20} \times 20 = 2.10 \times 10^{7}$ products take \qty{0.021}{s}.
+
+(c) $N/\log_2 N = 2^{20}/20 = 52\,428.8$. The fast transform turns a wait of a quarter of an hour into a moment.
+:::
+
+::: hint exr:ftr-sinc-energy
+For (a), read @eq:ftr-reconstruction backwards: the sinc is the inverse transform of a rectangle. For (b), apply @eq:ftr-parseval to $s_n + s_m$ and to $s_n + is_m$; this gives $\int f\bar{g}\,\mathrm{d}t = (1/2\pi)\int\tilde{f}\,\overline{\tilde{g}}\,\mathrm{d}\omega$.
+:::
+
+::: answer exr:ftr-sinc-energy
+(a) $\tilde{s}_n(\omega) = T_\mathrm{s}e^{-i\omega nT_\mathrm{s}}$ for $|\omega| < \omega_\mathrm{s}/2$, zero outside. (b) $T_\mathrm{s}$ for $n = m$, $0$ otherwise. (c) Expand $f$ in the sincs.
+:::
+
+::: solution exr:ftr-sinc-energy
+(a) In @eq:ftr-reconstruction, $(T_\mathrm{s}/2\pi)\int_{-\omega_\mathrm{s}/2}^{\omega_\mathrm{s}/2} e^{i\omega(t - nT_\mathrm{s})}\,\mathrm{d}\omega = s_n(t)$. That is the inverse @eq:ftr-inverse of the function $T_\mathrm{s}e^{-i\omega nT_\mathrm{s}}$ on $|\omega| < \omega_\mathrm{s}/2$, zero outside, so this function is $\tilde{s}_n$.
+
+(b) Parseval in the form of the hint gives
+$$ \int s_n s_m\,\mathrm{d}t = \frac{T_\mathrm{s}^2}{2\pi}\int_{-\pi/T_\mathrm{s}}^{\pi/T_\mathrm{s}} e^{-i\omega(n - m)T_\mathrm{s}}\,\mathrm{d}\omega . $$
+For $n = m$ the integral is $2\pi/T_\mathrm{s}$, and the result is $T_\mathrm{s}$. For $n \ne m$ the integrand runs through $n - m$ whole turns, and the integral is zero.
+
+(c) By @eq:ftr-reconstruction, $f = \sum_n f_n s_n$. Then $\int|f|^2\,\mathrm{d}t = \sum_n\sum_m f_n\bar{f}_m\int s_n s_m\,\mathrm{d}t$, and only the terms with $n = m$ remain, each with $T_\mathrm{s}$. So $\int|f|^2\,\mathrm{d}t = T_\mathrm{s}\sum_n|f_n|^2$. The sincs are an orthogonal basis for signals of limited band, and the samples are the coordinates.
 :::

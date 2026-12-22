@@ -1,15 +1,15 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/07-mxw-misconceptions.md
-source_hash: "cfa704fe"
+source_hash: "2e53a22f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Năm [quan niệm sai về các phương trình Maxwell]{.idx key="quan niệm sai!về các phương trình Maxwell"} rất phổ biến, kể cả ở những học sinh giải được các bài tập của chương này. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
+Năm [quan niệm sai về các phương trình Maxwell]{.idx key="quan niệm sai!về các phương trình Maxwell"} rất phổ biến, kể cả ở những học sinh giải được các bài tập của chương này. Dưới đây, mỗi quan niệm đi kèm bằng chứng cho thấy nó sai.
 
 ::: misconception mis:mxw-displacement-charges (Dòng điện dịch là một dòng điện tích)
-Trong chân không, dòng điện dịch là một điện trường biến thiên và không gì khác. Giữa hai bản của một tụ điện trong không khí, không có điện tích nào đi qua khe, nhưng $\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ tạo ra từ trường như một dòng điện (@def:mxw-displacement, @sec:mxw-displacement). Trong một điện môi, một phần của $\partial\mathbf{D}/\partial t$ là dòng điện phân cực của các điện tích liên kết, nhưng phần $\varepsilon_0\,\partial\mathbf{E}/\partial t$ vẫn là một trường (@ex:mxw-dielectric-gap). Cái tên đến từ mô hình của Maxwell, trong đó chân không là một môi trường có các phần dịch chuyển. @fig:mxw-mis-charges so sánh ba nơi.
+Trong chân không, dòng điện dịch là một điện trường biến thiên và không gì khác. Giữa hai bản của một tụ điện trong không khí, không có điện tích nào đi qua khe, nhưng $\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ tạo ra từ trường như một dòng điện (@def:mxw-displacement, @sec:mxw-displacement). Trong một điện môi, một phần của $\partial\mathbf{D}/\partial t$ là dòng điện phân cực của các điện tích liên kết, nhưng phần $\varepsilon_0\,\partial\mathbf{E}/\partial t$ vẫn là một trường (@ex:mxw-dielectric-gap). Cái tên bắt nguồn từ mô hình của Maxwell, trong đó chân không là một môi trường có các phần dịch chuyển. @fig:mxw-mis-charges so sánh ba trường hợp.
 :::
 
 ::: figure fig:mxw-mis-charges {fig=e1-12-mis-charges width=0.8}
@@ -25,7 +25,7 @@ Dòng điện dịch có ở mọi nơi $\mathbf{E}$ biến thiên. (a) Quanh m�
 :::
 
 ::: misconception mis:mxw-vacuum-only (Các phương trình Maxwell chỉ đúng trong chân không)
-Bốn phương trình cũng đúng trong vật chất, nếu $\rho$ và $\mathbf{J}$ tính mọi điện tích, kể cả các điện tích liên kết. Dạng với $\mathbf{D}$ và $\mathbf{H}$ là cùng hệ phương trình đó, với các điện tích và dòng điện liên kết được giấu trong hai trường mới (@sec:mxw-matter). Thứ phụ thuộc vào vật liệu là mối liên hệ giữa $\mathbf{D}$ và $\mathbf{E}$, giữa $\mathbf{H}$ và $\mathbf{B}$, và mối liên hệ đó là một mô hình, không phải một định luật. @fig:mxw-mis-matter tách hai phần này ra.
+Bốn phương trình cũng đúng trong vật chất, nếu $\rho$ và $\mathbf{J}$ tính mọi điện tích, kể cả các điện tích liên kết. Dạng với $\mathbf{D}$ và $\mathbf{H}$ là cùng hệ phương trình đó, với các điện tích và dòng điện liên kết được giấu trong hai trường mới (@sec:mxw-matter). Chỉ có một thứ phụ thuộc vào vật liệu: mối liên hệ giữa $\mathbf{D}$ và $\mathbf{E}$, giữa $\mathbf{H}$ và $\mathbf{B}$. Mối liên hệ đó là một mô hình, không phải một định luật. @fig:mxw-mis-matter tách hai phần này ra.
 :::
 
 ::: figure fig:mxw-mis-matter {fig=e1-12-mis-matter width=1}

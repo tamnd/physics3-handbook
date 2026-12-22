@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bảng này cho các đại lượng mà cuốn sách dùng, theo từng chương, với kí hiệu, tên, đơn vị SI và thứ nguyên của mỗi đại lượng. Các mục lấy từ `quantities.yaml`, cũng là tệp mà phép kiểm tra đơn vị của văn bản dùng, nên bảng và văn bản khớp nhau. Một đại lượng nằm ở chương là nhà của nó, nếu không thì ở chương đầu tiên có công thức dùng nó. Thứ nguyên được viết theo các thứ nguyên cơ bản của ISO 80000: $\mathsf{L}$ độ dài, $\mathsf{M}$ khối lượng, $\mathsf{T}$ thời gian, $\mathsf{I}$ cường độ dòng điện, $\mathsf{\Theta}$ nhiệt độ, $\mathsf{N}$ lượng chất và $\mathsf{J}$ cường độ sáng.
+Bảng này cho các đại lượng mà cuốn sách dùng, theo từng chương, với kí hiệu, tên, đơn vị SI và thứ nguyên của mỗi đại lượng. Các mục lấy từ `quantities.yaml`, cũng là tệp mà phép kiểm tra đơn vị của văn bản dùng, nên bảng và văn bản khớp nhau. Mỗi đại lượng được xếp vào chương giới thiệu nó, nếu không có chương như vậy thì vào chương đầu tiên có công thức dùng nó. Thứ nguyên được viết theo các thứ nguyên cơ bản của ISO 80000: $\mathsf{L}$ độ dài, $\mathsf{M}$ khối lượng, $\mathsf{T}$ thời gian, $\mathsf{I}$ cường độ dòng điện, $\mathsf{\Theta}$ nhiệt độ, $\mathsf{N}$ lượng chất và $\mathsf{J}$ cường độ sáng.
 
 ::: quantities
 :::

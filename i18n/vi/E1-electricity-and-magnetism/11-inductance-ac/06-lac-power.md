@@ -1,7 +1,7 @@
 ---
 title: Công suất trong mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/06-lac-power.md
-source_hash: "c31b7746"
+source_hash: "c25b2ca7"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ $$ C = \frac{1}{2\pi fX_C} = \frac{1}{2\pi\times\qty{50}{Hz}\times\qty{47.0}{\Om
 
 ## Hao phí trong máy biến áp thật
 
-@sec:far-transformer đã chỉ ra rằng một máy biến áp lí tưởng không mất công suất. Nó biến đổi điện áp theo tỉ số vòng dây $N_2/N_1$ và dòng điện theo tỉ số nghịch đảo. Một [máy biến áp thật]{.idx key="máy biến áp!hao phí trong"} mất một ít công suất theo bốn cách. Dòng điện làm nóng đồng của các cuộn dây, $RI^2$ ở mỗi cuộn. Từ thông biến thiên tạo ra các [dòng điện Foucault]{.idx key="dòng điện Foucault!trong lõi máy biến áp"} chạy vòng trong lõi sắt (@sec:far-eddy), và chúng làm nóng lõi. Lõi là một chồng lá thép mỏng có lớp phủ cách điện, để các dòng điện Foucault phải đi một đường dài có điện trở lớn. Sự từ hoá của sắt trễ so với từ trường (@sec:mmt-ferro), và mỗi chu kì của từ trường biến một ít năng lượng thành nhiệt trong sắt. Trên mỗi đơn vị thể tích, nhiệt này trong mỗi chu kì bằng diện tích của vòng trễ, @eq:mmt-loop-loss. Cuối cùng, một phần từ thông của cuộn sơ cấp không đi qua cuộn thứ cấp. [Từ thông tản]{.idx key="từ thông tản"} này làm tỉ số $V_2/V_1$ nhỏ hơn $N_2/N_1$, như bài thực hành ở @sec:lac-transformer-lab cho thấy.
+@sec:far-transformer đã chỉ ra rằng một máy biến áp lí tưởng không mất công suất. Nó biến đổi điện áp theo tỉ số vòng dây $N_2/N_1$ và dòng điện theo tỉ số nghịch đảo. Một [máy biến áp thật]{.idx key="máy biến áp!hao phí trong"} mất một ít công suất theo bốn cách. Dòng điện làm nóng đồng của các cuộn dây, $RI^2$ ở mỗi cuộn. Từ thông biến thiên tạo ra các [dòng điện Foucault]{.idx key="dòng điện Foucault!trong lõi máy biến áp"} chạy vòng trong lõi sắt (@sec:far-eddy), và chúng làm nóng lõi. Lõi là một chồng lá thép mỏng có lớp phủ cách điện, để các dòng điện Foucault phải đi một đường dài có điện trở lớn. Sự từ hóa của sắt trễ so với từ trường (@sec:mmt-ferro), và mỗi chu kì của từ trường biến một ít năng lượng thành nhiệt trong sắt. Trên mỗi đơn vị thể tích, nhiệt này trong mỗi chu kì bằng diện tích của vòng trễ, @eq:mmt-loop-loss. Cuối cùng, một phần từ thông của cuộn sơ cấp không đi qua cuộn thứ cấp. [Từ thông tản]{.idx key="từ thông tản"} này làm tỉ số $V_2/V_1$ nhỏ hơn $N_2/N_1$, như bài thực hành ở @sec:lac-transformer-lab cho thấy.
 
 ::: check chk:lac-power
 1. Một lò sưởi điện nhận $\qty{2.0}{kW}$ từ lưới điện $\qty{230}{V}$. Tìm giá trị hiệu dụng và biên độ của dòng điện qua nó.

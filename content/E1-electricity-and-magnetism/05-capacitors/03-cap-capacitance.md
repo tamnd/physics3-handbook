@@ -2,7 +2,7 @@
 title: Capacitance
 ---
 
-A **capacitor** is two conductors, insulated from each other, that carry equal and opposite charges $+Q$ and $-Q$. A battery joined to the two conductors moves charge from one to the other until their potential difference $V$ is the voltage of the battery. Double the charges, and by superposition the field doubles at each point, so $V$ doubles too. The ratio $Q/V$ depends only on the shapes, the sizes and the places of the conductors, and on the insulator between them.
+Join the two sheets of foil in @fig:cap-opening to a battery. It moves charge from one sheet to the other until their potential difference $V$ is the voltage of the battery. Two conductors like these, insulated from each other, that carry equal and opposite charges $+Q$ and $-Q$, are a **capacitor**. Double the charges, and by superposition the field doubles at each point, so $V$ doubles too. The ratio $Q/V$ depends only on the shapes, the sizes and the places of the conductors, and on the insulator between them.
 
 ::: definition def:cap-capacitance (Capacitance)
 The **capacitance** of a capacitor is
@@ -10,7 +10,7 @@ $$ C = \frac{Q}{V} , $$ {#eq:cap-capacitance}
 where $Q$ is the charge on the positive conductor and $V$ is the potential difference between the conductors. Its SI unit is the **farad**: \qty{1}{F} = \qty{1}{C/V}.
 :::
 
-A farad is a large capacitance. The capacitors in electronic circuits have from a few [picofarads]{.idx key="picofarad"} to some thousands of microfarads. @fig:cap-shapes shows the three shapes of this section.
+A farad is a large capacitance. Capacitors in electronic circuits have from a few [picofarads]{.idx key="picofarad"} to some thousands of microfarads. @fig:cap-shapes shows the three shapes of this section.
 
 ::: figure fig:cap-shapes {fig=e1-05-shapes width=1}
 Three capacitors with simple shapes. Left: two parallel plates of area $A$ at the distance $d$. Middle: a lone sphere of radius $R$; its partner conductor is far away. Right: a coaxial cable, a wire of radius $a$ inside a tube of radius $b$, seen end on.

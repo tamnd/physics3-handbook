@@ -1,0 +1,5 @@
+# Lines: energies Bahcall 1997 (PRC 56, 3391) (in the Sun: shifted by the thermal energy); flux B16-GS98 (Vinyoles et al. 2017) times the branch
+source,E_lab_MeV,E_sun_MeV,branch,flux_cm2_s
+7Be,0.8618,0.8631,0.897,4.422e+09
+7Be,0.3843,0.3855,0.103,5.078e+08
+pep,1.442232,1.445,1.0,1.44e+08

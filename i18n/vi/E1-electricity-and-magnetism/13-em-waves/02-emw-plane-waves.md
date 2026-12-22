@@ -1,12 +1,12 @@
 ---
 title: Sóng phẳng và sự phân cực
 source: content/E1-electricity-and-magnetism/13-em-waves/02-emw-plane-waves.md
-source_hash: "9d20f5b0"
+source_hash: "20a9687e"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-@sec:emw-wave-equation đã chỉ ra rằng mọi hình dạng đều có thể chuyển động với tốc độ $c$. Hình dạng hữu ích nhất là hình sin. Một đài phát thanh phát một sóng sin có một tần số, một laser phát ánh sáng có gần như một tần số, và mọi sóng khác là tổng của các sóng sin (định lí Fourier). Mục này xét một sóng sin trong không gian, hướng của các trường của nó, và hướng của $\mathbf{E}$, gọi là sự phân cực.
+Hãy nhìn màn hình điện thoại qua một cặp kính râm phân cực, rồi xoay kính từ từ. Với nhiều màn hình, hình ảnh tối hẳn ở một góc và hiện trở lại khi bạn xoay tiếp. Vậy ánh sáng không chỉ có màu và độ sáng: nó còn có một hướng nằm ngang với đường truyền. Đó là hướng của $\mathbf{E}$, gọi là sự phân cực. Mục này tìm hướng của hai trường trong một sóng, và dùng hình dạng đơn giản nhất của @sec:emw-wave-equation, hình sin. Một đài phát thanh phát một sóng sin có một tần số, một laser phát ánh sáng gần như chỉ có một tần số, và mọi sóng khác là tổng của các sóng sin (định lí Fourier).
 
 ## Một sóng sin
 
@@ -14,7 +14,7 @@ Lấy hình dạng $f(s) = E_0\cos(ks)$ ở @sec:emw-wave-equation, với $s = z
 $$ E_x = E_0\cos(kz - \omega t) , \qquad B_y = \frac{E_0}{c}\cos(kz - \omega t) , \qquad \omega = ck . $$ {#eq:emw-sine}
 Hằng số $E_0$ là *biên độ*, giá trị lớn nhất của trường. Tại một thời điểm, trường lặp lại dọc theo $z$ sau một *bước sóng* $\lambda$, với $k\lambda = 2\pi$; hằng số $k = 2\pi/\lambda$ là *[số sóng]{.idx}*. Tại một điểm, trường lặp lại theo thời gian sau một *chu kì* $T$, với $\omega T = 2\pi$; *tần số* là $f = 1/T = \omega/(2\pi)$. Vậy $\omega = ck$ nói rằng
 $$ c = f\lambda . $$ {#eq:emw-c-f-lambda}
-Trong một chu kì, sóng đi được một bước sóng. @fig:emw-sine cho hai cách nhìn của cùng một sóng: một ảnh chụp dọc theo $z$ và một bản ghi theo thời gian tại một điểm.
+Trong một chu kì, sóng đi được một bước sóng. @fig:emw-sine cho hai cách nhìn của cùng một sóng: một ảnh chụp dọc theo $z$ và một đồ thị theo thời gian tại một điểm.
 
 ::: figure fig:emw-sine {fig=e1-13-sine width=1}
 Sóng sin @eq:emw-sine. (a) Một ảnh chụp dọc theo $z$ tại $t = 0$ (nét liền) và sau một phần tư chu kì (nét đứt): đỉnh sóng dịch sang phải $\lambda/4$. (b) Trường tại điểm $z = 0$ theo thời gian. Hãy đọc bước sóng từ (a) và chu kì từ (b).
@@ -74,7 +74,7 @@ Theo @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, hay \q
 
 ## Sự phân cực
 
-Hướng của $\mathbf{E}_0$ trong @eq:emw-plane-wave cố định. Một sóng như vậy *[phân cực thẳng]{.idx key="phân cực!thẳng"}*, và hướng của $\mathbf{E}$ là hướng phân cực của nó. Đầu mút của $\mathbf{E}$, nhìn tại một điểm, đi qua đi lại dọc theo một đường thẳng. Với một sóng truyền theo $z$, trường có thể theo bất kì hướng nào trong mặt phẳng của $x$ và $y$.
+Hãy lắc đầu một sợi dây thừng lên xuống, và một sóng dao động lên xuống chạy dọc theo dây. Lắc nó sang hai bên, và sóng dao động sang hai bên. Điện trường $\mathbf{E}$ cũng tự do như thế, vì nó chỉ cần vuông góc với đường truyền. Trong @eq:emw-plane-wave, hướng của $\mathbf{E}_0$ cố định. Một sóng như vậy *[phân cực thẳng]{.idx key="phân cực!thẳng"}*, và hướng của $\mathbf{E}$ là hướng phân cực của nó. Đầu mút của $\mathbf{E}$, nhìn tại một điểm, đi qua đi lại dọc theo một đường thẳng. Với một sóng truyền theo $z$, trường có thể theo bất kì hướng nào trong mặt phẳng của $x$ và $y$.
 
 Cộng hai sóng phân cực thẳng truyền theo $z$ có cùng tần số, một sóng phân cực theo $x$ và một sóng theo $y$. Tổng lại là một nghiệm, vì các phương trình là tuyến tính:
 $$ E_x = E_{0x}\cos(kz - \omega t) , \qquad E_y = E_{0y}\cos(kz - \omega t + \delta) . $$ {#eq:emw-two-components}
@@ -85,12 +85,12 @@ Nếu độ lệch pha $\delta$ bằng không, tổng phân cực theo một đ�
 :::
 
 ::: definition def:emw-polarization (Sự phân cực của sóng)
-**Sự phân cực của sóng**, với một sóng có một tần số, là đường đi mà đầu mút của $\mathbf{E}$ vạch ra tại một điểm: một đường thẳng, một đường tròn hay một elip. Ánh sáng của Mặt Trời và của một ngọn đèn *[không phân cực]{.idx key="ánh sáng không phân cực"}*: nó là tổng của các sóng từ một số rất lớn nguyên tử với hướng và pha ngẫu nhiên. Hướng của $\mathbf{E}$ của nó thay đổi ngẫu nhiên sau mỗi vài femtô giây, nhanh hơn nhiều so với mọi con mắt hay cảm biến có thể theo kịp.
+**Sự phân cực của sóng**, với một sóng có một tần số, là đường đi mà đầu mút của $\mathbf{E}$ vạch ra tại một điểm: một đường thẳng, một đường tròn hay một elip. Ánh sáng của Mặt Trời và của một ngọn đèn *[không phân cực]{.idx key="ánh sáng không phân cực"}*: nó là tổng của các sóng từ một số rất lớn nguyên tử với hướng và pha ngẫu nhiên. Hướng của $\mathbf{E}$ thay đổi ngẫu nhiên cứ sau vài femtô giây, nhanh đến mức không con mắt hay cảm biến nào theo kịp.
 :::
 
 ## Kính phân cực
 
-Một *[kính phân cực]{.idx}* cho qua phần của $\mathbf{E}$ theo một hướng, là trục của nó, và chặn phần vuông góc với hướng đó. Loại đơn giản nhất là một lưới các dây kim loại song song, đặt gần nhau hơn bước sóng (@fig:emw-wire-grid). Phần của $\mathbf{E}$ dọc theo các dây làm dòng điện chạy trong chúng. Các dòng điện tạo ra sóng riêng của chúng, sóng này triệt tiêu sóng tới ở phía sau lưới, và chúng mất năng lượng dưới dạng nhiệt. Phần của $\mathbf{E}$ cắt ngang các dây không thể làm dòng điện chạy xa, nên nó đi qua. Trục của một [lưới dây]{.idx key="kính phân cực!lưới dây"} vuông góc với các dây. Một lưới dây cách nhau vài xentimét là một kính phân cực cho vi sóng; [Hertz]{.idx key="Hertz, Heinrich"} đã dùng một lưới như vậy năm 1888.
+Để tìm hướng của $\mathbf{E}$, ta cần một thứ phân biệt được hai hướng. Một *[kính phân cực]{.idx}* cho qua phần của $\mathbf{E}$ theo một hướng, là trục của nó, và chặn phần vuông góc với hướng đó. Loại đơn giản nhất là một lưới các dây kim loại song song, đặt gần nhau hơn bước sóng (@fig:emw-wire-grid). Phần của $\mathbf{E}$ dọc theo các dây làm dòng điện chạy trong chúng. Các dòng điện này lại tạo ra một sóng, sóng này triệt tiêu sóng tới ở phía sau lưới, và chúng mất năng lượng dưới dạng nhiệt. Phần của $\mathbf{E}$ cắt ngang các dây không thể làm dòng điện chạy xa, nên nó đi qua. Trục của một [lưới dây]{.idx key="kính phân cực!lưới dây"} vuông góc với các dây. Một lưới dây cách nhau vài xentimét là một kính phân cực cho vi sóng; [Hertz]{.idx key="Hertz, Heinrich"} đã dùng một lưới như vậy năm 1888.
 
 ::: figure fig:emw-wire-grid {fig=e1-13-wire-grid width=1}
 Một lưới dây thẳng đứng làm kính phân cực. (a) Một sóng có $\mathbf{E}$ dọc theo các dây làm dòng điện $I$ chạy trong chúng và không đi qua. (b) Một sóng có $\mathbf{E}$ cắt ngang các dây thì đi qua. Lưu ý rằng trục của kính phân cực vuông góc với các dây.
@@ -125,7 +125,7 @@ trong đó $I_0$ là cường độ của sóng chiếu vào nó. Với ánh sá
 2. Dán phẳng một tròng của kính râm lên đỉnh hai chồng sách, ngay trên tâm màn hình, cao khoảng \qty{10}{cm} so với màn hình. Đặt điện thoại B úp xuống trên tròng kính, với cảm biến ánh sáng của nó ở trên tâm tròng kính. (Tìm cảm biến: trong phyphox, mở *Light* và dùng ngón tay che từng phần phía trên của điện thoại cho đến khi số đọc giảm.)
 3. Làm tối căn phòng. Bắt đầu phép đo *Light* trong phyphox, và đọc độ rọi khi điện thoại A ở $0°$.
 4. Xoay điện thoại A theo các bước $15°$, từ $0°$ đến $180°$, giữ tâm màn hình ở tâm thước đo góc. Ở mỗi góc, đợi hai giây rồi ghi lại số đọc.
-5. Tắt màn hình điện thoại A và đọc mức tối $I_\mathrm{d}$. Nó đến từ ánh sáng còn sót lại trong phòng.
+5. Tắt màn hình điện thoại A và đọc mức tối $I_\mathrm{d}$. Đó là do ánh sáng còn sót lại trong phòng.
 6. Lặp lại các bước 3 đến 5 hai lần.
 
 ::: safety
@@ -133,10 +133,10 @@ Không bao giờ nhìn vào Mặt Trời, dù có hay không có kính râm: tr�
 :::
 :::
 
-*Phân tích.* Trừ mức tối khỏi mỗi số đọc, $I = I_\mathrm{read} - I_\mathrm{d}$. Tìm góc của số đọc lớn nhất, $\theta_0$, và đặt $\theta$ là góc tính từ đó. Vẽ $I$ theo $\cos^2\theta$. Định luật Malus tiên đoán một đường thẳng đi qua gốc tọa độ. Kính râm thật không chặn hết ánh sáng ở $90°$, nên hãy chờ đợi một đường $I = I_\mathrm{min} + (I_\mathrm{max} - I_\mathrm{min})\cos^2\theta$ với $I_\mathrm{min}$ nhỏ. Tỉ số $I_\mathrm{max}/I_\mathrm{min}$ cho bạn biết tròng kính tốt đến đâu khi làm kính phân cực. @fig:emw-phone-lab cho cách bố trí.
+*Phân tích.* Trừ mức tối khỏi mỗi số đọc, $I = I_\mathrm{read} - I_\mathrm{d}$. Tìm góc của số đọc lớn nhất, $\theta_0$, và đặt $\theta$ là góc tính từ đó. Vẽ $I$ theo $\cos^2\theta$. Định luật Malus tiên đoán một đường thẳng đi qua gốc tọa độ. Kính râm thật không chặn hết ánh sáng ở $90°$, nên bạn sẽ được một đường $I = I_\mathrm{min} + (I_\mathrm{max} - I_\mathrm{min})\cos^2\theta$ với $I_\mathrm{min}$ nhỏ. Tỉ số $I_\mathrm{max}/I_\mathrm{min}$ cho bạn biết tròng kính tốt đến đâu khi làm kính phân cực. @fig:emw-phone-lab cho cách bố trí.
 
 ::: figure fig:emw-phone-lab {fig=e1-13-phone-lab width=0.9}
-Cách bố trí bài thực hành, nhìn từ bên. Điện thoại A nằm ngửa trên thước đo góc và gửi ánh sáng phân cực lên qua tròng kính râm, đặt trên hai chồng sách. Điện thoại B nằm úp trên tròng kính, với cảm biến ánh sáng ở trên tâm màn hình.
+Cách bố trí bài thực hành, nhìn từ bên cạnh. Điện thoại A nằm ngửa trên thước đo góc và chiếu ánh sáng phân cực lên qua tròng kính râm, đặt trên hai chồng sách. Điện thoại B nằm úp trên tròng kính, với cảm biến ánh sáng ở trên tâm màn hình.
 :::
 
 *Độ bất định.* Bạn có thể đọc góc chính xác đến khoảng $2°$. Gần $45°$, nơi $\cos^2\theta$ thay đổi nhanh nhất, $2°$ làm $\cos^2\theta$ thay đổi khoảng 0,035, ba đến bốn phần trăm của $I_0$. Cảm biến của điện thoại B tự đổi thang đo và không hoàn toàn tuyến tính khi ánh sáng yếu. Hãy kiểm tra nó: đặt một, rồi hai tờ giấy trắng lên tròng kính ở $\theta = 0$; nếu mỗi tờ cho qua cùng một tỉ lệ, các số đọc tạo thành một cấp số nhân. Một màn hình nhấp nháy (nhiều màn hình OLED giảm độ sáng bằng cách nhấp nháy) làm số đọc nhảy; hãy lấy giá trị ở giữa của các số đọc trong hai giây.
@@ -144,6 +144,6 @@ Cách bố trí bài thực hành, nhìn từ bên. Điện thoại A nằm ng�
 ::: check chk:emw-plane-waves
 1. Một sóng phẳng truyền theo $-x$, với $\mathbf{E}$ theo $+z$ tại một điểm. $\mathbf{B}$ hướng về phía nào ở đó?
 2. Ánh sáng xanh lục có bước sóng \qty{550}{nm}. Tìm tần số của nó.
-3. Hai kính phân cực lí tưởng có trục hợp với nhau góc $60°$. Ánh sáng không phân cực có cường độ $I_\mathrm{u}$ chiếu vào kính thứ nhất. Cường độ nào đi ra khỏi kính thứ hai?
+3. Hai kính phân cực lí tưởng có trục hợp với nhau góc $60°$. Ánh sáng không phân cực có cường độ $I_\mathrm{u}$ chiếu vào kính thứ nhất. Ánh sáng ra khỏi kính thứ hai có cường độ bao nhiêu?
 4. Vì sao một lưới dây là kính phân cực cho vi sóng, nhưng không phải cho ánh sáng nhìn thấy, nếu các dây cách nhau \qty{1}{mm}?
 :::

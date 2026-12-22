@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/07-magnetic-field/07-mag-misconceptions.md
-source_hash: "0e8970f8"
+source_hash: "0bd4dede"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Năm quan niệm sai về lực từ rất phổ biến. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:mag-does-work (Lực từ thực hiện công)
-Lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên công suất $q(\mathbf{v}\times\mathbf{B})\cdot\mathbf{v}$ của lực này luôn bằng không (@der:mag-no-work). Một proton trong máy gia tốc cyclotron chuyển động vòng này qua vòng khác với cùng một tốc độ, cho tới khi điện trường giữa hai chữ D làm nó nhanh lên (@sec:mag-motion). Nhưng một động cơ nâng được một vật nặng, và sợi dây của @fig:mag-jumping-wire bật lên. Ở đó có một cái gì đó thực hiện công. @fig:mag-mis-work cho thấy đó là gì. Khi sợi dây chuyển động, vận tốc của một hạt tải điện trong dây bằng vận tốc trôi dọc theo dây cộng với vận tốc của sợi dây. Lực từ vuông góc với tổng này. Một phần của lực đẩy sợi dây và thực hiện công dương. Phần kia đẩy ngược lại chuyển động trôi của các hạt tải điện và thực hiện một công âm có cùng độ lớn. Bộ pin duy trì dòng điện chống lại phần thứ hai này, và chính bộ pin cung cấp năng lượng. Chương 10 gọi lực đẩy ngược lại chuyển động trôi này là [suất phản điện động]{.idx} của động cơ.
+Lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên công suất $q(\mathbf{v}\times\mathbf{B})\cdot\mathbf{v}$ của lực này luôn bằng không (@der:mag-no-work). Một proton trong máy gia tốc cyclotron chuyển động vòng này qua vòng khác với cùng một tốc độ, cho tới khi điện trường giữa hai chữ D làm nó nhanh lên (@sec:mag-motion). Nhưng một động cơ nâng được một vật nặng, và sợi dây của @fig:mag-jumping-wire bật lên. Vậy phải có một cái gì đó thực hiện công. @fig:mag-mis-work cho thấy đó là gì. Khi sợi dây chuyển động, vận tốc của một hạt tải điện trong dây bằng vận tốc trôi dọc theo dây cộng với vận tốc của sợi dây. Lực từ vuông góc với tổng này. Một phần của lực đẩy sợi dây và thực hiện công dương. Phần kia đẩy ngược lại chuyển động trôi của các hạt tải điện và thực hiện một công âm có cùng độ lớn. Bộ pin duy trì dòng điện chống lại phần thứ hai này, và chính bộ pin cung cấp năng lượng. Chương 10 gọi lực đẩy ngược lại chuyển động trôi này là [suất phản điện động]{.idx} của động cơ.
 :::
 
 ::: figure fig:mag-mis-work {fig=e1-07-mis-work width=0.6}
@@ -17,7 +17,7 @@ Một sợi dây có dòng điện $I$ trong một từ trường $\mathbf{B}$ h
 :::
 
 ::: misconception mis:mag-at-rest (Từ trường tác dụng lên các điện tích đứng yên)
-Từ trường chỉ tác dụng lên các điện tích chuyển động, vì lực $q\mathbf{v}\times\mathbf{B}$ bằng không khi $\mathbf{v} = 0$ (@sec:mag-field). Một quả bóng bay tích điện đặt giữa hai cực của một nam châm mạnh không chịu lực từ nào. Nó bị hút về phía các cực bởi một lực điện, như về phía một bức tường. Một nam châm quả thật hút được những mẩu giấy nhỏ sau khi bạn cọ xát nó vào tay áo, nhưng đó là do điện tích trên nam châm, bằng một lực điện, và một chiếc bút nhựa đã cọ xát cũng làm được như vậy. Một nam châm cũng hút một chiếc ghim thép, vật không có điện tích tổng. Các điện tích chuyển động của nó là các electron trong các nguyên tử của thép, chúng tác dụng như những vòng dòng điện nhỏ (@sec:mag-torque) và, nhờ spin của chúng, như những nam châm nhỏ; Chương 9 giải thích lực hút này.
+Từ trường chỉ tác dụng lên các điện tích chuyển động, vì lực $q\mathbf{v}\times\mathbf{B}$ bằng không khi $\mathbf{v} = 0$ (@sec:mag-field). Một quả bóng bay tích điện đặt giữa hai cực của một nam châm mạnh không chịu lực từ nào. Nó bị hút về phía các cực bởi một lực điện, như về phía một bức tường. Một nam châm quả thật hút được những mẩu giấy nhỏ sau khi bạn cọ xát nó vào tay áo, nhưng đó là do điện tích trên nam châm, bằng một lực điện, và một chiếc bút nhựa đã cọ xát cũng làm được như vậy. Một nam châm cũng hút một chiếc ghim thép, vật không có điện tích tổng. Các điện tích chuyển động của nó là các electron trong các nguyên tử của thép. Chúng xử sự như những vòng dòng điện nhỏ (@sec:mag-torque), và nhờ có spin, bản thân chúng cũng là những nam châm nhỏ; Chương 9 giải thích lực hút này.
 :::
 
 ::: misconception mis:mag-north-pole (Cực bắc của Trái Đất là một cực bắc của nam châm)
