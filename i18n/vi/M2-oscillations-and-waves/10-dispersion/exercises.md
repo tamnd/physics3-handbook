@@ -45,7 +45,7 @@ Dây Mi cao của một cây đàn guitar dây thép là một dây thép trơn 
 :::
 
 ::: exercise exr:dsp-partials-data {level=2 kind=data}
-Fletcher, Blackham và Stratton đã đo 20 họa âm đầu tiên của nốt G2 trên một cây đàn piano [@fletcher1962, Table III]. Tính bằng hertz, chúng là: 98, 196, 294, 392, 492, 590, 689, 788, 889, 989, 1087, 1189, 1291, 1392, 1494, 1599, 1701, 1805, 1913, 2019. (a) Từ @eq:dsp-overtone-ratio, chứng tỏ rằng $(f_n/(nf_1))^2$ là một đường thẳng theo $n^2$, và tìm hệ số góc của nó. (b) @fig:dsp-exr-partials vẽ số liệu theo cách này. Tìm $B$ từ hệ số góc và so sánh với giá trị $B = 0{,}00015$ của các tác giả. (c) Các tần số được làm tròn đến hertz nguyên. Vì sao các họa âm thấp tản mát quanh đường thẳng nhiều hơn các họa âm cao?
+Fletcher, Blackham và Stratton đã đo 20 họa âm đầu tiên của nốt G2 trên một cây đàn piano [@fletcher1962, Table III]. Tính bằng héc, chúng là: 98, 196, 294, 392, 492, 590, 689, 788, 889, 989, 1087, 1189, 1291, 1392, 1494, 1599, 1701, 1805, 1913, 2019. (a) Từ @eq:dsp-overtone-ratio, chứng tỏ rằng $(f_n/(nf_1))^2$ là một đường thẳng theo $n^2$, và tìm hệ số góc của nó. (b) @fig:dsp-exr-partials vẽ số liệu theo cách này. Tìm $B$ từ hệ số góc và so sánh với giá trị $B = 0{,}00015$ của các tác giả. (c) Các tần số được làm tròn đến héc nguyên. Vì sao các họa âm thấp tản mát quanh đường thẳng nhiều hơn các họa âm cao?
 :::
 
 ::: figure fig:dsp-exr-partials {fig=m2-10-exr-partials width=0.85}
@@ -77,10 +77,10 @@ Một cơn bão tạo ra sóng lừng chu kì $\qty{16}{s}$ ở cách bờ biể
 :::
 
 ::: exercise exr:dsp-two-buoys {level=2 kind=computation}
-@fig:dsp-exr-two-buoys vẽ tần số đường gờ của sóng lừng tại hai phao A và B, do cùng một cơn bão, với thời gian tính bằng ngày kể từ 00:00 UTC ngày 1 tháng 3. (a) Tìm độ dốc của mỗi đường theo hertz mỗi ngày, và khoảng cách từ cơn bão tới mỗi phao. (b) Kéo dài mỗi đường tới $f = 0$ và tìm thời điểm có bão. Việc hai đường cho cùng một thời điểm cho bạn biết điều gì? (c) Sóng lừng chu kì $\qty{20}{s}$ tới phao A vào ngày 3,625. Chỉ dùng các khoảng cách ở câu (a) và thời điểm ở câu (b), hãy tìm lúc nó tới phao B. Sau đó kiểm tra lại đáp số trên đường B.
+@fig:dsp-exr-two-buoys vẽ tần số đường gờ của sóng lừng tại hai phao A và B, do cùng một cơn bão, với thời gian tính bằng ngày kể từ 00:00 UTC ngày 1 tháng 3. (a) Tìm độ dốc của mỗi đường theo héc mỗi ngày, và khoảng cách từ cơn bão tới mỗi phao. (b) Kéo dài mỗi đường tới $f = 0$ và tìm thời điểm có bão. Việc hai đường cho cùng một thời điểm cho bạn biết điều gì? (c) Sóng lừng chu kì $\qty{20}{s}$ tới phao A vào ngày 3,625. Chỉ dùng các khoảng cách ở câu (a) và thời điểm ở câu (b), hãy tìm lúc nó tới phao B. Sau đó kiểm tra lại đáp số trên đường B.
 :::
 
-::: figure fig:dsp-exr-two-buoys {fig=m2-10-exr-two-buoys width=0.85 alt="Tần số của đỉnh phổ sóng lừng theo thời gian tại hai phao A và B, cùng một cơn bão. Tại phao A, tần số leo theo một đường thẳng từ 0,040 hertz vào ngày 3,0 đến 0,080 hertz vào ngày 5,5. Tại phao B, nó leo theo một đường thoải hơn từ 0,040 hertz vào ngày 5,5 đến 0,080 hertz vào ngày 10,5."}
+::: figure fig:dsp-exr-two-buoys {fig=m2-10-exr-two-buoys width=0.85 alt="Tần số của đỉnh phổ sóng lừng theo thời gian tại hai phao A và B, cùng một cơn bão. Tại phao A, tần số leo theo một đường thẳng từ 0,040 héc vào ngày 3,0 đến 0,080 héc vào ngày 5,5. Tại phao B, nó leo theo một đường thoải hơn từ 0,040 héc vào ngày 5,5 đến 0,080 héc vào ngày 10,5."}
 Đường gờ tính toán của sóng lừng tại hai phao do một cơn bão, dùng cho @exr:dsp-two-buoys. Thời gian $t$ tính bằng ngày kể từ 00:00 UTC ngày 1 tháng 3. Các chấm đánh dấu hai đầu của mỗi đường gờ.
 :::
 

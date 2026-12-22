@@ -1,7 +1,7 @@
 ---
 title: Vận tốc pha và vận tốc nhóm
 source: content/M2-oscillations-and-waves/10-dispersion/01-dsp-phase-group.md
-source_hash: "b5ee6a23"
+source_hash: "d89d96e9"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

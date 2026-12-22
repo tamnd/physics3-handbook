@@ -33,7 +33,7 @@ Each block below states a common [wrong idea]{.idx key="misconceptions!about dis
 
 *Why it seems right.* Films and pictures show tsunamis as walls of water, and those are the pictures from the coast.
 
-*The physics.* Over the open ocean a tsunami is usually less than a metre high, and its wavelength is hundreds of kilometres. In @ex:dsp-tsunami a period of 20 minutes over $\qty{4000}{m}$ of water gives $\lambda = \qty{238}{km}$, 60 times the depth. So the whole ocean is shallow for the wave, in the sense of @sec:dsp-deep-shallow, and @fig:dsp-mis-tsunami-scale draws it to scale. A ship rises by less than a metre over ten minutes, and nobody on board notices it. Near the coast the depth falls, the wave slows from $\qty{198}{m/s}$ to $\qty{10}{m/s}$ or less, the back of the wave catches up with the front, and the height grows. The wall of water forms only there.
+*The physics.* Over the open ocean a tsunami is usually less than a metre high, and its wavelength is hundreds of kilometres. In @ex:dsp-tsunami a period of 20 minutes over $\qty{4000}{m}$ of water gives $\lambda = \qty{238}{km}$, 60 times the depth. So the whole ocean is shallow for the wave, in the sense of @sec:dsp-deep-shallow, and @fig:dsp-mis-tsunami-scale draws it to scale. A ship rises by less than a metre over ten minutes, and nobody on board notices it. Near the coast the depth falls, and the wave slows from $\qty{198}{m/s}$ to $\qty{10}{m/s}$ or less. The back of the wave catches up with the front, and the height grows. The wall of water forms only there.
 :::
 
 ::: figure fig:dsp-mis-tsunami-scale {fig=m2-10-mis-tsunami-scale width=1.0}

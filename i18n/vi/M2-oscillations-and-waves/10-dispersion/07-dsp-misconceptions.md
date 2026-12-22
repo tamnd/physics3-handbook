@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/M2-oscillations-and-waves/10-dispersion/07-dsp-misconceptions.md
-source_hash: "99205b58"
+source_hash: "6bfecbec"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

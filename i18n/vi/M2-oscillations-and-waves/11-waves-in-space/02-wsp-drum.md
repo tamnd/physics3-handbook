@@ -1,7 +1,7 @@
 ---
 title: Cái trống
 source: content/M2-oscillations-and-waves/11-waves-in-space/02-wsp-drum.md
-source_hash: "ced01f77"
+source_hash: "477e4dee"
 translator: agent:m1ch13
 reviewed_by: ""
 ---

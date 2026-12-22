@@ -153,7 +153,7 @@ Với tổng, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Bên trong hình vuông $X > 0$ và $
 :::
 
 ::: answer exr:wsp-lab-semitone
-(a) $1{,}0370$, tức 0,63 nửa cung. (b) $\qty{9.82}{m/s}$. (c) Khoảng $\qty{0.96}{s}$: nhanh hơn một vòng mỗi giây, như vậy không an toàn. (d) Quãng mà tai nghe vẫn như cũ, nhưng độ dịch tính bằng hertz tăng gấp đôi và tốc độ suy ra từ các số đọc chính xác gấp đôi.
+(a) $1{,}0370$, tức 0,63 nửa cung. (b) $\qty{9.82}{m/s}$. (c) Khoảng $\qty{0.96}{s}$: nhanh hơn một vòng mỗi giây, như vậy không an toàn. (d) Quãng mà tai nghe vẫn như cũ, nhưng độ dịch tính bằng héc tăng gấp đôi và tốc độ suy ra từ các số đọc chính xác gấp đôi.
 :::
 
 ::: solution exr:wsp-lab-semitone
