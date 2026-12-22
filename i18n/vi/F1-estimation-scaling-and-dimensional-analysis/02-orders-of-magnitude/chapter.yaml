@@ -6,6 +6,6 @@ sims: []
 data: [nasa-planets]
 sources: [weinstein2008, mahajan2010, bipm2019, cgpm2022, mohr2025, williams2026, williams2024, williams2023jovian, williams2025saturnian, williams2024sun, nidcd2025, hoffleit1991, pogson1856, planck1899, planck2020, navas2024, blandhawthorn2016, selby2021]
 source: content/F1-estimation-scaling-and-dimensional-analysis/02-orders-of-magnitude/chapter.yaml
-source_hash: "b74f751c"
+source_hash: "c9e02863"
 translator: agent:f1
 reviewed_by: ""
