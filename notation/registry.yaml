@@ -311,6 +311,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle between the velocity of a star and the line of sight
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the angle of a ray at the end of a fibre, from the axis'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -941,6 +944,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the length of a fibre'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -2028,6 +2034,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the height of an object; the Planck constant'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the depth of the eye under water'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -2531,6 +2540,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'a light time or a round-trip time'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the spread of a pulse in a fibre'
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
@@ -3299,6 +3311,10 @@ symbols:
     macro: 'P_\mathrm{out}'
     meaning: the probability that light which enters a hole comes out again
     volume: Q1
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the power that leaves a fibre'
   - latex: '\lambda_\mathrm{max}'
     macro: '\lambda_\mathrm{max}'
     meaning: 'the wavelength of the peak of $B_\lambda$'
@@ -3887,6 +3903,27 @@ symbols:
   - latex: '\delta_\mathrm{m}'
     macro: '\delta_\mathrm{m}'
     meaning: 'the angle of minimum deviation of a prism'
+    volume: E3
+  # E3 Optics, chapter 2
+  - latex: '\theta_\mathrm{c}'
+    macro: '\theta_\mathrm{c}'
+    meaning: 'the critical angle'
+    volume: E3
+  - latex: '\theta'''
+    macro: '\theta'''
+    meaning: 'the angle of the ray in the core, from the axis'
+    volume: E3
+  - latex: '\theta_\mathrm{a}'
+    macro: '\theta_\mathrm{a}'
+    meaning: 'the acceptance angle of a fibre'
+    volume: E3
+  - latex: '\mathrm{NA}'
+    macro: '\mathrm{NA}'
+    meaning: 'the numerical aperture of a fibre'
+    volume: E3
+  - latex: 'P_\mathrm{in}'
+    macro: 'P_\mathrm{in}'
+    meaning: 'the power that enters a fibre'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
