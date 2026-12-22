@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/05-spectra/summary.md
-source_hash: "00000000"
+source_hash: "394b10dd"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

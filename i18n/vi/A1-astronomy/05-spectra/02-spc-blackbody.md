@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng của vật nóng
 source: content/A1-astronomy/05-spectra/02-spc-blackbody.md
-source_hash: "616f9f99"
+source_hash: "30ad7d8d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ với hằng số Planck $h = \const{h}$, tốc độ ánh sáng $c$ và hằng 
 
 @fig:spc-planck-linear cho thấy các đường cong ở ba nhiệt độ. Mỗi đường tăng dốc từ gần như bằng không ở bước sóng ngắn, đạt một đỉnh rồi giảm chậm vào vùng hồng ngoại. Một vật nóng hơn phát ra nhiều hơn ở mọi bước sóng, và đỉnh của nó nằm ở bước sóng ngắn hơn. Sự tăng rất nhanh: ở đỉnh của nó, vật ở $\qty{10000}{K}$ phát ra gấp $(10000/3000)^5 = 412$ lần vật ở $\qty{3000}{K}$ ở đỉnh của chính nó.
 
-::: figure fig:spc-planck-linear {fig=a1-05-planck-linear width=1}
+::: figure fig:spc-planck-linear {fig=a1-05-planck-linear width=1 interactive=spc-planck}
 Công suất mà một mét vuông của vật đen phát ra trên mỗi nanômét bước sóng, $\pi B_\lambda$, ở 3000 K, 5800 K và 10 000 K, theo @eq:spc-planck, trên các trục tuyến tính. Vùng nhìn thấy được vẽ thành một dải màu dọc theo trục bước sóng. Các chấm đánh dấu các đỉnh, ở 966 nm, 500 nm và 290 nm. Đỉnh của đường 10 000 K cao gấp 412 lần đỉnh của đường 3000 K, và ở thang này đường 3000 K chỉ là một nét mảnh sát trục.
 :::
 

@@ -44,7 +44,7 @@ Divide the shift of a line by its wavelength at rest. The ratio is the **redshif
 $$ z = \frac{\Delta\lambda}{\lambda_0} = \frac{\lambda - \lambda_0}{\lambda_0} . $$ {#eq:spc-redshift}
 For $v_\mathrm{r} \ll c$, @eq:spc-radial-velocity says $z = v_\mathrm{r}/c$. The redshift does not depend on the line: every line of the source has the same $z$. So the shift in nanometres grows with the wavelength, @fig:spc-redshift-comb. A source that comes closer has $z < 0$, a blueshift.
 
-::: figure fig:spc-redshift-comb {fig=a1-05-redshift-comb width=1}
+::: figure fig:spc-redshift-comb {fig=a1-05-redshift-comb width=1 interactive=spc-doppler}
 Four Balmer lines of hydrogen at rest (top) and with the redshift $z = 0.02$ (bottom), with their wavelengths in air [@kramida2026]. Each line moves by $z\lambda_0$: H$\delta$ by $\qty{8.2}{nm}$ and H$\alpha$ by $\qty{13.1}{nm}$. The redder the line, the larger its shift in nanometres, while $z$ is the same for all four.
 :::
 

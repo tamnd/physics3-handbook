@@ -4008,6 +4008,12 @@
   dim: L
   unit: m
   home: A1/05-spectra
+# A1 chapter 5, section 06 (part D)
+- symbol: k
+  name: wavelength for each pixel of a calibration
+  dim: L
+  unit: m
+  home: A1/05-spectra
 # A1 chapter 6, sections 05 and 07 (part C)
 - symbol: m_X
   name: apparent magnitude in the band X

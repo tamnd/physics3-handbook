@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/05-spectra/solutions.md
-source_hash: "ba3e447e"
+source_hash: "42d9e52b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -166,6 +166,10 @@ Người quan sát 1 thấy ngôi sao nóng qua lớp khí nguội hơn: quang p
 
 ::: solution exr:spc-sodium-lamp
 (a) Mỗi photon mang $\qty{3.372e-19}{J}$, nên mỗi giây đèn phát ra $\qty{18}{J}/\qty{3.372e-19}{J} = \qty{5.34e19}{}$ photon. (b) Ở khoảng cách $\qty{10}{m}$, các photon trải trên một mặt cầu có diện tích $4\pi \times (\qty{10}{m})^2 = \qty{1257}{m^2}$, nên mỗi giây mỗi mét vuông nhận $\qty{5.34e19}{}/1257 = \qty{4.25e16}{}$ photon. Đồng tử có diện tích $\pi \times (\qty{2.5e-3}{m})^2 = \qty{1.96e-5}{m^2}$, và mỗi giây có $\qty{4.25e16}{} \times 1{,}96 \times 10^{-5} = \qty{8.3e11}{}$ photon đi vào nó. (c) Mỗi giây có gần một triệu triệu photon tới mắt. Mắt không tách riêng được từng photon, và số photon thay đổi quá ít từ lúc này sang lúc khác nên sự thay đổi không hiện ra.
+:::
+
+::: answer exr:spc-helium-mass
+(a) $0{,}08204$ nguyên tử heli cho mỗi nguyên tử hiđrô, tức là 12,2 nguyên tử hiđrô cho mỗi nguyên tử heli. (b) $Y/X = 0{,}3258$. (c) $X = 0{,}7438$ và $Y = 0{,}2423$.
 :::
 
 ::: hint exr:spc-helium-mass

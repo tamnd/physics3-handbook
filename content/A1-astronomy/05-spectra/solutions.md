@@ -164,6 +164,10 @@ Observer 1 sees the hot star through the cooler gas: the continuous spectrum of 
 (a) Each photon carries $\qty{3.372e-19}{J}$, so the lamp sends out $\qty{18}{J}/\qty{3.372e-19}{J} = \qty{5.34e19}{}$ photons each second. (b) At $\qty{10}{m}$ the photons spread over a sphere of area $4\pi \times (\qty{10}{m})^2 = \qty{1257}{m^2}$, so each square metre gets $\qty{5.34e19}{}/1257 = \qty{4.25e16}{}$ photons each second. The pupil has the area $\pi \times (\qty{2.5e-3}{m})^2 = \qty{1.96e-5}{m^2}$, and $\qty{4.25e16}{} \times 1.96 \times 10^{-5} = \qty{8.3e11}{}$ photons enter it each second. (c) Almost a million million photons each second reach the eye. The eye cannot tell them apart, and their number varies far too little from one moment to the next to show.
 :::
 
+::: answer exr:spc-helium-mass
+(a) $0.08204$ helium atoms for each hydrogen atom, or 12.2 hydrogen atoms for each helium atom. (b) $Y/X = 0.3258$. (c) $X = 0.7438$ and $Y = 0.2423$.
+:::
+
 ::: hint exr:spc-helium-mass
 (a) Helium has $10^{10.914 - 12} = 10^{-1.086}$ atoms for each atom of hydrogen. (b) The ratio of the masses is the ratio of the numbers of atoms times the ratio of the masses of one atom. (c) Write $Y = (Y/X)\,X$, so that $X\,(1 + Y/X) = 1 - Z$.
 :::

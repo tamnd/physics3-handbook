@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/05-spectra/notes.md
-source_hash: "b2e38136"
+source_hash: "5566e369"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

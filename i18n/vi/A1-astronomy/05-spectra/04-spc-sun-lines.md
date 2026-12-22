@@ -1,7 +1,7 @@
 ---
 title: Các vạch của Mặt Trời
 source: content/A1-astronomy/05-spectra/04-spc-sun-lines.md
-source_hash: "1fec22dd"
+source_hash: "36e6be77"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Ngày 18 tháng 8 năm 1868, một lần nhật thực toàn phần đi qua Ấn
 Một trong các vạch sáng có màu vàng, gần các vạch D nhưng không trùng với vạch nào trong hai vạch đó. Nó được đặt tên là D3, và bước sóng của nó là $\qty{587.562}{nm}$ trong không khí [@kramida2026]. Không nguyên tố nào đã biết trên Trái Đất cho một vạch ở đó. Lockyer đi đến ý nghĩ rằng vạch này thuộc về một nguyên tố chưa được tìm thấy trên Trái Đất, và cái tên heli, từ chữ Hi Lạp *helios*, Mặt Trời, dần được dùng [@jensen2004]. Năm 1895, William Ramsay giải phóng một chất khí từ khoáng vật cleveit, và quang phổ của nó cho thấy vạch D3: heli trên Trái Đất [@ramsay1895].
 
 ::: figure fig:spc-sodium-helium {fig=a1-05-sodium-helium width=1}
-Vạch heli năm 1868 bên cạnh các vạch D của natri. Trên: quang phổ của Mặt Trời từ $\qty{587}{nm}$ đến $\qty{590}{nm}$ trong không khí, lấy từ atlas Kitt Peak, theo từng bước $\qty{0.01}{nm}$ [@kurucz2005]. Các vạch D2 và D1 của natri tối và sâu. Ở chỗ của D3 (nét đứt), thông lượng của đĩa Mặt Trời vẫn ở gần mức phổ nền liên tục. Dưới: các vạch sáng đo trong phòng thí nghiệm, D2 và D1 của natri, và heli ở $\qty{587.562}{nm}$ [@kramida2026], vạch mà Janssen và Lockyer thấy sáng trong các tai lửa.
+Vạch heli năm 1868 bên cạnh các vạch D của natri. Trên: quang phổ của Mặt Trời từ $\qty{587}{nm}$ đến $\qty{590}{nm}$ trong không khí, lấy từ atlas Kitt Peak, theo từng bước $\qty{0.01}{nm}$ [@kurucz2005]. Các vạch D2 và D1 của natri tối, với lõi thấp hơn nhiều so với phổ nền liên tục. Ở chỗ của D3 (nét đứt), thông lượng của đĩa Mặt Trời vẫn ở gần mức phổ nền liên tục. Dưới: các vạch sáng đo trong phòng thí nghiệm, D2 và D1 của natri, và heli ở $\qty{587.562}{nm}$ [@kramida2026], vạch mà Janssen và Lockyer thấy sáng trong các tai lửa.
 :::
 
 @fig:spc-sodium-helium cho thấy vì sao heli được tìm thấy trong các tai lửa chứ không phải trong các vạch tối. Trên đĩa Mặt Trời, thông lượng ở D3 vẫn trên 0,95 của phổ nền liên tục: ở đó không có vạch tối nào. Mức dưới của D3 nằm cao hơn trạng thái cơ bản của heli khoảng $\qty{21}{eV}$ [@kramida2026]. Trong các lớp ngoài của Mặt Trời, ở gần $\qty{5800}{K}$, gần như không có nguyên tử heli nào được kích thích lên cao như thế, nên gần như không có nguyên tử nào hấp thụ được D3. Khí của các tai lửa nóng hơn và cho vạch đó.

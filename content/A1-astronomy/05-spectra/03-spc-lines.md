@@ -16,7 +16,7 @@ Kirchhoff then sent sunlight through a flame with salt in it before the light re
 
 These experiments come down to three rules [@fraknoi2022, Section 5.3], drawn in @fig:spc-kirchhoff-cases. A hot dense body, a solid, a liquid or a dense gas, gives a continuous spectrum, with every wavelength present and no lines. A hot thin gas gives bright lines on a dark background, at wavelengths set by its atoms: this is an **emission spectrum**. A thin gas cooler than a hot dense body behind it takes light out of the continuous spectrum at the same wavelengths, which leaves dark lines: this is an **absorption spectrum**.
 
-::: figure fig:spc-kirchhoff-cases {fig=a1-05-kirchhoff-cases width=1}
+::: figure fig:spc-kirchhoff-cases {fig=a1-05-kirchhoff-cases width=1 interactive=spc-kirchhoff}
 Kirchhoff's laws of spectra, a sketch not to scale. A hot dense body gives a continuous spectrum (top). A hot thin gas seen against a dark sky gives an emission spectrum of bright lines (middle). A cooler thin gas in front of a hot dense body gives an absorption spectrum, dark lines in the continuous spectrum at the wavelengths of the bright lines (bottom). The gas here is hydrogen, with its four visible lines in air from the NIST Atomic Spectra Database [@kramida2026].
 :::
 
@@ -88,8 +88,8 @@ This is the red line H$\alpha$. NIST gives $\qty{656.279}{nm}$ in air [@kramida2
 
 @fig:spc-hydrogen-levels draws the levels to scale with the jumps that give the lines. The jumps that end on the level 2 give the Balmer series. The jumps that end on the level 1 carry $\qty{10.2}{eV}$ or more, and give the Lyman series in the ultraviolet, between $\qty{122}{nm}$ and $\qty{91}{nm}$. The jumps that end on the level 3 give the Paschen series in the infrared, beyond $\qty{820}{nm}$. @fig:spc-hydrogen-series shows the three series on one axis of wavelength. Only the Balmer series falls in the visible, which is why it was the first to be found.
 
-::: figure fig:spc-hydrogen-levels {fig=a1-05-hydrogen-levels width=0.8}
-The energy levels of hydrogen in the Bohr model, @eq:spc-levels, to scale for $n = 1$ to 6 and $n = \infty$ at zero energy. The arrows are jumps down: to the level 1 for the Lyman series, to the level 2 for the Balmer series (in the colour of each line) and to the level 3 for the Paschen series. The longer the arrow, the larger the energy of the photon and the shorter its wavelength.
+::: figure fig:spc-hydrogen-levels {fig=a1-05-hydrogen-levels width=0.8 interactive=spc-hydrogen}
+The energy levels of hydrogen in the Bohr model, @eq:spc-levels, to scale for $n = 1$ to 6 and $n = \infty$ at zero energy. The arrows are jumps: to the level 1 for the Lyman series, to the level 2 for the Balmer series (in the colour of each line) and to the level 3 for the Paschen series. The longer the arrow, the larger the energy of the photon and the shorter its wavelength.
 :::
 
 ::: figure fig:spc-hydrogen-series {fig=a1-05-hydrogen-series width=1}

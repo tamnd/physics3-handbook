@@ -1,7 +1,7 @@
 ---
 title: Dịch chuyển Doppler
 source: content/A1-astronomy/05-spectra/05-spc-doppler.md
-source_hash: "0d435e25"
+source_hash: "39377c0b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Chia độ dịch của một vạch cho bước sóng khi đứng yên của n�
 $$ z = \frac{\Delta\lambda}{\lambda_0} = \frac{\lambda - \lambda_0}{\lambda_0} . $$ {#eq:spc-redshift}
 Khi $v_\mathrm{r} \ll c$, @eq:spc-radial-velocity cho $z = v_\mathrm{r}/c$. Dịch chuyển đỏ không phụ thuộc vào vạch: mọi vạch của nguồn có cùng $z$. Vì vậy độ dịch tính bằng nanômét tăng theo bước sóng, @fig:spc-redshift-comb. Một nguồn lại gần có $z < 0$, một dịch chuyển xanh.
 
-::: figure fig:spc-redshift-comb {fig=a1-05-redshift-comb width=1}
+::: figure fig:spc-redshift-comb {fig=a1-05-redshift-comb width=1 interactive=spc-doppler}
 Bốn vạch Balmer của hiđrô khi đứng yên (trên) và với dịch chuyển đỏ $z = 0{,}02$ (dưới), với bước sóng của chúng trong không khí [@kramida2026]. Mỗi vạch dịch đi $z\lambda_0$: H$\delta$ dịch $\qty{8.2}{nm}$ và H$\alpha$ dịch $\qty{13.1}{nm}$. Vạch càng đỏ thì độ dịch tính bằng nanômét càng lớn, trong khi $z$ như nhau cho cả bốn vạch.
 :::
 

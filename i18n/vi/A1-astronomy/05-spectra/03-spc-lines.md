@@ -1,7 +1,7 @@
 ---
 title: Quang phổ vạch
 source: content/A1-astronomy/05-spectra/03-spc-lines.md
-source_hash: "525dd758"
+source_hash: "d87897f2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Sau đó Kirchhoff cho ánh sáng Mặt Trời đi qua một ngọn lửa có mu
 
 Các thí nghiệm này quy về ba quy tắc [@fraknoi2022, Mục 5.3], vẽ trên @fig:spc-kirchhoff-cases. Một vật nóng và đặc, tức một chất rắn, một chất lỏng hay một chất khí đặc, cho một quang phổ liên tục, có mặt mọi bước sóng và không có vạch nào. Một khí loãng nóng cho các vạch sáng trên nền tối, ở những bước sóng do các nguyên tử của nó quy định: đó là một **quang phổ phát xạ**. Một khí loãng nguội hơn một vật nóng và đặc ở phía sau nó lấy ánh sáng ra khỏi quang phổ liên tục ở chính những bước sóng đó, để lại các vạch tối: đó là một **quang phổ hấp thụ**.
 
-::: figure fig:spc-kirchhoff-cases {fig=a1-05-kirchhoff-cases width=1}
+::: figure fig:spc-kirchhoff-cases {fig=a1-05-kirchhoff-cases width=1 interactive=spc-kirchhoff}
 Các định luật Kirchhoff về quang phổ, hình vẽ không theo tỉ lệ. Một vật nóng và đặc cho một quang phổ liên tục (trên). Một khí loãng nóng nhìn trên nền trời tối cho một quang phổ phát xạ gồm các vạch sáng (giữa). Một khí loãng nguội hơn nằm trước một vật nóng và đặc cho một quang phổ hấp thụ, tức các vạch tối trong quang phổ liên tục ở bước sóng của các vạch sáng (dưới). Khí ở đây là hiđrô, với bốn vạch nhìn thấy của nó trong không khí lấy từ Cơ sở dữ liệu Phổ nguyên tử của NIST [@kramida2026].
 :::
 
@@ -92,7 +92,7 @@ $$ \lambda = \frac{hc}{E} = \frac{\qty{1239.84}{eV nm}}{\qty{1.889}{eV}} = \qty{
 
 @fig:spc-hydrogen-levels vẽ các mức theo đúng tỉ lệ cùng các lần chuyển mức cho ra các vạch. Các lần chuyển kết thúc ở mức 2 cho dãy Balmer. Các lần chuyển kết thúc ở mức 1 mang từ $\qty{10.2}{eV}$ trở lên, và cho dãy Lyman trong vùng tử ngoại, giữa $\qty{122}{nm}$ và $\qty{91}{nm}$. Các lần chuyển kết thúc ở mức 3 cho dãy Paschen trong vùng hồng ngoại, ngoài $\qty{820}{nm}$. @fig:spc-hydrogen-series cho thấy ba dãy trên cùng một trục bước sóng. Chỉ dãy Balmer rơi vào vùng nhìn thấy, vì thế nó là dãy được tìm ra đầu tiên.
 
-::: figure fig:spc-hydrogen-levels {fig=a1-05-hydrogen-levels width=0.8}
+::: figure fig:spc-hydrogen-levels {fig=a1-05-hydrogen-levels width=0.8 interactive=spc-hydrogen}
 Các mức năng lượng của hiđrô trong mẫu nguyên tử Bohr, @eq:spc-levels, theo đúng tỉ lệ với $n = 1$ đến 6 và $n = \infty$ ở năng lượng bằng không. Các mũi tên là các lần chuyển xuống: xuống mức 1 cho dãy Lyman, xuống mức 2 cho dãy Balmer (với màu của từng vạch) và xuống mức 3 cho dãy Paschen. Mũi tên càng dài thì năng lượng của photon càng lớn và bước sóng của nó càng ngắn.
 :::
 

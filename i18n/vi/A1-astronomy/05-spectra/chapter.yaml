@@ -7,3 +7,5 @@ data: [nist-hg-lines, nist-h-lines, nist-lines, solar-am0, solar-spectrum]
 sources: [newton1672, kramida2026, kirchhoff1860, planck1901, kragh2000, wien1893, stefan1879, boltzmann1884, hoffleit1991, levesque2005, przybilla2006, kopp2011, prsa2016, astm2000, fixsen1996, mayor1995, fraknoi2022, carroll2007, kirchhoff1860b, kirchhoff1861, balmer1885, bohr1913, wollaston1802, fraunhofer1817, kurucz2005, launay2021, lockyer1868, jensen2004, ramsay1895, asplund2021, hearnshaw2010, huggins1868, doppler1842, vallenari2023, nijdam2022, taylor1997, jcgm2008gum]
 source: content/A1-astronomy/05-spectra/chapter.yaml
 source_hash: "faaf5f6a"
+translator: agent:m1ch12
+reviewed_by: ""

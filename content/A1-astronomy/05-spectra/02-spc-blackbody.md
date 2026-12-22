@@ -28,7 +28,7 @@ with the Planck constant $h = \const{h}$, the speed of light $c$ and the Boltzma
 
 @fig:spc-planck-linear shows the curves for three temperatures. Each rises steeply from almost nothing at short wavelengths, reaches a peak and falls off slowly into the infrared. A hotter body sends out more at every wavelength, and its peak lies at a shorter wavelength. The rise is fast: at its peak, the body at $\qty{10000}{K}$ gives $(10000/3000)^5 = 412$ times as much as the body at $\qty{3000}{K}$ at its own peak.
 
-::: figure fig:spc-planck-linear {fig=a1-05-planck-linear width=1}
+::: figure fig:spc-planck-linear {fig=a1-05-planck-linear width=1 interactive=spc-planck}
 The power that one square metre of a black body sends out per nanometre of wavelength, $\pi B_\lambda$, at 3000 K, 5800 K and 10 000 K, from @eq:spc-planck, on linear axes. The visible band is drawn as a strip of colour along the wavelength axis. The dots mark the peaks, at 966 nm, 500 nm and 290 nm. The curve of 10 000 K peaks 412 times higher than the curve of 3000 K, which is a thin line near the axis at this scale.
 :::
 
