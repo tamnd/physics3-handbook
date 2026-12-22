@@ -4270,6 +4270,11 @@ entries:
     vi: hệ số độ nhạy
     home: F2
     source: TCVN 9595-3:2013 (GUM), 5.1.3
+  - en: law of propagation of uncertainty
+    vi: định luật lan truyền độ bất định
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 5.1.2
+    note: the rule u_c^2(y) = sum of c_i^2 u^2(x_i) for independent inputs; độ bất định as in the other F2 terms
   - en: correction factor
     vi: hệ số hiệu chính
     home: F2
