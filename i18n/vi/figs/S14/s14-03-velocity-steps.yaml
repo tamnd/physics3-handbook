@@ -1,0 +1,2 @@
+# The labels of figs/S14/s14-03-velocity-steps.py in Vietnamese.
+'A bar chart of velocity v from 0 to 20 m/s against time t from 0 to 8 s. There is one thin bar at each whole second, and each bar is 2.5 m/s taller than the one before it, from 0 at 0 s to 20 m/s at 8 s. Between the bars at 5 s and 6 s a small step is marked +2.5 m/s.': 'Biểu đồ cột của vận tốc v từ 0 đến 20 m/s theo thời gian t từ 0 đến 8 s. Có một cột mảnh tại mỗi giây tròn, và mỗi cột cao hơn cột trước nó 2,5 m/s, từ 0 tại 0 s đến 20 m/s tại 8 s. Giữa các cột tại 5 s và 6 s có một bậc nhỏ ghi +2,5 m/s.'

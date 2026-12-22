@@ -68,6 +68,24 @@ symbols:
     concept: "acceleration-s14"
     volume: S14/03-acceleration-on-a-line
     local: false
+  - latex: \Delta v
+    macro: ""
+    meaning: change of velocity, v_\text{final} - v_\text{initial}
+    concept: ""
+    volume: S14/03-acceleration-on-a-line
+    local: false
+  - latex: t_r
+    macro: ""
+    meaning: thinking time of a driver, from seeing a hazard to the start of braking
+    concept: "thinking-distance"
+    volume: S14/03-acceleration-on-a-line
+    local: true
+  - latex: d
+    macro: ""
+    meaning: stopping distance of a car, thinking distance plus braking distance
+    concept: "stopping-distance"
+    volume: S14/03-acceleration-on-a-line
+    local: true
   - latex: g
     macro: ""
     meaning: acceleration of free fall, its size (the entry g of constants.yaml)

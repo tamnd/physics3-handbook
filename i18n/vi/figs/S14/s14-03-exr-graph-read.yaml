@@ -1,0 +1,2 @@
+# The labels of figs/S14/s14-03-exr-graph-read.py in Vietnamese.
+'A graph of velocity v from 0 to 12 m/s against time t from 0 to 16 s, with a grid. A straight line rises from 2 m/s at 0 s to 10 m/s at 4 s, stays at 10 m/s to 9 s, falls in a straight line to 4 m/s at 11 s, and stays at 4 m/s to 16 s.': 'Đồ thị vận tốc v từ 0 đến 12 m/s theo thời gian t từ 0 đến 16 s, có lưới. Một đường thẳng đi lên từ 2 m/s tại 0 s đến 10 m/s tại 4 s, giữ 10 m/s đến 9 s, đi xuống theo đường thẳng đến 4 m/s tại 11 s, và giữ 4 m/s đến 16 s.'

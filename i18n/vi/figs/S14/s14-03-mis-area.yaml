@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-03-mis-area.py in Vietnamese.
+'displacement:': 'độ dịch chuyển:'
+'distance:': 'quãng đường:'
+'A graph of velocity v from -2 to 2 m/s against time t from 0 to 80 s. The line is flat at 1.5 m/s from 0 to 40 s, drops at 40 s, and is flat at -1.5 m/s from 40 s to 80 s. The rectangle above the time axis is shaded and marked +60 m. The rectangle below it is grey and marked -60 m. Words beside the graph give the displacement as 60 m - 60 m = 0 and the distance as 60 m + 60 m = 120 m.': 'Đồ thị vận tốc v từ -2 đến 2 m/s theo thời gian t từ 0 đến 80 s. Đường đồ thị nằm ngang ở 1,5 m/s từ 0 đến 40 s, rơi xuống ở 40 s, và nằm ngang ở -1,5 m/s từ 40 s đến 80 s. Hình chữ nhật trên trục thời gian được tô màu và ghi +60 m. Hình chữ nhật dưới trục có màu xám và ghi -60 m. Các chữ bên cạnh đồ thị cho độ dịch chuyển bằng 60 m - 60 m = 0 và quãng đường bằng 60 m + 60 m = 120 m.'

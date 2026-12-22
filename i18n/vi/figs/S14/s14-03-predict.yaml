@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-03-predict.py in Vietnamese.
+'car A, braking': 'ô tô A, đang phanh'
+'car B, braking': 'ô tô B, đang phanh'
+'west': 'tây'
+'east': 'đông'
+'A straight road seen from the side. Car A on the left faces right, with an open arrow to the right above it marked v and the word braking. Car B on the right faces left, with an open arrow to the left above it marked v and the word braking. Under the road an axis x points right, with west at the left end and east at the right end.': 'Một con đường thẳng nhìn từ bên cạnh. Ô tô A bên trái hướng sang phải, phía trên có một mũi tên rỗng chỉ sang phải ghi v và chữ đang phanh. Ô tô B bên phải hướng sang trái, phía trên có một mũi tên rỗng chỉ sang trái ghi v và chữ đang phanh. Dưới con đường, một trục x chỉ sang phải, với chữ tây ở đầu bên trái và chữ đông ở đầu bên phải.'

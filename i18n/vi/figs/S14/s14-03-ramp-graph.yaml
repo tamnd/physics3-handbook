@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-03-ramp-graph.py in Vietnamese.
+'$0.200\,\mathrm{m/s^2}$': '$0{,}200\,\mathrm{m/s^2}$'
+'$0.214$': '$0{,}214$'
+'$0.188$': '$0{,}188$'
+'Two graphs of the distance Δx in metres, from 0 to 1.6, with five points at 0.30, 0.60, 0.90, 1.20 and 1.50 m, each with a horizontal error bar. (a) Δx against the time t from 0 to 3 s: the points lie on a curve that bends upward. (b) Δx against t squared from 0 to 8 s squared: the points lie on a straight line from near the origin, marked 0.200 m/s squared. Two dashed lines cross it, marked 0.214 above and 0.188 below at the right.': 'Hai đồ thị của quãng đường Δx tính bằng mét, từ 0 đến 1,6, với năm điểm ở 0,30, 0,60, 0,90, 1,20 và 1,50 m, mỗi điểm có một thanh sai số nằm ngang. (a) Δx theo thời gian t từ 0 đến 3 s: các điểm nằm trên một đường cong cong lên. (b) Δx theo t bình phương từ 0 đến 8 giây bình phương: các điểm nằm trên một đường thẳng đi từ gần gốc tọa độ, ghi 0,200 m/s bình phương. Hai đường nét đứt cắt nó, ghi 0,214 ở trên và 0,188 ở dưới, ở bên phải.'

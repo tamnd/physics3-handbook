@@ -1,0 +1,5 @@
+interval,distance_in_interval,total_distance,time_squared
+1,1,1,1
+2,3,4,4
+3,5,9,9
+4,7,16,16

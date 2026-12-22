@@ -184,7 +184,7 @@
     vi: gia tốc
   forms:
     en: [accelerations]
-  home: S14/03-acceleration-on-a-line
+  home: S14/03-acceleration-on-a-line/01-acc-changing-velocity
   prerequisites: [velocity-s14]
 - id: velocity-time-graph
   term:
@@ -192,30 +192,33 @@
     vi: đồ thị vận tốc - thời gian
   forms:
     en: [velocity-time graphs]
-  home: S14/03-acceleration-on-a-line
+  home: S14/03-acceleration-on-a-line/02-acc-velocity-graphs
   prerequisites: [acceleration-s14]
 - id: constant-acceleration-s14
   term:
     en: constant acceleration
     vi: gia tốc không đổi
-  home: S14/03-acceleration-on-a-line
+  home: S14/03-acceleration-on-a-line/02-acc-velocity-graphs
   prerequisites: [acceleration-s14]
 - id: thinking-distance
   term:
     en: thinking distance
-  home: S14/03-acceleration-on-a-line
+    vi: quãng đường phản xạ
+  home: S14/03-acceleration-on-a-line/05-acc-stopping
   prerequisites: [velocity-s14]
 - id: braking-distance
   term:
     en: braking distance
-  home: S14/03-acceleration-on-a-line
+    vi: quãng đường phanh
+  home: S14/03-acceleration-on-a-line/05-acc-stopping
   prerequisites: [constant-acceleration-s14]
 - id: stopping-distance
   term:
     en: stopping distance
+    vi: quãng đường dừng xe
   forms:
     en: [stopping distances]
-  home: S14/03-acceleration-on-a-line
+  home: S14/03-acceleration-on-a-line/05-acc-stopping
   prerequisites: [thinking-distance, braking-distance]
 - id: free-fall-s14
   term:

@@ -1,0 +1,7 @@
+# The labels of figs/S14/s14-03-exr-flash.py in Vietnamese.
+'$0.0\,\mathrm{s}$': '$0{,}0\,\mathrm{s}$'
+'$0.5\,\mathrm{s}$': '$0{,}5\,\mathrm{s}$'
+'$1.0\,\mathrm{s}$': '$1{,}0\,\mathrm{s}$'
+'$1.5\,\mathrm{s}$': '$1{,}5\,\mathrm{s}$'
+'$2.0\,\mathrm{s}$': '$2{,}0\,\mathrm{s}$'
+'Five images of a ball on a straight line, above a scale in metres from 0 to 1.8 with a mark each 0.1 m. The balls are at 0, 0.10, 0.40, 0.90 and 1.60 m, and are marked 0 s, 0.5 s, 1.0 s, 1.5 s and 2.0 s above them.': 'Năm hình của một quả bóng trên một đường thẳng, phía trên một thang đo bằng mét từ 0 đến 1,8 với một vạch mỗi 0,1 m. Các quả bóng ở 0, 0,10, 0,40, 0,90 và 1,60 m, và được ghi 0 s, 0,5 s, 1,0 s, 1,5 s và 2,0 s phía trên chúng.'
