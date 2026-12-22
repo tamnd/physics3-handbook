@@ -1,0 +1,72 @@
+# F2, chapter 4, fig:dis-gaussian-bands. The probability between two limits a and b of a normal distribution,
+# computed from a formula, not simulated: P(a < z < b) = Phi(b) - Phi(a), with Phi(z) = (1 + erf(z/sqrt 2))/2 and erf
+# summed from its series of positive terms in figure.js. Over all 161 slider values of a (with b = 4) the probability
+# agrees with Python's math.erf within 3e-16 (node and python3 on server3). The reader sets a and b in units of sigma;
+# the order does not matter. The readout gives P, the probability outside and the expected number of 20 readings
+# outside, 20 (1 - P), as in the worked example of the section (0.91 at +-2). At +-1, +-2 and +-3 the shaded area is
+# a band of the still picture figs/F2/f2-04-gaussian-bands.py (0.683, 0.954, 0.997, eq:dis-gaussian-fractions).
+inputs:
+  - key: a
+    label:
+      en: "Lower limit <var>a</var>, in units of <var>σ</var>"
+      vi: "Giới hạn dưới <var>a</var>, theo đơn vị <var>σ</var>"
+    min: -4
+    max: 4
+    step: 0.05
+    start: -1
+  - key: b
+    label:
+      en: "Upper limit <var>b</var>, in units of <var>σ</var>"
+      vi: "Giới hạn trên <var>b</var>, theo đơn vị <var>σ</var>"
+    min: -4
+    max: 4
+    step: 0.05
+    start: 1
+readout:
+  - key: P
+    label: "<var>P</var>(<var>a</var> &lt; <var>z</var> &lt; <var>b</var>)"
+    digits: 4
+  - key: outside
+    label:
+      en: "probability outside"
+      vi: "xác suất nằm ngoài"
+    digits: 4
+  - key: out20
+    label:
+      en: "readings outside, of 20"
+      vi: "số đọc nằm ngoài, trong 20"
+    digits: 2
+say:
+  area:
+    en: "Computed from a formula, not simulated. For a normal distribution, the value z = (x − μ)/σ of one reading lies between {lo} and {hi} with the probability {P}. Of 20 such readings, on average {out20} lie outside these limits."
+    vi: "Tính từ công thức, không mô phỏng. Với phân bố chuẩn, giá trị z = (x − μ)/σ của một số đọc nằm giữa {lo} và {hi} với xác suất {P}. Trong 20 số đọc như thế, trung bình có {out20} số đọc nằm ngoài hai giới hạn này."
+checks:
+  # the start, +-1: 0.682689492137086 (exact value 0.682 689 492 137 086), 6.35 of 20 readings outside
+  - in: {}
+    out: {P: 0.6826894921370861, outside: 0.3173105078629139, out20: 6.3462101572582785, say: area}
+  # +-2: 0.954499736103642, and 20 x 0.0455 = 0.91 readings outside, as in the worked example
+  - in: {a: -2, b: 2}
+    out: {P: 0.9544997361036414, outside: 0.04550026389635864, out20: 0.9100052779271728}
+  # +-3: 0.997300203936740
+  - in: {a: -3, b: 3}
+    out: {P: 0.99730020393674, outside: 0.002699796063259985, out20: 0.0539959212651997}
+  # +-1.96: 95.0 percent
+  - in: {a: -1.96, b: 1.96}
+    out: {P: 0.9500042097035588}
+  # the slider ends, +-4: 0.999936657516334
+  - in: {a: -4, b: 4}
+    out: {P: 0.9999366575163338, outside: 0.00006334248366623996}
+  # the limits swapped give the same area
+  - in: {a: 4, b: -4}
+    out: {P: 0.9999366575163338}
+  # both limits at an end: no area, all 20 readings outside
+  - in: {a: 4, b: 4}
+    out: {P: 0, outside: 1, out20: 20}
+  - in: {a: -4, b: -4}
+    out: {P: 0, out20: 20}
+  # half the curve, less the tail beyond -4
+  - in: {a: -4, b: 0}
+    out: {P: 0.4999683287581668}
+  # one tail, from 2 to 4
+  - in: {a: 2, b: 4}
+    out: {P: 0.0227184607063462, out20: 19.545630785873076}

@@ -52,6 +52,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the number of readings, or a count of events'
       - scope: E1/07-magnetic-field
         meaning: the number of turns of a coil
       - scope: E1/08-sources-of-field
@@ -91,6 +94,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the number of events in one interval'
       - scope: B1/02-running-and-jumping
         meaning: the stiffness of the spring leg
       # A1 chapter 4, Light and telescopes
@@ -267,6 +273,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the centre of a rectangular distribution, the reading'
       - scope: E1/06-current
         meaning: the internal resistance of a source
       - scope: E1/07-magnetic-field
@@ -419,6 +428,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the error of a mean in units of $s(\bar{q})$'
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings of a piano in a year
@@ -722,6 +734,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the standard deviation of a distribution'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the standard deviation of the distribution of readings
@@ -883,6 +898,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the half-width of a Cauchy distribution'
       - scope: M2
         meaning: the damping rate of an oscillator
       # Q1 chapter 2, Energy and momentum of light and fast particles
@@ -1235,6 +1253,10 @@ symbols:
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
     volume: M2
+    local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the width of a bin'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -1339,6 +1361,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the mean of a distribution'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the centre of the distribution of readings
@@ -1915,6 +1940,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the distance from the mean in units of $\sigma$, $(x - \mu)/\sigma$'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the angle from the zenith
@@ -2041,6 +2069,10 @@ symbols:
     macro: 'f(v)'
     meaning: the distribution of molecular speeds
     volume: F3
+    local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'the probability density of a reading $x$'
   - latex: 'v_\text{p}'
     macro: 'v_\text{p}'
     meaning: the most likely speed
@@ -2139,6 +2171,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # F2 chapter 4, Distributions
+      - scope: F2/04-distributions
+        meaning: 'a rate of events'
       - scope: E1/06-current
         meaning: the resistance of a body or a load
       # Q1 chapter 1, The problems of 1900
@@ -2484,6 +2519,30 @@ symbols:
   - latex: '\sigma_\mathrm{c}'
     macro: '\sigma_\mathrm{c}'
     meaning: 'the standard deviation of the error of one click'
+    volume: F2
+  - latex: 'n_j'
+    meaning: 'the number of readings in bin $j$'
+    volume: F2
+  - latex: '\hat{f}_j'
+    meaning: 'the estimate of the density in bin $j$'
+    volume: F2
+  - latex: 'P(k)'
+    meaning: 'the probability of $k$ events in one interval'
+    volume: F2
+  - latex: '\bar{k}'
+    meaning: 'the mean of a set of counts'
+    volume: F2
+  - latex: 'N_\mathrm{s}'
+    meaning: 'the count with the source'
+    volume: F2
+  - latex: 't_\mathrm{s}'
+    meaning: 'the counting time with the source'
+    volume: F2
+  - latex: 'N_\mathrm{b}'
+    meaning: 'the count of the background'
+    volume: F2
+  - latex: 't_\mathrm{b}'
+    meaning: 'the counting time of the background'
     volume: F2
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'

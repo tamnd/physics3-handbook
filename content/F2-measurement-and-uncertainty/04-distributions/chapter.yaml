@@ -1,0 +1,7 @@
+title: Distributions
+budget: 28  # the draft build of phb v0.1.7 counts 28 pages; the figures stay
+concepts: [random-error, counting-statistics, background-count]
+figures: [f2-04-opening, f2-04-bin-widths, f2-04-area, f2-04-gaussian-bands, f2-04-tails, f2-04-normal-plot, f2-04-uniform-sums, f2-04-clicks, f2-04-poisson-means, f2-04-variance-mean, f2-04-dice-sums, f2-04-no-bell, f2-04-rutherford, f2-04-lab-setup, f2-04-lab-results, f2-04-exr-bins, f2-04-exr-line, f2-04-exr-qq, f2-04-exr-steps, f2-04-exr-cars, f2-04-exr-dead-time]
+sims: []
+data: [rutherford-geiger-1910, accelerometer-specs]
+sources: [jcgm2008gum, jcgm2012vim, tcvn2009vim, rutherford1910, bosch2020bmi160, staacks2018, stigler1986, taylor1997, hughes2010, knoll2000]

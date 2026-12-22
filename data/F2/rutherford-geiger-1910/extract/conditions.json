@@ -1,0 +1,13 @@
+{
+ "source": "Rutherford, Geiger and Bateman 1910, Phil. Mag. (6) 20, 698-707, doi:10.1080/14786441008636955",
+ "quantity": "the number of alpha particles counted in an interval of 7.5 s, and the number of such intervals",
+ "apparatus": "scintillations of alpha particles from a polonium source on a zinc sulphide screen, counted by eye",
+ "interval_s": 7.5,
+ "intervals": 2608,
+ "particles": 10097,
+ "columns": {
+  "k": "number of alpha particles in an interval",
+  "intervals": "number of intervals with k particles"
+ },
+ "rows": 15
+}
