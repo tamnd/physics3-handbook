@@ -36,5 +36,5 @@ def exr_dew(c):
     f.axes(r"\theta", "p", r"^\circ C", "kPa", xticks=[0, 5, 10, 15, 20, 25, 30], yticks=[0, 1, 2, 3, 4], over=0.15)
     f.curve(psat, 0, 30, color="accent", width=style.CURVE)
     f.curve(vap, 0, 30, color="ink", width=style.VECTOR)
-    c.text(f(22, psat(22)), "saturated", pos="left", gap=4, size="footnotesize")
+    c.text(f(20, psat(20)), "saturated", pos="above left", gap=6, size="footnotesize")
     c.text(f(22, vap(22)), "sealed vapour", pos="above", gap=3, size="footnotesize")

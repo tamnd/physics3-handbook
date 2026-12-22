@@ -18,7 +18,7 @@ Kelvin năm 2019 ra đời từ các phép đo hằng số Boltzmann bằng nhi�
 
 ## Đi tiếp về đâu
 
-Chương 2 giải thích nhiệt kế khí: áp suất của một khí lí tưởng thỏa mãn $p V = n R T$, và động năng trung bình của một phân tử là $\tfrac32 k_\mathrm{B} T$. Phần 2 của chương này phát biểu kết quả thứ hai và đo độ không tuyệt đối bằng một bình kín ở nhà. Chương 5 rút ra cách một đầu đo tiến dần theo hàm mũ đến nhiệt độ của bể từ dòng nhiệt đi qua bề mặt của nó. Chương 7 tìm thang nhiệt động lực học từ hiệu suất của một động cơ lí tưởng, không dựa vào chất nào, và cho thấy nó khớp với thang khí lí tưởng. Chương 8 cho nhiệt độ định nghĩa sâu sắc nhất của nó, qua sự thay đổi của entropy theo năng lượng. Chương 13 giải thích các chênh lệch nhỏ giữa các nhiệt kế khí của @sec:tem-gas-thermometer bằng các hệ số virial. Chương 14 cho thấy độ không tuyệt đối có nghĩa gì đối với các phân tử.
+Chương 2 giải thích nhiệt kế khí: áp suất của một khí lí tưởng thỏa mãn $p V = n R T$, và động năng trung bình của một phân tử là $\tfrac32 k_\mathrm{B} T$. @sec:tem-molecules phát biểu kết quả thứ hai mà không chứng minh. Chương 5 rút ra cách một đầu đo tiến dần theo hàm mũ đến nhiệt độ của bể từ dòng nhiệt đi qua bề mặt của nó. Chương 7 tìm thang nhiệt động lực học từ hiệu suất của một động cơ lí tưởng, không dựa vào chất nào, và cho thấy nó khớp với thang khí lí tưởng. Chương 8 cho nhiệt độ định nghĩa sâu sắc nhất của nó, qua sự thay đổi của entropy theo năng lượng. Chương 13 giải thích các chênh lệch nhỏ giữa các nhiệt kế khí của @sec:tem-gas-thermometer bằng các hệ số virial. Chương 14 cho thấy độ không tuyệt đối có nghĩa gì đối với các phân tử.
 
 ## Các sách khác
 

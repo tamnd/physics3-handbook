@@ -1,18 +1,21 @@
 """T1, Chapter 1, fig:tem-not-speed. Temperature does not depend on the motion of the gas as a whole.
 
-Seven molecules of a gas in a box, at the same places in both panels. (a) The box at rest: each molecule has a random
-velocity (accent arrows), and the seven velocities add up to zero. (b) The same box moving to the right with the
-velocity V (grey arrow above the box): each molecule has its random velocity of (a) plus V. Asserted: the random
-velocities sum to zero, so their mean is zero and the mean velocity in (b) is V.
+Seven molecules of a gas in a box, at the same places in both panels. (a) The box at rest (V = 0 above it): each
+molecule has a random velocity (accent arrows), and the seven velocities add up to zero. (b) The same box moving to
+the right with the velocity V (grey arrow above the box): each molecule has its random velocity of (a) plus V.
+Asserted: the random velocities sum to zero, so their mean is zero and the mean velocity in (b) is V; every arrow
+stays inside the box.
 """
 
 from phb.figlib import FULL, figure, style
 
-POS = [(0.35, 0.3), (0.9, 0.95), (1.55, 0.45), (2.05, 1.15), (0.45, 1.3), (1.35, 1.45), (2.15, 0.35)]
+POS = [(0.35, 0.3), (0.95, 1.0), (1.6, 0.55), (2.15, 1.2), (0.45, 1.4), (1.4, 1.5), (2.3, 0.4)]
 VEL = [(0.35, 0.2), (-0.3, 0.25), (0.15, -0.35), (-0.25, -0.2), (0.3, -0.1), (-0.1, 0.3), (-0.15, -0.1)]
 V = 0.45                          # the velocity of the box, in the units of the arrows
-W, H = 2.5, 1.75                  # the inside of the box
+W, H = 3.0, 2.0                   # the inside of the box
 assert abs(sum(v[0] for v in VEL)) < 1e-9 and abs(sum(v[1] for v in VEL)) < 1e-9
+assert all(0.1 < px + ux + vx < W - 0.1 and 0.1 < py + uy < H - 0.1
+           for (px, py), (ux, uy) in zip(POS, VEL) for vx in (0.0, V))
 
 ALT = ("Two drawings of the same box with seven molecules of gas, each with an arrow for its velocity. (a) The box at "
        "rest: the arrows point every way, and their mean is zero. (b) The box moves to the right, shown by a grey "
@@ -34,6 +37,7 @@ def molecules(c, vx):
 def not_speed(a, b):
     box(a)
     molecules(a, 0.0)
+    a.label((W / 2, H + 0.25), "V = 0", pos="center", color="muted")
     a.caption = "at rest"
 
     box(b)

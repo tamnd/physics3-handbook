@@ -30,9 +30,9 @@ def misc_cup(c):
               color=tint("series2", 0.45), width=style.CTRL)
     c.label((1.8, 1.25), r"90\,^\circ\mathrm{C}", pos="center")
     c.label((1.8, 0.7), r"73\ \mathrm{kJ}", pos="center")
-    c.label((0.7, 1.15), r"40\,^\circ\mathrm{C}", pos="center")
-    c.label((0.7, 0.6), r"12.6\ \mathrm{MJ}", pos="center")
-    c.text((3.0, 1.15), "bath", pos="center", size="footnotesize")
+    c.label((0.7, 0.95), r"40\,^\circ\mathrm{C}", pos="center")
+    c.label((0.7, 0.55), r"12.6\ \mathrm{MJ}", pos="center")
+    c.text((0.7, 1.35), "bath", pos="center", size="footnotesize")
     c.text((1.8, 1.85), "cup", pos="above", gap=3, size="footnotesize")
     # the flow of heat
     for y in (0.55, 1.2):

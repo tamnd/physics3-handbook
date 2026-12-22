@@ -1,0 +1,2 @@
+# The labels of figs/T1/t1-01-exr-leak.py in Vietnamese.
+'Simulated readings. A graph of the pressure of a jar in kilopascals, from 86.2 to 87.6, against the time in hours, from 0 to 24. Thirteen points, one every 2 hours with error bars of 0.02, rise steadily on a straight line from 86.30 to 87.50.': 'Số đọc mô phỏng. Một đồ thị của áp suất của một bình tính bằng kilôpascal, từ 86,2 đến 87,6, theo thời gian tính bằng giờ, từ 0 đến 24. Mười ba điểm, cứ 2 giờ một điểm với thanh sai số 0,02, tăng đều trên một đường thẳng từ 86,30 đến 87,50.'

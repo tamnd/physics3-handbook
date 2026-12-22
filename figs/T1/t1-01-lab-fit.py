@@ -48,7 +48,7 @@ def lab_fit(a, b):
     f.point(*RUN1[5], color="ink", r=1.8, hollow=True)
     f.point(ZERO, 0, r=2.2)
     a.path([f(ZERO, 0), f(ZERO, 35)], color="muted", width=style.CONSTR, dash="dotted")
-    a.label(f(ZERO, 35), r"-275.1\,^\circ\mathrm{C}", pos="above", gap=2)
+    a.label(f(ZERO, 35), r"-275.1\,^\circ\mathrm{C}", pos="above right", gap=2)
     a.caption = "the fit"
 
     g = ph.Frame(b, (-5, 80), (-0.35, 0.1), box=(0, 0, 2.2, 1.9))

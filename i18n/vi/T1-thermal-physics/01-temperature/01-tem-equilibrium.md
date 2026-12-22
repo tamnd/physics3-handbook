@@ -40,7 +40,7 @@ Hai vật ở trạng thái **cân bằng nhiệt** với nhau khi, sau khi chú
 
 Định nghĩa này là một phép thử mà ai cũng làm được với hai vật bất kì, và nó không cần ý niệm nóng hay lạnh. Nó hỏi một câu: trạng thái có thay đổi không khi thành ngăn giữa hai vật truyền năng lượng? Nếu không, hai vật ở trạng thái cân bằng. Nếu có, hai vật đã không ở trạng thái cân bằng, và chúng đạt đến cân bằng sau một thời gian.
 
-Ở đây trạng thái của một vật có nghĩa là vài đại lượng mô tả vật như một tổng thể: áp suất và thể tích của một chất khí, chiều dài và lực của một sợi dây bị kéo căng, điện trở của một cuộn dây. Đó là các đại lượng vĩ mô mà một đồng hồ đo đọc được. Các phân tử bên trong luôn chuyển động, nhưng số đọc của đồng hồ đo thì ổn định. Phần 2 của chương này xem xét các phân tử.
+Ở đây trạng thái của một vật có nghĩa là vài đại lượng mô tả vật như một tổng thể: áp suất và thể tích của một chất khí, chiều dài và lực của một sợi dây bị kéo căng, điện trở của một cuộn dây. Đó là các đại lượng vĩ mô mà một đồng hồ đo đọc được. Các phân tử bên trong luôn chuyển động, nhưng số đọc của đồng hồ đo thì ổn định. @sec:tem-molecules xem xét các phân tử.
 
 ## Cân bằng cần bao lâu
 
@@ -62,7 +62,7 @@ $$ t = \tau \ln \frac{\Delta T_0}{\Delta T_1} = \qty{26}{s} . $$
 *Kiểm tra.* Tỉ số của hai hiệu là 600, và $\ln 600 = 6{,}4$, nên thời gian chờ khoảng sáu hằng số thời gian rưỡi. Từ đó có một quy tắc kinh nghiệm: để đọc một đầu đo chính xác đến một phần nghìn của độ thay đổi, hãy chờ bảy hằng số thời gian.
 :::
 
-Hàm mũ là một mô hình, không phải một định luật của tự nhiên. Nó đúng khi đầu đo nhỏ, để bên trong nó có cùng một nhiệt độ, và khi nước bao quanh nó không thay đổi. Một nhiệt kế lớn, một chất lỏng đứng yên hay một đầu đo trong không khí có thể đi theo một đường cong chậm hơn. Bài thực hành của phần 2 đo đường cong của một đầu đo thật. Chương 5 rút ra hàm mũ từ dòng năng lượng đi qua bề mặt của đầu đo.
+Hàm mũ là một mô hình, không phải một định luật của tự nhiên. Nó đúng khi đầu đo nhỏ, để bên trong nó có cùng một nhiệt độ, và khi nước bao quanh nó không thay đổi. Một nhiệt kế lớn, một chất lỏng đứng yên hay một đầu đo trong không khí có thể đi theo một đường cong chậm hơn. Không khí trong bình của @lab:tem-jar-zero cũng tiến đến nhiệt độ của bể theo cách đó, trong vài phút. Chương 5 rút ra hàm mũ từ dòng năng lượng đi qua bề mặt của đầu đo.
 
 ::: check chk:tem-equilibrium
 1. Vì sao một sàn lát gạch có cảm giác lạnh hơn một tấm thảm trong cùng một phòng khi bạn đi chân trần?
