@@ -194,7 +194,7 @@ The mass of Phobos is negligible. (b) $a = 9375/(1.496 \times 10^8) = \qty{6.267
 ::: solution exr:kep-callisto
 (a) Callisto crosses from west to east between 7 February ($-1.5$) and 8 February ($3.2$), at $7 + 1.5/4.7 = 7.32$ days of February, and from east to west between 15 February ($3.9$) and 16 February ($-1.7$), at $15 + 3.9/5.6 = 15.70$. The two crossings are half a period apart, so $T = 2 \times 8.38 = \qty{16.8}{d}$. (b) $A = (13.3 + 13.0)/2 = 13.15$ diameters. (c) $a = 13.15 \times \qty{142984}{km} = \qty{1.880e6}{km}$. With $T = 16.75 \times \qty{86400}{s} = \qty{1.447e6}{s}$, @eq:kep-mass gives
 $$ M = \frac{4\pi^2 \times (\qty{1.880e9}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{1.447e6}{s})^2} = \qty{1.88e27}{kg} , $$
-1 percent from the value of the spacecraft. The true period is 16.69 days. (d) $(13.15/7.44)^3 = 5.53$ and $(16.75/7.155)^2 = 5.48$. They differ by 1 percent, about the error of the two amplitudes. Both moons go around the same Jupiter, so $a^3/T^2$ is the same for both; $G$ and $M$ cancel in the ratio, and so does the diameter of Jupiter, which is the unit of both amplitudes.
+1 percent from the value of the spacecraft. The true period is 16.69 days. (d) $(13.15/7.437)^3 = 5.53$ and $(16.75/7.155)^2 = 5.48$. They differ by 1 percent, about the error of the two amplitudes. Both moons go around the same Jupiter, so $a^3/T^2$ is the same for both; $G$ and $M$ cancel in the ratio, and so does the diameter of Jupiter, which is the unit of both amplitudes.
 :::
 
 ::: answer exr:kep-galileo-field

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/03-planets-and-keplers-laws/solutions.md
-source_hash: "f0eac96e"
+source_hash: "700767e4"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -198,7 +198,7 @@ Khối lượng của Phobos không đáng kể. (b) $a = 9375/(1{,}496 \times 1
 ::: solution exr:kep-callisto
 (a) Callisto đi ngang từ tây sang đông giữa ngày 7 tháng 2 ($-1{,}5$) và ngày 8 tháng 2 ($3{,}2$), vào ngày $7 + 1{,}5/4{,}7 = 7{,}32$ của tháng 2, và từ đông sang tây giữa ngày 15 tháng 2 ($3{,}9$) và ngày 16 tháng 2 ($-1{,}7$), vào ngày $15 + 3{,}9/5{,}6 = 15{,}70$. Hai lần đi ngang cách nhau nửa chu kì, nên $T = 2 \times 8{,}38 = \qty{16.8}{d}$. (b) $A = (13{,}3 + 13{,}0)/2 = 13{,}15$ đường kính. (c) $a = 13{,}15 \times \qty{142984}{km} = \qty{1.880e6}{km}$. Với $T = 16{,}75 \times \qty{86400}{s} = \qty{1.447e6}{s}$, @eq:kep-mass cho
 $$ M = \frac{4\pi^2 \times (\qty{1.880e9}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{1.447e6}{s})^2} = \qty{1.88e27}{kg} , $$
-lệch 1 phần trăm so với giá trị của các tàu vũ trụ. Chu kì thật là 16,69 ngày. (d) $(13{,}15/7{,}44)^3 = 5{,}53$ và $(16{,}75/7{,}155)^2 = 5{,}48$. Chúng khác nhau 1 phần trăm, cỡ sai số của hai biên độ. Cả hai vệ tinh đi quanh cùng một Sao Mộc, nên $a^3/T^2$ như nhau cho cả hai; $G$ và $M$ triệt tiêu trong tỉ số, và đường kính Sao Mộc, đơn vị của cả hai biên độ, cũng vậy.
+lệch 1 phần trăm so với giá trị của các tàu vũ trụ. Chu kì thật là 16,69 ngày. (d) $(13{,}15/7{,}437)^3 = 5{,}53$ và $(16{,}75/7{,}155)^2 = 5{,}48$. Chúng khác nhau 1 phần trăm, cỡ sai số của hai biên độ. Cả hai vệ tinh đi quanh cùng một Sao Mộc, nên $a^3/T^2$ như nhau cho cả hai; $G$ và $M$ triệt tiêu trong tỉ số, và đường kính Sao Mộc, đơn vị của cả hai biên độ, cũng vậy.
 :::
 
 ::: answer exr:kep-galileo-field

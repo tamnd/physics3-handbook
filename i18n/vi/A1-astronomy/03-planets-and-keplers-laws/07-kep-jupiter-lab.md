@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: cân Sao Mộc"
 source: content/A1-astronomy/03-planets-and-keplers-laws/07-kep-jupiter-lab.md
-source_hash: "eaeb36f8"
+source_hash: "b6afa800"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ \frac{\sigma_M}{M} = \sqrt{\left(3\,\frac{\sigma_A}{A}\right)^2 + \left(2\,\f
 Ganymede đi ngang qua Sao Mộc từ tây sang đông giữa ngày 8 và ngày 9 tháng 2, và quay lại từ đông sang tây giữa ngày 11 và ngày 12 tháng 2. Hai lần đi ngang cách nhau khoảng 3,5 ngày, nửa chu kì, nên $T$ vào khoảng 7 ngày, và các số đọc chạy từ $-6{,}8$ đến $7{,}6$, nên $A$ vào khoảng 7,2. Phép khớp, @fig:kep-lab-results, cho $T = \qty{7.155}{d} \pm \qty{0.030}{d}$ và $A = 7{,}44 \pm 0{,}07$ đường kính, với độ phân tán $s = 0{,}15$ đường kính. Khi đó
 $$ a = 7.437 \times \qty{142984}{km} = \qty{1.063e6}{km} , $$
 $$ M = \frac{4\pi^2 \times (\qty{1.063e9}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{6.182e5}{s})^2} = \qty{1.86e27}{kg} . $$
-Các sai số tương đối là $3 \times 0{,}07/7{,}44 = 0{,}029$ và $2 \times 0{,}030/7{,}155 = 0{,}008$, nên $\sigma_M/M = 0{,}031$ và
+Các sai số tương đối là $3 \times 0{,}07/7{,}44 = 0{,}028$ và $2 \times 0{,}030/7{,}155 = 0{,}008$. Cộng theo căn bậc hai của tổng bình phương, từ các sai số chưa làm tròn của phép khớp, chúng cho $\sigma_M/M = 0{,}031$, và
 $$ M = \qty{1.86(6)e27}{kg} . $$
 Khối lượng từ các tàu vũ trụ, $\qty{1.898e27}{kg}$ [@jplplanphys2026], nằm trong phạm vi một độ bất định. Một tuần các buổi tối với ống nhòm cân được Sao Mộc với sai số 3 phần trăm.
 
