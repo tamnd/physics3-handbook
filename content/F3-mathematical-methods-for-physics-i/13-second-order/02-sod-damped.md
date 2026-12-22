@@ -18,7 +18,7 @@ $$ \omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} . $$ {#eq:sod-damped-frequen
 Of the motions that start at rest, the critical one returns fastest without a swing past zero. Shock absorbers, the needles of meters and the doors that close by themselves are set below it but near it, where a small swing past rest is allowed for a faster return.
 
 ::: figure fig:sod-three-cases {fig=f3-13-three-cases width=0.8}
-The solutions of @eq:sod-damped with $\omega_0 = \qty{2\pi}{s^{-1}}$, a period of one second with no damping, from $x(0) = 1$ at rest. Underdamped with $\gamma = 0.1\,\omega_0$ (solid), critically damped with $\gamma = \omega_0$ (dashed), and overdamped with $\gamma = 4\,\omega_0$ (dotted).
+The solutions of @eq:sod-damped with $\omega_0 = 2\pi\,\unit{s^{-1}}$, a period of one second with no damping, from $x(0) = 1$ at rest. Underdamped with $\gamma = 0.1\,\omega_0$ (solid), critically damped with $\gamma = \omega_0$ (dashed), and overdamped with $\gamma = 4\,\omega_0$ (dotted).
 :::
 
 ## Reading the damping from a decay

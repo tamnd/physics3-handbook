@@ -22,7 +22,7 @@ $$ \omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} . $$ {#eq:sod-damped-frequen
 Trong các chuyển động bắt đầu từ trạng thái nghỉ, chuyển động tới hạn trở về nhanh nhất mà không vượt qua điểm không. Bộ giảm xóc, kim của đồng hồ đo và những cánh cửa tự đóng được đặt dưới mức đó nhưng gần nó, nơi một dao động nhỏ vượt qua vị trí nghỉ được chấp nhận để đổi lấy sự trở về nhanh hơn.
 
 ::: figure fig:sod-three-cases {fig=f3-13-three-cases width=0.8}
-Các nghiệm của @eq:sod-damped với $\omega_0 = \qty{2\pi}{s^{-1}}$, chu kì một giây khi không có cản, từ $x(0) = 1$ ở trạng thái nghỉ. Cản yếu với $\gamma = 0{,}1\,\omega_0$ (nét liền), cản tới hạn với $\gamma = \omega_0$ (nét đứt), và cản mạnh với $\gamma = 4\,\omega_0$ (nét chấm).
+Các nghiệm của @eq:sod-damped với $\omega_0 = 2\pi\,\unit{s^{-1}}$, chu kì một giây khi không có cản, từ $x(0) = 1$ ở trạng thái nghỉ. Cản yếu với $\gamma = 0{,}1\,\omega_0$ (nét liền), cản tới hạn với $\gamma = \omega_0$ (nét đứt), và cản mạnh với $\gamma = 4\,\omega_0$ (nét chấm).
 :::
 
 ## Đọc độ cản từ một sự tắt dần

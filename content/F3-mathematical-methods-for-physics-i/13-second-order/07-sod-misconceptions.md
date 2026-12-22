@@ -11,11 +11,11 @@ At $\omega = \omega_0$ the displacement lags the force by exactly a quarter of a
 :::
 
 ::: misconception mis:sod-damping-frequency (Damping lowers the frequency a lot)
-The frequency of a damped swing is $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$, so the shift is second order in $\gamma/\omega_0$. A car whose swing loses 85 percent of its height in each period still swings at 0.957 of its natural frequency. Damping shows in the amplitude long before it shows in the period. See @ex:sod-car.
+The frequency of a damped swing is $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$, so the shift is second order in $\gamma/\omega_0$. A car whose swing loses 85 percent of its height in each period still swings at 0.957 of its natural frequency. Damping shows in the amplitude long before it shows in the period. See @sec:sod-damped and @ex:sod-car.
 :::
 
 ::: misconception mis:sod-skip-transient (The transient can be left out from the start)
-The steady state alone does not meet the initial position and velocity; the transient is what makes the motion start where it does. It dies at the rate $\gamma$, so with light damping it lasts many swings, and a system with $Q$ in the thousands can take seconds to settle. See @eq:sod-general-driven and @ex:sod-steady.
+The steady state by itself does not meet the initial position and velocity; the transient is what makes the motion start where it does. It dies at the rate $\gamma$, so with light damping it lasts many swings, and a system with $Q$ in the thousands can take seconds to settle. See @sec:sod-driven, @eq:sod-general-driven and @ex:sod-steady.
 :::
 
 ::: misconception mis:sod-infinite (With no damping the response at resonance is infinite)

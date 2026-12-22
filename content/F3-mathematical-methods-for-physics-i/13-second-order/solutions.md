@@ -211,15 +211,15 @@ For $r = 10$: $1 - r^2 = -99$ and $r/Q = 2$, so $X k/F_0 = 1/\sqrt{9801 + 4} = 0
 :::
 
 ::: answer exr:sod-washer
-(a) $f_0 = \qty{5.03}{Hz}$. (b) \qty{0.500}{mm} at $f_0$ and \qty{0.133}{mm} at \qty{1200}{rpm}. (c) \qty{0.50}{m/s^2} and \qty{2.10}{m/s^2}: the motion is larger at $f_0$, the shaking at \qty{1200}{rpm}.
+(a) $f_0 = \qty{5.03}{Hz}$. (b) \qty{0.500}{mm} at $f_0$ and \qty{0.133}{mm} at \qty{20}{Hz}. (c) \qty{0.50}{m/s^2} and \qty{2.10}{m/s^2}: the motion is larger at $f_0$, the shaking at \qty{20}{Hz}.
 :::
 
 ::: solution exr:sod-washer
 (a) $\omega_0 = \sqrt{k/M} = \sqrt{1000} = \qty{31.623}{s^{-1}}$, so $f_0 = \qty{5.033}{Hz}$, and $\gamma = \omega_0/(2Q) = \qty{3.953}{s^{-1}}$.
 
-(b) At $\omega_0$ the force has the amplitude $(\qty{0.010}{kg.m})(\qty{1000}{s^{-2}}) = \qty{10}{N}$, and the response is $Q$ times its static stretch: $X = 4 \times (\qty{10}{N})/(\qty{8.0e4}{N/m}) = \qty{0.500}{mm}$. At \qty{1200}{rpm} $= \qty{20}{Hz}$, $\omega = \qty{125.66}{s^{-1}}$ and the force is $0.010\,\omega^2 = \qty{157.9}{N}$, sixteen times larger. But by @eq:sod-steady-state, $X = (F_0/M)/\sqrt{(\omega_0^2 - \omega^2)^2 + 4\gamma^2\omega^2} = (\qty{1.974}{m/s^2})/\sqrt{14791^2 + 993.5^2}\,\unit{s^{-2}} = \qty{0.133}{mm}$. The mass term wins at the high speed.
+(b) At $\omega_0$ the force has the amplitude $(\qty{0.010}{kg.m})(\qty{1000}{s^{-2}}) = \qty{10}{N}$, and the response is $Q$ times its static stretch: $X = 4 \times (\qty{10}{N})/(\qty{8.0e4}{N/m}) = \qty{0.500}{mm}$. At 1200 turns a minute, \qty{20}{Hz}, $\omega = \qty{125.66}{s^{-1}}$ and the force is $0.010\,\omega^2 = \qty{157.9}{N}$, sixteen times larger. But by @eq:sod-steady-state, $X = (F_0/M)/\sqrt{(\omega_0^2 - \omega^2)^2 + 4\gamma^2\omega^2} = (\qty{1.974}{m/s^2})/\sqrt{14791^2 + 993.5^2}\,\unit{s^{-2}} = \qty{0.133}{mm}$. The mass term wins at the high speed.
 
-(c) The acceleration of the top has the amplitude $X\omega^2$: $(\qty{0.500}{mm})(\qty{1000}{s^{-2}}) = \qty{0.50}{m/s^2}$ at $f_0$, and $(\qty{0.1332}{mm})(\qty{15791}{s^{-2}}) = \qty{2.10}{m/s^2}$ at \qty{1200}{rpm}. The motion is largest as the drum passes through $f_0$ on its way up, but the phone feels four times more shaking at the full speed, where the force has grown with $\omega^2$ and the response has fallen only as $1/\omega^2$. Both stay below $g$, so the phone buzzes on the top without leaving it.
+(c) The acceleration of the top has the amplitude $X\omega^2$: $(\qty{0.500}{mm})(\qty{1000}{s^{-2}}) = \qty{0.50}{m/s^2}$ at $f_0$, and $(\qty{0.1332}{mm})(\qty{15791}{s^{-2}}) = \qty{2.10}{m/s^2}$ at \qty{20}{Hz}. The motion is largest as the drum passes through $f_0$ on its way up, but the phone feels four times more shaking at the full speed, where the force has grown with $\omega^2$ and the response has fallen only as $1/\omega^2$. Both stay below $g$, so the phone buzzes on the top without leaving it.
 :::
 
 ::: answer exr:sod-beats

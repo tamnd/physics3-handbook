@@ -15,11 +15,11 @@ Tại $\omega = \omega_0$ độ dời trễ sau lực đúng một phần tư da
 :::
 
 ::: misconception mis:sod-damping-frequency (Độ cản làm tần số giảm nhiều)
-Tần số của một dao động tắt dần là $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$, nên độ dịch là bậc hai theo $\gamma/\omega_0$. Một chiếc ô tô có dao động mất 85 phần trăm độ cao trong mỗi chu kì vẫn dao động ở 0,957 tần số riêng của nó. Độ cản thể hiện ở biên độ từ lâu trước khi nó thể hiện ở chu kì. Xem @ex:sod-car.
+Tần số của một dao động tắt dần là $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$, nên độ dịch là bậc hai theo $\gamma/\omega_0$. Một chiếc ô tô có dao động mất 85 phần trăm độ cao trong mỗi chu kì vẫn dao động ở 0,957 tần số riêng của nó. Độ cản thể hiện ở biên độ từ lâu trước khi nó thể hiện ở chu kì. Xem @sec:sod-damped và @ex:sod-car.
 :::
 
 ::: misconception mis:sod-skip-transient (Có thể bỏ phần chuyển tiếp ngay từ đầu)
-Chỉ riêng trạng thái ổn định không thỏa mãn vị trí và vận tốc ban đầu; phần chuyển tiếp là cái làm chuyển động bắt đầu đúng chỗ của nó. Nó tắt với tốc độ $\gamma$, nên với độ cản nhẹ nó kéo dài nhiều dao động, và một hệ có $Q$ cỡ hàng nghìn có thể mất nhiều giây mới ổn định. Xem @eq:sod-general-driven và @ex:sod-steady.
+Chỉ riêng trạng thái ổn định không thỏa mãn vị trí và vận tốc ban đầu; phần chuyển tiếp là cái làm chuyển động bắt đầu đúng chỗ của nó. Nó tắt với tốc độ $\gamma$, nên với độ cản nhẹ nó kéo dài nhiều dao động, và một hệ có $Q$ cỡ hàng nghìn có thể mất nhiều giây mới ổn định. Xem @sec:sod-driven, @eq:sod-general-driven và @ex:sod-steady.
 :::
 
 ::: misconception mis:sod-infinite (Không có cản thì đáp ứng khi cộng hưởng là vô hạn)

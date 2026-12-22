@@ -215,15 +215,15 @@ Với $r = 10$: $1 - r^2 = -99$ và $r/Q = 2$, nên $X k/F_0 = 1/\sqrt{9801 + 4}
 :::
 
 ::: answer exr:sod-washer
-(a) $f_0 = \qty{5.03}{Hz}$. (b) \qty{0.500}{mm} tại $f_0$ và \qty{0.133}{mm} tại \qty{1200}{rpm}. (c) \qty{0.50}{m/s^2} và \qty{2.10}{m/s^2}: chuyển động lớn hơn tại $f_0$, sự rung lắc mạnh hơn tại \qty{1200}{rpm}.
+(a) $f_0 = \qty{5.03}{Hz}$. (b) \qty{0.500}{mm} tại $f_0$ và \qty{0.133}{mm} tại \qty{20}{Hz}. (c) \qty{0.50}{m/s^2} và \qty{2.10}{m/s^2}: chuyển động lớn hơn tại $f_0$, sự rung lắc mạnh hơn tại \qty{20}{Hz}.
 :::
 
 ::: solution exr:sod-washer
 (a) $\omega_0 = \sqrt{k/M} = \sqrt{1000} = \qty{31.623}{s^{-1}}$, nên $f_0 = \qty{5.033}{Hz}$, và $\gamma = \omega_0/(2Q) = \qty{3.953}{s^{-1}}$.
 
-(b) Tại $\omega_0$ lực có biên độ $(\qty{0.010}{kg.m})(\qty{1000}{s^{-2}}) = \qty{10}{N}$, và đáp ứng bằng $Q$ lần độ giãn tĩnh của nó: $X = 4 \times (\qty{10}{N})/(\qty{8.0e4}{N/m}) = \qty{0.500}{mm}$. Tại \qty{1200}{rpm} $= \qty{20}{Hz}$, $\omega = \qty{125.66}{s^{-1}}$ và lực là $0{,}010\,\omega^2 = \qty{157.9}{N}$, lớn hơn mười sáu lần. Nhưng theo @eq:sod-steady-state, $X = (F_0/M)/\sqrt{(\omega_0^2 - \omega^2)^2 + 4\gamma^2\omega^2} = (\qty{1.974}{m/s^2})/\sqrt{14791^2 + 993{,}5^2}\,\unit{s^{-2}} = \qty{0.133}{mm}$. Số hạng khối lượng chiếm ưu thế ở tốc độ cao.
+(b) Tại $\omega_0$ lực có biên độ $(\qty{0.010}{kg.m})(\qty{1000}{s^{-2}}) = \qty{10}{N}$, và đáp ứng bằng $Q$ lần độ giãn tĩnh của nó: $X = 4 \times (\qty{10}{N})/(\qty{8.0e4}{N/m}) = \qty{0.500}{mm}$. Tại 1200 vòng một phút, \qty{20}{Hz}, $\omega = \qty{125.66}{s^{-1}}$ và lực là $0{,}010\,\omega^2 = \qty{157.9}{N}$, lớn hơn mười sáu lần. Nhưng theo @eq:sod-steady-state, $X = (F_0/M)/\sqrt{(\omega_0^2 - \omega^2)^2 + 4\gamma^2\omega^2} = (\qty{1.974}{m/s^2})/\sqrt{14791^2 + 993{,}5^2}\,\unit{s^{-2}} = \qty{0.133}{mm}$. Số hạng khối lượng chiếm ưu thế ở tốc độ cao.
 
-(c) Gia tốc của nóc máy có biên độ $X\omega^2$: $(\qty{0.500}{mm})(\qty{1000}{s^{-2}}) = \qty{0.50}{m/s^2}$ tại $f_0$, và $(\qty{0.1332}{mm})(\qty{15791}{s^{-2}}) = \qty{2.10}{m/s^2}$ tại \qty{1200}{rpm}. Chuyển động lớn nhất khi lồng giặt đi qua $f_0$ trên đường tăng tốc, nhưng chiếc điện thoại cảm thấy rung mạnh gấp bốn lần ở tốc độ tối đa, nơi lực đã tăng theo $\omega^2$ còn đáp ứng chỉ giảm theo $1/\omega^2$. Cả hai đều nhỏ hơn $g$, nên chiếc điện thoại rung trên nóc máy mà không bị nảy lên.
+(c) Gia tốc của nóc máy có biên độ $X\omega^2$: $(\qty{0.500}{mm})(\qty{1000}{s^{-2}}) = \qty{0.50}{m/s^2}$ tại $f_0$, và $(\qty{0.1332}{mm})(\qty{15791}{s^{-2}}) = \qty{2.10}{m/s^2}$ tại \qty{20}{Hz}. Chuyển động lớn nhất khi lồng giặt đi qua $f_0$ trên đường tăng tốc, nhưng chiếc điện thoại cảm thấy rung mạnh gấp bốn lần ở tốc độ tối đa, nơi lực đã tăng theo $\omega^2$ còn đáp ứng chỉ giảm theo $1/\omega^2$. Cả hai đều nhỏ hơn $g$, nên chiếc điện thoại rung trên nóc máy mà không bị nảy lên.
 :::
 
 ::: answer exr:sod-beats

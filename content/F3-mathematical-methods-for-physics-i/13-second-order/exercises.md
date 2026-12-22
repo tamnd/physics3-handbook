@@ -75,7 +75,7 @@ The mean power given by the motor of @exr:sod-curve-read against the drive frequ
 :::
 
 ::: exercise exr:sod-washer {level=2 kind=computation}
-A washing machine of \qty{80}{kg} stands on feet with the stiffness \qty{8.0e4}{N/m} and has $Q = 4$ for its up and down motion. Its drum has an unbalance whose force has the amplitude $m_\mathrm{u} e\,\omega^2$, with $m_\mathrm{u} e = \qty{0.010}{kg.m}$. (a) Find the natural frequency $f_0$. (b) Find the amplitude of the motion when the drum spins at its own natural frequency, and at \qty{1200}{rpm}. (c) A phone lies on top. Find the amplitude of the acceleration of the top in each case. At which of the two speeds is the motion larger, and at which is the shaking felt more?
+A washing machine of \qty{80}{kg} stands on feet with the stiffness \qty{8.0e4}{N/m} and has $Q = 4$ for its up and down motion. Its drum has an unbalance whose force has the amplitude $m_\mathrm{u} e\,\omega^2$, with $m_\mathrm{u} e = \qty{0.010}{kg.m}$. (a) Find the natural frequency $f_0$. (b) Find the amplitude of the motion when the drum spins at its own natural frequency, and at 1200 turns a minute, \qty{20}{Hz}. (c) A phone lies on top. Find the amplitude of the acceleration of the top in each case. At which of the two speeds is the motion larger, and at which is the shaking felt more?
 :::
 
 ::: exercise exr:sod-beats {level=3 kind=derivation}
