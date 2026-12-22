@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.13pt" height="166.69pt" viewBox="0 0 166.13 166.69">
 <!-- figure f3-11-exr-plate-square from figs/F3/f3-11-exr-plate-square.py, function exr_plate_square; fig:eig-exr-plate-square -->
-<metadata id="m3-figure">{"name": "f3-11-exr-plate-square", "source": "figs/F3/f3-11-exr-plate-square.py", "function": "exr_plate_square", "labels": ["fig:eig-exr-plate-square"], "sha256": "b8f72efad633ec4ae799fe1751ab033a3602b55d89d0152a8575f6759303af8c", "alt": "A square plate with one corner at the origin and its edges along the x and y axes, each edge labelled a. A dashed line runs along the diagonal from the corner at the origin to the far corner."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-exr-plate-square", "source": "figs/F3/f3-11-exr-plate-square.py", "function": "exr_plate_square", "labels": ["fig:eig-exr-plate-square"], "sha256": "b8f72efad633ec4ae799fe1751ab033a3602b55d89d0152a8575f6759303af8c", "sidecar": "26700dc0d0a36c344489badb81e6e3264f155710d2bcfa986103e217f208cb92", "alt": "A square plate with one corner at the origin and its edges along the x and y axes, each edge labelled a. A dashed line runs along the diagonal from the corner at the origin to the far corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

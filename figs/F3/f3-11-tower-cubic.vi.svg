@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.06pt" height="171.73pt" viewBox="0 0 274.06 171.73">
 <!-- figure f3-11-tower-cubic from figs/F3/f3-11-tower-cubic.py, function tower_cubic; fig:eig-tower-cubic -->
-<metadata id="m3-figure">{"name": "f3-11-tower-cubic", "source": "figs/F3/f3-11-tower-cubic.py", "function": "tower_cubic", "labels": ["fig:eig-tower-cubic"], "sha256": "7f307dc7410d743e7e04cdb1a5dcf0e609a70173f4862156d5760e88ce97a826", "alt": "A graph of the cubic p of lambda for lambda from about 0 to 4. It starts below zero at minus 1, rises through zero at 0.198 to a top of about 1.1 at 0.79, falls back through zero at 1.555 to a bottom near minus 1.6 at 2.55, and rises through zero at 3.247 to 7 at lambda equal to 4. Accent dots mark the three roots, and small dots the values at 0, 1, 2 and 4."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-tower-cubic", "source": "figs/F3/f3-11-tower-cubic.py", "function": "tower_cubic", "labels": ["fig:eig-tower-cubic"], "sha256": "7f307dc7410d743e7e04cdb1a5dcf0e609a70173f4862156d5760e88ce97a826", "sidecar": "34c7f2c962ab209fef50db35c1d76313111b9d1859ba03d2457f815c6a725c4c", "alt": "A graph of the cubic p of lambda for lambda from about 0 to 4. It starts below zero at minus 1, rises through zero at 0.198 to a top of about 1.1 at 0.79, falls back through zero at 1.555 to a bottom near minus 1.6 at 2.55, and rises through zero at 3.247 to 7 at lambda equal to 4. Accent dots mark the three roots, and small dots the values at 0, 1, 2 and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

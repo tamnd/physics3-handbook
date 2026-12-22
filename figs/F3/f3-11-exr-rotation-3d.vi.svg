@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.53pt" height="179.82pt" viewBox="0 0 186.53 179.82">
 <!-- figure f3-11-exr-rotation-3d from figs/F3/f3-11-exr-rotation-3d.py, function exr_rotation_3d; fig:eig-exr-rotation-3d -->
-<metadata id="m3-figure">{"name": "f3-11-exr-rotation-3d", "source": "figs/F3/f3-11-exr-rotation-3d.py", "function": "exr_rotation_3d", "labels": ["fig:eig-exr-rotation-3d"], "sha256": "05b7eda5e2a332a0f26b816942be6851383eef2ab6946aaedf56a29302dbfba0", "alt": "Three axes x, y and z in space with the unit arrows along them. An accent line from the origin through the point 1, 1, 1 is the axis of the turn. A circle about this axis passes through the tips of the three unit arrows, with arrows along it from the tip on x to the tip on y, from y to z and from z back to x: each a third of a turn."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-exr-rotation-3d", "source": "figs/F3/f3-11-exr-rotation-3d.py", "function": "exr_rotation_3d", "labels": ["fig:eig-exr-rotation-3d"], "sha256": "05b7eda5e2a332a0f26b816942be6851383eef2ab6946aaedf56a29302dbfba0", "sidecar": "2806ce506b99daa65978b2b5477f29135c46a5b005644efb6dab2517403f2816", "alt": "Three axes x, y and z in space with the unit arrows along them. An accent line from the origin through the point 1, 1, 1 is the axis of the turn. A circle about this axis passes through the tips of the three unit arrows, with arrows along it from the tip on x to the tip on y, from y to z and from z back to x: each a third of a turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="75.41pt" viewBox="0 0 377.37 75.41">
 <!-- figure f3-11-exr-unequal-carts from figs/F3/f3-11-exr-unequal-carts.py, function exr_unequal_carts; fig:eig-exr-unequal-carts -->
-<metadata id="m3-figure">{"name": "f3-11-exr-unequal-carts", "source": "figs/F3/f3-11-exr-unequal-carts.py", "function": "exr_unequal_carts", "labels": ["fig:eig-exr-unequal-carts"], "sha256": "7ee906558b0c2718af70940904af8f62895d9017700960cda9d90c9c60a01e29", "alt": "Two carts on a level track between two walls, joined to each other and to the walls by three springs, each labelled k. The left cart is labelled m and the right cart, larger, is labelled 2m. Arrows under them give the shifts x1 and x2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-exr-unequal-carts", "source": "figs/F3/f3-11-exr-unequal-carts.py", "function": "exr_unequal_carts", "labels": ["fig:eig-exr-unequal-carts"], "sha256": "7ee906558b0c2718af70940904af8f62895d9017700960cda9d90c9c60a01e29", "sidecar": "622bcdb18e44db7e4031f3c0826df1f8d25404868ea4a71a6b6da3790fa51b46", "alt": "Two carts on a level track between two walls, joined to each other and to the walls by three springs, each labelled k. The left cart is labelled m and the right cart, larger, is labelled 2m. Arrows under them give the shifts x1 and x2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

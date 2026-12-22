@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="191.59pt" height="159.49pt" viewBox="0 0 191.59 159.49">
 <!-- figure f3-11-exr-shear from figs/F3/f3-11-exr-shear.py, function exr_shear; fig:eig-exr-shear -->
-<metadata id="m3-figure">{"name": "f3-11-exr-shear", "source": "figs/F3/f3-11-exr-shear.py", "function": "exr_shear", "labels": ["fig:eig-exr-shear"], "sha256": "babf63e935992d12d6ae889233f1fc8d6c189033c2f1bf881e173e53edff362a", "alt": "A unit square and a unit circle, dashed, and their images under the shear. The square becomes a parallelogram whose top edge has slid half a unit to the right, and the circle becomes a tilted ellipse. An arrow from the origin to 0, 1 goes to an arrow to 0.5, 1. The x axis, in the accent colour, stays on its line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-exr-shear", "source": "figs/F3/f3-11-exr-shear.py", "function": "exr_shear", "labels": ["fig:eig-exr-shear"], "sha256": "babf63e935992d12d6ae889233f1fc8d6c189033c2f1bf881e173e53edff362a", "sidecar": "4881ba4c7f822d0243dffc5691445b3af96535b50b56bcf2b641608316f7bbe3", "alt": "A unit square and a unit circle, dashed, and their images under the shear. The square becomes a parallelogram whose top edge has slid half a unit to the right, and the circle becomes a tilted ellipse. An arrow from the origin to 0, 1 goes to an arrow to 0.5, 1. The x axis, in the accent colour, stays on its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

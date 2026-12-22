@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.38pt" height="181.77pt" viewBox="0 0 362.38 181.77">
 <!-- figure f3-11-ellipse from figs/F3/f3-11-ellipse.py, function ellipse; fig:eig-ellipse -->
-<metadata id="m3-figure">{"name": "f3-11-ellipse", "source": "figs/F3/f3-11-ellipse.py", "function": "ellipse", "labels": ["fig:eig-ellipse"], "sha256": "6a3d11317944b200631eb21e92111d88290ce82d1cba5f246e92f6c10590bb88", "alt": "Two panels at one scale. (a) Four nested ellipses, the contours of the energy at 1, 2, 3 and 4 millijoules over the shifts x1 and x2 in centimetres. They are tilted by 45 degrees: long along the accent line through 1, 1 and short along the accent line through 1, minus 1. (b) The same four ellipses over the mode coordinates q1 and q2, now upright, long along q1 and short along q2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-ellipse", "source": "figs/F3/f3-11-ellipse.py", "function": "ellipse", "labels": ["fig:eig-ellipse"], "sha256": "6a3d11317944b200631eb21e92111d88290ce82d1cba5f246e92f6c10590bb88", "sidecar": "9ea53e95b7f681a0c2f964067e3370ec3d0c30c98de1514d72c17180d73a6d2f", "alt": "Two panels at one scale. (a) Four nested ellipses, the contours of the energy at 1, 2, 3 and 4 millijoules over the shifts x1 and x2 in centimetres. They are tilted by 45 degrees: long along the accent line through 1, 1 and short along the accent line through 1, minus 1. (b) The same four ellipses over the mode coordinates q1 and q2, now upright, long along q1 and short along q2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

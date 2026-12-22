@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.47pt" height="164.53pt" viewBox="0 0 269.47 164.53">
 <!-- figure f3-11-char-poly from figs/F3/f3-11-char-poly.py, function char_poly; fig:eig-char-poly -->
-<metadata id="m3-figure">{"name": "f3-11-char-poly", "source": "figs/F3/f3-11-char-poly.py", "function": "char_poly", "labels": ["fig:eig-char-poly"], "sha256": "e68007f7fdd1b868cd2c5f829c7659734da6b6bc4bed46639f172e93f8fab8cd", "alt": "A graph of two parabolas against lambda from 0 to 4.5. The accent parabola of the sheet starts at 3, dips below zero between 1 and 3, where dots mark its two crossings, with its lowest value minus 1 at 2, and rises again. The dashed parabola of the turn by 30 degrees starts at 1, has its lowest value 0.25 at 0.866 and never reaches zero."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-char-poly", "source": "figs/F3/f3-11-char-poly.py", "function": "char_poly", "labels": ["fig:eig-char-poly"], "sha256": "e68007f7fdd1b868cd2c5f829c7659734da6b6bc4bed46639f172e93f8fab8cd", "sidecar": "a94235f0f072a3cb12dda2e7f2eab6c7dec5c14f0b025c6d67a6283319cde1fa", "alt": "A graph of two parabolas against lambda from 0 to 4.5. The accent parabola of the sheet starts at 3, dips below zero between 1 and 3, where dots mark its two crossings, with its lowest value minus 1 at 2, and rises again. The dashed parabola of the turn by 30 degrees starts at 1, has its lowest value 0.25 at 0.866 and never reaches zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

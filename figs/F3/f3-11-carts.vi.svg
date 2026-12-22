@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="74.19pt" viewBox="0 0 377.37 74.19">
 <!-- figure f3-11-carts from figs/F3/f3-11-carts.py, function carts; fig:eig-carts -->
-<metadata id="m3-figure">{"name": "f3-11-carts", "source": "figs/F3/f3-11-carts.py", "function": "carts", "labels": ["fig:eig-carts"], "sha256": "2d2e016c11c3d694d8c30d2b020aaf59e69433446e9978e705288ccd6bedbb19", "alt": "Two carts, each labelled m, on a level track between two walls. A spring k joins the left wall to the left cart, a spring k in the accent colour joins the two carts, and a spring k joins the right cart to the right wall. Under each cart an arrow pointing right from its rest place is labelled x1 and x2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-carts", "source": "figs/F3/f3-11-carts.py", "function": "carts", "labels": ["fig:eig-carts"], "sha256": "2d2e016c11c3d694d8c30d2b020aaf59e69433446e9978e705288ccd6bedbb19", "sidecar": "7b1ca817b8f9af1370faa152aa82c0d317f05bf5858b22d5653dfb46ee268218", "alt": "Two carts, each labelled m, on a level track between two walls. A spring k joins the left wall to the left cart, a spring k in the accent colour joins the two carts, and a spring k joins the right cart to the right wall. Under each cart an arrow pointing right from its rest place is labelled x1 and x2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.33pt" height="166.54pt" viewBox="0 0 136.33 166.54">
 <!-- figure f3-11-exr-two-floor from figs/F3/f3-11-exr-two-floor.py, function exr_two_floor; fig:eig-exr-two-floor -->
-<metadata id="m3-figure">{"name": "f3-11-exr-two-floor", "source": "figs/F3/f3-11-exr-two-floor.py", "function": "exr_two_floor", "labels": ["fig:eig-exr-two-floor"], "sha256": "1debc535b23c9efd2a4f821842c385226a47c5753e3e1618c64b7885ce32df74", "alt": "A tower of two floors standing on the ground. Each floor is a block labelled m resting on two columns; each storey is labelled k. Arrows at each floor pointing right are labelled x1 and x2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-exr-two-floor", "source": "figs/F3/f3-11-exr-two-floor.py", "function": "exr_two_floor", "labels": ["fig:eig-exr-two-floor"], "sha256": "1debc535b23c9efd2a4f821842c385226a47c5753e3e1618c64b7885ce32df74", "sidecar": "d9e5b0c4391c2612e2a303114809a682784f72ca48aa32167899b07e8077ee4e", "alt": "A tower of two floors standing on the ground. Each floor is a block labelled m resting on two columns; each storey is labelled k. Arrows at each floor pointing right are labelled x1 and x2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

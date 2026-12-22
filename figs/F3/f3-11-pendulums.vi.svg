@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.1pt" height="164.94pt" viewBox="0 0 183.1 164.94">
 <!-- figure f3-11-pendulums from figs/F3/f3-11-pendulums.py, function pendulums; fig:eig-pendulums -->
-<metadata id="m3-figure">{"name": "f3-11-pendulums", "source": "figs/F3/f3-11-pendulums.py", "function": "pendulums", "labels": ["fig:eig-pendulums"], "sha256": "7a500c01118962f0596d5fed9a5c931a1ac1b66b09d83804cbc711aab4e86379", "alt": "Two pendulums hang from a ceiling side by side, each a string of length L with a bob of mass m. Both lean a little to the right of their dashed rest lines. A weak spring k c in the accent colour joins the two bobs. Arrows under the bobs from the rest lines give the shifts x1 and x2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-pendulums", "source": "figs/F3/f3-11-pendulums.py", "function": "pendulums", "labels": ["fig:eig-pendulums"], "sha256": "7a500c01118962f0596d5fed9a5c931a1ac1b66b09d83804cbc711aab4e86379", "sidecar": "42ecb3d2b6eee24a954dc1759e25f59b355847f1e00e5438ac470c5d7d7d7dcd", "alt": "Two pendulums hang from a ceiling side by side, each a string of length L with a bob of mass m. Both lean a little to the right of their dashed rest lines. A weak spring k c in the accent colour joins the two bobs. Arrows under the bobs from the rest lines give the shifts x1 and x2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

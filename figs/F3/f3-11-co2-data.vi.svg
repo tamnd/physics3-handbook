@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.56pt" height="150.77pt" viewBox="0 0 350.56 150.77">
 <!-- figure f3-11-co2-data from figs/F3/f3-11-co2-data.py, function co2_data; fig:eig-co2-data -->
-<metadata id="m3-figure">{"name": "f3-11-co2-data", "source": "figs/F3/f3-11-co2-data.py", "function": "co2_data", "labels": ["fig:eig-co2-data"], "sha256": "3d34b1a00fe17331318ba91a3be2ca61e4b3d99daa982b51135b67e27dce6053", "alt": "Three rows of sticks on one scale of wave number from 0 to 2600 per centimetre. Top row, measured: sticks at 667, the bend, 1333 and 2349. Middle row, the model with k prime equal to 0: a dot at 0 for the zero mode and accent sticks at 1227 and 2349, the first too low. Bottom row, the model with k prime equal to 0.090 k: a dot at 0 and accent sticks at 1333 and 2349, both on the measured values; neither model has the bend."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-co2-data", "source": "figs/F3/f3-11-co2-data.py", "function": "co2_data", "labels": ["fig:eig-co2-data"], "sha256": "074048ffcf0f61cdfb59042e138cc54b753783e1629b44431c4fcd5d691954a9", "sidecar": "ec2b521a7884cb89ad0401f8b28a85a3292ae6e0cf16f9e43d5d78c4ade99c54", "alt": "Three rows of sticks on one scale of wave number from 0 to 2600 per centimetre. Top row, measured: sticks at 667, the bend, 1333 and 2349. Middle row, the model with k prime equal to 0: a dot at 0 for the zero mode and accent sticks at 1227 and 2349, the first too low. Bottom row, the model with k prime equal to 0.090 k: a dot at 0 and accent sticks at 1333 and 2349, both on the measured values; neither model has the bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

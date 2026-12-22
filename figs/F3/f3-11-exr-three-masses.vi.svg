@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="62.68pt" viewBox="0 0 377.37 62.68">
 <!-- figure f3-11-exr-three-masses from figs/F3/f3-11-exr-three-masses.py, function exr_three_masses; fig:eig-exr-three-masses -->
-<metadata id="m3-figure">{"name": "f3-11-exr-three-masses", "source": "figs/F3/f3-11-exr-three-masses.py", "function": "exr_three_masses", "labels": ["fig:eig-exr-three-masses"], "sha256": "ad015e1d018c16f50cdbfef56ddc5bf403edfcac9c25b124c4ad33231a1497d3", "alt": "Three carts, each labelled m, on a level track between two walls, joined to each other and to the walls by four springs, each labelled k. Under each cart an arrow pointing right from its rest place is labelled x1, x2 and x3."}</metadata>
+<metadata id="m3-figure">{"name": "f3-11-exr-three-masses", "source": "figs/F3/f3-11-exr-three-masses.py", "function": "exr_three_masses", "labels": ["fig:eig-exr-three-masses"], "sha256": "ad015e1d018c16f50cdbfef56ddc5bf403edfcac9c25b124c4ad33231a1497d3", "sidecar": "e8eaa04dc3fd0ca8a65b8405feb3123cad94f53451c3d471ce1fd1b08ace8aad", "alt": "Three carts, each labelled m, on a level track between two walls, joined to each other and to the walls by four springs, each labelled k. Under each cart an arrow pointing right from its rest place is labelled x1, x2 and x3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
