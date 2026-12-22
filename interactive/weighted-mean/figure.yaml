@@ -1,0 +1,107 @@
+# F2, chapter 8, fig:cmb-three-means. The weighted mean of three independent values of g (sec:cmb-weighted-mean,
+# ex:cmb-three, ex:cmb-chi2), computed from a formula, not simulated. w_i = 1/u_i^2 (eq:cmb-weights), the weighted
+# mean (eq:cmb-wmean), its u = (sum w_i)^(-1/2) (eq:cmb-u-wmean), chi^2 = sum w_i (x_i - mean)^2 (eq:cmb-chi2) with
+# 2 degrees of freedom, R_B = sqrt(chi^2/2) (eq:cmb-birge) and the chance exp(-chi^2/2) of a chi-square as large or
+# larger. The start is the phone pendulum, 9.8085 m/s^2 with u = 0.0193 m/s^2, the classmate's pendulum, 9.8160 with
+# 0.0108, and the phone at rest, 9.7790 with 0.0350 (the last two simulated), the still picture
+# figs/F2/f2-08-three-means.py: the weighted mean 9.8118 with u = 0.0091, the plain mean 9.8012, chi^2 = 1.06,
+# R_B = 0.73 and the chance 0.59.
+inputs:
+  - key: x1
+    label:
+      en: "Phone pendulum, <var>x</var><sub>1</sub> in m/s²"
+      vi: "Con lắc điện thoại, <var>x</var><sub>1</sub> theo m/s²"
+    min: 9.65
+    max: 9.9
+    step: 0.0005
+    start: 9.8085
+  - key: u1
+    label:
+      en: "Its standard uncertainty, <var>u</var><sub>1</sub> in m/s²"
+      vi: "Độ bất định chuẩn của nó, <var>u</var><sub>1</sub> theo m/s²"
+    min: 0.002
+    max: 0.06
+    step: 0.0001
+    start: 0.0193
+  - key: x2
+    label:
+      en: "Classmate's pendulum, <var>x</var><sub>2</sub> in m/s²"
+      vi: "Con lắc của bạn cùng lớp, <var>x</var><sub>2</sub> theo m/s²"
+    min: 9.65
+    max: 9.9
+    step: 0.0005
+    start: 9.816
+  - key: u2
+    label:
+      en: "Its standard uncertainty, <var>u</var><sub>2</sub> in m/s²"
+      vi: "Độ bất định chuẩn của nó, <var>u</var><sub>2</sub> theo m/s²"
+    min: 0.002
+    max: 0.06
+    step: 0.0001
+    start: 0.0108
+  - key: x3
+    label:
+      en: "Phone at rest, <var>x</var><sub>3</sub> in m/s²"
+      vi: "Điện thoại nằm yên, <var>x</var><sub>3</sub> theo m/s²"
+    min: 9.65
+    max: 9.9
+    step: 0.0005
+    start: 9.779
+  - key: u3
+    label:
+      en: "Its standard uncertainty, <var>u</var><sub>3</sub> in m/s²"
+      vi: "Độ bất định chuẩn của nó, <var>u</var><sub>3</sub> theo m/s²"
+    min: 0.002
+    max: 0.06
+    step: 0.0001
+    start: 0.035
+readout:
+  - key: wm
+    label:
+      en: "weighted mean"
+      vi: "trung bình có trọng số"
+    unit: "m/s²"
+    digits: 4
+  - key: uwm
+    label:
+      en: "its standard uncertainty"
+      vi: "độ bất định chuẩn của nó"
+    unit: "m/s²"
+    digits: 4
+  - key: pm
+    label:
+      en: "plain mean"
+      vi: "trung bình thường"
+    unit: "m/s²"
+    digits: 4
+  - key: chi2
+    label: "<var>χ</var><sup>2</sup>"
+    digits: 2
+  - key: rb
+    label: "<var>R</var><sub>B</sub>"
+    digits: 2
+  - key: p
+    label:
+      en: "chance of a larger <var>χ</var><sup>2</sup>"
+      vi: "xác suất của một <var>χ</var><sup>2</sup> lớn hơn"
+    digits: 3
+say:
+  agree:
+    en: "Computed from a formula. The values scatter about the weighted mean by about their own uncertainties, so its u stands."
+    vi: "Tính từ công thức. Các giá trị phân tán quanh trung bình có trọng số khoảng bằng độ bất định của chính chúng, nên u của trung bình đứng vững."
+  disagree:
+    en: "Computed from a formula. A chi-square this large turns up by chance in fewer than 1 set in 20: the values are not compatible, and the u of the weighted mean promises too much. Look for a cause first."
+    vi: "Tính từ công thức. Một chi bình phương lớn như thế này xuất hiện ngẫu nhiên ở ít hơn 1 bộ trong 20: các giá trị không tương thích, và u của trung bình có trọng số hứa quá nhiều. Trước hết hãy tìm nguyên nhân."
+checks:
+  # the start, the still picture: 9.8118 +- 0.0091, plain mean 9.8012, chi^2 = 1.06, R_B = 0.73, chance 0.59
+  - in: {}
+    out: {wm: 9.811830926881779, uwm: 0.009100559837685821, pm: 9.801166666666667, chi2: 1.0586954379961708, rb: 0.727562862574833, p: 0.5889890307619658, say: agree}
+  # ex:cmb-three and ex:cmb-chi2 from the unrounded values of figs/F2/_f2_08.py (WM3, UWM3, PM3, CHI2_3, RB3, P_CHI2_3)
+  - in: {x1: 9.808493914182916, u1: 0.019300867255377552}
+    out: {wm: 9.811829640399093, uwm: 0.009100650757102187, pm: 9.801164638060973, chi2: 1.0588016736319155, rb: 0.727599365596176, p: 0.5889577457808034, s1: 22.232650922307418, s2: 71.00638220399914, s3: 6.760966873693437, say: agree}
+  # the falling ball (simulated) in place of the phone at rest: the values do not agree
+  - in: {x3: 9.6905, u3: 0.029}
+    out: {wm: 9.802393450054092, uwm: 0.008963263791475997, chi2: 16.57458227386572, rb: 2.878765557827323, say: disagree}
+  # equal uncertainties: the weighted mean is the plain mean, with u = 0.01/sqrt(3) (chk:cmb-weighted-mean, 3)
+  - in: {x1: 9.8, u1: 0.01, x2: 9.81, u2: 0.01, x3: 9.82, u3: 0.01}
+    out: {wm: 9.81, pm: 9.81, uwm: 0.005773502691896258, s1: 33.333333333333336, say: agree}

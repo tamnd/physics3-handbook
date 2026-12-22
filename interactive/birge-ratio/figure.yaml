@@ -1,0 +1,198 @@
+# F2, chapter 8, fig:cmb-g-methods. The sixteen values of the Newtonian constant of gravitation G that CODATA 2018 and
+# 2022 used (sec:cmb-big-g, data/F2/codata-g, [@tiesinga2021; @mohr2025]), in units of 1e-11 m^3 kg^-1 s^-2, with the
+# three correlation coefficients that CODATA gives (NIST-82 and LANL-97 0.351, HUST-05 and HUST-09 0.134, HUST-09 and
+# HUST_T-18 0.068). Computed from a formula, not simulated. Each value is on (1) or off (0); for the values that are on,
+# the generalized weighted mean with the uncertainty matrix V, its u = (1' V^-1 1)^(-1/2), chi^2 = r' V^-1 r,
+# R_B = sqrt(chi^2/(n - 1)) (eq:cmb-birge), and the 95th percentile of R_B for n consistent results. The start, all
+# sixteen on, is the still picture figs/F2/f2-08-g-methods.py: the weighted mean 6.674300 with u = 0.000038,
+# chi^2 = 195.7 with 15 degrees of freedom and R_B = 3.61, against 1.29 for consistent sets of sixteen.
+inputs:
+  - key: nist82
+    label:
+      en: "NIST-82: 1 on, 0 off"
+      vi: "NIST-82: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: trd96
+    label:
+      en: "TR&D-96: 1 on, 0 off"
+      vi: "TR&D-96: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: lanl97
+    label:
+      en: "LANL-97: 1 on, 0 off"
+      vi: "LANL-97: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: hust05
+    label:
+      en: "HUST-05: 1 on, 0 off"
+      vi: "HUST-05: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: hust09
+    label:
+      en: "HUST-09: 1 on, 0 off"
+      vi: "HUST-09: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: hustt18
+    label:
+      en: "HUST_T-18: 1 on, 0 off"
+      vi: "HUST_T-18: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: uwash00
+    label:
+      en: "UWash-00: 1 on, 0 off"
+      vi: "UWash-00: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: husta18
+    label:
+      en: "HUST_A-18: 1 on, 0 off"
+      vi: "HUST_A-18: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: bipm01
+    label:
+      en: "BIPM-01: 1 on, 0 off"
+      vi: "BIPM-01: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: msl03
+    label:
+      en: "MSL-03: 1 on, 0 off"
+      vi: "MSL-03: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: bipm14
+    label:
+      en: "BIPM-14: 1 on, 0 off"
+      vi: "BIPM-14: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: uci14
+    label:
+      en: "UCI-14: 1 on, 0 off"
+      vi: "UCI-14: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: uwup02
+    label:
+      en: "UWup-02: 1 on, 0 off"
+      vi: "UWup-02: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: jila18
+    label:
+      en: "JILA-18: 1 on, 0 off"
+      vi: "JILA-18: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: uzur06
+    label:
+      en: "UZur-06: 1 on, 0 off"
+      vi: "UZur-06: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: lens14
+    label:
+      en: "LENS-14: 1 on, 0 off"
+      vi: "LENS-14: 1 bật, 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: n
+    label:
+      en: "values on, <var>n</var>"
+      vi: "số giá trị được bật, <var>n</var>"
+    digits: 0
+  - key: wm
+    label:
+      en: "weighted mean"
+      vi: "trung bình có trọng số"
+    digits: 6
+  - key: uwm
+    label:
+      en: "its standard uncertainty"
+      vi: "độ bất định chuẩn của nó"
+    digits: 6
+  - key: chi2
+    label: "<var>χ</var><sup>2</sup>"
+    digits: 1
+  - key: rb
+    label:
+      en: "Birge ratio <var>R</var><sub>B</sub>"
+      vi: "tỉ số Birge <var>R</var><sub>B</sub>"
+    digits: 2
+  - key: rb95
+    label:
+      en: "95 percent of consistent sets of <var>n</var> give <var>R</var><sub>B</sub> below"
+      vi: "95 phần trăm các bộ nhất quán gồm <var>n</var> giá trị cho <var>R</var><sub>B</sub> dưới"
+    digits: 2
+say:
+  none:
+    en: "No value is on. Turn on at least two values to see their weighted mean and its Birge ratio."
+    vi: "Không có giá trị nào được bật. Hãy bật ít nhất hai giá trị để thấy trung bình có trọng số và tỉ số Birge của chúng."
+  one:
+    en: "One value is on: the mean is that value, and with no second value there is no scatter to test."
+    vi: "Chỉ một giá trị được bật: trung bình là chính giá trị đó, và khi không có giá trị thứ hai thì không có độ phân tán nào để kiểm tra."
+  consistent:
+    en: "Computed from a formula. R_B = {rb} is below {rb95}: the values that are on scatter as their uncertainties allow."
+    vi: "Tính từ công thức. R_B = {rb} nhỏ hơn {rb95}: các giá trị được bật phân tán trong mức mà độ bất định của chúng cho phép."
+  scatter:
+    en: "Computed from a formula. R_B = {rb} is above {rb95}, which 95 percent of consistent sets stay below: the values scatter more than their uncertainties allow, and chance does not explain it."
+    vi: "Tính từ công thức. R_B = {rb} lớn hơn {rb95}, mức mà 95 phần trăm các bộ nhất quán không vượt quá: các giá trị phân tán nhiều hơn mức độ bất định của chúng cho phép, và sự ngẫu nhiên không giải thích được điều đó."
+checks:
+  # the start, all sixteen on (G_M, G_UM, G_CHI2, G_RB and RB95[16] of figs/F2/_f2_08.py)
+  - in: {}
+    out: {n: 16, wm: 6.674300395607054, uwm: 3.7891292962293815e-05, chi2: 195.6787542228932, rb: 3.6118209093926867, rb95: 1.290885746034575, say: scatter}
+  # without BIPM-14 and JILA-18 (@exr:cmb-g-subset): R_B = 2.61, against 1.31 for fourteen
+  - in: {bipm14: 0, jila18: 0}
+    out: {n: 14, wm: 6.674267320342, uwm: 3.948415161886074e-05, chi2: 88.69133355567914, rb: 2.611974401389451, rb95: 1.3115473097665666, say: scatter}
+  # the twelve torsion balances only: R_B = 3.59
+  - in: {uwup02: 0, jila18: 0, uzur06: 0, lens14: 0}
+    out: {n: 12, wm: 6.6743549588078785, uwm: 4.052224235207169e-05, chi2: 141.59106081093933, rb: 3.58774506050476, rb95: 1.3374037798076774, say: scatter}
+  # the four other methods only: R_B = 3.64, against 1.61 for four
+  - in: {nist82: 0, trd96: 0, lanl97: 0, hust05: 0, hust09: 0, hustt18: 0, uwash00: 0, husta18: 0, bipm01: 0, msl03: 0, bipm14: 0, uci14: 0}
+    out: {n: 4, wm: 6.673920665387325, uwm: 0.0001069008430697789, chi2: 39.6567026061919, rb: 3.63578064089827, rb95: 1.6139731413761895, say: scatter}
+  # one value on
+  - in: {nist82: 0, trd96: 0, lanl97: 0, hust05: 0, hust09: 0, hustt18: 0, uwash00: 0, husta18: 0, bipm01: 0, msl03: 0, bipm14: 0, uci14: 0, uwup02: 0, jila18: 0, lens14: 0}
+    out: {n: 1, wm: 6.67425, uwm: 0.00012, say: one}
+  # none on
+  - in: {nist82: 0, trd96: 0, lanl97: 0, hust05: 0, hust09: 0, hustt18: 0, uwash00: 0, husta18: 0, bipm01: 0, msl03: 0, bipm14: 0, uci14: 0, uwup02: 0, jila18: 0, uzur06: 0, lens14: 0}
+    out: {n: 0, say: none}

@@ -570,19 +570,22 @@
 - id: metrological-compatibility
   term:
     en: metrological compatibility
-  home: F2/08-combining-measurements
+    vi: tính tương thích đo lường
+  home: F2/08-combining-measurements/01-cmb-two-results
   prerequisites: [measurement-result, standard-uncertainty]
 - id: weighted-mean
   term:
     en: weighted mean
+    vi: trung bình có trọng số
   forms:
     en: [weighted means]
-  home: F2/08-combining-measurements
+  home: F2/08-combining-measurements/02-cmb-weighted-mean
   prerequisites: [standard-uncertainty, law-of-propagation-of-uncertainty]
 - id: birge-ratio
   term:
     en: Birge ratio
-  home: F2/08-combining-measurements
+    vi: tỉ số Birge
+  home: F2/08-combining-measurements/03-cmb-consistency
   prerequisites: [weighted-mean, metrological-compatibility]
 - id: linearized-law
   term:
