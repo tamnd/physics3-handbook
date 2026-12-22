@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Changed
+
+- The budgets of A1 chapters 1 and 2 are 52 pages each, their pages in a draft build of A1 (`phb build --draft`, pages 11 to 62 and 63 to 114, with the solutions in the appendix). The 62 and 64 pages that `phb check` estimated (B001) were too many. The A1 volume goes from 732 to 710 pages (`volume.yaml`, en and vi), and `docs/plan/volumes/A1.md` says why.
+
 ## [0.1.9] - 2026-12-22
 
 ### Added
