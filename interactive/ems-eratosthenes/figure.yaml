@@ -1,0 +1,128 @@
+# A1, chapter 2, fig:ems-eratosthenes. The measurement of Eratosthenes, as the still program
+# figs/A1/a1-02-eratosthenes.py: a cut through the Earth along one meridian, north on the left, with parallel rays of
+# the Sun from above. Each city has a pointer, and the ray over its top makes the angle z with it. The reader sets the
+# angle z of the noon Sun from the zenith at each of two cities, positive when the Sun is south of the zenith, and the
+# arc s between their parallels along a meridian. The angle z of a city is its angle at the centre from the point
+# where the Sun is overhead (eq:ems-noon-zenith), so moving z moves the city on the globe. The model gives the angle
+# at the centre, Delta theta = |z2 - z1| (der:ems-circumference), the circumference C = (360 / Delta theta) s in the
+# unit of s (eq:ems-circumference), and the noon shadow |tan z| of a stick 1 m tall at each city. The drawing is not
+# to scale, as the still: the angles are opened 10/3 times, less when a city is more than 15 degrees from the point
+# under the Sun. The start values are the numbers of Cleomedes in the still: z1 = 0 at Syene, z2 = 7.2 degrees at
+# Alexandria and s = 5000 stadia, so the picture is the still picture and C = 250000 stadia.
+inputs:
+  - key: z1
+    label:
+      en: "Angle of the noon Sun from the zenith at city 1, <var>z</var><sub>1</sub> (°, Sun to the south positive)"
+      vi: "Góc của Mặt Trời giữa trưa tính từ thiên đỉnh ở thành phố 1, <var>z</var><sub>1</sub> (°, dương khi Mặt Trời ở phía nam)"
+    min: -30
+    max: 60
+    step: 0.001
+    start: 0
+  - key: z2
+    label:
+      en: "Angle of the noon Sun from the zenith at city 2, <var>z</var><sub>2</sub> (°, Sun to the south positive)"
+      vi: "Góc của Mặt Trời giữa trưa tính từ thiên đỉnh ở thành phố 2, <var>z</var><sub>2</sub> (°, dương khi Mặt Trời ở phía nam)"
+    min: -30
+    max: 60
+    step: 0.001
+    start: 7.2
+  - key: s
+    label:
+      en: "Arc between the parallels of the two cities along a meridian, <var>s</var> (stadia or km)"
+      vi: "Cung giữa hai vĩ tuyến của hai thành phố, dọc theo một kinh tuyến, <var>s</var> (stadia hoặc km)"
+    min: 100
+    max: 10000
+    step: 1
+    start: 5000
+readout:
+  - key: dth
+    label:
+      en: "Angle at the centre of the Earth, Δ<var>θ</var>"
+      vi: "Góc tại tâm Trái Đất, Δ<var>θ</var>"
+    unit: "°"
+    digits: 3
+  - key: C
+    label:
+      en: "Circumference, <var>C</var> (in the unit of <var>s</var>)"
+      vi: "Chu vi, <var>C</var> (cùng đơn vị với <var>s</var>)"
+    unit: ""
+    digits: 0
+  - key: sh1
+    label:
+      en: "Noon shadow of a stick 1 m tall at city 1"
+      vi: "Bóng giữa trưa của một cái que cao 1 mét ở thành phố 1"
+    unit: "m"
+    digits: 3
+  - key: sh2
+    label:
+      en: "Noon shadow of a stick 1 m tall at city 2"
+      vi: "Bóng giữa trưa của một cái que cao 1 mét ở thành phố 2"
+    unit: "m"
+    digits: 3
+say:
+  overhead:
+    en: "The Sun is overhead at one city, so its pointer casts no shadow. The angle of the other shadow, {dth}°, is the angle at the centre, and C = 360°/{dth}° × {s} = {C}."
+    vi: "Mặt Trời ở ngay trên đỉnh đầu tại một thành phố, nên cái kim ở đó không tạo bóng. Góc của bóng ở thành phố kia, {dth}°, là góc tại tâm, và C = 360°/{dth}° × {s} = {C}."
+  north:
+    en: "Both shadows point north, so the Sun is south of both zeniths. The angle at the centre is the difference of the two angles, {dth}°, and C = 360°/{dth}° × {s} = {C}."
+    vi: "Cả hai bóng đều chỉ về phía bắc, nên Mặt Trời ở phía nam của cả hai thiên đỉnh. Góc tại tâm là hiệu của hai góc, {dth}°, và C = 360°/{dth}° × {s} = {C}."
+  south:
+    en: "Both shadows point south, so the Sun is north of both zeniths. The angle at the centre is the difference of the two angles, {dth}°, and C = 360°/{dth}° × {s} = {C}."
+    vi: "Cả hai bóng đều chỉ về phía nam, nên Mặt Trời ở phía bắc của cả hai thiên đỉnh. Góc tại tâm là hiệu của hai góc, {dth}°, và C = 360°/{dth}° × {s} = {C}."
+  apart:
+    en: "The shadows point opposite ways, so the Sun is overhead at a place between the two cities. The angle at the centre is the sum of the two angles, {dth}°, and C = 360°/{dth}° × {s} = {C}."
+    vi: "Hai bóng chỉ về hai phía ngược nhau, nên Mặt Trời ở ngay trên đỉnh đầu tại một nơi giữa hai thành phố. Góc tại tâm là tổng của hai góc, {dth}°, và C = 360°/{dth}° × {s} = {C}."
+  same:
+    en: "The Sun makes the same angle with the vertical at both cities, so they lie on one parallel. The angle at the centre is zero, and the shadows give no circumference."
+    vi: "Mặt Trời hợp với phương thẳng đứng cùng một góc ở cả hai thành phố, nên chúng nằm trên cùng một vĩ tuyến. Góc tại tâm bằng không, và các bóng không cho chu vi nào."
+checks:
+  # The start values, the still picture (fig:ems-eratosthenes, der:ems-circumference): Syene with no shadow,
+  # Alexandria at 7.2 degrees, s = 5000 stadia, so C = 50 x 5000 = 250000 stadia
+  - in: {}
+    out: {dth: 7.2, C: 250000, sh1: 0, sh2: 0.12632937844610817, say: overhead}
+  # ex:ems-two-cities and fig:ems-hanoi-hcmc: Ho Chi Minh City 11.09 and Hanoi 21.31 degrees, the shadows 0.196 m
+  # and 0.390 m, 10.22 degrees at the centre, 1129 km, C = 39770 km
+  - in: {z1: 11.09, z2: 21.31, s: 1129}
+    out: {dth: 10.219999999999999, C: 39769.08023483366, sh1: 0.19601095519825404, sh2: 0.39008478518608797, say: north}
+  # ex:ems-one-city: the point under the Sun (z = 0) and Hanoi at 21.31 degrees, 2354 km apart, C = 39770 km
+  - in: {z1: 0, z2: 21.31, s: 2354}
+    out: {dth: 21.31, C: 39767.24542468325, say: overhead}
+  # chk:ems-size-of-earth, item 1: 5.0 and 12.0 degrees, 780 km, 7.0 degrees and C = 4.0e4 km
+  - in: {z1: 5, z2: 12, s: 780}
+    out: {dth: 7, C: 40114.28571428572, say: north}
+  # chk:ems-size-of-earth, item 2: Hanoi on the June solstice, the Sun 2.41 degrees north of the zenith, a shadow of
+  # 42 mm for a stick of 1 m, pointing south
+  - in: {z1: 0, z2: -2.41}
+    out: {sh2: 0.042087258840141466, say: overhead}
+  # exr:ems-two-shadows (a), (b): Can Tho 10.259 and Ha Giang 23.025 degrees, the shadows 0.181 m and 0.425 m,
+  # 12.766 degrees and 1414 km, C = 39870 km
+  - in: {z1: 10.259, z2: 23.025, s: 1414}
+    out: {dth: 12.765999999999998, C: 39874.667084443056, sh1: 0.18099167809461536, sh2: 0.4249898618108797, say: north}
+  # exr:ems-two-shadows (c): the shadows 0.183 m and 0.423 m give 12.558 degrees and C = 40540 km; 0.179 m and 0.427 m
+  # give 12.974 degrees and C = 39240 km
+  - in: {z1: 10.370, z2: 22.928, s: 1414}
+    out: {dth: 12.558000000000002, C: 40535.11705685618, sh1: 0.18299316042004393, sh2: 0.4229925495797203}
+  - in: {z1: 10.148, z2: 23.122, s: 1414}
+    out: {dth: 12.974, C: 39235.39386465238, sh1: 0.1789915988703922, sh2: 0.42699005022579684}
+  # exr:ems-lab-hcmc (a), (b): Ho Chi Minh City 19.239 degrees (a shadow of 0.349 m) and Hanoi 29.455 degrees,
+  # 10.216 degrees and 1129 km, C = 39780 km; (d) the shortest reading, 19.19 degrees, gives C = 39590 km
+  - in: {z1: 19.239, z2: 29.455, s: 1129}
+    out: {dth: 10.215999999999998, C: 39784.65152701645, sh1: 0.34900024862307394, say: north}
+  - in: {z1: 19.19, z2: 29.455, s: 1129}
+    out: {C: 39594.7394057477}
+  # exr:ems-posidonius (a): 7.5 degrees and 5000 stadia give 240000 stadia; (b) the true 5.23 degrees give about
+  # 344000 stadia (the same rule with the altitudes of a star in place of the angles of the Sun)
+  - in: {z1: 0, z2: 7.5}
+    out: {dth: 7.5, C: 240000}
+  - in: {z1: 0, z2: 5.23}
+    out: {C: 344168.26003824093}
+  # the Sun overhead between the cities: the shadows point opposite ways and the two angles add
+  - in: {z1: -5, z2: 5, s: 1129}
+    out: {dth: 10, C: 40644, sh1: 0.08748866352592401, sh2: 0.08748866352592401, say: apart}
+  # both shadows to the south: Ho Chi Minh City (10.82 N) and Hanoi (21.03 N) on the June solstice, the Sun at
+  # 23.44 degrees N (eq:ems-noon-zenith), 1129 km
+  - in: {z1: -12.62, z2: -2.41, s: 1129}
+    out: {dth: 10.209999999999999, C: 39808.03134182174, say: south}
+  # two cities on one parallel: no angle at the centre and no circumference
+  - in: {z1: 7.2, z2: 7.2}
+    out: {dth: 0, C: null, say: same}

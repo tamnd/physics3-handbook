@@ -1,7 +1,7 @@
 ---
 title: Các pha của Mặt Trăng
 source: content/A1-astronomy/02-earth-moon-and-sun/02-ems-phases.md
-source_hash: "a3de6618"
+source_hash: "0021f4bb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Mặt Trăng không tự phát sáng. Một nửa của nó luôn được Mặt
 
 @fig:ems-phases-orbit nhìn xuống Trái Đất và Mặt Trăng từ rất cao phía trên cực bắc. Mặt Trời ở rất xa về bên phải, nên các tia sáng của nó đến song song và chiếu sáng nửa bên phải của Mặt Trăng tại mọi điểm trên quỹ đạo. Một người quan sát trên Trái Đất thấy nửa Mặt Trăng hướng về Trái Đất. Lúc trăng non, Mặt Trăng ở giữa Trái Đất và Mặt Trời, và nửa được nhìn thấy là nửa tối. Lúc trăng tròn, Trái Đất ở giữa, và nửa được nhìn thấy là nửa sáng. Ở giữa hai lúc đó, người quan sát thấy một phần của mỗi nửa: một trăng lưỡi liềm, một trăng bán nguyệt vào lúc trăng thượng huyền và trăng hạ huyền, và một trăng khuyết, sáng hơn một nửa. Phần của nửa sáng hướng về Trái Đất nhiều hay ít chính là **pha của Mặt Trăng**.
 
-::: figure fig:ems-phases-orbit {fig=a1-02-phases-orbit width=1}
+::: figure fig:ems-phases-orbit {fig=a1-02-phases-orbit width=1 interactive=ems-phases}
 Các pha của Mặt Trăng. Trái Đất và tám vị trí của Mặt Trăng trên quỹ đạo, nhìn từ phía trên cực bắc, với ánh sáng Mặt Trời đến từ bên phải. Mỗi Mặt Trăng trên quỹ đạo được chiếu sáng nửa bên phải. Bên ngoài quỹ đạo là Mặt Trăng ở mỗi vị trí như khi nhìn từ Trái Đất, từ Việt Nam, cho tám pha: trăng non, trăng lưỡi liềm đang tròn dần, trăng thượng huyền, trăng khuyết đang tròn dần, trăng tròn, trăng khuyết đang khuyết dần, trăng hạ huyền và trăng lưỡi liềm đang khuyết dần. Mặt Trăng chuyển động ngược chiều kim đồng hồ. Không theo tỉ lệ.
 :::
 

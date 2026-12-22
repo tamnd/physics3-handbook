@@ -36,7 +36,7 @@ At Syene, the Aswan of today, south of Alexandria on the Nile, the Sun at noon o
 
 The geometry rests on two assumptions. The Earth is a sphere, and the Sun is so far away that its rays reach the two cities parallel to each other. Then the angle of the shadow at Alexandria is the angle at the centre of the Earth between the two cities, @fig:ems-eratosthenes.
 
-::: figure fig:ems-eratosthenes {fig=a1-02-eratosthenes width=0.9}
+::: figure fig:ems-eratosthenes {fig=a1-02-eratosthenes width=0.9 interactive=ems-eratosthenes}
 The measurement of Eratosthenes. Parallel rays of the Sun reach Syene and Alexandria. At Syene the ray runs along the vertical and the pointer casts no shadow. At Alexandria the ray makes the angle $\Delta\theta = \qty{7.2}{°}$ with the pointer. The verticals of the two cities meet at the centre of the Earth at the same angle $\Delta\theta$, and the arc between the cities is $s = 5000$ stadia. Not to scale.
 :::
 

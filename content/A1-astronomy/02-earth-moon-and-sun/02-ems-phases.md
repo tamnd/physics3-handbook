@@ -8,7 +8,7 @@ The Moon gives no light of its own. Half of it is always lit by the Sun, and hal
 
 @fig:ems-phases-orbit looks down on the Earth and the Moon from far above the north pole. The Sun is far to the right, so its rays arrive parallel and light the right half of the Moon at every point of the orbit. An observer on the Earth sees the half of the Moon that faces the Earth. At new Moon the Moon is between the Earth and the Sun, and the seen half is the dark half. At full Moon the Earth is between, and the seen half is the lit half. In between, the observer sees part of each: a crescent, a half Moon at the quarters, and a gibbous Moon, more than half lit. How much of the lit half faces the Earth is the **phase of the Moon**.
 
-::: figure fig:ems-phases-orbit {fig=a1-02-phases-orbit width=1}
+::: figure fig:ems-phases-orbit {fig=a1-02-phases-orbit width=1 interactive=ems-phases}
 The phases of the Moon. The Earth and eight places of the Moon on its orbit, seen from above the north pole, with the light of the Sun from the right. Each Moon on the orbit has its right half lit. Outside the orbit, the Moon at each place as it looks from the Earth, from Vietnam, for the eight phases: new, waxing crescent, first quarter, waxing gibbous, full, waning gibbous, last quarter and waning crescent. The Moon moves anticlockwise. Not to scale.
 :::
 

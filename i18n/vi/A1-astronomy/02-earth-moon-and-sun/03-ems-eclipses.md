@@ -1,7 +1,7 @@
 ---
 title: Nhật thực và nguyệt thực
 source: content/A1-astronomy/02-earth-moon-and-sun/03-ems-eclipses.md
-source_hash: "d14744b1"
+source_hash: "50e7e507"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Kích thước góc nhìn từ tâm Trái Đất chỉ là một chỉ dẫn, ch
 
 Nếu Mặt Trăng chuyển động trong mặt phẳng quỹ đạo của Trái Đất, thì mỗi lần trăng non sẽ có một lần nhật thực, và mỗi lần trăng tròn sẽ có một lần nguyệt thực. Quỹ đạo của Mặt Trăng nghiêng $\qty{5.145}{°}$ so với hoàng đạo [@williams2024]. Hai điểm mà nó cắt hoàng đạo là các *nút*. Ở phần lớn các lần trăng non, Mặt Trăng đi qua phía trên hoặc phía dưới Mặt Trời, và ở phần lớn các lần trăng tròn, nó đi qua phía trên hoặc phía dưới bóng của Trái Đất, @fig:ems-nodes. Trong dữ liệu Horizons của năm 2026 và 2027, vĩ độ của Mặt Trăng, tức góc của nó tính từ hoàng đạo, đạt tới $\qty{5.29}{°}$; Mặt Trời kéo quỹ đạo và làm độ nghiêng thay đổi chút ít trong năm.
 
-::: figure fig:ems-nodes {fig=a1-02-nodes width=1}
+::: figure fig:ems-nodes {fig=a1-02-nodes width=1 interactive=ems-node}
 Quỹ đạo nghiêng của Mặt Trăng và các mùa thực, nhìn xiên. Quỹ đạo của Mặt Trăng nghiêng $\qty{5.1}{°}$ so với mặt phẳng quỹ đạo của Trái Đất và cắt mặt phẳng đó tại hai nút. Đường nút giữ nguyên phương trong không gian suốt một năm, chỉ quay chậm. Gần hai vị trí của Trái Đất mà tại đó đường nút chỉ về phía Mặt Trời, gọi là một mùa thực, trăng non và trăng tròn rơi vào gần các nút và thực xảy ra. Ở hai vị trí cách đó một phần tư năm, trăng non đi qua phía trên hoặc phía dưới Mặt Trời. Độ nghiêng được phóng đại và kích thước không theo tỉ lệ.
 :::
 
