@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.58pt" height="123.44pt" viewBox="0 0 377.58 123.44">
 <!-- figure e3-01-romer from figs/E3/e3-01-romer.py, function romer; fig:lit-romer -->
-<metadata id="m3-figure">{"name": "e3-01-romer", "source": "figs/E3/e3-01-romer.py", "function": "romer", "labels": ["fig:lit-romer"], "sha256": "e33d26b78298825fced0cb4bf8325b7658341eba1159f377a74df87c8ce7d8b0", "alt": "The Sun at the centre, the circular orbit of the Earth around it, and Jupiter far to the right, with the small orbit of its moon Io and Jupiter's shadow pointing away from the Sun. The Earth is drawn at two places: E1 on the side near Jupiter, 4.2 au from it, and E2 on the far side, 6.2 au from it. Dashed lines join each place to Jupiter. The difference of 2 au, the width of the Earth's orbit, is marked."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-romer", "source": "figs/E3/e3-01-romer.py", "function": "romer", "labels": ["fig:lit-romer"], "sha256": "835ae1bd936e3421afbaf85fa883ab1f307c4c29f7167daeb3523002037961d0", "alt": "The Sun at the centre, the circular orbit of the Earth around it, and Jupiter far to the right, with the small orbit of its moon Io and Jupiter's shadow pointing away from the Sun. The Earth is drawn at two places: E1 on the side near Jupiter, 4.2 au from it, and E2 on the far side, 6.2 au from it. Dashed lines join each place to Jupiter. The difference of 2 au, the width of the Earth's orbit, is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,22 +91,22 @@
 <use xlink:href="#glyph-0-2" x="75.995" y="51.345"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="294.095" y="40.399"/>
-<use xlink:href="#glyph-0-1" x="296.969" y="40.399"/>
-<use xlink:href="#glyph-0-4" x="301.708" y="40.399"/>
-<use xlink:href="#glyph-0-5" x="306.341" y="40.399"/>
-<use xlink:href="#glyph-0-6" x="308.76" y="40.399"/>
-<use xlink:href="#glyph-0-7" x="311.58" y="40.399"/>
-<use xlink:href="#glyph-0-8" x="315.57" y="40.399"/>
+<use xlink:href="#glyph-0-3" x="260.292" y="40.117"/>
+<use xlink:href="#glyph-0-1" x="263.166" y="40.117"/>
+<use xlink:href="#glyph-0-4" x="267.905" y="40.117"/>
+<use xlink:href="#glyph-0-5" x="272.538" y="40.117"/>
+<use xlink:href="#glyph-0-6" x="274.957" y="40.117"/>
+<use xlink:href="#glyph-0-7" x="277.777" y="40.117"/>
+<use xlink:href="#glyph-0-8" x="281.767" y="40.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="321.122" y="40.399"/>
-<use xlink:href="#glyph-0-2" x="325.201" y="40.399"/>
-<use xlink:href="#glyph-0-10" x="330.039" y="40.399"/>
+<use xlink:href="#glyph-0-9" x="287.319" y="40.117"/>
+<use xlink:href="#glyph-0-2" x="291.398" y="40.117"/>
+<use xlink:href="#glyph-0-10" x="296.236" y="40.117"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="336.787" y="40.399"/>
-<use xlink:href="#glyph-0-12" x="339.438" y="40.399"/>
+<use xlink:href="#glyph-0-11" x="302.984" y="40.117"/>
+<use xlink:href="#glyph-0-12" x="305.635" y="40.117"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="345.067" y="75.766"/>
