@@ -1,7 +1,7 @@
 ---
 title: Nhiệt và công
 source: content/T1-thermal-physics/03-heat-and-work/index.md
-source_hash: "af87866d"
+source_hash: "25071149"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 Bộ dụng cụ bánh guồng của Joule, vẽ theo bài báo năm 1850 của ông và không theo tỉ lệ [@joule1850]. Hai quả nặng rơi xuống, kéo dây làm quay một tang trống. Tang trống quay một bánh guồng trong một bình nước kín, còn các cánh cố định trên thành bình giữ cho nước không quay theo. Một nhiệt kế đo độ tăng nhiệt độ của nước.
 :::
 
-Rót một cốc trà đã nguội tới nhiệt độ phòng vào một cốc giữ nhiệt. Khuấy mạnh trong một phút. Một nhiệt kế đọc được tới phần trăm độ sẽ cho thấy trà ấm hơn lúc trước vài phần trăm độ. Chiếc thìa đã thực hiện công lên trà, vì có một lực đẩy nó đi một quãng đường. Năng lượng đó đã đi đâu? Và độ ấm mà nó để lại có khác gì độ ấm mà ấm đun nước đem lại không?
+Rót cốc trà đã nguội tới nhiệt độ phòng vào cốc giữ nhiệt, rồi khuấy mạnh trong một phút. Nhiệt kế đọc được tới phần trăm độ sẽ cho thấy trà ấm hơn lúc trước vài phần trăm độ. Chiếc thìa đã thực hiện công lên trà, vì lực của nó đẩy trà đi một quãng. Năng lượng ấy đã đi đâu, và độ ấm nó để lại có khác gì độ ấm do ấm đun nước đem lại không?
 
-Năm 1845, James Joule đem câu hỏi này ra kiểm tra cẩn thận [@joule1845]. Các quả nặng rơi xuống làm quay một bánh guồng trong một bình nước (@fig:hwk-opening). Ông đo công mà các quả nặng thực hiện và độ ấm lên của nước. Tới năm 1850, ông đã làm 40 lần thử với nước [@joule1850]. Cùng một lượng công luôn làm nước ấm lên như nhau, dù công được thực hiện theo cách nào. Vậy năng lượng của các quả nặng rơi không mất đi. Nó đã vào nước, thành năng lượng của các phân tử nước.
+Năm 1845, James Joule đem câu hỏi này ra kiểm tra cẩn thận [@joule1845]. Các quả nặng rơi xuống làm quay bánh guồng trong bình nước (@fig:hwk-opening). Ông đo công mà các quả nặng thực hiện và độ ấm lên của nước. Tới năm 1850, ông đã làm 40 lần thử với nước [@joule1850]. Cùng một lượng công luôn làm nước ấm lên như nhau, dù công được thực hiện theo cách nào. Vậy năng lượng của các quả nặng rơi không mất đi, mà đã vào nước, thành năng lượng của các phân tử nước.
 
-Chương này đi theo năng lượng ấy. Ta bắt đầu với nội năng, tức năng lượng của các phân tử bên trong một vật. Rồi ta phân biệt nhiệt với công, hai cách truyền năng lượng cho một vật, và gộp chúng lại trong nguyên lí thứ nhất của nhiệt động lực học. Tiếp theo là thí nghiệm của Joule, với chính các số liệu của ông. Sau đó ta tính công mà một chất khí thực hiện khi giãn nở, như một diện tích trên đồ thị áp suất theo thể tích. Cuối cùng là bài thực hành, trong đó các viên bi thép rơi trong một ống và ấm lên một lượng đo được.
+Chương này đi theo năng lượng ấy. Ta bắt đầu với nội năng, tức năng lượng của các phân tử bên trong vật. Rồi ta phân biệt nhiệt với công, hai cách truyền năng lượng cho vật, và gộp chúng lại trong nguyên lí thứ nhất của nhiệt động lực học. Tiếp theo là thí nghiệm của Joule, với chính các số liệu của ông. Sau đó ta tính công mà chất khí thực hiện khi giãn nở, dưới dạng diện tích trên đồ thị áp suất theo thể tích. Cuối cùng là bài thực hành, trong đó các viên bi thép rơi trong ống và ấm lên một lượng đo được.
 
-Chương này dùng công và năng lượng của M1 và nhiệt độ của Chương 1. Từ Chương 2, nó dùng định luật khí lí tưởng và động năng trung bình của một phân tử.
+Chương này dùng công và năng lượng của M1 và nhiệt độ của Chương 1. Từ Chương 2, chương dùng định luật khí lí tưởng và động năng trung bình của phân tử.
 
 ## Mục tiêu
 
@@ -43,8 +43,8 @@ Hãy thử các câu hỏi này trước. Câu nào sai thì đọc lại phần
 
 ## Dự đoán
 
-::: figure fig:hwk-predict {fig=t1-03-predict width=0.8}
+::: figure fig:hwk-predict {fig=t1-03-predict width=0.85}
 Hai cốc cùng một thứ trà, lúc đầu đều ở \qty{20}{°C}. (a) Một cốc được khuấy trong một thời gian dài. (b) Cốc kia đặt trên một tấm đế ấm. Cả hai cùng kết thúc ở \qty{25}{°C}.
 :::
 
-Trước khi đọc tiếp, hãy nhìn @fig:hwk-predict. Hai cốc chứa cùng một lượng của cùng một thứ trà. Chúng bắt đầu ở cùng một nhiệt độ và kết thúc ở cùng một nhiệt độ, nhưng bằng những cách khác nhau. Lúc cuối, có người đưa bạn một trong hai cốc. Có phép đo nào trên trà cho bạn biết đó là cốc nào không? Bây giờ có cốc nào chứa nhiều năng lượng hơn cốc kia không? Hãy ghi lại câu trả lời, rồi @sec:hwk-internal-energy sẽ trả lời.
+Trước khi đọc tiếp, hãy nhìn @fig:hwk-predict. Hai cốc chứa cùng một lượng trà như nhau. Chúng bắt đầu ở cùng nhiệt độ và kết thúc ở cùng nhiệt độ, nhưng bằng những cách khác nhau. Lúc cuối, có người đưa bạn một trong hai cốc. Có phép đo nào trên trà cho bạn biết đó là cốc nào không, và giờ đây có cốc nào chứa nhiều năng lượng hơn cốc kia không? Hãy ghi lại câu trả lời, rồi @sec:hwk-internal-energy sẽ trả lời.

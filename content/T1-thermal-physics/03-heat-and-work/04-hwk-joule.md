@@ -12,7 +12,7 @@ At the heart of the apparatus is the paddle wheel of @fig:hwk-paddle, drawn afte
 Joule's paddle wheel, after Figs. 1 and 2 of his paper of 1850, simplified [@joule1850]. (a) A section through the copper can. The arms on the axle turn between the fixed vanes that reach in from the wall. (b) The plan from above, with eight arms that turn and four fixed vanes at the wall.
 :::
 
-Two lead weights of about \qty{13.2}{kg} each hung from cords. Each cord ran over a wooden pulley \qty{0.30}{m} across, and wound round a roller on the axle above the can. The weights fell about \qty{1.60}{m} to the floor and turned the wheel as they went. Joule then freed the roller from the axle, wound the weights up again and fixed it once more. Twenty falls made one trial, which took 35 minutes. He read a thermometer in the can before and after it. With practice he could read a change of about 1/200 of a degree Fahrenheit, or \qty{0.003}{K}.
+Two lead weights of about \qty{13.2}{kg} each hung from cords. Each cord ran over a wooden pulley \qty{0.30}{m} across, and wound round a roller on the axle above the can. The weights fell about \qty{1.60}{m} to the floor and turned the wheel as they went. Joule then freed the roller from the axle, wound the weights up again and fixed it once more. Twenty falls made one trial, which took 35 minutes, and he read a thermometer in the can before and after it. With practice he could read a change of about 1/200 of a degree Fahrenheit, or \qty{0.003}{K}.
 
 ## The losses that Joule corrected
 

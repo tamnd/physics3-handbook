@@ -6,7 +6,7 @@ title: Heat and work
 Joule's paddle-wheel apparatus, after his paper of 1850 and not to scale [@joule1850]. Two weights fall and turn a drum by their cords. The drum turns a paddle wheel in a closed can of water, and fixed vanes on the can stop the water from turning with it. A thermometer reads the rise in the temperature of the water.
 :::
 
-Pour a cup of tea that has cooled to the temperature of the room, and put it in an insulated mug. Stir it hard for a minute. A thermometer that reads to a hundredth of a degree shows the tea a few hundredths of a degree warmer than before. The spoon did work on the tea, as a force pushed it through a distance. Where did that energy go? And is the warmth it left any different from the warmth that a kettle gives?
+Pour a cup of tea that has cooled to the temperature of the room, and put it in an insulated mug. Stir it hard for a minute. A thermometer that reads to a hundredth of a degree shows the tea a few hundredths of a degree warmer than before. The spoon did work on the tea, as a force pushed it through a distance. Where did that energy go, and is the warmth it left any different from the warmth that a kettle gives?
 
 In 1845 James Joule put this question to a careful test [@joule1845]. Falling weights turned a paddle wheel in a can of water (@fig:hwk-opening). He measured the work that the weights did and the warming of the water. By 1850 he had made 40 trials with water [@joule1850]. A fixed amount of work always gave the same warming, however it was done. So the energy of the falling weights was not lost. It went into the water, as the energy of its molecules.
 
@@ -39,8 +39,8 @@ Try these questions first. If an answer is wrong, read the part of M1 on work an
 
 ## Predict
 
-::: figure fig:hwk-predict {fig=t1-03-predict width=0.8}
+::: figure fig:hwk-predict {fig=t1-03-predict width=0.85}
 Two cups of the same tea, both at \qty{20}{°C} to start with. (a) One is stirred for a long time. (b) The other stands on a warm plate. Both end at \qty{25}{°C}.
 :::
 
-Before you read on, look at @fig:hwk-predict. The two cups hold the same amount of the same tea. They start at the same temperature and end at the same temperature, but by different means. Someone hands you one of them at the end. Could any measurement on the tea tell you which cup it is? Does one cup now hold more energy than the other? Write down your answers, and @sec:hwk-internal-energy gives them.
+Before you read on, look at @fig:hwk-predict. The two cups hold the same amount of the same tea. They start at the same temperature and end at the same temperature, but by different means. Someone hands you one of them at the end. Could any measurement on the tea tell you which cup it is, and does one cup now hold more energy than the other? Write down your answers, and @sec:hwk-internal-energy gives them.

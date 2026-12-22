@@ -1,11 +1,11 @@
 source: content/T1-thermal-physics/03-heat-and-work/chapter.yaml
-source_hash: "c930b25c"
+source_hash: "4152451c"
 translator: agent
 reviewed_by: ""
 title: Nhiệt và công
 budget: 28
 concepts: [internal-energy, heat, first-law-of-thermodynamics, function-of-state, quasi-static-process, isothermal-process, adiabatic-process, mechanical-equivalent-of-heat]
-figures: [t1-03-opening, t1-03-predict, t1-03-molecules, t1-03-u-gases, t1-03-boundary, t1-03-cups, t1-03-ball, t1-03-paddle, t1-03-trials, t1-03-history, t1-03-area, t1-03-four-processes, t1-03-two-paths]
+figures: [t1-03-opening, t1-03-predict, t1-03-molecules, t1-03-u-gases, t1-03-boundary, t1-03-cups, t1-03-ball, t1-03-paddle, t1-03-trials, t1-03-history, t1-03-area, t1-03-four-processes, t1-03-two-paths, t1-03-lab-setup, t1-03-lab-fit]
 sims: []
 data: []
-sources: [mayer1842, helmholtz1847, joule1843, joule1845, joule1847, joule1850, joule1878, schroeder2000, blundell2010]
+sources: [rumford1798, thomson1848, mayer1842, helmholtz1847, joule1843, joule1845, joule1847, joule1850, joule1878, schroeder2000, blundell2010, feynman1963, chase1998, maxim2019ds18b20]

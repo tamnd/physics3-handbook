@@ -23,7 +23,7 @@ What the internal energy holds. (a) The atoms of helium fly from place to place,
 For one kind of system we can already compute $U$. Why is the ideal gas the easy case? In a monatomic ideal gas, such as helium or argon, the molecules are single atoms. They do not turn or vibrate in any way that holds energy, and they exert no forces on one another between collisions. So $U$ is the kinetic energy of the atoms as they move from place to place, and nothing more. @sec:gas-kinetic-temperature found its mean for one atom, $\tfrac32 k_\mathrm{B} T$ (@eq:gas-mean-energy). For $N$ atoms, or $n$ moles,
 $$ U = \tfrac32 N k_\mathrm{B} T = \tfrac32 nRT . $$ {#eq:hwk-u-monatomic}
 
-The internal energy of a given ideal gas depends on its temperature and on nothing else. Squeeze the gas into half the volume at the same temperature, and $U$ stays the same. Double its kelvin temperature, from 300 to \qty{600}{K}, and $U$ doubles. By the ideal-gas law, $nRT = pV$, so we can also write $U = \tfrac32 pV$.
+So the internal energy of a given ideal gas depends on its temperature and on nothing else. Squeeze the gas into half the volume at the same temperature, and $U$ stays the same. Double its kelvin temperature, from 300 to \qty{600}{K}, and $U$ doubles. By the ideal-gas law, $nRT = pV$, so we can also write $U = \tfrac32 pV$.
 
 Molecules of nitrogen and oxygen, the main parts of air, have two atoms each. Near room temperature they turn as well as fly, and their rotation holds energy too. For such a gas
 $$ U = \tfrac52 nRT . $$ {#eq:hwk-u-diatomic}
@@ -46,7 +46,7 @@ $$ U = \tfrac32 pV = 1.5 \times \qty{101300}{Pa} \times \qty{0.010}{m^3} = \qty{
 
 Look again at a cup of tea at \qty{25}{°C}. Did it reach that temperature from a kettle, or from a long time of stirring? No test on the tea can say. Its molecules move in the same way in both cases, so its internal energy is the same. This is the answer to the question of @fig:hwk-predict: the two cups end in the same state, with the same energy.
 
-The state of a fixed amount of gas is given by its pressure, its volume and its temperature. Any two of them fix the third, by the ideal-gas law. The internal energy depends on nothing but the state.
+Three quantities give the state of a fixed amount of gas: its pressure, its volume and its temperature. By the ideal-gas law, any two of them fix the third. The internal energy depends on nothing but the state.
 
 ::: definition def:hwk-function-of-state (Function of state)
 A **function of state** is a quantity that has one value in each state of a system, whatever happened to the system before.
@@ -61,7 +61,7 @@ The temperature, the pressure, the volume and the internal energy are all functi
 $$ U = 2.5 \times \qty{101300}{Pa} \times \qty{50}{m^3} = \qty{12.7}{MJ} $$
 both times. The heating did not change the internal energy of the air in the room.
 
-*Check.* Before, the room holds $n = pV/RT = \qty{2114}{mol}$ at \qty{288.15}{K}. After, it holds \qty{2064}{mol} at \qty{295.15}{K}. Each molecule has 2.4 % more energy, and 2.4 % of the molecules have left. So where did the energy of the heater go? It went into the walls and the furniture, and out with the air that leaked.
+*Check.* Before, the room holds $n = pV/RT = \qty{2114}{mol}$ at \qty{288.15}{K}. After, it holds \qty{2064}{mol} at \qty{295.15}{K}. Each molecule has \qty{2.4}{\%} more energy, and \qty{2.4}{\%} of the molecules have left. The energy of the heater went into the walls and the furniture, and out with the air that leaked.
 :::
 
 ::: check chk:hwk-internal-energy

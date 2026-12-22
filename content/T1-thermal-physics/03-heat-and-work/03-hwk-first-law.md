@@ -12,13 +12,13 @@ The evidence came from experiments that kept heat out. Wrap a system in an adiab
 Joule put water in a closed can that let little heat through, and turned a paddle in it with falling weights. He measured the work of the weights and the rise of the temperature, with a small correction for the heat lost. He then did the same with mercury in place of water. In a third set he rubbed two rings of cast iron against each other under mercury. For each method he found the work needed to give one unit of warming. The values from the paddle in water, the paddle in mercury and the iron rings agreed to better than \qty{1}{\%} [@joule1850].
 :::
 
-Joule and others also used electric currents and the squeezing of gases, with the same result. The method of the work does not matter. Only the start and the end count. Take a system from one state to another inside an adiabatic wall, and every path needs the same work.
+Joule and others also used electric currents and the squeezing of gases, with the same result. The method of the work does not matter, only the start and the end. Take a system from one state to another inside an adiabatic wall, and every path needs the same work.
 
 That fact lets us measure the internal energy of @sec:hwk-internal-energy. With no heat, the change of the internal energy is the work done on the system, $\Delta U = W$. Since this work does not depend on the path, $U$ depends only on the state.
 
 ## The law
 
-Now let heat cross the boundary too. The internal energy changes by the work, and also by the heat. We have met this kind of account before. In M1 the energy of a system changes by the work that outside forces do on it. Thermodynamics adds one more way in.
+Now let heat cross the boundary too. The internal energy changes by the work, and also by the heat. This kind of account is familiar from M1, where the energy of a system changes by the work that outside forces do on it. Thermodynamics adds one more way in.
 
 ::: law law:hwk-first (The first law of thermodynamics) {evidence=xp:hwk-joule-materials}
 The **first law of thermodynamics**: the internal energy of a system changes by the heat given to it plus the work done on it,
@@ -44,9 +44,7 @@ $$ \Delta T = \frac{2\,\Delta U}{3nR} = \frac{2 \times \qty{300}{J}}{3 \times \q
 
 For centuries inventors tried to build a machine that would run for ever and give out work, with no fuel. Such a device is a *perpetual motion machine of the first kind*. The first law shows why every one of them failed.
 
-A machine that runs for ever must work in a cycle. At the end of each turn it is back in the state where it began, so its internal energy is the same, and $\Delta U = 0$. The first law then gives $Q + W = 0$. The work that the machine gives out in one turn is $-W$, and it equals $Q$, the heat that it takes in. With no heat, and no fuel to burn, it can give out no work at all. Each joule that an engine delivers must come in from somewhere.
-
-Claims of such machines still arrive, and every one that has been tested has failed.
+A machine that runs for ever must work in a cycle. At the end of each turn it is back in the state where it began, so its internal energy is the same, and $\Delta U = 0$. The first law then gives $Q + W = 0$. The work that the machine gives out in one turn is $-W$, and it equals $Q$, the heat that it takes in. With no heat, and no fuel to burn, it can give out no work at all. Each joule that an engine delivers must come in from somewhere. Claims of such machines still arrive, and every one that has been tested has failed.
 
 ## The bouncing ball
 

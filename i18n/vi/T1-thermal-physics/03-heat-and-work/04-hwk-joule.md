@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm của Joule
 source: content/T1-thermal-physics/03-heat-and-work/04-hwk-joule.md
-source_hash: "5bf79c38"
+source_hash: "7a6171d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ Năm 1849, Joule đo được nước ấm lên chừng một phần ba kelvin. 
 
 ## Bánh guồng
 
-Trung tâm của bộ dụng cụ là bánh guồng trên @fig:hwk-paddle, vẽ theo bản hình của Joule. Bánh làm bằng đồng thau, quay trên một trục thẳng đứng bên trong một bình đồng đỏ. Tám bộ cánh quay cùng trục, và xen giữa chúng là bốn bộ cánh cố định. Các cánh cố định giữ cho nước không bị cuốn theo các cánh quay. Nhờ vậy mỗi vòng quay khuấy nước thật mạnh, và công đi vào các xoáy nước, rồi các xoáy này sớm tắt dần thành nội năng.
+Trung tâm của bộ dụng cụ là bánh guồng trên @fig:hwk-paddle, vẽ theo bản hình của Joule. Bánh làm bằng đồng thau, quay trên trục thẳng đứng bên trong bình đồng đỏ. Tám bộ cánh quay cùng trục, và xen giữa chúng là bốn bộ cánh cố định. Các cánh cố định giữ cho nước không bị cuốn theo các cánh quay. Nhờ vậy mỗi vòng quay khuấy nước thật mạnh, và công đi vào các xoáy nước, rồi các xoáy này sớm tắt dần thành nội năng.
 
 ::: figure fig:hwk-paddle {fig=t1-03-paddle width=1}
 Bánh guồng của Joule, vẽ đơn giản theo các Hình 1 và 2 trong bài báo năm 1850 của ông [@joule1850]. (a) Mặt cắt qua bình đồng. Các cánh trên trục quay giữa những cánh cố định chìa vào từ thành bình. (b) Nhìn từ trên xuống, với tám cánh quay và bốn cánh cố định ở thành bình.
 :::
 
-Hai quả nặng bằng chì, mỗi quả khoảng \qty{13.2}{kg}, treo vào dây. Mỗi dây vắt qua một ròng rọc gỗ đường kính \qty{0.30}{m}, rồi quấn quanh một tang trên trục, phía trên bình. Các quả nặng rơi khoảng \qty{1.60}{m} xuống sàn và quay bánh guồng trong khi rơi. Sau đó Joule tháo tang khỏi trục, kéo các quả nặng lên lại rồi gắn tang vào như cũ. Hai mươi lần rơi làm thành một lần đo, kéo dài 35 phút. Ông đọc một nhiệt kế đặt trong bình trước và sau mỗi lần đo. Nhờ luyện tập, ông đọc được một thay đổi chừng 1/200 độ Fahrenheit, tức \qty{0.003}{K}.
+Hai quả nặng bằng chì, mỗi quả khoảng \qty{13.2}{kg}, treo vào dây. Mỗi dây vắt qua một ròng rọc gỗ đường kính \qty{0.30}{m}, rồi quấn quanh một tang trên trục, phía trên bình. Các quả nặng rơi khoảng \qty{1.60}{m} xuống sàn và quay bánh guồng trong khi rơi. Sau đó Joule tháo tang khỏi trục, kéo các quả nặng lên lại rồi gắn tang vào như cũ. Hai mươi lần rơi làm thành một lần đo, kéo dài 35 phút, và ông đọc nhiệt kế đặt trong bình trước và sau mỗi lần đo. Nhờ luyện tập, ông đọc được một thay đổi chừng 1/200 độ Fahrenheit, tức \qty{0.003}{K}.
 
 ## Những hao hụt mà Joule đã hiệu chỉnh
 
@@ -71,11 +71,11 @@ Các giá trị đương lượng cơ của nhiệt mà Joule tìm được, tí
 
 Các giá trị ban đầu rải rộng, từ \qty{4143}{J/(kg.K)} đến \qty{4788}{J/(kg.K)}. Khi Joule cải tiến bánh guồng và nhiệt kế, chúng dần sát lại. Năm 1878, với một bộ dụng cụ mới, ông được 772,55 foot-pound, lệch giá trị năm 1850 chỉ \qty{0.02}{\%}. Hai giá trị khớp với nhau tốt hơn nhiều so với mức mỗi giá trị khớp với giá trị ngày nay. Một lần nữa, lặp lại được không có nghĩa là chính xác.
 
-Ngày nay nhiệt lượng được đo bằng jun như mọi dạng năng lượng khác, nên không còn hệ số đổi nào phải đo. Con số Joule tìm ra đã trở thành một tính chất của nước: năng lượng làm một kilôgam nước ấm lên một kelvin. Chương 4 gọi nó là nhiệt dung riêng. Calo vẫn còn dùng trong hóa học, và dưới dạng kilôcalo trên nhãn thực phẩm. Ngày nay nó được định nghĩa bằng \qty{4.184}{J}.
+Ngày nay nhiệt lượng được đo bằng jun như mọi dạng năng lượng khác, nên không còn hệ số đổi nào phải đo. Con số Joule tìm ra đã trở thành tính chất của nước: năng lượng làm một kilôgam nước ấm lên một kelvin. Chương 4 gọi nó là nhiệt dung riêng. Calo vẫn còn dùng trong hóa học, và dưới dạng kilôcalo trên nhãn thực phẩm. Giờ đây calo được định nghĩa bằng \qty{4.184}{J}.
 
 ## Nước ấm hơn ở chân thác
 
-Joule thấy cùng quá trình ấy cả bên ngoài phòng thí nghiệm. Một dòng sông đổ qua vách đá thì mất thế năng. Dưới chân thác, bọt nước và các xoáy biến thế năng đó thành nội năng, như bánh guồng đã làm.
+Joule thấy cùng quá trình ấy cả bên ngoài phòng thí nghiệm. Dòng sông đổ qua vách đá thì mất thế năng. Dưới chân thác, bọt nước và các xoáy biến thế năng đó thành nội năng, như bánh guồng đã làm.
 
 ::: example ex:hwk-niagara (Nước thác Niagara)
 Năm 1845, Joule viết rằng sau cú đổ cao 160 foot, nước sông Niagara sẽ ấm lên chừng một phần năm độ Fahrenheit [@joule1845]. Hãy kiểm tra ước lượng của ông bằng giá trị ngày nay. Thác cao \qty{48.8}{m}.

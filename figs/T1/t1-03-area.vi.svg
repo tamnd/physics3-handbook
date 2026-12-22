@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.58pt" height="160.64pt" viewBox="0 0 359.58 160.64">
-<!-- figure t1-03-area from figs/T1/t1-03-area.py, function area; no label -->
-<metadata id="m3-figure">{"name": "t1-03-area", "source": "figs/T1/t1-03-area.py", "function": "area", "labels": [], "sha256": "e497c55bc1b47be63822573784c147770fa30f355e419be2e5c11e8414bb824a", "sidecar": "99e5cce10f91c50e5698c16b3558a9074e06965ffd00a59785fa57c0f4c933b6", "alt": "Two graphs of pressure against volume. (a) A falling curve runs from V1 to V2, with an arrow to the right. The area under it, down to the volume axis, is tinted and marked minus W. A thin upright strip inside it is marked p for its height and d V for its width. (b) A closed path runs clockwise: left along a level line, up along an upright line, and back down along a falling curve. The area inside it is tinted and marked minus W."}</metadata>
+<!-- figure t1-03-area from figs/T1/t1-03-area.py, function area; fig:hwk-area -->
+<metadata id="m3-figure">{"name": "t1-03-area", "source": "figs/T1/t1-03-area.py", "function": "area", "labels": ["fig:hwk-area"], "sha256": "e497c55bc1b47be63822573784c147770fa30f355e419be2e5c11e8414bb824a", "sidecar": "99e5cce10f91c50e5698c16b3558a9074e06965ffd00a59785fa57c0f4c933b6", "alt": "Two graphs of pressure against volume. (a) A falling curve runs from V1 to V2, with an arrow to the right. The area under it, down to the volume axis, is tinted and marked minus W. A thin upright strip inside it is marked p for its height and d V for its width. (b) A closed path runs clockwise: left along a level line, up along an upright line, and back down along a falling curve. The area inside it is tinted and marked minus W."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

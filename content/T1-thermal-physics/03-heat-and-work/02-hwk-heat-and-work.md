@@ -18,7 +18,7 @@ The first way needs a difference of temperature. Put the cylinder on a hot plate
 **Heat** is the energy that crosses the boundary of a system because the temperature on one side differs from the temperature on the other. We write it $Q$, and we count it positive when it goes into the system.
 :::
 
-The second way needs a force that moves its point of contact. Push the piston in, and your force does work on the gas, as in M1: the force times the distance along it. A paddle that turns in water, a spoon that stirs tea and a current in a wire all do work in this sense. We write the work done on the system $W$, and we count it positive when the surroundings do work on the system. When the gas pushes the piston out, $W$ is negative.
+The second way needs a force that moves its point of contact. Push the piston in, and your force does work on the gas, as in M1: the force times the distance along it. A paddle that turns in water, a spoon that stirs tea and a current in a wire all do work in this sense. We write the work done on the system $W$. It is positive when the surroundings do work on the system, and negative when the gas pushes the piston out.
 
 Seen from the molecules, the two ways differ in order. A piston that moves in hits the molecules of the gas from one side, all in step, and they bounce back faster. That is the picture of the pressure from @sec:gas-kinetic-pressure, with a wall that moves. A hot wall does something else. Its atoms jiggle at random, faster than the molecules of the cool gas, and at each hit they pass some energy on. No part of the wall needs to move as a whole.
 
@@ -29,7 +29,7 @@ A weight of \qty{10}{kg} falls \qty{2.0}{m} at a slow, steady speed. Its cord tu
 $$ W = mgh = \qty{10}{kg} \times \qty{9.81}{m/s^2} \times \qty{2.0}{m} = \qty{196}{J} . $$
 That warms the water by $196/4186 = \qty{0.047}{K}$.
 
-*Check.* To warm the water by \qty{1}{K}, the weight must fall $4186/196 = 21$ times. A paddle wheel warms water by little. So Joule needed a thermometer that he could read to a small part of a degree.
+*Check.* To warm the water by \qty{1}{K}, the weight must fall $4186/196 = 21$ times. A paddle wheel warms water by little, so Joule needed a thermometer that he could read to a small part of a degree.
 :::
 
 ## The stirred cup and the heated cup
@@ -40,7 +40,7 @@ Now take two cups that hold \qty{0.25}{kg} of tea each, both at \qty{20}{°C} (@
 Two cups of \qty{0.25}{kg} of tea, both at \qty{20}{°C} at the start. (a) A hot plate gives the first cup \qty{1.05}{kJ} of heat. (b) A stirrer does \qty{1.05}{kJ} of work on the second cup. Both end at \qty{21}{°C}, in the same state.
 :::
 
-Hand the two cups to a friend. Can any measurement on the tea say which cup was heated and which was stirred? No. The thermometer, the scales and every other test give the same readings for both. The tea of each cup holds more energy than before, by the same amount. But it holds no record of the way that energy came in.
+Hand the two cups to a friend. Can any measurement on the tea say which cup was heated and which was stirred? No. The thermometer, the scales and every other test give the same readings for both. The tea of each cup holds more energy than before, by the same amount. Yet it holds no record of the way that energy came in.
 
 A pond makes a good picture. Rain falls on it, and a stream runs into it. Some water leaves by a stream out of it, and some evaporates. We can measure the water of the pond, and we can measure each flow. But once the rain is in the pond, it is water like the rest, and no one can point to the rain in it. The water of the pond is like the internal energy of @sec:hwk-internal-energy. Rain and the stream are like heat and work. Each is a way for energy to arrive, not a part of what the system holds.
 

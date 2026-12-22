@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.68pt" height="172.71pt" viewBox="0 0 271.68 172.71">
-<!-- figure t1-03-four-processes from figs/T1/t1-03-four-processes.py, function four_processes; no label -->
-<metadata id="m3-figure">{"name": "t1-03-four-processes", "source": "figs/T1/t1-03-four-processes.py", "function": "four_processes", "labels": [], "sha256": "70451ad120919e4c91804fca7a695af87a33a8e4048fa180715de6251cf79e8b", "sidecar": "c1afbe1528a1ee982f9b07e628583a5d465b77ef4ce36007a2aa9a7f94f220da", "alt": "A graph of pressure in kilopascals, from 0 to 350, against volume in litres, from 0 to 3.5. Four paths start at one dot at 1.0 litre and 300 kilopascals. The isochoric path goes straight down to 100 kilopascals. The isobaric path goes straight right to 3.0 litres. The isothermal path curves down to 100 kilopascals at 3.0 litres. The adiabatic path curves down more steeply, to 48 kilopascals at 3.0 litres."}</metadata>
+<!-- figure t1-03-four-processes from figs/T1/t1-03-four-processes.py, function four_processes; fig:hwk-four-processes -->
+<metadata id="m3-figure">{"name": "t1-03-four-processes", "source": "figs/T1/t1-03-four-processes.py", "function": "four_processes", "labels": ["fig:hwk-four-processes"], "sha256": "70451ad120919e4c91804fca7a695af87a33a8e4048fa180715de6251cf79e8b", "sidecar": "c1afbe1528a1ee982f9b07e628583a5d465b77ef4ce36007a2aa9a7f94f220da", "alt": "A graph of pressure in kilopascals, from 0 to 350, against volume in litres, from 0 to 3.5. Four paths start at one dot at 1.0 litre and 300 kilopascals. The isochoric path goes straight down to 100 kilopascals. The isobaric path goes straight right to 3.0 litres. The isothermal path curves down to 100 kilopascals at 3.0 litres. The adiabatic path curves down more steeply, to 48 kilopascals at 3.0 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
