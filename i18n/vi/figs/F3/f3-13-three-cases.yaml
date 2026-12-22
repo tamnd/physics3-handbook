@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-13-three-cases.py in Vietnamese.
+'$-0.5$': '$-0{,}5$'
+'$0.5$': '$0{,}5$'
+'Three curves against the time from 0 to 3 seconds, all starting at 1. A solid curve swings about zero with a period near one second and an amplitude that falls to about a sixth by 3 seconds. A dashed curve falls to nearly zero within one second without crossing it. A dotted curve falls slowly, to about 0.46 at one second and 0.09 at three seconds, never crossing zero.': 'Ba đường cong theo thời gian từ 0 đến 3 giây, tất cả bắt đầu ở 1. Một đường liền dao động quanh không với chu kì gần một giây và biên độ giảm xuống khoảng một phần sáu sau 3 giây. Một đường nét đứt giảm xuống gần không trong vòng một giây mà không cắt nó. Một đường chấm giảm chậm, xuống khoảng 0,46 tại một giây và 0,09 tại ba giây, không bao giờ cắt không.'

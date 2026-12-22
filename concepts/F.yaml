@@ -866,19 +866,22 @@
 - id: transient-response
   term:
     en: transient response
-  home: F3/13-second-order
+    vi: đáp ứng chuyển tiếp
+  home: F3/13-second-order/03-sod-driven
   prerequisites: []
 - id: steady-state-response
   term:
     en: steady-state response
-  home: F3/13-second-order
+    vi: đáp ứng ổn định
+  home: F3/13-second-order/03-sod-driven
   prerequisites: [complex-representation]
 - id: resonance-curve
   term:
     en: resonance curve
+    vi: đường cong cộng hưởng
   forms:
     en: [resonance curves]
-  home: F3/13-second-order
+  home: F3/13-second-order/04-sod-resonance
   prerequisites: [steady-state-response]
 - id: harmonic-amplitude
   term:
