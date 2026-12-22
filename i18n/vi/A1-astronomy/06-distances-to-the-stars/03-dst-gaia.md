@@ -1,7 +1,7 @@
 ---
 title: Một tỉ thị sai
 source: content/A1-astronomy/06-distances-to-the-stars/03-dst-gaia.md
-source_hash: "1b5894d4"
+source_hash: "470d131d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ d = \qty{100.0}{pc} \pm \qty{2.0}{pc} . $$
 
 Các sao mờ hơn và xa hơn có sai số tương đối lớn hơn. @fig:dst-inverse-bias là mô hình của một ngôi sao ở $\qty{1}{kpc}$, có thị sai thật 1 mas, đo với sai số 0,3 mas, tức 30 phần trăm. Các thị sai đo được tản ra theo một đường cong hình chuông đối xứng. Các khoảng cách $1/\varpi$ thì không. Một thị sai lớn hơn 0,3 mas cho $\qty{0.77}{kpc}$, nhưng một thị sai nhỏ hơn 0,3 mas cho $\qty{1.43}{kpc}$. Trong mô hình, đường cong của các khoảng cách có đỉnh ở $\qty{0.87}{kpc}$ và có một đuôi dài: 4,8 phần trăm các khoảng cách nằm xa hơn $\qty{2}{kpc}$. Trong 0,04 phần trăm các phép đo, thị sai âm và không cho khoảng cách nào cả.
 
-::: figure fig:dst-inverse-bias {fig=a1-06-inverse-bias width=0.8}
+::: figure fig:dst-inverse-bias {fig=a1-06-inverse-bias width=0.8 interactive=dst-inverse-bias}
 Mô hình khoảng cách từ một thị sai có sai số 30 phần trăm: một ngôi sao ở $\qty{1}{kpc}$, có thị sai thật 1 mas, đo với sai số theo phân bố chuẩn 0,3 mas. (a) Phân bố của thị sai đo được; dải tô là một độ lệch chuẩn ở mỗi phía, từ 0,7 đến 1,3 mas. (b) Phân bố của khoảng cách $d = 1/\varpi$ mà các thị sai này cho. Cùng dải đó chạy từ $\qty{0.77}{kpc}$ đến $\qty{1.43}{kpc}$, không đối xứng quanh khoảng cách thật (nét đứt), và đỉnh ở $\qty{0.87}{kpc}$.
 :::
 
