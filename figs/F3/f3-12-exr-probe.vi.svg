@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.07pt" height="126.37pt" viewBox="0 0 178.07 126.37">
 <!-- figure f3-12-exr-probe from figs/F3/f3-12-exr-probe.py, function exr_probe; fig:fod-exr-probe -->
-<metadata id="m3-figure">{"name": "f3-12-exr-probe", "source": "figs/F3/f3-12-exr-probe.py", "function": "exr_probe", "labels": ["fig:fod-exr-probe"], "sha256": "7a9d9d32d693e873a47c9ec6be3932f1dfe32d784eaac637f6df98ad48187819", "alt": "A graph on a fine grid of a temperature against the time from 0 to 40 seconds. The curve starts at 20 degrees, rises steeply and then more and more slowly toward 100 degrees, which it nearly reaches after 30 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-exr-probe", "source": "figs/F3/f3-12-exr-probe.py", "function": "exr_probe", "labels": ["fig:fod-exr-probe"], "sha256": "7a9d9d32d693e873a47c9ec6be3932f1dfe32d784eaac637f6df98ad48187819", "sidecar": "ae8a4d3eb4f1cd78cb785b9bb29218166a7b7af6d1a7c97178364e84c087b98f", "alt": "A graph on a fine grid of a temperature against the time from 0 to 40 seconds. The curve starts at 20 degrees, rises steeply and then more and more slowly toward 100 degrees, which it nearly reaches after 30 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

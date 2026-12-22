@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.04pt" height="131.91pt" viewBox="0 0 247.04 131.91">
 <!-- figure f3-12-exr-house from figs/F3/f3-12-exr-house.py, function exr_house; fig:fod-exr-house -->
-<metadata id="m3-figure">{"name": "f3-12-exr-house", "source": "figs/F3/f3-12-exr-house.py", "function": "exr_house", "labels": ["fig:fod-exr-house"], "sha256": "df3b27dc1ed3b91a315f6e80524d4ace216d02f68cd034e49b92be7cb2a6edd2", "alt": "A graph of temperature against the time over two days, from 0 to 48 hours. A wave of the air outside swings between 22 and 34 degrees, warmest in the middle of the afternoon. A smaller wave of the air inside swings about the same middle, 28 degrees, by about half as much, and its peaks come a few hours later."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-exr-house", "source": "figs/F3/f3-12-exr-house.py", "function": "exr_house", "labels": ["fig:fod-exr-house"], "sha256": "df3b27dc1ed3b91a315f6e80524d4ace216d02f68cd034e49b92be7cb2a6edd2", "sidecar": "75b5e180c81596215e86777f5065926e71b0d484166c5a750fb1ee8758683803", "alt": "A graph of temperature against the time over two days, from 0 to 48 hours. A wave of the air outside swings between 22 and 34 degrees, warmest in the middle of the afternoon. A smaller wave of the air inside swings about the same middle, 28 degrees, by about half as much, and its peaks come a few hours later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

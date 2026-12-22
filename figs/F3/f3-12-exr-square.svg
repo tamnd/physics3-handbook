@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.22pt" height="128.31pt" viewBox="0 0 241.22 128.31">
 <!-- figure f3-12-exr-square from figs/F3/f3-12-exr-square.py, function exr_square; fig:fod-exr-square -->
-<metadata id="m3-figure">{"name": "f3-12-exr-square", "source": "figs/F3/f3-12-exr-square.py", "function": "exr_square", "labels": ["fig:fod-exr-square"], "sha256": "e040beae6a1a14b4feaacefaccd54e1df057e548b059280c2012775abc947ff2", "alt": "A graph against the time from 0 to 10 seconds. A dashed line steps between 9 volts and zero each second. A curve, the voltage of the capacitor, rises during each second with the battery and falls during each second without it, like the teeth of a saw. Its peaks and its dips climb at first and then settle between two dotted levels, near 2.4 and 6.6 volts."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-exr-square", "source": "figs/F3/f3-12-exr-square.py", "function": "exr_square", "labels": ["fig:fod-exr-square"], "sha256": "e1588cc5170bc198d63f895a54965b47301d3bf109ad016f222f1969985b5bf5", "alt": "A graph against the time from 0 to 10 seconds. A dashed line steps between 9 volts and zero each second. A curve, the voltage of the capacitor, rises during each second with the battery and falls during each second without it, like the teeth of a saw. Its peaks and its dips climb at first and then settle between two dotted levels, near 2.4 and 6.6 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

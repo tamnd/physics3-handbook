@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.12pt" height="122.74pt" viewBox="0 0 176.12 122.74">
 <!-- figure f3-12-uniqueness from figs/F3/f3-12-uniqueness.py, function uniqueness; fig:fod-uniqueness -->
-<metadata id="m3-figure">{"name": "f3-12-uniqueness", "source": "figs/F3/f3-12-uniqueness.py", "function": "uniqueness", "labels": ["fig:fod-uniqueness"], "sha256": "4bbb8d979a82898698a7134287c911aa68bf8f8d1797ddcd8610d421fb514e14", "alt": "A graph of the depth of water in a tank against the time, from minus 150 to 200 seconds. Three curves fall along parts of parabolas, each more and more slowly, and each one meets the time axis at a different time and then runs along the axis, at zero depth. A dot on the axis at 150 seconds lies on all three."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-uniqueness", "source": "figs/F3/f3-12-uniqueness.py", "function": "uniqueness", "labels": ["fig:fod-uniqueness"], "sha256": "4bbb8d979a82898698a7134287c911aa68bf8f8d1797ddcd8610d421fb514e14", "sidecar": "69a1d03c110ccd2af7d79076ea5e0d2e9ea2bfbe5a6e09ddafedfbf40603df42", "alt": "A graph of the depth of water in a tank against the time, from minus 150 to 200 seconds. Three curves fall along parts of parabolas, each more and more slowly, and each one meets the time axis at a different time and then runs along the axis, at zero depth. A dot on the axis at 150 seconds lies on all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

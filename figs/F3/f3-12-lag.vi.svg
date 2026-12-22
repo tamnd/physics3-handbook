@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.66pt" height="139.09pt" viewBox="0 0 241.66 139.09">
 <!-- figure f3-12-lag from figs/F3/f3-12-lag.py, function lag; fig:fod-lag -->
-<metadata id="m3-figure">{"name": "f3-12-lag", "source": "figs/F3/f3-12-lag.py", "function": "lag", "labels": ["fig:fod-lag"], "sha256": "af3a5524810ffd42563afafb2f15fbfbf8df0ebfb4db17b86613f686a641b826", "alt": "A graph of temperature against the time from 0 to 40 seconds. A straight line, the water, rises from 20 degrees at the start to 32 degrees at 40 seconds. A curve, the reading of the probe, starts at the same point, stays level for a moment and then bends up and runs parallel to the line, a little below it. At 30 seconds a short vertical step marks the gap of about 1.8 degrees, and a horizontal step marks the delay of 6 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-lag", "source": "figs/F3/f3-12-lag.py", "function": "lag", "labels": ["fig:fod-lag"], "sha256": "af3a5524810ffd42563afafb2f15fbfbf8df0ebfb4db17b86613f686a641b826", "sidecar": "43d3bcb8548ed536b8e4f35d48437276aa1f3470b6c5fd74a71147a96b8e5b11", "alt": "A graph of temperature against the time from 0 to 40 seconds. A straight line, the water, rises from 20 degrees at the start to 32 degrees at 40 seconds. A curve, the reading of the probe, starts at the same point, stays level for a moment and then bends up and runs parallel to the line, a little below it. At 30 seconds a short vertical step marks the gap of about 1.8 degrees, and a horizontal step marks the delay of 6 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="122.3pt" viewBox="0 0 183.7 122.3">
 <!-- figure f3-12-filter from figs/F3/f3-12-filter.py, function filter_forces; fig:fod-filter -->
-<metadata id="m3-figure">{"name": "f3-12-filter", "source": "figs/F3/f3-12-filter.py", "function": "filter_forces", "labels": ["fig:fod-filter"], "sha256": "1505992ff2472a73747099be5c07cdae38bce6268e8990d1385d4d8355706f7e", "alt": "Three drawings of a fluted paper filter, bottom down, side by side and each lower than the one before. Each has an arrow of the same length pointing down from it, the weight. The first has no upward arrow, at release. The second has an upward arrow half as long as the weight, at seven tenths of the terminal speed. The third has an upward arrow as long as the weight, at the terminal speed."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-filter", "source": "figs/F3/f3-12-filter.py", "function": "filter_forces", "labels": ["fig:fod-filter"], "sha256": "1505992ff2472a73747099be5c07cdae38bce6268e8990d1385d4d8355706f7e", "sidecar": "c07c8a32bcf156278bdafc71fba30402102f241bb7182decef30e6290704392a", "alt": "Three drawings of a fluted paper filter, bottom down, side by side and each lower than the one before. Each has an arrow of the same length pointing down from it, the weight. The first has no upward arrow, at release. The second has an upward arrow half as long as the weight, at seven tenths of the terminal speed. The third has an upward arrow as long as the weight, at the terminal speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
