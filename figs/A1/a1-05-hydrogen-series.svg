@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.31pt" height="81.42pt" viewBox="0 0 379.31 81.42">
-<!-- figure a1-05-hydrogen-series from figs/A1/a1-05-hydrogen-series.py, function hydrogen_series; no label -->
-<metadata id="m3-figure">{"name": "a1-05-hydrogen-series", "source": "figs/A1/a1-05-hydrogen-series.py", "function": "hydrogen_series", "labels": [], "sha256": "96322c2664bd9d8e58907dee91652e03c40a4ae0cca931dbc7e3b2aceb724475", "alt": "Three groups of vertical lines on a log axis of wavelength from 90 nm to 2000 nm. The Lyman lines lie between 91 nm and 122 nm, in the ultraviolet. The Balmer lines lie between 365 nm and 656 nm, mostly in the visible band, which is shaded in the colours of the rainbow. The Paschen lines lie between 820 nm and 1875 nm, in the infrared. In each group the lines crowd together towards the short end."}</metadata>
+<!-- figure a1-05-hydrogen-series from figs/A1/a1-05-hydrogen-series.py, function hydrogen_series; fig:spc-hydrogen-series -->
+<metadata id="m3-figure">{"name": "a1-05-hydrogen-series", "source": "figs/A1/a1-05-hydrogen-series.py", "function": "hydrogen_series", "labels": ["fig:spc-hydrogen-series"], "sha256": "96322c2664bd9d8e58907dee91652e03c40a4ae0cca931dbc7e3b2aceb724475", "alt": "Three groups of vertical lines on a log axis of wavelength from 90 nm to 2000 nm. The Lyman lines lie between 91 nm and 122 nm, in the ultraviolet. The Balmer lines lie between 365 nm and 656 nm, mostly in the visible band, which is shaded in the colours of the rainbow. The Paschen lines lie between 820 nm and 1875 nm, in the infrared. In each group the lines crowd together towards the short end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

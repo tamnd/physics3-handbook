@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.63pt" height="171.96pt" viewBox="0 0 297.63 171.96">
-<!-- figure a1-05-balmer-inverse from figs/A1/a1-05-balmer-inverse.py, function balmer_inverse; no label -->
-<metadata id="m3-figure">{"name": "a1-05-balmer-inverse", "source": "figs/A1/a1-05-balmer-inverse.py", "function": "balmer_inverse", "labels": [], "sha256": "414d723c191c88dc461fd8ddb42ab8d56e436865590ca0e592edbbe5a91d1792", "alt": "A plot of the inverse wavelength, in inverse micrometres, against 1 over n squared, for the Balmer lines of hydrogen with n from 3 to 20. The dots lie on a straight line that falls from 2.74 at 1 over n squared equal to 0 to 1.52 at n equal to 3, where 1 over n squared is 0.111. The dots for n equal to 3, 4, 5 and 6 are labelled; the others crowd near the left end. The line meets the vertical axis at 1 over B, the limit of the series."}</metadata>
+<!-- figure a1-05-balmer-inverse from figs/A1/a1-05-balmer-inverse.py, function balmer_inverse; fig:spc-balmer-inverse -->
+<metadata id="m3-figure">{"name": "a1-05-balmer-inverse", "source": "figs/A1/a1-05-balmer-inverse.py", "function": "balmer_inverse", "labels": ["fig:spc-balmer-inverse"], "sha256": "414d723c191c88dc461fd8ddb42ab8d56e436865590ca0e592edbbe5a91d1792", "alt": "A plot of the inverse wavelength, in inverse micrometres, against 1 over n squared, for the Balmer lines of hydrogen with n from 3 to 20. The dots lie on a straight line that falls from 2.74 at 1 over n squared equal to 0 to 1.52 at n equal to 3, where 1 over n squared is 0.111. The dots for n equal to 3, 4, 5 and 6 are labelled; the others crowd near the left end. The line meets the vertical axis at 1 over B, the limit of the series."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

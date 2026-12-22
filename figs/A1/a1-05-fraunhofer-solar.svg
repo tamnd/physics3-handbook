@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="234.12pt" viewBox="0 0 376.25 234.12">
-<!-- figure a1-05-fraunhofer-solar from figs/A1/a1-05-fraunhofer-solar.py, function fraunhofer_solar; no label -->
-<metadata id="m3-figure">{"name": "a1-05-fraunhofer-solar", "source": "figs/A1/a1-05-fraunhofer-solar.py", "function": "fraunhofer_solar", "labels": [], "sha256": "6f1efddd6da4ba733ac9d3f8a7ac7dad95fbd6ccb505dd19e140564e654c19a0", "alt": "The spectrum of the Sun in two rows, 380 to 540 nm above and 540 to 700 nm below, as the flux divided by the continuum, from 0 to 1. The flux stays near 1 with thousands of narrow dips, crowded in the blue and sparser in the red. Letters mark the deepest dips: K and H at 393 and 397 nm, h at 410 nm, F at 486 nm, b near 517 nm, E at 527 nm, D at 589 nm, C at 656 nm and B near 687 nm, a band of the Earth's air."}</metadata>
+<!-- figure a1-05-fraunhofer-solar from figs/A1/a1-05-fraunhofer-solar.py, function fraunhofer_solar; fig:spc-fraunhofer-solar -->
+<metadata id="m3-figure">{"name": "a1-05-fraunhofer-solar", "source": "figs/A1/a1-05-fraunhofer-solar.py", "function": "fraunhofer_solar", "labels": ["fig:spc-fraunhofer-solar"], "sha256": "7a009cf314bd9072768321b249371386de1d8759c1ace83a79ae859cb91af970", "alt": "The spectrum of the Sun in two rows, 380 to 540 nm above and 540 to 700 nm below, as the flux divided by the continuum, from 0 to 1. The flux stays near 1 with thousands of narrow dips, crowded in the blue and sparser in the red. Letters mark the deepest dips: K and H at 393 and 397 nm, h at 410 nm, F at 486 nm, b near 517 nm, E at 527 nm, D at 589 nm, C at 656 nm and B near 687 nm, a band of the Earth's air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -236,10 +236,10 @@
 <use xlink:href="#glyph-2-0" x="36.896" y="19.25"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-0" x="40.782" y="9.794"/>
+<use xlink:href="#glyph-3-0" x="35.543" y="10.105"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-3-1" x="47.229" y="9.794"/>
+<use xlink:href="#glyph-3-1" x="52.882" y="10.105"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-3-2" x="74.406" y="9.794"/>

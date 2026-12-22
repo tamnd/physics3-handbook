@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.15pt" height="187.09pt" viewBox="0 0 302.15 187.09">
-<!-- figure a1-05-sun-makeup from figs/A1/a1-05-sun-makeup.py, function sun_makeup; no label -->
-<metadata id="m3-figure">{"name": "a1-05-sun-makeup", "source": "figs/A1/a1-05-sun-makeup.py", "function": "sun_makeup", "labels": [], "sha256": "01ea4d0ad6ea776891e7d325a94a8c412c638d87d0f312d12ad5970c53545ed0", "alt": "A bar chart of the mass fractions of ten elements in the Sun on a log scale from 0.0001 to 1. Hydrogen 0.744 and helium 0.242 have long bars. Then come oxygen at about 0.006, carbon 0.003, neon 0.002, iron 0.001, and nitrogen, silicon, magnesium and sulfur below 0.001. Each bar has an error bar."}</metadata>
+<!-- figure a1-05-sun-makeup from figs/A1/a1-05-sun-makeup.py, function sun_makeup; fig:spc-sun-makeup -->
+<metadata id="m3-figure">{"name": "a1-05-sun-makeup", "source": "figs/A1/a1-05-sun-makeup.py", "function": "sun_makeup", "labels": ["fig:spc-sun-makeup"], "sha256": "2aed9900db97ad9ec1f3eb3bcfa4e0abdb3c92b4ecaffe28207a8a395a72b509", "alt": "A bar chart of the mass fractions of ten elements in the Sun on a log scale from 0.0001 to 1. Hydrogen 0.744 and helium 0.242 have long bars. Then come oxygen at about 0.006, carbon 0.003, neon 0.002, iron 0.001, and nitrogen, silicon, magnesium and sulfur below 0.001. Each bar has an error bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

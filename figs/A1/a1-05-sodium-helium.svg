@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.16pt" height="200.48pt" viewBox="0 0 378.16 200.48">
-<!-- figure a1-05-sodium-helium from figs/A1/a1-05-sodium-helium.py, function sodium_helium; no label -->
-<metadata id="m3-figure">{"name": "a1-05-sodium-helium", "source": "figs/A1/a1-05-sodium-helium.py", "function": "sodium_helium", "labels": [], "sha256": "89db708e27bc7a69bd3e7c6780143b1aed6ce05ed9640bb7e7f6f7baa391157b", "alt": "Two panels on one wavelength axis from 587 nm to 590 nm. The upper panel is the spectrum of the Sun, the flux divided by the continuum. It has two deep dark lines, D2 at 589.0 nm and D1 at 589.6 nm, which fall to below 0.1, and a few small dips elsewhere. A dashed line marks D3 at 587.56 nm, where the flux stays near 1. The lower panel shows two strips of bright lines from the laboratory: sodium with two yellow lines at 589.0 and 589.6 nm, and helium with one yellow line at 587.56 nm."}</metadata>
+<!-- figure a1-05-sodium-helium from figs/A1/a1-05-sodium-helium.py, function sodium_helium; fig:spc-sodium-helium -->
+<metadata id="m3-figure">{"name": "a1-05-sodium-helium", "source": "figs/A1/a1-05-sodium-helium.py", "function": "sodium_helium", "labels": ["fig:spc-sodium-helium"], "sha256": "89db708e27bc7a69bd3e7c6780143b1aed6ce05ed9640bb7e7f6f7baa391157b", "alt": "Two panels on one wavelength axis from 587 nm to 590 nm. The upper panel is the spectrum of the Sun, the flux divided by the continuum. It has two deep dark lines, D2 at 589.0 nm and D1 at 589.6 nm, which fall to below 0.1, and a few small dips elsewhere. A dashed line marks D3 at 587.56 nm, where the flux stays near 1. The lower panel shows two strips of bright lines from the laboratory: sodium with two yellow lines at 589.0 and 589.6 nm, and helium with one yellow line at 587.56 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

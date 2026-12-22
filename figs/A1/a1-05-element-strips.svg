@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.18pt" height="165.75pt" viewBox="0 0 366.18 165.75">
-<!-- figure a1-05-element-strips from figs/A1/a1-05-element-strips.py, function element_strips; no label -->
-<metadata id="m3-figure">{"name": "a1-05-element-strips", "source": "figs/A1/a1-05-element-strips.py", "function": "element_strips", "labels": [], "sha256": "5ac0b965fe14047165cbe1dfe92110e5124b48b0628a052862ec4b842feafb64", "alt": "Four horizontal strips of bright lines against the wavelength from 380 nm to 700 nm, one for each element. Hydrogen: lines at 656, 486, 434 and 410 nm and a few more near 390 nm. Helium: lines at 389, 403, 447, 502, 588 and 668 nm. Sodium: a pair of lines close together at 589 nm. Mercury: lines at 405, 408, 436, 546, 577 and 579 nm and a few weaker ones. No two strips have the same pattern."}</metadata>
+<!-- figure a1-05-element-strips from figs/A1/a1-05-element-strips.py, function element_strips; fig:spc-element-strips -->
+<metadata id="m3-figure">{"name": "a1-05-element-strips", "source": "figs/A1/a1-05-element-strips.py", "function": "element_strips", "labels": ["fig:spc-element-strips"], "sha256": "5ac0b965fe14047165cbe1dfe92110e5124b48b0628a052862ec4b842feafb64", "alt": "Four horizontal strips of bright lines against the wavelength from 380 nm to 700 nm, one for each element. Hydrogen: lines at 656, 486, 434 and 410 nm and a few more near 390 nm. Helium: lines at 389, 403, 447, 502, 588 and 668 nm. Sodium: a pair of lines close together at 589 nm. Mercury: lines at 405, 408, 436, 546, 577 and 579 nm and a few weaker ones. No two strips have the same pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
