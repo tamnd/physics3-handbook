@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.75pt" height="135.55pt" viewBox="0 0 242.75 135.55">
 <!-- figure f3-12-rc-switch from figs/F3/f3-12-rc-switch.py, function rc_switch; fig:fod-rc-switch -->
-<metadata id="m3-figure">{"name": "f3-12-rc-switch", "source": "figs/F3/f3-12-rc-switch.py", "function": "rc_switch", "labels": ["fig:fod-rc-switch"], "sha256": "9314fdf79b416b4274f81484fa7fe21861cfa7175c29476554dbe61e4c6b608b", "alt": "A graph against the time from 0 to 9 seconds. A dashed line steps between 9 volts and zero: it is at 9 volts from 0 to 3 seconds, at zero from 3 to 5, at 9 again from 5 to 6 and at zero after 6. A smooth curve, the voltage of the capacitor, rises toward 9 volts, reaching about 8.6 at 3 seconds, then falls toward zero, to about 1.2 at 5 seconds, rises to about 6.1 at 6 seconds, and falls again. It bends at each switch but never jumps."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-rc-switch", "source": "figs/F3/f3-12-rc-switch.py", "function": "rc_switch", "labels": ["fig:fod-rc-switch"], "sha256": "f16029c31df09093ee996a5184d2560c562391aff29a30ebea9efe14b8cf95a2", "alt": "A graph against the time from 0 to 9 seconds. A dashed line steps between 9 volts and zero: it is at 9 volts from 0 to 3 seconds, at zero from 3 to 5, at 9 again from 5 to 6 and at zero after 6. A smooth curve, the voltage of the capacitor, rises toward 9 volts, reaching about 8.6 at 3 seconds, then falls toward zero, to about 1.2 at 5 seconds, rises to about 6.1 at 6 seconds, and falls again. It bends at each switch but never jumps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

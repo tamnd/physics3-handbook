@@ -10,7 +10,7 @@ Pour a mug of coffee, put a thermometer in it, and read it every few minutes. In
 
 That sentence is a rule for a rate. It says how fast the temperature changes at each moment, given the temperature at that moment, and it says nothing directly about the temperature at a later time. An equation of this kind, which ties a quantity to its own first derivative, is a first-order differential equation. Many laws of physics come in this form: a sample of radon decays at a rate in proportion to the radon left, the air gets thinner with height at a rate in proportion to its own pressure, a capacitor charges at a rate set by the voltage still missing, and a falling coffee filter speeds up at a rate set by the drag it does not yet have.
 
-This chapter turns such rules into functions of the time. It starts with the rule and its picture, a field of slopes, and asks when the rule fixes one solution. Then it solves the two kinds of equation that cover most of physics at this level, the separable and the linear, and it reads the time constant and the half-life from them. Drag on a falling body needs a separable equation with a square in it. When no formula exists, a computer steps along the slopes, and the last part of the chapter measures how the error of those steps shrinks with their length. A later part of the chapter measures a real mug in your kitchen and asks where Newton's rule fails.
+This chapter turns such rules into functions of the time. It starts with the rule and its picture, a field of slopes, and asks when the rule fixes one solution. Then it solves the two kinds of equation that cover most of physics at this level, the separable and the linear, and it reads the time constant and the half-life from them. Drag on a falling body needs a separable equation with a square in it. When no formula exists, a computer steps along the slopes, and the chapter measures how the error of those steps shrinks with their length. The last parts ask where Newton's rule fails (@sec:fod-limits) and measure the time constant of a real mug in your kitchen (@lab:fod-cooling-mug).
 
 Math 3.0 gives the proofs. Differential equations of first order are in math3:N1, Chapter 17, and math3:N4, Chapter 1; existence and uniqueness of the solution in math3:N4, Chapter 3; and numerical methods in math3:N1, Chapter 13, and math3:C1. Here each method starts from a rule of physics and ends with a number that you can check, by putting the solution back into its equation.
 
@@ -23,7 +23,8 @@ After this chapter you can:
 - solve separable and linear first-order equations, and check each solution by putting it back;
 - read the time constant from an equation and from a curve, and use the half-life;
 - find the terminal speed of a falling body and the time it takes to reach it;
-- solve an equation by Euler's method and by the improved Euler method, and show how their errors fall with the step.
+- solve an equation by Euler's method and by the improved Euler method, and show how their errors fall with the step;
+- say when Newton's law of cooling fails, and measure the time constant of a mug with its uncertainty from a log plot and its residuals.
 
 ## Are you ready?
 

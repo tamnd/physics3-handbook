@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.33pt" height="142.71pt" viewBox="0 0 253.33 142.71">
 <!-- figure f3-12-euler-steps from figs/F3/f3-12-euler-steps.py, function euler_steps; fig:fod-euler-steps -->
-<metadata id="m3-figure">{"name": "f3-12-euler-steps", "source": "figs/F3/f3-12-euler-steps.py", "function": "euler_steps", "labels": ["fig:fod-euler-steps"], "sha256": "34be0ba60f4ecabadaaaa8bf81d6fd69c6e9659376f6a448d3ec579bea0f4ca2", "alt": "A graph of the temperature against the time from 0 to 30 minutes. A smooth curve falls from 80 degrees to about 38 degrees. A chain of five straight steps, each 6 minutes long, starts at the same point; each step follows the slope at its start, so the chain falls a little too fast and ends at about 35 degrees, below the curve. A short vertical bar at 30 minutes marks the gap between them."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-euler-steps", "source": "figs/F3/f3-12-euler-steps.py", "function": "euler_steps", "labels": ["fig:fod-euler-steps"], "sha256": "7fa53fb724c460e118e06ad8330ee13fff3a5c37c37f9cf6b3866ef42d7b0f11", "alt": "A graph of the temperature against the time from 0 to 30 minutes. A smooth curve falls from 80 degrees to about 38 degrees. A chain of five straight steps, each 6 minutes long, starts at the same point; each step follows the slope at its start, so the chain falls a little too fast and ends at about 35 degrees, below the curve. A short vertical bar at 30 minutes marks the gap between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
