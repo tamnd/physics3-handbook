@@ -407,13 +407,13 @@ def nm_ticks_c(c, f, ticks, y: float, labels: bool = True, length: float = 3.0, 
 # the normal. The camera is the model phone of the lab of chapter 6: a pinhole camera with photos LAB_W pixels wide
 # and a focal length of LAB_F pixels. The first order of the wavelength lambda leaves at the angle theta from the
 # normal, on the side the light comes from, with lambda = d (sin alpha + sin theta) (eq:spc-lab-oblique), and lands
-# at the pixel X = LAB_X0 + LAB_F tan theta.
+# at the pixel x = LAB_X0 + LAB_F tan theta.
 #
 # The readings are simulated: the model pixel of each line plus a reading error drawn from a normal distribution of
 # LAB_SIG pixel (numpy default_rng(LAB_SEED), in the order of lab_simulate), rounded to whole pixels.
 #
-# lab_colour is the colour of a wavelength for the strips of the lab figures. It points at _lab_wl_rgb, a copy of
-# wl_rgb of figs/Q1/_q1_01.py; to use one colour helper for the whole chapter, point it at that helper here.
+# lab_colour is the colour of a wavelength for the strips of the lab figures: the colour scale of the whole chapter,
+# spectrum_colour of part A (the same scale as wl_rgb of figs/Q1/_q1_01.py).
 
 _LAB_ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 
@@ -425,7 +425,7 @@ LAB_X0 = 2000.0           # px, the pixel of the axis of the camera
 LAB_FWHM = 4.0            # px, the width of the image of the slit at half its height
 LAB_SIG = 1.0             # px, the reading error of a line
 LAB_SEED = 2026
-LAB_SKY_T = 5800.0        # K, the temperature of the blackbody of the model of the light of the Sun
+LAB_SKY_T = T_SUN         # K, the blackbody of the model of the light of the Sun: 5772 K, as in part A
 # The simulated readings (px) of the sample record and of the exercise, from lab_simulate():
 HG_READ = (1512, 1643, 2091, 2220, 2228)     # the five mercury lines of LAB_HG
 NA_READ = 2268                               # the peak of the low-pressure sodium lamp
@@ -470,7 +470,7 @@ def lab_lambda(x_px: float) -> float:
 
 
 def lab_fit(xs=HG_READ, ys=LAB_HG) -> dict:
-    """The least-squares straight line lambda = a + b X through the readings, with equal weights. It gives back a, b,
+    """The least-squares straight line lambda = a + b x through the readings, with equal weights. It gives back a, b,
     the residuals, s (the standard deviation of the residuals, with n - 2 degrees of freedom) and the covariance
     matrix s^2 (A^T A)^-1 of a and b."""
     x = np.asarray(xs, float)
@@ -491,27 +491,29 @@ def lab_cal(fit: dict, x_px: float, sig_x: float = LAB_SIG) -> tuple[float, floa
     return fit["a"] + fit["b"] * x_px, full, nocov, math.hypot(full, fit["b"] * sig_x)
 
 
-def _lab_wl_rgb(lam_nm: float) -> str:
-    """A copy of wl_rgb of figs/Q1/_q1_01.py: a hex colour that looks like the light of the wavelength lam_nm (380 to
-    750 nm), after the usual piecewise approximation of the colours of the spectrum."""
-    x = lam_nm
-    if x < 440:
-        r, g, b = (440 - x) / 60, 0.0, 1.0
-    elif x < 490:
-        r, g, b = 0.0, (x - 440) / 50, 1.0
-    elif x < 510:
-        r, g, b = 0.0, 1.0, (510 - x) / 20
-    elif x < 580:
-        r, g, b = (x - 510) / 70, 1.0, 0.0
-    elif x < 645:
-        r, g, b = 1.0, (645 - x) / 65, 0.0
-    else:
-        r, g, b = 1.0, 0.0, 0.0
-    f = 0.3 + 0.7 * (x - 380) / 40 if x < 420 else (0.3 + 0.7 * (750 - x) / 50 if x > 700 else 1.0)
-    return "#" + "".join(f"{round(255 * min(1.0, max(0.0, v * f))):02X}" for v in (r, g, b))
+def lab_fit_centred(xs=HG_READ, ys=LAB_HG) -> dict:
+    """The same least-squares line written about the mean pixel, lambda = lbar + k (x - xbar), as the text writes
+    it. Then lbar is the mean of the wavelengths, and its uncertainty s/sqrt(n) is independent of that of the slope
+    k, sigma_k = s / sqrt(sum (x - xbar)^2): the covariance of the two is zero."""
+    x = np.asarray(xs, float)
+    y = np.asarray(ys, float)
+    xbar, lbar = float(x.mean()), float(y.mean())
+    sxx = float(((x - xbar) ** 2).sum())
+    k = float(((x - xbar) * (y - lbar)).sum()) / sxx
+    res = y - (lbar + k * (x - xbar))
+    s = math.sqrt(float(res @ res) / (len(x) - 2))
+    return {"xbar": xbar, "lbar": lbar, "k": k, "s": s, "sk": s / math.sqrt(sxx), "res": res, "n": len(x)}
 
 
-lab_colour = _lab_wl_rgb   # the one switch for the colour of a wavelength in the lab figures
+def lab_cal_centred(fit: dict, x_px: float, sig_x: float = LAB_SIG) -> tuple[float, float, float]:
+    """The calibrated wavelength at x_px and its uncertainties: (lambda, from the fit, from the fit and the reading
+    error k sig_x in quadrature)."""
+    lam = fit["lbar"] + fit["k"] * (x_px - fit["xbar"])
+    sfit = math.hypot(fit["s"] / math.sqrt(fit["n"]), (x_px - fit["xbar"]) * fit["sk"])
+    return lam, sfit, math.hypot(sfit, fit["k"] * sig_x)
+
+
+lab_colour = spectrum_colour   # the one switch for the colour of a wavelength in the lab figures
 
 
 def lab_dim(hexcol: str, k: float) -> str:
@@ -562,12 +564,14 @@ def sodium_low(lam_nm):
 
 
 def sodium_high(lam_nm):
-    """A model of a high-pressure sodium lamp after Fig. 2 of He and Bruening (1988): a D line broadened to about
-    30 nm whose middle the cooler sodium near the wall absorbs, leaving a blue and a red wing, on a weak continuum,
-    with the lines of sodium near 568.8 nm and 616 nm. Shape and heights are a model."""
+    """A model of a high-pressure sodium lamp: the D lines broadened by the pressure to some 30 nm, with the middle
+    taken out by the cooler sodium near the wall (self-reversal), so that the light comes in a blue and a stronger
+    red wing (Nijdam and others 2022, section 2.2.1: most of the visible light lies in the red wings of D2 and D1),
+    on a weak continuum, with the lines of sodium near 568.8 nm and 615.8 nm. Shape and heights are a model."""
     lam = np.asarray(lam_nm, float)
     w = lab_px_width()
-    wings = 1.0 / (1 + ((lam - 589.3) / 9.0) ** 2) * (1 - 0.92 * _gauss(lam, 589.3, 7.0))
+    half = np.where(lam < 589.3, 8.0, 12.0)
+    wings = 1.0 / (1 + ((lam - 589.3) / half) ** 2) * (1 - 0.92 * _gauss(lam, 589.3, 7.0))
     return (1.9 * wings + 0.75 * _gauss(lam, 568.8, 1.5 * w) + 0.55 * _gauss(lam, 615.8, 2.0 * w)
             + 0.05 * _gauss(lam, 600, 120))
 

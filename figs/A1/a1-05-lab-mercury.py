@@ -1,5 +1,5 @@
 """A1, Chapter 5, fig:spc-lab-mercury. A SIMULATED row of the photo of a fluorescent tube through the DVD
-spectroscope of lab:spc-dvd-spectroscope, not a measurement: the brightness against the pixel X, and above it the
+spectroscope of lab:spc-dvd-spectroscope, not a measurement: the brightness against the pixel x, and above it the
 row as a strip of colour, pale where the photo is dark.
 
 The model is that of _a1_05: the five mercury lines of the NIST ASD (data/Q1/nist-hg-lines) at their model pixels,
@@ -22,7 +22,7 @@ assert [round(k.lab_pixel(w)) for w in k.LAB_HG] == [1513, 1643, 2093, 2218, 222
 assert [round(k.lab_pixel(w)) for w, _, _ in k.LAB_PHOS] == [1702, 1853, 2082, 2259, 2361]
 assert round(k.lab_lambda(X0)) == 378 and round(k.lab_lambda(X1)) == 714
 
-ALT = ("A simulated row of a photo, not a measurement: brightness against the pixel X from 1400 to 2800. Five narrow "
+ALT = ("A simulated row of a photo, not a measurement: brightness against the pixel x from 1400 to 2800. Five narrow "
        "peaks are marked with their wavelengths in nanometres and their pixels: 404.7 at 1512, 435.8 at 1643, 546.1 "
        "at 2091, the highest, and the close pair 577.0 and 579.1 at 2220 and 2228. Lower unmarked peaks of the "
        "phosphor stand near 1853, 2082 (beside the green line) and 2259, and a tall one near 2361, with a low broad band "
@@ -34,7 +34,7 @@ ALT = ("A simulated row of a photo, not a measurement: brightness against the pi
 @figure("a1-05-lab-mercury", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def mercury(c):
     g = ph.Frame(c, (X0, X1), (0, 1.0), box=(0, 0, 10.0, 2.6))
-    g.axes("X", "", "px", "", xticks=[1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800], yticks=[], grid=False)
+    g.axes("x", "", "px", "", xticks=[1400, 1600, 1800, 2000, 2200, 2400, 2600, 2800], yticks=[], grid=False)
     c.text(g(X0, 1.0) + (0, 0.25), "brightness", pos="right", gap=4)
     g.curve((XS, Y / TOP * 0.82), color="ink", width=style.CTRL)
     # the strip of the photo

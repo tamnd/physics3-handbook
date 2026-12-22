@@ -1,8 +1,8 @@
 """A1, Chapter 5, fig:spc-lab-lamps. SIMULATED spectra of lab:spc-dvd-spectroscope as the model phone sees them, not
 measurements, each against the wavelength from 400 to 700 nm and scaled to its own maximum: (a) a low-pressure
-sodium lamp (the D lines of the NIST ASD, data/A1/nist-lines) and a model of a high-pressure sodium lamp after Fig. 2
-of He and Bruening (1988); (b) a white LED (the model of Q1); (c) the blue sky, from the Kitt Peak atlas of the Sun
-(data/A1/solar-spectrum, Kurucz 2005) times a blackbody at 5800 K and lambda^-4, smoothed to the 1 nm width of a
+sodium lamp (the D lines of the NIST ASD, data/A1/nist-lines) and a model of a high-pressure sodium lamp, whose light
+lies in a blue and a stronger red wing of the self-reversed D lines (Nijdam and others 2022, section 2.2.1); (b) a white LED (the model of Q1); (c) the blue sky, from the Kitt Peak atlas of the Sun
+(data/A1/solar-spectrum, Kurucz 2005) times a blackbody at T_SUN = 5772 K and lambda^-4, smoothed to the 1 nm width of a
 line of the phone. Each curve is multiplied by the camera response of the model. A strip of the colours of the
 wavelengths runs along the bottom axis.
 
@@ -39,14 +39,15 @@ DIPS = {"F": local_min(SKY, 484, 488), "b": local_min(SKY, 515, 520), "D": local
         "C": local_min(SKY, 654, 658)}
 assert [round(v) for v in DIPS.values()] == [486, 517, 589, 656]
 WINGS = (local_max(NA_HI, 575, 589), local_max(NA_HI, 589, 605))
-assert round(WINGS[0]) == 583 and round(WINGS[1]) == 595
+assert round(WINGS[0]) == 584 and round(WINGS[1]) == 596
+assert float(np.interp(WINGS[1], WL, NA_HI)) > float(np.interp(WINGS[0], WL, NA_HI))
 assert round(local_max(NA_LO, 585, 593)) == 589 and round(local_max(LED, 430, 480)) == 452
 assert round(local_max(SKY, 400, 700)) == 451
 
 ALT = ("Three simulated spectra, not measurements, each against the wavelength from 400 to 700 nm with a colour strip "
        "from violet to red along the bottom. Top: a low-pressure sodium lamp gives one narrow line at 589 nm; a "
        "high-pressure sodium lamp, dashed, gives a broad hump from about 570 to 610 nm with a dip in the middle "
-       "at 589 nm between two peaks near 583 and 595 nm, and small lines near 569 and 616 nm. Middle: a white LED "
+       "at 589 nm between two peaks near 584 and 596 nm, the red one higher, and small lines near 569 and 616 nm. Middle: a white LED "
        "gives a narrow blue peak at 452 nm and a broad yellow band. Bottom: the blue sky gives a continuous "
        "spectrum, highest near 450 nm and falling to the red, with dark dips marked F at 486, b at 517, D at 589 "
        "and C at 656 nm.")
