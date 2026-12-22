@@ -1,0 +1,13 @@
+# The labels of figs/A1/a1-05-sun-makeup.py in Vietnamese.
+'hydrogen': 'hiđrô'
+'helium': 'heli'
+'oxygen': 'oxi'
+'carbon': 'cacbon'
+'neon': 'neon'
+'iron': 'sắt'
+'nitrogen': 'nitơ'
+'silicon': 'silic'
+'magnesium': 'magie'
+'sulfur': 'lưu huỳnh'
+'fraction of the mass of the Sun': 'tỉ lệ khối lượng trong Mặt Trời'
+'A bar chart of the mass fractions of ten elements in the Sun on a log scale from 0.0001 to 1. Hydrogen 0.744 and helium 0.242 have long bars. Then come oxygen at about 0.006, carbon 0.003, neon 0.002, iron 0.001, and nitrogen, silicon, magnesium and sulfur below 0.001. Each bar has an error bar.': 'Một biểu đồ cột về tỉ lệ khối lượng của mười nguyên tố trong Mặt Trời trên thang lôgarit từ 0,0001 đến 1. Hiđrô 0,744 và heli 0,242 có các cột dài. Tiếp theo là oxi khoảng 0,006, cacbon 0,003, neon 0,002, sắt 0,001, và nitơ, silic, magie và lưu huỳnh dưới 0,001. Mỗi cột có một thanh sai số.'
