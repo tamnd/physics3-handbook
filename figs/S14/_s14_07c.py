@@ -140,7 +140,7 @@ assert (f(_lo / 1e3, 0), f(_hi / 1e3, 0)) == ("72", "306"), (_lo, _hi)
 STEP_M = 0.50
 STEP_F = [1.0, 0.50, 0.0, -1.0]                      # N, each for 1.0 s from t = 0
 STEP_A = [x / STEP_M for x in STEP_F]
-STEP_V = list(np.cumsum([a * 1.0 for a in STEP_A]))
+STEP_V = [float(v) for v in np.cumsum([a * 1.0 for a in STEP_A])]
 assert STEP_A == [2.0, 1.0, 0.0, -2.0] and STEP_V == [2.0, 3.0, 3.0, 1.0]
 STEP_STOP = 3.0 + STEP_V[2] / 2.0                    # if the -1.0 N went on
 assert STEP_STOP == 4.5
@@ -203,6 +203,21 @@ CHK = {
     "lab": (1.20 / 0.60,),
 }
 assert f(0.5 * 0.010 * 2.09e3, 0) == "10" and f(CHK["force"][3], 0) == "10" and f(900 / 0.43, -1 + 1) == "2093"
+
+# ------------------------------------------------------------------------------------------------ as solutions.md prints them
+assert f(CARTS_M["Q"], 1) == "1.2" and f(1.2 - 0.40, 2) == "0.80" and f(1.2 * 0.75, 2) == "0.90"
+assert (f(BAG_A1, 2), f(BAG_M1, 0), f(BAG_M2, 0), f(12 * 0.40 / 0.25, 0)) == ("0.67", "12", "19", "19")
+assert (f(CRANE_T - CRANE_W, 0), f(CRANE_A, 1), f(CRANE_M * -0.50, 0), f(CRANE_MAX - CRANE_W, 0), f(CRANE_AMAX, 1)) == \
+    ("500", "1.0", "-250", "1090", "2.2")
+assert (f(B_V1, 1), f(B_V2, 1), f(10 / 0.81, 1), f((12.2 - 10.0) / 3.50, 2)) == ("10.0", "12.2", "12.3", "0.63")
+assert (f(PLANE_A, 1), f(7e4 * 2.1 / 1e5, 1), f(PLANE_F / 1e5, 1), f(75 * 2.1, -1 + 1)[:2], f(PASS_F, 0)[:2]) == \
+    ("2.1", "1.5", "1.5", "15", "16")                # 157.5 and 160.7 N, both 160 N to two figures
+assert round(75 * 2.1, -1) == 160 and round(PASS_F, -1) == 160 and round(_lo, -4) == 7e4 and round(_hi, -5) == 3e5
+assert TWO_READ == [[3.03, 2.87, 3.07], [1.85, 1.89, 1.94], [1.47, 1.54, 1.49]]
+assert [f(x, 3) for x in TWO_MEAN] == ["2.990", "1.893", "1.500"] and [f(x, 2) for x in TWO_MA] == ["2.43", "2.30", "2.41"]
+assert (f(TWO_MA_MEAN, 2), f(2.38 / 1.18, 2), f(100 * (2.40 - 2.38) / 2.40, 1)) == ("2.38", "2.02", "0.8")
+assert (f(BIKE_A, 2), f(BIKE_PUSH, 0), f(BIKE_X, 1)) == ("0.60", "69", "27.5")
+assert f(9.81 / 1.62, 1) == "6.1" and f(MOON_PUSH / MOON_M, 2) == "0.50"
 
 if __name__ == "__main__":
     for k, v in CHK.items():

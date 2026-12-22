@@ -10,7 +10,6 @@ from _s14_07c import SAIL_DRAG, SAIL_WIND
 
 from phb.figlib import figure, style
 from phb.figlib import physics as ph
-from phb.figlib.style import tint
 
 K = 0.85 / SAIL_WIND        # in for each newton along the water
 UP = 0.42                   # the length of the up and down arrows (not to scale)
@@ -31,7 +30,7 @@ def sailboard(c):
     c.path(np.stack([xs, 0.25 + 0.025 * np.sin(xs * 18)], axis=1), color="muted", width=style.CTRL)
     ph.block(c, (0.8, 0.31), w=1.2, h=0.07, fill="muted")
     c.path([(0.95, 0.35), (0.95, 1.55)], color="ink", width=style.CURVE)
-    c.polygon([(0.97, 0.42), (0.97, 1.53), (1.55, 0.55)], fill=tint("muted", 0.8), color="ink", width=style.CTRL)
+    c.region([(0.97, 0.42), (0.97, 1.53), (1.55, 0.55)], color="muted", k=0.8, edge="ink", width=style.CTRL)
     c.path([(0.97, 0.95), (1.4, 0.75)], color="ink", width=style.CTRL)
     ph.person(c, (0.55, 0.35), h=0.85, arm=10.0, lean=0.06)
     c.arrow((0.45, 0.05), (1.05, 0.05), color="muted", width=style.CTRL)
@@ -39,11 +38,11 @@ def sailboard(c):
 
     c.text((2.1, 1.55), "(b)")
     ph.particle(c, MB)
-    w = ph.force(c, MB, (K * SAIL_WIND, 0.0), kind="push")
+    ph.force(c, MB, (K * SAIL_WIND, 0.0), kind="push")
     d = ph.force(c, MB, (-K * SAIL_DRAG, 0.0), kind="drag")
     u = ph.force(c, MB, (0.0, UP), kind="normal")
     g = ph.force(c, MB, (0.0, -UP), kind="weight")
-    c.text(w, "push of the wind", pos="below left", gap=3)
+    c.text((MB[0] + 0.62, MB[1]), "push of the wind", pos="below", gap=3)
     c.text(d, "drag of the water", pos="above", gap=3, color="series5")
     c.text(u, "push of the water", pos="right", gap=3, color="series3")
     c.text(g, "weight", pos="right", gap=3, color="series1")

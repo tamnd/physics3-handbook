@@ -21,7 +21,7 @@ The acceleration of two carts against the net force on them (made up, @exr:snd-t
 ## The law and the newton
 
 ::: exercise exr:snd-units (A check of the units) {level=1 kind=computation}
-(a) Write the newton in the units kg, m and s, with @eq:snd-second-law. (b) In a student's notes, $F$ is a force, $m$ a mass and $t$ a time. Find the unit of each right side: (i) $a = F/m$, (ii) $a = m/F$, (iii) $v = F t/m$, (iv) $\Delta x = F t/m$. Which of the four are wrong for sure? Can a check of units show that a formula is right? (c) A tow truck gives a car of mass \qty{1250}{kg} a net force of \qty{2.5e3}{N}. Find the acceleration, and carry the units through the sum.
+(a) Write the newton in the units kg, m and s, with @eq:snd-second-law. (b) In a student's notes, $F$ is a force, $m$ a mass and $t$ a time. Find the unit of each right side: (i) $a = F/m$, (ii) $a = m/F$, (iii) $v = F t/m$, (iv) $\Delta x = F t/m$. Which of the four are wrong for sure? Can a check of units show that a formula is right? (c) A tow truck gives a car of mass \qty{1250}{kg} a net force of \qty{2.5e3}{N}. Find the acceleration, and carry the units through the calculation.
 :::
 
 ::: exercise exr:snd-which-way (Faster, slower or turning) {level=1 kind=context}
@@ -75,7 +75,7 @@ The table gives some of the split times of Bolt in the final of the 100 m in Ber
 :::
 
 ::: exercise exr:snd-takeoff (An airliner takes off) {level=2 kind=estimation}
-Estimate the net force on an airliner during its run along the runway before it takes off. Choose its mass, its speed at takeoff and the time of the run, and say how you chose each value. Assume a constant acceleration. Then estimate the push of the seat back on a passenger of mass \qty{75}{kg}.
+Estimate the net force on an airliner during its run along the runway before it takes off. Choose its mass, its speed at takeoff and the time of the run, and say how you chose each value. Assume a constant acceleration. Then estimate the push of the back of the seat on a passenger of mass \qty{75}{kg}.
 :::
 
 ## When the force changes
