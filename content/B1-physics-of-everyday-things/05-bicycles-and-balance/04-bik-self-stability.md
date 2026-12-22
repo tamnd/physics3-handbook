@@ -14,8 +14,8 @@ A bicycle is **self-stable** at a speed when, with no rider and no control, a sm
 
 To find this range, we need equations for the lean and the steer together. In 1899 Whipple wrote them for a bicycle made of four rigid parts. These are the back wheel, the frame with the rider, the front frame of the fork and handlebars, and the front wheel. The wheels are thin, they touch the ground at one point and they roll without slipping. The rider is a rigid body fixed to the frame, with the hands off the handlebars. In 2007 Meijaard and his colleagues checked these equations and gave a model bicycle with all its numbers, the benchmark bicycle [@meijaard2007]. @fig:bik-benchmark shows it, and the table gives its main numbers [@meijaard2007].
 
-::: figure fig:bik-benchmark {fig=b1-05-benchmark width=0.9}
-The benchmark bicycle of Meijaard and his colleagues, from the side and to scale, with the front to the right. The wheelbase is $\qty{1.02}{m}$, the trail is $\qty{0.08}{m}$ and the head angle is $72°$. The crossed circles mark the centres of mass of the frame with the rider, $\qty{85}{kg}$, and of the front frame, $\qty{4}{kg}$. The back wheel has the radius $\qty{0.30}{m}$ and the front wheel $\qty{0.35}{m}$.
+::: figure fig:bik-benchmark {fig=b1-05-benchmark width=0.6}
+The benchmark bicycle of Meijaard and his colleagues, from the side and to scale, with the front to the right. The wheelbase is $\qty{1.02}{m}$, the trail is $\qty{0.08}{m}$ and the head angle is $72°$. The quartered circles mark the centres of mass of the frame with the rider, $\qty{85}{kg}$, and of the front frame, $\qty{4}{kg}$. The back wheel has the radius $\qty{0.30}{m}$ and the front wheel $\qty{0.35}{m}$.
 :::
 
 | Part | Number |
@@ -73,8 +73,8 @@ Could the gyroscope hold the bicycle up directly instead? Take a rider and a bic
 
 The gyroscope and the trail both steer the wheel into the lean, so a bicycle may need neither of them. In 2011 Kooijman and his colleagues built a bicycle to test this, the two-mass-skate bicycle (@fig:bik-tms). Beside each wheel it had a second wheel off the ground that spun the other way. So each pair had no spin angular momentum. Its trail was $\qty{-4}{mm}$: the contact point was ahead of the steering axis. The head angle was $83°$ and the wheelbase $\qty{0.750}{m}$ [@kooijman2011].
 
-::: figure fig:bik-tms {fig=b1-05-tms width=0.85}
-The two-mass-skate bicycle of Kooijman and his colleagues, from the side, with the front to the right, not to scale. Each wheel has a second wheel above it, off the ground, that spins the other way. The steering axis is nearly upright, and it meets the ground a little behind the front contact, so the trail is negative. A mass on the front frame sits ahead of the steering axis.
+::: figure fig:bik-tms {fig=b1-05-tms width=0.6}
+The two-mass-skate bicycle of Kooijman and his colleagues, from the side, with the front to the right, not to scale. Each wheel has a second wheel above it, off the ground, that spins the other way, as the curved arrows show. The steering axis is nearly upright, and it meets the ground a little behind the front contact, so the trail is negative. A mass on the front frame sits ahead of the steering axis, and a second mass sits on the back frame.
 :::
 
 Pushed in a gym and then struck from the side, the bicycle came back upright on its own [@kooijman2011]. The model of @eq:bik-benchmark, with its numbers, has a range of self-stable speeds too. What made it work was the place of the masses. The mass of the front frame sat ahead of the steering axis. So its weight turned the wheel into a lean, as the trail does on a normal bicycle. The same study showed the reverse. A model bicycle with a positive trail and spinning wheels, but with other masses, is unstable at all speeds [@kooijman2011].

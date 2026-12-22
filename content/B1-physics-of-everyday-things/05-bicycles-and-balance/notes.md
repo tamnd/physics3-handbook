@@ -45,7 +45,6 @@ title: Notes
 2. Why is a bicycle hard to balance at a walking speed and easy at $\qty{20}{km/h}$? Use the steer that holds a lean, $\const{g}w\phi/v^2$.
 3. Many riders say that they turn by leaning, not by steering. What do they do without knowing it, by @sec:bik-turning?
 4. Look at the front fork of a bicycle near you. Is the axle ahead of the steering axis? Estimate the head angle and the offset, and the trail.
-
 5. Some riders pay a lot for a lighter bicycle. On a flat road at $\qty{25}{km/h}$, which part of @eq:bik-power does a lighter bicycle change, and by how much? On a long climb?
 
 Show a friend: walk beside a bicycle and hold it only by the saddle. Lean it a little to one side while you walk, and ask your friend to watch the front wheel. The wheel turns into the lean, and the bicycle turns to that side. Then explain it with @eq:bik-steer-torque.

@@ -6,6 +6,6 @@ sims: []
 data: []
 sources: [meijaard2007, kooijman2011, fajans2000, jones1970, wilson2020]
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/chapter.yaml
-source_hash: "16101994"
+source_hash: "b5042c7c"
 translator: agent
 reviewed_by: ""

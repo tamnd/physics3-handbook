@@ -40,7 +40,7 @@ Now the opening question. From $\qty{20}{km/h}$ to $\qty{30}{km/h}$ the speed gr
 
 A rider who brakes hard with the front brake can go over the handlebars. Where is that limit? @fig:bik-brake shows the forces on the rider and the bicycle while they slow down at the rate $a$. The ground pushes up on the front and the back wheels with $F_\mathrm{N,F}$ and $F_\mathrm{N,R}$. The friction $F_\mathrm{f,F}$ of the ground on the braked front wheel points back. The centre of mass is at the height $h$, and the distance $b$ behind the front contact. The wheelbase is $w$.
 
-::: figure fig:bik-brake {fig=b1-05-brake width=0.85 interactive=bik-braking}
+::: figure fig:bik-brake {fig=b1-05-brake width=0.6 interactive=bik-braking}
 A rider and a bicycle that slow down with the front brake, from the side, with the front to the right. The weight $m\mathbf{g}$ acts at the centre of mass, at the height $h$ and the distance $b$ behind the front contact. The ground pushes up with $F_\mathrm{N,F}$ on the front wheel and $F_\mathrm{N,R}$ on the back wheel. The friction $F_\mathrm{f,F}$ on the front tyre points back. In the moving figure you set the deceleration, and the loads on the wheels change until the back wheel lifts.
 :::
 

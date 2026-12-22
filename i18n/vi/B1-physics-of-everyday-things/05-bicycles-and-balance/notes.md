@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/notes.md
-source_hash: "578edf4f"
+source_hash: "23b3ec8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,10 +26,15 @@ reviewed_by: ""
 ## Giới hạn của mô hình
 
 - **Cú đổ.** @eq:bik-fall và @eq:bik-fall-time cần góc nghiêng nhỏ và khối lượng dồn vào một điểm. Xe đứng yên, tay lái giữ thẳng, và lốp không trượt. Tới góc nghiêng $30°$, phép gần đúng góc nhỏ làm thời gian đổ sai chưa tới một phần trăm. Khối lượng trải rộng làm xe đổ chậm hơn vài phần trăm.
-- **Giữ thăng bằng bằng cách lái.** @eq:bik-turn-radius và @eq:bik-steer-lean coi trục lái là thẳng đứng, các góc là nhỏ và việc lái là chậm. Chúng bỏ qua khoảng vết, chuyển động quay của bánh xe và khối lượng của phuộc. @sec:bik-steering-geometry và phần thứ hai của chương sẽ đưa những điều này vào. Quy tắc hai vết bánh đúng tới một phần nhỏ của $w$ khi góc lái nhỏ.
+- **Giữ thăng bằng bằng cách lái.** @eq:bik-turn-radius và @eq:bik-steer-lean coi trục lái là thẳng đứng, các góc là nhỏ và việc lái là chậm. Chúng bỏ qua khoảng vết, chuyển động quay của bánh xe và khối lượng của phuộc. @sec:bik-steering-geometry và @sec:bik-self-stability đưa những điều này vào. Quy tắc hai vết bánh đúng tới một phần nhỏ của $w$ khi góc lái nhỏ.
 - **Rẽ đều.** @eq:bik-lean cần khúc rẽ đều trên mặt phẳng, lốp mỏng và $R$ lớn hơn nhiều so với $h$. Nó cho góc nghiêng của đường nối tới khối tâm chung, không phải góc nghiêng của khung. Nó bỏ qua các mômen lực do bánh xe quay. Lốp rộng cần nghiêng thêm một chút.
 - **Ma sát.** @eq:bik-lean-limit và @eq:bik-min-radius lấy cùng một hệ số ma sát nghỉ cho cả hai bánh, không phanh và không đạp mạnh. Giá trị $0{,}8$ là giá trị mô hình cho nhựa đường khô; mặt đường ướt, bẩn hay mòn cho giá trị nhỏ hơn. Bàn đạp hay khung xe có thể chạm đất trước.
 - **Khoảng vết.** @eq:bik-trail và @eq:bik-normal-trail đúng với lốp mỏng, khi xe thẳng đứng và bánh hướng thẳng về phía trước. @eq:bik-steer-torque cũng cần bánh hướng thẳng, và bỏ qua mômen do trọng lượng của phuộc và tay lái. Để các mômen triệt tiêu nhau khi rẽ đều, ma sát phải chia cho hai bánh theo tỉ lệ tải trọng.
+- **Tự ổn định.** @eq:bik-benchmark và @eq:bik-eigen đúng với góc nghiêng và góc lái nhỏ ở tốc độ không đổi. Chúng cần bánh xe mỏng lăn không trượt, các bộ phận cứng, người lái cứng và không đặt tay lên tay lái. Tốc độ dao động lắc và tốc độ lật nghiêng thuộc về các con số của xe đạp chuẩn; xe khác có tốc độ khác. Lốp thật và người lái cử động làm thay đổi khoảng tốc độ này.
+- **Con quay hồi chuyển.** Mômen $L\dot\phi$ coi bánh trước là đĩa mỏng quay với $v/r$. Nó bỏ qua chuyển động quay của bánh sau và việc cả xe quay khi đi trên đường cong.
+- **Công suất.** @eq:bik-power đúng trên đường bằng, không có gió, ở tốc độ đều. Nó bỏ qua ma sát trong xích và ổ bi, vài phần trăm của $P$. Các giá trị $C_\mathrm{rr}$ và $C_\mathrm{D}A$ là giá trị mô hình; giá trị thật phụ thuộc vào lốp, mặt đường, người đi xe và quần áo. Gió, dốc hay sự thay đổi tốc độ thêm vào một số hạng.
+- **Phanh.** @eq:bik-rear-load và @eq:bik-brake-limit cần mặt đường bằng, xe đạp cứng, người lái không cử động và gia tốc hãm không đổi. Lốp trước không được trượt, nên $\mu_s$ phải lớn hơn $b/h$. Người lái lùi ra sau trên yên làm tăng $b$, giảm $h$, và phanh được mạnh hơn.
+- **Bài thực hành.** @eq:bik-weave-rate lấy cùng một tốc độ cho hai đỉnh, nhưng xe chậm lại giữa hai đỉnh. Đỉnh thứ nhất vẫn chứa một phần của các chuyển động khác. Bản ghi mẫu là mô phỏng với xe đạp chuẩn, vốn mang một người lái cứng, nên các tốc độ của nó không phải của xe đạp không người lái.
 
 ## Ứng dụng ngày nay
 
@@ -44,9 +49,10 @@ reviewed_by: ""
 2. Vì sao xe đạp khó giữ thăng bằng ở tốc độ đi bộ mà dễ ở $\qty{20}{km/h}$? Hãy dùng góc lái giữ nguyên góc nghiêng, $\const{g}w\phi/v^2$.
 3. Nhiều người nói họ rẽ bằng cách nghiêng người chứ không bằng cách lái. Theo @sec:bik-turning, họ đã làm gì mà không biết?
 4. Hãy nhìn phuộc trước của chiếc xe đạp gần bạn. Trục bánh có nằm trước trục lái không? Hãy ước lượng góc cổ lái, độ lệch phuộc, rồi khoảng vết.
+5. Nhiều người trả nhiều tiền cho xe đạp nhẹ hơn. Trên đường bằng ở $\qty{25}{km/h}$, xe nhẹ hơn làm thay đổi phần nào của @eq:bik-power, và thay đổi bao nhiêu? Còn khi leo dốc dài thì sao?
 
 Làm cho bạn xem: đi bộ cạnh chiếc xe đạp và chỉ giữ nó ở yên xe. Vừa đi vừa nghiêng xe nhẹ sang một bên, và bảo bạn mình nhìn bánh trước. Bánh trước quay vào phía nghiêng, và xe rẽ về phía đó. Rồi hãy giải thích bằng @eq:bik-steer-torque.
 
 ## Đi tiếp đến đâu
 
-Khi nào xe đạp không người lái tự đứng vững? Phần thứ hai của chương này sẽ tìm câu trả lời. Nó hỏi chuyển động quay của bánh trước và khoảng vết góp phần gì, và gặp chiếc xe đạp không có cả hai. Chuyển động quay của bánh xe dùng mômen động lượng và tuế sai ở chương 9 của M1 (@eq:precession-rate). Phần thứ hai cũng tìm công suất để chạy ở một tốc độ, và cú dừng gấp nhất trước khi xe lật qua bánh trước. Bài thực hành đẩy chiếc xe không người lái ở năm tốc độ. Về sau, ma sát của @sec:bik-turning trở lại trong chương 12. Ở đó nó quyết định quãng đường dừng của ô tô hay xe máy trên đường khô và đường ướt.
+Xe đạp đứng vững vì nó lái các điểm tiếp xúc trở lại dưới khối tâm. Người lái làm việc đó có chủ ý, và ở những tốc độ thích hợp xe tự làm được nhờ khoảng vết, chuyển động quay của bánh trước và vị trí các khối lượng. Công suất và phanh ở @sec:bik-power-and-braking sẽ trở lại ở phần sau của tập này. Ở Chương 12, ma sát của @sec:bik-turning và cú dừng gấp nhất quyết định quãng đường phanh của ô tô hay xe máy trên đường khô và đường ướt. Lực cản không khí lên người đi xe chính là lực cản của M1, và cùng định luật $v^3$ đó quyết định công suất của ô tô ở tốc độ cao. Các giá trị riêng của @eq:bik-eigen là phương pháp kĩ sư dùng cho mọi hệ có thể dao động, từ cây cầu trong gió tới việc điều khiển máy bay.
