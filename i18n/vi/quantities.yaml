@@ -544,6 +544,23 @@ number of a level of hydrogen: số thứ tự của một mức của hiđrô
 mass fraction of hydrogen: tỉ lệ khối lượng của hiđrô
 mass fraction of helium: tỉ lệ khối lượng của heli
 mass fraction of the elements heavier than helium: tỉ lệ khối lượng của các nguyên tố nặng hơn heli
+# A1 chapter 5, sections 01 and 02 (part A)
+order of a grating spectrum: bậc của phổ cách tử
+number of lit lines of a grating: số vạch được chiếu sáng của cách tử
+resolving power of a grating: năng suất phân giải của cách tử
+difference of phase between the waves from neighbouring lines of a grating: độ lệch pha giữa các sóng từ hai vạch kề nhau của cách tử
+angle of a diffracted beam from the straight beam: góc của một chùm nhiễu xạ so với chùm đi thẳng
+focal length of the camera of a spectrograph: tiêu cự của buồng ảnh của máy chụp phổ
+Planck constant: hằng số Planck
+number hc/(lambda k_B T): số hc/(lambda k_B T)
+'function x^5/(e^x - 1) of the derivation of Wien''s law': hàm x^5/(e^x - 1) trong cách suy ra định luật Wien
+power that each square metre of a black body sends out: công suất mà mỗi mét vuông của vật đen phát ra
+Stefan-Boltzmann constant: hằng số Stefan-Boltzmann
+Wien displacement constant: hằng số dịch chuyển Wien
+spectral radiance, the power per unit area, unit wavelength and unit solid angle: độ chói phổ, công suất trên một đơn vị diện tích, một đơn vị bước sóng và một đơn vị góc khối
+wavelength of the peak of a black-body spectrum: bước sóng tại đỉnh của phổ vật đen
+smallest difference of wavelength that a grating separates: hiệu bước sóng nhỏ nhất mà cách tử tách được
+angle that the Sun spans: góc mà Mặt Trời chắn
 # A1 chapter 6, sections 05 and 07 (part C)
 absolute magnitude in the band X: cấp sao tuyệt đối trong dải X
 absolute magnitude in the band V: cấp sao tuyệt đối trong dải V

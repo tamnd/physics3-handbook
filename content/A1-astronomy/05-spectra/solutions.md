@@ -4,6 +4,22 @@ title: Solutions
 
 ## Check yourself
 
+::: answer chk:spc-prism-grating
+1. A prism bends violet light most. A grating sends red light farthest from the straight beam, since in each order the angle grows with the wavelength.
+2. The spacing is $d = (1/300)\,\mathrm{mm} = \qty{3333}{nm}$, so $\sin\theta = \qty{500}{nm}/\qty{3333}{nm} = 0.1500$ and $\theta = \qty{8.63}{°}$.
+3. The angle is the same where $m\lambda$ is the same: $3\lambda = 2 \times \qty{650}{nm} = \qty{1300}{nm}$, so $\lambda = \qty{433.3}{nm}$, violet.
+4. The pair needs $R = 274.5$. In the second order $R = 2N$, so $N = 137.25$, and at least 138 lines must be lit.
+5. The slit lets through the light of one star and cuts out the light of its neighbours, whose spectra would fall on top of it. Each wavelength makes an image of the slit, so a narrow slit also gives sharp lines.
+:::
+
+::: answer chk:spc-blackbody
+1. The yellow-white one.
+2. $T = \const{b}/\qty{1.0e-6}{m} = \qty{2.9e3}{K}$.
+3. The power from each square metre grows $2^4 = 16$ times, and the wavelength of the peak halves.
+4. No. The peak of Rigel lies near $\qty{240}{nm}$, in the ultraviolet, which the air absorbs. Only a telescope above the air can measure it.
+5. The highest point of the measured spectrum sits where the dark lines and the layers of the Sun change the curve most; Wien's law turns it into $\qty{6432}{K}$, far from the truth. The total power is a sum over all wavelengths, and the effective temperature is defined by it.
+:::
+
 ::: answer chk:spc-lines
 1. The neon tube gives an emission spectrum, bright lines on a dark background, most of them red. The hot filament is a hot dense body and gives a continuous spectrum.
 2. At the wavelengths of the bright lines of sodium, the yellow pair at $\qty{589.0}{nm}$ and $\qty{589.6}{nm}$.
@@ -27,6 +43,70 @@ title: Solutions
 :::
 
 ## Problems
+
+::: answer exr:spc-newton-band
+(a) About $\qty{31}{′}$, close to the angle of the Sun. (b) $\qty{2.31}{°}$. (c) About 5.
+:::
+
+::: solution exr:spc-newton-band
+(a) Each point of the hole sends a cone of light as wide as the angle $\alpha$ of the Sun. On the wall, 264 inches away, the image of one colour is the hole widened by $264\alpha$: $2.625 = 0.25 + 264\alpha$, with all lengths in inches. So $\alpha = 2.375/264 = \qty{0.008996}{rad}$. In minutes of arc this is $0.008996 \times (180/\pi) \times 60 = \qty{30.9}{′}$, about $\qty{31}{′}$. Over the year the Sun spans $\qty{31.4}{′}$ to $\qty{32.5}{′}$, a little more than half a degree, so the breadth of the band is the width of the Sun's image and nothing more. (b) The round image of violet light is centred half a breadth from one end, and that of red light half a breadth from the other. Their centres are $13.25 - 2.625 = 10.625$ inches apart. Seen from the prism this is $10.625/264 = \qty{0.04025}{rad}$, or $\qty{2.31}{°}$. (c) $13.25/2.625 = 5.05$, the "about five times" of Newton.
+:::
+
+::: answer exr:spc-grating-angles
+(a) $\qty{404.5}{nm}$, $\qty{435.9}{nm}$, $\qty{546.2}{nm}$, $\qty{809.3}{nm}$, $\qty{871.7}{nm}$ and $\qty{1092.2}{nm}$. (b) Halved, the last three give $\qty{404.7}{nm}$, $\qty{435.9}{nm}$ and $\qty{546.1}{nm}$. (c) Mercury.
+:::
+
+::: solution exr:spc-grating-angles
+(a) The spacing is $d = (1/500)\,\mathrm{mm} = \qty{2000}{nm}$. With $m = 1$, @eq:spc-grating gives $\lambda = d\sin\theta$. For $\qty{11.67}{°}$, $\lambda = \qty{2000}{nm} \times 0.20225 = \qty{404.5}{nm}$. The same step gives $\qty{435.9}{nm}$ for $\qty{12.59}{°}$, $\qty{546.2}{nm}$ for $\qty{15.85}{°}$, $\qty{809.3}{nm}$ for $\qty{23.87}{°}$, $\qty{871.7}{nm}$ for $\qty{25.84}{°}$ and $\qty{1092.2}{nm}$ for $\qty{33.10}{°}$. (b) The last three are beyond $\qty{700}{nm}$, so the eye could not see them in the first order. In the second order $\lambda = d\sin\theta/2$, which gives $\qty{404.7}{nm}$, $\qty{435.9}{nm}$ and $\qty{546.1}{nm}$. These match the first three lines to within $\qty{0.2}{nm}$, and they have the same colours. (c) Lines at $\qty{405}{nm}$, $\qty{436}{nm}$ and $\qty{546}{nm}$ are the strong violet, blue and green lines of mercury in @fig:spc-element-strips. NIST gives $\qty{404.66}{nm}$, $\qty{435.83}{nm}$ and $\qty{546.07}{nm}$ in air [@kramida2026].
+:::
+
+::: answer exr:spc-echelle
+(a) The order 43, at $\qty{63.09}{°}$. (b) $R = 135\,880$, and $\Delta\lambda = \qty{0.00483}{nm}$. (c) $\qty{2.21}{km/s}$. (d) $\qty{641.36}{nm}$ in the order 44 and $\qty{671.90}{nm}$ in the order 42. The orders overlap, and a second element must pull them apart.
+:::
+
+::: hint exr:spc-echelle
+(a) The spacing is $d = (1/31.6)\,\mathrm{mm} = \qty{31646}{nm}$. Compute $d\sin\qty{63}{°}/\lambda$, which is close to a whole number, round it, and then find $\theta$ from @eq:spc-grating. (b) $100 \times 31.6 = 3160$ lines are lit; use @eq:spc-resolving-power. (c) The speed is $c/R$. (d) At one angle $m\lambda$ is the same in every order, so the order 44 sends $43/44$ of $\qty{656.279}{nm}$ there. How far apart are the orders, and what does a detector at one point receive?
+:::
+
+::: solution exr:spc-echelle
+(a) The spacing is $d = (1/31.6)\,\mathrm{mm} = \qty{31646}{nm}$. Near $\qty{63}{°}$, @eq:spc-grating gives $m = d\sin\theta/\lambda = \qty{31646}{nm} \times 0.8910/\qty{656.279}{nm} = 42.96$. The order must be a whole number, so it is 43, and $\sin\theta = 43 \times \qty{656.279}{nm}/\qty{31646}{nm} = 0.8917$, $\theta = \qty{63.09}{°}$. (b) The beam lights $N = 100 \times 31.6 = 3160$ lines. By @eq:spc-resolving-power, $R = mN = 43 \times 3160 = 135\,880$, and $\Delta\lambda = \lambda/R = \qty{656.279}{nm}/135\,880 = \qty{0.00483}{nm}$. A grating of 600 lines per millimetre in the first order, with the same $\qty{100}{mm}$ lit, gives only $R = 60\,000$. (c) $v = c\,\Delta\lambda/\lambda = c/R = \const{c}/135\,880 = \qty{2.21}{km/s}$. (d) At one angle $m\lambda$ is the same: $43 \times \qty{656.279}{nm} = \qty{28220.0}{nm}$. The order 44 sends $\qty{28220.0}{nm}/44 = \qty{641.36}{nm}$ to the same angle, and the order 42 sends $\qty{28220.0}{nm}/42 = \qty{671.90}{nm}$. The orders lie only about $\qty{15}{nm}$ apart, so light of many wavelengths falls on each point. A prism or a coarse grating turned at right angles moves each order sideways by a different amount, and the detector holds the spectrum as a stack of short rows, one for each order.
+:::
+
+::: answer exr:spc-three-curves
+(a) A near $\qty{320}{nm}$, B near $\qty{480}{nm}$, C near $\qty{720}{nm}$. (b) $\qty{9.1e3}{K}$, $\qty{6.0e3}{K}$ and $\qty{4.0e3}{K}$. (c) C reddish, B white, A bluish. (d) A, about 27 times as much; the scaled figure does not show it.
+:::
+
+::: solution exr:spc-three-curves
+(a) The tops of the curves lie near the grid lines: A at $\qty{320}{nm}$, B at $\qty{480}{nm}$ and C at $\qty{720}{nm}$, each to about $\qty{10}{nm}$. (b) By @eq:spc-wien, $T = b/\lambda_\mathrm{max}$. For A, $T = \const{b}/\qty{320e-9}{m} = \qty{9.1e3}{K}$. For B, $\const{b}/\qty{480e-9}{m} = \qty{6.0e3}{K}$, and for C, $\const{b}/\qty{720e-9}{m} = \qty{4.0e3}{K}$. (c) The curve of C rises across the visible band, so red dominates and C looks reddish, or orange. The curve of B is nearly flat across the band, so B looks white. The curve of A falls across the band, so A looks bluish. (d) By @eq:spc-stefan the power of a square metre grows as $T^4$. A, the hottest, sends out $(9.1/4.0)^4 = 27$ times as much as C. The figure cannot show this, because each curve is scaled to the same height; only the shape and the place of the peak remain.
+:::
+
+::: answer exr:spc-giant
+(a) Yes; both peak at $\qty{502}{nm}$. (b) The same, $\qty{6.294e7}{W}$ for each square metre. (c) 100 times. (d) $\qty{1.83e4}{K}$, with the peak near $\qty{158}{nm}$, in the ultraviolet.
+:::
+
+::: solution exr:spc-giant
+(a) For a black body the shape of the spectrum depends only on the temperature, not on the size. Both stars have the same temperature, so they have the same colour, and by @eq:spc-wien both peak at $\const{b}/\qty{5772}{K} = \qty{502}{nm}$. (b) By @eq:spc-stefan the power of a square metre depends only on $T$, so it is the same: $\qty{6.294e7}{W/m^2}$, as in @ex:spc-sun-power. (c) The luminosity is the power of a square metre times the area of its surface, which grows as the square of the radius. The area of the giant is $10^2 = 100$ times larger, so the giant is 100 times as luminous as the Sun. (d) With the same area as the Sun and 100 times the luminosity, each square metre must send out 100 times as much, so $T^4$ is 100 times larger. Then $T = \qty{5772}{K} \times 100^{1/4} = \qty{5772}{K} \times 3.162 = \qty{1.83e4}{K}$. Its peak is at $\const{b}/\qty{1.83e4}{K} = \qty{158}{nm}$, in the ultraviolet.
+:::
+
+::: answer exr:spc-sun-from-flux
+(a) $M = \qty{6.293e7}{W/m^2}$. (b) $\qty{5772}{K}$. (c) About $\qty{1.4}{K}$.
+:::
+
+::: solution exr:spc-sun-from-flux
+(a) No power is lost on the way, so the luminosity $L$ crosses both spheres: $L = 4\pi R_\odot^2 M = 4\pi\,\mathrm{au}^2 F$. Hence $M = F\,(\mathrm{au}/R_\odot)^2$. The ratio is $\const{au}/\const{R_sun} = 215.03$, its square is about $4.624 \times 10^4$, and $M = \qty{1361}{W/m^2} \times 4.624 \times 10^4 = \qty{6.293e7}{W/m^2}$. (b) By @eq:spc-stefan, $T = (M/\sigma)^{1/4} = (\qty{6.293e7}{W/m^2}/\const{sigma})^{1/4} = \qty{5772}{K}$. (c) $T$ grows as $F^{1/4}$. A small change of $F$ by the fraction 0.001 changes $T$ by a quarter of that fraction, 0.00025. That is $0.00025 \times \qty{5772}{K} = \qty{1.4}{K}$.
+:::
+
+::: answer exr:spc-stefan-program
+(a) The sum is $\qty{6.294e7}{W/m^2}$, equal to $\sigma T^4$ to better than one part in $10^5$. (b) 37 percent. (c) 6 percent. (d) See the hint.
+:::
+
+::: hint exr:spc-stefan-program
+In Python, compute $\pi B_\lambda$ at $\lambda = (i + 0.5)\,\qty{1}{nm}$ in metres, multiply by the width $\qty{1e-9}{m}$ and add over $i$. Compare the sums for strips of $\qty{1}{nm}$ and $\qty{10}{nm}$: if they agree, the step is fine enough. The curve beyond $\qty{100}{\mu m}$ and below $\qty{10}{nm}$ adds almost nothing at $\qty{5772}{K}$. (d) Compare where the peak of each curve lies, by @eq:spc-wien, with the visible band.
+:::
+
+::: solution exr:spc-stefan-program
+(a) With strips of $\qty{1}{nm}$ the sum is $\qty{6.294e7}{W/m^2}$, and $\sigma T^4 = \const{sigma} \times (\qty{5772}{K})^4 = \qty{6.294e7}{W/m^2}$. The two agree to better than one part in $10^5$. The parts of the curve beyond $\qty{100}{\mu m}$ and below $\qty{10}{nm}$ add less than one part in $10^6$ at this temperature. (b) The strips from $\qty{400}{nm}$ to $\qty{700}{nm}$ add up to 0.366 of the total, about 37 percent. (c) At $\qty{2800}{K}$ the same strips give 0.060 of the total, about 6 percent. (d) The peak of a filament at $\qty{2800}{K}$ lies at $\const{b}/\qty{2800}{K} = \qty{1.03}{\mu m}$, in the infrared. Most of its power leaves as infrared light that the eye cannot see, and only about 6 percent as visible light. The Sun puts its peak in the visible band and sends six times as large a fraction there. A hotter filament would do better, but it would melt or wear out faster.
+:::
 
 ::: answer exr:spc-paschen
 (a) $\qty{0.661}{eV}$. (b) $\qty{1875}{nm}$. (c) Yes. (d) No, it is in the infrared.

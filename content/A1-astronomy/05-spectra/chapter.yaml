@@ -1,14 +1,7 @@
 title: Spectra
 budget: 54
-# A1 chapter 5, sections 03 and 04 (part B)
-concepts: [emission-spectrum, absorption-spectrum, kirchhoffs-laws-of-spectra, balmer-series, fraunhofer-line]
-figures: [a1-05-kirchhoff-cases, a1-05-balmer-inverse, a1-05-photon-energy, a1-05-hydrogen-levels, a1-05-hydrogen-series, a1-05-element-strips, a1-05-exr-mystery-lamp, a1-05-exr-kirchhoff-cloud, a1-05-fraunhofer-solar, a1-05-sodium-helium, a1-05-sun-makeup]
+concepts: [spectroscope, continuous-spectrum, emission-spectrum, absorption-spectrum, kirchhoffs-laws-of-spectra, balmer-series, fraunhofer-line, radial-velocity, redshift]
+figures: [a1-05-opening, a1-05-predict, a1-05-newton-prism, a1-05-grating, a1-05-orders, a1-05-resolving, a1-05-spectrograph, a1-05-colour-temperature, a1-05-planck-linear, a1-05-planck-log, a1-05-wien-line, a1-05-stefan, a1-05-sun-am0, a1-05-exr-newton-band, a1-05-exr-grating-angles, a1-05-exr-three-curves, a1-05-kirchhoff-cases, a1-05-balmer-inverse, a1-05-photon-energy, a1-05-hydrogen-levels, a1-05-hydrogen-series, a1-05-element-strips, a1-05-exr-mystery-lamp, a1-05-exr-kirchhoff-cloud, a1-05-fraunhofer-solar, a1-05-sodium-helium, a1-05-sun-makeup, a1-05-doppler-crests, a1-05-doppler-lines, a1-05-redshift-comb, a1-05-shift-scale, a1-05-sun-rotation, a1-05-exr-earth-orbit, a1-05-exr-binary, a1-05-lab-setup, a1-05-lab-mercury, a1-05-lab-fit, a1-05-lab-lamps, a1-05-exr-lab-helium, a1-05-mis-line-depth, a1-05-mis-doppler-colour]
 sims: []
-data: [nist-h-lines, nist-hg-lines, nist-lines, solar-spectrum]
-sources: [kirchhoff1860b, kirchhoff1861, kirchhoff1860, fraknoi2022, kramida2026, balmer1885, bohr1913, wollaston1802, fraunhofer1817, kurucz2005, launay2021, lockyer1868, jensen2004, ramsay1895, asplund2021, carroll2007]
-# A1 chapter 5, section 06 (part D), as comments, since a second set of the keys would replace part B lists; the lead merges them
-# concepts: []
-# figures: [a1-05-lab-setup, a1-05-lab-mercury, a1-05-lab-fit, a1-05-lab-lamps, a1-05-exr-lab-helium]
-# sims: []
-# data: [nist-hg-lines, nist-lines, solar-spectrum]
-# sources: [kramida2026, kurucz2005, nijdam2022, taylor1997, jcgm2008gum]
+data: [nist-hg-lines, nist-h-lines, nist-lines, solar-am0, solar-spectrum]
+sources: [newton1672, kramida2026, kirchhoff1860, planck1901, kragh2000, wien1893, stefan1879, boltzmann1884, hoffleit1991, levesque2005, przybilla2006, kopp2011, prsa2016, astm2000, fixsen1996, mayor1995, fraknoi2022, carroll2007, kirchhoff1860b, kirchhoff1861, balmer1885, bohr1913, wollaston1802, fraunhofer1817, kurucz2005, launay2021, lockyer1868, jensen2004, ramsay1895, asplund2021, hearnshaw2010, huggins1868, doppler1842, vallenari2023, nijdam2022, taylor1997, jcgm2008gum]

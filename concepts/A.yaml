@@ -371,9 +371,11 @@
 - id: continuous-spectrum
   term:
     en: continuous spectrum
+    vi: quang phổ liên tục
   forms:
     en: [continuous spectra]
-  home: A1/05-spectra
+    vi: [các quang phổ liên tục]
+  home: A1/05-spectra/02-spc-blackbody
   prerequisites: [spectrum]
 - id: emission-spectrum
   term:
@@ -402,9 +404,11 @@
 - id: spectroscope
   term:
     en: spectroscope
+    vi: kính quang phổ
   forms:
     en: [spectroscopes]
-  home: A1/05-spectra
+    vi: [các kính quang phổ]
+  home: A1/05-spectra/01-spc-prism-grating
   prerequisites: [diffraction]
 - id: fraunhofer-line
   term:

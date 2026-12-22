@@ -3287,6 +3287,46 @@ entries:
     home: A1
     source: university textbooks
     note: the part of the mass of a body that one element, or a group of elements, makes up
+  # A1 chapter 5, sections 01 and 02 (part A)
+  - en: spectroscope
+    vi: kính quang phổ
+    home: A1
+    source: university textbooks
+    note: an instrument for looking at a spectrum with the eye
+  - en: spectrograph
+    vi: máy chụp phổ
+    home: A1
+    source: university textbooks
+    note: a spectroscope that records the spectrum on a detector; máy quang phổ ghi is also in use
+  - en: prism
+    vi: lăng kính
+    home: A1
+    source: university textbooks
+  - en: collimator
+    vi: ống chuẩn trực
+    home: A1
+    source: university textbooks
+    note: the lens or mirror that makes the light from the slit of a spectrograph parallel
+  - en: resolving power
+    vi: năng suất phân giải
+    home: A1
+    source: university textbooks
+    note: of a grating, R = lambda / delta lambda = m N
+  - en: echelle
+    vi: cách tử echelle
+    home: A1
+    source: university textbooks
+    note: a coarse grating used at large angles in high orders
+  - en: continuous spectrum
+    vi: quang phổ liên tục
+    home: A1
+    source: university textbooks
+    note: a spectrum with no gaps from one colour to the next
+  - en: effective temperature
+    vi: nhiệt độ hiệu dụng
+    home: A1
+    source: university textbooks
+    note: the temperature of the black body that sends out the same power from each square metre
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
