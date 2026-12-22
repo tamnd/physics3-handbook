@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F4 "Mathematical Methods for Physics II" (en, vi) (#667): the plan `docs/plan/volumes/F4.md` (13 chapters in four parts, with budgets, figures, labs, sources and Lean targets), the volume skeleton (volume.yaml, front and back matter, the chapter graph) and chapter 1, "Analytic functions", part 1: functions as maps ($z^2$, $1/z$, $e^z$, the branch cut of $\ln z$ and the two branches of $\sqrt{z}$), the complex derivative with the Cauchy-Riemann equations and the turn and stretch of a small square, and harmonic pairs with the complex potential of a line charge and of a pair of line charges, with 15 figures, exercises and solutions.
+
 ## [0.1.9] - 2026-12-22
 
 ### Added
