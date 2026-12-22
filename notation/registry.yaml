@@ -361,6 +361,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the distance to an object; in an exercise, the diameter of the exit pupil
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1212,6 +1215,7 @@ symbols:
   - latex: 'A_X'
     macro: 'A_X'
     meaning: the dimming by dust in the band $X$, in magnitudes
+    volume: A1
   # A1 chapter 6, sections 03 and 04 (part B)
   - latex: 'v_\mathrm{t}'
     macro: 'v_\mathrm{t}'
@@ -1388,6 +1392,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the mass attenuation coefficient of the air
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the constant of aberration, v over c
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -1661,6 +1668,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the Wien displacement constant
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: 'the baseline of a parallax: 1 au for a star, or the distance between the eyes'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1939,6 +1949,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the speed in units of c, v/c
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the ecliptic latitude of a star
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -2953,4 +2966,10 @@ symbols:
   - latex: '\theta_\mathrm{w}'
     macro: '\theta_\mathrm{w}'
     meaning: the field of view of a camera across the width of a photo
+    volume: A1
+  # A1 chapter 6, sections 01 and 02 and index (part A)
+  - latex: '\varpi'
+    macro: '\varpi'
+    meaning: the parallax of a star
+    concept: parallax
     volume: A1

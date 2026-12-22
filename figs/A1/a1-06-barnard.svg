@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.28pt" height="179.78pt" viewBox="0 0 168.28 179.78">
 <!-- figure a1-06-barnard from figs/A1/a1-06-barnard.py, function barnard; fig:dst-barnard -->
-<metadata id="m3-figure">{"name": "a1-06-barnard", "source": "figs/A1/a1-06-barnard.py", "function": "barnard", "labels": ["fig:dst-barnard"], "sha256": "eef6156b6de027d2596c4cb18bd22cc20c682bef75705836e68dba885fe1576f", "alt": "A square patch of sky 6 arcminutes on a side, north up and east to the left, with about a hundred faint stars as black dots of different sizes, scattered at random. Five red dots in a nearly vertical line, about 0.9 arcminutes apart, mark Barnard's star in 2006, 2011, 2016, 2021 and 2026, moving up the field, a little to the right. Over the 20 years it moves about 3.5 arcminutes, while the other stars stay in place."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-barnard", "source": "figs/A1/a1-06-barnard.py", "function": "barnard", "labels": ["fig:dst-barnard"], "sha256": "2dedb1c8dff2ace20e34345e10193b83384071a5fc901aa897fb25466e58b8a4", "alt": "A square patch of sky 6 arcminutes on a side, north up and east to the left, with about a hundred faint stars as black dots of different sizes, scattered at random. Five red dots in a nearly vertical line, about 0.9 arcminutes apart, mark Barnard's star in 2006, 2011, 2016, 2021 and 2026, moving up the field, a little to the right. Over the 20 years it moves about 3.5 arcminutes, while the other stars stay in place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

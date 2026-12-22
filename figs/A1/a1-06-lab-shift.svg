@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.32pt" height="173.66pt" viewBox="0 0 301.32 173.66">
 <!-- figure a1-06-lab-shift from figs/A1/a1-06-lab-shift.py, function lab_shift; fig:dst-lab-shift -->
-<metadata id="m3-figure">{"name": "a1-06-lab-shift", "source": "figs/A1/a1-06-lab-shift.py", "function": "lab_shift", "labels": ["fig:dst-lab-shift"], "sha256": "aa953e00585f1fd9fc3d671deecda6343147ac8ada9674cec9e32cfdbc558baf", "alt": "Simulated photos, not real ones: two strips of a pair of photos of a tower in front of a far hill, the photo from end A above the photo from end B, on a scale of pixels from 1780 to 2120. In the photo from A the notch of the hill is at pixel 1862 and the tower at 2017, 155 pixels to the right. In the photo from B the notch is at 1935 and the tower at 2043, 108 pixels to the right. The shift of the tower against the hill is 155 minus 108, 47 pixels."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-lab-shift", "source": "figs/A1/a1-06-lab-shift.py", "function": "lab_shift", "labels": ["fig:dst-lab-shift"], "sha256": "b5b9d519a85071650ea2d9f13e2418567f3978b0b484f89ce090fc393e516f2b", "alt": "Simulated photos, not real ones: two strips of a pair of photos of a tower in front of a far hill, the photo from end A above the photo from end B, on a scale of pixels from 1780 to 2120. In the photo from A the notch of the hill is at pixel 1862 and the tower at 2017, 155 pixels to the right. In the photo from B the notch is at 1935 and the tower at 2043, 108 pixels to the right. The shift of the tower against the hill is 155 minus 108, 47 pixels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

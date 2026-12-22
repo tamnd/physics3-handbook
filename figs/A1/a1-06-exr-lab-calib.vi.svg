@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.4pt" height="156.92pt" viewBox="0 0 297.4 156.92">
 <!-- figure a1-06-exr-lab-calib from figs/A1/a1-06-exr-lab-calib.py, function exr_lab_calib; fig:dst-exr-lab-calib -->
-<metadata id="m3-figure">{"name": "a1-06-exr-lab-calib", "source": "figs/A1/a1-06-exr-lab-calib.py", "function": "exr_lab_calib", "labels": ["fig:dst-exr-lab-calib"], "sha256": "aed2d054d64536eef7e46d3b37615e3555f27ff24999e6141bb7a8a91373f162", "sidecar": "e8d3bf5bf02c5a5181fe42982589e72c179aefd08026b6b2c9aafcdb9e41f778", "alt": "A graph of a simulated record, not a measurement: the pixels between the posts of a football goal in a photo, against the width of the goal divided by its distance, for six photos from 14 to 34 metres. The six dots rise from 679 pixels at 0.215 to 1645 pixels at 0.523, on a straight line that points back to the origin."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-exr-lab-calib", "source": "figs/A1/a1-06-exr-lab-calib.py", "function": "exr_lab_calib", "labels": ["fig:dst-exr-lab-calib"], "sha256": "18b47639f45c7589e896760c1ec0b2dfb82978175cf8329f2178756b5fd0b489", "sidecar": "e8d3bf5bf02c5a5181fe42982589e72c179aefd08026b6b2c9aafcdb9e41f778", "alt": "A graph of a simulated record, not a measurement: the pixels between the posts of a football goal in a photo, against the width of the goal divided by its distance, for six photos from 14 to 34 metres. The six dots rise from 679 pixels at 0.215 to 1645 pixels at 0.523, on a straight line that points back to the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

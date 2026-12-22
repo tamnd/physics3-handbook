@@ -8,4 +8,4 @@ year: 2021
 pages: "A201"
 doi: 10.1051/0004-6361/202140985
 open: true
-note: The census of the stars, white dwarfs, brown dwarfs and planets within 10 parsecs of the Sun, 540 objects in 339 systems, with parallaxes mostly from Gaia EDR3. CDS catalogue J/A+A/650/A201, which data/A1/nearby-stars fetches in its version of August 2023.
+note: The census of the stars, white dwarfs, brown dwarfs and planets within 10 parsecs of the Sun, 540 objects in 339 systems, with parallaxes mostly from Gaia EDR3; 375 stars, 20 of them white dwarfs, 85 brown dwarfs and 77 exoplanets. About 61 percent of the stars and brown dwarfs are M stars. CDS catalogue J/A+A/650/A201, which data/A1/nearby-stars fetches in its version of August 2023.

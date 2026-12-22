@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.26pt" height="153.71pt" viewBox="0 0 302.26 153.71">
 <!-- figure a1-06-lab-scale from figs/A1/a1-06-lab-scale.py, function lab_scale; fig:dst-lab-scale -->
-<metadata id="m3-figure">{"name": "a1-06-lab-scale", "source": "figs/A1/a1-06-lab-scale.py", "function": "lab_scale", "labels": ["fig:dst-lab-scale"], "sha256": "966d035a20a337fe2a590f73bc61ea6f32235eacb33e6b1621d081d232eadad0", "alt": "A drawing and a simulated photo, not a real one. On the left, seen from above, a phone faces a wall 15.00 metres away; two marks on the wall are 2.000 metres apart, and lines from the phone to the marks make a small angle. On the right, a strip of the photo of the wall on a scale of pixels: the left mark is at pixel 1801 and the right mark at pixel 2200, 399 pixels apart."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-lab-scale", "source": "figs/A1/a1-06-lab-scale.py", "function": "lab_scale", "labels": ["fig:dst-lab-scale"], "sha256": "6fc731b049f0ec51b977fa9e4f52e87cf8d4558831a66a05c0b956a98f9fdf21", "alt": "A drawing and a simulated photo, not a real one. On the left, seen from above, a phone faces a wall 15.00 metres away; two marks on the wall are 2.000 metres apart, and lines from the phone to the marks make a small angle. On the right, a strip of the photo of the wall on a scale of pixels: the left mark is at pixel 1801 and the right mark at pixel 2200, 399 pixels apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.79pt" height="256.07pt" viewBox="0 0 336.79 256.07">
 <!-- figure a1-06-hyades-sky from figs/A1/a1-06-hyades-sky.py, function hyades_sky; fig:dst-hyades-sky -->
-<metadata id="m3-figure">{"name": "a1-06-hyades-sky", "source": "figs/A1/a1-06-hyades-sky.py", "function": "hyades_sky", "labels": ["fig:dst-hyades-sky"], "sha256": "a2c30cb0e823a346785cc6197c3e283f9ec30c9c7e2f4ac004db077321921dc8", "alt": "A map of the sky, north up and east to the left, about 50 degrees wide. On the right, the Hyades: about 500 dots, crowded in the middle and thinning out over some 30 degrees. Accent arrows on the brighter stars all point to the lower left, and dashed lines continued from eight of them meet at one point on the far left, marked with a cross: the convergent point, about 30 degrees from the centre of the cluster."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-hyades-sky", "source": "figs/A1/a1-06-hyades-sky.py", "function": "hyades_sky", "labels": ["fig:dst-hyades-sky"], "sha256": "dbc216248acfb4eef2d84e07add85ac8b72ac5222b7379c157cebe32aa37333c", "alt": "A map of the sky, north up and east to the left, about 50 degrees wide. On the right, the Hyades: about 500 dots, crowded in the middle and thinning out over some 30 degrees. Accent arrows on the brighter stars all point to the lower left, and dashed lines continued from eight of them meet at one point on the far left, marked with a cross: the convergent point, about 30 degrees from the centre of the cluster."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

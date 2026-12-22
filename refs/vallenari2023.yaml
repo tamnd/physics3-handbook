@@ -8,4 +8,4 @@ year: 2023
 pages: "A1"
 doi: 10.1051/0004-6361/202243940
 open: true
-note: The summary of Gaia DR3. Its astrometry and photometry are those of EDR3, from 34 months of data, and it adds more than 33 million radial velocities. A1 Chapter 6 takes the parallaxes, the proper motions and the radial velocities of the Hyades, of Barnard's star and of 61 Cygni from it, through the data set gaia-dr3-hyades.
+note: The summary of Gaia DR3, with 1.81 billion sources and the parallaxes of 1.47 billion of them, and the terms of use. Its astrometry and photometry are those of EDR3, from 34 months of data, and it adds more than 33 million radial velocities. A1 Chapter 6 takes from it the parallaxes, the proper motions and the radial velocities of the Hyades, of Barnard's star and of 61 Cygni (data set gaia-dr3-hyades), and the counts of the data set gaia-dr3-sky-counts.

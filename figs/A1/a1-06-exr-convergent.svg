@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.99pt" height="118.28pt" viewBox="0 0 289.99 118.28">
 <!-- figure a1-06-exr-convergent from figs/A1/a1-06-exr-convergent.py, function exr_convergent; fig:dst-exr-convergent -->
-<metadata id="m3-figure">{"name": "a1-06-exr-convergent", "source": "figs/A1/a1-06-exr-convergent.py", "function": "exr_convergent", "labels": ["fig:dst-exr-convergent"], "sha256": "a2046dbd570ad739bffd4643e604ff238a7abdf73a3255407087f5b805c02c6c", "alt": "A drawing, not to scale. The Sun is at the left. A line of sight runs right to a star of a cluster. A second dashed line from the Sun, at the angle theta above the first, points to the convergent point. At the star, an accent arrow v points parallel to that dashed line, at the same angle theta above the line of sight. It splits into v_r along the line of sight and v_t across it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-exr-convergent", "source": "figs/A1/a1-06-exr-convergent.py", "function": "exr_convergent", "labels": ["fig:dst-exr-convergent"], "sha256": "1cb923696a58a0d162f80b57d1b28c44202b568aecfba84ef4c7d2ed38b04d4e", "alt": "A drawing, not to scale. The Sun is at the left. A line of sight runs right to a star of a cluster. A second dashed line from the Sun, at the angle theta above the first, points to the convergent point. At the star, an accent arrow v points parallel to that dashed line, at the same angle theta above the line of sight. It splits into v_r along the line of sight and v_t across it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

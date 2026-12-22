@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.47pt" height="185.71pt" viewBox="0 0 299.47 185.71">
 <!-- figure a1-06-exr-sun-limit from figs/A1/a1-06-exr-sun-limit.py, function sun_limit; fig:dst-exr-sun-limit -->
-<metadata id="m3-figure">{"name": "a1-06-exr-sun-limit", "source": "figs/A1/a1-06-exr-sun-limit.py", "function": "sun_limit", "labels": ["fig:dst-exr-sun-limit"], "sha256": "7af647dfcb8b4204456de314df0d548fca784ce006cf09402e32584b74def974", "sidecar": "98eef5214046515757b742da559179dc2b6755b73971ba7450a3b828a587fea1", "alt": "A graph of the apparent magnitude the Sun would have, from minus 3 to 16 with the fainter values up, against the distance on a log scale from 0.1 to 1000 parsecs. A straight rising line gives 4.81 at 10 parsecs. A dashed level line marks magnitude 6, the limit of the eye. Two dotted upright lines mark the distances of Proxima Centauri and of Deneb."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-exr-sun-limit", "source": "figs/A1/a1-06-exr-sun-limit.py", "function": "sun_limit", "labels": ["fig:dst-exr-sun-limit"], "sha256": "7d4c58e246b78e19a366f7f0d26a988491307d58d30c0270837e2167ee25e39d", "sidecar": "98eef5214046515757b742da559179dc2b6755b73971ba7450a3b828a587fea1", "alt": "A graph of the apparent magnitude the Sun would have, from minus 3 to 16 with the fainter values up, against the distance on a log scale from 0.1 to 1000 parsecs. A straight rising line gives 4.81 at 10 parsecs. A dashed level line marks magnitude 6, the limit of the eye. Two dotted upright lines mark the distances of Proxima Centauri and of Deneb."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

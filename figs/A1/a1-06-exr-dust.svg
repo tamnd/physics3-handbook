@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.47pt" height="186.14pt" viewBox="0 0 299.47 186.14">
 <!-- figure a1-06-exr-dust from figs/A1/a1-06-exr-dust.py, function dust; fig:dst-exr-dust -->
-<metadata id="m3-figure">{"name": "a1-06-exr-dust", "source": "figs/A1/a1-06-exr-dust.py", "function": "dust", "labels": ["fig:dst-exr-dust"], "sha256": "96cf981dadf04d0531dd6b8641676a836d46752cd5fef5d784c019e364ba92ff", "alt": "A graph of apparent minus absolute magnitude, from 4 to 14, against distance on a log scale from 100 to 2000 parsecs. A solid line, space with no dust, rises from 5 at 100 parsecs to 11.5 at 2000 parsecs. A dashed curve, dust that dims by 1 magnitude per kiloparsec, starts a little above it and bends further up. A level line at 10 meets the dashed curve at 718 parsecs and the solid line at 1000 parsecs; dotted lines drop from the two crossings to the distance axis."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-exr-dust", "source": "figs/A1/a1-06-exr-dust.py", "function": "dust", "labels": ["fig:dst-exr-dust"], "sha256": "861f69e38337f2df0f838fac289f4a9e8f4d8bb2255f2b6d7367725fbef34124", "alt": "A graph of apparent minus absolute magnitude, from 4 to 14, against distance on a log scale from 100 to 2000 parsecs. A solid line, space with no dust, rises from 5 at 100 parsecs to 11.5 at 2000 parsecs. A dashed curve, dust that dims by 1 magnitude per kiloparsec, starts a little above it and bends further up. A level line at 10 meets the dashed curve at 718 parsecs and the solid line at 1000 parsecs; dotted lines drop from the two crossings to the distance axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

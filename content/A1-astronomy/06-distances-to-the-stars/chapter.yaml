@@ -1,8 +1,7 @@
 title: Distances to the stars
 budget: 48
-# A1 chapter 6, section 06 (part D)
-concepts: []
-figures: [a1-06-lab-setup, a1-06-lab-shift, a1-06-lab-scale, a1-06-lab-readers, a1-06-exr-lab-calib]
+concepts: [parallax, parsec, light-year, proper-motion, tangential-velocity, space-velocity, absolute-magnitude, distance-modulus]
+figures: [a1-06-opening, a1-06-predict, a1-06-thumb, a1-06-parallax-triangle, a1-06-parallax-ellipse, a1-06-aberration, a1-06-bessel-61cyg, a1-06-parsec-triangle, a1-06-census, a1-06-exr-ellipse, a1-06-exr-mars, a1-06-gaia-scan, a1-06-gaia-precision, a1-06-inverse-bias, a1-06-hyades-hist, a1-06-barnard, a1-06-velocity-triangle, a1-06-hyades-sky, a1-06-exr-hyades-data, a1-06-exr-barnard-path, a1-06-exr-convergent, a1-06-modulus, a1-06-neighbourhood, a1-06-absolute-apparent, a1-06-mis-constellations, a1-06-exr-sun-limit, a1-06-exr-antares, a1-06-exr-dust, a1-06-lab-setup, a1-06-lab-shift, a1-06-lab-scale, a1-06-lab-readers, a1-06-exr-lab-calib]
 sims: []
-data: []
-sources: [fraknoi2022, szeliski2022, zhang2000, taylor1997, jcgm2008gum]
+data: [gaia-dr3-sky-counts, gaia-dr3-hyades, nearby-stars]
+sources: [vallenari2023, prusti2016, heath1913, hog2011, hirshfeld2001, bradley1729, bessel1838, mamajek2015, reyle2021, fraknoi2022, carroll2007, esa2026hipparcos, esa1997, lindegren2021a, lindegren2021b, esa2026gaiarelease, esa2026gaiadr4, babusiaux2018, barnard1916, schoenrich2010, herschel1783, vanleeuwen2007, hoffleit1991, szeliski2022, zhang2000, taylor1997, jcgm2008gum]

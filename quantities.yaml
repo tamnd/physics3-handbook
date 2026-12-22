@@ -4458,3 +4458,29 @@
   dim: 1
   unit: rad
   home: A1/06-distances-to-the-stars
+# A1 chapter 6, sections 01 and 02 and index (part A)
+- symbol: \varpi
+  name: parallax of a star
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: d
+  name: distance to a star
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: b
+  name: baseline of a parallax
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: \kappa
+  name: constant of aberration
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \beta
+  name: ecliptic latitude
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="142.01pt" viewBox="0 0 300.94 142.01">
 <!-- figure a1-06-exr-hyades-data from figs/A1/a1-06-exr-hyades-data.py, function exr_hyades_data; fig:dst-exr-hyades-data -->
-<metadata id="m3-figure">{"name": "a1-06-exr-hyades-data", "source": "figs/A1/a1-06-exr-hyades-data.py", "function": "exr_hyades_data", "labels": ["fig:dst-exr-hyades-data"], "sha256": "f9beca275e05291dce58aa2ec419b70c2810bb9b3097d1846cd47a3a0ab42137", "alt": "A graph of 12 parallaxes in milliarcseconds, from 18 to 23, against the number of the star from 1 to 12. Each dot has an error bar of 0.06 to 0.2 mas, so short that most are hidden by the dot. The dots scatter between 18.4 and 22.5 mas, most of them between 20.6 and 22.0 mas, with three lower ones near 18.4, 18.8 and 19.4 mas."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-exr-hyades-data", "source": "figs/A1/a1-06-exr-hyades-data.py", "function": "exr_hyades_data", "labels": ["fig:dst-exr-hyades-data"], "sha256": "0b6416c879f078e10dda9fb8ece63fe9db57d77988ec5f2aa8b96f7ff2d21201", "alt": "A graph of 12 parallaxes in milliarcseconds, from 18 to 23, against the number of the star from 1 to 12. Each dot has an error bar of 0.06 to 0.2 mas, so short that most are hidden by the dot. The dots scatter between 18.4 and 22.5 mas, most of them between 20.6 and 22.0 mas, with three lower ones near 18.4, 18.8 and 19.4 mas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
