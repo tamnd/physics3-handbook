@@ -1,7 +1,7 @@
 ---
 title: Bức xạ nhiệt và định luật Planck
 source: content/Q1-modern-physics/03-heat-radiation/index.md
-source_hash: "e89f2085"
+source_hash: "5627ec3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi của chương này: Mặt Trời, một bóng đèn và bầu trời
 
 Câu trả lời đến năm 1900 từ Max Planck. Ông tìm được một công thức khớp với mọi phép đo, và để rút ra nó ông phải cho các dao động tử phát ra ánh sáng những năng lượng theo từng bậc $h\nu$. Hằng số $h$ mà ông tìm được là hằng số của toàn bộ vật lí lượng tử.
 
-Phần đầu này của chương thu thập các sự kiện mà mọi lí thuyết về bức xạ nhiệt phải giải thích. Nó định nghĩa vật đen, chứng tỏ rằng một lỗ nhỏ trên một hốc nóng là một vật đen, và đưa ra đại lượng đo ánh sáng mà một bề mặt phát ra, độ chói phổ (@sec:bbr-black-body). Các định luật Stefan và Wien mô tả công suất toàn phần và đỉnh của phổ thay đổi thế nào theo nhiệt độ, và chúng cho nhiệt độ của Mặt Trời (@sec:bbr-stefan-wien). Sau đó các mode của Chương 1 gặp các phép đo của năm 1900: định luật Rayleigh-Jeans khớp ở bước sóng dài, định luật Wien khớp ở bước sóng ngắn, và không định luật nào khớp ở mọi nơi (@sec:bbr-modes). Các phần sau của chương rút ra định luật Planck, suy ra từ nó các hằng số của Stefan và Wien, làm khớp nó với số liệu FIRAS, áp dụng cùng các bậc năng lượng đó cho nhiệt dung của chất rắn, và đo nhiệt độ của một dây tóc bóng đèn trong một thí nghiệm ở nhà.
+Phần đầu này của chương thu thập các sự kiện mà mọi lí thuyết về bức xạ nhiệt phải giải thích. Nó định nghĩa vật đen, chứng tỏ rằng một lỗ nhỏ trên một hốc nóng là một vật đen, và đưa ra đại lượng đo ánh sáng mà một bề mặt phát ra, độ chói phổ (@sec:bbr-black-body). Các định luật Stefan và Wien mô tả công suất toàn phần và đỉnh của phổ thay đổi thế nào theo nhiệt độ, và chúng cho nhiệt độ của Mặt Trời (@sec:bbr-stefan-wien). Sau đó các mode của Chương 1 gặp các phép đo của năm 1900: định luật Rayleigh-Jeans khớp ở bước sóng dài, định luật Wien khớp ở bước sóng ngắn, và không định luật nào khớp ở mọi nơi (@sec:bbr-modes). Các phần sau của chương rút ra định luật Planck và suy ra từ nó các hằng số của Stefan và Wien. Các phần đó làm khớp định luật với số liệu FIRAS, áp dụng cùng các bậc năng lượng đó cho nhiệt dung của chất rắn, và đo nhiệt độ của một dây tóc bóng đèn trong một thí nghiệm ở nhà.
 
 ## Mục tiêu
 

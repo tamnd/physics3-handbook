@@ -1,7 +1,7 @@
 ---
 title: Đếm lại các mode
 source: content/Q1-modern-physics/03-heat-radiation/03-bbr-modes.md
-source_hash: "ae07e249"
+source_hash: "9f71616c"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$
 E(T) = 132 \times \frac{B_\lambda(T) - B_\lambda(\qty{293}{K})}{B_\lambda(\qty{1273}{K}) - B_\lambda(\qty{293}{K})}
 $$ {#eq:bbr-isochromat}
 
-theo thang của bài báo, không có hằng số tự do nào: các hằng số $c_1$, $c_2$ và $k_\mathrm{B}$ bị triệt tiêu, trừ $c_2$ nằm trong hàm mũ của Wien. Với Rayleigh-Jeans, $E = 132\,(T - \qty{293}{K})/\qty{980}{K}$, một đường thẳng. Với Wien, đặt $\theta = c_2/\lambda$, $E$ là cùng tỉ số đó của các số hạng $e^{-\theta/T}$. Với giá trị ngày nay $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$ và $\lambda = \qty{51.2}{\micro m}$, $\theta = \qty{281.0}{K}$.
+theo thang của bài báo, không có hằng số tự do nào: các hằng số $c_1$, $c_2$ và $k_\mathrm{B}$ bị triệt tiêu, trừ $c_2$ nằm trong hàm mũ của Wien. Với Rayleigh-Jeans, $E = 132\,(T - \qty{293}{K})/\qty{980}{K}$, một đường thẳng trong @fig:bbr-isochromat. Với Wien, đặt $\theta = c_2/\lambda$, $E$ là cùng tỉ số đó của các số hạng $e^{-\theta/T}$. Với giá trị ngày nay $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$ và $\lambda = \qty{51.2}{\micro m}$, $\theta = \qty{281.0}{K}$.
 
 ::: figure fig:bbr-isochromat {fig=q1-03-isochromat width=0.8}
 Các tia dư của muối mỏ ở $\qty{51.2}{\micro m}$: số đọc $E$ theo thang của Rubens và Kurlbaum theo nhiệt độ của vật đen (các chấm) [@rubens1901], định luật Rayleigh-Jeans (đường liền) và định luật Wien (nét đứt), cả hai từ @eq:bbr-isochromat. Cả hai định luật đi qua 0 ở $\qty{293}{K}$ và 132 ở $\qty{1273}{K}$ do cách chọn thang.

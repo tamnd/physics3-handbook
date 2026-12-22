@@ -1,12 +1,12 @@
 ---
 title: Vật đen và hốc
 source: content/Q1-modern-physics/03-heat-radiation/01-bbr-black-body.md
-source_hash: "f4169ba4"
+source_hash: "70a2710a"
 translator: agent
 reviewed_by: ""
 ---
 
-Mọi vật đều phát ra ánh sáng vì nó ấm. Ở nhiệt độ phòng ánh sáng đó nằm trong vùng hồng ngoại, và bạn không nhìn thấy nó. Ở $\qty{800}{K}$ một tấm bếp điện phát sáng đỏ mờ, và ở $\qty{2800}{K}$ một dây tóc bóng đèn phát sáng trắng vàng. Mục này gọi tên vật phát ra nhiều ánh sáng nhất mà một vật ở một nhiệt độ cho trước có thể phát ra, vật đen, chứng tỏ rằng ánh sáng trong một hốc nóng kín là ánh sáng của một vật đen, và đưa ra đại lượng đo ánh sáng đó, độ chói phổ.
+Mọi vật đều phát ra ánh sáng vì nó ấm. Ở nhiệt độ phòng ánh sáng đó nằm trong vùng hồng ngoại, và bạn không nhìn thấy nó. Ở $\qty{800}{K}$ một tấm bếp điện phát sáng đỏ mờ, và ở $\qty{2800}{K}$ một dây tóc bóng đèn phát sáng trắng vàng. Mục này gọi tên vật đen, vật phát ra nhiều ánh sáng nhất mà một vật ở một nhiệt độ cho trước có thể phát ra. Mục này chứng tỏ rằng ánh sáng trong một hốc nóng kín là ánh sáng của một vật đen, và đưa ra đại lượng đo ánh sáng đó, độ chói phổ.
 
 ## Hấp thụ và phát xạ
 
@@ -28,7 +28,7 @@ Kirchhoff giải thích quan sát đó bằng định luật thứ hai của nhi
 Một vật bên trong một hốc ở nhiệt độ $T$. Ở mỗi tần số, vật hấp thụ phần $\alpha_\nu$ của bức xạ $B_\nu$ chiếu lên nó và phản xạ phần còn lại. Ở trạng thái cân bằng nó phải phát ra đúng bằng phần nó hấp thụ, nên sự phát xạ $e_\nu$ của nó là $\alpha_\nu B_\nu$.
 :::
 
-Vật hấp thụ $\alpha_\nu B_\nu$ và phản xạ $(1 - \alpha_\nu)B_\nu$. Ở trạng thái cân bằng, ánh sáng rời khỏi vật phải bằng ánh sáng chiếu lên nó, ở mỗi tần số: nếu ở một tần số nào đó vật phát ra nhiều hơn nó nhận vào, một bộ lọc chỉ cho tần số đó đi qua có thể mang năng lượng từ vật sang một vật thứ hai ở cùng nhiệt độ mà không cần công, và định luật thứ hai cấm điều đó. Vậy ánh sáng rời khỏi vật, gồm phần phản xạ và phần phát xạ $e_\nu$, bằng $B_\nu$, và
+Vật hấp thụ $\alpha_\nu B_\nu$ và phản xạ $(1 - \alpha_\nu)B_\nu$. Ở trạng thái cân bằng, ánh sáng rời khỏi vật phải bằng ánh sáng chiếu lên nó, ở mỗi tần số. Nếu ở một tần số nào đó vật phát ra nhiều hơn nó nhận vào, một bộ lọc chỉ cho tần số đó đi qua có thể mang năng lượng từ vật sang một vật thứ hai ở cùng nhiệt độ mà không cần công. Định luật thứ hai cấm điều đó. Vậy ánh sáng rời khỏi vật, gồm phần phản xạ và phần phát xạ $e_\nu$, bằng $B_\nu$, và
 
 $$
 e_\nu = \alpha_\nu B_\nu(T).

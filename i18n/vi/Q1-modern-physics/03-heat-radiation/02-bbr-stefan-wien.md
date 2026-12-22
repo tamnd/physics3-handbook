@@ -1,7 +1,7 @@
 ---
 title: Các định luật Stefan và Wien
 source: content/Q1-modern-physics/03-heat-radiation/02-bbr-stefan-wien.md
-source_hash: "bb1e1aa3"
+source_hash: "b3ca2fa6"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Tại Viện Vật lí Kĩ thuật Đế chế (Physikalisch-Technische Reichsan
 ::: example ex:bbr-person (Bức xạ nhiệt của một người)
 Da của một người ở $T_s = \qty{307}{K}$ và có hệ số phát xạ $\varepsilon = 0{,}98$ trong vùng hồng ngoại. Lấy diện tích cơ thể bức xạ là $A = \qty{1.8}{m^2}$. Tìm công suất mà người đó phát ra, và công suất mất đi thực trong một phòng có các tường ở $T_0 = \qty{293}{K}$.
 
-Công suất phát ra là $P_\mathrm{out} = \varepsilon\sigma A T_s^4 = 0{,}98 \times \const{sigma} \times \qty{1.8}{m^2} \times (\qty{307}{K})^4 = \qty{888}{W}$. Các tường làm đầy phòng bằng bức xạ của một vật đen ở $T_0$, và theo định luật Kirchhoff da hấp thụ phần $\varepsilon$ của nó, $P_\mathrm{in} = \varepsilon\sigma A T_0^4 = 0{,}98 \times \const{sigma} \times \qty{1.8}{m^2} \times (\qty{293}{K})^4 = \qty{737}{W}$. Công suất mất đi thực là $P_\mathrm{out} - P_\mathrm{in} = \qty{151}{W}$, lớn hơn công suất của một người lúc nghỉ, khoảng $\qty{100}{W}$. Quần áo giữ cho mặt ngoài mát hơn, và đó là một lí do vì sao chúng ta mặc chúng. Da và các tường bức xạ trong vùng hồng ngoại, nơi $\varepsilon$ của da gần $0{,}98$, nên dùng một $\varepsilon$ cho cả hai là tốt ở đây.
+Công suất phát ra là $P_\mathrm{out} = \varepsilon\sigma A T_s^4 = 0{,}98 \times \const{sigma} \times \qty{1.8}{m^2} \times (\qty{307}{K})^4 = \qty{889}{W}$. Các tường làm đầy phòng bằng bức xạ của một vật đen ở $T_0$, và theo định luật Kirchhoff da hấp thụ phần $\varepsilon$ của nó, $P_\mathrm{in} = \varepsilon\sigma A T_0^4 = 0{,}98 \times \const{sigma} \times \qty{1.8}{m^2} \times (\qty{293}{K})^4 = \qty{737}{W}$. Công suất mất đi thực là $P_\mathrm{out} - P_\mathrm{in} = \qty{151}{W}$, lớn hơn công suất của một người lúc nghỉ, khoảng $\qty{100}{W}$. Quần áo giữ cho mặt ngoài mát hơn, và đó là một lí do vì sao chúng ta mặc chúng. Da và các tường bức xạ trong vùng hồng ngoại, nơi $\varepsilon$ của da gần $0{,}98$, nên dùng một $\varepsilon$ cho cả hai là tốt ở đây.
 :::
 
 ## Nhiệt độ của Mặt Trời

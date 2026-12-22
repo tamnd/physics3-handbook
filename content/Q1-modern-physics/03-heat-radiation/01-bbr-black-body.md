@@ -2,7 +2,7 @@
 title: Black bodies and cavities
 ---
 
-Every body sends out light because it is warm. At room temperature the light is in the infrared, and you do not see it. At $\qty{800}{K}$ a stove plate glows dull red, and at $\qty{2800}{K}$ a lamp filament glows yellow-white. This section names the body that sends out the most light that a body at a given temperature can send, the black body, shows that the light in a closed hot cavity is the light of a black body, and gives the measure of that light, the spectral radiance.
+Every body sends out light because it is warm. At room temperature the light is in the infrared, and you do not see it. At $\qty{800}{K}$ a stove plate glows dull red, and at $\qty{2800}{K}$ a lamp filament glows yellow-white. This section names the black body, the body that sends out the most light that a body at a given temperature can send. It shows that the light in a closed hot cavity is the light of a black body, and it gives the measure of that light, the spectral radiance.
 
 ## Absorption and emission
 
@@ -24,7 +24,7 @@ Kirchhoff explained the observation with the second law of thermodynamics. Put a
 A body inside a cavity at the temperature $T$. At each frequency, the body absorbs the part $\alpha_\nu$ of the radiation $B_\nu$ that falls on it and reflects the rest. In equilibrium it must send out as much as it absorbs, so its emission $e_\nu$ is $\alpha_\nu B_\nu$.
 :::
 
-The body absorbs $\alpha_\nu B_\nu$ and reflects $(1 - \alpha_\nu)B_\nu$. In equilibrium the light that leaves the body must equal the light that falls on it, at each frequency: if the body sent out more than it took in at some frequency, a filter that passes only that frequency could carry energy from the body to a second body at the same temperature, with no work, and the second law forbids that. So the light that leaves the body, the reflected part plus the emitted part $e_\nu$, equals $B_\nu$, and
+The body absorbs $\alpha_\nu B_\nu$ and reflects $(1 - \alpha_\nu)B_\nu$. In equilibrium the light that leaves the body must equal the light that falls on it, at each frequency. If the body sent out more than it took in at some frequency, a filter that passes only that frequency could carry energy from the body to a second body at the same temperature, with no work. The second law forbids that. So the light that leaves the body, the reflected part plus the emitted part $e_\nu$, equals $B_\nu$, and
 
 $$
 e_\nu = \alpha_\nu B_\nu(T).
