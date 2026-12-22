@@ -1,0 +1,12 @@
+key: fixsen1996
+type: article
+authors: [D. J. Fixsen, E. S. Cheng, J. M. Gales, J. C. Mather, R. A. Shafer, E. L. Wright]
+title: The Cosmic Microwave Background Spectrum from the Full COBE FIRAS Data Set
+journal: The Astrophysical Journal
+volume: 473
+year: 1996
+pages: 576-587
+doi: 10.1086/178173
+url: "https://lambda.gsfc.nasa.gov/product/cobe/firas_monopole_get.html"
+open: true
+note: "The FIRAS monopole spectrum, Table 4 of the paper, which Q1 uses as data/Q1/cobe-firas from NASA LAMBDA."

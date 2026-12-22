@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-gaussian.py in Vietnamese.
+'$\text{stiff}$': '$\text{cứng}$'
+'$\text{soft}$': '$\text{mềm}$'
+'Two bell-shaped curves of the probability of a variable q against q, centred on zero. The tall narrow curve is for a stiff term and the low wide curve for a soft term. On each curve two marks show where the energy a q squared equals one half k T.': 'Hai đường cong hình chuông của xác suất của một biến q theo q, có tâm tại không. Đường cao và hẹp là của một số hạng cứng, đường thấp và rộng là của một số hạng mềm. Trên mỗi đường, hai dấu chỉ chỗ năng lượng a q bình phương bằng một nửa k T.'

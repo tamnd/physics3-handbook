@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-firas.py in Vietnamese.
+'$\text{Rayleigh-Jeans},\ 2.725\ \mathrm{K}$': '$\text{Rayleigh-Jeans},\ 2.725\ \mathrm{K}$'
+'FIRAS': 'FIRAS'
+'A plot of brightness in MJy per steradian against frequency from 0 to 650 GHz. The FIRAS points rise from about 200 at 68 GHz to a peak of about 384 near 160 GHz and fall to near zero at 640 GHz. The Rayleigh-Jeans curve for 2.725 K is a parabola that starts at about 388 at 68 GHz, already above the points, and leaves the top of the plot near 100 GHz.': 'Đồ thị độ chói tính bằng MJy trên steradian theo tần số từ 0 đến 650 GHz. Các điểm FIRAS tăng từ khoảng 200 tại 68 GHz tới đỉnh khoảng 384 gần 160 GHz và giảm về gần không tại 640 GHz. Đường cong Rayleigh-Jeans cho 2,725 K là một parabol bắt đầu ở khoảng 388 tại 68 GHz, đã ở trên các điểm, và ra khỏi đỉnh đồ thị gần 100 GHz.'

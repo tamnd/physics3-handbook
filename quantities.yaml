@@ -3458,3 +3458,91 @@
   dim: 1
   unit: 1
   home: B1/01-kicks-and-throws
+
+# Q1 Modern Physics
+
+- symbol: \nu
+  name: frequency of light or of a mode
+  dim: T^-1
+  unit: Hz
+  home: Q1/01-problems-of-1900
+- symbol: T
+  name: absolute temperature
+  dim: Θ
+  unit: K
+  home: Q1/01-problems-of-1900
+- symbol: R
+  name: molar gas constant
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: Q1/01-problems-of-1900
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: Q1/01-problems-of-1900
+- symbol: C_V
+  name: molar heat capacity at constant volume
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: Q1/01-problems-of-1900
+- symbol: C_p
+  name: molar heat capacity at constant pressure
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: Q1/01-problems-of-1900
+- symbol: c_p
+  name: specific heat capacity at constant pressure
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: Q1/01-problems-of-1900
+- symbol: U
+  name: energy of a gas or of the radiation in a cavity
+  dim: L^2 M T^-2
+  unit: J
+  home: Q1/01-problems-of-1900
+- symbol: \beta
+  name: inverse of the thermal energy
+  dim: L^-2 M^-1 T^2
+  unit: 1/J
+  home: Q1/01-problems-of-1900
+- symbol: L
+  name: side of a cubic cavity
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: N
+  name: number of modes
+  dim: 1
+  unit: 1
+  home: Q1/01-problems-of-1900
+- symbol: u_\nu
+  name: energy of radiation per unit volume and unit frequency
+  dim: L^-1 M T^-1
+  unit: J/(m^3 Hz)
+  home: Q1/01-problems-of-1900
+- symbol: u_\lambda
+  name: energy of radiation per unit volume and unit wavelength
+  dim: L^-2 M T^-2
+  unit: J/m^4
+  home: Q1/01-problems-of-1900
+- symbol: B_\nu
+  name: power per unit area, unit frequency and unit solid angle
+  dim: M T^-2
+  unit: W/(m^2 Hz sr)
+  home: Q1/01-problems-of-1900
+- symbol: B
+  name: Balmer's constant
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: P
+  name: power sent out by an accelerated charge
+  dim: L^2 M T^-3
+  unit: W
+  home: Q1/01-problems-of-1900
+- symbol: r_e
+  name: classical radius of the electron
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
