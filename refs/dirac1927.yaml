@@ -1,0 +1,12 @@
+key: dirac1927
+type: article
+authors: [Paul A. M. Dirac]
+title: "The Physical Interpretation of the Quantum Dynamics"
+journal: "Proceedings of the Royal Society of London. Series A"
+volume: 113
+number: 765
+year: 1927
+pages: 621-641
+doi: 10.1098/rspa.1927.0012
+open: false
+note: Introduces the function delta(x), zero for x not 0 with the integral 1, and its sifting property, to write the transformation between continuous representations. F4 Chapter 4 uses it for the history of the delta.

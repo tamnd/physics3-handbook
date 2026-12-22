@@ -1,7 +1,7 @@
 ---
 title: Các vạch của Mặt Trời
 source: content/A1-astronomy/05-spectra/04-spc-sun-lines.md
-source_hash: "06fd11c7"
+source_hash: "99c412e2"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Vạch tối cũng không đen hẳn. Ở lõi các vạch D, H và K, thông l�
 
 ## Các vạch D của natri
 
-Làm sao ta biết vạch D là của natri? Một kính quang phổ tốt cho thấy D thật ra là cặp vạch sát nhau, D1 ở $\qty{589.592}{nm}$ và D2 ở $\qty{588.995}{nm}$ trong không khí [@kramida2026]. Đó là các vạch vàng của natri trong ngọn lửa Bunsen. Đó cũng là các vạch mà Kirchhoff đã làm tối thêm bằng ngọn lửa của ông. Vậy trong Mặt Trời có natri. Lập luận như thế cho từng vạch, người ta tìm thấy trong Mặt Trời cả sắt, magie, canxi và nhiều nguyên tố khác có trên Trái Đất.
+Vạch D cho thấy một vạch tối gọi tên nguyên tố như thế nào. Kính quang phổ tốt tách D thành một cặp vạch sát nhau, D1 ở $\qty{589.592}{nm}$ và D2 ở $\qty{588.995}{nm}$ trong không khí [@kramida2026]. Đó là các vạch vàng của natri trong ngọn lửa Bunsen, và cũng là các vạch mà Kirchhoff đã làm tối thêm bằng ngọn lửa của ông. Vậy trong Mặt Trời có natri. Lập luận như thế cho từng vạch, người ta tìm thấy trong Mặt Trời cả sắt, magie, canxi và nhiều nguyên tố khác có trên Trái Đất.
 
 ::: example ex:spc-sodium-photon (Năng lượng của một photon của vạch D)
 Tìm năng lượng của một photon của vạch D2 của natri, $\lambda_\mathrm{air} = \qty{588.995}{nm}$, theo jun và theo electronvôn.
@@ -40,17 +40,17 @@ Một electronvôn là $\qty{1.602e-19}{J}$, nên $E = \qty{2.10}{eV}$. Vạch D
 
 Các vạch của Mặt Trời còn cho thấy một nguyên tố mà khi đó chưa ai tìm thấy trên Trái Đất. Ngày 18 tháng 8 năm 1868, một lần nhật thực toàn phần đi qua Ấn Độ. Ở Guntoor, Jules Janssen hướng kính quang phổ vào các tai lửa, những đám mây khí đỏ ở mép Mặt Trời hiện ra lúc nhật thực. Ông thấy các vạch sáng, tức quang phổ phát xạ của một khí loãng nóng. Hôm sau, ông nhận ra mình có thể thấy chúng mà không cần nhật thực [@launay2021]. Ở Anh, Norman Lockyer tự mình tìm ra cùng phương pháp ấy. Ngày 20 tháng 10 năm 1868, ông thấy các vạch sáng của một tai lửa giữa ban ngày [@lockyer1868].
 
-Một trong các vạch sáng có màu vàng. Nó nằm gần các vạch D nhưng không trùng với vạch nào trong hai vạch ấy. Người ta đặt tên nó là D3, và bước sóng của nó là $\qty{587.562}{nm}$ trong không khí [@kramida2026]. Nguyên tố nào cho vạch này? Không nguyên tố nào đã biết trên Trái Đất có vạch ở đó. Vì thế Lockyer đi đến ý nghĩ rằng vạch này thuộc về một nguyên tố chưa tìm thấy trên Trái Đất. Cái tên heli, từ chữ Hi Lạp *helios* nghĩa là Mặt Trời, dần được dùng [@jensen2004]. Chính chất khí ấy xuất hiện năm 1895, khi William Ramsay giải phóng nó từ khoáng vật cleveit. Quang phổ của nó có vạch D3 (@fig:spc-sodium-helium): heli đã có mặt trên Trái Đất [@ramsay1895].
+Một trong các vạch sáng có màu vàng, nằm gần các vạch D nhưng không trùng với vạch nào trong hai vạch ấy. Người ta đặt tên nó là D3, và bước sóng của nó là $\qty{587.562}{nm}$ trong không khí [@kramida2026]. Không nguyên tố nào đã biết trên Trái Đất có vạch ở đó, nên Lockyer đi đến ý nghĩ rằng vạch này thuộc về một nguyên tố chưa tìm thấy trên Trái Đất. Cái tên heli, từ chữ Hy Lạp *helios* nghĩa là Mặt Trời, dần được dùng [@jensen2004]. Chính chất khí ấy xuất hiện năm 1895, khi William Ramsay giải phóng nó từ khoáng vật cleveit. Quang phổ của nó có vạch D3 (@fig:spc-sodium-helium): heli đã có mặt trên Trái Đất [@ramsay1895].
 
 ::: figure fig:spc-sodium-helium {fig=a1-05-sodium-helium width=1}
 Vạch heli năm 1868 bên cạnh các vạch D của natri. Trên: quang phổ của Mặt Trời từ $\qty{587}{nm}$ đến $\qty{590}{nm}$ trong không khí, lấy từ atlas Kitt Peak, theo từng bước $\qty{0.01}{nm}$ [@kurucz2005]. Các vạch D2 và D1 của natri tối, với lõi thấp hơn nhiều so với phổ nền liên tục. Ở chỗ của D3 (nét đứt), thông lượng của đĩa Mặt Trời vẫn ở gần mức phổ nền liên tục. Dưới: các vạch sáng đo trong phòng thí nghiệm, D2 và D1 của natri, và heli ở $\qty{587.562}{nm}$ [@kramida2026], vạch mà Janssen và Lockyer thấy sáng trong các tai lửa.
 :::
 
-Nhưng vì sao heli được tìm thấy qua các vạch sáng của tai lửa, chứ không qua các vạch tối của đĩa Mặt Trời? @fig:spc-sodium-helium cho thấy lí do. Trên đĩa Mặt Trời, thông lượng ở D3 vẫn trên 0,95 của phổ nền liên tục, nên ở đó không có vạch tối nào. Mức dưới của D3 nằm cao hơn trạng thái cơ bản của heli khoảng $\qty{21}{eV}$ [@kramida2026]. Ở các lớp ngoài của Mặt Trời, khoảng $\qty{5800}{K}$, gần như không nguyên tử heli nào được kích thích lên cao như thế. Do đó gần như không nguyên tử nào hấp thụ được D3. Khí của các tai lửa nóng hơn, và ở đó vạch hiện ra.
+Nhưng vì sao heli được tìm thấy qua các vạch sáng của tai lửa, chứ không qua các vạch tối của đĩa Mặt Trời? @fig:spc-sodium-helium cho thấy lí do. Trên đĩa Mặt Trời, thông lượng ở D3 vẫn trên 0,95 của phổ nền liên tục, nên ở đó không có vạch tối nào. Mức dưới của D3 nằm cao hơn trạng thái cơ bản của heli khoảng $\qty{21}{eV}$ [@kramida2026]. Ở các lớp ngoài của Mặt Trời, khoảng $\qty{5800}{K}$, gần như không nguyên tử heli nào được kích thích lên cao như thế, nên gần như không nguyên tử nào hấp thụ được D3. Khí của các tai lửa nóng hơn, và ở đó vạch hiện ra.
 
 ## Mặt Trời được làm từ gì
 
-Các vạch cho biết những nguyên tố nào có trong khí của Mặt Trời. Nhưng mỗi nguyên tố có bao nhiêu? Câu hỏi này khó hơn, vì vạch mạnh chưa chắc đã có nhiều nguyên tử. Độ sâu của vạch phụ thuộc vào số nguyên tử, nhưng cũng phụ thuộc vào nhiệt độ và mật độ. Hai đại lượng này quyết định có bao nhiêu nguyên tử nằm ở mức dưới của vạch. Heli là trường hợp cực đoan. Vì vậy các nhà thiên văn tính mô hình các lớp ngoài của Mặt Trời, rồi khớp các vạch của mô hình với các vạch đo được, từng vạch một.
+Các vạch cho biết những nguyên tố nào có trong khí của Mặt Trời, nhưng lượng của mỗi nguyên tố thì khó đọc hơn. Vạch mạnh chưa chắc đã có nhiều nguyên tử. Độ sâu của vạch phụ thuộc vào số nguyên tử, nhưng cũng phụ thuộc vào nhiệt độ và mật độ. Hai đại lượng này quyết định có bao nhiêu nguyên tử nằm ở mức dưới của vạch. Heli là trường hợp cực đoan. Vì vậy các nhà thiên văn tính mô hình các lớp ngoài của Mặt Trời, rồi khớp các vạch của mô hình với các vạch đo được, từng vạch một.
 
 Các nhà thiên văn cho câu trả lời dưới dạng tỉ lệ khối lượng. Tỉ lệ khối lượng của một nguyên tố là phần khối lượng của vật do nguyên tố đó đóng góp. Họ viết $X$ cho hiđrô, $Y$ cho heli và $Z$ cho tất cả các nguyên tố nặng hơn gộp lại, sao cho $X + Y + Z = 1$. Với các lớp ngoài của Mặt Trời ngày nay, Asplund, Amarsi và Grevesse cho $X = 0{,}7438$, $Y = 0{,}2423$ và $Z = 0{,}0139$ [@asplund2021]. Heli không có vạch trong ánh sáng của đĩa, nên $Y$ lấy từ nhật chấn học, ngành nghiên cứu các sóng âm đi xuyên qua Mặt Trời [@asplund2021]. @fig:spc-sun-makeup cho thấy mười nguyên tố chiếm phần lớn nhất.
 

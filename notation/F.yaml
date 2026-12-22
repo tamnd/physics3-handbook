@@ -570,6 +570,56 @@ symbols:
     concept: ""
     volume: F4/03-fourier-transform
     local: false
+  # Chapter 4 gives the Dirac delta, the step and the delta in three dimensions. J, epsilon, rho and T_s are local
+  # to the chapter.
+  - latex: '\delta(x)'
+    macro: ""
+    meaning: Dirac delta
+    concept: ""
+    volume: F4/04-delta
+    local: false
+  - latex: '\delta_\varepsilon'
+    macro: ""
+    meaning: narrow pulse of area 1 and width epsilon
+    concept: ""
+    volume: F4/04-delta
+    local: false
+  - latex: '\Theta(x)'
+    macro: ""
+    meaning: step function
+    concept: ""
+    volume: F4/04-delta
+    local: false
+  - latex: '\delta^3(\mathbf{r})'
+    macro: ""
+    meaning: delta in three dimensions
+    concept: ""
+    volume: F4/04-delta
+    local: false
+  - latex: 'J'
+    macro: ""
+    meaning: impulse of a kick
+    concept: ""
+    volume: F4/04-delta
+    local: true
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: width of a narrow pulse
+    concept: ""
+    volume: F4/04-delta
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: density of charge
+    concept: ""
+    volume: F4/04-delta
+    local: true
+  - latex: 'T_\mathrm{s}'
+    macro: ""
+    meaning: spacing of the kicks of a comb
+    concept: ""
+    volume: F4/04-delta
+    local: true
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck

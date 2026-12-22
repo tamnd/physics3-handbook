@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-03-camera.py in Vietnamese.
+'lens': 'thấu kính'
+'sensor': 'cảm biến'
+'lamp': 'đèn'
+'slide': 'phim chiếu'
+'screen': 'màn'
+'(a)~camera': '(a)~máy ảnh'
+'(b)~projector': '(b)~máy chiếu'
+'Two drawings of a lens, not to scale. (a) A camera. A tall object far away on the left sends rays through the lens. They meet close behind the lens, on the sensor, in a small image upside down. A double arrow at the lens shows that the lens moves to focus. (b) A projector. A lamp lights a small slide just outside the focal point F. The rays from the slide pass through the lens and spread to a far screen, where they make a large image upside down.': 'Hai hình vẽ thấu kính, không theo tỉ lệ. (a) Máy ảnh. Vật cao ở xa bên trái gửi các tia sáng qua thấu kính. Chúng gặp nhau ngay sau thấu kính, trên cảm biến, thành ảnh nhỏ ngược chiều. Mũi tên hai đầu ở thấu kính cho thấy thấu kính dịch chuyển để lấy nét. (b) Máy chiếu. Đèn chiếu sáng phim chiếu nhỏ đặt ngay ngoài tiêu điểm F. Các tia sáng từ phim chiếu đi qua thấu kính và tỏa rộng tới màn ở xa, tạo thành ảnh lớn ngược chiều.'

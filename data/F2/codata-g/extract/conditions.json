@@ -1,0 +1,75 @@
+{
+ "source": "Input data for the Newtonian constant of gravitation G of the CODATA 2018 and 2022 adjustments",
+ "papers": {
+  "2022": "P. J. Mohr, D. B. Newell, B. N. Taylor, E. Tiesinga, Rev. Mod. Phys. 97, 025002 (2025), doi:10.1103/RevModPhys.97.025002; also J. Phys. Chem. Ref. Data 54, 033105 (2025), doi:10.1063/5.0279860",
+  "2018": "E. Tiesinga, P. J. Mohr, D. B. Newell, B. N. Taylor, Rev. Mod. Phys. 93, 025010 (2021), doi:10.1103/RevModPhys.93.025010"
+ },
+ "tables": {
+  "values": "Table XXX of the 2022 report (JPCRD printing, p. 033105-41; Table 30 in arXiv:2409.03787v1); Table XXIX of the 2018 report (Rev. Mod. Phys., p. 025010-43). Same 16 values in both.",
+  "correlations": "caption of the same tables",
+  "adjustment": "2022 report Sec. XV A (JPCRD p. 033105-40); 2018 report Sec. II (p. 025010-4) and Sec. XIX, Eq. (201) (p. 025010-42)",
+  "recommended_value": "2022 report, tables of recommended values; NIST page Value?bg ('Source: 2022 CODATA recommended values')"
+ },
+ "read_on": "2026-12-22",
+ "unit": "10^-11 m^3 kg^-1 s^-2",
+ "id_note": "HUST_T-18 and HUST_A-18 are HUST with a subscript T or A in the tables. The two digits of an identification are the year of publication; the column year expands them.",
+ "correlations": [
+  {
+   "pair": [
+    "NIST-82",
+    "LANL-97"
+   ],
+   "r": "0.351"
+  },
+  {
+   "pair": [
+    "HUST-05",
+    "HUST-09"
+   ],
+   "r": "0.134"
+  },
+  {
+   "pair": [
+    "HUST-09",
+    "HUST_T-18"
+   ],
+   "r": "0.068"
+  }
+ ],
+ "codata_printed": {
+  "recommended_2022": "6.674 30(15)",
+  "recommended_2018": "6.674 30(15)",
+  "u_r_printed": "2.2e-5",
+  "expansion_factor_2022": "3.9",
+  "expansion_factor_2018": "3.9",
+  "chi2_after_expansion": "12.9",
+  "p_after_expansion": "0.61",
+  "birge_ratio_after_expansion": "0.93",
+  "degrees_of_freedom": 15,
+  "largest_residuals_before_expansion": {
+   "BIPM-14": "7.75",
+   "JILA-18": "-6.80"
+  }
+ },
+ "computed_here": {
+  "weighted_mean": "6.674300",
+  "u_before_expansion": "0.000038",
+  "u_after_expansion": "0.000148",
+  "chi2_before_expansion": "195.7",
+  "chi2_after_expansion": "12.9",
+  "birge_ratio_before_expansion": "3.61"
+ },
+ "source_sha256_as_read": {
+  "https://physics.nist.gov/cuu/pdf/JPCRD2022CODATA.pdf": "4d7e7f34b98ab2fc4df68b38247f818f6fc8bdf7f25f91abcdfbc329e22d2f32",
+  "https://physics.nist.gov/cuu/pdf/RevModPhys.93.025010.pdf": "93594ab15c90902aed487229aeb7a4d7a6585dfc6bb0e70028bb374d7f61a288",
+  "https://arxiv.org/html/2409.03787v1": "a01eecca4b6b2a96907cda85f8012fdac4941e15ce8c4be31f4344e2deb01433",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC9888147/": "efdd047a426587eba3901a060532323df0981f763c0cb35c07a9f38e341697f8",
+  "https://physics.nist.gov/cgi-bin/cuu/Value?bg": "cf817d1b62a360876e30126d7da69df47318e408846258014db687bfc87bd102"
+ },
+ "notes": [
+  "CODATA 2022 adds no value of G: Sec. XIV says there is no new relevant input datum, and the 16 values, the factor 3.9 and the recommended value are those of 2018.",
+  "The factor 3.9 multiplies the uncertainty of every one of the 16 values (and so every covariance by 3.9^2), so the weighted mean does not move and its uncertainty grows 3.9 times.",
+  "u_r as printed for UZur-06 is 1.9e-5, but 0.000 12/6.674 25 = 1.8e-5; the extract keeps the printed number.",
+  "The residuals are (G_i - mean)/u_i with the uncorrected u_i, against the mean computed here."
+ ]
+}

@@ -1,18 +1,18 @@
 ---
 title: Một tỉ thị sai
 source: content/A1-astronomy/06-distances-to-the-stars/03-dst-gaia.md
-source_hash: "470d131d"
+source_hash: "7f05a7b0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Bessel đo thị sai của một ngôi sao vào năm 1838 (@sec:dst-parallax). Sau ông, các thị sai lần lượt đến từ từng ngôi sao một, đo bằng kính thiên văn trên mặt đất. Gaia cho thị sai của 1,47 tỉ nguồn [@lindegren2021a]. Mục này cho thấy một tàu vũ trụ đo chúng thế nào, chúng tốt đến đâu, và làm sao đổi chúng thành khoảng cách mà không bị lệch.
+Bessel đo thị sai của một ngôi sao vào năm 1838 (@sec:dst-parallax), và sau ông, các thị sai lần lượt đến từ từng ngôi sao một, đo bằng kính thiên văn trên mặt đất. Gaia cho thị sai của 1,47 tỉ nguồn [@lindegren2021a]. Một tàu vũ trụ đo ngần ấy thị sai bằng cách nào, và làm sao đổi chúng thành khoảng cách mà không bị lệch?
 
 ## Hipparcos
 
 Từ mặt đất, thị sai của một ngôi sao được đo so với các sao mờ hơn trong cùng một trường nhỏ. Những sao này ở xa hơn, nhưng chúng cũng có thị sai riêng, nên kết quả là một thị sai tương đối. Không khí cũng làm nhòe mỗi ảnh đến khoảng $\qty{1}{″}$ (@sec:tel-resolution), lớn hơn thị sai của bất kì ngôi sao nào.
 
-Vệ tinh Hipparcos của ESA đo vị trí các ngôi sao từ không gian. Nó được phóng vào tháng 8 năm 1989 và làm việc đến tháng 3 năm 1993, và danh lục năm 1997 của nó chứa 118 218 ngôi sao [@esa2026hipparcos]. Độ bất định trung vị của các thị sai của nó vào khoảng 1 mas [@esa1997]. Hipparcos cho các thị sai tuyệt đối, không phải tương đối, vì nó đo góc giữa các ngôi sao cách xa nhau trên bầu trời [@prusti2016]. Cùng một lúc, chuyển động của Trái Đất trên quỹ đạo làm hai ngôi sao ở hai hướng khác nhau dịch đi những lượng khác nhau. Vì vậy góc giữa chúng, theo dõi trong một năm, cho thị sai của từng ngôi sao, chứ không chỉ hiệu của hai thị sai.
+Vệ tinh Hipparcos của ESA đo vị trí các ngôi sao từ không gian. Nó được phóng vào tháng 8 năm 1989 và làm việc đến tháng 3 năm 1993. Danh lục năm 1997 của nó chứa 118 218 ngôi sao [@esa2026hipparcos], và độ bất định trung vị của các thị sai của nó vào khoảng 1 mas [@esa1997]. Hipparcos cho các thị sai tuyệt đối, không phải tương đối, vì nó đo góc giữa các ngôi sao cách xa nhau trên bầu trời [@prusti2016]. Ở mỗi thời điểm, chuyển động của Trái Đất trên quỹ đạo làm hai ngôi sao ở hai hướng khác nhau dịch đi những lượng khác nhau. Vì vậy góc giữa chúng, theo dõi trong một năm, cho thị sai của từng ngôi sao, chứ không chỉ hiệu của hai thị sai.
 
 ## Gaia quét bầu trời như thế nào
 
@@ -22,13 +22,13 @@ Gaia được phóng ngày 19 tháng 12 năm 2013 và làm việc gần điểm 
 Cách Gaia quét bầu trời, hình phác không theo tỉ lệ [@prusti2016]. Gaia tự quay một vòng trong 6 h quanh một trục giữ ở góc $\qty{45}{°}$ so với hướng của Mặt Trời. Hai trường nhìn của nó, cách nhau $\qty{106.5}{°}$, quét vòng quét, một đường tròn lớn của bầu trời. Trục quay quanh hướng của Mặt Trời một vòng trong 63 ngày (nét đứt), nên các vòng quét phủ toàn bộ bầu trời.
 :::
 
-Mỗi lần một ngôi sao đi qua một trường, Gaia đo vị trí của nó dọc theo vòng quét, cùng với các ngôi sao của trường kia ở cách đó $\qty{106.5}{°}$. Trong 5 năm của sứ mệnh theo kế hoạch, mỗi ngôi sao được đo khoảng 70 lần [@prusti2016]. Một phép khớp mọi phép đo của mọi ngôi sao cho năm con số đối với mỗi ngôi sao: hai cho vị trí, hai cho chuyển động riêng (@sec:dst-motions) và một cho thị sai.
+Mỗi lần một ngôi sao đi qua một trường, Gaia đo vị trí của nó dọc theo vòng quét, cùng với các ngôi sao của trường kia ở cách đó $\qty{106.5}{°}$. Trong 5 năm của sứ mệnh theo kế hoạch, mỗi ngôi sao được đo khoảng 70 lần [@prusti2016]. Một phép khớp mọi phép đo của mọi ngôi sao cho năm con số đối với mỗi ngôi sao. Hai số cho vị trí, hai cho chuyển động riêng (@sec:dst-motions) và một cho thị sai.
 
 ## Một thị sai tốt đến đâu?
 
 Gaia DR3, lần công bố dữ liệu thứ ba, dùng 34 tháng đo đạc. Nó cho vị trí, thị sai và chuyển động riêng của 1,468 tỉ trong số 1,812 tỉ nguồn của nó [@lindegren2021a]. @fig:dst-gaia-precision cho độ bất định trung vị của thị sai, $\sigma_\varpi$, theo cấp sao $G$ trong dải của Gaia (@fig:tel-passbands). Từ $G = 9$ đến 14, độ bất định ở gần 0,02 mas, nhỏ hơn 50 lần so với của Hipparcos. Các sao sáng nhất kém hơn, đến 0,07 mas ở $G = 5$. Các sao mờ hơn có độ bất định lớn hơn: 0,03 mas ở $G = 15$, 0,15 mas ở $G = 18$ và 0,7 mas ở $G = 20$.
 
-Với các sao mờ, các photon đặt ra giới hạn. Tâm của một ảnh gồm $N$ photon có độ bất định giảm theo $1/\sqrt{N}$. Một ngôi sao mờ hơn 5 cấp gửi đến ít hơn 100 lần số photon (@eq:tel-magnitude-difference), nên độ bất định của nó tăng 10 lần. Đường nét đứt của @fig:dst-gaia-precision là mô hình này. Độ bất định đo được tăng nhanh hơn, 22 lần từ $G = 15$ đến 20, vì nhiễu không đến từ ngôi sao càng quan trọng khi ngôi sao gửi đến ít photon.
+Với các sao mờ, các photon đặt ra giới hạn. Tâm của một ảnh gồm $N$ photon có độ bất định giảm theo $1/\sqrt{N}$. Một ngôi sao mờ hơn 5 cấp gửi đến ít hơn 100 lần số photon (@eq:tel-magnitude-difference), nên độ bất định của nó tăng 10 lần. Đường nét đứt của @fig:dst-gaia-precision là mô hình này, nhưng độ bất định đo được tăng nhanh hơn, 22 lần từ $G = 15$ đến 20. Khi ngôi sao gửi đến ít photon, nhiễu từ các nguồn khác càng quan trọng.
 
 ::: figure fig:dst-gaia-precision {fig=a1-06-gaia-precision width=0.8}
 Độ bất định trung vị $\sigma_\varpi$ của thị sai trong Gaia DR3 theo cấp sao $G$, trong các khoảng rộng 0,5 cấp sao, tính từ một tập con ngẫu nhiên của danh lục [@vallenari2023]. Đường nét đứt là một mô hình trong đó photon của ngôi sao là nguồn nhiễu duy nhất, $\sigma_\varpi \propto 10^{0{,}2G}$, vẽ qua khoảng ở $G = 15$. Đường chấm chấm là độ bất định trung vị của Hipparcos, khoảng 1 mas [@esa1997].
@@ -63,23 +63,23 @@ $$ d = \qty{100.0}{pc} \pm \qty{2.0}{pc} . $$
 
 ## Khi 1/ϖ không còn dùng được
 
-Các sao mờ hơn và xa hơn có sai số tương đối lớn hơn. @fig:dst-inverse-bias là mô hình của một ngôi sao ở $\qty{1}{kpc}$, có thị sai thật 1 mas, đo với sai số 0,3 mas, tức 30 phần trăm. Các thị sai đo được tản ra theo một đường cong hình chuông đối xứng. Các khoảng cách $1/\varpi$ thì không. Một thị sai lớn hơn 0,3 mas cho $\qty{0.77}{kpc}$, nhưng một thị sai nhỏ hơn 0,3 mas cho $\qty{1.43}{kpc}$. Trong mô hình, đường cong của các khoảng cách có đỉnh ở $\qty{0.87}{kpc}$ và có một đuôi dài: 4,8 phần trăm các khoảng cách nằm xa hơn $\qty{2}{kpc}$. Trong 0,04 phần trăm các phép đo, thị sai âm và không cho khoảng cách nào cả.
+Các sao mờ hơn và xa hơn có sai số tương đối lớn hơn. @fig:dst-inverse-bias là mô hình của một ngôi sao ở $\qty{1}{kpc}$ có thị sai thật 1 mas. Sai số đo là 0,3 mas, tức 30 phần trăm. Các thị sai đo được tản ra theo một đường cong hình chuông đối xứng, nhưng các khoảng cách $1/\varpi$ thì không. Một thị sai lớn hơn 0,3 mas cho $\qty{0.77}{kpc}$, nhưng một thị sai nhỏ hơn 0,3 mas cho $\qty{1.43}{kpc}$. Trong mô hình, đường cong của các khoảng cách có đỉnh ở $\qty{0.87}{kpc}$ và có một đuôi dài: 4,8 phần trăm các khoảng cách nằm xa hơn $\qty{2}{kpc}$. Trong 0,04 phần trăm các phép đo, thị sai âm và không cho khoảng cách nào cả.
 
 ::: figure fig:dst-inverse-bias {fig=a1-06-inverse-bias width=0.8 interactive=dst-inverse-bias}
 Mô hình khoảng cách từ một thị sai có sai số 30 phần trăm: một ngôi sao ở $\qty{1}{kpc}$, có thị sai thật 1 mas, đo với sai số theo phân bố chuẩn 0,3 mas. (a) Phân bố của thị sai đo được; dải tô là một độ lệch chuẩn ở mỗi phía, từ 0,7 đến 1,3 mas. (b) Phân bố của khoảng cách $d = 1/\varpi$ mà các thị sai này cho. Cùng dải đó chạy từ $\qty{0.77}{kpc}$ đến $\qty{1.43}{kpc}$, không đối xứng quanh khoảng cách thật (nét đứt), và đỉnh ở $\qty{0.87}{kpc}$.
 :::
 
-Ngay cả với sai số nhỏ, $1/\varpi$ tính trung bình vẫn quá lớn. Viết thị sai đo được là $\varpi = \varpi_0(1 + \varepsilon)$, trong đó $\varpi_0$ là thị sai thật và $\varepsilon$ là một sai số ngẫu nhiên có trung bình 0 và độ lệch chuẩn $f = \sigma_\varpi/\varpi_0$. Với $\varepsilon$ nhỏ,
+Ngay cả với sai số nhỏ, $1/\varpi$ tính trung bình vẫn quá lớn. Viết thị sai đo được là $\varpi = \varpi_0(1 + \varepsilon)$, trong đó $\varpi_0$ là thị sai thật. Sai số ngẫu nhiên $\varepsilon$ có trung bình 0 và độ lệch chuẩn $f = \sigma_\varpi/\varpi_0$. Với $\varepsilon$ nhỏ,
 $$ \frac{1}{\varpi} = \frac{1}{\varpi_0} \frac{1}{1 + \varepsilon} \approx \frac{1}{\varpi_0}\left(1 - \varepsilon + \varepsilon^2\right) . $$
-Trung bình của $\varepsilon$ là 0 và trung bình của $\varepsilon^2$ là $f^2$, nên trung bình của $1/\varpi$ vào khoảng $(1 + f^2)/\varpi_0$. Sai số tương đối 10 phần trăm làm khoảng cách tính trung bình lớn hơn 1 phần trăm. Ở 30 phần trăm, chuỗi không còn đúng, và đuôi dài của @fig:dst-inverse-bias chiếm ưu thế. Vì vậy thị sai, chứ không phải khoảng cách, là đại lượng đo được. Hãy lấy trung bình các thị sai, không phải các khoảng cách, và chỉ đổi thị sai trung bình thành khoảng cách ở bước cuối. Với một ngôi sao có sai số tương đối 30 phần trăm, $1/\varpi$ là một ước lượng kém cho khoảng cách của nó.
+Trung bình của $\varepsilon$ là 0 và trung bình của $\varepsilon^2$ là $f^2$, nên trung bình của $1/\varpi$ vào khoảng $(1 + f^2)/\varpi_0$. Sai số tương đối 10 phần trăm làm khoảng cách tính trung bình lớn hơn 1 phần trăm. Ở 30 phần trăm, chuỗi không còn đúng, và đuôi dài của @fig:dst-inverse-bias chiếm ưu thế. Thị sai, chứ không phải khoảng cách, là đại lượng đo được, nên hãy lấy trung bình các thị sai, không phải các khoảng cách, và chỉ đổi thị sai trung bình thành khoảng cách ở bước cuối. Với một ngôi sao có sai số tương đối 30 phần trăm, $1/\varpi$ là một ước lượng kém cho khoảng cách của nó.
 
 ## Gaia DR3 và DR4
 
-Gaia DR3 có cùng các vị trí, thị sai và chuyển động riêng như lần công bố sớm trước nó, và thêm vận tốc xuyên tâm của hơn 33 triệu ngôi sao [@vallenari2023]. Gaia DR4, công bố tháng 12 năm 2026, dùng 66 tháng đo đạc, gần gấp đôi 34 tháng của DR3 [@esa2026gaiarelease]. Nó chứa khoảng 2,8 tỉ nguồn [@esa2026gaiadr4]. Trong một mô hình mà các sai số ngẫu nhiên giảm theo nghịch đảo căn bậc hai của thời gian, như với các photon cộng dồn trong thời gian dài hơn, DR4 làm chúng nhỏ đi theo hệ số $\sqrt{34/66} = 0{,}72$. Các sai số chung và điểm không không giảm theo cách này. ESA dự kiến lần công bố cuối cùng, DR5, không sớm hơn cuối năm 2030 [@esa2026gaiarelease].
+Gaia DR3 có cùng các vị trí, thị sai và chuyển động riêng như lần công bố sớm trước nó. Nó thêm vận tốc xuyên tâm của hơn 33 triệu ngôi sao [@vallenari2023]. Gaia DR4, công bố tháng 12 năm 2026, dùng 66 tháng đo đạc, gần gấp đôi 34 tháng của DR3 [@esa2026gaiarelease]. Nó chứa khoảng 2,8 tỉ nguồn [@esa2026gaiadr4]. Giả sử các sai số ngẫu nhiên giảm theo nghịch đảo căn bậc hai của thời gian, như với các photon cộng dồn trong thời gian dài hơn. Khi đó DR4 làm chúng nhỏ đi theo hệ số $\sqrt{34/66} = 0{,}72$. Các sai số chung và điểm không không giảm theo cách này. ESA dự kiến lần công bố cuối cùng, DR5, không sớm hơn cuối năm 2030 [@esa2026gaiarelease].
 
 ## Khoảng cách của cụm Hyades
 
-Hyades là một cụm gồm hàng trăm ngôi sao trong chòm Kim Ngưu. Các thành viên của nó sinh ra cùng nhau, nên chúng ở gần nhau trong không gian và chuyển động cùng nhau. Cụm sao đủ gần để Gaia đo mỗi thị sai đến vài phần trăm hoặc tốt hơn, và đủ lớn để các ngôi sao trải ra theo chiều sâu. Thí nghiệm này tìm khoảng cách của cụm từ Gaia DR3.
+Hyades là một cụm gồm hàng trăm ngôi sao trong chòm Kim Ngưu. Các thành viên của nó sinh ra cùng nhau, nên chúng ở gần nhau trong không gian và chuyển động cùng nhau. Cụm sao đủ gần để Gaia đo mỗi thị sai đến vài phần trăm hoặc tốt hơn. Nó cũng đủ lớn để các ngôi sao trải ra theo chiều sâu. Thí nghiệm này tìm khoảng cách của cụm từ Gaia DR3.
 
 ::: lab lab:dst-hyades (Khoảng cách của cụm Hyades từ Gaia DR3) {kind=data data=gaia-dr3-hyades}
 *Mục tiêu.* Tìm khoảng cách của cụm Hyades từ thị sai trung bình của các ngôi sao của nó, cùng độ bất định của trung bình và độ trải của cụm theo chiều sâu.

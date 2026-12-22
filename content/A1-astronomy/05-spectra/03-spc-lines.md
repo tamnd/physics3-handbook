@@ -2,7 +2,7 @@
 title: Line spectra
 ---
 
-A hot dense body glows with a continuous band of colours (@sec:spc-blackbody). The light of a flame coloured by salt, or of a lamp of thin gas, is different. A grating spreads it into a few sharp bright lines, with dark gaps between them. Where do these lines come from? This section answers, and shows how the lines tell one element from another. The same lines, dark this time, cross the spectrum of the Sun and of the stars.
+A hot dense body glows with a continuous band of colours (@sec:spc-blackbody). The light of a flame coloured by salt, or of a lamp of thin gas, is different. A grating spreads it into a few sharp bright lines, with dark gaps between them. This section shows where these lines come from, and how they tell one element from another. The same lines, dark this time, cross the spectrum of the Sun and of the stars.
 
 ## Kirchhoff and Bunsen
 
@@ -26,7 +26,7 @@ The words "hot" and "cooler" compare the gas with what lies behind it. So the sa
 
 ## The lines of hydrogen
 
-Which spectrum should we try to explain first? Hydrogen, the lightest atom, has the simplest one. A tube of hydrogen at low pressure, with a current through it, shows four visible lines: red, blue-green, blue and violet. Astronomers call them H$\alpha$, H$\beta$, H$\gamma$ and H$\delta$. In 1885 Johann Balmer, a teacher in Basel, found a rule for their wavelengths [@balmer1885]:
+To explain the lines, we start with hydrogen, the lightest atom, which has the simplest spectrum. A tube of hydrogen at low pressure, with a current through it, shows four visible lines: red, blue-green, blue and violet. Astronomers call them H$\alpha$, H$\beta$, H$\gamma$ and H$\delta$. In 1885 Johann Balmer, a teacher in Basel, found a rule for their wavelengths [@balmer1885]:
 $$ \lambda = B\,\frac{n^2}{n^2 - 4}, \qquad n = 3, 4, 5, \ldots $$ {#eq:spc-balmer}
 Here $n$ is a whole number, and Balmer took $B = \qty{364.56}{nm}$ from the wavelengths that Anders Ångström had measured. The line $n = 3$ is H$\alpha$, $n = 4$ is H$\beta$, and so on. All the lines of hydrogen that obey @eq:spc-balmer make up the **Balmer series**. As $n$ grows, the fraction $n^2/(n^2 - 4)$ falls towards 1, so the lines crowd towards the limit $\lambda = B$, in the near ultraviolet.
 
@@ -58,7 +58,7 @@ Balmer's rule fits the lines, but it does not say why they are there. In 1913 Ni
 $$ E_n = -\frac{\qty{13.6}{eV}}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:spc-levels}
 The energies are in electronvolts: $\qty{1}{eV}$ is the energy that an electron gains across a voltage of $\qty{1}{V}$, $\qty{1.602e-19}{J}$. The zero of energy is the electron free and at rest, far from the proton, so a bound electron has a negative energy. The level $n = 1$, at $\qty{-13.6}{eV}$, is the [[ground-state>|ground state]], and the others are [[excited-state>|excited states]]. To free the electron from the ground state takes $\qty{13.6}{eV}$, the [[ionization-energy>|ionization energy]] of hydrogen.
 
-How does such an atom make light? An atom in a higher level can fall to a lower one. It sends out the difference of energy as one [[photon>]], a packet of light. The energy of a photon and its wavelength are tied by
+How does such an atom make light? An atom in a higher level can fall to a lower one and send out the energy difference as one [[photon>]], a packet of light. The energy of a photon and its wavelength are tied by
 $$ E = \frac{hc}{\lambda} , $$ {#eq:spc-photon-energy}
 where $h = \const[4]{h}$ is the [[planck-constant>|Planck constant]] and $c$ is the speed of light. The wavelength here is the wavelength in vacuum. With the exact values of $h$, $c$ and $\qty{1}{eV}$, $hc = \qty{1239.84}{eV nm}$. So a photon of red light at $\qty{700}{nm}$ carries $\qty{1.77}{eV}$, and one of violet light at $\qty{400}{nm}$ carries $\qty{3.10}{eV}$, @fig:spc-photon-energy.
 
@@ -66,7 +66,7 @@ where $h = \const[4]{h}$ is the [[planck-constant>|Planck constant]] and $c$ is 
 The energy of one photon against its wavelength in vacuum, @eq:spc-photon-energy, from $\qty{100}{nm}$ to $\qty{1000}{nm}$, with the visible band in colour. The dots mark four lines of this chapter: Lyman $\alpha$ of hydrogen in the ultraviolet, the green line of mercury, the sodium line D2 and H$\alpha$. For the lines of the visible, NIST gives the wavelength in air [@kramida2026], and the dots use the wavelength in vacuum, 1.000277 times longer.
 :::
 
-Wavelengths measured in air are shorter than in vacuum, because light is slower in air. In the visible the factor is 1.00028, so the difference shows only in the fourth figure. NIST lists the visible lines in air, and so does this chapter. But in @eq:spc-photon-energy the wavelength must be the one in vacuum.
+Wavelengths measured in air are shorter than in vacuum, because light is slower in air. In the visible the factor is 1.00028, so the difference shows only in the fourth figure. NIST lists the visible lines in air, and so does this chapter, but in @eq:spc-photon-energy the wavelength must be the one in vacuum.
 
 ::: derivation der:spc-balmer-bohr (Balmer's formula from the levels)
 A jump from the level $n$ down to the level 2 sends out a photon of energy $E = E_n - E_2$. By @eq:spc-levels,
@@ -108,7 +108,7 @@ The visible lines of four elements, with wavelengths in air from the NIST Atomic
 
 An atom that has lost an electron, an ion, has other levels and so other lines. Astronomers write the neutral atom with I and the ion that has lost one electron with II. So He I is helium, and Ca II is calcium with one electron gone. Molecules give bands of many close lines. The lines of a lamp tell what it holds. A sodium street lamp shines in the yellow pair of sodium, and a fluorescent tube shows the lines of mercury. @sec:spc-dvd-lab uses these lines to calibrate a spectroscope made at home.
 
-A line tells that an element is there. Its strength is another matter, because it depends also on the temperature and the density of the gas. @sec:spc-sun-lines shows how this affects the reading of the Sun.
+A line tells that an element is there, but its strength depends also on the temperature and the density of the gas. @sec:spc-sun-lines shows how this affects the reading of the Sun.
 
 ::: check chk:spc-lines
 1. A tube of thin neon gas glows red when a current passes through it. What kind of spectrum does it give? What kind does the hot filament of an old light bulb give?

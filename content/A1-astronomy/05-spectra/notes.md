@@ -6,7 +6,7 @@ title: Notes
 
 Newton described his prism in a letter that the Royal Society printed in 1672 [@newton1672]. The band of colours on his wall was about five times longer than it was broad. From this he concluded that white light is a "Heterogeneous mixture of differently refrangible Rays".
 
-In 1860 Kirchhoff showed that, at one temperature and one wavelength, all bodies have the same ratio of emission to absorption [@kirchhoff1860]. This ratio equals the emission of a black body. So the search for the curve of a black body began with this law.
+In 1860 Kirchhoff showed that, at one temperature and one wavelength, all bodies have the same ratio of emission to absorption [@kirchhoff1860]. This ratio equals the emission of a black body, so the search for the curve of a black body began with this law.
 
 Stefan found in 1879, from the measurements of others, that the power of a hot body grows as the fourth power of its absolute temperature [@stefan1879]. Boltzmann derived the law in 1884 from thermodynamics and the pressure of light [@boltzmann1884]. Then Wien showed in 1893 that the peak of the curve moves as $1/T$ [@wien1893].
 
@@ -24,7 +24,7 @@ In 1835 Comte claimed that the chemical make-up of the stars would stay unknown.
 
 Doppler proposed in 1842 that the motion of a source or of an observer changes the frequency that the observer measures. He proposed it for sound and for light [@doppler1842]. He used it to explain the colours of double stars, but that was wrong. In 1868 Huggins compared the lines of Sirius and other bright stars with the lines of a source in the laboratory. He wanted to find whether the stars move towards the Earth or away from it [@huggins1868]. Vogel and Scheiner at Potsdam measured the shifts on photographs from 1888, against the line H$\gamma$ of a tube of hydrogen in the telescope. In 1892 they gave the radial velocities of 51 stars [@hearnshaw2010].
 
-The dark gap in the light of a high-pressure sodium lamp repeats, inside one tube, the test of Kirchhoff in which a flame darkened the D lines of the Sun (@sec:spc-lines). Cooler sodium near the wall absorbs the middle of the broad lines of the hot sodium behind it [@nijdam2022].
+The dark gap in the light of a high-pressure sodium lamp repeats the test of Kirchhoff inside one tube. In that test a flame darkened the D lines of the Sun (@sec:spc-lines). Cooler sodium near the wall absorbs the middle of the broad lines of the hot sodium behind it [@nijdam2022].
 
 ## Uses today
 
@@ -34,7 +34,7 @@ The faint microwave light of the sky is the light of a black body. The instrumen
 
 Chemists still find metals by their lines, in flames and in hot plasmas, and the lines of mercury and neon calibrate spectrometers. Astronomers read the make-up of the Sun from its lines with models of its outer layers, line by line. The values of Asplund and co-workers are the standard of the field [@asplund2021]. The atlas of @fig:spc-fraunhofer-solar is a reference for the lines of the Sun [@kurucz2005].
 
-In 1995 Mayor and Queloz found the first planet around a star like the Sun, 51 Pegasi b, from a Doppler shift of its star that repeats every 4.23 days [@mayor1995]. Gaia DR3 gives the radial velocities of more than 33 million stars from the shifts of their lines [@vallenari2023].
+In 1995 Mayor and Queloz found the first planet around a star like the Sun, 51 Pegasi b. They found it from a Doppler shift of its star that repeats every 4.23 days [@mayor1995]. Gaia DR3 gives the radial velocities of more than 33 million stars from the shifts of their lines [@vallenari2023].
 
 The calibration of @lab:spc-dvd-spectroscope has the steps of any calibration on the lines of a lamp. Lines of known wavelength fix the scale, a fit turns pixels into wavelengths, and the residuals show how good the fit is. The fit of a straight line and the uncertainty of what it predicts follow from least squares [@taylor1997, Chapter 8].
 

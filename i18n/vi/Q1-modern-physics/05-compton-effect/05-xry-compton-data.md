@@ -1,7 +1,7 @@
 ---
 title: "Số liệu của Compton và từng sự kiện"
 source: content/Q1-modern-physics/05-compton-effect/05-xry-compton-data.md
-source_hash: "9aa08776"
+source_hash: "ae746d16"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Công thức không có hằng số tự do thì dễ kiểm tra và cũng dễ 
 
 ## Phổ của Compton
 
-Compton phải đo một tia yếu bằng máy quang phổ có độ phân giải cao, mà hai yêu cầu này cản trở nhau. Ông giải quyết bằng một ống tia X do chính ông thiết kế.
+Compton phải đo một tia yếu bằng máy quang phổ có độ phân giải cao. Muốn phân giải tốt hơn thì khe phải hẹp hơn, mà khe hẹp hơn lại cho qua còn ít hơn nữa một tia vốn đã yếu. Ông giải quyết bằng một ống tia X do chính ông thiết kế.
 
 ::: experiment xp:xry-compton1923 (Phổ của tia X tán xạ, 1923)
 Arthur Compton đặt bia molypđen làm nguội bằng nước của một ống hẹp cách khối than chì khoảng $\qty{2}{cm}$ [@compton1923]. Ở $\qty{1.5}{kW}$, tia chiếu vào than chì mạnh gấp 125 lần so với ống Coolidge thông thường. Tia tán xạ đi qua hai khe cách nhau khoảng $\qty{18}{cm}$ và rộng $\qty{0.01}{cm}$. Tinh thể canxit phản xạ chúng ở bậc một vào buồng ion hoá. Hình 4 của ông cho vạch K-alpha của ống và các tia tán xạ ở $45°$, $90°$ và $135°$. Dù với ống này, tia tán xạ vẫn yếu hơn chùm tới khoảng $25\,000$ lần. Compton kẻ đường P qua đỉnh của tia tới và đường T ở chỗ công thức của ông đặt đỉnh dịch. Sai khác dưới 1 phút cung, tức khoảng $\qty{0.1}{pm}$, các đỉnh không dịch nằm trên P và các đỉnh dịch nằm trên T. Số liệu trích từ hình vẽ là bộ dữ liệu `data/Q1/compton1923`.
@@ -45,7 +45,7 @@ Lấy $\lambda = \qty{71.07}{pm}$, vạch K-alpha trung bình của molypđen �
 
 *Kết quả.* Độ dịch là $\qty{0.546}{pm}$, $\qty{2.409}{pm}$ và $\qty{4.154}{pm}$; @eq:xry-compton cho $\qty{0.711}{pm}$, $\qty{2.426}{pm}$ và $\qty{4.142}{pm}$. Phép khớp cho $\lambda_\mathrm{C} = \qty{2.415}{pm}$, với $s = \qty{0.117}{pm}$ và sai số chuẩn $\qty{0.058}{pm}$, @fig:xry-compton-fit. Riêng sai số đọc thì nhỏ hơn. Hiệu của hai đỉnh có sai số $0{,}3\sqrt{2} = 0{,}42$ phút cung, tức $\qty{0.075}{pm}$ ở góc này, nên hệ số góc có sai số $\qty{0.037}{pm}$. Ta giữ sai số lớn hơn: $\lambda_\mathrm{C} = (2{,}415 \pm 0{,}058)\ \mathrm{pm}$. Giá trị này thấp hơn giá trị CODATA $\qty{2.42631}{pm}$ là $\qty{0.011}{pm}$ [@mohr2025], tức 0,2 sai số chuẩn. Khi đó $m_\mathrm{e} = (9{,}15 \pm 0{,}22) \times 10^{-31}\ \mathrm{kg}$, so với $\qty{9.109e-31}{kg}$. Chính Compton cho $h/(mc) = \qty{2.42}{pm}$ [@compton1923].
 
-*Những điểm cần nghi ngờ.* Phần dư là $\qty{-0.162}{pm}$, $\qty{-0.006}{pm}$ và $\qty{0.031}{pm}$, nên điểm ở $45°$ nằm thấp hẳn dưới đường thẳng. Ở góc này hai đỉnh chồng lên nhau, mỗi đỉnh bị kéo về phía đỉnh kia, nên độ dịch đọc được bị nhỏ đi. Riêng hai điểm còn lại cho $\lambda_\mathrm{C} = \qty{2.427}{pm}$. Thang của hình vẽ cũng có thể lệch điểm không. Độ lệch ấy dời cả hai đỉnh trong một khung đi cùng một góc, nên bị khử trong hiệu của chúng. Nó chỉ tác động qua thừa số $\cot\theta_\mathrm{B}$ dùng để đổi góc thành bước sóng. Độ lệch 2 phút cung làm mọi độ dịch thay đổi khoảng 0,5 phần trăm. Sai số này như nhau ở cả ba góc, nên phép khớp không làm nó nhỏ đi. Với 2 phút cung, nó dời hệ số góc $\qty{0.012}{pm}$, nhỏ hơn nhiều so với độ tản mát. Bước sóng $\lambda$ cũng là thừa số chung của cả ba độ dịch. Sai số $\qty{0.1}{pm}$ của nó chỉ làm hệ số góc đổi 0,14 phần trăm.
+*Những điểm cần nghi ngờ.* Phần dư là $\qty{-0.162}{pm}$, $\qty{-0.006}{pm}$ và $\qty{0.031}{pm}$, nên điểm ở $45°$ nằm thấp hẳn dưới đường thẳng. Ở góc này hai đỉnh chồng lên nhau, mỗi đỉnh bị kéo về phía đỉnh kia, nên độ dịch đọc được bị nhỏ đi. Riêng hai điểm còn lại cho $\lambda_\mathrm{C} = \qty{2.427}{pm}$. Thang của hình vẽ cũng có thể lệch điểm không. Độ lệch ấy dời cả hai đỉnh trong một khung đi cùng một góc, nên bị khử trong hiệu của chúng. Nó chỉ tác động qua thừa số $\cot\theta_\mathrm{B}$ dùng để đổi góc thành bước sóng. Độ lệch 2 phút cung làm mọi độ dịch thay đổi khoảng 0,5 phần trăm. Sai số này như nhau ở cả ba góc, nên phép khớp không làm nó nhỏ đi. Với 2 phút cung, nó dời hệ số góc $\qty{0.012}{pm}$, nhỏ hơn nhiều so với độ tản mạn. Bước sóng $\lambda$ cũng là thừa số chung của cả ba độ dịch. Sai số $\qty{0.1}{pm}$ của nó chỉ làm hệ số góc đổi 0,14 phần trăm.
 :::
 
 ::: figure fig:xry-compton-fit {fig=q1-05-compton-fit width=0.8}
