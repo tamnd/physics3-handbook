@@ -1,0 +1,11 @@
+key: cie2019
+type: web
+authors: [International Commission on Illumination (CIE)]
+title: CIE spectral luminous efficiency for photopic vision
+publisher: CIE, Vienna
+year: 2019
+doi: 10.25039/CIE.DS.dktna2s3
+url: https://files.cie.co.at/Publications-datasets/CIE_sle_photopic.csv
+accessed: 2026-12-22
+open: true
+note: The photopic luminous efficiency function V(lambda) of the CIE 1924 standard observer, from 360 to 830 nm in steps of 1 nm, from Table 1 of CIE 018:2019; licence CC BY-SA 4.0. The data set cie-vlambda of E3 Chapter 1.
