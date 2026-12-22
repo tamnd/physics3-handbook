@@ -46,7 +46,7 @@ def fbd_errors(a, b, c):
     a.text(tuple(m + (0.0, F)), "push of the ice", pos="above", gap=2, color="series3")
     wrong(a, (0.18, 0.06), (0.32, 0.0), "force of motion", "above", gap=9)
 
-    table(b, -0.85, 0.85, 0.0, leg=0.18)
+    table(b, -0.85, 0.85, 0.0, leg=0.1)
     mb = book(b, -0.25, 0.0, w=0.5, h=0.12)
     ph.force(b, mb - (0.15, 0.0), (0.0, -F), kind="weight")
     ph.force(b, (mb[0] + 0.02, 0.0), (0.0, F), kind="normal")
