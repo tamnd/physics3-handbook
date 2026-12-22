@@ -34,7 +34,7 @@ A rider takes a turn of radius $R = \qty{10}{m}$ at $\qty{20}{km/h}$ on a flat r
 $$ \tan\phi = \frac{\qty{30.86}{m^2/s^2}}{\const{g} \times \qty{10}{m}} = 0.315 , $$
 and $\phi = 17.5°$.
 
-*Check.* The tangent has no unit, as it must. At twice the speed, $\tan\phi$ is four times larger, 1.26, and $\phi = 51.6°$: the lean grows fast with the speed. @fig:bik-lean-speed shows the lean against the speed for three radii.
+*Check.* The tangent has no unit, as it must. At twice the speed, $\tan\phi$ is four times larger, 1.259, and $\phi = 51.5°$: the lean grows fast with the speed. @fig:bik-lean-speed shows the lean against the speed for three radii.
 :::
 
 ::: figure fig:bik-lean-speed {fig=b1-05-lean-speed width=0.8 interactive=bik-lean}

@@ -38,7 +38,7 @@ for x0 in TAN:
 ALT = ("Two tracks seen from above, running from left to right. The back track is a smooth solid curve; the front "
        "track is dashed and swings farther to each side, crossing the back track. At three points of the back "
        "track a short straight line, the tangent, runs forward to the right and ends with a dot on the front track. "
-       "The first of these lines is labelled w.")
+       "The second of these lines is labelled w.")
 
 
 @figure("b1-05-tracks", size=(4.5, 1.4), alt=ALT)
@@ -52,5 +52,5 @@ def tracks_fig(c):
         c.segment(p, q, color="ink", width=0.8)
         c.point(p, r=1.8)
         c.point(q, color="accent", r=2.0)
-        if k == 0:
-            c.label((p + q) / 2, "w", pos="above left")
+        if k == 1:
+            c.label((p + q) / 2, "w", pos="below left")

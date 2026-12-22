@@ -32,7 +32,8 @@ def turn_fbd(c):
     pts = rear(c, (0, 0), PHI, color="muted", cm=False)
     cm = pts["cm"]
     c.helper((0, 0), (0, 1.45))
-    c.angle((0, 0), (0, 1), UP, label=r"\phi", r=30)
+    c.angle((0, 0), (0, 1), UP, r=20)
+    c.label((-0.045, 0.256), r"\phi", pos="center")    # in the wedge, below the leg of the rider
     ph.dimension(c, (0, 0), cm, "h", offset=-0.55)
     ph.cm_mark(c, cm, r=0.05)
     ph.force(c, cm, (0, -FN), "m g", kind="weight")

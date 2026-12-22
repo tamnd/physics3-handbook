@@ -26,8 +26,8 @@ ALT = ("A wheel seen from behind, leaning to the left, on a hatched ground. At i
        "the centre C and the radius rho, which touches the ground at the point T right below C. A dashed line, the "
        "plane of the wheel, runs from the ground a little to the right of T up through C to past the centre of "
        "mass; it makes the angle phi w with a dashed vertical line. A second line runs from T to the centre of "
-       "mass and makes the smaller angle phi with a dashed vertical line through T. A thin line joins the name phi "
-       "w, on the right, to its angle.")
+       "mass and makes the smaller angle phi with a dashed vertical line through T. Thin lines join the name T, on "
+       "the right, to its point and the name phi w, on the right, to its angle.")
 
 
 @figure("b1-05-exr-tyre", size=(2.6, 2.6), alt=ALT)
@@ -39,9 +39,13 @@ def exr_tyre(c):
     c.segment((0, 0), CM, color="ink", width=0.9)
     ph.cm_mark(c, CM, r=0.04)
     c.segment(C, (0, 0), color="ink", width=0.6)
-    c.label((0, RHO / 2), r"\rho", pos="left")
+    RAD = C + RHO * np.array([math.cos(math.radians(-30)), math.sin(math.radians(-30))])
+    c.segment(C, RAD, color="ink", width=0.6)
+    c.label(RAD, r"\rho", pos="right")                  # outside the tyre, clear of the dashed lines
     c.point(C, "C", pos="above right", r=1.8)
-    c.point((0, 0), "T", pos="below left", r=2.0)
+    c.point((0, 0), None, r=2.0)
+    c.segment((0.012, 0.004), (0.235, 0.04), color="muted", width=0.5)   # stays below the tyre and clear of the hatching
+    c.label((0.235, 0.04), "T", pos="right")
     c.helper((0, 0), (0, 1.0))
     c.helper(E, E + (0, 0.62))
     c.angle((0, 0), (0, 1), CM, label=r"\phi", r=108)

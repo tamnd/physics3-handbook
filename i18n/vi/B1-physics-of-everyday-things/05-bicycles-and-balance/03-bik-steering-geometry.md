@@ -1,7 +1,7 @@
 ---
 title: Hình học của bộ lái
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/03-bik-steering-geometry.md
-source_hash: "b81d940d"
+source_hash: "33c2a309"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Khoảng vết theo góc cổ lái, với bánh xe bán kính $\qty{0.34}{m}$ v�
 
 Khoảng vết quan trọng vì bánh trước và phuộc quay quanh trục lái. Lực tác dụng lên lốp tại điểm tiếp xúc có mômen đối với trục này (@eq:torque). Chỉ thành phần vuông góc với mặt phẳng bánh xe mới có tác dụng. Khi bánh hướng thẳng về phía trước, cánh tay đòn của thành phần đó là khoảng vết pháp tuyến $c_\mathrm{n}$. Khoảng vết đặt điểm tiếp xúc ở sau trục lái. Vì vậy lực đẩy điểm tiếp xúc sang một bên sẽ làm đầu bánh xe quay sang bên kia.
 
-Trước hết, xét lực ngang của mặt đất lên lốp. Cơn gió giật đẩy xe tạo ra lực như vậy, ma sát khi rẽ cũng thế. Điểm tiếp xúc bị đẩy sang một bên, và bánh xe quay tới khi lăn theo hướng bị đẩy. Bánh xe đẩy siêu thị cũng làm đúng như thế. Trục bánh nằm sau chốt xoay, nên bánh tự xếp thẳng theo hướng chuyển động.
+Trước hết, xét lực ngang của mặt đất lên lốp. Giả sử cơn gió từ bên trái đẩy xe sang phải. Lốp không trượt, vì mặt đất giữ nó bằng lực ma sát hướng sang trái, đặt tại điểm tiếp xúc. Lực này đẩy điểm tiếp xúc sang trái, nên đầu bánh xe quay sang phải. Vì vậy bánh xe quay tới khi lăn theo hướng gió đẩy. Ma sát khi rẽ cũng tác dụng lên bánh xe theo cách như thế. Bánh trước của xe đẩy siêu thị cũng vậy. Đẩy xe sang phải, mặt sàn giữ bánh bằng lực hướng sang trái tại điểm tiếp xúc. Trục bánh nằm sau chốt xoay, nên bánh xoay tới khi lăn sang phải, thẳng hàng với chuyển động.
 
 Tiếp theo, xét lực thẳng đứng của mặt đất lên bánh trước, $F_\mathrm{N,F}$, khi xe nghiêng góc $\phi$. Bánh xe cũng nghiêng, nên lực thẳng đứng không còn nằm trong mặt phẳng bánh xe. Thành phần vuông góc với mặt phẳng là $F_\mathrm{N,F}\sin\phi$, và nó đẩy điểm tiếp xúc ra phía ngoài chỗ nghiêng. Điểm tiếp xúc nằm sau trục lái, nên đầu bánh xe quay vào phía nghiêng. Mômen lực đối với trục lái là
 $$ \tau = F_\mathrm{N,F}\,c_\mathrm{n}\sin\phi . $$ {#eq:bik-steer-torque}

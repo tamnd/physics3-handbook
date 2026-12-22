@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.21pt" height="182.16pt" viewBox="0 0 183.21 182.16">
 <!-- figure b1-05-turn-fbd from figs/B1/b1-05-turn-fbd.py, function turn_fbd; fig:bik-turn-fbd -->
-<metadata id="m3-figure">{"name": "b1-05-turn-fbd", "source": "figs/B1/b1-05-turn-fbd.py", "function": "turn_fbd", "labels": ["fig:bik-turn-fbd"], "sha256": "69145056c1e7a469a602c1172c3fe3c7fa554cbceb32b49ed91886efbada8c84", "sidecar": "48692bbe6ec9c786a4ff87a29f5ad5a26763bef1760cc10026591771d51cf698", "alt": "A bicycle and its rider seen from behind, leaning to the left on a hatched ground, with the words centre of the turn and an arrow pointing to the left. A dashed vertical line rises from the contact, and the bicycle makes the angle phi with it; the distance h runs along the bicycle to the centre of mass. An arrow labelled m g points down from the centre of mass. From the contact an arrow labelled F N points up and an arrow labelled F f points to the left. A dashed arrow from the contact, their sum, points up along the bicycle."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-turn-fbd", "source": "figs/B1/b1-05-turn-fbd.py", "function": "turn_fbd", "labels": ["fig:bik-turn-fbd"], "sha256": "7e21168c16bd838573ea54663f2b9380da1befb6528818d2d91b68917fd56d47", "sidecar": "48692bbe6ec9c786a4ff87a29f5ad5a26763bef1760cc10026591771d51cf698", "alt": "A bicycle and its rider seen from behind, leaning to the left on a hatched ground, with the words centre of the turn and an arrow pointing to the left. A dashed vertical line rises from the contact, and the bicycle makes the angle phi with it; the distance h runs along the bicycle to the centre of mass. An arrow labelled m g points down from the centre of mass. From the contact an arrow labelled F N points up and an arrow labelled F f points to the left. A dashed arrow from the contact, their sum, points up along the bicycle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -104,10 +104,7 @@
 <path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 81.35 -65.11 L 98.22 -55.36 L 81.38 -14.49 L 54.4 -30.07 Z M 81.35 -65.11 " transform="matrix(0.995, 0, 0, -0.995, -9.247, 2.232)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 70.33 -12.16 C 70.33 -7.59 66.62 -3.88 62.05 -3.88 C 57.48 -3.88 53.78 -7.59 53.78 -12.16 C 53.78 -16.73 57.48 -20.44 62.05 -20.44 C 66.62 -20.44 70.33 -16.73 70.33 -12.16 Z M 70.33 -12.16 " transform="matrix(0.995, 0, 0, -0.995, -9.247, 2.232)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 136.55 -141.2 L 136.55 0 " transform="matrix(0.995, 0, 0, -0.995, -9.247, 2.232)"/>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="116.12" y="109.018"/>
-</g>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 136.55 -111.32 L 135.87 -111.32 L 135.18 -111.35 L 134.51 -111.37 L 133.83 -111.43 L 133.14 -111.49 L 132.46 -111.57 L 131.79 -111.69 L 131.13 -111.8 L 130.45 -111.94 L 129.8 -112.08 L 129.12 -112.22 L 128.47 -112.42 L 127.81 -112.59 L 127.16 -112.82 L 126.54 -113.02 L 125.89 -113.27 L 124.64 -113.78 L 124.02 -114.07 L 123.4 -114.35 L 122.8 -114.66 L 122.17 -114.98 L 121.61 -115.31 " transform="matrix(0.995, 0, 0, -0.995, -9.247, 2.232)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 136.55 -121.27 L 136.09 -121.27 L 135.64 -121.3 L 135.18 -121.32 L 134.73 -121.35 L 134.28 -121.41 L 133.83 -121.47 L 133.37 -121.52 L 132.92 -121.61 L 132.49 -121.69 L 132.04 -121.78 L 131.61 -121.89 L 131.16 -122 L 130.73 -122.14 L 130.28 -122.26 L 129.85 -122.43 L 129.43 -122.57 L 129.01 -122.74 L 128.61 -122.91 L 128.18 -123.11 L 127.79 -123.31 L 127.36 -123.51 L 126.97 -123.71 L 126.57 -123.93 " transform="matrix(0.995, 0, 0, -0.995, -9.247, 2.232)"/>
 <g clip-path="url(#clip-2)">
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 136.55 -141.2 L 189.87 -110.41 " transform="matrix(0.995, 0, 0, -0.995, -9.247, 2.232)"/>
 </g>
@@ -130,6 +127,9 @@
 <path fill="#1f2328" d="M 11.5 173.79 L 13.71 174.6 L 12.96 173.79 L 13.71 172.98 Z M 11.5 173.79 "/>
 <g clip-path="url(#clip-3)">
 <path fill="none" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.995, 0, 0, 0.995, 15.016, 173.79)"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="119.93" y="120.043"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="149.747" y="67.059"/>

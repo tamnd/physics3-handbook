@@ -1,7 +1,7 @@
 ---
 title: Rẽ và nghiêng
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/02-bik-turning.md
-source_hash: "c6037da2"
+source_hash: "6648240f"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Người đi xe rẽ trên khúc rẽ bán kính $R = \qty{10}{m}$ với tốc �
 $$ \tan\phi = \frac{\qty{30.86}{m^2/s^2}}{\const{g} \times \qty{10}{m}} = 0.315 , $$
 và $\phi = 17{,}5°$.
 
-*Kiểm tra.* Tang không có đơn vị, đúng như phải thế. Khi tốc độ gấp đôi, $\tan\phi$ gấp bốn, thành 1,26, và $\phi = 51{,}6°$: góc nghiêng tăng nhanh theo tốc độ. @fig:bik-lean-speed vẽ góc nghiêng theo tốc độ với ba bán kính.
+*Kiểm tra.* Tang không có đơn vị, đúng như phải thế. Khi tốc độ gấp đôi, $\tan\phi$ gấp bốn, thành 1,259, và $\phi = 51{,}5°$: góc nghiêng tăng nhanh theo tốc độ. @fig:bik-lean-speed vẽ góc nghiêng theo tốc độ với ba bán kính.
 :::
 
 ::: figure fig:bik-lean-speed {fig=b1-05-lean-speed width=0.8 interactive=bik-lean}
