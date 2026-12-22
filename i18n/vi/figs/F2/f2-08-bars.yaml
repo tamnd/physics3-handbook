@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-08-bars.py in Vietnamese.
+'$\text{independent}$': '$\text{độc lập}$'
+'$\zeta = 1.4,\ \text{compatible}$': '$\zeta = 1.4;\ \text{tương thích}$'
+'$r = 0.9,\ u(d) = 0.184$': '$r = 0.9;\ u(d) = 0.184$'
+'$\zeta = 2.17,\ \text{not compatible}$': '$\zeta = 2.17;\ \text{không tương thích}$'
+'$\text{as independent: }\zeta = 0.8$': '$\text{coi là độc lập: }\zeta = 0.8$'
+'Two panels, each with a vertical axis from 9.5 to 11.0 and two dots with vertical error bars, at x_1 and x_2. (a) x_1 at 10.0 with a bar from 9.7 to 10.3 and x_2 at 10.7 with a bar from 10.3 to 11.1; a dotted level line at 10.3, labelled, joins the top of the first bar to the bottom of the second. Below: independent; zeta = 1.4, compatible. (b) x_1 at 10.0 with a bar from 9.7 to 10.3 and x_2 at 10.4 with a bar from 10.0 to 10.8; the bars overlap. Below: r = 0.9, u(d) = 0.184; zeta = 2.17, not compatible; as independent: zeta = 0.8.': 'Hai hình, mỗi hình có một trục thẳng đứng từ 9,5 đến 11,0 và hai chấm với thanh sai số thẳng đứng, ở x_1 và x_2. (a) x_1 ở 10,0 với thanh từ 9,7 đến 10,3 và x_2 ở 10,7 với thanh từ 10,3 đến 11,1; một đường nằm ngang chấm chấm ở 10,3, có ghi số, nối đầu trên của thanh thứ nhất với đầu dưới của thanh thứ hai. Bên dưới: độc lập; zeta = 1,4, tương thích. (b) x_1 ở 10,0 với thanh từ 9,7 đến 10,3 và x_2 ở 10,4 với thanh từ 10,0 đến 10,8; hai thanh chồng lên nhau. Bên dưới: r = 0,9, u(d) = 0,184; zeta = 2,17, không tương thích; coi là độc lập: zeta = 0,8.'

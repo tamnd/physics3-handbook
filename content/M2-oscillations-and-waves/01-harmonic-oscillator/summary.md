@@ -4,7 +4,7 @@ title: Summary
 
 - A force that pulls a body back toward a position of equilibrium is a restoring force. When its size is proportional to the displacement, the motion is simple harmonic: $\ddot{x} = -\omega_0^2 x$, with $\omega_0 = \sqrt{k/m}$ for a body on a spring. Near a stable equilibrium almost every restoring force is close to linear, so the equation describes the small motions of almost every system.
 - On a vertical spring, gravity moves the position of equilibrium down by $\Delta = mg/k$ and does not change the motion about it. The period is $T = 2\pi\sqrt{\Delta/g}$.
-- The period does not depend on the amplitude, because the equation is linear and because no time can be made from $m$, $k$ and a length. Both arguments fail for a pendulum and for a spring with a force in $x^3$.
+- The period does not depend on the amplitude, because the equation is linear. Units say the same: a time made from $m$, $k$ and a length cannot contain the length. Both arguments fail for a pendulum and for a spring with a force in $x^3$.
 - The solution is $x = A\cos(\omega_0 t - \varphi)$, with the amplitude $A$, the angular frequency $\omega_0 = 2\pi f = 2\pi/T$ and the phase constant $\varphi$. The phase constant is a time in units of $T/2\pi$, not an angle in space.
 - The position $x_0$ and the velocity $v_0$ at one time fix the motion: $A = \sqrt{x_0^2 + (v_0/\omega_0)^2}$, with the signs of $x_0$ and $v_0$ to choose $\varphi$. The energy of the difference of two solutions shows that there is no other solution.
 - The oscillator is the shadow of a point that goes round the circle of reference. The velocity is a quarter period ahead of the position and has the amplitude $A\omega_0$. The acceleration is $-\omega_0^2 x$, always opposite to the displacement.

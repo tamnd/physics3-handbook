@@ -1,0 +1,62 @@
+# F4, chapter 2, fig:ctr-circle-square. The integral of dz/z round a square of side 2 that the reader moves, with
+# the angle turned against the fraction of the path run. The reader sets the centre of the square, cx + i cy. At the
+# start, centre 0, the figure is the still picture figs/F4/f4-02-circle-square.py: the square with the corners
+# +-1 +- i turns by 2 pi round 0, and the dashed square from 2 to 4 rises to 2 arctan(1/2) = 0.9273 and falls back to 0.
+inputs:
+  - key: cx
+    label:
+      en: "Centre of the square, real part"
+      vi: "Tâm hình vuông, phần thực"
+    min: -2.4
+    max: 3.6
+    step: 0.15
+    start: 0
+  - key: cy
+    label:
+      en: "Centre of the square, imaginary part"
+      vi: "Tâm hình vuông, phần ảo"
+    min: -1.5
+    max: 1.5
+    step: 0.15
+    start: 0
+readout:
+  - key: turn
+    label: "Im ∮ d<var>z</var>/<var>z</var>"
+    unit: ""
+    digits: 4
+  - key: wind
+    label:
+      en: "turns round 0"
+      vi: "số vòng quanh 0"
+    unit: ""
+    digits: 0
+  - key: peak
+    label:
+      en: "largest angle turned"
+      vi: "góc quay lớn nhất"
+    unit: ""
+    digits: 4
+  - key: dist
+    label:
+      en: "distance from 0 to the path"
+      vi: "khoảng cách từ 0 tới đường đi"
+    unit: ""
+    digits: 2
+say:
+  inside:
+    en: "The point 0 is inside the square, {dist} from its nearest side. The angle turned climbs to 2π, so ∮dz/z = 2πi: the path winds once round the pole of 1/z, however close it runs to it."
+    vi: "Điểm 0 nằm trong hình vuông, cách cạnh gần nhất {dist}. Góc đã quay leo tới 2π, nên ∮dz/z = 2πi: đường đi quấn quanh cực điểm của 1/z một lần, dù nó đi sát cực điểm tới đâu."
+  outside:
+    en: "The point 0 is outside the square, {dist} from it. The angle turned rises to {peak} and comes back to 0, so ∮dz/z = 0. As the square crosses 0, the integral jumps by 2πi."
+    vi: "Điểm 0 nằm ngoài hình vuông, cách nó {dist}. Góc đã quay lên tới {peak} rồi trở về 0, nên ∮dz/z = 0. Khi hình vuông đi qua 0, tích phân nhảy một lượng 2πi."
+# The still program: the square round 0 ends at 2 pi; the square from 2 to 4 peaks at 2 arctan(1/2) = 0.9272952 and
+# ends at 0. A side 0.05 from 0 swings the angle by nearly pi, 3.0417, and back.
+checks:
+  - in: {cx: 0, cy: 0}
+    out: {turn: 6.283185307179586, wind: 1, peak: 6.283185307179587, dist: 1, say: inside}
+  - in: {cx: 3, cy: 0}
+    out: {turn: 0, wind: 0, peak: 0.9272952180016125, dist: 2, say: outside}
+  - in: {cx: 0.9, cy: 0}
+    out: {wind: 1, dist: 0.09999999999999998, say: inside}
+  - in: {cx: 1.05, cy: 0}
+    out: {wind: 0, peak: 3.041675862145907, dist: 0.050000000000000044, say: outside}

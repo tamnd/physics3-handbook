@@ -1,12 +1,12 @@
 ---
 title: Lực quán tính li tâm trên Trái Đất
 source: content/M1-mechanics/13-accelerated-frames/05-centrifugal-force.md
-source_hash: "ad01d910"
+source_hash: "9d7b1708"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mặt đất là một hệ quy chiếu quay. Nó quay cùng Trái Đất với $\Omega = \qty{7.292e-5}{rad/s}$, và tốc độ quay chỉ thay đổi vài phần $10^8$ từ ngày này sang ngày khác, nên lực Euler của Mục 13.4 không đáng kể. Một vật đứng yên trên mặt đất có $\mathbf{v}' = \mathbf{0}$, nên lực Coriolis tác dụng lên nó cũng bằng không. Chỉ còn lại lực quán tính li tâm. Mục này tìm xem lực đó làm gì. Nó làm thay đổi độ lớn và hướng của gia tốc rơi tự do mà ta đo được, nó làm Trái Đất có hình dẹt, và nó tạo hình cho mặt nước trong một cái xô đang quay.
+Khuấy một tách trà, và mặt trà lõm xuống ở giữa, dâng lên ở thành tách. Điều tương tự xảy ra với biển trên Trái Đất đang quay: mặt biển ở xích đạo cao hơn. Mặt đất là một hệ quy chiếu quay, quay cùng Trái Đất với $\Omega = \qty{7.292e-5}{rad/s}$. Tốc độ quay chỉ thay đổi vài phần $10^8$ từ ngày này sang ngày khác, nên lực Euler của Mục 13.4 không đáng kể. Một vật đứng yên trên mặt đất có $\mathbf{v}' = \mathbf{0}$, nên lực Coriolis tác dụng lên nó cũng bằng không. Chỉ còn lại lực quán tính li tâm, và mục này tìm xem lực đó làm gì. Nó làm thay đổi độ lớn và hướng của gia tốc rơi tự do mà ta đo được, nó làm Trái Đất có hình dẹt, và nó tạo hình cho mặt nước trong một cái xô đang quay.
 
 ## Trọng lực trong hệ quy chiếu của Trái Đất {#sec:effective-gravity}
 
@@ -46,7 +46,7 @@ Quả dọi treo lệch một chút về phía xích đạo, nên ở nửa bắ
 *Kiểm tra.* Góc này là tỉ số giữa thành phần nằm ngang $\qty{0.0170}{m/s^2}$ và $g_0$. Khoảng cách 11 km bằng 1,7 phần nghìn của bán kính, cùng tỉ số với $\delta$ tính bằng radian.
 :::
 
-@fig:plumb-deviation-vs-latitude (a) vẽ @eq:plumb-deviation từ xích đạo đến cực. Hình (b) so sánh $g$ của mô hình tròn với một mô hình của Trái Đất thật được khớp với các phép đo. Trong mô hình tròn, $g = g_0 - \Omega^2 R\cos^2\lambda$ tăng từ $\qty{9.776}{m/s^2}$ ở xích đạo lên $g_0 = \const{g}$ ở cực. Mô hình thứ hai là trọng lực chuẩn của Trái Đất quy chiếu GRS 80. Nó không phải là một phép đo, nhưng nó khớp sát với các phép đo $g$ ở mực nước biển. Nó tăng từ $\qty{9.7803}{m/s^2}$ ở xích đạo lên $\qty{9.8322}{m/s^2}$ ở hai cực [@moritz2000]. Hiệu số, $\qty{0.0519}{m/s^2}$, lớn hơn $\qty{0.0339}{m/s^2}$ do sự quay. Phần còn lại, $\qty{0.0180}{m/s^2}$, đến từ hình dạng của Trái Đất. Trái Đất không tròn: một điểm ở cực gần tâm hơn một điểm trên xích đạo 21,4 km. Chính lực quán tính li tâm cũng tạo ra hình dạng này.
+@fig:plumb-deviation-vs-latitude (a) vẽ @eq:plumb-deviation từ xích đạo đến cực. Hình (b) so sánh $g$ của mô hình tròn với một mô hình của Trái Đất thật được khớp với các phép đo. Trong mô hình tròn, $g = g_0 - \Omega^2 R\cos^2\lambda$ tăng từ $\qty{9.776}{m/s^2}$ ở xích đạo lên $g_0 = \const{g}$ ở cực. Mô hình thứ hai là trọng lực chuẩn của Trái Đất quy chiếu GRS 80. Nó không phải là một phép đo, nhưng nó khớp sát với các phép đo $g$ ở mực nước biển. Nó tăng từ $\qty{9.7803}{m/s^2}$ ở xích đạo lên $\qty{9.8322}{m/s^2}$ ở hai cực [@moritz2000]. Hiệu số, $\qty{0.0519}{m/s^2}$, lớn hơn $\qty{0.0339}{m/s^2}$ do sự quay. Phần còn lại, $\qty{0.0180}{m/s^2}$, là do hình dạng của Trái Đất. Trái Đất không tròn: một điểm ở cực gần tâm hơn một điểm trên xích đạo 21,4 km. Chính lực quán tính li tâm cũng tạo ra hình dạng này.
 
 ::: figure fig:plumb-deviation-vs-latitude {fig=m1-13-plumb-deviation-vs-latitude width=1.0}
 (a) Góc $\delta$ giữa dây dọi và đường nối tới tâm, theo @eq:plumb-deviation, theo vĩ độ. Nó bằng không ở xích đạo và ở cực, và lớn nhất, $0{,}099^\circ$, ở $45^\circ$. (b) Gia tốc rơi tự do $g$ ở mực nước biển theo vĩ độ. Đường nét đứt là mô hình tròn với $g_0 = \const{g}$. Đường liền là trọng lực chuẩn của Trái Đất quy chiếu GRS 80, một mô hình được khớp với các phép đo [@moritz2000]. Mô hình tròn có đúng dạng của đường cong và 65 phần trăm mức tăng của nó; hình dẹt của Trái Đất cho phần còn lại.
@@ -54,7 +54,7 @@ Quả dọi treo lệch một chút về phía xích đạo, nên ở nửa bắ
 
 ## Hình dẹt của Trái Đất {#sec:flattening}
 
-Nước biển là một chất lỏng đứng yên trong hệ quy chiếu mặt đất. Mặt của nó phải vuông góc với $\mathbf{g}$ tại mỗi điểm, nếu không nước sẽ chảy dọc theo mặt đó. Một mặt vuông góc với $\mathbf{g}$ là một mặt có thế năng không đổi. Lực quán tính li tâm cũng có thế năng. Với một vật khối lượng $m$, thế năng đó là
+Trong hệ quy chiếu mặt đất, nước biển là một chất lỏng đứng yên. Vì vậy mặt của nó phải vuông góc với $\mathbf{g}$ tại mỗi điểm, nếu không nước sẽ chảy dọc theo mặt đó. Một mặt vuông góc với $\mathbf{g}$ là một mặt có thế năng không đổi. Lực quán tính li tâm cũng có thế năng. Với một vật khối lượng $m$, thế năng đó là
 
 $$ U_\text{cf} = -\tfrac12 m\Omega^2\rho^2, $$ {#eq:centrifugal-potential}
 
@@ -64,13 +64,13 @@ Huygens đưa ra ước lượng đầu tiên vào năm 1690. Đặt toàn bộ 
 
 $$ h = \frac{\Omega^2 R^2}{2g} = \qty{11.0}{km}. $$
 
-Trong mô hình này, bán kính ở xích đạo dài hơn bán kính ở cực 11,0 km: 1 phần 578. Newton không đặt toàn bộ khối lượng ở tâm. Ông lấy một Trái Đất bằng chất lỏng có cùng mật độ ở mọi nơi, và chính hình dẹt của nó làm tăng thêm hiệu ứng. Ông tìm được 1 phần 230. Giá trị đo được nằm giữa hai số đó: bán kính xích đạo dài hơn bán kính cực 21,4 km, tức 1 phần 298 [@moritz2000]. @fig:flattening-models so sánh ba giá trị. Trái Đất thật đặc hơn ở gần tâm so với gần bề mặt, nên nó nằm giữa Trái Đất của Huygens với toàn bộ khối lượng ở tâm và Trái Đất của Newton có một mật độ.
+Trong mô hình này, bán kính ở xích đạo dài hơn bán kính ở cực 11,0 km: 1 phần 578. Newton không đặt toàn bộ khối lượng ở tâm. Ông lấy một Trái Đất bằng chất lỏng có cùng mật độ ở mọi nơi, và chính hình dẹt của nó làm tăng thêm hiệu ứng. Ông tìm được 1 phần 230. Giá trị đo được nằm giữa hai số đó: bán kính xích đạo dài hơn bán kính cực 21,4 km, tức 1 phần 298 [@moritz2000]. @fig:flattening-models so sánh ba giá trị. Trái Đất thật đặc hơn ở gần tâm so với gần bề mặt, nên nó nằm giữa Trái Đất của Huygens với toàn bộ khối lượng ở tâm và Trái Đất của Newton có mật độ như nhau ở mọi nơi.
 
 ::: figure fig:flattening-models {fig=m1-13-flattening-models width=0.6}
-Hiệu giữa bán kính xích đạo và bán kính cực của Trái Đất. Mô hình của Huygens đặt toàn bộ khối lượng ở tâm và cho 11,0 km. Mô hình của Newton, một chất lỏng có một mật độ, cho 27,6 km. Giá trị đo được là 21,4 km [@moritz2000].
+Hiệu giữa bán kính xích đạo và bán kính cực của Trái Đất. Mô hình của Huygens đặt toàn bộ khối lượng ở tâm và cho 11,0 km. Mô hình của Newton, một chất lỏng có mật độ đều, cho 27,6 km. Giá trị đo được là 21,4 km [@moritz2000].
 :::
 
-Hình dẹt và độ nghiêng của dây dọi là một hiệu ứng. Dây dọi vuông góc với mặt biển, và mặt biển vuông góc với $\mathbf{g}$. Vì vậy trên Trái Đất thật, dây dọi vuông góc với mặt biển, và độ nghiêng của dây dọi là góc giữa mặt đó và một mặt cầu. Trên Trái Đất thật, góc này bằng $0{,}19^\circ$ ở $45^\circ$. Nó lớn gấp khoảng hai lần $0{,}099^\circ$ của @eq:plumb-deviation, vì hình dẹt cũng làm lực hút hấp dẫn nghiêng đi.
+Hình dẹt và độ nghiêng của dây dọi là cùng một hiệu ứng. Dây dọi vuông góc với mặt biển, và mặt biển vuông góc với $\mathbf{g}$. Vì vậy trên Trái Đất thật, dây dọi vuông góc với mặt biển, và độ nghiêng của dây dọi là góc giữa mặt đó và một mặt cầu. Trên Trái Đất thật, góc này bằng $0{,}19^\circ$ ở $45^\circ$. Nó lớn gấp khoảng hai lần $0{,}099^\circ$ của @eq:plumb-deviation, vì hình dẹt cũng làm lực hút hấp dẫn nghiêng đi.
 
 ## Nước trong một cái xô đang quay {#sec:bucket}
 
@@ -98,11 +98,11 @@ $$ z = \frac{\Omega^2\rho^2}{2g} = \qty{4.53}{cm}. $$
 *Kiểm tra.* Thể tích của nước không đổi. Độ cao trung bình của một mặt paraboloid trên một đáy tròn bằng một nửa độ cao của nó ở mép. Vì thế nước ở tâm hạ xuống 2,3 cm dưới mực khi đứng yên, và nước ở thành xô dâng lên 2,3 cm. Độ dâng tăng theo bình phương của tốc độ quay: ở hai vòng mỗi giây, nó lớn gấp bốn lần.
 :::
 
-Một mặt paraboloid là hình dạng của một gương tốt. Nó gửi mọi tia sáng song song với trục của nó tới một điểm, tiêu điểm. Một mặt paraboloid $z = \rho^2/(4\ell)$ có tiêu điểm ở độ cao $\ell$ phía trên điểm thấp nhất của nó, nên theo @eq:paraboloid một chất lỏng quay tạo thành một gương có tiêu cự
+Một mặt paraboloid là hình dạng của một gương tốt. Nó hội tụ mọi tia sáng song song với trục của nó tại một điểm, tiêu điểm. Một mặt paraboloid $z = \rho^2/(4\ell)$ có tiêu điểm ở độ cao $\ell$ phía trên điểm thấp nhất của nó, nên theo @eq:paraboloid một chất lỏng quay tạo thành một gương có tiêu cự
 
 $$ \ell = \frac{g}{2\Omega^2}. $$
 
-Các nhà thiên văn dùng điều này. Một đĩa thủy ngân quay một vòng trong 8,5 s có $\Omega = \qty{0.739}{rad/s}$ và tiêu cự $\qty{8.98}{m}$. Kính thiên văn Large Zenith Telescope ở Canada có một gương như vậy, rộng 6 m, với tiêu cự 9,0 m. Gương chỉ có thể nhìn thẳng lên trên, dọc theo $\mathbf{g}$, và nó không thể dõi theo một ngôi sao. Nó nhìn dải bầu trời mà sự quay của Trái Đất mang qua phía trên nó. @fig:liquid-mirror vẽ gương này và tiêu cự của nó.
+Các nhà thiên văn dùng điều này. Một đĩa thủy ngân quay một vòng trong 8,5 s có $\Omega = \qty{0.739}{rad/s}$ và tiêu cự $\qty{8.98}{m}$. Kính thiên văn Large Zenith Telescope ở Canada có một gương như vậy, rộng 6 m, với tiêu cự 9,0 m. Gương chỉ có thể nhìn thẳng lên trên, dọc theo $\mathbf{g}$, và nó không thể dõi theo một ngôi sao. Nó nhìn dải bầu trời mà sự quay của Trái Đất đưa qua phía trên nó. @fig:liquid-mirror vẽ gương này và tiêu cự của nó.
 
 ::: figure fig:liquid-mirror {fig=m1-13-liquid-mirror width=1.0 alt="Bên trái: một đĩa thủy ngân rộng 6 mét, cắt qua trục của nó và vẽ đúng tỉ lệ. Mặt của nó là một cái bát nông. Các tia sáng thẳng đứng đi xuống, phản xạ trên mặt thủy ngân và đều gặp nhau tại tiêu điểm F, cao 8,98 mét phía trên tâm. Bên phải: tiêu cự theo thời gian của một vòng quay, một đường cong tăng theo bình phương của thời gian, từ 0 đến khoảng 18 mét tại 12 giây. Một chấm đánh dấu 8,5 giây và 8,98 mét."}
 (a) Một đĩa thủy ngân rộng 6 m quay một vòng trong 8,5 s, cắt qua trục của nó và vẽ đúng tỉ lệ. Mép đĩa chỉ cao hơn tâm 0,25 m. Các tia sáng song song với trục phản xạ trên mặt thủy ngân và đều đi qua tiêu điểm $F$, cao \qty{8.98}{m} phía trên tâm. (b) Tiêu cự $\ell = g/(2\Omega^2) = gT^2/(8\pi^2)$ theo thời gian $T$ của một vòng quay. Nó tăng theo $T^2$.

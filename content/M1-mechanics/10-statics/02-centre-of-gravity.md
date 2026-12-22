@@ -14,13 +14,13 @@ $$ \boldsymbol{\tau}_g = \sum_i \mathbf{r}_i\times m_i\mathbf{g} = \Big(\sum_i m
 The second step takes the constant $\mathbf{g}$ out of the sum. The third step uses the definition of the centre of mass, $M\mathbf{R}_\mathrm{cm} = \sum_i m_i\mathbf{r}_i$ (@def:centre-of-mass).
 :::
 
-The result is the torque of one force $M\mathbf{g}$ at the centre of mass. The origin was any point, so this holds about every point. The net force of the weights is $\sum_i m_i\mathbf{g} = M\mathbf{g}$ too. So for the force and for the torque, the many small weights act as one weight at one point.
+This is the torque of one force $M\mathbf{g}$ at the centre of mass. We could take any point as the origin, so it holds about every point. And the net force of the weights is $\sum_i m_i\mathbf{g} = M\mathbf{g}$ too. So for the force and for the torque, the many small weights act as one weight at one point.
 
 ::: definition def:centre-of-gravity (Centre of gravity)
 The **centre of gravity** of a body is the point where its whole weight $M\mathbf{g}$ can act and give the same force and torque as the weights of all its parts, about every point. In a uniform field it is the centre of mass.
 :::
 
-All the bodies of this chapter, except in the last part of this section, are in a uniform field, so the two points are one. The two names keep two ideas apart. The centre of mass belongs to the body itself: it moves as @der:cm-motion says, and it exists in space far from any planet. The centre of gravity belongs to the body in a field: it is where the weight acts.
+All the bodies of this chapter, except in the last part of this section, are in a uniform field, so the two points are one. We keep two names because there are two ideas. The centre of mass belongs to the body itself: it moves as @der:cm-motion says, and it exists in space far from any planet. The centre of gravity belongs to the body in a field: it is where the weight acts.
 
 ## Finding it with a plumb line
 
@@ -40,7 +40,7 @@ The same idea works on any body that you can hang or balance. Balance a phone on
 
 ## Finding it with two scales
 
-To find the centre of gravity of a person, use a board on two scales, as in @fig:board-two-scales. Two support forces and the weights act on the board, and the torques about one support give the position of the centre of gravity.
+You cannot hang a person from a pin. Lay the person on a board that rests on two scales instead, as in @fig:board-two-scales. Two support forces and the weights act on the board, and the torques about one support give the position of the centre of gravity.
 
 ::: example ex:person-cg (The centre of gravity of a person)
 A uniform board of length $\ell = \qty{2.00}{m}$ and mass $\qty{6.0}{kg}$ rests on two bathroom scales, one under each end. Each scale reads $\qty{3.0}{kg}$. A person of $\qty{70.0}{kg}$ and height $\qty{1.75}{m}$ lies on the board with the soles of the feet over the scale at the foot end. The scale at the head end now reads $\qty{37.3}{kg}$, and the scale at the foot end reads $\qty{38.7}{kg}$. How far from the soles is the centre of gravity of the person?

@@ -6,7 +6,7 @@ translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Hai cái chai của phần mở đầu là các dao động tử liên kết rẻ nhất mà bạn có thể làm. Trong bài thực hành này, bạn treo hai chai nước vào một sợi dây chùng giữa hai chiếc ghế, quay phim chúng bằng điện thoại, và đo chu kì phách cho năm mức liên kết. Bạn thay đổi liên kết bằng cách dời hai sợi chỉ dọc theo sợi dây. Bạn cũng cho mỗi mode chuẩn dao động riêng, đo thời gian của nó, và so sánh chu kì phách với $2\pi/(\omega_2 - \omega_1)$ từ @eq:cpl-beat-period. Một mô hình ngắn của sợi dây cho cả hai tần số của mode chỉ từ một thước dây. Các bảng và các đồ thị của bài thực hành này cho thấy số đọc mô phỏng, không phải một phép đo. @fig:cpl-lab-setup cho thấy cách bố trí.
+Hai cái chai của phần mở đầu là các dao động tử liên kết rẻ nhất mà bạn có thể làm. Trong bài thực hành này, bạn treo hai chai nước vào một sợi dây chùng giữa hai chiếc ghế, quay phim chúng bằng điện thoại, và đo chu kì phách cho năm mức liên kết. Bạn thay đổi liên kết bằng cách dời hai sợi chỉ dọc theo sợi dây. Bạn cũng cho hệ dao động trong từng mode chuẩn, đo thời gian của nó, và so sánh chu kì phách với $2\pi/(\omega_2 - \omega_1)$ từ @eq:cpl-beat-period. Với một mô hình ngắn của sợi dây, chỉ cần một thước dây là tính được cả hai tần số của mode. Các bảng và các đồ thị của bài thực hành này cho thấy số đọc mô phỏng, không phải kết quả đo. @fig:cpl-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:cpl-lab-setup {fig=m2-04-lab-setup width=1}
 Cách bố trí, đúng tỉ lệ, cho lần đo với $d = \qty{0.50}{m}$. (a) Nhìn từ phía trước. Sợi dây được buộc vào hai chiếc ghế tại hai điểm cách nhau $D = \qty{1.20}{m}$, các nút buộc của hai sợi chỉ cách nhau $d$, và mỗi nút buộc thấp hơn đường nối hai chỗ buộc một đoạn $h$. Mỗi chai treo thấp hơn nút buộc của nó một đoạn $L$ và lắc về phía bạn và ra xa bạn. (b) Nhìn từ trên xuống. Điện thoại quay cả hai dao động từ một bên, nghiêng khoảng $45^\circ$ so với sợi dây.
@@ -17,9 +17,9 @@ Cách bố trí, đúng tỉ lệ, cho lần đo với $d = \qty{0.50}{m}$. (a) 
 @sec:cpl-equations đã nói rằng sợi dây chùng tác dụng như một lò xo liên kết. Mục này tìm độ mạnh của liên kết cho một sợi dây. Khi một chai lắc, nó kéo nút buộc của nó sang bên, và sợi dây kéo nút buộc trở lại. Nút buộc gần như không có khối lượng, nên các lực tác dụng lên nó có tổng bằng không ở mỗi thời điểm.
 
 ::: derivation der:cpl-lab-cord (Các mode của hai cái chai trên một sợi dây)
-Gọi $x_1$ và $x_2$ là độ dời sang bên của hai chai, mỗi chai có khối lượng $m$, và $u_1$ và $u_2$ là độ dời của hai nút buộc, vuông góc với mặt phẳng của sợi dây. Sợi chỉ của chai 1 có chiều dài $L$ và lực căng $mg$. Vậy nó kéo nút buộc của nó sang bên với lực $mg(x_1 - u_1)/L$, và kéo chai trở lại với cùng lực đó. Phần ngoài của sợi dây mang trọng lượng $mg$ tại nút buộc và hạ xuống một đoạn $h$ dọc theo chiều dài của nó. Nó kéo nút buộc trở lại với lực $mg\,u_1/h$, như một con lắc dài $h$. Phần giữa của sợi dây nằm ngang, với lực căng $H = mg(D - d)/(2h)$, và nó kéo nút buộc với lực $H(u_1 - u_2)/d$.
+Gọi $x_1$ và $x_2$ là độ dịch chuyển sang bên của hai chai, mỗi chai có khối lượng $m$, và $u_1$ và $u_2$ là độ dịch chuyển của hai nút buộc, vuông góc với mặt phẳng của sợi dây. Sợi chỉ của chai 1 có chiều dài $L$ và lực căng $mg$. Vậy nó kéo nút buộc của nó sang bên với lực $mg(x_1 - u_1)/L$, và kéo chai trở lại với cùng lực đó. Phần ngoài của sợi dây mang trọng lượng $mg$ tại nút buộc và hai đầu của nó chênh nhau một độ cao $h$. Nó kéo nút buộc trở lại với lực $mg\,u_1/h$, như một con lắc dài $h$. Phần giữa của sợi dây nằm ngang, với lực căng $H = mg(D - d)/(2h)$, và nó kéo nút buộc với lực $H(u_1 - u_2)/d$.
 
-Trong mode 1, $u_1 = u_2$, và phần giữa không kéo. Sự cân bằng của các lực lên nút buộc, $mg(x_1 - u_1)/L = mg\,u_1/h$, cho $u_1 = hx_1/(L + h)$. Khi đó lực lên chai là $-mg\,x_1/(L + h)$: chai lắc như một con lắc dài $L + h$. Trong mode 2, $u_1 = -u_2$, và phần giữa kéo với lực $2Hu_1/d$. Khi đó sợi dây kéo nút buộc trở lại với lực $mg\,u_1/h + mg\,u_1(D - d)/(hd) = mg\,u_1D/(hd)$. Nút buộc tác dụng như một con lắc dài $hd/D$, và chai như một con lắc dài $L + hd/D$. Vậy
+Trong mode 1, $u_1 = u_2$, và phần giữa không kéo. Điều kiện cân bằng của các lực lên nút buộc, $mg(x_1 - u_1)/L = mg\,u_1/h$, cho $u_1 = hx_1/(L + h)$. Khi đó lực lên chai là $-mg\,x_1/(L + h)$: chai lắc như một con lắc dài $L + h$. Trong mode 2, $u_1 = -u_2$, và phần giữa kéo với lực $2Hu_1/d$. Khi đó sợi dây kéo nút buộc trở lại với lực $mg\,u_1/h + mg\,u_1(D - d)/(hd) = mg\,u_1D/(hd)$. Nút buộc xử sự như một con lắc dài $hd/D$, và chai như một con lắc dài $L + hd/D$. Vậy
 $$ \omega_1 = \sqrt{\frac{g}{L + h}}, \qquad \omega_2 = \sqrt{\frac{g}{L + hd/D}}, \qquad \varepsilon = \frac{\omega_2^2 - \omega_1^2}{2\omega_1^2} = \frac{(D - d)\,h}{2(LD + hd)} . $$ {#eq:cpl-lab-modes}
 :::
 
@@ -38,18 +38,18 @@ Với một sợi dây không giãn, độ chùng suy ra từ các chiều dài.
 2. Đặt hai chiếc ghế quay lưng vào nhau, với thanh trên cùng của hai lưng ghế cách nhau \qty{1.20}{m}, và đặt sách lên mặt ghế. Sợi dây kéo mỗi ghế vào trong với lực tới \qty{26}{N}, bằng trọng lượng của \qty{2.6}{kg}.
 3. Buộc sợi dây vào hai thanh trên cùng, sao cho đoạn dây giữa hai chỗ buộc dài hơn khoảng cách $D$ của chúng khoảng \qty{2}{cm}. Đo $D$ giữa hai nút buộc trên hai thanh.
 4. Treo túi \qty{5}{kg} vào giữa sợi dây trong một phút, rồi kiểm tra các nút buộc và hai chiếc ghế. Tháo túi ra.
-5. Buộc một sợi chỉ vào cổ mỗi chai. Buộc đầu kia vào sợi dây bằng [nút thòng lọng kép]{.idx}, một nút trượt dọc theo sợi dây khi bạn đẩy nó và giữ chắc dưới trọng lượng của chai.
+5. Buộc một sợi chỉ vào cổ mỗi chai. Buộc đầu kia vào sợi dây bằng [nút thuyền chài]{.idx}, một nút trượt dọc theo sợi dây khi bạn đẩy nó và giữ chắc dưới trọng lượng của chai.
 6. Làm cho chiều dài $L$ từ sợi dây tới giữa mỗi chai bằng \qty{0.50}{m}. Hai chiều dài phải khác nhau không quá \qty{2}{mm}. Một chênh lệch \qty{1}{cm} làm hai chai lệch tần số 1 phần trăm, bằng liên kết yếu nhất, và khi đó năng lượng không còn truyền hết (@sec:cpl-examples).
 7. Đặt điện thoại trên giá cách giữa sợi dây khoảng \qty{1.5}{m}, ở độ cao của các chai. Nó phải nhìn sợi dây nghiêng khoảng $45^\circ$ và thấy cả hai chai cạnh nhau, như trong @fig:cpl-lab-setup (b). Các thời gian không cần thang đo, nên góc nhìn không quan trọng.
 
 *Các bước.*
 
 1. Trượt các nút buộc tới $d = \qty{0.20}{m}$, cách đều điểm giữa. Chờ cho đến khi các chai treo yên. Đo độ cao so với sàn của mỗi chỗ buộc và mỗi nút buộc. Độ chùng $h$ là hiệu của chúng, lấy trung bình của hai nút buộc.
-2. Mode 1. Bắt đầu quay phim. Giữ cái que ngang qua cả hai sợi chỉ, cao hơn các chai một chút, và kéo cả hai chai \qty{5}{cm} về phía bạn. Rút cái que xuống dưới và ra xa thật nhanh. Quay 25 dao động. Nếu một chai lắc ngày càng mạnh và chai kia ngày càng yếu, lúc bắt đầu không đều: làm lại.
-3. Mode 2. Kéo chai 1 về phía bạn và đẩy chai 2 ra xa bạn, mỗi chai \qty{5}{cm}, mỗi tay một chai, và thả cả hai cùng một lúc. Quay 25 dao động, với cùng phép thử.
+2. Mode 1. Bắt đầu quay phim. Giữ cái que ngang qua cả hai sợi chỉ, cao hơn các chai một chút, và kéo cả hai chai \qty{5}{cm} về phía bạn. Rút cái que xuống dưới và ra xa thật nhanh. Quay 25 dao động. Nếu một chai lắc ngày càng mạnh và chai kia ngày càng yếu, thì lúc thả hai chai chưa đều: hãy làm lại.
+3. Mode 2. Kéo chai 1 về phía bạn và đẩy chai 2 ra xa bạn, mỗi chai \qty{5}{cm}, mỗi tay một chai, và thả cả hai cùng một lúc. Quay 25 dao động, và kiểm tra như ở bước 2.
 4. Phách. Giữ chai 2 đứng yên. Kéo chai 1 \qty{8}{cm} về phía bạn rồi thả ra, sau đó thả chai 2 mà không đẩy. Quay cho đến khi chai 1 đã đứng yên ba lần, hoặc hai lần nếu chu kì phách dài hơn \qty{40}{s}.
 5. Lặp lại các bước 1 đến 4 với $d = 0.35$, 0,50, 0,65 và \qty{0.80}{m}.
-6. Trong Tracker, đánh dấu mỗi chai ở nắp của nó. Với mỗi mode riêng, đọc thời gian $t_{20}$ của 20 dao động trọn vẹn, từ một cực đại tới cực đại thứ hai mươi sau nó. Với phách, đọc các thời điểm chai 1 đứng yên, là điểm giữa của các khoảng lặng của nó.
+6. Trong Tracker, đánh dấu mỗi chai ở nắp của nó. Với mỗi mode thuần túy, đọc thời gian $t_{20}$ của 20 dao động trọn vẹn, từ một cực đại tới cực đại thứ hai mươi sau nó. Với phách, đọc các thời điểm chai 1 đứng yên, là điểm giữa của các khoảng nó gần như không lắc.
 
 *Phân tích.*
 
@@ -65,7 +65,7 @@ Chặn cả hai chiếc ghế bằng sách trước khi bạn buộc sợi dây,
 
 ## Các số đọc
 
-*Số đọc mô phỏng.* Bảng cho các số đọc mô phỏng của năm lần đo, không phải một phép đo. Chương trình của bộ dữ liệu `cpl-coupled-pendulums` tính chúng từ @eq:cpl-lab-modes, với $L = \qty{0.50}{m}$, $D = \qty{1.20}{m}$, $S = \qty{1.22}{m}$, $g = \qty{9.81}{m/s^2}$ và độ chùng của sợi dây không giãn, không làm tròn. Nó cộng thêm một [sai số ngẫu nhiên]{.idx key="sai số!ngẫu nhiên"} \qty{1.5}{mm} vào mỗi độ chùng, một sai số \qty{0.03}{s} vào mỗi thời gian của 20 dao động, và một sai số \qty{0.5}{s} vào mỗi thời điểm đứng yên. Một lần đo thật nên thay thế chúng, và các nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
+*Số đọc mô phỏng.* Bảng cho các số đọc mô phỏng của năm lần đo, không phải kết quả đo. Chương trình của bộ dữ liệu `cpl-coupled-pendulums` tính chúng từ @eq:cpl-lab-modes, với $L = \qty{0.50}{m}$, $D = \qty{1.20}{m}$, $S = \qty{1.22}{m}$, $g = \qty{9.81}{m/s^2}$ và độ chùng của sợi dây không giãn, không làm tròn. Nó cộng thêm một [sai số ngẫu nhiên]{.idx key="sai số!ngẫu nhiên"} \qty{1.5}{mm} vào mỗi độ chùng, một sai số \qty{0.03}{s} vào mỗi thời gian của 20 dao động, và một sai số \qty{0.5}{s} vào mỗi thời điểm đứng yên. Số liệu của một lần đo thật cần thay thế chúng, và phần nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự đo và dùng số liệu của chính bạn.
 
 | $d$ (m) | $h$ (cm) | $t_{20}$, mode 1 (s) | $t_{20}$, mode 2 (s) | các thời điểm đứng yên của chai 1 (s) |
 | --- | --- | --- | --- | --- |
@@ -82,12 +82,12 @@ Một khung hình của video phách với $d = \qty{0.50}{m}$, vẽ từ lần 
 :::
 
 ::: figure fig:cpl-lab-traces {fig=m2-04-lab-traces width=1}
-Các đường ghi của phách với $d = \qty{0.50}{m}$: mô phỏng, không phải một phép đo. (a) Chai 1. (b) Chai 2. Các vị trí tính theo đơn vị của ảnh, vì chỉ các thời gian được dùng. Các vạch trên trục thời gian là bốn thời điểm đứng yên của chai 1 trong bảng. Các dao động nhỏ đi một chút trong hai phút, vì không khí lấy đi năng lượng.
+Các đường ghi của phách với $d = \qty{0.50}{m}$: mô phỏng, không phải kết quả đo. (a) Chai 1. (b) Chai 2. Các vị trí tính theo đơn vị của ảnh, vì chỉ các thời gian được dùng. Các vạch trên trục thời gian là bốn thời điểm đứng yên của chai 1 trong bảng. Các dao động nhỏ đi một chút trong hai phút, vì không khí lấy đi năng lượng.
 :::
 
 ## Phân tích
 
-Phân tích cho bảng này. Các số trong ngoặc là độ bất định ở các chữ số cuối. Một thời gian của 20 dao động chính xác tới \qty{0.03}{s}, một khung hình của video, nên mỗi $\omega$ chính xác tới 0,1 phần trăm. Một thời điểm đứng yên chính xác tới khoảng \qty{0.5}{s}, một phần ba dao động, vì biên độ của chai 1 thay đổi chậm gần số không của nó. Các giá trị mô hình mang độ bất định của $h$, \qty{1.5}{mm}.
+Phân tích cho bảng này. Các số trong ngoặc là độ bất định ở các chữ số cuối. Một thời gian của 20 dao động chính xác tới \qty{0.03}{s}, một khung hình của video, nên mỗi $\omega$ chính xác tới 0,1 phần trăm. Một thời điểm đứng yên chính xác tới khoảng \qty{0.5}{s}, một phần ba dao động, vì biên độ của chai 1 thay đổi chậm khi nó gần bằng không. Các giá trị mô hình có độ bất định do $h$, \qty{1.5}{mm}.
 
 | $d$ (m) | $\omega_1$ (rad/s) | $\omega_2$ (rad/s) | $T_\mathrm{b}$ (s) | $2\pi/(\omega_2 - \omega_1)$ (s) | $T_\mathrm{b}$ mô hình (s) |
 | --- | --- | --- | --- | --- | --- |
@@ -100,15 +100,15 @@ Phân tích cho bảng này. Các số trong ngoặc là độ bất định ở
 Giá trị đo của $\omega_1$ khớp với $\sqrt{g/(L + h)}$ trong phạm vi 0,2 phần trăm ở cả năm lần đo, nên mode 1 là một con lắc dài $L + h$. Ở mỗi lần đo, ba cột của chu kì phách khác nhau khoảng một [độ bất định tổng hợp]{.idx key="độ bất định!tổng hợp"} hoặc ít hơn (@fig:cpl-lab-results). Chu kì phách tăng từ \qty{20}{s} tới \qty{78}{s} khi các nút buộc dời ra xa nhau, và tỉ số liên kết của mô hình giảm từ 0,081 xuống 0,020. Mỗi lần đo đều cho thấy sự truyền trọn vẹn: chai 1 đứng yên mỗi lần, ngay cả với liên kết yếu nhất.
 
 ::: figure fig:cpl-lab-results {fig=m2-04-lab-results width=1}
-Kết quả của các lần đo mô phỏng, không phải một phép đo. (a) Chu kì phách theo khoảng cách $d$ giữa hai sợi chỉ. Đường liền là mô hình @eq:cpl-lab-modes cho sợi dây dài $S = \qty{1.22}{m}$. (b) Chu kì phách từ các thời điểm đứng yên theo $2\pi/(\omega_2 - \omega_1)$ từ hai mode riêng. Đường nét đứt đánh dấu các giá trị bằng nhau. Các thanh sai số của (b) lớn nhanh về bên phải.
+Kết quả của các lần đo mô phỏng, không phải kết quả đo thật. (a) Chu kì phách theo khoảng cách $d$ giữa hai sợi chỉ. Đường liền là mô hình @eq:cpl-lab-modes cho sợi dây dài $S = \qty{1.22}{m}$. (b) Chu kì phách từ các thời điểm đứng yên theo $2\pi/(\omega_2 - \omega_1)$ từ hai mode thuần túy. Đường nét đứt đánh dấu các giá trị bằng nhau. Các thanh sai số của (b) lớn nhanh về bên phải.
 :::
 
-Hai phương pháp không có cùng độ chính xác. Các mode riêng cho $\omega_2 - \omega_1$ là hiệu của hai số gần nhau. Ở $d = \qty{0.80}{m}$ hai tần số khác nhau ít hơn 2 phần trăm, nên một sai số 0,1 phần trăm ở mỗi tần số trở thành một sai số 8 phần trăm ở hiệu. Phách đo trực tiếp hiệu đó, và liên kết càng yếu thì thời gian để đo nó càng dài. Vậy chu kì phách là phép đo tốt hơn cho một liên kết yếu. Đây cũng là lí do một nhạc công lên dây đàn bằng phách chứ không bằng cách so sánh hai cao độ (@ex:cpl-guitar).
+Hai phương pháp không có cùng độ chính xác. Các mode thuần túy cho $\omega_2 - \omega_1$ là hiệu của hai số gần nhau. Ở $d = \qty{0.80}{m}$ hai tần số khác nhau ít hơn 2 phần trăm, nên một sai số 0,1 phần trăm ở mỗi tần số trở thành một sai số 8 phần trăm ở hiệu. Phách đo trực tiếp hiệu đó, và liên kết càng yếu thì thời gian để đo nó càng dài. Vậy chu kì phách là phép đo tốt hơn cho một liên kết yếu. Đây cũng là lí do một nhạc công lên dây đàn bằng phách chứ không bằng cách so sánh hai cao độ (@ex:cpl-guitar).
 
 ## Độ bất định
 
 Mô hình có ba sai số mà các số đọc mô phỏng không cho thấy. Một cái chai thật không phải là một điểm. Chiều cao khoảng \qty{20}{cm} của nó làm nó lắc như một con lắc dài hơn $L$ khoảng \qty{7}{mm}, nên cả hai tần số thấp hơn mô hình khoảng 0,6 phần trăm. Tỉ số $\varepsilon$ hầu như không đổi. Một sợi dây thật giãn ra khi bạn dời các nút buộc, nên hãy đo $h$ ở mỗi lần đo và đừng tính nó từ chiều dài của sợi dây. Hai sợi chỉ không bao giờ bằng nhau hoàn toàn. Nếu chai 1 không đứng yên hoàn toàn, hai chai lệch tần số: so sánh $\omega_1$ của mỗi chai khi giữ chai kia đứng yên, và làm ngắn sợi chỉ dài hơn.
 
-*Bản ghi của bạn.* Lập hai bảng và vẽ hai đồ thị. Nếu $T_\mathrm{b}$ từ các thời điểm đứng yên và $2\pi/(\omega_2 - \omega_1)$ khác nhau nhiều hơn độ bất định của chúng, hãy kiểm tra cách bắt đầu các mode riêng. Một lần bắt đầu không thuần cho thấy một sự thay đổi chậm của các biên độ trên video, và khi đó hai thời gian của 20 dao động của nó trộn lẫn hai tần số.
+*Bản ghi của bạn.* Lập hai bảng và vẽ hai đồ thị. Nếu $T_\mathrm{b}$ từ các thời điểm đứng yên và $2\pi/(\omega_2 - \omega_1)$ khác nhau nhiều hơn độ bất định của chúng, hãy kiểm tra cách bắt đầu các mode thuần túy. Nếu lúc bắt đầu còn lẫn mode kia, video cho thấy các biên độ thay đổi chậm, và khi đó thời gian của 20 dao động ở mỗi chai trộn lẫn hai tần số.
 
 *Một điện thoại và không có máy tính.* Cho điện thoại vào một túi zip và treo nó thay cho chai 2. Thêm nước vào chai 1 hoặc rót bớt ra, cho đến khi chai và túi có điện thoại có cùng khối lượng. Ghi gia tốc bằng [phyphox]{.idx}. Độ lớn các dao động của điện thoại tăng và giảm trên đồ thị theo chu kì phách, và bạn đọc các thời điểm đứng yên của điện thoại từ đồ thị. Cho chai bắt đầu dao động, không phải điện thoại.

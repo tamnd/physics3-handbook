@@ -2,7 +2,7 @@
 title: Charges in a field
 ---
 
-So far we computed fields. Now we use them: a field tells a charge how to move. Between two large parallel plates with the charges $+\sigma$ and $-\sigma$, the field is $\sigma/\varepsilon_0$ at each point, and it points from the positive plate to the negative one (@sec:efl-continuous). The size and the direction are the same everywhere between the plates, except near the edges.
+Let go of an electron between two charged plates, and it speeds up toward the positive plate. Send it in from the side, and its path bends. So far we computed fields; now we use them to find how a charge moves. Between two large parallel plates with the charges $+\sigma$ and $-\sigma$, the field is $\sigma/\varepsilon_0$ at each point, and it points from the positive plate to the negative one (@sec:efl-continuous). The size and the direction are the same everywhere between the plates, except near the edges.
 
 ::: definition def:efl-uniform-field (Uniform field)
 A **uniform field** has the same size and the same direction at each point of a region.
@@ -31,7 +31,7 @@ The deflection grows with $q/m$ and falls as $1/v_0^2$: a fast or heavy particle
 
 ## The cathode-ray tube
 
-The old television and the [oscilloscope]{.idx} used this motion. An electron gun at one end of a glass tube gives electrons a speed of a few times $10^7\ \mathrm{m/s}$. The beam passes between two [deflection plates]{.idx} and hits a screen that glows where the electrons land. A second pair of plates at right angles moves the spot the other way.
+The screen of an old [oscilloscope]{.idx} drew its curves with this motion. An electron gun at one end of a glass tube gives electrons a speed of a few times $10^7\ \mathrm{m/s}$. The beam passes between two [deflection plates]{.idx} and hits a screen that glows where the electrons land. A second pair of plates at right angles moves the spot the other way.
 
 ::: example ex:efl-crt (The deflection of an electron between plates)
 Electrons leave the gun with $v_0 = \qty{3.0e7}{m/s}$. They pass between plates \qty{2.0}{cm} long, with the field $E = \qty{2.0e4}{N/C}$ between them, and then travel \qty{20}{cm} to the screen. How far from the axis do they hit the screen?
@@ -39,7 +39,7 @@ Electrons leave the gun with $v_0 = \qty{3.0e7}{m/s}$. They pass between plates 
 <!-- phb:allow U003 the numbers of the quotient carry the units that the text gives: l in metres and v_0 in m/s -->
 The acceleration is $a = eE/m_e = \qty{1.76e11}{C/kg} \times \qty{2.0e4}{N/C} = \qty{3.5e15}{m/s^2}$. The electrons spend $t = l/v_0 = 0.020/(3.0 \times 10^7)\ \mathrm{s} = \qty{6.7e-10}{s}$ between the plates. They leave the plates $\tfrac12 at^2 = \qty{0.78}{mm}$ off the axis, with
 $$ \tan\theta = \frac{eEl}{m_e v_0^2} = \frac{1.76 \times 10^{11} \times 2.0 \times 10^4 \times 0.020}{(3.0 \times 10^7)^2} = 0.078 . $$
-On the next \qty{20}{cm} they move $\qty{0.20}{m} \times 0.078 = \qty{15.6}{mm}$ more, so they hit the screen $\qty{16.4}{mm}$ off the axis (@fig:efl-crt). A small field over a short distance moves the spot a long way.
+On the next \qty{20}{cm} they move $\qty{0.20}{m} \times 0.078 = \qty{15.6}{mm}$ more, so they hit the screen $\qty{16.4}{mm}$ off the axis (@fig:efl-crt). Nearly all of this distance comes from the straight flight after the plates, so a long tube makes a small angle easy to see.
 :::
 
 ::: figure fig:efl-crt {fig=e1-02-crt width=1 interactive=crt-beam}

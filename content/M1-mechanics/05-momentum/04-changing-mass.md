@@ -2,7 +2,7 @@
 title: Systems with changing mass
 ---
 
-So far each body kept its mass. Many bodies do not. A [conveyor belt]{.idx} picks up sand, an open cart fills with rain, and a rocket throws away most of its mass in a few minutes. The second law $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}_\text{net}$ holds for a fixed set of particles. When particles join a body or leave it, we must choose the set with care. A body that gains or loses mass while it moves is a **system with changing mass**. This section gives one method for all of them.
+A rocket throws away most of its mass in a few minutes. A [conveyor belt]{.idx} picks up sand, and an open cart fills with rain. Until now each body kept its mass, and these do not. The second law $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}_\text{net}$ holds for a fixed set of particles. So when particles join a body or leave it, we must choose the set with care. A body that gains or loses mass while it moves is a **system with changing mass**. This section gives one method for all of them.
 
 ## Sand on a belt
 
@@ -12,7 +12,7 @@ Sand falls straight down from a hopper onto a belt, as in @fig:conveyor-belt. A 
 Sand falls from a hopper onto a belt that runs at the speed $v$. Each grain lands with no horizontal velocity, and the belt must bring it up to $v$. In a time $\mathrm{d}t$ a mass $\dot{m}\,\mathrm{d}t$ lands, and the horizontal momentum of the system grows by $\dot{m} v\,\mathrm{d}t$. The force of the motor $F$ supplies it.
 :::
 
-Take as the system the belt, the sand on it, and the sand that lands on it in the next short time $\mathrm{d}t$. This is a [fixed set of particles]{.idx}, so @eq:system-momentum holds for it. Let sand land at the rate $\dot{m}$, in kilograms each second. In the time $\mathrm{d}t$ a mass $\dot{m}\,\mathrm{d}t$ goes from zero horizontal velocity to $v$. The rest of the system keeps its velocity. So the horizontal momentum of the system grows by $\dot{m} v\,\mathrm{d}t$. The only horizontal external force is the push $F$ of the motor through the rollers, so $F\,\mathrm{d}t = \dot{m} v\,\mathrm{d}t$, and
+The belt does not speed up, but the new sand does. So take as the system the belt, the sand on it, and the sand that lands on it in the next short time $\mathrm{d}t$. This is a [fixed set of particles]{.idx}, so @eq:system-momentum holds for it. Let sand land at the rate $\dot{m}$, in kilograms each second. In the time $\mathrm{d}t$ a mass $\dot{m}\,\mathrm{d}t$ goes from zero horizontal velocity to $v$. The rest of the system keeps its velocity. So the horizontal momentum of the system grows by $\dot{m} v\,\mathrm{d}t$. The only horizontal external force is the push $F$ of the motor through the rollers, so $F\,\mathrm{d}t = \dot{m} v\,\mathrm{d}t$, and
 $$ F = \dot{m} v. $$ {#eq:belt-force}
 
 ::: example ex:conveyor-belt (The force on a conveyor belt)
@@ -29,17 +29,17 @@ Left: an open cart of $\qty{2.0}{kg}$ rolls at $\qty{0.50}{m/s}$ through vertica
 
 Take as the system the cart, the water in it, and the rain that falls into it in the next $\mathrm{d}t$. The rain brings no horizontal momentum, and the smooth track gives no horizontal force. So the horizontal momentum of the system stays the same: $m v = m_0 v_0$, where $m$ is the mass of the cart and its water. The cart slows down. Each new drop must be brought up to the speed of the cart, and the cart pays for it with its own speed. A cart of $\qty{2.0}{kg}$ at $\qty{0.50}{m/s}$ moves at $\qty{0.25}{m/s}$ when it holds $\qty{2.0}{kg}$ of water.
 
-Now the rain stops, and the water drains out through a hole in the floor of the cart. Each drop leaves the cart with the velocity of the cart, and it carries its own share of the momentum away. Nothing pushes on the cart horizontally, and nothing changes the velocity of the rest of it. So the cart keeps its speed of $\qty{0.25}{m/s}$, while its mass falls.
+Now the rain stops, and the water drains out through a hole in the floor of the cart. The cart gets lighter, so you may expect it to speed up again. It does not. Each drop leaves the cart with the velocity of the cart, and it carries its own share of the momentum away. Nothing pushes on the cart horizontally, so nothing changes the velocity of the rest of it. The cart keeps its speed of $\qty{0.25}{m/s}$, while its mass falls.
 
 ## A formula that fails
 
-Many people write the second law as $\mathbf{F} = \mathrm{d}(m\mathbf{v})/\mathrm{d}t = m\,\mathrm{d}\mathbf{v}/\mathrm{d}t + \mathbf{v}\,\mathrm{d}m/\mathrm{d}t$, and use it for a body of changing mass. Try it on the cart that drains. The horizontal force is zero and the speed does not change, but $v\,\mathrm{d}m/\mathrm{d}t$ is not zero. The formula gives the wrong answer.
+It is tempting to take care of a changing mass with the product rule: $\mathbf{F} = \mathrm{d}(m\mathbf{v})/\mathrm{d}t = m\,\mathrm{d}\mathbf{v}/\mathrm{d}t + \mathbf{v}\,\mathrm{d}m/\mathrm{d}t$. Try it on the cart that drains. The horizontal force is zero and the speed does not change, but $v\,\mathrm{d}m/\mathrm{d}t$ is not zero. The formula gives the wrong answer.
 
 The formula also gives different answers in different frames. In a frame that moves with the draining cart, the term $\mathbf{v}\,\mathrm{d}m/\mathrm{d}t$ is zero. In the frame of the track it is not. A law of motion must give the same forces in all inertial frames, so the formula cannot be a law. The fault is in the choice of the system. The law $\mathrm{d}\mathbf{p}/\mathrm{d}t = \mathbf{F}$ is a law for a fixed set of particles, and the cart is not a fixed set.
 
 ## The system at $t$ and at $t + \mathrm{d}t$
 
-The cure is the method that we used for the sand and the rain. Follow one fixed set of particles from $t$ to $t + \mathrm{d}t$, as in @fig:system-t-and-t-dt.
+The right method is the one that we used for the sand and the rain. Follow one fixed set of particles from $t$ to $t + \mathrm{d}t$, as in @fig:system-t-and-t-dt.
 
 ::: figure fig:system-t-and-t-dt {fig=m1-05-system-t-and-t-dt width=1}
 The method of the fixed system. At time $t$ (top) the dashed boundary holds the body, of mass $m$ and velocity $\mathbf{v}$, and the small mass $\mathrm{d}m$ that is about to join it, with velocity $\mathbf{w}$. At time $t + \mathrm{d}t$ (bottom) the same particles form one body of mass $m + \mathrm{d}m$ and velocity $\mathbf{v} + \mathrm{d}\mathbf{v}$. The external impulse $\mathbf{F}_\text{ext}\,\mathrm{d}t$ is the change of the momentum inside the boundary.

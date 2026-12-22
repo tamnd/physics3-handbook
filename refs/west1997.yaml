@@ -1,0 +1,13 @@
+key: west1997
+type: article
+authors: [Geoffrey B. West, James H. Brown, Brian J. Enquist]
+title: A general model for the origin of allometric scaling laws in biology
+journal: Science
+volume: 276
+number: 5309
+year: 1997
+pages: 122-126
+doi: 10.1126/science.276.5309.122
+url: https://doi.org/10.1126/science.276.5309.122
+open: false
+note: The network model of the 3/4 power. It assumes a branching network that fills the space, final branches (capillaries) of the same size in all animals, and a network that wastes the least energy. With these, the volume of blood grows as the number of capillaries to the power 4/3, and the metabolic rate as the mass to the power 3/4. F1 Chapter 8 uses it for the network model.

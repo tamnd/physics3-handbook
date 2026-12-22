@@ -42,7 +42,7 @@ and at $\qty{60}{°C}$, $D = 0.65100/(983.20 \times 4185.0)\ \unit{m^2/s} = \qty
 
 The heat equation holds only one number of the material, $D$, in $\unit{m^2/s}$. A piece of food brings one length, its thickness $L$. From $D$ and $L$ there is only one way to make a time, $L^2/D$. So every time in the problem, the time to warm the centre by a given part of the step, is a pure number times
 $$ t \sim \frac{L^2}{D} . $$ {#eq:cok-diffusion-time}
-We call $L^2/D$ the **diffusion time**. F1 met this law as an estimate of the time to cool a body (@eq:scl-cooling). For a steak of $\qty{2}{cm}$ with $D = \qty{1.4e-7}{m^2/s}$, $L^2/D = \qty{2860}{s}$, near an hour. The true time is a part of this, which the next subsection finds.
+We call $L^2/D$ the **diffusion time**. F1 met this law as an estimate of the time to cool a body (@eq:scl-cooling). For a steak of $\qty{2}{cm}$ with $D = \qty{1.4e-7}{m^2/s}$, $L^2/D = \qty{2860}{s}$, about 48 minutes. The true time is a part of this, which the next subsection finds.
 
 The units only say that a pure number is missing. A change of scale shows the law in the equation itself. Suppose that $T(x, t)$ solves @eq:cok-heat-equation. Make a new temperature field $T_s(x, t) = T(x/s, t/s^2)$ with a number $s > 0$. It describes the same heating on a body $s$ times as thick, watched $s^2$ times as slowly. By the chain rule, each derivative in $t$ brings a factor $1/s^2$, and each derivative in $x$ brings $1/s$. So both sides of @eq:cok-heat-equation get the same factor $1/s^2$, and $T_s$ solves it too. A slab twice as thick, from the same start with the same faces, passes through the same temperatures, but four times as slowly. This answers the first question of the Predict box. If a small egg takes 5 minutes, an egg twice as wide takes 20.
 
@@ -58,7 +58,7 @@ The temperature in a slab whose two faces are held at $T_\mathrm{s}$ from $t = 0
 
 The higher terms die out fast, because their rates grow as $(2n+1)^2$. Once the centre has warmed a little, only the first term is left. At the centre, $x = 0$, it gives $\theta_\mathrm{c} = (4/\pi)\,e^{-\pi^2 Dt/L^2}$. Solve for the time at which the centre reaches $T_\mathrm{c}$:
 $$ t = \frac{L^2}{\pi^2 D}\,\ln\!\left(\frac{4}{\pi}\,\frac{T_\mathrm{s} - T_0}{T_\mathrm{s} - T_\mathrm{c}}\right) . $$ {#eq:cok-slab-time}
-This form holds when $\theta_\mathrm{c}$ is below about 0.9. The second term is then less than 1 percent of the first. It needs a uniform start, both faces held at the same fixed temperature, and a constant $D$.
+This form holds when $\theta_\mathrm{c}$ is below about 0.8. The second term is then less than 1 percent of the first. It needs a uniform start, both faces held at the same fixed temperature, and a constant $D$.
 
 ::: example ex:cok-steak (A steak in a water bath)
 A steak $\qty{2.0}{cm}$ thick comes from the fridge at $\qty{5}{°C}$ into a water bath at $\qty{60}{°C}$. When does its centre reach $\qty{55}{°C}$? Take $D = \qty{1.4e-7}{m^2/s}$, a model value near that of water. How long does a steak $\qty{4.0}{cm}$ thick take?
@@ -69,7 +69,7 @@ A steak $\qty{2.0}{cm}$ thick comes from the fridge at $\qty{5}{°C}$ into a wat
 $$ t = \frac{(\qty{0.020}{m})^2}{\pi^2 \times \qty{1.4e-7}{m^2/s}}\,\ln\!\left(\frac{4}{\pi} \times 11\right) = \qty{289.5}{s} \times 2.640 = \qty{764}{s} , $$
 about $\qty{12.7}{min}$. The thick steak has twice $L$, so by the square law it takes four times as long, $\qty{3060}{s}$ or $\qty{51}{min}$.
 
-*Check.* $\theta_\mathrm{c} = 5/55 = 0.09$ is well below 0.9, so the first term is enough. The units of $L^2/D$ are seconds.
+*Check.* $\theta_\mathrm{c} = 5/55 = 0.09$ is well below 0.8, so the first term is enough. The units of $L^2/D$ are seconds.
 :::
 
 ## A step at the surface

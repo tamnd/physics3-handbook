@@ -101,7 +101,7 @@ title: Solutions
 
 (b) Half the thickness needs a quarter of the time: $\qty{764}{s}/4 = \qty{191}{s}$.
 
-(c) The centre reaches the same $\theta_\mathrm{c} = 5/55 = 0.09$ as in @ex:cok-steak, well below 0.9, so the first term is enough.
+(c) The centre reaches the same $\theta_\mathrm{c} = 5/55 = 0.09$ as in @ex:cok-steak, well below 0.8, so the first term is enough.
 :::
 
 ::: answer exr:cok-frying

@@ -1,7 +1,7 @@
 ---
 title: Hàm như những ánh xạ
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/01-anf-maps.md
-source_hash: "4f0252c2"
+source_hash: "2b160aed"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ w = (x + iy)^2 = x^2 - y^2 + 2ixy , \qquad u = x^2 - y^2 , \quad v = 2xy . $$
 Một hàm phức là một cặp hàm thực $u(x, y)$ và $v(x, y)$ của hai biến, và ánh xạ cho thấy cả hai cùng một lúc. @fig:anf-square-map vẽ các đường lưới của góc phần tư thứ nhất và ảnh của chúng.
 
 ::: figure fig:anf-square-map {fig=f4-01-square-map width=1 interactive=map-grid}
-Ánh xạ $w = z^2$. (a) Các đường $x = 0{,}25$ tới $1{,}5$ và $y = 0{,}25$ tới $1{,}5$ theo các bước $0{,}25$, đường $x = 1$ có màu nhấn, một hình vuông nhỏ cạnh $0{,}1$ có tâm tại $z_0 = 1 + 0{,}5i$ (tô bóng) và tia ở góc $30^\circ$ (nét đứt). (b) Ảnh của chúng. Mỗi đường lưới đi tới một parabol, hình vuông đi tới một hình gần vuông nhỏ tại $z_0^2 = 0{,}75 + i$, và tia ở góc $30^\circ$ đi tới tia ở góc $60^\circ$. Trong hình động, hãy chọn ánh xạ ($z^2$, $1/z$ hoặc $e^z$) và kéo hình vuông nhỏ.
+Ánh xạ $w = z^2$. (a) Các đường $x = 0{,}25$ tới $1{,}5$ và $y = 0{,}25$ tới $1{,}5$ theo các bước $0{,}25$, đường $x = 1$ có màu nhấn, một hình vuông nhỏ cạnh $0{,}1$ có tâm tại $z_0 = 1 + 0{,}5i$ (tô bóng) và tia ở góc $30^\circ$ (nét đứt). (b) Ảnh của chúng. Mỗi đường lưới đi tới một parabol, hình vuông đi tới một hình gần vuông nhỏ tại $z_0^2 = 0{,}75 + i$, và tia ở góc $30^\circ$ đi tới tia ở góc $60^\circ$. Trong hình động, các thanh trượt đặt ánh xạ ($z^2$, $1/z$ hoặc $e^z$) và tâm của hình vuông nhỏ.
 :::
 
 Một đường thẳng đứng $x = c$ là tập các điểm $c + iy$. Ảnh của nó có $u = c^2 - y^2$ và $v = 2cy$, nên $y = v/(2c)$ và

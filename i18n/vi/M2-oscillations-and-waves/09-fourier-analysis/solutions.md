@@ -41,7 +41,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fou-spectra
-1. Độ cao khác nhau: các hoạ âm của người đàn ông gần nhau hơn. Các formant, tức là các ngọn đồi của đường bao, gần như giống nhau, vì chúng thuộc về nguyên âm; với người phụ nữ chúng cao hơn một chút, vì ống phát âm của cô ấy ngắn hơn.
+1. Độ cao khác nhau: các họa âm của người đàn ông gần nhau hơn. Các formant, tức là các ngọn đồi của đường bao, gần như giống nhau, vì chúng thuộc về nguyên âm; với người phụ nữ chúng cao hơn một chút, vì ống phát âm của cô ấy ngắn hơn.
 2. Các đỉnh bằng $2$, $3$ và $4$ lần $\qty{225}{Hz}$, nên độ cao là $\qty{225}{Hz}$, dù ở đó không có đỉnh nào.
 3. Hai ô của cửa sổ Hann trong $\qty{50}{Hz}$ nghĩa là các ô rộng $\qty{25}{Hz}$, nên các cửa sổ dài $1/\qty{25}{Hz} = \qty{40}{ms}$.
 :::
@@ -49,15 +49,15 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:fou-pwm
-(a) $\qty{1.25}{V}$. (b) $\qty{2.25}{V}$ ở $\qty{1}{kHz}$ và $\qty{1.59}{V}$ ở $\qty{2}{kHz}$. (c) Các hoạ âm 4, 8, 12 và cứ thế: $\qty{4}{kHz}$, $\qty{8}{kHz}$, $\qty{12}{kHz}$.
+(a) $\qty{1.25}{V}$. (b) $\qty{2.25}{V}$ ở $\qty{1}{kHz}$ và $\qty{1.59}{V}$ ở $\qty{2}{kHz}$. (c) Các họa âm 4, 8, 12 và cứ thế: $\qty{4}{kHz}$, $\qty{8}{kHz}$, $\qty{12}{kHz}$.
 :::
 
 ::: solution exr:fou-pwm
-(a) Giá trị trung bình là $c_0 = (\qty{5.0}{V})(1/4) = \qty{1.25}{V}$. (b) Theo @sec:fou-pulse-train, $Tc_n$ là biến đổi của một xung tại $f = n/T$. Một xung có độ cao $h$ và độ rộng $t_w$ có biến đổi $ht_w\operatorname{sinc}(ft_w)$ theo @eq:fou-rect, nên $c_n = (h/4)\operatorname{sinc}(n/4)$. Biên độ của hoạ âm $n$ là $2\lvert c_n\rvert = 2(\qty{1.25}{V})\lvert\operatorname{sinc}(n/4)\rvert$. Với $n = 1$, $\operatorname{sinc}(1/4) = \sin(\pi/4)/(\pi/4) = 0{,}900$ và biên độ là $\qty{2.25}{V}$. Với $n = 2$, $\operatorname{sinc}(1/2) = 2/\pi = 0{,}637$ và biên độ là $\qty{1.59}{V}$. (c) $\operatorname{sinc}(n/4) = 0$ khi $n/4$ là một số nguyên, nên các hoạ âm 4, 8, 12 và cứ thế bị thiếu.
+(a) Giá trị trung bình là $c_0 = (\qty{5.0}{V})(1/4) = \qty{1.25}{V}$. (b) Theo @sec:fou-pulse-train, $Tc_n$ là biến đổi của một xung tại $f = n/T$. Một xung có độ cao $h$ và độ rộng $t_w$ có biến đổi $ht_w\operatorname{sinc}(ft_w)$ theo @eq:fou-rect, nên $c_n = (h/4)\operatorname{sinc}(n/4)$. Biên độ của họa âm $n$ là $2\lvert c_n\rvert = 2(\qty{1.25}{V})\lvert\operatorname{sinc}(n/4)\rvert$. Với $n = 1$, $\operatorname{sinc}(1/4) = \sin(\pi/4)/(\pi/4) = 0{,}900$ và biên độ là $\qty{2.25}{V}$. Với $n = 2$, $\operatorname{sinc}(1/2) = 2/\pi = 0{,}637$ và biên độ là $\qty{1.59}{V}$. (c) $\operatorname{sinc}(n/4) = 0$ khi $n/4$ là một số nguyên, nên các họa âm 4, 8, 12 và cứ thế bị thiếu.
 :::
 
 ::: answer exr:fou-rectifier
-(b) Giá trị trung bình là $2A/\pi = 0{,}637A$, và hai hoạ âm đầu tiên có $4A/(3\pi) = 0{,}424A$ và $4A/(15\pi) = 0{,}0849A$. (c) $8/\pi^2 = 0{,}811$ trong giá trị trung bình và $16/(9\pi^2) = 0{,}180$ trong hoạ âm thứ nhất. (d) Ở $\qty{100}{Hz}$, $\qty{200}{Hz}$, $\qty{300}{Hz}$ và cứ thế.
+(b) Giá trị trung bình là $2A/\pi = 0{,}637A$, và hai họa âm đầu tiên có $4A/(3\pi) = 0{,}424A$ và $4A/(15\pi) = 0{,}0849A$. (c) $8/\pi^2 = 0{,}811$ trong giá trị trung bình và $16/(9\pi^2) = 0{,}180$ trong họa âm thứ nhất. (d) Ở $\qty{100}{Hz}$, $\qty{200}{Hz}$, $\qty{300}{Hz}$ và cứ thế.
 :::
 
 ::: solution exr:fou-rectifier
@@ -65,17 +65,17 @@ reviewed_by: ""
 $$ c_n = \frac{A}{\pi}\int_0^{\pi}\sin u\,e^{-i2nu}\,\mathrm{d}u = \frac{A}{2\pi i}\int_0^{\pi}\left(e^{i(1 - 2n)u} - e^{-i(1 + 2n)u}\right)\mathrm{d}u . $$
 Cả $1 - 2n$ và $1 + 2n$ đều lẻ, nên $e^{\pm i(1 \mp 2n)\pi} = -1$, và hai tích phân là $-2/(i(1 - 2n))$ và $2/(i(1 + 2n))$. Khi đó
 $$ c_n = \frac{A}{2\pi i}\cdot\frac{-2}{i}\left(\frac{1}{1 - 2n} + \frac{1}{1 + 2n}\right) = \frac{A}{\pi}\cdot\frac{2}{1 - 4n^2} = \frac{2A}{\pi(1 - 4n^2)} . $$
-(b) $c_0 = 2A/\pi = 0{,}637A$. Biên độ của hoạ âm $n$ là $2\lvert c_n\rvert = 4A/(\pi(4n^2 - 1))$: $4A/(3\pi) = 0{,}424A$ với $n = 1$ và $4A/(15\pi) = 0{,}0849A$ với $n = 2$. (c) Giá trị trung bình giữ $c_0^2/(A^2/2) = (4A^2/\pi^2)/(A^2/2) = 8/\pi^2 = 0{,}811$. Hoạ âm thứ nhất giữ $2\lvert c_1\rvert^2/(A^2/2) = 16/(9\pi^2) = 0{,}180$. Cộng lại chúng giữ 99,1 phần trăm. (d) Sóng đã chỉnh lưu lặp lại sau mỗi nửa chu kì của điện lưới, $T = \qty{10}{ms}$, nên các hoạ âm của nó nằm ở $n/T = \qty{100}{Hz}$, $\qty{200}{Hz}$ và cứ thế. Tiếng ù nằm ở $\qty{100}{Hz}$ và các bội của nó, không phải ở $\qty{50}{Hz}$.
+(b) $c_0 = 2A/\pi = 0{,}637A$. Biên độ của họa âm $n$ là $2\lvert c_n\rvert = 4A/(\pi(4n^2 - 1))$: $4A/(3\pi) = 0{,}424A$ với $n = 1$ và $4A/(15\pi) = 0{,}0849A$ với $n = 2$. (c) Giá trị trung bình giữ $c_0^2/(A^2/2) = (4A^2/\pi^2)/(A^2/2) = 8/\pi^2 = 0{,}811$. Họa âm thứ nhất giữ $2\lvert c_1\rvert^2/(A^2/2) = 16/(9\pi^2) = 0{,}180$. Cộng lại chúng giữ 99,1 phần trăm. (d) Sóng đã chỉnh lưu lặp lại sau mỗi nửa chu kì của điện lưới, $T = \qty{10}{ms}$, nên các họa âm của nó nằm ở $n/T = \qty{100}{Hz}$, $\qty{200}{Hz}$ và cứ thế. Tiếng ù nằm ở $\qty{100}{Hz}$ và các bội của nó, không phải ở $\qty{50}{Hz}$.
 :::
 
 ::: answer exr:fou-triangle-wave
-(a) $8A/(\pi^2n^2)$ với $n$ lẻ. (b) $96/\pi^4 = 0{,}986$, so với $0{,}811$. (c) Các hoạ âm của nó giảm theo $1/n^2$, không phải $1/n$.
+(a) $8A/(\pi^2n^2)$ với $n$ lẻ. (b) $96/\pi^4 = 0{,}986$, so với $0{,}811$. (c) Các họa âm của nó giảm theo $1/n^2$, không phải $1/n$.
 :::
 
 ::: solution exr:fou-triangle-wave
 (a) Sóng tăng thêm $2A$ trong $T/2$, nên độ dốc của nó là một sóng vuông có độ cao $B = 4A/T$. Theo @ex:fou-square-wave, độ dốc có $\lvert c_n\rvert = 2B/(\pi n)$ với $n$ lẻ và bằng không với $n$ chẵn. Độ dốc của số hạng $c_ne^{in\omega_1 t}$ của sóng tam giác là $in\omega_1c_ne^{in\omega_1 t}$, nên sóng tam giác có
 $$ \lvert c_n\rvert = \frac{2B}{\pi n}\cdot\frac{1}{n\omega_1} = \frac{2(4A/T)}{\pi n}\cdot\frac{T}{2\pi n} = \frac{4A}{\pi^2n^2} $$
-với $n$ lẻ, và các hoạ âm của nó có biên độ $2\lvert c_n\rvert = 8A/(\pi^2n^2)$. Với $n \ne 0$ chẵn, độ dốc có $c_n = 0$, nên sóng tam giác cũng không có các hoạ âm đó, và giá trị trung bình của nó bằng không. (b) Âm cơ bản có giá trị trung bình bình phương $\tfrac12(8A/\pi^2)^2 = 32A^2/\pi^4$. Chia cho $A^2/3$, ta được $96/\pi^4 = 0{,}986$. Âm cơ bản giữ 98,6 phần trăm công suất, so với 81,1 phần trăm của sóng vuông. (c) Hoạ âm thứ ba của sóng tam giác bằng $1/9$ âm cơ bản, còn của sóng vuông bằng $1/3$. Sóng tam giác có ít công suất hơn nhiều ở các hoạ âm cao, nên nó nghe êm và tròn hơn, gần với một âm đơn hơn. Nó có các góc gãy và không có bước nhảy, và @rem:stw-convergence nói rằng các góc gãy cho các hệ số giảm theo $1/n^2$.
+với $n$ lẻ, và các họa âm của nó có biên độ $2\lvert c_n\rvert = 8A/(\pi^2n^2)$. Với $n \ne 0$ chẵn, độ dốc có $c_n = 0$, nên sóng tam giác cũng không có các họa âm đó, và giá trị trung bình của nó bằng không. (b) Âm cơ bản có giá trị trung bình bình phương $\tfrac12(8A/\pi^2)^2 = 32A^2/\pi^4$. Chia cho $A^2/3$, ta được $96/\pi^4 = 0{,}986$. Âm cơ bản giữ 98,6 phần trăm công suất, so với 81,1 phần trăm của sóng vuông. (c) Họa âm thứ ba của sóng tam giác bằng $1/9$ âm cơ bản, còn của sóng vuông bằng $1/3$. Sóng tam giác có ít công suất hơn nhiều ở các họa âm cao, nên nó nghe êm và tròn hơn, gần với một âm đơn hơn. Nó có các góc gãy và không có bước nhảy, và @rem:stw-convergence nói rằng các góc gãy cho các hệ số giảm theo $1/n^2$.
 :::
 
 ::: answer exr:fou-read-lines
@@ -83,7 +83,7 @@ với $n$ lẻ, và các hoạ âm của nó có biên độ $2\lvert c_n\rvert 
 :::
 
 ::: solution exr:fou-read-lines
-(a) Các vạch nằm tại các bội của $\qty{400}{Hz}$, nên $f_1 = \qty{400}{Hz}$ và $T = 1/f_1 = \qty{2.5}{ms}$. (b) Một hoạ âm biên độ $a$ có $\lvert c_n\rvert = \lvert c_{-n}\rvert = a/2$, nên nó đóng góp $a^2/2$ vào tổng trong @eq:fou-parseval, và giá trị trung bình đóng góp bình phương của nó. Bình phương trung bình là $(\qty{0.5}{V})^2 + \tfrac12\left((\qty{2.0}{V})^2 + (\qty{1.0}{V})^2 + (\qty{0.5}{V})^2\right) = \qty{0.25}{V^2} + \qty{2.625}{V^2} = \qty{2.875}{V^2}$. Giá trị hiệu dụng là $\sqrt{\qty{2.875}{V^2}} = \qty{1.70}{V}$. (c) Âm cơ bản đóng góp $\qty{2.0}{V^2}$, và $2{,}0/2{,}875 = 0{,}70$. (d) Công suất trung bình là trung bình của $V^2/R$, $\qty{2.875}{V^2}/\qty{10}{\Omega} = \qty{0.29}{W}$.
+(a) Các vạch nằm tại các bội của $\qty{400}{Hz}$, nên $f_1 = \qty{400}{Hz}$ và $T = 1/f_1 = \qty{2.5}{ms}$. (b) Một họa âm biên độ $a$ có $\lvert c_n\rvert = \lvert c_{-n}\rvert = a/2$, nên nó đóng góp $a^2/2$ vào tổng trong @eq:fou-parseval, và giá trị trung bình đóng góp bình phương của nó. Bình phương trung bình là $(\qty{0.5}{V})^2 + \tfrac12\left((\qty{2.0}{V})^2 + (\qty{1.0}{V})^2 + (\qty{0.5}{V})^2\right) = \qty{0.25}{V^2} + \qty{2.625}{V^2} = \qty{2.875}{V^2}$. Giá trị hiệu dụng là $\sqrt{\qty{2.875}{V^2}} = \qty{1.70}{V}$. (c) Âm cơ bản đóng góp $\qty{2.0}{V^2}$, và $2{,}0/2{,}875 = 0{,}70$. (d) Công suất trung bình là trung bình của $V^2/R$, $\qty{2.875}{V^2}/\qty{10}{\Omega} = \qty{0.29}{W}$.
 :::
 
 ::: answer exr:fou-triangle-pulse
@@ -119,7 +119,7 @@ $$ X(f) = \frac{2(1 - \cos 2\pi ft_w)}{t_w(2\pi f)^2} = \frac{4\sin^2\pi ft_w}{4
 :::
 
 ::: solution exr:fou-laser-pulse
-(a) Theo @eq:fou-uncertainty, $\sigma_f \ge 1/(4\pi \times \qty{10e-15}{s}) = \qty{7.96e12}{Hz}$. (b) Ánh sáng có $f = \const{c}/\lambda = \const{c}/(\qty{800e-9}{m}) = \qty{3.75e14}{Hz}$, nên $\sigma_f/f = 0{,}0212$. Vì $\lambda = \const{c}/f$, một thay đổi nhỏ của $f$ làm $\lambda$ thay đổi theo cùng tỉ lệ, và $\sigma_\lambda = 0{,}0212 \times \qty{800}{nm} = \qty{17}{nm}$. (c) Xung dài khoảng $(\qty{10e-15}{s})(\qty{3.75e14}{Hz}) = 3{,}75$ chu kì tính theo căn quân phương. Một sóng có một tần số kéo dài mãi mãi, và theo @eq:fou-uncertainty một xung dài vài chu kì phải chứa một dải tần số rộng ít nhất 2 phần trăm. Một xung như vậy được tạo bởi một laser phát ra nhiều màu cùng lúc, với pha của chúng được khoá với nhau.
+(a) Theo @eq:fou-uncertainty, $\sigma_f \ge 1/(4\pi \times \qty{10e-15}{s}) = \qty{7.96e12}{Hz}$. (b) Ánh sáng có $f = \const{c}/\lambda = \const{c}/(\qty{800e-9}{m}) = \qty{3.75e14}{Hz}$, nên $\sigma_f/f = 0{,}0212$. Vì $\lambda = \const{c}/f$, một thay đổi nhỏ của $f$ làm $\lambda$ thay đổi theo cùng tỉ lệ, và $\sigma_\lambda = 0{,}0212 \times \qty{800}{nm} = \qty{17}{nm}$. (c) Xung dài khoảng $(\qty{10e-15}{s})(\qty{3.75e14}{Hz}) = 3{,}75$ chu kì tính theo căn quân phương. Một sóng có một tần số kéo dài mãi mãi, và theo @eq:fou-uncertainty một xung dài vài chu kì phải chứa một dải tần số rộng ít nhất 2 phần trăm. Một xung như vậy được tạo bởi một laser phát ra nhiều màu cùng lúc, với pha của chúng được khóa với nhau.
 :::
 
 ::: answer exr:fou-gabor-bound
@@ -135,7 +135,7 @@ Vì $xx' = \tfrac12(x^2)'$, tích phân từng phần cho $\int tx\,x'\,\mathrm{
 :::
 
 ::: solution exr:fou-decay-db
-(a) Mức giảm từ $-10$ dB tại $\qty{0.5}{s}$ xuống $-50$ dB tại $\qty{2.5}{s}$: 40 dB trong $\qty{2.0}{s}$, tức 20 dB/s. (b) Biên độ mất 8,69 dB trong $2\tau$, nên $2\tau$ bằng 8,69 dB chia cho 20 dB/s, tức $\qty{0.434}{s}$, và $\tau = \qty{0.217}{s}$. (c) Theo @eq:fou-note-width, độ rộng là $1/(2\pi \times \qty{0.217}{s}) = \qty{0.733}{Hz}$, và $Q = f_0/\text{độ rộng} = \qty{196}{Hz}/\qty{0.733}{Hz} = 267$. Cùng kết quả đó đến từ $Q = \pi f_0 \cdot 2\tau = \pi(\qty{196}{Hz})(\qty{0.434}{s})$. (d) Độ rộng của (c) là độ rộng của $\lvert X\rvert^2$. Độ rộng của $\lvert X\rvert$ lớn hơn $\sqrt{3}$ lần, $\qty{1.27}{Hz}$. Riêng một cửa sổ Hann $\qty{1}{s}$ đã làm vạch rộng $2/t_w = \qty{2}{Hz}$, lớn hơn độ rộng của nốt, nên cửa sổ quyết định độ rộng. Để thấy độ rộng của nốt, đoạn phải dài hơn nhiều so với $2/\qty{0.733}{Hz} = \qty{2.7}{s}$. Đến lúc đó nốt đã giảm hơn 50 dB, chìm vào tiếng ồn của phòng.
+(a) Mức giảm từ $-10$ dB tại $\qty{0.5}{s}$ xuống $-50$ dB tại $\qty{2.5}{s}$: 40 dB trong $\qty{2.0}{s}$, tức 20 dB/s. (b) Biên độ mất 8,69 dB trong $2\tau$, nên $2\tau$ bằng 8,69 dB chia cho 20 dB/s, tức $\qty{0.434}{s}$, và $\tau = \qty{0.217}{s}$. (c) Theo @eq:fou-note-width, độ rộng là $1/(2\pi \times \qty{0.217}{s}) = \qty{0.733}{Hz}$, và $Q = f_0/\text{độ rộng} = \qty{196}{Hz}/\qty{0.733}{Hz} = 267$. Cũng có kết quả đó từ $Q = \pi f_0 \cdot 2\tau = \pi(\qty{196}{Hz})(\qty{0.434}{s})$. (d) Độ rộng của (c) là độ rộng của $\lvert X\rvert^2$. Độ rộng của $\lvert X\rvert$ lớn hơn $\sqrt{3}$ lần, $\qty{1.27}{Hz}$. Riêng một cửa sổ Hann $\qty{1}{s}$ đã làm vạch rộng $2/t_w = \qty{2}{Hz}$, lớn hơn độ rộng của nốt, nên cửa sổ quyết định độ rộng. Để thấy độ rộng của nốt, đoạn phải dài hơn nhiều so với $2/\qty{0.733}{Hz} = \qty{2.7}{s}$. Đến lúc đó nốt đã giảm hơn 50 dB, chìm vào tiếng ồn của phòng.
 :::
 
 ::: answer exr:fou-heart-rate
@@ -185,7 +185,7 @@ Trong @eq:fou-dft, $\sum_n e^{i2\pi kn/N}e^{-i2\pi jn/N}$ bằng $N$ khi $j = k$
 :::
 
 ::: solution exr:fou-samples
-(a) Hình sin nét đứt có $\qty{3}{Hz}$. Theo @eq:fou-alias, một hàm cosin tại $f$ và một hàm tại $f_\mathrm{s} - f$ cho cùng các mẫu, và cộng $f_\mathrm{s}$ vào một tần số không làm thay đổi mẫu nào, vì $\cos(2\pi(f + f_\mathrm{s})n\Delta t) = \cos(2\pi fn\Delta t + 2\pi n)$. Vậy mọi $kf_\mathrm{s} \pm \qty{3}{Hz}$ đều khớp: $\qty{3}{Hz}$, $\qty{17}{Hz}$, $\qty{23}{Hz}$, $\qty{37}{Hz}$, $\qty{43}{Hz}$ và $\qty{57}{Hz}$. (b) Tần số duy nhất giữa $\qty{20}{Hz}$ và $\qty{30}{Hz}$ là $\qty{23}{Hz}$. (c) Tần số Nyquist phải cao hơn động cơ nhanh nhất, $\qty{30}{Hz}$, nên tần số lấy mẫu phải trên 60 mẫu một giây. Khi đó mọi tần số mà động cơ có thể có đều dưới $f_\mathrm{s}/2$ và không có ảnh chồng phổ nào trong khoảng đó.
+(a) Hình sin nét đứt có $\qty{3}{Hz}$. Theo @eq:fou-alias, một hàm côsin tại $f$ và một hàm tại $f_\mathrm{s} - f$ cho cùng các mẫu, và cộng $f_\mathrm{s}$ vào một tần số không làm thay đổi mẫu nào, vì $\cos(2\pi(f + f_\mathrm{s})n\Delta t) = \cos(2\pi fn\Delta t + 2\pi n)$. Vậy mọi $kf_\mathrm{s} \pm \qty{3}{Hz}$ đều khớp: $\qty{3}{Hz}$, $\qty{17}{Hz}$, $\qty{23}{Hz}$, $\qty{37}{Hz}$, $\qty{43}{Hz}$ và $\qty{57}{Hz}$. (b) Tần số duy nhất giữa $\qty{20}{Hz}$ và $\qty{30}{Hz}$ là $\qty{23}{Hz}$. (c) Tần số Nyquist phải cao hơn động cơ nhanh nhất, $\qty{30}{Hz}$, nên tần số lấy mẫu phải trên 60 mẫu một giây. Khi đó mọi tần số mà động cơ có thể có đều dưới $f_\mathrm{s}/2$ và không có ảnh chồng phổ nào trong khoảng đó.
 :::
 
 ::: answer exr:fou-two-bins
@@ -193,21 +193,21 @@ Trong @eq:fou-dft, $\sum_n e^{i2\pi kn/N}e^{-i2\pi jn/N}$ bằng $N$ khi $j = k$
 :::
 
 ::: solution exr:fou-two-bins
-(a) Nửa của hàm cosin có tần số dương là $\tfrac{A}{2}e^{i2\pi(j_0 + d)n/N}$. Với $u = j_0 + d - j$, @eq:fou-dft cho cấp số nhân
+(a) Nửa của hàm côsin có tần số dương là $\tfrac{A}{2}e^{i2\pi(j_0 + d)n/N}$. Với $u = j_0 + d - j$, @eq:fou-dft cho cấp số nhân
 $$ X_j = \frac{A}{2}\sum_{n=0}^{N-1} e^{i2\pi un/N} = \frac{A}{2}\,\frac{1 - e^{i2\pi u}}{1 - e^{i2\pi u/N}} . $$
 Tử số có độ lớn $2\lvert\sin\pi u\rvert$. Với $N$ lớn, mẫu số có độ lớn gần bằng $2\pi\lvert u\rvert/N$. Vậy $\lvert X_j\rvert = (NA/2)\lvert\sin\pi u\rvert/(\pi\lvert u\rvert)$, và $2\lvert X_j\rvert/N = A\lvert\operatorname{sinc}u\rvert$. Ô $j_0$ có $u = d$, và ô $j_0 + 1$ có $u = d - 1$, cho ra $A\operatorname{sinc}(1 - d)$, vì hàm sinc là hàm chẵn. (b) $\sin\pi(1 - d) = \sin\pi d$, nên tỉ số là $\dfrac{\sin\pi d/(\pi(1 - d))}{\sin\pi d/(\pi d)} = \dfrac{d}{1 - d}$. (c) Tỉ số là $0{,}294/0{,}687 = 0{,}428$, nên $d = 0{,}428/1{,}428 = 0{,}300$. Các ô cách nhau $1/\qty{0.5}{s} = \qty{2}{Hz}$, nên âm đơn ở $\qty{440}{Hz} + 0{,}300 \times \qty{2}{Hz} = \qty{440.6}{Hz}$. Với $\operatorname{sinc}0{,}3 = \sin(0{,}3\pi)/(0{,}3\pi) = 0{,}858$, biên độ là $\qty{0.687}{V}/0{,}858 = \qty{0.80}{V}$. Riêng ô ở $\qty{440}{Hz}$ sẽ đọc được $\qty{0.69}{V}$, thấp 14 phần trăm, đó là lí do người ta dùng một cửa sổ như cửa sổ Hann.
 :::
 
 ::: answer exr:fou-helium-voice
-(a) Nó giữ nguyên. (b) Chúng tăng lên 1,8 lần: $\qty{1314}{Hz}$, $\qty{1962}{Hz}$ và $\qty{4392}{Hz}$. (c) Đường bao của các hoạ âm dịch lên, trong khi khoảng cách giữa chúng giữ nguyên.
+(a) Nó giữ nguyên. (b) Chúng tăng lên 1,8 lần: $\qty{1314}{Hz}$, $\qty{1962}{Hz}$ và $\qty{4392}{Hz}$. (c) Đường bao của các họa âm dịch lên, trong khi khoảng cách giữa chúng giữ nguyên.
 :::
 
 ::: solution exr:fou-helium-voice
-(a) Độ cao là nhịp mà dây thanh mở và đóng (@sec:fou-voice). Nó không phụ thuộc vào chất khí, nên các hoạ âm ở nguyên chỗ cũ. (b) Các formant là các cộng hưởng của ống phát âm. Tần số của chúng tỉ lệ với tốc độ âm chia cho một chiều dài, giống như tần số của ống ở Chương 8. Với tốc độ gấp 1,8 lần, chúng cao hơn 1,8 lần: $1{,}8 \times \qty{730}{Hz} = \qty{1314}{Hz}$, $1{,}8 \times \qty{1090}{Hz} = \qty{1962}{Hz}$ và $1{,}8 \times \qty{2440}{Hz} = \qty{4392}{Hz}$. (c) Tai nghe khoảng cách giữa các hoạ âm là độ cao, và hình dạng của đường bao là nguyên âm và kích thước của người nói. Trong heli, các hoạ âm mạnh nhất nằm cao hơn trong dãy so với trong không khí. Đường bao thuộc về một người có ống phát âm ngắn hơn 1,8 lần, nên giọng nghe nhỏ và lạ ở cùng một độ cao.
+(a) Độ cao là nhịp mà dây thanh mở và đóng (@sec:fou-voice). Nó không phụ thuộc vào chất khí, nên các họa âm ở nguyên chỗ cũ. (b) Các formant là các cộng hưởng của ống phát âm. Tần số của chúng tỉ lệ với tốc độ âm chia cho một chiều dài, giống như tần số của ống ở Chương 8. Với tốc độ gấp 1,8 lần, chúng cao hơn 1,8 lần: $1{,}8 \times \qty{730}{Hz} = \qty{1314}{Hz}$, $1{,}8 \times \qty{1090}{Hz} = \qty{1962}{Hz}$ và $1{,}8 \times \qty{2440}{Hz} = \qty{4392}{Hz}$. (c) Tai nghe khoảng cách giữa các họa âm là độ cao, và hình dạng của đường bao là nguyên âm và kích thước của người nói. Trong heli, các họa âm mạnh nhất nằm cao hơn trong dãy so với trong không khí. Đường bao thuộc về một người có ống phát âm ngắn hơn 1,8 lần, nên giọng nghe nhỏ và lạ ở cùng một độ cao.
 :::
 
 ::: answer exr:fou-chirp-window
-(a) $(\qty{1e7}{Hz/s})\,t_w$. (b) $t_w = \qty{0.32}{ms}$, và vệt rộng khoảng $\qty{3.2}{kHz}$. (c) Một cửa sổ ngắn làm nhoè tần số, còn một cửa sổ dài để tần số dịch đi trong lúc cửa sổ kéo dài.
+(a) $(\qty{1e7}{Hz/s})\,t_w$. (b) $t_w = \qty{0.32}{ms}$, và vệt rộng khoảng $\qty{3.2}{kHz}$. (c) Một cửa sổ ngắn làm nhòe tần số, còn một cửa sổ dài để tần số dịch đi trong lúc cửa sổ kéo dài.
 :::
 
 ::: solution exr:fou-chirp-window
@@ -215,11 +215,11 @@ Tử số có độ lớn $2\lvert\sin\pi u\rvert$. Với $N$ lớn, mẫu số 
 :::
 
 ::: answer exr:fou-melody
-(a) Các nốt bắt đầu tại $\qty{0}{s}$, $\qty{0.40}{s}$ và $\qty{0.80}{s}$, và mỗi nốt kéo dài $\qty{0.35}{s}$. (b) C5, E5 và G5. (c) Không. (d) Một cửa sổ ít nhất $\qty{64}{ms}$, làm thời gian nhoè hơn.
+(a) Các nốt bắt đầu tại $\qty{0}{s}$, $\qty{0.40}{s}$ và $\qty{0.80}{s}$, và mỗi nốt kéo dài $\qty{0.35}{s}$. (b) C5, E5 và G5. (c) Không. (d) Một cửa sổ ít nhất $\qty{64}{ms}$, làm thời gian nhòe hơn.
 :::
 
 ::: solution exr:fou-melody
-(a) Mỗi nốt là một chồng ba vạch, từ $\qty{0}{s}$ đến $\qty{0.35}{s}$, từ $\qty{0.40}{s}$ đến $\qty{0.75}{s}$ và từ $\qty{0.80}{s}$ đến $\qty{1.15}{s}$. (b) Các vạch thứ ba nằm gần $\qty{1.57}{kHz}$, $\qty{1.98}{kHz}$ và $\qty{2.35}{kHz}$, nên các độ cao gần $\qty{523}{Hz}$, $\qty{660}{Hz}$ và $\qty{783}{Hz}$. Một sai số $\qty{30}{Hz}$ khi đọc một vạch thứ ba là một sai số $\qty{10}{Hz}$ của độ cao, như với vạch 10 trong @ex:fou-pitch. Các nốt của danh sách cách nhau ít nhất $\qty{39}{Hz}$, nên các nốt là C5, E5 và G5. (c) Các ô cách nhau $1/\qty{50}{ms} = \qty{20}{Hz}$. C5 và $\mathrm{C}\sharp5$ cách nhau $\qty{554.37}{Hz} - \qty{523.25}{Hz} = \qty{31.1}{Hz}$, tức $1{,}6$ ô, ít hơn hai, nên chúng tạo thành một đỉnh rộng (@sec:fou-resolution). (d) Hai ô cần $1/t_w \le \qty{31.1}{Hz}/2$, nên $t_w \ge 2/\qty{31.1}{Hz} = \qty{64}{ms}$. Khi đó lúc bắt đầu và lúc kết thúc của mỗi nốt bị nhoè trên $\qty{64}{ms}$ thay vì $\qty{50}{ms}$. Đây là sự đánh đổi của @sec:fou-spectrogram.
+(a) Mỗi nốt là một chồng ba vạch, từ $\qty{0}{s}$ đến $\qty{0.35}{s}$, từ $\qty{0.40}{s}$ đến $\qty{0.75}{s}$ và từ $\qty{0.80}{s}$ đến $\qty{1.15}{s}$. (b) Các vạch thứ ba nằm gần $\qty{1.57}{kHz}$, $\qty{1.98}{kHz}$ và $\qty{2.35}{kHz}$, nên các độ cao gần $\qty{523}{Hz}$, $\qty{660}{Hz}$ và $\qty{783}{Hz}$. Một sai số $\qty{30}{Hz}$ khi đọc một vạch thứ ba là một sai số $\qty{10}{Hz}$ của độ cao, như với vạch 10 trong @ex:fou-pitch. Các nốt của danh sách cách nhau ít nhất $\qty{39}{Hz}$, nên các nốt là C5, E5 và G5. (c) Các ô cách nhau $1/\qty{50}{ms} = \qty{20}{Hz}$. C5 và $\mathrm{C}\sharp5$ cách nhau $\qty{554.37}{Hz} - \qty{523.25}{Hz} = \qty{31.1}{Hz}$, tức $1{,}6$ ô, ít hơn hai, nên chúng tạo thành một đỉnh rộng (@sec:fou-resolution). (d) Hai ô cần $1/t_w \le \qty{31.1}{Hz}/2$, nên $t_w \ge 2/\qty{31.1}{Hz} = \qty{64}{ms}$. Khi đó lúc bắt đầu và lúc kết thúc của mỗi nốt bị nhòe trên $\qty{64}{ms}$ thay vì $\qty{50}{ms}$. Đây là sự đánh đổi của @sec:fou-spectrogram.
 :::
 
 ::: answer exr:fou-soprano
@@ -237,7 +237,7 @@ Tử số có độ lớn $2\lvert\sin\pi u\rvert$. Với $N$ lớn, mẫu số 
 :::
 
 ::: solution exr:fou-lab-record-length
-(a) $N = f_\mathrm{s}t_w$: $\qty{48000}{Hz} \times \qty{0.25}{s} = 12000$ và $\qty{44100}{Hz} \times \qty{0.25}{s} = 11025$. Theo @eq:fou-bin, các ô cách nhau $1/t_w = \qty{4.00}{Hz}$ trong cả hai trường hợp, vì chỉ độ dài là quan trọng. (b) Các vạch cách nhau $\qty{129.2}{Hz}$, và hai ô phải vừa trong khoảng này, nên $1/t_w \le \qty{64.6}{Hz}$ và $t_w \ge \qty{15.5}{ms}$. (c) Không. Một đoạn $\qty{1}{s}$ cho các ô cách nhau $\qty{1}{Hz}$, nhưng các vạch vẫn cách nhau $\qty{129}{Hz}$. Formant nằm đâu đó giữa hai vạch, và không độ dài đoạn nào đặt được một vạch vào đó. Sai số $f_1/2$ do khoảng cách giữa các vạch quyết định, không do các ô (@mis:fou-more-samples). Một đoạn dài cũng làm nhoè các vạch cao, vì một nốt được giữ vẫn dao động.
+(a) $N = f_\mathrm{s}t_w$: $\qty{48000}{Hz} \times \qty{0.25}{s} = 12000$ và $\qty{44100}{Hz} \times \qty{0.25}{s} = 11025$. Theo @eq:fou-bin, các ô cách nhau $1/t_w = \qty{4.00}{Hz}$ trong cả hai trường hợp, vì chỉ độ dài là quan trọng. (b) Các vạch cách nhau $\qty{129.2}{Hz}$, và hai ô phải vừa trong khoảng này, nên $1/t_w \le \qty{64.6}{Hz}$ và $t_w \ge \qty{15.5}{ms}$. (c) Không. Một đoạn $\qty{1}{s}$ cho các ô cách nhau $\qty{1}{Hz}$, nhưng các vạch vẫn cách nhau $\qty{129}{Hz}$. Formant nằm đâu đó giữa hai vạch, và không độ dài đoạn nào đặt được một vạch vào đó. Sai số $f_1/2$ do khoảng cách giữa các vạch quyết định, không do các ô (@mis:fou-more-samples). Một đoạn dài cũng làm nhòe các vạch cao, vì một nốt được giữ vẫn dao động.
 :::
 
 ::: answer exr:fou-lab-pluck

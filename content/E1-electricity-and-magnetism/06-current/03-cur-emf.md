@@ -2,7 +2,7 @@
 title: Electromotive force and power
 ---
 
-In a wire with a current, the electric field pushes the charge from the high potential to the low potential, and the collisions of the last section take its energy. Round a closed circuit, the electric field of charges at rest does no work (@eq:pot-loop). So this field by itself cannot keep a current going round a loop: the charge would run down to the low potential and stop. Something in the circuit must lift the charge back up. This section names that thing, shows why the voltage of a real battery falls when it gives a current, and finds where the energy goes.
+On a slide in a playground gravity takes a child down, but she must climb the ladder to go again. The charge in a circuit is like her. The electric field pushes it from the high potential to the low potential, and the collisions of the last section take its energy. Round a closed circuit, the electric field of charges at rest does no work (@eq:pot-loop). So this field by itself cannot keep a current going round a loop: the charge would run down to the low potential and stop. Something in the circuit must lift the charge back up. This section names that thing, shows why the voltage of a real battery falls when it gives a current, and finds where the energy goes.
 
 ## The electromotive force
 

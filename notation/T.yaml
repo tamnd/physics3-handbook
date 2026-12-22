@@ -118,3 +118,179 @@ symbols:
     concept: ""
     volume: T1/01-temperature
     local: false
+  # T1 Thermal Physics, chapter 2
+  - latex: 'n'
+    macro: ""
+    meaning: amount of substance
+    concept: amount-of-substance
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: number of molecules
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'N_\mathrm{A}'
+    macro: ""
+    meaning: Avogadro constant
+    concept: amount-of-substance
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: molar mass
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'm'
+    macro: ""
+    meaning: mass of a molecule
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: molar gas constant
+    concept: ideal-gas-law
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: density, mass per unit volume
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: side of a cubic box
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'v_x'
+    macro: ""
+    meaning: component of the velocity of a molecule along x
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: '\overline{v^2}'
+    macro: ""
+    meaning: mean of the square of the speed of the molecules
+    concept: kinetic-theory-of-gases
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'v_\mathrm{rms}'
+    macro: ""
+    meaning: root-mean-square speed of the molecules
+    concept: rms-speed
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'p_i'
+    macro: ""
+    meaning: partial pressure of gas i of a mixture
+    concept: partial-pressure
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'x_i'
+    macro: ""
+    meaning: mole fraction of gas i of a mixture
+    concept: partial-pressure
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'Z'
+    macro: ""
+    meaning: compressibility factor of a gas
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'B'
+    macro: ""
+    meaning: second virial coefficient of a gas
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'V_\mathrm{s}'
+    macro: ""
+    meaning: reading of the scale of a syringe
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'V_\mathrm{d}'
+    macro: ""
+    meaning: hidden volume of the bottle and the tube of a syringe
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  # T1 Thermal Physics, chapter 3
+  - latex: 'U'
+    macro: ""
+    meaning: internal energy
+    concept: internal-energy
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: '\Delta U'
+    macro: ""
+    meaning: change of the internal energy
+    concept: internal-energy
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'Q'
+    macro: ""
+    meaning: heat
+    concept: heat
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'W'
+    macro: ""
+    meaning: work
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'W'''
+    macro: ""
+    meaning: work done by a system, in the books of engineering
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: ratio of the heat capacities of a gas
+    concept: adiabatic-process
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: area of a piston
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of turns of the tube in the lab
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: inner length of the tube in the lab
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: length of the tube that the shot fills
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'h'
+    macro: ""
+    meaning: height of one fall of the shot
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: specific heat capacity of the shot
+    concept: specific-heat-capacity
+    volume: T1/03-heat-and-work
+    local: true

@@ -45,7 +45,7 @@ Hình phác họa SLAMMD trên trạm vũ trụ, không theo tỉ lệ. Nhà du 
 :::
 
 ::: example ex:snd-astronaut (Khối lượng của một nhà du hành)
-SLAMMD kéo một nhà du hành với một lực đều $F = \qty{23.3}{N}$ [@nlsp2026]. Phép khớp các số đọc cho gia tốc trung bình $a_1 = \qty{0.310}{m/s^2}$ (bịa ra). Tìm khối lượng của nhà du hành. Một tháng sau, cùng lực đó cho $a_2 = \qty{0.314}{m/s^2}$ (bịa ra). Khối lượng có thay đổi nhiều hơn \qty{0.23}{kg} của thiết bị không?
+SLAMMD kéo một nhà du hành với một lực đều $F = \qty{23.3}{N}$ [@nlsp2026]. Phép khớp các số đọc cho gia tốc trung bình $a_1 = \qty{0.310}{m/s^2}$ (số liệu giả định). Tìm khối lượng của nhà du hành. Một tháng sau, cùng lực đó cho $a_2 = \qty{0.314}{m/s^2}$ (số liệu giả định). Khối lượng có thay đổi nhiều hơn \qty{0.23}{kg} của thiết bị không?
 
 Coi cánh tay là nhẹ, để lực kéo của các lò xo là hợp lực tác dụng lên nhà du hành. (Thiết bị thật có tính tới cánh tay: nó được kiểm tra với một khối lượng đã biết.) Theo định luật 2 Newton,
 $$ m_1 = F / a_1 = \qty{75.2}{kg}. $$

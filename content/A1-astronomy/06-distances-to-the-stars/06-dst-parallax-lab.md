@@ -2,11 +2,11 @@
 title: "Lab: parallax with a phone"
 ---
 
-This lab measures the distance of a far tower with a phone, a tape and a few metres of ground. You photograph the tower from the two ends of a measured baseline, and between the two photos the tower moves against a far hill behind it. This is the parallax of @sec:dst-parallax on the scale of a park. From the shift in pixels and the angular scale of the camera you find the distance with its uncertainty, and a map checks it.
+How far is a tower that you cannot walk to? A phone, a tape and a few metres of ground are enough to find out. Photograph the tower from the two ends of a measured baseline. Between the two photos the tower moves against a far hill behind it. This is the parallax of @sec:dst-parallax on the scale of a park. The shift in pixels and the angular scale of the camera give the distance with its uncertainty, and a map checks it.
 
 ## The distance from a shift
 
-Stand at one end A of a baseline of length $b$, and then at the other end B, @fig:dst-lab-setup. The lines of sight from A and from B meet at the tower at a small angle $\varpi$. If the tower is far compared with $b$, and the baseline is square on to the line of sight, the arc of radius $d$ that this angle cuts is nearly $b$, so
+Stand at one end A of a baseline of length $b$, and then at the other end B, @fig:dst-lab-setup. The lines of sight from A and from B meet at the tower at a small angle $\varpi$. Let the tower be far compared with $b$, and the baseline square on to the line of sight. Then the arc of radius $d$ that this angle cuts is nearly $b$, so
 $$ d = \frac{b}{\varpi} , $$ {#eq:dst-lab-distance}
 with $\varpi$ in radians. The parallax of a star is this angle for $b = \qty{1}{au}$, @eq:dst-parallax. At $\varpi = \qty{1.2}{°}$ the small angle puts the tower too far by only 0.004 percent.
 
@@ -14,7 +14,7 @@ with $\varpi$ in radians. The parallax of a star is this angle for $b = \qty{1}{
 The set-up. (a) Seen from above, north up: the phone on its tripod at the two ends A and B of the baseline $b$. The lines of sight meet at the tower at the angle $\varpi$ and go on to the far hill, which they reach at two places. (b) The two photos: from A the tower stands $n_\mathrm{A}$ pixels to the right of a notch of the hill, from B only $n_\mathrm{B}$. Not to scale.
 :::
 
-The tower does not move against fixed directions, but against the hill, and the hill moves too, by the angle $b/d_\mathrm{H}$ for a hill at the distance $d_\mathrm{H}$. The shift that you measure is $\varpi - b/d_\mathrm{H}$. Call $d_0$ the distance that this shift gives by @eq:dst-lab-distance, and add the hill back:
+The tower does not move against fixed directions, but against the hill. The hill moves too, by the angle $b/d_\mathrm{H}$ for a hill at the distance $d_\mathrm{H}$, so the shift that you measure is $\varpi - b/d_\mathrm{H}$. Call $d_0$ the distance that this shift gives by @eq:dst-lab-distance, and add the hill back:
 $$ \frac{1}{d} = \frac{1}{d_0} + \frac{1}{d_\mathrm{H}} . $$ {#eq:dst-lab-hill}
 Without the correction the result is too far by the fraction $d_0/d_\mathrm{H}$ of $d$. A hill 100 times farther than the tower moves it by 1 percent, and a hill 10 times farther by 10 percent. Correct for the hill when this fraction is not small against your uncertainty.
 
@@ -32,9 +32,9 @@ Without the correction the result is too far by the fraction $\qty{239}{m}/\qty{
 
 ## From pixels to an angle
 
-A phone measures the shift in pixels. Pick a sharp point of the hill, a notch or the corner of a far building. In each photo, count the pixels from it to the edge of the tower: $n_\mathrm{A}$ in the photo from A and $n_\mathrm{B}$ in the photo from B, @fig:dst-lab-shift. The shift is
+A phone measures the shift in pixels. Pick a sharp point of the hill, a notch or the corner of a far building. In each photo, count the pixels from it to the edge of the tower. Call them $n_\mathrm{A}$ in the photo from A and $n_\mathrm{B}$ in the photo from B, @fig:dst-lab-shift. The shift is
 $$ \Delta n = n_\mathrm{A} - n_\mathrm{B} . $$ {#eq:dst-lab-shift}
-A photo editor that shows the position of the pointer reads the pixels. A small turn of the phone between the photos moves the hill and the tower together, so $\Delta n$ hardly changes if the phone does not point the same way twice.
+A photo editor that shows the position of the pointer reads the pixels. A small turn of the phone between the photos moves the hill and the tower together, so $\Delta n$ hardly changes.
 
 ::: figure fig:dst-lab-shift {fig=a1-06-lab-shift width=0.9}
 Simulated photos, not real ones: a strip of each photo of the first pair of the sample record, with the pixel from the left edge. The phone pointed differently for the two photos, so the notch of the hill lies at different pixels, but the shift of the tower against it is $\Delta n = 155 - 108 = 47$ pixels.
@@ -46,7 +46,7 @@ If the errors of $b$, $\theta_\mathrm{px}$ and $\Delta n$ are independent, their
 
 ## The angular scale of the camera
 
-Photograph an object of known length $\ell$ from a known distance $d_\mathrm{c}$, square on and in the middle of the photo: two marks on a wall, a door, or the posts of a goal. If the object spans $n_\mathrm{c}$ pixels,
+Photograph an object of known length $\ell$ from a known distance $d_\mathrm{c}$, square on and in the middle of the photo. Two marks on a wall will do, or a door, or the posts of a goal. If the object spans $n_\mathrm{c}$ pixels,
 $$ \theta_\mathrm{px} = \frac{\ell}{d_\mathrm{c}\,n_\mathrm{c}} , $$ {#eq:dst-lab-scale}
 @fig:dst-lab-scale. Use the same camera and the same zoom as for the tower. Many phones change to another lens when you zoom, and each lens has its own scale.
 
@@ -54,7 +54,7 @@ $$ \theta_\mathrm{px} = \frac{\ell}{d_\mathrm{c}\,n_\mathrm{c}} , $$ {#eq:dst-la
 The angular scale from a known object. (a) Seen from above: two marks $\ell = \qty{2.000}{m}$ apart on a wall, $d_\mathrm{c} = \qty{15.00}{m}$ from the phone. (b) A strip of the simulated photo, not a real one: the marks at pixels 1801 and 2200, so $n_\mathrm{c} = 399$. Not to scale.
 :::
 
-The maker of the phone may give the field of view $\theta_\mathrm{w}$ across the width of $n_\mathrm{w}$ pixels. The mean scale $\theta_\mathrm{w}/n_\mathrm{w}$ is not the scale near the middle, where you measure. A camera puts a direction at the angle $a$ from its axis at a distance from the middle of the photo that grows as $\tan a$, so a pixel near the edge covers a smaller angle. Near the middle
+The maker of the phone may give the field of view $\theta_\mathrm{w}$ across the width of $n_\mathrm{w}$ pixels. The mean scale $\theta_\mathrm{w}/n_\mathrm{w}$ is not the scale near the middle, where you measure. A direction at the angle $a$ from the axis lands at a distance from the middle of the photo that grows as $\tan a$. So a pixel near the edge covers a smaller angle. Near the middle
 $$ \theta_\mathrm{px} = \frac{2\tan(\theta_\mathrm{w}/2)}{n_\mathrm{w}} , $$ {#eq:dst-lab-fov}
 in radians, 13 percent more than the mean scale for $\theta_\mathrm{w} = \qty{67}{°}$. Some makers give a focal length "equivalent to 35 mm film" instead, such as $\qty{26}{mm}$. A photo of 4:3 then has $2\tan(\theta_\mathrm{w}/2) = \qty{34.6}{mm}/\qty{26}{mm}$, so $\theta_\mathrm{w} = \qty{67}{°}$. The maker rounds these numbers, so the field of view checks the calibration to a few percent but does not replace it.
 

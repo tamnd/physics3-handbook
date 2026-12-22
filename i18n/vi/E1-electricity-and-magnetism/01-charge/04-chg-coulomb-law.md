@@ -13,7 +13,7 @@ Treo hai quả cầu nhẹ tích điện và đưa chúng lại gần nhau hơn:
 Một sợi dây bạc mảnh treo một chiếc kim nhẹ nằm ngang, một đầu kim có một quả cầu bấc nhỏ, @fig:chg-torsion-balance. Một quả cầu thứ hai được giữ cố định. Coulomb làm cả hai quả cầu tích điện cùng dấu, và quả cầu di động lệch ra xa. Một sợi dây bị xoắn kéo ngược lại với một mômen lực tỉ lệ với góc xoắn, nên góc xoắn đo được lực. Bằng cách vặn núm xoay ở đầu trên của sợi dây, Coulomb đẩy quả cầu trở về một khoảng cách nhỏ hơn và đọc góc xoắn cần để giữ nó ở đó.
 
 ::: figure fig:chg-torsion-balance {fig=e1-01-torsion-balance width=1 alt="A sketch of Coulomb's torsion balance. A glass cylinder holds a light horizontal needle hung from a thin silver wire. The needle carries a small pith ball at one end and a paper counterweight at the other. A second ball on an insulating rod is fixed inside the cylinder. A scale in degrees runs around the cylinder. At the top, a torsion head with a pointer and a scale lets the experimenter twist the wire by a measured angle."}
-Cân xoắn của Coulomb, vẽ đơn giản hoá. Một sợi dây mảnh treo một chiếc kim có gắn một quả cầu nhỏ. Một quả cầu thứ hai được giữ cố định. Khi cả hai quả cầu tích điện, quả cầu di động bị đẩy ra xa, và người làm thí nghiệm vặn núm ở đầu trên để xoắn dây kéo nó trở lại. Góc xoắn đo được lực.
+Cân xoắn của Coulomb, vẽ đơn giản hóa. Một sợi dây mảnh treo một chiếc kim có gắn một quả cầu nhỏ. Một quả cầu thứ hai được giữ cố định. Khi cả hai quả cầu tích điện, quả cầu di động bị đẩy ra xa, và người làm thí nghiệm vặn núm ở đầu trên để xoắn dây kéo nó trở lại. Góc xoắn đo được lực.
 :::
 
 ::: experiment xp:chg-coulomb-trials (Ba lần đo của Coulomb)
@@ -24,7 +24,7 @@ Coulomb báo cáo ba lần đo [@coulomb1785]. Khi hai quả cầu cách nhau $3
 Ba lần đo của Coulomb trên thang logarit. Đường thẳng có hệ số góc $-2$, tức là định luật tỉ lệ nghịch với bình phương khoảng cách. Thanh sai số là độ bất định đọc số giả định $0{,}5^\circ$ cho mỗi khoảng cách: Coulomb không cho độ bất định nào. Đường thẳng bình phương tối thiểu qua ba điểm có hệ số góc $-1{,}92$.
 :::
 
-Lực cũng phụ thuộc vào các điện tích. Cho một quả cầu kim loại tích điện chạm vào một quả cầu giống hệt nhưng trung hoà, do tính đối xứng, điện tích chia thành hai nửa bằng nhau. Khi một quả cầu chỉ còn một nửa điện tích, cân cho thấy lực giảm một nửa. Lực tỉ lệ với mỗi điện tích, nên tỉ lệ với tích của chúng.
+Lực cũng phụ thuộc vào các điện tích. Cho một quả cầu kim loại tích điện chạm vào một quả cầu giống hệt nhưng trung hòa, do tính đối xứng, điện tích chia thành hai nửa bằng nhau. Khi một quả cầu chỉ còn một nửa điện tích, cân cho thấy lực giảm một nửa. Lực tỉ lệ với mỗi điện tích, nên tỉ lệ với tích của chúng.
 
 ## Định luật
 
@@ -62,7 +62,7 @@ $$
 \mathbf{F}_{12} = k \frac{q_1 q_2}{r_{12}^2} \, \hat{\mathbf{r}}_{12} = k \frac{q_1 q_2}{r_{12}^3} \, \mathbf{r}_{12}.
 $$ {#eq:chg-coulomb-vector}
 
-Các dấu tự lo phần hướng, không cần thêm quy tắc nào. Khi $q_1 q_2 > 0$, lực tác dụng lên điện tích 1 hướng theo $\hat{\mathbf{r}}_{12}$, ra xa điện tích 2: đó là lực đẩy. Khi $q_1 q_2 < 0$, lực hướng theo chiều ngược lại: đó là lực hút. Dạng thứ hai, với $r_{12}^3$ ở mẫu số, dễ tính theo thành phần hơn, vì $\mathbf{r}_{12}$ có các thành phần $x_1 - x_2$, $y_1 - y_2$ và $z_1 - z_2$.
+Dấu của hai điện tích cho luôn hướng của lực, không cần thêm quy tắc nào. Khi $q_1 q_2 > 0$, lực tác dụng lên điện tích 1 hướng theo $\hat{\mathbf{r}}_{12}$, ra xa điện tích 2: đó là lực đẩy. Khi $q_1 q_2 < 0$, lực hướng theo chiều ngược lại: đó là lực hút. Dạng thứ hai, với $r_{12}^3$ ở mẫu số, dễ tính theo thành phần hơn, vì $\mathbf{r}_{12}$ có các thành phần $x_1 - x_2$, $y_1 - y_2$ và $z_1 - z_2$.
 
 Lực do điện tích 1 tác dụng lên điện tích 2 có được từ @eq:chg-coulomb-vector khi đổi chỗ các chỉ số. Vì $\mathbf{r}_{21} = -\mathbf{r}_{12}$ và $q_2 q_1 = q_1 q_2$,
 
@@ -70,7 +70,7 @@ $$
 \mathbf{F}_{21} = -\mathbf{F}_{12}.
 $$ {#eq:chg-third-law}
 
-Hai lực có độ lớn bằng nhau và ngược hướng, đúng như [định luật III Newton]{.idx key="định luật 3 Newton"} đòi hỏi. Một điện tích lớn và một điện tích nhỏ đẩy nhau bằng những lực có cùng độ lớn.
+Hai lực có độ lớn bằng nhau và ngược hướng, đúng như [định luật 3 Newton]{.idx} đòi hỏi. Một điện tích lớn và một điện tích nhỏ đẩy nhau bằng những lực có cùng độ lớn.
 
 ::: example ex:chg-bead (Hạt cườm lơ lửng)
 Một quả cầu nhỏ tích điện $Q = \qty{50}{nC}$ được giữ cố định trên một giá cách điện. Một hạt cườm nhựa nhẹ có điện tích $q = \qty{2.0}{nC}$ lơ lửng đứng yên ngay phía trên nó $\qty{5.0}{cm}$. Khối lượng của hạt cườm là bao nhiêu?
@@ -108,7 +108,7 @@ với $e = \const[full]{e}$, $G = \const[4]{G}$ và $m_\mathrm{p} = \const[4]{m_
 Tỉ số giữa lực điện và lực hấp dẫn, trên thang logarit. Với hai proton tỉ số này là $1{,}24 \times 10^{36}$, và với hai electron là $4{,}2 \times 10^{42}$, ở mọi khoảng cách.
 :::
 
-Nếu lực điện mạnh hơn nhiều như vậy, vì sao lực hấp dẫn lại giữ các hành tinh trên quỹ đạo của chúng? Vì vật chất trung hoà với độ chính xác đã nêu ở @sec:chg-conservation. Các điện tích dương và âm của một hành tinh triệt tiêu nhau, và lực điện của chúng lên một hành tinh khác cũng triệt tiêu. Khối lượng chỉ có một dấu, nên không có gì triệt tiêu lực hấp dẫn, và nó cộng dồn qua từng nguyên tử.
+Nếu lực điện mạnh hơn nhiều như vậy, vì sao lực hấp dẫn lại giữ các hành tinh trên quỹ đạo của chúng? Vì vật chất trung hòa với độ chính xác đã nêu ở @sec:chg-conservation. Các điện tích dương và âm của một hành tinh triệt tiêu nhau, và lực điện của chúng lên một hành tinh khác cũng triệt tiêu. Khối lượng chỉ có một dấu, nên không có gì triệt tiêu lực hấp dẫn, và nó cộng dồn qua từng nguyên tử.
 
 ::: estimate est:chg-two-glasses (Hai cốc nước)
 Lấy cốc nước của @est:chg-water-charge, có $\qty{1.3e7}{C}$ điện tích của electron. Lấy đi một phần trăm số electron của mỗi cốc trong hai cốc như vậy, rồi đặt chúng cách nhau $\qty{1}{m}$. Chúng đẩy nhau mạnh đến đâu?
@@ -124,6 +124,6 @@ Trọng lượng của nước trong cốc là $(\qty{0.250}{kg}) \, \const{g} =
 
 ::: check chk:chg-coulomb-law
 1. Hai điện tích cách nhau $\qty{2}{cm}$. Bạn dời chúng ra cách nhau $\qty{6}{cm}$. Lực thay đổi bao nhiêu lần?
-2. Điện tích $q_1 = +\qty{3}{µC}$ đặt tại gốc toạ độ và $q_2 = \qty{-1}{µC}$ đặt tại $(\qty{2}{m}, 0, 0)$. Hướng của $\mathbf{r}_{12}$ và hướng của $\mathbf{F}_{12}$ là gì?
+2. Điện tích $q_1 = +\qty{3}{µC}$ đặt tại gốc tọa độ và $q_2 = \qty{-1}{µC}$ đặt tại $(\qty{2}{m}, 0, 0)$. Hướng của $\mathbf{r}_{12}$ và hướng của $\mathbf{F}_{12}$ là gì?
 3. Điện tích $Q$ lớn gấp mười lần điện tích $q$. Điện tích nào chịu lực lớn hơn?
 :::

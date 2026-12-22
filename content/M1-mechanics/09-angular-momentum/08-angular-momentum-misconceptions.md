@@ -2,7 +2,7 @@
 title: Misconceptions about angular momentum
 ---
 
-Angular momentum is harder to see than momentum. It is a vector, it depends on a point, and its changes often go in a direction that surprises us. So the ideas below are easy to hold, next to correct formulas. Each box names the idea, says why it fails and points to the place where the text settles it.
+You can see that a ball moves fast, but you cannot see its angular momentum. It is a vector, it depends on a point, and its changes often go in a direction that surprises us. So it is easy to know the correct formulas and to hold one of the ideas below at the same time. Each box names the idea, says why it fails and points to the place where the text settles it.
 
 ::: misconception mis:l-needs-turning (A body must turn to have angular momentum)
 "The puck slides on a straight line, so it has no angular momentum." Angular momentum about a point $O$ is $\mathbf{r}\times\mathbf{p}$, and a straight path does not make it zero. A puck that passes $O$ at the distance $d$ has $L = d\,p$, and this value stays the same along the whole line (@fig:l-straight-line). At the nearest point, a puck on a straight line and a puck on a circle of radius $d$ have the same angular momentum about $O$, as @fig:misconception-l-needs-motion shows. The link fails the other way too. A [falling cat]{.idx} starts with no angular momentum and turns over all the same. It changes its shape, and its total angular momentum stays zero (@fig:cat-righting). @sec:angular-momentum-of-a-particle gives the definition.

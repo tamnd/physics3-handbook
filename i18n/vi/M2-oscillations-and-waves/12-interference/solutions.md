@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Âm nhỏ. Trên đường trung trực $\Delta = 0$, và với $\varphi_1 - \varphi_2 = \pi$ độ lệch pha là $\phi = \pi$.
 2. $\qty{0.5}{s}$. Hình ảnh giao thoa đi qua điểm đó $|f_2 - f_1| = \qty{2}{Hz}$ lần mỗi giây, nên một chu kì từ to tới to kéo dài $1/(\qty{2}{Hz}) = \qty{0.5}{s}$.
 3. Không kết hợp: $I_1 + I_1 = 2I_1$. Kết hợp và cùng pha: $4I_1$.
-4. Ánh sáng của mỗi đèn đến từ rất nhiều nguyên tử, và pha của nó thay đổi ngẫu nhiên, nhanh hơn nhiều so với khả năng theo dõi của mắt. Pha của hai đèn thay đổi không liên quan với nhau, nên hai đèn là hai nguồn không kết hợp, và theo @eq:itf-incoherent cường độ của chúng cộng lại. Tấm bìa chia một chùm sáng, nên cả hai phần mang cùng những thay đổi pha, và độ lệch pha của chúng không đổi.
+4. Ánh sáng của mỗi đèn do rất nhiều nguyên tử phát ra, và pha của nó thay đổi ngẫu nhiên, nhanh hơn nhiều so với khả năng theo dõi của mắt. Pha của hai đèn thay đổi không liên quan với nhau, nên hai đèn là hai nguồn không kết hợp, và theo @eq:itf-incoherent cường độ của chúng cộng lại. Tấm bìa chia một chùm sáng, nên cả hai phần mang cùng những thay đổi pha, và độ lệch pha của chúng không đổi.
 :::
 
 ::: answer chk:itf-many-sources
@@ -31,9 +31,9 @@ reviewed_by: ""
 
 ::: answer chk:itf-diffraction
 1. Theo @eq:itf-gap-zero, $\sin\theta = \lambda/a = 1/4$, nên $\theta = \qty{14.5}{°}$ ở mỗi bên.
-2. Bước sóng của tiếng nói từ vài xentimét tới vài mét, cỡ độ rộng của một cánh cửa, nên âm lan ra khắp phòng. Bước sóng của ánh sáng, khoảng $\qty{0.5}{\mu m}$, nhỏ hơn cánh cửa khoảng một triệu lần, nên ánh sáng đi qua theo đường thẳng và tạo ra một bóng sắc nét.
+2. Bước sóng của tiếng nói từ vài xentimét tới vài mét, cỡ độ rộng của một ô cửa, nên âm lan ra khắp phòng. Bước sóng của ánh sáng, khoảng $\qty{0.5}{\mu m}$, nhỏ hơn ô cửa khoảng một triệu lần, nên ánh sáng đi qua theo đường thẳng và tạo ra một bóng sắc nét.
 3. Với góc nhỏ, dải giữa rộng $2L\lambda/a$, nên nó rộng gấp đôi.
-4. Trên một mặt sóng phẳng rộng vô hạn, các sóng con của mọi điểm chỉ tới cùng pha ở phía thẳng trước. Ở hai bên, chúng tới với mọi pha và triệt tiêu nhau. Đường bao của chúng là một mặt phẳng đi thẳng tới. Đây là trường hợp $a \to \infty$ của @eq:itf-gap-zero, cho độ loe $\lambda/a \to 0$.
+4. Trên một mặt sóng phẳng rộng vô hạn, các sóng con của mọi điểm chỉ tới cùng pha ở phía thẳng trước. Ở hai bên, chúng tới với mọi pha và triệt tiêu nhau. Đường bao của chúng là một mặt phẳng đi thẳng tới. Đây là trường hợp $a \to \infty$ của @eq:itf-gap-zero, cho độ tỏa rộng $\lambda/a \to 0$.
 :::
 
 ## Bài tập
@@ -73,11 +73,11 @@ Các số hạng $-yd$ triệt tiêu nhau. Gom các số hạng: $y^2(d^2 - \Del
 :::
 
 ::: answer exr:itf-energy-sphere
-(c) $1 + \sin(kd)/(kd) = 0{,}991$, với $kd = 12{,}46$. (d) Mỗi nguồn đẩy ngược lại áp suất của nguồn kia, nên các nguồn thực hiện nhiều công hơn.
+(c) $1 + \sin(kd)/(kd) = 0{,}991$, với $kd = 12{,}46$. (d) Mỗi nguồn đẩy ngược lại áp suất của nguồn kia, nên các nguồn sinh nhiều công hơn.
 :::
 
 ::: hint exr:itf-energy-sphere
-(a) Trong không gian, hướng đó hợp với đường thẳng $S_1 S_2$ góc $90^\circ - \theta$. Diện tích của một dải mặt cầu giữa $u$ và $u + \mathrm{d}u$ là $2\pi r^2\,\mathrm{d}u$, như nhau với mọi $u$. (b) Lấy tích phân $I = 2I_1[1 + \cos(kdu)]$ trên mặt cầu, với $4\pi r^2 I_1 = P_1$. (c) $k = 2\pi/\lambda$ với $\lambda = \qty{0.5044}{m}$ và $d = \qty{1.00}{m}$. (d) Khi $d \ll \lambda$, hai nguồn hoạt động như một nguồn có biên độ gấp đôi, cho công suất gấp bốn. Một màng loa chuyển động với một tốc độ cho trước thực hiện công chống lại áp suất tại mặt của nó. Sóng của nguồn kia cộng thêm vào áp suất này, cùng pha với chuyển động, nên mỗi bộ khuếch đại đưa nhiều công suất hơn vào loa [@pierce2019].
+(a) Trong không gian, hướng đó hợp với đường thẳng $S_1 S_2$ góc $90^\circ - \theta$. Diện tích của một dải mặt cầu giữa $u$ và $u + \mathrm{d}u$ là $2\pi r^2\,\mathrm{d}u$, như nhau với mọi $u$. (b) Lấy tích phân $I = 2I_1[1 + \cos(kdu)]$ trên mặt cầu, với $4\pi r^2 I_1 = P_1$. (c) $k = 2\pi/\lambda$ với $\lambda = \qty{0.5044}{m}$ và $d = \qty{1.00}{m}$. (d) Khi $d \ll \lambda$, hai nguồn hoạt động như một nguồn có biên độ gấp đôi, cho công suất gấp bốn. Một màng loa chuyển động với một tốc độ cho trước sinh công chống lại áp suất tại mặt của nó. Sóng của nguồn kia cộng thêm vào áp suất này, cùng pha với chuyển động, nên mỗi bộ khuếch đại đưa nhiều công suất hơn vào loa [@pierce2019].
 :::
 
 ::: answer exr:itf-reversed-bass
@@ -133,7 +133,7 @@ Các số hạng $-yd$ triệt tiêu nhau. Gom các số hạng: $y^2(d^2 - \Del
 :::
 
 ::: solution exr:itf-five-g-panel
-(a) Bước sóng là $\lambda = c/f = \const{c}/(\qty{3.5e9}{Hz}) = \qty{0.0857}{m}$. Theo @eq:itf-grating với $\theta_0 = \qty{60}{°}$, $d < \lambda/(1 + \sin\qty{60}{°}) = \qty{0.0857}{m}/1{,}866 = \qty{0.0459}{m}$. Vậy khoảng cách lớn nhất là $\qty{4.59}{cm}$. (b) Theo @eq:itf-many-width, điểm không đầu tiên ở $\sin\theta = \lambda/(Nd)$. Nó cách chùm sóng ít hơn $\qty{7}{°}$ khi $\lambda/(Nd) < \sin\qty{7}{°} = 0{,}1219$, tức là khi $N > \lambda/(d\sin\qty{7}{°}) = \qty{0.0857}{m}/(\qty{0.045}{m} \times 0{,}1219) = 15{,}6$. Vậy hàng cần 16 ăng ten. Khi đó hàng dài $16 \times \qty{4.5}{cm} = \qty{72}{cm}$, và điểm không đầu tiên của nó ở $\sin\theta = 0{,}0857/0{,}72 = 0{,}119$, $\theta = \qty{6.8}{°}$.
+(a) Bước sóng là $\lambda = c/f = \const{c}/(\qty{3.5e9}{Hz}) = \qty{0.0857}{m}$. Theo @eq:itf-grating với $\theta_0 = \qty{60}{°}$, $d < \lambda/(1 + \sin\qty{60}{°}) = \qty{0.0857}{m}/1{,}866 = \qty{0.0459}{m}$. Vậy khoảng cách lớn nhất là $\qty{4.59}{cm}$. (b) Theo @eq:itf-many-width, cực tiểu đầu tiên ở $\sin\theta = \lambda/(Nd)$. Nó cách chùm sóng ít hơn $\qty{7}{°}$ khi $\lambda/(Nd) < \sin\qty{7}{°} = 0{,}1219$, tức là khi $N > \lambda/(d\sin\qty{7}{°}) = \qty{0.0857}{m}/(\qty{0.045}{m} \times 0{,}1219) = 15{,}6$. Vậy hàng cần 16 ăng ten. Khi đó hàng dài $16 \times \qty{4.5}{cm} = \qty{72}{cm}$, và cực tiểu đầu tiên của nó ở $\sin\theta = 0{,}0857/0{,}72 = 0{,}119$, $\theta = \qty{6.8}{°}$.
 :::
 
 ::: answer exr:itf-phase-vs-delay
@@ -153,11 +153,11 @@ Viết $I/I_1 = |\sum_j e^{-ij\phi}|^2$ thành tích của tổng với liên h�
 :::
 
 ::: answer exr:itf-ripple-gap
-(a) $a = \qty{1.0}{cm}$: không có điểm không. $a = \qty{3.0}{cm}$: $\qty{30.0}{°}$. $a = \qty{6.0}{cm}$: $\qty{14.5}{°}$. (b) Xa hơn khoảng $\qty{0.67}{cm}$, $\qty{6.0}{cm}$ và $\qty{24}{cm}$. (c) Khe $\qty{1.0}{cm}$.
+(a) $a = \qty{1.0}{cm}$: không có cực tiểu. $a = \qty{3.0}{cm}$: $\qty{30.0}{°}$. $a = \qty{6.0}{cm}$: $\qty{14.5}{°}$. (b) Xa hơn khoảng $\qty{0.67}{cm}$, $\qty{6.0}{cm}$ và $\qty{24}{cm}$. (c) Khe $\qty{1.0}{cm}$.
 :::
 
 ::: solution exr:itf-ripple-gap
-(a) Theo @eq:itf-gap-zero, $\sin\theta = \lambda/a$. Với $a = \qty{1.0}{cm}$, $\lambda/a = 1{,}5$, lớn hơn 1, nên không có điểm không. Với $a = \qty{3.0}{cm}$, $\lambda/a = 0{,}50$ và $\theta = \qty{30.0}{°}$. Với $a = \qty{6.0}{cm}$, $\lambda/a = 0{,}25$ và $\theta = \qty{14.5}{°}$. (b) Hình ảnh ở xa hình thành ở xa hơn khoảng $a^2/\lambda$: $(\qty{1.0}{cm})^2/\qty{1.5}{cm} = \qty{0.67}{cm}$, $(\qty{3.0}{cm})^2/\qty{1.5}{cm} = \qty{6.0}{cm}$ và $(\qty{6.0}{cm})^2/\qty{1.5}{cm} = \qty{24}{cm}$. (c) Khe $\qty{1.0}{cm}$ hẹp hơn một bước sóng. Sau khe, các ngọn sóng là các nửa đường tròn có tâm ở khe, như thể có một nguồn nhỏ đặt trong khe.
+(a) Theo @eq:itf-gap-zero, $\sin\theta = \lambda/a$. Với $a = \qty{1.0}{cm}$, $\lambda/a = 1{,}5$, lớn hơn 1, nên không có cực tiểu. Với $a = \qty{3.0}{cm}$, $\lambda/a = 0{,}50$ và $\theta = \qty{30.0}{°}$. Với $a = \qty{6.0}{cm}$, $\lambda/a = 0{,}25$ và $\theta = \qty{14.5}{°}$. (b) Hình ảnh ở xa hình thành ở xa hơn khoảng $a^2/\lambda$: $(\qty{1.0}{cm})^2/\qty{1.5}{cm} = \qty{0.67}{cm}$, $(\qty{3.0}{cm})^2/\qty{1.5}{cm} = \qty{6.0}{cm}$ và $(\qty{6.0}{cm})^2/\qty{1.5}{cm} = \qty{24}{cm}$. (c) Khe $\qty{1.0}{cm}$ hẹp hơn một bước sóng. Sau khe, các đỉnh sóng là các nửa đường tròn có tâm ở khe, như thể có một nguồn nhỏ đặt trong khe.
 :::
 
 ::: answer exr:itf-foil-slit
@@ -201,7 +201,7 @@ Viết $I/I_1 = |\sum_j e^{-ij\phi}|^2$ thành tích của tổng với liên h�
 
 $$ y = \frac{\Delta}{2}\sqrt{1 + \frac{L^2}{d^2/4 - \Delta^2/4}} = (\qty{0.08575}{m})\sqrt{1 + 72.53} = \qty{0.735}{m}. $$
 
-Với $n = 2$, $\Delta/2 = \qty{0.1715}{m}$, $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.02941}{m^2} = \qty{0.03309}{m^2}$, và $y = (\qty{0.1715}{m})\sqrt{1 + 120{,}9} = \qty{1.893}{m}$. (c) Dùng $n$ thay cho $n + \frac{1}{2}$. Điểm tại $O'$ có $\Delta = 0$ với mọi $\lambda$, nên nó không giúp gì cho việc khớp đường thẳng. Đường thẳng tốt nhất qua gốc toạ độ có hệ số góc $\lambda = \sum \Delta_n n/\sum n^2$, với $n = 1$ và 2.
+Với $n = 2$, $\Delta/2 = \qty{0.1715}{m}$, $d^2/4 - \Delta^2/4 = \qty{0.0625}{m^2} - \qty{0.02941}{m^2} = \qty{0.03309}{m^2}$, và $y = (\qty{0.1715}{m})\sqrt{1 + 120{,}9} = \qty{1.893}{m}$. (c) Dùng $n$ thay cho $n + \frac{1}{2}$. Điểm tại $O'$ có $\Delta = 0$ với mọi $\lambda$, nên nó không giúp gì cho việc khớp đường thẳng. Đường thẳng tốt nhất qua gốc tọa độ có hệ số góc $\lambda = \sum \Delta_n n/\sum n^2$, với $n = 1$ và 2.
 :::
 
 ::: answer exr:itf-lab-low-tone

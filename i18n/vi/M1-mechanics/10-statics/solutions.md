@@ -34,7 +34,7 @@ reviewed_by: ""
 1. Cách trục quay $\qty{1.0}{m}$, ở phía bên kia: $30 \times x = 20 \times 1{,}5$, nên $x = \qty{1.0}{m}$.
 2. Lực không thay đổi. Lực của cơ, lực của khớp, trọng lượng của cẳng tay và trọng lượng của vật đều thẳng đứng, nên mỗi cánh tay đòn là khoảng cách theo phương ngang tính từ khuỷu tay. Khi cẳng tay chúc xuống dưới phương ngang $30^\circ$, mỗi khoảng cách này bằng $\cos 30^\circ$ lần khoảng cách khi cẳng tay nằm ngang, và $\cos 30^\circ$ bị triệt tiêu trong phương trình mômen lực.
 3. Khi người đứng ngay trên $B$, người không có cánh tay đòn đối với $B$. Các mômen lực đối với $B$ cho $F_A \times \qty{2.50}{m} = \qty{30}{kg} \times \const{g} \times \qty{1.00}{m}$, nên $F_A = \qty{118}{N}$ và $F_B = \qty{883}{N} - \qty{118}{N} = \qty{765}{N}$.
-4. Không, kệ là siêu tĩnh. Với các tải trọng thẳng đứng lên một cái kệ thẳng, có hai phương trình, phương trình của các lực thẳng đứng và phương trình mômen lực đối với một điểm, và ba lực chưa biết của các giá đỡ.
+4. Không, kệ là siêu tĩnh. Với các tải thẳng đứng lên một cái kệ thẳng, có hai phương trình, phương trình của các lực thẳng đứng và phương trình mômen lực đối với một điểm, và ba lực chưa biết của các giá đỡ.
 :::
 
 ::: answer chk:ladder
@@ -118,7 +118,7 @@ Lực của bản lề không nằm dọc theo thanh chống, thanh này hợp v
 
 (b) Một tải $m$ ở khoảng cách $d$ thêm mômen lực $mgd$ về phía cánh tay cần. Tổng mômen lực về phía cánh tay cần là $(90 + md - 150)\ \mathrm{t\,m} \times g$, và nó không được lớn hơn $\qty{60}{t m} \times g$. Vậy $md \le \qty{120}{t m}$: $m \le \qty{3.0}{t}$ ở $\qty{40}{m}$ và $m \le \qty{6.0}{t}$ ở $\qty{20}{m}$.
 
-(c) Giới hạn áp dụng cho tích $md$, không phải cho $m$. Cần trục có thể nâng một tải nặng ở gần tháp nhưng chỉ nâng được một tải nhẹ ở đầu cánh tay cần. Các cần trục thật còn có giới hạn do độ bền của móc và cáp, nên bảng tải trọng thôi tăng ở gần tháp.
+(c) Giới hạn áp dụng cho tích $md$, không phải cho $m$. Cần trục có thể nâng một tải nặng ở gần tháp nhưng chỉ nâng được một tải nhẹ ở đầu cánh tay cần. Các cần trục thật còn có giới hạn do độ bền của móc và cáp, nên các giá trị trong bảng tải trọng thôi tăng ở gần tháp.
 :::
 
 ::: answer exr:knee-squat
@@ -152,7 +152,7 @@ Khi ngồi xổm sâu, đường tác dụng của trọng lượng dịch ra xa
 
 (b) Không. Góc lật phụ thuộc vào vị trí của trọng tâm, không phụ thuộc vào khối lượng. Một tủ lạnh rỗng cần một lực đẩy nhỏ hơn để nghiêng tới $21^\circ$, nhưng nó lật ở cùng góc đó.
 
-(c) Cạnh sau cách trọng tâm $\qty{0.35}{m}$ theo phương ngang, ở bất kỳ độ cao nào. Khi trọng tâm ở độ cao $y < \qty{0.90}{m}$, $\tan\phi_\text{tip} = \qty{0.35}{m}/y$ lớn hơn, nên góc lật lớn hơn.
+(c) Cạnh sau cách trọng tâm $\qty{0.35}{m}$ theo phương ngang, ở bất kì độ cao nào. Khi trọng tâm ở độ cao $y < \qty{0.90}{m}$, $\tan\phi_\text{tip} = \qty{0.35}{m}/y$ lớn hơn, nên góc lật lớn hơn.
 :::
 
 ::: answer exr:ladder-person
@@ -235,7 +235,7 @@ Sai số $0{,}5^\circ$ của góc cho sai số khoảng $0{,}006$ của $\mu_f$.
 
 (b) $1948$ giây cung là $1948/3600 = 0{,}541^\circ$. Trọng tâm, ở độ cao $\qty{22.6}{m}$, dịch về phía bắc $\qty{22.6}{m} \times \sin 0{,}541^\circ = \qty{0.21}{m}$. Mômen giảm $\qty{142}{MN} \times \qty{0.21}{m} = \qty{30}{MN m}$, khoảng 9 phần trăm của $\qty{327}{MN m}$.
 
-(c) $1948/6 = 325$ năm theo tốc độ của năm 1990, tức là khoảng ba thế kỷ.
+(c) $1948/6 = 325$ năm theo tốc độ của năm 1990, tức là khoảng ba thế kỉ.
 :::
 
 ::: answer exr:ladder-both-ends

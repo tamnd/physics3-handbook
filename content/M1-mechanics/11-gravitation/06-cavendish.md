@@ -2,11 +2,11 @@
 title: Weighing the Earth
 ---
 
-The field at the surface of the Earth gives the product $GM_\oplus = g_\text{s}R_\oplus^2$, and the orbits of satellites give it to many digits. To find the mass $M_\oplus$ by itself, or the [mean density of the Earth]{.idx key="density of the Earth"}, we must know $G$. To find $G$, we must measure the pull between two bodies of known mass in a laboratory. @ex:two-balls showed that this pull is about a thousand millionth of the weight of the bodies. [Henry Cavendish]{.idx key="Cavendish, Henry"} measured it in 1798 with a balance that [John Michell]{.idx key="Michell, John"} had designed and built [@cavendish1798]. This section explains his balance, finds $G$ from it, and tells why $G$ is still the least well known of the fundamental constants.
+How do you weigh the Earth? You cannot put it on a scale. Its field at the surface gives only the product $GM_\oplus = g_\text{s}R_\oplus^2$, and the orbits of satellites give the same product to many digits. For the mass $M_\oplus$ by itself, or the [mean density of the Earth]{.idx key="density of the Earth"}, we must know $G$. That means that we must measure the pull between two bodies of known mass in a laboratory. @ex:two-balls showed how small this pull is, about a thousand millionth of the weight of the bodies. [Henry Cavendish]{.idx key="Cavendish, Henry"} measured it in 1798 with a balance that [John Michell]{.idx key="Michell, John"} had designed and built [@cavendish1798]. This section explains his balance, finds $G$ from it, and tells why $G$ is still the least well known of the fundamental constants.
 
 ## The torsion balance
 
-A light rod hangs at its middle from a thin vertical wire. A small ball sits at each end of the rod. This is a **torsion balance**. When a torque turns the rod by the angle $\theta$ about the wire, the wire twists, and it pushes back with the torque
+To feel a tiny force, you need something that gives way easily. Hang a light rod at its middle from a thin vertical wire, with a small ball at each end of the rod. This is a **torsion balance**. When a torque turns the rod by the angle $\theta$ about the wire, the wire twists, and it pushes back with the torque
 $$ \tau = -\kappa\theta , $$ {#eq:torsion-torque}
 where $\kappa$ is the torsion constant of the wire. A long thin wire has a small $\kappa$, so a small torque gives a large angle.
 
@@ -42,7 +42,7 @@ Take numbers of the size of the balance of Cavendish: $L = \qty{1.86}{m}$, $r = 
 $$ \theta = \frac{G M T^2}{2\pi^2 L r^2} = \qty{1.00e-3}{rad} , $$
 about $0.06^\circ$. The end of the rod, at $L/2$ from the wire, moves by $s = \theta L/2 = \qty{0.93}{mm}$. @fig:cavendish-swing shows how the rod moves with these numbers.
 
-*Check.* A turn of less than a millimetre at the end of a rod of nearly two metres is small but not hard to read with a scale and a telescope. The long period makes it possible: by @eq:cavendish-g, $\theta$ grows as $T^2$, so a weaker wire gives a larger deflection. The price is that the rod needs many minutes to settle, and small currents of air or changes of temperature move it in that time.
+*Check.* A shift of less than a millimetre at the end of a rod of nearly two metres is small but not hard to read with a scale and a telescope. The long period makes it possible: by @eq:cavendish-g, $\theta$ grows as $T^2$, so a weaker wire gives a larger deflection. The price is that the rod needs many minutes to settle, and small currents of air or changes of temperature move it in that time.
 :::
 
 ::: figure fig:cavendish-swing {fig=m1-11-cavendish-swing width=1 alt="A graph of the angle of the rod, in milliradians, against the time in minutes. Before time zero the rod rests at plus 1. At time zero the large balls move to the other side. The rod then swings between plus 1 and minus 3, about a new rest position at minus 1, with a period of 7 minutes. Dashed lines mark the two rest positions, 2 theta apart."}
@@ -56,7 +56,7 @@ $$ \rho = \frac{3g_\text{s}}{4\pi G R} \qquad\text{and}\qquad G = \frac{3g_\text
 
 Cavendish made 29 measurements. @fig:cavendish-29-values shows them, as Stigler gives them in a table [@stigler1977]. Their mean is 5.448 times the density of water, and their standard deviation is 0.22. So the standard uncertainty of the mean is $0.22/\sqrt{29} = 0.041$, and the result is
 $$ \rho = \qty{5448(41)}{kg/m^3} . $$
-Cavendish printed 5.48 as his mean. With the third value, 4.88, read as 5.88, the mean of the 29 numbers is 5.48. So the printed mean contains a slip of arithmetic, and the mean of his own values is 5.448.
+Cavendish printed 5.48 as his mean. With the third value, 4.88, read as 5.88, the mean of the 29 numbers is 5.48. So the printed mean contains a slip of arithmetic. The mean of his own values is 5.448.
 
 ::: figure fig:cavendish-29-values {fig=m1-11-cavendish-29-values width=0.9}
 The 29 values of the density of the Earth, relative to water, that Cavendish measured in 1798, in their order [@cavendish1798; @stigler1977]. The solid line is their mean, 5.448, and the band is one standard uncertainty of the mean, 0.041, on each side. The dashed line is the value of today, 5.513. After the sixth value Cavendish changed to a stiffer wire.
@@ -80,11 +80,11 @@ Since 1798 many laboratories have measured $G$, with torsion balances, with pend
 $$ G = \const[full]{G} , $$
 a relative standard uncertainty of 2.2 parts in $10^5$ [@mohr2025]. The masses of the electron and the proton are known to about 3 parts in $10^{10}$, more than ten thousand times better. Three facts make $G$ hard to measure.
 
-- The force is tiny. The pull between bodies on a table is of the order of $10^{-9}$ of their weight, so small forces from currents of air, electric charges, magnets and changes of temperature compete with it.
+- The force is tiny. Between bodies on a table the pull is of the order of $10^{-9}$ of their weight. So small forces from currents of air, electric charges, magnets and changes of temperature compete with it.
 - Nothing screens gravity. Every mass near the balance, the walls, the person who reads it and the water in the ground, pulls the balls too. The experimenters must compute or cancel all these pulls.
 - A real wire is not a perfect spring. Its torsion constant changes a little with the speed of the twist, so the $\kappa$ found from the period is not exactly the $\kappa$ of a slow deflection.
 
-The values of the best experiments of the last decades differ from each other by more than their stated uncertainties. CODATA therefore makes the uncertainties of the measurements larger before it averages them [@mohr2025]. So the uncertainty of $G$ is not set by any one experiment. It reflects the disagreement between them.
+Even the best experiments of the last decades differ from each other by more than their stated uncertainties. CODATA therefore makes the uncertainties of the measurements larger before it averages them [@mohr2025]. So the uncertainty of $G$ is not set by any one experiment. It reflects the disagreement between them.
 
 ::: check chk:cavendish
 1. Two torsion balances are the same except that the wire of the second one has a four times larger $\kappa$. How do their periods and their deflections compare?

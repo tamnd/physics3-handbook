@@ -1,12 +1,12 @@
 ---
 title: Mômen động lượng của một hạt
 source: content/M1-mechanics/09-angular-momentum/01-angular-momentum-of-a-particle.md
-source_hash: "686ae591"
+source_hash: "84de0245"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
-Buộc một quả bóng vào sợi dây và quay nó quanh đầu. Tay bạn kéo quả bóng về phía tâm, và quả bóng cứ thế đi vòng tròn. Bây giờ cho một vật trượt lướt trên mặt băng qua một cái cột, cách cột một khoảng $d$. Không có gì làm nó đổi hướng, và nó chuyển động thẳng. Hai chuyển động trông khác nhau, nhưng từ chỗ cái cột thì cả hai giống nhau: một vật đi qua cột về một phía, ở một khoảng cách nào đó và với một động lượng nào đó. Mục này xây dựng một đại lượng từ khoảng cách và động lượng. Đó là mômen động lượng, và mômen lực làm thay đổi nó giống như lực làm thay đổi động lượng.
+Buộc một quả bóng vào sợi dây và quay nó quanh đầu. Tay bạn kéo quả bóng về phía tâm, và quả bóng cứ thế đi vòng tròn. Bây giờ cho một vật trượt lướt trên mặt băng qua một cái cột, cách cột một khoảng $d$. Không có gì làm nó đổi hướng, và nó chuyển động thẳng. Hai chuyển động trông khác nhau, nhưng nhìn từ bàn tay bạn và từ cái cột thì chúng có một điểm chung. Có một vật đi qua ở một phía, cách một khoảng nào đó và mang một động lượng nào đó. Mục này ghép khoảng cách và động lượng thành một đại lượng, gọi là mômen động lượng. Ta sẽ thấy mômen lực làm thay đổi nó giống như lực làm thay đổi động lượng.
 
 ## Định nghĩa
 
@@ -26,7 +26,7 @@ Tích có hướng (math3:A1, Chương 1) cho $\mathbf{L}$ một độ lớn và
 $$ L = r p \sin\phi = r_\perp\, p , $$ {#eq:l-lever-arm}
 trong đó $\phi$ là góc giữa $\mathbf{r}$ và $\mathbf{p}$. Độ dài $r_\perp = r\sin\phi$ là [[lever-arm|cánh tay đòn]] của động lượng: khoảng cách từ $O$ đến đường thẳng mà hạt chuyển động trên đó. Đó cũng là cánh tay đòn của lực ở Chương 8, chỉ khác là động lượng thay cho lực. Khum các ngón tay phải từ $\mathbf{r}$ sang $\mathbf{p}$. Khi đó ngón cái chỉ hướng của $\mathbf{L}$, vuông góc với cả hai vectơ. Một hạt đi quanh $O$ ngược chiều kim đồng hồ khi nhìn từ trên xuống thì có $\mathbf{L}$ hướng lên.
 
-Định nghĩa luôn gắn với một điểm. Mômen động lượng đối với điểm này khác với mômen động lượng đối với điểm khác. Khi hạt chuyển động trong mặt phẳng $x$-$y$, $\mathbf{r} = (x, y, 0)$ và $\mathbf{p} = (p_x, p_y, 0)$. Khi đó $\mathbf{L}$ chỉ có thành phần $z$:
+Định nghĩa luôn phải nêu rõ một điểm, vì mômen động lượng đối với điểm này không giống mômen động lượng đối với điểm khác. Khi hạt chuyển động trong mặt phẳng $x$-$y$, $\mathbf{r} = (x, y, 0)$ và $\mathbf{p} = (p_x, p_y, 0)$. Khi đó $\mathbf{L}$ chỉ có thành phần $z$:
 $$ L_z = x\,p_y - y\,p_x . $$ {#eq:l-plane}
 $L_z$ dương ứng với chuyển động ngược chiều kim đồng hồ quanh $O$, và $L_z$ âm ứng với chuyển động cùng chiều kim đồng hồ.
 

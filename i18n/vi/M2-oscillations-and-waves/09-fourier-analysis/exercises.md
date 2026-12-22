@@ -9,23 +9,23 @@ reviewed_by: ""
 ## Chuỗi phức và đẳng thức Parseval
 
 ::: exercise exr:fou-pwm {level=1 kind=computation}
-Một bộ điều chỉnh độ sáng cấp cho một bóng đèn một dãy xung điện áp chữ nhật ở $\qty{1.0}{kHz}$. Mỗi xung có độ cao $\qty{5.0}{V}$ và kéo dài một phần tư chu kì, còn giữa các xung điện áp bằng không. (a) Tìm điện áp trung bình. (b) Tìm biên độ của các hoạ âm ở $\qty{1}{kHz}$ và $\qty{2}{kHz}$. (c) Những hoạ âm nào bị thiếu?
+Một bộ điều chỉnh độ sáng cấp cho một bóng đèn một dãy xung điện áp chữ nhật ở $\qty{1.0}{kHz}$. Mỗi xung có độ cao $\qty{5.0}{V}$ và kéo dài một phần tư chu kì, còn giữa các xung điện áp bằng không. (a) Tìm điện áp trung bình. (b) Tìm biên độ của các họa âm ở $\qty{1}{kHz}$ và $\qty{2}{kHz}$. (c) Những họa âm nào bị thiếu?
 :::
 
 ::: exercise exr:fou-rectifier {level=2 kind=derivation}
-Một bộ chỉnh lưu biến điện áp lưới thành $x(t) = A\lvert\sin(\pi t/T)\rvert$, lặp lại với chu kì $T$. (a) Chứng minh rằng $c_n = 2A/(\pi(1 - 4n^2))$. (b) Tìm giá trị trung bình và biên độ của hai hoạ âm đầu tiên dưới dạng bội của $A$. (c) Giá trị trung bình bình phương của $x$ là $A^2/2$. Phần nào của nó nằm trong giá trị trung bình, và phần nào nằm trong hoạ âm thứ nhất? (d) Điện lưới có tần số $\qty{50}{Hz}$. Tiếng ù của một bộ sạc rẻ tiền nằm ở những tần số nào?
+Một bộ chỉnh lưu biến điện áp lưới thành $x(t) = A\lvert\sin(\pi t/T)\rvert$, lặp lại với chu kì $T$. (a) Chứng minh rằng $c_n = 2A/(\pi(1 - 4n^2))$. (b) Tìm giá trị trung bình và biên độ của hai họa âm đầu tiên dưới dạng bội của $A$. (c) Giá trị trung bình bình phương của $x$ là $A^2/2$. Phần nào của nó nằm trong giá trị trung bình, và phần nào nằm trong họa âm thứ nhất? (d) Điện lưới có tần số $\qty{50}{Hz}$. Tiếng ù của một bộ sạc rẻ tiền nằm ở những tần số nào?
 :::
 
 ::: exercise exr:fou-triangle-wave {level=2 kind=derivation}
-Một sóng tam giác tăng đều từ $-A$ đến $A$ trong nửa chu kì và giảm trở lại trong nửa còn lại. (a) Độ dốc của nó là một sóng vuông. Dùng việc đạo hàm của $c_ne^{in\omega_1 t}$ là $in\omega_1c_ne^{in\omega_1 t}$, cùng các hệ số ở @ex:fou-square-wave, để chứng minh rằng các hoạ âm lẻ của sóng tam giác có biên độ $8A/(\pi^2n^2)$ và các hoạ âm chẵn bị thiếu. (b) Giá trị trung bình bình phương của sóng tam giác là $A^2/3$. Tìm phần công suất nằm trong âm cơ bản, và so sánh nó với $0{,}811$ của sóng vuông. (c) Vì sao sóng tam giác nghe êm hơn một sóng vuông có cùng độ cao?
+Một sóng tam giác tăng đều từ $-A$ đến $A$ trong nửa chu kì và giảm trở lại trong nửa còn lại. (a) Độ dốc của nó là một sóng vuông. Dùng việc đạo hàm của $c_ne^{in\omega_1 t}$ là $in\omega_1c_ne^{in\omega_1 t}$, cùng các hệ số ở @ex:fou-square-wave, để chứng minh rằng các họa âm lẻ của sóng tam giác có biên độ $8A/(\pi^2n^2)$ và các họa âm chẵn bị thiếu. (b) Giá trị trung bình bình phương của sóng tam giác là $A^2/3$. Tìm phần công suất nằm trong âm cơ bản, và so sánh nó với $0{,}811$ của sóng vuông. (c) Vì sao sóng tam giác nghe êm hơn một sóng vuông có cùng độ cao?
 :::
 
 ::: exercise exr:fou-read-lines {level=1 kind=computation}
-@fig:fou-exr-lines cho thấy phổ một phía của một điện áp tuần hoàn: giá trị trung bình và biên độ của các hoạ âm. (a) Tìm chu kì của điện áp. (b) Dùng đẳng thức Parseval @eq:fou-parseval để tìm bình phương trung bình và giá trị hiệu dụng của điện áp. (c) Phần nào của bình phương trung bình nằm ở âm cơ bản? (d) Điện áp này đặt vào một điện trở $\qty{10}{\Omega}$. Tìm công suất trung bình.
+@fig:fou-exr-lines cho thấy phổ một phía của một điện áp tuần hoàn: giá trị trung bình và biên độ của các họa âm. (a) Tìm chu kì của điện áp. (b) Dùng đẳng thức Parseval @eq:fou-parseval để tìm bình phương trung bình và giá trị hiệu dụng của điện áp. (c) Phần nào của bình phương trung bình nằm ở âm cơ bản? (d) Điện áp này đặt vào một điện trở $\qty{10}{\Omega}$. Tìm công suất trung bình.
 :::
 
 ::: figure fig:fou-exr-lines {fig=m2-09-exr-lines width=0.8}
-Phổ một phía của điện áp của @exr:fou-read-lines: giá trị trung bình tại $f = 0$ và biên độ của các hoạ âm, tính bằng vôn.
+Phổ một phía của điện áp của @exr:fou-read-lines: giá trị trung bình tại $f = 0$ và biên độ của các họa âm, tính bằng vôn.
 :::
 
 ## Biến đổi và độ rộng
@@ -81,7 +81,7 @@ Một máy tính thực hiện $10^9$ phép nhân mỗi giây. Một bản ghi c
 :::
 
 ::: exercise exr:fou-samples {level=1 kind=computation}
-Một cảm biến lấy mẫu một dao động 20 lần một giây trong $\qty{1}{s}$, và nhận được các chấm của @fig:fou-exr-samples. Hình sin chậm nhất đi qua các chấm, nét đứt, thực hiện ba chu kì trong một giây. (a) Theo @eq:fou-alias, hãy liệt kê mọi tần số dưới $\qty{60}{Hz}$ cho cùng các mẫu. (b) Dao động đến từ một động cơ có tốc độ giữa 20 và 30 vòng một giây. Tần số của nó là bao nhiêu? (c) Tần số lấy mẫu nào sẽ cho thấy tần số của động cơ mà không còn nghi ngờ gì?
+Một cảm biến lấy mẫu một dao động 20 lần một giây trong $\qty{1}{s}$, và nhận được các chấm của @fig:fou-exr-samples. Hình sin chậm nhất đi qua các chấm, nét đứt, thực hiện ba chu kì trong một giây. (a) Theo @eq:fou-alias, hãy liệt kê mọi tần số dưới $\qty{60}{Hz}$ cho cùng các mẫu. (b) Nguồn dao động là một động cơ có tốc độ giữa 20 và 30 vòng một giây. Tần số của nó là bao nhiêu? (c) Tần số lấy mẫu nào sẽ cho thấy tần số của động cơ mà không còn nghi ngờ gì?
 :::
 
 ::: figure fig:fou-exr-samples {fig=m2-09-exr-samples width=0.9}
@@ -89,7 +89,7 @@ Một cảm biến lấy mẫu một dao động 20 lần một giây trong $\qt
 :::
 
 ::: exercise exr:fou-two-bins {level=2 kind=derivation}
-Một âm đơn $A\cos(2\pi(j_0 + d)n/N)$, với $0 < d < 1$, nằm giữa các ô $j_0$ và $j_0 + 1$. DFT được lấy không có cửa sổ. (a) Tính tổng của cấp số nhân trong @eq:fou-dft, chỉ giữ nửa của hàm cosin có tần số dương, và cho $N$ lớn. Chứng tỏ rằng biên độ $2\lvert X_j\rvert/N$ của hai ô là $A\operatorname{sinc}d$ và $A\operatorname{sinc}(1 - d)$, với hàm sinc của @eq:fou-rect. (b) Chứng tỏ rằng tỉ số của chúng là $d/(1 - d)$. (c) @fig:fou-exr-two-bins cho thấy DFT của $\qty{0.5}{s}$ của một âm đơn được lấy mẫu ở $\qty{8}{kHz}$. Dùng hai ô lớn nhất để tìm $d$, tần số và biên độ của âm đơn.
+Một âm đơn $A\cos(2\pi(j_0 + d)n/N)$, với $0 < d < 1$, nằm giữa các ô $j_0$ và $j_0 + 1$. DFT được lấy không có cửa sổ. (a) Tính tổng của cấp số nhân trong @eq:fou-dft, chỉ giữ nửa của hàm côsin có tần số dương, và cho $N$ lớn. Chứng tỏ rằng biên độ $2\lvert X_j\rvert/N$ của hai ô là $A\operatorname{sinc}d$ và $A\operatorname{sinc}(1 - d)$, với hàm sinc của @eq:fou-rect. (b) Chứng tỏ rằng tỉ số của chúng là $d/(1 - d)$. (c) @fig:fou-exr-two-bins cho thấy DFT của $\qty{0.5}{s}$ của một âm đơn được lấy mẫu ở $\qty{8}{kHz}$. Dùng hai ô lớn nhất để tìm $d$, tần số và biên độ của âm đơn.
 :::
 
 ::: figure fig:fou-exr-two-bins {fig=m2-09-exr-two-bins width=0.8}
@@ -125,7 +125,7 @@ Phổ đồ của ba nốt của @exr:fou-melody, với các cửa sổ Hann $\q
 ## Bài thực hành và dữ liệu
 
 ::: exercise exr:fou-lab-record-length {level=1 kind=computation}
-Trong phần một của @lab:fou-voice-spectrum, mỗi đoạn dài $\qty{0.25}{s}$. (a) Tìm số mẫu và độ rộng ô ở $\qty{48}{kHz}$ và ở $\qty{44.1}{kHz}$. (b) Với cửa sổ Hann, hai vạch cần khoảng hai ô giữa chúng. Tìm đoạn ngắn nhất vẫn cho thấy các vạch của nguyên âm của heed, ở độ cao $\qty{129.2}{Hz}$ của số đo mô phỏng, như các vạch riêng biệt. (c) Một học sinh muốn sai số của các formant nhỏ hơn $f_1/2$, và lấy một đoạn $\qty{1}{s}$. Việc này có giúp được không?
+Trong phần một của @lab:fou-voice-spectrum, mỗi đoạn dài $\qty{0.25}{s}$. (a) Tìm số mẫu và độ rộng ô ở $\qty{48}{kHz}$ và ở $\qty{44.1}{kHz}$. (b) Với cửa sổ Hann, hai vạch cần khoảng hai ô giữa chúng. Tìm đoạn ngắn nhất vẫn cho thấy các vạch của nguyên âm của heed, ở độ cao $\qty{129.2}{Hz}$ của số đọc mô phỏng, như các vạch riêng biệt. (c) Một học sinh muốn sai số của các formant nhỏ hơn $f_1/2$, và lấy một đoạn $\qty{1}{s}$. Việc này có giúp được không?
 :::
 
 ::: exercise exr:fou-lab-pluck {level=2 kind=data}

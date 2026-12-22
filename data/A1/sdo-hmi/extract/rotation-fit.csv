@@ -1,0 +1,3 @@
+spot,noaa,n_images,mean_lat_deg,synodic_deg_per_day,se_deg_per_day,earth_deg_per_day,sidereal_deg_per_day,sidereal_period_days,se_period_days
+main,13664,5,-20.59,12.780,0.095,0.9675,13.748,26.19,0.18
+other,13667,4,26.72,12.665,0.015,0.9670,13.632,26.41,0.03

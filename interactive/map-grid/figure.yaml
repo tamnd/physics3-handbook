@@ -1,0 +1,55 @@
+# F4, chapter 1, fig:anf-square-map. The grid of the first quadrant, a small square of side 0.1 at z0 = x0 + i y0 and
+# the ray at 30 degrees, with their images under w = z^2, w = 1/z or w = e^z. The readouts are |f'(z0)| and
+# arg f'(z0), the stretch and the turn of the small square. Computed from a formula, not simulated. At the start,
+# z^2 with z0 = 1 + 0.5i, the picture is the still figs/F4/f4-01-square-map.py.
+inputs:
+  - key: map
+    label:
+      en: "Map: 1 for <var>z</var><sup>2</sup>, 2 for 1/<var>z</var>, 3 for e<sup><var>z</var></sup>"
+      vi: "Ánh xạ: 1 là <var>z</var><sup>2</sup>, 2 là 1/<var>z</var>, 3 là e<sup><var>z</var></sup>"
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: x0
+    label:
+      en: "Centre of the square, <var>x</var><sub>0</sub>"
+      vi: "Tâm hình vuông, <var>x</var><sub>0</sub>"
+    min: 0.2
+    max: 1.5
+    step: 0.05
+    start: 1
+  - key: y0
+    label:
+      en: "Centre of the square, <var>y</var><sub>0</sub>"
+      vi: "Tâm hình vuông, <var>y</var><sub>0</sub>"
+    min: 0.2
+    max: 1.5
+    step: 0.05
+    start: 0.5
+readout:
+  - key: stretch
+    label: "|<var>f</var>′(<var>z</var><sub>0</sub>)|"
+    unit: ""
+    digits: 3
+  - key: turn
+    label: "arg <var>f</var>′(<var>z</var><sub>0</sub>)"
+    unit: "°"
+    digits: 1
+say:
+  sq:
+    en: "Computed from a formula. Under w = z² the grid lines go to parabolas that still cross at right angles, and the small square comes out a near-square, stretched by {stretch} and turned by {turn}°, the length and the angle of f′(z0) = 2z0. At the origin f′ is zero and the angle between the rays doubles."
+    vi: "Tính từ công thức. Qua w = z² các đường lưới thành những parabol vẫn cắt nhau vuông góc, và hình vuông nhỏ thành một hình gần vuông, giãn {stretch} lần và quay {turn}°, đúng độ dài và góc của f′(z0) = 2z0. Tại gốc f′ bằng không và góc giữa các tia tăng gấp đôi."
+  inv:
+    en: "Computed from a formula. Under w = 1/z the grid lines go to circles through the origin that still cross at right angles, and the small square comes out a near-square, scaled by {stretch} = 1/|z0|² and turned by {turn}°, the angle of f′(z0) = −1/z0²."
+    vi: "Tính từ công thức. Qua w = 1/z các đường lưới thành những đường tròn qua gốc vẫn cắt nhau vuông góc, và hình vuông nhỏ thành một hình gần vuông, co giãn {stretch} = 1/|z0|² lần và quay {turn}°, góc của f′(z0) = −1/z0²."
+  exp:
+    en: "Computed from a formula. Under w = e^z the vertical lines go to circles and the horizontal lines to rays from the origin, and the small square comes out a near-square, scaled by {stretch} = e^x0 and turned by {turn}°, which is y0 in degrees."
+    vi: "Tính từ công thức. Qua w = e^z các đường thẳng đứng thành những đường tròn và các đường nằm ngang thành những tia từ gốc, và hình vuông nhỏ thành một hình gần vuông, co giãn {stretch} = e^x0 lần và quay {turn}°, tức y0 tính ra độ."
+checks:
+  - in: {map: 1, x0: 1, y0: 0.5}
+    out: {stretch: 2.23606797749979, turn: 26.56505117707799, say: sq}
+  - in: {map: 2, x0: 1, y0: 0.5}
+    out: {stretch: 0.8, turn: 126.86989764584402, say: inv}
+  - in: {map: 3, x0: 1.5, y0: 1.5}
+    out: {stretch: 4.4816890703380645, turn: 85.94366926962348, say: exp}

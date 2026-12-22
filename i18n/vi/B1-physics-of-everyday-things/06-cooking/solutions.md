@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/06-cooking/solutions.md
-source_hash: "f75a0f2b"
+source_hash: "10a146e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ reviewed_by: ""
 
 (b) Bề dày bằng một nửa thì cần một phần tư thời gian: $\qty{764}{s}/4 = \qty{191}{s}$.
 
-(c) Tâm đạt cùng giá trị $\theta_\mathrm{c} = 5/55 = 0{,}09$ như trong @ex:cok-steak, nhỏ hơn nhiều so với 0,9, nên số hạng đầu là đủ.
+(c) Tâm đạt cùng giá trị $\theta_\mathrm{c} = 5/55 = 0{,}09$ như trong @ex:cok-steak, nhỏ hơn nhiều so với 0,8, nên số hạng đầu là đủ.
 :::
 
 ::: answer exr:cok-frying

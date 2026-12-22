@@ -9,11 +9,11 @@ Nothing moves along a field line. The lines of a fixed set of charges are a map 
 :::
 
 ::: misconception mis:efl-only-on-lines (The field exists only on the lines)
-The field has a value at every point, also between the lines that a figure draws. A map shows a few lines only so that you can read it. Draw twice as many lines and the field does not change: only the picture is denser. The density of the lines shows how strong the field is (@sec:efl-field-lines).
+The field has a value at every point, also between the lines that a figure draws. A map shows a few lines only so that you can read it. Draw twice as many lines and the field does not change: only the picture is denser. It is their density that shows how strong the field is (@sec:efl-field-lines).
 :::
 
 ::: misconception mis:efl-needs-test-charge (A field needs a test charge to exist)
-The test charge measures the field, as a thermometer measures the temperature; it does not make the field (@sec:efl-field). The field of a charge is there when nothing feels it. The news of @fig:efl-news travels through empty space, and Chapter 13 shows that it carries energy with it, as light does.
+The test charge measures the field, as a thermometer measures the temperature; it does not make the field (@sec:efl-field). A charge has its field even when nothing feels it. The news of @fig:efl-news travels through empty space, and Chapter 13 shows that it carries energy with it, as light does.
 :::
 
 ::: misconception mis:efl-lines-cross (Two field lines can cross)
@@ -21,7 +21,7 @@ At each point the field has one direction, the direction of the sum of the field
 :::
 
 ::: misconception mis:efl-dipole-zero (The field of a dipole is zero, since its net charge is zero)
-A net charge of zero only removes the $1/r^2$ part of the field. The two charges of a dipole are at different places, so their fields do not cancel: far away the field falls as $1/r^3$ (@sec:efl-dipole), and near a water molecule it is more than $10^8\ \mathrm{N/C}$ (@ex:efl-water-field). The fields of neutral water molecules hold them together in the liquid.
+A net charge of zero only removes the $1/r^2$ part of the field. In a dipole the two charges are at different places, so their fields do not cancel: far away the field falls as $1/r^3$ (@sec:efl-dipole), and near a water molecule it is more than $10^8\ \mathrm{N/C}$ (@ex:efl-water-field). The fields of neutral water molecules hold them together in the liquid.
 :::
 
 ::: misconception mis:efl-moves-on-line (A charge moves along a field line)

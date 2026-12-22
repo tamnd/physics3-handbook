@@ -1,7 +1,7 @@
 ---
 title: Các hành tinh và các định luật Kepler
 source: content/A1-astronomy/03-planets-and-keplers-laws/index.md
-source_hash: "82ec4800"
+source_hash: "b468529b"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 Vòng nghịch hành của Sao Hỏa năm 2024 và 2025, giữa các sao của chòm Song Tử và chòm Cự Giải, với hướng đông ở bên trái. Đường đi chạy từ ngày 1 tháng 10 năm 2024 đến ngày 31 tháng 5 năm 2025, với một chấm vào ngày đầu của mỗi tháng. Sao Hỏa đi về phía đông đến ngày 7 tháng 12 năm 2024, rồi về phía tây qua lần xung đối ngày 16 tháng 1 năm 2025, và lại về phía đông sau ngày 24 tháng 2 năm 2025. Các vị trí lấy từ JPL Horizons [@horizons2026] và các sao từ Bright Star Catalogue [@hoffleit1991].
 :::
 
-Hãy theo dõi Sao Hỏa vào những buổi tối trời quang suốt mùa đông năm 2024 và 2025: nó di chuyển giữa các sao, như Mặt Trăng và Mặt Trời, về phía đông từ đêm này sang đêm khác. Tháng 10 năm 2024 nó ở chòm Song Tử, mọc ở phía đông trước nửa đêm. Đầu tháng 12 nó đi chậm lại gần cụm Tổ Ong, cụm sao mờ trong chòm Cự Giải, và ngày 7 tháng 12 nó đứng yên. Sau đó nó đi lùi, về phía tây, trong mười một tuần, qua Pollux, và sáng hơn mọi ngôi sao trừ Sirius. Ngày 24 tháng 2 năm 2025 nó lại đứng yên, và sau đó tiếp tục đi về phía đông như trước. @fig:kep-opening vẽ vòng đi đó. Người Hy Lạp gọi những đốm sáng như thế là *planetes*, những kẻ lang thang. Năm trong số chúng có thể thấy được mà không cần kính thiên văn, và mỗi cái vẽ những vòng riêng của nó.
+Hãy theo dõi Sao Hỏa vào những buổi tối trời quang suốt mùa đông năm 2024 và 2025. Từ đêm này sang đêm khác nó di chuyển về phía đông giữa các sao, như Mặt Trăng và Mặt Trời. Tháng 10 năm 2024 nó ở chòm Song Tử, mọc ở phía đông trước nửa đêm. Đầu tháng 12 nó đi chậm lại gần cụm Tổ Ong, cụm sao mờ trong chòm Cự Giải, và ngày 7 tháng 12 nó đứng yên. Sau đó nó đi lùi, về phía tây, trong mười một tuần, qua Pollux, và sáng hơn mọi ngôi sao trừ Sirius. Ngày 24 tháng 2 năm 2025 nó lại đứng yên, và sau đó tiếp tục đi về phía đông như trước. @fig:kep-opening vẽ vòng đi đó. Người Hy Lạp gọi những đốm sáng như thế là *planetes*, những kẻ lang thang. Năm trong số chúng có thể thấy được mà không cần kính thiên văn, và mỗi cái vẽ những vòng riêng của nó.
 
-Trong mười bốn thế kỉ, các nhà thiên văn vẽ các vòng đó bằng những đường tròn chồng lên đường tròn quanh Trái Đất. Copernicus đặt Mặt Trời ở tâm, và các vòng trở thành một hệ quả phụ của chính chuyển động của chúng ta: Trái Đất, trên quỹ đạo bên trong nhanh hơn, vượt qua Sao Hỏa. Với Mặt Trời ở tâm, ông cũng tìm được kích thước của mỗi quỹ đạo theo đơn vị là quỹ đạo của Trái Đất, chỉ từ các góc và các khoảng thời gian. Các quỹ đạo của ông vẫn là đường tròn. Kepler, với hai mươi năm số đo của Tycho Brahe, tìm ra rằng chúng là những hình elip và tìm ra ba định luật mang tên ông. Câu hỏi của chương này là: Kepler đã tìm ra các hình elip trong những con số của Tycho như thế nào? Chương 12 của M1 suy ra các định luật Kepler từ định luật vạn vật hấp dẫn của Newton. Chương này không suy ra lại chúng. Nó đi theo công việc trên bầu trời đã dẫn đến chúng, và dùng chúng để đo Hệ Mặt Trời và để cân Mặt Trời và các hành tinh.
+Trong mười bốn thế kỉ, các nhà thiên văn vẽ các vòng đó bằng những đường tròn chồng lên đường tròn quanh Trái Đất. Copernicus đặt Mặt Trời ở tâm, và các vòng trở thành một hệ quả phụ của chính chuyển động của chúng ta. Trái Đất, trên quỹ đạo bên trong nhanh hơn, vượt qua Sao Hỏa. Ông cũng tìm được kích thước của mỗi quỹ đạo theo đơn vị là quỹ đạo Trái Đất, chỉ từ các góc và các khoảng thời gian. Các quỹ đạo của ông vẫn là đường tròn. Kepler, với hai mươi năm số đo của Tycho Brahe, tìm ra rằng chúng là những hình elip và tìm ra ba định luật mang tên ông. Câu hỏi của chương này là: Kepler đã tìm ra các hình elip trong những con số của Tycho như thế nào? Chương 12 của M1 suy ra các định luật Kepler từ định luật vạn vật hấp dẫn của Newton, nên chương này không suy ra lại chúng. Chương này đi theo công việc trên bầu trời đã dẫn đến chúng. Sau đó nó dùng chúng để đo Hệ Mặt Trời và để cân Mặt Trời và các hành tinh.
 
 ## Mục tiêu
 

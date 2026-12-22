@@ -1,0 +1,9 @@
+key: lighthill1958
+type: book
+authors: [M. J. Lighthill]
+title: An Introduction to Fourier Analysis and Generalised Functions
+publisher: Cambridge University Press
+address: Cambridge
+year: 1958
+open: false
+note: A short book that builds the delta and its derivatives as limits of sequences of good functions, and the Fourier transform of such generalised functions. F4 Chapter 4 points to it as a path to distributions for physicists.

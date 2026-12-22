@@ -2,7 +2,7 @@
 title: Plane and spherical waves
 ---
 
-A membrane carries waves in two dimensions. Sound in air, light and the waves in the ground after an earthquake travel in three. This section writes the wave equation in three dimensions and looks at its two simplest kinds of solution. A plane wave has flat crests and keeps its amplitude. A spherical wave spreads out from one small source, and its amplitude falls as it spreads. The energy that crosses each sphere round the source then gives the inverse square law of intensity. The last part shows where this law fails.
+Clap your hands once in an open field. Friends on every side of you hear the clap, and the friends farther away hear it more faintly. A membrane carries waves in two dimensions. Sound in air, light and the waves in the ground after an earthquake travel in three. This section writes the wave equation in three dimensions and looks at its two simplest kinds of solution. A plane wave has flat crests and keeps its amplitude. A spherical wave spreads out from one small source, and its amplitude falls as it spreads. The energy that crosses each sphere round the source then gives the inverse square law of intensity. The last part shows where this law fails.
 
 ## The wave equation in three dimensions {#sec:wsp-wave-equation-3d}
 

@@ -2,7 +2,7 @@
 title: Springs
 ---
 
-Chapter 3 used a spring to measure force, and it did not need a law of springs: equal stretches of equal springs gave equal forces. This section gives the law. For small stretches the force of a spring is proportional to its stretch. The law is a model, and like the model of friction it has a range where it holds and a limit where it fails.
+In Chapter 3 you measured forces with springs, and you needed no law for it: equal stretches of equal springs gave equal forces. But one spring with a ruler is a far more useful tool, if you know how its force grows with its stretch. The rule is simple. For small stretches the force is proportional to the stretch. This rule is a model, and like the model of friction it has a range where it holds and a limit where it fails.
 
 ## Hooke's law
 

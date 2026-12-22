@@ -1,0 +1,11 @@
+source: content/E3-optics/02-reflection-refraction/chapter.yaml
+source_hash: "4802be26"
+translator: agent
+reviewed_by: ""
+title: Phản xạ và khúc xạ
+budget: 42  # the draft build of phb v0.1.7 counts 42 pages; the figures stay
+concepts: [law-of-reflection, refraction, snells-law, principle-of-least-time, apparent-depth, angle-of-minimum-deviation, total-internal-reflection, critical-angle, optical-fibre, numerical-aperture]
+figures: [e3-02-opening, e3-02-predict, e3-02-mirror, e3-02-corner, e3-02-ptolemy, e3-02-huygens, e3-02-straw, e3-02-lifeguard, e3-02-time-curve, e3-02-mirage, e3-02-depth, e3-02-plate, e3-02-prism, e3-02-deviation, e3-02-critical, e3-02-window, e3-02-tir-prism, e3-02-diamond, e3-02-fibre, e3-02-pulse, e3-02-lab-setup, e3-02-lab-record, e3-02-exr-mirror, e3-02-exr-lever, e3-02-exr-layers, e3-02-exr-block, e3-02-exr-prism-water, e3-02-exr-bend]
+sims: []
+data: [refractive-index]
+sources: [hecht2017, pedrotti2017, feynman1963, smith1996, rashed1990, huygens1690, haynes2016, foucault1850, polyanskiy2024, daimon2007, schott2014nbk7, malitson1965, colladon1842, kao1966, kapron1970, tamura2018, gloge1973]

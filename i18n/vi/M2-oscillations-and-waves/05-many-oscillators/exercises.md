@@ -57,7 +57,7 @@ Các hạt nằm cách nhau \qty{5.0}{cm} trên một sợi dây với $\omega_0
 :::
 
 ::: exercise exr:chn-evanescent {level=3 kind=derivation}
-Đầu của một chuỗi dài được lắc với $\omega = 2.1\,\omega_0$, hơi cao hơn tần số cắt. (a) Tìm tỉ số $r$ của biên độ dao động của hai vật kề nhau. (b) Cách đầu bao nhiêu vật thì biên độ giảm xuống \qty{1}{\%} biên độ của đầu? (c) Chứng tỏ rằng $r$ tiến tới 1 khi $\omega$ tiến tới tần số cắt từ phía trên, và giải thích điều gì xảy ra với một nguồn kích thích hơi cao hơn tần số cắt.
+Đầu của một chuỗi dài được lắc với $\omega = 2.1\,\omega_0$, hơi cao hơn tần số cắt. (a) Tìm tỉ số $r$ của biên độ dao động của hai vật kề nhau. (b) Cách đầu bao nhiêu vật thì biên độ giảm xuống \qty{1}{\%} biên độ của đầu? (c) Chứng tỏ rằng $r$ tiến tới 1 khi $\omega$ tiến tới tần số cắt từ phía trên, và giải thích điều gì xảy ra khi tần số lắc hơi cao hơn tần số cắt.
 :::
 
 ::: exercise exr:chn-dispersion-read {level=2 kind=data}
@@ -105,5 +105,5 @@ Một học sinh quay phim dao động tự do của mode 2 của bốn hạt tr
 :::
 
 ::: exercise exr:chn-hand-drive {level=3 kind=context}
-Giả sử tay bạn không thể kích thích sợi dây của @sec:chn-beaded-string nhanh hơn \qty{5.0}{Hz}, nên mode 5, ở \qty{7.5}{Hz}, nằm ngoài tầm. (a) Bạn phải giảm lực căng của sợi dây tới bao nhiêu để $f_5 = \qty{5.0}{Hz}$? (b) Tìm góc $mg/F_\mathrm{T}$ và độ võng của hạt giữa ở lực căng này bằng @eq:chn-lab-sag. Mô hình chuỗi còn đúng không? (c) Chứng tỏ rằng $mg/F_\mathrm{T} = g/(a\omega_0^2)$. Dùng nó để thiết kế một chuỗi gồm chính năm hạt đó với $f_5 = \qty{5.0}{Hz}$ và góc của bài thực hành, \qty{0.081}{rad}.
+Giả sử tay bạn không thể lắc sợi dây của @sec:chn-beaded-string nhanh hơn \qty{5.0}{Hz}, nên mode 5, ở \qty{7.5}{Hz}, nằm ngoài tầm. (a) Bạn phải giảm lực căng của sợi dây tới bao nhiêu để $f_5 = \qty{5.0}{Hz}$? (b) Tìm góc $mg/F_\mathrm{T}$ và độ võng của hạt giữa ở lực căng này bằng @eq:chn-lab-sag. Mô hình chuỗi còn đúng không? (c) Chứng tỏ rằng $mg/F_\mathrm{T} = g/(a\omega_0^2)$. Dùng nó để thiết kế một chuỗi gồm chính năm hạt đó với $f_5 = \qty{5.0}{Hz}$ và góc của bài thực hành, \qty{0.081}{rad}.
 :::

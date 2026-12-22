@@ -11,7 +11,7 @@ Lấy tốc độ âm $v = \qty{343}{m/s}$ và không khí lặng, trừ khi bà
 ## Màng và trống
 
 ::: exercise exr:wsp-soap-film {level=1 kind=computation}
-Một màng xà phòng phủ kín một khung dây hình vuông cạnh $\qty{0.10}{m}$. Dung dịch xà phòng có sức căng mặt ngoài $\qty{0.025}{N/m}$. Màng có hai mặt, nên lực căng trên một đơn vị dài của nó là $S = \qty{0.050}{N/m}$. Màng dày khoảng $\qty{1}{\mu m}$, nên khối lượng trên một đơn vị diện tích của nó là $\sigma = \qty{1.0e-3}{kg/m^2}$. (a) Tìm tốc độ sóng trên màng. (b) Tìm tần số của các mode (1, 1) và (2, 1). (c) Không khí sát màng chuyển động cùng màng. Một lớp không khí dày khoảng $\qty{1}{cm}$ ở mỗi bên có khối lượng trên một đơn vị diện tích khoảng $\qty{0.024}{kg/m^2}$. So sánh giá trị này với $\sigma$, và cho biết nó làm gì với các tần số của một màng thật.
+Một màng xà phòng phủ kín một khung dây hình vuông cạnh $\qty{0.10}{m}$. Dung dịch xà phòng có sức căng mặt ngoài $\qty{0.025}{N/m}$. Màng có hai mặt, nên lực căng trên một đơn vị chiều dài của nó là $S = \qty{0.050}{N/m}$. Màng dày khoảng $\qty{1}{\mu m}$, nên khối lượng trên một đơn vị diện tích của nó là $\sigma = \qty{1.0e-3}{kg/m^2}$. (a) Tìm tốc độ sóng trên màng. (b) Tìm tần số của các mode (1, 1) và (2, 1). (c) Không khí sát màng chuyển động cùng màng. Một lớp không khí dày khoảng $\qty{1}{cm}$ ở mỗi bên có khối lượng trên một đơn vị diện tích khoảng $\qty{0.024}{kg/m^2}$. So sánh giá trị này với $\sigma$, và cho biết nó làm gì với các tần số của một màng thật.
 :::
 
 ::: exercise exr:wsp-rect-2to1 {level=2 kind=computation}
@@ -35,7 +35,7 @@ Ba mode của một mặt trống tròn, nhìn từ trên xuống, với các đ
 :::
 
 ::: exercise exr:wsp-drum-tune {level=2 kind=computation}
-Một trống tom sàn có mặt trống bán kính $\qty{0.18}{m}$ với $\sigma = \qty{0.35}{kg/m^2}$. Một tay trống lên dây cho nó sao cho mode thấp nhất ở $\qty{147}{Hz}$, nốt D3. (a) Tìm tốc độ sóng và lực căng trên một đơn vị dài $S$. (b) Tay trống mong rằng trống cũng phát ra quãng tám, $\qty{294}{Hz}$. Tìm tần số của các mode (1, 1), (2, 1) và (0, 2). Mode nào gần $\qty{294}{Hz}$ nhất, và nó lệch bao nhiêu phần trăm? (c) Tay trống có thể thay đổi $S$ để một mode rơi đúng vào quãng tám của mode thấp nhất không? Giải thích.
+Một trống tom sàn có mặt trống bán kính $\qty{0.18}{m}$ với $\sigma = \qty{0.35}{kg/m^2}$. Một tay trống lên dây cho nó sao cho mode thấp nhất ở $\qty{147}{Hz}$, nốt D3. (a) Tìm tốc độ sóng và lực căng trên một đơn vị chiều dài $S$. (b) Tay trống mong rằng trống cũng phát ra quãng tám, $\qty{294}{Hz}$. Tìm tần số của các mode (1, 1), (2, 1) và (0, 2). Mode nào gần $\qty{294}{Hz}$ nhất, và nó lệch bao nhiêu phần trăm? (c) Tay trống có thể thay đổi $S$ để một mode rơi đúng vào quãng tám của mode thấp nhất không? Giải thích.
 :::
 
 ::: exercise exr:wsp-timpani-data {level=3 kind=data}
@@ -83,7 +83,7 @@ Một chiếc xe có còi tần số $f$ chạy với tốc độ $v_\mathrm{src
 :::
 
 ::: exercise exr:wsp-sonic-boom {level=2 kind=computation}
-Một máy bay phản lực bay ngang ở độ cao $h = \qty{2.0}{km}$ với Mach 1,5, như trên @fig:wsp-exr-jet-boom. Lấy $v = \qty{343}{m/s}$ ở mọi độ cao. (a) Tìm nửa góc mở của nón Mach. (b) Khi bạn nghe thấy tiếng nổ, máy bay đã bay qua điểm ngay trên đầu bạn bao xa? (c) Bạn nghe thấy tiếng nổ bao lâu sau khi máy bay bay qua ngay trên đầu bạn?
+Một máy bay phản lực bay ngang ở độ cao $h = \qty{2.0}{km}$ với Mach 1,5, như trên @fig:wsp-exr-jet-boom. Lấy $v = \qty{343}{m/s}$ ở mọi độ cao. (a) Tìm nửa góc ở đỉnh của nón Mach. (b) Khi bạn nghe thấy tiếng nổ, máy bay đã bay qua điểm ngay trên đầu bạn bao xa? (c) Bạn nghe thấy tiếng nổ bao lâu sau khi máy bay bay qua ngay trên đầu bạn?
 :::
 
 ::: figure fig:wsp-exr-jet-boom {fig=m2-11-exr-jet-boom width=0.9}

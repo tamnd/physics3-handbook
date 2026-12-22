@@ -2,7 +2,7 @@
 title: Energy and the Poynting vector
 ---
 
-Sunlight warms your skin, and a radio signal drives a current in an antenna that is many kilometres from the mast. A wave carries energy. This section finds where the energy of a wave is, how fast it flows and in which direction. The answer is a vector built from $\mathbf{E}$ and $\mathbf{B}$, the Poynting vector. It also tells a surprising story about a wire that carries a current.
+Hold your hand in the sun, and it gets warm. The energy that warms it has crossed the empty space between the Sun and the Earth, with no matter to carry it. So the fields of the wave must carry it. This section finds where the energy of a wave is, how fast it flows and in which direction. The answer is a vector built from $\mathbf{E}$ and $\mathbf{B}$, the Poynting vector. The same vector also shows how energy gets into a wire with a current, and the answer is a surprise.
 
 ## The energy in the fields
 
@@ -55,7 +55,7 @@ Its unit is the $\mathrm{W/m^2}$. It points in the direction in which energy flo
 [John Henry Poynting]{.idx key="Poynting, John Henry"} found the vector in 1884 [@poynting1884]. He showed that it holds for any fields, not only for waves, in the sense of the theorem below. The theorem is the law of conservation of energy for the fields, in the same form as the law of conservation of charge of @sec:mxw-conservation (@eq:mxw-continuity): a density, a flow and a source.
 
 ::: derivation der:emw-poynting-theorem (Poynting's theorem)
-Take the equations of Maxwell with a current density $\mathbf{J}$: Faraday's law $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, and the Ampère-Maxwell law $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ of @eq:mxw-diff-ampere. The derivative in time of @eq:emw-energy-density is
+When the energy of the fields in a region falls, it must have gone somewhere: out through the surface, or into the charges inside. To see both ways in the equations, take the equations of Maxwell with a current density $\mathbf{J}$: Faraday's law $\partial\mathbf{B}/\partial t = -\nabla\times\mathbf{E}$, and the Ampère-Maxwell law $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\,\partial\mathbf{E}/\partial t$ of @eq:mxw-diff-ampere. The derivative in time of @eq:emw-energy-density is
 $$ \frac{\partial u}{\partial t} = \varepsilon_0\,\mathbf{E}\cdot\frac{\partial\mathbf{E}}{\partial t} + \frac{1}{\mu_0}\,\mathbf{B}\cdot\frac{\partial\mathbf{B}}{\partial t} = \frac{1}{\mu_0}\,\mathbf{E}\cdot(\nabla\times\mathbf{B}) - \mathbf{J}\cdot\mathbf{E} - \frac{1}{\mu_0}\,\mathbf{B}\cdot(\nabla\times\mathbf{E}) . $$
 For any two smooth fields, $\nabla\cdot(\mathbf{E}\times\mathbf{B}) = \mathbf{B}\cdot(\nabla\times\mathbf{E}) - \mathbf{E}\cdot(\nabla\times\mathbf{B})$ (math3:N2, Chapter 15). So
 $$ \frac{\partial u}{\partial t} + \nabla\cdot\mathbf{S} = -\mathbf{J}\cdot\mathbf{E} . $$ {#eq:emw-poynting-theorem}
@@ -71,7 +71,7 @@ Poynting's theorem for a region $V$. The energy $\int u\,\mathrm{d}V$ of the fie
 
 ## A wire is fed from outside
 
-Apply the theorem to a resistor: a straight wire of length $L$ and radius $a$, with the voltage $V$ across its ends and the current $I$ in it (@fig:emw-poynting-wire). Where does the energy that heats the wire come from? The natural answer, "along the wire, with the current", is wrong.
+The wire in a toaster glows when a current runs in it. Where does the energy that heats the wire come in? The natural answer, "along the wire, with the current", is wrong. To see why, apply the theorem to a resistor: a straight wire of length $L$ and radius $a$, with the voltage $V$ across its ends and the current $I$ in it (@fig:emw-poynting-wire).
 
 ::: derivation der:emw-poynting-wire (The energy that flows into a resistor)
 <!-- phb:allow U003 I is the current in the wire here, not an intensity -->
@@ -93,7 +93,7 @@ A resistor with the current $I$. (a) Side view: $\mathbf{E}$ (ink) along the wir
 ## Intensities around us
 
 ::: estimate est:emw-intensities (Intensities from a phone to the Sun)
-A small source that sends the power $P$ evenly in all directions spreads it over a sphere, so at the distance $r$ it gives $I = P/(4\pi r^2)$. A source of \qty{1}{W} at \qty{1}{m} gives $I = \qty{0.080}{W/m^2}$ and, by @eq:emw-intensity, $E_0 = \qty{7.7}{V/m}$. A [laser pointer]{.idx} of \qty{1}{mW} with a beam of \qty{1}{mm} across has $I = \qty{1.3e3}{W/m^2}$, as much as sunlight, in a beam the size of a pinhead; $E_0 = \qty{0.98}{kV/m}$. That is why you must never look into a laser beam: the lens of the eye focuses a beam of parallel light to a tiny spot on the retina. @fig:emw-sunlight puts these values on one scale.
+Walk away from a small lamp at night, and the page in your hand gets darker. The lamp still sends out the same light, but at your new place the light is spread over a larger sphere. A small source that sends the power $P$ evenly in all directions gives, at the distance $r$, the intensity $I = P/(4\pi r^2)$. A source of \qty{1}{W} at \qty{1}{m} gives $I = \qty{0.080}{W/m^2}$ and, by @eq:emw-intensity, $E_0 = \qty{7.7}{V/m}$. A [laser pointer]{.idx} of \qty{1}{mW} with a beam of \qty{1}{mm} across has $I = \qty{1.3e3}{W/m^2}$, as much as sunlight, in a beam the size of a pinhead; $E_0 = \qty{0.98}{kV/m}$. That is why you must never look into a laser beam: the lens of the eye focuses a beam of parallel light to a tiny spot on the retina. @fig:emw-sunlight puts these values on one scale.
 :::
 
 ::: figure fig:emw-sunlight {fig=e1-13-sunlight width=1}

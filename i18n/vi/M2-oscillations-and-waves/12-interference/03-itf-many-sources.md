@@ -1,12 +1,12 @@
 ---
 title: Nhiều nguồn
 source: content/M2-oscillations-and-waves/12-interference/03-itf-many-sources.md
-source_hash: "abd912d1"
+source_hash: "2ad7bbd4"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hai nguồn cho các vùng to và vùng nhỏ rộng. Nhiều nguồn xếp trên một đường thẳng cho một điều mới: một chùm sóng hẹp. [Loa cột]{.idx key="loa!loa cột"} trong hội trường, ăng ten của [rađa]{.idx key="rađa!mảng pha"} và trạm gốc của mạng điện thoại di động đều dùng hiệu ứng này. Mục này cộng sóng của $N$ nguồn bằng các mũi tên quay của Chương 1. Các mũi tên tạo thành một đa giác, và đa giác cho một công thức duy nhất của cường độ theo mọi hướng. Cùng công thức đó cho thấy một bước pha giữa các nguồn quay chùm sóng mà không cần bộ phận nào chuyển động.
+Trên tường nhà thờ hay sảnh nhà ga, bạn thường thấy những chiếc hộp cao và hẹp. Trong mỗi hộp là một cột loa nhỏ, loa này nằm trên loa kia. Cột loa đưa âm ra phía mọi người, và chỉ để ít âm đi lên trần. Hai nguồn cho các vùng âm to và âm nhỏ rộng, nhưng nhiều nguồn xếp trên một đường thẳng thì cho một chùm sóng hẹp. [Loa cột]{.idx key="loa!loa cột"} trong hội trường, ăng ten của [radar]{.idx key="radar!mảng pha"} và trạm gốc của mạng điện thoại di động đều dùng hiệu ứng này. Mục này cộng sóng của $N$ nguồn bằng các mũi tên quay của Chương 1. Các mũi tên tạo thành một đa giác, và đa giác cho một công thức duy nhất của cường độ theo mọi hướng. Cùng công thức đó cho thấy một bước pha giữa các nguồn quay chùm sóng mà không cần bộ phận nào chuyển động.
 
 ## N nguồn trên một đường thẳng {#sec:itf-many-line}
 
@@ -23,7 +23,7 @@ Tại $P$, mỗi sóng là một mũi tên quay có độ dài $A_1$, biên đ�
 @fig:itf-phasor-polygon vẽ tổng cho năm nguồn. Với $\phi = 0$ mọi mũi tên cùng hướng, và tổng bằng $5A_1$. Đây là một hướng giao thoa tăng cường. Với $\phi$ nhỏ, chuỗi mũi tên uốn thành một phần của một đa giác, và tổng ngắn lại. Khi năm góc $\phi$ cộng lại thành một vòng tròn, $5\phi = 2\pi$, chuỗi khép lại thành một ngũ giác đều. Khi đó tổng bằng không, và tại $P$ không có âm. Với $N$ nguồn nói chung, chuỗi khép lại lần đầu khi $N\phi = 2\pi$.
 
 ::: figure fig:itf-phasor-polygon {fig=m2-12-phasor-polygon width=1 interactive=itf-phasor-polygon}
-Sóng của năm nguồn tại một điểm ở xa, vẽ thành các mũi tên nối đuôi nhau, mỗi mũi tên lệch bước pha $\phi$ so với mũi tên trước. Theo dõi tổng màu đỏ khi chuỗi uốn cong: nó dài nhất khi các mũi tên nằm trên một đường thẳng và bằng không khi chuỗi khép lại.
+Sóng của năm nguồn tại một điểm ở xa, vẽ thành các mũi tên nối đuôi nhau, mỗi mũi tên lệch bước pha $\phi$ so với mũi tên trước. Hãy theo dõi tổng màu đỏ khi chuỗi uốn cong: nó dài nhất khi các mũi tên nằm trên một đường thẳng và bằng không khi chuỗi khép lại.
 :::
 
 ## Tổng của N mũi tên {#sec:itf-many-sum}
@@ -49,9 +49,9 @@ Tại $\phi = 2\pi n$ ($n$ nguyên) phân số có dạng $0/0$. Giới hạn c�
 Với $N = 2$, @eq:itf-many-intensity cho $I = I_1 \sin^2\phi/\sin^2(\phi/2) = 4 I_1\cos^2(\phi/2)$, chính là kết quả hai nguồn @eq:itf-two-intensity. @fig:itf-array-pattern vẽ @eq:itf-many-intensity cho $N = 2$, 4 và 8 với cùng khoảng cách. Hình cho thấy bốn điều, với các nguồn cùng pha, cùng biên độ, ở xa đường thẳng:
 
 - **Đỉnh chính.** Tại $\phi = 0, \pm 2\pi, \ldots$ cường độ bằng $N^2 I_1$. Biên độ gấp $N$ lần biên độ của một nguồn, nên cường độ gấp $N^2$ lần.
-- **Các số không.** Cường độ bằng không ở chỗ $N\phi/2$ là bội của $\pi$ nhưng $\phi/2$ thì không. Số không đầu tiên bên cạnh đỉnh chính tại $\phi = 0$ nằm ở $\phi = 2\pi/N$. Ở đó chuỗi mũi tên quay đủ một vòng và khép lại.
-- **Đỉnh phụ.** Giữa hai đỉnh chính có $N - 1$ số không và $N - 2$ đỉnh phụ nhỏ. Với $N = 8$, đỉnh phụ cao nhất bằng $0{,}053$ đỉnh chính. Với $N$ lớn, nó tiến tới $0{,}047$ đỉnh chính.
-- **Đỉnh hẹp.** Từ tâm tới số không đầu tiên, đỉnh chính rộng $2\pi/N$. Càng nhiều nguồn, đỉnh càng hẹp.
+- **Cực tiểu.** Cường độ bằng không ở chỗ $N\phi/2$ là bội của $\pi$ nhưng $\phi/2$ thì không. Số không đầu tiên bên cạnh đỉnh chính tại $\phi = 0$ nằm ở $\phi = 2\pi/N$. Ở đó chuỗi mũi tên quay đủ một vòng và khép lại.
+- **Đỉnh phụ.** Giữa hai đỉnh chính có $N - 1$ cực tiểu và $N - 2$ đỉnh phụ nhỏ. Với $N = 8$, đỉnh phụ cao nhất bằng $0{,}053$ đỉnh chính. Với $N$ lớn, nó tiến tới $0{,}047$ đỉnh chính.
+- **Đỉnh hẹp.** Từ tâm tới cực tiểu đầu tiên, đỉnh chính rộng $2\pi/N$. Càng nhiều nguồn, đỉnh càng hẹp.
 
 ::: figure fig:itf-array-pattern {fig=m2-12-array-pattern width=1}
 Cường độ của một dãy nguồn cùng pha theo bước pha, mỗi đường chia cho đỉnh của chính nó. So sánh ba hàng: các đỉnh chính giữ nguyên vị trí nhưng hẹp lại khi $N$ tăng, và các đỉnh phụ nhỏ lấp khoảng giữa chúng.
@@ -59,7 +59,7 @@ Cường độ của một dãy nguồn cùng pha theo bước pha, mỗi đư�
 
 Cường độ đỉnh $N^2 I_1$ lớn hơn $N I_1$, tổng cường độ của các nguồn. Điều này không tạo ra năng lượng. Giá trị trung bình của @eq:itf-many-intensity trên một chu kì đầy đủ của $\phi$ đúng bằng $N I_1$ (một bài tập ở cuối chương yêu cầu bạn chứng minh điều này). Giao thoa không đổi tổng công suất của các nguồn. Nó dồn công suất vào các đỉnh chính và lấy công suất từ các hướng khác.
 
-Bây giờ quay lại từ $\phi$ sang hướng $\theta$. Đỉnh chính tại $\phi = 0$ là hướng $\theta = 0$, dọc theo đường trung trực. Mọi nguồn cách đều một điểm ở xa theo hướng này, nên mọi sóng tới cùng pha. Số không đầu tiên bên cạnh nó ở $k d\sin\theta = 2\pi/N$, tức là
+Bây giờ ta trở lại từ $\phi$ về hướng $\theta$. Đỉnh chính tại $\phi = 0$ là hướng $\theta = 0$, dọc theo đường trung trực. Mọi nguồn cách đều một điểm ở xa theo hướng này, nên mọi sóng tới cùng pha. Số không đầu tiên bên cạnh nó ở $k d\sin\theta = 2\pi/N$, tức là
 
 $$ \sin\theta = \frac{\lambda}{N d} . $$ {#eq:itf-many-width}
 
@@ -71,22 +71,22 @@ Dãy nguồn có một tính đối xứng. Bước pha chỉ phụ thuộc góc
 
 ## Dàn loa thẳng {#sec:itf-many-line-arrays}
 
-Một hội trường để nói chuyện có tường, sàn và trần cứng. Âm thanh đập vào chúng quay trở lại muộn và làm nhoè lời nói. Loa cột là một dãy loa nhỏ thẳng đứng phát cùng pha. Theo tính đối xứng ở trên, nó phát âm sang ngang tới người nghe trong hội trường, trong một chùm hẹp theo phương lên xuống. Ít âm hơn đi tới sàn và trần. Các buổi hoà nhạc lớn dùng cùng ý tưởng này với những dàn loa thẳng cao treo phía trên sân khấu.
+Một hội trường dùng cho diễn thuyết có tường, sàn và trần cứng. Âm thanh đập vào chúng dội lại muộn hơn và làm nhòe lời nói. Loa cột là một dãy loa nhỏ thẳng đứng phát cùng pha. Theo tính đối xứng ở trên, nó phát âm sang ngang tới người nghe trong hội trường, trong một chùm hẹp theo phương lên xuống. Ít âm hơn đi tới sàn và trần. Các buổi hòa nhạc lớn dùng cùng ý tưởng này với những dàn loa thẳng cao treo phía trên sân khấu.
 
 ::: example ex:itf-line-array (Chùm sóng của một loa cột)
-Một loa cột có $N = 8$ loa nhỏ trên một đường thẳng đứng, cách nhau $d = \qty{0.20}{m}$. Chúng phát một âm có $f = \qty{1.00}{kHz}$ cùng pha, trong không khí với $v = \qty{343}{m/s}$ [@cramer1993]. Ở xa loa cột, tìm các góc phía trên và phía dưới phương ngang của các số không đầu tiên và của các điểm nửa công suất. Có chùm chính thứ hai không?
+Một loa cột có $N = 8$ loa nhỏ trên một đường thẳng đứng, cách nhau $d = \qty{0.20}{m}$. Chúng phát một âm có $f = \qty{1.00}{kHz}$ cùng pha, trong không khí với $v = \qty{343}{m/s}$ [@cramer1993]. Ở xa loa cột, tìm các góc phía trên và phía dưới phương ngang của các cực tiểu đầu tiên và của các điểm nửa công suất. Có chùm chính thứ hai không?
 
-*Lời giải.* Bước sóng là $\lambda = v/f = \qty{0.343}{m}$. Theo @eq:itf-many-width, các số không đầu tiên ở
+*Lời giải.* Bước sóng là $\lambda = v/f = \qty{0.343}{m}$. Theo @eq:itf-many-width, các cực tiểu đầu tiên ở
 
 $$ \sin\theta = \frac{\lambda}{N d} = \frac{\qty{0.343}{m}}{8 \times \qty{0.20}{m}} = 0.2144, \qquad \theta = \pm\qty{12.4}{°} . $$
 
 Các điểm nửa công suất ở chỗ $I = \frac{1}{2} N^2 I_1$, tức là ở chỗ $\sin^2(4\phi)/\sin^2(\phi/2) = 32$. Phương trình này không có nghiệm dạng đóng. Máy tính tìm nghiệm bằng phương pháp chia đôi giữa 0 và $2\pi/8$: $\phi = \qty{0.3503}{rad}$. Với $k = 2\pi/\lambda = \qty{18.32}{rad/m}$, ta có $\sin\theta = \phi/(kd) = 0{,}3503/(18{,}32 \times 0{,}20) = 0{,}0956$, nên $\theta = \pm\qty{5.5}{°}$. Một chùm chính thứ hai cần $\sin\theta = \lambda/d = 1{,}715$, lớn hơn 1. Vậy không có: khoảng cách giữa các loa ngắn hơn một bước sóng.
 
-*Kiểm tra.* Tại số không đầu tiên, $\sin\theta = \lambda/(Nd)$, nên bước pha $kd\sin\theta$ là $\phi = k\lambda/N = 2\pi/8 = \qty{0.785}{rad} = \qty{45.0}{°}$. Tám bước $\qty{45.0}{°}$ tạo thành một vòng đầy đủ, nên chuỗi tám mũi tên khép lại, đúng như phải thế tại một số không. Hình dạng chùm sóng trong @fig:itf-line-array đúng ở xa loa cột, ngoài khoảng $(Nd)^2/\lambda = (\qty{1.60}{m})^2/\qty{0.343}{m} = \qty{7.5}{m}$. Ở $\qty{20}{m}$, chùm sóng giữa các điểm nửa công suất là một dải cao khoảng $2 \times \qty{20}{m} \times \tan\qty{5.5}{°} = \qty{3.9}{m}$.
+*Kiểm tra.* Tại cực tiểu đầu tiên, $\sin\theta = \lambda/(Nd)$, nên bước pha $kd\sin\theta$ là $\phi = k\lambda/N = 2\pi/8 = \qty{0.785}{rad} = \qty{45.0}{°}$. Tám bước $\qty{45.0}{°}$ tạo thành một vòng đầy đủ, nên chuỗi tám mũi tên khép lại, đúng như mong đợi tại một cực tiểu. Hình dạng chùm sóng trong @fig:itf-line-array đúng ở xa loa cột, ngoài khoảng $(Nd)^2/\lambda = (\qty{1.60}{m})^2/\qty{0.343}{m} = \qty{7.5}{m}$. Ở $\qty{20}{m}$, chùm sóng giữa các điểm nửa công suất là một dải cao khoảng $2 \times \qty{20}{m} \times \tan\qty{5.5}{°} = \qty{3.9}{m}$.
 :::
 
 ::: figure fig:itf-line-array {fig=m2-12-line-array width=1}
-Một cột tám loa và chùm sóng nó phát ra ở xa. Nhìn búp sóng hẹp dọc theo đường trung trực, các tia nét đứt tại các số không đầu tiên, và các búp phụ nhỏ ở ngoài chúng.
+Một cột tám loa và chùm sóng nó phát ra ở xa. Nhìn búp sóng hẹp dọc theo đường trung trực, các tia nét đứt tại các cực tiểu đầu tiên, và các búp phụ nhỏ ở ngoài chúng.
 :::
 
 ## Mảng pha {#sec:itf-many-phased}
@@ -103,9 +103,9 @@ $$ \sin\theta_0 = \frac{\phi_0}{k d} . $$ {#eq:itf-steer}
 
 Chùm sóng quay về phía đầu dãy có các nguồn bị trễ nhiều nhất. Theo hướng đó đường đi của chúng ngắn hơn, nên sóng muộn của chúng đuổi kịp các sóng khác. Trễ pha $\phi_0$ là trễ thời gian $\Delta t = \phi_0/\omega$. Với @eq:itf-steer, $\Delta t = d\sin\theta_0/v$: thời gian sóng cần để đi hết đoạn đường thêm $d\sin\theta_0$. @fig:itf-phased-array cho cùng kết quả bằng các mặt sóng. Mỗi nguồn phát sóng cầu của nó muộn hơn nguồn bên dưới một chút. Vì vậy mặt sóng tiếp xúc với mọi sóng đó bị nghiêng, và nó chuyển động theo hướng $\theta_0$.
 
-Một dãy nguồn có chùm sóng được quay bằng các bước pha hay các độ trễ thời gian là một **mảng pha**. Máy tính có thể đổi các độ trễ bất cứ lúc nào, nên chùm sóng có thể nhảy từ hướng này sang hướng khác. Các trạm rađa dùng mảng pha để theo dõi nhiều máy bay cùng lúc. Trạm gốc của [mạng di động 5G]{.idx key="mạng 5G"} dùng chúng để gửi một chùm riêng tới mỗi điện thoại. Ăng ten phẳng cho [internet vệ tinh]{.idx} dùng chúng để bám theo các vệ tinh bay ngang bầu trời, không cần động cơ. [Đầu dò siêu âm y tế]{.idx key="siêu âm y tế"} cũng lái và hội tụ âm trong cơ thể theo cách đó.
+Một dãy nguồn có chùm sóng được quay bằng các bước pha hay các độ trễ thời gian là một **mảng pha**. Máy tính có thể đổi các độ trễ bất cứ lúc nào, nên chùm sóng có thể nhảy từ hướng này sang hướng khác. Các trạm radar dùng mảng pha để theo dõi nhiều máy bay cùng lúc. Trạm gốc của [mạng di động 5G]{.idx key="mạng 5G"} dùng chúng để gửi một chùm riêng tới mỗi điện thoại. Ăng ten phẳng cho [internet vệ tinh]{.idx} dùng chúng để bám theo các vệ tinh bay ngang bầu trời, không cần động cơ. [Đầu dò siêu âm y tế]{.idx key="siêu âm y tế"} cũng lái và hội tụ âm trong cơ thể theo cách đó.
 
-Việc lái chùm có một giới hạn. Mảng còn có các đỉnh chính ở chỗ $\phi = \pm 2\pi$. Với chùm được lái tới $\theta_0 > 0$, đỉnh gần nhất ở $\phi = -2\pi$, tức là ở $\sin\theta = \sin\theta_0 - \lambda/d$. Đó là một chùm thứ hai, một [búp cách tử]{.idx}, mạnh bằng chùm chính. Nó không xuất hiện khi $\sin\theta_0 - \lambda/d < -1$, tức là khi
+Việc lái chùm có giới hạn. Mảng còn có các đỉnh chính ở chỗ $\phi = \pm 2\pi$. Với chùm được lái tới $\theta_0 > 0$, đỉnh gần nhất ở $\phi = -2\pi$, tức là ở $\sin\theta = \sin\theta_0 - \lambda/d$. Đó là một chùm thứ hai, một [búp cách tử]{.idx}, mạnh bằng chùm chính. Nó không xuất hiện khi $\sin\theta_0 - \lambda/d < -1$, tức là khi
 
 $$ d < \frac{\lambda}{1 + \sin\theta_0} . $$ {#eq:itf-grating}
 
@@ -124,18 +124,18 @@ $$ \Delta t = \frac{d}{v}\sin\theta_0 = \frac{\qty{0.20}{m} \times 0.5}{\qty{343
 
 Mỗi loa bắt đầu muộn hơn loa bên dưới nó $\qty{292}{\mu s}$, nên loa trên cùng bị trễ nhiều nhất. Theo @eq:itf-grating, mảng không có búp cách tử khi $d < \lambda/(1 + \sin\theta_0) = \qty{0.343}{m}/1{,}5 = \qty{0.229}{m}$. Khoảng cách $\qty{0.20}{m}$ ngắn hơn, nên không có búp cách tử.
 
-*Kiểm tra.* Các số không đầu tiên bên cạnh chùm được lái ở $\phi = \pm 2\pi/N$, tức là ở $\sin\theta = \sin\theta_0 \pm \lambda/(Nd) = 0{,}5 \pm 0{,}2144$. Điều này cho $\theta = \qty{45.6}{°}$ và $\theta = \qty{16.6}{°}$, một chùm rộng $\qty{29.0}{°}$ giữa hai số không. Chùm dọc theo đường trung trực rộng $2 \times \qty{12.4}{°} = \qty{24.8}{°}$. Chùm được lái rộng hơn, đúng như phải thế: nhìn từ góc $\qty{30}{°}$, loa cột trông ngắn hơn, $\qty{1.60}{m} \times \cos\qty{30}{°} = \qty{1.39}{m}$.
+*Kiểm tra.* Các cực tiểu đầu tiên bên cạnh chùm được lái ở $\phi = \pm 2\pi/N$, tức là ở $\sin\theta = \sin\theta_0 \pm \lambda/(Nd) = 0{,}5 \pm 0{,}2144$. Điều này cho $\theta = \qty{45.6}{°}$ và $\theta = \qty{16.6}{°}$, một chùm rộng $\qty{29.0}{°}$ giữa hai cực tiểu. Chùm dọc theo đường trung trực rộng $2 \times \qty{12.4}{°} = \qty{24.8}{°}$. Chùm được lái rộng hơn, đúng như mong đợi: nhìn từ góc $\qty{30}{°}$, loa cột trông ngắn hơn, $\qty{1.60}{m} \times \cos\qty{30}{°} = \qty{1.39}{m}$.
 :::
 
 ::: figure fig:itf-phased-array {fig=m2-12-phased-array width=1 interactive=itf-phased-array}
-Một mảng pha tám loa được lái lên trên bằng các độ trễ thời gian. Theo dõi các độ trễ dọc lên cột: mỗi sóng muộn hơn là một đường tròn nhỏ hơn, và đường thẳng tiếp xúc với mọi đường tròn là mặt sóng nghiêng. Sau đó so sánh chùm được lái với chùm nét đứt của cùng các loa khi phát cùng pha.
+Một mảng pha tám loa được lái lên trên bằng các độ trễ thời gian. Hãy theo dõi các độ trễ dọc lên cột: mỗi sóng muộn hơn là một đường tròn nhỏ hơn, và đường thẳng tiếp xúc với mọi đường tròn là mặt sóng nghiêng. Sau đó so sánh chùm được lái với chùm nét đứt của cùng các loa khi phát cùng pha.
 :::
 
-Một bước pha cố định chỉ lái chùm tới góc của @eq:itf-steer với một tần số, vì $k$ thay đổi theo tần số. Vì vậy các mảng cho âm thanh và cho các xung rađa ngắn dùng độ trễ thời gian, vốn lái mọi tần số tới cùng một góc.
+Một bước pha cố định chỉ lái chùm tới góc của @eq:itf-steer với một tần số, vì $k$ thay đổi theo tần số. Vì vậy các mảng cho âm thanh và cho các xung radar ngắn dùng độ trễ thời gian, vốn lái mọi tần số tới cùng một góc.
 
 ::: check chk:itf-many-sources
-1. Mười nguồn cùng pha cách nhau nửa bước sóng. Ở xa, số không đầu tiên bên cạnh chùm nằm ở $\sin\theta$ bằng bao nhiêu? Có chùm chính thứ hai không?
+1. Mười nguồn cùng pha cách nhau nửa bước sóng. Ở xa, cực tiểu đầu tiên bên cạnh chùm nằm ở $\sin\theta$ bằng bao nhiêu? Có chùm chính thứ hai không?
 2. Bốn nguồn cùng pha, cùng biên độ cho bước pha $\phi = \pi$ tại một điểm ở xa. Vẽ bốn mũi tên nối đuôi nhau. Cường độ ở đó bằng bao nhiêu?
 3. Một mảng pha gửi chùm sóng ở $\qty{20}{°}$ phía trên đường trung trực. Phải thay đổi gì để gửi nó tới $\qty{20}{°}$ phía dưới?
-4. Tám nguồn cùng pha cho $64 I_1$ trong chùm chính, nhưng cường độ trung bình của chúng trên một chu kì của $\phi$ chỉ là $8 I_1$. Cường độ thêm của chùm sóng đến từ đâu?
+4. Tám nguồn cùng pha cho $64 I_1$ trong chùm chính, nhưng cường độ trung bình của chúng trên một chu kì của $\phi$ chỉ là $8 I_1$. Phần cường độ tăng thêm của chùm sóng được lấy từ đâu?
 :::

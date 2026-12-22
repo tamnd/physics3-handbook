@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/exercises.md
-source_hash: "042226b2"
+source_hash: "5b9305a4"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Những hướng không bị quay
 
 ::: exercise exr:eig-shear {level=1 kind=computation}
-Phép trượt $\mathsf{S} = \begin{pmatrix} 1 & 0{,}5 \\ 0 & 1 \end{pmatrix}$ dời mỗi đường nằm ngang của một tấm cao su sang phải một đoạn bằng nửa độ cao của đường đó, như trong @fig:eig-exr-shear. (a) Tìm phương trình đặc trưng và các trị riêng. (b) Tìm mọi vectơ riêng. Có bao nhiêu hướng vẫn nằm trên đường của chúng? (c) Giải thích từ hình vẽ vì sao không có hướng nào khác như vậy, và vì sao điều này không mâu thuẫn với @sec:eig-symmetric.
+Phép trượt $\mathsf{S} = \begin{pmatrix} 1 & 0{,}5 \\ 0 & 1 \end{pmatrix}$ dời mỗi đường nằm ngang của một tấm cao su sang phải một đoạn bằng nửa độ cao của đường đó so với gốc tọa độ, như trong @fig:eig-exr-shear. (a) Tìm phương trình đặc trưng và các trị riêng. (b) Tìm mọi vectơ riêng. Có bao nhiêu phương không bị đổi? (c) Nhìn hình vẽ, giải thích vì sao không có phương nào khác như vậy, và vì sao điều này không mâu thuẫn với @sec:eig-symmetric.
 :::
 
 ::: figure fig:eig-exr-shear {fig=f3-11-exr-shear width=0.7}
@@ -31,7 +31,7 @@ Ba vật có cùng khối lượng $m$ trên một đường thẳng được n�
 :::
 
 ::: figure fig:eig-exr-three-masses {fig=f3-11-exr-three-masses width=1}
-Ba vật khối lượng $m$ và bốn lò xo $k$ giữa hai bức tường, cho @exr:eig-three-masses, với các độ dời $x_1$, $x_2$ và $x_3$.
+Ba vật khối lượng $m$ và bốn lò xo $k$ giữa hai bức tường, cho @exr:eig-three-masses, với các độ dịch chuyển $x_1$, $x_2$ và $x_3$.
 :::
 
 ::: exercise exr:eig-unequal-carts {level=2 kind=computation}
@@ -57,7 +57,7 @@ Bạn muốn hai con lắc dài \qty{1.00}{m} với quả nặng \qty{0.50}{kg} 
 ## Phân tử và vật rắn
 
 ::: exercise exr:eig-co2-isotope {level=2 kind=data}
-Trong khí cacbon điôxit tạo từ cacbon-13, $m_\mathrm{C} = \qty{13.003}{u}$, và các lò xo là các lò xo của @ex:eig-co2. (a) Dự đoán số sóng của dao động co giãn phản đối xứng, và so sánh với dải phổ tại \qty{2284.5}{cm^-1} mà Nielsen đo năm 1938 [@nielsen1938]. (b) Dự đoán số sóng của dao động co giãn đối xứng. Vì sao mô hình không cho độ dịch nào? (c) Sự phù hợp trong (a) nói gì về khẳng định rằng các lò xo không phụ thuộc vào các khối lượng?
+Trong khí cacbon điôxit tạo từ cacbon-13, $m_\mathrm{C} = \qty{13.003}{u}$, và các lò xo là các lò xo của @ex:eig-co2. (a) Dự đoán số sóng của dao động co giãn phản đối xứng, và so sánh với dải phổ tại \qty{2284.5}{cm^-1} mà Nielsen đo năm 1938 [@nielsen1938]. (b) Dự đoán số sóng của dao động co giãn đối xứng. Vì sao mô hình không cho độ dịch nào? (c) Kết quả của (a) nói gì về giả thiết rằng các lò xo không phụ thuộc vào các khối lượng?
 :::
 
 ::: exercise exr:eig-plate-square {level=1 kind=computation}
@@ -81,7 +81,7 @@ Trong @lab:eig-tower, một người đọc tìm được cùng một độ cứ
 :::
 
 ::: exercise exr:eig-lab-ratios {level=2 kind=derivation}
-(a) Chứng tỏ rằng nếu mọi độ cứng tầng cột của một tòa tháp được nhân với cùng một hệ số $s$ và mọi khối lượng tầng được nhân với cùng một hệ số $\mu$, thì mỗi tần số mode được nhân với $\sqrt{s/\mu}$, và các tỉ số $f_2/f_1$ và $f_3/f_1$ không đổi. (b) Trong @lab:eig-tower, tờ giấy kẻ li đứng hơi lùi sau các vạch dấu, nên mọi độ dời đều được đọc lớn hơn \qty{2}{\%}. Điều này ảnh hưởng thế nào tới ba giá trị $k$, tới các tần số của mô hình và tới các tỉ số? (c) Một tòa tháp có các tầng \qty{200}{g} và các tầng cột \qty{800}{N/m}, trừ một tầng cột \qty{880}{N/m}. Bằng một chương trình, hãy tìm các tỉ số với mỗi lựa chọn của tầng cột cứng, và so sánh chúng với 2,802 và 4,049 khi các tầng cột bằng nhau. Các tỉ số đo tới \qty{0.1}{\%} có cho biết tầng cột nào cứng hơn không?
+(a) Chứng tỏ rằng nếu mọi độ cứng tầng cột của một tòa tháp được nhân với cùng một hệ số $s$ và mọi khối lượng tầng được nhân với cùng một hệ số $\mu$, thì mỗi tần số mode được nhân với $\sqrt{s/\mu}$, và các tỉ số $f_2/f_1$ và $f_3/f_1$ không đổi. (b) Trong @lab:eig-tower, tờ giấy kẻ li đứng hơi lùi sau các vạch dấu, nên mọi độ dịch chuyển đều được đọc lớn hơn \qty{2}{\%}. Điều này ảnh hưởng thế nào tới ba giá trị $k$, tới các tần số của mô hình và tới các tỉ số? (c) Một tòa tháp có các tầng \qty{200}{g} và các tầng cột \qty{800}{N/m}, trừ một tầng cột \qty{880}{N/m}. Bằng một chương trình, hãy tìm các tỉ số với mỗi lựa chọn của tầng cột cứng, và so sánh chúng với 2,802 và 4,049 khi các tầng cột bằng nhau. Các tỉ số đo tới \qty{0.1}{\%} có cho biết tầng cột nào cứng hơn không?
 :::
 
 ::: exercise exr:eig-lab-shape {level=2 kind=data}

@@ -80,7 +80,7 @@ Vận tốc của quả bóng của @ex:tdm-table-ball tại sàn, theo tỉ l�
 Cùng phương pháp đó dùng được cho một quả bóng bắt đầu chuyển động với cả một thành phần theo phương thẳng đứng. Hãy xét mỗi thành phần trên trục riêng của nó.
 
 ::: example ex:tdm-parts (Một quả bóng ném lên và về phía trước)
-Một quả bóng rời mặt đất phẳng với $v_x = \qty{4.0}{m/s}$ và $v_y = \qty{3.0}{m/s}$ hướng lên (bịa ra). Nó bay trong bao lâu, nó lên cao bao nhiêu, và nó chạm đất cách bao xa?
+Một quả bóng rời mặt đất phẳng với $v_x = \qty{4.0}{m/s}$ và $v_y = \qty{3.0}{m/s}$ hướng lên (số liệu giả định). Nó bay trong bao lâu, nó lên cao bao nhiêu, và nó chạm đất cách bao xa?
 
 Tốc độ ném là $\sqrt{4{,}0^2 + 3{,}0^2} = \qty{5.0}{m/s}$, theo hướng lên 3 ứng với sang ngang 4. Theo phương thẳng đứng, quả bóng là một quả bóng ném thẳng đứng lên với tốc độ \qty{3.0}{m/s}, như ở @sec:ffa-throw-up. Nó tới điểm cao nhất sau $\qty{3.0}{m/s} / g = \qty{0.306}{s}$, ở độ cao
 $$ \frac{v_y^2}{2g} = \frac{(\qty{3.0}{m/s})^2}{2 \times \const{g}} = \qty{0.46}{m} , $$

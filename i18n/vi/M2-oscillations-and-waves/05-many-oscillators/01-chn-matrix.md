@@ -1,26 +1,26 @@
 ---
 title: Phương pháp ma trận
 source: content/M2-oscillations-and-waves/05-many-oscillators/01-chn-matrix.md
-source_hash: "eac1739c"
+source_hash: "756fb087"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Chương 4 đã viết các phương trình của hai vật nặng liên kết thành một phương trình ma trận và tìm các mode dưới dạng các vectơ riêng (@sec:cpl-eigenvalues). Phương pháp này không phụ thuộc vào số vật nặng. Mục này viết các phương trình của một [chuỗi]{.idx key="chuỗi hạt"} $N$ vật nặng, lập ma trận của nó, và để máy tính tìm các mode. Mục tiếp theo tìm chúng bằng tay.
+Khi một đoàn tàu hàng dài bắt đầu chạy, bạn nghe các móc nối giữa các toa lần lượt căng ra, từ đầu tàu đến toa cuối. Mỗi toa chỉ chịu lực của các móc nối ở hai đầu của chính nó. Một [chuỗi]{.idx key="chuỗi hạt"} $N$ vật nặng nối với nhau bằng lò xo cũng hoạt động như vậy. Trong mục này, ta viết các phương trình của chuỗi và gom chúng vào một ma trận, như Chương 4 đã làm với hai vật nặng (@sec:cpl-eigenvalues). Phương pháp này không phụ thuộc vào số vật nặng, nên máy tính có thể tìm các mode của mọi chuỗi. Mục tiếp theo tìm chúng bằng tay.
 
 ## Một chuỗi N vật nặng
 
 ::: model mod:chn-chain (Một chuỗi N vật nặng)
-$N$ vật khối lượng $m$ nằm thành một hàng trên một đường ray thẳng giữa hai bức tường cố định (@fig:chn-chain). $N + 1$ lò xo giống nhau có độ cứng $\kappa$ nối mỗi vật với các vật bên cạnh, và nối hai vật ở hai đầu với hai bức tường. Ở trạng thái cân bằng, các vật cách nhau một khoảng $a$, và không lò xo nào kéo một vật. Các giả thiết là các giả thiết của @mod:cpl-two-masses:
+Đặt $N$ vật khối lượng $m$ thành một hàng trên một đường ray thẳng giữa hai bức tường cố định (@fig:chn-chain). Nối mỗi vật với các vật bên cạnh, và hai vật ngoài cùng với hai bức tường, bằng $N + 1$ lò xo giống nhau có độ cứng $\kappa$. Ở trạng thái cân bằng, các vật cách nhau một khoảng $a$, và không lò xo nào kéo một vật. Ta dùng các giả thiết của @mod:cpl-two-masses:
 
-- mỗi lò xo tuân theo định luật Hooke với các độ giãn của chuyển động;
+- mỗi lò xo tuân theo định luật Hooke trong phạm vi độ giãn khi chuyển động;
 - các lò xo không có khối lượng, và không có ma sát hay lực cản;
 - các vật chỉ chuyển động dọc theo đường ray.
 :::
 
 Độ cứng của một liên kết là $\kappa$, chữ cái Hi Lạp kappa. Từ chương này trở đi, chữ $k$ là số sóng của @sec:chn-dispersion, nên các lò xo cần một chữ cái khác.
 
-Gọi $y_j$ là độ dịch chuyển của vật $j$ khỏi vị trí cân bằng của nó, dương về bên phải, với $j = 1, 2, \dots, N$. Lò xo giữa vật $j$ và vật $j + 1$ giãn một đoạn $y_{j+1} - y_j$, và nó kéo vật $j$ sang phải với lực $\kappa(y_{j+1} - y_j)$. Lò xo bên trái vật $j$ giãn một đoạn $y_j - y_{j-1}$, và nó kéo vật $j$ sang trái với lực $\kappa(y_j - y_{j-1})$. Định luật II Newton cho vật $j$ cho
+Gọi $y_j$ là độ dịch chuyển của vật $j$ khỏi vị trí cân bằng của nó, dương về bên phải, với $j = 1, 2, \dots, N$. Lò xo giữa vật $j$ và vật $j + 1$ giãn một đoạn $y_{j+1} - y_j$, và nó kéo vật $j$ sang phải với lực $\kappa(y_{j+1} - y_j)$. Lò xo bên trái vật $j$ giãn một đoạn $y_j - y_{j-1}$, và nó kéo vật $j$ sang trái với lực $\kappa(y_j - y_{j-1})$. Định luật 2 Newton cho vật $j$ cho
 $$ m\ddot y_j = \kappa(y_{j+1} - y_j) - \kappa(y_j - y_{j-1}) = \kappa(y_{j+1} - 2y_j + y_{j-1}). $$ {#eq:chn-chain}
 
 ::: figure fig:chn-chain {fig=m2-05-chain width=1}
@@ -29,7 +29,7 @@ $$ m\ddot y_j = \kappa(y_{j+1} - y_j) - \kappa(y_j - y_{j-1}) = \kappa(y_{j+1} -
 
 @eq:chn-chain cũng đúng cho hai vật ở hai đầu, nếu ta đặt
 $$ y_0 = 0, \qquad y_{N+1} = 0. $$ {#eq:chn-fixed-ends}
-Đây là các [điều kiện biên]{.idx key="điều kiện biên!hai đầu cố định"} của một chuỗi có hai đầu cố định: hai bức tường là các "vật" 0 và $N + 1$ không bao giờ chuyển động. Mọi chuỗi trong chương này đều có hai đầu cố định, trừ khi bài viết nói khác. @sec:chn-symmetry nghiên cứu một vòng, là chuỗi không có đầu.
+Đây là các [điều kiện biên]{.idx key="điều kiện biên!hai đầu cố định"} của một chuỗi có hai đầu cố định: hai bức tường là các "vật" 0 và $N + 1$ không bao giờ chuyển động. Mọi chuỗi trong chương này đều có hai đầu cố định, trừ khi có nói khác. @sec:chn-symmetry nghiên cứu một vòng, là chuỗi không có đầu.
 
 Mỗi vật chỉ chịu tác dụng của hai vật bên cạnh. Lực lên vật $j$ phụ thuộc vào hiệu giữa $y_j$ và trung bình của $y_{j-1}$ và $y_{j+1}$, nên một vật nằm trên đường thẳng nối hai vật bên cạnh không chịu lực nào.
 
@@ -54,7 +54,7 @@ Vậy $\omega^2$ là một [trị riêng]{.idx} của $\mathsf{K}/m$, và dạng
 ::: example ex:chn-three (Ba vật nặng)
 Tìm các mode của một chuỗi ba vật, và trả lời các câu hỏi của @fig:chn-predict.
 
-*Ước lượng.* Hai vật có các tần số $\sqrt{\kappa/m}$ và $\sqrt{3\kappa/m}$, theo @eq:cpl-mode-1 và @eq:cpl-mode-2 với $k = k_\mathrm{c} = \kappa$. Ba vật nên cho một mode chậm hơn, với mọi vật chuyển động cùng nhau, và một mode nhanh hơn, với các vật kề nhau chuyển động ngược chiều.
+*Ước lượng.* Hai vật có các tần số $\sqrt{\kappa/m}$ và $\sqrt{3\kappa/m}$, theo @eq:cpl-mode-1 và @eq:cpl-mode-2 với $k = k_\mathrm{c} = \kappa$. Với ba vật, ta chờ đợi một mode chậm hơn, trong đó mọi vật chuyển động cùng nhau, và một mode nhanh hơn, trong đó các vật kề nhau chuyển động ngược chiều.
 
 *Lời giải.* Viết $\omega_0 = \sqrt{\kappa/m}$ và $w = \omega^2/\omega_0^2$, một số chỉ dùng trong ví dụ này. Khi đó @eq:chn-eigen đòi hỏi $\det(\mathsf{K}/\kappa - w\mathsf{I}) = 0$:
 $$ \det\begin{pmatrix} 2 - w & -1 & 0 \\ -1 & 2 - w & -1 \\ 0 & -1 & 2 - w \end{pmatrix} = (2 - w)\left[(2 - w)^2 - 2\right] = 0. $$
@@ -79,7 +79,7 @@ Chương trình `chain` (sims/M2/chain) tìm các mode của một chuỗi dư�
 
 ## Sợi dây xâu hạt
 
-Cùng các phương trình đó mô tả một [sợi dây mang các hạt]{.idx key="dây!xâu hạt"} (@fig:chn-beaded-string). Các hạt khối lượng $m$ nằm cách nhau một khoảng $a$ trên một sợi dây có lực căng $F_\mathrm{T}$, buộc vào hai cột cố định. Các hạt chuyển động theo phương ngang so với sợi dây, và bây giờ $y_j$ là độ dịch chuyển ngang của hạt $j$. Đoạn dây giữa các hạt có khối lượng không đáng kể, và trọng lực nhỏ so với lực căng.
+Các phương trình đó cũng mô tả một [sợi dây mang các hạt]{.idx key="dây!xâu hạt"} (@fig:chn-beaded-string). Các hạt khối lượng $m$ nằm cách nhau một khoảng $a$ trên một sợi dây có lực căng $F_\mathrm{T}$, buộc vào hai cột cố định. Các hạt chuyển động theo phương vuông góc với sợi dây, và bây giờ $y_j$ là độ dịch chuyển ngang của hạt $j$. Đoạn dây giữa các hạt có khối lượng không đáng kể, và trọng lực nhỏ so với lực căng.
 
 Đoạn dây giữa hạt $j$ và hạt $j + 1$ tạo một góc nhỏ với đường nối hai cột, với độ dốc $(y_{j+1} - y_j)/a$. Với góc nhỏ, thành phần ngang của lực kéo của nó lên hạt $j$ là lực căng nhân với độ dốc, $F_\mathrm{T}(y_{j+1} - y_j)/a$. Đoạn bên trái kéo với lực $-F_\mathrm{T}(y_j - y_{j-1})/a$. Vậy hạt $j$ tuân theo @eq:chn-chain với
 $$ \kappa = \frac{F_\mathrm{T}}{a}. $$ {#eq:chn-string-kappa}
