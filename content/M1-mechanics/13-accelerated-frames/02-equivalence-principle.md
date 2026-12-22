@@ -2,7 +2,7 @@
 title: The equivalence principle
 ---
 
-The inertial force $-m\mathbf{A}$ has a property that the forces of springs, strings, friction and electric charges do not have. It is proportional to the mass of the body on which it acts. So it gives every body in the frame the same acceleration $-\mathbf{A}$, whatever the body is made of. Only one other force behaves like this: gravity. This section follows that likeness from a thought experiment to the best tests of today.
+Think of the braking bus again, this time with a floor as smooth as ice. A heavy trunk and a light bag on it slide forward side by side, with the same acceleration $-\mathbf{A}$. The inertial force $-m\mathbf{A}$ is larger on the trunk, in proportion to its mass. So every body in the frame gets the same acceleration, whatever it is made of. The forces of springs, strings, friction and electric charges do not have this property. Only one other force behaves like this: gravity. This section follows that likeness from a thought experiment to the best tests of today.
 
 ## The box of Einstein {#sec:einstein-box}
 
@@ -30,7 +30,7 @@ The **equivalence principle** states that in a small region of space and for a s
 
 ## The tests {#sec:eotvos-tests}
 
-The principle rests on one fact about the world: all bodies fall with the same acceleration. Its weak form says only this fact, and it is a law that experiments test.
+Everything here rests on one fact about the world: all bodies fall with the same acceleration. If two materials fell a little differently, you could tell the two boxes apart. The weak form of the principle states only this fact, and it is a law that experiments test.
 
 ::: experiment xp:microscope (MICROSCOPE)
 The satellite [MICROSCOPE]{.idx} of the French space agency CNES orbited the Earth at \qty{710}{km} from 2016 to 2018. It carried two hollow cylinders with the same axis, an inner one of a platinum alloy and an outer one of a titanium alloy, as @fig:microscope-satellite shows. Both fell around the Earth with the satellite. Electrodes held each cylinder at the centre of its cage and measured the force that they needed. If the Earth pulled one alloy a little harder than the other, the two forces would differ by a signal at a known frequency, set by the orbit and the spin of the satellite. Small thrusters cancelled the drag of the thin air on the satellite. A second pair of cylinders, both of platinum alloy, served as a control. In about three months of data with the titanium and platinum pair, the relative difference of the accelerations of the two alloys was $\eta = (-1.5 \pm 2.7) \times 10^{-15}$, with the statistical and the systematic errors added in quadrature [@touboul2022]. That is zero within its uncertainty.
@@ -62,7 +62,7 @@ $$ \tfrac12 \Delta a\, t^2 \sim \qty{1e-8}{m}, $$
 about one hundred times the size of an atom. The electrodes of MICROSCOPE measured the force, not the motion, but the estimate shows how small the signal was.
 :::
 
-Two remarks put the tests in their place. First, the principle is not only about ordinary matter. The Earth has a core of iron and the Moon has little iron. The energy that binds the Earth by its own gravity is a larger fraction of its mass than that of the Moon. [Lunar laser ranging]{.idx key="lunar laser ranging"} finds that both fall toward the Sun at the same rate to about $10^{-13}$ [@williams2012]. So gravitational binding energy falls in the same way as other mass. Second, a theory that unites gravity with the other forces might break the principle at some level. That is one reason the tests go on. A failure at any level would be a discovery.
+Two remarks show what the tests mean. First, the principle is not only about ordinary matter. The Earth has a core of iron and the Moon has little iron. The energy that binds the Earth by its own gravity is a larger fraction of its mass than that of the Moon. [Lunar laser ranging]{.idx key="lunar laser ranging"} finds that both fall toward the Sun at the same rate to about $10^{-13}$ [@williams2012]. So gravitational binding energy falls in the same way as other mass. Second, a theory that unites gravity with the other forces might break the principle at some level. That is one reason the tests go on. A failure at any level would be a discovery.
 
 ## The step to general relativity
 

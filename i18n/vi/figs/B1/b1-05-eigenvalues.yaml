@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-05-eigenvalues.py in Vietnamese.
+'weave': 'lắc'
+'capsize': 'lật nghiêng'
+'castering': 'bám vết'
+? 'A graph of the real parts of the eigenvalues in inverse seconds, from minus 10 to 6, against the speed v in metres per second, from 0 to 10. A band between v w at 4.29 and v c at 6.02 is shaded, with dashed edges. The weave starts as two curves at 3.1 and 5.5 that meet near 0.7 metres per second, then falls as one curve, crosses zero at v w and reaches about minus 3.7 at 10. The capsize curve starts at minus 3.1, rises, crosses zero at v c and stays a little above zero. The castering curve starts at minus 5.5 and falls out of the bottom of the graph near 2.8 metres per second.'
+: 'Đồ thị phần thực của các giá trị riêng tính bằng nghịch đảo giây, từ âm 10 tới 6, theo tốc độ v tính bằng mét trên giây, từ 0 tới 10. Một dải giữa v w ở 4,29 và v c ở 6,02 được tô nhạt, với các cạnh nét đứt. Kiểu lắc bắt đầu là hai đường cong ở 3,1 và 5,5, gặp nhau gần 0,7 mét trên giây, rồi đi xuống thành một đường, cắt không ở v w và đạt khoảng âm 3,7 ở 10. Đường cong lật nghiêng bắt đầu ở âm 3,1, đi lên, cắt không ở v c và nằm hơi trên không. Đường cong bám vết bắt đầu ở âm 5,5 và đi ra khỏi đáy đồ thị gần 2,8 mét trên giây.'

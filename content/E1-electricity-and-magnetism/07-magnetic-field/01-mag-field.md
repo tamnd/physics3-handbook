@@ -20,7 +20,7 @@ Field lines of $\mathbf{B}$ follow the same rules as the lines of $\mathbf{E}$: 
 
 ## The force on a moving charge
 
-The electric field was defined by the force on a test charge at rest. A charge at rest in a magnetic field feels no magnetic force. Put a charged balloon between the poles of a strong magnet: the magnetic field does not push it. It is pulled a little toward the poles, as toward a wall, but by an electric force. But a charge that moves through a magnetic field does feel a force. The beam of electrons in a [cathode-ray tube]{.idx} bends when a magnet comes near. Experiments with beams of charges give four facts about this force.
+We defined the electric field by the force on a test charge at rest. Try the same with a magnet: put a charged balloon between the poles of a strong one. It is pulled a little toward the poles, as toward a wall, but by an electric force. The magnetic field does not push it, because a charge at rest feels no magnetic force. Now let the charge move. The beam of electrons in a [cathode-ray tube]{.idx} bends when a magnet comes near, so a moving charge does feel a force. Experiments with beams of charges give four facts about this force.
 
 1. Its size is in proportion to the charge $q$ and to the speed $v$. A charge at rest feels no magnetic force.
 2. It is zero when the charge moves along the field, in the direction of $\mathbf{B}$ or against it.
@@ -71,7 +71,7 @@ Near the equator the field of the Earth is about $\qty{30}{\mu T}$, horizontal a
 
 Take $x$ to the east, $y$ to the north and $z$ up. The velocity is along $x$ and the field along $y$, so $\theta = 90^\circ$ and $\mathbf{v}\times\mathbf{B}$ points along $\hat{\mathbf{x}}\times\hat{\mathbf{y}} = \hat{\mathbf{z}}$, straight up. With $B = \qty{30}{\mu T}$ the size of the force is
 $$ F = evB = \const[4]{e} \times \qty{1.0e7}{m/s} \times \qty{30e-6}{T} = \qty{4.8e-17}{N} . $$
-The weight of the proton is $F_\mathrm{g} = m_\mathrm{p}g = \const[4]{m_p} \times \const{g} = \qty{1.64e-26}{N}$. The ratio is $F/F_\mathrm{g} = \qty{2.9e9}{}$. For a fast charged particle, gravity plays no part.
+The weight of the proton is $F_\mathrm{g} = m_\mathrm{p}g = \const[4]{m_p} \times \const{g} = \qty{1.64e-26}{N}$. The ratio is $F/F_\mathrm{g} = \qty{2.9e9}{}$. Next to the magnetic force on this proton, its weight plays no part.
 :::
 
 ::: example ex:mag-electron-components (A force from components)
@@ -84,7 +84,7 @@ The size of the force is $F = \sqrt{F_y^2 + F_z^2} = \qty{1.60e-13}{N}$. The siz
 
 ## The magnetic force does no work
 
-The magnetic force is always at a right angle to the velocity. This one fact has a large result.
+Can a magnet make a charge go faster? The magnetic force is always at a right angle to the velocity, and this one fact gives the answer.
 
 ::: derivation der:mag-no-work (The magnetic force does no work)
 The power of a force $\mathbf{F}$ on a body with the velocity $\mathbf{v}$ is $P = \mathbf{F}\cdot\mathbf{v}$ (@eq:power-force-velocity). For the magnetic force,

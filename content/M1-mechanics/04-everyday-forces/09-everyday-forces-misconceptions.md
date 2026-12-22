@@ -2,7 +2,7 @@
 title: Misconceptions about everyday forces
 ---
 
-The forces of this chapter are the forces of daily life, and daily life gives each of them a picture that is often wrong. Studies of students in first courses on mechanics found ideas like the ones below, and found that many of them survive the course [@clement1982; @halloun1985]. Each box names the idea, says why it fails and points to the place where the text settles it.
+You have felt every force of this chapter long before you read about it, and from this you have a picture of each one. The pictures help, but some of them are wrong. Studies of students in first courses on mechanics found ideas like the ones below, and found that many of them survive the course [@clement1982; @halloun1985]. Each box names the idea, says why it fails and points to the place where the text settles it.
 
 ::: misconception mis:normal-equals-weight (The normal force always equals the weight)
 "The table pushes up with $mg$, because the book weighs $mg$." This holds only for a body at rest or at constant velocity on a level surface, with no other vertical force. The normal force has no formula of its own. It takes the value that keeps the body from moving into the surface, and you find it from Newton's second law. @fig:misconception-normal-equals-weight shows three bodies of 1.0 kg with the same weight and three different normal forces. A hand that presses down makes $F_N$ larger than the weight. On a slope $F_N = mg\cos\theta$ is smaller. In a lift that speeds up on its way up, $F_N = m(g + a_y)$ is larger, by @eq:apparent-weight. See @sec:weight-and-normal-force and @fig:normal-adjusts.

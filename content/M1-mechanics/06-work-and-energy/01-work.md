@@ -16,7 +16,7 @@ $$ W = \mathbf{F}\cdot\Delta\mathbf{r} = F\,\lvert\Delta\mathbf{r}\rvert\cos\the
 where $\theta$ is the angle between $\mathbf{F}$ and $\Delta\mathbf{r}$. The SI unit of work is the [joule]{.idx}: $\qty{1}{J} = \qty{1}{N m} = \qty{1}{kg m^2/s^2}$.
 :::
 
-The two forms of @eq:work-constant say the same thing. The dot product of math3:S23, Chapter 3, is the length of one vector times the length of the shadow of the other on it. So $W$ is the size of the displacement times the part $F\cos\theta$ of the force along it, or the size of the force times the part of the displacement along it. In components, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
+Both forms of @eq:work-constant count only the part of the force along the motion, as we wanted. The dot product of math3:S23, Chapter 3, is the length of one vector times the length of the shadow of the other on it. So $W$ is the size of the displacement times the part $F\cos\theta$ of the force along it, or the size of the force times the part of the displacement along it. In components, $W = F_x\Delta x + F_y\Delta y + F_z\Delta z$.
 
 Work is a number, not a vector, and it has a sign. @fig:work-sign shows the three cases. When the force has a part along the motion ($\theta < 90^\circ$), the work is positive: the force acts to speed the body up. When the force is at a right angle to the motion, the work is zero: the force can turn the body but does not change its speed. When the force has a part against the motion ($\theta > 90^\circ$), the work is negative: the force acts to slow the body down. Whether the body speeds up depends on all the forces together. In @ex:sledge-work below, the rope does positive work, but the sledge keeps its speed. @sec:kinetic-energy makes this exact.
 
@@ -24,7 +24,7 @@ Work is a number, not a vector, and it has a sign. @fig:work-sign shows the thre
 The sign of work. (a) A force with a part along the displacement does positive work. (b) A force at a right angle to the displacement does no work. (c) A force with a part against the displacement does negative work.
 :::
 
-The work belongs to one force and one body. A body with four forces on it has four works done on it, and their sum is the [net work]{.idx} $W_\text{net}$. Since the dot product is linear, the net work is also the work of the net force when the forces are constant: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
+Each force on a body does its own work, so always say which force you mean, and on which body. The sledge has four forces on it, and so four works. Their sum is the [net work]{.idx} $W_\text{net}$. Since the dot product is linear, the net work is also the work of the net force when the forces are constant: $W_\text{net} = \mathbf{F}_\text{net}\cdot\Delta\mathbf{r}$.
 
 ::: example ex:sledge-work (The work on a sledge)
 You pull a sledge of mass $m = \qty{20}{kg}$ through $d = \qty{50}{m}$ across flat snow at a constant speed. The rope makes $\theta = 30^\circ$ with the snow, and $\mu_k = 0.10$. Find the tension and the work of each force.
@@ -68,11 +68,11 @@ The spring pulls on your hand with $-kx$, by the third law, and does $W_\text{sp
 *Check.* $\mathrm{N/m}\times\mathrm{m^2} = \mathrm{N\,m} = \mathrm{J}$. The result is the area of the trapezoid in @fig:force-distance-area(b), and it matches the estimate because the force is linear in $x$.
 :::
 
-Note that the work from \qty{0.10}{m} to \qty{0.30}{m} is not twice the work from 0 to \qty{0.10}{m}. It is eight times as much, because the force is larger where the spring is longer.
+From \qty{0.10}{m} to \qty{0.30}{m} the spring stretches by twice as much as from 0 to \qty{0.10}{m}. Yet the work is not twice as large. It is eight times as large, because the force is larger where the spring is longer.
 
 ## The work of gravity on any path
 
-Near the ground the weight $\mathbf{F}_g = m\mathbf{g} = -mg\,\hat{\mathbf{y}}$ is the same at every point. A ball goes from A to B along any path, as in @fig:work-gravity-path. On each short piece $\mathrm{d}\mathbf{r} = (\mathrm{d}x, \mathrm{d}y, \mathrm{d}z)$ the work is $\mathbf{F}_g\cdot\mathrm{d}\mathbf{r} = -mg\,\mathrm{d}y$, because the weight has no part along $x$ or $z$. Add the pieces:
+Does a long, gentle path up a hill cost less work against gravity than a short, steep one? Near the ground the weight $\mathbf{F}_g = m\mathbf{g} = -mg\,\hat{\mathbf{y}}$ is the same at every point. A ball goes from A to B along any path, as in @fig:work-gravity-path. On each short piece $\mathrm{d}\mathbf{r} = (\mathrm{d}x, \mathrm{d}y, \mathrm{d}z)$ the work is $\mathbf{F}_g\cdot\mathrm{d}\mathbf{r} = -mg\,\mathrm{d}y$, because the weight has no part along $x$ or $z$. Add the pieces:
 $$ W_g = \int_C (-mg)\,\mathrm{d}y = -mg\,(y_B - y_A) = -mg\,\Delta y . $$ {#eq:work-gravity}
 The sideways parts of the path do not count. A ball that falls \qty{2}{m} straight down and a ball that rolls \qty{2}{m} down a long winding ramp get the same work from gravity, $mg \times \qty{2}{m}$. A path that goes up and comes back down gets positive work on the way down and the same amount of negative work on the way up.
 
@@ -82,9 +82,9 @@ Two paths from A to B in a vertical plane. On each short piece the weight does t
 
 ## The work of friction depends on the path
 
-[Kinetic friction]{.idx key="friction!work of"} behaves in another way. Its size on a flat floor is $F_{f,k} = \mu_k F_N$, and it always points against the velocity. On each piece of the path it does the work $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, where $\mathrm{d}s$ is the length of the piece. When $F_{f,k}$ is the same at every point,
+Push a heavy box across the room, and then push it back. The box is where it started, but you had to work against friction on both trips. The work of [kinetic friction]{.idx key="friction!work of"} does not cancel on the way back as the work of gravity does. Its size on a flat floor is $F_{f,k} = \mu_k F_N$, and it always points against the velocity. On each piece of the path it does the work $-F_{f,k}\,\lvert\mathrm{d}\mathbf{r}\rvert = -F_{f,k}\,\mathrm{d}s$, where $\mathrm{d}s$ is the length of the piece. When $F_{f,k}$ is the same at every point,
 $$ W_f = -F_{f,k}\,s , $$ {#eq:work-friction}
-where $s$ is the distance travelled along the path, not the size of the displacement. @fig:work-friction-path shows a box pushed across a floor from A to B along two paths. The longer path costs more work against friction. A path that goes around and comes back to A has zero displacement, but friction still did negative work on every piece of it.
+where $s$ is the distance travelled along the path, not the size of the displacement. @fig:work-friction-path shows a box pushed across a floor from A to B along two paths. The longer path costs more work against friction. When the box comes back to A, its displacement is zero, but friction has done negative work on every piece of the path.
 
 ::: figure fig:work-friction-path {fig=m1-06-work-friction-path width=1}
 A box moved across a rough floor from A to B, seen from above. The straight path has length \qty{4}{m} and the bent path \qty{6}{m}. Friction does work in proportion to the length of the path: $-F_{f,k} s$.

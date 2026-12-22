@@ -39,7 +39,7 @@ reviewed_by: ""
 
 ::: answer chk:trw-reflection
 1. $Z_2/Z_1 = \tfrac12$, nên $\mathcal{R} = \tfrac13$ và $\mathcal{T} = \tfrac43$. Các phần năng lượng là $\tfrac19$ và $\tfrac12 \times \tfrac{16}{9} = \tfrac89$.
-2. $(-1)^2 + (Z_2/Z_1) \times 0 = 1$. Chúng cũng thoả mãn $1 + \mathcal{R} = \mathcal{T}$. Nhưng điều kiện thứ hai, $Z_1(1 - \mathcal{R}) = Z_2\mathcal{T}$, cho $2Z_1 = 0$, điều này sai với mọi sợi dây thật. Riêng điều kiện năng lượng không xác định được các hệ số.
+2. $(-1)^2 + (Z_2/Z_1) \times 0 = 1$. Chúng cũng thỏa mãn $1 + \mathcal{R} = \mathcal{T}$. Nhưng điều kiện thứ hai, $Z_1(1 - \mathcal{R}) = Z_2\mathcal{T}$, cho $2Z_1 = 0$, điều này sai với mọi sợi dây thật. Riêng điều kiện năng lượng không xác định được các hệ số.
 3. $\mathcal{R} = (Z - 2Z)/(Z + 2Z) = -\tfrac13$, và bộ giảm chấn lấy $1 - \tfrac19 = \tfrac89$ của năng lượng.
 4. Tại nút mỗi xung kéo dài cùng một khoảng thời gian. Xung truyền qua chuyển động với tốc độ bằng một nửa, nên trong khoảng thời gian đó nó đi được một nửa chiều dài. Xung phản xạ chuyển động với tốc độ của xung tới.
 :::
@@ -96,7 +96,7 @@ reviewed_by: ""
 :::
 
 ::: hint exr:trw-bead
-Hạt chuyển động cùng sợi dây tại vị trí của nó, với vận tốc $w_\mathrm{t}$, và điều kiện thứ nhất $w_\mathrm{i} + w_\mathrm{r} = w_\mathrm{t}$ vẫn đúng. Với một chuyển động điều hoà, $\mathrm{d}/\mathrm{d}t$ trở thành một thừa số $i\omega$.
+Hạt chuyển động cùng sợi dây tại vị trí của nó, với vận tốc $w_\mathrm{t}$, và điều kiện thứ nhất $w_\mathrm{i} + w_\mathrm{r} = w_\mathrm{t}$ vẫn đúng. Với một chuyển động điều hòa, $\mathrm{d}/\mathrm{d}t$ trở thành một thừa số $i\omega$.
 :::
 
 ::: solution exr:trw-bead
@@ -108,7 +108,7 @@ Hạt chuyển động cùng sợi dây tại vị trí của nó, với vận t
 :::
 
 ::: solution exr:trw-probe
-(a) $4(3{,}4 \times 10^{7})(1{,}63 \times 10^{6})/(3{,}4 \times 10^{7} + 1{,}63 \times 10^{6})^2 = 0{,}175$. (b) $\sqrt{(3{,}4 \times 10^{7})(1{,}63 \times 10^{6})}\ \mathrm{kg/(m^2\,s)} = \qty{7.44e6}{kg/(m^2 s)}$. (c) $\lambda = (\qty{2500}{m/s})/(\qty{5.0e6}{Hz}) = \qty{0.50}{mm}$, và lớp dày $\lambda/4 = \qty{0.125}{mm}$. (d) $((3{,}4 \times 10^{7})(1{,}63 \times 10^{6})^2)^{1/3}\ \mathrm{kg/(m^2\,s)} = \qty{4.49e6}{kg/(m^2 s)}$. Một lớp một phần tư bước sóng chỉ triệt tiêu tiếng vọng ở một tần số. Một xung ngắn là tổng của các sóng điều hoà trên một dải tần số (Chương 9). Vì vậy đầu dò cần một lớp cho cả dải đi qua tốt, dù nó không triệt tiêu tiếng vọng hoàn toàn ở một tần số nào.
+(a) $4(3{,}4 \times 10^{7})(1{,}63 \times 10^{6})/(3{,}4 \times 10^{7} + 1{,}63 \times 10^{6})^2 = 0{,}175$. (b) $\sqrt{(3{,}4 \times 10^{7})(1{,}63 \times 10^{6})}\ \mathrm{kg/(m^2\,s)} = \qty{7.44e6}{kg/(m^2 s)}$. (c) $\lambda = (\qty{2500}{m/s})/(\qty{5.0e6}{Hz}) = \qty{0.50}{mm}$, và lớp dày $\lambda/4 = \qty{0.125}{mm}$. (d) $((3{,}4 \times 10^{7})(1{,}63 \times 10^{6})^2)^{1/3}\ \mathrm{kg/(m^2\,s)} = \qty{4.49e6}{kg/(m^2 s)}$. Một lớp một phần tư bước sóng chỉ triệt tiêu tiếng vọng ở một tần số. Một xung ngắn là tổng của các sóng điều hòa trên một dải tần số (Chương 9). Vì vậy đầu dò cần một lớp cho cả dải đi qua tốt, dù nó không triệt tiêu tiếng vọng hoàn toàn ở một tần số nào.
 :::
 
 ::: answer exr:trw-local-energy

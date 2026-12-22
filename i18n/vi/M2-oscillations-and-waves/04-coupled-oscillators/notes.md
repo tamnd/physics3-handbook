@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Tháng Hai năm 1665, Christiaan Huygens bị ốm nằm trên giường, với hai chiếc đồng hồ quả lắc mới của ông treo cạnh nhau trên cùng một xà ngang trong phòng. Ông thấy rằng sau một thời gian, hai quả lắc luôn dao động theo hai hướng ngược nhau, và chúng trở lại chuyển động này khi ông làm xáo trộn một trong hai. Ông gọi đó là một sự "đồng cảm" lạ, và thấy rằng các đồng hồ mất nó khi ông treo chúng xa nhau. Xà ngang dịch chuyển một chút theo mỗi lần lắc, và như vậy nó liên kết hai đồng hồ. Chuyển động theo hai hướng ngược nhau là mode 2 của @sec:cpl-normal-modes. Các đồng hồ còn có tắt dần và lực duy trì, và chúng chọn ra riêng mode này. Oliveira và Melo đã làm lại thí nghiệm với hai đồng hồ trên một bức tường và đưa ra một mô hình của nó [@oliveira2015].
+Tháng Hai năm 1665, Christiaan Huygens bị ốm nằm trên giường, với hai chiếc đồng hồ quả lắc mới của ông treo cạnh nhau trên cùng một xà ngang trong phòng. Ông thấy rằng sau một thời gian, hai quả lắc luôn dao động theo hai hướng ngược nhau, và chúng trở lại chuyển động này khi ông làm xáo trộn một trong hai. Ông gọi đó là một sự "đồng cảm" lạ, và thấy rằng hai đồng hồ mất sự đồng cảm này khi ông treo chúng xa nhau. Xà ngang dịch chuyển một chút theo mỗi lần lắc, và như vậy nó liên kết hai đồng hồ. Chuyển động theo hai hướng ngược nhau là mode 2 của @sec:cpl-normal-modes. Các đồng hồ còn có sự tắt dần và lực duy trì, và chính chúng chọn ra mode này. Oliveira và Melo đã làm lại thí nghiệm với hai đồng hồ trên một bức tường và đưa ra một mô hình của nó [@oliveira2015].
 
 Năm 1877, Lord Rayleigh, trong cuốn sách The Theory of Sound, đưa ra phương pháp của @sec:cpl-eigenvalues cho mọi hệ ở gần trạng thái cân bằng: viết động năng và thế năng, tìm các tọa độ chuẩn, và xem mỗi tọa độ như một dao động tử. Năm 1894, Lionel Wilberforce ở Cambridge mô tả con lắc lò xo của @sec:cpl-examples, với các đai ốc nhỏ để điều chỉnh nó [@wilberforce1894].
 
@@ -16,7 +16,7 @@ Năm 1877, Lord Rayleigh, trong cuốn sách The Theory of Sound, đưa ra phư�
 
 Một cảm biến khí cacbon điôxit trong lớp học chiếu ánh sáng hồng ngoại qua một ống chứa không khí và đo phần ánh sáng mà khí hấp thụ ở \qty{4.26}{\mu m}. Đây là dao động co giãn phản đối xứng của @ex:cpl-co2. Các bảng tần số phân tử [@shimanouchi1972] cho phép một nhà hóa học nhận ra một chất khí từ các vạch trong phổ của nó.
 
-Một máy thu thanh chọn một đài bằng các bộ lọc làm từ các mạch cộng hưởng. Hai mạch giống nhau với liên kết yếu có hai tần số chuẩn gần nhau, nên chúng cho qua một dải tần có độ rộng do liên kết quyết định, với hai sườn dốc. Một tòa nhà cao hay một cây cầu có thể mang một khối lượng lớn trên các lò xo, được điều chỉnh theo một mode của công trình; Chương 3 gọi nó là bộ giảm chấn khối lượng điều chỉnh. Đó là một dao động tử liên kết: mode của tòa nhà tách thành hai mode, và năng lượng của sự đung đưa truyền sang khối lượng, nơi một bộ giảm chấn lấy nó đi.
+Một máy thu thanh chọn một đài bằng các bộ lọc làm từ các mạch cộng hưởng. Hai mạch giống nhau với liên kết yếu có hai tần số chuẩn gần nhau, nên chúng cho qua một dải tần có độ rộng do liên kết quyết định, với hai sườn dốc. Một tòa nhà cao hay một cây cầu có thể mang một khối lượng lớn trên các lò xo, được chỉnh theo một mode của công trình; Chương 3 gọi nó là bộ giảm chấn khối lượng điều hưởng. Đó là một dao động tử liên kết: mode của tòa nhà tách thành hai mode, và năng lượng của sự đung đưa truyền sang khối lượng, nơi một bộ giảm chấn lấy nó đi.
 
 ## Sách khác
 
@@ -27,7 +27,7 @@ French dành trọn một chương cho các dao động tử liên kết, từ h
 - Trong hiện tượng phách, năng lượng truyền từ con lắc này sang con lắc kia, còn năng lượng của mỗi mode không đổi. Vậy có sự truyền năng lượng hay không? Câu trả lời có phụ thuộc vào các tọa độ mà bạn dùng không?
 - Hai con lắc với liên kết một phần triệu sẽ trao đổi chuyển động sau khoảng một triệu lần lắc. Liệu có thể đo được một liên kết yếu như vậy trong thực tế không? Điều gì sẽ ngăn cản việc đó?
 - Mô hình $\mathrm{CO_2}$ cho tỉ số các tần số sai không quá \qty{9}{\%}, mà không khớp số nào ngoài một độ cứng lò xo. Đó là một mô hình tốt hay kém? Bạn cần biết gì để quyết định?
-- Các đồng hồ của Huygens lắc theo hai hướng ngược nhau, không lắc cùng nhau. Mode 1 cũng là một mode chuẩn. Tại sao tắt dần và lực duy trì của các đồng hồ có thể ưu tiên mode 2?
+- Các đồng hồ của Huygens lắc theo hai hướng ngược nhau, không lắc cùng nhau. Mode 1 cũng là một mode chuẩn. Tại sao sự tắt dần và lực duy trì của các đồng hồ có thể ưu tiên mode 2?
 
 ## Đi tiếp đến đâu
 

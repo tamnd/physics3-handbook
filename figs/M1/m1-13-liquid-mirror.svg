@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.55pt" height="197.06pt" viewBox="0 0 375.55 197.06">
 <!-- figure m1-13-liquid-mirror from figs/M1/m1-13-liquid-mirror.py, function mirror; fig:liquid-mirror -->
-<metadata id="m3-figure">{"name": "m1-13-liquid-mirror", "source": "figs/M1/m1-13-liquid-mirror.py", "function": "mirror", "labels": ["fig:liquid-mirror"], "sha256": "a72d6f4dfc696d1c6079e1adf9a56bb15b6059395a875614a30e550300b0782d", "alt": "Left: a dish of mercury 6 metres across, cut through its axis and drawn to scale. Its surface is a shallow bowl. Vertical rays of light come down, reflect from the surface and all meet at the focus F, 8.98 metres above the centre. Right: the focal length against the time of one turn, a curve that grows as the square of the time, from 0 to about 18 metres at 12 seconds. A dot marks 8.5 seconds and 8.98 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-liquid-mirror", "source": "figs/M1/m1-13-liquid-mirror.py", "function": "mirror", "labels": ["fig:liquid-mirror"], "sha256": "04469a70534a09198b17586cc208afed277ad1281b48a98fac036c85f00ad030", "alt": "Left: a dish of mercury 6 metres across, cut through its axis and drawn to scale. Its surface is a shallow bowl. Vertical rays of light come down, reflect from the surface and all meet at the focus F, 8.98 metres above the centre. Right: the focal length against the time of one turn, a curve that grows as the square of the time, from 0 to about 18 metres at 12 seconds. A dot marks 8.5 seconds and 8.98 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

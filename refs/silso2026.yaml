@@ -1,0 +1,11 @@
+key: silso2026
+type: web
+authors: [Frédéric Clette, Laure Lefèvre]
+title: "SILSO Sunspot Number V2.0, World Data Center SILSO, Royal Observatory of Belgium, Brussels"
+publisher: Royal Observatory of Belgium
+year: 2026
+url: https://www.sidc.be/SILSO/
+doi: 10.24414/qnza-ac80
+accessed: 2026-12-22
+open: true
+note: The international sunspot number, version 2.0, monthly from 1749 and yearly from 1700, with the dates of the minima and maxima of cycles 1 to 25, fetched by data/A1/silso-sunspots/fetch.py. Licence CC BY-NC 4.0; SILSO asks for the credit "Source WDC-SILSO, Royal Observatory of Belgium, Brussels".

@@ -2,7 +2,7 @@
 title: Standing waves
 ---
 
-Tie one end of a long rope to a door handle and shake the other end up and down at a steady rate. The waves run to the door, reflect, and come back. Soon the rope no longer shows waves that move. It swings in loops that stay in place. Some points of the rope hardly move at all, and the points half way between them swing up and down as far as the rope allows. This section shows that such a pattern is the sum of two travelling waves that move in opposite directions.
+Tie one end of a long rope to a door handle and shake the other end up and down at a steady rate. The waves run to the door, reflect, and come back. Soon the rope no longer shows waves that move. It swings in loops that stay in place. Some points of the rope hardly move at all, and the points half way between them swing up and down as far as the rope allows. It is natural to think that the waves have stopped. They have not: two waves still run along the rope, in opposite directions, and the pattern that you see is their sum.
 
 ## Two waves in opposite directions {#sec:stw-two-waves}
 

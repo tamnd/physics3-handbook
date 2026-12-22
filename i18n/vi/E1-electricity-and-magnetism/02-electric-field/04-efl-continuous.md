@@ -46,16 +46,16 @@ $$ E_x = k\lambda x \left[\frac{y}{x^2\sqrt{x^2 + y^2}}\right]_{-L/2}^{L/2} = \f
 Lean kiểm tra phép suy ra này với $x > 0$ và mọi $k$, $\lambda$ và $L$. Với tích phân của Mathlib, nó chỉ ra rằng tích phân của $k\lambda x/(x^2 + y^2)^{3/2}$ từ $-L/2$ tới $L/2$ bằng $k\lambda L/(x\sqrt{x^2 + L^2/4})$, như trong @eq:efl-rod. Nó dùng đạo hàm của $y/(x^2\sqrt{x^2 + y^2})$. Lean cũng kiểm tra @der:efl-ring với $R \ne 0$, với điện tích $Q/(2\pi)$ trên một đơn vị góc. Trên vòng, nó chỉ ra rằng tích phân của các thành phần vuông góc với trục, tỉ lệ với $\cos\theta$ và $\sin\theta$, bằng $0$, và các thành phần dọc theo trục cộng lại thành $kQz/(z^2 + R^2)^{3/2}$, như trong @eq:efl-ring. Nó kiểm tra @der:efl-disc với $z > 0$: tích phân của các vòng từ $0$ tới $R$ bằng $2\pi k\sigma(1 - z/\sqrt{z^2 + R^2})$, và $2\pi k = 1/(2\varepsilon_0)$ với $k = 1/(4\pi\varepsilon_0)$ và $\varepsilon_0 \ne 0$. Điện trường của các phần là giả thiết trong Lean.
 :::
 
-Bước 5 kiểm tra kết quả. Ở xa thanh, khi $x \gg L$, căn bậc hai gần bằng $x$, và $E \approx kQ/x^2$: thanh trông như một điện tích điểm, đúng như phải thế. Ở gần thanh, khi $x \ll L$, căn bậc hai gần bằng $L/2$, và
+Bước 5 kiểm tra kết quả. Ở xa thanh, khi $x \gg L$, căn bậc hai gần bằng $x$, và $E \approx kQ/x^2$: thanh trông như một điện tích điểm, đúng như ta mong đợi. Ở gần thanh, khi $x \ll L$, căn bậc hai gần bằng $L/2$, và
 $$ E \approx \frac{2k\lambda}{x} . $$ {#eq:efl-line}
-Đây là điện trường của một [đường thẳng tích điện dài vô hạn]{.idx key="đường thẳng tích điện!dài vô hạn"}. Nó chỉ giảm theo $1/x$: khi bạn ra xa, điện trường của mỗi phần giảm, nhưng một phần lớn hơn của đường thẳng nằm ở góc nhỏ so với đường trung trực và góp vào điện trường. Ở rất gần một thanh dài, hai đầu xa hầu như không ảnh hưởng, và thanh tác dụng như thể nó không có đầu.
+Đây là điện trường của một [đường thẳng tích điện dài vô hạn]{.idx key="đường thẳng tích điện!dài vô hạn"}. Nó chỉ giảm theo $1/x$: khi bạn ra xa, điện trường của mỗi phần giảm, nhưng có thêm nhiều phần của đường thẳng nằm ở góc nhỏ so với đường trung trực và góp vào điện trường. Ở rất gần một thanh dài, hai đầu xa hầu như không ảnh hưởng, và thanh tác dụng như thể nó không có đầu.
 
 ::: example ex:efl-rod (Một thanh tích điện)
 Một thanh nhựa dài \qty{20}{cm} mang \qty{10}{nC}, phân bố đều. Tìm điện trường cách trung điểm của thanh \qty{5.0}{cm}, trên đường trung trực, và so sánh với hai giới hạn.
 
 Theo @eq:efl-rod với $Q = \qty{1.0e-8}{C}$, $x = \qty{0.050}{m}$ và $L/2 = \qty{0.10}{m}$,
 $$ E = \frac{8.99 \times 10^9 \times 1.0 \times 10^{-8}}{0.050 \times \sqrt{0.050^2 + 0.10^2}}\ \mathrm{N/C} = \qty{1.61e4}{N/C} . $$
-Đường thẳng dài vô hạn, với $\lambda = \qty{5.0e-8}{C/m}$, cho $2k\lambda/x = \qty{1.80e4}{N/C}$, lớn hơn 12 %. Một điện tích điểm cho $kQ/x^2 = \qty{3.6e4}{N/C}$, lớn hơn hai lần. Ở khoảng cách này, bằng một phần tư chiều dài thanh, thanh giống một đường thẳng dài vô hạn hơn là một điểm. @fig:efl-rod-field so sánh ba công thức ở mọi khoảng cách.
+Đường thẳng dài vô hạn, với $\lambda = \qty{5.0e-8}{C/m}$, cho $2k\lambda/x = \qty{1.80e4}{N/C}$, lớn hơn giá trị đúng 12 %. Một điện tích điểm cho $kQ/x^2 = \qty{3.6e4}{N/C}$, lớn gấp hơn hai lần giá trị đúng. Ở khoảng cách này, bằng một phần tư chiều dài thanh, thanh giống một đường thẳng dài vô hạn hơn là một điểm. @fig:efl-rod-field so sánh ba công thức ở mọi khoảng cách.
 :::
 
 ::: figure fig:efl-rod-field {fig=e1-02-rod-field width=0.8}
@@ -117,7 +117,7 @@ Một đĩa nhựa bán kính \qty{10}{cm} mang \qty{10}{nC}, phân bố đều 
 
 Mật độ mặt là $\sigma = Q/(\pi R^2) = 1{,}0 \times 10^{-8}/(\pi \times 0{,}10^2)\ \mathrm{C/m^2} = \qty{3.18e-7}{C/m^2}$, và
 $$ \frac{\sigma}{2\varepsilon_0} = \frac{3.18 \times 10^{-7}}{2 \times 8.85 \times 10^{-12}}\ \mathrm{N/C} = \qty{1.80e4}{N/C} . $$
-Tại $z = \qty{1.0}{cm} = R/10$, biểu thức trong ngoặc của @eq:efl-disc bằng $1 - 0{,}1/\sqrt{1{,}01} = 0{,}900$, nên $E_z = \qty{1.62e4}{N/C}$. Công thức mặt phẳng cho giá trị lớn hơn 11 %. Ngay cả ở một phần mười bán kính, mép đĩa vẫn có ảnh hưởng: phần mặt phẳng nằm ngoài mép đĩa sẽ cho một phần mười điện trường của mặt phẳng.
+Tại $z = \qty{1.0}{cm} = R/10$, biểu thức trong ngoặc của @eq:efl-disc bằng $1 - 0{,}1/\sqrt{1{,}01} = 0{,}900$, nên $E_z = \qty{1.62e4}{N/C}$. Công thức mặt phẳng cho giá trị lớn hơn giá trị đúng 11 %. Ngay cả ở một phần mười bán kính, mép đĩa vẫn có ảnh hưởng: phần mặt phẳng nằm ngoài mép đĩa sẽ cho một phần mười điện trường của mặt phẳng.
 :::
 
 Đặt một mặt phẳng thứ hai có mật độ $-\sigma$ song song với mặt thứ nhất (@fig:efl-plane, b). Giữa hai mặt phẳng, hai điện trường cùng chiều, từ mặt dương sang mặt âm, và chúng cộng lại thành $\sigma/\varepsilon_0$. Bên ngoài, chúng ngược chiều và triệt tiêu nhau. Hai bản phẳng rộng song song mang điện tích trái dấu tạo ra giữa chúng một điện trường mạnh, như nhau tại mọi điểm, và hầu như không có điện trường bên ngoài. Đây là [tụ điện]{.idx} của Chương 5, và là các bản làm lệch của [ống tia âm cực]{.idx} ở phần sau của chương này.

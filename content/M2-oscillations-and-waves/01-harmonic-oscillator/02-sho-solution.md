@@ -2,7 +2,7 @@
 title: Amplitude, frequency and phase
 ---
 
-The solution of @eq:sho is a cosine with three numbers in it. This section names the three numbers, finds them from the start of the motion, and gives a proof that there is no other solution. Then it draws the solution in two pictures that the rest of the volume uses: the circle of reference and the [phase plane]{.idx}.
+To describe how a phone bobs on its spring, you have to say three things. How far does it move, how fast does it repeat, and where was it when you started the clock? The cosine that solves @eq:sho has three numbers in it, one for each. This section names them, finds them from the start of the motion, and shows that there is no other solution. Then it draws the solution in two pictures that the rest of the volume uses: the circle of reference and the [phase plane]{.idx}.
 
 ## Three numbers
 
@@ -28,7 +28,7 @@ The rule $\cos(a - b) = \cos a\cos b + \sin a\sin b$ turns @eq:sho-solution into
 $$ x(t) = C\cos\omega_0 t + S\sin\omega_0 t , \qquad C = A\cos\varphi , \quad S = A\sin\varphi . $$ {#eq:sho-cs}
 The two forms describe the same motions. To go back from $C$ and $S$ to $A$ and $\varphi$, use $A = \sqrt{C^2 + S^2}$, and take for $\varphi$ the angle with $\cos\varphi = C/A$ and $\sin\varphi = S/A$. The rule $\tan\varphi = S/C$ is not enough: it gives the same value for $\varphi$ and for $\varphi + \pi$. Look at the signs of $C$ and $S$ to choose the right one.
 
-The second form is the easy one for the start of a motion. Let the body be at $x_0$ with the velocity $v_0$ at $t = 0$. At $t = 0$, @eq:sho-cs gives $x(0) = C$, and its derivative $\dot{x} = -\omega_0 C\sin\omega_0 t + \omega_0 S\cos\omega_0 t$ gives $\dot{x}(0) = \omega_0 S$. So $C = x_0$ and $S = v_0/\omega_0$, and
+The second form is easier to use when you know how a motion starts. Let the body be at $x_0$ with the velocity $v_0$ at $t = 0$. At $t = 0$, @eq:sho-cs gives $x(0) = C$, and its derivative $\dot{x} = -\omega_0 C\sin\omega_0 t + \omega_0 S\cos\omega_0 t$ gives $\dot{x}(0) = \omega_0 S$. So $C = x_0$ and $S = v_0/\omega_0$, and
 $$ A = \sqrt{x_0^2 + \left(\frac{v_0}{\omega_0}\right)^2} , \qquad \cos\varphi = \frac{x_0}{A} , \quad \sin\varphi = \frac{v_0}{\omega_0 A} . $$ {#eq:sho-initial}
 
 ::: example ex:sho-pull-push (A pull and a push)
@@ -47,7 +47,7 @@ The motion of the example. The dot is the start, and the short line through it h
 
 ## One start, one motion
 
-M1 showed that @eq:sho-solution is a solution. It did not show that every solution has this form; the Lean box of @der:oscillator-solution left that step to this volume. The step is a proof that the start fixes the motion.
+M1 showed that @eq:sho-solution is a solution. It did not show that every solution has this form; the Lean box of @der:oscillator-solution left that step to this volume. What is missing is a proof that the start fixes the motion.
 
 ::: derivation der:sho-uniqueness (One start gives one motion)
 Let $x_1(t)$ and $x_2(t)$ both solve $m\ddot{x} = -kx$, with $x_1(0) = x_2(0)$ and $\dot{x}_1(0) = \dot{x}_2(0)$. Their difference $d = x_1 - x_2$ solves the same equation, because the equation is linear: $m\ddot{d} = m\ddot{x}_1 - m\ddot{x}_2 = -kx_1 + kx_2 = -kd$. At $t = 0$, $d = 0$ and $\dot{d} = 0$. Now form the energy of the difference,
@@ -59,7 +59,7 @@ Its derivative is $\dot{E}_d = m\dot{d}\ddot{d} + kd\dot{d} = \dot{d}\,(m\ddot{d
 Lean checks this derivation for two motions on a line, with the mass $m > 0$ and the spring constant $k > 0$. Each motion has a position, a velocity and an acceleration, each the derivative of the one before, and each obeys the second law with the force $-kx$. If the two motions have the same position and the same velocity at $t = 0$, then Lean shows $x_1(t) = x_2(t)$ at each time. For the step from the derivative zero to a constant function, Lean uses a theorem of Mathlib that comes from the mean value theorem.
 :::
 
-Now every solution of @eq:sho has the form @eq:sho-solution. Take any solution, and read its $x_0$ and $v_0$ at $t = 0$. @eq:sho-initial gives an $A$ and a $\varphi$, and the cosine with these numbers has the same start. By @der:sho-uniqueness the two are the same motion. The same idea is the [uniqueness theorem]{.idx} for linear differential equations of Math 3.0 (math3:N4). It is also the reason why mechanics can predict at all: the position and the velocity now fix the whole future of the oscillator.
+It follows that every solution of @eq:sho has the form @eq:sho-solution. Take any solution, and read its $x_0$ and $v_0$ at $t = 0$. @eq:sho-initial gives an $A$ and a $\varphi$, and the cosine with these numbers has the same start. By @der:sho-uniqueness the two are the same motion. The same idea is the [uniqueness theorem]{.idx} for linear differential equations of Math 3.0 (math3:N4). It is also the reason why mechanics can predict at all: the position and the velocity now fix the whole future of the oscillator.
 
 The phase plane shows this as a picture. Plot the state of the oscillator, the pair $(x, \dot{x})$, as a point, as in @fig:sho-phase-plane. As time goes on, the point moves. By @eq:sho-solution, $x = A\cos(\omega_0 t - \varphi)$ and $\dot{x}/\omega_0 = -A\sin(\omega_0 t - \varphi)$, so the point moves on the ellipse $x^2/A^2 + \dot{x}^2/(\omega_0 A)^2 = 1$, clockwise, once in each period. Each state lies on one ellipse, so the paths of two different motions never cross. The ellipses are the curves of constant energy, as @sec:sho-energy shows.
 
@@ -69,7 +69,7 @@ The phase plane of the block of the example: the velocity against the position. 
 
 ## The circle of reference
 
-Let a point $P$ move counterclockwise on a circle of radius $A$ with the constant angular velocity $\omega_0$, and let its angle from the $x$ axis be $\omega_0 t - \varphi$. The shadow of $P$ on the $x$ axis is at $x = A\cos(\omega_0 t - \varphi)$, which is @eq:sho-solution. This circle is the **circle of reference** of the motion (@fig:sho-circle). The oscillator moves as the shadow of a point on a circle.
+Stick a small ball on the rim of a turntable, and look at it from the side, level with the table. The ball goes round, but you see it move back and forth along a line. To describe what you see, let a point $P$ move counterclockwise on a circle of radius $A$ with the constant angular velocity $\omega_0$. Let its angle from the $x$ axis be $\omega_0 t - \varphi$. The shadow of $P$ on the $x$ axis is at $x = A\cos(\omega_0 t - \varphi)$, which is @eq:sho-solution. This circle is the **circle of reference** of the motion (@fig:sho-circle). The oscillator moves as the shadow of a point on a circle.
 
 ::: figure fig:sho-circle {fig=m2-01-circle width=1 interactive=sho-circle}
 (a) The point $P$ turns on the circle of reference at the angular velocity $\omega_0$, and its shadow $Q$ moves on the $x$ axis. The arrows at $P$ are its velocity and its acceleration; the arrows at $Q$ are their parts along $x$. (b) The position of the shadow against time. On the site, the reader sets $A$, $\omega_0$ and $\varphi$ with sliders, and moves the time with a fourth slider to watch the shadow draw the curve.

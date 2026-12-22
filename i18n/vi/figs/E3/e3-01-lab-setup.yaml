@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-01-lab-setup.py in Vietnamese.
+'torch': 'đèn pin'
+'sensor': 'cảm biến'
+'tape measure': 'thước dây'
+'protractor': 'thước đo góc'
+'(a)~from the side': '(a)~nhìn từ bên cạnh'
+'(b)~from above': '(b)~nhìn từ trên xuống'
+'(a) A side view. On a table, at the left, a phone stands on a stack of books with its torch facing right; at the right, a second phone stands on another stack and faces it, its light sensor at the same height. A tape measure runs along the table. The distance r runs from the glass of the torch to the sensor, and a short distance r zero runs from a point inside the torch to its glass. (b) A view from above. The torch is at the left. The sensor phone at the right is turned by the angle theta about its sensor, over a half circle of a protractor with marks every 15 degrees.': '(a) Hình nhìn từ bên cạnh. Trên một cái bàn, bên trái, một điện thoại đứng trên một chồng sách với đèn pin hướng sang phải; bên phải, một điện thoại thứ hai đứng trên một chồng sách khác và quay về phía nó, cảm biến ánh sáng của nó ở cùng độ cao. Một thước dây chạy dọc theo bàn. Khoảng cách r đi từ mặt kính của đèn pin tới cảm biến, và một khoảng cách ngắn r không đi từ một điểm bên trong đèn pin tới mặt kính của nó. (b) Hình nhìn từ trên xuống. Đèn pin ở bên trái. Điện thoại cảm biến ở bên phải được quay một góc theta quanh cảm biến của nó, trên một nửa hình tròn của thước đo góc với các vạch cách nhau 15 độ.'

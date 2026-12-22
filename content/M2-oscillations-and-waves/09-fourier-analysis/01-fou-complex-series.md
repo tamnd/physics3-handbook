@@ -2,7 +2,7 @@
 title: The complex Fourier series
 ---
 
-Chapter 8 wrote the shape of a string on $0 \le x \le L$ as a sum of sines, because each sine was a mode of the string. A signal in time has no fixed ends. A note that repeats with the period $T$ needs both cosines and sines, and it may have a mean value as well. The neatest way to hold all of them is the turning arrow $e^{i\omega t}$ of Chapter 1, which carries a cosine and a sine at once (@eq:sho-complex).
+Hum a steady note into a phone that draws the sound as a curve. One shape comes again and again, from one edge of the screen to the other. Chapter 8 wrote the shape of a string on $0 \le x \le L$ as a sum of sines, because each sine was a mode of the string. The curve of your note has no fixed ends. With its period $T$ it needs both cosines and sines, and it may have a mean value as well. The neatest way to hold all of them is the turning arrow $e^{i\omega t}$ of Chapter 1, which carries a cosine and a sine at once (@eq:sho-complex).
 
 ## The series {#sec:fou-series}
 
@@ -58,7 +58,7 @@ $$ x(t) = \frac{4A}{\pi}\left(\sin\omega_1 t + \frac{\sin 3\omega_1 t}{3} + \fra
 the series that Chapter 8 found for the same wave on a string, @eq:stw-square-coefficients with $h = A$. The fundamental has the amplitude $4A/\pi = 1.27A$, larger than the height $A$ of the wave itself; the higher harmonics pull the sum back down to $A$.
 :::
 
-@fig:fou-square-saw puts the spectrum of the square wave next to that of a [sawtooth]{.idx key="sawtooth wave"}, which rises steadily and then drops. For the sawtooth $A(2t/T - 1)$ on $0 < t < T$, the same steps give $c_n = iA/(\pi n)$ for every $n \ne 0$. The sawtooth has one jump in each period and the square wave has two, so both spectra fall as $1/n$, as @rem:stw-convergence says for a jump. What tells them apart is which harmonics are there. The square wave is the same after half a period with its sign changed, $x(t + T/2) = -x(t)$, and this kills every [even harmonic]{.idx key="harmonic!even"}.
+@fig:fou-square-saw puts the spectrum of the square wave next to that of a [sawtooth]{.idx key="sawtooth wave"}, which rises steadily and then drops. For the sawtooth $A(2t/T - 1)$ on $0 < t < T$, the same steps give $c_n = iA/(\pi n)$ for every $n \ne 0$. The sawtooth has one jump in each period and the square wave has two, so both spectra fall as $1/n$, as @rem:stw-convergence says for a jump. What tells them apart is which harmonics are there. The square wave is the same after half a period with its sign changed, $x(t + T/2) = -x(t)$, and this removes every [even harmonic]{.idx key="harmonic!even"}.
 
 ::: figure fig:fou-square-saw {fig=m2-09-square-saw width=1}
 Two signals of period $T$ and their two-sided spectra $\lvert c_n\rvert/A$ for $-9 \le n \le 9$: (a) the square wave, (b) the sawtooth. Compare which bars are missing in each spectrum, and how fast the bars fall.

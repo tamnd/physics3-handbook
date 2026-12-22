@@ -2,7 +2,7 @@
 title: Impedance matching
 ---
 
-@sec:trw-reflection showed that a wave passes a join with no echo only when the two impedances are equal. Often we want the energy to go on: from a probe into the body, from a trumpet into the room, from a cable into an aerial. When the impedances differ, we can still help the wave across. **Impedance matching** is a change at the join that lets most of the power go on. This section shows three ways: a filler of nearly the right impedance, a layer a quarter of a wavelength thick, and a gradual change.
+Before an ultrasound scan the doctor spreads a gel on your skin. The gel is not a medicine. Without it the sound would hardly enter your body. A wave passes a join with no echo only when the two impedances are equal (@sec:trw-reflection). Often we want the energy to go on: from a probe into the body, from a trumpet into the room, from a cable into an aerial. When the impedances differ, we can still help the wave across. **Impedance matching** is a change at the join that lets most of the power go on. In this section we try three ways: a filler of nearly the right impedance, a layer a quarter of a wavelength thick, and a gradual change.
 
 ## Sound into the body
 

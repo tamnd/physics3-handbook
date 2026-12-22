@@ -2,7 +2,7 @@
 title: Rolling
 ---
 
-A wheel, a ball and a can on a slope do two things at once. The centre moves along the ground, and the body turns about the centre. In this section the two motions are tied together by one condition: the body does not slide on the ground. With this condition we can find the speed of a rolling body, the energy in its turn, and the order of the race of @fig:rolling-race-opening.
+Ride a bicycle through a puddle, and look at the track on the dry road behind you. The wet tyre leaves a clear print of its tread, not a smear. The bicycle moves at several metres per second, but the rubber that touches the road does not slide on it. This one condition ties the motion of the centre to the turn of the wheel. With it we can find the speed of a rolling body, the energy in its turn, and the order of the race of @fig:rolling-race-opening.
 
 ## Rolling without slipping
 
@@ -15,13 +15,13 @@ $$ v_\mathrm{cm} = \omega R , \qquad a_\mathrm{cm} = \alpha R . $$ {#eq:rolling-
 
 @eq:rolling-condition looks like @eq:v-omega-r, but it says something different. In @eq:v-omega-r the axis is fixed and $v$ is the speed of a point of the rim. Here the axis moves, and $v_\mathrm{cm}$ is the speed of the axis. A wheel that spins on ice, or a car that skids with its wheels locked, does not obey @eq:rolling-condition.
 
-The velocity of each point of a rolling body is the sum of two parts, as @fig:rolling-contact-point shows. The first part is the velocity $\mathbf{v}_\mathrm{cm}$ of the centre, the same for all points. The second part is the velocity of the turn about the centre: its size is $\omega r'$ at the distance $r'$ from the centre, and it is at right angles to the radius. At the bottom of the body the two parts are opposite, and they cancel: $v_\mathrm{cm} - \omega R = 0$. At the top they are in the same direction, and the speed is $2v_\mathrm{cm}$. The top of the wheel of a bicycle moves twice as fast as the bicycle, which is why the top spokes look blurred in a photo while the bottom spokes are sharp.
+The velocity of each point of a rolling body is the sum of two parts, as @fig:rolling-contact-point shows. One is the velocity $\mathbf{v}_\mathrm{cm}$ of the centre, the same for all points. The other is the velocity of the turn about the centre: its size is $\omega r'$ at the distance $r'$ from the centre, and it is at right angles to the radius. At the bottom of the body the two parts are opposite, and they cancel: $v_\mathrm{cm} - \omega R = 0$. At the top they are in the same direction, and the speed is $2v_\mathrm{cm}$. The top of the wheel of a bicycle moves twice as fast as the bicycle, which is why the top spokes look blurred in a photo while the bottom spokes are sharp.
 
 ::: figure fig:rolling-contact-point {fig=m1-08-rolling-contact-point width=1 interactive=rolling-contact-point}
 The velocities of four points of the rim of a rolling wheel. (a) The motion of the centre: all points move with $\mathbf{v}_\mathrm{cm}$. (b) The turn about the centre: each point of the rim moves with the speed $\omega R = v_\mathrm{cm}$ along the rim. (c) The sum: the contact point P is at rest, the top moves at $2v_\mathrm{cm}$, and each velocity is at right angles to the line from P.
 :::
 
-There is a shorter way to see the same result. At each instant, the body [turns about the contact point]{.idx key="contact point!of a rolling body"} P with the angular velocity $\omega$. Each point moves at right angles to the line from P, with the speed $\omega$ times its distance from P. The point P changes from instant to instant, but at each instant it is at rest.
+You can see the same result in a shorter way. At each instant, the body [turns about the contact point]{.idx key="contact point!of a rolling body"} P with the angular velocity $\omega$. Each point moves at right angles to the line from P, with the speed $\omega$ times its distance from P. The point P changes from instant to instant, but at each instant it is at rest.
 
 A point of the rim draws a curve called a [cycloid]{.idx}, shown in @fig:cycloid. Let $\phi = \omega t$ be the angle through which the wheel has turned since the point was at the bottom. The centre is then at $x = R\phi$, and the point is at
 $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
@@ -64,7 +64,7 @@ $$ a_\mathrm{cm} = \frac{g\sin\theta}{1 + I_\mathrm{cm}/MR^2} . $$ {#eq:rolling-
 Lean checks this derivation from the energy at each time. The body has the mass $M > 0$, the radius $R \neq 0$ and the moment of inertia $I_\mathrm{cm} \ge 0$. The distance $s$, the speed $v_\mathrm{cm}$ and the acceleration $a_\mathrm{cm}$ of its centre come from one motion along the slope. Lean assumes that $Mgs\sin\theta = \tfrac12 Mv_\mathrm{cm}^2 + \tfrac12 I_\mathrm{cm}(v_\mathrm{cm}/R)^2$ at each time. It shows that @eq:rolling-acceleration holds at each time where $v_\mathrm{cm} \neq 0$. This is the condition of the step above where we divide by $Mv_\mathrm{cm}$.
 :::
 
-The acceleration is constant, and it is smaller than the acceleration $g\sin\theta$ of a block that slides without friction. The mass and the radius drop out. Only the shape counts, through the ratio $I_\mathrm{cm}/MR^2$. A body with its mass near the axis rolls fast, and a body with its mass at the rim rolls slowly, as @fig:rolling-a-vs-shape shows. Of all round bodies, a thin ring is the slowest, with $a = \tfrac12 g\sin\theta$. A solid ball of lead and a solid ball of wood reach the bottom together, and a large ring and a small ring do too.
+The acceleration is constant, and it is smaller than the acceleration $g\sin\theta$ of a block that slides without friction. The mass and the radius drop out. Only the shape counts, through the ratio $I_\mathrm{cm}/MR^2$. A body with its mass near the axis rolls fast, and a body with its mass at the rim rolls slowly, as @fig:rolling-a-vs-shape shows. Of all bodies that roll on their rim, a thin ring is the slowest, with $a = \tfrac12 g\sin\theta$. A solid ball of lead and a solid ball of wood reach the bottom together, and a large ring and a small ring do too.
 
 ::: figure fig:rolling-a-vs-shape {fig=m1-08-rolling-a-vs-shape width=1 interactive=rolling-a-vs-shape}
 The acceleration of a body that rolls down a slope, as a fraction of $g\sin\theta$, against the ratio $I_\mathrm{cm}/MR^2$ of its shape. The four racers of the opening lie on the curve. A block that slides without friction is at the left end, at 1.
@@ -84,7 +84,7 @@ The speeds at the end are $v = at$: $\qty{1.56}{m/s}$ for the ball and $\qty{1.3
 
 ## The friction that rolling needs
 
-What makes the body turn faster as it rolls down? The weight acts at the centre and has no torque about it. The normal force points at the centre, so it has no torque about it either. The friction is the only force with a torque about the centre, so a body on a slope without friction cannot start to turn. The friction must point up the slope, so that its torque speeds up the turn.
+A ball that rolls down a slope turns faster and faster, so a torque must act on it. The weight acts at the centre and has no torque about it. The normal force points at the centre, so it has no torque about it either. Only the friction has a torque about the centre, so a body on a slope without friction cannot start to turn. For its torque to speed up the turn, the friction must point up the slope.
 
 The second law along the slope, @eq:cm-motion, gives $Mg\sin\theta - F_f = Ma_\mathrm{cm}$. With @eq:rolling-acceleration,
 $$ F_f = Mg\sin\theta - Ma_\mathrm{cm} = \frac{I_\mathrm{cm}/MR^2}{1 + I_\mathrm{cm}/MR^2}\,Mg\sin\theta . $$ {#eq:rolling-friction}

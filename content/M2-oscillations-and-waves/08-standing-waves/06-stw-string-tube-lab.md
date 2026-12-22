@@ -2,7 +2,7 @@
 title: "Lab: standing waves and the speed of sound"
 ---
 
-This lab tests the two main results of the chapter with kitchen things. In part one a [small speaker]{.idx key="speaker"} shakes a cord that a bottle of water pulls tight. At certain frequencies the cord swings in loops, and the frequencies give the speed of waves on the cord, which you compare with $\sqrt{F_\mathrm{T}/\mu}$ of Chapter 6. In part two a clear tube stands in a bucket of water, and a steady tone sounds at its mouth. At certain lengths of the air column the tube is loud, and the lengths give the speed of sound. You compare it with the speed that the formula of [Cramer]{.idx key="Cramer, Owen"} gives at the temperature of your room. The tables and the graphs of this lab show simulated readings, not a measurement.
+You can see a standing wave on a cord, and you can hear one in a tube. This lab tests the two main results of the chapter with kitchen things. In part one a [small speaker]{.idx key="speaker"} shakes a cord that a bottle of water pulls tight. At certain frequencies the cord swings in loops, and the frequencies give the speed of waves on the cord, which you compare with $\sqrt{F_\mathrm{T}/\mu}$ of Chapter 6. In part two a clear tube stands in a bucket of water, and a steady tone sounds at its mouth. At certain lengths of the air column the tube is loud, and the lengths give the speed of sound. You compare it with the speed that the formula of [Cramer]{.idx key="Cramer, Owen"} gives at the temperature of your room. The tables and the graphs of this lab show simulated readings, not a measurement.
 
 ## The cord and the tube {#sec:stw-lab-models}
 

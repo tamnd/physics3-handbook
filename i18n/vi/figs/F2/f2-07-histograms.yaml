@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-07-histograms.py in Vietnamese.
+'$\text{density}\;(\mathrm{mm^{-1}})$': '$\text{mật độ}\;(\mathrm{mm^{-1}})$'
+'(a)~the sum': '(a)~tổng'
+'(b)~the difference': '(b)~hiệu'
+'Two histograms on the same axis of error in mm, from -6 to 6, with one scale of density per mm from 0 to 0.75. (a) The sum: a wide, low histogram from about -4.5 to 4.5 mm, labelled s = 2.353 mm, with a dashed normal curve labelled u = 2.348 mm. (b) The difference: a narrow, tall peak within about 2 mm of zero, labelled s = 0.628 mm, with a dashed normal curve labelled u = 0.627 mm.': 'Hai biểu đồ tần suất trên cùng một trục sai số tính bằng mm, từ -6 đến 6, với cùng một thang mật độ trên mm từ 0 đến 0,75. (a) Tổng: một biểu đồ rộng và thấp từ khoảng -4,5 đến 4,5 mm, ghi s = 2,353 mm, với một đường cong chuẩn nét đứt ghi u = 2,348 mm. (b) Hiệu: một đỉnh hẹp và cao trong khoảng 2 mm quanh không, ghi s = 0,628 mm, với một đường cong chuẩn nét đứt ghi u = 0,627 mm.'

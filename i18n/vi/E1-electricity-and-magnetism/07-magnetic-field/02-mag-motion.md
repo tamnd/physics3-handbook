@@ -1,12 +1,12 @@
 ---
 title: Điện tích trong từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/02-mag-motion.md
-source_hash: "50a81c64"
+source_hash: "556f9747"
 translator: agent
 reviewed_by: ""
 ---
 
-Một từ trường không bao giờ làm thay đổi tốc độ của một điện tích (@der:mag-no-work). Nó chỉ làm quay vận tốc. Trong một từ trường đều, sự quay này như nhau tại mọi điểm của quỹ đạo, và quỹ đạo là một đường tròn hoặc một đường xoắn ốc. Mục này tìm kích thước của đường tròn và thời gian để đi hết một vòng. Sau đó mục này dùng chúng cho bốn cỗ máy: bộ lọc vận tốc, khối phổ kế, máy gia tốc cyclotron, và cái bẫy của Trái Đất tạo ra cực quang.
+Hãy buộc một hòn đá vào sợi dây rồi quay nó theo một đường tròn nằm ngang. Sợi dây kéo vuông góc với chuyển động, nên nó làm vận tốc đổi hướng mà không làm thay đổi tốc độ. Từ trường cũng làm như vậy với một điện tích chuyển động, không cần sợi dây nào (@der:mag-no-work). Trong một từ trường đều, vận tốc đổi hướng như nhau tại mọi điểm của quỹ đạo, và quỹ đạo là một đường tròn hoặc một đường xoắn ốc. Mục này tìm kích thước của đường tròn và thời gian để đi hết một vòng. Sau đó ta dùng chúng cho ba cỗ máy là bộ lọc vận tốc, khối phổ kế và máy gia tốc cyclotron, và cho cái bẫy từ của Trái Đất, nơi sinh ra cực quang.
 
 ## Đường tròn
 
@@ -22,7 +22,7 @@ Một điện tích dương trong một từ trường đều hướng vào tron
 
 Thời gian đi hết một vòng bằng chu vi của đường tròn chia cho tốc độ, $T = 2\pi r/v$. Với @eq:mag-radius, tốc độ bị triệt tiêu:
 $$ T = \frac{2\pi m}{|q|B} . $$ {#eq:mag-period}
-Đây là kết quả làm cho cyclotron hoạt động được. Một điện tích nhanh chuyển động trên một đường tròn lớn hơn, và quãng đường của nó dài hơn theo đúng tỉ lệ đó. Vì vậy mọi điện tích có cùng $q/m$ đều mất cùng một thời gian để đi hết một vòng, ở mọi tốc độ nhỏ so với tốc độ ánh sáng (@fig:mag-radius-speed).
+Có thể bạn nghĩ một điện tích nhanh sẽ đi hết vòng sớm hơn. Nhưng nó chuyển động trên một đường tròn lớn hơn, và quãng đường của nó dài hơn theo đúng tỉ lệ đó. Vì vậy mọi điện tích có cùng $q/m$ đều mất cùng một thời gian để đi hết một vòng, ở mọi tốc độ nhỏ so với tốc độ ánh sáng (@fig:mag-radius-speed). Nhờ kết quả này mà cyclotron hoạt động được.
 
 ::: definition def:mag-cyclotron-frequency (Tần số cyclotron)
 **Tần số cyclotron** của một điện tích $q$ có khối lượng $m$ trong một từ trường đều $B$ là số vòng quay trong một giây, $f_\mathrm{c} = 1/T$. Ở dạng tần số góc,
@@ -37,9 +37,9 @@ Ba proton rời điểm P theo cùng một hướng, với các tốc độ $v$,
 Các kết quả này trả lời các câu hỏi của @fig:mag-predict. Tốc độ của proton không thay đổi. Quỹ đạo của nó cong về phía trên trang giấy, như quy tắc bàn tay phải cho với $\mathbf{v}$ hướng sang phải và $\mathbf{B}$ hướng vào trong trang giấy. Proton có tốc độ gấp đôi chuyển động trên một đường tròn có bán kính gấp đôi, nên quỹ đạo của nó ít cong hơn. Cả hai đều mất cùng một thời gian để đi nửa đường tròn, $\pi m/(eB)$.
 
 ::: derivation der:mag-circle (Đường tròn là nghiệm của phương trình chuyển động)
-Lấy $\mathbf{B} = B\hat{\mathbf{z}}$ và một vận tốc trong mặt phẳng $xy$. Định luật II Newton $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = q\mathbf{v}\times\mathbf{B}$ có các thành phần
+Lấy $\mathbf{B} = B\hat{\mathbf{z}}$ và một vận tốc trong mặt phẳng $xy$. Định luật 2 Newton $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = q\mathbf{v}\times\mathbf{B}$ có các thành phần
 $$ \frac{\mathrm{d}v_x}{\mathrm{d}t} = \omega v_y , \qquad \frac{\mathrm{d}v_y}{\mathrm{d}t} = -\omega v_x , \qquad \frac{\mathrm{d}v_z}{\mathrm{d}t} = 0 , $$ {#eq:mag-motion-components}
-với $\omega = qB/m$. Thử $v_x = v\cos\omega t$ và $v_y = -v\sin\omega t$. Khi đó $\mathrm{d}v_x/\mathrm{d}t = -\omega v\sin\omega t = \omega v_y$ và $\mathrm{d}v_y/\mathrm{d}t = -\omega v\cos\omega t = -\omega v_x$, nên cả hai phương trình đều được thoả mãn. Đây là nghiệm có $\mathbf{v} = (v, 0, 0)$ tại $t = 0$, và một hệ phương trình tuyến tính loại này chỉ có một nghiệm với một điều kiện ban đầu cho trước (math3:N4, Chương 2). Lấy tích phân thêm một lần nữa, với điểm xuất phát tại $(0, r, 0)$:
+với $\omega = qB/m$. Thử $v_x = v\cos\omega t$ và $v_y = -v\sin\omega t$. Khi đó $\mathrm{d}v_x/\mathrm{d}t = -\omega v\sin\omega t = \omega v_y$ và $\mathrm{d}v_y/\mathrm{d}t = -\omega v\cos\omega t = -\omega v_x$, nên cả hai phương trình đều được thỏa mãn. Đây là nghiệm có $\mathbf{v} = (v, 0, 0)$ tại $t = 0$, và một hệ phương trình tuyến tính loại này chỉ có một nghiệm với một điều kiện ban đầu cho trước (math3:N4, Chương 2). Lấy tích phân thêm một lần nữa, với điểm xuất phát tại $(0, r, 0)$:
 $$ x = r\sin\omega t , \qquad y = r\cos\omega t , \qquad r = \frac{v}{\omega} = \frac{mv}{qB} . $$
 Điện tích chuyển động trên một đường tròn bán kính $mv/(qB)$ với tốc độ góc $\omega$. Với $q > 0$, nó quay từ $+y$ về phía $+x$, theo chiều kim đồng hồ khi bạn nhìn xuống từ đầu mũi tên của $\mathbf{B}$. Với $q < 0$, $\omega$ âm và nó quay theo chiều ngược lại.
 :::
@@ -107,7 +107,7 @@ Một **bộ lọc vận tốc** là một vùng có điện trường đều v�
 Một bộ lọc vận tốc. Giữa hai bản, điện trường $\mathbf{E}$ hướng về phía dưới trang giấy, và từ trường $\mathbf{B}$ hướng vào trong trang giấy. Trên một điện tích dương, các lực $q\mathbf{E}$ và $q\mathbf{v}\times\mathbf{B}$ ngược chiều nhau. Chúng triệt tiêu nhau khi $v = E/B$, và điện tích đi thẳng tới khe. Các điện tích nhanh hơn cong lên, các điện tích chậm hơn cong xuống.
 :::
 
-Đây là trường thứ hai mà [Thomson]{.idx key="Thomson, J. J."} đã dùng để tìm tốc độ của các tia âm cực của ông, điều đã cho @eq:efl-thomson. Một điện tích trong các trường vuông góc nhau với tốc độ khác $E/B$ thì không đi thẳng. Cho một điện tích dương bắt đầu từ trạng thái đứng yên. Điện trường làm nó chạy nhanh lên, từ trường làm nó quay, và nó lại dừng lại ở một chỗ cách đó không xa. Quỹ đạo của nó là một đường cycloid, đường cong do một điểm trên vành một bánh xe đang lăn vạch ra. Tính trung bình, nó chuyển động với tốc độ $E/B$ dọc theo $\mathbf{E}\times\mathbf{B}$, vuông góc với cả hai trường (@fig:mag-crossed-fields). Một điện tích âm trôi theo cùng chiều đó. Sự trôi này làm dịch chuyển plasma trong từ trường của Trái Đất và trong các máy nhiệt hạch. @exr:mag-boris tính sự trôi này.
+Đây là trường thứ hai mà [Thomson]{.idx key="Thomson, J. J."} đã dùng để tìm tốc độ của các tia âm cực, và nhờ đó có được @eq:efl-thomson. Một điện tích trong các trường vuông góc nhau với tốc độ khác $E/B$ thì không đi thẳng. Cho một điện tích dương bắt đầu từ trạng thái đứng yên. Điện trường làm nó chạy nhanh lên, từ trường làm nó quay, và nó lại dừng lại ở một chỗ cách đó không xa. Quỹ đạo của nó là một đường cycloid, đường cong do một điểm trên vành một bánh xe đang lăn vạch ra. Tính trung bình, nó chuyển động với tốc độ $E/B$ dọc theo $\mathbf{E}\times\mathbf{B}$, vuông góc với cả hai trường (@fig:mag-crossed-fields). Một điện tích âm trôi theo cùng chiều đó. Sự trôi này làm dịch chuyển plasma trong từ trường của Trái Đất và trong các máy nhiệt hạch. @exr:mag-boris tính sự trôi này.
 
 ::: figure fig:mag-crossed-fields {fig=e1-07-crossed-fields width=0.9}
 Các quỹ đạo trong các trường vuông góc nhau, được tính toán: $\mathbf{E}$ hướng về phía trên trang giấy, $\mathbf{B}$ hướng ra khỏi trang giấy. Một điện tích dương và một điện tích âm bắt đầu từ trạng thái đứng yên tại các chấm đen. Mỗi điện tích chuyển động trên một đường cycloid. Cả hai đều trôi sang phải, dọc theo $\mathbf{E}\times\mathbf{B}$, với tốc độ trung bình $E/B$. Ở đây điện tích âm có khối lượng nhỏ hơn, nên các vòm của nó nhỏ hơn.
@@ -150,7 +150,7 @@ $$ K = \frac{e^2B^2R^2}{2m} . $$ {#eq:mag-cyclotron-energy}
 Một máy gia tốc cyclotron nhìn từ trên xuống (không theo tỉ lệ). Từ trường $\mathbf{B}$ của một nam châm lớn hướng vào trong trang giấy. Một proton bắt đầu gần tâm, tại S. Nó nhận thêm năng lượng mỗi lần đi qua khe giữa hai chữ D, nơi điện áp xoay chiều $\Delta V$ tác dụng, và chuyển động trên những nửa đường tròn ngày càng lớn cho tới khi nó đi ra ở mép.
 :::
 
-Với proton, $B = \qty{1.5}{T}$ và $R = \qty{0.50}{m}$, ta có $f_\mathrm{c} = eB/(2\pi m_\mathrm{p}) = \qty{22.9}{MHz}$, một tần số vô tuyến, và @eq:mag-cyclotron-energy cho $K = e^2B^2R^2/(2m_\mathrm{p}) = \qty{26.9}{MeV}$. Với $\Delta V = \qty{50}{kV}$ trên khe, proton cần khoảng 270 vòng. Tốc độ cuối của nó, $eBR/m_\mathrm{p} = \qty{7.18e7}{m/s}$, bằng một phần tư tốc độ ánh sáng. Ở đó cyclotron chạm tới giới hạn của nó. Ở những tốc độ như vậy, chu kì bắt đầu tăng theo năng lượng (Tập R1), và proton mất đồng bộ với điện áp. Các máy về sau thay đổi tần số hoặc từ trường trong quá trình tăng tốc để giữ đồng bộ. Ngày nay các cyclotron tạo ra các đồng vị phóng xạ cho y học và các chùm proton để điều trị ung thư.
+Với proton, $B = \qty{1.5}{T}$ và $R = \qty{0.50}{m}$, ta có $f_\mathrm{c} = eB/(2\pi m_\mathrm{p}) = \qty{22.9}{MHz}$, một tần số vô tuyến, và @eq:mag-cyclotron-energy cho $K = e^2B^2R^2/(2m_\mathrm{p}) = \qty{26.9}{MeV}$. Với $\Delta V = \qty{50}{kV}$ trên khe, proton cần khoảng 270 vòng. Tốc độ cuối của nó, $eBR/m_\mathrm{p} = \qty{7.18e7}{m/s}$, bằng một phần tư tốc độ ánh sáng. Ở đó cyclotron đạt tới giới hạn của nó. Ở những tốc độ như vậy, chu kì bắt đầu tăng theo năng lượng (Tập R1), và proton mất đồng bộ với điện áp. Các máy về sau thay đổi tần số hoặc từ trường trong quá trình tăng tốc để giữ đồng bộ. Ngày nay các cyclotron tạo ra các đồng vị phóng xạ cho y học và các chùm proton để điều trị ung thư.
 
 ::: check chk:mag-motion
 1. Một electron và một proton chuyển động với cùng một tốc độ, vuông góc với cùng một từ trường. Hạt nào có đường tròn lớn hơn, và lớn hơn bao nhiêu lần? Hạt nào quay hết một vòng trong thời gian ngắn hơn?

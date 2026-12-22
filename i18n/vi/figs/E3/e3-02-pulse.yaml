@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-02-pulse.py in Vietnamese.
+'(a)~a step-index fibre': '(a)~sợi chiết suất bậc'
+'(b)~a pulse spreads': '(b)~xung bị giãn'
+'(c)~a graded fibre': '(c)~sợi chiết suất biến đổi'
+'in': 'vào'
+'out': 'ra'
+'time': 'thời gian'
+'power': 'công suất'
+'Three drawings. (a) A short piece of fibre in section, a darker core between two lighter bands of cladding. One ray runs straight along the axis. A second ray leaves the same point at the angle theta prime and zig-zags between the walls of the core, so its path is longer; the length L of the fibre is marked below. (b) A graph of power against time. A narrow tall pulse goes in; later a wider and lower pulse comes out, its width marked delta t. (c) A graded fibre: the core is shaded darkest on the axis and lighter outward in bands. Three rays follow smooth wave-like paths of different heights, and all of them cross the axis at the same points.': 'Ba hình vẽ. (a) Một đoạn sợi quang ngắn nhìn theo mặt cắt, lõi tô đậm hơn nằm giữa hai dải vỏ tô nhạt hơn. Một tia chạy thẳng dọc trục. Tia thứ hai rời cùng điểm đó dưới góc theta phẩy và đi zích zắc giữa hai thành của lõi, nên đường đi dài hơn; chiều dài L của sợi được đánh dấu ở dưới. (b) Đồ thị công suất theo thời gian. Một xung hẹp và cao đi vào; sau đó một xung rộng hơn và thấp hơn đi ra, độ rộng được đánh dấu delta t. (c) Sợi quang chiết suất biến đổi: lõi tô đậm nhất trên trục và nhạt dần ra ngoài theo từng dải. Ba tia đi theo các đường lượn sóng trơn có độ cao khác nhau, và tất cả cắt trục tại cùng các điểm.'

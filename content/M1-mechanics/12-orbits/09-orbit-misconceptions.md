@@ -2,14 +2,14 @@
 title: Misconceptions about orbits
 ---
 
-Orbits are far from daily life, and the pictures that people use for them come from films, from school drawings and from the ground under their feet. Each box below names an idea that many readers bring to this chapter, says why it seems right and why it fails, and points to the place where the text settles it.
+You have never thrown a ball that did not come down. So your pictures of orbits come from films, from school drawings and from what you know of motion on the ground. Some of these pictures mislead. Each box below names one such idea and says why it seems right and why it fails. It also points to the place where the text settles it.
 
 ::: misconception mis:orbit-needs-push (A satellite needs an engine to keep going)
 *The idea.* "A satellite must push itself along its orbit, or it slows down and falls."
 
 *Why it seems right.* On the ground every moving thing stops unless something pushes it, because friction and the air take away its motion.
 
-*The physics.* No force is needed along the motion. With no force a body moves on a straight line at a constant speed. Above the air, gravity is the only force on a satellite, and it points at the centre of the Earth, at right angles to the motion on a circle. So it bends the path and does not change the speed. The satellite falls all the time, and the ground curves away under it as fast as it falls. This is the circular orbit of @sec:circular-orbits. An engine is needed only to replace what the thin air takes away, as for the station of @sec:iss.
+*The physics.* No force is needed along the motion. With no force a body moves on a straight line at a constant speed. Above the air, gravity is the only force on a satellite, and it points at the centre of the Earth, at right angles to the motion on a circle. So it bends the path and does not change the speed. The satellite falls all the time, and the ground curves away under it as fast as it falls. This is the circular orbit of @sec:circular-orbits. The satellite needs an engine only to replace what the thin air takes away, as for the station of @sec:iss.
 :::
 
 ::: misconception mis:orbit-weightless (There is no gravity on the space station)

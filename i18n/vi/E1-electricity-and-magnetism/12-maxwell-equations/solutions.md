@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: answer chk:mxw-c-lab
 1. $\tfrac12\sqrt{6^2 + 2^2}$ phần trăm $= 3{,}2$ phần trăm.
 2. $c_\text{lab}$ tỉ lệ với $\varepsilon_0^{-1/2}$, nên nó nhỏ đi theo hệ số $1{,}10^{-1/2} = 0{,}953$: thấp khoảng 5 phần trăm, bằng một nửa sai số của $\varepsilon_0$.
-3. Hai sai số đến từ hai bài thực hành tách biệt, nên chúng độc lập. Mỗi sai số có thể mang dấu bất kì, và chúng triệt tiêu một phần cũng thường xuyên như khi cộng dồn. Phương sai của tổng các sai số độc lập bằng tổng các phương sai của chúng.
+3. Hai sai số thuộc về hai bài thực hành tách biệt, nên chúng độc lập. Mỗi sai số có thể mang dấu bất kì, và chúng triệt tiêu một phần cũng thường xuyên như khi cộng dồn. Phương sai của tổng các sai số độc lập bằng tổng các phương sai của chúng.
 :::
 
 ## Bài tập
@@ -208,5 +208,5 @@ $$ E = \frac{q}{4\pi\kappa\varepsilon_0 r^2} = \frac{\qty{1.0e-9}{C}}{4\pi \time
 :::
 
 ::: hint exr:mxw-wk-galvanometer
-$\tau = A\varphi$, nên mọi giá trị của $E/\tau$ tỉ lệ với $1/A$, và cùng một hệ số làm thay đổi cả năm lần đo. Sai số chuẩn đến từ hiệu giữa các lần đo, mà một hệ số chung không làm thay đổi. Hãy tìm các số khác đi vào mỗi lần đo một lần: phần điện tích mà quả cầu lớn nhận, và hằng số của cân xoắn.
+$\tau = A\varphi$, nên mọi giá trị của $E/\tau$ tỉ lệ với $1/A$, và cùng một hệ số làm thay đổi cả năm lần đo. Sai số chuẩn được tính từ độ lệch giữa các lần đo, mà một hệ số chung không làm thay đổi. Hãy tìm các số khác đi vào mỗi lần đo một lần: phần điện tích mà quả cầu lớn nhận, và hằng số của cân xoắn.
 :::

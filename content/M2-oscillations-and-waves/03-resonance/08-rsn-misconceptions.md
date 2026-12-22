@@ -21,5 +21,5 @@ The wind on 7 November 1940 was steady, about $\qty{70}{km/h}$, and the vortices
 :::
 
 ::: misconception mis:rsn-sharp-fast (A sharp resonance answers fast)
-A sharp resonance is a slow one. The width and the time to respond are tied by @eq:rsn-width-time, $\Delta f\,\tau = 1/2\pi$ (@sec:rsn-transients). The model glass of the lab, with $f_0 = \qty{810}{Hz}$ and $Q = 900$, needs $2Q/\omega_0 = \qty{0.35}{s}$ to build its ring to 63 percent. A tower with $f_0 = \qty{0.15}{Hz}$ and $Q = 50$ needs $2Q/\omega_0 = 100/(2\pi\times\qty{0.15}{Hz}) = \qty{106}{s}$, so a single gust cannot make it sway far. A narrow resonance is selective, but it pays for that with patience.
+A sharp resonance is a slow one. The width and the time to respond are tied by @eq:rsn-width-time, $\Delta f\,\tau = 1/2\pi$ (@sec:rsn-transients). The model glass of the lab, with $f_0 = \qty{810}{Hz}$ and $Q = 900$, needs $2Q/\omega_0 = \qty{0.35}{s}$ to build its ring to 63 percent. A tower with $f_0 = \qty{0.15}{Hz}$ and $Q = 50$ needs $2Q/\omega_0 = 100/(2\pi\times\qty{0.15}{Hz}) = \qty{106}{s}$, so a single gust cannot make it sway far. A narrow resonance is selective, and the price is a slow response.
 :::

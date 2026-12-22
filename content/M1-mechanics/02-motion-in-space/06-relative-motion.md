@@ -36,10 +36,10 @@ Read $\mathbf{v}_\mathrm{BA}$ as "B relative to A". @eq:relative-velocity is @eq
 
 ## A boat across a river {#sec:boat-river}
 
-A boat on a river moves relative to the water, and the water moves relative to the ground. The velocity of the boat relative to the ground is the sum of the two.
+Point a boat straight at the far bank and row, and you land downstream of the place you aimed at. The boat moves relative to the water, and the water moves relative to the ground. The velocity of the boat relative to the ground is the sum of the two.
 
 ::: example ex:boat-river (The heading of a boat across a river)
-A river is $d = \qty{60}{m}$ wide, and its water flows at $u = \qty{1.5}{m/s}$, the same at all points. A boat moves at $v' = \qty{2.5}{m/s}$ relative to the water. In which direction must the boat head to cross the river at right angles to the banks? How long does it take?
+A river is $d = \qty{60}{m}$ wide, and its water flows at $u = \qty{1.5}{m/s}$, the same at all points. A boat moves at $v' = \qty{2.5}{m/s}$ relative to the water. In which direction must the boat head to cross the river at right angles to the banks, and how long does it take?
 
 *Estimate.* The boat must head a little upstream, so its speed across is a little less than $\qty{2.5}{m/s}$. The crossing takes a little more than $d/v' = \qty{24}{s}$.
 
@@ -96,7 +96,7 @@ If the frame S' moves at a constant velocity relative to the frame S, then a bod
 The two frames share one time, by @eq:galilean-transformation. Differentiate @eq:velocity-transformation with respect to it. The derivative of the constant $\mathbf{v}_0$ is zero, so $\mathbf{a}' = \dot{\mathbf{v}}' = \dot{\mathbf{v}} = \mathbf{a}$.
 :::
 
-A passenger in a train that moves at a constant velocity holds a ball at rest and lets it go. In the frame of the train the ball starts at rest and falls straight down with the acceleration $\mathbf{g}$. It lands on the floor under the hand. In the frame of the ground the ball starts with the velocity of the train, horizontal. It is a projectile launched horizontally, as in @sec:projectiles, and its path is a parabola. @fig:galilean-frames shows the two views. The two observers do not agree on the velocity or on the path. They agree on the acceleration $\mathbf{g}$, on the time of the fall, $\sqrt{2h/g}$ for a fall through the height $h$, and on the point of the floor where the ball lands. The horizontal ball and the dropped ball of @fig:opening-two-balls are the same experiment seen from two frames.
+A passenger in a train that moves at a constant velocity holds a ball at rest and lets it go. In the frame of the train the ball starts at rest and falls straight down with the acceleration $\mathbf{g}$. It lands on the floor under the hand. In the frame of the ground the ball starts with the velocity of the train, horizontal. It is a projectile launched horizontally, as in @sec:projectiles, and its path is a parabola. @fig:galilean-frames shows the two views. The two observers do not agree on the velocity or on the path. They agree on the acceleration $\mathbf{g}$ and on the point of the floor where the ball lands. They also agree on the time of the fall, $\sqrt{2h/g}$ for a fall through the height $h$. This is also the secret of @fig:opening-two-balls: the thrown ball and the dropped ball are the same experiment seen from two frames.
 
 ::: figure fig:galilean-frames {fig=m1-02-galilean-frames interactive=galilean-frames width=1}
 A ball dropped from a height of $\qty{1.25}{m}$ in a train that moves at $\qty{3.0}{m/s}$, with its position every $\qty{0.1}{s}$. Left: in the frame of the train it falls straight down. Right: in the frame of the ground it moves on a parabola, and the train moves with it. In both frames the ball lands under the hand, after $\qty{0.50}{s}$. In the moving figure you set the speed of the train.

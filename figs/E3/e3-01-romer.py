@@ -29,7 +29,7 @@ def romer(c):
     c.circle((R_J, 0.0), 0.32, color="muted", width=style.CONSTR, dash="dashed")
     c.region([(R_J, 0.11), (R_J + 0.9, 0.09), (R_J + 0.9, -0.09), (R_J, -0.11)], color="muted", k=0.5)
     c.point((R_J + 0.32, 0.0), r=1.6)
-    c.text((R_J, 0.32), "Jupiter and Io", pos="above")
+    c.text((R_J - 0.12, 0.34), "Jupiter and Io", pos="above left")
     c.text((R_J + 0.85, -0.09), "shadow", pos="below")
     for x, name in ((1.0, "E1"), (-1.0, "E2")):
         c.point((x, 0.0), name, pos="above left" if x > 0 else "above left")
