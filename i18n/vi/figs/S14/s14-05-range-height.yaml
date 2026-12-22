@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-05-range-height.py in Vietnamese.
+'$1.0\,\mathrm{m/s}$': '$1{,}0\,\mathrm{m/s}$'
+'$1.5\,\mathrm{m/s}$': '$1{,}5\,\mathrm{m/s}$'
+'$2.0\,\mathrm{m/s}$': '$2{,}0\,\mathrm{m/s}$'
+'A graph of the range R in metres, from 0 to 1, against the height h in metres, from 0 to 1.2. Three curves start at the origin, rise steeply and then more slowly, marked 1.0 m/s, 1.5 m/s and 2.0 m/s from the lowest to the highest. A dot on the middle curve at h = 0.8 m and R of about 0.6 m has dashed lines to both axes.': 'Đồ thị của tầm xa R tính bằng mét, từ 0 đến 1, theo độ cao h tính bằng mét, từ 0 đến 1,2. Ba đường cong bắt đầu ở gốc, đi lên dốc rồi chậm dần, ghi 1,0 m/s, 1,5 m/s và 2,0 m/s từ thấp nhất đến cao nhất. Một chấm trên đường cong giữa ở h = 0,8 m và R khoảng 0,6 m có các đường nét đứt nối đến hai trục.'

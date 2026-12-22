@@ -20,7 +20,7 @@ The formulas of relativity are in the design of every accelerator. A linear acce
 
 ## Other books
 
-Krane derives the relativistic momentum and energy at the start of his modern physics, with Bertozzi's data and the triangle of $E$, $pc$ and $mc^2$ [@krane2019]. Eisberg and Resnick put the energy-momentum relation in an appendix and use it in each chapter [@eisberg1985]. French's mechanics, written at MIT in the same years as the experiment, puts each law of motion next to the experiments behind it and discusses Bertozzi's measurement of the limit of the speed [@french1971].
+Krane derives the relativistic momentum and energy at the start of his modern physics, with Bertozzi's data and the triangle of $E$, $pc$ and $mc^2$ [@krane2019]. Eisberg and Resnick put the energy-momentum relation in an appendix and use it in each chapter [@eisberg1985]. French's mechanics, written at MIT in the same years as the experiment, puts each law of motion next to the experiments behind it and discusses Bertozzi's measurement of the limit of the speed [@french1971]. Okun explains why physicists today use only one mass $m$, the same at all speeds, and not a mass that grows with the speed [@okun1989].
 
 ## Talk about it
 

@@ -119,18 +119,36 @@
     en: [black bodies]
   home: Q1/03-heat-radiation/01-bbr-black-body
   prerequisites: [cavity-radiation]
+- id: absorptance
+  term:
+    en: absorptance
+    vi: hệ số hấp thụ
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: []
 - id: kirchhoffs-law-of-radiation
   term:
     en: "Kirchhoff's law of thermal radiation"
     vi: định luật Kirchhoff về bức xạ nhiệt
   home: Q1/03-heat-radiation/01-bbr-black-body
   prerequisites: [blackbody]
+- id: emissivity
+  term:
+    en: emissivity
+    vi: hệ số phát xạ
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [absorptance, kirchhoffs-law-of-radiation]
 - id: spectral-radiance
   term:
     en: spectral radiance
     vi: độ chói phổ
   home: Q1/03-heat-radiation/01-bbr-black-body
   prerequisites: [blackbody]
+- id: radiant-exitance
+  term:
+    en: exitance
+    vi: độ trưng
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [spectral-radiance]
 - id: stefan-boltzmann-law
   term:
     en: Stefan-Boltzmann law

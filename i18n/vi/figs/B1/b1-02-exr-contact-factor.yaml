@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-02-exr-contact-factor.py in Vietnamese.
+'exact': 'chính xác'
+'first order': 'bậc một'
+? 'A graph of the ratio of the contact time to the half period, from 1 to 2, against n, the peak force per weight, from 2 to 10. A solid curve starts at 2 at n equal to 2, falls steeply and then slowly, and reaches about 1.07 at n equal to 10. A dashed curve starts lower, near 1.64 at n equal to 2, and joins the solid curve from n near 4 on. A dashed level line marks 1.'
+: 'Một đồ thị của tỉ số giữa thời gian tiếp xúc và nửa chu kì, từ 1 tới 2, theo n, lực đỉnh trên trọng lượng, từ 2 tới 10. Một đường liền bắt đầu ở 2 khi n bằng 2, đi xuống dốc rồi chậm dần, và đạt khoảng 1,07 khi n bằng 10. Một đường nét đứt bắt đầu thấp hơn, gần 1,64 khi n bằng 2, và nhập vào đường liền từ khi n gần 4 trở đi. Một đường nằm ngang nét đứt đánh dấu 1.'

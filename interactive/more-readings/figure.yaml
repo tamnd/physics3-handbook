@@ -1,0 +1,50 @@
+# F2, chapter 3, fig:rep-opening. Hand timings of one swing of a pendulum, simulated readings: the twenty timings of
+# the text first, then timings from a seeded generator in figure.js, each the period T = 1.7952 s plus the difference
+# of two click errors of 0.05 s, rounded to 0.01 s. The reader sets the number n of timings. The spread of the
+# timings, s, stays near 0.07 s, while the mean settles and its uncertainty s/sqrt(n) falls (eq:rep-s,
+# eq:rep-standard-error). At the start, n = 20, the dot plot is panel (a) of the still picture
+# figs/F2/f2-03-opening.py.
+inputs:
+  - key: n
+    label:
+      en: "Number of timings, <var>n</var>"
+      vi: "Số lần bấm giờ, <var>n</var>"
+    min: 2
+    max: 500
+    step: 1
+    start: 20
+readout:
+  - key: mean
+    label:
+      en: "mean <var>q</var>̄"
+      vi: "trung bình <var>q</var>̄"
+    unit: "s"
+    digits: 4
+  - key: s
+    label: "<var>s</var>(<var>q</var><sub>k</sub>)"
+    unit: "s"
+    digits: 4
+  - key: sem
+    label: "<var>s</var>(<var>q</var>̄)"
+    unit: "s"
+    digits: 4
+say:
+  more:
+    en: "The {n} timings have the mean {mean} s. A single timing scatters by s = {s} s, and the mean by s/√n = {sem} s."
+    vi: "{n} lần bấm giờ có trung bình {mean} s. Một lần bấm giờ tản mát cỡ s = {s} s, còn trung bình cỡ s/√n = {sem} s."
+checks:
+  # the start: the twenty timings of the text, mean 1.7965 s, s = 0.0727 s, s(mean) = 0.0163 s
+  - in: {}
+    out: {n: 20, mean: 1.7965, s: 0.0727124835441473, sem: 0.01625900560175482, say: more}
+  # the first ten (ex:rep-ten-timings): mean 1.774 s, s = 0.0792 s, s(mean) = 0.0250 s
+  - in: {n: 10}
+    out: {mean: 1.774, s: 0.07919034733546196, sem: 0.025042186627990588}
+  # two timings, 1.76 s and 1.74 s (exr:rep-two-readings): s = 0.014 s, s(mean) = 0.010 s
+  - in: {n: 2}
+    out: {mean: 1.75, s: 0.01414213562373097, sem: 0.010000000000000012}
+  # a hundred timings: s stays near 0.07 s, s(mean) falls to 0.0070 s
+  - in: {n: 100}
+    out: {mean: 1.8016, s: 0.07003202730526119, sem: 0.007003202730526119}
+  # five hundred timings: the mean is within 0.0001 s of T, s(mean) = 0.0032 s
+  - in: {n: 500}
+    out: {mean: 1.79526, s: 0.07171903261532855, sem: 0.0032073726441679833}

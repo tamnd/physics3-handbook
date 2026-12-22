@@ -1,0 +1,11 @@
+quantity,value,unit,source
+frames_release_to_impact,36,frames,"Apollo 15 Lunar Surface Journal, The Hammer and the Feather: Joonas Helminen stepped through the MPEG clip a15v_1672206.mpg"
+frame_rate_per_s,30,1/s,"the same passage; the clip a15v_1672206.mpg has 30 frames per second (read by fetch.py when ffprobe is present)"
+hammer_length_m,0.39,m,"the same passage: the known length of the hammer, 39 cm"
+release_height_hammer_lengths,2.9,1,"the same passage: measured on the image, 2.9 hammer lengths or 113 cm"
+release_height_estimate_by_posture_m,1.20,m,"the same passage: Helminen's estimate from the posture, 120 cm"
+hammer_mass_kg,1.32,kg,"Apollo 15 Preliminary Science Report, as the Journal quotes it: a 1.32-kg aluminum geological hammer"
+report_height_m,1.6,m,"the same report: released from approximately 1.6 m, which the Journal says is in error"
+report_feather_mass_kg,0.03,kg,"the same report: a 0.03-kg falcon feather, which the Journal says is much too large"
+similar_feather_mass_g,1.19,g,"the Journal (Andrea Sondag): a primary flight feather of a female gyrfalcon that fits the Apollo 15 feather best, 31.5 cm long"
+mission_time_start_of_clip,167:22:06,h:min:s,"the Journal: the time of the mission (ground elapsed time) at the start of the clip"

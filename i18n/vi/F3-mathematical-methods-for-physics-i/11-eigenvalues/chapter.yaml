@@ -1,0 +1,11 @@
+source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/chapter.yaml
+source_hash: "eeed0f4a"
+translator: agent
+reviewed_by: ""
+title: Trị riêng
+budget: 32  # the plan; part 2 sets it by the draft build of phb
+concepts: [mode-shape, zero-mode, principal-axes-of-inertia]
+figures: [f3-11-opening, f3-11-predict, f3-11-sheet, f3-11-turn-or-stay, f3-11-char-poly, f3-11-carts, f3-11-cart-modes, f3-11-pendulums, f3-11-beat, f3-11-ellipse, f3-11-mode-split, f3-11-not-symmetric, f3-11-tower-model, f3-11-tower-cubic, f3-11-mass-ratio, f3-11-co2-modes, f3-11-co2-data, f3-11-plate-axes, f3-11-checks, f3-11-exr-shear, f3-11-exr-rotation-3d, f3-11-exr-three-masses, f3-11-exr-unequal-carts, f3-11-exr-two-floor, f3-11-exr-plate-square]
+sims: [chain]
+data: [co2-vibrations]
+sources: [strang2016, boas2006, riley2006, trefethen1997, french1971waves, rayleigh1877, herzberg1945, cccbdb2022, nielsen1938, hawkins1975, jacobi1846]

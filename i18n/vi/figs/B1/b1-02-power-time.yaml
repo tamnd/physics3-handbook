@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-02-power-time.py in Vietnamese.
+'mean': 'trung bình'
+'bottom': 'đáy'
+'take-off': 'rời đất'
+? 'A graph of the power in kilowatts, from minus 2 to 5, against the time in seconds, from 0.4 to 1.1. The curve starts at zero, falls below zero, levels off near 0.74 seconds, then falls to a minimum of minus 1.31 kilowatts near 0.80 seconds. It crosses zero at the bottom of the dip, at 0.865 seconds, rises to a peak of 4.49 kilowatts near 1.05 seconds and falls fast to zero at take-off at 1.1 seconds. A dashed horizontal line at 2.34 kilowatts runs from the bottom of the dip to take-off and is labelled mean.'
+: 'Một đồ thị của công suất tính bằng kilôoát, từ trừ 2 tới 5, theo thời gian tính bằng giây, từ 0,4 tới 1,1. Đường cong bắt đầu ở không, giảm xuống dưới không, đi ngang gần 0,74 giây, rồi giảm tới cực tiểu trừ 1,31 kilôoát gần 0,80 giây. Nó cắt không ở đáy của pha nhún, ở 0,865 giây, tăng tới một đỉnh 4,49 kilôoát gần 1,05 giây và giảm nhanh về không lúc rời đất ở 1,1 giây. Một đường nằm ngang nét đứt ở 2,34 kilôoát chạy từ đáy của pha nhún tới lúc rời đất và được ghi trung bình.'
