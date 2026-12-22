@@ -4171,6 +4171,26 @@ entries:
     home: B1
     source: Vietnamese vehicle standards
     note: the distance between the contact points of the front and the back wheel
+  - en: self-stability
+    vi: tự ổn định
+    home: B1
+    source: translation of the English term
+    note: a bicycle with no rider whose small lean or steer dies out by itself
+  - en: weave
+    vi: dao động lắc
+    home: B1
+    source: translation of the English term
+    note: the swing of the lean and the steer together of a moving bicycle; the dynamics literature often keeps the English word
+  - en: capsize
+    vi: lật nghiêng
+    home: B1
+    source: translation of the English term
+    note: the slow fall to one side of a bicycle above the capsize speed
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: B1
+    source: university textbooks
+    note: here the rate of a motion of the linear equations of the bicycle
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1

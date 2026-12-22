@@ -30,6 +30,18 @@ title: Solutions
 3. The vertical force of the ground on the leaning front wheel has a part at right angles to the wheel, out from the lean. It acts at the contact point, the normal trail behind the steering axis. So it turns the front of the wheel to the left, into the lean.
 :::
 
+::: answer chk:bik-self-stability
+1. $T_\mathrm{w} = 2\pi/\qty{5.877}{s^{-1}} = \qty{1.07}{s}$.
+2. The motion falls as $e^{-0.323t}$, so it reaches $1/e$ after $1/\qty{0.323}{s^{-1}} = \qty{3.10}{s}$.
+3. The wheel of a still bicycle does not spin, so it has no angular momentum. Even a spinning wheel would only turn the handlebars into the lean, and a turn of the handlebars gives no sideways force at $v = 0$.
+:::
+
+::: answer chk:bik-power-and-braking
+1. $v = \qty{2.778}{m/s}$, so $F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{7.716}{m^2/s^2} = \qty{1.85}{N}$. Then $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{2.778}{m/s} = \qty{16.0}{W}$, and the drag takes $1.85/5.77 = 0.32$ of it.
+2. The rolling part $C_\mathrm{rr}\,m\const{g}v$ doubles. The drag part stays the same, so the tandem loses more at low speed than at high speed.
+3. $a_\mathrm{max} = \const{g} \times \qty{0.4}{m}/\qty{0.7}{m} = \qty{5.61}{m/s^2}$.
+:::
+
 ## Problems
 
 ::: answer exr:bik-tall-bike
@@ -171,4 +183,104 @@ and the offset appears only in $-d/\sin\theta$, so $\mathrm{d}c/\mathrm{d}d = -1
 (b) $\tau = \qty{314}{N} \times \qty{0.0694}{m} \times \sin 5° = \qty{1.90}{N m}$. The ratio to the straight fork is $1.90/1.49 = 1.28$, the ratio of the normal trails.
 
 (c) When the bicycle leans, the front wheel turns into the lean with more torque, so the steering feels heavier. To steer against the lean, as in a countersteer, the rider must push harder on the bar. The real bend also changes the head angle a little, which we left out.
+:::
+
+::: answer exr:bik-weave-6
+(a) $\qty{1.07}{s}$ and $\qty{6.41}{m}$. (b) $\qty{1.51}{s}$. (c) $\qty{6.73}{s}$, against $\qty{0.441}{s}$ for the still bicycle, about 15 times slower.
+:::
+
+::: solution exr:bik-weave-6
+(a) The imaginary part is the angular frequency, so $T_\mathrm{w} = 2\pi/\qty{5.877}{s^{-1}} = \qty{1.069}{s}$. In this time the bicycle rolls $\qty{6.0}{m/s} \times \qty{1.069}{s} = \qty{6.41}{m}$.
+
+(b) The size of the swing goes as $e^{-1.526t}$. It falls to one tenth when $1.526t = \ln 10 = 2.303$, at $t = \qty{1.51}{s}$, less than two swings.
+
+(c) A small lean grows as $e^{0.103t}$ and doubles at $t = \ln 2/\qty{0.103}{s^{-1}} = \qty{6.73}{s}$. The still bicycle has $T_\mathrm{f} = \sqrt{\qty{1.1}{m}/\const{g}} = \qty{0.335}{s}$, so its lean doubles in $\qty{0.335}{s} \times \operatorname{arcosh} 2 = \qty{0.335}{s} \times 1.317 = \qty{0.441}{s}$. The ratio is $6.73/0.441 = 15$. Above the capsize speed the bicycle still falls, but so slowly that a rider corrects it with a small steer.
+:::
+
+::: answer exr:bik-still-eigen
+(a) See the solution. (b) $h = \qty{1.00}{m}$. (c) $\qty{3.38}{s^{-1}}$. The mass of the bicycle is spread out, and the front of the bicycle turns while it falls.
+:::
+
+::: solution exr:bik-still-eigen
+(a) With $\phi = \phi_0 e^{\lambda t}$, $\ddot\phi = \lambda^2\phi$. @eq:bik-fall then gives $\lambda^2\phi = (\const{g}/h)\phi$, so $\lambda^2 = \const{g}/h$ and $\lambda = \pm\sqrt{\const{g}/h} = \pm 1/T_\mathrm{f}$. The plus sign is the fall, and the minus sign is a motion that dies out.
+
+(b) $h = \const{g}/\lambda^2 = \qty{9.81}{m/s^2}/(\qty{3.13}{s^{-1}})^2 = \qty{1.00}{m}$.
+
+(c) $\sqrt{\const{g}/\qty{0.861}{m}} = \qty{3.38}{s^{-1}}$, larger than $\qty{3.13}{s^{-1}}$. First, the mass is spread out, so the moment of inertia about the contact line is more than $mh^2$, as in @exr:bik-spread-mass. Second, the front of the benchmark bicycle turns about the steering axis while it falls, so the bicycle is not one rigid body. Both make the fall slower than that of a point mass.
+:::
+
+::: answer exr:bik-gyro-child
+(a) $I \approx \qty{0.032}{kg\,m^2}$, $L = \qty{0.48}{kg\,m^2/s}$. (b) $\qty{0.096}{N m}$, about 8 times less than $\qty{0.8}{N m}$. (c) The gyroscope is not needed to ride.
+:::
+
+::: solution exr:bik-gyro-child
+(a) With the mass near the rim, $I \approx mr^2 = \qty{0.8}{kg} \times (\qty{0.20}{m})^2 = \qty{0.032}{kg\,m^2}$. The wheel spins at $v/r = (\qty{3}{m/s})/(\qty{0.20}{m}) = \qty{15}{rad/s}$, so $L = \qty{0.032}{kg\,m^2} \times \qty{15}{rad/s} = \qty{0.48}{kg\,m^2/s}$.
+
+(b) $L\dot\phi = \qty{0.48}{kg\,m^2/s} \times \qty{0.2}{rad/s} = \qty{0.096}{N m}$. The ratio is $0.8/0.096 = 8.3$.
+
+(c) A small wheel at a low speed gives almost no gyroscopic torque, but children still keep their balance. They steer the contacts back under the centre of mass, as in @sec:bik-balance-by-steering. So the gyroscope helps a little, but a bicycle can be ridden without it.
+:::
+
+::: answer exr:bik-tuck
+(a) $\qty{200.1}{W}$. (b) $\qty{34.8}{km/h}$. (c) 9.4 percent.
+:::
+
+::: solution exr:bik-tuck
+(a) $v = \qty{8.833}{m/s}$, so $F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{78.03}{m^2/s^2} = \qty{18.73}{N}$. Then $P = (\qty{3.92}{N} + \qty{18.73}{N}) \times \qty{8.833}{m/s} = \qty{200.1}{W}$.
+
+(b) In the crouch, $\tfrac12 C_\mathrm{D}A\rho = \qty{0.18}{kg/m}$. At $\qty{34.7}{km/h}$, $v = \qty{9.639}{m/s}$, $F_\mathrm{D} = \qty{16.72}{N}$ and $P = \qty{199.0}{W}$. At $\qty{34.8}{km/h}$, $v = \qty{9.667}{m/s}$, $F_\mathrm{D} = \qty{16.82}{N}$ and $P = \qty{200.5}{W}$. So the speed is $\qty{34.8}{km/h}$ to three figures.
+
+(c) $34.8/31.8 = 1.094$, so the crouch gives 9.4 percent more speed for the same push. To get this gain by pushing harder, @eq:bik-power needs about $\qty{255}{W}$.
+:::
+
+::: answer exr:bik-hill
+(a) $\qty{31.39}{N}$. (b) $\qty{164.5}{W}$. (c) $0.795$, about four fifths.
+:::
+
+::: solution exr:bik-hill
+(a) The slope has $\sin\theta = 4/100 = 0.04$, so the part of the weight along the road is $m\const{g}\sin\theta = \qty{80}{kg} \times \const{g} \times 0.04 = \qty{31.39}{N}$.
+
+(b) $v = \qty{15}{km/h} = \qty{4.167}{m/s}$, and the drag is $\tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{17.36}{m^2/s^2} = \qty{4.17}{N}$. The rider pushes against all three forces:
+$$ P = (\qty{3.92}{N} + \qty{4.17}{N} + \qty{31.39}{N}) \times \qty{4.167}{m/s} = \qty{164.5}{W} . $$
+
+(c) The lift takes $31.39/39.48 = 0.795$ of the power. On a climb the air hardly matters, and the mass of the rider and the bicycle counts most.
+:::
+
+::: answer exr:bik-headwind
+(a) $\qty{233.0}{W}$ out, $\qty{40.1}{W}$ back. (b) $\qty{136.6}{W}$, 27 percent more than in still air. (c) The drag grows as the square of the air speed.
+:::
+
+::: solution exr:bik-headwind
+(a) Out, the air speed is $\qty{25}{km/h} + \qty{15}{km/h} = \qty{40}{km/h} = \qty{11.11}{m/s}$, so $F_\mathrm{D} = \qty{0.24}{kg/m} \times \qty{123.5}{m^2/s^2} = \qty{29.63}{N}$. The rider still moves at $\qty{6.944}{m/s}$ over the road, so $P = (\qty{3.92}{N} + \qty{29.63}{N}) \times \qty{6.944}{m/s} = \qty{233.0}{W}$. Back, the air speed is $\qty{10}{km/h} = \qty{2.778}{m/s}$, so $F_\mathrm{D} = \qty{1.85}{N}$ and $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{6.944}{m/s} = \qty{40.1}{W}$.
+
+(b) With equal times, the mean power is $(\qty{233.0}{W} + \qty{40.1}{W})/2 = \qty{136.6}{W}$. This is $136.6/107.6 = 1.27$ times the power in still air.
+
+(c) The drag goes as the square of the air speed. The wind adds $\qty{15}{km/h}$ on the way out and takes off $\qty{15}{km/h}$ on the way back, and $40^2 - 25^2 = 975$ is more than $25^2 - 10^2 = 525$. So a wind that blows both ways always costs the rider.
+:::
+
+::: answer exr:bik-rear-brake
+(a) See the solution. (b) $\qty{2.50}{m/s^2}$, $0.47$ of $a_\mathrm{max}$. (c) The load moves to the front wheel.
+:::
+
+::: solution exr:bik-rear-brake
+(a) Only the back tyre brakes, so its friction gives all of the deceleration: $ma \le \mu_s F_\mathrm{N,R}$. The friction still acts at the ground, $h$ below the centre of mass, so @eq:bik-rear-load still holds. At the limit
+$$ ma = \mu_s\,\frac{m(\const{g}b - ah)}{w} , \qquad a(w + \mu_s h) = \mu_s\const{g}b , \qquad a = \frac{\mu_s\const{g}b}{w + \mu_s h} . $$
+
+(b) $a = 0.8 \times \const{g} \times \qty{0.6}{m}/(\qty{1.0}{m} + 0.8 \times \qty{1.1}{m}) = \qty{4.709}{m/s^2}/1.88 = \qty{2.50}{m/s^2}$. This is $2.50/5.35 = 0.47$ of $a_\mathrm{max}$, less than half.
+
+(c) As the bicycle slows harder, @eq:bik-rear-load gives less load on the back wheel, so the back tyre can give less friction. The harder the rider brakes, the less grip the back wheel has, and it skids.
+:::
+
+::: answer exr:bik-lab-weave
+(a) $\qty{4.34}{m/s}$, 1 percent above $v_\mathrm{w}$. (b) $\qty{4.51}{m/s}$; the bicycle slows before the swings are measured. (c) $\qty{33.0}{m}$, which fits the record.
+:::
+
+::: solution exr:bik-lab-weave
+(a) The line through the two points meets $\sigma = 0$ at
+$$ v = \qty{3.79}{m/s} + \qty{1.07}{m/s} \times \frac{0.673}{0.673 + 0.641} = \qty{4.34}{m/s} . $$
+This is $4.34/4.29 = 1.01$ times the weave speed of the model.
+
+(b) With the release speeds, $v = \qty{4.0}{m/s} + \qty{1.0}{m/s} \times 0.673/1.314 = \qty{4.51}{m/s}$, 5 percent too high. The bicycle slows while it rolls, so it is slower than the release speed when the swings are measured. The speed of the measured swings is the right one to use.
+
+(c) The speed falls from $\qty{5.0}{m/s}$ to $\qty{4.29}{m/s}$ in $(\qty{0.71}{m/s})/(\qty{0.10}{m/s^2}) = \qty{7.1}{s}$. In this time the bicycle rolls $(v_0^2 - v_\mathrm{w}^2)/(2a) = (\qty{25.0}{m^2/s^2} - \qty{18.40}{m^2/s^2})/\qty{0.20}{m/s^2} = \qty{33.0}{m}$. Only then does the weave start to grow, beyond the end of the $\qty{30}{m}$ run. So the record, with no fall in $\qty{30}{m}$, fits.
 :::
