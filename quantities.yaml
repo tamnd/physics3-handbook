@@ -3840,6 +3840,167 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: A1/04-light-and-telescopes
+# A1 chapter 6, sections 05 and 07 (part C)
+- symbol: m_X
+  name: apparent magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: m_V
+  name: apparent magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_X
+  name: absolute magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_V
+  name: absolute magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_{X,\odot}
+  name: absolute magnitude of the Sun in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_{V,\odot}
+  name: absolute magnitude of the Sun in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: L_X
+  name: luminosity in the band X
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_V
+  name: luminosity in the band V
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_{X,\odot}
+  name: luminosity of the Sun in the band X
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_{V,\odot}
+  name: luminosity of the Sun in the band V
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: F_X
+  name: flux in the band X
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_{X,10}
+  name: flux in the band X at 10 parsecs
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_{V,0}
+  name: zero point of the band V
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_V
+  name: flux in the band V
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: A_X
+  name: dimming by dust in the band X, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: A_V
+  name: dimming by dust in the band V, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \sigma_\varpi
+  name: standard error of the parallax
+  dim: 1
+  unit: rad
+# A1 chapter 6, sections 03 and 04 (part B)
+- symbol: \mu
+  name: proper motion
+  dim: T^-1
+  unit: rad/s
+  home: A1/06-distances-to-the-stars
+- symbol: v_\mathrm{t}
+  name: tangential velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: v_\mathrm{r}
+  name: radial velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: v
+  name: space velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/06-distances-to-the-stars
+- symbol: \theta
+  name: angle between the velocity of a star and the line of sight
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \sigma_\varpi
+  name: uncertainty of a parallax
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \varpi_0
+  name: true parallax of a star
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \bar\varpi
+  name: mean parallax of a sample of stars
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: Z
+  name: parallax zero point
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: s
+  name: standard deviation of a set of parallaxes
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: G
+  name: magnitude in the band G of Gaia
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: N
+  name: number of stars or of photons
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: f
+  name: relative error of a parallax
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \varepsilon
+  name: relative error of one measured parallax
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{min}
+  name: closest distance of a star to the Sun
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
 - symbol: I
   name: electric current
   dim: I
@@ -4231,3 +4392,95 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+# A1 chapter 6, section 06 (part D)
+- symbol: n_\mathrm{A}
+  name: pixels from the hill to the tower in the photo from A
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{B}
+  name: pixels from the hill to the tower in the photo from B
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \theta_\mathrm{px}
+  name: angular scale of a camera, the angle of one pixel
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{c}
+  name: pixels spanned by an object of known size
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \ell
+  name: length of an object of known size
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{c}
+  name: distance of an object of known size
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{H}
+  name: distance of the far hill
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_0
+  name: distance without the correction for the hill
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{map}
+  name: distance read from a map
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{w}
+  name: width of a photo in pixels
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \theta_\mathrm{w}
+  name: field of view across the width of a photo
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \alpha
+  name: angle of a baseline from square on
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: a
+  name: angle of a direction from the axis of a camera
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+# A1 chapter 6, sections 01 and 02 and index (part A)
+- symbol: \varpi
+  name: parallax of a star
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: d
+  name: distance to a star
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: b
+  name: baseline of a parallax
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: \kappa
+  name: constant of aberration
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \beta
+  name: ecliptic latitude
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars

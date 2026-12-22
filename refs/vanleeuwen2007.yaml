@@ -1,0 +1,11 @@
+key: vanleeuwen2007
+type: article
+authors: [Floor van Leeuwen]
+title: Validation of the new Hipparcos reduction
+journal: Astronomy and Astrophysics
+volume: 474
+year: 2007
+pages: "653-664"
+doi: 10.1051/0004-6361:20078357
+open: true
+note: The new reduction of the measurements of Hipparcos, with parallaxes of about 118 000 stars to a few tenths of a milliarcsecond for the bright ones. CDS catalogue I/311, which data/A1/nearby-stars uses for the bright stars, Orion and the Big Dipper.

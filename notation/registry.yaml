@@ -77,6 +77,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the number of periods timed at once
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the number of stars of a sample, or of photons in an image
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -275,6 +278,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the angle of a star from the axis of the telescope
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the angle between the velocity of a star and the line of sight
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -379,6 +385,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the distance to an object; in an exercise, the diameter of the exit pupil
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -991,6 +1000,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the distance of an image from the axis in the focal plane
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the standard deviation of a set of parallaxes
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1026,6 +1038,9 @@ symbols:
         meaning: the downward part of the field of the Earth
       - scope: M2/03-resonance
         meaning: the amplitude of a seismometer's mass relative to its case
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the zero point of a parallax of Gaia
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the sum of the Boltzmann weights of the levels of an oscillator'
@@ -1325,6 +1340,47 @@ symbols:
     macro: 'r_0'
     meaning: the Fried parameter of the air
     volume: A1
+  # A1 chapter 6, sections 05 and 07 (part C)
+  - latex: 'M_X'
+    macro: 'M_X'
+    meaning: the absolute magnitude in the band $X$
+    concept: absolute-magnitude
+    volume: A1
+  - latex: 'M_{X,\odot}'
+    macro: 'M_{X,\odot}'
+    meaning: the absolute magnitude of the Sun in the band $X$
+    volume: A1
+  - latex: 'M_{V,\odot}'
+    macro: 'M_{V,\odot}'
+    meaning: the absolute magnitude of the Sun in the band $V$
+    volume: A1
+  - latex: 'L_X'
+    macro: 'L_X'
+    meaning: the luminosity in the band $X$
+    volume: A1
+  - latex: 'L_{X,\odot}'
+    macro: 'L_{X,\odot}'
+    meaning: the luminosity of the Sun in the band $X$
+    volume: A1
+  - latex: 'A_X'
+    macro: 'A_X'
+    meaning: the dimming by dust in the band $X$, in magnitudes
+    volume: A1
+  # A1 chapter 6, sections 03 and 04 (part B)
+  - latex: 'v_\mathrm{t}'
+    macro: 'v_\mathrm{t}'
+    meaning: the tangential velocity of a star, across the line of sight
+    concept: tangential-velocity
+    volume: A1
+  - latex: 'v_\mathrm{r}'
+    macro: 'v_\mathrm{r}'
+    meaning: the radial velocity of a star, along the line of sight
+    concept: radial-velocity
+    volume: A1
+  - latex: '\sigma_\varpi'
+    macro: '\sigma_\varpi'
+    meaning: the uncertainty of a parallax
+    volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest
@@ -1457,6 +1513,9 @@ symbols:
         meaning: the mean of a distribution
       - scope: F3/07-line-surface
         meaning: the friction coefficient
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the proper motion of a star
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -1499,6 +1558,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the mass attenuation coefficient of the air
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the constant of aberration, v over c
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -1586,6 +1648,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # A1 chapter 6, section 06 (part D)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the angle of a direction from the axis of a camera
       - scope: F3/01-vectors-complex
         meaning: the length of a vector
       # F3 chapter 4, Multiple integrals
@@ -1656,6 +1721,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the speed of the coil of a Kibble balance
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the space velocity of a star relative to the Sun
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of a function
@@ -1733,6 +1801,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the length of the arched body
+      # A1 chapter 6, section 06 (part D)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the length of an object of known size, for the scale of a camera
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a square
@@ -1781,6 +1852,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the Wien displacement constant
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: 'the baseline of a parallax: 1 au for a star, or the distance between the eyes'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1875,6 +1949,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: emissivity, the same at all frequencies
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the relative error of one measured parallax
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -2069,6 +2146,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the speed in units of c, v/c
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the ecliptic latitude of a star
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -2110,6 +2190,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the constant of gravitation'
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the magnitude in the band $G$ of Gaia
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the constant of gravitation'
@@ -2312,6 +2395,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: half of the angle that the arc spans
+      # A1 chapter 6, section 06 (part D)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the angle by which a baseline is turned from square on to the line of sight
       - scope: E1/06-current
         meaning: the temperature coefficient of the resistivity
       # F1 chapter 3, Units and dimensions
@@ -2419,6 +2505,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the focal length of the objective
+      # A1 chapter 6, sections 03 and 04 (part B)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the relative error of a parallax
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -3181,6 +3270,57 @@ symbols:
     macro: 'a_\mathrm{T}'
     meaning: the half-width of a triangular distribution
     volume: F2
+  # A1 chapter 6, section 06 (part D)
+  - latex: '\Delta n'
+    macro: '\Delta n'
+    meaning: the shift in pixels of a near object against a far one between two photos
+    volume: A1
+  - latex: 'n_\mathrm{A}'
+    macro: 'n_\mathrm{A}'
+    meaning: the pixels from a mark on a far hill to a tower in the photo from the end A of a baseline
+    volume: A1
+  - latex: 'n_\mathrm{B}'
+    macro: 'n_\mathrm{B}'
+    meaning: the pixels from a mark on a far hill to a tower in the photo from the end B of a baseline
+    volume: A1
+  - latex: '\theta_\mathrm{px}'
+    macro: '\theta_\mathrm{px}'
+    meaning: the angular scale of a camera, the angle of one pixel near the middle of a photo
+    volume: A1
+  - latex: 'n_\mathrm{c}'
+    macro: 'n_\mathrm{c}'
+    meaning: the pixels that an object of known size spans in a photo
+    volume: A1
+  - latex: 'd_\mathrm{c}'
+    macro: 'd_\mathrm{c}'
+    meaning: the distance of an object of known size, for the scale of a camera
+    volume: A1
+  - latex: 'd_\mathrm{H}'
+    macro: 'd_\mathrm{H}'
+    meaning: the distance of a far hill behind a tower
+    volume: A1
+  - latex: 'd_0'
+    macro: 'd_0'
+    meaning: the distance of a tower from its shift against a hill, without the correction for the hill
+    volume: A1
+  - latex: 'd_\mathrm{map}'
+    macro: 'd_\mathrm{map}'
+    meaning: a distance read from a map
+    volume: A1
+  - latex: 'n_\mathrm{w}'
+    macro: 'n_\mathrm{w}'
+    meaning: the width of a photo in pixels
+    volume: A1
+  - latex: '\theta_\mathrm{w}'
+    macro: '\theta_\mathrm{w}'
+    meaning: the field of view of a camera across the width of a photo
+    volume: A1
+  # A1 chapter 6, sections 01 and 02 and index (part A)
+  - latex: '\varpi'
+    macro: '\varpi'
+    meaning: the parallax of a star
+    concept: parallax
+    volume: A1
   # F4 Mathematical Methods for Physics II, chapter 1
   - latex: '\ln z'
     macro: '\ln z'
