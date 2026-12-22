@@ -6,7 +6,6 @@ What shape and what size is the patch of light on the floor? (The answer, in sec
 
 from _e3_01 import SUN_ANGLE
 from phb.figlib import FULL, figure, style
-from phb import figlib  # noqa: F401
 from phb.figlib import physics as ph
 
 H, HOLE = 2.0, 2e-3
@@ -35,4 +34,4 @@ def predict(c):
     sq = [(2.2, 1.0), (2.8, 1.0), (2.8, 1.6), (2.2, 1.6)]
     c.polygon(sq, fill="white", color="ink", width=style.VECTOR)
     c.text((2.5, 1.0), "hole, 2 mm square", pos="below")
-    c.line((0.06, 2.35), (2.2, 1.6), dash="dashed")
+    c.segment((0.08, 2.36), (2.2, 1.6), color="muted", width=style.CONSTR, dash="dashed")

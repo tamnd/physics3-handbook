@@ -4217,6 +4217,391 @@ entries:
     home: A1
     source: university textbooks
     note: a thousandth of an arcsecond; symbol mas
+  # E3, the terms of optics (docs/plan/volumes/E3.md)
+  - en: ray model
+    vi: mô hình tia sáng
+    home: E3
+    source: university textbooks
+  - en: pinhole camera
+    vi: máy ảnh lỗ kim
+    home: E3
+    source: university textbooks
+  - en: light time
+    vi: thời gian truyền sáng
+    home: E3
+    source: university textbooks
+  - en: time-of-flight ranging
+    vi: đo khoảng cách bằng thời gian bay
+    home: E3
+    source: university textbooks
+  - en: wave model
+    vi: mô hình sóng
+    home: E3
+    source: university textbooks
+  - en: irradiance
+    vi: độ rọi năng lượng
+    home: E3
+    source: university textbooks
+  - en: refractive index
+    vi: chiết suất
+    home: E3
+    source: GDPT 2018
+  - en: optical path length
+    vi: quang lộ
+    home: E3
+    source: university textbooks
+  - en: luminous efficacy
+    vi: hiệu suất phát sáng
+    home: E3
+    source: university textbooks
+  - en: law of reflection
+    vi: định luật phản xạ ánh sáng
+    home: E3
+    source: GDPT 2018
+  - en: refraction
+    vi: sự khúc xạ ánh sáng
+    home: E3
+    source: GDPT 2018
+  - en: "Snell's law"
+    vi: định luật khúc xạ ánh sáng
+    home: E3
+    source: GDPT 2018
+  - en: principle of least time
+    vi: nguyên lý Fermat
+    home: E3
+    source: university textbooks
+  - en: apparent depth
+    vi: độ sâu biểu kiến
+    home: E3
+    source: university textbooks
+  - en: angle of minimum deviation
+    vi: góc lệch cực tiểu
+    home: E3
+    source: university textbooks
+  - en: total internal reflection
+    vi: phản xạ toàn phần
+    home: E3
+    source: GDPT 2018
+  - en: critical angle
+    vi: góc giới hạn phản xạ toàn phần
+    home: E3
+    source: GDPT 2018
+  - en: optical fibre
+    vi: sợi quang
+    home: E3
+    source: GDPT 2018
+  - en: numerical aperture
+    vi: khẩu độ số
+    home: E3
+    source: university textbooks
+  - en: paraxial approximation
+    vi: gần đúng cận trục
+    home: E3
+    source: university textbooks
+  - en: optical power
+    vi: độ tụ
+    home: E3
+    source: GDPT 2018
+  - en: thin lens equation
+    vi: công thức thấu kính mỏng
+    home: E3
+    source: university textbooks
+  - en: real image
+    vi: ảnh thật
+    home: E3
+    source: GDPT 2018
+  - en: virtual image
+    vi: ảnh ảo
+    home: E3
+    source: GDPT 2018
+  - en: lateral magnification
+    vi: số phóng đại ảnh
+    home: E3
+    source: GDPT 2018
+  - en: ray transfer matrix
+    vi: ma trận truyền tia
+    home: E3
+    source: university textbooks
+  - en: principal planes
+    vi: mặt phẳng chính
+    home: E3
+    source: university textbooks
+  - en: spherical aberration
+    vi: quang sai cầu
+    home: E3
+    source: university textbooks
+  - en: accommodation
+    vi: sự điều tiết của mắt
+    home: E3
+    source: GDPT 2018
+  - en: near point
+    vi: điểm cực cận
+    home: E3
+    source: GDPT 2018
+  - en: angular magnification
+    vi: số bội giác
+    home: E3
+    source: GDPT 2018
+  - en: depth of field
+    vi: độ sâu trường ảnh
+    home: E3
+    source: university textbooks
+  - en: field of view
+    vi: thị trường
+    home: E3
+    source: university textbooks
+  - en: linear polarization
+    vi: phân cực thẳng
+    home: E3
+    source: university textbooks
+  - en: circular polarization
+    vi: phân cực tròn
+    home: E3
+    source: university textbooks
+  - en: elliptical polarization
+    vi: phân cực elip
+    home: E3
+    source: university textbooks
+  - en: unpolarized light
+    vi: ánh sáng không phân cực
+    home: E3
+    source: university textbooks
+  - en: polarizer
+    vi: kính phân cực
+    home: E3
+    source: university textbooks
+  - en: "Malus's law"
+    vi: định luật Malus
+    home: E3
+    source: university textbooks
+  - en: Jones vector
+    vi: vectơ Jones
+    home: E3
+    source: university textbooks
+  - en: Jones matrix
+    vi: ma trận Jones
+    home: E3
+    source: university textbooks
+  - en: birefringence
+    vi: lưỡng chiết
+    home: E3
+    source: university textbooks
+  - en: optic axis
+    vi: quang trục của tinh thể
+    home: E3
+    source: university textbooks
+  - en: s-polarization
+    vi: phân cực s
+    home: E3
+    source: university textbooks
+  - en: p-polarization
+    vi: phân cực p
+    home: E3
+    source: university textbooks
+  - en: Fresnel equations
+    vi: công thức Fresnel
+    home: E3
+    source: university textbooks
+  - en: reflectance
+    vi: độ phản xạ
+    home: E3
+    source: university textbooks
+  - en: transmittance
+    vi: độ truyền qua
+    home: E3
+    source: university textbooks
+  - en: Brewster angle
+    vi: góc Brewster
+    home: E3
+    source: university textbooks
+  - en: two-beam interference
+    vi: giao thoa hai chùm
+    home: E3
+    source: university textbooks
+  - en: fringe visibility
+    vi: độ rõ của vân
+    home: E3
+    source: university textbooks
+  - en: wavefront division
+    vi: chia mặt sóng
+    home: E3
+    source: university textbooks
+  - en: amplitude division
+    vi: chia biên độ
+    home: E3
+    source: university textbooks
+  - en: thin-film interference
+    vi: giao thoa trên bản mỏng
+    home: E3
+    source: university textbooks
+  - en: "Newton's rings"
+    vi: vân tròn Newton
+    home: E3
+    source: university textbooks
+  - en: anti-reflection coating
+    vi: lớp chống phản xạ
+    home: E3
+    source: university textbooks
+  - en: Michelson interferometer
+    vi: giao thoa kế Michelson
+    home: E3
+    source: university textbooks
+  - en: wave train
+    vi: đoàn sóng
+    home: E3
+    source: university textbooks
+  - en: coherence time
+    vi: thời gian kết hợp
+    home: E3
+    source: university textbooks
+  - en: coherence length
+    vi: độ dài kết hợp
+    home: E3
+    source: university textbooks
+  - en: temporal coherence
+    vi: tính kết hợp theo thời gian
+    home: E3
+    source: university textbooks
+  - en: degree of coherence
+    vi: độ kết hợp
+    home: E3
+    source: university textbooks
+  - en: Fourier transform spectroscopy
+    vi: phổ học biến đổi Fourier
+    home: E3
+    source: university textbooks
+  - en: spatial coherence
+    vi: tính kết hợp theo không gian
+    home: E3
+    source: university textbooks
+  - en: Fabry-Pérot interferometer
+    vi: giao thoa kế Fabry-Pérot
+    home: E3
+    source: university textbooks
+  - en: dielectric mirror
+    vi: gương điện môi
+    home: E3
+    source: university textbooks
+  - en: interference filter
+    vi: kính lọc giao thoa
+    home: E3
+    source: university textbooks
+  - en: optical cavity
+    vi: hốc cộng hưởng quang học
+    home: E3
+    source: university textbooks
+  - en: Huygens-Fresnel principle
+    vi: nguyên lý Huygens-Fresnel
+    home: E3
+    source: university textbooks
+  - en: Fresnel number
+    vi: số Fresnel
+    home: E3
+    source: university textbooks
+  - en: Fraunhofer diffraction
+    vi: nhiễu xạ Fraunhofer
+    home: E3
+    source: university textbooks
+  - en: single-slit pattern
+    vi: ảnh nhiễu xạ qua một khe
+    home: E3
+    source: university textbooks
+  - en: "Babinet's principle"
+    vi: nguyên lý Babinet
+    home: E3
+    source: university textbooks
+  - en: Fresnel diffraction
+    vi: nhiễu xạ Fresnel
+    home: E3
+    source: university textbooks
+  - en: Fresnel zone
+    vi: đới Fresnel
+    home: E3
+    source: university textbooks
+  - en: zone plate
+    vi: bản đới Fresnel
+    home: E3
+    source: university textbooks
+  - en: spatial frequency
+    vi: tần số không gian
+    home: E3
+    source: university textbooks
+  - en: Fourier plane
+    vi: mặt phẳng Fourier
+    home: E3
+    source: university textbooks
+  - en: 4f system
+    vi: hệ 4f
+    home: E3
+    source: university textbooks
+  - en: spatial filtering
+    vi: lọc không gian
+    home: E3
+    source: university textbooks
+  - en: Abbe theory of imaging
+    vi: lý thuyết tạo ảnh Abbe
+    home: E3
+    source: university textbooks
+  - en: optical transfer function
+    vi: hàm truyền quang học
+    home: E3
+    source: university textbooks
+  - en: grating equation
+    vi: phương trình cách tử
+    home: E3
+    source: university textbooks
+  - en: diffraction order
+    vi: bậc nhiễu xạ
+    home: E3
+    source: university textbooks
+  - en: angular dispersion
+    vi: độ tán sắc góc
+    home: E3
+    source: university textbooks
+  - en: chromatic resolving power
+    vi: năng suất phân giải của cách tử
+    home: E3
+    source: university textbooks
+  - en: spectrometer calibration
+    vi: hiệu chuẩn máy quang phổ
+    home: E3
+    source: university textbooks
+  - en: Lorentz oscillator model
+    vi: mẫu dao động tử Lorentz
+    home: E3
+    source: university textbooks
+  - en: complex refractive index
+    vi: chiết suất phức
+    home: E3
+    source: university textbooks
+  - en: normal dispersion
+    vi: tán sắc thường
+    home: E3
+    source: university textbooks
+  - en: anomalous dispersion
+    vi: tán sắc dị thường
+    home: E3
+    source: university textbooks
+  - en: Sellmeier equation
+    vi: công thức Sellmeier
+    home: E3
+    source: university textbooks
+  - en: Abbe number
+    vi: số Abbe
+    home: E3
+    source: university textbooks
+  - en: Beer-Lambert law
+    vi: định luật Beer-Lambert
+    home: E3
+    source: university textbooks
+  - en: group index
+    vi: chiết suất nhóm
+    home: E3
+    source: university textbooks
+  - en: plasma frequency
+    vi: tần số plasma
+    home: E3
+    source: university textbooks
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích
