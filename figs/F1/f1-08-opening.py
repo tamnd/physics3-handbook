@@ -41,6 +41,6 @@ def opening(c):
     for sp, name, pos in MARKS:
         m, p = ROW[sp]
         f.mark(m, p, color="accent", r=2.2)
-        c.text(f(m, p), name, pos=pos, gap=5)
+        c.text(f(m, p), name, pos=pos, gap=5, halo=True)
     c.text(f(2e3, KL_C34 * 2e3**0.75), "slope $3/4$", pos="below right", gap=6, color="accent")
     c.text(f(0.03, slope1(0.03)), "slope $1$", pos="below right", gap=5, color="mutedtext")

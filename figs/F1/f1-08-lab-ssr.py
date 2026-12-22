@@ -27,6 +27,6 @@ def lab_ssr(c):
     for a, lab in ((2 / 3, "2/3"), (3 / 4, "3/4")):
         s = ssr_fixed(KL_X, KL_Y, a)[0]
         f.mark(a, s, color="ink", r=2.2)
-        c.label(f(a, s), lab, pos="right" if a < 0.7 else "above right", gap=5)
+        c.label(f(a, s), lab, pos="right" if a < 0.7 else "above", gap=5)
     f.mark(KL_B, KL_SSR_MIN, color="accent", r=2.2)
-    c.text(f(KL_B, KL_SSR_MIN), "fit", pos="above left", gap=5, color="accent")
+    c.text(f(KL_B, KL_SSR_MIN + 0.025), "fit", pos="above left", gap=3, color="accent")
