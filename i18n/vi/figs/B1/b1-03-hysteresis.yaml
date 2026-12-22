@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-03-hysteresis.py in Vietnamese.
+'squash': 'nén'
+'spring back': 'giãn ra'
+? 'A graph of the force F in newtons, from minus 50 to 250, against the squash x in millimetres, from 0 to 10. A closed loop: the upper branch starts near 49 newtons at zero squash and rises to near 236 newtons close to 9 millimetres; the lower branch comes back from the turn near 9.4 millimetres and ends below zero at zero squash. Arrows mark the squash on the upper branch and the spring back on the lower one. The inside of the loop is shaded.'
+: 'Một đồ thị của lực F tính bằng niutơn, từ trừ 50 tới 250, theo độ nén x tính bằng milimét, từ 0 tới 10. Một vòng kín: nhánh trên bắt đầu gần 49 niutơn ở độ nén không và đi lên tới gần 236 niutơn ở gần 9 milimét; nhánh dưới quay về từ chỗ quay đầu gần 9,4 milimét và kết thúc dưới không ở độ nén không. Các mũi tên đánh dấu sự nén trên nhánh trên và sự giãn ra trên nhánh dưới. Phần bên trong vòng được tô bóng.'

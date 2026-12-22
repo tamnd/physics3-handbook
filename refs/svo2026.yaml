@@ -1,0 +1,8 @@
+key: svo2026
+type: web
+title: The SVO Filter Profile Service of the Spanish Virtual Observatory
+url: https://svo2.cab.inta-csic.es/theory/fps/
+year: 2026
+accessed: 2026-12-22
+open: true
+note: The transmission curves of the Bessell U, B, V, R and I bands and of the Gaia G band, with their zero points of the Vega system and the mean flux of the Sun at 1 au in each band, fetched by data/A1/passbands/fetch.py. The service asks users to cite Rodrigo et al. (2012, 2020, 2024).

@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-04-sound.py in Vietnamese.
+'t (°C)': 't (°C)'
+'speed (m/s)': 'tốc độ (m/s)'
+'Newton, $C = 1$': 'Newton, $C = 1$'
+'Laplace, $C = \sqrt{1.40}$': 'Laplace, $C = \sqrt{1.40}$'
+'dry air': 'không khí khô'
+'A graph of speed in metres per second, from 270 to 360 up, against temperature in degrees Celsius, from 0 to 30 across. Two straight, slightly rising lines: a grey lower line near 280 to 295 marked Newton, C = 1, and an upper line in the accent near 331 to 349 marked Laplace, C = square root of 1.40. Seven black dots, one every 5 degrees and marked dry air, lie on the upper line.': 'Đồ thị của tốc độ tính bằng mét trên giây, từ 270 đến 360 theo chiều dọc, theo nhiệt độ tính bằng độ C, từ 0 đến 30 theo chiều ngang. Hai đường thẳng đi lên nhẹ: một đường dưới màu xám từ gần 280 đến 295 ghi Newton, C = 1, và một đường trên màu nhấn từ gần 331 đến 349 ghi Laplace, C = căn bậc hai của 1,40. Bảy điểm màu đen, cứ 5 độ một điểm và ghi không khí khô, nằm trên đường trên.'

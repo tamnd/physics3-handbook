@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-06-lab-decel.py in Vietnamese.
+'carpet': 'thảm'
+'wooden floor': 'sàn gỗ'
+'smooth table': 'mặt bàn nhẵn'
+'no friction': 'không ma sát'
+'A graph of the size of the acceleration, in m/s squared, from 0 to 1.0, at four places along the horizontal axis, named carpet, wooden floor, smooth table and no friction. Dots sit near 0.81 for the carpet, 0.25 for the wooden floor and 0.10 for the smooth table. An open circle sits at zero for no friction. A dashed line joins the three dots and the open circle.': 'Một đồ thị của độ lớn gia tốc, theo m/s bình phương, từ 0 đến 1,0, tại bốn vị trí dọc trục ngang, ghi thảm, sàn gỗ, mặt bàn nhẵn và không ma sát. Các chấm nằm gần 0,81 cho thảm, 0,25 cho sàn gỗ và 0,10 cho mặt bàn nhẵn. Một vòng tròn rỗng nằm ở số không cho không ma sát. Một đường đứt nét nối ba chấm và vòng tròn rỗng.'

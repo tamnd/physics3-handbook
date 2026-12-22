@@ -1,0 +1,11 @@
+title: Chạy và nhảy
+budget: 50
+concepts: [ground-reaction-force, flight-time, spring-mass-model, leg-stiffness]
+figures: [b1-02-opening, b1-02-predict, b1-02-height-compare, b1-02-free-body, b1-02-impulse-area, b1-02-push-distance, b1-02-power-time, b1-02-sayers, b1-02-stride-forces, b1-02-grf-speeds, b1-02-top-speed, b1-02-spring-run, b1-02-model-vs-force, b1-02-stiffness-speed, b1-02-animals, b1-02-records, b1-02-fosbury, b1-02-lab-setup, b1-02-lab-record, b1-02-lab-heights, b1-02-exr-hang, b1-02-exr-trapezoid, b1-02-exr-two-stage, b1-02-exr-power-limit, b1-02-exr-swing, b1-02-exr-leg-angle, b1-02-exr-contact-factor, b1-02-exr-arch, b1-02-exr-landing]
+sims: []
+data: []
+sources: [linthorne2001b, sayers1999, weyand2000, weyand2010, blickhan1989, mcmahon1990, morin2005, hill1950, mcmahon1983, bennetclark1967, bennetclark1975, burrows2003, burrows2009, hymans2015, staacks2018]
+source: content/B1-physics-of-everyday-things/02-running-and-jumping/chapter.yaml
+source_hash: "a39afddc"
+translator: agent
+reviewed_by: ""

@@ -1,0 +1,82 @@
+# F2, chapter 4, fig:dis-poisson-means. Simulated counts, not measured: a seeded generator in figure.js makes a
+# steady stream of independent events once, and keeps each with a fixed probability, so the counts in 2000 equal
+# intervals follow the Poisson distribution of the mean mu that the reader sets; the Poisson law is not used to make
+# them. The reader also sets the number n of intervals, the first n of the 2000. Panel (a) shows the events of the
+# first ten intervals and their counts; panel (b) the fraction of the intervals with each count, with the Poisson
+# probabilities of eq:dis-poisson as dots. The ratio s^2/mean stays near 1 (eq:dis-poisson-variance) within about
+# sqrt(2/(n - 1)), 0.03 at n = 2000. The start is n = 2000, because the first 1000 intervals of this generator happen
+# to give a low ratio, 0.91 at mu = 4. The still picture figs/F2/f2-04-poisson-means.py draws mu = 1, 4 and 20.
+inputs:
+  - key: mu
+    label:
+      en: "Mean count in one interval, <var>μ</var>"
+      vi: "Số đếm trung bình trong một khoảng thời gian, <var>μ</var>"
+    min: 0.5
+    max: 50
+    step: 0.1
+    start: 4
+  - key: n
+    label:
+      en: "Number of intervals, <var>n</var>"
+      vi: "Số khoảng thời gian, <var>n</var>"
+    min: 20
+    max: 2000
+    step: 20
+    start: 2000
+readout:
+  - key: mean
+    label:
+      en: "mean count"
+      vi: "số đếm trung bình"
+    digits: 3
+  - key: variance
+    label:
+      en: "variance <var>s</var><sup>2</sup>"
+      vi: "phương sai <var>s</var><sup>2</sup>"
+    digits: 3
+  - key: ratio
+    label:
+      en: "<var>s</var><sup>2</sup>/mean"
+      vi: "<var>s</var><sup>2</sup>/trung bình"
+    digits: 3
+  - key: root
+    label:
+      en: "√mean"
+      vi: "√trung bình"
+    digits: 3
+say:
+  skew:
+    en: "Simulated counts, not measured, from a steady stream of independent events. The {n} counts have the mean {mean} and the variance {variance}, a ratio of {ratio}, which scatters about 1 by about {spread}. The dots are the Poisson probabilities, computed from a formula. The variance follows the mean, but at this small mean the histogram is skewed, because a count cannot be negative."
+    vi: "Số đếm mô phỏng, không phải số đo, từ một dòng sự kiện độc lập với tốc độ không đổi. {n} số đếm có trung bình {mean} và phương sai {variance}, tỉ số {ratio}, tản mát quanh 1 cỡ {spread}. Các chấm là xác suất của phân bố Poisson, tính từ công thức. Phương sai đi theo trung bình, nhưng với trung bình nhỏ này biểu đồ tần số bị lệch, vì số đếm không thể âm."
+  mid:
+    en: "Simulated counts, not measured, from a steady stream of independent events. The {n} counts have the mean {mean} and the variance {variance}, a ratio of {ratio}, which scatters about 1 by about {spread}. The dots are the Poisson probabilities, computed from a formula. The variance follows the mean, and the histogram turns towards a bell, still a little skewed to the right."
+    vi: "Số đếm mô phỏng, không phải số đo, từ một dòng sự kiện độc lập với tốc độ không đổi. {n} số đếm có trung bình {mean} và phương sai {variance}, tỉ số {ratio}, tản mát quanh 1 cỡ {spread}. Các chấm là xác suất của phân bố Poisson, tính từ công thức. Phương sai đi theo trung bình, và biểu đồ tần số chuyển dần sang hình chuông, vẫn hơi lệch về bên phải."
+  bell:
+    en: "Simulated counts, not measured, from a steady stream of independent events. The {n} counts have the mean {mean} and the variance {variance}, a ratio of {ratio}, which scatters about 1 by about {spread}. The dots are the Poisson probabilities, computed from a formula. The variance follows the mean, and the histogram is close to a bell with the standard deviation √μ."
+    vi: "Số đếm mô phỏng, không phải số đo, từ một dòng sự kiện độc lập với tốc độ không đổi. {n} số đếm có trung bình {mean} và phương sai {variance}, tỉ số {ratio}, tản mát quanh 1 cỡ {spread}. Các chấm là xác suất của phân bố Poisson, tính từ công thức. Phương sai đi theo trung bình, và biểu đồ tần số gần một hình chuông có độ lệch chuẩn √μ."
+checks:
+  # the start, mu = 4 and n = 2000: mean 3.996, variance 3.920, ratio 0.981, skewed
+  - in: {}
+    out: {mean: 3.996, variance: 3.9199439719859948, ratio: 0.9809669599564551, root: 1.998999749874922, say: skew}
+  # the smallest mean, 0.5: half the intervals are empty
+  - in: {mu: 0.5}
+    out: {mean: 0.4955, variance: 0.5132363681841122, ratio: 1.0357948903816594, root: 0.7039176088151227, say: skew}
+  # mu = 1, as in the still picture
+  - in: {mu: 1}
+    out: {mean: 1.012, variance: 1.0193656828414248, ratio: 1.0072783427286807}
+  # mu = 10: turning towards a bell
+  - in: {mu: 10}
+    out: {mean: 10.032, variance: 9.97796498249125, ratio: 0.994613734299367, say: mid}
+  # mu = 20, as in the still picture: a bell of width sqrt(20) = 4.47
+  - in: {mu: 20}
+    out: {mean: 19.9815, variance: 19.15673611805914, ratio: 0.958723625256319, root: 4.47006711359013, say: bell}
+  # the largest mean, 50
+  - in: {mu: 50}
+    out: {mean: 49.847, variance: 49.484333166583355, ratio: 0.9927243999956538, root: 7.060240789094944, say: bell}
+  # the fewest intervals, n = 20: the ratio scatters by about 0.32
+  - in: {n: 20}
+    out: {mean: 3.6, variance: 4.252631578947368, ratio: 1.1812865497076024, say: skew}
+  - in: {mu: 0.5, n: 20}
+    out: {mean: 0.65, variance: 0.6605263157894736, ratio: 1.0161943319838056}
+  - in: {mu: 50, n: 20}
+    out: {mean: 50.2, variance: 37.115789473684224, ratio: 0.7393583560494865, say: bell}

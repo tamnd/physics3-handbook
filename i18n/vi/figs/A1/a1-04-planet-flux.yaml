@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-04-planet-flux.py in Vietnamese.
+'Mercury': 'Sao Thủy'
+'Venus': 'Sao Kim'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'Uranus': 'Sao Thiên Vương'
+'Neptune': 'Sao Hải Vương'
+'A graph on log axes of the flux of the Sun, from 1 to 30000 watts per square metre, against the distance from the Sun, from 0.25 to 50 astronomical units. A straight line falls with slope minus 2, through 1361 watts per square metre at 1 astronomical unit. The eight planets sit on the line from Mercury, at about 9000, to Neptune, at about 1.5, each with a short bar along the line from its nearest to its farthest distance; the bar of Mercury is the longest.': 'Đồ thị trên các trục lôgarit của thông lượng Mặt Trời, từ 1 đến 30000 oát trên mét vuông, theo khoảng cách đến Mặt Trời, từ 0,25 đến 50 đơn vị thiên văn. Một đường thẳng giảm với hệ số góc âm 2, đi qua 1361 oát trên mét vuông ở 1 đơn vị thiên văn. Tám hành tinh nằm trên đường này, từ Sao Thủy, ở chừng 9000, đến Sao Hải Vương, ở chừng 1,5, mỗi hành tinh có một vạch ngắn dọc theo đường từ khoảng cách gần nhất đến xa nhất của nó; vạch của Sao Thủy dài nhất.'
+'$r\;(\mathrm{au})$': '$r\;(\mathrm{au})$'

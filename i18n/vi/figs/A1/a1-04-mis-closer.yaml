@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-04-mis-closer.py in Vietnamese.
+'km': 'km'
+'Hubble': 'Hubble'
+'Moon': 'Mặt Trăng'
+'L2 (JWST)': 'L2 (JWST)'
+'Sun': 'Mặt Trời'
+'Alpha Centauri': 'Alpha Centauri'
+'A log axis of the distance from the ground, from 100 kilometres to 10 to the 14 kilometres. Five dots: Hubble at 483 km, near the left end; the Moon at 384 400 km; the point L2, where JWST orbits, at 1.5 million km; the Sun at 150 million km; and Alpha Centauri, the nearest bright star, at 4.2 times 10 to the 13 km at the right end. Each tick of the axis is a factor of 10, and Alpha Centauri is more than 10 ticks beyond Hubble.': 'Một trục lôgarit của khoảng cách tính từ mặt đất, từ 100 kilômét đến 10 mũ 14 kilômét. Năm chấm: Hubble ở 483 km, gần đầu bên trái; Mặt Trăng ở 384 400 km; điểm L2, nơi JWST quay quanh, ở 1,5 triệu km; Mặt Trời ở 150 triệu km; và Alpha Centauri, ngôi sao sáng gần nhất, ở 4,2 nhân 10 mũ 13 km ở đầu bên phải. Mỗi vạch của trục là một thừa số 10, và Alpha Centauri ở xa hơn Hubble hơn 10 vạch.'

@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-01-exr-grid.py in Vietnamese.
+'(a)~the z plane': '(a)~mặt phẳng z'
+'(b)~the w plane': '(b)~mặt phẳng w'
+'(a) A small shaded square on a fine grid, centred on the point 1 + i, with an arrow along its bottom side from left to right. (b) Its image on a finer grid: a shaded shape that is nearly a square of half the size, centred near 0.5 minus 0.5i, with the arrow of the bottom side now pointing up.': '(a) Một hình vuông nhỏ tô bóng trên một lưới mịn, có tâm tại điểm 1 + i, với một mũi tên dọc cạnh dưới của nó từ trái sang phải. (b) Ảnh của nó trên một lưới mịn hơn: một hình tô bóng gần như một hình vuông có kích thước bằng một nửa, có tâm gần 0,5 trừ 0,5i, với mũi tên của cạnh dưới nay chỉ lên trên.'
