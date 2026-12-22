@@ -5,7 +5,7 @@ simple poles at +-i (dots): the levels 2 and 4 are small closed curves round eac
 eight |z - i||z + i| = 1 through 0, and the level 0.5 is one oval round both. (b) |f| against the distance s from
 the pole at i along the imaginary axis upward, z = i(1 + s), so |z^2 + 1| = s(2 + s), on logarithmic scales for
 0.01 <= s <= 10: 1/(s(2 + s)) for 1/(z^2 + 1) (ink) and its square for 1/(z^2 + 1)^2 (accent). The slopes of the
-two graphs between s = 0.01 and 0.02 are -0.995 and -1.990 (asserted), close to -1 and -2.
+two graphs between s = 0.01 and 0.02 are -1.007 and -2.014 (asserted), close to -1 and -2.
 """
 
 import math
@@ -29,7 +29,7 @@ def slope(y, i, j):
 
 I2 = int(np.argmin(np.abs(S - 0.02)))
 assert abs(S[I2] - 0.02) < 1e-3
-assert round(slope(F1, 0, I2), 3) == -0.995 and round(slope(F2, 0, I2), 3) == -1.990
+assert round(slope(F1, 0, I2), 3) == -1.007 and round(slope(F2, 0, I2), 3) == -2.014
 
 
 def mod(x, y):

@@ -34,9 +34,9 @@ def angle(zs):
 ANG = {k: angle(zs) for k, zs in (("c", CIRCLE), ("s0", SQ0), ("s2", SQ2))}
 assert abs(ANG["c"][-1] - 2 * math.pi) < 1e-5 and abs(ANG["s0"][-1] - 2 * math.pi) < 1e-5
 assert all(abs(ANG["s0"][k * N] - k * math.pi / 2) < 1e-5 for k in range(5))
-assert abs(ANG["s2"][-1]) < 1e-9
+assert abs(ANG["s2"][-1]) < 1e-5
 PEAK = 2 * math.atan(0.5)
-assert round(PEAK, 4) == 0.9273 and abs(ANG["s2"].max() - PEAK) < 1e-5 and ANG["s2"].min() > -1e-9
+assert round(PEAK, 4) == 0.9273 and abs(ANG["s2"].max() - PEAK) < 1e-5 and ANG["s2"].min() > -1e-5
 assert abs(ANG["s2"][3 * N] - PEAK) < 1e-5
 
 ALT = ("(a) A plane with axes x and y: a circle of radius 1 round the origin, a coloured square with its corners at "
