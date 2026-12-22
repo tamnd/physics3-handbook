@@ -53,7 +53,7 @@ $$ \iint_D f\,\mathrm{d}A = \int_0^h \int_0^{b(1 - y/h)} f(x, y)\,\mathrm{d}x\,\
 Both orders cover the same triangle with the same small rectangles (@fig:mul-order). Only the bookkeeping differs. A common slip is to swap the differentials and keep the limits of the old order. The inner limits then contain the variable of the inner integral, and the result is wrong: they may contain only the outer variable.
 
 ::: figure fig:mul-order {fig=f3-04-order width=1 interactive=integration-order}
-A right triangle with legs $b$ along $x$ and $h$ along $y$, covered in two ways. (a) Strips at fixed $x$ (accent) run from $y = 0$ to the slanted side $y = h(1 - x/b)$, and $x$ goes from 0 to $b$. (b) Strips at fixed $y$ (accent) run from $x = 0$ to $x = b(1 - y/h)$, and $y$ goes from 0 to $h$. On the site the reader drags the strip across the region, and its two limits update, for both orders and for two other shapes.
+A right triangle with legs $b$ along $x$ and $h$ along $y$, covered in two ways. (a) Strips at fixed $x$ (accent) run from $y = 0$ to the slanted side $y = h(1 - x/b)$, and $x$ goes from 0 to $b$. (b) Strips at fixed $y$ (accent) run from $x = 0$ to $x = b(1 - y/h)$, and $y$ goes from 0 to $h$.
 :::
 
 ::: example ex:mul-triangle (The centre of mass of a triangle)

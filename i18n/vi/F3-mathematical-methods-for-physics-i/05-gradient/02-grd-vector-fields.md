@@ -1,7 +1,7 @@
 ---
 title: Trường vectơ
 source: content/F3-mathematical-methods-for-physics-i/05-gradient/02-grd-vector-fields.md
-source_hash: "6d9f0995"
+source_hash: "d0914cfa"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,5 +1,5 @@
 source: content/F3-mathematical-methods-for-physics-i/volume.yaml
-source_hash: "d38e7c10"
+source_hash: "2d1d2ceb"
 translator: agent
 reviewed_by: ""
 code: F3
@@ -9,7 +9,7 @@ description: >-
 slug: mathematical-methods-for-physics-i
 level: undergraduate
 year: 1
-budget: 585
+budget: 609
 prerequisites: [S15]
 math3: [N1, A1]
 units: SI

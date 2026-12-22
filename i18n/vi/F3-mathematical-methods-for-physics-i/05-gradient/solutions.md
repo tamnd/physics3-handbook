@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/05-gradient/solutions.md
-source_hash: "1ee34b51"
+source_hash: "9211cbd6"
 translator: agent
 reviewed_by: ""
 ---

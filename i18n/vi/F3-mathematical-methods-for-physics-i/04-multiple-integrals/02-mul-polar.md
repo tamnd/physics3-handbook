@@ -1,7 +1,7 @@
 ---
 title: Tọa độ cực
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/02-mul-polar.md
-source_hash: "de9d612c"
+source_hash: "0da8cea3"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ $$ \mathrm{d}A = r\,\mathrm{d}r\,\mathrm{d}\varphi . $$ {#eq:mul-polar-element}
 Điều quan trọng ở đây là thừa số $r$. Hai mẩu có cùng $\mathrm{d}r$ và $\mathrm{d}\varphi$ không có cùng diện tích. Mẩu ở bán kính gấp đôi có cung dài gấp đôi, nên diện tích gấp đôi. Gần tâm, các mẩu là những hình nêm mảnh, còn ở xa tâm thì chúng rộng.
 
 ::: figure fig:mul-polar-element {fig=f3-04-polar-element width=0.85 interactive=polar-element}
-Phần tử trong tọa độ cực nằm giữa các bán kính $r$ và $r + \mathrm{d}r$ và các góc $\varphi$ và $\varphi + \mathrm{d}\varphi$ (màu nhấn), với các cạnh $\mathrm{d}r$ dọc theo tia và $r\,\mathrm{d}\varphi$ dọc theo cung. Một phần tử thứ hai có cùng $\mathrm{d}r$ và $\mathrm{d}\varphi$ ở bán kính bằng một nửa có diện tích bằng một nửa. Trên trang web, các thanh trượt đặt $r$ và $\varphi$, phần tử di chuyển và lớn lên theo $r$, và một ô hiển thị diện tích $r\,\mathrm{d}r\,\mathrm{d}\varphi$ bên cạnh diện tích chính xác của mẩu cong.
+Phần tử trong tọa độ cực nằm giữa các bán kính $r$ và $r + \mathrm{d}r$ và các góc $\varphi$ và $\varphi + \mathrm{d}\varphi$ (màu nhấn), với các cạnh $\mathrm{d}r$ dọc theo tia và $r\,\mathrm{d}\varphi$ dọc theo cung. Một phần tử thứ hai có cùng $\mathrm{d}r$ và $\mathrm{d}\varphi$ ở bán kính bằng một nửa có diện tích bằng một nửa.
 :::
 
 Hình vẽ cũng cho thấy công thức đã bỏ qua điều gì. Mẩu thật là một phần của hình vành khăn, với diện tích chính xác $\tfrac12\left((r + \mathrm{d}r)^2 - r^2\right)\mathrm{d}\varphi = \left(r + \tfrac12\mathrm{d}r\right)\mathrm{d}r\,\mathrm{d}\varphi$. Số hạng $\tfrac12\mathrm{d}r$ nhỏ so với $r$, và ở giới hạn nó biến mất khỏi tích phân. Ở tâm, $r = 0$, mẩu là một tam giác chứ không phải hình chữ nhật, nhưng diện tích của nó tiến tới không, nên không đóng góp gì. Để kiểm tra, hãy cộng tất cả các phần tử của một đĩa bán kính $R$:

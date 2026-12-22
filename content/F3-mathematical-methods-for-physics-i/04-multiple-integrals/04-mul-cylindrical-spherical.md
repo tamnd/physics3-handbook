@@ -106,7 +106,7 @@ $$ t_\mathrm{shell} = \sqrt{\frac{2d \cdot 5/3}{g\sin\alpha}} = \qty{1.98}{s} , 
 :::
 
 ::: figure fig:mul-rolling-race {fig=f3-04-rolling-race width=1 interactive=rolling-race}
-(a) The positions of the four bodies on the slope of @ex:mul-rolling-race at $t = \qty{1.88}{s}$, when the disc arrives. (b) The distance rolled against the time for the ball, the disc, the shell and the ring, four parabolas $d = \tfrac12 a_\mathrm{cm} t^2$. They reach \qty{2.00}{m} at the arrival times \qty{1.81}{s}, \qty{1.88}{s}, \qty{1.98}{s} and \qty{2.17}{s} (accent marks). On the site the reader picks two bodies and a slope, and they roll side by side.
+(a) The positions of the four bodies on the slope of @ex:mul-rolling-race at $t = \qty{1.88}{s}$, when the disc arrives. (b) The distance rolled against the time for the ball, the disc, the shell and the ring, four parabolas $d = \tfrac12 a_\mathrm{cm} t^2$. They reach \qty{2.00}{m} at the arrival times \qty{1.81}{s}, \qty{1.88}{s}, \qty{1.98}{s} and \qty{2.17}{s} (accent marks).
 :::
 
 ## The answers to the prediction

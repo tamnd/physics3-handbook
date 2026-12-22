@@ -1,7 +1,7 @@
 ---
 title: Tích phân kép
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/01-mul-double.md
-source_hash: "c484d2c7"
+source_hash: "0d213014"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ $$ \iint_D f\,\mathrm{d}A = \int_0^h \int_0^{b(1 - y/h)} f(x, y)\,\mathrm{d}x\,\
 Cả hai thứ tự phủ cùng một tam giác bằng những hình chữ nhật nhỏ như nhau (@fig:mul-order). Chỉ cách ghi là khác. Một lỗi hay gặp là đổi chỗ các vi phân mà vẫn giữ các cận của thứ tự cũ. Khi đó các cận trong chứa chính biến của tích phân trong, và kết quả sai: chúng chỉ được chứa biến ngoài.
 
 ::: figure fig:mul-order {fig=f3-04-order width=1 interactive=integration-order}
-Một tam giác vuông có hai cạnh góc vuông $b$ dọc theo $x$ và $h$ dọc theo $y$, được phủ theo hai cách. (a) Các dải tại $x$ cố định (màu nhấn) chạy từ $y = 0$ đến cạnh huyền $y = h(1 - x/b)$, và $x$ đi từ 0 đến $b$. (b) Các dải tại $y$ cố định (màu nhấn) chạy từ $x = 0$ đến $x = b(1 - y/h)$, và $y$ đi từ 0 đến $h$. Trên trang web, người đọc kéo dải qua miền, và hai cận thay đổi theo, cho cả hai thứ tự và cho hai hình dạng khác.
+Một tam giác vuông có hai cạnh góc vuông $b$ dọc theo $x$ và $h$ dọc theo $y$, được phủ theo hai cách. (a) Các dải tại $x$ cố định (màu nhấn) chạy từ $y = 0$ đến cạnh huyền $y = h(1 - x/b)$, và $x$ đi từ 0 đến $b$. (b) Các dải tại $y$ cố định (màu nhấn) chạy từ $x = 0$ đến $x = b(1 - y/h)$, và $y$ đi từ 0 đến $h$.
 :::
 
 ::: example ex:mul-triangle (Khối tâm của một tam giác)

@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:grd-vector-fields
-1. The arrows are $\hat{\mathbf{y}}$ at $(1, 0)$, $-\hat{\mathbf{x}}$ at $(0, 1)$, $-\hat{\mathbf{y}}$ at $(-1, 0)$ and $\hat{\mathbf{x}}$ at $(0, -1)$. Each arrow is at a right angle to the line from the origin, so the field lines are circles about the origin, run anticlockwise.
+1. The arrows are $\hat{\mathbf{y}}$ at $(1, 0)$, $-\hat{\mathbf{x}}$ at $(0, 1)$, $-\hat{\mathbf{y}}$ at $(-1, 0)$ and $\hat{\mathbf{x}}$ at $(0, -1)$. Each arrow is at a right angle to the line from the origin, so the field lines are circles about the origin, run counterclockwise.
 2. The field falls as $1/r^2$, so at $r = 2R$ it is $g/4 = \qty{2.45}{m/s^2}$.
 3. No. The field lines of $\mathbf{g}$ in a room are straight vertical lines, and the ball follows a parabola. The field gives the acceleration of the ball, not its velocity.
 :::

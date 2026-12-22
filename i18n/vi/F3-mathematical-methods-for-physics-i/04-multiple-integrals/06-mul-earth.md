@@ -1,7 +1,7 @@
 ---
 title: Bên trong Trái Đất
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/06-mul-earth.md
-source_hash: "3343f04d"
+source_hash: "172dcc87"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Tại sao mô hình đơn giản sai theo chiều đó? Trong PREM, lớp manti 
 Nhân chủ yếu là sắt. Sắt ở bề mặt có khối lượng riêng \qty{7870}{kg/m^3}. Nhân còn đặc hơn, từ \qty{9900}{kg/m^3} đến \qty{13000}{kg/m^3}, vì áp suất ở đó, hơn một triệu lần áp suất không khí, nén nó lại. Nhân ngoài nhẹ hơn sắt nguyên chất ở cùng áp suất và nhiệt độ khoảng 10 phần trăm, và nhân trong nhẹ hơn vài phần trăm. Phần hụt đó cho thấy có các nguyên tố nhẹ hơn hòa tan trong sắt [@hirose2013].
 
 ::: figure fig:mul-earth-layers {fig=f3-04-earth-layers width=1 interactive=earth-layers}
-Trái Đất hai lớp với khối lượng cố định. (a) Khối lượng riêng theo $r/R$ với một nhân bán kính \qty{3480}{km} và khối lượng riêng \qty{12505}{kg/m^3}, cùng khối lượng riêng của lớp manti \qty{4152}{kg/m^3} giữ nguyên khối lượng (nét liền), bên cạnh PREM (màu xám). (b) Hệ số $I/(MR^2)$ theo khối lượng riêng của nhân, với bán kính nhân \qty{3480}{km}. Đường cong cắt giá trị đo được 0,3307 (đường màu nhấn) tại \qty{12505}{kg/m^3}; khi không có nhân, nó bằng 0,4. Trên trang web, các thanh trượt đặt bán kính và khối lượng riêng của nhân, khối lượng riêng của lớp manti thay đổi theo để giữ nguyên khối lượng, và ô hiển thị cho hệ số bên cạnh 0,3307.
+Trái Đất hai lớp với khối lượng cố định. (a) Khối lượng riêng theo $r/R$ với một nhân bán kính \qty{3480}{km} và khối lượng riêng \qty{12505}{kg/m^3}, cùng khối lượng riêng của lớp manti \qty{4152}{kg/m^3} giữ nguyên khối lượng (nét liền), bên cạnh PREM (màu xám). (b) Hệ số $I/(MR^2)$ theo khối lượng riêng của nhân, với bán kính nhân \qty{3480}{km}. Đường cong cắt giá trị đo được 0,3307 (đường màu nhấn) tại \qty{12505}{kg/m^3}; khi không có nhân, nó bằng 0,4.
 :::
 
 ## Những gì phân bố không cho thấy

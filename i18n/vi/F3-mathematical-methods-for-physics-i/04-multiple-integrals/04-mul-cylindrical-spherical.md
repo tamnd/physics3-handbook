@@ -1,7 +1,7 @@
 ---
 title: Tọa độ trụ và tọa độ cầu
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/04-mul-cylindrical-spherical.md
-source_hash: "105dfb3b"
+source_hash: "af713c33"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,7 +110,7 @@ $$ t_\text{vỏ} = \sqrt{\frac{2d \cdot 5/3}{g\sin\alpha}} = \qty{1.98}{s} , \qq
 :::
 
 ::: figure fig:mul-rolling-race {fig=f3-04-rolling-race width=1 interactive=rolling-race}
-(a) Vị trí của bốn vật trên con dốc của @ex:mul-rolling-race tại $t = \qty{1.88}{s}$, khi đĩa đến đích. (b) Quãng đường lăn được theo thời gian của quả cầu đặc, đĩa, vỏ cầu và vành, bốn parabol $d = \tfrac12 a_\mathrm{cm} t^2$. Chúng đạt \qty{2.00}{m} tại các thời điểm đến đích \qty{1.81}{s}, \qty{1.88}{s}, \qty{1.98}{s} và \qty{2.17}{s} (các dấu màu nhấn). Trên trang web, người đọc chọn hai vật và một con dốc, và chúng lăn song song nhau.
+(a) Vị trí của bốn vật trên con dốc của @ex:mul-rolling-race tại $t = \qty{1.88}{s}$, khi đĩa đến đích. (b) Quãng đường lăn được theo thời gian của quả cầu đặc, đĩa, vỏ cầu và vành, bốn parabol $d = \tfrac12 a_\mathrm{cm} t^2$. Chúng đạt \qty{2.00}{m} tại các thời điểm đến đích \qty{1.81}{s}, \qty{1.88}{s}, \qty{1.98}{s} và \qty{2.17}{s} (các dấu màu nhấn).
 :::
 
 ## Câu trả lời cho phần dự đoán

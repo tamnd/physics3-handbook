@@ -83,7 +83,7 @@ Why is the simple model wrong in that direction? In PREM the mantle is not unifo
 The core itself is mostly iron. Iron at the surface has a density of \qty{7870}{kg/m^3}. The core is denser still, from \qty{9900}{kg/m^3} to \qty{13000}{kg/m^3}, because the pressure there, more than a million times that of the air, squeezes it. The outer core is about 10 percent less dense than pure iron at the same pressure and temperature, and the inner core a few percent less. That deficit points to lighter elements dissolved in the iron [@hirose2013].
 
 ::: figure fig:mul-earth-layers {fig=f3-04-earth-layers width=1 interactive=earth-layers}
-The two-layer Earth at a fixed mass. (a) The density against $r/R$ for a core of radius \qty{3480}{km} and the density \qty{12505}{kg/m^3}, with the mantle density \qty{4152}{kg/m^3} that keeps the mass (solid), beside PREM (grey). (b) The factor $I/(MR^2)$ against the density of the core, for the core radius \qty{3480}{km}. The curve crosses the measured 0.3307 (accent line) at \qty{12505}{kg/m^3}; with no core it is 0.4. On the site sliders set the radius and the density of the core, the mantle density follows to keep the mass, and the readout gives the factor next to 0.3307.
+The two-layer Earth at a fixed mass. (a) The density against $r/R$ for a core of radius \qty{3480}{km} and the density \qty{12505}{kg/m^3}, with the mantle density \qty{4152}{kg/m^3} that keeps the mass (solid), beside PREM (grey). (b) The factor $I/(MR^2)$ against the density of the core, for the core radius \qty{3480}{km}. The curve crosses the measured 0.3307 (accent line) at \qty{12505}{kg/m^3}; with no core it is 0.4.
 :::
 
 ## What the profile hides
