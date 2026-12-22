@@ -3224,6 +3224,17 @@ entries:
     home: A1
     source: university textbooks
     note: a band of wavelengths that the air lets through to the ground
+  # A1 chapter 6, sections 05 and 07 (part C)
+  - en: absolute magnitude
+    vi: cấp sao tuyệt đối
+    home: A1
+    source: university textbooks
+    note: the apparent magnitude a star would have at 10 parsecs
+  - en: distance modulus
+    vi: môđun khoảng cách
+    home: A1
+    source: university textbooks
+    note: the difference of the apparent and the absolute magnitude, m - M
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính

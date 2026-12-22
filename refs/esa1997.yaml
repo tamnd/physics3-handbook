@@ -1,0 +1,9 @@
+key: esa1997
+type: report
+title: The Hipparcos and Tycho Catalogues
+publisher: European Space Agency
+number: ESA SP-1200
+year: 1997
+url: https://www.cosmos.esa.int/web/hipparcos/catalogues
+open: true
+note: The catalogue of the first astrometric satellite, with the positions, parallaxes and magnitudes of 118 218 stars. CDS catalogue I/239, which data/A1/nearby-stars uses for the V magnitudes, HD numbers and spectral types of its bright stars.

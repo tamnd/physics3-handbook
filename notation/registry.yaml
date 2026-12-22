@@ -1175,6 +1175,32 @@ symbols:
     macro: 'r_0'
     meaning: the Fried parameter of the air
     volume: A1
+  # A1 chapter 6, sections 05 and 07 (part C)
+  - latex: 'M_X'
+    macro: 'M_X'
+    meaning: the absolute magnitude in the band $X$
+    concept: absolute-magnitude
+    volume: A1
+  - latex: 'M_{X,\odot}'
+    macro: 'M_{X,\odot}'
+    meaning: the absolute magnitude of the Sun in the band $X$
+    volume: A1
+  - latex: 'M_{V,\odot}'
+    macro: 'M_{V,\odot}'
+    meaning: the absolute magnitude of the Sun in the band $V$
+    volume: A1
+  - latex: 'L_X'
+    macro: 'L_X'
+    meaning: the luminosity in the band $X$
+    volume: A1
+  - latex: 'L_{X,\odot}'
+    macro: 'L_{X,\odot}'
+    meaning: the luminosity of the Sun in the band $X$
+    volume: A1
+  - latex: 'A_X'
+    macro: 'A_X'
+    meaning: the dimming by dust in the band $X$, in magnitudes
+    volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
     meaning: the stretch of a hanging spring at rest

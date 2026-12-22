@@ -538,6 +538,22 @@ length of a source of light: chiều dài của một nguồn sáng
 # A1 chapter 4, section 05 (part C)
 mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
 mass attenuation coefficient: hệ số suy giảm khối lượng
+# A1 chapter 6, sections 05 and 07 (part C)
+absolute magnitude in the band X: cấp sao tuyệt đối trong dải X
+absolute magnitude in the band V: cấp sao tuyệt đối trong dải V
+absolute magnitude of the Sun in the band X: cấp sao tuyệt đối của Mặt Trời trong dải X
+absolute magnitude of the Sun in the band V: cấp sao tuyệt đối của Mặt Trời trong dải V
+luminosity in the band X: độ trưng trong dải X
+luminosity in the band V: độ trưng trong dải V
+luminosity of the Sun in the band X: độ trưng của Mặt Trời trong dải X
+luminosity of the Sun in the band V: độ trưng của Mặt Trời trong dải V
+flux in the band X: thông lượng trong dải X
+flux in the band X at 10 parsecs: thông lượng trong dải X ở 10 parsec
+zero point of the band V: điểm không của dải V
+flux in the band V: thông lượng trong dải V
+dimming by dust in the band X, in magnitudes: độ suy giảm do bụi trong dải X, tính bằng cấp sao
+dimming by dust in the band V, in magnitudes: độ suy giảm do bụi trong dải V, tính bằng cấp sao
+standard error of the parallax: sai số chuẩn của thị sai
 
 # B1 Physics of Everyday Things
 
