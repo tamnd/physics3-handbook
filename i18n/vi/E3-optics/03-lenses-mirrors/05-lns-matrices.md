@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Ống kính máy ảnh điện thoại có năm hoặc sáu thấu kính thành phần, còn vật kính hiển vi có nhiều hơn. Mỗi thành phần cần dùng @eq:lns-surface hai lần, và ta phải theo dõi từng ảnh trung gian cùng dấu của nó. Có cách nào ghi chép gọn hơn không? Trong gần đúng cận trục, mỗi bước đều tuyến tính theo độ cao và góc của tia. Vì thế mỗi bước là một ma trận hai hàng hai cột, và cả hệ là tích các ma trận đó.
+Ống kính camera điện thoại có năm hoặc sáu thấu kính thành phần, còn vật kính hiển vi có nhiều hơn. Mỗi thành phần cần dùng @eq:lns-surface hai lần, và ta phải theo dõi từng ảnh trung gian cùng dấu của nó. Có cách nào ghi chép gọn hơn không? Trong gần đúng cận trục, mỗi bước đều tuyến tính theo độ cao và góc của tia. Vì thế mỗi bước là một ma trận hai hàng hai cột, và cả hệ là tích các ma trận đó.
 
 ## Tia sáng là một cột hai số
 

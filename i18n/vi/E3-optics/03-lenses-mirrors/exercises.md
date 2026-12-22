@@ -133,7 +133,7 @@ Thấu kính tiêu sắc dán. Thấu kính crown hai mặt lồi, cùng bán k�
 :::
 
 ::: exercise exr:lns-stop-down {level=2 kind=context}
-Ống kính máy ảnh có $f = \qty{50}{mm}$ và khẩu độ đường kính \qty{25}{mm}. Người chụp khép lỗ chắn tới khẩu độ \qty{12.5}{mm}. (a) Vết mờ do quang sai cầu giảm đi bao nhiêu lần? (b) Ánh sáng tới cảm biến giảm đi bao nhiêu lần, và thời gian phơi sáng phải thay đổi thế nào? (c) Sắc sai của ống kính có thay đổi không? Giải thích bằng @eq:lns-chromatic.
+Ống kính camera có $f = \qty{50}{mm}$ và khẩu độ đường kính \qty{25}{mm}. Người chụp khép lỗ chắn tới khẩu độ \qty{12.5}{mm}. (a) Vết mờ do quang sai cầu giảm đi bao nhiêu lần? (b) Ánh sáng tới cảm biến giảm đi bao nhiêu lần, và thời gian phơi sáng phải thay đổi thế nào? (c) Sắc sai của ống kính có thay đổi không? Giải thích bằng @eq:lns-chromatic.
 :::
 
 ## Thực hành

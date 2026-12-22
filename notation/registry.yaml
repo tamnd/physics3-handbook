@@ -3118,6 +3118,14 @@ symbols:
   - latex: 'u_i(y)'
     meaning: 'the contribution of the input $X_i$ to the uncertainty of $y$'
     volume: F2
+  - latex: 'V_\mathrm{d}'
+    macro: 'V_\mathrm{d}'
+    meaning: the hidden volume of the bottle and the tube of a syringe
+    volume: T1
+    local:
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the Abbe number of a glass'
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
     meaning: the step length
@@ -4036,10 +4044,6 @@ symbols:
   - latex: 'H'''
     macro: 'H'''
     meaning: 'the second principal plane'
-    volume: E3
-  - latex: 'V_\mathrm{d}'
-    macro: 'V_\mathrm{d}'
-    meaning: 'the Abbe number of a glass'
     volume: E3
   - latex: 'n_\mathrm{d}'
     macro: 'n_\mathrm{d}'

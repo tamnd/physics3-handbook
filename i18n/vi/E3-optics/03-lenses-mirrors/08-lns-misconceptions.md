@@ -9,7 +9,7 @@ reviewed_by: ""
 Có sáu ý sai thường gặp về thấu kính và ảnh. Mỗi ý dưới đây đi kèm bằng chứng chống lại nó.
 
 ::: misconception mis:lns-half-lens (Che nửa thấu kính thì mất nửa ảnh)
-Mọi điểm của thấu kính đều nhận ánh sáng từ mọi điểm của vật. Vì vậy mỗi phần của thấu kính đều góp phần ánh sáng của nó vào toàn bộ ảnh. Ba tia đặc biệt của @sec:lns-thin-lens chỉ là ba trong số các tia đó. Che nửa trên thấu kính trong bài thực hành của @sec:lns-torch-lab, cả mũi tên vẫn hiện trên bìa. Ảnh chỉ tối đi một nửa. Hạt bụi trên ống kính máy ảnh cũng vậy, nó không để lại vết nào trên ảnh chụp.
+Mọi điểm của thấu kính đều nhận ánh sáng từ mọi điểm của vật. Vì vậy mỗi phần của thấu kính đều góp phần ánh sáng của nó vào toàn bộ ảnh. Ba tia đặc biệt của @sec:lns-thin-lens chỉ là ba trong số các tia đó. Che nửa trên thấu kính trong bài thực hành của @sec:lns-torch-lab, cả mũi tên vẫn hiện trên bìa. Ảnh chỉ tối đi một nửa. Hạt bụi trên ống kính camera cũng vậy, nó không để lại vết nào trên ảnh chụp.
 :::
 
 ::: misconception mis:lns-image-on-screen (Ảnh chỉ hình thành ở chỗ có màn)
@@ -25,7 +25,7 @@ Không thể hứng ảnh ảo trên bìa, vì không có ánh sáng nào đi qu
 :::
 
 ::: misconception mis:lns-image-at-focus (Ảnh luôn hình thành ở tiêu điểm)
-Chỉ ảnh của vật ở xa mới nằm trong mặt phẳng tiêu. Theo công thức thấu kính mỏng của @sec:lns-thin-lens, ảnh rời xa $F'$ khi vật lại gần. Trong bài thực hành của @sec:lns-torch-lab, mũi tên ở \qty{150}{mm} cho ảnh sau thấu kính \qty{314}{mm}, với $f = \qty{102}{mm}$. Vì thế máy ảnh phải dời ống kính để lấy nét vật ở gần.
+Chỉ ảnh của vật ở xa mới nằm trong mặt phẳng tiêu. Theo công thức thấu kính mỏng của @sec:lns-thin-lens, ảnh rời xa $F'$ khi vật lại gần. Trong bài thực hành của @sec:lns-torch-lab, mũi tên ở \qty{150}{mm} cho ảnh sau thấu kính \qty{314}{mm}, với $f = \qty{102}{mm}$. Vì thế camera phải dời ống kính để lấy nét vật ở gần.
 :::
 
 ::: misconception mis:lns-mirror-reverses (Gương đảo trái thành phải)
