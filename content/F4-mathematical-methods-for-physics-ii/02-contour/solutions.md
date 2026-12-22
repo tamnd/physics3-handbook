@@ -137,7 +137,7 @@ The bound is $\pi R/(R^2 - 1)^2 \approx 0.003$ ($0.0032054$). The part of the ar
 :::
 
 ::: solution exr:ctr-arc-estimate
-On the arc $|1 + z^2| \ge R^2 - 1 = 99$, so $|1/(1 + z^2)^2| \le 1/99^2 \approx 1/10^4$, and the arc has the length $\pi R \approx 31$. The part of the arc is at most about $31/10^4 \approx 0.003$; with a calculator, $\pi \times 10/99^2 = 0.0032054$. The integral along the segment is $\tfrac{1}{2}\bigl(\arctan x + x/(1 + x^2)\bigr)$ from $-10$ to $10$, that is $\arctan 10 + 10/101 = 1.471128 + 0.099010 = 1.570138$. The whole loop gives $\pi/2 = 1.570796$, so the arc gives $1.570796 - 1.570138 = 0.000659$, about a fifth of the bound. The bound takes the smallest value of $|1 + z^2|$, found only at the top of the arc, as if it held everywhere on it.
+On the arc $|1 + z^2| \ge R^2 - 1 = 99$, so $|1/(1 + z^2)^2| \le 1/99^2 \approx 1/10^4$, and the arc has the length $\pi R \approx 31$. The part of the arc is at most about $31/10^4 \approx 0.003$; with a calculator, $\pi \times 10/99^2 = 0.0032054$. The integral along the segment is $\tfrac{1}{2}\bigl(\arctan x + x/(1 + x^2)\bigr)$ from $-10$ to $10$, that is $\arctan 10 + 10/101 = 1.4711277 + 0.0990099 = 1.5701376$. The whole loop gives $\pi/2 = 1.5707963$, so the arc gives $1.5707963 - 1.5701376 = 0.0006587$, about a fifth of the bound. The bound takes the smallest value of $|1 + z^2|$, found only at the top of the arc, as if it held everywhere on it.
 :::
 
 ::: answer exr:ctr-quartic
@@ -180,7 +180,7 @@ Integrate $e^{ikz}/\bigl((z - b)^2 + a^2\bigr)$ along the real axis and close th
 $$ \int_{-\infty}^{\infty}\frac{e^{ikx}}{(x - b)^2 + a^2}\,\mathrm{d}x = 2\pi i\,\frac{e^{-ka}e^{ikb}}{2ia} = \frac{\pi}{a}\,e^{-ka}(\cos kb + i\sin kb) . $$
 With $e^{ikx} = \cos kx + i\sin kx$ and a real line shape, the real part is the integral with $\cos kx$ and the imaginary part the one with $\sin kx$. For $b = 0$ the first is @eq:ctr-cos-integral, and the second is zero, as it must be for an odd integrand.
 
-(b) $\pi/a = 6.283185$, $e^{-ka} = e^{-0.5} = 0.606531$, $\cos 2 = -0.416147$ and $\sin 2 = 0.909297$. The integrals are $6.283185 \times 0.606531 \times (-0.416147) = -1.585913$ and $6.283185 \times 0.606531 \times 0.909297 = 3.465282$. A numerical sum of the first from $-4000$ to $4000$ gives $-1.585913$.
+(b) $\pi/a = 6.283185$, $e^{-ka} = e^{-0.5} = 0.606531$, $\cos 2 = -0.416147$ and $\sin 2 = 0.909297$. The integrals are $(\pi/a)\,e^{-ka}\cos 2 = -1.585913$ and $(\pi/a)\,e^{-ka}\sin 2 = 3.465282$. A numerical sum of the first from $-4000$ to $4000$ gives $-1.585913$.
 
 (c) The line has most of its weight within a few half-widths of $x = b = 2$, and there $\cos x$ is negative, from $\cos 1.5 = 0.0707$ at the edge to $\cos 2 = -0.4161$ at the centre and $\cos 2.5 = -0.8011$. The integral weighs the cosine with the line, so it is negative.
 :::

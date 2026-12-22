@@ -1,7 +1,7 @@
 ---
 title: Cực điểm và thặng dư
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/03-ctr-laurent.md
-source_hash: "3f0322d8"
+source_hash: "79deba80"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hai chuỗi Laurent của $1/\bigl(z(z - 2)\bigr)$. (a) Các điểm $0$ và $2$
 
 ## Cực điểm và cấp của chúng
 
-Nếu chuỗi Laurent quanh $z_0$, trong một vành khuyên $0 < |z - z_0| < r$, chỉ có hữu hạn lũy thừa âm, thì lũy thừa thấp nhất $(z - z_0)^{-p}$ xác định cấp: $z_0$ là một *cực điểm cấp* $p$, một cực điểm đơn khi $p = 1$ và một cực điểm kép khi $p = 2$. Gần cực điểm, lũy thừa thấp nhất chiếm ưu thế, và $|f| \approx |a_{-p}|/s^p$ tại khoảng cách nhỏ $s$ tới nó. Điểm $0$ là một cực điểm đơn của $1/\bigl(z(z - 2)\bigr)$, với $a_{-1} = -\tfrac{1}{2}$, và điểm $2$ cũng vậy. Một chuỗi có vô hạn lũy thừa âm đánh dấu một *điểm bất thường cốt yếu*, như tại $0$ với $e^{1/z} = 1 + 1/z + 1/(2z^2) + \cdots$, gần đó hàm tiến sát tùy ý tới mọi giá trị phức.
+Nếu chuỗi Laurent quanh $z_0$, trong một vành khuyên $0 < |z - z_0| < r$, chỉ có hữu hạn lũy thừa âm, thì lũy thừa thấp nhất $(z - z_0)^{-p}$ xác định cấp: $z_0$ là một *cực điểm cấp* $p$, một cực điểm đơn khi $p = 1$ và một cực điểm kép khi $p = 2$. Gần cực điểm, lũy thừa thấp nhất chiếm ưu thế (@fig:ctr-poles), và $|f| \approx |a_{-p}|/s^p$ tại khoảng cách nhỏ $s$ tới nó. Điểm $0$ là một cực điểm đơn của $1/\bigl(z(z - 2)\bigr)$, với $a_{-1} = -\tfrac{1}{2}$, và điểm $2$ cũng vậy. Một chuỗi có vô hạn lũy thừa âm đánh dấu một *điểm bất thường cốt yếu*, như tại $0$ với $e^{1/z} = 1 + 1/z + 1/(2z^2) + \cdots$, gần đó hàm tiến sát tùy ý tới mọi giá trị phức.
 
 ::: figure fig:ctr-poles {fig=f4-02-poles width=1}
 Cực điểm đơn và cực điểm kép. (a) Các đường mức $|f| = 0{,}5$, $1$, $2$ và $4$ của $f = 1/(z^2 + 1)$, quanh các cực điểm đơn của nó tại $\pm i$ (chấm). Các mức $2$ và $4$ khép kín quanh mỗi cực điểm, mức $1$ là một hình số tám đi qua $0$, và mức $0{,}5$, xa hơn, là một hình bầu dục bao quanh cả hai. (b) $|f|$ theo khoảng cách $s$ tới cực điểm tại $i$, dọc theo trục ảo hướng lên, trên thang logarit, với $1/(z^2 + 1)$ (màu mực) và với $1/(z^2 + 1)^2$ (màu nhấn). Gần cực điểm các đồ thị là các đường thẳng với hệ số góc $-1$ và $-2$, cấp của cực điểm.

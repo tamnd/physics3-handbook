@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/solutions.md
-source_hash: "fe133c0f"
+source_hash: "ccad293a"
 translator: agent
 reviewed_by: ""
 ---
@@ -141,7 +141,7 @@ Cận là $\pi R/(R^2 - 1)^2 \approx 0{,}003$ ($0{,}0032054$). Phần của cung
 :::
 
 ::: solution exr:ctr-arc-estimate
-Trên cung $|1 + z^2| \ge R^2 - 1 = 99$, nên $|1/(1 + z^2)^2| \le 1/99^2 \approx 1/10^4$, và cung có độ dài $\pi R \approx 31$. Phần của cung nhiều nhất vào khoảng $31/10^4 \approx 0{,}003$; với máy tính, $\pi \times 10/99^2 = 0{,}0032054$. Tích phân dọc đoạn thẳng là $\tfrac{1}{2}\bigl(\arctan x + x/(1 + x^2)\bigr)$ từ $-10$ tới $10$, tức là $\arctan 10 + 10/101 = 1{,}471128 + 0{,}099010 = 1{,}570138$. Cả vòng cho $\pi/2 = 1{,}570796$, nên cung cho $1{,}570796 - 1{,}570138 = 0{,}000659$, khoảng một phần năm của cận. Cận lấy giá trị nhỏ nhất của $|1 + z^2|$, chỉ đạt được tại đỉnh của cung, như thể nó đúng ở mọi nơi trên cung.
+Trên cung $|1 + z^2| \ge R^2 - 1 = 99$, nên $|1/(1 + z^2)^2| \le 1/99^2 \approx 1/10^4$, và cung có độ dài $\pi R \approx 31$. Phần của cung nhiều nhất vào khoảng $31/10^4 \approx 0{,}003$; với máy tính, $\pi \times 10/99^2 = 0{,}0032054$. Tích phân dọc đoạn thẳng là $\tfrac{1}{2}\bigl(\arctan x + x/(1 + x^2)\bigr)$ từ $-10$ tới $10$, tức là $\arctan 10 + 10/101 = 1{,}4711277 + 0{,}0990099 = 1{,}5701376$. Cả vòng cho $\pi/2 = 1{,}5707963$, nên cung cho $1{,}5707963 - 1{,}5701376 = 0{,}0006587$, khoảng một phần năm của cận. Cận lấy giá trị nhỏ nhất của $|1 + z^2|$, chỉ đạt được tại đỉnh của cung, như thể nó đúng ở mọi nơi trên cung.
 :::
 
 ::: answer exr:ctr-quartic
@@ -184,7 +184,7 @@ Lấy tích phân $e^{ikz}/\bigl((z - b)^2 + a^2\bigr)$ dọc trục thực và 
 $$ \int_{-\infty}^{\infty}\frac{e^{ikx}}{(x - b)^2 + a^2}\,\mathrm{d}x = 2\pi i\,\frac{e^{-ka}e^{ikb}}{2ia} = \frac{\pi}{a}\,e^{-ka}(\cos kb + i\sin kb) . $$
 Với $e^{ikx} = \cos kx + i\sin kx$ và một dạng vạch thực, phần thực là tích phân với $\cos kx$ và phần ảo là tích phân với $\sin kx$. Khi $b = 0$, tích phân thứ nhất là @eq:ctr-cos-integral, và tích phân thứ hai bằng không, đúng như phải thế với một hàm dưới dấu tích phân lẻ.
 
-(b) $\pi/a = 6{,}283185$, $e^{-ka} = e^{-0{,}5} = 0{,}606531$, $\cos 2 = -0{,}416147$ và $\sin 2 = 0{,}909297$. Các tích phân bằng $6{,}283185 \times 0{,}606531 \times (-0{,}416147) = -1{,}585913$ và $6{,}283185 \times 0{,}606531 \times 0{,}909297 = 3{,}465282$. Một tổng số của tích phân thứ nhất từ $-4000$ tới $4000$ cho $-1{,}585913$.
+(b) $\pi/a = 6{,}283185$, $e^{-ka} = e^{-0{,}5} = 0{,}606531$, $\cos 2 = -0{,}416147$ và $\sin 2 = 0{,}909297$. Các tích phân bằng $(\pi/a)\,e^{-ka}\cos 2 = -1{,}585913$ và $(\pi/a)\,e^{-ka}\sin 2 = 3{,}465282$. Một tổng số của tích phân thứ nhất từ $-4000$ tới $4000$ cho $-1{,}585913$.
 
 (c) Vạch có phần lớn trọng số trong phạm vi vài nửa bề rộng quanh $x = b = 2$, và ở đó $\cos x$ âm, từ $\cos 1{,}5 = 0{,}0707$ tại mép tới $\cos 2 = -0{,}4161$ tại tâm và $\cos 2{,}5 = -0{,}8011$. Tích phân lấy trọng số hàm cosin theo vạch, nên nó âm.
 :::
