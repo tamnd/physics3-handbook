@@ -111,3 +111,56 @@ The tank at Homestake held $\qty{615}{t}$ of tetrachloroethylene, $\mathrm{C_2Cl
 ::: exercise exr:str-sno (What SNO counted) {level=1 kind=computation}
 SNO found the flux of boron-8 neutrinos $\qty{1.76e6}{cm^-2 s^-1}$ by the reaction that sees only electron neutrinos and $\qty{5.09e6}{cm^-2 s^-1}$ by the reaction that sees all kinds [@ahmad2002]. (a) What fraction of the neutrinos reach the Earth as electron neutrinos? (b) What flux arrives as the two other kinds? (c) The model predicts $\qty{5.46e6}{cm^-2 s^-1}$ with an error of 12 percent. Does the Sun make as many neutrinos as the model says?
 :::
+
+## The surface and the cycle
+
+::: exercise exr:str-limb-mean (The mean brightness of the disk) {level=3 kind=derivation}
+By @eq:str-limb the disk fades from the centre to the edge. (a) A thin ring of the disk at the distance $r$ from the centre has the area $2\pi r\,\mathrm{d}r$. Write $r$ in terms of $\mu = \cos\theta$, and show that $2\pi r\,\mathrm{d}r = -2\pi R_\odot^2\,\mu\,\mathrm{d}\mu$. (b) Show that the mean brightness over the whole disk is $0.8\,I_\mathrm{c}$. (c) A photo of the Sun is read at its centre only, and the result is taken for the whole disk. By what percent is the light of the disk then too high?
+:::
+
+::: exercise exr:str-umbra-share (The share of a spot) {level=2 kind=computation}
+A large group covers 0.2 percent of the visible disk. Treat all of it as umbra at $\qty{3800}{K}$, on a photosphere at $\qty{5800}{K}$, and leave out the darkening towards the limb. (a) What fraction of its power does a square metre of umbra send out, compared with the photosphere? (b) By what fraction, and by how many watts per square metre of $F_\oplus$, does the group lower the flux at the Earth? (c) Compare it with the largest drop of @sec:str-solar-constant. Why does a real group lower the flux less than this?
+:::
+
+::: exercise exr:str-cycle-read (Reading the cycles) {level=2 kind=data}
+@fig:str-exr-cycle shows the sunspot number since 1950, smoothed over 13 months. (a) Read the year and the height of each maximum. (b) Find the mean time from one maximum to the next. (c) When would you expect the maximum after that of cycle 25? Why is the guess uncertain by a year or more?
+:::
+
+::: figure fig:str-exr-cycle {fig=a1-07-exr-cycle width=0.8}
+The sunspot number from 1950 to 2026, smoothed over 13 months, with a grid for reading (@exr:str-cycle-read). Data: WDC-SILSO, Royal Observatory of Belgium, Brussels [@silso2026].
+:::
+
+::: exercise exr:str-granule-count (How many granules?) {level=1 kind=estimation}
+Take a granule to cover a square $\qty{1000}{km}$ on a side. (a) About how many granules cover the photosphere at any moment? (b) What angle does one granule span from the Earth, in arcseconds? (c) A granule lasts about 8 minutes. About how many granules form on the Sun in a day?
+:::
+
+::: exercise exr:str-wind-loss (What the wind takes) {level=2 kind=estimation}
+The solar wind carries away about $\qty{1.5e9}{kg}$ each second, and the light about $\qty{4.26e9}{kg}$ each second (@ex:str-mass-loss). (a) What fraction of its mass does the Sun lose to the wind in ten billion years at this rate? (b) And to the light? (c) At $\qty{400}{km/s}$, how long does the wind take to reach the Earth, and how much longer is that than the time of light?
+:::
+
+## Lab: the Sun turns
+
+::: exercise exr:str-foreshorten (Squeezed near the limb) {level=2 kind=computation}
+A round spot on the equator of the Sun is carried from the central meridian to the limb, @fig:str-exr-foreshorten. Take $B_0 = 0$. (a) Seen from the Earth, its width from east to west shrinks by the factor $\cos\psi$. How wide does it look at $\psi = \qty{30}{°}$, $\qty{60}{°}$ and $\qty{80}{°}$, as a fraction of its width at the centre? (b) On the equator $X = \sin\psi$. A reading of $X$ is uncertain by 0.005. Find the error of $\psi$ in degrees at $\qty{0}{°}$, $\qty{60}{°}$ and $\qty{80}{°}$. (c) Why should the lab leave out spots beyond about $\qty{70}{°}$?
+:::
+
+::: figure fig:str-exr-foreshorten {fig=a1-07-exr-foreshorten width=0.8}
+A round spot on the equator, drawn at the longitudes $\qty{0}{°}$, $\qty{30}{°}$, $\qty{60}{°}$ and $\qty{80}{°}$ from the central meridian, with the axis of the Sun in the plane of the sky (@exr:str-foreshorten). The spot is drawn far larger than a real one.
+:::
+
+::: exercise exr:str-north-group (The northern group) {level=2 kind=data}
+The group 13667, north of the equator, lies at these places on the images of 6 to 12 May 2024, with $t$ in days from 4 May at 0 h UT [@sdo2026]:
+
+| $t$ (d) | 2.00 | 4.00 | 6.00 | 8.00 |
+| --- | --- | --- | --- | --- |
+| $X$ | $-0.765$ | $-0.492$ | $-0.125$ | 0.268 |
+| $Y$ | 0.478 | 0.493 | 0.500 | 0.499 |
+
+(a) Find $\phi$ and $\psi$ for each image by @eq:str-lab-lat and @eq:str-lab-lon. (b) Fit a line and find $\omega$, $T_\mathrm{syn}$ and $T_\mathrm{sid}$. (c) The longitudes of the data set, computed with the tilt of the axis, give $\qty{26.4}{d}$ for 13667 and $\qty{26.2}{d}$ for 13664. Does the simple method get the order of the two groups right? Which way does the tilt push each of them?
+:::
+
+::: exercise exr:str-tilt (The tilt of the axis) {level=3 kind=derivation}
+Let the north pole of the Sun lean away from us, so that the middle of the disk lies at the latitude $B_0 < 0$ on the Sun. A spot at the latitude $\phi$ and the longitude $\psi$ then has
+$$ Y = \sin\phi\,\cos B_0 - \cos\phi\,\cos\psi\,\sin B_0 . $$
+(a) Show that on the central meridian, $\psi = 0$, the simple latitude $\arcsin Y$ equals $\phi - B_0$. (b) On 8 May 2024 the group 13664 lay at $\phi = \qty{-21.1}{°}$ and $\psi = \qty{9.6}{°}$, with $B_0 = \qty{-3.4}{°}$. Find $Y$ and the simple latitude, and compare with the sample record. (c) Does the tilt make a spot in the north look closer to the equator or farther from it?
+:::

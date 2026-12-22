@@ -1,7 +1,7 @@
 ---
 title: Nhiệt hạch trong lõi
 source: content/A1-astronomy/07-the-sun-as-a-star/04-str-fusion.md
-source_hash: 9d59e5b0
+source_hash: 94adc826
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Chuỗi còn có hai nhánh phụ. Heli-3 cũng có thể kết hợp với hạ
 
 ## Bốn proton và một hạt nhân heli
 
-Năng lượng từ đâu ra? Hạt nhân heli nhẹ hơn bốn proton đã tạo nên nó. Theo khối lượng CODATA tính bằng đơn vị khối lượng nguyên tử, $m_\mathrm{p} = \qty{1.007276}{u}$, còn hạt nhân heli-4 có $m_\alpha = \qty{4.001506}{u}$ [@mohr2025]. Khối lượng mất đi là $\Delta m = 4 m_\mathrm{p} - m_\alpha = \qty{0.027600}{u}$, và tính theo phần của khối lượng ban đầu thì
+Năng lượng từ đâu ra? Hạt nhân heli nhẹ hơn bốn proton đã tạo nên nó. Theo khối lượng CODATA tính bằng đơn vị khối lượng nguyên tử, $m_\mathrm{p} = \qty{1.0072765}{u}$, còn hạt nhân heli-4 có $m_\alpha = \qty{4.0015062}{u}$ [@mohr2025]. Khối lượng mất đi là $\Delta m = 4 m_\mathrm{p} - m_\alpha = \qty{0.027600}{u}$, và tính theo phần của khối lượng ban đầu thì
 $$ \frac{\Delta m}{4 m_\mathrm{p}} = \frac{4 m_\mathrm{p} - m_\alpha}{4 m_\mathrm{p}} = 0.00685 . $$ {#eq:str-mass-defect}
 Như vậy 0,7 phần trăm khối lượng các proton biến thành năng lượng, @fig:str-mass-bar. Một đơn vị khối lượng nguyên tử ứng với $\qty{931.494}{MeV}$, nên $\Delta m\, c^2 = \qty{25.71}{MeV}$.
 

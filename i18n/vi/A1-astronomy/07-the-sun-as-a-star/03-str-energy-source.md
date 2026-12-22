@@ -1,7 +1,7 @@
 ---
 title: Điều gì có thể nuôi Mặt Trời?
 source: content/A1-astronomy/07-the-sun-as-a-star/03-str-energy-source.md
-source_hash: 9df5385b
+source_hash: 50070aa6
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Tháng 8 năm 1920, Arthur Eddington đưa ý tưởng này vào bài diễn vă
 
 @fig:str-timescales đặt ba nguồn cạnh nhau, mỗi nguồn ứng với thời gian nó có thể nuôi Mặt Trời ở công suất hiện nay.
 
-::: figure fig:str-timescales {fig=a1-07-timescales width=1 interactive=str-timescales}
+::: figure fig:str-timescales {fig=a1-07-timescales width=1}
 Mỗi nguồn có thể giữ Mặt Trời sáng ở công suất hiện nay trong bao lâu, trên thang lôgarit của thời gian tính bằng năm. Mặt Trời bằng than chỉ kéo dài vài nghìn năm (@ex:str-coal), Mặt Trời co lại kéo dài vài chục triệu năm (@ex:str-kh). Phản ứng nhiệt hạch hiđrô thành heli trong một phần mười khối lượng kéo dài khoảng 10 tỉ năm. Để so sánh, hình đánh dấu tuổi của Trái Đất và của những hạt cổ nhất trong Hệ Mặt Trời, từ 4,5 đến 4,6 tỉ năm [@connelly2012].
 :::
 
