@@ -1,7 +1,7 @@
 ---
 title: Từ trường và lực Lorentz
 source: content/E1-electricity-and-magnetism/07-magnetic-field/01-mag-field.md
-source_hash: "56fc9bc9"
+source_hash: "6dd0608b"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ Con người biết đến nam châm hơn hai nghìn năm trước khi biết đ
 
 ## Nam châm và la bàn
 
-Mỗi nam châm có hai đầu, nơi lực hút sắt của nó mạnh nhất, gọi là các cực của nó. Treo một thanh nam châm bằng một sợi chỉ, nó sẽ quay cho tới khi một đầu chỉ về hướng bắc. Đầu đó là cực bắc N của nam châm, và đầu kia là cực nam S. Đưa hai nam châm lại gần nhau, bạn tìm ra quy tắc của các cực: hai cực bắc đẩy nhau, hai cực nam đẩy nhau, còn một cực bắc và một cực nam thì hút nhau. Điều này giống với quy tắc của các điện tích, nhưng có một khác biệt lớn. Bạn không thể có được một cực bắc riêng lẻ. Bẻ một thanh nam châm làm đôi, mỗi nửa đều có một cực bắc và một cực nam. Bẻ các nửa đó một lần nữa, điều tương tự lại xảy ra, cho tới tận từng nguyên tử. Chưa ai từng tìm thấy một cực từ riêng lẻ, một đơn cực từ, dù các nhà vật lí đã tìm kiếm nó rất cẩn thận. Chương 8 viết sự kiện này thành một định luật.
+Mỗi nam châm hút sắt mạnh nhất ở hai đầu, gọi là hai cực của nó. Treo một thanh nam châm bằng một sợi chỉ, nó sẽ quay cho tới khi một đầu chỉ về hướng bắc. Đầu đó là cực bắc N của nam châm, và đầu kia là cực nam S. Đưa hai nam châm lại gần nhau, bạn tìm ra quy tắc của các cực: hai cực bắc đẩy nhau, hai cực nam đẩy nhau, còn một cực bắc và một cực nam thì hút nhau. Điều này giống với quy tắc của các điện tích, nhưng có một khác biệt lớn. Bạn không thể có được một cực bắc riêng lẻ. Bẻ một thanh nam châm làm đôi, mỗi nửa đều có một cực bắc và một cực nam. Bẻ các nửa đó một lần nữa, điều tương tự lại xảy ra, cho tới tận từng nguyên tử. Chưa ai từng tìm thấy một cực từ riêng lẻ, một đơn cực từ, dù các nhà vật lí đã tìm kiếm nó rất cẩn thận. Chương 8 viết sự kiện này thành một định luật.
 
-Một kim la bàn là một nam châm nhỏ quay được. Ở gần một nam châm, nó quay cho tới khi đầu bắc của nó chỉ ra xa cực bắc của nam châm và hướng về cực nam của nam châm. Vậy la bàn cho biết một hướng tại mỗi điểm ở gần nam châm. Mạt sắt cho thấy cùng những hướng đó cùng một lúc: mỗi hạt mạt sắt trở thành một nam châm nhỏ, và nó xếp hàng giống như một la bàn nhỏ. @fig:mag-bar-magnet cho thấy hình ảnh đó. Nó giống với hình ảnh các đường sức điện của một lưỡng cực điện (@sec:efl-dipole), và đó không phải là điều ngẫu nhiên. Ta gọi cái mà la bàn chỉ ra là từ trường, $\mathbf{B}$. Tại mỗi điểm, hướng của nó là hướng mà đầu bắc của một kim la bàn nhỏ chỉ tới.
+Một kim la bàn là một nam châm nhỏ quay được. Ở gần một nam châm, nó quay cho tới khi đầu bắc của nó chỉ ra xa cực bắc của nam châm và hướng về cực nam của nam châm. Vậy la bàn cho biết một hướng tại mỗi điểm ở gần nam châm. Mạt sắt cho thấy tất cả những hướng đó cùng một lúc: mỗi hạt mạt sắt trở thành một nam châm nhỏ, và nó xoay theo từ trường như một la bàn nhỏ. @fig:mag-bar-magnet cho thấy hình ảnh đó. Nó giống với hình ảnh các đường sức điện của một lưỡng cực điện (@sec:efl-dipole), và đó không phải là điều ngẫu nhiên. Ta gọi cái mà la bàn chỉ ra là từ trường, $\mathbf{B}$. Tại mỗi điểm, hướng của nó là hướng mà đầu bắc của một kim la bàn nhỏ chỉ tới.
 
 ::: figure fig:mag-bar-magnet {fig=e1-07-bar-magnet width=1}
 (a) Mạt sắt trên một tấm bìa đặt phía trên một thanh nam châm xếp thành những đường cong ngắn, ở đây được vẽ bằng những nét ngắn. (b) Các đường sức từ của cùng nam châm đó, được tính toán. Ở bên ngoài nam châm, chúng đi ra từ cực bắc N và đi vào cực nam S. Ở bên trong, chúng đi tiếp từ S trở về N, nên mỗi đường là một vòng kín. Các đường nằm sít nhau ở gần các cực, nơi từ trường mạnh. Các kim la bàn nhỏ cho biết hướng của $\mathbf{B}$ tại bốn điểm.
@@ -20,11 +20,11 @@ Một kim la bàn là một nam châm nhỏ quay được. Ở gần một nam c
 
 Các đường sức của $\mathbf{B}$ tuân theo cùng những quy tắc như các đường sức của $\mathbf{E}$: tại mỗi điểm, trường tiếp tuyến với đường sức, và các đường nằm sít nhau ở chỗ trường mạnh. Nhưng một đường sức của $\mathbf{E}$ bắt đầu trên một điện tích dương và kết thúc trên một điện tích âm, còn một đường sức của $\mathbf{B}$ không có điểm đầu và không có điểm cuối. Vì không có cực riêng lẻ, không có chỗ nào để một đường sức kết thúc.
 
-[Thí nghiệm của Oersted]{.idx key="thí nghiệm Oersted"} cho thấy một dòng điện cũng tạo ra từ trường. Cái kim trong @fig:mag-opening quay, nên sợi dây tạo ra một từ trường tại chỗ cái kim. Chương 8 tính từ trường của các dòng điện. Chương 9 cho thấy rằng từ trường của một thanh nam châm cũng thuộc cùng loại đó: các nguyên tử của nó chứa những dòng điện nhỏ của các electron, và cái kim cảm nhận tổng của chúng. Trong chương này, ta coi từ trường là đã cho, do nam châm hoặc dòng điện tạo ra, và hỏi nó làm gì.
+[Thí nghiệm của Oersted]{.idx key="thí nghiệm Oersted"} cho thấy một dòng điện cũng tạo ra từ trường. Cái kim trong @fig:mag-opening quay, nên sợi dây tạo ra một từ trường tại chỗ cái kim. Chương 8 tính từ trường của các dòng điện. Chương 9 cho thấy rằng từ trường của một thanh nam châm cũng thuộc cùng loại đó: các nguyên tử của nó chứa những dòng điện nhỏ của các electron, và kim chịu tác dụng chung của tất cả các dòng điện đó. Trong chương này, ta coi từ trường là đã cho, do nam châm hoặc dòng điện tạo ra, và hỏi nó làm gì.
 
 ## Lực tác dụng lên một điện tích chuyển động
 
-Điện trường được định nghĩa bằng lực tác dụng lên một điện tích thử đứng yên. Một điện tích đứng yên trong từ trường không chịu lực từ nào. Đặt một quả bóng bay nhiễm điện vào giữa hai cực của một nam châm mạnh: từ trường không đẩy nó. Nó bị hút nhẹ về phía các cực, như về phía một bức tường, nhưng bởi một lực điện. Nhưng một điện tích chuyển động qua từ trường thì có chịu một lực. Chùm electron trong một [ống tia âm cực]{.idx} bị uốn cong khi có một nam châm đến gần. Các thí nghiệm với chùm hạt mang điện cho bốn sự kiện về lực này.
+Ta đã định nghĩa điện trường bằng lực tác dụng lên một điện tích thử đứng yên. Hãy thử làm như vậy với nam châm: đặt một quả bóng bay nhiễm điện vào giữa hai cực của một nam châm mạnh. Nó bị hút nhẹ về phía các cực, như về phía một bức tường, nhưng đó là do lực điện. Từ trường không đẩy nó, vì một điện tích đứng yên không chịu lực từ. Bây giờ hãy cho điện tích chuyển động. Chùm electron trong một [ống tia âm cực]{.idx} bị uốn cong khi có một nam châm đến gần, vậy một điện tích chuyển động thì chịu lực. Các thí nghiệm với chùm hạt mang điện cho bốn sự kiện về lực này.
 
 1. Độ lớn của nó tỉ lệ với điện tích $q$ và với tốc độ $v$. Một điện tích đứng yên không chịu lực từ.
 2. Nó bằng không khi điện tích chuyển động dọc theo từ trường, cùng chiều với $\mathbf{B}$ hoặc ngược chiều với nó.
@@ -45,7 +45,7 @@ $$ F = |q|\,vB\sin\theta , $$ {#eq:mag-force-size}
 trong đó $\theta$ là góc giữa $\mathbf{v}$ và $\mathbf{B}$.
 :::
 
-Để đo $\mathbf{B}$ tại một điểm, cho các điện tích thử đi qua điểm đó theo nhiều hướng. Hướng mà lực bằng không là đường thẳng chứa $\mathbf{B}$. Một điện tích chuyển động vuông góc với đường thẳng đó chịu lực lớn nhất, $F = |q|vB$, và lực này cho $B$. Sau đó dấu của lực tác dụng lên một điện tích dương xác định $\mathbf{B}$ hướng theo chiều nào trên đường thẳng đó. Hướng này trùng với hướng của đầu bắc của một kim la bàn.
+Để đo $\mathbf{B}$ tại một điểm, cho các điện tích thử đi qua điểm đó theo nhiều hướng. Phương chuyển động mà lực bằng không là phương của $\mathbf{B}$. Một điện tích chuyển động vuông góc với phương đó chịu lực lớn nhất, $F = |q|vB$, và lực này cho $B$. Cuối cùng, chiều của lực tác dụng lên một điện tích dương cho biết $\mathbf{B}$ hướng theo chiều nào trên phương đó. Hướng này trùng với hướng của đầu bắc của một kim la bàn.
 
 Hướng của $\mathbf{v}\times\mathbf{B}$ được cho bởi [quy tắc bàn tay phải]{.idx} (@fig:mag-right-hand), như với mômen lực $\mathbf{r}\times\mathbf{F}$ trong @fig:torque-cross-product. Duỗi các ngón tay của bàn tay phải theo $\mathbf{v}$, rồi gập chúng về phía $\mathbf{B}$ qua góc nhỏ hơn. Khi đó ngón cái chỉ theo $\mathbf{v}\times\mathbf{B}$. Đó là hướng của lực tác dụng lên một điện tích dương. Với một điện tích âm, lực hướng theo chiều ngược lại (@fig:mag-force-signs). Theo các thành phần, với $\mathbf{v} = (v_x, v_y, v_z)$ và $\mathbf{B} = (B_x, B_y, B_z)$,
 $$ \mathbf{v}\times\mathbf{B} = (v_yB_z - v_zB_y,\ v_zB_x - v_xB_z,\ v_xB_y - v_yB_x) . $$
@@ -64,7 +64,7 @@ Từ @eq:mag-force-size, đơn vị của $B$ là niutơn trên culông và trê
 $$ \qty{1}{T} = \qty{1}{N s/(C m)} = \qty{1}{N/(A m)} . $$ {#eq:mag-tesla}
 Dạng thứ hai dùng ampe, $\qty{1}{A} = \qty{1}{C/s}$ (Chương 6). Một điện tích một culông chuyển động với tốc độ một mét trên giây vuông góc với một từ trường một tesla chịu một lực một niutơn. Một đơn vị cũ hơn, vẫn còn thông dụng, là gauss: $\qty{1}{G} = \qty{1e-4}{T}$.
 
-Một tesla là một từ trường mạnh. [Từ trường của Trái Đất]{.idx key="từ trường!của Trái Đất"} ở bề mặt của nó nằm giữa $\qty{25}{\mu T}$ và $\qty{65}{\mu T}$, tuỳ theo nơi. Một nam châm dán tủ lạnh có vài militesla ở bề mặt của nó, và một [nam châm neodymi]{.idx} nhỏ có khoảng $\qty{0.5}{T}$. Nam châm của một [máy chụp cộng hưởng từ]{.idx key="chụp cộng hưởng từ"} ở bệnh viện có $\qty{1.5}{T}$ hoặc $\qty{3}{T}$. Các từ trường ổn định mạnh nhất tạo ra được trong phòng thí nghiệm vào khoảng $\qty{45}{T}$. Một số sao neutron có $\qty{1e8}{T}$ và hơn nữa. @fig:mag-field-ladder cho thấy các từ trường này trên cùng một thang.
+Một tesla là một từ trường mạnh. [Từ trường của Trái Đất]{.idx key="từ trường!của Trái Đất"} ở bề mặt của nó nằm giữa $\qty{25}{\mu T}$ và $\qty{65}{\mu T}$, tùy theo nơi. Một nam châm dán tủ lạnh có vài militesla ở bề mặt của nó, và một [nam châm neodymi]{.idx} nhỏ có khoảng $\qty{0.5}{T}$. Nam châm của một [máy chụp cộng hưởng từ]{.idx key="chụp cộng hưởng từ"} ở bệnh viện có $\qty{1.5}{T}$ hoặc $\qty{3}{T}$. Các từ trường ổn định mạnh nhất tạo ra được trong phòng thí nghiệm vào khoảng $\qty{45}{T}$. Một số sao neutron có $\qty{1e8}{T}$ và hơn nữa. @fig:mag-field-ladder cho thấy các từ trường này trên cùng một thang.
 
 ::: figure fig:mag-field-ladder {fig=e1-07-field-ladder width=0.9}
 Các từ trường trên một thang lũy thừa của mười, tính bằng tesla. Các giá trị là độ lớn điển hình, không chính xác. Từ dưới lên: từ trường của tim người ở ngực, từ trường của Trái Đất, rồi một nam châm dán tủ lạnh và một nam châm neodymi ở bề mặt của chúng. Phía trên là một máy chụp cộng hưởng từ, từ trường ổn định mạnh nhất của một phòng thí nghiệm, và từ trường của các sao neutron.
@@ -75,7 +75,7 @@ Các từ trường trên một thang lũy thừa của mười, tính bằng te
 
 Lấy trục $x$ hướng về phía đông, $y$ hướng về phía bắc và $z$ hướng lên trên. Vận tốc nằm theo $x$ và từ trường theo $y$, nên $\theta = 90^\circ$ và $\mathbf{v}\times\mathbf{B}$ hướng theo $\hat{\mathbf{x}}\times\hat{\mathbf{y}} = \hat{\mathbf{z}}$, thẳng lên trên. Với $B = \qty{30}{\mu T}$, độ lớn của lực là
 $$ F = evB = \const[4]{e} \times \qty{1.0e7}{m/s} \times \qty{30e-6}{T} = \qty{4.8e-17}{N} . $$
-Trọng lượng của proton là $F_\mathrm{g} = m_\mathrm{p}g = \const[4]{m_p} \times \const{g} = \qty{1.64e-26}{N}$. Tỉ số là $F/F_\mathrm{g} = \qty{2.9e9}{}$. Với một hạt mang điện chuyển động nhanh, trọng lực không đóng vai trò gì.
+Trọng lượng của proton là $F_\mathrm{g} = m_\mathrm{p}g = \const[4]{m_p} \times \const{g} = \qty{1.64e-26}{N}$. Tỉ số là $F/F_\mathrm{g} = \qty{2.9e9}{}$. So với lực từ tác dụng lên proton này, trọng lượng của nó không đáng kể.
 :::
 
 ::: example ex:mag-electron-components (Một lực tính từ các thành phần)
@@ -88,7 +88,7 @@ $$ F_y = e v_x B_z = \qty{1.28e-13}{N} , \qquad F_z = -e v_x B_y = \qty{-9.6e-14
 
 ## Lực từ không sinh công
 
-Lực từ luôn vuông góc với vận tốc. Chỉ một sự kiện này thôi đã dẫn tới một hệ quả lớn.
+Nam châm có thể làm một điện tích chạy nhanh hơn không? Lực từ luôn vuông góc với vận tốc, và chỉ riêng điều này đã cho câu trả lời.
 
 ::: derivation der:mag-no-work (Lực từ không sinh công)
 Công suất của một lực $\mathbf{F}$ tác dụng lên một vật có vận tốc $\mathbf{v}$ là $P = \mathbf{F}\cdot\mathbf{v}$ (@eq:power-force-velocity). Với lực từ,

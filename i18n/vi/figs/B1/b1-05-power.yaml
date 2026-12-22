@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-05-power.py in Vietnamese.
+'total': 'tổng'
+'rolling': 'lăn'
+'drag': 'cản gió'
+? 'A graph of the power in watts, from 0 to 400, against the speed in kilometres per hour, from 0 to 40. The solid curve of the total power starts at 0, rises slowly and then faster, and reaches about 370 watts at 40. A dashed straight line, the rolling part, rises from 0 to about 44 watts at 40. A dashed curve, the drag part, starts flat and rises to about 330 watts at 40; it crosses the rolling line near 15 kilometres per hour. A dotted horizontal line at 100 watts meets the total curve at a dot, and a dotted vertical line drops from the dot to 24.3 kilometres per hour.'
+: 'Đồ thị công suất tính bằng oát, từ 0 tới 400, theo tốc độ tính bằng kilômét trên giờ, từ 0 tới 40. Đường cong liền của công suất tổng bắt đầu ở 0, đi lên chậm rồi nhanh hơn, và đạt khoảng 370 oát ở 40. Một đường thẳng nét đứt, phần lăn, đi lên từ 0 tới khoảng 44 oát ở 40. Một đường cong nét đứt, phần cản gió, bắt đầu nằm ngang và đi lên tới khoảng 330 oát ở 40; nó cắt đường lăn gần 15 kilômét trên giờ. Một đường chấm nằm ngang ở 100 oát gặp đường tổng tại một chấm, và một đường chấm thẳng đứng đi xuống từ chấm đó tới 24,3 kilômét trên giờ.'

@@ -2,7 +2,7 @@
 title: Ampère's law
 ---
 
-The Biot-Savart law gives the field of any circuit, but the integral is often hard. For charges, Gauss's law of Chapter 3 gave the field of a sphere, a line and a plane in a few lines, from a statement about the flux through a closed surface. The magnetic field has a law of the same kind. It is not about the flux through a closed surface, which is always zero for $\mathbf{B}$, as @sec:bsv-differential shows. It is about the [line integral]{.idx} round a closed curve.
+Walk once round a long wire with a current. Close to the wire the field is strong and the way round is short. Ten times farther out the field is ten times weaker, and the way round is ten times longer. So the field times the length of the way is the same for both walks. This is no accident of circles. It leads to a law for every closed curve, about the [line integral]{.idx} of $\mathbf{B}$ round it. The Biot-Savart law gives the field of any circuit, but the integral is often hard. With the new law you find some fields in a few lines, as with Gauss's law in Chapter 3. Gauss's law speaks about the flux through a closed surface, and for $\mathbf{B}$ this flux is always zero, as @sec:bsv-differential shows. That is why the new law speaks about a curve.
 
 ## Circulation
 

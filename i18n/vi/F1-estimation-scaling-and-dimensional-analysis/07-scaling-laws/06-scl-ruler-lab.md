@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: một cái thước biết hát"
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/06-scl-ruler-lab.md
-source_hash: "56836422"
+source_hash: "ecab9435"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Giữ một cái thước nằm phẳng trên bàn với một phần của nó chìa ra ngoài mép, và gảy đầu tự do. Nó dao động và phát ra một tiếng vo vo trầm. Phần tự do càng ngắn thì nốt càng cao. Theo @eq:scl-beam, cái thước là một thanh có một bề dày, và tần số của nó phải giảm theo $L^{-2}$ với chiều dài tự do $L$. Bài thực hành này kiểm tra số mũ.
+Một cây thước có kiểm tra được định luật tỉ lệ không? Đặt thước nằm phẳng trên bàn, chìa một phần ra ngoài mép, rồi gảy đầu tự do. Thước rung và kêu vo vo trầm, phần tự do càng ngắn thì nốt càng cao. Thước là thanh có bề dày không đổi, nên theo @eq:scl-beam tần số phải giảm theo $L^{-2}$ với chiều dài tự do $L$. Bài thực hành này kiểm tra số mũ ấy.
 
 ::: lab lab:scl-singing-ruler (Một cái thước biết hát) {kind=home kit=phone}
 *Mục tiêu.* Đo tần số thấp nhất của một cái thước thép ở năm chiều dài tự do từ 5 cm đến 10 cm. Tìm số mũ của $L$ từ một phép khớp trên các trục logarit, và so sánh nó với $-2$.
@@ -23,7 +23,7 @@ Giữ một cái thước nằm phẳng trên bàn với một phần của nó 
 6. Tìm trung bình $\bar f$ của năm số đọc ở mỗi chiều dài và độ bất định chuẩn của nó. Vẽ $\log \bar f$ theo $\log L$, khớp một đường thẳng, và tìm độ dốc của nó.
 
 ::: safety
-Quyển sách phải giữ thước chắc chắn. Giữ mặt của bạn, và mặt của người khác, ngoài đường đi của đầu tự do, và không uốn thước quá 1 cm. Một cái thước có đầu sắc hoặc bị gãy có thể làm đứt tay: hãy dùng thước có đầu nhẵn.
+Quyển sách phải giữ thước thật chắc. Giữ mặt bạn và mặt người khác tránh xa đường đi của đầu tự do. Không uốn thước quá 1 cm. Thước có đầu sắc hoặc bị gãy có thể làm đứt tay: hãy dùng thước có đầu nhẵn.
 :::
 :::
 
@@ -33,7 +33,7 @@ Cách bố trí của @lab:scl-singing-ruler. Một quyển sách giữ thước
 
 ## Phân tích
 
-*Số đọc mô phỏng.* Các số đọc của mục này là mô phỏng, không phải đo thật. Hãy dùng số đọc của chính bạn. Chúng được tính từ @eq:scl-beam cho một cái thước dày 0,80 mm, với một độ phân tán ngẫu nhiên 1 %. Chiều dài trong phép tính lớn hơn chiều dài tự do 4 mm, như phần sau giải thích.
+*Số đọc mô phỏng.* Các số đọc trong mục này là mô phỏng, không phải đo thật, nên hãy dùng số đọc của chính bạn. Chúng được tính từ @eq:scl-beam cho thước dày 0,80 mm, với độ phân tán ngẫu nhiên 1 %. Chiều dài trong công thức lớn hơn chiều dài tự do 4 mm, vì lí do nêu ở phần sau.
 
 | $L$ (cm) | Năm số đọc (Hz) | $\bar f$ (Hz) |
 | --- | --- | --- |
@@ -43,14 +43,14 @@ Cách bố trí của @lab:scl-singing-ruler. Một quyển sách giữ thước
 | 8,0 | 91,8; 92,9; 91,1; 93,4; 92,0 | 92,2 ± 0,4 |
 | 10,0 | 60,4; 59,6; 61,0; 60,0; 59,3 | 60,1 ± 0,3 |
 
-Mỗi độ bất định là độ bất định chuẩn của trung bình năm số đọc. Phép khớp bình phương tối thiểu với năm điểm của $\log \bar f$ theo $\log L$ cho độ dốc $-1.881 \pm 0.011$ (@fig:scl-lab-loglog). Giá trị đó cao hơn $-2$ tới 11 độ bất định chuẩn.
+Mỗi độ bất định là độ bất định chuẩn của trung bình năm số đọc. Khớp bình phương tối thiểu năm điểm $\log \bar f$ theo $\log L$ cho độ dốc $-1.881 \pm 0.011$ (@fig:scl-lab-loglog). Giá trị này cao hơn $-2$ tới 11 độ bất định chuẩn, nên hẳn còn thiếu điều gì đó.
 
 ::: figure fig:scl-lab-loglog {fig=f1-07-lab-loglog width=0.8}
 Tần số của @lab:scl-singing-ruler theo chiều dài tự do, trên các trục logarit, với các thanh bằng một độ bất định chuẩn và đường thẳng của phép khớp. Các số đọc là mô phỏng. Đường nét đứt có độ dốc $-2$ của @eq:scl-beam.
 :::
 
-*Điều kiện.* @eq:scl-beam đúng với một thanh được giữ cứng tại điểm mà chiều dài tự do của nó bắt đầu. Một cái bàn và một quyển sách không giữ nó cứng. Thước uốn một chút dưới quyển sách và phía sau mép bàn, nên nó dao động như thể nó dài hơn một chút, với chiều dài $L + \delta$. Chiều dài thêm $\delta$ như nhau ở mọi $L$, nên nó quan trọng nhất với các chiều dài ngắn, và nó làm độ dốc bớt dốc.
+*Điều kiện.* @eq:scl-beam đúng với thanh được giữ cứng tại điểm bắt đầu chiều dài tự do. Bàn và sách không giữ thước cứng như vậy. Thước hơi uốn dưới quyển sách, phía sau mép bàn, nên nó rung như thể dài hơn một chút, với chiều dài $L + \delta$. Phần dài thêm $\delta$ như nhau ở mọi $L$. Vì thế nó ảnh hưởng nhiều nhất ở các chiều dài ngắn, và làm đường khớp bớt dốc.
 
-*Một phép kiểm tra điều kiện.* Nếu $f = C/(L+\delta)^{2}$, thì $1/\sqrt{f} = (L + \delta)/\sqrt{C}$, một đường thẳng theo $L$. Đường khớp của $1/\sqrt{\bar f}$ theo $L$ cắt trục tại $L = -\delta$, và nó cho $\delta = \qty{4.3}{mm} \pm \qty{0.2}{mm}$. Độ bất định dùng hiệp phương sai của độ dốc và tung độ gốc của phép khớp, vì hai đại lượng này đến từ cùng các điểm. Với $L + \delta$ thay cho $L$, phép khớp trên các trục logarit cho độ dốc $-1.998 \pm 0.004$, cách $-2$ là 0,5 độ bất định chuẩn. Đây chỉ là một phép kiểm tra tính nhất quán, vì phép khớp cho $\delta$ đã giả định số mũ $-2$.
+*Một phép kiểm tra điều kiện.* Làm sao tìm $\delta$? Nếu $f = C/(L+\delta)^{2}$ thì $1/\sqrt{f} = (L + \delta)/\sqrt{C}$, là đường thẳng theo $L$. Đường khớp $1/\sqrt{\bar f}$ theo $L$ cắt trục tại $L = -\delta$, cho $\delta = \qty{4.3}{mm} \pm \qty{0.2}{mm}$. Độ dốc và tung độ gốc đến từ cùng các điểm, nên độ bất định dùng hiệp phương sai của chúng. Thay $L$ bằng $L + \delta$, phép khớp trên trục logarit cho độ dốc $-1.998 \pm 0.004$, cách $-2$ là 0,5 độ bất định chuẩn. Nhưng phép khớp tìm $\delta$ đã giả định số mũ $-2$, nên đây chỉ là phép kiểm tra tính nhất quán.
 
-*Bài thực hành cho thấy gì.* Định luật $f \propto L^{-2}$ đúng với một thanh có kẹp cứng. Một kẹp thật thêm vào một chiều dài nhỏ và cố định. Chiều dài đó làm thay đổi số mũ khớp được nhiều hơn nhiều so với độ phân tán của các số đọc. Một phép khớp chiều dài thêm kiểm tra điều kiện, và khi đó định luật đúng.
+*Bài thực hành cho thấy gì.* Định luật $f \propto L^{-2}$ đúng với thanh có kẹp cứng. Kẹp thật thêm vào một đoạn ngắn cố định, mà đoạn này làm số mũ khớp được thay đổi nhiều hơn hẳn độ phân tán của số đọc. Khớp đoạn dài thêm sẽ kiểm tra điều kiện này, và với đoạn đó định luật đúng.

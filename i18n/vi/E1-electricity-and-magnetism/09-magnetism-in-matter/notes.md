@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/notes.md
-source_hash: "2b986d8e"
+source_hash: "739591a9"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -9,12 +9,12 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Năm 1820, Ampère cho rằng từ tính của sắt đến từ những dòng điện nhỏ chạy vòng bên trong nó, và @sec:mmt-magnetization cho thấy bức tranh này cho đúng từ trường. Năm 1845, Faraday phát hiện rằng mọi vật chất đều phản ứng với một nam châm mạnh, và ông đặt tên cho hai kiểu phản ứng là nghịch từ và thuận từ. Pierre Curie đo độ cảm từ của nhiều chất ở nhiệt độ lên đến hơn 1000 °C và tìm ra định luật $\chi_m = C/T$ cùng nhiệt độ mà trên đó sắt không còn là chất sắt từ [@curie1895]. Năm 1907, Pierre Weiss giải thích trật tự của một chất sắt từ bằng một từ trường nội tại mạnh và các đômen, nhưng nguyên nhân của từ trường này chưa được biết cho đến khi có cơ học lượng tử.
+Năm 1820, Ampère cho rằng từ tính của sắt là do những dòng điện chạy vòng bên trong nó, và @sec:mmt-magnetization cho thấy hình dung này cho đúng từ trường. Năm 1845, Faraday phát hiện rằng mọi vật chất đều phản ứng với một nam châm mạnh, và ông đặt tên cho hai kiểu phản ứng là nghịch từ và thuận từ. Pierre Curie đo độ cảm từ của nhiều chất ở nhiệt độ lên đến hơn 1000 °C và tìm ra định luật $\chi_m = C/T$ cùng nhiệt độ mà trên đó sắt không còn là chất sắt từ [@curie1895]. Năm 1907, Pierre Weiss giải thích trật tự của một chất sắt từ bằng một từ trường nội tại mạnh và các đômen, nhưng nguyên nhân của từ trường này chưa được biết cho đến khi có cơ học lượng tử.
 :::
 
-Trong luận án năm 1919, van Leeuwen chứng minh rằng trong vật lí cổ điển, ở trạng thái cân bằng nhiệt, độ từ hoá của vật chất đúng bằng không [@vanleeuwen1921]. Một khí electron cổ điển không có nghịch từ và không có thuận từ. Vì thế từ tính của vật chất là một hiệu ứng lượng tử, và các mô hình cổ điển của @sec:mmt-dia-para cho đúng bậc độ lớn chỉ vì chúng mượn kích thước của quỹ đạo và mômen của electron từ cơ học lượng tử.
+Trong luận án năm 1919, van Leeuwen chứng minh rằng trong vật lí cổ điển, ở trạng thái cân bằng nhiệt, độ từ hóa của vật chất đúng bằng không [@vanleeuwen1921]. Một khí electron cổ điển không có nghịch từ và không có thuận từ. Vì thế từ tính của vật chất là một hiệu ứng lượng tử, và các mô hình cổ điển của @sec:mmt-dia-para cho đúng bậc độ lớn chỉ vì chúng mượn kích thước của quỹ đạo và mômen của electron từ cơ học lượng tử.
 
-Năm 1922, Stern và Gerlach cho một chùm nguyên tử bạc đi qua một từ trường không đều và thấy hai vệt tách rời trên tấm kính, chứ không phải một dải rộng [@gerlach1922]. Họ nghĩ rằng họ đã thấy sự lượng tử hoá của quỹ đạo; spin của electron đến năm 1925 mới được đề xuất.
+Năm 1922, Stern và Gerlach cho một chùm nguyên tử bạc đi qua một từ trường không đều và thấy hai vệt tách rời trên tấm kính, chứ không phải một dải rộng [@gerlach1922]. Họ nghĩ rằng họ đã thấy sự lượng tử hóa của quỹ đạo; spin của electron đến năm 1925 mới được đề xuất.
 
 Con ếch của @fig:mmt-frog lơ lửng vào năm 1997 trong lòng một nam châm $\qty{16}{T}$ tại phòng thí nghiệm từ trường mạnh ở Nijmegen. Berry và Geim giải thích vì sao một vật nghịch từ có thể lơ lửng ổn định trong khi một nam châm đặt trên một nam châm thì không [@berry1997].
 

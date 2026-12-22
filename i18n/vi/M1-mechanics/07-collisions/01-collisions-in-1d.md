@@ -1,12 +1,12 @@
 ---
 title: Va chạm trong một chiều
 source: content/M1-mechanics/07-collisions/01-collisions-in-1d.md
-source_hash: "a5a9dc39"
+source_hash: "4028b38e"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Hai xe lăn về phía nhau trên một đường ray thẳng, va vào nhau rồi rời xa nhau. Chương 5 đã cho một quy luật của [va chạm]{.idx sub="một chiều"}: động lượng toàn phần như nhau trước và sau va chạm. Nhưng có hai tốc độ cần tìm sau va chạm, và một phương trình không thể cho hai ẩn số. Mục này bổ sung quy luật thứ hai cho hai trường hợp: va chạm trong đó các vật dính vào nhau, và va chạm trong đó không có động năng nào bị mất.
+Hai xe lăn về phía nhau trên một đường ray thẳng rồi va vào nhau. Bạn biết mỗi xe lao tới nhanh bao nhiêu. Sau va chạm, mỗi xe rời đi nhanh bao nhiêu? Chương 5 đã cho một quy luật của [va chạm]{.idx sub="một chiều"}: động lượng toàn phần như nhau trước và sau va chạm. Nhưng bạn phải tìm hai tốc độ, mà một phương trình thì không đủ để tìm hai ẩn số. Bạn cần biết thêm điều gì đó về cách hai xe va vào nhau. Mục này bổ sung quy luật thứ hai cho hai trường hợp: hai xe dính vào nhau, hoặc hai xe tách ra mà động năng không mất đi chút nào.
 
 ## Mô hình va chạm ngắn
 
@@ -42,7 +42,7 @@ Một va chạm là một **va chạm mềm** khi các vật dính vào nhau và
 
 Từ "đàn hồi" không có nghĩa là các vật mềm hay co giãn được. Một viên bi thép rơi trên một tấm thép nảy lên gần như cao bằng độ cao nó đã rơi, và va chạm của nó gần như đàn hồi. Một cục bột nhào mềm hoàn toàn không nảy lên. Trong mỗi va chạm thực của các vật lớn, một phần động năng bị mất. Va chạm đàn hồi là một giới hạn mà một số va chạm tiến gần đến. Va chạm của các nguyên tử khí hiếm ở nhiệt độ phòng là đàn hồi. Năng lượng của một va chạm như vậy quá nhỏ để thay đổi trạng thái của các electron trong nguyên tử, và nguyên tử không có chuyển động bên trong nào khác.
 
-Động năng cũng có thể tăng lên trong một va chạm. Điều này xảy ra khi các vật có năng lượng tích trữ mà sự tiếp xúc giải phóng ra, như một lò xo bị nén đặt giữa hai xe. Một va chạm như vậy một phần là một vụ nổ. Ta không xét nó ở đây, nhưng @eq:momentum-1d cũng đúng với nó.
+Động năng cũng có thể tăng lên trong một va chạm. Điều này xảy ra khi các vật có năng lượng tích trữ mà sự tiếp xúc giải phóng ra, như một lò xo bị nén đặt giữa hai xe. Một va chạm như vậy có phần giống một vụ nổ. Ta không xét loại này ở đây, nhưng @eq:momentum-1d vẫn đúng với nó.
 
 ## Các vật dính vào nhau
 
@@ -52,7 +52,7 @@ $$ v_\mathrm{f} = \frac{m_1 v_{1\mathrm{i}} + m_2 v_{2\mathrm{i}}}{m_1 + m_2} . 
 
 Khi vật 2 đứng yên trước va chạm, $v_\mathrm{f} = m_1 v_{1\mathrm{i}}/(m_1 + m_2)$. Tỉ số của động năng sau và trước va chạm là
 $$ \frac{K_\mathrm{f}}{K_\mathrm{i}} = \frac{\tfrac12 (m_1 + m_2) v_\mathrm{f}^2}{\tfrac12 m_1 v_{1\mathrm{i}}^2} = \frac{m_1}{m_1 + m_2} . $$ {#eq:sticky-energy-ratio}
-Vậy phần $m_2/(m_1 + m_2)$ của động năng bị mất. Một con ruồi đâm vào một ô tô đang chạy hầu như không làm mất chút động năng nào của cặp vật, vì chỉ tốc độ của con ruồi thay đổi nhiều. Một ô tô đâm vào một xe tải đang đỗ có cùng khối lượng thì mất một nửa. Một viên đạn dừng lại trong một khối gỗ nặng mất gần như toàn bộ động năng của nó, và đó là lí do khối gỗ nóng lên. @fig:sticky-loss-vs-mass-ratio cho thấy phần động năng bị mất với mọi tỉ số khối lượng.
+Vậy phần $m_2/(m_1 + m_2)$ của động năng bị mất. Một ô tô đâm vào một con ruồi đang bay hầu như không mất chút động năng nào, vì chỉ tốc độ của con ruồi thay đổi nhiều. Khi một ô tô đâm vào một xe tải nhỏ cùng khối lượng đang đỗ, một nửa động năng bị mất. Một viên đạn dừng lại trong một khối gỗ nặng mất gần như toàn bộ động năng, và viên đạn cùng phần gỗ quanh nó nóng lên. @fig:sticky-loss-vs-mass-ratio cho thấy phần động năng bị mất với mọi tỉ số khối lượng.
 
 ::: figure fig:sticky-loss-vs-mass-ratio {fig=m1-07-sticky-loss-vs-mass-ratio width=1}
 Phần động năng mà một va chạm mềm biến thành các dạng khác, theo tỉ số khối lượng $m_2/m_1$ trên thang logarit. Vật 2 đứng yên trước va chạm. Đường cong là $m_2/(m_1 + m_2)$. Nó bằng một nửa khi hai khối lượng bằng nhau và tiến tới 1 khi một vật nhẹ va vào một vật nặng.
@@ -67,7 +67,7 @@ Một ô tô \qty{1200}{kg} chuyển động với tốc độ \qty{15.0}{m/s} (
 $$ v_\mathrm{f} = \frac{1200 \times 15.0}{1200 + 1500}\,\mathrm{m/s} = \qty{6.67}{m/s} . $$
 Động năng trước va chạm là $\tfrac12 \times 1200 \times 15{,}0^2\,\mathrm{J} = \qty{135}{kJ}$, và sau va chạm là $\tfrac12 \times 2700 \times 6{,}667^2\,\mathrm{J} = \qty{60.0}{kJ}$. Va chạm biến $\qty{75.0}{kJ}$ thành các dạng khác. Đó là phần $1500/2700 = 5/9$ của @eq:sticky-energy-ratio.
 
-*Kiểm tra.* Động lượng trước va chạm là $\qty{18\,000}{kg m/s}$ và sau va chạm là $2700 \times 6{,}67\,\mathrm{kg\,m/s} = \qty{18\,000}{kg m/s}$. Không có động lượng nào bị mất. \qty{75}{kJ} đi vào sự biến dạng kim loại của cả hai xe, vào nhiệt và vào âm thanh. @fig:car-crash-sticky cho thấy bảng cân đối.
+*Kiểm tra.* Động lượng trước va chạm là $\qty{18\,000}{kg m/s}$ và sau va chạm là $2700 \times 6{,}67\,\mathrm{kg\,m/s} = \qty{18\,000}{kg m/s}$. Không có động lượng nào bị mất. Phần năng lượng \qty{75}{kJ} làm biến dạng kim loại của cả hai xe, sinh ra nhiệt và âm thanh. @fig:car-crash-sticky so sánh động lượng và động năng trước và sau va chạm.
 :::
 
 ::: figure fig:car-crash-sticky {fig=m1-07-car-crash-sticky width=1}
@@ -95,7 +95,7 @@ Vậy hai định luật bảo toàn có đúng hai nghiệm: các vật không 
 Lean kiểm tra kết quả của phép suy ra này trên một đường thẳng, với các khối lượng $m_1 > 0$ và $m_2 > 0$. Các vận tốc cuối có động lượng và động năng của lúc đầu khi và chỉ khi $v_{1\mathrm{f}} = v_{1\mathrm{i}}$ và $v_{2\mathrm{f}} = v_{2\mathrm{i}}$, hoặc các vận tốc cuối là các vận tốc của @eq:elastic-1d. Vậy trong Lean, hai định luật bảo toàn cũng có đúng hai nghiệm, và cả hai nghiệm đều tuân theo hai định luật đó.
 :::
 
-@eq:relative-velocity-reverses là dạng hữu ích. Trong một va chạm đàn hồi, vận tốc tương đối của các vật đổi chiều: sau va chạm chúng rời xa nhau nhanh đúng bằng tốc độ chúng lại gần nhau trước va chạm. @fig:relative-velocity-reverses cho thấy điều này trên đồ thị vị trí theo thời gian.
+@eq:relative-velocity-reverses là dạng đáng nhớ. Trong một va chạm đàn hồi, vận tốc tương đối của các vật đổi chiều: sau va chạm, chúng rời xa nhau cũng nhanh như khi chúng lại gần nhau trước va chạm. @fig:relative-velocity-reverses cho thấy điều này trên đồ thị vị trí theo thời gian.
 
 @fig:elastic-energy-ellipse biểu diễn hai nghiệm bằng hình vẽ. Mỗi cặp vận tốc cuối $(v_{1\mathrm{f}}, v_{2\mathrm{f}})$ là một điểm của một mặt phẳng. Định luật bảo toàn động lượng cho phép các điểm của một đường thẳng, và định luật bảo toàn năng lượng cho phép các điểm của một elip. Đường thẳng cắt elip tại hai điểm. Một điểm là trạng thái ban đầu, và điểm kia là kết quả của va chạm.
 
@@ -128,9 +128,9 @@ Vị trí của các xe trong @ex:elastic-two-carts theo thời gian. Trước v
 $$ \frac{v_{1\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{1 - q}{1 + q} , \qquad \frac{v_{2\mathrm{f}}}{v_{1\mathrm{i}}} = \frac{2}{1 + q} . $$ {#eq:elastic-at-rest}
 @fig:elastic-1d-solution vẽ đồ thị của cả hai. Có ba trường hợp đáng ghi nhớ.
 
-- *Khối lượng bằng nhau*, $q = 1$. Vật đang chuyển động dừng lại, và vật đang đứng yên chuyển động với toàn bộ vận tốc. Hai vật trao đổi vận tốc cho nhau. Một cú đánh trực diện trong bi-a và các tiếng lách cách của [con lắc Newton]{.idx} diễn ra theo cách này.
+- *Khối lượng bằng nhau*, $q = 1$. Vật đang chuyển động dừng lại, còn vật đang đứng yên nhận trọn vận tốc đó. Hai vật trao đổi vận tốc cho nhau. Một cú đánh trực diện trong bi-a và các tiếng lách cách của [con lắc Newton]{.idx} diễn ra theo cách này.
 - *Một vật nặng va vào một vật nhẹ*, $q \to 0$. Vật nặng tiếp tục chuyển động gần như trước, và vật nhẹ bay đi với tốc độ gần bằng $2v_{1\mathrm{i}}$. Một quả bóng bowling va vào một quả bóng bàn đang đứng yên làm quả bóng bàn bay đi với tốc độ gần gấp đôi tốc độ của quả bóng bowling.
-- *Một vật nhẹ va vào một vật nặng*, $q \to \infty$. Vật nặng hầu như không chuyển động, và vật nhẹ nảy ngược lại với gần như toàn bộ tốc độ của nó. Một quả bóng đập vào tường xảy ra như vậy.
+- *Một vật nhẹ va vào một vật nặng*, $q \to \infty$. Vật nặng hầu như không chuyển động, và vật nhẹ nảy ngược lại với gần như toàn bộ tốc độ của nó. Quả bóng đập vào tường là trường hợp này.
 
 ::: figure fig:elastic-1d-solution {fig=m1-07-elastic-1d-solution width=1 interactive=elastic-1d-solution}
 Các vận tốc sau một va chạm đàn hồi, tính theo đơn vị là vận tốc $v_{1\mathrm{i}}$ của vật 1, khi vật 2 đứng yên trước va chạm. Tỉ số khối lượng $m_2/m_1$ được vẽ trên thang logarit. Vật 1 tiếp tục chuyển động khi $m_2 < m_1$, dừng lại khi hai khối lượng bằng nhau, và nảy ngược lại khi $m_2 > m_1$. Vật 2 luôn chuyển động về phía trước, với tốc độ từ 0 đến hai lần $v_{1\mathrm{i}}$.

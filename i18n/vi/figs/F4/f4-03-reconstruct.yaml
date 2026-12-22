@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-03-reconstruct.py in Vietnamese.
+'(a)~samples and sincs': '(a)~mẫu và các hàm sinc'
+'(b)~their sum': '(b)~tổng'
+'(a) A graph against the time in steps from minus 5 to 8: dots mark the samples of a signal with a tall hump near 0 and a lower one near 3, and from each dot a thin wavy curve, of the same height at its own sample and zero at the others, spreads to both sides. (b) The sum of the thin curves, a coloured line, passes through every dot and lies on the dashed signal between them.': '(a) Đồ thị theo thời gian tính bằng bước, từ âm 5 tới 8: các chấm là mẫu của một tín hiệu có một bướu cao gần 0 và một bướu thấp hơn gần 3; từ mỗi chấm, một đường gợn mảnh lan ra hai bên, bằng độ cao mẫu tại chính mẫu đó và bằng không tại các mẫu khác. (b) Tổng các đường mảnh, một đường có màu, đi qua mọi chấm và nằm trên tín hiệu nét đứt ở giữa chúng.'

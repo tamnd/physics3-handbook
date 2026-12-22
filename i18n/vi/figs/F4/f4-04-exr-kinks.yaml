@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-exr-kinks.py in Vietnamese.
+'(a)~the kink $|x|$': '(a)~chỗ gãy $|x|$'
+'(b)~the jump of $\Theta(x)\,e^{-x}$': '(b)~bước nhảy của $\Theta(x)\,e^{-x}$'
+'(a) Against x from minus 2 to 2: a V-shaped graph of the absolute value, a coloured step that jumps from minus 1 to 1 at 0, and a coloured arrow of height 2 standing at 0. (b) A graph that is 0 for negative x, jumps to 1 at 0 and falls away; its derivative, a coloured curve that is minus the falling curve, and an arrow of height 1 at 0.': '(a) Theo x từ âm 2 tới 2: đồ thị hình chữ V của giá trị tuyệt đối, một bậc thang có màu nhảy từ âm 1 lên 1 tại 0, và một mũi tên có màu cao 2 đứng tại 0. (b) Đồ thị bằng 0 với x âm, nhảy lên 1 tại 0 rồi giảm dần; đạo hàm của nó là một đường có màu bằng trừ đường giảm, và một mũi tên cao 1 tại 0.'

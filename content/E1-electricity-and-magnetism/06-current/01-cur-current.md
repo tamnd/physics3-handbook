@@ -2,7 +2,7 @@
 title: Electric current
 ---
 
-In the first four chapters the charges were at rest. In a conductor at rest the free charges move until the field inside is zero, and then they stop (@sec:gau-conductors). A battery stops this. It keeps a potential difference between the two ends of a wire, so the field inside the wire is not zero, and the free charges move all the time. In this section we measure this motion: how much charge passes, and how fast the charges go.
+Join the two charged plates of a capacitor with a wire, and charge flows for an instant. When the field inside the wire is zero, the flow stops (@sec:gau-conductors). Now put a battery in place of the capacitor, with a lamp in the loop, and the lamp shines for hours. The battery keeps a potential difference between the two ends of the wire. So the field inside is not zero, and the free charges move all the time. In this section we measure this motion: how much charge passes, and how fast the charges go.
 
 ## Charge that crosses a surface
 
@@ -18,7 +18,7 @@ Its unit is the **ampere**, $\qty{1}{A} = \qty{1}{C/s}$. The direction of the cu
 (a) A piece of wire and one cross section $S$. The current is the charge that crosses $S$ in a time $\mathrm{d}t$, divided by $\mathrm{d}t$. (b) Positive charges that move to the right and negative charges that move to the left both carry positive charge to the right. Both give a current $I$ to the right.
 :::
 
-@fig:cur-cross-section(b) shows why the direction needs a rule. A negative charge that moves to the left takes negative charge away from the right side, and this has the same effect as a positive charge that moves to the right. Both give a current to the right. The free charges that move are the **charge carriers**. In a metal they are electrons, so the electrons move against the direction of the current. In salt water the carriers are positive sodium ions and negative chloride ions, which move in opposite directions, and both add to the current. The convention for the direction of $I$ is older than the discovery of the electron, and we keep it: in a circuit, the current leaves the $+$ terminal of a battery and goes round to the $-$ terminal.
+Why does the direction need a rule? Look at @fig:cur-cross-section(b). A negative charge that moves to the left takes negative charge away from the right side, and this has the same effect as a positive charge that moves to the right. Both give a current to the right. The free charges that move are the **charge carriers**. In a metal they are electrons, so the electrons move against the direction of the current. In salt water the carriers are positive sodium ions and negative chloride ions, which move in opposite directions, and both add to the current. The convention for the direction of $I$ is older than the discovery of the electron, and we keep it: in a circuit, the current leaves the $+$ terminal of a battery and goes round to the $-$ terminal.
 
 Since 2019 the SI fixes the elementary charge at the exact value $e = \const{e}$. So a current of one ampere carries $1/e$, about $6.24 \times 10^{18}$, elementary charges across the surface each second. @fig:cur-current-scale shows some currents of daily life. They cover more than ten powers of ten.
 
@@ -74,7 +74,7 @@ If the electrons need hours to reach the lamp, why does the lamp light at once? 
 
 What moves fast is the field. When the switch closes, the charges at the battery move a little. This changes the field near them, the charges a little further along the wire move, and so on. The signal of the change runs along the wire as an electromagnetic wave, at a speed near that of light: about two thirds of $c$ in a typical cable. Chapter 13 finds the speed of such a wave, and shows that it is smaller in a material, such as the insulation of a cable. After a few times the travel time of the signal round the loop, a few nanoseconds for a loop of one metre, small charges have collected on the surface of the wire, and their field points along the wire at each point, also round the bends. This field drives the drift everywhere in the loop.
 
-There is a point here that is new. In @sec:gau-conductors the field inside a conductor was zero. That holds only when the charges are at rest. In a wire that carries a current the charges move, and there is a field along the wire. For copper this field is small: for $\qty{1}{A}$ in $\qty{1}{mm^2}$ it is about $\qty{0.017}{V/m}$, as @sec:cur-ohm shows.
+A field inside a conductor is new. In @sec:gau-conductors it was zero, but that holds only when the charges are at rest. In a wire that carries a current the charges move, and there is a field along the wire. For copper this field is small: for $\qty{1}{A}$ in $\qty{1}{mm^2}$ it is about $\qty{0.017}{V/m}$, as @sec:cur-ohm shows.
 
 @fig:cur-speeds compares four speeds in the copper wire of @ex:cur-drift-copper. The random motion of the free electrons is fast. Classical physics gives a mean speed of $\sqrt{3k_\mathrm{B}T/m}$ at the temperature $T$, about $\qty{1.2e5}{m/s}$ at $\qty{20}{°C}$. Quantum physics gives a still larger speed, the Fermi speed, about $\qty{1.6e6}{m/s}$ for copper, which the quantum physics volumes derive. The drift is more than a billion times slower than the random motion, and the signal is a hundred times faster.
 

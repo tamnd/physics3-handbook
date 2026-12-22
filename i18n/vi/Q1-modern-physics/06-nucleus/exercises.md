@@ -18,7 +18,7 @@ Hạt alpha $\qty{7.7}{MeV}$ đi qua lá vàng dày $\qty{1.0}{\micro m}$ gồm 
 Vật khối lượng $M$, tốc độ $v$ va chạm đàn hồi với vật khối lượng $m < M$ đang đứng yên. (a) Tìm vận tốc $V$ của khối tâm và tốc độ $u$ của vật nặng trong hệ khối tâm (@sec:centre-of-mass-frame). (b) Trong hệ đó, va chạm làm quay vận tốc của vật nặng nhưng giữ nguyên độ lớn. Vẽ vận tốc trong hệ phòng thí nghiệm dưới dạng $V$ cộng với một vectơ dài $u$ theo hướng bất kì. Chứng tỏ góc lệch lớn nhất trong hệ phòng thí nghiệm thoả $\sin\theta_\mathrm{max} = m/M$. (c) Tìm góc này khi hạt alpha va vào electron.
 :::
 
-::: exercise exr:rth-rayleigh (Định luật Rayleigh) {level=2 kind=derivation}
+::: exercise exr:rth-rayleigh (Phân bố Rayleigh) {level=2 kind=derivation}
 Tỉ lệ hạt bị lệch quá góc $\theta$ là $P(>\theta) = \exp(-\theta^2/\theta_0^2)$, @eq:rth-rayleigh. (a) Tìm tỉ lệ hạt lệch trong khoảng từ $\theta$ đến $\theta + \mathrm{d}\theta$. (b) Chứng tỏ góc có xác suất lớn nhất là $\theta_0/\sqrt{2}$. (c) Chứng tỏ giá trị trung bình của $\theta^2$ là $\theta_0^2$.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng và kính thiên văn
 source: content/A1-astronomy/04-light-and-telescopes/index.md
-source_hash: "940852e0"
+source_hash: "540e9543"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 Mô hình gương chính của Kính thiên văn Cực lớn (ELT), với các kích thước do ESO đưa ra [@eso2026m1]. (a) Cả tấm gương, rộng 39 m và ghép từ 798 mảnh lục giác, bên cạnh một người cao 1,75 m vẽ cùng tỉ lệ. (b) Bảy mảnh gần mép, mỗi mảnh rộng 1,45 m từ góc này đến góc đối diện, và cùng người đó với tỉ lệ gấp bốn lần ở (a). Cách xếp các mảnh là một mô hình, không phải bản vẽ của ESO.
 :::
 
-Đài Thiên văn Nam châu Âu (ESO) đang xây Kính thiên văn Cực lớn, gọi tắt là ELT. Gương chính của nó rộng 39 m. Đó không phải một khối thủy tinh mà là 798 mảnh lục giác, mỗi mảnh rộng 1,45 m từ góc này đến góc đối diện và dày chừng 5 cm, với khe hở 4 mm giữa chúng [@eso2026m1]. @fig:tel-opening vẽ tấm gương bên cạnh một người cao 1,75 m. Một mảnh gần rộng bằng chiều cao của người đó.
+Đài Thiên văn Nam châu Âu (ESO) đang xây Kính thiên văn Cực lớn, gọi tắt là ELT. Gương chính của nó rộng 39 m, nhưng không phải một khối thủy tinh. Nó ghép từ 798 mảnh lục giác, mỗi mảnh rộng 1,45 m từ góc này đến góc đối diện. Mỗi mảnh dày chừng 5 cm, với khe hở 4 mm giữa chúng [@eso2026m1]. @fig:tel-opening vẽ tấm gương bên cạnh một người cao 1,75 m, và một mảnh gần rộng bằng chiều cao của người đó.
 
-Mỗi mảnh có diện tích $\qty{1.37}{m^2}$, nên 798 mảnh cộng lại có diện tích chừng $\qty{1090}{m^2}$. Con ngươi của mắt bạn lúc ban đêm rộng chừng 7 mm, tức diện tích $\qty{3.85e-5}{m^2}$. Gương của ELT lớn hơn chừng 28 triệu lần, và ESO nói rằng nó gom được nhiều ánh sáng hơn mắt hàng chục triệu lần. Vậy câu hỏi của chương này là: vì sao lại xây một tấm gương lớn hơn? Gương lớn hơn gom được nhiều ánh sáng hơn, nên nó thấy được những vật mờ hơn. Nó cũng cho ảnh sắc nét hơn, nên nó thấy được chi tiết nhỏ hơn. Để nói mờ hơn bao nhiêu và nhỏ hơn bao nhiêu, trước hết ta cần một số đo của ánh sáng.
+Mỗi mảnh có diện tích $\qty{1.37}{m^2}$, nên 798 mảnh cộng lại có diện tích chừng $\qty{1090}{m^2}$. Con ngươi của mắt bạn lúc ban đêm rộng chừng 7 mm, tức diện tích $\qty{3.85e-5}{m^2}$. Gương của ELT lớn hơn chừng 28 triệu lần. ESO nói rằng nó gom được nhiều ánh sáng hơn mắt hàng chục triệu lần. Vậy câu hỏi của chương này là: vì sao lại xây một tấm gương lớn hơn? Gương lớn hơn gom được nhiều ánh sáng hơn, nên nó thấy được những vật mờ hơn. Nó cũng cho ảnh sắc nét hơn, nên nó thấy được chi tiết nhỏ hơn. Nhưng để nói mờ hơn bao nhiêu và nhỏ hơn bao nhiêu, trước hết ta cần một số đo của ánh sáng.
 
-@sec:tel-flux-and-luminosity đo ánh sáng bằng công suất của nó trên mỗi mét vuông, tức thông lượng, và nối thông lượng với công suất của nguồn qua định luật nghịch đảo bình phương. @sec:tel-magnitudes chuyển thông lượng thành cấp sao của các nhà thiên văn, một thang đo bắt đầu từ mắt thường. @sec:tel-light-gathering và @sec:tel-resolution trả lời câu hỏi cho kính thiên văn, và @sec:tel-across-spectrum đi ra ngoài ánh sáng khả kiến. Trong bài thực hành ở @sec:tel-dark-sky-lab, bạn đo xem bầu trời nơi bạn tối đến mức nào.
+@sec:tel-flux-and-luminosity đo ánh sáng bằng công suất trên mỗi mét vuông, tức thông lượng. Rồi nó nối thông lượng với công suất của nguồn qua định luật nghịch đảo bình phương. @sec:tel-magnitudes chuyển thông lượng thành cấp sao của các nhà thiên văn, một thang đo bắt đầu từ mắt thường. @sec:tel-light-gathering và @sec:tel-resolution trả lời câu hỏi cho kính thiên văn, và @sec:tel-across-spectrum đi ra ngoài ánh sáng nhìn thấy. Trong bài thực hành ở @sec:tel-dark-sky-lab, bạn đo xem bầu trời nơi bạn tối đến mức nào.
 
 ## Mục tiêu
 
@@ -29,7 +29,7 @@ Sau chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Chương này dùng diện tích mặt cầu, lôgarit và các quy tắc của nó, tốc độ, tần số và bước sóng của một sóng, và định luật nghịch đảo bình phương của M2. Hãy thử làm các câu hỏi. Nếu một câu trả lời sai, hãy đọc lại chỗ được nêu sau câu hỏi đó.
+Chương này dùng diện tích mặt cầu, lôgarit và các quy tắc của nó. Nó cũng dùng tốc độ, tần số và bước sóng của một sóng, và định luật nghịch đảo bình phương của M2. Hãy thử làm các câu hỏi. Nếu một câu trả lời sai, hãy đọc lại chỗ được nêu sau câu hỏi đó.
 
 ::: check chk:tel-ready
 1. Một mặt cầu có bán kính $\qty{2.0}{m}$. Tìm diện tích của nó. Diện tích tăng bao nhiêu lần khi bán kính tăng gấp đôi? (math3:S16)

@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:central-forces
-1. (a) Xuyên tâm. (b) Xuyên tâm: sợi dây kéo đĩa trượt về phía cái chốt. (c) Không xuyên tâm: trọng lực hướng xuống ở mọi điểm, không hướng về điểm ném, và nó có mômen đối với điểm đó.
+1. (a) Xuyên tâm. (b) Xuyên tâm: sợi dây kéo đĩa trượt về phía cái chốt. (c) Không xuyên tâm: trọng lượng hướng xuống ở mọi điểm, không hướng về điểm ném, và nó có mômen đối với điểm đó.
 2. Tại cả hai đầu của trục lớn, vận tốc vuông góc với bán kính, nên @eq:apsides cho $v_a = v_p r_p/r_a = 55{,}1\ \mathrm{km/s} \times 0{,}575/35{,}3 = 0{,}898\ \mathrm{km/s}$.
 3. Trong những khoảng thời gian bằng nhau, vật đi được những đoạn dài bằng nhau trên đường thẳng của nó. Các tam giác được quét có đáy là các đoạn này, và chúng có cùng chiều cao: khoảng cách từ điểm cố định đến đường thẳng. Vậy chúng có diện tích bằng nhau. Đây là định luật diện tích với lực bằng không, một lực xuyên tâm đối với mọi điểm.
 4. $v_p/v_a = r_a/r_p = 7100/6700 = 1{,}060$, nên ở điểm cận tâm nó nhanh hơn 6,0 phần trăm.
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:satellites
-1. Chu kì là $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. Định luật thứ ba cho $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, nên độ cao là $a - R_\oplus = \qty{6.653e6}{m} - \const[4]{R_E} = \qty{275}{km}$ so với xích đạo.
+1. Chu kì là $T = 86\,400\ \mathrm{s}/16 = 5400\ \mathrm{s}$. Định luật 3 cho $a = (GM_\oplus T^2/4\pi^2)^{1/3} = 6653\ \mathrm{km}$, nên độ cao là $a - R_\oplus = \qty{6.653e6}{m} - \const[4]{R_E} = \qty{275}{km}$ so với xích đạo.
 2. Mặt phẳng của mọi quỹ đạo đều đi qua tâm Trái Đất. Một vệ tinh trên bầu trời London, ở vĩ độ $51{,}5^\circ$ bắc, sẽ cần một quỹ đạo có mặt phẳng nghiêng, và khi đó nó sẽ đi lên phía bắc và xuống phía nam một lần trong mỗi vòng. Chỉ một quỹ đạo trong mặt phẳng xích đạo mới giữ được một vệ tinh ở yên trên một điểm.
 3. Một lần đốt dọc theo chuyển động nằm trong mặt phẳng quỹ đạo, nên $i$ và $\Omega$ giữ nguyên. Lần đốt thay đổi $a$ và $e$, và cùng với chúng là vị trí của điểm cận tâm $\omega$ và dị thường của trạm.
 4. Một quỹ đạo với $i = 98^\circ$ đạt đến vĩ độ $180^\circ - 98^\circ = 82^\circ$, bắc và nam. Vệ tinh bay qua mọi vĩ độ từ $82^\circ$ nam đến $82^\circ$ bắc, gần như toàn bộ Trái Đất.
@@ -108,7 +108,7 @@ Vật đi được cùng một quãng đường $v\,\Delta t$ trong mỗi bướ
 
 (b) Chỉ thành phần của $\mathbf{v}$ vuông góc với bán kính mới góp vào $L$: $L/m = rv\sin 60° = 6{,}607 \times 10^{15}\ \mathrm{m^2/s}$. Chia @eq:turning-points cho $m$ và giải phương trình bậc hai theo $r$. Hai nghiệm là $1{,}673 \times 10^{11}\ \mathrm{m} = 1{,}12\ \mathrm{au}$ và $9{,}77 \times 10^{12}\ \mathrm{m} = 65{,}3\ \mathrm{au}$. Vì $E$ là hiệu nhỏ của hai số hạng lớn, khoảng cách lớn nhất chỉ có khoảng hai chữ số đáng tin.
 
-(c) $a = (r_p + r_a)/2 = 33{,}2\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}966$. Định luật III với $a$ cho $T = 33{,}2^{3/2} = 191$ năm. Sao chổi đi ra xa hơn quỹ đạo của Sao Hải Vương, như một sao chổi họ Halley (@fig:halley).
+(c) $a = (r_p + r_a)/2 = 33{,}2\ \mathrm{au}$ và $e = (r_a - r_p)/(r_a + r_p) = 0{,}966$. Định luật 3 với $a$ cho $T = 33{,}2^{3/2} = 191$ năm. Sao chổi đi ra xa hơn quỹ đạo của Sao Hải Vương, như một sao chổi họ Halley (@fig:halley).
 :::
 
 ::: answer exr:conic-force-law
@@ -252,5 +252,5 @@ Góc nội tiếp chắn nửa đường tròn là góc vuông (Thales). Với $
 
 (b) Với các kích thước đã khớp trong bảng, các diện tích dự đoán là $12{,}42$, $24{,}83$, $13{,}86$ và $46{,}04\ \mathrm{cm^2}$. Bản ghi cho $12{,}38 \pm 0{,}57$, $24{,}81 \pm 0{,}47$, $13{,}99 \pm 0{,}57$ và $46{,}24 \pm 1{,}09\ \mathrm{cm^2}$. Mỗi giá trị khác dự đoán của nó ít hơn một độ lệch chuẩn và ít hơn 1 phần trăm. Các kích thước dự định cho $12{,}57$, $25{,}13$, $14{,}14$ và $47{,}12\ \mathrm{cm^2}$, nhiều quá 1,2 đến 2,3 phần trăm. Thả bằng tay không cho đúng vòng dự định. Vậy hãy luôn dùng $A$ và $B$ của phép khớp ở bước 2.
 
-(c) Một tiêu điểm cách tâm một khoảng $\sqrt{A^2 - B^2}$: $\sqrt{9{,}96^2 - 3{,}97^2}\ \mathrm{cm} = 9{,}1\ \mathrm{cm}$, rồi $6{,}1\ \mathrm{cm}$, $14{,}5\ \mathrm{cm}$ và $11{,}3\ \mathrm{cm}$. Bản ghi cho tâm cách điểm nghỉ không quá 2 mm, nên dữ liệu loại trừ một tiêu điểm với hệ số 30 hoặc hơn.
+(c) Một tiêu điểm cách tâm một khoảng $\sqrt{A^2 - B^2}$: $\sqrt{9{,}96^2 - 3{,}97^2}\ \mathrm{cm} = 9{,}1\ \mathrm{cm}$, rồi $6{,}1\ \mathrm{cm}$, $14{,}5\ \mathrm{cm}$ và $11{,}3\ \mathrm{cm}$. Bản ghi cho tâm cách vị trí cân bằng không quá 2 mm, nên dữ liệu loại trừ một tiêu điểm với hệ số 30 hoặc hơn.
 :::

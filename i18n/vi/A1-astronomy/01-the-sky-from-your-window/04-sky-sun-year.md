@@ -1,16 +1,16 @@
 ---
 title: Mặt Trời suốt một năm
 source: content/A1-astronomy/01-the-sky-from-your-window/04-sky-sun-year.md
-source_hash: "481f8d3f"
+source_hash: "5a636fd7"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Các ngôi sao trở về chỗ cũ sau mỗi ngày sao. Mặt Trời thì không: nó di chuyển giữa các ngôi sao khoảng $\qty{1}{°}$ mỗi ngày, và trong một năm nó đi hết một vòng bầu trời. Đường đi của nó, và độ nghiêng của đường đi đó, quyết định các mùa, độ dài của ngày và độ cao của Mặt Trời lúc giữa trưa. Trong mục này, chúng ta theo dõi Mặt Trời suốt một năm.
+Vì sao Mặt Trời giữa trưa lên cao vào tháng 6 và xuống thấp vào tháng 12? Các ngôi sao trở về chỗ cũ sau mỗi ngày sao, nhưng Mặt Trời thì không. Nó di chuyển giữa các ngôi sao khoảng $\qty{1}{°}$ mỗi ngày, và trong một năm nó đi hết một vòng bầu trời. Đường đi của nó, và độ nghiêng của đường đi đó, quyết định các mùa, độ dài của ngày và độ cao của Mặt Trời lúc giữa trưa.
 
 ## Hoàng đạo
 
-Bạn không thể thấy các ngôi sao quanh Mặt Trời vào ban ngày, nhưng bạn có thể thấy những ngôi sao nào lặn ngay sau nó. Vào tháng 1, bầu trời phía tây lúc chập tối có chòm Ma Kết (Capricornus); đến tháng 4 thì có chòm Kim Ngưu (Taurus). Mặt Trời di chuyển về phía đông giữa các ngôi sao, và sau một năm nó trở lại cạnh cùng một ngôi sao. Đường đi của nó trên thiên cầu là một đường tròn lớn, gọi là **hoàng đạo**. Hoàng đạo là mặt phẳng quỹ đạo của Trái Đất, kéo dài ra đến bầu trời: từ Trái Đất, ta luôn thấy Mặt Trời nằm trong mặt phẳng đó.
+Bạn không thể thấy các ngôi sao quanh Mặt Trời vào ban ngày, nhưng bạn có thể thấy những ngôi sao nào lặn ngay sau nó. Vào tháng 1, bầu trời phía tây lúc chập tối có chòm Ma Kết (Capricornus); đến tháng 4 thì có chòm Kim Ngưu (Taurus). Vậy Mặt Trời di chuyển về phía đông giữa các ngôi sao, và sau một năm nó trở lại cạnh cùng một ngôi sao. Đường đi của nó trên thiên cầu là một đường tròn lớn, gọi là **hoàng đạo**, @fig:sky-ecliptic. Hoàng đạo là mặt phẳng quỹ đạo của Trái Đất, kéo dài ra đến bầu trời: từ Trái Đất, ta luôn thấy Mặt Trời nằm trong mặt phẳng đó.
 
 ::: figure fig:sky-ecliptic {fig=a1-01-ecliptic width=0.9}
 Hoàng đạo (đứt nét, màu nhấn) trên thiên cầu, nghiêng một góc $\varepsilon = \qty{23.44}{°}$ so với xích đạo trời (đứt nét). Hai đường tròn cắt nhau tại các điểm phân V (tháng 3) và A (tháng 9). Mặt Trời ở xa nhất về phía bắc xích đạo vào hạ chí và xa nhất về phía nam vào đông chí. Mũi tên chỉ chuyển động của Mặt Trời, về phía đông giữa các ngôi sao, khoảng $\qty{1}{°}$ mỗi ngày.
@@ -18,7 +18,7 @@ Hoàng đạo (đứt nét, màu nhấn) trên thiên cầu, nghiêng một góc
 
 Trục của Trái Đất không vuông góc với mặt phẳng quỹ đạo của nó. Trục nghiêng $\qty{23.44}{°}$ so với pháp tuyến của quỹ đạo, nên xích đạo trời nghiêng cùng một góc đó so với hoàng đạo, @fig:sky-ecliptic. Góc này là **độ nghiêng của hoàng đạo** $\varepsilon$. Năm 2027 nó bằng $\qty{23.436}{°}$, và nó giảm khoảng $\qty{0.013}{°}$ mỗi thế kỉ. Với bốn chữ số, nó vẫn bằng $\qty{23.44}{°}$ cho tới đầu những năm 2030, và sự thay đổi này quá nhỏ để có ý nghĩa trong chương này.
 
-Phương của trục cố định trong không gian trong một năm: nó chỉ về Polaris cả vào tháng 1 lẫn tháng 7. Khi Trái Đất đi quanh Mặt Trời, nửa bắc của Trái Đất ngả về phía Mặt Trời vào tháng 6 và ngả ra xa Mặt Trời vào tháng 12, @fig:sky-orbit-seasons. Đây là toàn bộ nguyên nhân của các mùa, như phần còn lại của mục này chỉ ra.
+Phương của trục cố định trong không gian trong một năm: nó chỉ về Polaris cả vào tháng 1 lẫn tháng 7. Vậy khi Trái Đất đi quanh Mặt Trời, nửa bắc của Trái Đất ngả về phía Mặt Trời vào tháng 6 và ngả ra xa Mặt Trời vào tháng 12, @fig:sky-orbit-seasons. Đây là toàn bộ nguyên nhân của các mùa, như phần còn lại của mục này chỉ ra.
 
 ::: figure fig:sky-orbit-seasons {fig=a1-01-orbit-seasons width=1}
 Trái Đất trên quỹ đạo vào các ngày điểm phân và điểm chí, nhìn từ phía trên mặt bắc của quỹ đạo, không theo tỉ lệ. Trục chỉ cùng một hướng suốt năm. Vào tháng 6, nửa bắc ngả về phía Mặt Trời và đang vào mùa hè; vào tháng 12 nó ngả ra xa. Vào các ngày điểm phân, trục vuông góc với đường nối đến Mặt Trời, và ngày và đêm dài bằng nhau ở mọi nơi.
@@ -32,7 +32,7 @@ Hoàng đạo cắt xích đạo trời tại hai điểm. Tại điểm xuân p
 
 ## Xích vĩ của Mặt Trời
 
-Vị trí của Mặt Trời trên hoàng đạo là hoàng kinh $\lambda_\odot$ của nó, tức góc dọc theo hoàng đạo tính từ điểm xuân phân, đo về phía đông. Hoàng kinh tăng $\qty{360}{°}$ trong một năm, nhanh hơn một chút vào tháng 1 và chậm hơn vào tháng 7. Xích vĩ của Mặt Trời suy ra từ một phép quay, như ở @sec:sky-coordinates.
+Vào một ngày cho trước, Mặt Trời ở cách xích đạo bao xa về phía bắc? Ta cho vị trí của Mặt Trời trên hoàng đạo bằng hoàng kinh $\lambda_\odot$, tức góc dọc theo hoàng đạo tính từ điểm xuân phân, đo về phía đông. Hoàng kinh tăng $\qty{360}{°}$ trong một năm, nhanh hơn một chút vào tháng 1 và chậm hơn vào tháng 7. Từ đó xích vĩ suy ra bằng một phép quay, như ở @sec:sky-coordinates.
 
 ::: derivation der:sky-sun-declination (Xích vĩ của Mặt Trời)
 Chọn một hệ trục với $\hat{\mathbf{x}}$ hướng về điểm xuân phân, điểm nằm trên cả hoàng đạo lẫn xích đạo. Trong hệ hoàng đạo, $\hat{\mathbf{y}}'$ nằm trong hoàng đạo, cách điểm xuân phân $\qty{90}{°}$ về phía đông, và $\hat{\mathbf{z}}'$ là cực bắc của hoàng đạo. Trong hệ xích đạo, $\hat{\mathbf{y}}$ nằm trong xích đạo, cách điểm xuân phân $\qty{90}{°}$ về phía đông, và $\hat{\mathbf{z}}$ là thiên cực bắc. Hai hệ có chung $\hat{\mathbf{x}}$, và hệ thứ hai quay so với hệ thứ nhất một góc $\varepsilon$ quanh $\hat{\mathbf{x}}$: $\hat{\mathbf{y}}' = \cos\varepsilon\,\hat{\mathbf{y}} + \sin\varepsilon\,\hat{\mathbf{z}}$. Mặt Trời nằm trên hoàng đạo, theo hướng
@@ -50,7 +50,7 @@ Xích vĩ của Mặt Trời lúc 12:00 UT mỗi ngày trong năm 2027, tính b�
 
 ## Mặt Trời lúc giữa trưa
 
-Vào giữa trưa, Mặt Trời đi qua kinh tuyến trời, và @eq:sky-meridian-altitude cho độ cao của nó, $h = \qty{90}{°} - \phi + \delta_\odot$, khi $\delta_\odot < \phi$. Nếu $\delta_\odot > \phi$, Mặt Trời đi qua phía bắc thiên đỉnh, ở độ cao $h = \qty{90}{°} + \phi - \delta_\odot$.
+Giờ ta suy ra độ cao của Mặt Trời giữa trưa. Vào giữa trưa, Mặt Trời đi qua kinh tuyến trời, và @eq:sky-meridian-altitude cho độ cao của nó, $h = \qty{90}{°} - \phi + \delta_\odot$, khi $\delta_\odot < \phi$. Nếu $\delta_\odot > \phi$, Mặt Trời đi qua phía bắc thiên đỉnh, ở độ cao $h = \qty{90}{°} + \phi - \delta_\odot$.
 
 ::: example ex:sky-noon-sun (Mặt Trời lúc giữa trưa ở Hà Nội và ở Sydney)
 Hà Nội ở $\phi = \qty{21.03}{°}$. Vào hạ chí, $\delta_\odot = \qty{23.44}{°}$ lớn hơn $\phi$, nên Mặt Trời đi qua phía bắc thiên đỉnh, ở độ cao
@@ -76,7 +76,7 @@ Giữa trưa tháng 6 cho công suất trên mỗi mét vuông lớn hơn 40 ph�
 
 ## Độ dài của ngày
 
-Mặt Trời mọc và lặn ở góc giờ $\pm H_0$ của @eq:sky-rising, với xích vĩ của Mặt Trời thay cho xích vĩ của một ngôi sao. Góc giờ của Mặt Trời tăng $\qty{15}{°}$ sau mỗi giờ mặt trời, nên ngày kéo dài $2H_0/(\qty{15}{°/h})$. Hai hiệu ứng nhỏ làm ngày thực tế dài hơn một chút. Không khí bẻ cong ánh sáng của Mặt Trời ở đường chân trời khoảng $\qty{0.57}{°}$, nên ta vẫn thấy Mặt Trời khi nó đã ở dưới đường chân trời. Ngoài ra, lúc mặt trời mọc là lúc mép trên của Mặt Trời xuất hiện, chứ không phải tâm của nó, vốn thấp hơn $\qty{0.27}{°}$. Các niên giám và `skychart` tính lúc mọc và lúc lặn khi tâm Mặt Trời ở $\qty{0.833}{°}$ dưới đường chân trời.
+Ngày tháng 6 cũng dài hơn, nhưng dài hơn bao nhiêu? Mặt Trời mọc và lặn ở góc giờ $\pm H_0$ của @eq:sky-rising, với xích vĩ của Mặt Trời thay cho xích vĩ của một ngôi sao. Góc giờ của Mặt Trời tăng $\qty{15}{°}$ sau mỗi giờ mặt trời, nên ngày kéo dài $2H_0/(\qty{15}{°/h})$. Hai hiệu ứng nhỏ làm ngày thực tế dài hơn một chút. Không khí bẻ cong ánh sáng của Mặt Trời ở đường chân trời khoảng $\qty{0.57}{°}$, nên ta vẫn thấy Mặt Trời khi nó đã ở dưới đường chân trời. Ngoài ra, lúc mặt trời mọc là lúc mép trên của Mặt Trời xuất hiện, chứ không phải tâm, vốn thấp hơn $\qty{0.27}{°}$. Các niên giám và `skychart` tính lúc mọc và lúc lặn khi tâm Mặt Trời ở $\qty{0.833}{°}$ dưới đường chân trời.
 
 ::: example ex:sky-day-60n (Ngày dài nhất ở vĩ độ 60° B)
 Ở $\phi = \qty{60}{°}$ B, gần Helsinki và Saint Petersburg, xét ngày hạ chí, $\delta_\odot = \qty{23.44}{°}$. Nếu không tính hai hiệu ứng trên, @eq:sky-rising cho $\cos H_0 = -\tan\qty{60}{°}\tan\qty{23.44}{°} = -0{,}7509$, nên $H_0 = \qty{138.67}{°}$, và ngày kéo dài
@@ -90,7 +90,7 @@ Với tâm Mặt Trời ở $h = -\qty{0.833}{°}$ lúc mọc, @eq:sky-sin-h cho
 Độ dài của ngày, từ lúc mặt trời mọc đến lúc mặt trời lặn, trong năm 2027 ở xích đạo, ở Hà Nội, ở Sydney và ở vĩ độ $\qty{60}{°}$ B, tính bằng `skychart`, có kể đến khúc xạ. Vào các ngày điểm phân, ngày dài hơn 12 h một chút ở mọi vĩ độ. Ở Hà Nội ngày dao động giữa 10,9 h và 13,4 h, ở Sydney giữa 9,9 h và 14,4 h, và ở $\qty{60}{°}$ B giữa 5,9 h và 18,9 h.
 :::
 
-@eq:sky-rising không có nghiệm khi $|\tan\phi\tan\delta_\odot| > 1$. Khi đó Mặt Trời không bao giờ lặn, hoặc không bao giờ mọc. Vào hạ chí, điều này xảy ra khi $\phi > \qty{90}{°} - \varepsilon = \qty{66.56}{°}$: ở phía bắc vĩ độ này, Mặt Trời ở trên bầu trời ít nhất một ngày trọn vẹn. Đó là các vòng cực, ở $\pm\qty{66.56}{°}$. Các chí tuyến, ở $\pm\varepsilon = \pm\qty{23.44}{°}$, là những nơi xa xích đạo nhất mà Mặt Trời lúc giữa trưa còn lên tới thiên đỉnh, @fig:sky-tropics.
+Ở xa xích đạo, @eq:sky-rising có thể không dùng được: nó không có nghiệm khi $|\tan\phi\tan\delta_\odot| > 1$. Khi đó Mặt Trời không bao giờ lặn, hoặc không bao giờ mọc. Vào hạ chí, điều này xảy ra khi $\phi > \qty{90}{°} - \varepsilon = \qty{66.56}{°}$: ở phía bắc vĩ độ này, Mặt Trời ở trên bầu trời ít nhất một ngày trọn vẹn. Đó là các vòng cực, ở $\pm\qty{66.56}{°}$. Các chí tuyến, ở $\pm\varepsilon = \pm\qty{23.44}{°}$, là những nơi xa xích đạo nhất mà Mặt Trời lúc giữa trưa còn lên tới thiên đỉnh, @fig:sky-tropics.
 
 ::: figure fig:sky-tropics {fig=a1-01-tropics width=0.8}
 Trái Đất vào ngày hạ chí, với ánh sáng Mặt Trời chiếu từ bên phải. Chí tuyến Bắc và chí tuyến Nam ở $\pm\qty{23.44}{°}$; vòng cực Bắc và vòng cực Nam ở $\pm\qty{66.56}{°}$. Ở phía bắc vòng cực Bắc, cả vòng tròn của một ngày nằm trong vùng sáng; ở phía nam vòng cực Nam, cả vòng nằm trong vùng tối. Hà Nội, Thành phố Hồ Chí Minh và Sydney được đánh dấu. Không theo tỉ lệ.
@@ -104,13 +104,13 @@ Trái Đất vào ngày hạ chí, với ánh sáng Mặt Trời chiếu từ b�
 
 ## Các mùa và khoảng cách
 
-Quỹ đạo của Trái Đất là một elip, và khoảng cách đến Mặt Trời thay đổi trong năm 3,4 phần trăm, @fig:sky-sun-distance. Nó nhỏ nhất, $\qty{0.983}{au}$, ở điểm cận nhật vào đầu tháng 1, và lớn nhất, $\qty{1.017}{au}$, ở điểm viễn nhật vào đầu tháng 7. Ánh sáng Mặt Trời giảm theo nghịch đảo bình phương khoảng cách, nên vào tháng 1 Trái Đất nhận được $(1{,}017/0{,}983)^2 = 1{,}07$ lần ánh sáng Mặt Trời của tháng 7, tức nhiều hơn 7 phần trăm.
+Nhiều người nghĩ rằng các mùa đến từ khoảng cách tới Mặt Trời. Khoảng cách đó quả có thay đổi: quỹ đạo của Trái Đất là elip, và khoảng cách đến Mặt Trời thay đổi trong năm 3,4 phần trăm, @fig:sky-sun-distance. Nó nhỏ nhất, $\qty{0.983}{au}$, ở điểm cận nhật vào đầu tháng 1, và lớn nhất, $\qty{1.017}{au}$, ở điểm viễn nhật vào đầu tháng 7. Ánh sáng Mặt Trời giảm theo nghịch đảo bình phương khoảng cách, nên vào tháng 1 Trái Đất nhận được $(1{,}017/0{,}983)^2 = 1{,}07$ lần ánh sáng Mặt Trời của tháng 7, tức nhiều hơn 7 phần trăm.
 
 ::: figure fig:sky-sun-distance {fig=a1-01-sun-distance width=0.9}
 Khoảng cách từ Trái Đất đến Mặt Trời trong năm 2027, tính bằng au, với bốn mùa của bán cầu bắc được đánh dấu. Khoảng cách nhỏ nhất vào đầu tháng 1, trong mùa đông của bán cầu bắc, và lớn nhất vào đầu tháng 7, trong mùa hè của bán cầu bắc. Mức dao động là 3,4 phần trăm.
 :::
 
-Với bán cầu bắc, điều này ngược hẳn: Trái Đất gần Mặt Trời nhất vào mùa đông của bán cầu bắc. Và 7 phần trăm là nhỏ so với hệ số 1,4 do góc chiếu, và 1,7 do góc chiếu và độ dài của ngày cộng lại, ở Hà Nội. Khoảng cách cũng sẽ cho hai nửa Trái Đất cùng một mùa vào cùng một lúc. Trên thực tế, Sydney có mùa hè khi Hà Nội có mùa đông. Các mùa đến từ độ nghiêng của trục, và khoảng cách chỉ làm chúng dịu hơn một chút ở bán cầu bắc và khắc nghiệt hơn một chút ở bán cầu nam.
+Với bán cầu bắc, điều này ngược hẳn: Trái Đất gần Mặt Trời nhất vào mùa đông của bán cầu bắc. Và 7 phần trăm là nhỏ so với hệ số 1,4 do góc chiếu, và 1,7 do góc chiếu và độ dài của ngày cộng lại, ở Hà Nội. Khoảng cách cũng sẽ cho hai nửa Trái Đất cùng một mùa vào cùng một lúc. Nhưng Sydney có mùa hè khi Hà Nội có mùa đông. Vậy các mùa đến từ độ nghiêng của trục, và khoảng cách chỉ làm chúng dịu hơn một chút ở bán cầu bắc và khắc nghiệt hơn một chút ở bán cầu nam.
 
 ## Bầu trời được tính toán
 

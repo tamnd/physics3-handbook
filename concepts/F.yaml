@@ -546,40 +546,46 @@
 - id: correlated-inputs
   term:
     en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
   forms:
     en: [correlated inputs]
-  home: F2/07-correlation
+  home: F2/07-correlation/01-cov-shared-error
   prerequisites: [input-quantity, measurement-error]
 - id: covariance-of-estimates
   term:
     en: estimated covariance
+    vi: hiệp phương sai ước lượng
   forms:
     en: [estimated covariances]
-  home: F2/07-correlation
+  home: F2/07-correlation/02-cov-covariance
   prerequisites: [correlated-inputs, standard-uncertainty]
 - id: covariance-matrix-of-estimates
   term:
     en: uncertainty matrix
+    vi: ma trận độ bất định
   forms:
     en: [uncertainty matrices]
-  home: F2/07-correlation
+  home: F2/07-correlation/05-cov-matrix
   prerequisites: [covariance-of-estimates]
 - id: metrological-compatibility
   term:
     en: metrological compatibility
-  home: F2/08-combining-measurements
+    vi: tính tương thích đo lường
+  home: F2/08-combining-measurements/01-cmb-two-results
   prerequisites: [measurement-result, standard-uncertainty]
 - id: weighted-mean
   term:
     en: weighted mean
+    vi: trung bình có trọng số
   forms:
     en: [weighted means]
-  home: F2/08-combining-measurements
+  home: F2/08-combining-measurements/02-cmb-weighted-mean
   prerequisites: [standard-uncertainty, law-of-propagation-of-uncertainty]
 - id: birge-ratio
   term:
     en: Birge ratio
-  home: F2/08-combining-measurements
+    vi: tỉ số Birge
+  home: F2/08-combining-measurements/03-cmb-consistency
   prerequisites: [weighted-mean, metrological-compatibility]
 - id: linearized-law
   term:
@@ -977,36 +983,50 @@
 - id: pulse-spectrum
   term:
     en: pulse spectrum
+    vi: phổ của xung
   forms:
     en: [pulse spectra]
-  home: F4/03-fourier-transform
+  home: F4/03-fourier-transform/02-ftr-pulses
   prerequisites: [harmonic-amplitude]
 - id: time-bandwidth-product
   term:
     en: time-bandwidth product
-  home: F4/03-fourier-transform
+    vi: tích thời gian và băng thông
+  forms:
+    en: [time-bandwidth products]
+  home: F4/03-fourier-transform/04-ftr-widths
   prerequisites: [pulse-spectrum]
 - id: diffraction-as-a-transform
   term:
     en: diffraction as a transform
+    vi: nhiễu xạ như một phép biến đổi
   home: F4/03-fourier-transform
   prerequisites: [pulse-spectrum]
+- id: sampling-theorem
+  term:
+    en: sampling theorem
+    vi: định lí lấy mẫu
+  home: F4/03-fourier-transform/06-ftr-sampling
+  prerequisites: [pulse-spectrum, nyquist-frequency]
 - id: impulse-response
   term:
     en: impulse response
   forms:
     en: [impulse responses]
-  home: F4/04-delta
+  home: F4/04-delta/05-dlt-response
   prerequisites: [transient-response]
 - id: point-source-density
   term:
     en: point-source density
-  home: F4/04-delta
+    vi: mật độ của nguồn điểm
+  forms:
+    en: [point-source densities]
+  home: F4/04-delta/03-dlt-point-sources
   prerequisites: [source-density]
 - id: response-by-convolution
   term:
     en: response by convolution
-  home: F4/04-delta
+  home: F4/04-delta/05-dlt-response
   prerequisites: [impulse-response]
 - id: transfer-function
   term:

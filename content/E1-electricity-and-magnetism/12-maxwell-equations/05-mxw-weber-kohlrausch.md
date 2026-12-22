@@ -2,11 +2,11 @@
 title: The ratio of the units
 ---
 
-The equations of Maxwell contain two constants. $\varepsilon_0$ comes from the force between charges at rest, and $\mu_0$ comes from the force between currents. In @sec:mxw-conservation the combination $1/\sqrt{\mu_0\varepsilon_0}$ appeared as a speed. In 1856, before Maxwell wrote his equations, [Wilhelm Weber]{.idx key="Weber, Wilhelm"} and [Rudolf Kohlrausch]{.idx key="Kohlrausch, Rudolf"} measured this speed with a [Leyden jar]{.idx}, a large ball and a [galvanometer]{.idx}. In this section we see what they measured, read their data, and follow the step that Maxwell took from their number.
+To measure a speed, you usually watch something move and take a ruler and a clock. The speed of this section was found without that. We know $\varepsilon_0$ from the force between charges at rest and $\mu_0$ from the force between currents. In @sec:mxw-conservation $1/\sqrt{\mu_0\varepsilon_0}$ turned out to be a speed. In 1856, before Maxwell wrote his equations, [Wilhelm Weber]{.idx key="Weber, Wilhelm"} and [Rudolf Kohlrausch]{.idx key="Kohlrausch, Rudolf"} measured this speed with a [Leyden jar]{.idx}, a large ball and a [galvanometer]{.idx}. In this section we see what they measured, read their data, and follow the step that Maxwell took from their number.
 
 ## Two ways to measure one charge
 
-In the 1850s a charge could be measured in two ways. The first way uses the force between charges at rest, as in Chapter 1: the electrostatic unit of charge is the charge that repels an equal charge \qty{1}{mm} away with the unit of force. The second way uses the magnetic effect of a moving charge. The magnetic unit of current is fixed by the force that the current makes, and a current of one magnetic unit that flows for \qty{1}{s} carries one magnetic unit of charge. @fig:mxw-two-units shows the two ways. Weber and Kohlrausch asked how many [electrostatic units]{.idx key="electrostatic unit"} there are in one magnetic unit of charge.
+In the 1850s there were two ways to say how large a charge is. The first way uses the force between charges at rest, as in Chapter 1: the electrostatic unit of charge is the charge that repels an equal charge \qty{1}{mm} away with the unit of force. The second way uses the magnetic effect of a moving charge. The magnetic unit of current is fixed by the force that the current makes, and a current of one magnetic unit that flows for \qty{1}{s} carries one magnetic unit of charge. @fig:mxw-two-units shows the two ways. Weber and Kohlrausch asked how many [electrostatic units]{.idx key="electrostatic unit"} there are in one magnetic unit of charge.
 
 ::: figure fig:mxw-two-units {fig=e1-12-two-units width=1}
 One charge, two units. (a) At rest: two equal charges at the distance $r$ repel, and the force fixes the electrostatic unit. (b) In motion: two wires with equal currents attract, the force fixes the magnetic unit of current, and the charge that flows in the time $t$ is $q_\mathrm{m} = I_\mathrm{m}t$.
@@ -22,7 +22,7 @@ $$ \frac{q_\mathrm{s}}{q_\mathrm{m}} = \frac{1}{\sqrt{4\pi\varepsilon_0}}\sqrt{\
 *Units.* With lengths in millimetres, masses in milligrams and times in seconds, a force is $\mathrm{mg\,mm/s^2}$. Then $q_\mathrm{s} = r\sqrt{F}$ has the unit $\mathrm{mg^{1/2}\,mm^{3/2}\,s^{-1}}$. The current $I_\mathrm{m} = \sqrt{(F/L)\,d/2}$ is the square root of a force, $\mathrm{mg^{1/2}\,mm^{1/2}\,s^{-1}}$, so $q_\mathrm{m} = I_\mathrm{m}t$ has the unit $\mathrm{mg^{1/2}\,mm^{1/2}}$. Their ratio has the unit $\mathrm{mm/s}$: it is a speed.
 :::
 
-So a measurement of one charge in the two units gives $1/\sqrt{\mu_0\varepsilon_0}$ as a speed, from a force on charges at rest and a force on currents. Nothing in it moves at this speed, and nothing in it is light.
+So measure one charge twice, by a force on charges at rest and by a force on currents. The ratio of the two numbers is the speed $1/\sqrt{\mu_0\varepsilon_0}$. Nothing in the experiment moves at this speed, and light has no part in the result.
 
 ## The measurement of 1856
 
@@ -83,7 +83,7 @@ After Maxwell both kinds of measurement went on, and @fig:mxw-c-history follows 
 The measurements of the speed of light and of the ratio of the units from 1849 to 1983, on a log axis of the relative uncertainty. Filled dots give the uncertainty that the authors stated; Fizeau stated none. Open circles give how far each value lies from today's exact value. Where the circle lies above the dot, the stated uncertainty was too small. Before about 1940 the stated uncertainties are largest errors or mean deviations, not standard errors.
 :::
 
-Look at the open circles in @fig:mxw-c-history. Until 1950 most of them lie above their dots: the values were further from the truth than their authors thought. The value of [Rosa]{.idx key="Rosa, E. B."} and [Dorsey]{.idx key="Dorsey, N. E."} was low mostly because the international ohm of 1907, which their measurement used, was later found to be off by about 0.05 percent. Their bar did not include this error. Weber and Kohlrausch stated no uncertainty, so their dot is the standard error of their five runs. Hidden shared errors of this kind are the hardest part of a measurement, in 1856 and today.
+Look at the open circles in @fig:mxw-c-history. Until 1950 most of them lie above their dots: the values were further from the truth than their authors thought. The value of [Rosa]{.idx key="Rosa, E. B."} and [Dorsey]{.idx key="Dorsey, N. E."} was low mostly because the international ohm of 1907, which their measurement used, was later found to be off by about 0.05 percent. Their bar did not include this error. Weber and Kohlrausch stated no uncertainty, so their dot is the standard error of their five runs. An error that all the runs share does not show in their scatter, so it is the hardest one to find, in 1856 and today.
 
 ::: check chk:mxw-wk
 1. In run 3, $\varphi = 0.0074952$. Find $\tau$ and $E/\tau$ in m/s.

@@ -38,7 +38,7 @@ The coefficients $\lvert b_n\rvert / h$ of the first 12 modes for a pluck at (a)
 
 ## The energy in each mode {#sec:stw-mode-energy}
 
-How loud is each harmonic? The answer is the energy of each mode. At the time when the mode $n$ passes its line of rest, its energy is all kinetic. With the kinetic energy per length $\tfrac12\mu(\partial y/\partial t)^2$ of @sec:stw-energy, and the integral of $\sin^2(n\pi x/L)$ over the string equal to $L/2$,
+How loud is each harmonic? To answer, we need the energy of each mode. At the time when the mode $n$ passes its line of rest, its energy is all kinetic. With the kinetic energy per length $\tfrac12\mu(\partial y/\partial t)^2$ of @sec:stw-energy, and the integral of $\sin^2(n\pi x/L)$ over the string equal to $L/2$,
 $$ E_n = \frac12\mu\omega_n^2 b_n^2\int_0^L \sin^2\frac{n\pi x}{L}\,\mathrm{d}x = \frac14\mu L\omega_n^2 b_n^2 . $$ {#eq:stw-mode-energy}
 The energies of the modes add, with no cross terms, by the orthogonality of @eq:stw-orthogonality. Since $\omega_n = n\omega_1$, the energy goes as $n^2 b_n^2$. For a pluck, $b_n$ falls as $1/n^2$, so $E_n$ falls as $1/n^2$.
 

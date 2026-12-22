@@ -1,0 +1,92 @@
+# A1, chapter 3, fig:kep-third-law. The period against the semi-major axis on logarithmic scales, as the still
+# program figs/A1/a1-03-third-law.py: eight planets, three dwarf planets, comet Halley and Sedna, with the line
+# T/(1 yr) = (a/(1 au))^(3/2) of eq:kep-third-years. The reader moves a ring along the line by lg(a/1 au). The model
+# gives a, T and T over the period of Jupiter, and when the ring sits on a body, the data of that body and the period
+# the law gives for its a. The start value, lg(a/1 au) = 0, puts the ring on the Earth, over the picture of the still.
+inputs:
+  - key: lga
+    label:
+      en: "Semi-major axis on the logarithmic scale, lg(<var>a</var>/1 au)"
+      vi: "Bán trục lớn trên thang logarit, lg(<var>a</var>/1 au)"
+    min: -0.6
+    max: 3
+    step: 0.001
+    start: 0
+readout:
+  - key: a
+    label:
+      en: "Semi-major axis, <var>a</var>"
+      vi: "Bán trục lớn, <var>a</var>"
+    unit: "au"
+    digits: 3
+  - key: T
+    label:
+      en: "Period by the third law, <var>T</var> = <var>a</var><sup>3/2</sup>"
+      vi: "Chu kì theo định luật thứ ba, <var>T</var> = <var>a</var><sup>3/2</sup>"
+    unit:
+      en: "yr"
+      vi: "năm"
+    digits: 3
+  - key: rJ
+    label:
+      en: "Period over the period of Jupiter, <var>T</var>/<var>T</var><sub>J</sub>"
+      vi: "Chu kì chia cho chu kì của Sao Mộc, <var>T</var>/<var>T</var><sub>J</sub>"
+    unit: ""
+    digits: 3
+say:
+  line:
+    en: "A body on an orbit with a = {a} au goes around the Sun in {T} years, since T in years is a in au to the power 3/2. That is {rJ} times the period of Jupiter."
+    vi: "Một vật trên quỹ đạo có a = {a} au đi quanh Mặt Trời trong {T} năm, vì T tính bằng năm là a tính bằng au mũ 3/2. Đó là {rJ} lần chu kì của Sao Mộc."
+  planet:
+    en: "{name_en} has a = {bA_en} au and the period {bT_en} years, timed. The law gives {bL_en} years for that a, and T² = {bT2_en} against a³ = {bA3_en}. The point of a planet tests the third law."
+    vi: "{name_vi} có a = {bA_vi} au và chu kì {bT_vi} năm, đo bằng thời gian. Định luật cho {bL_vi} năm với a đó, và T² = {bT2_vi} so với a³ = {bA3_vi}. Điểm của một hành tinh kiểm tra định luật thứ ba."
+  small:
+    en: "{name_en} has a = {bA_en} au and, in the JPL Small-Body Database, the period {bT_en} years. The law gives {bL_en} years for that a. The database computes the period from a with the third law itself, so this point checks the units, not the law."
+    vi: "{name_vi} có a = {bA_vi} au và, trong Cơ sở dữ liệu Thiên thể nhỏ của JPL, chu kì {bT_vi} năm. Định luật cho {bL_vi} năm với a đó. Cơ sở dữ liệu tính chu kì từ a bằng chính định luật thứ ba, nên điểm này kiểm tra các đơn vị, không kiểm tra định luật."
+checks:
+  # The start: the ring on the Earth, 1 au and 1 yr. The bodies span a factor of 1400 in a and of 50 000 in T
+  # (sec:kep-kepler-laws, the paragraph before fig:kep-third-law).
+  - in: {}
+    out: {a: 1, T: 1, say: planet, name_en: Earth, name_vi: "Trái Đất", spanA: 1404.5970780160164,
+          spanT: 52641.8531528152}
+  # ex:kep-period-40au: a body at 40 au has T = 40^(3/2) yr = 253 yr.
+  - in: {lga: 1.6020599913279623}
+    out: {a: 39.99999999999999, T: 252.98221281347028, say: line}
+  # ex:kep-period-40au: Pluto, with a = 39.59 au, goes around in 249.1 years; chk:kep-kepler-laws 4, a small body.
+  - in: {lga: 1.598}
+    out: {say: small, name_en: Pluto, bA: 39.58862939, bT: 249.0943627652293, bL: 249.08965966282258, bA_en: "39.59",
+          bT_en: "249.1", bL_en: "249.1", bL_vi: "249,1"}
+  # sec:kep-kepler-laws, the first law: comet Halley, a = 17.93 au, has the period 17.93^(3/2) = 75.9 years.
+  - in: {lga: 1.254}
+    out: {say: small, name_en: Halley, bA_en: "17.93", bL: 75.91381906326556}
+  # chk:kep-kepler-laws 2 and its answer: a period of 8 years needs a = 8^(2/3) au = 4 au.
+  - in: {lga: 0.6020599913279624}
+    out: {a: 4, T: 8, say: line}
+  # sec:kep-wanderers: the sidereal period of Mars from its orbit, 686.98 d, or 1.881 years; T^2 = a^3 = 3.538.
+  - in: {lga: 0.183}
+    out: {say: planet, name_en: Mars, name_vi: "Sao Hỏa", bT: 1.880848733744011, bT_en: "1.881",
+          bL: 1.8808470345460873, bT2_en: "3.538", bA3_en: "3.538"}
+  # exr:kep-sedna (a): a = 544 au gives T = 544^(3/2) yr = 12 700 yr; the point of Sedna in the figure, 12 678 yr.
+  - in: {lga: 2.73559889969818}
+    out: {a: 544, T: 12688.151323183374, say: small, name_en: Sedna, bL: 12678.340107099908, bT_en: "12\u00a0679"}
+  # exr:kep-ceres: Ceres goes around the Sun in 4.60 years.
+  - in: {lga: 0.442}
+    out: {say: small, name_en: Ceres, bT: 4.599186858316222, bT_en: "4.599", bT_vi: "4,599"}
+  # sec:kep-solar-system, eq:kep-resonance: Jupiter, a = 5.203 au, T_J = 11.86 yr.
+  - in: {lga: 0.716}
+    out: {say: planet, name_en: Jupiter, name_vi: "Sao Mộc", bA_en: "5.203", bT: 11.86198494182067, bT_en: "11.86"}
+  # sec:kep-solar-system: the gap of Kirkwood at 3:1, a = 2.50 au, has T/T_J = 1/3.
+  - in: {lga: 0.3979400086720376}
+    out: {a: 2.5, T: 3.952847075210474, rJ: 0.3332365615533955, say: line}
+  # sec:kep-solar-system: the gaps at 5:2, 7:3 and 2:1 fall at 2.82 au, 2.96 au and 3.28 au.
+  - in: {lga: 0.45024910831936105}
+    out: {rJ: 0.3992236804483503}
+  - in: {lga: 0.4712917110589386}
+    out: {rJ: 0.42931908808405433}
+  - in: {lga: 0.515873843711679}
+    out: {rJ: 0.5007874044482118}
+  # The ends of the slider: 0.25 au, the lowest a whose T stays on the scale of the still, and 1000 au, its end.
+  - in: {lga: -0.6}
+    out: {a: 0.251188643150958, T: 0.12589254117941673, say: line}
+  - in: {lga: 3}
+    out: {a: 1000, T: 31622.776601683792, say: line}

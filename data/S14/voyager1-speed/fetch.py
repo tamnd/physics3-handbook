@@ -42,7 +42,7 @@ def fetch() -> str:
     path = os.path.join(RAW, "horizons-voyager1.txt")
     if not os.path.exists(path):
         url = API + "?" + urllib.parse.urlencode(QUERY, quote_via=urllib.parse.quote)
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "w", encoding="utf-8") as f:
             f.write(r.read().decode())
     return open(path, encoding="utf-8").read()

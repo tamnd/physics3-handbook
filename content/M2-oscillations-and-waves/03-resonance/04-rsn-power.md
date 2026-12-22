@@ -2,7 +2,7 @@
 title: Power and the width of a resonance
 ---
 
-A driven oscillator in its steady state neither gains nor loses energy over a cycle. Whatever the drive puts in, the drag takes out. In this section we find how much that is, and from it the width of the resonance, the number that says how sharply an oscillator picks its frequency.
+Turn the dial of an old radio, and one station comes in loud while its neighbours stay silent. How sharply can an oscillator pick its frequency? To give the sharpness a number, we follow the energy. A driven oscillator in its steady state neither gains nor loses energy over a cycle. Whatever the drive puts in, the drag takes out. In this section we find how much that is, and from it the width of the resonance.
 
 ## The mean power
 

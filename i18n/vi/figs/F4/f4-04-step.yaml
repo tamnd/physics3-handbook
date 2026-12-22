@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-04-step.py in Vietnamese.
+'(a)~smooth steps': '(a)~các bậc thang trơn'
+'(b)~their slopes': '(b)~độ dốc của chúng'
+'$\text{step}$': '$\text{bậc thang}$'
+'(a) Three S-shaped curves against x from minus 1.5 to 1.5 that rise from 0 to 1 around x equals 0, each steeper than the last, and a step drawn in ink that jumps from 0 to 1 at x equals 0. (b) Their slopes: three bells centred on 0, of heights about 1, 2.7 and 8.': '(a) Ba đường hình chữ S theo x từ âm 1,5 tới 1,5, tăng từ 0 lên 1 quanh x bằng 0, đường sau dốc hơn đường trước, và một bậc thang vẽ bằng màu mực nhảy từ 0 lên 1 tại x bằng 0. (b) Độ dốc của chúng: ba chuông có tâm tại 0, cao khoảng 1, 2,7 và 8.'

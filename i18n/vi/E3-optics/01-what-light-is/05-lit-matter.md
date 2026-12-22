@@ -58,7 +58,7 @@ $$ L_\mathrm{opt} = \sum_i n_i d_i = \int n\,\mathrm{d}s , \qquad t = \frac{L_\m
 Thời gian $t$ là thời gian ánh sáng cần để đi hết đường đi đó.
 :::
 
-Quang lộ cũng đếm số sóng trên đường đi. Một độ dài $d$ trong vật liệu chứa $d/\lambda_n = n d/\lambda$ bước sóng, nên số sóng trên một đường đi là $L_\mathrm{opt}/\lambda$. Hai đường đi có cùng độ dài tính bằng mét có thể chứa số sóng khác nhau. Đây là cơ sở của giao thoa trong Chương 7, và của nguyên lý Fermat về thời gian ngắn nhất trong Chương 2.
+Quang lộ cũng đếm số sóng trên đường đi. Một độ dài $d$ trong vật liệu chứa $d/\lambda_n = n d/\lambda$ bước sóng, nên số sóng trên một đường đi là $L_\mathrm{opt}/\lambda$. Hai đường đi có cùng độ dài tính bằng mét có thể chứa số sóng khác nhau. Đây là cơ sở của giao thoa trong Chương 7, và của nguyên lí Fermat về thời gian ngắn nhất trong Chương 2.
 
 Một tấm thủy tinh dày \qty{1.0}{mm} có quang lộ $1{,}517 \times \qty{1.0}{mm} = \qty{1.517}{mm}$ (@fig:lit-optical-path). Một tấm mỏng chỉ làm thời gian của ánh sáng thay đổi vài picô giây, nhưng làm số sóng thay đổi hàng trăm. Một sợi quang là một sợi mảnh bằng thủy tinh thạch anh, với chiết suất khoảng 1,47 cho ánh sáng truyền trong nó. Một tín hiệu cần $1{,}47 \times \qty{1000}{m}/c = \qty{4.9}{\micro s}$ cho mỗi kilômét sợi quang, so với \qty{3.3}{\micro s} trong chân không. Vì vậy một sợi quang vượt Đại Tây Dương, dài khoảng \qty{6000}{km}, làm một tin nhắn chậm thêm khoảng \qty{10}{ms}.
 ::: figure fig:lit-optical-path {fig=e3-01-optical-path width=1}

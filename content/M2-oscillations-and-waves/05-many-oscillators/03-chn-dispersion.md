@@ -2,7 +2,7 @@
 title: The dispersion relation of a lattice
 ---
 
-@eq:chn-omega-n gives the frequencies of one chain. This section writes them in a form that does not depend on the length of the chain or on its ends. Then the modes of all chains of the same masses and springs lie on one curve, and the curve tells which waves the chain can carry.
+Go back to the five nuts on the cord between two chairs. When you shake the end faster, the next steady shape has more arches, and each arch is shorter. Each frequency has its own wavelength. In this section we write @eq:chn-omega-n as a rule that joins the two. The rule does not depend on the length of the chain or on its ends. So the modes of all chains of the same masses and springs lie on one curve. This curve tells us which waves a chain can carry.
 
 ## The wave number
 
@@ -86,7 +86,7 @@ A model of a line of atoms has $m = \qty{1.0e-25}{kg}$, about 60 times the mass 
 
 *Estimate.* A light atom on a weak bond moves fast. One atom on one bond has $\sqrt{\kappa/m} = \sqrt{10^{26}}\,\mathrm{s^{-1}} = \qty{1e13}{rad/s}$.
 
-*Solution.* @eq:chn-cut-off gives $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, and $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, about 3 terahertz. Infrared light has frequencies of this size. No sound wave in the crystal can be faster, and C1 Solid State Physics measures such cut-offs in real crystals.
+*Solution.* @eq:chn-cut-off gives $\omega_\mathrm{max} = 2\sqrt{\qty{10}{N/m}/\qty{1.0e-25}{kg}} = \qty{2.0e13}{rad/s}$, and $f_\mathrm{max} = \omega_\mathrm{max}/(2\pi) = \qty{3.2e12}{Hz}$, about 3 terahertz. Infrared light has frequencies of this size. No sound wave in the crystal can have a higher frequency, and C1 Solid State Physics measures such cut-offs in real crystals.
 :::
 
 ## Aliasing

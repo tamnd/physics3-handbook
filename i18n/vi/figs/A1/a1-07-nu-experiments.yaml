@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-07-nu-experiments.py in Vietnamese.
+'$\Phi / \Phi_\mathrm{model}$': '$\Phi / \Phi_\text{mô hình}$'
+'Homestake (chlorine)': 'Homestake (clo)'
+'GALLEX and GNO (gallium)': 'GALLEX và GNO (gali)'
+'SAGE (gallium)': 'SAGE (gali)'
+'Kamiokande (water)': 'Kamiokande (nước)'
+'Super-Kamiokande (water)': 'Super-Kamiokande (nước)'
+'SNO, electron neutrinos': 'SNO, neutrino electron'
+'SNO, all three kinds': 'SNO, cả ba loại'
+'prediction': 'dự đoán'
+'Seven rows, one for each measurement, with a dot and a horizontal error bar on a scale of the measured flux over the predicted flux, from 0 to 1.2. A dashed vertical line at 1 is the prediction. Homestake sits at 0.33, the two gallium experiments near 0.55 and 0.52, Kamiokande at 0.51, Super-Kamiokande at 0.43 and SNO for electron neutrinos at 0.32. The last row, SNO for all three kinds of neutrino, sits at 0.93, on the prediction within its errors.': 'Bảy hàng, mỗi hàng một phép đo, với một chấm và một thanh sai số nằm ngang trên thang đo thông lượng đo được chia cho thông lượng dự đoán, từ 0 đến 1,2. Một đường thẳng đứng nét đứt ở 1 là giá trị dự đoán. Homestake ở 0,33, hai thí nghiệm gali ở gần 0,55 và 0,52, Kamiokande ở 0,51, Super-Kamiokande ở 0,43 và SNO cho neutrino electron ở 0,32. Hàng cuối, SNO cho cả ba loại neutrino, ở 0,93, khớp với dự đoán trong phạm vi sai số.'

@@ -18,7 +18,7 @@ Về sau Marsden chuyển sang New Zealand, nơi ông lãnh đạo công tác ng
 
 ## Ứng dụng ngày nay
 
-Ngày nay phương pháp của Geiger và Marsden là một công cụ của khoa học vật liệu. Phổ kế tán xạ ngược Rutherford chiếu chùm ion heli cỡ $\qty{2}{MeV}$ lên một màng mỏng. Một đầu dò đếm các ion bật ngược lại ở góc gần $170°$. Năng lượng của ion bật lại cho biết khối lượng của hạt nhân đã làm nó lệch, theo @exr:rth-backscatter. Ion bật lại từ chỗ sâu hơn trong màng mất nhiều năng lượng hơn trên đường đi vào và đi ra. Vậy chỉ một phổ cũng cho biết màng chứa những nguyên tố nào, và ở những độ sâu nào. Số đếm cho biết có bao nhiêu nguyên tử, qua @eq:rth-rutherford, mà không cần mẫu chuẩn để so sánh.
+Ngày nay phương pháp của Geiger và Marsden là một công cụ của khoa học vật liệu. Phép đo phổ tán xạ ngược Rutherford chiếu chùm ion heli cỡ $\qty{2}{MeV}$ lên một màng mỏng. Một đầu dò đếm các ion bật ngược lại ở góc gần $170°$. Năng lượng của ion bật lại cho biết khối lượng của hạt nhân đã làm nó lệch, theo @exr:rth-backscatter. Ion bật lại từ chỗ sâu hơn trong màng mất nhiều năng lượng hơn trên đường đi vào và đi ra. Vậy chỉ một phổ cũng cho biết màng chứa những nguyên tố nào, và ở những độ sâu nào. Số đếm cho biết có bao nhiêu nguyên tử, qua @eq:rth-rutherford, mà không cần mẫu chuẩn để so sánh.
 
 Tiết diện tán xạ là ngôn ngữ chung của mọi thí nghiệm dùng chùm hạt. Lò phản ứng dùng tiết diện bắt neutron, còn các máy gia tốc báo cáo tốc độ va chạm của mình dưới dạng tiết diện. Barn, $\qty{1e-28}{m^2}$, là đơn vị thông dụng của vật lí hạt nhân.
 
@@ -35,4 +35,4 @@ Krane trình bày nguyên tử Thomson, quỹ đạo và công thức Rutherford
 
 ## Đi tiếp đến đâu
 
-Các mục 5 đến 9 kiểm tra công thức bằng số đếm năm 1913 và đo kích thước hạt nhân. Chúng cũng tìm ra proton và neutron bên trong hạt nhân. Chương 7 hỏi hạt alpha từ đâu ra, và tìm thấy những hạt nhân phân rã. Chương 8 đặt các electron lên những quỹ đạo quanh hạt nhân Rutherford, như Bohr đã làm năm 1913. Chương 11 gán cho hạt alpha một bước sóng, và Chương 13 lập phương trình làm cho ý tưởng ấy trở nên chính xác.
+Các Mục 5 đến 9 kiểm tra công thức bằng số đếm năm 1913 và đo kích thước hạt nhân. Chúng cũng tìm ra proton và neutron bên trong hạt nhân. Chương 7 hỏi hạt alpha từ đâu ra, và tìm thấy những hạt nhân phân rã. Chương 8 đặt các electron lên những quỹ đạo quanh hạt nhân Rutherford, như Bohr đã làm năm 1913. Chương 11 gán cho hạt alpha một bước sóng, và Chương 13 lập phương trình làm cho ý tưởng ấy trở nên chính xác.

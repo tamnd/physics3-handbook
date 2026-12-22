@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:rth-thomson-atom
 1. Theo @eq:rth-number-density, $n = (\qty{2.70}{g/cm^3}) \times (\qty{6.022e23}{mol^{-1}})/(\qty{26.98}{g/mol}) = \qty{6.026e22}{cm^{-3}} = \qty{6.026e28}{m^{-3}}$, và @eq:rth-atom-radius cho $R = \qty{0.1582}{nm}$. Theo @eq:rth-thomson-max, $\theta_\mathrm{max} = 13 \times \qty{1.440}{MeV.fm}/(\qty{7.7}{MeV} \times \qty{1.582e5}{fm}) = \qty{1.54e-5}{rad}$, tức $0{,}00088°$, nhỏ hơn sáu lần so với vàng.
-2. Các cú đẩy hướng ngẫu nhiên quanh chùm tia, nên chúng triệt tiêu nhau một phần. Với các cú đẩy độc lập, các bình phương trung bình cộng lại, nên bình phương trung bình của góc tăng theo $N$, còn góc tăng theo $\sqrt{N}$.
+2. Các cú đẩy hướng ngẫu nhiên quanh chùm tia, nên chúng triệt tiêu nhau một phần. Với các cú đẩy độc lập, các trung bình bình phương cộng lại, nên trung bình bình phương của góc tăng theo $N$, còn góc tăng theo $\sqrt{N}$.
 3. $N$ tăng gấp đôi, nên theo @eq:rth-thomson-width, $\theta_0$ tăng $\sqrt{2}$ lần. Số mũ trong @eq:rth-rayleigh giảm một nửa, nên tỉ lệ mới bằng căn bậc hai của tỉ lệ cũ, $\sqrt{6{,}7 \times 10^{-8}} = 2{,}6 \times 10^{-4}$.
 :::
 
@@ -39,7 +39,7 @@ $N = 4708$, $\theta_0 = 0{,}298°$, góc có xác suất lớn nhất là $0{,}2
 :::
 
 ::: solution exr:rth-thick-thomson
-Theo @eq:rth-atoms-crossed, $N = 3t/(4R) = 3 \times \qty{1.0e-6}{m}/(4 \times \qty{1.593e-10}{m}) = 4708$. Theo @eq:rth-thomson-width, $\theta_0 = \sqrt{2N/3}\,\theta_\mathrm{max} = 56{,}03 \times 0{,}00531° = 0{,}298°$. Góc có xác suất lớn nhất là $\theta_0/\sqrt{2} = 0{,}211°$. Theo @eq:rth-rayleigh, $P(>1°) = \exp(-(1/0{,}298)^2) = \mathrm{e}^{-11{,}28} = 1{,}3 \times 10^{-5}$. Lá dày gấp 2,5 lần làm hình nón rộng thêm $\sqrt{2{,}5} = 1{,}58$ lần, nhưng vẫn gần như không làm hạt nào lệch quá một độ.
+Theo @eq:rth-atoms-crossed, $N = 3t/(4R) = 3 \times \qty{1.0e-6}{m}/(4 \times \qty{1.593e-10}{m}) = 4708$. Theo @eq:rth-thomson-width, $\theta_0 = \sqrt{2N/3}\,\theta_\mathrm{max} = 56{,}03 \times 0{,}00531° = 0{,}298°$. Góc có xác suất lớn nhất là $\theta_0/\sqrt{2} = 0{,}211°$. Theo @eq:rth-rayleigh, $P(>1°) = \exp(-(1/0{,}298)^2) = \mathrm{e}^{-11{,}28} = 1{,}3 \times 10^{-5}$. Lá dày gấp 2,5 lần làm hình nón rộng gấp $\sqrt{2{,}5} = 1{,}58$ lần, nhưng vẫn gần như không làm hạt nào lệch quá một độ.
 :::
 
 ::: answer exr:rth-heavy-light
@@ -55,7 +55,7 @@ Theo @eq:rth-atoms-crossed, $N = 3t/(4R) = 3 \times \qty{1.0e-6}{m}/(4 \times \q
 :::
 
 ::: solution exr:rth-rayleigh
-(a) Tỉ lệ hạt lệch trong khoảng từ $\theta$ đến $\theta + \mathrm{d}\theta$ là $P(>\theta) - P(>\theta + \mathrm{d}\theta) = -(\mathrm{d}P/\mathrm{d}\theta)\,\mathrm{d}\theta = (2\theta/\theta_0^2)\exp(-\theta^2/\theta_0^2)\,\mathrm{d}\theta$. (b) Đạo hàm của $\theta\exp(-\theta^2/\theta_0^2)$ là $(1 - 2\theta^2/\theta_0^2)\exp(-\theta^2/\theta_0^2)$. Nó bằng không tại $\theta = \theta_0/\sqrt{2}$, dương khi $\theta$ nhỏ hơn giá trị này và âm khi lớn hơn. (c) Đặt $x = \theta^2/\theta_0^2$, giá trị trung bình của $\theta^2$ là $\int_0^\infty \theta_0^2\,x\,\mathrm{e}^{-x}\,\mathrm{d}x = \theta_0^2$. Kết quả này phù hợp với @eq:rth-thomson-width, trong đó $\theta_0^2$ là bình phương trung bình của góc.
+(a) Tỉ lệ hạt lệch trong khoảng từ $\theta$ đến $\theta + \mathrm{d}\theta$ là $P(>\theta) - P(>\theta + \mathrm{d}\theta) = -(\mathrm{d}P/\mathrm{d}\theta)\,\mathrm{d}\theta = (2\theta/\theta_0^2)\exp(-\theta^2/\theta_0^2)\,\mathrm{d}\theta$. (b) Đạo hàm của $\theta\exp(-\theta^2/\theta_0^2)$ là $(1 - 2\theta^2/\theta_0^2)\exp(-\theta^2/\theta_0^2)$. Nó bằng không tại $\theta = \theta_0/\sqrt{2}$, dương khi $\theta$ nhỏ hơn giá trị này và âm khi lớn hơn. (c) Đặt $x = \theta^2/\theta_0^2$, giá trị trung bình của $\theta^2$ là $\int_0^\infty \theta_0^2\,x\,\mathrm{e}^{-x}\,\mathrm{d}x = \theta_0^2$. Kết quả này phù hợp với @eq:rth-thomson-width, trong đó $\theta_0^2$ là trung bình bình phương của góc.
 :::
 
 ::: answer exr:rth-a32

@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/M1-mechanics/13-accelerated-frames/09-frames-misconceptions.md
-source_hash: "e2c49315"
+source_hash: "b7547b78"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một quan niệm sai thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
+Một số quan niệm dưới đây sinh ra từ chính cơ thể bạn. Khi xe vào cua, bạn thấy mình bị đẩy ra ngoài dù không vật nào đẩy, và khi rơi tự do, bạn không cảm thấy gì dù trọng lực vẫn tác dụng. Mỗi khối nêu một quan niệm sai thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
 
 ::: misconception mis:centrifugal-in-inertial-frame (Lực quán tính li tâm ném hòn đá ra ngoài)
 *Quan niệm.* Một hòn đá quay trên một sợi dây kéo ra ngoài vì lực quán tính li tâm tác dụng lên nó. Khi sợi dây đứt, lực này ném hòn đá thẳng ra ngoài, ra xa tâm.
@@ -59,7 +59,7 @@ Một hòn đá quay trên một sợi dây, nhìn từ trên xuống. (a) Trong
 ::: misconception mis:newton-is-wrong (Thuyết tương đối và cơ học lượng tử đã chứng minh Newton sai)
 *Quan niệm.* Cơ học Newton là một lí thuyết cũ và sai. Thuyết tương đối và cơ học lượng tử đã thay thế nó, và nó chỉ còn được dùng vì nó dễ.
 
-*Vì sao có vẻ đúng.* Các lí thuyết của thế kỉ XX đúng là cho những câu trả lời khác, và chúng thắng trong mọi phép thử mà các câu trả lời khác nhau. Sách vở thường nói rằng Einstein đã "lật đổ" Newton.
+*Vì sao có vẻ đúng.* Các lí thuyết của thế kỉ XX đúng là cho những câu trả lời khác, và mỗi khi hai bên cho kết quả khác nhau, phép thử đều ủng hộ chúng. Sách vở thường nói rằng Einstein đã "lật đổ" Newton.
 
 *Vật lí.* Cơ học Newton là giới hạn của thuyết tương đối khi tốc độ nhỏ so với $c$ và trường hấp dẫn yếu, và là giới hạn của cơ học lượng tử với những vật lớn hơn nhiều so với bước sóng của chúng. @sec:newton-domain cho độ lớn sai số của nó. Chúng là 5 phần $10^{15}$ cho động lượng của một ô tô, vài phần $10^{10}$ cho đồng hồ trên quỹ đạo, và 43 giây cung mỗi thế kỉ cho quỹ đạo của Sao Thủy. Trong miền của nó, sai số của nó nhỏ như vậy, và các kĩ sư và nhà thiên văn dùng nó hằng ngày. Ngoài miền đó, gần $c$ và ở kích thước nguyên tử, nó sai, và các lí thuyết mới thay thế.
 :::

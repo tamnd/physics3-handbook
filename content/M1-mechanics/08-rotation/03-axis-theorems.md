@@ -2,7 +2,7 @@
 title: The axis theorems
 ---
 
-A body has a different moment of inertia about each axis. A door turns about its hinges, and a pendulum turns about a pivot at its end, not about its centre. We do not need a new integral for each axis. Two theorems give the moment of inertia about a new axis from values that we already know.
+Hold a long ruler at its middle and turn it quickly to and fro. Then hold it at one end and do the same. It is the same ruler, but the second time it is much harder to turn. A body has a different moment of inertia about each axis. And many bodies do not turn about their centre: a pendulum turns about a pivot at its end. Fortunately we do not need a new integral for each axis. Two theorems give the moment of inertia about a new axis from values that we already know.
 
 ## The parallel-axis theorem
 
@@ -29,7 +29,7 @@ Lean checks this derivation for a finite set of point masses $m_i$ at the positi
 (a) A body with its centre of mass C and a second axis A at the distance $d$. A piece $\mathrm{d}m$ is at $\mathbf{r}'$ from C and at $\mathbf{r}$ from A. (b) The moment of inertia of a thin rod against the distance $d$ of the axis from its centre: the parabola $I = \tfrac1{12}ML^2 + Md^2$.
 :::
 
-The term $Md^2$ is the moment of inertia of a point of mass $M$ at the centre of mass. So the moment of inertia about any axis has two parts: the part of the motion of the centre of mass about the axis, and the part of the motion about the centre of mass. The second part is $I_\mathrm{cm}$, and the first part is never negative. Of all parallel axes, the axis through the centre of mass gives the smallest moment of inertia.
+The term $Md^2$ is the moment of inertia of a point of mass $M$ at the centre of mass. So the moment of inertia about any axis has two parts. One belongs to the motion of the centre of mass about the axis, the other to the turn about the centre of mass. The second part is $I_\mathrm{cm}$, and the first part is never negative. Of all parallel axes, the axis through the centre of mass gives the smallest moment of inertia.
 
 ::: pitfall
 The theorem connects an axis through the centre of mass with a parallel axis. It does not connect two axes that both miss the centre of mass. To go from one such axis to the other, go through the centre of mass: first subtract $Md_1^2$, then add $Md_2^2$.

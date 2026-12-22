@@ -8,7 +8,7 @@ Five nuts tied at equal spacing on a stretched elastic cord, in a long exposure 
 
 Tie five nuts on an elastic cord, a hand width apart, and stretch the cord between two chairs. Shake one end gently up and down, and slowly raise the frequency. At most frequencies the nuts move a little and in no clear pattern. At five frequencies the cord takes a steady shape and the nuts swing widely. First all the nuts move together in one arch, then the cord swings in two halves, then in three parts, as in @fig:chn-opening, and so on up to five. Above the fifth frequency the cord hardly moves, however hard you shake it.
 
-Chapter 4 found two modes for two coupled oscillators. Five nuts give five modes, and a chain of $N$ masses gives $N$ modes. So the question of the chapter is this: what are the modes of a chain of $N$ masses?
+Chapter 4 found two modes for two coupled oscillators. Five nuts give five modes, and $N$ masses give $N$ modes. What shapes do these modes have, and at which frequencies do they swing?
 
 The answer is short. The shape of each mode is a sine curve read at the masses, and the frequencies lie on one curve, the dispersion relation of the chain. This curve has a highest frequency, which is why the cord stops moving when you shake it too fast. Any motion of the chain is a sum of its modes. The same chain describes the atoms of a crystal, a row of coupled pendulums, and a string, which is a chain whose masses are too close to see. Chapter 6 takes that last step (@sec:weq-continuum). This chapter treats only chains in one line. M3 Analytical Mechanics treats small oscillations of any system in many dimensions.
 

@@ -1,7 +1,7 @@
 ---
 title: Dùng định luật 2 Newton
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/04-snd-method.md
-source_hash: "177a60db"
+source_hash: "cedf0017"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Tốc độ trung bình của Bolt trên mỗi đoạn 10 m của trận chung k
 ::: example ex:snd-skater (Lực làm dừng một người trượt băng)
 Một người trượt băng có khối lượng $m = \qty{60}{kg}$ lướt với tốc độ \qty{5.0}{m/s} trên mặt băng nằm ngang. Cô xoay các lưỡi giày trượt ngang qua đường đi của mình và dừng lại trong \qty{2.0}{s}. Giả sử hợp lực không đổi. Hãy tìm nó, và tìm quãng đường cô trượt được trong khi dừng lại.
 
-*Một vật:* người trượt băng. *Các lực tác dụng lên nó:* dọc theo mặt băng, lực đẩy của mặt băng lên các lưỡi giày trượt của cô, hướng về phía sau. Theo phương thẳng đứng, trọng lượng của cô và lực đẩy lên của mặt băng, hai lực này cân bằng nhau, @fig:snd-skater. *Một trục:* dọc theo đường đi của cô, chiều dương hướng về phía trước.
+*Một vật:* người trượt băng. *Các lực tác dụng lên nó:* dọc theo mặt băng, lực ma sát của mặt băng lên các lưỡi giày trượt của cô, hướng về phía sau (Chương 10). Theo phương thẳng đứng, trọng lượng của cô và lực đẩy lên của mặt băng, hai lực này cân bằng nhau, @fig:snd-skater. *Một trục:* dọc theo đường đi của cô, chiều dương hướng về phía trước.
 
 Vận tốc của cô thay đổi từ $v_0 = \qty{5.0}{m/s}$ tới $v = 0$ trong $t = \qty{2.0}{s}$, nên theo @eq:acc-definition
 $$ a = \frac{v - v_0}{t} = \frac{0 - \qty{5.0}{m/s}}{\qty{2.0}{s}} = \qty{-2.5}{m/s^2}. $$
@@ -83,7 +83,7 @@ Kiểm tra: hợp lực hướng về phía sau, ngược với vận tốc củ
 :::
 
 ::: figure fig:snd-skater {fig=s14-07-skater width=1}
-Người trượt băng của @ex:snd-skater. (a) Cô trượt về phía trước (mũi tên rỗng), và lực đẩy của mặt băng lên các lưỡi giày trượt của cô hướng về phía sau, nên gia tốc của cô (mũi tên mảnh) cũng hướng về phía sau. Trọng lượng của cô và lực đẩy lên của mặt băng cân bằng nhau. (b) Vận tốc của cô theo thời gian giảm theo một đường thẳng về không; tam giác tô màu là quãng đường cô trượt được.
+Người trượt băng của @ex:snd-skater. (a) Cô trượt về phía trước (mũi tên rỗng), và gia tốc của cô (mũi tên mảnh) hướng về phía sau. (b) Các lực tác dụng lên cô: lực ma sát của mặt băng lên các lưỡi giày trượt của cô hướng về phía sau, còn trọng lượng của cô và lực đẩy lên của mặt băng cân bằng nhau. (c) Vận tốc của cô theo thời gian giảm theo một đường thẳng về không; tam giác tô màu là quãng đường cô trượt được.
 :::
 
 ## Một xe trượt tuyết được kéo trên tuyết

@@ -714,7 +714,7 @@ entries:
     home: M1
     source: university textbooks
   - en: shell theorem
-    vi: định lý vỏ cầu
+    vi: định lí vỏ cầu
     home: M1
     source: university textbooks
   - en: equality of gravitational and inertial mass
@@ -1484,7 +1484,7 @@ entries:
     source: university textbooks
     note: The field at which an insulator breaks down.
   - en: stray capacitance
-    vi: điện dung ký sinh
+    vi: điện dung kí sinh
     home: E1
     source: university textbooks
   - en: residual
@@ -1677,7 +1677,7 @@ entries:
     home: E1
     source: GDPT 2018
   - en: charge quantization
-    vi: sự lượng tử hoá điện tích
+    vi: sự lượng tử hóa điện tích
     home: E1
     source: university textbooks
   - en: conductor
@@ -4140,6 +4140,57 @@ entries:
     home: B1
     source: university textbooks
     note: the heat taken from the skin by the evaporation of sweat
+  # B1, chapter 5
+  - en: countersteering
+    vi: đánh lái ngược
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the first steer away from a turn, which makes the bicycle lean into the turn
+  - en: trail
+    vi: khoảng vết
+    home: B1
+    source: translation of the English term
+    note: the distance on the ground from the point where the steering axis meets the ground back to the contact point of the front wheel; the motorcycle press often keeps the English word
+  - en: normal trail
+    vi: khoảng vết pháp tuyến
+    home: B1
+    source: translation of the English term
+    note: the distance of the contact point of the front wheel from the steering axis, at right angles to the axis; also called the mechanical trail
+  - en: head angle
+    vi: góc cổ lái
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the angle between the steering axis and the ground
+  - en: fork offset
+    vi: độ lệch phuộc
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the distance of the front axle ahead of the steering axis, at right angles to the axis
+  - en: wheelbase
+    vi: chiều dài cơ sở
+    home: B1
+    source: Vietnamese vehicle standards
+    note: the distance between the contact points of the front and the back wheel
+  - en: self-stability
+    vi: tự ổn định
+    home: B1
+    source: translation of the English term
+    note: a bicycle with no rider whose small lean or steer dies out by itself
+  - en: weave
+    vi: dao động lắc
+    home: B1
+    source: translation of the English term
+    note: the swing of the lean and the steer together of a moving bicycle; the dynamics literature often keeps the English word
+  - en: capsize
+    vi: lật nghiêng
+    home: B1
+    source: translation of the English term
+    note: the slow fall to one side of a bicycle above the capsize speed
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: B1
+    source: university textbooks
+    note: here the rate of a motion of the linear equations of the bicycle
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1
@@ -4412,6 +4463,26 @@ entries:
     home: F2
     source: TCVN 9595-3:2013 (GUM), 5.1.2
     note: the rule u_c^2(y) = sum of c_i^2 u^2(x_i) for independent inputs; độ bất định as in the other F2 terms
+  - en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2; input quantities whose estimates share a cause of error; đại lượng đầu vào as in TCVN 6165:2009 (VIM), 2.50
+  - en: estimated covariance
+    vi: hiệp phương sai ước lượng
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; u(x_i, x_j), the covariance of the errors of two estimates
+  - en: correlation coefficient
+    vi: hệ số tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; r(x_i, x_j) = u(x_i, x_j)/[u(x_i) u(x_j)]
+  - en: uncertainty matrix
+    vi: ma trận độ bất định
+    home: F2
+    source: university textbooks
+    note: JCGM 102:2011 (GUM Supplement 2); the covariance matrix of the estimates of the inputs; ma trận hiệp phương sai is the general term
   - en: correction factor
     vi: hệ số hiệu chính
     home: F2
@@ -4435,6 +4506,16 @@ entries:
     home: F2
     source: translation of the English term
     note: three mirrors at right angles that send light back the way it came
+  - en: weighted mean
+    vi: trung bình có trọng số
+    home: F2
+    source: university textbooks
+    note: the mean with the weights 1/u^2(x_i), the combination of independent results with the smallest uncertainty
+  - en: Birge ratio
+    vi: tỉ số Birge
+    home: F2
+    source: translation of the English term
+    note: R_B = sqrt(chi^2/(n - 1)), the scatter of results compared with their stated uncertainties; tỉ số as for other ratios
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
@@ -4542,7 +4623,7 @@ entries:
     home: E3
     source: GDPT 2018
   - en: principle of least time
-    vi: nguyên lý Fermat
+    vi: nguyên lí Fermat
     home: E3
     source: university textbooks
   - en: apparent depth
@@ -4591,6 +4672,35 @@ entries:
     source: GDPT 2018
   - en: lateral magnification
     vi: số phóng đại ảnh
+    home: E3
+    source: GDPT 2018
+  - en: converging lens
+    vi: thấu kính hội tụ
+    home: E3
+    source: GDPT 2018
+  - en: diverging lens
+    vi: thấu kính phân kì
+    home: E3
+    source: GDPT 2018
+  - en: focal point
+    vi: tiêu điểm
+    home: E3
+    source: GDPT 2018
+  - en: optical axis
+    vi: trục chính
+    home: E3
+    source: GDPT 2018
+    note: the axis of symmetry of a lens or a curved mirror
+  - en: dioptre
+    vi: điôp
+    home: E3
+    source: GDPT 2018
+  - en: concave mirror
+    vi: gương cầu lõm
+    home: E3
+    source: GDPT 2018
+  - en: convex mirror
+    vi: gương cầu lồi
     home: E3
     source: GDPT 2018
   - en: ray transfer matrix
@@ -4766,7 +4876,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
     home: E3
     source: university textbooks
   - en: Fresnel number
@@ -4782,7 +4892,7 @@ entries:
     home: E3
     source: university textbooks
   - en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
     home: E3
     source: university textbooks
   - en: Fresnel diffraction

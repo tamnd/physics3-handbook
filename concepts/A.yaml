@@ -521,71 +521,78 @@
 - id: solar-constant
   term:
     en: solar constant
-  home: A1/07-the-sun-as-a-star
+    vi: hằng số mặt trời
+  home: A1/07-the-sun-as-a-star/01-str-solar-constant
   prerequisites: [radiative-flux, astronomical-unit]
 - id: effective-temperature
   term:
     en: effective temperature
-  home: A1/07-the-sun-as-a-star
+    vi: nhiệt độ hiệu dụng
+  home: A1/07-the-sun-as-a-star/02-str-size-mass-temp
   prerequisites: [luminosity, temperature]
 - id: kelvin-helmholtz-time
   term:
     en: Kelvin-Helmholtz time
-  home: A1/07-the-sun-as-a-star
+    vi: thời gian Kelvin-Helmholtz
+  home: A1/07-the-sun-as-a-star/03-str-energy-source
   prerequisites: [luminosity, gravitational-potential-energy]
 - id: proton-proton-chain
   term:
     en: proton-proton chain
-  home: A1/07-the-sun-as-a-star
+    vi: chuỗi proton-proton
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: cno-cycle
   term:
     en: CNO cycle
-  home: A1/07-the-sun-as-a-star
+    vi: chu trình CNO
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: main-sequence-lifetime
   term:
     en: main-sequence lifetime
-  home: A1/07-the-sun-as-a-star
+    vi: thời gian sống trên dãy chính
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [luminosity, proton-proton-chain]
 - id: solar-neutrino
   term:
     en: solar neutrino
+    vi: neutrino Mặt Trời
   forms:
     en: [solar neutrinos]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/05-str-interior
   prerequisites: [proton-proton-chain]
 - id: photosphere
   term:
     en: photosphere
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [effective-temperature]
 - id: limb-darkening
   term:
     en: limb darkening
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: sunspot
   term:
     en: sunspot
   forms:
     en: [sunspots]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-cycle
   term:
     en: solar cycle
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [sunspot]
 - id: corona
   term:
     en: corona
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-wind
   term:
     en: solar wind
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [corona]
 - id: colour-index
   term:

@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-08-three-means.py in Vietnamese.
+'$\text{phone pendulum}$': '$\text{con lắc điện thoại}$'
+'$\text{classmate (simulated)}$': '$\text{bạn cùng lớp (mô phỏng)}$'
+'$\text{phone at rest (simulated)}$': '$\text{điện thoại nằm yên (mô phỏng)}$'
+'$\text{weighted mean}\ 9.8118 \pm 0.0091$': '$\text{trung bình có trọng số}\ 9.8118 \pm 0.0091$'
+'$\text{plain mean}\ 9.8012$': '$\text{trung bình cộng}\ 9.8012$'
+'An axis of g in m/s^2 from 9.735 to 9.855 and three rows, each with a dot and a horizontal error bar: phone pendulum, 9.8085; classmate, simulated, 9.8160; and phone at rest, simulated, 9.7790, whose bar is the longest. A shaded vertical band from 9.8027 to 9.8209 is labelled weighted mean, and a dashed vertical line at 9.8012 is labelled plain mean.': 'Một trục của g tính bằng m/s^2 từ 9,735 đến 9,855 và ba hàng, mỗi hàng có một chấm và một thanh sai số nằm ngang: con lắc điện thoại, 9,8085; bạn cùng lớp, mô phỏng, 9,8160; và điện thoại nằm yên, mô phỏng, 9,7790, có thanh dài nhất. Một dải thẳng đứng tô màu từ 9,8027 đến 9,8209 ghi trung bình có trọng số, và một đường thẳng đứng nét đứt ở 9,8012 ghi trung bình cộng.'

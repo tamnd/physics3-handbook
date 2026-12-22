@@ -1,12 +1,12 @@
 ---
 title: Đường sức điện
 source: content/E1-electricity-and-magnetism/02-electric-field/02-efl-field-lines.md
-source_hash: "b6580e52"
+source_hash: "62378f3d"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Điện trường là một vectơ tại mỗi điểm của không gian, và không hình vẽ nào thể hiện được tất cả các vectơ đó. Các mũi tên của @fig:efl-point-field-grid cho điện trường tại một vài điểm, nhưng chúng chen chúc nhau ở gần điện tích và trở nên quá nhỏ để nhìn thấy ở xa điện tích. Faraday vẽ điện trường theo một cách thứ hai, bằng các đường. Một bản đồ các đường cho hướng của điện trường ở mọi nơi cùng một lúc, và với thêm một quy tắc, nó cho cả độ mạnh của điện trường.
+Hãy nhìn lại các mũi tên của @fig:efl-point-field-grid. Ở gần điện tích chúng chen chúc nhau, ở xa chúng quá nhỏ, khó nhìn thấy, còn ở giữa các mũi tên thì bạn phải đoán. Điện trường là một vectơ tại mỗi điểm của không gian, và không hình vẽ nào thể hiện được tất cả các vectơ đó. Faraday vẽ điện trường theo một cách thứ hai, bằng các đường. Một bản đồ các đường cho hướng của điện trường ở mọi nơi cùng một lúc, và với thêm một quy tắc, nó cho cả độ mạnh của điện trường.
 
 ## Các quy tắc của đường sức
 
@@ -34,7 +34,7 @@ trong đó $s$ là độ dài đo dọc theo đường. Đây là một phương
 Các đường sức điện của (a) một điện tích dương và (b) một điện tích âm. Các đường là đường thẳng và phân bố đều theo góc; chúng đi ra từ $+q$ và đi vào $-q$.
 :::
 
-Hai điện tích có cùng độ lớn và trái dấu cho dạng đường sức của @fig:efl-lines-dipole. Mọi đường đi ra từ $+q$ đều kết thúc trên $-q$. Các đường đi ra từ $+q$ về phía $-q$ thì ngắn và sít nhau: điện trường giữa hai điện tích mạnh, như @ex:efl-midway đã tìm thấy. Các đường đi ra từ $+q$ ở phía bên kia tạo thành những vòng rộng, và một số đường đi ra ngoài hình trước khi quay về $-q$.
+Hai điện tích có cùng độ lớn và trái dấu cho dạng đường sức của @fig:efl-lines-dipole. Mọi đường đi ra từ $+q$ đều kết thúc trên $-q$. Những đường đi về phía $-q$ thì ngắn và sít nhau: điện trường giữa hai điện tích mạnh, như ta đã tìm thấy ở @ex:efl-midway. Những đường đi ra ở phía bên kia tạo thành những vòng rộng, và một số đường đi ra ngoài hình trước khi quay về $-q$.
 
 ::: figure fig:efl-lines-dipole {fig=e1-02-lines-dipole width=0.8}
 Các đường sức điện của $+q$ và $-q$. Tất cả 16 đường đi ra từ $+q$ đều kết thúc trên $-q$. Giữa hai điện tích, các đường dày và điện trường mạnh.
