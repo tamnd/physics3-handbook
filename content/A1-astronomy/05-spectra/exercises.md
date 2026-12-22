@@ -5,11 +5,11 @@ title: Problems
 ## Prisms and gratings
 
 ::: exercise exr:spc-newton-band (The size of Newton's band) {level=2 kind=data}
-Newton's band of colours, @fig:spc-exr-newton-band, fell on a wall 22 feet, or 264 inches, from the prism. The hole in the shutter was a quarter of an inch wide, and the prism stood close to it [@newton1672]. (a) Light of one colour alone makes a round image of the Sun, as wide as the band. Each point of the hole sends a cone of sunlight as wide as the angle of the Sun. Find this angle, in minutes of arc, from the breadth of the band less the width of the hole. Compare it with the angle of the Sun, about half a degree. (b) The band is a row of such round images, one for each colour. Find the angle by which the prism turns violet light more than red light. (c) Newton expected a round spot. By what factor did the length of the band exceed its breadth?
+Newton's band of colours, @fig:spc-exr-newton-band, fell on a wall 22 feet, or 264 inches, from the prism. The hole in the shutter was a quarter of an inch wide, and the prism stood close to it [@newton1672]. (a) Light of a single colour makes a round image of the Sun, as wide as the band. Each point of the hole sends a cone of sunlight as wide as the angle of the Sun. Find this angle, in minutes of arc, from the breadth of the band less the width of the hole. Compare it with the angle of the Sun, about half a degree. (b) The band is a row of such round images, one for each colour. Find the angle by which the prism turns violet light more than red light. (c) Newton expected a round spot. By what factor did the length of the band exceed its breadth?
 :::
 
 ::: figure fig:spc-exr-newton-band {fig=a1-05-exr-newton-band width=1}
-Newton's band of colours on the wall, to scale, from the sizes in his letter [@newton1672]. On his wall the band stood upright; here it lies flat, with violet on the left. The dashed circles are the round images that violet light alone and red light alone would make (@exr:spc-newton-band).
+Newton's band of colours on the wall, to scale, from the sizes in his letter [@newton1672]. On his wall the band stood upright; here it lies flat, with violet on the left. The dashed circles are the round images that only violet light and only red light would make (@exr:spc-newton-band).
 :::
 
 ::: exercise exr:spc-grating-angles (Six lines from one lamp) {level=1 kind=data}

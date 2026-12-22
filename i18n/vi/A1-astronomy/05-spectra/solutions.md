@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/05-spectra/solutions.md
-source_hash: "4d3cd6ea"
+source_hash: "ba3e447e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:spc-echelle
-(a) Chu kì là $d = (1/31{,}6)\,\mathrm{mm} = \qty{31646}{nm}$. Gần $\qty{63}{°}$, @eq:spc-grating cho $m = d\sin\theta/\lambda = \qty{31646}{nm} \times 0{,}8910/\qty{656.279}{nm} = 42{,}96$. Bậc phải là một số nguyên, nên nó là 43, và $\sin\theta = 43 \times \qty{656.279}{nm}/\qty{31646}{nm} = 0{,}8917$, $\theta = \qty{63.09}{°}$. (b) Chùm sáng chiếu sáng $N = 100 \times 31{,}6 = 3160$ vạch. Theo @eq:spc-resolving-power, $R = mN = 43 \times 3160 = 135\,880$, và $\Delta\lambda = \lambda/R = \qty{656.279}{nm}/135\,880 = \qty{0.00483}{nm}$. Một cách tử 600 vạch trên milimét ở bậc một, với cùng $\qty{100}{mm}$ được chiếu sáng, chỉ cho $R = 60\,000$. (c) $v = c\,\Delta\lambda/\lambda = c/R = \qty{299792}{km/s}/135\,880 = \qty{2.21}{km/s}$. (d) Ở một góc, $m\lambda$ như nhau: $43 \times \qty{656.279}{nm} = \qty{28220.0}{nm}$. Bậc 44 gửi $\qty{28220.0}{nm}/44 = \qty{641.36}{nm}$ tới cùng góc đó, và bậc 42 gửi $\qty{28220.0}{nm}/42 = \qty{671.90}{nm}$. Các bậc chỉ cách nhau khoảng $\qty{15}{nm}$, nên ánh sáng của nhiều bước sóng rơi vào mỗi điểm. Một lăng kính hay một cách tử thô đặt vuông góc dời mỗi bậc sang ngang một lượng khác nhau, và đầu thu giữ quang phổ thành một chồng các hàng ngắn, mỗi hàng cho một bậc.
+(a) Chu kì là $d = (1/31{,}6)\,\mathrm{mm} = \qty{31646}{nm}$. Gần $\qty{63}{°}$, @eq:spc-grating cho $m = d\sin\theta/\lambda = \qty{31646}{nm} \times 0{,}8910/\qty{656.279}{nm} = 42{,}96$. Bậc phải là một số nguyên, nên nó là 43, và $\sin\theta = 43 \times \qty{656.279}{nm}/\qty{31646}{nm} = 0{,}8917$, $\theta = \qty{63.09}{°}$. (b) Chùm sáng chiếu sáng $N = 100 \times 31{,}6 = 3160$ vạch. Theo @eq:spc-resolving-power, $R = mN = 43 \times 3160 = 135\,880$, và $\Delta\lambda = \lambda/R = \qty{656.279}{nm}/135\,880 = \qty{0.00483}{nm}$. Một cách tử 600 vạch trên milimét ở bậc một, với cùng $\qty{100}{mm}$ được chiếu sáng, chỉ cho $R = 60\,000$. (c) $v = c\,\Delta\lambda/\lambda = c/R = \const{c}/135\,880 = \qty{2.21}{km/s}$. (d) Ở một góc, $m\lambda$ như nhau: $43 \times \qty{656.279}{nm} = \qty{28220.0}{nm}$. Bậc 44 gửi $\qty{28220.0}{nm}/44 = \qty{641.36}{nm}$ tới cùng góc đó, và bậc 42 gửi $\qty{28220.0}{nm}/42 = \qty{671.90}{nm}$. Các bậc chỉ cách nhau khoảng $\qty{15}{nm}$, nên ánh sáng của nhiều bước sóng rơi vào mỗi điểm. Một lăng kính hay một cách tử thô đặt vuông góc dời mỗi bậc sang ngang một lượng khác nhau, và đầu thu giữ quang phổ thành một chồng các hàng ngắn, mỗi hàng cho một bậc.
 :::
 
 ::: answer exr:spc-three-curves

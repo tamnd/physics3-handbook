@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/05-spectra/exercises.md
-source_hash: "f1614c38"
+source_hash: "fd436889"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

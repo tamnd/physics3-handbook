@@ -6,7 +6,7 @@ title: Notes
 
 Newton described his prism in a letter that the Royal Society printed in 1672 [@newton1672]. The band of colours on his wall was about five times longer than it was broad, and he concluded that white light is a "Heterogeneous mixture of differently refrangible Rays".
 
-Kirchhoff showed in 1860 that at one temperature and one wavelength the ratio of the emission of a body to its absorption is the same for all bodies, and equal to the emission of a black body [@kirchhoff1860]. The search for the curve of a black body began with this law.
+In 1860 Kirchhoff showed that at one temperature and one wavelength, the ratio of the emission of a body to its absorption is the same for all bodies [@kirchhoff1860]. This ratio equals the emission of a black body. The search for the curve of a black body began with this law.
 
 Stefan found in 1879, from the measurements of others, that the power of a hot body grows as the fourth power of its absolute temperature [@stefan1879]. Boltzmann derived the law in 1884 from thermodynamics and the pressure of light [@boltzmann1884]. Wien showed in 1893 that the peak of the curve moves as $1/T$ [@wien1893].
 
@@ -24,7 +24,7 @@ Janssen saw the bright lines of the prominences at the eclipse of 18 August 1868
 
 Satellites measure the power of sunlight above the air. The radiometer TIM gave $\qty{1360.8}{W/m^2}$ at the minimum of the activity of the Sun, lower than older values [@kopp2011]. The table E-490 of ASTM gives the spectrum of the Sun above the air from $\qty{0.1195}{\mu m}$ to $\qty{1000}{\mu m}$ [@astm2000]. In 2015 the International Astronomical Union fixed nominal values for the Sun, so that every paper uses the same radius and luminosity [@prsa2016].
 
-The faint microwave light of the sky is the light of a black body. The instrument FIRAS on the satellite COBE measured the microwave light from all directions, and its spectrum departs from the curve of a black body by less than 50 parts in a million of the peak [@fixsen1996].
+The faint microwave light of the sky is the light of a black body. The instrument FIRAS on the satellite COBE measured the microwave light from all directions. Its spectrum departs from the curve of a black body by less than 50 parts in a million of the peak [@fixsen1996].
 
 Grating spectrographs on telescopes measure the shifts of the lines of stars. In 1995 the periodic shift of the lines of the star 51 Pegasi revealed a planet of about the mass of Jupiter around a star like the Sun [@mayor1995].
 
@@ -33,7 +33,7 @@ Chemists still find metals by their lines, in flames and in hot plasmas, and the
 ## Other books
 
 - The free OpenStax text treats the electromagnetic spectrum, the radiation of hot bodies with the laws of Wien and of Stefan and Boltzmann, and spectroscopy, at the level of this chapter [@fraknoi2022, Sections 5.2 and 5.3].
-- Carroll and Ostlie derive the curve of a black body and the laws of Wien and of Stefan and Boltzmann, and use them for the temperatures of stars, at the level of a second course [@carroll2007, Chapter 3].
+- Carroll and Ostlie derive the curve of a black body and the laws of Wien and of Stefan and Boltzmann, and apply them to stars, at the level of a second course [@carroll2007, Chapter 3].
 
 - The free OpenStax text treats spectroscopy in astronomy, the structure of the atom and the formation of spectral lines at the level of this chapter [@fraknoi2022, Sections 5.3 to 5.5].
 - Carroll and Ostlie treat Kirchhoff's laws, the photon and the Bohr model of hydrogen at the level of a second course [@carroll2007, Chapter 5].
