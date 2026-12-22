@@ -7,7 +7,7 @@ A microwave oven boils a cup of water in two minutes, while a block of ice in it
 ## Waves in a metal box
 
 The waves come from a magnetron. In it, electrons from a hot cathode circle in a magnetic field past small cavities in the anode, which resonate at $\qty{2.45}{GHz}$ [@vollmer2004]. A metal tube, the waveguide, carries the waves into the cooking box (@fig:cok-oven). The walls of the box are metal and reflect the waves. The door has a metal grid with small holes, which keeps the waves in and lets you see the food. In air the wavelength is
-$$ \lambda = \frac{\const{c}}{f} = \frac{\qty{2.998e8}{m/s}}{\qty{2.45e9}{Hz}} = \qty{12.24}{cm} . $$
+$$ \lambda = \frac{\const[4]{c}}{\qty{2.45e9}{Hz}} = \qty{12.24}{cm} . $$
 
 ::: figure fig:cok-oven {fig=b1-06-oven width=0.85}
 A microwave oven in section, not to scale. The magnetron at the side sends the waves through the waveguide into the metal box. The food sits on a glass turntable, and the door has a metal grid.
