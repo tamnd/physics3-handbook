@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Một quả bóng rời mép một cái bàn với một vận tốc theo phương ngang thực hiện một cú **ném ngang**. Trong mục này điểm ném ở độ cao $h$ trên một sàn phẳng, tốc độ ném là $v$, nên $v_x = v$, và bỏ qua không khí. Các trục là các trục của @sec:tdm-independent: $x$ theo phương ngang, $y$ hướng lên, gốc tọa độ ở điểm ném.
+Một quả bóng rời mép một cái bàn với một vận tốc theo phương ngang thực hiện một cú ném ngang. Trong mục này điểm ném ở độ cao $h$ trên một sàn phẳng, tốc độ ném là $v$, nên $v_x = v$, và bỏ qua không khí. Các trục là các trục của @sec:tdm-independent: $x$ theo phương ngang, $y$ hướng lên, gốc tọa độ ở điểm ném.
 
 ## Tầm xa
 

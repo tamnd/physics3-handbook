@@ -259,7 +259,7 @@
 - id: perpendicular-parts
   term:
     en: perpendicular parts
-    vi: các thành phần vuông góc
+    vi: thành phần vuông góc
   home: S14/05-two-dimensions/02-tdm-pythagoras
   prerequisites: [vector-sum]
 - id: relative-velocity-s14
