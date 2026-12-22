@@ -27,7 +27,7 @@ Sau chương này bạn có thể:
 - định nghĩa niutơn từ định luật, và kiểm tra đơn vị của một phương trình;
 - coi khối lượng là số đo của quán tính, và tìm một khối lượng từ một lực đã biết và một gia tốc đo được;
 - giải một bài toán bằng định luật 2 Newton theo một phương pháp cố định: một vật, các lực tác dụng lên nó, một trục, tổng, lời giải;
-- đọc một đồ thị lực theo thời gian và đồ thị gia tốc theo thời gian mà nó cho.
+- đọc một đồ thị lực - thời gian và đồ thị gia tốc - thời gian mà nó cho.
 
 ## Bạn đã sẵn sàng chưa?
 

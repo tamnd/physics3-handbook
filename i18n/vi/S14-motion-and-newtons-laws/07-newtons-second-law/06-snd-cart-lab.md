@@ -13,7 +13,7 @@ Vì sao lại là $1/m$? Định luật 2 Newton cho $a = F/m = F \times (1/m)$.
 ## Bài thực hành
 
 ::: lab lab:snd-band-cart (Gia tốc của một xe đẩy dưới một lực kéo đều) {kind=home kit=phone}
-*Mục tiêu.* Kéo một xe đẩy đồ chơi bằng một sợi dây chun ở một độ dãn, đo gia tốc của nó với ba khối lượng, và kiểm tra rằng đồ thị $a$ theo $1/m$ là một đường thẳng đi qua gốc tọa độ với độ dốc là lực kéo.
+*Mục tiêu.* Kéo một xe đẩy đồ chơi bằng một sợi dây chun ở một độ dãn, và đo gia tốc của nó với ba khối lượng. Sau đó kiểm tra rằng đồ thị $a$ theo $1/m$ là một đường thẳng đi qua gốc tọa độ, với độ dốc là lực kéo.
 
 *Dụng cụ.* Một xe đẩy đồ chơi hoặc một ván trượt có bánh quay tự do. Một sợi dây chun dài khoảng \qty{10}{cm}. Một cây thước. Băng dính giấy. Một điện thoại có phyphox [@staacks2018]. Một cái hộp nhỏ để đựng điện thoại. Hai cuốn sách hoặc hai chai nước đầy, làm khối lượng thêm vào. Một chai nhựa nhỏ, một ít nước và một sợi dây. Một cân nhà bếp. Một cái gối đệm, và một bức tường hoặc một cái hộp nặng phía sau nó. Một sàn nhà nằm ngang dài khoảng \qty{3}{m}.
 

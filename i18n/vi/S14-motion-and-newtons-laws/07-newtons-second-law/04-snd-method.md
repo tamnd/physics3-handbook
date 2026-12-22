@@ -13,7 +13,7 @@ reviewed_by: ""
 @fig:snd-method cho thấy năm bước cho một cái hộp mà một người đẩy dọc theo sàn nhà.
 
 1. *Một vật.* Hãy nói rõ vật nào bạn xét. Chỉ các lực tác dụng lên vật này mới được đưa vào tổng; một lực mà vật tác dụng lên một thứ khác thì không (@sec:inr-force).
-2. *Các lực tác dụng lên nó.* Hãy tìm mọi lực tác dụng lên vật, và gọi tên mỗi lực bằng vật tác dụng lực đó: lực đẩy của bàn tay, lực ma sát của sàn nhà, trọng lượng (lực kéo của Trái Đất), lực đẩy của sàn nhà. Mỗi thứ chạm vào vật đều có thể đẩy hoặc kéo nó. Hãy vẽ mỗi lực thành một mũi tên đi ra từ vật.
+2. *Các lực tác dụng lên nó.* Hãy tìm mọi lực tác dụng lên vật, và gọi tên mỗi lực bằng vật tác dụng lực đó. Ví dụ là lực đẩy của bàn tay, lực ma sát của sàn nhà, trọng lượng (lực kéo của Trái Đất) và lực đẩy của sàn nhà. Mỗi thứ chạm vào vật đều có thể đẩy hoặc kéo nó. Hãy vẽ mỗi lực thành một mũi tên đi ra từ vật.
 3. *Một trục.* Hãy chọn một đường thẳng cho chuyển động và một chiều dương dọc theo nó. Một lực theo chiều dương mang dấu cộng, và một lực theo chiều ngược lại mang dấu trừ.
 4. *Tổng.* Hãy cộng các lực có dấu dọc theo trục để được hợp lực, $F_\text{net} = F_1 + F_2 + \dots$, như ở @eq:inr-net-line. Các lực vuông góc với trục không được đưa vào tổng này. Với một vật luôn ở trên một sàn nằm ngang, các lực hướng lên và hướng xuống cân bằng nhau.
 5. *Giải.* Hãy viết $F_\text{net} = m a$ và giải nó để tìm ẩn số. Hãy kiểm tra đơn vị và dấu của câu trả lời, và tự hỏi độ lớn của nó có hợp lí không.

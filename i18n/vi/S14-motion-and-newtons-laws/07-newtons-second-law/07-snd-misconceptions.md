@@ -21,7 +21,7 @@ Một cái đĩa trượt về phía đông trên mặt băng nhẵn, nhìn từ
 :::
 
 ::: misconception mis:snd-heavy-keeps-going (Một vật nặng cần một lực để tiếp tục chuyển động)
-"Một xe đẩy nhẹ tự lăn tiếp, nhưng một xe nặng cần một lực đẩy để nó tiếp tục chạy." Trên một sàn nhà thật, một vật nặng quả thật cần một lực đẩy lớn hơn để giữ một tốc độ đều. Lí do là lực ma sát, lực này lớn hơn với một vật nặng, chứ không phải khối lượng. Trên mặt băng nhẵn hay trên một đệm khí, nơi lực ma sát nhỏ, một vật nặng chuyển động theo quán tính tốt như một vật nhẹ: định luật 1 Newton đúng với mọi khối lượng, @law:inr-first-law. Khối lượng có vai trò khi vận tốc thay đổi. Trong thí nghiệm trên lớp, cùng một lực kéo lên khối lượng gấp đôi cho gia tốc bằng một nửa, @sec:snd-pull-and-response. Vậy một vật nặng khó cho chuyển động và khó dừng lại, nhưng không khó hơn để giữ cho nó tiếp tục chuyển động, @sec:snd-mass.
+"Một xe đẩy nhẹ tự lăn tiếp, nhưng một xe nặng cần một lực đẩy để nó tiếp tục chạy." Trên một sàn nhà thật, một vật nặng quả thật cần một lực đẩy lớn hơn để giữ một tốc độ đều. Lí do là lực ma sát, lực này lớn hơn với một vật nặng, chứ không phải khối lượng. Trên mặt băng nhẵn hay trên một đệm khí, nơi lực ma sát nhỏ, một vật nặng chuyển động theo quán tính tốt như một vật nhẹ: định luật 1 Newton đúng với mọi khối lượng, @law:inr-first-law. Khối lượng có vai trò khi vận tốc thay đổi. Trong thí nghiệm trên lớp, cùng một lực kéo lên khối lượng gấp đôi cho gia tốc bằng một nửa, @sec:snd-pull-and-response. Vậy một vật nặng khó cho chuyển động và khó dừng lại, @sec:snd-mass. Nhưng khi không có ma sát, nó không cần một lực để tiếp tục chuyển động.
 :::
 
 ::: misconception mis:snd-mass-weight (Khối lượng và trọng lượng là một)
