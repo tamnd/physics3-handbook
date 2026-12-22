@@ -2,7 +2,7 @@
 title: "Lab: a potential on paper"
 ---
 
-The potential of a line charge and of a coaxial cable is the real part of a multiple of $\ln z$ (@sec:anf-potentials, @sec:anf-edges). This lab makes such a potential on a sheet of paper. A layer of pencil graphite conducts. When a steady current flows in a thin uniform layer, the current density is in proportion to the field and no charge piles up in the layer, so the potential in it solves the Laplace equation of the plane, as in the salt-water tray of E1. With a disc of foil at the centre of a shaded circle and a ring of foil round its edge, the potential between them should be $A + B\ln r$, a straight line against $\ln r$.
+The potential of a line charge and of a coaxial cable is the real part of a multiple of $\ln z$ (@sec:anf-potentials, @sec:anf-edges). This lab makes such a potential on a sheet of paper. A layer of pencil graphite conducts. When a steady current flows in a thin uniform layer, the current density is in proportion to the field and no charge piles up in the layer, so the potential in it solves the Laplace equation of the plane, as in the salt-water tray of E1. With a disc of foil at the centre of a shaded circle and a ring of foil round its edge, the potential between them should be $A + B\ln r$, a straight line against $\ln r$ (@fig:anf-lab).
 
 ::: lab lab:anf-graphite-potential (A potential on paper) {kind=home kit=maker}
 *Goal.* Read the potential of a shaded sheet between a central disc and an outer ring at twenty points, plot it against $\ln r$, and compare the slope with the one that the readings at the two electrodes predict.

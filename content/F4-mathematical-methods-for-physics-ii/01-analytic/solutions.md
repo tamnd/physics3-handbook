@@ -145,7 +145,7 @@ The derivative is $e^{z_0} = e^2\,e^{0.5i}$: the stretch is $e^2$ and the turn $
 
 (b) $\Phi' = -2Kz/(z^2 - a^2)$, which is zero at $z = 0$. The two wires push a test charge at the midpoint equally hard in opposite directions.
 
-(c) At $z = ia$, $z^2 - a^2 = -2a^2$ and $\Phi' = -2K(ia)/(-2a^2) = iK/a$. By @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: the field points straight up, with the size $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Check: each wire is $\sqrt{2}\,a = \qty{0.070711}{m}$ from $ia$ and gives $K/(\sqrt{2}\,a) = \qty{508.413}{V/m}$, pointing away from it along $(\pm 1, 1)/\sqrt{2}$. The $x$ parts cancel and the $y$ parts add to $2 \times 508.413/\sqrt{2} = \qty{719.004}{V/m}$.
+(c) At $z = ia$, $z^2 - a^2 = -2a^2$ and $\Phi' = -2K(ia)/(-2a^2) = iK/a$. By @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: the field points straight up, with the size $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Check: each wire is $\sqrt{2}\,a = \qty{0.070711}{m}$ from $ia$ and gives $K/(\sqrt{2}\,a) = \qty{508.4129}{V/m}$, pointing away from it along $(\pm 1, 1)/\sqrt{2}$. The $x$ parts cancel and the $y$ parts add to $2 \times 508.4129/\sqrt{2} = \qty{719.004}{V/m}$.
 
 (d) @eq:anf-orthogonal says that the level curves cross at right angles where the gradients are not zero, and the gradients have the size $|\Phi'|$, which is zero at the origin. Near the origin, $\ln(z^2 - a^2) = \ln(-a^2) + \ln(1 - z^2/a^2) \approx \ln(-a^2) - z^2/a^2$, so $\Phi \approx \text{const} + Kz^2/a^2$: the potential looks like $z^2$, which doubles angles at its zero. Its level curves through the origin are the lines $y = \pm x$, and its field lines there are the axes, as in @fig:anf-harmonic-pair.
 :::
@@ -258,7 +258,7 @@ $$ F_y = -a\int_0^{2\pi}\Bigl(-\frac{\rho U\Gamma}{\pi a}\sin\theta\Bigr)\sin\th
 
 (b) The voltage across the sheet is $V_a - V_b = \qty{7.22}{V}$, so $R = \qty{7.22}{V}/\qty{0.42e-3}{A} = \qty{17190.5}{\ohm}$ and $R_\mathrm{s} = 2\pi R/\ln 10 = \qty{46908.6}{\ohm}$.
 
-(c) With $a = \qty{1.0}{cm}$, $\ln(b/a) = \ln 5 = 1.60944$ and $R = \qty{46908.6}{\ohm} \times 1.60944/2\pi = \qty{12015.6}{\ohm}$, so $I = \qty{7.22}{V}/\qty{12015.6}{\ohm} = \qty{0.600884}{mA}$. The larger disc shortens the path, and the current grows by the factor $\ln 10/\ln 5 = 1.43068$.
+(c) With $a = \qty{1.0}{cm}$, $\ln(b/a) = \ln 5$, so the resistance is $R\ln 5/\ln 10 = \qty{17190.5}{\ohm} \times 0.698970 = \qty{12015.6}{\ohm}$, and the current at the same voltage is $I\ln 10/\ln 5 = \qty{0.42}{mA} \times 1.430677 = \qty{0.600884}{mA}$. The larger disc shortens the path, and the current grows by the factor 1.430677.
 :::
 
 ::: answer exr:anf-strip-charge

@@ -1,7 +1,7 @@
 ---
 title: Trường ở mép và trong khe
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/06-anf-edges.md
-source_hash: "ba539d0f"
+source_hash: "634989fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Một dải rộng \qty{2.0}{cm} mang $\lambda = \qty{1.0}{nC/m}$. Tìm trườn
 
 *Ước lượng.* Một điện tích dây cho $\lambda/(2\pi\varepsilon_0 s) = \qty{17.98}{V}/s$, khoảng \qty{1800}{V/m} ở \qty{1}{cm}. Phía trên giữa dải, dải gần giống một điện tích dây nhìn từ \qty{1}{cm}, còn ở mép điện tích dồn lại, nên trường ở đó phải lớn hơn.
 
-*Lời giải.* Gọi $K = \lambda/(2\pi\varepsilon_0) = \qty{17.9751}{V}$ và $c = \qty{0.010}{m}$. Bên ngoài mép, $z = c + d$ với $d = \qty{0.0010}{m}$, $z^2 - c^2 = 2cd + d^2 = \qty{2.1e-5}{m^2}$, và @eq:anf-strip cho $E = K/\sqrt{2{,}1 \times 10^{-5}}\,\unit{m^{-1}} = \qty{3922.49}{V/m}$. Phía trên giữa dải, $z = id$, $z^2 - c^2 = -(c^2 + d^2)$, và $E = K/\sqrt{c^2 + d^2} = K/\qty{0.0100499}{m} = \qty{1788.59}{V/m}$. Định luật mép cho $K/\sqrt{2cd} = \qty{4019.36}{V/m}$, cao hơn trường chính xác \qty{2.5}{\%}, và một điện tích dây ở tâm cho $K/(c + d) = \qty{1634.10}{V/m}$ tại điểm thứ nhất.
+*Lời giải.* Gọi $K = \lambda/(2\pi\varepsilon_0) = \qty{17.975104}{V}$ và $c = \qty{0.010}{m}$. Bên ngoài mép, $z = c + d$ với $d = \qty{0.0010}{m}$, $z^2 - c^2 = 2cd + d^2 = \qty{2.1e-5}{m^2}$, và @eq:anf-strip cho $E = K/\sqrt{2{,}1 \times 10^{-5}}\,\unit{m^{-1}} = \qty{3922.49}{V/m}$. Phía trên giữa dải, $z = id$, $z^2 - c^2 = -(c^2 + d^2)$, và $E = K/\sqrt{c^2 + d^2} = K/\qty{0.0100499}{m} = \qty{1788.59}{V/m}$. Định luật mép cho $K/\sqrt{2cd} = \qty{4019.36}{V/m}$, cao hơn trường chính xác \qty{2.5}{\%}, và một điện tích dây ở tâm cho $K/(c + d) = \qty{1634.10}{V/m}$ tại điểm thứ nhất.
 
 *Kiểm tra.* Ở cùng khoảng cách \qty{1.0}{mm} tới kim loại, trường bên ngoài mép gấp 2,193 lần trường phía trên giữa dải, và gấp 2,400 lần trường mà một điện tích dây cho ở đó. Tại $d = \qty{0.10}{mm}$, trường chính xác là \qty{12678.7}{V/m} và định luật mép cho \qty{12710.3}{V/m}, chỉ chênh nhau \qty{0.25}{\%}: định luật mép càng đúng khi ta càng tới gần.
 :::

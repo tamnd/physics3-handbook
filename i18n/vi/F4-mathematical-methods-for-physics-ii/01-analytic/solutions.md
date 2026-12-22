@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/solutions.md
-source_hash: "57261a6b"
+source_hash: "91f38e5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -149,7 +149,7 @@ reviewed_by: ""
 
 (b) $\Phi' = -2Kz/(z^2 - a^2)$, bằng không tại $z = 0$. Hai dây đẩy một điện tích thử ở điểm giữa mạnh như nhau theo hai hướng ngược nhau.
 
-(c) Tại $z = ia$, $z^2 - a^2 = -2a^2$ và $\Phi' = -2K(ia)/(-2a^2) = iK/a$. Theo @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: điện trường chỉ thẳng lên trên, với độ lớn $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Kiểm tra: mỗi dây cách $ia$ một khoảng $\sqrt{2}\,a = \qty{0.070711}{m}$ và cho $K/(\sqrt{2}\,a) = \qty{508.413}{V/m}$, hướng ra xa nó theo $(\pm 1, 1)/\sqrt{2}$. Các phần theo $x$ triệt tiêu và các phần theo $y$ cộng lại thành $2 \times 508{,}413/\sqrt{2} = \qty{719.004}{V/m}$.
+(c) Tại $z = ia$, $z^2 - a^2 = -2a^2$ và $\Phi' = -2K(ia)/(-2a^2) = iK/a$. Theo @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: điện trường chỉ thẳng lên trên, với độ lớn $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Kiểm tra: mỗi dây cách $ia$ một khoảng $\sqrt{2}\,a = \qty{0.070711}{m}$ và cho $K/(\sqrt{2}\,a) = \qty{508.4129}{V/m}$, hướng ra xa nó theo $(\pm 1, 1)/\sqrt{2}$. Các phần theo $x$ triệt tiêu và các phần theo $y$ cộng lại thành $2 \times 508{,}4129/\sqrt{2} = \qty{719.004}{V/m}$.
 
 (d) @eq:anf-orthogonal nói rằng các đường mức cắt nhau theo góc vuông ở nơi các gradient khác không, và các gradient có độ lớn $|\Phi'|$, bằng không tại gốc tọa độ. Gần gốc tọa độ, $\ln(z^2 - a^2) = \ln(-a^2) + \ln(1 - z^2/a^2) \approx \ln(-a^2) - z^2/a^2$, nên $\Phi \approx \text{const} + Kz^2/a^2$: thế trông giống $z^2$, hàm này nhân đôi các góc tại không điểm của nó. Các đường mức của nó qua gốc tọa độ là các đường thẳng $y = \pm x$, và các đường sức của nó ở đó là các trục, như trong @fig:anf-harmonic-pair.
 :::
@@ -262,7 +262,7 @@ $$ F_y = -a\int_0^{2\pi}\Bigl(-\frac{\rho U\Gamma}{\pi a}\sin\theta\Bigr)\sin\th
 
 (b) Hiệu điện thế trên tờ giấy là $V_a - V_b = \qty{7.22}{V}$, nên $R = \qty{7.22}{V}/\qty{0.42e-3}{A} = \qty{17190.5}{\ohm}$ và $R_\mathrm{s} = 2\pi R/\ln 10 = \qty{46908.6}{\ohm}$.
 
-(c) Với $a = \qty{1.0}{cm}$, $\ln(b/a) = \ln 5 = 1{,}60944$ và $R = \qty{46908.6}{\ohm} \times 1{,}60944/2\pi = \qty{12015.6}{\ohm}$, nên $I = \qty{7.22}{V}/\qty{12015.6}{\ohm} = \qty{0.600884}{mA}$. Đĩa lớn hơn rút ngắn đường đi, và dòng điện tăng lên $\ln 10/\ln 5 = 1{,}43068$ lần.
+(c) Với $a = \qty{1.0}{cm}$, $\ln(b/a) = \ln 5$, nên điện trở là $R\ln 5/\ln 10 = \qty{17190.5}{\ohm} \times 0{,}698970 = \qty{12015.6}{\ohm}$, và dòng điện ở cùng hiệu điện thế là $I\ln 10/\ln 5 = \qty{0.42}{mA} \times 1{,}430677 = \qty{0.600884}{mA}$. Đĩa lớn hơn rút ngắn đường đi, và dòng điện tăng lên 1,430677 lần.
 :::
 
 ::: answer exr:anf-strip-charge

@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: một thế trên giấy"
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/07-anf-graphite-lab.md
-source_hash: "f35e6804"
+source_hash: "631253f8"
 translator: agent
 reviewed_by: ""
 ---
 
-Thế của một điện tích dây và của một cáp đồng trục là phần thực của một bội của $\ln z$ (@sec:anf-potentials, @sec:anf-edges). Bài thực hành này tạo ra một thế như vậy trên một tờ giấy. Một lớp than chì của bút chì dẫn điện. Khi một dòng điện không đổi chạy trong một lớp mỏng và đều, mật độ dòng tỉ lệ với trường và điện tích không dồn lại trong lớp, nên thế trong lớp thỏa mãn phương trình Laplace của mặt phẳng, như trong khay nước muối của E1. Với một đĩa giấy nhôm ở tâm của một hình tròn tô chì và một vành giấy nhôm quanh mép của nó, thế giữa chúng phải là $A + B\ln r$, một đường thẳng theo $\ln r$.
+Thế của một điện tích dây và của một cáp đồng trục là phần thực của một bội của $\ln z$ (@sec:anf-potentials, @sec:anf-edges). Bài thực hành này tạo ra một thế như vậy trên một tờ giấy. Một lớp than chì của bút chì dẫn điện. Khi một dòng điện không đổi chạy trong một lớp mỏng và đều, mật độ dòng tỉ lệ với trường và điện tích không dồn lại trong lớp, nên thế trong lớp thỏa mãn phương trình Laplace của mặt phẳng, như trong khay nước muối của E1. Với một đĩa giấy nhôm ở tâm của một hình tròn tô chì và một vành giấy nhôm quanh mép của nó, thế giữa chúng phải là $A + B\ln r$, một đường thẳng theo $\ln r$ (@fig:anf-lab).
 
 ::: lab lab:anf-graphite-potential (Một thế trên giấy) {kind=home kit=maker}
 *Mục tiêu.* Đọc thế của một tờ giấy tô chì giữa một đĩa ở tâm và một vành ở ngoài tại hai mươi điểm, vẽ nó theo $\ln r$, và so sánh độ dốc với độ dốc mà các số đọc tại hai điện cực dự đoán.
