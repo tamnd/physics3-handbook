@@ -284,6 +284,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the angle between the line of sight and the vertical at a point of the surface'
       - scope: E1/07-magnetic-field
         meaning: the angle between the velocity, or the wire, and the magnetic field
       - scope: E1/13-em-waves
@@ -426,6 +429,9 @@ symbols:
     concept: electric-current
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the brightness of the disk at a point'
       - scope: E1/13-em-waves
         meaning: the intensity of a wave, the mean power per area
       - scope: M2/07-travelling-waves
@@ -650,6 +656,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the rate at which a spot turns, in degrees a day'
       - scope: E1/04-potential
         meaning: the over-relaxation factor
       # F3 chapter 6, Divergence and curl
@@ -694,6 +703,10 @@ symbols:
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
     volume: E1
+    local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the tilt of the axis of the Sun towards the Earth'
   - latex: '\lambda'
     meaning: the linear charge density
     volume: E1
@@ -1111,6 +1124,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the distance of a spot west of the centre of the disk, in radii of the disk'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the airmass
@@ -1252,6 +1268,9 @@ symbols:
     concept: sidereal-day
     volume: A1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the sidereal period of rotation of the Sun, against the stars'
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the sidereal month
@@ -1274,6 +1293,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the longitude of a spot from the central meridian'
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of $\Phi$, constant on a field line
@@ -1283,6 +1305,9 @@ symbols:
     concept: synodic-month
     volume: A1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the synodic period of rotation of the Sun, seen from the Earth'
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the synodic period of a planet
@@ -1936,6 +1961,9 @@ symbols:
     meaning: Young's modulus
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the distance of a spot north of the centre of the disk, in radii of the disk'
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the output quantity of a measurement model'
@@ -2721,6 +2749,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the latitude of a spot on the Sun'
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the work function of a metal
@@ -3801,4 +3832,8 @@ symbols:
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
+    volume: A1
+  - latex: 'I_\mathrm{c}'
+    macro: 'I_\mathrm{c}'
+    meaning: 'the brightness at the centre of the disk'
     volume: A1

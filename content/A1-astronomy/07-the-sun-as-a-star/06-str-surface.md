@@ -16,13 +16,13 @@ Look closely at an image of the Sun that keeps its true brightness. The disk is 
 (a) The Sun on 8 May 2024 by the HMI of SDO, with the darkening towards the edge kept, in eight shades of grey [@jsoc2026]. The shades show only the order of brightness, as the grey values of this image are not a calibrated intensity. (b) The brightness across the disk by the Eddington approximation, @eq:str-limb, as a fraction of the brightness at the centre. Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
 :::
 
-A simple model of the photosphere, the Eddington approximation, gives the brightness $I$ at a point of the disk as a fraction of the brightness $I_\mathrm{c}$ at the centre [@carroll2007]:
+A simple model, the Eddington approximation, gives the brightness $I$ at a point of the disk as a fraction of the central brightness $I_\mathrm{c}$ [@carroll2007]:
 $$ \frac{I}{I_\mathrm{c}} = \frac{2 + 3\cos\theta}{5} . $$ {#eq:str-limb}
-Here $\theta$ is the angle between our line of sight and the vertical at that point of the surface. A point at the distance $r$ from the centre of the disk has $\cos\theta = \sqrt{1 - r^2/R_\odot^2}$. At half the radius the disk is still 0.92 as bright as the centre, at $0.8\,R_\odot$ it is 0.76 as bright, and at the edge it is only 0.4 as bright. Most of the fading happens in the last fifth of the radius.
+Here $\theta$ is the angle between our line of sight and the vertical at that point of the surface. A point at the distance $r$ from the centre of the disk has $\cos\theta = \sqrt{1 - r^2/R_\odot^2}$. At half the radius the disk keeps 0.92 of the central brightness. At $0.8\,R_\odot$ it keeps 0.76, and at the edge only 0.4. Most of the fading happens in the last fifth of the radius.
 
 ## Granulation
 
-At high resolution the photosphere is not smooth. It is covered with bright cells, the granules, with dark lanes between them, @fig:str-granulation. They are the tops of the convection of @sec:str-interior. Hot gas rises in the middle of each cell at 2 to 3 km/s, spreads out, cools and sinks again in the lanes. A granule is 700 to 1000 km across and lasts 5 to 10 minutes, and its middle is 50 to 100 K hotter than the lanes [@fraknoi2022, Section 15.1]. Larger cells, the supergranules, are about 35 000 km across and last about a day.
+At high resolution the photosphere is not smooth. It is covered with bright cells, the granules, with dark lanes between them, @fig:str-granulation. They are the tops of the convection of @sec:str-interior. Hot gas rises in the middle of each cell at 2 to 3 km/s, spreads out, cools and sinks again in the lanes. A granule is 700 to 1000 km across and lasts 5 to 10 minutes. Its middle is 50 to 100 K hotter than the lanes [@fraknoi2022, Section 15.1]. Larger cells, the supergranules, are about 35 000 km across and last about a day.
 
 ::: figure fig:str-granulation {fig=a1-07-granulation width=1}
 Granulation, drawn, not an image. (a) A patch of the photosphere $\qty{8000}{km}$ by $\qty{4000}{km}$ seen from above: bright granules about $\qty{1000}{km}$ across, with dark lanes between them. (b) A cut through such cells: hot gas rises in the middle of each cell, spreads out at the surface, cools and sinks in the lanes. Not to scale in depth. Sizes after @fraknoi2022, Section 15.1.
@@ -42,7 +42,7 @@ A spot is dark only beside the brighter photosphere around it. The umbra is at a
 $$ \left( \frac{\qty{3800}{K}}{\qty{5800}{K}} \right)^4 = 0.18 $$
 of the power of the photosphere. Cut out and seen on its own, the umbra would still shine brightly.
 
-Why are the spots cooler? In 1896 Pieter Zeeman found that a magnetic field splits a spectral line into several lines [@fraknoi2022, Section 15.2]. The size of the split gives the strength of the field, and the polarisation of the light shows its direction. Measured this way, every spot holds a strong magnetic field. The field slows the rising gas under the spot, so less heat reaches its surface. Panel (b) of @fig:str-sunspot shows this field. Over the umbrae of 13664 the part of the field along the line of sight reaches $\qty{0.19}{T}$, while over most of the quiet photosphere it stays below $\qty{0.01}{T}$. The field points out of the Sun in some spots and into it in others, so the spots of a group come in patches of the two signs.
+Why are the spots cooler? In 1896 Pieter Zeeman found that a magnetic field splits a spectral line into several lines [@fraknoi2022, Section 15.2]. The size of the split gives the strength of the field, and the polarisation of the light shows its direction. Measured this way, every spot holds a strong magnetic field. The field slows the rising gas under the spot, so less heat reaches its surface. Panel (b) of @fig:str-sunspot shows this field. Over the umbrae of 13664 the field along the line of sight reaches $\qty{0.19}{T}$. Over most of the quiet photosphere it stays below $\qty{0.01}{T}$. The field points out of the Sun in some spots and into it in others, so a group holds patches of both signs.
 
 ## The eleven-year cycle
 
@@ -57,10 +57,10 @@ The rise and fall is the **solar cycle**. Since 1755 the record holds 24 full cy
 The spots also move. At the start of a cycle they appear at latitudes of about 25 to 30 degrees, north and south. As the cycle goes on they appear closer to the equator, and the last spots of a cycle lie at about 5 to 10 degrees. Plotted as latitude against time, the spots of each cycle form a pair of wings, @fig:str-butterfly, and the plot is called the butterfly diagram [@hathaway2015]. In cycle 23 the mean latitude of the spots was 22 degrees in its first two years and 8 degrees in its last two.
 
 ::: figure fig:str-butterfly {fig=a1-07-butterfly width=1}
-The butterfly diagram: the latitude $\phi$ of the sunspots against time since 1874. Each cell is four rotations of the Sun, about 0.3 year, and a band of 2 degrees; it is shaded where spots covered it, darker for a larger area. Data: Royal Greenwich Observatory and USAF/NOAA, compiled by NASA/MSFC [@hathaway2015; @msfc2026], and NOAA Solar Region Summaries from 2016 [@swpc2026srs].
+The butterfly diagram: the latitude $\phi$ of the sunspots against time since 1874. Each cell is four rotations of the Sun, about 0.3 year, by a band of 2 degrees. It is shaded where spots covered it, darker for a larger area. Data: Royal Greenwich Observatory and USAF/NOAA, compiled by NASA/MSFC [@hathaway2015; @msfc2026], and NOAA Solar Region Summaries from 2016 [@swpc2026srs].
 :::
 
-The magnetic field has a cycle of its own. In a pair of spots the leading spot, the one ahead in the turning of the Sun, has one sign of the field in the north and the other sign in the south. At each new cycle the signs swap [@hathaway2015]. The field therefore comes back to its starting state only after two cycles, about 22 years [@fraknoi2022, Section 15.2].
+The magnetic field has a cycle of its own. Take the leading spot of a pair, the one ahead as the Sun turns. Its field has one sign in the north and the other in the south. At each new cycle the signs swap [@hathaway2015]. The field therefore comes back to its starting state only after two cycles, about 22 years [@fraknoi2022, Section 15.2].
 
 ## The corona and the solar wind
 
@@ -70,6 +70,14 @@ Above the photosphere the temperature first falls a little, and then it rises, @
 The temperature of the atmosphere of the Sun against the height above the visible surface, as a schematic after @fraknoi2022, Section 15.1. The temperature axis is logarithmic. The photosphere and the thin transition region are shaded.
 :::
 
-The corona is hot but thin. At its base it holds about $10^9$ atoms in each cubic centimetre, against $10^{16}$ in the upper photosphere [@fraknoi2022, Section 15.1]. So little gas sends out little light, about half as much as the full Moon [@fraknoi2022, Section 15.1], and the blue sky of the day hides it. When the Moon covers the photosphere in a total eclipse, the corona shines as a pale halo around the black disk. Such an eclipse crossed Greenland, Iceland and Spain on 12 August 2026. What keeps the corona so hot, above a surface of 5800 K, is still not fully known. Most answers point to the magnetic field, which carries energy up from the convection below.
+The corona is hot but thin. At its base it holds about $10^9$ atoms in each cubic centimetre, against $10^{16}$ in the upper photosphere [@fraknoi2022, Section 15.1]. So little gas sends out little light, about half as much as the full Moon [@fraknoi2022, Section 15.1]. The blue sky of the day hides it. When the Moon covers the photosphere in a total eclipse, the corona shines as a pale halo around the black disk. Such an eclipse crossed Greenland, Iceland and Spain on 12 August 2026. What keeps the corona so hot, above a surface of 5800 K, is still not fully known. Most answers point to the magnetic field, which carries energy up from the convection below.
 
-The corona is too hot to stay bound to the Sun. Its gas streams out into space as the **solar wind**, at about 400 km/s near the Earth, and carries away one to two million tonnes each second [@fraknoi2022, Section 15.1]. At this speed it crosses the $\qty{1.496e8}{km}$ to the Earth in about four days. The wind takes less mass from the Sun than the light does: by @ex:str-mass-loss, the light carries off 4.26 million tonnes each second.
+The corona is too hot to stay bound to the Sun. Its gas streams out into space as the **solar wind**, at about 400 km/s near the Earth. The wind carries away one to two million tonnes each second [@fraknoi2022, Section 15.1]. At this speed it crosses the $\qty{1.496e8}{km}$ to the Earth in about four days. The wind takes less mass from the Sun than the light does: by @ex:str-mass-loss, the light carries off 4.26 million tonnes each second.
+
+::: check chk:str-surface
+1. Why does the edge of the Sun look sharp, although the Sun is a ball of gas?
+2. By @eq:str-limb, what fraction of the central brightness does the disk keep at $0.9\,R_\odot$ from the centre?
+3. An umbra has a temperature of $\qty{4300}{K}$. What fraction of the power of a square metre of the photosphere at $\qty{5800}{K}$ does a square metre of it send out?
+4. At what latitudes do the spots appear at the start of a cycle, and at what latitudes at its end?
+5. Why can we see the corona with the eye only during a total eclipse?
+:::
