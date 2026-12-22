@@ -59,7 +59,7 @@ Một cái hộp trên một mặt dốc góc $\alpha$. Các trục dọc theo m
 ## Một cái vòng đứng yên
 
 Một vật đứng yên, và tiếp tục đứng yên, chỉ khi tổng các lực tác dụng lên nó bằng không. Khi đó mỗi thành phần của tổng phải bằng không:
-$$ \sum_k \mathbf{F}_k = \mathbf{0} \quad\Longleftrightarrow\quad \sum_k F_{k,x} = 0 \ \text{ and } \ \sum_k F_{k,y} = 0 . $$ {#eq:vec-equilibrium}
+$$ \sum_k \mathbf{F}_k = \mathbf{0} \quad\Longleftrightarrow\quad \sum_k F_{k,x} = 0 \ \text{ và } \ \sum_k F_{k,y} = 0 . $$ {#eq:vec-equilibrium}
 Trên hình vẽ, các mũi tên của các lực, đặt nối đuôi nhau, kết thúc ở chỗ chúng bắt đầu: chúng tạo thành một đa giác khép kín. Một phương trình vectơ cho hai phương trình số trong mặt phẳng, và ba phương trình trong không gian.
 
 ::: example ex:vec-third-rope (Sợi dây thứ ba)
@@ -85,7 +85,7 @@ Các thành phần của @ex:vec-third-rope. $\mathbf{F}_1$ và $\mathbf{F}_2$ b
 ## Vận tốc cũng cộng như vectơ
 
 Vận tốc là một đại lượng vectơ. Một chiếc thuyền chuyển động trong nước, và nước chuyển động trên lòng sông. Vận tốc của thuyền so với lòng sông là tổng của hai vận tốc đó:
-$$ \mathbf{v}_\text{boat, bed} = \mathbf{v}_\text{boat, water} + \mathbf{v}_\text{water, bed} . $$ {#eq:vec-relative-velocity}
+$$ \mathbf{v}_\text{thuyền, sông} = \mathbf{v}_\text{thuyền, nước} + \mathbf{v}_\text{nước, sông} . $$ {#eq:vec-relative-velocity}
 Quy tắc này cũng đúng cho máy bay trong gió và cho người bơi trong dòng nước. Đó chính là quy tắc nối đuôi của các độ dịch chuyển, chia cho thời gian. Về vận tốc trong hai hệ quy chiếu, xem Chương 2 của M1.
 
 ::: example ex:vec-boat (Một chiếc thuyền qua sông theo đường thẳng)
