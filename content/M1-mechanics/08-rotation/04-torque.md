@@ -2,7 +2,7 @@
 title: Torque
 ---
 
-Push on a door near its free edge, and it swings open with ease. Push with the same force near the hinges, and it hardly moves. Push on the edge toward the hinges, and it does not turn at all. The size of the force is not the only thing that decides how fast a body starts to turn. Where the force acts and in which direction also matter. The quantity that combines the three is the torque.
+Push on a door near its free edge, and it swings open with ease. Push with the same force near the hinges, and it hardly moves. Push on the edge toward the hinges, and it does not turn at all. So the size of the force does not tell you how quickly a body starts to turn. You must also know where the force acts, and in which direction. The quantity that combines the three is the torque.
 
 ## The torque of a force
 
@@ -26,7 +26,7 @@ The torque is a vector. By the rule of the cross product, it is at right angles 
 The force $\mathbf{F}$ acts at P, at the position $\mathbf{r}$ from O. The torque $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$ is at right angles to the plane of $\mathbf{r}$ and $\mathbf{F}$.
 :::
 
-The unit of torque, the newton metre, is the same product of units as the joule. But a torque is not an energy. A torque is a vector, and in a torque the force is at right angles to the lever arm. In a work, the force and the displacement are along the same line. We always write the unit of torque as N m, never as J. @sec:work-in-rotation shows how torque and work are related.
+The unit of torque, the newton metre, is the same product of units as the joule. But a torque is not an energy. A torque is a vector, and only the part of the force at right angles to $\mathbf{r}$ counts. Work is a number, and only the part of the force along the displacement counts. We always write the unit of torque as N m, never as J. @sec:work-in-rotation shows how torque and work are related.
 
 ::: example ex:wrench (A spanner at an angle)
 You pull on the end of a spanner of length $r = \qty{0.25}{m}$ with the force $F = \qty{50}{N}$, at the angle $\phi = \qty{30}{°}$ to the handle, as in @fig:wrench-30. Find the torque about the centre of the bolt. What force at right angles to the handle gives the same torque?
@@ -52,7 +52,7 @@ Two kinds of force have no torque about the axis. The first is a force whose lin
 
 ## Newton's second law for rotation
 
-Now we find how the torque changes the angular velocity. We use only Newton's laws for the particles of the body.
+A larger torque makes the door swing faster, and now we find how much faster. We need no new law of nature for this, only Newton's laws for the particles of the body.
 
 ::: derivation der:tau-i-alpha (The law of rotation about a fixed axis)
 A rigid body turns about the fixed $z$ axis with the angular acceleration $\alpha$. Cut it into particles of mass $m_i$ at the distances $r_i$ from the axis, as in @fig:torque-derivation-particles. Particle $i$ moves on a circle, and @eq:v-omega-r gives its acceleration along the circle: $a_{\parallel,i} = r_i\alpha$. By the second law, the net force on the particle along the circle is
@@ -64,7 +64,7 @@ The left side contains the torques of the external forces and of the internal fo
 
 So for a rigid body on a fixed axis,
 $$ \tau_{\text{ext},z} = I\alpha . $$ {#eq:tau-i-alpha}
-@eq:tau-i-alpha has [the form of the second law]{.idx key="Newton's second law!for rotation"}. The net external torque takes the place of the net force, the moment of inertia takes the place of the mass, and the angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity.
+@eq:tau-i-alpha has [the form of the second law]{.idx key="Newton's second law!for rotation"}. The net external torque takes the place of the net force, the moment of inertia takes the place of the mass, and the angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity quickly.
 
 ::: figure fig:torque-derivation-particles {fig=m1-08-torque-derivation-particles width=0.65}
 Two particles $i$ and $j$ of a body on the axis O pull on each other with equal and opposite forces along the line between them.

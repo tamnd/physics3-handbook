@@ -1,12 +1,12 @@
 ---
 title: Các đại lượng góc
 source: content/M1-mechanics/08-rotation/01-angular-quantities.md
-source_hash: "469230c8"
+source_hash: "e2759cb9"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Cho đến nay ta coi mỗi vật là một chất điểm, hoặc chỉ theo dõi khối tâm của nó. Như vậy là đủ cho một cái hộp trượt, nhưng không đủ cho một bánh xe. Một bánh xe trên trục cố định có thể quay nhanh trong khi tâm của nó đứng yên. Để mô tả chuyển động quay, ta cần các đại lượng mới: một góc cho biết vật đã quay được bao nhiêu, và các tốc độ biến thiên của góc đó.
+Chiếc quạt trần quay tít trên đầu bạn, nhưng khối tâm của nó không hề di chuyển. Cho đến nay ta coi mỗi vật là một chất điểm, hoặc chỉ theo dõi khối tâm của nó. Với một cái hộp đang trượt, như vậy là đủ, nhưng với chiếc quạt thì cách đó không cho ta biết gì. Để mô tả chuyển động quay, ta cần những đại lượng mới: một góc cho biết vật đã quay được bao nhiêu, và các tốc độ biến thiên của góc đó.
 
 ## Vật rắn và góc quay của nó
 
@@ -14,9 +14,9 @@ Cho đến nay ta coi mỗi vật là một chất điểm, hoặc chỉ theo d�
 **Vật rắn** là vật mà khoảng cách giữa hai điểm bất kì của nó không đổi khi vật chuyển động.
 :::
 
-Không có vật thật nào là rắn tuyệt đối. Một bánh xe hơi cong khi chịu tải, và một lon súp chứa chất lỏng có thể chảy. Nhưng với nhiều vật, sự thay đổi hình dạng quá nhỏ để có ảnh hưởng, và mô hình vật rắn cho kết quả tốt. Trước hết ta nghiên cứu một vật rắn quay quanh một trục cố định, như cánh cửa trên bản lề hay cánh quạt trên trục của nó.
+Không vật thật nào rắn tuyệt đối. Một bánh xe hơi cong khi chịu tải, và một lon súp chứa chất lỏng có thể chảy. Nhưng với nhiều vật, hình dạng thay đổi ít đến mức không ảnh hưởng gì, và khi đó mô hình vật rắn cho kết quả tốt. Trước hết ta nghiên cứu một vật rắn quay quanh một trục cố định, như cánh cửa trên bản lề hay cánh quạt trên trục của nó.
 
-Khi một vật rắn quay quanh một trục cố định, mỗi điểm của nó chuyển động trên một đường tròn quanh trục. Các đường tròn này nằm trong các mặt phẳng vuông góc với trục, và tâm của chúng nằm trên trục. @fig:rigid-body-axis cho thấy một vật phẳng nhìn dọc theo trục quay. Vẽ trên vật một đoạn thẳng từ trục O đến một điểm P. Khi vật quay, đoạn thẳng quay theo. Mọi đoạn thẳng trên vật quay được cùng một góc trong cùng một khoảng thời gian, vì khoảng cách giữa các điểm không đổi. Vì vậy một góc duy nhất mô tả vị trí của cả vật.
+Khi một vật rắn quay quanh một trục cố định, mỗi điểm của nó chuyển động trên một đường tròn quanh trục. Các đường tròn này nằm trong các mặt phẳng vuông góc với trục, và tâm của chúng nằm trên trục. @fig:rigid-body-axis cho thấy một vật phẳng nhìn dọc theo trục quay. Vẽ trên vật một đoạn thẳng từ trục O đến một điểm P. Khi vật quay, đoạn thẳng quay theo. Mọi đoạn thẳng trên vật quay được cùng một góc trong cùng một khoảng thời gian, vì khoảng cách giữa các điểm không đổi. Vì vậy chỉ cần một góc là đủ để mô tả vị trí của cả vật.
 
 ::: figure fig:rigid-body-axis {fig=m1-08-rigid-body-axis width=0.7}
 Một vật rắn phẳng quay quanh một trục cố định đi qua O, vuông góc với trang giấy. Đoạn OP của vật hợp với một đường mốc cố định góc $\theta$. Các điểm P và Q chuyển động trên các đường tròn tâm O. Bản sao mờ cho thấy vật ở thời điểm trước đó một chút.
@@ -36,7 +36,7 @@ $$ s = r\theta . $$ {#eq:arc-length}
 
 ## Vận tốc góc và gia tốc góc
 
-Vật quay, và góc của nó thay đổi theo thời gian. Vận tốc góc là tốc độ biến thiên của góc,
+Khi quạt quay, góc của nó thay đổi theo thời gian. Vận tốc góc là tốc độ biến thiên của góc,
 $$ \omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} , $$ {#eq:angular-velocity}
 tính bằng rad/s. Nó dương khi vật quay ngược chiều kim đồng hồ. Độ lớn $\lvert\omega\rvert$ của nó là [tốc độ góc]{.idx}. Các kĩ sư thường cho tốc độ góc bằng [số vòng mỗi phút (vòng/phút)]{.idx key="vòng/phút"}. Một vòng mỗi phút là $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
 
@@ -81,7 +81,7 @@ $$ a_\parallel = \frac{\mathrm{d}v}{\mathrm{d}t} = \alpha r . $$
 
 Vậy một điểm ở khoảng cách $r$ đến trục có
 $$ v = \omega r, \qquad a_\parallel = \alpha r, \qquad a_\perp = \omega^2 r . $$ {#eq:v-omega-r}
-Mọi điểm của một vật rắn có chung một $\omega$ và một $\alpha$, nhưng tốc độ của chúng tăng tỉ lệ với khoảng cách đến trục, như @fig:v-equals-omega-r cho thấy. Một điểm nằm trên trục thì không chuyển động. @fig:tangential-radial-accel cho thấy hai phần gia tốc của một điểm trên vành của một bánh xe đang quay nhanh dần. Phần $a_\parallel$ dọc theo đường tròn làm thay đổi tốc độ. Phần $a_\perp$ hướng vào trục làm đổi hướng vận tốc. Phần này vẫn có mặt ngay cả khi $\omega$ không đổi.
+Mọi điểm của một vật rắn có chung một $\omega$ và một $\alpha$, nhưng tốc độ của chúng tăng tỉ lệ với khoảng cách đến trục, như @fig:v-equals-omega-r cho thấy. Một điểm nằm trên trục thì không chuyển động. @fig:tangential-radial-accel cho thấy hai phần gia tốc của một điểm trên vành của một bánh xe đang quay nhanh dần. Phần $a_\parallel$ dọc theo đường tròn làm thay đổi tốc độ. Phần $a_\perp$ hướng vào trục làm đổi hướng vận tốc. Phần này vẫn có ngay cả khi $\omega$ không đổi.
 
 ::: figure fig:v-equals-omega-r {fig=m1-08-v-equals-omega-r width=1 interactive=v-equals-omega-r}
 (a) Vận tốc của các điểm trên một đĩa quay ngược chiều kim đồng hồ. Mỗi vận tốc vuông góc với bán kính, và độ lớn của nó là $\omega r$. (b) Tốc độ $v$ theo khoảng cách $r$ đến trục là một đường thẳng đi qua gốc tọa độ, với hệ số góc $\omega$.
@@ -101,7 +101,7 @@ Một điểm P trên vành của một bánh xe quay ngược chiều kim đồ
 
 ## Vận tốc góc là một vectơ
 
-Một số có dấu là đủ cho chuyển động quay quanh một trục cố định. Trong không gian, bản thân trục có một hướng, và ta dùng một vectơ. Vectơ $\boldsymbol{\omega}$ hướng dọc theo trục, và độ lớn của nó là tốc độ góc. Chiều của nó cho bởi [quy tắc bàn tay phải]{.idx}: khum các ngón tay của bàn tay phải theo chiều quay, ngón cái chỉ chiều của $\boldsymbol{\omega}$. Một bánh xe quay ngược chiều kim đồng hồ khi bạn nhìn từ trên xuống có $\boldsymbol{\omega}$ hướng lên, như @fig:right-hand-rule cho thấy.
+Khi vật quay quanh một trục cố định, một số có dấu là đủ. Nhưng hai bánh xe có thể quay nhanh như nhau quanh hai trục hướng về hai phía khác nhau. Để mô tả điều này, ta dùng một vectơ. Vectơ $\boldsymbol{\omega}$ hướng dọc theo trục, và độ lớn của nó là tốc độ góc. Chiều của nó cho bởi [quy tắc bàn tay phải]{.idx}: khum các ngón tay của bàn tay phải theo chiều quay, ngón cái chỉ chiều của $\boldsymbol{\omega}$. Một bánh xe quay ngược chiều kim đồng hồ khi bạn nhìn từ trên xuống có $\boldsymbol{\omega}$ hướng lên, như @fig:right-hand-rule cho thấy.
 
 ::: figure fig:right-hand-rule {fig=m1-08-right-hand-rule width=0.75}
 Chiều của vận tốc góc. (a) Nhìn từ trên xuống, đĩa quay ngược chiều kim đồng hồ, và $\boldsymbol{\omega}$ hướng lên. (b) Nhìn từ trên xuống, đĩa quay cùng chiều kim đồng hồ, và $\boldsymbol{\omega}$ hướng xuống.

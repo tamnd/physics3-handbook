@@ -2,7 +2,7 @@
 title: Angular quantities
 ---
 
-Up to now we treated each body as a point, or followed only its centre of mass. That is enough for a box that slides, but not for a wheel. A wheel on a fixed axle can turn fast while its centre stays at rest. To describe the turn we need new quantities: an angle that tells how far the body has turned, and its rates of change.
+A ceiling fan turns fast above your head, but its centre of mass does not move at all. Up to now we treated each body as a point, or followed only its centre of mass. That is enough for a box that slides, but for the fan it tells us nothing. To describe the turn we need new quantities: an angle that tells how far the body has turned, and its rates of change.
 
 ## The rigid body and its angle
 
@@ -10,7 +10,7 @@ Up to now we treated each body as a point, or followed only its centre of mass. 
 A **rigid body** is a body in which the distance between any two points stays the same while the body moves.
 :::
 
-No real body is rigid. A wheel bends a little under load, and a can of soup carries a liquid that flows. But for many bodies the change of shape is too small to matter, and the model of a rigid body gives good results. We first study a rigid body that turns about a fixed axis, such as a door on its hinges or a fan on its shaft.
+No real body is rigid. A wheel bends a little under load, and a can of soup carries a liquid that flows. But for many bodies the change of shape is too small to matter, and then the model of a rigid body gives good results. We first study a rigid body that turns about a fixed axis, such as a door on its hinges or a fan on its shaft.
 
 When a rigid body turns about a fixed axis, each of its points moves on a circle about the axis. The circles lie in planes at right angles to the axis, and their centres lie on the axis. @fig:rigid-body-axis shows a flat body seen along its axis. Draw a line on the body from the axis O to a point P. While the body turns, the line turns with it. All lines of the body turn by the same angle in the same time, because the distances between the points do not change. So one angle describes the position of the whole body.
 
@@ -32,7 +32,7 @@ $$ s = r\theta . $$ {#eq:arc-length}
 
 ## Angular velocity and angular acceleration
 
-The body turns, and its angle changes with time. The angular velocity is the rate of change of the angle,
+While the fan turns, its angle changes with time. The angular velocity is the rate of change of the angle,
 $$ \omega = \frac{\mathrm{d}\theta}{\mathrm{d}t} , $$ {#eq:angular-velocity}
 in rad/s. It is positive when the body turns counterclockwise. Its size $\lvert\omega\rvert$ is the [angular speed]{.idx}. Engineers often give the angular speed in [turns per minute]{.idx key="rpm (turns per minute)"} (rpm). One turn per minute is $2\pi/\qty{60}{s} = \qty{0.105}{rad/s}$.
 
@@ -97,7 +97,7 @@ The tips of the blades of the fan of @ex:fan-stops are at $r = \qty{0.15}{m}$ fr
 
 ## The angular velocity as a vector
 
-A number with a sign is enough for a turn about one fixed axis. In space, the axis itself has a direction, and we use a vector. The vector $\boldsymbol{\omega}$ points along the axis, and its size is the angular speed. Its sense comes from the [right-hand rule]{.idx}: curl the fingers of the right hand in the sense of the turn, and the thumb points along $\boldsymbol{\omega}$. A wheel that turns counterclockwise when you look down on it has $\boldsymbol{\omega}$ pointing up, as @fig:right-hand-rule shows.
+A number with a sign is enough for a turn about one fixed axis. But two wheels can turn equally fast about axes that point in different directions. To describe this we use a vector. The vector $\boldsymbol{\omega}$ points along the axis, and its size is the angular speed. Its sense comes from the [right-hand rule]{.idx}: curl the fingers of the right hand in the sense of the turn, and the thumb points along $\boldsymbol{\omega}$. A wheel that turns counterclockwise when you look down on it has $\boldsymbol{\omega}$ pointing up, as @fig:right-hand-rule shows.
 
 ::: figure fig:right-hand-rule {fig=m1-08-right-hand-rule width=0.75}
 The sense of the angular velocity. (a) Seen from above, the disc turns counterclockwise, and $\boldsymbol{\omega}$ points up. (b) Seen from above, the disc turns clockwise, and $\boldsymbol{\omega}$ points down.

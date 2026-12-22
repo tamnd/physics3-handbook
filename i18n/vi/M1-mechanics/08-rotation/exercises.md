@@ -73,7 +73,7 @@ Một động cơ điện cho $\qty{1.2}{kW}$ ở 2900 vòng/phút. (a) Tìm mô
 :::
 
 ::: exercise exr:bicycle-rim-mass {level=2 kind=context}
-Một người đi xe đạp muốn làm xe của mình nhẹ đi $\qty{0.40}{kg}$. Cô có thể bớt khối lượng ở khung xe, hoặc ở hai vành bánh xe. Coi mỗi vành là một vành mỏng, và coi các bánh xe lăn không trượt. (a) Chứng tỏ rằng một khối lượng $m$ trên một vành lăn với tốc độ $v$ có động năng $mv^2$, gấp đôi động năng của cùng khối lượng đó trên khung xe. (b) Cô tăng tốc từ trạng thái nghỉ lên $\qty{10}{m/s}$ trong một lần nước rút. Trong mỗi trường hợp, cô phải cung cấp ít năng lượng hơn bao nhiêu? (c) Cô leo lên cao $\qty{500}{m}$ với tốc độ không đổi. Trong mỗi trường hợp, cô phải sinh ít công chống lại trọng lực hơn bao nhiêu? (d) Cách tiết kiệm nào đáng giá hơn, và khi nào?
+Một người đi xe đạp muốn xe của mình nhẹ đi $\qty{0.40}{kg}$. Cô có thể bớt khối lượng ở khung xe, hoặc ở hai vành bánh xe. Coi mỗi vành là một vành mỏng, và coi các bánh xe lăn không trượt. (a) Chứng tỏ rằng một khối lượng $m$ trên một vành lăn với tốc độ $v$ có động năng $mv^2$, gấp đôi động năng của cùng khối lượng đó trên khung xe. (b) Cô tăng tốc từ trạng thái nghỉ lên $\qty{10}{m/s}$ trong một lần nước rút. Trong mỗi trường hợp, cô phải cung cấp ít năng lượng hơn bao nhiêu? (c) Cô leo lên cao $\qty{500}{m}$ với tốc độ không đổi. Trong mỗi trường hợp, cô phải sinh ít công chống lại trọng lực hơn bao nhiêu? (d) Cách tiết kiệm nào đáng giá hơn, và khi nào?
 :::
 
 ## Chuyển động lăn

@@ -2,7 +2,7 @@
 title: Work and power in rotation
 ---
 
-A motor turns a drill, an engine turns the wheels of a car, and your legs turn the cranks of a bicycle. In each case a torque turns a body, and energy goes from one body to another. Chapter 6 found the work of a force along a path. This section finds the work of a torque through an angle, and the power of a torque at an angular velocity. With them we can follow the energy through gears and into a flywheel.
+Grind coffee by hand, and after each turn the handle is back where it started. Still your arm gets tired and the ground coffee gets warm: you do work with each turn. Chapter 6 found the work of a force along a path. Here the path is a circle, and it is easier to use the torque and the angle. This section finds the work of a torque through an angle, and the power of a torque at an angular velocity. With them we can follow the energy through gears and into a flywheel.
 
 ## The work of a torque
 
@@ -18,13 +18,13 @@ Here $\theta$ is in radians, and the radian is a pure number. So the unit of the
 
 Now add the work of all the forces on a rigid body on a fixed axis. The internal forces come in pairs along the lines between the particles, so their torques cancel, as in @der:tau-i-alpha. Their work cancels too, because the distances between the particles do not change. With @eq:tau-i-alpha, $\tau_{\text{ext},z} = I\,\mathrm{d}\omega/\mathrm{d}t$, and $\mathrm{d}\theta = \omega\,\mathrm{d}t$:
 $$ W_\text{ext} = \int \tau_{\text{ext},z}\,\mathrm{d}\theta = \int I\,\frac{\mathrm{d}\omega}{\mathrm{d}t}\,\omega\,\mathrm{d}t = \tfrac12 I\omega_2^2 - \tfrac12 I\omega_1^2 . $$ {#eq:work-energy-rotation}
-The work of the external torques on a rigid body on a fixed axis equals the change of its rotational kinetic energy. This is the [work-energy theorem]{.idx sub="for rotation"}, @thm:work-energy, for the turn. It holds for a rigid body, because a body that bends or rubs inside can turn work into heat.
+The work of the external torques on a rigid body on a fixed axis equals the change of its rotational kinetic energy. This is the [work-energy theorem]{.idx sub="for rotation"}, @thm:work-energy, for the turn. It holds only for a rigid body, because a body that bends or rubs inside can turn a part of the work into heat.
 
 ## Power
 
 Divide @eq:work-torque by the time $\mathrm{d}t$ of the small turn. [The rate at which a torque does work]{.idx key="power!of a torque"} on the body is
 $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} = \tau\omega . $$ {#eq:power-torque}
-This is the rule $P = \mathbf{F}\cdot\mathbf{v}$ of @eq:power-force-velocity for the turn: the torque takes the place of the force and the angular velocity takes the place of the speed. An engine gives its power as a torque at a rate of turn. A car engine with a torque of $\qty{200}{N m}$ at 3000 rpm, which is $\qty{314}{rad/s}$, gives $\qty{200}{N m} \times \qty{314}{rad/s} = \qty{62.8}{kW}$.
+This is the rule $P = \mathbf{F}\cdot\mathbf{v}$ of @eq:power-force-velocity for the turn: the torque takes the place of the force and the angular velocity takes the place of the speed. So the same power can come from a large torque at a slow turn or from a small torque at a fast turn. A car engine with a torque of $\qty{200}{N m}$ at 3000 rpm, which is $\qty{314}{rad/s}$, gives $\qty{200}{N m} \times \qty{314}{rad/s} = \qty{62.8}{kW}$.
 
 ## Gears
 

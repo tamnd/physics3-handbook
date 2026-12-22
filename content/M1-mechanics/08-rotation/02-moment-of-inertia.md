@@ -2,7 +2,7 @@
 title: The moment of inertia
 ---
 
-A body that turns has kinetic energy, although its centre of mass may stay at rest. Each piece of the body moves on its circle, and each piece has the kinetic energy $\tfrac12 mv^2$ of @def:kinetic-energy. In this section we add these energies. The sum gives a new quantity, the moment of inertia, which tells how hard it is to change the turn of a body.
+Switch off a fan, and it goes on turning for some seconds. Friction and the air take energy from it all this time, so it had energy to give, although its centre of mass was at rest. The energy is in the pieces of the fan. Each piece moves on its circle, and each piece has the kinetic energy $\tfrac12 mv^2$ of @def:kinetic-energy. In this section we add these energies. The sum gives a new quantity, the moment of inertia, which tells how hard it is to change the turn of a body.
 
 ## The kinetic energy of a turning body
 
@@ -26,7 +26,7 @@ With @def:moment-of-inertia, the kinetic energy of a body that turns about a fix
 $$ K = \tfrac12 I\omega^2 . $$ {#eq:rotational-kinetic-energy}
 We call it the **rotational kinetic energy**. It is not a new kind of energy. It is the sum of the energies $\tfrac12 mv^2$ of the pieces, written with the angular velocity in place of the speeds. Compare @eq:rotational-kinetic-energy with $K = \tfrac12 mv^2$. The angular velocity $\omega$ takes the place of $v$, and $I$ takes the place of $m$. The mass tells how much energy a body has at a given speed. The moment of inertia tells how much energy it has at a given rate of turn.
 
-The moment of inertia depends on more than the mass. It depends on where the mass is. A piece at twice the distance from the axis adds four times as much to $I$. @fig:ring-vs-disc-energy compares a thin ring and a flat disc with the same mass and the same radius. In the ring, all the mass is on the rim, so $I = MR^2$. In the disc, much of the mass is near the axis, and below we find $I = \tfrac12 MR^2$. At the same $\omega$, the ring has twice the kinetic energy of the disc.
+The mass is not enough to find the moment of inertia: you must also know where the mass is. A piece at twice the distance from the axis moves twice as fast. So it has four times the energy, and it adds four times as much to $I$. @fig:ring-vs-disc-energy compares a thin ring and a flat disc with the same mass and the same radius. In the ring, all the mass is on the rim, so $I = MR^2$. In the disc, much of the mass is near the axis, and below we find $I = \tfrac12 MR^2$. At the same $\omega$, the ring has twice the kinetic energy of the disc.
 
 ::: figure fig:ring-vs-disc-energy {fig=m1-08-ring-vs-disc-energy width=0.85}
 A thin ring and a disc of the same mass $M$ and radius $R$ turn at the same angular velocity. All points of the ring move at the speed $\omega R$; the points of the disc move slower toward the centre. The bars compare their rotational kinetic energies.
@@ -100,14 +100,14 @@ The moments of inertia of ten uniform bodies of mass $M$ about the axes shown.
 
 ## The radius of gyration
 
-We can write the moment of inertia of any body in the form of a thin ring.
+Sometimes you want one length that tells how far from the axis the mass of a body is. Imagine that all the mass is moved into one thin ring, and choose the radius of the ring so that $I$ stays the same.
 
 ::: definition def:radius-of-gyration (Radius of gyration)
 The **radius of gyration** $k$ of a body of mass $M$ about an axis is the radius of a thin ring with the same mass and the same moment of inertia:
 $$ I = Mk^2 , \qquad k = \sqrt{I/M} . $$ {#eq:radius-of-gyration}
 :::
 
-For a disc, $k = \sqrt{1/2}\,R = 0.71R$: a ring of radius $0.71R$ with the mass of the disc has the same $I$ as the disc, as @fig:radius-of-gyration (a) shows. For a ball, $k = \sqrt{2/5}\,R = 0.63R$. The ratio $k/R$ is a single number that tells how far from the axis the mass of a body is.
+For a disc, $k = \sqrt{1/2}\,R = 0.71R$: a ring of radius $0.71R$ with the mass of the disc has the same $I$ as the disc, as @fig:radius-of-gyration (a) shows. For a ball, $k = \sqrt{2/5}\,R = 0.63R$. The ratio $k/R$ compares bodies of different sizes: the smaller it is, the nearer to the axis is the mass.
 
 ::: figure fig:radius-of-gyration {fig=m1-08-radius-of-gyration width=0.9}
 (a) A disc of radius $R$ and a thin ring of radius $k = 0.71R$ with the same mass and the same moment of inertia. (b) The ratio $k/R$ for five bodies. The Earth has the lowest value, because its mass is concentrated toward its centre.
