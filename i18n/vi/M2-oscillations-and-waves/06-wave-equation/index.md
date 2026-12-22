@@ -1,7 +1,7 @@
 ---
 title: Phương trình sóng
 source: content/M2-oscillations-and-waves/06-wave-equation/index.md
-source_hash: "bcf48259"
+source_hash: "55877775"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
