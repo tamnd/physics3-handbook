@@ -26,7 +26,7 @@ $$ P_\mathrm{c} \approx \frac{G M_\odot^2}{R_\odot^4} = \frac{\const{G} \times (
 ten billion times the pressure of the air.
 :::
 
-A careful model gives $\qty{2.31e16}{Pa}$ [@vinyoles2017], twenty times more. The estimate is low because the Sun is far denser at the centre than on average, as the next part shows. Still, it gets the scale right from four numbers.
+A careful model gives $\qty{2.31e16}{Pa}$ [@vinyoles2017], twenty times more. The estimate is low because the Sun is far denser at the centre than on average, as the next part shows. Still, it gets the scale right from three numbers.
 
 The temperature follows from the gas law. The core is a gas of bare nuclei and free electrons, so $P = \rho\, k_\mathrm{B} T / \bar m$, where $\bar m$ is the mean mass of a particle. In the Sun's mix of hydrogen and helium, with the electrons counted, $\bar m$ is about $0.6\, m_\mathrm{u}$. Put in the estimates for $P_\mathrm{c}$ and $\rho$:
 $$ T_\mathrm{c} \approx \frac{G M_\odot \bar m}{k_\mathrm{B} R_\odot} = \frac{\const{G} \times \qty{1.988e30}{kg} \times 0.6 \times \const{m_u}}{\const{k_B} \times \qty{6.957e8}{m}} = \qty{1.4e7}{K} . $$
@@ -80,13 +80,13 @@ The predicted spectrum of the neutrinos of the Sun at the Earth, for each reacti
 
 Catching a neutrino needs a huge target. In the 1960s Raymond Davis put about 600 tonnes of cleaning fluid, rich in chlorine, deep in the Homestake gold mine in South Dakota. Now and then a neutrino turns an atom of chlorine-37 into argon-37. Every two months or so Davis swept out the argon and counted its few atoms one by one. Chlorine sees only neutrinos above $\qty{0.814}{MeV}$, mostly those of boron-8 and beryllium-7. Over more than twenty years from 1970, Homestake measured a third of the predicted rate [@cleveland1998].
 
-For thirty years this was the solar neutrino problem. Either the model of the Sun was wrong, or something happened to the neutrinos on the way. Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it found a little over half of them [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande are tanks of pure water in Japan. They saw the neutrinos of boron-8 come from the direction of the Sun, and found fewer than half [@fukuda1996; @hosaka2006].
+For thirty years this was the solar neutrino problem. Either the model of the Sun was wrong, or something happened to the neutrinos on the way. Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it counted a little over half of the predicted rate [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande are tanks of pure water in Japan. They saw the neutrinos of boron-8 come from the direction of the Sun, and found about half or less [@fukuda1996; @hosaka2006].
 
 ::: figure fig:str-nu-experiments {fig=a1-07-nu-experiments width=1}
 Measured neutrinos as a fraction of the prediction of the model B16-GS98 [@vinyoles2017], with the errors of each measurement. The grey bands show the error of the prediction. The detectors of electron neutrinos see between a third and a little over half. SNO finds the full flux with the reaction that sees all three kinds of neutrino.
 :::
 
-The answer came in 2002 from SNO, a tank of 1000 tonnes of heavy water in a mine in Canada. Neutrinos come in three kinds, and the Sun makes only electron neutrinos. One reaction of SNO sees only electron neutrinos, and it found a third of the predicted boron-8 neutrinos. Another sees all three kinds equally, and it found the full flux, 0.93 of the prediction and within its errors [@ahmad2002]. So the Sun makes as many neutrinos as the model says, and two thirds of them change kind on their way to us. A neutrino can change kind only if it has mass, so this was also a discovery about particles. Davis and Masatoshi Koshiba of Kamiokande shared the Nobel Prize of 2002. Takaaki Kajita of Super-Kamiokande and Arthur McDonald of SNO shared that of 2015.
+The answer came in 2002 from SNO, a tank of 1000 tonnes of heavy water in a mine in Canada. Neutrinos come in three kinds, and the Sun makes only electron neutrinos. One reaction of SNO sees only electron neutrinos, and it found a third of the predicted boron-8 neutrinos. Another sees all three kinds equally, and it found the full flux, 0.93 of the prediction and within its errors [@ahmad2002]. So the Sun makes as many neutrinos as the model says, and two thirds of them change kind on their way to us. A neutrino can change kind only if it has mass, so this was also a discovery about particles. Davis and Masatoshi Koshiba of Kamiokande were given half of the Nobel Prize of 2002. Takaaki Kajita of Super-Kamiokande and Arthur McDonald of SNO shared that of 2015.
 
 ::: check chk:str-interior
 1. Why must the pressure in a star grow from the surface down to the centre?

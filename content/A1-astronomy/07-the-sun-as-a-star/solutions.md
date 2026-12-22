@@ -43,12 +43,12 @@ title: Solutions
 2. The first step, in which two protons make a deuteron. One proton must turn into a neutron, and only the weak force can do that.
 3. Four protons, and two neutrinos come out.
 4. $(4.0291 - 4.0015)/4.0291 = 0.0069$, or 0.7 percent.
-5. The lifetime goes as $M/L$: $2/16 	imes \qty{1.05e10}{yr} = \qty{1.3e9}{yr}$.
+5. The lifetime goes as $M/L$: $2/16 \times \qty{1.05e10}{yr} = \qty{1.3e9}{yr}$.
 :::
 
 ::: answer chk:str-interior
 1. Each layer must carry the weight of all the layers above it. The deeper the layer, the more gas lies above, so the pressure grows inward (@eq:str-hydrostatic).
-2. $P_\mathrm{c} pprox GM^2/R^4$, so half the radius gives $2^4 = 16$ times the pressure.
+2. $P_\mathrm{c} \approx GM^2/R^4$, so half the radius gives $2^4 = 16$ times the pressure.
 3. The time goes as $R^2/(\ell c)$, so half the step doubles it.
 4. The neutrinos of the first step have at most $\qty{0.42}{MeV}$, below the $\qty{0.814}{MeV}$ that chlorine needs.
 5. The reaction that sees only electron neutrinos found a third of the predicted flux of boron-8. The reaction that sees all three kinds found the whole flux. So the Sun makes all the neutrinos of the model, and two thirds change kind on the way.
@@ -199,7 +199,7 @@ The integral is $\frac{1}{15} - \frac{1}{18} - \frac{1}{24} + \frac{1}{28} = \fr
 :::
 
 ::: answer exr:str-photon-walk
-(a) $4.8 \times 10^{21}$ steps, about 5000 years. (b) $4.8 \times 10^{25}$ steps, about 510 000 years. (c) About $\qty{0.3}{mm}$.
+(a) $4.8 \times 10^{21}$ steps, about 5100 years. (b) $4.8 \times 10^{25}$ steps, about 510 000 years. (c) About $\qty{0.3}{mm}$.
 :::
 
 ::: solution exr:str-photon-walk
@@ -211,7 +211,7 @@ The integral is $\frac{1}{15} - \frac{1}{18} - \frac{1}{24} + \frac{1}{28} = \fr
 :::
 
 ::: solution exr:str-homestake
-(a) $\qty{615e6}{g} / \qty{165.8}{g/mol} = \qty{3.71e6}{mol}$ of molecules, with four chlorine atoms each, so $\qty{1.48e7}{mol}$ of chlorine. Of it $0.242 \times 1.48 \times 10^7 \times 6.022 \times 10^{23} = 2.17 \times 10^{30}$ atoms are chlorine-37. (b) $2.56 \times 10^{-36} \times 2.17 \times 10^{30} = 5.5 \times 10^{-6}$ each second, or 0.48 each day. (c) The argon decays while it gathers. After a few half-lives the tank holds as many atoms as decay each day, about $0.48 \times 35/\ln 2 = 24$ atoms, and waiting longer adds nothing. Davis swept the tank every two months or so.
+(a) $\qty{615e6}{g} / \qty{165.8}{g/mol} = \qty{3.71e6}{mol}$ of molecules, with four chlorine atoms each, so $\qty{1.48e7}{mol}$ of chlorine. Of it $0.242 \times 1.48 \times 10^7 \times 6.022 \times 10^{23} = 2.17 \times 10^{30}$ atoms are chlorine-37. (b) $2.56 \times 10^{-36} \times 2.17 \times 10^{30} = 5.5 \times 10^{-6}$ each second, or 0.48 each day. (c) The argon decays while it gathers. After a few half-lives as many atoms decay each day as are made, so the count settles at about $0.48 \times 35/\ln 2 = 24$ atoms, and waiting longer adds nothing. Davis swept the tank every two months or so.
 :::
 
 ::: answer exr:str-sno

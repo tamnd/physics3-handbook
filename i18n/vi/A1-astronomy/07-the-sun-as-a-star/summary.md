@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/07-the-sun-as-a-star/summary.md
-source_hash: 9512349d
+source_hash: 9b42c685
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,6 +13,10 @@ reviewed_by: ""
 - Tuổi. Đường đẳng thời chì của thiên thạch, @eq:str-isochron, cho biết tuổi Hệ Mặt Trời: năm 1956 Patterson tìm được $\qty{4.55e9}{yr}$, còn những hạt cổ nhất có tuổi $\qty{4.5673e9}{yr}$ (@fig:str-isochron). Muốn sáng lâu như vậy với công suất ngày nay, Mặt Trời cần $\qty{2.8e13}{J}$ từ mỗi kilôgam.
 - Hai nguồn thất bại. Mặt Trời bằng than chỉ cháy được 4900 năm (@ex:str-coal). Mặt Trời co lại thì biến năng lượng hấp dẫn thành nhiệt, $U = -\frac{3}{5}GM^2/R$ với quả cầu đồng chất, và trụ được cỡ thời gian Kelvin-Helmholtz $t_\mathrm{KH} = GM^2/(RL) = \qty{3.1e7}{yr}$ (@eq:str-kh, @ex:str-kh). Tuổi do Kelvin tính ra mâu thuẫn với địa chất, cho tới khi phóng xạ cho phép định tuổi đá (@fig:str-age-history).
 - Khối lượng nguyên tử. Bốn nguyên tử hiđrô nặng hơn một nguyên tử heli 0,71 phần trăm. Theo $E = mc^2$, phản ứng nhiệt hạch hiđrô cho $\qty{6.4e14}{J/kg}$, đủ nuôi Mặt Trời chừng mười tỉ năm (@fig:str-timescales).
+- Nhiệt hạch. Hai proton phải đến gần nhau trong khoảng $\qty{2}{fm}$, nơi bức tường Coulomb $U = \alpha\hbar c/r = \qty{0.72}{MeV}$ cao gấp khoảng 530 lần $k_\mathrm{B} T$ trong lõi (@eq:str-coulomb-barrier). Chúng đi qua bức tường nhờ xuyên hầm. Chuỗi proton-proton biến bốn proton thành một hạt nhân heli, hai positron và hai neutrino (@fig:str-pp-chain). Bước đầu của chuỗi cần đến lực yếu, và chính nó quyết định nhịp độ chậm chạp.
+- Cân đối khối lượng. Heli-4 nhẹ hơn bốn proton 0,685 phần trăm (@eq:str-mass-defect, @fig:str-mass-bar), và tính cả positron thì mỗi hạt nhân heli cho $\qty{26.73}{MeV}$. Mỗi giây Mặt Trời biến $\qty{4.26e9}{kg}$ thành năng lượng và đốt $\qty{6.0e11}{kg}$ hiđrô (@ex:str-mass-loss). Một phần mười khối lượng của nó đủ dùng trong $\qty{1.05e10}{yr}$, đó là thời gian sống trên dãy chính (@ex:str-lifetime). Chu trình CNO cho khoảng 1 phần trăm công suất Mặt Trời, nhưng cho phần lớn công suất của các sao nặng hơn khoảng 1,3 lần khối lượng Mặt Trời (@fig:str-cno).
+- Bên trong Mặt Trời. Áp suất gánh trọng lượng của các lớp phía trên, $\mathrm{d}P/\mathrm{d}r = -Gm\rho/r^2$ (@eq:str-hydrostatic, @fig:str-shell). Các giá trị thô cho $P_\mathrm{c} \approx GM^2/R^4 = \qty{1.1e15}{Pa}$ (@ex:str-central-pressure) và $T_\mathrm{c} \approx GM\bar m/(k_\mathrm{B} R) = \qty{1.4e7}{K}$. Mô hình cho $\qty{2.31e16}{Pa}$, $\qty{1.56e7}{K}$ và $\qty{1.51e5}{kg/m^3}$ ở tâm, với 99 phần trăm công suất sinh ra bên trong $0.26\,R_\odot$ (@fig:str-model).
+- Ánh sáng và neutrino. Photon đi ra theo bước ngẫu nhiên, và sau $N$ bước dài $\ell$ nó chỉ cách điểm xuất phát $\sqrt{N}\,\ell$ (@eq:str-random-walk, @fig:str-random-walk). Ánh sáng cần khoảng 170 000 năm để ra khỏi Mặt Trời. Neutrino thoát ra ngay, với thông lượng $\qty{6.5e10}{cm^-2 s^-1}$ ở Trái Đất (@ex:str-neutrinos, @fig:str-nu-spectrum). Homestake chỉ đếm được một phần ba. SNO đếm đủ thông lượng khi tính cả ba loại, nên neutrino đã đổi loại trên đường đi (@fig:str-nu-experiments).
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -22,6 +26,11 @@ reviewed_by: ""
 | nhiệt độ hiệu dụng | $T_\mathrm{eff}$ | $(L/(4\pi R^2 \sigma))^{1/4}$ | K |
 | năng lượng của quả cầu đồng chất | $U$ | $-\frac{3}{5} G M^2/R$ | J |
 | thời gian Kelvin-Helmholtz | $t_\mathrm{KH}$ | $G M^2/(R L)$ | s |
+| rào Coulomb giữa hai proton | $U$ | $\alpha \hbar c / r$ | J |
+| phần khối lượng mà nhiệt hạch biến thành năng lượng | $\Delta m / (4 m_\mathrm{p})$ | $(4 m_\mathrm{p} - m_\alpha)/(4 m_\mathrm{p})$ | 1 |
+| độ biến thiên của áp suất theo bán kính | $\mathrm{d}P/\mathrm{d}r$ | $-G m \rho / r^2$ | Pa/m |
+| ước tính áp suất ở tâm | $P_\mathrm{c}$ | $G M^2 / R^4$ | Pa |
+| khoảng cách của bước ngẫu nhiên | $d$ | $\sqrt{N}\,\ell$ | m |
 
 ## Kí hiệu
 
@@ -45,3 +54,14 @@ reviewed_by: ""
 | $U$ | thế năng hấp dẫn của khối khí | @sec:str-energy-source |
 | $M$ | khối lượng của ngôi sao hoặc khối khí | @sec:str-energy-source |
 | $t_\mathrm{KH}$ | thời gian Kelvin-Helmholtz của ngôi sao | @sec:str-energy-source |
+| $\alpha$ | hằng số cấu trúc tinh tế | @sec:str-fusion |
+| $m_\mathrm{p}$ | khối lượng proton | @sec:str-fusion |
+| $m_\alpha$ | khối lượng hạt nhân heli-4 | @sec:str-fusion |
+| $\Delta m$ | khối lượng mất đi khi bốn proton tạo thành heli-4 | @sec:str-fusion |
+| $P$ | áp suất của khí ở bán kính $r$ | @sec:str-interior |
+| $m$ | khối lượng nằm trong bán kính $r$ | @sec:str-interior |
+| $P_\mathrm{c}$, $T_\mathrm{c}$ | áp suất và nhiệt độ ở tâm | @sec:str-interior |
+| $\bar m$ | khối lượng trung bình của một hạt khí | @sec:str-interior |
+| $\ell$ | độ dài bước của photon giữa hai lần tán xạ | @sec:str-interior |
+| $N$ | số bước của bước ngẫu nhiên | @sec:str-interior |
+| $\Phi$ | thông lượng neutrino, tức số neutrino đi qua một mét vuông trong mỗi giây | @sec:str-interior |

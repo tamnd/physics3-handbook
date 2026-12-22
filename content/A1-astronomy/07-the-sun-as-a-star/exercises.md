@@ -105,7 +105,7 @@ Three rows of the model B16-GS98 [@vinyoles2017] give the pressure $\qty{4.434e1
 :::
 
 ::: exercise exr:str-homestake (Argon atoms at Homestake) {level=3 kind=estimation}
-The tank at Homestake held $\qty{615}{t}$ of tetrachloroethylene, $\mathrm{C_2Cl_4}$, of molar mass $\qty{165.8}{g/mol}$. Of the chlorine atoms, 24.2 percent are chlorine-37. The measured rate was $\qty{2.56}{SNU}$, where one solar neutrino unit is $10^{-36}$ captures for each target atom each second [@cleveland1998]. (a) How many atoms of chlorine-37 were in the tank? (b) How many atoms of argon-37 did the neutrinos make each day? (c) Argon-37 decays with a half-life of 35 days. Why did Davis not wait a year before each count?
+The tank at Homestake held $\qty{615}{t}$ of tetrachloroethylene, $\mathrm{C_2Cl_4}$, of molar mass $\qty{165.8}{g/mol}$. Of the chlorine atoms, 24.2 percent are chlorine-37. The measured rate was 2.56 SNU, where one solar neutrino unit is $10^{-36}$ captures for each target atom each second [@cleveland1998]. (a) How many atoms of chlorine-37 were in the tank? (b) How many atoms of argon-37 did the neutrinos make each day? (c) Argon-37 decays with a half-life of 35 days. Why did Davis not wait a year before each count?
 :::
 
 ::: exercise exr:str-sno (What SNO counted) {level=1 kind=computation}
