@@ -1,0 +1,11 @@
+# The labels of figs/T1/t1-03-ball.py in Vietnamese.
+'release': 'lúc thả'
+'hit 1': 'chạm 1'
+'top 1': 'đỉnh 1'
+'top 2': 'đỉnh 2'
+'top 3': 'đỉnh 3'
+'at rest': 'nằm yên'
+'kinetic': 'động năng'
+'potential': 'thế năng'
+'internal': 'nội năng'
+'A stacked bar chart of the energy of a tennis ball dropped from 1 metre, in joules, at six stages. At the release the bar is all potential energy, 0.559 joules. Just before the first hit it is all kinetic energy. At the tops after bounces 1, 2 and 3 the potential energy is 0.308, 0.169 and 0.093 joules, and the internal energy is 0.252, 0.390 and 0.466 joules. At rest it is all internal energy. A dashed line at 0.559 joules shows that every bar has the same total.': 'Một biểu đồ cột chồng của năng lượng của quả bóng tennis thả từ độ cao 1 mét, tính bằng jun, ở sáu giai đoạn. Lúc thả, cả cột là thế năng, 0,559 jun. Ngay trước lần chạm đầu tiên, cả cột là động năng. Ở các đỉnh sau lần nảy 1, 2 và 3, thế năng là 0,308, 0,169 và 0,093 jun, còn nội năng là 0,252, 0,390 và 0,466 jun. Khi nằm yên, cả cột là nội năng. Một đường nét đứt ở 0,559 jun cho thấy mọi cột có cùng tổng.'

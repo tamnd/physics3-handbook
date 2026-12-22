@@ -45,6 +45,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the aphelion distance
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat given to a system
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the volume flow rate, the cardiac output
@@ -100,6 +103,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the number of molecules
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the number of turns of the tube
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -247,6 +253,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the speed of the stream far away'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the internal energy of a system
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -259,6 +268,9 @@ symbols:
       # F1 chapter 6, Similarity and models
       - scope: F1/06-similarity
         meaning: 'the weight of a stack of cases'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the work done on a system
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -825,6 +837,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the half-width of a strip'
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the specific heat capacity of the shot
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the trail
@@ -1272,6 +1287,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the ratio of the two heat capacities of the air'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the ratio of the heat capacities of a gas
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the rate of decay of the amplitude'
@@ -2016,6 +2034,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: an area
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the area of a piston
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the area that a beam falls on'
@@ -2538,6 +2559,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the height of a column of mercury or water
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the height of one fall of the shot
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -5104,6 +5128,14 @@ symbols:
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
     volume: F4
+  # T1 Thermal Physics, chapter 3
+  - latex: '\Delta U'
+    meaning: 'the change of the internal energy, $U_2 - U_1$'
+    concept: internal-energy
+    volume: T1
+  - latex: 'W'''
+    meaning: the work done by a system, in books on engines
+    volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'
     macro: 'F_\oplus'

@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-03-four-processes.py in Vietnamese.
+'isochoric': 'đẳng tích'
+'isobaric': 'đẳng áp'
+'isothermal': 'đẳng nhiệt'
+'adiabatic': 'đoạn nhiệt'
+'A graph of pressure in kilopascals, from 0 to 350, against volume in litres, from 0 to 3.5. Four paths start at one dot at 1.0 litre and 300 kilopascals. The isochoric path goes straight down to 100 kilopascals. The isobaric path goes straight right to 3.0 litres. The isothermal path curves down to 100 kilopascals at 3.0 litres. The adiabatic path curves down more steeply, to 48 kilopascals at 3.0 litres.': 'Đồ thị áp suất tính bằng kilôpascal, từ 0 đến 350, theo thể tích tính bằng lít, từ 0 đến 3,5. Bốn đường đi ra từ cùng một chấm ở 1,0 lít và 300 kilôpascal. Đường đẳng tích đi thẳng xuống tới 100 kilôpascal. Đường đẳng áp đi thẳng sang phải tới 3,0 lít. Đường đẳng nhiệt cong xuống tới 100 kilôpascal ở 3,0 lít. Đường đoạn nhiệt cong xuống dốc hơn, tới 48 kilôpascal ở 3,0 lít.'
