@@ -32,7 +32,7 @@ Cách lắp đặt của bài thực hành, nhìn từ bên cạnh (không theo 
 5. Hãy xem từng khung hình của mỗi video. Cứ mỗi \qty{0.5}{s}, hãy ghi lại số chỉ của A và số chỉ của B ở cùng một khung hình, chính xác tới một nửa vạch chia nhỏ nhất.
 6. Với mỗi lần chạy, hãy tìm hiệu của mỗi cặp số chỉ, số chỉ của B trừ số chỉ của A. Hãy tìm hiệu trung bình, hiệu nhỏ nhất và hiệu lớn nhất.
 7. Hãy vẽ số chỉ của B theo số chỉ của A cho tất cả các lần chạy, và vẽ đường thẳng trên đó hai số chỉ bằng nhau. Với một bảng tính, hãy tìm độ dốc của đường thẳng đi qua gốc tọa độ khớp tốt nhất với các điểm. Trong phần lớn các bảng tính, đây là một đường xu hướng với hệ số chặn đặt bằng không.
-8. Hãy đổi chỗ các lực kế: làm lại lần chạy thứ hai với B ở tay bạn và A ở tay người bạn. Nếu một lực kế chỉ nhiều hơn theo cả hai thứ tự, lực kế đó chỉ quá cao.
+8. Hãy đổi chỗ các lực kế: làm lại lần chạy thứ hai với B ở tay bạn và A ở tay người bạn. Nếu một lực kế chỉ nhiều hơn theo cả hai thứ tự, hai lực kế không khớp nhau. Để tìm lực kế nào sai, hãy lần lượt treo một túi có khối lượng đã biết vào từng lực kế.
 
 ::: safety
 Hãy kéo nhẹ nhàng, và giữ trong giới hạn đo của các lực kế. Nếu một cái móc bị tuột hoặc sợi dây bị đứt, một lực kế đang bị kéo căng có thể bật ngược về phía người kéo. Hãy buộc sợi dây bằng một nút chắc, cầm chặt mỗi cái vòng, và giữ mặt tránh xa đường thẳng của lực kéo. Trong lần chạy thứ ba, hãy đi chậm trên một sàn phẳng không có gì để vấp. Không bao giờ kéo một người đang đứng trên bánh xe.
@@ -84,7 +84,7 @@ Lần chạy thứ ba cho thấy định luật đúng trong khi các vật tăn
 
 Ba hiệu ứng có thể làm mọi số chỉ của một lần chạy thay đổi theo cùng một cách. Chúng là sai số hệ thống, và thêm nhiều số chỉ không loại bỏ được chúng.
 
-- Một lực kế có thể chỉ quá cao hoặc quá thấp trên toàn bộ thang đo của nó. Việc đổi chỗ ở bước 8 tìm ra sai số này: lực kế chỉ nhiều hơn theo cả hai thứ tự là lực kế chỉ quá cao.
+- Một lực kế có thể chỉ quá cao hoặc quá thấp trên toàn bộ thang đo của nó. Việc đổi chỗ ở bước 8 cho thấy sai số này: nếu một lực kế chỉ nhiều hơn theo cả hai thứ tự, hai lực kế không khớp nhau. Một túi có khối lượng đã biết cho thấy lực kế nào sai.
 - Một lực kế không chỉ số không khi không có gì trên cái móc của nó cộng cùng một lượng vào mỗi số chỉ. Hãy kiểm tra số không trước mỗi lần chạy.
 - Một lực kế có khối lượng. Trong lần chạy thứ ba, một phần của lực kéo làm chính lực kế tăng tốc. Một lực kế khoảng \qty{0.2}{kg} tăng tốc với khoảng \qty{1}{m/s^2} cần một hợp lực khoảng \qty{0.2}{N}, @law:snd-second-law. Lực này nhỏ hơn một nửa bước đọc, nên bài thực hành không thể thấy nó.
 

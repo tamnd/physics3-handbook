@@ -28,7 +28,7 @@ The set-up of the lab, seen from the side (not to scale). (a) The first run: a s
 5. Play each video frame by frame. Every \qty{0.5}{s}, write down the reading of A and the reading of B at the same frame, to the nearest half of the smallest mark.
 6. For each run, find the difference of each pair of readings, the reading of B minus the reading of A. Find the mean, the least and the largest difference.
 7. Plot the reading of B against the reading of A for all the runs, and draw the line on which the two readings are equal. With a spreadsheet, find the slope of the best line through the origin. In most spreadsheets this is a trend line with the intercept set to zero.
-8. Swap the scales: do the second run again with B at your hand and A at the hand of your friend. If one scale reads more in both orders, that scale reads too high.
+8. Swap the scales: do the second run again with B at your hand and A at the hand of your friend. If one scale reads more in both orders, the two scales do not agree. To find which one is wrong, hang a bag of known mass from each scale in turn.
 
 ::: safety
 Pull gently, and stay within the range of the scales. If a hook slips or the string breaks, a stretched scale can fly back toward the person who pulls. Tie the string with a firm knot, hold each ring firmly, and keep faces away from the line of the pull. In the third run, walk slowly on a flat floor with nothing to trip over. Never pull a person who stands on wheels.
@@ -80,7 +80,7 @@ The third run shows that the law holds while the bodies speed up, and while one 
 
 Three effects can change all the readings of a run in the same way. They are systematic errors, and more readings do not remove them.
 
-- A scale can read too high or too low over its whole range. The swap in step 8 finds this error: the scale that reads more in both orders reads too high.
+- A scale can read too high or too low over its whole range. The swap in step 8 shows this error: if one scale reads more in both orders, the scales do not agree. A bag of known mass shows which scale is wrong.
 - A scale that does not read zero with nothing on its hook adds the same amount to each reading. Check the zero before each run.
 - A scale has a mass. In the third run a part of the pull speeds up the scale itself. A scale of about \qty{0.2}{kg} that speeds up at about \qty{1}{m/s^2} needs a net force of about \qty{0.2}{N}, @law:snd-second-law. This is less than half of a step of the readings, so the lab cannot see it.
 
