@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F1 chapter 3, "Units and dimensions" (en, vi), the complete chapter: the SI and its seven defining constants, unit conversion by a chain of fractions equal to 1, the dimension of a quantity as a column of exponents of L, M and T, dimensional homogeneity and the errors it finds (and the pure numbers it cannot find), dimensionless quantities, the radian and the constants that carry a dimension, the data lab `lab:dim-stopping` on the stopping distances of the Highway Code (`highway-code-stopping` and `dft-highway-code` of S14 chapter 3: the thinking distance goes as $v$, the braking distance as $v^2$, and the rule $d = v + v^2/20$ hides a time of 0.682 s and a deceleration of 6.56 m/s²), six misconceptions, 10 exercises and 11 figures with three moving figures planned (`dim-unit-chain`, `dim-columns`, `dim-rule-units`). The homes of `base-quantity`, `dimension`, `dimensional-homogeneity` and `dimensionless-quantity` move to their sections, and the references bridgman1922, lemons2017 and mcomib1999 are new. Part of #56.
+
 ## [0.1.8] - 2026-12-22
 
 ### Added
