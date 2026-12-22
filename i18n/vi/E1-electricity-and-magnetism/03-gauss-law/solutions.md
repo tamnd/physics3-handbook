@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E1-electricity-and-magnetism/03-gauss-law/solutions.md
-source_hash: "333253ba"
+source_hash: "bb212df0"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ Số đường sức đi ra tính cả dấu là $30 - 6 = 24$. Với 12 đườ
 :::
 
 ::: answer exr:gau-off-centre
-Thông lượng không đổi. Điện trường trên mặt cầu thay đổi. Không, một mình định luật Gauss không cho điện trường đó.
+Thông lượng không đổi. Điện trường trên mặt cầu thay đổi. Không, chỉ với định luật Gauss ta không tìm được điện trường đó.
 :::
 
 ::: solution exr:gau-off-centre

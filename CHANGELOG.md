@@ -8,6 +8,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - M1 chapters 5 to 7, "Momentum", "Work and energy" and "Collisions": the prose is written again in the same teaching voice, in both languages (en, vi). The openings start from something the reader can see or try, such as a rifle that kicks, a marble in a bowl or a walk beside two colliding carts. A few statements that were too strong or contradicted their own section are corrected; the pull request lists them. The numbers, equations, labels, citations and figures are unchanged.
 - M1 chapters 8 to 10, "Rotation about a fixed axis", "Angular momentum" and "Statics": the prose is written again in the same teaching voice, in both languages (en, vi). The openings start from something the reader can see or try, such as a bicycle in a puddle, a steering wheel that shakes or a paint tin and a screwdriver. A few statements that were too strong or wrong are corrected; the pull request lists them. The numbers, equations, labels, citations and figures are unchanged.
+- E1 chapters 1 to 3, "Charge", "The electric field" and "Gauss's law", and the front matter: a light edit in the teaching voice of docs/writing.md, section 1.1, in both languages (en, vi). More openings start from something the reader can see or try, such as a fishing net in a stream or Faraday in his metal box, and more steps give their reason. The Vietnamese text now uses one term for each concept and one spelling. No number, equation or figure is changed.
 
 ## [0.1.15] - 2026-12-22
 

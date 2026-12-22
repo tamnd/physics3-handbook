@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/02-electric-field/08-efl-misconceptions.md
-source_hash: "af5e00ad"
+source_hash: "5c82cfe5"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
