@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ Hertzsprung-Russell
 source: content/A1-astronomy/08-hr-diagram/03-hrd-the-diagram.md
-source_hash: "0411f225"
+source_hash: "4a9e651b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Năm 1913, nhà thiên văn người Mỹ Henry Norris Russell vẽ độ trưng
 
 @fig:hrd-russell là một biểu đồ theo cách của Russell, cấp sao tuyệt đối theo loại quang phổ, gộp hai nhóm sao. Các chấm đặc là các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời, tất cả các sao của một thể tích nhỏ [@reyle2021]. Các vòng tròn rỗng là các sao sáng nhất bầu trời, cùng các sao của chòm Lạp Hộ và chòm Bắc Đẩu, lấy từ Hipparcos [@vanleeuwen2007].
 
-::: figure fig:hrd-russell {fig=a1-08-russell width=0.75}
+::: figure fig:hrd-russell {fig=a1-08-russell width=0.8}
 Cấp sao tuyệt đối $M_V$ theo loại quang phổ, theo cách của Russell [@russell1914]. Chấm đặc: 237 sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời [@reyle2021] có cấp sao $V$ và lớp từ O đến M. Vòng tròn rỗng: 34 sao sáng của bầu trời, của chòm Lạp Hộ và của chòm Bắc Đẩu, với kiểu phổ và thị sai của Hipparcos [@vanleeuwen2007]. $M_V$ được tính từ $V$ và thị sai, không hiệu chỉnh bụi. Đường liền là dãy chính của các sao lùn trung bình [@pecaut2013]. Ngôi sao sáng nhất trên đồ thị là Alnilam, với $M_V = -7{,}2$.
 :::
 
 Hai nhóm trông khác nhau. Trong 237 sao gần, 172 sao thuộc lớp M, và tất cả các sao này đều mờ hơn $M_V = 8$. Trong cả 237 sao, 226 sao nằm trong khoảng 2 cấp quanh đường liền, nên các sao gần tạo thành một dải hẹp. Các sao sáng trải xa lên phía trên dải ấy. Sao sáng nhất, Alnilam ở thắt lưng chòm Lạp Hộ, phát ra ánh sáng trong $V$ khoảng 65 000 lần Mặt Trời.
 
-Vì sao hai nhóm khác nhau? Các sao gần là một cuộc điều tra toàn bộ: mọi ngôi sao trong một quả cầu nhỏ, mờ hay không. Một sao sáng trên bầu trời là một loại mẫu khác. Một ngôi sao có độ trưng lớn trông sáng từ xa, nên nó lọt vào danh sách từ một thể tích khổng lồ. Vì vậy các sao sáng trên bầu trời phần lớn là những sao hiếm, có độ trưng lớn, nhìn thấy qua hàng trăm parsec. Muốn biết sao nào phổ biến, hãy đếm mọi ngôi sao trong một thể tích, còn muốn thấy những loại hiếm, hãy nhìn ra xa.
+Vì sao hai nhóm khác nhau? Các sao gần là một cuộc điều tra toàn bộ: mọi ngôi sao trong một quả cầu nhỏ, mờ hay không. Một sao sáng trên bầu trời là một mẫu khác. Một ngôi sao có độ trưng lớn trông sáng từ xa, nên nó lọt vào danh sách từ một thể tích khổng lồ. Vì vậy các sao sáng trên bầu trời phần lớn là những sao hiếm, có độ trưng lớn, nhìn thấy qua hàng trăm parsec. Muốn biết sao nào phổ biến, hãy đếm mọi ngôi sao trong một thể tích, còn muốn thấy những loại hiếm, hãy nhìn ra xa.
 
 ## Dãy chính và phần còn lại
 
@@ -46,7 +46,7 @@ Lấy lôgarit của $L/L_\odot = (R/R_\odot)^2 (T_\mathrm{eff}/T_\odot)^4$:
 $$ \log_{10} \frac{L}{L_\odot} = 2 \log_{10} \frac{R}{R_\odot} + 4 \log_{10} \frac{T_\mathrm{eff}}{T_\odot} . $$
 Trên một biểu đồ $\log L$ theo $\log T_\mathrm{eff}$, mọi ngôi sao cùng một bán kính nằm trên một đường thẳng. Mỗi bước gấp 10 lần về bán kính đẩy đường ấy lên 2 đơn vị trong $\log L$. @fig:hrd-radius-lines vẽ các đường này từ $0{,}001$ đến $1000\,R_\odot$.
 
-::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.75}
+::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.8}
 Độ trưng theo nhiệt độ hiệu dụng, cả hai trên thang lôgarit, với nhiệt độ tăng về bên trái. Các đường xám nối các điểm cùng bán kính theo @eq:hrd-radius, từ $0{,}001$ đến $1000\,R_\odot$. Các chấm được nối là các sao lùn trung bình của dãy chính [@pecaut2013]. Các sao có tên là Mặt Trời, Sirius A và B [@bond2017], Rigel [@przybilla2006] và Betelgeuse, với độ trưng của @ex:hrd-betelgeuse-luminosity và nhiệt độ của [@levesque2005].
 :::
 
@@ -67,7 +67,7 @@ Sirius B, ngôi sao đồng hành mờ của Sirius, có $T_\mathrm{eff} = \qty{
 
 Theo @eq:hrd-radius,
 $$ \frac{R}{R_\odot} = \sqrt{0.02448} \left( \frac{\qty{5772}{K}}{\qty{25369}{K}} \right)^2 = 0.1565 \times 0.05177 = 0.00810 . $$
-Bond và cộng sự tìm được $0{,}008098\,R_\odot$ từ cùng dữ liệu [@bond2017]. Với $R_\odot = \const{R_sun}$, bán kính là $0{,}00810 \, R_\odot = \qty{5630}{km}$. Trái Đất có bán kính trung bình $\bar{R}_\oplus = \const{R_E_mean}$, nên Sirius B lớn bằng 0,88 lần Trái Đất.
+Bond và cộng sự tìm được $0{,}008098\,R_\odot$ từ cùng dữ liệu [@bond2017]. Với $R_\odot = \const{R_sun}$, bán kính là $0{,}00810 \, R_\odot = \qty{5640}{km}$. Trái Đất có bán kính trung bình $\bar{R}_\oplus = \const{R_E_mean}$, nên Sirius B lớn bằng 0,88 lần Trái Đất.
 
 Ngôi sao này nóng hơn Mặt Trời bốn lần, nên mỗi mét vuông của nó phát công suất lớn hơn $4{,}4^4 \approx 370$ lần. Vậy mà nó chỉ phát 2,4 phần trăm công suất của Mặt Trời, nên diện tích của nó phải nhỏ hơn khoảng 15 000 lần. Bond và cộng sự còn cân nó được $1{,}018\,M_\odot$ [@bond2017]: khối lượng của Mặt Trời trong một quả cầu cỡ Trái Đất.
 :::

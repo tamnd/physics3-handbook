@@ -658,38 +658,38 @@
     en: binary star
   forms:
     en: [binary stars, binary, binaries]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/04-hrd-binary-masses
   prerequisites: [keplers-laws, centre-of-mass]
 - id: spectroscopic-binary
   term:
     en: spectroscopic binary
   forms:
     en: [spectroscopic binaries]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/04-hrd-binary-masses
   prerequisites: [binary-star, radial-velocity]
 - id: eclipsing-binary
   term:
     en: eclipsing binary
   forms:
     en: [eclipsing binaries]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/04-hrd-binary-masses
   prerequisites: [binary-star]
 - id: mass-luminosity-relation
   term:
     en: mass-luminosity relation
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/05-hrd-mass-luminosity
   prerequisites: [luminosity, binary-star]
 - id: star-cluster
   term:
     en: star cluster
   forms:
     en: [star clusters]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/06-hrd-lifetimes
   prerequisites: []
 - id: main-sequence-turn-off
   term:
     en: main-sequence turn-off
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/06-hrd-lifetimes
   prerequisites: [main-sequence, star-cluster, main-sequence-lifetime]
 - id: red-giant
   term:

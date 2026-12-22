@@ -1,7 +1,7 @@
 ---
 title: Màu và nhiệt độ
 source: content/A1-astronomy/08-hr-diagram/01-hrd-colour-temperature.md
-source_hash: "a1a73a35"
+source_hash: "ed621126"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Công thức khớp dành cho các sao lùn chưa bị bụi làm đỏ. Rigel c
 
 ## Ánh sáng ngoài dải
 
-Cấp sao trong $V$ chỉ đếm ánh sáng đi qua dải $V$, từ khoảng 510 đến $\qty{580}{nm}$ ở nửa đỉnh (@sec:tel-magnitudes). Độ trưng của một ngôi sao đếm toàn bộ ánh sáng của nó. **Cấp sao tuyệt đối toàn phần** $M_\mathrm{bol}$ là cấp sao tuyệt đối của toàn bộ ánh sáng, ở mọi bước sóng. Từ năm 2015, điểm không của nó được cố định: $M_\mathrm{bol} = 0$ ứng với độ trưng $L_0 = \qty{3.0128e28}{W}$, sao cho $M_\mathrm{bol} = -2{,}5 \log_{10}(L/L_0)$ [@mamajek2015]. Mặt Trời danh định, với $L_\odot = \qty{3.828e26}{W}$, khi đó có $M_{\mathrm{bol},\odot} = 4{,}74$, và theo @eq:tel-flux-ratio
+Cấp sao trong $V$ chỉ đếm ánh sáng đi qua dải $V$, từ khoảng 510 đến $\qty{580}{nm}$ ở nửa đỉnh (@sec:tel-magnitudes). Độ trưng của một ngôi sao đếm toàn bộ ánh sáng của nó. Cấp sao tuyệt đối toàn phần $M_\mathrm{bol}$ là cấp sao tuyệt đối của toàn bộ ánh sáng, ở mọi bước sóng. Từ năm 2015, điểm không của nó được cố định: $M_\mathrm{bol} = 0$ ứng với độ trưng $L_0 = \qty{3.0128e28}{W}$, sao cho $M_\mathrm{bol} = -2{,}5 \log_{10}(L/L_0)$ [@mamajek2015]. Mặt Trời danh định, với $L_\odot = \qty{3.828e26}{W}$, khi đó có $M_{\mathrm{bol},\odot} = 4{,}74$, và theo @eq:tel-flux-ratio
 $$ \frac{L}{L_\odot} = 10^{-0.4\,(M_\mathrm{bol} - 4.74)} . $$ {#eq:hrd-bol-luminosity}
 Đây là @eq:dst-absolute-luminosity cho toàn bộ ánh sáng, không bỏ sót dải nào.
 

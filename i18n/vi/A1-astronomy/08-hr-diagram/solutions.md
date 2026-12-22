@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "b44efe42"
+source_hash: "709bf161"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -98,13 +98,7 @@ Chỉ có sao 3 cho thấy vạch heli ion hoá ở $\qty{468.6}{nm}$ và các v
 :::
 
 ::: solution exr:hrd-five-stars
-(a) A nóng và mờ, nằm xa bên dưới dãy chính, nên là một sao lùn trắng. B nằm trên dãy chính ở nhiệt độ thấp, giữa các sao khổng lồ. C ở gần góc trên bên phải, là một sao siêu khổng lồ. D và E nằm trên dãy chính. (b) Theo @eq:hrd-radius:
-A, $\sqrt{0{,}001} \times (5772/20000)^2 = 0{,}0316 \times 0{,}0833 = 0{,}0026$;
-B, $\sqrt{300} \times (5772/4000)^2 = 17{,}3 \times 2{,}08 = 36$;
-C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2{,}72 = 1200$;
-D, $\sqrt{1{,}2} \times (5772/6000)^2 = 1{,}10 \times 0{,}925 = 1{,}0$;
-E, $\sqrt{0{,}005} \times (5772/3200)^2 = 0{,}0707 \times 3{,}25 = 0{,}23$.
-(c) D là một ngôi sao khá giống Mặt Trời. C có $1200\,R_\odot$, và một bán kính Mặt Trời bằng $0{,}004651$ au, nên C vươn tới $\qty{5.7}{au}$, vượt cả quỹ đạo của Sao Mộc.
+(a) A nóng và mờ, nằm xa bên dưới dãy chính, nên là một sao lùn trắng. B nằm trên dãy chính ở nhiệt độ thấp, giữa các sao khổng lồ. C ở gần góc trên bên phải, là một sao siêu khổng lồ. D và E nằm trên dãy chính. (b) Theo @eq:hrd-radius: A, $\sqrt{0{,}001} \times (5772/20000)^2 = 0{,}0316 \times 0{,}0833 = 0{,}0026$; B, $\sqrt{300} \times (5772/4000)^2 = 17{,}3 \times 2{,}08 = 36$; C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2{,}72 = 1200$; D, $\sqrt{1{,}2} \times (5772/6000)^2 = 1{,}10 \times 0{,}925 = 1{,}0$; E, $\sqrt{0{,}005} \times (5772/3200)^2 = 0{,}0707 \times 3{,}25 = 0{,}23$. (c) D là một ngôi sao giống Mặt Trời. C có $1200\,R_\odot$, và một bán kính Mặt Trời bằng $0{,}004651$ au, nên C vươn tới $\qty{5.7}{au}$, vượt cả quỹ đạo của Sao Mộc.
 :::
 
 ::: answer exr:hrd-how-far
@@ -127,6 +121,10 @@ Với $R$ cố định, hai số hạng cuối là hằng số, nên $\log_{10} 
 
 ::: answer exr:hrd-betelgeuse-angle
 (a) $\qty{0.042}{″}$. (b) Khoảng 24 lần. (c) $\qty{5.5e-5}{″}$.
+:::
+
+::: hint exr:hrd-betelgeuse-angle
+Đổi đường kính và khoảng cách ra mét. Tỉ số của chúng là góc tính bằng radian, và một radian bằng $\qty{206265}{″}$.
 :::
 
 ::: solution exr:hrd-betelgeuse-angle

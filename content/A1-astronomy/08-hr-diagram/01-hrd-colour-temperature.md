@@ -50,7 +50,7 @@ The fit belongs to dwarfs that no dust has reddened. Rigel has $B - V = -0.03$, 
 
 ## The light outside the band
 
-A magnitude in $V$ counts only the light that passes the band $V$, from about 510 to $\qty{580}{nm}$ at half its peak (@sec:tel-magnitudes). The luminosity of a star counts all of its light. The **absolute bolometric magnitude** $M_\mathrm{bol}$ is the absolute magnitude of the whole light, at all wavelengths. Since 2015 its zero point is fixed: $M_\mathrm{bol} = 0$ belongs to the luminosity $L_0 = \qty{3.0128e28}{W}$, so that $M_\mathrm{bol} = -2.5 \log_{10}(L/L_0)$ [@mamajek2015]. The nominal Sun, with $L_\odot = \qty{3.828e26}{W}$, then has $M_{\mathrm{bol},\odot} = 4.74$, and by @eq:tel-flux-ratio
+A magnitude in $V$ counts only the light that passes the band $V$, from about 510 to $\qty{580}{nm}$ at half its peak (@sec:tel-magnitudes). The luminosity of a star counts all of its light. The absolute bolometric magnitude $M_\mathrm{bol}$ is the absolute magnitude of the whole light, at all wavelengths. Since 2015 its zero point is fixed: $M_\mathrm{bol} = 0$ belongs to the luminosity $L_0 = \qty{3.0128e28}{W}$, so that $M_\mathrm{bol} = -2.5 \log_{10}(L/L_0)$ [@mamajek2015]. The nominal Sun, with $L_\odot = \qty{3.828e26}{W}$, then has $M_{\mathrm{bol},\odot} = 4.74$, and by @eq:tel-flux-ratio
 $$ \frac{L}{L_\odot} = 10^{-0.4\,(M_\mathrm{bol} - 4.74)} . $$ {#eq:hrd-bol-luminosity}
 This is @eq:dst-absolute-luminosity for the whole light, with no band left out.
 

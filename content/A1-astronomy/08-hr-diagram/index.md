@@ -39,4 +39,4 @@ This chapter uses the magnitudes and the absolute magnitudes, the distance modul
 
 ## Predict
 
-Before you read on, write down your answers. Pick a star at random within $\qty{100}{pc}$ of the Sun. Is it more likely hotter than the Sun or cooler, brighter or fainter? Sirius is the brightest star of our night sky: is it a common kind of star? A star has the temperature of the Sun and sends out 100 times its power. How many times larger is it than the Sun? @sec:hrd-the-diagram answers all three.
+Before you read on, write down your answers. Pick a star at random within $\qty{100}{pc}$ of the Sun. Is it more likely hotter than the Sun or cooler, brighter or fainter? Sirius is the brightest star of our night sky: is such a star common? A star has the temperature of the Sun and sends out 100 times its power. How many times larger is it than the Sun? @sec:hrd-the-diagram answers all three.

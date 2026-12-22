@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/08-hr-diagram/exercises.md
-source_hash: "dabdc20a"
+source_hash: "ee357b5b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Hai sao dãy chính có $B - V = 0{,}30$ và $B - V = 0{,}80$, không có bụi 
 @fig:hrd-exr-bv cho $B - V$ của một vật đen theo nhiệt độ của nó. (a) Đọc $B - V$ ở $\qty{5772}{K}$, $\qty{30000}{K}$ và $\qty{100000}{K}$. (b) $B - V$ thay đổi bao nhiêu từ $\qty{30000}{K}$ đến $\qty{100000}{K}$? Bao nhiêu từ $\qty{5000}{K}$ đến $\qty{6000}{K}$? So sánh hai độ thay đổi với tỉ số nhiệt độ. (c) Dùng định luật Wien, @eq:spc-wien, giải thích vì sao đường cong thoải ra ở nhiệt độ cao.
 :::
 
-::: figure fig:hrd-exr-bv {fig=a1-08-exr-bv width=0.75}
+::: figure fig:hrd-exr-bv {fig=a1-08-exr-bv width=0.8}
 Chỉ số màu $B - V$ của một vật đen qua các dải của @fig:tel-passbands theo nhiệt độ của nó, trên thang lôgarit tăng về bên phải (@exr:hrd-bv-limit). Đường nét đứt là giới hạn khi nhiệt độ tăng không giới hạn.
 :::
 
@@ -50,7 +50,7 @@ Hai ngôi sao đều thuộc lớp K0, nên chúng có nhiệt độ gần như 
 @fig:hrd-exr-stars đánh dấu năm ngôi sao từ A đến E trên một biểu đồ HR. Nhiệt độ và độ trưng của chúng là: A $\qty{20000}{K}$ và $0{,}001\,L_\odot$, B $\qty{4000}{K}$ và $300\,L_\odot$, C $\qty{3500}{K}$ và $2 \times 10^5\,L_\odot$, D $\qty{6000}{K}$ và $1{,}2\,L_\odot$, E $\qty{3200}{K}$ và $0{,}005\,L_\odot$. (a) Gọi tên nhóm của biểu đồ mà mỗi sao thuộc về. (b) Tìm bán kính của mỗi sao từ @eq:hrd-radius. (c) Sao nào có bán kính gần bằng bán kính Mặt Trời? Sao nào sẽ vươn quá quỹ đạo của Trái Đất?
 :::
 
-::: figure fig:hrd-exr-stars {fig=a1-08-exr-stars width=0.75}
+::: figure fig:hrd-exr-stars {fig=a1-08-exr-stars width=0.8}
 Một biểu đồ HR với năm ngôi sao đánh dấu từ A đến E và dãy chính của các sao lùn trung bình [@pecaut2013] (@exr:hrd-five-stars). Các trục là các trục của @fig:hrd-radius-lines, không có các đường cùng bán kính.
 :::
 

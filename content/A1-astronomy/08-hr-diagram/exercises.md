@@ -14,7 +14,7 @@ Two stars of the main sequence have $B - V = 0.30$ and $B - V = 0.80$, with no d
 @fig:hrd-exr-bv shows $B - V$ of a black body against its temperature. (a) Read $B - V$ at $\qty{5772}{K}$, $\qty{30000}{K}$ and $\qty{100000}{K}$. (b) By how much does $B - V$ change from $\qty{30000}{K}$ to $\qty{100000}{K}$? By how much from $\qty{5000}{K}$ to $\qty{6000}{K}$? Compare the two changes with the factors in temperature. (c) Use Wien's law, @eq:spc-wien, to explain why the line flattens at high temperatures.
 :::
 
-::: figure fig:hrd-exr-bv {fig=a1-08-exr-bv width=0.75}
+::: figure fig:hrd-exr-bv {fig=a1-08-exr-bv width=0.8}
 The colour $B - V$ of a black body through the bands of @fig:tel-passbands against its temperature, on a log scale that grows to the right (@exr:hrd-bv-limit). The dashed line is the limit as the temperature grows without bound.
 :::
 
@@ -46,7 +46,7 @@ Two stars are both of class K0, so they have nearly the same temperature and the
 @fig:hrd-exr-stars marks five stars A to E on an HR diagram. Their temperatures and luminosities are: A $\qty{20000}{K}$ and $0.001\,L_\odot$, B $\qty{4000}{K}$ and $300\,L_\odot$, C $\qty{3500}{K}$ and $2 \times 10^5\,L_\odot$, D $\qty{6000}{K}$ and $1.2\,L_\odot$, E $\qty{3200}{K}$ and $0.005\,L_\odot$. (a) Name the group of the diagram to which each belongs. (b) Find the radius of each from @eq:hrd-radius. (c) Which star has nearly the radius of the Sun? Which one would reach past the orbit of the Earth?
 :::
 
-::: figure fig:hrd-exr-stars {fig=a1-08-exr-stars width=0.75}
+::: figure fig:hrd-exr-stars {fig=a1-08-exr-stars width=0.8}
 An HR diagram with five stars marked A to E and the main sequence of the mean dwarfs [@pecaut2013] (@exr:hrd-five-stars). The axes are those of @fig:hrd-radius-lines, without the lines of equal radius.
 :::
 

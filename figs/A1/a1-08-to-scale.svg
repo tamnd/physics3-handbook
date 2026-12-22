@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.55pt" height="95.84pt" viewBox="0 0 383.55 95.84">
-<!-- figure a1-08-to-scale from figs/A1/a1-08-to-scale.py, function to_scale; no label -->
-<metadata id="m3-figure">{"name": "a1-08-to-scale", "source": "figs/A1/a1-08-to-scale.py", "function": "to_scale", "labels": [], "sha256": "40b1d191612971bfd34e0a00b30e418a3f377ea4eee8f25e7cdd60f49e0ccb05", "alt": "Three panels of stars to scale. (a) The white dwarf Sirius B, a pale disc, beside the blue Earth: the two are nearly the same size, Sirius B a little smaller; scale bar 5000 kilometres. (b) The Sun, an orange disc, beside Sirius A, a pale disc 1.7 times wider; scale bar one solar radius, 695 700 kilometres. (c) Betelgeuse as a large pale orange disc with the Sun as a dot at its centre: the circular orbits of the Earth and Mars lie inside the disc, and the orbit of Jupiter lies outside it; scale bar 1 astronomical unit."}</metadata>
+<!-- figure a1-08-to-scale from figs/A1/a1-08-to-scale.py, function to_scale; fig:hrd-to-scale -->
+<metadata id="m3-figure">{"name": "a1-08-to-scale", "source": "figs/A1/a1-08-to-scale.py", "function": "to_scale", "labels": ["fig:hrd-to-scale"], "sha256": "40b1d191612971bfd34e0a00b30e418a3f377ea4eee8f25e7cdd60f49e0ccb05", "alt": "Three panels of stars to scale. (a) The white dwarf Sirius B, a pale disc, beside the blue Earth: the two are nearly the same size, Sirius B a little smaller; scale bar 5000 kilometres. (b) The Sun, an orange disc, beside Sirius A, a pale disc 1.7 times wider; scale bar one solar radius, 695 700 kilometres. (c) Betelgeuse as a large pale orange disc with the Sun as a dot at its centre: the circular orbits of the Earth and Mars lie inside the disc, and the orbit of Jupiter lies outside it; scale bar 1 astronomical unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

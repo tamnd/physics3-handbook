@@ -1,7 +1,7 @@
 ---
 title: Các loại quang phổ
 source: content/A1-astronomy/08-hr-diagram/02-hrd-spectral-classes.md
-source_hash: "73ea6d5f"
+source_hash: "7885d3b6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Riêng hiđrô là một chỉ dẫn kém. Các vạch của nó yếu cả ở 
 $$ \mathrm{O} \quad \mathrm{B} \quad \mathrm{A} \quad \mathrm{F} \quad \mathrm{G} \quad \mathrm{K} \quad \mathrm{M} , $$
 và về sau người ta thấy dãy này đi từ các sao nóng nhất đến các sao lạnh nhất. Trong đời mình, Cannon phân loại khoảng 500 000 ngôi sao bằng mắt, có lúc tới ba sao một phút. Công việc của Harvard trong khoảng 40 năm dẫn tới Danh mục Henry Draper [@hearnshaw2010, p. 92].
 
-Mỗi lớp được chia thành mười phân lớp, đánh số từ 0 đến 9 từ nóng đến lạnh [@fraknoi2022, Section 17.3]. Một sao B0 là loại nóng nhất của sao B, và một sao B9 chỉ nóng hơn một sao A0 một chút. **Loại quang phổ** của một ngôi sao, như G2 với Mặt Trời, là chữ cái và con số ấy, đọc từ các vạch trong phổ của nó. Bảng sau cho các lớp cùng nhiệt độ bề mặt và các vạch mạnh nhất của chúng.
+Mỗi lớp được chia thành mười phân lớp, đánh số từ 0 đến 9 từ nóng đến lạnh [@fraknoi2022, Section 17.3]. Một sao B0 là sao nóng nhất trong các sao B, và một sao B9 chỉ nóng hơn một sao A0 một chút. **Loại quang phổ** của một ngôi sao, như G2 với Mặt Trời, là chữ cái và con số ấy, đọc từ các vạch trong phổ của nó. Bảng sau cho các lớp cùng nhiệt độ bề mặt và các vạch mạnh nhất của chúng.
 
 | Lớp | $T_\mathrm{eff}$ (K) | Các vạch mạnh nhất | Ví dụ |
 | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Một chất khí nóng hơn không giữ được đà này, vì các va chạm
 
 Meghnad Saha viết ra phương trình cân bằng ion hoá trong một chất khí nóng vào năm 1920. Năm 1921, ông dùng nó để giải thích dãy Harvard như một dãy nhiệt độ [@saha1921; @hearnshaw2010, p. 93]. @fig:hrd-line-strength đi theo lập luận của ông và nhân hai tỉ lệ cho mỗi loại vạch. Tỉ lệ thứ nhất là phần nguyên tử ở đúng bậc ion hoá, theo phương trình Saha. Tỉ lệ thứ hai là phần của bậc ấy ở mức dưới của vạch.
 
-::: figure fig:hrd-line-strength {fig=a1-08-line-strength width=0.8}
+::: figure fig:hrd-line-strength {fig=a1-08-line-strength width=0.85}
 Một mô hình về độ mạnh của năm loại vạch hấp thụ theo nhiệt độ, trên thang lôgarit tăng về bên trái. Mỗi đường là tỉ lệ các nguyên tử của một nguyên tố ở đúng bậc và mức hấp thụ vạch ấy. Nó lấy từ phương trình Saha [@saha1921] và thừa số $e^{-\Delta E / k_\mathrm{B} T}$, và được chuẩn theo đỉnh riêng của nó. Áp suất của các electron tự do được giữ ở $\qty{20}{Pa}$, một giá trị chọn cho hình phác hoạ, không phải mô hình của một khí quyển. Các chữ cái phía trên đánh dấu các lớp trên khoảng nhiệt độ của chúng trong bảng ở trên [@fraknoi2022, Table 17.2]. Heli ion hoá đạt đỉnh ở lớp O, heli trung hoà ở lớp B, hiđrô ở lớp A và canxi ion hoá ở các lớp F đến G.
 :::
 
@@ -57,7 +57,7 @@ $e^{-\Delta E / k_\mathrm{B} T}$ với mức $n = 2$ của hiđrô ở $\qty{970
 
 Với $k_\mathrm{B} = \const{k_B}$, năng lượng $k_\mathrm{B} T$ là $\qty{0.4974}{eV}$ ở $\qty{5772}{K}$ và $\qty{0.8359}{eV}$ ở $\qty{9700}{K}$. Các số mũ là
 $$ \frac{\qty{10.2}{eV}}{\qty{0.4974}{eV}} = 20.51 , \qquad \frac{\qty{10.2}{eV}}{\qty{0.8359}{eV}} = 12.20 . $$
-Tỉ số giữa hai thừa số là $e^{20{,}51 - 12{,}20} = e^{8{,}31} = 4{,}1 \times 10^3$. Nhiệt độ cao hơn 1,7 lần cho số nguyên tử sẵn sàng hấp thụ một vạch Balmer nhiều hơn bốn nghìn lần. Hàm mũ biến các vạch thành một nhiệt kế nhạy, chừng nào các nguyên tử chưa bị ion hoá.
+Tỉ số giữa hai thừa số là $e^{20{,}51 - 12{,}20} = 4{,}1 \times 10^3$. Nhiệt độ cao hơn 1,7 lần cho số nguyên tử sẵn sàng hấp thụ một vạch Balmer nhiều hơn bốn nghìn lần. Hàm mũ biến các vạch thành một nhiệt kế nhạy, chừng nào các nguyên tử chưa bị ion hoá.
 :::
 
 ## Chữ thứ hai cho kích thước

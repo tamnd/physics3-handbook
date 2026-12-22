@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ Hertzsprung-Russell
 source: content/A1-astronomy/08-hr-diagram/index.md
-source_hash: "c245b83d"
+source_hash: "9918cafc"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -43,4 +43,4 @@ Chương này dùng cấp sao và cấp sao tuyệt đối, môđun khoảng cá
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của em. Chọn ngẫu nhiên một ngôi sao trong vòng $\qty{100}{pc}$ quanh Mặt Trời. Nhiều khả năng nó nóng hơn hay lạnh hơn Mặt Trời, sáng hơn hay mờ hơn? Sirius (sao Thiên Lang) là ngôi sao sáng nhất trên bầu trời đêm: nó có phải là một loại sao phổ biến không? Một ngôi sao có nhiệt độ của Mặt Trời và phát ra công suất gấp 100 lần. Nó lớn hơn Mặt Trời bao nhiêu lần? @sec:hrd-the-diagram trả lời cả ba câu.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của em. Chọn ngẫu nhiên một ngôi sao trong vòng $\qty{100}{pc}$ quanh Mặt Trời. Nhiều khả năng nó nóng hơn hay lạnh hơn Mặt Trời, sáng hơn hay mờ hơn? Sirius (sao Thiên Lang) là ngôi sao sáng nhất trên bầu trời đêm: những sao như nó có phổ biến không? Một ngôi sao có nhiệt độ của Mặt Trời và phát ra công suất gấp 100 lần. Nó lớn hơn Mặt Trời bao nhiêu lần? @sec:hrd-the-diagram trả lời cả ba câu.

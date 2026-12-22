@@ -94,13 +94,7 @@ Only star 3 shows the line of ionized helium at $\qty{468.6}{nm}$ and lines of n
 :::
 
 ::: solution exr:hrd-five-stars
-(a) A is hot and faint, far below the main sequence, so a white dwarf. B lies above the main sequence at a cool temperature, among the giants. C is near the top right, a supergiant. D and E lie on the main sequence. (b) By @eq:hrd-radius:
-A, $\sqrt{0.001} \times (5772/20000)^2 = 0.0316 \times 0.0833 = 0.0026$;
-B, $\sqrt{300} \times (5772/4000)^2 = 17.3 \times 2.08 = 36$;
-C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2.72 = 1200$;
-D, $\sqrt{1.2} \times (5772/6000)^2 = 1.10 \times 0.925 = 1.0$;
-E, $\sqrt{0.005} \times (5772/3200)^2 = 0.0707 \times 3.25 = 0.23$.
-(c) D is a star much like the Sun. C has $1200\,R_\odot$, and one solar radius is $0.004651$ au, so C reaches $\qty{5.7}{au}$, past the orbit of Jupiter as well.
+(a) A is hot and faint, far below the main sequence, so a white dwarf. B lies above the main sequence at a cool temperature, among the giants. C is near the top right, a supergiant. D and E lie on the main sequence. (b) By @eq:hrd-radius: A, $\sqrt{0.001} \times (5772/20000)^2 = 0.0316 \times 0.0833 = 0.0026$; B, $\sqrt{300} \times (5772/4000)^2 = 17.3 \times 2.08 = 36$; C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2.72 = 1200$; D, $\sqrt{1.2} \times (5772/6000)^2 = 1.10 \times 0.925 = 1.0$; E, $\sqrt{0.005} \times (5772/3200)^2 = 0.0707 \times 3.25 = 0.23$. (c) D is a star much like the Sun. C has $1200\,R_\odot$, and one solar radius is $0.004651$ au, so C reaches $\qty{5.7}{au}$, past the orbit of Jupiter as well.
 :::
 
 ::: answer exr:hrd-how-far
@@ -123,6 +117,10 @@ For a fixed $R$, the last two terms are constant, so $\log_{10} L$ grows by 4 wh
 
 ::: answer exr:hrd-betelgeuse-angle
 (a) $\qty{0.042}{″}$. (b) About 24 times. (c) $\qty{5.5e-5}{″}$.
+:::
+
+::: hint exr:hrd-betelgeuse-angle
+Put the diameter and the distance in metres. Their ratio is the angle in radians, and a radian holds $\qty{206265}{″}$.
 :::
 
 ::: solution exr:hrd-betelgeuse-angle

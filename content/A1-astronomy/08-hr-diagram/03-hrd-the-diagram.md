@@ -12,13 +12,13 @@ The **Hertzsprung-Russell diagram**, or HR diagram, is a graph of the luminosity
 
 @fig:hrd-russell is a diagram in Russell's manner, absolute magnitude against spectral class, that joins two groups of stars. The filled dots are the stars within $\qty{10}{pc}$ of the Sun, all the stars of a small volume [@reyle2021]. The hollow circles are the brightest stars of the sky, with those of Orion and the Big Dipper, from Hipparcos [@vanleeuwen2007].
 
-::: figure fig:hrd-russell {fig=a1-08-russell width=0.75}
+::: figure fig:hrd-russell {fig=a1-08-russell width=0.8}
 Absolute magnitude $M_V$ against spectral class, in the manner of Russell [@russell1914]. Filled dots: the 237 stars within $\qty{10}{pc}$ of the Sun [@reyle2021] that have a $V$ magnitude and a class from O to M. Hollow circles: 34 bright stars of the sky, of Orion and of the Big Dipper, with the types and parallaxes of Hipparcos [@vanleeuwen2007]. $M_V$ is found from $V$ and the parallax with no correction for dust. The line is the main sequence of the mean dwarfs [@pecaut2013]. The brightest star of the graph is Alnilam, at $M_V = -7.2$.
 :::
 
 The two groups look different. Of the 237 near stars, 172 are of class M, and all of these are fainter than $M_V = 8$. Of all 237, 226 lie within 2 magnitudes of the line, so the near stars form one narrow band. The bright stars spread far above that band. The brightest, Alnilam in the belt of Orion, sends out about 65 000 times the light of the Sun in $V$.
 
-Why do the two groups differ? The near stars are a census: every star in a small sphere, faint or not. A bright star of the sky is a different kind of sample. A luminous star looks bright from far away, so it enters the list from a huge volume. The bright stars of the sky are therefore mostly rare, luminous stars, seen across hundreds of parsecs. To learn which stars are common, count all the stars in a volume, and to see the rare kinds, look far.
+Why do the two groups differ? The near stars are a census: every star in a small sphere, faint or not. A bright star of the sky is a different sample. A luminous star looks bright from far away, so it enters the list from a huge volume. The bright stars of the sky are therefore mostly rare, luminous stars, seen across hundreds of parsecs. To learn which stars are common, count all the stars in a volume, and to see the rare kinds, look far.
 
 ## The main sequence and the rest
 
@@ -42,7 +42,7 @@ Take the logarithm of $L/L_\odot = (R/R_\odot)^2 (T_\mathrm{eff}/T_\odot)^4$:
 $$ \log_{10} \frac{L}{L_\odot} = 2 \log_{10} \frac{R}{R_\odot} + 4 \log_{10} \frac{T_\mathrm{eff}}{T_\odot} . $$
 On a diagram of $\log L$ against $\log T_\mathrm{eff}$, all the stars of one radius lie on a straight line. Each step of a factor 10 in radius moves the line up by 2 in $\log L$. @fig:hrd-radius-lines draws these lines from $0.001$ to $1000\,R_\odot$.
 
-::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.75}
+::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.8}
 Luminosity against effective temperature, both on log scales, with the temperature growing to the left. The grey lines join the points of equal radius by @eq:hrd-radius, from $0.001$ to $1000\,R_\odot$. The joined dots are the mean dwarfs of the main sequence [@pecaut2013]. The named stars are the Sun, Sirius A and B [@bond2017], Rigel [@przybilla2006] and Betelgeuse, with the luminosity of @ex:hrd-betelgeuse-luminosity and the temperature of [@levesque2005].
 :::
 
@@ -63,7 +63,7 @@ Sirius B, the faint companion of Sirius, has $T_\mathrm{eff} = \qty{25369}{K}$ a
 
 By @eq:hrd-radius,
 $$ \frac{R}{R_\odot} = \sqrt{0.02448} \left( \frac{\qty{5772}{K}}{\qty{25369}{K}} \right)^2 = 0.1565 \times 0.05177 = 0.00810 . $$
-Bond and others find $0.008098\,R_\odot$ from the same data [@bond2017]. With $R_\odot = \const{R_sun}$, the radius is $0.00810 \, R_\odot = \qty{5630}{km}$. The Earth has a mean radius of $\bar{R}_\oplus = \const{R_E_mean}$, so Sirius B is 0.88 times as large as the Earth.
+Bond and others find $0.008098\,R_\odot$ from the same data [@bond2017]. With $R_\odot = \const{R_sun}$, the radius is $0.00810 \, R_\odot = \qty{5640}{km}$. The Earth has a mean radius of $\bar{R}_\oplus = \const{R_E_mean}$, so Sirius B is 0.88 times as large as the Earth.
 
 The star is four times hotter than the Sun, so each square metre of it sends out $4.4^4 \approx 370$ times more power. Yet it sends out only 2.4 percent of the power of the Sun, so its area must be about 15 000 times smaller. Bond and others also weigh it at $1.018\,M_\odot$ [@bond2017]: the mass of the Sun in a ball the size of the Earth.
 :::

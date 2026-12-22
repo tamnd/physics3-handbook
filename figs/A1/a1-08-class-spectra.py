@@ -46,7 +46,7 @@ LOW = ((395.1, "Ca II"), (434.0, "H"), (468.6, "He II"), (587.6, "He I"), (656.3
 HIGH = ((422.7, "Ca I"), (447.1, "He I"), (486.1, "H"))
 
 
-@figure("a1-08-class-spectra", size=(FULL, 3.4), aspect="auto", alt=ALT)
+@figure("a1-08-class-spectra", size=(5.2, 3.4), aspect="auto", alt=ALT)
 def class_spectra(c):
     f = ph.Frame(c, (380.0, 700.0), (0.0, 7.4), box=(1.6, 0.0, 8.6, 5.2))
     for k, key in enumerate(STARS):

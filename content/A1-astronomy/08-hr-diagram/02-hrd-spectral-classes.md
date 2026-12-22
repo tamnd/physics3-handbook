@@ -12,7 +12,7 @@ Hydrogen by itself was a poor guide. Its lines are weak both in the hottest star
 $$ \mathrm{O} \quad \mathrm{B} \quad \mathrm{A} \quad \mathrm{F} \quad \mathrm{G} \quad \mathrm{K} \quad \mathrm{M} , $$
 and the sequence was later found to run from the hottest stars to the coolest. Cannon classified about 500 000 stars in her lifetime, up to three a minute, by eye. The work of Harvard over some 40 years led to the Henry Draper Catalogue [@hearnshaw2010, p. 92].
 
-Each class is cut into ten subclasses, numbered 0 to 9 from hot to cool [@fraknoi2022, Section 17.3]. A B0 star is the hottest kind of B star, and a B9 star is a little hotter than an A0 star. The **spectral class** of a star, such as G2 for the Sun, is this letter and number, read from the lines of its spectrum. The table gives the classes with the temperatures of their surfaces and their strongest lines.
+Each class is cut into ten subclasses, numbered 0 to 9 from hot to cool [@fraknoi2022, Section 17.3]. A B0 star is the hottest of the B stars, and a B9 star is a little hotter than an A0 star. The **spectral class** of a star, such as G2 for the Sun, is this letter and number, read from the lines of its spectrum. The table gives the classes with the temperatures of their surfaces and their strongest lines.
 
 | Class | $T_\mathrm{eff}$ (K) | Strongest lines | Example |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ A hotter gas does not keep this up, because its collisions also tear the electro
 
 Meghnad Saha wrote down the balance of ionization in a hot gas in 1920. In 1921 he used it to explain the Harvard sequence as a sequence of temperature [@saha1921; @hearnshaw2010, p. 93]. @fig:hrd-line-strength follows his reasoning and multiplies two fractions for each kind of line. The first is the share of the atoms in the right stage of ionization, from Saha's equation. The second is the share of that stage in the lower level of the line.
 
-::: figure fig:hrd-line-strength {fig=a1-08-line-strength width=0.8}
+::: figure fig:hrd-line-strength {fig=a1-08-line-strength width=0.85}
 A model of the strength of five kinds of absorption line against the temperature, on a log scale that grows to the left. Each curve is the fraction of the atoms of an element in the stage and the level that absorb the line. It comes from Saha's equation [@saha1921] and the factor $e^{-\Delta E / k_\mathrm{B} T}$, and is scaled to its own peak. The pressure of the free electrons is held at $\qty{20}{Pa}$, a value chosen for the sketch, not a model of an atmosphere. The letters on top mark the classes over their temperatures in the table above [@fraknoi2022, Table 17.2]. Ionized helium peaks in class O, neutral helium in class B, hydrogen in class A and ionized calcium in classes F to G.
 :::
 
@@ -53,7 +53,7 @@ How many times larger is $e^{-\Delta E / k_\mathrm{B} T}$ for the level $n = 2$ 
 
 With $k_\mathrm{B} = \const{k_B}$, the energy $k_\mathrm{B} T$ is $\qty{0.4974}{eV}$ at $\qty{5772}{K}$ and $\qty{0.8359}{eV}$ at $\qty{9700}{K}$. The exponents are
 $$ \frac{\qty{10.2}{eV}}{\qty{0.4974}{eV}} = 20.51 , \qquad \frac{\qty{10.2}{eV}}{\qty{0.8359}{eV}} = 12.20 . $$
-The ratio of the two factors is $e^{20.51 - 12.20} = e^{8.31} = 4.1 \times 10^3$. A temperature 1.7 times higher gives four thousand times more atoms ready to absorb a Balmer line. The exponential makes the lines a sharp thermometer, as long as the atoms are not yet ionized.
+The ratio of the two factors is $e^{20.51 - 12.20} = 4.1 \times 10^3$. A temperature 1.7 times higher gives four thousand times more atoms ready to absorb a Balmer line. The exponential makes the lines a sharp thermometer, as long as the atoms are not yet ionized.
 :::
 
 ## A second letter for the size
