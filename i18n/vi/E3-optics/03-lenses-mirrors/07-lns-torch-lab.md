@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đo tiêu cự bằng đèn pin điện thoại"
 source: content/E3-optics/03-lenses-mirrors/07-lns-torch-lab.md
-source_hash: "6d85952d"
+source_hash: "f5a0eff4"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Thấu kính hội tụ ánh nắng thành một điểm nóng có thể làm b�
 
 Mọi ảnh đều là ảnh thật và ngược chiều. Ảnh lớn hơn mũi tên khi $s_\mathrm{o}$ dưới \qty{200}{mm}, bằng cỡ mũi tên ở \qty{200}{mm} và nhỏ hơn khi xa hơn, như @fig:lns-image-distance dự đoán.
 
-Đường thẳng với hệ số góc tự do khớp tám điểm với hệ số góc $-0{,}989 \pm 0{,}014$ và tung độ gốc $9{,}78 \pm 0{,}06\ \mathrm{m}^{-1}$. Hệ số góc khớp với $-1$ trong phạm vi sai số, nên công thức thấu kính mỏng đúng trong khoảng này. Tung độ gốc cho $f = 1/(9{,}78\ \mathrm{m}^{-1}) = \qty{102.3}{mm}$, với sai số \qty{0.6}{mm}. @fig:lns-lab-record vẽ các điểm và đường thẳng.
+Đường thẳng với hệ số góc tự do khớp tám điểm với hệ số góc $-0{,}989 \pm 0{,}014$ và tung độ gốc $9{,}78 \pm 0{,}06\ \mathrm{m}^{-1}$. Hệ số góc khớp với $-1$ trong phạm vi sai số, nên công thức thấu kính mỏng đúng trong khoảng này. Tung độ gốc là $1/f$, nên $f = \qty{102.3}{mm}$, với sai số \qty{0.6}{mm}. @fig:lns-lab-record vẽ các điểm và đường thẳng.
 
 ::: figure fig:lns-lab-record {fig=e3-03-lab-record width=1}
 Số đọc mô phỏng của bài thực hành, không phải phép đo. (a) $1/s_\mathrm{i}$ theo $1/s_\mathrm{o}$ ở tám khoảng cách vật, với đường thẳng khớp nhất. Hệ số góc của nó là $-0{,}989$, và nó cắt trục tung tại $1/f$. (b) Các phần dư, tức khoảng cách từ mỗi điểm tới đường thẳng, theo $1/s_\mathrm{o}$. Chúng phân tán quanh không, không có xu hướng.

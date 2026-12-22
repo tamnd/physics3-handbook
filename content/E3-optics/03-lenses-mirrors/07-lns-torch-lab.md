@@ -47,7 +47,7 @@ A lens focuses sunlight into a hot spot that can burn skin and set paper on fire
 
 All the images were real and upside down. They were larger than the arrow for $s_\mathrm{o}$ below \qty{200}{mm}, about the same size at \qty{200}{mm} and smaller beyond, as @fig:lns-image-distance predicts.
 
-A straight line with a free slope fits the eight points with the slope $-0.989 \pm 0.014$ and the intercept $9.78 \pm 0.06\ \mathrm{m}^{-1}$. The slope agrees with $-1$ within its error, so the thin lens equation holds over this range. The intercept gives $f = 1/(9.78\ \mathrm{m}^{-1}) = \qty{102.3}{mm}$, with an error of \qty{0.6}{mm}. @fig:lns-lab-record shows the points and the line.
+A straight line with a free slope fits the eight points with the slope $-0.989 \pm 0.014$ and the intercept $9.78 \pm 0.06\ \mathrm{m}^{-1}$. The slope agrees with $-1$ within its error, so the thin lens equation holds over this range. The intercept is $1/f$, so $f = \qty{102.3}{mm}$, with an error of \qty{0.6}{mm}. @fig:lns-lab-record shows the points and the line.
 
 ::: figure fig:lns-lab-record {fig=e3-03-lab-record width=1}
 Simulated readings of the lab, not a measurement. (a) $1/s_\mathrm{i}$ against $1/s_\mathrm{o}$ for the eight object distances, with the straight line that fits best. Its slope is $-0.989$, and it cuts the vertical axis at $1/f$. (b) The residuals, the distance of each point from the line, against $1/s_\mathrm{o}$. They scatter about zero, with no trend.

@@ -263,7 +263,7 @@ Multiply the two matrices on the right first. For (c), find where a ray that ent
 ::: solution exr:lns-achromat-design
 (a) $P = 1/(\qty{0.200}{m}) = 5.00\ \mathrm{D}$ and $V_1 - V_2 = 27.74$. By @eq:lns-achromat, $P_1 = 5.00 \times 64.17/27.74 = +11.57\ \mathrm{D}$ and $P_2 = -5.00 \times 36.43/27.74 = -6.57\ \mathrm{D}$. The focal lengths are $f_1 = \qty{86.5}{mm}$ and $f_2 = -\qty{152.3}{mm}$.
 
-(b) For two equal faces, $R_1 = R$ and $R_2 = -R$, @eq:lns-lensmaker gives $P_1 = 2(n - 1)/R$. So $R = 2 \times 0.5168/(\qty{11.57}{m^{-1}}) = \qty{89.4}{mm}$.
+(b) For two equal faces, $R_1 = R$ and $R_2 = -R$, @eq:lns-lensmaker gives $P_1 = 2(n - 1)/R$. So, with the unrounded $P_1$, $R = 2 \times 0.5168/(\qty{11.566}{m^{-1}}) = \qty{89.4}{mm}$.
 
 (c) The first face of the flint lens has the radius $-\qty{89.4}{mm}$. @eq:lns-lensmaker gives $1/R_2 = 1/R_1 - P_2/(n - 1) = -11.19 + 6.57/0.62005 = -0.60\ \mathrm{m}^{-1}$. So $R_2 = -\qty{1.67}{m}$, and the last face is nearly flat.
 :::

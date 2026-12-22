@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/03-lenses-mirrors/solutions.md
-source_hash: "fc5a5ea6"
+source_hash: "9d7b4eec"
 translator: agent
 reviewed_by: ""
 ---
@@ -267,7 +267,7 @@ Nhân hai ma trận bên phải trước. Với câu (c), tìm chỗ tia đi và
 ::: solution exr:lns-achromat-design
 (a) $P = 1/(\qty{0.200}{m}) = 5{,}00\ \mathrm{D}$ và $V_1 - V_2 = 27{,}74$. Theo @eq:lns-achromat, $P_1 = 5{,}00 \times 64{,}17/27{,}74 = +11{,}57\ \mathrm{D}$ và $P_2 = -5{,}00 \times 36{,}43/27{,}74 = -6{,}57\ \mathrm{D}$. Các tiêu cự là $f_1 = \qty{86.5}{mm}$ và $f_2 = -\qty{152.3}{mm}$.
 
-(b) Với hai mặt bằng nhau, $R_1 = R$ và $R_2 = -R$, @eq:lns-lensmaker cho $P_1 = 2(n - 1)/R$. Vậy $R = 2 \times 0{,}5168/(\qty{11.57}{m^{-1}}) = \qty{89.4}{mm}$.
+(b) Với hai mặt bằng nhau, $R_1 = R$ và $R_2 = -R$, @eq:lns-lensmaker cho $P_1 = 2(n - 1)/R$. Vậy, với $P_1$ chưa làm tròn, $R = 2 \times 0{,}5168/(\qty{11.566}{m^{-1}}) = \qty{89.4}{mm}$.
 
 (c) Mặt thứ nhất của thấu kính flint có bán kính $-\qty{89.4}{mm}$. @eq:lns-lensmaker cho $1/R_2 = 1/R_1 - P_2/(n - 1) = -11{,}19 + 6{,}57/0{,}62005 = -0{,}60\ \mathrm{m}^{-1}$. Vậy $R_2 = -\qty{1.67}{m}$, và mặt cuối gần như phẳng.
 :::
