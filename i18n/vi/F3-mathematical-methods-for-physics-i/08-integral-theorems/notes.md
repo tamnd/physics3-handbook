@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/notes.md
-source_hash: "be4992e1"
+source_hash: "7a566377"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Kế hoạch của tập này nêu ba mục tiêu Lean cho chương. Mục tiêu
 
 ## Một định lí đúng trên một lưới
 
-Lập luận về các hộp nhỏ là chính xác với một tổng trên một lưới. Các mặt bên trong triệt tiêu theo từng cặp, nên thông lượng của các ô cộng lại bằng thông lượng ra khỏi các mặt ngoài đến chữ số cuối cùng. Chỉ bước đi từ thông lượng của một ô đến divergence nhân với thể tích của ô là một phép gần đúng, với sai số giảm theo bình phương của bước lưới. Các chương trình thể tích hữu hạn cho chất lưu và trường giữ các thông lượng qua các mặt vì lí do này: lượng rời khỏi một ô đi vào ô kế bên, nên khối lượng và điện tích được bảo toàn chính xác trên mọi lưới.
+Lập luận về các hộp nhỏ là chính xác với một tổng trên một lưới. Các mặt bên trong triệt tiêu theo từng cặp, nên thông lượng của các ô cộng lại bằng thông lượng ra khỏi các mặt ngoài đến chữ số cuối cùng. Gói Go `examples/F3/cubeflux` cho thấy điều đó trên một hình lập phương, và các phép thử của gói kiểm tra nó. Chỉ bước đi từ thông lượng của một ô đến divergence nhân với thể tích của ô là một phép gần đúng, với sai số giảm theo bình phương của bước lưới. Các chương trình thể tích hữu hạn cho chất lưu và trường giữ các thông lượng qua các mặt vì lí do này: lượng rời khỏi một ô đi vào ô kế bên, nên khối lượng và điện tích được bảo toàn chính xác trên mọi lưới.
 
 ## Các sách khác
 
