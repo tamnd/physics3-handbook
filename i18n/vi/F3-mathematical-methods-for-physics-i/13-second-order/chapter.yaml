@@ -1,0 +1,11 @@
+source: content/F3-mathematical-methods-for-physics-i/13-second-order/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
+title: Phương trình tuyến tính cấp hai
+budget: 32
+concepts: [transient-response, steady-state-response, resonance-curve]
+figures: [f3-13-opening, f3-13-predict, f3-13-roots, f3-13-three-cases, f3-13-envelope, f3-13-spring-rlc, f3-13-driven-start, f3-13-phasor, f3-13-resonance, f3-13-width, f3-13-tuner, f3-13-two-drives, f3-13-lab-setup, f3-13-lab-fits, f3-13-exr-roots, f3-13-exr-decay, f3-13-exr-ring, f3-13-exr-lag, f3-13-exr-curve, f3-13-exr-beats]
+sims: []
+data: []
+sources: [euler1743, euler1748, thomson1853, hertz1888, dallard2001, boas2006, riley2006, french1971waves, taylor1997]
