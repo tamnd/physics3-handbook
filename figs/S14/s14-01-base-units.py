@@ -48,6 +48,6 @@ def base_units(a, b, c):
     for x in (1.68, 2.42):
         c.path([(x - 0.08, -0.55), (x + 0.08, -0.55), (x + 0.08, 0.05), (x - 0.08, 0.05)], color="ink",
                width=style.CTRL, closed=True, fill="muted")
-    c.text((1.6, -0.6), "coil in a magnet", pos="below right")
+    c.text((2.05, -1.12), "coil in a magnet", pos="below")
     c.path([(0.95, -1.1), (1.55, -1.1)], color="ink", width=style.CURVE)
     c.text((1.25, 0.75), "kilogram", pos="center")

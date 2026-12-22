@@ -15,7 +15,7 @@ The event is a ball that falls from the edge of a table to the floor. A tap with
 
 *Set-up.* @fig:msr-lab-setup shows the set-up. Put the ball on the edge of the table and the phone with phyphox on the floor, about \qty{1}{m} from the place where the ball lands. In the settings of the acoustic stopwatch, set the threshold so that a tap of the ruler on the table starts it and talking does not. Set the minimum delay to \qty{0.1}{s}, so that the echo of the tap does not stop it. Measure the height of the table top above the floor.
 
-::: figure fig:msr-lab-setup {fig=s14-01-lab-setup width=0.9}
+::: figure fig:msr-lab-setup {fig=s14-01-lab-setup width=1}
 The set-up of the lab (not to scale). A tap of the ruler pushes the ball off the edge of the table. The phone on the floor runs the acoustic stopwatch, which starts at the tap and stops when the ball hits the floor. The person times the same fall by hand with a second phone.
 :::
 

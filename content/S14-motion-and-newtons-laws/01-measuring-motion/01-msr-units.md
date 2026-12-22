@@ -14,7 +14,7 @@ Scientists all over the world use one set of units, the International System of 
 
 The other four base units are the ampere for electric current, the kelvin for temperature, the mole for an amount of substance and the candela for the brightness of light. Later volumes use them.
 
-::: figure fig:msr-base-units {fig=s14-01-base-units width=0.95}
+::: figure fig:msr-base-units {fig=s14-01-base-units width=1}
 The three base units of mechanics. (a) The second, the unit of time, is set by a clock that counts the waves of light from caesium atoms. (b) The metre, the unit of length, is set by the distance that light travels in a fixed part of a second. (c) The kilogram, the unit of mass, is set by a fixed number of nature, the Planck constant, through a special balance.
 :::
 

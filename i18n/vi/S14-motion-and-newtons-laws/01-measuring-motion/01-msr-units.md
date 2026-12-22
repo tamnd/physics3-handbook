@@ -1,7 +1,7 @@
 ---
 title: Đơn vị
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/01-msr-units.md
-source_hash: "0d2d2590"
+source_hash: "3ef0051b"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các nhà khoa học trên toàn thế giới dùng một hệ đơn vị, Hệ 
 
 Bốn đơn vị cơ bản còn lại là ampe (A) cho cường độ dòng điện, kenvin (K) cho nhiệt độ, mol (mol) cho lượng chất và canđêla (cd) cho độ sáng của ánh sáng. Các cuốn sách sau dùng chúng.
 
-::: figure fig:msr-base-units {fig=s14-01-base-units width=0.95}
+::: figure fig:msr-base-units {fig=s14-01-base-units width=1}
 Ba đơn vị cơ bản của cơ học. (a) Giây, đơn vị của thời gian, được xác định bằng một đồng hồ đếm các sóng ánh sáng từ các nguyên tử xesi. (b) Mét, đơn vị của độ dài, được xác định bằng quãng đường ánh sáng đi trong một phần cố định của một giây. (c) Kilôgam, đơn vị của khối lượng, được xác định bằng một số cố định của tự nhiên, hằng số Planck, qua một cái cân đặc biệt.
 :::
 

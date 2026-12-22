@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đồng hồ bấm giờ của điện thoại có độ chụm đến đâu?"
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/05-msr-stopwatch-lab.md
-source_hash: "c8e3d917"
+source_hash: "1baa82d6"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Sự kiện là một quả bóng rơi từ mép bàn xuống sàn. Một cú g�
 
 *Lắp đặt.* @fig:msr-lab-setup cho thấy cách lắp đặt. Hãy đặt quả bóng ở mép bàn và điện thoại chạy phyphox trên sàn, cách chỗ quả bóng chạm sàn khoảng \qty{1}{m}. Trong phần cài đặt của đồng hồ bấm giờ âm thanh, hãy đặt ngưỡng sao cho một cú gõ thước lên bàn làm nó chạy và tiếng nói chuyện thì không. Hãy đặt độ trễ nhỏ nhất là \qty{0.1}{s}, để tiếng vọng của cú gõ không làm nó dừng. Hãy đo độ cao của mặt bàn so với sàn.
 
-::: figure fig:msr-lab-setup {fig=s14-01-lab-setup width=0.9}
+::: figure fig:msr-lab-setup {fig=s14-01-lab-setup width=1}
 Cách lắp đặt của bài thực hành (không theo tỉ lệ). Một cú gõ thước đẩy quả bóng ra khỏi mép bàn. Điện thoại trên sàn chạy đồng hồ bấm giờ âm thanh, đồng hồ này bắt đầu ở cú gõ và dừng khi quả bóng chạm sàn. Người đứng bên cạnh đo thời gian của cùng cú rơi đó bằng tay với một điện thoại thứ hai.
 :::
 
