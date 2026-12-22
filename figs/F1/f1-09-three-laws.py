@@ -45,5 +45,5 @@ def three_laws(c):
     for law, col, dash, _ in LAWS:
         curve(c, g, law, 1e4, 1e-8, col, dash)
     c.text(g(300, law_power(300)), "power law", pos="above right", gap=4, color="accent")
-    c.text(g(1000, law_lognormal(1000)), "log-normal", pos="above right", gap=4)
+    c.text(g(1e4, law_lognormal(1e4)), "log-normal", pos="below left", gap=4)
     c.text(g(150, law_cutoff(150)), "cut-off", pos="left", gap=6, color="mutedtext")

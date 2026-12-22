@@ -8,8 +8,8 @@ from phb.figlib import WIDE, figure
 from _f1_01 import Frame, log_ticks
 from _f1_09 import F_A, F_B, F_RES, F_S, FIVE, lg
 
-XR, YR = (0.01, 1000.0), (0.05, 3000.0)
-POS = {"mouse": "above left", "rat": "above left", "rabbit": "above left", "person": "above left", "cow": "below right"}
+XR, YR = (0.01, 3000.0), (0.05, 3000.0)
+POS = {"mouse": "below right", "rat": "above left", "rabbit": "above left", "person": "above left", "cow": "below right"}
 
 
 def line(m):
