@@ -39,7 +39,7 @@ Isaac Newton found @eq:dan-sound with $C = 1$. Find his speed of sound in dry ai
 *The reason.* Pierre-Simon Laplace saw that a sound wave compresses the gas too fast for heat to flow out. The gas is stiffer than Newton took, by the ratio $\gamma$ of the two heat capacities of the gas. Then $C = \sqrt{\gamma}$, and for air $\gamma = 1.40$ gives $C = 1.183$.
 :::
 
-Dimensional analysis gave Newton the right form, and the constant was the hard part. It took a century, and physics that the dimensions cannot see: $\gamma$ is a pure number, so it can hide in $C$. For an ideal gas $p/\rho$ is $RT/M$, where $R$ is the gas constant and $M$ the molar mass. So the speed of sound grows as the square root of the absolute temperature (@fig:dan-sound).
+Dimensional analysis gave Newton the right form, and the constant was the hard part. It took a century, and physics that the dimensions cannot see: $\gamma$ is a pure number, so it can hide in $C$. For an ideal gas $p/\rho$ grows in proportion to the absolute temperature. So the speed of sound grows as the square root of the absolute temperature (@fig:dan-sound).
 
 ::: figure fig:dan-sound {fig=f1-04-sound width=0.8}
 The speed of sound in dry air from 0 °C to 30 °C, computed with the formula of Cramer, against two lines from @eq:dan-sound. The lower line has Newton's constant 1, and the upper line has Laplace's constant $\sqrt{1.40}$. The points lie on the upper line.

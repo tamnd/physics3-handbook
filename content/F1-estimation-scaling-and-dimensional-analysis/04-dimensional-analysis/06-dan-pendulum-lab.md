@@ -2,10 +2,10 @@
 title: "Lab: the exponent of the pendulum"
 ---
 
-Dimensional analysis says that the period of a pendulum goes as $L^{1/2}$. This lab tests the exponent with a nut, a thread and the stopwatch of a phone. On log-log axes a power law $T = k L^{n}$ is a line, $\log T = \log k + n \log L$, so the slope of the line is the exponent $n$.
+Dimensional analysis says that the period of a pendulum goes as $L^{1/2}$. This lab tests the exponent with a nut, a thread and the stopwatch of a phone. Write the power law as $T = T_1 (L/L_1)^{n}$, where $L_1 = \qty{1}{m}$ and $T_1$ is the period at 1 m. On log-log axes it is a line, $\log T = \log T_1 + n \log(L/L_1)$, so the slope of the line is the exponent $n$.
 
 ::: lab lab:dan-pendulum-exponent (The exponent of the pendulum) {kind=home kit=phone}
-*Goal.* Measure the period of a pendulum at five lengths, find the exponent $n$ of $T = k L^{n}$ from a log-log fit, and compare it with $\frac{1}{2}$. Find $g$ from the fit with $C = 2\pi$.
+*Goal.* Measure the period of a pendulum at five lengths, find the exponent $n$ of $T = T_1 (L/L_1)^{n}$ from a log-log fit, and compare it with $\frac{1}{2}$. Find $g$ from the fit with $C = 2\pi$.
 
 *Kit.* A phone with a stopwatch. A thread of 1.7 m that does not stretch, as sewing thread. A nut of about 10 g. Tape. A tape measure. A shelf, a door frame or a table edge high enough for a pendulum of 1.5 m.
 
@@ -49,7 +49,7 @@ The periods of @lab:dan-pendulum-exponent against the length, on log-log axes, w
 
 ## The value of g
 
-At $L = \qty{1}{m}$ the line gives $T = 2.012$ s. With $T = 2\pi\sqrt{L/g}$, that is $g = 4\pi^{2} \times 1\ \mathrm{m}/(2.012\ \mathrm{s})^{2} = 9.75 \pm 0.05$ m/s². The uncertainty comes from the uncertainty of the line at $L = \qty{1}{m}$. This value uses only the height of the line there, not its slope, so the correlation of the slope and the height of the fit does not enter.
+At $L = \qty{1}{m}$ the line gives $T_1 = 2.012$ s. With $T = 2\pi\sqrt{L/g}$, that is $g = 4\pi^{2} \times 1\ \mathrm{m}/(2.012\ \mathrm{s})^{2} = 9.75 \pm 0.05$ m/s². The uncertainty comes from the uncertainty of the line at $L = \qty{1}{m}$. This value uses only the height of the line there, not its slope, so the correlation of the slope and the height of the fit does not enter.
 
 The value is 0.6 % below $\const{g}$. Part of the difference comes from the amplitude: at 10° the period is 0.19 % longer than for small swings (@fig:dan-amplitude), so $g$ comes out 0.4 % low. The rest is within the uncertainty.
 

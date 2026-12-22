@@ -20,7 +20,7 @@ On log-log axes @eq:dan-kepler is a line of slope $\frac{3}{2}$ for the bodies t
 The periods of the eight planets and of the four large moons of Jupiter against the size of their orbits, on log-log axes. Each set lies on a line of slope 3/2. The line of the moons is higher, because Jupiter has less mass than the Sun.
 :::
 
-The two lines are parallel, and the gap between them is the mass. At one size of orbit, @eq:dan-kepler gives the ratio of the periods as $\sqrt{M_\odot/M_\text{J}}$, where $M_\odot$ is the mass of the Sun and $M_\text{J}$ that of Jupiter. For the data, $T/a^{3/2}$ of the four moons is on average 32.37 times that of the Earth. So the Sun has $32.37^{2} = 1048$ times the mass of Jupiter, with no constant and no $G$. The masses in the table give the same ratio.
+The two lines are parallel, and the gap between them is the mass. At one size of orbit, @eq:dan-kepler gives the ratio of the periods as $\sqrt{M_\odot/M_\text{J}}$, where $M_\odot$ is the mass of the Sun and $M_\text{J}$ that of Jupiter. For the data, $T/a^{3/2}$ of the four moons is on average 32.36 times that of the Earth. So the Sun has $32.36^{2} = 1047$ times the mass of Jupiter, with no constant and no $G$. The masses in the table give 1048.
 
 ::: example ex:dan-iss (The period of a low orbit from the Moon)
 The Moon goes round the Earth in 27.3 days at $a = \qty{384000}{km}$ [@williams2026]. The International Space Station flies 400 km above the surface of the Earth, which has the radius 6378 km. Find the period of the station.
