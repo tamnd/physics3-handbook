@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.65pt" height="129.23pt" viewBox="0 0 372.65 129.23">
 <!-- figure a1-07-timescales from figs/A1/a1-07-timescales.py, function timescales; fig:str-timescales -->
-<metadata id="m3-figure">{"name": "a1-07-timescales", "source": "figs/A1/a1-07-timescales.py", "function": "timescales", "labels": ["fig:str-timescales"], "sha256": "f46ba263bc58ad2ae92fd275d5dbdcd425702af5508b2edf63743bcdd8304dec", "alt": "Three horizontal bars on a log axis of time from 100 years to 100 billion years. Coal: a short bar to 4900 years. Contraction: a bar to between 9 and 31 million years. Fusion: a long bar to 10 billion years. A dashed vertical line at 4.57 billion years marks the age of the Solar System; only the fusion bar reaches past it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-timescales", "source": "figs/A1/a1-07-timescales.py", "function": "timescales", "labels": ["fig:str-timescales"], "sha256": "6542bc3e4ecfa1729866fedba408bbca0b0cbcbdf05736baf6163ab530a44b04", "alt": "Three horizontal bars on a log axis of time from 100 years to 100 billion years. Coal: a short bar to 4900 years. Contraction: a bar to between 9 and 31 million years. Fusion: a long bar to 10 billion years. A dashed vertical line at 4.57 billion years marks the age of the Solar System; only the fusion bar reaches past it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -257,33 +257,33 @@
 <use xlink:href="#glyph-2-11" x="52.343" y="63.928"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="213.164" y="63.166"/>
+<use xlink:href="#glyph-2-7" x="88.091" y="63.166"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="219.537" y="63.166"/>
-<use xlink:href="#glyph-2-3" x="222.353" y="63.166"/>
+<use xlink:href="#glyph-2-12" x="94.464" y="63.166"/>
+<use xlink:href="#glyph-2-3" x="97.281" y="63.166"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="229.074" y="63.166"/>
-<use xlink:href="#glyph-2-15" x="233.218" y="63.166"/>
+<use xlink:href="#glyph-2-14" x="104.002" y="63.166"/>
+<use xlink:href="#glyph-2-15" x="108.146" y="63.166"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="239.591" y="63.166"/>
-<use xlink:href="#glyph-2-13" x="246.633" y="63.166"/>
-<use xlink:href="#glyph-2-5" x="249.048" y="63.166"/>
-<use xlink:href="#glyph-2-5" x="251.401" y="63.166"/>
-<use xlink:href="#glyph-2-13" x="253.755" y="63.166"/>
-<use xlink:href="#glyph-2-3" x="256.17" y="63.166"/>
-<use xlink:href="#glyph-2-11" x="260.662" y="63.166"/>
+<use xlink:href="#glyph-2-16" x="114.519" y="63.166"/>
+<use xlink:href="#glyph-2-13" x="121.561" y="63.166"/>
+<use xlink:href="#glyph-2-5" x="123.976" y="63.166"/>
+<use xlink:href="#glyph-2-5" x="126.329" y="63.166"/>
+<use xlink:href="#glyph-2-13" x="128.682" y="63.166"/>
+<use xlink:href="#glyph-2-3" x="131.098" y="63.166"/>
+<use xlink:href="#glyph-2-11" x="135.59" y="63.166"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="267.722" y="63.166"/>
+<use xlink:href="#glyph-2-0" x="142.649" y="63.166"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="272.25" y="63.166"/>
-<use xlink:href="#glyph-2-4" x="276.234" y="63.166"/>
-<use xlink:href="#glyph-2-1" x="280.307" y="63.166"/>
-<use xlink:href="#glyph-2-10" x="283.623" y="63.166"/>
+<use xlink:href="#glyph-2-9" x="147.177" y="63.166"/>
+<use xlink:href="#glyph-2-4" x="151.162" y="63.166"/>
+<use xlink:href="#glyph-2-1" x="155.235" y="63.166"/>
+<use xlink:href="#glyph-2-10" x="158.551" y="63.166"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-17" x="15.46" y="88.038"/>

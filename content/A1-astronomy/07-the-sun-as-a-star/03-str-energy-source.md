@@ -24,7 +24,7 @@ The lead isochron of Patterson [@patterson1956]. The ratio of lead-207 to lead-2
 
 The ages have since become far more precise. The oldest solid grains of the Solar System, white inclusions in some meteorites, formed $\qty{4567.30e6}{yr} \pm \qty{0.16e6}{yr}$ ago [@connelly2012]. The Earth is about $\qty{4.54e9}{yr}$ old, to about 1 percent [@dalrymple2001]. Grains of the mineral zircon from Western Australia, $\qty{4.4e9}{yr}$ old, carry the mark of liquid water [@wilde2001]. The Sun formed with the Solar System, and for most of that time it has kept the Earth warm enough for liquid water.
 
-How much energy does that take? To shine at today's power for $t = \qty{4.57e9}{yr}$, the Sun must give out
+That takes a great deal of energy. To shine at today's power for $t = \qty{4.57e9}{yr}$, the Sun must give out
 $$ \frac{L_\odot t}{M_\odot} = \frac{\qty{3.828e26}{W} \times \qty{1.44e17}{s}}{\qty{1.988e30}{kg}} = \qty{2.8e13}{J/kg} $$
 for each kilogram of its mass. Models of the Sun say that it was about 30 percent fainter when it was young [@gough1981], which lowers the need a little but does not change its size. This number is the test of every source of power.
 
@@ -33,14 +33,14 @@ for each kilogram of its mass. Models of the Sun say that it was about 30 percen
 The first guess is a fire, which turns chemical energy into heat. Coal gives about $\qty{3e7}{J/kg}$ when it burns, counting only the mass of the coal. That is a large amount in daily life, and the next example shows how far it falls short.
 
 ::: example ex:str-coal (A Sun of coal)
-Suppose that the Sun were made of coal that burns at the rate needed to send out $L_\odot = \qty{3.828e26}{W}$, and that the coal gives $\qty{3e7}{J/kg}$. Leave out the oxygen. For how long could it shine?
+Suppose that the Sun were made of coal that burns at the rate needed to send out $L_\odot = \qty{3.828e26}{W}$, and that the coal gives $\qty{3e7}{J/kg}$. Leave out the oxygen. Find how long it could shine.
 
 The whole energy is $E = M_\odot \times \qty{3e7}{J/kg} = \qty{1.988e30}{kg} \times \qty{3e7}{J/kg} = \qty{6.0e37}{J}$. At the rate $L_\odot$ it lasts
 $$ t = \frac{E}{L_\odot} = \frac{\qty{6.0e37}{J}}{\qty{3.828e26}{W}} = \qty{1.6e11}{s} , $$
 or $\qty{4.9e3}{yr}$, as one year is $\qty{3.156e7}{s}$. The oxygen to burn the coal would add 2.7 times its mass and no more energy. So a real Sun of coal and oxygen would last less, about 1300 years.
 :::
 
-A Sun of coal lit when the pyramids of Egypt were built, about 4500 years ago, would be nearly burnt out today. No better fuel can save it, because the best chemical fuels give at most a few times more than coal for each kilogram. Why is chemistry so weak? A reaction moves electrons between atoms and gives a few electronvolts for each atom. The need of $\qty{2.8e13}{J/kg}$ is, for each nucleon, $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, or $\qty{0.29}{MeV}$, about a hundred thousand times more than chemistry gives.
+A Sun of coal lit when the pyramids of Egypt were built, about 4500 years ago, would be nearly burnt out today. No better fuel can save it, because the best chemical fuels give at most a few times more than coal for each kilogram. Why is chemistry so weak? A reaction moves electrons between atoms and gives a few electronvolts for each atom. But an atom of carbon holds 12 nucleons, so coal gives only $\qty{3e7}{J/kg} \times \const{m_p} = \qty{5.0e-20}{J}$, or $\qty{0.31}{eV}$, for each nucleon. The need of $\qty{2.8e13}{J/kg}$ is, for each nucleon, $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, or $\qty{0.29}{MeV}$. That is about a million times more than chemistry gives.
 
 ## A shrinking Sun
 
@@ -59,7 +59,7 @@ How long can the squeeze last? Its time scale is the gravitational energy over t
 $$ t_\mathrm{KH} = \frac{G M^2}{R L} . $$ {#eq:str-kh}
 
 ::: example ex:str-kh (The Kelvin-Helmholtz time of the Sun)
-Find $t_\mathrm{KH}$ for the Sun. Then suppose that the Sun shrank from a thin cloud to its present size with a uniform density. For how long could it have shone at today's power?
+Find $t_\mathrm{KH}$ for the Sun. Then suppose that the Sun shrank from a thin cloud to its present size with a uniform density. Find how long it could have shone at today's power.
 
 By @eq:str-kh,
 $$ t_\mathrm{KH} = \frac{\const{G} \times (\qty{1.988e30}{kg})^2}{\qty{6.957e8}{m} \times \qty{3.828e26}{W}} = \qty{9.90e14}{s} = \qty{3.14e7}{yr} . $$

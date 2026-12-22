@@ -19,6 +19,7 @@ CAP = 70.0                        # how far the cap of the Sun reaches into the 
 HALF = 95.0                       # the half-height of the strip
 CENTRES = {"Mercury": 110.0, "Venus": 165.0, "Earth": 225.0, "Mars": 280.0}
 GAP = 12.0
+EXTRA = {"Uranus": 24.0}         # more room before Uranus, so its name above stays clear of Saturn
 ABOVE = ("Mercury", "Earth", "Uranus")
 
 
@@ -26,6 +27,7 @@ def centres() -> dict[str, float]:
     out = dict(CENTRES)
     x = 320.0
     for name, r in PLANETS[4:]:
+        x += EXTRA.get(name, 0.0)
         out[name] = x + r / 1e3
         x += 2 * r / 1e3 + GAP
     return out
@@ -53,7 +55,7 @@ def planets(c):
     arc = [(cx + math.sqrt(RS * RS - y * y), y) for y in ys]
     c.path(arc + [(-10.0, HALF), (-10.0, -HALF)], color=None, closed=True, fill="accent!25")
     c.path(arc, color="accent", width=style.CURVE)
-    c.text((20.0, 0.0), "Sun", pos="center")
+    c.text((29.0, 0.0), "Sun", pos="center")
     for name, r in PLANETS:
         rr = r / 1e3
         c.circle((X[name], 0.0), rr, color="ink", width=0.5, fill="muted!35")

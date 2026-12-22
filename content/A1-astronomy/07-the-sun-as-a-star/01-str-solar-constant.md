@@ -24,7 +24,7 @@ An electrical-substitution radiometer, in a cut through its axis. Sunlight passe
 
 The TIM brought a surprise. For the solar minimum of 2008 it gave $\qty{1360.8}{W/m^2} \pm \qty{0.5}{W/m^2}$, lower than the value of about $\qty{1365.4}{W/m^2}$ of the instruments before it [@kopp2011]. The difference, 0.34 percent, is nine times the uncertainty of the TIM, so something was wrong. Tests in a laboratory with a laser and a vacuum chamber found the cause. In the older radiometers the precision aperture sat far inside, behind a wider opening at the front. Light that came in through the wider opening, scattered off the walls and then went through the precision aperture added to the reading. The TIM puts the precision aperture at the front, and its reading agrees with the reference in the laboratory [@kopp2011]. Other radiometers have since moved towards the value of the TIM.
 
-## Thirty years of sunlight
+## Nearly fifty years of sunlight
 
 No radiometer has lasted the whole time since 1978. Each flew for some years and had its own scale, so the record of the total solar irradiance is a composite. The instruments are joined where they overlap. The level of the whole is set by the mean of the instruments, weighted by their uncertainties [@dudokdewit2017; @kopp2025tsi]. @fig:str-tsi shows the composite from 1978 to 2025.
 
@@ -38,7 +38,7 @@ The total solar irradiance from 1978 to 2025, the Community-Consensus composite 
 
 ## The solar constant
 
-Which single number, then, stands for the power of sunlight? We take the flux of all the light of the Sun, measured above the air and scaled to the distance of 1 au. This is the total solar irradiance, and its mean over a solar cycle is the **solar constant**,
+One number must stand for the power of sunlight. We take the flux of all the light of the Sun, measured above the air and scaled to the distance of 1 au. This is the total solar irradiance, and its mean over a solar cycle is the **solar constant**,
 $$ F_\oplus = \qty{1361}{W/m^2} , $$
 the value that Chapter 4 used. The IAU takes $\qty{1361}{W/m^2}$ as the nominal solar constant [@prsa2016]. Many books write $S$ for it.
 

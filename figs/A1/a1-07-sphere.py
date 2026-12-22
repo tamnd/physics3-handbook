@@ -35,7 +35,7 @@ def sphere(c):
     sun(c, (0, 0), r=0.24)
     c.circle((0, 0), RS, color="muted", width=style.CTRL, dash="dashed")
     for a in range(0, 360, 30):
-        if a in (30, 330):
+        if a in (30, 210, 330):     # 210: clear of the label 1 au
             continue
         c.arrow(at(a, 0.45), at(a, RS - 0.1), color="muted", width=style.CONSTR)
     # one square metre of the sphere

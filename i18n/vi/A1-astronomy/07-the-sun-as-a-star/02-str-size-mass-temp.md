@@ -1,7 +1,7 @@
 ---
 title: Kích thước, khối lượng và nhiệt độ
 source: content/A1-astronomy/07-the-sun-as-a-star/02-str-size-mass-temp.md
-source_hash: b3815d64
+source_hash: 6d53aade
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Tìm bán kính Mặt Trời từ góc nhìn. Nhìn từ Trái Đất ở khoả
 
 Một giây cung bằng $\pi/648000$ radian, nên $s_\odot = 959.2 \times \pi/648000 = \qty{4.650e-3}{rad}$. Theo @eq:str-radius,
 $$ R_\odot = \qty{4.650e-3}{rad} \times \const{au} = \qty{6.956e8}{m} . $$
-Tức là $\qty{6.956e8}{m} / \qty{6.378e6}{m} = 109$ bán kính Trái Đất, và $\qty{6.956e8}{m} / \qty{7.149e7}{m} = 9.73$ bán kính Sao Mộc. Xếp 109 Trái Đất thành hàng thì vừa hết bán kính Mặt Trời, còn 218 Trái Đất thì vừa hết đường kính.
+Tức là $\qty{6.956e8}{m} / \qty{6.378e6}{m} = 109$ bán kính Trái Đất, và $\qty{6.956e8}{m} / \qty{7.149e7}{m} = 9.73$ bán kính Sao Mộc. Xếp 109 Trái Đất thành hàng thì vừa hết đường kính Mặt Trời.
 :::
 
 IAU lấy $R_\odot = \qty{6.957e8}{m}$ làm bán kính danh định của Mặt Trời [@prsa2016]. Giá trị này dựa trên các phép đo mép đĩa và trên dao động của Mặt Trời. Các phép đo ấy cho bán kính tại nơi ánh sáng thoát ra là $\qty{695658}{km} \pm \qty{140}{km}$ [@haberreiter2008]. Nhưng mép của một quả cầu khí nằm ở đâu? Quả cầu khí không có bề mặt cứng. Mép của nó trông sắc nét chỉ vì khí chuyển từ đục sang trong suốt trong vòng vài trăm kilômét, tức chưa tới $\qty{0.5}{″}$ khi nhìn từ Trái Đất. Bán kính là nơi phát ra ánh sáng ta thấy, và một mục sau của chương này sẽ xem xét lớp ấy.
@@ -59,13 +59,13 @@ Khối lượng riêng trung bình của Mặt Trời gần bằng của Sao M�
 
 ## Nhiệt độ bề mặt
 
-Bề mặt Mặt Trời nóng đến đâu? Không nhiệt kế nào chạm tới được, nhưng ánh sáng rời bề mặt có thể cho ta biết. Ánh sáng này rời mặt cầu bán kính $R_\odot$, diện tích $4\pi R_\odot^2$. Chia độ trưng cho diện tích ấy, ta được công suất rời mỗi mét vuông bề mặt. Theo @eq:bbr-stefan, vật đen ở nhiệt độ $T$ phát ra $\sigma T^4$ từ mỗi mét vuông. Vậy ta có thể hỏi: quả cầu đen to bằng Mặt Trời phải nóng bao nhiêu để phát ra đúng độ trưng của Mặt Trời? Đó là **nhiệt độ hiệu dụng** $T_\mathrm{eff}$ của ngôi sao, định nghĩa bởi
+Không nhiệt kế nào chạm tới được bề mặt Mặt Trời, nhưng ánh sáng rời bề mặt cho ta biết nó nóng đến đâu. Ánh sáng này rời mặt cầu bán kính $R_\odot$, diện tích $4\pi R_\odot^2$. Chia độ trưng cho diện tích ấy, ta được công suất rời mỗi mét vuông bề mặt. Theo @eq:bbr-stefan, vật đen ở nhiệt độ $T$ phát ra $\sigma T^4$ từ mỗi mét vuông. Vậy ta tìm nhiệt độ mà ở đó quả cầu đen to bằng Mặt Trời phát ra đúng độ trưng của Mặt Trời. Đó là **nhiệt độ hiệu dụng** $T_\mathrm{eff}$ của ngôi sao, định nghĩa bởi
 $$ L = 4\pi R^2 \sigma T_\mathrm{eff}^4 . $$ {#eq:str-luminosity-radius}
 Với $L$ và $R$ cho trước, vế phải tăng theo $T_\mathrm{eff}$ và đi qua mỗi giá trị đúng một lần, nên chỉ có một nhiệt độ dương thỏa mãn:
 $$ T_\mathrm{eff} = \left( \frac{L}{4\pi R^2 \sigma} \right)^{1/4} . $$ {#eq:str-teff}
 
 ::: example ex:str-teff (Nhiệt độ hiệu dụng của Mặt Trời)
-Tìm nhiệt độ hiệu dụng của Mặt Trời từ $L_\odot = \qty{3.828e26}{W}$ và $R_\odot = \qty{6.957e8}{m}$. Độ trưng được biết đến 0,04 phần trăm, bán kính đến 0,02 phần trăm. Vậy $T_\mathrm{eff}$ chính xác đến đâu?
+Tìm nhiệt độ hiệu dụng của Mặt Trời từ $L_\odot = \qty{3.828e26}{W}$ và $R_\odot = \qty{6.957e8}{m}$. Độ trưng được biết đến 0,04 phần trăm, bán kính đến 0,02 phần trăm. Tìm cả độ chính xác của $T_\mathrm{eff}$.
 
 Thông lượng ở bề mặt là $L_\odot/(4\pi R_\odot^2) = \qty{3.828e26}{W} / (4\pi \times (\qty{6.957e8}{m})^2) = \qty{6.294e7}{W/m^2}$. Theo @eq:str-teff,
 $$ T_\mathrm{eff} = \left( \frac{\qty{6.294e7}{W/m^2}}{\const{sigma}} \right)^{1/4} = \qty{5772}{K} . $$
@@ -74,7 +74,7 @@ Căn bậc bốn chia sai số tương đối cho 4, còn $R^2$ nằm dưới d�
 
 Ở @ex:bbr-sun-temperature, Q1 đã tìm được cùng nhiệt độ này từ hằng số mặt trời. IAU lấy $T_\mathrm{eff} = \qty{5772}{K}$ làm nhiệt độ danh định của Mặt Trời [@prsa2016]. Mỗi mét vuông bề mặt Mặt Trời, cỡ một chiếc bàn làm việc, phát ra $\qty{63}{MW}$, bằng công suất của một nhà máy điện nhỏ.
 
-Nhiệt độ hiệu dụng là một định nghĩa, không phải số đọc trên nhiệt kế. Nó cho biết vật đen phải nóng đến đâu để phát ra cùng công suất từ cùng diện tích. Vậy Mặt Trời có phải là vật đen không? @fig:str-spectrum đặt phổ ánh sáng Mặt Trời phía trên không khí cạnh đường cong của vật đen ở $\qty{5772}{K}$, quy về khoảng cách của Trái Đất. Hai đường khớp nhau về dáng tổng thể và về diện tích bên dưới, tức hằng số mặt trời. Nhưng chúng khác nhau ở chi tiết. Dưới khoảng $\qty{400}{nm}$, Mặt Trời phát ra ít hơn đường cong, và phổ có nhiều chỗ lõm hẹp, đó là các vạch hấp thụ mà Chương 5 giải thích.
+Nhiệt độ hiệu dụng là một định nghĩa, không phải số đọc trên nhiệt kế. Nó cho biết vật đen phải nóng đến đâu để phát ra cùng công suất từ cùng diện tích. Mặt Trời không nhất thiết là vật đen, và @fig:str-spectrum cho thấy nó gần vật đen đến đâu. Hình này đặt phổ ánh sáng Mặt Trời phía trên không khí cạnh đường cong của vật đen ở $\qty{5772}{K}$, quy về khoảng cách của Trái Đất. Hai đường khớp nhau về dáng tổng thể và về diện tích bên dưới, tức hằng số mặt trời. Nhưng chúng khác nhau ở chi tiết. Dưới khoảng $\qty{400}{nm}$, Mặt Trời phát ra ít hơn đường cong, và phổ có nhiều chỗ lõm hẹp, đó là các vạch hấp thụ mà Chương 5 giải thích.
 
 ::: figure fig:str-spectrum {fig=a1-07-spectrum width=1}
 Phổ ánh sáng Mặt Trời phía trên không khí, theo phổ chuẩn ASTM E-490 [@astm2000]. Nét đứt: đường cong của quả cầu đen có bán kính bằng Mặt Trời ở $\qty{5772}{K}$, nhìn từ $\qty{1}{au}$. Đồ thị cho thấy dải từ 0,2 đến $\qty{2.5}{\micro m}$. Cả phổ đo được, kéo dài tới vùng hồng ngoại xa, có diện tích $\qty{1366}{W/m^2}$, là giá trị cũ của hằng số mặt trời mà phổ được chuẩn theo. Đường cong có diện tích $\sigma T_\mathrm{eff}^4 (R_\odot/\qty{1}{au})^2 = \qty{1361}{W/m^2}$. Các con số ở phía trên cho biết phần công suất đo được trong mỗi dải. Vùng tử ngoại chiếm 8 phần trăm, ánh sáng khả kiến từ 0,4 đến $\qty{0.7}{\micro m}$ chiếm 39 phần trăm, và vùng hồng ngoại chiếm 53 phần trăm.

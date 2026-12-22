@@ -45,7 +45,9 @@ def timescales(c):
         if lo is not None:
             c.path([(x(lo), y - 0.22), (x(lo), y + 0.22)], color="accent", width=style.VECTOR, dash="dashed")
         c.text((0.1, y), name, pos="right", gap=0)
-        c.text((5.0, y) if j == 2 else (x(t), y), words, pos="center" if j == 2 else "right", gap=4)
+        # the long labels sit inside their bars, clear of the dashed line of the age
+        at = {0: ((x(t), y), "right"), 1: ((3.2, y), "center"), 2: ((5.0, y), "center")}[j]
+        c.text(at[0], words, pos=at[1], gap=4)
     xa = x(AGE)
     c.path([(xa, 0), (xa, 3.1)], color="ink", width=style.CTRL, dash="dashed")
     c.text((xa, 3.1), "age of the Solar System", pos="above left", gap=2)

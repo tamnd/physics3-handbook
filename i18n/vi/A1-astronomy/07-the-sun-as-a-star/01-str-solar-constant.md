@@ -1,7 +1,7 @@
 ---
 title: Hằng số mặt trời
 source: content/A1-astronomy/07-the-sun-as-a-star/01-str-solar-constant.md
-source_hash: 70b53beb
+source_hash: 97f6ec40
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bức xạ kế thay thế bằng điện, cắt dọc theo trục. Ánh sáng M
 
 TIM đem lại một bất ngờ. Ở lần cực tiểu Mặt Trời năm 2008, nó cho $\qty{1360.8}{W/m^2} \pm \qty{0.5}{W/m^2}$, thấp hơn giá trị khoảng $\qty{1365.4}{W/m^2}$ của các thiết bị trước đó [@kopp2011]. Chênh lệch 0,34 phần trăm này gấp chín lần độ bất định của TIM, nên hẳn là có chỗ sai. Các thử nghiệm trong phòng thí nghiệm, với tia laser và buồng chân không, đã tìm ra nguyên nhân. Ở các bức xạ kế cũ, lỗ chính xác nằm sâu bên trong, sau một lỗ mở rộng hơn ở phía trước. Ánh sáng lọt qua lỗ rộng, tán xạ trên thành rồi đi qua lỗ chính xác, và thế là cộng thêm vào số đọc. TIM đặt lỗ chính xác ngay ở phía trước, và số đọc của nó khớp với chuẩn trong phòng thí nghiệm [@kopp2011]. Từ đó, các bức xạ kế khác cũng dần tiến về giá trị của TIM.
 
-## Ba mươi năm ánh sáng Mặt Trời
+## Gần năm mươi năm ánh sáng Mặt Trời
 
 Không bức xạ kế nào hoạt động suốt từ năm 1978 đến nay. Mỗi chiếc chỉ bay vài năm và có thang đo riêng, nên bản ghi tổng độ rọi Mặt Trời là một chuỗi tổng hợp. Các thiết bị được nối với nhau ở những khoảng thời gian chúng cùng hoạt động. Mức chung của cả chuỗi được đặt bằng trung bình của các thiết bị, có trọng số theo độ bất định [@dudokdewit2017; @kopp2025tsi]. @fig:str-tsi cho thấy chuỗi tổng hợp từ năm 1978 đến năm 2025.
 
@@ -42,7 +42,7 @@ Tổng độ rọi Mặt Trời từ năm 1978 đến năm 2025, theo chuỗi t�
 
 ## Hằng số mặt trời
 
-Vậy con số nào đại diện cho công suất của ánh sáng Mặt Trời? Ta lấy thông lượng của toàn bộ ánh sáng Mặt Trời, đo phía trên không khí và quy về khoảng cách 1 au. Đó là tổng độ rọi Mặt Trời, và trung bình của nó qua một chu kì Mặt Trời là **hằng số mặt trời**,
+Cần một con số đại diện cho công suất của ánh sáng Mặt Trời. Ta lấy thông lượng của toàn bộ ánh sáng Mặt Trời, đo phía trên không khí và quy về khoảng cách 1 au. Đó là tổng độ rọi Mặt Trời, và trung bình của nó qua một chu kì Mặt Trời là **hằng số mặt trời**,
 $$ F_\oplus = \qty{1361}{W/m^2} , $$
 giá trị mà Chương 4 đã dùng. IAU lấy $\qty{1361}{W/m^2}$ làm hằng số mặt trời danh định [@prsa2016]. Nhiều sách kí hiệu nó là $S$.
 

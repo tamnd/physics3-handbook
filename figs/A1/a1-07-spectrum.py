@@ -31,7 +31,7 @@ def near(lam: float) -> float:
 
 assert near(0.3) < sun_at_earth(0.3) and near(0.45) > sun_at_earth(0.45)
 SHOW = [p for p in SPEC if 0.2 <= p[0] <= 2.5]
-XR, YR = (0.2, 2.5), (0.0, 2800.0)
+XR, YR = (0.1, 2.5), (0.0, 2800.0)     # the axis starts at 0.1 to leave room for the name of the UV
 
 ALT = ("A plot of the spectral irradiance of sunlight above the air, from 0 to 2500 watts per square metre per "
        "micrometre, against the wavelength from 0.2 to 2.5 micrometres. The measured spectrum is a jagged line with "
@@ -51,14 +51,14 @@ def spectrum(c):
     c.path(list(pts) + [f(SHOW[-1][0], 0), f(SHOW[0][0], 0)], color=None, closed=True, fill="accent!18",
            layer=1)
     c.path(pts, color="ink", width=style.VECTOR)
-    f.curve(lambda x: sun_at_earth(x), 0.2, 2.5, color="accent", dash="dashed", width=style.CURVE)
+    f.curve(lambda x: sun_at_earth(x), 0.15, 2.5, color="accent", dash="dashed", width=style.CURVE)
     for x in (0.4, 0.7):
         c.path([f(x, 0), f(x, 2750)], color="muted", width=style.CTRL, dash="dashed")
-    for x, words, pct in ((0.3, "UV", PCT[0]), (0.55, "visible", PCT[1]), (1.2, "infrared", PCT[2])):
+    for x, words, pct in ((0.25, "UV", PCT[0]), (0.55, "visible", PCT[1]), (1.2, "infrared", PCT[2])):
         c.text(f(x, 2650), words, pos="center")
         c.label(f(x, 2450), f"{pct}\\,\\%", pos="center", math=False)
     c.text(f(1.05, 1150), "measured above the air (E-490)", pos="right")
     c.path([f(0.8, 1150), f(1.05, 1150)], color="ink", width=style.VECTOR)
     c.text(f(1.05, 1500), "black body, 5772 K", pos="right", color="accent")
     c.path([f(0.8, 1500), f(1.05, 1500)], color="accent", width=style.CURVE, dash="dashed")
-    c.text(f(0.75, 300), f"area: {TOT:.0f} W/m$^2$", pos="right")
+    c.text(f(0.75, 180), f"area: {TOT:.0f} W/m$^2$", pos="right")

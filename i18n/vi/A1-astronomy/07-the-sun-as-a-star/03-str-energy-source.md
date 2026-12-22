@@ -1,7 +1,7 @@
 ---
 title: Điều gì có thể nuôi Mặt Trời?
 source: content/A1-astronomy/07-the-sun-as-a-star/03-str-energy-source.md
-source_hash: 9a937557
+source_hash: 9df5385b
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Năm 1956, Clair Patterson đo chì trong ba thiên thạch đá và hai thiên 
 
 Từ đó đến nay, các phép xác định tuổi đã chính xác hơn nhiều. Những hạt rắn cổ nhất của Hệ Mặt Trời là các bao thể màu trắng trong một số thiên thạch, hình thành cách đây $\qty{4567.30e6}{yr} \pm \qty{0.16e6}{yr}$ [@connelly2012]. Trái Đất khoảng $\qty{4.54e9}{yr}$ tuổi, sai số chừng 1 phần trăm [@dalrymple2001]. Những hạt khoáng zircon ở Tây Úc, $\qty{4.4e9}{yr}$ tuổi, mang dấu vết của nước lỏng [@wilde2001]. Mặt Trời hình thành cùng Hệ Mặt Trời, và trong phần lớn quãng thời gian ấy nó đã giữ Trái Đất đủ ấm để có nước lỏng.
 
-Việc đó tốn bao nhiêu năng lượng? Để sáng với công suất hiện nay trong $t = \qty{4.57e9}{yr}$, mỗi kilôgam Mặt Trời phải tỏa ra
+Việc đó cần nhiều năng lượng. Để sáng với công suất hiện nay trong $t = \qty{4.57e9}{yr}$, mỗi kilôgam Mặt Trời phải tỏa ra
 $$ \frac{L_\odot t}{M_\odot} = \frac{\qty{3.828e26}{W} \times \qty{1.44e17}{s}}{\qty{1.988e30}{kg}} = \qty{2.8e13}{J/kg} $$
 Theo các mô hình, Mặt Trời lúc trẻ mờ hơn khoảng 30 phần trăm [@gough1981]. Điều này làm nhu cầu giảm đi chút ít nhưng không đổi cỡ lớn của nó. Mọi nguồn năng lượng đều phải vượt qua phép thử bằng con số này.
 
@@ -37,14 +37,14 @@ Theo các mô hình, Mặt Trời lúc trẻ mờ hơn khoảng 30 phần trăm 
 Phỏng đoán đầu tiên là lửa, vốn biến năng lượng hóa học thành nhiệt. Than đá khi cháy cho khoảng $\qty{3e7}{J/kg}$, chỉ tính khối lượng than. Trong đời thường đó là lượng lớn, nhưng ví dụ dưới đây cho thấy nó còn thiếu xa đến mức nào.
 
 ::: example ex:str-coal (Mặt Trời bằng than)
-Giả sử Mặt Trời làm bằng than, cháy với tốc độ đủ để phát ra $L_\odot = \qty{3.828e26}{W}$, và than cho $\qty{3e7}{J/kg}$. Bỏ qua ôxi. Mặt Trời có thể sáng trong bao lâu?
+Giả sử Mặt Trời làm bằng than, cháy với tốc độ đủ để phát ra $L_\odot = \qty{3.828e26}{W}$, và than cho $\qty{3e7}{J/kg}$. Bỏ qua ôxi. Tìm thời gian Mặt Trời có thể sáng.
 
 Toàn bộ năng lượng là $E = M_\odot \times \qty{3e7}{J/kg} = \qty{1.988e30}{kg} \times \qty{3e7}{J/kg} = \qty{6.0e37}{J}$. Với tốc độ $L_\odot$, năng lượng này kéo dài
 $$ t = \frac{E}{L_\odot} = \frac{\qty{6.0e37}{J}}{\qty{3.828e26}{W}} = \qty{1.6e11}{s} , $$
 tức $\qty{4.9e3}{yr}$, vì một năm là $\qty{3.156e7}{s}$. Lượng ôxi để đốt chỗ than ấy nặng gấp 2,7 lần than mà không thêm chút năng lượng nào. Vì vậy Mặt Trời thật bằng than và ôxi còn cháy ngắn hơn, chỉ khoảng 1300 năm.
 :::
 
-Nếu Mặt Trời bằng than được châm lửa từ khi người Ai Cập xây kim tự tháp, khoảng 4500 năm trước, thì đến nay nó đã gần cháy hết. Nhiên liệu tốt hơn cũng không cứu được, vì nhiên liệu hóa học tốt nhất cũng chỉ cho gấp vài lần than trên mỗi kilôgam. Tại sao hóa học lại yếu như vậy? Phản ứng hóa học chỉ dời electron giữa các nguyên tử và cho vài electronvôn trên mỗi nguyên tử. Còn nhu cầu $\qty{2.8e13}{J/kg}$, tính cho mỗi nucleon, là $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, tức $\qty{0.29}{MeV}$, gấp khoảng một trăm nghìn lần mức hóa học cho được.
+Nếu Mặt Trời bằng than được châm lửa từ khi người Ai Cập xây kim tự tháp, khoảng 4500 năm trước, thì đến nay nó đã gần cháy hết. Nhiên liệu tốt hơn cũng không cứu được, vì nhiên liệu hóa học tốt nhất cũng chỉ cho gấp vài lần than trên mỗi kilôgam. Tại sao hóa học lại yếu như vậy? Phản ứng hóa học chỉ dời electron giữa các nguyên tử và cho vài electronvôn trên mỗi nguyên tử. Nhưng mỗi nguyên tử cacbon chứa 12 nucleon, nên tính cho mỗi nucleon, than chỉ cho $\qty{3e7}{J/kg} \times \const{m_p} = \qty{5.0e-20}{J}$, tức $\qty{0.31}{eV}$. Còn nhu cầu $\qty{2.8e13}{J/kg}$, tính cho mỗi nucleon, là $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, tức $\qty{0.29}{MeV}$, gấp khoảng một triệu lần mức hóa học cho được.
 
 ## Mặt Trời co lại
 
@@ -63,7 +63,7 @@ Sự co lại có thể kéo dài bao lâu? Thang thời gian của nó là năn
 $$ t_\mathrm{KH} = \frac{G M^2}{R L} . $$ {#eq:str-kh}
 
 ::: example ex:str-kh (Thời gian Kelvin-Helmholtz của Mặt Trời)
-Tìm $t_\mathrm{KH}$ của Mặt Trời. Sau đó giả sử Mặt Trời co lại từ đám mây loãng đến kích thước hiện nay, với khối lượng riêng đồng đều. Nó có thể đã sáng với công suất hiện nay trong bao lâu?
+Tìm $t_\mathrm{KH}$ của Mặt Trời. Sau đó giả sử Mặt Trời co lại từ đám mây loãng đến kích thước hiện nay, với khối lượng riêng đồng đều. Tìm thời gian nó có thể đã sáng với công suất hiện nay.
 
 Theo @eq:str-kh,
 $$ t_\mathrm{KH} = \frac{\const{G} \times (\qty{1.988e30}{kg})^2}{\qty{6.957e8}{m} \times \qty{3.828e26}{W}} = \qty{9.90e14}{s} = \qty{3.14e7}{yr} . $$

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.56pt" height="190.74pt" viewBox="0 0 246.56 190.74">
 <!-- figure a1-07-sphere from figs/A1/a1-07-sphere.py, function sphere; fig:str-sphere -->
-<metadata id="m3-figure">{"name": "a1-07-sphere", "source": "figs/A1/a1-07-sphere.py", "function": "sphere", "labels": ["fig:str-sphere"], "sha256": "58beb21076d9947ef070ea9e7433236d9eedfe267f52ce4b89074af80eda5929", "alt": "The Sun at the centre of a large dashed circle of radius 1 au, not to scale. Thin arrows go out from the Sun in all directions. A short thick arc on the circle is labelled one square metre, which gets F earth. A small disk on the circle is the Earth, which takes in the light on its disk of area pi R earth squared. A label gives the area of the whole sphere, 4 pi times 1 au squared."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-sphere", "source": "figs/A1/a1-07-sphere.py", "function": "sphere", "labels": ["fig:str-sphere"], "sha256": "51ed3a577377f43e45fe6e610965a4ea62a76d3157b761e6297d489264c7237c", "alt": "The Sun at the centre of a large dashed circle of radius 1 au, not to scale. Thin arrows go out from the Sun in all directions. A short thick arc on the circle is labelled one square metre, which gets F earth. A small disk on the circle is the Earth, which takes in the light on its disk of area pi R earth squared. A label gives the area of the whole sphere, 4 pi times 1 au squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -111,8 +111,6 @@
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.97 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.864, -0.499, -0.499, 0.864, 49.733, 50.062)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 123.62 -87.37 L 62.76 -87.37 " transform="matrix(0.998, 0, 0, -0.998, -24.928, 2.309)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.998, 0, 0, 0.998, 39.169, 89.518)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 126.26 -97.2 L 73.54 -127.64 " transform="matrix(0.998, 0, 0, -0.998, -24.928, 2.309)"/>
-<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.864, 0.499, 0.499, 0.864, 49.733, 129.003)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 133.43 -104.4 L 103.01 -157.12 " transform="matrix(0.998, 0, 0, -0.998, -24.928, 2.309)"/>
 <path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.36 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.36 0 " transform="matrix(-0.499, 0.865, 0.865, 0.499, 78.624, 157.895)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 143.26 -107.04 L 143.26 -167.9 " transform="matrix(0.998, 0, 0, -0.998, -24.928, 2.309)"/>
