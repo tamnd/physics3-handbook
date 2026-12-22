@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.71pt" height="79.16pt" viewBox="0 0 303.71 79.16">
 <!-- figure a1-05-exr-mystery-lamp from figs/A1/a1-05-exr-mystery-lamp.py, function exr_mystery_lamp; fig:spc-exr-mystery-lamp -->
-<metadata id="m3-figure">{"name": "a1-05-exr-mystery-lamp", "source": "figs/A1/a1-05-exr-mystery-lamp.py", "function": "exr_mystery_lamp", "labels": ["fig:spc-exr-mystery-lamp"], "sha256": "446400d646eeae1d0465141c3e91b4a7a81472934dca81f1eb1327202e863fe1", "sidecar": "6d7662fc2190476873db524ef5ae3ed39d12976d5d5d5108eb2cba111449cd20", "alt": "A strip of bright lines from 380 nm to 700 nm above a wavelength axis with a tick every 10 nm and numbers every 50 nm. There are sixteen lines, among them a violet pair near 405 and 408 nm, lines near 389, 403, 436, 447 and 502 nm, a green line near 546 nm, yellow lines near 568, 577, 579, 580 and 588 nm, and red lines near 668, 672 and 691 nm."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-exr-mystery-lamp", "source": "figs/A1/a1-05-exr-mystery-lamp.py", "function": "exr_mystery_lamp", "labels": ["fig:spc-exr-mystery-lamp"], "sha256": "48728f0509cf7efe93d5a5e36063306e4718ec69fa550541cd84eb9057e6e57d", "sidecar": "6d7662fc2190476873db524ef5ae3ed39d12976d5d5d5108eb2cba111449cd20", "alt": "A strip of bright lines from 380 nm to 700 nm above a wavelength axis with a tick every 10 nm and numbers every 50 nm. There are sixteen lines, among them a violet pair near 405 and 408 nm, lines near 389, 403, 436, 447 and 502 nm, a green line near 546 nm, yellow lines near 568, 577, 579, 580 and 588 nm, and red lines near 668, 672 and 691 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

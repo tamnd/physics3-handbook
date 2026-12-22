@@ -8,6 +8,22 @@ reviewed_by: ""
 
 ## Tự kiểm tra
 
+::: answer chk:spc-lines
+1. Ống neon cho một quang phổ phát xạ, gồm các vạch sáng trên nền tối, phần lớn là vạch đỏ. Dây tóc nóng là một vật nóng và đặc, và cho một quang phổ liên tục.
+2. Ở bước sóng của các vạch sáng của natri, tức cặp vạch vàng ở $\qty{589.0}{nm}$ và $\qty{589.6}{nm}$.
+3. $\lambda = \qty{364.56}{nm} \times 25/21 = \qty{434.00}{nm}$, vạch H$\gamma$. NIST cho $\qty{434.047}{nm}$ trong không khí.
+4. $E_4 = -\qty{13.6}{eV}/16 = \qty{-0.850}{eV}$. Photon mang $\qty{-0.850}{eV} - (\qty{-3.40}{eV}) = \qty{2.55}{eV}$, nên $\lambda = \qty{1239.84}{eV nm}/\qty{2.55}{eV} = \qty{486}{nm}$. Đó là H$\beta$.
+5. Photon lam. Năng lượng tỉ lệ với $1/\lambda$, nên nó mang năng lượng gấp $650/450 = 1{,}44$ lần photon đỏ.
+:::
+
+::: answer chk:spc-sun-lines
+1. C và F là hiđrô, H$\alpha$ và H$\beta$. D là natri.
+2. Dải B do oxi trong không khí của Trái Đất gây ra, lớp không khí mà ánh sáng Mặt Trời đi qua trước khi tới một kính quang phổ trên mặt đất. Mọi ngôi sao nhìn từ mặt đất đều cho thấy dải này.
+3. Trong chân không, vạch ở $1{,}000277 \times \qty{587.562}{nm} = \qty{587.725}{nm}$, nên $E = \qty{1239.84}{eV nm}/\qty{587.725}{nm} = \qty{2.11}{eV}$, hơi lớn hơn D2, vì bước sóng của nó hơi ngắn hơn.
+4. Năm 1868, vạch vàng D3 của nó không khớp với nguyên tố nào đã biết trên Trái Đất, nên nguyên tố được đặt tên theo Mặt Trời, nơi người ta thấy vạch của nó. Mãi đến năm 1895 Ramsay mới tìm thấy cùng vạch đó trong một chất khí lấy từ một khoáng vật.
+5. $Z = 0{,}0139$, tức 1,4 phần trăm. Oxi có phần lớn nhất, 0,6 phần trăm khối lượng của Mặt Trời, khoảng 40 phần trăm của $Z$.
+:::
+
 ::: answer chk:spc-lab
 1. Ở đây ánh sáng của khe tới đĩa DVD dưới góc $\alpha = \qty{45}{°}$, nên theo @eq:spc-lab-oblique bậc một của $\qty{523.3}{nm}$ đi ra dọc theo pháp tuyến, và vạch lục ở $\qty{546.1}{nm}$ đi ra ở $\qty{1.8}{°}$. Ở Q1 ánh sáng chiếu vuông góc vào đĩa DVD, và vạch lục đi ra ở $\qty{47.6}{°}$.
 2. $\lambda = \qty{508.519}{nm} + \qty{0.24410}{nm} \times (2400 - 1938{,}8) = \qty{621.10}{nm}$, và $\sigma_\lambda^2 = (\qty{0.189}{nm})^2 + (461{,}2 \times \qty{0.000627}{nm})^2 + (\qty{0.244}{nm})^2 = \qty{0.179}{nm^2}$, nên $\lambda = \qty{621.10}{nm} \pm \qty{0.42}{nm}$.
@@ -15,6 +31,54 @@ reviewed_by: ""
 :::
 
 ## Bài tập
+
+::: answer exr:spc-paschen
+(a) $\qty{0.661}{eV}$. (b) $\qty{1875}{nm}$. (c) Có. (d) Không, nó ở trong vùng hồng ngoại.
+:::
+
+::: solution exr:spc-paschen
+(a) $E_4 = -\qty{13.6}{eV}/16 = \qty{-0.850}{eV}$ và $E_3 = -\qty{13.6}{eV}/9 = \qty{-1.511}{eV}$. Photon mang $\qty{-0.850}{eV} - (\qty{-1.511}{eV}) = \qty{0.661}{eV}$. (b) Với năng lượng lấy đến bốn chữ số, $\qty{13.6}{eV} \times (1/9 - 1/16) = \qty{0.6611}{eV}$, bước sóng là $\lambda = \qty{1239.84}{eV nm}/\qty{0.6611}{eV} = \qty{1875}{nm}$. (c) Vạch ở $\qty{1875.13}{nm}$ trong không khí dài hơn khoảng $\qty{0.5}{nm}$ trong chân không. Mô hình và phép đo phù hợp đến ba chữ số, $\qty{1.88}{µm}$, trong chừng mực mà $\qty{13.6}{eV}$ cho phép. (d) Mắt nhìn thấy từ khoảng $\qty{380}{nm}$ đến $\qty{700}{nm}$. Vạch này, gần $\qty{1.9}{µm}$, nằm trong vùng hồng ngoại và không nhìn thấy được.
+:::
+
+::: answer exr:spc-ionization
+(a) $\qty{91.2}{nm}$. (b) Có, với $\qty{1.9}{eV}$. (c) Xem lời giải. (d) $\qty{10.2}{eV}$.
+:::
+
+::: solution exr:spc-ionization
+(a) Photon mang $0 - (\qty{-13.6}{eV}) = \qty{13.6}{eV}$, nên $\lambda = \qty{1239.84}{eV nm}/\qty{13.6}{eV} = \qty{91.2}{nm}$, trong vùng tử ngoại. (b) Photon mang $\qty{1239.84}{eV nm}/\qty{80}{nm} = \qty{15.5}{eV}$, nhiều hơn $\qty{13.6}{eV}$ cần để giải phóng electron. Electron rời đi với phần còn lại, $\qty{15.5}{eV} - \qty{13.6}{eV} = \qty{1.9}{eV}$ động năng. (c) Một nguyên tử chỉ hấp thụ một vạch nếu nó ở mức dưới của vạch đó. Các vạch Lyman bắt đầu từ mức 1, nơi mọi nguyên tử của đám mây đang ở, nên đám mây lấy chúng ra khỏi ánh sáng của ngôi sao. Các vạch Balmer bắt đầu từ mức 2, và không có nguyên tử nào ở đó để hấp thụ chúng. Các vạch Lyman tối nằm trong vùng tử ngoại, và không khí của Trái Đất che chúng khỏi một kính quang phổ trên mặt đất. (d) Trước hết nguyên tử phải lên tới mức 2, việc này cần $\qty{-3.40}{eV} - (\qty{-13.6}{eV}) = \qty{10.2}{eV}$. Chỉ một khí nóng mới có nhiều nguyên tử ở mức 2, vì thế độ mạnh của các vạch Balmer phụ thuộc vào nhiệt độ.
+:::
+
+::: answer exr:spc-mystery-lamp
+(a) Gần 389, 403, 405, 408, 436, 447, 502, 546, 568, 577, 579, 580, 588, 668, 672 và $\qty{691}{nm}$. (b) Thuỷ ngân và heli. (c) Vạch đó là của heli.
+:::
+
+::: solution exr:spc-mystery-lamp
+(a) Mười sáu vạch nằm gần 389, 403, 405, 408, 436, 447, 502, 546, 568, 577, 579, 580, 588, 668, 672 và $\qty{691}{nm}$. (b) Vạch lục mạnh ở $\qty{546}{nm}$, cặp vạch tím ở 405 và $\qty{408}{nm}$ và cặp vạch vàng ở 577 và $\qty{579}{nm}$ là của thuỷ ngân. Các vạch ở 447, 502 và $\qty{668}{nm}$ là của heli, và các vạch 389, 403 và 588 cũng vậy. Không có vạch đỏ ở $\qty{656}{nm}$ và không có vạch ở $\qty{486}{nm}$, nên không có hiđrô. (c) Natri có cặp vạch ở 589,0 và $\qty{589.6}{nm}$ và không có vạch mạnh nào khác trong vùng nhìn thấy. Một số đọc với sai số $\qty{2}{nm}$ tự nó không phân biệt được 587,6 với 589,0, nhưng các vạch heli ở 447, 502 và $\qty{668}{nm}$ đi cùng với vạch vàng, và heli có một vạch ở $\qty{587.56}{nm}$. Vạch vàng là của heli, tức vạch D3 của @sec:spc-sun-lines.
+:::
+
+::: answer exr:spc-kirchhoff-cloud
+1: một quang phổ hấp thụ. 2: một quang phổ phát xạ. 3: một quang phổ liên tục.
+:::
+
+::: solution exr:spc-kirchhoff-cloud
+Người quan sát 1 thấy ngôi sao nóng qua lớp khí nguội hơn: quang phổ liên tục của ngôi sao với các vạch tối của khí, tức một quang phổ hấp thụ, theo định luật thứ ba. Người quan sát 2 thấy khí trên nền trời tối. Ánh sáng của ngôi sao nung nóng khí, nên khí nóng hơn nền trời tối phía sau nó, và cho các vạch sáng, tức một quang phổ phát xạ, theo định luật thứ hai. Người quan sát 3 thấy ngôi sao mà không có khí chắn đường: một quang phổ liên tục, theo định luật thứ nhất, chỉ với các vạch do chính các lớp ngoài của ngôi sao thêm vào.
+:::
+
+::: answer exr:spc-sodium-lamp
+(a) $\qty{5.34e19}{}$ photon mỗi giây. (b) Khoảng $\qty{8.3e11}{}$ photon mỗi giây. (c) Xem lời giải.
+:::
+
+::: solution exr:spc-sodium-lamp
+(a) Mỗi photon mang $\qty{3.372e-19}{J}$, nên mỗi giây đèn phát ra $\qty{18}{J}/\qty{3.372e-19}{J} = \qty{5.34e19}{}$ photon. (b) Ở khoảng cách $\qty{10}{m}$, các photon trải trên một mặt cầu có diện tích $4\pi \times (\qty{10}{m})^2 = \qty{1257}{m^2}$, nên mỗi giây mỗi mét vuông nhận $\qty{5.34e19}{}/1257 = \qty{4.25e16}{}$ photon. Đồng tử có diện tích $\pi \times (\qty{2.5e-3}{m})^2 = \qty{1.96e-5}{m^2}$, và mỗi giây có $\qty{4.25e16}{} \times 1{,}96 \times 10^{-5} = \qty{8.3e11}{}$ photon đi vào nó. (c) Mỗi giây có gần một triệu triệu photon tới mắt. Mắt không tách riêng được từng photon, và số photon thay đổi quá ít từ lúc này sang lúc khác nên sự thay đổi không hiện ra.
+:::
+
+::: hint exr:spc-helium-mass
+(a) Heli có $10^{10{,}914 - 12} = 10^{-1{,}086}$ nguyên tử trên mỗi nguyên tử hiđrô. (b) Tỉ số khối lượng bằng tỉ số số nguyên tử nhân với tỉ số khối lượng của một nguyên tử. (c) Viết $Y = (Y/X)\,X$, để có $X\,(1 + Y/X) = 1 - Z$.
+:::
+
+::: solution exr:spc-helium-mass
+(a) $10^{-1{,}086} = 0{,}08204$ nguyên tử heli trên mỗi nguyên tử hiđrô, hay $1/0{,}08204 = 12{,}2$ nguyên tử hiđrô trên mỗi nguyên tử heli. (b) $Y/X = 0{,}08204 \times 3{,}971 = 0{,}3258$. (c) $X = (1 - 0{,}0139)/(1 + 0{,}3258) = 0{,}9861/1{,}3258 = 0{,}7438$, và $Y = 0{,}9861 - 0{,}7438 = 0{,}2423$. Đây là các giá trị của @sec:spc-sun-lines, đúng như phải thế: Asplund và các cộng sự đã tìm độ phổ biến của heli từ $Y$ theo cùng cách này. (d) Trong mỗi $1 + 0{,}08204 = 1{,}08204$ nguyên tử, có 1 nguyên tử là hiđrô, nên $1/1{,}08204 = 0{,}924$, tức 92,4 phần trăm. Heli chiếm 7,6 phần trăm số nguyên tử nhưng 24 phần trăm khối lượng, vì mỗi nguyên tử heli nặng gấp bốn lần.
+:::
 
 ## Thí nghiệm: một kính quang phổ bằng đĩa DVD
 

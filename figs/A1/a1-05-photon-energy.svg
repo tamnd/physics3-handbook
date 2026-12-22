@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.03pt" height="164.31pt" viewBox="0 0 303.03 164.31">
 <!-- figure a1-05-photon-energy from figs/A1/a1-05-photon-energy.py, function photon_energy; fig:spc-photon-energy -->
-<metadata id="m3-figure">{"name": "a1-05-photon-energy", "source": "figs/A1/a1-05-photon-energy.py", "function": "photon_energy", "labels": ["fig:spc-photon-energy"], "sha256": "d2dc756b044de68180cb68e069d9789f06264fb49ce80c7c99a08709cfff96b4", "alt": "A curve of the energy of a photon, in electronvolts, against its wavelength from 100 nm to 1000 nm. The curve falls steeply from 12.4 eV at 100 nm and flattens out to 1.24 eV at 1000 nm. The visible band from 380 nm to 700 nm is shaded in the colours of the rainbow along the axis. Four dots on the curve: Lyman alpha at 122 nm and 10.2 eV, the green mercury line at 2.27 eV, the sodium D line at 2.10 eV and H-alpha at 1.89 eV."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-photon-energy", "source": "figs/A1/a1-05-photon-energy.py", "function": "photon_energy", "labels": ["fig:spc-photon-energy"], "sha256": "355f1b927b5212c1869c3ae1de9b85c311b73beca4aadc91cf9cba5a4c547852", "alt": "A curve of the energy of a photon, in electronvolts, against its wavelength from 100 nm to 1000 nm. The curve falls steeply from 12.4 eV at 100 nm and flattens out to 1.24 eV at 1000 nm. The visible band from 380 nm to 700 nm is shaded in the colours of the rainbow along the axis. Four dots on the curve: Lyman alpha at 122 nm and 10.2 eV, the green mercury line at 2.27 eV, the sodium D line at 2.10 eV and H-alpha at 1.89 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
