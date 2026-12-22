@@ -1,0 +1,11 @@
+key: reyle2021
+type: article
+authors: [Céline Reylé, Kevin Jardine, Pascal Fouqué, José A. Caballero, Richard L. Smart, Alessandro Sozzetti]
+title: The 10 parsec sample in the Gaia era
+journal: Astronomy and Astrophysics
+volume: 650
+year: 2021
+pages: "A201"
+doi: 10.1051/0004-6361/202140985
+open: true
+note: The census of the stars, white dwarfs, brown dwarfs and planets within 10 parsecs of the Sun, 540 objects in 339 systems, with parallaxes mostly from Gaia EDR3. CDS catalogue J/A+A/650/A201, which data/A1/nearby-stars fetches in its version of August 2023.
