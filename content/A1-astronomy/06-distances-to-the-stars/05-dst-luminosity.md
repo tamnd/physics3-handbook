@@ -46,7 +46,7 @@ The Sun is the one star whose distance we know best. Its apparent magnitude at 1
 ::: example ex:dst-sun-absolute (The absolute magnitude of the Sun)
 The Sun has $m_V = -26.76$ at 1 au (@sec:tel-magnitudes). One parsec is $648000/\pi$ au, exactly, by the definition of the IAU [@mamajek2015]. Find the absolute magnitude of the Sun in $V$.
 
-In parsecs, $\qty{1}{au} = \qty{1}{pc} \times \pi/648000 = \qty{4.848e-6}{pc}$, so $d/\qty{10}{pc} = 4.848 \times 10^{-7}$. By @eq:dst-distance-modulus,
+One au is $\pi/648000 = 1/206265$ of a parsec, so $d/\qty{10}{pc} = 4.848 \times 10^{-7}$. By @eq:dst-distance-modulus,
 $$ m_V - M_V = 5 \log_{10} \left( 4.848 \times 10^{-7} \right) = -31.572 , $$
 and $M_{V,\odot} = -26.76 + 31.572 = 4.81$. Seen from 10 pc, the Sun would be a star of magnitude 4.8. The eye would still see it in a dark sky, where its limit is about magnitude 6 [@fraknoi2022].
 :::
@@ -66,7 +66,7 @@ From the flux. By @eq:tel-zero-point the flux of Procyon in $V$ is $F_V = \qty{3
 $$ L_V = 4\pi d^2 F_V = 4\pi \times (\qty{1.084e17}{m})^2 \times \qty{2.30e-9}{W/m^2} = \qty{3.40e26}{W} . $$
 The same rule for the Sun gives $L_{V,\odot} = 4\pi \times (\const[4]{au})^2 \times \qty{164}{W/m^2} = \qty{4.61e25}{W}$. The ratio is 7.4.
 
-<!-- phb:allow N002 the check reads log_10 as the natural log here; 0.37 - 5 log_10 0.3514 is 2.64 -->
+<!-- phb:allow N002 the check reads log_10 as the natural log in the modulus of Procyon -->
 From the absolute magnitude. By @eq:dst-distance-modulus, $M_V = 0.37 - 5 \log_{10} 0.3514 = 0.37 + 2.27 = 2.64$. By @eq:dst-absolute-luminosity,
 $$ \frac{L_V}{L_{V,\odot}} = 10^{-0.4 (2.64 - 4.81)} = 10^{0.868} = 7.4 . $$
 Both ways agree: Procyon sends out 7.4 times as much light in $V$ as the Sun. The luminosity goes as $d^2$, so the 0.44 percent error of the parallax gives an error of 0.9 percent in $L_V$.

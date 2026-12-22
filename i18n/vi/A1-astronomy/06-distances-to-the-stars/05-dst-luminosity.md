@@ -1,7 +1,7 @@
 ---
 title: Độ sáng thật của một ngôi sao
 source: content/A1-astronomy/06-distances-to-the-stars/05-dst-luminosity.md
-source_hash: "72280f2b"
+source_hash: "8a784985"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Mặt Trời là ngôi sao mà ta biết khoảng cách rõ nhất. Cấp sao bi
 ::: example ex:dst-sun-absolute (Cấp sao tuyệt đối của Mặt Trời)
 Mặt Trời có $m_V = -26{,}76$ ở 1 au (@sec:tel-magnitudes). Một parsec bằng đúng $648000/\pi$ au, theo định nghĩa của IAU [@mamajek2015]. Tìm cấp sao tuyệt đối của Mặt Trời trong dải $V$.
 
-Tính bằng parsec, $\qty{1}{au} = \qty{1}{pc} \times \pi/648000 = \qty{4.848e-6}{pc}$, nên $d/\qty{10}{pc} = 4{,}848 \times 10^{-7}$. Theo @eq:dst-distance-modulus,
+Một au bằng $\pi/648000 = 1/206265$ parsec, nên $d/\qty{10}{pc} = 4{,}848 \times 10^{-7}$. Theo @eq:dst-distance-modulus,
 $$ m_V - M_V = 5 \log_{10} \left( 4.848 \times 10^{-7} \right) = -31.572 , $$
 và $M_{V,\odot} = -26{,}76 + 31{,}572 = 4{,}81$. Nhìn từ 10 pc, Mặt Trời sẽ là một ngôi sao cấp 4,8. Mắt vẫn thấy nó trên bầu trời tối, nơi giới hạn của mắt vào khoảng cấp 6 [@fraknoi2022].
 :::
@@ -70,7 +70,7 @@ Từ thông lượng. Theo @eq:tel-zero-point, thông lượng của Procyon tro
 $$ L_V = 4\pi d^2 F_V = 4\pi \times (\qty{1.084e17}{m})^2 \times \qty{2.30e-9}{W/m^2} = \qty{3.40e26}{W} . $$
 Cùng quy tắc đó cho Mặt Trời cho $L_{V,\odot} = 4\pi \times (\const[4]{au})^2 \times \qty{164}{W/m^2} = \qty{4.61e25}{W}$. Tỉ số là 7,4.
 
-<!-- phb:allow N002 the check reads log_10 as the natural log here; 0.37 - 5 log_10 0.3514 is 2.64 -->
+<!-- phb:allow N002 the check reads log_10 as the natural log in the modulus of Procyon -->
 Từ cấp sao tuyệt đối. Theo @eq:dst-distance-modulus, $M_V = 0{,}37 - 5 \log_{10} 0{,}3514 = 0{,}37 + 2{,}27 = 2{,}64$. Theo @eq:dst-absolute-luminosity,
 $$ \frac{L_V}{L_{V,\odot}} = 10^{-0.4 (2.64 - 4.81)} = 10^{0.868} = 7.4 . $$
 Hai cách khớp nhau: Procyon phát ra ánh sáng trong dải $V$ gấp 7,4 lần Mặt Trời. Độ trưng tỉ lệ với $d^2$, nên sai số 0,44 phần trăm của thị sai cho sai số 0,9 phần trăm của $L_V$.
