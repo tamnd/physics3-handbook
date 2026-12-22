@@ -10,9 +10,9 @@ Gương hắt ánh sáng trở lại. Nhưng tia sáng gặp nước hay thủy 
 
 ## Bảng của Ptolemy
 
-Những phép đo cẩn thận đầu tiên về sự bẻ cong này đã gần hai nghìn năm tuổi. Vào thế kỉ thứ hai, Ptolemy ở Alexandria dựng đứng một đĩa đồng chia độ trong một cái chậu, nửa đĩa ngập dưới nước. Ông dịch một vật đánh dấu ở nửa dưới cho tới khi nó thẳng hàng với tâm đĩa và một vật đánh dấu ở nửa trên. Sách quang học của ông cho các góc khúc xạ từ không khí vào nước, từ không khí vào thủy tinh và từ nước vào thủy tinh. Các góc tới đi từ $10^\circ$ tới $80^\circ$ [@smith1996].
+Những phép đo cẩn thận đầu tiên về sự bẻ cong này đã gần hai nghìn năm tuổi. Vào thế kỉ thứ hai, Ptolemy ở Alexandria dựng đứng một đĩa đồng chia độ trong một cái chậu, nửa đĩa ngập dưới nước. Ông đặt một vật đánh dấu ở nửa trên. Rồi ông dịch một vật đánh dấu ở nửa dưới cho tới khi nó thẳng hàng với tâm đĩa và vật thứ nhất. Sách quang học của ông cho các góc khúc xạ trong ba trường hợp. Đó là từ không khí vào nước, từ không khí vào thủy tinh và từ nước vào thủy tinh. Các góc tới đi từ $10^\circ$ tới $80^\circ$ [@smith1996].
 
-Bảng cho các giá trị của ông khi ánh sáng đi từ không khí vào nước, và các giá trị theo định luật của mục này với $n = 1{,}333$.
+Bảng cho các giá trị của ông khi ánh sáng đi từ không khí vào nước. Bảng cũng cho các giá trị theo định luật của mục này với $n = 1{,}333$.
 
 | $\theta_1$ (độ) | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22,15 +22,15 @@ Bảng cho các giá trị của ông khi ánh sáng đi từ không khí vào n
 Tới $60^\circ$, các góc của Ptolemy sai khác định luật không quá $0{,}7^\circ$ (@fig:rfr-ptolemy). Ở $80^\circ$, góc của ông lớn hơn $2{,}4^\circ$. Lí do nằm ở một quy luật trong các con số của ông, mà phép đo thực không có. Chúng tăng thêm $8$; $7{,}5$; $7$; $6{,}5$; $6$; $5{,}5$; $5$ và $4{,}5$ độ: mỗi bước nhỏ hơn bước trước nửa độ. Có vẻ Ptolemy đã đo một số góc rồi điền các góc còn lại bằng quy tắc này. Quy tắc kiểu này khớp tốt ở góc nhỏ nhưng kém ở góc lớn, nơi đường cong thực uốn xuống.
 
 ::: figure fig:rfr-ptolemy {fig=e3-02-ptolemy width=0.75}
-Góc khúc xạ $\theta_2$ từ không khí vào nước theo góc tới $\theta_1$: bảng của Ptolemy (các điểm) [@smith1996] và định luật Snell với $n = 1{,}333$ (đường cong). Đường nét đứt là $\theta_2 = \theta_1$, đường đi của tia không bị bẻ cong. Các giá trị của Ptolemy bám theo định luật tới $60^\circ$ và nằm trên nó ở các góc lớn hơn.
+Góc khúc xạ $\theta_2$ từ không khí vào nước theo góc tới $\theta_1$. Các điểm là bảng của Ptolemy [@smith1996], còn đường cong là định luật Snell với $n = 1{,}333$. Đường nét đứt là $\theta_2 = \theta_1$, đường đi của tia không bị bẻ cong. Các giá trị của Ptolemy bám theo định luật tới $60^\circ$ và nằm trên nó ở các góc lớn hơn.
 :::
 
-Ptolemy không tìm ra định luật đơn giản nào trong các góc của mình, và các học giả Ả Rập và châu Âu nối tiếp ông suốt nhiều thế kỉ cũng vậy. Định luật đúng là một định luật về sin. Ibn Sahl dùng nó cho thấu kính ở Baghdad vào khoảng năm 984. Willebrord Snell tìm lại nó ở Leiden năm 1621 nhưng không công bố, và Descartes công bố nó năm 1637.
+Ptolemy không tìm ra định luật đơn giản nào trong các góc của mình. Các học giả Ả Rập và châu Âu nối tiếp ông suốt nhiều thế kỉ cũng vậy. Định luật đúng là một định luật về sin. Ibn Sahl dùng nó cho thấu kính ở Baghdad vào khoảng năm 984. Willebrord Snell tìm lại nó ở Leiden năm 1621 nhưng không công bố, và Descartes công bố nó năm 1637.
 
 ## Định luật khúc xạ
 
 ::: definition def:rfr-snells-law (Định luật Snell)
-Theo **định luật khúc xạ ánh sáng**, hay định luật Snell, tia sáng đi từ môi trường chiết suất $n_1$ sang môi trường chiết suất $n_2$ vẫn nằm trong mặt phẳng chứa tia tới và pháp tuyến. Các góc của nó so với pháp tuyến thỏa mãn
+Xét tia sáng đi từ môi trường chiết suất $n_1$ sang môi trường chiết suất $n_2$. Theo **định luật khúc xạ ánh sáng**, hay định luật Snell, tia vẫn nằm trong mặt phẳng chứa tia tới và pháp tuyến. Các góc của nó so với pháp tuyến thỏa mãn
 $$ n_1 \sin\theta_1 = n_2 \sin\theta_2 . $$ {#eq:rfr-snell}
 :::
 
@@ -79,7 +79,7 @@ Vì sao ống hút trông như bị gập. Các tia từ đầu $T$ của ống 
 ::: check chk:rfr-snell
 1. Tia sáng đi từ nước ($n = 1{,}333$) vào thủy tinh ($n = 1{,}52$) dưới góc $30^\circ$. Tìm góc trong thủy tinh. Tia bị bẻ lại gần hay ra xa pháp tuyến?
 2. Tia sáng đi từ thủy tinh ra không khí dưới góc $30^\circ$. Tìm góc trong không khí.
-3. Ánh sáng \qty{600}{nm} đi vào nước. Bước sóng của nó trong nước là bao nhiêu, và các đỉnh sóng dọc mặt nước cách nhau bao nhiêu nếu nó tới dưới góc $60^\circ$?
+3. Ánh sáng \qty{600}{nm} đi vào nước. Bước sóng trong nước là bao nhiêu, và các đỉnh sóng dọc mặt nước cách nhau bao nhiêu nếu nó tới dưới góc $60^\circ$?
 4. Góc của Ptolemy ứng với $50^\circ$ là $35^\circ$. Hàng này cho chiết suất bằng bao nhiêu?
 5. Ánh sáng đi từ không khí vào một bản thủy tinh rồi ra lại không khí. So sánh hướng của tia ló với hướng của tia tới.
 :::

@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Nước trong hồ bơi mà bạn nhìn vào sâu bao nhiêu? Định luật Snell tại một mặt phẳng trả lời câu hỏi này. Nó cũng giải thích vì sao cửa kính không làm cảnh vật lệch đi còn lăng kính lại làm nó quay đi, và bạn có thể tự kiểm tra từng câu trả lời ở nhà.
+Nước trong hồ bơi mà bạn nhìn vào sâu bao nhiêu? Định luật Snell tại một mặt phẳng trả lời câu hỏi này. Nó cũng giải thích vì sao cửa kính không làm cảnh vật lệch đi còn lăng kính lại làm nó quay đi. Bạn có thể tự kiểm tra từng câu trả lời ở nhà.
 
 ## Độ sâu biểu kiến
 
@@ -20,7 +20,7 @@ Hãy bắt đầu với hồ bơi. Nhìn thẳng xuống hồ. Điểm $P$ ở �
 $$ d' = d\,\frac{\tan\theta_2}{\tan\theta_1} . $$
 Các tia tới mắt đặt ngay phía trên hợp với pháp tuyến các góc nhỏ, và khi đó mỗi tang gần bằng sin của nó. Lúc này định luật Snell, $\sin\theta_1 = n\sin\theta_2$, cho
 $$ d' = \frac{d}{n} . $$ {#eq:rfr-apparent-depth}
-Hồ bơi sâu \qty{2.0}{m} nhìn từ trên xuống chỉ sâu $2{,}0/1{,}333 = \qty{1.50}{m}$. Vì thế người nhảy xuống làn nước trong thường thấy nó sâu hơn họ tưởng. Nhìn xiên, đáy hồ còn có vẻ cao hơn nữa: nhìn dưới góc $45^\circ$ so với phương thẳng đứng, đáy của chính hồ đó có vẻ sâu chưa tới \qty{1.3}{m}. Vì thế đầu xa của hồ bơi trông nông, và ống hút ở @fig:rfr-straw trông như bị gập.
+Hồ bơi sâu \qty{2.0}{m} nhìn từ trên xuống chỉ sâu $2{,}0/1{,}333 = \qty{1.50}{m}$. Vì thế người nhảy xuống làn nước trong thường thấy nó sâu hơn họ tưởng. Nhìn xiên, đáy hồ còn có vẻ cao hơn nữa. Nhìn dưới góc $45^\circ$ so với phương thẳng đứng, đáy của chính hồ đó có vẻ sâu chưa tới \qty{1.3}{m}. Vì thế đầu xa của hồ bơi trông nông, và ống hút ở @fig:rfr-straw trông như bị gập.
 
 ::: example ex:rfr-coin (Đồng xu trong cốc)
 Hãy trả lời câu hỏi của @fig:rfr-predict. Lòng cốc sâu \qty{8.0}{cm} và rộng \qty{8.0}{cm}. Mắt nhìn sát qua miệng cốc phía gần, dưới góc $45^\circ$ so với phương thẳng đứng. Đồng xu có đường kính \qty{1.8}{cm}, tâm cách thành gần \qty{6.0}{cm}. Cốc được rót đầy nước tới miệng.
@@ -62,7 +62,7 @@ Với định luật Snell ở mỗi mặt, $\sin\theta_1 = n\sin\theta_2$ và $
 Góc lệch $\delta$ của lăng kính thủy tinh với $A = 60^\circ$ và $n = 1{,}52$ theo góc tới $\theta_1$. Dưới $\theta_1 = 29{,}4^\circ$, ánh sáng không ló ra ở mặt thứ hai. Góc lệch nhỏ nhất, $38{,}9^\circ$, tại $\theta_1 = 49{,}5^\circ$, khi tia đi qua lăng kính đối xứng. Trong hình động, hãy xoay lăng kính và xem góc lệch đi qua giá trị nhỏ nhất của nó.
 :::
 
-Giá trị nhỏ nhất xảy ra khi tia đi qua lăng kính đối xứng, với $\theta_1 = \theta_4$ và $\theta_2 = \theta_3 = A/2$, vì đường đi của tia sáng đảo ngược được. Nếu góc lệch nhỏ nhất xảy ra ở một góc có $\theta_1 \ne \theta_4$, tia đảo ngược, đi vào dưới góc $\theta_4$, sẽ có cùng góc lệch. Khi đó đường cong có hai điểm thấp nhất, nhưng nó chỉ có một. Với đường đi đối xứng, @eq:rfr-deviation cho $\theta_1 = (A + \delta_\mathrm{m})/2$, và định luật Snell ở mặt thứ nhất cho
+Giá trị nhỏ nhất xảy ra khi tia đi qua lăng kính đối xứng, với $\theta_1 = \theta_4$ và $\theta_2 = \theta_3 = A/2$. Lí do là đường đi của tia sáng đảo ngược được. Nếu góc lệch nhỏ nhất xảy ra ở một góc có $\theta_1 \ne \theta_4$, tia đảo ngược, đi vào dưới góc $\theta_4$, sẽ có cùng góc lệch. Khi đó đường cong có hai điểm thấp nhất, nhưng nó chỉ có một. Với đường đi đối xứng, @eq:rfr-deviation cho $\theta_1 = (A + \delta_\mathrm{m})/2$, và định luật Snell ở mặt thứ nhất cho
 $$ n = \frac{\sin\big((A + \delta_\mathrm{m})/2\big)}{\sin(A/2)} . $$ {#eq:rfr-min-deviation}
 Góc lệch nhỏ nhất $\delta_\mathrm{m}$ được gọi là **góc lệch cực tiểu**.
 
@@ -76,7 +76,7 @@ Tìm góc lệch cực tiểu của lăng kính thủy tinh có $A = 60^\circ$ v
 *Kiểm tra.* Thay $\delta_\mathrm{m}$ trở lại @eq:rfr-min-deviation: $\sin(49{,}5^\circ)/\sin(30^\circ) = 0{,}760/0{,}500 = 1{,}52$.
 :::
 
-Cực tiểu có ích trong phòng thí nghiệm. Tại cực tiểu, đường cong nằm ngang, nên sai số nhỏ của góc tới không làm góc lệch thay đổi. Nhờ đó nó là cách tốt nhất để đo chiết suất. Máy quang phổ xoay lăng kính cho tới khi ảnh của khe dừng lại rồi quay ngược, và đọc $\delta_\mathrm{m}$ chính xác tới một phút cung. Với lăng kính của @ex:rfr-prism-60, một phút cung làm $n$ thay đổi $1{,}9 \times 10^{-4}$, nên chiết suất được xác định tới khoảng hai đơn vị ở chữ số thập phân thứ tư. Newton và sau này Fraunhofer đã đo chiết suất theo cách này. Họ cũng thấy chiết suất của thủy tinh với ánh sáng lam lớn hơn một chút so với ánh sáng đỏ. Vì vậy lăng kính làm lệch ánh sáng lam nhiều hơn ánh sáng đỏ, và nó tách ánh sáng trắng thành các màu. Chương 13 giải thích vì sao, và Chương 12 so sánh lăng kính với cách tử.
+Cực tiểu có ích trong phòng thí nghiệm. Tại cực tiểu, đường cong nằm ngang, nên sai số nhỏ của góc tới không làm góc lệch thay đổi. Nhờ đó nó là cách tốt nhất để đo chiết suất. Máy quang phổ xoay lăng kính cho tới khi ảnh của khe dừng lại rồi quay ngược. Khi đó máy đọc $\delta_\mathrm{m}$ chính xác tới một phút cung. Với lăng kính của @ex:rfr-prism-60, một phút cung làm $n$ thay đổi $1{,}9 \times 10^{-4}$. Vì thế chiết suất được xác định tới khoảng hai đơn vị ở chữ số thập phân thứ tư. Newton và sau này Fraunhofer đã đo chiết suất theo cách này. Họ cũng thấy chiết suất của thủy tinh với ánh sáng lam lớn hơn một chút so với ánh sáng đỏ. Vì vậy lăng kính làm lệch ánh sáng lam nhiều hơn ánh sáng đỏ, và nó tách ánh sáng trắng thành các màu. Chương 13 giải thích vì sao, và Chương 12 so sánh lăng kính với cách tử.
 
 ::: check chk:rfr-plates-prisms
 1. Đồng xu nằm ở đáy cốc nước sâu \qty{12}{cm}. Nhìn thẳng từ trên xuống, nó có vẻ sâu bao nhiêu?

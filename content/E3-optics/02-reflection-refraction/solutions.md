@@ -44,6 +44,28 @@ title: Solutions
 5. The curve of the deviation is flat at its minimum. So a small error in the angle of incidence does not change the deviation that you read.
 :::
 
+::: answer chk:rfr-tir
+1. $\sin\theta_\mathrm{c} = 1.333/1.52 = 0.8770$, so $\theta_\mathrm{c} = 61.3^\circ$.
+2. No. From air into water $n_2/n_1 = 1.333$ is larger than 1, and no angle has this sine. The ray always enters the water and bends towards the normal.
+3. $3.0 \times \tan 48.6^\circ = 3.0 \times 1.134 = \qty{3.4}{m}$.
+4. The ray meets the long face at $45^\circ$. It is totally reflected only if $45^\circ > \theta_\mathrm{c}$, so $\sin 45^\circ > 1/n$ and $n > 1/0.7071 = 1.414$.
+5. The critical angle of glass is $41.1^\circ$, and the ray meets the back face at $40^\circ$, inside it. So most of the light leaves through the back instead of coming out of the top.
+:::
+
+::: answer chk:rfr-fibres
+1. The cladding keeps the reflecting surface inside the glass, where dirt, water and scratches cannot reach it. Total internal reflection happens only towards a lower index, so $n_2 < n_1$.
+2. $\mathrm{NA} = \sqrt{1.50^2 - 1.48^2} = \sqrt{0.0596} = 0.244$, so $\theta_\mathrm{a} = 14.1^\circ$.
+3. The spread grows with the length: $2.0 \times \qty{67.6}{ns} = \qty{135}{ns}$.
+4. $10^{-2.5} = 0.0032$, or 0.32 percent.
+5. The rays that go far from the axis have longer paths, but they go through glass of lower index, where light is faster. So all the rays arrive at almost the same time.
+:::
+
+::: answer chk:rfr-tank-lab
+1. The sines lie on a straight line through the origin with the slope $1/n$, by @eq:rfr-lab-line. The angles lie on a curve, which is harder to fit and to test.
+2. At $\theta_1 = 10^\circ$ the angle $\theta_2 = 7.5^\circ$ is small, so a reading error of $0.5^\circ$ is a large part of it. It changes the ratio of the sines by about 0.08.
+3. $\sin\theta_2 = 0.7506 \times 0.7071 = 0.5308$, so $\theta_2 = 32.1^\circ$.
+:::
+
 ## Exercises
 
 ::: solution exr:rfr-mirror-walk
@@ -150,4 +172,78 @@ Choose the axes along the normals of the mirrors. A reflection changes the sign 
 
 ::: hint exr:rfr-prism-index
 Compute $n$ again with $\delta_\mathrm{m}$ larger by $0.1^\circ$, and then with $A$ larger by $0.1^\circ$.
+:::
+
+::: solution exr:rfr-critical-angles
+(a) $\sin\theta_\mathrm{c} = 1/1.31 = 0.763$, so $\theta_\mathrm{c} = 49.8^\circ$.
+
+(b) $\sin\theta_\mathrm{c} = 1.333/1.52 = 0.877$, so $\theta_\mathrm{c} = 61.3^\circ$.
+
+(c) $\sin\theta_\mathrm{c} = 1.333/2.42 = 0.551$, so $\theta_\mathrm{c} = 33.4^\circ$.
+
+(d) Under water the critical angle of the diamond grows from $24.4^\circ$ to $33.4^\circ$. More of the rays inside the stone meet a back face within the critical angle. They leave through the back and not through the top.
+:::
+
+::: solution exr:rfr-pool-lamp
+(a) The light leaves only where it meets the surface within $\theta_\mathrm{c} = 48.6^\circ$ of the vertical. So the radius is $2.0 \times \tan 48.6^\circ = \qty{2.27}{m}$.
+
+(b) The mat must cover the whole circle, so its diameter is at least \qty{4.5}{m}.
+
+(c) $3.0 \times \tan 48.6^\circ = \qty{3.40}{m}$. The radius grows in proportion to the depth.
+
+(d) The two figures show the same rays with their directions reversed. The rays from the lamp that leave the water are the rays from the air that reach the lamp. Both fill a cone of half-angle $\theta_\mathrm{c}$, so both circles have the radius $h\tan\theta_\mathrm{c}$.
+:::
+
+::: solution exr:rfr-prism-water
+(a) The beam meets the long face at $45^\circ$, and the critical angle of glass in air is $41.1^\circ$. Since $45^\circ > 41.1^\circ$, the beam is totally reflected.
+
+(b) Against water $\sin\theta_\mathrm{c} = 1.333/1.52 = 0.877$, so $\theta_\mathrm{c} = 61.3^\circ$. The beam meets the face at $45^\circ$, within this angle, so light goes on into the water at $\theta_2$ with $1.333\sin\theta_2 = 1.52\sin 45^\circ$. Then $\sin\theta_2 = 0.806$, and $\theta_2 = 53.7^\circ$.
+
+(c) The beam is totally reflected only while $\sin 45^\circ > n/1.52$, that is, $n < 1.52 \times 0.7071 = 1.075$. Any liquid with $n > 1.075$ lets light out. Water, oil and the skin all do.
+
+(d) The ridges of the skin touch the glass, and there light leaves the prism, so the reflected beam is dark. Between the ridges a thin layer of air remains, and the beam is totally reflected and bright. The pattern of the ridges appears in the reflected beam.
+:::
+
+::: solution exr:rfr-bent-jet
+(a) At the start the ray is perpendicular to the radius from $O$, so its line passes $O$ at the distance $r_0$. It meets the outer surface at the distance $R + a$ from $O$. The normal there points to $O$. In the right triangle with the hypotenuse $R + a$ and the side $r_0$, the angle at the point of meeting is $\theta$, with $\sin\theta = r_0/(R + a)$.
+
+(b) The ray with the smallest $r_0$, at the inner surface, where $r_0 = R - a$. It meets the outer surface at the smallest angle.
+
+(c) All the rays are totally reflected if the worst one is: $(R - a)/(R + a) \ge 1/n$. Then $n(R - a) \ge R + a$, so $R(n - 1) \ge a(n + 1)$, and $R/a \ge (n + 1)/(n - 1)$. Each later meeting with the outer surface repeats the first one at the same angle. The reason is that the reflected ray passes $O$ at the same least distance $r_0$.
+
+(d) For water, $(n + 1)/(n - 1) = 2.333/0.333 = 7.0$, and with $a = \qty{2.0}{mm}$, $R \ge \qty{14}{mm}$. For glass, $2.52/0.52 = 4.85$, so $R \ge \qty{9.7}{mm}$.
+:::
+
+::: hint exr:rfr-bent-jet
+Draw the line from $O$ to the point where the ray meets the outer surface, and the line from $O$ perpendicular to the ray. The ray stays at the same least distance from $O$ after each reflection.
+:::
+
+::: solution exr:rfr-plastic-fibre
+(a) $\mathrm{NA} = \sqrt{1.49^2 - 1.40^2} = \sqrt{0.2601} = 0.510$, so $\theta_\mathrm{a} = 30.7^\circ$.
+
+(b) In water the ray at the end obeys $1.333\sin\theta = n_1\sin\theta'$, so $\sin\theta_\mathrm{a} = 0.510/1.333 = 0.383$ and $\theta_\mathrm{a} = 22.5^\circ$.
+
+(c) By @eq:rfr-pulse-spread, $\Delta t = 50 \times 1.49 \times 0.09/(1.40 \times 2.998 \times 10^8)\ \mathrm{s} = \qty{16.0}{ns}$. The pulses must be at least \qty{16}{ns} apart, so the fibre carries about $6 \times 10^7$ pulses in each second.
+
+(d) The glass fibre spreads a pulse by \qty{67.6}{ns} in \qty{1000}{m}, so by \qty{3.4}{ns} in \qty{50}{m}, almost five times less. A large numerical aperture comes from a large difference of the indices. It lets in steep rays, whose paths are much longer than the axis.
+:::
+
+::: solution exr:rfr-fibre-loss
+(a) $80 \times 0.20 + 2 \times 0.5 = 16 + 1 = 17\ \mathrm{dB}$.
+
+(b) $10^{-1.7} = 0.020$, or 2.0 percent.
+
+(c) $\qty{2.0}{mW} \times 0.020 = \qty{40}{\micro W}$, forty times what the receiver needs. The link works.
+
+(d) The ratio $\qty{2.0}{mW}/\qty{1.0}{\micro W} = 2000$ allows $10\log_{10}2000 = 33\ \mathrm{dB}$. Without the 1 dB of the connectors, 32 dB remain for the fibre, or $32/0.20 = \qty{160}{km}$.
+:::
+
+::: solution exr:rfr-lab-data
+(a) The mean of the ratios is 1.3309, their standard deviation is 0.0064, and the standard error of the mean is $0.0064/\sqrt{8} = 0.0023$.
+
+(b) At $10^\circ$, $\sin 10^\circ/\sin 8.0^\circ = 1.248$ instead of 1.330, a change of 0.08. At $80^\circ$, $\sin 80^\circ/\sin 48.5^\circ = 1.315$ instead of 1.325, a change of 0.010.
+
+(c) The rows have different errors, and the plain mean gives each the same weight. The rows at small angles have the largest errors, and the slope of the line gives them less weight, because their sines are small. In these readings the two agree within the errors, $1.3309 \pm 0.0023$ and $1.3323 \pm 0.0023$, but the fit is the safer method.
+
+(d) $\theta_\mathrm{c} = \arcsin 0.7506 = 48.6^\circ$. The reading, $48.5^\circ \pm 0.5^\circ$, agrees with it.
 :::

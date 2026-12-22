@@ -351,6 +351,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle between the velocity of a star and the line of sight
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the angle of a ray at the end of a fibre, from the axis'
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the angle of a diffracted beam from the straight beam
@@ -1114,6 +1117,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the length of a fibre'
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the distance from the screen to the wall'
@@ -2520,6 +2526,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the height of an object; the Planck constant'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the depth of the eye under water'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the distance of the centre of mass from the contact line
@@ -3087,6 +3096,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'a light time or a round-trip time'
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the spread of a pulse in a fibre'
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the difference of the arrival times of two photons'
@@ -4112,6 +4124,10 @@ symbols:
     macro: 'P_\mathrm{out}'
     meaning: the probability that light which enters a hole comes out again
     volume: Q1
+    local:
+      # E3 chapter 2, Reflection and refraction
+      - scope: E3/02-reflection-refraction
+        meaning: 'the power that leaves a fibre'
   - latex: '\lambda_\mathrm{max}'
     macro: '\lambda_\mathrm{max}'
     meaning: 'the wavelength of the peak of $B_\lambda$'
@@ -5033,6 +5049,27 @@ symbols:
   - latex: '\delta_\mathrm{m}'
     macro: '\delta_\mathrm{m}'
     meaning: 'the angle of minimum deviation of a prism'
+    volume: E3
+  # E3 Optics, chapter 2
+  - latex: '\theta_\mathrm{c}'
+    macro: '\theta_\mathrm{c}'
+    meaning: 'the critical angle'
+    volume: E3
+  - latex: '\theta'''
+    macro: '\theta'''
+    meaning: 'the angle of the ray in the core, from the axis'
+    volume: E3
+  - latex: '\theta_\mathrm{a}'
+    macro: '\theta_\mathrm{a}'
+    meaning: 'the acceptance angle of a fibre'
+    volume: E3
+  - latex: '\mathrm{NA}'
+    macro: '\mathrm{NA}'
+    meaning: 'the numerical aperture of a fibre'
+    volume: E3
+  - latex: 'P_\mathrm{in}'
+    macro: 'P_\mathrm{in}'
+    meaning: 'the power that enters a fibre'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
