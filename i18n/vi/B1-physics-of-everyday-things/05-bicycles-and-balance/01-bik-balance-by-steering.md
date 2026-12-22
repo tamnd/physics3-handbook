@@ -1,7 +1,7 @@
 ---
 title: Giữ thăng bằng bằng cách lái
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/01-bik-balance-by-steering.md
-source_hash: "37f1196f"
+source_hash: "2906765d"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ trong đó dạng thứ hai đúng khi $\phi_1$ lớn gấp nhiều lần $\phi_
 
 Mô hình có bốn điều kiện. Góc nghiêng nhỏ, khối lượng tập trung tại một điểm, xe đứng yên với tay lái thẳng, và lốp không trượt. Điều kiện đầu tiên lỏng hơn ta tưởng, vì góc nghiêng không cần thật nhỏ. Ở $30°$, $\sin\phi$ bằng 0,500 còn $\phi$ bằng 0,524 rad, chênh nhau chưa tới 5 phần trăm.
 
-@eq:bik-fall-time có một điều bất ngờ. Thời gian đổ chỉ phụ thuộc vào góc ban đầu qua hàm lôgarit. Xe bắt đầu gần phương thẳng đứng hơn mười lần chỉ đổ chậm hơn $T_\mathrm{f}\ln 10 = 2{,}3\,T_\mathrm{f}$. Khi góc nghiêng đã gấp vài lần $\phi_0$, cứ sau mỗi khoảng $T_\mathrm{f}$ nó lại tăng $\mathrm{e}$ lần. Góc nghiêng nhỏ chẳng mấy chốc thành góc nghiêng lớn. Không thể nhờ may mắn mà giữ xe đứng yên thẳng đứng được.
+@eq:bik-fall-time có một điều bất ngờ. Thời gian đổ chỉ phụ thuộc vào góc ban đầu qua hàm lôgarit. Xe bắt đầu gần phương thẳng đứng hơn mười lần chỉ đổ chậm hơn $T_\mathrm{f}\ln 10 = 2{,}3\,T_\mathrm{f}$. Khi góc nghiêng đã gấp vài lần $\phi_0$, cứ sau mỗi khoảng $T_\mathrm{f}$ nó lại tăng $\mathrm{e}$ lần. Góc nghiêng nhỏ chẳng mấy chốc thành góc nghiêng lớn (@fig:bik-fall-time). Không thể nhờ may mắn mà giữ xe đứng yên thẳng đứng được.
 
 ::: example ex:bik-fall (Cú đổ từ góc nghiêng 5°)
 Một người ngồi yên trên xe ở đèn đỏ, chân đặt trên bàn đạp. Khối tâm của người và xe cao $h = \qty{1.1}{m}$ so với mặt đất, đây là giá trị mô hình. Xe nghiêng $5°$. Mất bao lâu thì xe nghiêng tới $30°$, lúc người đi xe không còn cứu được nữa? Nếu bắt đầu từ $1°$ thì mất bao lâu?
@@ -75,7 +75,7 @@ $$ h\,\ddot\phi = \const{g}\phi - \frac{v^2}{w}\,\delta . $$ {#eq:bik-steer-lean
 
 @eq:bik-steer-lean nói gì với người đi xe? Số hạng thứ nhất là cú đổ của xe đứng yên. Số hạng thứ hai là công cụ của người đi xe. Lái về phía xe đang nghiêng, tức $\delta > 0$ khi $\phi > 0$, sẽ làm cú đổ chậm lại hoặc đảo chiều. Góc lái giữ góc nghiêng $\phi$ không đổi, ứng với $\ddot\phi = 0$, là
 $$ \delta = \frac{\const{g}w\phi}{v^2} . $$
-Lấy chiều dài cơ sở $w = \qty{1.0}{m}$, là giá trị mô hình, và góc nghiêng $5° = \qty{0.0873}{rad}$. Ở $\qty{2.0}{m/s}$, bằng tốc độ dắt xe đi bộ chậm, góc lái là $\const{g} \times \qty{1.0}{m} \times 0{,}0873/(\qty{2.0}{m/s})^2 = \qty{0.214}{rad}$, tức $12{,}3°$. Ở $\qty{20}{km/h}$, tức $\qty{5.56}{m/s}$, góc lái chỉ còn $\qty{0.0278}{rad}$, tức $1{,}59°$. Xe chạy nhanh chỉ cần xoay tay lái chút ít để đứng vững, còn xe chạy chậm phải xoay nhiều. Ở $v = 0$ thì lái kiểu gì cũng vô ích. Vì thế xe đứng yên thì đổ, còn xe đang chạy thì không nhất thiết đổ.
+Lấy chiều dài cơ sở $w = \qty{1.0}{m}$, là giá trị mô hình, và góc nghiêng $5° = \qty{0.0873}{rad}$. Ở $\qty{2.0}{m/s}$, bằng tốc độ dắt xe đi bộ chậm, góc lái là $\const{g} \times \qty{1.0}{m} \times 0{,}0873/(\qty{2.0}{m/s})^2 = \qty{0.214}{rad}$, tức $12{,}3°$. Ở $\qty{20}{km/h}$, tức $\qty{5.56}{m/s}$, góc lái chỉ còn $\qty{0.0277}{rad}$, tức $1{,}59°$. Xe chạy nhanh chỉ cần xoay tay lái chút ít để đứng vững, còn xe chạy chậm phải xoay nhiều. Ở $v = 0$ thì lái kiểu gì cũng vô ích. Vì thế xe đứng yên thì đổ, còn xe đang chạy thì không nhất thiết đổ.
 
 Muốn đưa xe về thẳng đứng, người đi xe lái nhiều hơn mức này một chút để số hạng thứ hai thắng. Khi đó xe vừa dựng lên vừa rẽ nhẹ về phía nghiêng. Người đi xe chỉnh nhỏ như vậy liên tục, phần lớn mà không hề biết.
 
