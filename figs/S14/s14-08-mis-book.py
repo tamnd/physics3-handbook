@@ -12,7 +12,7 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 K = 0.03          # the length of the arrow of 1 N
-YB = 0.9          # the height of the middle of the box of the forces
+YB = 0.6          # the height of the middle of the box of the forces
 assert BOOK == [(10.0, 0.0, 10.0), (10.0, 15.0, 25.0), (10.0, 0.0, 0.0)]
 
 ALT = ("Three panels. Each shows a scene at the top and the forces on the book under it, drawn on a small box. "
@@ -33,24 +33,25 @@ def forces(c, w, h, t):
     """The forces on the book drawn on a small box: the weight w, the push of the hand h, the push of the table t."""
     c.rounded_rect(-0.14, YB - 0.05, 0.14, YB + 0.05, 0.01, color="ink", width=style.CTRL, fill="muted!45")
     ph.force(c, (-0.07, YB - 0.05), (0.0, -K * w), kind="weight")
-    c.text((-0.07, YB - 0.05 - K * w), "weight", pos="below", gap=2, color="series1")
+    c.text((-0.07, YB - 0.05 - K * w / 2), "weight", pos="left", gap=3, color="series1")
     if h:
         ph.force(c, (0.07, YB - 0.05), (0.0, -K * h), kind="push")
-        c.text((0.07, YB - 0.05 - K * h), "push of the hand", pos="below right", gap=2)
+        c.text((0.07, YB - 0.05 - K * h / 2), "push of the hand", pos="right", gap=3)
     if t:
         ph.force(c, (0.0, YB + 0.05), (0.0, K * t), kind="normal")
-        c.text((0.0, YB + 0.05 + K * t), "push of the table", pos="above", gap=2, color="series3")
+        c.text((0.0, YB + 0.05 + K * t / 2), "push of the table", pos="right", gap=3, color="series3")
 
 
 @figure("s14-08-mis-book", panels=3, size=(5.3, 3.4), share=True, alt=ALT)
 def mis_book(a, b, c):
-    top = 2.0
+    top = 2.1
+    for p in (a, b, c):
+        p.view(-0.95, 1.0, 0.0, 2.7)              # one window for the three panels
     for p in (a, b):
         table(p, -0.35, 0.35, top, leg=0.3)
         book(p, -0.2, top, w=0.4, h=0.1)
     hand(b, 0.0, top + 0.1)
     table(c, 0.15, 0.85, top, leg=0.3)
     book(c, -0.35, top - 0.2, w=0.4, h=0.1)
-    c.path([(-0.15, top - 0.25), (-0.15, top - 0.4)], color="ink", width=style.CTRL, arrow="->")
     for p, (w, h, t) in zip((a, b, c), BOOK):
         forces(p, w, h, t)
