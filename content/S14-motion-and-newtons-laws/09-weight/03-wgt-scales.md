@@ -16,7 +16,7 @@ A person stands at rest on a bathroom scale. In the middle, the forces on the pe
 
 When you stand still on a level scale, only two forces act on you: your weight and the normal force of the scale. The net force is zero, so the normal force equals your weight. The scale then measures your weight. For a person of \qty{60.0}{kg} this is $\qty{60.0}{kg} \times \const{g} = \qty{588.6}{N}$.
 
-The display shows kilograms, not newtons. The maker of the scale divides the push by \qty{9.81}{N/kg} and shows the result. This gives your mass, but only when the push equals your weight and $g$ is \qty{9.81}{N/kg}.
+The display shows kilograms, not newtons. The scale divides the push by \qty{9.81}{N/kg}, as its maker set it up, and shows the result. This gives your mass, but only when the push equals your weight and $g$ is \qty{9.81}{N/kg}.
 
 ## Apparent weight
 

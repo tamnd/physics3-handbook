@@ -70,7 +70,7 @@ Chương 4 nói rằng $g$ bằng \qty{9.780}{m/s^2} ở xích đạo và \qty{9
 - Trái Đất tự quay. Ở xích đạo, mặt đất mang bạn đi một vòng tròn mỗi ngày, với tốc độ khoảng \qty{465}{m/s}. Vật chuyển động trên đường tròn cần hợp lực hướng vào tâm đường tròn. Một phần lực hút của Trái Đất dùng vào việc này, nên phần còn lại ép bạn xuống mặt đất nhỏ hơn. Ở hai cực, bạn chỉ quay tại chỗ. Sự tự quay giải thích khoảng \qty{0.034}{m/s^2} của độ chênh lệch.
 - Trái Đất không phải quả cầu hoàn hảo. Sự tự quay đã làm nó dẹt hơn ở hai cực. Mỗi cực gần tâm hơn xích đạo khoảng \qty{21}{km}, nên lực hút ở đó mạnh hơn một chút.
 
-Các nhà khoa học đo đạc Trái Đất mô tả hình dạng và lực hút của nó bằng một mô hình trơn, Hệ trắc địa thế giới 1984 (WGS 84). Đây là mô hình làm nền cho GPS. Công thức của mô hình cho $g$ trên bề mặt mô hình ở mỗi vĩ độ [@nima2000]. Công thức này tính cả hai lí do. @fig:wgt-g-latitude vẽ các giá trị của nó. Chuyển động tròn là một chủ đề của Tập M1 Cơ học, Chương 2.
+Các nhà trắc địa mô tả hình dạng và lực hút của Trái Đất bằng một mô hình trơn. Đó là Hệ trắc địa thế giới 1984 (WGS 84). Đây là mô hình làm nền cho GPS. Công thức của mô hình cho $g$ trên bề mặt mô hình ở mỗi vĩ độ [@nima2000]. Công thức này tính cả hai lí do. @fig:wgt-g-latitude vẽ các giá trị của nó. Chuyển động tròn là một chủ đề của Tập M1 Cơ học, Chương 2.
 
 ::: figure fig:wgt-g-latitude {fig=s14-09-g-latitude width=1}
 Gia tốc rơi tự do ở mực nước biển theo vĩ độ, theo mô hình Trái Đất WGS 84. Các chấm đánh dấu bốn nơi được nêu trong bài. Hãy nhìn $g$ thay đổi chậm thế nào ở gần xích đạo và ở gần cực.

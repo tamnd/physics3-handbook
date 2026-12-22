@@ -20,7 +20,7 @@ Người đứng yên trên cân sức khỏe. Ở giữa là các lực tác d�
 
 Khi bạn đứng yên trên cân nằm ngang, chỉ có hai lực tác dụng lên bạn: trọng lượng của bạn và phản lực pháp tuyến của cân. Hợp lực bằng không, nên phản lực pháp tuyến bằng trọng lượng của bạn. Khi đó cân đo trọng lượng của bạn. Với người \qty{60.0}{kg}, trọng lượng là $\qty{60.0}{kg} \times \const{g} = \qty{588.6}{N}$.
 
-Màn hình hiện kilôgam, không hiện niutơn. Nhà sản xuất cân chia lực ép cho \qty{9.81}{N/kg} rồi hiện kết quả. Kết quả này là khối lượng của bạn, nhưng chỉ khi lực ép bằng trọng lượng của bạn và $g$ bằng \qty{9.81}{N/kg}.
+Màn hình hiện kilôgam, không hiện niutơn. Cân chia lực ép cho \qty{9.81}{N/kg} theo cách nhà sản xuất cài đặt, rồi hiện kết quả. Kết quả này là khối lượng của bạn, nhưng chỉ khi lực ép bằng trọng lượng của bạn và $g$ bằng \qty{9.81}{N/kg}.
 
 ## Trọng lượng biểu kiến
 
