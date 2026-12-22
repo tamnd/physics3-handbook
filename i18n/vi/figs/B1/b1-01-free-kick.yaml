@@ -1,0 +1,10 @@
+# The labels of figs/B1/b1-01-free-kick.py in Vietnamese.
+'wall': 'hàng rào'
+'bar': 'xà ngang'
+'goal line': 'vạch cầu môn'
+'$\text{air}$': '$\text{có không khí}$'
+'$\text{no air}$': '$\text{không có không khí}$'
+'(a)~side view': '(a)~nhìn từ bên'
+'(b)~top view': '(b)~nhìn từ trên'
+? 'Two graphs of a free kick. The left graph is a side view: the height in metres, from 0 to 4, against the distance in metres, from 0 to 27. A wall 2 metres high stands at 9.15 metres and a goal with its bar at 2.44 metres stands at 25 metres. A solid curve, with air, rises over the wall and dips to about 1.6 metres at the goal. A dashed curve, with no air, passes over the wall and over the bar at about 3.2 metres. The right graph is a top view: the sideways shift in metres, from 0 to 5, against the same distance. The solid curve bends to about 4.4 metres at the goal line; the dashed curve stays at zero.'
+: 'Hai đồ thị của một cú sút phạt. Đồ thị bên trái là hình nhìn từ bên: độ cao tính bằng mét, từ 0 tới 4, theo quãng đường tính bằng mét, từ 0 tới 27. Một hàng rào cao 2 mét đứng ở 9,15 mét và một khung thành với xà ngang ở độ cao 2,44 mét đứng ở 25 mét. Một đường liền nét, có không khí, đi lên qua hàng rào và hạ xuống khoảng 1,6 mét ở khung thành. Một đường nét đứt, không có không khí, đi qua hàng rào và đi trên xà ngang ở khoảng 3,2 mét. Đồ thị bên phải là hình nhìn từ trên: độ lệch ngang tính bằng mét, từ 0 tới 5, theo cùng quãng đường. Đường liền nét cong tới khoảng 4,4 mét ở vạch cầu môn; đường nét đứt giữ ở không.'
