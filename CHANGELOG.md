@@ -7,6 +7,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - F3 chapter 13, "Second-order linear equations", part 1 (en, vi) (#660): the opening and four sections on the characteristic equation with real, double and complex roots, the damped oscillator and the RLC circuit as the same equation, the driven oscillator with its transient and its steady state by the complex amplitude, and resonance curves with their width and $Q$; 15 exercises with answers and solutions, the summary and notes, 17 figures with four moving figures (`root-locus`, `driven-start`, `resonance-curve`, `tuner`), and the plan of the chapter with the RLC lab in place of the building record.
+- F3 chapter 13, "Second-order linear equations", part 2 (en, vi) (#661), which completes the chapter: superposition and the limits of linearity, the home lab `lab:sod-rc-rlc` (an RC step and an RLC ring read by an Arduino, with simulated readings and a safety box), six misconceptions, two new exercises, the figures `f3-13-two-drives`, `f3-13-lab-setup` and `f3-13-lab-fits`, and the budget of 30 pages from the draft build.
 
 ## [0.1.9] - 2026-12-22
 

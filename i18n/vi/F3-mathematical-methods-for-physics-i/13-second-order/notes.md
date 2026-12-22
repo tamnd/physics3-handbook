@@ -18,7 +18,7 @@ Phương trình của chương này trở lại ở bất cứ đâu một hệ 
 
 ## Dữ liệu
 
-Chương này không dùng bộ dữ liệu nào. Chương này từng dự định dùng một bản ghi của một tòa nhà cao tầng lắc lư sau một trận động đất, nhưng không có bản ghi chuyển động mạnh công khai nào tải về được mà không cần đăng kí lại cho một sự tắt dần tự do rõ ràng.
+Chương này không dùng bộ dữ liệu nào. Các số đọc của @lab:sod-rc-rlc là mô phỏng: một chương trình tính các điện áp chính xác của hai mạch với các giá trị linh kiện nằm trong dung sai của chúng, được nêu trong bài thực hành, cộng thêm một nhiễu nửa đơn vị đếm và làm tròn tới một đơn vị đếm nguyên, như bộ chuyển đổi của Arduino làm. Các phép khớp xử lí chúng như một người đọc sẽ xử lí một lần đo thật, và một người đọc tự lắp mạch có thể đặt các số đọc thật vào chỗ của chúng. Chương này từng dự định dùng một bản ghi của một tòa nhà cao tầng lắc lư sau một trận động đất, nhưng không có bản ghi chuyển động mạnh công khai nào tải về được mà không cần đăng kí lại cho một sự tắt dần tự do rõ ràng.
 
 ## Các sách khác
 
