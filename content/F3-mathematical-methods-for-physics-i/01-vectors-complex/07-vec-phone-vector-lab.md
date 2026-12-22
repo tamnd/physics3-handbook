@@ -2,14 +2,14 @@
 title: "Lab: the phone as a vector meter"
 ---
 
-The accelerometer of a phone gives three numbers, the components of one vector in the axes of the phone (@sec:vec-dot-product). At rest, the vector is the push of the support per unit mass, $-\mathbf{g}$, of length $g$ and pointing up. This lab uses that vector to test two ideas of the chapter. First, the length of a vector does not depend on the axes: in every position of the phone, $\sqrt{a_x^2 + a_y^2 + a_z^2}$ must give the same $g$. Second, the dot product gives the angle between two directions: the angle between two readings must equal the angle through which you tilted the phone, as a protractor measures it (@fig:vec-lab-setup). The lab also tests the phone. A real accelerometer has a small offset and a small error of scale on each axis, and the lengths show them.
+The accelerometer of a phone gives three numbers, the components of one vector in the axes of the phone (@sec:vec-dot-product). At rest, the vector is the push of the support per unit mass, $-\mathbf{g}$, of length $g$ and pointing up. This lab uses that vector to test two ideas of the chapter. First, the length of a vector does not depend on the axes: in every position of the phone, $\sqrt{a_x^2 + a_y^2 + a_z^2}$ must give the same $g$. Second, the dot product gives the angle between two directions. The angle between two readings must equal the angle through which you tilted the phone, as a protractor measures it (@fig:vec-lab-setup). The lab also tests the phone. A real accelerometer has a small offset and a small error of scale on each axis, and the lengths show them.
 
 ::: figure fig:vec-lab-setup {fig=f3-01-lab-setup width=1}
 The five positions of the phone, seen from the side. P1: flat, screen up. P2: on its left edge. P3: on its bottom edge, screen to you. P4 and P5: on its bottom edge, leaning back on a book at the angle $\alpha$ from the table, near $30^\circ$ and near $60^\circ$. A protractor measures $\alpha$. The arrow in each drawing is the reading, which always points up.
 :::
 
 ::: lab lab:vec-phone-vectors (The phone as a vector meter) {kind=home kit=phone}
-*Goal.* Read the vector $-\mathbf{g}$ with the accelerometer of a phone in five positions. Check that its length is the same in each position to 1 percent, and that the angle between two positions from @eq:vec-angle agrees with a protractor to about $1^\circ$.
+*Goal.* Read the vector $-\mathbf{g}$ with the accelerometer of a phone in five positions. Check that its length is the same in each position to 1 percent. Check also that the angle between two positions from @eq:vec-angle agrees with a protractor to about $1^\circ$.
 
 *Kit.* A phone with the free app phyphox [@staacks2018]. A protractor. A firm, level table. A thick book and a second book or a box as a stop, to hold the phone at a tilt. A small spirit level helps, but a glass of water serves: its surface is level.
 
@@ -30,7 +30,7 @@ Work on a table with a soft cloth near the edge, so that the phone does not fall
 
 ## The analysis
 
-*Simulated readings.* The readings of this section are simulated readings, not a measurement. They were computed for $g = \const{g}$ with a phone that has an offset of a few hundredths of $\mathrm{m/s^2}$ and an error of scale of a few tenths of a percent on each axis, as real phones have. Make your own runs and use your own numbers.
+*Simulated readings.* The readings of this section are simulated readings, not a measurement. They were computed for $g = \const{g}$ and for a phone with small errors, as real phones have. Each axis has an offset of a few hundredths of $\mathrm{m/s^2}$ and an error of scale of a few tenths of a percent. Make your own runs and use your own numbers.
 
 The five simulated readings, each the mean of \qty{10}{s} of data, are these:
 
