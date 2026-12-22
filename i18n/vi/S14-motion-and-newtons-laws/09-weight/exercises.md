@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/09-weight/exercises.md
-source_hash: "9a351b50"
+source_hash: "2905597c"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Ba quyển sách nằm yên thành một chồng trên bàn, @fig:wgt-exr-book-s
 :::
 
 ::: figure fig:wgt-exr-book-stack {fig=s14-09-exr-book-stack width=0.9}
-Ba quyển sách xếp chồng trên bàn (bịa ra, @exr:wgt-book-stack). (a) Không có lực nào khác. (b) Bàn tay ấn xuống quyển trên cùng. Hãy tự vẽ các lực lên mỗi quyển sách.
+Ba quyển sách xếp chồng trên bàn (tình huống giả định, @exr:wgt-book-stack). (a) Không có lực nào khác. (b) Bàn tay ấn xuống quyển trên cùng. Hãy tự vẽ các lực lên mỗi quyển sách.
 :::
 
 ::: exercise exr:wgt-wall (Quyển sách ép vào tường) {level=2 kind=context}
@@ -44,7 +44,7 @@ Học sinh ép quyển sách khối lượng \qty{0.60}{kg} áp phẳng vào tư
 :::
 
 ::: figure fig:wgt-exr-wall {fig=s14-09-exr-wall width=0.9}
-Bàn tay ép quyển sách áp phẳng vào tường (bịa ra, @exr:wgt-wall). Hình chỉ vẽ lực đẩy của bàn tay. Hãy nhìn hướng của lực đẩy, và nghĩ xem tường đẩy lại theo hướng nào.
+Bàn tay ép quyển sách áp phẳng vào tường (tình huống giả định, @exr:wgt-wall). Hình chỉ vẽ lực đẩy của bàn tay. Hãy nhìn hướng của lực đẩy, và nghĩ xem tường đẩy lại theo hướng nào.
 :::
 
 ## Cân
@@ -54,7 +54,7 @@ Người phụ nữ đứng yên, mỗi bàn chân trên một trong hai cái c�
 :::
 
 ::: figure fig:wgt-exr-two-scales {fig=s14-09-exr-two-scales width=0.9}
-Người phụ nữ đặt mỗi bàn chân trên một trong hai cái cân sức khỏe (bịa ra, @exr:wgt-two-scales). Các màn hình được vẽ lớn phía trên cân. Hãy so sánh hai kết quả với khối lượng của cô.
+Người phụ nữ đặt mỗi bàn chân trên một trong hai cái cân sức khỏe (tình huống giả định, @exr:wgt-two-scales). Các màn hình được vẽ lớn phía trên cân. Hãy so sánh hai kết quả với khối lượng của cô.
 :::
 
 ::: exercise exr:wgt-shelf (Đẩy lên kệ, kéo thanh ngang) {level=2 kind=computation}
@@ -62,7 +62,7 @@ Bạn gái khối lượng \qty{48.0}{kg} đứng yên trên cân sức khỏe. 
 :::
 
 ::: figure fig:wgt-exr-shelf {fig=s14-09-exr-shelf width=1}
-Bạn gái trên cân sức khỏe (bịa ra, @exr:wgt-shelf). (a) Bạn đẩy lên cái kệ cố định. (b) Bạn kéo xuống thanh ngang cố định. Hình chỉ vẽ các lực của bàn tay. Hãy nhìn hướng của mỗi lực, và tìm lực cùng cặp với nó tác dụng lên bạn.
+Bạn gái trên cân sức khỏe (tình huống giả định, @exr:wgt-shelf). (a) Bạn đẩy lên cái kệ cố định. (b) Bạn kéo xuống thanh ngang cố định. Hình chỉ vẽ các lực của bàn tay. Hãy nhìn hướng của mỗi lực, và tìm lực cùng cặp với nó tác dụng lên bạn.
 :::
 
 ::: exercise exr:wgt-knee-bend (Khuỵu gối nhanh trên cân) {level=3 kind=estimation}
@@ -76,7 +76,7 @@ Hành khách đứng trên cân trong thang máy. @fig:wgt-exr-lift-graph cho s�
 :::
 
 ::: figure fig:wgt-exr-lift-graph {fig=s14-09-exr-lift-graph width=1}
-Số chỉ của cân dưới chân hành khách trong một chuyến đi của thang máy (bịa ra, @exr:wgt-lift-graph). Thang máy đứng yên trước \qty{2.0}{s} và sau \qty{14.1}{s}. Hãy so sánh mỗi bậc với số chỉ lúc đứng yên.
+Số chỉ của cân dưới chân hành khách trong một chuyến đi của thang máy (tình huống giả định, @exr:wgt-lift-graph). Thang máy đứng yên trước \qty{2.0}{s} và sau \qty{14.1}{s}. Hãy so sánh mỗi bậc với số chỉ lúc đứng yên.
 :::
 
 ::: exercise exr:wgt-drop-tower (Tháp rơi ở hội chợ) {level=2 kind=computation}
@@ -84,15 +84,15 @@ Trong tháp rơi ở hội chợ, người chơi ngồi trên ghế rơi từ tr
 :::
 
 ::: figure fig:wgt-exr-drop-tower {fig=s14-09-exr-drop-tower width=0.9}
-Tháp rơi ở hội chợ (bịa ra, @exr:wgt-drop-tower). Ghế bắt đầu đứng yên trên đỉnh, rơi tự do, rồi phanh hãm nó dừng lại gần mặt đất. Hãy nhìn độ dài của mỗi phần chuyến đi.
+Tháp rơi ở hội chợ (tình huống giả định, @exr:wgt-drop-tower). Ghế bắt đầu đứng yên trên đỉnh, rơi tự do, rồi phanh hãm nó dừng lại gần mặt đất. Hãy nhìn độ dài của mỗi phần chuyến đi.
 :::
 
 ::: exercise exr:wgt-zero-g (Chuyến bay không có trọng lượng biểu kiến) {level=2 kind=context}
-Để huấn luyện nhà du hành vũ trụ, máy bay bay qua một cái bướu trên trời, @fig:wgt-exr-zero-g. Trên bướu, trong khoảng \qty{22}{s}, động cơ chỉ đẩy mạnh bằng lực cản của không khí. Vì vậy máy bay chuyển động như vật rơi tự do. Trước và sau bướu, máy bay kéo lên với gia tốc \qty{8.0}{m/s^2} hướng lên. Hành khách khối lượng \qty{70.0}{kg} đứng trên cân gắn chặt vào sàn. (a) Trên bướu, cân chỉ bao nhiêu? Những lực nào tác dụng lên hành khách ở đó? (b) Tìm số chỉ của cân trong lúc kéo lên, theo niutơn, theo kilôgam, và theo bội số của trọng lượng. (c) Trên bướu, máy bay đi lên trong nửa đầu thời gian và đi xuống trong nửa sau. Một học sinh nói rằng cân chỉ nhiều hơn khi đi lên. Hãy sửa lời học sinh. (d) Ở @ex:wgt-iss, trạm ở độ cao \qty{420}{km}, nơi $g = \qty{8.63}{m/s^2}$. Hành khách trên bướu giống nhà du hành vũ trụ trong trạm ở điểm nào? Khác ở điểm nào?
+Để huấn luyện nhà du hành vũ trụ, máy bay bay qua một cái bướu trên trời, @fig:wgt-exr-zero-g. Trên bướu, trong khoảng \qty{22}{s}, cánh không tạo lực nâng, và động cơ chỉ đẩy mạnh bằng lực cản của không khí. Vì vậy máy bay chuyển động như vật rơi tự do. Trước và sau bướu, máy bay kéo lên với gia tốc \qty{8.0}{m/s^2} hướng lên. Hành khách khối lượng \qty{70.0}{kg} đứng trên cân gắn chặt vào sàn. (a) Trên bướu, cân chỉ bao nhiêu? Những lực nào tác dụng lên hành khách ở đó? (b) Tìm số chỉ của cân trong lúc kéo lên, theo niutơn, theo kilôgam, và theo bội số của trọng lượng. (c) Trên bướu, máy bay đi lên trong nửa đầu thời gian và đi xuống trong nửa sau. Một học sinh nói rằng cân chỉ nhiều hơn khi đi lên. Hãy sửa lời học sinh. (d) Ở @ex:wgt-iss, trạm ở độ cao \qty{420}{km}, nơi $g = \qty{8.63}{m/s^2}$. Hành khách trên bướu giống nhà du hành vũ trụ trong trạm ở điểm nào? Khác ở điểm nào?
 :::
 
 ::: figure fig:wgt-exr-zero-g {fig=s14-09-exr-zero-g width=1}
-Đường bay của máy bay bay qua bướu để huấn luyện nhà du hành vũ trụ (bịa ra, @exr:wgt-zero-g). Máy bay kéo lên, bay qua bướu trong trạng thái rơi tự do, rồi lại kéo lên. Hãy nhìn xem gia tốc của máy bay hướng về đâu trong mỗi phần.
+Đường bay của máy bay bay qua bướu để huấn luyện nhà du hành vũ trụ (tình huống giả định, @exr:wgt-zero-g). Máy bay kéo lên, bay qua bướu trong trạng thái rơi tự do, rồi lại kéo lên. Hãy nhìn xem gia tốc của máy bay hướng về đâu trong mỗi phần.
 :::
 
 ::: exercise exr:wgt-moon-lift (Thang máy đánh lừa cái cân) {level=3 kind=derivation}

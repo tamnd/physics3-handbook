@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện thoại trong thang máy"
 source: content/S14-motion-and-newtons-laws/09-weight/05-wgt-lift-lab.md
-source_hash: "a74c52e4"
+source_hash: "c38413b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,9 +44,9 @@ Hãy viết dự đoán trước, trước mọi chuyến đi. Ở những lớp
 
 ## Kết quả
 
-Các số đọc trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy một bài thực hành loại này cho kết quả ra sao. Máy lấy một chuyến đi bịa ra, lên năm tầng, mỗi tầng \qty{3.2}{m}, tổng cộng \qty{16.0}{m}. Thang máy nhanh dần trơn tru tới tốc độ đều, chuyển động đều, rồi chậm dần trơn tru tới khi dừng. Máy cộng vào mỗi số đọc gia tốc độ lệch không \qty{0.03}{m/s^2} và độ phân tán khoảng \qty{0.05}{m/s^2}. Máy cộng vào mỗi số đọc áp suất độ phân tán khoảng \qty{1}{Pa}. Số đọc của chính bạn sẽ khác.
+Các số đọc trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy một bài thực hành loại này cho kết quả ra sao. Máy lấy một chuyến đi giả định, lên năm tầng, mỗi tầng \qty{3.2}{m}, tổng cộng \qty{16.0}{m}. Thang máy nhanh dần trơn tru tới tốc độ đều, chuyển động đều, rồi chậm dần trơn tru tới khi dừng. Máy cộng vào mỗi số đọc gia tốc độ lệch không \qty{0.03}{m/s^2} và độ phân tán khoảng \qty{0.05}{m/s^2}. Máy cộng vào mỗi số đọc áp suất độ phân tán khoảng \qty{1}{Pa}. Số đọc của chính bạn sẽ khác.
 
-@fig:wgt-lab-accel vẽ 500 số đọc gia tốc trong \qty{20}{s}. Thang máy đứng yên \qty{3}{s}. Sau đó các số đọc tăng trơn tru lên một đỉnh phẳng, rồi giảm về gần không. Trong khoảng \qty{7}{s}, chúng ở gần không trong khi thang máy chuyển động đều. Rồi chúng giảm xuống một đáy phẳng, và trở về gần không khi thang máy dừng. Các bậc của chuyến đi bịa ra ở @fig:wgt-lift-ride ở đây có cạnh bo tròn.
+@fig:wgt-lab-accel vẽ 500 số đọc gia tốc trong \qty{20}{s}. Thang máy đứng yên \qty{3}{s}. Sau đó các số đọc tăng trơn tru lên một đỉnh phẳng, rồi giảm về gần không. Trong khoảng \qty{7}{s}, chúng ở gần không trong khi thang máy chuyển động đều. Rồi chúng giảm xuống một đáy phẳng, và trở về gần không khi thang máy dừng. Các bậc của chuyến đi giả định ở @fig:wgt-lift-ride ở đây có cạnh bo tròn.
 
 ::: figure fig:wgt-lab-accel {fig=s14-09-lab-accel width=1}
 Gia tốc của thang máy đo bằng điện thoại, trong chuyến đi lên năm tầng (số đọc mô phỏng). Đường mảnh nối các số đọc. Mỗi đoạn thẳng đậm đánh dấu trung bình các số đọc trong một giai đoạn. Hãy so sánh các trung bình khi đứng yên với số không.
@@ -107,7 +107,7 @@ Có bốn hiệu ứng có thể làm mọi số đọc lệch theo cùng một 
 
 - Gia tốc kế có độ lệch không: nó chỉ \qty{0.02}{m/s^2} khi đứng yên. Độ lệch không cộng cùng một lượng vào mọi số đọc, nên hãy trừ trung bình khi đứng yên. Sau chuyến đi, trung bình khi đứng yên là \qty{0.03}{m/s^2}, nên độ lệch không được biết với sai số khoảng \qty{0.01}{m/s^2}.
 - Điện thoại không nằm phẳng chỉ đo được một phần của gia tốc. Ở góc nghiêng \qty{10}{\degree}, các số đọc nhỏ hơn khoảng 1,5 %. Hãy đặt điện thoại trên chỗ sàn phẳng.
-- Khối lượng riêng của không khí phụ thuộc vào nhiệt độ và lượng hơi nước trong không khí. Giá trị \qty{1.20}{kg/m^3} đúng cho không khí khô ở khoảng 20 °C. Ở 30 °C, không khí loãng hơn khoảng 3 %, và các độ cao lớn hơn khoảng 3 %.
+- Khối lượng riêng của không khí phụ thuộc vào nhiệt độ và lượng hơi nước trong không khí. Giá trị \qty{1.20}{kg/m^3} đúng cho không khí khô ở khoảng 20 °C. Ở 30 °C, không khí loãng hơn khoảng 3 %, và độ cao thật lớn hơn khoảng 3 % so với độ cao tính bằng \qty{1.20}{kg/m^3}.
 - phyphox đổi áp suất ra độ cao bằng công thức cho không khí của một ngày chuẩn, ở khoảng 15 °C. Không khí này đặc hơn không khí ở 20 °C khoảng 1,6 %. Vì vậy các độ cao mà ứng dụng hiện ở đây kết thúc ở \qty{15.75}{m}, ít hơn \qty{16.0}{m} khoảng 1,6 %.
 
 ::: check chk:wgt-lift-lab

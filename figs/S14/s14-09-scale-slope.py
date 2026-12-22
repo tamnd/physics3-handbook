@@ -54,6 +54,6 @@ def scale_slope(a, b):
     tipn = ph.force(b, p + D * n, F * math.cos(t) * n, kind="normal")
     ph.force(b, p + D * u, F * math.sin(t) * u, kind="friction")
     ph.force(b, p - (0.0, D), (0.0, -F), kind="weight")
-    b.text(tuple(tipn), "normal force of the scale", pos="above", gap=3, color="series3")
+    b.text(tuple(tipn), "normal force of the scale", pos="above right", gap=3, color="series3")
     b.text(tuple(p + (D + F * math.sin(t)) * u), "friction of the scale", pos="right", gap=4, color="series2")
     b.text(tuple(p - (0.0, D + F / 2)), "weight", pos="right", gap=4, color="series1")

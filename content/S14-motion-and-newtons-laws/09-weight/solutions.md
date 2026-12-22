@@ -229,7 +229,7 @@ Each half of the bend covers \qty{0.15}{m} in \qty{0.25}{s}, from rest or to res
 
 (c) By @eq:wgt-lift, $F_N = m(g + a)$. Stage 2: $\qty{52.0}{kg} \times (\const{g} - \qty{0.83}{m/s^2}) = \qty{467}{N}$. Stage 3: $\qty{52.0}{kg} \times \const{g} = \qty{510}{N}$, the weight. Stage 4: $\qty{52.0}{kg} \times (\const{g} + \qty{0.82}{m/s^2}) = \qty{553}{N}$.
 
-(d) $\Delta h = \Delta p / (\rho g) = \qty{211.67}{Pa} / \qty{11.77}{Pa/m} = \qty{18.0}{m}$. The lift passed $\qty{18.0}{m} / \qty{3.0}{m} = 6.0$, so 6 floors.
+(d) $\Delta h = \Delta p / (\rho g) = \qty{211.67}{Pa} / \qty{11.77}{Pa/m} = \qty{18.0}{m}$. Each floor is \qty{3.0}{m} high, so the lift went down $\qty{18.0}{m} / \qty{3.0}{m} = 6$ floors.
 
 (e) The change of speed is the area under the graph of the acceleration. Take the dip as a rectangle with a depth of \qty{0.83}{m/s^2} and a width of \qty{2.2}{s}. The width at half the depth makes up for the sloped sides. So the lift gains about $\qty{0.83}{m/s^2} \times \qty{2.2}{s} = \qty{1.8}{m/s}$. This is the steady speed, down.
 :::

@@ -23,6 +23,8 @@ ALT = ("Two graphs, one above the other, against the time in seconds from 0 to 2
 
 @figure("s14-09-lift-ride", size=(4.8, 3.4), panels=2, cols=1, aspect="auto", share=False, alt=ALT)
 def lift_ride(a, b):
+    for p in (a, b):
+        p.view(-0.4, 4.65, -0.32, 1.42)        # one window for both panels, so that the time axes line up
     f = ph.Frame(a, (0, 28), (-2.2, 2.2), box=(0.0, 0.0, 3.9, 1.15))
     f.axes("t", "v", "s", "m/s", xticks=range(0, 28, 3), yticks=[-1.8, 0, 1.8], over=(0.05, 0.08))
     f.curve(([t for t in TS], [ride_v(t) for t in TS]), color="accent")

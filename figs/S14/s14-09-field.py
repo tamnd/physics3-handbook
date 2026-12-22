@@ -33,7 +33,7 @@ def field(a, b):
         bx = ph.block(a, tuple((R + 0.07) * u), w=0.14, h=0.14, angle=ang - 90.0)
         ph.force(a, bx.center, -0.38 * u, kind="weight")
         if i == 0:
-            a.text(tuple(bx.center - 0.2 * u), "weight", pos="right", gap=4, color="series1")
+            a.text((0.09, 0.88), "weight", pos="right", gap=4, color="series1")   # above the outline of the Earth
 
     ph.ground(b, -0.3, 2.3, 0.0)
     for i, m in enumerate(MASSES):

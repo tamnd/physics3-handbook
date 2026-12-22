@@ -21,7 +21,7 @@ The set-up of the lab (not to scale). (a) The lift rides up five floors; the das
 
 *Steps.*
 
-1. Before you ride, write down your prediction. In which stages of a ride up does the phone read an acceleration up, and in which stages down? Is a scale under you heavier or lighter than your weight in each stage?
+1. Before you ride, write down your prediction. In which stages of a ride up does the phone read an acceleration up, and in which stages down? Does a scale under you read more or less than your weight in each stage?
 2. Measure the height of one floor. Count the steps of the stairs from one floor to the next, and measure the height of one step. Multiply the two.
 3. Go into the lift at the ground floor with your friend. Lay the phone flat on the floor, screen up, in a corner away from your feet. Start the record, and stand still for about \qty{3}{s}.
 4. Press the button for a floor at least four floors up. Stand still during the ride, and do not touch the phone.
@@ -103,7 +103,7 @@ Four effects can change all the readings in the same way. They are systematic er
 
 - The accelerometer has an offset: it reads \qty{0.02}{m/s^2} at rest. The offset adds the same amount to each reading, so subtract the mean at rest. After the ride the mean at rest is \qty{0.03}{m/s^2}, so the offset is known to about \qty{0.01}{m/s^2}.
 - A phone that is not flat measures only a part of the acceleration. At a tilt of \qty{10}{\degree} the readings are about 1.5 % too small. Lay the phone on a flat part of the floor.
-- The density of air depends on its temperature and on the water vapour in it. The value \qty{1.20}{kg/m^3} holds for dry air near 20 °C. At 30 °C air is about 3 % less dense, and the heights are about 3 % larger.
+- The density of air depends on its temperature and on the water vapour in it. The value \qty{1.20}{kg/m^3} holds for dry air near 20 °C. At 30 °C air is about 3 % less dense, and the true heights are about 3 % larger than those computed with \qty{1.20}{kg/m^3}.
 - phyphox turns the pressure into a height with a formula for the air of a standard day, near 15 °C. This air is about 1.6 % denser than air at 20 °C. So the heights that the app shows here end at \qty{15.75}{m}, about 1.6 % less than \qty{16.0}{m}.
 
 ::: check chk:wgt-lift-lab

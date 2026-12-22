@@ -43,10 +43,10 @@ Kiểm tra: đơn vị của $m(g + a)$ là $\mathrm{kg\,m/s^2} = \mathrm{N}$. S
 
 ## Trọn một chuyến đi
 
-@fig:wgt-lift-ride theo dõi thang máy của @ex:wgt-lift-60 trong trọn một chuyến đi. Thang máy đi lên, mở cửa chờ, rồi đi xuống. Mỗi giai đoạn nhanh dần hay chậm dần kéo dài \qty{1.5}{s}, nên tốc độ đều là $\qty{1.2}{m/s^2} \times \qty{1.5}{s} = \qty{1.8}{m/s}$. Đồ thị số chỉ là các bậc phẳng, mỗi giai đoạn một bậc. Đồ thị chỉ trọng lượng, \qty{588.6}{N}, mỗi khi đồ thị vận tốc nằm ngang, dù thang máy đứng yên hay chuyển động. Đồ thị nằm trên trọng lượng ở những chỗ đồ thị vận tốc dốc lên, và nằm dưới ở những chỗ đồ thị dốc xuống. Trên đường đi xuống, bậc thấp hơn trọng lượng đến trước, và bậc cao hơn đến sau cùng. Thang máy thật thay đổi gia tốc trơn tru, nên các bậc trong bản ghi thật có cạnh bo tròn. Bài thực hành ở @sec:wgt-lift-lab cho thấy điều này.
+@fig:wgt-lift-ride theo dõi thang máy của @ex:wgt-lift-60 trong trọn một chuyến đi. Thang máy đi lên, mở cửa chờ, rồi đi xuống. Mỗi giai đoạn nhanh dần hay chậm dần kéo dài \qty{1.5}{s}, nên tốc độ đều là $\qty{1.2}{m/s^2} \times \qty{1.5}{s} = \qty{1.8}{m/s}$. Đồ thị số chỉ là các bậc phẳng, mỗi giai đoạn một bậc. Đồ thị chỉ trọng lượng, \qty{588.6}{N}, mỗi khi đồ thị vận tốc nằm ngang, dù thang máy đứng yên hay chuyển động. Đồ thị nằm phía trên mức trọng lượng ở những chỗ đồ thị vận tốc dốc lên, và nằm phía dưới mức đó ở những chỗ đồ thị dốc xuống. Trên đường đi xuống, bậc thấp hơn trọng lượng đến trước, và bậc cao hơn đến sau cùng. Thang máy thật thay đổi gia tốc trơn tru, nên các bậc trong bản ghi thật có cạnh bo tròn. Bài thực hành ở @sec:wgt-lift-lab cho thấy điều này.
 
 ::: figure fig:wgt-lift-ride {fig=s14-09-lift-ride width=1}
-Chuyến đi lên và đi xuống của thang máy ở @ex:wgt-lift-60 (giá trị bịa ra). (a) Vận tốc của thang máy theo thời gian, chiều dương hướng lên. (b) Số chỉ của cân dưới chân người \qty{60}{kg}. Đường nét đứt đánh dấu trọng lượng. Tại mỗi thời điểm, hãy so sánh độ dốc của đồ thị (a) với bậc của đồ thị (b).
+Chuyến đi lên và đi xuống của thang máy ở @ex:wgt-lift-60 (số liệu giả định). (a) Vận tốc của thang máy theo thời gian, chiều dương hướng lên. (b) Số chỉ của cân dưới chân người \qty{60}{kg}. Đường nét đứt đánh dấu trọng lượng. Tại mỗi thời điểm, hãy so sánh độ dốc của đồ thị (a) với bậc của đồ thị (b).
 :::
 
 ## Khi số chỉ bằng không

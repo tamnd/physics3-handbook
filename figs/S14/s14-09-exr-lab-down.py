@@ -25,6 +25,8 @@ STAGES = [("rest", 0.45), ("first", 0.35), ("steady", 0.45), ("last", -0.42), ("
 
 @figure("s14-09-exr-lab-down", size=(4.8, 3.4), panels=2, cols=1, aspect="auto", share=False, alt=ALT)
 def lab_down(a, b):
+    for p in (a, b):
+        p.view(-0.55, 4.65, -0.32, 1.47)       # one window for both panels, so that the time axes line up
     f = ph.Frame(a, (0, DOWN_END + 0.5), (-1.2, 1.2), box=(0.0, 0.0, 3.9, 1.2))
     f.axes("t", "a", "s", "m/s^2", xticks=range(0, 21, 2), yticks=[-1, -0.5, 0, 0.5, 1], over=(0.05, 0.08))
     a.path([f(t, v) for t, v in zip(DOWN_TA, DOWN_A)], color="ink!45", width=style.CONSTR)

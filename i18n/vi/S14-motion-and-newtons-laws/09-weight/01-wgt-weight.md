@@ -19,7 +19,7 @@ Vật có khối lượng gấp đôi thì có trọng lượng gấp đôi. Vì
 Trọng lượng không phụ thuộc vào chuyển động của vật. Trái Đất kéo hòn đá với cùng một lực khi nó rơi, khi nó nằm yên trên tay bạn, và khi bạn ném nó lên, @fig:wgt-fall-rest. Trên tay bạn, hòn đá đứng yên, nên hợp lực tác dụng lên nó bằng không (@law:inr-first-law). Tay bạn phải đẩy hòn đá lên với lực bằng trọng lượng của nó. Lực đẩy này là cái bạn cảm thấy trên lòng bàn tay.
 
 ::: figure fig:wgt-fall-rest {fig=s14-09-fall-rest width=0.9}
-Cùng một hòn đá, hai lần. (a) Hòn đá rơi không có không khí: trọng lượng là lực duy nhất tác dụng lên nó, và gia tốc của nó là $g$, hướng xuống. (b) Hòn đá nằm yên trên tay: trọng lượng vẫn như cũ, và lực đẩy của bàn tay cân bằng với trọng lượng. Hãy nhìn độ dài mũi tên trọng lượng ở hai hình.
+Cùng một hòn đá, hai lần. (a) Hòn đá rơi khi không có không khí: trọng lượng là lực duy nhất tác dụng lên nó, và gia tốc của nó là $g$, hướng xuống. (b) Hòn đá nằm yên trên tay: trọng lượng vẫn như cũ, và lực đẩy của bàn tay cân bằng với trọng lượng. Hãy nhìn độ dài mũi tên trọng lượng ở hai hình.
 :::
 
 ## Cường độ trường hấp dẫn

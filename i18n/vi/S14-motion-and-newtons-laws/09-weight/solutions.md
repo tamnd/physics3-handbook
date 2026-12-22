@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/09-weight/solutions.md
-source_hash: "8c5a57c1"
+source_hash: "dab3b7fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 2. Không. Gia tốc là $\qty{0.03}{m/s^2} - \qty{0.02}{m/s^2} = \qty{0.01}{m/s^2}$, nên cân chỉ $\qty{60}{kg} \times (\const{g} + \qty{0.01}{m/s^2}) = \qty{589.2}{N}$. Số này lớn hơn trọng lượng, \qty{588.6}{N}, là \qty{0.6}{N}. Độ lệch không chỉ biết được tới khoảng \qty{0.01}{m/s^2}, nên cân chỉ trọng lượng trong phạm vi sai số.
 3. Âm khi thang máy nhanh dần đi xuống, gần bằng không khi nó chuyển động đều, và dương khi nó chậm dần. Cân dưới chân bạn chỉ nhiều nhất ở giai đoạn cuối, khi thang máy chậm dần.
 4. $\Delta h = \qty{47}{Pa} / \qty{11.77}{Pa/m} = \qty{4.0}{m}$.
-5. Ứng dụng đổi áp suất ra độ cao bằng không khí của một ngày chuẩn, ở khoảng 15 °C. Không khí này đặc hơn không khí trong thang máy khoảng 1,6 %. Vì vậy ứng dụng cho mỗi pascal ít độ cao hơn, và kết quả của nó ngắn hơn khoảng 1,6 % so với $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ của cầu thang. Khí áp kế vẫn hoạt động tốt.
+5. Ứng dụng đổi áp suất ra độ cao bằng không khí của một ngày chuẩn, ở khoảng 15 °C. Không khí này đặc hơn không khí trong thang máy khoảng 1,6 %. Vì vậy ứng dụng cho mỗi pascal ít độ cao hơn, và kết quả của nó nhỏ hơn khoảng 1,6 % so với $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ của cầu thang. Khí áp kế vẫn hoạt động tốt.
 :::
 
 ::: answer chk:wgt-misconceptions
@@ -233,7 +233,7 @@ Mỗi nửa của lần khuỵu gối đi được \qty{0.15}{m} trong \qty{0.25
 
 (c) Theo @eq:wgt-lift, $F_N = m(g + a)$. Giai đoạn 2: $\qty{52.0}{kg} \times (\const{g} - \qty{0.83}{m/s^2}) = \qty{467}{N}$. Giai đoạn 3: $\qty{52.0}{kg} \times \const{g} = \qty{510}{N}$, bằng trọng lượng. Giai đoạn 4: $\qty{52.0}{kg} \times (\const{g} + \qty{0.82}{m/s^2}) = \qty{553}{N}$.
 
-(d) $\Delta h = \Delta p / (\rho g) = \qty{211.67}{Pa} / \qty{11.77}{Pa/m} = \qty{18.0}{m}$. Thang máy đi qua $\qty{18.0}{m} / \qty{3.0}{m} = 6{,}0$, tức 6 tầng.
+(d) $\Delta h = \Delta p / (\rho g) = \qty{211.67}{Pa} / \qty{11.77}{Pa/m} = \qty{18.0}{m}$. Mỗi tầng cao \qty{3.0}{m}, nên thang máy đi xuống $\qty{18.0}{m} / \qty{3.0}{m} = 6$ tầng.
 
 (e) Độ thay đổi tốc độ là diện tích dưới đồ thị gia tốc. Coi chỗ lõm là hình chữ nhật sâu \qty{0.83}{m/s^2} và rộng \qty{2.2}{s}. Bề rộng ở nửa độ sâu bù cho hai cạnh dốc. Vì vậy thang máy tăng tốc độ thêm khoảng $\qty{0.83}{m/s^2} \times \qty{2.2}{s} = \qty{1.8}{m/s}$. Đây là tốc độ đều, hướng xuống.
 :::
