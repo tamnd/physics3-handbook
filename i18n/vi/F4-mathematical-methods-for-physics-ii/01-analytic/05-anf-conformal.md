@@ -1,7 +1,7 @@
 ---
 title: Ánh xạ bảo giác
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/05-anf-conformal.md
-source_hash: "a26d49f1"
+source_hash: "4a20c5d8"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Nikolai Joukowski công bố ánh xạ này năm 1910 như một cách vẽ biê
 Ánh xạ có $w' = 1 - a^2/z^2$, bằng không tại $z = \pm a$. Ở đó nó nhân đôi các góc, và một đường tròn đi qua $z = a$ tại một điểm trơn biến thành một đường cong có một mũi nhọn tại $w = 2a$. Một đường tròn có tâm hơi lệch sang trái và lên trên so với gốc, đi qua $z = a$ và bao quanh $z = -a$, biến thành một cánh: tròn ở phía trước, cong, nhọn ở phía sau (@fig:anf-joukowski). Lấy dòng chảy của @eq:anf-circulation, dời nó tới tâm của đường tròn đó, cho nó bán kính của đường tròn, và quay dòng chảy đi một góc; khi được chuyển bằng @eq:anf-joukowski, nó là dòng chảy qua cánh. Trong mọi lưu số, có một lưu số đặt điểm dừng phía sau đúng tại mũi nhọn, để chất lỏng rời mũi nhọn một cách trơn tru, như nó làm trong một dòng chảy thật. Lưu số đó xác định lực nâng $\rho U\Gamma$ của cánh.
 
 ::: figure fig:anf-joukowski {fig=f4-01-joukowski width=1 interactive=joukowski}
-Ánh xạ $w = z + a^2/z$. (a) Ba đường tròn trong mặt phẳng $z$: $|z| = a$ (màu nhấn), $|z| = 1{,}25a$ (nét đứt), và đường tròn qua $a$ có tâm tại $(-0{,}1 + 0{,}1i)a$ (màu mực); các chấm là $\pm a$, nơi $w' = 0$. (b) Ảnh của chúng: đoạn thẳng từ $-2a$ tới $2a$ (màu nhấn), elip với các bán trục $2{,}05a$ và $0{,}45a$ (nét đứt), và một cánh với mép sau nhọn tại $2a$ (màu mực); các chấm là $\pm 2a$, ảnh của $\pm a$. Trong hình động, kéo tâm của đường tròn và xem ảnh chuyển từ một tấm phẳng thành một cánh.
+Ánh xạ $w = z + a^2/z$. (a) Ba đường tròn trong mặt phẳng $z$: $|z| = a$ (màu nhấn), $|z| = 1{,}25a$ (nét đứt), và đường tròn qua $a$ có tâm tại $(-0{,}1 + 0{,}1i)a$ (màu mực); các chấm là $\pm a$, nơi $w' = 0$. (b) Ảnh của chúng: đoạn thẳng từ $-2a$ tới $2a$ (màu nhấn), elip với các bán trục $2{,}05a$ và $0{,}45a$ (nét đứt), và một cánh với mép sau nhọn tại $2a$ (màu mực); các chấm là $\pm 2a$, ảnh của $\pm a$. Trong hình động, các thanh trượt đặt tâm của đường tròn, và ảnh chuyển từ một tấm phẳng thành một cung và một cánh.
 :::
 
 ::: check chk:anf-conformal

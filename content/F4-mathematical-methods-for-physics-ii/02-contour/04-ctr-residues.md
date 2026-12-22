@@ -21,7 +21,7 @@ $$ \int_{-\infty}^{\infty}\frac{P(x)}{Q(x)}\,\mathrm{d}x = 2\pi i\sum_{\operator
 The lower half plane gives the same result, with the minus sign of a clockwise loop.
 
 ::: figure fig:ctr-closing {fig=f4-02-closing width=1 interactive=closing-arc}
-Closing the path. (a) The segment from $-R$ to $R$ and the half circle $C_R$ of radius $R = 2$ (accent), round the pole of $1/(1 + z^2)$ at $i$ (dot); the pole at $-i$ (hollow) stays outside; the half circle of radius $5$ is dashed. (b) The part of the half circle, $\pi - 2\arctan R$ (accent), and its bound $\pi R/(R^2 - 1)$ (dashed), against $R$ from $1.2$ to $10$. At $R = 2$, $5$ and $10$ the part is $0.927$, $0.395$ and $0.199$ (dots). In the moving figure, the slider grows $R$.
+Closing the path. (a) The segment from $-R$ to $R$ and the half circle $C_R$ of radius $R = 2$ (accent), round the pole of $1/(1 + z^2)$ at $i$ (dot); the pole at $-i$ (hollow) stays outside; the half circle of radius $5$ is dashed. (b) The part of the half circle, $\pi - 2\arctan R$ (accent), and its bound $\pi R/(R^2 - 1)$ (dashed), against $R$ from $1.2$ to $10$. At $R = 2$, $5$ and $10$ the part is $0.927$, $0.395$ and $0.199$ (dots). In the moving figure, the slider sets $R$: once $R > 1$ the closed path gives $\pi$, and the part of the half circle dies away as $R$ grows.
 :::
 
 The arc of @fig:ctr-closing can be computed in full: the segment gives $2\arctan R$, so the arc gives $\pi - 2\arctan R$. At $R = 10$ this is $0.199$, under the bound $0.317$, and both shrink as $1/R$.

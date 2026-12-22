@@ -11,7 +11,7 @@ $$ w = (x + iy)^2 = x^2 - y^2 + 2ixy , \qquad u = x^2 - y^2 , \quad v = 2xy . $$
 A complex function is a pair of real functions $u(x, y)$ and $v(x, y)$ of two variables, and the map shows both at once. @fig:anf-square-map draws the grid lines of the first quadrant and their images.
 
 ::: figure fig:anf-square-map {fig=f4-01-square-map width=1 interactive=map-grid}
-The map $w = z^2$. (a) The lines $x = 0.25$ to $1.5$ and $y = 0.25$ to $1.5$ in steps of $0.25$, the line $x = 1$ in the accent, a small square of side $0.1$ centred on $z_0 = 1 + 0.5i$ (shaded) and the ray at $30^\circ$ (dashed). (b) Their images. Each grid line goes to a parabola, the square goes to a small near-square at $z_0^2 = 0.75 + i$, and the ray at $30^\circ$ goes to the ray at $60^\circ$. In the moving figure, choose the map ($z^2$, $1/z$ or $e^z$) and drag the small square.
+The map $w = z^2$. (a) The lines $x = 0.25$ to $1.5$ and $y = 0.25$ to $1.5$ in steps of $0.25$, the line $x = 1$ in the accent, a small square of side $0.1$ centred on $z_0 = 1 + 0.5i$ (shaded) and the ray at $30^\circ$ (dashed). (b) Their images. Each grid line goes to a parabola, the square goes to a small near-square at $z_0^2 = 0.75 + i$, and the ray at $30^\circ$ goes to the ray at $60^\circ$. In the moving figure, the sliders set the map ($z^2$, $1/z$ or $e^z$) and the centre of the small square.
 :::
 
 A vertical line $x = c$ is the set of points $c + iy$. Its image has $u = c^2 - y^2$ and $v = 2cy$, so $y = v/(2c)$ and
