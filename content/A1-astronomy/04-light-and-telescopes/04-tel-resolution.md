@@ -22,7 +22,7 @@ Two stars close together give two Airy patterns. The light of two stars does not
 $$ \theta_\mathrm{R} = 1.22\,\frac{\lambda}{D} , $$ {#eq:tel-rayleigh}
 in radians. The rule is for two points of equal brightness and a telescope limited only by diffraction. At this separation the sum of the two patterns dips to 73.5 percent of its peaks halfway between them, @fig:tel-rayleigh. Closer than $0.78\,\theta_\mathrm{R}$ the dip vanishes and the two images make one oval.
 
-::: figure fig:tel-rayleigh {fig=a1-04-rayleigh width=1}
+::: figure fig:tel-rayleigh {fig=a1-04-rayleigh width=1 interactive=tel-rayleigh}
 Two equal stars seen through a round opening at 1.5 times, 1 times and 0.6 times the Rayleigh limit $\theta_\mathrm{R}$ of @eq:tel-rayleigh. Top: the images, darker for more light. Bottom: the light along the line through the two stars, the two single patterns (dashed) and their sum (solid). At $\theta_\mathrm{R}$ the sum dips to 0.735 of its peaks; at $0.6\,\theta_\mathrm{R}$ it has one peak.
 :::
 
@@ -46,7 +46,7 @@ however large the telescope. For $r_0 = \qty{10}{cm}$ at $\lambda = \qty{500}{nm
 
 @fig:tel-seeing is a computed model of this. In a short exposure, shorter than the time the air takes to change, the image is a cloud of small bright spots, the speckles. Each speckle is about as small as the Airy disk, and the cloud is about $\lambda/r_0$ wide. In a long exposure the speckles move and blend into one smooth blur. In the model this blur is about $\lambda/r_0$ wide at half its peak, and its peak is less than 3 percent of the peak with no air.
 
-::: figure fig:tel-seeing {fig=a1-04-seeing width=1}
+::: figure fig:tel-seeing {fig=a1-04-seeing width=1 interactive=tel-seeing}
 A computed model of the image of one star through a telescope of diameter $D = 10\,r_0$. (a) With no air: the Airy pattern. (b) One short exposure through a random screen of air with the statistics of Fried [@fried1966]: a cloud of speckles. (c) The sum of 100 short exposures: a smooth blur about $\lambda/r_0$ wide. (d) One short exposure with adaptive optics that removes the wide wrinkles of the screen. Each panel is scaled to its own brightest point; the bar is $10\,\lambda/D$.
 :::
 

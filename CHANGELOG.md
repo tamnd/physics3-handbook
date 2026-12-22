@@ -4,6 +4,14 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- A1 chapter 4, its four moving figures (en, vi): `tel-lamp` on fig:tel-spheres (a lamp of a given power and a card at two distances, the light of one cone spread over $r^2$ times the area, the flux and the ratio of the fluxes), `tel-magnitudes` on fig:tel-magnitude-ratio (two stars with fluxes set on log sliders, their magnitudes, the ratio and the difference by the rule of Pogson on the curve of the still, and the magnitude of their light added), `tel-rayleigh` on fig:tel-rayleigh (two stars through an aperture $D$ at a wavelength $\lambda$, the two Airy patterns and their sum, the Rayleigh limit and the dip between the peaks as the patterns merge) and `tel-seeing` on fig:tel-seeing (a star through a screen of air with the spectrum of Kolmogorov for the Fried parameter $r_0$, a short exposure, the mean of 100 and a short exposure with adaptive optics, with the widths $\lambda/D$ and $\lambda/r_0$). Each has checks of its model against the numbers of the text. Part of #172.
+
+### Fixed
+
+- A1 chapter 4, fig:tel-seeing: the screens of air are scaled by $(\ell/r_0)^{5/3}$ for a lag $\ell$, not by its inverse, so that the mean square difference of the phase at the distance $r_0$ is 6.88 rad$^2$, the definition of $r_0$; the phase is 7 percent larger than before. The opening is 96 points across, and each contour closes inside its panel.
+
 ## [0.1.9] - 2026-12-22
 
 ### Added
