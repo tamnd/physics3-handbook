@@ -129,3 +129,17 @@ A short simulated track has six fixes, as $(x, y, h)$ in metres: $(0, 0, 12.0)$,
 ::: exercise exr:lsi-climb {level=1 kind=context}
 A running app says that a run went up \qty{410}{m} in total, and the start and the end are at the same place. A second app, on the same run, says \qty{365}{m}. (a) What is the work of gravity on the runner over the whole run? (b) Why can the two apps disagree on the total climb? (c) Which app likely smooths its heights more?
 :::
+
+## The hill lab
+
+::: exercise exr:lsi-lab-heights {level=2 kind=data}
+Use the readings $p$ of the table in @lab:lsi-two-routes, with $\rho = \qty{1.147}{kg/m^3}$ and $g = \const{g}$. (a) Find the drift from the first and the last reading at A, and take it away from each reading. How far is the middle reading at A from the first one then? (b) Find the height of B above A by the steps and by the path, and the work of gravity on a walker of \qty{60}{kg} for each climb. (c) Each mean has a random error of \qty{0.8}{Pa}. Find the uncertainty of the difference between the two heights of B, and say if the difference is real. (d) Find the total climb on the path, the sum of the rises between the stops, and compare it with the rise from A to B.
+:::
+
+::: exercise exr:lsi-lab-noise {level=1 kind=estimation}
+In @lab:lsi-two-routes each mean pressure has a random error of \qty{0.8}{Pa}, and $\rho g = \qty{11.25}{Pa/m}$. (a) Find the uncertainty of a height from one reading at B and one at A. (b) The difference of the two heights of B has the uncertainty \qty{0.11}{m} for one pair of climbs. How many pairs of climbs do you need to see a difference of \qty{1}{cm}? (c) A gust of wind at \qty{3.0}{m/s} on the phone can change the reading by up to about $\tfrac12 \rho v^2$. What height is that?
+:::
+
+::: exercise exr:lsi-lab-drag {level=2 kind=context}
+A runner of \qty{60}{kg} trains on the hill of @lab:lsi-two-routes at a steady \qty{3.0}{m/s} in still air. The drag of the air is $F = \tfrac12 \rho C_d A\,v^2$, against the motion, with $C_d A = \qty{0.24}{m^2}$ and $\rho = \qty{1.147}{kg/m^3}$. (a) Find the drag force. (b) Find the work of the drag and the work of gravity on the runner up the steps, \qty{62}{m}, and up the path, \qty{360}{m}, to the top \qty{24.0}{m} higher. (c) Find the two works for a run up the path and down the path again. (d) Which of the two forces has a potential?
+:::

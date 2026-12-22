@@ -1,7 +1,7 @@
 ---
 title: Tích phân đường và tích phân mặt
 source: content/F3-mathematical-methods-for-physics-i/07-line-surface/index.md
-source_hash: "1ae3897f"
+source_hash: "7e39b192"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bạn leo một ngọn đồi cao \qty{120}{m} với một chiếc ba lô nặng
 
 Công cụ là tích phân đường: cắt một đường đi thành các bước nhỏ, lấy tích vô hướng của lực với mỗi bước, rồi cộng lại. Chương này xây dựng nó, tính nó dọc theo các đường đi cho bởi công thức, và chỉ ra rằng với một lực suy ra từ thế năng, tích phân đường là độ giảm của thế năng giữa hai đầu. Chương cho một phép thử cho một trường như vậy, và chỉ ra một trường qua được phép thử trên mỗi mảnh nhỏ nhưng vẫn không qua được quanh một vòng kín. Cũng tổng đó quanh một vòng kín là lưu số, đại lượng đo mức xoay của một dòng chảy. Sau đó chương cộng các tích trên một mặt thay cho một đường đi. Thông lượng của một trường qua một mặt đo lượng trường đi qua mặt, như nước qua một tấm lưới hay mưa qua một chiếc ô.
 
-Toán 3.0 cho các chứng minh. Đường cong và tham số của chúng ở math3:N2, Chương 3, tích phân đường và trường có thế ở Chương 12, và tích phân mặt ở Chương 14. Ở đây mỗi tích phân đến từ một người đi bộ, một dòng sông, một dây dẫn hay một điện tích. Trong mục cuối bạn lấy một tích phân đường của dữ liệu đo. Dữ liệu đến từ một chuyến đi bộ mô phỏng lên Núi Bà Đen, với các điểm định vị của một máy GPS và các số đọc của một khí áp kế, trên độ cao thật của ngọn núi.
+Toán 3.0 cho các chứng minh. Đường cong và tham số của chúng ở math3:N2, Chương 3, tích phân đường và trường có thế ở Chương 12, và tích phân mặt ở Chương 14. Ở đây mỗi tích phân đến từ một người đi bộ, một dòng sông, một dây dẫn hay một điện tích. Trong @sec:lsi-paths-data bạn lấy một tích phân đường của dữ liệu đo. Dữ liệu đến từ một chuyến đi bộ mô phỏng lên Núi Bà Đen, với các điểm định vị của một máy GPS và các số đọc của một khí áp kế, trên độ cao thật của ngọn núi. Trong bài thực hành, bạn leo một ngọn đồi hai lần với khí áp kế của một điện thoại, theo các bậc thang và theo một lối đi dài. Bạn kiểm tra rằng công của trọng lực không phụ thuộc vào tuyến đường.
 
 ## Mục tiêu
 

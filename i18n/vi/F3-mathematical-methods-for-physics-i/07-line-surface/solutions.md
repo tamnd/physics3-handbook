@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/07-line-surface/solutions.md
-source_hash: "6b85c831"
+source_hash: "5ec104e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -242,4 +242,30 @@ Với (a), đặt $\mathrm{d}\mathbf{A}$ của @eq:lsi-sphere-area vào tích ph
 
 ::: solution exr:lsi-climb
 (a) Buổi chạy bắt đầu và kết thúc ở cùng một độ cao, nên theo @eq:lsi-track-work, công của trọng lực trong cả buổi chạy bằng không, dù người chạy đã gắng sức trên các con dốc. (b) Tổng độ cao leo được chỉ cộng các đoạn lên. Nhiễu của các độ cao tạo ra những đoạn lên và xuống nhỏ không có thật, và mỗi đoạn lên đều được tính. Hai ứng dụng với cảm biến, tần suất đọc hay cách làm trơn khác nhau cho các tổng khác nhau. (c) Làm trơn bỏ đi các đoạn lên giả nhỏ, nên ứng dụng có tổng nhỏ hơn, \qty{365}{m}, có lẽ làm trơn nhiều hơn.
+:::
+
+## Bài thực hành trên ngọn đồi
+
+::: answer exr:lsi-lab-heights
+(a) \qty{0.305}{Pa} mỗi phút; số đọc ở giữa tại A cách số đọc đầu tiên \qty{0.1}{Pa}. (b) \qty{23.96}{m} và \qty{24.03}{m}; \qty{-14.10}{kJ} và \qty{-14.14}{kJ}. (c) \qty{0.07(11)}{m}, không phải một hiệu thật. (d) \qty{25.2}{m} so với \qty{24.0}{m}.
+:::
+
+::: solution exr:lsi-lab-heights
+(a) Số đọc cuối cùng ở A cao hơn số đọc đầu tiên $\qty{100907.0}{Pa} - \qty{100900.3}{Pa} = \qty{6.7}{Pa}$, sau \qty{22}{min}, nên độ trôi là \qty{0.305}{Pa} mỗi phút. Trừ đi $0{,}305\,t$ pascal, với $t$ tính bằng phút: số đọc ở giữa tại A trở thành $\qty{100902.2}{Pa} - \qty{1.8}{Pa} = \qty{100900.4}{Pa}$, cách số đọc đầu tiên \qty{0.1}{Pa}. Một độ trôi đều phù hợp với ba số đọc. (b) Ở đây $\rho g = \qty{11.248}{Pa/m}$. Ở B theo các bậc thang, số đọc đã hiệu chỉnh là $\qty{100632.0}{Pa} - \qty{1.2}{Pa} = \qty{100630.8}{Pa}$, và theo @eq:lsi-lab-height, $h = \qty{269.5}{Pa}/\qty{11.248}{Pa/m} = \qty{23.96}{m}$. Theo lối đi, $\qty{100634.9}{Pa} - \qty{4.9}{Pa} = \qty{100630.0}{Pa}$, và $h = \qty{270.3}{Pa}/\qty{11.248}{Pa/m} = \qty{24.03}{m}$. Công của trọng lực là $-mgh$: $-(\qty{60}{kg})(\const{g})(\qty{23.96}{m}) = \qty{-14.10}{kJ}$ theo các bậc thang và \qty{-14.14}{kJ} theo lối đi. (c) Hiệu dùng hai số đọc ở B, mỗi số đọc có sai số \qty{0.8}{Pa}, và độ trôi trong \qty{12}{min} giữa chúng. Độ trôi đến từ hai số đọc cách nhau \qty{22}{min}, nên sai số của nó là $\sqrt{2}\,\qty{0.8}{Pa}/22 = \qty{0.051}{Pa}$ mỗi phút, và \qty{0.62}{Pa} trong \qty{12}{min}. Gộp lại, $\sqrt{0{,}8^2 + 0{,}8^2 + 0{,}62^2} = \qty{1.29}{Pa}$, tức \qty{0.11}{m}. Hiệu là \qty{0.07(11)}{m}, nhỏ hơn một độ bất định, nên bài thực hành không thấy hiệu nào. Theo công, nó là \qty{0.04(7)}{kJ}. (d) Trên lối đi, các đoạn lên giữa các lần dừng là 5,07, 4,42, 7,70 và \qty{8.02}{m}, với một đoạn xuống \qty{1.18}{m} từ P2 tới P3. Các đoạn lên cộng lại được \qty{25.2}{m}. Công của trọng lực dùng các đoạn lên trừ các đoạn xuống, \qty{24.0}{m}, như trên các bậc thang, nơi mỗi bậc đều đi lên.
+:::
+
+::: answer exr:lsi-lab-noise
+(a) \qty{0.10}{m}. (b) Khoảng 120 cặp. (c) \qty{5.2}{Pa}, tức \qty{0.46}{m}.
+:::
+
+::: solution exr:lsi-lab-noise
+(a) Độ cao là $h = (p_A - p)/(\rho g)$, với hai số đọc, mỗi số đọc có sai số \qty{0.8}{Pa}. Hiệu của chúng có sai số $\sqrt{2}\,\qty{0.8}{Pa} = \qty{1.13}{Pa}$, và độ cao có sai số $\qty{1.13}{Pa}/\qty{11.25}{Pa/m} = \qty{0.10}{m}$. (b) Trung bình của $N$ cặp có độ bất định $\qty{0.11}{m}/\sqrt{N}$. Để có \qty{0.01}{m}, $N = (0{,}11/0{,}01)^2 = 121$, khoảng 120 cặp lần leo. Với \qty{22}{min} cho mỗi cặp, đó là hơn \qty{40}{h} đi bộ, và thời tiết không trôi đều trong thời gian dài như vậy. Bài thực hành kiểm tra tính độc lập với đường đi đến khoảng \qty{0.1}{m} trên \qty{24}{m}, tức 0,4 phần trăm. (c) $\tfrac12 (\qty{1.147}{kg/m^3})(\qty{3.0}{m/s})^2 = \qty{5.2}{Pa}$, và $\qty{5.2}{Pa}/\qty{11.25}{Pa/m} = \qty{0.46}{m}$. Một cơn gió giật làm số đọc lệch gần năm lần nhiễu của một độ cao, nên hãy che gió cho điện thoại.
+:::
+
+::: answer exr:lsi-lab-drag
+(a) \qty{1.24}{N}. (b) Lực cản \qty{-77}{J} trên các bậc thang và \qty{-446}{J} trên lối đi; trọng lực \qty{-14.1}{kJ} trên cả hai. (c) Lực cản \qty{-892}{J}, trọng lực 0. (d) Trọng lực.
+:::
+
+::: solution exr:lsi-lab-drag
+(a) $F = \tfrac12 (\qty{1.147}{kg/m^3})(\qty{0.24}{m^2})(\qty{3.0}{m/s})^2 = \qty{1.24}{N}$. (b) Lực cản hướng ngược với mỗi bước và có cùng độ lớn trên mỗi bước, nên công của nó bằng $-F$ nhân với chiều dài của tuyến đường: $-(\qty{1.24}{N})(\qty{62}{m}) = \qty{-77}{J}$ trên các bậc thang và $-(\qty{1.24}{N})(\qty{360}{m}) = \qty{-446}{J}$ trên lối đi. Công của trọng lực là $-(\qty{60}{kg})(\const{g})(\qty{24.0}{m}) = \qty{-14.1}{kJ}$ trên cả hai tuyến đường. Trên lối đi, lực cản thêm 3,2 phần trăm vào nó. (c) Lên và xuống theo lối đi là \qty{720}{m}, và lực cản thực hiện $-(\qty{1.24}{N})(\qty{720}{m}) = \qty{-892}{J}$. Trọng lực thực hiện \qty{-14.1}{kJ} khi lên và \qty{14.1}{kJ} khi xuống, tổng cộng 0. (d) Trọng lực có thế, $mgh$: công của nó chỉ phụ thuộc vào hai đầu và bằng không quanh vòng. Công của lực cản tăng theo chiều dài của tuyến đường và khác không quanh một vòng, nên lực cản không có thế.
 :::

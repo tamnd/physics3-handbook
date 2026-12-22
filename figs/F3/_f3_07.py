@@ -166,7 +166,7 @@ def height(x, y) -> float:
                  + a * b * H[j + 1, i + 1])
 
 
-def _smooth_route(n: int = 4000) -> np.ndarray:
+def _smooth_route(n: int = 4000, fix: float = FIX) -> np.ndarray:
     """The route through the waypoints, as a Catmull-Rom curve, then cut into pieces of equal length."""
     P = np.vstack([WAYPOINTS[0], WAYPOINTS, WAYPOINTS[-1]])
     pts = []
@@ -178,7 +178,7 @@ def _smooth_route(n: int = 4000) -> np.ndarray:
     pts.append(P[-2])
     pts = np.array(pts)
     s = np.r_[0, np.cumsum(np.hypot(*np.diff(pts, axis=0).T))]
-    n_fix = int(s[-1] / (SPEED * FIX))
+    n_fix = int(s[-1] / (SPEED * fix))
     si = np.linspace(0, s[-1], n_fix + 1)
     return np.stack([np.interp(si, s, pts[:, 0]), np.interp(si, s, pts[:, 1])], axis=1)
 
