@@ -37,5 +37,5 @@ def crab(c):
     c.path([f(50, fitline(50)), f(850, fitline(850))], color="accent", width=1.0)
     for _, x, y, _ in HUX_1:
         f.mark(x, y, color="ink", r=2.0)
-    c.text(f(120, fitline(120)), "fit", pos="above left", gap=6, color="accent")
+    c.text(f(250, fitline(250)), "fit", pos="left", gap=8, color="accent")
     c.text(f(600, iso(600)), "slope $1$", pos="below right", gap=5, color="mutedtext")

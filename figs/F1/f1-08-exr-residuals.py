@@ -10,7 +10,7 @@ from _f1_08 import KL_A, KL_B, KLEIBER, lg
 
 XR, YR = (0.1, 1000.0), (-0.08, 0.08)
 POS = {1: "below", 2: "above", 3: "below right", 4: "above", 5: "below", 6: "above left", 7: "below left",
-       8: "above right", 9: "below", 10: "above left", 11: "above", 12: "below right", 13: "above"}
+       8: "below left", 9: "below", 10: "below right", 11: "above", 12: "below right", 13: "above"}
 
 ALT = ("A graph of the residual, from minus 0.08 to 0.08 up, against the mass m in kilograms on a log axis from 0.1 to "
        "1000 across, with a line at zero. Ten black dots and three hollow dots in the accent, each with a number "
