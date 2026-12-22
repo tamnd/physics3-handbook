@@ -1975,9 +1975,6 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
-      # F1 chapter 7, Scaling laws
-      - scope: F1/07-scaling-laws
-        meaning: 'the area of the surface of a body, or a cross-section'
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the area of the skin of an animal'
@@ -3240,9 +3237,6 @@ symbols:
       # A1 chapter 5, sections 01 and 02 (part A) and section 06 (part D)
       - scope: A1/05-spectra
         meaning: the angle that the Sun spans; in the lab of section 06, the angle between the light from the slit and the normal of the grating
-      # F1 chapter 7, Scaling laws
-      - scope: F1/07-scaling-laws
-        meaning: 'a scaling exponent'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a scaling exponent'
