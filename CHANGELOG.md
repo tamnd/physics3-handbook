@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.8] - 2026-12-22
+
 ### Added
 
 - S14 chapter 4, "Free fall" (en, vi): six sections on Galileo's argument of the two tied stones and one acceleration for all bodies with no air, the value of $g$ with the axis $y$ up and $a_y = -g$, the fall time $\sqrt{2h/g}$, the odd-number gaps of a strobe, the depth of a well with and without the time of the sound, a ball thrown up (the acceleration at the top is $g$, the maximum height $v_0^2/(2g)$, the time in the air $2v_0/g$), when the air matters (feather and coin, crumpled paper, the vacuum tube), the Apollo 15 hammer and feather with $g$ of the Moon from 36 frames and a height of 2.9 hammer lengths, the home lab `lab:ffa-acoustic-g` ($g$ from the acoustic stopwatch and $2h$ against $t^2$, simulated readings, with its safety box), and four misconceptions; 26 figures with 3 moving figures (`ffa-strobe`, `ffa-throw`, `ffa-moon-earth`), 20 problems with solutions, the data set `data/S14/apollo15-hammer-feather`, and the counted budget of 36 pages, so the volume budget is 356 (#390) (#645).

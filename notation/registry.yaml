@@ -1075,11 +1075,15 @@ symbols:
     macro: '\Delta\lambda'
     meaning: the difference of the ecliptic longitudes of a planet and the Sun
     concept: elongation
+    volume: A1
   # A1 chapter 4, the symbols of the summary
   - latex: '\nu'
     macro: '\nu'
     meaning: the frequency of light
     volume: A1
+    local:
+      - scope: F2
+        meaning: the degrees of freedom of an uncertainty
   - latex: 'm_X'
     macro: 'm_X'
     meaning: the apparent magnitude in the band $X$
@@ -2232,6 +2236,9 @@ symbols:
     macro: 'f_\mathrm{s}'
     meaning: the step frequency
     volume: B1
+    local:
+      - scope: F2
+        meaning: a sampling rate
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
     meaning: the step length
@@ -2571,12 +2578,4 @@ symbols:
   - latex: 'a_\mathrm{T}'
     macro: 'a_\mathrm{T}'
     meaning: the half-width of a triangular distribution
-    volume: F2
-  - latex: '\nu'
-    macro: '\nu'
-    meaning: the degrees of freedom of an uncertainty
-    volume: F2
-  - latex: 'f_\mathrm{s}'
-    macro: 'f_\mathrm{s}'
-    meaning: a sampling rate
     volume: F2
