@@ -8,7 +8,7 @@ sys.path.insert(0, "figs/Q1")
 
 from _q1_05 import k_alpha, line  # noqa: E402
 
-from phb.figlib import WIDE, figure, style  # noqa: E402
+from phb.figlib import figure, style  # noqa: E402
 
 ALT = ("An energy diagram with horizontal lines. The top line, labelled free electron 0, is at zero. Below it are "
        "short lines labelled M and L, and far below a line labelled K at minus 20.0 keV. An arrow labelled K edge "
@@ -21,7 +21,7 @@ Y0, YM, YL, YK = 0.0, -0.45, -1.0, -2.9     # the heights of the levels in the d
 X0, X1 = 0.0, 5.2
 
 
-@figure("q1-05-levels", size=(WIDE, 2.6), alt=ALT)
+@figure("q1-05-levels", size=(3.9, 2.6), alt=ALT)
 def levels(c):
     c.segment((X0, Y0), (X1, Y0), color="ink", width=style.CURVE)
     c.text((X1, Y0), "free electron, 0", pos="right", gap=4)

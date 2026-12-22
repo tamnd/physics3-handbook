@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/05-compton-effect/notes.md
-source_hash: "ad58b54e"
+source_hash: "276449a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,28 +9,28 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Röntgen tìm ra tia X năm 1895 và trong các bài báo đầu tiên của ông đã cho thấy chúng đi thẳng qua một lăng kính và một thấu kính mà không bị lệch một lượng đo được [@rontgen1896]. Trong mười bảy năm không ai có thể nói chúng là sóng hay hạt. Từ năm 1905 đến năm 1911 Barkla cho thấy chúng có thể bị phân cực, như ánh sáng, và mỗi nguyên tố phát ra các tia K và L riêng của nó. Năm 1912 các vết của Laue trả lời câu hỏi theo hướng sóng, và trong vòng một năm cha con Bragg đã biến tinh thể thành một máy quang phổ [@friedrich1913; @bragg1913]. W. H. Bragg đã lập luận trong nhiều năm rằng tia X là hạt, và trong bài báo về máy quang phổ hai cha con Bragg viết rằng vấn đề là tìm xem hai giả thuyết khác nhau như vậy có thể liên hệ chặt chẽ với nhau như thế nào. Chương 11 quay lại vấn đề này.
+Röntgen tìm ra tia X năm 1895. Ngay trong những bài báo đầu tiên, ông cho thấy tia X đi thẳng qua lăng kính và thấu kính mà không bị lệch đến mức đo được [@rontgen1896]. Suốt mười bảy năm, không ai nói chắc được tia X là sóng hay là hạt. Từ 1905 đến 1911, Barkla cho thấy tia X có thể bị phân cực như ánh sáng, và mỗi nguyên tố phát ra tia K và tia L riêng. Năm 1912, các vết của Laue trả lời câu hỏi theo hướng sóng, và chưa đầy một năm sau, cha con Bragg đã biến tinh thể thành máy quang phổ [@friedrich1913; @bragg1913]. W. H. Bragg từng nhiều năm bảo vệ ý kiến rằng tia X là hạt. Trong bài báo về máy quang phổ, cha con Bragg viết rằng vấn đề là tìm hiểu vì sao hai giả thuyết khác nhau đến thế lại gắn bó chặt chẽ đến thế. Chương 11 sẽ quay lại vấn đề này.
 :::
 
-Henry Moseley 26 tuổi khi ông công bố phần thứ hai của công trình của mình, vào tháng Tư năm 1914 [@moseley1914]. Khi chiến tranh bắt đầu, ông gia nhập quân đội làm một sĩ quan thông tin, và ông tử trận ở Gallipoli vào tháng Tám năm 1915, khi 27 tuổi. Các Giải Nobel cho tia X được trao cho Röntgen (1901), Laue (1914), hai cha con Bragg (1915), Barkla (1917), Siegbahn (1924) cho quang phổ học tia X, và Compton (1927). Lawrence Bragg khi đó 25 tuổi, và ông vẫn là người trẻ nhất nhận Giải Nobel vật lí.
+Henry Moseley mới 26 tuổi khi công bố phần thứ hai công trình của mình, vào tháng Tư năm 1914 [@moseley1914]. Khi chiến tranh nổ ra, ông nhập ngũ làm sĩ quan thông tin, và hi sinh ở Gallipoli tháng Tám năm 1915, khi 27 tuổi. Các giải Nobel về tia X lần lượt trao cho Röntgen (1901), Laue (1914), hai cha con Bragg (1915) và Barkla (1917). Sau đó là Siegbahn (1924) về quang phổ tia X, và Compton (1927). Lawrence Bragg nhận giải khi 25 tuổi, và đến nay ông vẫn là người trẻ nhất từng đoạt giải Nobel vật lí.
 
-Năm 1915 Duane và Hunt đo $h$ từ điểm kết thúc của phổ [@duane1915]. Phương pháp của họ là hiện tượng quang điện theo chiều ngược lại: trong hiện tượng quang điện một photon trao năng lượng của nó cho một electron, còn trong ống một electron trao năng lượng của nó cho một photon. Hai phương pháp cho cùng một $h$, từ ánh sáng nhìn thấy đến tia X, qua một thừa số mười nghìn của năng lượng.
+Năm 1915, Duane và Hunt đo $h$ từ điểm cuối của phổ [@duane1915]. Phương pháp của họ là hiệu ứng quang điện chạy ngược. Trong hiệu ứng quang điện, photon trao năng lượng cho electron; trong ống tia X, electron trao năng lượng cho photon. Hai phương pháp cho cùng một giá trị $h$, từ ánh sáng nhìn thấy đến tia X, trên một khoảng năng lượng rộng tới mười nghìn lần.
 
 ## Ứng dụng ngày nay
 
-Ống tia X là nguồn của phần lớn các ảnh y tế: một ảnh chụp X quang, một ảnh chụp tuyến vú, và một ảnh chụp cắt lớp vi tính, phương pháp này quay ống quanh bệnh nhân và tính ảnh của mỗi lát cắt. Tinh thể học tia X, phương pháp của cha con Bragg, đã tìm ra cấu trúc của phần lớn các phân tử sinh học đã biết, trong đó có DNA năm 1953 và hàng nghìn protein. Một máy synchrotron tạo ra tia X bằng bức xạ hãm ở quy mô lớn: các electron ở vài GeV, bị các nam châm bẻ cong, cho các chùm tia X sáng hơn rất nhiều so với một ống. Huỳnh quang tia X, phương pháp của Moseley ngày nay, tìm các nguyên tố trong một mẫu từ năng lượng của các vạch của chúng, trong một nhà máy, trong một bảo tàng và trên bề mặt Sao Hoả.
+Ống tia X là nguồn của phần lớn ảnh y tế: ảnh X quang thường, ảnh chụp vú và ảnh chụp cắt lớp vi tính. Khi chụp cắt lớp, ống quay quanh bệnh nhân, và máy tính dựng ảnh của từng lát cắt. Tinh thể học tia X, tức phương pháp của cha con Bragg, đã tìm ra cấu trúc của phần lớn các phân tử sinh học mà ta biết. Trong số đó có ADN năm 1953 và nhiều nghìn protein. Máy synchrotron tạo ra tia X bằng bức xạ hãm ở quy mô lớn. Ở đó, electron có năng lượng vài GeV bị nam châm bẻ cong, và cho chùm tia X sáng hơn ống tia X rất nhiều. Huỳnh quang tia X chính là phương pháp của Moseley ngày nay. Nó nhận ra các nguyên tố trong mẫu nhờ năng lượng các vạch của chúng, trong nhà máy, trong bảo tàng, và cả trên bề mặt Sao Hoả.
 
 ## Sách khác
 
-Krane trình bày phổ tia X, định luật Bragg và định luật Moseley cùng với các bảng vạch [@krane2019]. Eisberg và Resnick trình bày định luật Moseley với sự chắn chi tiết hơn [@eisberg1985]. Hai bài báo của Moseley ngắn và có thể đọc chúng cùng với chương này [@moseley1913; @moseley1914]. Bài báo của cha con Bragg về máy quang phổ dài mười trang [@bragg1913].
+Krane trình bày phổ tia X, định luật Bragg và định luật Moseley, kèm bảng các vạch [@krane2019]. Eisberg và Resnick trình bày định luật Moseley với phần che chắn chi tiết hơn [@eisberg1985]. Hai bài báo của Moseley ngắn, có thể đọc cùng với chương này [@moseley1913; @moseley1914]. Bài báo của cha con Bragg về máy quang phổ dài mười trang [@bragg1913].
 
 ## Thảo luận
 
-- Năm 1912 các vết của Laue cho thấy tia X là sóng. Năm 1923 độ dịch của Compton cho thấy chúng là hạt. Một trong hai thí nghiệm có sai không?
-- Các bước sóng của tia X năm 1913 phụ thuộc vào khối lượng của một nguyên tử, qua khối lượng riêng của muối mỏ. Bạn sẽ cần gì để đo một bước sóng của tia X mà hoàn toàn không dùng tinh thể?
-- Moseley tìm ra các chỗ trống trong bảng tuần hoàn bằng một máy quang phổ, không phải bằng hoá học. Vì sao các nhà hoá học không thể tìm ra các nguyên tố còn thiếu từ khối lượng nguyên tử của chúng?
-- Sáu điểm của Duane và Hunt thấp 1,6 phần trăm, tức là bảy sai số chuẩn. Bạn sẽ tìm ra bộ phận nào của thiết bị của họ gây ra điều đó như thế nào?
+- Năm 1912, các vết của Laue cho thấy tia X là sóng. Năm 1923, độ dịch Compton cho thấy tia X là hạt. Có phải một trong hai thí nghiệm đã sai?
+- Bước sóng tia X năm 1913 phụ thuộc vào khối lượng nguyên tử, qua khối lượng riêng của muối mỏ. Muốn đo bước sóng tia X mà hoàn toàn không dùng tinh thể, bạn cần những gì?
+- Moseley tìm ra các chỗ trống trong bảng tuần hoàn bằng máy quang phổ, chứ không bằng hoá học. Vì sao các nhà hoá học không thể tìm ra các nguyên tố còn thiếu từ khối lượng nguyên tử?
+- Sáu điểm của Duane và Hunt thấp 1,6 phần trăm, tức bảy lần sai số chuẩn. Bạn sẽ làm thế nào để biết bộ phận nào trong thiết bị của họ gây ra sai lệch đó?
 
 ## Đi tiếp đến đâu
 
-Mục 4 của chương này cho photon động lượng $h/\lambda$ trong sự tán xạ tia X bởi các electron. Chương 6 tìm ra hạt nhân mà các vạch của Moseley đo điện tích của nó, và Chương 8 suy ra các mức @eq:xry-bohr-levels từ mô hình của Bohr. Chương 11 chiếu các electron qua các tinh thể và lại tìm thấy định luật Bragg, cho các sóng vật chất.
+Mục 4 của chương này gán cho photon động lượng $h/\lambda$ khi tia X tán xạ trên electron. Chương 6 tìm ra hạt nhân, và điện tích hạt nhân chính là thứ các vạch của Moseley đo được, và Chương 8 suy ra các mức @eq:xry-bohr-levels từ mô hình Bohr. Chương 11 cho electron đi qua tinh thể và gặp lại định luật Bragg, lần này cho sóng vật chất.

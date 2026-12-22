@@ -26,7 +26,7 @@ def bragg_planes(c):
     for k in range(3):
         for i in range(-3, 4):
             c.point((1.25 * i, -k * D), color="ink", r=2.2)
-    c.text((3.75, -D), "planes of atoms", pos="right", gap=8)
+    c.text((3.75, -2 * D), "planes of atoms", pos="below left", gap=6)
     c.arrow((-4.3, 0.0), (-4.3, -D), both=True, width=style.CTRL)
     c.label((-4.3, -D / 2), "d", pos="left")
     for y0 in (0.0, -D):

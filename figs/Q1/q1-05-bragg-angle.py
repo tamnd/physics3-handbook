@@ -21,7 +21,7 @@ L = 2.6
 @figure("q1-05-bragg-angle", size=(WIDE, 2.4), alt=ALT)
 def bragg_angle(c):
     c.segment((-3.0, 0.0), (3.0, 0.0), color="ink", width=style.CURVE)
-    c.text((3.0, 0.0), "plane", pos="right", gap=4)
+    c.text((3.0, 0.0), "plane", pos="above left", gap=4)
     c.segment((0.0, 0.0), (0.0, 1.9), color="ink", width=style.CTRL, dash="dashed")
     c.text((0.0, 1.9), "normal", pos="above", gap=3)
     c.arrow((-L * CS, L * SN), (0.0, 0.0), color="accent", width=style.VECTOR)
