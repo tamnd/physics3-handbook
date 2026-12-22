@@ -2,7 +2,7 @@
 title: Calorimetry
 ---
 
-No meter reads heat directly, so how do we measure the heat capacity of a copper block? We let the block warm a body whose heat capacity we know, such as water, and read a thermometer. This is *calorimetry*, the measurement of heat. Its tools are a vessel that keeps heat in, a thermometer and the first law.
+No meter reads heat directly, so how do we measure the heat capacity of a copper block? We let the block warm a body whose heat capacity we know, such as water, and read a thermometer. This is **calorimetry**, the measurement of heat. Its tools are a vessel that keeps heat in, a thermometer and the first law.
 
 ## The method of mixtures
 
@@ -53,11 +53,11 @@ A flask slows the loss of heat, but it does not stop it. Some heat still creeps 
 
 During a mixture the heat leaks out while the block and the water are still evening out. So the highest reading falls short of the $T_\mathrm{f}$ of @eq:cal-mixture. A correction recovers most of the loss. Read the temperature every \qty{10}{s} for several minutes after the mixing. After the fast rise, the water cools slowly along a nearly straight line. Draw this line back to the moment of mixing, and read the temperature there. That is the temperature that the water would have reached if all the heat had moved at once, before any of it leaked.
 
+@fig:cal-cooling shows the gain. Use the highest reading, \qty{33.2}{°C}, to find the $c$ of aluminium by the formula above. It gives \qty{827}{J/(kg.K)}, which is \qty{8}{\%} low. The corrected \qty{34.0}{°C} gives \qty{890}{J/(kg.K)}, within \qty{1}{\%} of the value of the tables. The correction works well when the mixing is fast and the cooling slow, as here.
+
 ::: figure fig:cal-cooling {fig=t1-04-cooling width=1}
 The cooling correction, on a model of a mixture in a cup that leaks heat. A block of aluminium of \qty{1}{kg} at \qty{100}{°C} goes into \qty{1}{kg} of water at \qty{20}{°C} at $t = \qty{60}{s}$. The highest reading is \qty{33.2}{°C}. The line drawn back from the slow cooling gives \qty{34.0}{°C} at the moment of mixing. With no loss, the water would reach \qty{34.1}{°C}.
 :::
-
-@fig:cal-cooling shows the gain. Use the highest reading, \qty{33.2}{°C}, to find the $c$ of aluminium by the formula above. It gives \qty{827}{J/(kg.K)}, which is \qty{8}{\%} low. The corrected \qty{34.0}{°C} gives \qty{890}{J/(kg.K)}, within \qty{1}{\%} of the value of the tables. The correction works well when the mixing is fast and the cooling slow, as here.
 
 ::: check chk:cal-calorimetry
 1. You mix \qty{0.50}{kg} of water at \qty{80}{°C} with \qty{0.30}{kg} of water at \qty{20}{°C}. Find the final temperature.

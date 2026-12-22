@@ -1,7 +1,7 @@
 ---
 title: Hai nhiệt dung của chất khí
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/03-cal-cp-cv.md
-source_hash: "45d33cc1"
+source_hash: "6443c30d"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Vậy $C_p$ là độ tăng entanpi cho mỗi kelvin ở áp suất không đổ
 
 ## Tỉ số nhiệt dung
 
-Tỉ số của hai nhiệt dung có tên riêng của nó.
+**Tỉ số nhiệt dung** có kí hiệu riêng, vì nó quyết định đường đoạn nhiệt dốc đến mức nào.
 
 $$ \gamma = \frac{C_p}{C_V} . $$ {#eq:cal-gamma}
 
@@ -64,7 +64,7 @@ Nhiệt dung của nitơ và cacbon đioxit tăng theo nhiệt độ. Ở \qty{1
 
 ## Đường đoạn nhiệt
 
-Chương 3 đã nêu mà không chứng minh rằng khí lí tưởng trong một quá trình đoạn nhiệt chuẩn tĩnh giữ cho tích $pV^\gamma$ không đổi. Giờ ta có thể suy ra định luật này.
+Chương 3 đã nêu mà không chứng minh rằng khí lí tưởng trong một quá trình đoạn nhiệt chuẩn tĩnh giữ cho tích $pV^\gamma$ không đổi. Giờ đã có $C_V$ và $\gamma$, ta có thể suy ra định luật này.
 
 ::: derivation der:cal-adiabat (Đường đoạn nhiệt của khí lí tưởng)
 Xét $n$ mol khí lí tưởng có $C_V$ không đổi. Trong một bước nhỏ chuẩn tĩnh không trao đổi nhiệt, nguyên lí thứ nhất cho $\mathrm{d}U = -p\,\mathrm{d}V$. Với khí lí tưởng, $\mathrm{d}U = C_V\,\mathrm{d}T$ và $p = nRT/V$, nên

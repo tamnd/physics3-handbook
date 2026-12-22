@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.49pt" height="176.43pt" viewBox="0 0 331.49 176.43">
-<!-- figure t1-04-two-heatings from figs/T1/t1-04-two-heatings.py, function two_heatings; no label -->
-<metadata id="m3-figure">{"name": "t1-04-two-heatings", "source": "figs/T1/t1-04-two-heatings.py", "function": "two_heatings", "labels": [], "sha256": "d10e536cb4f330effba079efe90264215d6c7d5bcb335b1db25a1f7098ffde4e", "alt": "A sketch in two panels. Each shows a gas in a cylinder on a hot plate, with an arrow labelled Q going up into the gas. (a) Two pins lock the piston, so the volume stays fixed. The label reads Q equals C V delta T, and W equals 0. (b) The piston is free and carries a weight. It has risen from its old place, shown dashed, and the gas has done the work W prime equals p delta V. The label reads Q equals C p delta T."}</metadata>
+<!-- figure t1-04-two-heatings from figs/T1/t1-04-two-heatings.py, function two_heatings; fig:cal-two-heatings -->
+<metadata id="m3-figure">{"name": "t1-04-two-heatings", "source": "figs/T1/t1-04-two-heatings.py", "function": "two_heatings", "labels": ["fig:cal-two-heatings"], "sha256": "d10e536cb4f330effba079efe90264215d6c7d5bcb335b1db25a1f7098ffde4e", "alt": "A sketch in two panels. Each shows a gas in a cylinder on a hot plate, with an arrow labelled Q going up into the gas. (a) Two pins lock the piston, so the volume stays fixed. The label reads Q equals C V delta T, and W equals 0. (b) The piston is free and carries a weight. It has risen from its old place, shown dashed, and the gas has done the work W prime equals p delta V. The label reads Q equals C p delta T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

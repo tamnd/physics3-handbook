@@ -1,7 +1,7 @@
 ---
 title: Nhiệt dung và ẩn nhiệt
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/index.md
-source_hash: "caec40fb"
+source_hash: "06708440"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Hãy thử các câu sau trước. Nếu trả lời sai, hãy đọc lại @sec
 
 ## Dự đoán
 
-::: figure fig:cal-predict {fig=t1-04-predict width=0.85}
+::: figure fig:cal-predict {fig=t1-04-predict width=0.7}
 Hai khối \qty{1}{kg} ở \qty{100}{°C}, một bằng đồng và một bằng nhôm, được thả vào hai bình kín, mỗi bình chứa \qty{1}{kg} nước ở \qty{20}{°C}.
 :::
 

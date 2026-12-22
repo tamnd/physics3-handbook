@@ -12,7 +12,7 @@ Petit and Dulong measured the specific heats of solid elements near room tempera
 Petit and Dulong measured the specific heats of thirteen solid elements, from bismuth to sulfur. They multiplied each by the relative weight of the atom of the element. The thirteen products all lie within \qty{2.1}{\%} of their mean, with a spread of \qty{1.3}{\%} [@petit1819, p. 403].
 :::
 
-The table below copies their numbers, with a last column added. To turn a product into today's units, multiply by 16, the molar mass of oxygen in \qty{}{g/mol}. Then multiply by \qty{4.186}{J/(g.K)}, the specific heat of water. The result is the heat capacity of one mole of their atoms, in \qty{}{J/(mol.K)}.
+The table below copies their numbers, with a last column added. To turn a product into today's units, multiply by 16, the molar mass of oxygen in \unit{g/mol}. Then multiply by \qty{4.186}{J/(g.K)}, the specific heat of water. The result is the heat capacity of one mole of their atoms, in \unit{J/(mol.K)}.
 
 | Element | $c$ (water = 1) | weight (O = 1) | product | $C_\mathrm{m}$ (J/(mol K)) |
 | --- | --- | --- | --- | --- |

@@ -1,12 +1,12 @@
 ---
 title: Phép đo nhiệt lượng
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/02-cal-calorimetry.md
-source_hash: "1019db31"
+source_hash: "fb460dd1"
 translator: agent
 reviewed_by: ""
 ---
 
-Không có dụng cụ nào đọc thẳng ra nhiệt lượng, vậy làm sao đo được nhiệt dung của một khối đồng? Ta để khối đồng làm nóng một vật đã biết nhiệt dung, như nước, rồi đọc nhiệt kế. Đó là *phép đo nhiệt lượng*. Dụng cụ của nó là một bình giữ được nhiệt, một nhiệt kế và nguyên lí thứ nhất.
+Không có dụng cụ nào đọc thẳng ra nhiệt lượng, vậy làm sao đo được nhiệt dung của một khối đồng? Ta để khối đồng làm nóng một vật đã biết nhiệt dung, như nước, rồi đọc nhiệt kế. Đó là **phép đo nhiệt lượng**. Dụng cụ của nó là một bình giữ được nhiệt, một nhiệt kế và nguyên lí thứ nhất.
 
 ## Phương pháp hỗn hợp
 
@@ -57,11 +57,11 @@ Bình giữ nhiệt làm nhiệt mất đi chậm hơn, nhưng không chặn đ�
 
 Trong lúc trộn, nhiệt thoát ra ngoài ngay khi khối kim loại và nước còn đang cân bằng nhiệt độ với nhau. Vì thế số đo cao nhất thấp hơn $T_\mathrm{f}$ của @eq:cal-mixture. Một phép hiệu chỉnh lấy lại được phần lớn lượng mất này. Hãy đọc nhiệt độ mỗi \qty{10}{s} trong vài phút sau khi trộn. Sau đoạn tăng nhanh, nước nguội chậm theo một đường gần thẳng. Kéo dài đường này ngược về thời điểm trộn và đọc nhiệt độ ở đó. Đó là nhiệt độ mà nước sẽ đạt nếu toàn bộ nhiệt lượng truyền ngay một lúc, trước khi kịp thoát ra chút nào.
 
+@fig:cal-cooling cho thấy cái lợi của phép hiệu chỉnh. Dùng số đo cao nhất, \qty{33.2}{°C}, để tìm $c$ của nhôm theo công thức ở trên. Kết quả là \qty{827}{J/(kg.K)}, thấp hơn \qty{8}{\%}. Giá trị đã hiệu chỉnh \qty{34.0}{°C} cho \qty{890}{J/(kg.K)}, lệch không tới \qty{1}{\%} so với bảng số. Phép hiệu chỉnh cho kết quả tốt khi trộn nhanh còn nguội chậm, như ở đây.
+
 ::: figure fig:cal-cooling {fig=t1-04-cooling width=1}
 Hiệu chỉnh do nguội, trên một mô hình hỗn hợp trong chiếc cốc bị mất nhiệt. Một khối nhôm \qty{1}{kg} ở \qty{100}{°C} được thả vào \qty{1}{kg} nước ở \qty{20}{°C} lúc $t = \qty{60}{s}$. Số đo cao nhất là \qty{33.2}{°C}. Đường kéo dài ngược từ đoạn nguội chậm cho \qty{34.0}{°C} ở thời điểm trộn. Nếu không mất nhiệt, nước sẽ đạt \qty{34.1}{°C}.
 :::
-
-@fig:cal-cooling cho thấy cái lợi của phép hiệu chỉnh. Dùng số đo cao nhất, \qty{33.2}{°C}, để tìm $c$ của nhôm theo công thức ở trên. Kết quả là \qty{827}{J/(kg.K)}, thấp hơn \qty{8}{\%}. Giá trị đã hiệu chỉnh \qty{34.0}{°C} cho \qty{890}{J/(kg.K)}, lệch không tới \qty{1}{\%} so với bảng số. Phép hiệu chỉnh cho kết quả tốt khi trộn nhanh còn nguội chậm, như ở đây.
 
 ::: check chk:cal-calorimetry
 1. Bạn trộn \qty{0.50}{kg} nước ở \qty{80}{°C} với \qty{0.30}{kg} nước ở \qty{20}{°C}. Tìm nhiệt độ cuối.

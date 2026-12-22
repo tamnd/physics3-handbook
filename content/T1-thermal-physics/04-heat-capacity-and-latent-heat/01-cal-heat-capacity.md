@@ -34,7 +34,7 @@ $$ C_\mathrm{m} = M c . $$ {#eq:cal-molar}
 
 ## Water stands out
 
-@fig:cal-materials shows $c$ for twelve materials near room temperature. Water heads the list by far. Per kilogram, it takes almost twice the heat of oak, nearly five times that of aluminium and eleven times that of copper. This is why the litre of water in the pan takes so long to warm. Heat capacity and temperature answer different questions: how much heat a change of temperature costs, and which way heat flows.
+@fig:cal-materials shows $c$ for twelve materials near room temperature. Water heads the list by far. Per kilogram, it takes almost twice the heat of oak, nearly five times that of aluminium and eleven times that of copper. This is why the litre of water in the pan takes so long to warm. A large heat capacity does not make a body hot. It tells how much heat a change of temperature costs, while the temperature tells which way heat flows.
 
 ::: figure fig:cal-materials {fig=t1-04-materials width=1}
 The specific heat capacity of twelve materials near \qty{25}{°C}. The metals come from the JANAF tables [@chase1998] and water from the NIST tables [@lemmon2026]. The rest are typical values from engineering tables [@bergman2011]. Air is taken at a fixed pressure.
@@ -51,7 +51,7 @@ A bath holds \qty{150}{L} of water at \qty{15}{°C}, straight from the tap. Find
 
 *Solve.* A litre of water has a mass of \qty{1.0}{kg}, so $m = \qty{150}{kg}$. By @eq:cal-specific,
 $$ Q = m c \,\Delta T = \qty{150}{kg} \times \qty{4186}{J/(kg.K)} \times \qty{25}{K} = \qty{15.7}{MJ} . $$
-One kilowatt hour is \qty{3.6}{MJ}, so this is \qty{4.36}{kWh}. The heater gives \qty{10}{kJ} each second, so it needs $\qty{15.7}{MJ}/\qty{10}{kW} = \qty{1570}{s}$, or \qty{26}{min}.
+One kilowatt hour is \qty{3.6}{MJ}, so this is \qty{4.36}{kW.h}. The heater gives \qty{10}{kJ} each second, so it needs $\qty{15.7}{MJ}/\qty{10}{kW} = \qty{1570}{s}$, or \qty{26}{min}.
 
 *Check.* Round $c$ to \qty{4}{kJ/(kg.K)}. Then $150 \times 25 \times 4$ kilojoules make \qty{15}{MJ}, close to the answer. A water heater in a home has about this power, and it does take a good part of an hour to fill a hot bath.
 :::

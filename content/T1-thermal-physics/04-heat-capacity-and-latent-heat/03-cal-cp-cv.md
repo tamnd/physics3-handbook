@@ -44,7 +44,7 @@ So $C_p$ is the rise of the enthalpy for each kelvin at a fixed pressure. In the
 
 ## The ratio of the heat capacities
 
-The ratio of the two heat capacities has its own name.
+The **ratio of the heat capacities** gets a symbol of its own, since it sets how steep an adiabat is.
 
 $$ \gamma = \frac{C_p}{C_V} . $$ {#eq:cal-gamma}
 
@@ -60,7 +60,7 @@ The heat capacities of nitrogen and carbon dioxide rise with the temperature. At
 
 ## The adiabat
 
-Chapter 3 stated without proof that an ideal gas in a quasi-static adiabatic process keeps $pV^\gamma$ fixed. We can now derive this law.
+Chapter 3 stated without proof that an ideal gas in a quasi-static adiabatic process keeps $pV^\gamma$ fixed. With $C_V$ and $\gamma$ in hand, we can now derive this law.
 
 ::: derivation der:cal-adiabat (The adiabat of an ideal gas)
 Take $n$ moles of an ideal gas with a fixed $C_V$. In a small quasi-static step with no heat, the first law gives $\mathrm{d}U = -p\,\mathrm{d}V$. For an ideal gas $\mathrm{d}U = C_V\,\mathrm{d}T$ and $p = nRT/V$, so

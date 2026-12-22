@@ -1,9 +1,9 @@
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/chapter.yaml
-source_hash: "78d45471"
+source_hash: "8bf0e408"
 translator: agent
 reviewed_by: ""
 title: Nhiệt dung và ẩn nhiệt
-budget: 26
+budget: 34
 concepts: [heat-capacity, specific-heat-capacity, molar-heat-capacity, calorimetry, enthalpy, heat-capacity-ratio, latent-heat]
 figures: [t1-04-opening, t1-04-predict, t1-04-materials, t1-04-mixture, t1-04-cooling, t1-04-two-heatings, t1-04-gas-heat-capacities, t1-04-adiabat, t1-04-heating-curve, t1-04-dulong-petit, t1-04-cold-solids, t1-04-lab-setup, t1-04-lab-fit, t1-04-lab-coins]
 sims: []

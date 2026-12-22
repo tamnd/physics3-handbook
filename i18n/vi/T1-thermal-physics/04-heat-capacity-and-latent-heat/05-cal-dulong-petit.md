@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt dung của chất rắn"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/05-cal-dulong-petit.md
-source_hash: "1bc2118a"
+source_hash: "3a1a34e1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Petit và Dulong đo nhiệt dung riêng của các nguyên tố rắn gần nhi
 Petit và Dulong đo nhiệt dung riêng của mười ba nguyên tố rắn, từ bitmut tới lưu huỳnh. Họ nhân mỗi giá trị với khối lượng tương đối của nguyên tử nguyên tố đó. Cả mười ba tích đều nằm trong khoảng \qty{2.1}{\%} quanh giá trị trung bình, với độ phân tán \qty{1.3}{\%} [@petit1819, p. 403].
 :::
 
-Bảng dưới đây chép lại các số của họ, thêm một cột cuối. Muốn đổi một tích sang đơn vị ngày nay, nhân với 16, khối lượng mol của oxi tính bằng \qty{}{g/mol}. Rồi nhân với \qty{4.186}{J/(g.K)}, nhiệt dung riêng của nước. Kết quả là nhiệt dung của một mol nguyên tử, tính bằng \qty{}{J/(mol.K)}.
+Bảng dưới đây chép lại các số của họ, thêm một cột cuối. Muốn đổi một tích sang đơn vị ngày nay, nhân với 16, khối lượng mol của oxi tính bằng \unit{g/mol}. Rồi nhân với \qty{4.186}{J/(g.K)}, nhiệt dung riêng của nước. Kết quả là nhiệt dung của một mol nguyên tử, tính bằng \unit{J/(mol.K)}.
 
 | Nguyên tố | $c$ (nước = 1) | khối lượng (O = 1) | tích | $C_\mathrm{m}$ (J/(mol K)) |
 | --- | --- | --- | --- | --- |

@@ -11,7 +11,7 @@ The kit of part 1 of @lab:cal-kettle, not to scale. The kettle is plugged into a
 ::: lab lab:cal-kettle (The kettle and the coins) {kind=home kit=maker}
 *Goal.* Heat five masses of water in a kettle, and read the energy and the rise of temperature of each. Fit a straight line, and find the specific heat capacity of water and the heat capacity of the kettle. Then drop hot coins into cold water in a vacuum flask, and find the specific heat capacity of the coins.
 
-*Kit.* You need an electric kettle that you can switch off by hand, and a plug-in energy meter that reads to \qty{0.001}{kWh}. Add a kitchen scale that reads to \qty{1}{g}, and the DS18B20 probe and the Arduino of @lab:tem-jar-zero. For part 2 you need a vacuum flask with a stopper, a small pan, a tea strainer, kitchen tongs and \qty{0.100}{kg} of silver-coloured coins. Twenty US coins of five cents weigh \qty{0.100}{kg}. They are cupronickel, three parts copper to one part nickel by mass. Coins of other countries may be other alloys.
+*Kit.* You need an electric kettle that you can switch off by hand, and a plug-in energy meter that reads to \qty{0.001}{kW.h}. Add a kitchen scale that reads to \qty{1}{g}, and the DS18B20 probe and the Arduino of @lab:tem-jar-zero. For part 2 you need a vacuum flask with a stopper, a small pan, a tea strainer, kitchen tongs and \qty{0.100}{kg} of silver-coloured coins. Twenty US coins of five cents weigh \qty{0.100}{kg}. They are cupronickel, three parts copper to one part nickel by mass. Coins of other countries may be other alloys.
 
 *Steps, part 1.*
 
@@ -28,7 +28,7 @@ The kit of part 1 of @lab:cal-kettle, not to scale. The kettle is plugged into a
 8. Put the coins in the strainer and hang it in a pan of boiling water for five minutes. The coins are then at \qty{100}{°C}.
 9. Start the readings, one every \qty{15}{s}. At \qty{60}{s}, lift the strainer, shake off the drops and tip the coins into the flask. Close it, swirl it and read on for five minutes in all.
 
-Why stop at \qty{57}{°C} and not at the boil? Near the boil, water starts to evaporate fast. Each gram of steam takes \qty{2.3}{kJ} away without any rise of temperature, as @sec:cal-latent-heat showed. The element is also hotter than the water when you switch off. It goes on giving heat for a while, so the reading climbs a little more before it settles.
+Each run stops near \qty{57}{°C}, well short of the boil, for two reasons. Near the boil, water starts to evaporate fast. Each gram of steam takes \qty{2.3}{kJ} away without any rise of temperature, as @sec:cal-latent-heat showed. The element is also hotter than the water when you switch off. It goes on giving heat for a while, so the reading climbs a little more before it settles.
 
 ::: safety
 Boiling water and steam scald. Keep the kettle on a firm, dry surface, with its cable out of the way. Never touch the element, and never run the kettle empty. Keep the cable of the probe out of the steam and the water, since only the steel tube is sealed. Handle the strainer and the hot coins with tongs, never with fingers. Keep children away from the pan and the kettle.
@@ -41,7 +41,7 @@ Boiling water and steam scald. Keep the kettle on a firm, dry surface, with its 
 $$ E = c\,m\,\Delta T + C_\mathrm{k}\,\Delta T . $$ {#eq:cal-kettle}
 Plot $E$ against $m\,\Delta T$. If each run has nearly the same rise, the points fall on a straight line. Its slope is $c$, and its intercept is $C_\mathrm{k}\,\Delta T$.
 
-*Simulated readings.* The readings below are simulated readings, not a measurement. They come from a kettle of \qty{2.2}{kW} with a heat capacity of \qty{620}{J/K}. It loses \qty{2.5}{W} to the room for each kelvin above \qty{20}{°C}. Each temperature is rounded to the step of the probe, \qty{0.0625}{K} [@maxim2019ds18b20]. Each energy is rounded to the step of the meter, \qty{0.001}{kWh} or \qty{3.6}{kJ}.
+*Simulated readings.* The readings below are simulated readings, not a measurement. They come from a kettle of \qty{2.2}{kW} with a heat capacity of \qty{620}{J/K}. It loses \qty{2.5}{W} to the room for each kelvin above \qty{20}{°C}. Each temperature is rounded to the step of the probe, \qty{0.0625}{K} [@maxim2019ds18b20]. Each energy is rounded to the step of the meter, \qty{0.001}{kW.h} or \qty{3.6}{kJ}.
 
 | $m$ (kg) | $\theta_1$ (°C) | $\theta_2$ (°C) | $\Delta T$ (K) | $m\,\Delta T$ (kg K) | $E$ (kWh) | $E$ (kJ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ The highest reading by itself would give \qty{386}{J/(kg.K)}, \qty{3}{\%} too lo
 
 ::: check chk:cal-kettle-lab
 1. Why does the line of $E$ against $m\,\Delta T$ not pass through the origin?
-2. How many kilojoules is one step of a meter that reads to \qty{0.001}{kWh}? What share is it of the \qty{122}{kJ} of the first run?
+2. How many kilojoules is one step of a meter that reads to \qty{0.001}{kW.h}? What share is it of the \qty{122}{kJ} of the first run?
 3. A student lets the kettle switch itself off at the boil in each run. How would this change $E$ and the slope?
 4. Leave out the heat capacity of the flask, and find $c_\mathrm{x}$ from the same readings.
 5. The coins carry \qty{1}{g} of boiling water into the flask. Does $c_\mathrm{x}$ come out too high or too low, and by about how much?

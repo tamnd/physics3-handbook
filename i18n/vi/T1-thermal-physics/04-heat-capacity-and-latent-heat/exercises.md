@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/exercises.md
-source_hash: "2d78cca9"
+source_hash: "43630ec5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một chảo nhôm \qty{2.0}{kg} và một nồi chứa \qty{2.0}{kg} nước, m
 :::
 
 ::: exercise exr:cal-shower {level=1 kind=estimation}
-Vòi sen chảy trong \qty{8}{min}, mỗi phút \qty{8}{L}. Nước vào ở \qty{10}{°C} và ra khỏi vòi ở \qty{40}{°C}. (a) Ước lượng nhiệt lượng cần, theo mêgajun và theo kilôoát giờ. (b) Một máy nước nóng trực tiếp đun nước ngay khi nước chảy qua. Nó phải có công suất bao nhiêu? (c) Vì sao loại máy này cần một đường dây điện riêng và to?
+Vòi sen chảy trong \qty{8}{min}, mỗi phút \qty{8}{L}. Nước vào ở \qty{10}{°C} và ra khỏi vòi ở \qty{40}{°C}. (a) Ước lượng nhiệt lượng cần, theo megajun và theo kilôoát giờ. (b) Một máy nước nóng trực tiếp đun nước ngay khi nước chảy qua. Nó phải có công suất bao nhiêu? (c) Vì sao loại máy này cần một đường dây điện riêng và to?
 :::
 
 ::: exercise exr:cal-water-molar {level=1 kind=computation}
@@ -103,5 +103,5 @@ Các bảng nhiệt hoá học cho nhiệt dung mol của đồng là \qty{16.01
 ## Thực hành: ấm đun nước và những đồng xu
 
 ::: exercise exr:cal-kettle-data {level=2 kind=data}
-Một bạn sinh viên làm lại @lab:cal-kettle với ba khối lượng nước. Mỗi lần bạn đun nước nóng thêm \qty{50.0}{K} và đọc một ổ cắm đo điện năng hiển thị tới \qty{0.0001}{kWh}. Số đo mô phỏng: \qty{0.0351}{kWh} với \qty{0.500}{kg}, \qty{0.0641}{kWh} với \qty{1.000}{kg} và \qty{0.0932}{kWh} với \qty{1.500}{kg}. (a) Tìm hệ số góc của năng lượng theo khối lượng, và từ đó tìm nhiệt dung riêng của nước. (b) Tìm tung độ gốc, theo kilôjun. (c) Tung độ gốc ứng với cái gì, và vì sao hệ số góc không phụ thuộc vào nó?
+Một bạn sinh viên làm lại @lab:cal-kettle với ba khối lượng nước. Mỗi lần bạn đun nước nóng thêm \qty{50.0}{K} và đọc một ổ cắm đo điện năng hiển thị tới \qty{0.0001}{kW.h}. Số đo mô phỏng: \qty{0.0351}{kW.h} với \qty{0.500}{kg}, \qty{0.0641}{kW.h} với \qty{1.000}{kg} và \qty{0.0932}{kW.h} với \qty{1.500}{kg}. (a) Tìm hệ số góc của năng lượng theo khối lượng, và từ đó tìm nhiệt dung riêng của nước. (b) Tìm tung độ gốc, theo kilôjun. (c) Tung độ gốc ứng với cái gì, và vì sao hệ số góc không phụ thuộc vào nó?
 :::

@@ -99,5 +99,5 @@ Tables of thermochemistry give the molar heat capacity of copper as \qty{16.010}
 ## Lab: the kettle and the coins
 
 ::: exercise exr:cal-kettle-data {level=2 kind=data}
-A student repeats @lab:cal-kettle with three masses of water. Each time she warms the water by \qty{50.0}{K} and reads a meter that shows \qty{0.0001}{kWh}. Simulated readings: \qty{0.0351}{kWh} for \qty{0.500}{kg}, \qty{0.0641}{kWh} for \qty{1.000}{kg} and \qty{0.0932}{kWh} for \qty{1.500}{kg}. (a) Find the slope of the energy against the mass, and from it the specific heat of water. (b) Find the intercept, in kilojoules. (c) What does the intercept stand for, and why does the slope not depend on it?
+A student repeats @lab:cal-kettle with three masses of water. Each time she warms the water by \qty{50.0}{K} and reads a meter that shows \qty{0.0001}{kW.h}. Simulated readings: \qty{0.0351}{kW.h} for \qty{0.500}{kg}, \qty{0.0641}{kW.h} for \qty{1.000}{kg} and \qty{0.0932}{kW.h} for \qty{1.500}{kg}. (a) Find the slope of the energy against the mass, and from it the specific heat of water. (b) Find the intercept, in kilojoules. (c) What does the intercept stand for, and why does the slope not depend on it?
 :::

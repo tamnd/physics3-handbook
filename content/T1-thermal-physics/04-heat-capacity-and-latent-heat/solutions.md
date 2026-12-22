@@ -66,11 +66,11 @@ title: Solutions
 :::
 
 ::: answer exr:cal-shower
-(a) About \qty{8}{MJ}, or \qty{2.2}{kWh}. (b) About \qty{17}{kW}. (c) The current is large, about \qty{70}{A} at \qty{230}{V}.
+(a) About \qty{8}{MJ}, or \qty{2.2}{kW.h}. (b) About \qty{17}{kW}. (c) The current is large, about \qty{70}{A} at \qty{230}{V}.
 :::
 
 ::: solution exr:cal-shower
-(a) The shower uses $8 \times 8 = \qty{64}{L}$, which is \qty{64}{kg} of water. It warms by \qty{30}{K}, so $Q = 64 \times 4186 \times 30 = \qty{8.0}{MJ}$. That is $8.0/3.6 = \qty{2.2}{kWh}$. (b) The heat comes in \qty{480}{s}, so the power is $\qty{8.0}{MJ}/\qty{480}{s} = \qty{17}{kW}$. (c) At \qty{230}{V} a power of \qty{17}{kW} needs a current of about \qty{70}{A}. A thin cable would grow hot, so the heater needs a thick cable and its own fuse.
+(a) The shower uses $8 \times 8 = \qty{64}{L}$, which is \qty{64}{kg} of water. It warms by \qty{30}{K}, so $Q = 64 \times 4186 \times 30 = \qty{8.0}{MJ}$. That is $8.0/3.6 = \qty{2.2}{kW.h}$. (b) The heat comes in \qty{480}{s}, so the power is $\qty{8.0}{MJ}/\qty{480}{s} = \qty{17}{kW}$. (c) At \qty{230}{V} a power of \qty{17}{kW} needs a current of about \qty{70}{A}. A thin cable would grow hot, so the heater needs a thick cable and its own fuse.
 :::
 
 ::: answer exr:cal-water-molar
@@ -210,57 +210,46 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-heating-program
-(a) The program keeps the energy $E$ and works out the state from it. Each stage needs a fixed amount of energy: \qty{42.0}{kJ} to warm the ice, \qty{334}{kJ} to melt it, \qty{418.6}{kJ} to warm the water and \qty{2256}{kJ} to boil it.
+(a) The package `examples/T1/heatcurve` does (a) and (b), and its tests check the times below. It keeps the energy $E$ and works out the state from it. Each stage needs a fixed amount of energy: \qty{42.0}{kJ} to warm the ice, \qty{334}{kJ} to melt it, \qty{418.6}{kJ} to warm the water and \qty{2256}{kJ} to boil it. The constants `M`, `CIce`, `CW`, `LF`, `LV` and `T0` of the package hold the data of the problem.
 
-```go
-package main
-
-import "fmt"
-
-const (
-	m    = 1.0    // kg
-	cIce = 2100.0 // J/(kg K)
-	cW   = 4186.0 // J/(kg K)
-	lF   = 334e3  // J/kg
-	lV   = 2256e3 // J/kg
-	t0   = -20.0  // °C
-)
-
-// state turns the energy e into the stage (0 to 4),
+```go file=examples/T1/heatcurve/heatcurve.go region=curve
+// State turns the energy e that has gone in into the stage (0 to 4),
 // the temperature and the fraction melted or boiled.
-func state(e float64) (stage int, t, frac float64) {
-	e1 := m * cIce * (0 - t0)
-	e2 := e1 + m*lF
-	e3 := e2 + m*cW*100
-	e4 := e3 + m*lV
-	switch {
-	case e < e1:
-		return 0, t0 + e/(m*cIce), 0
-	case e < e2:
-		return 1, 0, (e - e1) / (m * lF)
-	case e < e3:
-		return 2, (e - e2) / (m * cW), 1
-	case e < e4:
-		return 3, 100, (e - e3) / (m * lV)
-	}
-	return 4, 100, 1
+func State(e float64) (stage int, t, frac float64) {
+    e1 := M * CIce * (0 - T0)
+    e2 := e1 + M*LF
+    e3 := e2 + M*CW*100
+    e4 := e3 + M*LV
+    switch {
+    case e < e1:
+        return 0, T0 + e/(M*CIce), 0
+    case e < e2:
+        return 1, 0, (e - e1) / (M * LF)
+    case e < e3:
+        return 2, (e - e2) / (M * CW), 1
+    case e < e4:
+        return 3, 100, (e - e3) / (M * LV)
+    }
+    return 4, 100, 1
 }
 
-func main() {
-	p := 2000.0 // W
-	e, last := 0.0, 0
-	for s := 1; last < 4; s++ {
-		e += p * 1.0
-		st, t, _ := state(e)
-		if st > last {
-			fmt.Printf("stage %d ends at %d s, T = %.1f C\n", last+1, s, t)
-			last = st
-		}
-	}
+// Ends steps the time by 1 s with a heater of power p in watts, and
+// returns the first whole second after the end of each stage.
+func Ends(p float64) [4]int {
+    var ends [4]int
+    e, last := 0.0, 0
+    for s := 1; last < 4; s++ {
+        e += p * 1.0
+        st, _, _ := State(e)
+        for ; last < st; last++ {
+            ends[last] = s
+        }
+    }
+    return ends
 }
 ```
 
-(b) It prints 21, 188, 398 and \qty{1526}{s}. The exact times are $42000/2000$, $376000/2000$, $794600/2000$ and $3050600/2000$ seconds, which are 21, 188, 397.3 and \qty{1525.3}{s}. A step of \qty{1}{s} finds the first whole second after each, as it should. (c) With \qty{1.0}{kW} every stage takes twice as long, and the curve stretches along the time axis. The two flat parts stay at \qty{0}{°C} and \qty{100}{°C}, because those depend on the pressure, not on the heater.
+(b) `Ends(2000)` returns 21, 188, 398 and \qty{1526}{s}. The exact times are $42000/2000$, $376000/2000$, $794600/2000$ and $3050600/2000$ seconds, which are 21, 188, 397.3 and \qty{1525.3}{s}. A step of \qty{1}{s} finds the first whole second after each, as it should. (c) With \qty{1.0}{kW} every stage takes twice as long, and the curve stretches along the time axis. The two flat parts stay at \qty{0}{°C} and \qty{100}{°C}, because those depend on the pressure, not on the heater.
 :::
 
 ::: answer exr:cal-petit-spread
@@ -284,9 +273,9 @@ A spreadsheet or a few lines of a program do the sums. Use $n - 1$ in the standa
 :::
 
 ::: answer exr:cal-kettle-data
-(a) \qty{0.0581}{kWh/kg}, which gives \qty{4183}{J/(kg.K)}. (b) About \qty{22}{kJ}. (c) The heat taken in by the kettle and lost to the air.
+(a) \qty{0.0581}{kW.h/kg}, which gives \qty{4183}{J/(kg.K)}. (b) About \qty{22}{kJ}. (c) The heat taken in by the kettle and lost to the air.
 :::
 
 ::: solution exr:cal-kettle-data
-(a) The three points lie on a line. Its slope is $(0.0932 - 0.0351)/1.000 = \qty{0.0581}{kWh/kg}$, and \qty{1}{kWh} is \qty{3.6}{MJ}, so the slope is \qty{209.2}{kJ/kg}. For a warming of \qty{50.0}{K}, $c = 209200/50.0 = \qty{4183}{J/(kg.K)}$. (b) The line through the mean point gives the intercept $0.0641 - 0.0581 = \qty{0.0060}{kWh}$, or \qty{22}{kJ}. (c) With no water at all, the kettle would still need energy to warm its element and its body. That part is the same for each mass, so it shifts the line but does not change its slope. The loss to the air is different: it grows with the time of heating, so it tilts the line, as the lab shows.
+(a) The three points lie on a line. Its slope is $(0.0932 - 0.0351)/1.000 = \qty{0.0581}{kW.h/kg}$, and \qty{1}{kW.h} is \qty{3.6}{MJ}, so the slope is \qty{209.2}{kJ/kg}. For a warming of \qty{50.0}{K}, $c = 209200/50.0 = \qty{4183}{J/(kg.K)}$. (b) The line through the mean point gives the intercept $0.0641 - 0.0581 = \qty{0.0060}{kW.h}$, or \qty{22}{kJ}. (c) With no water at all, the kettle would still need energy to warm its element and its body. That part is the same for each mass, so it shifts the line but does not change its slope. The loss to the air is different: it grows with the time of heating, so it tilts the line, as the lab shows.
 :::

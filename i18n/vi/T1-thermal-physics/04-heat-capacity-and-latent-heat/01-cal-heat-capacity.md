@@ -1,12 +1,12 @@
 ---
 title: Nhiệt dung
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/01-cal-heat-capacity.md
-source_hash: "7957ee68"
+source_hash: "8e94fef4"
 translator: agent
 reviewed_by: ""
 ---
 
-Vì sao một lít nước trên bếp phải mất vài phút mới ấm lên, trong khi cái nồi không chỉ cần vài giây? Mỗi giây ngọn lửa cho cả hai cùng một nhiệt lượng. Chúng khác nhau ở nhiệt lượng mà mỗi thứ cần để nóng thêm một kelvin. Mục này đặt tên cho đại lượng đó và so sánh nó giữa các vật liệu quen thuộc.
+Vì sao một lít nước trên bếp phải mất vài phút mới ấm lên, trong khi cái nồi rỗng chỉ cần vài giây? Mỗi giây ngọn lửa cho cả hai cùng một nhiệt lượng. Chúng khác nhau ở nhiệt lượng mà mỗi thứ cần để nóng thêm một kelvin. Mục này đặt tên cho đại lượng đó và so sánh nó giữa các vật liệu quen thuộc.
 
 ## Nhiệt lượng cho mỗi kelvin
 
@@ -29,7 +29,7 @@ $$ Q = m c \,\Delta T . $$ {#eq:cal-specific}
 
 Với phần lớn các chất, $c$ thay đổi ít trong khoảng vài chục kelvin. Nước lỏng ở áp suất khí quyển có $c$ nằm giữa \qty{4179}{J/(kg.K)} và \qty{4219}{J/(kg.K)} từ \qty{0}{°C} đến \qty{95}{°C} [@lemmon2026]. Độ chênh đó là \qty{1}{\%}. Sách này dùng $c = \qty{4186}{J/(kg.K)}$ cho nước, như Chương 3. Các bảng số cho \qty{4188}{J/(kg.K)} ở \qty{15}{°C} và \qty{4184}{J/(kg.K)} ở \qty{20}{°C}, nên 4186 là giá trị ở gần \qty{17}{°C}.
 
-Các nhà hóa học thường đếm lượng chất theo mol. Khi đó nhiệt dung của một mol là thước đo tự nhiên.
+Các nhà hoá học thường đếm lượng chất theo mol. Khi đó nhiệt dung của một mol là thước đo tự nhiên.
 
 ::: definition def:cal-molar-heat-capacity (Nhiệt dung mol)
 **Nhiệt dung mol** $C_\mathrm{m}$ của một chất là nhiệt dung của một vật làm bằng chất đó chia cho lượng chất của vật, $C_\mathrm{m} = C/n$. Đơn vị của nó là \unit{J/(mol.K)}. Với khối lượng mol $M$ tính bằng kilôgam trên mol,
@@ -38,7 +38,7 @@ $$ C_\mathrm{m} = M c . $$ {#eq:cal-molar}
 
 ## Nước nổi bật
 
-@fig:cal-materials cho $c$ của mười hai chất ở gần nhiệt độ phòng. Nước đứng đầu, bỏ xa các chất khác. Tính trên mỗi kilôgam, nước cần nhiệt lượng gần gấp đôi gỗ sồi, gần gấp năm lần nhôm và gấp mười một lần đồng. Vì thế lít nước trong nồi mới lâu nóng như vậy. Nhiệt dung và nhiệt độ trả lời hai câu hỏi khác nhau: đổi nhiệt độ thì tốn bao nhiêu nhiệt lượng, và nhiệt truyền theo chiều nào.
+@fig:cal-materials cho $c$ của mười hai chất ở gần nhiệt độ phòng. Nước đứng đầu, bỏ xa các chất khác. Tính trên mỗi kilôgam, nước cần nhiệt lượng gần gấp đôi gỗ sồi, gần gấp năm lần nhôm và gấp mười một lần đồng. Vì thế lít nước trong nồi mới lâu nóng như vậy. Nhiệt dung lớn không làm vật nóng hơn. Nhiệt dung cho biết đổi nhiệt độ thì tốn bao nhiêu nhiệt lượng, còn nhiệt độ cho biết nhiệt truyền theo chiều nào.
 
 ::: figure fig:cal-materials {fig=t1-04-materials width=1}
 Nhiệt dung riêng của mười hai chất ở gần \qty{25}{°C}. Số liệu của các kim loại lấy từ bảng JANAF [@chase1998], của nước từ bảng NIST [@lemmon2026]. Các chất còn lại lấy giá trị điển hình từ bảng số kĩ thuật [@bergman2011]. Không khí được lấy ở áp suất không đổi.
@@ -55,7 +55,7 @@ Một bồn tắm chứa \qty{150}{L} nước \qty{15}{°C} lấy thẳng từ v
 
 *Giải.* Một lít nước có khối lượng \qty{1.0}{kg}, nên $m = \qty{150}{kg}$. Theo @eq:cal-specific,
 $$ Q = m c \,\Delta T = \qty{150}{kg} \times \qty{4186}{J/(kg.K)} \times \qty{25}{K} = \qty{15.7}{MJ} . $$
-Một kilôoát giờ bằng \qty{3.6}{MJ}, nên nhiệt lượng này là \qty{4.36}{kWh}. Mỗi giây bình đun cho \qty{10}{kJ}, nên nó cần $\qty{15.7}{MJ}/\qty{10}{kW} = \qty{1570}{s}$, tức \qty{26}{min}.
+Một kilôoát giờ bằng \qty{3.6}{MJ}, nên nhiệt lượng này là \qty{4.36}{kW.h}. Mỗi giây bình đun cho \qty{10}{kJ}, nên nó cần $\qty{15.7}{MJ}/\qty{10}{kW} = \qty{1570}{s}$, tức \qty{26}{min}.
 
 *Kiểm tra.* Làm tròn $c$ thành \qty{4}{kJ/(kg.K)}. Khi đó $150 \times 25 \times 4$ kilôjun là \qty{15}{MJ}, gần với đáp số. Bình nóng lạnh trong nhà có công suất cỡ này, và quả thật phải mất gần một giờ mới có một bồn nước nóng.
 :::

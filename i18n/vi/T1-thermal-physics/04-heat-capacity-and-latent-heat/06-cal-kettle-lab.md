@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ấm đun nước và đồng xu"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/06-cal-kettle-lab.md
-source_hash: "cc606a3d"
+source_hash: "be90c99d"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Bộ dụng cụ phần 1 của @lab:cal-kettle, hình không theo tỉ lệ. �
 ::: lab lab:cal-kettle (Ấm đun nước và đồng xu) {kind=home kit=maker}
 *Mục tiêu.* Đun năm khối lượng nước trong ấm, đọc năng lượng và độ tăng nhiệt độ của mỗi lần. Khớp một đường thẳng, tìm nhiệt dung riêng của nước và nhiệt dung của ấm. Sau đó thả đồng xu nóng vào nước lạnh trong bình giữ nhiệt và tìm nhiệt dung riêng của đồng xu.
 
-*Dụng cụ.* Cần ấm đun nước điện tắt được bằng tay, và ổ cắm đo điện năng đọc tới \qty{0.001}{kWh}. Thêm cân nhà bếp đọc tới \qty{1}{g}, cùng đầu dò DS18B20 và Arduino của @lab:tem-jar-zero. Phần 2 cần bình giữ nhiệt có nút, nồi nhỏ, rây lọc trà, kẹp gắp và \qty{0.100}{kg} đồng xu màu bạc. Hai mươi đồng năm xu của Mỹ nặng \qty{0.100}{kg}. Chúng làm bằng đồng bạch, ba phần đồng và một phần niken theo khối lượng. Tiền xu của nước khác có thể là hợp kim khác.
+*Dụng cụ.* Cần ấm đun nước điện tắt được bằng tay, và ổ cắm đo điện năng đọc tới \qty{0.001}{kW.h}. Thêm cân nhà bếp đọc tới \qty{1}{g}, cùng đầu dò DS18B20 và Arduino của @lab:tem-jar-zero. Phần 2 cần bình giữ nhiệt có nút, nồi nhỏ, rây lọc trà, kẹp gắp và \qty{0.100}{kg} đồng xu màu bạc. Hai mươi đồng năm xu của Mỹ nặng \qty{0.100}{kg}. Chúng làm bằng đồng bạch, ba phần đồng và một phần niken theo khối lượng. Tiền xu của nước khác có thể là hợp kim khác.
 
 *Các bước, phần 1.*
 
@@ -32,7 +32,7 @@ Bộ dụng cụ phần 1 của @lab:cal-kettle, hình không theo tỉ lệ. �
 8. Cho đồng xu vào rây và treo rây trong nồi nước sôi năm phút. Khi đó đồng xu ở \qty{100}{°C}.
 9. Bắt đầu đọc, mỗi \qty{15}{s} một lần. Ở giây thứ 60, nhấc rây lên, vẩy sạch giọt nước và đổ đồng xu vào bình. Đậy bình, lắc nhẹ và đọc tiếp cho đủ năm phút.
 
-Vì sao dừng ở \qty{57}{°C} mà không đợi nước sôi? Gần điểm sôi, nước bắt đầu bay hơi nhanh. Mỗi gam hơi nước mang đi \qty{2.3}{kJ} mà không làm tăng nhiệt độ, như @sec:cal-latent-heat đã chỉ ra. Lúc tắt ấm, dây nung cũng nóng hơn nước. Nó còn toả nhiệt thêm một lúc, nên số đọc tăng thêm chút ít rồi mới ổn định.
+Mỗi lần đun dừng ở khoảng \qty{57}{°C}, còn xa điểm sôi, vì hai lẽ. Gần điểm sôi, nước bắt đầu bay hơi nhanh. Mỗi gam hơi nước mang đi \qty{2.3}{kJ} mà không làm tăng nhiệt độ, như @sec:cal-latent-heat đã chỉ ra. Lúc tắt ấm, dây nung cũng nóng hơn nước. Nó còn toả nhiệt thêm một lúc, nên số đọc tăng thêm chút ít rồi mới ổn định.
 
 ::: safety
 Nước sôi và hơi nước gây bỏng. Đặt ấm trên mặt phẳng chắc và khô, để dây điện tránh lối đi. Không bao giờ chạm vào dây nung, và không bao giờ bật ấm rỗng. Giữ dây của đầu dò tránh xa hơi nước và nước, vì chỉ ống thép được bịt kín. Cầm rây và đồng xu nóng bằng kẹp gắp, không bao giờ bằng tay. Để trẻ em tránh xa nồi và ấm.
@@ -45,7 +45,7 @@ Nước sôi và hơi nước gây bỏng. Đặt ấm trên mặt phẳng chắ
 $$ E = c\,m\,\Delta T + C_\mathrm{k}\,\Delta T . $$ {#eq:cal-kettle}
 Vẽ $E$ theo $m\,\Delta T$. Nếu độ tăng nhiệt độ của các lần đun gần như bằng nhau, các điểm nằm trên một đường thẳng. Hệ số góc của nó là $c$, còn tung độ gốc là $C_\mathrm{k}\,\Delta T$.
 
-*Số đọc mô phỏng.* Các số đọc dưới đây là số đọc mô phỏng, không phải kết quả đo. Chúng được tạo cho ấm \qty{2.2}{kW} có nhiệt dung \qty{620}{J/K}. Ấm hao hụt \qty{2.5}{W} ra phòng cho mỗi kelvin trên \qty{20}{°C}. Mỗi nhiệt độ được làm tròn theo bước của đầu dò, \qty{0.0625}{K} [@maxim2019ds18b20]. Mỗi năng lượng được làm tròn theo bước của ổ đo, \qty{0.001}{kWh} hay \qty{3.6}{kJ}.
+*Số đọc mô phỏng.* Các số đọc dưới đây là số đọc mô phỏng, không phải kết quả đo. Chúng được tạo cho ấm \qty{2.2}{kW} có nhiệt dung \qty{620}{J/K}. Ấm hao hụt \qty{2.5}{W} ra phòng cho mỗi kelvin trên \qty{20}{°C}. Mỗi nhiệt độ được làm tròn theo bước của đầu dò, \qty{0.0625}{K} [@maxim2019ds18b20]. Mỗi năng lượng được làm tròn theo bước của ổ đo, \qty{0.001}{kW.h} hay \qty{3.6}{kJ}.
 
 | $m$ (kg) | $\theta_1$ (°C) | $\theta_2$ (°C) | $\Delta T$ (K) | $m\,\Delta T$ (kg K) | $E$ (kWh) | $E$ (kJ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Nếu chỉ dùng số đọc cao nhất thì được \qty{386}{J/(kg.K)}, th�
 
 ::: check chk:cal-kettle-lab
 1. Vì sao đường $E$ theo $m\,\Delta T$ không đi qua gốc toạ độ?
-2. Một bước của ổ đo đọc tới \qty{0.001}{kWh} là bao nhiêu kilôjun? Nó chiếm bao nhiêu phần của \qty{122}{kJ} trong lần đun đầu?
+2. Một bước của ổ đo đọc tới \qty{0.001}{kW.h} là bao nhiêu kilôjun? Nó chiếm bao nhiêu phần của \qty{122}{kJ} trong lần đun đầu?
 3. Một học sinh để ấm tự ngắt khi sôi ở mỗi lần đun. Điều này làm $E$ và hệ số góc thay đổi thế nào?
 4. Bỏ qua nhiệt dung của bình, tìm $c_\mathrm{x}$ từ cùng các số đọc.
 5. Đồng xu mang theo \qty{1}{g} nước sôi vào bình. $c_\mathrm{x}$ tìm được sẽ cao hơn hay thấp hơn, và khoảng bao nhiêu?

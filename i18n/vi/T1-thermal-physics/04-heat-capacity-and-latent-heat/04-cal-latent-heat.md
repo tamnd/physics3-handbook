@@ -1,7 +1,7 @@
 ---
 title: "Ẩn nhiệt"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/04-cal-latent-heat.md
-source_hash: "023827f2"
+source_hash: "6ffc4e08"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Làm nóng chảy \qty{2}{kg} nước đá cần gấp đôi nhiệt lượng so
 ::: definition def:cal-latent-heat (Ẩn nhiệt)
 **Ẩn nhiệt** $L$ của một sự chuyển pha là nhiệt lượng làm \qty{1}{kg} chất chuyển từ pha này sang pha kia. Sự chuyển pha diễn ra ở nhiệt độ và áp suất không đổi. Khối lượng $m$ chuyển pha thì nhận nhiệt lượng
 $$ Q = mL . $$ {#eq:cal-latent}
-**Nhiệt nóng chảy riêng** $L_\mathrm{f}$ ứng với sự nóng chảy, **nhiệt hoá hơi riêng** $L_\mathrm{v}$ ứng với sự sôi. Cả hai đo bằng \qty{}{J/kg}. Quá trình ngược lại, đông đặc hay ngưng tụ, toả ra đúng nhiệt lượng ấy.
+**Nhiệt nóng chảy riêng** $L_\mathrm{f}$ ứng với sự nóng chảy, **nhiệt hoá hơi riêng** $L_\mathrm{v}$ ứng với sự sôi. Cả hai đo bằng \unit{J/kg}. Quá trình ngược lại, đông đặc hay ngưng tụ, toả ra đúng nhiệt lượng ấy.
 :::
 
 Với nước ở áp suất khí quyển, $L_\mathrm{f} = \qty{334}{kJ/kg}$ ở \qty{0}{°C}. Bảng NIST cho $L_\mathrm{v} = 2675{,}6 - 419{,}2 = \qty{2256}{kJ/kg}$ ở \qty{100}{°C}, là hiệu entanpi của hơi nước và của nước [@lemmon2026]. Ẩn nhiệt phụ thuộc nhiệt độ chuyển pha. Nước bay hơi ở \qty{34}{°C} cần khoảng \qty{2420}{kJ/kg} [@lemmon2026].

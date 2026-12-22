@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/solutions.md
-source_hash: "06206eb7"
+source_hash: "045dcebf"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,11 +70,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:cal-shower
-(a) Khoảng \qty{8}{MJ}, tức \qty{2.2}{kWh}. (b) Khoảng \qty{17}{kW}. (c) Dòng điện lớn, khoảng \qty{70}{A} ở \qty{230}{V}.
+(a) Khoảng \qty{8}{MJ}, tức \qty{2.2}{kW.h}. (b) Khoảng \qty{17}{kW}. (c) Dòng điện lớn, khoảng \qty{70}{A} ở \qty{230}{V}.
 :::
 
 ::: solution exr:cal-shower
-(a) Vòi sen dùng $8 \times 8 = \qty{64}{L}$, tức \qty{64}{kg} nước. Nước nóng thêm \qty{30}{K}, nên $Q = 64 \times 4186 \times 30 = \qty{8.0}{MJ}$. Đó là $8{,}0/3{,}6 = \qty{2.2}{kWh}$. (b) Nhiệt lượng ấy phải cấp trong \qty{480}{s}, nên công suất là $\qty{8.0}{MJ}/\qty{480}{s} = \qty{17}{kW}$. (c) Ở \qty{230}{V}, công suất \qty{17}{kW} cần dòng điện khoảng \qty{70}{A}. Dây mảnh sẽ nóng lên, nên máy cần dây to và cầu chì riêng.
+(a) Vòi sen dùng $8 \times 8 = \qty{64}{L}$, tức \qty{64}{kg} nước. Nước nóng thêm \qty{30}{K}, nên $Q = 64 \times 4186 \times 30 = \qty{8.0}{MJ}$. Đó là $8{,}0/3{,}6 = \qty{2.2}{kW.h}$. (b) Nhiệt lượng ấy phải cấp trong \qty{480}{s}, nên công suất là $\qty{8.0}{MJ}/\qty{480}{s} = \qty{17}{kW}$. (c) Ở \qty{230}{V}, công suất \qty{17}{kW} cần dòng điện khoảng \qty{70}{A}. Dây mảnh sẽ nóng lên, nên máy cần dây to và cầu chì riêng.
 :::
 
 ::: answer exr:cal-water-molar
@@ -214,57 +214,46 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: solution exr:cal-heating-program
-(a) Chương trình lưu năng lượng $E$ và tính trạng thái từ nó. Mỗi giai đoạn cần một lượng năng lượng xác định: \qty{42.0}{kJ} để làm ấm nước đá, \qty{334}{kJ} để làm tan, \qty{418.6}{kJ} để làm ấm nước và \qty{2256}{kJ} để làm sôi cạn.
+(a) Gói `examples/T1/heatcurve` làm phần (a) và (b), và các phép kiểm thử của nó kiểm tra các thời điểm dưới đây. Gói lưu năng lượng $E$ và tính trạng thái từ đó. Mỗi giai đoạn cần một lượng năng lượng xác định: \qty{42.0}{kJ} để làm ấm nước đá, \qty{334}{kJ} để làm tan, \qty{418.6}{kJ} để làm ấm nước và \qty{2256}{kJ} để làm sôi cạn. Các hằng `M`, `CIce`, `CW`, `LF`, `LV` và `T0` của gói giữ số liệu của bài.
 
-```go
-package main
-
-import "fmt"
-
-const (
-	m    = 1.0    // kg
-	cIce = 2100.0 // J/(kg K)
-	cW   = 4186.0 // J/(kg K)
-	lF   = 334e3  // J/kg
-	lV   = 2256e3 // J/kg
-	t0   = -20.0  // °C
-)
-
-// state turns the energy e into the stage (0 to 4),
+```go file=examples/T1/heatcurve/heatcurve.go region=curve
+// State turns the energy e that has gone in into the stage (0 to 4),
 // the temperature and the fraction melted or boiled.
-func state(e float64) (stage int, t, frac float64) {
-	e1 := m * cIce * (0 - t0)
-	e2 := e1 + m*lF
-	e3 := e2 + m*cW*100
-	e4 := e3 + m*lV
-	switch {
-	case e < e1:
-		return 0, t0 + e/(m*cIce), 0
-	case e < e2:
-		return 1, 0, (e - e1) / (m * lF)
-	case e < e3:
-		return 2, (e - e2) / (m * cW), 1
-	case e < e4:
-		return 3, 100, (e - e3) / (m * lV)
-	}
-	return 4, 100, 1
+func State(e float64) (stage int, t, frac float64) {
+    e1 := M * CIce * (0 - T0)
+    e2 := e1 + M*LF
+    e3 := e2 + M*CW*100
+    e4 := e3 + M*LV
+    switch {
+    case e < e1:
+        return 0, T0 + e/(M*CIce), 0
+    case e < e2:
+        return 1, 0, (e - e1) / (M * LF)
+    case e < e3:
+        return 2, (e - e2) / (M * CW), 1
+    case e < e4:
+        return 3, 100, (e - e3) / (M * LV)
+    }
+    return 4, 100, 1
 }
 
-func main() {
-	p := 2000.0 // W
-	e, last := 0.0, 0
-	for s := 1; last < 4; s++ {
-		e += p * 1.0
-		st, t, _ := state(e)
-		if st > last {
-			fmt.Printf("stage %d ends at %d s, T = %.1f C\n", last+1, s, t)
-			last = st
-		}
-	}
+// Ends steps the time by 1 s with a heater of power p in watts, and
+// returns the first whole second after the end of each stage.
+func Ends(p float64) [4]int {
+    var ends [4]int
+    e, last := 0.0, 0
+    for s := 1; last < 4; s++ {
+        e += p * 1.0
+        st, _, _ := State(e)
+        for ; last < st; last++ {
+            ends[last] = s
+        }
+    }
+    return ends
 }
 ```
 
-(b) Chương trình in ra 21, 188, 398 và \qty{1526}{s}. Thời điểm chính xác là $42000/2000$, $376000/2000$, $794600/2000$ và $3050600/2000$ giây, tức 21, 188, 397,3 và \qty{1525.3}{s}. Bước \qty{1}{s} tìm ra giây nguyên đầu tiên sau mỗi thời điểm, đúng như mong đợi. (c) Với \qty{1.0}{kW}, mỗi giai đoạn kéo dài gấp đôi, và đường cong giãn ra theo trục thời gian. Hai đoạn nằm ngang vẫn ở \qty{0}{°C} và \qty{100}{°C}, vì chúng phụ thuộc áp suất chứ không phụ thuộc bộ đun.
+(b) `Ends(2000)` trả về 21, 188, 398 và \qty{1526}{s}. Thời điểm chính xác là $42000/2000$, $376000/2000$, $794600/2000$ và $3050600/2000$ giây, tức 21, 188, 397,3 và \qty{1525.3}{s}. Bước \qty{1}{s} tìm ra giây nguyên đầu tiên sau mỗi thời điểm, đúng như mong đợi. (c) Với \qty{1.0}{kW}, mỗi giai đoạn kéo dài gấp đôi, và đường cong giãn ra theo trục thời gian. Hai đoạn nằm ngang vẫn ở \qty{0}{°C} và \qty{100}{°C}, vì chúng phụ thuộc áp suất chứ không phụ thuộc bộ đun.
 :::
 
 ::: answer exr:cal-petit-spread
@@ -288,9 +277,9 @@ Dùng bảng tính hoặc vài dòng chương trình để cộng. Trong độ l
 :::
 
 ::: answer exr:cal-kettle-data
-(a) \qty{0.0581}{kWh/kg}, cho \qty{4183}{J/(kg.K)}. (b) Khoảng \qty{22}{kJ}. (c) Nhiệt lượng ấm đun nhận vào và nhiệt mất ra không khí.
+(a) \qty{0.0581}{kW.h/kg}, cho \qty{4183}{J/(kg.K)}. (b) Khoảng \qty{22}{kJ}. (c) Nhiệt lượng ấm đun nhận vào và nhiệt mất ra không khí.
 :::
 
 ::: solution exr:cal-kettle-data
-(a) Ba điểm nằm trên một đường thẳng. Hệ số góc là $(0{,}0932 - 0{,}0351)/1{,}000 = \qty{0.0581}{kWh/kg}$, và \qty{1}{kWh} bằng \qty{3.6}{MJ}, nên hệ số góc là \qty{209.2}{kJ/kg}. Với mức nóng lên \qty{50.0}{K}, $c = 209200/50{,}0 = \qty{4183}{J/(kg.K)}$. (b) Đường thẳng qua điểm trung bình cho tung độ gốc $0{,}0641 - 0{,}0581 = \qty{0.0060}{kWh}$, tức \qty{22}{kJ}. (c) Dù không có nước, ấm vẫn cần năng lượng để làm nóng dây đun và thân ấm. Phần ấy như nhau với mọi khối lượng, nên nó dời đường thẳng mà không đổi hệ số góc. Nhiệt thất thoát ra không khí thì khác: nó tăng theo thời gian đun, nên nó làm đường thẳng nghiêng thêm, như bài thực hành cho thấy.
+(a) Ba điểm nằm trên một đường thẳng. Hệ số góc là $(0{,}0932 - 0{,}0351)/1{,}000 = \qty{0.0581}{kW.h/kg}$, và \qty{1}{kW.h} bằng \qty{3.6}{MJ}, nên hệ số góc là \qty{209.2}{kJ/kg}. Với mức nóng lên \qty{50.0}{K}, $c = 209200/50{,}0 = \qty{4183}{J/(kg.K)}$. (b) Đường thẳng qua điểm trung bình cho tung độ gốc $0{,}0641 - 0{,}0581 = \qty{0.0060}{kW.h}$, tức \qty{22}{kJ}. (c) Dù không có nước, ấm vẫn cần năng lượng để làm nóng dây đun và thân ấm. Phần ấy như nhau với mọi khối lượng, nên nó dời đường thẳng mà không đổi hệ số góc. Nhiệt thất thoát ra không khí thì khác: nó tăng theo thời gian đun, nên nó làm đường thẳng nghiêng thêm, như bài thực hành cho thấy.
 :::
