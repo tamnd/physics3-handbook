@@ -1168,7 +1168,7 @@
   term:
     en: paraxial approximation
     vi: gần đúng cận trục
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/01-lns-surface
   prerequisites: [snells-law]
 - id: focal-length
   term:
@@ -1176,19 +1176,19 @@
     vi: tiêu cự
   forms:
     en: [focal lengths]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/02-lns-thin-lens
   prerequisites: [paraxial-approximation]
 - id: optical-power
   term:
     en: optical power
     vi: độ tụ
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/02-lns-thin-lens
   prerequisites: [focal-length]
 - id: thin-lens-equation
   term:
     en: thin lens equation
     vi: công thức thấu kính mỏng
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/02-lns-thin-lens
   prerequisites: [focal-length]
 - id: real-image
   term:
@@ -1196,7 +1196,7 @@
     vi: ảnh thật
   forms:
     en: [real images]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/03-lns-images
   prerequisites: [thin-lens-equation]
 - id: virtual-image
   term:
@@ -1204,13 +1204,13 @@
     vi: ảnh ảo
   forms:
     en: [virtual images]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/03-lns-images
   prerequisites: [thin-lens-equation]
 - id: lateral-magnification
   term:
     en: lateral magnification
     vi: số phóng đại ảnh
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/03-lns-images
   prerequisites: [thin-lens-equation]
 - id: ray-transfer-matrix
   term:
@@ -1218,25 +1218,25 @@
     vi: ma trận truyền tia
   forms:
     en: [ray transfer matrices]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/05-lns-matrices
   prerequisites: [paraxial-approximation]
 - id: principal-planes
   term:
     en: principal planes
     vi: mặt phẳng chính
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/05-lns-matrices
   prerequisites: [ray-transfer-matrix, focal-length]
 - id: spherical-aberration
   term:
     en: spherical aberration
     vi: quang sai cầu
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/06-lns-aberrations
   prerequisites: [paraxial-approximation]
 - id: chromatic-aberration
   term:
     en: chromatic aberration
     vi: sắc sai
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/06-lns-aberrations
   prerequisites: [focal-length, refractive-index]
 - id: accommodation
   term:

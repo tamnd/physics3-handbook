@@ -4674,6 +4674,35 @@ entries:
     vi: số phóng đại ảnh
     home: E3
     source: GDPT 2018
+  - en: converging lens
+    vi: thấu kính hội tụ
+    home: E3
+    source: GDPT 2018
+  - en: diverging lens
+    vi: thấu kính phân kì
+    home: E3
+    source: GDPT 2018
+  - en: focal point
+    vi: tiêu điểm
+    home: E3
+    source: GDPT 2018
+  - en: optical axis
+    vi: trục chính
+    home: E3
+    source: GDPT 2018
+    note: the axis of symmetry of a lens or a curved mirror
+  - en: dioptre
+    vi: điôp
+    home: E3
+    source: GDPT 2018
+  - en: concave mirror
+    vi: gương cầu lõm
+    home: E3
+    source: GDPT 2018
+  - en: convex mirror
+    vi: gương cầu lồi
+    home: E3
+    source: GDPT 2018
   - en: ray transfer matrix
     vi: ma trận truyền tia
     home: E3
