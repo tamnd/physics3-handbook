@@ -354,7 +354,7 @@ which is again a polynomial in $1/x$ times $e^{-1/x}$.
 
 (b) The energy is $\int\rho V\,\mathrm{d}x$, and with $\rho = qd^2\,\delta''$ it is $qd^2\,V''(0)$. Moving the derivatives onto $V$ twice gives two minus signs, so the sign stays.
 
-(c) The exact energy is $qV_0[2\cos(d/a) - 2] = -2qV_0(1 - \cos 0.2) = -2\times\qty{1.0e-9}{C}\times\qty{100}{V}\times 0.019933 = \qty{-3.98668e-9}{J}$. The limit gives $qd^2 V''(0) = -qd^2V_0/a^2 = \qty{-4.0e-9}{J}$. With $u = d/a$, the series $2(1 - \cos u) = u^2 - u^4/12$ gives the relative difference $u^2/12 = 0.33\,\%$, twice that of the dipole of @ex:dlt-dipole.
+(c) The exact energy is $qV_0[2\cos(d/a) - 2] = -2qV_0(1 - \cos 0.2) = -2\times\qty{1.0e-9}{C}\times\qty{100}{V}\times 0.0199334 = \qty{-3.98668e-9}{J}$. The limit gives $qd^2 V''(0) = -qd^2V_0/a^2 = \qty{-4.0e-9}{J}$. With $u = d/a$, the series $2(1 - \cos u) = u^2 - u^4/12$ gives the relative difference $u^2/12 = 0.33\,\%$, twice that of the dipole of @ex:dlt-dipole.
 :::
 
 ::: answer exr:dlt-glass-lab-q

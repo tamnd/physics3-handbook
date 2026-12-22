@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/solutions.md
-source_hash: "9ae77d96"
+source_hash: "eb706064"
 translator: agent
 reviewed_by: ""
 ---
@@ -358,7 +358,7 @@ lại là đa thức theo $1/x$ nhân với $e^{-1/x}$.
 
 (b) Năng lượng là $\int\rho V\,\mathrm{d}x$, và với $\rho = qd^2\,\delta''$ nó bằng $qd^2\,V''(0)$. Chuyển đạo hàm sang $V$ hai lần cho hai dấu trừ, nên dấu không đổi.
 
-(c) Năng lượng chính xác là $qV_0[2\cos(d/a) - 2] = -2qV_0(1 - \cos 0{,}2) = -2\times\qty{1.0e-9}{C}\times\qty{100}{V}\times 0{,}019933 = \qty{-3.98668e-9}{J}$. Giới hạn cho $qd^2 V''(0) = -qd^2V_0/a^2 = \qty{-4.0e-9}{J}$. Với $u = d/a$, chuỗi $2(1 - \cos u) = u^2 - u^4/12$ cho độ chênh tương đối $u^2/12 = 0{,}33\,\%$, gấp đôi của lưỡng cực trong @ex:dlt-dipole.
+(c) Năng lượng chính xác là $qV_0[2\cos(d/a) - 2] = -2qV_0(1 - \cos 0{,}2) = -2\times\qty{1.0e-9}{C}\times\qty{100}{V}\times 0{,}0199334 = \qty{-3.98668e-9}{J}$. Giới hạn cho $qd^2 V''(0) = -qd^2V_0/a^2 = \qty{-4.0e-9}{J}$. Với $u = d/a$, chuỗi $2(1 - \cos u) = u^2 - u^4/12$ cho độ chênh tương đối $u^2/12 = 0{,}33\,\%$, gấp đôi của lưỡng cực trong @ex:dlt-dipole.
 :::
 
 ::: answer exr:dlt-glass-lab-q
