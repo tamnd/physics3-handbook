@@ -6,7 +6,7 @@ translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Một tiếng vỗ tay, một tiếng tách và một tiếng trống đơn lẻ không lặp lại. Chúng không có chu kì, nên @eq:fou-series không áp dụng được cho chúng. Lối ra là giả sử rằng chúng lặp lại sau một thời gian dài $T$, rồi cho $T$ tăng không giới hạn. Các vạch của phổ ngày càng gần nhau hơn, và trong giới hạn chúng lấp đầy một đường cong trơn: biến đổi Fourier.
+Một tiếng vỗ tay, một tiếng tách và một tiếng trống đơn lẻ không lặp lại. Chúng không có chu kì, nên @eq:fou-series không áp dụng được cho chúng. Cách giải quyết là coi như chúng lặp lại sau một thời gian dài $T$, rồi cho $T$ tăng không giới hạn. Các vạch của phổ ngày càng gần nhau hơn, và trong giới hạn chúng lấp đầy một đường cong trơn: biến đổi Fourier.
 
 ## Một dãy xung {#sec:fou-pulse-train}
 
@@ -70,7 +70,7 @@ vì hàm mũ tiến tới không khi $t$ tăng. Nửa thứ hai cho cùng kết 
 $$ \frac{\lvert X(f)\rvert^2}{\lvert X(f_0)\rvert^2} = \frac{(\gamma/2)^2}{(\gamma/2)^2 + 4\pi^2(f - f_0)^2} . $$ {#eq:fou-note-spectrum}
 :::
 
-Với $\omega - \omega_0 = 2\pi(f - f_0)$, @eq:fou-note-spectrum chính là đường Lorentz @eq:rsn-lorentzian của Chương 3. Một dao động tử bị gõ ngân với phổ là đường cộng hưởng của chính nó. Phổ công suất giảm còn một nửa giá trị đỉnh tại $2\pi\lvert f - f_0\rvert = \gamma/2$, nên [độ rộng toàn phần ở nửa độ cao]{.idx} của nó là
+Với $\omega - \omega_0 = 2\pi(f - f_0)$, @eq:fou-note-spectrum chính là đường Lorentz @eq:rsn-lorentzian của Chương 3. Một dao động tử bị gõ sẽ ngân lên, và phổ của tiếng ngân chính là đường cộng hưởng của nó. Phổ công suất giảm còn một nửa giá trị đỉnh tại $2\pi\lvert f - f_0\rvert = \gamma/2$, nên [độ rộng toàn phần ở nửa độ cao]{.idx} của nó là
 $$ \frac{\gamma}{2\pi} = \frac{1}{2\pi\tau} = \frac{f_0}{Q} . $$ {#eq:fou-note-width}
 Đây là $\Delta\omega/2\pi$ của @eq:rsn-width, nay được đọc từ một nốt tắt dần thay vì từ một lực cưỡng bức. Có hai điều cần lưu ý về cách dùng từ. Độ rộng ở đây là độ rộng của phổ công suất $\lvert X\rvert^2$, không phải của $\lvert X\rvert$, vốn rộng hơn $\sqrt{3}$ lần. Và thời gian trong @eq:fou-note-width là thời gian tắt dần $\tau$ của năng lượng. Biên độ cần $2\tau$ để giảm đi $e$ lần. Tính theo thời gian đó, độ rộng là $1/(\pi \cdot 2\tau)$, và @eq:dmp-q trở thành $Q = \omega_0\tau = \pi f_0 \cdot 2\tau$.
 

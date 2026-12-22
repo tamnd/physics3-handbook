@@ -1,12 +1,12 @@
 ---
 title: Lực Coriolis
 source: content/M1-mechanics/13-accelerated-frames/06-coriolis-force.md
-source_hash: "7c6e92f1"
+source_hash: "6bba0246"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Một vật chuyển động trên mặt đất chịu lực Coriolis $-2m\boldsymbol{\Omega} \times \mathbf{v}'$ của Mục 13.4. Trên Trái Đất lực này nhỏ: nhiều nhất là $2\Omega v' = \qty{1.46e-4}{m/s^2}$ cho mỗi mét trên giây của tốc độ. Trong đời sống hằng ngày, ma sát của mặt đường, lực đẩy của bàn tay hay gió che khuất nó. Nhưng nó tác dụng liên tục và luôn về một phía. Qua một lần rơi dài, một chuyến bay dài hay một dao động chậm, nó cộng dồn lại. Mục này tìm hướng của nó trên mặt đất và theo dõi nó trong một hòn đá rơi, trong gió, trong một bồn rửa, trong đường bay của một quả đạn pháo và trong con lắc của Foucault.
+Treo một quả cầu nặng trên một sợi dây dài và cho nó dao động dọc theo một vạch kẻ trên sàn. Một giờ sau, hãy quay lại. Trừ khi bạn sống ở xích đạo, quả cầu không còn dao động dọc theo vạch đó nữa, dù bạn không thấy gì đẩy nó sang bên. Làm nó đổi hướng là lực Coriolis $-2m\boldsymbol{\Omega} \times \mathbf{v}'$ của Mục 13.4, lực tác dụng lên một vật chuyển động trên mặt đất. Lực này nhỏ: nhiều nhất là $2\Omega v' = \qty{1.46e-4}{m/s^2}$ cho mỗi mét trên giây của tốc độ. Trong đời sống hằng ngày, ma sát của mặt đường, lực đẩy của bàn tay hay gió lấn át nó. Nhưng nó tác dụng liên tục và luôn về một phía. Qua một lần rơi dài, một chuyến bay dài hay một dao động chậm, nó cộng dồn lại. Mục này tìm hướng của nó trên mặt đất và theo dõi nó trong một hòn đá rơi, trong gió, trong một bồn rửa, trong đường bay của một quả đạn pháo và trong con lắc của Foucault.
 
 ## Lực Coriolis trên mặt đất {#sec:coriolis-ground}
 
@@ -48,7 +48,7 @@ $$ a_\text{Cor} = 2\Omega v'\sin\lambda = \qty{3.09e-3}{m/s^2}. $$
 
 ## Một hòn đá rơi {#sec:falling-body}
 
-Bây giờ là câu trả lời cho câu hỏi Dự đoán ở đầu chương. Một hòn đá rơi không vận tốc đầu từ độ cao $H$. Vận tốc thẳng đứng của nó là $v'_z = -g t$, như trong Chương 1. Lực Coriolis chỉ làm vận tốc này thay đổi một chút, nên lấy $v'_z = -gt$ trong @eq:coriolis-local. Gia tốc về phía đông là $2\Omega g t\cos\lambda$. Lấy tích phân hai lần từ trạng thái đứng yên: hòn đá dời về phía đông một đoạn $\tfrac13\Omega g t^3\cos\lambda$. Nó rơi trong thời gian $t = \sqrt{2H/g}$, nên nó chạm đất về phía đông của điểm nằm ngay dưới chỗ thả, cách một đoạn
+Bây giờ bạn có thể trả lời câu hỏi Dự đoán ở đầu chương. Một hòn đá rơi không vận tốc đầu từ độ cao $H$. Vận tốc thẳng đứng của nó là $v'_z = -g t$, như trong Chương 1. Lực Coriolis chỉ làm vận tốc này thay đổi một chút, nên lấy $v'_z = -gt$ trong @eq:coriolis-local. Gia tốc về phía đông là $2\Omega g t\cos\lambda$. Lấy tích phân hai lần từ trạng thái đứng yên: hòn đá dời về phía đông một đoạn $\tfrac13\Omega g t^3\cos\lambda$. Nó rơi trong thời gian $t = \sqrt{2H/g}$, nên nó chạm đất về phía đông của điểm nằm ngay dưới chỗ thả, cách một đoạn
 
 $$ x = \tfrac13\Omega g t^3\cos\lambda = \tfrac13\Omega\sqrt{8H^3/g}\,\cos\lambda. $$ {#eq:eastward-deflection}
 
@@ -63,7 +63,7 @@ $$ t = \sqrt{\frac{2H}{g}} = \qty{4.515}{s}. $$
 
 $$ x = \tfrac13\Omega g t^3 = \qty{22.0}{mm}, $$
 
-về phía đông. Ở $45^\circ$, độ lệch nhỏ hơn $\cos 45^\circ$ lần: 15,5 mm.
+về phía đông. Ở $45^\circ$, độ lệch phải nhân với $\cos 45^\circ$: 15,5 mm.
 
 *Kiểm tra.* Trong hệ quy chiếu của các ngôi sao, đỉnh tháp xa trục Trái Đất hơn chân tháp 100 m, nên nó chuyển động về phía đông nhanh hơn $\Omega H = \qty{7.29}{mm/s}$. Hòn đá bắt đầu với tốc độ của đỉnh tháp, nên nó phải vượt lên trước chân tháp. Câu trả lời cho phần Dự đoán là: về phía đông, khoảng 2,2 cm.
 :::
@@ -92,7 +92,7 @@ $$ \frac{v^2/L}{2\Omega v\sin\lambda} = \frac{v}{2\Omega L\sin\lambda}, $$ {#eq:
 
 ## Chuyện hoang đường về bồn rửa {#sec:sink-myth}
 
-Nhiều người nói rằng nước trong [bồn rửa]{.idx} chảy xuống theo chiều ngược kim đồng hồ ở nửa bắc của Trái Đất và theo chiều kim đồng hồ ở nửa nam. Áp dụng @eq:rossby-number cho một bồn rửa. Nước chuyển động với tốc độ khoảng $v = \qty{0.1}{m/s}$ trên kích thước $L = \qty{0.3}{m}$, nên tỉ số khoảng 3200 ở $45^\circ$. Gia tốc Coriolis vào khoảng $\qty{1e-5}{m/s^2}$. Nước trong bồn vẫn còn chuyển động do lúc đổ nước vào, lòng bồn không tròn, và lỗ thoát không ở tâm. Mỗi điều đó cho những gia tốc lớn hơn hàng trăm hay hàng nghìn lần. @fig:sink-myth-numbers so sánh các độ lớn. Chiều xoáy trong một bồn rửa đến từ cách bạn đổ nước vào, và nó có thể là chiều nào cũng được.
+Có thể bạn đã nghe nói rằng nước trong [bồn rửa]{.idx} chảy xuống theo chiều ngược kim đồng hồ ở nửa bắc của Trái Đất và theo chiều kim đồng hồ ở nửa nam. Áp dụng @eq:rossby-number cho một bồn rửa. Nước chuyển động với tốc độ khoảng $v = \qty{0.1}{m/s}$ trên kích thước $L = \qty{0.3}{m}$, nên tỉ số khoảng 3200 ở $45^\circ$. Gia tốc Coriolis vào khoảng $\qty{1e-5}{m/s^2}$. Nước trong bồn vẫn còn chuyển động do lúc đổ nước vào, lòng bồn không tròn, và lỗ thoát không ở tâm. Mỗi điều đó cho những gia tốc lớn hơn hàng trăm hay hàng nghìn lần. @fig:sink-myth-numbers so sánh các độ lớn. Chiều xoáy trong một bồn rửa là do cách bạn đổ nước vào, và nó có thể là chiều nào cũng được.
 
 ::: figure fig:sink-myth-numbers {fig=m1-13-sink-myth-numbers width=1.0}
 Các gia tốc trong một bồn rửa và trong thời tiết, trên thang logarit, tính bằng m/s². Với bồn rửa, nước chuyển động 0,1 m/s trên 0,3 m; với thời tiết, gió 10 m/s quanh một vùng áp thấp rộng 1000 km; cả hai ở vĩ độ $45^\circ$. Trong bồn rửa, gia tốc $v^2/L$ của chỗ rẽ của dòng chảy lớn gấp 3200 lần gia tốc Coriolis. Trong thời tiết, gia tốc Coriolis lớn gấp mười lần $v^2/L$.

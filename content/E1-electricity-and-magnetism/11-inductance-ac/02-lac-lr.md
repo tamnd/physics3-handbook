@@ -2,7 +2,7 @@
 title: The LR circuit
 ---
 
-A coil and a resistor in series with a battery make the simplest circuit with an inductor, the **LR circuit**. @fig:lac-lr-circuit shows it with a switch of two positions. In position 1 the battery drives the current through $R$ and $L$. In position 2 the battery is out of the loop, and the coil drives the current round through $R$. In this section we find the current in both cases, and see why breaking the current of a coil makes a spark.
+Push a loaded shopping trolley from rest. It takes time to reach its speed, and when you stop pushing, it rolls on for a while. The current in a coil behaves in the same way, and the simplest circuit that shows it is a coil and a resistor in series with a battery, the **LR circuit**. @fig:lac-lr-circuit shows it with a switch of two positions. In position 1 the battery drives the current through $R$ and $L$. In position 2 the battery is out of the loop, and the coil drives the current round through $R$. In this section we find the current in both cases, and see why breaking the current of a coil makes a spark.
 
 ::: figure fig:lac-lr-circuit {fig=e1-11-lr-circuit width=0.55}
 An LR circuit. A battery $\mathcal{E}$, a resistor $R$ and a coil $L$ in series, with a switch $S$. In position 1 the battery is in the loop. In position 2 the battery is out of the loop, and $R$ and $L$ form a loop of their own.
@@ -35,7 +35,7 @@ The [time constant]{.idx sub="of an LR circuit"} sets the pace. After $\tau$, $2
 
 Now let the current reach $I_0$, and at a new $t = 0$ move the switch to position 2. The loop has $R$ and $L$ and no battery, so @eq:lac-lr-ode holds with $\mathcal{E} = 0$. Its solution with $I = I_0$ at $t = 0$ is
 $$ I(t) = I_0\,e^{-t/\tau} , $$ {#eq:lac-lr-fall}
-with the same $\tau = L/R$, @fig:lac-lr-curves (b). With no battery, the coil keeps the current going for a time of the order of $\tau$. The energy for it comes from the magnetic field of the coil, @sec:lac-energy.
+with the same $\tau = L/R$, @fig:lac-lr-curves (b). With no battery, the coil keeps the current going for a time of the order of $\tau$, as the trolley rolls on. The energy for it comes from the magnetic field of the coil, @sec:lac-energy.
 
 ::: example ex:lac-lr-90 (The time to 90 percent)
 A coil of $L = \qty{0.50}{H}$ is in series with a battery of $\mathcal{E} = \qty{9.0}{V}$. The wire of the coil and a resistor have together $R = \qty{20}{\Omega}$. After the switch closes, how long does the current take to reach 90 percent of its final value?
@@ -73,7 +73,7 @@ The currents in the two branches of @fig:lac-predict after the switch closes. Br
 
 ## The spark at switch-off
 
-Now open the switch of a coil that carries a current, with no second loop for the current. The current of the coil cannot stop at once. It keeps flowing for a short time and charges the small capacitance of the open switch and the wires. The voltage across the gap grows until the air breaks down and a [spark]{.idx sub="when a coil is switched off"} carries the current, @fig:lac-flyback (a).
+Now open the switch of a coil that carries a current, with no second loop for the current. The current of the coil cannot stop at once, but its path is cut. So it flows on for a short time and charges the small capacitance of the open switch and the wires. The voltage across the gap grows until the air breaks down and a [spark]{.idx sub="when a coil is switched off"} carries the current, @fig:lac-flyback (a).
 
 ::: estimate est:lac-spark (The voltage of the spark)
 Take the coil of @ex:lac-lr-90, with $L = \qty{0.50}{H}$ and $I = \qty{0.45}{A}$. Let the open switch and its wires have a capacitance of about $C = \qty{100}{pF}$. In @sec:lac-energy we show that the coil stores the energy $\tfrac12 LI^2$. If this energy all goes into the capacitance, $\tfrac12 LI^2 = \tfrac12 CV^2$, and

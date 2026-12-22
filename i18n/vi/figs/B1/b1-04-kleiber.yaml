@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-kleiber.py in Vietnamese.
+'$\text{man}$': '$\text{đàn ông}$'
+'$\text{woman}$': '$\text{phụ nữ}$'
+? 'A graph with logarithmic axes of the basal metabolic rate in watts, from 0.001 to 100 000, against the body mass in kilograms, from 0.01 to 10 000. A shaded band covers the masses from 0.15 to 679 kilograms. Three straight lines cross near 64 kilograms: the steepest is labelled m to the power 1, the middle one m to the power 3/4, and the least steep m to the power 2/3. Two dots on the middle line near 60 kilograms and 70 watts are labelled man and woman.'
+: 'Một đồ thị với các trục logarit của tốc độ chuyển hoá cơ bản tính bằng oát, từ 0,001 tới 100 000, theo khối lượng cơ thể tính bằng kilôgam, từ 0,01 tới 10 000. Một dải tô bóng phủ các khối lượng từ 0,15 tới 679 kilôgam. Ba đường thẳng cắt nhau gần 64 kilôgam: đường dốc nhất được ghi m mũ 1, đường ở giữa m mũ 3/4, và đường ít dốc nhất m mũ 2/3. Hai chấm trên đường ở giữa, gần 60 kilôgam và 70 oát, được ghi đàn ông và phụ nữ.'

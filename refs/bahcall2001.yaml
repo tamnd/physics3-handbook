@@ -1,0 +1,13 @@
+key: bahcall2001
+type: article
+authors: [John N. Bahcall, M. H. Pinsonneault, Sarbani Basu]
+title: "Solar Models: Current Epoch and Time Dependences, Neutrinos, and Helioseismological Properties"
+journal: The Astrophysical Journal
+volume: 555
+number: 2
+year: 2001
+pages: "990-1012"
+doi: 10.1086/321493
+url: https://arxiv.org/abs/astro-ph/0010346
+open: true
+note: The BP00 standard solar model, with the predicted neutrino fluxes and the chlorine, gallium and lithium rates of each source; data/A1/solar-neutrinos scales its chlorine rates to the B16 fluxes.

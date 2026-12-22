@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-03-parseval.py in Vietnamese.
+'(a)~in time': '(a)~theo thời gian'
+'(b)~in frequency': '(b)~theo tần số'
+'(a) A curve that falls from 1 at the time 0 toward zero by the time 3, with the area under it shaded. (b) A narrow peak of height about 0.16 at 0, against the offset of the frequency from minus 8 to 8, with the band from minus 1 to 1 under it shaded.': '(a) Một đường giảm từ 1 tại thời điểm 0 về phía không trước thời điểm 3, diện tích dưới nó được tô màu. (b) Một đỉnh hẹp cao khoảng 0,16 tại 0, theo độ lệch của tần số từ âm 8 tới 8, với dải từ âm 1 tới 1 dưới nó được tô màu.'

@@ -21,7 +21,7 @@ Charges outside do not change the flux, but they do change the field. The field 
 :::
 
 ::: misconception mis:gau-conductor-empty (The field in a conductor is zero because the charges are gone)
-The metal is full of charges: the electrons and the nuclei of its atoms. The field in it is zero because their fields and the fields of all other charges add to zero, not because there are no charges (@sec:gau-conductors). In @fig:gau-conductor-sphere, the field from outside is still there in the metal. The charges on the surface make a field that cancels it.
+The metal is full of charges: the electrons and the nuclei of its atoms. The field in it is zero because their fields and the fields of all other charges add to zero, not because there are no charges (@sec:gau-conductors). In @fig:gau-conductor-sphere, the field from outside is still there in the metal. What cancels it is the field of the charges on the surface.
 :::
 
 ::: misconception mis:gau-surface-real (The Gaussian surface must be a real object)

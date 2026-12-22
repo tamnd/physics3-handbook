@@ -39,11 +39,11 @@ Một vật khối lượng $m_1$ đập vào một vật khối lượng $m_2$ 
 :::
 
 ::: exercise exr:stacked-balls {level=3 kind=computation}
-Bạn giữ một quả bóng tennis \qty{58}{g} đặt trên một quả bóng rổ \qty{600}{g} và thả cả hai cùng lúc từ độ cao $h$, như @fig:exr-stacked-balls cho thấy. Quả bóng rổ chạm sàn trước và nảy lên. Sau đó, gần như ở cùng chỗ đó, nó gặp quả bóng tennis, lúc này vẫn đang chuyển động đi xuống. Coi cả hai va chạm là đàn hồi, và coi hai quả bóng là chất điểm. (a) Trong giới hạn quả bóng tennis có khối lượng không đáng kể, chứng tỏ rằng nó rời quả bóng rổ với tốc độ gấp ba tốc độ lúc nó tới, và lên đến độ cao $9h$. (b) Với các khối lượng thực, nó lên cao bao nhiêu? (c) Hãy thử làm việc này, ở ngoài trời. Vì sao quả bóng thật lên thấp hơn nhiều?
+Bạn giữ một quả bóng quần vợt \qty{58}{g} đặt trên một quả bóng rổ \qty{600}{g} và thả cả hai cùng lúc từ độ cao $h$, như @fig:exr-stacked-balls cho thấy. Quả bóng rổ chạm sàn trước và nảy lên. Sau đó, gần như ở cùng chỗ đó, nó gặp quả bóng quần vợt, lúc này vẫn đang chuyển động đi xuống. Coi cả hai va chạm là đàn hồi, và coi hai quả bóng là chất điểm. (a) Trong giới hạn quả bóng quần vợt có khối lượng không đáng kể, chứng tỏ rằng nó rời quả bóng rổ với tốc độ gấp ba tốc độ lúc nó tới, và lên đến độ cao $9h$. (b) Với các khối lượng thực, nó lên cao bao nhiêu? (c) Hãy thử làm việc này, ở ngoài trời. Vì sao quả bóng thật lên thấp hơn nhiều?
 :::
 
 ::: figure fig:exr-stacked-balls {fig=m1-07-exr-stacked-balls width=1}
-Một quả bóng tennis đặt trên một quả bóng rổ, được thả từ độ cao $h$. Quả bóng rổ nảy lên từ sàn, rồi quả bóng tennis nảy lên từ quả bóng rổ (@exr:stacked-balls).
+Một quả bóng quần vợt đặt trên một quả bóng rổ, được thả từ độ cao $h$. Quả bóng rổ nảy lên từ sàn, rồi quả bóng quần vợt nảy lên từ quả bóng rổ (@exr:stacked-balls).
 :::
 
 ::: exercise exr:car-crash-calories {level=1 kind=estimation}
@@ -89,7 +89,7 @@ Một đĩa trượt vào thành chắn theo góc $40^\circ$ và rời đi theo 
 :::
 
 ::: exercise exr:pucks-90 {level=2 kind=computation}
-Trên một bàn đệm khí, một đĩa trượt với $\qty{4.0}{m/s}$ đập vào một đĩa cùng khối lượng đang đứng yên. Sau va chạm, đĩa thứ nhất chuyển động theo góc $30^\circ$ so với đường đi ban đầu của nó, và đĩa thứ hai theo góc $45^\circ$ về phía bên kia, như @fig:exr-pucks-90 cho thấy. (a) Tìm tốc độ của cả hai đĩa. (b) Va chạm có đàn hồi không? Bao nhiêu phần động năng bị mất? (c) Không cần tính toán, làm sao bạn có thể biết điều đó chỉ từ hai góc?
+Trên một bàn đệm khí, một đĩa trượt với tốc độ $\qty{4.0}{m/s}$ đập vào một đĩa cùng khối lượng đang đứng yên. Sau va chạm, đĩa thứ nhất chuyển động theo góc $30^\circ$ so với đường đi ban đầu của nó, và đĩa thứ hai theo góc $45^\circ$ về phía bên kia, như @fig:exr-pucks-90 cho thấy. (a) Tìm tốc độ của cả hai đĩa. (b) Va chạm có đàn hồi không? Bao nhiêu phần động năng bị mất? (c) Không cần tính toán, làm sao bạn có thể biết điều đó chỉ từ hai góc?
 :::
 
 ::: figure fig:exr-pucks-90 {fig=m1-07-exr-pucks-90 width=1}
@@ -111,7 +111,7 @@ Một điện thoại $\qty{0.20}{kg}$ tuột khỏi tay ở độ cao $\qty{1.2
 :::
 
 ::: exercise exr:gravity-assist-head-on {level=3 kind=derivation}
-Một tàu thăm dò chuyển động với $v$ so với Mặt Trời, thẳng về phía một hành tinh đang chuyển động với $U$ theo chiều ngược lại. (a) Dùng hệ quy chiếu gắn với hành tinh để chứng tỏ rằng nếu hành tinh làm tàu bật thẳng trở lại, tàu rời đi với $v + 2U$. (b) Với Sao Mộc, $U = \qty{13.06}{km/s}$, và một tàu có $v = \qty{10.0}{km/s}$, hãy tìm tốc độ này. (c) Thật ra một hành tinh không thể làm một tàu bật thẳng trở lại. Trên một hypebol với tốc độ $u$ ở xa hành tinh, đường đi quay một góc $\delta$ với $\sin(\delta/2) = 1/\varepsilon$, trong đó tâm sai là $\varepsilon = 1 + r_\mathrm{p}u^2/(GM)$ và $r_\mathrm{p}$ là khoảng cách gần nhất (Chương 12). Với Sao Mộc, $GM = \qty{1.26687e17}{m^3/s^2}$ và bán kính là $\qty{71492}{km}$. Tìm góc quay lớn nhất, cho một lần bay sượt qua các đám mây, và tốc độ của tàu so với Mặt Trời sau đó.
+Một tàu thăm dò chuyển động với tốc độ $v$ so với Mặt Trời, thẳng về phía một hành tinh đang chuyển động với tốc độ $U$ theo chiều ngược lại. (a) Dùng hệ quy chiếu gắn với hành tinh để chứng tỏ rằng nếu hành tinh làm tàu bật thẳng trở lại, tàu rời đi với tốc độ $v + 2U$. (b) Với Sao Mộc, $U = \qty{13.06}{km/s}$, và một tàu có $v = \qty{10.0}{km/s}$, hãy tìm tốc độ này. (c) Thật ra một hành tinh không thể làm một tàu bật thẳng trở lại. Trên một hypebol với tốc độ $u$ ở xa hành tinh, đường đi quay một góc $\delta$ với $\sin(\delta/2) = 1/\varepsilon$, trong đó tâm sai là $\varepsilon = 1 + r_\mathrm{p}u^2/(GM)$ và $r_\mathrm{p}$ là khoảng cách gần nhất (Chương 12). Với Sao Mộc, $GM = \qty{1.26687e17}{m^3/s^2}$ và bán kính là $\qty{71492}{km}$. Tìm góc quay lớn nhất, cho một lần bay sượt qua các đám mây, và tốc độ của tàu so với Mặt Trời sau đó.
 :::
 
 ## Thí nghiệm

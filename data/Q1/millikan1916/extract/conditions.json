@@ -1,0 +1,33 @@
+{
+  "source": "Millikan 1916, Phys. Rev. 7, 355-388, Table I (page 372) and Table II (page 375), doi:10.1103/PhysRev.7.355",
+  "emitter": "sodium, a fresh surface cut by a knife in a vacuum of about 1e-7 mm of mercury",
+  "collector": "a cage of oxidised copper gauze",
+  "light": "single lines or groups of lines of a quartz mercury arc, selected by a monochromator",
+  "deflection": "deflection of the electrometer in millimetres in 30 seconds; only deflections between 3 mm and 80 mm were used, against saturation currents of 3000 mm to 31000 mm",
+  "potential_sign": "potential_V is the potential of the sodium with respect to the copper cage; the printed volts of the lines 5461 to 3126 are negative volts",
+  "misprint": "line 4339, first reading: printed 1.581, the steps of 0.052 V give 1.681, used in potential_V",
+  "contact_emf_V": 2.51,
+  "contact_emf_note": "the contact EMF between the sodium and the copper, measured with the plate of the apparatus; constant within 0.01 V during the run of Table I; 2.819 V just after a cut",
+  "line_2535_note": "Millikan corrected these readings for a back leak of about 20 mm and held the line less reliable than the others",
+  "intercept_error_V": 0.02,
+  "slope_fig6_V_s": 4.124e-15,
+  "slope_table2_mean_V_s": 4.131e-15,
+  "slope_final_V_s": 4.128e-15,
+  "e_millikan_esu": 4.774e-10,
+  "h_millikan_erg_s": 6.569e-27,
+  "threshold_displaced_Hz": 439000000000000.0,
+  "threshold_wavelength_A": 6800,
+  "wavelengths": "in air, in angstroms, as Millikan gives them on page 364, the shortest line of each group; 5460.7 for the line that he names 5461",
+  "columns_table1": {
+    "line_A": "the name of the line, in angstroms",
+    "wavelength_air_A": "wavelength in air",
+    "volts_printed": "the reading as printed",
+    "potential_V": "signed potential of the sodium with respect to the cage",
+    "deflection_mm": "deflection in 30 s",
+    "note": "corrections"
+  },
+  "columns_table2": {
+    "line_A": "the line compared with 5461",
+    "slope_1e-15_V_s": "slope of the line of the stopping potential against the frequency"
+  }
+}

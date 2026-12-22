@@ -1,0 +1,13 @@
+key: bahcall2002
+type: article
+authors: [John N. Bahcall]
+title: "The luminosity constraint on solar neutrino fluxes"
+journal: Physical Review C
+volume: 65
+number: 2
+year: 2002
+pages: "025801"
+doi: 10.1103/PhysRevC.65.025801
+url: https://arxiv.org/abs/hep-ph/0108148
+open: true
+note: The solar luminosity as a sum over the neutrino fluxes, each weighted by the energy alpha left in the Sun per neutrino (Table I, with the mean neutrino energies). Used by data/A1/ssm-profile to split the luminosity into pp chain and CNO cycle.

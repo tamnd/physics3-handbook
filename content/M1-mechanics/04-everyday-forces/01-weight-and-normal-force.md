@@ -2,7 +2,7 @@
 title: Weight and the normal force
 ---
 
-Every body near the Earth has a weight, and every body that rests on something has a normal force on it. These two forces appear in almost every free-body diagram of this volume. They often have the same size, and this makes them easy to confuse. This section shows that they are different forces, with different causes, and that the normal force changes with the motion while the weight does not.
+Stand on a bathroom scale in a lift and ride up. As the lift starts, the scale shows several kilograms more than your mass, and as it stops, several kilograms less. The Earth pulls on you with the same force all the way up. What changes is the push of the scale on your feet. Your weight and this push, the normal force, appear in almost every free-body diagram of this volume. They often have the same size, so they are easy to confuse. This section shows that they are two different forces, with different causes: the normal force changes with the motion, and the weight does not.
 
 ## Weight
 

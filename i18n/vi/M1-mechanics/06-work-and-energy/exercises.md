@@ -11,11 +11,11 @@ Lấy $g = \qty{9.81}{m/s^2}$. Ghi mỗi đáp số với số chữ số có ng
 ## Công và động năng
 
 ::: exercise exr:force-at-angle {level=1 kind=computation}
-Bạn kéo một chiếc vali đi \qty{40}{m} trên sàn phẳng bằng một sợi dây đeo hợp với phương ngang góc $35^\circ$ về phía trên, như @fig:exr-force-at-angle cho thấy. Lực căng của dây đeo là \qty{60}{N}, và vali chuyển động với vận tốc không đổi. (a) Lực căng thực hiện một công bằng bao nhiêu? (b) Lực ma sát thực hiện một công bằng bao nhiêu? (c) Trọng lượng và phản lực pháp tuyến thực hiện công bằng bao nhiêu?
+Bạn kéo một chiếc vali đi \qty{40}{m} trên sàn nằm ngang bằng một sợi dây đeo hợp với phương ngang góc $35^\circ$ về phía trên, như @fig:exr-force-at-angle cho thấy. Lực căng của dây đeo là \qty{60}{N}, và vali chuyển động với vận tốc không đổi. (a) Lực căng thực hiện một công bằng bao nhiêu? (b) Lực ma sát thực hiện một công bằng bao nhiêu? (c) Trọng lượng và phản lực pháp tuyến thực hiện công bằng bao nhiêu?
 :::
 
 ::: figure fig:exr-force-at-angle {fig=m1-06-exr-force-at-angle width=0.5}
-Một chiếc vali được kéo trên sàn phẳng bằng một sợi dây đeo hợp với phương ngang góc $35^\circ$ (@exr:force-at-angle).
+Một chiếc vali được kéo trên sàn nằm ngang bằng một sợi dây đeo hợp với phương ngang góc $35^\circ$ (@exr:force-at-angle).
 :::
 
 ::: exercise exr:bridge-throw {level=1 kind=computation}
@@ -23,7 +23,7 @@ Bạn đứng trên một cây cầu cao \qty{20}{m} so với mặt sông và n�
 :::
 
 ::: exercise exr:spring-energy-ratio {level=1 kind=computation}
-Một lò xo bị kéo dãn \qty{2.0}{cm} tích trữ \qty{0.10}{J}. (a) Độ cứng của lò xo bằng bao nhiêu? (b) Khi dãn \qty{6.0}{cm}, lò xo tích trữ bao nhiêu năng lượng? (c) Tay bạn thực hiện một công bằng bao nhiêu để kéo dãn lò xo từ \qty{2.0}{cm} đến \qty{6.0}{cm}?
+Một lò xo bị kéo giãn \qty{2.0}{cm} tích trữ \qty{0.10}{J}. (a) Độ cứng của lò xo bằng bao nhiêu? (b) Khi giãn \qty{6.0}{cm}, lò xo tích trữ bao nhiêu năng lượng? (c) Tay bạn thực hiện một công bằng bao nhiêu để kéo giãn lò xo từ \qty{2.0}{cm} đến \qty{6.0}{cm}?
 :::
 
 ::: exercise exr:stopping-distance {level=2 kind=context}
@@ -39,7 +39,7 @@ Bạn đẩy một cái thùng \qty{15}{kg} từ trạng thái nghỉ đi lên \
 :::
 
 ::: exercise exr:sprinter-energy {level=1 kind=estimation}
-Ước lượng động năng của một vận động viên chạy nước rút \qty{80}{kg} ở tốc độ lớn nhất \qty{12}{m/s}. Đổi động năng đó ra calo thực phẩm (\qty{1}{kcal} = \qty{4184}{J}). Các cơ biến khoảng một phần tư năng lượng thức ăn mà chúng dùng thành công. Bao nhiêu năng lượng thức ăn đi vào tốc độ? So sánh với một quả chuối, khoảng \qty{100}{kcal}.
+Ước lượng động năng của một vận động viên chạy cự li ngắn \qty{80}{kg} ở tốc độ lớn nhất \qty{12}{m/s}. Đổi động năng đó ra calo thực phẩm (\qty{1}{kcal} = \qty{4184}{J}). Các cơ biến khoảng một phần tư năng lượng thức ăn mà chúng dùng thành công. Bao nhiêu năng lượng thức ăn đi vào tốc độ? So sánh với một quả chuối, khoảng \qty{100}{kcal}.
 :::
 
 ## Thế năng và sự bảo toàn
@@ -97,11 +97,11 @@ Một vật khối lượng $m = \qty{0.50}{kg}$ chuyển động trên một đ
 :::
 
 ::: exercise exr:car-power-100 {level=2 kind=context}
-Một ô tô \qty{1500}{kg} chạy với tốc độ không đổi \qty{100}{km/h} trên đường phẳng, không có gió, như @fig:exr-car-power-100 cho thấy. Xe có $C_\mathrm{D}A = \qty{0.65}{m^2}$, không khí có $\rho = \qty{1.2}{kg/m^3}$, và lốp xe có $C_\text{rr} = 0{,}010$. (a) Tìm lực cản của không khí và lực cản lăn. (b) Các bánh xe phải cung cấp một công suất bằng bao nhiêu? (c) Động cơ biến 30 phần trăm năng lượng của nhiên liệu thành công ở các bánh xe, và mỗi lít xăng cháy cho khoảng \qty{34}{MJ}. Xe dùng bao nhiêu lít xăng cho \qty{100}{km}? (d) Ở \qty{130}{km/h}, công suất tăng lên bao nhiêu lần?
+Một ô tô \qty{1500}{kg} chạy với tốc độ không đổi \qty{100}{km/h} trên đường bằng, không có gió, như @fig:exr-car-power-100 cho thấy. Xe có $C_\mathrm{D}A = \qty{0.65}{m^2}$, không khí có $\rho = \qty{1.2}{kg/m^3}$, và lốp xe có $C_\text{rr} = 0{,}010$. (a) Tìm lực cản của không khí và lực cản lăn. (b) Các bánh xe phải cung cấp một công suất bằng bao nhiêu? (c) Động cơ biến 30 phần trăm năng lượng của nhiên liệu thành công ở các bánh xe, và mỗi lít xăng cháy cho khoảng \qty{34}{MJ}. Xe dùng bao nhiêu lít xăng cho \qty{100}{km}? (d) Ở \qty{130}{km/h}, công suất tăng lên bao nhiêu lần?
 :::
 
 ::: figure fig:exr-car-power-100 {fig=m1-06-exr-car-power-100 width=0.6}
-Giản đồ lực của một ô tô chuyển động với vận tốc không đổi trên đường phẳng (@exr:car-power-100).
+Giản đồ lực của một ô tô chuyển động với vận tốc không đổi trên đường bằng (@exr:car-power-100).
 :::
 
 ::: exercise exr:small-oscillation-derivation {level=2 kind=derivation}
@@ -109,7 +109,7 @@ Giản đồ lực của một ô tô chuyển động với vận tốc không 
 :::
 
 ::: exercise exr:crash-pulse-data {level=2 kind=data}
-Dùng dữ liệu của @lab:crash-pulse. (a) Tìm thời điểm mà tốc độ của khoang xe bằng không, và quãng đường $x_\text{max}$ mà khoang xe đã đi được đến lúc đó. (b) Tìm gia tốc trung bình của khoang xe trong khoảng thời gian đó, và gia tốc trung bình trên quãng đường đó, $v_0^2/(2x_\text{max})$. Ghi cả hai theo đơn vị $g$, và giải thích vì sao chúng khác nhau. (c) Một người lái có thắt dây an toàn đi về phía trước \qty{0.20}{m} so với khoang xe trước khi dây an toàn và túi khí giữ cô lại. Tìm gia tốc trung bình của cô trên quãng đường dừng của cô. (d) Một ô tô có vùng biến dạng ngắn bằng một nửa dừng lại từ cùng tốc độ. Lực trung bình thay đổi thế nào?
+Dùng dữ liệu của @lab:crash-pulse. (a) Tìm thời điểm mà tốc độ của khoang xe bằng không, và quãng đường $x_\text{max}$ mà khoang xe đã đi được đến lúc đó. (b) Tìm gia tốc trung bình của khoang xe trong khoảng thời gian đó, và gia tốc trung bình trên quãng đường đó, $v_0^2/(2x_\text{max})$. Ghi cả hai theo đơn vị $g$, và giải thích vì sao chúng khác nhau. (c) Một người lái có thắt dây an toàn đi về phía trước \qty{0.20}{m} so với khoang xe trước khi dây an toàn và túi khí giữ cô lại. Tìm gia tốc trung bình của cô trên quãng đường dừng của cô. (d) Một ô tô có vùng hấp thụ va chạm ngắn bằng một nửa dừng lại từ cùng tốc độ. Lực trung bình thay đổi thế nào?
 :::
 
 ::: exercise exr:pendulum-period-amplitude {level=2 kind=computation}

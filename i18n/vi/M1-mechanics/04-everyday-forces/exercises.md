@@ -103,7 +103,7 @@ Người nhảy dù ở @ex:skydiver đang rơi với tốc độ giới hạn 5
 :::
 
 ::: exercise exr:raindrops {level=2 kind=data}
-Gunn và Kinzer đã đo các tốc độ giới hạn sau của giọt nước trong không khí [@gunn1949]. Một giọt đường kính 1,0 mm rơi với 4,03 m/s. Các tốc độ là 6,49 m/s với 2,0 mm, 8,06 m/s với 3,0 mm và 9,09 m/s với 5,0 mm. Coi mỗi giọt là một quả cầu chịu lực cản bậc hai. Chứng minh rằng $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, và tìm $C_\mathrm{D}$ cho từng giọt, với $\rho_\text{water} = \qty{998}{kg/m^3}$ và $\rho = \qty{1.204}{kg/m^3}$. Ở đâu $C_\mathrm{D}$ gần như không đổi, và vì sao nó tăng với giọt lớn nhất?
+Gunn và Kinzer đã đo các tốc độ giới hạn sau của giọt nước trong không khí [@gunn1949]. Một giọt đường kính 1,0 mm rơi với tốc độ 4,03 m/s. Các tốc độ là 6,49 m/s với 2,0 mm, 8,06 m/s với 3,0 mm và 9,09 m/s với 5,0 mm. Coi mỗi giọt là một quả cầu chịu lực cản bậc hai. Chứng minh rằng $C_\mathrm{D} = 4\rho_\text{water}gd/(3\rho v_t^2)$, và tìm $C_\mathrm{D}$ cho từng giọt, với $\rho_\text{water} = \qty{998}{kg/m^3}$ và $\rho = \qty{1.204}{kg/m^3}$. Ở đâu $C_\mathrm{D}$ gần như không đổi, và vì sao nó tăng với giọt lớn nhất?
 :::
 
 ::: exercise exr:tanh-fall {level=2 kind=derivation}
@@ -111,7 +111,7 @@ Một vật rơi không vận tốc đầu với lực cản bậc hai, nên $v 
 
 1. Bằng cách lấy đạo hàm, chứng minh rằng $v$ này thỏa mãn @eq:fall-drag.
 2. Chứng minh rằng quãng đường rơi được là $y = (v_t^2/g)\ln\cosh(gt/v_t)$.
-3. Chứng minh rằng khi $t$ lớn, $y \approx v_t t - (v_t^2/g)\ln 2$. So với một vật rơi với $v_t$ ngay từ đầu, vật này bị chậm mất một quãng đường bao nhiêu?
+3. Chứng minh rằng khi $t$ lớn, $y \approx v_t t - (v_t^2/g)\ln 2$. So với một vật rơi với tốc độ $v_t$ ngay từ đầu, vật này bị chậm mất một quãng đường bao nhiêu?
 :::
 
 ::: exercise exr:swing-ride {level=2 kind=computation}
@@ -133,7 +133,7 @@ Một tờ lọc cà phê có tốc độ giới hạn $v_t = \qty{1.10}{m/s}$. 
 
 
 ::: exercise exr:ice-slope {level=2 kind=context}
-Một ô tô đỗ trên một con phố dốc 15°, như trên @fig:exr-ice-slope. Phanh tay của nó khoá các bánh xe. Trong đêm, một lớp băng phủ lên mặt phố. Giữa lốp xe và băng, $\mu_s$ nằm trong khoảng từ 0,05, với băng ướt gần 0 °C, đến khoảng 0,2, với băng khô lạnh và lốp mùa đông.
+Một ô tô đỗ trên một con phố dốc 15°, như trên @fig:exr-ice-slope. Phanh tay của nó khóa các bánh xe. Trong đêm, một lớp băng phủ lên mặt phố. Giữa lốp xe và băng, $\mu_s$ nằm trong khoảng từ 0,05, với băng ướt gần 0 °C, đến khoảng 0,2, với băng khô lạnh và lốp mùa đông.
 
 1. Vẽ giản đồ lực của ô tô. Tìm giá trị $\mu_s$ nhỏ nhất giữ được xe trên dốc.
 2. Trên mặt băng, xe có đứng yên tại chỗ không?

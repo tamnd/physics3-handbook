@@ -1,7 +1,7 @@
 ---
 title: Chạy nhanh
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/03-jmp-running.md
-source_hash: "d93d76ae"
+source_hash: "749066b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Một người chạy đạp với lực trung bình $2\,W$ đi được hai đ�
 Lực thẳng đứng của mặt đất trên trọng lượng trong một bước của người chạy mô hình của @mod:jmp-runner, với $L_\mathrm{c} = \qty{1.0}{m}$ và $t_\mathrm{sw} = \qty{0.34}{s}$, ở ba tốc độ cao nhất; một mô hình, không phải một phép đo. Mỗi pha tiếp xúc là một nửa hình sin có lực trung bình của @eq:jmp-step-force, và dấu chấm đánh dấu cuối bước. Đường nét đứt là trọng lượng. Ở $\qty{11.1}{m/s}$, pha tiếp xúc ngắn hơn và đỉnh cao hơn so với ở $\qty{6.2}{m/s}$.
 :::
 
-Mô hình cho lực trung bình ở $\qty{11.1}{m/s}$ lớn hơn 1,54 lần so với ở $\qty{6.2}{m/s}$, nhiều hơn con số 1,26 đo được. Vậy độ dài tiếp xúc của người chạy thật không như nhau ở mọi tốc độ, và mô hình cho đúng chiều của sự thay đổi nhưng không đúng độ lớn của nó. Một phép thử với ít ẩn số hơn đến từ cùng nghiên cứu đó. Năm người chạy đã chạy ở tốc độ cao nhất trên một máy chạy bộ nghiêng xuống $\qty{6}{°}$ và nghiêng lên $\qty{9}{°}$ [@weyand2000]. Khi chạy xuống dốc, họ đạt $\qty{9.96}{m/s}$ với lực trung bình $2{,}30\,W$; khi chạy lên dốc, $\qty{7.10}{m/s}$ với $1{,}76\,W$. Thời gian vung của họ khác nhau 8 phần trăm [@weyand2000]. Với cùng một người chạy, $L_\mathrm{c}$ và $t_\mathrm{sw}$ gần như như nhau trên hai độ dốc, nên theo @eq:jmp-top-speed tỉ số của hai tốc độ là
+Mô hình cho lực trung bình ở $\qty{11.1}{m/s}$ lớn hơn 1,54 lần so với ở $\qty{6.2}{m/s}$, nhưng tỉ số đo được là 1,26. Hai giá trị khác nhau 22 phần trăm. Mô hình lấy cùng một độ dài tiếp xúc ở mọi tốc độ, còn độ dài tiếp xúc của người chạy thật thay đổi theo tốc độ. Vậy mô hình cho đúng chiều của sự thay đổi nhưng không đúng độ lớn của nó. Một phép thử với ít ẩn số hơn đến từ cùng nghiên cứu đó. Năm người chạy đã chạy ở tốc độ cao nhất trên một máy chạy bộ nghiêng xuống $\qty{6}{°}$ và nghiêng lên $\qty{9}{°}$ [@weyand2000]. Khi chạy xuống dốc, họ đạt $\qty{9.96}{m/s}$ với lực trung bình $2{,}30\,W$; khi chạy lên dốc, $\qty{7.10}{m/s}$ với $1{,}76\,W$. Thời gian vung của họ khác nhau 8 phần trăm [@weyand2000]. Với cùng một người chạy, $L_\mathrm{c}$ và $t_\mathrm{sw}$ gần như như nhau trên hai độ dốc, nên theo @eq:jmp-top-speed tỉ số của hai tốc độ là
 $$ \frac{2 \times 2.30 - 1}{2 \times 1.76 - 1} = \frac{3.60}{2.52} = 1.43 , $$
 so với tỉ số đo được $9{,}96/7{,}10 = 1{,}40$. Trên một mặt dốc, lực trung bình lên băng chạy cân bằng với thành phần của trọng lượng vuông góc với băng chạy, $W\cos\theta$, không phải $W$. Với các góc này, $\cos\theta$ lớn hơn 0,98, nên phần hiệu chỉnh là nhỏ. @fig:jmp-top-speed cho thấy tốc độ cao nhất mà @eq:jmp-top-speed cho với mỗi lực trung bình, cho hai độ dài tiếp xúc.
 
@@ -87,7 +87,7 @@ Với $L_\mathrm{c} = \qty{1.0}{m}$, thời gian tiếp xúc là $t_\mathrm{c} =
 $$ t_\mathrm{a} = \frac{\qty{0.34}{s} - \qty{0.0810}{s}}{2} = \qty{0.1295}{s} . $$
 Theo @eq:jmp-step-force, $\bar F_\mathrm{c}/W = 1 + 0{,}1295/0{,}0810 = 2{,}60$, và một nửa hình sin có đỉnh bằng $1{,}571 \times 2{,}60 = 4{,}08$ lần trọng lượng. Theo @eq:jmp-step-length, độ dài bước là $2{,}60 \times \qty{1.0}{m} = \qty{2.60}{m}$, và tần số bước là $1/(\qty{0.2105}{s}) = \qty{4.75}{1/s}$.
 
-<!-- phb:allow N004 the second case of the example, with L_c = 1.2 m, gives t_c and t_a new values -->
+<!-- phb:allow N004 the second case of the example, with L_c = 1,2 m, gives t_c and t_a new values -->
 Với $L_\mathrm{c} = \qty{1.2}{m}$, $t_\mathrm{c} = \qty{0.0972}{s}$ và $t_\mathrm{a} = \qty{0.1214}{s}$, nên $\bar F_\mathrm{c}/W = 2{,}25$ và đỉnh là $3{,}53\,W$. Độ dài bước là $\qty{2.70}{m}$ và tần số là $\qty{4.57}{1/s}$. Để kiểm tra, $\qty{2.70}{m} \times \qty{4.57}{1/s} = \qty{12.3}{m/s}$.
 
 Chân dài hơn cần lực trung bình $2{,}25\,W$ thay cho $2{,}60\,W$ cho cùng một tốc độ. Một độ dài tiếp xúc lớn cho một thời gian tiếp xúc dài ở cùng tốc độ, và cùng với nó là một lực nhỏ hơn.

@@ -1,26 +1,26 @@
 ---
 title: Năng lượng của tụ điện
 source: content/E1-electricity-and-magnetism/05-capacitors/05-cap-energy.md
-source_hash: "73343e28"
+source_hash: "0614ecd0"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Để tích điện cho một tụ điện, nguồn điện chuyển điện tích từ bản này sang bản kia, ngược chiều điện trường giữa hai bản. Công mà nguồn thực hiện được giữ lại trong tụ dưới dạng thế năng điện, và tụ trả lại công đó khi phóng điện. Mục này tính năng lượng theo hai cách, từ các điện tích và từ điện trường, rồi dùng nó để tìm lực giữa hai bản.
+Đèn flash của máy ảnh sáng mạnh vì trong một mili giây, tụ điện của nó trả lại phần năng lượng đã nhận trong vài giây. Để tích điện cho một tụ điện, nguồn điện chuyển điện tích từ bản này sang bản kia, ngược chiều điện trường giữa hai bản. Công của nguồn được giữ lại trong tụ dưới dạng thế năng điện cho đến khi tụ phóng điện. Mục này tính năng lượng theo hai cách, từ các điện tích và từ điện trường, rồi dùng nó để tìm lực giữa hai bản.
 
 ## Năng lượng tính từ các điện tích
 
 ::: derivation der:cap-energy (Năng lượng của một tụ điện đã tích điện)
 Tích điện cho tụ điện $C$ theo từng bước nhỏ. Khi tụ mang điện tích $q$, hiệu điện thế của nó là $v = q/C$. Để chuyển thêm điện tích $\mathrm{d}q$ từ bản âm sang bản dương cần công $v\,\mathrm{d}q = (q/C)\,\mathrm{d}q$. Từ $q = 0$ đến $q = Q$, công là
 $$ U = \int_0^Q \frac{q}{C}\,\mathrm{d}q = \frac{Q^2}{2C} = \frac12 CV^2 = \frac12 QV , $$ {#eq:cap-energy}
-trong đó $V = Q/C$ là hiệu điện thế cuối cùng. Ba dạng này bằng nhau, và mỗi dạng đều có ích: dùng $Q^2/(2C)$ khi điện tích không đổi, dùng $\tfrac12 CV^2$ khi hiệu điện thế không đổi.
+trong đó $V = Q/C$ là hiệu điện thế cuối cùng. Cả ba dạng đều bằng nhau, và mỗi dạng đều có ích: dùng $Q^2/(2C)$ khi điện tích không đổi, dùng $\tfrac12 CV^2$ khi hiệu điện thế không đổi.
 :::
 
 ::: lean der:cap-energy
 Lean kiểm tra phép suy ra này với $C \ne 0$. Với tích phân của Mathlib, nó chỉ ra rằng tích phân của $q/C$ từ $0$ tới $Q$ bằng $Q^2/(2C)$, và với $V = Q/C$ giá trị này bằng $\tfrac12 CV^2$ và $\tfrac12 QV$, như trong @eq:cap-energy. Lean cũng kiểm tra @der:cap-coax-energy với $0 < a < b$: tích phân của năng lượng trên các ống mỏng bằng $\lambda^2 l\ln(b/a)/(4\pi\varepsilon_0)$, và $Q^2/(2C)$ cũng vậy. Nó cũng kiểm tra @der:cap-force: $U = Q^2x/(2\varepsilon_0 A)$ có đạo hàm theo $x$ bằng $Q^2/(2\varepsilon_0 A) = \tfrac12 QE$, tức là @eq:cap-force.
 :::
 
-@fig:cap-charging biểu diễn tích phân này bằng một diện tích. Hiệu điện thế tăng tỉ lệ với điện tích, nên công bằng diện tích một tam giác, tức là một nửa của $QV$. Phần điện tích đầu tiên đi qua mà không tốn công, và chỉ phần điện tích cuối cùng mới đi qua toàn bộ hiệu điện thế $V$.
+@fig:cap-charging biểu diễn tích phân này bằng một diện tích. Vì hiệu điện thế tăng tỉ lệ với điện tích, công bằng diện tích một tam giác, tức là một nửa của $QV$. Phần điện tích đầu tiên đi qua mà không tốn công, và chỉ phần điện tích cuối cùng mới đi qua toàn bộ hiệu điện thế $V$.
 
 ::: figure fig:cap-charging {fig=e1-05-charging width=0.8}
 Hiệu điện thế $v = q/C$ của một tụ điện theo điện tích $q$ của nó trong khi tích điện. Để chuyển thêm một điện tích nhỏ $\mathrm{d}q$ (dải hẹp) cần công $v\,\mathrm{d}q$, bằng diện tích của dải. Công từ $0$ đến $Q$ là tam giác được tô màu, $\tfrac12 QV$. Hình chữ nhật nét đứt $QV$ là năng lượng mà nguồn điện cung cấp.
@@ -28,8 +28,8 @@ Hiệu điện thế $v = q/C$ của một tụ điện theo điện tích $q$ c
 
 Nguồn điện đưa toàn bộ điện tích $Q$ qua hiệu điện thế đầy đủ $V$ của nó, nên nó thực hiện công $QV$. Chỉ một nửa, $\tfrac12 QV$, đi vào tụ điện. Nửa còn lại làm nóng dây dẫn và nguồn trong khi có dòng điện, dù điện trở của chúng là bao nhiêu; Chương 6 cho thấy điều này với một điện trở trong mạch.
 
-::: example ex:cap-flash (Đèn chớp của máy ảnh)
-[Tụ điện của đèn chớp]{.idx key="tụ điện đèn chớp"} trong @fig:cap-opening có $C = \qty{120}{µF}$ và được tích điện đến \qty{330}{V}. Tìm điện tích và năng lượng của nó, và công suất trung bình của đèn chớp nếu tụ phóng hết điện trong \qty{1.0}{ms}.
+::: example ex:cap-flash (Đèn flash của máy ảnh)
+[Tụ điện của đèn flash]{.idx key="tụ điện của đèn flash"} trong @fig:cap-opening có $C = \qty{120}{µF}$ và được tích điện đến \qty{330}{V}. Tìm điện tích và năng lượng của nó, và công suất trung bình của đèn flash nếu tụ phóng hết điện trong \qty{1.0}{ms}.
 
 Điện tích là $Q = CV = \qty{120e-6}{F} \times \qty{330}{V} = \qty{0.040}{C}$. Năng lượng là
 $$ U = \tfrac12 CV^2 = \tfrac12 \times \qty{120e-6}{F} \times (\qty{330}{V})^2 = \qty{6.5}{J} . $$
@@ -40,9 +40,9 @@ Trong \qty{1.0}{ms}, công suất trung bình là $\qty{6.5}{J}/\qty{1.0e-3}{s} 
 
 Năng lượng này nằm ở đâu? Với hai bản phẳng, viết @eq:cap-energy với $C = \varepsilon_0 A/d$ và $V = Ed$:
 $$ U = \frac12\,\frac{\varepsilon_0 A}{d}\,(Ed)^2 = \frac{\varepsilon_0 E^2}{2}\,(Ad) . $$ {#eq:cap-energy-plates}
-$Ad$ là thể tích giữa hai bản, nơi có điện trường. Vậy năng lượng bằng thể tích của điện trường nhân với $u_E = \varepsilon_0E^2/2$, năng lượng trên một đơn vị thể tích mà @sec:pot-energy đã tìm được cho một vỏ cầu tích điện (@eq:pot-energy-density). Tụ điện cho cùng $u_E$ từ một điện trường khác, điện trường đều giữa hai bản.
+$Ad$ là thể tích giữa hai bản, nơi có điện trường. Vậy năng lượng bằng thể tích của vùng có điện trường nhân với $u_E = \varepsilon_0E^2/2$, năng lượng trên một đơn vị thể tích mà @sec:pot-energy đã tìm được cho một vỏ cầu tích điện (@eq:pot-energy-density). Tụ điện cho cùng $u_E$ từ một điện trường khác, điện trường đều giữa hai bản.
 
-Điện trường đều là một trường hợp riêng. Điện trường trong cáp đồng trục giảm theo $1/r$, và phép kiểm tra ở đây không còn hiển nhiên.
+Điện trường đều là một trường hợp riêng, nên ta hãy thử $u_E$ với một điện trường không đều. Trong cáp đồng trục, điện trường giảm theo $1/r$.
 
 ::: derivation der:cap-coax-energy (Năng lượng trong điện trường của cáp đồng trục)
 Giữa dây dẫn và ống của @der:cap-coax, $E = \lambda/(2\pi\varepsilon_0 r)$. Một ống mỏng bán kính $r$, bề dày $\mathrm{d}r$ và chiều dài $l$ có thể tích $2\pi r l\,\mathrm{d}r$. Năng lượng trong điện trường là
@@ -60,7 +60,7 @@ Với các điện tích đứng yên, cách nhìn theo điện tích và cách 
 
 ## Lực giữa hai bản
 
-Hai bản của một tụ điện đã tích điện hút nhau. Năng lượng cho ta lực này mà không cần lấy tổng theo các điện tích.
+Một bản mang $+Q$ và bản kia mang $-Q$, nên hai bản hút nhau. Từ năng lượng, ta tìm được lực này mà không cần lấy tổng theo các điện tích.
 
 ::: derivation der:cap-force (Lực giữa hai bản)
 Ngắt tụ điện khỏi nguồn, để $Q$ không đổi, rồi kéo một bản ra xa thêm $\mathrm{d}x$. Với khoảng cách $x$, @eq:cap-energy và @eq:cap-plates cho $U = Q^2 x/(2\varepsilon_0 A)$. Lực kéo $F$ của bạn thực hiện công $F\,\mathrm{d}x = \mathrm{d}U$, nên hai bản hút nhau với lực

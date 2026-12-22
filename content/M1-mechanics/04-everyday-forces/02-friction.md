@@ -26,7 +26,7 @@ $$ F_{f,k} = \mu_k F_N. $$ {#eq:kinetic-friction}
 The **coefficients of friction** $\mu_s$ (static) and $\mu_k$ (kinetic) are pure numbers that depend on the pair of surfaces. Usually $\mu_k < \mu_s$.
 :::
 
-Note the word "up to" in @eq:static-friction. The equation does not say that $F_{f,s} = \mu_s F_N$. That is true only at the instant before the slip starts. A book at rest on a level table has no friction on it at all, whatever $\mu_s$ is, because nothing tries to make it slide.
+Read @eq:static-friction with care. The equation does not say that $F_{f,s} = \mu_s F_N$. That is true only at the instant before the slip starts. A book at rest on a level table has no friction on it at all, whatever $\mu_s$ is, because nothing tries to make it slide.
 
 Note also the direction. Friction opposes the slip between the two surfaces, not the motion of the body. When you walk, your foot pushes back on the floor, and static friction of the floor pushes your foot forward. When a truck speeds up, friction of the truck bed pushes a box in it forward, in the direction of its motion. The misconceptions of Section 4.9 come back to this.
 

@@ -1,7 +1,7 @@
 ---
 title: Kích thước và cú nhảy
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/05-jmp-scaling.md
-source_hash: "15bdd8aa"
+source_hash: "29b1cce5"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Người nhảy của M1 (@ex:jumper) đẩy trên quãng đường $d = \qty{0.
 @fig:jmp-animals đặt bốn cơ thể nhảy trên một đồ thị. Khối lượng đi từ dưới một miligam tới $\qty{70}{kg}$, một hệ số hơn $10^8$, nhưng độ cao thay đổi một hệ số khoảng mười. Con rầy bọt, một loài côn trùng $\qty{12.3}{mg}$, rời đất trung bình với $\qty{2.8}{m/s}$ và đạt tới $\qty{0.40}{m}$; trong những cú nhảy tốt nhất, nó rời đất với $\qty{4}{m/s}$ và nâng lên tới $\qty{0.70}{m}$ [@burrows2003].
 
 ::: figure fig:jmp-animals {fig=b1-02-animals width=0.9 interactive=jmp-scaling}
-Độ cao nhảy $v_0^2/(2\const{g})$ theo khối lượng cơ thể, trên một trục khối lượng logarit, từ các tốc độ rời đất đo được. Các cơ thể nhảy là một con bọ chét thỏ $\qty{0.45}{mg}$ với $\qty{1.0}{m/s}$ [@bennetclark1967; @burrows2009], một con rầy bọt $\qty{12.3}{mg}$ với $\qty{2.8}{m/s}$ [@burrows2003] và một con châu chấu đực với $\qty{3.2}{m/s}$. Khối lượng của con châu chấu, $\qty{1.76}{g}$, được tìm từ năng lượng nhảy $\qty{9}{mJ}$ của nó [@bennetclark1975]. Người, $\qty{0.45}{m}$, là một giá trị mô hình cho một cú bật nhảy tại chỗ tốt. Đường nét đứt là mô hình của @eq:jmp-height-size cho một cơ thể nhảy nhỏ, $w\phi/\const{g} = \qty{0.51}{m}$, với các giá trị mô hình của $w$ và $\phi$.
+Độ cao nhảy $v_0^2/(2\const{g})$ theo khối lượng cơ thể, trên một trục khối lượng logarit, từ các tốc độ rời đất đo được. Các cơ thể nhảy là một con bọ chét thỏ $\qty{0.45}{mg}$ với $\qty{1.0}{m/s}$ [@bennetclark1967; @burrows2009], một con rầy bọt $\qty{12.3}{mg}$ với $\qty{2.8}{m/s}$ [@burrows2003] và một con châu chấu đực với $\qty{3.2}{m/s}$. Khối lượng của con châu chấu, $\qty{1.76}{g}$, không phải là số đo: chúng ta tìm nó bằng $2E/v_0^2$ từ năng lượng nhảy $E = \qty{9}{mJ}$ và tốc độ rời đất của một con đực [@bennetclark1975]. Người, $\qty{0.45}{m}$, là một giá trị mô hình cho một cú bật nhảy tại chỗ tốt. Đường nét đứt là mô hình của @eq:jmp-height-size cho một cơ thể nhảy nhỏ, $w\phi/\const{g} = \qty{0.51}{m}$, với các giá trị mô hình của $w$ và $\phi$.
 :::
 
 Con bọ chét ở rất xa phía dưới đường này. Tốc độ rời đất $\qty{1.0}{m/s}$ của nó cho $\qty{0.051}{m}$ khi không có không khí, và Bennet-Clark và Lucey đã đo được các độ nâng khoảng $\qty{35}{mm}$ [@bennetclark1967]. Cú nhảy của nó chỉ cần $v_0^2/2 = \qty{0.5}{J/kg}$ cơ thể, một phần mười giá trị mô hình của $w\phi$. Mô hình của @mod:jmp-same-muscle không phù hợp với một con vật có cấu tạo khác xa như vậy. Không khí cũng làm chậm các cơ thể nhảy nhỏ nhiều hơn, vì tốc độ giới hạn của @eq:terminal-speed và độ dài cản của @eq:kck-drag-length-vt giảm theo kích thước của một vật.
