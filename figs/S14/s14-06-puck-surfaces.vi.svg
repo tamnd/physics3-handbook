@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.03pt" height="131.72pt" viewBox="0 0 352.03 131.72">
 <!-- figure s14-06-puck-surfaces from figs/S14/s14-06-puck-surfaces.py, function surfaces; fig:fst-puck-surfaces -->
-<metadata id="m3-figure">{"name": "s14-06-puck-surfaces", "source": "figs/S14/s14-06-puck-surfaces.py", "function": "surfaces", "labels": ["fig:fst-puck-surfaces"], "sha256": "20f8961ed7724ec7864acf17556228dae57663e9b82d8be4da3071d2e566bd11", "sidecar": "5b8d4ca215aba1017d43e33acf0a318496d6167ead0090801e399740e720753d", "alt": "Three rows: sand, carpet and ice. In each row a faint puck at the start on the left has the same open velocity arrow, and a dark puck shows where it stops. On sand it stops after 0.33 m, on carpet after 0.67 m, and on ice after 4.0 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-puck-surfaces", "source": "figs/S14/s14-06-puck-surfaces.py", "function": "surfaces", "labels": ["fig:fst-puck-surfaces"], "sha256": "49fba4d0ff4b4155f9cd57f80f7cfd21a56f0db390f9ce3e0f4dbff434bb681a", "sidecar": "5b8d4ca215aba1017d43e33acf0a318496d6167ead0090801e399740e720753d", "alt": "Three rows: sand, carpet and ice. In each row a faint puck at the start on the left has the same open velocity arrow, and a dark puck shows where it stops. On sand it stops after 0.33 m, on carpet after 0.67 m, and on ice after 4.0 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

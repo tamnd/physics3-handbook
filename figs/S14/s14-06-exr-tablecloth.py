@@ -1,7 +1,7 @@
 """S14, Chapter 6, fig:fst-exr-tablecloth. The tablecloth trick of exr:fst-tablecloth, seen from the side (made up).
 (a) Before the pull: a plate on a cloth that covers the table and hangs over its right edge; the distance of 30 cm from
 the plate to the edge is marked; a hand pulls the hanging end of the cloth down (the arrow of the pull). (b) While the
-cloth slides out: most of the cloth has gone over the edge, the plate has moved a little toward the edge (its first
+cloth slides out: most of the cloth has gone over the edge, and its end is still under the plate; the plate has moved a little toward the edge (its first
 place dashed); the open arrow is the velocity of the cloth. The shift of the plate is about 2 cm, at the scale of the
 30 cm mark.
 """
@@ -20,7 +20,7 @@ CT = 0.02                  # the thickness of the cloth
 ALT = ("Two panels of a table seen from the side. (a) A plate stands on a cloth that covers the table and hangs "
        "down over the right edge. A mark shows the distance of 30 cm from the plate to the edge. An arrow pulls the "
        "hanging end of the cloth down. (b) Most of the cloth has slid over the edge, with an open arrow for its "
-       "velocity. The plate has moved a little toward the edge, and a dashed outline shows where it was.")
+       "velocity, and its end is still under the plate. The plate has moved a little toward the edge, and a dashed outline shows where it was.")
 
 
 def plate(c, x, y, dash="solid", color="ink"):
@@ -47,7 +47,7 @@ def tablecloth(a, b):
     a.text((EDGE + CT, TOP - 0.5), "pull", pos="right", gap=4)
     a.text((LEFT + 0.25, TOP + CT), "cloth", pos="above", gap=3, color="accent")
 
-    cloth(b, 0.3, 0.6)
+    cloth(b, PX - 0.05, 0.6)
     plate(b, PX, TOP + CT, dash="dashed", color="muted")
-    plate(b, PX + 0.08, TOP)
+    plate(b, PX + 0.08, TOP + CT)
     open_arrow(b, (EDGE + 0.15, TOP - 0.1), (EDGE + 0.15, TOP - 0.55), w=0.03, head=0.12)

@@ -30,7 +30,7 @@ def train_toy(a, b):
     ph.cart(a, (1.6, fl), w=0.3, h=0.1, color="muted")
     a.path([(1.6, fl + 0.32), (2.4, fl + 0.32)], color="ink", width=style.AXIS, arrow="->")
     a.path([(1.6, fl + 0.27), (1.6, fl + 0.37)], color="ink", width=style.AXIS)
-    a.label((2.4, fl + 0.32), "x'", pos="above", gap=2)
+    a.label((2.4, fl + 0.32), "x'", pos="right", gap=2)
     a.label((1.6, fl + 0.32), "0", pos="above left", gap=2)
     a.text((L, y0 + H), "front", pos="above", gap=3)
 

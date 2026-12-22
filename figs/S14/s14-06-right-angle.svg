@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.42pt" height="169.23pt" viewBox="0 0 334.42 169.23">
 <!-- figure s14-06-right-angle from figs/S14/s14-06-right-angle.py, function right_angle; fig:fst-right-angle -->
-<metadata id="m3-figure">{"name": "s14-06-right-angle", "source": "figs/S14/s14-06-right-angle.py", "function": "right_angle", "labels": ["fig:fst-right-angle"], "sha256": "b08aa6ba4a9b2281580a9dc77b446e6c36c5ba2bb04a159a5056a2e37c3ec2cc", "alt": "Two panels. (a) A box seen from above. One rope pulls it to the east with 30 N and another rope pulls it to the north with 40 N. (b) Squared paper. An arrow 3 squares long points east, and from its head an arrow 4 squares long points north. A coloured arrow, the net force of 50 N, goes from the tail of the first arrow to the head of the second, at 53 degrees from east toward north."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-right-angle", "source": "figs/S14/s14-06-right-angle.py", "function": "right_angle", "labels": ["fig:fst-right-angle"], "sha256": "4c6bc06b1d3c0b4463fc9b0b8663004096511aaf40d61f9aee90c741db487cba", "alt": "Two panels. (a) A box seen from above. One rope pulls it to the east with 30 N and another rope pulls it to the north with 40 N. (b) Squared paper. An arrow 3 squares long points east, and from its head an arrow 4 squares long points north. A coloured arrow, the net force of 50 N, goes from the tail of the first arrow to the head of the second, at 53 degrees from east toward north."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

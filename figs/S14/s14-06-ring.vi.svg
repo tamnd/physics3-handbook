@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.04pt" height="148.4pt" viewBox="0 0 322.04 148.4">
 <!-- figure s14-06-ring from figs/S14/s14-06-ring.py, function ring; fig:fst-ring -->
-<metadata id="m3-figure">{"name": "s14-06-ring", "source": "figs/S14/s14-06-ring.py", "function": "ring", "labels": ["fig:fst-ring"], "sha256": "1ca33d10a758e871f99e0f642ffe6851b5896c9acbb103bf6cf7b625d4a7c9f3", "sidecar": "41f679a231e9de0e441e642612e228562d9c88c9d983b1b4c66421fd31226fb8", "alt": "Two panels. (a) A small ring seen from above, with three spring scales tied to it. The scales point up, down to the left and down to the right, at equal angles, and each one reads 2.0 N. (b) Three arrows of 2.0 N, in the same three directions, drawn head to tail. They close a triangle: the last arrow ends where the first one starts."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-ring", "source": "figs/S14/s14-06-ring.py", "function": "ring", "labels": ["fig:fst-ring"], "sha256": "7b36622973a6ddf35d0293468e2c2a01173ba072ef61265c829b33097475f7b7", "sidecar": "41f679a231e9de0e441e642612e228562d9c88c9d983b1b4c66421fd31226fb8", "alt": "Two panels. (a) A small ring seen from above, with three spring scales tied to it. The scales point up, down to the left and down to the right, at equal angles, and each one reads 2.0 N. (b) Three arrows of 2.0 N, in the same three directions, drawn head to tail. They close a triangle: the last arrow ends where the first one starts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
