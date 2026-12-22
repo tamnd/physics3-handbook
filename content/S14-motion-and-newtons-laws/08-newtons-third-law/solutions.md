@@ -63,7 +63,7 @@ title: Solutions
 ## Problems
 
 ::: answer exr:trd-toy-cart
-(a) The weight: the Earth. The push of the floor and the rolling resistance: the floor. The pull of the string: the string. (b) The pull of the cart on the Earth, up; the push of the cart on the floor, down; the push of the cart on the floor along it, forward; the pull of the cart on the string, backward. (c) First law: the weight and the push of the floor; the rolling resistance and the pull of the string. Third law: every force and its partner. (d) All of them except the rolling resistance and the pull of the string.
+(a) The weight: the Earth. The push of the floor and the rolling resistance: the floor. The pull of the string: the string. (b) The pull of the cart on the Earth, up. The push of the cart on the floor, down. The push of the cart on the floor along it, forward. The pull of the cart on the string, backward. (c) First law: the weight and the push of the floor; the rolling resistance and the pull of the string. Third law: every force and its partner. (d) All of them except the rolling resistance and the pull of the string.
 :::
 
 ::: solution exr:trd-toy-cart

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.97pt" height="156.91pt" viewBox="0 0 250.97 156.91">
 <!-- figure s14-08-exr-stack from figs/S14/s14-08-exr-stack.py, function stack; fig:trd-exr-stack -->
-<metadata id="m3-figure">{"name": "s14-08-exr-stack", "source": "figs/S14/s14-08-exr-stack.py", "function": "stack", "labels": ["fig:trd-exr-stack"], "sha256": "db813436f056c27b1accfb5ab7b72c9c79505ba021af5ea025f85a296275fbd4", "alt": "Two drawings. (a) A thin book lies on a large box, and the box stands on the floor. The book is marked book, 6.0 N, and the box is marked box, 40 N. (b) The book, the box and a piece of the floor drawn apart, one above the other. A dashed line goes around each of them, and each has its name beside it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-stack", "source": "figs/S14/s14-08-exr-stack.py", "function": "stack", "labels": ["fig:trd-exr-stack"], "sha256": "8aab3ccb2f3e4cf5846ce49c8fbd9a138ffb4056b1e175753531220a5f12a51a", "alt": "Two drawings. (a) A thin book lies on a large box, and the box stands on the floor. The book is marked book, 6.0 N, and the box is marked box, 40 N. (b) The book, the box and a piece of the floor drawn apart, one above the other. A dashed line goes around each of them, and each has its name beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.63pt" height="99.31pt" viewBox="0 0 304.63 99.31">
 <!-- figure s14-08-exr-toy-cart from figs/S14/s14-08-exr-toy-cart.py, function toy_cart; fig:trd-exr-toy-cart -->
-<metadata id="m3-figure">{"name": "s14-08-exr-toy-cart", "source": "figs/S14/s14-08-exr-toy-cart.py", "function": "toy_cart", "labels": ["fig:trd-exr-toy-cart"], "sha256": "94b69d9fa3b9676cff212b5bb138ee0a4b933e88d946badd019ff68440076262", "alt": "Two drawings. (a) A stick child walks to the right along a floor. With the hand behind him he pulls a toy cart on a level string. (b) The cart as a box with four arrows from its centre. The arrow marked push of the floor points up, and the arrow marked weight points down, with the same length. The arrow marked pull of the string points forward, and the arrow marked rolling resistance points back, with the same length."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-toy-cart", "source": "figs/S14/s14-08-exr-toy-cart.py", "function": "toy_cart", "labels": ["fig:trd-exr-toy-cart"], "sha256": "841e4c6391ee8ef5f97229af10171955e97afdb6c41d73da6fa3cd9e6e46695c", "alt": "Two drawings. (a) A stick child walks to the right along a floor. With the hand behind him he pulls a toy cart on a level string. (b) The cart as a box with four arrows from its centre. The arrow marked push of the floor points up, and the arrow marked weight points down, with the same length. The arrow marked pull of the string points forward, and the arrow marked rolling resistance points back, with the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

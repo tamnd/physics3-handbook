@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.38pt" height="175.02pt" viewBox="0 0 225.38 175.02">
 <!-- figure s14-08-exr-rocket from figs/S14/s14-08-exr-rocket.py, function model_rocket; fig:trd-exr-rocket -->
-<metadata id="m3-figure">{"name": "s14-08-exr-rocket", "source": "figs/S14/s14-08-exr-rocket.py", "function": "model_rocket", "labels": ["fig:trd-exr-rocket"], "sha256": "1dd24bc8089d07993a2434cdd8e575682f69f18de52f3eff97e72c79d0a36b32", "alt": "Two drawings. (a) A model rocket points straight up above its launch pad on the ground. Below the nozzle is a cloud of gas, and a long arrow points down from the nozzle into the gas, marked push of the rocket. (b) A dot with a long arrow up, marked push of the gas, and a short arrow down, marked weight. The arrow up in (b) and the arrow down in (a) have the same length, and each has one small stroke."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-rocket", "source": "figs/S14/s14-08-exr-rocket.py", "function": "model_rocket", "labels": ["fig:trd-exr-rocket"], "sha256": "a4b8e407b6e62f1ca7f536776de9b230c0976666f7c5680509f2b92a29ff30c1", "alt": "Two drawings. (a) A model rocket points straight up above its launch pad on the ground. Below the nozzle is a cloud of gas, and a long arrow points down from the nozzle into the gas, marked push of the rocket. (b) A dot with a long arrow up, marked push of the gas, and a short arrow down, marked weight. The arrow up in (b) and the arrow down in (a) have the same length, and each has one small stroke."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

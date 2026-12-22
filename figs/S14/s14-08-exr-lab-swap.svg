@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.92pt" height="171.62pt" viewBox="0 0 247.92 171.62">
 <!-- figure s14-08-exr-lab-swap from figs/S14/s14-08-exr-lab-swap.py, function lab_swap; fig:trd-exr-lab-swap -->
-<metadata id="m3-figure">{"name": "s14-08-exr-lab-swap", "source": "figs/S14/s14-08-exr-lab-swap.py", "function": "lab_swap", "labels": ["fig:trd-exr-lab-swap"], "sha256": "56e684204fa3e0cfdc74417568bbe67a002b84f7666efe44d63e58ff0b77b9c1", "alt": "A graph of the reading of scale B in newtons, from 20 to 42, against the reading of scale A in newtons, from 20 to 42. A straight line at 45 degrees is marked equal readings. Filled dots mark the first order of the scales and rings mark the second order. All twelve points lie a little above the line, and the gap grows a little at larger readings."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-lab-swap", "source": "figs/S14/s14-08-exr-lab-swap.py", "function": "lab_swap", "labels": ["fig:trd-exr-lab-swap"], "sha256": "d8a4357db2681f326b18313f26c7c06d8fa5481d5d6d3190459ed34338653020", "alt": "A graph of the reading of scale B in newtons, from 20 to 42, against the reading of scale A in newtons, from 20 to 42. A straight line at 45 degrees is marked equal readings. Filled dots mark the first order of the scales and rings mark the second order. All twelve points lie a little above the line, and the gap grows a little at larger readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

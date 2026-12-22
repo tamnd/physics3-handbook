@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.69pt" height="102.8pt" viewBox="0 0 295.69 102.8">
 <!-- figure s14-08-exr-tug-of-war from figs/S14/s14-08-exr-tug-of-war.py, function tug; fig:trd-exr-tug-of-war -->
-<metadata id="m3-figure">{"name": "s14-08-exr-tug-of-war", "source": "figs/S14/s14-08-exr-tug-of-war.py", "function": "tug", "labels": ["fig:trd-exr-tug-of-war"], "sha256": "c79f14d3b637cbd4c64c30a358d120e6c4b4f969109c930e3b33817202d98351", "alt": "A tug-of-war on level ground. On the left, two stick people of team A, 300 kg, lean back and pull a level rope to the left. On the right, two stick people of team B, 200 kg, lean back and pull it to the right. At the back foot of team A an arrow along the ground points left, marked 1350 N. At the back foot of team B a slightly shorter arrow points right, marked 1250 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-tug-of-war", "source": "figs/S14/s14-08-exr-tug-of-war.py", "function": "tug", "labels": ["fig:trd-exr-tug-of-war"], "sha256": "e616042b7f0eac4a45823cff98ee072d0ff0d8d7a9a69d673bfa5efc3aea6894", "alt": "A tug-of-war on level ground. On the left, two stick people of team A, 300 kg, lean back and pull a level rope to the left. On the right, two stick people of team B, 200 kg, lean back and pull it to the right. At the back foot of team A an arrow along the ground points left, marked 1350 N. At the back foot of team B a slightly shorter arrow points right, marked 1250 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

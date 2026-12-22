@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.81pt" height="91.93pt" viewBox="0 0 259.81 91.93">
 <!-- figure s14-08-exr-crates from figs/S14/s14-08-exr-crates.py, function crates; fig:trd-exr-crates -->
-<metadata id="m3-figure">{"name": "s14-08-exr-crates", "source": "figs/S14/s14-08-exr-crates.py", "function": "crates", "labels": ["fig:trd-exr-crates"], "sha256": "17ce8ef6b456aa0394f6afa95619f55a3899c897a279efe06d235d53cfe921bc", "alt": "A stick worker on the left leans forward and pushes a row of three crates to the right along a floor. The crates grow from left to right: crate 1 is marked 4.0 kg, crate 2 is marked 6.0 kg and crate 3 is marked 10 kg. Under the arm of the worker a short arrow points to the right, marked 40 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-crates", "source": "figs/S14/s14-08-exr-crates.py", "function": "crates", "labels": ["fig:trd-exr-crates"], "sha256": "047df692561bc25bf96fff3f3b2cbaed0f77c1a7652e94662c1c8f019472a6f5", "alt": "A stick worker on the left leans forward and pushes a row of three crates to the right along a floor. The crates grow from left to right: crate 1 is marked 4.0 kg, crate 2 is marked 6.0 kg and crate 3 is marked 10 kg. Under the arm of the worker a short arrow points to the right, marked 40 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

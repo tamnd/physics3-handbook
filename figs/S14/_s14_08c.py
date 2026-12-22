@@ -13,8 +13,8 @@ the Moon 7.35e22 kg, the Earth 5.97e24 kg.
 WRONG (exr:trd-wrong-fbd, fig:trd-exr-wrong-fbd): three diagrams with one error each, (a) a car at a steady speed
 with the forward push longer than the backward drag, (b) a puck that slows down, with an extra arrow m a, (c) a
 child at rest on a swing, with the push of the child on the seat drawn on the child.
-STACK (exr:trd-stack, fig:trd-exr-stack): a book of 6.0 N on a box of 40 N on the floor; then a hand presses the
-book down with 10 N.
+STACK (exr:trd-stack, fig:trd-exr-stack): a book of 6.0 N on a box of 40 N on the floor; then a friend pulls the
+book up with 4.0 N.
 CRATES (exr:trd-crates, fig:trd-exr-crates): 4.0, 6.0 and 10.0 kg in a row on a smooth floor, a push of 40 N on the
 4.0 kg crate; then the six orders of the crates.
 SLEDS (exr:trd-sleds, fig:trd-exr-sleds): a front sled of 8.0 kg and a back sled of 12 kg on level snow, the
@@ -76,14 +76,16 @@ MOON_AM, MOON_AE = MOON_F / MOON_M, MOON_F / EARTH_M
 MOON_RATIO = MOON_AM / MOON_AE
 assert (e(MOON_AM, 2), e(MOON_AE, 2), f(MOON_RATIO, 1), f(EARTH_M / MOON_M, 1)) == \
     ("2.69e-03", "3.32e-05", "81.2", "81.2")
+MOON_APPLE = 3.3e-25          # the acceleration of the Earth in ex:trd-apple, m/s^2
+assert e(round(MOON_AE, 7) / MOON_APPLE, 1) == "1.0e+20"
 
 # ------------------------------------------------------------------------------------------------ free-body diagrams
 WRONG_CAR = (9.0, 6.0)        # the lengths (in arrows of the drawing, no newtons) of the forward push and the drag
-STACK_BOOK, STACK_BOX, STACK_HAND = 6.0, 40.0, 10.0
+STACK_BOOK, STACK_BOX, STACK_PULL = 6.0, 40.0, 4.0
 STACK_FLOOR = STACK_BOOK + STACK_BOX
-STACK_ON_BOOK2 = STACK_BOOK + STACK_HAND
-STACK_FLOOR2 = STACK_FLOOR + STACK_HAND
-assert (STACK_FLOOR, STACK_ON_BOOK2, STACK_FLOOR2) == (46.0, 16.0, 56.0)
+STACK_ON_BOOK2 = STACK_BOOK - STACK_PULL
+STACK_FLOOR2 = STACK_BOX + STACK_ON_BOOK2
+assert (STACK_FLOOR, STACK_ON_BOOK2, STACK_FLOOR2) == (46.0, 2.0, 42.0) and STACK_FLOOR - STACK_PULL == STACK_FLOOR2
 
 # ------------------------------------------------------------------------------------------------ systems
 CRATES_M, CRATES_PUSH = (4.0, 6.0, 10.0), 40.0
@@ -188,6 +190,7 @@ assert SWAP[1] == ([27.0, 22.5, 23.5, 30.0, 36.5, 38.0], [28.0, 23.0, 25.0, 31.5
 SWAP_DIFF = [[bb - aa for aa, bb in zip(a, b)] for a, b in SWAP]
 assert SWAP_DIFF == [[1.5, 1.5, 2.0, 1.5, 0.5, 1.0], [1.0, 0.5, 1.5, 1.5, 1.5, 2.5]]
 SWAP_SUM = [(sum(a), sum(b)) for a, b in SWAP]
+assert [sum(d) for d in SWAP_DIFF] == [8.0, 8.5]
 assert SWAP_SUM == [(180.5, 188.5), (177.5, 186.0)]
 SWAP_RATIO = [sb / sa for sa, sb in SWAP_SUM]
 assert [f(x, 3) for x in SWAP_RATIO] == ["1.044", "1.048"]
@@ -300,7 +303,7 @@ if __name__ == "__main__":
     print(f"skate: a {SKATE_A:.4f} v {SKATE_V:.4f}; friend a {FRIEND_A:.4f} v {FRIEND_V:.4f}; gap {SKATE_GAP:.3f} m")
     print(f"moon: F from G {_MOON_F:.4e} N; a_M {MOON_AM:.4e} a_E {MOON_AE:.4e} ratio {MOON_RATIO:.3f}"
           f" masses {EARTH_M / MOON_M:.3f}")
-    print(f"stack: floor {STACK_FLOOR}, with hand: on book {STACK_ON_BOOK2}, floor {STACK_FLOOR2}")
+    print(f"stack: floor {STACK_FLOOR}, with the pull: on book {STACK_ON_BOOK2}, floor {STACK_FLOOR2}")
     print(f"crates: a {CRATES_A}, 1-2 {CRATES_12}, 2-3 {CRATES_23}; orders",
           {o: v for o, v in CRATES_ORDERS.items()})
     print(f"sleds: a {SLED_A}, T {SLED_T}, front check {SLED_P - SLED_FR[0] - SLED_T}; P max {SLED_PMAX:.3f}")
