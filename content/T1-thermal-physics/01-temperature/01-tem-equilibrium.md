@@ -36,7 +36,7 @@ Two bodies are in **thermal equilibrium** with each other when, after they are b
 
 The definition is a test that anyone can make with any two bodies, and it needs no idea of hot or cold. It asks one question: do the states change when the wall between the bodies passes energy? If they do not, the bodies are in equilibrium. If they do, the bodies were not in equilibrium, and they reach it after a time.
 
-The state of a body here means the few quantities that describe it as a whole: the pressure and the volume of a gas, the length and the force of a stretched wire, the resistance of a coil. These are large-scale quantities that a gauge can read. The molecules inside go on moving at all times, but the gauge readings settle. Part 2 of this chapter looks at the molecules.
+The state of a body here means the few quantities that describe it as a whole: the pressure and the volume of a gas, the length and the force of a stretched wire, the resistance of a coil. These are large-scale quantities that a gauge can read. The molecules inside go on moving at all times, but the gauge readings settle. @sec:tem-molecules looks at the molecules.
 
 ## How long equilibrium takes
 
@@ -58,7 +58,7 @@ $$ t = \tau \ln \frac{\Delta T_0}{\Delta T_1} = \qty{26}{s} . $$
 *Check.* The ratio of the differences is 600, and $\ln 600 = 6.4$, so the wait is about six and a half time constants. A rule of thumb follows: to read a probe to one part in a thousand of the change, wait seven time constants.
 :::
 
-The exponential is a model, not a law of nature. It holds when the probe is small, so that its inside has one temperature, and when the water around it does not change. A large thermometer, a still liquid or a probe in air can follow a slower curve. The lab of part 2 measures the curve of a real probe. Chapter 5 derives the exponential from the flow of energy through the surface of the probe.
+The exponential is a model, not a law of nature. It holds when the probe is small, so that its inside has one temperature, and when the water around it does not change. A large thermometer, a still liquid or a probe in air can follow a slower curve. The air in the jar of @lab:tem-jar-zero comes to its bath in the same way, in minutes. Chapter 5 derives the exponential from the flow of energy through the surface of the probe.
 
 ::: check chk:tem-equilibrium
 1. Why does a tiled floor feel colder to a bare foot than a carpet in the same room?

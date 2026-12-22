@@ -8,6 +8,9 @@ title: Summary
 - A constant-volume gas thermometer reads $T^* = T_\mathrm{tp}\,p/p_\mathrm{tp}$ with one fixed point, the triple point of water at $T_\mathrm{tp} = \qty{273.16}{K}$. Its readings depend a little on the gas and on the filling, and in the limit of zero filling they agree for every gas. That limit is the ideal-gas temperature scale. Two fillings of nitrogen give the temperature of a bath as \qty{373.150}{K}.
 - The pressure of a gas at fixed volume against the Celsius temperature is a straight line that meets zero at \qty{-273.15}{°C}, absolute zero. Two readings of a sealed jar, with gauges good to \qty{0.3}{kPa}, give $-273 \pm 4$ °C. Thomson founded the absolute scale in 1848; the triple point of water was fixed at \qty{273.16}{K} in 1954, and since 2019 the kelvin rests on the exact value of $k_\mathrm{B}$. The Celsius temperature is $\theta = T - \qty{273.15}{K}$. The International Temperature Scale of 1990 realises the kelvin with fixed points and platinum thermometers.
 
+- The mean kinetic energy of a molecule of a gas is $\tfrac32 k_\mathrm{B} T$, whatever the gas, so the temperature measures the energy of the random motion of the molecules, and $k_\mathrm{B}$ converts kelvins to joules. At \qty{20}{°C} the thermal energy $k_\mathrm{B}T$ is \qty{4.05e-21}{J}, about $\tfrac{1}{40}$ eV. The temperatures of nature span 17 powers of ten, from a gas of atoms at \qty{0.45}{nK} to the core of the Sun at \qty{1.57e7}{K}. A single molecule has no temperature, and the motion of a gas as a whole does not add to it.
+- Lab: a sealed jar with a pressure sensor and a probe, read from \qty{70}{°C} down to melting ice, gives a straight line whose zero is at $-275.1 \pm 0.9$ °C. In ice water the water vapour condenses and the reading falls below the line; the expansion of the glass moves the zero by \qty{-2.7}{K}. With the error of the probe, the result is $-272.4 \pm 2.3$ °C.
+
 ## Symbols
 
 | Symbol | Meaning | Section |
@@ -29,3 +32,4 @@ title: Summary
 | $T$ | the thermodynamic temperature | @sec:tem-gas-thermometer |
 | $\theta$ | the Celsius temperature | @sec:tem-absolute-zero |
 | $\theta_0$ | the Celsius temperature where the line of a gas meets zero pressure | @sec:tem-absolute-zero |
+| $k_\mathrm{B}$ | the Boltzmann constant | @sec:tem-molecules |

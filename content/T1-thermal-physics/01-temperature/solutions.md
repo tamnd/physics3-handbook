@@ -47,6 +47,13 @@ title: Solutions
 4. No. Since 2019 the Boltzmann constant is exact, and the triple point of water is a measured value, \qty{273.16}{K} with an uncertainty of about \qty{0.1}{mK}.
 :::
 
+::: answer chk:tem-molecules
+1. At \qty{77}{K}, $k_\mathrm{B}T = \qty{6.6e-3}{eV}$; at \qty{5772}{K}, \qty{0.50}{eV}.
+2. By the ratio of the kelvin temperatures, $373.15/273.15 = 1.37$.
+3. They have the same mean kinetic energy, $\tfrac32 k_\mathrm{B}T$. The helium molecule is 11 times lighter, so it moves faster, by a factor of about $\sqrt{11} = 3.3$.
+4. No. The air in the carriages moves with the train, and the common motion of the molecules is not part of their random motion. The temperature is the same as at the station.
+:::
+
 ## Exercises
 
 ::: answer exr:tem-predict-check
@@ -151,4 +158,68 @@ The pressure doubles when the temperature in kelvins doubles: from \qty{283.15}{
 
 ::: solution exr:tem-its90
 $234.3156 - 273.15 = -38.8344$ degrees Celsius, and $1.8 \times (-38.8344) + 32 = -37.90$ degrees Fahrenheit. A mercury thermometer freezes at about \qty{-39}{°C}, and an Arctic winter is often colder than that. Thermometers for the cold use alcohol, which freezes at about \qty{-114}{°C}.
+:::
+
+::: answer exr:tem-kt
+(a) \qty{2.35e-4}{eV} and \qty{1.35}{keV}. (b) About \qty{11600}{K}. (c) About \qty{2.7e4}{K}.
+:::
+
+::: solution exr:tem-kt
+In electronvolts, $k_\mathrm{B}T$ is $T$ times $k_\mathrm{B}/e = \qty{8.617e-5}{eV/K}$. (a) $2.725 \times 8.617 \times 10^{-5} = 2.35 \times 10^{-4}$ eV, and $1.57 \times 10^{7} \times 8.617 \times 10^{-5} = 1353$ eV. (b) $T = 1/(8.617 \times 10^{-5}) = \qty{11605}{K}$. (c) $T = 2.3/(8.617 \times 10^{-5}) = \qty{26700}{K}$. On the ladder it lies between the surface of the Sun and its corona: the light of the Sun is made by a gas at a temperature where $k_\mathrm{B}T$ is a fifth of the energy of a green photon.
+:::
+
+::: answer exr:tem-two-gases
+(a) \qty{6.07e-21}{J} for both. (b) \qty{1352}{m/s} for helium and \qty{408}{m/s} for carbon dioxide. (c) 3.32.
+:::
+
+::: solution exr:tem-two-gases
+(a) By @eq:tem-mean-energy the mean kinetic energy depends on $T$ only: $1.5 \times \qty{4.047e-21}{J} = \qty{6.07e-21}{J}$ for both, as in @ex:tem-thermal-energy. (b) A molecule of helium has the mass $\qty{4.0026e-3}{kg/mol} / N_\mathrm{A} = \qty{6.646e-27}{kg}$, and one of carbon dioxide \qty{7.308e-26}{kg}. The mean square speed is twice the mean kinetic energy over the mass, so its square root is $\sqrt{2 \times 6.07 \times 10^{-21} / 6.646 \times 10^{-27}} = \qty{1352}{m/s}$ for helium and \qty{408}{m/s} for carbon dioxide. (c) The ratio is $\sqrt{44.01/4.0026} = 3.32$, the square root of the ratio of the masses.
+:::
+
+::: answer exr:tem-room-energy
+(a) About $1.25 \times 10^{27}$. (b) About \qty{7.6}{MJ}. (c) 14 times the \qty{540}{kJ} of the car. (d) About \qty{26}{kJ}.
+:::
+
+::: solution exr:tem-room-energy
+(a) The room holds \qty{50}{m^3}, so $N = pV/(k_\mathrm{B}T) = 101300 \times 50 / (4.047 \times 10^{-21}) = 1.25 \times 10^{27}$. (b) Each molecule has $\tfrac32 k_\mathrm{B}T$ on average, so the total is $\tfrac32 N k_\mathrm{B} T = \tfrac32 pV = 1.5 \times 101300 \times 50 = \qty{7.6}{MJ}$. (c) The car has $\tfrac12 \times 1200 \times 30^2 = \qty{540}{kJ}$; the random motion of the air in one room has 14 times as much. (d) The energy is proportional to $T$, so it grows by $\qty{7.6}{MJ}/293.15 = \qty{26}{kJ}$ for each kelvin.
+:::
+
+::: answer exr:tem-lab-two-point
+(a) \qty{-274.7}{°C}. (b) \qty{1.0}{K}. (c) The end points fix the slope.
+:::
+
+::: solution exr:tem-lab-two-point
+(a) The slope is $(100.87 - 83.48)/(69.8 - 10.4) = \qty{0.29276}{kPa/K}$, so $\theta_0 = 10.4 - 83.48/0.29276 = \qty{-274.7}{°C}$. (b) With $\Delta\theta = \qty{59.4}{K}$ and $\Delta p = \qty{17.39}{kPa}$, a change of the lower pressure moves the zero by $-(\Delta\theta/\Delta p)(1 + p_1/\Delta p) = -19.8$ kelvins for each kilopascal, and a change of the upper by $(\Delta\theta/\Delta p)(p_1/\Delta p) = +16.4$ kelvins for each kilopascal. In quadrature, $0.04 \times \sqrt{19.8^2 + 16.4^2} = \qty{1.0}{K}$. (c) The uncertainty of a slope falls with the sum of the squares of the distances of the readings from their mean. The two end points give $2 \times 29.7^2 = \qty{1764}{K^2}$, and all five readings \qty{2217}{K^2}, only a quarter more. The three readings in the middle check that the line is straight, but they add little to its slope.
+:::
+
+::: answer exr:tem-lab-dew
+(a) About \qty{6}{°C}. (b) About \qty{0.31}{kPa}. (c) No.
+:::
+
+::: solution exr:tem-lab-dew
+(a) The line falls from \qty{1.03}{kPa} at \qty{30}{°C} to \qty{0.93}{kPa} at \qty{0}{°C}, and the curve falls much faster. They cross near \qty{6}{°C}, where both are about \qty{0.95}{kPa}. (b) At \qty{0.3}{°C} the line gives $1.17 \times 273.45/343.15 = \qty{0.93}{kPa}$ and the curve \qty{0.62}{kPa}, so the vapour falls short by \qty{0.31}{kPa}, close to the \qty{0.27}{kPa} of the lab. (c) The vapour would have $0.47 \times 273.45/343.15 = \qty{0.37}{kPa}$ at \qty{0.3}{°C}, below the \qty{0.62}{kPa} that the air can hold. No dew forms, and the reading lies on the line.
+:::
+
+::: answer exr:tem-lab-glass
+(b) \qty{-2.6}{K}. (c) About \qty{-0.9}{K}.
+:::
+
+::: hint exr:tem-lab-glass
+Write $p = C\,T/(1 + \beta(\theta - \theta_\mathrm{s}))$ with a constant $C$, and keep the first order: $p \approx C\,T\,(1 - \beta(\theta - \theta_\mathrm{s}))$. With $T = \theta + \qty{273.15}{K}$, the difference $T_2 \theta_2 - T_1 \theta_1$ is $(\theta_2 - \theta_1)(\theta_1 + \theta_2 + \qty{273.15}{K})$. Put $p_1$ and $p_2 - p_1$ into $\theta_0 = \theta_1 - p_1 (\theta_2 - \theta_1)/(p_2 - p_1)$ and expand to first order in $\beta$.
+:::
+
+::: answer exr:tem-lab-probe
+(a) \qty{0.058}{K} at \qty{0}{°C}, growing by \qty{0.0050}{K} for each kelvin. (b) \qty{-273.8}{°C}. (c) The uncertainty of \qty{2.0}{K} from the probe.
+:::
+
+::: solution exr:tem-lab-probe
+(a) The least squares line through the five points has the intercept \qty{0.058}{K} and the slope 0.0050, and the points lie within \qty{0.01}{K} of it. (b) The line of the pressure meets zero where the probe reads $\theta = \qty{-275.1}{°C}$. The true temperature there is $(\theta - 0.058)/1.0050 = -275.16/1.0050 = \qty{-273.8}{°C}$, \qty{1.3}{K} higher. (c) The error of the probe, which the lab took as up to \qty{0.5}{K} at \qty{70}{°C} and \qty{2.0}{K} in the zero, is now measured and corrected. What remains is the uncertainty of the calibrated thermometer.
+:::
+
+::: answer exr:tem-lab-leak
+(a) \qty{0.050}{kPa/h}. (b) 0, 0.04, 0.08, 0.11 and \qty{0.15}{kPa}; the slope falls by \qty{0.0025}{kPa/K}, and the zero moves to \qty{-278.0}{°C}. (c) No; a second run does.
+:::
+
+::: solution exr:tem-lab-leak
+(a) The pressure rises by \qty{1.20}{kPa} in \qty{24}{h}, which is \qty{0.050}{kPa/h}. (b) The readings come 0, 0.75, 1.5, 2.25 and \qty{3}{h} after the first, so the leak adds 0, 0.0375, 0.075, 0.1125 and \qty{0.15}{kPa}. The colder readings come later, so the leak adds $\qty{0.0025}{kPa/K} \times (70 - \theta)$: the slope falls to $0.29248 - 0.0025 = \qty{0.28998}{kPa/K}$, and the value at \qty{0}{°C} rises to $80.448 + 0.175 = \qty{80.623}{kPa}$. The new line meets zero at $-80.623/0.28998 = \qty{-278.0}{°C}$, \qty{2.9}{K} lower. (c) A straight line added to a straight line is a straight line, so the points still lie on the fit, and the scatter does not grow. Only a second run shows the leak: a day later every reading at the same temperature is \qty{1.2}{kPa} higher.
 :::
