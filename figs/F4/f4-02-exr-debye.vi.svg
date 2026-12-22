@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.6pt" height="140.99pt" viewBox="0 0 359.6 140.99">
 <!-- figure f4-02-exr-debye from figs/F4/f4-02-exr-debye.py, function exr_debye; fig:ctr-exr-debye -->
-<metadata id="m3-figure">{"name": "f4-02-exr-debye", "source": "figs/F4/f4-02-exr-debye.py", "function": "exr_debye", "labels": ["fig:ctr-exr-debye"], "sha256": "46163fb6192114027873d7becd5d4bf11761914d934080d9e3ad9c03f82efae3", "sidecar": "0deab6fb6089c6c0c87c7ec4615465dcbd56129defa81986ab024b09746269a5", "alt": "(a) The plane of a complex frequency times tau, with the lower half shaded and one dot on the imaginary axis at i. (b) A graph against the frequency times tau on a logarithmic scale from 0.01 to 100. The dark curve starts at 1 and falls through a half at 1 to zero; the coloured curve rises from zero to a peak of a half at 1 and falls back to zero."}</metadata>
+<metadata id="m3-figure">{"name": "f4-02-exr-debye", "source": "figs/F4/f4-02-exr-debye.py", "function": "exr_debye", "labels": ["fig:ctr-exr-debye"], "sha256": "46163fb6192114027873d7becd5d4bf11761914d934080d9e3ad9c03f82efae3", "sidecar": "21ea9fe89669a2f298efb583dccecd04356f00e93246cda28654941e53b6fe45", "alt": "(a) The plane of a complex frequency times tau, with the lower half shaded and one dot on the imaginary axis at i. (b) A graph against the frequency times tau on a logarithmic scale from 0.01 to 100. The dark curve starts at 1 and falls through a half at 1 to zero; the coloured curve rises from zero to a peak of a half at 1 and falls back to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

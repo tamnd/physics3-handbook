@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.21pt" height="145.42pt" viewBox="0 0 227.21 145.42">
 <!-- figure f4-02-kk-path from figs/F4/f4-02-kk-path.py, function kk_path; fig:ctr-kk-path -->
-<metadata id="m3-figure">{"name": "f4-02-kk-path", "source": "figs/F4/f4-02-kk-path.py", "function": "kk_path", "labels": ["fig:ctr-kk-path"], "sha256": "d530bb4320458132d33c6825a8c1a35b8ad39307eda2aeb61c361d4ef3953cc8", "sidecar": "d658e9365850f7d6a7c43012688c89edd51ae795b3c7a90968fa203402789d97", "alt": "The plane of a complex frequency. A coloured closed path runs along the real axis from minus R to R, dipping under a hollow point marked omega on a small half circle, and returns by a large half circle below the axis; arrows show that it runs clockwise. The region inside is shaded. Two dots, the poles, lie a little above the real axis, outside the path."}</metadata>
+<metadata id="m3-figure">{"name": "f4-02-kk-path", "source": "figs/F4/f4-02-kk-path.py", "function": "kk_path", "labels": ["fig:ctr-kk-path"], "sha256": "d530bb4320458132d33c6825a8c1a35b8ad39307eda2aeb61c361d4ef3953cc8", "sidecar": "82d5bab1e2b722ca118b57dd0d7a44fafc5cded62f18d5913520e23844eb7e76", "alt": "The plane of a complex frequency. A coloured closed path runs along the real axis from minus R to R, dipping under a hollow point marked omega on a small half circle, and returns by a large half circle below the axis; arrows show that it runs clockwise. The region inside is shaded. Two dots, the poles, lie a little above the real axis, outside the path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

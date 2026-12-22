@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.21pt" height="127.19pt" viewBox="0 0 232.21 127.19">
 <!-- figure f4-02-exr-glass from figs/F4/f4-02-exr-glass.py, function exr_glass; fig:ctr-exr-glass -->
-<metadata id="m3-figure">{"name": "f4-02-exr-glass", "source": "figs/F4/f4-02-exr-glass.py", "function": "exr_glass", "labels": ["fig:ctr-exr-glass"], "sha256": "72e6104b4ee9275d19492d1a336ed053fc816c6782554e0a06a032792f69dbfc", "sidecar": "edc5ceb1475a2cde6c27bb244498069b52e4228bba4796ed4a8aff61b7110b25", "alt": "A graph of the index against the wavelength on a logarithmic scale from 0.2 to 5 micrometres, with the visible shaded. The index falls from about 1.63 at 0.2 micrometres, flattens near 1.5 across the visible and the near infrared, and drops faster again toward 1.39 at 5 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "f4-02-exr-glass", "source": "figs/F4/f4-02-exr-glass.py", "function": "exr_glass", "labels": ["fig:ctr-exr-glass"], "sha256": "72e6104b4ee9275d19492d1a336ed053fc816c6782554e0a06a032792f69dbfc", "sidecar": "0122ca7cf0ef882736bf7015894556e0aad3148ee9199ce9f65bd134ee8da486", "alt": "A graph of the index against the wavelength on a logarithmic scale from 0.2 to 5 micrometres, with the visible shaded. The index falls from about 1.63 at 0.2 micrometres, flattens near 1.5 across the visible and the near infrared, and drops faster again toward 1.39 at 5 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
