@@ -1,6 +1,6 @@
 """S14, Chapter 6, fig:fst-eq-book. A book at rest on a table (sec:fst-equilibrium).
 
-(a) The book on the table, seen from the side. (b) The book alone, with the two forces on it drawn from its centre:
+(a) The book on the table, seen from the side. (b) The book by itself, with the two forces on it drawn from its centre:
 the push of the table up and the weight down, with the same length, because the book is in equilibrium. The colours
 are the force colours of the physics kit (normal and weight).
 """
@@ -15,7 +15,7 @@ TOP = 0.75            # the table top in panel (a)
 BW, BH = 0.55, 0.12   # the book
 L = 0.55              # the length of each force arrow in panel (b)
 
-ALT = ("Two drawings. (a) A side view of a table with a closed book lying flat on its top. (b) The book alone as a "
+ALT = ("Two drawings. (a) A side view of a table with a closed book lying flat on its top. (b) The book by itself as a "
        "flat box. An arrow marked push of the table points up from the centre of the book, and an arrow marked "
        "weight points down from the centre. The two arrows have the same length.")
 

@@ -17,7 +17,7 @@ VY = 0.78                # the height of the velocity arrow
 
 ALT = ("Two drawings of a flat puck that slides to the right, each with an open arrow above it pointing to the "
        "right, marked velocity. (a) The puck on a line of ice, with a dashed arrow from its centre pointing to the "
-       "right, marked force of motion. (b) The puck alone, with three arrows from its centre: push of the ice "
+       "right, marked force of motion. (b) The puck by itself, with three arrows from its centre: push of the ice "
        "points up, weight points down with the same length, and a short arrow marked friction points to the left. "
        "No arrow points to the right.")
 
