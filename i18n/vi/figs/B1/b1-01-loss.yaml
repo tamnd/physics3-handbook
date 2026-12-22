@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-01-loss.py in Vietnamese.
+'$\text{loss}\;(\mathrm{\%})$': '$\text{phần mất}\;(\mathrm{\%})$'
+'shot': 'quả tạ'
+'football': 'bóng đá'
+'ping-pong': 'bóng bàn'
+'beach': 'bóng bãi biển'
+? 'A graph of the loss of range in percent, from 0 to 80, against the ratio of the squares of the launch speed and the terminal speed on a logarithmic axis from 0.001 to 10. Three rising curves for 30, 45 and 60 degrees start near zero and pass 10 percent, the dashed line, near a ratio of 0.15. The 60 degree curve is the highest. Four dots on the 45 degree curve mark the shot near zero loss, the football near 37 percent, the ping-pong ball near 49 percent and the beach ball near 61 percent.'
+: 'Một đồ thị của phần tầm xa bị mất tính theo phần trăm, từ 0 tới 80, theo tỉ số bình phương của tốc độ ném và tốc độ giới hạn trên một trục logarit từ 0,001 tới 10. Ba đường cong đi lên cho 30, 45 và 60 độ bắt đầu gần không và vượt 10 phần trăm, đường nét đứt, gần tỉ số 0,15. Đường 60 độ cao nhất. Bốn chấm trên đường 45 độ đánh dấu quả tạ gần như không mất tầm xa, quả bóng đá gần 37 phần trăm, quả bóng bàn gần 49 phần trăm và quả bóng bãi biển gần 61 phần trăm.'

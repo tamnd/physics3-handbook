@@ -3270,3 +3270,29 @@ entries:
     home: F3
     source: university textbooks
     note: máy đếm Geiger is also in use
+  # B1, chapter 1
+  - en: Magnus force
+    vi: lực Magnus
+    home: B1
+    source: university textbooks
+    note: the force on a spinning body in a stream; hiệu ứng Magnus is the name of the effect
+  - en: lift coefficient
+    vi: hệ số nâng
+    home: B1
+    source: university textbooks
+    note: the dimensionless coefficient C_L of a lift force; hệ số lực nâng is the longer form
+  - en: spin parameter
+    vi: tham số quay
+    home: B1
+    source: translation of the English term
+    note: the ratio S = r omega/v of the speed of the surface of a ball to the speed of the ball
+  - en: drag length
+    vi: độ dài cản
+    home: B1
+    source: translation of the English term
+    note: the distance 2m/(rho C_D A) over which the drag reduces the speed by a factor e
+  - en: drag crisis
+    vi: khủng hoảng lực cản
+    home: B1
+    source: translation of the English term
+    note: the sudden fall of the drag coefficient of a sphere when its boundary layer turns turbulent

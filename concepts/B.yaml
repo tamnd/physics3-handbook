@@ -11,26 +11,31 @@
 - id: magnus-force
   term:
     en: Magnus force
+    vi: lực Magnus
   home: B1/01-kicks-and-throws/03-kck-magnus
   prerequisites: [force, drag-force]
 - id: lift-coefficient
   term:
     en: lift coefficient
+    vi: hệ số nâng
   home: B1/01-kicks-and-throws/03-kck-magnus
   prerequisites: [magnus-force]
 - id: spin-parameter
   term:
     en: spin parameter
+    vi: tham số quay
   home: B1/01-kicks-and-throws/03-kck-magnus
   prerequisites: [angular-velocity, magnus-force]
 - id: drag-length
   term:
     en: drag length
+    vi: độ dài cản
   home: B1/01-kicks-and-throws/02-kck-drag
   prerequisites: [drag-force]
 - id: drag-crisis
   term:
     en: drag crisis
+    vi: khủng hoảng lực cản
   forms:
     en: [drag crises]
   home: B1/01-kicks-and-throws/02-kck-drag

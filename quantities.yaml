@@ -3421,3 +3421,40 @@
   dim: I
   unit: A
   home: E1/06-current
+
+# B1 Physics of Everyday Things
+- symbol: L_\mathrm{D}
+  name: drag length
+  dim: L
+  unit: m
+  home: B1
+- symbol: C_\mathrm{L}
+  name: lift coefficient
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \mathrm{Re}
+  name: Reynolds number
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \hat\omega
+  name: unit vector along the spin axis
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \hat v
+  name: unit vector along the velocity
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: S
+  name: spin parameter
+  dim: 1
+  unit: 1
+  home: B1/01-kicks-and-throws
+- symbol: k
+  name: slope of a dimensionless law
+  dim: 1
+  unit: 1
+  home: B1/01-kicks-and-throws

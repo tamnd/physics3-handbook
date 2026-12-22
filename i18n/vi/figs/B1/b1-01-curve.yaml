@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-01-curve.py in Vietnamese.
+'wall': 'hàng rào'
+'goal line': 'vạch cầu môn'
+? 'A graph of the sideways shift in metres, from 0 to 8, against the distance along the kick in metres, from 0 to 27. Three pairs of curves rise from the origin, a solid circle and a dashed parabola for each lift coefficient, 0.15, 0.25 and 0.35. The larger the coefficient, the steeper the curves. At the goal line, 25 metres, the circles reach about 2.5, 4.3 and 6.1 metres, a little above their parabolas. A vertical line marks the wall at 9.15 metres, where the shifts are under 1 metre.'
+: 'Một đồ thị của độ lệch ngang tính bằng mét, từ 0 tới 8, theo quãng đường dọc theo cú sút tính bằng mét, từ 0 tới 27. Ba cặp đường cong đi lên từ gốc tọa độ, một đường tròn liền nét và một parabol nét đứt cho mỗi hệ số nâng, 0,15, 0,25 và 0,35. Hệ số càng lớn, các đường càng dốc. Ở vạch cầu môn, 25 mét, các đường tròn đạt khoảng 2,5, 4,3 và 6,1 mét, cao hơn các parabol của chúng một chút. Một đường thẳng đứng đánh dấu hàng rào ở 9,15 mét, nơi các độ lệch nhỏ hơn 1 mét.'
