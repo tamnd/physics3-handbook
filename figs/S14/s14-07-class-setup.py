@@ -17,7 +17,7 @@ PH, SX, ARM = 1.6, 4.55, 157.0     # the student: height, feet, angle of the arm
 ALT = ("A bench with a long level track on it, seen from the side. A motion sensor stands at the left end of the "
        "track. A cart on the track carries two metal bars and a force sensor. A string runs level from the hook of "
        "the force sensor to the hand of a student who stands beyond the right end of the bench. A screen on a stand "
-       "at the left shows a wobbly trace.")
+       "near the left end shows a wobbly trace.")
 
 
 @figure("s14-07-class-setup", size=(5.2, 2.2), alt=ALT)
@@ -46,13 +46,14 @@ def setup(c):
     c.path([tuple(hook), (float(hand[0]), float(hook[1]))], color="ink", width=style.CTRL)
     c.text(((hook[0] + hand[0]) / 2 + 0.3, hook[1]), "string", pos="above", gap=3)
     # the screen on its stand
-    c.path([(0.45, TOP), (0.45, 1.45)], color="ink", width=style.VECTOR)
-    c.rounded_rect(0.0, 1.45, 0.9, 1.95, 0.04, color="ink", width=style.VECTOR, fill="white")
-    c.path([(0.08, 1.7), (0.2, 1.73), (0.3, 1.66), (0.42, 1.72), (0.52, 1.68), (0.64, 1.74), (0.74, 1.67),
-            (0.82, 1.71)], color="ink", width=style.CTRL)
-    c.text((0.45, 1.95), "screen", pos="above", gap=3)
+    c.path([(0.6, TY), (0.6, 1.45)], color="ink", width=style.VECTOR)
+    c.path([(0.48, TY), (0.72, TY)], color="ink", width=style.VECTOR)
+    c.rounded_rect(0.15, 1.45, 1.05, 1.95, 0.04, color="ink", width=style.VECTOR, fill="white")
+    c.path([(0.23, 1.7), (0.35, 1.73), (0.45, 1.66), (0.57, 1.72), (0.67, 1.68), (0.79, 1.74), (0.89, 1.67),
+            (0.97, 1.71)], color="ink", width=style.CTRL)
+    c.text((0.6, 1.95), "screen", pos="above", gap=3)
     # the names of the bars and of the force sensor
-    c.path([(CX - 0.2, top + 0.12), (CX - 0.45, 1.75)], color="muted", width=style.CTRL)
-    c.text((CX - 0.45, 1.75), "metal bars", pos="above", gap=2)
-    c.path([(CX + 0.25, top + 0.16), (CX + 0.6, 1.75)], color="muted", width=style.CTRL)
-    c.text((CX + 0.6, 1.75), "force sensor", pos="above", gap=2)
+    c.path([(CX - 0.2, top + 0.12), (CX - 0.1, 1.75)], color="muted", width=style.CTRL)
+    c.text((CX - 0.1, 1.75), "metal bars", pos="above", gap=2)
+    c.path([(CX + 0.25, top + 0.16), (CX + 0.8, 1.75)], color="muted", width=style.CTRL)
+    c.text((CX + 0.8, 1.75), "force sensor", pos="above", gap=2)

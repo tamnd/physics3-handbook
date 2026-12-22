@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="157.21pt" viewBox="0 0 322.51 157.21">
 <!-- figure s14-07-bolt-speed from figs/S14/s14-07-bolt-speed.py, function bolt_speed; fig:snd-bolt-speed -->
-<metadata id="m3-figure">{"name": "s14-07-bolt-speed", "source": "figs/S14/s14-07-bolt-speed.py", "function": "bolt_speed", "labels": ["fig:snd-bolt-speed"], "sha256": "2588117a6d48ec27113ce3fdf10e19938156a5872c16c904513608ae3232b46d", "alt": "A graph of the speed v in metres per second, from 0 to 14, against the time t from the gun in seconds, from 0 to 6. Six dots with error bars: near 5.8 at about 1 s, 10.0 at about 2.4 s, then 11.1, 11.6, 12.1 and 12.2, rising more and more slowly. A straight line starts at zero speed at 0.15 s and rises through the first dot to 11.5 at 1.88 s, marked constant a. A dashed vertical line at 1.88 s is marked 10 m. The second dot lies well below the top of the line."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-bolt-speed", "source": "figs/S14/s14-07-bolt-speed.py", "function": "bolt_speed", "labels": ["fig:snd-bolt-speed"], "sha256": "9705a2d4ef52bcd71c64d77c143a8d1a469c8d515ad1b57880b43b91b3217b14", "alt": "A graph of the speed v in metres per second, from 0 to 14, against the time t from the gun in seconds, from 0 to 6. Six dots with error bars: near 5.8 at about 1 s, 10.0 at about 2.4 s, then 11.1, 11.6, 12.1 and 12.2, rising more and more slowly. A straight line starts at zero speed at 0.15 s and rises through the first dot to 11.5 at 1.88 s, marked constant a. A dashed vertical line at 1.88 s is marked 10 m. The second dot lies well below the top of the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

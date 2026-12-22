@@ -20,7 +20,7 @@ CASE_LABELS = [r"0.40\,\mathrm{N},\ 0.50\,\mathrm{kg}", r"0.80\,\mathrm{N},\ 0.5
                r"0.40\,\mathrm{N},\ 1.00\,\mathrm{kg}"]
 COLORS = ["series1", "series2", "series3"]
 
-ALT = ("Two panels. (a) Five rows, at t = 0, 0.5, 1.0, 1.5 and 2.0 s, each with the same cart on a track, further "
+ALT = ("Two panels. (a) Under the label 0.40 N, 0.50 kg, five rows, at t = 0, 0.5, 1.0, 1.5 and 2.0 s, each with the same cart on a track, further "
        "to the right in each row, by gaps that grow; a scale of x from 0 to 1.5 m is below. (b) A graph of v in "
        "metres per second, from 0 to 3, against t in seconds, from 0 to 2, with three straight lines from the "
        "origin. The steepest is marked 0.80 N, 0.50 kg, the middle one 0.40 N, 0.50 kg, and the least steep "
@@ -30,6 +30,7 @@ ALT = ("Two panels. (a) Five rows, at t = 0, 0.5, 1.0, 1.5 and 2.0 s, each with 
 @figure("s14-07-cart", size=(5.2, 2.5), alt=ALT)
 def cart(c):
     c.text((-0.2, 0.55), "(a)")
+    c.label((X0 + S * 0.8, 0.45), CASE_LABELS[0], size="footnotesize", color=COLORS[0])
     for k, (t, x) in enumerate(zip(TS, XS)):
         y = -k * ROW
         c.path([(X0 - 0.2, y), (X0 + S * 1.6 + 0.25, y)], color="muted", width=style.CTRL)
@@ -40,7 +41,7 @@ def cart(c):
     c.path([(X0, yr), (X0 + S * 1.6, yr)], color="ink", width=style.AXIS)
     for x, lab in zip([0, 0.5, 1.0, 1.5], ["0", "0.5", "1.0", "1.5"]):
         c.tick((X0 + S * x, yr), (0, 1))
-        c.label((X0 + S * x, yr), lab, pos="below", size="footnotesize", gap=2.6)
+        c.label((X0 + S * x, yr), lab, pos="below", size="footnotesize", gap=2.6, tick=True)
     c.label((X0 + S * 1.6, yr), r"x\;(\mathrm{m})", pos="right", gap=4)
 
     c.text((2.95, 0.55), "(b)")

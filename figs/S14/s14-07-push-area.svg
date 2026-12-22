@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.25pt" height="113.61pt" viewBox="0 0 371.25 113.61">
 <!-- figure s14-07-push-area from figs/S14/s14-07-push-area.py, function push_area; fig:snd-push-area -->
-<metadata id="m3-figure">{"name": "s14-07-push-area", "source": "figs/S14/s14-07-push-area.py", "function": "push_area", "labels": ["fig:snd-push-area"], "sha256": "f85e874b481a6720337b7dc960d2f6596fd2afa881a09656c828bef0bcb2c2ae", "alt": "Two graphs side by side against the time t from 0 to 1.6 s. (a) The force F in newtons rises in a straight line from 0 to 150 at 0.4 s, stays at 150 until 1.0 s and falls in a straight line to 0 at 1.4 s. (b) The acceleration a in metres per second squared has the same shape, with a top of 3. The area under it is shaded in three parts: a triangle marked 0.60 m/s, a rectangle marked 1.8 m/s and a triangle marked 0.60 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-push-area", "source": "figs/S14/s14-07-push-area.py", "function": "push_area", "labels": ["fig:snd-push-area"], "sha256": "560594333a397fa791d8b1c285e4dcc3cf1db63b051455b6380e7dfdc3e9efb8", "alt": "Two graphs side by side against the time t from 0 to 1.6 s. (a) The force F in newtons rises in a straight line from 0 to 150 at 0.4 s, stays at 150 until 1.0 s and falls in a straight line to 0 at 1.4 s. (b) The acceleration a in metres per second squared has the same shape, with a top of 3. The area under it is shaded in three parts: two triangles, each marked 0.60, and a rectangle between them marked 1.8 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,9 +124,9 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0.997, 0, 0, -0.997, 342.954, 100.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 225.21 -99.52 L 225.21 -21.01 " transform="matrix(0.997, 0, 0, -0.997, -4.381, 1.363)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.997, -0.997, 0, 220.064, 23.846)"/>
-<path fill="#b86a54" d="M 220.06 100.55 L 250.52 42.8 L 250.52 100.55 Z M 220.06 100.55 "/>
-<path fill="#cb9282" d="M 250.52 100.55 L 250.52 42.8 L 296.23 42.8 L 296.23 100.55 Z M 250.52 100.55 "/>
-<path fill="#b86a54" d="M 296.23 100.55 L 296.23 42.8 L 326.71 100.55 Z M 296.23 100.55 "/>
+<path fill="#ecd7d1" d="M 220.06 100.55 L 250.52 42.8 L 250.52 100.55 Z M 220.06 100.55 "/>
+<path fill="#deb9af" d="M 250.52 100.55 L 250.52 42.8 L 296.23 42.8 L 296.23 100.55 Z M 250.52 100.55 "/>
+<path fill="#ecd7d1" d="M 296.23 100.55 L 296.23 42.8 L 326.71 100.55 Z M 296.23 100.55 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 41.78 -101.03 L 41.78 -98.02 " transform="matrix(0.997, 0, 0, -0.997, -4.381, 1.363)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 72.34 -101.03 L 72.34 -98.02 " transform="matrix(0.997, 0, 0, -0.997, -4.381, 1.363)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 102.93 -101.03 L 102.93 -98.02 " transform="matrix(0.997, 0, 0, -0.997, -4.381, 1.363)"/>

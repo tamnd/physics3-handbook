@@ -188,6 +188,7 @@ LAB_BOTTLE = 0.122
 LAB_BOTTLE_W = LAB_BOTTLE * G
 LAB_SHOW = (0, 0)                                  # the trace drawn in fig:snd-lab-trace: the lightest mass, run 1
 assert f"{LAB_BOTTLE_W:.3f} {LAB_BOTTLE_W:.2f}" == "1.197 1.20"
+assert LAB_READ == [[1.48, 1.41, 1.44], [0.93, 0.98, 0.98], [0.77, 0.75, 0.73]]
 
 if __name__ == "__main__":
     print(f"car: net {CAR_NET:.0f} N, a {CAR_A} m/s^2, dv {CAR_DV:.3f} m/s, t {CAR_T:.3f} s, drag at 110 {CAR_DRAG2:.1f}")
@@ -203,6 +204,8 @@ if __name__ == "__main__":
     print(f"lab fit k {LAB_K:.4f} hi {LAB_HI:.4f} lo {LAB_LO:.4f} u {LAB_U:.4f}; bottle {LAB_BOTTLE_W:.4f} N")
     for m, mean in zip(LAB_MASS, LAB_MEAN):
         print(f"  m {m}: m a = {m * mean:.4f} N, F/m = {LAB_F / m:.4f}")
+    print(f"lab: mass ratio {LAB_MASS[2] / LAB_MASS[0]:.3f}, a ratio {LAB_MEAN[2] / LAB_MEAN[0]:.3f}, "
+          f"phone 0.2/{LAB_MASS[0]} = {0.2 / LAB_MASS[0]:.3f}, chk 1.20/0.60 = {1.20 / 0.60:.2f}")
 
 
 # ------------------------------------------------------------------------------------------------ drawing helpers

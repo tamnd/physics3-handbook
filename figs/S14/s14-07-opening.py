@@ -19,7 +19,7 @@ SX = 4.35                       # the feet of the student
 ALT = ("A toy cart on a floor, seen from the side, with a phone in an open box on top of it. A stretched rubber "
        "band runs from the front of the cart to the hand of a student, who walks ahead of the cart. Above the cart "
        "an open arrow points forward, marked v. A callout from the phone shows its screen: a graph of a against t, "
-       "where the line rises at the start and then stays flat. A bracket along the band is marked same stretch.")
+       "where the line rises at the start and then stays flat. A bracket below the band is marked same stretch.")
 
 
 @figure("s14-07-opening", size=(5.2, 2.6), alt=ALT)
@@ -40,10 +40,10 @@ def opening(c):
     # a bracket along the band: the same stretch
     d = np.array(hand) - np.array(p)
     n = np.array([-d[1], d[0]]) / np.hypot(*d)
-    a, b = np.array(p) + 0.17 * n, np.array(hand) + 0.17 * n
-    c.path([tuple(np.array(p) + 0.09 * n), tuple(a), tuple(b), tuple(np.array(hand) + 0.09 * n)], color="muted",
+    a, b = np.array(p) - 0.17 * n, np.array(hand) - 0.17 * n
+    c.path([tuple(np.array(p) - 0.09 * n), tuple(a), tuple(b), tuple(np.array(hand) - 0.09 * n)], color="muted",
            width=style.CTRL)
-    c.text(tuple((a + b) / 2), "same stretch", pos="above left", gap=3)
+    c.text(tuple((a + b) / 2), "same stretch", pos="below right", gap=3)
     # the velocity of the cart
     yv = top[1] + 0.45
     open_arrow(c, (CX - 0.2, yv), (CX + 0.75, yv), color="ink", w=0.035, head=0.14)
