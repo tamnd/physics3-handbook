@@ -2,7 +2,7 @@
 title: Conservation of mechanical energy
 ---
 
-We now have two results. The net work on a body changes its kinetic energy, by @thm:work-energy. The work of a conservative force is minus the change of its potential energy, by @eq:work-minus-delta-u. Put them together, and a quantity appears that does not change while the body moves.
+Watch a heavy bob that swings on a long string. It is fast at the bottom and stops for an instant at each end, and it climbs almost to the same height every time. Something is kept while the speed and the height change. We have the two results that we need to find it. The net work on a body changes its kinetic energy, by @thm:work-energy. The work of a conservative force is minus the change of its potential energy, by @eq:work-minus-delta-u. Put them together, and you get a quantity that does not change while the body moves.
 
 ## The energy balance
 
@@ -35,13 +35,13 @@ $$ K_A + U_A = K_B + U_B . $$ {#eq:energy-conservation}
 Lean checks @eq:energy-conservation in the model of @der:energy-balance, on the condition that the power $\mathbf{F}_\text{nc}\cdot\mathbf{v}$ of the non-conservative force is zero at each time. So a force that is perpendicular to the velocity at each time does not change $E$.
 :::
 
-We call @thm:conservation-of-mechanical-energy the law of **conservation of mechanical energy**. A force that does no work does not spoil the law. The normal force of a fixed track is at a right angle to the motion at every point. So a car on a smooth track keeps its mechanical energy however the track bends. That is why the coaster of @fig:coaster-opening needs no engine after the first hill. The car turns its potential energy into kinetic energy on the way down, and back into potential energy on the way up. It can never climb above the height at which $K$ would become negative, and on a frictionless track that is the height of the start. @fig:coaster-track-energy follows the energy of a car along a track.
+We call @thm:conservation-of-mechanical-energy the law of **conservation of mechanical energy**. Other forces may act on the body too, as long as they do no work. The normal force of a fixed track is at a right angle to the motion at every point. So a car on a smooth track keeps its mechanical energy however the track bends. That is why the coaster of @fig:coaster-opening needs no engine after the first hill. The car turns its potential energy into kinetic energy on the way down, and back into potential energy on the way up. It can never climb above the height at which $K$ would become negative, and on a frictionless track that is the height of the start. @fig:coaster-track-energy follows the energy of a car along a track.
 
 ::: figure fig:coaster-track-energy {fig=m1-06-coaster-track-energy width=1 interactive=coaster-track-energy}
 A car on a roller coaster track, at five points. The bars show the kinetic energy $K$, the potential energy $U$ and the internal energy that friction makes, each as a share of the mechanical energy at the start. Here a weak friction takes 12 percent of the energy over the whole track. Without friction the sum of $K$ and $U$ is the same at every point. On the site you move the car along the track and set the friction.
 :::
 
-The theorem answers the second question of "Predict". The two blocks start with the same $K$ and the same $U$, and they end at the same height, so they have the same speed at B. The first question needs more than the energy. On the curved track the block drops lower early, so it is faster at every point on the way. It covers a longer path, but at a higher speed. For the tracks of @fig:predict-two-tracks the curved one wins. A dip that goes much lower makes the path so long that its block arrives later again. Energy tells you the speed at each point. It does not tell you the time, unless you add up the time on each piece of the path, as @sec:energy-diagrams does.
+The theorem answers the second question of "Predict". The two blocks start with the same $K$ and the same $U$, and they end at the same height, so they have the same speed at B. The first question needs more than the energy. On the curved track the block drops lower early, so it is faster at every point on the way. It covers a longer path, but at a higher speed. For the tracks of @fig:predict-two-tracks the block on the curved track arrives first. A dip that goes much lower makes the path so long that its block arrives later again. Energy tells you the speed at each point. It does not tell you the time, unless you add up the time on each piece of the path, as @sec:energy-diagrams does.
 
 ::: example ex:frictionless-track (The speed at the bottom of a track)
 A coaster car crosses the top of the lift hill at \qty{45}{m} above the ground with a speed of \qty{3.0}{m/s}. It runs down to the lowest point of the track, \qty{2.0}{m} above the ground. Ignore friction and the air. How fast does it go there?
@@ -78,7 +78,7 @@ A real loop is not a circle. Its curve is tighter at the top than at the sides, 
 
 ## When friction acts
 
-Friction on a moving body does negative work, so it takes mechanical energy away: $\Delta E = W_\text{nc} < 0$. @fig:friction-energy-bars shows a box that slides down a rough ramp and stops on a rough floor. The bars of $K$ and $U$ shrink until both are zero. The energy has not left the world. Friction has warmed the box and the floor a little. We call the energy that the surfaces now have in the random motion of their atoms internal energy. Chapter 7 and the volume T1 on heat take this up. For now, write the balance with all three kinds of energy:
+Friction on a moving body does negative work, so it takes mechanical energy away: $\Delta E = W_\text{nc} < 0$. @fig:friction-energy-bars shows a box that slides down a rough ramp and stops on a rough floor. The bars of $K$ and $U$ shrink until both are zero. The energy has not disappeared. Friction has warmed the box and the floor a little. We call the energy that the surfaces now have in the random motion of their atoms internal energy. Chapter 7 and the volume T1 on heat take this up. For now, write the balance with all three kinds of energy:
 $$ \Delta K + \Delta U + \Delta E_\text{int} = 0 , \qquad \Delta E_\text{int} = F_{f,k}\,s , $$ {#eq:energy-with-friction}
 where $s$ is the distance that the box slides against the friction $F_{f,k}$. @sec:energy-of-systems looks closer at where this energy goes.
 
@@ -94,7 +94,7 @@ $$ \frac{\tfrac12 mv^2}{mgh} = \frac{(\qty{42.47}{m/s})^2}{2 \times \const{g} \t
 <!-- phb:allow U003,N001 the energy is for each kilogram, as the sentence says, so its unit is J/kg; g, h and v have their values from the solution before -->
 So friction and the air take about 6 percent of the energy of the drop. Each kilogram of the train loses $gh - \tfrac12 v^2 \approx \qty{55}{J}$.
 
-*Check.* For the 14 coasters of @fig:coaster-opening the same ratio lies between 0.89 and 1.00. The train crosses the top at a few metres per second, which raises the ratio a little, and the speeds are rounded. The losses are of the order of 5 to 10 percent for every ride.
+*Check.* For the 14 coasters of @fig:coaster-opening the same ratio lies between 0.89 and 1.00. The train crosses the top at a few metres per second, which raises the ratio a little, and the speeds are rounded. So the losses are of the order of 10 percent or less.
 :::
 
 The rule $\Delta E = W_\text{nc}$ also covers forces that add energy. When a hand pushes a cart, or a launch motor drives a coaster up its first hill, $W_\text{nc}$ is positive and the mechanical energy grows.

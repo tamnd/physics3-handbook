@@ -24,7 +24,7 @@ A chapter can follow every rule above and still be hard to learn from. Short sen
 - **Say why before you say how.** Before an equation, say in words what we look for and why this step finds it. After it, say what it tells the reader about the world.
 - **Join the sentences.** Each sentence takes up something from the one before it. Use "so", "but", "because", "then" and "this" to show how two facts belong together. If two sentences can change places and nothing is lost, the link between them is missing.
 - **Vary the length.** A long run of sentences of one length and one shape puts the reader to sleep. A sentence of five words after one of twenty makes a point.
-- **Ask the question that the reader has at that moment,** then answer it at once. One or two in a section are enough.
+- **Ask the question that the reader has at that moment,** then answer it at once. One in each part of a section is enough, and two paragraphs in a row never open with one. A question at the head of every paragraph is a habit, not teaching.
 - **Do not repeat.** Say a thing once, in the best place. A paragraph that gives the result above it again, in other words, goes out.
 - **Prefer the particular.** "Each square centimetre of its bone" teaches more than "each unit of its cross-section". "A horse" teaches more than "a large body".
 - **Put the conditions after the idea.** First the reader understands the law, then learns where it stops. The conditions are never left out.
