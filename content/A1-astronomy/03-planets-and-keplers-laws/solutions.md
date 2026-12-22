@@ -27,6 +27,27 @@ title: Solutions
 4. Each gives the distance of Mercury from the Sun on that day, $\sin\qty{18}{°} = 0.31$ and $\sin\qty{27}{°} = 0.45$ times the distance of the Earth. The two differ, so the distance of Mercury from the Sun changes: its orbit is not a circle about the Sun.
 :::
 
+::: answer chk:kep-kepler-laws
+1. The second law. The Earth is nearest the Sun in early January, so it moves fastest along its orbit then, and the line from the Earth to the Sun turns fastest among the stars.
+2. By @eq:kep-third-years, $a = 8^{2/3}\ \mathrm{au} = \qty{4}{au}$.
+3. The least distance is $a(1 - e) = \qty{1.5}{au}$, at the perihelion, and the largest is $a(1 + e) = \qty{4.5}{au}$, at the aphelion.
+4. The database computes the period of each small body from its semi-major axis with the third law itself, so the points lie on the line by construction. They check the units. The periods of the planets were timed, so their points test the law.
+:::
+
+::: answer chk:kep-au
+1. Venus is nearer than the Sun, so its shift between two observers is larger, and it is measured against the face of the Sun, which the observers both see. Timing the transit turns the shift into minutes, and Kepler's ratio $a/a_\oplus$ turns the shift into the solar parallax.
+2. $B/a_\oplus = \qty{8000}{km}/\qty{1.496e8}{km} = 5.35 \times 10^{-5}$ radians, or $\qty{11.0}{″}$. By @eq:kep-transit-shift, $\delta = 2.61 \times \qty{11.0}{″} = \qty{28.8}{″}$.
+3. The pulse goes there and back, so the distance is the distance light covers in 5.00 minutes, $\qty{300}{s}$. Light crosses $\qty{1}{au}$ in $\qty{499.0}{s}$, so Venus is $300/499.0 = \qty{0.601}{au}$ away.
+4. No. Since 2012 the astronomical unit is exactly $\qty{149597870700}{m}$ by definition. What is measured, more precisely each year, is the distance of each planet in metres.
+:::
+
+::: answer chk:kep-weighing
+1. By @eq:kep-mass-ratio in astronomical units and years, $M/M_\odot = 0.02^3/0.05^2 = 3.2 \times 10^{-3}$.
+2. The orbit of the Earth gives the sum $M_\odot + M_\oplus$, and the Earth is 3 millionths of the sum, much less than the errors. To weigh the Earth you need a body that goes around the Earth, such as the Moon or a satellite.
+3. For the Earth the ratio $a/a_\mathrm{p}$ is the distance of the Moon in astronomical units, $60.3\,\pi_\odot$, so the mass of the Earth goes as $\pi_\odot^3$, and $1.19^3 = 1.7$. For Jupiter the ratio is an angle seen from the Earth, corrected with distances in astronomical units: no length in metres enters, and the parallax does not either.
+4. An orbit measured in metres and seconds gives the product $GM_\odot$, and the tracking of spacecraft measures it to about one part in $10^{10}$. The mass itself needs $G$, which comes from the laboratory with an error of 2 parts in $10^5$.
+:::
+
 ## Problems
 
 ::: answer exr:kep-venus-period
@@ -83,4 +104,54 @@ title: Solutions
 
 ::: solution exr:kep-earth-from-mars
 (a) An inner planet: its orbit is inside the orbit of Mars. (b) $\sin\varepsilon_\mathrm{max} = \qty{1}{au}/\qty{1.524}{au} = 0.656$, so $\varepsilon_\mathrm{max} = \qty{41.0}{°}$. (c) 780 days, the same as Mars seen from the Earth: the time for the same three bodies to come back into the same line. (d) The Earth is between Mars and the Sun, so Mars, seen from the Earth, is at opposition.
+:::
+
+::: answer exr:kep-seasons
+(a) The strip between the line and the minor axis has the area $2b \times ae$, to first order in $e$. (b) $4eT/\pi$. (c) 7.8 days, against 7.6 days in 2025.
+:::
+
+::: solution exr:kep-seasons
+(a) The minor axis cuts the ellipse into two halves of area $\pi ab/2$ each. The line through the focus is parallel to it, a distance $ae$ away. Between the two lines lies a strip of width $ae$; for small $e$ its height is nearly the full $2b$, so its area is $2abe$ to first order in $e$. The strip moves from the far half to the near half, so the parts are $\pi ab/2 - 2abe$ and $\pi ab/2 + 2abe$. They differ by $4abe$. (b) By the second law the time to sweep an area is the area divided by $\pi ab$, times $T$. The two times are $T(1/2 \mp 2e/\pi)$, and they differ by $4eT/\pi$. (c) $4 \times 0.0167 \times \qty{365.26}{d}/\pi = \qty{7.8}{d}$. The measured 7.6 days is a little less, because the line of the equinoxes is $\qty{13}{°}$ off the line at right angles to the major axis. The longer half is the one that holds the aphelion, the northern summer.
+:::
+
+::: answer exr:kep-sedna
+(a) 12 700 years. (b) $e = 0.860$, $Q = \qty{1012}{au}$. (c) 13.3. (d) 5.8 days.
+:::
+
+::: solution exr:kep-sedna
+(a) By @eq:kep-third-years, $T = 544^{3/2}\ \mathrm{yr} = 12\,700\ \mathrm{yr}$. (b) $q = a(1 - e)$ gives $e = 1 - 76.2/544 = 0.860$. Then $Q = a(1 + e) = 2a - q = \qty{1012}{au}$. (c) At each end of the major axis the area swept in a short time $\mathrm{d}t$ is $\tfrac12 rv\,\mathrm{d}t$, and the second law makes it the same at both ends. So $v_q/v_Q = Q/q = 1012/76.2 = 13.3$. (d) Light takes $\qty{499.0}{s}$ for each astronomical unit, so $1012 \times \qty{499.0}{s} = \qty{5.05e5}{s}$, 5.8 days.
+:::
+
+::: answer exr:kep-mars-parallax
+(a) $\qty{5.78e7}{km}$. (b) $\qty{1.52e8}{km}$ and $\qty{8.65}{″}$. (c) 8 percent.
+:::
+
+::: solution exr:kep-mars-parallax
+(a) The shift in radians is $25/206\,265 = 1.212 \times 10^{-4}$, and the distance is $\qty{7000}{km}/(1.212 \times 10^{-4}) = \qty{5.78e7}{km}$. (b) This is 0.38 au, so $\qty{1}{au} = \qty{5.78e7}{km}/0.38 = \qty{1.52e8}{km}$. The solar parallax is $\qty{6378}{km}/\qty{1.52e8}{km} = 4.196 \times 10^{-5}$ in radians, which is $\qty{8.65}{″}$. (c) The distance goes as the inverse of the shift, so an error of 2 parts in 25 is an error of 8 percent: anything from 141 to 165 million km. Cassini and Richer's $\qty{9.5}{″}$ is 8 percent above the true value, an error of this size.
+:::
+
+::: answer exr:kep-radar-power
+(a) About 1700 times. (b) The echo is strongest there, and at superior conjunction Venus is also behind the Sun. (c) $\qty{499.005}{s}$.
+:::
+
+::: solution exr:kep-radar-power
+(a) $(1.73/0.27)^4 = 6.41^4 = 1700$. (b) The echo of 1961 was barely above the noise at the least distance. Near superior conjunction it would be 1700 times weaker still, and the beam would have to pass next to the Sun, which is a strong source of radio noise. (c) $\qty{149597870700}{m}/\qty{299792458}{m/s} = \qty{499.005}{s}$, a number with no error, since both numbers are fixed by definition.
+:::
+
+::: answer exr:kep-mars-mass
+(a) $\qty{6.43e23}{kg}$. (b) $3.23 \times 10^{-7}$, one part in 3.1 million. (c) 0.108 of the mass of the Earth.
+:::
+
+::: solution exr:kep-mars-mass
+(a) $T = 0.3187 \times \qty{86400}{s} = \qty{2.754e4}{s}$. By @eq:kep-mass,
+$$ M = \frac{4\pi^2 \times (\qty{9.375e6}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{2.754e4}{s})^2} = \qty{6.43e23}{kg} . $$
+The mass of Phobos is negligible. (b) $a = 9375/(1.496 \times 10^8) = \qty{6.267e-5}{au}$ and $T = 0.3187/365.256 = \qty{8.725e-4}{yr}$. Then $M/M_\odot = (6.267 \times 10^{-5})^3/(8.725 \times 10^{-4})^2 = 3.23 \times 10^{-7}$. (c) $6.43 \times 10^{23}/5.972 \times 10^{24} = 0.108$. Mars has about a tenth of the mass of the Earth.
+:::
+
+::: answer exr:kep-newton-earth
+(a) $3.03 \times 10^{-6}$, about $1/330\,000$. (b) $5.16 \times 10^{-6}$, about $1/194\,000$. (c) 1.70. (d) No: it explains most of the error, but not all.
+:::
+
+::: solution exr:kep-newton-earth
+(a) The ratio of the radius of the orbit of the Moon to the astronomical unit is $60.27\,\pi_\odot = 60.27 \times 8.794/206\,265 = 0.002\,570$. The period is $27.32/365.26 = \qty{0.07480}{yr}$. Then $M/M_\odot = 0.002\,570^3/0.074\,80^2 = 3.03 \times 10^{-6}$. (b) With $\qty{10.5}{″}$ the ratio is $0.003\,068$, and $M/M_\odot = 0.003\,068^3/0.074\,80^2 = 5.16 \times 10^{-6}$. (c) $5.16/3.03 = 1.70$, and $(10.5/8.794)^3 = 1.70$. Only the radius depends on the parallax, and it enters cubed. (d) The parallax makes the Earth 1.7 times too heavy, and Newton's $1/169\,282$ is 1.97 times the true value. The rest of his error came from his other inputs, and the parallax by itself gives $1/194\,000$, not his value.
 :::

@@ -3533,7 +3533,7 @@
   unit: s
   home: A1/03-planets-and-keplers-laws
 - symbol: a
-  name: radius or semi-major axis of the orbit of a planet
+  name: radius or semi-major axis of an orbit
   dim: L
   unit: m
   home: A1/03-planets-and-keplers-laws
@@ -3559,6 +3559,31 @@
   home: A1/03-planets-and-keplers-laws
 - symbol: \Delta\lambda
   name: difference of the ecliptic longitudes of a planet and the Sun
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: q
+  name: perihelion distance
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: Q
+  name: aphelion distance
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \pi_\odot
+  name: solar parallax
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: B
+  name: distance between two observers across the line of sight
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \delta
+  name: shift of Venus on the face of the Sun
   dim: 1
   unit: rad
   home: A1/03-planets-and-keplers-laws

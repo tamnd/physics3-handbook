@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/03-planets-and-keplers-laws/summary.md
-source_hash: "41ad3583"
+source_hash: "f2d8815c"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,6 +13,13 @@ reviewed_by: ""
 - Các hành tinh trong. Ở ly giác cực đại, đường ngắm tiếp xúc với quỹ đạo, nên $a = a_\oplus\sin\varepsilon_\mathrm{max}$ (@der:kep-inner-radius). Sao Kim ở $\qty{46}{°}$ cho $\qty{0.72}{au}$ (@ex:kep-venus-distance). Các ly giác cực đại của Sao Thủy chạy từ $\qty{17.9}{°}$ đến $\qty{27.8}{°}$, vì khoảng cách của nó đến Mặt Trời thay đổi.
 - Các hành tinh ngoài. Từ lần xung đối đến vị trí vuông góc, Trái Đất vượt lên một góc $\theta = \qty{360}{°}\,\Delta t/T_\mathrm{syn}$, và $a = a_\oplus/\cos\theta$ (@der:kep-outer-radius). Sao Hỏa, 106 ngày, cho $\qty{1.52}{au}$ (@ex:kep-mars-distance); các chu kì riêng lẻ phân tán từ $\qty{1.35}{au}$ đến $\qty{2.13}{au}$, và với các hành tinh ở xa phương pháp này khuếch đại các sai số.
 - Bảng của Copernicus. Từ các đường tròn của Ptolemy, Copernicus tìm được khoảng cách của các hành tinh theo đơn vị là quỹ đạo của Trái Đất, chính xác đến khoảng 1 phần trăm, và thấy rằng thứ tự theo khoảng cách là thứ tự theo chu kì (@sec:kep-copernicus-scale).
+- Các định luật Kepler trên bầu trời. Các quỹ đạo là các elip với Mặt Trời ở một tiêu điểm, đường nối từ Mặt Trời quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau, và $T^2 \propto a^3$; M1 suy ra các định luật này (@sec:kep-kepler-laws). Khoảng cách đến Mặt Trời chạy từ $q = a(1 - e)$ ở điểm cận nhật đến $Q = a(1 + e)$ ở điểm viễn nhật. Trái Đất, với $e = 0{,}0167$, làm Mặt Trời đi $\qty{1.019}{°}$ mỗi ngày vào tháng 1 và $\qty{0.953}{°}$ vào tháng 7, và làm nửa năm mùa hè ở bắc bán cầu dài hơn nửa năm mùa đông 7,6 ngày (@fig:kep-sun-speed).
+- Định luật thứ ba tính bằng năm và đơn vị thiên văn không có hằng số, $T = a^{3/2}$ (@eq:kep-third-years). Nó đúng cho mọi vật đi quanh Mặt Trời, từ Sao Thủy đến Sedna (@fig:kep-third-law). Sao chổi Halley, với $a = \qty{17.93}{au}$ và $e = 0{,}968$, trở lại sau mỗi 76 năm và chuyển động với tốc độ $\qty{55.1}{km/s}$ ở điểm cận nhật và $\qty{0.90}{km/s}$ ở điểm viễn nhật (@ex:kep-halley-speed).
+- Đơn vị thiên văn. Các định luật Kepler cho sơ đồ của Hệ Mặt Trời theo đơn vị thiên văn; một khoảng cách tính bằng mét xác định thang đo. Nó được phát biểu dưới dạng thị sai Mặt Trời $\pi_\odot = R_\oplus/\qty{1}{au} = \qty{8.794}{″}$ (@eq:kep-solar-parallax). Cassini và Richer tìm được $\qty{9.5}{″}$ từ Sao Hỏa năm 1672 (@sec:kep-au).
+- Các lần đi qua của Sao Kim. Hai người quan sát cách nhau một khoảng $B$ thấy Sao Kim dịch trên đĩa Mặt Trời một góc $\delta = 2{,}61\,B/a_\oplus$ (@eq:kep-transit-shift). Phương pháp của Halley biến độ dịch thành một hiệu vài phút giữa các khoảng thời gian đi qua (@ex:kep-transit-durations). Các lần đi qua năm 1761 và 1769 cho đơn vị thiên văn chính xác đến vài phần trăm, các lần năm 1874 và 1882 chính xác hơn 1 phần trăm.
+- Radar và định nghĩa. Tiếng vọng của Sao Kim năm 1961 cho khoảng cách bằng $c\tau/2$ và cho đơn vị thiên văn chính xác đến 250 km (@ex:kep-radar-echo). Từ năm 2012 đơn vị thiên văn đúng bằng $\qty{149597870700}{m}$, một đơn vị chứ không phải một khoảng cách đo được.
+- Cân bằng các góc. Một vệ tinh và quỹ đạo của chính hành tinh cho khối lượng của hành tinh dưới dạng phân số của khối lượng Mặt Trời, $M/M_\odot = (a/a_\mathrm{p})^3(T_\mathrm{p}/T)^2$, không cần độ dài nào tính bằng mét (@eq:kep-mass-ratio). Callisto cho Sao Mộc bằng $1/1047$ Mặt Trời (@ex:kep-jupiter-ratio). Trái Đất là ngoại lệ: khoảng cách đến Mặt Trăng tính bằng đơn vị thiên văn là $60{,}3\,\pi_\odot$, nên khối lượng Trái Đất tỉ lệ với lập phương của thị sai Mặt Trời, và giá trị $\qty{10.5}{″}$ của Newton làm Trái Đất của ông nặng gấp 1,7 lần giá trị thật (@fig:kep-masses).
+- Kilôgam. $M + m = 4\pi^2a^3/(GT^2)$ với $a$ tính bằng mét cho $M_\odot = \qty{1.988e30}{kg}$ từ quỹ đạo của Trái Đất (@eq:kep-mass), và cho cặp Pluto và Charon $\qty{1.46e22}{kg}$, một phần năm Mặt Trăng (@ex:kep-pluto-mass). Các quỹ đạo xác định $GM$ đến khoảng một phần $10^{10}$; các khối lượng tính bằng kilôgam mang sai số của $G$, 2 phần $10^5$.
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -21,6 +28,12 @@ reviewed_by: ""
 | bán kính quỹ đạo, hành tinh trong | $a$ | $a_\oplus\sin\varepsilon_\mathrm{max}$ | $\mathrm{au}$ |
 | góc vượt lên kể từ lần xung đối | $\theta$ | $\qty{360}{°}\,\Delta t/T_\mathrm{syn}$ | $\mathrm{°}$ |
 | bán kính quỹ đạo, hành tinh ngoài | $a$ | $a_\oplus/\cos\theta$ | $\mathrm{au}$ |
+| chu kì, định luật thứ ba | $T$ | $(a/\qty{1}{au})^{3/2}$ | $\mathrm{yr}$ |
+| khoảng cách cận nhật và viễn nhật | $q$, $Q$ | $a(1 - e)$, $a(1 + e)$ | $\mathrm{au}$ |
+| thị sai Mặt Trời | $\pi_\odot$ | $R_\oplus/\qty{1}{au}$ | $\mathrm{rad}$ |
+| độ dịch của Sao Kim trên Mặt Trời | $\delta$ | $2{,}61\,B/a_\oplus$ | $\mathrm{rad}$ |
+| khối lượng hành tinh từ vệ tinh | $M/M_\odot$ | $(a/a_\mathrm{p})^3(T_\mathrm{p}/T)^2$ | $1$ |
+| khối lượng từ một quỹ đạo | $M + m$ | $4\pi^2a^3/(GT^2)$ | $\mathrm{kg}$ |
 
 ## Kí hiệu
 
@@ -28,9 +41,21 @@ reviewed_by: ""
 | --- | --- | --- |
 | $T_\mathrm{sid}$ | chu kì thiên văn của một hành tinh | @sec:kep-wanderers |
 | $T_\mathrm{syn}$ | chu kì giao hội của một hành tinh | @sec:kep-wanderers |
-| $a$ | bán kính hoặc bán trục lớn của quỹ đạo một hành tinh | @sec:kep-copernicus-scale |
+| $a$ | bán kính hoặc bán trục lớn của một quỹ đạo | @sec:kep-copernicus-scale |
 | $a_\oplus$ | bán kính quỹ đạo của Trái Đất | @sec:kep-copernicus-scale |
 | $\varepsilon_\mathrm{max}$ | ly giác cực đại của một hành tinh trong | @sec:kep-copernicus-scale |
 | $\Delta\lambda$ | hiệu các hoàng kinh của một hành tinh và Mặt Trời | @sec:kep-copernicus-scale |
 | $\theta$ | góc tại Mặt Trời giữa Trái Đất và một hành tinh ngoài | @sec:kep-copernicus-scale |
 | $\Delta t$ | thời gian từ lần xung đối đến vị trí vuông góc | @sec:kep-copernicus-scale |
+| $e$ | tâm sai của một quỹ đạo | @sec:kep-kepler-laws |
+| $q$ | khoảng cách cận nhật | @sec:kep-kepler-laws |
+| $Q$ | khoảng cách viễn nhật | @sec:kep-kepler-laws |
+| $M_\odot$ | khối lượng của Mặt Trời | @sec:kep-kepler-laws |
+| $\pi_\odot$ | thị sai chân trời của Mặt Trời | @sec:kep-au |
+| $R_\oplus$ | bán kính xích đạo của Trái Đất | @sec:kep-au |
+| $B$ | khoảng cách giữa hai người quan sát theo phương vuông góc với đường ngắm | @sec:kep-au |
+| $\delta$ | độ dịch của Sao Kim trên đĩa Mặt Trời | @sec:kep-au |
+| $\tau$ | thời gian từ một xung radar đến tiếng vọng của nó | @sec:kep-au |
+| $M$ | khối lượng của vật ở tâm một quỹ đạo | @sec:kep-weighing |
+| $a_\mathrm{p}$ | bán trục lớn của quỹ đạo một hành tinh quanh Mặt Trời | @sec:kep-weighing |
+| $T_\mathrm{p}$ | chu kì của một hành tinh quanh Mặt Trời | @sec:kep-weighing |

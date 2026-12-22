@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/03-planets-and-keplers-laws/exercises.md
-source_hash: "0e68f84b"
+source_hash: "1562a77f"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -38,4 +38,34 @@ Từ năm 2010 đến năm 2035, Sao Thổ đến vị trí vuông góc phía đ
 
 ::: exercise exr:kep-earth-from-mars (Trái Đất nhìn từ Sao Hỏa) {level=1 kind=computation}
 Một nhà du hành trên Sao Hỏa quan sát Trái Đất. (a) Với cô ấy, Trái Đất là hành tinh trong hay hành tinh ngoài? (b) Tìm ly giác cực đại của Trái Đất so với Mặt Trời, nhìn từ Sao Hỏa. (c) Chu kì giao hội của Trái Đất nhìn từ Sao Hỏa là bao nhiêu? (d) Khi Trái Đất ở giao hội dưới nhìn từ Sao Hỏa, thì nhìn từ Trái Đất Sao Hỏa ở đâu?
+:::
+
+## Các định luật Kepler
+
+::: exercise exr:kep-seasons (Hai nửa năm không bằng nhau) {level=2 kind=derivation}
+Năm 2025 Mặt Trời đi từ điểm xuân phân đến điểm thu phân mất 186,4 ngày và quay lại mất 178,8 ngày (@fig:kep-sun-speed). Coi đường nối từ Mặt Trời qua hai điểm phân vuông góc với trục lớn của quỹ đạo Trái Đất; thực ra nó lệch khoảng $\qty{13}{°}$. (a) Đường này đi qua Mặt Trời, ở tiêu điểm, cách tâm một khoảng $ae$. Chứng tỏ rằng nó cắt elip thành hai phần có diện tích chênh nhau khoảng $4abe$ khi $e$ nhỏ. (b) Dùng định luật thứ hai để chứng tỏ rằng hai nửa năm chênh nhau khoảng $4eT/\pi$. (c) Tìm độ chênh với $e = 0{,}0167$ và so sánh với năm 2025.
+:::
+
+::: exercise exr:kep-sedna (Năm của Sedna) {level=1 kind=computation}
+Sedna đi quanh Mặt Trời trên một quỹ đạo có $a = \qty{544}{au}$ và khoảng cách cận nhật $q = \qty{76.2}{au}$ [@sbdb2026kep]. (a) Tìm chu kì của nó. (b) Tìm tâm sai và khoảng cách viễn nhật. (c) Ở điểm cận nhật và điểm viễn nhật vận tốc vuông góc với bán kính. Dùng định luật thứ hai để tìm tỉ số các tốc độ ở đó. (d) Ánh sáng Mặt Trời cần bao lâu để đến Sedna khi nó ở điểm viễn nhật?
+:::
+
+## Đơn vị thiên văn
+
+::: exercise exr:kep-mars-parallax (Thị sai của Sao Hỏa) {level=2 kind=computation}
+Hai người quan sát cách nhau $\qty{7000}{km}$, theo phương vuông góc với đường ngắm, thấy Sao Hỏa ở lần xung đối bị dịch $\qty{25}{″}$ so với các ngôi sao. Các định luật Kepler đặt Sao Hỏa cách Trái Đất $\qty{0.38}{au}$ vào đêm đó. (a) Tìm khoảng cách đến Sao Hỏa tính bằng kilômét. (b) Tìm đơn vị thiên văn và thị sai Mặt Trời. (c) Một sai số $\qty{2}{″}$ trong độ dịch là bình thường vào năm 1672. Sai số của đơn vị thiên văn lớn đến đâu?
+:::
+
+::: exercise exr:kep-radar-power (Tiếng vọng radar của Sao Kim) {level=1 kind=estimation}
+Công suất của một tiếng vọng radar từ một hành tinh giảm theo $1/d^4$ với khoảng cách $d$ của nó: chùm sóng loe ra trên đường đi và tiếng vọng loe ra trên đường về. Sao Kim cách Trái Đất $\qty{0.27}{au}$ ở lần giao hội dưới và $\qty{1.73}{au}$ ở lần giao hội trên (@fig:kep-radar-echo). (a) Ở khoảng cách lớn hơn, tiếng vọng yếu đi bao nhiêu lần? (b) Vì sao tiếng vọng đầu tiên được tìm thấy gần lần giao hội dưới? (c) Với đơn vị thiên văn cố định bằng $\qty{149597870700}{m}$ và tốc độ ánh sáng cố định bằng $\qty{299792458}{m/s}$, ánh sáng cần bao lâu để đi $\qty{1}{au}$?
+:::
+
+## Cân các hành tinh
+
+::: exercise exr:kep-mars-mass (Cân Sao Hỏa bằng Phobos) {level=1 kind=computation}
+Phobos đi quanh Sao Hỏa với $a = \qty{9375}{km}$ trong $T = \qty{0.3187}{d}$ [@jplsatelem2026]. (a) Tìm khối lượng của Sao Hỏa tính bằng kilôgam. (b) Tìm nó dưới dạng phân số của khối lượng Mặt Trời bằng @eq:kep-mass-ratio, tính theo đơn vị thiên văn và năm. (c) So sánh nó với khối lượng Trái Đất, $\qty{5.972e24}{kg}$.
+:::
+
+::: exercise exr:kep-newton-earth (Trái Đất của Newton) {level=2 kind=computation}
+Mặt Trăng đi quanh Trái Đất ở khoảng cách 60,27 bán kính Trái Đất trong 27,32 ngày. (a) Dùng @eq:kep-mass-ratio và thị sai Mặt Trời $\pi_\odot = \qty{8.794}{″}$ để tìm khối lượng của Trái Đất và Mặt Trăng dưới dạng phân số của khối lượng Mặt Trời. (b) Làm lại với thị sai của Newton, $\qty{10.5}{″}$. (c) Chứng tỏ rằng tỉ số của hai kết quả là lập phương của tỉ số các thị sai. (d) Newton cho $1/169\,282$. Riêng thị sai có đủ giải thích giá trị của ông không?
 :::

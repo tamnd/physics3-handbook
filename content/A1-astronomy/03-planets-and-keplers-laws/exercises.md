@@ -35,3 +35,33 @@ From 2010 to 2035 Saturn reaches eastern quadrature on average 88.34 days after 
 ::: exercise exr:kep-earth-from-mars (The Earth seen from Mars) {level=1 kind=computation}
 An astronaut on Mars watches the Earth. (a) Is the Earth an inner or an outer planet for her? (b) Find the greatest elongation of the Earth from the Sun, seen from Mars. (c) What is the synodic period of the Earth seen from Mars? (d) When the Earth is at its inferior conjunction seen from Mars, where is Mars seen from the Earth?
 :::
+
+## Kepler's laws
+
+::: exercise exr:kep-seasons (The unequal halves of the year) {level=2 kind=derivation}
+In 2025 the Sun took 186.4 days from the March equinox to the September equinox and 178.8 days back (@fig:kep-sun-speed). Take the line from the Sun through the two equinoxes at right angles to the major axis of the orbit of the Earth; in truth it is about $\qty{13}{°}$ off. (a) This line passes through the Sun, at the focus, a distance $ae$ from the centre. Show that it cuts the ellipse into two parts whose areas differ by about $4abe$ when $e$ is small. (b) Use the second law to show that the two halves of the year differ by about $4eT/\pi$. (c) Find the difference for $e = 0.0167$ and compare with 2025.
+:::
+
+::: exercise exr:kep-sedna (The year of Sedna) {level=1 kind=computation}
+Sedna goes around the Sun on an orbit with $a = \qty{544}{au}$ and the perihelion distance $q = \qty{76.2}{au}$ [@sbdb2026kep]. (a) Find its period. (b) Find the eccentricity and the aphelion distance. (c) At the perihelion and the aphelion the velocity is at right angles to the radius. Use the second law to find the ratio of the speeds there. (d) How long does sunlight take to reach Sedna at its aphelion?
+:::
+
+## The astronomical unit
+
+::: exercise exr:kep-mars-parallax (The parallax of Mars) {level=2 kind=computation}
+Two observers $\qty{7000}{km}$ apart, at right angles to the line of sight, see Mars at opposition shifted by $\qty{25}{″}$ against the stars. Kepler's laws put Mars at $\qty{0.38}{au}$ from the Earth on that night. (a) Find the distance of Mars in kilometres. (b) Find the astronomical unit and the solar parallax. (c) An error of $\qty{2}{″}$ in the shift was usual in 1672. How large is the error of the astronomical unit?
+:::
+
+::: exercise exr:kep-radar-power (The radar echo of Venus) {level=1 kind=estimation}
+The power of a radar echo from a planet falls as $1/d^4$ with its distance $d$: the beam spreads on the way out and the echo spreads on the way back. Venus is $\qty{0.27}{au}$ from the Earth at inferior conjunction and $\qty{1.73}{au}$ at superior conjunction (@fig:kep-radar-echo). (a) How much weaker is the echo at the larger distance? (b) Why was the first echo found near inferior conjunction? (c) With the astronomical unit fixed at $\qty{149597870700}{m}$ and the speed of light fixed at $\qty{299792458}{m/s}$, how long does light take for $\qty{1}{au}$?
+:::
+
+## Weighing the planets
+
+::: exercise exr:kep-mars-mass (Mars weighed by Phobos) {level=1 kind=computation}
+Phobos goes around Mars with $a = \qty{9375}{km}$ in $T = \qty{0.3187}{d}$ [@jplsatelem2026]. (a) Find the mass of Mars in kilograms. (b) Find it as a fraction of the mass of the Sun with @eq:kep-mass-ratio, in astronomical units and years. (c) Compare it with the mass of the Earth, $\qty{5.972e24}{kg}$.
+:::
+
+::: exercise exr:kep-newton-earth (Newton's Earth) {level=2 kind=computation}
+The Moon goes around the Earth at 60.27 radii of the Earth in 27.32 days. (a) Use @eq:kep-mass-ratio and the solar parallax $\pi_\odot = \qty{8.794}{″}$ to find the mass of the Earth and the Moon as a fraction of the mass of the Sun. (b) Do the same with Newton's parallax, $\qty{10.5}{″}$. (c) Show that the ratio of the two results is the cube of the ratio of the parallaxes. (d) Newton gave $1/169\,282$. Is the parallax enough to explain his value?
+:::
