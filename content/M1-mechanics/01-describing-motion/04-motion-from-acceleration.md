@@ -6,7 +6,7 @@ The sensor of a phone measures an acceleration, but you want to know where the p
 
 ## Velocity from acceleration {#sec:velocity-from-acceleration}
 
-Suppose that you know the acceleration at each instant. How much does the velocity change? In a short time $\Delta t$ the acceleration has almost no time to change, so the velocity changes by about $a\,\Delta t$. Cut the interval from $0$ to $t$ into $N$ such steps of length $\Delta t = t/N$, and add the changes of all the steps. The sum $\sum_k a(t_k)\,\Delta t$ is a Riemann sum, and as $N$ grows it tends to an integral (math3:N1, Chapter 10):
+Suppose that you know the acceleration at each instant, and you want the change of the velocity. In a short time $\Delta t$ the acceleration has almost no time to change, so the velocity changes by about $a\,\Delta t$. Cut the interval from $0$ to $t$ into $N$ such steps of length $\Delta t = t/N$, and add the changes of all the steps. The sum $\sum_k a(t_k)\,\Delta t$ is a Riemann sum, and as $N$ grows it tends to an integral (math3:N1, Chapter 10):
 $$ v(t) = v(0) + \int_0^t a(t')\,\mathrm{d}t'. $$ {#eq:velocity-from-acceleration}
 The prime on $t'$ marks the variable of integration, so that it is not the end point $t$. The fundamental theorem of calculus (math3:N1, Chapter 11) says that the derivative of the right side is $a(t)$, so the formula undoes @eq:acceleration. The units agree: $\mathrm{m/s^2}$ times $\mathrm{s}$ is $\mathrm{m/s}$.
 
@@ -63,7 +63,7 @@ The velocity of the car of @ex:braking. The rectangle is the distance during the
 
 ## Acceleration that changes {#sec:changing-acceleration}
 
-What if the acceleration never stays the same? The three equations fail, but the integrals still work, for any $a(t)$. Take a phone that lies on a table that shakes back and forth. Its acceleration is $a(t) = a_0 \cos \omega t$, with $a_0 = \qty{2.0}{m/s^2}$ and $\omega = 2\pi\ \mathrm{rad/s}$, one shake each second. The phone starts at rest at $x = 0$. Then
+When the acceleration changes all the time, the three equations fail. But the integrals still work, for any $a(t)$. Take a phone that lies on a table that shakes back and forth. Its acceleration is $a(t) = a_0 \cos \omega t$, with $a_0 = \qty{2.0}{m/s^2}$ and $\omega = 2\pi\ \mathrm{rad/s}$, one shake each second. The phone starts at rest at $x = 0$. Then
 $$ v(t) = \int_0^t a_0 \cos \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega} \sin \omega t, \qquad x(t) = \int_0^t \frac{a_0}{\omega} \sin \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega^2} \left( 1 - \cos \omega t \right). $$
 So the velocity swings between $\pm a_0/\omega = \pm 0.32\ \mathrm{m/s}$. The position swings between $0$ and $2a_0/\omega^2 = \qty{10.1}{cm}$, and the phone never goes far. @fig:changing-acceleration shows the three graphs. The units check: $a_0/\omega$ is $(\mathrm{m/s^2})/(\mathrm{1/s}) = \mathrm{m/s}$.
 

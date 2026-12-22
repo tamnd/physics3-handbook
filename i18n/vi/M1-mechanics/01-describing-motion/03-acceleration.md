@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "a6753935"
+source_hash: "6c56ef48"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ a(t) = \lim_{\Delta t \to 0} \frac{v(t + \Delta t) - v(t)}{\Delta t} = \frac{
 
 Vậy gia tốc là hệ số góc của tiếp tuyến với đồ thị $v$-$t$, và cũng là đạo hàm bậc hai của vị trí. Với quả bóng rơi, $v = g t$, nên $a = g = \qty{9.81}{m/s^2}$ tại mọi thời điểm. Gia tốc của nó không đổi.
 
-Có thể nhận ra gia tốc trong một danh sách vị trí không? Hãy nhìn lại các khoảng cách trên @fig:opening-strobe. Gọi $d_{n-1}$, $d_n$ và $d_{n+1}$ là ba vị trí liên tiếp, cách nhau một bước thời gian $\Delta t$. Hai khoảng cách là $d_n - d_{n-1}$ và $d_{n+1} - d_n$. Chia mỗi khoảng cách cho $\Delta t$, ta được hai vận tốc trung bình. Lấy độ biến thiên của hai vận tốc này chia cho $\Delta t$ một lần nữa, ta được gia tốc trung bình:
+Trong một danh sách vị trí đã có sẵn gia tốc. Hãy nhìn lại các khoảng cách trên @fig:opening-strobe. Gọi $d_{n-1}$, $d_n$ và $d_{n+1}$ là ba vị trí liên tiếp, cách nhau một bước thời gian $\Delta t$. Hai khoảng cách là $d_n - d_{n-1}$ và $d_{n+1} - d_n$. Chia mỗi khoảng cách cho $\Delta t$, ta được hai vận tốc trung bình. Lấy độ biến thiên của hai vận tốc này chia cho $\Delta t$ một lần nữa, ta được gia tốc trung bình:
 $$ a \approx \frac{(d_{n+1} - d_n) - (d_n - d_{n-1})}{\Delta t^2} = \frac{d_{n+1} - 2 d_n + d_{n-1}}{\Delta t^2}. $$ {#eq:second-difference}
 Với quy luật $d = \tfrac12 g t^2$, [sai phân bậc hai]{.idx} này đúng bằng $g$, với mọi $n$ và mọi $\Delta t$ (@chk:acceleration yêu cầu bạn chứng minh điều đó). Vì thế khoảng cách sau dài hơn khoảng cách trước một đoạn $g\,\Delta t^2 = \const{g} \times (\qty{0.05}{s})^2 = \qty{2.45}{cm}$, đúng mức tăng đều mà ta đã thấy ở đầu chương. Khi các khoảng cách tăng đều như vậy thì gia tốc không đổi.
 
@@ -56,7 +56,7 @@ Sơ đồ chuyển động của bốn chuyển động có gia tốc không đ�
 Cùng bốn chuyển động đó dưới dạng đồ thị $v$-$t$. Tốc độ là khoảng cách từ đường đồ thị đến trục $t$. Nó tăng khi $v$ và $a$ cùng dấu, và giảm khi chúng trái dấu.
 :::
 
-Bây giờ ta trả lời được câu hỏi về quả bóng ném thẳng lên. Với trục $y$ hướng lên, quả bóng có $v > 0$ khi đi lên và $v < 0$ khi đi xuống. Ở điểm cao nhất, $v = 0$ trong khoảnh khắc, và có thể bạn nghĩ gia tốc ở đó cũng bằng không. Nhưng ngay trước điểm cao nhất vận tốc dương, còn ngay sau đó vận tốc âm. Vậy ở điểm cao nhất vận tốc vẫn đang thay đổi, nên gia tốc khác không. Gia tốc ấy hướng về đâu? Khi đi lên, quả bóng chậm dần, nên $a$ trái dấu với $v$, tức là $a < 0$. Khi đi xuống, nó nhanh dần với $v < 0$, nên ta lại có $a < 0$. Ở @sec:free-fall bạn sẽ thấy $a = -g$ tại mọi điểm trên đường bay, kể cả điểm cao nhất. Vận tốc bằng không không có nghĩa là gia tốc bằng không.
+Bây giờ ta trả lời được câu hỏi về quả bóng ném thẳng lên. Với trục $y$ hướng lên, quả bóng có $v > 0$ khi đi lên và $v < 0$ khi đi xuống. Ở điểm cao nhất, $v = 0$ trong khoảnh khắc, và có thể bạn nghĩ gia tốc ở đó cũng bằng không. Nhưng ngay trước điểm cao nhất vận tốc dương, còn ngay sau đó vận tốc âm. Vậy ở điểm cao nhất vận tốc vẫn đang thay đổi, nên gia tốc khác không. Quy tắc về dấu cho biết gia tốc ấy hướng về đâu. Khi đi lên, quả bóng chậm dần, nên $a$ trái dấu với $v$, tức là $a < 0$. Khi đi xuống, nó nhanh dần với $v < 0$, nên ta lại có $a < 0$. Ở @sec:free-fall bạn sẽ thấy $a = -g$ tại mọi điểm trên đường bay, kể cả điểm cao nhất. Vận tốc bằng không không có nghĩa là gia tốc bằng không.
 
 ## Ba đồ thị của một chuyển động {#sec:three-graphs}
 
@@ -82,7 +82,7 @@ Vị trí, vận tốc và gia tốc của xe trong @ex:cart. Đường nét đ�
 
 ## Gia tốc từ số liệu {#sec:acceleration-from-data}
 
-Gia tốc của một vận động viên chạy ngắn lớn đến mức nào? Ta tính được từ các vận tốc của Bolt trên @fig:bolt-velocity. Mỗi vận tốc trung bình là của cả một khoảng thời gian, nên ta gán nó cho thời điểm ở giữa khoảng. Ta tính các thời điểm này từ lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng. Rồi ta lấy độ biến thiên vận tốc giữa hai khoảng liền nhau chia cho độ chênh giữa hai thời điểm ấy. Hai khoảng đầu tiên cho $\bar a = (\qty{10.00}{m/s} - \qty{5.77}{m/s}) / (\qty{2.23}{s} - \qty{0.87}{s}) = \qty{3.1}{m/s^2}$.
+Gia tốc của một vận động viên chạy cự li ngắn lớn đến mức nào? Ta tính được từ các vận tốc của Bolt trên @fig:bolt-velocity. Mỗi vận tốc trung bình là của cả một khoảng thời gian, nên ta gán nó cho thời điểm ở giữa khoảng. Ta tính các thời điểm này từ lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng. Rồi ta lấy độ biến thiên vận tốc giữa hai khoảng liền nhau chia cho độ chênh giữa hai thời điểm ấy. Hai khoảng đầu tiên cho $\bar a = (\qty{10.00}{m/s} - \qty{5.77}{m/s}) / (\qty{2.23}{s} - \qty{0.87}{s}) = \qty{3.1}{m/s^2}$.
 
 Lúc xuất phát, gia tốc lớn hơn, vì khi đó Bolt đang đứng yên rồi vụt chạy. Hãy lấy vận tốc trung bình của anh trên \qty{10}{m} đầu, \qty{5.77}{m/s}, làm vận tốc tại thời điểm giữa, \qty{0.87}{s} sau khi anh rời bàn đạp. Khi đó gia tốc trung bình của anh trong \qty{0.87}{s} đầu vào khoảng $(\qty{5.77}{m/s}) / (\qty{0.87}{s}) = \qty{6.6}{m/s^2}$. @fig:bolt-acceleration cho cả chín giá trị.
 

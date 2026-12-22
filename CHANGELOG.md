@@ -14,7 +14,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - EDITION pins phb v0.1.8. The numbers in the formulas of the Vietnamese books have a decimal comma, and the Vietnamese EPUB has no space after it: 3,6 and not 3, 6. A reference to an equation in round brackets prints one pair of brackets. The head of a table does not come above its heading, and a citation of a collaboration has its whole name.
 - The writing standard has a new section, "Write like a good teacher" (docs/writing.md, section 1.1), and docs/languages.md asks for a translation that reads as if a teacher of the language wrote it. F1 chapter 7, the section on strength, is written again by these rules in both languages (en, vi); its numbers, equations and labels are unchanged.
-- M1 chapter 1, "Describing motion": the prose of the opening, the eight sections, the summary and the notes is written again in the teaching voice of docs/writing.md, section 1.1, in both languages (en, vi). The Vietnamese text now uses one term for each concept (chất điểm, sai phân trung tâm, sơ đồ chuyển động, hệ số góc). The numbers, equations, labels, citations and figures are unchanged.
+- M1 chapter 1, "Describing motion": the prose of the opening, the eight sections, the summary and the notes is written again in the teaching voice of docs/writing.md, section 1.1, in both languages (en, vi). The Vietnamese text now uses one term for each concept (chất điểm, sai phân trung tâm, sơ đồ chuyển động, hệ số góc). The numbers, equations, labels, citations and figures are unchanged. The rule on questions in docs/writing.md, section 1.1, is clearer: at most one in each part of a section.
 
 ## [0.1.14] - 2026-12-22
 

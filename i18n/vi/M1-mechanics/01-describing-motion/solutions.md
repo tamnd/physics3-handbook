@@ -77,7 +77,7 @@ Lấy tích phân một lần: $v(t) = -3 + \int_0^t 6t'\,\mathrm{d}t' = 3t^2 - 
 :::
 
 ::: answer exr:dimensions
-(a) và (d) không thể đúng. (b), (c) và (e) có thứ nguyên đúng, nhưng (e) sai một thừa số 2. Thứ nguyên có thể chỉ ra rằng một công thức sai, nhưng không chứng tỏ được rằng nó đúng.
+(a) và (d) không thể đúng. (b), (c) và (e) có thứ nguyên đúng, nhưng (e) sai 2 lần. Thứ nguyên có thể chỉ ra rằng một công thức sai, nhưng không chứng tỏ được rằng nó đúng.
 :::
 
 ::: solution exr:dimensions

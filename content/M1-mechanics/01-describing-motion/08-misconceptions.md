@@ -9,7 +9,7 @@ The velocity says where the body goes, but the acceleration says how the velocit
 :::
 
 ::: misconception mis:zero-at-the-top (At the top of its path the ball has no acceleration)
-At the top the velocity is zero for an instant, but it changes: it is positive before the top and negative after it. A velocity that changes has an acceleration. What if the acceleration were zero there and stayed zero? Then the velocity would stay zero too, and the ball would hang in the air. In @sec:falls-and-throws the acceleration is $-g$ at each point of the flight, the top too. Test: on the $v$-$t$ graph of @fig:ball-up-down-graphs, the slope at the top is the same as everywhere else.
+At the top the velocity is zero for an instant, but it changes: it is positive before the top and negative after it. A velocity that changes has an acceleration. If the acceleration were zero there and stayed zero, the velocity would stay zero too, and the ball would hang in the air. In @sec:falls-and-throws the acceleration is $-g$ at each point of the flight, the top too. Test: on the $v$-$t$ graph of @fig:ball-up-down-graphs, the slope at the top is the same as everywhere else.
 :::
 
 ::: misconception mis:negative-means-slowing (A negative acceleration means that the body slows down)

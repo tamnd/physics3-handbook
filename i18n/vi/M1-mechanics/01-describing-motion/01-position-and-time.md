@@ -1,16 +1,16 @@
 ---
 title: Vị trí và thời gian
 source: content/M1-mechanics/01-describing-motion/01-position-and-time.md
-source_hash: "e8e6843c"
+source_hash: "ed153ff1"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-Bạn gọi điện hỏi một người bạn đang ở đâu. "Qua cột đèn ba mươi mét" là một câu trả lời tốt: nó cho biết đo từ chỗ nào và cách chỗ ấy bao xa, còn đồng hồ của bạn cho biết thời điểm. Mục này biến những câu trả lời như thế thành con số, cho chuyển động trên một đường thẳng. Hãy nghĩ đến một ô tô trên đoạn đường thẳng, một vận động viên trên đường chạy \qty{100}{m}, một quả bóng rơi thẳng xuống. Nhưng ta theo dõi điểm nào của vận động viên? Anh vừa chạy vừa vung tay, cũng như quả bóng vừa rơi vừa quay. Khi vật nhỏ so với những khoảng cách mà nó đi được, điều đó không quan trọng. Vì thế ta chỉ theo dõi một điểm của vật, và mô hình coi vật như một điểm này gọi là [chất điểm]{.idx}. Vận động viên là chất điểm khi ta xét cả đường chạy, nhưng không còn là chất điểm khi ta xét từng bước chân của anh. Với những vật quay thì mô hình này không đủ, và Chương 8 sẽ xét chúng.
+Bạn gọi điện hỏi một người bạn đang ở đâu. "Qua cột đèn ba mươi mét" là một câu trả lời tốt: nó cho biết đo từ chỗ nào và cách chỗ ấy bao xa, còn đồng hồ của bạn cho biết thời điểm. Mục này biến những câu trả lời như thế thành con số, cho chuyển động trên một đường thẳng. Hãy nghĩ đến một ô tô trên đoạn đường thẳng, một vận động viên trên đường chạy \qty{100}{m}, một quả bóng rơi thẳng xuống. Các phần của những vật này không chuyển động giống nhau: vận động viên vừa chạy vừa vung tay, quả bóng vừa rơi vừa quay. Khi vật nhỏ so với những khoảng cách mà nó đi được, điều đó không quan trọng. Vì thế ta chỉ theo dõi một điểm của vật, và mô hình coi vật như một điểm này gọi là [chất điểm]{.idx}. Vận động viên là chất điểm khi ta xét cả đường chạy, nhưng không còn là chất điểm khi ta xét từng bước chân của anh. Với những vật quay thì mô hình này không đủ, và Chương 8 sẽ xét chúng.
 
 ## Trục và gốc tọa độ {#sec:axis-and-origin}
 
-Muốn biến câu "qua cột đèn ba mươi mét" thành một con số, ta cần những gì? Trước hết là một chỗ để đo từ đó. Vì vậy ta đặt một đường thẳng dọc theo chuyển động và chọn trên đó một điểm $O$, gọi là [gốc tọa độ]{.idx}. Thứ hai, ta chọn một chiều của đường thẳng làm chiều dương. Thứ ba, ta chọn đơn vị độ dài là mét. Khi đó mỗi điểm của đường thẳng ứng với một số: khoảng cách từ điểm ấy đến $O$ tính bằng mét, thêm dấu trừ nếu điểm nằm ở phía âm của $O$. Đường thẳng cùng với gốc, chiều và đơn vị như thế gọi là [trục tọa độ]{.idx}, và ta đặt tên cho nó là trục $x$. @fig:axis-and-origin vẽ một trục như vậy dọc theo một con đường.
+Muốn biến câu "qua cột đèn ba mươi mét" thành một con số, ta cần ba thứ. Trước hết là một chỗ để đo từ đó. Vì vậy ta đặt một đường thẳng dọc theo chuyển động và chọn trên đó một điểm $O$, gọi là [gốc tọa độ]{.idx}. Thứ hai, ta chọn một chiều của đường thẳng làm chiều dương. Thứ ba, ta chọn đơn vị độ dài là mét. Khi đó mỗi điểm của đường thẳng ứng với một số: khoảng cách từ điểm ấy đến $O$ tính bằng mét, thêm dấu trừ nếu điểm nằm ở phía âm của $O$. Đường thẳng cùng với gốc, chiều và đơn vị như thế gọi là [trục tọa độ]{.idx}, và ta đặt tên cho nó là trục $x$. @fig:axis-and-origin vẽ một trục như vậy dọc theo một con đường.
 
 ::: figure fig:axis-and-origin {fig=m1-01-axis-and-origin width=0.75}
 Một ô tô trên một con đường, với hai cách chọn gốc tọa độ. (a) Gốc ở cột đèn: ô tô ở $x = \qty{30}{m}$. (b) Gốc ở trạm xe buýt, cách cột đèn \qty{50}{m} về bên phải: cũng ô tô đó ở $x = -\qty{20}{m}$. Trong cả hai hình, trục hướng sang phải.
@@ -20,7 +20,7 @@ Một ô tô trên một con đường, với hai cách chọn gốc tọa độ
 Cho một trục $x$ có gốc $O$. **Vị trí** $x$ của một chất điểm là khoảng cách có dấu từ $O$ đến chất điểm dọc theo trục: dương nếu chất điểm ở phía dương của $O$, âm nếu ở phía bên kia. Đơn vị SI của vị trí là mét (m). Vị trí tại thời điểm $t$ là $x(t)$.
 :::
 
-Vậy ô tô trên @fig:axis-and-origin ở \qty{30}{m} như hình (a), hay ở $-\qty{20}{m}$ như hình (b)? Cả hai đều đúng, vì số $x$ phụ thuộc vào cách bạn chọn trục. Ô tô vẫn thế, chỉ có cách mô tả là khác. Vì vậy không có cách chọn gốc nào sai, nhưng có cách tiện hơn: một gốc tốt làm cho các con số đơn giản. Dù chọn cách nào, bạn cũng phải nói rõ gốc ở đâu.
+Ô tô trên @fig:axis-and-origin ở \qty{30}{m} trong hình (a), nhưng ở $-\qty{20}{m}$ trong hình (b). Cả hai đều đúng, vì số $x$ phụ thuộc vào cách bạn chọn trục. Ô tô vẫn thế, chỉ có cách mô tả là khác. Vì vậy không có cách chọn gốc nào sai, nhưng có cách tiện hơn: một gốc tốt làm cho các con số đơn giản. Dù chọn cách nào, bạn cũng phải nói rõ gốc ở đâu.
 
 Trục cũng phải được gắn vào một vật nào đó. Ta lấy một vật có thể coi là đứng yên, chẳng hạn con đường hay sàn phòng, rồi gắn vào đó trục tọa độ và một đồng hồ. Vật ấy, các trục gắn với nó và đồng hồ hợp thành một **hệ quy chiếu**. Vị trí chỉ có nghĩa khi ta đã nêu rõ hệ quy chiếu. Trong phần lớn chương này, hệ quy chiếu là mặt đất, nên ta không nhắc lại mỗi lần.
 
@@ -40,13 +40,13 @@ Theo nguồn số liệu, độ bất định của mỗi thời điểm là \qt
 Vị trí của Usain Bolt tại mỗi mốc \qty{10}{m} trong trận chung kết \qty{100}{m} ở Berlin năm 2009, theo thời gian tính từ tiếng súng [@graubner2011]. Các vạch sai số cho độ bất định \qty{0.02}{s} của mỗi thời điểm. Mũi tên đánh dấu lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng.
 :::
 
-Hãy đọc đồ thị trước khi tính bất cứ điều gì. Lúc mới xuất phát, các điểm đi lên chậm, sau đó đi lên nhanh hơn, và từ khoảng \qty{5}{s} trở đi thì nằm gần một đường thẳng. Bảng cũng nói như vậy bằng con số: Bolt chạy \qty{10}{m} đầu tiên hết \qty{1.88}{s}, còn mỗi đoạn \qty{10}{m} sau đó hết chưa đến \qty{1}{s}. Vậy là anh tăng tốc, rồi chạy đều. Nhanh đến mức nào? @sec:velocity trả lời bằng con số.
+Hãy đọc đồ thị trước khi tính bất cứ điều gì. Lúc mới xuất phát, các điểm đi lên chậm, sau đó đi lên nhanh hơn, và từ khoảng \qty{5}{s} trở đi thì nằm gần một đường thẳng. Bảng cũng nói như vậy bằng con số: Bolt chạy \qty{10}{m} đầu tiên hết \qty{1.88}{s}, còn mỗi đoạn \qty{10}{m} sau đó hết chưa đến \qty{1}{s}. Vậy là anh tăng tốc, rồi chạy đều, còn nhanh đến mức nào thì @sec:velocity sẽ cho biết.
 
 Có thể bạn muốn nối các điểm bằng một đường cong trơn, rồi đọc vị trí ở giữa chúng. Nhưng bảng chỉ cho biết Bolt ở đâu tại mười một thời điểm, nên giữa các thời điểm ấy đường cong chỉ là phỏng đoán. Ở đây phỏng đoán này là tốt, vì người chạy không thể đột ngột nhanh lên hay chậm lại.
 
 ## Độ dịch chuyển và quãng đường đi được {#sec:displacement}
 
-Vị trí cho biết vật ở đâu. Còn vật đã dời đi bao xa, và về phía nào? Muốn biết, ta cần độ biến thiên của vị trí. Ta kí hiệu độ biến thiên bằng $\Delta$, và luôn lấy giá trị sau trừ giá trị đầu.
+Vị trí cho biết vật ở đâu, nhưng không cho biết vật đã dời đi bao xa và về phía nào. Muốn biết điều đó, ta cần độ biến thiên của vị trí. Ta kí hiệu độ biến thiên bằng $\Delta$, và luôn lấy giá trị sau trừ giá trị đầu.
 
 ::: definition def:displacement (Độ dịch chuyển)
 Một chất điểm đi từ vị trí $x_1$ tại thời điểm $t_1$ đến vị trí $x_2$ tại thời điểm $t_2$. **Độ dịch chuyển** của nó trong khoảng thời gian này là $\Delta x = x_2 - x_1$. Đơn vị SI của độ dịch chuyển là mét.
@@ -68,11 +68,11 @@ Một người bơi xuất phát ở thành bể $x = 0$ của một bể bơi d
 Với trục thứ nhất, $x_1 = 0$ và $x_2 = \qty{10}{m}$, nên $\Delta x = \qty{10}{m} - 0 = \qty{10}{m}$. Đường đi gồm \qty{25}{m} đi và \qty{15}{m} về, nên $s = \qty{25}{m} + \qty{15}{m} = \qty{40}{m}$. Với trục thứ hai, $x_1' = \qty{25}{m}$ và $x_2' = \qty{15}{m}$, nên $\Delta x' = -\qty{10}{m}$. Độ lớn của độ dịch chuyển giữ nguyên, còn dấu của nó đổi vì chiều dương đã đổi. Quãng đường đi được vẫn là \qty{40}{m}, vì nó không phụ thuộc vào trục. Kiểm tra: $s = \qty{40}{m}$ không nhỏ hơn $\lvert \Delta x \rvert = \qty{10}{m}$.
 :::
 
-Chất điểm đã đi qua những chỗ nào? Tập hợp các điểm mà nó đi qua là **quỹ đạo chuyển động** của nó. Khi chuyển động trên đường thẳng, quỹ đạo chuyển động là một đoạn của trục. Với người đi bộ trên @fig:displacement-vs-distance, đó là đoạn từ \qty{2}{m} đến \qty{8}{m}, trong đó có một phần anh đi hai lần. Quỹ đạo chuyển động cho biết chất điểm đã ở đâu, nhưng không cho biết lúc nào. Ảnh chớp trên @fig:opening-strobe (a) đánh dấu quỹ đạo ở mỗi lần chớp, nhờ đó ta biết thêm một ít về thời gian. Muốn biết đầy đủ thì phải có đồ thị $x$ theo $t$. Sang Chương 2, quỹ đạo chuyển động sẽ là những đường cong trong mặt phẳng hay trong không gian.
+Tập hợp các điểm mà chất điểm đi qua là **quỹ đạo chuyển động** của nó. Khi chuyển động trên đường thẳng, quỹ đạo chuyển động là một đoạn của trục. Với người đi bộ trên @fig:displacement-vs-distance, đó là đoạn từ \qty{2}{m} đến \qty{8}{m}, trong đó có một phần anh đi hai lần. Quỹ đạo chuyển động cho biết chất điểm đã ở đâu, nhưng không cho biết lúc nào. Ảnh chớp trên @fig:opening-strobe (a) đánh dấu quỹ đạo ở mỗi lần chớp, nhờ đó ta biết thêm một ít về thời gian. Muốn biết đầy đủ thì phải có đồ thị $x$ theo $t$. Sang Chương 2, quỹ đạo chuyển động sẽ là những đường cong trong mặt phẳng hay trong không gian.
 
 ## Hệ quy chiếu chuyển động {#sec:frames-that-move}
 
-Một hành khách đi về phía đầu tàu thì đi được bao xa? Sàn tàu và mặt đất bên ngoài cho hai câu trả lời khác nhau. Giả sử cô đi với tốc độ \qty{1.5}{m/s}, trong khi đoàn tàu chạy trên đường ray với tốc độ \qty{20}{m/s}. Trước hết, ta gắn một trục vào sàn tàu, với hành khách ở gốc tọa độ lúc $t = 0$. Trong hệ quy chiếu này, cô ở $x' = \qty{1.5}{m}$ sau \qty{1}{s} và ở $x' = \qty{6}{m}$ sau \qty{4}{s}. Dấu phẩy trên chỉ một đại lượng đo trong hệ quy chiếu chuyển động. Bây giờ ta gắn một trục vào mặt đất, có cùng gốc lúc $t = 0$. Trong \qty{4}{s} đoàn tàu chạy được \qty{80}{m}, còn hành khách đi được \qty{6}{m} dọc theo tàu, nên $x = \qty{86}{m}$. @fig:two-frames vẽ cả hai vị trí theo thời gian.
+Một hành khách đi về phía đầu tàu. Nhìn từ trong tàu, cô chỉ dời đi vài mét, nhưng nhìn từ mặt đất bên ngoài thì cô dời đi xa hơn nhiều. Giả sử cô đi với tốc độ \qty{1.5}{m/s}, trong khi đoàn tàu chạy trên đường ray với tốc độ \qty{20}{m/s}. Trước hết, ta gắn một trục vào sàn tàu, với hành khách ở gốc tọa độ lúc $t = 0$. Trong hệ quy chiếu này, cô ở $x' = \qty{1.5}{m}$ sau \qty{1}{s} và ở $x' = \qty{6}{m}$ sau \qty{4}{s}. Dấu phẩy trên chỉ một đại lượng đo trong hệ quy chiếu chuyển động. Bây giờ ta gắn một trục vào mặt đất, có cùng gốc lúc $t = 0$. Trong \qty{4}{s} đoàn tàu chạy được \qty{80}{m}, còn hành khách đi được \qty{6}{m} dọc theo tàu, nên $x = \qty{86}{m}$. @fig:two-frames vẽ cả hai vị trí theo thời gian.
 
 ::: figure fig:two-frames {fig=m1-01-two-frames width=0.8}
 Vị trí của một hành khách đi về phía trước với tốc độ \qty{1.5}{m/s} trên một đoàn tàu chạy với tốc độ \qty{20}{m/s}, trong hai hệ quy chiếu. Trong hệ quy chiếu gắn với tàu (nét đứt), vị trí tăng \qty{1.5}{m} sau mỗi giây. Trong hệ quy chiếu gắn với mặt đất (nét liền), vị trí tăng \qty{21.5}{m} sau mỗi giây.

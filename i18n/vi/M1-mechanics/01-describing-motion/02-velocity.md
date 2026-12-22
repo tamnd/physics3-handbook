@@ -1,12 +1,12 @@
 ---
 title: Vận tốc
 source: content/M1-mechanics/01-describing-motion/02-velocity.md
-source_hash: "13af146e"
+source_hash: "539dfaf8"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-Bolt chạy \qty{10}{m} đầu tiên của cuộc đua hết \qty{1.88}{s}, nhưng đoạn \qty{10}{m} từ mốc \qty{60}{m} đến mốc \qty{70}{m} chỉ hết \qty{0.81}{s}. Vậy ở đoạn thứ hai anh chạy nhanh hơn. Nhanh đến mức nào? Để trả lời, ta so sánh độ dịch chuyển với thời gian cần để đi hết độ dịch chuyển ấy. Trên một khoảng thời gian thì số liệu cho ta câu trả lời. Còn tại một thời điểm, ta cần một ý tưởng mới.
+Bolt chạy \qty{10}{m} đầu tiên của cuộc đua hết \qty{1.88}{s}, nhưng đoạn \qty{10}{m} từ mốc \qty{60}{m} đến mốc \qty{70}{m} chỉ hết \qty{0.81}{s}. Vậy ở đoạn thứ hai anh chạy nhanh hơn. Muốn biết nhanh đến mức nào, ta so sánh độ dịch chuyển với thời gian cần để đi hết độ dịch chuyển ấy. Với một khoảng thời gian thì số liệu là đủ, còn tại một thời điểm, ta cần một ý tưởng mới.
 
 ## Vận tốc trung bình {#sec:average-velocity}
 
@@ -38,7 +38,7 @@ Từ \qty{60}{m} đến \qty{70}{m}, $\Delta t = \qty{7.10}{s} - \qty{6.29}{s} =
 Mỗi thời điểm có độ bất định \qty{0.02}{s}. Trong hiệu của hai thời điểm, hai sai số độc lập cộng lại thành $\sqrt{0{,}02^2 + 0{,}02^2}\ \mathrm{s} = \qty{0.028}{s}$. Đó là 3,5 phần trăm của \qty{0.81}{s}, nên $\bar v$ cũng có độ bất định 3,5 phần trăm: $\bar v = 12{,}3 \pm 0{,}4\ \mathrm{m/s}$. Thời gian phản ứng được đo chính xác đến mili giây, nên khoảng đầu tiên chỉ chịu sai số của một thời điểm: $\bar v = 5{,}77 \pm 0{,}07\ \mathrm{m/s}$.
 :::
 
-@fig:bolt-velocity cho vận tốc trung bình trên mỗi đoạn \qty{10}{m} của cuộc đua. Có thể dùng một con số cho cả cuộc đua không? Tính từ tiếng súng đến vạch đích, vận tốc trung bình của Bolt là $\qty{100}{m} / \qty{9.58}{s} = \qty{10.4}{m/s}$. Nhưng không đoạn \qty{10}{m} nào có vận tốc này: giá trị trung bình che mất lúc xuất phát chậm và quãng giữa nhanh. Trong \qty{40}{m} cuối, các giá trị không thay đổi trong phạm vi vạch sai số.
+@fig:bolt-velocity cho vận tốc trung bình trên mỗi đoạn \qty{10}{m} của cuộc đua. Nếu chỉ dùng một con số cho cả cuộc đua thì phần lớn những điều này bị che mất. Tính từ tiếng súng đến vạch đích, vận tốc trung bình của Bolt là $\qty{100}{m} / \qty{9.58}{s} = \qty{10.4}{m/s}$. Nhưng không đoạn \qty{10}{m} nào có vận tốc này: giá trị trung bình giấu đi lúc xuất phát chậm và quãng giữa nhanh. Trong \qty{40}{m} cuối, các giá trị không thay đổi trong phạm vi vạch sai số.
 
 ::: figure fig:bolt-velocity {fig=m1-01-bolt-velocity width=0.85}
 Vận tốc trung bình của Bolt trên mỗi đoạn \qty{10}{m} của cuộc đua, từ số liệu của @fig:bolt-positions. Mỗi cột trải trên khoảng thời gian của một đoạn, tính từ lúc anh bắt đầu chuyển động. Các vạch sai số đến từ độ bất định \qty{0.02}{s} của mỗi thời điểm. Đoạn nhanh nhất là từ \qty{60}{m} đến \qty{70}{m}, với \qty{12.3}{m/s}.
@@ -59,7 +59,7 @@ Bây giờ ta giữ cố định thời điểm $t = \qty{0.30}{s}$, ứng với
 | 0,001 | 0,0029479 | 2,9479 |
 | 0,0001 | 0,00029435 | 2,9435 |
 
-Các giá trị trung bình giảm dần về \qty{2.943}{m/s}, và khoảng thời gian càng ngắn thì chúng càng gần số này. Vì sao thì đại số cho ta biết. Với @eq:fall-distance,
+Các giá trị trung bình giảm dần về \qty{2.943}{m/s}, và khoảng thời gian càng ngắn thì chúng càng gần số này. Đại số cho ta biết vì sao. Với @eq:fall-distance,
 $$ d(t + \Delta t) - d(t) = \tfrac12 g \left( t^2 + 2t\,\Delta t + \Delta t^2 \right) - \tfrac12 g t^2 = g t\,\Delta t + \tfrac12 g\,\Delta t^2, $$
 nên vận tốc trung bình trong khoảng thời gian đó là
 $$ \bar v = g t + \tfrac12 g\,\Delta t. $$

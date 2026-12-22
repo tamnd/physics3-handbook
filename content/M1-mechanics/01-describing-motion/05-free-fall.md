@@ -12,7 +12,7 @@ $$ a_y = -g. $$ {#eq:free-fall}
 The model assumes that the force of the air is small against the weight, and that the height changes by much less than the radius of the Earth.
 :::
 
-How large is $g$? This number, the [acceleration of free fall]{.idx}, is not the same everywhere. It is about $\qty{9.78}{m/s^2}$ at the equator and $\qty{9.83}{m/s^2}$ at the poles, at sea level [@moritz2000]. It also falls by about 0.003 percent for each \qty{100}{m} of height. This book uses $g = \qty{9.81}{m/s^2}$ when it names no place. Chapter 3 says what a force is, and Chapter 11 says why $g$ is the same for every body.
+The [acceleration of free fall]{.idx}, $g$, is not the same everywhere. It is about $\qty{9.78}{m/s^2}$ at the equator and $\qty{9.83}{m/s^2}$ at the poles, at sea level [@moritz2000]. It also falls by about 0.003 percent for each \qty{100}{m} of height. This book uses $g = \qty{9.81}{m/s^2}$ when it names no place. Chapter 3 says what a force is, and Chapter 11 says why $g$ is the same for every body.
 
 @fig:free-fall-strobe shows a dropped ball at equal steps of time. The gaps grow, because the velocity grows by the same amount in each step.
 
@@ -20,11 +20,11 @@ How large is $g$? This number, the [acceleration of free fall]{.idx}, is not the
 A ball dropped from rest, drawn every \qty{0.1}{s} for \qty{0.5}{s}. The distances from the start are $\tfrac12 g t^2$: 4.9, 19.6, 44.1, 78.5 and \qty{122.6}{cm}. The velocity (left arrows) grows by $\qty{0.98}{m/s}$ in each step. The acceleration (right arrows) is the same at each point.
 :::
 
-Is the acceleration then $g$ or $-g$? The symbol $g$ is a positive number, the size of the acceleration. The acceleration itself points down, so its sign depends on your axis. With the axis up it is $a_y = -g$. With the axis down, as for the distance fallen $d$ in @sec:velocity, it is $+g$.
+The symbol $g$ is a positive number, the size of the acceleration. The acceleration itself points down, so its sign depends on your axis. With the axis up it is $a_y = -g$. With the axis down, as for the distance fallen $d$ in @sec:velocity, it is $+g$.
 
 ## Falls and throws {#sec:falls-and-throws}
 
-How long does a phone take to fall from your hand? We need no new equations for this. Free fall is a motion with constant acceleration, so @der:constant-acceleration applies with $a = -g$ and $y$ for $x$:
+To find how long a phone takes to fall from your hand, we need no new equations. Free fall is a motion with constant acceleration, so @der:constant-acceleration applies with $a = -g$ and $y$ for $x$:
 $$ v_y = v_{0y} - g t, \qquad y = y_0 + v_{0y} t - \tfrac12 g t^2, \qquad v_y^2 = v_{0y}^2 - 2 g (y - y_0). $$ {#eq:free-fall-equations}
 
 Let the phone slip from a hand \qty{1.0}{m} above the floor. It starts from rest, so $v_{0y} = 0$, and it lands when $y - y_0 = -\qty{1.0}{m}$. The second equation gives the time of the fall, $t = \sqrt{2h/g} = \qty{0.45}{s}$, with $h$ the height. The third gives the speed at the floor, $\sqrt{2gh} = \qty{4.4}{m/s}$, or \qty{16}{km/h}. Half a second is so short that your hand cannot catch the phone once it has left your fingers.
@@ -81,7 +81,7 @@ A steel ball, a table and a phone are enough to measure $g$. Harnsoongnoen and t
 | 1.20 | 0.482 | 0.002 | $10.33 \pm 0.05$ |
 | 1.40 | 0.522 | 0.002 | $10.28 \pm 0.05$ |
 
-The simple way is to use $H = \tfrac12 g t^2$ at each height, so $g = 2H/t^2$. How well do we know each result? The [standard uncertainty]{.idx} of a mean of three times is the SD divided by $\sqrt 3$. The time is squared, so its relative uncertainty counts twice:
+The simple way is to use $H = \tfrac12 g t^2$ at each height, so $g = 2H/t^2$. Each result needs its uncertainty. The [standard uncertainty]{.idx} of a mean of three times is the SD divided by $\sqrt 3$. The time is squared, so its relative uncertainty counts twice:
 $$ \frac{\delta g}{g} = \sqrt{\left( \frac{\delta H}{H} \right)^2 + \left( 2\,\frac{\delta t}{t} \right)^2}. $$ {#eq:uncertainty-of-g}
 At \qty{1.00}{m}, $\delta t = \qty{0.012}{s}/\sqrt 3 = \qty{0.0069}{s}$, which is 1.5 percent of $t$. A height known to \qty{1}{mm} adds almost nothing, so $\delta g/g = 3.1$ percent and $g = 10.0 \pm 0.3\ \mathrm{m/s^2}$. The last column of the table gives all five results, and @fig:fall-g-per-height plots them.
 
@@ -91,7 +91,7 @@ The value $g = 2H/t^2$ from each height of the table, with its uncertainty. The 
 
 Now compare with the local value. The lab is in Thailand at a latitude of 16 degrees and a height of \qty{176}{m}, where the formula of @moritz2000 gives $g = \qty{9.784}{m/s^2}$. Each of the five values is too high, and the two best ones by about 10 times their uncertainty. Chance cannot explain this, because [random errors]{.idx key="random error"} fall on both sides of the true value. Look at the pattern: the shortest fall gives the highest value, and the two longest falls give values that agree with each other. This is the mark of a [systematic error]{.idx}, an error that is the same in each drop. Suppose each measured time is short by the same few milliseconds, or each height is long by the same few centimetres. Then the error is largest for the shortest fall, as in the figure.
 
-Can the data find such an error for us? Write $H = \tfrac12 g t^2 + H_0$. The constant $H_0$ takes up an error of the height that is the same in each drop, for example a height from the wrong point. Then $H$ is a straight line in $t^2$, with slope $\tfrac12 g$. The constant error moves the line but does not change its slope, so it does not change $g$. A least-squares fit of the five points, each with the same weight, gives
+The data can find such an error for us. Write $H = \tfrac12 g t^2 + H_0$. The constant $H_0$ takes up an error of the height that is the same in each drop, for example a height from the wrong point. Then $H$ is a straight line in $t^2$, with slope $\tfrac12 g$. The constant error moves the line but does not change its slope, so it does not change $g$. A least-squares fit of the five points, each with the same weight, gives
 $$ g = 9.81 \pm 0.37\ \mathrm{m/s^2}, \qquad H_0 = 5.0 \pm 3.8\ \mathrm{cm}. $$
 @fig:fall-data-fit shows the fit. Its value agrees with the local $\qty{9.784}{m/s^2}$. But the uncertainty is larger than for one height, because two numbers now come from five points. The paper fits the same line and reports $\qty{9.827}{m/s^2}$.
 
@@ -103,7 +103,7 @@ Why the same weight for each point? The SD of three drops is itself a rough numb
 
 ## Uncertainty and significant figures {#sec:significant-figures}
 
-A calculator gives the result of the fit as $g = 9.8135 \pm 0.3747\ \mathrm{m/s^2}$. How many of these digits should you write down? The uncertainty is itself known only to about 40 percent: five points less two fitted numbers leave 3 degrees of freedom, and $1/\sqrt{2 \times 3} \approx 0.4$. So most of the digits mean nothing. Give the uncertainty with one or two [significant figures]{.idx}, and round the value to the same decimal place:
+A calculator gives the result of the fit as $g = 9.8135 \pm 0.3747\ \mathrm{m/s^2}$. Most of these digits mean nothing. The uncertainty is itself known only to about 40 percent: five points less two fitted numbers leave 3 degrees of freedom, and $1/\sqrt{2 \times 3} \approx 0.4$. So give the uncertainty with one or two [significant figures]{.idx}, and round the value to the same decimal place:
 $$ g = 9.8 \pm 0.4\ \mathrm{m/s^2}. $$
 <!-- phb:allow U008 9.807(3) is an example of the compact form of an uncertainty, not the value of g_n -->
 The same rule gives $10.0 \pm 0.3$ in the table, and $10.33 \pm 0.05$ for the height of \qty{1.20}{m}. A result with too many digits claims a precision that the data do not have, and a result with no uncertainty is not a measurement. You will also meet a compact form, which puts the uncertainty of the last digits in brackets: $9.8(4)\ \mathrm{m/s^2}$ means $9.8 \pm 0.4\ \mathrm{m/s^2}$, and $9.807(3)$ means $9.807 \pm 0.003$.

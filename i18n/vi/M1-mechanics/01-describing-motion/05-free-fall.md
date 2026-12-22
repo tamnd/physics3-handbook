@@ -1,7 +1,7 @@
 ---
 title: Rơi tự do
 source: content/M1-mechanics/01-describing-motion/05-free-fall.md
-source_hash: "53518221"
+source_hash: "03404b37"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ $$ a_y = -g. $$ {#eq:free-fall}
 Mô hình giả thiết rằng lực của không khí nhỏ so với trọng lượng, và độ cao thay đổi ít hơn nhiều so với bán kính Trái Đất.
 :::
 
-Số $g$ lớn bao nhiêu? Số này gọi là [gia tốc rơi tự do]{.idx}, và không phải ở đâu cũng như nhau. Ở mực nước biển, nó vào khoảng $\qty{9.78}{m/s^2}$ tại xích đạo và $\qty{9.83}{m/s^2}$ tại hai cực [@moritz2000]. Cứ lên cao thêm \qty{100}{m}, nó lại giảm khoảng 0,003 phần trăm. Khi không nêu địa điểm, sách này dùng $g = \qty{9.81}{m/s^2}$. Chương 3 nói lực là gì, còn Chương 11 giải thích vì sao $g$ như nhau với mọi vật.
+[Gia tốc rơi tự do]{.idx} $g$ không phải ở đâu cũng như nhau. Ở mực nước biển, nó vào khoảng $\qty{9.78}{m/s^2}$ tại xích đạo và $\qty{9.83}{m/s^2}$ tại hai cực [@moritz2000]. Cứ lên cao thêm \qty{100}{m}, nó lại giảm khoảng 0,003 phần trăm. Khi không nêu địa điểm, sách này dùng $g = \qty{9.81}{m/s^2}$. Chương 3 nói lực là gì, còn Chương 11 giải thích vì sao $g$ như nhau với mọi vật.
 
 @fig:free-fall-strobe vẽ một quả bóng được thả rơi, sau những bước thời gian bằng nhau. Các khoảng cách tăng dần, vì sau mỗi bước vận tốc lại tăng thêm một lượng như nhau.
 
@@ -24,11 +24,11 @@ Số $g$ lớn bao nhiêu? Số này gọi là [gia tốc rơi tự do]{.idx}, v
 Một quả bóng thả rơi từ trạng thái nghỉ, vẽ sau mỗi \qty{0.1}{s} trong \qty{0.5}{s}. Quãng đường tính từ điểm thả là $\tfrac12 g t^2$: 4,9; 19,6; 44,1; 78,5 và \qty{122.6}{cm}. Vận tốc (các mũi tên bên trái) tăng thêm $\qty{0.98}{m/s}$ sau mỗi bước. Gia tốc (các mũi tên bên phải) như nhau tại mọi điểm.
 :::
 
-Vậy gia tốc là $g$ hay $-g$? Kí hiệu $g$ là một số dương, chỉ độ lớn của gia tốc. Còn gia tốc thì hướng xuống, nên dấu của nó tùy vào trục mà bạn chọn. Nếu trục hướng lên thì $a_y = -g$. Nếu trục hướng xuống, như khi ta dùng quãng đường rơi $d$ ở @sec:velocity, thì gia tốc là $+g$.
+Kí hiệu $g$ là một số dương, chỉ độ lớn của gia tốc. Còn gia tốc thì hướng xuống, nên dấu của nó tùy vào trục mà bạn chọn. Nếu trục hướng lên thì $a_y = -g$. Nếu trục hướng xuống, như khi ta dùng quãng đường rơi $d$ ở @sec:velocity, thì gia tốc là $+g$.
 
 ## Rơi và ném {#sec:falls-and-throws}
 
-Điện thoại rơi từ tay bạn xuống sàn hết bao lâu? Ta không cần phương trình nào mới. Rơi tự do là chuyển động có gia tốc không đổi, nên ta dùng @der:constant-acceleration với $a = -g$ và $y$ thay cho $x$:
+Muốn biết điện thoại rơi từ tay bạn xuống sàn hết bao lâu, ta không cần phương trình nào mới. Rơi tự do là chuyển động có gia tốc không đổi, nên ta dùng @der:constant-acceleration với $a = -g$ và $y$ thay cho $x$:
 $$ v_y = v_{0y} - g t, \qquad y = y_0 + v_{0y} t - \tfrac12 g t^2, \qquad v_y^2 = v_{0y}^2 - 2 g (y - y_0). $$ {#eq:free-fall-equations}
 
 Giả sử điện thoại tuột khỏi tay ở độ cao \qty{1.0}{m} so với sàn. Nó bắt đầu từ trạng thái nghỉ, nên $v_{0y} = 0$, và nó chạm sàn khi $y - y_0 = -\qty{1.0}{m}$. Phương trình thứ hai cho thời gian rơi, $t = \sqrt{2h/g} = \qty{0.45}{s}$, với $h$ là độ cao. Phương trình thứ ba cho tốc độ khi chạm sàn, $\sqrt{2gh} = \qty{4.4}{m/s}$, tức \qty{16}{km/h}. Nửa giây ngắn đến mức điện thoại đã rời khỏi ngón tay thì bạn không kịp bắt lại nữa.
@@ -85,7 +85,7 @@ Chỉ cần một viên bi thép, một cái bàn và một chiếc điện tho�
 | 1,20 | 0,482 | 0,002 | $10{,}33 \pm 0{,}05$ |
 | 1,40 | 0,522 | 0,002 | $10{,}28 \pm 0{,}05$ |
 
-Cách đơn giản là dùng $H = \tfrac12 g t^2$ ở mỗi độ cao, nên $g = 2H/t^2$. Mỗi kết quả đáng tin đến mức nào? [Độ bất định chuẩn]{.idx} của trung bình ba lần đo thời gian là SD chia cho $\sqrt 3$. Thời gian được bình phương, nên độ bất định tương đối của nó được tính hai lần:
+Cách đơn giản là dùng $H = \tfrac12 g t^2$ ở mỗi độ cao, nên $g = 2H/t^2$. Mỗi kết quả phải đi kèm độ bất định của nó. [Độ bất định chuẩn]{.idx} của trung bình ba lần đo thời gian là SD chia cho $\sqrt 3$. Thời gian được bình phương, nên độ bất định tương đối của nó được tính hai lần:
 $$ \frac{\delta g}{g} = \sqrt{\left( \frac{\delta H}{H} \right)^2 + \left( 2\,\frac{\delta t}{t} \right)^2}. $$ {#eq:uncertainty-of-g}
 Ở \qty{1.00}{m}, $\delta t = \qty{0.012}{s}/\sqrt 3 = \qty{0.0069}{s}$, tức 1,5 phần trăm của $t$. Độ cao đo chính xác đến \qty{1}{mm} nên hầu như không góp thêm gì, và ta có $\delta g/g = 3{,}1$ phần trăm, $g = 10{,}0 \pm 0{,}3\ \mathrm{m/s^2}$. Cột cuối của bảng cho cả năm kết quả, còn @fig:fall-g-per-height vẽ chúng.
 
@@ -95,7 +95,7 @@ Giá trị $g = 2H/t^2$ từ mỗi độ cao trong bảng, cùng độ bất đ�
 
 Bây giờ hãy so sánh với giá trị tại chỗ. Phòng thí nghiệm ở Thái Lan, tại vĩ độ 16 độ và độ cao \qty{176}{m}, nơi công thức của @moritz2000 cho $g = \qty{9.784}{m/s^2}$. Cả năm giá trị đều quá cao, và hai giá trị tốt nhất cao hơn đến khoảng 10 lần độ bất định của chúng. Không thể coi đó là ngẫu nhiên, vì [sai số ngẫu nhiên]{.idx key="sai số ngẫu nhiên"} rơi về cả hai phía của giá trị thật. Hãy nhìn quy luật của các điểm: lần rơi ngắn nhất cho giá trị cao nhất, còn hai lần rơi dài nhất cho hai giá trị phù hợp với nhau. Đây là dấu hiệu của [sai số hệ thống]{.idx}, tức sai số như nhau ở mọi lần thả. Giả sử thời gian đo được lần nào cũng ngắn hơn thật vài mili giây, hoặc độ cao lần nào cũng dài hơn thật vài xentimét. Khi đó sai số lớn nhất ở lần rơi ngắn nhất, đúng như trên hình.
 
-Có thể để số liệu tự tìm ra sai số ấy không? Ta viết $H = \tfrac12 g t^2 + H_0$. Hằng số $H_0$ nhận lấy phần sai số của độ cao như nhau ở mọi lần thả, chẳng hạn khi ta đo độ cao từ sai điểm. Khi đó $H$ là một đường thẳng theo $t^2$, với hệ số góc $\tfrac12 g$. Sai số không đổi làm đường thẳng dịch đi nhưng không làm đổi hệ số góc, nên không làm đổi $g$. Khớp bình phương tối thiểu với năm điểm có cùng trọng số cho
+Ta có thể để số liệu tự tìm ra sai số ấy. Hãy viết $H = \tfrac12 g t^2 + H_0$. Hằng số $H_0$ nhận lấy phần sai số của độ cao như nhau ở mọi lần thả, chẳng hạn khi ta đo độ cao từ sai điểm. Khi đó $H$ là một đường thẳng theo $t^2$, với hệ số góc $\tfrac12 g$. Sai số không đổi làm đường thẳng dịch đi nhưng không làm đổi hệ số góc, nên không làm đổi $g$. Khớp bình phương tối thiểu với năm điểm có cùng trọng số cho
 $$ g = 9{,}81 \pm 0{,}37\ \mathrm{m/s^2}, \qquad H_0 = 5{,}0 \pm 3{,}8\ \mathrm{cm}. $$
 @fig:fall-data-fit vẽ đường khớp. Giá trị này phù hợp với giá trị tại chỗ $\qty{9.784}{m/s^2}$. Nhưng độ bất định lại lớn hơn so với khi dùng một độ cao, vì bây giờ ta rút ra hai số từ năm điểm. Bài báo cũng khớp đường thẳng này và công bố $\qty{9.827}{m/s^2}$.
 
@@ -107,7 +107,7 @@ Vì sao mọi điểm có cùng trọng số? Vì SD của ba lần thả cũng 
 
 ## Độ bất định và chữ số có nghĩa {#sec:significant-figures}
 
-Máy tính cho kết quả khớp là $g = 9{,}8135 \pm 0{,}3747\ \mathrm{m/s^2}$. Bạn nên viết lại bao nhiêu chữ số? Chính độ bất định cũng chỉ được biết với sai số khoảng 40 phần trăm: năm điểm trừ đi hai số được khớp còn 3 bậc tự do, và $1/\sqrt{2 \times 3} \approx 0{,}4$. Vì vậy phần lớn các chữ số kia không có ý nghĩa. Hãy ghi độ bất định với một hoặc hai [chữ số có nghĩa]{.idx}, rồi làm tròn giá trị đến cùng hàng thập phân:
+Máy tính cho kết quả khớp là $g = 9{,}8135 \pm 0{,}3747\ \mathrm{m/s^2}$. Phần lớn các chữ số này không có ý nghĩa. Chính độ bất định cũng chỉ được biết với sai số khoảng 40 phần trăm: năm điểm trừ đi hai số được khớp còn 3 bậc tự do, và $1/\sqrt{2 \times 3} \approx 0{,}4$. Vì vậy hãy ghi độ bất định với một hoặc hai [chữ số có nghĩa]{.idx}, rồi làm tròn giá trị đến cùng hàng thập phân:
 $$ g = 9{,}8 \pm 0{,}4\ \mathrm{m/s^2}. $$
 Cũng theo quy tắc này, ta có $10{,}0 \pm 0{,}3$ trong bảng, và $10{,}33 \pm 0{,}05$ cho độ cao \qty{1.20}{m}. Viết quá nhiều chữ số là khẳng định một độ chính xác mà số liệu không có, còn kết quả không có độ bất định thì chưa phải là một phép đo. Bạn cũng sẽ gặp một cách viết gọn, đặt độ bất định của các chữ số cuối trong ngoặc: $9{,}8(4)\ \mathrm{m/s^2}$ nghĩa là $9{,}8 \pm 0{,}4\ \mathrm{m/s^2}$, và $9{,}807(3)$ nghĩa là $9{,}807 \pm 0{,}003$.
 

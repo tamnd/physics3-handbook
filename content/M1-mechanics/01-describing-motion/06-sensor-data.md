@@ -2,7 +2,7 @@
 title: Numbers from a sensor
 ---
 
-Your phone can record its own acceleration, but it does not give you a function $a(t)$ that you can integrate. It gives a list of numbers, one at each tick of the clock of its sensor, and each number has an error. The app [phyphox]{.idx} reads these lists and shows them as graphs [@staacks2018]. So how do you take the derivative of @sec:velocity, or the integral of @sec:motion-from-acceleration, when you have only a list? And what do the errors do in each step?
+Your phone can record its own acceleration, but it does not give you a function $a(t)$ that you can integrate. It gives a list of numbers, one at each tick of the clock of its sensor, and each number has an error. The app [phyphox]{.idx} reads these lists and shows them as graphs [@staacks2018]. So this section turns the derivative of @sec:velocity and the integral of @sec:motion-from-acceleration into steps that work on a list. It also shows what each step does to the errors.
 
 ## Sampling {#sec:sampling}
 
@@ -18,7 +18,7 @@ The acceleration of a phone during a landing of \qty{20}{ms} (grey curve), read 
 
 From a list of positions $x_k$ you get a velocity with a difference. The [forward difference]{.idx} $(x_{k+1} - x_k)/\Delta t$ is the slope of a secant. It gives the velocity at the middle of the step, not at $t_k$, so for a constant acceleration it is wrong at $t_k$ by $\tfrac12 a\,\Delta t$. The central difference of @eq:central-difference uses the two neighbours of the sample, $v_k \approx (x_{k+1} - x_{k-1})/(2\,\Delta t)$. The sample is then in the middle, and for a constant acceleration the velocity at $t_k$ is exact, as @exr:central-difference-exact shows. For the acceleration you take a second difference, $a_k \approx (x_{k+1} - 2x_k + x_{k-1})/\Delta t^2$.
 
-What does an error of the positions do to the velocity? Suppose the errors are random, with a standard deviation $\sigma_x$, and independent from sample to sample. A difference of two positions has the error $\sqrt2\,\sigma_x$, and then we divide it by $\Delta t$, so a short step makes it large. For the forward difference,
+An error of the positions becomes an error of the velocity. Suppose the errors are random, with a standard deviation $\sigma_x$, and independent from sample to sample. A difference of two positions has the error $\sqrt2\,\sigma_x$, and then we divide it by $\Delta t$, so a short step makes it large. For the forward difference,
 <!-- phb:allow U003 sigma_v is the standard deviation of a velocity, and sigma_x of a position -->
 $$ \sigma_v = \frac{\sqrt2\,\sigma_x}{\Delta t}. $$ {#eq:derivative-noise}
 Take a video at 240 frames per second in which you find the ball to \qty{1}{mm}. Neighbouring frames give velocities with an error of $\sqrt2 \times \qty{1}{mm} \times \qty{240}{s^-1} = \qty{0.34}{m/s}$, which is large for a ball that moves at \qty{3}{m/s}. Steps of 10 frames cut the error to \qty{0.034}{m/s}. The second difference is worse, because it divides by $\Delta t$ twice. Its error is $\sqrt6\,\sigma_x/\Delta t^2$, which is $\qty{141}{m/s^2}$ for neighbouring frames and $\qty{1.4}{m/s^2}$ for steps of 10 frames.
@@ -43,7 +43,7 @@ A derivative makes the noise larger. Does an integral do the same? No, because t
 
 ## Offset and drift {#sec:offset-and-drift}
 
-Put a phone on a table that is tilted by 0.3 degrees. It does not move, but its horizontal axis reads $g \sin 0.3^\circ = \qty{0.05}{m/s^2}$. So the sensor reads $a + \delta a$ instead of $a$, with the same small [offset]{.idx} $\delta a$ at each sample. What does the integral make of it? The offset is constant, so the integrals of @sec:constant-acceleration apply to it. After a time $t$ the velocity is wrong by $\delta a\,t$ and the position by
+Put a phone on a table that is tilted by 0.3 degrees. It does not move, but its horizontal axis reads $g \sin 0.3^\circ = \qty{0.05}{m/s^2}$. So the sensor reads $a + \delta a$ instead of $a$, with the same small [offset]{.idx} $\delta a$ at each sample. The offset is constant, so the integrals of @sec:constant-acceleration apply to it. After a time $t$ the velocity is wrong by $\delta a\,t$ and the position by
 $$ \delta x = \tfrac12\,\delta a\,t^2. $$ {#eq:drift}
 The error grows as the square of the time, and this effect is called **drift**. @ex:drift-ten-seconds puts in the numbers for the tilted phone. An error of \qty{2.6}{m} after \qty{10}{s} grows to \qty{92}{m} after a minute. @fig:offset-drift shows the error for three offsets.
 
@@ -58,7 +58,7 @@ The axis reads the offset $\delta a = g \sin 0.3^\circ = \const{g} \times 0.0052
 The error of the position from a twice-integrated record, for a constant offset of 0.01, 0.05 and $\qty{0.10}{m/s^2}$ and no other error. Each curve is a parabola $\tfrac12\,\delta a\,t^2$. In the moving version you set the offset and the noise and watch the integrated path leave the true path.
 :::
 
-So a phone cannot find its way with its accelerometer for long. What can you do against the drift? There are three common cures. First, measure the offset with the phone at rest before the motion, and subtract it from each sample. Second, use the moments when you know that the body is at rest, for example when a lift stops at a floor. There you set the velocity to zero, and the drift starts again from zero. Third, compare with a second sensor that has no drift, such as a [barometer]{.idx} or a satellite receiver.
+So a phone cannot find its way with its accelerometer for long. There are three common cures for the drift. First, measure the offset with the phone at rest before the motion, and subtract it from each sample. Second, use the moments when you know that the body is at rest, for example when a lift stops at a floor. There you set the velocity to zero, and the drift starts again from zero. Third, compare with a second sensor that has no drift, such as a [barometer]{.idx} or a satellite receiver.
 
 ## A second sensor: the barometer {#sec:barometer}
 

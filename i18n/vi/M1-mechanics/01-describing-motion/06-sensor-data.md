@@ -1,28 +1,28 @@
 ---
 title: Số liệu từ cảm biến
 source: content/M1-mechanics/01-describing-motion/06-sensor-data.md
-source_hash: "38ca2134"
+source_hash: "92d8f3d2"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
 
-Điện thoại của bạn ghi được gia tốc của chính nó, nhưng nó không cho bạn một hàm $a(t)$ để lấy tích phân. Nó cho một danh sách các số, mỗi số ứng với một nhịp đồng hồ của cảm biến, và số nào cũng có sai số. Ứng dụng [phyphox]{.idx} đọc các danh sách này và vẽ chúng thành đồ thị [@staacks2018]. Vậy khi trong tay chỉ có một danh sách, bạn lấy đạo hàm ở @sec:velocity hay tích phân ở @sec:motion-from-acceleration bằng cách nào? Và ở mỗi bước, các sai số gây ra điều gì?
+Điện thoại của bạn ghi được gia tốc của chính nó, nhưng nó không cho bạn một hàm $a(t)$ để lấy tích phân. Nó cho một danh sách các số, mỗi số ứng với một nhịp đồng hồ của cảm biến, và số nào cũng có sai số. Ứng dụng [phyphox]{.idx} đọc các danh sách này và vẽ chúng thành đồ thị [@staacks2018]. Vì vậy mục này biến đạo hàm ở @sec:velocity và tích phân ở @sec:motion-from-acceleration thành những bước tính làm được với một danh sách. Mục này cũng cho thấy mỗi bước tính làm các sai số thay đổi ra sao.
 
 ## Lấy mẫu {#sec:sampling}
 
-Cảm biến đo sau những bước thời gian bằng nhau. Bước $\Delta t$ là [khoảng lấy mẫu]{.idx}, và $f = 1/\Delta t$ là **tần số lấy mẫu**. Nhiều điện thoại đọc [gia tốc kế]{.idx} với tần số khoảng \qty{400}{Hz}, nên $\Delta t = \qty{2.5}{ms}$. Video thì chậm hơn: 30 khung hình mỗi giây ứng với $\Delta t = \qty{33}{ms}$, còn quay chậm 240 khung hình mỗi giây thì $\Delta t = \qty{4.2}{ms}$. Vậy bản ghi của cảm biến là danh sách các cặp $(t_k, a_k)$ với $t_k = k\,\Delta t$.
+Cảm biến đo sau những bước thời gian bằng nhau. Bước $\Delta t$ là [khoảng lấy mẫu]{.idx}, và $f = 1/\Delta t$ là **tần số lấy mẫu**. Nhiều điện thoại lấy mẫu [gia tốc kế]{.idx} với tần số khoảng \qty{400}{Hz}, nên $\Delta t = \qty{2.5}{ms}$. Video thì chậm hơn: 30 khung hình mỗi giây ứng với $\Delta t = \qty{33}{ms}$, còn quay chậm 240 khung hình mỗi giây thì $\Delta t = \qty{4.2}{ms}$. Vậy bản ghi của cảm biến là danh sách các cặp $(t_k, a_k)$ với $t_k = k\,\Delta t$.
 
-Có cần nhiều mẫu đến thế không? Hãy thả điện thoại xuống một tấm đệm: cú chạm kéo dài khoảng \qty{20}{ms}. Ở \qty{400}{Hz}, cảm biến đọc được 8 mẫu trong thời gian đó và vẽ được hình dạng của đỉnh. Ở \qty{50}{Hz}, nó chỉ đọc được một mẫu, thường ở xa đỉnh. Khi đó bản ghi cho thấy một gợn nhỏ thay cho một đỉnh cao. @fig:sampling-grid vẽ hai trường hợp này. Theo quy tắc, khoảng lấy mẫu phải ngắn hơn vài lần so với thay đổi nhanh nhất mà bạn muốn thấy.
+Có cần nhiều mẫu đến thế không? Hãy thả điện thoại xuống một tấm đệm: cú chạm kéo dài khoảng \qty{20}{ms}. Ở \qty{400}{Hz}, cảm biến ghi được 8 mẫu trong thời gian đó và vẽ được hình dạng của đỉnh. Ở \qty{50}{Hz}, nó chỉ ghi được một mẫu, thường ở xa đỉnh. Khi đó bản ghi cho thấy một gợn nhỏ thay cho một đỉnh cao. @fig:sampling-grid vẽ hai trường hợp này. Theo quy tắc, khoảng lấy mẫu phải ngắn hơn vài lần so với thay đổi nhanh nhất mà bạn muốn thấy.
 
 ::: figure fig:sampling-grid {fig=m1-01-sampling-grid width=0.85}
-Gia tốc của một chiếc điện thoại trong một cú chạm kéo dài \qty{20}{ms} (đường cong xám), đọc ở \qty{400}{Hz} (các điểm tô đặc) và ở \qty{50}{Hz} (các điểm rỗng). Các mẫu nhanh bám theo đỉnh. Các mẫu chậm bỏ lỡ đỉnh, và chúng cho thấy một gợn nhỏ ở sai thời điểm.
+Gia tốc của một chiếc điện thoại trong một cú chạm kéo dài \qty{20}{ms} (đường cong xám), lấy mẫu ở \qty{400}{Hz} (các điểm tô đặc) và ở \qty{50}{Hz} (các điểm rỗng). Các mẫu nhanh bám theo đỉnh. Các mẫu chậm bỏ lỡ đỉnh, và chúng cho thấy một gợn nhỏ ở sai thời điểm.
 :::
 
 ## Đạo hàm của số liệu có nhiễu {#sec:derivatives-of-noisy-data}
 
 Từ một danh sách vị trí $x_k$, bạn tính được vận tốc bằng một hiệu. [Sai phân tiến]{.idx} $(x_{k+1} - x_k)/\Delta t$ là hệ số góc của một cát tuyến. Nó cho vận tốc ở giữa bước chứ không phải tại $t_k$, nên khi gia tốc không đổi, nó sai tại $t_k$ một lượng $\tfrac12 a\,\Delta t$. Sai phân trung tâm của @eq:central-difference dùng hai mẫu nằm hai bên, $v_k \approx (x_{k+1} - x_{k-1})/(2\,\Delta t)$. Khi đó mẫu đang xét nằm ở chính giữa, và với gia tốc không đổi, vận tốc tại $t_k$ là chính xác, như @exr:central-difference-exact chỉ ra. Còn gia tốc thì lấy từ sai phân bậc hai, $a_k \approx (x_{k+1} - 2x_k + x_{k-1})/\Delta t^2$.
 
-Sai số của vị trí ảnh hưởng thế nào đến vận tốc? Giả sử các sai số là ngẫu nhiên, có độ lệch chuẩn $\sigma_x$, và độc lập giữa các mẫu. Hiệu của hai vị trí có sai số $\sqrt2\,\sigma_x$, rồi ta chia nó cho $\Delta t$, nên bước càng ngắn thì sai số càng lớn. Với sai phân tiến,
+Sai số của vị trí kéo theo sai số của vận tốc. Giả sử các sai số là ngẫu nhiên, có độ lệch chuẩn $\sigma_x$, và độc lập giữa các mẫu. Hiệu của hai vị trí có sai số $\sqrt2\,\sigma_x$, rồi ta chia nó cho $\Delta t$, nên bước càng ngắn thì sai số càng lớn. Với sai phân tiến,
 $$ \sigma_v = \frac{\sqrt2\,\sigma_x}{\Delta t}. $$ {#eq:derivative-noise}
 Lấy một video 240 khung hình mỗi giây, trong đó bạn xác định vị trí quả bóng chính xác đến \qty{1}{mm}. Các khung hình kề nhau cho vận tốc có sai số $\sqrt2 \times \qty{1}{mm} \times \qty{240}{s^-1} = \qty{0.34}{m/s}$, tức là lớn so với tốc độ của quả bóng, \qty{3}{m/s}. Nếu lấy các bước 10 khung hình, sai số giảm còn \qty{0.034}{m/s}. Sai phân bậc hai còn tệ hơn, vì nó chia cho $\Delta t$ hai lần. Sai số của nó là $\sqrt6\,\sigma_x/\Delta t^2$, tức $\qty{141}{m/s^2}$ với các khung hình kề nhau và $\qty{1.4}{m/s^2}$ với các bước 10 khung hình.
 
@@ -46,21 +46,21 @@ Quy tắc hình thang. Các mẫu của $a$ (các điểm) được nối bằng
 
 ## Độ lệch không và sự trôi {#sec:offset-and-drift}
 
-Đặt điện thoại lên một mặt bàn nghiêng 0,3 độ. Nó nằm yên, nhưng trục nằm ngang của nó đọc $g \sin 0{,}3^\circ = \qty{0.05}{m/s^2}$. Vậy cảm biến đọc $a + \delta a$ thay cho $a$, với cùng một [độ lệch không]{.idx} nhỏ $\delta a$ ở mọi mẫu. Lấy tích phân thì độ lệch này thành ra bao nhiêu? Nó là hằng số, nên các tích phân ở @sec:constant-acceleration dùng được cho nó. Sau thời gian $t$, vận tốc sai một lượng $\delta a\,t$ còn vị trí sai một lượng
+Đặt điện thoại lên một mặt bàn nghiêng 0,3 độ. Nó nằm yên, nhưng trục nằm ngang của nó lại chỉ $g \sin 0{,}3^\circ = \qty{0.05}{m/s^2}$. Vậy cảm biến cho $a + \delta a$ thay cho $a$, với cùng một [độ lệch không]{.idx} nhỏ $\delta a$ ở mọi mẫu. Độ lệch này là hằng số, nên các tích phân ở @sec:constant-acceleration dùng được cho nó. Sau thời gian $t$, vận tốc sai một lượng $\delta a\,t$ còn vị trí sai một lượng
 $$ \delta x = \tfrac12\,\delta a\,t^2. $$ {#eq:drift}
 Sai số tăng theo bình phương thời gian, và hiện tượng này gọi là **sự trôi**. @ex:drift-ten-seconds tính bằng số cho chiếc điện thoại nằm nghiêng. Sai số \qty{2.6}{m} sau \qty{10}{s} tăng lên \qty{92}{m} sau một phút. @fig:offset-drift vẽ sai số ứng với ba độ lệch.
 
 ::: example ex:drift-ten-seconds (Sự trôi của một điện thoại nằm nghiêng)
 Một điện thoại nằm trên một mặt bàn nghiêng 0,3 độ. Bạn tích phân hai lần bản ghi của trục nằm ngang của nó trong \qty{10}{s}, và điện thoại không chuyển động. Tích phân cho vận tốc và vị trí bằng bao nhiêu? Độ nghiêng phải nhỏ đến mức nào để sai số của vị trí dưới \qty{1}{cm} sau \qty{10}{s}?
 
-Trục này đọc độ lệch không $\delta a = g \sin 0{,}3^\circ = \const{g} \times 0{,}00524 = \qty{0.051}{m/s^2}$. Sau \qty{10}{s}, vận tốc sai $\delta a\,t = \qty{0.51}{m/s}$, và @eq:drift cho $\delta x = \tfrac12 \times \qty{0.051}{m/s^2} \times (\qty{10}{s})^2 = \qty{2.6}{m}$. Muốn $\delta x < \qty{0.01}{m}$ thì theo @eq:drift phải có $\delta a < 2\,\delta x / t^2 = \qty{2e-4}{m/s^2}$. Đó là độ nghiêng $\delta a / g = 2 \times 10^{-5}$ rad, khoảng 0,001 độ. Không mặt bàn nào phẳng đến vậy, nên bạn phải đo độ lệch không rồi trừ nó đi.
+Trục này cho độ lệch không $\delta a = g \sin 0{,}3^\circ = \const{g} \times 0{,}00524 = \qty{0.051}{m/s^2}$. Sau \qty{10}{s}, vận tốc sai $\delta a\,t = \qty{0.51}{m/s}$, và @eq:drift cho $\delta x = \tfrac12 \times \qty{0.051}{m/s^2} \times (\qty{10}{s})^2 = \qty{2.6}{m}$. Muốn $\delta x < \qty{0.01}{m}$ thì theo @eq:drift phải có $\delta a < 2\,\delta x / t^2 = \qty{2e-4}{m/s^2}$. Đó là độ nghiêng $\delta a / g = 2 \times 10^{-5}$ rad, khoảng 0,001 độ. Không mặt bàn nào phẳng đến vậy, nên bạn phải đo độ lệch không rồi trừ nó đi.
 :::
 
 ::: figure fig:offset-drift {fig=m1-01-offset-drift interactive=offset-drift width=0.8}
 Sai số của vị trí từ một bản ghi được tích phân hai lần, với độ lệch không đổi 0,01; 0,05 và $\qty{0.10}{m/s^2}$ và không có sai số nào khác. Mỗi đường cong là một parabol $\tfrac12\,\delta a\,t^2$. Trong phiên bản động, bạn đặt độ lệch và nhiễu, rồi quan sát quỹ đạo tích phân rời xa quỹ đạo thật.
 :::
 
-Vậy điện thoại không thể chỉ dựa vào gia tốc kế mà tự định vị được lâu. Làm thế nào để chống lại sự trôi? Có ba cách thường dùng. Thứ nhất, đo độ lệch khi điện thoại nằm yên trước chuyển động, rồi trừ nó khỏi mỗi mẫu. Thứ hai, dùng những thời điểm bạn biết vật đứng yên, chẳng hạn khi thang máy dừng ở một tầng. Tại đó bạn đặt vận tốc bằng không, và sự trôi lại bắt đầu từ không. Thứ ba, so sánh với một cảm biến thứ hai không bị trôi, như [khí áp kế]{.idx} hay máy thu vệ tinh.
+Vậy điện thoại không thể chỉ dựa vào gia tốc kế mà tự định vị được lâu. Có ba cách thường dùng để khắc phục sự trôi. Thứ nhất, đo độ lệch khi điện thoại nằm yên trước chuyển động, rồi trừ nó khỏi mỗi mẫu. Thứ hai, dùng những thời điểm bạn biết vật đứng yên, chẳng hạn khi thang máy dừng ở một tầng. Tại đó bạn đặt vận tốc bằng không, và sự trôi lại bắt đầu từ không. Thứ ba, so sánh với một cảm biến thứ hai không bị trôi, như [khí áp kế]{.idx} hay máy thu vệ tinh.
 
 ## Cảm biến thứ hai: khí áp kế {#sec:barometer}
 

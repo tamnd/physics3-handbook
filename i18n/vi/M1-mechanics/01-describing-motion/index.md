@@ -1,7 +1,7 @@
 ---
 title: Mô tả chuyển động
 source: content/M1-mechanics/01-describing-motion/index.md
-source_hash: "ce577858"
+source_hash: "2d160338"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Một quả bóng rơi từ trạng thái nghỉ, và một đèn chớp lóe s�
 
 Bạn làm rơi điện thoại từ mặt bàn, và khoảng nửa giây sau nó chạm sàn. Trong nửa giây ấy, ở mỗi thời điểm điện thoại ở đâu và rơi nhanh đến mức nào? Mắt ta quá chậm để trả lời. Một máy ảnh và một đèn chớp thì trả lời được một phần. Trên @fig:opening-strobe, cứ \qty{0.05}{s} đèn lại chớp một lần, và mỗi lần chớp ghi lại một vị trí của quả bóng tại một thời điểm. Còn giữa hai lần chớp thì hình không cho ta biết gì.
 
-Hãy nhìn khoảng cách giữa các ảnh liên tiếp: \qty{1.2}{cm}, \qty{3.7}{cm}, \qty{6.1}{cm}, \qty{8.6}{cm}, và cứ thế. Vậy là sau mỗi lần chớp, quả bóng lại đi được một đoạn dài hơn đoạn trước. Có thể bạn đã đoán được điều đó. Nhưng các khoảng cách này còn tăng rất đều: khoảng sau dài hơn khoảng trước \qty{2.4}{cm} hoặc \qty{2.5}{cm}, tức \qty{2.45}{cm} nếu giữ thêm một chữ số. Vì sao lần nào cũng tăng thêm chừng ấy? Vì giữa hai lần chớp, quả bóng luôn nhanh thêm một lượng như nhau, và chương này sẽ chỉ ra điều đó. Muốn nói bằng con số, ta cần biết vị trí, vận tốc và gia tốc của quả bóng. Ta cũng cần công cụ toán học nối ba đại lượng ấy với nhau, đó là đạo hàm và tích phân.
+Hãy nhìn khoảng cách giữa các ảnh liên tiếp: \qty{1.2}{cm}, \qty{3.7}{cm}, \qty{6.1}{cm}, \qty{8.6}{cm}, và cứ thế. Vậy là sau mỗi lần chớp, quả bóng lại đi được một đoạn dài hơn đoạn trước. Có thể bạn đã đoán được điều đó. Nhưng các khoảng cách này còn tăng rất đều: khoảng sau dài hơn khoảng trước \qty{2.4}{cm} hoặc \qty{2.5}{cm}, tức \qty{2.45}{cm} nếu giữ thêm một chữ số. Lần nào cũng tăng thêm chừng ấy, vì giữa hai lần chớp, quả bóng luôn nhanh thêm một lượng như nhau. Chương này sẽ chỉ ra điều đó. Muốn nói bằng con số, ta cần biết vị trí, vận tốc và gia tốc của quả bóng. Ta cũng cần công cụ toán học nối ba đại lượng ấy với nhau, đó là đạo hàm và tích phân.
 
-Ta bắt đầu từ số liệu của những chuyển động thật: thời gian chạy từng đoạn của một vận động viên chạy ngắn, các ảnh chớp của một quả bóng rơi, các mẫu đo của cảm biến trong điện thoại. Từ một danh sách vị trí và thời điểm, bạn tính được vận tốc và gia tốc. Sau đó ta đi ngược lại, từ gia tốc tìm ra chuyển động, và nhờ cách này điện thoại theo dõi được một chuyến đi thang máy. Cuối chương, bạn dùng điện thoại của mình để đo gia tốc của một quả bóng rơi, rồi nêu kết quả kèm độ bất định.
+Ta bắt đầu từ số liệu của những chuyển động thật: thời gian chạy từng đoạn của một vận động viên chạy cự li ngắn, các ảnh chớp của một quả bóng rơi, các mẫu đo của cảm biến trong điện thoại. Từ một danh sách vị trí và thời điểm, bạn tính được vận tốc và gia tốc. Sau đó ta đi ngược lại, từ gia tốc tìm ra chuyển động, và nhờ cách này điện thoại theo dõi được một chuyến đi thang máy. Cuối chương, bạn dùng điện thoại của mình để đo gia tốc của một quả bóng rơi, rồi nêu kết quả kèm độ bất định.
 
 ## Mục tiêu
 

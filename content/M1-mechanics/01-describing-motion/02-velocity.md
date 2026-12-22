@@ -2,7 +2,7 @@
 title: Velocity
 ---
 
-Bolt took \qty{1.88}{s} for the first \qty{10}{m} of his race, but only \qty{0.81}{s} for the \qty{10}{m} from \qty{60}{m} to \qty{70}{m}. So he moved faster in the second interval. How fast? To answer, we compare a displacement with the time that it takes. Over an interval of time the data give the answer. At one instant we need a new idea.
+Bolt took \qty{1.88}{s} for the first \qty{10}{m} of his race, but only \qty{0.81}{s} for the \qty{10}{m} from \qty{60}{m} to \qty{70}{m}. So he moved faster in the second interval. To say how fast, we compare a displacement with the time that it takes. Over an interval of time the data are enough, but at one instant we need a new idea.
 
 ## Average velocity {#sec:average-velocity}
 
@@ -34,7 +34,7 @@ From \qty{60}{m} to \qty{70}{m}, $\Delta t = \qty{7.10}{s} - \qty{6.29}{s} = \qt
 Each time is uncertain by \qty{0.02}{s}. In the difference of two times the two errors add as independent errors, to $\sqrt{0.02^2 + 0.02^2}\ \mathrm{s} = \qty{0.028}{s}$. That is 3.5 percent of \qty{0.81}{s}, so $\bar v$ is uncertain by 3.5 percent too: $\bar v = 12.3 \pm 0.4\ \mathrm{m/s}$. The reaction time is known to the millisecond, so the first interval has only the error of one time: $\bar v = 5.77 \pm 0.07\ \mathrm{m/s}$.
 :::
 
-@fig:bolt-velocity shows the average velocity over each \qty{10}{m} of the race. Could one number describe the whole race? From the gun to the line, Bolt's average velocity was $\qty{100}{m} / \qty{9.58}{s} = \qty{10.4}{m/s}$. But no \qty{10}{m} interval had this velocity: the average hides a slow start and a fast middle. In the last \qty{40}{m} the values do not change within their error bars.
+@fig:bolt-velocity shows the average velocity over each \qty{10}{m} of the race. One number for the whole race hides most of this. From the gun to the line, Bolt's average velocity was $\qty{100}{m} / \qty{9.58}{s} = \qty{10.4}{m/s}$. But no \qty{10}{m} interval had this velocity: the average hides a slow start and a fast middle. In the last \qty{40}{m} the values do not change within their error bars.
 
 ::: figure fig:bolt-velocity {fig=m1-01-bolt-velocity width=0.85}
 Bolt's average velocity over each \qty{10}{m} of the race, from the data of @fig:bolt-positions. Each bar spans the time of one interval, counted from the start of his motion. The error bars come from the uncertainty of \qty{0.02}{s} on each time. The fastest interval is from \qty{60}{m} to \qty{70}{m}, at \qty{12.3}{m/s}.

@@ -26,7 +26,7 @@ Its SI unit is $\mathrm{m/s^2}$.
 
 So the acceleration is the slope of the tangent to the $v$-$t$ graph, and it is the second derivative of the position. For the falling ball $v = g t$, which gives $a = g = \qty{9.81}{m/s^2}$ at each instant. Its acceleration is constant.
 
-Can you see an acceleration in a list of positions? Look again at the gaps in @fig:opening-strobe. Let $d_{n-1}$, $d_n$ and $d_{n+1}$ be three neighbouring positions, a time step $\Delta t$ apart. The two gaps are $d_n - d_{n-1}$ and $d_{n+1} - d_n$. Divide each gap by $\Delta t$, and you have two average velocities. Divide the change of these velocities by $\Delta t$ again, and you have an average acceleration:
+A list of positions already contains the acceleration. Look again at the gaps in @fig:opening-strobe. Let $d_{n-1}$, $d_n$ and $d_{n+1}$ be three neighbouring positions, a time step $\Delta t$ apart. The two gaps are $d_n - d_{n-1}$ and $d_{n+1} - d_n$. Divide each gap by $\Delta t$, and you have two average velocities. Divide the change of these velocities by $\Delta t$ again, and you have an average acceleration:
 $$ a \approx \frac{(d_{n+1} - d_n) - (d_n - d_{n-1})}{\Delta t^2} = \frac{d_{n+1} - 2 d_n + d_{n-1}}{\Delta t^2}. $$ {#eq:second-difference}
 For the rule $d = \tfrac12 g t^2$ this [second difference]{.idx} is exactly $g$, for each $n$ and each $\Delta t$ (@chk:acceleration asks you to show it). So each gap is longer than the gap before it by $g\,\Delta t^2 = \const{g} \times (\qty{0.05}{s})^2 = \qty{2.45}{cm}$, the regular step that we saw at the start of the chapter. When the gaps grow by equal steps, the acceleration is constant.
 
@@ -52,7 +52,7 @@ Motion maps of four motions with constant acceleration along $x$. The dots are t
 The same four motions as $v$-$t$ graphs. The speed is the distance of the line from the $t$ axis. It grows when $v$ and $a$ have the same sign, and it falls when they have opposite signs.
 :::
 
-Now we can answer the question of the ball that you throw straight up. With the $y$ axis up, it has $v > 0$ on the way up and $v < 0$ on the way down. At the top $v = 0$ for an instant, and you may think that the acceleration is zero there too. But a moment before the top the velocity was positive, and a moment after it is negative. So the velocity changes at the top, and the acceleration is not zero. Which way does it point? On the way up the ball slows down, so $a$ and $v$ have opposite signs, and $a < 0$. On the way down it speeds up with $v < 0$, so again $a < 0$. In @sec:free-fall you will see that $a = -g$ at each point of the flight, the top too. A velocity of zero does not mean an acceleration of zero.
+Now we can answer the question of the ball that you throw straight up. With the $y$ axis up, it has $v > 0$ on the way up and $v < 0$ on the way down. At the top $v = 0$ for an instant, and you may think that the acceleration is zero there too. But a moment before the top the velocity was positive, and a moment after it is negative. So the velocity changes at the top, and the acceleration is not zero. Its direction follows from the rule of the signs. On the way up the ball slows down, so $a$ and $v$ have opposite signs, and $a < 0$. On the way down it speeds up with $v < 0$, so again $a < 0$. In @sec:free-fall you will see that $a = -g$ at each point of the flight, the top too. A velocity of zero does not mean an acceleration of zero.
 
 ## Three graphs of one motion {#sec:three-graphs}
 

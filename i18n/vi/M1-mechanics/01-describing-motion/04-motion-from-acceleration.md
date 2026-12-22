@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ gia tốc
 source: content/M1-mechanics/01-describing-motion/04-motion-from-acceleration.md
-source_hash: "f5ff6890"
+source_hash: "14462457"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cảm biến của điện thoại đo gia tốc, nhưng điều bạn muốn bi
 
 ## Vận tốc từ gia tốc {#sec:velocity-from-acceleration}
 
-Giả sử bạn biết gia tốc tại mọi thời điểm. Vận tốc thay đổi bao nhiêu? Trong một khoảng thời gian ngắn $\Delta t$, gia tốc gần như chưa kịp thay đổi, nên vận tốc thay đổi khoảng $a\,\Delta t$. Hãy chia khoảng từ $0$ đến $t$ thành $N$ bước như thế, mỗi bước dài $\Delta t = t/N$, rồi cộng độ biến thiên của tất cả các bước. Tổng $\sum_k a(t_k)\,\Delta t$ là một tổng Riemann, và khi $N$ tăng, nó tiến tới một tích phân (math3:N1, Chương 10):
+Giả sử bạn biết gia tốc tại mọi thời điểm và muốn tìm độ biến thiên của vận tốc. Trong một khoảng thời gian ngắn $\Delta t$, gia tốc gần như chưa kịp thay đổi, nên vận tốc thay đổi khoảng $a\,\Delta t$. Hãy chia khoảng từ $0$ đến $t$ thành $N$ bước như thế, mỗi bước dài $\Delta t = t/N$, rồi cộng độ biến thiên của tất cả các bước. Tổng $\sum_k a(t_k)\,\Delta t$ là một tổng Riemann, và khi $N$ tăng, nó tiến tới một tích phân (math3:N1, Chương 10):
 $$ v(t) = v(0) + \int_0^t a(t')\,\mathrm{d}t'. $$ {#eq:velocity-from-acceleration}
 Dấu phẩy trên $t'$ đánh dấu biến lấy tích phân, để nó không lẫn với cận trên $t$. Định lí cơ bản của giải tích (math3:N1, Chương 11) nói rằng đạo hàm của vế phải là $a(t)$, nên công thức này làm ngược lại @eq:acceleration. Đơn vị khớp nhau: $\mathrm{m/s^2}$ nhân $\mathrm{s}$ là $\mathrm{m/s}$.
 
@@ -66,7 +66,7 @@ Vận tốc của ô tô ở @ex:braking. Hình chữ nhật là quãng đườn
 
 ## Gia tốc thay đổi {#sec:changing-acceleration}
 
-Nếu gia tốc lúc nào cũng thay đổi thì sao? Ba phương trình trên không dùng được nữa, nhưng hai tích phân thì vẫn đúng, với mọi $a(t)$. Hãy xét một điện thoại nằm trên một cái bàn rung qua rung lại. Gia tốc của nó là $a(t) = a_0 \cos \omega t$, với $a_0 = \qty{2.0}{m/s^2}$ và $\omega = 2\pi\ \mathrm{rad/s}$, tức mỗi giây một lần rung. Điện thoại bắt đầu từ trạng thái nghỉ tại $x = 0$. Khi đó
+Khi gia tốc thay đổi liên tục, ba phương trình trên không dùng được nữa. Nhưng hai tích phân thì vẫn đúng, với mọi $a(t)$. Hãy xét một điện thoại nằm trên một cái bàn rung qua rung lại. Gia tốc của nó là $a(t) = a_0 \cos \omega t$, với $a_0 = \qty{2.0}{m/s^2}$ và $\omega = 2\pi\ \mathrm{rad/s}$, tức mỗi giây một lần rung. Điện thoại bắt đầu từ trạng thái nghỉ tại $x = 0$. Khi đó
 $$ v(t) = \int_0^t a_0 \cos \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega} \sin \omega t, \qquad x(t) = \int_0^t \frac{a_0}{\omega} \sin \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega^2} \left( 1 - \cos \omega t \right). $$
 Vậy vận tốc dao động trong khoảng $\pm a_0/\omega = \pm 0{,}32\ \mathrm{m/s}$. Vị trí dao động giữa $0$ và $2a_0/\omega^2 = \qty{10.1}{cm}$, nên điện thoại không bao giờ đi xa. @fig:changing-acceleration vẽ cả ba đồ thị. Kiểm tra đơn vị: $a_0/\omega$ có đơn vị $(\mathrm{m/s^2})/(\mathrm{1/s}) = \mathrm{m/s}$.
 

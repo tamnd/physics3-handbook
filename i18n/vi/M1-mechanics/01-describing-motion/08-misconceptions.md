@@ -1,7 +1,7 @@
 ---
 title: Những sai lầm thường gặp
 source: content/M1-mechanics/01-describing-motion/08-misconceptions.md
-source_hash: "fba49beb"
+source_hash: "5612a0df"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Vận tốc cho biết vật đi về đâu, còn gia tốc cho biết vận t�
 :::
 
 ::: misconception mis:zero-at-the-top (Ở điểm cao nhất, quả bóng không có gia tốc)
-Ở điểm cao nhất, vận tốc bằng không trong một khoảnh khắc, nhưng nó đang thay đổi: trước điểm đó nó dương, sau điểm đó nó âm. Vận tốc thay đổi thì phải có gia tốc. Giả sử ở đó gia tốc bằng không và cứ giữ bằng không thì sao? Khi ấy vận tốc cũng giữ nguyên bằng không, và quả bóng sẽ treo lơ lửng trong không khí. Ở @sec:falls-and-throws, gia tốc bằng $-g$ tại mọi điểm trên đường bay, kể cả điểm cao nhất. Phép thử: trên đồ thị $v$-$t$ của @fig:ball-up-down-graphs, hệ số góc ở điểm cao nhất bằng hệ số góc ở mọi chỗ khác.
+Ở điểm cao nhất, vận tốc bằng không trong một khoảnh khắc, nhưng nó đang thay đổi: trước điểm đó nó dương, sau điểm đó nó âm. Vận tốc thay đổi thì phải có gia tốc. Nếu ở đó gia tốc bằng không và cứ giữ bằng không, thì vận tốc cũng giữ nguyên bằng không, và quả bóng sẽ treo lơ lửng trong không khí. Ở @sec:falls-and-throws, gia tốc bằng $-g$ tại mọi điểm trên đường bay, kể cả điểm cao nhất. Phép thử: trên đồ thị $v$-$t$ của @fig:ball-up-down-graphs, hệ số góc ở điểm cao nhất bằng hệ số góc ở mọi chỗ khác.
 :::
 
 ::: misconception mis:negative-means-slowing (Gia tốc âm nghĩa là vật chậm lại)
@@ -44,6 +44,6 @@ Xe A chạy đều \qty{10}{m/s} và đi trước \qty{75}{m} khi xe B bắt đ�
 Khi không có không khí, mọi vật rơi với cùng một gia tốc $g$, như ở @sec:model-of-free-fall. Một viên bi thép và một viên bi thủy tinh cùng cỡ, thả cùng lúc từ độ cao \qty{1}{m}, chạm đất cách nhau không quá một mili giây. Khi có không khí, lực cản làm chậm những vật có diện tích lớn mà khối lượng nhỏ, như tờ giấy ở @sec:where-air-matters. Hình dạng cũng quan trọng như khối lượng: hai tờ giấy giống hệt nhau, một tờ để phẳng, một tờ vo tròn, có cùng khối lượng, nhưng tờ vo tròn rơi nhanh hơn nhiều. Phép thử: thả một tờ giấy phẳng và một tờ giấy vo tròn cạnh nhau.
 :::
 
-::: misconception mis:sensor-reads-acceleration (Gia tốc kế của điện thoại đọc gia tốc)
-Điện thoại nằm yên trên bàn đọc $\qty{9.8}{m/s^2}$, còn điện thoại đang rơi tự do thì đọc không. Nếu cảm biến đọc gia tốc thì phải ngược lại mới đúng. Thật ra nó đo lực đẩy lên điện thoại từ mọi thứ trừ trọng lực, chia cho khối lượng. Muốn có gia tốc của sàn thang máy, bạn trừ đi số đọc khi đứng yên, như ở @lab:lift-height. Chương 4 giải thích điều này bằng phản lực pháp tuyến.
+::: misconception mis:sensor-reads-acceleration (Gia tốc kế của điện thoại đo gia tốc)
+Điện thoại nằm yên trên bàn chỉ $\qty{9.8}{m/s^2}$, còn điện thoại đang rơi tự do thì chỉ số không. Nếu cảm biến đo gia tốc thì phải ngược lại mới đúng. Thật ra nó đo lực đẩy lên điện thoại từ mọi thứ trừ trọng lực, chia cho khối lượng. Muốn có gia tốc của sàn thang máy, bạn trừ đi số đọc khi đứng yên, như ở @lab:lift-height. Chương 4 giải thích điều này bằng phản lực pháp tuyến.
 :::
