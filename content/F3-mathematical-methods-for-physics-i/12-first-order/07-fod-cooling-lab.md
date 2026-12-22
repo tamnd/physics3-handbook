@@ -2,7 +2,7 @@
 title: "Lab: a cooling mug"
 ---
 
-This lab measures the time constant of a real mug with a kitchen thermometer and tests Newton's law of cooling on it with the log plot of @sec:fod-limits. A law that holds gives one straight line; the lab fits the start and the end of the run separately and asks whether they agree.
+Now measure a real mug. With a kitchen thermometer and the log plot of @sec:fod-limits you find its time constant, and you test Newton's law of cooling at the same time. If the law holds, all the readings lie on one straight line. So you fit the start and the end of the run separately, and see whether the two slopes agree.
 
 ::: lab lab:fod-cooling-mug (A cooling mug) {kind=home kit=kitchen}
 *Goal.* Record the temperature of a mug of hot water each minute for 40 minutes, fit $\ln(T - T_\mathrm{a})$ against the time, and find the time constant with its uncertainty from the first 10 minutes and from the last 20.
@@ -26,7 +26,7 @@ Hot water scalds. Use a mug on a stable table, start below \qty{80}{°C}, and ke
 
 ## The analysis
 
-*Simulated readings.* The readings below are simulated readings, not a measurement. They were computed from the open cup of @eq:fod-evaporation with $\tau = \qty{40}{min}$, a start at \qty{78.0}{°C} and a room at \qty{21.4}{°C}, with a noise of \qty{0.05}{°C} added and each reading rounded to \qty{0.1}{°C}. The two readings of the room are \qty{21.3}{°C} and \qty{21.5}{°C}, so $T_\mathrm{a} = \qty{21.4}{°C}$ with the uncertainty \qty{0.2}{°C} of step 5. Make your own run and use your own numbers.
+*Simulated readings.* The readings below are simulated readings, not a measurement. We computed them from the open cup of @eq:fod-evaporation with $\tau = \qty{40}{min}$, a start at \qty{78.0}{°C} and a room at \qty{21.4}{°C}. Then we added a noise of \qty{0.05}{°C} and rounded each reading to \qty{0.1}{°C}. The two readings of the room are \qty{21.3}{°C} and \qty{21.5}{°C}, so $T_\mathrm{a} = \qty{21.4}{°C}$ with the uncertainty \qty{0.2}{°C} of step 5. Make your own run and use your own numbers.
 
 The temperature in \unit{°C}, at the minute of the row plus the minute of the column:
 
@@ -40,7 +40,9 @@ The temperature in \unit{°C}, at the minute of the row plus the minute of the c
 
 *The fits.* The line through the minutes 0 to 10 has the slope $-0.04324 \pm 0.00036$ per minute, and the line through the minutes 20 to 40 has $-0.03366 \pm 0.00011$ per minute. The time constant is $-1/B$ for the slope $B$, with the error $\sigma_B/B^2$: \qty{23.13(19)}{min} at the start and \qty{29.71(9)}{min} at the end. The room adds its own error. Fitted again with $T_\mathrm{a}$ at \qty{21.2}{°C} and at \qty{21.6}{°C}, the time constants move by $\pm\qty{0.10}{min}$ at the start and by $\pm\qty{0.33}{min}$ at the end, where the excess is small (@sec:fod-limits). Added in quadrature, $\tau = \qty{23.1(2)}{min}$ from the first 10 minutes and \qty{29.7(3)}{min} from the last 20.
 
-*What the lab shows.* The two time constants differ by \qty{6.6}{min}, 16 times the error of their difference, so these readings do not follow one exponential. One line through all 41 readings gives \qty{27.55}{min}, but its residuals scatter by 0.020, five to seven times the scatter about each short line, and they bow (@fig:fod-lab-fit). The time constant grows as the water cools, the sign of a loss that grows faster than the excess, such as evaporation (@fig:fod-lid). In the model that made these readings the local time constant is \qty{20.0}{min} at \qty{80}{°C} and \qty{29.9}{min} at \qty{40}{°C}, so in these readings the trend is built in. A real mug puts it to the test: if your two time constants agree within their errors, your mug follows Newton's law over the run; if the early one is shorter, put the saucer on and run it again (@exr:fod-two-mugs).
+*What the lab shows.* The two time constants differ by \qty{6.6}{min}, 16 times the error of their difference, so these readings do not follow one exponential. One line through all 41 readings gives \qty{27.55}{min}. But its residuals scatter by 0.020, five to seven times the scatter about each short line, and they bow (@fig:fod-lab-fit). The time constant grows as the water cools. This is the sign of a loss that grows faster than the excess, such as evaporation (@fig:fod-lid).
+
+We built this trend into the readings: in the model that made them the local time constant is \qty{20.0}{min} at \qty{80}{°C} and \qty{29.9}{min} at \qty{40}{°C}. Only your own mug can put it to the test. If your two time constants agree within their errors, your mug follows Newton's law over the run. If the early one is shorter, put the saucer on and run it again (@exr:fod-two-mugs).
 
 ::: figure fig:fod-lab-fit {fig=f3-12-lab-fit width=1}
 The simulated readings of @lab:fod-cooling-mug in a room at \qty{21.4}{°C}. (a) $\ln(T - T_\mathrm{a})$ against the time, with $T$ in \unit{°C} (dots), the least-squares line through the minutes 0 to 10 (dashed, \qty{23.13}{min}) and the line through the minutes 20 to 40 (solid, \qty{29.71}{min}), each drawn over the whole run. (b) The residuals $r$ of one line through all 41 readings: a bow, from 0.055 at the start to $-0.023$ in the middle.

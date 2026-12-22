@@ -30,7 +30,7 @@ title: Solutions
 1. The first and the third, the third for $t \ne 0$; $y^2$ makes the second nonlinear.
 2. $\mu = e^{2t}$, so $(y\,e^{2t})' = 4\,e^{2t}$, $y\,e^{2t} = 2\,e^{2t} + C$, and with $y(0) = 0$, $y = 2(1 - e^{-2t})$.
 3. $RC = (\qty{2.2e4}{Ω})(\qty{4.7e-5}{F}) = \qty{1.034}{s}$.
-4. A jump of $V = Q/C$ would need a jump of the charge, and so an infinite current. The current $(\mathcal{E} - V)/R$ holds no such limit: when the emf jumps, it jumps.
+4. A jump of $V = Q/C$ would need a jump of the charge, and so an infinite current. The current $(\mathcal{E} - V)/R$ has no such limit: when the emf jumps, it jumps too.
 :::
 
 ::: answer chk:fod-drag
@@ -53,9 +53,9 @@ title: Solutions
 :::
 
 ::: solution exr:fod-predict-check
-(a) Each ten minutes multiply the excess by $2/3$. At forty minutes it is $60 \times (2/3)^4 = \qty{11.85}{°C}$, so the mug is at \qty{31.85}{°C}; at sixty minutes $60 \times (2/3)^6 = \qty{5.27}{°C}$, so the mug is at \qty{25.27}{°C}.
+(a) Every ten minutes the excess is multiplied by $2/3$. At forty minutes it is $60 \times (2/3)^4 = \qty{11.85}{°C}$, so the mug is at \qty{31.85}{°C}; at sixty minutes $60 \times (2/3)^6 = \qty{5.27}{°C}$, so the mug is at \qty{25.27}{°C}.
 
-(b) At thirty minutes the excess is $(2/3)^3 = 0.296$ of the \qty{60}{°C} at the start, \qty{17.78}{°C}: the mug is at \qty{37.78}{°C} when the line says \qty{20}{°C}. The line assumes that the first rate holds; the rate falls with the excess.
+(b) At thirty minutes the excess is $(2/3)^3 = 0.296$ of the \qty{60}{°C} at the start, \qty{17.78}{°C}: the mug is at \qty{37.78}{°C} when the line says \qty{20}{°C}. The line assumes that the first rate holds for the whole time, but the rate falls with the excess.
 
 (c) The excess must fall to \qty{5}{°C}, by the factor $1/12$. With the time constant of @ex:fod-coffee, $t = \tau\ln 12 = \qty{24.663}{min} \times 2.484907 = \qty{61.29}{min}$, a little after the hour, as (a) shows.
 :::
@@ -87,7 +87,7 @@ title: Solutions
 
 (b) $\sqrt{h_0} = \qty{0.632456}{m^{1/2}}$, so the tank is empty at $t = 2\sqrt{h_0}/k = \qty{126.49}{s}$. Half the depth, \qty{0.20}{m}, has $\sqrt{h} = \qty{0.447214}{m^{1/2}}$, at $t = 2(0.632456 - 0.447214)/0.010$ in seconds, \qty{37.05}{s}. The upper half drains in \qty{37}{s} and the lower half in \qty{89}{s}, since the flow slows as the depth falls.
 
-(c) For the coffee the rate is in proportion to the excess, and the derivative $-1/\tau$ of the right side is finite. The excess falls by the same factor in each equal time and never reaches zero, and the uniqueness of @sec:fod-rates forbids a solution to meet the room line. For the tank the rate falls only as $\sqrt{h}$, slower than $h$, and the derivative $-k/(2\sqrt{h})$ is unbounded at $h = 0$. The rate stays large enough to empty the tank at a finite time, and uniqueness fails at the empty tank.
+(c) For the coffee the rate is in proportion to the excess, and the derivative $-1/\tau$ of the right side is finite. The excess falls by the same factor in each equal time and never reaches zero, and by the uniqueness of @sec:fod-rates no solution can meet the room line. For the tank the rate falls only as $\sqrt{h}$, slower than $h$, and the derivative $-k/(2\sqrt{h})$ is unbounded at $h = 0$. The rate stays large enough to empty the tank at a finite time, and uniqueness fails at the empty tank.
 :::
 
 ::: answer exr:fod-probe
@@ -111,7 +111,7 @@ title: Solutions
 
 (b) The black coffee falls to $20 + 40 = \qty{60}{°C}$. Then the mix is at $(200 \times 60 + 50 \times 5)/250 = \qty{49.0}{°C}$.
 
-(c) By the rate law, a body loses heat faster the hotter it is. In (b) the coffee stays hot for the ten minutes while the milk waits cold in the fridge. In the units of the heat of one gram per degree, it loses $200 \times 20 = 4000$, against $250 \times 15 = 3750$ for the mix of (a). The drink of (b) has lost more heat, and it is cooler.
+(c) By the rate law, a body loses heat faster the hotter it is. In (b) the coffee stays hot for the ten minutes while the milk waits cold in the fridge. Take the heat that cools one gram by one degree as the unit. Then the coffee loses $200 \times 20 = 4000$, against $250 \times 15 = 3750$ for the mix of (a). The drink of (b) has lost more heat, and it is cooler.
 
 (d) In (a) the mug holds \qty{250}{g} for the ten minutes, and with a longer time constant it loses less than \qty{15}{°C}, so the drink of (a) is warmer still. The milk added late gives the cooler drink, by more than \qty{1}{°C}.
 :::
@@ -139,9 +139,9 @@ Separate as $\mathrm{d}p/p = -(Mg/R)\,\mathrm{d}z/(T_0 - Lz)$. The integral of $
 ::: solution exr:fod-troposphere
 (a) By the hint, $\ln(p/p_0) = (Mg/(RL))\ln\bigl((T_0 - Lz)/T_0\bigr)$, so $p = p_0\,(T/T_0)^{n}$ with $n = Mg/(RL)$. With $M = \qty{0.0289644}{kg/mol}$, $g = \const{g_n}$, $R = \const{R}$ and $L = \qty{0.0065}{K/m}$, $n = 5.2558$.
 
-(b) At \qty{5}{km}, $T = \qty{255.65}{K}$ and $p = \const{atm} \times (255.65/288.15)^{5.2558} = \qty{54020}{Pa}$, 0.05 percent below \qty{54048.3}{Pa}. At \qty{10}{km}, $T = \qty{223.15}{K}$ and $p = \qty{26437}{Pa}$, 0.24 percent below \qty{26499.9}{Pa}. The isothermal model gives \qty{56011}{Pa} and \qty{30962}{Pa}, 3.6 and 16.8 percent too high, since it keeps the warm air of the ground all the way up. The small gap that is left comes from $g$, which falls with height: the standard draws its straight line in the geopotential height $r_0z/(r_0 + z)$, with $r_0 = \qty{6356.766}{km}$, which is \qty{9.984}{km} at \qty{10}{km}, and with that height the formula gives \qty{26500.5}{Pa}.
+(b) At \qty{5}{km}, $T = \qty{255.65}{K}$ and $p = \const{atm} \times (255.65/288.15)^{5.2558} = \qty{54020}{Pa}$, 0.05 percent below \qty{54048.3}{Pa}. At \qty{10}{km}, $T = \qty{223.15}{K}$ and $p = \qty{26437}{Pa}$, 0.24 percent below \qty{26499.9}{Pa}. The isothermal model gives \qty{56011}{Pa} and \qty{30962}{Pa}, 3.6 and 16.8 percent too high, since it keeps the warm air of the ground all the way up. A small gap is left because $g$ falls with height. The standard takes this into account: its straight line is drawn in the geopotential height $r_0z/(r_0 + z)$, with $r_0 = \qty{6356.766}{km}$. At \qty{10}{km} this height is \qty{9.984}{km}, and with it the formula gives \qty{26500.5}{Pa}.
 
-(c) $\ln(p/p_0) = n\ln(1 - Lz/T_0) = n\bigl(-Lz/T_0 - L^2z^2/(2T_0^2) - \dots\bigr)$ by @eq:ser-log. With $n = Mg/(RL)$ the first term is $-Mgz/(RT_0) = -z/H$, and the next ones have the factors $L$, $L^2$ and so on, which vanish as $L \to 0$. So $p \to p_0\,e^{-z/H}$, @eq:fod-barometric.
+(c) $\ln(p/p_0) = n\ln(1 - Lz/T_0) = n\bigl(-Lz/T_0 - L^2z^2/(2T_0^2) - \dots\bigr)$ by @eq:ser-log. With $n = Mg/(RL)$ the first term is $-Mgz/(RT_0) = -z/H$, and the next ones have the factors $L$, $L^2$ and so on. These vanish as $L \to 0$. So $p \to p_0\,e^{-z/H}$, @eq:fod-barometric.
 :::
 
 ::: answer exr:fod-bleeder
@@ -169,7 +169,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 
 (b) $\omega\tau = (2\pi/\qty{24}{h})(\qty{6.0}{h}) = \pi/2 = 1.5708$. Then $r = 1/\sqrt{1 + 2.4674} = 0.5370$ and $\varphi = \arctan 1.5708 = \qty{1.0039}{rad}$, a delay of $\varphi/\omega = \qty{3.835}{h}$. The inside swings by $6 \times 0.5370 = \qty{3.222}{°C}$ about \qty{28}{°C}, from \qty{24.78}{°C} to \qty{31.22}{°C}, and is warmest at \qty{18.83}{h}, near ten to seven in the evening.
 
-(c) Each solution is the steady one plus $C\,e^{-t/\tau}$, a solution of the homogeneous equation. After two days, eight time constants, $e^{-8} = 3.4 \times 10^{-4}$ of it is left: the house forgets the temperature at which it started.
+(c) Each solution is the steady one plus $C\,e^{-t/\tau}$, a solution of the homogeneous equation. After two days, eight time constants, $e^{-8} = 3.4 \times 10^{-4}$ of it is left. The house has forgotten the temperature at which it started.
 :::
 
 ::: answer exr:fod-square
@@ -179,7 +179,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 ::: solution exr:fod-square
 (a) In the second with the battery, @eq:fod-rc-solution gives $V_\mathrm{hi} = \mathcal{E} + (V_\mathrm{lo} - \mathcal{E})\,e^{-1}$; in the second without it, $V_\mathrm{lo} = V_\mathrm{hi}\,e^{-1}$. Put the second into the first: $V_\mathrm{hi}(1 - e^{-2}) = \mathcal{E}(1 - e^{-1})$, so $V_\mathrm{hi} = \mathcal{E}/(1 + e^{-1}) = \qty{9.0}{V}/1.367879 = \qty{6.580}{V}$, and $V_\mathrm{lo} = 0.367879\,V_\mathrm{hi} = \qty{2.420}{V}$.
 
-(b) $(V_\mathrm{hi} + V_\mathrm{lo})/2 = \mathcal{E}(1 + e^{-1})/\bigl(2(1 + e^{-1})\bigr) = \mathcal{E}/2 = \qty{4.500}{V}$: the capacitor sees the battery half of the time. The swing is $\qty{4.159}{V}$.
+(b) $(V_\mathrm{hi} + V_\mathrm{lo})/2 = \mathcal{E}(1 + e^{-1})/\bigl(2(1 + e^{-1})\bigr) = \mathcal{E}/2 = \qty{4.500}{V}$: the battery is in the loop half of the time. The swing is $\qty{4.159}{V}$.
 
 (c) The first peak, at \qty{1}{s}, is $\mathcal{E}(1 - e^{-1}) = \qty{5.689}{V}$, \qty{0.890}{V} short of $V_\mathrm{hi}$. Each period of two seconds multiplies the gap by $e^{-2} = 0.1353$: the peaks at 3, 5 and \qty{7}{s} are short by \qty{0.121}{V}, \qty{0.016}{V} and \qty{0.0022}{V}. From the fourth peak on, at \qty{7}{s}, they are within \qty{0.01}{V}.
 :::
@@ -193,7 +193,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 
 (b) $\tau = v_\mathrm{t}/g = \qty{1.235e-3}{s}$. The droplet reaches its terminal speed within a few milliseconds, and it moves at $v_\mathrm{t}$ for all of its fall.
 
-(c) $\qty{100}{m}/(\qty{1.211e-2}{m/s}) = \qty{8257}{s} = \qty{2.29}{h}$. A gentle rising air current of a centimetre per second keeps the fog up.
+(c) $\qty{100}{m}/(\qty{1.211e-2}{m/s}) = \qty{8257}{s} = \qty{2.29}{h}$. An air current that rises gently, by a centimetre per second, is enough to keep the fog up.
 
 (d) $(\qty{1.2}{kg/m^3})(\qty{1.211e-2}{m/s})(\qty{2.0e-5}{m})/(\qty{1.8e-5}{Pa.s}) = 0.016$, far below 1, so the linear law holds.
 :::
@@ -207,7 +207,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 
 (b) The derivative of $\coth x$ is $1 - \coth^2 x$, so $\mathrm{d}v/\mathrm{d}t = v_\mathrm{t}(g/v_\mathrm{t})(1 - \coth^2) = g(1 - v^2/v_\mathrm{t}^2)$, the equation; and $\coth > 1$ gives $v > v_\mathrm{t}$. At the start $\coth x_0 = 55/5.0 = 11$, so $x_0 = \operatorname{artanh}(1/11) = 0.09116$. At \qty{6.0}{m/s}, $\coth x = 1.2$ and $x = \operatorname{artanh}(1/1.2) = 1.19895$. The time is $(v_\mathrm{t}/g)(x - x_0) = (\qty{0.5097}{s})(1.10779) = \qty{0.565}{s}$.
 
-(c) Right after the opening, $\mathrm{d}v/\mathrm{d}t = g(1 - 11^2) = -120\,g = \qty{-1177}{m/s^2}$. The straps would pull with 120 times the weight of the skydiver. A canopy that opens at once is a model that fails: a real one must open over a time much longer than $v_\mathrm{t}/g = \qty{0.51}{s}$, so that the drag grows while the speed falls.
+(c) Right after the opening, $\mathrm{d}v/\mathrm{d}t = g(1 - 11^2) = -120\,g = \qty{-1177}{m/s^2}$. The straps would pull with 120 times the weight of the skydiver. So the model of a canopy that opens at once fails. A real one must open over a time much longer than $v_\mathrm{t}/g = \qty{0.51}{s}$, so that the drag grows while the speed falls.
 :::
 
 ::: answer exr:fod-euler-hand
@@ -217,7 +217,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 ::: solution exr:fod-euler-hand
 The slope is $f(v) = g(1 - v^2/v_\mathrm{t}^2)$. From $v_0 = 0$: $f = \const{g}$, $v_1 = \qty{0.4905}{m/s}$. Then $f = g(1 - 0.16708) = \qty{8.1710}{m/s^2}$ and $v_2 = 0.4905 + 0.4085 = \qty{0.8990}{m/s}$. Then $f = g(1 - 0.56131) = \qty{4.3035}{m/s^2}$ and $v_3 = 0.8990 + 0.2152 = \qty{1.1142}{m/s}$. @eq:fod-tanh gives \qty{0.4649}{m/s}, \qty{0.8084}{m/s} and \qty{1.0098}{m/s} at 0.05, 0.10 and \qty{0.15}{s}, so the chain is high by 0.026, 0.091 and \qty{0.104}{m/s}.
 
-The speed curve bends down: its slope $f$ falls as $v$ grows. A step that keeps the slope of its start climbs too steeply and lands above the curve. The coffee curve bends up: its slope is negative and rises toward zero, so a step with the slope of its start falls too steeply and lands below. In both cases each step lies along the tangent at its start. With $h = \qty{0.05}{s}$, $h/(v_\mathrm{t}/g) = 0.41$, a large step, and the error is large.
+The speed curve bends down: its slope $f$ falls as $v$ grows. A step that keeps the slope of its start climbs too steeply and lands above the curve. The coffee curve bends up: its slope is negative and rises toward zero, so a step with the slope of its start falls too steeply and lands below. In both cases each step lies along the tangent at its start. The step $h = \qty{0.05}{s}$ is large, with $h/(v_\mathrm{t}/g) = 0.41$, and so is the error.
 :::
 
 ::: answer exr:fod-heun-order
@@ -251,7 +251,7 @@ Write $k_1$, the trial value $y_n + hk_1$ at the end of the step and $k_2$, each
 
 (c) $1 - \qty{60}{s}/\qty{7.5}{s} = -7$. After ten steps an error has grown by $7^{10} = 2.8 \times 10^8$, and the chain is nonsense.
 
-(d) The fastest time constant in the problem, the \qty{7.5}{s} of the probe, sets the step for the whole chain, although the coffee changes over half an hour. Equations whose time constants lie far apart are called stiff, and they need methods made for them.
+(d) The fastest time constant in the problem, the \qty{7.5}{s} of the probe, sets the step for the whole chain, although the coffee changes over half an hour. Such equations, with time constants that lie far apart, are called stiff, and they need methods made for them.
 :::
 
 
@@ -270,7 +270,7 @@ Write the equation as $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\De
 
 (c) $t_n - t_{n-1} = 4\tau_0\,2^{(n-1)/4}(2^{1/4} - 1)$, so each is $2^{1/4} = 1.189$ times the one before: $15.14 \times 1.189 = 18.00$ and $18.00 \times 1.189 = 21.41$.
 
-(d) Free convection: $60 \times 1.75^{-4} = \qty{6.40}{°C}$. Newton: $60\,e^{-3} = \qty{2.99}{°C}$. Both start with the same rate, but the local time constant of free convection, $\tau_0(\Delta_0/\Delta)^{1/4}$, is longer than $\tau_0$ once $\Delta < \Delta_0$, so its rate of loss is the smaller at every excess below the start, and its excess stays above that of Newton's law.
+(d) Free convection: $60 \times 1.75^{-4} = \qty{6.40}{°C}$. Newton: $60\,e^{-3} = \qty{2.99}{°C}$. Both start with the same rate. But the local time constant of free convection, $\tau_0(\Delta_0/\Delta)^{1/4}$, is longer than $\tau_0$ once $\Delta < \Delta_0$. So at every excess below the first one it loses heat more slowly, and its excess stays above that of Newton's law.
 :::
 
 ::: answer exr:fod-two-mugs
@@ -282,9 +282,9 @@ Write the equation as $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\De
 
 (b) Open: $10/\ln(56.5/36.6) = \qty{23.03}{min}$ from 0 to 10 minutes and $10/\ln(18.0/12.9) = \qty{30.02}{min}$ from 30 to 40 minutes.
 
-(c) The time constant of the covered mug is constant, so it follows Newton's law over the run, with $\tau$ near \qty{40}{min}. The open mug starts with a time constant near 0.6 of that and ends with three quarters of it. The lid stops the evaporation and changes little else, so the extra loss of the open mug, largest when it is hot, is evaporation. In these simulated readings that is the model of @sec:fod-limits; with real mugs the same comparison measures it.
+(c) The time constant of the covered mug stays the same, near \qty{40}{min}, so this mug follows Newton's law over the run. The open mug starts with a time constant near 0.6 of that and ends with three quarters of it. The lid stops the evaporation and changes little else, so the extra loss of the open mug, largest when it is hot, is evaporation. In these simulated readings we put it in, with the model of @sec:fod-limits. With two real mugs the same comparison measures it.
 
-(d) Covered: from the readings at 0 and 40 minutes, $\tau = \qty{40}{min}/\ln(56.6/20.8) = \qty{39.96}{min}$, and $T = \qty{50}{°C}$ when $\Delta = \qty{28.6}{°C}$, at $39.96\ln(56.6/28.6) = \qty{27.3}{min}$. Open: the table passes \qty{50}{°C} between \qty{50.7}{°C} at 16 minutes and \qty{49.6}{°C} at 17, at $16 + 0.7/1.1 = \qty{16.6}{min}$. The lid keeps the drink hot more than ten minutes longer.
+(d) Covered: from the readings at 0 and 40 minutes, $\tau = \qty{40}{min}/\ln(56.6/20.8) = \qty{39.96}{min}$, and $T = \qty{50}{°C}$ when $\Delta = \qty{28.6}{°C}$, at $39.96\ln(56.6/28.6) = \qty{27.3}{min}$. Open: the table passes \qty{50}{°C} between \qty{50.7}{°C} at 16 minutes and \qty{49.6}{°C} at 17, at $16 + 0.7/1.1 = \qty{16.6}{min}$. The lid keeps the drink hot for more than ten minutes longer.
 :::
 
 ::: answer exr:fod-room-error
@@ -296,5 +296,5 @@ Write the equation as $\Delta^{-5/4}\,\mathrm{d}\Delta = -\mathrm{d}t/(\tau_0\De
 
 (b) The points at 20 and 40 minutes move down by 0.0395 and 0.0775, so the slope changes by about $(-0.0775 + 0.0395)/20 = -0.0019$ per minute, from $-0.03366$ to $-0.0356$, and $\tau = 1/0.0356 = \qty{28.1}{min}$. A full fit with $T_\mathrm{a} = \qty{22.4}{°C}$ gives \qty{28.04}{min}.
 
-(c) A room read too high pulls the late points down, more as the excess shrinks, so the plot bends down at the end, and the time constant from the end comes out too short. Evaporation bends the plot at the start instead: it makes the early slope steeper and leaves the late points on a line. A room read too low bends the end up.
+(c) A room read too high pulls the late points down, the more so the smaller the excess. So the plot bends down at the end, and the time constant from the end comes out too short. Evaporation bends the plot at the start: it makes the early slope steeper and leaves the late points close to a line. A room read too low bends the end up.
 :::
