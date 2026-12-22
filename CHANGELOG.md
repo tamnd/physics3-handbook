@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F4 chapter 1, "Analytic functions", part 2 (en, vi) (#678): flows in the plane (uniform flow, source, vortex, the cylinder with Bernoulli's pressure, circulation and lift), conformal maps (the corner flow and the Joukowski map from circle to plate, ellipse and wing), fields at edges and in gaps (the corner law, the charged strip, the coaxial cable through $\ln z$), the lab "A potential on paper" with pencil graphite, and six misconceptions, with 8 figures, 7 exercises and solutions; the chapter budget is 38 pages by the #390 rule.
+
 ## [0.1.11] - 2026-12-22
 
 ### Added

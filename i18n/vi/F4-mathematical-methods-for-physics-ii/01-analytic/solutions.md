@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/solutions.md
-source_hash: "54263616"
+source_hash: "91f38e5b"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,24 @@ reviewed_by: ""
 2. $\Phi = -(\lambda/2\pi\varepsilon_0)\ln(z - 2i)$.
 3. $E_x - iE_y = -\Phi' = E_0$, nên điện trường là $E_0$ theo $x$. Các mặt đẳng thế là các đường thẳng $x = \text{const}$, và các đường sức là các đường thẳng $y = \text{const}$, trên đó $\psi = -E_0 y$ không đổi.
 4. Thông lượng là $\psi(\theta = 0) - \psi(\theta = \pi/2) = (\lambda/2\pi\varepsilon_0)(\pi/2) = \lambda/(4\varepsilon_0) = \qty{28.2352}{V}$, một phần tư của $\lambda/\varepsilon_0$.
+:::
+
+::: answer chk:anf-flows
+1. $\Phi = -(\qty{0.010}{m^2/s}/2\pi)\ln(z - 1)$, với tốc độ $\qty{0.010}{m^2/s}/(2\pi \times \qty{0.10}{m}) = \qty{0.0159155}{m/s}$ hướng về phía giếng.
+2. $2U\sin 45^\circ = \sqrt{2}\,U = 1{,}41421U$.
+3. $\Gamma/(2\pi s) = \qty{0.20}{m^2/s}/(2\pi \times \qty{0.050}{m}) = \qty{0.63662}{m/s}$.
+:::
+
+::: answer chk:anf-conformal
+1. $w = z^3$, ánh xạ nhân ba các góc. Dòng chảy là $\Phi = Az^3$.
+2. $2a + a/2 = 2{,}5a$, và $ia + a^2/(ia) = ia - ia = 0$.
+3. $2A \times \qty{0.050}{m} = \qty{0.010}{m/s}$, đi xuống dọc theo tường.
+:::
+
+::: answer chk:anf-edges
+1. Một góc $180^\circ$ là một mặt phẳng: $n = 1$, và trường không phụ thuộc vào $s$.
+2. Gấp $\sqrt{10} = 3{,}16228$ lần.
+3. $C' = 2\pi\varepsilon_0/\ln e = \qty{55.6325}{pF/m}$.
 :::
 
 ## Bài tập
@@ -131,7 +149,7 @@ reviewed_by: ""
 
 (b) $\Phi' = -2Kz/(z^2 - a^2)$, bằng không tại $z = 0$. Hai dây đẩy một điện tích thử ở điểm giữa mạnh như nhau theo hai hướng ngược nhau.
 
-(c) Tại $z = ia$, $z^2 - a^2 = -2a^2$ và $\Phi' = -2K(ia)/(-2a^2) = iK/a$. Theo @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: điện trường chỉ thẳng lên trên, với độ lớn $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Kiểm tra: mỗi dây cách $ia$ một khoảng $\sqrt{2}\,a = \qty{0.070711}{m}$ và cho $K/(\sqrt{2}\,a) = \qty{508.413}{V/m}$, hướng ra xa nó theo $(\pm 1, 1)/\sqrt{2}$. Các phần theo $x$ triệt tiêu và các phần theo $y$ cộng lại thành $2 \times 508{,}413/\sqrt{2} = \qty{719.004}{V/m}$.
+(c) Tại $z = ia$, $z^2 - a^2 = -2a^2$ và $\Phi' = -2K(ia)/(-2a^2) = iK/a$. Theo @eq:anf-field, $E_x + iE_y = -\overline{iK/a} = iK/a$: điện trường chỉ thẳng lên trên, với độ lớn $K/a = \qty{35.9502}{V}/\qty{0.050}{m} = \qty{719.004}{V/m}$. Kiểm tra: mỗi dây cách $ia$ một khoảng $\sqrt{2}\,a = \qty{0.070711}{m}$ và cho $K/(\sqrt{2}\,a) = \qty{508.4129}{V/m}$, hướng ra xa nó theo $(\pm 1, 1)/\sqrt{2}$. Các phần theo $x$ triệt tiêu và các phần theo $y$ cộng lại thành $2 \times 508{,}4129/\sqrt{2} = \qty{719.004}{V/m}$.
 
 (d) @eq:anf-orthogonal nói rằng các đường mức cắt nhau theo góc vuông ở nơi các gradient khác không, và các gradient có độ lớn $|\Phi'|$, bằng không tại gốc tọa độ. Gần gốc tọa độ, $\ln(z^2 - a^2) = \ln(-a^2) + \ln(1 - z^2/a^2) \approx \ln(-a^2) - z^2/a^2$, nên $\Phi \approx \text{const} + Kz^2/a^2$: thế trông giống $z^2$, hàm này nhân đôi các góc tại không điểm của nó. Các đường mức của nó qua gốc tọa độ là các đường thẳng $y = \pm x$, và các đường sức của nó ở đó là các trục, như trong @fig:anf-harmonic-pair.
 :::
@@ -168,4 +186,99 @@ Theo quy tắc dây chuyền cho hai biến (math3:N2), với $x = r\cos\theta$ 
 (b) Với $\ln z$, $u = \ln r$ và $v = \theta$ ngoài lát cắt. Khi đó $u_r = 1/r$ và $v_\theta/r = 1/r$; $v_r = 0$ và $-u_\theta/r = 0$. Cả hai phương trình đều đúng, với các đạo hàm riêng liên tục ngoài lát cắt và xa $0$, nên $\ln z$ giải tích ở đó, và $(\ln z)' = e^{-i\theta}(1/r) = 1/(re^{i\theta}) = 1/z$.
 
 (c) Với $\sqrt{z}$, $u = \sqrt{r}\cos(\theta/2)$ và $v = \sqrt{r}\sin(\theta/2)$. Khi đó $u_r = \cos(\theta/2)/(2\sqrt{r})$ và $v_\theta/r = \sqrt{r}\cos(\theta/2)/(2r)$, như nhau; $v_r = \sin(\theta/2)/(2\sqrt{r})$ và $-u_\theta/r = \sqrt{r}\sin(\theta/2)/(2r)$, như nhau. Vậy $\sqrt{z}$ giải tích ngoài lát cắt của nó, và $(\sqrt{z})' = e^{-i\theta}\,e^{i\theta/2}/(2\sqrt{r}) = e^{-i\theta/2}/(2\sqrt{r}) = 1/(2\sqrt{z})$.
+:::
+
+::: answer exr:anf-half-body
+(a) $\Phi = Uz + (m/2\pi)\ln z$, với điểm dừng tại $z = -m/(2\pi U) = \qty{-1.59155}{cm}$. (b) $\psi = m/2 = \qty{0.010}{m^2/s}$ trên nửa trên của thành, và $-m/2$ trên nửa dưới. (c) \qty{2.50}{cm} tại $x = 0$, và bề rộng $m/U = \qty{10.0}{cm}$ ở xa phía hạ lưu.
+:::
+
+::: solution exr:anf-half-body
+(a) $\Phi' = U + m/(2\pi z)$ bằng không tại $z = -m/(2\pi U) = -\qty{0.020}{m^2/s}/(2\pi \times \qty{0.20}{m/s}) = \qty{-0.0159155}{m}$, trên trục, phía thượng lưu của nguồn.
+
+(b) $\psi = Uy + m\theta/2\pi$. Tại điểm dừng $y = 0$ và $\theta = \pi$, nên $\psi = m/2$. Dưới trục, góc chính gần $-\pi$, nên nửa dưới của cùng thành có $\psi = -m/2$: bước nhảy $m$ qua lát cắt là thể tích mà nguồn phát ra.
+
+(c) Tại $x = 0$ trên thành phía trên, $\theta = \pi/2$ và $Uy + m/4 = m/2$, nên $y = m/(4U) = \qty{0.0250}{m}$. Ở xa phía hạ lưu $\theta \to 0$ và $Uy = m/2$, nên $y = m/(2U) = \qty{0.050}{m}$ và bề rộng là $m/U = \qty{0.100}{m}$, gấp đôi bề rộng tại $x = 0$. Kiểm tra: ở xa phía hạ lưu toàn bộ thể tích $m$ của nguồn chuyển động bên trong vật với tốc độ $U$, và $U \times m/U = m$.
+:::
+
+::: answer exr:anf-lift
+(a) $\Phi' = ie^{-i\theta}\bigl(2U\sin\theta + \Gamma/(2\pi a)\bigr)$ trên thành. (b) $p = p_\infty + \tfrac{1}{2}\rho U^2 - \tfrac{1}{2}\rho\bigl(2U\sin\theta + \Gamma/(2\pi a)\bigr)^2$. (c) $F_x = 0$, $F_y = \rho U\Gamma$. (d) \qty{37.6991}{N/m}, hướng lên.
+:::
+
+::: hint exr:anf-lift
+Trong (c), các số hạng của $p$ không phụ thuộc vào $\theta$ hoặc chứa $\sin^2\theta$ không cho gì; chỉ số hạng chứa $\sin\theta$ còn lại, và $\int_0^{2\pi}\sin^2\theta\,\mathrm{d}\theta = \pi$.
+:::
+
+::: solution exr:anf-lift
+(a) $\Phi' = U(1 - a^2/z^2) + i\Gamma/(2\pi z)$. Tại $z = ae^{i\theta}$, $U(1 - e^{-2i\theta}) = 2iUe^{-i\theta}\sin\theta$ và $i\Gamma/(2\pi a e^{i\theta}) = ie^{-i\theta}\,\Gamma/(2\pi a)$. Tổng là $ie^{-i\theta}\bigl(2U\sin\theta + \Gamma/(2\pi a)\bigr)$, có độ lớn $q = |2U\sin\theta + \Gamma/(2\pi a)|$.
+
+(b) Theo @eq:anf-pressure, $p = p_\infty + \tfrac{1}{2}\rho U^2 - \tfrac{1}{2}\rho q^2$, với $q^2 = 4U^2\sin^2\theta + 2U\Gamma\sin\theta/(\pi a) + \Gamma^2/(4\pi^2 a^2)$.
+
+(c) $F_x = -a\int_0^{2\pi} p\cos\theta\,\mathrm{d}\theta$. Các số hạng của $p$ là một hằng số, một bội của $\sin^2\theta$ và một bội của $\sin\theta$; nhân với $\cos\theta$, mỗi số hạng cho tích phân bằng không trên một vòng trọn, nên $F_x = 0$. Với $F_y = -a\int_0^{2\pi} p\sin\theta\,\mathrm{d}\theta$, các số hạng hằng số và $\sin^3\theta$ cho tích phân bằng không, và số hạng còn lại cho
+$$ F_y = -a\int_0^{2\pi}\Bigl(-\frac{\rho U\Gamma}{\pi a}\sin\theta\Bigr)\sin\theta\,\mathrm{d}\theta = \frac{\rho U\Gamma}{\pi} \times \pi = \rho U\Gamma . $$
+
+(d) $\Gamma = 2\pi \times \qty{10}{m/s} \times \qty{0.050}{m} = \qty{3.14159}{m^2/s}$, và $F_y = \qty{1.20}{kg/m^3} \times \qty{10}{m/s} \times \qty{3.14159}{m^2/s} = \qty{37.6991}{N/m}$. Lực hướng lên, về phía mà chất lỏng chuyển động nhanh hơn.
+:::
+
+::: answer exr:anf-outside-corner
+(a) $\psi = As^{2/3}\sin(2\theta/3)$, bằng không tại $\theta = 0$ và $\theta = 270^\circ$. (b) \qty{1.07722}{m/s} và \qty{2.32079}{m/s}. (c) \qty{2568.04}{Pa}.
+:::
+
+::: solution exr:anf-outside-corner
+(a) $z^{2/3} = s^{2/3}e^{2i\theta/3}$, nên $\psi = As^{2/3}\sin(2\theta/3)$. Nó bằng không tại $\theta = 0$ và tại $\theta = 3\pi/2$, nơi $2\theta/3 = \pi$, nên cả hai thành là các đường dòng.
+
+(b) Tốc độ là $|\Phi'| = \tfrac{2}{3}A s^{-1/3}$, tỉ lệ với $s^{-1/3}$. Tới gần hơn mười lần nhân nó với $10^{1/3} = 2{,}15443$: \qty{1.07722}{m/s} ở \qty{1.0}{mm} và $0{,}50 \times 10^{2/3} = \qty{2.32079}{m/s}$ ở \qty{0.10}{mm}.
+
+(c) Theo định luật Bernoulli, áp suất thấp hơn $\tfrac{1}{2}\rho(q_2^2 - q_1^2) = 500 \times (5{,}38609 - 0{,}25)\,\unit{Pa} = \qty{2568.04}{Pa}$. Qua khỏi góc, chất lỏng lại chậm đi, và áp suất tăng dọc theo thành. Lớp sát thành, bị làm chậm bởi độ nhớt mà dòng chảy lí tưởng bỏ qua, không thể vượt qua sự tăng áp suất này; nó dừng lại và rời khỏi thành, như phía sau hình trụ của @sec:anf-flows.
+:::
+
+::: answer exr:anf-joukowski-ellipse
+(a) Elip có các bán trục \qty{2.05}{cm} dọc theo $u$ và \qty{0.45}{cm} dọc theo $v$. (b) $2U/1{,}64 = 1{,}21951U$.
+:::
+
+::: solution exr:anf-joukowski-ellipse
+(a) Trên đường tròn $z = 1{,}25e^{i\theta}$ tính bằng \unit{cm}, $w = 1{,}25e^{i\theta} + 0{,}8e^{-i\theta} = 2{,}05\cos\theta + 0{,}45i\sin\theta$: một elip có các bán trục \qty{2.05}{cm} và \qty{0.45}{cm}.
+
+(b) Tốc độ trong mặt phẳng $w$ là $|\mathrm{d}\Phi/\mathrm{d}w| = |\Phi'(z)|/|w'(z)|$. Đỉnh của elip, $w = 0{,}45i$, là ảnh của $z = 1{,}25i$. Ở đó $\Phi'(z) = U(1 - R^2/z^2) = 2U$ và $w'(z) = 1 - a^2/z^2 = 1 + 0{,}64 = 1{,}64$, nên tốc độ là $2U/1{,}64 = 1{,}21951U$. Ở xa $w \approx z$, nên dòng chảy có tốc độ $U$ trong cả hai mặt phẳng. Kiểm tra: elip mỏng tăng tốc dòng chảy lên $1 + 0{,}45/2{,}05 = 1{,}21951$ lần, kết quả cho một elip nằm dọc theo dòng, và nhỏ hơn thừa số $2$ của một hình trụ.
+:::
+
+::: answer exr:anf-coax-field
+(a) $E(a) = V/\bigl(a\ln(b/a)\bigr)$. (b) $a = b/e$. (c) $eV/b = \qty{1.84917}{MV/m}$ tại $a = \qty{0.540783}{mm}$, so với \qty{1.87724}{MV/m} khi $a = \qty{0.45}{mm}$, lớn hơn \qty{1.5}{\%}.
+:::
+
+::: solution exr:anf-coax-field
+(a) Giữa các vật dẫn $E = \lambda/(2\pi\varepsilon_0\varepsilon_\mathrm{r}s)$, và @eq:anf-coax cho $\lambda/(2\pi\varepsilon_0\varepsilon_\mathrm{r}) = V/\ln(b/a)$, nên $E(s) = V/\bigl(s\ln(b/a)\bigr)$, và tại mặt của lõi $E(a) = V/\bigl(a\ln(b/a)\bigr)$.
+
+(b) Trường nhỏ nhất ở chỗ $g(a) = a\ln(b/a)$ lớn nhất. $g'(a) = \ln(b/a) - 1 = 0$ tại $a = b/e$, nơi $g = b/e$ và $E = eV/b$. Một lõi mảnh hơn có độ cong lớn hơn, và một lõi dày hơn để lại một khe hẹp hơn; $b/e$ cân bằng hai điều đó.
+
+(c) $E_\mathrm{min} = e \times \qty{1000}{V}/\qty{1.47e-3}{m} = \qty{1.84917e6}{V/m}$ tại $a = \qty{0.540783}{mm}$. Với $a = \qty{0.45}{mm}$, $E(a) = \qty{1000}{V}/(\qty{0.45e-3}{m} \times 1{,}18377) = \qty{1.87724e6}{V/m}$, gấp 1,0152 lần trường nhỏ nhất. Cực tiểu bằng phẳng, nên một cáp có thể được chế tạo gần nó vì những lí do khác.
+:::
+
+::: answer exr:anf-graphite-current
+(a) $R = R_\mathrm{s}\ln(b/a)/2\pi$. (b) $R = \qty{17190.5}{\ohm}$ và $R_\mathrm{s} = \qty{46908.6}{\ohm}$, khoảng \qty{47}{k\ohm} với hai chữ số của dòng điện. (c) \qty{0.600884}{mA}, khoảng \qty{0.60}{mA}.
+:::
+
+::: solution exr:anf-graphite-current
+(a) Ánh xạ $w = \ln z$ đưa vành $a < |z| < b$ lên hình chữ nhật $\ln a < u < \ln b$, $-\pi < v \le \pi$, và các điện cực lên hai cạnh dài của nó, như trong @fig:anf-coax. Nó giữ nguyên các hiệu điện thế và dòng điện qua mỗi đường giữa các điện cực, nên nó giữ nguyên điện trở, như nó giữ nguyên điện dung trong @sec:anf-edges. Hình chữ nhật có chiều dài $\ln(b/a)$ dọc theo dòng điện và bề rộng $2\pi$, nên $R = R_\mathrm{s}\ln(b/a)/2\pi$.
+
+(b) Hiệu điện thế trên tờ giấy là $V_a - V_b = \qty{7.22}{V}$, nên $R = \qty{7.22}{V}/\qty{0.42e-3}{A} = \qty{17190.5}{\ohm}$ và $R_\mathrm{s} = 2\pi R/\ln 10 = \qty{46908.6}{\ohm}$.
+
+(c) Với $a = \qty{1.0}{cm}$, $\ln(b/a) = \ln 5$, nên điện trở là $R\ln 5/\ln 10 = \qty{17190.5}{\ohm} \times 0{,}698970 = \qty{12015.6}{\ohm}$, và dòng điện ở cùng hiệu điện thế là $I\ln 10/\ln 5 = \qty{0.42}{mA} \times 1{,}430677 = \qty{0.600884}{mA}$. Đĩa lớn hơn rút ngắn đường đi, và dòng điện tăng lên 1,430677 lần.
+:::
+
+::: answer exr:anf-strip-charge
+(a) $E = \lambda/\bigl(2\pi\varepsilon_0\sqrt{c^2 - x^2}\bigr)$, vuông góc với dải và hướng ra xa nó. (b) $\sigma = \lambda/\bigl(\pi\sqrt{c^2 - x^2}\bigr)$. (c) $\int_{-c}^{c}\sigma\,\mathrm{d}x = \lambda$. (d) \qty{31.8310}{nC/m^2} và \qty{225.644}{nC/m^2}.
+:::
+
+::: hint exr:anf-strip-charge
+Viết $\sqrt{z^2 - c^2} = \sqrt{z - c}\,\sqrt{z + c}$ với các căn chính, và dùng $\sigma = \varepsilon_0|\mathbf{E}|$ trên mỗi mặt.
+:::
+
+::: solution exr:anf-strip-charge
+(a) Tại $z = x + i0$ với $|x| < c$, $z - c$ là một số âm được tiến tới từ phía trên, nên $\sqrt{z - c} = i\sqrt{c - x}$, và $\sqrt{z + c} = \sqrt{c + x}$. Tích là $i\sqrt{c^2 - x^2}$. Với $K = \lambda/(2\pi\varepsilon_0)$, $\Phi' = -K/\sqrt{z^2 - c^2} = iK/\sqrt{c^2 - x^2}$, và theo @eq:anf-field $E_x - iE_y = -iK/\sqrt{c^2 - x^2}$: $E_x = 0$ và $E_y = K/\sqrt{c^2 - x^2}$, hướng lên và ra xa dải. Phía dưới dải, trường có cùng độ lớn và hướng xuống.
+
+(b) Trên mỗi mặt $\sigma = \varepsilon_0 |\mathbf{E}| = \lambda/\bigl(2\pi\sqrt{c^2 - x^2}\bigr)$, nên cả hai mặt cùng mang $\lambda/\bigl(\pi\sqrt{c^2 - x^2}\bigr)$ trên một đơn vị diện tích.
+
+(c) Với $x = c\sin t$, $\int_{-c}^{c}\mathrm{d}x/\sqrt{c^2 - x^2} = \int_{-\pi/2}^{\pi/2}\mathrm{d}t = \pi$, nên tổng điện tích là $\lambda$.
+
+(d) Ở giữa, $\lambda/(\pi c) = \qty{1.0e-9}{C/m}/(\pi \times \qty{0.010}{m}) = \qty{3.18310e-8}{C/m^2}$. Ở \qty{0.10}{mm} tới một mép, $c^2 - x^2 = 2cd - d^2 = \qty{1.99e-6}{m^2}$, và $\sigma = \qty{1.0e-9}{C/m}/(\pi \times \qty{1.41067e-3}{m}) = \qty{2.25644e-7}{C/m^2}$, gấp 7,0888 lần giá trị ở giữa: điện tích dồn lại ở các mép.
 :::
