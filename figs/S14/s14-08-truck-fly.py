@@ -33,4 +33,4 @@ def truck_fly(c):
     pair_marks(c, on_fly, (F, 0.0))
     pair_marks(c, on_truck, (-F, 0.0))
     c.text(tuple(on_fly + (F, 0.0)), "push of the truck on the fly", pos="right", gap=3)
-    c.text((on_truck[0] - 0.05, 0.79), "push of the fly on the truck", pos="above", gap=2)
+    c.text((on_truck[0] - 0.05, 0.9), "push of the fly on the truck", pos="above", gap=2)

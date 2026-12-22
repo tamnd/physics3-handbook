@@ -33,7 +33,7 @@ def walk_grf(c):
             over=(0.08, 0.08))
     up.curve((WALK_T, WALK_UP))
     c.path([up(0, WALK_W), up(X1, WALK_W)], color="ink", width=style.CTRL, dash="dashed")
-    c.text(tuple(up(0.03, WALK_W)), "weight", pos="above right", gap=2)
+    c.text(tuple(up(0.715, WALK_W)), "weight", pos="above left", gap=2)
 
     fw = ph.Frame(c, (0, X1), (-150, 150), box=(0.0, 0.0, 3.6, 1.3))
     fw.axes("t", r"F_\text{forward}", "s", "N", xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7],

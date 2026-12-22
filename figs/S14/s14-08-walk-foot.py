@@ -22,8 +22,9 @@ ALT = ("Two panels, each a bare foot and a lower leg seen from the side, walking
        "smooth ice.")
 
 # a bare foot facing right in its own coordinates: the sole on y = 0 from the heel (0.04) to the toes (0.6)
-FOOT = [(0.0, 0.05), (0.04, 0.0), (0.45, 0.0), (0.57, 0.005), (0.62, 0.035), (0.6, 0.065), (0.47, 0.085),
-        (0.3, 0.13), (0.19, 0.18), (0.17, 0.22), (0.05, 0.22), (0.01, 0.16)]
+# the smooth outline starts and ends in the middle of the sole, so that it closes there
+FOOT = [(0.25, 0.0), (0.45, 0.0), (0.57, 0.005), (0.62, 0.035), (0.6, 0.065), (0.47, 0.085), (0.3, 0.13),
+        (0.19, 0.18), (0.17, 0.22), (0.05, 0.22), (0.01, 0.16), (0.0, 0.05), (0.04, 0.0), (0.25, 0.0)]
 SHIN = [(0.03, 0.17), (0.18, 0.17), (0.165, 0.5), (0.025, 0.5)]
 
 

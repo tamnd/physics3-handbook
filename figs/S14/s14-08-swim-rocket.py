@@ -45,8 +45,8 @@ def swimmer(c, head, s=1.0):
 
 @figure("s14-08-swim-rocket", size=(5.3, 2.2), panels=2, share=True, alt=ALT)
 def swim_rocket(a, b):
-    a.region([(-1.0, 0.04), (0.6, 0.04), (0.6, -1.05), (-1.0, -1.05)], color="muted", k=0.9)
-    a.path([(-1.0, 0.04), (0.6, 0.04)], color="muted", width=style.CTRL)
+    a.region([(-1.32, 0.04), (1.22, 0.04), (1.22, -1.05), (-1.32, -1.05)], color="muted", k=0.9)
+    a.path([(-1.32, 0.04), (1.22, 0.04)], color="muted", width=style.CTRL)
     hand = swimmer(a, (0.2, 0.08), s=0.95)
     ph.force(a, hand, (L, 0))
     pair_marks(a, hand, (L, 0))

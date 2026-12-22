@@ -66,7 +66,7 @@ def scales_setup(a, b):
     a.path([(0.07, y), (0.13, y)], color="ink", width=style.CTRL)               # the string
     pa = pair(a, 0.13, y)
     you(a, pa[0])
-    chair_phone(a, 0.45)
+    chair_phone(a, 0.6)
     # (b) the second run: a friend holds scale B
     ph.ground(b, -0.35, 2.15, 0.0)
     fh = stick(b, (-0.05, 0.0), h=H, facing=1, arm=ARM)

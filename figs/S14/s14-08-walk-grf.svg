@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.67pt" height="243.35pt" viewBox="0 0 344.67 243.35">
 <!-- figure s14-08-walk-grf from figs/S14/s14-08-walk-grf.py, function walk_grf; fig:trd-walk-grf -->
-<metadata id="m3-figure">{"name": "s14-08-walk-grf", "source": "figs/S14/s14-08-walk-grf.py", "function": "walk_grf", "labels": ["fig:trd-walk-grf"], "sha256": "813cc3a61ecc4550172af5383442151c274c0577af238e8d4ab3b6bc3cbfe887", "alt": "Two graphs against the time t in seconds, from 0 to 0.7, one above the other. The top graph: the up force F up in newtons, from 0 to 900. The curve rises fast to a first hump above 800, dips to a valley under 600, rises to a second hump a little above 750, and falls to zero near 0.67 s. A dashed horizontal line marked weight lies near 730. The bottom graph: the forward force F forward in newtons, from minus 150 to 150. The curve first goes down to about minus 130, crosses zero near 0.38 s, rises to about 150 and falls to zero. The area under the axis is shaded and marked backward; the area above it is shaded and marked forward. In both graphs a dashed vertical line near 0.56 s is marked right foot lands, and a dot sits on the curve at 0.5 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-walk-grf", "source": "figs/S14/s14-08-walk-grf.py", "function": "walk_grf", "labels": ["fig:trd-walk-grf"], "sha256": "797856a20d705f062147974a4ca095956c0d88cb3193ae16f344161de0eeeb59", "alt": "Two graphs against the time t in seconds, from 0 to 0.7, one above the other. The top graph: the up force F up in newtons, from 0 to 900. The curve rises fast to a first hump above 800, dips to a valley under 600, rises to a second hump a little above 750, and falls to zero near 0.67 s. A dashed horizontal line marked weight lies near 730. The bottom graph: the forward force F forward in newtons, from minus 150 to 150. The curve first goes down to about minus 130, crosses zero near 0.38 s, rises to about 150 and falls to zero. The area under the axis is shaded and marked backward; the area above it is shaded and marked forward. In both graphs a dashed vertical line near 0.56 s is marked right foot lands, and a dot sits on the curve at 0.5 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -293,16 +293,16 @@
 <use xlink:href="#glyph-1-2" x="52.754" y="11.517"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="39.448" y="27.671"/>
+<use xlink:href="#glyph-2-2" x="284.175" y="27.671"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="46.066" y="27.671"/>
+<use xlink:href="#glyph-2-3" x="290.792" y="27.671"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="50.054" y="27.671"/>
-<use xlink:href="#glyph-2-5" x="52.477" y="27.671"/>
-<use xlink:href="#glyph-2-6" x="56.949" y="27.671"/>
-<use xlink:href="#glyph-2-7" x="61.76" y="27.671"/>
+<use xlink:href="#glyph-2-4" x="294.78" y="27.671"/>
+<use xlink:href="#glyph-2-5" x="297.204" y="27.671"/>
+<use xlink:href="#glyph-2-6" x="301.675" y="27.671"/>
+<use xlink:href="#glyph-2-7" x="306.486" y="27.671"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="22.426" y="239.092"/>

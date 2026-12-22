@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.67pt" height="244.42pt" viewBox="0 0 344.67 244.42">
 <!-- figure s14-08-walk-grf from figs/S14/s14-08-walk-grf.py, function walk_grf; fig:trd-walk-grf -->
-<metadata id="m3-figure">{"name": "s14-08-walk-grf", "source": "figs/S14/s14-08-walk-grf.py", "function": "walk_grf", "labels": ["fig:trd-walk-grf"], "sha256": "813cc3a61ecc4550172af5383442151c274c0577af238e8d4ab3b6bc3cbfe887", "sidecar": "7ce063ba89f866cf6be881f2019b7412b62217af46b15694b8daa76a591a34e3", "alt": "Two graphs against the time t in seconds, from 0 to 0.7, one above the other. The top graph: the up force F up in newtons, from 0 to 900. The curve rises fast to a first hump above 800, dips to a valley under 600, rises to a second hump a little above 750, and falls to zero near 0.67 s. A dashed horizontal line marked weight lies near 730. The bottom graph: the forward force F forward in newtons, from minus 150 to 150. The curve first goes down to about minus 130, crosses zero near 0.38 s, rises to about 150 and falls to zero. The area under the axis is shaded and marked backward; the area above it is shaded and marked forward. In both graphs a dashed vertical line near 0.56 s is marked right foot lands, and a dot sits on the curve at 0.5 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-walk-grf", "source": "figs/S14/s14-08-walk-grf.py", "function": "walk_grf", "labels": ["fig:trd-walk-grf"], "sha256": "797856a20d705f062147974a4ca095956c0d88cb3193ae16f344161de0eeeb59", "sidecar": "7ce063ba89f866cf6be881f2019b7412b62217af46b15694b8daa76a591a34e3", "alt": "Two graphs against the time t in seconds, from 0 to 0.7, one above the other. The top graph: the up force F up in newtons, from 0 to 900. The curve rises fast to a first hump above 800, dips to a valley under 600, rises to a second hump a little above 750, and falls to zero near 0.67 s. A dashed horizontal line marked weight lies near 730. The bottom graph: the forward force F forward in newtons, from minus 150 to 150. The curve first goes down to about minus 130, crosses zero near 0.38 s, rises to about 150 and falls to zero. The area under the axis is shaded and marked backward; the area above it is shaded and marked forward. In both graphs a dashed vertical line near 0.56 s is marked right foot lands, and a dot sits on the curve at 0.5 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -309,18 +309,18 @@
 <use xlink:href="#glyph-1-2" x="53.929" y="12.302"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="39.409" y="27.793"/>
-<use xlink:href="#glyph-2-3" x="42.235" y="27.793"/>
-<use xlink:href="#glyph-2-4" x="45.563" y="27.793"/>
-<use xlink:href="#glyph-2-5" x="50.071" y="27.793"/>
-<use xlink:href="#glyph-2-6" x="54.92" y="27.793"/>
+<use xlink:href="#glyph-2-2" x="266.219" y="27.793"/>
+<use xlink:href="#glyph-2-3" x="269.046" y="27.793"/>
+<use xlink:href="#glyph-2-4" x="272.373" y="27.793"/>
+<use xlink:href="#glyph-2-5" x="276.882" y="27.793"/>
+<use xlink:href="#glyph-2-6" x="281.73" y="27.793"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="61.628" y="27.793"/>
-<use xlink:href="#glyph-2-8" x="63.99" y="27.793"/>
-<use xlink:href="#glyph-2-9" x="68.74" y="27.793"/>
-<use xlink:href="#glyph-2-5" x="73.221" y="27.793"/>
-<use xlink:href="#glyph-2-6" x="78.07" y="27.793"/>
+<use xlink:href="#glyph-2-7" x="288.439" y="27.793"/>
+<use xlink:href="#glyph-2-8" x="290.8" y="27.793"/>
+<use xlink:href="#glyph-2-9" x="295.55" y="27.793"/>
+<use xlink:href="#glyph-2-5" x="300.032" y="27.793"/>
+<use xlink:href="#glyph-2-6" x="304.88" y="27.793"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="22.381" y="239.276"/>
