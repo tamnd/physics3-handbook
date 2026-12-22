@@ -57,7 +57,7 @@ Check: both results lie close to the estimates.
 The weight of one student of \qty{50}{kg} on the Earth, on Mars and on the Moon, from @ex:wgt-student. Her mass is the same in all three places. Look at how the weight follows the field strength.
 :::
 
-On the Moon this student could lift a friend of her own mass with the effort of lifting a baby of about \qty{8}{kg} on the Earth. But a push to start her friend moving sideways would feel the same as on the Earth. The weight has changed, and the mass has not (@mis:snd-mass-weight).
+On the Moon this student could lift a friend of her own mass. It would feel like lifting a baby of about \qty{8}{kg} on the Earth. But a push to start her friend moving sideways would feel the same as on the Earth. The weight has changed, and the mass has not (@mis:snd-mass-weight).
 
 ## The value of g over the Earth
 

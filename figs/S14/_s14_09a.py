@@ -142,19 +142,71 @@ def spring_column(c, x, y0, y1, coils=5, width=0.22):
     ph.spring(c, (x, y0), (x, y1), coils=coils, width=width, lead=0.04)
 
 
-def board(c, x0, x1, y, sag=0.0, thick=0.05, fill="muted!35"):
+def board(c, x0, x1, y, sag=0.0, thick=0.05, fill="muted!35", legs=0.3):
     """A thin board on two supports at x0 and x1, its top at y at the ends and `sag` lower in the middle (a smooth
-    bend). The supports are small blocks under the ends, down to the floor at y - 0.3. Gives back the middle of the
-    top."""
+    bend). The supports are small blocks under the ends, down to the floor at y - legs (long legs make a table).
+    Gives back the middle of the top."""
     xs = np.linspace(x0, x1, 41)
     L = x1 - x0
     top = [(x, y - sag * (1 - (2 * (x - x0) / L - 1) ** 2)) for x in xs]
     bot = [(x, yy - thick) for x, yy in top][::-1]
     c.path(top + bot, color="ink", width=style.CTRL, closed=True, fill=fill)
     for xe in (x0 + 0.04, x1 - 0.12):
-        c.path([(xe, y - thick), (xe + 0.08, y - thick), (xe + 0.08, y - 0.3), (xe, y - 0.3)], color="ink",
+        c.path([(xe, y - thick), (xe + 0.08, y - thick), (xe + 0.08, y - legs), (xe, y - legs)], color="ink",
                width=style.CTRL, closed=True, fill="muted!20")
     return np.array([(x0 + x1) / 2, y - sag])
+
+
+HAND = [(-0.5, -0.2), (-0.36, -0.06), (-0.18, -0.005), (0.1, 0.0), (0.2, 0.025), (0.26, 0.07), (0.3, 0.06),
+        (0.29, 0.0), (0.22, -0.07), (0.05, -0.11), (-0.2, -0.14), (-0.4, -0.27)]
+
+
+def hand(c, p, turn="up", size=1.0):
+    """An open hand seen from the side, with the middle of its palm at p, drawn from the outline HAND (palm up, fingers
+    to the right, the forearm off to the lower left). turn: "up" (palm up), "down" (palm down, fingers to the right,
+    the forearm off to the upper left) or "right" (palm toward a wall on the right, fingers up, the forearm off to
+    the lower left)."""
+    x, y = p
+    m = {"up": lambda u, v: (u, v), "down": lambda u, v: (u, -v), "right": lambda u, v: (v, -u)}[turn]
+    flat = turn != "up"           # a hand pressed on a surface: the fingers lie flat on it
+    pts = [(u, min(v, 0.0) if flat else v) for u, v in HAND]
+    pts = [m(-u, v) if turn == "right" else m(u, v) for u, v in pts]
+    c.path([(x + size * u, y + size * v) for u, v in pts], color="ink", width=style.CTRL, fill="muted!15",
+           smooth=True)
+
+
+def book(c, p, w=0.42, h=0.1):
+    """A closed book lying flat with the middle of its base at p: a cover with a darker spine at the left. Gives back
+    the middle of its top."""
+    x, y = p
+    c.rounded_rect(x - w / 2, y, x + w / 2, y + h, 0.012, color="ink", width=style.CTRL, fill="muted!20")
+    c.rounded_rect(x - w / 2, y, x - w / 2 + 0.05, y + h, 0.012, color="ink", width=style.CTRL, fill="muted!50")
+    return np.array([x, y + h])
+
+
+def fbd(c, p, forces, k, wbox=0.24, hbox=0.1, gap=3):
+    """A free-body diagram on a small box with its middle at p. forces is a list of (f, kind, name, dx, side) or
+    (f, kind, name, dx, side, at), at the fraction of the arrow where its name stands (0.5 if not given): f in
+    newtons, positive up; an upward force starts at the top of the box, a downward force at the bottom, except a
+    push or a pull that acts on the top (kind "push" down), which ends at the top. dx shifts the arrow sideways;
+    side 1 puts the name on the right, -1 on the left. k: units of the drawing for each newton."""
+    from phb.figlib import physics as ph
+    x, y = p
+    c.rounded_rect(x - wbox / 2, y - hbox / 2, x + wbox / 2, y + hbox / 2, 0.01, color="ink", width=style.CTRL,
+                   fill="muted!45")
+    for f, kind, name, dx, side, *rest in forces:
+        at = rest[0] if rest else 0.5
+        L = k * f
+        if f > 0:
+            tail = (x + dx, y + hbox / 2)
+        elif kind == "push":
+            tail = (x + dx, y + hbox / 2 - L)
+        else:
+            tail = (x + dx, y - hbox / 2)
+        ph.force(c, tail, (0.0, L), kind=kind)
+        if name:
+            c.text((x + dx, tail[1] + at * L), name, pos="right" if side > 0 else "left", gap=gap,
+                   color=ph.FORCES[kind])
 
 
 def pair_marks(c, p, v, n=1, color="ink"):

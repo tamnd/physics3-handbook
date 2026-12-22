@@ -11,7 +11,7 @@ Put a book on a soft spring that stands on the table. The spring gets shorter un
 Now put the book on a thin board that lies across two bricks. The board bends down under the book. A bent board pushes back, as a spring does. A thicker board bends less, but it still pushes up with the same force, because the book is still at rest. Last, put the book on the table. The table also bends, but by an amount too small to see. @fig:wgt-bridge shows the three supports side by side.
 
 ::: figure fig:wgt-bridge {fig=s14-09-bridge width=1 interactive=wgt-bridge}
-A book of the same mass on three supports. (a) A soft spring. (b) A thin board across two bricks. (c) A table. The dent is drawn much larger than it is. Look at the push of each support: it is the same in all three, and it equals the weight of the book.
+A book of the same mass on three supports. (a) A soft spring. (b) A thin board across two bricks. (c) A table. The dent is drawn much larger than it is, and the dashed lines mark the top of each support without the book. Look at the push of each support: it is the same in all three, and it equals the weight of the book.
 :::
 
 The push of a surface that is pressed is the **normal force**. Its symbol is $F_N$. In mathematics the word "normal" means perpendicular. A surface pushes perpendicular to itself, so the name fits. A stiff surface needs a small dent for a large push, and a soft surface needs a large dent. The size of the dent depends on the support, but the push does not: the book is at rest, so the push always equals the weight.

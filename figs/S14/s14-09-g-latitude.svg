@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.24pt" height="164.82pt" viewBox="0 0 348.24 164.82">
 <!-- figure s14-09-g-latitude from figs/S14/s14-09-g-latitude.py, function g_latitude; fig:wgt-g-latitude -->
-<metadata id="m3-figure">{"name": "s14-09-g-latitude", "source": "figs/S14/s14-09-g-latitude.py", "function": "g_latitude", "labels": ["fig:wgt-g-latitude"], "sha256": "38c0cb055ab66e23e8274dbee47afa9522cf98fa056b5f156a2dc58499699c73", "alt": "A graph of the acceleration of free fall g in metres per second squared, from 9.78 to 9.83, against the latitude in degrees, from 0 to 90. A smooth curve starts flat at 9.780 at the equator, rises most steeply near 45 degrees, and levels off at 9.832 at the pole. Dots on the curve mark Ho Chi Minh City, Hanoi, Oslo and the North Pole."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-g-latitude", "source": "figs/S14/s14-09-g-latitude.py", "function": "g_latitude", "labels": ["fig:wgt-g-latitude"], "sha256": "b621180348aca93e1f2e809ee4222ac9605e09e49cbd9c47192d392976149933", "alt": "A graph of the acceleration of free fall g in metres per second squared, from 9.78 to 9.83, against the latitude in degrees, from 0 to 90. A smooth curve starts flat at 9.780 at the equator, rises most steeply near 45 degrees, and levels off at 9.832 at the pole. Dots on the curve mark Ho Chi Minh City, Hanoi, Oslo and the North Pole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -304,16 +304,16 @@
 <use xlink:href="#glyph-2-14" x="176.716" y="48.189"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-21" x="224.477" y="34.172"/>
-<use xlink:href="#glyph-2-14" x="230.731" y="34.172"/>
-<use xlink:href="#glyph-2-11" x="235.24" y="34.172"/>
-<use xlink:href="#glyph-2-4" x="238.568" y="34.172"/>
-<use xlink:href="#glyph-2-16" x="241.396" y="34.172"/>
+<use xlink:href="#glyph-2-21" x="224.308" y="43.344"/>
+<use xlink:href="#glyph-2-14" x="230.561" y="43.344"/>
+<use xlink:href="#glyph-2-11" x="235.071" y="43.344"/>
+<use xlink:href="#glyph-2-4" x="238.399" y="43.344"/>
+<use xlink:href="#glyph-2-16" x="241.226" y="43.344"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-22" x="248.446" y="34.172"/>
-<use xlink:href="#glyph-2-14" x="253.286" y="34.172"/>
-<use xlink:href="#glyph-2-2" x="257.795" y="34.172"/>
-<use xlink:href="#glyph-2-8" x="260.157" y="34.172"/>
+<use xlink:href="#glyph-2-22" x="248.276" y="43.344"/>
+<use xlink:href="#glyph-2-14" x="253.116" y="43.344"/>
+<use xlink:href="#glyph-2-2" x="257.626" y="43.344"/>
+<use xlink:href="#glyph-2-8" x="259.988" y="43.344"/>
 </g>
 </svg>

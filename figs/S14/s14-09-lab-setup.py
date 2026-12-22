@@ -14,13 +14,13 @@ ALT = ("Two panels. (a) A tall shaft through a building with six floors, the flo
        "where it stops, and an arrow beside the shaft from the bottom floor to the top floor is marked 5 floors. "
        "(b) A phone lying flat on the floor of the lift, its screen up, with an arrow straight up from it marked z.")
 
-STEP = 0.52              # from one floor to the next, in the units of the drawing
+STEP = 0.54              # from one floor to the next, in the units of the drawing
 
 
-@figure("s14-09-lab-setup", size=(4.6, 3.0), panels=2, share=True, alt=ALT)
+@figure("s14-09-lab-setup", size=(4.6, 3.3), panels=2, share=True, alt=ALT)
 def lab_setup(a, b):
     for p in (a, b):
-        p.view(-0.25, 2.35, -0.1, 3.35)
+        p.view(-0.25, 2.35, -0.1, 3.45)
     a.caption = "the ride"
     x0, x1, y0 = 0.25, 1.35, 0.1
     top = y0 + 5 * STEP
@@ -28,12 +28,12 @@ def lab_setup(a, b):
         y = y0 + k * STEP
         a.path([(-0.15, y), (x0, y)], color="ink", width=style.VECTOR)
         a.path([(x1, y), (1.75, y)], color="ink", width=style.VECTOR)
-    a.path([(x0, 0.0), (x0, 3.25)], color="ink", width=style.CTRL)
-    a.path([(x1, 0.0), (x1, 3.25)], color="ink", width=style.CTRL)
-    floor = lift(a, x0 + 0.15, y0, w=0.8, h=0.44, cable=3.2 - y0 - 0.44)
-    phone(a, (floor[0] + 0.22, floor[1]), w=0.16, h=0.02)
-    ph.person(a, (floor[0] - 0.12, floor[1]), h=0.33, arm=-75)
-    a.path([(x0 + 0.15, top), (x1 - 0.15, top), (x1 - 0.15, top + 0.44), (x0 + 0.15, top + 0.44)], color="ink",
+    a.path([(x0, 0.0), (x0, 3.35)], color="ink", width=style.CTRL)
+    a.path([(x1, 0.0), (x1, 3.35)], color="ink", width=style.CTRL)
+    floor = lift(a, x0 + 0.1, y0, w=0.9, h=0.5, cable=3.35 - y0 - 0.5)
+    phone(a, (floor[0] + 0.24, floor[1]), w=0.22, h=0.035)
+    ph.person(a, (floor[0] - 0.14, floor[1]), h=0.4, arm=-75)
+    a.path([(x0 + 0.1, top), (x1 - 0.1, top), (x1 - 0.1, top + 0.5), (x0 + 0.1, top + 0.5)], color="ink",
            width=style.CTRL, dash="dashed", closed=True)
     a.path([(2.0, y0), (2.0, top)], color="ink", width=style.CTRL, arrow="<->")
     a.text((2.0, (y0 + top) / 2), "5 floors", pos="right", gap=2)

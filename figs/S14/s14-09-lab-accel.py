@@ -18,8 +18,8 @@ ALT = ("A graph of the acceleration in metres per second squared, from minus 1.2
        "Then it falls to a flat bottom near minus 0.9, marked slowing, comes back to near 0 at about 15 seconds, and "
        "stays there, marked at rest. A short thick line lies along the middle of each stage.")
 
-NAMES = {"rest": ("at rest", "above"), "up": ("speeding up", "above"), "steady": ("steady", "above"),
-         "slow": ("slowing", "below"), "after": ("at rest", "above")}
+NAMES = {"rest": ("at rest", "above"), "up": ("speeding up", "right"), "steady": ("steady", "above"),
+         "slow": ("slowing", "right"), "after": ("at rest", "above")}
 
 
 @figure("s14-09-lab-accel", size=(5.0, 2.6), aspect="auto", alt=ALT)
@@ -31,5 +31,7 @@ def lab_accel(c):
         m = LAB_MEANS[k][0]
         c.path([f(t0, m), f(t1, m)], color="accent", width=2.2)
         name, pos = NAMES[k]
-        y = m + (0.17 if pos == "above" else -0.17)
-        c.text(f((t0 + t1) / 2, y), name, pos=pos, gap=1)
+        if pos == "right":                          # beside the short flat top or bottom
+            c.text(f(t1 + 0.3, m), name, pos="right", gap=1)
+        else:
+            c.text(f((t0 + t1) / 2, m + 0.17), name, pos="above", gap=1)

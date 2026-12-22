@@ -11,7 +11,7 @@ Step on a bathroom scale in a lift and ride up. As the lift starts, the number o
 This chapter answers with the three laws of motion. It starts with the pull of the Earth on a body, its weight. Then it looks at the push of a floor or a table, which is called the normal force. A scale measures this push, not the weight and not the mass. The second law gives the push in a lift that speeds up or slows down, and in a lift that falls. The chapter ends with a lab in which a phone records a ride in a lift.
 
 ::: note {for=teachers}
-Goal: a scale reads the normal force, and the second law sets the normal force. Ideas that learners bring: a table cannot push, because it does not move; the push of a surface always equals the weight; there is no gravity in orbit. How to help: use the bridging analogy of Clement [@clement1993]. Start from a book on a spring, which every learner agrees pushes up. Then go to a book on a flexible board, and last to a book on a table. Each step looks like the one before, and the table becomes a stiff spring. Ask for the Predict in the first lesson, as an interactive lecture demonstration [@sokoloff1997], and keep the answers of the class on the board until @sec:wgt-lifts.
+Goal: a scale reads the normal force, and the second law sets the normal force. Ideas that learners bring: a table cannot push, because it does not move; the push of a surface always equals the weight; there is no gravity in orbit. How to help: use the bridging analogy of Clement [@clement1993]. Start from a book on a spring, which every learner agrees pushes up. Then go to a book on a flexible board, and last to a book on a table. Each step looks like the one before, and the table becomes a stiff spring. Ask for the Predict in the first lesson, as an interactive lecture demonstration [@sokoloff1997]. Keep the answers of the class on the board until @sec:wgt-lifts.
 :::
 
 ## Goals
@@ -28,7 +28,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses free fall from Chapter 4, the net force of Chapter 6, the second law of Chapter 7, and the force pairs and free-body diagrams of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
+This chapter uses free fall from Chapter 4 and the net force of Chapter 6. It also uses the second law of Chapter 7 and the force pairs and free-body diagrams of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:wgt-ready
 1. A stone falls with no air to slow it. What are the size and the direction of its acceleration? (@sec:ffa-g)
