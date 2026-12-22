@@ -248,6 +248,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the size of the region of an electron; the distance to the Sun
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the distance between two masses; the radius of a circle'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -546,6 +549,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the water that one person uses at home in a day
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the first speed of a body on a line'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -667,6 +673,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the sound level in decibels; the distance from the pinhole to the card
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the length of a pendulum'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -789,6 +798,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the slope of the fit of $\gamma - 1$ against $K$
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the distance of a body on a line; the length of an arc'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1197,6 +1209,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the coefficient of a number in scientific notation
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the acceleration of a body on a line'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1392,6 +1407,10 @@ symbols:
     meaning: the mass matrix
     concept: stiffness-matrix
     volume: M2
+    local:
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the dimension of mass'
   - latex: '\bar\omega'
     macro: '\bar\omega'
     meaning: the mean angular frequency of the two modes
@@ -1628,6 +1647,9 @@ symbols:
     local:
       - scope: F3/05-gradient
         meaning: the slope of a trail
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the constant of gravitation'
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -1760,6 +1782,9 @@ symbols:
     local:
       - scope: E1/06-current
         meaning: the temperature coefficient of the resistivity
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the fine-structure constant'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -2154,6 +2179,10 @@ symbols:
     macro: '\mathsf{I}'
     meaning: the identity matrix
     volume: F3
+    local:
+      # F1 chapter 3, Units and dimensions
+      - scope: F1/03-units-and-dimensions
+        meaning: 'the dimension of electric current'
   - latex: '\mathsf{A}^{-1}'
     macro: '\mathsf{A}^{-1}'
     meaning: 'the inverse of $\mathsf{A}$'
@@ -2189,3 +2218,40 @@ symbols:
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 3
+  - latex: '\{x\}'
+    meaning: 'the number of a quantity $x$'
+    volume: F1
+  - latex: '[x]'
+    meaning: 'the unit of a quantity $x$'
+    volume: F1
+  - latex: '\dim Q'
+    meaning: 'the dimension of a quantity $Q$'
+    volume: F1
+  - latex: '\mathsf{L}'
+    meaning: 'the dimension of length'
+    volume: F1
+  - latex: '\mathsf{T}'
+    meaning: 'the dimension of time'
+    volume: F1
+  - latex: '\Theta'
+    meaning: 'the dimension of temperature'
+    volume: F1
+  - latex: '\mathsf{N}'
+    meaning: 'the dimension of amount of substance'
+    volume: F1
+  - latex: '\mathsf{J}'
+    meaning: 'the dimension of luminous intensity'
+    volume: F1
+  - latex: 'm_1'
+    meaning: 'the first of two masses'
+    volume: F1
+  - latex: 'm_2'
+    meaning: 'the second of two masses'
+    volume: F1
+  - latex: 't_\text{r}'
+    meaning: 'the reaction time of a driver'
+    volume: F1
+  - latex: 'a_\text{b}'
+    meaning: 'the braking deceleration of a car'
+    volume: F1

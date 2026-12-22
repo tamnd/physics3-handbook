@@ -60,7 +60,7 @@
     vi: đại lượng cơ bản
   forms:
     en: [base quantities]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/01-dim-si
   prerequisites: []
 - id: dimension
   term:
@@ -68,13 +68,13 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/02-dim-dimensions
   prerequisites: []
 - id: dimensional-homogeneity
   term:
     en: dimensional homogeneity
     vi: tính đồng nhất thứ nguyên
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/03-dim-homogeneity
   prerequisites: [dimension]
 - id: dimensionless-quantity
   term:
@@ -82,7 +82,7 @@
     vi: đại lượng không thứ nguyên
   forms:
     en: [dimensionless quantities]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/04-dim-dimensionless
   prerequisites: [dimension]
 - id: dimensional-analysis
   term:

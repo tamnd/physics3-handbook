@@ -1,0 +1,3 @@
+# The labels of figs/F1/f1-03-unit-chain.py in Vietnamese.
+'mile': 'mile'
+'A row of fractions joined by times signs. First 70 mile over h, then 1609.344 m over 1 mile, then 1 h over 3600 s, then an equals sign and 31.29 m over s. The word mile in the first fraction and in the second, and the h in the first fraction and in the third, are struck through with lines in the accent. Under the second and the third fraction the words equals 1 are written.': 'Một hàng các phân số nối với nhau bằng dấu nhân. Đầu tiên là 70 mile trên h, rồi 1609,344 m trên 1 mile, rồi 1 h trên 3600 s, rồi một dấu bằng và 31,29 m trên s. Chữ mile ở phân số thứ nhất và thứ hai, và chữ h ở phân số thứ nhất và thứ ba, bị gạch bằng các nét màu nhấn. Dưới phân số thứ hai và thứ ba có viết bằng 1.'
