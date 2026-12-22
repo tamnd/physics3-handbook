@@ -30,7 +30,7 @@ A box of \qty{15}{kg} stands on a level floor, with $\mu_s = 0.40$ and $\mu_k = 
 :::
 
 ::: figure fig:frc-exr-broom {fig=s14-10-exr-broom width=1}
-A box on a level floor (made up, @exr:frc-broom). (a) A broom pushes on the box. (b) A hand pulls a handle on the box. Each arrow shows one part of the push or of the pull. Draw the weight, the normal force and the friction yourself.
+A box on a level floor (made up, @exr:frc-broom). (a) A broom pushes on the box. (b) The cleaner pulls a stiff handle on the box. Each arrow shows one part of the push or of the pull. Draw the weight, the normal force and the friction yourself.
 :::
 
 ## The weight on a slope

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.51pt" height="107.97pt" viewBox="0 0 374.51 107.97">
 <!-- figure s14-10-slope-tilts from figs/S14/s14-10-slope-tilts.py, function slope_tilts; fig:frc-slope-tilts -->
-<metadata id="m3-figure">{"name": "s14-10-slope-tilts", "source": "figs/S14/s14-10-slope-tilts.py", "function": "slope_tilts", "labels": ["fig:frc-slope-tilts"], "sha256": "26de075840c9216802f1be19b25560b4705430d87a9e09344148bb249495a4ef", "sidecar": "2730fe1d6fca496012c08d0cf13cf77fd311bd4aea4563b1d1eeb1f97f11c7ef", "alt": "Three panels. In each, a block lies on a slope that rises to the right, and the slopes have the same length. From the middle of the block an arrow points straight down, marked F g, and two thinner arrows show its parts: one down the slope, marked F parallel, and one into the slope, marked F perp. (a) A gentle slope: the part down the slope is short, and the part into the slope is almost as long as the weight. (b) A steeper slope: the two parts are closer in length. (c) A slope that is almost a wall: the part down the slope is almost as long as the weight, and the part into the slope is short."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-slope-tilts", "source": "figs/S14/s14-10-slope-tilts.py", "function": "slope_tilts", "labels": ["fig:frc-slope-tilts"], "sha256": "9a00820fdc4edef0b4cc9cc952374e05c3ec19add76a1ad8bcada41495bced18", "sidecar": "2730fe1d6fca496012c08d0cf13cf77fd311bd4aea4563b1d1eeb1f97f11c7ef", "alt": "Three panels. In each, a block lies on a slope that rises to the right, and the slopes have the same length. From the middle of the block an arrow points straight down, marked F g, and two thinner arrows show its parts: one down the slope, marked F parallel, and one into the slope, marked F perp. (a) A gentle slope: the part down the slope is short, and the part into the slope is almost as long as the weight. (b) A steeper slope: the two parts are closer in length. (c) A slope that is almost a wall: the part down the slope is almost as long as the weight, and the part into the slope is short."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,8 +112,6 @@
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(-0.936, 0.348, 0.348, 0.936, 74.59, 31.773)"/>
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 79.71 -28.23 L 86.03 -45.13 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.35, 0.935, 0.935, -0.35, 83.153, 45.828)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 72.4 -30.95 L 79.71 -50.51 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 87.02 -47.79 L 79.71 -50.51 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="59.651" y="34.821"/>
 </g>
@@ -176,8 +174,6 @@
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.799, 0.6, 0.6, 0.799, 204.849, 26.713)"/>
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 214.16 -19.05 L 223.14 -31.04 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.599, 0.799, 0.799, -0.599, 219.622, 32.003)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 203.47 -27.07 L 214.16 -41.33 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 224.85 -33.31 L 214.16 -41.33 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="190.526" y="30.943"/>
 </g>
@@ -239,8 +235,6 @@
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(-0.435, 0.899, 0.899, 0.435, 324.788, 26.042)"/>
 <path fill="none" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 334.01 -9.78 L 340.21 -12.77 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
 <path fill="#1d4ed8" stroke-width="0.794" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.9, 0.434, 0.434, -0.9, 335.978, 14.442)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 325.28 -27.81 L 334.01 -32.06 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 342.77 -14 L 334.01 -32.06 " transform="matrix(0.999, 0, 0, -0.999, -2.114, 2.496)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="312.202" y="31.679"/>
 </g>

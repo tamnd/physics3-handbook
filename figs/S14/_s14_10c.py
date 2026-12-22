@@ -1,7 +1,8 @@
 """S14, Chapter 10, the problems and the solutions (part W3): the numbers of exercises.md and solutions.md, shared by
 the figures s14-10-exr-... Every body, slope and reading is made up for the problems, except the coefficients of the
 table of sec:frc-friction (Table 6.1 of OpenStax University Physics 1, ling2016). Run this file to print
-every number that the problems and the solutions give; each assert holds the printed digits. g is \\const{g}, 9.81 m/s^2.
+every number that the problems and the solutions give; each assert holds the printed digits.
+g is \\const{g}, 9.81 m/s^2.
 
 ICE (exr:frc-ice): a boy of 50 kg in ordinary shoes, pushed in the back with a level push; shoes on wood mu_s = 0.9,
 shoes on ice mu_s = 0.1 and mu_k = 0.05 (the table). Pushes of 30 N and 60 N on the ice.
@@ -205,6 +206,28 @@ assert (f(math.hypot(0.400, 0.916), 4), f(0.400 / 0.916, 4), f(sum(TL) / 5, 3), 
 CLAIM_PARK = 1.0 * 1200 * G          # exr:frc-claims (b): mu_s m g of a parked car, which is not the friction
 assert f(CLAIM_PARK, 0) == "11772"
 
+
+# ------------------------------------------------------------------------------------------------ drawing helper
+def car_on(c, s, mid, w=4.2, h=1.6, facing=1, fill="muted!30"):
+    """The car of _s14_08a.car_side (the same outline, wheels and window) standing on the Slope s, with its middle
+    `mid` along the slope and its front up the slope (facing=1) or down it (facing=-1). phb is imported here, so
+    that the numbers above run without it. Gives back the middle of the roof."""
+    from phb.figlib import style
+
+    def P(x, y):
+        return tuple(s.at(mid + facing * (x - w / 2), y))
+
+    yb = 0.1 * w
+    body = [(0, yb), (w, yb), (w, yb + 0.45 * h), (0.78 * w, yb + 0.55 * h), (0.62 * w, yb + h), (0.22 * w, yb + h),
+            (0.08 * w, yb + 0.55 * h), (0, yb + 0.5 * h)]
+    c.path([P(*q) for q in body], color="ink", width=style.VECTOR, closed=True, fill=fill)
+    win = [(0.27 * w, yb + 0.58 * h), (0.27 * w, yb + 0.9 * h), (0.58 * w, yb + 0.9 * h), (0.68 * w, yb + 0.58 * h)]
+    c.path([P(*q) for q in win], color="ink", width=style.CTRL, closed=True, fill="white")
+    for x in (0.22 * w, 0.78 * w):
+        c.circle(P(x, 0.1 * w), 0.1 * w, color="ink", width=style.VECTOR, fill="ink!70")
+    return P(0.42 * w, yb + h)
+
+
 if __name__ == "__main__":
     print(f"ice: F_g {ICE_FG} N, wood limit {ICE_WOOD:.2f} N, ice limit {ICE_LIM:.2f} N, kinetic {ICE_KIN:.3f} N, "
           f"a {ICE_A:.4f} m/s^2")
@@ -220,7 +243,8 @@ if __name__ == "__main__":
     print(f"skid: a {SK_A:.3f} v {SK_V:.3f} m/s = {SK_V * 3.6:.2f} km/h; range {[round(v, 3) for v in SK_RANGE]} "
           f"= {[round(v * 3.6, 2) for v in SK_RANGE]} km/h; ABS {SK_ABS:.3f} m")
     print("probe F_N", [round(x, 3) for x in PR_FN], "mu_s", [round(x, 4) for x in PR_MUS], "mu_k",
-          [round(x, 4) for x in PR_MUK], f"means {sum(PR_MUS) / 4:.4f} {sum(PR_MUK) / 4:.4f}, side {PR_SIDE}")
+          [round(x, 4) for x in PR_MUK], f"means {sum(PR_MUS) / 4:.4f} {sum(PR_MUK) / 4:.4f},",
+          f"side {PR_SIDE[0]:.4f} {PR_SIDE[1]:.4f}")
     print(f"hill: L {HL_L:.4f} a {HL_A:.4f} x {HL_X:.3f}; level a {HL_A0:.4f} x {HL_X0:.3f}")
     print(f"drive: F {DR_F:.2f} N a2 {DR_A2:.4f} t2 {DR_T2:.3f} a4 {DR_A4} t4 {DR_T4:.3f}; wet t2 {DR_T2 / DR_WET:.3f} "
           f"t4 {DR_T4 / DR_WET:.3f}")
