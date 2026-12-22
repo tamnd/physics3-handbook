@@ -2,7 +2,7 @@
 title: "Lab: a pendulum at six lengths"
 ---
 
-In Chapter 5 you timed one pendulum. You needed the centre of mass of the phone, and you found it by balancing the phone on a pencil. A fit at several lengths finds that position by itself, from the intercept. Can one line give both $g$ and the hidden length, each with its uncertainty?
+In Chapter 5 you timed one pendulum. You needed the centre of mass of the phone, and you found it by balancing the phone on a pencil. A fit at several lengths finds that position by itself, from the intercept (@fig:lsq-lab-setup). Can one line give both $g$ and the hidden length, each with its uncertainty?
 
 ::: figure fig:lsq-lab-setup {fig=f2-09-lab-setup width=1}
 The set-up of the lab, not to scale. (a) A heavy book holds the thread on a shelf, and the thread runs over the sharp edge. The phone in its zip bag hangs below and swings in a plane. A tape measures $L$ from the edge to the top of the bag. The centre of mass of the phone, marked by a cross, lies a distance $c$ below the top of the bag. (b) The six lengths, from 0.300 m to 1.500 m in steps of 0.240 m, drawn side by side as six threads of different length.
@@ -61,14 +61,14 @@ and $u(c) = \qty{1.73}{mm}$. Without the covariance the result would be 1.60 mm.
 *The covariance of g and c.* Both come from the same line, so they are correlated. Their correlation coefficient is $+0.90$: a fit that gives too large a $g$ tends to give too large a $c$ as well. @fig:lsq-lab-result shows the pair as an ellipse.
 
 ::: figure fig:lsq-lab-result {fig=f2-09-lab-result width=0.8}
-The result of the simulated lab in the plane of $g$ (horizontal) and $c$ (vertical). The dot is the fit, $g = 9.8152$ m/s² and $c = 81.3$ mm. The ellipse of one standard uncertainty around it is tilted up to the right, for a correlation of $+0.90$. The values used to simulate the readings, 9.8100 m/s² and 80.0 mm, lie inside the ellipse, marked by a cross.
+The result of the simulated lab in the plane of $g$ (horizontal) and $c$ (vertical). The dot is the fit, $g = 9.8152$ m/s² and $c = 81.3$ mm. The ellipse of one standard uncertainty around it is tilted up to the right, for a correlation of $+0.90$. The values used to simulate the readings, 9.8100 m/s² and 80.0 mm, lie just outside the lower right edge of the ellipse, marked by a cross.
 :::
 
 *The milestone.* Predict the period at $L = \qty{0.900}{m}$. The line gives $T^2 = A + 0.900\,B = \qty{3.94699}{s^2}$, and @eq:lsq-band gives $u(T^2) = \qty{0.00323}{s^2}$, with the covariance. So $T = \qty{1.98670}{s}$ with $u(T) = u(T^2)/(2T) = \qty{0.00081}{s}$. If you used $g$ and $c$ as independent, you would find 0.00255 s, three times as large. Now set $L = \qty{0.900}{m}$, time 20 periods, and compare with the test of @sec:cmb-two-results.
 
 ## Comparison and limits
 
-The simulated readings return $g$ within 0.28 of its standard uncertainty of the value used to make them, and $c$ within 0.76. With real readings, compare $g$ with your pendulum of Chapter 5 and the falling ball of Chapter 8, by the test of compatibility. Compare $c$ with the balance line of Chapter 5.
+The simulated readings return $g$ within 0.28 of its standard uncertainty of the value used to make them, and $c$ within 0.76. One at a time, both are close. As a pair they lie just outside the ellipse of @fig:lsq-lab-result: with a correlation of $+0.90$, a $c$ that is 0.76 of its uncertainty low should come with a $g$ about 0.68 of its uncertainty low, not 0.28. With real readings, compare $g$ with your pendulum of Chapter 5 and the falling ball of Chapter 8, by the test of compatibility. Compare $c$ with the balance line of Chapter 5.
 
 The fit rests on a model, and the model has limits:
 

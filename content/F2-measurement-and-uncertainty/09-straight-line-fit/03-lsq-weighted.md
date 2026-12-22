@@ -23,7 +23,7 @@ $S_{xx}$ measures how far the points spread along $x$, each counted by its weigh
 @fig:lsq-weighted shows what the weights do. Take the five lengths of the spring, and suppose that you read the fourth length with a worse method. Then its $u$ is 6 mm against 1.5 mm for the others. Its weight drops by a factor of 16, to 1.5 percent of the total. The fit then follows the other four points, and the slope moves from 0.487 to 0.4895 m/kg.
 
 ::: figure fig:lsq-weighted {fig=f2-09-weighted width=0.8 interactive=lsq-weights}
-The five simulated lengths of the spring. The fourth point carries a bar of 6 mm, and the others bars of 1.5 mm. The dashed line is the fit with equal weights, with the slope 0.487 m/kg. The solid line is the weighted fit, with the slope 0.4895 m/kg. It passes close to the four points with small bars and leaves the fourth point 2.6 mm below it. In the moving figure the reader changes the uncertainty of one point, and the weighted line turns.
+The five simulated lengths of the spring. The vertical axis shows the length minus the reference line $L_\mathrm{r} = \qty{0.250}{m} + (\qty{0.490}{m/kg})\,m$, in millimetres, so that the millimetres show. The fourth point carries a bar of 6 mm, and the others bars of 1.5 mm. The dashed line is the fit with equal weights, with the slope 0.487 m/kg. The solid line is the weighted fit, with the slope 0.4895 m/kg. It passes close to the four points with small bars and leaves the fourth point 2.6 mm below it. In the moving figure a slider changes the uncertainty of the fourth point, and the weighted line turns.
 :::
 
 A large $u$ is not a reason to drop a point. The point still enters the fit, with less say. And a point far from the others is not a reason to give it a large $u$. The weights must come from your knowledge of each measurement, made before you see the residuals.
@@ -45,12 +45,12 @@ Fit the line $T^2 = A + BL$ to the six simulated points of @sec:lsq-linear-laws,
 *Estimate.* From the first to the last point $T^2$ grows by 4.83 s² over 1.2 m, so $B \approx 4.02$ s²/m and $g = 4\pi^2/B \approx 9.8$ m/s².
 
 *Solve.* The weights are $1/0.0051176^2 = \qty{38182}{s^{-4}}$ at 0.300 m, down to $\qty{9414}{s^{-4}}$ at 1.260 m. They add to $W = \qty{119749}{s^{-4}}$, and the shortest length has 31.9 percent of the total. The weighted centroid is $\bar{x}_\mathrm{w} = \qty{0.73665}{m}$ and $\bar{y}_\mathrm{w} = \qty{3.28991}{s^2}$, and $S_{xx} = \qty{19211.45}{m^2 s^{-4}}$. By @eq:lsq-b-w,
-$$ B = \qty{4.02241}{s^2/m} , \qquad A = \bar{y}_\mathrm{w} - B \bar{x}_\mathrm{w} = \qty{0.32679}{s^2} . $$
-Then $g = 4\pi^2/B = 39.4784/4.02241 = \qty{9.8146}{m/s^2}$. @sec:lsq-parameter-uncertainty gives $u(B) = 1/\sqrt{S_{xx}} = \qty{0.0072147}{s^2/m}$, so $u(g) = g\, u(B)/B = \qty{0.0176}{m/s^2}$.
+$$ B = \qty{4.02241}{s^2/m} , \qquad A = \bar{y}_\mathrm{w} - B \bar{x}_\mathrm{w} = \qty{0.3268}{s^2} . $$
+Then $g = 4\pi^2/B = 39.4784/4.02241 = \qty{9.8146}{m/s^2}$. @sec:lsq-parameter-uncertainty gives $u(B) = 1/\sqrt{S_{xx}} = \qty{0.0072147}{s^2/m}$, so $u(g)/g = u(B)/B$ and $u(g) = 9.8146 \times 0.0072147/4.02241 = \qty{0.0176}{m/s^2}$.
 
 *Check.* The line through the first and the last point has the slope $(6.35695 - 1.53017)/1.2 = \qty{4.0223}{s^2/m}$, close to the fit. The fit with equal weights gives $B = \qty{4.01995}{s^2/m}$ and $g = \qty{9.8206}{m/s^2}$, which differs from the weighted value by a third of $u(g)$.
 
-*Meaning.* The simulated readings were made with $g = \qty{9.8100}{m/s^2}$, and the fit finds $\qty{9.8146}{m/s^2}$ with $u = \qty{0.0176}{m/s^2}$, a difference of 0.26 standard uncertainties. The intercept is not zero: $A/B = \qty{0.0812}{m}$ is the distance from the top of the bag to the centre of mass of the phone.
+*Meaning.* The simulated readings were made with $g = \qty{9.8100}{m/s^2}$, and the fit finds $\qty{9.8146}{m/s^2}$ with $u = \qty{0.0176}{m/s^2}$, a difference of 0.26 standard uncertainties. The intercept is not zero. The ratio $A/B$ is $0.3268/4.02241 = \qty{0.0812}{m}$, the distance from the top of the bag to the centre of mass of the phone.
 :::
 
 @fig:lsq-pendulum-fit draws the fit with its residuals.

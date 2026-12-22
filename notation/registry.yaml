@@ -1527,6 +1527,9 @@ symbols:
     local:
       - scope: F2
         meaning: the degrees of freedom of an uncertainty
+      # F2 chapter 9, Fitting a straight line
+      - scope: F2/09-straight-line-fit
+        meaning: the frequency of light
       - scope: F1
         meaning: the kinematic viscosity of a fluid, its viscosity over its density
   - latex: '\mathrm{Ma}'

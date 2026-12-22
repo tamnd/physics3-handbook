@@ -23,7 +23,7 @@ A law written as a line in suitable variables is a **linearized law**. Three mor
 The logarithm needs a number without a unit, so we divide $\theta$ by its unit first. The pendulum and the spring are lines in the measured quantities. The cooling becomes a line only after a function, the logarithm, acts on the readings (@fig:lsq-cooling).
 
 ::: figure fig:lsq-cooling {fig=f2-09-cooling width=1}
-A cup of water cooling in a room, from simulated readings every 2 minutes for 20 minutes. (a) The excess temperature $\theta$ against the time, on a linear scale: the points fall on a curve that flattens. (b) The same points with $\ln(\theta/\mathrm{K})$ on the vertical axis: they lie on a straight line. The bars of panel (b) grow from left to right, from 0.004 to 0.015.
+A cup of water cooling in a room, from simulated readings every 2 minutes for 20 minutes. (a) The excess temperature $\theta$ against the time, on a linear scale: the points fall on a curve that flattens. (b) The same points with $\ln(\theta/\mathrm{K})$ on the vertical axis: they lie on a straight line. The bars of panel (b), drawn ten times longer, grow from left to right, from 0.004 to 0.015.
 :::
 
 ## The uncertainty of the new variable
@@ -64,7 +64,7 @@ The six lengths and periods in the table below come from the lab of @sec:lsq-pen
 The oldest way to fit a line is a ruler. You lay it so that the points scatter evenly on both sides, and read the slope. A common shortcut is the line through the first and the last point. @fig:lsq-by-eye shows it for the five lengths of a spring of @sec:lsq-least-squares.
 
 ::: figure fig:lsq-by-eye {fig=f2-09-by-eye width=0.8}
-The length of a spring against the hanging mass, five simulated readings with bars of 1.5 mm. The dashed line joins the first and the last point and has the slope 0.490 m/kg. The solid line is the least-squares line of @sec:lsq-least-squares, with the slope 0.487 m/kg. The two lines differ most at the fourth point, which lies below both.
+The length of a spring against the hanging mass, five simulated readings with bars of 1.5 mm. The vertical axis shows the length minus the reference line $L_\mathrm{r} = \qty{0.250}{m} + (\qty{0.490}{m/kg})\,m$, in millimetres, so that the millimetres show. The dashed line joins the first and the last point and has the slope 0.490 m/kg. The solid line is the least-squares line of @sec:lsq-least-squares, with the slope 0.487 m/kg. The fourth point lies below both lines.
 :::
 
 The line by eye has three problems. Two people draw two lines, so the result depends on the person. The line gives no uncertainty for its slope. You could draw the steepest and the flattest lines that still look right, but that is a guess. And the line through the end points ignores the points between them. It also takes the errors of the two end points in full. The rule of the next section has none of these problems.

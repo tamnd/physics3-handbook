@@ -141,6 +141,14 @@ title: Solutions
 (a) The sensitivities of $d_i$ are $+1$ to $y_i$ and $-B$ to $x_i$, and the errors are independent. (b) $B\,u(L) = 4.022 \times 0.0005 = \qty{0.00201}{s^2}$, so $u_\mathrm{eff} = \sqrt{0.00512^2 + 0.00201^2} = \qty{0.00550}{s^2}$. (c) An error shared by all points is not independent. A tape short by 1 mm moves every $L$ by 1 mm; the fit absorbs it in $c$, and $g$ does not change.
 :::
 
+::: answer exr:lsq-phone-size
+(a) $k = \qty{0.0510}{m}$. (b) About $\qty{0.0276}{s^2}$ at 0.380 m and $\qty{0.0066}{s^2}$ at 1.580 m. (c) The shortest point rises by 5.0 times its $u_\mathrm{eff}$. The residuals would curve, high at the short end. (d) The phone in its bag does not turn fully with the string.
+:::
+
+::: solution exr:lsq-phone-size
+(a) $k^2 = (0.160^2 + 0.075^2)/12 = \qty{0.002602}{m^2}$, so $k = \qty{0.0510}{m}$. (b) With $g = \qty{9.81}{m/s^2}$, the extra term at the shortest length is $(4\pi^2/g)\,k^2/\ell = 39.478 \times 0.002602/(9.81 \times 0.380) = \qty{0.0276}{s^2}$. At 1.580 m it is $\qty{0.0066}{s^2}$. (c) The ratio $0.0276/0.0055$ is 5.0, so the shortest point would sit five standard uncertainties above a straight line. The fit absorbs part of the extra term in $A$ and $B$. The rest shows as a curve in the residuals, high at the short end. (d) The phone hangs in a bag on a thread, so it does not turn rigidly with the thread. Part of its rotation is free, and the true extra term is smaller.
+:::
+
 ::: hint exr:lsq-phone-size
 $k^2 = (0.160^2 + 0.075^2)/12 = \qty{0.00260}{m^2}$. The extra $T^2$ is $(4\pi^2/g)\,k^2/\ell$; it is near $\qty{0.028}{s^2}$ at 0.380 m. For (d), ask whether the phone turns with the string.
 :::

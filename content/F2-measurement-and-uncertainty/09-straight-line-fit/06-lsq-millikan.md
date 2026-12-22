@@ -19,7 +19,7 @@ Each first fit has only 2 or 3 degrees of freedom, so these $u(P_\mathrm{s})$ ar
 The frequencies come from the wavelengths in air, $\nu = c/\lambda$, and are known far better than $P_\mathrm{s}$. The first condition of @sec:lsq-weighted holds. @fig:lsq-millikan shows both stages.
 
 ::: figure fig:lsq-millikan {fig=f2-09-millikan width=1}
-Millikan's readings for sodium, 1916. (a) The first stage: $\sqrt{D}$ against $P$ for the six lines of mercury. Each set of four or five points has its own least-squares line, extended to the axis $\sqrt{D} = 0$. The crossings are the six stopping readings. (b) The second stage: the stopping readings against the frequency, from $5.49 \times 10^{14}$ Hz to $11.83 \times 10^{14}$ Hz, and the weighted line. The bars show one standard uncertainty from the first fits. (c) The residuals of panel (b) in units of their uncertainties, between $-2.3$ and $+1.3$.
+Millikan's readings for sodium, 1916. (a) The first stage: $\sqrt{D}$ against $P$ for the six lines of mercury. Each set of four or five points has its own least-squares line, extended to the axis $\sqrt{D} = 0$. The crossings are the six stopping readings. (b) The second stage: the stopping readings against the frequency, from $5.49 \times 10^{14}$ Hz to $11.83 \times 10^{14}$ Hz, and the weighted line. The bars, one standard uncertainty from the first fits, are smaller than the dots. (c) The residuals of panel (b) in units of their uncertainties, between $-2.3$ and $+1.3$.
 :::
 
 The unweighted fit reproduces Volume Q1: $h/e = (4.1712 \pm 0.0565) \times 10^{-15}$ V s, where the $u$ comes from the scatter, $s = 0.028$ V. With the modern $e$, that is $h = (6.683 \pm 0.091) \times 10^{-34}$ J s.

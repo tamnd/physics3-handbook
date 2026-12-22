@@ -33,7 +33,7 @@ A resistor carries five currents set by a supply, and a voltmeter reads the volt
 :::
 
 ::: figure fig:lsq-exr-ohm {fig=f2-09-exr-ohm width=0.8}
-A circuit of @exr:lsq-ohm: a supply, an ammeter and a resistor in a loop, with a voltmeter across the resistor. Beside it, the five simulated readings of voltage against current, from 10 mA to 50 mA, with bars of $\pm \qty{0.010}{V}$.
+A circuit of @exr:lsq-ohm: a supply, an ammeter and a resistor in a loop, with a voltmeter across the resistor. Beside it, the five simulated readings of voltage against current, from 10 mA to 50 mA, with bars of $\pm \qty{0.010}{V}$, too short to show beyond the dots.
 :::
 
 ::: exercise exr:lsq-cooling {level=2 kind=data}
@@ -85,7 +85,7 @@ The lab treats the phone as a point. Suppose instead that the phone, 0.160 m by 
 :::
 
 ::: figure fig:lsq-exr-phone {fig=f2-09-exr-phone width=0.7}
-The phone of @exr:lsq-phone-size as a rectangle 0.160 m by 0.075 m, hanging below a pivot. A dashed line runs from the pivot to the centre of the rectangle and is labelled $\ell$.
+The phone of @exr:lsq-phone-size as a rectangle 0.160 m by 0.075 m, hanging by two threads from a pivot. A dashed line runs from the pivot to the centre of the rectangle and is labelled $\ell$.
 :::
 
 ## Millikan, Norris and the lab
@@ -103,7 +103,7 @@ A seconds pendulum has the period 2 s. Use the lab result $A = \qty{0.327035}{s^
 :::
 
 ::: figure fig:lsq-exr-seconds {fig=f2-09-exr-seconds width=0.8}
-The fitted line of the simulated lab, $T^2$ against $L$ from 0.8 m to 1.0 m, with its band of $\pm u(y_0)$. A horizontal dashed line at $T^2 = \qty{4}{s^2}$ meets the line, and a vertical dashed line drops from there to the axis of $L$, labelled $L_\mathrm{s}$.
+The fitted line of the simulated lab, $T^2$ against $L$ from 0.8 m to 1.0 m, with its band of $\pm u(y_0)$, which at this scale is thinner than the line. A horizontal dashed line at $T^2 = \qty{4}{s^2}$ meets the line, and a vertical dashed line drops from there to the axis of $L$, labelled $L_\mathrm{s}$.
 :::
 
 ::: exercise exr:lsq-lab-own {level=2 kind=context}

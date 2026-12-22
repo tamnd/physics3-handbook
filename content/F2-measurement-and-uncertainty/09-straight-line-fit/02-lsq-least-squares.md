@@ -10,10 +10,10 @@ Take $n$ points $(x_i, y_i)$ and a trial line $y = A + Bx$. The residual of poin
 $$ d_i = y_i - A - B x_i . $$ {#eq:lsq-residual}
 A good line has small residuals. They have both signs, so their plain sum can be zero for a bad line. Their squares are all positive, and we choose the line that makes the sum of the squares smallest:
 $$ S(A, B) = \sum_{i=1}^{n} (y_i - A - B x_i)^2 . $$ {#eq:lsq-sum}
-This is the method of least squares. @fig:lsq-residuals shows the residuals as vertical segments, and the moving figure lets you drag a line and watch $S$ change.
+This is the method of least squares. @fig:lsq-residuals shows the residuals as vertical segments, and in the moving figure sliders set a trial line while you watch $S$ change.
 
 ::: figure fig:lsq-residuals {fig=f2-09-residuals width=0.8 interactive=lsq-drag-line}
-The five simulated lengths of the spring and the least-squares line. A vertical segment joins each point to the line; its length is the residual. The cross marks the centroid of the points, at 0.300 kg and 0.3972 m, and the line passes through it. The sum of the squared residuals is $5.9 \times 10^{-6}$ m². In the moving figure the reader drags a trial line, and the segments and their sum of squares change with it.
+The five simulated lengths of the spring and the least-squares line. The vertical axis shows the length minus the reference line $L_\mathrm{r} = \qty{0.250}{m} + (\qty{0.490}{m/kg})\,m$, in millimetres, so that the millimetres show. A vertical segment joins each point to the line; its length is the residual. The cross marks the centroid of the points, at 0.300 kg and 0.3972 m, and the line passes through it. The sum of the squared residuals is $5.9 \times 10^{-6}$ m². In the moving figure two sliders set the height and the slope of a trial line, and the segments and their sum of squares change with it. A third slider snaps the line to the least-squares line.
 :::
 
 Why squares, and not the absolute values? There are three reasons. The squares give equations that you can solve on paper. For a single quantity the rule gives the mean, as @sec:rep-mean showed, and Chapter 8 used it for the weighted mean. Suppose the errors of the $y_i$ are independent and Gaussian with one standard deviation. Then the least-squares line is the line that makes the readings most probable. The rule holds without the Gaussian, but that is where it is best.
@@ -45,7 +45,7 @@ A spring hangs from a hook, and you hang masses of 0.100 kg to 0.500 kg from it.
 
 *Solve.* The sums are exact: $n = 5$, $\sum m_i = \qty{1.5}{kg}$, $\sum L_i = \qty{1.986}{m}$, $\sum m_i^2 = \qty{0.55}{kg^2}$ and $\sum m_i L_i = \qty{0.6445}{kg m}$. Then $\Delta = 5 \times 0.55 - 1.5^2 = \qty{0.5}{kg^2}$. By @eq:lsq-ab,
 $$ B = \frac{5 \times 0.6445 - 1.5 \times 1.986}{0.5} = \qty{0.487}{m/kg} , \qquad A = \frac{0.55 \times 1.986 - 1.5 \times 0.6445}{0.5} = \qty{0.2511}{m} . $$
-So $k = 9.81/0.487 = \qty{20.14}{N/m}$.
+So $k = g/B = 9.81/0.487 = \qty{20.14}{N/m}$, with $g = \qty{9.81}{m/s^2}$ taken as exact here.
 
 *Check.* The centroid is $\bar{m} = \qty{0.300}{kg}$ and $\bar{L} = \qty{0.3972}{m}$, and $0.2511 + 0.487 \times 0.300 = 0.3972$. The residuals are $+0.2$, $+0.5$, $-0.2$, $-1.9$ and $+1.4$ mm, and they add to zero.
 
@@ -59,7 +59,7 @@ The normal equations have a picture. Write the $n$ readings as one vector $\math
 $S$ is the squared length of $\mathbf{d}$. It is shortest when $\mathbf{d}$ is at a right angle to the plane. So the fit is the orthogonal projection of $\mathbf{y}$ onto the plane (@fig:lsq-projection). A right angle to the plane means a zero dot product with both $\mathbf{1}$ and $\mathbf{x}$: $\sum d_i = 0$ and $\sum x_i d_i = 0$. These are the normal equations of @eq:lsq-normal again. Least squares and orthogonal projection are taught in math3:A1, Chapters 10 and 11.
 
 ::: figure fig:lsq-projection {fig=f2-09-projection width=0.7}
-A sketch, not to scale, of the fit as a projection. A grey parallelogram is the plane of the model, spanned by the arrows $\mathbf{1}$ and $\mathbf{x}$. The arrow $\mathbf{y}$ of the data rises out of the plane. A dashed arrow $\mathbf{d}$ drops from its tip to the plane and meets it at the point $A\mathbf{1} + B\mathbf{x}$ of the fit. A small square marks the right angle.
+A sketch, not to scale, of the fit as a projection. A grey parallelogram is the plane of the model, spanned by the arrows $\mathbf{1}$ and $\mathbf{x}$. The arrow $\mathbf{y}$ of the data rises out of the plane. A dashed arrow $\mathbf{d}$ rises from the point $A\mathbf{1} + B\mathbf{x}$ of the fit in the plane to the tip of $\mathbf{y}$. A small square marks the right angle.
 :::
 
 The picture also shows what least squares cannot do. It finds the best line of the form you chose. If the law is a curve, the projection still returns a line, and only the residuals reveal the mistake (@sec:lsq-residuals).

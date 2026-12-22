@@ -3,7 +3,7 @@ title: Fitting a straight line
 ---
 
 ::: figure fig:lsq-opening {fig=f2-09-opening width=1}
-A phone pendulum at six lengths, from simulated readings. (a) The square of the period, $T^2$, against the length $L$ from the pivot to the top of the bag. The bars show one standard uncertainty. The bars are smaller than the dots. The weighted least-squares line runs through the points, and a grey band of one standard uncertainty of the line surrounds it. The line meets the axis $L = 0$ above zero. (b) The residuals of the six points, in units of their standard uncertainties. They scatter about zero, and none is larger than 1.
+A phone pendulum at six lengths, from simulated readings. (a) The square of the period, $T^2$, against the length $L$ from the pivot to the top of the bag. The bars show one standard uncertainty. The bars are smaller than the dots. The weighted least-squares line runs through the points, and a grey band of one standard uncertainty of the line, drawn at its true width, is thinner than the line itself. The line meets the axis $L = 0$ above zero. (b) The residuals of the six points, in units of their standard uncertainties. They scatter about zero, and none is larger than 1.
 :::
 
 You hang your phone on a thread and let it swing. It times its own period, and you change the length six times. A plot of the period against the length bends. A plot of the square of the period against the length is a straight line, as @fig:lsq-opening shows. The slope of that line is $4\pi^2/g$, so the line holds a value of $g$.
