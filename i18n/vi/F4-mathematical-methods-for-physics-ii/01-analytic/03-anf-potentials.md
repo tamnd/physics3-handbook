@@ -1,7 +1,7 @@
 ---
 title: Các cặp điều hòa và thế phức
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/03-anf-potentials.md
-source_hash: "87a7c879"
+source_hash: "75e1e9b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Hàm $u = x^3 - 3xy^2$ là phần thực của $z^3$. Kiểm tra rằng nó đi�
 
 Nhiều trường của vật lí không thay đổi dọc theo một hướng: trường của một dây dài, của một tấm dài tích điện, của dòng chảy dọc một kênh dài hoặc quanh một ống dài. Một trường như vậy là một trường trong mặt phẳng của một tiết diện. Trong một miền không có điện tích, thế $\phi(x, y)$ của nó thỏa mãn phương trình Laplace của F3, nên nó có thể là phần thực của một hàm giải tích. Gọi hàm đó là
 $$ \Phi(z) = \phi(x, y) + i\psi(x, y) . $$ {#eq:anf-complex-potential}
-Đây là **thế phức**. Phần ảo $\psi$ của nó là bạn đồng hành của $\phi$, tìm được như trong @ex:anf-orthogonal. Theo @eq:anf-orthogonal, điện trường $\mathbf{E} = -\nabla\phi$ chạy dọc theo các đường mức của $\psi$: các đường cong $\psi = \text{const}$ là các đường sức. Trong một dòng chảy, cùng hàm đó được gọi là hàm dòng, và các đường mức của nó là các đường dòng.
+Đây là **thế phức**. Phần ảo $\psi$ của nó là bạn đồng hành của $\phi$, tìm được như trong @ex:anf-orthogonal. Theo @eq:anf-orthogonal, điện trường $\mathbf{E} = -\nabla\phi$ chạy dọc theo các đường mức của $\psi$: các đường cong $\psi = \text{const}$ là các đường sức. Trong một dòng chảy, cùng hàm đó được gọi là **hàm dòng**, và các đường mức của nó là các đường dòng.
 
 Điện trường đến từ đạo hàm. Theo các phương trình Cauchy-Riemann $\Phi' = \phi_x + i\psi_x = \phi_x - i\phi_y$, và với $E_x = -\phi_x$ và $E_y = -\phi_y$,
 $$ E_x - iE_y = -\Phi'(z) , \qquad E_x + iE_y = -\overline{\Phi'(z)} , \qquad |\mathbf{E}| = |\Phi'(z)| . $$ {#eq:anf-field}

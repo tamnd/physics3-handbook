@@ -88,7 +88,7 @@ Follow the root along the walk round the unit circle, this time letting it chang
 One walk round the origin takes the square root to its other branch. (a) The walk round the unit circle from $z = 1$ (arrow) and the cut of the principal root (accent). (b) The root that changes smoothly on the walk, $w = e^{it/2}$: the first round (accent) takes it from $1$ through $i$ to $-1$, and a second round (dashed) brings it back through $-i$. The principal root lies in the shaded right half plane; the smooth root leaves it at $i$, where the walk crosses the cut.
 :::
 
-In physics the cut is a choice of book-keeping, and the branch point is the part with content. An edge of a charged plate, the tip of a crack and the corner of a channel all have potentials with a power such as $\sqrt{z}$ near them, and the branch point sits on the edge (@fig:anf-opening). The potential of the plate near its edge is $\operatorname{Re}\sqrt{z}$ times a constant; its slope, and with it the field, grows as $1/\sqrt{s}$ at the distance $s$ from the edge.
+In physics the cut is a choice of book-keeping, and the branch point is the part with content. An edge of a charged plate, the tip of a crack and the corner of a channel all have potentials with a power such as $\sqrt{z}$ near them, and the branch point sits on the edge (@fig:anf-opening). The potential of the plate near its edge is $\operatorname{Re}\sqrt{z}$ times a constant; its slope, and with it the **field at an edge**, grows as $1/\sqrt{s}$ at the distance $s$ from the edge.
 
 ::: check chk:anf-maps
 1. Find the image of the line $y = 1$ under $w = z^2$, and the point where it crosses the real axis of the $w$ plane.

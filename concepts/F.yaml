@@ -918,15 +918,17 @@
 - id: stream-function
   term:
     en: stream function
+    vi: hàm dòng
   forms:
     en: [stream functions]
-  home: F4/01-analytic
+  home: F4/01-analytic/03-anf-potentials
   prerequisites: [complex-potential]
 - id: field-at-an-edge
   term:
     en: field at an edge
-  home: F4/01-analytic
-  prerequisites: [complex-potential]
+    vi: điện trường ở mép
+  home: F4/01-analytic/01-anf-maps
+  prerequisites: [force-from-potential]
 - id: response-function
   term:
     en: response function

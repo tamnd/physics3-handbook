@@ -1,7 +1,7 @@
 ---
 title: Hàm như những ánh xạ
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/01-anf-maps.md
-source_hash: "f26bee94"
+source_hash: "4f0252c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -92,7 +92,7 @@ Theo dõi căn trên vòng đi quanh đường tròn đơn vị, lần này đ�
 Một vòng đi quanh gốc tọa độ đưa căn bậc hai sang nhánh kia của nó. (a) Vòng đi quanh đường tròn đơn vị từ $z = 1$ (mũi tên) và lát cắt của căn chính (màu nhấn). (b) Căn thay đổi trơn trên vòng đi, $w = e^{it/2}$: vòng thứ nhất (màu nhấn) đưa nó từ $1$ qua $i$ tới $-1$, và vòng thứ hai (nét đứt) đưa nó trở về qua $-i$. Căn chính nằm trong nửa mặt phẳng phải được tô bóng; căn trơn rời nửa mặt phẳng đó tại $i$, nơi vòng đi cắt lát cắt.
 :::
 
-Trong vật lí, lát cắt là một lựa chọn về cách ghi chép, còn điểm rẽ nhánh là phần có nội dung. Mép của một tấm tích điện, đầu của một vết nứt và góc của một kênh dẫn đều có các thế với một lũy thừa như $\sqrt{z}$ ở gần chúng, và điểm rẽ nhánh nằm trên mép (@fig:anf-opening). Thế của tấm gần mép của nó bằng $\operatorname{Re}\sqrt{z}$ nhân một hằng số; độ dốc của nó, và cùng với nó là điện trường, tăng theo $1/\sqrt{s}$ ở khoảng cách $s$ tới mép.
+Trong vật lí, lát cắt là một lựa chọn về cách ghi chép, còn điểm rẽ nhánh là phần có nội dung. Mép của một tấm tích điện, đầu của một vết nứt và góc của một kênh dẫn đều có các thế với một lũy thừa như $\sqrt{z}$ ở gần chúng, và điểm rẽ nhánh nằm trên mép (@fig:anf-opening). Thế của tấm gần mép của nó bằng $\operatorname{Re}\sqrt{z}$ nhân một hằng số; độ dốc của nó, và cùng với nó là **điện trường ở mép**, tăng theo $1/\sqrt{s}$ ở khoảng cách $s$ tới mép.
 
 ::: check chk:anf-maps
 1. Tìm ảnh của đường thẳng $y = 1$ qua $w = z^2$, và điểm nó cắt trục thực của mặt phẳng $w$.

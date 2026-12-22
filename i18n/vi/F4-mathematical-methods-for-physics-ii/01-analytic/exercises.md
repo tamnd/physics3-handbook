@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/exercises.md
-source_hash: "cffb609f"
+source_hash: "336f5f93"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Tính, dưới dạng giá trị chính: (a) $e^{0{,}1 + 0{,}2i}$; (b) $\ln(-2)$
 Thử mỗi hàm bằng các phương trình Cauchy-Riemann, nói nó có đạo hàm ở đâu và giải tích ở đâu, và cho đạo hàm ở nơi nó tồn tại. (a) $f = x^2 + iy^2$. (b) $f = e^x(\cos y - i \sin y)$. (c) $f = 1/z$, với $z \ne 0$, có $u = x/(x^2 + y^2)$ và $v = -y/(x^2 + y^2)$.
 :::
 
-::: exercise exr:anf-exp-estimate {level=1 kind=estimate}
+::: exercise exr:anf-exp-estimate {level=1 kind=estimation}
 Một ô vuông nhỏ của lưới, cạnh $0{,}01$, nằm tại $z_0 = 2 + 0{,}5i$. Ước lượng, với $e \approx 2{,}7$ và không dùng máy tính, cạnh, góc quay và diện tích của ảnh của nó qua $w = e^z$. Sau đó tính chúng.
 :::
 

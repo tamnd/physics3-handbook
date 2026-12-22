@@ -20,7 +20,7 @@ Compute, as principal values: (a) $e^{0.1 + 0.2i}$; (b) $\ln(-2)$ and $\ln i$; (
 Test each function with the Cauchy-Riemann equations, say where it has a derivative and where it is analytic, and give the derivative where it exists. (a) $f = x^2 + iy^2$. (b) $f = e^x(\cos y - i \sin y)$. (c) $f = 1/z$, for $z \ne 0$, with $u = x/(x^2 + y^2)$ and $v = -y/(x^2 + y^2)$.
 :::
 
-::: exercise exr:anf-exp-estimate {level=1 kind=estimate}
+::: exercise exr:anf-exp-estimate {level=1 kind=estimation}
 A small grid square of side $0.01$ sits at $z_0 = 2 + 0.5i$. Estimate, with $e \approx 2.7$ and without a calculator, the side, the turn and the area of its image under $w = e^z$. Then compute them.
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/summary.md
-source_hash: "ce9f5809"
+source_hash: "bcd0eab8"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,13 +19,14 @@ reviewed_by: ""
 
 | Kí hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
-| $z = x + iy$ | một điểm của mặt phẳng của biến | @sec:anf-maps |
-| $w = u + iv$ | một điểm của mặt phẳng của các giá trị | @sec:anf-maps |
-| $u$, $v$ | phần thực và phần ảo của một hàm | @sec:anf-maps |
+| $z$ | một điểm của mặt phẳng của biến, $z = x + iy$ | @sec:anf-maps |
+| $w$ | một điểm của mặt phẳng của các giá trị, $w = u + iv$ | @sec:anf-maps |
+| $u$ | phần thực của một hàm | @sec:anf-maps |
+| $v$ | phần ảo của một hàm | @sec:anf-maps |
 | $\ln z$ | giá trị chính của hàm lôgarit | @sec:anf-maps |
 | $f'(z)$ | đạo hàm phức | @sec:anf-derivative |
 | $h$ | một bước phức | @sec:anf-derivative |
 | $\Phi$ | thế phức | @sec:anf-potentials |
 | $\phi$ | thế, phần thực của $\Phi$ | @sec:anf-potentials |
 | $\psi$ | phần ảo của $\Phi$, không đổi trên một đường sức | @sec:anf-potentials |
-| $\lambda$ | điện tích trên một đơn vị độ dài của một đường dây | @sec:anf-potentials |
+| $\lambda$ | mật độ điện tích dài | @sec:anf-potentials |

@@ -15,13 +15,14 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $z = x + iy$ | a point of the plane of the variable | @sec:anf-maps |
-| $w = u + iv$ | a point of the plane of the values | @sec:anf-maps |
-| $u$, $v$ | the real and the imaginary part of a function | @sec:anf-maps |
+| $z$ | a point of the plane of the variable, $z = x + iy$ | @sec:anf-maps |
+| $w$ | a point of the plane of the values, $w = u + iv$ | @sec:anf-maps |
+| $u$ | the real part of a function | @sec:anf-maps |
+| $v$ | the imaginary part of a function | @sec:anf-maps |
 | $\ln z$ | the principal value of the logarithm | @sec:anf-maps |
 | $f'(z)$ | the complex derivative | @sec:anf-derivative |
 | $h$ | a complex step | @sec:anf-derivative |
 | $\Phi$ | the complex potential | @sec:anf-potentials |
 | $\phi$ | the potential, the real part of $\Phi$ | @sec:anf-potentials |
 | $\psi$ | the imaginary part of $\Phi$, constant on a field line | @sec:anf-potentials |
-| $\lambda$ | the charge per unit length of a line | @sec:anf-potentials |
+| $\lambda$ | the linear charge density | @sec:anf-potentials |

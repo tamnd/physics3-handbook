@@ -34,7 +34,7 @@ The function $u = x^3 - 3xy^2$ is the real part of $z^3$. Check that it is harmo
 
 Many fields of physics do not change along one direction: the field of a long wire, of a long charged plate, of the flow along a long channel or round a long pipe. Such a field is a field in the plane of a cross section. In a region with no charge its potential $\phi(x, y)$ solves the Laplace equation of F3, so it can be the real part of an analytic function. Call that function
 $$ \Phi(z) = \phi(x, y) + i\psi(x, y) . $$ {#eq:anf-complex-potential}
-This is the **complex potential**. Its imaginary part $\psi$ is the partner of $\phi$, found as in @ex:anf-orthogonal. By @eq:anf-orthogonal the field $\mathbf{E} = -\nabla\phi$ runs along the level curves of $\psi$: the curves $\psi = \text{const}$ are the field lines. In a flow the same function is called the stream function, and its level curves are the streamlines.
+This is the **complex potential**. Its imaginary part $\psi$ is the partner of $\phi$, found as in @ex:anf-orthogonal. By @eq:anf-orthogonal the field $\mathbf{E} = -\nabla\phi$ runs along the level curves of $\psi$: the curves $\psi = \text{const}$ are the field lines. In a flow the same function is called the **stream function**, and its level curves are the streamlines.
 
 The field comes from the derivative. By the Cauchy-Riemann equations $\Phi' = \phi_x + i\psi_x = \phi_x - i\phi_y$, and with $E_x = -\phi_x$ and $E_y = -\phi_y$,
 $$ E_x - iE_y = -\Phi'(z) , \qquad E_x + iE_y = -\overline{\Phi'(z)} , \qquad |\mathbf{E}| = |\Phi'(z)| . $$ {#eq:anf-field}

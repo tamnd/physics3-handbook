@@ -1,10 +1,10 @@
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/chapter.yaml
-source_hash: "05196136"
+source_hash: "d70129b7"
 translator: agent
 reviewed_by: ""
 title: Hàm giải tích
 budget: 34
-concepts: [complex-potential]
+concepts: [field-at-an-edge, complex-potential, stream-function]
 figures: [f4-01-opening, f4-01-predict, f4-01-square-map, f4-01-inverse-map, f4-01-exp-map, f4-01-log-cut, f4-01-sqrt-branches, f4-01-difference-quotient, f4-01-turn-stretch, f4-01-harmonic-pair, f4-01-line-charge, f4-01-charge-pair, f4-01-conjugate-field, f4-01-exr-grid, f4-01-exr-field]
 sims: []
 data: []
