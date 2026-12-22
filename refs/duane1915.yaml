@@ -1,0 +1,12 @@
+key: duane1915
+type: article
+authors: [W. Duane, F. L. Hunt]
+title: On X-ray wave-lengths
+journal: Physical Review
+volume: 6
+number: 2
+year: 1915
+pages: 166-172
+doi: 10.1103/PhysRev.6.166
+open: true
+note: Duane and Hunt set a calcite spectrometer at six fixed angles and raise the voltage of a tungsten tube until rays of that wavelength first appear. The least voltage obeys e V = h c / lambda, and the six points give h = 6.39e-27 erg s. The paper is in the public domain; the data set data/Q1/duane-hunt1915 keeps the table.

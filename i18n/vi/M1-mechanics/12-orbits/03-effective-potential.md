@@ -1,7 +1,7 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "0878564a"
+source_hash: "989673fe"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ $$ \frac{\mathrm{d}E}{\mathrm{d}t} = m\,\mathbf{v} \cdot \dot{\mathbf{v}} + \fra
 Theo @eq:kepler-force, $m\dot{\mathbf{v}} = -(GMm/r^3)\,\mathbf{r}$, và hai số hạng triệt tiêu nhau. Vậy $\mathrm{d}E/\mathrm{d}t = 0$ và $E$ không đổi.
 :::
 
-Bây giờ hãy tách động năng thành phần xuyên tâm và phần ngang theo @eq:polar-velocity: $v^2 = \dot r^2 + r^2\dot\theta^2$. Phần ngang được xác định bởi động lượng góc, vì $r\dot\theta = L/(mr)$ theo @eq:L-polar.
+Bây giờ hãy tách động năng thành phần xuyên tâm và phần ngang theo @eq:polar-velocity: $v^2 = \dot r^2 + r^2\dot\theta^2$. Phần ngang được xác định bởi động lượng góc, vì $r\dot\theta = L/(mr)$ theo @eq:l-polar.
 
 ::: derivation der:effective-potential (Phương trình năng lượng theo phương xuyên tâm)
 Thay $v^2 = \dot r^2 + r^2\dot\theta^2$ và $r^2\dot\theta^2 = L^2/(m^2r^2)$ vào @eq:orbit-energy:

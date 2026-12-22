@@ -1,0 +1,12 @@
+key: clette2016
+type: article
+authors: [Frédéric Clette, Laure Lefèvre]
+title: "The New Sunspot Number: Assembling All Corrections"
+journal: Solar Physics
+volume: 291
+number: 9
+year: 2016
+pages: "2629-2651"
+doi: 10.1007/s11207-016-1014-y
+open: false
+note: How version 2.0 of the sunspot number was made in 2015 from the Zurich series, with the corrections of its past jumps and without the old factor 0.6. A1 Chapter 7 uses the series through the data set silso-sunspots.

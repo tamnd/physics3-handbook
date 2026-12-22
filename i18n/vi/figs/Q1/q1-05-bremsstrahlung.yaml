@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-05-bremsstrahlung.py in Vietnamese.
+'nucleus': 'hạt nhân'
+'electron': 'electron'
+'photon $h\nu$': 'photon $h\nu$'
+'A scheme of a dot labelled nucleus plus Ze near the centre. A path labelled electron comes in from the left along a straight line above the nucleus, bends down around it, and leaves to the lower right more slowly, shown by shorter arrows. From the bend a wavy arrow labelled photon h nu goes up to the right.': 'Sơ đồ một chấm có nhãn hạt nhân cộng Ze ở gần giữa. Một đường có nhãn electron đi vào từ bên trái theo một đường thẳng phía trên hạt nhân, uốn cong xuống quanh nó, và rời đi về phía dưới bên phải chậm hơn, thể hiện bằng các mũi tên ngắn hơn. Từ chỗ uốn cong, một mũi tên lượn sóng có nhãn photon h nu đi lên về bên phải.'

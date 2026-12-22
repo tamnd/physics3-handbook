@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-07-shared-input.py in Vietnamese.
+'$\text{shared}$': '$\text{chung}$'
+'$\text{independent}$': '$\text{độc lập}$'
+'(a)~one tape, in mm': '(a)~một thước dây, tính bằng mm'
+'(b)~one caliper, in mm': '(b)~một thước cặp, tính bằng mm'
+'Two panels of right triangles, each with a horizontal leg in the accent colour labelled as the shared part, a vertical leg in grey labelled as the independent part, and a long side labelled u. A key at the top reads shared and independent. (a) In mm: L 1 with the legs 1.386 and 0.3 and the long side u(L 1); below it L 2 with the legs 0.924 and 0.3 and the long side u(L 2). (b) In mm: D with the legs 0.0115 and 0.0029 and the long side u(D); below it H, the same triangle, with the long side u(H).': 'Hai hình gồm các tam giác vuông, mỗi tam giác có một cạnh góc vuông nằm ngang màu nhấn ghi phần chung, một cạnh góc vuông thẳng đứng màu xám ghi phần độc lập, và cạnh dài ghi u. Một chú giải ở trên ghi chung và độc lập. (a) Tính bằng mm: L 1 với các cạnh góc vuông 1,386 và 0,3 và cạnh dài u(L 1); bên dưới là L 2 với các cạnh góc vuông 0,924 và 0,3 và cạnh dài u(L 2). (b) Tính bằng mm: D với các cạnh góc vuông 0,0115 và 0,0029 và cạnh dài u(D); bên dưới là H, cùng một tam giác, với cạnh dài u(H).'

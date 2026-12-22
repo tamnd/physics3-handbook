@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-08-mis-crash.py in Vietnamese.
+'push of A on B': 'lực đẩy của A lên B'
+'push of B on A': 'lực đẩy của B lên A'
+'cart A': 'xe A'
+'cart B': 'xe B'
+'Two graphs against the time in milliseconds, from 0 to 75. (a) The force in newtons, from minus 9 to 9. A hump above the axis and a dip below it start at 10 and end at 60 milliseconds. Above the hump is the mark push of A on B, and below the dip the mark push of B on A. The dip is the mirror image of the hump. (b) The velocity in metres per second, from 0 to 0.9. The line of cart A starts at 0.5 and falls smoothly to 0.3. The line of cart B starts at 0 and rises smoothly to 0.8. Both change only between 10 and 60 milliseconds.': 'Hai đồ thị theo thời gian tính bằng mili giây, từ 0 đến 75. (a) Lực tính bằng niutơn, từ âm 9 đến 9. Một vòm phía trên trục và một vòm trũng phía dưới trục cùng bắt đầu lúc 10 và kết thúc lúc 60 mili giây. Phía trên vòm có ghi lực đẩy của A lên B, và phía dưới vòm trũng có ghi lực đẩy của B lên A. Vòm trũng là ảnh đối xứng của vòm trên. (b) Vận tốc tính bằng mét trên giây, từ 0 đến 0,9. Đường của xe A bắt đầu ở 0,5 và giảm đều đặn xuống 0,3. Đường của xe B bắt đầu ở 0 và tăng đều đặn lên 0,8. Cả hai chỉ thay đổi trong khoảng từ 10 đến 60 mili giây.'
