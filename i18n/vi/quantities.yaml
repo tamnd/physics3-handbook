@@ -630,6 +630,16 @@ position of a line on a photo, in pixels: vị trí của một vạch trên ả
 centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
 coefficient of a calibration: hệ số của phép hiệu chuẩn
 standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp
+
+# T1 Thermal Physics (the other names of T1 are the names above)
+
+thermodynamic temperature: nhiệt độ nhiệt động lực học
+Celsius temperature: nhiệt độ Celsius
+pressure: áp suất
+thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
+resistance of a sensor: điện trở của một cảm biến
+first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
+second coefficient of the curve of a platinum sensor: hệ số thứ hai của đường cong của cảm biến platin
 # A1 chapter 6, section 06 (part D)
 pixels from the hill to the tower in the photo from A: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ A
 pixels from the hill to the tower in the photo from B: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ B

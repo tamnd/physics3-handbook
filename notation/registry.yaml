@@ -232,6 +232,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the volume of a grain of sand
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the volume of a gas
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -284,6 +287,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the angle of a star from the axis of the telescope
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the Celsius temperature
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle between the velocity of a star and the line of sight
@@ -344,6 +350,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the age of the universe
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the thermodynamic temperature
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -931,6 +940,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the time from a radar pulse to its echo
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: a time constant
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1044,6 +1056,9 @@ symbols:
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the position of a line on a photo, in pixels
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: a thermometric property
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -1117,6 +1132,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the pressure of the air
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the pressure
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1425,6 +1443,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the area of a ball across the flow'
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the first coefficient of the curve of a platinum sensor
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the frontal area of a body'
@@ -1506,6 +1527,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the angle of the leg from the vertical at touch-down
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the Celsius temperature where the line of a gas meets zero pressure
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -2390,6 +2414,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 5
       - scope: S14/05-two-dimensions
         meaning: range of a horizontal launch, from the point below the launch point to the landing point
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the resistance of a sensor
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -2875,6 +2902,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the baseline of an interferometer
+      # T1 chapter 1, Temperature
+      - scope: T1/01-temperature
+        meaning: the second coefficient of the curve of a platinum sensor
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -3298,6 +3328,33 @@ symbols:
     macro: 'a_\mathrm{T}'
     meaning: the half-width of a triangular distribution
     volume: F2
+  # T1 Thermal Physics, chapter 1
+  - latex: 'X_0'
+    macro: 'X_0'
+    meaning: the value of a thermometric property in melting ice
+    volume: T1
+  - latex: 'X_{100}'
+    macro: 'X_{100}'
+    meaning: the value of a thermometric property in boiling water
+    volume: T1
+  - latex: '\theta_X'
+    macro: '\theta_X'
+    meaning: the reading on the two-point scale of the property $X$
+    concept: temperature-scale
+    volume: T1
+  - latex: 'T^*'
+    macro: 'T^*'
+    meaning: the reading of a gas thermometer
+    concept: constant-volume-gas-thermometer
+    volume: T1
+  - latex: 'p_\mathrm{tp}'
+    macro: 'p_\mathrm{tp}'
+    meaning: the pressure of a gas thermometer at the triple point of water
+    volume: T1
+  - latex: 'T_\mathrm{tp}'
+    macro: 'T_\mathrm{tp}'
+    meaning: the temperature of the triple point of water
+    volume: T1
   # A1 chapter 6, section 06 (part D)
   - latex: '\Delta n'
     macro: '\Delta n'

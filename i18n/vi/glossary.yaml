@@ -2191,6 +2191,46 @@ entries:
     home: T1
     source: university textbooks
     note: Specific heat capacity is nhiệt dung riêng.
+  # T1, chapter 1
+  - en: thermal equilibrium
+    vi: cân bằng nhiệt
+    home: T1
+    source: GDPT 2018
+  - en: thermometer
+    vi: nhiệt kế
+    home: T1
+    source: GDPT 2018
+  - en: temperature scale
+    vi: thang nhiệt độ
+    home: T1
+    source: GDPT 2018
+    note: As in thang nhiệt độ Celsius and thang nhiệt độ Kelvin.
+  - en: absolute zero
+    vi: độ không tuyệt đối
+    home: T1
+    source: GDPT 2018
+  - en: constant-volume gas thermometer
+    vi: nhiệt kế khí đẳng tích
+    home: T1
+    source: university textbooks
+  - en: ideal-gas temperature scale
+    vi: thang nhiệt độ khí lí tưởng
+    home: T1
+    source: university textbooks
+  - en: International Temperature Scale
+    vi: Thang nhiệt độ quốc tế
+    home: T1
+    source: TCVN
+    note: ITS-90 is Thang nhiệt độ quốc tế 1990.
+  - en: triple point
+    vi: điểm ba
+    home: T1
+    source: university textbooks
+    note: The triple point of water is điểm ba của nước.
+  - en: thermistor
+    vi: điện trở nhiệt
+    home: T1
+    source: university textbooks
   # Q1 (docs/plan/volumes/Q1.md); Q2 adds its terms with its chapters
   - en: classical physics
     vi: vật lí cổ điển

@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-01-predict.py in Vietnamese.
+'melting ice': 'nước đá đang tan'
+'boiling water': 'nước đang sôi'
+'A graph of pressure in kilopascals, from 0 to 150, against the temperature in degrees Celsius, from minus 300 to 100. Two points: 100.0 kilopascals at 0 degrees, in melting ice, and 136.6 kilopascals at 100 degrees, in boiling water. The rest of the graph, down to zero pressure and far below zero degrees, is empty.': 'Một đồ thị của áp suất tính bằng kilôpascal, từ 0 đến 150, theo nhiệt độ tính bằng độ Celsius, từ trừ 300 đến 100. Hai điểm: 100,0 kilôpascal tại 0 độ, trong nước đá đang tan, và 136,6 kilôpascal tại 100 độ, trong nước đang sôi. Phần còn lại của đồ thị, xuống đến áp suất không và xa dưới không độ, để trống.'

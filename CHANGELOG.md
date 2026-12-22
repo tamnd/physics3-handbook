@@ -7,6 +7,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - F4 chapter 1, "Analytic functions", part 2 (en, vi) (#678): flows in the plane (uniform flow, source, vortex, the cylinder with Bernoulli's pressure, circulation and lift), conformal maps (the corner flow and the Joukowski map from circle to plate, ellipse and wing), fields at edges and in gaps (the corner law, the charged strip, the coaxial cable through $\ln z$), the lab "A potential on paper" with pencil graphite, and six misconceptions, with 8 figures, 7 exercises and solutions; the chapter budget is 38 pages by the #390 rule.
+- T1 Thermal Physics: the plan of the volume (docs/plan/volumes/T1.md: budget, fourteen chapters, prefixes, concepts, labs, data sources, figures) and chapter 1, "Temperature", part 1 (en, vi) (Part of #101): thermal equilibrium and the two kinds of wall, the zeroth law and temperature as the label of a class of equilibrium, four thermometers and the disagreement of their two-point scales (platinum by IEC 60751, type K by NIST Monograph 175, a thermistor), the constant-volume gas thermometer and its limit of zero filling, absolute zero and the kelvin by the triple point of water, with 13 exercises with answers and solutions, simulated readings marked as simulated, and 17 figures.
 
 ## [0.1.11] - 2026-12-22
 
