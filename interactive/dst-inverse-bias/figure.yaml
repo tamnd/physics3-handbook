@@ -1,0 +1,81 @@
+# A1, chapter 6, fig:dst-inverse-bias. The still (figs/A1/a1-06-inverse-bias.py) shows a model of a star at 1 kpc,
+# true parallax 1 mas, measured with a normal error of 30 percent: (a) the bell curve of the measured parallax and
+# (b) the lopsided curve of the distance 1/varpi, with the band of one standard deviation carried over. The reader
+# sets the relative error f of the parallax. The model gives the ends of the band, 1/(1 + f) and 1/(1 - f) kpc, the
+# peak of the curve of the distances, 2/(1 + sqrt(1 + 8 f^2)) kpc, the share of distances beyond 2 kpc, the share of
+# negative parallaxes, and the mean of 1/varpi by the series of sec:dst-gaia, (1 + f^2) kpc. The series is good while
+# its next term, 3 f^4, is at most a tenth of f^2, up to f = 18 percent; above that the figure says that it fails.
+# At the start value, f = 30 percent, the figure is the still.
+inputs:
+  - key: f
+    label:
+      en: "Relative error of the parallax, <var>f</var> = <var>σ</var><sub>ϖ</sub>/<var>ϖ</var><sub>0</sub> (%)"
+      vi: "Sai số tương đối của thị sai, <var>f</var> = <var>σ</var><sub>ϖ</sub>/<var>ϖ</var><sub>0</sub> (%)"
+    min: 1
+    max: 50
+    step: 1
+    start: 30
+readout:
+  - key: lo
+    label:
+      en: "Distance from <var>ϖ</var><sub>0</sub> + <var>σ</var><sub>ϖ</sub>"
+      vi: "Khoảng cách từ <var>ϖ</var><sub>0</sub> + <var>σ</var><sub>ϖ</sub>"
+    unit: "kpc"
+    digits: 2
+  - key: hi
+    label:
+      en: "Distance from <var>ϖ</var><sub>0</sub> − <var>σ</var><sub>ϖ</sub>"
+      vi: "Khoảng cách từ <var>ϖ</var><sub>0</sub> − <var>σ</var><sub>ϖ</sub>"
+    unit: "kpc"
+    digits: 2
+  - key: peak
+    label:
+      en: "Peak of the distances"
+      vi: "Đỉnh của các khoảng cách"
+    unit: "kpc"
+    digits: 2
+  - key: mean
+    label:
+      en: "Mean of 1/<var>ϖ</var> by the series, (1 + <var>f</var><sup>2</sup>) × 1 kpc"
+      vi: "Trung bình của 1/<var>ϖ</var> theo chuỗi, (1 + <var>f</var><sup>2</sup>) × 1 kpc"
+    unit: "kpc"
+    digits: 3
+  - key: tail
+    label:
+      en: "Distances beyond 2 kpc"
+      vi: "Khoảng cách xa hơn 2 kpc"
+    unit: "%"
+    digits: 2
+  - key: neg
+    label:
+      en: "Negative parallaxes, with no distance"
+      vi: "Thị sai âm, không cho khoảng cách"
+    unit: "%"
+    digits: 2
+say:
+  series:
+    en: "The measured parallaxes scatter symmetrically about the true 1 mas. One standard deviation on each side gives the distances {lo} and {hi} kpc about the true 1 kpc, and the curve of the distances peaks at {peak} kpc. The error is small enough for the series: the mean of 1/ϖ is about (1 + f²) × 1 kpc = {mean} kpc."
+    vi: "Các thị sai đo được tản ra đối xứng quanh giá trị thật 1 mas. Một độ lệch chuẩn ở mỗi phía cho các khoảng cách {lo} và {hi} kpc quanh khoảng cách thật 1 kpc, và đường cong của các khoảng cách có đỉnh ở {peak} kpc. Sai số đủ nhỏ để dùng chuỗi: trung bình của 1/ϖ vào khoảng (1 + f²) × 1 kpc = {mean} kpc."
+  tail:
+    en: "The measured parallaxes scatter symmetrically about the true 1 mas, but the distances do not: one standard deviation on each side gives {lo} and {hi} kpc, and the curve peaks at {peak} kpc. Of the measurements, {tail}% give distances beyond 2 kpc, and {neg}% give a negative parallax and no distance. The series 1 + f² fails here, since its next term, 3f⁴, is more than a tenth of f². For one star, 1/ϖ is a poor estimate of its distance."
+    vi: "Các thị sai đo được tản ra đối xứng quanh giá trị thật 1 mas, nhưng các khoảng cách thì không: một độ lệch chuẩn ở mỗi phía cho {lo} và {hi} kpc, và đường cong có đỉnh ở {peak} kpc. Trong các phép đo, {tail} phần trăm cho khoảng cách xa hơn 2 kpc, và {neg} phần trăm cho thị sai âm và không cho khoảng cách nào. Chuỗi 1 + f² không còn đúng ở đây, vì số hạng kế tiếp của nó, 3f⁴, lớn hơn một phần mười của f². Với một ngôi sao, 1/ϖ là một ước lượng kém cho khoảng cách của nó."
+checks:
+  # The start value, the still (fig:dst-inverse-bias and sec:dst-gaia, "When 1/varpi fails"): an error of 30 percent
+  # gives the band from 0.77 to 1.43 kpc and the peak at 0.87 kpc, and 0.04 percent of the parallaxes are negative.
+  # The text's 4.8 percent beyond 2 kpc is the share of parallaxes below 0.5 mas, below, which counts the negative
+  # ones as well; the distances beyond 2 kpc are 4.74 percent.
+  - in: {}
+    out: {lo: 0.7692307692307692, hi: 1.4285714285714286, peak: 0.8652436246122227, tail: 4.736129024086541, neg: 0.042906036419715986, below: 4.779035060506256, say: tail}
+  # sec:dst-gaia: a relative error of 10 percent makes the distance 1 percent too large on average. chk:dst-gaia,
+  # item 1, and its answer: 4.0 +- 0.4 mas gives 250 pc, and 4.4 and 3.6 mas give 227 and 278 pc, 250 pc times lo
+  # and hi.
+  - in: {f: 10}
+    out: {mean: 1.01, lo: 0.9090909090909091, hi: 1.1111111111111112, say: series}
+  # ex:dst-ten-mas: 10.0 +- 0.2 mas, an error of 2 percent, gives 100.0 +- 2.0 pc, the rule delta d/d = delta varpi/varpi
+  - in: {f: 2}
+    out: {lo: 0.9803921568627451, hi: 1.0204081632653061, mean: 1.0004, say: series}
+  # Where the series stops: 3 f^4 is at most f^2/10 up to f = 18 percent, and more above it.
+  - in: {f: 18}
+    out: {mean: 1.0324, say: series}
+  - in: {f: 19}
+    out: {mean: 1.0361, say: tail}

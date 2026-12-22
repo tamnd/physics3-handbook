@@ -1,7 +1,7 @@
 ---
 title: Độ sáng thật của một ngôi sao
 source: content/A1-astronomy/06-distances-to-the-stars/05-dst-luminosity.md
-source_hash: "8a784985"
+source_hash: "203f2ed3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Mẫu 10 parsec là một cuộc điều tra mọi ngôi sao, sao lùn trắng v
 
 @fig:dst-neighbourhood vẽ 72 thiên thể của mẫu trong vòng 5 pc, đúng tỉ lệ, nhìn từ phía trên mặt phẳng của Thiên Hà. Phần lớn là sao lùn M, những ngôi sao nhỏ và lạnh, quá mờ đối với mắt. Chỉ mười ngôi là sao loại A đến K, như Mặt Trời hoặc nóng hơn. Trong toàn mẫu, sao M chiếm khoảng 61 phần trăm số sao và sao lùn nâu [@reyle2021].
 
-::: figure fig:dst-neighbourhood {fig=a1-06-neighbourhood width=0.8}
+::: figure fig:dst-neighbourhood {fig=a1-06-neighbourhood width=0.8 interactive=dst-neighbourhood}
 72 ngôi sao, sao lùn trắng và sao lùn nâu trong vòng 5 pc quanh Mặt Trời, đúng tỉ lệ, nhìn từ cực bắc của Thiên Hà [@reyle2021]. Mỗi thiên thể nằm ở khoảng cách tính từ thị sai, theo kinh độ thiên hà của nó, và độ cao của nó trên hoặc dưới mặt phẳng bị bỏ qua. Tâm Thiên Hà ở bên phải. Các vòng tròn đánh dấu 1 đến 5 pc.
 :::
 

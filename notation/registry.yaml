@@ -218,6 +218,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the width of a room or of a beach
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the weight of a stack of cases'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -424,6 +427,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the intensity of a sound
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the current of a phototube, or the intensity of the light
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the intensity in the image of a star
@@ -482,6 +488,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings of a piano in a year
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the delay that a wave would give
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -601,9 +610,15 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the number of quantities'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the number of rowers, or of paper cases in a stack'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the number of photons per unit volume'
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the number of atoms per unit volume
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -660,6 +675,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the rest energy mc^2 of a body
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the amplitude of the electric field of the wave
   - latex: 'B_0'
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
@@ -686,6 +704,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the wavelength of a wave on water'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the scale factor, the length of the body over the length of the model'
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: an eigenvalue
@@ -790,6 +811,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a correction
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'a path in the complex plane'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1107,6 +1131,10 @@ symbols:
     macro: 'V_0'
     meaning: the amplitude of a voltage
     volume: E1
+    local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the stopping potential
   - latex: 'I_0'
     macro: 'I_0'
     meaning: the amplitude of a current
@@ -1151,6 +1179,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the pressure of the air
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the order of a pole'
       # T1 Thermal Physics
       - scope: T1
         meaning: the pressure
@@ -1343,6 +1374,19 @@ symbols:
     macro: 'h_2'
     meaning: 'the height of the lower mark above the hole'
     volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 6
+  - latex: 'L_\text{m}'
+    macro: 'L_\text{m}'
+    meaning: 'the length of a model'
+    volume: F1
+  - latex: 'v_\text{m}'
+    macro: 'v_\text{m}'
+    meaning: 'the speed of a model'
+    volume: F1
+  - latex: 'F_\text{m}'
+    macro: 'F_\text{m}'
+    meaning: 'the force on a model'
+    volume: F1
   - latex: 'R_\oplus'
     macro: 'R_\oplus'
     meaning: the equatorial radius of the Earth
@@ -1359,6 +1403,40 @@ symbols:
     local:
       - scope: F2
         meaning: the degrees of freedom of an uncertainty
+      - scope: F1
+        meaning: the kinematic viscosity of a fluid, its viscosity over its density
+  - latex: '\mathrm{Ma}'
+    macro: '\mathrm{Ma}'
+    meaning: 'the Mach number'
+    volume: F1
+  - latex: '\mathrm{Fr}'
+    macro: '\mathrm{Fr}'
+    meaning: 'the Froude number'
+    volume: F1
+  - latex: 'v_\text{hull}'
+    macro: 'v_\text{hull}'
+    meaning: 'the hull speed of a ship'
+    volume: F1
+  - latex: 'C_\mathrm{T}'
+    macro: 'C_\mathrm{T}'
+    meaning: 'the total drag coefficient of a hull, with the wetted area'
+    volume: F1
+  - latex: 'C_\mathrm{F}'
+    macro: 'C_\mathrm{F}'
+    meaning: 'the friction part of the drag coefficient of a hull'
+    volume: F1
+  - latex: 'C_\mathrm{R}'
+    macro: 'C_\mathrm{R}'
+    meaning: 'the residual part of the drag coefficient of a hull'
+    volume: F1
+  - latex: '\mathrm{We}'
+    macro: '\mathrm{We}'
+    meaning: 'the Weber number'
+    volume: F1
+  - latex: 'v_\text{t}'
+    macro: 'v_\text{t}'
+    meaning: 'the terminal speed'
+    volume: F1
   - latex: 'm_X'
     macro: 'm_X'
     meaning: the apparent magnitude in the band $X$
@@ -1512,9 +1590,15 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the dimensionless constant of the blast law'
+      # F1 chapter 6, Similarity and models
+      - scope: F1/06-similarity
+        meaning: 'the wetted area of a hull'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the irradiance of sunlight above the air at 1 au
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the entropy of radiation
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -1661,6 +1745,9 @@ symbols:
         meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the depth of an electron below the top of the sea
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the shift of Venus on the face of the Sun
@@ -1746,6 +1833,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the radiation constant $4\sigma/c$
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the area of the surface per atom
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the acceleration of a body on a line'
@@ -2441,6 +2531,11 @@ symbols:
     macro: 'F_\text{net}'
     meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
     volume: S14
+  # S14 Motion and Newton's Laws, chapter 7
+  - latex: '\propto'
+    macro: '\propto'
+    meaning: is proportional to
+    volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
     macro: 'J'
@@ -2497,6 +2592,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the number $c_2/(\lambda T)$
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: 'the ratio $e\lvert V\rvert/K_\mathrm{max}$'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
@@ -2587,6 +2685,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the work function of a metal
       - scope: B1/02-running-and-jumping
         meaning: the fraction of the body mass in the jump muscles
       # F4 chapter 1, Analytic functions
@@ -3176,6 +3277,28 @@ symbols:
     macro: 'V_\mathrm{s}'
     meaning: the voltage across a series resistor
     volume: Q1
+  # Q1 Modern Physics, chapter 4
+  - latex: 'I_\mathrm{s}'
+    macro: 'I_\mathrm{s}'
+    meaning: the saturation current of a phototube
+    volume: Q1
+  - latex: '\nu_0'
+    macro: '\nu_0'
+    meaning: the threshold frequency of a metal
+    concept: threshold-frequency
+    volume: Q1
+  - latex: '\lambda_0'
+    macro: '\lambda_0'
+    meaning: 'the threshold wavelength of a metal, $hc/\phi$'
+    volume: Q1
+  - latex: '\bar{K}'
+    macro: '\bar{K}'
+    meaning: the mean kinetic energy of a free electron shaken by a wave
+    volume: Q1
+  - latex: '\mathcal{V}'
+    macro: '\mathcal{V}'
+    meaning: the volume that radiation fills
+    volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
     meaning: the number of hairs on each square centimetre
@@ -3360,6 +3483,17 @@ symbols:
     macro: 'a_n'
     meaning: 'the Fourier coefficient of $\cos n\omega t$'
     volume: F3
+    local:
+      - scope: F4
+        meaning: the coefficient of $(z - z_0)^n$ in a Laurent series
+  - latex: '\operatorname{Res}_{z_0} f'
+    macro: '\operatorname{Res}_{z_0} f'
+    meaning: 'the residue of $f$ at $z_0$'
+    volume: F4
+  - latex: 'C_R'
+    macro: 'C_R'
+    meaning: 'the closing half circle'
+    volume: F4
   - latex: 'b_n'
     macro: 'b_n'
     meaning: 'the Fourier coefficient of $\sin n\omega t$'
@@ -3566,4 +3700,17 @@ symbols:
   - latex: 'C'''
     macro: 'C'''
     meaning: the capacitance per unit length
+    volume: F4
+  # F4 Mathematical Methods for Physics II, chapter 2
+  - latex: '\oint'
+    macro: '\oint'
+    meaning: 'an integral once round a closed path, counterclockwise'
+    volume: F4
+  - latex: 'z_0'
+    macro: 'z_0'
+    meaning: 'a point inside a closed path'
+    volume: F4
+  - latex: 'f^{(n)}'
+    macro: 'f^{(n)}'
+    meaning: 'the derivative of order $n$'
     volume: F4
