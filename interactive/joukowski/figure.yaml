@@ -1,0 +1,66 @@
+# F4, chapter 1, fig:anf-joukowski. The map w = z + a^2/z with a = 1: the circles |z| = a and |z| = 1.25a and the
+# circle through z = a with the centre c = (cx + i cy)a that the reader sets, and their images, the segment, the
+# ellipse and the profile that goes from a plate to an arc and a wing. The readouts are the radius R0 = |1 - c| a and
+# the top, the bottom and the front of the profile. Computed from a formula, not simulated. At the start,
+# c = -0.1 + 0.1i, the picture is the still figs/F4/f4-01-joukowski.py.
+inputs:
+  - key: cx
+    label:
+      en: "Centre of the circle, <var>c</var><sub>x</sub>/<var>a</var>"
+      vi: "Tâm đường tròn, <var>c</var><sub>x</sub>/<var>a</var>"
+    min: -0.25
+    max: 0
+    step: 0.01
+    start: -0.1
+  - key: cy
+    label:
+      en: "Centre of the circle, <var>c</var><sub>y</sub>/<var>a</var>"
+      vi: "Tâm đường tròn, <var>c</var><sub>y</sub>/<var>a</var>"
+    min: -0.25
+    max: 0.25
+    step: 0.01
+    start: 0.1
+readout:
+  - key: R0
+    label: "<var>R</var><sub>0</sub>/<var>a</var>"
+    unit: ""
+    digits: 4
+  - key: top
+    label:
+      en: "top of the profile, <var>v</var>/<var>a</var>"
+      vi: "đỉnh của biên dạng, <var>v</var>/<var>a</var>"
+    unit: ""
+    digits: 3
+  - key: bottom
+    label:
+      en: "bottom of the profile, <var>v</var>/<var>a</var>"
+      vi: "đáy của biên dạng, <var>v</var>/<var>a</var>"
+    unit: ""
+    digits: 3
+  - key: front
+    label:
+      en: "front edge, <var>u</var>/<var>a</var>"
+      vi: "mép trước, <var>u</var>/<var>a</var>"
+    unit: ""
+    digits: 3
+say:
+  plate:
+    en: "Computed from a formula. With the centre at the origin the circle is |z| = a, and its image is the flat plate from −2a to 2a, traced twice."
+    vi: "Tính từ công thức. Khi tâm ở gốc, đường tròn là |z| = a, và ảnh của nó là tấm phẳng từ −2a tới 2a, đi qua hai lần."
+  arc:
+    en: "Computed from a formula. With the centre on the imaginary axis the circle passes through both a and −a, and its image is a thin circular arc with no thickness, from −2a to 2a, its top at {top}a."
+    vi: "Tính từ công thức. Khi tâm nằm trên trục ảo, đường tròn đi qua cả a và −a, và ảnh của nó là một cung tròn mỏng không có bề dày, từ −2a tới 2a, đỉnh ở {top}a."
+  sym:
+    en: "Computed from a formula. With the centre on the real axis, left of the origin, the image is a symmetric wing, thickest near the rounded front at {front}a and sharp at the back edge 2a, where the circle meets the point a with w′ = 0."
+    vi: "Tính từ công thức. Khi tâm nằm trên trục thực, bên trái gốc, ảnh là một cánh đối xứng, dày nhất gần mép trước tròn ở {front}a và nhọn ở mép sau 2a, nơi đường tròn đi qua điểm a với w′ = 0."
+  wing:
+    en: "Computed from a formula. Moving the centre left gives the wing its thickness, and moving it up or down bends it: the profile runs from {front}a at the front to the sharp back edge at 2a, with its top at {top}a and its bottom at {bottom}a."
+    vi: "Tính từ công thức. Dời tâm sang trái cho cánh bề dày, dời tâm lên hoặc xuống làm cánh cong: biên dạng đi từ {front}a ở mép trước tới mép sau nhọn ở 2a, với đỉnh ở {top}a và đáy ở {bottom}a."
+checks:
+  - in: {cx: -0.1, cy: 0.1}
+    out: {R0: 1.1045361017187263, top: 0.3946489542916749, bottom: -0.13195277965916463,
+          front: -2.033595875725113, say: wing}
+  - in: {cx: 0, cy: 0.25}
+    out: {R0: 1.0307764064044151, top: 0.5000000000000001, front: -1.9999996249261156, say: arc}
+  - in: {cx: -0.25, cy: 0}
+    out: {R0: 1.25, top: 0.5358299539242338, bottom: -0.5358299539242338, front: -2.1666666666666665, say: sym}

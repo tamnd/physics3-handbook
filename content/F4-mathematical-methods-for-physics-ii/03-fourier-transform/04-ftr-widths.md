@@ -15,7 +15,7 @@ $$ \Delta t = \frac{\sigma}{\sqrt{2}} , \qquad \Delta\omega = \frac{1}{\sigma\sq
 The product does not depend on $\sigma$ (@fig:ftr-gauss-widths).
 
 ::: figure fig:ftr-gauss-widths {fig=f4-03-gauss-widths width=1 interactive=width}
-Three Gaussian pulses and their spectra. (a) The pulses $e^{-t^2/2\sigma^2}$ with $\sigma = 0.5$ (accent), $1$ (ink) and $2$ (dashed), in units of a time $t_1$, against $t/t_1$. (b) Their transforms divided by $\sqrt{2\pi}\,t_1$, against $\omega t_1$: the shortest pulse has the lowest and widest spectrum. The bars below each curve mark $\pm\Delta t$ and $\pm\Delta\omega$: $\Delta t = 0.354$, $0.707$ and $1.414$, and $\Delta\omega = 1.414$, $0.707$ and $0.354$, so the product is $0.5$ for each. In the moving figure, the slider sets $\sigma$.
+Three Gaussian pulses and their spectra. (a) The pulses $e^{-t^2/2\sigma^2}$ with $\sigma = 0.5$ (accent), $1$ (ink) and $2$ (dashed), in units of a time $t_1$, against $t/t_1$. (b) Their transforms divided by $\sqrt{2\pi}\,t_1$, against $\omega t_1$: the shortest pulse has the lowest and widest spectrum. The bars below each curve mark $\pm\Delta t$ and $\pm\Delta\omega$: $\Delta t = 0.354$, $0.707$ and $1.414$, and $\Delta\omega = 1.414$, $0.707$ and $0.354$, so the product is $0.5$ for each. In the moving figure, the slider sets $\sigma$ of the accent pulse: as it narrows, its spectrum widens, and $\Delta t\,\Delta\omega$ stays $0.5$.
 :::
 
 ## The width rule

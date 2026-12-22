@@ -1,7 +1,7 @@
 ---
 title: Từ chuỗi đến biến đổi
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/01-ftr-series-to-transform.md
-source_hash: "b72f34c8"
+source_hash: "7ccd3cb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ $$ f(t) = \sum_{n} \frac{1}{T}\,\tilde{p}(\omega_n)\,e^{i\omega_n t} = \frac{1}{
 Tổng cuối cộng các giá trị của $\tilde{p}(\omega)e^{i\omega t}$ tại các điểm cách nhau $2\pi/T$, mỗi giá trị nhân với khoảng cách. Đó chính là tổng dùng để định nghĩa tích phân. Khi $T$ tăng, xung kế tiếp của đoàn xung lùi ra vô cùng, và đoàn xung trở thành xung đơn lẻ. Tổng khi đó trở thành tích phân trên mọi $\omega$ (@fig:ftr-series-transform).
 
 ::: figure fig:ftr-series-transform {fig=f4-03-series-transform width=1 interactive=series-to-transform}
-Từ các vạch đến biến đổi. Xung chữ nhật độ dài $\tau$ lặp lại với chu kì (a) $T = 2\tau$, (b) $T = 4\tau$ và (c) $T = 8\tau$: phía trên, đoàn xung; phía dưới, các vạch $Tc_n$ (các vạch đứng) theo tần số $\omega_n\tau/2\pi$, và biến đổi $\tilde{p}(\omega)$ của xung đơn lẻ (nét đứt), chia cho $\tau$. Mỗi lần chu kì tăng gấp đôi, các vạch gần nhau gấp đôi, và đỉnh của chúng vẫn nằm trên cùng một đường cong. Trong hình động, thanh trượt đặt chu kì.
+Từ các vạch đến biến đổi. Xung chữ nhật độ dài $\tau$ lặp lại với chu kì (a) $T = 2\tau$, (b) $T = 4\tau$ và (c) $T = 8\tau$: phía trên, đoàn xung; phía dưới, các vạch $Tc_n$ (các vạch đứng) theo tần số $\omega_n\tau/2\pi$, và biến đổi $\tilde{p}(\omega)$ của xung đơn lẻ (nét đứt), chia cho $\tau$. Mỗi lần chu kì tăng gấp đôi, các vạch gần nhau gấp đôi, và đỉnh của chúng vẫn nằm trên cùng một đường cong. Trong hình động, thanh trượt đặt chu kì $T$: khi $T$ tăng, các vạch xích lại gần và đỉnh vẫn nằm trên đường nét đứt. Các chấm đánh dấu chính $c_n$, giảm dần như $1/T$.
 :::
 
 Vậy xung là tổng các hàm mũ $e^{i\omega t}$ trên dải tần số liên tục, với trọng số $\tilde{p}(\omega)\,\mathrm{d}\omega/2\pi$ cho dải $\mathrm{d}\omega$. Hàm trọng số $\tilde{p}$ là phổ của xung. Độ lớn $|\tilde{p}(\omega)|$ cho biết xung chứa bao nhiêu ở mỗi tần số, còn góc của nó cho biết pha của phần ấy.

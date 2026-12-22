@@ -1,0 +1,46 @@
+# F4, chapter 3, fig:ftr-series-transform. A train of rectangular pulses of length tau with the period T that the
+# reader sets, its lines T c_n against omega tau/2 pi, and the transform of one pulse (dashed), computed from a
+# formula, not simulated. The lines are 1/T apart and their tops stay on the dashed curve for every T, while each line
+# c_n shrinks as 1/T. At the start, T = 4 tau, the figure is the middle column of the still picture
+# figs/F4/f4-03-series-transform.py.
+inputs:
+  - key: T
+    label:
+      en: "Period, <var>T</var>/<var>τ</var>"
+      vi: "Chu kì, <var>T</var>/<var>τ</var>"
+    min: 1.25
+    max: 16
+    step: 0.05
+    start: 4
+readout:
+  - key: spacing
+    label:
+      en: "spacing of the lines, <var>τ</var>/<var>T</var>"
+      vi: "khoảng cách giữa các vạch, <var>τ</var>/<var>T</var>"
+    unit: ""
+    digits: 4
+  - key: lobe
+    label:
+      en: "lines under the central hump"
+      vi: "số vạch dưới bướu giữa"
+    unit: ""
+    digits: 0
+say:
+  coarse:
+    en: "Computed from a formula. With T = {T}τ only {lobe} lines fall under the central hump, {spacing} apart, so they draw the dashed curve only coarsely."
+    vi: "Tính từ công thức. Với T = {T}τ chỉ có {lobe} vạch nằm dưới bướu giữa, cách nhau {spacing}, nên chúng vẽ đường nét đứt còn thô."
+  mid:
+    en: "Computed from a formula. With T = {T}τ there are {lobe} lines under the central hump, {spacing} apart, and their tops lie on the dashed curve."
+    vi: "Tính từ công thức. Với T = {T}τ có {lobe} vạch dưới bướu giữa, cách nhau {spacing}, và đỉnh của chúng nằm trên đường nét đứt."
+  fine:
+    en: "Computed from a formula. With T = {T}τ there are {lobe} lines under the central hump, only {spacing} apart, and they trace the transform of one pulse. Each c_n itself sinks toward 0 as 1/T."
+    vi: "Tính từ công thức. Với T = {T}τ có {lobe} vạch dưới bướu giữa, chỉ cách nhau {spacing}, và chúng vẽ lại biến đổi của một xung. Bản thân mỗi c_n giảm về 0 như 1/T."
+checks:
+  - in: {T: 4}
+    out: {spacing: 0.25, lobe: 7, say: mid}
+  - in: {T: 2}
+    out: {spacing: 0.5, lobe: 3, say: coarse}
+  - in: {T: 16}
+    out: {spacing: 0.0625, lobe: 31, say: fine}
+  - in: {T: 2.5}
+    out: {spacing: 0.4, lobe: 5, say: coarse}
