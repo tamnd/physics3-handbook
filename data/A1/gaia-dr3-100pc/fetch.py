@@ -1,7 +1,7 @@
 """Fetch the Gaia DR3 sample of the stars within 100 pc for A1 chapter 8, the Hertzsprung-Russell diagram.
 
 Source: the Gaia archive of ESA (https://gea.esac.esa.int/tap-server/tap), table gaiadr3.gaia_source, by ADQL
-queries as asynchronous jobs. Fetched on 2026-12-23.
+queries as asynchronous jobs. Fetched on 2026-12-22.
 
 The stars within 100 pc are the sources with a parallax above 10 mas: 574 531 sources in Gaia DR3. All of them at
 full precision would take about 55 MB, far above the 2 MB that an extract may hold (docs/content-format.md, section 7).

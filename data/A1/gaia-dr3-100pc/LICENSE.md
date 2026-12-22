@@ -1,6 +1,6 @@
 # Licence
 
-The astrometry and photometry come from the Gaia Archive of the European Space Agency (ESA), Gaia Data Release 3. The release page of ESA says: "Gaia data are distributed under the CC BY-NC 3.0 IGO license. For details and guidelines concerning commercial use of the Gaia data, please see the Terms and Conditions for the use of data in the ESA space science archives." (<https://www.cosmos.esa.int/web/gaia-users/license>, accessed 2026-12-23.)
+The astrometry and photometry come from the Gaia Archive of the European Space Agency (ESA), Gaia Data Release 3. The release page of ESA says: "Gaia data are distributed under the CC BY-NC 3.0 IGO license. For details and guidelines concerning commercial use of the Gaia data, please see the Terms and Conditions for the use of data in the ESA space science archives." (<https://www.cosmos.esa.int/web/gaia-users/license>, accessed 2026-12-22.)
 
 The files in `extract/` are a random subset of the rows of Gaia DR3 with a small selection of its columns, and aggregate counts made by the archive. They stay under the Gaia licence, CC BY-NC 3.0 IGO, and not under the licence of the book (LICENSE). The licence asks for attribution and allows no commercial use without the terms of ESA.
 

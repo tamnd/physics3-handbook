@@ -6,7 +6,7 @@ Gaia Collaboration, T. Prusti, J. H. J. de Bruijne, A. G. A. Brown et al., "The 
 
 The photometry: M. Riello, F. De Angeli, D. W. Evans et al., "Gaia Early Data Release 3: Photometric content and validation", *Astronomy & Astrophysics* 649, A3 (2021). doi:[10.1051/0004-6361/202039587](https://doi.org/10.1051/0004-6361/202039587).
 
-Gaia Archive of ESA, TAP service <https://gea.esac.esa.int/tap-server/tap>, table `gaiadr3.gaia_source`, queried 2026-12-23.
+Gaia Archive of ESA, TAP service <https://gea.esac.esa.int/tap-server/tap>, table `gaiadr3.gaia_source`, queried 2026-12-22.
 
 The book references are `vallenari2023`, `prusti2016` and `riello2021` in `refs/`.
 
