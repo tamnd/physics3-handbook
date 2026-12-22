@@ -40,13 +40,13 @@ The data set `mammal-bmr` gives the mass and the resting power of five mammals [
 
 *The sums.* $S_{XX} = 12.432$ and $S_{XY} = 8.811$.
 
-*The line.* $b = 8.811/12.432 = 0.7088$, and $a = 0.9708 - 0.7088 \times 0.4585 = 0.6458$, so $C = 10^{0.6458} = \qty{4.42}{W}$.
+*The line.* $b = 8.811/12.432 = 0.70874$, and $a = 0.9708 - 0.70874 \times 0.4585 = 0.6458$, so $C = 10^{0.6458} = \qty{4.42}{W}$.
 
 *The scatter.* The residuals are 0.0237, $-0.0135$, $-0.0151$, $-0.0356$ and 0.0405, so $s = \sqrt{0.003883/3} = 0.0360$. @fig:pwl-lsq draws the line through the five points and the residuals below it.
 
 *The uncertainty.* $u(b) = 0.0360/\sqrt{12.432} = 0.0102$, so $\alpha = 0.709 \pm 0.010$.
 
-*Meaning.* Chapter 8 fitted all 422 mammals of the data set and found $0.709 \pm 0.008$. Five animals give nearly the same result, because their masses span four decades and they lie close to the line. The 422 species scatter about five times more, with $s = 0.19$. Five animals picked at random would scatter as much, and they would give an uncertainty near 0.05.
+*Meaning.* Chapter 8 fitted all 422 mammals of the data set and found $0.709 \pm 0.008$. Five animals give nearly the same result, because their masses span four decades and they lie close to the line. The 422 species scatter about five times more: the standard deviation of their residuals is 0.19. Five animals picked at random would scatter as much, and they would give an uncertainty near 0.05.
 :::
 
 ::: figure fig:pwl-lsq {fig=f1-09-lsq width=0.8}

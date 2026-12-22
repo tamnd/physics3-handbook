@@ -1,7 +1,7 @@
 ---
 title: Khớp một đường thẳng trên các thang logarit
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/02-pwl-least-squares.md
-source_hash: "5f0145e2"
+source_hash: "1446a59d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -44,13 +44,13 @@ Bộ dữ liệu `mammal-bmr` cho khối lượng và công suất lúc nghỉ c
 
 *Các tổng.* $S_{XX} = 12.432$ và $S_{XY} = 8.811$.
 
-*Đường thẳng.* $b = 8.811/12.432 = 0.7088$, và $a = 0.9708 - 0.7088 \times 0.4585 = 0.6458$, nên $C = 10^{0.6458} = \qty{4.42}{W}$.
+*Đường thẳng.* $b = 8.811/12.432 = 0.70874$, và $a = 0.9708 - 0.70874 \times 0.4585 = 0.6458$, nên $C = 10^{0.6458} = \qty{4.42}{W}$.
 
 *Độ tản mát.* Các phần dư là 0,0237, $-0.0135$, $-0.0151$, $-0.0356$ và 0,0405, nên $s = \sqrt{0.003883/3} = 0.0360$. @fig:pwl-lsq vẽ đường thẳng qua năm điểm và các phần dư ở bên dưới.
 
 *Độ bất định.* $u(b) = 0.0360/\sqrt{12.432} = 0.0102$, nên $\alpha = 0.709 \pm 0.010$.
 
-*Ý nghĩa.* Chương 8 đã khớp cả 422 loài thú của bộ dữ liệu và được $0.709 \pm 0.008$. Năm loài cho kết quả gần như vậy, vì khối lượng của chúng trải trên bốn bậc mười và chúng nằm sát đường thẳng. 422 loài tản mát nhiều hơn khoảng năm lần, với $s = 0.19$. Năm loài chọn ngẫu nhiên cũng sẽ tản mát nhiều như vậy, và chúng sẽ cho độ bất định gần 0,05.
+*Ý nghĩa.* Chương 8 đã khớp cả 422 loài thú của bộ dữ liệu và được $0.709 \pm 0.008$. Năm loài cho kết quả gần như vậy, vì khối lượng của chúng trải trên bốn bậc mười và chúng nằm sát đường thẳng. 422 loài tản mát nhiều hơn khoảng năm lần: độ lệch chuẩn của các phần dư của chúng là 0,19. Năm loài chọn ngẫu nhiên cũng sẽ tản mát nhiều như vậy, và chúng sẽ cho độ bất định gần 0,05.
 :::
 
 ::: figure fig:pwl-lsq {fig=f1-09-lsq width=0.8}

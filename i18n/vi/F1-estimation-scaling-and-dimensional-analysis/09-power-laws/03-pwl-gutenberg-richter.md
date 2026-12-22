@@ -1,7 +1,7 @@
 ---
 title: Định luật Gutenberg-Richter
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/03-pwl-gutenberg-richter.md
-source_hash: "10d4e2ba"
+source_hash: "adb244e2"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Kích thước của một trận động đất được cho bằng độ lớn $M$ của nó. Một bước một đơn vị độ lớn nghĩa là biên độ của sóng lớn hơn khoảng mười lần, và năng lượng lớn hơn khoảng 32 lần [@usgs2017comcat]. Vậy độ lớn là một logarit của năng lượng $E$ của trận động đất:
 $$ \log_{10} E = 1.5 \, M + \text{const} , $$ {#eq:pwl-energy}
-vì $10^{1.5} = 31.6$. Có nhiều loại độ lớn, mỗi loại được tìm từ một loại sóng khác nhau. Chúng khớp nhau trong vòng vài phần mười với các trận động đất cỡ vừa, nhưng có thể lệch nhau hơn một đơn vị với các trận nhỏ nhất và lớn nhất [@usgs2017comcat]. Với các trận động đất lớn, danh mục ưu tiên độ lớn mômen $M_\text{w}$. Nó được tính từ diện tích của phần đứt gãy đã trượt và khoảng trượt trung bình [@usgs2017comcat].
+vì $10^{1.5} = 31.6$. Có nhiều loại độ lớn, mỗi loại được tìm từ những sóng khác nhau của trận động đất. Chúng khớp nhau trong vòng vài phần mười với các trận động đất cỡ vừa. Với các trận nhỏ nhất và lớn nhất, chúng có thể lệch nhau hơn một đơn vị [@usgs2017comcat]. Với các trận động đất lớn, danh mục ưu tiên độ lớn mômen $M_\text{w}$. Nó được tính từ diện tích của phần đứt gãy đã trượt và khoảng trượt trung bình [@usgs2017comcat].
 
 Bộ dữ liệu `usgs-comcat` chứa năm năm của ComCat, danh mục động đất của thế giới do Cục Địa chất Hoa Kỳ (USGS) lập [@usgs2017comcat]. Nó có 76 783 trận động đất có độ lớn từ 4,0 trở lên từ 2019 đến 2023, và 8840 trận có độ lớn từ 5,0 trở lên. @fig:pwl-map cho thấy những trận lớn nhất trong số đó xảy ra ở đâu.
 

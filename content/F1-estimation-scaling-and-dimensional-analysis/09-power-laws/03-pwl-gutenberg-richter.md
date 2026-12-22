@@ -8,7 +8,7 @@ Small earthquakes are common and large ones are rare. Seismologists need to know
 
 The size of an earthquake is given by its magnitude $M$. A step of one unit of magnitude means about ten times the amplitude of the waves, and about 32 times the energy [@usgs2017comcat]. So the magnitude is a logarithm of the energy $E$ of the earthquake:
 $$ \log_{10} E = 1.5 \, M + \text{const} , $$ {#eq:pwl-energy}
-because $10^{1.5} = 31.6$. There are several types of magnitude, each found from a different kind of wave. They agree within a few tenths for earthquakes of middle size, but can differ by more than a unit for the smallest and the largest ones [@usgs2017comcat]. For large earthquakes the catalogue prefers the moment magnitude $M_\text{w}$. It comes from the area of the fault that slipped and the mean distance of the slip [@usgs2017comcat].
+because $10^{1.5} = 31.6$. There are several types of magnitude, each found from different waves of the earthquake. They agree within a few tenths for earthquakes of middle size. For the smallest and the largest ones they can differ by more than a unit [@usgs2017comcat]. For large earthquakes the catalogue prefers the moment magnitude $M_\text{w}$. It comes from the area of the fault that slipped and the mean distance of the slip [@usgs2017comcat].
 
 The data set `usgs-comcat` holds five years of ComCat, the catalogue of the earthquakes of the world of the U.S. Geological Survey [@usgs2017comcat]. It has 76 783 earthquakes of magnitude 4.0 or more from 2019 to 2023, and 8840 of magnitude 5.0 or more. @fig:pwl-map shows where the largest of them happened.
 
