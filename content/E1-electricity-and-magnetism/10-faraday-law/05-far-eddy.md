@@ -2,7 +2,7 @@
 title: Eddy currents
 ---
 
-Faraday's law holds for every closed path, also for a path inside a solid piece of metal. Where the flux through such a path changes, an emf acts round it, and in a conductor a current flows. So a piece of metal in a changing field, or a piece of metal that moves through a field, carries currents that go round in closed loops inside it. These are **eddy currents**, named after the whirls of water in a stream. By Lenz's law they oppose the change that makes them, and by the power $I^2R$ they heat the metal.
+Lay a thick sheet of aluminium on a slope and let a strong magnet slide down it. The magnet creeps, although it does not stick to aluminium. Here there is no coil and no wire. But Faraday's law holds for every closed path, also for a path inside a solid piece of metal. Where the flux through such a path changes, an emf acts round it, and in a conductor a current flows. So a piece of metal in a changing field, or a piece of metal that moves through a field, carries currents that go round in closed loops inside it. These are **eddy currents**, named after the whirls of water in a stream. By Lenz's law they oppose the change that makes them, and by the power $I^2R$ they heat the metal.
 
 ## Magnetic braking
 
@@ -20,11 +20,11 @@ $$ \sigma vB^2d\ell^2 = \qty{5.8e7}{S/m} \times \qty{1.0}{m/s} \times (\qty{0.50
 The true force is smaller, because the currents must close through the metal outside the field, where they meet resistance but feel no force. It is still of the order of ten newtons, the weight of a kilogram, from a small magnet and a thin plate. At high speed the force stops growing: the field of the eddy currents themselves pushes the field of the magnet out of the plate.
 :::
 
-Cut slots across the plate, @fig:far-eddy-plate(b), and the force almost vanishes. The emf is the same, but the loops of current must go round the slots through long, narrow paths, and the current is small. The cores of transformers and motors are made of thin sheets of iron, insulated from each other, for the same reason: a solid core would carry large eddy currents and get hot. A later section of this chapter returns to them.
+Cut slots across the plate, @fig:far-eddy-plate(b), and the force almost vanishes. The emf is the same, but the loops of current must go round the slots through long, narrow paths, and the current is small. The cores of transformers and motors are made of thin sheets of iron, insulated from each other, for the same reason: a solid core would carry large eddy currents and get hot. @sec:far-transformer returns to them.
 
 ## A magnet in a pipe
 
-The question of this chapter has an answer now. A magnet that falls through a copper pipe changes the flux through each ring of the pipe as it passes. Below the magnet the flux through a ring grows, and above it the flux falls, so two rings of current flow in opposite directions, @fig:far-pipe-rings. By Lenz's law, the ring below pushes the magnet up and the ring above pulls it up. The force grows with the speed, so the magnet speeds up until the force equals its weight. Then it falls at a steady terminal speed $v_\text{t}$, and all the potential energy that it loses becomes heat in the pipe.
+Now we can answer the question of this chapter. A magnet that falls through a copper pipe changes the flux through each ring of the pipe as it passes. Below the magnet the flux through a ring grows, and above it the flux falls, so two rings of current flow in opposite directions, @fig:far-pipe-rings. By Lenz's law, the ring below pushes the magnet up and the ring above pulls it up. The force grows with the speed, so the magnet speeds up until the force equals its weight. Then it falls at a steady terminal speed $v_\text{t}$, and all the potential energy that it loses becomes heat in the pipe.
 
 ::: figure fig:far-pipe-rings {fig=e1-10-pipe-rings width=0.8 interactive=magnet-pipe}
 A magnet of moment $\mu$ falls at the speed $v$ through a pipe of radius $a$ and wall thickness $w$. The flux through the ring of the pipe below the magnet grows, and the flux through the ring above it falls. The eddy currents in the two rings flow in opposite directions, and both push the magnet up. The current density is largest at the distance $a/2$ above and below the magnet, for a point magnet.

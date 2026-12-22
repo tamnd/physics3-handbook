@@ -2,7 +2,7 @@
 title: "Lab: the resonance of a wine glass"
 ---
 
-A wine glass is a driven oscillator with a high $Q$, and two phones are enough to measure it. In this lab you find its natural frequency with a gentle tap, and $Q$ in two ways. The ring after the tap gives $Q$ from the decay, as in Chapter 2. A slow sweep of a quiet tone gives $Q$ from the width of the resonance, by @eq:rsn-q-width. If the ideas of this chapter are right, the two values agree. @fig:rsn-lab-setup shows the mode of the rim and the set-up.
+Tap a wine glass gently, and you hear one clear note that takes a second or more to fade. A glass that rings so long is an oscillator with a high $Q$, and two phones are enough to measure it. In this lab you find its natural frequency with a gentle tap, and $Q$ in two ways. The ring after the tap gives $Q$ from the decay, as in Chapter 2. A slow sweep of a quiet tone gives $Q$ from the width of the resonance, by @eq:rsn-q-width. If the ideas of this chapter are right, the two values agree. @fig:rsn-lab-setup shows the mode of the rim and the set-up.
 
 ::: figure fig:rsn-lab-setup {fig=m2-03-lab-setup width=1}
 The wine glass lab. (a) The lowest mode of the rim, seen from above and much enlarged. The rim at rest (dashed) bends into an oval (solid), then into the opposite oval (dotted), and back. Four nodes stay still. (b) The set-up, side view, roughly to scale. A glass with a rim \qty{8}{cm} across stands on a table, and phone 1 lies on the table to play the tone. Phone 2 sits on a pile of books with its microphone \qty{2}{cm} from the rim. A clear shield stands between the set-up and you.
@@ -95,7 +95,7 @@ You can check the width by hand. Half of the peak 1.061 above the floor 0.001 is
 
 ## The two values of $Q$
 
-The ring gives $Q = 905 \pm 5$ and the width gives $Q = 905 \pm 13$. The two methods agree, as @eq:rsn-width-time says they must: the width in frequency and the decay in time are two faces of the same damping. The model put in $Q = 900$. The ring is $1.1$ standard errors from it, the width less than one. Both methods recover $f_0$ and $Q$ from readings with errors of a few percent.
+The ring gives $Q = 905 \pm 5$ and the width gives $Q = 905 \pm 13$. The two methods agree, as @eq:rsn-width-time says they must: the width in frequency and the decay in time both come from the same damping. The model put in $Q = 900$. The ring is $1.1$ standard errors from it, the width less than one. Both methods recover $f_0$ and $Q$ from readings with errors of a few percent.
 
 The two methods do not need the same care. The ring needs one tap, a clock, and a scale of the amplitude that is the same at all levels. A factor in every reading adds a constant to $\ln a$ and does not change the slope. An app that gives the level $L$ in decibels gives the slope directly, since $\ln a = L\ln10/20$. A level that falls by 24.4 decibels in a second is a slope of $\qty{-2.81}{1/s}$. The sweep needs a tone generator whose frequency is steady to a few hundredths of a hertz, and patience. Each tone must last long enough for the transient to die away, a few times $2Q/\omega_0 = \qty{0.35}{s}$. A continuous sweep must be slower than $\pi\Delta f^2 = \qty{2.5}{Hz/s}$ (@exr:rsn-sweep). The steps of $\qty{0.1}{Hz}$ every $\qty{3}{s}$ are far slower.
 

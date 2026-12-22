@@ -1,0 +1,4 @@
+# The labels of figs/E3/e3-02-depth.py in Vietnamese.
+'air': 'không khí'
+'water': 'nước'
+'A point P on the bottom of a pool, at the depth d. A ray goes up from P at a slant, reaches the surface at the horizontal distance x to the right of the point above P, and bends away from the normal into the air. The angle in the water is theta 2 and the angle in the air, larger, is theta 1. A dashed line continues the ray in the air back under the water. It meets the vertical through P at P'', above P, at the depth d prime.': 'Điểm P ở đáy hồ bơi, tại độ sâu d. Một tia sáng đi xiên lên từ P, tới mặt nước ở khoảng cách ngang x về bên phải điểm nằm trên P, và bị bẻ ra xa pháp tuyến khi đi vào không khí. Góc trong nước là theta 2, góc trong không khí lớn hơn là theta 1. Một đường nét đứt kéo dài tia trong không khí ngược xuống dưới nước. Nó gặp đường thẳng đứng qua P tại P'', phía trên P, ở độ sâu d phẩy.'

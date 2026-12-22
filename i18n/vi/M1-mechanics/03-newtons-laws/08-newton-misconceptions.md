@@ -6,12 +6,12 @@ translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-Trước khi học vật lí, phần lớn học sinh và sinh viên có những ý nghĩ về lực rất gần với thuyết xung lực (impetus) của thời Trung Cổ. Các bài kiểm tra viết và các cuộc phỏng vấn đã gặp cùng những ý nghĩ đó ở nhiều nước và ở nhiều lứa tuổi [@halloun1985; @hestenes1992; @thornton1998]. Nhiều người vẫn giữ chúng sau khóa học, ngay cả khi họ thuộc lòng ba định luật. Mỗi khung dưới đây nêu quan niệm, giải thích vì sao nó sai, và đưa ra một phép thử. @fig:fci-items vẽ lại bốn tình huống của các bài kiểm tra đó.
+Trước khi học vật lí, phần lớn học sinh và sinh viên nghĩ về lực rất giống thuyết "đà" (impetus) của thời Trung Cổ. Qua các bài kiểm tra viết và các cuộc phỏng vấn, người ta gặp lại cùng những ý nghĩ đó ở nhiều nước và nhiều lứa tuổi [@halloun1985; @hestenes1992; @thornton1998]. Nhiều người vẫn nghĩ như vậy sau khóa học, dù họ đã thuộc lòng ba định luật. Mỗi khung dưới đây nêu quan niệm, giải thích vì sao nó sai, và đưa ra một phép thử. @fig:fci-items vẽ lại bốn tình huống của các bài kiểm tra đó.
 
 ::: misconception mis:motion-needs-force (Chuyển động cần có lực)
 *Quan niệm.* Một vật chỉ chuyển động khi có lực đẩy nó theo hướng chuyển động. Sau một cú đẩy, vật mang theo một "lực của cú đẩy", lực này cạn dần, rồi vật dừng lại.
 
-*Vật lí.* Sau cú đẩy, không có vật nào đẩy về phía trước nữa. Một thùng hàng trượt trên sàn chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát của sàn, hướng về phía sau. Hợp lực hướng về phía sau, nên thùng chậm dần, như @fig:misconception-motion-needs-force cho thấy. Ma sát càng nhỏ, thùng trượt càng xa, và nếu không có ma sát thì nó không dừng, đúng như @law:newton-first. Lực làm thay đổi vận tốc, chứ không duy trì vận tốc. Phép thử: trên đệm khí, một tàu lượn giữ nguyên tốc độ sau cú đẩy, như ở @fig:air-track-coast. @sec:first-law phát biểu định luật này.
+*Vật lí.* Sau cú đẩy, không có vật nào đẩy về phía trước nữa. Một thùng hàng trượt trên sàn chịu ba lực: trọng lượng, phản lực pháp tuyến và lực ma sát của sàn, hướng về phía sau. Hợp lực hướng về phía sau, nên thùng chậm dần, như @fig:misconception-motion-needs-force cho thấy. Ma sát càng nhỏ, thùng trượt càng xa, và nếu không có ma sát thì nó không dừng, đúng như @law:newton-first. Lực làm thay đổi vận tốc, chứ không duy trì vận tốc. Phép thử: trên đệm khí, một xe trượt giữ nguyên tốc độ sau cú đẩy, như ở @fig:air-track-coast. @sec:first-law phát biểu định luật này.
 :::
 
 ::: figure fig:misconception-motion-needs-force {fig=m1-03-misconception-motion-needs-force width=1}
@@ -19,21 +19,21 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 :::
 
 ::: misconception mis:constant-force-constant-speed (Lực không đổi cho tốc độ không đổi)
-*Quan niệm.* Lực lớn hơn cho tốc độ lớn hơn, nên một lực không đổi cho một tốc độ không đổi.
+*Quan niệm.* Lực càng lớn thì tốc độ càng lớn, nên lực không đổi thì tốc độ không đổi.
 
-*Vật lí.* Theo @eq:second-law, một hợp lực không đổi cho một gia tốc không đổi, và tốc độ tăng đều. Quan niệm này đến từ đời sống hằng ngày, nơi ma sát và lực cản tăng theo tốc độ. Một người đi xe đạp đạp bàn đạp với cùng một lực sẽ đạt tới tốc độ mà ở đó lực cản cân bằng với lực đẩy, rồi đi với tốc độ không đổi và hợp lực bằng không. Tốc độ không đổi đến từ sự cân bằng của hai lực, không phải từ một lực, như ở @fig:force-of-v. Phép thử: trong @lab:cart-second-law, túi kéo với một lực không đổi, và tốc độ của xe tăng đều.
+*Vật lí.* Theo @eq:second-law, một hợp lực không đổi cho một gia tốc không đổi, và tốc độ tăng đều. Quan niệm này đến từ đời sống hằng ngày, nơi ma sát và lực cản tăng theo tốc độ. Một người đi xe đạp đạp đều chân với cùng một lực sẽ đạt tới tốc độ mà tại đó lực cản cân bằng với lực đẩy, rồi đi với tốc độ không đổi và hợp lực bằng không. Tốc độ không đổi là do hai lực cân bằng nhau, không phải do một lực, như ở @fig:force-of-v. Phép thử: trong @lab:cart-second-law, túi kéo với một lực không đổi, và tốc độ của xe tăng đều.
 :::
 
 ::: misconception mis:truck-pushes-harder (Vật lớn hơn đẩy mạnh hơn)
 *Quan niệm.* Khi một xe tải đâm vào một ô tô, xe tải đẩy ô tô mạnh hơn ô tô đẩy xe tải.
 
-*Vật lí.* Hai lực đó là một cặp lực tương tác. Theo @law:newton-third, chúng bằng nhau và ngược chiều tại mỗi thời điểm, như ở @fig:fci-items (a). Tác dụng khác nhau vì khối lượng khác nhau: cùng một lực cho ô tô một gia tốc lớn hơn nhiều. Chương 5 theo dõi va chạm này theo thời gian. Phép thử: gắn một cảm biến lực lên mỗi xe trong hai xe có khối lượng khác nhau, rồi cho chúng va chạm. Hai bản ghi là ảnh qua gương của nhau. @sec:third-law phát biểu định luật này.
+*Vật lí.* Hai lực đó là một cặp lực tương tác. Theo @law:newton-third, chúng bằng nhau và ngược chiều tại mỗi thời điểm, như ở @fig:fci-items (a). Hậu quả khác nhau vì khối lượng khác nhau: cùng một độ lớn lực, ô tô nhận gia tốc lớn hơn nhiều. Chương 5 theo dõi va chạm này theo thời gian. Phép thử: gắn một cảm biến lực lên mỗi xe trong hai xe có khối lượng khác nhau, rồi cho chúng va chạm. Hai bản ghi đối xứng với nhau như qua gương. @sec:third-law phát biểu định luật này.
 :::
 
 ::: misconception mis:pair-cancels (Hai lực của một cặp triệt tiêu nhau)
 *Quan niệm.* Hai lực của một cặp lực tương tác bằng nhau và ngược chiều, nên chúng triệt tiêu nhau và không gì chuyển động được. Con ngựa không thể kéo cỗ xe.
 
-*Vật lí.* Hai lực của một cặp tác dụng lên hai vật khác nhau, và các lực chỉ triệt tiêu nhau khi chúng tác dụng lên cùng một vật. Để tìm chuyển động của cỗ xe, chỉ cộng các lực tác dụng lên cỗ xe. Lực kéo về phía trước của dây có thể lớn hơn lực ma sát lên cỗ xe, và khi đó cỗ xe tăng tốc, như ở @fig:horse-and-cart. Phép thử: với mỗi lực trong một giản đồ lực, hãy nêu tên vật tác dụng lực đó. Lực cùng cặp với nó tác dụng lên vật kia, nên không có mặt trong giản đồ. @sec:free-body-diagrams cho thấy cách tách hai vật ra.
+*Vật lí.* Hai lực của một cặp tác dụng lên hai vật khác nhau, và các lực chỉ triệt tiêu nhau khi chúng tác dụng lên cùng một vật. Để tìm chuyển động của cỗ xe, chỉ cộng các lực tác dụng lên cỗ xe. Lực kéo về phía trước của dây có thể lớn hơn lực ma sát lên cỗ xe, và khi đó cỗ xe tăng tốc, như ở @fig:horse-and-cart. Phép thử: với mỗi lực trong một giản đồ lực, hãy nêu tên vật tác dụng lực đó. Lực cùng cặp với nó tác dụng lên chính vật đó, nên không có mặt trong giản đồ. @sec:free-body-diagrams cho thấy cách xét riêng từng vật.
 :::
 
 ::: misconception mis:normal-force-weight-pair (Phản lực pháp tuyến cùng cặp với trọng lượng)
@@ -45,7 +45,7 @@ Trước khi học vật lí, phần lớn học sinh và sinh viên có những
 ::: misconception mis:rest-means-no-force (Vật đứng yên không chịu lực nào)
 *Quan niệm.* Một quyển sách trên bàn không chuyển động, nên không có lực nào tác dụng lên nó. Cái bàn chỉ chặn nó lại, và việc chặn không phải là một lực.
 
-*Vật lí.* Trọng lượng của quyển sách luôn tác dụng, và cái bàn đẩy lên với $\mathbf{F}_N$. Hợp lực bằng không, chứ không phải từng lực bằng không. Cái bàn không cứng tuyệt đối: nó võng xuống một chút, như một lò xo, và đẩy ngược lại. Một quyển sách nặng hơn làm nó võng nhiều hơn. Một lỗi gần với lỗi này xảy ra ở đỉnh của một cú ném thẳng đứng, nơi $v = 0$ trong một khoảnh khắc: trọng lượng vẫn tác dụng, và gia tốc là $g$ hướng xuống, như ở @fig:fci-items (d). Phép thử: chiếu một bút laser vào một gương nhỏ đặt trên bàn, và quan sát vệt sáng trên tường dịch chuyển khi có người tì lên bàn. @sec:first-law và @sec:free-body-diagrams xét các vật đứng yên.
+*Vật lí.* Trọng lượng của quyển sách luôn tác dụng, và cái bàn đẩy lên với $\mathbf{F}_N$. Hợp lực bằng không, chứ không phải từng lực bằng không. Cái bàn không cứng tuyệt đối: nó võng xuống một chút, như một lò xo, và đẩy ngược lại. Một quyển sách nặng hơn làm nó võng nhiều hơn. Một lỗi tương tự hay gặp là ở đỉnh của một cú ném thẳng đứng, nơi $v = 0$ trong khoảnh khắc: trọng lượng vẫn tác dụng, và gia tốc là $g$ hướng xuống, như ở @fig:fci-items (d). Phép thử: chiếu một bút laser vào một gương nhỏ đặt trên bàn, và quan sát vệt sáng trên tường dịch chuyển khi có người tì lên bàn. @sec:first-law và @sec:free-body-diagrams xét các vật đứng yên.
 :::
 
 ::: figure fig:fci-items {fig=m1-03-fci-items width=1}

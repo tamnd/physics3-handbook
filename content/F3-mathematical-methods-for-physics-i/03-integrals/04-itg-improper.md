@@ -2,24 +2,24 @@
 title: Improper integrals
 ---
 
-A rocket lifts a payload away from the Earth. The pull of the Earth falls as $1/r^2$ with the distance $r$ from its centre, but it never stops: at every distance there is some force left to work against. The range of the integral of the work is infinite. Is the work infinite too?
+A rocket lifts a payload away from the Earth. The pull of the Earth falls as $1/r^2$ with the distance $r$ from its centre, but it never stops. At every distance there is some force left to work against. So the integral of the work runs over an infinite range. Is the work infinite too?
 
 ## The work to escape
 
 Let the payload have the mass $m$, and let the Earth have the mass $M$ and the radius $R$. The force of gravity on the payload at the distance $r$ is $GMm/r^2$, toward the centre. The engine must do the work against it. To lift the payload from the ground to the distance $r_1$, by @eq:itg-ftc with the antiderivative $-1/r$ of $1/r^2$,
 $$ W(r_1) = \int_R^{r_1} \frac{GMm}{r^2}\,\mathrm{d}r = GMm \Bigl[ -\frac{1}{r} \Bigr]_R^{r_1} = GMm \Bigl( \frac{1}{R} - \frac{1}{r_1} \Bigr) . $$
-As $r_1$ grows, the term $1/r_1$ shrinks to zero, and $W(r_1)$ tends to $GMm/R$. The work stays finite, even though the path has no end. Most of it is done near the ground: half of it in the first radius of the Earth, from $R$ to $2R$, and nine tenths of it below $10R$.
+Here $GMm/r^2$ is in newtons and $\mathrm{d}r$ in metres, so $W$ is in joules. As $r_1$ grows, the term $1/r_1$ shrinks to zero, and $W(r_1)$ tends to $GMm/R$. The work stays finite, even though the path has no end. Most of it is done near the Earth: half of it between $R$ and $2R$, and nine tenths of it below $10R$.
 
 An integral over an infinite range is an improper integral. It means the limit of the integrals over finite ranges:
 $$ \int_a^\infty f(x)\,\mathrm{d}x = \lim_{X \to \infty} \int_a^X f(x)\,\mathrm{d}x . $$ {#eq:itg-improper}
-If the limit is a finite number, the integral converges. If the integrals over $a$ to $X$ grow without limit, or keep on changing, the integral diverges. The same word covers an integrand that grows without limit at a point, as the integrand of @ex:itg-quarter-period at $x = A$: cut a small piece off the range at that point, and let the piece shrink to zero.
+If the limit is a finite number, the integral converges. If the integrals from $a$ to $X$ grow without limit, or never settle, the integral diverges. An integral is also called improper when the integrand grows without limit at a point, as in @ex:itg-quarter-period at $x = A$. There you cut a small piece off the range at that point, and let the piece shrink to zero.
 
 ::: figure fig:itg-escape {fig=f3-03-escape width=0.8}
 The pull of the Earth on a payload of \qty{1000}{kg}, against the distance from the centre of the Earth in units of its radius. The shaded area from the ground on is the work to escape. The curve falls as $1/r^2$, so the area beyond $r_1$ shrinks as $1/r_1$.
 :::
 
 ::: example ex:itg-escape (The work to escape the Earth)
-Find the work to take a payload of \qty{1000}{kg} from the ground to an endless distance from the Earth, against gravity and nothing else, with $GM = \const{GM_E}$ and $R = \const{R_E_mean}$. What speed must the payload have at the ground to escape with no engine?
+Find the work to take a payload of \qty{1000}{kg} from the ground infinitely far from the Earth. Count the work against gravity and nothing else, with $GM = \const{GM_E}$ and $R = \const{R_E_mean}$. What speed must the payload have at the ground to escape with no engine?
 
 *Estimate.* Near the ground the force is $mg$, about \qty{9.8e3}{N}. It falls off over a distance of about $R$, so the work is about $mgR$, near \qty{6e10}{J}.
 
@@ -45,7 +45,7 @@ $$ \int_1^\infty x^{-p}\,\mathrm{d}x = \frac{1}{p - 1} \quad \text{for } p > 1 ,
 | $p = 1$: $\ln X$ | 2.30 | 4.61 | 6.91 | diverges |
 | $p = 2$: $1 - 1/X$ | 0.900 | 0.990 | 0.999 | 1 |
 
-The table shows why a computer cannot decide this from numbers. The logarithm grows by 2.30 for each factor of 10 in $X$, and at $X = 1000$ it is still less than 7. You cannot tell from a few values that it never stops. The formula decides.
+The table shows why numbers from a computer do not settle the question. The logarithm grows by 2.30 for each factor of 10 in $X$, and at $X = 1000$ it is still less than 7. You cannot tell from a few values that it never stops. The formula tells you.
 
 ::: figure fig:itg-power-tails {fig=f3-03-power-tails width=1 interactive=improper-limit}
 The functions $x^{-1/2}$, $x^{-1}$ and $x^{-2}$ from $x = 1$ to the upper limit $X = 10$, with the area under each. (a) The curves on linear axes: all three fall toward zero. (b) The area from 1 to $X$ against $X$, up to $X = 1000$. Only the area under $x^{-2}$ levels off.
@@ -53,13 +53,13 @@ The functions $x^{-1/2}$, $x^{-1}$ and $x^{-2}$ from $x = 1$ to the upper limit 
 
 Many integrals of physics are not powers, but they behave like a power far out. Compare the integrand with $x^{-p}$ for large $x$: if it falls at least as fast as $x^{-p}$ with some $p > 1$, the integral converges. An exponential $e^{-x}$ falls faster than any power, and its integrals to infinity converge. Gravity with $p = 2$ converges, so a payload can escape. A force that fell as $1/r$ would hold every payload, however fast.
 
-The same test works near a point where the integrand grows without limit. Near $x = 0$, the area under $x^{-p}$ from 0 to 1 is $1/(1 - p)$ for $p < 1$, and it diverges for $p \ge 1$: now the slow powers converge. The time of @ex:itg-quarter-period has an integrand like $(A - x)^{-1/2}$ near the end, with $p = \tfrac12$, so the time is finite, and the body reaches the end.
+The same test works near a point where the integrand grows without limit. Near $x = 0$, the area under $x^{-p}$ from 0 to 1 is $1/(1 - p)$ for $p < 1$, and it diverges for $p \ge 1$. Now the slow powers converge. In @ex:itg-quarter-period the integrand behaves like $(A - x)^{-1/2}$ near the end. With $p = \tfrac12$ the time is finite, and the body reaches the end.
 
 ## The field of a long wire
 
-A straight wire carries the charge $\lambda$ per unit length, and it is so long that its ends are far away. Find the electric field at the distance $d$ from it. Put the wire on the $x$ axis, and the point $P$ at the distance $d$ from the origin (@fig:itg-infinite-line a). The element at $x$ has the charge $\lambda\,\mathrm{d}x$, and its distance from $P$ is $\sqrt{x^2 + d^2}$. Its field at $P$ has the size $\lambda\,\mathrm{d}x/(4\pi\varepsilon_0(x^2 + d^2))$. The part along the wire cancels with that of the element at $-x$, and the part toward $P$ is the size times $d/\sqrt{x^2 + d^2}$. So
+A straight wire carries the charge $\lambda$ per unit length, and it is so long that its ends are far away. What is the electric field at the distance $d$ from it? Put the wire on the $x$ axis, and the point $P$ at the distance $d$ from the origin (@fig:itg-infinite-line a). The element at $x$ has the charge $\lambda\,\mathrm{d}x$, and its distance from $P$ is $\sqrt{x^2 + d^2}$. Its field at $P$ has the size $\lambda\,\mathrm{d}x/(4\pi\varepsilon_0(x^2 + d^2))$. The part along the wire cancels with that of the element at $-x$, and the part toward $P$ is the size times $d/\sqrt{x^2 + d^2}$. So
 $$ E = \frac{\lambda d}{4\pi\varepsilon_0} \int_{-\infty}^{\infty} \frac{\mathrm{d}x}{(x^2 + d^2)^{3/2}} = \frac{\lambda d}{4\pi\varepsilon_0} \Bigl[ \frac{x}{d^2\sqrt{x^2 + d^2}} \Bigr]_{-\infty}^{\infty} = \frac{\lambda d}{4\pi\varepsilon_0} \cdot \frac{2}{d^2} = \frac{\lambda}{2\pi\varepsilon_0 d} , $$ {#eq:itg-line-field}
-with the antiderivative from the table of @sec:itg-techniques. At both ends, $x/\sqrt{x^2 + d^2}$ tends to $\pm 1$. The integrand falls as $\lvert x \rvert^{-3}$, with $p = 3$, so the integral converges, and the far parts of the wire add little.
+with the antiderivative from the table of @sec:itg-techniques. At both ends, $x/\sqrt{x^2 + d^2}$ tends to $\pm 1$. The integrand falls as $\lvert x \rvert^{-3}$, with $p = 3$, so the integral converges, and the far parts of the wire add little. The integral is in $\mathrm{m^{-2}}$, and the factor in front brings it to newtons per coulomb.
 
 ::: figure fig:itg-infinite-line {fig=f3-03-infinite-line width=1}
 (a) A long charged wire, an element $\lambda\,\mathrm{d}x$ at $x$, and its field at the point $P$ at the distance $d$. The part of the field along the wire cancels with that of the element at $-x$. (b) The integrand of @eq:itg-line-field against $x/d$. The shaded area between $-5d$ and $5d$ is 98 percent of the whole.
@@ -81,7 +81,7 @@ Now try the potential of the same wire, the work per unit charge to bring a test
 
 The infinity does not mean that the physics fails. An endless wire holds an endless charge, and no real wire does. What you can measure is the difference of the potential between two points, at the distances $d_1$ and $d_2$ from the wire. The difference of the two integrands falls as $\lvert x \rvert^{-3}$ far out, so its integral converges (@fig:itg-log-potential), and it gives
 $$ V(d_1) - V(d_2) = \frac{\lambda}{2\pi\varepsilon_0} \ln\frac{d_2}{d_1} , $$ {#eq:itg-line-potential}
-the integral of the field of @eq:itg-line-field from $d_1$ to $d_2$. A divergent integral in physics most often says that the model left something out: the ends of the wire, the size of a charge, or the point from which you measure. Find what was left out, and ask a question that does not depend on it.
+the integral of the field of @eq:itg-line-field from $d_1$ to $d_2$. A field in V/m over a distance in metres gives volts. A divergent integral in physics most often tells you that the model left something out. It may be the ends of the wire, the size of a charge, or the point from which you measure. Find what was left out, and ask a question that does not depend on it.
 
 ::: figure fig:itg-log-potential {fig=f3-03-log-potential width=0.8}
 The integrands of the potential of a long wire at the distances $d_1$ and $d_2 = 2d_1$, against $x/d_1$. Each one falls as $1/x$, and its area diverges. Their difference falls as $1/x^3$, and its area is finite.

@@ -1,12 +1,12 @@
 ---
 title: Lưỡng cực trong điện trường
 source: content/E1-electricity-and-magnetism/02-electric-field/06-efl-dipole-in-field.md
-source_hash: "67816aca"
+source_hash: "23ceca90"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một lưỡng cực có tổng điện tích bằng không, nên điện trường đều không tác dụng lên nó một lực tổng hợp nào: lực $q\mathbf{E}$ lên $+q$ và lực $-q\mathbf{E}$ lên $-q$ triệt tiêu nhau. Nhưng hai lực đặt tại hai điểm khác nhau, và chúng làm lưỡng cực quay.
+Kim la bàn quay về hướng bắc, nhưng nó không chạy về hướng bắc. Một lưỡng cực điện trong điện trường đều cũng vậy. Tổng điện tích của nó bằng không, nên hợp lực của điện trường lên nó bằng không: lực $q\mathbf{E}$ lên $+q$ và lực $-q\mathbf{E}$ lên $-q$ triệt tiêu nhau. Nhưng hai lực đặt tại hai điểm khác nhau, và chúng làm lưỡng cực quay.
 
 ## Mômen lực
 
@@ -36,7 +36,7 @@ Năng lượng thấp nhất, bằng $-pE$, khi $\mathbf{p}$ cùng chiều $\mat
 ::: example ex:efl-water-torque (Phân tử nước trong điện trường 100 000 N/C)
 Một phân tử nước, $p = \qty{6.19e-30}{C m}$, ở trong điện trường $\qty{1.0e5}{N/C}$. Tìm mômen lực lớn nhất lên nó và công để quay nó từ cùng chiều điện trường sang ngược chiều. So sánh công này với năng lượng $k_B T = \qty{4.1e-21}{J}$ của chuyển động hỗn loạn của một phân tử ở nhiệt độ phòng.
 
-Mômen lực lớn nhất là $pE = 6{,}19 \times 10^{-30} \times \qty{1.0e5}{N m} = \qty{6.2e-25}{N m}$. Công là $2pE = \qty{1.2e-24}{J}$, bằng $3{,}0 \times 10^{-4}\,k_B T$. Các va chạm làm các phân tử quay mạnh hơn điện trường hàng nghìn lần. Vì vậy điện trường chỉ sắp xếp các phân tử trong một cốc nước một chút: tính trung bình, một phần nhỏ của mỗi lưỡng cực hướng theo điện trường. Ngay cả ở điện trường đánh thủng của không khí, $\qty{3e6}{N/C}$, công $2pE$ nhỏ hơn 1 % của $k_B T$. Chương 5 cho thấy sự sắp xếp nhỏ này làm thay đổi điện trường bên trong vật chất như thế nào.
+Mômen lực lớn nhất là $pE = 6{,}19 \times 10^{-30} \times \qty{1.0e5}{N m} = \qty{6.2e-25}{N m}$. Công là $2pE = \qty{1.2e-24}{J}$, bằng $3{,}0 \times 10^{-4}\,k_B T$. Va chạm làm các phân tử quay hỗn loạn, mạnh hơn tác dụng của điện trường hàng nghìn lần. Vì vậy điện trường chỉ sắp xếp các phân tử trong một cốc nước một chút: tính trung bình, một phần nhỏ của mỗi lưỡng cực hướng theo điện trường. Ngay cả ở điện trường đánh thủng của không khí, $\qty{3e6}{N/C}$, công $2pE$ nhỏ hơn 1 % của $k_B T$. Chương 5 cho thấy sự sắp xếp nhỏ này làm thay đổi điện trường bên trong vật chất như thế nào.
 :::
 
 ## Lực trong điện trường không đều
@@ -48,7 +48,7 @@ $$ F_z = q\left[E(z + d) - E(z)\right] \approx p\,\frac{\mathrm{d}E}{\mathrm{d}z
 Một lưỡng cực trong điện trường của một điện tích dương $Q$, với $\mathbf{p}$ cùng chiều $\mathbf{E}$. Lực hút $F_-$ lên điện tích gần hơn lớn hơn lực đẩy $F_+$ lên điện tích xa hơn, nên lực tổng hợp hướng về phía điện trường mạnh hơn.
 :::
 
-Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước \qty{0.50}{nm} tạo ra ở đó điện trường $ke/r^2 = \qty{5.8e9}{N/C}$, và năng lượng $pE = \qty{3.6e-20}{J}$ bằng khoảng 9 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là lí do muối tan được.
+Điện trường quay lưỡng cực theo phương của nó rồi kéo lưỡng cực về phía điện trường mạnh hơn. Đây là lí do một chiếc lược tích điện hút được các mẩu giấy và làm cong một dòng nước nhỏ: điện trường trước hết sắp xếp hoặc tạo ra các lưỡng cực, rồi kéo chúng. Gần một ion, điện trường mạnh và thay đổi nhanh. Một ion natri $\mathrm{Na}^+$ cách một phân tử nước \qty{0.50}{nm} tạo ra ở đó điện trường $ke/r^2 = \qty{5.8e9}{N/C}$, và năng lượng $pE = \qty{3.6e-20}{J}$ bằng khoảng 9 lần $k_B T$. Ở đây điện trường thắng các va chạm: trong nước, mỗi ion giữ quanh nó một lớp vỏ gồm các phân tử quay về phía nó. Lớp vỏ này là một lí do khiến muối tan trong nước.
 
 [Lò vi sóng]{.idx key="lò vi sóng"} dùng mômen lực này. Điện trường của nó dao động qua lại $2{,}45 \times 10^9$ lần mỗi giây, và các lưỡng cực nước trong thức ăn cố quay theo. Chúng va vào các phân tử bên cạnh khi quay, và năng lượng của điện trường biến thành nhiệt. Chương 13 mô tả sóng trong lò.
 

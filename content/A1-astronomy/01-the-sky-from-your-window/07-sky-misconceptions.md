@@ -2,7 +2,7 @@
 title: Misconceptions about the sky
 ---
 
-Everyone has watched the sky, so everyone comes to astronomy with ideas about it. Some of them are good, and some are wrong in ways that are hard to see from the ground. Each box below names a common idea, says why it fails and points to the section that settles it.
+Everyone has watched the sky, so everyone comes to astronomy with ideas about it. Some of them are good, but some are wrong in ways that are hard to see from the ground. Each box below names a common idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:sky-seasons-distance (The seasons come from the distance to the Sun)
 "It is hot in summer because the Earth is closer to the Sun." The Earth is closest to the Sun in early January, in the northern winter, and furthest in early July. The change of the sunlight from the distance is only 7 percent. If the distance made the seasons, both halves of the Earth would have summer at the same time; in fact Sydney has its summer when Hanoi has its winter. The seasons come from the tilt of the axis, which changes the height of the noon Sun and the length of the day. In Hanoi these two give 1.7 times as much sunlight in June as in December, at the same distance from the Sun. @sec:sky-sun-year works this out, and M1 meets the same idea from the orbit in @mis:seasons-distance.
@@ -25,11 +25,11 @@ The altitude of the noon Sun over 2027 in Hanoi, in Ho Chi Minh City and in Sydn
 :::
 
 ::: misconception mis:sky-one-sphere (The stars are fixed on one sphere)
-"The stars are lights on a dome at one distance." The celestial sphere is a model for directions, not a thing. The stars lie at widely different distances: the nearest is 4.2 light years away, and Deneb is about 2600. Two stars side by side on the sky may be hundreds of light years apart along the line of sight, as Bellatrix and Rigel of Orion are. The model works because the stars are so far away that their directions hardly change as the Earth moves, @sec:sky-celestial-sphere.
+"The stars are lights on a dome at one distance." The celestial sphere is a model for directions, not a thing. The stars lie at widely different distances: the nearest is 4.2 light years away, and Deneb is about 2600. Two stars side by side on the sky may be hundreds of light years apart along the line of sight. Bellatrix and Rigel of Orion are such a pair. The model works because the stars are so far away that their directions hardly change as the Earth moves, @sec:sky-celestial-sphere.
 :::
 
 ::: misconception mis:sky-day-one-turn (A day is one turn of the Earth)
-"The Earth turns once in 24 hours." It turns once relative to the stars in 23 h 56 min 4 s, the sidereal day. The 24 hours of the solar day are a little longer. The Earth moves along its orbit during the day, so it must turn about one degree more to bring the Sun back to the meridian. In a year there is one more sidereal day than solar days. @sec:sky-time works this out.
+"The Earth turns once in 24 hours." It turns once relative to the stars in 23 h 56 min 4 s, the sidereal day. The 24 hours of the solar day are a little longer, because the Earth moves along its orbit during the day. So it must turn about one degree more to bring the Sun back to the meridian. In a year there is one more sidereal day than solar days. @sec:sky-time works this out.
 :::
 
 ::: misconception mis:sky-pole-permanent (The pole star is always Polaris)

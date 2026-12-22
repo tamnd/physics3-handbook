@@ -70,9 +70,9 @@ A coil of $N$ turns is $N$ loops in series. The same flux $\Phi_B$ passes throug
 $$ \mathcal{E} = -N\frac{\mathrm{d}\Phi_B}{\mathrm{d}t} . $$ {#eq:far-faraday-n}
 The product $N\Phi_B$ is the [flux linkage]{.idx} of the coil. This is why practical coils have many turns: the emf grows in proportion to $N$.
 
-Faraday's law has a simple consequence for a pulse. Integrate @eq:far-faraday-n over the time from $t_1$ to $t_2$:
+Push the magnet into the coil twice as fast, and the emf is twice as large but lasts half as long. To see what stays the same, integrate @eq:far-faraday-n over the time from $t_1$ to $t_2$:
 $$ \int_{t_1}^{t_2} \mathcal{E}\,\mathrm{d}t = -N\left[\Phi_B(t_2) - \Phi_B(t_1)\right] . $$ {#eq:far-pulse}
-The area under the emf against the time depends only on the change of the flux, not on how fast it happens. A fast change gives a large emf for a short time, and a slow change a small emf for a long time. A swing of Faraday's needle measured this area: the kick of the needle is set by the charge that passes, $\int I\,\mathrm{d}t$, and with $I = \mathcal{E}/R$ that charge is $N\Delta\Phi_B/R$.
+The area under the emf against the time depends only on the change of the flux, not on how fast it happens. A fast change gives a large emf for a short time, and a slow change a small emf for a long time. A swing of Faraday's needle measured this area: the kick of the needle is set by the charge that passes, $\int I\,\mathrm{d}t$, and with $I = \mathcal{E}/R$ that charge is $N\Delta\Phi_B/R$. This holds when the change is over before the needle has moved far. In a slower change the needle swings less, as Faraday saw.
 
 ::: example ex:far-coil (A magnet pushed into a coil)
 A coil has $N = 100$ turns of radius $\qty{1.0}{cm}$. You push a small neodymium magnet from far away into the middle of the coil in $\Delta t = \qty{0.10}{s}$. Chapter 8 computes the field of a small magnet. Here we take the result: when the magnet of the lab of this chapter (a cylinder $\qty{10}{mm}$ across and $\qty{10}{mm}$ long) sits in the middle of the coil, the flux through each turn is $\Phi_B = \qty{5.0e-5}{Wb}$. Far away the flux is zero. What is the mean emf while the magnet moves in?

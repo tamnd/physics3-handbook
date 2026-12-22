@@ -2,7 +2,7 @@
 title: Frames that accelerate in a line
 ---
 
-Newton's laws hold in an inertial frame: a frame in which a body with no force on it moves at a constant velocity (Chapter 3). The ground is an inertial frame to good accuracy for the motions of this section. A bus that brakes, a lift that starts and a car on a curve are not inertial frames. Yet we often want to describe a motion from inside them, because the instruments ride with them. This section finds the rule for a frame that accelerates in a line and does not turn.
+Put a ball on the floor of a bus that moves steadily on a level road, and it stays where you put it. The driver brakes, and the ball rolls forward, though nobody touched it. Seen from the bus, Newton's first law has failed. The laws hold in an inertial frame, where a body with no force on it moves at a constant velocity (Chapter 3). For the motions of this section the ground is such a frame to good accuracy. A bus that brakes, a lift that starts and a car on a curve are not. Yet we often want to describe a motion from inside them, because the instruments ride with them. This section finds the rule for a frame that accelerates in a line and does not turn.
 
 ## Two views of the braking bus {#sec:bus-two-views}
 
@@ -14,10 +14,10 @@ Divide the second equation by the first:
 $$ \tan\theta = \frac{A}{g}. $$ {#eq:bus-tilt}
 The string leans so that its tension points up and to the rear. So the bob hangs forward of the pivot.
 
-Seen from the bus, the bob is at rest. Its acceleration is zero, but the same two forces still have the sum $m\mathbf{A}$, which is not zero. Newton's second law fails in the bus. It holds again if we add one more force, $-m\mathbf{A}$, which points forward. Then the three forces have the sum zero, and the bob stays at rest. @fig:bus-two-frames shows the two free-body diagrams.
+Seen from the bus, the bob is at rest. Its acceleration is zero, but the same two forces still have the sum $m\mathbf{A}$, which is not zero. Newton's second law fails in the bus. It holds again if we add one more force, $-m\mathbf{A}$, which points forward. Then the three forces add up to zero, and the bob stays at rest. @fig:bus-two-frames shows the two free-body diagrams.
 
 ::: figure fig:bus-two-frames {fig=m1-13-bus-two-frames width=0.85 interactive=bus-two-frames}
-The bob of @fig:opening-bus-pendulum while the bus brakes, in two frames. (a) In the frame of the ground, the tension $\mathbf{F}_T$ and the weight $m\mathbf{g}$ add up to $m\mathbf{A}$, which points to the rear: the bob slows down with the bus. (b) In the frame of the bus, the bob is at rest. The inertial force $-m\mathbf{A}$ points forward, and the three forces close into a triangle. On the web page you set the braking of the bus, and the two diagrams change together.
+The bob of @fig:opening-bus-pendulum while the bus brakes, in two frames. (a) In the frame of the ground, the tension $\mathbf{F}_T$ and the weight $m\mathbf{g}$ add up to $m\mathbf{A}$, which points to the rear: the bob slows down with the bus. (b) In the frame of the bus, the bob is at rest. The inertial force $-m\mathbf{A}$ points forward, and the three forces close into a triangle. On the site you set the braking of the bus, and the two diagrams change together.
 :::
 
 ## The inertial force {#sec:inertial-force}
@@ -70,11 +70,11 @@ $$ T = 2\pi\sqrt{\frac{L}{\sqrt{g^2 + A^2}}} = \qty{1.07}{s}. $$
 *Check.* For $A = 0$ the tilt is zero, the tension is $mg = \qty{1.96}{N}$ and the period is $T = 2\pi\sqrt{L/g} = \qty{1.10}{s}$. In @fig:opening-bus-pendulum the strap starts at rest at $0^\circ$ when the braking starts, so it swings about the tilt of 17 degrees. Its first swing goes to $30.4^\circ$: nearly twice the tilt. It falls short of twice the tilt because of the damping and because the braking starts over a short time, not at once.
 :::
 
-The model needs a constant $\mathbf{A}$. A real bus brakes harder or softer from second to second, and then the strap never settles. The strap then swings about a tilt that changes with the braking, and it follows the changes with a delay of a fraction of its period. Still, the mean tilt over a few swings gives the mean braking, so a strap is a crude accelerometer.
+The model needs a constant $\mathbf{A}$. A real bus brakes harder or softer from second to second, and then the strap never settles. It swings about a tilt that changes with the braking, and it follows the changes with a delay of a fraction of its period. Still, the mean tilt over a few swings gives the mean braking, so a strap is a crude accelerometer.
 
 ## The lift again
 
-Chapter 1 measured the height of a lift with a phone. The lift is a frame that accelerates up and down. In the frame of the lift, a person of mass $m$ who stands on a scale is at rest. Three forces act: the weight $m\mathbf{g}$, the push $\mathbf{F}_N$ of the scale, and the inertial force $-m\mathbf{A}$. With the axis $y$ upward, their sum is zero:
+In Chapter 1 a phone measured the height of a lift ride. The lift is also a frame that accelerates, up or down. Seen from inside, a person of mass $m$ who stands on a scale is at rest. Three forces act: the weight $m\mathbf{g}$, the push $\mathbf{F}_N$ of the scale, and the inertial force $-m\mathbf{A}$. With the axis $y$ upward, their sum is zero:
 $$ F_N - mg - mA_y = 0, \qquad F_N = m(g + A_y). $$ {#eq:lift-scale}
 The scale shows $F_N$, or, if it is marked in kilograms, $F_N/g$. When the lift speeds up upward, or slows down on its way down, $A_y > 0$ and the scale reads more than your mass. @fig:lift-frames shows the forces and the reading during a ride.
 
@@ -96,7 +96,7 @@ which the scale shows as $m(g - A)/g = \qty{59.3}{kg}$.
 
 ## What an accelerometer measures {#sec:accelerometer}
 
-The [accelerometer]{.idx} of a phone is a small proof mass on springs, in a case fixed to the phone. The phone measures how far the springs stretch. @fig:accelerometer-model shows a model with one spring along the vertical. In the frame of the case, which has the acceleration $\mathbf{a}$, the proof mass $m$ is at rest when the reading is steady. Three forces act on it: the force $\mathbf{F}_s$ of the spring, its weight $m\mathbf{g}$, and the inertial force $-m\mathbf{a}$. Their sum is zero, so
+Inside your phone, the [accelerometer]{.idx} is a small proof mass on springs, in a case fixed to the phone. The phone measures how far the springs stretch. @fig:accelerometer-model shows a model with one spring along the vertical. In the frame of the case, which has the acceleration $\mathbf{a}$, the proof mass $m$ is at rest when the reading is steady. Three forces act on it: the force $\mathbf{F}_s$ of the spring, its weight $m\mathbf{g}$, and the inertial force $-m\mathbf{a}$. Their sum is zero, so
 $$ \frac{\mathbf{F}_s}{m} = \mathbf{a} - \mathbf{g}. $$ {#eq:accelerometer}
 The phone shows $\mathbf{F}_s/m$, the force of the spring per unit mass. That is not the acceleration $\mathbf{a}$ of the phone, but $\mathbf{a} - \mathbf{g}$.
 
@@ -108,7 +108,7 @@ The **proper acceleration** of a body is $\mathbf{a} - \mathbf{g}$: its accelera
 A model of an accelerometer: a proof mass on a spring in a case. (a) At rest on a table, $\mathbf{a} = \mathbf{0}$: the spring holds up the mass and the meter reads $g$, upward. (b) In free fall, $\mathbf{a} = \mathbf{g}$: the spring has its natural length and the meter reads zero. (c) Speeding up upward at $g/2$: the spring stretches more and the meter reads $1.5g$.
 :::
 
-A phone at rest on a table reads $\qty{9.8}{m/s^2}$, upward. It is not speeding up. It reads the push of the table, per unit mass. A phone in free fall reads zero, though it speeds up at $\qty{9.8}{m/s^2}$. @fig:phone-free-fall-record shows a model of such a drop: the phone is held still, falls \qty{1.00}{m} in $\sqrt{2h/g} = \qty{0.452}{s}$, and lands on a cushion. During the fall the reading is zero, apart from the noise of the sensor. The cushion stops the phone in a short time, so the reading jumps to about $\qty{77}{m/s^2}$, about $8g$.
+Lay the phone on a table and it reads $\qty{9.8}{m/s^2}$, upward, though it is not speeding up. What it reads is the push of the table, per unit mass. A phone in free fall reads zero, though it speeds up at $\qty{9.8}{m/s^2}$. @fig:phone-free-fall-record shows a model of such a drop: the phone is held still, falls \qty{1.00}{m} in $\sqrt{2h/g} = \qty{0.452}{s}$, and lands on a cushion. During the fall the reading is zero, apart from the noise of the sensor. The cushion stops the phone in a short time, so the reading jumps to about $\qty{77}{m/s^2}$, about $8g$.
 
 ::: figure fig:phone-free-fall-record {fig=m1-13-phone-free-fall-record width=0.9}
 The size of the reading of a phone accelerometer in a model of a drop. The phone is held still for \qty{0.5}{s}, falls \qty{1.00}{m} for \qty{0.452}{s}, and lands on a cushion that acts as a spring with damping. The reading is $g$ while the phone is held, zero during the fall, and peaks at about $\qty{77}{m/s^2}$ in the cushion. Then the phone bounces: it leaves the cushion for about \qty{0.3}{s}, the reading is zero again, and it lands with a smaller peak of about \qty{30}{m/s^2}. The model adds a noise of $\qty{0.05}{m/s^2}$, as in a phone sensor that samples 200 times a second.

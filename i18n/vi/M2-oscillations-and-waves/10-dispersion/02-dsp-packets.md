@@ -1,7 +1,7 @@
 ---
 title: Bó sóng và sự loe rộng
 source: content/M2-oscillations-and-waves/10-dispersion/02-dsp-packets.md
-source_hash: "8a0734b2"
+source_hash: "ec31b020"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một **bó sóng** là một sóng có biên độ chỉ lớn trong một vùn
 
 Bó sóng dễ tính nhất có dạng một đường hình chuông, một [hàm Gauss]{.idx key="bó sóng!dạng Gauss"}. Tại $t = 0$, với độ cao đỉnh $y_0$, nó là
 $$ y(x, 0) = y_0e^{-x^2/w^2}\cos(k_0x). $$ {#eq:dsp-gauss-packet}
-Hàm cosin là sóng mang, có bước sóng $2\pi/k_0$. Thừa số Gauss là đường bao. Đỉnh của nó ở $x = 0$, và tại $x = \pm w$ nó đã giảm còn $1/e = 0{,}37$ giá trị cực đại. Vậy $w$ là nửa độ rộng của đường bao ở mức $1/e$. Cuốn sách này dùng độ rộng này cho mọi bó sóng.
+Hàm côsin là sóng mang, có bước sóng $2\pi/k_0$. Thừa số Gauss là đường bao. Đỉnh của nó ở $x = 0$, và tại $x = \pm w$ nó đã giảm còn $1/e = 0{,}37$ giá trị cực đại. Vậy $w$ là nửa độ rộng của đường bao ở mức $1/e$. Cuốn sách này dùng độ rộng này cho mọi bó sóng.
 
 Bó sóng là tổng của các sóng điều hòa $\cos(kx)$, với biên độ $A(k)$ cho mỗi số sóng. Chương 9 đã viết một tổng như vậy bằng các hàm mũ phức, và ở đây tổng trở thành một tích phân theo $k$:
 $$ y(x, 0) = \mathrm{Re}\int_{-\infty}^{\infty} A(k)\,e^{ikx}\,\mathrm{d}k, \qquad A(k) = \frac{y_0w}{2\sqrt{\pi}}\,e^{-(k - k_0)^2w^2/4}. $$ {#eq:dsp-gauss-spectrum}
@@ -28,7 +28,7 @@ Một bó sóng dựng từ chín sóng. (a) Biên độ của các sóng theo h
 
 Biên độ $A(k)$ giảm còn $1/e$ giá trị cực đại tại $k - k_0 = \pm 2/w$. Vậy dải số sóng có nửa độ rộng $2/w$, và tích của hai nửa độ rộng là
 $$ w \times \frac{2}{w} = 2, $$
-dù bó sóng rộng bao nhiêu. Một bó sóng ngắn cần một dải số sóng rộng, và một dải hẹp cho một bó sóng dài, như @fig:dsp-packet-widths. Đây là quy tắc ở Chương 9 cho một đoạn âm ngắn, thời gian kéo dài nhân với độ rộng của phổ vào cỡ một, nay theo không gian. Con số chính xác phụ thuộc vào cách đo các độ rộng; với các nửa độ rộng ở mức $1/e$, nó bằng 2.
+dù bó sóng rộng bao nhiêu. Một bó sóng ngắn cần một dải số sóng rộng, và một dải hẹp cho một bó sóng dài, như @fig:dsp-packet-widths. Đây là quy tắc ở Chương 9 cho một đoạn âm ngắn, nay áp dụng cho không gian: thời gian kéo dài nhân với độ rộng của phổ vào cỡ một. Con số chính xác phụ thuộc vào cách đo các độ rộng; với các nửa độ rộng ở mức $1/e$, nó bằng 2.
 
 ::: figure fig:dsp-packet-widths {fig=m2-10-packet-widths width=1}
 (a) Đường bao của ba bó sóng Gauss với $w = 0{,}5$ (chấm chấm), 1 (liền) và 2 (nét đứt). (b) Biên độ $A(k)$ của chính các bó sóng đó, giảm còn $1/e$ tại $k - k_0 = \pm 2/w$. Bó sóng hẹp nhất có dải rộng nhất.
@@ -72,7 +72,7 @@ $$ y = \mathrm{Re}\left[e^{i(k_0x - \omega(k_0)t)}\,\frac{y_0w_0}{\sqrt{w_0^2 + 
 Tại $t = 0$ biểu thức này là @eq:dsp-gauss-packet, điều đó kiểm tra lại các biên độ ở @eq:dsp-gauss-spectrum. Đường bao là độ lớn của số phức trong ngoặc. Độ lớn của $e^{z}$ là $e^{\mathrm{Re}\,z}$, và
 $$ \mathrm{Re}\,\frac{1}{w_0^2 + 2i\omega''t} = \frac{w_0^2}{w_0^4 + 4\omega''^2t^2}. $$
 Vậy đường bao là một hàm Gauss $e^{-\xi^2/w^2}$ với
-$$ w^2 = \frac{w_0^4 + 4\omega''^2t^2}{w_0^2}, \qquad\text{that is}\qquad w(t) = w_0\sqrt{1 + \left(\frac{t}{t_\mathrm{s}}\right)^2}, \quad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|}. $$ {#eq:dsp-packet-width}
+$$ w^2 = \frac{w_0^4 + 4\omega''^2t^2}{w_0^2}, \qquad\text{tức là}\qquad w(t) = w_0\sqrt{1 + \left(\frac{t}{t_\mathrm{s}}\right)^2}, \quad t_\mathrm{s} = \frac{w_0^2}{2|\omega''|}. $$ {#eq:dsp-packet-width}
 Độ lớn của $w_0^2 + 2i\omega''t$ là $\sqrt{w_0^4 + 4\omega''^2t^2} = w_0w$, nên độ cao của đường bao tại tâm là $y_0w_0/\sqrt{w_0w} = y_0\sqrt{w_0/w}$.
 :::
 

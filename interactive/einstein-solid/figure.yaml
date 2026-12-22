@@ -1,0 +1,51 @@
+# Q1, chapter 3, fig:bbr-einstein-solid. Weber's heat capacity of diamond with Einstein's curve for the Einstein
+# temperature that the reader sets, and the residuals from that curve. The sum of the squared residuals is least at
+# 1296 K, the start value and the solid curve of the still picture figs/Q1/q1-03-einstein-solid.py. No value of
+# Theta_E removes the pattern of the residuals: they fall and rise again for every value in the range where they
+# change sign.
+inputs:
+  - key: th
+    label:
+      en: "Einstein temperature, <var>Θ</var><sub>E</sub> (K)"
+      vi: "Nhiệt độ Einstein, <var>Θ</var><sub>E</sub> (K)"
+    min: 1000
+    max: 1600
+    step: 1
+    start: 1296
+readout:
+  - key: S
+    label:
+      en: "Sum of squared residuals"
+      vi: "Tổng bình phương các phần dư"
+    unit: "(J mol<sup>−1</sup> K<sup>−1</sup>)<sup>2</sup>"
+    digits: 3
+  - key: rms
+    label:
+      en: "Root-mean-square residual"
+      vi: "Phần dư căn quân phương"
+    unit: "J mol<sup>−1</sup> K<sup>−1</sup>"
+    digits: 2
+say:
+  above:
+    en: "The curve lies above all twelve points. A smaller Einstein temperature makes the solid fill its levels at lower temperatures."
+    vi: "Đường cong nằm trên cả mười hai điểm. Nhiệt độ Einstein nhỏ hơn làm chất rắn lấp các mức ở nhiệt độ thấp hơn."
+  below:
+    en: "The curve lies below all twelve points. A larger Einstein temperature keeps the levels empty up to higher temperatures."
+    vi: "Đường cong nằm dưới cả mười hai điểm. Nhiệt độ Einstein lớn hơn giữ các mức trống đến nhiệt độ cao hơn."
+  mixed:
+    en: "The sum of squares is {S}. The residuals still fall and rise again, so no single value fits the shape."
+    vi: "Tổng bình phương bằng {S}. Các phần dư vẫn giảm rồi tăng lại, nên không giá trị nào khớp được hình dạng."
+checks:
+  # the sum of the squared residuals of the twelve points of data/Q1/weber1875-diamond from 3R E(Theta_E/T), computed
+  # in Python with einstein() and R3 of figs/Q1/_q1_03b.py; 1296 K gives the 2.953 of the solution of
+  # exr:bbr-einstein-weber and the root-mean-square residual 0.50
+  - in: {}
+    out: {S: 2.95278835915609, rms: 0.4960500948456122, say: mixed}
+  - in: {th: 1325}
+    out: {S: 3.9712084812558315, rms: 0.5752686677585114, say: mixed}
+  - in: {th: 1000}
+    out: {S: 144.6142392834981, rms: 3.471481903590767, say: above}
+  - in: {th: 1600}
+    out: {S: 89.45968061814195, rms: 2.730379714406984, say: below}
+  - in: {th: 1150}
+    out: {S: 33.26224491886125, rms: 1.6648885077501248, say: mixed}

@@ -28,7 +28,7 @@ OUT = os.path.join(HERE, "extract", "firas-monopole.csv")
 def fetch() -> list[list[str]]:
     path = os.path.join(RAW, "firas_monopole_spec_v1.txt")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     text = open(path, encoding="utf-8").read()

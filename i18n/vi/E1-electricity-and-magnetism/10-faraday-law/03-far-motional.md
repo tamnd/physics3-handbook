@@ -1,12 +1,12 @@
 ---
 title: Suất điện động chuyển động
 source: content/E1-electricity-and-magnetism/10-faraday-law/03-far-motional.md
-source_hash: "9d821c48"
+source_hash: "99f293df"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Trong vòng sắt của Faraday, từ trường biến thiên còn các dây dẫn đứng yên. Bây giờ ta giữ từ trường không đổi và cho dây dẫn chuyển động. Từ thông qua một mạch biến thiên khi một phần của mạch chuyển động, như trong @fig:far-flux-ways(b) và (c). Mục này tính suất điện động của một thanh chuyển động theo hai cách, theo dõi năng lượng, và kết thúc với cỗ máy tạo ra gần như toàn bộ điện năng của chúng ta.
+Trong vòng sắt của Faraday, từ trường biến thiên còn các dây dẫn đứng yên. Bây giờ ta giữ từ trường không đổi và cho dây dẫn chuyển động. Từ thông qua một mạch biến thiên khi một phần của mạch chuyển động, như trong @fig:far-flux-ways(b) và (c). Mục này tính suất điện động của một thanh chuyển động theo hai cách, theo dõi năng lượng, và kết thúc với cỗ máy tạo ra phần lớn điện năng của chúng ta.
 
 ## Một thanh trên hai thanh ray
 
@@ -43,7 +43,7 @@ $$ F = I\ell B = \frac{B^2\ell^2 v}{R} . $$ {#eq:far-rod-force}
 $$ Fv = \frac{B^2\ell^2v^2}{R} = \frac{\mathcal{E}^2}{R} = I^2R . $$ {#eq:far-rod-power}
 :::
 
-Dạng cuối cùng là công suất mà dòng điện biến thành nhiệt trong điện trở (Chương 6). Công của lực đẩy của bạn trở thành nhiệt trong điện trở, từng jun một. Từ trường chỉ chuyển tiếp năng lượng: lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên nó không thực hiện công tổng cộng. Nó nhận công của lực đẩy của bạn qua thanh và trao cho dòng điện.
+Dạng cuối cùng là công suất mà dòng điện biến thành nhiệt trong điện trở (Chương 6). Công của lực đẩy của bạn trở thành nhiệt trong điện trở, từng jun một. Từ trường không cung cấp chút nào của năng lượng này: lực từ tác dụng lên một điện tích vuông góc với vận tốc của nó, nên công tổng của nó bằng không. Một thành phần của lực đẩy các điện tích chạy dọc theo thanh, còn thành phần kia đẩy thanh ngược lại tay bạn. Công của hai thành phần cộng lại bằng không. Vậy toàn bộ năng lượng mà dòng điện nhận được là do lực đẩy của bạn cung cấp.
 
 ::: example ex:far-rails (Một thanh được đẩy dọc theo hai thanh ray)
 Hai thanh ray của @fig:far-rod-rails cách nhau $\ell = \qty{0.20}{m}$ trong một từ trường $B = \qty{0.50}{T}$, và điện trở có $R = \qty{0.50}{\ohm}$. Bạn đẩy thanh với tốc độ không đổi $v = \qty{2.0}{m/s}$. Tìm suất điện động, dòng điện, lực bạn cần, và công suất.
@@ -55,26 +55,26 @@ $$ \tau = \frac{mR}{B^2\ell^2} = \frac{\qty{0.10}{kg} \times \qty{0.50}{\ohm}}{(
 Động năng ban đầu của nó là $K = mv^2/2 = \qty{0.20}{J}$, và nó trôi được quãng đường $v\tau = \qty{10}{m}$ trước khi dừng.
 :::
 
-Đơn vị của $\tau$ ra giây: với $\qty{1}{T} = \qty{1}{N s/(C m)}$ và $\qty{1}{\ohm} = \qty{1}{V/A} = \qty{1}{J s/C^2}$, $\qty{1}{kg \ohm/(T^2 m^2)}$ là $\qty{1}{s}$.
+Đơn vị của $\tau$ đúng là giây: với $\qty{1}{T} = \qty{1}{N s/(C m)}$ và $\qty{1}{\ohm} = \qty{1}{V/A} = \qty{1}{J s/C^2}$, $\qty{1}{kg \ohm/(T^2 m^2)}$ là $\qty{1}{s}$.
 
 ## Một thanh trôi tự do
 
 Khi lực đẩy ngừng, lực duy nhất dọc theo hai thanh ray là lực từ của @eq:far-rod-force, lực này làm thanh chậm lại. Thanh càng chậm, suất điện động, dòng điện và lực càng nhỏ. Vì vậy thanh chậm lại ngày càng từ từ, và về lí thuyết nó không bao giờ dừng.
 
 ::: derivation der:far-coast (Thanh trôi tự do)
-Định luật thứ hai của Newton cho thanh, với lực của @eq:far-rod-force, là
+Định luật 2 Newton cho thanh, với lực của @eq:far-rod-force, là
 $$ m\frac{\mathrm{d}v}{\mathrm{d}t} = -\frac{B^2\ell^2}{R}\,v . $$
 Chia cho $m$ và viết $\tau = mR/(B^2\ell^2)$:
 $$ \frac{\mathrm{d}v}{\mathrm{d}t} = -\frac{v}{\tau} . $$
 Đây là phương trình tuyến tính bậc nhất của math3:N1, Chương 17. Nghiệm của nó với tốc độ $v_0$ tại $t = 0$ là
 $$ v = v_0e^{-t/\tau} . $$ {#eq:far-coast}
-Tốc độ giảm đi $1/e$ lần sau mỗi khoảng thời gian $\tau$. Quãng đường mà thanh trôi được là tích phân của $v$ từ $t = 0$ tới vô cùng, $v_0\tau$. Nhiệt toả ra trong điện trở là tích phân của công suất $I^2R = B^2\ell^2v^2/R$ trong cùng khoảng thời gian:
+Sau mỗi khoảng thời gian $\tau$, tốc độ chỉ còn $1/e$ giá trị trước đó. Quãng đường mà thanh trôi được là tích phân của $v$ từ $t = 0$ tới vô cùng, $v_0\tau$. Nhiệt tỏa ra trong điện trở là tích phân của công suất $I^2R = B^2\ell^2v^2/R$ trong cùng khoảng thời gian:
 $$ \int_0^\infty \frac{B^2\ell^2v_0^2}{R}\,e^{-2t/\tau}\,\mathrm{d}t = \frac{B^2\ell^2v_0^2}{R}\,\frac{\tau}{2} = \frac{mv_0^2}{2} . $$
 Ở bước cuối, ta thay $\tau = mR/(B^2\ell^2)$. Tổng nhiệt lượng bằng toàn bộ động năng lúc đầu.
 :::
 
 ::: lean der:far-coast
-Lean kiểm tra phép suy ra này với $m > 0$, $R > 0$ và $B\ell \ne 0$, với $\tau = mR/(B^2\ell^2)$ và mọi $v_0$. Nó chỉ ra rằng @eq:far-coast là nghiệm của phương trình chuyển động tại mọi thời điểm. Nó cũng chỉ ra rằng đây là nghiệm duy nhất có tốc độ $v_0$ tại $t = 0$: một tốc độ có đạo hàm tại mọi thời điểm, thoả mãn phương trình và bắt đầu từ $v_0$ thì là @eq:far-coast. Với các tích phân của Mathlib từ $0$ tới vô cùng, Lean chỉ ra rằng quãng đường là $v_0\tau$ và nhiệt lượng là $\tfrac12 mv_0^2$. Lực @eq:far-rod-force là một giả thiết trong Lean. Lean cũng kiểm tra @der:far-rod-power với $R \ne 0$ và mọi $B$, $\ell$ và $v$. Với $\mathcal{E} = B\ell v$ và $I = \mathcal{E}/R$, nó chỉ ra rằng $I\ell B = B^2\ell^2v/R$ và $Fv = B^2\ell^2v^2/R = \mathcal{E}^2/R = I^2R$. Nó kiểm tra @der:far-generator với $\omega \ne 0$: từ thông móc vòng $NBA\cos\omega t$ có đạo hàm $-NBA\omega\sin\omega t$, độ lớn của suất điện động không bao giờ vượt quá $|NBA\omega|$ và suất điện động bằng $NBA\omega$ tại $t = \pi/(2\omega)$. Với tích phân của Mathlib trong một chu kì từ một thời điểm đầu bất kì, nó cũng chỉ ra rằng giá trị hiệu dụng của suất điện động là $|NBA\omega|/\sqrt{2}$.
+Lean kiểm tra phép suy ra này với $m > 0$, $R > 0$ và $B\ell \ne 0$, với $\tau = mR/(B^2\ell^2)$ và mọi $v_0$. Nó chỉ ra rằng @eq:far-coast là nghiệm của phương trình chuyển động tại mọi thời điểm. Nó cũng chỉ ra rằng đây là nghiệm duy nhất có tốc độ $v_0$ tại $t = 0$: một tốc độ có đạo hàm tại mọi thời điểm, thỏa mãn phương trình và bắt đầu từ $v_0$ thì là @eq:far-coast. Với các tích phân của Mathlib từ $0$ tới vô cùng, Lean chỉ ra rằng quãng đường là $v_0\tau$ và nhiệt lượng là $\tfrac12 mv_0^2$. Lực @eq:far-rod-force là một giả thiết trong Lean. Lean cũng kiểm tra @der:far-rod-power với $R \ne 0$ và mọi $B$, $\ell$ và $v$. Với $\mathcal{E} = B\ell v$ và $I = \mathcal{E}/R$, nó chỉ ra rằng $I\ell B = B^2\ell^2v/R$ và $Fv = B^2\ell^2v^2/R = \mathcal{E}^2/R = I^2R$. Nó kiểm tra @der:far-generator với $\omega \ne 0$: từ thông móc vòng $NBA\cos\omega t$ có đạo hàm $-NBA\omega\sin\omega t$, độ lớn của suất điện động không bao giờ vượt quá $|NBA\omega|$ và suất điện động bằng $NBA\omega$ tại $t = \pi/(2\omega)$. Với tích phân của Mathlib trong một chu kì từ một thời điểm đầu bất kì, nó cũng chỉ ra rằng giá trị hiệu dụng của suất điện động là $|NBA\omega|/\sqrt{2}$.
 :::
 
 @fig:far-rod-energy cho thấy thanh của @ex:far-rails. Sau $\qty{5.0}{s}$, tốc độ của nó đã giảm còn $1/e$ của $\qty{2.0}{m/s}$, và sau $\qty{20}{s}$ còn chưa tới 2 % giá trị đó. Tại mọi thời điểm, phần động năng mà thanh đã mất nằm trong điện trở dưới dạng nhiệt. Đây là cách một phanh từ hoạt động, không có bộ phận nào cọ xát và mòn: từ trường càng mạnh và điện trở càng nhỏ, thời gian $\tau$ càng ngắn.
@@ -85,7 +85,7 @@ Thanh của @ex:far-rails sau khi ngừng đẩy: khối lượng \qty{0.10}{kg}
 
 ## Lại nói về dấu
 
-Thanh cho thấy bằng số vì sao dấu của định luật Faraday không thể là dấu cộng, @fig:far-lenz-energy. Với dấu kia, dòng điện trong thanh sẽ chạy theo chiều ngược lại, lực của @eq:far-rod-force sẽ hướng theo chuyển động, và định luật Newton sẽ là $\mathrm{d}v/\mathrm{d}t = +v/\tau$. Nghiệm $v_0e^{t/\tau}$ tăng mãi không ngừng. Sau $\qty{10}{s}$, thanh của @ex:far-rails sẽ chuyển động với tốc độ $e^2 \times \qty{2.0}{m/s}$, khoảng $\qty{15}{m/s}$, với động năng của nó và nhiệt trong điện trở đều tăng, mà không có gì trả cho chúng. Định luật Lenz, @sec:far-lenz, là quy tắc cấm điều này.
+Thanh cho thấy bằng số vì sao dấu của định luật Faraday không thể là dấu cộng, @fig:far-lenz-energy. Với dấu kia, dòng điện trong thanh sẽ chạy theo chiều ngược lại, lực của @eq:far-rod-force sẽ hướng theo chuyển động, và định luật Newton sẽ là $\mathrm{d}v/\mathrm{d}t = +v/\tau$. Nghiệm $v_0e^{t/\tau}$ tăng mãi không ngừng. Sau $\qty{10}{s}$, thanh của @ex:far-rails sẽ chuyển động với tốc độ $e^2 \times \qty{2.0}{m/s}$, khoảng $\qty{15}{m/s}$, với động năng của nó và nhiệt trong điện trở đều tăng, mà không có nguồn năng lượng nào cho chúng. Định luật Lenz, @sec:far-lenz, là quy tắc cấm điều này.
 
 ::: figure fig:far-lenz-energy {fig=e1-10-lenz-energy width=0.8}
 Vì sao dấu là dấu trừ. Một thanh trôi trên hai thanh ray nối qua một điện trở, với tốc độ $v_0$ tại $t = 0$. Với dấu thật (quy tắc Lenz), lực tác dụng lên thanh chống lại chuyển động của nó, và tốc độ của nó giảm theo $v_0e^{-t/\tau}$. Với dấu kia, lực sẽ đẩy thanh đi tiếp, và tốc độ của nó sẽ tăng theo $v_0e^{t/\tau}$ mà không có nguồn năng lượng nào.
@@ -124,7 +124,7 @@ $$ \mathcal{E}_0 = NBA\omega = \qty{0.20}{Wb} \times \qty{314}{rad/s} = \qty{63}
 Máy phát điện của @ex:far-generator: 200 vòng diện tích \qty{0.010}{m^2} trong từ trường \qty{0.10}{T}, ở tần số \qty{50}{Hz}. (a) Từ thông móc vòng $N\Phi_B = NBA\cos\omega t$, với đỉnh \qty{0.20}{Wb}. (b) Suất điện động $\mathcal{E} = NBA\omega\sin\omega t$, với đỉnh \qty{63}{V}. Suất điện động lớn nhất khi từ thông đi qua không, và bằng không khi từ thông lớn nhất.
 :::
 
-Một máy phát điện không tạo ra năng lượng. Khi nó đẩy một dòng điện $I$, từ trường đẩy các dòng điện trong cuộn dây đang quay, như với thanh trên hai thanh ray, và các lực tạo ra một mômen lực ngược với chuyển động quay. Động cơ quay cuộn dây phải thực hiện công với tốc độ $\mathcal{E}I$ để thắng mômen lực này, đó chính là công suất điện mà máy phát điện cung cấp. Khi bạn bật thêm đèn, dòng điện tăng, mômen lực tăng, và nhà máy điện phải đốt thêm nhiên liệu hoặc cho thêm nước chảy qua tua bin để giữ tốc độ của máy phát điện không đổi. Một mục sau của chương này theo dõi công suất từ máy phát điện qua các máy biến áp tới ổ cắm trên tường.
+Một máy phát điện không tạo ra năng lượng. Khi nó đẩy một dòng điện $I$, từ trường đẩy các dòng điện trong cuộn dây đang quay, như với thanh trên hai thanh ray, và các lực tạo ra một mômen lực ngược với chuyển động quay. Động cơ quay cuộn dây phải thực hiện công với tốc độ $\mathcal{E}I$ để thắng mômen lực này, đó chính là công suất điện mà máy phát điện cung cấp. Khi bạn bật thêm đèn, dòng điện tăng, mômen lực tăng, và nhà máy điện phải đốt thêm nhiên liệu hoặc cho thêm nước chảy qua tua bin để giữ tốc độ của máy phát điện không đổi. @sec:far-transformer theo dõi công suất từ máy phát điện qua các máy biến áp tới ổ cắm trên tường.
 
 ::: check chk:far-motional
 1. Một máy bay có sải cánh $\qty{40}{m}$ từ đầu cánh này tới đầu cánh kia bay ngang với tốc độ $\qty{250}{m/s}$ ở nơi thành phần thẳng đứng của từ trường Trái Đất là $\qty{45}{\mu T}$. Tìm hiệu điện thế giữa hai đầu cánh. Bạn có thể thắp sáng một bóng đèn bằng hiệu điện thế này bằng cách nối một dây từ đầu cánh này tới đầu cánh kia không?

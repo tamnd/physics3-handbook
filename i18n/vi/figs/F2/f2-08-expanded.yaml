@@ -1,0 +1,11 @@
+# The labels of figs/F2/f2-08-expanded.py in Vietnamese.
+'$\text{phone pendulum}$': '$\text{con lắc điện thoại}$'
+'$\text{classmate (simulated)}$': '$\text{bạn cùng lớp (mô phỏng)}$'
+'$\text{phone at rest (simulated)}$': '$\text{điện thoại nằm yên (mô phỏng)}$'
+'$\text{falling ball (simulated)}$': '$\text{viên bi rơi (mô phỏng)}$'
+'$\text{weighted mean}\ 9.8009 \pm 0.0087$': '$\text{trung bình có trọng số}\ 9.8009 \pm 0.0087$'
+'$\text{weighted mean}\ 9.8009 \pm 0.0207$': '$\text{trung bình có trọng số}\ 9.8009 \pm 0.0207$'
+'$\text{mean of three}\ 9.8118$': '$\text{trung bình của ba}\ 9.8118$'
+'(a)~as stated': '(a)~như đã nêu'
+'(b)~every bar expanded by 2.38': '(b)~mọi thanh nhân với 2.38'
+'Two panels, one above the other, each with an axis of g in m/s^2 from 9.60 to 9.90 and four rows with a dot and a horizontal error bar: phone pendulum near 9.81; classmate, simulated, near 9.82; phone at rest, simulated, near 9.78; and falling ball, simulated, at 9.6905, well to the left of the others. (a) As stated: a shaded band at 9.8009 plus or minus 0.0087, labelled weighted mean, and a dashed line at 9.8118, labelled mean of three. The bar of the falling ball ends far short of the band. (b) Expanded by 2.38: every bar is 2.38 times as long, and the band at 9.8009 is wider, plus or minus 0.0207. The bar of the falling ball now overlaps the bar of the phone at rest.': 'Hai hình, hình này trên hình kia, mỗi hình có một trục của g tính bằng m/s^2 từ 9,60 đến 9,90 và bốn hàng với một chấm và một thanh sai số nằm ngang: con lắc điện thoại gần 9,81; bạn cùng lớp, mô phỏng, gần 9,82; điện thoại nằm yên, mô phỏng, gần 9,78; và viên bi rơi, mô phỏng, ở 9,6905, xa về bên trái các giá trị khác. (a) Như đã nêu: một dải tô màu ở 9,8009 cộng trừ 0,0087, ghi trung bình có trọng số, và một đường nét đứt ở 9,8118, ghi trung bình của ba. Thanh của viên bi rơi kết thúc xa trước dải. (b) Nhân với 2,38: mọi thanh dài gấp 2,38 lần, và dải ở 9,8009 rộng hơn, cộng trừ 0,0207. Thanh của viên bi rơi giờ chồng lên thanh của điện thoại nằm yên.'

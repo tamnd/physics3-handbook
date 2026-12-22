@@ -23,9 +23,9 @@ reviewed_by: ""
 - Gần cộng hưởng, độ trễ là $\delta \approx \pi/2 + 2Q(u - 1)$. Một đồng hồ thạch anh có $Q = 2{,}7\times10^4$ biến một sai số pha $\qty{0.01}{rad}$ thành một sai số tần số chỉ $1{,}85\times10^{-7}$.
 - Một cỗ máy trên các giá đỡ mềm truyền tới sàn phần $T = \sqrt{1 + u^2/Q^2}/\sqrt{(1 - u^2)^2 + u^2/Q^2}$ của lực của nó. Các giá đỡ chỉ cách li khi $u > \sqrt2$, nên $f_0$ phải thấp hơn nhiều so với tần số chạy.
 - Một bộ giảm chấn khối lượng điều hưởng có tỉ số khối lượng $r$ và không có bộ giảm chấn nhớt tách cộng hưởng thành hai đỉnh ở $u^2 = 1 + r/2 \pm \sqrt{r + r^2/4}$. Với cách điều hưởng và sự tắt dần của Den Hartog, cả hai đỉnh đều thấp: với $r = 0{,}02$ và $Q = 50$, chuyển động lớn nhất giảm đi gần 6 lần.
-- Người đi bộ trên một mặt cầu đang đung đưa đẩy cùng pha với vận tốc của nó và làm hệ số tắt dần giảm xuống $\gamma_\mathrm{eff} = \gamma - Nb_\mathrm{w}/2M$. Khi có hơn $N_\mathrm{L} = 2M\gamma/b_\mathrm{w}$ người đi bộ, sự đung đưa tự lớn lên. Với nhịp phía bắc của Cầu Thiên niên kỉ, $N_\mathrm{L} = 68$.
+- Người đi bộ trên một mặt cầu đang đung đưa đẩy cùng pha với vận tốc của nó và làm hệ số tắt dần giảm xuống $\gamma_\mathrm{eff} = \gamma - Nb_\mathrm{w}/2M$. Khi có hơn $N_\mathrm{L} = 2M\gamma/b_\mathrm{w}$ người đi bộ, sự đung đưa tự lớn lên. Với nhịp phía bắc của cầu Thiên niên kỉ, $N_\mathrm{L} = 68$.
 - Cầu Tacoma Narrows hỏng vì sự rung lắc khí đàn hồi, không phải vì cộng hưởng: gió ổn định cho chuyển động xoắn một sự tắt dần âm, và cây cầu quyết định tần số.
-- Tiếng ngân của một chiếc li cho $Q = \pi f_0/|s|$ từ hệ số góc $s = -\gamma/2$ của $\ln a$ theo $t$, và lần quét cho $Q = f_0/\Delta f$. Các số đo mô phỏng của bài thực hành, tạo ra với $Q = 900$, cho $905 \pm 5$ và $905 \pm 13$.
+- Tiếng ngân của một chiếc li cho $Q = \pi f_0/|s|$ từ hệ số góc $s = -\gamma/2$ của $\ln a$ theo $t$, và lần quét cho $Q = f_0/\Delta f$. Các số đọc mô phỏng của bài thực hành, tạo ra với $Q = 900$, cho $905 \pm 5$ và $905 \pm 13$.
 
 ## Kí hiệu
 

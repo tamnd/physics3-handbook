@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about magnetism in matter are common. Each one below comes with the evidence against it.
+Most of us first meet magnets as toys, and the play leaves some wrong ideas. Five of them are common, and each one below comes with the evidence against it.
 
 ::: misconception mis:mmt-all-metals (A magnet pulls all metals)
 A magnet pulls iron, nickel, cobalt and some of their alloys strongly, because they are ferromagnets. Copper, gold, silver and bismuth are pushed, and aluminium and platinum are pulled, but these forces are weak (@fig:mmt-chi-scale, @sec:mmt-dia-para). Their susceptibilities are a million times smaller than that of iron, so a thread or friction hides the force. A coin of copper does not stick to a magnet. Many steels used in kitchens are not ferromagnetic either: a magnet does not hold on to a sink of the common [stainless steel]{.idx}.

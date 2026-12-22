@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-07-sum-difference.py in Vietnamese.
+'$\text{sum}$': '$\text{tổng}$'
+'$\text{difference}$': '$\text{hiệu}$'
+'A plot of the standard uncertainty u in mm, from 0 to 2.6, against the correlation coefficient r from -1 to 1. A curve labelled sum rises from 0.446 at r = -1 to 2.389 at r = 1; a curve labelled difference falls from 2.389 to 0.446. They cross at r = 0 at 1.719, marked with a dot. Two dots at r = 0.930 are labelled 2.348 on the sum and 0.627 on the difference.': 'Đồ thị độ bất định chuẩn u tính bằng mm, từ 0 đến 2,6, theo hệ số tương quan r từ -1 đến 1. Một đường cong ghi tổng tăng từ 0,446 tại r = -1 đến 2,389 tại r = 1; một đường cong ghi hiệu giảm từ 2,389 xuống 0,446. Chúng cắt nhau tại r = 0 ở 1,719, đánh dấu bằng một chấm. Hai chấm tại r = 0,930 ghi 2,348 trên đường tổng và 0,627 trên đường hiệu.'

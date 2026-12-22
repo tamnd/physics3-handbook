@@ -11,7 +11,7 @@ Một cuộn dây phẳng gồm 50 vòng, bán kính $\qty{2.0}{cm}$, mang dòng
 :::
 
 ::: exercise exr:mmt-nickel {level=1 kind=computation}
-Niken có khối lượng riêng $\qty{8908}{kg/m^3}$, khối lượng mol $\qty{58.69}{g/mol}$ và độ từ hoá bão hoà $\qty{4.85e5}{A/m}$ ở nhiệt độ phòng [@kittel2005]. Tìm mômen của một nguyên tử niken trong kim loại, tính theo magneton Bohr. So sánh nó với giá trị của sắt trong @est:mmt-iron-atom.
+Niken có khối lượng riêng $\qty{8908}{kg/m^3}$, khối lượng mol $\qty{58.69}{g/mol}$ và độ từ hóa bão hòa $\qty{4.85e5}{A/m}$ ở nhiệt độ phòng [@kittel2005]. Tìm mômen của một nguyên tử niken trong kim loại, tính theo magneton Bohr. So sánh nó với giá trị của sắt trong @est:mmt-iron-atom.
 :::
 
 ::: exercise exr:mmt-toroid {level=1 kind=computation}
@@ -31,7 +31,7 @@ Một dải bismut treo trên một sợi chỉ giữa hai cực của một nam
 :::
 
 ::: exercise exr:mmt-orientation {level=2 kind=derivation}
-Các mômen có độ lớn $m$ hướng theo mọi phương với cơ hội như nhau. Chứng minh rằng giá trị trung bình của $\cos^2\theta$, với $\theta$ là góc với từ trường, bằng $1/3$. Dùng dải của mặt cầu nằm giữa $\theta$ và $\theta + \mathrm{d}\theta$ trong @fig:mmt-exr-orientation, có diện tích bằng một phần $\tfrac12\sin\theta\,\mathrm{d}\theta$ của mặt cầu. Sau đó dùng kết quả này để giải thích thừa số $1/3$ trong @eq:mmt-curie: trong từ trường yếu, cơ hội của mỗi phương được nhân với $1 + mB\cos\theta/(k_\mathrm{B}T)$.
+Các mômen có độ lớn $m$ hướng theo mọi phương với xác suất như nhau. Chứng minh rằng giá trị trung bình của $\cos^2\theta$, với $\theta$ là góc với từ trường, bằng $1/3$. Dùng dải của mặt cầu nằm giữa $\theta$ và $\theta + \mathrm{d}\theta$ trong @fig:mmt-exr-orientation, có diện tích bằng một phần $\tfrac12\sin\theta\,\mathrm{d}\theta$ của mặt cầu. Sau đó dùng kết quả này để giải thích thừa số $1/3$ trong @eq:mmt-curie: trong từ trường yếu, xác suất của mỗi phương được nhân với $1 + mB\cos\theta/(k_\mathrm{B}T)$.
 :::
 
 ::: figure fig:mmt-exr-orientation {fig=e1-09-exr-orientation width=0.5}
@@ -43,11 +43,11 @@ Các phương của một mômen biểu diễn bằng các điểm của một m
 :::
 
 ::: figure fig:mmt-exr-lox {fig=e1-09-exr-lox width=0.5}
-Ôxi lỏng được rót vào giữa hai cực của một nam châm điện. Một phần của dòng chất lỏng ở lại trong khe, nơi từ trường mạnh. Hình phác hoạ, không theo tỉ lệ.
+Ôxi lỏng được rót vào giữa hai cực của một nam châm điện. Một phần của dòng chất lỏng ở lại trong khe, nơi từ trường mạnh. Hình phác họa, không theo tỉ lệ.
 :::
 
 ::: exercise exr:mmt-two-state {level=3 kind=computation}
-Trong mô hình hai trạng thái của @der:mmt-curie, lấy các mômen bằng một magneton Bohr. (a) Tìm $x = mB/(k_\mathrm{B}T)$ và $\tanh x$ ở $\qty{5}{T}$ và $\qty{300}{K}$, và ở $\qty{5}{T}$ và $\qty{2}{K}$. (b) Định luật Curie, dùng $\tanh x \approx x$, cho độ từ hoá lớn hơn giá trị thật bao nhiêu lần ở $\qty{2}{K}$? (c) @fig:mmt-exr-two-state vẽ $\tanh x$ và $x$. Dựa vào đồ thị, giải thích vì sao độ từ hoá của một chất thuận từ bão hoà trong từ trường mạnh ở nhiệt độ thấp.
+Trong mô hình hai trạng thái của @der:mmt-curie, lấy các mômen bằng một magneton Bohr. (a) Tìm $x = mB/(k_\mathrm{B}T)$ và $\tanh x$ ở $\qty{5}{T}$ và $\qty{300}{K}$, và ở $\qty{5}{T}$ và $\qty{2}{K}$. (b) Định luật Curie, dùng $\tanh x \approx x$, cho độ từ hóa lớn hơn giá trị thật bao nhiêu lần ở $\qty{2}{K}$? (c) @fig:mmt-exr-two-state vẽ $\tanh x$ và $x$. Dựa vào đồ thị, giải thích vì sao độ từ hóa của một chất thuận từ bão hòa trong từ trường mạnh ở nhiệt độ thấp.
 :::
 
 ::: figure fig:mmt-exr-two-state {fig=e1-09-exr-two-state width=0.6}
@@ -55,7 +55,7 @@ Mômen trung bình dọc theo từ trường trong mô hình hai trạng thái, 
 :::
 
 ::: exercise exr:mmt-lab-moment {level=2 kind=data}
-Giả sử trong @lab:mmt-magnet-moment bạn đọc được, sau khi trừ nền, $\qty{370}{\mu T}$ tại $z = \qty{6.0}{cm}$ và $\qty{46}{\mu T}$ tại $z = \qty{12.0}{cm}$, là trung bình của hai mặt. (a) Hai số đọc có phù hợp với sự giảm theo $1/z^3$ không? (b) Tìm $m$ từ số đọc tại $\qty{6.0}{cm}$. (c) Nam châm là một đĩa đường kính $\qty{10}{mm}$ và dày $\qty{5.0}{mm}$. Tìm $M$ và $\mu_0 M$. (d) Vị trí của cảm biến không chắc chắn trong phạm vi $\qty{5}{mm}$. $m$ không chắc chắn đến mức nào? Hãy dùng số đọc của chính bạn nếu bạn đã làm thí nghiệm.
+Giả sử trong @lab:mmt-magnet-moment bạn đọc được, sau khi trừ nền, $\qty{370}{\mu T}$ tại $z = \qty{6.0}{cm}$ và $\qty{46}{\mu T}$ tại $z = \qty{12.0}{cm}$, là trung bình của hai mặt. (a) Hai số đọc có phù hợp với sự giảm theo $1/z^3$ không? (b) Tìm $m$ từ số đọc tại $\qty{6.0}{cm}$. (c) Nam châm là một đĩa đường kính $\qty{10}{mm}$ và dày $\qty{5.0}{mm}$. Tìm $M$ và $\mu_0 M$. (d) Vị trí của cảm biến có độ bất định $\qty{5}{mm}$. Độ bất định của $m$ là bao nhiêu? Hãy dùng số đọc của chính bạn nếu bạn đã làm thí nghiệm.
 :::
 
 ::: exercise exr:mmt-loop-area {level=2 kind=computation}
@@ -71,5 +71,5 @@ Trong nam châm điện của @ex:mmt-gap, khe nào cho $B = \qty{0.50}{T}$ vớ
 :::
 
 ::: exercise exr:mmt-ring-magnet {level=3 kind=derivation}
-Một nam châm vĩnh cửu hình vòng xuyến có chiều dài trung bình $\ell$ có một khe mỏng rộng $g$ và không có cuộn dây. Độ từ hoá $M$ của nó cố định. Dùng định luật Ampère cho $\mathbf{H}$ khi không có dòng điện tự do, và việc cùng một $B$ đi qua vòng xuyến và khe, để chứng tỏ rằng từ trường trong khe là $B = \mu_0 M\,\ell/(\ell + g)$ và $H$ trong nam châm là $-M g/(\ell + g)$. $H$ trong nam châm thay đổi thế nào khi khe rộng ra?
+Một nam châm vĩnh cửu hình vòng xuyến có chiều dài trung bình $\ell$ có một khe mỏng rộng $g$ và không có cuộn dây. Độ từ hóa $M$ của nó cố định. Dùng định luật Ampère cho $\mathbf{H}$ khi không có dòng điện tự do, và việc cùng một $B$ đi qua vòng xuyến và khe, để chứng tỏ rằng từ trường trong khe là $B = \mu_0 M\,\ell/(\ell + g)$ và $H$ trong nam châm là $-M g/(\ell + g)$. $H$ trong nam châm thay đổi thế nào khi khe rộng ra?
 :::

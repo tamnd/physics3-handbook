@@ -13,11 +13,11 @@ A charge $q = \qty{1.0}{nC}$ (dot) inside three closed surfaces, cut through the
 :::
 
 ::: misconception mis:ith-charge-outside (A charge outside a closed surface makes no field on it)
-A charge outside makes zero flux out of the surface, not zero field on it (@sec:ith-gauss-law). Put a charge of \qty{1.0}{nC} on the axis of a cube of side \qty{10}{cm}, \qty{5}{cm} from its near face: the field at the centre of that face is \qty{3595}{V/m}. The near face takes in \qty{18.8}{V.m}, the far face lets out \qty{3.6}{V.m} and each side face \qty{3.8}{V.m}: the six add up to zero (@fig:ith-charge-outside). The field of the Earth likewise adds nothing to the net flux of a box (@exr:ith-lab-earth).
+It makes zero flux out of the surface, but not zero field on it (@sec:ith-gauss-law). Put a charge of \qty{1.0}{nC} on the axis of a cube of side \qty{10}{cm}, \qty{5}{cm} from its near face: the field at the centre of that face is \qty{3595}{V/m}. The near face takes in \qty{18.8}{V.m}, the far face lets out \qty{3.6}{V.m} and each side face \qty{3.8}{V.m}: the six add up to zero (@fig:ith-charge-outside). The field of the Earth likewise adds nothing to the net flux of a box (@exr:ith-lab-earth).
 :::
 
 ::: misconception mis:ith-only-spheres (The divergence theorem holds only for spheres)
-The divergence theorem of @sec:ith-gauss-theorem holds for each bounded region whose closed surface is smooth in pieces, for a field with continuous first derivatives in the region and on its surface. @ex:ith-cube checks it on a cube. Spheres are common only because a point charge has one size of field on a sphere about it: a shortcut of symmetry. The box of @lab:ith-magnet-box has no symmetry, and its net flux is zero too.
+The divergence theorem of @sec:ith-gauss-theorem holds for each bounded region whose closed surface is smooth in pieces, for a field with continuous first derivatives in the region and on its surface. @ex:ith-cube checks it on a cube. You meet spheres so often because the field of a point charge has the same size all over a sphere about it. That makes the integral short. The box of @lab:ith-magnet-box has no symmetry, and its net flux is zero too.
 :::
 
 ::: misconception mis:ith-flat (Stokes' theorem needs a flat surface)
@@ -25,7 +25,7 @@ Stokes' theorem holds for each surface with two sides that has the loop as its e
 :::
 
 ::: misconception mis:ith-zero-somewhere (A magnetic field with zero divergence must be zero somewhere)
-Zero divergence means that no field lines start or end at a point, not that the field is small (@sec:ith-no-monopoles). A uniform field has zero divergence and is zero nowhere. The field of the Earth at the ground, about 22 to \qty{67}{\mu T} in the World Magnetic Model, is nowhere zero either. What is zero is the flux out of a closed surface: in @lab:ith-magnet-box the face $-z$ takes in \qty{1.27}{\mu Wb}, and the other faces let it out.
+Zero divergence means that no field lines start or end at a point, not that the field is small (@sec:ith-no-monopoles). A uniform field has zero divergence and is zero nowhere. The field of the Earth at the ground, about 22 to \qty{67}{\mu T} in the World Magnetic Model, is nowhere zero either. What is zero is the flux out of a closed surface. In @lab:ith-magnet-box the face $-z$ takes in \qty{1.27}{\mu Wb}, and the other five faces together let the same flux out.
 :::
 
 ::: misconception mis:ith-no-hole (A field with no curl at each point of a region always has a potential in it)

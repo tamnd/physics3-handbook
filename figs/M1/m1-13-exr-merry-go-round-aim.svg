@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.12pt" height="156.71pt" viewBox="0 0 177.12 156.71">
 <!-- figure m1-13-exr-merry-go-round-aim from figs/M1/m1-13-exr-merry-go-round-aim.py, function aim; fig:exr-merry-go-round-aim -->
-<metadata id="m3-figure">{"name": "m1-13-exr-merry-go-round-aim", "source": "figs/M1/m1-13-exr-merry-go-round-aim.py", "function": "aim", "labels": ["fig:exr-merry-go-round-aim"], "sha256": "4ff5ccc60b509d89084ef44a87cbf3eef32bce4d661eeea674737df57eed1817", "alt": "A disc seen from above turns anticlockwise. A child stands at the centre and a friend on the rim to the right. A dashed line goes from the child to the friend; a second dashed line, the line of the throw, leaves the child at an unknown angle beta from it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-exr-merry-go-round-aim", "source": "figs/M1/m1-13-exr-merry-go-round-aim.py", "function": "aim", "labels": ["fig:exr-merry-go-round-aim"], "sha256": "c6ca871a40848438af04856e6ae3e2a483796d4384fd785bbb469e8ec5b76cd6", "alt": "A disc seen from above turns anticlockwise. A child stands at the centre and a friend on the rim to the right. A dashed line goes from the child to the friend; a second dashed line, the line of the throw, leaves the child at an unknown angle beta from it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ The plan of the volume names three Lean targets for the chapter. The first is th
 
 ## A theorem that holds on a grid
 
-The argument of the small boxes is exact for a sum on a grid. The inner faces cancel in pairs, so the fluxes of the cells add up to the flux out of the outer faces to the last digit. The Go package `examples/F3/cubeflux` shows it on a cube, and its tests check it. Only the step from the flux of a cell to the divergence times its volume is an approximation, with an error that falls as the square of the step. Programs of finite volumes for fluids and fields keep the fluxes through the faces for this reason: what leaves one cell enters the next, so the mass and the charge stay exact on any grid.
+The argument of the small boxes is exact for a sum on a grid. The inner faces cancel in pairs, so the fluxes of the cells add up to the flux out of the outer faces to the last digit. The Go package `examples/F3/cubeflux` shows it on a cube, and its tests check it. Only the step from the flux of a cell to the divergence times its volume is an approximation, with an error that falls as the square of the step. For this reason many programs for fluids and fields work with the fluxes through the faces of finite volumes. What leaves one cell enters the next, so the mass and the charge stay exact on any grid.
 
 ## Other books
 

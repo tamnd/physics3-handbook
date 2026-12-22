@@ -1,0 +1,118 @@
+# A1, chapter 3, fig:kep-elongation-geometry. The greatest elongation of an inner planet, to scale, as the still
+# program figs/A1/a1-03-elongation-geometry.py: the Sun, the Earth 1 au away, the orbit of the planet and the two lines
+# of sight from the Earth that touch it, at the greatest eastern (accent) and western (dashed) elongations. At the
+# tangent point the triangle of the Sun, the planet and the Earth has a right angle at the planet, so
+# a = sin eps_max in au (eq:kep-inner-radius). The reader sets the greatest elongation eps_max and turns the planet on
+# its orbit from its greatest eastern elongation, with the Earth held still. The model gives a, the elongation E of
+# the planet at that place, the angle at the planet between the Sun and the Earth, and the distance from the Earth.
+# E is largest, eps_max, at the tangent point, where the angle at the planet is 90 degrees; the inferior conjunction
+# comes after a turn of 90 - eps_max, the greatest western elongation after 180 - 2 eps_max, and the superior
+# conjunction 90 + eps_max before the start. The start values, eps_max = 46.3 degrees (the orbit of Venus of the still,
+# 0.723 au) and no turn, draw the still.
+inputs:
+  - key: eps
+    label:
+      en: "Greatest elongation, <var>ε</var><sub>max</sub> (°)"
+      vi: "Ly giác cực đại, <var>ε</var><sub>max</sub> (°)"
+    min: 15
+    max: 50
+    step: 0.1
+    start: 46.3
+  - key: th
+    label:
+      en: "Turn of the planet on its orbit from its greatest eastern elongation, seen from the Sun, anticlockwise, <var>θ</var> (°)"
+      vi: "Góc quay của hành tinh trên quỹ đạo kể từ ly giác cực đại phía đông, nhìn từ Mặt Trời, ngược chiều kim đồng hồ, <var>θ</var> (°)"
+    min: -180
+    max: 180
+    step: 0.1
+    start: 0
+readout:
+  - key: a
+    label:
+      en: "Radius of the orbit, <var>a</var> = 1 au × sin <var>ε</var><sub>max</sub>"
+      vi: "Bán kính quỹ đạo, <var>a</var> = 1 au × sin <var>ε</var><sub>max</sub>"
+    unit: "au"
+    digits: 3
+  - key: e
+    label:
+      en: "Elongation of the planet at this place, east or west of the Sun, <var>E</var>"
+      vi: "Ly giác của hành tinh ở vị trí này, phía đông hay phía tây Mặt Trời, <var>E</var>"
+    unit: "°"
+    digits: 1
+  - key: ang
+    label:
+      en: "Angle at the planet between the Sun and the Earth"
+      vi: "Góc tại hành tinh giữa Mặt Trời và Trái Đất"
+    unit: "°"
+    digits: 1
+  - key: d
+    label:
+      en: "Distance from the Earth to the planet"
+      vi: "Khoảng cách từ Trái Đất đến hành tinh"
+    unit: "au"
+    digits: 3
+say:
+  gre:
+    en: "At the greatest eastern elongation the line of sight touches the orbit, and the angle at the planet is {ang}°. The hypotenuse of the right triangle is 1 au, and the side opposite the angle of {eps_en}° at the Earth is the radius of the orbit: a = 1 au × sin {eps_en}° = {a} au. The planet is {d} au from the Earth, in the evening sky."
+    vi: "Ở ly giác cực đại phía đông, đường ngắm tiếp xúc với quỹ đạo, và góc tại hành tinh là {ang}°. Cạnh huyền của tam giác vuông là 1 au, và cạnh đối diện với góc {eps_vi}° tại Trái Đất là bán kính quỹ đạo: a = 1 au × sin {eps_vi}° = {a} au. Hành tinh cách Trái Đất {d} au, trên bầu trời buổi tối."
+  grw:
+    en: "At the greatest western elongation, {e}° west of the Sun, the dashed line of sight touches the orbit, and the angle at the planet is again {ang}°. The planet is in the morning sky, {d} au from the Earth."
+    vi: "Ở ly giác cực đại phía tây, cách Mặt Trời {e}° về phía tây, đường ngắm nét đứt tiếp xúc với quỹ đạo, và góc tại hành tinh lại là {ang}°. Hành tinh ở trên bầu trời buổi sáng, cách Trái Đất {d} au."
+  inf:
+    en: "At inferior conjunction the planet is between the Earth and the Sun, {d} au from the Earth, the nearest it comes, and is lost in the glare of the Sun."
+    vi: "Ở giao hội dưới, hành tinh nằm giữa Trái Đất và Mặt Trời, cách Trái Đất {d} au, gần nhất có thể, và bị chìm trong ánh chói của Mặt Trời."
+  sup:
+    en: "At superior conjunction the planet is behind the Sun, {d} au from the Earth, the farthest it goes."
+    vi: "Ở giao hội trên, hành tinh ở phía sau Mặt Trời, cách Trái Đất {d} au, xa nhất có thể."
+  east:
+    en: "The planet is {e}° east of the Sun, in the evening sky, less than the greatest elongation of {eps_en}°: the line of sight cuts the orbit, and the angle at the planet is {ang}°, not a right angle."
+    vi: "Hành tinh cách Mặt Trời {e}° về phía đông, trên bầu trời buổi tối, nhỏ hơn ly giác cực đại {eps_vi}°: đường ngắm cắt quỹ đạo, và góc tại hành tinh là {ang}°, không phải góc vuông."
+  west:
+    en: "The planet is {e}° west of the Sun, in the morning sky, less than the greatest elongation of {eps_en}°: the line of sight cuts the orbit, and the angle at the planet is {ang}°, not a right angle."
+    vi: "Hành tinh cách Mặt Trời {e}° về phía tây, trên bầu trời buổi sáng, nhỏ hơn ly giác cực đại {eps_vi}°: đường ngắm cắt quỹ đạo, và góc tại hành tinh là {ang}°, không phải góc vuông."
+checks:
+  # The start value, the still: Venus at its greatest elongation of 46.3 degrees (the still, a = 0.723 au of the helper
+  # _a1_03), the right angle at Venus of the caption and der:kep-inner-radius
+  - in: {}
+    out: {a: 0.7229671459095681, e: 46.3, ang: 90.00000000000003, d: 0.6908824110768582, side: east, say: gre}
+  # ex:kep-venus-distance: a greatest elongation of about 46 degrees gives a = 0.72 au
+  - in: {eps: 46}
+    out: {a: 0.7193398003386512, say: gre}
+  # ex:kep-venus-distance: the four greatest elongations of fig:kep-venus-elongation, 47.2, 45.9, 45.9 and 47.0
+  # degrees, give 0.734, 0.718, 0.718 and 0.731 au
+  - in: {eps: 47.2}
+    out: {a: 0.7337298645028764}
+  - in: {eps: 45.9}
+    out: {a: 0.7181262977631888}
+  - in: {eps: 47}
+    out: {a: 0.7313537016191705}
+  # chk:kep-copernicus-scale 1: a planet never more than 30 degrees from the Sun is 0.5 au from it
+  - in: {eps: 30}
+    out: {a: 0.49999999999999994, eps_en: "30.0"}
+  # sec:kep-copernicus-scale and fig:kep-mercury-elongations: the greatest elongations of Mercury run from 17.9 to
+  # 27.8 degrees, for Mercury at 0.307 and 0.467 au from the Sun (27.8 degrees gives 0.466 au; 0.467 au is 27.84)
+  - in: {eps: 17.9}
+    out: {a: 0.30735661779980705}
+  - in: {eps: 27.8}
+    out: {a: 0.4663866403398912}
+  # chk:kep-copernicus-scale 4: greatest elongations of 18 and 27 degrees put Mercury 0.309 and 0.454 au from the Sun
+  - in: {eps: 18}
+    out: {a: 0.3090169943749474}
+  - in: {eps: 27}
+    out: {a: 0.45399049973954675}
+  # sec:kep-wanderers: at inferior conjunction the planet is between the Earth and the Sun, elongation zero
+  - in: {th: 43.7}
+    out: {e: 2.7467050678308477e-14, ang: 180, d: 0.2770328540904319, say: inf}
+  # the caption: the dashed line touches the orbit at the greatest western elongation, with the same angle
+  - in: {th: 87.4}
+    out: {e: 46.3, side: west, ang: 90, say: grw}
+  # sec:kep-wanderers: at superior conjunction the planet is behind the Sun
+  - in: {th: -136.3}
+    out: {e: 1.4721262408520532e-15, ang: 0, d: 1.7229671459095681, say: sup}
+  # der:kep-inner-radius: away from the tangent point the elongation is less than eps_max, on both sides of it
+  - in: {th: 20}
+    out: {e: 40.68674568330878, ang: 115.61325431669121, side: east, say: east}
+  - in: {th: -20}
+    out: {e: 43.63911455113281, ang: 72.6608854488672, side: east, say: east}
+  - in: {th: 120}
+    out: {e: 40.281770820516456, side: west, say: west}

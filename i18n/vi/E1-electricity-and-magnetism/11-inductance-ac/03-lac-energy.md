@@ -1,12 +1,12 @@
 ---
 title: Năng lượng từ trường
 source: content/E1-electricity-and-magnetism/11-inductance-ac/03-lac-energy.md
-source_hash: "d4d8035c"
+source_hash: "e16824e6"
 translator: agent
 reviewed_by: ""
 ---
 
-Để tạo ra một dòng điện trong một cuộn dây, một nguồn điện phải đẩy ngược lại suất điện động của cuộn dây. Nó thực hiện công, và công đó không biến thành nhiệt. Khi không còn nguồn, cuộn dây trả lại công đó: nó duy trì dòng điện thêm một thời gian, @eq:lac-lr-fall, hoặc nó tạo ra một tia lửa điện. Trong mục này, ta tìm năng lượng mà một cuộn dây tích trữ, và chứng tỏ rằng năng lượng đó nằm trong từ trường.
+Tia lửa điện ở khóa phát sáng, tỏa nhiệt và kêu lách tách, và tất cả những điều đó đều cần năng lượng. Nhưng khóa mở đã cắt rời pin, nên năng lượng phải lấy từ cuộn dây. Năng lượng đó đi vào cuộn dây khi dòng điện bắt đầu chạy: nguồn phải đẩy ngược lại suất điện động của cuộn dây, và công này không biến thành nhiệt. Trong mục này, ta tìm năng lượng mà một cuộn dây tích trữ, và chứng tỏ rằng năng lượng đó nằm trong từ trường.
 
 ## Năng lượng của một cuộn dây
 
@@ -28,29 +28,29 @@ Lean kiểm tra tích phân của @eq:lac-inductor-energy, $\int_0^I LI'\,\mathr
 Công suất trong mạch RL của @fig:lac-lr-circuit khi dòng điện tăng, theo đơn vị $\mathcal{E}I_\mathrm{f}$. Pin cung cấp $\mathcal{E}I$ (nét liền) và điện trở nhận $I^2R$ (nét đứt). Diện tích tô màu giữa hai đường cong là năng lượng đi vào cuộn dây, $\tfrac12 LI_\mathrm{f}^2$.
 :::
 
-@eq:lac-inductor-energy có dạng của [động năng]{.idx sub="tương tự với cuộn dây"} $\tfrac12 mv^2$ trong M1 Cơ học, với $L$ thay cho khối lượng và $I$ thay cho tốc độ. Sự tương tự còn đi xa hơn. Một vật có khối lượng chống lại sự thay đổi tốc độ của nó, và một cuộn dây chống lại sự thay đổi dòng điện của nó. Một vật đang chuyển động tiếp tục chuyển động khi không có lực, và một dòng điện trong một cuộn dây không có điện trở tiếp tục chạy khi không có nguồn. @sec:lac-lc dùng sự tương tự này.
+@eq:lac-inductor-energy có dạng của [động năng]{.idx sub="tương tự với cuộn dây"} $\tfrac12 mv^2$ trong M1 Cơ học, với $L$ thay cho khối lượng và $I$ thay cho tốc độ. Vậy hình ảnh chiếc xe hàng ở @sec:lac-lr là hợp lí. Một vật có khối lượng chống lại sự thay đổi tốc độ, và một cuộn dây chống lại sự thay đổi dòng điện. Một vật đang chuyển động tiếp tục chuyển động khi không có lực, và một dòng điện trong một cuộn dây không có điện trở tiếp tục chạy khi không có nguồn. @sec:lac-lc dùng sự tương tự này.
 
 ## Năng lượng nằm trong từ trường
 
 Chương 4 đã tìm ra rằng một tụ điện tích trữ năng lượng trong điện trường của nó, với mật độ năng lượng $u_E = \varepsilon_0E^2/2$ (@eq:pot-energy-density). Một cuộn dây làm điều tương tự với từ trường của nó.
 
 ::: derivation der:lac-energy-density (Mật độ năng lượng của từ trường)
-Lấy một ống dây dài gồm $N$ vòng, chiều dài $\ell$ và tiết diện $A$, như trong @fig:lac-energy-density (a). Từ trường của nó, $B = \mu_0NI/\ell$, là đều bên trong và gần bằng không bên ngoài. Thay @eq:lac-solenoid vào @eq:lac-inductor-energy:
+Lấy một ống dây dài gồm $N$ vòng, chiều dài $\ell$ và diện tích mặt cắt $A$, như trong @fig:lac-energy-density (a). Từ trường của nó, $B = \mu_0NI/\ell$, là đều bên trong và gần bằng không bên ngoài. Thay @eq:lac-solenoid vào @eq:lac-inductor-energy:
 $$ U = \frac12\,\frac{\mu_0N^2A}{\ell}\,I^2 = \frac{1}{2\mu_0}\left(\frac{\mu_0NI}{\ell}\right)^2A\ell = \frac{B^2}{2\mu_0}\,A\ell . $$
 Thể tích của từ trường là $A\ell$. Vậy năng lượng trên một đơn vị thể tích là
 $$ u_B = \frac{B^2}{2\mu_0} . $$ {#eq:lac-energy-density}
 :::
 
-Ta đã tìm ra @eq:lac-energy-density cho một dạng từ trường, từ trường đều của một ống dây. Kết quả này là tổng quát: một từ trường $B$ tại một điểm trong chân không có **mật độ năng lượng từ trường** $u_B = B^2/(2\mu_0)$ tại đó, với mọi dạng từ trường. Chứng minh tổng quát dùng các phương trình Maxwell [@griffiths2017]. Với một từ trường không đều, năng lượng của từ trường là tích phân của $u_B$ theo thể tích, và nó bằng $\tfrac12 LI^2$.
+Ta đã tìm ra @eq:lac-energy-density cho một dạng từ trường, từ trường đều của một ống dây, nhưng nó đúng với mọi dạng từ trường. Tại một điểm trong chân không có từ trường $B$, **mật độ năng lượng từ trường** là $u_B = B^2/(2\mu_0)$. Chứng minh tổng quát dùng các phương trình Maxwell [@griffiths2017]. Với một từ trường không đều, năng lượng của từ trường là tích phân của $u_B$ theo thể tích, và nó bằng $\tfrac12 LI^2$.
 
 ::: figure fig:lac-energy-density {fig=e1-11-energy-density width=1}
-(a) Một ống dây dài cắt dọc theo trục của nó. Từ trường $\mathbf{B}$ là đều trong thể tích tô màu, có tiết diện $A$ và chiều dài $\ell$, và gần bằng không bên ngoài. Vậy năng lượng $\tfrac12 LI^2$ chiếm thể tích $A\ell$. (b) Năng lượng trên một đơn vị thể tích của bốn trường, trên thang logarit. Các trường đó là từ trường của Trái Đất, điện trường làm không khí khô bị đánh thủng, một từ trường $\qty{1}{T}$, và từ trường của một nam châm MRI.
+(a) Một ống dây dài cắt dọc theo trục của nó. Từ trường $\mathbf{B}$ là đều trong thể tích tô màu, có diện tích mặt cắt $A$ và chiều dài $\ell$, và gần bằng không bên ngoài. Vậy năng lượng $\tfrac12 LI^2$ chiếm thể tích $A\ell$. (b) Năng lượng trên một đơn vị thể tích của bốn trường, trên thang logarit. Các trường đó là từ trường của Trái Đất, điện trường làm không khí khô bị đánh thủng, một từ trường $\qty{1}{T}$, và từ trường của một nam châm MRI.
 :::
 
 ::: example ex:lac-field-energy (Từ trường và điện trường)
 So sánh mật độ năng lượng của một từ trường $B = \qty{1.0}{T}$, từ trường của một nam châm mạnh trong phòng thí nghiệm, với mật độ năng lượng của một điện trường $E = \qty{3.0e6}{V/m}$. Không khí bị đánh thủng ở gần điện trường này, nên nó gần như là điện trường lớn nhất trong không khí.
 
-Ước lượng trước: $1/(2\mu_0)$ cỡ $\qty{4e5}{}$ trong hệ SI, và $\varepsilon_0/2$ cỡ $\qty{4e-12}{}$, nên từ trường thắng với một thừa số lớn.
+Ước lượng trước: $1/(2\mu_0)$ cỡ $\qty{4e5}{}$ trong hệ SI, và $\varepsilon_0/2$ cỡ $\qty{4e-12}{}$, nên từ trường tích trữ nhiều hơn rất nhiều lần.
 
 @eq:lac-energy-density cho
 $$ u_B = \frac{B^2}{2\mu_0} = \qty{3.98e5}{J/m^3} , $$
@@ -69,7 +69,7 @@ khoảng 280 km/h. Cuộn dây không có điện trở, nên dòng điện ch�
 
 ## Hai cuộn dây và tính đối xứng của M
 
-@sec:lac-inductance đã phát biểu rằng $M_{12} = M_{21}$. Năng lượng của từ trường cho thấy vì sao.
+@sec:lac-inductance đã phát biểu rằng $M_{12} = M_{21}$, và không có sự đối xứng nào của hai cuộn dây giải thích điều này: một cuộn có thể lớn, cuộn kia có thể nhỏ. Năng lượng của từ trường cho thấy vì sao nó đúng.
 
 ::: derivation der:lac-mutual-symmetry (Vì sao hai hệ số hỗ cảm bằng nhau)
 Hai cuộn dây lúc đầu không có dòng điện. Ta đưa chúng tới các dòng điện $I_1$ và $I_2$ theo hai thứ tự, @fig:lac-two-orders.
@@ -78,7 +78,7 @@ Thứ tự 1. Để cuộn 2 hở mạch và tăng $I_1$ từ 0 tới giá trị
 $$ \int M_{12}\frac{\mathrm{d}I_2}{\mathrm{d}t}\,I_1\,\mathrm{d}t = M_{12}I_1I_2 . $$
 Thứ tự 2 cũng như vậy với hai cuộn theo thứ tự ngược lại, và nó cho $M_{21}I_1I_2$ thay cho $M_{12}I_1I_2$.
 
-Trạng thái cuối là như nhau theo cả hai thứ tự: cùng các dòng điện tạo ra cùng từ trường, với cùng năng lượng. Nếu hai thứ tự cần công khác nhau, ta có thể đi theo thứ tự rẻ hơn và quay về theo chiều ngược lại của thứ tự đắt hơn, và thu được năng lượng từ hư không trong mỗi chu trình. Vậy $M_{12} = M_{21} = M$, và năng lượng của hai cuộn dây là
+Trạng thái cuối là như nhau theo cả hai thứ tự: cùng các dòng điện tạo ra cùng từ trường, với cùng năng lượng. Nếu hai thứ tự cần công khác nhau, ta có thể đi theo thứ tự tốn ít công hơn rồi quay về ngược theo thứ tự kia, và mỗi chu trình sẽ cho năng lượng từ hư không. Vậy $M_{12} = M_{21} = M$, và năng lượng của hai cuộn dây là
 $$ U = \frac12 L_1I_1^2 + \frac12 L_2I_2^2 + MI_1I_2 . $$ {#eq:lac-two-coil-energy}
 :::
 

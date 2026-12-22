@@ -82,7 +82,7 @@ Với $\lambda = \qty{10}{cm}$, $k_0 = 2\pi/\lambda = \qty{62.8}{rad/m}$ và $\o
 :::
 
 ::: answer exr:dsp-guitar-string
-(a) $\mu = \qty{3.86e-4}{kg/m}$, $v = \qty{427}{m/s}$, $F_\mathrm{T} = \qty{70.4}{N}$. (b) $B = 1{,}3 \times 10^{-5}$. (c) 1,1 cent. Dây guitar có độ bất điều hoà nhỏ hơn dây A4 của đàn piano khoảng 56 lần.
+(a) $\mu = \qty{3.86e-4}{kg/m}$, $v = \qty{427}{m/s}$, $F_\mathrm{T} = \qty{70.4}{N}$. (b) $B = 1{,}3 \times 10^{-5}$. (c) 1,1 cent. Dây guitar có độ bất điều hòa nhỏ hơn dây A4 của đàn piano khoảng 56 lần.
 :::
 
 ::: solution exr:dsp-guitar-string

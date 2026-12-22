@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="116.97pt" viewBox="0 0 183.07 116.97">
 <!-- figure m1-13-exr-car-curve from figs/M1/m1-13-exr-car-curve.py, function car; fig:exr-car-curve -->
-<metadata id="m3-figure">{"name": "m1-13-exr-car-curve", "source": "figs/M1/m1-13-exr-car-curve.py", "function": "car", "labels": ["fig:exr-car-curve"], "sha256": "adda03808abda94669d1690130d1980bef2c1d2781d59f33b5cd5c57efec6f5e", "sidecar": "91a3c4004df541861187ea426a853f0a6d4246650cabda788553e92add4320cf", "alt": "A car seen from behind on a level road. The centre of the curve is to the left, shown by an arrow. Inside the car a toy hangs on a string from the top; the string leans to the right, away from the centre, by the angle theta from a dashed vertical line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-exr-car-curve", "source": "figs/M1/m1-13-exr-car-curve.py", "function": "car", "labels": ["fig:exr-car-curve"], "sha256": "292f5c982a0c07a24bb8ba369406d8eba35748a256a74fc5eac2f612043beaa6", "sidecar": "91a3c4004df541861187ea426a853f0a6d4246650cabda788553e92add4320cf", "alt": "A car seen from behind on a level road. The centre of the curve is to the left, shown by an arrow. Inside the car a toy hangs on a string from the top; the string leans to the right, away from the centre, by the angle theta from a dashed vertical line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

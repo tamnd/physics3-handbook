@@ -28,7 +28,7 @@ Một hệ quy chiếu cũng có thể chuyển động, như một hệ gắn v
 
 ## Một bảng và một đồ thị
 
-Một học sinh đi dọc một hành lang với bước đều. Một người bạn đặt gốc ở cửa ra vào, chọn chiều dương hướng về phía cửa sổ, và bấm một đồng hồ bấm giờ. Cứ mỗi \qty{2}{s} người bạn đánh dấu vị trí của học sinh trên sàn bằng băng dính (số đọc bịa ra cho ví dụ này).
+Một học sinh đi dọc một hành lang với bước đều. Một người bạn đặt gốc ở cửa ra vào, chọn chiều dương hướng về phía cửa sổ, và bấm một đồng hồ bấm giờ. Cứ mỗi \qty{2}{s} người bạn đánh dấu vị trí của học sinh trên sàn bằng băng dính (số đọc giả định cho ví dụ này).
 
 | $t$ (s) | 0 | 2 | 4 | 6 | 8 |
 | --- | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Một học sinh đi dọc một hành lang với bước đều. Một người
 Hai vị trí đầu là âm, vì học sinh bắt đầu ở phía bên kia cửa ra vào so với cửa sổ. Bây giờ hãy vẽ bảng lên đồ thị. Đặt thời gian $t$ trên trục nằm ngang và vị trí $x$ trên trục thẳng đứng, mỗi trục có đơn vị của nó, như trong @sec:msr-graphs. Kết quả là **đồ thị vị trí - thời gian** của chuyển động, @fig:vel-table-graph.
 
 ::: figure fig:vel-table-graph {fig=s14-02-table-graph width=1}
-Bảng các vị trí của học sinh trong hành lang và đồ thị vị trí - thời gian của nó (số đọc bịa ra). Gốc ở cửa ra vào, nên các vị trí trước cửa là âm. Trục thời gian được vẽ ở $x = 0$, và năm điểm nằm trên một đường thẳng.
+Bảng các vị trí của học sinh trong hành lang và đồ thị vị trí - thời gian của nó (số đọc giả định). Gốc ở cửa ra vào, nên các vị trí trước cửa là âm. Trục thời gian được vẽ ở $x = 0$, và năm điểm nằm trên một đường thẳng.
 :::
 
 Một đồ thị vị trí - thời gian không phải là một bức tranh của đường đi. Học sinh đi dọc một đường thẳng trên sàn, nhưng đồ thị được vẽ trong mặt phẳng của $t$ và $x$. Độ cao của đồ thị tại một thời điểm là vị trí tại thời điểm đó. Một điểm nằm dưới trục thời gian là một vị trí ở phía âm của gốc.

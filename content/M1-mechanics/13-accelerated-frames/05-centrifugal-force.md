@@ -2,7 +2,7 @@
 title: The centrifugal force on the Earth
 ---
 
-The ground is a rotating frame. It turns with the Earth at $\Omega = \qty{7.292e-5}{rad/s}$, and the rate of the turn changes by only a few parts in $10^8$ from day to day, so the Euler force of Section 13.4 is negligible. A body at rest on the ground has $\mathbf{v}' = \mathbf{0}$, so the Coriolis force on it is zero too. Only the centrifugal force is left. This section finds what it does. It changes the size and the direction of the free fall that we measure, it gave the Earth its flat shape, and it shapes the surface of the water in a turning bucket.
+Stir a cup of tea, and its surface sinks in the middle and climbs at the wall. Something similar happens to the sea on the turning Earth, which stands higher at the equator. The ground is a rotating frame, which turns with the Earth at $\Omega = \qty{7.292e-5}{rad/s}$. The rate of the turn changes by only a few parts in $10^8$ from day to day. So the Euler force of Section 13.4 is negligible. A body at rest on the ground has $\mathbf{v}' = \mathbf{0}$, so the Coriolis force on it is zero too. Only the centrifugal force is left, and this section finds what it does. It changes the size and the direction of the free fall that we measure, it gave the Earth its flat shape, and it shapes the surface of the water in a turning bucket.
 
 ## Gravity in the frame of the Earth {#sec:effective-gravity}
 
@@ -50,7 +50,7 @@ The bob hangs a little toward the equator, so in the northern half of the Earth 
 
 ## The flat shape of the Earth {#sec:flattening}
 
-The sea is a liquid at rest in the frame of the ground. Its surface must be at right angles to $\mathbf{g}$ at each point, or the water would flow along it. A surface that is at right angles to $\mathbf{g}$ is a surface of constant potential energy. The centrifugal force has a potential energy too. For a body of mass $m$ it is
+In the frame of the ground the sea is a liquid at rest. So its surface must be at right angles to $\mathbf{g}$ at each point, or the water would flow along it. A surface that is at right angles to $\mathbf{g}$ is a surface of constant potential energy. The centrifugal force has a potential energy too. For a body of mass $m$ it is
 
 $$ U_\text{cf} = -\tfrac12 m\Omega^2\rho^2, $$ {#eq:centrifugal-potential}
 

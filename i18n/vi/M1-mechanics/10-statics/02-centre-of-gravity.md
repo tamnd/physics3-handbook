@@ -1,12 +1,12 @@
 ---
 title: Trọng tâm
 source: content/M1-mechanics/10-statics/02-centre-of-gravity.md
-source_hash: "478d9b8a"
+source_hash: "b399b3ff"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Trọng lực kéo mọi hạt của một vật, nên trọng lượng không phải là một lực mà là rất nhiều lực nhỏ. Mỗi lực nhỏ đó có mômen lực riêng. Trong @ex:sign-cable, ta đặt toàn bộ trọng lượng của thanh tại điểm giữa của nó. Mục này cho thấy vì sao làm như vậy là đúng, tìm điểm đó cho một vật bất kì, và chỉ ra cách tìm nó bằng một sợi dây hay bằng hai cái cân sức khỏe.
+Trọng lực kéo mọi hạt của một vật, nên trọng lượng không phải là một lực mà là rất nhiều lực nhỏ. Mỗi lực nhỏ đó có mômen riêng. Trong @ex:sign-cable, ta đặt toàn bộ trọng lượng của thanh tại điểm giữa của nó. Mục này cho thấy vì sao làm như vậy là đúng, tìm điểm đó cho một vật bất kì, và chỉ ra cách tìm nó bằng một sợi dây hay bằng hai cái cân sức khỏe.
 
 ## Một điểm cho toàn bộ trọng lượng
 
@@ -18,13 +18,13 @@ $$ \boldsymbol{\tau}_g = \sum_i \mathbf{r}_i\times m_i\mathbf{g} = \Big(\sum_i m
 Bước thứ hai đưa $\mathbf{g}$ không đổi ra ngoài tổng. Bước thứ ba dùng định nghĩa của khối tâm, $M\mathbf{R}_\mathrm{cm} = \sum_i m_i\mathbf{r}_i$ (@def:centre-of-mass).
 :::
 
-Kết quả là mômen của một lực duy nhất $M\mathbf{g}$ đặt tại khối tâm. Gốc tọa độ là một điểm bất kì, nên điều này đúng đối với mọi điểm. Tổng các trọng lượng cũng là $\sum_i m_i\mathbf{g} = M\mathbf{g}$. Vậy về lực cũng như về mômen lực, nhiều trọng lượng nhỏ tác dụng như một trọng lượng duy nhất đặt tại một điểm.
+Đây là mômen của một lực duy nhất $M\mathbf{g}$ đặt tại khối tâm. Ta có thể lấy điểm bất kì làm gốc tọa độ, nên điều này đúng đối với mọi điểm. Tổng các trọng lượng cũng là $\sum_i m_i\mathbf{g} = M\mathbf{g}$. Vậy xét về lực cũng như về mômen lực, vô số trọng lượng nhỏ tác dụng như một trọng lượng duy nhất đặt tại một điểm.
 
 ::: definition def:centre-of-gravity (Trọng tâm)
 **Trọng tâm** của một vật là điểm mà toàn bộ trọng lượng $M\mathbf{g}$ của vật có thể đặt vào đó và cho cùng lực và cùng mômen lực như trọng lượng của mọi phần của vật, đối với mọi điểm. Trong một trường đều, trọng tâm là khối tâm.
 :::
 
-Mọi vật trong chương này, trừ ở phần cuối của mục này, đều ở trong một trường đều, nên hai điểm này là một. Hai tên gọi giữ cho hai ý tưởng tách biệt. Khối tâm thuộc về chính vật: nó chuyển động như @der:cm-motion cho biết, và nó tồn tại cả trong không gian ở xa mọi hành tinh. Trọng tâm thuộc về vật nằm trong một trường: đó là nơi trọng lượng tác dụng.
+Mọi vật trong chương này, trừ ở phần cuối của mục này, đều ở trong một trường đều, nên hai điểm này là một. Ta vẫn giữ hai tên gọi vì có hai khái niệm khác nhau. Khối tâm thuộc về chính vật: nó chuyển động như @der:cm-motion cho biết, và vẫn có nghĩa cả trong không gian ở xa mọi hành tinh. Trọng tâm thuộc về vật nằm trong một trường: đó là nơi trọng lượng tác dụng.
 
 ## Tìm trọng tâm bằng dây dọi
 
@@ -36,7 +36,7 @@ Treo một [dây dọi]{.idx}, tức một sợi chỉ buộc một vật nặng
 Một tấm bìa có hình dạng bất kì treo vào một đinh ghim, lần đầu qua điểm $A$, sau đó qua điểm $B$. Mỗi lần, một dây dọi đánh dấu đường thẳng đứng đi qua đinh ghim. Hai đường cắt nhau tại trọng tâm G. Hình dạng và điểm G là kết quả tính toán: G là trọng tâm hình học của đa giác, và trong mỗi hình nhỏ tấm bìa được xoay cho đến khi G nằm ngay dưới đinh ghim.
 :::
 
-Cùng ý tưởng đó áp dụng được cho mọi vật mà bạn có thể treo hay giữ thăng bằng. Giữ thăng bằng một chiếc điện thoại trên cạnh của một cây bút chì, như trên @fig:phone-balance. Khi điện thoại đứng yên, lực tiếp xúc của bút chì và trọng lượng tác dụng dọc theo cùng một đường thẳng đứng, nên trọng tâm nằm ngay phía trên cạnh bút chì. Dịch cạnh bút chì đi vài milimét, trọng lượng có một cánh tay đòn $d$ và một mômen lực $Mgd$, và điện thoại nghiêng về phía trọng tâm của nó. Ở nhiều điện thoại, điểm thăng bằng cách điểm giữa của vỏ máy vài milimét, vì camera và pin không nằm ở giữa.
+Cách này dùng được cho mọi vật mà bạn có thể treo hay giữ thăng bằng. Hãy giữ thăng bằng một chiếc điện thoại trên cạnh của một cây bút chì, như trên @fig:phone-balance. Khi điện thoại đứng yên, lực tiếp xúc của bút chì và trọng lượng tác dụng dọc theo cùng một đường thẳng đứng, nên trọng tâm nằm ngay phía trên cạnh bút chì. Dịch cạnh bút chì đi vài milimét, trọng lượng có một cánh tay đòn $d$ và một mômen lực $Mgd$, và điện thoại nghiêng về phía trọng tâm của nó. Ở nhiều điện thoại, điểm thăng bằng cách điểm giữa của vỏ máy vài milimét, vì camera và pin không nằm ở giữa.
 
 ::: figure fig:phone-balance {fig=m1-10-phone-balance width=1}
 (a) Một chiếc điện thoại nằm trên cạnh của một cây bút chì. Lực tiếp xúc $\mathbf{F}_N$ và trọng lượng $M\mathbf{g}$ tác dụng dọc theo cùng một đường thẳng đứng, nên mômen của chúng đối với cạnh bút chì bằng không. (b) Bút chì ở bên trái trọng tâm G một khoảng $d$. Bây giờ trọng lượng có cánh tay đòn $d$ đối với cạnh bút chì, và mômen lực $Mgd$ của nó làm điện thoại quay theo chiều kim đồng hồ, về phía G.
@@ -44,7 +44,7 @@ Cùng ý tưởng đó áp dụng được cho mọi vật mà bạn có thể t
 
 ## Tìm trọng tâm bằng hai cái cân
 
-Để tìm trọng tâm của một người, hãy dùng một tấm ván đặt trên hai cái cân, như trên @fig:board-two-scales. Hai lực đỡ và các trọng lượng tác dụng lên tấm ván, và các mômen lực đối với một gối đỡ cho vị trí của trọng tâm.
+Không thể treo một người lên đinh ghim. Thay vào đó, hãy cho người ấy nằm trên một tấm ván đặt trên hai cái cân, như trên @fig:board-two-scales. Hai lực đỡ và các trọng lượng tác dụng lên tấm ván, và các mômen lực đối với một gối đỡ cho vị trí của trọng tâm.
 
 ::: example ex:person-cg (Trọng tâm của một người)
 Một tấm ván đồng chất dài $\ell = \qty{2.00}{m}$, khối lượng $\qty{6.0}{kg}$, đặt trên hai cái cân sức khỏe, mỗi cái dưới một đầu ván. Mỗi cân chỉ $\qty{3.0}{kg}$. Một người $\qty{70.0}{kg}$, cao $\qty{1.75}{m}$, nằm trên tấm ván với lòng bàn chân ở ngay trên cái cân phía chân. Bây giờ cân phía đầu chỉ $\qty{37.3}{kg}$, và cân phía chân chỉ $\qty{38.7}{kg}$. Trọng tâm của người đó cách lòng bàn chân bao xa?
@@ -64,11 +64,11 @@ Tỉ số này là $0{,}98/1{,}75 = 0{,}56$, tức 56 phần trăm chiều cao c
 (a) Một người nằm trên một tấm ván đặt trên hai cái cân sức khỏe. (b) Giản đồ lực của tấm ván và người cùng nhau. Cái cân ở đầu phía đầu người đẩy lên với lực $F_1$, và cái cân ở đầu phía chân với lực $F_2$. Trọng lượng $m_b g$ của tấm ván đặt tại điểm giữa ván, và trọng lượng $m_p g$ của người đặt tại khoảng cách chưa biết $x$ tính từ lòng bàn chân.
 :::
 
-Điểm này dịch chuyển khi vật thay đổi hình dạng. Giơ hai tay lên quá đầu, trọng tâm của bạn nâng lên vài xentimét. Một vận động viên nhảy cao uốn người qua xà có thể có trọng tâm nằm dưới xà, ở ngoài cơ thể, như Chương 5 đã cho thấy với khối tâm.
+Trọng tâm dịch chuyển khi vật thay đổi hình dạng. Bạn giơ hai tay lên quá đầu, trọng tâm của bạn lên cao thêm vài xentimét. Một vận động viên nhảy cao uốn người qua xà có thể có trọng tâm nằm dưới xà, ở ngoài cơ thể, như Chương 5 đã cho thấy với khối tâm.
 
 ## Khi trường không đều
 
-Một vật cao chịu một trường hơi yếu hơn ở đỉnh so với ở chân, vì $g$ giảm theo $1/r^2$ với khoảng cách $r$ tính từ tâm Trái Đất. Khi đó các phần ở trên nhẹ hơn một chút, và trọng tâm nằm thấp hơn khối tâm một chút. Thấp hơn bao nhiêu?
+Với một vật cao, trường hấp dẫn ở đỉnh hơi yếu hơn ở chân, vì $g$ giảm theo $1/r^2$ với khoảng cách $r$ tính từ tâm Trái Đất. Khi đó các phần ở trên nhẹ hơn một chút, và trọng tâm nằm thấp hơn khối tâm một chút. Thấp hơn bao nhiêu?
 
 Lấy một ngọn tháp đồng chất cao $H$ đặt trên mặt đất, và nghiêng nó đi một góc nhỏ $\theta$, như trên @fig:cg-tall-building. Coi trọng lượng của mọi lát là thẳng đứng và song song, và chỉ cho độ lớn của chúng thay đổi theo độ cao. Một lát mỏng ở độ cao $z$ có trọng lượng $\mathrm{d}F = (M/H)\,g(z)\,\mathrm{d}z$ và cánh tay đòn $z\sin\theta$ đối với chân tháp. Tổng mômen lực bằng mômen của toàn bộ trọng lượng $F = \int\mathrm{d}F$ đặt ở độ cao
 $$ z_\text{cg} = \frac{\int_0^H z\,g(z)\,\mathrm{d}z}{\int_0^H g(z)\,\mathrm{d}z} . $$
