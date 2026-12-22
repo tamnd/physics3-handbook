@@ -32,6 +32,10 @@ Two metal spheres of radii $R_1$ and $R_2$ are far apart, and a long thin wire j
 $$ \frac{\sigma_1}{\sigma_2} = \frac{R_2}{R_1} , \qquad E_i = \frac{\sigma_i}{\varepsilon_0} = \frac{V}{R_i} . $$ {#eq:cap-two-spheres}
 :::
 
+::: lean der:cap-two-spheres
+Lean checks this derivation for $\varepsilon_0 \ne 0$, $R_1 \ne 0$, $R_2 \ne 0$ and $V \ne 0$. From $V = kQ_1/R_1 = kQ_2/R_2$ with $k = 1/(4\pi\varepsilon_0)$, it shows that the charges per area $\sigma_i = Q_i/(4\pi R_i^2)$ have the ratio $R_2/R_1$, and that $\sigma_i/\varepsilon_0 = V/R_i$. This is @eq:cap-two-spheres.
+:::
+
 The small sphere carries less charge, but its charge is denser, and the field at its surface is stronger (@fig:cap-two-spheres). A sharp point on a conductor acts like a small sphere. @fig:cap-sharp-point shows a computed example: the field lines leave the surface at right angles, and they crowd together at the narrow end. @sec:pot-laplace computes such a point and finds the field at its tip 3.6 times the field at its round back (@fig:pot-sharp-point).
 
 ::: figure fig:cap-two-spheres {fig=e1-05-two-spheres width=0.8}

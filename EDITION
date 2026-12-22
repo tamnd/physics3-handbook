@@ -4,8 +4,8 @@
 # The formal source: the commit of physics3-lean that lean/book.json comes from.
 # lean/book.json is the asset book.json of the release lean_tag of physics3-lean.
 lean_repo: tamnd/physics3-lean
-lean_commit: c015adaf4dba8f7c6ba82272fa751cd0fac94b1f   # main of physics3-lean at the tag below
-lean_tag: v0.0.12                # the tag of physics3-lean at that commit
+lean_commit: 94a54fcfaa616a868a3a137addec8a23ad114ebf   # main of physics3-lean at the tag below
+lean_tag: v0.0.14                # the tag of physics3-lean at that commit
 mathlib_tag: v4.36.0             # commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the lake-manifest of physics3-lean
 physlib_commit: 7d983883c51c3b2519026b9fff4a1d9d6bc44ad2   # Physlib tag v4.36.0, from the lake-manifest of physics3-lean
 lean_toolchain: leanprover/lean4:v4.36.0

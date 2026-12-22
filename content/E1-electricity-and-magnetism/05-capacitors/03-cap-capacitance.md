@@ -23,6 +23,10 @@ Three capacitors with simple shapes. Left: two parallel plates of area $A$ at th
 $$ C = \frac{\varepsilon_0 A}{d} . $$ {#eq:cap-plates}
 :::
 
+::: lean der:cap-plates
+Lean checks the algebra of this derivation for nonzero $Q$, $A$, $d$ and $\varepsilon_0$: with $E = (Q/A)/\varepsilon_0$ and $V = Ed$, it shows that $Q/V = \varepsilon_0 A/d$, which is @eq:cap-plates. Lean also checks @der:cap-coax for $0 < a < b$. With the integral of Mathlib, the integral of $\lambda/(2\pi\varepsilon_0 r)$ from $a$ to $b$ is $(\lambda/(2\pi\varepsilon_0))\ln(b/a)$, and the capacitance per length is $2\pi\varepsilon_0/\ln(b/a)$, as in @eq:cap-coax.
+:::
+
 ::: example ex:cap-plates (Two plates of 10 cm by 10 cm)
 Two square plates with sides of \qty{10}{cm} are \qty{1.0}{mm} apart. Find the capacitance and the charge at \qty{10}{V}. What area would give \qty{1}{F} at the same distance?
 

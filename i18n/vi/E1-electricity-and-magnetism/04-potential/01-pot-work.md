@@ -1,7 +1,7 @@
 ---
 title: Công và thế năng
 source: content/E1-electricity-and-magnetism/04-potential/01-pot-work.md
-source_hash: "9691e290"
+source_hash: "6670781e"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,10 @@ $$ \mathrm{d}W = \mathbf{F}\cdot\mathrm{d}\mathbf{l} = \frac{kqQ}{r^2}\,\hat{\ma
 Tích $\hat{\mathbf{r}}\cdot\mathrm{d}\mathbf{l}$ là phần của bước nằm dọc theo đường thẳng đi ra từ $Q$, tức là độ biến thiên $\mathrm{d}r$ của khoảng cách tới $Q$. Một bước đi ngang qua đường thẳng đó, trên một vòng tròn quanh $Q$, không làm thay đổi $r$, và lực không thực hiện công trên bước đó. Vậy $\mathrm{d}W = kqQ\,\mathrm{d}r/r^2$. Cộng các bước từ $r_A$, khoảng cách từ $A$ tới $Q$, đến $r_B$:
 $$ W_{AB} = \int_{r_A}^{r_B} \frac{kqQ}{r^2}\,\mathrm{d}r = kqQ\left[-\frac{1}{r}\right]_{r_A}^{r_B} = kqQ\left(\frac{1}{r_A} - \frac{1}{r_B}\right) . $$ {#eq:pot-work-point}
 Trong kết quả chỉ có hai khoảng cách $r_A$ và $r_B$. Hình dạng của đường đi không có mặt.
+:::
+
+::: lean der:pot-path-independence
+Lean kiểm tra tích phân của phép suy ra này với $r_A > 0$ và $r_B > 0$. Với tích phân của Mathlib, nó chỉ ra @eq:pot-work-point: tích phân của $kqQ/r^2$ từ $r_A$ tới $r_B$ bằng $kqQ(1/r_A - 1/r_B)$. Bước từ $\hat{\mathbf{r}}\cdot\mathrm{d}\mathbf{l}$ tới $\mathrm{d}r$ không có trong Lean.
 :::
 
 @fig:pot-paths cho thấy vì sao. Mọi đường đi đều gần với một bậc thang gồm những bước nhỏ theo phương bán kính và những bước nhỏ dọc theo các vòng tròn quanh $Q$. Các bước dọc theo vòng tròn không sinh công. Các bước theo phương bán kính của hai đường khác nhau giữa $A$ và $B$ đi qua cùng những khoảng cách tới $Q$, nên chúng sinh cùng một công.

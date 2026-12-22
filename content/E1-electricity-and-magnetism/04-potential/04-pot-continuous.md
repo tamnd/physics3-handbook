@@ -17,6 +17,10 @@ A thin [ring]{.idx key="electric potential!of a ring"} of radius $R$ carries the
 $$ V = \frac{k}{\sqrt{z^2 + R^2}}\int \mathrm{d}q = \frac{kQ}{\sqrt{z^2 + R^2}} . $$ {#eq:pot-ring}
 :::
 
+::: lean der:pot-ring
+Lean checks this derivation for $R \ne 0$, with the charge $Q/(2\pi)$ for each unit of angle. With the integral of Mathlib over the ring, it shows @eq:pot-ring. Lean also checks @der:pot-disc for $z > 0$: the integral of $2\pi k\sigma s/\sqrt{z^2 + s^2}$ from $0$ to $R$ is $2\pi k\sigma(\sqrt{z^2 + R^2} - z)$. With $2\pi k = 1/(2\varepsilon_0)$, which Lean checks in @der:efl-disc, this is @eq:pot-disc.
+:::
+
 At the centre $V = kQ/R$, and far away $V \approx kQ/z$, the potential of a point charge. The slope gives the field along the axis:
 $$ E_z = -\frac{\mathrm{d}V}{\mathrm{d}z} = \frac{kQz}{(z^2 + R^2)^{3/2}} , $$
 which is @eq:efl-ring, found here in one line. The derivative along the axis gives only $E_z$. On the axis the other parts of the field are zero by symmetry, but to find them off the axis we would need $V$ off the axis too.
