@@ -249,15 +249,19 @@
 - id: astronomical-unit
   term:
     en: astronomical unit
+    vi: đơn vị thiên văn
   forms:
     en: [astronomical units]
+    vi: [các đơn vị thiên văn]
   home: A1/03-planets-and-keplers-laws/04-kep-au
   prerequisites: [orbit]
 - id: transit-of-venus
   term:
     en: transit of Venus
+    vi: sự đi qua của Sao Kim
   forms:
     en: [transits of Venus]
+    vi: [các lần đi qua của Sao Kim]
   home: A1/03-planets-and-keplers-laws/04-kep-au
   prerequisites: [astronomical-unit]
 - id: dwarf-planet

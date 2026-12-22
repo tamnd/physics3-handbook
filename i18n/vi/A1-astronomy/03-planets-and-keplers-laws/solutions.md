@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/03-planets-and-keplers-laws/solutions.md
-source_hash: "b7df51bb"
+source_hash: "f68ab8c5"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -29,6 +29,27 @@ reviewed_by: ""
 2. Sao Hỏa là một hành tinh ngoài. Quỹ đạo của nó bao quanh Trái Đất, nên không đường ngắm nào từ Trái Đất tiếp xúc với nó, và ly giác của Sao Hỏa nhận mọi giá trị đến $\qty{180}{°}$.
 3. $\theta = \qty{360}{°} \times 90/400 = \qty{81}{°}$, và $a = \qty{1}{au}/\cos\qty{81}{°} = \qty{6.4}{au}$.
 4. Mỗi giá trị cho khoảng cách của Sao Thủy đến Mặt Trời vào ngày đó, bằng $\sin\qty{18}{°} = 0{,}31$ và $\sin\qty{27}{°} = 0{,}45$ lần khoảng cách của Trái Đất. Hai giá trị khác nhau, nên khoảng cách của Sao Thủy đến Mặt Trời thay đổi: quỹ đạo của nó không phải là một đường tròn quanh Mặt Trời.
+:::
+
+::: answer chk:kep-kepler-laws
+1. Định luật thứ hai. Trái Đất gần Mặt Trời nhất vào đầu tháng 1, nên khi đó nó chuyển động nhanh nhất trên quỹ đạo, và đường nối Trái Đất với Mặt Trời quay nhanh nhất giữa các ngôi sao.
+2. Theo @eq:kep-third-years, $a = 8^{2/3}\ \mathrm{au} = \qty{4}{au}$.
+3. Khoảng cách nhỏ nhất là $a(1 - e) = \qty{1.5}{au}$, ở điểm cận nhật, và lớn nhất là $a(1 + e) = \qty{4.5}{au}$, ở điểm viễn nhật.
+4. Cơ sở dữ liệu tính chu kì của mỗi thiên thể nhỏ từ bán trục lớn của nó bằng chính định luật thứ ba, nên các điểm nằm trên đường thẳng do cách dựng. Chúng kiểm tra các đơn vị. Chu kì của các hành tinh được đo thời gian, nên các điểm của chúng kiểm tra định luật.
+:::
+
+::: answer chk:kep-au
+1. Sao Kim ở gần hơn Mặt Trời, nên độ dịch của nó giữa hai người quan sát lớn hơn, và nó được đo trên nền đĩa Mặt Trời, mà cả hai người quan sát đều thấy. Việc đo thời gian của lần đi qua biến độ dịch thành các phút, và tỉ số $a/a_\oplus$ của Kepler biến độ dịch thành thị sai Mặt Trời.
+2. $B/a_\oplus = \qty{8000}{km}/\qty{1.496e8}{km} = 5{,}35 \times 10^{-5}$ radian, tức $\qty{11.04}{″}$. Theo @eq:kep-transit-shift, $\delta = 2{,}61 \times \qty{11.04}{″} = \qty{28.8}{″}$.
+3. Xung đi tới đó rồi quay về, nên khoảng cách là quãng đường ánh sáng đi trong 5,00 phút, $\qty{300}{s}$. Ánh sáng đi hết $\qty{1}{au}$ trong $\qty{499.0}{s}$, nên Sao Kim cách $300/499{,}0 = \qty{0.601}{au}$.
+4. Không. Từ năm 2012 đơn vị thiên văn đúng bằng $\qty{149597870700}{m}$ theo định nghĩa. Điều được đo, mỗi năm một chính xác hơn, là khoảng cách đến từng hành tinh tính bằng mét.
+:::
+
+::: answer chk:kep-weighing
+1. Theo @eq:kep-mass-ratio tính bằng đơn vị thiên văn và năm, $M/M_\odot = 0{,}02^3/0{,}05^2 = 3{,}2 \times 10^{-3}$.
+2. Quỹ đạo của Trái Đất cho tổng $M_\odot + M_\oplus$, và Trái Đất chỉ bằng 3 phần triệu của tổng, nhỏ hơn nhiều so với các sai số. Để cân Trái Đất bạn cần một vật đi quanh Trái Đất, như Mặt Trăng hoặc một vệ tinh nhân tạo.
+3. Với Trái Đất, tỉ số $a/a_\mathrm{p}$ là khoảng cách đến Mặt Trăng tính bằng đơn vị thiên văn, $60{,}3\,\pi_\odot$, nên khối lượng Trái Đất tỉ lệ với $\pi_\odot^3$, và $1{,}19^3 = 1{,}7$. Với Sao Mộc, tỉ số là một góc nhìn từ Trái Đất, được hiệu chỉnh bằng các khoảng cách tính theo đơn vị thiên văn: không có độ dài nào tính bằng mét tham gia, và thị sai cũng vậy.
+4. Một quỹ đạo đo bằng mét và giây cho tích $GM_\odot$, và việc theo dõi các tàu vũ trụ đo được tích đó đến khoảng một phần $10^{10}$. Riêng khối lượng thì cần $G$, đến từ phòng thí nghiệm với sai số 2 phần $10^5$.
 :::
 
 ## Bài tập
@@ -87,4 +108,54 @@ reviewed_by: ""
 
 ::: solution exr:kep-earth-from-mars
 (a) Một hành tinh trong: quỹ đạo của nó nằm bên trong quỹ đạo của Sao Hỏa. (b) $\sin\varepsilon_\mathrm{max} = \qty{1}{au}/\qty{1.524}{au} = 0{,}656$, nên $\varepsilon_\mathrm{max} = \qty{41.0}{°}$. (c) 780 ngày, bằng chu kì giao hội của Sao Hỏa nhìn từ Trái Đất: đó là thời gian để cùng ba thiên thể đó trở lại thẳng hàng. (d) Trái Đất nằm giữa Sao Hỏa và Mặt Trời, nên Sao Hỏa, nhìn từ Trái Đất, ở vị trí xung đối.
+:::
+
+::: answer exr:kep-seasons
+(a) Dải nằm giữa đường thẳng đó và trục nhỏ có diện tích $2b \times ae$, đến bậc một theo $e$. (b) $4eT/\pi$. (c) 7,8 ngày, so với 7,6 ngày năm 2025.
+:::
+
+::: solution exr:kep-seasons
+(a) Trục nhỏ cắt elip thành hai nửa, mỗi nửa có diện tích $\pi ab/2$. Đường thẳng qua tiêu điểm song song với trục nhỏ, cách nó một khoảng $ae$. Giữa hai đường là một dải rộng $ae$; khi $e$ nhỏ, chiều cao của dải gần bằng cả $2b$, nên diện tích của nó là $2abe$ đến bậc một theo $e$. Dải này chuyển từ nửa xa sang nửa gần, nên hai phần là $\pi ab/2 - 2abe$ và $\pi ab/2 + 2abe$. Chúng chênh nhau $4abe$. (b) Theo định luật thứ hai, thời gian quét một diện tích bằng diện tích đó chia cho $\pi ab$, nhân với $T$. Hai khoảng thời gian là $T(1/2 \mp 2e/\pi)$, và chúng chênh nhau $4eT/\pi$. (c) $4 \times 0{,}0167 \times \qty{365.26}{d}/\pi = \qty{7.8}{d}$. Giá trị đo được 7,6 ngày nhỏ hơn một chút, vì đường nối hai điểm phân lệch $\qty{13}{°}$ so với đường vuông góc với trục lớn. Nửa dài hơn là nửa chứa điểm viễn nhật, mùa hè ở bắc bán cầu.
+:::
+
+::: answer exr:kep-sedna
+(a) 12 700 năm. (b) $e = 0{,}860$, $Q = \qty{1012}{au}$. (c) 13,3. (d) 5,8 ngày.
+:::
+
+::: solution exr:kep-sedna
+(a) Theo @eq:kep-third-years, $T = 544^{3/2}\ \mathrm{yr} = 12\,700\ \mathrm{yr}$. (b) $q = a(1 - e)$ cho $e = 1 - 76{,}2/544 = 0{,}860$. Khi đó $Q = a(1 + e) = 2a - q = \qty{1012}{au}$. (c) Ở mỗi đầu của trục lớn, diện tích quét trong một khoảng thời gian ngắn $\mathrm{d}t$ là $\tfrac12 rv\,\mathrm{d}t$, và định luật thứ hai làm nó bằng nhau ở cả hai đầu. Vậy $v_q/v_Q = Q/q = 1012/76{,}2 = 13{,}3$. (d) Ánh sáng cần $\qty{499.0}{s}$ cho mỗi đơn vị thiên văn, nên $1012 \times \qty{499.0}{s} = \qty{5.05e5}{s}$, tức 5,8 ngày.
+:::
+
+::: answer exr:kep-mars-parallax
+(a) $\qty{5.78e7}{km}$. (b) $\qty{1.52e8}{km}$ và $\qty{8.65}{″}$. (c) 8 phần trăm.
+:::
+
+::: solution exr:kep-mars-parallax
+(a) Độ dịch tính bằng radian là $25/206\,265 = 1{,}212 \times 10^{-4}$, và khoảng cách là $\qty{7000}{km}/(1{,}212 \times 10^{-4}) = \qty{5.78e7}{km}$. (b) Đó là 0,38 au, nên $\qty{1}{au} = \qty{5.78e7}{km}/0{,}38 = \qty{1.52e8}{km}$. Thị sai Mặt Trời là $\qty{6378}{km}/\qty{1.52e8}{km} = 4{,}196 \times 10^{-5}$ radian, tức $\qty{8.65}{″}$. (c) Khoảng cách tỉ lệ nghịch với độ dịch, nên một sai số 2 phần 25 là một sai số 8 phần trăm: bất kì giá trị nào từ 141 đến 165 triệu km. Giá trị $\qty{9.5}{″}$ của Cassini và Richer cao hơn giá trị thật 8 phần trăm, một sai số cỡ đó.
+:::
+
+::: answer exr:kep-radar-power
+(a) Khoảng 1700 lần. (b) Tiếng vọng mạnh nhất ở đó, và ở lần giao hội trên Sao Kim còn ở sau Mặt Trời. (c) $\qty{499.005}{s}$.
+:::
+
+::: solution exr:kep-radar-power
+(a) $(1{,}73/0{,}27)^4 = 6{,}41^4 = 1700$. (b) Tiếng vọng năm 1961 chỉ vừa vượt lên trên nhiễu ở khoảng cách nhỏ nhất. Gần lần giao hội trên nó còn yếu hơn 1700 lần nữa, và chùm sóng phải đi sát Mặt Trời, một nguồn nhiễu vô tuyến mạnh. (c) $\qty{149597870700}{m}/\qty{299792458}{m/s} = \qty{499.005}{s}$, một số không có sai số, vì cả hai số đều cố định theo định nghĩa.
+:::
+
+::: answer exr:kep-mars-mass
+(a) $\qty{6.43e23}{kg}$. (b) $3{,}23 \times 10^{-7}$, một phần 3,1 triệu. (c) 0,108 khối lượng Trái Đất.
+:::
+
+::: solution exr:kep-mars-mass
+(a) $T = 0{,}3187 \times \qty{86400}{s} = \qty{2.754e4}{s}$. Theo @eq:kep-mass,
+$$ M = \frac{4\pi^2 \times (\qty{9.375e6}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{2.754e4}{s})^2} = \qty{6.43e23}{kg} . $$
+Khối lượng của Phobos không đáng kể. (b) $a = 9375/(1{,}496 \times 10^8) = \qty{6.267e-5}{au}$ và $T = 0{,}3187/365{,}256 = \qty{8.725e-4}{yr}$. Khi đó $M/M_\odot = (6{,}267 \times 10^{-5})^3/(8{,}725 \times 10^{-4})^2 = 3{,}23 \times 10^{-7}$. (c) $6{,}43 \times 10^{23}/5{,}972 \times 10^{24} = 0{,}108$. Sao Hỏa có khối lượng khoảng một phần mười khối lượng Trái Đất.
+:::
+
+::: answer exr:kep-newton-earth
+(a) $3{,}03 \times 10^{-6}$, khoảng $1/330\,000$. (b) $5{,}16 \times 10^{-6}$, khoảng $1/194\,000$. (c) 1,70. (d) Không: nó giải thích phần lớn sai số, nhưng không phải toàn bộ.
+:::
+
+::: solution exr:kep-newton-earth
+(a) Tỉ số giữa bán kính quỹ đạo của Mặt Trăng và đơn vị thiên văn là $60{,}27\,\pi_\odot = 60{,}27 \times 8{,}794/206\,265 = 0{,}002\,570$. Chu kì là $27{,}32/365{,}26 = \qty{0.07480}{yr}$. Khi đó $M/M_\odot = 0{,}002\,570^3/0{,}074\,80^2 = 3{,}03 \times 10^{-6}$. (b) Với $\qty{10.5}{″}$ tỉ số là $0{,}003\,068$, và $M/M_\odot = 0{,}003\,068^3/0{,}074\,80^2 = 5{,}16 \times 10^{-6}$. (c) $5{,}16/3{,}03 = 1{,}70$, và $(10{,}5/8{,}794)^3 = 1{,}70$. Chỉ có bán kính phụ thuộc vào thị sai, và nó vào phép tính dưới dạng lập phương. (d) Thị sai làm Trái Đất nặng gấp 1,7 lần giá trị thật, còn giá trị $1/169\,282$ của Newton bằng 1,97 lần giá trị thật. Phần còn lại của sai số đến từ các số liệu khác của ông, và riêng thị sai cho $1/194\,000$, không phải giá trị của ông.
 :::

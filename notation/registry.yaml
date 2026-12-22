@@ -14,6 +14,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the pianos for each home
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the perihelion distance
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -34,10 +37,17 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the water that a city uses in a day
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the aphelion distance
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
     volume: E1
+    local:
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the eccentricity of an orbit
   - latex: 'N'
     meaning: a whole number of elementary charges
     volume: E1
@@ -772,6 +782,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a planet, a moon or a star
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the mass of the body at the centre of an orbit
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnification of a telescope
@@ -804,6 +817,9 @@ symbols:
         meaning: the mean life of a decay
       - scope: E1/06-current
         meaning: the mean time between collisions
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the time from a radar pulse to its echo
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1091,6 +1107,18 @@ symbols:
     meaning: the difference of the ecliptic longitudes of a planet and the Sun
     concept: elongation
     volume: A1
+  - latex: 'M_\odot'
+    macro: 'M_\odot'
+    meaning: the mass of the Sun
+    volume: A1
+  - latex: 'R_\oplus'
+    macro: 'R_\oplus'
+    meaning: the equatorial radius of the Earth
+    volume: A1
+  - latex: 'a_\mathrm{p}'
+    macro: 'a_\mathrm{p}'
+    meaning: the semi-major axis of the orbit of a planet about the Sun
+    volume: A1
   # A1 chapter 4, the symbols of the summary
   - latex: '\nu'
     macro: '\nu'
@@ -1308,6 +1336,9 @@ symbols:
         meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the shift of Venus on the face of the Sun
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: the detuning of two oscillators
@@ -1390,7 +1421,7 @@ symbols:
         meaning: the half-width of the interval behind a reading
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
-        meaning: the radius or the semi-major axis of the orbit of a planet
+        meaning: the radius or the semi-major axis of an orbit
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the width of a slit
@@ -2180,6 +2211,10 @@ symbols:
     macro: 'T_\mathrm{p}'
     meaning: the period of a square wave
     volume: E1
+    local:
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the period of a planet about the Sun
   - latex: 'RC'
     macro: 'RC'
     meaning: the time constant of a circuit
@@ -2402,6 +2437,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the distance between two observers across the line of sight
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the baseline of an interferometer

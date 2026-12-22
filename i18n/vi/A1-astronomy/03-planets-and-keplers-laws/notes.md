@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/03-planets-and-keplers-laws/notes.md
-source_hash: "003a9d21"
+source_hash: "aea5f3cb"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -14,8 +14,12 @@ Copernicus xuất bản *De revolutionibus* năm 1543, năm ông mất [@coperni
 
 Tycho Brahe, người bác bỏ một Trái Đất chuyển động, đã đo các hành tinh chính xác hơn bất kì ai trước khi có kính thiên văn. Kepler dùng dữ liệu của ông về Sao Hỏa để tìm ra hai định luật đầu tiên [@kepler1609], và mười năm sau là định luật thứ ba [@kepler1619]. M1 kể phần đó của câu chuyện (M1, @xp:tycho-mars) và suy ra các định luật từ định luật hấp dẫn của Newton.
 
+Chính Kepler đặt Mặt Trời ở khoảng 3500 bán kính Trái Đất, bằng một phần bảy khoảng cách thật. Thị sai Mặt Trời một phút cung của ông là một giới hạn trên, gần với góc nhỏ nhất mà các dụng cụ của Tycho có thể thấy [@vanhelden1985]. Kính thiên văn và thị sai của Sao Hỏa năm 1672 đưa khoảng cách đến gần giá trị thật (@sec:kep-au). Các lần đi qua năm 1761 và 1769 là một trong những dự án lớn đầu tiên của khoa học quốc tế, với hàng trăm người quan sát được các chính phủ đối địch gửi đi khắp thế giới, lần đi qua thứ nhất diễn ra giữa một cuộc chiến tranh. Các phép đo thời gian của họ vẫn tản mát trong vài phần trăm, do hiệu ứng giọt đen và mép mờ của Sao Kim, và việc kết hợp chúng kéo dài suốt một thế kỉ [@teets2003].
+
 ## Ứng dụng ngày nay
 
 Vị trí các hành tinh trong chương này lấy từ JPL Horizons [@horizons2026], hệ thống tích phân đồng thời chuyển động của Mặt Trời, các hành tinh, Mặt Trăng và hàng trăm tiểu hành tinh, được khớp với các phép đo khoảng cách bằng radar, việc theo dõi tàu vũ trụ và các phép đo khoảng cách bằng laser tới Mặt Trăng. Chương trình `skychart` dùng một mô hình đơn giản hơn: một elip cho mỗi hành tinh, với các yếu tố thay đổi chậm theo thời gian, chính xác đến vài phút cung từ năm 1800 đến năm 2050 [@standish2026]. Các phần mềm cung thiên văn và các ứng dụng điện thoại dùng một trong hai mô hình đó.
 
 Chu kì giao hội vẫn quy định lịch của các chuyến du hành vũ trụ. Một tàu thăm dò tới Sao Hỏa dùng quỹ đạo chuyển Hohmann của M1 (M1, @sec:hohmann), chỉ thực hiện được khi Trái Đất và Sao Hỏa ở đúng góc với nhau. Điều đó xảy ra mỗi chu kì giao hội một lần, nên các cửa sổ phóng tới Sao Hỏa mở ra cứ 26 tháng một lần.
+
+Đơn vị thiên văn và các khối lượng vẫn sống trong các bảng lịch thiên văn. JPL khớp các bảng vị trí các hành tinh của mình với các phép đo khoảng cách bằng radar và việc theo dõi các tàu vũ trụ, tính bằng mét và giây, và liệt kê tích $GM$ của mỗi vật, được biết chính xác hơn khối lượng nhiều. Hiệp hội Thiên văn Quốc tế cố định một giá trị danh định của $GM_\odot$ cho công việc của các nhà thiên văn về Mặt Trời và các ngôi sao [@prsa2016]. Radar vẫn được dùng: các ăng-ten ở Goldstone đo khoảng cách đến các tiểu hành tinh bay qua gần Trái Đất chính xác đến vài mét và xác định quỹ đạo của chúng cho hàng chục năm tới.
