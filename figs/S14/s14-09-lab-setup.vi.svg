@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.76pt" height="197.1pt" viewBox="0 0 316.76 197.1">
-<!-- figure s14-09-lab-setup from figs/S14/s14-09-lab-setup.py, function lab_setup; no label -->
-<metadata id="m3-figure">{"name": "s14-09-lab-setup", "source": "figs/S14/s14-09-lab-setup.py", "function": "lab_setup", "labels": [], "sha256": "5b84342320fbd64d04d1ef7085ecd113961a0812b3a0b09ac378af8540420c9d", "sidecar": "f117d445c168d93985b2f75ed5e9e89185c1d9b4b24cde9ce4fbdf4405a94ab0", "alt": "Two panels. (a) A tall shaft through a building with six floors, the floors drawn as short lines on both sides. A lift with a person and a phone on its floor is at the bottom. At the top a dashed outline of the lift marks where it stops, and an arrow beside the shaft from the bottom floor to the top floor is marked 5 floors. (b) A phone lying flat on the floor of the lift, its screen up, with an arrow straight up from it marked z."}</metadata>
+<!-- figure s14-09-lab-setup from figs/S14/s14-09-lab-setup.py, function lab_setup; fig:wgt-lab-setup -->
+<metadata id="m3-figure">{"name": "s14-09-lab-setup", "source": "figs/S14/s14-09-lab-setup.py", "function": "lab_setup", "labels": ["fig:wgt-lab-setup"], "sha256": "d48d267ecd9a5d94ce2cc235ec11be03f9af3bf322a3b491670b2dcd760cc4a0", "sidecar": "f117d445c168d93985b2f75ed5e9e89185c1d9b4b24cde9ce4fbdf4405a94ab0", "alt": "Two panels. (a) A tall shaft through a building with six floors, the floors drawn as short lines on both sides. A lift with a person and a phone on its floor is at the bottom. At the top a dashed outline of the lift marks where it stops, and an arrow beside the shaft from the bottom floor to the top floor is marked 5 floors. (b) A phone lying flat on the floor of the lift, its screen up, with an arrow straight up from it marked z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

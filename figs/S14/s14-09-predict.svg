@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.06pt" height="131.06pt" viewBox="0 0 298.06 131.06">
 <!-- figure s14-09-predict from figs/S14/s14-09-predict.py, function predict; fig:wgt-predict -->
-<metadata id="m3-figure">{"name": "s14-09-predict", "source": "figs/S14/s14-09-predict.py", "function": "predict", "labels": ["fig:wgt-predict"], "sha256": "8b8f5c2178ec922183f48fefc5a05a033a65ae8c2d007b86969a812455731b97", "alt": "Empty axes. The horizontal axis is the time t in seconds, with no numbers. The vertical axis is the reading of the scale in kilograms, with one tick marked 60.0. A dashed horizontal line at 60.0 is marked at rest. Two thin vertical lines split the time into three parts, named starts up, moves up steadily and stops."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-predict", "source": "figs/S14/s14-09-predict.py", "function": "predict", "labels": ["fig:wgt-predict"], "sha256": "4dabf4f2da91a9f7f6f4d6a43ff6ec163f5ef7182862afbc96db021fe1c881f7", "alt": "Empty axes. The horizontal axis is the time t in seconds, with no numbers. The vertical axis is the reading of the scale in kilograms, with one tick marked 60.0. A dashed horizontal line at 60.0 is marked at rest. Two thin vertical lines split the time into three parts, named starts up, moves up steadily and stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.92pt" height="179.05pt" viewBox="0 0 349.92 179.05">
-<!-- figure s14-09-lab-accel from figs/S14/s14-09-lab-accel.py, function lab_accel; no label -->
-<metadata id="m3-figure">{"name": "s14-09-lab-accel", "source": "figs/S14/s14-09-lab-accel.py", "function": "lab_accel", "labels": [], "sha256": "ab3c63f814bc83b2d9658d7bfa477e2744294e52a7454e25ba36548603ffdf1d", "alt": "A graph of the acceleration in metres per second squared, from minus 1.2 to 1.2, against the time in seconds, from 0 to 20. A thin jagged line stays near 0 for the first 3 seconds, marked at rest. It then rises to a flat top near 0.9, marked speeding up, and falls back to near 0. It stays near 0 until 13 seconds, marked steady. Then it falls to a flat bottom near minus 0.9, marked slowing, comes back to near 0 at about 15 seconds, and stays there, marked at rest. A short thick line lies along the middle of each stage."}</metadata>
+<!-- figure s14-09-lab-accel from figs/S14/s14-09-lab-accel.py, function lab_accel; fig:wgt-lab-accel -->
+<metadata id="m3-figure">{"name": "s14-09-lab-accel", "source": "figs/S14/s14-09-lab-accel.py", "function": "lab_accel", "labels": ["fig:wgt-lab-accel"], "sha256": "586e9946945556b91d63af538d888aa7355deb8b5eb563c1407a0bad8f8d5421", "alt": "A graph of the acceleration in metres per second squared, from minus 1.2 to 1.2, against the time in seconds, from 0 to 20. A thin jagged line stays near 0 for the first 3 seconds, marked at rest. It then rises to a flat top near 0.9, marked speeding up, and falls back to near 0. It stays near 0 until 13 seconds, marked steady. Then it falls to a flat bottom near minus 0.9, marked slowing, comes back to near 0 at about 15 seconds, and stays there, marked at rest. A short thick line lies along the middle of each stage."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

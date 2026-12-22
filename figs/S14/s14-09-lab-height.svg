@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.66pt" height="171.51pt" viewBox="0 0 319.66 171.51">
-<!-- figure s14-09-lab-height from figs/S14/s14-09-lab-height.py, function lab_height; no label -->
-<metadata id="m3-figure">{"name": "s14-09-lab-height", "source": "figs/S14/s14-09-lab-height.py", "function": "lab_height", "labels": [], "sha256": "30702ce2b5b1056e614c5d5ea49b80f168ed448fa11dd184007264f94d954362", "alt": "A graph of the height in metres, from 0 to 18, against the time in seconds, from 0 to 20. Six dashed lines across the graph mark the floors, every 3.2 metres from 0 to 16. Twenty dots, one each second, stay at 0 for the first 4 seconds, rise along a straight line through the floor lines, and level off at 16 after about 15 seconds."}</metadata>
+<!-- figure s14-09-lab-height from figs/S14/s14-09-lab-height.py, function lab_height; fig:wgt-lab-height -->
+<metadata id="m3-figure">{"name": "s14-09-lab-height", "source": "figs/S14/s14-09-lab-height.py", "function": "lab_height", "labels": ["fig:wgt-lab-height"], "sha256": "6f6ac61cd19c83c5a4e046ebbd6a5c957201f4e21f471455d80a1def1b7a6721", "alt": "A graph of the height in metres, from 0 to 18, against the time in seconds, from 0 to 20. Six dashed lines across the graph mark the floors, every 3.2 metres from 0 to 16. Twenty dots, one each second, stay at 0 for the first 4 seconds, rise along a straight line through the floor lines, and level off at 16 after about 15 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

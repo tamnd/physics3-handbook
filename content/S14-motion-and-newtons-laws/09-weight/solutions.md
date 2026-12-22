@@ -49,7 +49,7 @@ title: Solutions
 2. No. The acceleration is $\qty{0.03}{m/s^2} - \qty{0.02}{m/s^2} = \qty{0.01}{m/s^2}$, so the scale reads $\qty{60}{kg} \times (\const{g} + \qty{0.01}{m/s^2}) = \qty{589.2}{N}$. This is \qty{0.6}{N} more than the weight, \qty{588.6}{N}. The offset is known only to about \qty{0.01}{m/s^2}, so the scale reads the weight within the errors.
 3. Negative while the lift speeds up downward, about zero while it moves steadily, and positive while it slows. A scale under you reads the most in the last stage, while the lift slows.
 4. $\Delta h = \qty{47}{Pa} / \qty{11.77}{Pa/m} = \qty{4.0}{m}$.
-5. The app turns the pressure into a height with air of a standard day, near 15 °C. This air is about 2 % denser than the air in the lift. So the app gives each pascal less height, and its result is about 1.5 % short of the $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ of the stairs. The barometer works.
+5. The app turns the pressure into a height with air of a standard day, near 15 °C. This air is about 1.6 % denser than the air in the lift. So the app gives each pascal less height, and its result is about 1.6 % short of the $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ of the stairs. The barometer works.
 :::
 
 ::: answer chk:wgt-misconceptions

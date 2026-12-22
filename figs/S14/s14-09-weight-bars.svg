@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.9pt" height="146.19pt" viewBox="0 0 296.9 146.19">
 <!-- figure s14-09-weight-bars from figs/S14/s14-09-weight-bars.py, function bars; fig:wgt-weight-bars -->
-<metadata id="m3-figure">{"name": "s14-09-weight-bars", "source": "figs/S14/s14-09-weight-bars.py", "function": "bars", "labels": ["fig:wgt-weight-bars"], "sha256": "83de933e68ebd77b4481539ec407a615ee743847e4bc30f1ab064b52f403a520", "alt": "A bar chart of the weight in newtons, from 0 to 500, for one student of mass 50 kg. Three bars: the Earth, 490.5 N; Mars, 185 N; the Moon, 81.0 N. Under the names the field strengths 9.81, 3.7 and 1.62 N/kg."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-weight-bars", "source": "figs/S14/s14-09-weight-bars.py", "function": "bars", "labels": ["fig:wgt-weight-bars"], "sha256": "a4ac5af2318d1d092187347f50f6d413fd684410fde2cef1990e0633b82b1fa7", "alt": "A bar chart of the weight in newtons, from 0 to 500, for one student of mass 50 kg. Three bars: the Earth, 490.5 N; Mars, 185 N; the Moon, 81.0 N. Under the names the field strengths 9.81, 3.7 and 1.62 N/kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.9pt" height="141.69pt" viewBox="0 0 367.9 141.69">
 <!-- figure s14-09-opening from figs/S14/s14-09-opening.py, function opening; fig:wgt-opening -->
-<metadata id="m3-figure">{"name": "s14-09-opening", "source": "figs/S14/s14-09-opening.py", "function": "opening", "labels": ["fig:wgt-opening"], "sha256": "8d1a41f0e1aa4d146f2d385667f4cc04e923a0ce2403658e7c469cc3f3119122", "alt": "Three panels, each a lift seen from the side, hanging from its cable. In each lift a stick person stands on a flat bathroom scale, and a display beside the person, linked to the scale by a thin line, shows the reading. (a) Starts up: an arrow beside the lift points up, marked a; the display shows 67.3 kg. (b) Moves up steadily: beside the lift the words a = 0; the display shows 60.0 kg. (c) Stops: an arrow beside the lift points down, marked a; the display shows 52.7 kg."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-opening", "source": "figs/S14/s14-09-opening.py", "function": "opening", "labels": ["fig:wgt-opening"], "sha256": "94bf412e3cbd278dc4c4e9f2212c95acd8e9b9bdaf7c773dc6472b6bb6e3e207", "alt": "Three panels, each a lift seen from the side, hanging from its cable. In each lift a stick person stands on a flat bathroom scale, and a display beside the person, linked to the scale by a thin line, shows the reading. (a) Starts up: an arrow beside the lift points up, marked a; the display shows 67.3 kg. (b) Moves up steadily: beside the lift the words a = 0; the display shows 60.0 kg. (c) Stops: an arrow beside the lift points down, marked a; the display shows 52.7 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

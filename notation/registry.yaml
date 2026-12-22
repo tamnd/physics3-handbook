@@ -829,6 +829,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # S14 Motion and Newton's Laws, chapter 9
+      - scope: S14/09-weight
+        meaning: the pressure of the air, in pascals
       - scope: E1/13-em-waves
         meaning: the momentum that a wave carries
       - scope: F3/05-gradient

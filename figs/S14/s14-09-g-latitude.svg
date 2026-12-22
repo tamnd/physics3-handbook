@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.24pt" height="164.82pt" viewBox="0 0 348.24 164.82">
 <!-- figure s14-09-g-latitude from figs/S14/s14-09-g-latitude.py, function g_latitude; fig:wgt-g-latitude -->
-<metadata id="m3-figure">{"name": "s14-09-g-latitude", "source": "figs/S14/s14-09-g-latitude.py", "function": "g_latitude", "labels": ["fig:wgt-g-latitude"], "sha256": "b621180348aca93e1f2e809ee4222ac9605e09e49cbd9c47192d392976149933", "alt": "A graph of the acceleration of free fall g in metres per second squared, from 9.78 to 9.83, against the latitude in degrees, from 0 to 90. A smooth curve starts flat at 9.780 at the equator, rises most steeply near 45 degrees, and levels off at 9.832 at the pole. Dots on the curve mark Ho Chi Minh City, Hanoi, Oslo and the North Pole."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-g-latitude", "source": "figs/S14/s14-09-g-latitude.py", "function": "g_latitude", "labels": ["fig:wgt-g-latitude"], "sha256": "bf7245843c3e22ca778cf8c061bd4ca553d9df8b0be18abbf7275652c623da17", "alt": "A graph of the acceleration of free fall g in metres per second squared, from 9.78 to 9.83, against the latitude in degrees, from 0 to 90. A smooth curve starts flat at 9.780 at the equator, rises most steeply near 45 degrees, and levels off at 9.832 at the pole. Dots on the curve mark Ho Chi Minh City, Hanoi, Oslo and the North Pole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

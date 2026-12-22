@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.5pt" height="175.64pt" viewBox="0 0 356.5 175.64">
 <!-- figure s14-09-free-fall from figs/S14/s14-09-free-fall.py, function free_fall; fig:wgt-free-fall -->
-<metadata id="m3-figure">{"name": "s14-09-free-fall", "source": "figs/S14/s14-09-free-fall.py", "function": "free_fall", "labels": ["fig:wgt-free-fall"], "sha256": "587bda5ab181fb1b230473122c0e77f06853612071605c95f66972255f24a168", "alt": "Two panels. (a) A lift hangs from its cable, with a stick person on a bathroom scale inside. Beside it, a small box with an arrow up marked F N and an arrow down of the same length marked F g. (b) The cable is broken above the lift. Beside the lift a thin arrow points down, marked a equals g. Inside, the person floats a little above the scale. Beside it, the same box with the arrow down marked F g, and the words F N equals 0 above the box."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-free-fall", "source": "figs/S14/s14-09-free-fall.py", "function": "free_fall", "labels": ["fig:wgt-free-fall"], "sha256": "b9241b3891e05f5223d3b1fd8b5745e1b355f0df7e26954a87f3b7d1da0f9f1a", "alt": "Two panels. (a) A lift hangs from its cable, with a stick person on a bathroom scale inside. Beside it, a small box with an arrow up marked F N and an arrow down of the same length marked F g. (b) The cable is broken above the lift. Beside the lift a thin arrow points down, marked a equals g. Inside, the person floats a little above the scale. Beside it, the same box with the arrow down marked F g, and the words F N equals 0 above the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
