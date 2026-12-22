@@ -10,7 +10,7 @@ Give each answer with the number of significant figures of the data. Take $\cons
 For each $\qty{100}{g}$, the tables of the US Department of Agriculture give a raw egg $\qty{12.6}{g}$ of protein, $\qty{9.51}{g}$ of fat and $\qty{0.72}{g}$ of carbohydrate, and the energy $\qty{599}{kJ}$. They give butter without salt $\qty{81.1}{g}$ of fat and $\qty{0.85}{g}$ of protein, and the energy $\qty{3000}{kJ}$ [@usda2019sr]. Neither food has fibre. (a) Find the food energy of each food with the mean factors of @eq:bdy-food-energy, and the difference from the table in percent. (b) What fraction of the energy of the egg comes from its fat? @fig:bdy-exr-nutrients shows the parts. (c) Why do the factors not give the values of the table?
 :::
 
-::: figure fig:bdy-exr-nutrients {fig=b1-04-exr-nutrients width=0.75}
+::: figure fig:bdy-exr-nutrients {fig=b1-04-exr-nutrients width=0.8}
 The food energy in $\qty{100}{g}$ of a raw egg and of butter, from the mean factors, split into the parts from fat, protein and carbohydrate. The ticks mark the values of the tables of the US Department of Agriculture [@usda2019sr].
 :::
 

@@ -1,7 +1,7 @@
 ---
 title: Hiệu suất của các cơ
 source: content/B1-physics-of-everyday-things/04-the-body-as-an-engine/03-bdy-efficiency.md
-source_hash: "e7d49342"
+source_hash: "f58526c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Năng lượng được bảo toàn, nên phần năng lượng thức ăn khôn
 $$ P_\mathrm{m} = \frac{P_\mathrm{mech}}{\eta} = \frac{\qty{200}{W}}{0.24} = \qty{833}{W} , $$
 và nhiệt tạo ra trong cơ thể là $\qty{833}{W} - \qty{200}{W} = \qty{633}{W}$ (@fig:bdy-cyclist-flow). Điều này trả lời câu hỏi Dự đoán thứ hai: phần lớn công suất từ thức ăn trở thành nhiệt, và chỉ khoảng một phần tư của nó trở thành công. Cơ thể phải thải $\qty{633}{W}$ nhiệt này ra, nếu không nhiệt độ của nó sẽ tăng lên. Trong @sec:bdy-keeping-warm chúng ta thấy cơ thể làm điều này như thế nào.
 
-::: figure fig:bdy-cyclist-flow {fig=b1-04-cyclist-flow width=0.8}
+::: figure fig:bdy-cyclist-flow {fig=b1-04-cyclist-flow width=0.85}
 Dòng năng lượng của một người đạp xe đẩy bàn đạp với $\qty{200}{W}$ ở hiệu suất $\eta = 0{,}24$. Bề rộng của mỗi dải tỉ lệ với công suất của nó. Trong công suất từ thức ăn $\qty{833}{W}$, $\qty{200}{W}$ trở thành công lên bàn đạp và $\qty{633}{W}$ trở thành nhiệt trong cơ thể.
 :::
 
@@ -43,7 +43,7 @@ Hiệu suất thấp không phải là một lỗi thiết kế. Một cơ biế
 
 Để tìm $\eta$ chúng ta cần công, đại lượng dễ đo, và năng lượng đã dùng, đại lượng khó đo. Cơ thể không báo năng lượng thức ăn mà nó dùng. Nhưng mỗi lít oxi mà cơ thể dùng để đốt thức ăn cho một năng lượng gần như cố định, khoảng $\qty{20.3}{kJ}$ với một chế độ ăn bình thường, một giá trị tính từ công thức của Weir [@weir1949]. Chúng ta tìm giá trị này trong @sec:bdy-heart-and-breath. Vậy một mặt nạ đo oxi trong hơi thở sẽ đo được năng lượng đã dùng.
 
-::: figure fig:bdy-stairs {fig=b1-04-stairs width=0.6}
+::: figure fig:bdy-stairs {fig=b1-04-stairs width=0.7}
 Phép thử cầu thang. Một người khối lượng $m = \qty{70}{kg}$ leo ba đợt cầu thang, một độ cao $\qty{9.0}{m}$, trong $t = \qty{30}{s}$. Công là phần tăng thế năng; năng lượng đã dùng được tính từ oxi trong hơi thở.
 :::
 
@@ -67,7 +67,7 @@ Vì sao chúng ta cũng phải đo oxi trong thời gian hồi phục? Trong m�
 
 Khi bạn đi bộ, lần lượt mỗi chân giữ cứng trong lúc bàn chân của nó ở trên mặt đất. Cơ thể vượt qua chân trụ này như một con lắc ngược: hông chuyển động trên một cung tròn có tâm ở bàn chân (@fig:bdy-pendulum-walk). Hông ở cao nhất khi chân thẳng đứng và thấp hơn ở đầu và ở cuối bước. Trong mô hình này cơ thể chậm lại khi đi lên và nhanh lên khi đi xuống, nên động năng và thế năng chuyển hoá qua lại, như trong dao động của một con lắc.
 
-::: figure fig:bdy-pendulum-walk {fig=b1-04-pendulum-walk width=0.55 interactive=bdy-walk-run}
+::: figure fig:bdy-pendulum-walk {fig=b1-04-pendulum-walk width=0.65 interactive=bdy-walk-run}
 Bước đi như một con lắc ngược. Hông chuyển động với tốc độ $v$ trên một cung tròn bán kính $L$, bằng chiều dài của chân, quanh bàn chân. Để ở trên cung tròn, hông cần gia tốc $v^2/L$ hướng về bàn chân. Chỉ trọng lực có thể cho gia tốc đó, nên $v^2/L$ không thể lớn hơn $\const{g}$.
 :::
 

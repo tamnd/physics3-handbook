@@ -93,7 +93,7 @@ Clothes slow the flow of heat. They hold a layer of still air between the fibres
 $$ P = \frac{A (T_\mathrm{s} - T_\mathrm{a})}{R_\mathrm{cl} + 1/(h_\mathrm{c} + h_\mathrm{r})} , $$ {#eq:bdy-clothes}
 where $P = P_\mathrm{conv} + P_\mathrm{rad}$ is the dry heat flow and the walls are at the temperature of the air. The formula assumes dry clothes that cover the whole skin, a steady state, and no wind through the fabric.
 
-The unit of clothing is the clo. Gagge and his colleagues defined $1$ clo in 1941 as the insulation that keeps a resting, seated person comfortable in a room at $\qty{21}{°C}$ [@gagge1941]. In their room the air moved at $\qty{10}{cm/s}$, and the humidity was below 50 percent. In SI units, $\qty{1}{clo} = \qty{0.155}{m^2 K/W}$ [@iups2001].
+The unit of clothing is the clo. Gagge and his colleagues defined $1$ clo in 1941 as the insulation that keeps a resting, seated person comfortable in a room at $\qty{21}{°C}$ [@gagge1941]. In their room the air moved at $\qty{10}{cm/s}$, and the humidity was below 50 percent. In SI units, 1 clo is $\qty{0.155}{m^2 K/W}$ [@iups2001].
 
 We can check @eq:bdy-clothes against the numbers of Gagge. In his resting person 24 percent of the heat leaves by evaporation, and $\qty{38}{kcal}$ per hour and square metre, or $\qty{44.2}{W/m^2}$, crosses the clothes from skin at $\qty{33}{°C}$ to air at $\qty{21}{°C}$ [@gagge1941]. The whole resistance is $\qty{12}{K}/(\qty{44.2}{W/m^2}) = \qty{0.272}{m^2 K/W}$. The clothes take $\qty{0.155}{m^2 K/W}$, so the air takes $\qty{0.117}{m^2 K/W}$, which is $h_\mathrm{c} + h_\mathrm{r} = \qty{8.5}{W/(m^2 K)}$. The manikin values in still air add to $\qty{7.9}{W/(m^2 K)}$, close to it. @fig:bdy-clothes-layer shows how the temperature falls from the skin to the air.
 
@@ -121,7 +121,7 @@ The formula holds for $T_\mathrm{a} \le \qty{0}{°C}$ and $v_{10} \ge \qty{5}{km
 
 At $\qty{-10}{°C}$ and a wind of $\qty{30}{km/h}$, $u^{0.16} = 30^{0.16} = 1.723$, and @eq:bdy-wind-chill gives $T_\mathrm{wc} = \qty{-19.5}{°C}$, or about $-20$. The Canadian service explains such a value: the face feels as cold as on a calm day at $\qty{-20}{°C}$ [@eccc2023windchill]. @fig:bdy-wind-chill shows the formula for four air temperatures.
 
-::: figure fig:bdy-wind-chill {fig=b1-04-wind-chill width=0.8}
+::: figure fig:bdy-wind-chill {fig=b1-04-wind-chill width=0.85}
 The wind chill $T_\mathrm{wc}$ against the wind speed $v_{10}$ at $\qty{10}{m}$ height, by @eq:bdy-wind-chill, for air at $0$, $-10$, $-20$ and $\qty{-30}{°C}$ [@eccc2023windchill]. The formula holds from $\qty{5}{km/h}$ and for air at or below $\qty{0}{°C}$. The dot marks $\qty{-19.5}{°C}$ at $\qty{-10}{°C}$ and $\qty{30}{km/h}$.
 :::
 

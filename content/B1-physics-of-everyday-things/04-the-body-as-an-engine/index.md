@@ -39,7 +39,7 @@ This chapter uses work, potential energy and power from M1, the centripetal acce
 
 @fig:bdy-predict shows two questions. On the left, a person of $\qty{60}{kg}$ eats a banana of $\qty{118}{g}$ and climbs the stairs of a building. On the right, a cyclist pedals hard, and the food power splits into the work on the pedals and the heat.
 
-::: figure fig:bdy-predict {fig=b1-04-predict width=0.8}
+::: figure fig:bdy-predict {fig=b1-04-predict width=0.85}
 Left: a banana of $\qty{118}{g}$ beside a building of many floors. How many floors could a person of $\qty{60}{kg}$ climb with the energy of the banana? Right: the food power of a cyclist splits into work and heat. What share goes to each? The drawing is not to scale.
 :::
 

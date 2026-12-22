@@ -1,7 +1,7 @@
 ---
 title: Cơ thể người như một động cơ
 source: content/B1-physics-of-everyday-things/04-the-body-as-an-engine/index.md
-source_hash: "f31787ff"
+source_hash: "61f6fe9a"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Chương này dùng công, thế năng và công suất của M1, gia tốc hư�
 
 @fig:bdy-predict cho thấy hai câu hỏi. Bên trái, một người $\qty{60}{kg}$ ăn một quả chuối $\qty{118}{g}$ và leo cầu thang của một toà nhà. Bên phải, một người đi xe đạp đạp mạnh, và công suất từ thức ăn chia thành công lên bàn đạp và nhiệt.
 
-::: figure fig:bdy-predict {fig=b1-04-predict width=0.8}
+::: figure fig:bdy-predict {fig=b1-04-predict width=0.85}
 Bên trái: một quả chuối $\qty{118}{g}$ bên cạnh một toà nhà nhiều tầng. Một người $\qty{60}{kg}$ có thể leo bao nhiêu tầng với năng lượng của quả chuối? Bên phải: công suất từ thức ăn của một người đi xe đạp chia thành công và nhiệt. Mỗi phần nhận bao nhiêu? Hình vẽ không theo tỉ lệ.
 :::
 

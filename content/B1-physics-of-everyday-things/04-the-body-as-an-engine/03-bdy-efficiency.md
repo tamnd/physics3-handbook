@@ -29,7 +29,7 @@ Energy is conserved, so the food energy that does not become work becomes heat i
 $$ P_\mathrm{m} = \frac{P_\mathrm{mech}}{\eta} = \frac{\qty{200}{W}}{0.24} = \qty{833}{W} , $$
 and the heat made in the body is $\qty{833}{W} - \qty{200}{W} = \qty{633}{W}$ (@fig:bdy-cyclist-flow). This answers the second Predict question: most of the food power becomes heat, and only about a quarter of it becomes work. The body must lose the $\qty{633}{W}$ of heat, or its temperature rises. In @sec:bdy-keeping-warm we see how it does this.
 
-::: figure fig:bdy-cyclist-flow {fig=b1-04-cyclist-flow width=0.8}
+::: figure fig:bdy-cyclist-flow {fig=b1-04-cyclist-flow width=0.85}
 The energy flow of a cyclist who pushes the pedals with $\qty{200}{W}$ at the efficiency $\eta = 0.24$. The width of each band is in proportion to its power. Of the food power of $\qty{833}{W}$, $\qty{200}{W}$ becomes work on the pedals and $\qty{633}{W}$ becomes heat in the body.
 :::
 
@@ -39,7 +39,7 @@ The low efficiency is not a fault of design. A muscle turns the energy of food i
 
 To find $\eta$ we need the work, which is easy to measure, and the energy used, which is not. The body does not report the food energy that it uses. But each litre of oxygen that the body uses to burn its food gives a nearly fixed energy, about $\qty{20.3}{kJ}$ for a normal diet, a value computed from the formula of Weir [@weir1949]. We find it in @sec:bdy-heart-and-breath. So a mask that measures the oxygen in the breath measures the energy used.
 
-::: figure fig:bdy-stairs {fig=b1-04-stairs width=0.6}
+::: figure fig:bdy-stairs {fig=b1-04-stairs width=0.7}
 The stair test. A person of mass $m = \qty{70}{kg}$ climbs three flights, a height of $\qty{9.0}{m}$, in $t = \qty{30}{s}$. The work is the gain of potential energy; the energy used comes from the oxygen in the breath.
 :::
 
@@ -63,7 +63,7 @@ Why must we measure the oxygen during the recovery too? During a short, hard cli
 
 When you walk, each leg in turn is stiff while its foot is on the ground. The body vaults over this stance leg like an upside down pendulum: the hip moves on an arc with the foot at its centre (@fig:bdy-pendulum-walk). The hip is highest when the leg is upright and lower at the start and the end of the step. In this model the body slows as it rises and speeds up as it falls, so kinetic and potential energy change into each other, as in the swing of a pendulum.
 
-::: figure fig:bdy-pendulum-walk {fig=b1-04-pendulum-walk width=0.55 interactive=bdy-walk-run}
+::: figure fig:bdy-pendulum-walk {fig=b1-04-pendulum-walk width=0.65 interactive=bdy-walk-run}
 The walk as an upside down pendulum. The hip moves at the speed $v$ on an arc of radius $L$, the length of the leg, about the foot. To stay on the arc it needs the acceleration $v^2/L$ toward the foot. Only gravity can give it, so $v^2/L$ cannot be larger than $\const{g}$.
 :::
 
