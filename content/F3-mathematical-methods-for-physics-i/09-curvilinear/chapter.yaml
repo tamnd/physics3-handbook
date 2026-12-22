@@ -1,0 +1,7 @@
+title: Curvilinear coordinates
+budget: 26
+concepts: [local-unit-vectors]
+figures: [f3-09-opening, f3-09-predict, f3-09-polar-vectors, f3-09-turning, f3-09-car-curve, f3-09-unit-vectors, f3-09-earth-step, f3-09-radial-gradient, f3-09-dipole-parts, f3-09-curved-box, f3-09-mantle-gravity, f3-09-wire-loop, f3-09-harmonic, f3-09-shell, f3-09-exr-turntable, f3-09-exr-spiral, f3-09-exr-earth-cell, f3-09-exr-coax]
+sims: []
+data: [prem]
+sources: [boas2006, griffiths2017, riley2006, lame1859, jacobi1841, dziewonski1981, beggan2026]
