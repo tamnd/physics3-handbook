@@ -17,6 +17,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the perihelion distance
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the speed of the flow'
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -184,6 +187,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: an expanded uncertainty
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the speed of the stream far away'
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -491,6 +497,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnitude of a star
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the volume that a source puts out per unit time and per unit depth'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -557,6 +566,9 @@ symbols:
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: the coupling of two oscillators
+      # F4 chapter 1, Analytic functions
+      - scope: F4/01-analytic
+        meaning: 'the half-width of a strip'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -2867,4 +2879,8 @@ symbols:
   - latex: 'f''(z)'
     macro: 'f''(z)'
     meaning: the complex derivative
+    volume: F4
+  - latex: 'C'''
+    macro: 'C'''
+    meaning: the capacitance per unit length
     volume: F4
