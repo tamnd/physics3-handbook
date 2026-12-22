@@ -53,7 +53,7 @@ $$ a = \frac{\Delta v}{\Delta t} = \frac{\qty{658}{m/s}}{\qty{21541}{s}} = \qty{
 Check: the speed is large, but it changes direction slowly. It takes six hours to turn through a right angle.
 :::
 
-The acceleration of the ground is about \qty{0.03}{m/s^2}, @fig:fst-frame-sizes. The braking bus has an acceleration of \qty{3.0}{m/s^2}, about 100 times more. Free fall has \qty{9.81}{m/s^2}, about 300 times more. The Earth also goes round the Sun, with an acceleration about 6 times smaller than that of its turn. The speed of the ground does not matter here, only its acceleration.
+The acceleration of the ground is about \qty{0.03}{m/s^2}, @fig:fst-frame-sizes. The braking bus has an acceleration of \qty{3.0}{m/s^2}, about 100 times more. Free fall has $g = \const{g}$, about 300 times more. The Earth also goes round the Sun, with an acceleration about 5 times smaller than this. The speed of the ground does not matter here, only its acceleration.
 
 ::: figure fig:fst-frame-sizes {fig=s14-06-frame-sizes width=1}
 The accelerations of some frames, on a scale where each step is ten times the one before. The turn of the Earth and its orbit round the Sun are small next to a braking bus and next to free fall.

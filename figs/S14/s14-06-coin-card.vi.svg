@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.26pt" height="86.8pt" viewBox="0 0 365.26 86.8">
 <!-- figure s14-06-coin-card from figs/S14/s14-06-coin-card.py, function coin_card; fig:fst-coin-card -->
-<metadata id="m3-figure">{"name": "s14-06-coin-card", "source": "figs/S14/s14-06-coin-card.py", "function": "coin_card", "labels": ["fig:fst-coin-card"], "sha256": "ab13d7dbf41fb55ecda7e3f636266930eb45a5de279ed8a0edede0aa558e1ed4", "sidecar": "2abdb54f32ab445f0063be9ef566d2762af855b18911743e3fa621585c1a7c64", "alt": "Two panels. (a) A glass stands on a table with a playing card on top of it and a coin on the card, above the opening. An arrow on the left marks the flick of a finger on the edge of the card. (b) The card flies off to the right with an open arrow for its velocity, and the coin falls straight down into the glass. A dashed outline shows where the coin was."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-coin-card", "source": "figs/S14/s14-06-coin-card.py", "function": "coin_card", "labels": ["fig:fst-coin-card"], "sha256": "08842155b26e0e7e0d66742fec2de47dbd793c8444df4df812409660c7b595c8", "sidecar": "2abdb54f32ab445f0063be9ef566d2762af855b18911743e3fa621585c1a7c64", "alt": "Two panels. (a) A glass stands on a table with a playing card on top of it and a coin on the card, above the opening. An arrow on the left marks the flick of a finger on the edge of the card. (b) The card flies off to the right with an open arrow for its velocity, and the coin falls straight down into the glass. A dashed outline shows where the coin was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

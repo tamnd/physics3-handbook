@@ -11,7 +11,7 @@ After the hand lets go, the cart coasts: nothing pushes it forward. The velocity
 ::: lab lab:fst-coasting-cart (How fast a coasting cart slows down) {kind=home kit=phone}
 *Goal.* Measure the acceleration of a toy cart that coasts after a push on three surfaces, from rough to smooth, and find out how the acceleration changes as the surface gets smoother.
 
-*Kit.* A toy car or a small cart with free wheels. Three flat, level surfaces: a carpet, a wooden floor and a long smooth table. A second phone or a tablet that films at 30 frames per second, on a stack of books. A computer with Tracker. A metre stick. Masking tape. A friend to catch the cart.
+*Kit.* A toy car or a small cart with free wheels. Three flat, level surfaces: a carpet, a wooden floor and a long smooth table. A phone or a tablet that films at 30 frames per second, on a stack of books. A computer with Tracker. A metre stick. Masking tape. A friend to catch the cart.
 
 *Set-up.* @fig:fst-lab-setup shows the set-up. Mark a start line on the surface with masking tape. Lay the metre stick on the surface, beside the path of the cart and parallel to it, for the scale of the video. Set the phone on the books about \qty{1.5}{m} from the path, at right angles to it, so that it films about \qty{1.2}{m} of the path after the start line.
 

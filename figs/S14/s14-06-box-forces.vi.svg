@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.99pt" height="135.8pt" viewBox="0 0 356.99 135.8">
 <!-- figure s14-06-box-forces from figs/S14/s14-06-box-forces.py, function box_forces; fig:fst-box-forces -->
-<metadata id="m3-figure">{"name": "s14-06-box-forces", "source": "figs/S14/s14-06-box-forces.py", "function": "box_forces", "labels": ["fig:fst-box-forces"], "sha256": "ff54b28cddb71ec8ed4d4a9de1f683206043305fc23d6318d9bb9fa5f20880a1", "sidecar": "4cfcc11e980cd92a6e48a5b954149c1ed6695f119efc50470cfefd007608639b", "alt": "Two panels. (a) A stick person on the left pushes a box to the right along a floor. Above the box an open arrow points to the right, marked v. (b) The same box alone on the floor, with four arrows from its middle: push of the hand to the right, friction of the floor to the left, pull of the Earth down, and push of the floor up."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-box-forces", "source": "figs/S14/s14-06-box-forces.py", "function": "box_forces", "labels": ["fig:fst-box-forces"], "sha256": "4956a6a9a68ae584ea3c34e9c722b364e663ffea4ed6d6145edd475728563369", "sidecar": "4cfcc11e980cd92a6e48a5b954149c1ed6695f119efc50470cfefd007608639b", "alt": "Two panels. (a) A stick person on the left pushes a box to the right along a floor. Above the box an open arrow points to the right, marked v. (b) The same box alone on the floor, with four arrows from its middle: push of the hand to the right, friction of the floor to the left, pull of the Earth down, and push of the floor up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

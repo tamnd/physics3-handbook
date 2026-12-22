@@ -2,11 +2,11 @@
 title: The first law
 ---
 
-::: figure fig:fst-opening {fig=s14-06-opening width=1}
+::: figure fig:fst-bus-opening {fig=s14-06-opening width=1}
 A bus brakes on a level road, and the passengers who stand lean forward. Look at the two axes: $x$ is fixed to the road, and $x'$ is fixed to the bus. The open arrow is the velocity of the bus relative to the road.
 :::
 
-You stand in a bus and hold nothing. The driver brakes hard, and you lurch forward, @fig:fst-opening. It feels as if something pushes you toward the front of the bus. But nothing in front of you pulls you, and nothing behind you pushes you.
+You stand in a bus and hold nothing. The driver brakes hard, and you lurch forward, @fig:fst-bus-opening. It feels as if something pushes you toward the front of the bus. But nothing in front of you pulls you, and nothing behind you pushes you.
 
 The question of this chapter is: why do passengers lurch forward when a bus brakes? To answer it, you need forces, and a rule that links forces to changes of motion. The chapter adds forces as vectors and finds the net force on a body. It follows Galileo, who made friction smaller and smaller, to Newton's first law. It asks in which frames of reference the law holds. Then it looks at bodies on which the forces cancel. At the end you push a cart on three surfaces and measure how fast it slows down.
 

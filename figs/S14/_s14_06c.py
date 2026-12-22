@@ -13,8 +13,8 @@ CLOTH (exr:fst-tablecloth): the cloth speeds the plate up by 3.0 m/s each second
 then the table slows it by 4.0 m/s each second: 1.125 cm more; 2.625 cm in all.
 TRAIN (exr:fst-train-toy): the place x' of a toy car relative to the carriage, every 0.5 s: 0 until 1.0 s, then
 -0.5 a (t - 1)^2 with a = 0.40 m/s^2.
-VAN (exr:fst-van-skateboard, estimate): 50 km/h, stops in 2.0 s (6.94 m/s^2), a skateboard 2.0 m behind the front
-seats: it reaches them after 0.76 s at 5.27 m/s relative to the van.
+PEN (exr:fst-pen-car, estimate): a pen dropped from 0.80 m above the floor of a car that brakes at 6.0 m/s^2;
+it falls for 0.40 s and lands h a / g = 0.49 m ahead of the point below the hand. Range: h 0.5 to 1.0 m, a 4 to 8.
 CABIN (exr:fst-cabin-test): a drift of 1 cm in 2.0 s shows an acceleration of 0.005 m/s^2.
 TUG (exr:fst-tug-of-war): left 260, 310, 240 and 190 N; right 350, 330 N and the missing pull 320 N.
 LAMP (exr:fst-lamp): 2.0 kg, weight 19.62 N; two cords at a right angle, each 45 degrees from the vertical, pull
@@ -73,15 +73,13 @@ TRAIN_X = [0.0 if t <= TRAIN_T0 else -0.5 * TRAIN_A * (t - TRAIN_T0) ** 2 for t 
 assert [f"{x:.2f}" for x in TRAIN_X] == ["0.00", "0.00", "0.00", "-0.05", "-0.20", "-0.45", "-0.80"], TRAIN_X
 assert math.isclose(2 * 0.80 / (3.0 - TRAIN_T0) ** 2, TRAIN_A)
 
-VAN_V, VAN_STOP, VAN_D = 50 / 3.6, 2.0, 2.0
-VAN_A = VAN_V / VAN_STOP
-VAN_T = math.sqrt(2 * VAN_D / VAN_A)
-VAN_VREL = math.sqrt(2 * VAN_A * VAN_D)
-assert VAN_T < VAN_STOP and math.isclose(VAN_VREL, VAN_A * VAN_T)
-assert f"{VAN_V:.2f} {VAN_A:.2f} {VAN_T:.2f} {VAN_VREL:.2f} {3.6 * VAN_VREL:.0f}" == "13.89 6.94 0.76 5.27 19"
-VAN_LO = math.sqrt(2 * 5 * 1.0)
-VAN_HI = math.sqrt(2 * 9 * 3.0)
-assert f"{VAN_LO:.1f} {VAN_HI:.1f}" == "3.2 7.3" and math.sqrt(2 * 3.0 / 9) < VAN_V / 9
+PEN_H, PEN_A, PEN_V0 = 0.80, 6.0, 50 / 3.6      # the hand above the floor, the braking, a town speed of 50 km/h
+PEN_T = math.sqrt(2 * PEN_H / G)
+PEN_D = 0.5 * PEN_A * PEN_T ** 2
+assert math.isclose(PEN_D, PEN_H * PEN_A / G) and PEN_A * PEN_T < PEN_V0
+assert f"{PEN_T:.2f} {PEN_D:.3f} {PEN_A * PEN_T:.1f}" == "0.40 0.489 2.4", (PEN_T, PEN_D)
+PEN_LO, PEN_HI = 0.5 * 4 / G, 1.0 * 8 / G
+assert f"{PEN_LO:.2f} {PEN_HI:.2f}" == "0.20 0.82", (PEN_LO, PEN_HI)
 
 CABIN_D, CABIN_T = 0.01, 2.0
 CABIN_A = 2 * CABIN_D / CABIN_T ** 2
@@ -175,7 +173,7 @@ if __name__ == "__main__":
     print("galileo", GAL_D, GAL_REAL)
     print("cloth", CLOTH_V, CLOTH_X1, CLOTH_X2, CLOTH_X1 + CLOTH_X2)
     print("train", TRAIN_X)
-    print("van", VAN_V, VAN_A, VAN_T, VAN_VREL, 3.6 * VAN_VREL, VAN_LO, VAN_HI)
+    print("pen", PEN_T, PEN_D, PEN_A * PEN_T, PEN_LO, PEN_HI)
     print("cabin", CABIN_A)
     print("tug", TUG_MISSING, TUG_SLIP)
     print("lamp", LAMP_W, LAMP_T, 2 * LAMP_T)
