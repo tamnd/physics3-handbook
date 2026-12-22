@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-01-lab-spectra.py in Vietnamese.
+'white LED': 'LED trắng'
+'filament bulb': 'bóng sợi đốt'
+'outside the calibration': 'ngoài phép hiệu chuẩn'
+'Two curves of relative brightness against the wavelength from 400 to 700 nm. The white LED curve has a narrow tall peak at 452 nm and a broad lower hump with its top near 560 nm. The filament bulb curve rises from near zero at about 420 nm to a broad maximum near 628 nm and falls steeply near 680 nm. The region beyond 579 nm is shaded as outside the calibration.': 'Hai đường cong độ sáng tương đối theo bước sóng từ 400 đến 700 nm. Đường của LED trắng có một đỉnh hẹp cao tại 452 nm và một bướu rộng thấp hơn có đỉnh gần 560 nm. Đường của bóng sợi đốt tăng từ gần không ở khoảng 420 nm đến một cực đại rộng gần 628 nm và giảm dốc gần 680 nm. Vùng sau 579 nm được tô đậm là nằm ngoài phép hiệu chuẩn.'

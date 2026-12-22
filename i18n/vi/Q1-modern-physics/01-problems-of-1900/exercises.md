@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/01-problems-of-1900/exercises.md
-source_hash: "cb8339ce"
+source_hash: "9fa0c8e5"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,4 +82,18 @@ Làm lại phép ước lượng của @est:cri-delay với ánh sáng $\qty{1e-
 
 ::: exercise exr:cri-radium-life (Năng lượng của một gam rađi) {level=2 kind=estimation}
 Lấy công suất của một gam rađi lúc đầu là $\qty{0.116}{W}$ (@ex:cri-radium-heat), và giảm một nửa sau mỗi 1600 năm. Nếu công suất giảm theo $P_0e^{-t/\tau}$ với $\tau = t_{1/2}/\ln 2$, thì tổng năng lượng là $P_0\tau$. Ước lượng nó, và so sánh với năng lượng khi đốt một gam than, $\qty{30}{kJ}$.
+:::
+
+## Máy quang phổ
+
+::: exercise exr:cri-dvd-orders (Các bậc của một đĩa DVD và của một đĩa CD) {level=1 kind=computation}
+Xét ánh sáng tới vuông góc với cách tử, để @eq:cri-grating đúng. (a) Hãy tìm góc bậc một của các vạch thuỷ ngân ở $\qty{435.83}{nm}$ và $\qty{579.07}{nm}$ với đĩa DVD của thí nghiệm, $d = \qty{740}{nm}$. (b) Rãnh của một đĩa CD có $d = \qty{1.6}{\micro m}$. Hãy tìm góc của các bậc một, hai và ba của ánh sáng $\qty{405}{nm}$ và của ánh sáng $\qty{700}{nm}$. (c) Những bước sóng nào của bậc hai của đĩa CD đi ra ở cùng góc với các bước sóng của bậc ba? Vì sao đĩa DVD là cách tử tốt hơn cho thí nghiệm?
+:::
+
+::: exercise exr:cri-lab-phosphor (Một đỉnh của bột huỳnh quang) {level=2 kind=data}
+Trong ảnh mô phỏng của đèn huỳnh quang, @fig:cri-lab-lamp, một đỉnh của bột huỳnh quang nằm ở $X = 1549\ \mathrm{px}$, và bạn có thể đọc đỉnh của nó đến $3\ \mathrm{px}$. Hãy dùng phép hiệu chuẩn của bản ghi mẫu: các hệ số và độ lệch chuẩn của chúng trong @sec:cri-spectrometer-lab, và các hệ số tương quan $r_{01} = 0{,}02$, $r_{02} = -0{,}93$ và $r_{12} = -0{,}10$ của $b_0$, $b_1$ và $b_2$, sao cho $C_{ij} = r_{ij}\sigma_i\sigma_j$. (a) Hãy tìm bước sóng của đỉnh. (b) Hãy tìm độ bất định của nó từ phép khớp, với cả sáu số hạng của $\mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ và rồi không có các số hạng ngoài đường chéo, và cộng thêm sai số đọc. (c) Với đỉnh lam của đèn LED, các số hạng ngoài đường chéo làm $\sigma_\mathrm{fit}$ nhỏ đi 40 phần trăm. Vì sao ở đây chúng làm nó thay đổi rất ít? (d) Bạn có dùng đỉnh này làm một vạch của phép hiệu chuẩn không?
+:::
+
+::: exercise exr:cri-lab-extrapolate (Xa hơn vạch cuối cùng) {level=3 kind=computation}
+Trong mô hình của bản ghi mẫu, camera biến hướng $\theta$ của @eq:cri-grating, với $d = \qty{740}{nm}$, thành vị trí $X = X_0 + F\tan(\theta - \qty{50}{°})$. Ở đây $F$ là tiêu cự của thấu kính tính bằng điểm ảnh và $X_0$ là vị trí của trục camera. (a) Hãy dùng các vạch ở $\qty{404.66}{nm}$, $X = 1120\ \mathrm{px}$, và $\qty{579.07}{nm}$, $X = 2074\ \mathrm{px}$, để tìm $F$ và $X_0$. (b) Hãy tìm bước sóng ở đầu lam của bóng sợi đốt, $X = 1214\ \mathrm{px}$, và ở đầu đỏ của nó, $X = 2846\ \mathrm{px}$. Hãy so sánh chúng với phép khớp bậc hai, cho $\qty{423.0}{nm}$ và $\qty{695.7}{nm}$. (c) Vì sao mô hình và phép khớp khớp nhau ở một đầu mà không khớp ở đầu kia? Bạn cần gì trước khi tin mô hình cho máy quang phổ của chính bạn?
 :::

@@ -280,6 +280,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the diameter of a pipe; the size of a grain of sand
+      # Q1 chapter 1, The problems of 1900
+      - scope: Q1/01-problems-of-1900
+        meaning: the spacing of the lines of a grating
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -708,6 +711,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the spread of a guess on the log scale
+      # Q1 chapter 1, The problems of 1900
+      - scope: Q1/01-problems-of-1900
+        meaning: the standard deviation of the residuals of a fit
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -727,6 +733,10 @@ symbols:
     meaning: the reactance \omega L - 1/(\omega C) of a series circuit
     concept: reactance
     volume: E1
+    local:
+      # Q1 chapter 1, The problems of 1900
+      - scope: Q1/01-problems-of-1900
+        meaning: the position of a line on a photo, in pixels
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -1847,3 +1857,19 @@ symbols:
     macro: '\rho_{ij}'
     meaning: the correlation of the errors of the guesses $i$ and $j$
     volume: F1
+  - latex: 'X_\mathrm{c}'
+    macro: 'X_\mathrm{c}'
+    meaning: the centre of a calibration, in pixels
+    volume: Q1
+  - latex: 'b_0'
+    macro: 'b_0'
+    meaning: a coefficient of a calibration
+    volume: Q1
+  - latex: 'b_1'
+    macro: 'b_1'
+    meaning: a coefficient of a calibration
+    volume: Q1
+  - latex: 'b_2'
+    macro: 'b_2'
+    meaning: a coefficient of a calibration
+    volume: Q1

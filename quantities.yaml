@@ -3674,3 +3674,38 @@
   dim: L
   unit: m
   home: Q1/01-problems-of-1900
+- symbol: d
+  name: spacing of the lines of a grating
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: X
+  name: position of a line on a photo, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/01-problems-of-1900
+- symbol: X_\mathrm{c}
+  name: centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/01-problems-of-1900
+- symbol: b_0
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: b_1
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: b_2
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: s
+  name: standard deviation of the residuals of a fit
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900

@@ -79,3 +79,17 @@ Repeat the estimate of @est:cri-delay for light of $\qty{1e-6}{W/m^2}$, the ligh
 ::: exercise exr:cri-radium-life (The energy of a gram of radium) {level=2 kind=estimation}
 Take the power of a gram of radium to be $\qty{0.116}{W}$ at the start (@ex:cri-radium-heat), and to fall by half every 1600 years. If the power falls as $P_0e^{-t/\tau}$ with $\tau = t_{1/2}/\ln 2$, the total energy is $P_0\tau$. Estimate it, and compare it with the energy of burning one gram of coal, $\qty{30}{kJ}$.
 :::
+
+## The spectrometer
+
+::: exercise exr:cri-dvd-orders (Orders of a DVD and of a CD) {level=1 kind=computation}
+Take light that meets the grating at right angles, so that @eq:cri-grating holds. (a) Find the angles of the first order of the mercury lines at $\qty{435.83}{nm}$ and $\qty{579.07}{nm}$ for the DVD of the lab, $d = \qty{740}{nm}$. (b) The track of a CD has $d = \qty{1.6}{\micro m}$. Find the angles of the first, second and third orders of light of $\qty{405}{nm}$ and of $\qty{700}{nm}$. (c) Which wavelengths of the second order of the CD leave at the same angles as wavelengths of the third order? Why is the DVD the better grating for the lab?
+:::
+
+::: exercise exr:cri-lab-phosphor (A peak of the phosphor) {level=2 kind=data}
+In the simulated photo of the lamp, @fig:cri-lab-lamp, a peak of the phosphor stands at $X = 1549\ \mathrm{px}$, and you can read its top to $3\ \mathrm{px}$. Use the calibration of the sample record: the coefficients and their standard deviations in @sec:cri-spectrometer-lab, and the correlations $r_{01} = 0.02$, $r_{02} = -0.93$ and $r_{12} = -0.10$ of $b_0$, $b_1$ and $b_2$, so that $C_{ij} = r_{ij}\sigma_i\sigma_j$. (a) Find the wavelength of the peak. (b) Find its uncertainty from the fit, with all six terms of $\mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ and then without the terms off the diagonal, and add the reading error. (c) For the blue peak of the LED the terms off the diagonal made $\sigma_\mathrm{fit}$ 40 percent smaller. Why do they change it so little here? (d) Would you use this peak as a line of the calibration?
+:::
+
+::: exercise exr:cri-lab-extrapolate (Beyond the last line) {level=3 kind=computation}
+In the model of the sample record, the camera turns the direction $\theta$ of @eq:cri-grating, with $d = \qty{740}{nm}$, into the position $X = X_0 + F\tan(\theta - \qty{50}{°})$. Here $F$ is the focal length of the lens in pixels and $X_0$ is the position of the axis of the camera. (a) Use the lines at $\qty{404.66}{nm}$, $X = 1120\ \mathrm{px}$, and $\qty{579.07}{nm}$, $X = 2074\ \mathrm{px}$, to find $F$ and $X_0$. (b) Find the wavelength at the blue end of the bulb, $X = 1214\ \mathrm{px}$, and at its red end, $X = 2846\ \mathrm{px}$. Compare them with the quadratic fit, which gives $\qty{423.0}{nm}$ and $\qty{695.7}{nm}$. (c) Why do the model and the fit agree at one end and not at the other? What would you need before you trust the model for your own spectrometer?
+:::

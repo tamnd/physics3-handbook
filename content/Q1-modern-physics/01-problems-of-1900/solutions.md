@@ -189,3 +189,31 @@ About $\qty{8e9}{J}$, the heat of burning about 300 kg of coal.
 ::: solution exr:cri-radium-life
 $\tau = 1600\ \mathrm{years}/\ln 2 = 2300$ years $= \qty{7.3e10}{s}$. The total energy is $P_0\tau = \qty{0.116}{W} \times \qty{7.3e10}{s} = \qty{8.5e9}{J}$. One gram of coal gives $\qty{3e4}{J}$, so the radium gives as much as $2.8 \times 10^5$ grams, about 300 kg of coal. The estimate leaves out the products of the decay of radium, which add more heat.
 :::
+
+::: answer exr:cri-dvd-orders
+(a) $\qty{36.08}{°}$ and $\qty{51.49}{°}$. (b) For $\qty{405}{nm}$: $\qty{14.66}{°}$, $\qty{30.41}{°}$ and $\qty{49.41}{°}$. For $\qty{700}{nm}$: $\qty{25.94}{°}$, $\qty{61.04}{°}$ and no third order. (c) The second order from $\qty{607.5}{nm}$ to $\qty{700}{nm}$ overlaps the third order from $\qty{405}{nm}$ to $\qty{466.7}{nm}$.
+:::
+
+::: solution exr:cri-dvd-orders
+(a) $\sin\theta = \lambda/d$ gives $\sin\theta = 435.83/740 = 0.58896$, $\theta = \qty{36.08}{°}$, and $579.07/740 = 0.78253$, $\theta = \qty{51.49}{°}$. (b) $\sin\theta = n\lambda/d$ with $d = \qty{1600}{nm}$. For $\qty{405}{nm}$ it is $0.2531$, $0.5063$ and $0.7594$, so $\theta = \qty{14.66}{°}$, $\qty{30.41}{°}$ and $\qty{49.41}{°}$. For $\qty{700}{nm}$ it is $0.4375$ and $0.8750$, so $\theta = \qty{25.94}{°}$ and $\qty{61.04}{°}$; the third order would need $\sin\theta = 1.31$, and it does not exist. (c) The second order of $\qty{700}{nm}$, at $\qty{61.04}{°}$, lies beyond the third order of $\qty{405}{nm}$, at $\qty{49.41}{°}$, so the two orders overlap. The same angle needs $2\lambda_2 = 3\lambda_3$. The third order starts at $\lambda_3 = \qty{405}{nm}$, which matches $\lambda_2 = 3 \times 405/2 = \qty{607.5}{nm}$; the second order ends at $\lambda_2 = \qty{700}{nm}$, which matches $\lambda_3 = 2 \times 700/3 = \qty{466.7}{nm}$. On a CD the orange and red of the second order fall on the violet and blue of the third order, and a line in that range has two possible wavelengths. The DVD has only a first order in the visible, so no two orders overlap, and its lines are closer, which spreads the first order over a wider angle.
+:::
+
+::: answer exr:cri-lab-phosphor
+(a) $\qty{487.1}{nm}$. (b) $\sigma_\mathrm{fit} = \qty{0.73}{nm}$, or $\qty{0.74}{nm}$ without the terms off the diagonal; with the reading error, $\lambda = \qty{487.1(9)}{nm}$. (c) The peak is only $51\ \mathrm{px}$ from the centre $X_\mathrm{c}$. (d) No.
+:::
+
+::: solution exr:cri-lab-phosphor
+(a) $x = 1549 - 1600 = -51\ \mathrm{px}$, and @eq:cri-calibration gives $\lambda = 496.48 + 0.18308 \times (-51) - 1.86 \times 10^{-5} \times 51^2 = \qty{487.09}{nm}$. (b) With $\mathbf{J} = (1, x, x^2) = (1, -51, 2601)$, the terms on the diagonal are $\sigma_0^2 = 0.5476$, $x^2\sigma_1^2 = 0.0012$ and $x^4\sigma_2^2 = \qty{0.0001}{nm^2}$. The terms off the diagonal are $2x\,r_{01}\sigma_0\sigma_1 = -0.0010$, $2x^2r_{02}\sigma_0\sigma_2 = -0.0147$ and $2x^3r_{12}\sigma_1\sigma_2 = \qty{0.0001}{nm^2}$. The sum is $\qty{0.5333}{nm^2}$, so $\sigma_\mathrm{fit} = \qty{0.73}{nm}$; the terms on the diagonal give $\qty{0.5489}{nm^2}$ and $\qty{0.74}{nm}$. The slope is $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x = 0.1850\ \mathrm{nm/px}$, so the reading error of $3\ \mathrm{px}$ adds $\qty{0.555}{nm}$. The two parts are independent, and $\sqrt{0.5333 + 0.555^2}\ \mathrm{nm} = \qty{0.92}{nm}$: $\lambda = \qty{487.1(9)}{nm}$. (c) Near the centre $x$ is small, so every term with $x$ is small and $\sigma_0^2$ sets the result. The large correlation $r_{02}$ enters through $2x^2$, which is $5202$ here and $111\,392$ for the LED at $x = -236\ \mathrm{px}$. (d) No. The peak of a phosphor is a band, not a sharp line of an atom, its wavelength depends on the make of the lamp, and no table gives it to better than a few nanometres. A line of the calibration needs a wavelength that is known better than the reading.
+:::
+
+::: answer exr:cri-lab-extrapolate
+(a) $F = 2900\ \mathrm{px}$ and $X_0 = 1998\ \mathrm{px}$. (b) $\qty{423.0}{nm}$ and $\qty{677.5}{nm}$: the model agrees with the fit at the blue end, and the fit is $\qty{18}{nm}$ too long at the red end. (c) The blue end lies between the lines of the calibration and the red end does not.
+:::
+
+::: hint exr:cri-lab-extrapolate
+Write the model for the two lines and subtract: the difference of the two positions gives $F$. For (b), invert the model, $\theta = \qty{50}{°} + \arctan((X - X_0)/F)$, and use @eq:cri-grating.
+:::
+
+::: solution exr:cri-lab-extrapolate
+(a) @eq:cri-grating gives $\theta = \arcsin(404.66/740) = \qty{33.150}{°}$ and $\arcsin(579.07/740) = \qty{51.493}{°}$, so $\tan(\theta - \qty{50}{°}) = -0.30286$ and $0.026056$. The difference of the two positions gives $F = (2074 - 1120)/(0.026056 + 0.30286) = 2900.4\ \mathrm{px}$, and then $X_0 = 1120 + 2900.4 \times 0.30286 = 1998.4\ \mathrm{px}$. (b) At $X = 2846\ \mathrm{px}$, $\theta - \qty{50}{°} = \arctan(847.6/2900.4) = \qty{16.290}{°}$, so $\theta = \qty{66.290}{°}$ and $\lambda = 740 \sin\theta = \qty{677.5}{nm}$. At $X = 1214\ \mathrm{px}$, $\theta = \qty{34.866}{°}$ and $\lambda = \qty{423.0}{nm}$. The quadratic gives $\qty{423.0}{nm}$ and $\qty{695.7}{nm}$. (c) At $X = 1214\ \mathrm{px}$ the fit interpolates between lines, where its residuals are less than $\qty{0.6}{nm}$. At $X = 2846\ \mathrm{px}$ it extrapolates $772\ \mathrm{px}$ beyond the last line, and a quadratic cannot follow the tangent and the sine of the true curve there. The model, in turn, assumes that the light meets the grating at right angles, that the camera is turned by exactly $\qty{50}{°}$ and that its lens bends no lines; in your box none of these is known. Before you trust it, test it on a line in the red that you know, such as the neon line at $\qty{640.2}{nm}$ of a neon indicator lamp.
+:::

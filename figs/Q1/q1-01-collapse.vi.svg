@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.81pt" height="153.92pt" viewBox="0 0 373.81 153.92">
 <!-- figure q1-01-collapse from figs/Q1/q1-01-collapse.py, function collapse; fig:cri-collapse -->
-<metadata id="m3-figure">{"name": "q1-01-collapse", "source": "figs/Q1/q1-01-collapse.py", "function": "collapse", "labels": ["fig:cri-collapse"], "sha256": "b50736eaff2d075072ead044b593717b073071bd35917a923ad773ecbf1d5d64", "alt": "Two panels. Panel a: a spiral path of an electron around a proton at the centre, starting on a circle of radius a 0 and winding inwards to the centre; the turns are drawn far fewer than the real number. Panel b: the radius r over a 0 against the time from 0 to 16 picoseconds. The curve starts at 1, falls slowly, then drops steeply to 0 at 15.6 picoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-collapse", "source": "figs/Q1/q1-01-collapse.py", "function": "collapse", "labels": ["fig:cri-collapse"], "sha256": "a53d760fa6de47fddab6c4cd4151c883b4c5a1bc87237f94c60dcd7b35563bac", "alt": "Two panels. Panel a: a spiral path of an electron around a proton at the centre, starting on a circle of radius a 0 and winding inwards to the centre; the turns are drawn far fewer than the real number. Panel b: the radius r over a 0 against the time from 0 to 16 picoseconds. The curve starts at 1, falls slowly, then drops steeply to 0 at 15.6 picoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -518,3 +518,8 @@ length of a human life: độ dài của một đời người
 number of hairs on a unit of area: số sợi tóc trên một đơn vị diện tích
 spread of a guess on the log scale: độ trải của một giá trị đoán trên thang logarit
 factor of uncertainty: hệ số bất định
+spacing of the lines of a grating: khoảng cách giữa các vạch của cách tử
+position of a line on a photo, in pixels: vị trí của một vạch trên ảnh, tính bằng điểm ảnh
+centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
+coefficient of a calibration: hệ số của phép hiệu chuẩn
+standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp

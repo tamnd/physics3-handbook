@@ -1,7 +1,7 @@
 ---
 title: Những bài toán của năm 1900
 source: content/Q1-modern-physics/01-problems-of-1900/index.md
-source_hash: "f2c5ed49"
+source_hash: "76b876d2"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi của chương này trông có vẻ nhỏ. Năm 1900 vật lí tính 
 
 Câu trả lời là vật lí của năm 1900, ngày nay ta gọi là vật lí cổ điển, cho một câu trả lời sai, và không phải sai một chút. Áp dụng cho ánh sáng bên trong một lò nóng, nó tiên đoán một năng lượng vô hạn. Cũng vật lí đó đã thất bại với nhiệt dung của các chất khí và của một số chất rắn, với sự bền vững của nguyên tử, và với các electron mà ánh sáng bứt ra khỏi một kim loại. Chương này tập hợp những thất bại đó. Phần còn lại của cuốn sách sửa chúng.
 
-Chương bắt đầu bằng những gì vật lí đã biết vào năm 1900 và nó đúng đến đâu (@sec:cri-classical-physics). Sau đó chương đi theo một ý tưởng của vật lí thống kê cổ điển, sự phân bố đều năng lượng, từ những thành công của nó với chất khí và kim loại đến những thất bại của nó (@sec:cri-equipartition). Áp dụng cho ánh sáng trong một hốc, cũng ý tưởng đó cho định luật Rayleigh-Jeans và năng lượng vô hạn của nó (@sec:cri-cavity). Nguyên tử phát ra những vạch sáng sắc nét và không sụp đổ, trái với tiên đoán của điện từ học cổ điển (@sec:cri-atoms). Ánh sáng giải phóng electron khỏi kim loại theo một cách mà không sóng nào giải thích được (@sec:cri-light-electrons). Các tia mới và hiện tượng phóng xạ đặt ra những câu hỏi mà vật lí cổ điển thậm chí không phát biểu được (@sec:cri-new-rays). Trong bài thực hành bạn làm một máy quang phổ từ một chiếc điện thoại và một mảnh đĩa DVD (@sec:cri-spectrometer-lab).
+Chương bắt đầu bằng những gì vật lí đã biết vào năm 1900 và nó đúng đến đâu (@sec:cri-classical-physics). Sau đó chương đi theo một ý tưởng của vật lí thống kê cổ điển, sự phân bố đều năng lượng, từ những thành công của nó với chất khí và kim loại đến những thất bại của nó (@sec:cri-equipartition). Áp dụng cho ánh sáng trong một hốc, cũng ý tưởng đó cho định luật Rayleigh-Jeans và năng lượng vô hạn của nó (@sec:cri-cavity). Nguyên tử phát ra những vạch sáng sắc nét và không sụp đổ, trái với tiên đoán của điện từ học cổ điển (@sec:cri-atoms). Ánh sáng giải phóng electron khỏi kim loại theo một cách mà không sóng nào giải thích được (@sec:cri-light-electrons). Các tia mới và hiện tượng phóng xạ đặt ra những câu hỏi mà vật lí cổ điển thậm chí không phát biểu được (@sec:cri-new-rays). Trong bài thực hành bạn làm một máy quang phổ từ một chiếc điện thoại và một mảnh đĩa DVD (@sec:cri-spectrometer-lab). Chương kết thúc bằng sáu ý tưởng sai thường gặp về vật lí năm 1900 và bằng chứng chống lại chúng (@sec:cri-misconceptions).
 
 ## Mục tiêu
 

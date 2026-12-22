@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.85pt" height="170.84pt" viewBox="0 0 274.85 170.84">
 <!-- figure q1-01-mode-count from figs/Q1/q1-01-mode-count.py, function mode_count; fig:cri-mode-count -->
-<metadata id="m3-figure">{"name": "q1-01-mode-count", "source": "figs/Q1/q1-01-mode-count.py", "function": "mode_count", "labels": ["fig:cri-mode-count"], "sha256": "3b15a0d946767ddccff23a4cb1a9bf5cb7afdbc6680131ac0cea8855b1f49be5", "alt": "A log-log plot of the number of lattice points with positive whole coordinates inside a sphere of radius R, against R from 2 to 50. Dots from the exact count lie a little below a straight line of slope 3, the formula pi R cubed over 6, and come closer to it as R grows."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-mode-count", "source": "figs/Q1/q1-01-mode-count.py", "function": "mode_count", "labels": ["fig:cri-mode-count"], "sha256": "ad05a87cca559bb991a98f870852d8f87b1e3723c4534caa1f90c84e5db43930", "alt": "A log-log plot of the number of lattice points with positive whole coordinates inside a sphere of radius R, against R from 2 to 50. Dots from the exact count lie a little below a straight line of slope 3, the formula pi R cubed over 6, and come closer to it as R grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

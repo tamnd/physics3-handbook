@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.34pt" height="164.69pt" viewBox="0 0 295.34 164.69">
 <!-- figure q1-01-catastrophe from figs/Q1/q1-01-catastrophe.py, function catastrophe; fig:cri-catastrophe -->
-<metadata id="m3-figure">{"name": "q1-01-catastrophe", "source": "figs/Q1/q1-01-catastrophe.py", "function": "catastrophe", "labels": ["fig:cri-catastrophe"], "sha256": "ad980c6c86f7a723c7e59590a5170b8d57686e0fb70eb54ee4e1d061659ec2b2", "alt": "A plot of the energy per unit volume per unit wavelength in a cavity at 1500 K against the wavelength from 0 to 10 micrometres. The Rayleigh-Jeans curve, 8 pi k T over lambda to the fourth, rises without limit towards short wavelengths. A shaded area under it from 1 micrometre to 10 micrometres is labelled finite, and the region towards zero wavelength is labelled infinite area."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-catastrophe", "source": "figs/Q1/q1-01-catastrophe.py", "function": "catastrophe", "labels": ["fig:cri-catastrophe"], "sha256": "a495df333be342677914a86e949f0a2cc9c0b519e00c70a6c14eb95e77a5dca7", "alt": "A plot of the energy per unit volume per unit wavelength in a cavity at 1500 K against the wavelength from 0 to 10 micrometres. The Rayleigh-Jeans curve, 8 pi k T over lambda to the fourth, rises without limit towards short wavelengths. A shaded area under it from 1 micrometre to 10 micrometres is labelled finite, and the region towards zero wavelength is labelled infinite area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

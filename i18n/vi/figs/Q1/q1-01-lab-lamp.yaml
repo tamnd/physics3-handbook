@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-lab-lamp.py in Vietnamese.
+'$\text{brightness}$': '$\text{độ sáng}$'
+'phosphor': 'bột huỳnh quang'
+'A plot of brightness against the pixel position from 1000 to 3000 px. Five narrow peaks are marked with their wavelengths: 404.7 nm at 1120 px, 435.8 nm at 1282 px, 546.1 nm at 1876 px, the highest, and the pair 577.0 and 579.1 nm at 2063 and 2074 px. Unmarked peaks of the phosphor stand at about 1549, 1861, 2126 and 2291 px, the last one tall, with a low broad band near 1355 px.': 'Đồ thị độ sáng theo vị trí điểm ảnh từ 1000 đến 3000 px. Năm đỉnh hẹp được ghi bước sóng: 404,7 nm tại 1120 px, 435,8 nm tại 1282 px, 546,1 nm tại 1876 px, đỉnh cao nhất, và cặp 577,0 và 579,1 nm tại 2063 và 2074 px. Các đỉnh không ghi của bột huỳnh quang nằm ở khoảng 1549, 1861, 2126 và 2291 px, đỉnh cuối cao, cùng một dải rộng thấp gần 1355 px.'
