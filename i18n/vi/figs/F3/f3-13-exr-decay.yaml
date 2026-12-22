@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-13-exr-decay.py in Vietnamese.
+'$1.2$': '$1{,}2$'
+'$2.4$': '$2{,}4$'
+'$3.6$': '$3{,}6$'
+'$4.8$': '$4{,}8$'
+'A graph of the position in millimetres against the time from 0 to 6 seconds on a fine grid. The curve starts at a peak of 50 millimetres and swings about zero with a period of 0.8 seconds, each peak lower than the one before; the sixth peak, at 4 seconds, is about 12 millimetres high.': 'Đồ thị vị trí, tính bằng milimét, theo thời gian từ 0 đến 6 giây trên một lưới mịn. Đường cong bắt đầu ở một đỉnh 50 milimét và dao động quanh không với chu kì 0,8 giây, mỗi đỉnh thấp hơn đỉnh trước; đỉnh thứ sáu, tại 4 giây, cao khoảng 12 milimét.'

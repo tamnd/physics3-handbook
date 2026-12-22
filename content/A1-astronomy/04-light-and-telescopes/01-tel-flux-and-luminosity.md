@@ -36,7 +36,7 @@ $$ F = \frac{L}{4\pi r^2} . $$ {#eq:tel-inverse-square}
 In the figure, the cone of light that crosses the area $A$ of the sphere of radius $r$ crosses the area $4A$ of the sphere of radius $2r$, because each side of the patch doubles. The same power crosses both patches, so the flux at $2r$ is a quarter of the flux at $r$.
 :::
 
-::: figure fig:tel-spheres {fig=a1-04-spheres width=0.8}
+::: figure fig:tel-spheres {fig=a1-04-spheres width=0.8 interactive=tel-lamp}
 The inverse square. Light from a point source S crosses two spheres about it, of radius $r$ and $2r$ (left, side view). The cone that covers the area $A$ on the inner sphere covers $4A$ on the outer one, because each side of the patch doubles (right, face on). The same power spreads over four times the area.
 :::
 

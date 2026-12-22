@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-14-power.py in Vietnamese.
+'$\text{percent of the power}$': '$\text{phần trăm công suất}$'
+'$\text{running total}$': '$\text{tổng tích luỹ}$'
+'A bar chart against the odd harmonic number n from 1 to 15. The bar of the first harmonic reaches 81 percent of the power; the bars of 3, 5 and 7 are 9.0, 3.2 and 1.7 percent, and the rest are smaller. Dots joined by a line show the running total: 81, 90, 93, 95 and so on, up to 97.5 percent at n = 15, below a dashed line at 100 percent.': 'Một biểu đồ cột theo bậc hoạ âm lẻ n từ 1 đến 15. Cột của hoạ âm thứ nhất đạt 81 phần trăm công suất; các cột của 3, 5 và 7 là 9,0, 3,2 và 1,7 phần trăm, và các cột còn lại nhỏ hơn. Các chấm nối bằng một đường cho thấy tổng tích luỹ: 81, 90, 93, 95 và tiếp tục như vậy, tới 97,5 phần trăm tại n = 15, dưới một đường nét đứt tại 100 phần trăm.'

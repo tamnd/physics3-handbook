@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/exercises.md
-source_hash: "e31863d6"
+source_hash: "042226b2"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,4 +72,18 @@ Một tấm phẳng hình vuông quay quanh góc của nó, cho @exr:eig-plate-s
 
 ::: exercise exr:eig-go-tower {level=2 kind=computation}
 Gói Go `examples/F3/towermodes` tìm các mode của một tòa tháp $n$ tầng giống nhau bằng các phép quay Jacobi, và `numpy.linalg.eigh` làm điều tương tự trong Python. (a) Chạy nó với $n = 3$ cho tòa tháp của @ex:eig-tower, và kiểm tra ba tần số. (b) Chạy nó với $n = 10$ tầng \qty{0.200}{kg} trên các tầng cột \qty{800}{N/m}, và tìm các tỉ số $f_2/f_1$ và $f_3/f_1$. (c) Một bức tường cao chỉ biến dạng do cắt có các tần số mode theo tỉ lệ $1 : 3 : 5$. So sánh với (b), và giải thích vì sao tòa tháp 3 tầng ở xa tỉ lệ đó hơn.
+:::
+
+## Thực hành tòa tháp
+
+::: exercise exr:eig-lab-predict {level=1 kind=computation}
+Trong @lab:eig-tower, một người đọc tìm được cùng một độ cứng \qty{800(20)}{N/m} cho mỗi tầng cột, với một sai số chung cho cả ba, và cân được mỗi tầng \qty{200}{g}. (a) Từ @ex:eig-tower, hãy cho ba tần số mode cùng độ bất định của chúng. (b) Video cho 4,42; 12,37 và \qty{17.82}{Hz}. Mỗi giá trị cách dự đoán bao nhiêu lần độ bất định? (c) Khối lượng mỗi tầng bằng bao nhiêu thì tần số thấp nhất giảm xuống \qty{4.42}{Hz}? So sánh khối lượng thêm vào với các cột, \qty{7.2}{g} một tầng cột.
+:::
+
+::: exercise exr:eig-lab-ratios {level=2 kind=derivation}
+(a) Chứng tỏ rằng nếu mọi độ cứng tầng cột của một tòa tháp được nhân với cùng một hệ số $s$ và mọi khối lượng tầng được nhân với cùng một hệ số $\mu$, thì mỗi tần số mode được nhân với $\sqrt{s/\mu}$, và các tỉ số $f_2/f_1$ và $f_3/f_1$ không đổi. (b) Trong @lab:eig-tower, tờ giấy kẻ li đứng hơi lùi sau các vạch dấu, nên mọi độ dời đều được đọc lớn hơn \qty{2}{\%}. Điều này ảnh hưởng thế nào tới ba giá trị $k$, tới các tần số của mô hình và tới các tỉ số? (c) Một tòa tháp có các tầng \qty{200}{g} và các tầng cột \qty{800}{N/m}, trừ một tầng cột \qty{880}{N/m}. Bằng một chương trình, hãy tìm các tỉ số với mỗi lựa chọn của tầng cột cứng, và so sánh chúng với 2,802 và 4,049 khi các tầng cột bằng nhau. Các tỉ số đo tới \qty{0.1}{\%} có cho biết tầng cột nào cứng hơn không?
+:::
+
+::: exercise exr:eig-lab-shape {level=2 kind=data}
+Tracker theo dõi cả ba tầng của @lab:eig-tower, nên mỗi đỉnh có một độ cao trên mỗi tầng. Sau cú gõ vào tầng 3, đỉnh của mode 1 cao 765,2; 1396,6 và \qty{1742.3}{\mu m} trên các tầng 1, 2 và 3. Sau cú gõ vào tầng 1, đỉnh của mode 3 cao 50,5; 65,2 và \qty{30.2}{\mu m}. (a) Chia tỉ lệ mỗi bộ số để phần tử lớn nhất của nó bằng 1, và so sánh với các dạng $\mathbf{a}_1$ và $\mathbf{a}_3$ của @ex:eig-tower. (b) Các độ cao không mang dấu. Làm thế nào để tìm từ video những tầng nào chuyển động ngược nhau trong mode 3? (c) Cửa sổ Hann làm thấp mỗi đỉnh. Vì sao nó không làm thay đổi dạng mode tìm được ở (a)?
 :::
