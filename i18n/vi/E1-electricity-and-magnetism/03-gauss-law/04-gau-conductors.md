@@ -21,7 +21,7 @@ Một quả cầu kim loại bán kính $R$ trong một điện trường đều
 ## Điện tích nằm trên mặt
 
 ::: derivation der:gau-conductor-charge (Điện tích của một vật dẫn nằm ở mặt của nó)
-Lấy một mặt kín nằm hoàn toàn trong vật liệu của một vật dẫn, như mặt nét đứt $S$ của @fig:gau-conductor-surface (a). Điện trường bằng không tại mọi điểm của $S$, nên thông lượng qua $S$ bằng không. Theo định luật Gauss, điện tích bao bởi $S$ bằng không. Điều này đúng với mọi mặt như vậy, kể cả một mặt gần mặt ngoài của kim loại bao nhiêu tuỳ ý. Vậy vật liệu của một vật dẫn không mang điện tích toàn phần, và toàn bộ điện tích của vật dẫn nằm ở mặt của nó.
+Lấy một mặt kín nằm hoàn toàn trong vật liệu của một vật dẫn, như mặt nét đứt $S$ của @fig:gau-conductor-surface (a). Điện trường bằng không tại mọi điểm của $S$, nên thông lượng qua $S$ bằng không. Theo định luật Gauss, điện tích bao bởi $S$ bằng không. Điều này đúng với mọi mặt như vậy, kể cả một mặt gần mặt ngoài của kim loại bao nhiêu tùy ý. Vậy vật liệu của một vật dẫn không mang điện tích toàn phần, và toàn bộ điện tích của vật dẫn nằm ở mặt của nó.
 :::
 
 Trong một kim loại, "mặt" là một lớp dày khoảng một nguyên tử. Vật dẫn vẫn có thể có điện tích bên trong, là các electron và hạt nhân của các nguyên tử của nó, nhưng trong mỗi thể tích nhỏ của kim loại chúng triệt tiêu nhau.
@@ -96,7 +96,7 @@ Một lồng gồm các dây dài song song nhìn từ đầu, trong một đi�
 
 ## Thùng đá
 
-Năm 1843, Faraday thả một quả cầu kim loại tích điện treo trên một sợi tơ vào một [thùng đá]{.idx key="thí nghiệm thùng đá"} bằng kim loại. Thùng đặt trên một vật cách điện và có một dây nối đến một điện nghiệm [@faraday1843]. Khi quả cầu đi vào, các lá của điện nghiệm xoè ra. Khi quả cầu đã ở sâu bên trong, các lá giữ nguyên góc dù quả cầu treo ở đâu, và chúng vẫn giữ góc đó khi quả cầu chạm đáy. Sau đó quả cầu được lấy ra không còn điện tích.
+Năm 1843, Faraday thả một quả cầu kim loại tích điện treo trên một sợi tơ vào một [thùng đá]{.idx key="thí nghiệm thùng đá"} bằng kim loại. Thùng đặt trên một vật cách điện và có một dây nối đến một điện nghiệm [@faraday1843]. Khi quả cầu đi vào, các lá của điện nghiệm xòe ra. Khi quả cầu đã ở sâu bên trong, các lá giữ nguyên góc dù quả cầu treo ở đâu, và chúng vẫn giữ góc đó khi quả cầu chạm đáy. Sau đó quả cầu được lấy ra không còn điện tích.
 
 Định luật Gauss giải thích tất cả những điều này. Lấy một mặt Gauss trong kim loại của thành và đáy thùng, và khép nó ngang miệng thùng, @fig:gau-ice-pail (a). Khi quả cầu ở sâu bên trong, điện trường tại miệng nhỏ, nên thông lượng qua $S$ gần bằng không. Khi đó $S$ bao điện tích gần bằng không: thành trong mang $-q$. Thùng không mang điện tích toàn phần, nên thành ngoài của nó mang $+q$, và điện nghiệm chỉ $q$. Số chỉ không phụ thuộc vào vị trí của quả cầu. Khi quả cầu chạm đáy, điện tích $q$ của nó và điện tích $-q$ của thành trong triệt tiêu nhau. Điện tích bên ngoài vẫn còn, và số chỉ cũng vậy.
 
@@ -109,6 +109,6 @@ Thế nào là "ở sâu bên trong"? @fig:gau-ice-pail (b) cho câu trả lời
 ::: check chk:gau-conductors
 1. Một quả cầu kim loại mang điện tích $Q$. Điện tích nằm ở đâu? Điện trường tại tâm của nó bằng bao nhiêu?
 2. Ngay bên ngoài một vật dẫn, điện trường bằng \qty{500}{N/C} và hướng vào mặt. Điện tích trên một đơn vị diện tích ở đó bằng bao nhiêu?
-3. Một hộp kim loại trung hoà chứa một điện tích \qty{+2}{nC}, treo trên một sợi chỉ và không chạm vào thành. Có bao nhiêu điện tích trên mặt trong của hộp, và bao nhiêu trên mặt ngoài?
+3. Một hộp kim loại trung hòa chứa một điện tích \qty{+2}{nC}, treo trên một sợi chỉ và không chạm vào thành. Có bao nhiêu điện tích trên mặt trong của hộp, và bao nhiêu trên mặt ngoài?
 4. Vì sao một lồng dây che chắn kém hơn một hộp kim loại kín?
 :::

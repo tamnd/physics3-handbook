@@ -22,7 +22,7 @@ Trong @sec:gau-conductors, định luật Gauss cho ta biết rằng một đi�
 3. Đánh dấu ống hút cứ mỗi xentimét tính từ một đầu, với các vạch từ 0 đến 10. Cọ đoạn \qty{4}{cm} cuối ở đầu có vạch bằng len, mười lần.
 4. Cầm ống hút ở đầu xa, thẳng đứng, trên trục của hộp. Bắt đầu với đầu ống ở trên miệng \qty{8}{cm}. Chụp một ảnh, rồi hạ ống hút xuống \qty{2}{cm} và chụp ảnh khác. Tiếp tục cho đến khi đầu ống ở dưới miệng \qty{10}{cm}, gần đáy. Khi đầu ống ở dưới miệng, đọc độ sâu $d$ từ vạch ở ngang miệng hộp; khi đầu ống ở trên miệng, đo độ cao của nó bằng thước. Giữ tay bạn ở trên miệng ít nhất \qty{10}{cm}.
 5. Với đầu ống ở dưới miệng \qty{8}{cm}, di chuyển ống hút sang một bên của hộp, rồi sang bên kia, không chạm vào thành hộp. Chụp một ảnh ở mỗi chỗ. Rồi rút ống hút ra và chụp ảnh cuối cùng.
-6. Tuỳ chọn, phép thử của Faraday. Cọ một quả bóng bay vào len và chạm nó vào viên giấy nhôm treo trên một sợi chỉ. Hạ viên giấy vào hộp cho đến khi nó chạm đáy, và quan sát lá. Kéo viên giấy ra, rồi hạ nó vào lại.
+6. Tùy chọn, phép thử của Faraday. Cọ một quả bóng bay vào len và chạm nó vào viên giấy nhôm treo trên một sợi chỉ. Hạ viên giấy vào hộp cho đến khi nó chạm đáy, và quan sát lá. Kéo viên giấy ra, rồi hạ nó vào lại.
 7. Từ các ảnh, đọc góc của lá so với phương thẳng đứng ở mỗi độ sâu. Lặp lại lần đo thêm hai lần nữa. Cọ lại ống hút trước mỗi lần đo.
 
 ::: safety

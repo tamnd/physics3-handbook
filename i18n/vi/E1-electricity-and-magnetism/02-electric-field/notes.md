@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E1-electricity-and-magnetism/02-electric-field/notes.md
-source_hash: "34424925"
+source_hash: "2055d787"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1897 J. J. Thomson dùng điện trường để xác định tia âm cực
 
 ## Ứng dụng ngày nay
 
-Máy đo điện trường kiểu cối xoay (field mill) đo điện trường của không khí gần mặt đất. Các bãi phóng tàu vũ trụ dùng cả một mạng lưới các máy này: điện trường khi trời quang khoảng \qty{100}{N/C}, khi nó tăng lên hàng nghìn niutơn trên culông, hoặc đổi dấu, thì đó là dấu hiệu có mây dông, và vụ phóng phải chờ. Các máy in phun công nghiệp in ngày tháng và mã lên chai lọ lái các giọt mực tích điện bằng một điện trường cố định, như @sec:efl-motion mô tả. Ống tia âm cực không còn trong ti vi, nhưng cùng cách làm lệch đó vẫn lái chùm tia trong một số kính hiển vi điện tử và trong các máy vẽ hình mẫu của chip máy tính. Máy photocopy và máy in laser dùng điện trường của một trống tích điện. Ánh sáng làm mất điện tích ở một số phần của trống, và điện trường của phần điện tích còn lại làm dịch chuyển mực. Trong máy photocopy, mực đến những chỗ mà ánh sáng không làm mất điện tích. Trong phần lớn các máy in laser, mực đến những chỗ mà tia laser đã làm mất điện tích. Lò vi sóng làm nóng thức ăn bằng một điện trường dao động qua lại 2,45 tỉ lần mỗi giây, và các lưỡng cực nước của @sec:efl-dipole quay qua quay lại theo nó và làm ấm thức ăn. Các chương trình vẽ đường sức điện, như các hình của chương này, giúp kĩ sư thấy chỗ nào gần một đường dây cao thế hay một bảng mạch có điện trường đủ mạnh để gây ra tia lửa điện.
+Máy đo điện trường kiểu cối xoay (field mill) đo điện trường của không khí gần mặt đất. Các bãi phóng tàu vũ trụ dùng cả một mạng lưới các máy này: điện trường khi trời quang khoảng \qty{100}{N/C}, khi nó tăng lên hàng nghìn niutơn trên culông, hoặc đổi dấu, thì đó là dấu hiệu có mây dông, và vụ phóng phải chờ. Các máy in phun công nghiệp in ngày tháng và mã lên chai lọ lái các giọt mực tích điện bằng một điện trường cố định, như @sec:efl-motion mô tả. Ống tia âm cực của dao động kí đã nhường chỗ cho màn hình phẳng. Cách làm lệch đó vẫn lái chùm tia trong một số kính hiển vi điện tử và trong các máy vẽ hình mẫu của chip máy tính. Máy photocopy và máy in laser dùng điện trường của một trống tích điện. Ánh sáng làm mất điện tích ở một số phần của trống, và điện trường của phần điện tích còn lại làm dịch chuyển mực. Trong máy photocopy, mực đến những chỗ mà ánh sáng không làm mất điện tích. Trong phần lớn các máy in laser, mực đến những chỗ mà tia laser đã làm mất điện tích. Lò vi sóng làm nóng thức ăn bằng một điện trường dao động qua lại 2,45 tỉ lần mỗi giây, và các lưỡng cực nước của @sec:efl-dipole quay qua quay lại theo nó và làm ấm thức ăn. Các chương trình vẽ đường sức điện, như các hình của chương này, giúp kĩ sư thấy chỗ nào gần một đường dây cao thế hay một bảng mạch có điện trường đủ mạnh để gây ra tia lửa điện.
 
 ## Sách khác
 
@@ -25,7 +25,7 @@ Purcell và Morin giới thiệu điện trường và điện trường của �
 ## Thảo luận
 
 - Nếu điện trường của một điện tích chỉ là một cách để tính lực lên một điện tích khác, thì nó có thật không? Tin tức trên @fig:efl-news thêm gì vào lập luận này?
-- Một điện tích thử phải nhỏ để nó không làm dịch chuyển các điện tích khác. Bạn có thể đo điện trường gần một quả cầu kim loại bằng một điện tích thử có độ lớn bằng điện tích trên quả cầu không? Điều gì sai đi?
+- Một điện tích thử phải nhỏ để nó không làm dịch chuyển các điện tích khác. Bạn có thể đo điện trường gần một quả cầu kim loại bằng một điện tích thử có độ lớn bằng điện tích trên quả cầu không? Khi đó có gì không ổn?
 - Đường sức điện là một hình vẽ. Những phát biểu nào của chương này về các đường sức là phát biểu về điện trường, và những phát biểu nào chỉ nói về cách ta vẽ nó?
 
 ## Đi tiếp đến đâu

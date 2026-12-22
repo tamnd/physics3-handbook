@@ -24,11 +24,11 @@ Divergence cho ta biết có nhiều trường đi ra khỏi một miền nhỏ 
 Ba trường trong một mặt phẳng, với một hộp nhỏ nét đứt ở tâm. (a) $\mathbf{E} = (x, y)$ tỏa ra: divergence bằng $+2$. (b) $\mathbf{E} = (x, -y)$ đi vào ở trên và dưới và đi ra ở hai bên: divergence bằng $0$. (c) $\mathbf{E} = (1 - 0{,}4x, 0)$ hướng sang phải và yếu dần theo $x$: divergence bằng $-0{,}4$. Trên trang web, người đọc kéo hộp qua một trường, và hộp cho thấy thông lượng toàn phần đi ra.
 :::
 
-## Divergence trong toạ độ Descartes
+## Divergence trong tọa độ Descartes
 
 Định nghĩa không phụ thuộc vào hình dạng của mặt nhỏ. Một hộp có các cạnh dọc theo các trục là hình dễ tính nhất.
 
-::: derivation der:gau-div-cartesian (Divergence trong toạ độ Descartes)
+::: derivation der:gau-div-cartesian (Divergence trong tọa độ Descartes)
 Lấy một hộp nhỏ có một đỉnh tại $(x, y, z)$ và các cạnh $\mathrm{d}x$, $\mathrm{d}y$ và $\mathrm{d}z$, @fig:gau-div-box. Hai mặt vuông góc với trục $x$ có diện tích $\mathrm{d}y\,\mathrm{d}z$. Trên mặt tại $x + \mathrm{d}x$, pháp tuyến hướng ra là $+\hat{\mathbf{x}}$, và thông lượng là $+E_x(x + \mathrm{d}x)\,\mathrm{d}y\,\mathrm{d}z$. Trên mặt tại $x$, pháp tuyến hướng ra là $-\hat{\mathbf{x}}$, và thông lượng là $-E_x(x)\,\mathrm{d}y\,\mathrm{d}z$. Với $\mathrm{d}x$ nhỏ, tổng của hai thông lượng là
 $$ \bigl(E_x(x + \mathrm{d}x) - E_x(x)\bigr)\,\mathrm{d}y\,\mathrm{d}z = \frac{\partial E_x}{\partial x}\,\mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z . $$
 Các mặt vuông góc với $y$ và với $z$ cho $(\partial E_y/\partial y)\,\mathrm{d}V$ và $(\partial E_z/\partial z)\,\mathrm{d}V$, với $\mathrm{d}V = \mathrm{d}x\,\mathrm{d}y\,\mathrm{d}z$. Cộng ba cặp và chia cho $\mathrm{d}V$:
@@ -37,7 +37,7 @@ Trường cũng thay đổi một chút trên mỗi mặt. Điều này thêm c�
 :::
 
 ::: lean der:gau-div-cartesian
-Lean kiểm tra phép suy ra này cho một hình lập phương cạnh $h$ có một đỉnh tại điểm đó, khi $E_x$, $E_y$ và $E_z$ có đạo hàm theo trục của chính chúng tại đó. Nó lấy thông lượng qua mỗi cặp mặt bằng độ biến thiên của thành phần đó nhân với diện tích $h^2$. Sau đó nó chỉ ra rằng tổng ba thông lượng chia cho $h^3$ tiến tới @eq:gau-div-cartesian khi $h$ tiến tới $0$. Sự biến thiên của điện trường trên mỗi mặt không có trong Lean. Lean cũng kiểm tra @der:gau-differential. Với một họ các mặt kín nhỏ, cho thông lượng và điện tích bên trong, chia cho thể tích, tiến tới $\nabla\cdot\mathbf{E}$ và $\rho$. Nếu định luật Gauss đúng với mỗi mặt, Lean chỉ ra @eq:gau-differential. Bước ngược lại bằng định lí divergence không có trong Lean. Nó kiểm tra @der:gau-div-spherical với $r \ne 0$ khi $r^2E_r$ có đạo hàm: thông lượng ra khỏi lớp vỏ chia cho $4\pi r^2\,\mathrm{d}r$ tiến tới @eq:gau-div-spherical. Với $E_r = c/r^2$, Lean chỉ ra rằng $r^2E_r$ có đạo hàm bằng $0$. Trong toạ độ Descartes, với $r = \sqrt{x^2 + y^2 + z^2} > 0$, nó chỉ ra rằng $x/r^3$, $y/r^3$ và $z/r^3$ có đạo hàm theo trục của chính chúng là $(r^2 - 3x^2)/r^5$, $(r^2 - 3y^2)/r^5$ và $(r^2 - 3z^2)/r^5$, và tổng của chúng bằng $0$.
+Lean kiểm tra phép suy ra này cho một hình lập phương cạnh $h$ có một đỉnh tại điểm đó, khi $E_x$, $E_y$ và $E_z$ có đạo hàm theo trục của chính chúng tại đó. Nó lấy thông lượng qua mỗi cặp mặt bằng độ biến thiên của thành phần đó nhân với diện tích $h^2$. Sau đó nó chỉ ra rằng tổng ba thông lượng chia cho $h^3$ tiến tới @eq:gau-div-cartesian khi $h$ tiến tới $0$. Sự biến thiên của điện trường trên mỗi mặt không có trong Lean. Lean cũng kiểm tra @der:gau-differential. Với một họ các mặt kín nhỏ, cho thông lượng và điện tích bên trong, chia cho thể tích, tiến tới $\nabla\cdot\mathbf{E}$ và $\rho$. Nếu định luật Gauss đúng với mỗi mặt, Lean chỉ ra @eq:gau-differential. Bước ngược lại bằng định lí divergence không có trong Lean. Nó kiểm tra @der:gau-div-spherical với $r \ne 0$ khi $r^2E_r$ có đạo hàm: thông lượng ra khỏi lớp vỏ chia cho $4\pi r^2\,\mathrm{d}r$ tiến tới @eq:gau-div-spherical. Với $E_r = c/r^2$, Lean chỉ ra rằng $r^2E_r$ có đạo hàm bằng $0$. Trong tọa độ Descartes, với $r = \sqrt{x^2 + y^2 + z^2} > 0$, nó chỉ ra rằng $x/r^3$, $y/r^3$ và $z/r^3$ có đạo hàm theo trục của chính chúng là $(r^2 - 3x^2)/r^5$, $(r^2 - 3y^2)/r^5$ và $(r^2 - 3z^2)/r^5$, và tổng của chúng bằng $0$.
 :::
 
 ::: figure fig:gau-div-box {fig=e1-03-div-box width=0.85}
@@ -84,17 +84,17 @@ Lấy vỏ giữa hai mặt cầu bán kính $r$ và $r + \mathrm{d}r$. Thông l
 $$ \nabla\cdot\mathbf{E} = \frac{1}{r^2}\frac{\mathrm{d}}{\mathrm{d}r}\left(r^2 E_r\right) . $$ {#eq:gau-div-spherical}
 :::
 
-Dạng này chỉ đúng cho một trường hướng theo $\hat{\mathbf{r}}$ và chỉ phụ thuộc vào $r$. Dạng tổng quát trong toạ độ cầu có thêm các số hạng (math3:N2, Chương 15). Hai phép kiểm tra với các trường từ @sec:gau-symmetry:
+Dạng này chỉ đúng cho một trường hướng theo $\hat{\mathbf{r}}$ và chỉ phụ thuộc vào $r$. Dạng tổng quát trong tọa độ cầu có thêm các số hạng (math3:N2, Chương 15). Hai phép kiểm tra với các trường từ @sec:gau-symmetry:
 
 - Bên trong một quả cầu đều, $E_r = \rho r/(3\varepsilon_0)$. Khi đó $r^2 E_r = \rho r^3/(3\varepsilon_0)$, đạo hàm của nó là $\rho r^2/\varepsilon_0$, và @eq:gau-div-spherical cho $\rho/\varepsilon_0$, đúng như phải thế.
 - Bên ngoài một quả cầu bất kì có đối xứng cầu, $E_r = kQ/r^2$. Khi đó $r^2 E_r = kQ$ là một hằng số, và divergence bằng không. Ở đó không có điện tích.
 
 ::: example ex:gau-div-kr (Một trường tăng theo r)
-Trong một miền, điện trường là $\mathbf{E} = \gamma\,r\,\hat{\mathbf{r}}$ với $\gamma = \qty{2.0e5}{N/(C m)}$: nó hướng ra xa gốc toạ độ và tăng tỉ lệ với khoảng cách. Tìm divergence của nó và điện tích trên một đơn vị thể tích tạo ra nó.
+Trong một miền, điện trường là $\mathbf{E} = \gamma\,r\,\hat{\mathbf{r}}$ với $\gamma = \qty{2.0e5}{N/(C m)}$: nó hướng ra xa gốc tọa độ và tăng tỉ lệ với khoảng cách. Tìm divergence của nó và điện tích trên một đơn vị thể tích tạo ra nó.
 
 *Ước lượng.* Divergence bằng vài lần $\gamma$, nên $\rho$ vào khoảng $10^{-11} \times 6 \times 10^5 = 6 \times 10^{-6}$ tính bằng C/m³.
 
-*Lời giải.* Với @eq:gau-div-spherical, $r^2 E_r = \gamma r^3$, đạo hàm của nó là $3\gamma r^2$, và divergence là $3\gamma$. Trong toạ độ Descartes, trường là $\gamma\,(x, y, z)$, và @eq:gau-div-cartesian lại cho $\gamma + \gamma + \gamma = 3\gamma$. Theo @eq:gau-differential,
+*Lời giải.* Với @eq:gau-div-spherical, $r^2 E_r = \gamma r^3$, đạo hàm của nó là $3\gamma r^2$, và divergence là $3\gamma$. Trong tọa độ Descartes, trường là $\gamma\,(x, y, z)$, và @eq:gau-div-cartesian lại cho $\gamma + \gamma + \gamma = 3\gamma$. Theo @eq:gau-differential,
 $$ \rho = 3\varepsilon_0 \gamma = \qty{5.31e-6}{C/m^3} . $$
 
 *Kiểm tra.* Điện tích trên một đơn vị thể tích như nhau tại mọi điểm. Đây là điện trường bên trong một quả cầu đều của @sec:gau-symmetry, có độ lớn $\rho r/(3\varepsilon_0)$, nên $\gamma$ bằng $\rho/(3\varepsilon_0)$.
@@ -102,13 +102,13 @@ $$ \rho = 3\varepsilon_0 \gamma = \qty{5.31e-6}{C/m^3} . $$
 
 ## Điện tích điểm như một giới hạn
 
-Điện trường của một điện tích điểm, $\mathbf{E} = kq\,\hat{\mathbf{r}}/r^2$, có $r^2 E_r = kq$, nên divergence của nó bằng không tại mọi điểm trừ gốc toạ độ. @fig:gau-div-point (a) cho thấy điều này với một hộp nhỏ ở xa điện tích: các đường đi vào qua mặt gần đi ra qua mặt xa và các mặt bên, và thông lượng toàn phần bằng không. Nhưng một mặt cầu bao quanh điện tích có thông lượng $q/\varepsilon_0$, dù mặt cầu nhỏ đến đâu. Toàn bộ thông lượng đến từ một điểm.
+Điện trường của một điện tích điểm, $\mathbf{E} = kq\,\hat{\mathbf{r}}/r^2$, có $r^2 E_r = kq$, nên divergence của nó bằng không tại mọi điểm trừ gốc tọa độ. @fig:gau-div-point (a) cho thấy điều này với một hộp nhỏ ở xa điện tích: các đường đi vào qua mặt gần đi ra qua mặt xa và các mặt bên, và thông lượng toàn phần bằng không. Nhưng một mặt cầu bao quanh điện tích có thông lượng $q/\varepsilon_0$, dù mặt cầu nhỏ đến đâu. Toàn bộ thông lượng đến từ một điểm.
 
 ::: figure fig:gau-div-point {fig=e1-03-div-point width=1}
 (a) Một điện tích điểm $q$. Một hộp nhỏ ở xa điện tích có thông lượng toàn phần bằng không, nên divergence bằng không ở đó. Một mặt cầu nhỏ bao quanh điện tích (nét đứt) có thông lượng $q/\varepsilon_0$, dù nó nhỏ đến đâu. (b) Điện trường của một quả cầu đều có điện tích $q$ và bán kính $a$, theo $r$, với $a$ bằng 1, 0,7 và 0,5. Bên trong, điện trường tăng theo đường thẳng; bên ngoài, cả ba theo $kq/r^2$. Khi $a$ co lại, điện tích trên một đơn vị thể tích tăng, và điện trường bên ngoài không đổi.
 :::
 
-@fig:gau-div-point (b) cho thấy cách nghĩ về điều này. Trải điện tích $q$ đều trong một quả cầu nhỏ bán kính $a$. Điện tích trên một đơn vị thể tích là $3q/(4\pi a^3)$, và bên ngoài quả cầu, điện trường là điện trường của điện tích điểm. Khi $a$ co lại, điện trường bên ngoài giữ nguyên, và $\rho$ trở nên lớn hơn trong một quả cầu nhỏ hơn, còn tích phân của nó vẫn là $q$. Trong giới hạn, $\rho$ bằng không ở mọi nơi trừ gốc toạ độ, nơi nó không có giá trị hữu hạn. Các nhà vật lí viết một mật độ như thế bằng hàm delta Dirac, $\rho = q\,\delta^3(\mathbf{r})$, một giới hạn của các hàm mà tích phân trên mọi miền bao quanh gốc toạ độ bằng 1. Khi đó @eq:gau-differential cũng đúng cho các điện tích điểm. Chương 4 gặp lại cùng giới hạn này: năng lượng của một điện tích trên một mặt cầu tăng không giới hạn khi mặt cầu co lại (@est:pot-electron-radius).
+@fig:gau-div-point (b) cho thấy cách nghĩ về điều này. Trải điện tích $q$ đều trong một quả cầu nhỏ bán kính $a$. Điện tích trên một đơn vị thể tích là $3q/(4\pi a^3)$, và bên ngoài quả cầu, điện trường là điện trường của điện tích điểm. Khi $a$ co lại, điện trường bên ngoài giữ nguyên, và $\rho$ trở nên lớn hơn trong một quả cầu nhỏ hơn, còn tích phân của nó vẫn là $q$. Trong giới hạn, $\rho$ bằng không ở mọi nơi trừ gốc tọa độ, nơi nó không có giá trị hữu hạn. Các nhà vật lí viết một mật độ như thế bằng hàm delta Dirac, $\rho = q\,\delta^3(\mathbf{r})$, một giới hạn của các hàm mà tích phân trên mọi miền bao quanh gốc tọa độ bằng 1. Khi đó @eq:gau-differential cũng đúng cho các điện tích điểm. Chương 4 gặp lại cùng giới hạn này: năng lượng của một điện tích trên một mặt cầu tăng không giới hạn khi mặt cầu co lại (@est:pot-electron-radius).
 
 ::: check chk:gau-divergence
 1. Một điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}}$ với $\alpha = \qty{3.0}{N/(C m)}$. Tìm divergence của nó và điện tích trên một đơn vị thể tích.

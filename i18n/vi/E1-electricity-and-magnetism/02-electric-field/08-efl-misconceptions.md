@@ -17,7 +17,7 @@ Không có gì chuyển động dọc theo đường sức. Các đường sức
 :::
 
 ::: misconception mis:efl-needs-test-charge (Điện trường cần một điện tích thử mới tồn tại)
-Điện tích thử đo điện trường, như nhiệt kế đo nhiệt độ; nó không tạo ra điện trường (@sec:efl-field). Điện trường của một điện tích vẫn ở đó khi không có gì cảm nhận nó. Tin tức trong @fig:efl-news truyền qua không gian trống, và Chương 13 cho thấy nó mang theo năng lượng, như ánh sáng.
+Điện tích thử đo điện trường, như nhiệt kế đo nhiệt độ; nó không tạo ra điện trường (@sec:efl-field). Điện trường của một điện tích vẫn ở đó dù không có điện tích nào chịu tác dụng của nó. Tin tức trong @fig:efl-news truyền qua không gian trống, và Chương 13 cho thấy nó mang theo năng lượng, như ánh sáng.
 :::
 
 ::: misconception mis:efl-lines-cross (Hai đường sức có thể cắt nhau)

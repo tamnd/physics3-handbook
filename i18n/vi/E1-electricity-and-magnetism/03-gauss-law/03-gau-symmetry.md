@@ -143,7 +143,7 @@ $$ \sigma = \varepsilon_0 E = \qty{1.2e-9}{C/m^2} , $$
 khoảng $7 \times 10^9$ electron thừa trên mỗi mét vuông mặt đất.
 :::
 
-Nửa triệu culông nghe có vẻ lớn, nhưng nó trải trên toàn bộ Trái Đất, và điện trường nó tạo ra ở mặt đất nhỏ hơn nhiều so với điện trường $\qty{3e6}{N/C}$ mà tại đó không khí bị đánh thủng. Điện tích của không khí phía trên cân bằng với nó, nên Trái Đất và không khí cùng nhau trung hoà về điện. Điện trường giảm theo độ cao, và ở độ cao vài chục kilômét nó gần bằng không.
+Nửa triệu culông nghe có vẻ lớn, nhưng nó trải trên toàn bộ Trái Đất, và điện trường nó tạo ra ở mặt đất nhỏ hơn nhiều so với điện trường $\qty{3e6}{N/C}$ mà tại đó không khí bị đánh thủng. Điện tích của không khí phía trên cân bằng với nó, nên Trái Đất và không khí cùng nhau trung hòa về điện. Điện trường giảm theo độ cao, và ở độ cao vài chục kilômét nó gần bằng không.
 
 ## Khi tính đối xứng không còn
 

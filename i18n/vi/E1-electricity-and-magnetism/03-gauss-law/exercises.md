@@ -35,7 +35,7 @@ Một điện tích lệch tâm trong một vỏ cầu kim loại rỗng, và m�
 :::
 
 ::: exercise exr:gau-div-plane {level=1 kind=computation}
-Trong một miền, điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$, với $\alpha = \qty{3.0e3}{N/(C m)}$ và $\beta = \qty{-1.0e3}{N/(C m)}$, @fig:gau-exr-div-field. Tìm divergence của điện trường và điện tích trên một đơn vị thể tích. Tại gốc toạ độ điện trường bằng không. Ở đó có điện tích không?
+Trong một miền, điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$, với $\alpha = \qty{3.0e3}{N/(C m)}$ và $\beta = \qty{-1.0e3}{N/(C m)}$, @fig:gau-exr-div-field. Tìm divergence của điện trường và điện tích trên một đơn vị thể tích. Tại gốc tọa độ điện trường bằng không. Ở đó có điện tích không?
 :::
 
 ::: figure fig:gau-exr-div-field {fig=e1-03-exr-div-field width=0.5}
@@ -107,7 +107,7 @@ Một điện tích trên trục của một đĩa. Thông lượng qua đĩa b�
 :::
 
 ::: exercise exr:gau-div-point-cart {level=3 kind=derivation}
-(a) Chứng tỏ trong toạ độ Descartes rằng điện trường của một điện tích điểm ở gốc toạ độ, $\mathbf{E} = kq\,(x, y, z)/r^3$ với $r = \sqrt{x^2 + y^2 + z^2}$, có divergence bằng không tại mọi điểm trừ gốc toạ độ. (b) Thông lượng của điện trường này qua một mặt cầu quanh gốc toạ độ là $q/\varepsilon_0$, không phải không. Vì sao định lí divergence không cho không? (c) Tìm thông lượng qua một mặt kín không bao gốc toạ độ.
+(a) Chứng tỏ trong tọa độ Descartes rằng điện trường của một điện tích điểm ở gốc tọa độ, $\mathbf{E} = kq\,(x, y, z)/r^3$ với $r = \sqrt{x^2 + y^2 + z^2}$, có divergence bằng không tại mọi điểm trừ gốc tọa độ. (b) Thông lượng của điện trường này qua một mặt cầu quanh gốc tọa độ là $q/\varepsilon_0$, không phải không. Vì sao định lí divergence không cho không? (c) Tìm thông lượng qua một mặt kín không bao gốc tọa độ.
 :::
 
 ## Thảo luận
