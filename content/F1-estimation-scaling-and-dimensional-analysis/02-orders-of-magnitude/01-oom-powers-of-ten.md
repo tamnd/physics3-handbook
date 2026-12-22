@@ -2,7 +2,7 @@
 title: Powers of ten
 ---
 
-A number in [[scientific-notation]] is a coefficient between 1 and 10 times a power of ten: the radius of the Earth is $6.378 \times 10^{6}$ m, and the mass of an electron is $9.11 \times 10^{-31}$ kg. The power of ten gives the size, and the coefficient gives the digits. The notation also shows how many digits are known. $6.378 \times 10^{6}$ m claims four digits, and $6 \times 10^{6}$ m claims one.
+A number in scientific notation is a coefficient between 1 and 10 times a power of ten: the radius of the Earth is $6.378 \times 10^{6}$ m, and the mass of an electron is $9.11 \times 10^{-31}$ kg. The power of ten gives the size, and the coefficient gives the digits. The notation also shows how many digits are known. $6.378 \times 10^{6}$ m claims four digits, and $6 \times 10^{6}$ m claims one.
 
 ## The order of magnitude
 

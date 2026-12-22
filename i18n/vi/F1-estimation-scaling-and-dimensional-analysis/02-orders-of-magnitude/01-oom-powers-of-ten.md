@@ -1,12 +1,12 @@
 ---
 title: Lũy thừa của mười
 source: content/F1-estimation-scaling-and-dimensional-analysis/02-orders-of-magnitude/01-oom-powers-of-ten.md
-source_hash: "0e6f2d5b"
+source_hash: "5a53f3d8"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Một số viết bằng [[scientific-notation]] là một hệ số từ 1 đến dưới 10 nhân với một lũy thừa của mười. Bán kính Trái Đất là $6.378 \times 10^{6}$ m, và khối lượng của một electron là $9.11 \times 10^{-31}$ kg. Lũy thừa của mười cho độ lớn, và hệ số cho các chữ số. Kí hiệu này cũng cho thấy bao nhiêu chữ số đã biết. $6.378 \times 10^{6}$ m khẳng định bốn chữ số, còn $6 \times 10^{6}$ m khẳng định một chữ số.
+Một số viết bằng kí hiệu khoa học là một hệ số từ 1 đến dưới 10 nhân với một lũy thừa của mười. Bán kính Trái Đất là $6.378 \times 10^{6}$ m, và khối lượng của một electron là $9.11 \times 10^{-31}$ kg. Lũy thừa của mười cho độ lớn, và hệ số cho các chữ số. Kí hiệu này cũng cho thấy bao nhiêu chữ số đã biết. $6.378 \times 10^{6}$ m khẳng định bốn chữ số, còn $6 \times 10^{6}$ m khẳng định một chữ số.
 
 ## Bậc độ lớn
 
