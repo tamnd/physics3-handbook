@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/03-heat-radiation/exercises.md
-source_hash: "db70683e"
+source_hash: "90435f17"
 translator: agent
 reviewed_by: ""
 ---
 
-Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\sigma = \const{sigma}$, $b = \const{b}$ và $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. Số liệu của Rubens và Kurlbaum nằm trong `data/Q1/rubens-kurlbaum1901/`, phổ của Mặt Trời nằm trong `data/Q1/solar-am0/`, và phổ của FIRAS nằm trong `data/Q1/cobe-firas/`.
+Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\sigma = \const{sigma}$, $b = \const{b}$ và $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. Số liệu của Rubens và Kurlbaum nằm trong `data/Q1/rubens-kurlbaum1901/`, phổ của Mặt Trời nằm trong `data/Q1/solar-am0/`, phổ của FIRAS nằm trong `data/Q1/cobe-firas/`, kim cương của Weber nằm trong `data/Q1/weber1875-diamond/`, và bảng vonfram của Forsythe và Worthing nằm trong `data/Q1/forsythe-worthing1925/`.
 
 ## Vật đen và hốc
 
@@ -110,4 +110,32 @@ Dùng ba điểm của `cobe-firas/extract/firas-monopole.csv` tại $\qty{4.99}
 
 ::: exercise exr:bbr-firas-chi2 (Điều chi bình phương cho thấy và điều nó không cho thấy) {level=3 kind=data}
 (a) Dùng mô hình tuyến tính của @lab:bbr-firas-fit để chứng tỏ rằng gần cực tiểu $\chi^2(T) = \chi^2_\mathrm{min} + ((T - T_\mathrm{best})/\sigma_T)^2$. Kiểm tra điều đó tại $T = \qty{2.725}{K}$, với $T_\mathrm{best} - \qty{2.725}{K} = \qty{15.33}{\micro K}$, $\sigma_T = \qty{7.578}{\micro K}$, $\chi^2_\mathrm{min} = 45{,}10$ và $\chi^2(\qty{2.725}{K}) = 49{,}19$. (b) Nếu mọi $\sigma_i$ lớn gấp đôi, thì $T_\mathrm{best}$, $\sigma_T$ và $\chi^2_\mathrm{min}$ sẽ là bao nhiêu, và bạn sẽ kết luận gì từ $\chi^2$ này? (c) Lập lại các cường độ dưới dạng $B_\nu(\nu_i, \qty{2.725}{K})$ với $h$ và $k_\mathrm{B}$ ngày nay, cộng với các phần dư của tệp, và làm khớp chúng. So sánh $T$ và $\chi^2$ với bài thực hành, và giải thích vì sao $\chi^2$ không cho thấy độ dịch $\qty{15}{\micro K}$.
+:::
+
+## Lượng tử trong chất rắn
+
+::: exercise exr:bbr-einstein-limits (Hai giới hạn của nhiệt dung Einstein) {level=2 kind=derivation}
+(a) Từ dạng thứ hai của @eq:bbr-einstein, chứng tỏ rằng $C_V/3R \approx 1 - y^2/12$ khi $y = \Theta_\mathrm{E}/T$ nhỏ, và $C_V/3R \approx y^2e^{-y}$ khi $y$ lớn. (b) So sánh mỗi gần đúng với giá trị chính xác tại $y = 1$ và tại $y = 5$. (c) Tìm $T/\Theta_\mathrm{E}$ mà tại đó $C_V = 3R/2$.
+:::
+
+::: exercise exr:bbr-copper-theta (Nhiệt độ Einstein của đồng) {level=1 kind=computation}
+JANAF cho đồng $C_p = \qty{16.010}{J/(mol.K)}$ tại $\qty{100}{K}$ [@chase1998]. (a) Tìm nhiệt độ Einstein mà với nó @eq:bbr-einstein đi qua điểm này, với $3R = \qty{24.943}{J/(mol.K)}$. (b) Dùng nó để dự đoán nhiệt dung tại $\qty{200}{K}$ và $\qty{300}{K}$, và so sánh với các giá trị của JANAF, $\qty{22.631}{J/(mol.K)}$ và $\qty{24.462}{J/(mol.K)}$.
+:::
+
+::: exercise exr:bbr-einstein-weber (Một nhiệt độ Einstein bình phương tối thiểu) {level=3 kind=data}
+Dùng mười hai điểm của `weber1875-diamond/extract/diamond.csv`, $T$ và $C$ theo J/(mol K). (a) Tìm $\Theta_\mathrm{E}$ làm cho tổng $S(\Theta_\mathrm{E}) = \sum_i (C_i - C_V(T_i))^2$ nhỏ nhất, và căn quân phương của phần dư. (b) Làm lại phép khớp mà không có điểm tại $\qty{879.7}{K}$. (c) Tìm độ bất định chuẩn hình thức của $\Theta_\mathrm{E}$ từ mô hình tuyến tính của phép khớp. Vì sao sự thay đổi của $\Theta_\mathrm{E}$ trong (b), và hiệu so với giá trị một điểm của @ex:bbr-diamond-theta, là một thước đo độ bất định tốt hơn?
+:::
+
+## Thực hành: nhiệt độ của dây tóc một bóng đèn pin
+
+::: exercise exr:bbr-filament-slope (Hệ số góc của công suất) {level=2 kind=data}
+(a) Làm khớp một đường thẳng với $\ln P$ theo $\ln T$ cho sáu mức của bản ghi mẫu của @lab:bbr-filament, và cho hệ số góc cùng sai số chuẩn của nó. (b) Làm khớp $\ln W'$ theo $\ln T$ cho tám hàng của bảng Forsythe và Worthing từ $\qty{1500}{K}$ đến $\qty{2200}{K}$ (`forsythe-worthing1925/extract/tungsten.csv`). Vì sao hệ số góc này gần 5? (c) Làm $R_{295}$ lớn hơn 1 phần trăm, tìm lại sáu nhiệt độ, và làm khớp lại. Giải thích vì sao hệ số góc không thay đổi.
+:::
+
+::: exercise exr:bbr-filament-size (Kích thước của một dây tóc từ hai số đọc) {level=2 kind=computation}
+Tại $\qty{2200}{K}$ một dây tóc có điện trở $R_\mathrm{f} = 8{,}34\ \Omega$ và phát ra $\qty{0.750}{W}$ dưới dạng bức xạ. Bảng của Forsythe và Worthing cho $R' = 84{,}40 \times 10^{-6}\ \Omega$ và $W' = \qty{119.5}{W}$ tại $\qty{2200}{K}$ đối với một dây dài $\qty{1}{cm}$ và dày $\qty{1}{cm}$. (a) Tìm đường kính $d$ và chiều dài $L$ của dây tóc. (b) Các dây dẫn lấy thêm 3 phần trăm công suất điện. Tìm dòng điện và hiệu điện thế tại $\qty{2200}{K}$, và so sánh với định mức của bóng đèn, $\qty{2.5}{V}$ và $\qty{0.3}{A}$.
+:::
+
+::: exercise exr:bbr-spectrum-ratio (Một nhiệt độ từ hai màu) {level=2 kind=computation}
+Một hoả kế hai màu chỉ dùng hai bước sóng. Lấy các số đọc của bản ghi mẫu của @lab:bbr-filament tại $\qty{450}{nm}$ và $\qty{650}{nm}$ cho các mức 4 và 6: $N_6/N_4 = 118/65$ và $970/983$. (a) Với $T_6 = \qty{2231.5}{K}$, tìm $T_4$ từ @eq:bbr-filament-spectra. (b) Những điều kiện nào phải thỏa mãn để kết quả đúng, và tính chất nào của camera bạn không cần biết?
 :::

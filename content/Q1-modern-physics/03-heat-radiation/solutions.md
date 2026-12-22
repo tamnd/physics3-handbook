@@ -40,6 +40,12 @@ title: Solutions
 3. Stretching the wavelengths and growing the volume turn a Planck spectrum at $T$ into a Planck spectrum at $T/s$ (@ex:bbr-redshift-shape). A lamp sends out its emissivity times the Planck spectrum, and the emissivity is a property of the material at each wavelength. The stretched spectrum carries the emissivity to other wavelengths, so it is not the spectrum of the same lamp at any temperature.
 :::
 
+::: answer chk:bbr-solids
+1. When $k_\mathrm{B}T$ is large against the step $h\nu_\mathrm{E}$, many levels of each oscillator are filled, and its mean energy goes to $k_\mathrm{B}T$, as equipartition says. Then $U \to 3RT$ and $C_V \to 3R$. The value of $\Theta_\mathrm{E}$ only sets the temperature at which this happens.
+2. Diamond. Its $\Theta_\mathrm{E} = \qty{1296}{K}$ puts room temperature at $T/\Theta_\mathrm{E} = 0.23$, where $C_V = 0.25 \times 3R$. Lead, with $\Theta_\mathrm{E} = \qty{50}{K}$, is at $T/\Theta_\mathrm{E} = 6$ and near $3R$. Stiff bonds and light atoms give diamond a large step $h\nu_\mathrm{E}$.
+3. The formal uncertainty assumes that the residuals are random scatter about a correct curve. A pattern shows that the curve has the wrong shape, so the residuals are not independent, and the value of $\Theta_\mathrm{E}$ depends on which points you use: $\qty{1296}{K}$ from all twelve, $\qty{1302}{K}$ without one, and $\qty{1317}{K}$ from one.
+:::
+
 ## Problems
 
 ::: answer exr:bbr-metal-cavity
@@ -240,4 +246,56 @@ With $g(x) = 5(1 - e^{-x})$, the steps are 4.966310, 4.965156, 4.965116, 4.96511
 
 ::: solution exr:bbr-firas-chi2
 (a) With the linear model, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Its minimum is at $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, which is @eq:bbr-fit-t, and completing the square gives $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. The last sum is $1/\sigma_T^2$. At $\qty{2.725}{K}$, $(15.33/7.578)^2 = 4.09$, the same as $49.19 - 45.10$. This is the rule of @fig:bbr-firas-fit: $\chi^2$ grows by 1 at one $\sigma_T$ from the minimum. (b) Doubling every $\sigma_i$ multiplies every weight by $1/4$. The best $T$ is a ratio of two weighted sums and stays the same. $\sigma_T$ doubles to $\qty{15.16}{\micro K}$, and $\chi^2_\mathrm{min}$ becomes $45.10/4 = 11.3$. For 42 degrees of freedom, a $\chi^2$ near 11 says that the points scatter much less than their uncertainties, which are then too large. (c) The fit gives $T = \qty{2.7250003}{K}$ and $\chi^2 = 45.02$. The change of $c_2$ changes every model value as a change of $T$ by $\qty{15}{\micro K}$ does, so the fit takes the change into $T$, and the residuals stay almost the same. An error that acts as a shift of the parameter of the fit does not show in $\chi^2$. Only a comparison with an independent scale, here today's constants, finds it.
+:::
+
+::: answer exr:bbr-einstein-limits
+(b) At $y = 1$: exact 0.9207, approximation 0.9167. At $y = 5$: exact 0.1707, approximation 0.1684. (c) $y = 2.983$, so $T/\Theta_\mathrm{E} = 0.3352$.
+:::
+
+::: solution exr:bbr-einstein-limits
+(a) For small $u = y/2$, $\sinh u = u(1 + u^2/6 + \ldots)$, so $(u/\sinh u)^2 = (1 + u^2/6)^{-2} \approx 1 - u^2/3 = 1 - y^2/12$. For large $y$, $e^{y} - 1 \approx e^{y}$, and the first form gives $y^2e^{y}/e^{2y} = y^2e^{-y}$. (b) At $y = 1$ the exact value is $e/(e - 1)^2 = 0.9207$ and $1 - 1/12 = 0.9167$. At $y = 5$ the exact value is $25e^{5}/(e^{5} - 1)^2 = 0.1707$ and $25e^{-5} = 0.1684$, 1.3 percent low. (c) Solve $y^2e^{y}/(e^{y} - 1)^2 = 0.5$: $g(2.9) = 0.5182$ and $g(3.0) = 0.4963$ bracket the root, and Newton's method gives $y = 2.983$. So $C_V = 3R/2$ at $T = \Theta_\mathrm{E}/2.983 = 0.3352\,\Theta_\mathrm{E}$.
+:::
+
+::: answer exr:bbr-copper-theta
+(a) $\Theta_\mathrm{E} = \qty{235.7}{K}$. (b) $\qty{22.25}{J/(mol.K)}$ and $\qty{23.70}{J/(mol.K)}$, 1.7 percent and 3.1 percent below JANAF.
+:::
+
+::: solution exr:bbr-copper-theta
+(a) $C/3R = 16.010/24.943 = 0.6419$. With $g(y) = y^2e^{y}/(e^{y} - 1)^2$, $g(2.3) = 0.6552$ and $g(2.4) = 0.6320$. A straight line between them gives $y = 2.3574$, and Newton's method keeps it to four digits. So $\Theta_\mathrm{E} = 2.3574 \times \qty{100}{K} = \qty{235.7}{K}$. (b) At $\qty{200}{K}$, $y = 1.1787$ and $C_V = \qty{22.25}{J/(mol.K)}$; at $\qty{300}{K}$, $y = 0.7858$ and $C_V = \qty{23.70}{J/(mol.K)}$. JANAF gives $C_p$, which is larger than $C_V$ by a few percent for a metal near room temperature, and the one frequency of the model is not exact (@sec:bbr-solids).
+:::
+
+::: answer exr:bbr-einstein-weber
+(a) $\Theta_\mathrm{E} = \qty{1296}{K}$, root-mean-square residual $\qty{0.50}{J/(mol.K)}$. (b) $\qty{1302}{K}$. (c) $\qty{15}{K}$.
+:::
+
+::: hint exr:bbr-einstein-weber
+(a) Compute $S$ on a grid of $\Theta_\mathrm{E}$: $S(\qty{1250}{K}) = 5.70$, $S(\qty{1296}{K}) = 2.95$ and $S(\qty{1350}{K}) = 6.40$, in $(\mathrm{J/(mol\,K)})^2$. Then refine near the minimum. (c) With $J_i = \partial C_V(T_i)/\partial\Theta_\mathrm{E}$ and $s^2 = S_\mathrm{min}/(12 - 1)$, the standard uncertainty is $s/\sqrt{\sum J_i^2}$.
+:::
+
+::: solution exr:bbr-einstein-weber
+(a) The minimum of $S$ is at $\Theta_\mathrm{E} = \qty{1296.0}{K}$, with $S_\mathrm{min} = 2.953\ (\mathrm{J/(mol\,K)})^2$. The root-mean-square residual is $\sqrt{2.953/12} = \qty{0.50}{J/(mol.K)}$. (b) Without the point at $\qty{879.7}{K}$ the minimum moves to $\qty{1301.9}{K}$. (c) The fit has $12 - 1 = 11$ degrees of freedom, so $s = \sqrt{2.953/11} = \qty{0.518}{J/(mol.K)}$. The derivatives $J_i$, computed with a small step in $\Theta_\mathrm{E}$, give $s/\sqrt{\sum J_i^2} = \qty{14.7}{K}$. This number assumes that the residuals scatter at random about a correct curve. The residuals of @fig:bbr-einstein-solid have a pattern, so the model has the wrong shape, and the result depends on which points you use. The spread of the values, $\qty{1296}{K}$, $\qty{1302}{K}$ and $\qty{1317}{K}$ from one point, shows how far the model fixes $\Theta_\mathrm{E}$.
+:::
+
+::: answer exr:bbr-filament-slope
+(a) $4.784 \pm 0.019$. (b) $4.987$. (c) The slope changes by less than 0.001.
+:::
+
+::: solution exr:bbr-filament-slope
+(a) With $x = \ln(T/\mathrm{K})$ and $y = \ln(P/\mathrm{W})$, the least-squares line has the slope $4.784$, and the residuals give the standard error 0.019. (b) The fit of $\ln W'$ gives the slope 4.987. The radiation goes as $\varepsilon(T)T^4$, and the emissivity of tungsten grows almost in proportion to $T$, from 0.195 at $\qty{1500}{K}$ to 0.286 at $\qty{2200}{K}$, so the power goes almost as $T^5$. The slope of the lamp is smaller because the leads take a larger part of the power at low temperature. (c) With $R_{295}$ 1 percent larger, every ratio $R_\mathrm{f}/R_{295}$ is 1 percent smaller, and the six temperatures become 1483.2, 1647.6, 1746.6, 1955.8, 2128.5 and $\qty{2213.0}{K}$, each about 0.8 percent lower. A change of all $T$ by nearly the same factor adds nearly the same constant to every $\ln T$. It moves the line but does not change its slope: the fit gives 4.7837 in place of 4.7838.
+:::
+
+::: answer exr:bbr-filament-size
+(a) $d = \qty{39.9}{\micro m}$, $L = \qty{1.573}{cm}$. (b) $I = \qty{0.304}{A}$ and $V_\mathrm{b} = \qty{2.54}{V}$, close to the rating.
+:::
+
+::: solution exr:bbr-filament-size
+(a) In centimetres, $R_\mathrm{f} = R'L/d^2$ and $W = W'Ld$. Divide the second by the first: $d^3 = (W/W')(R'/R_\mathrm{f}) = (0.750/119.5)(84.40 \times 10^{-6}/8.34) = 6.351 \times 10^{-8}\ \mathrm{cm^3}$, so $d = 3.990 \times 10^{-3}\ \mathrm{cm} = \qty{39.9}{\micro m}$. Then $L = W/(W'd) = 0.750/(119.5 \times 3.990 \times 10^{-3}) = \qty{1.573}{cm}$. (b) The electric power is $P = 0.750/0.97 = \qty{0.7732}{W}$. With $P = I^2R_\mathrm{f}$, $I = \sqrt{0.7732/8.34} = \qty{0.304}{A}$, and $V_\mathrm{b} = IR_\mathrm{f} = \qty{2.54}{V}$. The filament of the model runs near $\qty{2200}{K}$ at its rating.
+:::
+
+::: answer exr:bbr-spectrum-ratio
+(a) $T_4 = \qty{1960}{K}$. (b) The response of the camera.
+:::
+
+::: solution exr:bbr-spectrum-ratio
+(a) $\ln(118/65) = 0.5963$ and $\ln(970/983) = -0.0133$. With $1/\lambda = 2.2222$ and $\qty{1.5385}{\micro m^-1}$, the slope is $(0.5963 + 0.0133)/(2.2222 - 1.5385) = \qty{0.8916}{\micro m}$. Then $1/T_4 = 1/2231.5 + 0.8916/14388$, and $T_4 = \qty{1960}{K}$, near the $\qty{1963}{K}$ of the fit to five wavelengths. (b) Wien's law must hold, $c_2/(\lambda T)$ large, which is true here to 1 part in $10^4$. The emissivity at each wavelength must change between the two temperatures by the same factor, or its change must be known. The phone must not move between the photos, so that each wavelength falls on the same pixels. The response of the camera at each wavelength cancels in the ratio of two readings at the same wavelength, and so does the exposure in the term that does not depend on $\lambda$.
 :::
