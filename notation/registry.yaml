@@ -2515,6 +2515,11 @@ symbols:
     macro: 'F_\text{net}'
     meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
     volume: S14
+  # S14 Motion and Newton's Laws, chapter 7
+  - latex: '\propto'
+    macro: '\propto'
+    meaning: is proportional to
+    volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
     macro: 'J'
