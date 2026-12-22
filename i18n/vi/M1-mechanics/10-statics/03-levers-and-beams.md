@@ -109,7 +109,7 @@ Hai thanh kèo của một mái nhà gặp nhau ở đỉnh, mỗi thanh hợp v
 
 *Lời giải.* Do đối xứng, mỗi bức tường đẩy lên với lực $\qty{1.0}{kN}$. Tại nút đỉnh có ba lực tác dụng: tải hướng xuống, và lực đẩy của mỗi thanh kèo dọc theo thanh đó. Mỗi thanh kèo đẩy lên dọc theo chiều dài của nó với lực $F_C$, hợp với phương ngang góc $30^\circ$. Các phần nằm ngang triệt tiêu nhau, còn các phần thẳng đứng đỡ tải: $2F_C\sin 30^\circ - \qty{2.0}{kN} = 0$, nên $F_C = \qty{2.0}{kN}/(2\sin 30^\circ) = \qty{2.0}{kN}$, một lực nén. Tại một góc dưới, thanh kèo đẩy xuống và ra ngoài dọc theo chiều dài của nó với lực $F_C$, bức tường đẩy lên với lực $\qty{1.0}{kN}$, và thanh giằng kéo vào trong với lực căng $F_T$. Các lực nằm ngang cho $F_T = F_C\cos 30^\circ = \qty{2.0}{kN} \times \cos 30^\circ = \qty{1.73}{kN}$, và các lực thẳng đứng cho $F_C\sin 30^\circ = \qty{1.0}{kN}$, phù hợp với lực của bức tường.
 
-*Kiểm tra.* Một mái thỏai hơn cần các lực lớn hơn: với $\sin\theta$ ở mẫu số, $F_C = \qty{1.0}{kN}/\sin\theta$ tăng không giới hạn khi góc $\theta$ tiến tới không. Thanh giằng giữ cho chân các thanh kèo không choãi ra và không đẩy hai bức tường ra xa nhau.
+*Kiểm tra.* Một mái thoải hơn cần các lực lớn hơn: với $\sin\theta$ ở mẫu số, $F_C = \qty{1.0}{kN}/\sin\theta$ tăng không giới hạn khi góc $\theta$ tiến tới không. Thanh giằng giữ cho chân các thanh kèo không choãi ra và không đẩy hai bức tường ra xa nhau.
 :::
 
 ::: figure fig:truss {fig=m1-10-truss width=1}
