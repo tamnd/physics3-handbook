@@ -1,7 +1,7 @@
 ---
 title: Định luật Bragg
 source: content/Q1-modern-physics/05-compton-effect/02-xry-bragg.md
-source_hash: "c826b48c"
+source_hash: "1818ab98"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Nhưng hình của Laue khó đọc. Tinh thể có nhiều hướng mạng, cò
 
 ## Phản xạ trên các mặt phẳng
 
-Vì sao một mặt phẳng nguyên tử lại hoạt động như gương? Hãy coi tinh thể là một chồng mặt phẳng nguyên tử song song, cách nhau một khoảng $d$, @fig:xry-bragg-planes. Một chùm tia X song song có bước sóng $\lambda$ chiếu tới các mặt phẳng dưới góc trượt $\theta$. Đó là góc giữa tia và mặt phẳng. Mỗi nguyên tử tán xạ một phần nhỏ của sóng ra mọi hướng. Giờ hãy nhìn theo hướng phản xạ gương. Theo hướng đó, quãng đường đi vào và đi ra là như nhau với mọi nguyên tử trên mặt phẳng. Nên sóng từ tất cả các nguyên tử này tới nơi cùng pha, và mỗi mặt phẳng đóng vai một gương yếu.
+Sóng do các nguyên tử tán xạ cho thấy vì sao một mặt phẳng nguyên tử hoạt động được như gương. Hãy coi tinh thể là một chồng mặt phẳng nguyên tử song song, cách nhau một khoảng $d$, @fig:xry-bragg-planes. Một chùm tia X song song có bước sóng $\lambda$ chiếu tới các mặt phẳng dưới góc trượt $\theta$. Đó là góc giữa tia và mặt phẳng. Mỗi nguyên tử tán xạ một phần nhỏ của sóng ra mọi hướng. Giờ hãy nhìn theo hướng phản xạ gương. Theo hướng đó, quãng đường đi vào và đi ra là như nhau với mọi nguyên tử trên mặt phẳng. Nên sóng từ tất cả các nguyên tử này tới nơi cùng pha, và mỗi mặt phẳng đóng vai một gương yếu.
 
 Một gương yếu thì chưa đủ, vì chùm tia gặp hàng nghìn mặt phẳng. Các phản xạ của chúng không đi cùng quãng đường. Tia phản xạ trên mặt phẳng thứ hai đi xa hơn tia phản xạ trên mặt phẳng thứ nhất. Trên @fig:xry-bragg-planes, phần đường đi thêm là hai đoạn ngắn ở hai bên nguyên tử phía dưới. Mỗi đoạn dài $d\sin\theta$, nên hiệu đường đi là $2d\sin\theta$. Sóng từ mọi mặt phẳng cộng lại khi hiệu này bằng một số nguyên lần bước sóng.
 
@@ -44,7 +44,7 @@ Chứng minh chính là phần hình học của @fig:xry-bragg-planes. Các đ�
 Các góc trong phản xạ Bragg. Góc trượt $\theta$ đo từ mặt phẳng, và chùm phản xạ lệch $2\theta$ so với hướng chùm tới. Góc đo từ pháp tuyến, dùng cho gương trong quang học, là $90° - \theta$.
 :::
 
-Vì sao phản xạ lại sắc nét? Nếu chỉ có hai mặt phẳng, cường độ phản xạ sẽ thay đổi chậm theo góc, như với hai khe. Nhưng trên đường đi của chùm tia, tinh thể có hàng nghìn mặt phẳng. Cũng như cách tử có nhiều vạch (@eq:cri-grating), sóng từ chúng chỉ cộng lại khi điều kiện được thoả gần như chính xác. Chỉ cần đổi góc một chút, sóng từ hai mặt phẳng nằm xa nhau trong chồng đã lệch nhau nửa bước sóng. Chúng triệt tiêu nhau từng cặp. Nên tinh thể chỉ phản xạ ở các góc của @eq:xry-bragg và gần như không phản xạ ở góc nào khác. Gương phản xạ ánh sáng nhìn thấy ở mọi góc. Tinh thể phản xạ một bước sóng tia X chỉ ở vài góc.
+Phản xạ sắc nét là nhờ số mặt phẳng rất lớn. Nếu chỉ có hai mặt phẳng, cường độ phản xạ sẽ thay đổi chậm theo góc, như với hai khe. Nhưng trên đường đi của chùm tia, tinh thể có hàng nghìn mặt phẳng. Cũng như cách tử có nhiều vạch (@eq:cri-grating), sóng từ chúng chỉ cộng lại khi điều kiện được thoả gần như chính xác. Chỉ cần đổi góc một chút, sóng từ hai mặt phẳng nằm xa nhau trong chồng đã lệch nhau nửa bước sóng. Chúng triệt tiêu nhau từng cặp. Nên tinh thể chỉ phản xạ ở các góc của @eq:xry-bragg và gần như không phản xạ ở góc nào khác. Gương phản xạ ánh sáng nhìn thấy ở mọi góc. Tinh thể phản xạ một bước sóng tia X chỉ ở vài góc.
 
 Vậy sao tinh thể không phản xạ ánh sáng nhìn thấy theo cách này? Giới hạn $n\lambda \leq 2d$ không cho phép. Với $d = \qty{0.28}{nm}$ và $\lambda = \qty{500}{nm}$, bậc thứ nhất sẽ cần $\sin\theta = 900$. Tinh thể là cách tử đối với tia X, và không là cách tử với bất kì bước sóng nào dài hơn $2d$.
 

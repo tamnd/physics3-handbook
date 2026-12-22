@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.68pt" height="119.39pt" viewBox="0 0 258.68 119.39">
 <!-- figure q1-05-levels from figs/Q1/q1-05-levels.py, function levels; fig:xry-levels -->
-<metadata id="m3-figure">{"name": "q1-05-levels", "source": "figs/Q1/q1-05-levels.py", "function": "levels", "labels": ["fig:xry-levels"], "sha256": "43d4a2c346e44fe532c73a6c93f609478a8bad54497088fed7cfd549a2b9bbc9", "alt": "An energy diagram with horizontal lines. The top line, labelled free electron 0, is at zero. Below it are short lines labelled M and L, and far below a line labelled K at minus 20.0 keV. An arrow labelled K edge 20.0 keV goes up from K to zero. Two downward arrows end on K: a short one from L labelled K alpha 17.4 keV and a longer one from M labelled K beta 19.6 keV. A short downward arrow from M to L is labelled L alpha."}</metadata>
+<metadata id="m3-figure">{"name": "q1-05-levels", "source": "figs/Q1/q1-05-levels.py", "function": "levels", "labels": ["fig:xry-levels"], "sha256": "417eedc508db8b9eceba289796b1e5a9a50de47cc173343f385150a51340fe83", "alt": "An energy diagram with horizontal lines. The top line, labelled free electron 0, is at zero. Below it are short lines labelled M and L, and far below a line labelled K at minus 20.0 keV. An arrow labelled K edge 20.0 keV goes up from K to zero. Two downward arrows end on K: a short one from L labelled K alpha 17.4 keV and a longer one from M labelled K beta 19.6 keV. A short downward arrow from M to L is labelled L alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: "Tia X: cách tạo ra chúng và phổ của chúng"
 source: content/Q1-modern-physics/05-compton-effect/01-xry-xrays.md
-source_hash: "77cdd6eb"
+source_hash: "3f9dfee3"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,13 +34,13 @@ Vì sao electron bị dừng lại lại phát ra tia X? Khi electron nhanh bay 
 Bức xạ hãm, sơ đồ. Lực điện của hạt nhân bẻ cong đường đi của electron và làm nó chậm lại, và electron phát ra một photon. Photon mang đi phần động năng mà electron mất.
 :::
 
-Phổ liên tục này có dạng thế nào? Năm 1923, Kramers tìm ra một mô hình đơn giản cho bia dày, trong đó mỗi electron dừng hẳn trong kim loại [@kramers1923]. Trong mô hình của ông, cường độ trên một đơn vị tần số giảm tuyến tính từ tần số không đến một điểm cuối. Tính trên một đơn vị bước sóng, cũng phổ ấy có dạng
+Năm 1923, Kramers tìm ra một mô hình đơn giản cho dạng của phổ liên tục này với bia dày, trong đó mỗi electron dừng hẳn trong kim loại [@kramers1923]. Trong mô hình của ông, cường độ trên một đơn vị tần số giảm tuyến tính từ tần số không đến một điểm cuối. Tính trên một đơn vị bước sóng, cũng phổ ấy có dạng
 
 $$
 I_\lambda \propto Z\left(\frac{1}{\lambda_\mathrm{min}} - \frac{1}{\lambda}\right)\frac{1}{\lambda^2}, \qquad \lambda > \lambda_\mathrm{min},
 $$ {#eq:xry-kramers}
 
-trong đó $Z$ là số hiệu nguyên tử của bia, còn $\lambda_\mathrm{min}$ là bước sóng ngắn nhất, sẽ giải thích ở phần sau. Thừa số $1/\lambda^2$ xuất hiện khi đổi biến từ tần số sang bước sóng, giống như với định luật Planck ở Chương 3. Đỉnh nằm ở đâu? Đạo hàm của @eq:xry-kramers bằng không khi $\lambda = \frac{3}{2}\lambda_\mathrm{min}$. Vậy phổ liên tục đạt đỉnh ở bước sóng bằng một lần rưỡi bước sóng ngắn nhất. Mô hình này tả tia X sinh ra bên trong bia. Trước khi ra ngoài, bia và cửa sổ hấp thụ các bước sóng dài nhất. Nên phổ thực cũng giảm về không ở phía bước sóng dài, và đỉnh dịch về phía bước sóng ngắn hơn.
+trong đó $Z$ là số hiệu nguyên tử của bia, còn $\lambda_\mathrm{min}$ là bước sóng ngắn nhất, sẽ giải thích ở phần sau. Thừa số $1/\lambda^2$ xuất hiện khi đổi biến từ tần số sang bước sóng, giống như với định luật Planck ở Chương 3. Muốn tìm đỉnh, ta cho đạo hàm của @eq:xry-kramers bằng không. Đạo hàm bằng không khi $\lambda = \frac{3}{2}\lambda_\mathrm{min}$. Vậy phổ liên tục đạt đỉnh ở bước sóng bằng một lần rưỡi bước sóng ngắn nhất. Mô hình này tả tia X sinh ra bên trong bia. Trước khi ra ngoài, bia và cửa sổ hấp thụ các bước sóng dài nhất. Nên phổ thực cũng giảm về không ở phía bước sóng dài, và đỉnh dịch về phía bước sóng ngắn hơn.
 
 ## Bước sóng ngắn nhất
 
@@ -78,7 +78,7 @@ William Duane và Franklin Hunt ở Harvard cho một ống Coolidge bia vonfram
 Bảng số liệu trích từ bài của họ nằm trong tập dữ liệu `data/Q1/duane-hunt1915`.
 :::
 
-Định luật có đúng không? Tích $V_0\lambda_0$ như nhau trong phạm vi 1 phần trăm ở cả sáu điểm, đúng như @eq:xry-lmin nói. Nên mỗi điểm cho một giá trị $h = eV_0\lambda_0/c$, @fig:xry-duane-hunt. Dùng giá trị chính xác của $e$ ngày nay, sáu giá trị có trung bình $h = \qty{6.522e-34}{J.s}$. Độ lệch chuẩn của chúng là $\qty{0.035e-34}{J.s}$, nên sai số chuẩn của trung bình là $\qty{0.014e-34}{J.s}$. Nhưng giá trị chính xác là $\qty{6.626e-34}{J.s}$, cao hơn 1,6 phần trăm. Tức là lệch bảy lần sai số chuẩn. Độ tản mạn của sáu điểm không giải thích được chênh lệch này, nên đây là sai số hệ thống, như nhau ở cả sáu điểm. Có hai nguyên nhân khả dĩ. Sai $0{,}04°$ trên thang góc, cỡ đúng phần hiệu chỉnh khe của họ, làm $\sin\theta$ ở $3°$ thay đổi 1,4 phần trăm. Và vôn kế có thể bị chuẩn sai cỡ một phần trăm. Chính Duane và Hunt dùng $e = 4{,}71 \times 10^{-10}$ đơn vị tĩnh điện, thấp hơn giá trị ngày nay 2 phần trăm. Với giá trị đó họ tìm được $h = 6{,}39 \times 10^{-27}$ erg s. Con số này gần với giá trị của Planck thời ấy, $6{,}41 \times 10^{-27}$ erg s.
+Định luật đúng: tích $V_0\lambda_0$ như nhau trong phạm vi 1 phần trăm ở cả sáu điểm, đúng như @eq:xry-lmin nói. Nên mỗi điểm cho một giá trị $h = eV_0\lambda_0/c$, @fig:xry-duane-hunt. Dùng giá trị chính xác của $e$ ngày nay, sáu giá trị có trung bình $h = \qty{6.522e-34}{J.s}$. Độ lệch chuẩn của chúng là $\qty{0.035e-34}{J.s}$, nên sai số chuẩn của trung bình là $\qty{0.014e-34}{J.s}$. Nhưng giá trị chính xác là $\qty{6.626e-34}{J.s}$, cao hơn 1,6 phần trăm. Tức là lệch bảy lần sai số chuẩn. Độ tản mạn của sáu điểm không giải thích được chênh lệch này, nên đây là sai số hệ thống, như nhau ở cả sáu điểm. Có hai nguyên nhân khả dĩ. Sai $0{,}04°$ trên thang góc, cỡ đúng phần hiệu chỉnh khe của họ, làm $\sin\theta$ ở $3°$ thay đổi 1,4 phần trăm. Và vôn kế có thể bị chuẩn sai cỡ một phần trăm. Chính Duane và Hunt dùng $e = 4{,}71 \times 10^{-10}$ đơn vị tĩnh điện, thấp hơn giá trị ngày nay 2 phần trăm. Với giá trị đó họ tìm được $h = 6{,}39 \times 10^{-27}$ erg s. Con số này gần với giá trị của Planck thời ấy, $6{,}41 \times 10^{-27}$ erg s.
 
 ::: figure fig:xry-duane-hunt {fig=q1-05-duane-hunt width=1}
 Sáu điểm của Duane và Hunt (1915): bước sóng ngắn nhất theo nghịch đảo hiệu điện thế. Các góc đã gồm phần hiệu chỉnh 2,5 phút góc. Đường liền có hệ số góc bằng trung bình của $V_0\lambda_0$ ở sáu điểm. Đường đứt là $\lambda_\mathrm{min} = hc/(eV)$ với các hằng số chính xác.
