@@ -7,6 +7,11 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - F3 chapter 14, "Fourier series", part 1 (en, vi): the opening and six sections on periodic signals and their harmonics, the coefficients by orthogonality with even and odd signals and the complex form, the square, triangle and sawtooth waves and how fast their series converge, the Gibbs overshoot of about 9 percent of a jump and a smooth filter, Parseval's identity and the decibel scale, and the seasonal cycle of `mauna-loa-co2` from 2015 to 2024 in two harmonics (85.3 and 9.2 percent of the variance) with its residuals, with 6 worked examples, 7 checks, 15 exercises with their solutions and 22 figures. It homes `harmonic-amplitude`, `square-wave-series`, `gibbs-overshoot` and `harmonic-power`, and adds the monthly means of `mauna-loa-co2` and their Vietnamese terms and symbols. Part of #58.
+- A1 chapter 4, its four moving figures (en, vi): `tel-lamp` on fig:tel-spheres (a lamp of a given power and a card at two distances, the light of one cone spread over $r^2$ times the area, the flux and the ratio of the fluxes), `tel-magnitudes` on fig:tel-magnitude-ratio (two stars with fluxes set on log sliders, their magnitudes, the ratio and the difference by the rule of Pogson on the curve of the still, and the magnitude of their light added), `tel-rayleigh` on fig:tel-rayleigh (two stars through an aperture $D$ at a wavelength $\lambda$, the two Airy patterns and their sum, the Rayleigh limit and the dip between the peaks as the patterns merge) and `tel-seeing` on fig:tel-seeing (a star through a screen of air with the spectrum of Kolmogorov for the Fried parameter $r_0$, a short exposure, the mean of 100 and a short exposure with adaptive optics, with the widths $\lambda/D$ and $\lambda/r_0$). Each has checks of its model against the numbers of the text. Part of #172.
+
+### Fixed
+
+- A1 chapter 4, fig:tel-seeing: the screens of air are scaled by $(\ell/r_0)^{5/3}$ for a lag $\ell$, not by its inverse, so that the mean square difference of the phase at the distance $r_0$ is 6.88 rad$^2$, the definition of $r_0$; the phase is 7 percent larger than before. The opening is 96 points across, and each contour closes inside its panel.
 
 ## [0.1.10] - 2026-12-22
 

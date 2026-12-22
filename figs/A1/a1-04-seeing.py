@@ -3,7 +3,7 @@ short exposure, (c) the sum of 100 short exposures, (d) one short exposure with 
 
 The model: a telescope of diameter D = 10 r0, where r0 is the Fried parameter of the air (Fried 1966). The phase of
 the light over the opening is a random screen with the Kolmogorov spectrum, power as f^(-11/3), made by the fast
-Fourier transform on a grid of 256 by 256 points with the opening 48 points across, and scaled so that the mean
+Fourier transform on a grid of 512 by 512 points with the opening 96 points across, and scaled so that the mean
 square difference of the phase between points r0 apart is 6.88 rad^2, the definition of r0. The image is the square
 of the Fourier transform of the light over the opening. The adaptive optics of (d) removes from each screen the
 Fourier components longer than two actuator spacings, with one actuator for each r0 across the opening (10 across);
@@ -22,7 +22,7 @@ import numpy as np
 from phb.figlib import figure, style, tint
 from phb.figlib import physics as ph
 
-N, DPIX, R0 = 256, 48, 4.8                     # grid, opening and r0 in grid points
+N, DPIX, R0 = 512, 96, 9.6                     # grid, opening and r0 in grid points
 PIX = DPIX / N                                 # one point of the image in units of lambda/D
 WIN = 16.0                                     # half width of the panels, lambda/D
 LEVELS = (0.01, 0.05, 0.15, 0.3, 0.5, 0.8)
@@ -54,7 +54,7 @@ def phase(c):
 CS = screens(101)
 lag = int(round(R0))
 d2 = np.mean([np.mean((phase(c) - np.roll(phase(c), lag, axis=1)) ** 2) for c in CS[:20]])
-SCALE = math.sqrt(6.88 / d2 * (R0 / lag) ** (5 / 3))  # the structure function grows as r^(5/3)
+SCALE = math.sqrt(6.88 / d2 * (lag / R0) ** (5 / 3))  # the structure function grows as r^(5/3)
 
 
 def image(ph_):
@@ -96,6 +96,8 @@ def panel(c, img, caption):
     n0 = N // 2
 
     def f(x, y):
+        if max(abs(x), abs(y)) > WIN - 0.05:      # zero on the edge of the panel, so that each contour closes inside it
+            return 0.0
         i, j = x / PIX + n0, y / PIX + n0
         i0, j0 = int(i), int(j)
         a, b = i - i0, j - j0
