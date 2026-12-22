@@ -2,7 +2,7 @@
 title: "Lab: the vacuum permittivity from kitchen foil"
 ---
 
-The constant $\varepsilon_0$ appears in every formula of this volume. This lab measures it with two sheets of kitchen foil, some printer paper and a [multimeter]{.idx}. A capacitor of two plates has $C = \varepsilon_0 A/d$ (@eq:cap-plates), so a plot of $C$ against $A/d$ is a straight line with the slope $\varepsilon_0$. The meter and its leads add a capacitance of their own, and the edges of the plates add some more. Both add the same amount at each gap, so they move the line up but do not change its slope.
+You have used the constant $\varepsilon_0$ since Chapter 1. Now you measure it, with two sheets of kitchen foil, some printer paper and a [multimeter]{.idx}. A capacitor of two plates has $C = \varepsilon_0 A/d$ (@eq:cap-plates), so a plot of $C$ against $A/d$ is a straight line with the slope $\varepsilon_0$. The meter and its leads add a capacitance of their own, and the edges of the plates add some more. Both add the same amount at each gap, so they move the line up but do not change its slope.
 
 ::: lab lab:cap-epsilon0 (The vacuum permittivity from a foil capacitor) {kind=home kit=maker}
 *Kit.* Kitchen foil; two flat, stiff boards about \qty{25}{cm} square, such as the backs of two picture frames; clear tape; a ream of 500 sheets of printer paper; a ruler; a few heavy books. You also need the multimeter of the maker kit, with a capacitance range that reads to \qty{1}{pF}, and two leads with crocodile clips.
@@ -34,7 +34,7 @@ If you did the lab, use your own readings. The readings below are simulated. We 
 
 The error $\delta C$ of each point comes from the error of \qty{0.05}{mm} in its gap: $\delta C/C = \delta d/d$ for the part $\varepsilon_0 A/d$, which is the reading less the stray capacitance of about \qty{20}{pF}. The reading error of \qty{1}{pF} is added to it in quadrature. A gap of \qty{1.0}{mm} has an error of 5 %, a gap of \qty{4.0}{mm} only 1.2 %. So the points at small $A/d$ count more. Fit the line $C = \varepsilon_0 (A/d) + C_\mathrm{s}$ by [least squares]{.idx} with the weights $1/\delta C^2$ (math3:P2, Chapter 10). For these readings,
 $$ \text{slope} = \qty{8.88(30)e-12}{F/m} , \qquad C_\mathrm{s} = \qty{20(4)}{pF} , $$
-and $\chi^2 = 3.3$ for 3 degrees of freedom, so the scatter is the size that the error bars predict (@fig:cap-lab-fit, @fig:cap-lab-residuals). The intercept $C_\mathrm{s}$ is the [stray capacitance]{.idx} of the meter, the leads and the edges, and it agrees with the about \qty{21}{pF} that we put in.
+and $\chi^2 = 3.3$ for 3 degrees of freedom, so the scatter is the size that the error bars predict (@fig:cap-lab-fit, @fig:cap-lab-residuals). The intercept $C_\mathrm{s}$ is the [stray capacitance]{.idx} of the meter, the leads and the edges. It agrees with the value that we put in, about \qty{21}{pF}.
 
 ::: figure fig:cap-lab-setup {fig=e1-05-lab-setup width=1}
 The set-up, to scale in the side view, except the gap, which is drawn ten times larger. Two squares of foil, \qty{20.0}{cm} on a side, are taped to two boards. Four stacks of paper outside the foil hold the boards a gap $d$ apart, and a book presses them. Two leads join the tabs of the foil to the multimeter.
@@ -52,7 +52,7 @@ with an error of 4 %. It agrees with the [CODATA]{.idx} value $\const{epsilon_0}
 The residuals of the fit: each reading minus the line, with its error bar. The points scatter about zero with no trend; one of the five is more than one error bar away, about what chance gives.
 :::
 
-Now the paper. With 20 sheets in the gap, the simulated reading is \qty{498}{pF}. Take away the stray capacitance and divide by the value of the fitted line for air at the same gap, $\qty{8.88}{pF/m} \times \qty{20.0}{m} = \qty{177.6}{pF}$:
+Now fill the gap with paper. With 20 sheets in it, the simulated reading is \qty{498}{pF}. Take away the stray capacitance and divide by the value of the fitted line for air at the same gap, $\qty{8.88}{pF/m} \times \qty{20.0}{m} = \qty{177.6}{pF}$:
 $$ \kappa = \frac{\qty{498}{pF} - \qty{20}{pF}}{\qty{177.6}{pF}} = 2.69 \pm 0.07 . $$
 The thickness $t$ and the area $A$ cancel in this ratio, so its error comes from the fit only. The errors of the slope and the intercept are linked (a steeper line meets the axis lower), so they partly cancel in $\kappa$. [Paper]{.idx key="paper" sub="dielectric constant of"} is a mesh of cellulose fibres with air between them, and it takes up water from the air. So $\kappa$ of paper depends on the paper and on the day, and your value may differ from this one. Chapter 12 uses your value of $\varepsilon_0$, with the value of $\mu_0$ from Chapter 8, to compute the speed of light.
 

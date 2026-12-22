@@ -1,0 +1,13 @@
+key: vinyoles2017
+type: article
+authors: [Núria Vinyoles, Aldo M. Serenelli, Francesco L. Villante, Sarbani Basu, Johannes Bergström, M. C. Gonzalez-Garcia, Michele Maltoni, Carlos Peña-Garay, Ningqiang Song]
+title: "A New Generation of Standard Solar Models"
+journal: The Astrophysical Journal
+volume: 835
+number: 2
+year: 2017
+pages: "202"
+doi: 10.3847/1538-4357/835/2/202
+url: https://arxiv.org/abs/1611.09867
+open: true
+note: The B16 standard solar models (GARSTEC code) with GS98 and AGSS09met compositions, their structure, helioseismic tests and neutrino fluxes with model errors (Table 6). A1 Chapter 7 uses B16-GS98 through data/A1/ssm-profile and data/A1/solar-neutrinos.

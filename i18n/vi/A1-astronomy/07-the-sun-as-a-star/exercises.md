@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/07-the-sun-as-a-star/exercises.md
-source_hash: 35d6ccf8
+source_hash: 2abaf1aa
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -82,4 +82,36 @@ Dùng @eq:str-kh và các tỉ số so với Mặt Trời, lấy $t_\mathrm{KH} 
 
 ::: exercise exr:str-condensed (Quả cầu đặc hơn ở tâm) {level=3 kind=derivation}
 Quả cầu khối lượng $M$, bán kính $R$ có khối lượng riêng $\rho(r) = \rho_\mathrm{c}(1 - r/R)$, lớn nhất ở tâm và bằng không ở mép. (a) Tìm khối lượng $m(r)$ nằm trong bán kính $r$, và chứng tỏ $M = \pi \rho_\mathrm{c} R^3/3$. (b) Dựng quả cầu từng lớp vỏ một như trong @der:str-contraction, và chứng tỏ $U = -\frac{26}{35} G M^2/R$. (c) So thừa số này với $\frac{3}{5}$ của quả cầu đồng chất. Nếu Mặt Trời co lại thành hình dạng này và bức xạ đi một nửa $|U|$, nó sáng được bao lâu với độ trưng $L_\odot$?
+:::
+
+## Nhiệt hạch trong lõi
+
+::: exercise exr:str-barrier-heat (Vượt bức tường nhờ nhiệt) {level=1 kind=computation}
+Muốn kết hợp, hai proton phải đến gần nhau trong khoảng $\qty{2}{fm}$, nơi thế năng đẩy giữa chúng là $\qty{1.15e-13}{J}$ (@eq:str-coulomb-barrier). (a) Ở nhiệt độ nào thì $k_\mathrm{B} T$ bằng năng lượng này? (b) Nhiệt độ đó nóng gấp bao nhiêu lần tâm Mặt Trời, $\qty{1.56e7}{K}$? (c) Điều gì giúp Mặt Trời tổng hợp được hiđrô ở nhiệt độ thật của nó?
+:::
+
+::: exercise exr:str-pp-energy (Năng lượng của một kilôgam hiđrô) {level=2 kind=computation}
+Nguyên tử hiđrô-1 có khối lượng $\qty{1.00782503}{u}$, nguyên tử heli-4 có khối lượng $\qty{4.00260325}{u}$, và $\qty{1}{u}$ ứng với $\qty{931.494}{MeV}$. (a) Tìm năng lượng tỏa ra khi bốn nguyên tử hiđrô trở thành một nguyên tử heli, tính bằng MeV. (b) Năng lượng này bằng bao nhiêu phần khối lượng? (c) Tìm năng lượng do $\qty{1}{kg}$ hiđrô tỏa ra, tính bằng jun, rồi so với $\qty{3e7}{J/kg}$ của than.
+:::
+
+::: exercise exr:str-ms-lifetimes (Thời gian sống trên dãy chính) {level=2 kind=estimation}
+Với các sao trên dãy chính, độ trưng tăng gần đúng theo $L \propto M^{3.5}$. Mỗi sao đốt cùng một phần khối lượng như Mặt Trời, vốn sống được $\qty{1.05e10}{yr}$ (@ex:str-lifetime). (a) Chứng tỏ thời gian sống tỉ lệ với $M^{-2.5}$. (b) Tìm thời gian sống của các sao nặng 0,5, 2 và 10 lần Mặt Trời. (c) Sao nào trong số đó có thể đã hình thành cùng những thiên hà đầu tiên, cách đây hơn 13 tỉ năm, mà đến nay vẫn còn đốt hiđrô trong lõi?
+:::
+
+## Bên trong Mặt Trời
+
+::: exercise exr:str-model-balance (Mô hình ở trạng thái cân bằng) {level=2 kind=data}
+Ba hàng trong bảng của mô hình B16-GS98 [@vinyoles2017] cho áp suất $\qty{4.434e13}{Pa}$ ở $r = 0.540\,R_\odot$ và $\qty{3.926e13}{Pa}$ ở $0.550\,R_\odot$. Ở giữa hai điểm ấy, tại $0.545\,R_\odot$, khối lượng bên trong là $0.9175\,M_\odot$ và khối lượng riêng là $\qty{862}{kg/m^3}$. Mô hình lấy $R_\odot = \qty{6.9598e8}{m}$ và $M_\odot = \qty{1.989e30}{kg}$. (a) Từ hai giá trị áp suất, tìm $\mathrm{d}P/\mathrm{d}r$. (b) Tìm $G m \rho / r^2$ tại $0.545\,R_\odot$. (c) Mô hình có tuân theo @eq:str-hydrostatic không? Sát đến mức nào?
+:::
+
+::: exercise exr:str-photon-walk (Bước dài và bước ngắn) {level=2 kind=computation}
+(a) Nếu mỗi bước dài $\qty{1}{cm}$, photon cần bao nhiêu bước để đi ra khỏi Mặt Trời, và mất bao lâu? (b) Làm lại với bước dài $\qty{0.1}{mm}$. (c) Các mô hình cho khoảng 170 000 năm. Thời gian ấy ứng với độ dài bước trung bình bằng bao nhiêu?
+:::
+
+::: exercise exr:str-homestake (Nguyên tử agon ở Homestake) {level=3 kind=estimation}
+Bể ở Homestake chứa $\qty{615}{t}$ tetracloetylen, $\mathrm{C_2Cl_4}$, có khối lượng mol $\qty{165.8}{g/mol}$. Trong các nguyên tử clo, 24,2 phần trăm là clo-37. Tốc độ đo được là 2,56 SNU, trong đó một đơn vị neutrino Mặt Trời là $10^{-36}$ lần bắt trên mỗi nguyên tử bia trong mỗi giây [@cleveland1998]. (a) Trong bể có bao nhiêu nguyên tử clo-37? (b) Mỗi ngày neutrino tạo ra bao nhiêu nguyên tử agon-37? (c) Agon-37 phân rã với chu kì bán rã 35 ngày. Vì sao Davis không chờ một năm rồi mới đếm?
+:::
+
+::: exercise exr:str-sno (SNO đếm được gì) {level=1 kind=computation}
+Bằng phản ứng chỉ thấy neutrino electron, SNO đo được thông lượng neutrino bo-8 là $\qty{1.76e6}{cm^-2 s^-1}$, còn bằng phản ứng thấy mọi loại, SNO đo được $\qty{5.09e6}{cm^-2 s^-1}$ [@ahmad2002]. (a) Bao nhiêu phần neutrino đến Trái Đất dưới dạng neutrino electron? (b) Thông lượng đến dưới dạng hai loại kia là bao nhiêu? (c) Mô hình dự đoán $\qty{5.46e6}{cm^-2 s^-1}$ với sai số 12 phần trăm. Mặt Trời có tạo ra đúng số neutrino mà mô hình nói không?
 :::

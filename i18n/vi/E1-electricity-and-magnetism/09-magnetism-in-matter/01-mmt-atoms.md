@@ -1,12 +1,12 @@
 ---
 title: Nguyên tử là những nam châm
 source: content/E1-electricity-and-magnetism/09-magnetism-in-matter/01-mmt-atoms.md
-source_hash: "593ce76a"
+source_hash: "7c25a3d8"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Năm 1820, không lâu sau khi nghe tin dòng điện làm quay kim la bàn, Ampère đề xuất rằng một nam châm chứa đầy những dòng điện kín nhỏ, mỗi phân tử một dòng. Khi đó không ai biết cái gì có thể mang những dòng điện như thế mà không bị mất mát. Một thế kỉ sau, electron cho câu trả lời. Mục này xây dựng mô hình nguyên tử như một vòng dòng điện, tính mômen của nó, rồi chỉ ra mô hình sai ở đâu.
+Khi một nam châm gãy làm đôi, mỗi nửa là một nam châm hoàn chỉnh, có một đầu bắc và một đầu nam. Khi một nửa lại gãy đôi, điều đó lặp lại. Vậy nguồn của từ tính phải nằm rải khắp cả thanh, trong những phần nhỏ không nhìn thấy được. Năm 1820, người ta lần đầu thấy dòng điện làm quay kim la bàn. Trong những năm sau đó, Ampère nêu ý kiến rằng những phần nhỏ ấy là các dòng điện kín, mỗi phân tử một dòng. Khi đó không ai biết cái gì có thể tạo ra những dòng điện như thế mà không tổn hao. Một thế kỉ sau, electron cho câu trả lời. Mục này xây dựng mô hình nguyên tử như một vòng dòng điện, tính mômen của nó, rồi chỉ ra mô hình sai ở đâu.
 
 ## Quỹ đạo là một vòng dòng điện
 
@@ -20,7 +20,7 @@ $$ \mathbf{m} = -\frac{e}{2m_\mathrm{e}}\,\mathbf{L} . $$ {#eq:mmt-gyro}
 Dấu trừ cho biết mômen từ hướng ngược với mômen động lượng.
 :::
 
-@fig:mmt-orbit cho thấy các hướng. Quy tắc bàn tay phải cho chuyển động của electron cho $\mathbf{L}$. Quy tắc bàn tay phải cho dòng điện, chạy theo chiều ngược lại, cho $\mathbf{m}$. Tỉ số $e/(2m_\mathrm{e}) = \qty{8.79e10}{C/kg}$ là như nhau với mọi quỹ đạo. Vậy trong mô hình này, một nguyên tử là một nam châm khi và chỉ khi các electron của nó có mômen động lượng tổng khác không.
+@fig:mmt-orbit cho thấy các hướng. Khum các ngón tay phải theo chiều chuyển động của electron, ngón cái chỉ hướng của $\mathbf{L}$. Khum chúng theo chiều dòng điện, tức chiều ngược lại, ngón cái chỉ hướng của $\mathbf{m}$. Tỉ số $e/(2m_\mathrm{e}) = \qty{8.79e10}{C/kg}$ là như nhau với mọi quỹ đạo. Vậy trong mô hình này, một nguyên tử là một nam châm khi và chỉ khi các electron của nó có mômen động lượng tổng khác không.
 
 ::: figure fig:mmt-orbit {fig=e1-09-orbit}
 Một electron trên một quỹ đạo tròn bán kính $r$ quanh hạt nhân. Vận tốc $\mathbf{v}$ của nó quay ngược chiều kim đồng hồ khi nhìn từ trên xuống, nên mômen động lượng $\mathbf{L}$ hướng lên. Dòng điện $I$ chạy theo chiều ngược lại, và mômen từ $\mathbf{m}$ hướng xuống.
@@ -48,17 +48,17 @@ Một dòng điện một miliampe trong một vòng rộng một phần mười
 
 ## Spin
 
-Mô hình quỹ đạo chưa phải là toàn bộ câu chuyện. Bản thân electron có một mômen động lượng, gọi là spin, có độ lớn $\hbar/2$ dọc theo bất kì trục nào mà ta đo nó, và một mômen từ gần như đúng bằng một magneton Bohr (chính xác hơn là $1{,}00116\,\mu_\mathrm{B}$). Với spin, tỉ số giữa mômen từ và mômen động lượng gấp đôi tỉ số của @eq:mmt-gyro. [Spin]{.idx key="spin"} không phải là một quả cầu nhỏ đang quay. Một quả cầu có khối lượng của electron và bán kính $\qty{2.8e-15}{m}$, lớn hơn nhiều so với giới hạn trên mà các thí nghiệm đặt ra cho kích thước của electron, sẽ cần tốc độ ở bề mặt khoảng $\qty{5e10}{m/s}$, gấp 170 lần tốc độ ánh sáng, để có mômen động lượng $\hbar/2$. Q1 Vật lí hiện đại trình bày về spin. Ở đây ta coi nó là một sự thật mà thí nghiệm dưới đây cho thấy.
+Mô hình quỹ đạo chưa đầy đủ. Bản thân electron có một mômen động lượng, gọi là spin, có độ lớn $\hbar/2$ dọc theo bất kì trục nào mà ta đo nó, và một mômen từ gần như đúng bằng một magneton Bohr (chính xác hơn là $1{,}00116\,\mu_\mathrm{B}$). Với spin, tỉ số giữa mômen từ và mômen động lượng gấp đôi tỉ số của @eq:mmt-gyro. [Spin]{.idx key="spin"} không phải là một quả cầu nhỏ đang quay. Một quả cầu có khối lượng của electron và bán kính $\qty{2.8e-15}{m}$, lớn hơn nhiều so với giới hạn trên mà các thí nghiệm đặt ra cho kích thước của electron, sẽ cần tốc độ ở bề mặt khoảng $\qty{5e10}{m/s}$, gấp 170 lần tốc độ ánh sáng, để có mômen động lượng $\hbar/2$. Q1 Vật lí hiện đại trình bày về spin. Ở đây ta thừa nhận nó như một sự thật mà thí nghiệm dưới đây cho thấy.
 
 ::: experiment xp:mmt-stern-gerlach (Thí nghiệm của Stern và Gerlach)
-Năm 1922, Gerlach và Stern cho một chùm hẹp các nguyên tử bạc từ một lò nung đi qua một từ trường rất không đều: một cực là một cạnh sắc và cực kia là một mặt phẳng có rãnh [@gerlach1922]. Trong từ trường như thế, một nguyên tử có thành phần mômen $m_z$ dọc theo từ trường chịu lực $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, vì năng lượng $U = -\mathbf{m}\cdot\mathbf{B}$ của nó (Chương 7) thay đổi theo $z$. Nếu mômen của các nguyên tử hướng theo mọi phương, các giá trị của $m_z$ sẽ lấp đầy một khoảng, và chùm tia sẽ toả thành một dải rộng trên tấm kính. Thay vào đó, chùm tia tách thành hai vết riêng biệt. Mômen của một [nguyên tử bạc]{.idx key="thí nghiệm Stern-Gerlach"} dọc theo từ trường chỉ có hai giá trị, $+\mu_\mathrm{B}$ và $-\mu_\mathrm{B}$, trong phạm vi độ bất định của thí nghiệm.
+Năm 1922, Gerlach và Stern cho một chùm hẹp các nguyên tử bạc từ một lò nung đi qua một từ trường rất không đều: một cực là một cạnh sắc và cực kia là một mặt phẳng có rãnh [@gerlach1922]. Trong từ trường như thế, một nguyên tử có thành phần mômen $m_z$ dọc theo từ trường chịu lực $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, vì năng lượng $U = -\mathbf{m}\cdot\mathbf{B}$ của nó (Chương 7) thay đổi theo $z$. Nếu mômen của các nguyên tử hướng theo mọi phương, các giá trị của $m_z$ sẽ lấp đầy một khoảng, và chùm tia sẽ tỏa thành một dải rộng trên tấm kính. Nhưng chùm tia lại tách thành hai vết riêng biệt. Mômen của một [nguyên tử bạc]{.idx key="thí nghiệm Stern-Gerlach"} dọc theo từ trường chỉ có hai giá trị, $+\mu_\mathrm{B}$ và $-\mu_\mathrm{B}$, trong phạm vi độ bất định của thí nghiệm.
 :::
 
 ::: figure fig:mmt-stern-gerlach {fig=e1-09-stern-gerlach width=1}
 (a) Thí nghiệm của Stern và Gerlach: các nguyên tử bạc từ một lò nung đi qua một khe rồi qua từ trường giữa một cực bắc sắc nhọn và một cực nam có rãnh, nơi từ trường tăng về phía cạnh sắc. Chùm tia tách làm hai. (b) Vết trên tấm kính: một mômen cổ điển với hướng bất kì sẽ cho một mảng đặc; thí nghiệm cho hai đường riêng biệt chỉ gặp nhau ở hai đầu, nơi gradien của từ trường nhỏ. Hình vẽ không theo tỉ lệ.
 :::
 
-Một nguyên tử bạc có 47 electron. Mômen của nó là mômen của spin của một electron, vì 46 electron còn lại triệt tiêu nhau từng cặp. Đây là quy tắc cho mọi nguyên tử. Trong một [lớp đầy]{.idx}, mỗi electron có một electron bạn có spin ngược và chuyển động quỹ đạo ngược, và cặp đó không có mômen. Chỉ các electron trong những lớp chưa đầy mới có thể cho nguyên tử một mômen. @fig:mmt-shells cho thấy ba trường hợp. Heli không có mômen. Natri có một [electron không ghép cặp]{.idx}, và mômen của nó khoảng $\mu_\mathrm{B}$. Một nguyên tử sắt tự do có sáu electron trong lớp $3d$, lớp có chỗ cho mười electron. Năm electron vào với một chiều spin và một electron với chiều kia, nên bốn electron không ghép cặp, và nguyên tử có mômen khoảng $4\,\mu_\mathrm{B}$.
+Một nguyên tử bạc có 47 electron. Mômen của nó là mômen của spin của một electron, vì 46 electron còn lại triệt tiêu nhau từng cặp. Đây là quy tắc cho mọi nguyên tử. Trong một [lớp đầy]{.idx}, mỗi electron có một electron bạn có spin ngược và chuyển động quỹ đạo ngược, và cặp đó không có mômen. Chỉ các electron trong những lớp chưa đầy mới có thể cho nguyên tử một mômen. @fig:mmt-shells cho thấy ba trường hợp. Heli không có mômen. Natri có một [electron không ghép cặp]{.idx}, và mômen của nó khoảng $\mu_\mathrm{B}$. Một nguyên tử sắt tự do có sáu electron trong lớp $3d$, lớp có chỗ cho mười electron. Năm electron có spin theo một chiều và một electron có spin theo chiều kia, nên bốn electron không ghép cặp, và nguyên tử có mômen khoảng $4\,\mu_\mathrm{B}$.
 
 ::: figure fig:mmt-shells {fig=e1-09-shells}
 Các electron ngoài cùng của ba nguyên tử tự do, mỗi ô là một quỹ đạo và mỗi mũi tên là một electron với spin của nó. Heli: một cặp, không có mômen. Natri: một electron không ghép cặp, mômen khoảng một magneton Bohr. Sắt: sáu electron trong năm quỹ đạo $3d$, nên bốn electron không ghép cặp.
@@ -78,9 +78,9 @@ Từ trường chỉ phụ thuộc vào vòng dây qua $\mathbf{m}$, nên một 
 (a) Các đường sức của một nam châm nhỏ có mômen $\mathbf{m}$ ở tâm, theo @eq:mmt-dipole-field. Tại điểm $P$, ở khoảng cách $r$ và góc $\theta$ so với trục, từ trường có phần $B_r$ dọc theo $\hat{\mathbf{r}}$ và phần $B_\theta$ vuông góc với nó, vẽ theo tỉ lệ; $\mathbf{B}$ là tổng của chúng. (b) Từ trường chính xác của một vòng dây bán kính $a$ trên trục và trong mặt phẳng giữa, tính bằng số, theo khoảng cách trên các trục log-log. Các đường nét đứt là từ trường lưỡng cực, hai đường có hệ số góc $-3$. Từ $7a$ trở đi, từ trường chính xác trên trục sai khác từ trường lưỡng cực không quá 3 %.
 :::
 
-Sự giảm theo $1/r^3$ rất nhanh. Ở khoảng cách gấp đôi, từ trường yếu đi tám lần. Vì vậy từ trường của một nam châm nhỏ, mạnh ở mặt của nó, lại yếu hơn từ trường của Trái Đất, khoảng $\qty{50}{\mu T}$, ở cách vài chục xentimét. Bài thực hành của chương này dùng sự giảm này để đo mômen của một nam châm.
+Từ trường giảm theo $1/r^3$ là giảm rất nhanh: ở khoảng cách gấp đôi, nó yếu đi tám lần. Một nam châm nhỏ có thể có từ trường mạnh ở sát mặt, nhưng cách đó vài chục xentimét, từ trường của nó đã yếu hơn từ trường của Trái Đất, khoảng $\qty{50}{\mu T}$. Bài thực hành của chương này dùng sự giảm này để đo mômen của một nam châm.
 
-@fig:mmt-loop-bar so sánh các đường sức của một vòng dây và của một nam châm thẳng. Ở gần nguồn chúng khác nhau. Gần vòng dây, các đường sức bao quanh dây. Gần nam châm thẳng, chúng đi ra từ đầu bắc và đi vào đầu nam của nó, và bên trong nam châm chúng chạy từ đầu nam đến đầu bắc, nên chúng khép kín. Ở xa, hai hình ảnh là cùng một hình ảnh lưỡng cực. @sec:mmt-magnetization chỉ ra rằng đây không phải là ngẫu nhiên: một nam châm thẳng là một tập hợp các vòng dòng điện.
+@fig:mmt-loop-bar so sánh các đường sức của một vòng dây và của một nam châm thẳng. Ở gần nguồn chúng khác nhau. Gần vòng dây, các đường sức bao quanh dây. Gần nam châm thẳng, chúng đi ra từ đầu bắc và đi vào đầu nam của nó, và bên trong nam châm chúng chạy từ đầu nam đến đầu bắc, nên chúng khép kín. Ở xa, cả hai có cùng dạng đường sức của một lưỡng cực. @sec:mmt-magnetization chỉ ra rằng điều này không phải ngẫu nhiên: một nam châm thẳng là một tập hợp các vòng dòng điện.
 
 ::: figure fig:mmt-loop-bar {fig=e1-09-loop-bar width=1}
 Các đường sức của $\mathbf{B}$ trong một mặt phẳng chứa trục, tính từ định luật Biot và Savart. (a) Một vòng dây tròn: dòng điện đi ra khỏi trang ở bên trái và đi vào ở bên phải. (b) Một nam châm thẳng, đầu bắc hướng lên. Bên trong nam châm, $\mathbf{B}$ hướng từ đầu nam đến đầu bắc. Ở xa cả hai nguồn, các đường sức như nhau.
@@ -88,7 +88,7 @@ Các đường sức của $\mathbf{B}$ trong một mặt phẳng chứa trục,
 
 ## Một giới hạn của bức tranh cổ điển
 
-Vậy nam châm có phải là một vật cổ điển, một tập hợp các dòng điện nhỏ không? Không hẳn. Bohr năm 1911, và van Leeuwen một cách độc lập năm 1919, đã chứng minh rằng vật lí cổ điển không cho một vật ở cân bằng nhiệt chút từ tính nào [@vanleeuwen1921]. Lực từ lên một điện tích vuông góc với vận tốc của nó, nên nó không sinh công. Trong vật lí thống kê cổ điển, từ trường khi đó biến mất khỏi giá trị trung bình nhiệt, và mômen trung bình đúng bằng không. Mômen của các nguyên tử tồn tại vì vật lí lượng tử cố định mômen động lượng của các electron theo đơn vị $\hbar$ và cho electron spin của nó. Trong chương này ta dùng mômen của các nguyên tử như đã cho, và xử lí chúng bằng vật lí cổ điển ở chỗ nó đúng: cho từ trường của các mômen và cho lực tác dụng lên chúng.
+Vậy nam châm có phải là một vật cổ điển, một tập hợp các dòng điện nhỏ không? Không hẳn. Bohr năm 1911, và van Leeuwen một cách độc lập năm 1919, đã chứng minh rằng vật lí cổ điển không cho một vật ở cân bằng nhiệt chút từ tính nào [@vanleeuwen1921]. Lực từ lên một điện tích vuông góc với vận tốc của nó, nên nó không sinh công. Trong vật lí thống kê cổ điển, từ trường khi đó không còn mặt trong giá trị trung bình nhiệt, và mômen trung bình đúng bằng không. Mômen của các nguyên tử tồn tại vì vật lí lượng tử cố định mômen động lượng của các electron theo đơn vị $\hbar$ và cho electron spin của nó. Trong chương này ta coi mômen của các nguyên tử là đã biết, và chỉ dùng vật lí cổ điển ở chỗ nó đúng: để tính từ trường của các mômen và lực tác dụng lên chúng.
 
 ::: check chk:mmt-atoms
 1. Một electron chuyển động theo chiều kim đồng hồ trên một đường tròn, khi nhìn từ trên xuống. Mômen động lượng và mômen từ của nó hướng theo chiều nào?
