@@ -65,3 +65,39 @@ Use the sample record of @lab:cur-cell-resistance, with $\mathcal{E} = \qty{1.58
 ::: exercise exr:cur-two-loads {level=3 kind=derivation}
 A source has the emf $\mathcal{E}$ and the internal resistance $r$. (a) Show that two different loads $R_1$ and $R_2$ take the same power from it if and only if $R_1R_2 = r^2$. (b) A source with $r = \qty{2.0}{Ω}$ gives $\qty{8.0}{W}$ to a load of $\qty{1.0}{Ω}$. Which other load takes the same power? (c) Find $\mathcal{E}$, and the efficiency for each of the two loads.
 :::
+
+## Circuits
+
+::: exercise exr:cur-network {level=1 kind=computation}
+A resistor $R_1 = \qty{6.0}{Ω}$ is in series with a pair of resistors in parallel, $R_2 = \qty{12}{Ω}$ and $R_3 = \qty{4.0}{Ω}$. The network is joined to an ideal source of $\qty{12}{V}$. Find (a) the equivalent resistance, (b) the current from the source, (c) the current and the power of each resistor.
+:::
+
+::: exercise exr:cur-meter-design {level=2 kind=context}
+The moving coil of an old meter gives full scale for $\qty{1.0}{mA}$, and its resistance is $\qty{50}{Ω}$. (a) Which resistor, joined in parallel with the coil, makes it an ammeter with full scale at $\qty{1.0}{A}$? (b) Which resistor, joined in series with the coil, makes it a voltmeter with full scale at $\qty{10}{V}$? (c) Find the resistance of each of the two meters, and say why each value is good for its use.
+:::
+
+::: exercise exr:cur-bridge {level=2 kind=derivation}
+In a Wheatstone bridge, $R_1$ and $R_2$ are in series across a source, and $R_3$ and $R_4$ are in series across the same source. A sensitive meter joins the point between $R_1$ and $R_2$ to the point between $R_3$ and $R_4$. (a) Show that no current flows in the meter if and only if $R_1/R_2 = R_3/R_4$. (b) With $R_1 = \qty{100}{Ω}$, $R_2 = \qty{150}{Ω}$ and $R_3 = \qty{220}{Ω}$, which $R_4$ balances the bridge? (c) Why does the balance not depend on the emf of the source, or on the resistance of the meter?
+:::
+
+::: exercise exr:cur-mixed-cells {level=3 kind=computation}
+A new cell with $\mathcal{E}_1 = \qty{1.60}{V}$ and $r_1 = \qty{0.20}{Ω}$ and an old cell with $\mathcal{E}_2 = \qty{1.45}{V}$ and $r_2 = \qty{0.80}{Ω}$ are joined in parallel, positive to positive, and feed a lamp of $\qty{2.0}{Ω}$. (a) Use the rules of Kirchhoff to find the current in each cell and in the lamp. (b) Now take the lamp away. What current flows round the two cells, and what power does it waste? (c) Why must you not mix old and new cells in a torch?
+:::
+
+## The RC circuit
+
+::: exercise exr:cur-wiper {level=1 kind=context}
+The delay of a car wiper is set by a capacitor of $\qty{47}{\mu F}$ that charges through a resistor of $\qty{100}{kΩ}$. The wiper moves when the capacitor reaches half the emf. (a) Find the time constant. (b) Find the delay. (c) Which resistor gives a delay of $\qty{10}{s}$?
+:::
+
+::: exercise exr:cur-rc-record {level=2 kind=data}
+Use the sample record of @lab:cur-rc-discharge, with $C = \qty{107}{\mu F}$. (a) Find $RC$ from the two readings at $t = 0$ and $t = \qty{2.0}{s}$ only. Why is the fit of the lab a better method? (b) Find the time in which the voltage halves, and check it with the table. (c) Find the energy in the capacitor at $t = 0$ and at $t = \qty{1.0}{s}$. Where did the difference go?
+:::
+
+::: exercise exr:cur-rc-steps {level=3 kind=derivation}
+(a) A capacitor $C$ has the voltage $V_a$. At $t = 0$ it is joined through a resistor $R$ to a source of emf $V_b$. Show that the heat in the resistor, until the capacitor reaches $V_b$, is $\frac12 C(V_b - V_a)^2$. (b) A capacitor is charged from zero to $\mathcal{E}$ in two steps: first with a source of $\mathcal{E}/2$, then with a source of $\mathcal{E}$. Find the total heat, and compare it with @eq:cur-rc-heat. (c) Show that with $N$ equal steps the heat is $\frac12 C\mathcal{E}^2/N$. What does this say about a way to charge a capacitor with little loss?
+:::
+
+::: exercise exr:cur-pwm {level=2 kind=computation}
+A pin of a microcontroller switches between $\qty{0}{V}$ and $\qty{5.0}{V}$ at $\qty{490}{Hz}$, with equal times on and off. It feeds a capacitor of $\qty{10}{\mu F}$ through a resistor of $\qty{10}{kΩ}$, as a low-pass filter. (a) Find the time constant and the period $T_\mathrm{p}$. (b) Use @eq:cur-rc-square to find the highest and the lowest voltage of the capacitor in the steady state. (c) Compare the change in each period with the approximation $V_0T_\mathrm{p}/(4RC)$ of @sec:cur-rc.
+:::

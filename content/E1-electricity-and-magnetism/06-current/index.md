@@ -10,7 +10,7 @@ Press the switch, and the lamp lights at once. Something moves in the wire, but 
 
 The question of this chapter is: what moves in a wire, and how fast?
 
-In @sec:cur-current we define the current and the current density, and we count the moving charges. The count gives the slow drift speed, and the charge that moves in a closed loop gives the law of continuity. In @sec:cur-ohm we find that the current in a metal is proportional to the voltage across it. This is Ohm's law. A simple model of electrons that collide with the ions explains it, and the data of copper, tungsten and mercury show where it holds and where it fails. In @sec:cur-emf we look inside a real battery: an ideal source of energy and a small resistance. This explains why the voltage of a battery falls when it drives a large current. There we also find the power that a current carries, and the heat that it makes in a resistor. The later sections of the chapter join resistors into circuits, and follow the charge and the discharge of a capacitor through a resistor.
+In @sec:cur-current we define the current and the current density, and we count the moving charges. The count gives the slow drift speed, and the charge that moves in a closed loop gives the law of continuity. In @sec:cur-ohm we find that the current in a metal is proportional to the voltage across it. This is Ohm's law. A simple model of electrons that collide with the ions explains it, and the data of copper, tungsten and mercury show where it holds and where it fails. In @sec:cur-emf we look inside a real battery: an ideal source of energy and a small resistance. This explains why the voltage of a battery falls when it drives a large current. There we also find the power that a current carries, and the heat that it makes in a resistor. In @sec:cur-circuits we join sources and resistors into networks and solve them with the two rules of Kirchhoff. In @sec:cur-rc a capacitor charges and discharges through a resistor, and we find where the energy goes; a simulation follows the charge step by step. In @sec:cur-rc-lab you record the discharge of a capacitor with a microcontroller board and measure its time constant. @sec:cur-misconceptions lists six common wrong ideas about circuits.
 
 ## Goals
 
@@ -21,6 +21,10 @@ In @sec:cur-current we define the current and the current density, and we count 
 - Read the resistivity of a metal from a table of data, and find its change with the temperature.
 - Model a battery as an emf in series with an internal resistance, and measure the internal resistance of an AA cell with a multimeter.
 - Compute the power of a current and the heat in a resistor, and find the load that takes the most power from a source.
+- Solve a network of sources and resistors with the junction rule and the loop rule, and use the rules for resistors in series and in parallel.
+- Join an ammeter and a voltmeter correctly, and estimate the error that each one makes.
+- Find the charge, the voltage and the current of a capacitor that charges or discharges through a resistor, and the energy that the resistor takes.
+- Measure the time constant of an RC circuit with a microcontroller board.
 
 ## Prerequisites
 
@@ -44,3 +48,4 @@ Before you read on, write down your answers. You check them in the chapter.
 1. A lamp is one metre of wire away from the battery. When you close the switch, do the electrons from the battery reach the lamp in a microsecond, in a second or in an hour?
 2. A copper wire is twice as long as another of the same thickness. Is its resistance two times larger, four times larger or the same?
 3. You join a thick wire straight across the two ends of an AA cell for a moment. Does the voltage between the two ends stay at $\qty{1.5}{V}$?
+4. A battery charges a capacitor through a resistor. Does a larger resistor waste more energy as heat, less energy, or the same?

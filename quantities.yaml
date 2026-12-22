@@ -3138,3 +3138,33 @@
   dim: M
   unit: kg
   home: E1/06-current
+- symbol: R_\text{eq}
+  name: equivalent resistance
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E1/06-current
+- symbol: V_C
+  name: voltage of a capacitor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/06-current
+- symbol: T_\mathrm{p}
+  name: period of a square wave
+  dim: T
+  unit: s
+  home: E1/06-current
+- symbol: I_1
+  name: current in the first branch
+  dim: I
+  unit: A
+  home: E1/06-current
+- symbol: I_2
+  name: current in the second branch
+  dim: I
+  unit: A
+  home: E1/06-current
+- symbol: I_3
+  name: current in the third branch
+  dim: I
+  unit: A
+  home: E1/06-current

@@ -9,7 +9,7 @@ A battery keeps a potential difference $V$ between the two ends of a wire, and a
 In 1826 Georg Simon Ohm, a teacher of mathematics and physics in Cologne, did the first careful measurements of current against the length of a wire [@ohm1826]. The batteries of his time, piles of zinc and copper discs in acid, did not give a steady current. So he used a thermocouple, a bar of bismuth joined to copper, with one joint in boiling water and the other in ice. A thermocouple gives a small voltage that stays steady as long as the two temperatures stay the same.
 
 ::: experiment xp:cur-ohm (Ohm's wires)
-Ohm put copper wires of eight different lengths $x$, one at a time, between the ends of his thermocouple [@ohm1826]. Above each wire he hung a magnetic needle from a thin torsion wire. The current in the wire turned the needle, and Ohm turned the head of the torsion wire back until the needle was again in its first place. The angle $X$ of the head measured the force of the current on the needle, which is proportional to the current (Chapter 7 shows why). All eight readings fit one formula,
+Ohm put copper wires of eight different lengths $x$, one at a time, between the ends of his thermocouple [@ohm1826]. Above each wire he hung a magnetic needle from a thin torsion wire. The current in the wire turned the needle, and Ohm turned the head of the torsion wire back until the needle was again in its first place. The angle $X$ of the head measured the force of the current on the needle, which is proportional to the current (Chapters 7 and 8 show why). All eight readings fit one formula,
 $$ X = \frac{a}{b + x} , $$
 with two constants $a$ and $b$. When he changed the temperatures of the joints, $a$ changed but $b$ stayed the same. In the next year he gave the theory in a book [@ohm1827].
 :::
@@ -64,7 +64,7 @@ The table gives the resistivity of three metals near room temperature, from the 
 
 | Metal | $\rho$ at $\qty{293}{K}$ ($10^{-8}\ \mathrm{Ω\,m}$) | Uncertainty |
 | --- | --- | --- |
-| copper | 1.679 | 0.5 % |
+| copper | 1.678 | 0.5 % |
 | aluminium | 2.65 | 1 % |
 | tungsten | 5.28 | 3 % |
 
@@ -112,14 +112,14 @@ The drift velocity is proportional to the field, so the model gives Ohm's law. I
 ::: estimate est:cur-drude-time (The time between collisions in copper)
 @eq:cur-drude-sigma gives $\tau = m/(ne^2\rho)$. For copper at room temperature, with $n = \qty{8.47e28}{m^-3}$ from @ex:cur-drift-copper,
 $$ \tau = \frac{\const[4]{m_e}}{\qty{8.47e28}{m^-3} \times (\const[4]{e})^2 \times \qty{1.68e-8}{Ω m}} = \qty{2.5e-14}{s} . $$
-An electron collides about $4 \times 10^{13}$ times each second. In the time $\tau$ the classical random speed of $\qty{1.2e5}{m/s}$ carries it the distance $\ell = v\tau = \qty{2.9}{nm}$, the mean free path. The atoms of copper are about $\qty{0.23}{nm}$ apart, so the electron passes about 13 atoms between two collisions.
+An electron collides about $4 \times 10^{13}$ times each second. In the time $\tau$ the classical random speed of $\qty{1.2e5}{m/s}$ carries it the distance $\ell = v\tau = \qty{3.0}{nm}$, the mean free path. The atoms of copper are about $\qty{0.23}{nm}$ apart, so the electron passes about 13 atoms between two collisions.
 :::
 
 The model gives the right size of $\tau$, and a mean free path of a few atoms looked reasonable to Drude. But the model fails at two points.
 
 First, the temperature. In a classical gas the random speed grows as $\sqrt{T}$. If the electrons hit the ions, the mean free path does not depend on $T$, so $\tau = \ell/v$ falls as $1/\sqrt{T}$, and the resistivity should grow as $\sqrt{T}$. The data of @fig:cur-resistivity-copper show that above about $\qty{150}{K}$ the resistivity of copper grows almost in proportion to $T$, not to $\sqrt{T}$.
 
-Second, the mean free path. Quantum physics gives the electrons the Fermi speed, about $\qty{1.6e6}{m/s}$, which does not depend on the temperature. With this speed, $\ell = \qty{1.6e6}{m/s} \times \qty{2.5e-14}{s} = \qty{39}{nm}$, about 170 atoms. The electrons do not hit every ion. Quantum physics shows that an electron wave passes through a perfect, still grid of ions without any collision. It is scattered only by the vibrations of the ions, whose number grows with $T$, and by defects and foreign atoms. This explains the line of @fig:cur-resistivity-copper. The quantum physics volumes treat it. The Drude model is still useful: it gives the right form of Ohm's law, and @eq:cur-drude-sigma with a measured $\tau$ is the starting point of the theory of metals [@ashcroft1976].
+Second, the mean free path. Quantum physics gives the electrons the Fermi speed, about $\qty{1.6e6}{m/s}$, which does not depend on the temperature. With this speed, $\ell = \qty{1.6e6}{m/s} \times \qty{2.5e-14}{s} = \qty{40}{nm}$, about 170 atoms. The electrons do not hit every ion. Quantum physics shows that an electron wave passes through a perfect, still grid of ions without any collision. It is scattered only by the vibrations of the ions, whose number grows with $T$, and by defects and foreign atoms. This explains the line of @fig:cur-resistivity-copper. The quantum physics volumes treat it. The Drude model is still useful: it gives the right form of Ohm's law, and @eq:cur-drude-sigma with a measured $\tau$ is the starting point of the theory of metals [@ashcroft1976].
 
 ## Resistivity and temperature
 
@@ -164,7 +164,7 @@ This is **superconductivity**. A superconductor carries a current with no resist
 4. Use @eq:cur-alpha with your $\alpha$ to predict the resistivity of copper at $\qty{1000}{K}$ and of tungsten at $\qty{2600}{K}$. Compare with the tables.
 5. For copper, plot $\log\rho$ against $\log T$. Find the slope between $\qty{20}{K}$ and $\qty{40}{K}$ after you subtract the residual value $\qty{2.0e-11}{Ω m}$.
 
-*Results.* The fits give $\alpha = \qty{4.0e-3}{1/K}$ for copper, $\qty{4.4e-3}{1/K}$ for aluminium and $\qty{4.3e-3}{1/K}$ for tungsten. The three values are close, and all are a little larger than $1/\qty{293}{K} = \qty{3.4e-3}{1/K}$, the value for a resistivity in exact proportion to $T$. The line of copper reaches zero near $\qty{45}{K}$, not at $\qty{0}{K}$: below about $\qty{150}{K}$ the true curve bends away from the line. For copper at $\qty{1000}{K}$ the line gives $\qty{6.4e-8}{Ω m}$, and the table $\qty{6.86e-8}{Ω m}$, 7 % more. For tungsten at $\qty{2600}{K}$ the line gives $\qty{57e-8}{Ω m}$, and the table $\qty{79e-8}{Ω m}$: the line is 28 % too low. So @eq:cur-alpha is good near room temperature only. The ratio of the tungsten values at $\qty{2600}{K}$ and $\qty{293}{K}$ is 15. A lamp of $\qty{20}{Ω}$ when hot has a filament of about $\qty{1.3}{Ω}$ when cold, and at the instant you switch it on it takes 15 times its normal current. This is why lamps often fail at the instant they are switched on. The log-log slope of copper between $\qty{20}{K}$ and $\qty{40}{K}$ is 4.8, close to the $T^5$ law that the quantum theory of the vibrations of the ions gives.
+*Results.* The fits give $\alpha = \qty{4.0e-3}{1/K}$ for copper, $\qty{4.4e-3}{1/K}$ for aluminium and $\qty{4.3e-3}{1/K}$ for tungsten. The three values are close, and all are a little larger than $1/\qty{293}{K} = \qty{3.4e-3}{1/K}$, the value for a resistivity in exact proportion to $T$. The line of copper reaches zero near $\qty{45}{K}$, not at $\qty{0}{K}$: below about $\qty{150}{K}$ the true curve bends away from the line. For copper at $\qty{1000}{K}$ the line gives $\qty{6.4e-8}{Ω m}$, and the table $\qty{6.86e-8}{Ω m}$, 7 % more. For tungsten at $\qty{2600}{K}$ the line gives $\qty{58e-8}{Ω m}$, and the table $\qty{79e-8}{Ω m}$: the line is 27 % too low. So @eq:cur-alpha is good near room temperature only. The ratio of the tungsten values at $\qty{2600}{K}$ and $\qty{293}{K}$ is 15. A lamp of $\qty{20}{Ω}$ when hot has a filament of about $\qty{1.3}{Ω}$ when cold, and at the instant you switch it on it takes 15 times its normal current. This is why lamps often fail at the instant they are switched on. The log-log slope of copper between $\qty{20}{K}$ and $\qty{40}{K}$ is 4.8, close to the $T^5$ law that the quantum theory of the vibrations of the ions gives.
 
 *Doubts.* These are recommended values, not single measurements. Each comes from a smooth curve through the data of many laboratories, and its uncertainty is the judgement of the authors. Below about $\qty{100}{K}$ the resistivity depends on the purity of the sample, so the low values of the copper table hold for copper of high purity only. A wire from a shop has a residual value ten or a hundred times larger.
 :::

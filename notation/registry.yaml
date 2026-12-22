@@ -1526,3 +1526,29 @@ symbols:
     macro: '\sigma_\delta'
     meaning: the standard deviation of each part of the error of a step
     volume: F3
+  - latex: 'R_\text{eq}'
+    macro: 'R_\text{eq}'
+    meaning: the equivalent resistance of a network
+    concept: equivalent-resistance
+    volume: E1
+  - latex: 'V_\text{in}'
+    macro: 'V_\text{in}'
+    meaning: the input voltage of a divider
+    volume: E1
+  - latex: 'V_\text{out}'
+    macro: 'V_\text{out}'
+    meaning: the output voltage of a divider
+    volume: E1
+  - latex: 'V_C'
+    macro: 'V_C'
+    meaning: the voltage of a capacitor
+    volume: E1
+  - latex: 'T_\mathrm{p}'
+    macro: 'T_\mathrm{p}'
+    meaning: the period of a square wave
+    volume: E1
+  - latex: 'RC'
+    macro: 'RC'
+    meaning: the time constant of a circuit
+    concept: time-constant
+    volume: E1

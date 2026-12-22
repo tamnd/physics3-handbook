@@ -1591,6 +1591,59 @@ entries:
     vi: hệ số nhiệt của điện trở suất
     home: E1
     source: university textbooks
+  - en: junction
+    vi: nút
+    home: E1
+    source: GDPT 2018
+    note: A point of a circuit where three or more wires meet; also called nút mạng.
+  - en: branch
+    vi: nhánh
+    home: E1
+    source: GDPT 2018
+  - en: loop
+    vi: mạch vòng
+    home: E1
+    source: university textbooks
+    note: A closed path in a network; also called mắt mạng.
+  - en: junction rule
+    vi: quy tắc nút
+    home: E1
+    source: university textbooks
+    note: Kirchhoff's first rule; also called định luật nút or định luật Kirchhoff I.
+  - en: loop rule
+    vi: quy tắc vòng
+    home: E1
+    source: university textbooks
+    note: Kirchhoff's second rule; also called định luật mắt mạng or định luật Kirchhoff II.
+  - en: equivalent resistance
+    vi: điện trở tương đương
+    home: E1
+    source: GDPT 2018
+  - en: voltage divider
+    vi: mạch chia điện áp
+    home: E1
+    source: university textbooks
+    note: Also called mạch phân áp.
+  - en: potentiometer
+    vi: chiết áp
+    home: E1
+    source: university textbooks
+  - en: low-pass filter
+    vi: bộ lọc thông thấp
+    home: E1
+    source: university textbooks
+  - en: square wave
+    vi: sóng vuông
+    home: E1
+    source: university textbooks
+  - en: microcontroller
+    vi: vi điều khiển
+    home: E1
+    source: university textbooks
+  - en: electrolytic capacitor
+    vi: tụ điện hóa
+    home: E1
+    source: university textbooks
   - en: triboelectric effect
     vi: hiệu ứng ma sát điện
     home: E1
