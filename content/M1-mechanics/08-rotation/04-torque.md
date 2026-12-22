@@ -64,7 +64,7 @@ The left side contains the torques of the external forces and of the internal fo
 
 So for a rigid body on a fixed axis,
 $$ \tau_{\text{ext},z} = I\alpha . $$ {#eq:tau-i-alpha}
-@eq:tau-i-alpha has [the form of the second law]{.idx key="Newton's second law!for rotation"}. The net external torque takes the place of the net force, the moment of inertia takes the place of the mass, and the angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity quickly.
+@eq:tau-i-alpha has [the form of the second law]{.idx key="Newton's second law!for rotation"}. The net external torque takes the place of the net force, and the moment of inertia that of the mass. The angular acceleration takes the place of the acceleration. A body with a large moment of inertia needs a large torque to change its angular velocity quickly.
 
 ::: figure fig:torque-derivation-particles {fig=m1-08-torque-derivation-particles width=0.65}
 Two particles $i$ and $j$ of a body on the axis O pull on each other with equal and opposite forces along the line between them.

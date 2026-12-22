@@ -24,7 +24,7 @@ The work of the external torques on a rigid body on a fixed axis equals the chan
 
 Divide @eq:work-torque by the time $\mathrm{d}t$ of the small turn. [The rate at which a torque does work]{.idx key="power!of a torque"} on the body is
 $$ P = \frac{\mathrm{d}W}{\mathrm{d}t} = \tau\omega . $$ {#eq:power-torque}
-This is the rule $P = \mathbf{F}\cdot\mathbf{v}$ of @eq:power-force-velocity for the turn: the torque takes the place of the force and the angular velocity takes the place of the speed. So the same power can come from a large torque at a slow turn or from a small torque at a fast turn. A car engine with a torque of $\qty{200}{N m}$ at 3000 rpm, which is $\qty{314}{rad/s}$, gives $\qty{200}{N m} \times \qty{314}{rad/s} = \qty{62.8}{kW}$.
+This is the rule $P = \mathbf{F}\cdot\mathbf{v}$ of @eq:power-force-velocity for the turn. The torque takes the place of the force, and the angular velocity takes the place of the speed. So the same power can come from a large torque at a slow turn or from a small torque at a fast turn. A car engine with a torque of $\qty{200}{N m}$ at 3000 rpm, which is $\qty{314}{rad/s}$, gives $\qty{200}{N m} \times \qty{314}{rad/s} = \qty{62.8}{kW}$.
 
 ## Gears
 

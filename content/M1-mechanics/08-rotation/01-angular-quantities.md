@@ -97,7 +97,7 @@ The tips of the blades of the fan of @ex:fan-stops are at $r = \qty{0.15}{m}$ fr
 
 ## The angular velocity as a vector
 
-A number with a sign is enough for a turn about one fixed axis. But two wheels can turn equally fast about axes that point in different directions. To describe this we use a vector. The vector $\boldsymbol{\omega}$ points along the axis, and its size is the angular speed. Its sense comes from the [right-hand rule]{.idx}: curl the fingers of the right hand in the sense of the turn, and the thumb points along $\boldsymbol{\omega}$. A wheel that turns counterclockwise when you look down on it has $\boldsymbol{\omega}$ pointing up, as @fig:right-hand-rule shows.
+A number with a sign is enough for a turn about one fixed axis. But two wheels can turn equally fast about axes that point in different directions. To describe this we use a vector. The vector $\boldsymbol{\omega}$ points along the axis, and its size is the angular speed. Its sense comes from the [right-hand rule]{.idx}. Curl the fingers of the right hand in the sense of the turn, and the thumb points along $\boldsymbol{\omega}$. A wheel that turns counterclockwise when you look down on it has $\boldsymbol{\omega}$ pointing up, as @fig:right-hand-rule shows.
 
 ::: figure fig:right-hand-rule {fig=m1-08-right-hand-rule width=0.75}
 The sense of the angular velocity. (a) Seen from above, the disc turns counterclockwise, and $\boldsymbol{\omega}$ points up. (b) Seen from above, the disc turns clockwise, and $\boldsymbol{\omega}$ points down.

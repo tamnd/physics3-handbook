@@ -107,7 +107,7 @@ The **radius of gyration** $k$ of a body of mass $M$ about an axis is the radius
 $$ I = Mk^2 , \qquad k = \sqrt{I/M} . $$ {#eq:radius-of-gyration}
 :::
 
-For a disc, $k = \sqrt{1/2}\,R = 0.71R$: a ring of radius $0.71R$ with the mass of the disc has the same $I$ as the disc, as @fig:radius-of-gyration (a) shows. For a ball, $k = \sqrt{2/5}\,R = 0.63R$. The ratio $k/R$ compares bodies of different sizes: the smaller it is, the nearer to the axis is the mass.
+For a disc, $k = \sqrt{1/2}\,R = 0.71R$. A ring of radius $0.71R$ with the mass of the disc has the same $I$ as the disc, as @fig:radius-of-gyration (a) shows. For a ball, $k = \sqrt{2/5}\,R = 0.63R$. The ratio $k/R$ compares bodies of different sizes: the smaller it is, the nearer to the axis is the mass.
 
 ::: figure fig:radius-of-gyration {fig=m1-08-radius-of-gyration width=0.9}
 (a) A disc of radius $R$ and a thin ring of radius $k = 0.71R$ with the same mass and the same moment of inertia. (b) The ratio $k/R$ for five bodies. The Earth has the lowest value, because its mass is concentrated toward its centre.

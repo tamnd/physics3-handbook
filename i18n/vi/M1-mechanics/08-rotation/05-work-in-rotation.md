@@ -1,7 +1,7 @@
 ---
 title: Công và công suất trong chuyển động quay
 source: content/M1-mechanics/08-rotation/05-work-in-rotation.md
-source_hash: "0ac75b9e"
+source_hash: "7ad9df5f"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

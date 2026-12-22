@@ -1,7 +1,7 @@
 ---
 title: Mômen lực
 source: content/M1-mechanics/08-rotation/04-torque.md
-source_hash: "1e92bf1b"
+source_hash: "56e1a61a"
 translator: agent:m1ch08
 reviewed_by: ""
 ---

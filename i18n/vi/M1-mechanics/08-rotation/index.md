@@ -1,7 +1,7 @@
 ---
 title: Chuyển động quay quanh một trục cố định
 source: content/M1-mechanics/08-rotation/index.md
-source_hash: "324199b2"
+source_hash: "77967b81"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
