@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-02-chords-tangent.py in Vietnamese.
+'$3.0\,\mathrm{m/s}$': '$3{,}0\,\mathrm{m/s}$'
+'$2.5\,\mathrm{m/s}$': '$2{,}5\,\mathrm{m/s}$'
+'$2.25\,\mathrm{m/s}$': '$2{,}25\,\mathrm{m/s}$'
+'$\text{tangent, } 2.0\,\mathrm{m/s}$': '$\text{tiếp tuyến, } 2{,}0\,\mathrm{m/s}$'
+'A graph of position x from 0 to 10 metres against time t from 0 to 4.5 seconds. A curve rises from the origin, slowly at first and then more steeply. Three straight chords start at the point P at 2 seconds and 2 metres and end on the curve at 4, 3 and 2.5 seconds; they are marked 3.0 m/s, 2.5 m/s and 2.25 m/s. A dashed straight line touches the curve at P and is marked tangent, 2.0 m/s.': 'Đồ thị vị trí x từ 0 đến 10 mét theo thời gian t từ 0 đến 4,5 giây. Một đường cong đi lên từ gốc tọa độ, lúc đầu chậm, sau đó dốc hơn. Ba dây cung thẳng bắt đầu ở điểm P tại 2 giây và 2 mét và kết thúc trên đường cong tại 4, 3 và 2,5 giây; chúng được ghi 3,0 m/s, 2,5 m/s và 2,25 m/s. Một đường thẳng nét đứt chạm vào đường cong tại P và được ghi tiếp tuyến, 2,0 m/s.'

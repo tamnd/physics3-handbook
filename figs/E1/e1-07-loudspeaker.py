@@ -47,10 +47,10 @@ def speaker(a, b):
     a.polygon([(-1.0, -0.3), (-0.2, -0.3), (-0.2, 0.3), (-1.0, 0.3)], fill=IRON, color="ink", width=style.CTRL)
     for s in (1, -1):
         a.arrow((-0.3, s * 0.3), (-0.3, s * 0.48), color="accent", width=style.CTRL)
-    a.text((-0.7, 1.0), "magnet", pos="center", size="footnotesize")
+    a.text((-0.7, 1.45), "magnet", pos="above", size="small")
     a.text((-0.6, 0.0), "iron", pos="center", size="footnotesize")
     a.text((0.9, 1.0), "cone", pos="right", size="small")
-    a.text((0.1, 0.38), "coil", pos="above right", size="small")
+    a.text((0.12, 0.3), "coil", pos="below right", size="small")
     a.arrow((1.5, 0), (2.0, 0), color="ink", width=style.VECTOR, label=r"\mathbf{F}", pos="above")
     a.caption = "cut in half"
 

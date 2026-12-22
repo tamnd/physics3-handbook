@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-01-drag-crisis.py in Vietnamese.
+'footballs': 'các quả bóng đá'
+'shot': 'quả tạ'
+'football': 'bóng đá'
+'ping-pong': 'bóng bàn'
+'beach': 'bóng bãi biển'
+? 'A graph of the drag coefficient, from 0 to 0.5, against the Reynolds number on a logarithmic axis from ten thousand to one million. The curve stays near 0.4 to 0.45 up to about two hundred thousand, then falls steeply to a minimum near 0.09 at about four hundred and forty thousand, and rises a little after. A shaded band from 220 thousand to 300 thousand marks the crisis of footballs. Four marks on the horizontal axis show the ping-pong ball, the shot, the beach ball and the football, from left to right.'
+: 'Một đồ thị của hệ số cản, từ 0 tới 0,5, theo số Reynolds trên một trục logarit từ mười nghìn tới một triệu. Đường cong giữ gần 0,4 tới 0,45 cho tới khoảng hai trăm nghìn, rồi giảm dốc tới một cực tiểu gần 0,09 ở khoảng bốn trăm bốn mươi nghìn, và tăng lên một chút sau đó. Một dải tô bóng từ 220 nghìn tới 300 nghìn đánh dấu khủng hoảng lực cản của bóng đá. Bốn vạch trên trục ngang chỉ quả bóng bàn, quả tạ, quả bóng bãi biển và quả bóng đá, từ trái sang phải.'

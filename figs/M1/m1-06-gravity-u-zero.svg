@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.83pt" height="111.39pt" viewBox="0 0 303.83 111.39">
 <!-- figure m1-06-gravity-u-zero from figs/M1/m1-06-gravity-u-zero.py, function zero; fig:gravity-u-zero -->
-<metadata id="m3-figure">{"name": "m1-06-gravity-u-zero", "source": "figs/M1/m1-06-gravity-u-zero.py", "function": "zero", "labels": ["fig:gravity-u-zero"], "sha256": "99db2b9f5f8fd28cb4ac7064340bda7fc97e42a7cde32baf238470ae0e0c230f", "alt": "A side view: a floor, a table 0.8 metres high and a shelf at 1.8 metres on a wall. A ball sits on the shelf, and a dashed copy shows it on the table. Two scales at the side give its potential energy: with the zero at the floor, 8.8 joules on the shelf and 3.9 joules on the table; with the zero at the table, 4.9 joules and 0. The change is minus 4.9 joules for both."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-gravity-u-zero", "source": "figs/M1/m1-06-gravity-u-zero.py", "function": "zero", "labels": ["fig:gravity-u-zero"], "sha256": "e0ceb50cb610c36e81872a73371a4efddd09831af2bf6409217539feaa682e5a", "alt": "A side view: a floor, a table 0.8 metres high and a shelf at 1.8 metres on a wall. A ball sits on the shelf, and a dashed copy shows it on the table. Two scales at the side give its potential energy: with the zero at the floor, 8.8 joules on the shelf and 3.9 joules on the table; with the zero at the table, 4.9 joules and 0. The change is minus 4.9 joules for both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-01-step-error.py in Vietnamese.
+'$\text{error}\;(\mathrm{m})$': '$\text{sai số}\;(\mathrm{m})$'
+'Euler': 'Euler'
+'RK4': 'RK4'
+? 'A graph on logarithmic axes of the error of the position after 1 second, in metres, from 10 to the minus 11 to 1, against the time step in seconds, from 0.005 to 0.25. Two lines of points fall to the left. The Euler points fall slowly, with slope 1, from about 1 metre at 0.2 seconds to about 3 centimetres at the smallest step. The RK4 points fall with slope 4, from about 3 hundredths of a millimetre to about 3 times 10 to the minus 11 metres.'
+: 'Một đồ thị trên các trục logarit của sai số của vị trí sau 1 giây, tính bằng mét, từ 10 mũ trừ 11 tới 1, theo bước thời gian tính bằng giây, từ 0,005 tới 0,25. Hai dãy điểm đi xuống về bên trái. Các điểm Euler đi xuống chậm, với độ dốc 1, từ khoảng 1 mét ở 0,2 giây tới khoảng 3 xentimét ở bước nhỏ nhất. Các điểm RK4 đi xuống với độ dốc 4, từ khoảng 3 phần trăm milimét tới khoảng 3 nhân 10 mũ trừ 11 mét.'

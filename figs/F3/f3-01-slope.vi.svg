@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.35pt" height="172.37pt" viewBox="0 0 231.35 172.37">
 <!-- figure f3-01-slope from figs/F3/f3-01-slope.py, function slope; fig:vec-slope -->
-<metadata id="m3-figure">{"name": "f3-01-slope", "source": "figs/F3/f3-01-slope.py", "function": "slope", "labels": ["fig:vec-slope"], "sha256": "eb349b28541446a8a02b21b988eef15e83681898b86e33bb9b528e12e10fe169", "alt": "A wedge that rises to the left at the angle alpha, with a box on its slope. Small tilted axes: x points down the slope and y points out of the slope. From the box, the weight m g points straight down. Two thin arrows show its parts: m g sin alpha down the slope and m g cos alpha into the slope, with dashed lines that close the rectangle. The angle alpha is marked between the weight and the direction into the slope."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-slope", "source": "figs/F3/f3-01-slope.py", "function": "slope", "labels": ["fig:vec-slope"], "sha256": "eb349b28541446a8a02b21b988eef15e83681898b86e33bb9b528e12e10fe169", "sidecar": "2e4470aa478167ca2b88b334718df9c706dc73ce61766a96f0b6ba0576513f40", "alt": "A wedge that rises to the left at the angle alpha, with a box on its slope. Small tilted axes: x points down the slope and y points out of the slope. From the box, the weight m g points straight down. Two thin arrows show its parts: m g sin alpha down the slope and m g cos alpha into the slope, with dashed lines that close the rectangle. The angle alpha is marked between the weight and the direction into the slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

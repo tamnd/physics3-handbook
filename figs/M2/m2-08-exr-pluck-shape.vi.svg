@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.32pt" height="108.23pt" viewBox="0 0 302.32 108.23">
 <!-- figure m2-08-exr-pluck-shape from figs/M2/m2-08-exr-pluck-shape.py, function exr_pluck_shape; fig:stw-exr-pluck-shape -->
-<metadata id="m3-figure">{"name": "m2-08-exr-pluck-shape", "source": "figs/M2/m2-08-exr-pluck-shape.py", "function": "exr_pluck_shape", "labels": ["fig:stw-exr-pluck-shape"], "sha256": "9e0824b6714a549336327bbb0ee1e40aa750e136df8a3239a8bfcaad2c71eec2", "alt": "A string held at both ends, pushed aside by a flat bar. It rises in a straight line from the left end to the height h at one third of the length, runs flat to two thirds, and falls in a straight line to the right end."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-exr-pluck-shape", "source": "figs/M2/m2-08-exr-pluck-shape.py", "function": "exr_pluck_shape", "labels": ["fig:stw-exr-pluck-shape"], "sha256": "9e0824b6714a549336327bbb0ee1e40aa750e136df8a3239a8bfcaad2c71eec2", "sidecar": "21b198f329752ffb86979f0a71e2adc73f65a36f41537841843b44f4676d989c", "alt": "A string held at both ends, pushed aside by a flat bar. It rises in a straight line from the left end to the height h at one third of the length, runs flat to two thirds, and falls in a straight line to the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

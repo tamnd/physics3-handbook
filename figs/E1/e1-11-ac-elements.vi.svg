@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.59pt" height="133.51pt" viewBox="0 0 376.59 133.51">
 <!-- figure e1-11-ac-elements from figs/E1/e1-11-ac-elements.py, function ac_elements; fig:lac-ac-elements -->
-<metadata id="m3-figure">{"name": "e1-11-ac-elements", "source": "figs/E1/e1-11-ac-elements.py", "function": "ac_elements", "labels": ["fig:lac-ac-elements"], "sha256": "4b6d845593f4db545c8a3d468ce42c24f39855bc3db9697862de7a361f97261f", "alt": "Three graphs of a voltage and a current, each over its amplitude, against time over one period, from 0 to 1.5. For a resistor the two cosine curves lie on top of each other. For a coil the voltage curve peaks at 0.75 and the current at 1, so the voltage is a quarter of a period ahead. For a capacitor the current peaks at 0.75 and the voltage at 1, so the current is a quarter of a period ahead."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-ac-elements", "source": "figs/E1/e1-11-ac-elements.py", "function": "ac_elements", "labels": ["fig:lac-ac-elements"], "sha256": "4b6d845593f4db545c8a3d468ce42c24f39855bc3db9697862de7a361f97261f", "sidecar": "36501679dbd14b3c9a9e7607c028f2d5ccc6690cda21a7dbfefb74b6636c5e45", "alt": "Three graphs of a voltage and a current, each over its amplitude, against time over one period, from 0 to 1.5. For a resistor the two cosine curves lie on top of each other. For a coil the voltage curve peaks at 0.75 and the current at 1, so the voltage is a quarter of a period ahead. For a capacitor the current peaks at 0.75 and the voltage at 1, so the current is a quarter of a period ahead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

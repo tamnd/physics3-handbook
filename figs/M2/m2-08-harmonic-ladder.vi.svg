@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.7pt" height="164.58pt" viewBox="0 0 246.7 164.58">
 <!-- figure m2-08-harmonic-ladder from figs/M2/m2-08-harmonic-ladder.py, function harmonic_ladder; fig:stw-harmonic-ladder -->
-<metadata id="m3-figure">{"name": "m2-08-harmonic-ladder", "source": "figs/M2/m2-08-harmonic-ladder.py", "function": "harmonic_ladder", "labels": ["fig:stw-harmonic-ladder"], "sha256": "0810f0d4a55bfb8707d5a0e15b9c46596d8fc81a3237b99351f9ca8cec7b18e0", "alt": "A graph of the frequency of each mode divided by the fundamental, against the mode number from 1 to 9. The string gives a straight line through 1, 2, 3 and so on. The points of a chain of nine beads lie on the line for the first few modes and then bend below it; at mode 9 the chain is at about 6.3 instead of 9."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-harmonic-ladder", "source": "figs/M2/m2-08-harmonic-ladder.py", "function": "harmonic_ladder", "labels": ["fig:stw-harmonic-ladder"], "sha256": "0810f0d4a55bfb8707d5a0e15b9c46596d8fc81a3237b99351f9ca8cec7b18e0", "sidecar": "7be70ac262c540d66b3a12e795607aa163eadb40c1676a39c3ca163d012944db", "alt": "A graph of the frequency of each mode divided by the fundamental, against the mode number from 1 to 9. The string gives a straight line through 1, 2, 3 and so on. The points of a chain of nine beads lie on the line for the first few modes and then bend below it; at mode 9 the chain is at about 6.3 instead of 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

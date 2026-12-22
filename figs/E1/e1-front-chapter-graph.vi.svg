@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.72pt" height="109.78pt" viewBox="0 0 376.72 109.78">
 <!-- figure e1-front-chapter-graph from figs/E1/e1-front-chapter-graph.py, function chapter_graph; fig:e1-chapter-graph -->
-<metadata id="m3-figure">{"name": "e1-front-chapter-graph", "source": "figs/E1/e1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:e1-chapter-graph"], "sha256": "11845cb9952918a496d63ba5f8be6b89f023d065ee98bcfc52c8b3c2f0c526ed", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Electrostatics is on the left, Part II Currents and magnetism in the middle, Part III Induction and waves on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
+<metadata id="m3-figure">{"name": "e1-front-chapter-graph", "source": "figs/E1/e1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:e1-chapter-graph"], "sha256": "11845cb9952918a496d63ba5f8be6b89f023d065ee98bcfc52c8b3c2f0c526ed", "sidecar": "b17c5edcead20d7bdaf70f187e61c00f042e0a2b5e55b9136b73647118cdd847", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Electrostatics is on the left, Part II Currents and magnetism in the middle, Part III Induction and waves on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

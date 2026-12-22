@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-02-triangular-sum.py in Vietnamese.
+'(a)~one reading': '(a)~một số đọc'
+'(b)~the difference': '(b)~hiệu'
+'error (mm)': 'sai số (mm)'
+'density (1/mm)': 'mật độ (1/mm)'
+'each end': 'mỗi đầu'
+'10 000 simulated pairs': '10 000 cặp mô phỏng'
+'Two graphs at one scale, against the error in millimetres from -1 to 1. (a) A rectangle from -0.5 to 0.5 with the height 1 per millimetre, labelled each end. (b) A histogram of 20 bars, labelled 10 000 simulated pairs, highest near 0 and falling off evenly to zero at -1 and +1, with a triangle drawn over it that has its peak of 1 per millimetre at 0 and its feet at -1 and +1.': 'Hai đồ thị cùng một tỉ lệ, theo sai số tính bằng milimét từ -1 đến 1. (a) Một hình chữ nhật từ -0,5 đến 0,5 với chiều cao 1 trên milimét, ghi mỗi đầu. (b) Một biểu đồ tần suất gồm 20 cột, ghi 10 000 cặp mô phỏng, cao nhất gần 0 và giảm đều về không tại -1 và +1, với một tam giác vẽ chồng lên có đỉnh 1 trên milimét tại 0 và chân tại -1 và +1.'

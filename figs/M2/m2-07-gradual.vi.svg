@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.44pt" height="130.16pt" viewBox="0 0 375.44 130.16">
 <!-- figure m2-07-gradual from figs/M2/m2-07-gradual.py, function gradual; fig:trw-gradual -->
-<metadata id="m3-figure">{"name": "m2-07-gradual", "source": "figs/M2/m2-07-gradual.py", "function": "gradual", "labels": ["fig:trw-gradual"], "sha256": "f009ef03363eb610faf54afa53b13715ed5369a9d828e5cf1c7f5054107b2e5d", "alt": "(a) The outline of the bell of a trumpet, a tube that widens slowly and then fast at its open end. (b) A graph of the size of the reflection coefficient against the length of a gradual change in wavelengths, from 0 to 3. It starts at 0.8 for a sudden step, falls fast to nearly zero at half a wavelength, and stays below about 0.02 beyond one wavelength."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-gradual", "source": "figs/M2/m2-07-gradual.py", "function": "gradual", "labels": ["fig:trw-gradual"], "sha256": "f009ef03363eb610faf54afa53b13715ed5369a9d828e5cf1c7f5054107b2e5d", "sidecar": "8de804c621265e0b6f2fa632b84b86b05f87576765b4cfb496aaa3e74336d56b", "alt": "(a) The outline of the bell of a trumpet, a tube that widens slowly and then fast at its open end. (b) A graph of the size of the reflection coefficient against the length of a gradual change in wavelengths, from 0 to 3. It starts at 0.8 for a sudden step, falls fast to nearly zero at half a wavelength, and stays below about 0.02 beyond one wavelength."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

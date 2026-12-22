@@ -14,7 +14,7 @@ Bài thực hành với chiếc li rượu. (a) Mode thấp nhất của miệng
 
 ## Mode của miệng li
 
-Khi bạn gõ một chiếc li, miệng li bị uốn. Ở mode thấp nhất, nó thành một hình bầu dục rộng theo một hướng, rồi một hình bầu dục rộng theo hướng vuông góc, và cứ thế, như trong @fig:rsn-lab-setup (a). Bốn điểm của miệng li, cách các điểm rộng nhất $45^\circ$, gần như đứng yên. Chúng là các nút, và bốn điểm rộng nhất là các bụng. Một cú gõ ở một bụng kích thích mode tốt nhất, và micro nghe nó rõ nhất ở gần một bụng. Thủy tinh mỏng chỉ uốn rất ít, nhưng miệng li đẩy không khí ở cả hai phía, nên chiếc li ngân thành một nốt trong ở vài trăm tới một nghìn hertz. Tiếng ngân kéo dài một giây hay hơn, nên $Q$ cỡ vài trăm hay hơn.
+Khi bạn gõ một chiếc li, miệng li bị uốn. Ở mode thấp nhất, nó thành một hình bầu dục rộng theo một hướng, rồi một hình bầu dục rộng theo hướng vuông góc, và cứ thế, như trong @fig:rsn-lab-setup (a). Bốn điểm của miệng li, cách các điểm rộng nhất $45^\circ$, gần như đứng yên. Chúng là các nút, và bốn điểm rộng nhất là các bụng. Một cú gõ ở một bụng kích thích mode tốt nhất, và micro nghe nó rõ nhất ở gần một bụng. Thủy tinh mỏng chỉ uốn rất ít, nhưng miệng li đẩy không khí ở cả hai phía, nên chiếc li ngân thành một nốt trong ở vài trăm tới một nghìn héc. Tiếng ngân kéo dài một giây hay hơn, nên $Q$ cỡ vài trăm hay hơn.
 
 ## Bài thực hành
 
@@ -44,7 +44,7 @@ Miết miệng li bằng một ngón tay ướt hoặc gõ nhẹ vào nó, và g
 
 Mô hình cho miệng li tần số riêng $f_0 = \qty{810.0}{Hz}$ và $Q = 900$. Hai con số này quyết định mọi thứ khác. Hệ số tắt dần là $\gamma = 2\pi f_0/Q = \qty{5.655}{1/s}$, độ rộng toàn phần là $\Delta f = f_0/Q = \qty{0.900}{Hz}$, và biên độ của một tiếng ngân tự do giảm đi $e$ lần trong $2/\gamma = \qty{0.354}{s}$. Trong lần quét, micro cũng nghe âm thanh trực tiếp của âm phát ra, bằng 0,030 lần biên độ đỉnh của chiếc li và cùng pha với lực tác dụng lên chiếc li. Mỗi biên độ quét có một sai số ngẫu nhiên 1,5 %. Trong tiếng ngân, mỗi biên độ có một sai số ngẫu nhiên 2 %, và tiếng ồn của phòng, 0,004, cộng thêm vào nó. Mọi biên độ đều theo đơn vị của ứng dụng, đặt sao cho chiếc li cho khoảng 1 ở đỉnh của nó.
 
-Cú gõ ở bước 2 cho đỉnh của phổ ở $\qty{810}{Hz}$. Một phổ của $\qty{1}{s}$ âm thanh chỉ phân giải được khoảng $\qty{1}{Hz}$, nên cú gõ cho $f_0$ chính xác tới khoảng nửa hertz. Như vậy là đủ để đặt tâm cho lần quét.
+Cú gõ ở bước 2 cho đỉnh của phổ ở $\qty{810}{Hz}$. Một phổ của $\qty{1}{s}$ âm thanh chỉ phân giải được khoảng $\qty{1}{Hz}$, nên cú gõ cho $f_0$ chính xác tới khoảng nửa héc. Như vậy là đủ để đặt tâm cho lần quét.
 
 Bảng dưới đây cho tiếng ngân cứ mỗi $\qty{0.1}{s}$; bộ dữ liệu có nó cứ mỗi $\qty{0.05}{s}$.
 
@@ -59,7 +59,7 @@ Bảng dưới đây cho tiếng ngân cứ mỗi $\qty{0.1}{s}$; bộ dữ li�
 | 0,6 | 0,1815 | $-1{,}706$ | 1,4 | 0,0196 | $-3{,}932$ |
 | 0,7 | 0,1382 | $-1{,}979$ | 1,5 | 0,0146 | $-4{,}227$ |
 
-Bảng dưới đây cho cả 41 biên độ của lần quét, $f$ tính bằng hertz.
+Bảng dưới đây cho cả 41 biên độ của lần quét, $f$ tính bằng héc.
 
 | $f$ | $a$ | $f$ | $a$ | $f$ | $a$ | $f$ | $a$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -101,11 +101,11 @@ Bạn có thể kiểm tra độ rộng bằng tay. Một nửa của đỉnh 1,
 
 Tiếng ngân cho $Q = 905 \pm 5$ và độ rộng cho $Q = 905 \pm 13$. Hai phương pháp khớp nhau, như @eq:rsn-width-time nói chúng phải thế: độ rộng theo tần số và sự tắt dần theo thời gian là hai mặt của cùng một sự tắt dần. Mô hình đã đặt vào $Q = 900$. Tiếng ngân cách nó $1{,}1$ sai số chuẩn, độ rộng cách nó chưa tới một. Cả hai phương pháp đều tìm lại được $f_0$ và $Q$ từ các số đo có sai số vài phần trăm.
 
-Hai phương pháp không đòi hỏi cùng một sự cẩn thận. Tiếng ngân cần một cú gõ, một đồng hồ, và một thang biên độ như nhau ở mọi mức. Một thừa số trong mọi số đo cộng một hằng số vào $\ln a$ và không làm thay đổi hệ số góc. Một ứng dụng cho mức $L$ theo đềxiben cho trực tiếp hệ số góc, vì $\ln a = L\ln10/20$. Một mức giảm 24,4 đềxiben trong một giây ứng với hệ số góc $\qty{-2.81}{1/s}$. Lần quét cần một máy phát âm có tần số ổn định tới vài phần trăm của một hertz, và sự kiên nhẫn. Mỗi âm phải kéo dài đủ lâu để quá trình quá độ tắt đi, vài lần $2Q/\omega_0 = \qty{0.35}{s}$. Một lần quét liên tục phải chậm hơn $\pi\Delta f^2 = \qty{2.5}{Hz/s}$ (@exr:rsn-sweep). Các bước $\qty{0.1}{Hz}$ mỗi $\qty{3}{s}$ chậm hơn thế rất nhiều.
+Hai phương pháp không đòi hỏi cùng một sự cẩn thận. Tiếng ngân cần một cú gõ, một đồng hồ, và một thang biên độ như nhau ở mọi mức. Một thừa số trong mọi số đo cộng một hằng số vào $\ln a$ và không làm thay đổi hệ số góc. Một ứng dụng cho mức $L$ theo đềxiben cho trực tiếp hệ số góc, vì $\ln a = L\ln10/20$. Một mức giảm 24,4 đềxiben trong một giây ứng với hệ số góc $\qty{-2.81}{1/s}$. Lần quét cần một máy phát âm có tần số ổn định tới vài phần trăm của một héc, và sự kiên nhẫn. Mỗi âm phải kéo dài đủ lâu để quá trình quá độ tắt đi, vài lần $2Q/\omega_0 = \qty{0.35}{s}$. Một lần quét liên tục phải chậm hơn $\pi\Delta f^2 = \qty{2.5}{Hz/s}$ (@exr:rsn-sweep). Các bước $\qty{0.1}{Hz}$ mỗi $\qty{3}{s}$ chậm hơn thế rất nhiều.
 
 ## Điều mà một chiếc li thật thêm vào
 
-Một chiếc li thật không tròn hoàn hảo. Thành li của nó dày hơn một chút ở một phía, và khi đó hai hình bầu dục của @fig:rsn-lab-setup (a) có tần số hơi khác nhau. Miệng li có hai mode, một [cặp đôi]{.idx key="li rượu!cặp đôi"}, cách nhau một phần của hertz hay vài hertz. Một cú gõ kích thích cả hai, và khi đó tiếng ngân có phách, với tần số phách bằng khoảng cách giữa chúng. Một lần quét có thể cho thấy hai đỉnh, hoặc một đỉnh quá rộng. Hãy gõ ở vài điểm của miệng li và tìm phách trong tiếng ngân trước khi tin vào một giá trị $Q$ duy nhất.
+Một chiếc li thật không tròn hoàn hảo. Thành li của nó dày hơn một chút ở một phía, và khi đó hai hình bầu dục của @fig:rsn-lab-setup (a) có tần số hơi khác nhau. Miệng li có hai mode, một [cặp đôi]{.idx key="li rượu!cặp đôi"}, cách nhau một phần của héc hay vài héc. Một cú gõ kích thích cả hai, và khi đó tiếng ngân có phách, với tần số phách bằng khoảng cách giữa chúng. Một lần quét có thể cho thấy hai đỉnh, hoặc một đỉnh quá rộng. Hãy gõ ở vài điểm của miệng li và tìm phách trong tiếng ngân trước khi tin vào một giá trị $Q$ duy nhất.
 
 Một ngón tay ướt miết quanh miệng li cũng làm chiếc li hát lên. Ma sát của một ngón tay ướt lớn hơn khi nó trượt chậm, nên nó đẩy mạnh hơn khi miệng li chuyển động cùng chiều với ngón tay so với khi miệng li chuyển động ngược chiều. Vì vậy ma sát nuôi chuyển động cùng pha với vận tốc của nó, như những người đi bộ trên Cầu Thiên niên kỉ trong @sec:rsn-applications. Đây là một [lực cưỡng bức mà chuyển động tự tạo ra cho mình]{.idx key="dao động tự kích"}, và tần số của nó là $f_0$ dù ngón tay đi nhanh hay chậm.
 

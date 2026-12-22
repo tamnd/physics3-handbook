@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.88pt" height="149.95pt" viewBox="0 0 291.88 149.95">
 <!-- figure a1-01-exr-lab-hcmc from figs/A1/a1-01-exr-lab-hcmc.py, function lab_hcmc; fig:sky-exr-lab-hcmc -->
-<metadata id="m3-figure">{"name": "a1-01-exr-lab-hcmc", "source": "figs/A1/a1-01-exr-lab-hcmc.py", "function": "lab_hcmc", "labels": ["fig:sky-exr-lab-hcmc"], "sha256": "ee6611e03572a181764450ea3850a6268ea57f7e1087d132f7ef6be24f716e4c", "alt": "A graph of the ten readings of the altitude of Polaris made in Ho Chi Minh City, in degrees, against the number of the reading from 1 to 10: 11.4, 11.9, 11.2, 11.6, 12.1, 11.5, 11.8, 11.3, 11.7 and 11.6. A horizontal line marks their mean, 11.61 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-exr-lab-hcmc", "source": "figs/A1/a1-01-exr-lab-hcmc.py", "function": "lab_hcmc", "labels": ["fig:sky-exr-lab-hcmc"], "sha256": "ee6611e03572a181764450ea3850a6268ea57f7e1087d132f7ef6be24f716e4c", "sidecar": "a6ae235d9be5e84acbc525c2c4426fefded6e600bde4094263954c9f23e74a41", "alt": "A graph of the ten readings of the altitude of Polaris made in Ho Chi Minh City, in degrees, against the number of the reading from 1 to 10: 11.4, 11.9, 11.2, 11.6, 12.1, 11.5, 11.8, 11.3, 11.7 and 11.6. A horizontal line marks their mean, 11.61 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

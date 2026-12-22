@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.52pt" height="133.41pt" viewBox="0 0 205.52 133.41">
 <!-- figure m1-06-work-friction-path from figs/M1/m1-06-work-friction-path.py, function top; fig:work-friction-path -->
-<metadata id="m3-figure">{"name": "m1-06-work-friction-path", "source": "figs/M1/m1-06-work-friction-path.py", "function": "top", "labels": ["fig:work-friction-path"], "sha256": "6aebdf861cb10065c1c7bd415135186e326ee57220bd46257293521648ad2cc7", "alt": "A view from above. The points A and B are 4 metres apart. A straight path joins them. A bent path goes from A up to a corner and down to B, with two legs of 3 metres each. The labels give the work of friction on each path: minus F_f,k times 4 metres, and minus F_f,k times 6 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-work-friction-path", "source": "figs/M1/m1-06-work-friction-path.py", "function": "top", "labels": ["fig:work-friction-path"], "sha256": "6aebdf861cb10065c1c7bd415135186e326ee57220bd46257293521648ad2cc7", "sidecar": "9a204e873bef3147e2befc3daea194e58b24bcc88ab84def48fe28f6b46a2061", "alt": "A view from above. The points A and B are 4 metres apart. A straight path joins them. A bent path goes from A up to a corner and down to B, with two legs of 3 metres each. The labels give the work of friction on each path: minus F_f,k times 4 metres, and minus F_f,k times 6 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

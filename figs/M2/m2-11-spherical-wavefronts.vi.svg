@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.73pt" height="176.88pt" viewBox="0 0 366.73 176.88">
 <!-- figure m2-11-spherical-wavefronts from figs/M2/m2-11-spherical-wavefronts.py, function spherical; fig:wsp-spherical-wavefronts -->
-<metadata id="m3-figure">{"name": "m2-11-spherical-wavefronts", "source": "figs/M2/m2-11-spherical-wavefronts.py", "function": "spherical", "labels": ["fig:wsp-spherical-wavefronts"], "sha256": "d23baa26b209017ffd7a2a374f656714ee9abd37c97c9396c123864489c2fe65", "alt": "Two panels. Left: concentric circles one wavelength apart round a small source S, with an arrow r from S to a circle and a small box far out where the circles look almost straight. Right: the wave along one ray against the distance r, a cosine whose height falls as one over r, between two dashed grey curves plus and minus C over r."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-spherical-wavefronts", "source": "figs/M2/m2-11-spherical-wavefronts.py", "function": "spherical", "labels": ["fig:wsp-spherical-wavefronts"], "sha256": "d23baa26b209017ffd7a2a374f656714ee9abd37c97c9396c123864489c2fe65", "sidecar": "06af947811eee4a4fddac9716eb9bf18e8e7e62249e3246e4da1e38923573459", "alt": "Two panels. Left: concentric circles one wavelength apart round a small source S, with an arrow r from S to a circle and a small box far out where the circles look almost straight. Right: the wave along one ray against the distance r, a cosine whose height falls as one over r, between two dashed grey curves plus and minus C over r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

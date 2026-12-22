@@ -1,6 +1,5 @@
 # The labels of figs/E1/e1-07-balance.py in Vietnamese.
 'scale': 'cân'
-'$\mathbf{F}_\text{on magnet}$': '$\mathbf{F}_\text{lên nam châm}$'
 '(a)~the set-up': '(a)~cách bố trí'
 '(b)~the reading': '(b)~số chỉ của cân'
 'Two panels. The first shows a U-shaped magnet standing on a kitchen scale, with the north pole on the left and the south pole on the right of a gap. A wire held from above by a stand passes through the gap, with the current out of the page. An arrow on the wire points up, the force of the field; an arrow on the magnet points down, the force of the wire on the magnet. The second panel is a graph of the change of the reading in grams against the current in amperes: a straight line through zero that reaches 1.22 grams at 1.5 amperes.': 'Hai hình. Hình thứ nhất cho thấy một nam châm hình chữ U đặt trên một cái cân nhà bếp, cực bắc ở bên trái và cực nam ở bên phải một khe hở. Một dây dẫn được một giá đỡ giữ từ phía trên, đi qua khe hở, với dòng điện hướng ra khỏi trang giấy. Một mũi tên trên dây dẫn hướng lên, đó là lực của từ trường; một mũi tên trên nam châm hướng xuống, đó là lực của dây dẫn lên nam châm. Hình thứ hai là đồ thị độ thay đổi số chỉ của cân, tính bằng gam, theo dòng điện, tính bằng ampe: một đường thẳng đi qua gốc, đạt 1,22 gam tại 1,5 ampe.'

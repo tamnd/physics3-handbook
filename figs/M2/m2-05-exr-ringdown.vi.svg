@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.51pt" height="158.3pt" viewBox="0 0 348.51 158.3">
 <!-- figure m2-05-exr-ringdown from figs/M2/m2-05-exr-ringdown.py, function exr_ringdown; fig:chn-exr-ringdown -->
-<metadata id="m3-figure">{"name": "m2-05-exr-ringdown", "source": "figs/M2/m2-05-exr-ringdown.py", "function": "exr_ringdown", "labels": ["fig:chn-exr-ringdown"], "sha256": "c65e7936717b3c19d22fbc40f84f3b3ea5ada0c28755d81264de66b899a637c3", "alt": "A graph of the displacement y 1 of bead 1 in millimetres, from minus 10 to 10, against the time in seconds, from 0 to 2.0, with a grid line every 0.1 seconds. A row of close dots forms a sine wave with about 14 swings, whose height shrinks slowly from 8 to about 5.5 millimetres. Two dashed vertical lines mark two maxima, at 0.20 and 1.66 seconds, ten swings apart."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-exr-ringdown", "source": "figs/M2/m2-05-exr-ringdown.py", "function": "exr_ringdown", "labels": ["fig:chn-exr-ringdown"], "sha256": "c65e7936717b3c19d22fbc40f84f3b3ea5ada0c28755d81264de66b899a637c3", "sidecar": "dddb48108d6b7bc83b757db2c6d8bad1ffb1e543c20eb6c7809e20b7c838c7c2", "alt": "A graph of the displacement y 1 of bead 1 in millimetres, from minus 10 to 10, against the time in seconds, from 0 to 2.0, with a grid line every 0.1 seconds. A row of close dots forms a sine wave with about 14 swings, whose height shrinks slowly from 8 to about 5.5 millimetres. Two dashed vertical lines mark two maxima, at 0.20 and 1.66 seconds, ten swings apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

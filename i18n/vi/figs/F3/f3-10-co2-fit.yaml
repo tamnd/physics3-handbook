@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-10-co2-fit.py in Vietnamese.
+'(a)~the means and the line': '(a)~các giá trị trung bình và đường thẳng'
+'(b)~the residuals': '(b)~các phần dư'
+'$\text{year}$': '$\text{năm}$'
+'$\mathrm{CO_2}\;(\mu\mathrm{mol/mol})$': '$\mathrm{CO_2}\;(\mu\mathrm{mol/mol})$'
+'$\text{residual}\;(\mu\mathrm{mol/mol})$': '$\text{phần dư}\;(\mu\mathrm{mol/mol})$'
+'Two graphs against the year, from 1990 to 2020. (a) Dots for the yearly mean of carbon dioxide at Mauna Loa, in micromoles per mole, rising from 354 in 1990 to 414 in 2020, and the straight line of least squares through them in the accent colour, with a slope of 2.01 per year. (b) The residuals, the dots minus the line, between minus 2 and 4: they start above zero, fall below it in the middle years, and rise above it again at the end, in the shape of a bowl.': 'Hai đồ thị theo năm, từ 1990 đến 2020. (a) Các chấm cho giá trị trung bình hằng năm của khí cacbon điôxit tại Mauna Loa, tính bằng micrômol trên mol, tăng từ 354 năm 1990 lên 414 năm 2020, và đường thẳng bình phương tối thiểu qua chúng bằng màu nhấn, với độ dốc 2,01 mỗi năm. (b) Các phần dư, là các chấm trừ đường thẳng, nằm giữa trừ 2 và 4: chúng bắt đầu trên không, xuống dưới không ở những năm giữa, rồi lên trên không ở cuối, theo hình một cái bát.'

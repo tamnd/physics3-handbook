@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.76pt" height="143.43pt" viewBox="0 0 370.76 143.43">
 <!-- figure e1-01-pair-beta from figs/E1/e1-01-pair-beta.py, function pair_beta; fig:chg-pair-beta -->
-<metadata id="m3-figure">{"name": "e1-01-pair-beta", "source": "figs/E1/e1-01-pair-beta.py", "function": "pair_beta", "labels": ["fig:chg-pair-beta"], "sha256": "63613c8734c28c4ee793cf35b6475ce8d5e4a187b1385639fc8afe1469b77fb0", "alt": "Two panels. In the first, a photon with no track enters from the left and, near a nucleus, turns into two curved tracks that bend in opposite directions in a magnetic field: an electron with charge minus e and a positron with charge plus e. In the second, a neutron of charge zero turns into a proton of charge plus e, an electron of charge minus e and an antineutrino of charge zero. A sum below each panel gives zero before and zero after."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-pair-beta", "source": "figs/E1/e1-01-pair-beta.py", "function": "pair_beta", "labels": ["fig:chg-pair-beta"], "sha256": "984b2c1f3ad3d9d7628003f5dbebd3ff30f1e4c73d5b6e5d9484d8d549d5304a", "alt": "Two panels. In the first, a photon with no track enters from the left and, near a nucleus, turns into two curved tracks that bend in opposite directions in a magnetic field: an electron with charge minus e and a positron with charge plus e. In the second, a neutron of charge zero turns into a proton of charge plus e, an electron of charge minus e and an antineutrino of charge zero. A sum below each panel gives zero before and zero after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

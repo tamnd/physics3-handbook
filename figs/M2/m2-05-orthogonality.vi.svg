@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.34pt" viewBox="0 0 378.1 154.34">
 <!-- figure m2-05-orthogonality from figs/M2/m2-05-orthogonality.py, function orthogonality; fig:chn-orthogonality -->
-<metadata id="m3-figure">{"name": "m2-05-orthogonality", "source": "figs/M2/m2-05-orthogonality.py", "function": "orthogonality", "labels": ["fig:chn-orthogonality"], "sha256": "f778e6b3cab6bd46801271a9e87e096e6d02f82cfb4fe54d2340bc385f8a8a67", "alt": "Four bar charts of five bars each. a, mode 1: five bars up, 0.5, 0.87, 1, 0.87, 0.5. b, mode 2: two bars up of 0.87, a zero bar in the middle, two bars down of 0.87. c, the products of a and b: 0.43 and 0.75 up, zero, 0.75 and 0.43 down; the sum is 0. d, the squares of mode 1: 0.25, 0.75, 1, 0.75, 0.25, all up; the sum is 3."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-orthogonality", "source": "figs/M2/m2-05-orthogonality.py", "function": "orthogonality", "labels": ["fig:chn-orthogonality"], "sha256": "e32075b7c5e5770c559073d5acabf8963d713d835bc3b8e2f0a0a420ee817b58", "sidecar": "eac1e02e6de17edc3b4e9a2cbc0d4dddff011a8d100f7c1cc13edcc171b5fe82", "alt": "Four bar charts of five bars each. a, mode 1: five bars up, 0.5, 0.87, 1, 0.87, 0.5. b, mode 2: two bars up of 0.87, a zero bar in the middle, two bars down of 0.87. c, the products of a and b: 0.43 and 0.75 up, zero, 0.75 and 0.43 down; the sum is 0. d, the squares of mode 1: 0.25, 0.75, 1, 0.75, 0.25, all up; the sum is 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

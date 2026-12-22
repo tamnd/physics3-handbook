@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="131.49pt" height="88.43pt" viewBox="0 0 131.49 88.43">
 <!-- figure e1-09-exr-lox from figs/E1/e1-09-exr-lox.py, function lox; fig:mmt-exr-lox -->
-<metadata id="m3-figure">{"name": "e1-09-exr-lox", "source": "figs/E1/e1-09-exr-lox.py", "function": "lox", "labels": ["fig:mmt-exr-lox"], "sha256": "73f632e498ab19b11d6c55f43ef75c70b43a9e1f9fb885261159b4a8abb7828b", "alt": "Two pole pieces of an electromagnet, N at the left and S at the right, with tips that point at each other across a narrow gap. A cup above pours a thin stream of liquid oxygen down into the gap, and a drop of the liquid hangs between the two tips."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-exr-lox", "source": "figs/E1/e1-09-exr-lox.py", "function": "lox", "labels": ["fig:mmt-exr-lox"], "sha256": "73f632e498ab19b11d6c55f43ef75c70b43a9e1f9fb885261159b4a8abb7828b", "sidecar": "cf744f36d77e31a00301d3e5888a098ddc3529952222b4ca65d5b66aa9da2ff5", "alt": "Two pole pieces of an electromagnet, N at the left and S at the right, with tips that point at each other across a narrow gap. A cup above pours a thin stream of liquid oxygen down into the gap, and a drop of the liquid hangs between the two tips."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

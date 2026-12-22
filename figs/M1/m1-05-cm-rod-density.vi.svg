@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.22pt" height="167.18pt" viewBox="0 0 301.22 167.18">
 <!-- figure m1-05-cm-rod-density from figs/M1/m1-05-cm-rod-density.py, function rod; fig:cm-rod-density -->
-<metadata id="m3-figure">{"name": "m1-05-cm-rod-density", "source": "figs/M1/m1-05-cm-rod-density.py", "function": "rod", "labels": ["fig:cm-rod-density"], "sha256": "a120cad023df7af4b1e0fec6b6be0bc4c52c0fd2aec16854687eb8643f573da0", "alt": "Top: the graph of the linear density, from lambda0 at x = 0 to 2 lambda0 at x = L. Bottom: the rod, shaded darker toward the right end, with a thin slice of width dx at x. The centre of mass is marked at x = 5L/9, to the right of the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cm-rod-density", "source": "figs/M1/m1-05-cm-rod-density.py", "function": "rod", "labels": ["fig:cm-rod-density"], "sha256": "a120cad023df7af4b1e0fec6b6be0bc4c52c0fd2aec16854687eb8643f573da0", "sidecar": "cf96ae216607e4eb85d2e25ea0b64a4d7af322c3260d28612c05c8d3db9e32de", "alt": "Top: the graph of the linear density, from lambda0 at x = 0 to 2 lambda0 at x = L. Bottom: the rod, shaded darker toward the right end, with a thin slice of width dx at x. The centre of mass is marked at x = 5L/9, to the right of the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

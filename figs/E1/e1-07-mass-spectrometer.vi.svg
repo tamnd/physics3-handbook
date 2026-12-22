@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.14pt" height="175.99pt" viewBox="0 0 197.14 175.99">
 <!-- figure e1-07-mass-spectrometer from figs/E1/e1-07-mass-spectrometer.py, function spectrometer; fig:mag-mass-spectrometer -->
-<metadata id="m3-figure">{"name": "e1-07-mass-spectrometer", "source": "figs/E1/e1-07-mass-spectrometer.py", "function": "spectrometer", "labels": ["fig:mag-mass-spectrometer"], "sha256": "78b5f584c6942283f6f0b42e4c4d7f9d21a7fc300c5f26102a3a590d068e34c1", "alt": "A mass spectrometer drawn to scale. Ions come down through a velocity selector, two vertical plates with crossed fields, and through a slit in a horizontal plate. Below the plate a field B into the page, shown by crosses, bends them on half circles to the right. The ions of neon-20 land on the plate at 8.29 cm from the slit, and the ions of neon-22 at 9.12 cm."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-mass-spectrometer", "source": "figs/E1/e1-07-mass-spectrometer.py", "function": "spectrometer", "labels": ["fig:mag-mass-spectrometer"], "sha256": "78b5f584c6942283f6f0b42e4c4d7f9d21a7fc300c5f26102a3a590d068e34c1", "sidecar": "b01b0260d68e2dfd463604a37ff34d533923806f49e4814b7dc790ead997f5a3", "alt": "A mass spectrometer drawn to scale. Ions come down through a velocity selector, two vertical plates with crossed fields, and through a slit in a horizontal plate. Below the plate a field B into the page, shown by crosses, bends them on half circles to the right. The ions of neon-20 land on the plate at 8.29 cm from the slit, and the ions of neon-22 at 9.12 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

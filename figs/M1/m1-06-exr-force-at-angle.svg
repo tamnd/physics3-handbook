@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.9pt" height="108.52pt" viewBox="0 0 169.9 108.52">
 <!-- figure m1-06-exr-force-at-angle from figs/M1/m1-06-exr-force-at-angle.py, function suitcase; fig:exr-force-at-angle -->
-<metadata id="m3-figure">{"name": "m1-06-exr-force-at-angle", "source": "figs/M1/m1-06-exr-force-at-angle.py", "function": "suitcase", "labels": ["fig:exr-force-at-angle"], "sha256": "617e551893a0ba7dd851e2385f5a3f4c4cdcf78de82b6f29d575001f5be5fe51", "alt": "A suitcase on a level floor. A strap leaves its front top corner at 35 degrees above the horizontal, and an arrow along the strap shows the tension F_T of 60 newtons. An arrow below the floor shows the displacement of 40 metres to the right."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-exr-force-at-angle", "source": "figs/M1/m1-06-exr-force-at-angle.py", "function": "suitcase", "labels": ["fig:exr-force-at-angle"], "sha256": "1929ad9bbb85ee51f596327f9c23ecd62390977aaa6436bf777902d7a1d4d354", "alt": "A suitcase on a level floor. A strap leaves its front top corner at 35 degrees above the horizontal, and an arrow along the strap shows the tension F_T of 60 newtons. An arrow below the floor shows the displacement of 40 metres to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

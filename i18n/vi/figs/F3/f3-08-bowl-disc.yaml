@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-08-bowl-disc.py in Vietnamese.
+'disc': 'đĩa'
+'bowl': 'bát'
+'flux through the disc': 'thông lượng qua đĩa'
+'= flux through the bowl': '= thông lượng qua bát'
+'for $R = 0.15$ m, $\omega = 3.4907$ rad/s': 'với $R = 0.15$ m, $\omega = 3.4907$ rad/s'
+'A circle C drawn in perspective as an ellipse, with an arrow that runs counterclockwise as seen from above. The flat disc on the circle is light grey. Below it hangs a bowl, a half sphere with the same rim, shaded in a light accent colour. Five vertical arrows of the field 2 omega z-hat come up from below, pass through the bowl and the disc, and go on upward; their parts hidden behind the bowl are dashed. The radius R of the circle is marked. Beside the drawing: the flux through the disc equals the flux through the bowl, 2 omega pi R squared, which is 0.4935 square metres per second for R = 0.15 m and omega = 3.4907 rad/s.': 'Một đường tròn C vẽ phối cảnh thành một elip, với một mũi tên chạy ngược chiều kim đồng hồ khi nhìn từ trên xuống. Đĩa phẳng trên đường tròn màu xám nhạt. Bên dưới treo một cái bát, một nửa mặt cầu có cùng vành, tô màu nhấn nhạt. Năm mũi tên thẳng đứng của trường 2 omega z mũ đi lên từ bên dưới, xuyên qua bát và đĩa, rồi tiếp tục đi lên; các phần bị bát che khuất vẽ nét đứt. Bán kính R của đường tròn được đánh dấu. Bên cạnh hình vẽ: thông lượng qua đĩa bằng thông lượng qua bát, 2 omega pi R bình phương, bằng 0,4935 mét vuông trên giây với R = 0,15 m và omega = 3,4907 rad/s.'

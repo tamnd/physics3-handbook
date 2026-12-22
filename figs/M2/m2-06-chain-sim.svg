@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.56pt" height="164.43pt" viewBox="0 0 245.56 164.43">
 <!-- figure m2-06-chain-sim from figs/M2/m2-06-chain-sim.py, function chain_sim; fig:weq-chain-sim -->
-<metadata id="m3-figure">{"name": "m2-06-chain-sim", "source": "figs/M2/m2-06-chain-sim.py", "function": "chain_sim", "labels": ["fig:weq-chain-sim"], "sha256": "52812efbabe2464bda41405df7f8efadced6afb405eeb7c1a349aaa431b34dcb", "alt": "A graph of the frequency of a mode of a chain of beads, divided by the frequency of the same mode of a string, against the number of beads from 3 to 200 on a logarithmic scale. Two rows of dots, for mode 1 and mode 3, rise toward 1. Mode 1 starts at 0.97 and mode 3 at 0.78. Dashed curves of a simple formula pass close to the dots and meet them for many beads."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-chain-sim", "source": "figs/M2/m2-06-chain-sim.py", "function": "chain_sim", "labels": ["fig:weq-chain-sim"], "sha256": "277597630ac3d8965d573af4bdc0cde7ef4c9255011aa36b065113148e958f2e", "alt": "A graph of the frequency of a mode of a chain of beads, divided by the frequency of the same mode of a string, against the number of beads from 3 to 200 on a logarithmic scale. Two rows of dots, for mode 1 and mode 3, rise toward 1. Mode 1 starts at 0.97 and mode 3 at 0.78. Dashed curves of a simple formula pass close to the dots and meet them for many beads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

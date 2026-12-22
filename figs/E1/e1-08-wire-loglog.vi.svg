@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.61pt" height="172.82pt" viewBox="0 0 268.61 172.82">
 <!-- figure e1-08-wire-loglog from figs/E1/e1-08-wire-loglog.py, function loglog; fig:bsv-wire-loglog -->
-<metadata id="m3-figure">{"name": "e1-08-wire-loglog", "source": "figs/E1/e1-08-wire-loglog.py", "function": "loglog", "labels": ["fig:bsv-wire-loglog"], "sha256": "3f995d89f0dd6410a2be46d3429d07f5b049130e72dcb1402185e598b35d9154", "alt": "A log-log graph of the field at the middle of a straight wire against the distance in units of the length of the wire, from 0.01 to 100. The curve follows a straight line of slope minus one at small distances, the field of a long wire, and bends near a quarter of the length onto a steeper line of slope minus two, the field of one element."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-wire-loglog", "source": "figs/E1/e1-08-wire-loglog.py", "function": "loglog", "labels": ["fig:bsv-wire-loglog"], "sha256": "3f995d89f0dd6410a2be46d3429d07f5b049130e72dcb1402185e598b35d9154", "sidecar": "73d99475c41b80209eb89ced0449ba707e85c4bb6bfb25c2b4f83a8bea7d7db5", "alt": "A log-log graph of the field at the middle of a straight wire against the distance in units of the length of the wire, from 0.01 to 100. The curve follows a straight line of slope minus one at small distances, the field of a long wire, and bends near a quarter of the length onto a steeper line of slope minus two, the field of one element."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

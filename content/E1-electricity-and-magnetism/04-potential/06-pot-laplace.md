@@ -15,6 +15,10 @@ The sum in brackets is written $\nabla^2 V$, and $\nabla^2$ is called the [Lapla
 $$ \nabla^2 V = -\frac{\rho}{\varepsilon_0} . $$ {#eq:pot-poisson}
 :::
 
+::: lean der:pot-poisson
+Lean checks this derivation for any function $V$ of $x$, $y$ and $z$, with the partial derivatives of Mathlib along each axis. With $\mathbf{E} = -(\partial V/\partial x, \partial V/\partial y, \partial V/\partial z)$, it shows that $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ holds exactly when @eq:pot-poisson holds. Gauss's law in the form @eq:gau-differential is an assumption here.
+:::
+
 This is **Poisson's equation**. It links the second derivatives of the potential at a point to the charge at that same point. The potential itself depends on all the charges. In the space between conductors, and in the air round a charged body, there is no charge, and the equation becomes
 $$ \nabla^2 V = 0 . $$ {#eq:pot-laplace}
 This is **Laplace's equation**. Most problems with conductors are problems for Laplace's equation: the potential is known on the conductors, and we want it in the empty space between them.

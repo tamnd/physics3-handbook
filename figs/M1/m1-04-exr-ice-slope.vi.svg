@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.17pt" height="66.92pt" viewBox="0 0 183.17 66.92">
 <!-- figure m1-04-exr-ice-slope from figs/M1/m1-04-exr-ice-slope.py, function ice; fig:exr-ice-slope -->
-<metadata id="m3-figure">{"name": "m1-04-exr-ice-slope", "source": "figs/M1/m1-04-exr-ice-slope.py", "function": "ice", "labels": ["fig:exr-ice-slope"], "sha256": "1b623e8b1970b914e1878720f071dee57cfb7f87ede053325cc99638a6fc2380", "alt": "A side view of a small car parked on a street that slopes up to the right at 15 degrees. The surface of the street is marked as ice."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-ice-slope", "source": "figs/M1/m1-04-exr-ice-slope.py", "function": "ice", "labels": ["fig:exr-ice-slope"], "sha256": "1b623e8b1970b914e1878720f071dee57cfb7f87ede053325cc99638a6fc2380", "sidecar": "ad81f048068e7920a73cfce0091db51f78e3256cd29816afd927a63635a5bf45", "alt": "A side view of a small car parked on a street that slopes up to the right at 15 degrees. The surface of the street is marked as ice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

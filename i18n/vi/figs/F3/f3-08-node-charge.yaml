@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-08-node-charge.py in Vietnamese.
+'(a)~a junction': '(a)~một nút mạch'
+'(b)~a capacitor plate': '(b)~một bản tụ điện'
+'current in, none out:': 'dòng điện vào, không có dòng ra:'
+'the charge inside grows': 'điện tích bên trong tăng'
+'Two panels. (a) A junction of three wires inside a dashed circle. An arrow on the left wire brings in 2.0 A; an arrow on the upper right wire takes out 1.2 A; an accent arrow on the lower right wire takes out 0.8 A. (b) A capacitor of two parallel plates. A wire with an arrow and the current I 3 comes into the left plate, which carries accent plus signs. A dashed closed curve goes around the left plate alone, passing through the gap between the plates. The words below say: current in, none out: the charge inside grows.': 'Hai hình. (a) Một nút nối ba dây dẫn nằm trong một đường tròn nét đứt. Mũi tên trên dây bên trái đưa vào 2,0 A; mũi tên trên dây phía trên bên phải đưa ra 1,2 A; mũi tên màu nhấn trên dây phía dưới bên phải đưa ra 0,8 A. (b) Một tụ điện gồm hai bản song song. Một dây dẫn có mũi tên và dòng điện I 3 đi vào bản bên trái, trên bản có các dấu cộng màu nhấn. Một đường cong kín nét đứt bao quanh riêng bản bên trái, đi qua khe giữa hai bản. Dòng chữ bên dưới ghi: dòng điện vào, không có dòng ra: điện tích bên trong tăng.'

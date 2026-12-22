@@ -1,0 +1,9 @@
+quantity,value,unit,page
+length_of_board,12,cubit,178
+width_of_board,0.5,cubit,178
+rise_of_one_end_low,1,cubit,179
+rise_of_one_end_high,2,cubit,179
+largest_spread_of_two_timings,0.1,pulse_beat,179
+fraction_of_length_rolled,0.25,1,179
+fraction_of_time_taken,0.5,1,179
+number_of_repeats,100,1,179

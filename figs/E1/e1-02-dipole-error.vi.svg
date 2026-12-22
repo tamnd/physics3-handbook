@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.07pt" height="164.01pt" viewBox="0 0 288.07 164.01">
 <!-- figure e1-02-dipole-error from figs/E1/e1-02-dipole-error.py, function error; fig:efl-dipole-error -->
-<metadata id="m3-figure">{"name": "e1-02-dipole-error", "source": "figs/E1/e1-02-dipole-error.py", "function": "error", "labels": ["fig:efl-dipole-error"], "sha256": "2b77afabf3e9de7f76cf0f7f6c68a6ba4b53a8f36984eaa4de8231348238d479", "alt": "A graph of the ratio of the exact dipole field to the far-field formula, against the distance in units of d, from 1 to 10. On the axis the ratio starts at 1.78 and falls toward 1; on the bisector it starts at 0.72 and rises toward 1. At 5d the ratios are 1.020 and 0.985, both marked."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-dipole-error", "source": "figs/E1/e1-02-dipole-error.py", "function": "error", "labels": ["fig:efl-dipole-error"], "sha256": "2b77afabf3e9de7f76cf0f7f6c68a6ba4b53a8f36984eaa4de8231348238d479", "sidecar": "08384c2973d3940853d5425d4fd5dd4953997aeae8b9bed92509c0867fe16afa", "alt": "A graph of the ratio of the exact dipole field to the far-field formula, against the distance in units of d, from 1 to 10. On the axis the ratio starts at 1.78 and falls toward 1; on the bisector it starts at 0.72 and rises toward 1. At 5d the ratios are 1.020 and 0.985, both marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

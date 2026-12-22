@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.52pt" height="166.7pt" viewBox="0 0 370.52 166.7">
 <!-- figure m2-09-exr-melody from figs/M2/m2-09-exr-melody.py, function exr_melody; fig:fou-exr-melody -->
-<metadata id="m3-figure">{"name": "m2-09-exr-melody", "source": "figs/M2/m2-09-exr-melody.py", "function": "exr_melody", "labels": ["fig:fou-exr-melody"], "sha256": "cdce22eee4e9f32f2a5b20bca055a6af6d5a315c820b77d48365dff914ac99df", "alt": "A spectrogram from 0 to 1.2 seconds and from 0 to 2.5 kilohertz. Three notes follow one another, each about 0.35 seconds long with a short gap. Each note is a stack of three dark horizontal lines: the lowest and darkest is the fundamental, near 0.52, 0.66 and 0.78 kilohertz for the three notes, and two fainter lines sit at two and three times that frequency."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-exr-melody", "source": "figs/M2/m2-09-exr-melody.py", "function": "exr_melody", "labels": ["fig:fou-exr-melody"], "sha256": "1228a0201615fefec683cfdb9f5c892391f44300831b3b75bcb2a8d930f243f1", "alt": "A spectrogram from 0 to 1.2 seconds and from 0 to 2.5 kilohertz. Three notes follow one another, each about 0.35 seconds long with a short gap. Each note is a stack of three dark horizontal lines: the lowest and darkest is the fundamental, near 0.52, 0.66 and 0.78 kilohertz for the three notes, and two fainter lines sit at two and three times that frequency."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

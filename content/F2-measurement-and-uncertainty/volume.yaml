@@ -1,0 +1,27 @@
+code: F2
+title: Measurement and Uncertainty
+description: >-
+  A measurement without an uncertainty is not a result. This volume teaches the method that laboratories and the national institutes of metrology use, the GUM (the Guide to the Expression of Uncertainty in Measurement), on your own measurements and on real data. You read a scale and say what it does not tell you, repeat a reading and see how far the mean can be trusted, count random events and meet the Gaussian and the Poisson distributions. Then you build an uncertainty budget, propagate uncertainties through a model with sensitivity coefficients and with the covariance of inputs that share an error, combine results by a weighted mean, fit a straight line by least squares and test whether the model fits. A Monte Carlo propagation checks the linear method where it fails, and the history of the constants of nature shows the systematic errors that no formula finds. At the end you measure g with a phone swinging as a pendulum, with a full budget, a Monte Carlo check and an expanded uncertainty, and compare it with the normal gravity of the Earth at your place.
+slug: measurement-and-uncertainty
+level: undergraduate
+year: 1
+budget: 328
+prerequisites: [S23]
+math3: [P1]
+units: SI
+status: draft
+# lean_lib: F2 waits until physics3-lean exports its ties of Physics3.F2 to lean/book.json.
+chapters:
+  - 01-why-measure
+  - 02-reading-an-instrument
+  - 03-repeated-measurements
+  - 04-distributions
+  - 05-uncertainty-budget
+  - 06-propagation
+  - 07-correlation
+  - 08-combining-measurements
+  - 09-straight-line-fit
+  - 10-goodness-of-fit
+  - 11-monte-carlo
+  - 12-systematic-errors
+  - 13-reporting-a-result

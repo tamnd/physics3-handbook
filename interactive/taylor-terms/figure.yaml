@@ -3,7 +3,10 @@
 # up to the order 15. The polynomials of lower order stay grey, and the polynomial of the slider is in the accent
 # colour; a label n = ... marks where each leaves the band |y| <= 3 for x > 0 (3.00, 3.37, 4.25 and 4.57 for the
 # orders 1 to 7, as the still program asserts). The readout gives the reach, the first x > 0 where the polynomial is
-# 0.01 away from the sine, and the value at x = 2. At the start value, order 7, it is the still picture.
+# 0.01 away from the sine, and the value at x = 2. At the start value, order 7, it is the still picture. The
+# polynomials and the reach come from the Go simulation sims/F3/taylor, run in the WebAssembly bundle of F3
+# (sims/web/F3).
+sim: F3
 inputs:
   - key: n
     label:

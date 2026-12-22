@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.45pt" height="169.27pt" viewBox="0 0 236.45 169.27">
 <!-- figure e1-11-mutual from figs/E1/e1-11-mutual.py, function mutual; fig:lac-mutual -->
-<metadata id="m3-figure">{"name": "e1-11-mutual", "source": "figs/E1/e1-11-mutual.py", "function": "mutual", "labels": ["fig:lac-mutual"], "sha256": "65accdcb43bc16e9d49b99a72f604f242fe907cbf9395db42e2b80d658c6a0ac", "alt": "Two coils on one axis, cut along it. The left coil, coil 1, carries a current I 1 and its field lines run through it from left to right. Some of the lines spread out and pass through the right coil, coil 2, which carries no current, before they loop back. The others loop back outside coil 2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-mutual", "source": "figs/E1/e1-11-mutual.py", "function": "mutual", "labels": ["fig:lac-mutual"], "sha256": "65accdcb43bc16e9d49b99a72f604f242fe907cbf9395db42e2b80d658c6a0ac", "sidecar": "9311d6050f643c4ec1e19a2bfcc154295b0a75230f42d2677097b3ec2632ec61", "alt": "Two coils on one axis, cut along it. The left coil, coil 1, carries a current I 1 and its field lines run through it from left to right. Some of the lines spread out and pass through the right coil, coil 2, which carries no current, before they loop back. The others loop back outside coil 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

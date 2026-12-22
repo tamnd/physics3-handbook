@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.87pt" height="169.85pt" viewBox="0 0 360.87 169.85">
 <!-- figure m2-03-walkers from figs/M2/m2-03-walkers.py, function walkers; fig:rsn-walkers -->
-<metadata id="m3-figure">{"name": "m2-03-walkers", "source": "figs/M2/m2-03-walkers.py", "function": "walkers", "labels": ["fig:rsn-walkers"], "sha256": "91e5a8f65603578a28c2729c2410c5f3343e6b65cf4783e85b8225709bd359d8", "alt": "Two circles with forty dots on each, one dot for each walker at the phase of its sideways push. (a) Below the critical crowd, the dots are spread all round the circle, and the arrow of their mean from the centre is short. (b) Above the critical crowd, the dots bunch on one side of the circle, and the arrow of their mean is long and points toward them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-walkers", "source": "figs/M2/m2-03-walkers.py", "function": "walkers", "labels": ["fig:rsn-walkers"], "sha256": "91e5a8f65603578a28c2729c2410c5f3343e6b65cf4783e85b8225709bd359d8", "sidecar": "7018260889ac28991a6322bbebbc1a5a47d2c23a21ee95c3f6178b47bd693160", "alt": "Two circles with forty dots on each, one dot for each walker at the phase of its sideways push. (a) Below the critical crowd, the dots are spread all round the circle, and the arrow of their mean from the centre is short. (b) Above the critical crowd, the dots bunch on one side of the circle, and the arrow of their mean is long and points toward them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

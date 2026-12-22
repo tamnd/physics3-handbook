@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.29pt" height="149.83pt" viewBox="0 0 364.29 149.83">
 <!-- figure m1-07-restitution-definition from figs/M1/m1-07-restitution-definition.py, function definition; fig:restitution-definition -->
-<metadata id="m3-figure">{"name": "m1-07-restitution-definition", "source": "figs/M1/m1-07-restitution-definition.py", "function": "definition", "labels": ["fig:restitution-definition"], "sha256": "3e68cb5cccdeeb22cceccd283700918e54caba58974992b86d41f0c7aca6c7d9", "alt": "Two rows of two balls on a line. Top row, before: ball 1 on the left moves right toward ball 2, and a double arrow between them is labelled closing speed, the absolute value of v2i minus v1i. Bottom row, after: both balls move right, ball 2 faster, and a double arrow between them is labelled opening speed, the absolute value of v2f minus v1f. The coefficient e is the opening speed over the closing speed."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-restitution-definition", "source": "figs/M1/m1-07-restitution-definition.py", "function": "definition", "labels": ["fig:restitution-definition"], "sha256": "5ba128cfeac47703e1f85bbc118ada20197cc92af1ba44c47d584c667e3486e4", "alt": "Two rows of two balls on a line. Top row, before: ball 1 on the left moves right toward ball 2, and a double arrow between them is labelled closing speed, the absolute value of v2i minus v1i. Bottom row, after: both balls move right, ball 2 faster, and a double arrow between them is labelled opening speed, the absolute value of v2f minus v1f. The coefficient e is the opening speed over the closing speed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

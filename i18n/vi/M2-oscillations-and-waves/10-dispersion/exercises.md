@@ -45,7 +45,7 @@ Dây Mi cao của một cây đàn guitar dây thép là một dây thép trơn 
 :::
 
 ::: exercise exr:dsp-partials-data {level=2 kind=data}
-Fletcher, Blackham và Stratton đã đo 20 họa âm đầu tiên của nốt G2 trên một cây đàn piano [@fletcher1962, Table III]. Tính bằng hertz, chúng là: 98, 196, 294, 392, 492, 590, 689, 788, 889, 989, 1087, 1189, 1291, 1392, 1494, 1599, 1701, 1805, 1913, 2019. (a) Từ @eq:dsp-overtone-ratio, chứng tỏ rằng $(f_n/(nf_1))^2$ là một đường thẳng theo $n^2$, và tìm hệ số góc của nó. (b) @fig:dsp-exr-partials vẽ số liệu theo cách này. Tìm $B$ từ hệ số góc và so sánh với giá trị $B = 0{,}00015$ của các tác giả. (c) Các tần số được làm tròn đến hertz nguyên. Vì sao các họa âm thấp tản mát quanh đường thẳng nhiều hơn các họa âm cao?
+Fletcher, Blackham và Stratton đã đo 20 họa âm đầu tiên của nốt G2 trên một cây đàn piano [@fletcher1962, Table III]. Tính bằng héc, chúng là: 98, 196, 294, 392, 492, 590, 689, 788, 889, 989, 1087, 1189, 1291, 1392, 1494, 1599, 1701, 1805, 1913, 2019. (a) Từ @eq:dsp-overtone-ratio, chứng tỏ rằng $(f_n/(nf_1))^2$ là một đường thẳng theo $n^2$, và tìm hệ số góc của nó. (b) @fig:dsp-exr-partials vẽ số liệu theo cách này. Tìm $B$ từ hệ số góc và so sánh với giá trị $B = 0{,}00015$ của các tác giả. (c) Các tần số được làm tròn đến héc nguyên. Vì sao các họa âm thấp tản mát quanh đường thẳng nhiều hơn các họa âm cao?
 :::
 
 ::: figure fig:dsp-exr-partials {fig=m2-10-exr-partials width=0.85}

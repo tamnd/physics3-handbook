@@ -1,0 +1,11 @@
+source: content/F3-mathematical-methods-for-physics-i/07-line-surface/chapter.yaml
+source_hash: "a552ac76"
+translator: agent
+reviewed_by: ""
+title: Tích phân đường và tích phân mặt
+budget: 40  # the draft build of phb v0.1.5 counts 40 pages; the figures stay
+concepts: [path-independence, field-circulation, field-flux]
+figures: [f3-07-opening, f3-07-predict, f3-07-elements, f3-07-parametric, f3-07-gravity-paths, f3-07-friction-paths, f3-07-two-fields, f3-07-closed-loop, f3-07-potential-legs, f3-07-wire-loops, f3-07-vortex-source, f3-07-wire-circulation, f3-07-frame, f3-07-tilted-frame, f3-07-normal, f3-07-river, f3-07-area-elements, f3-07-closed-surfaces, f3-07-umbrella, f3-07-srtm-track, f3-07-track-error, f3-07-exr-helix, f3-07-exr-paths, f3-07-exr-shear, f3-07-exr-wire-square, f3-07-exr-cube, f3-07-exr-panel, f3-07-exr-dome, f3-07-lab-setup, f3-07-lab-results, f3-07-misc-sign, f3-07-misc-fixes]
+sims: []
+data: [elevation-hill]
+sources: [boas2006, riley2006, schey2005, feynman1963, oersted1820, ampere1826, green1828, farr2007, nasajpl2013, tilezen2026, staacks2018]

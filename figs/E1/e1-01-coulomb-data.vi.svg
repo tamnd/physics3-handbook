@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.47pt" height="188.58pt" viewBox="0 0 225.47 188.58">
 <!-- figure e1-01-coulomb-data from figs/E1/e1-01-coulomb-data.py, function coulomb_data; fig:chg-coulomb-data -->
-<metadata id="m3-figure">{"name": "e1-01-coulomb-data", "source": "figs/E1/e1-01-coulomb-data.py", "function": "coulomb_data", "labels": ["fig:chg-coulomb-data"], "sha256": "d72d31cb7a54b1b35b1726a19d846a30845f839b6df1f811d2bed945da1721ba", "alt": "A log-log plot of the twist angle in degrees against the separation in degrees for Coulomb's three trials. The points at 36, 18 and 8.5 degrees have twists of 36, 144 and 575.5 degrees. A straight line of slope minus 2 passes through the first two points and a little above the third. Horizontal error bars of half a degree show an assumed reading uncertainty."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-coulomb-data", "source": "figs/E1/e1-01-coulomb-data.py", "function": "coulomb_data", "labels": ["fig:chg-coulomb-data"], "sha256": "b640fa640fa3f2d6ca4d38f6918f12008564915fa4373405aed2c23207035353", "sidecar": "269ab3815e7841faf7d8562e628ea0cfd7758abbc9270000f33b58b92fd32673", "alt": "A log-log plot of the twist angle in degrees against the separation in degrees for Coulomb's three trials. The points at 36, 18 and 8.5 degrees have twists of 36, 144 and 575.5 degrees. A straight line of slope minus 2 passes through the first two points and a little above the third. Horizontal error bars of half a degree show an assumed reading uncertainty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.84pt" height="153.08pt" viewBox="0 0 365.84 153.08">
 <!-- figure e1-10-flux-ways from figs/E1/e1-10-flux-ways.py, function flux_ways; fig:far-flux-ways -->
-<metadata id="m3-figure">{"name": "e1-10-flux-ways", "source": "figs/E1/e1-10-flux-ways.py", "function": "flux_ways", "labels": ["fig:far-flux-ways"], "sha256": "4df043b62bb3df3e8ca3ad0103b27df6e857c3b6b47a8e985fb9438b68588626", "alt": "Three panels. (a) A square loop seen from above in a field out of the page, with a small graph of B rising against t. (b) A U-shaped wire with a bar that slides to the right with velocity v, in a field into the page; the tinted area inside grows. (c) A loop seen edge-on turns with angular speed omega in a horizontal field B, so the angle theta between its normal n and B changes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-flux-ways", "source": "figs/E1/e1-10-flux-ways.py", "function": "flux_ways", "labels": ["fig:far-flux-ways"], "sha256": "4df043b62bb3df3e8ca3ad0103b27df6e857c3b6b47a8e985fb9438b68588626", "sidecar": "85cf0f4ef3b0d556af129cb481d6e041c4e35818838cc2ecdf038a9c92761717", "alt": "Three panels. (a) A square loop seen from above in a field out of the page, with a small graph of B rising against t. (b) A U-shaped wire with a bar that slides to the right with velocity v, in a field into the page; the tinted area inside grows. (c) A loop seen edge-on turns with angular speed omega in a horizontal field B, so the angle theta between its normal n and B changes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

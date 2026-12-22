@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.49pt" height="162.46pt" viewBox="0 0 256.49 162.46">
 <!-- figure e1-11-two-orders from figs/E1/e1-11-two-orders.py, function two_orders; fig:lac-two-orders -->
-<metadata id="m3-figure">{"name": "e1-11-two-orders", "source": "figs/E1/e1-11-two-orders.py", "function": "two_orders", "labels": ["fig:lac-two-orders"], "sha256": "084cd6e0398400bf1bfce5e33c8a2772a59f8d22bc618e26f85ece7f6c8907e2", "alt": "A plane with the current I 1 along the horizontal axis and I 2 along the vertical axis. A solid path goes from the origin along the I 1 axis and then straight up to the point with the final currents. A dashed path goes up the I 2 axis first and then across to the same point. Each leg is labelled with the work done on it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-two-orders", "source": "figs/E1/e1-11-two-orders.py", "function": "two_orders", "labels": ["fig:lac-two-orders"], "sha256": "084cd6e0398400bf1bfce5e33c8a2772a59f8d22bc618e26f85ece7f6c8907e2", "sidecar": "abb63380a86a3d4581957f120e8c78e31881b5dd30eb5aac36b15f8030cb9fa6", "alt": "A plane with the current I 1 along the horizontal axis and I 2 along the vertical axis. A solid path goes from the origin along the I 1 axis and then straight up to the point with the final currents. A dashed path goes up the I 2 axis first and then across to the same point. Each leg is labelled with the work done on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

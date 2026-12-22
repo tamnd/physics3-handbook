@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-04-exr-sensor.py in Vietnamese.
+'5 mm': '5 mm'
+'pixels, enlarged': 'điểm ảnh, phóng to'
+'A camera sensor drawn to scale as a grey rectangle 23.5 millimetres wide and 15.6 millimetres high, with a scale bar of 5 millimetres. Beside it, a square of 5 by 5 pixels enlarged 600 times, each pixel 3.76 micrometres wide.': 'Một cảm biến máy ảnh vẽ theo tỉ lệ thành một hình chữ nhật xám rộng 23,5 milimét và cao 15,6 milimét, với thước 5 milimét. Bên cạnh là một ô vuông 5 × 5 điểm ảnh phóng to 600 lần, mỗi điểm ảnh rộng 3,76 micrômét.'

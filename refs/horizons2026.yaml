@@ -5,4 +5,4 @@ url: https://ssd.jpl.nasa.gov/horizons/
 year: 2026
 accessed: 2026-12-16
 open: true
-note: Positions and osculating elements of the planets, of the Galilean moons and of the Moon from the ephemeris DE441, fetched by figs/M1/_m1_12_fetch.py. NASA data are in the public domain.
+note: Positions and osculating elements of the planets, of the Galilean moons and of the Moon from the ephemeris DE441, fetched by figs/M1/_m1_12_fetch.py. Its apparent magnitudes (APmag) of the Sun, the Moon and the planets for 2027 are in data/A1/horizons-magnitudes. NASA data are in the public domain.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.13pt" height="184.08pt" viewBox="0 0 300.13 184.08">
 <!-- figure m1-13-einstein-elevator from figs/M1/m1-13-einstein-elevator.py, function elevator; fig:einstein-elevator -->
-<metadata id="m3-figure">{"name": "m1-13-einstein-elevator", "source": "figs/M1/m1-13-einstein-elevator.py", "function": "elevator", "labels": ["fig:einstein-elevator"], "sha256": "f719bc6f74ad6da2e42035b0fcae98c90b1968f5233c1af98804ff3e3b5621d8", "alt": "Two closed boxes side by side, each with a person who has just let go of a ball. Left: the box stands on the ground of the Earth, and gravity g points down. Right: the box is far out in space, and a rocket under it speeds it up at g. In both boxes the dots of the ball, one every tenth of a second, fall to the floor in the same pattern."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-einstein-elevator", "source": "figs/M1/m1-13-einstein-elevator.py", "function": "elevator", "labels": ["fig:einstein-elevator"], "sha256": "1e4bbf3098fadb3436f64bf092c5adf71db993b3f03f242ea426f657e9426640", "sidecar": "093b116e512233dff64177fcf0eba21edc60bf6caf9bb6f45f2a49e2b8172a30", "alt": "Two closed boxes side by side, each with a person who has just let go of a ball. Left: the box stands on the ground of the Earth, and gravity g points down. Right: the box is far out in space, and a rocket under it speeds it up at g. In both boxes the dots of the ball, one every tenth of a second, fall to the floor in the same pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

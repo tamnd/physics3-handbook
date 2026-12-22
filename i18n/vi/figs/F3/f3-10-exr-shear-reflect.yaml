@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-10-exr-shear-reflect.py in Vietnamese.
+'(a)~a shear': '(a)~một phép trượt'
+'(b)~a mirror': '(b)~một phép đối xứng gương'
+'(c)~a map that flattens': '(c)~một ánh xạ làm dẹt'
+'Three panels on a light grid, each with the grey unit square. (a) A shear: the accent image is a parallelogram with the base from the origin to 1, 0 and the top from 1, 1 to 2, 1. (b) A mirror: the image is the same square, but the arrow A e1 points up the y axis and A e2 along the x axis, and a dashed line y equals x is drawn. (c) Both arrows A e1 and A e2 go to the point 1, 0.5, and the image is a thick accent segment from the origin to the point 2, 1.': 'Ba hình trên một lưới nhạt, mỗi hình có hình vuông đơn vị màu xám. (a) Một phép trượt: ảnh màu nhấn là một hình bình hành có đáy từ gốc tọa độ tới 1, 0 và cạnh trên từ 1, 1 tới 2, 1. (b) Một phép đối xứng gương: ảnh là chính hình vuông đó, nhưng mũi tên A e1 chỉ lên dọc trục y và A e2 dọc trục x, và có vẽ đường nét đứt y bằng x. (c) Cả hai mũi tên A e1 và A e2 đều tới điểm 1; 0,5, và ảnh là một đoạn đậm màu nhấn từ gốc tới điểm 2, 1.'

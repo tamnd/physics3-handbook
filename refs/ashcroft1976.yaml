@@ -4,5 +4,6 @@ authors: [Neil W. Ashcroft, N. David Mermin]
 title: "Solid State Physics"
 publisher: Holt, Rinehart and Winston
 year: 1976
+isbn: 0-03-083993-9
 open: false
-note: The standard text on the electrons of a crystal. Chapter 1 gives the Drude model of a metal and a table of measured Hall coefficients, with the metals whose Hall voltage has the sign of positive carriers. E1 Chapter 7 cites it in its section on the Hall effect.
+note: The standard text on the electrons of a crystal. Chapter 1 gives the Drude model of a metal, with its successes and its failures, and a table of measured Hall coefficients, with the metals whose Hall voltage has the sign of positive carriers. Chapter 2 gives the free electron gas of Sommerfeld, with the densities and the Fermi speeds of the metals in Table 2.1. E1 Chapters 6 and 7 cite it.

@@ -1,0 +1,10 @@
+key: kramida2026
+type: web
+authors: [A. Kramida, Yu. Ralchenko, J. Reader, NIST ASD Team]
+title: NIST Atomic Spectra Database
+publisher: National Institute of Standards and Technology
+year: 2026
+url: "https://physics.nist.gov/asd"
+accessed: 2026-12-22
+open: true
+note: "The database of the lines of atoms and ions. Q1 takes the lines of hydrogen and of mercury from it, as data/Q1/nist-h-lines and data/Q1/nist-hg-lines."

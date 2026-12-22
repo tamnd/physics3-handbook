@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.06pt" height="160.22pt" viewBox="0 0 298.06 160.22">
 <!-- figure m2-09-parseval from figs/M2/m2-09-parseval.py, function parseval; fig:fou-parseval -->
-<metadata id="m3-figure">{"name": "m2-09-parseval", "source": "figs/M2/m2-09-parseval.py", "function": "parseval", "labels": ["fig:fou-parseval"], "sha256": "bc9564e7d90417a3cb942f6170dce018c245400711c1ac86bbc87267ee52f474", "alt": "Bars at the odd harmonics 1 to 15 of a square wave. The bar of the fundamental reaches 0.81, the bar of the third harmonic 0.09, and the others are smaller still. Dots joined by a line show the running total: 0.81, 0.90, 0.93, 0.95, and then slowly closer to the dashed line at 1."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-parseval", "source": "figs/M2/m2-09-parseval.py", "function": "parseval", "labels": ["fig:fou-parseval"], "sha256": "bc9564e7d90417a3cb942f6170dce018c245400711c1ac86bbc87267ee52f474", "sidecar": "0c1c616e05dcbe07380013b7489647fe2a5106bf616a3db9a1e0e54b800a1d3f", "alt": "Bars at the odd harmonics 1 to 15 of a square wave. The bar of the fundamental reaches 0.81, the bar of the third harmonic 0.09, and the others are smaller still. Dots joined by a line show the running total: 0.81, 0.90, 0.93, 0.95, and then slowly closer to the dashed line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

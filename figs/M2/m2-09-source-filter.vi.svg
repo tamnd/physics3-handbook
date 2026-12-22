@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.61pt" height="95.43pt" viewBox="0 0 378.61 95.43">
 <!-- figure m2-09-source-filter from figs/M2/m2-09-source-filter.py, function source_filter; fig:fou-source-filter -->
-<metadata id="m3-figure">{"name": "m2-09-source-filter", "source": "figs/M2/m2-09-source-filter.py", "function": "source_filter", "labels": ["fig:fou-source-filter"], "sha256": "df4e428818e4b40f73639adaf7d6749e4a38d7c301ff6e582dbd55d80dd62903", "alt": "Three plots of level in decibels against frequency from 0 to 4 kilohertz. (a) The source: lines every 120 hertz whose heights fall slowly with frequency. (b) The filter: a smooth curve with three humps, at about 0.7, 1.1 and 2.4 kilohertz. (c) The sound: lines every 120 hertz again, now tallest near the three humps, with the humps drawn dashed over them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-source-filter", "source": "figs/M2/m2-09-source-filter.py", "function": "source_filter", "labels": ["fig:fou-source-filter"], "sha256": "2232ab9333aeb31737338851178a07cb366a4035bb0f288479e2dd8bc98c1565", "sidecar": "fd11bea27369ee51881b763b583f42161b67f08c55c990cb28b3bf12da20f781", "alt": "Three plots of level in decibels against frequency from 0 to 4 kilohertz. (a) The source: lines every 120 hertz whose heights fall slowly with frequency. (b) The filter: a smooth curve with three humps, at about 0.7, 1.1 and 2.4 kilohertz. (c) The sound: lines every 120 hertz again, now tallest near the three humps, with the humps drawn dashed over them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

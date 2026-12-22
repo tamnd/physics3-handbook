@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.74pt" height="96.91pt" viewBox="0 0 281.74 96.91">
 <!-- figure m1-04-repose-angle from figs/M1/m1-04-repose-angle.py, function repose; fig:repose-angle -->
-<metadata id="m3-figure">{"name": "m1-04-repose-angle", "source": "figs/M1/m1-04-repose-angle.py", "function": "repose", "labels": ["fig:repose-angle"], "sha256": "0ce187b73183b2e71854be246297626b4bef6aabf507e868940443784388c4b8", "alt": "Left: a cone of sand on a floor, seen from the side as a triangle, with small grains drawn in it; the angle theta r between the side of the pile and the floor is marked. Right: the free-body diagram of a grain on the surface: the weight down, the normal force away from the slope, and the friction up the slope."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-repose-angle", "source": "figs/M1/m1-04-repose-angle.py", "function": "repose", "labels": ["fig:repose-angle"], "sha256": "0ce187b73183b2e71854be246297626b4bef6aabf507e868940443784388c4b8", "sidecar": "57057047e4f79a027821593c6a65a7357352bdc3f1f6c3bae4ef5108a27d0845", "alt": "Left: a cone of sand on a floor, seen from the side as a triangle, with small grains drawn in it; the angle theta r between the side of the pile and the floor is marked. Right: the free-body diagram of a grain on the surface: the weight down, the normal force away from the slope, and the friction up the slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

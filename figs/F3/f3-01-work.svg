@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.61pt" height="129.51pt" viewBox="0 0 252.61 129.51">
 <!-- figure f3-01-work from figs/F3/f3-01-work.py, function work; fig:vec-work -->
-<metadata id="m3-figure">{"name": "f3-01-work", "source": "figs/F3/f3-01-work.py", "function": "work", "labels": ["fig:vec-work"], "sha256": "161e068f8ea9d7a63273c4cc9dc48a73fa1a2a3a3c5d949778464454b5ae08e4", "alt": "A sledge on level snow, seen from the side. A rope goes from the front of the sledge up to the right at the angle theta above the snow, and an arrow F lies along it. From the front of the sledge, a thick shaded arrow F cos theta points along the snow to below the tip of F, and a thin arrow F sin theta goes from there straight up to the tip of F. Under the snow, an arrow d points to the right, along the path of the sledge."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-work", "source": "figs/F3/f3-01-work.py", "function": "work", "labels": ["fig:vec-work"], "sha256": "344e73b680fea659a51cdb1d4067f325d981384b977d2d7b2ff5f6967c90a4de", "alt": "A sledge on level snow, seen from the side. A rope goes from the front of the sledge up to the right at the angle theta above the snow, and an arrow F lies along it. From the front of the sledge, a thick shaded arrow F cos theta points along the snow to below the tip of F, and a thin arrow F sin theta goes from there straight up to the tip of F. Under the snow, an arrow d points to the right, along the path of the sledge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

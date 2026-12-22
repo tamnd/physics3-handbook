@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.76pt" height="128.17pt" viewBox="0 0 303.76 128.17">
 <!-- figure f3-03-exr-sheet from figs/F3/f3-03-exr-sheet.py, function sheet; fig:itg-exr-sheet -->
-<metadata id="m3-figure">{"name": "f3-03-exr-sheet", "source": "figs/F3/f3-03-exr-sheet.py", "function": "sheet", "labels": ["fig:itg-exr-sheet"], "sha256": "de88601c9c0d91bfa2cf8fcb7e69c00168714f5d751069d0e05cbc7261754718", "alt": "A long horizontal sheet seen edge on, divided by short marks into thin strips. A point P sits at the distance d above the sheet. One strip at the distance x to the right of the foot of P is shaded and labelled sigma d x. A thin line joins it to P, and at P an arrow d E points away from the strip, up and to the left. A dashed arrow from P straight up shows the part of d E at a right angle to the sheet."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-exr-sheet", "source": "figs/F3/f3-03-exr-sheet.py", "function": "sheet", "labels": ["fig:itg-exr-sheet"], "sha256": "de88601c9c0d91bfa2cf8fcb7e69c00168714f5d751069d0e05cbc7261754718", "sidecar": "41e0812e43666e43c911147b05143fe2952b257c8716cf3969e198d9837ec46c", "alt": "A long horizontal sheet seen edge on, divided by short marks into thin strips. A point P sits at the distance d above the sheet. One strip at the distance x to the right of the foot of P is shaded and labelled sigma d x. A thin line joins it to P, and at P an arrow d E points away from the strip, up and to the left. A dashed arrow from P straight up shows the part of d E at a right angle to the sheet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

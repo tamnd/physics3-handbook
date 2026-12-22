@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.51pt" height="108.55pt" viewBox="0 0 234.51 108.55">
 <!-- figure m2-12-two-paths from figs/M2/m2-12-two-paths.py, function two_paths; fig:itf-two-paths -->
-<metadata id="m3-figure">{"name": "m2-12-two-paths", "source": "figs/M2/m2-12-two-paths.py", "function": "two_paths", "labels": ["fig:itf-two-paths"], "sha256": "0cc77ee1a54d749ba46525a5ac64443efc45b1c901616c5a478e0f8aa61de8c3", "alt": "Two dots S1 and S2 on a vertical line, a distance d apart, and a point P to the upper right. Straight lines r1 and r2 join each source to P. An arc about P with the radius r1 cuts the longer path r2, and the piece of r2 left over near S2 is drawn in red and marked Delta, the path difference. A dashed grey line through the middle of the two sources, at right angles to the line S1 S2, marks the places where Delta is zero."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-two-paths", "source": "figs/M2/m2-12-two-paths.py", "function": "two_paths", "labels": ["fig:itf-two-paths"], "sha256": "0cc77ee1a54d749ba46525a5ac64443efc45b1c901616c5a478e0f8aa61de8c3", "sidecar": "e2ed3242cd1dadc4b72a0dc9cfbeaf2c988118ab0e99c8b693c47679d2b63ad0", "alt": "Two dots S1 and S2 on a vertical line, a distance d apart, and a point P to the upper right. Straight lines r1 and r2 join each source to P. An arc about P with the radius r1 cuts the longer path r2, and the piece of r2 left over near S2 is drawn in red and marked Delta, the path difference. A dashed grey line through the middle of the two sources, at right angles to the line S1 S2, marks the places where Delta is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-02-there-and-back.py in Vietnamese.
+'out 30 m': 'đi 30 m'
+'back 20 m': 'về 20 m'
+'displacement +10 m': 'độ dịch chuyển +10 m'
+'distance 50 m': 'quãng đường 50 m'
+'An axis x in metres from 0 to 35 with ticks every 5 m. A stick person stands at 0 and a ball lies at 30. Above the axis a grey path goes right from 0 to 30 and is marked out 30 m, turns down, and comes back left to 10, marked back 20 m. A thick accent arrow from 0 to 10, under the paths, is marked displacement +10 m. Text at the right says distance 50 m.': 'Một trục x tính bằng mét từ 0 đến 35, có vạch mỗi 5 m. Một người que đứng ở 0 và một quả bóng nằm ở 30. Phía trên trục, một đường màu xám đi sang phải từ 0 đến 30 và ghi đi 30 m, quay xuống, rồi đi về bên trái đến 10, ghi về 20 m. Một mũi tên đậm màu nhấn từ 0 đến 10, dưới các đường đi, ghi độ dịch chuyển +10 m. Chữ ở bên phải ghi quãng đường 50 m.'

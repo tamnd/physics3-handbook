@@ -1,8 +1,10 @@
 /* F3, chapter 2, fig:ser-sin-taylor. sin x (ink) and its Taylor polynomials P_n(x) of eq:ser-sin, for x from -2 pi
    to 2 pi, cut where they leave the band |y| <= 3, as in the still program figs/F3/f3-02-sin-taylor.py. The orders
    below the slider are grey, the order of the slider is in the accent colour. A label n = ... marks where each
-   polynomial first leaves the band for x > 0. The reach is the first x > 0 where |P_n - sin| = 0.01, found on a
-   grid of 0.001 and then by bisection. At the order 7 it is the still picture. */
+   polynomial first leaves the band for x > 0. The polynomials come from the WebAssembly bundle of F3 (sims/web/F3),
+   which runs the model of sims/F3/taylor: phbSim.taylor.sum and phbSim.taylor.poly sum the terms, and
+   phbSim.taylor.reach gives the reach, the first x > 0 where |P_n - sin| = 0.01, found on a grid of 0.001 and then by
+   bisection. At the order 7 it is the still picture. */
 phbFigure("taylor-terms", (function () {
   var TAU = 2 * Math.PI, YL = 3, NS = 801;
   var W = 490, H = 236, GX0 = 36, GX1 = 444, YT = 28, YB = 196;
@@ -15,26 +17,18 @@ phbFigure("taylor-terms", (function () {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
       s + "</text>";
   }
-  function P(x, n) {
-    var s = 0, k, j, fk;
-    for (k = 0; k < (n + 1) / 2; k++) {
-      for (fk = 1, j = 2; j < 2 * k + 2; j++) fk *= j;
-      s += (k % 2 ? -1 : 1) * Math.pow(x, 2 * k + 1) / fk;
-    }
-    return s;
+  var SIN = 0;
+  function need(x, what) {
+    if (x === null) throw new Error("the bundle F3 refuses " + what);
+    return x;
   }
-  function reach(n) {
-    var i = 0, lo, hi, mid, k;
-    function ok(x) { return Math.abs(P(x, n) - Math.sin(x)) < 0.01; }
-    while (ok(i * 1e-3)) i++;
-    lo = (i - 1) * 1e-3; hi = i * 1e-3;
-    for (k = 0; k < 60; k++) { mid = (lo + hi) / 2; if (ok(mid)) lo = mid; else hi = mid; }
-    return lo;
-  }
+  function P(x, n) { return need(phbSim.taylor.sum(SIN, 0, n, x), "the order " + n + " at " + x); }
+  function reach(n) { return need(phbSim.taylor.reach(SIN, 0, n, 0.01, 1e-3, TAU), "the reach of the order " + n); }
   function exit(n) {                       // the first x > 0 where |P_n| = 3, or null inside 2 pi
+    var m = Math.ceil(TAU / 1e-3), ys = need(phbSim.taylor.poly(SIN, 0, n, 0, m * 1e-3, m + 1), "the order " + n);
     var i, lo, hi, mid, k;
-    for (i = 1; i * 1e-3 < TAU; i++) {
-      if (Math.abs(P(i * 1e-3, n)) > YL) {
+    for (i = 1; i < m; i++) {
+      if (Math.abs(ys[i]) > YL) {
         lo = (i - 1) * 1e-3; hi = i * 1e-3;
         for (k = 0; k < 50; k++) { mid = (lo + hi) / 2; if (Math.abs(P(mid, n)) > YL) hi = mid; else lo = mid; }
         return hi;
@@ -46,8 +40,9 @@ phbFigure("taylor-terms", (function () {
   function Y(y) { return YB - (YB - YT) * (y + YL) / (2 * YL); }
   function pieces(n) {                     // the polylines of P_n inside the band
     var out = [], cur = [], i, x, y, xp, yp, b, s;
+    var ys = need(phbSim.taylor.poly(SIN, 0, n, -TAU, TAU, NS), "the order " + n);
     for (i = 0; i < NS; i++) {
-      x = -TAU + 2 * TAU * i / (NS - 1); y = P(x, n);
+      x = -TAU + 2 * TAU * i / (NS - 1); y = ys[i];
       if (Math.abs(y) <= YL) {
         if (!cur.length && i > 0) {
           b = yp > YL ? YL : -YL; s = (b - yp) / (y - yp); cur.push(f(X(xp + s * (x - xp))) + "," + f(Y(b)));

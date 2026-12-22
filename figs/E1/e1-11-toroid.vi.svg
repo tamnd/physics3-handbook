@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.69pt" height="166.87pt" viewBox="0 0 351.69 166.87">
 <!-- figure e1-11-toroid from figs/E1/e1-11-toroid.py, function toroid; fig:lac-toroid -->
-<metadata id="m3-figure">{"name": "e1-11-toroid", "source": "figs/E1/e1-11-toroid.py", "function": "toroid", "labels": ["fig:lac-toroid"], "sha256": "9c0c8ff276a73057267b74d9e2b01186d39f162030f345609d69610111117540", "alt": "Two panels. The first shows a ring seen from above, with many turns of wire wound round it and a dashed circle inside the ring for a field line, with an arrow. The inner radius is a and the outer radius b. The second shows the cut through the ring: a rectangle between the radii a and b, of height h, with a thin shaded strip of width d r at the radius r."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-toroid", "source": "figs/E1/e1-11-toroid.py", "function": "toroid", "labels": ["fig:lac-toroid"], "sha256": "9c0c8ff276a73057267b74d9e2b01186d39f162030f345609d69610111117540", "sidecar": "524777437f9f79346f8dd2eb275d8934e2dc06a9ea045334221e67900f328512", "alt": "Two panels. The first shows a ring seen from above, with many turns of wire wound round it and a dashed circle inside the ring for a field line, with an arrow. The inner radius is a and the outer radius b. The second shows the cut through the ring: a rectangle between the radii a and b, of height h, with a thin shaded strip of width d r at the radius r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

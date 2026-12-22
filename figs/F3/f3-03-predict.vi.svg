@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.17pt" height="165.28pt" viewBox="0 0 252.17 165.28">
 <!-- figure f3-03-predict from figs/F3/f3-03-predict.py, function predict; fig:itg-predict -->
-<metadata id="m3-figure">{"name": "f3-03-predict", "source": "figs/F3/f3-03-predict.py", "function": "predict", "labels": ["fig:itg-predict"], "sha256": "488b68e129ce3c8697f70f11dc763af18ebf4d3be861eafff5151f334ac6e203", "alt": "A graph of the force F in newtons, from 0 to 20, against the stretch x in metres, from 0 to 0.10. Three curves start at the origin and end at the same point, 20 newtons at 0.10 metres. Curve A rises fast at first and then levels off, and lies highest. Line B is straight. Curve C rises slowly at first and then fast, and lies lowest."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-predict", "source": "figs/F3/f3-03-predict.py", "function": "predict", "labels": ["fig:itg-predict"], "sha256": "488b68e129ce3c8697f70f11dc763af18ebf4d3be861eafff5151f334ac6e203", "sidecar": "5614c8b333045ca49eafb0692c7d1a077113b3090e5fcd0459c3ae8c3b7b2280", "alt": "A graph of the force F in newtons, from 0 to 20, against the stretch x in metres, from 0 to 0.10. Three curves start at the origin and end at the same point, 20 newtons at 0.10 metres. Curve A rises fast at first and then levels off, and lies highest. Line B is straight. Curve C rises slowly at first and then fast, and lies lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

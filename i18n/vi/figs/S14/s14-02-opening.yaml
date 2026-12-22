@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-02-opening.py in Vietnamese.
+'south': 'nam'
+'north': 'bắc'
+'A straight road seen from the side, with a car on the left that faces right and a car on the right that faces left. Above each car is an open arrow of the same length: the left one points right and is marked v = +50 km/h, the right one points left and is marked v = -50 km/h. Under the road a thin axis x points right, with the origin 0 at its left end, the word south at the left and the word north at the right.': 'Một con đường thẳng nhìn từ bên cạnh, với một ô tô bên trái hướng sang phải và một ô tô bên phải hướng sang trái. Phía trên mỗi ô tô là một mũi tên rỗng cùng độ dài: mũi tên bên trái chỉ sang phải và ghi v = +50 km/h, mũi tên bên phải chỉ sang trái và ghi v = -50 km/h. Dưới con đường, một trục mảnh x chỉ sang phải, với gốc 0 ở đầu bên trái, chữ nam ở bên trái và chữ bắc ở bên phải.'

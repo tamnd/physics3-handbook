@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.27pt" height="141.08pt" viewBox="0 0 364.27 141.08">
 <!-- figure z0-orbits from figs/Z0/z0-orbits.py, function orbits; no label -->
-<metadata id="m3-figure">{"name": "z0-orbits", "source": "figs/Z0/z0-orbits.py", "function": "orbits", "labels": [], "sha256": "3cede89a078d4053727e37a5a4ac86218624c8cfcd8fce484b42b16495b1fd07", "alt": "An ellipse with eccentricity 0.6, the Sun S at one focus, the empty focus F', the perihelion P, the aphelion A and the semi-axes a and b; the same orbit with two shaded areas swept in equal times."}</metadata>
+<metadata id="m3-figure">{"name": "z0-orbits", "source": "figs/Z0/z0-orbits.py", "function": "orbits", "labels": [], "sha256": "3cede89a078d4053727e37a5a4ac86218624c8cfcd8fce484b42b16495b1fd07", "sidecar": "b437aa12be98afbd89a7c9f84095a110ae71880b1e9a5676be7e74b0f4c2bb60", "alt": "An ellipse with eccentricity 0.6, the Sun S at one focus, the empty focus F', the perihelion P, the aphelion A and the semi-axes a and b; the same orbit with two shaded areas swept in equal times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

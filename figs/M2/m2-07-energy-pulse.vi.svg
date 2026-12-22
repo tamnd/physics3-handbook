@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.45pt" height="225.18pt" viewBox="0 0 371.45 225.18">
 <!-- figure m2-07-energy-pulse from figs/M2/m2-07-energy-pulse.py, function energy_pulse; fig:trw-energy-pulse -->
-<metadata id="m3-figure">{"name": "m2-07-energy-pulse", "source": "figs/M2/m2-07-energy-pulse.py", "function": "energy_pulse", "labels": ["fig:trw-energy-pulse"], "sha256": "7b57cbe0d401b55653d65a090bc91a5de131592a2422201ce4045e8ac9e31ced", "alt": "Four rows, time growing downward. In each row a bump on a string, and under it, on a separate base line, a shaded area that shows the energy per length: two humps, one on each side of the bump, and nothing under its top. From row to row the bump and the two humps of energy move to the right together by the same distance."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-energy-pulse", "source": "figs/M2/m2-07-energy-pulse.py", "function": "energy_pulse", "labels": ["fig:trw-energy-pulse"], "sha256": "7b57cbe0d401b55653d65a090bc91a5de131592a2422201ce4045e8ac9e31ced", "sidecar": "0e038ed9852ce796db0a145100fde8a0da23f9c996b44622be92497a3c98dd08", "alt": "Four rows, time growing downward. In each row a bump on a string, and under it, on a separate base line, a shaded area that shows the energy per length: two humps, one on each side of the bump, and nothing under its top. From row to row the bump and the two humps of energy move to the right together by the same distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.14pt" height="131.01pt" viewBox="0 0 295.14 131.01">
 <!-- figure m1-08-crab-spin-down from figs/M1/m1-08-crab-spin-down.py, function spin_down; fig:crab-spin-down -->
-<metadata id="m3-figure">{"name": "m1-08-crab-spin-down", "source": "figs/M1/m1-08-crab-spin-down.py", "function": "spin_down", "labels": ["fig:crab-spin-down"], "sha256": "5e29b1dd8ee2c4f26d14ce55fe5b822461f4962ec80a88c36730ac8680ca1144", "alt": "Two graphs against the year, from 1982 to 2026, each with 560 monthly dots of the Crab pulsar. (a) The period in milliseconds rises almost on a straight line from 33.27 in 1982 to 33.86 in 2026. (b) The rate of fall of the frequency, in units of ten to the minus 10 hertz per second, falls slowly from 3.81 to 3.66, with small sudden jumps at the glitches of 1989, 2004 and 2017, marked by short lines."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-crab-spin-down", "source": "figs/M1/m1-08-crab-spin-down.py", "function": "spin_down", "labels": ["fig:crab-spin-down"], "sha256": "272a662ee888ff3564a143540c16b4cd4494e0466239a10696c3df3302397e2d", "alt": "Two graphs against the year, from 1982 to 2026, each with 560 monthly dots of the Crab pulsar. (a) The period in milliseconds rises almost on a straight line from 33.27 in 1982 to 33.86 in 2026. (b) The rate of fall of the frequency, in units of ten to the minus 10 hertz per second, falls slowly from 3.81 to 3.66, with small sudden jumps at the glitches of 1989, 2004 and 2017, marked by short lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.09pt" height="164.01pt" viewBox="0 0 170.09 164.01">
 <!-- figure e1-01-exr-square from figs/E1/e1-01-exr-square.py, function exr_square; fig:chg-exr-square -->
-<metadata id="m3-figure">{"name": "e1-01-exr-square", "source": "figs/E1/e1-01-exr-square.py", "function": "exr_square", "labels": ["fig:chg-exr-square"], "sha256": "1e08acadcb2aeaf906a10eabfe2b0aa1336a84dc839f82c988b07dc0c6b6a014", "alt": "A square with side 0.10 m. Its corners carry plus q, minus q, plus q and minus q in turn, so that each charge has neighbours of the opposite sign."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-exr-square", "source": "figs/E1/e1-01-exr-square.py", "function": "exr_square", "labels": ["fig:chg-exr-square"], "sha256": "9c3b8fcf2b3473d80d027527fa002a422234787c80d725ca205e4bc1ed4860bf", "alt": "A square with side 0.10 m. Its corners carry plus q, minus q, plus q and minus q in turn, so that each charge has neighbours of the opposite sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

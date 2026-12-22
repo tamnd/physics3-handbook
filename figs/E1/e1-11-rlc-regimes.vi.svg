@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.05pt" height="166.02pt" viewBox="0 0 296.05 166.02">
 <!-- figure e1-11-rlc-regimes from figs/E1/e1-11-rlc-regimes.py, function rlc_regimes; fig:lac-rlc-regimes -->
-<metadata id="m3-figure">{"name": "e1-11-rlc-regimes", "source": "figs/E1/e1-11-rlc-regimes.py", "function": "rlc_regimes", "labels": ["fig:lac-rlc-regimes"], "sha256": "d57f76d22fc7c0a303ebe922533c059256c08147a79736c1cb857bdcde605fcb", "alt": "A graph of the charge over its first value against omega 0 times t, from 0 to 20. The under damped curve swings above and below zero with a shrinking size. The critically damped curve falls smoothly to zero in a few units of time without crossing it. The over damped curve also stays above zero but falls much more slowly."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-rlc-regimes", "source": "figs/E1/e1-11-rlc-regimes.py", "function": "rlc_regimes", "labels": ["fig:lac-rlc-regimes"], "sha256": "d57f76d22fc7c0a303ebe922533c059256c08147a79736c1cb857bdcde605fcb", "sidecar": "31002152a033da2347c02bafc3ec713f87def38b8a953638093b4ece4cd62207", "alt": "A graph of the charge over its first value against omega 0 times t, from 0 to 20. The under damped curve swings above and below zero with a shrinking size. The critically damped curve falls smoothly to zero in a few units of time without crossing it. The over damped curve also stays above zero but falls much more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

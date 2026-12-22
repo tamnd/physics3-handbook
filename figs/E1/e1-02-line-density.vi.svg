@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.62pt" height="176.47pt" viewBox="0 0 222.62 176.47">
 <!-- figure e1-02-line-density from figs/E1/e1-02-line-density.py, function density; fig:efl-line-density -->
-<metadata id="m3-figure">{"name": "e1-02-line-density", "source": "figs/E1/e1-02-line-density.py", "function": "density", "labels": ["fig:efl-line-density"], "sha256": "df8e6b5331d63b53a545e3b27c9c821fa1124abc9868120a60a29bfdc50cb4d6", "alt": "Sixteen straight lines go out from a positive charge. Two circles about the charge, of radius r and 2r, cut the lines. A short thick arc on the inner circle, marked A, and an arc twice as long on the outer circle, marked 4A, are crossed by the same two lines."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-line-density", "source": "figs/E1/e1-02-line-density.py", "function": "density", "labels": ["fig:efl-line-density"], "sha256": "df8e6b5331d63b53a545e3b27c9c821fa1124abc9868120a60a29bfdc50cb4d6", "sidecar": "5fa2a135b875c519a2e4f13d45e03f4a528067b5b56632148360d173ef4a75ff", "alt": "Sixteen straight lines go out from a positive charge. Two circles about the charge, of radius r and 2r, cut the lines. A short thick arc on the inner circle, marked A, and an arc twice as long on the outer circle, marked 4A, are crossed by the same two lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

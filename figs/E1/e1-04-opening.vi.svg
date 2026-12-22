@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.69pt" height="208.65pt" viewBox="0 0 246.69 208.65">
 <!-- figure e1-04-opening from figs/E1/e1-04-opening.py, function opening; fig:pot-opening -->
-<metadata id="m3-figure">{"name": "e1-04-opening", "source": "figs/E1/e1-04-opening.py", "function": "opening", "labels": ["fig:pot-opening"], "sha256": "2f1335a81904fccab19856871c893d75dd092aac70936b148e276226a2249b95", "alt": "A rectangular tray of salt water seen from above, with a round electrode on the left joined to the plus terminal of a 9 volt battery and a round electrode on the right joined to the minus terminal. Dashed curves join the points at 1, 2, up to 8 volts; they curve round the electrodes and are straight in the middle. Solid lines with arrows run from the left electrode to the right one and cross each dashed curve at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-opening", "source": "figs/E1/e1-04-opening.py", "function": "opening", "labels": ["fig:pot-opening"], "sha256": "2f1335a81904fccab19856871c893d75dd092aac70936b148e276226a2249b95", "sidecar": "6252b5f45e53b3ff269f57d161bee0ea194e59d2961a39f318019196c73e1022", "alt": "A rectangular tray of salt water seen from above, with a round electrode on the left joined to the plus terminal of a 9 volt battery and a round electrode on the right joined to the minus terminal. Dashed curves join the points at 1, 2, up to 8 volts; they curve round the electrodes and are straight in the middle. Solid lines with arrows run from the left electrode to the right one and cross each dashed curve at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

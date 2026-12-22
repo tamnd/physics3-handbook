@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.39pt" height="217.29pt" viewBox="0 0 314.39 217.29">
 <!-- figure m1-03-newton-principia-laws from figs/M1/m1-03-summary-notes.py, function principia_laws; fig:newton-principia-laws -->
-<metadata id="m3-figure">{"name": "m1-03-newton-principia-laws", "source": "figs/M1/m1-03-summary-notes.py", "function": "principia_laws", "labels": ["fig:newton-principia-laws"], "sha256": "7355b92653af39844e17cad18e2f5eeb29ed2907fe856e3e2ed406857be60c9c", "alt": "The three laws of motion in the Latin of the Principia of 1687, each with an English translation under it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-newton-principia-laws", "source": "figs/M1/m1-03-summary-notes.py", "function": "principia_laws", "labels": ["fig:newton-principia-laws"], "sha256": "7355b92653af39844e17cad18e2f5eeb29ed2907fe856e3e2ed406857be60c9c", "sidecar": "908f962ad0b3aeba37fd62c48eaab0f240be7b2ab600a41baa89af63f33e42b2", "alt": "The three laws of motion in the Latin of the Principia of 1687, each with an English translation under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

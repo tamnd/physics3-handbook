@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="143.86pt" viewBox="0 0 374.36 143.86">
 <!-- figure m2-03-lab-ring from figs/M2/m2-03-lab-ring.py, function lab_ring; fig:rsn-lab-ring -->
-<metadata id="m3-figure">{"name": "m2-03-lab-ring", "source": "figs/M2/m2-03-lab-ring.py", "function": "lab_ring", "labels": ["fig:rsn-lab-ring"], "sha256": "389fee9473aec8953cece1e51d115a588ccdd887a0bbfe1579860e35622e05fb", "alt": "Simulated readings. A graph of the natural logarithm of the amplitude, from minus 5 to 0.5, against the time after the tap, from 0 to 1.5 seconds. Twenty-one filled dots up to 1 second lie on a falling straight line from 0 to about minus 2.8. Ten open dots after 1 second, left out of the fit, lie close to the line drawn on to 1.5 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-lab-ring", "source": "figs/M2/m2-03-lab-ring.py", "function": "lab_ring", "labels": ["fig:rsn-lab-ring"], "sha256": "faab4ed8b4f170e02a4361c34243eb2cc88bcd5621103572672e6eba4dcf3c9a", "alt": "Simulated readings. A graph of the natural logarithm of the amplitude, from minus 5 to 0.5, against the time after the tap, from 0 to 1.5 seconds. Twenty-one filled dots up to 1 second lie on a falling straight line from 0 to about minus 2.8. Ten open dots after 1 second, left out of the fit, lie close to the line drawn on to 1.5 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.25pt" height="182.33pt" viewBox="0 0 366.25 182.33">
 <!-- figure m2-04-exr-damped from figs/M2/m2-04-exr-damped.py, function exr_damped; fig:cpl-exr-damped -->
-<metadata id="m3-figure">{"name": "m2-04-exr-damped", "source": "figs/M2/m2-04-exr-damped.py", "function": "exr_damped", "labels": ["fig:cpl-exr-damped"], "sha256": "25e18f9e9a608e8f89d014d99ccbc9fe83ab69486d9cc9d2450ffdc82fe3d5c0", "alt": "A graph of the displacement x 1 in centimetres against time from 0 to 120 seconds, with a grid every 10 seconds and every centimetre. Fast swings start at 8 centimetres, shrink to zero near 20 seconds, grow to about 6.4 centimetres near 40 seconds, shrink to zero near 60 seconds, grow to about 5.1 centimetres near 80 seconds, and shrink to zero near 100 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-exr-damped", "source": "figs/M2/m2-04-exr-damped.py", "function": "exr_damped", "labels": ["fig:cpl-exr-damped"], "sha256": "25e18f9e9a608e8f89d014d99ccbc9fe83ab69486d9cc9d2450ffdc82fe3d5c0", "sidecar": "a6e223599e2cba8aa7c38d504d2502fb36f05e04d79a0e5e123e340f02876a8a", "alt": "A graph of the displacement x 1 in centimetres against time from 0 to 120 seconds, with a grid every 10 seconds and every centimetre. Fast swings start at 8 centimetres, shrink to zero near 20 seconds, grow to about 6.4 centimetres near 40 seconds, shrink to zero near 60 seconds, grow to about 5.1 centimetres near 80 seconds, and shrink to zero near 100 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

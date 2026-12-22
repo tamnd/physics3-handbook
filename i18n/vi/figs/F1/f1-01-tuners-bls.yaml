@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-01-tuners-bls.py in Vietnamese.
+'estimate': 'ước lượng'
+'count of May 2025': 'số đếm tháng 5/2025'
+'nation': 'cả nước'
+'New York': 'New York'
+'Chicago': 'Chicago'
+'Washington': 'Washington'
+'Riverside': 'Riverside'
+'A graph on log axes. Across is the estimate of the number of tuners, from 20 to 10 000; up is the count of repairers and tuners of May 2025, over the same range. A solid line marks agreement, and a shaded band around it marks a factor of 2.64 each way. Eleven dots for metro areas lie between about 40 and 330 on both axes, each with a vertical bar of one standard error; the dots for New York, Chicago, Washington and Riverside are named. A square for the nation lies near 5700 across and 5380 up. All points are inside the band.': 'Một đồ thị trên các trục logarit. Trục ngang là ước lượng số thợ lên dây, từ 20 đến 10 000; trục dọc là số đếm thợ sửa và lên dây nhạc cụ tháng 5/2025, trên cùng khoảng đó. Một đường liền đánh dấu sự khớp nhau, và một dải tô màu quanh nó đánh dấu hệ số 2,64 về mỗi phía. Mười một chấm cho các vùng đô thị nằm trong khoảng 40 đến 330 trên cả hai trục, mỗi chấm có một thanh dọc dài một sai số chuẩn; các chấm của New York, Chicago, Washington và Riverside có ghi tên. Một hình vuông cho cả nước nằm gần 5700 theo chiều ngang và 5380 theo chiều dọc. Mọi điểm đều nằm trong dải.'

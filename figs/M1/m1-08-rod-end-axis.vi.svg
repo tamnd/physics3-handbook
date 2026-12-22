@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.46pt" height="114.04pt" viewBox="0 0 255.46 114.04">
 <!-- figure m1-08-rod-end-axis from figs/M1/m1-08-rod-end-axis.py, function rod; fig:rod-end-axis -->
-<metadata id="m3-figure">{"name": "m1-08-rod-end-axis", "source": "figs/M1/m1-08-rod-end-axis.py", "function": "rod", "labels": ["fig:rod-end-axis"], "sha256": "d73c6aa480076c93603a4569cb5ff2c9eddc8f6688a406e4ed6960ba98e6dc0c", "alt": "A thin horizontal rod of length L. A dashed vertical axis passes through its centre C, and a second dashed vertical axis, in the accent colour, passes through its left end A. A brace marks the distance L over 2 between the two axes. The labels give one twelfth M L squared about C and one third M L squared about A."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-rod-end-axis", "source": "figs/M1/m1-08-rod-end-axis.py", "function": "rod", "labels": ["fig:rod-end-axis"], "sha256": "d73c6aa480076c93603a4569cb5ff2c9eddc8f6688a406e4ed6960ba98e6dc0c", "sidecar": "131d4d3291f18128bb9257abb968a208ce3b9d31884f9a1fea4b37c1072ac1dd", "alt": "A thin horizontal rod of length L. A dashed vertical axis passes through its centre C, and a second dashed vertical axis, in the accent colour, passes through its left end A. A brace marks the distance L over 2 between the two axes. The labels give one twelfth M L squared about C and one third M L squared about A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

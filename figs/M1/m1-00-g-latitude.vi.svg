@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.84pt" height="179.3pt" viewBox="0 0 349.84 179.3">
 <!-- figure m1-00-g-latitude from figs/M1/m1-00-g-latitude.py, function latitude; fig:m1-g-latitude -->
-<metadata id="m3-figure">{"name": "m1-00-g-latitude", "source": "figs/M1/m1-00-g-latitude.py", "function": "latitude", "labels": ["fig:m1-g-latitude"], "sha256": "e090c856878a576b33bdafcd9a1e9290382e9bf44d8d39ec974a721e4e58f798", "alt": "A graph of the acceleration of free fall at sea level against latitude, from 0 to 90 degrees. The curve rises from 9.780 metres per second squared at the equator to 9.832 at the poles, like the square of the sine of the latitude. A dashed line marks the standard value 9.80665, which the curve meets near 45 degrees. Ho Chi Minh City, Hanoi and Paris are marked on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-g-latitude", "source": "figs/M1/m1-00-g-latitude.py", "function": "latitude", "labels": ["fig:m1-g-latitude"], "sha256": "e090c856878a576b33bdafcd9a1e9290382e9bf44d8d39ec974a721e4e58f798", "sidecar": "c4674fb959f14985cb6ac409e6ba6b0383a9bc147dc5ee05f2667feae8df8a60", "alt": "A graph of the acceleration of free fall at sea level against latitude, from 0 to 90 degrees. The curve rises from 9.780 metres per second squared at the equator to 9.832 at the poles, like the square of the sine of the latitude. A dashed line marks the standard value 9.80665, which the curve meets near 45 degrees. Ho Chi Minh City, Hanoi and Paris are marked on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

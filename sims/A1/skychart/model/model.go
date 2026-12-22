@@ -347,6 +347,21 @@ func MoonPlace(t time.Time) Place {
 	return p
 }
 
+// MoonPhase returns the phase of the Moon at the instant t (UTC), for the centre of the Earth: the elongation, the
+// angle Sun-Earth-Moon (degrees, 0 at new moon); the phase angle, the angle Sun-Moon-Earth (degrees, 0 at full
+// moon); and the lit fraction of the disk, (1 + cos phase)/2. The phase angle follows from the elongation and the
+// two distances in the triangle of the three bodies.
+func MoonPhase(t time.Time) (elong, phase, lit float64) {
+	s, m := SunPlace(t), MoonPlace(t)
+	c := Unit(s.RA, s.Dec)
+	d := Unit(m.RA, m.Dec)
+	cosE := c[0]*d[0] + c[1]*d[1] + c[2]*d[2]
+	elong = math.Acos(math.Max(-1, math.Min(1, cosE))) / deg
+	phase = math.Atan2(s.Dist*math.Sin(elong*deg), m.Dist-s.Dist*cosE) / deg
+	lit = (1 + math.Cos(phase*deg)) / 2
+	return elong, phase, lit
+}
+
 // Topocentric moves a geocentric place of the date to the place seen by an observer on the surface of a round
 // Earth at the latitude lat, for the local sidereal time lst. It matters for the Moon (up to 1 degree) and hardly
 // for the rest.

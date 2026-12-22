@@ -1,7 +1,7 @@
 ---
 title: Mômen lực tác dụng lên một vòng dây
 source: content/E1-electricity-and-magnetism/07-magnetic-field/04-mag-torque.md
-source_hash: "f6343afa"
+source_hash: "dcce78bc"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Trong mục này và các mục sau, $m$ là độ lớn của mômen chứ khô
 
 Với $\mathbf{m}$, mômen lực @eq:mag-loop-torque và hướng của nó trở thành một phương trình vectơ duy nhất, như với lưỡng cực điện:
 $$ \boldsymbol{\tau} = \mathbf{m}\times\mathbf{B} . $$ {#eq:mag-torque}
-Ta đã chứng minh điều này cho một hình chữ nhật, nhưng nó đúng cho một vòng dây phẳng có hình dạng bất kì: cắt vòng dây thành những hình chữ nhật mảnh nằm cạnh nhau, như trong @exr:mag-any-loop. Các cạnh bên trong của những hình chữ nhật kề nhau mang các dòng điện ngược chiều và triệt tiêu nhau, và các mômen của những hình chữ nhật cộng lại thành $IA\,\hat{\mathbf{n}}$.
+Ta đã chứng minh điều này cho một hình chữ nhật, nhưng trong một từ trường đều nó đúng cho một vòng dây phẳng có hình dạng bất kì: cắt vòng dây thành những hình chữ nhật mảnh nằm cạnh nhau, như trong @exr:mag-any-loop. Các cạnh bên trong của những hình chữ nhật kề nhau mang các dòng điện ngược chiều và triệt tiêu nhau, và các mômen của những hình chữ nhật cộng lại thành $IA\,\hat{\mathbf{n}}$.
 
 Công để quay vòng dây ngược với mômen lực được tích trữ dưới dạng năng lượng, giống như với lưỡng cực điện (@eq:efl-dipole-energy). Với $U = 0$ tại $\theta = 90^\circ$,
 $$ U = -mB\cos\theta = -\mathbf{m}\cdot\mathbf{B} . $$ {#eq:mag-dipole-energy}
@@ -46,7 +46,7 @@ Năng lượng nhỏ nhất khi $\mathbf{m}$ cùng chiều với $\mathbf{B}$ v�
 Năng lượng $U$ (nét liền) và mômen lực $\tau$ (nét đứt) của một lưỡng cực từ theo góc $\theta$ giữa $\mathbf{m}$ và $\mathbf{B}$, tính theo đơn vị $mB$. Một mômen lực dương quay mômen về phía $\theta$ lớn hơn. Mômen lực bằng trừ độ dốc của năng lượng, nên nó bằng không tại năng lượng thấp nhất và tại năng lượng cao nhất. Điểm thấp nhất là bền và điểm cao nhất là không bền.
 :::
 
-Kim la bàn là một nam châm nhỏ, và một nam châm có mômen lưỡng cực từ, giống như một cuộn dây (Chương 9 cho thấy mômen đó từ đâu mà có). Từ trường của Trái Đất làm quay kim cho tới khi mômen của nó hướng theo phần nằm ngang của $\mathbf{B}$. Đầu kim ở phía đầu mũi tên của $\mathbf{m}$ là cực bắc của nó. Đây là chuyển động quay mà Oersted đã thấy trong @fig:mag-opening: dây dẫn tạo ra một từ trường tại chỗ kim, và kim quay theo từ trường đó.
+Kim la bàn là một nam châm nhỏ, và một nam châm có mômen lưỡng cực từ, giống như một cuộn dây (Chương 9 cho thấy mômen đó từ đâu mà có). Từ trường của Trái Đất làm quay kim cho tới khi mômen của nó hướng theo phần nằm ngang của $\mathbf{B}$. Đầu kim ở phía đầu mũi tên của $\mathbf{m}$ là cực bắc của nó. Đây là chuyển động quay mà Oersted đã thấy trong @fig:mag-opening: dây dẫn tạo ra một từ trường tại chỗ kim, và kim quay theo tổng của từ trường đó và từ trường của Trái Đất.
 
 ::: example ex:mag-coil-torque (Mômen lực tác dụng lên một cuộn dây nhỏ)
 Một cuộn dây có $N = 100$ vòng, kích thước $\qty{2.0}{cm}$ nhân $\qty{3.0}{cm}$, mang dòng điện $I = \qty{0.50}{A}$ trong một từ trường $B = \qty{0.20}{T}$. Tìm mômen lưỡng cực từ của nó, mômen lực lớn nhất tác dụng lên nó, và công để quay nó từ vị trí $\mathbf{m}$ cùng chiều với $\mathbf{B}$ tới vị trí $\mathbf{m}$ ngược chiều với $\mathbf{B}$.
@@ -96,7 +96,7 @@ trong đó $L = m_\mathrm{e}vr$ là mômen động lượng của electron. Đi�
 Một electron trên một đường tròn. Vận tốc $\mathbf{v}$ của nó đi quanh đường tròn theo một chiều, và dòng điện $I$ đi theo chiều kia vì điện tích âm. Mômen động lượng $\mathbf{L}$ hướng lên, và mômen từ $\mathbf{m}$ hướng xuống.
 :::
 
-Hình ảnh này là một mô hình, và cơ học lượng tử làm thay đổi nó, nhưng nó cho đúng độ lớn. Trong mẫu Bohr của nguyên tử hiđrô, mômen động lượng là $L = \hbar$, và mômen là $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, gọi là [magneton Bohr]{.idx}. Mômen của các nguyên tử có độ lớn cỡ này. Electron cũng có một mômen riêng của nó, gần bằng một magneton Bohr, mà không thể hình dung như một vòng dây. Chương 9 dùng các mômen này để giải thích vì sao sắt có từ tính.
+Hình ảnh này là một mô hình, và cơ học lượng tử làm thay đổi nó, nhưng nó cho đúng độ lớn. Ở trạng thái cơ bản trong mẫu Bohr của nguyên tử hiđrô, mômen động lượng là $L = \hbar$, và mômen là $e\hbar/(2m_\mathrm{e}) = \const[4]{mu_B}$, gọi là [magneton Bohr]{.idx}. Mômen của các nguyên tử có độ lớn cỡ này. Electron cũng có một mômen riêng của nó, gần bằng một magneton Bohr, mà không thể hình dung như một vòng dây. Chương 9 dùng các mômen này để giải thích vì sao sắt có từ tính.
 
 ::: check chk:mag-torque
 1. Một vòng dây nằm phẳng trên mặt bàn, với dòng điện chạy ngược chiều kim đồng hồ khi nhìn từ trên xuống. Mômen $\mathbf{m}$ của nó hướng về phía nào?

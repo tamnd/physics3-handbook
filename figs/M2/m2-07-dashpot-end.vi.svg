@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.47pt" height="213.83pt" viewBox="0 0 338.47 213.83">
 <!-- figure m2-07-dashpot-end from figs/M2/m2-07-dashpot-end.py, function dashpot_end; fig:trw-dashpot-end -->
-<metadata id="m3-figure">{"name": "m2-07-dashpot-end", "source": "figs/M2/m2-07-dashpot-end.py", "function": "dashpot_end", "labels": ["fig:trw-dashpot-end"], "sha256": "af297b3ed296c62bd8eaa6fa3f7dd58ede3622697c6e074588e8a4c474e856c8", "alt": "Three rows, each a string on the left that ends at a ring on a pole, with a dashpot under the ring. A dashed grey pulse shows the size of the pulse that came in. Top, with a weak dashpot: an upright pulse of 0.6 of the height goes back to the left. Middle, with b equal to Z: the string is flat and nothing comes back. Bottom, with a strong dashpot: a pulse upside down, 0.6 of the height, goes back."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-dashpot-end", "source": "figs/M2/m2-07-dashpot-end.py", "function": "dashpot_end", "labels": ["fig:trw-dashpot-end"], "sha256": "af297b3ed296c62bd8eaa6fa3f7dd58ede3622697c6e074588e8a4c474e856c8", "sidecar": "e93e328fba6005082fb9c9e328888963516e5a8b461bd2c51dc20d5d6614ae73", "alt": "Three rows, each a string on the left that ends at a ring on a pole, with a dashpot under the ring. A dashed grey pulse shows the size of the pulse that came in. Top, with a weak dashpot: an upright pulse of 0.6 of the height goes back to the left. Middle, with b equal to Z: the string is flat and nothing comes back. Bottom, with a strong dashpot: a pulse upside down, 0.6 of the height, goes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.38pt" height="191.25pt" viewBox="0 0 374.38 191.25">
 <!-- figure m2-09-square-saw from figs/M2/m2-09-square-saw.py, function square_saw; fig:fou-square-saw -->
-<metadata id="m3-figure">{"name": "m2-09-square-saw", "source": "figs/M2/m2-09-square-saw.py", "function": "square_saw", "labels": ["fig:fou-square-saw"], "sha256": "c27573c7c256b779aecbc1ec1d35d1add2e57d504425c4fe25869b2f8de41fe0", "alt": "Top: a square wave and a sawtooth over two periods. Bottom: their spectra as bars at whole multiples of the fundamental frequency, from minus 9 to 9, with no bar at 0. The bars are the same on both sides of 0. The square wave has bars only at the odd multiples, falling as 1 over n from about 0.64. The sawtooth has bars at every multiple, falling as 1 over n from about 0.32."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-square-saw", "source": "figs/M2/m2-09-square-saw.py", "function": "square_saw", "labels": ["fig:fou-square-saw"], "sha256": "c27573c7c256b779aecbc1ec1d35d1add2e57d504425c4fe25869b2f8de41fe0", "sidecar": "bd21a8d2d1097478d6d32b898fab9a0a965c42f5c0ada13cd58f27d0ba5a1be4", "alt": "Top: a square wave and a sawtooth over two periods. Bottom: their spectra as bars at whole multiples of the fundamental frequency, from minus 9 to 9, with no bar at 0. The bars are the same on both sides of 0. The square wave has bars only at the odd multiples, falling as 1 over n from about 0.64. The sawtooth has bars at every multiple, falling as 1 over n from about 0.32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

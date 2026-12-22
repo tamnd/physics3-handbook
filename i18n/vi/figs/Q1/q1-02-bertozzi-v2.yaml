@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-02-bertozzi-v2.py in Vietnamese.
+'Newton': 'Newton'
+'measured': 'đo được'
+'A plot of the square of the speed, in units of 10 to the 16 square metres per square second, against the kinetic energy from 0 to 16 MeV. A straight line from the origin, labelled Newton, rises steeply and leaves the top of the plot at about 0.34 MeV. A dashed horizontal line at 8.99 is labelled c squared. Five measured points lie at 6.76, 7.44, 8.28, 8.75 and 9.00 for 0.5, 1.0, 1.5, 4.5 and 15 MeV: they rise at first and then stay near the dashed line.': 'Đồ thị của bình phương tốc độ, theo đơn vị 10 mũ 16 mét vuông trên giây bình phương, theo động năng từ 0 đến 16 MeV. Một đường thẳng từ gốc tọa độ, có nhãn Newton, tăng dốc và ra khỏi đỉnh đồ thị tại khoảng 0,34 MeV. Một đường nằm ngang nét đứt tại 8,99 có nhãn c bình phương. Năm điểm đo nằm tại 6,76; 7,44; 8,28; 8,75 và 9,00 ứng với 0,5; 1,0; 1,5; 4,5 và 15 MeV: lúc đầu các điểm tăng, rồi ở gần đường nét đứt.'

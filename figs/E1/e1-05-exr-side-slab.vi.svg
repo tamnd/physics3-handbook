@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.83pt" height="68.47pt" viewBox="0 0 213.83 68.47">
 <!-- figure e1-05-exr-side-slab from figs/E1/e1-05-exr-side-slab.py, function exr_side_slab; fig:cap-exr-side-slab -->
-<metadata id="m3-figure">{"name": "e1-05-exr-side-slab", "source": "figs/E1/e1-05-exr-side-slab.py", "function": "exr_side_slab", "labels": ["fig:cap-exr-side-slab"], "sha256": "a1be516475430025b56e60d7589aba47c0240df4df83d1b8a4fa88cbc7da921e", "alt": "Two horizontal plates seen from the side. A tinted slab, labelled kappa equals 3.0, fills the space between them over the left half; the right half is empty and labelled air."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-side-slab", "source": "figs/E1/e1-05-exr-side-slab.py", "function": "exr_side_slab", "labels": ["fig:cap-exr-side-slab"], "sha256": "a1be516475430025b56e60d7589aba47c0240df4df83d1b8a4fa88cbc7da921e", "sidecar": "aa70704cee2de0f971d161a91bd2a96305303567ee13ed2975e7dc232511fe92", "alt": "Two horizontal plates seen from the side. A tinted slab, labelled kappa equals 3.0, fills the space between them over the left half; the right half is empty and labelled air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

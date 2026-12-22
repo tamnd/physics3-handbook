@@ -33,7 +33,7 @@ Each helper draws on a canvas in the units of the drawing and computes what it d
 
 ## Set up
 
-1. Install `phb` from the main branch of physics3-agent: `uv tool install --force --python 3.14 "git+https://github.com/tamnd/physics3-agent@main"`.
+1. Run the `phb` that `EDITION` pins, with `uvx` as the README shows (`uvx --python 3.14 --from git+https://github.com/tamnd/physics3-agent@<agent_version> phb`). Do not install phb of main: it has checks that the pin does not have, and code that is in no release.
 2. Put the program in `figs/<code>/`. Name the figure `<code lower case>-<chapter>-<name>`, for example `m1-12-kepler-ellipse`. A helper shared by the programs of one chapter goes in a file whose name starts with `_`, such as `figs/M1/_m1_12.py`.
 3. Run `phb figs --volume M1`. It draws the figures that changed into `.cache/figs/M1/` for the build, and writes `figs/M1/<name>.svg` beside each program.
 4. Look at the SVG. Fix labels that overlap, wrong scales and wrong numbers. A wrong figure is worse than no figure.

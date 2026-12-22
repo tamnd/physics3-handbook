@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.19pt" height="183.58pt" viewBox="0 0 306.19 183.58">
 <!-- figure m1-04-conical-pendulum from figs/M1/m1-04-conical-pendulum.py, function conical; fig:conical-pendulum -->
-<metadata id="m3-figure">{"name": "m1-04-conical-pendulum", "source": "figs/M1/m1-04-conical-pendulum.py", "function": "conical", "labels": ["fig:conical-pendulum"], "sha256": "61ddd76b25efe5819c7f9ae7572939e19a9acd5c6cb4843217a4f3904ea17623", "alt": "Left: a ball hangs from a fixed point on a string of length L, which makes the angle alpha with the vertical. The ball moves on a horizontal circle of radius r, drawn as an ellipse below the fixed point. Right: the free-body diagram of the ball: the weight down and the tension along the string, with its horizontal part toward the centre of the circle and its vertical part up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-conical-pendulum", "source": "figs/M1/m1-04-conical-pendulum.py", "function": "conical", "labels": ["fig:conical-pendulum"], "sha256": "61ddd76b25efe5819c7f9ae7572939e19a9acd5c6cb4843217a4f3904ea17623", "sidecar": "4e07b50219f0cf82e0db561303a9e046fdc8346a73077b2ec8cfba045994729a", "alt": "Left: a ball hangs from a fixed point on a string of length L, which makes the angle alpha with the vertical. The ball moves on a horizontal circle of radius r, drawn as an ellipse below the fixed point. Right: the free-body diagram of the ball: the weight down and the tension along the string, with its horizontal part toward the centre of the circle and its vertical part up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

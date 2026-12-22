@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.01pt" height="221.33pt" viewBox="0 0 277.01 221.33">
 <!-- figure m2-06-opening from figs/M2/m2-06-opening.py, function opening; fig:weq-opening -->
-<metadata id="m3-figure">{"name": "m2-06-opening", "source": "figs/M2/m2-06-opening.py", "function": "opening", "labels": ["fig:weq-opening"], "sha256": "b40cf7fc09210d6ba1bdc1bc0cfbf904019cf060de905cd4c3ca4aea4e154913", "alt": "Eight frames of a long spring on a floor, one under the other, with time growing downward in steps of delta t. A smooth bump on the spring moves from left to right by the same distance in each step and keeps its shape. One coil in the middle is marked with a dot. The dot stays at the same place along the spring; it rises when the bump passes under it and falls back after."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-opening", "source": "figs/M2/m2-06-opening.py", "function": "opening", "labels": ["fig:weq-opening"], "sha256": "b40cf7fc09210d6ba1bdc1bc0cfbf904019cf060de905cd4c3ca4aea4e154913", "sidecar": "8c35f457e9048ee37d2d9c02a2d4b9458693da7d000b19292672c85510e21d92", "alt": "Eight frames of a long spring on a floor, one under the other, with time growing downward in steps of delta t. A smooth bump on the spring moves from left to right by the same distance in each step and keeps its shape. One coil in the middle is marked with a dot. The dot stays at the same place along the spring; it rises when the bump passes under it and falls back after."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

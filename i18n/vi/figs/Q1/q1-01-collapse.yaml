@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-collapse.py in Vietnamese.
+'(a)~path, 12 of the turns': '(a)~quỹ đạo, 12 vòng'
+'(b)~radius': '(b)~bán kính'
+'Two panels. Panel a: a spiral path of an electron around a proton at the centre, starting on a circle of radius a 0 and winding inwards to the centre; the turns are drawn far fewer than the real number. Panel b: the radius r over a 0 against the time from 0 to 16 picoseconds. The curve starts at 1, falls slowly, then drops steeply to 0 at 15.6 picoseconds.': 'Hai hình. Hình a: quỹ đạo xoắn ốc của một electron quanh một proton ở tâm, bắt đầu trên một đường tròn bán kính a 0 và cuộn dần vào tâm; số vòng vẽ ít hơn nhiều so với số vòng thật. Hình b: bán kính r chia cho a 0 theo thời gian từ 0 đến 16 picô giây. Đường cong bắt đầu tại 1, giảm chậm, rồi giảm đột ngột về 0 tại 15,6 picô giây.'

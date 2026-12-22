@@ -35,8 +35,8 @@ assert len(ROWS) == 14
 assert round(float(np.abs(DIFF).max()), 1) == 13.9 and NAME[int(np.argmax(np.abs(DIFF)))] == "Nairobi"
 assert abs(DIP[NAME.index("Hanoi")] - 31.86) < 1e-9
 
-SHOW = {"Hanoi": "right", "Ho Chi Minh City": "below right", "Reykjavik": "below", "Nairobi": "right",
-        "Sao Paulo": "left", "Hobart": "right"}
+SHOW = {"Hanoi": "left", "Ho Chi Minh City": "left", "Reykjavik": "below right", "Nairobi": "right",
+        "Sao Paulo": "below right", "Hobart": "right"}
 
 ALT = ("A graph of the dip angle, from minus 90 to plus 90 degrees, against the magnetic latitude, from minus 60 to "
        "plus 75 degrees. A smooth S-shaped curve, the dip of a dipole field, rises steeply through zero at the "

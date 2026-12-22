@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-03-kirchhoff.py in Vietnamese.
+'walls at $T$': 'thành ở $T$'
+'body': 'vật'
+'A rectangle with thick walls labelled walls at T encloses a grey disc labelled body. Three arrows touch the disc: one comes in from the upper left, labelled B nu; one goes out to the upper right, labelled 1 minus alpha nu, times B nu; one goes out to the right, labelled e nu.': 'Một hình chữ nhật có thành dày, nhãn thành ở T, bao quanh một đĩa xám có nhãn vật. Ba mũi tên chạm vào đĩa: một mũi tên đi vào từ phía trên bên trái, nhãn B nu; một mũi tên đi ra về phía trên bên phải, nhãn 1 trừ alpha nu, nhân với B nu; một mũi tên đi ra về bên phải, nhãn e nu.'

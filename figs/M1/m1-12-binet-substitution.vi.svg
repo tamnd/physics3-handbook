@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.38pt" height="135.51pt" viewBox="0 0 339.38 135.51">
 <!-- figure m1-12-binet-substitution from figs/M1/m1-12-binet-substitution.py, function binet; fig:binet-substitution -->
-<metadata id="m3-figure">{"name": "m1-12-binet-substitution", "source": "figs/M1/m1-12-binet-substitution.py", "function": "binet", "labels": ["fig:binet-substitution"], "sha256": "03e34f6e13b88302c58dbdb45f54e554503cb1adb58d9546a48cf630f79e5991", "alt": "Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-binet-substitution", "source": "figs/M1/m1-12-binet-substitution.py", "function": "binet", "labels": ["fig:binet-substitution"], "sha256": "03e34f6e13b88302c58dbdb45f54e554503cb1adb58d9546a48cf630f79e5991", "sidecar": "9367a81d8da2268d4ac6e3c0d4f5f3d59334150c5a84409ac4237768e4f47484", "alt": "Two panels. Left: a graph of u against theta from 0 to 2 pi, a cosine wave about a dashed line at 1/p, highest at theta = 0 and 2 pi and lowest at pi. Right: the matching ellipse with its focus at the origin, the closest point on the right at theta = 0 and the farthest on the left at theta = pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

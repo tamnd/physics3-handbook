@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.42pt" height="143.92pt" viewBox="0 0 377.42 143.92">
 <!-- figure z0-fields from figs/Z0/z0-fields.py, function fields; no label -->
-<metadata id="m3-figure">{"name": "z0-fields", "source": "figs/Z0/z0-fields.py", "function": "fields", "labels": [], "sha256": "a4d9c0446de79307c0af3a505a26a26ffa18a2290650a057ab8db1e6e244290a", "alt": "Field lines with arrows and dashed equipotential lines: from a positive to a negative charge, and from two equal positive charges."}</metadata>
+<metadata id="m3-figure">{"name": "z0-fields", "source": "figs/Z0/z0-fields.py", "function": "fields", "labels": [], "sha256": "a4d9c0446de79307c0af3a505a26a26ffa18a2290650a057ab8db1e6e244290a", "sidecar": "a7b5e9406be6be17e4b697c7a093a5405a14cdab029d98d0013bdd81f587a758", "alt": "Field lines with arrows and dashed equipotential lines: from a positive to a negative charge, and from two equal positive charges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

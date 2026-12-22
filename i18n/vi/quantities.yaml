@@ -5,6 +5,26 @@
 # the table and the text agree. A name that is not here comes from the glossary, else it stays in English in italics.
 # Keep the order of quantities.yaml, and change a key here in the same pull request as the name in quantities.yaml.
 
+# S14 Motion and Newton's Laws (the other names of S14 are the names of M1 below)
+
+vertical position: vị trí theo phương thẳng đứng
+average velocity: vận tốc trung bình
+
+# F2 Measurement and Uncertainty (the other names of F2 are the names of M1 below)
+
+height of a fall: độ cao rơi
+coefficient of linear thermal expansion: hệ số nở dài vì nhiệt
+hyperfine transition frequency of caesium-133: tần số chuyển tiếp siêu tinh tế của caesium-133
+voltage across the coil of a Kibble balance: hiệu điện thế giữa hai đầu cuộn dây của cân Kibble
+speed of the coil of a Kibble balance: tốc độ của cuộn dây của cân Kibble
+magnetic flux density: cảm ứng từ
+sampling rate: tần số lấy mẫu
+sampling interval: chu kì lấy mẫu
+amplitude of the acceleration of a swing: biên độ gia tốc của dao động
+angular frequency of a swing: tần số góc của dao động
+RMS noise of an accelerometer: giá trị hiệu dụng của nhiễu cảm biến gia tốc
+half-width of a peak time set by the noise: nửa độ rộng của thời điểm đỉnh do nhiễu
+
 # M1 Mechanics
 
 time: thời gian
@@ -250,7 +270,6 @@ mass per area of a membrane: khối lượng trên một đơn vị diện tích
 tension per length of a membrane: lực căng trên một đơn vị dài của màng
 length of a side of a rectangular membrane: chiều dài một cạnh của màng chữ nhật
 radius of a circular membrane: bán kính của màng tròn
-intensity of a wave, power per area: cường độ sóng, công suất trên một đơn vị diện tích
 power carried by a wave: công suất do sóng truyền đi
 speed of a source: tốc độ của nguồn
 speed of an observer: tốc độ của người quan sát
@@ -306,6 +325,16 @@ magnetic field: từ trường
 distance from the deflection plates to the screen: khoảng cách từ các bản làm lệch tới màn
 mass per unit area of a foil: khối lượng trên một đơn vị diện tích của một lá mỏng
 temperature: nhiệt độ
+length of a wire: chiều dài của một dây dẫn
+electromotive force: suất điện động
+efficiency: hiệu suất
+mass of a charge carrier: khối lượng của một hạt tải điện
+equivalent resistance: điện trở tương đương
+voltage of a capacitor: hiệu điện thế của một tụ điện
+period of a square wave: chu kì của một sóng vuông
+current in the first branch: dòng điện trong nhánh thứ nhất
+current in the second branch: dòng điện trong nhánh thứ hai
+current in the third branch: dòng điện trong nhánh thứ ba
 electric flux: thông lượng điện trường
 solid angle: góc khối
 side of a cube; inner radius; radius of a disc: cạnh của hình lập phương; bán kính trong; bán kính của đĩa
@@ -321,6 +350,7 @@ magnetic moment of a current loop: mômen từ của một vòng dòng điện
 number of turns on each metre of a solenoid: số vòng trên mỗi mét của ống dây
 number of turns of a coil: số vòng của cuộn dây
 current density: mật độ dòng điện
+number density of charge carriers: mật độ hạt tải điện
 current on each metre of width of a sheet: dòng điện trên mỗi mét chiều rộng của tấm
 length of a wire or a solenoid: chiều dài của dây dẫn hoặc ống dây
 circulation of a field round a closed curve: lưu số của trường quanh một đường cong kín
@@ -334,6 +364,8 @@ amplitude of the magnetic field of a wave: biên độ từ trường của són
 energy per volume of the electric and magnetic fields: năng lượng trên một đơn vị thể tích của điện trường và từ trường
 size of the Poynting vector: độ lớn của vectơ Poynting
 intensity of a wave: cường độ sóng
+luminosity of the Sun: độ trưng của Mặt Trời
+ratio of the push of sunlight to the pull of the Sun on a grain: tỉ số giữa lực đẩy của ánh nắng và lực hút của Mặt Trời lên một hạt
 capacitance: điện dung
 energy density of the electric field: mật độ năng lượng điện trường
 magnetic dipole moment: mômen lưỡng cực từ
@@ -368,6 +400,12 @@ angular momentum of an orbit or a spin: mômen động lượng quỹ đạo ho�
 electromotive force (emf): suất điện động
 magnetic flux: từ thông
 resistance: điện trở
+internal resistance of a source: điện trở trong của một nguồn
+conductivity: độ dẫn điện
+resistivity: điện trở suất
+temperature coefficient of resistivity: hệ số nhiệt điện trở
+time constant; mean time between collisions: hằng số thời gian; thời gian trung bình giữa hai va chạm
+mean free path: quãng đường tự do trung bình
 number of turns per length: số vòng trên mỗi mét
 side of a square loop: cạnh của một vòng dây hình vuông
 speed of light: tốc độ ánh sáng
@@ -422,3 +460,157 @@ sidereal day: ngày sao
 obliquity of the ecliptic: độ nghiêng của hoàng đạo
 ecliptic longitude of the Sun: hoàng kinh của Mặt Trời
 angle of Polaris from the celestial pole: góc từ sao Bắc Cực đến thiên cực
+radius of a sphere: bán kính của một quả cầu
+circumference of the Earth: chu vi của Trái Đất
+angle of the Sun from the zenith: góc của Mặt Trời tính từ thiên đỉnh
+length of a shadow or of an arc: độ dài của một bóng hay của một cung
+height above the ground or range of the tide: độ cao so với mặt đất hay biên độ thủy triều
+phase angle of the Moon: góc pha của Mặt Trăng
+elongation of the Moon: góc ly giác của Mặt Trăng
+lit fraction of the disc of the Moon: phần được chiếu sáng của đĩa Mặt Trăng
+sidereal month: tháng thiên văn
+synodic month: tháng giao hội
+length of the year: độ dài của năm
+length of the umbra or height of a stick: độ dài của bóng tối hay chiều cao của một cái que
+radius of the umbra: bán kính của bóng tối
+radius of the penumbra: bán kính của bóng nửa tối
+angular radius of the umbra: bán kính góc của bóng tối
+angular radius of the Moon: bán kính góc của Mặt Trăng
+angular radius of the Sun: bán kính góc của Mặt Trời
+angle from the centre of the shadow to the centre of the Moon: góc từ tâm của bóng đến tâm của Mặt Trăng
+angular size: kích thước góc
+horizontal parallax of the Moon: thị sai chân trời của Mặt Trăng
+horizontal parallax of the Sun: thị sai chân trời của Mặt Trời
+range of the tide from the Moon: biên độ thủy triều do Mặt Trăng
+range of the tide from the Sun: biên độ thủy triều do Mặt Trời
+sidereal period of a planet: chu kì thiên văn của một hành tinh
+synodic period of a planet: chu kì giao hội của một hành tinh
+radius or semi-major axis of an orbit: bán kính hoặc bán trục lớn của một quỹ đạo
+radius of the orbit of the Earth: bán kính quỹ đạo của Trái Đất
+greatest elongation of an inner planet: ly giác cực đại của một hành tinh trong
+angle at the Sun between the Earth and an outer planet: góc tại Mặt Trời giữa Trái Đất và một hành tinh ngoài
+time from opposition to quadrature: thời gian từ xung đối đến vị trí vuông góc
+difference of the ecliptic longitudes of a planet and the Sun: hiệu hoàng kinh của một hành tinh và Mặt Trời
+perihelion distance: khoảng cách cận nhật
+aphelion distance: khoảng cách viễn nhật
+solar parallax: thị sai Mặt Trời
+distance between two observers across the line of sight: khoảng cách giữa hai người quan sát theo phương vuông góc với đường ngắm
+shift of Venus on the face of the Sun: độ dịch của Sao Kim trên đĩa Mặt Trời
+# A1 chapter 4, sections 03 and 04 (part B)
+diameter of the aperture: đường kính của khẩu độ
+magnitude of a star: cấp sao của một ngôi sao
+focal length of the objective: tiêu cự của vật kính
+focal length of the eyepiece: tiêu cự của thị kính
+magnification of a telescope: độ phóng đại của kính thiên văn
+width of a slit: bề rộng của khe
+angle of a star from the axis of the telescope: góc của một ngôi sao so với trục của kính thiên văn
+variable of the Airy pattern, pi D sin(theta)/lambda: biến của ảnh nhiễu xạ Airy, pi D sin(theta)/lambda
+angle in units of lambda/D, D sin(theta)/lambda: góc tính theo đơn vị lambda/D, D sin(theta)/lambda
+Bessel function of order one: hàm Bessel bậc một
+intensity in the image of a star: cường độ trong ảnh của một ngôi sao
+intensity at the centre of the image of a star: cường độ tại tâm ảnh của một ngôi sao
+Rayleigh limit: giới hạn Rayleigh
+width of the image of a star in seeing: bề rộng ảnh của một ngôi sao do độ nhòe khí quyển
+Fried parameter: tham số Fried
+baseline of an interferometer: đường đáy của giao thoa kế
+# A1 chapter 4, lab (part D)
+airmass: khối khí quyển
+angle from the zenith: góc tính từ thiên đỉnh
+dimming by the air per airmass, in magnitudes: độ mờ đi do không khí trên một khối khí quyển, tính bằng cấp sao
+magnitude in the band V above the air: cấp sao trong dải V phía trên không khí
+illuminance: độ rọi
+
+# A1 chapter 4, index and sections 01 and 02 (part A)
+
+flux, the power on a unit area: thông lượng bức xạ, công suất trên một đơn vị diện tích
+luminosity: độ trưng
+distance from a point source: khoảng cách tới một nguồn điểm
+apparent magnitude in the band X: cấp sao biểu kiến trong dải X
+apparent magnitude of the first star in the band X: cấp sao biểu kiến của ngôi sao thứ nhất trong dải X
+apparent magnitude of the second star in the band X: cấp sao biểu kiến của ngôi sao thứ hai trong dải X
+apparent magnitude in the band V: cấp sao biểu kiến trong dải V
+apparent magnitude of the first star in the band V: cấp sao biểu kiến của ngôi sao thứ nhất trong dải V
+apparent magnitude of the second star in the band V: cấp sao biểu kiến của ngôi sao thứ hai trong dải V
+apparent magnitude in the band B: cấp sao biểu kiến trong dải B
+number of stars: số ngôi sao
+half angle of a cone of light: nửa góc ở đỉnh của một nón ánh sáng
+length of a source of light: chiều dài của một nguồn sáng
+# A1 chapter 4, section 05 (part C)
+mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
+mass attenuation coefficient: hệ số suy giảm khối lượng
+
+# B1 Physics of Everyday Things
+
+drag length: độ dài cản
+lift coefficient: hệ số nâng
+Reynolds number: số Reynolds
+unit vector along the spin axis: vectơ đơn vị dọc theo trục quay
+unit vector along the velocity: vectơ đơn vị dọc theo vận tốc
+spin parameter: tham số quay
+slope of a dimensionless law: hệ số tỉ lệ không thứ nguyên
+step length of a run: bước chạy
+step frequency of a run: tần số bước chạy
+contact length of a step: độ dài tiếp xúc của một bước
+rest length of the leg: chiều dài nghỉ của chân
+length of the leg: chiều dài của chân
+weight of the runner: trọng lượng của người chạy
+amplitude of the motion on the leg: biên độ của chuyển động trên chân
+leg stiffness of a runner: độ cứng của chân người chạy
+vertical stiffness of a runner: độ cứng thẳng đứng của người chạy
+work of one kilogram of jump muscle: công của một kilôgam cơ nhảy
+fraction of the body mass in the jump muscles: phần khối lượng cơ thể ở các cơ nhảy
+half angle of an arched body: nửa góc của một cơ thể uốn cong
+gap from the top of the arc to the centre of mass: khoảng từ đỉnh cung tới khối tâm
+reading of the phone along y: số đọc của điện thoại theo trục y
+still reading of the phone: số đọc đứng yên của điện thoại
+
+# Q1 Modern Physics
+frequency of light or of a mode: tần số của ánh sáng hoặc của một mode
+absolute temperature: nhiệt độ tuyệt đối
+molar gas constant: hằng số khí mol
+molar mass: khối lượng mol
+molar heat capacity at constant volume: nhiệt dung mol đẳng tích
+molar heat capacity at constant pressure: nhiệt dung mol đẳng áp
+specific heat capacity at constant pressure: nhiệt dung riêng đẳng áp
+energy of a gas or of the radiation in a cavity: năng lượng của chất khí hoặc của bức xạ trong hốc
+inverse of the thermal energy: nghịch đảo của năng lượng nhiệt
+side of a cubic cavity: cạnh của một hốc lập phương
+number of modes: số mode
+energy of radiation per unit volume and unit frequency: năng lượng bức xạ trên một đơn vị thể tích và một đơn vị tần số
+energy of radiation per unit volume and unit wavelength: năng lượng bức xạ trên một đơn vị thể tích và một đơn vị bước sóng
+power per unit area, unit frequency and unit solid angle: công suất trên một đơn vị diện tích, một đơn vị tần số và một đơn vị góc khối
+Balmer's constant: hằng số Balmer
+power sent out by an accelerated charge: công suất do một điện tích có gia tốc phát ra
+classical radius of the electron: bán kính cổ điển của electron
+mass of a particle: khối lượng của một hạt
+total energy of a particle or energy of a photon: năng lượng toàn phần của một hạt hoặc năng lượng của một photon
+rest energy: năng lượng nghỉ
+speed in units of the speed of light: tốc độ tính theo đơn vị tốc độ ánh sáng
+length of a flight path or of a box: chiều dài của đường bay hoặc của hộp
+mass of a box: khối lượng của hộp
+power of a beam of light: công suất của một chùm sáng
+# F1 chapter 1, Fermi problems
+number that an estimate counts: số mà một ước lượng đếm
+number of people of a city or an area: số người của một thành phố hay một vùng
+homes for each person: số hộ trên mỗi người
+pianos for each home: số đàn piano trên mỗi hộ
+tunings of a piano in a year: số lần lên dây của một đàn piano trong một năm
+tunings that one tuner does in a year: số lần lên dây mà một thợ làm trong một năm
+width: chiều rộng
+correlation of the errors of two guesses: hệ số tương quan của sai số của hai giá trị đoán
+water that one person uses at home in a day: lượng nước mà một người dùng ở nhà trong một ngày
+ratio of the water of a city to the water of its homes: tỉ số giữa lượng nước của một thành phố và lượng nước của các hộ của nó
+water that a city uses in a day: lượng nước mà một thành phố dùng trong một ngày
+number of pipes or of factors: số ống hay số thừa số
+diameter: đường kính
+speed: tốc độ
+rate of a heart at rest: nhịp của một trái tim lúc nghỉ
+length of a human life: độ dài của một đời người
+number of hairs on a unit of area: số sợi tóc trên một đơn vị diện tích
+spread of a guess on the log scale: độ trải của một giá trị đoán trên thang logarit
+factor of uncertainty: hệ số bất định
+spacing of the lines of a grating: khoảng cách giữa các vạch của cách tử
+position of a line on a photo, in pixels: vị trí của một vạch trên ảnh, tính bằng điểm ảnh
+centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
+coefficient of a calibration: hệ số của phép hiệu chuẩn
+standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp

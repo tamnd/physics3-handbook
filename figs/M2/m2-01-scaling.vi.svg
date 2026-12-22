@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.71pt" height="151.29pt" viewBox="0 0 335.71 151.29">
 <!-- figure m2-01-scaling from figs/M2/m2-01-scaling.py, function scaling; fig:sho-scaling -->
-<metadata id="m3-figure">{"name": "m2-01-scaling", "source": "figs/M2/m2-01-scaling.py", "function": "scaling", "labels": ["fig:sho-scaling"], "sha256": "bb235d25b478668a78121ee20bdbd77024b18eec6b69c7c558bfd726104a646e", "alt": "A graph of the position against time from 0 to 2 periods, with the ticks minus 2A, minus A, A and 2A on the position axis. Two cosines start at their tops, one at A and one at 2A. The tall one is the short one stretched up and down. Both cross zero at a quarter, three quarters, one and a quarter and one and three quarters of a period, marked with dots."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-scaling", "source": "figs/M2/m2-01-scaling.py", "function": "scaling", "labels": ["fig:sho-scaling"], "sha256": "bb235d25b478668a78121ee20bdbd77024b18eec6b69c7c558bfd726104a646e", "sidecar": "c07b7b6f80ab7312375c90d1f960bfa7412f8d2449553535b82ea309c4c68427", "alt": "A graph of the position against time from 0 to 2 periods, with the ticks minus 2A, minus A, A and 2A on the position axis. Two cosines start at their tops, one at A and one at 2A. The tall one is the short one stretched up and down. Both cross zero at a quarter, three quarters, one and a quarter and one and three quarters of a period, marked with dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

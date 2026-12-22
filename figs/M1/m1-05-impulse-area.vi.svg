@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.95pt" height="163.98pt" viewBox="0 0 295.95 163.98">
 <!-- figure m1-05-impulse-area from figs/M1/m1-05-impulse-area.py, function impulse_area; fig:impulse-area -->
-<metadata id="m3-figure">{"name": "m1-05-impulse-area", "source": "figs/M1/m1-05-impulse-area.py", "function": "impulse_area", "labels": ["fig:impulse-area"], "sha256": "49986dd53a8549fa6049e027006712efc0cf0e1ac5c0a07704a5f337d5167a68", "alt": "Seventeen samples of the force of a foot on a ball, one every 0.5 ms over 8 ms, each with an error bar of 60 N. The force rises to about 2.1 kN and falls back to zero. Trapezoids under the samples are shaded; their total area is the impulse, 10.8 N s. A dashed line marks the average force, 1.34 kN."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-impulse-area", "source": "figs/M1/m1-05-impulse-area.py", "function": "impulse_area", "labels": ["fig:impulse-area"], "sha256": "49986dd53a8549fa6049e027006712efc0cf0e1ac5c0a07704a5f337d5167a68", "sidecar": "cf540f237684e4288ae3a16b38f24767017b3c1c1dd6b0f87ca2906f14e7a2f1", "alt": "Seventeen samples of the force of a foot on a ball, one every 0.5 ms over 8 ms, each with an error bar of 60 N. The force rises to about 2.1 kN and falls back to zero. Trapezoids under the samples are shaded; their total area is the impulse, 10.8 N s. A dashed line marks the average force, 1.34 kN."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,70 @@
+# F2, chapter 1, fig:msr-kibble. The two modes of a Kibble balance, as figs/F2/f2-01-kibble.py. The reader sets the
+# mass m, the local g, the speed v of the coil in the moving mode and the voltage U it gives. The moving mode gives
+# BL = U/v; the weighing mode needs the current I = m g/(BL) = m g v/U, so that BLI = m g; the power m g v = U I is the
+# same in both modes (eq:msr-kibble). At the start values, the numbers of ex:msr-kibble-power (m = 1.000 kg,
+# g = 9.801 m/s^2, v = 2.0 mm/s, U = 0.50 V), the picture is the still picture.
+inputs:
+  - key: m
+    label:
+      en: "Mass on the pan, <var>m</var> (kg)"
+      vi: "Khối lượng trên đĩa cân, <var>m</var> (kg)"
+    min: 0.1
+    max: 2
+    step: 0.01
+    start: 1
+  - key: g
+    label:
+      en: "Local acceleration of free fall, <var>g</var> (m/s<sup>2</sup>)"
+      vi: "Gia tốc rơi tự do tại chỗ, <var>g</var> (m/s<sup>2</sup>)"
+    min: 9.78
+    max: 9.83
+    step: 0.001
+    start: 9.801
+  - key: v
+    label:
+      en: "Speed of the coil in the moving mode, <var>v</var> (mm/s)"
+      vi: "Tốc độ của cuộn dây trong chế độ chuyển động, <var>v</var> (mm/s)"
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 2
+  - key: U
+    label:
+      en: "Voltage across the moving coil, <var>U</var> (V)"
+      vi: "Điện áp trên cuộn dây chuyển động, <var>U</var> (V)"
+    min: 0.1
+    max: 1.5
+    step: 0.01
+    start: 0.5
+readout:
+  - key: P
+    label: "<var>P</var> = <var>mgv</var>"
+    unit: "mW"
+    digits: 3
+  - key: BL
+    label: "<var>BL</var> = <var>U</var>/<var>v</var>"
+    unit: "T m"
+    digits: 1
+  - key: I
+    label: "<var>I</var> = <var>mgv</var>/<var>U</var>"
+    unit: "mA"
+    digits: 3
+  - key: F
+    label: "<var>BLI</var>"
+    unit: "N"
+    digits: 3
+say:
+  balance:
+    en: "The moving mode gives BL = {BL} T m. In the weighing mode a current I = {I} mA makes the force BLI = {F} N, the weight mg of the mass. The power mgv = UI = {P} mW is the same in the two modes."
+    vi: "Chế độ chuyển động cho BL = {BL} T m. Trong chế độ cân, dòng điện I = {I} mA tạo ra lực BLI = {F} N, bằng trọng lượng mg của khối lượng. Công suất mgv = UI = {P} mW như nhau trong hai chế độ."
+checks:
+  # ex:msr-kibble-power: P = 1.000 kg x 9.801 m/s^2 x 2.0 mm/s = 19.602 mW, BL = 0.50 V/(2.0 mm/s) = 250 T m,
+  # I = 19.602 mW/0.50 V = 39.204 mA, BLI = 250 T m x 39.204 mA = 9.801 N (the example prints 19.6 mW and 39.2 mA)
+  - in: {}
+    out: {P: 19.602, BL: 250, I: 39.204, F: 9.801, say: balance}
+  # twice the mass at the same BL: twice the current and twice the force
+  - in: {m: 2}
+    out: {P: 39.204, BL: 250, I: 78.408, F: 19.602}
+  # a faster coil gives a larger voltage for the same BL: v = 4.0 mm/s, U = 1.00 V
+  - in: {v: 4, U: 1}
+    out: {P: 39.204, BL: 250, I: 39.204, F: 9.801}

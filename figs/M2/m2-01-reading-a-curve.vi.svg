@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.24pt" height="151.29pt" viewBox="0 0 324.24 151.29">
 <!-- figure m2-01-reading-a-curve from figs/M2/m2-01-reading-a-curve.py, function reading; fig:sho-reading-a-curve -->
-<metadata id="m3-figure">{"name": "m2-01-reading-a-curve", "source": "figs/M2/m2-01-reading-a-curve.py", "function": "reading", "labels": ["fig:sho-reading-a-curve"], "sha256": "8330bd8504fe0cf48c1488c64ac48b36495b9eede3c275453f55144fbbc898be", "alt": "A graph of the position against time over about two periods: a cosine that starts below its crest, rises to its first crest a little after t = 0, and repeats. A vertical double arrow from the middle line to a crest is labelled A. A horizontal double arrow from the first crest to the second is labelled T. A short double arrow on the time axis from 0 to the time of the first crest is labelled phi over omega zero."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-reading-a-curve", "source": "figs/M2/m2-01-reading-a-curve.py", "function": "reading", "labels": ["fig:sho-reading-a-curve"], "sha256": "8330bd8504fe0cf48c1488c64ac48b36495b9eede3c275453f55144fbbc898be", "sidecar": "f3c04fe5762affa637c64512d49932401af81a9f4ecf35ce84c588f348456e22", "alt": "A graph of the position against time over about two periods: a cosine that starts below its crest, rises to its first crest a little after t = 0, and repeats. A vertical double arrow from the middle line to a crest is labelled A. A horizontal double arrow from the first crest to the second is labelled T. A short double arrow on the time axis from 0 to the time of the first crest is labelled phi over omega zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

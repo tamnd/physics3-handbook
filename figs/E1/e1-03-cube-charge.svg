@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="175.01pt" viewBox="0 0 333.31 175.01">
 <!-- figure e1-03-cube-charge from figs/E1/e1-03-cube-charge.py, function cube; fig:gau-cube-charge -->
-<metadata id="m3-figure">{"name": "e1-03-cube-charge", "source": "figs/E1/e1-03-cube-charge.py", "function": "cube", "labels": ["fig:gau-cube-charge"], "sha256": "8c2f1250034ab1c686a40650a4322a11934614fd66edd4f68247d23a01dafb9d", "alt": "(a) A cube with a positive charge at its centre; each of the six faces has one sixth of q over epsilon zero. (b) A cube with the charge at one corner, drawn inside a cube twice as large made of eight such cubes. The three far faces of the small cube each have one twenty-fourth of q over epsilon zero, and the three faces that meet at the charge have none."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-cube-charge", "source": "figs/E1/e1-03-cube-charge.py", "function": "cube", "labels": ["fig:gau-cube-charge"], "sha256": "f1ae9a9518d4f103db548f25d0f31cfe8f1f143ffecdad6809f7e16a8e6e55fb", "alt": "(a) A cube with a positive charge at its centre; each of the six faces has one sixth of q over epsilon zero. (b) A cube with the charge at one corner, drawn inside a cube twice as large made of eight such cubes. The three far faces of the small cube each have one twenty-fourth of q over epsilon zero, and the three faces that meet at the charge have none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

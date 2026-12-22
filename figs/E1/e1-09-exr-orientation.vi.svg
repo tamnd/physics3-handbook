@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.5pt" height="131.46pt" viewBox="0 0 140.5 131.46">
 <!-- figure e1-09-exr-orientation from figs/E1/e1-09-exr-orientation.py, function orientation; fig:mmt-exr-orientation -->
-<metadata id="m3-figure">{"name": "e1-09-exr-orientation", "source": "figs/E1/e1-09-exr-orientation.py", "function": "orientation", "labels": ["fig:mmt-exr-orientation"], "sha256": "1eb4fee2f730ee4f57396c0561928d9a5ab9b9b836635abee7e89c2673388764", "alt": "A circle that stands for a sphere, with the field B along the vertical axis. A tinted band runs round the sphere between two horizontal ellipses at the polar angles theta and theta plus d theta. A radius from the centre to the band makes the angle theta with the axis."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-exr-orientation", "source": "figs/E1/e1-09-exr-orientation.py", "function": "orientation", "labels": ["fig:mmt-exr-orientation"], "sha256": "1eb4fee2f730ee4f57396c0561928d9a5ab9b9b836635abee7e89c2673388764", "sidecar": "d8fdf2cf22b34a9b6a2bd57b3d0c10ba503770596bcaba000872bfd8e40a9988", "alt": "A circle that stands for a sphere, with the field B along the vertical axis. A tinted band runs round the sphere between two horizontal ellipses at the polar angles theta and theta plus d theta. A radius from the centre to the band makes the angle theta with the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

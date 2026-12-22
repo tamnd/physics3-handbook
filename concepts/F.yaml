@@ -5,12 +5,62 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # F1 Estimation, Scaling and Dimensional Analysis
+# The mathematical concepts that F1 uses (logarithm, power function, rank, null space, least squares) have their homes
+# in Math 3.0 and are not registered here. Each home is a chapter folder until the chapter is written
+# (docs/plan/volumes/F1.md). A term in Vietnamese that is not sure stays out until the glossary fixes it.
+- id: fermi-problem
+  term:
+    en: Fermi problem
+    vi: bài toán Fermi
+  forms:
+    en: [Fermi problems]
+  home: F1/01-fermi-problems/01-fer-first-estimate
+  prerequisites: []
+- id: geometric-mean-estimate
+  term:
+    en: geometric-mean estimate
+    vi: ước lượng bằng trung bình nhân
+  forms:
+    en: [geometric-mean estimates]
+  home: F1/01-fermi-problems/03-fer-bounds
+  prerequisites: [fermi-problem]
+- id: uncertainty-factor
+  term:
+    en: factor of uncertainty
+    vi: hệ số bất định
+  forms:
+    en: [factors of uncertainty]
+  home: F1/01-fermi-problems/04-fer-errors-cancel
+  prerequisites: [fermi-problem]
 - id: order-of-magnitude
   term:
     en: order of magnitude
+    vi: bậc độ lớn
   forms:
     en: [orders of magnitude]
-  home: F1/02-orders-of-magnitude-in-nature
+  home: F1/02-orders-of-magnitude/01-oom-powers-of-ten
+  prerequisites: []
+- id: logarithmic-scale
+  term:
+    en: logarithmic scale
+    vi: thang logarit
+  forms:
+    en: [logarithmic scales]
+  home: F1/02-orders-of-magnitude/02-oom-log-scales
+  prerequisites: [order-of-magnitude]
+- id: planck-units
+  term:
+    en: Planck units
+    vi: đơn vị Planck
+  home: F1/02-orders-of-magnitude/04-oom-natural-scales
+  prerequisites: [order-of-magnitude]
+- id: base-quantity
+  term:
+    en: base quantity
+    vi: đại lượng cơ bản
+  forms:
+    en: [base quantities]
+  home: F1/03-units-and-dimensions/01-dim-si
   prerequisites: []
 - id: dimension
   term:
@@ -18,27 +68,603 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/02-dim-dimensions
   prerequisites: []
+- id: dimensional-homogeneity
+  term:
+    en: dimensional homogeneity
+    vi: tính đồng nhất thứ nguyên
+  home: F1/03-units-and-dimensions/03-dim-homogeneity
+  prerequisites: [dimension]
+- id: dimensionless-quantity
+  term:
+    en: dimensionless quantity
+    vi: đại lượng không thứ nguyên
+  forms:
+    en: [dimensionless quantities]
+  home: F1/03-units-and-dimensions/04-dim-dimensionless
+  prerequisites: [dimension]
 - id: dimensional-analysis
   term:
     en: dimensional analysis
     vi: phân tích thứ nguyên
   home: F1/04-dimensional-analysis
   prerequisites: [dimension]
+- id: rayleigh-method
+  term:
+    en: Rayleigh method
+    vi: phương pháp Rayleigh
+  home: F1/04-dimensional-analysis
+  prerequisites: [dimensional-analysis]
+- id: dimensionless-constant
+  term:
+    en: dimensionless constant
+    vi: hằng số không thứ nguyên
+  forms:
+    en: [dimensionless constants]
+  home: F1/04-dimensional-analysis
+  prerequisites: [dimensional-analysis]
+- id: dimensionless-group
+  term:
+    en: dimensionless group
+    vi: nhóm không thứ nguyên
+  forms:
+    en: [dimensionless groups]
+  home: F1/05-pi-theorem
+  prerequisites: [dimensionless-quantity]
+- id: dimension-matrix
+  term:
+    en: dimension matrix
+    vi: ma trận thứ nguyên
+  home: F1/05-pi-theorem
+  prerequisites: [dimension]
+- id: buckingham-pi-theorem
+  term:
+    en: Buckingham pi theorem
+    vi: định lí pi Buckingham
+  home: F1/05-pi-theorem
+  prerequisites: [dimensionless-group, dimension-matrix]
+- id: physical-similarity
+  term:
+    en: physical similarity
+    vi: đồng dạng vật lí
+  home: F1/06-similarity
+  prerequisites: [dimensionless-group]
+- id: reynolds-number
+  term:
+    en: Reynolds number
+    vi: số Reynolds
+  home: F1/06-similarity
+  prerequisites: [dimensionless-group]
+- id: froude-number
+  term:
+    en: Froude number
+    vi: số Froude
+  home: F1/06-similarity
+  prerequisites: [dimensionless-group]
+- id: square-cube-law
+  term:
+    en: square-cube law
+  home: F1/07-scaling-laws
+  prerequisites: [dimension]
+- id: scaling-exponent
+  term:
+    en: scaling exponent
+    vi: số mũ tỉ lệ
+  forms:
+    en: [scaling exponents]
+  home: F1/07-scaling-laws
+  prerequisites: [dimensional-analysis]
+- id: isometric-scaling
+  term:
+    en: isometric scaling
+  home: F1/07-scaling-laws
+  prerequisites: [scaling-exponent]
+- id: allometric-scaling
+  term:
+    en: allometric scaling
+  home: F1/08-biological-scaling
+  prerequisites: [isometric-scaling]
+- id: metabolic-rate
+  term:
+    en: metabolic rate
+    vi: tốc độ trao đổi chất
+  home: F1/08-biological-scaling
+  prerequisites: []
+- id: kleiber-law
+  term:
+    en: Kleiber's law
+    vi: định luật Kleiber
+  home: F1/08-biological-scaling
+  prerequisites: [allometric-scaling, metabolic-rate]
+- id: power-law
+  term:
+    en: power law
+    vi: luật lũy thừa
+  forms:
+    en: [power laws]
+  home: F1/09-power-laws
+  prerequisites: [scaling-exponent, logarithmic-scale]
+- id: power-law-tail
+  term:
+    en: power-law tail
+    vi: đuôi lũy thừa
+  home: F1/09-power-laws
+  prerequisites: [power-law]
+- id: gutenberg-richter-law
+  term:
+    en: Gutenberg-Richter law
+    vi: định luật Gutenberg-Richter
+  home: F1/09-power-laws
+  prerequisites: [power-law-tail]
+- id: fractal-dimension
+  term:
+    en: fractal dimension
+    vi: số chiều fractal
+  home: F1/09-power-laws
+  prerequisites: [power-law]
+- id: similarity-variable
+  term:
+    en: similarity variable
+    vi: biến đồng dạng
+  home: F1/10-self-similarity
+  prerequisites: [dimensionless-group]
+- id: self-similar-solution
+  term:
+    en: self-similar solution
+    vi: nghiệm tự đồng dạng
+  forms:
+    en: [self-similar solutions]
+  home: F1/10-self-similarity
+  prerequisites: [similarity-variable]
+- id: blast-wave
+  term:
+    en: blast wave
+    vi: sóng nổ
+  forms:
+    en: [blast waves]
+  home: F1/10-self-similarity
+  prerequisites: [self-similar-solution, buckingham-pi-theorem]
+- id: bond-number
+  term:
+    en: Bond number
+    vi: số Bond
+  home: F1/11-physics-estimates
+  prerequisites: [capillary-length, dimensionless-group]
+- id: weisskopf-estimate
+  term:
+    en: Weisskopf estimate
+    vi: ước lượng Weisskopf
+  forms:
+    en: [Weisskopf estimates]
+  home: F1/11-physics-estimates
+  prerequisites: [order-of-magnitude]
+- id: unit-check
+  term:
+    en: unit check
+    vi: phép kiểm tra đơn vị
+  forms:
+    en: [unit checks]
+  home: F1/12-checking-answers
+  prerequisites: [dimensional-homogeneity]
+- id: limiting-case-check
+  term:
+    en: limiting-case check
+    vi: phép kiểm tra trường hợp giới hạn
+  forms:
+    en: [limiting-case checks]
+  home: F1/12-checking-answers
+  prerequisites: [dimensional-analysis]
+- id: order-of-magnitude-check
+  term:
+    en: order-of-magnitude check
+    vi: phép kiểm tra bậc độ lớn
+  forms:
+    en: [order-of-magnitude checks]
+  home: F1/12-checking-answers
+  prerequisites: [order-of-magnitude]
 # F2 Measurement and Uncertainty
+# The terms are those of the VIM (JCGM 200:2012) and the GUM (JCGM 100:2008). The probability and the statistics under
+# them (random variable, variance, covariance of random variables, the normal, uniform, Poisson and chi-square
+# distributions, the central limit theorem, least squares) have their homes in Math 3.0 and are not registered here.
+# Each home is a chapter folder until the chapter is written (docs/plan/volumes/F2.md). The Vietnamese term of a concept
+# comes with its chapter, from i18n/vi/glossary.yaml.
+- id: measurand
+  term:
+    en: measurand
+    vi: đại lượng đo
+  forms:
+    en: [measurands]
+  home: F2/01-why-measure/01-msr-measurement
+  prerequisites: []
+- id: measurement-result
+  term:
+    en: measurement result
+    vi: kết quả đo
+  forms:
+    en: [measurement results, result of a measurement]
+  home: F2/01-why-measure/01-msr-measurement
+  prerequisites: [measurand]
+- id: measurement-error
+  term:
+    en: measurement error
+    vi: sai số đo
+  forms:
+    en: [measurement errors, error of measurement]
+  home: F2/01-why-measure/02-msr-error-uncertainty
+  prerequisites: [measurand, measurement-result]
+- id: measurement-uncertainty-f2
+  term:
+    en: measurement uncertainty
+    vi: độ bất định
+  forms:
+    en: [uncertainty of measurement]
+  home: F2/01-why-measure/02-msr-error-uncertainty
+  prerequisites: [measurement-result]
+- id: si-defining-constant
+  term:
+    en: defining constant
+    vi: hằng số xác định
+  forms:
+    en: [defining constants, defining constant of the SI, defining constants of the SI]
+  home: F2/01-why-measure/03-msr-si
+  prerequisites: []
+- id: metrological-traceability
+  term:
+    en: metrological traceability
+    vi: liên kết chuẩn đo lường
+  home: F2/01-why-measure/05-msr-traceability
+  prerequisites: [measurement-result, measurement-uncertainty-f2]
+- id: instrument-resolution
+  term:
+    en: resolution
+    vi: độ phân giải
+  forms:
+    en: [resolution of an instrument]
+  home: F2/02-reading-an-instrument/01-ins-resolution
+  prerequisites: []
 - id: standard-uncertainty
   term:
     en: standard uncertainty
+    vi: độ bất định chuẩn
   forms:
     en: [standard uncertainties]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
+  prerequisites: [measurement-uncertainty-f2]
+- id: type-b-evaluation
+  term:
+    en: Type B evaluation
+    vi: đánh giá loại B
+  forms:
+    en: [Type B evaluations, Type B evaluation of measurement uncertainty]
+  home: F2/02-reading-an-instrument/05-ins-type-b
+  prerequisites: [standard-uncertainty]
+- id: rectangular-distribution
+  term:
+    en: rectangular distribution
+    vi: phân bố chữ nhật
+  forms:
+    en: [rectangular distributions]
+  home: F2/02-reading-an-instrument/02-ins-rectangular
+  prerequisites: [type-b-evaluation]
+- id: calibration
+  term:
+    en: calibration
+    vi: hiệu chuẩn
+  forms:
+    en: [calibrations]
+  home: F2/02-reading-an-instrument/04-ins-calibration
+  prerequisites: [metrological-traceability]
+- id: measurement-correction
+  term:
+    en: correction
+    vi: hiệu chính
+  forms:
+    en: [corrections]
+  home: F2/02-reading-an-instrument/04-ins-calibration
+  prerequisites: [measurement-error, calibration]
+- id: half-width
+  term:
+    en: half-width
+    vi: nửa độ rộng
+  forms:
+    en: [half-widths]
+  home: F2/02-reading-an-instrument/01-ins-resolution
+  prerequisites: [instrument-resolution]
+- id: triangular-distribution
+  term:
+    en: triangular distribution
+    vi: phân bố tam giác
+  forms:
+    en: [triangular distributions]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: u-shaped-distribution
+  term:
+    en: U-shaped distribution
+    vi: phân bố hình chữ U
+  forms:
+    en: [U-shaped distributions, arcsine distribution]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: maximum-permissible-error
+  term:
+    en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+  forms:
+    en: [maximum permissible errors]
+  home: F2/02-reading-an-instrument/04-ins-calibration
+  prerequisites: [calibration]
+- id: sampling-rate
+  term:
+    en: sampling rate
+    vi: tần số lấy mẫu
+  forms:
+    en: [sampling rates]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
   prerequisites: []
+- id: sampling-interval
+  term:
+    en: sampling interval
+    vi: chu kì lấy mẫu
+  forms:
+    en: [sampling intervals]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: [sampling-rate]
+- id: repeatability-condition
+  term:
+    en: repeatability condition
+    vi: điều kiện lặp lại
+  forms:
+    en: [repeatability conditions]
+  home: F2/03-repeated-measurements/01-rep-scatter
+  prerequisites: [measurand]
+- id: reproducibility-condition
+  term:
+    en: reproducibility condition
+    vi: điều kiện tái lập
+  forms:
+    en: [reproducibility conditions]
+  home: F2/03-repeated-measurements/01-rep-scatter
+  prerequisites: [repeatability-condition]
+- id: experimental-standard-deviation
+  term:
+    en: experimental standard deviation
+    vi: độ lệch chuẩn thực nghiệm
+  home: F2/03-repeated-measurements/03-rep-standard-deviation
+  prerequisites: [repeatability-condition]
 - id: standard-error
   term:
     en: standard error
-  home: F2/03-repeated-measurements
+    vi: sai số chuẩn
+  home: F2/03-repeated-measurements/04-rep-standard-error
+  prerequisites: [standard-uncertainty, experimental-standard-deviation]
+- id: type-a-evaluation
+  term:
+    en: Type A evaluation
+    vi: đánh giá loại A
+  forms:
+    en: [Type A evaluations, Type A evaluation of measurement uncertainty]
+  home: F2/03-repeated-measurements/05-rep-type-a
+  prerequisites: [standard-error]
+- id: random-error
+  term:
+    en: random error
+  forms:
+    en: [random errors]
+  home: F2/04-distributions
+  prerequisites: [measurement-error]
+- id: counting-statistics
+  term:
+    en: counting statistics
+  home: F2/04-distributions
+  prerequisites: [random-error, type-a-evaluation]
+- id: background-count
+  term:
+    en: background count
+  forms:
+    en: [background counts]
+  home: F2/04-distributions
+  prerequisites: [counting-statistics]
+- id: measurement-model
+  term:
+    en: measurement model
+  forms:
+    en: [measurement models]
+  home: F2/05-uncertainty-budget
+  prerequisites: [measurand]
+- id: input-quantity
+  term:
+    en: input quantity
+  forms:
+    en: [input quantities]
+  home: F2/05-uncertainty-budget
+  prerequisites: [measurement-model]
+- id: output-quantity
+  term:
+    en: output quantity
+  forms:
+    en: [output quantities]
+  home: F2/05-uncertainty-budget
+  prerequisites: [measurement-model]
+- id: combined-standard-uncertainty
+  term:
+    en: combined standard uncertainty
+  forms:
+    en: [combined standard uncertainties]
+  home: F2/05-uncertainty-budget
+  prerequisites: [standard-uncertainty, output-quantity]
+- id: uncertainty-contribution
+  term:
+    en: uncertainty contribution
+  forms:
+    en: [uncertainty contributions]
+  home: F2/05-uncertainty-budget
+  prerequisites: [combined-standard-uncertainty, input-quantity]
+- id: uncertainty-budget
+  term:
+    en: uncertainty budget
+  forms:
+    en: [uncertainty budgets]
+  home: F2/05-uncertainty-budget
+  prerequisites: [uncertainty-contribution, type-a-evaluation, type-b-evaluation]
+- id: sensitivity-coefficient
+  term:
+    en: sensitivity coefficient
+  forms:
+    en: [sensitivity coefficients]
+  home: F2/06-propagation
+  prerequisites: [measurement-model, input-quantity]
+- id: law-of-propagation-of-uncertainty
+  term:
+    en: law of propagation of uncertainty
+  home: F2/06-propagation
+  prerequisites: [sensitivity-coefficient, combined-standard-uncertainty]
+- id: relative-standard-uncertainty
+  term:
+    en: relative standard uncertainty
+  forms:
+    en: [relative standard uncertainties]
+  home: F2/06-propagation
   prerequisites: [standard-uncertainty]
+- id: correlated-inputs
+  term:
+    en: correlated input quantities
+  forms:
+    en: [correlated inputs]
+  home: F2/07-correlation
+  prerequisites: [input-quantity, measurement-error]
+- id: covariance-of-estimates
+  term:
+    en: estimated covariance
+  forms:
+    en: [estimated covariances]
+  home: F2/07-correlation
+  prerequisites: [correlated-inputs, standard-uncertainty]
+- id: covariance-matrix-of-estimates
+  term:
+    en: uncertainty matrix
+  forms:
+    en: [uncertainty matrices]
+  home: F2/07-correlation
+  prerequisites: [covariance-of-estimates]
+- id: metrological-compatibility
+  term:
+    en: metrological compatibility
+  home: F2/08-combining-measurements
+  prerequisites: [measurement-result, standard-uncertainty]
+- id: weighted-mean
+  term:
+    en: weighted mean
+  forms:
+    en: [weighted means]
+  home: F2/08-combining-measurements
+  prerequisites: [standard-uncertainty, law-of-propagation-of-uncertainty]
+- id: birge-ratio
+  term:
+    en: Birge ratio
+  home: F2/08-combining-measurements
+  prerequisites: [weighted-mean, metrological-compatibility]
+- id: linearized-law
+  term:
+    en: linearized law
+  forms:
+    en: [linearized laws]
+  home: F2/09-straight-line-fit
+  prerequisites: [measurement-model]
+- id: weighted-least-squares-fit
+  term:
+    en: weighted least-squares fit
+  forms:
+    en: [weighted least-squares fits]
+  home: F2/09-straight-line-fit
+  prerequisites: [weighted-mean, linearized-law]
+- id: fit-parameter-covariance
+  term:
+    en: covariance of the fit parameters
+  home: F2/09-straight-line-fit
+  prerequisites: [weighted-least-squares-fit, covariance-of-estimates]
+- id: goodness-of-fit
+  term:
+    en: goodness of fit
+  home: F2/10-goodness-of-fit
+  prerequisites: [weighted-least-squares-fit]
+- id: reduced-chi-square
+  term:
+    en: reduced chi-square
+  home: F2/10-goodness-of-fit
+  prerequisites: [goodness-of-fit, birge-ratio]
+- id: residual-plot
+  term:
+    en: residual plot
+  forms:
+    en: [residual plots]
+  home: F2/10-goodness-of-fit
+  prerequisites: [weighted-least-squares-fit]
+- id: monte-carlo-propagation
+  term:
+    en: Monte Carlo propagation
+  forms:
+    en: [propagation of distributions]
+  home: F2/11-monte-carlo
+  prerequisites: [measurement-model, law-of-propagation-of-uncertainty]
+- id: coverage-probability
+  term:
+    en: coverage probability
+  home: F2/11-monte-carlo
+  prerequisites: [measurement-uncertainty-f2]
+- id: coverage-interval
+  term:
+    en: coverage interval
+  forms:
+    en: [coverage intervals]
+  home: F2/11-monte-carlo
+  prerequisites: [coverage-probability, monte-carlo-propagation]
+- id: systematic-error
+  term:
+    en: systematic error
+  forms:
+    en: [systematic errors]
+  home: F2/12-systematic-errors
+  prerequisites: [measurement-error, measurement-correction]
+- id: unknown-systematic-effect
+  term:
+    en: unknown systematic effect
+  forms:
+    en: [unknown systematic effects]
+  home: F2/12-systematic-errors
+  prerequisites: [systematic-error, metrological-compatibility]
+- id: blind-analysis
+  term:
+    en: blind analysis
+  forms:
+    en: [blind analyses]
+  home: F2/12-systematic-errors
+  prerequisites: [unknown-systematic-effect]
+- id: expanded-uncertainty
+  term:
+    en: expanded uncertainty
+  forms:
+    en: [expanded uncertainties]
+  home: F2/13-reporting-a-result
+  prerequisites: [combined-standard-uncertainty, coverage-interval]
+- id: coverage-factor
+  term:
+    en: coverage factor
+  forms:
+    en: [coverage factors]
+  home: F2/13-reporting-a-result
+  prerequisites: [expanded-uncertainty, coverage-probability]
+- id: effective-degrees-of-freedom
+  term:
+    en: effective degrees of freedom
+  home: F2/13-reporting-a-result
+  prerequisites: [coverage-factor, type-a-evaluation]
+- id: concise-notation
+  term:
+    en: concise notation
+  home: F2/13-reporting-a-result
+  prerequisites: [standard-uncertainty, expanded-uncertainty]
 # F3 Mathematical Methods for Physics I
 # The mathematical concepts of F3 (vector, derivative, gradient, divergence, curl, eigenvalue, Fourier coefficient) have their
 # homes in Math 3.0 and are not registered here; the text names them as math3:N1, math3:N2, math3:A1. These are the
@@ -142,108 +768,120 @@
 - id: source-density
   term:
     en: source density
-  home: F3/06-divergence-curl
+    vi: mật độ nguồn
+  home: F3/06-divergence-curl/01-dvc-sources
   prerequisites: [field-map]
 - id: circulation-density
   term:
     en: circulation density
-  home: F3/06-divergence-curl
+    vi: mật độ lưu số
+  home: F3/06-divergence-curl/02-dvc-turning
   prerequisites: [field-map]
 - id: path-independence
   term:
     en: path independence
-  home: F3/07-line-surface
+    vi: tính độc lập với đường đi
+  home: F3/07-line-surface/02-lsi-conservative
   prerequisites: [force-from-potential]
 - id: field-flux
   term:
     en: flux of a field
-  home: F3/07-line-surface
+    vi: thông lượng của trường
+  home: F3/07-line-surface/04-lsi-flux
   prerequisites: [source-density]
 - id: field-circulation
   term:
     en: circulation of a field
-  home: F3/07-line-surface
+    vi: lưu số của trường
+  home: F3/07-line-surface/03-lsi-circulation
   prerequisites: [circulation-density]
 - id: integral-form-of-a-law
   term:
     en: integral form of a law
   forms:
     en: [integral form]
-  home: F3/08-integral-theorems
+  home: F3/08-integral-theorems/02-ith-gauss-law
   prerequisites: [field-flux, field-circulation]
 - id: differential-form-of-a-law
   term:
     en: differential form of a law
   forms:
     en: [differential form]
-  home: F3/08-integral-theorems
+  home: F3/08-integral-theorems/02-ith-gauss-law
   prerequisites: [integral-form-of-a-law]
 - id: equation-of-continuity
   term:
     en: equation of continuity
-  home: F3/08-integral-theorems
+  home: F3/08-integral-theorems/03-ith-continuity
   prerequisites: [source-density, field-flux]
 - id: local-unit-vectors
   term:
     en: local unit vectors
+    vi: vectơ đơn vị địa phương
   forms:
     en: [local unit vector]
-  home: F3/09-curvilinear
+  home: F3/09-curvilinear/01-crv-local-vectors
   prerequisites: [vector-quantity]
 - id: loop-current-method
   term:
     en: loop current method
+    vi: phương pháp dòng điện vòng
   forms:
     en: [loop currents, loop current]
-  home: F3/10-matrices
+  home: F3/10-matrices/01-mtx-circuits
   prerequisites: []
 - id: mode-shape
   term:
     en: mode shape
   forms:
     en: [mode shapes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/02-eig-two-masses
   prerequisites: []
 - id: zero-mode
   term:
     en: zero mode
   forms:
     en: [zero modes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: [mode-shape]
 - id: principal-axes-of-inertia
   term:
     en: principal axes of inertia
   forms:
     en: [principal axis of inertia]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: []
 - id: newtons-law-of-cooling
   term:
     en: "Newton's law of cooling"
-  home: F3/12-first-order
+    vi: định luật làm nguội Newton
+  home: F3/12-first-order/01-fod-rates
   prerequisites: []
 - id: exponential-relaxation
   term:
     en: exponential relaxation
-  home: F3/12-first-order
+    vi: hồi phục hàm mũ
+  home: F3/12-first-order/02-fod-separable
   prerequisites: [newtons-law-of-cooling]
 - id: transient-response
   term:
     en: transient response
-  home: F3/13-second-order
+    vi: đáp ứng chuyển tiếp
+  home: F3/13-second-order/03-sod-driven
   prerequisites: []
 - id: steady-state-response
   term:
     en: steady-state response
-  home: F3/13-second-order
+    vi: đáp ứng ổn định
+  home: F3/13-second-order/03-sod-driven
   prerequisites: [complex-representation]
 - id: resonance-curve
   term:
     en: resonance curve
+    vi: đường cong cộng hưởng
   forms:
     en: [resonance curves]
-  home: F3/13-second-order
+  home: F3/13-second-order/04-sod-resonance
   prerequisites: [steady-state-response]
 - id: harmonic-amplitude
   term:

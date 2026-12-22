@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.3pt" height="155.15pt" viewBox="0 0 313.3 155.15">
 <!-- figure e1-02-lines-one from figs/E1/e1-02-lines-one.py, function one; fig:efl-lines-one -->
-<metadata id="m3-figure">{"name": "e1-02-lines-one", "source": "figs/E1/e1-02-lines-one.py", "function": "one", "labels": ["fig:efl-lines-one"], "sha256": "5ab5dde230bd93d6e4955e0e9f8aae26387d5ca6b6d263898183b3536d7c1cef", "alt": "Two panels. In the first, twelve straight lines go out from a positive charge in all directions, with arrows pointing outward. In the second, twelve straight lines come in to a negative charge, with arrows pointing inward."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-lines-one", "source": "figs/E1/e1-02-lines-one.py", "function": "one", "labels": ["fig:efl-lines-one"], "sha256": "5ab5dde230bd93d6e4955e0e9f8aae26387d5ca6b6d263898183b3536d7c1cef", "sidecar": "ef5dbc8d4597c55bf4661791e5b86be28115b8bfbbdf5ea88642ec9043849d2d", "alt": "Two panels. In the first, twelve straight lines go out from a positive charge in all directions, with arrows pointing outward. In the second, twelve straight lines come in to a negative charge, with arrows pointing inward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

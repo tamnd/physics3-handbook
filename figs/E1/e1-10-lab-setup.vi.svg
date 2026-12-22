@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.19pt" height="196.36pt" viewBox="0 0 374.19 196.36">
 <!-- figure e1-10-lab-setup from figs/E1/e1-10-lab-setup.py, function lab_setup; fig:far-lab-setup -->
-<metadata id="m3-figure">{"name": "e1-10-lab-setup", "source": "figs/E1/e1-10-lab-setup.py", "function": "lab_setup", "labels": ["fig:far-lab-setup"], "sha256": "3621f33941b75ef8f9e7ac4bb1fbd13f500648d97bc647302829409cc37cd0dd", "alt": "Two panels. (a) A copper pipe stands upright in a clamp, a few centimetres above a ceramic tile, with a phone on the table beside it. A pen taps the top of the pipe as the magnet is let go there; the pipe is 1 m long. (b) A simulated recording, not a measurement, of sound against time from 0 to 10 seconds, with small noise. A sharp burst marks the tap at 0.3 seconds, and another marks the click of the landing 9.2 seconds later."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-lab-setup", "source": "figs/E1/e1-10-lab-setup.py", "function": "lab_setup", "labels": ["fig:far-lab-setup"], "sha256": "3621f33941b75ef8f9e7ac4bb1fbd13f500648d97bc647302829409cc37cd0dd", "sidecar": "2d49c317cb01f97fbd5f7bbbe77b710dc21ca888b3539b2903bb2331f4f584bb", "alt": "Two panels. (a) A copper pipe stands upright in a clamp, a few centimetres above a ceramic tile, with a phone on the table beside it. A pen taps the top of the pipe as the magnet is let go there; the pipe is 1 m long. (b) A simulated recording, not a measurement, of sound against time from 0 to 10 seconds, with small noise. A sharp burst marks the tap at 0.3 seconds, and another marks the click of the landing 9.2 seconds later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

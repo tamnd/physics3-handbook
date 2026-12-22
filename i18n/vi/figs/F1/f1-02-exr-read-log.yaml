@@ -1,0 +1,11 @@
+# The labels of figs/F1/f1-02-exr-read-log.py in Vietnamese.
+'period (days)': 'chu kì (ngày)'
+'Mercury': 'Sao Thủy'
+'Venus': 'Sao Kim'
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'Uranus': 'Sao Thiên Vương'
+'Neptune': 'Sao Hải Vương'
+'A graph on log axes: the period of the orbit in days up, from 10 to 100 000, against the semi-major axis in metres across, from 10 to the 10 to 10 to the 13, with short ticks at 2 to 9 times each power of ten on both axes. Eight points, each with the name of its planet, rise on a straight line from Mercury at the lower left through Venus, Earth, Mars, Jupiter, Saturn and Uranus to Neptune at the upper right. The points of Mars and Neptune are open circles; the others are filled.': 'Một đồ thị trên các trục logarit: chu kì quỹ đạo tính bằng ngày theo chiều dọc, từ 10 đến 100 000, theo bán trục lớn tính bằng mét theo chiều ngang, từ 10 mũ 10 đến 10 mũ 13, với các vạch ngắn tại 2 đến 9 lần mỗi lũy thừa của mười trên cả hai trục. Tám điểm, mỗi điểm có tên hành tinh của nó, đi lên trên một đường thẳng từ Sao Thủy ở dưới bên trái qua Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ và Sao Thiên Vương đến Sao Hải Vương ở trên bên phải. Các điểm của Sao Hỏa và Sao Hải Vương là vòng tròn rỗng; các điểm khác được tô đầy.'

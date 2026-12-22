@@ -1,0 +1,12 @@
+key: desai1984a
+type: article
+authors: [P. D. Desai, T. K. Chu, H. M. James, C. Y. Ho]
+title: Electrical resistivity of selected elements
+journal: Journal of Physical and Chemical Reference Data
+volume: 13
+number: 4
+year: 1984
+pages: 1069-1096
+doi: 10.1063/1.555723
+open: true
+note: Recommended values of the resistivity of ten metals, with uncertainties. Table 5 gives tungsten from 1 K to above the melting point. E1 transcribes it in data/E1/resistivity-nist. NIST gives a free reprint.

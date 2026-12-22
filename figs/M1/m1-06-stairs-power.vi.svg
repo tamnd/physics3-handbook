@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.9pt" height="173.1pt" viewBox="0 0 379.9 173.1">
 <!-- figure m1-06-stairs-power from figs/M1/m1-06-stairs-power.py, function stairs; fig:stairs-power -->
-<metadata id="m3-figure">{"name": "m1-06-stairs-power", "source": "figs/M1/m1-06-stairs-power.py", "function": "stairs", "labels": ["fig:stairs-power"], "sha256": "90d12aa424e52a454b23deda90b9aa9984d235d6fb76b400052085d345a28e34", "alt": "(a) The side view of a stair of 15 steps that rises to the right, with a brace on the right that gives its height, h = 2.55 m. A stick figure runs up the lower steps. (b) A dot for the person with two arrows: the weight F_g down and the force F_N of the step up, of about the same length."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-stairs-power", "source": "figs/M1/m1-06-stairs-power.py", "function": "stairs", "labels": ["fig:stairs-power"], "sha256": "00173a99d1c49b2c6b987286699786966ae8a5977078b276af4ef1b7af850ccb", "sidecar": "06a1c538a1611e96001dfb85c98854ec5f6634c7459112e6ff3b9deb7dec3dc5", "alt": "(a) The side view of a stair of 15 steps that rises to the right, with a brace on the right that gives its height, h = 2.55 m. A stick figure runs up the lower steps. (b) A dot for the person with two arrows: the weight F_g down and the force F_N of the step up, of about the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

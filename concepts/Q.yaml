@@ -4,33 +4,871 @@
 # A Vietnamese term is the term of i18n/vi/glossary.yaml. A concept with no sure Vietnamese term has none yet.
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
-# Q1 Modern Physics
+# Q1 Modern Physics (docs/plan/volumes/Q1.md, section 4)
+- id: classical-physics
+  term:
+    en: classical physics
+    vi: vật lí cổ điển
+  home: Q1/01-problems-of-1900/01-cri-classical-physics
+  prerequisites: []
+- id: equipartition-theorem
+  term:
+    en: equipartition theorem
+    vi: định lí phân bố đều năng lượng
+  home: Q1/01-problems-of-1900/02-cri-equipartition
+  prerequisites: [kinetic-energy, temperature]
+- id: degree-of-freedom
+  term:
+    en: degree of freedom
+    vi: bậc tự do
+  forms:
+    en: [degrees of freedom]
+  home: Q1/01-problems-of-1900/02-cri-equipartition
+  prerequisites: []
+- id: dulong-petit-law
+  term:
+    en: law of Dulong and Petit
+    vi: định luật Dulong-Petit
+  home: Q1/01-problems-of-1900/02-cri-equipartition
+  prerequisites: [heat-capacity, equipartition-theorem]
+- id: cavity-radiation
+  term:
+    en: cavity radiation
+    vi: bức xạ trong hốc
+  home: Q1/01-problems-of-1900/03-cri-cavity
+  prerequisites: [electromagnetic-wave, standing-wave]
+- id: mode-counting
+  term:
+    en: density of modes
+    vi: mật độ mode
+  home: Q1/01-problems-of-1900/03-cri-cavity
+  prerequisites: [normal-mode, cavity-radiation]
+- id: rayleigh-jeans-law
+  term:
+    en: Rayleigh-Jeans law
+    vi: định luật Rayleigh-Jeans
+  home: Q1/01-problems-of-1900/03-cri-cavity
+  prerequisites: [mode-counting, equipartition-theorem]
+- id: ultraviolet-catastrophe
+  term:
+    en: ultraviolet catastrophe
+    vi: thảm hoạ tử ngoại
+  home: Q1/01-problems-of-1900/03-cri-cavity
+  prerequisites: [rayleigh-jeans-law]
+- id: larmor-formula
+  term:
+    en: Larmor formula
+    vi: công thức Larmor
+  home: Q1/01-problems-of-1900/04-cri-atoms
+  prerequisites: [electromagnetic-wave]
+- id: classical-atom-collapse
+  term:
+    en: collapse of the classical atom
+    vi: sự sụp đổ của nguyên tử cổ điển
+  home: Q1/01-problems-of-1900/04-cri-atoms
+  prerequisites: [larmor-formula]
+- id: lorentz-factor
+  term:
+    en: Lorentz factor
+    vi: hệ số Lorentz
+  home: Q1/02-light-and-fast-particles/03-fst-momentum-energy
+  prerequisites: [speed-of-light]
+- id: relativistic-momentum
+  term:
+    en: relativistic momentum
+    vi: động lượng tương đối tính
+  home: Q1/02-light-and-fast-particles/03-fst-momentum-energy
+  prerequisites: [momentum, lorentz-factor]
+- id: relativistic-energy
+  term:
+    en: relativistic energy
+    vi: năng lượng tương đối tính
+  home: Q1/02-light-and-fast-particles/03-fst-momentum-energy
+  prerequisites: [energy, lorentz-factor]
+- id: rest-energy
+  term:
+    en: rest energy
+    vi: năng lượng nghỉ
+  home: Q1/02-light-and-fast-particles/03-fst-momentum-energy
+  prerequisites: [relativistic-energy]
+- id: energy-momentum-relation
+  term:
+    en: energy-momentum relation
+    vi: hệ thức giữa năng lượng và động lượng
+  home: Q1/02-light-and-fast-particles/04-fst-energy-momentum
+  prerequisites: [relativistic-energy, relativistic-momentum]
+- id: massless-particle
+  term:
+    en: massless particle
+    vi: hạt không có khối lượng
+  forms:
+    en: [massless particles]
+  home: Q1/02-light-and-fast-particles/04-fst-energy-momentum
+  prerequisites: [energy-momentum-relation]
+- id: unified-atomic-mass-unit
+  term:
+    en: unified atomic mass unit
+    vi: đơn vị khối lượng nguyên tử
+  home: Q1/02-light-and-fast-particles/05-fst-units
+  prerequisites: [mass]
+- id: blackbody
+  term:
+    en: black body
+    vi: vật đen
+  forms:
+    en: [black bodies]
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [cavity-radiation]
+- id: absorptance
+  term:
+    en: absorptance
+    vi: hệ số hấp thụ
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: []
+- id: kirchhoffs-law-of-radiation
+  term:
+    en: "Kirchhoff's law of thermal radiation"
+    vi: định luật Kirchhoff về bức xạ nhiệt
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [blackbody]
+- id: emissivity
+  term:
+    en: emissivity
+    vi: hệ số phát xạ
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [absorptance, kirchhoffs-law-of-radiation]
+- id: spectral-radiance
+  term:
+    en: spectral radiance
+    vi: độ chói phổ
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [blackbody]
+- id: radiant-exitance
+  term:
+    en: exitance
+    vi: độ trưng
+  home: Q1/03-heat-radiation/01-bbr-black-body
+  prerequisites: [spectral-radiance]
+- id: stefan-boltzmann-law
+  term:
+    en: Stefan-Boltzmann law
+    vi: định luật Stefan-Boltzmann
+  home: Q1/03-heat-radiation/02-bbr-stefan-wien
+  prerequisites: [blackbody]
+- id: wien-displacement-law
+  term:
+    en: "Wien's displacement law"
+    vi: định luật dịch chuyển Wien
+  home: Q1/03-heat-radiation/02-bbr-stefan-wien
+  prerequisites: [spectral-radiance]
+- id: energy-quantum
+  term:
+    en: energy quantum
+    vi: lượng tử năng lượng
+  forms:
+    en: [energy quanta]
+  home: Q1/03-heat-radiation/04-bbr-planck
+  prerequisites: [energy]
+- id: planck-law
+  term:
+    en: "Planck's law"
+    vi: định luật Planck
+  home: Q1/03-heat-radiation/04-bbr-planck
+  prerequisites: [energy-quantum, mode-counting, spectral-radiance]
 - id: planck-constant
   term:
     en: Planck constant
     vi: hằng số Planck
-  home: Q1/03-heat-radiation-and-plancks-law
+  home: Q1/03-heat-radiation/04-bbr-planck
   prerequisites: [energy]
+- id: einstein-solid
+  term:
+    en: Einstein solid
+    vi: mô hình Einstein của chất rắn
+  home: Q1/03-heat-radiation/07-bbr-solids
+  prerequisites: [energy-quantum, heat-capacity]
 - id: photoelectric-effect
   term:
     en: photoelectric effect
     vi: hiện tượng quang điện
-  home: Q1/04-the-photoelectric-effect
-  prerequisites: [planck-constant]
+  home: Q1/04-photoelectric-effect/01-pho-observations
+  prerequisites: [electromagnetic-wave]
+- id: stopping-potential
+  term:
+    en: stopping potential
+    vi: hiệu điện thế hãm
+  home: Q1/04-photoelectric-effect/01-pho-observations
+  prerequisites: [photoelectric-effect, electric-potential]
+- id: threshold-frequency
+  term:
+    en: threshold frequency
+    vi: tần số ngưỡng
+  home: Q1/04-photoelectric-effect/01-pho-observations
+  prerequisites: [photoelectric-effect]
+- id: work-function
+  term:
+    en: work function
+    vi: công thoát
+  home: Q1/04-photoelectric-effect/03-pho-einstein-equation
+  prerequisites: [electronvolt]
+- id: photon
+  term:
+    en: photon
+    vi: photon
+  forms:
+    en: [photons]
+  home: Q1/04-photoelectric-effect/03-pho-einstein-equation
+  prerequisites: [energy-quantum, planck-constant]
+- id: einstein-photoelectric-equation
+  term:
+    en: "Einstein's photoelectric equation"
+    vi: phương trình Einstein về hiện tượng quang điện
+  home: Q1/04-photoelectric-effect/03-pho-einstein-equation
+  prerequisites: [photon, work-function]
+- id: photon-flux
+  term:
+    en: photon flux
+    vi: thông lượng photon
+  home: Q1/04-photoelectric-effect/05-pho-photons
+  prerequisites: [photon]
+- id: photomultiplier
+  term:
+    en: photomultiplier
+    vi: ống nhân quang điện
+  forms:
+    en: [photomultipliers]
+  home: Q1/04-photoelectric-effect/06-pho-applications
+  prerequisites: [photoelectric-effect]
+- id: x-ray
+  term:
+    en: X-ray
+    vi: tia X
+  forms:
+    en: [X-rays]
+  home: Q1/05-compton-effect/01-xry-xrays
+  prerequisites: [electromagnetic-spectrum]
+- id: bremsstrahlung
+  term:
+    en: bremsstrahlung
+    vi: bức xạ hãm
+  home: Q1/05-compton-effect/01-xry-xrays
+  prerequisites: [x-ray, larmor-formula]
+- id: duane-hunt-law
+  term:
+    en: Duane-Hunt law
+    vi: định luật Duane-Hunt
+  home: Q1/05-compton-effect/01-xry-xrays
+  prerequisites: [bremsstrahlung, photon]
+- id: characteristic-x-ray
+  term:
+    en: characteristic X-ray
+    vi: tia X đặc trưng
+  forms:
+    en: [characteristic X-rays]
+  home: Q1/05-compton-effect/01-xry-xrays
+  prerequisites: [x-ray]
+- id: bragg-law
+  term:
+    en: "Bragg's law"
+    vi: định luật Bragg
+  home: Q1/05-compton-effect/02-xry-bragg
+  prerequisites: [interference, x-ray]
+- id: moseley-law
+  term:
+    en: "Moseley's law"
+    vi: định luật Moseley
+  home: Q1/05-compton-effect/03-xry-moseley
+  prerequisites: [characteristic-x-ray]
+- id: atomic-number
+  term:
+    en: atomic number
+    vi: số hiệu nguyên tử
+  forms:
+    en: [atomic numbers]
+  home: Q1/05-compton-effect/03-xry-moseley
+  prerequisites: [elementary-charge]
+- id: compton-effect
+  term:
+    en: Compton effect
+    vi: hiệu ứng Compton
+  home: Q1/05-compton-effect/04-xry-compton-shift
+  prerequisites: [photon, energy-momentum-relation]
+- id: compton-wavelength
+  term:
+    en: Compton wavelength
+    vi: bước sóng Compton
+  home: Q1/05-compton-effect/04-xry-compton-shift
+  prerequisites: [compton-effect]
+- id: pair-production
+  term:
+    en: pair production
+    vi: sự tạo cặp
+  home: Q1/05-compton-effect/06-xry-pair-production
+  prerequisites: [photon, rest-energy, positron]
+- id: annihilation
+  term:
+    en: annihilation
+    vi: sự huỷ cặp
+  home: Q1/05-compton-effect/06-xry-pair-production
+  prerequisites: [positron, rest-energy]
+- id: positron
+  term:
+    en: positron
+    vi: positron
+  forms:
+    en: [positrons]
+  home: Q1/05-compton-effect/06-xry-pair-production
+  prerequisites: []
+- id: thomson-model
+  term:
+    en: Thomson model
+    vi: mẫu nguyên tử Thomson
+  home: Q1/06-nucleus/01-rth-thomson-atom
+  prerequisites: [elementary-charge]
+- id: atomic-nucleus
+  term:
+    en: nucleus
+    vi: hạt nhân nguyên tử
+  forms:
+    en: [nuclei]
+  home: Q1/06-nucleus/02-rth-large-angles
+  prerequisites: [elementary-charge]
+- id: rutherford-model
+  term:
+    en: Rutherford model
+    vi: mẫu nguyên tử Rutherford
+  home: Q1/06-nucleus/02-rth-large-angles
+  prerequisites: [atomic-nucleus]
+- id: distance-of-closest-approach
+  term:
+    en: distance of closest approach
+    vi: khoảng cách tiến gần nhất
+  home: Q1/06-nucleus/03-rth-orbits
+  prerequisites: [electric-potential-energy, kinetic-energy]
+- id: cross-section
+  term:
+    en: cross section
+    vi: tiết diện tán xạ
+  forms:
+    en: [cross sections, cross-section, cross-sections]
+  home: Q1/06-nucleus/04-rth-cross-section
+  prerequisites: []
+- id: differential-cross-section
+  term:
+    en: differential cross section
+    vi: tiết diện tán xạ vi phân
+  forms:
+    en: [differential cross sections]
+  home: Q1/06-nucleus/04-rth-cross-section
+  prerequisites: [cross-section, impact-parameter]
+- id: rutherford-scattering
+  term:
+    en: Rutherford scattering
+    vi: tán xạ Rutherford
+  home: Q1/06-nucleus/04-rth-cross-section
+  prerequisites: [differential-cross-section, coulombs-law]
+- id: nuclear-radius
+  term:
+    en: nuclear radius
+    vi: bán kính hạt nhân
+  forms:
+    en: [nuclear radii]
+  home: Q1/06-nucleus/06-rth-size
+  prerequisites: [atomic-nucleus]
+- id: isotope
+  term:
+    en: isotope
+    vi: đồng vị
+  forms:
+    en: [isotopes]
+  home: Q1/06-nucleus/07-rth-protons-neutrons
+  prerequisites: [atomic-number, mass-number]
+- id: neutron
+  term:
+    en: neutron
+    vi: neutron
+  forms:
+    en: [neutrons]
+  home: Q1/06-nucleus/07-rth-protons-neutrons
+  prerequisites: [atomic-nucleus]
+- id: mass-number
+  term:
+    en: mass number
+    vi: số khối
+  forms:
+    en: [mass numbers]
+  home: Q1/06-nucleus/07-rth-protons-neutrons
+  prerequisites: [neutron, atomic-number]
+- id: mass-defect
+  term:
+    en: mass defect
+    vi: độ hụt khối
+  home: Q1/06-nucleus/07-rth-protons-neutrons
+  prerequisites: [rest-energy, mass-number]
+- id: radioactivity
+  term:
+    en: radioactivity
+    vi: hiện tượng phóng xạ
+  home: Q1/07-radioactivity/01-dcy-three-rays
+  prerequisites: [atomic-nucleus]
+- id: alpha-decay
+  term:
+    en: alpha decay
+    vi: phân rã alpha
+  home: Q1/07-radioactivity/01-dcy-three-rays
+  prerequisites: [radioactivity]
+- id: beta-decay
+  term:
+    en: beta decay
+    vi: phân rã beta
+  home: Q1/07-radioactivity/01-dcy-three-rays
+  prerequisites: [radioactivity]
+- id: gamma-decay
+  term:
+    en: gamma decay
+    vi: phân rã gamma
+  home: Q1/07-radioactivity/01-dcy-three-rays
+  prerequisites: [radioactivity]
+- id: decay-law
+  term:
+    en: decay law
+    vi: định luật phóng xạ
+  home: Q1/07-radioactivity/02-dcy-decay-law
+  prerequisites: [radioactivity]
+- id: decay-constant
+  term:
+    en: decay constant
+    vi: hằng số phóng xạ
+  forms:
+    en: [decay constants]
+  home: Q1/07-radioactivity/02-dcy-decay-law
+  prerequisites: [decay-law]
+- id: mean-life
+  term:
+    en: mean life
+    vi: thời gian sống trung bình
+  home: Q1/07-radioactivity/02-dcy-decay-law
+  prerequisites: [decay-constant]
 - id: half-life
   term:
     en: half-life
     vi: chu kì bán rã
   forms:
     en: [half-lives]
-  home: Q1/07-radioactivity-and-the-decay-law
+  home: Q1/07-radioactivity/02-dcy-decay-law
+  prerequisites: [decay-constant]
+- id: activity
+  term:
+    en: activity
+    vi: độ phóng xạ
+  home: Q1/07-radioactivity/02-dcy-decay-law
+  prerequisites: [decay-constant]
+- id: poisson-counting
+  term:
+    en: counting statistics
+    vi: thống kê số đếm
+  home: Q1/07-radioactivity/03-dcy-poisson
+  prerequisites: [decay-constant]
+- id: decay-chain
+  term:
+    en: decay chain
+    vi: chuỗi phân rã
+  forms:
+    en: [decay chains]
+  home: Q1/07-radioactivity/04-dcy-chains
+  prerequisites: [half-life]
+- id: secular-equilibrium
+  term:
+    en: secular equilibrium
+    vi: cân bằng thế kỉ
+  home: Q1/07-radioactivity/04-dcy-chains
+  prerequisites: [decay-chain, activity]
+- id: q-value
+  term:
+    en: Q value
+    vi: năng lượng toả ra Q
+  forms:
+    en: [Q values]
+  home: Q1/07-radioactivity/05-dcy-energy
+  prerequisites: [rest-energy]
+- id: neutrino
+  term:
+    en: neutrino
+    vi: neutrino
+  forms:
+    en: [neutrinos]
+  home: Q1/07-radioactivity/05-dcy-energy
+  prerequisites: [beta-decay]
+- id: radiometric-dating
+  term:
+    en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+  home: Q1/07-radioactivity/06-dcy-dating
+  prerequisites: [half-life]
+- id: absorbed-dose
+  term:
+    en: absorbed dose
+    vi: liều hấp thụ
+  home: Q1/07-radioactivity/07-dcy-geiger-lab
+  prerequisites: [energy]
+- id: line-spectrum-of-hydrogen
+  term:
+    en: line spectrum of hydrogen
+    vi: quang phổ vạch của hiđrô
+  home: Q1/08-bohr-model/01-bhr-hydrogen-lines
+  prerequisites: [emission-spectrum]
+- id: rydberg-formula
+  term:
+    en: Rydberg formula
+    vi: công thức Rydberg
+  home: Q1/08-bohr-model/01-bhr-hydrogen-lines
+  prerequisites: [line-spectrum-of-hydrogen]
+- id: ritz-combination-principle
+  term:
+    en: Ritz combination principle
+    vi: nguyên lí tổ hợp Ritz
+  home: Q1/08-bohr-model/01-bhr-hydrogen-lines
+  prerequisites: [rydberg-formula]
+- id: stationary-state
+  term:
+    en: stationary state
+    vi: trạng thái dừng
+  forms:
+    en: [stationary states]
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [energy]
+- id: bohr-model
+  term:
+    en: Bohr model
+    vi: mẫu nguyên tử Bohr
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [stationary-state, rutherford-model, planck-constant, angular-momentum]
+- id: bohr-radius
+  term:
+    en: Bohr radius
+    vi: bán kính Bohr
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [bohr-model]
+- id: energy-level
+  term:
+    en: energy level
+    vi: mức năng lượng
+  forms:
+    en: [energy levels]
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [stationary-state]
+- id: ground-state
+  term:
+    en: ground state
+    vi: trạng thái cơ bản
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [energy-level]
+- id: excited-state
+  term:
+    en: excited state
+    vi: trạng thái kích thích
+  forms:
+    en: [excited states]
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [energy-level]
+- id: ionization-energy
+  term:
+    en: ionization energy
+    vi: năng lượng ion hoá
+  forms:
+    en: [ionization energies]
+  home: Q1/08-bohr-model/02-bhr-bohr-model
+  prerequisites: [ground-state]
+- id: rydberg-constant
+  term:
+    en: Rydberg constant
+    vi: hằng số Rydberg
+  home: Q1/08-bohr-model/03-bhr-rydberg-constant
+  prerequisites: [bohr-model, rydberg-formula]
+- id: deuterium
+  term:
+    en: deuterium
+    vi: đơteri
+  home: Q1/08-bohr-model/04-bhr-reduced-mass
+  prerequisites: [isotope]
+- id: air-wavelength
+  term:
+    en: air wavelength
+    vi: bước sóng trong không khí
+  forms:
+    en: [air wavelengths]
+  home: Q1/08-bohr-model/05-bhr-milestone
   prerequisites: []
-# Q2 Quantum Mechanics
+- id: fine-structure-constant
+  term:
+    en: fine-structure constant
+    vi: hằng số cấu trúc tinh tế
+  home: Q1/08-bohr-model/06-bhr-limits
+  prerequisites: [bohr-model]
+- id: correspondence-principle
+  term:
+    en: correspondence principle
+    vi: nguyên lí tương ứng
+  home: Q1/08-bohr-model/06-bhr-limits
+  prerequisites: [bohr-model, classical-physics]
+- id: mean-free-path
+  term:
+    en: mean free path
+    vi: quãng đường tự do trung bình
+  forms:
+    en: [mean free paths]
+  home: Q1/09-franck-hertz/01-frh-collisions
+  prerequisites: [cross-section]
+- id: franck-hertz-experiment
+  term:
+    en: Franck-Hertz experiment
+    vi: thí nghiệm Franck-Hertz
+  home: Q1/09-franck-hertz/02-frh-experiment
+  prerequisites: [energy-level, inelastic-collision]
+- id: excitation-energy
+  term:
+    en: excitation energy
+    vi: năng lượng kích thích
+  forms:
+    en: [excitation energies]
+  home: Q1/09-franck-hertz/03-frh-meaning
+  prerequisites: [excited-state]
+- id: fluorescence
+  term:
+    en: fluorescence
+    vi: huỳnh quang
+  home: Q1/09-franck-hertz/04-frh-neon
+  prerequisites: [excited-state, photon]
+- id: phosphorescence
+  term:
+    en: phosphorescence
+    vi: lân quang
+  home: Q1/09-franck-hertz/06-frh-sticker-lab
+  prerequisites: [fluorescence]
+- id: orbital-magnetic-moment
+  term:
+    en: orbital magnetic moment
+    vi: mômen từ quỹ đạo
+  home: Q1/10-space-quantization/01-stg-atomic-magnets
+  prerequisites: [magnetic-dipole-moment, orbital-angular-momentum]
+- id: gyromagnetic-ratio
+  term:
+    en: gyromagnetic ratio
+    vi: tỉ số từ hồi chuyển
+  home: Q1/10-space-quantization/01-stg-atomic-magnets
+  prerequisites: [orbital-magnetic-moment]
+- id: bohr-magneton
+  term:
+    en: Bohr magneton
+    vi: magneton Bohr
+  home: Q1/10-space-quantization/01-stg-atomic-magnets
+  prerequisites: [orbital-magnetic-moment, planck-constant]
+- id: space-quantization
+  term:
+    en: space quantization
+    vi: lượng tử hoá không gian
+  home: Q1/10-space-quantization/03-stg-experiment
+  prerequisites: [orbital-magnetic-moment]
+- id: stern-gerlach-experiment
+  term:
+    en: Stern-Gerlach experiment
+    vi: thí nghiệm Stern-Gerlach
+  home: Q1/10-space-quantization/03-stg-experiment
+  prerequisites: [space-quantization]
+- id: magnetic-quantum-number
+  term:
+    en: magnetic quantum number
+    vi: số lượng tử từ
+  forms:
+    en: [magnetic quantum numbers]
+  home: Q1/10-space-quantization/03-stg-experiment
+  prerequisites: [space-quantization]
+- id: spin
+  term:
+    en: spin
+    vi: spin
+  home: Q1/10-space-quantization/04-stg-spin
+  prerequisites: [stern-gerlach-experiment, spin-angular-momentum]
+- id: g-factor
+  term:
+    en: g-factor
+    vi: thừa số g
+  forms:
+    en: [g-factors]
+  home: Q1/10-space-quantization/04-stg-spin
+  prerequisites: [gyromagnetic-ratio, spin]
+- id: zeeman-effect
+  term:
+    en: Zeeman effect
+    vi: hiệu ứng Zeeman
+  home: Q1/10-space-quantization/06-stg-zeeman
+  prerequisites: [bohr-magneton, energy-level]
+- id: matter-wave
+  term:
+    en: matter wave
+    vi: sóng vật chất
+  forms:
+    en: [matter waves]
+  home: Q1/11-matter-waves/01-dbw-de-broglie
+  prerequisites: [photon, relativistic-momentum]
+- id: de-broglie-wavelength
+  term:
+    en: de Broglie wavelength
+    vi: bước sóng de Broglie
+  forms:
+    en: [de Broglie wavelengths]
+  home: Q1/11-matter-waves/01-dbw-de-broglie
+  prerequisites: [matter-wave, planck-constant]
+- id: electron-diffraction
+  term:
+    en: electron diffraction
+    vi: nhiễu xạ electron
+  home: Q1/11-matter-waves/02-dbw-davisson-germer
+  prerequisites: [de-broglie-wavelength, diffraction]
+- id: davisson-germer-experiment
+  term:
+    en: Davisson-Germer experiment
+    vi: thí nghiệm Davisson-Germer
+  home: Q1/11-matter-waves/02-dbw-davisson-germer
+  prerequisites: [electron-diffraction, bragg-law]
+- id: probability-amplitude
+  term:
+    en: probability amplitude
+    vi: biên độ xác suất
+  forms:
+    en: [probability amplitudes]
+  home: Q1/11-matter-waves/04-dbw-one-at-a-time
+  prerequisites: [matter-wave]
+- id: born-rule
+  term:
+    en: Born rule
+    vi: quy tắc Born
+  home: Q1/11-matter-waves/04-dbw-one-at-a-time
+  prerequisites: [probability-amplitude]
+- id: wave-particle-duality
+  term:
+    en: wave-particle duality
+    vi: lưỡng tính sóng hạt
+  home: Q1/11-matter-waves/04-dbw-one-at-a-time
+  prerequisites: [matter-wave, photon]
+- id: neutron-diffraction
+  term:
+    en: neutron diffraction
+    vi: nhiễu xạ neutron
+  home: Q1/11-matter-waves/05-dbw-neutrons-molecules
+  prerequisites: [de-broglie-wavelength, neutron]
+- id: electron-microscope
+  term:
+    en: electron microscope
+    vi: kính hiển vi điện tử
+  forms:
+    en: [electron microscopes]
+  home: Q1/11-matter-waves/07-dbw-microscopes
+  prerequisites: [de-broglie-wavelength]
+- id: matter-wave-packet
+  term:
+    en: packet of matter waves
+    vi: bó sóng vật chất
+  forms:
+    en: [packets of matter waves]
+  home: Q1/12-wave-packets/01-wpk-packets
+  prerequisites: [wave-packet, matter-wave]
+- id: uncertainty-principle
+  term:
+    en: uncertainty principle
+    vi: nguyên lí bất định
+  home: Q1/12-wave-packets/03-wpk-heisenberg
+  prerequisites: [matter-wave-packet]
+- id: position-momentum-uncertainty
+  term:
+    en: position-momentum uncertainty relation
+    vi: hệ thức bất định giữa vị trí và động lượng
+  home: Q1/12-wave-packets/03-wpk-heisenberg
+  prerequisites: [uncertainty-principle, time-frequency-uncertainty]
+- id: wave-packet-spreading
+  term:
+    en: spreading of a wave packet
+    vi: sự nhoè của bó sóng
+  home: Q1/12-wave-packets/04-wpk-spreading
+  prerequisites: [matter-wave-packet, group-velocity]
+- id: zero-point-energy
+  term:
+    en: zero-point energy
+    vi: năng lượng điểm không
+  home: Q1/12-wave-packets/05-wpk-estimates
+  prerequisites: [position-momentum-uncertainty]
+- id: energy-time-uncertainty
+  term:
+    en: energy-time uncertainty relation
+    vi: hệ thức bất định giữa năng lượng và thời gian
+  home: Q1/12-wave-packets/05-wpk-estimates
+  prerequisites: [time-frequency-uncertainty, photon]
+- id: natural-linewidth
+  term:
+    en: natural linewidth
+    vi: độ rộng tự nhiên của vạch phổ
+  forms:
+    en: [natural linewidths]
+  home: Q1/12-wave-packets/05-wpk-estimates
+  prerequisites: [energy-time-uncertainty, excited-state]
+- id: schrodinger-equation
+  term:
+    en: Schrödinger equation
+    vi: phương trình Schrödinger
+  home: Q1/13-schrodinger-equation/01-sch-equation
+  prerequisites: [matter-wave, dispersion-relation]
 - id: wave-function
   term:
     en: wave function
     vi: hàm sóng
   forms:
     en: [wave functions]
-  home: Q2/01-the-wave-function-and-its-meaning
-  prerequisites: [planck-constant]
+  home: Q1/13-schrodinger-equation/01-sch-equation
+  prerequisites: [probability-amplitude, planck-constant]
+- id: normalization
+  term:
+    en: normalization
+    vi: điều kiện chuẩn hoá
+  home: Q1/13-schrodinger-equation/02-sch-born
+  prerequisites: [wave-function, born-rule]
+- id: time-independent-schrodinger-equation
+  term:
+    en: time-independent Schrödinger equation
+    vi: phương trình Schrödinger dừng
+  home: Q1/13-schrodinger-equation/03-sch-stationary
+  prerequisites: [schrodinger-equation, stationary-state]
+- id: particle-in-a-box
+  term:
+    en: particle in a box
+    vi: hạt trong hộp thế
+  home: Q1/13-schrodinger-equation/04-sch-box
+  prerequisites: [time-independent-schrodinger-equation]
+- id: potential-well
+  term:
+    en: potential well
+    vi: giếng thế
+  forms:
+    en: [potential wells]
+  home: Q1/13-schrodinger-equation/05-sch-finite-well
+  prerequisites: [potential-energy]
+- id: quantum-tunnelling
+  term:
+    en: tunnelling
+    vi: hiệu ứng đường hầm
+  home: Q1/13-schrodinger-equation/05-sch-finite-well
+  prerequisites: [potential-well, wave-function]
+- id: quantum-dot
+  term:
+    en: quantum dot
+    vi: chấm lượng tử
+  forms:
+    en: [quantum dots]
+  home: Q1/13-schrodinger-equation/06-sch-nature
+  prerequisites: [particle-in-a-box, band-gap]
+- id: free-electron-model-of-dyes
+  term:
+    en: free-electron model of dyes
+    vi: mô hình electron tự do của chất màu
+  home: Q1/13-schrodinger-equation/06-sch-nature
+  prerequisites: [particle-in-a-box]
+# Q2 Quantum Mechanics: its plan adds its concepts

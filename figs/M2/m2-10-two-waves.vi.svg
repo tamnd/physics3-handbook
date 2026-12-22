@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.83pt" height="179.12pt" viewBox="0 0 346.83 179.12">
 <!-- figure m2-10-two-waves from figs/M2/m2-10-two-waves.py, function two_waves; fig:dsp-two-waves -->
-<metadata id="m3-figure">{"name": "m2-10-two-waves", "source": "figs/M2/m2-10-two-waves.py", "function": "two_waves", "labels": ["fig:dsp-two-waves"], "sha256": "2b9edfe1e1cb9bc70c1ccdcdedc58084c508171783e7c2d216506878c047ad74", "alt": "Top: two waves of the same amplitude and slightly different wavelengths, drawn over each other. They are in step in some places and out of step in others. Bottom: their sum is a wave whose amplitude rises and falls in groups, inside a dashed envelope. The sum is drawn at two times. In the time between them, the envelope moves 1.25 wavelengths to the right and a crest moves 2.5 wavelengths."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-two-waves", "source": "figs/M2/m2-10-two-waves.py", "function": "two_waves", "labels": ["fig:dsp-two-waves"], "sha256": "2b9edfe1e1cb9bc70c1ccdcdedc58084c508171783e7c2d216506878c047ad74", "sidecar": "fc537fb2c34a454a84b19dc8965ca914cda542aa1fd65d5447c4ec0f07fe4e3d", "alt": "Top: two waves of the same amplitude and slightly different wavelengths, drawn over each other. They are in step in some places and out of step in others. Bottom: their sum is a wave whose amplitude rises and falls in groups, inside a dashed envelope. The sum is drawn at two times. In the time between them, the envelope moves 1.25 wavelengths to the right and a crest moves 2.5 wavelengths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

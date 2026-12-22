@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.16pt" height="185.93pt" viewBox="0 0 294.16 185.93">
 <!-- figure e1-02-dipole-loglog from figs/E1/e1-02-dipole-loglog.py, function loglog; fig:efl-dipole-loglog -->
-<metadata id="m3-figure">{"name": "e1-02-dipole-loglog", "source": "figs/E1/e1-02-dipole-loglog.py", "function": "loglog", "labels": ["fig:efl-dipole-loglog"], "sha256": "32654bfa97ed7e0b70ef605c10c0d0b62a4b6eb9505d381ecaf3b993bd75d9d7", "alt": "A log-log graph of field strength against distance along the axis of a dipole, from 0.6 to 40 times the separation d. The exact dipole field is a solid curve that falls steeply. A dashed straight line of slope -3, the far field, meets the curve from about z = 3d on. A second straight line of slope -2, the field of one charge q, lies above the dipole curve at large distance."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-dipole-loglog", "source": "figs/E1/e1-02-dipole-loglog.py", "function": "loglog", "labels": ["fig:efl-dipole-loglog"], "sha256": "32654bfa97ed7e0b70ef605c10c0d0b62a4b6eb9505d381ecaf3b993bd75d9d7", "sidecar": "7e73066e6995dd9f15b2393c3370f08e18621f04f31ca7a4bd0869d610b5b908", "alt": "A log-log graph of field strength against distance along the axis of a dipole, from 0.6 to 40 times the separation d. The exact dipole field is a solid curve that falls steeply. A dashed straight line of slope -3, the far field, meets the curve from about z = 3d on. A second straight line of slope -2, the field of one charge q, lies above the dipole curve at large distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,7 @@
+T_K,R_ohm,kind,note
+273.15,172.7,value,liquid mercury at 0 C
+273.15,39.7,value,solid mercury at 0 C extrapolated from the melting point
+4.3,0.084,value,at the boiling point of helium
+4.2,0.000230,value,slightly more than 4.2 K where the resistance first becomes measurable
+3.0,0.000003,upper,upper limit
+1.5,0.000003,upper,upper limit

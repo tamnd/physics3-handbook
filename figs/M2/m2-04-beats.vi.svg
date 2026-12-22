@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.26pt" height="226.79pt" viewBox="0 0 372.26 226.79">
 <!-- figure m2-04-beats from figs/M2/m2-04-beats.py, function beats; fig:cpl-beats -->
-<metadata id="m3-figure">{"name": "m2-04-beats", "source": "figs/M2/m2-04-beats.py", "function": "beats", "labels": ["fig:cpl-beats"], "sha256": "84a9d82f29436c0ca9fef0d220b69c7227c41e5f6ef92db01950df4cea32fd5f", "alt": "Two graphs of displacement in centimetres against time from 0 to 60 seconds. Top, x 1: fast swings of 5 centimetres at the start, which shrink to zero near 20 seconds and grow back to 5 centimetres near 41 seconds, inside a dashed envelope. Bottom, x 2: no swing at the start, the largest swing near 20 seconds, and no swing again near 41 seconds. A double arrow on the top graph marks one beat period, from 0 to 41 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-beats", "source": "figs/M2/m2-04-beats.py", "function": "beats", "labels": ["fig:cpl-beats"], "sha256": "84a9d82f29436c0ca9fef0d220b69c7227c41e5f6ef92db01950df4cea32fd5f", "sidecar": "50d11184589205a7e9d7d195dd1b6fc652bf9dca538f9eb31c17f01fb4230ee2", "alt": "Two graphs of displacement in centimetres against time from 0 to 60 seconds. Top, x 1: fast swings of 5 centimetres at the start, which shrink to zero near 20 seconds and grow back to 5 centimetres near 41 seconds, inside a dashed envelope. Bottom, x 2: no swing at the start, the largest swing near 20 seconds, and no swing again near 41 seconds. A double arrow on the top graph marks one beat period, from 0 to 41 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

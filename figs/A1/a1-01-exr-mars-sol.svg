@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.71pt" height="180.28pt" viewBox="0 0 259.71 180.28">
 <!-- figure a1-01-exr-mars-sol from figs/A1/a1-01-exr-mars-sol.py, function mars_sol; fig:sky-exr-mars-sol -->
-<metadata id="m3-figure">{"name": "a1-01-exr-mars-sol", "source": "figs/A1/a1-01-exr-mars-sol.py", "function": "mars_sol", "labels": ["fig:sky-exr-mars-sol"], "sha256": "273a62981e02e264d13cbe2d003b60d87f8a112e4f43a960431e82b2ef66411a", "alt": "A drawing, not to scale, of the Sun S and an arc of the orbit of Mars, with Mars at the start and at the end of one sol. At the start an arrow on Mars, a meridian, points at the Sun and at a distant star beyond it. At the end, a dashed arrow parallel to the first shows Mars after one turn relative to the stars, still pointing at the star; a solid arrow, turned a little more, points at the Sun again."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-exr-mars-sol", "source": "figs/A1/a1-01-exr-mars-sol.py", "function": "mars_sol", "labels": ["fig:sky-exr-mars-sol"], "sha256": "dcc607b29a00687176b9436d704d270425c8a43e310c644c203fb893148a68d6", "alt": "A drawing, not to scale, of the Sun S and an arc of the orbit of Mars, with Mars at the start and at the end of one sol. At the start an arrow on Mars, a meridian, points at the Sun and at a distant star beyond it. At the end, a dashed arrow parallel to the first shows Mars after one turn relative to the stars, still pointing at the star; a solid arrow, turned a little more, points at the Sun again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

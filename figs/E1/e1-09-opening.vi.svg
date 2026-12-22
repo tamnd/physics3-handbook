@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.19pt" height="117.64pt" viewBox="0 0 365.19 117.64">
 <!-- figure e1-09-opening from figs/E1/e1-09-opening.py, function opening; fig:mmt-opening -->
-<metadata id="m3-figure">{"name": "e1-09-opening", "source": "figs/E1/e1-09-opening.py", "function": "opening", "labels": ["fig:mmt-opening"], "sha256": "18e9d88c58c771231f26bb4ad36551df05969fc4a130d9f05b04bbb32d89e9f9", "alt": "(a) A top view of a drinking straw balanced on a pin, with a grape on each end. A short stack of magnets is held beside the right grape, and an arrow shows that the grape moves away from the magnets. A dashed copy of the straw shows it turned by a small angle. (b) A side view of the same stack of magnets holding an iron nail that hangs below it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-opening", "source": "figs/E1/e1-09-opening.py", "function": "opening", "labels": ["fig:mmt-opening"], "sha256": "18e9d88c58c771231f26bb4ad36551df05969fc4a130d9f05b04bbb32d89e9f9", "sidecar": "19f396adfa5c780d01c4d026118d83279bd8ab9d9d0ffa22d0d8b3e06cde0a41", "alt": "(a) A top view of a drinking straw balanced on a pin, with a grape on each end. A short stack of magnets is held beside the right grape, and an arrow shows that the grape moves away from the magnets. A dashed copy of the straw shows it turned by a small angle. (b) A side view of the same stack of magnets holding an iron nail that hangs below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

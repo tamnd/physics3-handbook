@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.92pt" height="117.55pt" viewBox="0 0 229.92 117.55">
 <!-- figure m1-02-displacement-sum from figs/M1/m1-02-displacement-sum.py, function displacement_sum; fig:displacement-sum -->
-<metadata id="m3-figure">{"name": "m1-02-displacement-sum", "source": "figs/M1/m1-02-displacement-sum.py", "function": "displacement_sum", "labels": ["fig:displacement-sum"], "sha256": "8d213357c46f90ea128a0445055e42bc7bc21bc32c0f1949ac2737501f8e26d0", "alt": "Three arrows in space go head to tail: 30 m along x (east), 40 m along y (north), 12 m up along z. One longer arrow goes from the start to the end of the third arrow: the displacement of the whole trip."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-displacement-sum", "source": "figs/M1/m1-02-displacement-sum.py", "function": "displacement_sum", "labels": ["fig:displacement-sum"], "sha256": "8d213357c46f90ea128a0445055e42bc7bc21bc32c0f1949ac2737501f8e26d0", "sidecar": "e14a2cc051a205acfaadfc112593686a18e6ce7f89aedc5a9f8e8920727601eb", "alt": "Three arrows in space go head to tail: 30 m along x (east), 40 m along y (north), 12 m up along z. One longer arrow goes from the start to the end of the third arrow: the displacement of the whole trip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

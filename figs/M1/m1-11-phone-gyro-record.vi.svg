@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.49pt" height="142.81pt" viewBox="0 0 302.49 142.81">
 <!-- figure m1-11-phone-gyro-record from figs/M1/m1-11-phone-gyro-record.py, function record; fig:phone-gyro-record -->
-<metadata id="m3-figure">{"name": "m1-11-phone-gyro-record", "source": "figs/M1/m1-11-phone-gyro-record.py", "function": "record", "labels": ["fig:phone-gyro-record"], "sha256": "7ca645ba68d466b2b20c8cfcc06773bdc493af304dba1179cd85605e985ef117", "alt": "A simulated record, not a measurement. A graph of the rate of turn of the phone, in radians per second, against the time in seconds, from 0 to 40. After the release at 4 seconds it swings between plus and minus 0.35. Dots mark every second zero. A double arrow from the first marked zero to the last spans 20 periods, 31.18 seconds, so T is 1.559 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-phone-gyro-record", "source": "figs/M1/m1-11-phone-gyro-record.py", "function": "record", "labels": ["fig:phone-gyro-record"], "sha256": "7ca645ba68d466b2b20c8cfcc06773bdc493af304dba1179cd85605e985ef117", "sidecar": "f6fd7d32d120e5847ec462a0d0a34354d489d5be9de6788b90a94bd761a7fb32", "alt": "A simulated record, not a measurement. A graph of the rate of turn of the phone, in radians per second, against the time in seconds, from 0 to 40. After the release at 4 seconds it swings between plus and minus 0.35. Dots mark every second zero. A double arrow from the first marked zero to the last spans 20 periods, 31.18 seconds, so T is 1.559 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="50.11pt" viewBox="0 0 302.36 50.11">
 <!-- figure m1-05-tsiolkovsky-1903 from figs/M1/m1-05-tsiolkovsky-1903.py, function sketch; fig:tsiolkovsky-1903 -->
-<metadata id="m3-figure">{"name": "m1-05-tsiolkovsky-1903", "source": "figs/M1/m1-05-tsiolkovsky-1903.py", "function": "sketch", "labels": ["fig:tsiolkovsky-1903"], "sha256": "14284a5c6298ce95d4cde7e7b334ccd96533c48e99a2e3066c821e83db517f8d", "alt": "A sketch of a rocket lying on its side, nose to the right. Two tanks, of liquid hydrogen and of liquid oxygen, feed a small chamber at the back, and the hot gas leaves to the left through a long tube that widens toward its open end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-tsiolkovsky-1903", "source": "figs/M1/m1-05-tsiolkovsky-1903.py", "function": "sketch", "labels": ["fig:tsiolkovsky-1903"], "sha256": "14284a5c6298ce95d4cde7e7b334ccd96533c48e99a2e3066c821e83db517f8d", "sidecar": "b835be1ca4c3df57b2eda48bb76f4bbf1cc1467e76900857385c6bd0ff88266a", "alt": "A sketch of a rocket lying on its side, nose to the right. Two tanks, of liquid hydrogen and of liquid oxygen, feed a small chamber at the back, and the hot gas leaves to the left through a long tube that widens toward its open end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.12pt" height="240.87pt" viewBox="0 0 357.12 240.87">
 <!-- figure a1-01-opening from figs/A1/a1-01-opening.py, function opening; fig:sky-opening -->
-<metadata id="m3-figure">{"name": "a1-01-opening", "source": "figs/A1/a1-01-opening.py", "function": "opening", "labels": ["fig:sky-opening"], "sha256": "cb3fb00bfa44b5ebc97f67c15c247a0ecf53ed4eef57ad36a6478da0eab88609", "alt": "Star trails in the sky to the north of Hanoi from 20:00 to 23:00 on 1 January 2027. Each bright star draws an arc of a circle, 45 degrees, an eighth of a turn, in three hours. All the arcs are centred on one point, the north celestial pole, 21 degrees above the curved horizon at the bottom. Polaris, near the centre, draws a tiny arc of under half a degree. At 23:00 Schedar in Cassiopeia is on the left and Dubhe in the Big Dipper on the right, both a little above the pole."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-opening", "source": "figs/A1/a1-01-opening.py", "function": "opening", "labels": ["fig:sky-opening"], "sha256": "1fca0c03b75e5f48a79a8770634d371e0aa3eb463f135c7f8cf583c2f0b10868", "alt": "Star trails in the sky to the north of Hanoi from 20:00 to 23:00 on 1 January 2027. Each bright star draws an arc of a circle, 45 degrees, an eighth of a turn, in three hours. All the arcs are centred on one point, the north celestial pole, 21 degrees above the curved horizon at the bottom. Polaris, near the centre, draws a tiny arc of under half a degree. At 23:00 Schedar in Cassiopeia is on the left and Dubhe in the Big Dipper on the right, both a little above the pole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

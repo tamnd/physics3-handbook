@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.49pt" height="91.05pt" viewBox="0 0 377.49 91.05">
 <!-- figure m2-03-motion from figs/M2/m2-03-motion.py, function motion; fig:rsn-motion -->
-<metadata id="m3-figure">{"name": "m2-03-motion", "source": "figs/M2/m2-03-motion.py", "function": "motion", "labels": ["fig:rsn-motion"], "sha256": "3db28dd1008ee725d6a9d4163b0c8ae27e3dc1db8b478f34163efa240ed272ff", "alt": "Three graphs over two periods of the drive. Each shows the drive as a dashed cosine and the motion as a solid cosine, both scaled to the same height. At half the natural frequency the two curves almost coincide, the motion 7.6 degrees behind. At the natural frequency the motion is a quarter period behind, 90 degrees. At twice the natural frequency the motion is almost opposite to the drive, 172 degrees behind."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-motion", "source": "figs/M2/m2-03-motion.py", "function": "motion", "labels": ["fig:rsn-motion"], "sha256": "3db28dd1008ee725d6a9d4163b0c8ae27e3dc1db8b478f34163efa240ed272ff", "sidecar": "4fbcd4edb9a678821d1d2a9314197d5b0cb9e9df7ff0957a4321a2efaa356e09", "alt": "Three graphs over two periods of the drive. Each shows the drive as a dashed cosine and the motion as a solid cosine, both scaled to the same height. At half the natural frequency the two curves almost coincide, the motion 7.6 degrees behind. At the natural frequency the motion is a quarter period behind, 90 degrees. At twice the natural frequency the motion is almost opposite to the drive, 172 degrees behind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.8pt" height="177.74pt" viewBox="0 0 342.8 177.74">
 <!-- figure m2-08-pluck-partial from figs/M2/m2-08-pluck-partial.py, function pluck_partial; fig:stw-pluck-partial -->
-<metadata id="m3-figure">{"name": "m2-08-pluck-partial", "source": "figs/M2/m2-08-pluck-partial.py", "function": "pluck_partial", "labels": ["fig:stw-pluck-partial"], "sha256": "4fd4b7293d769ab0a3e573093a91c3cd753954aff2551fa382cb8be830706cb9", "alt": "Four small graphs of a string plucked at one fifth of its length. In each, the pluck is a dashed triangle with its corner near the left end, and a solid curve is the sum of the first modes. With one mode the curve is a single arch with its top at the middle. With three it leans toward the corner. With nine it follows the triangle closely, and with 27 the corner is almost sharp."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-pluck-partial", "source": "figs/M2/m2-08-pluck-partial.py", "function": "pluck_partial", "labels": ["fig:stw-pluck-partial"], "sha256": "4fd4b7293d769ab0a3e573093a91c3cd753954aff2551fa382cb8be830706cb9", "sidecar": "f318d37e326e25ff0a84c06f77edc909251b08dfed61f9b7f5cbeb35b5f2ee65", "alt": "Four small graphs of a string plucked at one fifth of its length. In each, the pluck is a dashed triangle with its corner near the left end, and a solid curve is the sum of the first modes. With one mode the curve is a single arch with its top at the middle. With three it leans toward the corner. With nine it follows the triangle closely, and with 27 the corner is almost sharp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

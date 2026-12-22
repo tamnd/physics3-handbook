@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-02-lab-results.py in Vietnamese.
+'Hà Giang': 'Hà Giang'
+'Hanoi': 'Hà Nội'
+'Hải Phòng': 'Hải Phòng'
+'Vinh': 'Vinh'
+'Huế': 'Huế'
+'Đà Nẵng': 'Đà Nẵng'
+'Nha Trang': 'Nha Trang'
+'Đà Lạt': 'Đà Lạt'
+'Ho Chi Minh City': 'Thành phố Hồ Chí Minh'
+'Cần Thơ': 'Cần Thơ'
+'A chart of simulated results, not measurements: the circumference of the Earth found by ten readers in ten cities of Vietnam on 15 October 2027, one row for each city from Hà Giang in the north to Cần Thơ in the south. Each result is a dot with a horizontal error bar; the results lie between about 39 460 and 40 070 kilometres, and the bars grow from about 190 kilometres in Hà Giang to about 330 kilometres in Cần Thơ. A solid vertical line marks the circumference through the poles, 40 008 kilometres, and a dashed one 39 815 kilometres, the mean of what the method gives without error, which is 39 810 to 39 822 kilometres for these cities because the Earth is flattened.': 'Biểu đồ các kết quả mô phỏng, không phải số đo: chu vi của Trái Đất do mười người đọc ở mười thành phố của Việt Nam tìm được ngày 15 tháng 10 năm 2027, mỗi thành phố một hàng, từ Hà Giang ở phía bắc đến Cần Thơ ở phía nam. Mỗi kết quả là một chấm với một thanh sai số nằm ngang; các kết quả nằm trong khoảng từ khoảng 39 460 đến 40 070 kilômét, và các thanh dài dần từ khoảng 190 kilômét ở Hà Giang đến khoảng 330 kilômét ở Cần Thơ. Một đường thẳng đứng nét liền đánh dấu chu vi qua hai cực, 40 008 kilômét, và một đường nét đứt đánh dấu 39 815 kilômét, giá trị trung bình mà phương pháp cho khi không có sai số; với các thành phố này phương pháp cho từ 39 810 đến 39 822 kilômét, vì Trái Đất bị dẹt.'

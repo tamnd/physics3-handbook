@@ -1,7 +1,7 @@
 ---
 title: Điện thế của điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/04-potential/04-pot-continuous.md
-source_hash: "64923665"
+source_hash: "dd451011"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,10 @@ $$ V = k\int \frac{\mathrm{d}q}{r} . $$ {#eq:pot-continuous}
 ::: derivation der:pot-ring (Điện thế trên trục của một vòng)
 Một [vòng]{.idx key="điện thế!của một vòng"} mảnh bán kính $R$ mang điện tích $Q$. Lấy điểm P trên trục của vòng, cách tâm một khoảng $z$, như trên @fig:efl-ring-axis. Mọi phần $\mathrm{d}q$ của vòng cách P cùng một khoảng $r = \sqrt{z^2 + R^2}$, nên $r$ được đưa ra ngoài tích phân:
 $$ V = \frac{k}{\sqrt{z^2 + R^2}}\int \mathrm{d}q = \frac{kQ}{\sqrt{z^2 + R^2}} . $$ {#eq:pot-ring}
+:::
+
+::: lean der:pot-ring
+Lean kiểm tra phép suy ra này với $R \ne 0$, với điện tích $Q/(2\pi)$ trên một đơn vị góc. Với tích phân của Mathlib trên vòng, nó chỉ ra @eq:pot-ring. Lean cũng kiểm tra @der:pot-disc với $z > 0$: tích phân của $2\pi k\sigma s/\sqrt{z^2 + s^2}$ từ $0$ tới $R$ bằng $2\pi k\sigma(\sqrt{z^2 + R^2} - z)$. Với $2\pi k = 1/(2\varepsilon_0)$, mà Lean kiểm tra trong @der:efl-disc, đây là @eq:pot-disc.
 :::
 
 Tại tâm $V = kQ/R$, và ở xa $V \approx kQ/z$, điện thế của một điện tích điểm. Độ dốc cho điện trường dọc theo trục:

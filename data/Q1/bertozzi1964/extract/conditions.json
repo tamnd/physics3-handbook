@@ -1,0 +1,15 @@
+{
+  "source": "Bertozzi 1964, Am. J. Phys. 32, 551-555, doi:10.1119/1.1970770",
+  "particles": "electrons from an accelerator at MIT, in short pulses",
+  "flight_path_m": 8.4,
+  "time": "from the signal of a pickup at the start of the path to the signal of the aluminium disc at its end, read on an oscilloscope",
+  "kinetic_energy": "the energy that the accelerator gave the electrons; the paper checks it with a calorimeter",
+  "relative_uncertainty_note": "about 10 per cent, as secondary sources quote it; no error bar for each time",
+  "columns": {
+    "K_MeV": "kinetic energy in MeV",
+    "t_1e-8_s": "time of flight in units of 1e-8 s",
+    "v_1e8_m_s": "speed L/t in units of 1e8 m/s",
+    "beta": "v/c"
+  },
+  "rows": 5
+}

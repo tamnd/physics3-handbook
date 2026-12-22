@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.3pt" height="161.34pt" viewBox="0 0 158.3 161.34">
 <!-- figure e1-10-exr-wire-loop from figs/E1/e1-10-exr-wire-loop.py, function exr_wire_loop; fig:far-exr-wire-loop -->
-<metadata id="m3-figure">{"name": "e1-10-exr-wire-loop", "source": "figs/E1/e1-10-exr-wire-loop.py", "function": "exr_wire_loop", "labels": ["fig:far-exr-wire-loop"], "sha256": "d84bfba19f2c7f5f3a3f1751f68136fed21a5226f24517134ce2ab29fdb443d9", "alt": "A view from above of a table. A long straight wire runs up the page, with an arrow I that points up and the word grows. A square loop of wire lies on the table to the right of it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-exr-wire-loop", "source": "figs/E1/e1-10-exr-wire-loop.py", "function": "exr_wire_loop", "labels": ["fig:far-exr-wire-loop"], "sha256": "d84bfba19f2c7f5f3a3f1751f68136fed21a5226f24517134ce2ab29fdb443d9", "sidecar": "e41b83a733af2df52487e08936e6c6166314321ce38488496bae8b44e505edf5", "alt": "A view from above of a table. A long straight wire runs up the page, with an arrow I that points up and the word grows. A square loop of wire lies on the table to the right of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.04pt" height="160.35pt" viewBox="0 0 277.04 160.35">
 <!-- figure m1-06-spring-u from figs/M1/m1-06-spring-u.py, function spring_u; fig:spring-u -->
-<metadata id="m3-figure">{"name": "m1-06-spring-u", "source": "figs/M1/m1-06-spring-u.py", "function": "spring_u", "labels": ["fig:spring-u"], "sha256": "9e11071e091af1152225ffac9522f13eb705c934bc890edc8f48649cec22f818", "alt": "A parabola U equals one half k x squared, with its bottom at x equal to 0. Below the axis, force arrows at three points: a long arrow to the left at a large positive x, a short arrow to the right at a small negative x, and a long arrow to the right at a large negative x. Each points toward x equal to 0."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-spring-u", "source": "figs/M1/m1-06-spring-u.py", "function": "spring_u", "labels": ["fig:spring-u"], "sha256": "d99bb9e427171ec318c5e929fe9672b977badd4f4e108887b80afc38830b23b9", "alt": "A parabola U equals one half k x squared, with its bottom at x equal to 0. Below the axis, force arrows at three points: a long arrow to the left at a large positive x, a short arrow to the right at a small negative x, and a long arrow to the right at a large negative x. Each points toward x equal to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-09-shell.py in Vietnamese.
+'$48.0$': '$48{,}0$'
+'flat wall': 'tường phẳng'
+'A graph of temperature against the radius from 10 to 15 cm. A dashed straight line goes from 90 degrees Celsius at 10 cm to 20 degrees at 15 cm: a flat wall. The curve for the shell joins the same two ends but sags below the line: it falls fast near 10 cm and slowly near 15 cm. At the middle, 12.5 cm, a dotted line marks 48 degrees on the curve and 55 degrees on the line.': 'Đồ thị nhiệt độ theo bán kính từ 10 tới 15 cm. Một đường thẳng nét đứt đi từ 90 độ C ở 10 cm tới 20 độ ở 15 cm: một bức tường phẳng. Đường cong cho lớp vỏ nối cùng hai đầu đó nhưng võng xuống dưới đường thẳng: nó giảm nhanh gần 10 cm và chậm gần 15 cm. Ở giữa, 12,5 cm, một đường chấm đánh dấu 48 độ trên đường cong và 55 độ trên đường thẳng.'

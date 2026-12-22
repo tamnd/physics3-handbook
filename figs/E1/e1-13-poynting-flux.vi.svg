@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="97.87pt" viewBox="0 0 320.84 97.87">
 <!-- figure e1-13-poynting-flux from figs/E1/e1-13-poynting-flux.py, function poynting_flux; fig:emw-poynting-flux -->
-<metadata id="m3-figure">{"name": "e1-13-poynting-flux", "source": "figs/E1/e1-13-poynting-flux.py", "function": "poynting_flux", "labels": ["fig:emw-poynting-flux"], "sha256": "270a6c371761b435464588f327546fd913083dd55658be682bbc7a69bb9acc2e", "alt": "A long horizontal strip with bands of shading that are dark every half wavelength, for the energy per volume of a wave moving to the right. A vertical plate marked A stands across the strip near the right. Just to the left of it, a box of length c d t is outlined. An arrow S points to the right through A."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-poynting-flux", "source": "figs/E1/e1-13-poynting-flux.py", "function": "poynting_flux", "labels": ["fig:emw-poynting-flux"], "sha256": "270a6c371761b435464588f327546fd913083dd55658be682bbc7a69bb9acc2e", "sidecar": "7df2a5f36539fec94a2eaab752bf238bcf0c1e595dc058902cda1cd84422057b", "alt": "A long horizontal strip with bands of shading that are dark every half wavelength, for the energy per volume of a wave moving to the right. A vertical plate marked A stands across the strip near the right. Just to the left of it, a box of length c d t is outlined. An arrow S points to the right through A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

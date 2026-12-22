@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-08-theorem-limits.py in Vietnamese.
+'(a)~a shell': '(a)~một lớp vỏ cầu'
+'(b)~the field $\hat{\mathbf{r}}/r^2$': '(b)~trường $\hat{\mathbf{r}}/r^2$'
+'boundary = outer sphere + inner sphere': 'biên = mặt cầu ngoài + mặt cầu trong'
+'flux $4\pi$': 'thông lượng $4\pi$'
+'not defined here': 'không xác định tại đây'
+'(a) A grey ring, the cut through a thick shell between two spheres. On the outer circle, arrows point away from the centre; on the inner circle, accent arrows point in toward the centre, into the hole. A note says: boundary = outer sphere + inner sphere. (b) Grey arrows on a grid point away from the origin, long near it and short far from it. Two accent circles about the origin, of radius 0.5 and 1, each carry the note flux 4 pi. The origin is a small open circle; a thin line leads from it down to the note: not defined here.': '(a) Một vành xám, là lát cắt qua một lớp vỏ dày giữa hai mặt cầu. Trên đường tròn ngoài, các mũi tên hướng ra xa tâm; trên đường tròn trong, các mũi tên màu nhấn hướng vào tâm, vào trong lỗ rỗng. Một ghi chú viết: biên = mặt cầu ngoài + mặt cầu trong. (b) Các mũi tên xám trên một lưới hướng ra xa gốc tọa độ, dài ở gần gốc và ngắn ở xa. Hai đường tròn màu nhấn quanh gốc, bán kính 0,5 và 1, mỗi đường mang ghi chú thông lượng 4 pi. Gốc tọa độ là một vòng tròn nhỏ rỗng; một đường mảnh nối từ đó xuống ghi chú: không xác định tại đây.'

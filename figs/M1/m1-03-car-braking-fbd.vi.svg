@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.42pt" height="155.45pt" viewBox="0 0 363.42 155.45">
 <!-- figure m1-03-car-braking-fbd from figs/M1/m1-03-second-law.py, function car_braking; fig:car-braking-fbd -->
-<metadata id="m3-figure">{"name": "m1-03-car-braking-fbd", "source": "figs/M1/m1-03-second-law.py", "function": "car_braking", "labels": ["fig:car-braking-fbd"], "sha256": "02d6ca62a6a137b73f3c63a32f64c51926547bd5e8c66f3af50fb987ebd6c98f", "alt": "A car that brakes moves to the right with its acceleration to the left; its free-body diagram has the weight, the normal force and the friction of the road."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-car-braking-fbd", "source": "figs/M1/m1-03-second-law.py", "function": "car_braking", "labels": ["fig:car-braking-fbd"], "sha256": "02d6ca62a6a137b73f3c63a32f64c51926547bd5e8c66f3af50fb987ebd6c98f", "sidecar": "8514426348ddf00bdafe0707f54686744b747745ab350026a2b75480aaf0f09b", "alt": "A car that brakes moves to the right with its acceleration to the left; its free-body diagram has the weight, the normal force and the friction of the road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

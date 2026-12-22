@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.84pt" height="143.33pt" viewBox="0 0 377.84 143.33">
 <!-- figure m2-01-predict from figs/M2/m2-01-predict.py, function predict; fig:sho-predict -->
-<metadata id="m3-figure">{"name": "m2-01-predict", "source": "figs/M2/m2-01-predict.py", "function": "predict", "labels": ["fig:sho-predict"], "sha256": "18b1bc359daa99b62da33f3e9a5c8bd031bedfb4de1f9adcd299a6dc2c833301", "alt": "(a) Two identical springs hang side by side from a shelf, each with a phone at its lower end. A dashed line marks the position of rest. The left phone is pulled down 2 centimetres below it and the right phone 4 centimetres. A question mark stands between them. (b) Two identical pendulums hang from a beam. The left one is pulled aside to 10 degrees from the vertical and the right one to 60 degrees. A question mark stands between them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-predict", "source": "figs/M2/m2-01-predict.py", "function": "predict", "labels": ["fig:sho-predict"], "sha256": "18b1bc359daa99b62da33f3e9a5c8bd031bedfb4de1f9adcd299a6dc2c833301", "sidecar": "f33cfdbcd4d294fc27656880c4aa0648b26ec6fcad8eed8cadba467958aa197c", "alt": "(a) Two identical springs hang side by side from a shelf, each with a phone at its lower end. A dashed line marks the position of rest. The left phone is pulled down 2 centimetres below it and the right phone 4 centimetres. A question mark stands between them. (b) Two identical pendulums hang from a beam. The left one is pulled aside to 10 degrees from the vertical and the right one to 60 degrees. A question mark stands between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

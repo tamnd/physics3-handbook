@@ -1,7 +1,7 @@
 ---
 title: Chu kì của con lắc
 source: content/F3-mathematical-methods-for-physics-i/02-series/05-ser-pendulum.md
-source_hash: "0651cb32"
+source_hash: "4c877300"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,10 @@ $$ a_{n+1} = \frac{a_n + b_n}{2} , \qquad b_{n+1} = \sqrt{a_n b_n} . $$ {#eq:ser
 Hai dãy gặp nhau ở một giới hạn chung, trung bình cộng-nhân $\mathrm{AGM}(1, \cos(\theta_0/2))$, và
 $$ \frac{T}{T_0} = \frac{1}{\mathrm{AGM}(1, \cos(\theta_0/2))} . $$ {#eq:ser-period-agm}
 Tại $90^\circ$, $b_0 = 0{,}707107$. Bước đầu tiên cho $0{,}853553$ và $0{,}840896$, bước thứ hai cho $0{,}847225$ và $0{,}847201$, và bước thứ ba cho $0{,}8472131$ cho cả hai, đến mười chữ số. Vậy $T/T_0 = 1/0{,}8472131 = 1{,}180341$. Số chữ số đúng tăng gấp đôi sau mỗi bước. Ba bước cho mười chữ số tại $90^\circ$, và năm bước là đủ tại $170^\circ$. @exr:ser-go-period lập trình phương pháp này và kiểm tra nó với chuỗi.
+
+::: simulation sim:ser-taylor (Chuỗi và chu kì bằng một chương trình) {sim=taylor}
+Chương trình cộng các chuỗi của $\sin x$, $\cos x$, $e^x$, $(1 + x)^n$ và $\ln(1 + x)$ từng số hạng một, và kiểm tra rằng mỗi sai số nằm dưới cận của @eq:ser-remainder-bound. Các tổng riêng của @sec:ser-taylor và @sec:ser-error đến từ nó. Với con lắc, nó tìm $T/T_0$ theo bốn cách: bằng AGM, bằng quy tắc điểm giữa với 8 điểm trên @eq:ser-period-integral, bằng một lời giải từng bước của phương trình chuyển động với 1000 bước trong mỗi chu kì $T_0$, và bằng chuỗi. Ba cách đầu khớp nhau đến 10 chữ số tại mỗi biên độ từ $5^\circ$ đến $90^\circ$; tại $90^\circ$ chúng cho $1{,}180341$. Chương trình cũng tìm các giới hạn của bảng: $7{,}2^\circ$ và $22{,}8^\circ$ cho $T = T_0$, $42^\circ$ và $74^\circ$ với hiệu chỉnh đầu tiên, và $73^\circ$ và $106^\circ$ với hiệu chỉnh thứ hai. Trên trang web, @fig:ser-swing-apart chạy cùng chương trình này.
+:::
 
 ## Lời đáp cho dự đoán
 

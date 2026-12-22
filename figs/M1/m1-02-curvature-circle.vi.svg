@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="155.1pt" viewBox="0 0 302.5 155.1">
 <!-- figure m1-02-curvature-circle from figs/M1/m1-02-curvature-circle.py, function curvature; fig:curvature-circle -->
-<metadata id="m3-figure">{"name": "m1-02-curvature-circle", "source": "figs/M1/m1-02-curvature-circle.py", "function": "curvature", "labels": ["fig:curvature-circle"], "sha256": "ab4507e1e4efb4027130fdcfdc80f3064e96aeaa3e62ca639435ebb4fa368d70", "alt": "A parabola opens upward. At its lowest point a small circle of radius rho_1 fits the curve. Further up the right branch, where the curve bends less, a much larger circle of radius rho_2 fits it. The radii go from the points of contact to the centres, on the inner side of the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-curvature-circle", "source": "figs/M1/m1-02-curvature-circle.py", "function": "curvature", "labels": ["fig:curvature-circle"], "sha256": "ab4507e1e4efb4027130fdcfdc80f3064e96aeaa3e62ca639435ebb4fa368d70", "sidecar": "e42adff40386a5d28ff3acf4b68564a66f34a80fb56a3a59af566a2c798b1d30", "alt": "A parabola opens upward. At its lowest point a small circle of radius rho_1 fits the curve. Further up the right branch, where the curve bends less, a much larger circle of radius rho_2 fits it. The radii go from the points of contact to the centres, on the inner side of the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

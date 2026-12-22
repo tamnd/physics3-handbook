@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.17pt" height="172.86pt" viewBox="0 0 269.17 172.86">
 <!-- figure m1-10-predict-ladder-climber from figs/M1/m1-10-predict-ladder-climber.py, function predict; fig:predict-ladder-climber -->
-<metadata id="m3-figure">{"name": "m1-10-predict-ladder-climber", "source": "figs/M1/m1-10-predict-ladder-climber.py", "function": "predict", "labels": ["fig:predict-ladder-climber"], "sha256": "1fa8357912e840235ca23ff2350e0414fc70063ef669dcac6a42a4ad78db78fc", "alt": "Two drawings of the same ladder, which leans at the same angle on a floor against a wall on the right. The wall is marked smooth and the floor rough. On the left a person stands on the bottom rung. On the right the same person stands near the top of the ladder. Between the drawings is a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-predict-ladder-climber", "source": "figs/M1/m1-10-predict-ladder-climber.py", "function": "predict", "labels": ["fig:predict-ladder-climber"], "sha256": "1fa8357912e840235ca23ff2350e0414fc70063ef669dcac6a42a4ad78db78fc", "sidecar": "36b21bfd9d27dcb0b6b47926f08b47343e0689afd69d2ad1c3c3691d675a900b", "alt": "Two drawings of the same ladder, which leans at the same angle on a floor against a wall on the right. The wall is marked smooth and the floor rough. On the left a person stands on the bottom rung. On the right the same person stands near the top of the ladder. Between the drawings is a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

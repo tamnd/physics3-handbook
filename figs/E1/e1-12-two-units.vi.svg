@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="121.38pt" viewBox="0 0 378.1 121.38">
 <!-- figure e1-12-two-units from figs/E1/e1-12-two-units.py, function two_units; fig:mxw-two-units -->
-<metadata id="m3-figure">{"name": "e1-12-two-units", "source": "figs/E1/e1-12-two-units.py", "function": "two_units", "labels": ["fig:mxw-two-units"], "sha256": "5324c92af29a86405431c300ea2c46f900855edf28fd0f5ff153485eb0fc185d", "alt": "Two panels. (a) Two small balls with equal charges, a distance r apart, push each other away; the force F is q s squared over r squared. (b) Two long parallel wires a distance d apart carry equal currents I m in the same direction and pull on each other; the force per length is 2 I m squared over d. A note says that the charge carried in the time t is q m equal to I m times t."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-two-units", "source": "figs/E1/e1-12-two-units.py", "function": "two_units", "labels": ["fig:mxw-two-units"], "sha256": "5324c92af29a86405431c300ea2c46f900855edf28fd0f5ff153485eb0fc185d", "sidecar": "47486f46d11ec8d39eafd4669905465d6806c56ba3ad0034199934e7ee9fb497", "alt": "Two panels. (a) Two small balls with equal charges, a distance r apart, push each other away; the force F is q s squared over r squared. (b) Two long parallel wires a distance d apart carry equal currents I m in the same direction and pull on each other; the force per length is 2 I m squared over d. A note says that the charge carried in the time t is q m equal to I m times t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

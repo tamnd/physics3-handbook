@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.5pt" height="174.45pt" viewBox="0 0 284.5 174.45">
 <!-- figure m1-12-ueff-family from figs/M1/m1-12-ueff-family.py, function ueff_family; fig:ueff-family -->
-<metadata id="m3-figure">{"name": "m1-12-ueff-family", "source": "figs/M1/m1-12-ueff-family.py", "function": "ueff_family", "labels": ["fig:ueff-family"], "sha256": "292726961335d791e95a3503e30393cc533592cf7a7ad06f7371d07b3cacaa60", "alt": "A graph of the effective potential against r for four values of L. For L = 0 the curve falls without limit toward r = 0. For the other three it has a minimum and then rises steeply near r = 0; the larger L, the farther out and the higher the minimum."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-ueff-family", "source": "figs/M1/m1-12-ueff-family.py", "function": "ueff_family", "labels": ["fig:ueff-family"], "sha256": "292726961335d791e95a3503e30393cc533592cf7a7ad06f7371d07b3cacaa60", "sidecar": "5c1403000619a8a340458e24235b44988a470bee47e16e7d40eabe8b57e799ea", "alt": "A graph of the effective potential against r for four values of L. For L = 0 the curve falls without limit toward r = 0. For the other three it has a minimum and then rises steeply near r = 0; the larger L, the farther out and the higher the minimum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

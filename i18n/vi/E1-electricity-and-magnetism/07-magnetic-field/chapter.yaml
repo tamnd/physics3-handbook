@@ -1,11 +1,11 @@
 title: Từ trường
 budget: 62
 concepts: [magnetic-field, lorentz-force, tesla, cyclotron-frequency, velocity-selector, magnetic-dipole-moment, commutator, galvanometer, hall-effect, hall-sensor, magnetic-inclination]
-figures: [e1-07-opening, e1-07-predict, e1-07-bar-magnet, e1-07-right-hand, e1-07-force-signs, e1-07-field-ladder, e1-07-circle, e1-07-radius-speed, e1-07-helix, e1-07-dipole-trap, e1-07-velocity-selector, e1-07-crossed-fields, e1-07-crossed-starts, e1-07-mass-spectrometer, e1-07-cyclotron, e1-07-jumping-wire, e1-07-wire-element, e1-07-balance, e1-07-curved-wire, e1-07-loop-uniform, e1-07-loudspeaker, e1-07-torque-loop, e1-07-dipole-energy, e1-07-motor, e1-07-galvanometer, e1-07-orbit-moment, e1-07-hall, e1-07-phone-axes, e1-07-lab-circle, e1-07-igrf-dip, e1-07-hall-sensor, e1-07-mis-work, e1-07-earth-poles, e1-07-exr-directions, e1-07-exr-rails, e1-07-exr-any-loop]
+figures: [e1-07-opening, e1-07-predict, e1-07-bar-magnet, e1-07-force-angle, e1-07-right-hand, e1-07-force-signs, e1-07-field-ladder, e1-07-circle, e1-07-radius-speed, e1-07-helix, e1-07-dipole-trap, e1-07-velocity-selector, e1-07-crossed-fields, e1-07-crossed-starts, e1-07-mass-spectrometer, e1-07-cyclotron, e1-07-jumping-wire, e1-07-wire-element, e1-07-balance, e1-07-curved-wire, e1-07-loop-uniform, e1-07-loudspeaker, e1-07-torque-loop, e1-07-dipole-energy, e1-07-motor, e1-07-galvanometer, e1-07-orbit-moment, e1-07-hall, e1-07-hall-strip, e1-07-hall-carriers, e1-07-phone-axes, e1-07-phone-offset, e1-07-lab-circle, e1-07-phone-flip, e1-07-igrf-dip, e1-07-hall-sensor, e1-07-mis-work, e1-07-earth-poles, e1-07-exr-directions, e1-07-exr-rails, e1-07-exr-any-loop]
 sims: [cyclotron]
 data: [igrf-site]
 sources: [purcell2013, griffiths2017, feynman1964, oersted1820, thomson1897, lawrence1932, hall1879, ashcroft1976, beggan2026, staacks2018]
 source: content/E1-electricity-and-magnetism/07-magnetic-field/chapter.yaml
-source_hash: "dcc08e53"
+source_hash: "0f34c0b6"
 translator: agent
 reviewed_by: ""

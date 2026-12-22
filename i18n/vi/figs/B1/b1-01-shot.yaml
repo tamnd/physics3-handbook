@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-01-shot.py in Vietnamese.
+'athlete': 'vận động viên'
+'(a)~release speed': '(a)~tốc độ ném'
+'(b)~distance': '(b)~tầm xa'
+? 'Two graphs against the release angle in degrees, from 0 to 70. The left graph shows the release speed of a shot-putter in metres per second, falling along a gentle curve from about 14.6 at 0 degrees to about 10 at 60 degrees and about 9 at 70 degrees. The right graph shows the distance of the throw in metres, from 4 to 20. A solid curve for the athlete peaks at about 16.5 metres near 31 degrees. A dashed curve for a fixed speed of 13 metres per second peaks higher, at about 19.2 metres, near 42 degrees. A dot marks each peak.'
+: 'Hai đồ thị theo góc ném tính bằng độ, từ 0 tới 70. Đồ thị bên trái cho thấy tốc độ ném của một vận động viên đẩy tạ tính bằng mét trên giây, giảm dọc theo một đường cong thoải từ khoảng 14,6 ở 0 độ tới khoảng 10 ở 60 độ và khoảng 9 ở 70 độ. Đồ thị bên phải cho thấy tầm xa của cú ném tính bằng mét, từ 4 tới 20. Một đường liền nét cho vận động viên đạt đỉnh khoảng 16,5 mét gần 31 độ. Một đường nét đứt cho một tốc độ cố định 13 mét trên giây đạt đỉnh cao hơn, khoảng 19,2 mét, gần 42 độ. Một chấm đánh dấu mỗi đỉnh.'

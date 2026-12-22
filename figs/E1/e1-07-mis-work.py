@@ -29,13 +29,13 @@ ALT = ("A vertical strip, a wire with the current up, among dots that show a fie
 @figure("e1-07-mis-work", size=(WIDE * 0.6, 2.6), alt=ALT)
 def mis_work(c):
     dots(c, -1.6, 2.6, -1.2, 1.6, step=0.5, color=tint("accent", 0.5), skip=lambda x, y: -0.5 < x < 1.5)
-    c.polygon([(-0.22, -1.3), (0.22, -1.3), (0.22, 1.7), (-0.22, 1.7)], fill=tint("ink", 0.88), color="ink",
+    c.polygon([(-0.27, -1.3), (0.27, -1.3), (0.27, 1.7), (-0.27, 1.7)], fill=tint("ink", 0.88), color="ink",
               width=style.VECTOR)
     c.arrow((0, -1.15), (0, -0.55), color="ink", width=style.VECTOR, label="I", pos="right")
     c.arrow((0.35, 1.45), (0.35 + U, 1.45), color="ink", width=style.VECTOR, label=r"\mathbf{u}", pos="right")
     p = np.array([0.0, 0.0])
     ph.charge(c, p, 1, r=0.12)
-    c.arrow(p, p + (0, VD), color="ink", width=style.VECTOR, label=r"\mathbf{v}_\mathrm{d}", pos="left")
+    c.arrow(p, p + (0, VD), color="ink", width=style.VECTOR, label=r"\mathbf{v}_\mathrm{d}", pos="above")
     c.arrow(p, p + v, color="ink", width=1.2, label=r"\mathbf{v}", pos="above right")
     c.segment(p + (0, VD), p + v, color="muted", width=style.CONSTR, dash="dashed")
     ph.force(c, p, F, r"\mathbf{F}", pos="right")

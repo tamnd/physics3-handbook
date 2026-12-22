@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.11pt" height="200.49pt" viewBox="0 0 374.11 200.49">
 <!-- figure m2-09-lab-formants from figs/M2/m2-09-lab-formants.py, function lab_formants; fig:fou-lab-formants -->
-<metadata id="m3-figure">{"name": "m2-09-lab-formants", "source": "figs/M2/m2-09-lab-formants.py", "function": "lab_formants", "labels": ["fig:fou-lab-formants"], "sha256": "543ca095873acbcb88975bd8f8e110d8c1a5006e5f9ec3ca559f8e772caaa08a", "alt": "A plane with the second formant across from 0.7 to 2.5 kilohertz and the first formant up from 0.2 to 0.8 kilohertz. Ten grey dots are the means for men. Five coloured dots with error bars about 120 hertz long in each direction are the readings for hod, head, heed, hawed and who'd, and each sits on or next to the grey dot of the same word."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-lab-formants", "source": "figs/M2/m2-09-lab-formants.py", "function": "lab_formants", "labels": ["fig:fou-lab-formants"], "sha256": "cd5efb8b7969372f22814b1108a8cd3f1a8ac7c01861eb6158136e3572cbcefc", "sidecar": "c040e603669b932350cd76a6344a3c6ad0df1db373875acf4412f76bc7ef70e4", "alt": "A plane with the second formant across from 0.7 to 2.5 kilohertz and the first formant up from 0.2 to 0.8 kilohertz. Ten grey dots are the means for men. Five coloured dots with error bars about 120 hertz long in each direction are the readings for hod, head, heed, hawed and who'd, and each sits on or next to the grey dot of the same word."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

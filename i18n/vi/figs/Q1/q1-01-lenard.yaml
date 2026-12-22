@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-01-lenard.py in Vietnamese.
+'quartz window': 'cửa sổ thạch anh'
+'light': 'ánh sáng'
+'plate': 'bản kim loại'
+'collector': 'cực thu'
+'electrons': 'electron'
+'A sketch of a glass vacuum tube. Light enters from the left through a quartz window and falls on a metal plate. Electrons leave the plate and fly to a collector on the right. A battery with a variable voltage V and a current meter are connected between the plate and the collector, with the collector negative, so that the voltage slows the electrons.': 'Một hình phác của một ống chân không bằng thuỷ tinh. Ánh sáng đi vào từ bên trái qua một cửa sổ thạch anh và chiếu lên một bản kim loại. Các electron rời bản và bay tới một cực thu ở bên phải. Một nguồn điện có hiệu điện thế V thay đổi được và một ampe kế được nối giữa bản và cực thu, với cực thu ở cực âm, để hiệu điện thế làm chậm các electron.'

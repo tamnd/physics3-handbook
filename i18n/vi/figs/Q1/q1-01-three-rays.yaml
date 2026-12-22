@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-01-three-rays.py in Vietnamese.
+'lead': 'chì'
+'$\alpha$, positive': '$\alpha$, dương'
+'$\beta$, negative': '$\beta$, âm'
+'$\gamma$, no charge': '$\gamma$, không mang điện'
+'$\mathbf{B}$ into the page': '$\mathbf{B}$ hướng vào trang'
+'A sketch of a lead block with a narrow hole and a radioactive sample at the bottom. Rays come up out of the hole into a magnetic field drawn as crosses, pointing into the page. One beam bends a little to the left, labelled alpha, positive. One beam bends strongly to the right, labelled beta, negative. One beam goes straight up, labelled gamma, no charge.': 'Một hình phác của một khối chì có một lỗ hẹp và một mẫu phóng xạ ở đáy lỗ. Các tia đi lên ra khỏi lỗ vào một từ trường vẽ bằng các dấu nhân, hướng vào trang. Một chùm lệch một chút sang trái, ghi alpha, dương. Một chùm lệch mạnh sang phải, ghi beta, âm. Một chùm đi thẳng lên, ghi gamma, không mang điện.'

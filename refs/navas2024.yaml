@@ -1,0 +1,12 @@
+key: navas2024
+type: article
+authors: [S. Navas, C. Amsler, T. Gutsche, C. Hanhart, J. J. Hernández-Rey, C. Lourenço, A. Masoni, others]
+title: Review of Particle Physics (Particle Data Group)
+journal: Physical Review D
+volume: 110
+number: 3
+year: 2024
+pages: "030001"
+doi: 10.1103/PhysRevD.110.030001
+open: true
+note: The tables of the Particle Data Group, the source of the masses of the muon, the pion and the other particles that Q1 quotes. F1 takes from it the mass of the top quark, 172.57 GeV, and its decay width, 1.42 GeV, which give the life of the top quark, about 5e-25 s.

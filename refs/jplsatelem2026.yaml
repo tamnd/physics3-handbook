@@ -1,0 +1,9 @@
+key: jplsatelem2026
+type: web
+title: Planetary Satellite Mean Elements
+publisher: NASA Jet Propulsion Laboratory, Solar System Dynamics group
+year: 2026
+url: https://ssd.jpl.nasa.gov/sats/elem/
+accessed: 2026-12-22
+open: true
+note: The mean orbital elements of the moons of the planets and of Pluto. A1 Chapter 3 takes from it the semi-major axis and the period of Charon, 19 600 km and 6.387222 days. NASA data are in the public domain.

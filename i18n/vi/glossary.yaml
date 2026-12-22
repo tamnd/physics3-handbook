@@ -31,6 +31,54 @@ entries:
     vi: nguồn âm
     home: S2
     source: GDPT 2018
+  # S14, motion and Newton's laws
+  - en: base unit
+    vi: đơn vị cơ bản
+    home: S14
+    source: GDPT 2018
+    note: one of the seven units of the SI from which the others are made
+  - en: derived unit
+    vi: đơn vị dẫn xuất
+    home: S14
+    source: GDPT 2018
+  - en: velocity-time graph
+    vi: đồ thị vận tốc - thời gian
+    home: S14
+    source: GDPT 2018
+  - en: interaction
+    vi: tương tác
+    home: S14
+    source: GDPT 2018
+  - en: gravitational field strength
+    vi: cường độ trường hấp dẫn
+    home: S14
+    source: university textbooks
+  - en: weightlessness
+    vi: trạng thái không trọng lượng
+    home: S14
+    source: university textbooks
+  - en: limiting friction
+    vi: lực ma sát nghỉ cực đại
+    home: S14
+    source: university textbooks
+    note: the largest static friction that the two surfaces can give
+  - en: elastic limit
+    vi: giới hạn đàn hồi
+    home: S14
+    source: GDPT 2018
+  - en: stress
+    vi: ứng suất
+    home: S14
+    source: university textbooks
+  - en: strain
+    vi: biến dạng tỉ đối
+    home: S14
+    source: university textbooks
+    note: the extension divided by the length; the word biến dạng names the change of shape
+  - en: Atwood machine
+    vi: máy Atwood
+    home: S14
+    source: university textbooks
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -39,6 +87,20 @@ entries:
     note: of a physical quantity
   - en: dimensional analysis
     vi: phân tích thứ nguyên
+    home: F1
+    source: university textbooks
+  - en: base quantity
+    vi: đại lượng cơ bản
+    home: F1
+    source: GDPT 2018
+    note: one of the seven quantities of the SI from which the others are made
+  - en: dimensional homogeneity
+    vi: tính đồng nhất thứ nguyên
+    home: F1
+    source: university textbooks
+    note: the rule that each term of an equation has one dimension
+  - en: dimensionless quantity
+    vi: đại lượng không thứ nguyên
     home: F1
     source: university textbooks
   # M1, motion and its laws
@@ -1445,6 +1507,157 @@ entries:
     home: E1
     source: GDPT 2018
     note: of a conductor
+  - en: ampere
+    vi: ampe
+    home: E1
+    source: GDPT 2018
+  - en: current density
+    vi: mật độ dòng điện
+    home: E1
+    source: university textbooks
+  - en: continuity equation
+    vi: phương trình liên tục
+    home: E1
+    source: university textbooks
+  - en: charge carrier
+    vi: hạt tải điện
+    home: E1
+    source: GDPT 2018
+  - en: drift velocity
+    vi: vận tốc trôi
+    home: E1
+    source: university textbooks
+    note: The school books describe it as the ordered motion (chuyển động có hướng) of the charge carriers.
+  - en: Ohm's law
+    vi: định luật Ohm
+    home: E1
+    source: GDPT 2018
+  - en: conductivity
+    vi: độ dẫn điện
+    home: E1
+    source: university textbooks
+    note: điện dẫn suất is also in use
+  - en: resistivity
+    vi: điện trở suất
+    home: E1
+    source: GDPT 2018
+  - en: mean free path
+    vi: quãng đường tự do trung bình
+    home: E1
+    source: university textbooks
+  - en: superconductivity
+    vi: hiện tượng siêu dẫn
+    home: E1
+    source: university textbooks
+    note: A superconductor is chất siêu dẫn.
+  - en: electromotive force
+    vi: suất điện động
+    home: E1
+    source: GDPT 2018
+  - en: internal resistance
+    vi: điện trở trong
+    home: E1
+    source: GDPT 2018
+  - en: terminal voltage
+    vi: hiệu điện thế giữa hai cực
+    home: E1
+    source: GDPT 2018
+    note: of a source (giữa hai cực của nguồn)
+  - en: steady current
+    vi: dòng điện không đổi
+    home: E1
+    source: GDPT 2018
+  - en: Joule heating
+    vi: hiệu ứng Joule
+    home: E1
+    source: GDPT 2018
+    note: The school books state it as định luật Joule-Lenz for the heat in a conductor.
+  - en: resistor
+    vi: điện trở
+    home: E1
+    source: GDPT 2018
+    note: The same word as resistance; the school books name the part điện trở (linh kiện) when the two must be told apart.
+  - en: load
+    vi: tải
+    home: E1
+    source: university textbooks
+  - en: short circuit
+    vi: đoản mạch
+    home: E1
+    source: GDPT 2018
+  - en: voltmeter
+    vi: vôn kế
+    home: E1
+    source: GDPT 2018
+  - en: ammeter
+    vi: ampe kế
+    home: E1
+    source: GDPT 2018
+  - en: multimeter
+    vi: đồng hồ vạn năng
+    home: E1
+    source: GDPT 2018
+  - en: thermocouple
+    vi: cặp nhiệt điện
+    home: E1
+    source: GDPT 2018
+  - en: temperature coefficient of resistivity
+    vi: hệ số nhiệt của điện trở suất
+    home: E1
+    source: university textbooks
+  - en: junction
+    vi: nút
+    home: E1
+    source: GDPT 2018
+    note: A point of a circuit where three or more wires meet; also called nút mạng.
+  - en: branch
+    vi: nhánh
+    home: E1
+    source: GDPT 2018
+  - en: loop
+    vi: mạch vòng
+    home: E1
+    source: university textbooks
+    note: A closed path in a network; also called mắt mạng.
+  - en: junction rule
+    vi: quy tắc nút
+    home: E1
+    source: university textbooks
+    note: Kirchhoff's first rule; also called định luật nút or định luật Kirchhoff I.
+  - en: loop rule
+    vi: quy tắc vòng
+    home: E1
+    source: university textbooks
+    note: Kirchhoff's second rule; also called định luật mắt mạng or định luật Kirchhoff II.
+  - en: equivalent resistance
+    vi: điện trở tương đương
+    home: E1
+    source: GDPT 2018
+  - en: voltage divider
+    vi: mạch chia điện áp
+    home: E1
+    source: university textbooks
+    note: Also called mạch phân áp.
+  - en: potentiometer
+    vi: chiết áp
+    home: E1
+    source: university textbooks
+  - en: low-pass filter
+    vi: bộ lọc thông thấp
+    home: E1
+    source: university textbooks
+  - en: square wave
+    vi: sóng vuông
+    home: E1
+    source: university textbooks
+  - en: microcontroller
+    vi: vi điều khiển
+    home: E1
+    source: university textbooks
+  - en: electrolytic capacitor
+    vi: tụ điện hóa
+    home: E1
+    source: university textbooks
   - en: triboelectric effect
     vi: hiệu ứng ma sát điện
     home: E1
@@ -1978,9 +2191,112 @@ entries:
     home: T1
     source: university textbooks
     note: Specific heat capacity is nhiệt dung riêng.
-  # Q1 and Q2
+  # Q1 (docs/plan/volumes/Q1.md); Q2 adds its terms with its chapters
+  - en: classical physics
+    vi: vật lí cổ điển
+    home: Q1
+    source: university textbooks
+  - en: equipartition theorem
+    vi: định lí phân bố đều năng lượng
+    home: Q1
+    source: university textbooks
+  - en: degree of freedom
+    vi: bậc tự do
+    home: Q1
+    source: university textbooks
+  - en: law of Dulong and Petit
+    vi: định luật Dulong-Petit
+    home: Q1
+    source: university textbooks
+  - en: cavity radiation
+    vi: bức xạ trong hốc
+    home: Q1
+    source: university textbooks
+  - en: density of modes
+    vi: mật độ mode
+    home: Q1
+    source: university textbooks
+    note: mode as in mode chuẩn of M2
+  - en: Rayleigh-Jeans law
+    vi: định luật Rayleigh-Jeans
+    home: Q1
+    source: university textbooks
+  - en: ultraviolet catastrophe
+    vi: thảm hoạ tử ngoại
+    home: Q1
+    source: university textbooks
+  - en: Larmor formula
+    vi: công thức Larmor
+    home: Q1
+    source: university textbooks
+  - en: collapse of the classical atom
+    vi: sự sụp đổ của nguyên tử cổ điển
+    home: Q1
+    source: university textbooks
+  - en: Lorentz factor
+    vi: hệ số Lorentz
+    home: Q1
+    source: university textbooks
+  - en: relativistic momentum
+    vi: động lượng tương đối tính
+    home: Q1
+    source: university textbooks
+  - en: relativistic energy
+    vi: năng lượng tương đối tính
+    home: Q1
+    source: university textbooks
+    note: năng lượng toàn phần is also in use
+  - en: rest energy
+    vi: năng lượng nghỉ
+    home: Q1
+    source: GDPT 2018
+  - en: energy-momentum relation
+    vi: hệ thức giữa năng lượng và động lượng
+    home: Q1
+    source: university textbooks
+  - en: massless particle
+    vi: hạt không có khối lượng
+    home: Q1
+    source: university textbooks
+  - en: unified atomic mass unit
+    vi: đơn vị khối lượng nguyên tử
+    home: Q1
+    source: GDPT 2018
+  - en: black body
+    vi: vật đen
+    home: Q1
+    source: university textbooks
+    note: vật đen tuyệt đối is also in use
+  - en: "Kirchhoff's law of thermal radiation"
+    vi: định luật Kirchhoff về bức xạ nhiệt
+    home: Q1
+    source: university textbooks
+  - en: spectral radiance
+    vi: độ chói phổ
+    home: Q1
+    source: university textbooks
+  - en: Stefan-Boltzmann law
+    vi: định luật Stefan-Boltzmann
+    home: Q1
+    source: university textbooks
+  - en: "Wien's displacement law"
+    vi: định luật dịch chuyển Wien
+    home: Q1
+    source: university textbooks
+  - en: energy quantum
+    vi: lượng tử năng lượng
+    home: Q1
+    source: GDPT 2018
+  - en: "Planck's law"
+    vi: định luật Planck
+    home: Q1
+    source: university textbooks
   - en: Planck constant
     vi: hằng số Planck
+    home: Q1
+    source: university textbooks
+  - en: Einstein solid
+    vi: mô hình Einstein của chất rắn
     home: Q1
     source: university textbooks
   - en: photoelectric effect
@@ -1988,14 +2304,512 @@ entries:
     home: Q1
     source: university textbooks
     note: hiệu ứng quang điện is also in use
+  - en: stopping potential
+    vi: hiệu điện thế hãm
+    home: Q1
+    source: GDPT 2018
+  - en: threshold frequency
+    vi: tần số ngưỡng
+    home: Q1
+    source: university textbooks
+    note: the school book gives the threshold wavelength, giới hạn quang điện
+  - en: work function
+    vi: công thoát
+    home: Q1
+    source: GDPT 2018
+  - en: photon
+    vi: photon
+    home: Q1
+    source: GDPT 2018
+    note: phôtôn in older books; the handbook keeps the international form, as for electron
+    kept: true
+  - en: "Einstein's photoelectric equation"
+    vi: phương trình Einstein về hiện tượng quang điện
+    home: Q1
+    source: GDPT 2018
+  - en: photon flux
+    vi: thông lượng photon
+    home: Q1
+    source: university textbooks
+  - en: photomultiplier
+    vi: ống nhân quang điện
+    home: Q1
+    source: university textbooks
+  - en: X-ray
+    vi: tia X
+    home: Q1
+    source: GDPT 2018
+  - en: bremsstrahlung
+    vi: bức xạ hãm
+    home: Q1
+    source: university textbooks
+  - en: Duane-Hunt law
+    vi: định luật Duane-Hunt
+    home: Q1
+    source: university textbooks
+  - en: characteristic X-ray
+    vi: tia X đặc trưng
+    home: Q1
+    source: university textbooks
+  - en: "Bragg's law"
+    vi: định luật Bragg
+    home: Q1
+    source: university textbooks
+  - en: "Moseley's law"
+    vi: định luật Moseley
+    home: Q1
+    source: university textbooks
+  - en: atomic number
+    vi: số hiệu nguyên tử
+    home: Q1
+    source: GDPT 2018
+  - en: Compton effect
+    vi: hiệu ứng Compton
+    home: Q1
+    source: university textbooks
+  - en: Compton wavelength
+    vi: bước sóng Compton
+    home: Q1
+    source: university textbooks
+  - en: pair production
+    vi: sự tạo cặp
+    home: Q1
+    source: university textbooks
+  - en: annihilation
+    vi: sự huỷ cặp
+    home: Q1
+    source: university textbooks
+  - en: positron
+    vi: positron
+    home: Q1
+    source: university textbooks
+    note: pôzitron in older books
+    kept: true
+  - en: Thomson model
+    vi: mẫu nguyên tử Thomson
+    home: Q1
+    source: GDPT 2018
+  - en: nucleus
+    vi: hạt nhân nguyên tử
+    home: Q1
+    source: GDPT 2018
+  - en: Rutherford model
+    vi: mẫu nguyên tử Rutherford
+    home: Q1
+    source: GDPT 2018
+  - en: distance of closest approach
+    vi: khoảng cách tiến gần nhất
+    home: Q1
+    source: university textbooks
+  - en: cross section
+    vi: tiết diện tán xạ
+    home: Q1
+    source: university textbooks
+  - en: differential cross section
+    vi: tiết diện tán xạ vi phân
+    home: Q1
+    source: university textbooks
+  - en: Rutherford scattering
+    vi: tán xạ Rutherford
+    home: Q1
+    source: university textbooks
+  - en: nuclear radius
+    vi: bán kính hạt nhân
+    home: Q1
+    source: university textbooks
+  - en: isotope
+    vi: đồng vị
+    home: Q1
+    source: GDPT 2018
+  - en: neutron
+    vi: neutron
+    home: Q1
+    source: GDPT 2018
+    note: nơtron in older books
+    kept: true
+  - en: mass number
+    vi: số khối
+    home: Q1
+    source: GDPT 2018
+  - en: mass defect
+    vi: độ hụt khối
+    home: Q1
+    source: GDPT 2018
+  - en: radioactivity
+    vi: hiện tượng phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: alpha decay
+    vi: phân rã alpha
+    home: Q1
+    source: university textbooks
+    note: phóng xạ alpha in the school book
+  - en: beta decay
+    vi: phân rã beta
+    home: Q1
+    source: university textbooks
+    note: phóng xạ beta in the school book
+  - en: gamma decay
+    vi: phân rã gamma
+    home: Q1
+    source: university textbooks
+    note: phóng xạ gamma in the school book
+  - en: decay law
+    vi: định luật phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: decay constant
+    vi: hằng số phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: mean life
+    vi: thời gian sống trung bình
+    home: Q1
+    source: university textbooks
   - en: half-life
     vi: chu kì bán rã
     home: Q1
     source: GDPT 2018
+  - en: activity
+    vi: độ phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: counting statistics
+    vi: thống kê số đếm
+    home: Q1
+    source: university textbooks
+  - en: decay chain
+    vi: chuỗi phân rã
+    home: Q1
+    source: university textbooks
+  - en: secular equilibrium
+    vi: cân bằng thế kỉ
+    home: Q1
+    source: university textbooks
+  - en: Q value
+    vi: năng lượng toả ra Q
+    home: Q1
+    source: university textbooks
+    note: the energy that a decay releases
+  - en: neutrino
+    vi: neutrino
+    home: Q1
+    source: university textbooks
+    kept: true
+  - en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+    home: Q1
+    source: university textbooks
+  - en: absorbed dose
+    vi: liều hấp thụ
+    home: Q1
+    source: university textbooks
+  - en: line spectrum of hydrogen
+    vi: quang phổ vạch của hiđrô
+    home: Q1
+    source: GDPT 2018
+  - en: Rydberg formula
+    vi: công thức Rydberg
+    home: Q1
+    source: university textbooks
+  - en: Ritz combination principle
+    vi: nguyên lí tổ hợp Ritz
+    home: Q1
+    source: university textbooks
+  - en: stationary state
+    vi: trạng thái dừng
+    home: Q1
+    source: GDPT 2018
+  - en: Bohr model
+    vi: mẫu nguyên tử Bohr
+    home: Q1
+    source: GDPT 2018
+  - en: Bohr radius
+    vi: bán kính Bohr
+    home: Q1
+    source: GDPT 2018
+  - en: energy level
+    vi: mức năng lượng
+    home: Q1
+    source: GDPT 2018
+  - en: ground state
+    vi: trạng thái cơ bản
+    home: Q1
+    source: GDPT 2018
+  - en: excited state
+    vi: trạng thái kích thích
+    home: Q1
+    source: GDPT 2018
+  - en: ionization energy
+    vi: năng lượng ion hoá
+    home: Q1
+    source: university textbooks
+  - en: Rydberg constant
+    vi: hằng số Rydberg
+    home: Q1
+    source: university textbooks
+  - en: deuterium
+    vi: đơteri
+    home: Q1
+    source: GDPT 2018
+  - en: air wavelength
+    vi: bước sóng trong không khí
+    home: Q1
+    source: university textbooks
+  - en: fine-structure constant
+    vi: hằng số cấu trúc tinh tế
+    home: Q1
+    source: university textbooks
+  - en: correspondence principle
+    vi: nguyên lí tương ứng
+    home: Q1
+    source: university textbooks
+  - en: mean free path
+    vi: quãng đường tự do trung bình
+    home: Q1
+    source: university textbooks
+  - en: Franck-Hertz experiment
+    vi: thí nghiệm Franck-Hertz
+    home: Q1
+    source: university textbooks
+  - en: excitation energy
+    vi: năng lượng kích thích
+    home: Q1
+    source: university textbooks
+  - en: fluorescence
+    vi: huỳnh quang
+    home: Q1
+    source: GDPT 2018
+  - en: phosphorescence
+    vi: lân quang
+    home: Q1
+    source: GDPT 2018
+  - en: orbital magnetic moment
+    vi: mômen từ quỹ đạo
+    home: Q1
+    source: university textbooks
+  - en: gyromagnetic ratio
+    vi: tỉ số từ hồi chuyển
+    home: Q1
+    source: university textbooks
+  - en: Bohr magneton
+    vi: magneton Bohr
+    home: Q1
+    source: university textbooks
+  - en: space quantization
+    vi: lượng tử hoá không gian
+    home: Q1
+    source: university textbooks
+  - en: Stern-Gerlach experiment
+    vi: thí nghiệm Stern-Gerlach
+    home: Q1
+    source: university textbooks
+  - en: magnetic quantum number
+    vi: số lượng tử từ
+    home: Q1
+    source: university textbooks
+  - en: spin
+    vi: spin
+    home: Q1
+    source: university textbooks
+    kept: true
+  - en: g-factor
+    vi: thừa số g
+    home: Q1
+    source: university textbooks
+  - en: Zeeman effect
+    vi: hiệu ứng Zeeman
+    home: Q1
+    source: university textbooks
+  - en: matter wave
+    vi: sóng vật chất
+    home: Q1
+    source: university textbooks
+  - en: de Broglie wavelength
+    vi: bước sóng de Broglie
+    home: Q1
+    source: university textbooks
+  - en: electron diffraction
+    vi: nhiễu xạ electron
+    home: Q1
+    source: university textbooks
+  - en: Davisson-Germer experiment
+    vi: thí nghiệm Davisson-Germer
+    home: Q1
+    source: university textbooks
+  - en: probability amplitude
+    vi: biên độ xác suất
+    home: Q1
+    source: university textbooks
+  - en: Born rule
+    vi: quy tắc Born
+    home: Q1
+    source: university textbooks
+  - en: wave-particle duality
+    vi: lưỡng tính sóng hạt
+    home: Q1
+    source: GDPT 2018
+  - en: neutron diffraction
+    vi: nhiễu xạ neutron
+    home: Q1
+    source: university textbooks
+  - en: electron microscope
+    vi: kính hiển vi điện tử
+    home: Q1
+    source: GDPT 2018
+  - en: packet of matter waves
+    vi: bó sóng vật chất
+    home: Q1
+    source: university textbooks
+  - en: uncertainty principle
+    vi: nguyên lí bất định
+    home: Q1
+    source: university textbooks
+  - en: position-momentum uncertainty relation
+    vi: hệ thức bất định giữa vị trí và động lượng
+    home: Q1
+    source: university textbooks
+    note: hệ thức bất định Heisenberg is also in use
+  - en: spreading of a wave packet
+    vi: sự nhoè của bó sóng
+    home: Q1
+    source: university textbooks
+  - en: zero-point energy
+    vi: năng lượng điểm không
+    home: Q1
+    source: university textbooks
+  - en: energy-time uncertainty relation
+    vi: hệ thức bất định giữa năng lượng và thời gian
+    home: Q1
+    source: university textbooks
+  - en: natural linewidth
+    vi: độ rộng tự nhiên của vạch phổ
+    home: Q1
+    source: university textbooks
+  - en: Schrödinger equation
+    vi: phương trình Schrödinger
+    home: Q1
+    source: university textbooks
   - en: wave function
     vi: hàm sóng
-    home: Q2
+    home: Q1
     source: university textbooks
+  - en: normalization
+    vi: điều kiện chuẩn hoá
+    home: Q1
+    source: university textbooks
+  - en: time-independent Schrödinger equation
+    vi: phương trình Schrödinger dừng
+    home: Q1
+    source: university textbooks
+    note: phương trình Schrödinger không phụ thuộc thời gian is also in use
+  - en: particle in a box
+    vi: hạt trong hộp thế
+    home: Q1
+    source: university textbooks
+  - en: potential well
+    vi: giếng thế
+    home: Q1
+    source: university textbooks
+  - en: tunnelling
+    vi: hiệu ứng đường hầm
+    home: Q1
+    source: university textbooks
+  - en: quantum dot
+    vi: chấm lượng tử
+    home: Q1
+    source: university textbooks
+  - en: free-electron model of dyes
+    vi: mô hình electron tự do của chất màu
+    home: Q1
+    source: university textbooks
+  - en: kinetic theory of gases
+    vi: thuyết động học chất khí
+    home: Q1
+    source: university textbooks
+  - en: root-mean-square speed
+    vi: tốc độ căn quân phương
+    home: Q1
+    source: university textbooks
+  - en: molar heat capacity
+    vi: nhiệt dung mol
+    home: Q1
+    source: university textbooks
+    note: At constant volume nhiệt dung mol đẳng tích, at constant pressure nhiệt dung mol đẳng áp.
+  - en: molar gas constant
+    vi: hằng số khí mol
+    home: Q1
+    source: university textbooks
+  - en: molar mass
+    vi: khối lượng mol
+    home: Q1
+    source: university textbooks
+  - en: Boltzmann factor
+    vi: thừa số Boltzmann
+    home: Q1
+    source: university textbooks
+  - en: ether
+    vi: ête
+    home: Q1
+    source: university textbooks
+    note: The medium once thought to carry light, not the chemical.
+  - en: spectral line
+    vi: vạch phổ
+    home: Q1
+    source: university textbooks
+  - en: Balmer series
+    vi: dãy Balmer
+    home: Q1
+    source: university textbooks
+  - en: cathode ray
+    vi: tia âm cực
+    home: Q1
+    source: university textbooks
+    note: As in E1 chapter 2; the electrode is catốt.
+  - en: alpha ray
+    vi: tia alpha
+    home: Q1
+    source: university textbooks
+  - en: beta ray
+    vi: tia beta
+    home: Q1
+    source: university textbooks
+  - en: gamma ray
+    vi: tia gamma
+    home: Q1
+    source: university textbooks
+  - en: cosmic microwave background
+    vi: bức xạ phông vi sóng vũ trụ
+    home: Q1
+    source: university textbooks
+  - en: diffraction grating
+    vi: cách tử nhiễu xạ
+    home: Q1
+    source: university textbooks
+    note: Short form cách tử.
+  - en: spectrometer
+    vi: máy quang phổ
+    home: Q1
+    source: university textbooks
+  - en: order of a grating
+    vi: bậc của cách tử
+    home: Q1
+    source: university textbooks
+    note: The whole number n of d sin(theta) = n lambda.
+  - en: phosphor
+    vi: bột huỳnh quang
+    home: Q1
+    source: university textbooks
+    note: The coating of a fluorescent lamp or of a white LED.
+  - en: covariance matrix
+    vi: ma trận hiệp phương sai
+    home: Q1
+    source: university textbooks
+  - en: extrapolation
+    vi: phép ngoại suy
+    home: Q1
+    source: university textbooks
+    note: Its opposite, interpolation, is phép nội suy.
   # C1
   - en: crystal lattice
     vi: mạng tinh thể
@@ -2100,6 +2914,316 @@ entries:
     home: A1
     source: university textbooks
     note: the slow turn of the axis of the Earth and of the equinoxes; tiến động is the word of mechanics
+  - en: phase of the Moon
+    vi: pha của Mặt Trăng
+    home: A1
+    source: university textbooks
+    note: tuần trăng is the everyday word for the phases over a month
+  - en: sidereal month
+    vi: tháng thiên văn
+    home: A1
+    source: university textbooks
+    note: the month relative to the stars
+  - en: synodic month
+    vi: tháng giao hội
+    home: A1
+    source: university textbooks
+    note: the month from new Moon to new Moon; tháng âm lịch in the calendar
+  - en: umbra
+    vi: bóng tối
+    home: A1
+    source: university textbooks
+  - en: penumbra
+    vi: bóng nửa tối
+    home: A1
+    source: university textbooks
+  - en: lunar eclipse
+    vi: nguyệt thực
+    home: A1
+    source: university textbooks
+  - en: solar eclipse
+    vi: nhật thực
+    home: A1
+    source: university textbooks
+  - en: saros
+    vi: chu kì saros
+    home: A1
+    source: university textbooks
+  - en: angular size
+    vi: kích thước góc
+    home: A1
+    source: university textbooks
+    note: the angle that a body covers seen from a point
+  # A1, chapter 3
+  - en: inner planet
+    vi: hành tinh trong
+    home: A1
+    source: university textbooks
+    note: a planet whose orbit lies inside the orbit of the Earth, Mercury or Venus
+  - en: outer planet
+    vi: hành tinh ngoài
+    home: A1
+    source: university textbooks
+    note: a planet whose orbit lies outside the orbit of the Earth
+  - en: elongation
+    vi: ly giác
+    home: A1
+    source: university textbooks
+    note: the angle between a planet and the Sun seen from the Earth; góc ly giác is also used
+  - en: greatest elongation
+    vi: ly giác cực đại
+    home: A1
+    source: university textbooks
+  - en: conjunction
+    vi: giao hội
+    home: A1
+    source: university textbooks
+    note: a planet in the same direction as the Sun seen from the Earth
+  - en: inferior conjunction
+    vi: giao hội dưới
+    home: A1
+    source: university textbooks
+    note: an inner planet between the Earth and the Sun
+  - en: superior conjunction
+    vi: giao hội trên
+    home: A1
+    source: university textbooks
+    note: a planet on the far side of the Sun
+  - en: opposition
+    vi: xung đối
+    home: A1
+    source: university textbooks
+    note: an outer planet opposite the Sun in the sky
+  - en: quadrature
+    vi: vị trí vuông góc
+    home: A1
+    source: university textbooks
+    note: an outer planet 90 degrees from the Sun in the sky; the usage in Vietnamese texts varies
+  - en: retrograde motion
+    vi: chuyển động nghịch hành
+    home: A1
+    source: university textbooks
+    note: the westward motion of a planet among the stars
+  - en: stationary point
+    vi: điểm dừng
+    home: A1
+    source: university textbooks
+    note: where a planet stops before or after its retrograde motion
+  - en: sidereal period
+    vi: chu kì thiên văn
+    home: A1
+    source: university textbooks
+    note: the period of a planet relative to the stars; also chu kì sao
+  - en: synodic period
+    vi: chu kì giao hội
+    home: A1
+    source: university textbooks
+    note: the time between two like configurations, such as two oppositions
+  - en: astronomical unit
+    vi: đơn vị thiên văn
+    home: A1
+    source: university textbooks
+    note: written au in both languages
+  - en: solar parallax
+    vi: thị sai Mặt Trời
+    home: A1
+    source: university textbooks
+    note: the angle of the equatorial radius of the Earth seen from 1 au
+  - en: transit of Venus
+    vi: sự đi qua của Sao Kim
+    home: A1
+    source: Vietnamese Wikipedia
+    note: Venus seen as a black disc crossing the face of the Sun
+  - en: black drop
+    vi: hiệu ứng giọt đen
+    home: A1
+    source: Vietnamese Wikipedia
+    note: the dark band that seems to join Venus to the edge of the Sun at contact
+  - en: comet
+    vi: sao chổi
+    home: A1
+    source: university textbooks
+  - en: radar
+    vi: radar
+    home: A1
+    source: university textbooks
+    note: also written ra-đa
+    kept: true
+  - en: ephemeris
+    vi: lịch thiên văn
+    home: A1
+    source: university textbooks
+    note: a table of the positions of the bodies of the Solar System
+  # A1, chapter 4 (part A)
+  - en: flux
+    vi: thông lượng bức xạ
+    home: A1
+    source: university textbooks
+    note: the power of light on a unit area held square on to it; short form thông lượng when the sense is clear
+  - en: luminosity
+    vi: độ trưng
+    home: A1
+    source: university textbooks
+    note: the whole power that a star sends out as light
+  - en: apparent magnitude
+    vi: cấp sao biểu kiến
+    home: A1
+    source: university textbooks
+  - en: photometric band
+    vi: dải trắc quang
+    home: A1
+    source: university textbooks
+  - en: colour index
+    vi: chỉ số màu
+    home: A1
+    source: university textbooks
+  - en: illuminance
+    vi: độ rọi
+    home: A1
+    source: TCVN
+  - en: ultraviolet
+    vi: tử ngoại
+    home: A1
+    source: GDPT 2018
+  - en: infrared
+    vi: hồng ngoại
+    home: A1
+    source: GDPT 2018
+  - en: radio wave
+    vi: sóng vô tuyến
+    home: A1
+    source: GDPT 2018
+  # A1 chapter 4, sections 03 and 04 (part B)
+  - en: aperture
+    vi: khẩu độ
+    home: A1
+    source: university textbooks
+    note: the opening that collects the light; for a telescope, the diameter of its main lens or mirror
+  - en: light-gathering power
+    vi: khả năng thu ánh sáng
+    home: A1
+    source: university textbooks
+  - en: limiting magnitude
+    vi: cấp sao giới hạn
+    home: A1
+    source: university textbooks
+    note: the faintest magnitude seen with an instrument under a given sky
+  - en: pupil
+    vi: đồng tử
+    home: A1
+    source: university textbooks
+  - en: exit pupil
+    vi: đồng tử ra
+    home: A1
+    source: university textbooks
+    note: the beam that leaves the eyepiece
+  - en: refractor
+    vi: kính thiên văn khúc xạ
+    home: A1
+    source: university textbooks
+  - en: reflector
+    vi: kính thiên văn phản xạ
+    home: A1
+    source: university textbooks
+  - en: objective
+    vi: vật kính
+    home: A1
+    source: university textbooks
+  - en: eyepiece
+    vi: thị kính
+    home: A1
+    source: university textbooks
+  - en: focal length
+    vi: tiêu cự
+    home: A1
+    source: university textbooks
+  - en: focal plane
+    vi: mặt phẳng tiêu
+    home: A1
+    source: university textbooks
+  - en: image scale
+    vi: tỉ lệ ảnh
+    home: A1
+    source: university textbooks
+  - en: chromatic aberration
+    vi: sắc sai
+    home: A1
+    source: university textbooks
+  - en: quantum efficiency
+    vi: hiệu suất lượng tử
+    home: A1
+    source: university textbooks
+  - en: Airy pattern
+    vi: ảnh nhiễu xạ Airy
+    home: A1
+    source: university textbooks
+  - en: angular resolution
+    vi: độ phân giải góc
+    home: A1
+    source: university textbooks
+  - en: Rayleigh criterion
+    vi: tiêu chuẩn Rayleigh
+    home: A1
+    source: university textbooks
+  - en: diffraction limit
+    vi: giới hạn nhiễu xạ
+    home: A1
+    source: university textbooks
+  - en: seeing
+    vi: độ nhòe khí quyển
+    home: A1
+    source: university textbooks
+    note: the blur of the image of a star by the moving air; astronomers in Vietnam also keep the English word seeing
+  - en: Fried parameter
+    vi: tham số Fried
+    home: A1
+    source: university textbooks
+  - en: speckle
+    vi: đốm sáng
+    home: A1
+    source: university textbooks
+  - en: adaptive optics
+    vi: quang học thích ứng
+    home: A1
+    source: university textbooks
+  - en: deformable mirror
+    vi: gương biến dạng
+    home: A1
+    source: university textbooks
+  - en: wavefront sensor
+    vi: cảm biến mặt sóng
+    home: A1
+    source: university textbooks
+  - en: guide star
+    vi: sao dẫn
+    home: A1
+    source: university textbooks
+  - en: interferometer
+    vi: giao thoa kế
+    home: A1
+    source: university textbooks
+  - en: baseline
+    vi: đường đáy
+    home: A1
+    source: university textbooks
+    note: the distance between the telescopes of an interferometer
+  # A1 chapter 4, lab (part D)
+  - en: airmass
+    vi: khối khí quyển
+    home: A1
+    source: university textbooks
+    note: the length of the path of light through the air, in units of the path straight up
+  - en: civil twilight
+    vi: chạng vạng dân sự
+    home: A1
+    source: university textbooks
+    note: the Sun from 0 to 6 degrees below the horizon; hàng hải for nautical (to 12 degrees), thiên văn for astronomical (to 18 degrees)
+  # A1, chapter 4, section 05 (part C)
+  - en: atmospheric window
+    vi: cửa sổ khí quyển
+    home: A1
+    source: university textbooks
+    note: a band of wavelengths that the air lets through to the ground
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
@@ -2211,11 +3335,210 @@ entries:
     home: M1
     source: university textbooks
     note: the gravity of a model Earth at a given latitude, from the normal gravity formula
+  # F2, the terms of measurement. TCVN 6165:2009 is the Vietnamese VIM (ISO/IEC Guide 99:2007, JCGM 200);
+  # TCVN 6910-1:2001 is ISO 5725-1:1994. The S14 forms (độ chụm, độ chính xác, chữ số có nghĩa, bậc độ lớn,
+  # tiền tố SI) agree with these sources. Precision, accuracy and the SI prefix have their school homes in S14, and
+  # order of magnitude in F1; F2 gives the VIM sense.
+  - en: measurand
+    vi: đại lượng đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.3
+    note: the quantity intended to be measured, which is not always the quantity that the instrument reads
+  - en: measurement result
+    vi: kết quả đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.9
+    note: kết quả của phép đo is the long form of the same clause
+  - en: measured quantity value
+    vi: giá trị đo được
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.10
+    note: the short form of giá trị đại lượng đo được in the same clause
+  - en: true quantity value
+    vi: giá trị thực
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.11
+    note: the short form of giá trị đại lượng thực in the same clause; GDPT 2018 says giá trị thật in places
+  - en: accuracy
+    vi: độ chính xác
+    home: S14
+    source: TCVN 6165:2009 (VIM), 2.13; TCVN 6910-1:2001
+    note: measurement accuracy in the VIM, độ chính xác đo in full; F2 gives the VIM sense; it covers both độ đúng and độ chụm and has no number of its own
+  - en: trueness
+    vi: độ đúng
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.14; TCVN 6910-1:2001
+    note: measurement trueness in the VIM, độ đúng đo in full; how close the mean of many results is to a reference value
+  - en: precision
+    vi: độ chụm
+    home: S14
+    source: TCVN 6165:2009 (VIM), 2.15; TCVN 6910-1:2001
+    note: measurement precision in the VIM, độ chụm đo in full; F2 gives the VIM sense; how close repeated results are to one another
+  - en: measurement error
+    vi: sai số đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.16; GDPT 2018
+    note: sai số is the short form in both sources
+  - en: systematic measurement error
+    vi: sai số hệ thống
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.17; GDPT 2018
+  - en: random measurement error
+    vi: sai số ngẫu nhiên
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.19; GDPT 2018
+  - en: repeatability condition
+    vi: điều kiện lặp lại
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.20; TCVN 6910-1:2001
+  - en: repeatability
+    vi: độ lặp lại
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.21; TCVN 6910-1:2001, 3.13
+  - en: reproducibility condition
+    vi: điều kiện tái lập
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.24; TCVN 6910-1:2001
+  - en: reproducibility
+    vi: độ tái lập
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.25; TCVN 6910-1:2001, 3.17
+  - en: measurement uncertainty
+    vi: độ bất định
+    home: F2
+    source: university textbooks
+    note: TCVN 6165:2009 (VIM), 2.26, has độ không đảm bảo đo; Physics 3.0 keeps độ bất định, as for standard uncertainty
+  - en: expanded uncertainty
+    vi: độ bất định mở rộng
+    home: F2
+    source: university textbooks
+    note: TCVN 6165:2009 (VIM), 2.35, has độ không đảm bảo đo mở rộng
+  - en: metrological traceability chain
+    vi: chuỗi liên kết chuẩn đo lường
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.42
+    note: chuỗi liên kết chuẩn is the short form of the same clause
+  - en: nominal quantity value
+    vi: giá trị danh nghĩa
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.6
+    note: the nominal mass of a coin is its khối lượng danh nghĩa; danh định is also in use for ratings of machines
+  - en: tolerance
+    vi: dung sai
+    home: F2
+    source: university textbooks
+    note: the stated limits for the items of a batch, as for coins; TCVN 6165:2009, 4.26, note 2, asks that dung sai not be used for the maximum permissible error
+  - en: definitional uncertainty
+    vi: độ bất định định nghĩa
+    home: F2
+    source: university textbooks
+    note: the uncertainty from the finite detail of the definition of the measurand; TCVN 6165:2009 (VIM), 2.27, has độ không đảm bảo định nghĩa
+  - en: Type A evaluation
+    vi: đánh giá loại A
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.28
+    note: the short form of đánh giá độ không đảm bảo đo loại A, with độ bất định in place of độ không đảm bảo đo
+  - en: Type B evaluation
+    vi: đánh giá loại B
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.29
+    note: the short form of đánh giá độ không đảm bảo đo loại B, with độ bất định in place of độ không đảm bảo đo
+  - en: defining constant
+    vi: hằng số xác định
+    home: F2
+    source: Hội Đo lường Việt Nam, Về Hệ đơn vị đo lường quốc tế mới 2019
+    note: one of the seven constants whose exact values fix the SI of 2019; hằng số định nghĩa is also met
+  - en: coverage factor
+    vi: hệ số phủ
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.38
+  - en: calibration
+    vi: hiệu chuẩn
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.39
+  - en: metrological traceability
+    vi: liên kết chuẩn đo lường
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.41
+  - en: metrological compatibility
+    vi: tính tương thích đo lường
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.47
+    note: two results are tương thích when their difference is small against its uncertainty
+  - en: measurement model
+    vi: mô hình đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.48
+  - en: correction
+    vi: hiệu chính
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.53
+    note: the value added to an uncorrected result to make up for a known systematic error
+  - en: resolution
+    vi: độ phân giải
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.14
+    note: the smallest change in the measured quantity that gives a change that can be seen in the reading
+  - en: significant figures
+    vi: chữ số có nghĩa
+    home: F2
+    source: GDPT 2018
+    note: Vật lí 10, the lesson on the errors of a measurement and how to write a result
+  - en: order of magnitude
+    vi: bậc độ lớn
+    home: F1
+    source: GDPT 2018
+    note: the physics programme of GDPT 2018 (bậc độ lớn of the wavelengths of the electromagnetic spectrum); university textbooks use the same
+  - en: SI prefix
+    vi: tiền tố SI
+    home: S14
+    source: TCVN (Nghị định 86/2012/NĐ-CP, appendix II)
+    note: the decree on the legal units names tiền tố của Hệ đơn vị đo quốc tế, called tiền tố for short
   - en: standard uncertainty
     vi: độ bất định chuẩn
     home: F2
     source: university textbooks
-    note: độ không đảm bảo chuẩn is the term of TCVN; độ bất định is shorter and in use in textbooks
+    note: TCVN 6165:2009 (VIM), 2.30, has độ không đảm bảo đo chuẩn; độ bất định is shorter and in use in textbooks
+  # F2, chapter 2
+  - en: rectangular distribution
+    vi: phân bố chữ nhật
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.7
+    note: the standard has phân bố đều hoặc hình chữ nhật; the uniform distribution of probability books is the same density
+  - en: triangular distribution
+    vi: phân bố tam giác
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.9
+    note: the standard has the long form phân bố hình tam giác
+  - en: U-shaped distribution
+    vi: phân bố hình chữ U
+    home: F2
+    source: translation of the English term
+    note: calibration guides in Vietnam write phân bố hình U; the arcsine distribution of probability books
+  - en: half-width
+    vi: nửa độ rộng
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.5
+    note: the half of the width of the interval in which a quantity lies; bán rộng is also met
+  - en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.26
+    note: the full form is sai số đo cho phép lớn nhất; giới hạn sai số is also used
+  - en: calibration certificate
+    vi: giấy chứng nhận hiệu chuẩn
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.3
+  - en: sampling rate
+    vi: tần số lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the number of samples a second; tốc độ lấy mẫu is also met
+  - en: sampling interval
+    vi: chu kì lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the time between two samples, the inverse of the sampling rate; khoảng lấy mẫu is also met
   # F3, chapter 3
   - en: mass element
     vi: phần tử khối lượng
@@ -2423,3 +3746,291 @@ entries:
     home: F3
     source: university textbooks
     note: a grid of the heights of the ground, as SRTM
+  # F3, chapter 7
+  - en: line integral
+    vi: tích phân đường
+    home: F3
+    source: university textbooks
+  - en: line element
+    vi: phần tử đường
+    home: F3
+    source: university textbooks
+    note: the small step dℓ along a path
+  - en: surface integral
+    vi: tích phân mặt
+    home: F3
+    source: university textbooks
+  - en: flux of a field
+    vi: thông lượng của trường
+    home: F3
+    source: university textbooks
+    note: the surface integral of the normal part of a field
+  - en: circulation of a field
+    vi: lưu số của trường
+    home: F3
+    source: university textbooks
+    note: the line integral of a field round a closed loop
+  - en: path independence
+    vi: tính độc lập với đường đi
+    home: F3
+    source: university textbooks
+    note: a line integral that depends only on the two ends of the path
+  - en: vector area element
+    vi: phần tử diện tích vectơ
+    home: F3
+    source: university textbooks
+    note: the area of a small patch times its unit normal
+  - en: unit normal
+    vi: pháp tuyến đơn vị
+    home: F3
+    source: university textbooks
+  - en: closed surface
+    vi: mặt kín
+    home: F3
+    source: university textbooks
+  - en: GPS track
+    vi: vết đường đi GPS
+    home: F3
+    source: university textbooks
+    note: the list of the positions that a GPS receiver records along a walk
+  - en: GPS fix
+    vi: điểm định vị GPS
+    home: F3
+    source: university textbooks
+    note: one position that a GPS receiver records
+  # F3, chapter 8
+  - en: integral form of a law
+    vi: dạng tích phân của một định luật
+    home: F3
+    source: university textbooks
+    note: the law for a whole closed surface or loop, as Gauss's law with the flux
+  - en: differential form of a law
+    vi: dạng vi phân của một định luật
+    home: F3
+    source: university textbooks
+    note: the law at each point, as Gauss's law with the divergence
+  - en: equation of continuity
+    vi: phương trình liên tục
+    home: F3
+    source: university textbooks
+  - en: mass flux density
+    vi: mật độ dòng khối lượng
+    home: F3
+    source: university textbooks
+    note: the mass per unit time and unit area, rho v
+  - en: mode shape
+    vi: dạng mode
+    home: F3
+    source: university textbooks
+    note: the pattern of the sizes of the shifts in a normal mode (mode chuẩn of M2); dạng dao động is also in use
+  - en: zero mode
+    vi: mode không
+    home: F3
+    source: university textbooks
+    note: a mode of zero frequency, a motion of the whole body with no restoring force
+  - en: steady flow
+    vi: dòng chảy ổn định
+    home: F3
+    source: university textbooks
+  - en: electromotive force (emf)
+    vi: suất điện động
+    home: E1
+    source: GDPT 2018
+  - en: magnetometer
+    vi: từ kế
+    home: M1
+    source: university textbooks
+  - en: Geiger counter
+    vi: ống đếm Geiger
+    home: F3
+    source: university textbooks
+    note: máy đếm Geiger is also in use
+  # B1, chapter 1
+  - en: Magnus force
+    vi: lực Magnus
+    home: B1
+    source: university textbooks
+    note: the force on a spinning body in a stream; hiệu ứng Magnus is the name of the effect
+  - en: lift coefficient
+    vi: hệ số nâng
+    home: B1
+    source: university textbooks
+    note: the dimensionless coefficient C_L of a lift force; hệ số lực nâng is the longer form
+  - en: spin parameter
+    vi: tham số quay
+    home: B1
+    source: translation of the English term
+    note: the ratio S = r omega/v of the speed of the surface of a ball to the speed of the ball
+  - en: drag length
+    vi: độ dài cản
+    home: B1
+    source: translation of the English term
+    note: the distance 2m/(rho C_D A) over which the drag reduces the speed by a factor e
+  - en: drag crisis
+    vi: khủng hoảng lực cản
+    home: B1
+    source: translation of the English term
+    note: the sudden fall of the drag coefficient of a sphere when its boundary layer turns turbulent
+  - en: knuckleball
+    vi: bóng không xoáy
+    home: B1
+    source: Vietnamese sports press
+    note: a ball kicked or thrown with almost no spin that zigzags in the air; cú sút không xoáy is the kick
+  - en: conventional swing
+    vi: lượn thuận
+    home: B1
+    source: translation of the English term
+    note: the swing of a cricket ball toward the side of its seam; cricket has no settled Vietnamese terms
+  - en: reverse swing
+    vi: lượn ngược
+    home: B1
+    source: translation of the English term
+    note: the swing of a cricket ball toward its smooth side, at a high speed
+  - en: swing coefficient
+    vi: hệ số lượn
+    home: B1
+    source: translation of the English term
+    note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
+  # F1, chapter 1
+  - en: ground reaction force
+    vi: phản lực của mặt đất
+    home: B1
+    source: Vietnamese sports science texts
+    note: the force of the ground on the feet; a force plate measures its vertical part
+  - en: flight time
+    vi: thời gian bay
+    home: B1
+    source: university textbooks
+    note: of a jump, from take-off to landing; the same Vietnamese term as time of flight in M1
+  - en: spring-mass model
+    vi: mô hình lò xo khối lượng
+    home: B1
+    source: translation of the English term
+    note: a point mass on a massless linear spring leg, the model of running and hopping
+  - en: leg stiffness
+    vi: độ cứng của chân
+    home: B1
+    source: translation of the English term
+    note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
+  - en: Fermi problem
+    vi: bài toán Fermi
+    home: F1
+    source: university textbooks
+    note: a question answered by an estimate from factors that one can guess
+  - en: geometric-mean estimate
+    vi: ước lượng bằng trung bình nhân
+    home: F1
+    source: university textbooks
+    note: the value sqrt(ab) of a factor with the bounds a and b
+  - en: factor of uncertainty
+    vi: hệ số bất định
+    home: F1
+    source: university textbooks
+    note: the factor e^s by which an estimate can be off; hệ số is the word of the textbooks for a multiplying number
+  # F1, chapter 2
+  - en: logarithmic scale
+    vi: thang logarit
+    home: F1
+    source: university textbooks
+    note: a scale on which equal steps are equal ratios
+  - en: Planck units
+    vi: đơn vị Planck
+    home: F1
+    source: university textbooks
+    note: the units of length, time, mass and energy made from G, hbar and c
+  - en: sound level
+    vi: mức cường độ âm
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the lesson on sound; ten times the log of I/I_0, in decibels
+  - en: decibel
+    vi: đêxiben
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the unit dB of the sound level
+  - en: log-log plot
+    vi: đồ thị log-log
+    home: F1
+    source: university textbooks
+    note: a graph with log axes on both sides, on which a power law is a straight line
+  # F3, chapter 10
+  - en: loop current method
+    vi: phương pháp dòng điện vòng
+    home: F3
+    source: university textbooks
+    note: a current for each loop of a network, so that the junction rule holds by itself; also called phương pháp dòng mắt lưới
+  - en: loop current
+    vi: dòng điện vòng
+    home: F3
+    source: university textbooks
+    note: the current that goes round one loop of a network
+  - en: truss
+    vi: giàn
+    home: F3
+    source: university textbooks
+    note: a frame of straight bars joined by pins at their ends
+  - en: roller support
+    vi: gối con lăn
+    home: F3
+    source: university textbooks
+    note: a support that gives a force at right angles to its floor only
+  - en: pin support
+    vi: gối cố định
+    home: F3
+    source: university textbooks
+    note: a support that gives a force in any direction and no torque
+  # F3, chapter 8
+  - en: point dipole
+    vi: lưỡng cực điểm
+    home: F3
+    source: university textbooks
+    note: a dipole whose size is small next to the distances at which its field is read
+  - en: weber
+    vi: vêbe
+    home: F3
+    source: TCVN
+    note: the SI unit of magnetic flux, Wb, a tesla times a square metre
+  - en: neodymium magnet
+    vi: nam châm neodymi
+    home: F3
+    source: university textbooks
+  - en: ferrite magnet
+    vi: nam châm ferit
+    home: F3
+    source: university textbooks
+  - en: add in quadrature
+    vi: cộng theo căn bậc hai của tổng bình phương
+    home: F3
+    source: university textbooks
+    note: to combine independent uncertainties as the square root of the sum of their squares
+  - en: experimental standard deviation
+    vi: độ lệch chuẩn thực nghiệm
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.2.2
+    note: the standard deviation s(q_k) of a set of readings, with the divisor n - 1
+  - en: experimental standard deviation of the mean
+    vi: độ lệch chuẩn thực nghiệm của giá trị trung bình
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.2.3
+    note: s(q̄) = s(q_k)/√n; the text also says độ lệch chuẩn của giá trị trung bình
+  - en: standard error
+    vi: sai số chuẩn
+    home: F2
+    source: university textbooks
+    note: the GUM name is experimental standard deviation of the mean
+  # F3, chapter 12
+  - en: "Newton's law of cooling"
+    vi: định luật làm nguội Newton
+    home: F3
+    source: university textbooks
+    note: the rate of cooling of a body in proportion to its excess of temperature over its surroundings
+  - en: exponential relaxation
+    vi: hồi phục hàm mũ
+    home: F3
+    source: university textbooks
+    note: the approach of a quantity to a steady value along an exponential with one time constant
+  - en: direction field
+    vi: trường hướng
+    home: F3
+    source: university textbooks
+    note: the short segments with the slope that a first-order equation gives at the points of a grid

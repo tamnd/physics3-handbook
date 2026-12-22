@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="125.83pt" viewBox="0 0 302.5 125.83">
 <!-- figure m1-03-fbd-block-on-table from figs/M1/m1-03-free-body-diagrams.py, function fbd_block_on_table; fig:fbd-block-on-table -->
-<metadata id="m3-figure">{"name": "m1-03-fbd-block-on-table", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "fbd_block_on_table", "labels": ["fig:fbd-block-on-table"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "alt": "A correct free-body diagram of a block pulled along a table, and a wrong one with two extra arrows crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-fbd-block-on-table", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "fbd_block_on_table", "labels": ["fig:fbd-block-on-table"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "sidecar": "5fdb7c31de971f2b536672c8d2e893eba0ec990357db5c72b82da7e4fa667d07", "alt": "A correct free-body diagram of a block pulled along a table, and a wrong one with two extra arrows crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

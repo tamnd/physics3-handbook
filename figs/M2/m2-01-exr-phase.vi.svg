@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.02pt" height="193.2pt" viewBox="0 0 256.02 193.2">
 <!-- figure m2-01-exr-phase from figs/M2/m2-01-exr-phase.py, function phase; fig:sho-exr-phase -->
-<metadata id="m3-figure">{"name": "m2-01-exr-phase", "source": "figs/M2/m2-01-exr-phase.py", "function": "phase", "labels": ["fig:sho-exr-phase"], "sha256": "da5a7e9d7ccf22b50b2b0d5e08bd62d547466f369267ea20eee2914cd8dccf27", "alt": "A graph of the velocity in centimetres per second against the position in centimetres, with a grid. An ellipse round the origin reaches 3 centimetres on the position axis and 12 centimetres per second on the velocity axis. Arrows on it point clockwise. A dot on the ellipse at minus 1.5 centimetres, below the axis, marks the start."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-phase", "source": "figs/M2/m2-01-exr-phase.py", "function": "phase", "labels": ["fig:sho-exr-phase"], "sha256": "da5a7e9d7ccf22b50b2b0d5e08bd62d547466f369267ea20eee2914cd8dccf27", "sidecar": "db1cde8af9e29621eeed3331845a3690f91b751ed847ff16bdd388deb89e25df", "alt": "A graph of the velocity in centimetres per second against the position in centimetres, with a grid. An ellipse round the origin reaches 3 centimetres on the position axis and 12 centimetres per second on the velocity axis. Arrows on it point clockwise. A dot on the ellipse at minus 1.5 centimetres, below the axis, marks the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

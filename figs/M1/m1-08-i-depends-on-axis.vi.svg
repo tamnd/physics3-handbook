@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.1pt" height="128.42pt" viewBox="0 0 305.1 128.42">
 <!-- figure m1-08-i-depends-on-axis from figs/M1/m1-08-i-depends-on-axis.py, function axes; fig:i-depends-on-axis -->
-<metadata id="m3-figure">{"name": "m1-08-i-depends-on-axis", "source": "figs/M1/m1-08-i-depends-on-axis.py", "function": "axes", "labels": ["fig:i-depends-on-axis"], "sha256": "87fafd743ad6dda7b838b6e407c355040b70d3b48e329bab48854fcd27994688", "alt": "Four copies of the same disc, each with a different axis, and a bar under each. Axis through the centre at right angles to the disc: one half M R squared. Axis along a diameter: one quarter. Axis through the rim at right angles to the disc: three halves. Axis along a tangent in the plane of the disc: five quarters."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-i-depends-on-axis", "source": "figs/M1/m1-08-i-depends-on-axis.py", "function": "axes", "labels": ["fig:i-depends-on-axis"], "sha256": "87fafd743ad6dda7b838b6e407c355040b70d3b48e329bab48854fcd27994688", "sidecar": "2cdffa9eb098bacb1630128f1d6a82288a33c081de62672a2d9f5ffaae54dc1c", "alt": "Four copies of the same disc, each with a different axis, and a bar under each. Axis through the centre at right angles to the disc: one half M R squared. Axis along a diameter: one quarter. Axis through the rim at right angles to the disc: three halves. Axis along a tangent in the plane of the disc: five quarters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

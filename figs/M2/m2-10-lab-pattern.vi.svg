@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.09pt" height="139.74pt" viewBox="0 0 340.09 139.74">
 <!-- figure m2-10-lab-pattern from figs/M2/m2-10-lab-pattern.py, function pattern; fig:dsp-lab-pattern -->
-<metadata id="m3-figure">{"name": "m2-10-lab-pattern", "source": "figs/M2/m2-10-lab-pattern.py", "function": "pattern", "labels": ["fig:dsp-lab-pattern"], "sha256": "4a3ce251a1e3ea35232e3b386249fbfa781724a17a1713513fbb45c43fbf6dc2", "alt": "Simulated readings, not a measurement: a view from above of the bright lines that the ripples make on the paper under the dish, computed, not a photograph. Circles of bright lines spread from the tip of the straw at the left. A ruler with centimetre marks lies along the bottom. A bracket marks ten spaces between bright lines along a line from the tip, which span 12.4 centimetres on the paper."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-lab-pattern", "source": "figs/M2/m2-10-lab-pattern.py", "function": "pattern", "labels": ["fig:dsp-lab-pattern"], "sha256": "4a3ce251a1e3ea35232e3b386249fbfa781724a17a1713513fbb45c43fbf6dc2", "sidecar": "334f5918e5c73d598a1278fa5cb69ef76fd760344cc594e9efe4934cad9cb475", "alt": "Simulated readings, not a measurement: a view from above of the bright lines that the ripples make on the paper under the dish, computed, not a photograph. Circles of bright lines spread from the tip of the straw at the left. A ruler with centimetre marks lies along the bottom. A bracket marks ten spaces between bright lines along a line from the tip, which span 12.4 centimetres on the paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

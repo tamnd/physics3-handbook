@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.75pt" height="169.27pt" viewBox="0 0 278.75 169.27">
 <!-- figure e1-03-charge-outside from figs/E1/e1-03-charge-outside.py, function outside; fig:gau-charge-outside -->
-<metadata id="m3-figure">{"name": "e1-03-charge-outside", "source": "figs/E1/e1-03-charge-outside.py", "function": "outside", "labels": ["fig:gau-charge-outside"], "sha256": "5e36145a263b6b9255f2502fa46441b2d5213928a165e207cf87601911b288dc", "alt": "A positive charge on the left, outside a dashed closed curve on the right. The straight field lines that reach the curve enter it on its left side and leave it on its right side, as many out as in. A thin cone from the charge cuts a small patch where it enters and a larger patch where it leaves."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-charge-outside", "source": "figs/E1/e1-03-charge-outside.py", "function": "outside", "labels": ["fig:gau-charge-outside"], "sha256": "98719878160c8ca4564026a135d64e4c1bd62365315047b89214a25bc1e4c7a9", "alt": "A positive charge on the left, outside a dashed closed curve on the right. The straight field lines that reach the curve enter it on its left side and leave it on its right side, as many out as in. A thin cone from the charge cuts a small patch where it enters and a larger patch where it leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

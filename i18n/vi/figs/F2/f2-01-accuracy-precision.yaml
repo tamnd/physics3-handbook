@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-01-accuracy-precision.py in Vietnamese.
+'(a)~precise, true': '(a)~chụm, đúng'
+'(b)~precise, not true': '(b)~chụm, không đúng'
+'(c)~true, not precise': '(c)~đúng, không chụm'
+'(d)~neither': '(d)~không cả hai'
+'Four targets, each of three rings with a cross at the centre, and ten dots on each. (a) The ten dots form a tight group at the centre. (b) They form a tight group up and to the right of the centre. (c) They are spread widely over the target, around the centre. (d) They are spread widely around a point up and to the right of the centre.': 'Bốn bia, mỗi bia có ba vòng tròn với một dấu chữ thập ở tâm, và mười chấm trên mỗi bia. (a) Mười chấm tạo thành một nhóm sít nhau ở tâm. (b) Chúng tạo thành một nhóm sít nhau ở phía trên bên phải tâm. (c) Chúng trải rộng trên bia, quanh tâm. (d) Chúng trải rộng quanh một điểm ở phía trên bên phải tâm.'

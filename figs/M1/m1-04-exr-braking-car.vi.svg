@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.17pt" height="85.8pt" viewBox="0 0 183.17 85.8">
 <!-- figure m1-04-exr-braking-car from figs/M1/m1-04-exr-braking-car.py, function braking; fig:exr-braking-car -->
-<metadata id="m3-figure">{"name": "m1-04-exr-braking-car", "source": "figs/M1/m1-04-exr-braking-car.py", "function": "braking", "labels": ["fig:exr-braking-car"], "sha256": "c749094098eec100dad054e75c010ca74fa0dc8ce7346092a9af4109c7ac2127", "alt": "A car on a level road moves to the right at 25 metres per second; an arrow above it shows the velocity. Dark skid marks on the road behind its wheels show that the wheels are locked."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-braking-car", "source": "figs/M1/m1-04-exr-braking-car.py", "function": "braking", "labels": ["fig:exr-braking-car"], "sha256": "c749094098eec100dad054e75c010ca74fa0dc8ce7346092a9af4109c7ac2127", "sidecar": "b1b62fc2e9252eb3435850fd10f00fb1d5e8fecf0feef37177d26be0cc40dadb", "alt": "A car on a level road moves to the right at 25 metres per second; an arrow above it shows the velocity. Dark skid marks on the road behind its wheels show that the wheels are locked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

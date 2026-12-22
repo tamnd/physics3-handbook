@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="194.47pt" viewBox="0 0 371.64 194.47">
 <!-- figure e1-13-dipole-lines from figs/E1/e1-13-dipole-lines.py, function dipole_lines; fig:emw-dipole-lines -->
-<metadata id="m3-figure">{"name": "e1-13-dipole-lines", "source": "figs/E1/e1-13-dipole-lines.py", "function": "dipole_lines", "labels": ["fig:emw-dipole-lines"], "sha256": "24e7f6db596cc503c91e109d5d8cbc5585c90e6cc08b80b6a9e9696553986f0a", "alt": "Closed loops of electric field lines around a short vertical antenna at the centre, with a plus sign at its top and a minus sign at its bottom. The loops are shaped like beans lying on their sides, one row to the left and one to the right, and they get larger and farther apart going out. No loops lie straight above or below the antenna. Two grey circles mark one and two wavelengths from the antenna."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-dipole-lines", "source": "figs/E1/e1-13-dipole-lines.py", "function": "dipole_lines", "labels": ["fig:emw-dipole-lines"], "sha256": "24e7f6db596cc503c91e109d5d8cbc5585c90e6cc08b80b6a9e9696553986f0a", "sidecar": "107e123e11173e8ac3038eedaf775e1636ffad7680a135ee8eb4a2f5cf4d3b75", "alt": "Closed loops of electric field lines around a short vertical antenna at the centre, with a plus sign at its top and a minus sign at its bottom. The loops are shaped like beans lying on their sides, one row to the left and one to the right, and they get larger and farther apart going out. No loops lie straight above or below the antenna. Two grey circles mark one and two wavelengths from the antenna."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

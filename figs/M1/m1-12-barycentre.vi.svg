@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.31pt" viewBox="0 0 378.1 122.31">
 <!-- figure m1-12-barycentre from figs/M1/m1-12-barycentre.py, function barycentre; fig:barycentre -->
-<metadata id="m3-figure">{"name": "m1-12-barycentre", "source": "figs/M1/m1-12-barycentre.py", "function": "barycentre", "labels": ["fig:barycentre"], "sha256": "26d8bbdb1653347a45f4bcfe317003b4c49a64cf7fb2a94a8c91e5edfc9da3c4", "alt": "Two panels. Left: a circle for the Earth with a cross at its centre and a small open dot about three quarters of the way to the surface: the centre of mass of the Earth and the Moon. Right: a circle for the Sun with the centre of mass of the Sun and Jupiter a little outside its edge."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-barycentre", "source": "figs/M1/m1-12-barycentre.py", "function": "barycentre", "labels": ["fig:barycentre"], "sha256": "26d8bbdb1653347a45f4bcfe317003b4c49a64cf7fb2a94a8c91e5edfc9da3c4", "sidecar": "26cd7e72b9fd5f4c54673ca6f6febe1a380a08a9bc0044878faf7aa518a2cd66", "alt": "Two panels. Left: a circle for the Earth with a cross at its centre and a small open dot about three quarters of the way to the surface: the centre of mass of the Earth and the Moon. Right: a circle for the Sun with the centre of mass of the Sun and Jupiter a little outside its edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

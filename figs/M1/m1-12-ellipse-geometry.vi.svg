@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.56pt" height="181.22pt" viewBox="0 0 190.56 181.22">
 <!-- figure m1-12-ellipse-geometry from figs/M1/m1-12-ellipse-geometry.py, function ellipse_geometry; fig:ellipse-geometry -->
-<metadata id="m3-figure">{"name": "m1-12-ellipse-geometry", "source": "figs/M1/m1-12-ellipse-geometry.py", "function": "ellipse_geometry", "labels": ["fig:ellipse-geometry"], "sha256": "86ef05b1b020464ffc9bfb19d20e757ff3b6f82f0b83882da91ca71ec37272f7", "alt": "An ellipse with its long axis across. The focus F is to the right of the centre C and the other focus F' to the left. Braces and dashed lines mark the semi-major axis a, the semi-minor axis b, the distance a e from C to F, the nearest distance r_p and the farthest distance r_a, and the half-width p straight above F. A line r from F to a point on the ellipse makes the angle theta with the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-ellipse-geometry", "source": "figs/M1/m1-12-ellipse-geometry.py", "function": "ellipse_geometry", "labels": ["fig:ellipse-geometry"], "sha256": "86ef05b1b020464ffc9bfb19d20e757ff3b6f82f0b83882da91ca71ec37272f7", "sidecar": "98512baa31dd963c8baeb33adffb87baf7aa92dcbdcf04abb17e0d79ed9f5f01", "alt": "An ellipse with its long axis across. The focus F is to the right of the centre C and the other focus F' to the left. Braces and dashed lines mark the semi-major axis a, the semi-minor axis b, the distance a e from C to F, the nearest distance r_p and the farthest distance r_a, and the half-width p straight above F. A line r from F to a point on the ellipse makes the angle theta with the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

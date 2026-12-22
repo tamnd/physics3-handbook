@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-01-lab-calibration.py in Vietnamese.
+'fit': 'khớp'
+'grating': 'cách tử'
+'(a)~calibration': '(a)~hiệu chuẩn'
+'$\lambda - \lambda_\mathrm{fit}\;(\mathrm{nm})$': '$\lambda - \lambda_\mathrm{fit}\;(\mathrm{nm})$'
+'(b)~residuals': '(b)~phần dư'
+'Two panels. Panel a: the wavelength from 380 to 720 nm against the pixel position from 1000 to 3000 px. Five points of the mercury lines lie on a gently bending fitted curve between 1120 and 2074 px. Beyond the last point the fitted curve, drawn dashed, rises above a second, thin curve of the grating equation, and at 2846 px the two differ by about 18 nm. Panel b: the residuals of the five points, between minus 0.6 and plus 0.5 nm, around a zero line, inside a shaded band of plus and minus 0.61 nm.': 'Hai ô. Ô a: bước sóng từ 380 đến 720 nm theo vị trí điểm ảnh từ 1000 đến 3000 px. Năm điểm của các vạch thuỷ ngân nằm trên một đường cong khớp hơi uốn giữa 1120 và 2074 px. Sau điểm cuối, đường cong khớp, vẽ nét đứt, đi lên trên một đường cong mảnh thứ hai của phương trình cách tử, và tại 2846 px hai đường lệch nhau khoảng 18 nm. Ô b: phần dư của năm điểm, từ âm 0,6 đến dương 0,5 nm, quanh một đường không, bên trong một dải tô đậm từ âm 0,61 đến dương 0,61 nm.'

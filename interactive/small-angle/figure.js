@@ -1,10 +1,12 @@
 /* F3, chapter 2, fig:ser-swing-apart. theta/theta0 against t/T0 from 0 to 5 for the pendulum of the slider (ink),
    the pendulum at 10 degrees (grey) and the small-angle motion cos(2 pi t/T0) (dashed), as in the still program
-   figs/F3/f3-02-swing-apart.py: theta'' = -(2 pi)^2 sin theta from rest, RK4 with the step 1e-3 T0. The accent line and
-   dots mark the time of the slider; on the right the two pendulums hang side by side at that time. The period is
-   1/AGM(1, cos(theta0/2)) of eq:ser-period-agm. At 90 degrees and 3.3 T0 it is the still picture. */
+   figs/F3/f3-02-swing-apart.py. The motion and the period come from the WebAssembly bundle of F3 (sims/web/F3), which
+   runs the model of sims/F3/taylor: phbSim.taylor.swing integrates theta'' = -(2 pi)^2 sin theta from rest by RK4 with
+   the step 1e-3 T0, and phbSim.taylor.period is 1/AGM(1, cos(theta0/2)) of eq:ser-period-agm. The accent line and
+   dots mark the time of the slider; on the right the two pendulums hang side by side at that time. At 90 degrees and
+   3.3 T0 it is the still picture. */
 phbFigure("small-angle", (function () {
-  var W2 = 4 * Math.PI * Math.PI, H = 1e-3, NT = 5000, TEND = 5;
+  var RAD = Math.PI / 180, H = 1e-3, NT = 5000, TEND = 5;
   var W = 610, HH = 232, GX0 = 40, GX1 = 370, YT = 30, YB = 182, YL = 1.1;
   var P1 = 450, P2 = 540, PY = 88, L = 54;
 
@@ -18,22 +20,16 @@ phbFigure("small-angle", (function () {
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
   function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dx="1" dy="-3">\u200a</tspan>'; }
-  function agm(a, b) { for (var i = 0, c; i < 40; i++) { c = (a + b) / 2; b = Math.sqrt(a * b); a = c; } return a; }
-  function period(deg) { return 1 / agm(1, Math.cos(deg * Math.PI / 360)); }
+  function period(deg) {
+    var T = phbSim.taylor.period(deg * RAD);
+    if (T === null) throw new Error("the bundle F3 refuses the amplitude " + deg);
+    return T;
+  }
   var cache = {};
   function swing(deg) {                    // theta/theta0 at the times i H, i = 0 .. NT, by RK4 from rest
     if (cache[deg]) return cache[deg];
-    var th = deg * Math.PI / 180, th0 = th, om = 0, out = new Float64Array(NT + 1), i, k1t, k1o, k2t, k2o, k3t, k3o, k4t, k4o;
-    out[0] = 1;
-    for (i = 0; i < NT; i++) {
-      k1t = om; k1o = -W2 * Math.sin(th);
-      k2t = om + H / 2 * k1o; k2o = -W2 * Math.sin(th + H / 2 * k1t);
-      k3t = om + H / 2 * k2o; k3o = -W2 * Math.sin(th + H / 2 * k2t);
-      k4t = om + H * k3o; k4o = -W2 * Math.sin(th + H * k3t);
-      th += H / 6 * (k1t + 2 * k2t + 2 * k3t + k4t);
-      om += H / 6 * (k1o + 2 * k2o + 2 * k3o + k4o);
-      out[i + 1] = th / th0;
-    }
+    var out = phbSim.taylor.swing(deg * RAD, H, NT);
+    if (out === null) throw new Error("the bundle F3 refuses the amplitude " + deg);
     return (cache[deg] = out);
   }
   function X(t) { return GX0 + (GX1 - GX0) * t / TEND; }

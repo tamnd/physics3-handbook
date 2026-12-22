@@ -84,7 +84,7 @@ func TestCommandWritesOutput(t *testing.T) {
 		io.Discard); err != nil {
 		t.Fatal(err)
 	}
-	for _, f := range []string{"sky.csv", "year.csv", "sun-events.csv", "summary.json"} {
+	for _, f := range []string{"sky.csv", "year.csv", "days.csv", "sun-events.csv", "summary.json"} {
 		if _, err := os.Stat(filepath.Join(dir, f)); err != nil {
 			t.Fatal(err)
 		}
@@ -114,6 +114,17 @@ func TestCommandWritesOutput(t *testing.T) {
 		t.Errorf("Sirius crosses the meridian at %s", s.SiriusTransit)
 	}
 	check("Sirius at the meridian", s.SiriusAlt, 90-21.0285-16.75, 0.1)
+	// the noon of 1 January 2027 in Hanoi: the equation of time is -3.3 min at 05:00 UT and the longitude is 0.854
+	// degree east of 105, 3.42 min of time, so the noon is at 12:00 + 3.3 min - 3.4 min, a few seconds before 12:00;
+	// the Sun is then at 90 - 21.03 - 23.0 degrees
+	if !strings.HasPrefix(s.NoonLocal, "2027-01-01 11:59:") {
+		t.Errorf("noon in Hanoi at %s", s.NoonLocal)
+	}
+	check("noon altitude", s.NoonAltDate, 90-21.0285+s.NoonDec, 1e-3)
+	// the Moon on 1 January 2027 at 20:00 in Hanoi (13:00 UT), from data/A1/horizons-moon: lit 0.3302 at 12:00 UT
+	// and 0.3069 at 18:00 UT, so about 0.326 at 13:00, a waning crescent two days after the last quarter
+	check("lit fraction", s.MoonLit, 0.326, 0.006)
+	check("elongation and phase angle", s.MoonElong+s.MoonPhase, 180, 0.2)
 	for _, bad := range [][]string{{"-place", "Atlantis"}, {"-lat", "95"}, {"-lon", "400"}, {"-tz", "20"},
 		{"-date", "2027-13-01"}} {
 		if err := run(bad, io.Discard); err == nil {

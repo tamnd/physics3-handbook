@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="136.47pt" viewBox="0 0 378.13 136.47">
 <!-- figure m2-08-orthogonality from figs/M2/m2-08-orthogonality.py, function orthogonality; fig:stw-orthogonality -->
-<metadata id="m3-figure">{"name": "m2-08-orthogonality", "source": "figs/M2/m2-08-orthogonality.py", "function": "orthogonality", "labels": ["fig:stw-orthogonality"], "sha256": "9166b55fbb4cb3e021dd5d2a469319d8789a966ce00776c6751bd5416be79413", "alt": "Two graphs over the length of a string. Left: the first two modes as thin curves and their product as a thick curve, which is above the axis over the first half and below it over the second half; the two shaded areas are equal, so the total is zero. Right: the second mode and its square, which never goes below the axis; its shaded area is half the length."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-orthogonality", "source": "figs/M2/m2-08-orthogonality.py", "function": "orthogonality", "labels": ["fig:stw-orthogonality"], "sha256": "9166b55fbb4cb3e021dd5d2a469319d8789a966ce00776c6751bd5416be79413", "sidecar": "b7a530943359806436c8a1133be8ed982edc398d37c2de24e3178fb352cc678f", "alt": "Two graphs over the length of a string. Left: the first two modes as thin curves and their product as a thick curve, which is above the axis over the first half and below it over the second half; the two shaded areas are equal, so the total is zero. Right: the second mode and its square, which never goes below the axis; its shaded area is half the length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

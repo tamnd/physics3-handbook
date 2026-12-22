@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure m2-04-beat-energy from figs/M2/m2-04-beat-energy.py, function beat_energy; fig:cpl-beat-energy -->
-<metadata id="m3-figure">{"name": "m2-04-beat-energy", "source": "figs/M2/m2-04-beat-energy.py", "function": "beat_energy", "labels": ["fig:cpl-beat-energy"], "sha256": "56e301426f6022dac4f683db69584de0f1983af5be0c901e80a170d7deb79ae0", "alt": "A graph of the energies of the two pendulums, as fractions of the total from 0 to 1, against time over two beat periods, about 82 seconds. The energy of pendulum 1 starts at nearly 1, falls to zero at half a beat period and rises again. The energy of pendulum 2 starts at zero and rises to nearly 1 at half a beat period. A dashed line, their sum, stays between 0.95 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-beat-energy", "source": "figs/M2/m2-04-beat-energy.py", "function": "beat_energy", "labels": ["fig:cpl-beat-energy"], "sha256": "56e301426f6022dac4f683db69584de0f1983af5be0c901e80a170d7deb79ae0", "sidecar": "8e82d31cff587a6856f30f2ec7c369d16d038083274ea91509033daab9ed4ab6", "alt": "A graph of the energies of the two pendulums, as fractions of the total from 0 to 1, against time over two beat periods, about 82 seconds. The energy of pendulum 1 starts at nearly 1, falls to zero at half a beat period and rises again. The energy of pendulum 2 starts at zero and rises to nearly 1 at half a beat period. A dashed line, their sum, stays between 0.95 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

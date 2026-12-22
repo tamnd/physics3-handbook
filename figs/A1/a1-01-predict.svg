@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.26pt" height="89.26pt" viewBox="0 0 300.26 89.26">
 <!-- figure a1-01-predict from figs/A1/a1-01-predict.py, function predict; fig:sky-predict -->
-<metadata id="m3-figure">{"name": "a1-01-predict", "source": "figs/A1/a1-01-predict.py", "function": "predict", "labels": ["fig:sky-predict"], "sha256": "3f29869536031b750a20b35e9873964aaff862706a64c0f913a106e91473c197", "alt": "A band of the horizon of Hanoi all the way round at 20:00 on 1 January 2027, with north at both ends and east, south and west between, and the altitude up to 90 degrees at the top. The bright stars above the horizon are dots. Star 1, Kochab, is 5 degrees up in the north, below the north celestial pole, a cross 21 degrees up. Star 2, Betelgeuse, is 42 degrees up in the east. Star 3, Canopus, is 2.5 degrees up in the south-south-east."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-predict", "source": "figs/A1/a1-01-predict.py", "function": "predict", "labels": ["fig:sky-predict"], "sha256": "d8efd0235306639af248d71135f05018d7d4d177cad31deaa6ef807277e174ee", "alt": "A band of the horizon of Hanoi all the way round at 20:00 on 1 January 2027, with north at both ends and east, south and west between, and the altitude up to 90 degrees at the top. The bright stars above the horizon are dots. Star 1, Kochab, is 5 degrees up in the north, below the north celestial pole, a cross 21 degrees up. Star 2, Betelgeuse, is 42 degrees up in the east. Star 3, Canopus, is 2.5 degrees up in the south-south-east."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,30 @@
+source: content/Q1-modern-physics/volume.yaml
+source_hash: "805bd11e"
+translator: agent
+reviewed_by: ""
+code: Q1
+title: Vật lí hiện đại
+description: >-
+  Năm 1900 vật lí tính được quỹ đạo của một hành tinh và tốc độ ánh sáng, nhưng không nói được vì sao một que cời nóng phát sáng đỏ rồi trắng. Cuốn sách này theo các phép đo của những năm 1880 đến 1930 đã buộc phải có lí thuyết lượng tử, và bạn tự khớp dữ liệu đã công bố của từng phép đo. Bạn đếm các sóng dừng của ánh sáng trong một hộp và thấy rằng lí thuyết cổ điển cho một năng lượng vô hạn. Bạn suy ra định luật Planck và khớp nó với phổ của bức xạ phông vi sóng vũ trụ từ COBE. Bạn đo hằng số Planck từ hiệu điện thế bắt đầu sáng của các LED, và đo lại từ dữ liệu của Millikan năm 1916. Bạn theo các tia X mất năng lượng cho electron, các hạt alpha bật ngược lại từ lá vàng, và các nguyên tử phân rã ngẫu nhiên. Bạn tiên đoán các vạch của hiđrô từ mẫu nguyên tử Bohr và khớp chúng với Cơ sở dữ liệu Phổ nguyên tử của NIST đến bốn chữ số có nghĩa. Bạn thấy các mức năng lượng trong va chạm của electron với hơi thuỷ ngân, hai vết của các nguyên tử bạc trong một từ trường, và các electron nhiễu xạ trên một tinh thể. Cuốn sách kết thúc bằng bó sóng, hệ thức bất định và một cái nhìn đầu tiên về phương trình Schrödinger, mà Q2 học tiếp. Các bài thực hành dùng một điện thoại, một mảnh đĩa DVD, các LED, một bo mạch nhỏ và đồ dùng trong bếp, không có hiệu điện thế nào trên 9 V ngoài vỏ kín của một máy đếm Geiger, và không có nguồn phóng xạ nào ngoài phông nền và một loại muối thay thế.
+slug: modern-physics
+level: undergraduate
+year: 1
+budget: 660
+prerequisites: [M2, E1]
+math3: []
+units: SI
+status: draft
+chapters:
+  - 01-problems-of-1900
+  - 02-light-and-fast-particles
+  - 03-heat-radiation
+  - 04-photoelectric-effect
+  - 05-compton-effect
+  - 06-nucleus
+  - 07-radioactivity
+  - 08-bohr-model
+  - 09-franck-hertz
+  - 10-space-quantization
+  - 11-matter-waves
+  - 12-wave-packets
+  - 13-schrodinger-equation

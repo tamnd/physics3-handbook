@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.46pt" height="100.08pt" viewBox="0 0 375.46 100.08">
 <!-- figure m2-02-underdamped from figs/M2/m2-02-underdamped.py, function underdamped; fig:dmp-underdamped -->
-<metadata id="m3-figure">{"name": "m2-02-underdamped", "source": "figs/M2/m2-02-underdamped.py", "function": "underdamped", "labels": ["fig:dmp-underdamped"], "sha256": "2ba676a1f2388b3450806c50dd1794a1881f2e269faf4e4949d3408dc2b03365", "alt": "A graph of displacement against time over six periods. The curve oscillates, and its swings shrink. Two dashed curves, the envelope, close in from above and below like a funnel and touch the oscillation near each turning point. A brace marks the time between two maxima, the period of the damped motion."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-underdamped", "source": "figs/M2/m2-02-underdamped.py", "function": "underdamped", "labels": ["fig:dmp-underdamped"], "sha256": "2ba676a1f2388b3450806c50dd1794a1881f2e269faf4e4949d3408dc2b03365", "sidecar": "46f7dde28cd546b9dd601d4b46f8a4f9f2d65b920851983652082b90a10e97b0", "alt": "A graph of displacement against time over six periods. The curve oscillates, and its swings shrink. Two dashed curves, the envelope, close in from above and below like a funnel and touch the oscillation near each turning point. A brace marks the time between two maxima, the period of the damped motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

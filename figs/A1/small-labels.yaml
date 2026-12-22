@@ -1,0 +1,8 @@
+# F007 of phb check: the pictures of figs/A1/ whose 9 pt labels printed under 8.9 pt on 2026-12-22,
+# each with the start of the sha256 in its record and the size of its labels in print. An entry holds until
+# the program of its figure changes and the figure is drawn again: then draw the figure at the width of its
+# place (docs/figures.md of physics3-agent), and remove the line. Add no line.
+a1-01-exr-pole-cities: 60796125b69f 8.2
+a1-01-exr-pole-cities.vi: 60796125b69f 8.2
+a1-01-star-distances.vi: 8a190e6931d8 8.3
+a1-front-kit-map.vi: 2c6afbf62c6f 8.8

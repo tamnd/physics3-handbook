@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.62pt" height="179.18pt" viewBox="0 0 301.62 179.18">
 <!-- figure f3-02-dipole from figs/F3/f3-02-dipole.py, function dipole; fig:ser-dipole -->
-<metadata id="m3-figure">{"name": "f3-02-dipole", "source": "figs/F3/f3-02-dipole.py", "function": "dipole", "labels": ["fig:ser-dipole"], "sha256": "f4a53f0eeeaadb8fa2c32d323ca8b54da153b2dd40d490690a9633e78c47b3c2", "alt": "A graph on log-log axes of the field on the axis of a dipole, in units of p over 4 pi epsilon 0 d cubed, against r over d from 0.6 to 30. The far field, dashed, is a straight line that falls by three powers of ten for each power of ten in r over d. The exact field, solid, lies above it near the dipole, where it rises steeply toward r = d/2, and joins it farther out. A dot marks r = 5 d, where the two differ by 2 percent and already look the same."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-dipole", "source": "figs/F3/f3-02-dipole.py", "function": "dipole", "labels": ["fig:ser-dipole"], "sha256": "f4a53f0eeeaadb8fa2c32d323ca8b54da153b2dd40d490690a9633e78c47b3c2", "sidecar": "e995f34314bd424ca6947c8af5ff96bb4fd5e23c0ad432c02d5c131b2aeb1249", "alt": "A graph on log-log axes of the field on the axis of a dipole, in units of p over 4 pi epsilon 0 d cubed, against r over d from 0.6 to 30. The far field, dashed, is a straight line that falls by three powers of ten for each power of ten in r over d. The exact field, solid, lies above it near the dipole, where it rises steeply toward r = d/2, and joins it farther out. A dot marks r = 5 d, where the two differ by 2 percent and already look the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.14pt" height="156.75pt" viewBox="0 0 187.14 156.75">
 <!-- figure m1-10-exr-l-bracket from figs/M1/m1-10-exr-l-bracket.py, function bracket; fig:exr-l-bracket -->
-<metadata id="m3-figure">{"name": "m1-10-exr-l-bracket", "source": "figs/M1/m1-10-exr-l-bracket.py", "function": "bracket", "labels": ["fig:exr-l-bracket"], "sha256": "9bfaf559f1267d59e092cd298b470fcf8fc304377522a9b98e064ed7a4c7dd1c", "alt": "An L-shaped plate. One arm lies along the bottom, 40 centimetres long and 10 centimetres high; the other arm rises along the left side to a height of 40 centimetres, 10 centimetres wide. The outer corner is O at the bottom left. A dashed line across the corner of the L cuts the plate into a long bottom rectangle and a shorter upright rectangle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-l-bracket", "source": "figs/M1/m1-10-exr-l-bracket.py", "function": "bracket", "labels": ["fig:exr-l-bracket"], "sha256": "9bfaf559f1267d59e092cd298b470fcf8fc304377522a9b98e064ed7a4c7dd1c", "sidecar": "250f5e609b608cc71c7dac70f9b200272dc1e1c5e6bbe44ce3a421b8f879da9d", "alt": "An L-shaped plate. One arm lies along the bottom, 40 centimetres long and 10 centimetres high; the other arm rises along the left side to a height of 40 centimetres, 10 centimetres wide. The outer corner is O at the bottom left. A dashed line across the corner of the L cuts the plate into a long bottom rectangle and a shorter upright rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

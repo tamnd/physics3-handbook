@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure e1-02-lines-dipole from figs/E1/e1-02-lines-dipole.py, function dipole; fig:efl-lines-dipole -->
-<metadata id="m3-figure">{"name": "e1-02-lines-dipole", "source": "figs/E1/e1-02-lines-dipole.py", "function": "dipole", "labels": ["fig:efl-lines-dipole"], "sha256": "0d0a56c655c3cff5a675ed96a78595d956a57bd79ee42efbca01a5f76d962373", "alt": "The field lines of a positive charge on the left and a negative charge of the same size on the right. The lines leave the positive charge in all directions and curve round to end on the negative charge. The lines between the charges are short and close together; the outer ones make wide loops."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-lines-dipole", "source": "figs/E1/e1-02-lines-dipole.py", "function": "dipole", "labels": ["fig:efl-lines-dipole"], "sha256": "0d0a56c655c3cff5a675ed96a78595d956a57bd79ee42efbca01a5f76d962373", "sidecar": "fcc392b2ea8c96563b92fde0c8412c38ceb225d80a5a94b06f8f9e70df43944f", "alt": "The field lines of a positive charge on the left and a negative charge of the same size on the right. The lines leave the positive charge in all directions and curve round to end on the negative charge. The lines between the charges are short and close together; the outer ones make wide loops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

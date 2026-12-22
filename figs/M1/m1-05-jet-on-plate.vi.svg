@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.92pt" height="96.01pt" viewBox="0 0 357.92 96.01">
 <!-- figure m1-05-jet-on-plate from figs/M1/m1-05-jet-on-plate.py, function jet; fig:jet-on-plate -->
-<metadata id="m3-figure">{"name": "m1-05-jet-on-plate", "source": "figs/M1/m1-05-jet-on-plate.py", "function": "jet", "labels": ["fig:jet-on-plate"], "sha256": "e27dd9b388dbc6d086b73483facc302d9c1bc6e1c549df1784bc8f8213c454f1", "alt": "Left: a jet of water comes from a nozzle at the left, hits a flat plate and spreads up and down along it; the jet pushes the plate to the right with the force m-dot v. Right: a cup turns the water back to the left at the same speed, and the force doubles to 2 m-dot v."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-jet-on-plate", "source": "figs/M1/m1-05-jet-on-plate.py", "function": "jet", "labels": ["fig:jet-on-plate"], "sha256": "e27dd9b388dbc6d086b73483facc302d9c1bc6e1c549df1784bc8f8213c454f1", "sidecar": "c255b7206a5775ab40cb15b1eb938802f7a2b8e0d3e83c31834ea0850afc1ff6", "alt": "Left: a jet of water comes from a nozzle at the left, hits a flat plate and spreads up and down along it; the jet pushes the plate to the right with the force m-dot v. Right: a cup turns the water back to the left at the same speed, and the force doubles to 2 m-dot v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

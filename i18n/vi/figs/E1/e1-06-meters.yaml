@@ -1,0 +1,4 @@
+# The labels of figs/E1/e1-06-meters.py in Vietnamese.
+'in series': 'nối tiếp'
+'in parallel': 'song song'
+'A circuit. A battery on the left drives a current I round a loop. Along the top wire are an ammeter, a circle with the letter A, and then the resistor R1, one after the other, so the current goes through both. On the right the resistor R2 goes down from the top wire to the bottom wire, and a voltmeter, a circle with the letter V, is joined across R2 by two wires from its two ends. The ammeter is in series; the voltmeter is in parallel.': 'Một mạch điện. Một pin ở bên trái làm một dòng điện I chạy quanh một vòng mạch. Trên dây phía trên có một ampe kế, một vòng tròn với chữ A, rồi tới điện trở R1, nối tiếp nhau, nên dòng điện đi qua cả hai. Ở bên phải, điện trở R2 đi xuống từ dây phía trên tới dây phía dưới, và một vôn kế, một vòng tròn với chữ V, được mắc giữa hai đầu của R2 bằng hai dây. Ampe kế mắc nối tiếp; vôn kế mắc song song.'

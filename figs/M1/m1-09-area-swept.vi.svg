@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.71pt" height="151.86pt" viewBox="0 0 235.71 151.86">
 <!-- figure m1-09-area-swept from figs/M1/m1-09-area-swept.py, function swept; fig:area-swept -->
-<metadata id="m3-figure">{"name": "m1-09-area-swept", "source": "figs/M1/m1-09-area-swept.py", "function": "swept", "labels": ["fig:area-swept"], "sha256": "13c3316cc47b2a48934c62aec35b004dd8f7b7a0f71a7492d8b0c78f1409e1d5", "alt": "A curved path passes round a point O. An arrow r goes from O to the particle on the path, and a short arrow v dt goes along the path to a nearby point. The thin triangle between O, the particle and the nearby point is shaded and labelled dA."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-area-swept", "source": "figs/M1/m1-09-area-swept.py", "function": "swept", "labels": ["fig:area-swept"], "sha256": "13c3316cc47b2a48934c62aec35b004dd8f7b7a0f71a7492d8b0c78f1409e1d5", "sidecar": "01eec5c1736e4146acde3836e47c8457e576cc17773b215056582c755ae0dc7e", "alt": "A curved path passes round a point O. An arrow r goes from O to the particle on the path, and a short arrow v dt goes along the path to a nearby point. The thin triangle between O, the particle and the nearby point is shaded and labelled dA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

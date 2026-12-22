@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-06-loop.py in Vietnamese.
+'(a)~the loop in a flow': '(a)~vòng kín trong dòng chảy'
+'against': 'ngược'
+'with': 'cùng'
+'(b)~$v_x$ grows with $y$': '(b)~$v_x$ tăng theo $y$'
+'Two drawings of a small square loop. (a) A square with one corner at x, y and the sides Delta x and Delta y, with arrows round it counterclockwise. At the middle of each side a black arrow of the flow v points in some direction, and a coloured arrow along the side shows its part along the side. (b) A flow to the right that is faster higher up: a short arrow to the right along the bottom side, which runs with the loop, and a longer arrow to the right along the top side, which runs against the loop.': 'Hai hình vẽ một vòng kín vuông nhỏ. (a) Một hình vuông có một góc tại x, y và các cạnh Delta x và Delta y, với các mũi tên đi quanh nó ngược chiều kim đồng hồ. Tại trung điểm mỗi cạnh một mũi tên đen của dòng chảy v chỉ theo một hướng nào đó, và một mũi tên tô màu dọc theo cạnh cho thấy phần của nó dọc theo cạnh. (b) Một dòng chảy sang phải, càng lên cao càng nhanh: một mũi tên ngắn sang phải dọc cạnh dưới, chạy cùng chiều vòng, và một mũi tên dài hơn sang phải dọc cạnh trên, chạy ngược chiều vòng.'

@@ -14,6 +14,10 @@ $$ V(x, y, z) = kq\left(\frac{1}{\sqrt{x^2 + y^2 + (z - a)^2}} - \frac{1}{\sqrt{
 At $z = 0$ the two roots are equal, so $V = 0$ on the whole plane. Far from the charge both terms go to zero. Below the plane, in the metal, the field is zero; the image is only a way to compute the field above. @fig:cap-image-lines shows the field lines of the charge and its image.
 :::
 
+::: lean der:cap-image
+Lean checks this derivation for any real $k$, $q$ and $a$. For the potential @eq:cap-image, it shows that $V = 0$ at each point of the plane $z = 0$. It also shows that $V$ tends to $0$ on each line parallel to the $z$ axis as $z$ tends to infinity. That the image gives the field above the plane is not in Lean.
+:::
+
 ::: figure fig:cap-image-lines {fig=e1-05-image-lines width=0.8 interactive=images-drag}
 The field lines of a positive charge at the height $a$ above a grounded metal plane. All the lines end on the plane, at right angles to it. They are the lines of the charge and its image, drawn dashed below the plane, where the real field is zero.
 :::

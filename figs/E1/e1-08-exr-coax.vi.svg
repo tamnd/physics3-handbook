@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140.14pt" height="140.14pt" viewBox="0 0 140.14 140.14">
 <!-- figure e1-08-exr-coax from figs/E1/e1-08-exr-coax.py, function coax; fig:bsv-exr-coax -->
-<metadata id="m3-figure">{"name": "e1-08-exr-coax", "source": "figs/E1/e1-08-exr-coax.py", "function": "coax", "labels": ["fig:bsv-exr-coax"], "sha256": "e7094b280df8c411b9878fb22f2181960d960a7cc887e5e667bcf2bb66dcfad6", "alt": "A cross-section of a coaxial cable: a small disc at the centre, of radius a, filled with dots for a current out of the page, and a thin ring of radius b with crosses on it for a current into the page. The space between them is empty."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-exr-coax", "source": "figs/E1/e1-08-exr-coax.py", "function": "coax", "labels": ["fig:bsv-exr-coax"], "sha256": "e7094b280df8c411b9878fb22f2181960d960a7cc887e5e667bcf2bb66dcfad6", "sidecar": "71271870785a6cc23bea4d45f8a6678d22886307aa83c70f379cb48f08ae6be4", "alt": "A cross-section of a coaxial cable: a small disc at the centre, of radius a, filled with dots for a current out of the page, and a thin ring of radius b with crosses on it for a current into the page. The space between them is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

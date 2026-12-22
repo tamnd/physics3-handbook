@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m2-04-mode-arrows from figs/M2/m2-04-mode-arrows.py, function mode_arrows; fig:cpl-mode-arrows -->
-<metadata id="m3-figure">{"name": "m2-04-mode-arrows", "source": "figs/M2/m2-04-mode-arrows.py", "function": "mode_arrows", "labels": ["fig:cpl-mode-arrows"], "sha256": "3c438d4b20dc246f6881f6ddb0d52de86127464a4d2b7e10e5be1782a6c9d503", "alt": "Two rows, each with two blocks between two walls, joined by three springs. Top row, mode 1: both blocks are moved the same distance to the right, and arrows above them point right; the middle spring has its length at rest. Bottom row, mode 2: block 1 is moved to the right and block 2 the same distance to the left, with arrows that point toward each other; a dot marks the middle of the middle spring, which stays fixed."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-mode-arrows", "source": "figs/M2/m2-04-mode-arrows.py", "function": "mode_arrows", "labels": ["fig:cpl-mode-arrows"], "sha256": "3c438d4b20dc246f6881f6ddb0d52de86127464a4d2b7e10e5be1782a6c9d503", "sidecar": "fd8945701fa5b5fe11c053b12e53b2a90a88a1197656201d4167743d8747d078", "alt": "Two rows, each with two blocks between two walls, joined by three springs. Top row, mode 1: both blocks are moved the same distance to the right, and arrows above them point right; the middle spring has its length at rest. Bottom row, mode 2: block 1 is moved to the right and block 2 the same distance to the left, with arrows that point toward each other; a dot marks the middle of the middle spring, which stays fixed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

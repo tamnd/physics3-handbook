@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="164.71pt" viewBox="0 0 301.97 164.71">
 <!-- figure m1-04-slope-components from figs/M1/m1-04-slope-components.py, function components; fig:slope-components -->
-<metadata id="m3-figure">{"name": "m1-04-slope-components", "source": "figs/M1/m1-04-slope-components.py", "function": "components", "labels": ["fig:slope-components"], "sha256": "624d473a34ffd2b593bfbd0e5880b8dde9987a3f8214fa3772171f6cfcc7c4c9", "alt": "A slope that rises at theta. From a point on the slope the weight F sub g points straight down. Dashed lines split it into two arrows: F sub g sine theta down the slope and F sub g cosine theta into the slope, at a right angle to each other. The angle between the weight and the line across the slope is marked theta."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-slope-components", "source": "figs/M1/m1-04-slope-components.py", "function": "components", "labels": ["fig:slope-components"], "sha256": "624d473a34ffd2b593bfbd0e5880b8dde9987a3f8214fa3772171f6cfcc7c4c9", "sidecar": "f239c7d7645cf2b442a5857c8e584383d9f799a2255048e4d9f8d47fb816a464", "alt": "A slope that rises at theta. From a point on the slope the weight F sub g points straight down. Dashed lines split it into two arrows: F sub g sine theta down the slope and F sub g cosine theta into the slope, at a right angle to each other. The angle between the weight and the line across the slope is marked theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

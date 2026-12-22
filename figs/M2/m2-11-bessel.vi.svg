@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.35pt" height="157.25pt" viewBox="0 0 306.35 157.25">
 <!-- figure m2-11-bessel from figs/M2/m2-11-bessel.py, function bessel; fig:wsp-bessel -->
-<metadata id="m3-figure">{"name": "m2-11-bessel", "source": "figs/M2/m2-11-bessel.py", "function": "bessel", "labels": ["fig:wsp-bessel"], "sha256": "88c06018628ab4a5cfa4ddcf2d2fcde49b7482611f9621d3d88eb8aff6967666", "alt": "Three wavy curves against x from 0 to 10. J0 starts at 1, J1 and J2 start at 0. Each oscillates with a slowly shrinking height and crosses zero at points that are not evenly spaced at first. The zeros are marked: J0 at 2.405, 5.520 and 8.654; J1 at 3.832 and 7.016; J2 at 5.136 and 8.417."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-bessel", "source": "figs/M2/m2-11-bessel.py", "function": "bessel", "labels": ["fig:wsp-bessel"], "sha256": "88c06018628ab4a5cfa4ddcf2d2fcde49b7482611f9621d3d88eb8aff6967666", "sidecar": "5abe0304bb770c8600819b805d6a68a68a9bae8643ff0ddba8aa000554996445", "alt": "Three wavy curves against x from 0 to 10. J0 starts at 1, J1 and J2 start at 0. Each oscillates with a slowly shrinking height and crosses zero at points that are not evenly spaced at first. The zeros are marked: J0 at 2.405, 5.520 and 8.654; J1 at 3.832 and 7.016; J2 at 5.136 and 8.417."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

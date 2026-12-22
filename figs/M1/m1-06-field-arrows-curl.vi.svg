@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.44pt" height="181.33pt" viewBox="0 0 346.44 181.33">
 <!-- figure m1-06-field-arrows-curl from figs/M1/m1-06-field-arrows-curl.py, function curl; fig:field-arrows-curl -->
-<metadata id="m3-figure">{"name": "m1-06-field-arrows-curl", "source": "figs/M1/m1-06-field-arrows-curl.py", "function": "curl", "labels": ["fig:field-arrows-curl"], "sha256": "cd2ede09deb40777b61ae25017be7f2b25954fbe4f91b6c962e9048d866cdaeb", "alt": "Two square plots of arrows. Left: the arrows of the field F1 = c(y, x) point away from the origin along one diagonal and toward it along the other; thin hyperbolas, the curves of constant potential, cross the arrows at right angles. Right: the arrows of the field F2 = c(-y, x) circle the origin counterclockwise, and a circle of radius R is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-field-arrows-curl", "source": "figs/M1/m1-06-field-arrows-curl.py", "function": "curl", "labels": ["fig:field-arrows-curl"], "sha256": "cd2ede09deb40777b61ae25017be7f2b25954fbe4f91b6c962e9048d866cdaeb", "sidecar": "2ebd89b69bb8b63c854d1b563eee312c8eec653938ae1153b2959540d47e2591", "alt": "Two square plots of arrows. Left: the arrows of the field F1 = c(y, x) point away from the origin along one diagonal and toward it along the other; thin hyperbolas, the curves of constant potential, cross the arrows at right angles. Right: the arrows of the field F2 = c(-y, x) circle the origin counterclockwise, and a circle of radius R is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

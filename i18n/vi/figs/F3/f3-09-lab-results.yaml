@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-09-lab-results.py in Vietnamese.
+'model': 'mô hình'
+'spot 2': 'chỗ 2'
+'spot 1': 'chỗ 1'
+'$I = 31.93^\circ$': '$I = 31{,}93^\circ$'
+'A graph of the down part Z of the field, from 22 to 26 microtesla, against the horizontal part H, from 37 to 41 microtesla. A dashed line from the lower left to the upper right is the inclination of the model, 31.93 degrees. A cross on it marks the model at Hanoi, H = 38.79 and Z = 24.17. The filled dot of spot 2, with error bars of about 0.25 in each direction, sits on the cross. The open dot of spot 1 lies to the right and below, at H = 39.5 and Z = 23.2, outside its error bars from the line.': 'Một đồ thị phần hướng xuống Z của trường, từ 22 đến 26 micrôtesla, theo phần nằm ngang H, từ 37 đến 41 micrôtesla. Một đường nét đứt từ dưới bên trái lên trên bên phải là góc từ khuynh của mô hình, 31,93 độ. Một dấu chữ thập trên nó đánh dấu mô hình tại Hà Nội, H = 38,79 và Z = 24,17. Chấm đặc của chỗ 2, với các thanh sai số khoảng 0,25 theo mỗi hướng, nằm trên dấu chữ thập. Chấm rỗng của chỗ 1 nằm ở bên phải và phía dưới, tại H = 39,5 và Z = 23,2, ngoài các thanh sai số của nó so với đường thẳng.'

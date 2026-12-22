@@ -1,0 +1,31 @@
+source: content/F2-measurement-and-uncertainty/volume.yaml
+source_hash: "494a1939"
+translator: agent
+reviewed_by: ""
+code: F2
+title: Phép đo và độ bất định
+description: >-
+  Một phép đo không có độ bất định thì chưa phải là một kết quả. Cuốn sách này dạy phương pháp mà các phòng thí nghiệm và các viện đo lường quốc gia dùng, GUM (Hướng dẫn biểu thị độ bất định của phép đo), trên chính các phép đo của bạn và trên dữ liệu thật. Bạn đọc một thang đo và nói điều mà nó không cho biết, lặp lại một số đọc và thấy giá trị trung bình đáng tin đến đâu, đếm các biến cố ngẫu nhiên và gặp phân bố Gauss và phân bố Poisson. Rồi bạn lập một bảng ngân sách độ bất định, truyền độ bất định qua một mô hình bằng các hệ số độ nhạy và bằng hiệp phương sai của các đại lượng đầu vào có chung một sai số, kết hợp các kết quả bằng trung bình có trọng số, khớp một đường thẳng bằng bình phương tối thiểu và kiểm tra xem mô hình có khớp không. Một phép truyền Monte Carlo kiểm tra phương pháp tuyến tính ở nơi nó sai, và lịch sử các hằng số của tự nhiên cho thấy những sai số hệ thống mà không công thức nào tìm ra. Cuối sách, bạn đo g bằng một chiếc điện thoại dao động như một con lắc, với đầy đủ bảng ngân sách, một phép kiểm tra Monte Carlo và một độ bất định mở rộng, rồi so sánh nó với trọng lực chuẩn của Trái Đất tại nơi bạn ở.
+slug: measurement-and-uncertainty
+level: undergraduate
+year: 1
+budget: 328
+prerequisites: [S23]
+math3: [P1]
+units: SI
+status: draft
+# lean_lib: F2 waits until physics3-lean exports its ties of Physics3.F2 to lean/book.json.
+chapters:
+  - 01-why-measure
+  - 02-reading-an-instrument
+  - 03-repeated-measurements
+  - 04-distributions
+  - 05-uncertainty-budget
+  - 06-propagation
+  - 07-correlation
+  - 08-combining-measurements
+  - 09-straight-line-fit
+  - 10-goodness-of-fit
+  - 11-monte-carlo
+  - 12-systematic-errors
+  - 13-reporting-a-result

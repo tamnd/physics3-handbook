@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="387.21pt" height="121.65pt" viewBox="0 0 387.21 121.65">
 <!-- figure m1-06-work-constant-force from figs/M1/m1-06-work-constant-force.py, function sledge; fig:work-constant-force -->
-<metadata id="m3-figure">{"name": "m1-06-work-constant-force", "source": "figs/M1/m1-06-work-constant-force.py", "function": "sledge", "labels": ["fig:work-constant-force"], "sha256": "4348c2675f00a7816b5cb151c03edacd329b79e7f56d0074e56db6bb874f5843", "alt": "Left: a sledge on flat snow, pulled by a rope that rises to the right at the angle theta. An arrow below shows the displacement to the right. Right: the free-body diagram, a dot with four arrows: the tension up and to the right at theta, the normal force up, the weight down and the friction to the left. A dashed arrow shows the part of the tension along the motion, F_T cos theta."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-work-constant-force", "source": "figs/M1/m1-06-work-constant-force.py", "function": "sledge", "labels": ["fig:work-constant-force"], "sha256": "72b04d9df298e40120712cf64b4f4bc5217d0fd04d2af9d800eb2eb20936304c", "alt": "Left: a sledge on flat snow, pulled by a rope that rises to the right at the angle theta. An arrow below shows the displacement to the right. Right: the free-body diagram, a dot with four arrows: the tension up and to the right at theta, the normal force up, the weight down and the friction to the left. A dashed arrow shows the part of the tension along the motion, F_T cos theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

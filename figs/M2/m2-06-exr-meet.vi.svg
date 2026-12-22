@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.29pt" height="158.3pt" viewBox="0 0 372.29 158.3">
 <!-- figure m2-06-exr-meet from figs/M2/m2-06-exr-meet.py, function meet; fig:weq-exr-meet -->
-<metadata id="m3-figure">{"name": "m2-06-exr-meet", "source": "figs/M2/m2-06-exr-meet.py", "function": "meet", "labels": ["fig:weq-exr-meet"], "sha256": "5c2fd2ee17f7a60afbf7f376e6da73a4f5a71717b979ad527d3a33e8173bc51c", "alt": "The displacement y in centimetres against the place x in metres at the time zero, from minus 2 to 2 metres, with a fine grid. An upward triangle 2 centimetres tall stands on the base from minus 1.5 to minus 0.5 metres, with an arrow labelled v pointing right. A downward triangle 1 centimetre deep hangs below the base from 0.5 to 1.5 metres, with an arrow labelled v pointing left. The string is flat elsewhere."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-exr-meet", "source": "figs/M2/m2-06-exr-meet.py", "function": "meet", "labels": ["fig:weq-exr-meet"], "sha256": "5c2fd2ee17f7a60afbf7f376e6da73a4f5a71717b979ad527d3a33e8173bc51c", "sidecar": "3c2bf04846e726c62bd8b64cd6054ab0c8689ef67726b5e2ec344f765e0bf844", "alt": "The displacement y in centimetres against the place x in metres at the time zero, from minus 2 to 2 metres, with a fine grid. An upward triangle 2 centimetres tall stands on the base from minus 1.5 to minus 0.5 metres, with an arrow labelled v pointing right. A downward triangle 1 centimetre deep hangs below the base from 0.5 to 1.5 metres, with an arrow labelled v pointing left. The string is flat elsewhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

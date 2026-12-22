@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.27pt" height="86.65pt" viewBox="0 0 136.27 86.65">
 <!-- figure e1-09-exr-two-state from figs/E1/e1-09-exr-two-state.py, function two_state; fig:mmt-exr-two-state -->
-<metadata id="m3-figure">{"name": "e1-09-exr-two-state", "source": "figs/E1/e1-09-exr-two-state.py", "function": "two_state", "labels": ["fig:mmt-exr-two-state"], "sha256": "d3327ea9db5a154c3de7d380dfe5aaf298e8598ecd5e4e3075a78e7be59bd214", "alt": "Two curves of the mean moment along the field, as a fraction of the moment, against x from 0 to 3. The straight line x rises without limit and leaves the top of the graph at x = 2. The curve tanh x follows the line near the origin, then bends over and approaches 1. A dot marks x = 1.68 on each curve."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-exr-two-state", "source": "figs/E1/e1-09-exr-two-state.py", "function": "two_state", "labels": ["fig:mmt-exr-two-state"], "sha256": "adbfe7383863458e3c2136fe0fd7efaceb071cc2f66e87cb3e324d37baffd3a8", "alt": "Two curves of the mean moment along the field, as a fraction of the moment, against x from 0 to 3. The straight line x rises without limit and leaves the top of the graph at x = 2. The curve tanh x follows the line near the origin, then bends over and approaches 1. A dot marks x = 1.68 on each curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

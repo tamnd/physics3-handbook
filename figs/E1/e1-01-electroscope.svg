@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.39pt" height="145.1pt" viewBox="0 0 352.39 145.1">
 <!-- figure e1-01-electroscope from figs/E1/e1-01-electroscope.py, function electroscope; fig:chg-electroscope -->
-<metadata id="m3-figure">{"name": "e1-01-electroscope", "source": "figs/E1/e1-01-electroscope.py", "function": "electroscope", "labels": ["fig:chg-electroscope"], "sha256": "37a2b64df4bb25cab47366899eea9fe8ccf7b0e801e5c96f944a0d38d3d4b52b", "alt": "Three panels of a foil electroscope: a metal ball on a rod through an insulating stopper into a jar, with two thin leaves at the bottom. Panel a: neutral, the leaves hang together. Panel b: charged by contact with negative charge, the leaves carry negative charge and spread. Panel c: a negative rod is held near the ball without touching; the ball becomes positive, the leaves become negative and spread, though the whole electroscope is neutral."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-electroscope", "source": "figs/E1/e1-01-electroscope.py", "function": "electroscope", "labels": ["fig:chg-electroscope"], "sha256": "8fedb39afbe4f1a282142051514b88de6d005f7819c43dd81d53ad0b2ff7d709", "alt": "Three panels of a foil electroscope: a metal ball on a rod through an insulating stopper into a jar, with two thin leaves at the bottom. Panel a: neutral, the leaves hang together. Panel b: charged by contact with negative charge, the leaves carry negative charge and spread. Panel c: a negative rod is held near the ball without touching; the ball becomes positive, the leaves become negative and spread, though the whole electroscope is neutral."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

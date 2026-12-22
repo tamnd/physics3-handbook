@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.76pt" height="223.15pt" viewBox="0 0 285.76 223.15">
 <!-- figure e1-01-triboelectric from figs/E1/e1-01-triboelectric.py, function tribo; fig:chg-triboelectric -->
-<metadata id="m3-figure">{"name": "e1-01-triboelectric", "source": "figs/E1/e1-01-triboelectric.py", "function": "tribo", "labels": ["fig:chg-triboelectric"], "sha256": "ca250ce247ff805b3205a66b331f7ea1362711e199f3e4c56ac6a1d75d375076", "alt": "A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example on the right shows that hair rubbed with a balloon becomes positive and the balloon negative."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-triboelectric", "source": "figs/E1/e1-01-triboelectric.py", "function": "tribo", "labels": ["fig:chg-triboelectric"], "sha256": "2bc1fdf9ad325bf09a76553b4f7d763cdc4d4cab9b7672c13b2aa2f12e22b5c2", "alt": "A vertical ladder of materials. From the top, the positive end: glass, human hair, nylon, wool, silk, paper, cotton, rubber, polyester, polyethylene, PVC, PTFE at the bottom, the negative end. An example on the right shows that hair rubbed with a balloon becomes positive and the balloon negative."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

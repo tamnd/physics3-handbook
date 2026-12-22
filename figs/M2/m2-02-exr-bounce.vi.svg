@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.09pt" height="107.27pt" viewBox="0 0 371.09 107.27">
 <!-- figure m2-02-exr-bounce from figs/M2/m2-02-exr-bounce.py, function exr_bounce; fig:dmp-exr-bounce -->
-<metadata id="m3-figure">{"name": "m2-02-exr-bounce", "source": "figs/M2/m2-02-exr-bounce.py", "function": "exr_bounce", "labels": ["fig:dmp-exr-bounce"], "sha256": "06a74a131348bed442bc4be70ae05d2fdb74e5480106afa60fdb499f1a70d355", "alt": "A graph of the displacement of a car body against time from 0 to 2 seconds, in units of the first push x zero. The curve starts at 1, crosses zero, dips to minus 0.25 at 0.45 seconds, comes back to a small positive bump near 0.9 seconds and settles. A dotted line marks minus 0.25."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-bounce", "source": "figs/M2/m2-02-exr-bounce.py", "function": "exr_bounce", "labels": ["fig:dmp-exr-bounce"], "sha256": "06a74a131348bed442bc4be70ae05d2fdb74e5480106afa60fdb499f1a70d355", "sidecar": "d5baad49a5faa15fceea641afaf28b63c63e3e069810fa9572403b0f933773d6", "alt": "A graph of the displacement of a car body against time from 0 to 2 seconds, in units of the first push x zero. The curve starts at 1, crosses zero, dips to minus 0.25 at 0.45 seconds, comes back to a small positive bump near 0.9 seconds and settles. A dotted line marks minus 0.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

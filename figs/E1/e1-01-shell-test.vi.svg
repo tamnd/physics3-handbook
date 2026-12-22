@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.57pt" height="124.06pt" viewBox="0 0 378.57 124.06">
 <!-- figure e1-01-shell-test from figs/E1/e1-01-shell-test.py, function shell_test; fig:chg-shell-test -->
-<metadata id="m3-figure">{"name": "e1-01-shell-test", "source": "figs/E1/e1-01-shell-test.py", "function": "shell_test", "labels": ["fig:chg-shell-test"], "sha256": "368c532d5ceba93a2936d711f4662c06b44fd5a6a233c7166f61e25c6cd11b33", "alt": "Three panels. Panel a: a small metal sphere on an insulating support inside a larger hollow sphere made of two hemispheres; a wire connects them, and the outer sphere carries positive charge on its outer surface. Panel b: the wire is removed. Panel c: the hemispheres are opened and taken away, and an electroscope touched to the inner sphere shows no charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-shell-test", "source": "figs/E1/e1-01-shell-test.py", "function": "shell_test", "labels": ["fig:chg-shell-test"], "sha256": "07b8117a2d28d7292a3f54d7ff70ad516668bfcc44c14ff5f6ea68c18667e093", "sidecar": "9060e7d18e44f5d405e8dbecd865c46ae83f1034c121b22d0f9326ddf4173543", "alt": "Three panels. Panel a: a small metal sphere on an insulating support inside a larger hollow sphere made of two hemispheres; a wire connects them, and the outer sphere carries positive charge on its outer surface. Panel b: the wire is removed. Panel c: the hemispheres are opened and taken away, and an electroscope touched to the inner sphere shows no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

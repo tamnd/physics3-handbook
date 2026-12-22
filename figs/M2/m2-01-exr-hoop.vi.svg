@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.68pt" height="162.23pt" viewBox="0 0 301.68 162.23">
 <!-- figure m2-01-exr-hoop from figs/M2/m2-01-exr-hoop.py, function hoop; fig:sho-exr-hoop -->
-<metadata id="m3-figure">{"name": "m2-01-exr-hoop", "source": "figs/M2/m2-01-exr-hoop.py", "function": "hoop", "labels": ["fig:sho-exr-hoop"], "sha256": "03c470e3f621fe60764e75cb97f050fbb842c80f11278cfb9d9c702b15221c08", "alt": "(a) A thin ring hangs on a nail at its top. Its centre is marked as the centre of mass, and a line from the nail to the centre is labelled R. (b) A flat disc of the same radius hangs on a pin through a hole at its edge, with its centre marked as the centre of mass and a line from the pin to the centre labelled R."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-hoop", "source": "figs/M2/m2-01-exr-hoop.py", "function": "hoop", "labels": ["fig:sho-exr-hoop"], "sha256": "03c470e3f621fe60764e75cb97f050fbb842c80f11278cfb9d9c702b15221c08", "sidecar": "95a03c1a358e6e60e70b73bc1b33b63dfb65f1525467494966b0865be0c8f7cd", "alt": "(a) A thin ring hangs on a nail at its top. Its centre is marked as the centre of mass, and a line from the nail to the centre is labelled R. (b) A flat disc of the same radius hangs on a pin through a hole at its edge, with its centre marked as the centre of mass and a line from the pin to the centre labelled R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

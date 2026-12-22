@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-01-diatomic.py in Vietnamese.
+'3 terms': '3 số hạng'
+'(a)~translation': '(a)~tịnh tiến'
+'2 terms': '2 số hạng'
+'(b)~rotation': '(b)~quay'
+'2 terms: kinetic, potential': '2 số hạng: động năng, thế năng'
+'(c)~vibration': '(c)~dao động'
+'Three panels of a molecule of two atoms joined by a spring. Panel a, translation: arrows along x, y and z from the centre of the molecule, three degrees of freedom. Panel b, rotation: curved arrows for rotation about two axes at right angles to the bond, two degrees of freedom; the axis along the bond is drawn dashed with no arrow. Panel c, vibration: the two atoms move apart and together along the bond, one degree of freedom with two quadratic terms.': 'Ba hình của một phân tử gồm hai nguyên tử nối với nhau bằng một lò xo. Hình a, tịnh tiến: các mũi tên dọc theo x, y và z từ tâm phân tử, ba bậc tự do. Hình b, quay: các mũi tên cong cho chuyển động quay quanh hai trục vuông góc với liên kết, hai bậc tự do; trục dọc theo liên kết vẽ nét đứt, không có mũi tên. Hình c, dao động: hai nguyên tử đi ra xa nhau và lại gần nhau dọc theo liên kết, một bậc tự do với hai số hạng bậc hai.'

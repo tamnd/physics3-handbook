@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.57pt" height="157.34pt" viewBox="0 0 204.57 157.34">
 <!-- figure m2-08-lab-string-fit from figs/M2/m2-08-lab-string-fit.py, function lab_string_fit; fig:stw-lab-string-fit -->
-<metadata id="m3-figure">{"name": "m2-08-lab-string-fit", "source": "figs/M2/m2-08-lab-string-fit.py", "function": "lab_string_fit", "labels": ["fig:stw-lab-string-fit"], "sha256": "e0d3a98e8a4ce578e304fc908e52bbd63eddbeafec039e352ed0518fc3c6c114", "alt": "Simulated readings. A graph of the frequency in hertz, from 0 to 500, against the number of loops n, from 0 to 6. Six dots, at 79, 151, 232, 308, 384 and 464 hertz, lie on a straight line that starts at the origin. The slope of the line is the frequency of one loop, 77 hertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-lab-string-fit", "source": "figs/M2/m2-08-lab-string-fit.py", "function": "lab_string_fit", "labels": ["fig:stw-lab-string-fit"], "sha256": "1860c7a92e1e4f95f5d96866b3507ab2a05f01a99de45184e8a9b3d17d2a325b", "sidecar": "00716746e9c3ca82e9002cba4a10a013b2fc1217b638372d84e94f7eb434ede4", "alt": "Simulated readings. A graph of the frequency in hertz, from 0 to 500, against the number of loops n, from 0 to 6. Six dots, at 79, 151, 232, 308, 384 and 464 hertz, lie on a straight line that starts at the origin. The slope of the line is the frequency of one loop, 77 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

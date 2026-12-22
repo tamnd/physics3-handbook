@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.2pt" height="139.83pt" viewBox="0 0 258.2 139.83">
 <!-- figure m1-03-mass-by-acceleration from figs/M1/m1-03-force-and-mass.py, function mass_by_acceleration; fig:mass-by-acceleration -->
-<metadata id="m3-figure">{"name": "m1-03-mass-by-acceleration", "source": "figs/M1/m1-03-force-and-mass.py", "function": "mass_by_acceleration", "labels": ["fig:mass-by-acceleration"], "sha256": "50270aded85ebee8db0b5f73b79c1c4deb978c1393e208bb7d1ea162ea04d3b3", "alt": "The same spring at the same stretch pulls a standard cart of 1.00 kilogram and an unknown cart; the accelerations are 0.60 and 0.40 metres per second squared."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-mass-by-acceleration", "source": "figs/M1/m1-03-force-and-mass.py", "function": "mass_by_acceleration", "labels": ["fig:mass-by-acceleration"], "sha256": "50270aded85ebee8db0b5f73b79c1c4deb978c1393e208bb7d1ea162ea04d3b3", "sidecar": "6ceb3244862117440ee12ec73bd38b5148ce68387e6670c5a5b1188ba0bb4df0", "alt": "The same spring at the same stretch pulls a standard cart of 1.00 kilogram and an unknown cart; the accelerations are 0.60 and 0.40 metres per second squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

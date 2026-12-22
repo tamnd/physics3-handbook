@@ -1,11 +1,11 @@
 source: content/F3-mathematical-methods-for-physics-i/02-series/chapter.yaml
-source_hash: "a83a41fc"
+source_hash: "d4dbe349"
 translator: agent
 reviewed_by: ""
 title: Đạo hàm và chuỗi
 budget: 28
 concepts: [small-parameter, leading-order, harmonic-approximation]
 figures: [f3-02-opening, f3-02-predict, f3-02-tangent, f3-02-differences, f3-02-phone-drop, f3-02-lift-pressure, f3-02-best-polynomial, f3-02-sin-taylor, f3-02-binomial, f3-02-exp-taylor, f3-02-log-radius, f3-02-gravity-height, f3-02-dipole, f3-02-kinetic, f3-02-sin-error, f3-02-error-orders, f3-02-alternating, f3-02-pendulum-geometry, f3-02-integrand, f3-02-period-series, f3-02-swing-apart, f3-02-parabola-minimum, f3-02-pendulum-potential, f3-02-lennard-jones, f3-02-lab-setup, f3-02-lab-results, f3-02-misc-more-terms, f3-02-misc-noise, f3-02-exr-ball, f3-02-exr-horizon, f3-02-exr-dipole-side, f3-02-exr-charges, f3-02-exr-wgs84, f3-02-exr-large-amplitude]
-sims: []
+sims: [taylor]
 data: []
 sources: [galilei1638, huygens1986, taylor1715, staacks2018, rahman1964, ashby2003, nima2000, nelson1986, feynman1963, dyson1952, fan2023, cox1984]

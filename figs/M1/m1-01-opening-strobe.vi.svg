@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.78pt" height="254.67pt" viewBox="0 0 378.78 254.67">
 <!-- figure m1-01-opening-strobe from figs/M1/m1-01-opening-strobe.py, function opening; fig:opening-strobe -->
-<metadata id="m3-figure">{"name": "m1-01-opening-strobe", "source": "figs/M1/m1-01-opening-strobe.py", "function": "opening", "labels": ["fig:opening-strobe"], "sha256": "37762ceba068a667e273c94c0722dc5e82eebab0f7c5602104f95cfc9191afa1", "alt": "Left: ten images of a ball beside a vertical ruler marked from 0 to 100 centimetres; the gaps between images grow as the ball falls. Right: the ten distances plotted against time from 0 to 0.45 s lie on a curve that gets steeper."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-opening-strobe", "source": "figs/M1/m1-01-opening-strobe.py", "function": "opening", "labels": ["fig:opening-strobe"], "sha256": "37762ceba068a667e273c94c0722dc5e82eebab0f7c5602104f95cfc9191afa1", "sidecar": "9bce959213379ebe20e1eefa822d61a0bca223085a7e542cf36aaa386b611e08", "alt": "Left: ten images of a ball beside a vertical ruler marked from 0 to 100 centimetres; the gaps between images grow as the ball falls. Right: the ten distances plotted against time from 0 to 0.45 s lie on a curve that gets steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

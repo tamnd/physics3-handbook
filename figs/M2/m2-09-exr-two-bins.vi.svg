@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.29pt" height="148.71pt" viewBox="0 0 375.29 148.71">
 <!-- figure m2-09-exr-two-bins from figs/M2/m2-09-exr-two-bins.py, function exr_two_bins; fig:fou-exr-two-bins -->
-<metadata id="m3-figure">{"name": "m2-09-exr-two-bins", "source": "figs/M2/m2-09-exr-two-bins.py", "function": "exr_two_bins", "labels": ["fig:fou-exr-two-bins"], "sha256": "da6ddf362976ae368bc8174684d9a4a65e20ff28a96239b181cee5c58177524f", "alt": "Thirteen bars, one every 2 hertz from 428 to 452 hertz. The two tallest are at 440 hertz, 0.687 volts, and at 442 hertz, 0.294 volts. The others are much shorter and fall off on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-exr-two-bins", "source": "figs/M2/m2-09-exr-two-bins.py", "function": "exr_two_bins", "labels": ["fig:fou-exr-two-bins"], "sha256": "da6ddf362976ae368bc8174684d9a4a65e20ff28a96239b181cee5c58177524f", "sidecar": "a691485113c2c15716ebacc143ad78c715a41da7f7e7db1daca5f546684389fe", "alt": "Thirteen bars, one every 2 hertz from 428 to 452 hertz. The two tallest are at 440 hertz, 0.687 volts, and at 442 hertz, 0.294 volts. The others are much shorter and fall off on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

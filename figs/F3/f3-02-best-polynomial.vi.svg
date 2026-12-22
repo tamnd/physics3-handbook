@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.34pt" height="184.81pt" viewBox="0 0 296.34 184.81">
 <!-- figure f3-02-best-polynomial from figs/F3/f3-02-best-polynomial.py, function best; fig:ser-best-polynomial -->
-<metadata id="m3-figure">{"name": "f3-02-best-polynomial", "source": "figs/F3/f3-02-best-polynomial.py", "function": "best", "labels": ["fig:ser-best-polynomial"], "sha256": "da3a3f826d17fa71537034e05e840f7e8a4cafe74286bb90966450cb4ffcd7bd", "alt": "A graph of cos x for x from minus 3 to 3, a solid wave with its crest of 1 at x = 0, and three dashed curves through the same crest. The constant line at 1, order 0, touches the curve only at x = 0. The parabola, order 2, follows the curve to about x = plus or minus 0.5 and then falls away below it, out of the graph. The quartic, order 4, follows the curve to about x = plus or minus 1, and then bends up again."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-best-polynomial", "source": "figs/F3/f3-02-best-polynomial.py", "function": "best", "labels": ["fig:ser-best-polynomial"], "sha256": "da3a3f826d17fa71537034e05e840f7e8a4cafe74286bb90966450cb4ffcd7bd", "sidecar": "bbf0d90802f8aa6a943cf1e20c4d244bdb1844178dc533323606feb25759dedf", "alt": "A graph of cos x for x from minus 3 to 3, a solid wave with its crest of 1 at x = 0, and three dashed curves through the same crest. The constant line at 1, order 0, touches the curve only at x = 0. The parabola, order 2, follows the curve to about x = plus or minus 0.5 and then falls away below it, out of the graph. The quartic, order 4, follows the curve to about x = plus or minus 1, and then bends up again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

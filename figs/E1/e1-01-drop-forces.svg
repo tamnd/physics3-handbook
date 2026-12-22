@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.28pt" height="184.25pt" viewBox="0 0 298.28 184.25">
 <!-- figure e1-01-drop-forces from figs/E1/e1-01-drop-forces.py, function drop_forces; fig:chg-drop-forces -->
-<metadata id="m3-figure">{"name": "e1-01-drop-forces", "source": "figs/E1/e1-01-drop-forces.py", "function": "drop_forces", "labels": ["fig:chg-drop-forces"], "sha256": "d8a83789262cf88ffc1748a3c4034265a141922f6ae87ef3db39f560e38c4460", "alt": "Two free-body diagrams of an oil drop. In the first, the drop falls at speed v1: the weight mg points down and the drag 6 pi eta a v1 points up, with equal lengths. In the second, the drop rises at speed v2: the electric force qV/d points up; the weight mg and the drag 6 pi eta a v2 both point down, and the up arrow equals the two down arrows together."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-drop-forces", "source": "figs/E1/e1-01-drop-forces.py", "function": "drop_forces", "labels": ["fig:chg-drop-forces"], "sha256": "ec4f26005edc7c2358c455363e95ec0f9c4f7ead909da00daa4673f08bef1bb1", "alt": "Two free-body diagrams of an oil drop. In the first, the drop falls at speed v1: the weight mg points down and the drag 6 pi eta a v1 points up, with equal lengths. In the second, the drop rises at speed v2: the electric force qV/d points up; the weight mg and the drag 6 pi eta a v2 both point down, and the up arrow equals the two down arrows together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

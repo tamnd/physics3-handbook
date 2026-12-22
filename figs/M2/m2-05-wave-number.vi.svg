@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="113.12pt" viewBox="0 0 378.1 113.12">
 <!-- figure m2-05-wave-number from figs/M2/m2-05-wave-number.py, function wave_number; fig:chn-wave-number -->
-<metadata id="m3-figure">{"name": "m2-05-wave-number", "source": "figs/M2/m2-05-wave-number.py", "function": "wave_number", "labels": ["fig:chn-wave-number"], "sha256": "8c60dea39cfdac1e2165079a7abc81e95e7143d95feb194a97a368cffccf82fa", "alt": "A sine curve between two walls 11 spacings apart, with three half waves, and ten dots on it, one for each block. A double arrow above the curve marks one wavelength, lambda equals 2 L over 3, from the left wall to the second crossing. Below the axis, the spacing a between two blocks is marked, where the phase k x grows by k a."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-wave-number", "source": "figs/M2/m2-05-wave-number.py", "function": "wave_number", "labels": ["fig:chn-wave-number"], "sha256": "8c60dea39cfdac1e2165079a7abc81e95e7143d95feb194a97a368cffccf82fa", "sidecar": "6c60109d1d39d81caa903a4fc9de171b904d3f806455ba6947fd30b6960bfaaa", "alt": "A sine curve between two walls 11 spacings apart, with three half waves, and ten dots on it, one for each block. A double arrow above the curve marks one wavelength, lambda equals 2 L over 3, from the left wall to the second crossing. Below the axis, the spacing a between two blocks is marked, where the phase k x grows by k a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

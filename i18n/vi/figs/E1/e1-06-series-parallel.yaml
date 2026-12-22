@@ -1,0 +1,6 @@
+# The labels of figs/E1/e1-06-series-parallel.py in Vietnamese.
+'$R_\text{eq} = R_1 + R_2$': '$R_\text{eq} = R_1 + R_2$'
+'$1/R_\text{eq} = 1/R_1 + 1/R_2$': '$1/R_\text{eq} = 1/R_1 + 1/R_2$'
+'(a)~series': '(a)~nối tiếp'
+'(b)~parallel': '(b)~song song'
+'Two circuits, each with a battery on the left. In the first, two resistors R1 and R2 sit one after the other in the top wire, so the one current I goes through both; the voltages V1 and V2 across them add up. In the second, two resistors R1 and R2 stand side by side between the top wire and the bottom wire, each across the battery; the current I from the battery splits into I1 and I2.': 'Hai mạch điện, mỗi mạch có một pin ở bên trái. Trong mạch thứ nhất, hai điện trở R1 và R2 nằm nối tiếp nhau trên dây phía trên, nên cùng một dòng điện I đi qua cả hai; các hiệu điện thế V1 và V2 trên chúng cộng lại. Trong mạch thứ hai, hai điện trở R1 và R2 đứng cạnh nhau giữa dây phía trên và dây phía dưới, mỗi điện trở mắc giữa hai cực của pin; dòng điện I từ pin chia thành I1 và I2.'

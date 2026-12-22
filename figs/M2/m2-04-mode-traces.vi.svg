@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.25pt" height="225.43pt" viewBox="0 0 369.25 225.43">
 <!-- figure m2-04-mode-traces from figs/M2/m2-04-mode-traces.py, function mode_traces; fig:cpl-mode-traces -->
-<metadata id="m3-figure">{"name": "m2-04-mode-traces", "source": "figs/M2/m2-04-mode-traces.py", "function": "mode_traces", "labels": ["fig:cpl-mode-traces"], "sha256": "b6f531c05d65fd182f5a6917645ec58abbb18e671b1c1a8d06199309932db870", "alt": "Four graphs of displacement in centimetres against time from 0 to 3 seconds. Left column, mode 1: x 1 and x 2 are the same cosine of amplitude 2 centimetres, with about 4.8 swings in 3 seconds. Right column, mode 2: x 1 is a cosine of amplitude 2 centimetres with about 5.6 swings in 3 seconds, and x 2 is the same curve upside down."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-mode-traces", "source": "figs/M2/m2-04-mode-traces.py", "function": "mode_traces", "labels": ["fig:cpl-mode-traces"], "sha256": "b6f531c05d65fd182f5a6917645ec58abbb18e671b1c1a8d06199309932db870", "sidecar": "b4fe74ff105609f8da0cafad894e7c75d3e2cf8b2b7fb9033272060079de5441", "alt": "Four graphs of displacement in centimetres against time from 0 to 3 seconds. Left column, mode 1: x 1 and x 2 are the same cosine of amplitude 2 centimetres, with about 4.8 swings in 3 seconds. Right column, mode 2: x 1 is a cosine of amplitude 2 centimetres with about 5.6 swings in 3 seconds, and x 2 is the same curve upside down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

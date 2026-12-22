@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="142.45pt" height="154.19pt" viewBox="0 0 142.45 154.19">
 <!-- figure m1-10-exr-ladder-person from figs/M1/m1-10-exr-ladder-person.py, function ladder_person; fig:exr-ladder-person -->
-<metadata id="m3-figure">{"name": "m1-10-exr-ladder-person", "source": "figs/M1/m1-10-exr-ladder-person.py", "function": "ladder_person", "labels": ["fig:exr-ladder-person"], "sha256": "5b9f5c10564175dc2bb90c22143a1330e16a5679b674bbe60db70f18019090ca", "alt": "A ladder leans at 65 degrees against a smooth wall on the right. A person stands on it 3.0 metres from the foot, measured along the ladder, which is 5.0 metres long."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-ladder-person", "source": "figs/M1/m1-10-exr-ladder-person.py", "function": "ladder_person", "labels": ["fig:exr-ladder-person"], "sha256": "5b9f5c10564175dc2bb90c22143a1330e16a5679b674bbe60db70f18019090ca", "sidecar": "a50778c6eaf08ad801e6585e94bd552a3953ea86052ace32846c90abc1d8b583", "alt": "A ladder leans at 65 degrees against a smooth wall on the right. A person stands on it 3.0 metres from the foot, measured along the ladder, which is 5.0 metres long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

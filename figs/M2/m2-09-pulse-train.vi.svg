@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.3pt" height="213.37pt" viewBox="0 0 372.3 213.37">
 <!-- figure m2-09-pulse-train from figs/M2/m2-09-pulse-train.py, function pulse_train; fig:fou-pulse-train -->
-<metadata id="m3-figure">{"name": "m2-09-pulse-train", "source": "figs/M2/m2-09-pulse-train.py", "function": "pulse_train", "labels": ["fig:fou-pulse-train"], "sha256": "386f40113bf565110c592afa5a2e419bae2d4832adceef7c63ca01f798b32186", "alt": "Three rows. On the left, a train of rectangular pulses of the same width, with the pulses 2, 4 and 8 widths apart from the top row to the bottom row. On the right, the spectrum of each train as bars under the same dashed curve, which has its peak at zero frequency and its first zeros at plus and minus one over the width. From row to row the bars come twice as close together, and in the last row they almost fill the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-pulse-train", "source": "figs/M2/m2-09-pulse-train.py", "function": "pulse_train", "labels": ["fig:fou-pulse-train"], "sha256": "386f40113bf565110c592afa5a2e419bae2d4832adceef7c63ca01f798b32186", "sidecar": "a8cfcf2d1754d7735b623e5a16b65aeebc77f653940fa611ab1e2b398148b59c", "alt": "Three rows. On the left, a train of rectangular pulses of the same width, with the pulses 2, 4 and 8 widths apart from the top row to the bottom row. On the right, the spectrum of each train as bars under the same dashed curve, which has its peak at zero frequency and its first zeros at plus and minus one over the width. From row to row the bars come twice as close together, and in the last row they almost fill the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

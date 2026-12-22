@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.15pt" height="85.18pt" viewBox="0 0 183.15 85.18">
 <!-- figure m1-06-exr-block-spring-rough from figs/M1/m1-06-exr-block-spring-rough.py, function block; fig:exr-block-spring-rough -->
-<metadata id="m3-figure">{"name": "m1-06-exr-block-spring-rough", "source": "figs/M1/m1-06-exr-block-spring-rough.py", "function": "block", "labels": ["fig:exr-block-spring-rough"], "sha256": "1e02338c833280e58f38cd49148800809f44aec6bb62bbd0cc22ea38a8e94341", "alt": "A wall on the left, a compressed spring and a block on a hatched rough floor. Below, an x axis with 0 at the place where the spring has its natural length, and the block held at x equal to minus 0.20 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-exr-block-spring-rough", "source": "figs/M1/m1-06-exr-block-spring-rough.py", "function": "block", "labels": ["fig:exr-block-spring-rough"], "sha256": "1727ec6664a739b0bae0ff4b8e9ba83852ca434e14c5adddfdd39a41067de38f", "sidecar": "699b54dc3f2568490d47492c734bc8513719859ab5f990607a989e882d6c2c70", "alt": "A wall on the left, a compressed spring and a block on a hatched rough floor. Below, an x axis with 0 at the place where the spring has its natural length, and the block held at x equal to minus 0.20 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

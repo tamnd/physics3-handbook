@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.71pt" height="162.65pt" viewBox="0 0 352.71 162.65">
 <!-- figure e1-09-rod-current from figs/E1/e1-09-rod-current.py, function rod; fig:mmt-rod-current -->
-<metadata id="m3-figure">{"name": "e1-09-rod-current", "source": "figs/E1/e1-09-rod-current.py", "function": "rod", "labels": ["fig:mmt-rod-current"], "sha256": "108cf247804ee102851d5249cf55ba9e0d8d714b81d3d46cc71cc115ae216ed8", "alt": "(a) An upright rod with an arrow M pointing up inside it. Rings of current go round its side, counterclockwise seen from the top, labelled K b equals M. (b) A coil with the same shape and many turns, with the current I in its wire going round the same way, labelled N over l times I equals M."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-rod-current", "source": "figs/E1/e1-09-rod-current.py", "function": "rod", "labels": ["fig:mmt-rod-current"], "sha256": "108cf247804ee102851d5249cf55ba9e0d8d714b81d3d46cc71cc115ae216ed8", "sidecar": "316cd0cf93b844f474073513be85d989631fcff1f5f3eafb401a1f832809172f", "alt": "(a) An upright rod with an arrow M pointing up inside it. Rings of current go round its side, counterclockwise seen from the top, labelled K b equals M. (b) A coil with the same shape and many turns, with the current I in its wire going round the same way, labelled N over l times I equals M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

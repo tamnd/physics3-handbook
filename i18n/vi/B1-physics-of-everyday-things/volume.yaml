@@ -1,0 +1,29 @@
+source: content/B1-physics-of-everyday-things/volume.yaml
+source_hash: "b8b1b180"
+translator: agent
+reviewed_by: ""
+code: B1
+title: Vật lí của những điều thường ngày
+description: >-
+  Vật lí không chỉ ở trong phòng thí nghiệm. Nó ở trong đường cong của một cú sút phạt, trong thời gian luộc chín một quả trứng, trong tiếng đàn guitar, trong những đám mây trên nhà bạn và trong nhịp tim của bạn. Cuốn sách này lấy mười hai điều mà bạn thấy hằng ngày và giải thích mỗi điều bằng một mô hình mà bạn tự kiểm tra. Bạn quay video một quả bóng xoáy và tìm lực Magnus, đo cú nhảy của mình bằng cảm biến gia tốc của điện thoại, và nghe tiếng nảy của một quả bóng squash lạnh và một quả bóng squash ấm. Bạn tìm hiểu vì sao một chiếc xe đạp đứng vững, vì sao một quả trứng rộng gấp đôi cần thời gian luộc lâu gấp bốn lần, và một thanh sô-cô-la trong lò vi sóng cho ta tốc độ ánh sáng như thế nào. Bạn tìm nhiệt độ sôi của nước trên núi, làm cho nước dâng lên giữa hai tấm kính, lên dây một dây đàn guitar bằng một chiếc cân nhà bếp, đo góc của cầu vồng, tìm độ cao của mây bằng một trạm thời tiết tại nhà, và thử một vùng biến dạng bằng một quả trứng. Phần cơ học lấy từ M1 và được dùng ở đây, không dạy lại. Mỗi bài thực hành có một khung với các quy tắc an toàn, và các bài thực hành trong bếp cần có người lớn đi cùng.
+slug: physics-of-everyday-things
+level: undergraduate
+year: 1
+budget: 538
+prerequisites: [M1]
+math3: [N1]
+units: SI
+status: draft
+chapters:
+  - 01-kicks-and-throws
+  - 02-running-and-jumping
+  - 03-bounces-and-collisions
+  - 04-the-body-as-an-engine
+  - 05-bicycles-and-balance
+  - 06-cooking
+  - 07-boiling-freezing-and-pressure
+  - 08-water-at-small-scales
+  - 09-music
+  - 10-colour-and-light
+  - 11-weather-at-home
+  - 12-safety

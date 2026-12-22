@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.85pt" height="114.03pt" viewBox="0 0 294.85 114.03">
 <!-- figure m1-04-ex-boat-post from figs/M1/m1-04-ex-boat-post.py, function boat_post; fig:ex-boat-post -->
-<metadata id="m3-figure">{"name": "m1-04-ex-boat-post", "source": "figs/M1/m1-04-ex-boat-post.py", "function": "boat_post", "labels": ["fig:ex-boat-post"], "sha256": "e6bdce9c8503c9a1e4b8f3fa09301956414675b048e1cde4b5db75610a1c01f7", "alt": "A view from above. A round post stands on the quay, near its edge. A rope comes from the left, where a hand holds it with 50 newtons, wraps three times around the post, and goes to the right across the edge of the quay to a boat in the water, which pulls with 4.0 kilonewtons. A curved arrow around the post marks the angle theta of the wraps."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ex-boat-post", "source": "figs/M1/m1-04-ex-boat-post.py", "function": "boat_post", "labels": ["fig:ex-boat-post"], "sha256": "e6bdce9c8503c9a1e4b8f3fa09301956414675b048e1cde4b5db75610a1c01f7", "sidecar": "2ef84dedf7524a6259136ed443efc1a7610c85b3a1029c14a06672fa3225a25e", "alt": "A view from above. A round post stands on the quay, near its edge. A rope comes from the left, where a hand holds it with 50 newtons, wraps three times around the post, and goes to the right across the edge of the quay to a boat in the water, which pulls with 4.0 kilonewtons. A curved arrow around the post marks the angle theta of the wraps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.51pt" height="117.11pt" viewBox="0 0 250.51 117.11">
 <!-- figure e1-05-exr-network from figs/E1/e1-05-exr-network.py, function exr_network; fig:cap-exr-network -->
-<metadata id="m3-figure">{"name": "e1-05-exr-network", "source": "figs/E1/e1-05-exr-network.py", "function": "exr_network", "labels": ["fig:cap-exr-network"], "sha256": "ad826a9a9d583cce1b55a3743327cd8139f940f9a0e48f34f605ee24581410ec", "alt": "A circuit. A 10 volt battery on the left. The top wire splits into two branches: the upper branch has C1 of 1.0 microfarad and C2 of 3.0 microfarads one after the other, and the lower branch has C3 of 2.0 microfarads. The branches join again, and the wire goes through C4 of 4.0 microfarads on the right side and back to the battery."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-network", "source": "figs/E1/e1-05-exr-network.py", "function": "exr_network", "labels": ["fig:cap-exr-network"], "sha256": "ad826a9a9d583cce1b55a3743327cd8139f940f9a0e48f34f605ee24581410ec", "sidecar": "7801569a73b106b295ae07bbe03b42dedfde176a664bde0fbc6143bd24d9131e", "alt": "A circuit. A 10 volt battery on the left. The top wire splits into two branches: the upper branch has C1 of 1.0 microfarad and C2 of 3.0 microfarads one after the other, and the lower branch has C3 of 2.0 microfarads. The branches join again, and the wire goes through C4 of 4.0 microfarads on the right side and back to the battery."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

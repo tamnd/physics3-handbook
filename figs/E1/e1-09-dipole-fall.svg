@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.9pt" height="159.24pt" viewBox="0 0 375.9 159.24">
 <!-- figure e1-09-dipole-fall from figs/E1/e1-09-dipole-fall.py, function fall; fig:mmt-dipole-fall -->
-<metadata id="m3-figure">{"name": "e1-09-dipole-fall", "source": "figs/E1/e1-09-dipole-fall.py", "function": "fall", "labels": ["fig:mmt-dipole-fall"], "sha256": "d1fb68ed8c544cf8845053d7ffe4993f8d35da107ffa5447caf24c2949d0d752", "alt": "(a) The field lines of a small magnet at the centre, with a point P at a distance r and at an angle theta from the axis. At P the field has a part along r and a part across it, and their sum is drawn as an arrow. (b) A log-log graph of the field against distance from 1 to 30 loop radii, on the axis and in the middle plane of a current loop. Far from the loop both exact curves lie on straight dashed lines of slope minus three; near the loop they bend away from them."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-dipole-fall", "source": "figs/E1/e1-09-dipole-fall.py", "function": "fall", "labels": ["fig:mmt-dipole-fall"], "sha256": "5b6973cd159287e0c8eb59f6c31db8218015113994d9c69e63344b1e788b6f66", "alt": "(a) The field lines of a small magnet at the centre, with a point P at a distance r and at an angle theta from the axis. At P the field has a part along r and a part across it, and their sum is drawn as an arrow. (b) A log-log graph of the field against distance from 1 to 30 loop radii, on the axis and in the middle plane of a current loop. Far from the loop both exact curves lie on straight dashed lines of slope minus three; near the loop they bend away from them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

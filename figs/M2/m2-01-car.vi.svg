@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="119.94pt" viewBox="0 0 377.39 119.94">
 <!-- figure m2-01-car from figs/M2/m2-01-car.py, function car; fig:sho-car -->
-<metadata id="m3-figure">{"name": "m2-01-car", "source": "figs/M2/m2-01-car.py", "function": "car", "labels": ["fig:sho-car"], "sha256": "48affb6fb472f6202cd4ed1b74f11a226ff91d5c8fb78a05a04520d47747dd10", "alt": "(a) A side view of a car standing on the ground. Above each of its two visible wheels a coil spring joins the axle to the body of the car. (b) The model: a block labelled m stands on a vertical spring labelled k on the ground. A dashed line above the top of the spring marks where the top was with no load; the gap between the dashed line and the top of the spring is Delta."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-car", "source": "figs/M2/m2-01-car.py", "function": "car", "labels": ["fig:sho-car"], "sha256": "48affb6fb472f6202cd4ed1b74f11a226ff91d5c8fb78a05a04520d47747dd10", "sidecar": "a5c780144f1f96c1088db89b08b00633f1b94e3a4d4fe7dd24b8e8b457aae12f", "alt": "(a) A side view of a car standing on the ground. Above each of its two visible wheels a coil spring joins the axle to the body of the car. (b) The model: a block labelled m stands on a vertical spring labelled k on the ground. A dashed line above the top of the spring marks where the top was with no load; the gap between the dashed line and the top of the spring is Delta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

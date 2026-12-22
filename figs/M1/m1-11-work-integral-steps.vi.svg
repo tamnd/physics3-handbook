@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.19pt" height="145.29pt" viewBox="0 0 185.19 145.29">
 <!-- figure m1-11-work-integral-steps from figs/M1/m1-11-work-integral-steps.py, function steps; fig:work-integral-steps -->
-<metadata id="m3-figure">{"name": "m1-11-work-integral-steps", "source": "figs/M1/m1-11-work-integral-steps.py", "function": "steps", "labels": ["fig:work-integral-steps"], "sha256": "6e0d7f70cda22e3117d40f6a4fa8f0ed2dd4d9078291388f091280240e7b8c29", "alt": "A mass M at the centre, and a curved path from a point A at a distance r A to a point B at a larger distance r B. The path is replaced by a staircase of small steps: steps straight out along the radius, and steps across it on circles about M. An arrow toward M shows the force on a step across: it is at right angles to the step, so it does no work there."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-work-integral-steps", "source": "figs/M1/m1-11-work-integral-steps.py", "function": "steps", "labels": ["fig:work-integral-steps"], "sha256": "6e0d7f70cda22e3117d40f6a4fa8f0ed2dd4d9078291388f091280240e7b8c29", "sidecar": "2c627b4668430ebac1f2274252ec5aa85cf5835034516827e97045686de65d0e", "alt": "A mass M at the centre, and a curved path from a point A at a distance r A to a point B at a larger distance r B. The path is replaced by a staircase of small steps: steps straight out along the radius, and steps across it on circles about M. An arrow toward M shows the force on a step across: it is at right angles to the step, so it does no work there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

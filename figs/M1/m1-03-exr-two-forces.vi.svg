@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.67pt" height="129.85pt" viewBox="0 0 175.67 129.85">
 <!-- figure m1-03-exr-two-forces from figs/M1/m1-03-problems.py, function two_forces; fig:exr-two-forces -->
-<metadata id="m3-figure">{"name": "m1-03-exr-two-forces", "source": "figs/M1/m1-03-problems.py", "function": "two_forces", "labels": ["fig:exr-two-forces"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "alt": "Top view of a body on a table with two forces: 6.0 newtons along x and 8.0 newtons at 60 degrees to x."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-two-forces", "source": "figs/M1/m1-03-problems.py", "function": "two_forces", "labels": ["fig:exr-two-forces"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "sidecar": "41ae3d846ce80d1ae8b1435b8bf5253c8b03edd9b2c44cb08e7ba8e9aaa926fb", "alt": "Top view of a body on a table with two forces: 6.0 newtons along x and 8.0 newtons at 60 degrees to x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

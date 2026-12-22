@@ -1,0 +1,11 @@
+# The labels of figs/F2/f2-01-caesium-clock.py in Vietnamese.
+'oven': 'lò'
+'state selector': 'bộ chọn trạng thái'
+'microwave cavity': 'hốc vi sóng'
+'detector': 'đầu dò'
+'atoms': 'nguyên tử'
+'quartz oscillator': 'bộ dao động thạch anh'
+'tune': 'chỉnh'
+'divider': 'bộ chia tần'
+'ticks: one per second': 'nhịp: mỗi giây một nhịp'
+'A row of five boxes along a beam of atoms, drawn as an arrow from left to right: an oven, a state selector, a microwave cavity, a second state selector and a detector. Below, a box for the quartz oscillator sends microwaves of 9 192 631 770 Hz up into the cavity, and an arrow from the detector back down to the oscillator is labelled tune. A second arrow from the oscillator goes to a divider, which gives the clock ticks, one per second.': 'Một hàng năm ô dọc theo một chùm nguyên tử, vẽ thành một mũi tên từ trái sang phải: một lò, một bộ chọn trạng thái, một hốc vi sóng, một bộ chọn trạng thái thứ hai và một đầu dò. Bên dưới, một ô cho bộ dao động thạch anh gửi vi sóng 9 192 631 770 Hz lên hốc, và một mũi tên từ đầu dò quay xuống bộ dao động được ghi chỉnh. Một mũi tên thứ hai từ bộ dao động đi tới một bộ chia tần, bộ này cho các nhịp của đồng hồ, mỗi giây một nhịp.'

@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-01-outlier.py in Vietnamese.
+'first reading': 'lần đọc đầu'
+'measured again': 'đo lại'
+'A graph of position x in metres from 0 to 2.5 against time t in seconds from 0 to 5. Three points with short error bars lie on a straight rising line. The point at 3 seconds is far above the line. A hollow point at 3 seconds sits on the line and is marked ''measured again''.': 'Đồ thị vị trí x tính bằng mét từ 0 đến 2,5 theo thời gian t tính bằng giây từ 0 đến 5. Ba điểm có thanh sai số ngắn nằm trên một đường thẳng đi lên. Điểm ở 3 giây nằm cao hơn hẳn đường thẳng. Một điểm rỗng ở 3 giây nằm trên đường thẳng và được ghi ''đo lại''.'

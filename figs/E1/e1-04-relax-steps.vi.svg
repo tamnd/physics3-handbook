@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.35pt" height="227.76pt" viewBox="0 0 310.35 227.76">
 <!-- figure e1-04-relax-steps from figs/E1/e1-04-relax-steps.py, function relax_steps; fig:pot-relax-steps -->
-<metadata id="m3-figure">{"name": "e1-04-relax-steps", "source": "figs/E1/e1-04-relax-steps.py", "function": "relax_steps", "labels": ["fig:pot-relax-steps"], "sha256": "53f5934c72367f1ee92c5f058edb7c02c29687e4ead738b70caf073cbc21b237", "alt": "Four square grids of three by three cells inside a box whose top side is at 100 volts and whose other sides are at 0 volts. At the start every dot reads 0. After one sweep the top row reads 25, 25, 25. After two sweeps the top row reads 31.25, 37.5, 31.25 and the middle row 6.25 each. In the solution the rows read 42.86, 52.68, 42.86, then 18.75, 25, 18.75, then 7.14, 9.82, 7.14. Darker cells have higher values."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-relax-steps", "source": "figs/E1/e1-04-relax-steps.py", "function": "relax_steps", "labels": ["fig:pot-relax-steps"], "sha256": "53f5934c72367f1ee92c5f058edb7c02c29687e4ead738b70caf073cbc21b237", "sidecar": "2cb85607f0a762bdc8b261e64a4170846940a7b3782a4dd92dafa034530e28ea", "alt": "Four square grids of three by three cells inside a box whose top side is at 100 volts and whose other sides are at 0 volts. At the start every dot reads 0. After one sweep the top row reads 25, 25, 25. After two sweeps the top row reads 31.25, 37.5, 31.25 and the middle row 6.25 each. In the solution the rows read 42.86, 52.68, 42.86, then 18.75, 25, 18.75, then 7.14, 9.82, 7.14. Darker cells have higher values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

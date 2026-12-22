@@ -1,0 +1,10 @@
+# F007 of phb check: the pictures of figs/F3/ whose 9 pt labels printed under 8.9 pt on 2026-12-22,
+# each with the start of the sha256 in its record and the size of its labels in print. An entry holds until
+# the program of its figure changes and the figure is drawn again: then draw the figure at the width of its
+# place (docs/figures.md of physics3-agent), and remove the line. Add no line.
+f3-01-exr-door: 430e900c6669 6.4
+f3-01-exr-door.vi: 430e900c6669 6.4
+f3-01-exr-three-phase: a437b48c21e8 8.2
+f3-01-exr-three-phase.vi: a437b48c21e8 8.2
+f3-04-parabola-limits.vi: 39bb8f268e79 8.6
+f3-04-rolling-race.vi: 9e6741c9b0b1 8.5

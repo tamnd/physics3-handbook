@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-01-speed-decay.py in Vietnamese.
+'shot': 'quả tạ'
+'football': 'bóng đá'
+'ping-pong': 'bóng bàn'
+'beach ball': 'bóng bãi biển'
+? 'A graph of the speed as a fraction of the first speed, from 0 to 1, against the distance in metres, from 0 to 20. The shot stays at 1. The football falls slowly to about 0.77. The ping-pong ball falls to about 0.06. The beach ball falls fastest, to near zero by 10 metres. A dashed horizontal line at 0.37 is the level one over e.'
+: 'Một đồ thị của tốc độ tính theo phần của tốc độ ban đầu, từ 0 tới 1, theo quãng đường tính bằng mét, từ 0 tới 20. Quả tạ giữ ở 1. Quả bóng đá giảm chậm tới khoảng 0,77. Quả bóng bàn giảm tới khoảng 0,06. Quả bóng bãi biển giảm nhanh nhất, tới gần không ở 10 mét. Một đường ngang nét đứt ở 0,37 là mức một phần e.'

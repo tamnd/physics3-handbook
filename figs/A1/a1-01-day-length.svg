@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.03pt" height="188.74pt" viewBox="0 0 372.03 188.74">
 <!-- figure a1-01-day-length from figs/A1/a1-01-day-length.py, function day_length; fig:sky-day-length -->
-<metadata id="m3-figure">{"name": "a1-01-day-length", "source": "figs/A1/a1-01-day-length.py", "function": "day_length", "labels": ["fig:sky-day-length"], "sha256": "e69f315f009fd7f4186be6ea043160c0ebe96ba4c685db8382af21093df9b852", "alt": "A graph of the length of the day in hours over the twelve months of 2027, for four latitudes. At the equator it stays near 12.1 hours all year. In Hanoi it swings between 10.9 hours in December and 13.4 hours in June. At 60 degrees north it swings between 5.9 hours in December and 18.9 hours in June. Sydney swings the other way, between 9.9 hours in June and 14.4 hours in December. All four curves cross near 12 hours at the equinoxes, in March and September."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-day-length", "source": "figs/A1/a1-01-day-length.py", "function": "day_length", "labels": ["fig:sky-day-length"], "sha256": "e502be373bf1d80ba2871b99047c489f6ab4d9076699beb6a0dddceed5e97885", "alt": "A graph of the length of the day in hours over the twelve months of 2027, for four latitudes. At the equator it stays near 12.1 hours all year. In Hanoi it swings between 10.9 hours in December and 13.4 hours in June. At 60 degrees north it swings between 5.9 hours in December and 18.9 hours in June. Sydney swings the other way, between 9.9 hours in June and 14.4 hours in December. All four curves cross near 12 hours at the equinoxes, in March and September."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,30 @@
+source: content/F1-estimation-scaling-and-dimensional-analysis/volume.yaml
+source_hash: "c67dd644"
+translator: agent
+reviewed_by: ""
+code: F1
+title: Ước lượng, quy luật tỉ lệ và phân tích thứ nguyên
+description: >-
+  Trước khi giải một bài toán, bạn thường tìm được đáp số của nó sai không quá ba lần, và bạn luôn kiểm tra được đơn vị của một công thức. Cuốn sách này dạy các phương pháp đó như những công cụ của vật lí. Bạn ước lượng lượng nước một thành phố dùng trong một ngày, đặt các độ dài, thời gian và khối lượng của tự nhiên, từ một proton đến vũ trụ, lên cùng một bậc thang lũy thừa của mười, và tìm chu kì của một con lắc và tốc độ của một sóng mà không cần phương trình chuyển động. Với định lí pi Buckingham, bạn tìm năng lượng của vụ nổ nguyên tử đầu tiên từ các bức ảnh của nó, như G. I. Taylor đã làm. Rồi bạn thu nhỏ con tàu thành mô hình trong bể thử, so người khổng lồ với con kiến và con chuột với con voi, khớp các luật lũy thừa với dữ liệu động đất và dữ liệu động vật kèm một độ bất định trung thực, và tìm quy luật lớn lên của một giọt mực và của một sóng nổ. Cuối sách, bạn ước lượng ngọn núi cao nhất trên một hành tinh và giọt nước lớn nhất, và bạn kiểm tra đáp số bằng đơn vị, bằng các trường hợp giới hạn và bằng độ lớn của nó. Bạn thử mỗi phương pháp ở nhà với một cây thước, một điện thoại, các chai nhựa, các cốc giấy làm bánh, giấy vo tròn và một dải giấy ăn nhúng trong nước màu.
+slug: estimation-scaling-and-dimensional-analysis
+level: undergraduate
+year: 1
+budget: 282
+# Budget by the rule of #390: chapter 1 has 34 pages, chapter 2 has 24 pages and chapter 3 has 20 pages in the draft builds of 2026-12-22.
+prerequisites: [S15]
+math3: [A1, N1]
+units: SI
+status: draft
+chapters:
+  - 01-fermi-problems
+  - 02-orders-of-magnitude
+  - 03-units-and-dimensions
+  - 04-dimensional-analysis
+  - 05-pi-theorem
+  - 06-similarity
+  - 07-scaling-laws
+  - 08-biological-scaling
+  - 09-power-laws
+  - 10-self-similarity
+  - 11-physics-estimates
+  - 12-checking-answers

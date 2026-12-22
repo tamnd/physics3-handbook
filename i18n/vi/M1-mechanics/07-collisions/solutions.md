@@ -108,7 +108,7 @@ Các bước tương tự với chỉ số 1 và 2 đổi chỗ cho nhau cho $v_
 :::
 
 ::: solution exr:car-crash-calories
-(a) $\qty{50}{km/h} = \qty{13.9}{m/s}$, nên $K = \tfrac12 \times 1500 \times 13{,}9^2\,\mathrm{J} = \qty{145}{kJ}$. Con số này bằng $145\,000/4184 = \qty{35}{kcal}$, khoảng năng lượng trong hai thìa cà phê đường. (b) $\qty{145}{kJ}/\qty{0.1}{s} \approx \qty{1.4}{MW}$, bằng công suất của khoảng 15 ô tô chạy hết ga. (c) Cơ thể bạn giải phóng \qty{35}{kcal} trong nhiều phút, dưới dạng nhiệt trải ra trong nhiều kilogram mô. Vụ đâm giải phóng cùng lượng năng lượng đó trong một phần mười giây, ở đầu xe và trong cơ thể những người ngồi trong xe. Thiệt hại đến từ các lực lớn và công suất cao, không phải từ lượng năng lượng.
+(a) $\qty{50}{km/h} = \qty{13.9}{m/s}$, nên $K = \tfrac12 \times 1500 \times 13{,}9^2\,\mathrm{J} = \qty{145}{kJ}$. Con số này bằng $145\,000/4184 = \qty{35}{kcal}$, khoảng năng lượng trong hai thìa cà phê đường. (b) $\qty{145}{kJ}/\qty{0.1}{s} \approx \qty{1.4}{MW}$, bằng công suất của khoảng 15 ô tô chạy hết ga. (c) Cơ thể bạn giải phóng \qty{35}{kcal} trong nhiều phút, dưới dạng nhiệt trải ra trong nhiều kilôgam mô. Vụ đâm giải phóng cùng lượng năng lượng đó trong một phần mười giây, ở đầu xe và trong cơ thể những người ngồi trong xe. Thiệt hại đến từ các lực lớn và công suất cao, không phải từ lượng năng lượng.
 :::
 
 ::: answer exr:head-on-truck

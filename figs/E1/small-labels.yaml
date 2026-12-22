@@ -1,0 +1,31 @@
+# F007 of phb check: the pictures of figs/E1/ whose 9 pt labels printed under 8.9 pt on 2026-12-22,
+# each with the start of the sha256 in its record and the size of its labels in print. An entry holds until
+# the program of its figure changes and the figure is drawn again: then draw the figure at the width of its
+# place (docs/figures.md of physics3-agent), and remove the line. Add no line.
+e1-05-capacitor-fringe: 43d929fb67c1 7.3
+e1-05-capacitor-fringe.vi: 43d929fb67c1 7.3
+e1-08-element: 46a977600882 8.2
+e1-08-element.vi: 46a977600882 8.2
+e1-08-wire-compass: 7a8773e3eec1 8.5
+e1-08-wire-compass.vi: 7a8773e3eec1 8.4
+e1-10-faraday-ring.vi: 60f40a481be8 8.6
+e1-11-exr-lr-record: 8fd5664341bd 8.1
+e1-11-exr-lr-record.vi: 8fd5664341bd 8.1
+e1-11-exr-ring: 2b009dd74c26 8.1
+e1-11-exr-ring.vi: 2b009dd74c26 8.1
+e1-11-exr-voltmeters: 3a93fec692ff 8.5
+e1-11-exr-voltmeters.vi: 3a93fec692ff 8.5
+e1-11-inductor-sign: d1afa0522154 7.3
+e1-11-inductor-sign.vi: d1afa0522154 7.3
+e1-11-lab-lc: a57bd5b2aa79 8.1
+e1-11-lab-lc.vi: a57bd5b2aa79 8.1
+e1-11-lab-ratio: 4146a44712a7 8.0
+e1-11-lab-ratio.vi: 4146a44712a7 8.0
+e1-11-lamps: a1c8d056c7d3 8.2
+e1-11-lamps.vi: a1c8d056c7d3 8.2
+e1-11-lr-circuit: 7f2f896c7312 7.4
+e1-11-lr-circuit.vi: 7f2f896c7312 7.4
+e1-11-predict: eab9e720960a 8.2
+e1-11-predict.vi: eab9e720960a 8.2
+e1-11-self-flux: 5fc898135ae0 8.7
+e1-11-self-flux.vi: 5fc898135ae0 8.7

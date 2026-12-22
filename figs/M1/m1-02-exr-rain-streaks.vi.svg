@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.19pt" height="152.43pt" viewBox="0 0 230.19 152.43">
 <!-- figure m1-02-exr-rain-streaks from figs/M1/m1-02-exr-rain-streaks.py, function window; fig:exr-rain-streaks -->
-<metadata id="m3-figure">{"name": "m1-02-exr-rain-streaks", "source": "figs/M1/m1-02-exr-rain-streaks.py", "function": "window", "labels": ["fig:exr-rain-streaks"], "sha256": "935da2c01edba956479404995529bf83e499c7229bb3815fecec6d053325c35f", "alt": "The side window of a train, a rounded rectangle. An arrow v T above it points to the right. On the glass, parallel streaks of rain slant down toward the left, the back of the train, at the angle beta from a dashed vertical line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-rain-streaks", "source": "figs/M1/m1-02-exr-rain-streaks.py", "function": "window", "labels": ["fig:exr-rain-streaks"], "sha256": "935da2c01edba956479404995529bf83e499c7229bb3815fecec6d053325c35f", "sidecar": "4d20d0735151140525ff3fa51bd4a3084e94ba90742992af24da8d24ff7b3460", "alt": "The side window of a train, a rounded rectangle. An arrow v T above it points to the right. On the glass, parallel streaks of rain slant down toward the left, the back of the train, at the angle beta from a dashed vertical line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.28pt" viewBox="0 0 378.1 115.28">
 <!-- figure e1-12-squares from figs/E1/e1-12-squares.py, function squares; fig:mxw-squares -->
-<metadata id="m3-figure">{"name": "e1-12-squares", "source": "figs/E1/e1-12-squares.py", "function": "squares", "labels": ["fig:mxw-squares"], "sha256": "5915d0cf7792f35d19bc453b8cf8eb04c1149fc0312ec8f06d224ceeccd0100d", "alt": "Two right triangles drawn to one scale, all lengths in percent. (a) Two equal legs of 2.0, half of the relative uncertainty of epsilon nought and half of that of mu nought, and a hypotenuse of 2.83, the relative uncertainty of c. (b) A horizontal leg of 2.0 for epsilon nought and a short vertical leg of 0.8 for mu nought from the coil; the hypotenuse is 2.15, only a little longer than the long leg."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-squares", "source": "figs/E1/e1-12-squares.py", "function": "squares", "labels": ["fig:mxw-squares"], "sha256": "5915d0cf7792f35d19bc453b8cf8eb04c1149fc0312ec8f06d224ceeccd0100d", "sidecar": "75e5390efd6a30bc04e63c540a0b746a38d8bcd4ef728566e97093586fb8aca2", "alt": "Two right triangles drawn to one scale, all lengths in percent. (a) Two equal legs of 2.0, half of the relative uncertainty of epsilon nought and half of that of mu nought, and a hypotenuse of 2.83, the relative uncertainty of c. (b) A horizontal leg of 2.0 for epsilon nought and a short vertical leg of 0.8 for mu nought from the coil; the hypotenuse is 2.15, only a little longer than the long leg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

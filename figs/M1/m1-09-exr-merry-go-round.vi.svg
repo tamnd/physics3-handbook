@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.85pt" height="146.15pt" viewBox="0 0 183.85 146.15">
 <!-- figure m1-09-exr-merry-go-round from figs/M1/m1-09-exr-merry-go-round.py, function mgr; fig:exr-merry-go-round -->
-<metadata id="m3-figure">{"name": "m1-09-exr-merry-go-round", "source": "figs/M1/m1-09-exr-merry-go-round.py", "function": "mgr", "labels": ["fig:exr-merry-go-round"], "sha256": "3d190734b27b93d4fd21b101e8d729fed134e213adf5b16b120391504e6d241b", "alt": "A merry-go-round seen from above, a disc of radius 2.0 metres with spokes, at rest. A child, drawn from above, runs to the left along a line that touches the edge of the disc at the top, with an arrow of 4.0 metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-exr-merry-go-round", "source": "figs/M1/m1-09-exr-merry-go-round.py", "function": "mgr", "labels": ["fig:exr-merry-go-round"], "sha256": "430c9826400bcc128cc38a027c296b4a384ec2f21de5cf29204b7905e8c58576", "sidecar": "d1c175167a922a5c0f118422cd51c4120065470c8d9b2c42b2cada026fd87b86", "alt": "A merry-go-round seen from above, a disc of radius 2.0 metres with spokes, at rest. A child, drawn from above, runs to the left along a line that touches the edge of the disc at the top, with an arrow of 4.0 metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

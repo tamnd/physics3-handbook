@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.7pt" height="92.13pt" viewBox="0 0 225.7 92.13">
 <!-- figure m1-09-exr-rod-hit-end from figs/M1/m1-09-exr-rod-hit-end.py, function rod; fig:exr-rod-hit-end -->
-<metadata id="m3-figure">{"name": "m1-09-exr-rod-hit-end", "source": "figs/M1/m1-09-exr-rod-hit-end.py", "function": "rod", "labels": ["fig:exr-rod-hit-end"], "sha256": "a4c279fe1fa43b76027b58b0165cb1d6dd3bf490f221c52611857957ff0f280d", "alt": "Seen from above: a rod lies across the page on ice, from left to right, with its centre marked. A small puck below the right end moves up toward it at right angles, with an arrow of 5.0 metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-exr-rod-hit-end", "source": "figs/M1/m1-09-exr-rod-hit-end.py", "function": "rod", "labels": ["fig:exr-rod-hit-end"], "sha256": "a4c279fe1fa43b76027b58b0165cb1d6dd3bf490f221c52611857957ff0f280d", "sidecar": "875a8e914c63100e4a1adc6eae626919c0e209c206d95c1df280853961a7cf9e", "alt": "Seen from above: a rod lies across the page on ice, from left to right, with its centre marked. A small puck below the right end moves up toward it at right angles, with an arrow of 5.0 metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

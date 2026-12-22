@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-01-exr-wall.py in Vietnamese.
+'wall': 'hàng rào'
+'bar': 'xà ngang'
+? 'A side view of a free kick, with the distance x in metres from 0 to 27 and the height z in metres from 0 to 4. A wall stands at 9.15 metres, 2 metres high, and a goal post at 25 metres holds the crossbar 2.44 metres up. A curve starts on the ground at 0, passes just over the wall, and passes the goal line about 3.5 metres up, over the bar.'
+: 'Một hình nhìn từ bên của một cú sút phạt, với quãng đường x tính bằng mét từ 0 tới 27 và độ cao z tính bằng mét từ 0 tới 4. Một hàng rào cao 2 mét đứng ở 9,15 mét, và một cột dọc ở 25 mét giữ xà ngang ở độ cao 2,44 mét. Một đường cong bắt đầu trên mặt đất ở 0, đi sát trên hàng rào, và đi qua vạch cầu môn ở độ cao khoảng 3,5 mét, trên xà ngang.'

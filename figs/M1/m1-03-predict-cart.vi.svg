@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.43pt" height="126.66pt" viewBox="0 0 299.43 126.66">
 <!-- figure m1-03-predict-cart from figs/M1/m1-03-first-law.py, function predict_cart; fig:predict-cart -->
-<metadata id="m3-figure">{"name": "m1-03-predict-cart", "source": "figs/M1/m1-03-first-law.py", "function": "predict_cart", "labels": ["fig:predict-cart"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "alt": "Two empty sets of axes, speed against time, each under a cart on a level track that a hand pushes at time zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-predict-cart", "source": "figs/M1/m1-03-first-law.py", "function": "predict_cart", "labels": ["fig:predict-cart"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "sidecar": "29944a6c91848d0c0c497deb68c35e3d0d531e0eb21fbb96c8cdcd88f7018b85", "alt": "Two empty sets of axes, speed against time, each under a cart on a level track that a hand pushes at time zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

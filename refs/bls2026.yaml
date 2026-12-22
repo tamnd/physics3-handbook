@@ -1,0 +1,10 @@
+key: bls2026
+type: web
+authors: [U.S. Bureau of Labor Statistics]
+title: Occupational Employment and Wage Statistics, May 2025, 49-9063 Musical Instrument Repairers and Tuners
+publisher: U.S. Department of Labor
+year: 2026
+url: https://api.bls.gov/publicAPI/v1/timeseries/data/
+accessed: 2026-12-22
+open: true
+note: The employment of the occupation and its relative standard error, for the nation and for metro areas, from the public API. A work of the U.S. government, public domain. The data set bls-oews-tuners of F1 Chapter 1.

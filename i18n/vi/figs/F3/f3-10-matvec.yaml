@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-10-matvec.py in Vietnamese.
+'(a)~after the map $\mathsf{A}$': '(a)~sau ánh xạ $\mathsf{A}$'
+'(b)~before the map': '(b)~trước ánh xạ'
+'Two panels. (a) A slanted grid made by the two arrows a1, from the origin to 2, 1, and a2, from the origin to minus 1, 1. A path goes once along a1 and then twice along a2, and an accent arrow from the origin to 0, 3 marks A x, equal to a1 plus 2 a2. (b) The square grid of the unit vectors e1 and e2, with a path once along e1 and twice along e2, and an arrow x from the origin to 1, 2.': 'Hai hình. (a) Một lưới nghiêng tạo bởi hai mũi tên a1, từ gốc tọa độ tới 2, 1, và a2, từ gốc tới trừ 1, 1. Một đường đi một lần dọc theo a1 rồi hai lần dọc theo a2, và một mũi tên màu nhấn từ gốc tới 0, 3 đánh dấu A x, bằng a1 cộng 2 a2. (b) Lưới vuông của các vectơ đơn vị e1 và e2, với một đường đi một lần dọc theo e1 và hai lần dọc theo e2, và một mũi tên x từ gốc tới 1, 2.'

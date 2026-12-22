@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.29pt" height="128.97pt" viewBox="0 0 375.29 128.97">
 <!-- figure m2-07-power-scaling from figs/M2/m2-07-power-scaling.py, function scaling; fig:trw-power-scaling -->
-<metadata id="m3-figure">{"name": "m2-07-power-scaling", "source": "figs/M2/m2-07-power-scaling.py", "function": "scaling", "labels": ["fig:trw-power-scaling"], "sha256": "b1f2242e80ba7e7b41dddcbcbddfb2740825418850d9457755aa16278899b0ab", "alt": "Two graphs of the power of a wave on a rope. (a) Power from 0 to 0.6 watts against the amplitude from 0 to 2 centimetres at 5 hertz: a parabola through the origin. (b) Power against the frequency from 0 to 10 hertz at an amplitude of 1 centimetre: the same parabola. A dot on each curve marks 1 centimetre, 5 hertz and 0.14 watts."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-power-scaling", "source": "figs/M2/m2-07-power-scaling.py", "function": "scaling", "labels": ["fig:trw-power-scaling"], "sha256": "b1f2242e80ba7e7b41dddcbcbddfb2740825418850d9457755aa16278899b0ab", "sidecar": "411072a3e55ba8c94b89f7ffcb1f768005cb105bd8856a155c4698ab9361e0ab", "alt": "Two graphs of the power of a wave on a rope. (a) Power from 0 to 0.6 watts against the amplitude from 0 to 2 centimetres at 5 hertz: a parabola through the origin. (b) Power against the frequency from 0 to 10 hertz at an amplitude of 1 centimetre: the same parabola. A dot on each curve marks 1 centimetre, 5 hertz and 0.14 watts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

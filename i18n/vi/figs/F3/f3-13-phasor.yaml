@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-13-phasor.py in Vietnamese.
+'(a)~the turning arrows': '(a)~các mũi tên quay'
+'(b)~the shadows on the real axis': '(b)~bóng trên trục thực'
+'$2.54$': '$2{,}54$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'(a) The complex plane with the real axis across and the imaginary axis up. Two arrows start at the origin: a short grey arrow of length 1 at 50 degrees above the real axis, and a longer coloured arrow of length about 2.5 at about 26 degrees, behind it. An arc between them is marked phi. (b) Two cosines against the time from 0 to 0.8 seconds: a grey one between plus and minus 1 and a coloured one between plus and minus 2.5, which reaches each peak a little later than the grey one. Dots mark one peak of each near 0.4 seconds.': '(a) Mặt phẳng phức với trục thực nằm ngang và trục ảo hướng lên. Hai mũi tên xuất phát từ gốc: một mũi tên xám ngắn dài 1 hợp với trục thực góc 50 độ, và một mũi tên màu dài hơn, dài khoảng 2,5, ở góc khoảng 26 độ, đi sau nó. Một cung giữa chúng ghi phi. (b) Hai cosin theo thời gian từ 0 đến 0,8 giây: một cái xám giữa cộng và trừ 1 và một cái màu giữa cộng và trừ 2,5, cái này đạt mỗi đỉnh muộn hơn cái xám một chút. Các chấm đánh dấu một đỉnh của mỗi cái ở gần 0,4 giây.'

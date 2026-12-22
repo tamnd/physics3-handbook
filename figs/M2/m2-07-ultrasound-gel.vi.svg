@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.21pt" height="133.68pt" viewBox="0 0 336.21 133.68">
 <!-- figure m2-07-ultrasound-gel from figs/M2/m2-07-ultrasound-gel.py, function gel; fig:trw-ultrasound-gel -->
-<metadata id="m3-figure">{"name": "m2-07-ultrasound-gel", "source": "figs/M2/m2-07-ultrasound-gel.py", "function": "gel", "labels": ["fig:trw-ultrasound-gel"], "sha256": "5286835a9762f943f38748bf5dff6244762e7fa85083ff3912b57212c3d6e558", "alt": "Two drawings of a probe pressed on skin. (a) A thin gap of air between the probe and the skin. A wide arrow of sound comes down through the probe; a wide arrow bounces back up at the skin, and only a hair-thin arrow goes on into the body. (b) The gap is filled with gel. The wide arrow goes on into the body, and only a hair-thin arrow bounces back."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-ultrasound-gel", "source": "figs/M2/m2-07-ultrasound-gel.py", "function": "gel", "labels": ["fig:trw-ultrasound-gel"], "sha256": "5286835a9762f943f38748bf5dff6244762e7fa85083ff3912b57212c3d6e558", "sidecar": "a60f19c91fab920b911e22734f7139741dd47834cc92ff4aeba3da2a086ee067", "alt": "Two drawings of a probe pressed on skin. (a) A thin gap of air between the probe and the skin. A wide arrow of sound comes down through the probe; a wide arrow bounces back up at the skin, and only a hair-thin arrow goes on into the body. (b) The gap is filled with gel. The wide arrow goes on into the body, and only a hair-thin arrow bounces back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

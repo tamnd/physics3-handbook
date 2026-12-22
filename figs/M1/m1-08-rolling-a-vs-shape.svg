@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.13pt" height="149.71pt" viewBox="0 0 289.13 149.71">
 <!-- figure m1-08-rolling-a-vs-shape from figs/M1/m1-08-rolling-a-vs-shape.py, function a_vs_shape; fig:rolling-a-vs-shape -->
-<metadata id="m3-figure">{"name": "m1-08-rolling-a-vs-shape", "source": "figs/M1/m1-08-rolling-a-vs-shape.py", "function": "a_vs_shape", "labels": ["fig:rolling-a-vs-shape"], "sha256": "3804483deb1e268936b082f6d3ae1cfb459db17adc36c0002e49c5e8da63612f", "alt": "A graph of the acceleration as a fraction of g sin theta against the ratio I cm over M R squared, from 0 to 1.1. The curve falls from 1 at zero to one half at 1. An open dot at the top left, at 1, is a block that slides without friction. Four dots lie on the curve: the full can at 0.10 and 0.91, the solid ball at 0.4 and 0.71, the empty can at 0.87 and 0.53, and the ring at 1 and 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-rolling-a-vs-shape", "source": "figs/M1/m1-08-rolling-a-vs-shape.py", "function": "a_vs_shape", "labels": ["fig:rolling-a-vs-shape"], "sha256": "b710d3d4baf425f0e87692bf54263be55cc1965d81e821810c8fb8687c78fe1b", "alt": "A graph of the acceleration as a fraction of g sin theta against the ratio I cm over M R squared, from 0 to 1.1. The curve falls from 1 at zero to one half at 1. An open dot at the top left, at 1, is a block that slides without friction. Four dots lie on the curve: the full can at 0.10 and 0.91, the solid ball at 0.4 and 0.71, the empty can at 0.87 and 0.53, and the ring at 1 and 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

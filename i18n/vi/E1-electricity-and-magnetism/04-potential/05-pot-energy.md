@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của các điện tích và của trường
 source: content/E1-electricity-and-magnetism/04-potential/05-pot-energy.md
-source_hash: "9b8ecc6f"
+source_hash: "cc328be9"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,10 @@ Xây quả cầu bán kính $R$ và điện tích $Q$ từng lớp một, từ t
 $$ \mathrm{d}U = \frac{kQr^2}{R^3}\,\frac{3Qr^2\,\mathrm{d}r}{R^3} = \frac{3kQ^2r^4}{R^6}\,\mathrm{d}r . $$
 Từ $r = 0$ tới $R$,
 $$ U = \frac{3kQ^2}{R^6}\,\frac{R^5}{5} = \frac{3}{5}\frac{kQ^2}{R} . $$ {#eq:pot-ball-energy}
+:::
+
+::: lean der:pot-ball-energy
+Lean kiểm tra tích phân của phép suy ra này với $R \ne 0$. Với tích phân của Mathlib, nó chỉ ra rằng tích phân của $(kQr^2/R^3)(3Qr^2/R^3)$ từ $0$ tới $R$ là @eq:pot-ball-energy. Điện thế $kq/r$ tại bề mặt của mỗi lớp là giả thiết trong Lean.
 :::
 
 Với cùng điện tích và bán kính, quả cầu đặc có $3/5$ và mặt cầu có $1/2$ của $kQ^2/R$. Trong quả cầu đặc, một phần điện tích nằm gần tâm, gần phần điện tích còn lại, nên tốn nhiều công hơn để xây. @fig:pot-build-sphere so sánh hai cách xây. Quả cầu nhựa của @ex:pot-ball có $U = 0{,}6 \times \qty{8.99e9}{N m^2/C^2} \times (\qty{2.0e-8}{C})^2/\qty{0.050}{m} = \qty{4.3e-5}{J}$, một năng lượng nhỏ.

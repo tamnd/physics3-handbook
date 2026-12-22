@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="135.13pt" viewBox="0 0 378.07 135.13">
 <!-- figure e1-09-bhm from figs/E1/e1-09-bhm.py, function bhm; fig:mmt-bhm -->
-<metadata id="m3-figure">{"name": "e1-09-bhm", "source": "figs/E1/e1-09-bhm.py", "function": "bhm", "labels": ["fig:mmt-bhm"], "sha256": "24ac9f695e197ac9d0c6d16b14e5ea00ea50eec4e893189dce7622b444d7e648", "alt": "Three drawings of the same short bar magnet, north end up. (a) The B lines form closed loops: up through the magnet and round the outside. (b) The H lines start on the north face and end on the south face. Outside they follow the B lines; inside the magnet they point down. (c) M is a set of equal arrows pointing up inside the magnet, and zero outside."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-bhm", "source": "figs/E1/e1-09-bhm.py", "function": "bhm", "labels": ["fig:mmt-bhm"], "sha256": "24ac9f695e197ac9d0c6d16b14e5ea00ea50eec4e893189dce7622b444d7e648", "sidecar": "5dbb0218c0a6dc12ea90f3269c10a1c8e1aabd921ec059b6e2af98c1dd86a155", "alt": "Three drawings of the same short bar magnet, north end up. (a) The B lines form closed loops: up through the magnet and round the outside. (b) The H lines start on the north face and end on the south face. Outside they follow the B lines; inside the magnet they point down. (c) M is a set of equal arrows pointing up inside the magnet, and zero outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

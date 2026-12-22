@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.03pt" height="154.2pt" viewBox="0 0 375.03 154.2">
 <!-- figure m1-06-crash-v-and-x from figs/M1/m1-06-crash-v-and-x.py, function vxplot; fig:crash-v-and-x -->
-<metadata id="m3-figure">{"name": "m1-06-crash-v-and-x", "source": "figs/M1/m1-06-crash-v-and-x.py", "function": "vxplot", "labels": ["fig:crash-v-and-x"], "sha256": "ec44ccae305fb2e8b2cee6532bd9d217a423cbcb05f7f0c4296aa4b544747b7a", "alt": "Two graphs against time in milliseconds from 0 to 200. (a) The speed starts at 15.86 m/s, falls along a smooth S-shaped curve to zero at 74 ms, dips below zero to about -2.7 m/s and settles near -2.4 m/s. (b) The distance rises from zero, levels off at its peak of 0.74 m at 74 ms, and then falls slowly as the car moves back. Thin bands around both curves show the spread of the four accelerometers."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-crash-v-and-x", "source": "figs/M1/m1-06-crash-v-and-x.py", "function": "vxplot", "labels": ["fig:crash-v-and-x"], "sha256": "18a25c15950aa4f7c373d7d0f6db1ae535412c1cd6f4d15f142df6074abde431", "sidecar": "76e5643778db6c9e8b7117e397bbcec2b721812d3e5617d09a945c524caef377", "alt": "Two graphs against time in milliseconds from 0 to 200. (a) The speed starts at 15.86 m/s, falls along a smooth S-shaped curve to zero at 74 ms, dips below zero to about -2.7 m/s and settles near -2.4 m/s. (b) The distance rises from zero, levels off at its peak of 0.74 m at 74 ms, and then falls slowly as the car moves back. Thin bands around both curves show the spread of the four accelerometers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.1pt" height="169.63pt" viewBox="0 0 346.1 169.63">
 <!-- figure e1-08-wire-circles from figs/E1/e1-08-wire-circles.py, function circles; fig:bsv-wire-circles -->
-<metadata id="m3-figure">{"name": "e1-08-wire-circles", "source": "figs/E1/e1-08-wire-circles.py", "function": "circles", "labels": ["fig:bsv-wire-circles"], "sha256": "a1a9faeb7753e4937776787afc5fb462b592c380b78b2fd1cb783570eaa28798", "alt": "(a) A wire seen end on, with the current out of the page, in the centre of five circles whose spacing grows outward. Arrows along the circles point counterclockwise; they are long on the inner circles and short on the outer ones. (b) A vertical wire with an arrow up labelled I, the thumb, and a tilted ellipse round it with arrows that go counterclockwise seen from above, labelled B, the fingers."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-wire-circles", "source": "figs/E1/e1-08-wire-circles.py", "function": "circles", "labels": ["fig:bsv-wire-circles"], "sha256": "a1a9faeb7753e4937776787afc5fb462b592c380b78b2fd1cb783570eaa28798", "sidecar": "317c0d0b3f142dd4bd6fdc70462fc56b0c34da4d4853933ddf18cadf1243e536", "alt": "(a) A wire seen end on, with the current out of the page, in the centre of five circles whose spacing grows outward. Arrows along the circles point counterclockwise; they are long on the inner circles and short on the outer ones. (b) A vertical wire with an arrow up labelled I, the thumb, and a tilted ellipse round it with arrows that go counterclockwise seen from above, labelled B, the fingers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

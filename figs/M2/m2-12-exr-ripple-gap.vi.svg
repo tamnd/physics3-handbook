@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.83pt" height="137.46pt" viewBox="0 0 182.83 137.46">
 <!-- figure m2-12-exr-ripple-gap from figs/M2/m2-12-exr-ripple-gap.py, function ripple; fig:itf-exr-ripple-gap -->
-<metadata id="m3-figure">{"name": "m2-12-exr-ripple-gap", "source": "figs/M2/m2-12-exr-ripple-gap.py", "function": "ripple", "labels": ["fig:itf-exr-ripple-gap"], "sha256": "b5ca5d659f8436318c2b07dfc42ce10268c9a7c9c9d393b7b7555834cdc50136", "alt": "A top view of a ripple tank. Straight crests, 1.5 centimetres apart, move up toward a barrier that crosses the tank. The barrier has a gap of width a in the middle. The water above the barrier is empty, with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-exr-ripple-gap", "source": "figs/M2/m2-12-exr-ripple-gap.py", "function": "ripple", "labels": ["fig:itf-exr-ripple-gap"], "sha256": "b5ca5d659f8436318c2b07dfc42ce10268c9a7c9c9d393b7b7555834cdc50136", "sidecar": "43565240e705e16e1dc077b0ac65880adf52ce12637c33d2f85f0f30cc18667e", "alt": "A top view of a ripple tank. Straight crests, 1.5 centimetres apart, move up toward a barrier that crosses the tank. The barrier has a gap of width a in the middle. The water above the barrier is empty, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

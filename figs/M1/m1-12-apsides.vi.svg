@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194.74pt" height="154.93pt" viewBox="0 0 194.74 154.93">
 <!-- figure m1-12-apsides from figs/M1/m1-12-apsides.py, function apsides; fig:apsides -->
-<metadata id="m3-figure">{"name": "m1-12-apsides", "source": "figs/M1/m1-12-apsides.py", "function": "apsides", "labels": ["fig:apsides"], "sha256": "65c4c4efa2564049e4bf3e552558774bc965c3b7330bc076c9cac23396051ba3", "alt": "An ellipse with the attracting body at the right focus. At the nearest point, on the right, a long arrow v_p points straight up; at the farthest point, on the left, a short arrow v_a points straight down. Dashed lines from the focus mark the distances r_p and r_a, at right angles to the arrows."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-apsides", "source": "figs/M1/m1-12-apsides.py", "function": "apsides", "labels": ["fig:apsides"], "sha256": "65c4c4efa2564049e4bf3e552558774bc965c3b7330bc076c9cac23396051ba3", "sidecar": "c82b70960597b9102bd5dd95f0c5aa312a946a9c181d386e59b6e0a42892d988", "alt": "An ellipse with the attracting body at the right focus. At the nearest point, on the right, a long arrow v_p points straight up; at the farthest point, on the left, a short arrow v_a points straight down. Dashed lines from the focus mark the distances r_p and r_a, at right angles to the arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

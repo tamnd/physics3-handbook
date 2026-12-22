@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.08pt" height="131.49pt" viewBox="0 0 359.08 131.49">
 <!-- figure m2-07-drive-end from figs/M2/m2-07-drive-end.py, function drive; fig:trw-drive-end -->
-<metadata id="m3-figure">{"name": "m2-07-drive-end", "source": "figs/M2/m2-07-drive-end.py", "function": "drive", "labels": ["fig:trw-drive-end"], "sha256": "26ccf1a8dfb42061c7151c9ff7b63637ef1c1c10d65f81717570d73e8a4cdf93", "alt": "(a) A vertical pole on the left with a small ring on it, the end of a long string. The hand is making a pulse: the string near the ring is high and slopes down to the right. An arrow on the ring shows the force of the hand, up, and a second arrow shows the velocity of the ring, up. (b) A graph of the force against the velocity of the end: a straight line through the origin with the slope Z."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-drive-end", "source": "figs/M2/m2-07-drive-end.py", "function": "drive", "labels": ["fig:trw-drive-end"], "sha256": "26ccf1a8dfb42061c7151c9ff7b63637ef1c1c10d65f81717570d73e8a4cdf93", "sidecar": "42b2f90b3c00d6e5872000aacd61d1dd2bae31e58d7b7953387d02e94894872b", "alt": "(a) A vertical pole on the left with a small ring on it, the end of a long string. The hand is making a pulse: the string near the ring is high and slopes down to the right. An arrow on the ring shows the force of the hand, up, and a second arrow shows the velocity of the ring, up. (b) A graph of the force against the velocity of the end: a straight line through the origin with the slope Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.42pt" height="106.83pt" viewBox="0 0 366.42 106.83">
 <!-- figure m1-00-accelerations from figs/M1/m1-00-accelerations.py, function accelerations; fig:m1-accelerations -->
-<metadata id="m3-figure">{"name": "m1-00-accelerations", "source": "figs/M1/m1-00-accelerations.py", "function": "accelerations", "labels": ["fig:m1-accelerations"], "sha256": "cea0b4625a448fc3af43fa2edefaf23f3a318a016750f6c76281647a8b5fbe9f", "alt": "A horizontal logarithmic scale of acceleration from 0.001 to 1000 metres per second squared, with eight marks: the Moon around the Earth, 0.0027; the Earth around the Sun, 0.0059; the equator turning with the Earth, 0.034; a lift that starts, about 1; the ISS, 8.6; a falling stone, 9.8; a salad spinner, 99; a car crash, 160."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-accelerations", "source": "figs/M1/m1-00-accelerations.py", "function": "accelerations", "labels": ["fig:m1-accelerations"], "sha256": "cea0b4625a448fc3af43fa2edefaf23f3a318a016750f6c76281647a8b5fbe9f", "sidecar": "2f168e9ec6cafad4fe6946b87428e79b7ac94b324566c00deef51367e900c92d", "alt": "A horizontal logarithmic scale of acceleration from 0.001 to 1000 metres per second squared, with eight marks: the Moon around the Earth, 0.0027; the Earth around the Sun, 0.0059; the equator turning with the Earth, 0.034; a lift that starts, about 1; the ISS, 8.6; a falling stone, 9.8; a salad spinner, 99; a car crash, 160."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

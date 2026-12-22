@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.61pt" height="150.88pt" viewBox="0 0 283.61 150.88">
 <!-- figure m2-07-exr-power from figs/M2/m2-07-exr-power.py, function power; fig:trw-exr-power -->
-<metadata id="m3-figure">{"name": "m2-07-exr-power", "source": "figs/M2/m2-07-exr-power.py", "function": "power", "labels": ["fig:trw-exr-power"], "sha256": "cf3dbf8a4c27407ca603222f851ff957082685f5bd34f6772e4ad5fdc27f7c02", "alt": "A graph of the power, from 0 to 0.6 watts, against the time, from 0 to 0.5 seconds, on a grid. The curve rises and falls smoothly between 0 and about 0.5 watts. It has four equal peaks, at 0.0625, 0.1875, 0.3125 and 0.4375 seconds, and it touches zero at 0, 0.125, 0.25, 0.375 and 0.5 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-exr-power", "source": "figs/M2/m2-07-exr-power.py", "function": "power", "labels": ["fig:trw-exr-power"], "sha256": "cf3dbf8a4c27407ca603222f851ff957082685f5bd34f6772e4ad5fdc27f7c02", "sidecar": "afc98fad0bf8737a7e53655e71e6d58b3c21182384aa4e0da4196cb94483556f", "alt": "A graph of the power, from 0 to 0.6 watts, against the time, from 0 to 0.5 seconds, on a grid. The curve rises and falls smoothly between 0 and about 0.5 watts. It has four equal peaks, at 0.0625, 0.1875, 0.3125 and 0.4375 seconds, and it touches zero at 0, 0.125, 0.25, 0.375 and 0.5 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

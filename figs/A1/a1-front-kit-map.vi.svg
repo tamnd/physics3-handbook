@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="392.92pt" height="134.51pt" viewBox="0 0 392.92 134.51">
 <!-- figure a1-front-kit-map from figs/A1/a1-front-kit-map.py, function kit_map; fig:a1-kit-map -->
-<metadata id="m3-figure">{"name": "a1-front-kit-map", "source": "figs/A1/a1-front-kit-map.py", "function": "kit_map", "labels": ["fig:a1-kit-map"], "sha256": "2c6afbf62c6f7fd34b913be4d22d2fa6d09fa49b3d55769b914cfc9fc6799ebd", "alt": "A grid with the eight items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 2, 3, 4, 6, 7, 10 and 13. The binoculars are used in Chapters 3 and 10. Chapters 8, 9, 11 and 12 use no item, because their labs are data labs."}</metadata>
+<metadata id="m3-figure">{"name": "a1-front-kit-map", "source": "figs/A1/a1-front-kit-map.py", "function": "kit_map", "labels": ["fig:a1-kit-map"], "sha256": "2c6afbf62c6f7fd34b913be4d22d2fa6d09fa49b3d55769b914cfc9fc6799ebd", "sidecar": "bc0164b707578c8b165ed3e68b6005f073e127eaff995ebe4bdf5780dcffc2a9", "alt": "A grid with the eight items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 2, 3, 4, 6, 7, 10 and 13. The binoculars are used in Chapters 3 and 10. Chapters 8, 9, 11 and 12 use no item, because their labs are data labs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

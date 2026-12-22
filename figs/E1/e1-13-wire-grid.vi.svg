@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.16pt" height="140.75pt" viewBox="0 0 277.16 140.75">
 <!-- figure e1-13-wire-grid from figs/E1/e1-13-wire-grid.py, function wire_grid; fig:emw-wire-grid -->
-<metadata id="m3-figure">{"name": "e1-13-wire-grid", "source": "figs/E1/e1-13-wire-grid.py", "function": "wire_grid", "labels": ["fig:emw-wire-grid"], "sha256": "793b20cebe78736cf4ac2fcbb9d607cd628813000cc96a74225fa94d6ca40872", "alt": "Two panels, each a square frame with nine vertical wires. In the first, a large arrow E points up along the wires, and small arrows I on some wires show currents along them; the words below say that the wave is stopped. In the second, a large arrow E points to the right, across the wires, and a dashed line across the wires marks the axis; the words below say that the wave passes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-wire-grid", "source": "figs/E1/e1-13-wire-grid.py", "function": "wire_grid", "labels": ["fig:emw-wire-grid"], "sha256": "793b20cebe78736cf4ac2fcbb9d607cd628813000cc96a74225fa94d6ca40872", "sidecar": "efa5790de90eabfaea33708bc9d71ee555935ccb85df75ccf5b6c16bfa7fc7c0", "alt": "Two panels, each a square frame with nine vertical wires. In the first, a large arrow E points up along the wires, and small arrows I on some wires show currents along them; the words below say that the wave is stopped. In the second, a large arrow E points to the right, across the wires, and a dashed line across the wires marks the axis; the words below say that the wave passes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.77pt" height="165.79pt" viewBox="0 0 273.77 165.79">
 <!-- figure e1-10-flux-def from figs/E1/e1-10-flux-def.py, function flux_def; fig:far-flux-def -->
-<metadata id="m3-figure">{"name": "e1-10-flux-def", "source": "figs/E1/e1-10-flux-def.py", "function": "flux_def", "labels": ["fig:far-flux-def"], "sha256": "80c9054f72c254d9fcdc2fa3243584314dea3853709c0e699cf992e812466d6e", "alt": "A flat surface of area A seen from a little above, with its unit normal n pointing up from its centre. Four parallel B arrows cross the surface, tilted at the angle theta, 40 degrees, from the normal. The angle theta is marked between n and the B arrow through the centre."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-flux-def", "source": "figs/E1/e1-10-flux-def.py", "function": "flux_def", "labels": ["fig:far-flux-def"], "sha256": "80c9054f72c254d9fcdc2fa3243584314dea3853709c0e699cf992e812466d6e", "sidecar": "2526a8be9726174deb76195d3a0399eb4b15ad501c0ba1392e58e187ac42deb6", "alt": "A flat surface of area A seen from a little above, with its unit normal n pointing up from its centre. Four parallel B arrows cross the surface, tilted at the angle theta, 40 degrees, from the normal. The angle theta is marked between n and the B arrow through the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

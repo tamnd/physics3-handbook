@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.86pt" height="119.47pt" viewBox="0 0 338.86 119.47">
 <!-- figure e1-01-atom-rub from figs/E1/e1-01-atom-rub.py, function rub; fig:chg-atom-rub -->
-<metadata id="m3-figure">{"name": "e1-01-atom-rub", "source": "figs/E1/e1-01-atom-rub.py", "function": "rub", "labels": ["fig:chg-atom-rub"], "sha256": "d25a16651431eb96348a0101e506df65d7f6fc36924ee21f39b25252a0ea0ff0", "alt": "Two panels. In the first, a hair atom and a balloon atom are each drawn as a nucleus with plus signs and electrons around it, both neutral. In the second, after contact, one electron has moved from the hair atom to the balloon atom. The hair atom now has a net charge of plus one and the balloon atom minus one."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-atom-rub", "source": "figs/E1/e1-01-atom-rub.py", "function": "rub", "labels": ["fig:chg-atom-rub"], "sha256": "8b29f6e1f7a86514470ad9993f0b0297d30e88eb5fac026d4c766e3dc8db1f94", "alt": "Two panels. In the first, a hair atom and a balloon atom are each drawn as a nucleus with plus signs and electrons around it, both neutral. In the second, after contact, one electron has moved from the hair atom to the balloon atom. The hair atom now has a net charge of plus one and the balloon atom minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

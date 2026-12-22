@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="140.78pt" viewBox="0 0 370.39 140.78">
 <!-- figure e1-08-magnet-cut from figs/E1/e1-08-magnet-cut.py, function magcut; fig:bsv-magnet-cut -->
-<metadata id="m3-figure">{"name": "e1-08-magnet-cut", "source": "figs/E1/e1-08-magnet-cut.py", "function": "magcut", "labels": ["fig:bsv-magnet-cut"], "sha256": "581554030ecee852a48f1e2f046122dbf62a3270503548d668fd4a000fe690f4", "alt": "(a) A bar magnet drawn as a grey bar, marked S at the left end and N at the right end, with closed field lines that run through it from S to N and round outside from N back to S. (b) The same magnet cut in two and the halves pulled apart. Each half is marked S on the left and N on the right and has its own field lines. A dashed circle goes round the N end of the left half."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-magnet-cut", "source": "figs/E1/e1-08-magnet-cut.py", "function": "magcut", "labels": ["fig:bsv-magnet-cut"], "sha256": "581554030ecee852a48f1e2f046122dbf62a3270503548d668fd4a000fe690f4", "sidecar": "add47909ff73e06365abdb025a29d2f0c45db10fd912b9efe90e5123ba29572b", "alt": "(a) A bar magnet drawn as a grey bar, marked S at the left end and N at the right end, with closed field lines that run through it from S to N and round outside from N back to S. (b) The same magnet cut in two and the halves pulled apart. Each half is marked S on the left and N on the right and has its own field lines. A dashed circle goes round the N end of the left half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

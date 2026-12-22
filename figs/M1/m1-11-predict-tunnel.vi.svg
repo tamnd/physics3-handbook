@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.46pt" height="132.48pt" viewBox="0 0 179.46 132.48">
 <!-- figure m1-11-predict-tunnel from figs/M1/m1-11-predict-tunnel.py, function predict; fig:predict-tunnel -->
-<metadata id="m3-figure">{"name": "m1-11-predict-tunnel", "source": "figs/M1/m1-11-predict-tunnel.py", "function": "predict", "labels": ["fig:predict-tunnel"], "sha256": "abc6f1b3bcb68ad1fdec46b9bf9e5231dda8f59f64ae19dbec31b72d10b40dc6", "alt": "A cross-section of the Earth with a straight tunnel through its centre from top to bottom. A ball sits at the top opening, ready to fall in. Question marks stand at the centre and halfway down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-predict-tunnel", "source": "figs/M1/m1-11-predict-tunnel.py", "function": "predict", "labels": ["fig:predict-tunnel"], "sha256": "abc6f1b3bcb68ad1fdec46b9bf9e5231dda8f59f64ae19dbec31b72d10b40dc6", "sidecar": "71476187040a2a3488bbe2661ddc2910d491cc3c02940f7bcb40eb4140efc8c6", "alt": "A cross-section of the Earth with a straight tunnel through its centre from top to bottom. A ball sits at the top opening, ready to fall in. Question marks stand at the centre and halfway down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

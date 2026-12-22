@@ -70,7 +70,8 @@ def galvanometer(c):
         c.arrow(R0 * u(a) * 1.03, R1 * u(a) * 0.98, color=tint("accent", 0.45), width=style.CTRL)
         c.arrow(R1 * u(a + math.pi) * 0.98, R0 * u(a + math.pi) * 1.03, color=tint("accent", 0.45),
                 width=style.CTRL)
-    c.label(R1 * u(math.radians(-30)), r"\mathbf{B}", pos="below right", color="accent")
+    # in the gap below the lowest arrow on the right, clear of the face of the pole
+    c.label(RC * u(math.radians(-43)), r"\mathbf{B}", pos="center", color="accent")
     # the coil: its top side crosses over the cylinder, its two long sides are in the gap
     w = 0.05 * t(PHI)
     c.polygon([RC * sA + w, RC * sB + w, RC * sB - w, RC * sA - w], color="ink", width=1.2)

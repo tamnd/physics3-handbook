@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.3pt" height="202.13pt" viewBox="0 0 375.3 202.13">
 <!-- figure m2-06-pass-through from figs/M2/m2-06-pass-through.py, function pass_through; fig:weq-pass-through -->
-<metadata id="m3-figure">{"name": "m2-06-pass-through", "source": "figs/M2/m2-06-pass-through.py", "function": "pass_through", "labels": ["fig:weq-pass-through"], "sha256": "f992c560f895063bfc3e93246a3d9e6cd74af3aa94ef686a5862678dd51445b9", "alt": "Four rows for four times, growing downward. Top: a tall narrow bump on the left moves right, and a wide dip on the right moves left. Second and third rows: the two overlap, and the string is the sum of the two dashed grey shapes, so part of the bump is cancelled by the dip. Bottom: the bump is on the right and the dip is on the left, each with its first shape."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-pass-through", "source": "figs/M2/m2-06-pass-through.py", "function": "pass_through", "labels": ["fig:weq-pass-through"], "sha256": "f992c560f895063bfc3e93246a3d9e6cd74af3aa94ef686a5862678dd51445b9", "sidecar": "824b6e1ff7b5512e29a214ca830a0c436ca0c15c9ce68a4ecb1747416cfa5843", "alt": "Four rows for four times, growing downward. Top: a tall narrow bump on the left moves right, and a wide dip on the right moves left. Second and third rows: the two overlap, and the string is the sum of the two dashed grey shapes, so part of the bump is cancelled by the dip. Bottom: the bump is on the right and the dip is on the left, each with its first shape."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

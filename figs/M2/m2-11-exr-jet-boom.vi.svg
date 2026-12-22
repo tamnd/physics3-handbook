@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="213.09pt" height="134.76pt" viewBox="0 0 213.09 134.76">
 <!-- figure m2-11-exr-jet-boom from figs/M2/m2-11-exr-jet-boom.py, function jet; fig:wsp-exr-jet-boom -->
-<metadata id="m3-figure">{"name": "m2-11-exr-jet-boom", "source": "figs/M2/m2-11-exr-jet-boom.py", "function": "jet", "labels": ["fig:wsp-exr-jet-boom"], "sha256": "3c732c8083ce69d672c3a394f12bdf456340f53ef7a027f218438afb6f1a531a", "alt": "A jet flies to the right at the height h above flat ground. A straight line, one edge of the Mach cone, runs from the jet down and back to an observer O on the ground. The angle theta M between the flight path and this line is marked at the jet. The horizontal distance x from the point above O to the jet is marked."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-exr-jet-boom", "source": "figs/M2/m2-11-exr-jet-boom.py", "function": "jet", "labels": ["fig:wsp-exr-jet-boom"], "sha256": "3c732c8083ce69d672c3a394f12bdf456340f53ef7a027f218438afb6f1a531a", "sidecar": "d731ff80e97f85686ef49bcad7524e862ac8a6384973312a965f853dfbbf662a", "alt": "A jet flies to the right at the height h above flat ground. A straight line, one edge of the Mach cone, runs from the jet down and back to an observer O on the ground. The angle theta M between the flight path and this line is marked at the jet. The horizontal distance x from the point above O to the jet is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

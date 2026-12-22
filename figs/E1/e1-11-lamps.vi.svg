@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.92pt" height="158.08pt" viewBox="0 0 294.92 158.08">
 <!-- figure e1-11-lamps from figs/E1/e1-11-lamps.py, function lamps; fig:lac-lamps -->
-<metadata id="m3-figure">{"name": "e1-11-lamps", "source": "figs/E1/e1-11-lamps.py", "function": "lamps", "labels": ["fig:lac-lamps"], "sha256": "a1c8d056c7d3b6a8e17386b0b2d98a232730db8cbac8025ad72878db751a85be", "alt": "A graph of current against time from 0 to 3 seconds. The current in branch B, with the resistor, jumps at once to 0.30 amperes and stays there. The current in branch A, with the coil, rises smoothly from zero and reaches 90 percent of 0.30 amperes at 1.15 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-lamps", "source": "figs/E1/e1-11-lamps.py", "function": "lamps", "labels": ["fig:lac-lamps"], "sha256": "a1c8d056c7d3b6a8e17386b0b2d98a232730db8cbac8025ad72878db751a85be", "sidecar": "b99982d9ba46bcffbf3f0169cdd9a4e6568e000bf6c2c4d0b790e425d7ba8551", "alt": "A graph of current against time from 0 to 3 seconds. The current in branch B, with the resistor, jumps at once to 0.30 amperes and stays there. The current in branch A, with the coil, rises smoothly from zero and reaches 90 percent of 0.30 amperes at 1.15 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

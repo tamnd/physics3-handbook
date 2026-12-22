@@ -1,0 +1,12 @@
+# The labels of figs/Q1/q1-02-masses.py in Vietnamese.
+'electron': 'electron'
+'muon': 'muon'
+'charged pion': 'pion mang điện'
+'proton': 'proton'
+'neutron': 'neutron'
+'alpha particle': 'hạt alpha'
+'W boson': 'boson W'
+'Z boson': 'boson Z'
+'Higgs boson': 'boson Higgs'
+'top quark': 'quark đỉnh'
+'A horizontal bar chart of the rest energy m c squared in MeV, on a log axis from 0.1 to 1 000 000 MeV. From the bottom: electron 0.511, muon 105.7, charged pion 139.6, proton 938.3, neutron 939.6, alpha particle 3727, W boson 80 369, Z boson 91 188, Higgs boson 125 200 and top quark 172 570. The bars of the proton and the neutron have nearly the same length.': 'Biểu đồ thanh nằm ngang của năng lượng nghỉ m c bình phương tính bằng MeV, trên một trục lôgarit từ 0,1 đến 1 000 000 MeV. Từ dưới lên: electron 0,511; muon 105,7; pion mang điện 139,6; proton 938,3; neutron 939,6; hạt alpha 3727; boson W 80 369; boson Z 91 188; boson Higgs 125 200 và quark đỉnh 172 570. Thanh của proton và thanh của neutron có độ dài gần bằng nhau.'

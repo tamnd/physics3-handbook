@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.1pt" height="162.07pt" viewBox="0 0 328.1 162.07">
 <!-- figure m2-05-mirror from figs/M2/m2-05-mirror.py, function mirror; fig:chn-mirror -->
-<metadata id="m3-figure">{"name": "m2-05-mirror", "source": "figs/M2/m2-05-mirror.py", "function": "mirror", "labels": ["fig:chn-mirror"], "sha256": "27659b45f364a45e2ce1be328de5b69a22a4f950e6a4aeb9609efe8d18227ba4", "alt": "Five small panels, the modes of a chain of five masses between two walls, each with a vertical dashed line through the middle block. Top row, the modes 1, 3 and 5: each side is the mirror image of the other. Bottom row, the modes 2 and 4: each side is the mirror image of the other turned upside down, and the middle block sits on the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-mirror", "source": "figs/M2/m2-05-mirror.py", "function": "mirror", "labels": ["fig:chn-mirror"], "sha256": "296b0450ac89745dd432ec12c58ae0bee54ef5e7d75f647c26dfdd987200d048", "alt": "Five small panels, the modes of a chain of five masses between two walls, each with a vertical dashed line through the middle block. Top row, the modes 1, 3 and 5: each side is the mirror image of the other. Bottom row, the modes 2 and 4: each side is the mirror image of the other turned upside down, and the middle block sits on the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

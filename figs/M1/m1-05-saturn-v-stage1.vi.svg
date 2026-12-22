@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.11pt" height="183.55pt" viewBox="0 0 369.11 183.55">
 <!-- figure m1-05-saturn-v-stage1 from figs/M1/m1-05-saturn-v-stage1.py, function stage1; fig:saturn-v-stage1 -->
-<metadata id="m3-figure">{"name": "m1-05-saturn-v-stage1", "source": "figs/M1/m1-05-saturn-v-stage1.py", "function": "stage1", "labels": ["fig:saturn-v-stage1"], "sha256": "fe0d019f8a37dfe8755f139db4b2893e043e3fd5ba72e59b3bbaece8e82217f2", "alt": "Left: the mass of the Saturn V of Apollo 11 against time in the first 162 s, falling from 2.9 to 0.83 million kg along two straight lines. Right: its speed against time. The upper curve is the rocket equation, the lower curve subtracts g t, and the two measured points at the engine cutoffs lie between the curves."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-saturn-v-stage1", "source": "figs/M1/m1-05-saturn-v-stage1.py", "function": "stage1", "labels": ["fig:saturn-v-stage1"], "sha256": "fe0d019f8a37dfe8755f139db4b2893e043e3fd5ba72e59b3bbaece8e82217f2", "sidecar": "d4324cf351a0518cef139e6550e217a33c1257c10b22f47081617470304164cc", "alt": "Left: the mass of the Saturn V of Apollo 11 against time in the first 162 s, falling from 2.9 to 0.83 million kg along two straight lines. Right: its speed against time. The upper curve is the rocket equation, the lower curve subtracts g t, and the two measured points at the engine cutoffs lie between the curves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

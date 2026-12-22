@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.56pt" height="117.33pt" viewBox="0 0 371.56 117.33">
 <!-- figure m2-08-pluck-strike from figs/M2/m2-08-pluck-strike.py, function pluck_strike; fig:stw-pluck-strike -->
-<metadata id="m3-figure">{"name": "m2-08-pluck-strike", "source": "figs/M2/m2-08-pluck-strike.py", "function": "pluck_strike", "labels": ["fig:stw-pluck-strike"], "sha256": "a42e18090207dace52b8db90a5580cd4cc4f492f933efe5c720684a1fe72741a", "alt": "Two bar charts of the share of the energy in each of the first 16 modes, for a string excited at one seventh of its length. For the pluck the first mode holds about a third of the energy and the shares fall fast. For the narrow strike the shares rise and fall in a repeating pattern and do not fall with n. In both, the modes 7 and 14 are missing and marked with open circles."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-pluck-strike", "source": "figs/M2/m2-08-pluck-strike.py", "function": "pluck_strike", "labels": ["fig:stw-pluck-strike"], "sha256": "a42e18090207dace52b8db90a5580cd4cc4f492f933efe5c720684a1fe72741a", "sidecar": "dd64e64de2d99f0925417db086a1dc94df6f4c7e246390391cee12849d02e0b0", "alt": "Two bar charts of the share of the energy in each of the first 16 modes, for a string excited at one seventh of its length. For the pluck the first mode holds about a third of the energy and the shares fall fast. For the narrow strike the shares rise and fall in a repeating pattern and do not fall with n. In both, the modes 7 and 14 are missing and marked with open circles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

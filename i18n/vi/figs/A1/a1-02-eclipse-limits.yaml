@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-02-eclipse-limits.py in Vietnamese.
+'Jan': 'T1'
+'Apr': 'T4'
+'Jul': 'T7'
+'Oct': 'T10'
+'2026': '2026'
+'2027': '2027'
+'new Moon': 'trăng non'
+'full Moon': 'trăng tròn'
+'umbra, $0.955^\circ$': 'bóng tối, $0{,}955^\circ$'
+'Sun, $1.47^\circ$; penumbra, $1.49^\circ$': 'Mặt Trời, $1{,}47^\circ$; bóng nửa tối, $1{,}49^\circ$'
+'A graph of the latitude of the Moon, its angle from the ecliptic in degrees from minus 5 to 5, at each new Moon, filled dots, and each full Moon, open dots, of 2026 and 2027, from JPL Horizons. The dots rise and fall between about minus 5 and 5 degrees over a period a little shorter than a year for each kind. A light band covers latitudes within 1.47 degrees of zero, the limit for an eclipse of the Sun, which is also the limit of 1.49 degrees for an eclipse of the Moon in the penumbra; a darker band inside it covers 0.955 degrees, the limit for an eclipse of the Moon in the umbra. Nine dots lie in the bands, in two groups each year, in February and March and in July and August: four new Moons, the eclipses of the Sun, and five full Moons, two of them in the dark band.': 'Đồ thị vĩ độ của Mặt Trăng, tức góc của nó tính từ hoàng đạo, tính bằng độ từ âm 5 đến 5, ở mỗi lần trăng non, chấm đặc, và mỗi lần trăng tròn, chấm rỗng, của năm 2026 và 2027, theo JPL Horizons. Các chấm lên xuống trong khoảng từ chừng âm 5 đến 5 độ, với chu kì ngắn hơn một năm một chút cho mỗi loại. Một dải nhạt phủ các vĩ độ trong phạm vi 1,47 độ quanh số không, giới hạn cho nhật thực, cũng là giới hạn 1,49 độ cho nguyệt thực trong bóng nửa tối; một dải sẫm hơn bên trong phủ 0,955 độ, giới hạn cho nguyệt thực trong bóng tối. Chín chấm nằm trong các dải, thành hai nhóm mỗi năm, vào tháng 2 và tháng 3 và vào tháng 7 và tháng 8: bốn lần trăng non, là các lần nhật thực, và năm lần trăng tròn, hai trong số đó nằm trong dải sẫm.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.59pt" height="117.25pt" viewBox="0 0 280.59 117.25">
 <!-- figure m1-08-predict-ball-ring from figs/M1/m1-08-predict-ball-ring.py, function predict; fig:predict-ball-ring -->
-<metadata id="m3-figure">{"name": "m1-08-predict-ball-ring", "source": "figs/M1/m1-08-predict-ball-ring.py", "function": "predict", "labels": ["fig:predict-ball-ring"], "sha256": "b6f7d6993128681cca6d516d763cbb890599efa843306f1bf12c89ac921de373", "alt": "A slope that falls to the right. At its top a solid ball and a ring of the same size wait side by side, ready to roll down. A label says that both have the same mass M and the same radius R."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-predict-ball-ring", "source": "figs/M1/m1-08-predict-ball-ring.py", "function": "predict", "labels": ["fig:predict-ball-ring"], "sha256": "cf7ef9ba585a36ff3d2bf75ff052fd18034b84fc9a8352f7c036943531b74dc9", "sidecar": "7f5a01a110f682413c8ba02cbe7ae6238685d2a44903ef9ecb23ffbb3d1a63a9", "alt": "A slope that falls to the right. At its top a solid ball and a ring of the same size wait side by side, ready to roll down. A label says that both have the same mass M and the same radius R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

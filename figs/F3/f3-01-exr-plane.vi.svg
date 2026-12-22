@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="186.56pt" height="166.43pt" viewBox="0 0 186.56 166.43">
 <!-- figure f3-01-exr-plane from figs/F3/f3-01-exr-plane.py, function plane; fig:vec-exr-plane -->
-<metadata id="m3-figure">{"name": "f3-01-exr-plane", "source": "figs/F3/f3-01-exr-plane.py", "function": "plane", "labels": ["fig:vec-exr-plane"], "sha256": "16402cc55562d8d84460cc4a72f3c94b541f511458d38d1925ae3efefb2169ba", "alt": "A view from above, with an arrow N for north. An aircraft in the middle points a little to the left of north, and an arrow from its nose along its heading is labelled 250 km/h. A dashed line from the aircraft goes straight up: its path over the ground, due north. At the left, three short grey arrows point to the right: the wind from the west, labelled 60 km/h."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-exr-plane", "source": "figs/F3/f3-01-exr-plane.py", "function": "plane", "labels": ["fig:vec-exr-plane"], "sha256": "16402cc55562d8d84460cc4a72f3c94b541f511458d38d1925ae3efefb2169ba", "sidecar": "3b708b6b3ebfc9281a7f2d36c5ee315142a9a9824a5208f56dc824baebfa5c9f", "alt": "A view from above, with an arrow N for north. An aircraft in the middle points a little to the left of north, and an arrow from its nose along its heading is labelled 250 km/h. A dashed line from the aircraft goes straight up: its path over the ground, due north. At the left, three short grey arrows point to the right: the wind from the west, labelled 60 km/h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

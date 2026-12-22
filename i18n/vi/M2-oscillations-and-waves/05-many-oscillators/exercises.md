@@ -23,7 +23,7 @@ Sợi dây của @ex:chn-ten-nuts có mode thấp nhất tại \qty{6.41}{Hz}. (
 :::
 
 ::: exercise exr:chn-shape-read {level=1 kind=data}
-@fig:chn-exr-shape là ảnh chụp bảy hạt trên một sợi dây, tại thời điểm dao động lớn nhất của một mode. (a) Đó là mode nào? (b) Tìm $\omega/\omega_0$. (c) Các hạt có khối lượng \qty{5.0}{g}, và chúng cách nhau \qty{10}{cm} trên một sợi dây có lực căng \qty{5.0}{N}. Tìm tần số của mode tính bằng hertz.
+@fig:chn-exr-shape là ảnh chụp bảy hạt trên một sợi dây, tại thời điểm dao động lớn nhất của một mode. (a) Đó là mode nào? (b) Tìm $\omega/\omega_0$. (c) Các hạt có khối lượng \qty{5.0}{g}, và chúng cách nhau \qty{10}{cm} trên một sợi dây có lực căng \qty{5.0}{N}. Tìm tần số của mode tính bằng héc.
 :::
 
 ::: figure fig:chn-exr-shape {fig=m2-05-exr-shape width=0.8}
@@ -69,7 +69,7 @@ Các tần số góc của mười một mode của một chuỗi xe trượt th
 :::
 
 ::: exercise exr:chn-pendulum-row {level=2 kind=context}
-Một máy tạo sóng trong một bảo tàng là một hàng mười con lắc dài \qty{0.50}{m} với các quả nặng \qty{0.10}{kg}, nối với nhau bằng các lò xo yếu \qty{0.50}{N/m}. Hai quả nặng ở hai đầu được nối bằng các lò xo giống thế với hai cột cố định. (a) Chứng tỏ rằng mỗi quả nặng tuân theo @eq:chn-chain với lực thêm $-(mg/\ell)\,y_j$, trong đó $\ell$ là chiều dài. (b) Chứng tỏ rằng các dạng sin vẫn là các mode, với $\omega_n^2 = g/\ell + \omega_n'^2$, trong đó $\omega_n'$ là tần số của @eq:chn-omega-n. (c) Tìm khoảng tần số của các sóng của máy, tính bằng hertz. Điều gì xảy ra nếu bạn lắc một đầu với tần số \qty{0.5}{Hz}?
+Một máy tạo sóng trong một bảo tàng là một hàng mười con lắc dài \qty{0.50}{m} với các quả nặng \qty{0.10}{kg}, nối với nhau bằng các lò xo yếu \qty{0.50}{N/m}. Hai quả nặng ở hai đầu được nối bằng các lò xo giống thế với hai cột cố định. (a) Chứng tỏ rằng mỗi quả nặng tuân theo @eq:chn-chain với lực thêm $-(mg/\ell)\,y_j$, trong đó $\ell$ là chiều dài. (b) Chứng tỏ rằng các dạng sin vẫn là các mode, với $\omega_n^2 = g/\ell + \omega_n'^2$, trong đó $\omega_n'$ là tần số của @eq:chn-omega-n. (c) Tìm khoảng tần số của các sóng của máy, tính bằng héc. Điều gì xảy ra nếu bạn lắc một đầu với tần số \qty{0.5}{Hz}?
 :::
 
 ## Tổng các mode
@@ -91,7 +91,7 @@ Bốn vật giống nhau trên một đường ray tròn được nối thành m
 :::
 
 ::: exercise exr:chn-building {level=3 kind=context}
-Một tòa nhà cao lắc lư như một chuỗi các tầng. Mô hình hóa một tòa nhà mười tầng thành mười vật nặng \qty{1.0e6}{kg} nối với nhau bằng các lò xo \qty{2.0e9}{N/m}, với lò xo thấp nhất gắn vào mặt đất và tầng trên cùng tự do. (a) Viết phương trình của tầng trên cùng, và chứng tỏ rằng một đầu tự do tương đương với $y_{N+1} = y_N$. (b) Chứng tỏ rằng các dạng sin khớp khi $\theta = (2n - 1)\pi/(2N + 1)$, và tìm $\omega_n$. (c) Tìm tần số của mode thấp nhất, và so sánh nó với quy tắc của các kĩ sư, khoảng $10/N$ hertz cho $N$ tầng.
+Một tòa nhà cao lắc lư như một chuỗi các tầng. Mô hình hóa một tòa nhà mười tầng thành mười vật nặng \qty{1.0e6}{kg} nối với nhau bằng các lò xo \qty{2.0e9}{N/m}, với lò xo thấp nhất gắn vào mặt đất và tầng trên cùng tự do. (a) Viết phương trình của tầng trên cùng, và chứng tỏ rằng một đầu tự do tương đương với $y_{N+1} = y_N$. (b) Chứng tỏ rằng các dạng sin khớp khi $\theta = (2n - 1)\pi/(2N + 1)$, và tìm $\omega_n$. (c) Tìm tần số của mode thấp nhất, và so sánh nó với quy tắc của các kĩ sư, khoảng $10/N$ héc cho $N$ tầng.
 :::
 
 ## Bài thực hành

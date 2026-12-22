@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.2pt" height="156.74pt" viewBox="0 0 301.2 156.74">
 <!-- figure e1-11-exr-scope from figs/E1/e1-11-exr-scope.py, function exr_scope; fig:lac-exr-scope -->
-<metadata id="m3-figure">{"name": "e1-11-exr-scope", "source": "figs/E1/e1-11-exr-scope.py", "function": "exr_scope", "labels": ["fig:lac-exr-scope"], "sha256": "4b510856ebf33f269ac95bdbb016f8a854f2cd39f6c8303ba3cf91949ed9947b", "alt": "An oscilloscope screen with a fine grid, with time in milliseconds from 0 to 4 across. A solid sine wave, the voltage, swings between minus 2 and plus 2 volts on the left scale, with peaks at 0, 2 and 4 milliseconds. A coloured sine wave, the current, swings between minus 40 and plus 40 milliamperes on the right scale, with peaks a quarter of a millisecond after each peak of the voltage."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-exr-scope", "source": "figs/E1/e1-11-exr-scope.py", "function": "exr_scope", "labels": ["fig:lac-exr-scope"], "sha256": "4b510856ebf33f269ac95bdbb016f8a854f2cd39f6c8303ba3cf91949ed9947b", "sidecar": "08315ab0a3775a554a21ef3960d4316318e5c5fe1d409c7ffa76b8a007a59481", "alt": "An oscilloscope screen with a fine grid, with time in milliseconds from 0 to 4 across. A solid sine wave, the voltage, swings between minus 2 and plus 2 volts on the left scale, with peaks at 0, 2 and 4 milliseconds. A coloured sine wave, the current, swings between minus 40 and plus 40 milliamperes on the right scale, with peaks a quarter of a millisecond after each peak of the voltage."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

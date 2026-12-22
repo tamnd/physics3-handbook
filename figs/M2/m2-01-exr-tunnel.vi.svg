@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.16pt" height="198.16pt" viewBox="0 0 198.16 198.16">
 <!-- figure m2-01-exr-tunnel from figs/M2/m2-01-exr-tunnel.py, function tunnel; fig:sho-exr-tunnel -->
-<metadata id="m3-figure">{"name": "m2-01-exr-tunnel", "source": "figs/M2/m2-01-exr-tunnel.py", "function": "tunnel", "labels": ["fig:sho-exr-tunnel"], "sha256": "aa2f5967690daf6666b3c0316cdb9a1e38c3c9bd8d13826472f68a91ea68e832", "alt": "A circle for the Earth with its centre O and its radius R. A straight tunnel crosses it below the centre, along a chord. A small ball in the tunnel is at the distance s from the middle of the tunnel and at the distance r from O. An arrow from the ball points toward O, and dashed lines split it into a part along the tunnel, toward its middle, and a part across it."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-tunnel", "source": "figs/M2/m2-01-exr-tunnel.py", "function": "tunnel", "labels": ["fig:sho-exr-tunnel"], "sha256": "aa2f5967690daf6666b3c0316cdb9a1e38c3c9bd8d13826472f68a91ea68e832", "sidecar": "aead2eeb85668b3d070e9d7f2fd3bc4dc7fb877e9c33295b1685595f5538b983", "alt": "A circle for the Earth with its centre O and its radius R. A straight tunnel crosses it below the centre, along a chord. A small ball in the tunnel is at the distance s from the middle of the tunnel and at the distance r from O. An arrow from the ball points toward O, and dashed lines split it into a part along the tunnel, toward its middle, and a part across it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

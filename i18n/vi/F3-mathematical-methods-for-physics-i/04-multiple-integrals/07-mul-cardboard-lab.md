@@ -21,7 +21,7 @@ reviewed_by: ""
 
 1. Vẽ một hình chữ nhật \qty{24.0}{cm} nhân \qty{18.0}{cm} trên tấm bìa. Đặt gốc tọa độ ở góc dưới bên trái của nó, với $x$ dọc theo cạnh dưới và $y$ hướng lên dọc theo cạnh trái.
 2. Vẽ một nửa đường tròn bán kính \qty{8.0}{cm} có tâm nằm trên cạnh dưới tại $x = \qty{10.0}{cm}$. Cắt hình chữ nhật ra, rồi cắt nửa hình tròn khỏi nó, để tấm bìa có một vết khoét tròn từ $x = \qty{2.0}{cm}$ đến $x = \qty{18.0}{cm}$.
-3. Dùng ghim xuyên qua tấm bìa tại ba điểm và dùng đầu bút chì nới rộng mỗi lỗ đến khoảng \qty{3}{mm}. Đặt lỗ A tại $(1{,}0;\ 5{,}0)$, lỗ B tại $(23{,}0;\ 5{,}0)$ và lỗ C tại $(12{,}0;\ 17{,}0)$, tính bằng centimét. Xoay ghim trong mỗi lỗ để tấm bìa đung đưa tự do.
+3. Dùng ghim xuyên qua tấm bìa tại ba điểm và dùng đầu bút chì nới rộng mỗi lỗ đến khoảng \qty{3}{mm}. Đặt lỗ A tại $(1{,}0;\ 5{,}0)$, lỗ B tại $(23{,}0;\ 5{,}0)$ và lỗ C tại $(12{,}0;\ 17{,}0)$, tính bằng xentimét. Xoay ghim trong mỗi lỗ để tấm bìa đung đưa tự do.
 4. Treo tấm bìa trên ghim qua lỗ A, và treo dây dọi trên cùng cái ghim đó, ở phía trước tấm bìa. Chờ đến khi cả hai đứng yên, gõ nhẹ vào tấm bìa và để nó ổn định lại, để giải phóng nó khỏi ma sát ở ghim.
 5. Đánh dấu chỗ sợi chỉ cắt mép xa của tấm bìa bằng một chấm nhỏ. Tháo tấm bìa xuống và kẻ đường thẳng từ lỗ đến chấm.
 6. Lặp lại các bước 4 và 5 với các lỗ B và C, và đọc ba điểm mà các đường thẳng cắt nhau từng đôi một, chính xác đến \qty{0.5}{mm}.
@@ -46,7 +46,7 @@ Việc khoét đưa khối tâm lên trên và sang phải so với điểm gi�
 $$ x_\mathrm{cm} = \frac{432 \times 12 - 104 \times 10}{328}\ \mathrm{cm} = \qty{12.63}{cm} , \qquad y_\mathrm{cm} = \frac{432 \times 9 - 360}{328}\ \mathrm{cm} = \qty{10.76}{cm} . $$
 Đây là tích phân kép của @eq:mul-centre-of-mass tính dưới dạng một tổng. Nó lệch \qty{0.03}{cm} và \qty{0.06}{cm}, vì một ô ở mép cong hoặc nằm trọn bên trong, hoặc nằm trọn bên ngoài. Các ô \qty{0.5}{cm} cho 406 ô trong vết khoét và khối tâm $(12{,}61;\ 10{,}72)$ cm, gần hơn ba đến bốn lần.
 
-*Các dây dọi.* Các bảng cho các lỗ, các dấu trên mép xa và các giao điểm, tính bằng centimét. Dấu của đường 3 nằm trên mép cong.
+*Các dây dọi.* Các bảng cho các lỗ, các dấu trên mép xa và các giao điểm, tính bằng xentimét. Dấu của đường 3 nằm trên mép cong.
 
 | Đường | lỗ | dấu trên mép |
 | --- | --- | --- |

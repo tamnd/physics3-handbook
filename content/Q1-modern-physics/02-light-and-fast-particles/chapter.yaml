@@ -1,0 +1,7 @@
+title: Energy and momentum of light and fast particles
+budget: 40
+concepts: [lorentz-factor, relativistic-momentum, relativistic-energy, rest-energy, energy-momentum-relation, massless-particle, unified-atomic-mass-unit]
+figures: [q1-02-opening, q1-02-wave-push, q1-02-nichols-hull, q1-02-sail, q1-02-bertozzi-v2, q1-02-gamma, q1-02-p-v, q1-02-bertozzi-beta, q1-02-k-v, q1-02-einstein-box, q1-02-triangle, q1-02-hyperbola, q1-02-masses, q1-02-energy-scales, q1-02-lab-fit, q1-02-misc-force, q1-02-misc-error]
+sims: []
+data: [bertozzi1964]
+sources: [bertozzi1964, lebedev1901, nichols1903, tsuda2011, kopp2011, einstein1905e, einstein1906, prsa2016, mohr2025, navas2024, krane2019, eisberg1985, french1971, okun1989, abdo2009]

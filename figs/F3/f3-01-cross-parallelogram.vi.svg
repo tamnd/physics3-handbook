@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.41pt" height="201.09pt" viewBox="0 0 195.41 201.09">
 <!-- figure f3-01-cross-parallelogram from figs/F3/f3-01-cross-parallelogram.py, function para; fig:vec-cross-parallelogram -->
-<metadata id="m3-figure">{"name": "f3-01-cross-parallelogram", "source": "figs/F3/f3-01-cross-parallelogram.py", "function": "para", "labels": ["fig:vec-cross-parallelogram"], "sha256": "f08ac624855be48ed9fbe7def3d19c788e60b0202541627beb46d8e152e910c5", "alt": "Axes x and y in perspective, in a horizontal plane. Two arrows a and b from the origin in that plane, with the angle theta between them, and the shaded parallelogram that they span, marked a b sin theta. From the origin an arrow a cross b points straight up, at a right angle to the plane, and a dashed arrow b cross a of the same length points straight down."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-cross-parallelogram", "source": "figs/F3/f3-01-cross-parallelogram.py", "function": "para", "labels": ["fig:vec-cross-parallelogram"], "sha256": "f08ac624855be48ed9fbe7def3d19c788e60b0202541627beb46d8e152e910c5", "sidecar": "20eaadadbc7b2a6681a37ea59027866444adf0d9e3614a44a5130d8bdeb24b4e", "alt": "Axes x and y in perspective, in a horizontal plane. Two arrows a and b from the origin in that plane, with the angle theta between them, and the shaded parallelogram that they span, marked a b sin theta. From the origin an arrow a cross b points straight up, at a right angle to the plane, and a dashed arrow b cross a of the same length points straight down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

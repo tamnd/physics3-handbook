@@ -1,0 +1,41 @@
+# F007 of phb check: the pictures of figs/M1/ whose 9 pt labels printed under 8.9 pt on 2026-12-22,
+# each with the start of the sha256 in its record and the size of its labels in print. An entry holds until
+# the program of its figure changes and the figure is drawn again: then draw the figure at the width of its
+# place (docs/figures.md of physics3-agent), and remove the line. Add no line.
+m1-01-exr-cyclist-graph: a00db89c0298 8.7
+m1-01-exr-cyclist-graph.vi: a00db89c0298 8.7
+m1-01-exr-two-trains: 86d6c1aa3e00 8.6
+m1-01-exr-two-trains.vi: 86d6c1aa3e00 8.6
+m1-01-motion-maps: 945dc9a2c5dc 8.7
+m1-01-motion-maps.vi: 945dc9a2c5dc 8.7
+m1-01-speed-vs-velocity: c5551831a4aa 7.8
+m1-01-speed-vs-velocity.vi: c5551831a4aa 7.8
+m1-02-boat-river: 2e883128ea60 8.8
+m1-02-boat-river.vi: 2e883128ea60 8.8
+m1-03-ramps-thought-experiment.vi: 3b510691a3e7 8.8
+m1-04-ex-boat-post: e6bdce9c8503 8.0
+m1-04-ex-boat-post.vi: e6bdce9c8503 8.2
+m1-04-exr-box-push: 27bf3c056a91 8.5
+m1-04-exr-box-push.vi: 27bf3c056a91 8.5
+m1-04-exr-braking-car: c749094098ee 8.5
+m1-04-exr-braking-car.vi: c749094098ee 8.5
+m1-04-exr-hold-on-slope: edf2a22ce6c6 8.5
+m1-04-exr-hold-on-slope.vi: edf2a22ce6c6 8.5
+m1-04-exr-ice-slope: 1b623e8b1970 8.5
+m1-04-exr-ice-slope.vi: 1b623e8b1970 8.5
+m1-04-exr-parallel-springs: 3b52c75790a3 8.5
+m1-04-exr-parallel-springs.vi: 3b52c75790a3 8.5
+m1-04-hooke-data: 97d775891b67 8.2
+m1-04-hooke-data.vi: 97d775891b67 8.2
+m1-05-cart-lab-momentum-table.vi: a5309bc35662 8.8
+m1-06-exr-incline-work: c951d01eebc9 8.3
+m1-06-exr-incline-work.vi: c951d01eebc9 8.3
+m1-08-exr-three-masses-rod: cbf2f31bc29a 8.7
+m1-08-exr-three-masses-rod.vi: cbf2f31bc29a 8.7
+m1-08-perpendicular-axis-plate: 9e751f1376dd 8.7
+m1-08-perpendicular-axis-plate.vi: 9e751f1376dd 8.7
+m1-08-predict-ball-ring: cf7ef9ba585a 8.6
+m1-08-predict-ball-ring.vi: cf7ef9ba585a 8.6
+m1-08-torque-cross-product: 7e5d0df2f0a1 7.4
+m1-08-torque-cross-product.vi: 7e5d0df2f0a1 7.4
+m1-12-gps-clocks.vi: af0f96dcbcd0 8.8

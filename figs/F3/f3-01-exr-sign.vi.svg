@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="173.24pt" height="137.77pt" viewBox="0 0 173.24 137.77">
 <!-- figure f3-01-exr-sign from figs/F3/f3-01-exr-sign.py, function sign; fig:vec-exr-sign -->
-<metadata id="m3-figure">{"name": "f3-01-exr-sign", "source": "figs/F3/f3-01-exr-sign.py", "function": "sign", "labels": ["fig:vec-exr-sign"], "sha256": "631d69961419132c9736801bc090dd5d921e020c756146edac1c4b4d33170fc4", "alt": "A rectangular sign hangs from a short rope below a ring. Two cables hold the ring from the ceiling. The left cable goes up to the left at 30 degrees to the horizontal, the right cable up to the right at 45 degrees. Dashed horizontal lines from the ring mark the two angles. An arrow from the sign points down, labelled 120 N, the weight."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-exr-sign", "source": "figs/F3/f3-01-exr-sign.py", "function": "sign", "labels": ["fig:vec-exr-sign"], "sha256": "38320942677368f001bbaa0fa4bf88009a5e9bc29f1ea36848b1abb841f2c0ae", "sidecar": "c6ba19139348066b94f7e5e025f8419370195c0c69171923793274d9330c8396", "alt": "A rectangular sign hangs from a short rope below a ring. Two cables hold the ring from the ceiling. The left cable goes up to the left at 30 degrees to the horizontal, the right cable up to the right at 45 degrees. Dashed horizontal lines from the ring mark the two angles. An arrow from the sign points down, labelled 120 N, the weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

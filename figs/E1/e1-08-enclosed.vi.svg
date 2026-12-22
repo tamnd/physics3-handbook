@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.51pt" height="137.1pt" viewBox="0 0 303.51 137.1">
 <!-- figure e1-08-enclosed from figs/E1/e1-08-enclosed.py, function enclosed; fig:bsv-enclosed -->
-<metadata id="m3-figure">{"name": "e1-08-enclosed", "source": "figs/E1/e1-08-enclosed.py", "function": "enclosed", "labels": ["fig:bsv-enclosed"], "sha256": "df2e1454c427411af690a0c106cc5eb820e70c38557d1054577a02083f79d4b2", "alt": "Four wires seen end on. Three of them lie inside a closed curve C with an arrow counterclockwise: I1 = 2 A and I2 = 3 A with dots for currents out of the page, and I3 = 1 A with a cross for a current into the page. The fourth wire, I4 = 5 A out of the page, lies outside the curve."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-enclosed", "source": "figs/E1/e1-08-enclosed.py", "function": "enclosed", "labels": ["fig:bsv-enclosed"], "sha256": "df2e1454c427411af690a0c106cc5eb820e70c38557d1054577a02083f79d4b2", "sidecar": "7a7d74c284ce0ca2a2ad7221d477bd75668c81bf9cacdea64b930cd6c4f46052", "alt": "Four wires seen end on. Three of them lie inside a closed curve C with an arrow counterclockwise: I1 = 2 A and I2 = 3 A with dots for currents out of the page, and I3 = 1 A with a cross for a current into the page. The fourth wire, I4 = 5 A out of the page, lies outside the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.58pt" height="133.48pt" viewBox="0 0 319.58 133.48">
 <!-- figure z0-free-body from figs/Z0/z0-free-body.py, function free_body; no label -->
-<metadata id="m3-figure">{"name": "z0-free-body", "source": "figs/Z0/z0-free-body.py", "function": "free_body", "labels": [], "sha256": "10b271915aa7760b38fac8de80b3d5ac71371bee706dcbae4527acaa2f623c9c", "alt": "Three free-body diagrams: a point with its weight and the normal force; a block pulled by T at 30 degrees with weight, normal force, friction and the net force; a ball that hangs on a string."}</metadata>
+<metadata id="m3-figure">{"name": "z0-free-body", "source": "figs/Z0/z0-free-body.py", "function": "free_body", "labels": [], "sha256": "10b271915aa7760b38fac8de80b3d5ac71371bee706dcbae4527acaa2f623c9c", "sidecar": "1f106b15a7f48aa299349a17a2bcc939290c5032c819becd0e719e98c560f3ee", "alt": "Three free-body diagrams: a point with its weight and the normal force; a block pulled by T at 30 degrees with weight, normal force, friction and the net force; a ball that hangs on a string."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

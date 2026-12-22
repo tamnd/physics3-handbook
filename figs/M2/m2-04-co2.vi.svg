@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m2-04-co2 from figs/M2/m2-04-co2.py, function co2; fig:cpl-co2 -->
-<metadata id="m3-figure">{"name": "m2-04-co2", "source": "figs/M2/m2-04-co2.py", "function": "co2", "labels": ["fig:cpl-co2"], "sha256": "3314c789add3de6107e6c9ee3a8dde5b7ca0de1f70894df749f96bda9abf77f2", "alt": "Two rows, each with three balls in a line joined by springs: an oxygen atom, a carbon atom in the middle, and an oxygen atom. Top row, symmetric stretch: arrows above the two oxygen atoms point outward, and the carbon atom has no arrow. Bottom row, antisymmetric stretch: arrows above both oxygen atoms point right, and a longer arrow above the carbon atom points left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-co2", "source": "figs/M2/m2-04-co2.py", "function": "co2", "labels": ["fig:cpl-co2"], "sha256": "3314c789add3de6107e6c9ee3a8dde5b7ca0de1f70894df749f96bda9abf77f2", "sidecar": "1ccd821829a8ce62d1ac74c2ac86dc41536fedaf1a9c24bc0e36eb79469fb725", "alt": "Two rows, each with three balls in a line joined by springs: an oxygen atom, a carbon atom in the middle, and an oxygen atom. Top row, symmetric stretch: arrows above the two oxygen atoms point outward, and the carbon atom has no arrow. Bottom row, antisymmetric stretch: arrows above both oxygen atoms point right, and a longer arrow above the carbon atom points left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

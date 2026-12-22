@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="167.59pt" height="165.2pt" viewBox="0 0 167.59 165.2">
 <!-- figure m1-02-exr-hammer from figs/M1/m1-02-exr-hammer.py, function hammer; fig:exr-hammer -->
-<metadata id="m3-figure">{"name": "m1-02-exr-hammer", "source": "figs/M1/m1-02-exr-hammer.py", "function": "hammer", "labels": ["fig:exr-hammer"], "sha256": "2c173aa540b5ff3854afc2c3c3363596a794423695d43fbb858f2d9f6841f329", "alt": "Seen from above, a dashed circle about a thrower in the middle. The ball goes round counterclockwise and is released at a point on the lower right. Three lines leave this point: A goes straight along the tangent, B curves on round the circle and away, C goes straight out along the radius."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-hammer", "source": "figs/M1/m1-02-exr-hammer.py", "function": "hammer", "labels": ["fig:exr-hammer"], "sha256": "2c173aa540b5ff3854afc2c3c3363596a794423695d43fbb858f2d9f6841f329", "sidecar": "863b6f2ba6df64c1cfc265437551883b09f3a8c45f83f284b469ec8d999e7e89", "alt": "Seen from above, a dashed circle about a thrower in the middle. The ball goes round counterclockwise and is released at a point on the lower right. Three lines leave this point: A goes straight along the tangent, B curves on round the circle and away, C goes straight out along the radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

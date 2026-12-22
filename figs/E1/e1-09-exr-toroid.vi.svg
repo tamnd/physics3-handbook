@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.13pt" height="109.15pt" viewBox="0 0 139.13 109.15">
 <!-- figure e1-09-exr-toroid from figs/E1/e1-09-exr-toroid.py, function toroid; fig:mmt-exr-toroid -->
-<metadata id="m3-figure">{"name": "e1-09-exr-toroid", "source": "figs/E1/e1-09-exr-toroid.py", "function": "toroid", "labels": ["fig:mmt-exr-toroid"], "sha256": "f133d2123c988872533747d92fa734aa80581683542047f55044b0e41ab5874a", "alt": "An iron ring seen from above, with a coil of wire wound evenly round all of it and two leads that carry the current I. A dashed circle of radius r runs round the middle of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-exr-toroid", "source": "figs/E1/e1-09-exr-toroid.py", "function": "toroid", "labels": ["fig:mmt-exr-toroid"], "sha256": "f133d2123c988872533747d92fa734aa80581683542047f55044b0e41ab5874a", "sidecar": "9831e4eca4431263d8c7cd372887b34f8535ea61b6ba0a66170edb4e62ef8ff1", "alt": "An iron ring seen from above, with a coil of wire wound evenly round all of it and two leads that carry the current I. A dashed circle of radius r runs round the middle of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

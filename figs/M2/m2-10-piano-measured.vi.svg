@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="178.94pt" viewBox="0 0 373.66 178.94">
 <!-- figure m2-10-piano-measured from figs/M2/m2-10-piano-measured.py, function measured; fig:dsp-piano-measured -->
-<metadata id="m3-figure">{"name": "m2-10-piano-measured", "source": "figs/M2/m2-10-piano-measured.py", "function": "measured", "labels": ["fig:dsp-piano-measured"], "sha256": "65b725585186c5442c5bba371a32a10c4d0dcf4793dfbc40ef7c4c24c0e5da61", "alt": "The frequency of each partial of the lowest note of a piano, divided by n times the fundamental, against the partial number n from 1 to 49. The measured points rise from 1 at the first partial to about 1.48 at the 49th. A smooth curve for the stiff string with B equal to 0.00053 runs through the points and ends a little above them, at about 1.51. A flat line at 1 shows the ideal string."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-piano-measured", "source": "figs/M2/m2-10-piano-measured.py", "function": "measured", "labels": ["fig:dsp-piano-measured"], "sha256": "65b725585186c5442c5bba371a32a10c4d0dcf4793dfbc40ef7c4c24c0e5da61", "sidecar": "c949825dd315c2836fe27002ab6939e041800f69700b8909183c819e516764da", "alt": "The frequency of each partial of the lowest note of a piano, divided by n times the fundamental, against the partial number n from 1 to 49. The measured points rise from 1 at the first partial to about 1.48 at the 49th. A smooth curve for the stiff string with B equal to 0.00053 runs through the points and ends a little above them, at about 1.51. A flat line at 1 shows the ideal string."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

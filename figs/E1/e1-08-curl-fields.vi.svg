@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="184.25pt" viewBox="0 0 364.38 184.25">
 <!-- figure e1-08-curl-fields from figs/E1/e1-08-curl-fields.py, function curlfields; fig:bsv-curl-fields -->
-<metadata id="m3-figure">{"name": "e1-08-curl-fields", "source": "figs/E1/e1-08-curl-fields.py", "function": "curlfields", "labels": ["fig:bsv-curl-fields"], "sha256": "0ff25be834bcc901159e58af3069e2b162fdb4d043085e4b152a56be9567dc5d", "alt": "(a) Arrows that go round the centre counterclockwise and grow longer outward, as in a turning wheel. A small paddle wheel is drawn at three places on a dashed circle; its blades turn as it goes round. (b) Arrows that go round the centre counterclockwise and grow shorter outward. The same paddle wheel at three places on a dashed circle keeps its blades in the same directions: it goes round but does not turn."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-curl-fields", "source": "figs/E1/e1-08-curl-fields.py", "function": "curlfields", "labels": ["fig:bsv-curl-fields"], "sha256": "0ff25be834bcc901159e58af3069e2b162fdb4d043085e4b152a56be9567dc5d", "sidecar": "43f2b7df74c3a1c8e5d7f458f2d9399ea2d047c4502c3b64a90ffc7ece9e52e0", "alt": "(a) Arrows that go round the centre counterclockwise and grow longer outward, as in a turning wheel. A small paddle wheel is drawn at three places on a dashed circle; its blades turn as it goes round. (b) Arrows that go round the centre counterclockwise and grow shorter outward. The same paddle wheel at three places on a dashed circle keeps its blades in the same directions: it goes round but does not turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.77pt" height="175.28pt" viewBox="0 0 358.77 175.28">
 <!-- figure m2-04-unequal-modes from figs/M2/m2-04-unequal-modes.py, function unequal_modes; fig:cpl-unequal-modes -->
-<metadata id="m3-figure">{"name": "m2-04-unequal-modes", "source": "figs/M2/m2-04-unequal-modes.py", "function": "unequal_modes", "labels": ["fig:cpl-unequal-modes"], "sha256": "2e435a5f2c221eb8ab1944df899f011a2e0c437475d3e3626f74e2b7cabddec5", "alt": "Two plots. Left: axes x 1 and x 2, with two arrows from the origin, a up and to the right, steeper than 45 degrees, and b to the right and a little down; the angle between them is marked 73.9 degrees. Right: the axes root m 1 times x 1 and root m 2 times x 2, with the same two shapes drawn there; a is steeper, b points further down, and a right-angle mark sits between them."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-unequal-modes", "source": "figs/M2/m2-04-unequal-modes.py", "function": "unequal_modes", "labels": ["fig:cpl-unequal-modes"], "sha256": "2e435a5f2c221eb8ab1944df899f011a2e0c437475d3e3626f74e2b7cabddec5", "sidecar": "68775caf0b5fe46e98b3a6a1f9654743799f332b872ccbd19271de6b538011e3", "alt": "Two plots. Left: axes x 1 and x 2, with two arrows from the origin, a up and to the right, steeper than 45 degrees, and b to the right and a little down; the angle between them is marked 73.9 degrees. Right: the axes root m 1 times x 1 and root m 2 times x 2, with the same two shapes drawn there; a is steeper, b points further down, and a right-angle mark sits between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

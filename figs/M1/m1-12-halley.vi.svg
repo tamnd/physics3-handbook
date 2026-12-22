@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.92pt" height="111.04pt" viewBox="0 0 317.92 111.04">
 <!-- figure m1-12-halley from figs/M1/m1-12-halley.py, function halley; fig:halley -->
-<metadata id="m3-figure">{"name": "m1-12-halley", "source": "figs/M1/m1-12-halley.py", "function": "halley", "labels": ["fig:halley"], "sha256": "51c2cd2cfb6fe921c62722f7f620858b20aea12b1ef8923519b13639435d8fcc", "alt": "A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-halley", "source": "figs/M1/m1-12-halley.py", "function": "halley", "labels": ["fig:halley"], "sha256": "51c2cd2cfb6fe921c62722f7f620858b20aea12b1ef8923519b13639435d8fcc", "sidecar": "4b6cdce37838c4431322980eb77651f57eef451319ce79d89595d89d2e012a35", "alt": "A long, thin ellipse that reaches from a little inside the orbit of the Earth, on the right, to beyond the orbit of Neptune, on the left. Circles for the orbits of the Earth, Mars, Jupiter, Saturn, Uranus and Neptune are centred on the Sun near the right end of the ellipse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

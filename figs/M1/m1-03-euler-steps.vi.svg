@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.19pt" height="163.97pt" viewBox="0 0 296.19 163.97">
 <!-- figure m1-03-euler-steps from figs/M1/m1-03-equations-of-motion.py, function euler_steps; fig:euler-steps -->
-<metadata id="m3-figure">{"name": "m1-03-euler-steps", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "euler_steps", "labels": ["fig:euler-steps"], "sha256": "a922e29ca365ff38cf380b6a6851eda8554a628863463219517dccd010de5ca2", "alt": "Euler steps of 0.5 and 0.1 seconds and midpoint steps of 0.5 seconds against the exact speed of the rounded sprinter model."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-euler-steps", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "euler_steps", "labels": ["fig:euler-steps"], "sha256": "a922e29ca365ff38cf380b6a6851eda8554a628863463219517dccd010de5ca2", "sidecar": "1a1752abc24a8bd19bbc34a4c14dbe179c3ff8836d5b0cd3abcf09abf0a5932b", "alt": "Euler steps of 0.5 and 0.1 seconds and midpoint steps of 0.5 seconds against the exact speed of the rounded sprinter model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

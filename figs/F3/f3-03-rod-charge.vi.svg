@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.8pt" height="158.19pt" viewBox="0 0 262.8 158.19">
 <!-- figure f3-03-rod-charge from figs/F3/f3-03-rod-charge.py, function rodcharge; fig:itg-rod-charge -->
-<metadata id="m3-figure">{"name": "f3-03-rod-charge", "source": "figs/F3/f3-03-rod-charge.py", "function": "rodcharge", "labels": ["fig:itg-rod-charge"], "sha256": "af7718a50571c4717c447db6b9260a9029b84cd9f2b672d2285b2bdd1936c30b", "alt": "A graph of the charge density lambda in nanocoulombs per metre, from 0 to 2, against the position x in metres, from 0 to 0.5. A curve starts at 2.0 at x = 0.1 and falls, fast at first and then slowly, to 0.4 at x = 0.5. The area under it is shaded and labelled Q; the part from 0.1 to 0.18 is shaded darker."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-rod-charge", "source": "figs/F3/f3-03-rod-charge.py", "function": "rodcharge", "labels": ["fig:itg-rod-charge"], "sha256": "af7718a50571c4717c447db6b9260a9029b84cd9f2b672d2285b2bdd1936c30b", "sidecar": "ea5fb0a2fcf46acc036ee2a6758533938e45993096453cec91bb9ae493b73840", "alt": "A graph of the charge density lambda in nanocoulombs per metre, from 0 to 2, against the position x in metres, from 0 to 0.5. A curve starts at 2.0 at x = 0.1 and falls, fast at first and then slowly, to 0.4 at x = 0.5. The area under it is shaded and labelled Q; the part from 0.1 to 0.18 is shaded darker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

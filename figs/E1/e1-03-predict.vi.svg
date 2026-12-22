@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.75pt" height="172.87pt" viewBox="0 0 256.75 172.87">
 <!-- figure e1-03-predict from figs/E1/e1-03-predict.py, function predict; fig:gau-predict -->
-<metadata id="m3-figure">{"name": "e1-03-predict", "source": "figs/E1/e1-03-predict.py", "function": "predict", "labels": ["fig:gau-predict"], "sha256": "364bc327561a0fd04f11c902cf3f09ec96f9bd4f7bdc97bba6eaf2e335b979d8", "alt": "A positive point charge with sixteen straight field lines going out. Three closed curves: a small circle round the charge, a large wavy curve round it, and a small curve beside it that does not enclose the charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-predict", "source": "figs/E1/e1-03-predict.py", "function": "predict", "labels": ["fig:gau-predict"], "sha256": "056b885a3d3908e1be5506b9375a3842fd566676681e3c37c982e177b3a1a00c", "sidecar": "61143bc0d161dbe547bdcc601cca746cb566886df03328e2501815305e39776e", "alt": "A positive point charge with sixteen straight field lines going out. Three closed curves: a small circle round the charge, a large wavy curve round it, and a small curve beside it that does not enclose the charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

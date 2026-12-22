@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.46pt" height="160.53pt" viewBox="0 0 375.46 160.53">
 <!-- figure m2-02-q-family from figs/M2/m2-02-q-family.py, function q_family; fig:dmp-q-family -->
-<metadata id="m3-figure">{"name": "m2-02-q-family", "source": "figs/M2/m2-02-q-family.py", "function": "q_family", "labels": ["fig:dmp-q-family"], "sha256": "937c8e05924099b8e1622f0cb88d9fe2cf28f60bd3bb31352685b8c501a7cd57", "alt": "Four graphs of displacement against time over 12 periods, for quality factors 2, 5, 20 and 100. For Q equal to 2 the motion swings once or twice and stops. For Q equal to 5 it dies in about five swings. For Q equal to 20 the swings shrink slowly, and for Q equal to 100 they hardly shrink in 12 periods."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-q-family", "source": "figs/M2/m2-02-q-family.py", "function": "q_family", "labels": ["fig:dmp-q-family"], "sha256": "937c8e05924099b8e1622f0cb88d9fe2cf28f60bd3bb31352685b8c501a7cd57", "sidecar": "078318a6669ce9d03aebe1f2a8ce2fc60cb7b56f78b0860f0b1b7982a8e282a9", "alt": "Four graphs of displacement against time over 12 periods, for quality factors 2, 5, 20 and 100. For Q equal to 2 the motion swings once or twice and stops. For Q equal to 5 it dies in about five swings. For Q equal to 20 the swings shrink slowly, and for Q equal to 100 they hardly shrink in 12 periods."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,12 @@
+# Hg I lines, 380 to 700 nm, intensity 300 or more, from the NIST Atomic Spectra Database, by data/Q1/nist-hg-lines/fetch.py; wavelengths in air in nm
+obs_wl_air_nm,unc_nm,ritz_wl_air_nm,intensity,conf_lower,term_lower,J_lower,conf_upper,term_upper,J_upper
+404.6565,0.0001,404.65643,12000,5d10.6s.6p,3P*,0,5d10.6s.7s,3S,1
+407.7837,0.0001,407.78370,1000,5d10.6s.6p,3P*,1,5d10.6s.7s,1S,0
+435.8335,0.0001,435.83363,12000,5d10.6s.6p,3P*,1,5d10.6s.7s,3S,1
+546.0750,0.0001,546.07498,6000,5d10.6s.6p,3P*,2,5d10.6s.7s,3S,1
+567.581,0.008,567.588,600,5d10.6s.7s,3S,1,5d10.6s.9p,1P*,1
+576.9610,0.0001,576.96095,1000,5d10.6s.6p,1P*,1,5d10.6s.6d,3D,2
+579.0670,0.0001,579.06705,900,5d10.6s.6p,1P*,1,5d10.6s.6d,1D,2
+580.3782,0.0005,580.3783,400,5d10.6s.7s,1S,0,5d10.6s.10p,1P*,1
+671.634,0.010,671.636,600,5d10.6s.7s,1S,0,5d9.6s2.(2D<5/2>).6p,2[3/2]*,1
+690.746,0.011,690.746,1000,5d10.6s.7s,3S,1,5d10.6s.8p,3P*,2

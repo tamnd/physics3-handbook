@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="104.44pt" viewBox="0 0 376.94 104.44">
 <!-- figure e1-01-contact from figs/E1/e1-01-contact.py, function contact; fig:chg-contact -->
-<metadata id="m3-figure">{"name": "e1-01-contact", "source": "figs/E1/e1-01-contact.py", "function": "contact", "labels": ["fig:chg-contact"], "sha256": "b00756c593e89ef155f5ffacebd2ca449b017e4390eb45439f4693559ae47750", "alt": "Three panels. A negative rod approaches a neutral metal sphere on an insulating stand. The rod touches the sphere, and some electrons move from the rod to the sphere. The rod leaves, and the sphere keeps negative charge spread over its surface."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-contact", "source": "figs/E1/e1-01-contact.py", "function": "contact", "labels": ["fig:chg-contact"], "sha256": "25dd278bcf604ac82e2abd8f7e5d1572ce92eed282bb39b7dc82d6fce97c4379", "sidecar": "a2a9d6b42f8454f6734feda45e6b41211668033ff0217246a2d98bff04d80029", "alt": "Three panels. A negative rod approaches a neutral metal sphere on an insulating stand. The rod touches the sphere, and some electrons move from the rod to the sphere. The rod leaves, and the sphere keeps negative charge spread over its surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

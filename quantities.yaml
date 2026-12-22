@@ -26,6 +26,295 @@
 #
 # Add the quantities of a chapter in the pull request of the chapter. Keep the order of the volumes and, in a volume, the order of the chapters.
 
+# S14 Motion and Newton's Laws
+
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: S14
+- symbol: x
+  name: position on an axis
+  dim: L
+  unit: m
+  home: S14
+- symbol: y
+  name: vertical position
+  dim: L
+  unit: m
+  home: S14
+- symbol: s
+  name: distance along a path
+  dim: L
+  unit: m
+  home: S14
+- symbol: h
+  name: height
+  dim: L
+  unit: m
+  home: S14
+- symbol: v
+  name: velocity; speed
+  dim: L T^-1
+  unit: m/s
+  home: S14
+- symbol: \bar v
+  name: average velocity
+  dim: L T^-1
+  unit: m/s
+  home: S14
+- symbol: a
+  name: acceleration
+  dim: L T^-2
+  unit: m/s^2
+  home: S14
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: S14
+- symbol: F
+  name: force
+  dim: M L T^-2
+  unit: N
+  home: S14
+
+# F2 Measurement and Uncertainty
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F2
+- symbol: g
+  name: acceleration of free fall
+  dim: L T^-2
+  unit: m/s^2
+  home: F2
+- symbol: T
+  name: period
+  dim: T
+  unit: s
+  home: F2
+- symbol: L
+  name: length of a pendulum
+  dim: L
+  unit: m
+  home: F2
+- symbol: H
+  name: height of a fall
+  dim: L
+  unit: m
+  home: F2
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F2
+- symbol: '\alpha'
+  name: coefficient of linear thermal expansion
+  dim: Θ^-1
+  unit: 1/K
+  home: F2/01-why-measure
+- symbol: '\theta'
+  name: temperature
+  dim: Θ
+  unit: K
+  home: F2/01-why-measure
+- symbol: '\nu_\mathrm{Cs}'
+  name: hyperfine transition frequency of caesium-133
+  dim: T^-1
+  unit: Hz
+  home: F2/01-why-measure
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: F2/01-why-measure
+- symbol: U
+  name: voltage across the coil of a Kibble balance
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F2/01-why-measure
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F2/01-why-measure
+- symbol: v
+  name: speed of the coil of a Kibble balance
+  dim: L T^-1
+  unit: m/s
+  home: F2/01-why-measure
+- symbol: B
+  name: magnetic flux density
+  dim: M T^-2 I^-1
+  unit: T
+  home: F2/01-why-measure
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: F2/01-why-measure
+- symbol: 'f_\mathrm{s}'
+  name: sampling rate
+  dim: T^-1
+  unit: Hz
+  home: F2/02-reading-an-instrument
+- symbol: '\Delta t'
+  name: sampling interval
+  dim: T
+  unit: s
+  home: F2/02-reading-an-instrument
+- symbol: A
+  name: amplitude of the acceleration of a swing
+  dim: L T^-2
+  unit: m/s^2
+  home: F2/02-reading-an-instrument
+- symbol: '\omega'
+  name: angular frequency of a swing
+  dim: T^-1
+  unit: rad/s
+  home: F2/02-reading-an-instrument
+- symbol: '\sigma'
+  name: RMS noise of an accelerometer
+  dim: L T^-2
+  unit: m/s^2
+  home: F2/02-reading-an-instrument
+- symbol: '\delta'
+  name: half-width of a peak time set by the noise
+  dim: T
+  unit: s
+  home: F2/02-reading-an-instrument
+
+# F1 Estimation, Scaling and Dimensional Analysis, chapter 1, Fermi problems
+
+- symbol: N
+  name: number that an estimate counts
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: P
+  name: number of people of a city or an area
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: h
+  name: homes for each person
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: q
+  name: pianos for each home
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: t
+  name: tunings of a piano in a year
+  dim: T^-1
+  unit: 1/s
+  home: F1/01-fermi-problems
+- symbol: k
+  name: tunings that one tuner does in a year
+  dim: T^-1
+  unit: 1/s
+  home: F1/01-fermi-problems
+- symbol: L
+  name: length
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: W
+  name: width
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: H
+  name: height
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F1/01-fermi-problems
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F1/01-fermi-problems
+- symbol: '\rho'
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1/01-fermi-problems
+- symbol: '\rho_{ij}'
+  name: correlation of the errors of two guesses
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: u
+  name: water that one person uses at home in a day
+  dim: L^3
+  unit: m^3
+  home: F1/01-fermi-problems
+- symbol: r
+  name: ratio of the water of a city to the water of its homes
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: Q
+  name: water that a city uses in a day
+  dim: L^3
+  unit: m^3
+  home: F1/01-fermi-problems
+- symbol: n
+  name: number of pipes or of factors
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: d
+  name: diameter
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: v
+  name: speed
+  dim: L T^-1
+  unit: m/s
+  home: F1/01-fermi-problems
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F1/01-fermi-problems
+- symbol: R
+  name: rate of a heart at rest
+  dim: T^-1
+  unit: 1/s
+  home: F1/01-fermi-problems
+- symbol: T
+  name: length of a human life
+  dim: T
+  unit: s
+  home: F1/01-fermi-problems
+- symbol: D
+  name: number of hairs on a unit of area
+  dim: L^-2
+  unit: 1/m^2
+  home: F1/01-fermi-problems
+- symbol: s
+  name: spread of a guess on the log scale
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: f
+  name: factor of uncertainty
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+
 # F3 Mathematical Methods for Physics I
 
 - symbol: r
@@ -512,6 +801,229 @@
   dim: M L^-3
   unit: kg/m^3
   home: F3/05-gradient
+- symbol: W
+  name: work
+  dim: M L^2 T^-2
+  unit: J
+  home: F3/07-line-surface
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F3/07-line-surface
+- symbol: h
+  name: height
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: \Gamma
+  name: circulation of a flow
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F3/07-line-surface
+- symbol: \omega
+  name: angular speed
+  dim: T^-1
+  unit: rad/s
+  home: F3/07-line-surface
+- symbol: R
+  name: radius
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: v
+  name: speed
+  dim: L T^-1
+  unit: m/s
+  home: F3/07-line-surface
+- symbol: u
+  name: speed of the falling rain
+  dim: L T^-1
+  unit: m/s
+  home: F3/07-line-surface
+- symbol: s
+  name: distance from a wire
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F3/07-line-surface
+- symbol: B
+  name: magnetic field
+  dim: M T^-2 I^-1
+  unit: T
+  home: F3/07-line-surface
+- symbol: E
+  name: electric field
+  dim: M L T^-3 I^-1
+  unit: N/C
+  home: F3/07-line-surface
+- symbol: q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: F3/07-line-surface
+- symbol: Q
+  name: charge inside a closed surface
+  dim: I T
+  unit: C
+  home: F3/07-line-surface
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F3/07-line-surface
+- symbol: c
+  name: volume of rain per volume of air
+  dim: 1
+  unit: 1
+  home: F3/07-line-surface
+- symbol: L
+  name: length of a track
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+- symbol: \sigma_\delta
+  name: standard deviation of the error of a step
+  dim: L
+  unit: m
+  home: F3/07-line-surface
+
+# F3 chapter 8, Integral theorems
+
+- symbol: \varepsilon_0
+  name: vacuum permittivity
+  dim: M^-1 L^-3 T^4 I^2
+  unit: F/m
+  home: F3/08-integral-theorems
+- symbol: I_1
+  name: current on the first wire of a junction
+  dim: I
+  unit: A
+  home: F3/08-integral-theorems
+- symbol: I_2
+  name: current on the second wire of a junction
+  dim: I
+  unit: A
+  home: F3/08-integral-theorems
+- symbol: E
+  name: electric field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: F3/08-integral-theorems
+- symbol: B
+  name: magnetic field
+  dim: M T^-2 I^-1
+  unit: T
+  home: F3/08-integral-theorems
+- symbol: q
+  name: electric charge
+  dim: T I
+  unit: C
+  home: F3/08-integral-theorems
+- symbol: Q
+  name: electric charge
+  dim: T I
+  unit: C
+  home: F3/08-integral-theorems
+- symbol: \rho_q
+  name: volume charge density
+  dim: L^-3 T I
+  unit: C/m^3
+  home: F3/08-integral-theorems
+- symbol: \rho
+  name: mass density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F3/08-integral-theorems
+- symbol: J
+  name: current density
+  dim: L^-2 I
+  unit: A/m^2
+  home: F3/08-integral-theorems
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F3/08-integral-theorems
+- symbol: v
+  name: velocity of a flow; speed
+  dim: L T^-1
+  unit: m/s
+  home: F3/08-integral-theorems
+- symbol: \Phi
+  name: flux of the magnetic field through a surface
+  dim: M L^2 T^-2 I^-1
+  unit: Wb
+  home: F3/08-integral-theorems
+- symbol: \Omega
+  name: solid angle
+  dim: 1
+  unit: sr
+  home: F3/08-integral-theorems
+- symbol: \Gamma
+  name: circulation of a flow
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F3/08-integral-theorems
+- symbol: \omega
+  name: angular speed
+  dim: T^-1
+  unit: rad/s
+  home: F3/08-integral-theorems
+- symbol: g
+  name: acceleration of free fall; field of gravity
+  dim: L T^-2
+  unit: m/s^2
+  home: F3/08-integral-theorems
+- symbol: M
+  name: mass
+  dim: M
+  unit: kg
+  home: F3/08-integral-theorems
+- symbol: R
+  name: radius of a body, a sphere or a turntable
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: a
+  name: radius of a can, a wire or a sphere; semi-major axis of an ellipse
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: b
+  name: semi-minor axis of an ellipse
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: h
+  name: height of a cylinder
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: d
+  name: diameter of a pipe
+  dim: L
+  unit: m
+  home: F3/08-integral-theorems
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F3/08-integral-theorems
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F3/08-integral-theorems
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F3/08-integral-theorems
 
 # M1 Mechanics
 
@@ -2915,3 +3427,807 @@
   dim: 1
   unit: rad
   home: A1/01-the-sky-from-your-window
+- symbol: d
+  name: distance
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: R
+  name: radius of a sphere
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: C
+  name: circumference of the Earth
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: z
+  name: angle of the Sun from the zenith
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: s
+  name: length of a shadow or of an arc
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: h
+  name: height above the ground or range of the tide
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: \psi
+  name: phase angle of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: E
+  name: elongation of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: k
+  name: lit fraction of the disc of the Moon
+  dim: 1
+  unit: 1
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{sid}
+  name: sidereal month
+  dim: T
+  unit: s
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{syn}
+  name: synodic month
+  dim: T
+  unit: s
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{yr}
+  name: length of the year
+  dim: T
+  unit: s
+  home: A1/02-earth-moon-and-sun
+- symbol: L
+  name: length of the umbra or height of a stick
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: r_u
+  name: radius of the umbra
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: r_p
+  name: radius of the penumbra
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: s_u
+  name: angular radius of the umbra
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: s_M
+  name: angular radius of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: s_\odot
+  name: angular radius of the Sun
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: b
+  name: angle from the centre of the shadow to the centre of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: \theta
+  name: angular size
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: \pi_M
+  name: horizontal parallax of the Moon
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: \pi_\odot
+  name: horizontal parallax of the Sun
+  dim: 1
+  unit: rad
+  home: A1/02-earth-moon-and-sun
+- symbol: h_M
+  name: range of the tide from the Moon
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: h_\odot
+  name: range of the tide from the Sun
+  dim: L
+  unit: m
+  home: A1/02-earth-moon-and-sun
+- symbol: T_\mathrm{sid}
+  name: sidereal period of a planet
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: T_\mathrm{syn}
+  name: synodic period of a planet
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: T_\mathrm{yr}
+  name: length of the year
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: a
+  name: radius or semi-major axis of an orbit
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: a_\oplus
+  name: radius of the orbit of the Earth
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \varepsilon_\mathrm{max}
+  name: greatest elongation of an inner planet
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: \theta
+  name: angle at the Sun between the Earth and an outer planet
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: \Delta t
+  name: time from opposition to quadrature
+  dim: T
+  unit: s
+  home: A1/03-planets-and-keplers-laws
+- symbol: \Delta\lambda
+  name: difference of the ecliptic longitudes of a planet and the Sun
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: q
+  name: perihelion distance
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: Q
+  name: aphelion distance
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \pi_\odot
+  name: solar parallax
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+- symbol: B
+  name: distance between two observers across the line of sight
+  dim: L
+  unit: m
+  home: A1/03-planets-and-keplers-laws
+- symbol: \delta
+  name: shift of Venus on the face of the Sun
+  dim: 1
+  unit: rad
+  home: A1/03-planets-and-keplers-laws
+# A1 chapter 4, index and sections 01 and 02 (part A)
+- symbol: F
+  name: flux, the power on a unit area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: L
+  name: luminosity
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/04-light-and-telescopes
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/04-light-and-telescopes
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: A1/04-light-and-telescopes
+- symbol: r
+  name: distance from a point source
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: c
+  name: speed of light
+  dim: L T^-1
+  unit: m/s
+  home: A1/04-light-and-telescopes
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: \nu
+  name: frequency of light or of a mode
+  dim: T^-1
+  unit: Hz
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: intensity of a wave, power per area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: a
+  name: semi-major axis of an orbit
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: m_X
+  name: apparent magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{X,1}
+  name: apparent magnitude of the first star in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{X,2}
+  name: apparent magnitude of the second star in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_V
+  name: apparent magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,1}
+  name: apparent magnitude of the first star in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,2}
+  name: apparent magnitude of the second star in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_B
+  name: apparent magnitude in the band B
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: N
+  name: number of stars
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: \alpha
+  name: half angle of a cone of light
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: \ell
+  name: length of a source of light
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+# A1 chapter 4, sections 03 and 04 (part B)
+- symbol: D
+  name: diameter of the aperture
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: m
+  name: magnitude of a star
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: f
+  name: focal length of the objective
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: f_e
+  name: focal length of the eyepiece
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: M
+  name: magnification of a telescope
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: a
+  name: width of a slit
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: \theta
+  name: angle of a star from the axis of the telescope
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: x
+  name: variable of the Airy pattern, pi D sin(theta)/lambda
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: u
+  name: angle in units of lambda/D, D sin(theta)/lambda
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: J_1
+  name: Bessel function of order one
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: intensity in the image of a star
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: I_0
+  name: intensity at the centre of the image of a star
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: \theta_\mathrm{R}
+  name: Rayleigh limit
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: \theta_\mathrm{s}
+  name: width of the image of a star in seeing
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: r_0
+  name: Fried parameter
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: B
+  name: baseline of an interferometer
+  dim: L
+  unit: m
+# A1 chapter 4, lab (part D)
+- symbol: X
+  name: airmass
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: z
+  name: angle from the zenith
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: k
+  name: dimming by the air per airmass, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,0}
+  name: magnitude in the band V above the air
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: E_\mathrm{v}
+  name: illuminance
+  dim: L^-2 J
+  unit: lx
+  home: A1/04-light-and-telescopes
+# A1 chapter 4, section 05 (part C)
+- symbol: \Sigma
+  name: mass of the air above a unit area
+  dim: L^-2 M
+  unit: kg/m^2
+  home: A1/04-light-and-telescopes
+- symbol: \kappa
+  name: mass attenuation coefficient
+  dim: L^2 M^-1
+  unit: m^2/kg
+  home: A1/04-light-and-telescopes
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: E1/06-current
+- symbol: J
+  name: current density
+  dim: L^-2 I
+  unit: A/m^2
+  home: E1/06-current
+- symbol: n
+  name: number density of charge carriers
+  dim: L^-3
+  unit: m^-3
+  home: E1/06-current
+- symbol: R
+  name: resistance
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E1/06-current
+- symbol: r
+  name: internal resistance of a source
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E1/06-current
+- symbol: \sigma
+  name: conductivity
+  dim: M^-1 L^-3 T^3 I^2
+  unit: S/m
+  home: E1/06-current
+- symbol: \rho
+  name: resistivity
+  dim: M L^3 T^-3 I^-2
+  unit: Ω m
+  home: E1/06-current
+- symbol: \alpha
+  name: temperature coefficient of resistivity
+  dim: Θ^-1
+  unit: 1/K
+  home: E1/06-current
+- symbol: \tau
+  name: time constant; mean time between collisions
+  dim: T
+  unit: s
+  home: E1/06-current
+- symbol: \ell
+  name: mean free path
+  dim: L
+  unit: m
+  home: E1/06-current
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: E1/06-current
+- symbol: L
+  name: length of a wire
+  dim: L
+  unit: m
+  home: E1/06-current
+- symbol: \mathcal{E}
+  name: electromotive force
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/06-current
+- symbol: \eta
+  name: efficiency
+  dim: 1
+  unit: 1
+  home: E1/06-current
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: E1/06-current
+- symbol: m
+  name: mass of a charge carrier
+  dim: M
+  unit: kg
+  home: E1/06-current
+- symbol: R_\text{eq}
+  name: equivalent resistance
+  dim: M L^2 T^-3 I^-2
+  unit: Ω
+  home: E1/06-current
+- symbol: V_C
+  name: voltage of a capacitor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: E1/06-current
+- symbol: T_\mathrm{p}
+  name: period of a square wave
+  dim: T
+  unit: s
+  home: E1/06-current
+- symbol: I_1
+  name: current in the first branch
+  dim: I
+  unit: A
+  home: E1/06-current
+- symbol: I_2
+  name: current in the second branch
+  dim: I
+  unit: A
+  home: E1/06-current
+- symbol: I_3
+  name: current in the third branch
+  dim: I
+  unit: A
+  home: E1/06-current
+
+# B1 Physics of Everyday Things
+- symbol: L_\mathrm{D}
+  name: drag length
+  dim: L
+  unit: m
+  home: B1
+- symbol: C_\mathrm{L}
+  name: lift coefficient
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \mathrm{Re}
+  name: Reynolds number
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \hat\omega
+  name: unit vector along the spin axis
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: \hat v
+  name: unit vector along the velocity
+  dim: 1
+  unit: 1
+  home: B1
+- symbol: S
+  name: spin parameter
+  dim: 1
+  unit: 1
+  home: B1/01-kicks-and-throws
+- symbol: k
+  name: slope of a dimensionless law
+  dim: 1
+  unit: 1
+  home: B1/01-kicks-and-throws
+- symbol: L_\mathrm{s}
+  name: step length of a run
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: f_\mathrm{s}
+  name: step frequency of a run
+  dim: T^-1
+  unit: 1/s
+  home: B1/02-running-and-jumping
+- symbol: L_\mathrm{c}
+  name: contact length of a step
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: L_0
+  name: rest length of the leg
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: L
+  name: length of the leg
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: W
+  name: weight of the runner
+  dim: L M T^-2
+  unit: N
+  home: B1/02-running-and-jumping
+- symbol: A
+  name: amplitude of the motion on the leg
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: k_\mathrm{leg}
+  name: leg stiffness of a runner
+  dim: M T^-2
+  unit: N/m
+  home: B1/02-running-and-jumping
+- symbol: k_\mathrm{vert}
+  name: vertical stiffness of a runner
+  dim: M T^-2
+  unit: N/m
+  home: B1/02-running-and-jumping
+- symbol: w
+  name: work of one kilogram of jump muscle
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/02-running-and-jumping
+- symbol: \phi
+  name: fraction of the body mass in the jump muscles
+  dim: 1
+  unit: 1
+  home: B1/02-running-and-jumping
+- symbol: \alpha
+  name: half angle of an arched body
+  dim: 1
+  unit: rad
+  home: B1/02-running-and-jumping
+- symbol: \delta
+  name: gap from the top of the arc to the centre of mass
+  dim: L
+  unit: m
+  home: B1/02-running-and-jumping
+- symbol: R_i
+  name: reading of the phone along y
+  dim: L T^-2
+  unit: m/s^2
+  home: B1/02-running-and-jumping
+- symbol: R_0
+  name: still reading of the phone
+  dim: L T^-2
+  unit: m/s^2
+  home: B1/02-running-and-jumping
+
+# Q1 Modern Physics
+
+- symbol: \nu
+  name: frequency of light or of a mode
+  dim: T^-1
+  unit: Hz
+  home: Q1/01-problems-of-1900
+- symbol: T
+  name: absolute temperature
+  dim: Θ
+  unit: K
+  home: Q1/01-problems-of-1900
+- symbol: R
+  name: molar gas constant
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: Q1/01-problems-of-1900
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: Q1/01-problems-of-1900
+- symbol: C_V
+  name: molar heat capacity at constant volume
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: Q1/01-problems-of-1900
+- symbol: C_p
+  name: molar heat capacity at constant pressure
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: Q1/01-problems-of-1900
+- symbol: c_p
+  name: specific heat capacity at constant pressure
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: Q1/01-problems-of-1900
+- symbol: U
+  name: energy of a gas or of the radiation in a cavity
+  dim: L^2 M T^-2
+  unit: J
+  home: Q1/01-problems-of-1900
+- symbol: \beta
+  name: inverse of the thermal energy
+  dim: L^-2 M^-1 T^2
+  unit: 1/J
+  home: Q1/01-problems-of-1900
+- symbol: L
+  name: side of a cubic cavity
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: N
+  name: number of modes
+  dim: 1
+  unit: 1
+  home: Q1/01-problems-of-1900
+- symbol: u_\nu
+  name: energy of radiation per unit volume and unit frequency
+  dim: L^-1 M T^-1
+  unit: J/(m^3 Hz)
+  home: Q1/01-problems-of-1900
+- symbol: u_\lambda
+  name: energy of radiation per unit volume and unit wavelength
+  dim: L^-2 M T^-2
+  unit: J/m^4
+  home: Q1/01-problems-of-1900
+- symbol: B_\nu
+  name: power per unit area, unit frequency and unit solid angle
+  dim: M T^-2
+  unit: W/(m^2 Hz sr)
+  home: Q1/01-problems-of-1900
+- symbol: B
+  name: Balmer's constant
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: P
+  name: power sent out by an accelerated charge
+  dim: L^2 M T^-3
+  unit: W
+  home: Q1/01-problems-of-1900
+- symbol: r_e
+  name: classical radius of the electron
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: d
+  name: spacing of the lines of a grating
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: X
+  name: position of a line on a photo, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/01-problems-of-1900
+- symbol: X_\mathrm{c}
+  name: centre of a calibration, in pixels
+  dim: 1
+  unit: 1
+  home: Q1/01-problems-of-1900
+- symbol: b_0
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: b_1
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: b_2
+  name: coefficient of a calibration
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+- symbol: s
+  name: standard deviation of the residuals of a fit
+  dim: L
+  unit: m
+  home: Q1/01-problems-of-1900
+# Q1 Modern Physics, chapter 2
+- symbol: m
+  name: mass of a particle
+  dim: M
+  unit: kg
+  home: Q1
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q1
+- symbol: \gamma
+  name: Lorentz factor
+  dim: 1
+  unit: 1
+  home: Q1
+- symbol: E
+  name: total energy of a particle or energy of a photon
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: E_0
+  name: rest energy
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: \beta
+  name: speed in units of the speed of light
+  dim: 1
+  unit: 1
+  home: Q1/02-light-and-fast-particles
+- symbol: L
+  name: length of a flight path or of a box
+  dim: L
+  unit: m
+  home: Q1/02-light-and-fast-particles
+- symbol: M
+  name: mass of a box
+  dim: M
+  unit: kg
+  home: Q1/02-light-and-fast-particles
+- symbol: P
+  name: power of a beam of light
+  dim: M L^2 T^-3
+  unit: W
+  home: Q1/02-light-and-fast-particles

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.79pt" height="140.77pt" viewBox="0 0 237.79 140.77">
 <!-- figure e1-01-exr-electroscope from figs/E1/e1-01-exr-electroscope.py, function exr_electroscope; fig:chg-exr-electroscope -->
-<metadata id="m3-figure">{"name": "e1-01-exr-electroscope", "source": "figs/E1/e1-01-exr-electroscope.py", "function": "exr_electroscope", "labels": ["fig:chg-exr-electroscope"], "sha256": "3067a585b2be21ccf206b027918dc5edd5f272c4ab687830ec0cca1bb150b2f4", "alt": "Two panels of a positive electroscope. In the first the leaves spread with plus signs on them. In the second a rod marked with a question mark is near the ball, and the leaves are closer together."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-exr-electroscope", "source": "figs/E1/e1-01-exr-electroscope.py", "function": "exr_electroscope", "labels": ["fig:chg-exr-electroscope"], "sha256": "de276c28eca0a5c01fbaed07406d1b5a5f95f609568f9699d7add1e422622758", "sidecar": "37d381794d1d29514fff2596310bb07de114d804d0e05c612e870eaf7e0ce757", "alt": "Two panels of a positive electroscope. In the first the leaves spread with plus signs on them. In the second a rod marked with a question mark is near the ball, and the leaves are closer together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

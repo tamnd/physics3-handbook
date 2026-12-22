@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.84pt" height="147.48pt" viewBox="0 0 205.84 147.48">
 <!-- figure e1-03-exr-edge-charge from figs/E1/e1-03-exr-edge-charge.py, function edge; fig:gau-exr-edge-charge -->
-<metadata id="m3-figure">{"name": "e1-03-exr-edge-charge", "source": "figs/E1/e1-03-exr-edge-charge.py", "function": "edge", "labels": ["fig:gau-exr-edge-charge"], "sha256": "69fdb3a7dde8cce514cb4d6c2d1e0471d9b92e98ead64b8586e992bf20ef16af", "alt": "A cube drawn with solid edges and a positive charge q at the middle of its left front vertical edge. Three more cubes, drawn with thin grey edges, share that edge, so that four cubes surround the charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-edge-charge", "source": "figs/E1/e1-03-exr-edge-charge.py", "function": "edge", "labels": ["fig:gau-exr-edge-charge"], "sha256": "7f0a836cb6c54b33049c5dbad68973fe53ccb4e7402f7314835c35703f54d4a8", "sidecar": "03b94ad3bdbbdf6e1449f8c0fa9a706b5c92536fd9aae2524fa563b5eee3b23e", "alt": "A cube drawn with solid edges and a positive charge q at the middle of its left front vertical edge. Three more cubes, drawn with thin grey edges, share that edge, so that four cubes surround the charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

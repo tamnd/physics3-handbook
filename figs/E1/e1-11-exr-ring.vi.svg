@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.35pt" height="151.52pt" viewBox="0 0 298.35 151.52">
 <!-- figure e1-11-exr-ring from figs/E1/e1-11-exr-ring.py, function exr_ring; fig:lac-exr-ring -->
-<metadata id="m3-figure">{"name": "e1-11-exr-ring", "source": "figs/E1/e1-11-exr-ring.py", "function": "exr_ring", "labels": ["fig:lac-exr-ring"], "sha256": "2b009dd74c2695add8a1388f617aecd3b056b9c7a460e38734f8498f92e62060", "alt": "A graph of the voltage over its first value against time in milliseconds from 0 to 3. The voltage swings up and down six times, with a period of 0.5 milliseconds, and each peak is lower than the one before: 1, 0.8, 0.64 and so on. A dot marks the top of each peak."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-exr-ring", "source": "figs/E1/e1-11-exr-ring.py", "function": "exr_ring", "labels": ["fig:lac-exr-ring"], "sha256": "2b009dd74c2695add8a1388f617aecd3b056b9c7a460e38734f8498f92e62060", "sidecar": "10d9368ff1c80ab57de16d0d3099921995648279dd05f011961dc65ea81a5a0c", "alt": "A graph of the voltage over its first value against time in milliseconds from 0 to 3. The voltage swings up and down six times, with a period of 0.5 milliseconds, and each peak is lower than the one before: 1, 0.8, 0.64 and so on. A dot marks the top of each peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

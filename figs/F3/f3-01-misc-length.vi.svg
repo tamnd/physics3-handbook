@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.59pt" height="150.03pt" viewBox="0 0 295.59 150.03">
 <!-- figure f3-01-misc-length from figs/F3/f3-01-misc-length.py, function misc; fig:vec-misc-length -->
-<metadata id="m3-figure">{"name": "f3-01-misc-length", "source": "figs/F3/f3-01-misc-length.py", "function": "misc", "labels": ["fig:vec-misc-length"], "sha256": "fdf3b0da3161b3afa446dfa4666c4dd7bda6c84a66562c5858201fa1ae66b3f2", "alt": "A graph of the size of the sum, in newtons from 0 to 60, against the angle between the two pulls, in degrees from 0 to 180. The curve starts at 60 N at 0 degrees and falls ever faster, through 42.4 N at 90 degrees and 30 N at 120 degrees, to zero at 180 degrees. Dots mark these four points. A dashed horizontal line at 60 N is the sum of the sizes; the curve touches it only at 0 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-misc-length", "source": "figs/F3/f3-01-misc-length.py", "function": "misc", "labels": ["fig:vec-misc-length"], "sha256": "fdf3b0da3161b3afa446dfa4666c4dd7bda6c84a66562c5858201fa1ae66b3f2", "sidecar": "53cdc8f1c717be4317fb0c7d369b937b4ec8495fcaf2535b636c9ab960b36740", "alt": "A graph of the size of the sum, in newtons from 0 to 60, against the angle between the two pulls, in degrees from 0 to 180. The curve starts at 60 N at 0 degrees and falls ever faster, through 42.4 N at 90 degrees and 30 N at 120 degrees, to zero at 180 degrees. Dots mark these four points. A dashed horizontal line at 60 N is the sum of the sizes; the curve touches it only at 0 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

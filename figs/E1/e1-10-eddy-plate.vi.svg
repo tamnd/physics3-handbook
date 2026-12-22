@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.6pt" height="114.42pt" viewBox="0 0 377.6 114.42">
 <!-- figure e1-10-eddy-plate from figs/E1/e1-10-eddy-plate.py, function eddy_plate; fig:far-eddy-plate -->
-<metadata id="m3-figure">{"name": "e1-10-eddy-plate", "source": "figs/E1/e1-10-eddy-plate.py", "function": "eddy_plate", "labels": ["fig:far-eddy-plate"], "sha256": "4bbba70bd5ec666ea44120ee1edd3576b193e36d9e1e67dd61883c3d029338f3", "alt": "Two panels, top views of a copper plate moving to the right with velocity v through a square region of field into the page. (a) A solid plate carries two loops of current, counterclockwise where it enters the field and clockwise where it leaves it. Between them both currents point up, and the force F points left. (b) A plate with slots across it carries only small loops in its strips, and a short force arrow."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-eddy-plate", "source": "figs/E1/e1-10-eddy-plate.py", "function": "eddy_plate", "labels": ["fig:far-eddy-plate"], "sha256": "4bbba70bd5ec666ea44120ee1edd3576b193e36d9e1e67dd61883c3d029338f3", "sidecar": "4e5abab98c114eb9dd797da75a7fe74855cf9941a3227b46cfe78a287f120c2f", "alt": "Two panels, top views of a copper plate moving to the right with velocity v through a square region of field into the page. (a) A solid plate carries two loops of current, counterclockwise where it enters the field and clockwise where it leaves it. Between them both currents point up, and the force F points left. (b) A plate with slots across it carries only small loops in its strips, and a short force arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

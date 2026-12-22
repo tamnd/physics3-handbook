@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.76pt" height="136.52pt" viewBox="0 0 179.76 136.52">
 <!-- figure e1-07-galvanometer from figs/E1/e1-07-galvanometer.py, function galvanometer; fig:mag-galvanometer -->
-<metadata id="m3-figure">{"name": "e1-07-galvanometer", "source": "figs/E1/e1-07-galvanometer.py", "function": "galvanometer", "labels": ["fig:mag-galvanometer"], "sha256": "1020296fd4190fc35554ffa86c1944f808dabc3cd43173ed11fe656c5adff58f", "alt": "A moving coil meter seen from above. A north pole on the left and a south pole on the right have curved faces, and an iron cylinder sits between them, so the gap between the poles and the cylinder is a ring. Short arrows across the gap show the field: from the north pole in toward the cylinder, and out from the cylinder to the south pole. The coil is a thin rectangle across the cylinder, turned a little anticlockwise. Its two sides are in the gap, one with the current out of the page and one with the current into the page. The force on each side points along the gap, so the two forces turn the coil anticlockwise. A pointer on the coil moves over a curved scale at the top."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-galvanometer", "source": "figs/E1/e1-07-galvanometer.py", "function": "galvanometer", "labels": ["fig:mag-galvanometer"], "sha256": "bba7e5d20a7f1ddaa54c53c576b4214b10876fd43127bd5426bdbc05a1523c0f", "sidecar": "e3ea445e247b1d0125f6c5171cc5b0b4173c05dcb3793882008ba9be39217fe7", "alt": "A moving coil meter seen from above. A north pole on the left and a south pole on the right have curved faces, and an iron cylinder sits between them, so the gap between the poles and the cylinder is a ring. Short arrows across the gap show the field: from the north pole in toward the cylinder, and out from the cylinder to the south pole. The coil is a thin rectangle across the cylinder, turned a little anticlockwise. Its two sides are in the gap, one with the current out of the page and one with the current into the page. The force on each side points along the gap, so the two forces turn the coil anticlockwise. A pointer on the coil moves over a curved scale at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,7 +105,7 @@
 <use xlink:href="#glyph-0-4" x="92.122" y="109.796"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="140.193" y="123.146"/>
+<use xlink:href="#glyph-1-0" x="119.849" y="120.537"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-1" x="123.47" y="47.017"/>

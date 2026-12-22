@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.61pt" height="129.31pt" viewBox="0 0 279.61 129.31">
 <!-- figure m1-04-ex-phone-on-book from figs/M1/m1-04-ex-phone-on-book.py, function phone; fig:ex-phone-on-book -->
-<metadata id="m3-figure">{"name": "m1-04-ex-phone-on-book", "source": "figs/M1/m1-04-ex-phone-on-book.py", "function": "phone", "labels": ["fig:ex-phone-on-book"], "sha256": "c66b98c5312e42445eb9d7eb8b06b28e752675ec355d5a2ac68d1099c5e98506", "alt": "Left: a book lying on a table and raised at one end, with a phone on its cover; the angle theta between the cover and the table is marked. Right: the free-body diagram of the phone with an x axis down the cover and a y axis across it. The weight points straight down, the normal force points away from the cover, and the static friction points up the cover."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ex-phone-on-book", "source": "figs/M1/m1-04-ex-phone-on-book.py", "function": "phone", "labels": ["fig:ex-phone-on-book"], "sha256": "c66b98c5312e42445eb9d7eb8b06b28e752675ec355d5a2ac68d1099c5e98506", "sidecar": "6f385cb3184a94fc6ed1b3207956d3fd2524bd0d987758d8bc0695f34323ccb4", "alt": "Left: a book lying on a table and raised at one end, with a phone on its cover; the angle theta between the cover and the table is marked. Right: the free-body diagram of the phone with an x axis down the cover and a y axis across it. The weight points straight down, the normal force points away from the cover, and the static friction points up the cover."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

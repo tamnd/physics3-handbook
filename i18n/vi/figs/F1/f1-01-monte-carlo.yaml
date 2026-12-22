@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-01-monte-carlo.py in Vietnamese.
+'number of tuners': 'số thợ lên dây'
+'runs in a bin': 'số lần chạy trong một khoảng'
+'worst case': 'trường hợp xấu nhất'
+'10 000 simulated runs': '10 000 lần chạy mô phỏng'
+'A histogram of 10 000 simulated values of the number of tuners, on a log axis from 10 to 2500, with the count of runs in each bin up to about 1000. The bars form a hump that peaks near 157. A shaded band covers 59 to 414, which holds most of the hump. Dashed vertical lines at 26 and 940 mark the worst case, and few bars lie beyond them.': 'Một biểu đồ cột của 10 000 giá trị mô phỏng của số thợ lên dây, trên trục logarit từ 10 đến 2500, với số lần chạy trong mỗi khoảng lên đến khoảng 1000. Các cột tạo thành một cái bướu có đỉnh gần 157. Một dải tô màu phủ từ 59 đến 414, chứa phần lớn cái bướu. Các đường thẳng đứng nét đứt ở 26 và 940 đánh dấu trường hợp xấu nhất, và ít cột nằm ngoài chúng.'

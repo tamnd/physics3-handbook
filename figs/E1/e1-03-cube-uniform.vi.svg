@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.61pt" height="145.59pt" viewBox="0 0 302.61 145.59">
 <!-- figure e1-03-cube-uniform from figs/E1/e1-03-cube-uniform.py, function cube; fig:gau-cube-uniform -->
-<metadata id="m3-figure">{"name": "e1-03-cube-uniform", "source": "figs/E1/e1-03-cube-uniform.py", "function": "cube", "labels": ["fig:gau-cube-uniform"], "sha256": "204621be75b66f26c8337197911576abda9d7b883dc8b36d7872d49aad430a09", "alt": "A cube in a uniform field E that points along x. Field lines enter the left face and leave the right face. The left face has the flux minus E a squared, the right face plus E a squared, and the other four faces, along which the field runs, have zero flux."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-cube-uniform", "source": "figs/E1/e1-03-cube-uniform.py", "function": "cube", "labels": ["fig:gau-cube-uniform"], "sha256": "66b7badae6293fd1e49b029288f8a88942027c7c52bd6eccf15b2108c8abdcc2", "sidecar": "ae02e01d3083d1f43654788cc5345e0faae721eceb6f35da703d3b638d36f1ee", "alt": "A cube in a uniform field E that points along x. Field lines enter the left face and leave the right face. The left face has the flux minus E a squared, the right face plus E a squared, and the other four faces, along which the field runs, have zero flux."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

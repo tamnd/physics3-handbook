@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.38pt" height="141.02pt" viewBox="0 0 356.38 141.02">
 <!-- figure m1-12-law-of-areas-any-force from figs/M1/m1-12-law-of-areas-any-force.py, function any_force; fig:law-of-areas-any-force -->
-<metadata id="m3-figure">{"name": "m1-12-law-of-areas-any-force", "source": "figs/M1/m1-12-law-of-areas-any-force.py", "function": "any_force", "labels": ["fig:law-of-areas-any-force"], "sha256": "77cc999756e9c67c38e90fd4ee500ce95f79ba2138ae5e4275cdff272150cd2b", "alt": "Two orbits with dots at equal steps of time. Left: an ellipse with the centre of force at a focus near the right end; two shaded slices from the focus have the same area. Right: an ellipse with the centre of force at its centre, the orbit of a body on a spring; two shaded slices from the centre also have the same area."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-law-of-areas-any-force", "source": "figs/M1/m1-12-law-of-areas-any-force.py", "function": "any_force", "labels": ["fig:law-of-areas-any-force"], "sha256": "77cc999756e9c67c38e90fd4ee500ce95f79ba2138ae5e4275cdff272150cd2b", "sidecar": "112d1f9265eaaf1427dcc83b6da4a8daef1ef68de41fb6035296fd59b90aa7d6", "alt": "Two orbits with dots at equal steps of time. Left: an ellipse with the centre of force at a focus near the right end; two shaded slices from the focus have the same area. Right: an ellipse with the centre of force at its centre, the orbit of a body on a spring; two shaded slices from the centre also have the same area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

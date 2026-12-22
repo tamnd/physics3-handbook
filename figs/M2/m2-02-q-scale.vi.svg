@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="99.06pt" viewBox="0 0 378.1 99.06">
 <!-- figure m2-02-q-scale from figs/M2/m2-02-q-scale.py, function q_scale; fig:dmp-q-scale -->
-<metadata id="m3-figure">{"name": "m2-02-q-scale", "source": "figs/M2/m2-02-q-scale.py", "function": "q_scale", "labels": ["fig:dmp-q-scale"], "sha256": "b5ffc06718aa199a143d0e77dd0a392c164b1ed1d1e0fdce8562091b2e368934", "alt": "A horizontal scale of the quality factor Q, from one tenth to 10 to the 10. Marked from left to right: a door closer, about 0.5; a car, 1.7; a swing, 45; a quartz tuning fork in air, a thousand, and in vacuum, ten thousand; the violin modes of the glass fibres of the LIGO mirrors, 2 billion; and a superconducting cavity, 5 billion."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-q-scale", "source": "figs/M2/m2-02-q-scale.py", "function": "q_scale", "labels": ["fig:dmp-q-scale"], "sha256": "b5ffc06718aa199a143d0e77dd0a392c164b1ed1d1e0fdce8562091b2e368934", "sidecar": "9b354aa2a37105cf2c55de8719fbe50e63a9c7d2e9c9a65629154e72f6caa1a3", "alt": "A horizontal scale of the quality factor Q, from one tenth to 10 to the 10. Marked from left to right: a door closer, about 0.5; a car, 1.7; a swing, 45; a quartz tuning fork in air, a thousand, and in vacuum, ten thousand; the violin modes of the glass fibres of the LIGO mirrors, 2 billion; and a superconducting cavity, 5 billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.56pt" height="164.24pt" viewBox="0 0 289.56 164.24">
 <!-- figure e1-02-ring-field from figs/E1/e1-02-ring-field.py, function ringfield; fig:efl-ring-field -->
-<metadata id="m3-figure">{"name": "e1-02-ring-field", "source": "figs/E1/e1-02-ring-field.py", "function": "ringfield", "labels": ["fig:efl-ring-field"], "sha256": "ad5eacd7c2ac669d265ea0ea885e3916dc82e7c0011fd033be39898c7f18a117", "alt": "A graph of the field on the axis of a ring against the distance z in units of the radius R, from 0 to 4. The curve starts at zero at the centre, rises to a peak of 0.385 at z = 0.71 R, and falls. A dashed curve, the field of a point charge, comes down from above and joins it far from the ring."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-ring-field", "source": "figs/E1/e1-02-ring-field.py", "function": "ringfield", "labels": ["fig:efl-ring-field"], "sha256": "ad5eacd7c2ac669d265ea0ea885e3916dc82e7c0011fd033be39898c7f18a117", "sidecar": "616356c2f58e5ee1850bd68141d5e83a99a1c87a362c7263a89290d6e933d97e", "alt": "A graph of the field on the axis of a ring against the distance z in units of the radius R, from 0 to 4. The curve starts at zero at the centre, rises to a peak of 0.385 at z = 0.71 R, and falls. A dashed curve, the field of a point charge, comes down from above and joins it far from the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.69pt" height="71.48pt" viewBox="0 0 282.69 71.48">
 <!-- figure m2-05-exr-heavy-middle from figs/M2/m2-05-exr-heavy-middle.py, function exr_heavy_middle; fig:chn-exr-heavy-middle -->
-<metadata id="m3-figure">{"name": "m2-05-exr-heavy-middle", "source": "figs/M2/m2-05-exr-heavy-middle.py", "function": "exr_heavy_middle", "labels": ["fig:chn-exr-heavy-middle"], "sha256": "939fd91f751583166d7e86fd90f1b8e5f4604cc21780f51fc653fed2d3850656", "alt": "A straight cord between two posts, with three beads on it. The four gaps, post to bead, bead to bead and bead to post, are each marked a. The outer beads are marked m, and the middle bead, drawn larger, is marked 2 m. The cord is marked F T."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-exr-heavy-middle", "source": "figs/M2/m2-05-exr-heavy-middle.py", "function": "exr_heavy_middle", "labels": ["fig:chn-exr-heavy-middle"], "sha256": "29081710dc7a580794e230e1505decdda965943536a55d1713a8b56849e6842d", "alt": "A straight cord between two posts, with three beads on it. The four gaps, post to bead, bead to bead and bead to post, are each marked a. The outer beads are marked m, and the middle bead, drawn larger, is marked 2 m. The cord is marked F T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

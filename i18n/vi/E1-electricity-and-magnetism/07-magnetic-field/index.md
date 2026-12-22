@@ -1,7 +1,7 @@
 ---
 title: Từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/index.md
-source_hash: "18174e39"
+source_hash: "6169e7a6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 (a) Thí nghiệm của Oersted năm 1820, nhìn từ trên xuống. Một sợi dây chạy theo hướng bắc nam, nằm phía trên một kim la bàn. Khi không có dòng điện, kim nằm ngay dưới sợi dây. Khi một cục pin cho dòng điện $I$ chạy qua dây, kim quay lệch ra khỏi sợi dây. (b) Cùng loại lực đó ở quy mô lớn, không theo tỉ lệ. Các hạt mang điện từ Mặt Trời chuyển động theo đường xoắn ốc dọc theo các đường sức từ của Trái Đất, vẽ bằng màu nhấn, và đi vào không khí ở gần các cực từ. Ở đó chúng tạo ra cực quang, một vòng sáng quanh mỗi cực.
 :::
 
-Năm 1820, Hans Christian Oersted, một giáo sư vật lí ở Copenhagen, đặt một sợi dây phía trên một kim la bàn và song song với kim, rồi nối hai đầu dây với một cục pin. Kim quay lệch khỏi hướng bắc và đứng ở một góc lớn so với sợi dây (@fig:mag-opening). Khi ông đặt sợi dây ở dưới kim, kim quay theo chiều ngược lại. Khi ông cho dòng điện chạy theo chiều ngược lại, kim lại quay theo chiều ngược lại. Một cái kim bằng đồng thau hay bằng thuỷ tinh thì không chuyển động. Những tấm thuỷ tinh, gỗ, kim loại hay đá, hoặc một lớp nước, đặt giữa sợi dây và kim không làm mất hiệu ứng này. Oersted mô tả tất cả những điều đó trong một bài báo ngắn bằng tiếng Latinh, mà ông gửi tới các nhà khoa học ở châu Âu vào tháng 7 năm 1820 [@oersted1820]. Trước bài báo đó, điện và từ là hai môn học tách biệt. Chỉ trong vài tháng, Ampère, Biot và Savart ở Paris đã tìm ra các định luật của lực giữa các dòng điện.
+Năm 1820, Hans Christian Oersted, một giáo sư vật lí ở Copenhagen, đặt một sợi dây phía trên một kim la bàn và song song với kim, rồi nối hai đầu dây với một cục pin. Kim quay lệch khỏi hướng bắc và đứng ở một góc lớn so với sợi dây (@fig:mag-opening). Khi ông đặt sợi dây ở dưới kim, kim quay theo chiều ngược lại. Khi ông cho dòng điện chạy theo chiều ngược lại, kim lại quay theo chiều ngược lại. Một cái kim bằng đồng thau hay bằng thuỷ tinh thì không chuyển động. Những tấm thuỷ tinh, gỗ, kim loại hay đá, hoặc một lớp nước, đặt giữa sợi dây và kim không làm mất hiệu ứng này. Oersted mô tả tất cả những điều đó trong một bài báo ngắn bằng tiếng Latinh, mà ông gửi tới các nhà khoa học ở châu Âu vào tháng 7 năm 1820 [@oersted1820]. Trước bài báo đó, điện và từ là hai môn học tách biệt. Chỉ trong vài tháng, Ampère, Biot và Savart ở Paris đã tìm ra các định luật của lực mà dòng điện tác dụng lên nam châm và lên các dòng điện khác.
 
 Cực quang là cùng một hiện tượng vật lí đó ở kích thước của cả hành tinh. Các electron và proton nhanh đến từ Mặt Trời. Từ trường của Trái Đất uốn cong đường đi của chúng thành những đường xoắn ốc quanh các đường sức từ, và các đường sức dẫn chúng xuống không khí ở gần hai cực từ, nơi chúng làm cho không khí phát sáng.
 

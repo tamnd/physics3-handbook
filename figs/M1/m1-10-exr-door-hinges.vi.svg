@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="134.87pt" height="180.17pt" viewBox="0 0 134.87 180.17">
 <!-- figure m1-10-exr-door-hinges from figs/M1/m1-10-exr-door-hinges.py, function door; fig:exr-door-hinges -->
-<metadata id="m3-figure">{"name": "m1-10-exr-door-hinges", "source": "figs/M1/m1-10-exr-door-hinges.py", "function": "door", "labels": ["fig:exr-door-hinges"], "sha256": "1b69ac061f9368807fe4354af55f04a6abed84f494f84456b27a7384f63e0d72", "alt": "A door seen from the front, hung on two hinges, 1 and 2, on its left edge, 1.60 metres apart; the door is 0.90 metres wide. An arrow points down from the centre of the door: its weight, 24 kilograms times g."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-door-hinges", "source": "figs/M1/m1-10-exr-door-hinges.py", "function": "door", "labels": ["fig:exr-door-hinges"], "sha256": "1b69ac061f9368807fe4354af55f04a6abed84f494f84456b27a7384f63e0d72", "sidecar": "2992cb0cfa2add0cf148df0fce1589ac405ab198a5d5670468249e45c1634816", "alt": "A door seen from the front, hung on two hinges, 1 and 2, on its left edge, 1.60 metres apart; the door is 0.90 metres wide. An arrow points down from the centre of the door: its weight, 24 kilograms times g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

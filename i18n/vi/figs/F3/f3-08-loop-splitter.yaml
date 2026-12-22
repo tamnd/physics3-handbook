@@ -1,0 +1,8 @@
+# The labels of figs/F3/f3-08-loop-splitter.py in Vietnamese.
+'circulation': 'lưu số'
+'around the edge': 'quanh biên'
+'(a)~$1$ square, sum $2.000$': '(a)~$1$ ô vuông, tổng $2.000$'
+'(b)~$4$ squares, sum $2.000$': '(b)~$4$ ô vuông, tổng $2.000$'
+'(c)~$16$ squares, sum $2.000$': '(c)~$16$ ô vuông, tổng $2.000$'
+'(d)~$64$ squares, sum $2.000$': '(d)~$64$ ô vuông, tổng $2.000$'
+'Four copies of a unit square in a plane field. (a) The whole square as one loop, run counterclockwise, with the accent edge and the circulation 2.000. (b) The square cut into 4 small squares, each with counterclockwise arrows and the circulation 0.500. (c) 16 small squares, each 1/8. (d) 64 small squares drawn as a fine grid with no arrows or numbers. In (b) and (c), on each inner edge two arrows of neighbouring squares point opposite ways; the edge of the whole square and its arrows are in the accent. Under each panel the sum of the small circulations is 2.000, the circulation around the outer edge.': 'Bốn bản của một hình vuông đơn vị trong một trường phẳng. (a) Cả hình vuông là một vòng, chạy ngược chiều kim đồng hồ, với biên màu nhấn và lưu số 2,000. (b) Hình vuông được chia thành 4 ô vuông nhỏ, mỗi ô có các mũi tên ngược chiều kim đồng hồ và lưu số 0,500. (c) 16 ô vuông nhỏ, mỗi ô 1/8. (d) 64 ô vuông nhỏ vẽ thành một lưới mịn, không có mũi tên và không ghi số. Trong (b) và (c), trên mỗi cạnh trong, hai mũi tên của hai ô kề nhau chỉ ngược chiều nhau; biên của cả hình vuông và các mũi tên trên đó màu nhấn. Dưới mỗi hình, tổng các lưu số nhỏ là 2,000, bằng lưu số quanh biên ngoài.'

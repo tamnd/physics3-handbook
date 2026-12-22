@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.29pt" height="156.91pt" viewBox="0 0 358.29 156.91">
 <!-- figure m1-04-lift-scale from figs/M1/m1-04-lift-scale.py, function lift_scale; fig:lift-scale -->
-<metadata id="m3-figure">{"name": "m1-04-lift-scale", "source": "figs/M1/m1-04-lift-scale.py", "function": "lift_scale", "labels": ["fig:lift-scale"], "sha256": "bd06a695e73a38148c6f11285432a3d16a046f164e406eda9e655f214818fa55", "alt": "A graph of the scale reading in kilograms against time from 0 to 12 seconds. The reading starts at 70, rises to about 78.6 while the lift speeds up from 1 to 3 seconds, returns to 70 while the lift moves at constant speed, falls to about 59.3 while the lift slows from 9 to 10.6 seconds, and returns to 70 when the lift stops. The samples scatter by about 0.3 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-lift-scale", "source": "figs/M1/m1-04-lift-scale.py", "function": "lift_scale", "labels": ["fig:lift-scale"], "sha256": "bd06a695e73a38148c6f11285432a3d16a046f164e406eda9e655f214818fa55", "sidecar": "8c39c98011c124d9bbb4b98c327db7e2cf93cf8e56359525d8b4194e1b98c177", "alt": "A graph of the scale reading in kilograms against time from 0 to 12 seconds. The reading starts at 70, rises to about 78.6 while the lift speeds up from 1 to 3 seconds, returns to 70 while the lift moves at constant speed, falls to about 59.3 while the lift slows from 9 to 10.6 seconds, and returns to 70 when the lift stops. The samples scatter by about 0.3 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.87pt" height="181.68pt" viewBox="0 0 376.87 181.68">
 <!-- figure m1-06-opening-coaster-v-vs-h from figs/M1/m1-06-opening-coaster-v-vs-h.py, function opening; fig:coaster-opening -->
-<metadata id="m3-figure">{"name": "m1-06-opening-coaster-v-vs-h", "source": "figs/M1/m1-06-opening-coaster-v-vs-h.py", "function": "opening", "labels": ["fig:coaster-opening"], "sha256": "4d11edb7739b8819e6616164b70904fb43b4eaa777ba1e2775f3050595b15b33", "alt": "A graph of the square of the top speed, from 0 to 2000 square metres per second squared, against the height of the first drop, from 0 to 100 metres. A straight line through the origin shows v squared equal to 2 g h. Fourteen points with small error bars lie between 59 and 98 metres, all on or a little below the line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-opening-coaster-v-vs-h", "source": "figs/M1/m1-06-opening-coaster-v-vs-h.py", "function": "opening", "labels": ["fig:coaster-opening"], "sha256": "bc7a674cbd50ad1beb7e7bb30dcff6250b445d85dfb73a4b58bd0d9363a1daf2", "alt": "A graph of the square of the top speed, from 0 to 2000 square metres per second squared, against the height of the first drop, from 0 to 100 metres. A straight line through the origin shows v squared equal to 2 g h. Fourteen points with small error bars lie between 59 and 98 metres, all on or a little below the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

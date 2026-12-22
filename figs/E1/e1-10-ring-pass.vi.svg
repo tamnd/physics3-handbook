@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.61pt" height="146.44pt" viewBox="0 0 296.61 146.44">
 <!-- figure e1-10-ring-pass from figs/E1/e1-10-ring-pass.py, function ring_pass; fig:far-ring-pass -->
-<metadata id="m3-figure">{"name": "e1-10-ring-pass", "source": "figs/E1/e1-10-ring-pass.py", "function": "ring_pass", "labels": ["fig:far-ring-pass"], "sha256": "13a51dd849b493440be8bcf98655fe0e6711e4fa5396c2bfa453fcd6d0a84228", "alt": "A graph against v t over a, from minus 3 to 3, where t = 0 is the instant when the magnet is at the centre of the ring. The current in the ring, in units of its peak, is a negative pulse with its peak at minus one half, then a positive pulse with its peak at one half. The force on the magnet against its motion, in units of its peak, has two positive bumps at the same two times and is zero at t = 0."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-ring-pass", "source": "figs/E1/e1-10-ring-pass.py", "function": "ring_pass", "labels": ["fig:far-ring-pass"], "sha256": "13a51dd849b493440be8bcf98655fe0e6711e4fa5396c2bfa453fcd6d0a84228", "sidecar": "ea37dd995fba9cae12bb70fe16d8eb8236c751463b8065987ba1b969e7bfbe0d", "alt": "A graph against v t over a, from minus 3 to 3, where t = 0 is the instant when the magnet is at the centre of the ring. The current in the ring, in units of its peak, is a negative pulse with its peak at minus one half, then a positive pulse with its peak at one half. The force on the magnet against its motion, in units of its peak, has two positive bumps at the same two times and is zero at t = 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

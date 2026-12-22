@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.87pt" height="203.91pt" viewBox="0 0 333.87 203.91">
 <!-- figure m2-07-free-end from figs/M2/m2-07-free-end.py, function free_end; fig:trw-free-end -->
-<metadata id="m3-figure">{"name": "m2-07-free-end", "source": "figs/M2/m2-07-free-end.py", "function": "free_end", "labels": ["fig:trw-free-end"], "sha256": "d6c935718bc50338b21f15d6547d8039a659e4a681b1f1f9c752eabd7b887388", "alt": "Three rows, time growing downward, of a string whose right end is a small ring on a vertical pole. Beyond the pole a dashed grey string carries an upright image pulse that moves left. In the middle row the two meet at the pole and the ring rises to twice the height of the pulse. In the bottom row the real string carries the pulse upright, moving left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-free-end", "source": "figs/M2/m2-07-free-end.py", "function": "free_end", "labels": ["fig:trw-free-end"], "sha256": "d6c935718bc50338b21f15d6547d8039a659e4a681b1f1f9c752eabd7b887388", "sidecar": "45c04d7e655bacce2a35b212ac68262b5c4479ead3e04009aa10394ad211bdb2", "alt": "Three rows, time growing downward, of a string whose right end is a small ring on a vertical pole. Beyond the pole a dashed grey string carries an upright image pulse that moves left. In the middle row the two meet at the pole and the ring rises to twice the height of the pulse. In the bottom row the real string carries the pulse upright, moving left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

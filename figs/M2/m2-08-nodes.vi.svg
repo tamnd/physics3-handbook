@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.44pt" height="150.91pt" viewBox="0 0 355.44 150.91">
 <!-- figure m2-08-nodes from figs/M2/m2-08-nodes.py, function nodes; fig:stw-nodes -->
-<metadata id="m3-figure">{"name": "m2-08-nodes", "source": "figs/M2/m2-08-nodes.py", "function": "nodes", "labels": ["fig:stw-nodes"], "sha256": "30b4f081ba4a45c17e331e42f33388d10b535377771872aec0969ad97bad3830", "alt": "A standing wave drawn at nine times in half a period, as curves drawn over each other between two dashed curves that form a chain of loops. At the open circles every curve passes through zero: these are the nodes. At the filled circles, halfway between, the curves spread widest: these are the antinodes. Two nodes are half a wavelength apart, and a node is a quarter wavelength from the next antinode."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-nodes", "source": "figs/M2/m2-08-nodes.py", "function": "nodes", "labels": ["fig:stw-nodes"], "sha256": "30b4f081ba4a45c17e331e42f33388d10b535377771872aec0969ad97bad3830", "sidecar": "d3d96f031f6871615a24971de4fe68cad3144c9d5a56f4ca29d648612fbd4c7b", "alt": "A standing wave drawn at nine times in half a period, as curves drawn over each other between two dashed curves that form a chain of loops. At the open circles every curve passes through zero: these are the nodes. At the filled circles, halfway between, the curves spread widest: these are the antinodes. Two nodes are half a wavelength apart, and a node is a quarter wavelength from the next antinode."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

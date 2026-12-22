@@ -51,7 +51,8 @@ def cyclotron(c):
     c.polygon(top, color="ink", width=style.VECTOR)
     c.polygon(top * np.array([1, -1]), color="ink", width=style.VECTOR)
     crosses(c, -1.75, 1.75, -1.75, 1.75, step=0.5, size=0.04, color="accent",
-            skip=lambda x, y: math.hypot(x, y) > RD - 0.15 or abs(y) < 0.2)
+            skip=lambda x, y: math.hypot(x, y) > RD - 0.15 or abs(y) < 0.2
+            or float(np.min(np.hypot(PATH[:, 0] - x, PATH[:, 1] - y))) < 0.09)
     c.curve(PATH, color="ink", width=style.VECTOR)
     c.point((R0, 0), r=2.0, color="accent")
     c.label((R0, 0), "S", pos="below right")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.4pt" height="165.71pt" viewBox="0 0 295.4 165.71">
 <!-- figure e1-08-loop-axis from figs/E1/e1-08-loop-axis.py, function loopaxis; fig:bsv-loop-axis -->
-<metadata id="m3-figure">{"name": "e1-08-loop-axis", "source": "figs/E1/e1-08-loop-axis.py", "function": "loopaxis", "labels": ["fig:bsv-loop-axis"], "sha256": "be2aff45c8b253376ee1a2b7121bfc4309335819da54ab5af6f8cb76b9198142", "alt": "A loop drawn as a thin upright ellipse, with a dot in a circle at its top and a cross in a circle at its bottom. A horizontal dashed axis goes through its centre to a point P at the distance z. Lines r go from the top and the bottom of the loop to P, at the angle alpha to the axis. At P two arrows dB1 and dB2 point up and to the right and down and to the right, each at right angles to its own r. Their sum points along the axis."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-loop-axis", "source": "figs/E1/e1-08-loop-axis.py", "function": "loopaxis", "labels": ["fig:bsv-loop-axis"], "sha256": "be2aff45c8b253376ee1a2b7121bfc4309335819da54ab5af6f8cb76b9198142", "sidecar": "67afb4777a1812ca5c048c58e3275ec5a1b01ab03cc79e4780e8d451e9a1c39c", "alt": "A loop drawn as a thin upright ellipse, with a dot in a circle at its top and a cross in a circle at its bottom. A horizontal dashed axis goes through its centre to a point P at the distance z. Lines r go from the top and the bottom of the loop to P, at the angle alpha to the axis. At P two arrows dB1 and dB2 point up and to the right and down and to the right, each at right angles to its own r. Their sum points along the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

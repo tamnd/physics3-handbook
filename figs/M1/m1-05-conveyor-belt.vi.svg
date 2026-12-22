@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.59pt" height="151.25pt" viewBox="0 0 264.59 151.25">
 <!-- figure m1-05-conveyor-belt from figs/M1/m1-05-conveyor-belt.py, function belt; fig:conveyor-belt -->
-<metadata id="m3-figure">{"name": "m1-05-conveyor-belt", "source": "figs/M1/m1-05-conveyor-belt.py", "function": "belt", "labels": ["fig:conveyor-belt"], "sha256": "b55989a105eb815e613c986bb9a38ee187f2019e23f2b189ccd5e10729e3f50b", "alt": "Sand falls straight down from a hopper onto a moving belt. The belt runs to the right at the speed v over two rollers, and the motor pushes it with the force F. The sand on the belt moves with the belt."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-conveyor-belt", "source": "figs/M1/m1-05-conveyor-belt.py", "function": "belt", "labels": ["fig:conveyor-belt"], "sha256": "b55989a105eb815e613c986bb9a38ee187f2019e23f2b189ccd5e10729e3f50b", "sidecar": "f7b44796823705b040b86a46f2ad110960ea2013596f76b09cc04ca055b24018", "alt": "Sand falls straight down from a hopper onto a moving belt. The belt runs to the right at the speed v over two rollers, and the motor pushes it with the force F. The sand on the belt moves with the belt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

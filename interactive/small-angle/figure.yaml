@@ -1,9 +1,11 @@
 # F3, chapter 2, fig:ser-swing-apart. The angle theta/theta0 against the time t/T0 from 0 to 5 for a pendulum released
 # from rest at theta0, beside the one released at 10 degrees and the small-angle motion cos(2 pi t/T0), as in the still
-# program figs/F3/f3-02-swing-apart.py: theta'' = -(2 pi)^2 sin theta, RK4 with the step 1e-3 T0. The reader sets the
-# amplitude and the time. The accent line marks the time, and on the right the two pendulums swing side by side at
+# program figs/F3/f3-02-swing-apart.py: theta'' = -(2 pi)^2 sin theta, RK4 with the step 1e-3 T0, from the Go
+# simulation sims/F3/taylor run in the WebAssembly bundle of F3 (sims/web/F3). The reader sets the amplitude and the
+# time. The accent line marks the time, and on the right the two pendulums swing side by side at
 # that time. The readout gives the period T/T0 = 1/AGM(1, cos(theta0/2)) of eq:ser-period-agm, the periods made and how
 # far the pendulum is behind the one at 10 degrees. At the start values, 90 degrees and 3.3 T0, it is the still picture.
+sim: F3
 inputs:
   - key: a
     label:

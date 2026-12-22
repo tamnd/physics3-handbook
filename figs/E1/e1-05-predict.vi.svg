@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.53pt" height="129.5pt" viewBox="0 0 234.53 129.5">
 <!-- figure e1-05-predict from figs/E1/e1-05-predict.py, function predict; fig:cap-predict -->
-<metadata id="m3-figure">{"name": "e1-05-predict", "source": "figs/E1/e1-05-predict.py", "function": "predict", "labels": ["fig:cap-predict"], "sha256": "4e570b67acfe7a26c619eecc61cc59cadfbef39a8a54c650218fc5a1ee1052ac", "alt": "Two horizontal metal plates, one above the other, joined by wires and a closed switch to a battery on the left; the upper plate is joined to the positive terminal. A tinted plastic sheet lies on the lower plate and fills the lower half of the gap."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-predict", "source": "figs/E1/e1-05-predict.py", "function": "predict", "labels": ["fig:cap-predict"], "sha256": "4e570b67acfe7a26c619eecc61cc59cadfbef39a8a54c650218fc5a1ee1052ac", "sidecar": "3273d8754d25e3faf82dfd04d6bf82bcbe5dbd6773146181c3a5bb90175ca4ae", "alt": "Two horizontal metal plates, one above the other, joined by wires and a closed switch to a battery on the left; the upper plate is joined to the positive terminal. A tinted plastic sheet lies on the lower plate and fills the lower half of the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

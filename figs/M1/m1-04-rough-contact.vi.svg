@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.76pt" height="74.5pt" viewBox="0 0 368.76 74.5">
 <!-- figure m1-04-rough-contact from figs/M1/m1-04-rough-contact.py, function rough; fig:rough-contact -->
-<metadata id="m3-figure">{"name": "m1-04-rough-contact", "source": "figs/M1/m1-04-rough-contact.py", "function": "rough", "labels": ["fig:rough-contact"], "sha256": "4de53f26af0ffc3534464b6d52b43469203644ec544ac29ca00f2a42830a1218", "alt": "Left: a block on a table, with a small circle at the surface of contact. Right: the magnified view of that region: the lower edge of the block and the upper edge of the table are both bumpy, and they touch at only a few points, marked with dots. Between these points there is a gap."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-rough-contact", "source": "figs/M1/m1-04-rough-contact.py", "function": "rough", "labels": ["fig:rough-contact"], "sha256": "4de53f26af0ffc3534464b6d52b43469203644ec544ac29ca00f2a42830a1218", "sidecar": "d1322c1ab9ae64e1851153cfd7663ab43f5258aaa7af9d987f8df389a6e7b9ed", "alt": "Left: a block on a table, with a small circle at the surface of contact. Right: the magnified view of that region: the lower edge of the block and the upper edge of the table are both bumpy, and they touch at only a few points, marked with dots. Between these points there is a gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

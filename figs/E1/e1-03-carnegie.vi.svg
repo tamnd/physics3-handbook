@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.81pt" height="171.18pt" viewBox="0 0 298.81 171.18">
 <!-- figure e1-03-carnegie from figs/E1/e1-03-carnegie.py, function curve; fig:gau-carnegie -->
-<metadata id="m3-figure">{"name": "e1-03-carnegie", "source": "figs/E1/e1-03-carnegie.py", "function": "curve", "labels": ["fig:gau-carnegie"], "sha256": "603d5f06540120ec83bcc8a63fbe75406c7a18b79e49b705254d5fdd2c36f818", "alt": "A graph of the fair-weather field over the oceans, in volts per metre, against universal time over one day. The hourly values rise from about 111 at 3 hours to about 156 at 19 hours and fall again. A smooth curve fits them, and a light band around it shows the spread between the seasons. A scale on the right gives the charge per square metre on the sea, from 0.8 to 1.4 nanocoulombs."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-carnegie", "source": "figs/E1/e1-03-carnegie.py", "function": "curve", "labels": ["fig:gau-carnegie"], "sha256": "fba4dbf6316cc5383dc2d6937a211c81b1d96a430b4b454b32206f411b4380b5", "sidecar": "1768d146c1be64dc62cd57ccee74abe72432243246308c03c74a98c79ea09e7f", "alt": "A graph of the fair-weather field over the oceans, in volts per metre, against universal time over one day. The hourly values rise from about 111 at 3 hours to about 156 at 19 hours and fall again. A smooth curve fits them, and a light band around it shows the spread between the seasons. A scale on the right gives the charge per square metre on the sea, from 0.8 to 1.4 nanocoulombs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

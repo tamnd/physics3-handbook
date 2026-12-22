@@ -1,0 +1,11 @@
+source: content/F2-measurement-and-uncertainty/01-why-measure/chapter.yaml
+source_hash: "70ddec61"
+translator: agent
+reviewed_by: ""
+title: Vì sao phải đo
+budget: 38  # the draft build of phb v0.1.6 counts 38 pages; the figures stay
+concepts: [measurand, measurement-result, measurement-error, measurement-uncertainty-f2, si-defining-constant, metrological-traceability]
+figures: [f2-01-opening, f2-01-predict, f2-01-ruler-compare, f2-01-result-interval, f2-01-compatible, f2-01-error-target, f2-01-accuracy-precision, f2-01-si-constants, f2-01-caesium-clock, f2-01-kilogram-drift, f2-01-kibble, f2-01-silicon-sphere, f2-01-planck-values, f2-01-traceability-ladder, f2-01-two-routes, f2-01-lab-setup, f2-01-lab-results, f2-01-misc-digits, f2-01-exr-four-results, f2-01-exr-four-sets, f2-01-exr-ladder, f2-01-exr-g-latitude, f2-01-exr-free-fall]
+sims: []
+data: [planck-2017]
+sources: [jcgm2008gum, jcgm2012vim, tcvn2009vim, bipm2019, cgpm1983, davis2016, robinson2016, newell2018, quinn2012, taylor1997, hughes2010]

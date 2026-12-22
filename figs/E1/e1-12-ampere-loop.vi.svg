@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="159.65pt" viewBox="0 0 378.1 159.65">
 <!-- figure e1-12-ampere-loop from figs/E1/e1-12-ampere-loop.py, function ampere_loop; fig:mxw-ampere-loop -->
-<metadata id="m3-figure">{"name": "e1-12-ampere-loop", "source": "figs/E1/e1-12-ampere-loop.py", "function": "ampere_loop", "labels": ["fig:mxw-ampere-loop"], "sha256": "fd35a4618d1a4265972e25d77ee7acc90b10203f0cd3b94f02050a199ab2c79b", "alt": "Two panels, each with a horizontal loop C seen from a little above, carrying a flat shaded surface. Arrow heads of the magnetic field on the loop go anticlockwise as seen from above. (a) A straight wire goes up through the middle of the surface and carries a current I upward. (b) There is no wire; upward arrows of an electric field that grows pass through the surface, and B goes round in the same sense as in (a)."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-ampere-loop", "source": "figs/E1/e1-12-ampere-loop.py", "function": "ampere_loop", "labels": ["fig:mxw-ampere-loop"], "sha256": "fd35a4618d1a4265972e25d77ee7acc90b10203f0cd3b94f02050a199ab2c79b", "sidecar": "be22afe5b558a04785acb7bcb30c8d468fe11db2e55de1a3e9c6d0788901d98b", "alt": "Two panels, each with a horizontal loop C seen from a little above, carrying a flat shaded surface. Arrow heads of the magnetic field on the loop go anticlockwise as seen from above. (a) A straight wire goes up through the middle of the surface and carries a current I upward. (b) There is no wire; upward arrows of an electric field that grows pass through the surface, and B goes round in the same sense as in (a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Tụ điện trong mạch điện
 source: content/E1-electricity-and-magnetism/05-capacitors/04-cap-combinations.md
-source_hash: "5f865735"
+source_hash: "563b9c15"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -15,6 +15,10 @@ Bên trái: $C_1$ và $C_2$ ghép song song vào hiệu điện thế $V$. Mỗi
 ::: derivation der:cap-parallel (Tụ điện ghép song song)
 Khi ghép song song, mỗi tụ điện có hiệu điện thế $V$ của nguồn, nên $Q_1 = C_1 V$ và $Q_2 = C_2 V$. Nguồn cung cấp tổng điện tích $Q = Q_1 + Q_2 = (C_1 + C_2)V$. Vậy
 $$ C_\text{eq} = C_1 + C_2 + \cdots . $$ {#eq:cap-parallel}
+:::
+
+::: lean der:cap-parallel
+Lean kiểm tra phép suy ra này với một số hữu hạn tụ điện bất kì và $V \ne 0$: tổng các điện tích $C_iV$, chia cho $V$, bằng tổng các $C_i$, tức là @eq:cap-parallel. Lean cũng kiểm tra @der:cap-series với $Q \ne 0$. Với các hiệu điện thế $Q/C_i$, nghịch đảo của $Q/V$ bằng tổng các $1/C_i$, tức là @eq:cap-series.
 :::
 
 ::: derivation der:cap-series (Tụ điện ghép nối tiếp)

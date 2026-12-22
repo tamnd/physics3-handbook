@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.52pt" height="168.51pt" viewBox="0 0 370.52 168.51">
 <!-- figure e1-10-rod-energy from figs/E1/e1-10-rod-energy.py, function rod_energy; fig:far-rod-energy -->
-<metadata id="m3-figure">{"name": "e1-10-rod-energy", "source": "figs/E1/e1-10-rod-energy.py", "function": "rod_energy", "labels": ["fig:far-rod-energy"], "sha256": "27bf556c33d7fcacf4753a0ea888591d415ead235a42ded1429d08241828b113", "alt": "Two graphs against the time from 0 to 20 seconds. The first shows the speed of the rod fall from 2.0 metres per second toward zero; a dotted line marks tau = 5.0 seconds, where the speed is 2.0 divided by e. The second shows the kinetic energy fall from 0.20 joules, the heat in the resistor grow from zero toward 0.20 joules, and their sum stay level at 0.20 joules."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-rod-energy", "source": "figs/E1/e1-10-rod-energy.py", "function": "rod_energy", "labels": ["fig:far-rod-energy"], "sha256": "27bf556c33d7fcacf4753a0ea888591d415ead235a42ded1429d08241828b113", "sidecar": "af2f736a8b0b2238538f9965c9bd34213e3a214d587e03c54b2307e25e16c9b8", "alt": "Two graphs against the time from 0 to 20 seconds. The first shows the speed of the rod fall from 2.0 metres per second toward zero; a dotted line marks tau = 5.0 seconds, where the speed is 2.0 divided by e. The second shows the kinetic energy fall from 0.20 joules, the heat in the resistor grow from zero toward 0.20 joules, and their sum stay level at 0.20 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

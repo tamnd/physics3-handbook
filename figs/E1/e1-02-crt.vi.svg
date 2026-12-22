@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.63pt" height="63.72pt" viewBox="0 0 378.63 63.72">
 <!-- figure e1-02-crt from figs/E1/e1-02-crt.py, function crt; fig:efl-crt -->
-<metadata id="m3-figure">{"name": "e1-02-crt", "source": "figs/E1/e1-02-crt.py", "function": "crt", "labels": ["fig:efl-crt"], "sha256": "e8c4fa8a0e536908023febfd389bfa3444c14240ccb27403ffdc258c8c4678ab", "alt": "A side view to scale of the end of a cathode-ray tube. On the left an electron gun sends a beam to the right along the axis. The beam passes between two short horizontal plates, 2 cm long, the upper one positive. It bends up a little inside the plates and then goes on in a straight line to a vertical screen 20 cm away, where it hits a spot 16.4 mm above the axis. A dashed line continues the straight part of the beam back to the middle of the plates."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-crt", "source": "figs/E1/e1-02-crt.py", "function": "crt", "labels": ["fig:efl-crt"], "sha256": "e8c4fa8a0e536908023febfd389bfa3444c14240ccb27403ffdc258c8c4678ab", "sidecar": "fcdb3da128a097b0c178299f0947266f66c1d22a1a4ae6fac86cb5978fd131c3", "alt": "A side view to scale of the end of a cathode-ray tube. On the left an electron gun sends a beam to the right along the axis. The beam passes between two short horizontal plates, 2 cm long, the upper one positive. It bends up a little inside the plates and then goes on in a straight line to a vertical screen 20 cm away, where it hits a spot 16.4 mm above the axis. A dashed line continues the straight part of the beam back to the middle of the plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

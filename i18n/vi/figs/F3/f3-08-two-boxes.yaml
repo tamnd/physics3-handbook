@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-08-two-boxes.py in Vietnamese.
+'$\hat{\mathbf{n}}_\text{left}$': '$\hat{\mathbf{n}}_\text{trái}$'
+'$\hat{\mathbf{n}}_\text{right}$': '$\hat{\mathbf{n}}_\text{phải}$'
+'shared face: counts $+$ and $-$': 'mặt chung: tính $+$ và $-$'
+'ten outer faces': 'mười mặt ngoài'
+'Two equal boxes side by side, drawn in an oblique view, touching along one face, which is shaded grey. Grey arrows of a field point to the right on both sides of the boxes, short on the left and longer on the right. On the shared face two accent arrows start: one points to the right, the outward normal of the left box, and one points to the left, the outward normal of the right box. A note under the boxes says that the shared face counts plus and minus; a note above them names the ten outer faces.': 'Hai hộp bằng nhau đặt cạnh nhau, vẽ theo phép chiếu xiên, tiếp xúc nhau theo một mặt được tô xám. Các mũi tên xám của một trường hướng sang phải ở hai bên các hộp, ngắn ở bên trái và dài hơn ở bên phải. Từ mặt chung có hai mũi tên màu nhấn: một mũi tên hướng sang phải, là pháp tuyến hướng ra ngoài của hộp trái, và một mũi tên hướng sang trái, là pháp tuyến hướng ra ngoài của hộp phải. Một ghi chú dưới các hộp cho biết mặt chung được tính với dấu cộng và dấu trừ; một ghi chú phía trên gọi tên mười mặt ngoài.'

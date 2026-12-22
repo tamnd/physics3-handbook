@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.01pt" height="156.93pt" viewBox="0 0 372.01 156.93">
 <!-- figure m2-11-lab-spectrogram from figs/M2/m2-11-lab-spectrogram.py, function spec; fig:wsp-lab-spectrogram -->
-<metadata id="m3-figure">{"name": "m2-11-lab-spectrogram", "source": "figs/M2/m2-11-lab-spectrogram.py", "function": "spec", "labels": ["fig:wsp-lab-spectrogram"], "sha256": "48f015ae56a8d2be5cdfb374bc7e4d2b70381397af01bd2c2776471a39964a7c", "alt": "Simulated readings, not a measurement: a spectrogram, time from 0 to 4.4 seconds across, frequency from 3860 to 4140 hertz up. A dark band waves up and down like a wave of period 1.46 seconds, between about 3930 and 4074 hertz, about the steady tone of 4000.6 hertz. The band is a little darker where the phone is nearest to the recording phone."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-lab-spectrogram", "source": "figs/M2/m2-11-lab-spectrogram.py", "function": "spec", "labels": ["fig:wsp-lab-spectrogram"], "sha256": "48f015ae56a8d2be5cdfb374bc7e4d2b70381397af01bd2c2776471a39964a7c", "sidecar": "e7b0565c4545d21dd82c3531f3f005d257bd1709c39d76131339ea613545e748", "alt": "Simulated readings, not a measurement: a spectrogram, time from 0 to 4.4 seconds across, frequency from 3860 to 4140 hertz up. A dark band waves up and down like a wave of period 1.46 seconds, between about 3930 and 4074 hertz, about the steady tone of 4000.6 hertz. The band is a little darker where the phone is nearest to the recording phone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="138.84pt" viewBox="0 0 377.85 138.84">
 <!-- figure m1-09-skater-energy from figs/M1/m1-09-skater-energy.py, function energy; fig:skater-energy -->
-<metadata id="m3-figure">{"name": "m1-09-skater-energy", "source": "figs/M1/m1-09-skater-energy.py", "function": "energy", "labels": ["fig:skater-energy"], "sha256": "49fb0d6b05b8db649022dddbcd10674a3eb2062f57ec22f600ac6622c34e1ed2", "alt": "Two graphs against the moment of inertia, 0.5 to 4 kilogram square metres, at a fixed angular momentum. Left: the angular velocity L over I falls along a curve; the points at 3.5 and 1.2 are marked at 9.4 and 27.5 radians per second. Right: the kinetic energy L squared over 2 I falls along a similar curve; the points are marked at 155 and 453 joules, and a brace between them is labelled W = 298 J."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-skater-energy", "source": "figs/M1/m1-09-skater-energy.py", "function": "energy", "labels": ["fig:skater-energy"], "sha256": "82ea79041636cb4fc3e704501b74038798d3d47b6ba73066e7d3fd78091a080f", "sidecar": "8c7121fafb7cd019b81ee56724b7f5182430a337066c0f75ed1f354dea6a34a3", "alt": "Two graphs against the moment of inertia, 0.5 to 4 kilogram square metres, at a fixed angular momentum. Left: the angular velocity L over I falls along a curve; the points at 3.5 and 1.2 are marked at 9.4 and 27.5 radians per second. Right: the kinetic energy L squared over 2 I falls along a similar curve; the points are marked at 155 and 453 joules, and a brace between them is labelled W = 298 J."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

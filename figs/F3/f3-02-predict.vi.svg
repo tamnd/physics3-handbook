@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="128.14pt" viewBox="0 0 377.62 128.14">
 <!-- figure f3-02-predict from figs/F3/f3-02-predict.py, function predict; fig:ser-predict -->
-<metadata id="m3-figure">{"name": "f3-02-predict", "source": "figs/F3/f3-02-predict.py", "function": "predict", "labels": ["fig:ser-predict"], "sha256": "52d8f99217be602528e2bca87af5697aacccb202667c7c13d8018727d2d06163", "alt": "Four pendulums of the same length hang side by side from one horizontal bar. Each is pulled out to the right and held at its release angle from a dashed vertical line: 10 degrees, 30 degrees, 60 degrees and 90 degrees, so that the last string is horizontal. A small arc at each pivot marks the angle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-predict", "source": "figs/F3/f3-02-predict.py", "function": "predict", "labels": ["fig:ser-predict"], "sha256": "52d8f99217be602528e2bca87af5697aacccb202667c7c13d8018727d2d06163", "sidecar": "4026cb85f44cad0ecfcbbd9a2837437d89efaa3d11c3104c46082fd6573f66ee", "alt": "Four pendulums of the same length hang side by side from one horizontal bar. Each is pulled out to the right and held at its release angle from a dashed vertical line: 10 degrees, 30 degrees, 60 degrees and 90 degrees, so that the last string is horizontal. A small arc at each pivot marks the angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

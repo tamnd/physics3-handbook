@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-01-error-target.py in Vietnamese.
+'true value, not known': 'giá trị thực, không biết'
+'measured value': 'giá trị đo'
+'uncertainty: known': 'độ bất định: biết'
+'error: fixed, not known': 'sai số: cố định, không biết'
+'A line of mass from 496 g to 506 g. A faint hollow circle at 500 g is labelled true value, not known. A dot at 502.5 g is labelled measured value, with a bar from 501 g to 504 g and a brace under the bar labelled uncertainty: known. Above them an arrow from the hollow circle to the dot is labelled error: fixed, not known. The bar does not reach the hollow circle.': 'Một đường khối lượng từ 496 g đến 506 g. Một vòng tròn rỗng mờ tại 500 g được ghi giá trị thực, không biết. Một chấm tại 502,5 g được ghi giá trị đo, với một thanh từ 501 g đến 504 g và một dấu ngoặc dưới thanh được ghi độ bất định: biết. Phía trên, một mũi tên từ vòng tròn rỗng tới chấm được ghi sai số: cố định, không biết. Thanh không chạm tới vòng tròn rỗng.'

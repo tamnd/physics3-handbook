@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.25pt" height="147.67pt" viewBox="0 0 172.25 147.67">
 <!-- figure e1-13-exr-dipole-receivers from figs/E1/e1-13-exr-dipole-receivers.py, function exr_dipole_receivers; fig:emw-exr-dipole-receivers -->
-<metadata id="m3-figure">{"name": "e1-13-exr-dipole-receivers", "source": "figs/E1/e1-13-exr-dipole-receivers.py", "function": "exr_dipole_receivers", "labels": ["fig:emw-exr-dipole-receivers"], "sha256": "64eeded2f592d75b8f3e8a63d80202cd312644b4e84cf0bcc6c5a5342fbb7447", "alt": "A short vertical antenna at the lower left on a ground line. A dashed quarter circle around it goes from a point A to its right, at the same height, through a point C at 45 degrees, to a point B straight above it. The angle of 45 degrees is marked at the antenna."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-exr-dipole-receivers", "source": "figs/E1/e1-13-exr-dipole-receivers.py", "function": "exr_dipole_receivers", "labels": ["fig:emw-exr-dipole-receivers"], "sha256": "64eeded2f592d75b8f3e8a63d80202cd312644b4e84cf0bcc6c5a5342fbb7447", "sidecar": "76f57abc182907f663daac682ea65e3d608d8174f71a27bb047240ab20a54a3d", "alt": "A short vertical antenna at the lower left on a ground line. A dashed quarter circle around it goes from a point A to its right, at the same height, through a point C at 45 degrees, to a point B straight above it. The angle of 45 degrees is marked at the antenna."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

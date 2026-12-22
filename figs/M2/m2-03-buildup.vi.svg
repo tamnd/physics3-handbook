@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.93pt" height="143.36pt" viewBox="0 0 373.93 143.36">
 <!-- figure m2-03-buildup from figs/M2/m2-03-buildup.py, function buildup; fig:rsn-buildup -->
-<metadata id="m3-figure">{"name": "m2-03-buildup", "source": "figs/M2/m2-03-buildup.py", "function": "buildup", "labels": ["fig:rsn-buildup"], "sha256": "fc133a3393a088dc6f9496408894360bec28caf04465404412768de6a1020f2d", "alt": "A graph of the displacement, in units of the static stretch, against time from 0 to 16 seconds. The drive is at the natural frequency of 1 hertz and is switched on at rest, with Q equal to 10. The oscillation grows inside a dashed envelope that rises like a charging capacitor toward the steady amplitude 10, marked by dashed lines. A mark at 3.18 seconds shows where the envelope has reached 63 per cent of 10."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-buildup", "source": "figs/M2/m2-03-buildup.py", "function": "buildup", "labels": ["fig:rsn-buildup"], "sha256": "fc133a3393a088dc6f9496408894360bec28caf04465404412768de6a1020f2d", "sidecar": "02fe4eae1d661e30f2662d284944501087a0794cf1ba44f9b8c485863de2e8f6", "alt": "A graph of the displacement, in units of the static stretch, against time from 0 to 16 seconds. The drive is at the natural frequency of 1 hertz and is switched on at rest, with Q equal to 10. The oscillation grows inside a dashed envelope that rises like a charging capacitor toward the steady amplitude 10, marked by dashed lines. A mark at 3.18 seconds shows where the envelope has reached 63 per cent of 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

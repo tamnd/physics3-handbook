@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="144.87pt" viewBox="0 0 374.36 144.87">
 <!-- figure m2-03-beats from figs/M2/m2-03-beats.py, function beats; fig:rsn-beats -->
-<metadata id="m3-figure">{"name": "m2-03-beats", "source": "figs/M2/m2-03-beats.py", "function": "beats", "labels": ["fig:rsn-beats"], "sha256": "9d925cee435976680518f01595369e01f58cf9b9f6c3bbeeebfd834dad758fd2", "alt": "A graph of the displacement against time from 0 to 40 seconds, for a drive at 0.9 times the natural frequency of 1 hertz switched on at rest, with Q equal to 30. The oscillation swells and shrinks in beats every 10 seconds, the first swell reaching 8.3, while the beats die away and the motion settles to the steady amplitude 5.2, marked by dashed lines."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-beats", "source": "figs/M2/m2-03-beats.py", "function": "beats", "labels": ["fig:rsn-beats"], "sha256": "9d925cee435976680518f01595369e01f58cf9b9f6c3bbeeebfd834dad758fd2", "sidecar": "86fe81e492bccfc9a75120971c7f1b985187e42821b54a724516b1e1746136a3", "alt": "A graph of the displacement against time from 0 to 40 seconds, for a drive at 0.9 times the natural frequency of 1 hertz switched on at rest, with Q equal to 30. The oscillation swells and shrinks in beats every 10 seconds, the first swell reaching 8.3, while the beats die away and the motion settles to the steady amplitude 5.2, marked by dashed lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

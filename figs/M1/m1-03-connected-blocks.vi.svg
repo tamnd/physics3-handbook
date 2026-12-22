@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="105.01pt" viewBox="0 0 378.1 105.01">
 <!-- figure m1-03-connected-blocks from figs/M1/m1-03-free-body-diagrams.py, function connected_blocks; fig:connected-blocks -->
-<metadata id="m3-figure">{"name": "m1-03-connected-blocks", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "connected_blocks", "labels": ["fig:connected-blocks"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "alt": "Two blocks of 3 and 1 kilograms pushed together by a hand with 8 newtons, and the free-body diagram of each block."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-connected-blocks", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "connected_blocks", "labels": ["fig:connected-blocks"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "sidecar": "5fdb7c31de971f2b536672c8d2e893eba0ec990357db5c72b82da7e4fa667d07", "alt": "Two blocks of 3 and 1 kilograms pushed together by a hand with 8 newtons, and the free-body diagram of each block."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

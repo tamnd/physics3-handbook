@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.18pt" height="157.2pt" viewBox="0 0 235.18 157.2">
 <!-- figure f3-03-exr-braking from figs/F3/f3-03-exr-braking.py, function braking; fig:itg-exr-braking -->
-<metadata id="m3-figure">{"name": "f3-03-exr-braking", "source": "figs/F3/f3-03-exr-braking.py", "function": "braking", "labels": ["fig:itg-exr-braking"], "sha256": "9ac116f75706a9140ecce08de64270d8397667c55ff309214a48f2b482cd47fe", "alt": "A graph of the speed v in metres per second, from 0 to 9, against the time t in seconds, from 0 to 4. Nine dots, one every half second, fall from 8.0 at t = 0 to 0 at t = 4, joined by straight lines; they fall slowly at first and faster near the end, so they lie above a dashed straight line from 8.0 at t = 0 to 0 at t = 4, the steady deceleration."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-exr-braking", "source": "figs/F3/f3-03-exr-braking.py", "function": "braking", "labels": ["fig:itg-exr-braking"], "sha256": "e97e5140bba191aac774500754c58e5a8a79efa5231b30c634056357e8244f39", "alt": "A graph of the speed v in metres per second, from 0 to 9, against the time t in seconds, from 0 to 4. Nine dots, one every half second, fall from 8.0 at t = 0 to 0 at t = 4, joined by straight lines; they fall slowly at first and faster near the end, so they lie above a dashed straight line from 8.0 at t = 0 to 0 at t = 4, the steady deceleration."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Điện môi
 source: content/E1-electricity-and-magnetism/05-capacitors/06-cap-dielectrics.md
-source_hash: "e133fd39"
+source_hash: "ec25a9a4"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -50,6 +50,10 @@ Hằng số điện môi của mười một chất lỏng tinh khiết ở 25 �
 Mô hình hóa mỗi phân tử bằng một điện tích $+q$ và một điện tích $-q$. Giả sử điện trường làm các điện tích dương dịch một đoạn $\delta$ theo chiều $\mathbf{E}$ so với các điện tích âm. Với $n$ phân tử trong một đơn vị thể tích, $\mathbf{P} = nq\boldsymbol{\delta}$. Bên trong tấm, các điện tích đã dịch chuyển vẫn triệt tiêu nhau. Ở mặt mà $\mathbf{P}$ hướng tới, một lớp mỏng bề dày $\delta$ chứa các điện tích dương không có điện tích âm đi kèm: điện tích trên một đơn vị diện tích là $nq\delta$. Mặt đối diện có một lớp điện tích âm. Vậy một sự phân cực đều cho mỗi mặt của tấm một **điện tích liên kết** trên một đơn vị diện tích
 $$ \sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}} , $$ {#eq:cap-bound}
 trong đó $\hat{\mathbf{n}}$ là pháp tuyến hướng ra ngoài của mặt đó.
+:::
+
+::: lean der:cap-bound-charge
+Lean kiểm tra bước cuối của phép suy ra này với mọi vectơ $\boldsymbol{\delta}$ và $\hat{\mathbf{n}}$, với tích vô hướng của Mathlib: $nq(\boldsymbol{\delta}\cdot\hat{\mathbf{n}}) = (nq\boldsymbol{\delta})\cdot\hat{\mathbf{n}} = \mathbf{P}\cdot\hat{\mathbf{n}}$, tức là @eq:cap-bound. Lean cũng kiểm tra @der:cap-slab-field với $\varepsilon_0 \ne 0$ và $1 + \chi_e \ne 0$: từ $E = (\sigma - \varepsilon_0\chi_e E)/\varepsilon_0$ nó chỉ ra @eq:cap-slab-field.
 :::
 
 Điện tích liên kết không thể rời khỏi các phân tử, và toàn bộ điện môi vẫn trung hòa. Tuy vậy nó vẫn là điện tích thật, và nó tạo ra điện trường như mọi điện tích khác (@fig:cap-bound-charge). Nếu $\mathbf{P}$ không đều, điện tích liên kết cũng có thể tụ lại bên trong chất. Trong chương này $\mathbf{P}$ là đều.

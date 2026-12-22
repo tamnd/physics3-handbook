@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.53pt" height="145.07pt" viewBox="0 0 371.53 145.07">
 <!-- figure e1-11-lr-curves from figs/E1/e1-11-lr-curves.py, function lr_curves; fig:lac-lr-curves -->
-<metadata id="m3-figure">{"name": "e1-11-lr-curves", "source": "figs/E1/e1-11-lr-curves.py", "function": "lr_curves", "labels": ["fig:lac-lr-curves"], "sha256": "20ef81484816c57d177c33cc3ac6267ba79070582f125fc1cfbcc319f6a38f47", "alt": "Two graphs against t over tau from 0 to 5. In the first, the current over its final value rises from 0 and bends over toward 1. A dashed tangent from the origin reaches 1 at t equal to tau. Dots mark 0.632 at tau and 0.9 at 2.30 tau. In the second, the current over its first value falls from 1 toward 0, with a dashed tangent that reaches 0 at tau and a dot at 0.368."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-lr-curves", "source": "figs/E1/e1-11-lr-curves.py", "function": "lr_curves", "labels": ["fig:lac-lr-curves"], "sha256": "20ef81484816c57d177c33cc3ac6267ba79070582f125fc1cfbcc319f6a38f47", "sidecar": "d2fe576f5663e8a20250a4800490689a0bdc233b767b3c12eb075760fb7d0cc7", "alt": "Two graphs against t over tau from 0 to 5. In the first, the current over its final value rises from 0 and bends over toward 1. A dashed tangent from the origin reaches 1 at t equal to tau. Dots mark 0.632 at tau and 0.9 at 2.30 tau. In the second, the current over its first value falls from 1 toward 0, with a dashed tangent that reaches 0 at tau and a dot at 0.368."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

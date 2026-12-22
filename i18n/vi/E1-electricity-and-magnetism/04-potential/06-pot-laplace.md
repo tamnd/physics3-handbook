@@ -1,7 +1,7 @@
 ---
 title: Phương trình Poisson và phương trình Laplace
 source: content/E1-electricity-and-magnetism/04-potential/06-pot-laplace.md
-source_hash: "a63b6db7"
+source_hash: "8ad2741c"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,6 +17,10 @@ Theo các thành phần, $\mathbf{E} = -(\partial V/\partial x, \partial V/\part
 $$ \nabla\cdot\mathbf{E} = -\left(\frac{\partial^2 V}{\partial x^2} + \frac{\partial^2 V}{\partial y^2} + \frac{\partial^2 V}{\partial z^2}\right) = \frac{\rho}{\varepsilon_0} . $$
 Tổng trong ngoặc được viết là $\nabla^2 V$, và $\nabla^2$ được gọi là [toán tử Laplace]{.idx}. Vậy
 $$ \nabla^2 V = -\frac{\rho}{\varepsilon_0} . $$ {#eq:pot-poisson}
+:::
+
+::: lean der:pot-poisson
+Lean kiểm tra phép suy ra này cho mọi hàm $V$ của $x$, $y$ và $z$, với các đạo hàm riêng của Mathlib theo mỗi trục. Với $\mathbf{E} = -(\partial V/\partial x, \partial V/\partial y, \partial V/\partial z)$, nó chỉ ra rằng $\nabla\cdot\mathbf{E} = \rho/\varepsilon_0$ đúng khi và chỉ khi @eq:pot-poisson đúng. Định luật Gauss ở dạng @eq:gau-differential là giả thiết ở đây.
 :::
 
 Đây là **phương trình Poisson**. Nó liên hệ các đạo hàm bậc hai của điện thế tại một điểm với điện tích tại chính điểm đó. Còn bản thân điện thế thì phụ thuộc vào mọi điện tích. Trong khoảng không giữa các vật dẫn điện, và trong không khí quanh một vật tích điện, không có điện tích, và phương trình trở thành

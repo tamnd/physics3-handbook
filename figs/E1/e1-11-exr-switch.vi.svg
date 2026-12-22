@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.73pt" height="137.92pt" viewBox="0 0 269.73 137.92">
 <!-- figure e1-11-exr-switch from figs/E1/e1-11-exr-switch.py, function exr_switch; fig:lac-exr-switch -->
-<metadata id="m3-figure">{"name": "e1-11-exr-switch", "source": "figs/E1/e1-11-exr-switch.py", "function": "exr_switch", "labels": ["fig:lac-exr-switch"], "sha256": "a01cd7d89a687cab7af74824ea77e694de00501b01976d00da01b69ef0111bba", "alt": "A circuit. A battery on the left, with a switch S and a resistor R 1 along the top wire. On the right, a coil L and a resistor R 2 stand side by side between the top wire and the bottom wire, in parallel."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-exr-switch", "source": "figs/E1/e1-11-exr-switch.py", "function": "exr_switch", "labels": ["fig:lac-exr-switch"], "sha256": "a01cd7d89a687cab7af74824ea77e694de00501b01976d00da01b69ef0111bba", "sidecar": "a5361552ae0cdafd9dbbac3df22d4870c3ab997ceedb67a9731d1a7d4277f7b3", "alt": "A circuit. A battery on the left, with a switch S and a resistor R 1 along the top wire. On the right, a coil L and a resistor R 2 stand side by side between the top wire and the bottom wire, in parallel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

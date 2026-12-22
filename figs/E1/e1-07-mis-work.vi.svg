@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.46pt" height="131.8pt" viewBox="0 0 181.46 131.8">
 <!-- figure e1-07-mis-work from figs/E1/e1-07-mis-work.py, function mis_work; fig:mag-mis-work -->
-<metadata id="m3-figure">{"name": "e1-07-mis-work", "source": "figs/E1/e1-07-mis-work.py", "function": "mis_work", "labels": ["fig:mag-mis-work"], "sha256": "c3764d33f3066f0c27528acc84dd678e515dcb1e79fa311f36dd0121b282fbdd", "alt": "A vertical strip, a wire with the current up, among dots that show a field out of the page. An arrow u to the right shows that the wire moves to the right. At a carrier in the wire, an arrow v_d points up along the wire, and their sum v points up and to the right. The magnetic force F on the carrier is at a right angle to v, pointing to the right and down. Its two parts are dashed: one to the right, along the motion of the wire, and one down, against the drift."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-mis-work", "source": "figs/E1/e1-07-mis-work.py", "function": "mis_work", "labels": ["fig:mag-mis-work"], "sha256": "67be884ca7fe730593debed9a28551986cfeb7674c9b248b0c6fa088737634d1", "sidecar": "e392ad22fea4ac7b1382fc13ba6cc3efe1545aae07559217cc51d58a336f1621", "alt": "A vertical strip, a wire with the current up, among dots that show a field out of the page. An arrow u to the right shows that the wire moves to the right. At a carrier in the wire, an arrow v_d points up along the wire, and their sum v points up and to the right. The magnetic force F on the carrier is at a right angle to v, pointing to the right and down. Its two parts are dashed: one to the right, along the motion of the wire, and one down, against the drift."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -40,7 +40,7 @@
 </g>
 </defs>
 <path fill="#ecd7d1" d="M 75.69 74.23 C 75.69 71.44 73.42 69.18 70.63 69.18 C 67.83 69.18 65.57 71.44 65.57 74.23 C 65.57 77.03 67.83 79.3 70.63 79.3 C 73.42 79.3 75.69 77.03 75.69 74.23 Z M 75.69 74.23 "/>
-<path fill="#e4e5e5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 62.76 -127.02 L 81.38 -127.02 L 81.38 0 L 62.76 0 Z M 62.76 -127.02 " transform="matrix(0.997, 0, 0, -0.997, -1.216, 2.477)"/>
+<path fill="#e4e5e5" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 60.63 -127.02 L 83.48 -127.02 L 83.48 0 L 60.63 0 Z M 60.63 -127.02 " transform="matrix(0.997, 0, 0, -0.997, -1.216, 2.477)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 72.06 -120.67 L 72.06 -98.11 " transform="matrix(0.997, 0, 0, -0.997, -1.216, 2.477)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0, -0.997, -0.997, 0, 70.628, 102.157)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 86.88 -10.6 L 115.79 -10.6 " transform="matrix(0.997, 0, 0, -0.997, -1.216, 2.477)"/>
@@ -97,10 +97,10 @@
 <use xlink:href="#glyph-2-0" x="68.053" y="76.302"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="58.521" y="28.772"/>
+<use xlink:href="#glyph-1-1" x="66.507" y="21.981"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="63.25" y="30.649"/>
+<use xlink:href="#glyph-3-0" x="71.236" y="23.858"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="105.525" y="24.478"/>

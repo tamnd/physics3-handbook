@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.64pt" height="98.25pt" viewBox="0 0 329.64 98.25">
 <!-- figure a1-01-lab-tube from figs/A1/a1-01-lab-tube.py, function lab_tube; fig:sky-lab-tube -->
-<metadata id="m3-figure">{"name": "a1-01-lab-tube", "source": "figs/A1/a1-01-lab-tube.py", "function": "lab_tube", "labels": ["fig:sky-lab-tube"], "sha256": "a45cca73ccbb68a7ae3091fd682aa79919a4ba086179d9f3f1ca8a5e609aaee0", "alt": "Three panels. (a) A phone seen from the front, with a paper tube taped along its long top edge by two strips of tape. (b) A side view of a person who sights Polaris through the tube, with the phone on its edge; the tube points at the angle h above the horizontal, and a helper reads the angle from the screen. (c) The phone stands on its long edge on a table and reads 0.4 degrees; turned end for end on the same spot it reads 0.2 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-lab-tube", "source": "figs/A1/a1-01-lab-tube.py", "function": "lab_tube", "labels": ["fig:sky-lab-tube"], "sha256": "a61a58fcd3e4b3efefd9df83f9cf1c563ce3c3f2ed88d0c4f9c6d26e5dfa3183", "alt": "Three panels. (a) A phone seen from the front, with a paper tube taped along its long top edge by two strips of tape. (b) A side view of a person who sights Polaris through the tube, with the phone on its edge; the tube points at the angle h above the horizontal, and a helper reads the angle from the screen. (c) The phone stands on its long edge on a table and reads 0.4 degrees; turned end for end on the same spot it reads 0.2 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

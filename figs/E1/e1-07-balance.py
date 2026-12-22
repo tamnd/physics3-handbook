@@ -25,7 +25,7 @@ ALT = ("Two panels. The first shows a U-shaped magnet standing on a kitchen scal
        "1.5 amperes.")
 
 
-@figure("e1-07-balance", size=(FULL * 0.9, 2.3), panels=2, share=False, alt=ALT)
+@figure("e1-07-balance", size=(FULL * 0.85, 2.2), panels=2, share=False, alt=ALT)
 def balance(a, b):
     # the scale
     a.polygon([(-1.6, -0.35), (1.6, -0.35), (1.6, 0.0), (-1.6, 0.0)], fill=tint("ink", 0.9), color="ink",
@@ -38,20 +38,20 @@ def balance(a, b):
     a.polygon(u, fill=tint("ink", 0.82), color="ink", width=style.VECTOR)
     a.text((-0.78, 1.0), "N", pos="center")
     a.text((0.78, 1.0), "S", pos="center")
-    for y in (0.62, 1.28):
+    for y in (0.7, 1.28):
         a.arrow((-0.42, y), (0.42, y), color="accent", width=style.CTRL)
-    a.label((0.0, 0.6), r"\mathbf{B}", pos="below", color="accent", size="footnotesize")
+    a.label((0.0, 0.68), r"\mathbf{B}", pos="below", color="accent")
     # the wire, out of the page, held from above
     a.path([(-0.06, 1.04), (-0.06, 2.0), (-1.4, 2.0)], color="muted", width=1.6)
     outof(a, (0.0, 0.95), r=0.09, color="ink")
     a.label((-0.1, 0.95), "I", pos="left")
-    ph.force(a, (0.2, 1.0), (0, 0.6), r"I\boldsymbol{\ell}\times\mathbf{B}", pos="above")
-    ph.force(a, (-1.35, 0.9), (0, -0.55), r"\mathbf{F}_\text{on magnet}", pos="left")
+    ph.force(a, (0.2, 1.0), (0, 0.6), r"I\boldsymbol{\ell}\times\mathbf{B}", pos="right")
+    ph.force(a, (-1.35, 0.9), (0, -0.55), r"-I\boldsymbol{\ell}\times\mathbf{B}", pos="left")
     a.caption = "the set-up"
 
     f = ph.Frame(b, (0, 2), (0, 1.8), box=(0, 0, 2.6, 2.0))
     f.axes("I", r"\Delta m", xunit="A", yunit="g", xticks=[0, 0.5, 1, 1.5, 2], yticks=[0, 0.5, 1, 1.5])
     f.curve(lambda i: K * i, color="accent")
     f.point(1.5, 1.5 * K, color="ink", r=2.2)
-    b.label(f(1.5, 1.5 * K), r"1.22\ \mathrm{g}", pos="left")
+    b.label(f(1.5, 1.5 * K), r"1.22\ \mathrm{g}", pos="below right")
     b.caption = "the reading"

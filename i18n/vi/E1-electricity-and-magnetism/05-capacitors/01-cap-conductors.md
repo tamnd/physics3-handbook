@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn ở trạng thái cân bằng
 source: content/E1-electricity-and-magnetism/05-capacitors/01-cap-conductors.md
-source_hash: "f1173ca0"
+source_hash: "2a5775fa"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -34,6 +34,10 @@ Một phần nhỏ của bề mặt một vật dẫn tích điện. Bên trong 
 ::: derivation der:cap-two-spheres (Hai quả cầu nối với nhau bằng một dây dẫn)
 Hai quả cầu kim loại có bán kính $R_1$ và $R_2$ ở xa nhau, và một dây dẫn dài, mảnh nối chúng với nhau. Dây dẫn biến chúng thành một vật dẫn, nên chúng có cùng điện thế $V$. Khi ở xa nhau, mỗi quả cầu có điện thế của một quả cầu đứng riêng, $kQ/R$ (Chương 4). Vậy $kQ_1/R_1 = kQ_2/R_2$, và các điện tích tỉ lệ với các bán kính. Điện tích trên mỗi đơn vị diện tích là $\sigma_i = Q_i/(4\pi R_i^2)$, nên
 $$ \frac{\sigma_1}{\sigma_2} = \frac{R_2}{R_1} , \qquad E_i = \frac{\sigma_i}{\varepsilon_0} = \frac{V}{R_i} . $$ {#eq:cap-two-spheres}
+:::
+
+::: lean der:cap-two-spheres
+Lean kiểm tra phép suy ra này với $\varepsilon_0 \ne 0$, $R_1 \ne 0$, $R_2 \ne 0$ và $V \ne 0$. Từ $V = kQ_1/R_1 = kQ_2/R_2$ với $k = 1/(4\pi\varepsilon_0)$, nó chỉ ra rằng mật độ điện tích mặt $\sigma_i = Q_i/(4\pi R_i^2)$ có tỉ số $R_2/R_1$, và $\sigma_i/\varepsilon_0 = V/R_i$. Đây là @eq:cap-two-spheres.
 :::
 
 Quả cầu nhỏ mang ít điện tích hơn, nhưng điện tích của nó dày đặc hơn, và điện trường tại bề mặt của nó mạnh hơn (@fig:cap-two-spheres). Một mũi nhọn trên một vật dẫn tác dụng giống như một quả cầu nhỏ. @fig:cap-sharp-point cho thấy một ví dụ được tính toán: các đường sức điện rời bề mặt theo phương vuông góc, và chúng dồn sít lại ở đầu hẹp. @sec:pot-laplace tính một mũi nhọn như vậy và thấy điện trường tại đầu mũi lớn gấp 3,6 lần điện trường tại mặt sau tròn của nó (@fig:pot-sharp-point).

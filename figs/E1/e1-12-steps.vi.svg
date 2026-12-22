@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.79pt" height="97.19pt" viewBox="0 0 375.79 97.19">
 <!-- figure e1-12-steps from figs/E1/e1-12-steps.py, function steps; fig:mxw-steps -->
-<metadata id="m3-figure">{"name": "e1-12-steps", "source": "figs/E1/e1-12-steps.py", "function": "steps", "labels": ["fig:mxw-steps"], "sha256": "f1799f7632b0efd3abd20c72c524bac191082e46ba50f3643046fa88857812d4", "alt": "A row of three boxes for three times, t0, t1 and t2, along a time axis. The first box, the start, lists the two divergence equations: the divergence of E is rho over epsilon nought, and the divergence of B is zero. Arrows between the boxes are labelled with the two curl equations, which give the rates of change of E and B and carry the fields forward. The later boxes say that the two divergence equations are still true."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-steps", "source": "figs/E1/e1-12-steps.py", "function": "steps", "labels": ["fig:mxw-steps"], "sha256": "f1799f7632b0efd3abd20c72c524bac191082e46ba50f3643046fa88857812d4", "sidecar": "61a5e4cd8a482354d10107d6678731255c6799b1add0ee35c6926bec9134912b", "alt": "A row of three boxes for three times, t0, t1 and t2, along a time axis. The first box, the start, lists the two divergence equations: the divergence of E is rho over epsilon nought, and the divergence of B is zero. Arrows between the boxes are labelled with the two curl equations, which give the rates of change of E and B and carry the fields forward. The later boxes say that the two divergence equations are still true."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.61pt" height="163.97pt" viewBox="0 0 294.61 163.97">
 <!-- figure m1-03-euler-error from figs/M1/m1-03-equations-of-motion.py, function euler_error; fig:euler-error -->
-<metadata id="m3-figure">{"name": "m1-03-euler-error", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "euler_error", "labels": ["fig:euler-error"], "sha256": "a922e29ca365ff38cf380b6a6851eda8554a628863463219517dccd010de5ca2", "alt": "Log-log plot of the error of Euler and of the midpoint method against the step."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-euler-error", "source": "figs/M1/m1-03-equations-of-motion.py", "function": "euler_error", "labels": ["fig:euler-error"], "sha256": "a922e29ca365ff38cf380b6a6851eda8554a628863463219517dccd010de5ca2", "sidecar": "1a1752abc24a8bd19bbc34a4c14dbe179c3ff8836d5b0cd3abcf09abf0a5932b", "alt": "Log-log plot of the error of Euler and of the midpoint method against the step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

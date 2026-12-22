@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.16pt" height="142.82pt" viewBox="0 0 377.16 142.82">
 <!-- figure e1-08-element from figs/E1/e1-08-element.py, function element; fig:bsv-element -->
-<metadata id="m3-figure">{"name": "e1-08-element", "source": "figs/E1/e1-08-element.py", "function": "element", "labels": ["fig:bsv-element"], "sha256": "46a977600882a4300279f74f2abbc156ec165a18b63e7eacedb4dedd6e85c674", "alt": "(a) A curved wire with a short accent arrow on it labelled I dl. A vector r goes from the arrow to a point P below and to the right. The angle theta is marked between the arrow and r. At P a cross in a circle shows the field dB into the page. (b) A graph of dB against theta from 0 to 180 degrees: half a sine wave, zero at both ends and largest at 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-element", "source": "figs/E1/e1-08-element.py", "function": "element", "labels": ["fig:bsv-element"], "sha256": "46a977600882a4300279f74f2abbc156ec165a18b63e7eacedb4dedd6e85c674", "sidecar": "88cbd27aad962e1a2ab72de97451ddfd8917600585cec448975088716fdb881e", "alt": "(a) A curved wire with a short accent arrow on it labelled I dl. A vector r goes from the arrow to a point P below and to the right. The angle theta is marked between the arrow and r. At P a cross in a circle shows the field dB into the page. (b) A graph of dB against theta from 0 to 180 degrees: half a sine wave, zero at both ends and largest at 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

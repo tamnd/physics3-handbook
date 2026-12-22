@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.34pt" height="143.15pt" viewBox="0 0 209.34 143.15">
 <!-- figure e1-08-lab-balance from figs/E1/e1-08-lab-balance.py, function labbalance; fig:bsv-lab-balance -->
-<metadata id="m3-figure">{"name": "e1-08-lab-balance", "source": "figs/E1/e1-08-lab-balance.py", "function": "labbalance", "labels": ["fig:bsv-lab-balance"], "sha256": "460cf7d713f58167d335f50e6ce868bdcab1e30400953fe71dcb9687da3448f9", "alt": "A graph of the force between the two coils, in millinewtons, against the square of the current, in amperes squared, from 0 to 0.5. Four points with short error bars lie on a straight line through the origin; the largest is about 6 millinewtons at 0.45 amperes squared."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-lab-balance", "source": "figs/E1/e1-08-lab-balance.py", "function": "labbalance", "labels": ["fig:bsv-lab-balance"], "sha256": "460cf7d713f58167d335f50e6ce868bdcab1e30400953fe71dcb9687da3448f9", "sidecar": "ade0eb88f8ad5f6cd9be68068f70c2ac1bb13bf7b8479fefe16017b3335f674d", "alt": "A graph of the force between the two coils, in millinewtons, against the square of the current, in amperes squared, from 0 to 0.5. Four points with short error bars lie on a straight line through the origin; the largest is about 6 millinewtons at 0.45 amperes squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

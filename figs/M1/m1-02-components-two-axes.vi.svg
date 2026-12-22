@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.34pt" height="142.43pt" viewBox="0 0 224.34 142.43">
 <!-- figure m1-02-components-two-axes from figs/M1/m1-02-components-two-axes.py, function components; fig:components-two-axes -->
-<metadata id="m3-figure">{"name": "m1-02-components-two-axes", "source": "figs/M1/m1-02-components-two-axes.py", "function": "components", "labels": ["fig:components-two-axes"], "sha256": "d3471263499dda6a9094f02d495a3a19bd46ddfbaa05833eb0201a8f4cde2052", "alt": "An arrow from the origin to the point (4, 3) is drawn over two sets of axes. Grey dashed lines give its components 4 and 3 on the axes x and y, and its components 4.96 and 0.60 on the axes x' and y', which are turned by 30 degrees. The arrow is the same in both."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-components-two-axes", "source": "figs/M1/m1-02-components-two-axes.py", "function": "components", "labels": ["fig:components-two-axes"], "sha256": "d3471263499dda6a9094f02d495a3a19bd46ddfbaa05833eb0201a8f4cde2052", "sidecar": "ee5adfb1e9ac9d146b312f41bdddd10dac642ed52d360e392d0c03d47def7237", "alt": "An arrow from the origin to the point (4, 3) is drawn over two sets of axes. Grey dashed lines give its components 4 and 3 on the axes x and y, and its components 4.96 and 0.60 on the axes x' and y', which are turned by 30 degrees. The arrow is the same in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

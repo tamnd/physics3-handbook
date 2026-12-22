@@ -1,0 +1,274 @@
+# The notation of shelf S, School physics (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of phb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/S.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities.yaml gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. The school volumes before S14 use few symbols; S14 fixes the symbols of mechanics for the high volumes of the shelf, and they follow M1 where M1 has the same quantity. Later volumes of shelf S add their own below the S14 block.
+
+conventions:
+  - In one dimension the axis is x, with a stated origin and a stated positive direction. Velocity and acceleration have signs; speed has none.
+  - For vertical motion the axis y points up, so a_y = -g in free fall. g > 0 is the size of the acceleration of free fall.
+  - \Delta Q = Q_\text{final} - Q_\text{initial} for every quantity Q.
+  - A vector is bold upright in an equation, as \mathbf{F}, and an arrow in a figure. Its size is the same letter in italic. The high volumes add vectors by scale drawing and by Pythagoras; S14 uses no sine or cosine.
+  - Each force has a type and two bodies, and its symbol is F with an index for the type, as F_N for the normal force and F_T for a tension.
+  - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
+
+symbols:
+  - latex: t
+    macro: ""
+    meaning: time
+    concept: ""
+    volume: S14/01-measuring-motion
+    local: false
+  - latex: \Delta t
+    macro: ""
+    meaning: time interval
+    concept: ""
+    volume: S14/01-measuring-motion
+    local: false
+  - latex: x
+    macro: ""
+    meaning: position on a straight axis, with a sign
+    concept: "position-s14"
+    volume: S14/02-position-and-velocity
+    local: false
+  - latex: \Delta x
+    macro: ""
+    meaning: displacement on the axis, x_\text{final} - x_\text{initial}
+    concept: "displacement-s14"
+    volume: S14/02-position-and-velocity
+    local: false
+  - latex: s
+    macro: ""
+    meaning: distance travelled along a path, never negative
+    concept: "distance-travelled"
+    volume: S14/02-position-and-velocity
+    local: false
+  - latex: v, v_0
+    macro: ""
+    meaning: velocity on the axis, with a sign, and the initial velocity; the speed is its size
+    concept: "velocity-s14"
+    volume: S14/02-position-and-velocity
+    local: false
+  - latex: \bar v
+    macro: ""
+    meaning: average velocity over an interval
+    concept: "average-velocity"
+    volume: S14/02-position-and-velocity
+    local: false
+  - latex: a
+    macro: ""
+    meaning: acceleration on the axis
+    concept: "acceleration-s14"
+    volume: S14/03-acceleration-on-a-line
+    local: false
+  - latex: \Delta v
+    macro: ""
+    meaning: change of velocity, v_\text{final} - v_\text{initial}
+    concept: ""
+    volume: S14/03-acceleration-on-a-line
+    local: false
+  - latex: t_r
+    macro: ""
+    meaning: thinking time of a driver, from seeing a hazard to the start of braking
+    concept: "thinking-distance"
+    volume: S14/03-acceleration-on-a-line
+    local: true
+  - latex: d
+    macro: ""
+    meaning: stopping distance of a car, thinking distance plus braking distance
+    concept: "stopping-distance"
+    volume: S14/03-acceleration-on-a-line
+    local: true
+  - latex: g
+    macro: ""
+    meaning: acceleration of free fall, its size (the entry g of constants.yaml)
+    concept: "acceleration-of-free-fall"
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: y
+    macro: ""
+    meaning: vertical position, on an axis that points up
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: h
+    macro: ""
+    meaning: height of a fall from rest, or maximum height of a throw above the point of release
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: v_y
+    macro: ""
+    meaning: velocity along the axis y, positive up
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: a_y
+    macro: ""
+    meaning: acceleration along the axis y; a_y = -g in free fall
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: g_\mathrm{M}
+    macro: ""
+    meaning: acceleration of free fall on the Moon
+    concept: "acceleration-of-free-fall"
+    volume: S14/04-falling-bodies
+    local: true
+  - latex: c
+    macro: ""
+    meaning: speed of sound in air
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: true
+  - latex: \mathbf{v}; v_x, v_y
+    macro: ""
+    meaning: velocity in a plane; its horizontal and vertical parts
+    concept: "velocity-s14"
+    volume: S14/05-two-dimensions
+    local: false
+  - latex: R
+    macro: ""
+    meaning: horizontal range of a launch
+    concept: "range-of-a-projectile-s14"
+    volume: S14/05-two-dimensions
+    local: true
+  - latex: \mathbf{F}, F
+    macro: ""
+    meaning: force
+    concept: "force-s14"
+    volume: S14/06-newtons-first-law
+    local: false
+  - latex: F_\text{net}
+    macro: ""
+    meaning: net force, the sum of the forces on one body
+    concept: "net-force-s14"
+    volume: S14/06-newtons-first-law
+    local: false
+  - latex: m
+    macro: ""
+    meaning: mass
+    concept: "mass-s14"
+    volume: S14/07-newtons-second-law
+    local: false
+  - latex: F_g
+    macro: ""
+    meaning: weight, the force of gravity, mg; a force, never a mass
+    concept: "weight-s14"
+    volume: S14/08-newtons-third-law
+    local: false
+  - latex: F_N
+    macro: ""
+    meaning: normal force
+    concept: "normal-force-s14"
+    volume: S14/09-weight
+    local: false
+  - latex: F_f; F_{f,s}, F_{f,k}
+    macro: ""
+    meaning: friction; static friction and kinetic friction
+    concept: "static-friction-s14"
+    volume: S14/10-friction-and-slopes
+    local: false
+  - latex: \mu_s, \mu_k
+    macro: ""
+    meaning: coefficients of static and kinetic friction
+    concept: "coefficient-of-friction-s14"
+    volume: S14/10-friction-and-slopes
+    local: false
+  - latex: L
+    macro: ""
+    meaning: length of a slope
+    concept: ""
+    volume: S14/10-friction-and-slopes
+    local: true
+  - latex: h
+    macro: ""
+    meaning: height of a slope
+    concept: ""
+    volume: S14/10-friction-and-slopes
+    local: true
+  - latex: d
+    macro: ""
+    meaning: base of a slope, its horizontal length
+    concept: ""
+    volume: S14/10-friction-and-slopes
+    local: true
+  - latex: F_\parallel, F_\perp
+    macro: ""
+    meaning: the parts of the weight along a slope and across it
+    concept: "parts-of-the-weight-on-a-slope"
+    volume: S14/10-friction-and-slopes
+    local: true
+  - latex: F_D
+    macro: ""
+    meaning: drag force
+    concept: "drag-force-s14"
+    volume: S14/11-drag-and-terminal-speed
+    local: false
+  - latex: b
+    macro: ""
+    meaning: drag factor in F_D = b v^2
+    concept: "drag-factor"
+    volume: S14/11-drag-and-terminal-speed
+    local: true
+  - latex: v_t
+    macro: ""
+    meaning: terminal speed
+    concept: "terminal-speed-s14"
+    volume: S14/11-drag-and-terminal-speed
+    local: false
+  - latex: x
+    macro: ""
+    meaning: extension of a spring
+    concept: ""
+    volume: S14/12-springs-and-materials
+    local: true
+  - latex: k
+    macro: ""
+    meaning: spring constant
+    concept: "spring-constant-s14"
+    volume: S14/12-springs-and-materials
+    local: false
+  - latex: F_T
+    macro: ""
+    meaning: tension
+    concept: "tension-s14"
+    volume: S14/12-springs-and-materials
+    local: false
+  - latex: L, \Delta L
+    macro: ""
+    meaning: length of a wire and its extension
+    concept: ""
+    volume: S14/12-springs-and-materials
+    local: true
+  - latex: A
+    macro: ""
+    meaning: area of the cross section of a wire
+    concept: ""
+    volume: S14/12-springs-and-materials
+    local: true
+  - latex: \sigma
+    macro: ""
+    meaning: stress
+    concept: "stress"
+    volume: S14/12-springs-and-materials
+    local: true
+  - latex: \varepsilon
+    macro: ""
+    meaning: strain
+    concept: "strain"
+    volume: S14/12-springs-and-materials
+    local: true
+  - latex: E
+    macro: ""
+    meaning: Young's modulus
+    concept: "youngs-modulus"
+    volume: S14/12-springs-and-materials
+    local: true

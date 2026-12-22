@@ -76,7 +76,7 @@ $F = \qty{9.0e-3}{N}$, gần bằng trọng lượng của $\qty{1}{g}$ ($\qty{9
 :::
 
 ::: solution exr:chg-one-microcoulomb
-$F = k q^2 / r^2 = \qty{8.99e9}{N m^2/C^2} \times (\qty{1.0e-6}{C})^2 / (\qty{1.0}{m})^2 = \qty{9.0e-3}{N}$. Trọng lượng của $\qty{1}{g}$ là $\qty{9.8e-3}{N}$, gần bằng như vậy. Một microcoulomb đã là một điện tích lớn đối với một vật nhỏ.
+$F = k q^2 / r^2 = \qty{8.99e9}{N m^2/C^2} \times (\qty{1.0e-6}{C})^2 / (\qty{1.0}{m})^2 = \qty{9.0e-3}{N}$. Trọng lượng của $\qty{1}{g}$ là $\qty{9.8e-3}{N}$, gần bằng như vậy. Một micrôculông đã là một điện tích lớn đối với một vật nhỏ.
 :::
 
 ::: answer exr:chg-coulomb-products

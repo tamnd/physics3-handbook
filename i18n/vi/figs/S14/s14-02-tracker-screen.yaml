@@ -1,0 +1,10 @@
+# The labels of figs/S14/s14-02-tracker-screen.py in Vietnamese.
+'$\text{calibration stick } 1.000\,\mathrm{m}$': '$\text{thước chuẩn } 1{,}000\,\mathrm{m}$'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.146$': '$0{,}146$'
+'$0.223$': '$0{,}223$'
+'$0.294$': '$0{,}294$'
+'$0.366$': '$0{,}366$'
+'A sketch of a program window. On the left a video frame shows a floor with a metre stick and a toy car. A coloured line along the stick has a mark at each end and is labelled calibration stick 1.000 m. Two arrows start at the zero of the stick: x to the right and y up. A row of small marks runs along the path of the car. On the right a table has the columns t (s) and x (m), with the rows 0 and 0.146, 0.2 and 0.223, 0.4 and 0.294, 0.6 and 0.366.': 'Hình phác họa một cửa sổ chương trình. Bên trái, một khung hình video cho thấy một sàn nhà với một thước mét và một ô tô đồ chơi. Một đường màu dọc theo thước có một vạch ở mỗi đầu và được ghi thước chuẩn 1,000 m. Hai mũi tên bắt đầu ở vạch 0 của thước: x sang phải và y lên trên. Một hàng dấu nhỏ chạy dọc theo đường đi của ô tô. Bên phải, một bảng có các cột t (s) và x (m), với các hàng 0 và 0,146; 0,2 và 0,223; 0,4 và 0,294; 0,6 và 0,366.'

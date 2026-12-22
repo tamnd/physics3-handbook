@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.73pt" height="132.1pt" viewBox="0 0 255.73 132.1">
 <!-- figure e1-11-power-triangle from figs/E1/e1-11-power-triangle.py, function power_triangle; fig:lac-power-triangle -->
-<metadata id="m3-figure">{"name": "e1-11-power-triangle", "source": "figs/E1/e1-11-power-triangle.py", "function": "power_triangle", "labels": ["fig:lac-power-triangle"], "sha256": "5b2717b9c481d01c3e34f54113c3e9f9d4a0967fc886314268fe7bbd46febaef", "alt": "A right triangle drawn to scale. The bottom side, 1500 watts, is the mean power. The vertical side on the right, 1125 volt amperes, is the reactive power. The long side from the bottom left corner, 1875 volt amperes, is the apparent power. The angle phi at the bottom left corner is 36.9 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-power-triangle", "source": "figs/E1/e1-11-power-triangle.py", "function": "power_triangle", "labels": ["fig:lac-power-triangle"], "sha256": "5b2717b9c481d01c3e34f54113c3e9f9d4a0967fc886314268fe7bbd46febaef", "sidecar": "0744b1a0c491c0564c6de6c6a6af75718c34e831b05ba7a13110cd3487ffc1f2", "alt": "A right triangle drawn to scale. The bottom side, 1500 watts, is the mean power. The vertical side on the right, 1125 volt amperes, is the reactive power. The long side from the bottom left corner, 1875 volt amperes, is the apparent power. The angle phi at the bottom left corner is 36.9 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

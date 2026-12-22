@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.48pt" height="233.44pt" viewBox="0 0 290.48 233.44">
 <!-- figure m2-08-lab-loops from figs/M2/m2-08-lab-loops.py, function lab_loops; fig:stw-lab-loops -->
-<metadata id="m3-figure">{"name": "m2-08-lab-loops", "source": "figs/M2/m2-08-lab-loops.py", "function": "lab_loops", "labels": ["fig:stw-lab-loops"], "sha256": "5370c70413fc62e7302746aaa87f98ea59658e4bb49563cc154efa037420229c", "alt": "Six rows, one for each of the first six modes of the cord of the lab, from one loop at the top to six loops at the bottom. Each mode is drawn at its two extreme positions, and open circles mark the nodes, including the two ends. Beside each row are the number of loops and the frequency of the simulated readings: 79, 151, 232, 308, 384 and 464 hertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-lab-loops", "source": "figs/M2/m2-08-lab-loops.py", "function": "lab_loops", "labels": ["fig:stw-lab-loops"], "sha256": "2388bee03f0df21924c00e0f4b73254b77358d1db9d66a368292737ffb3e3ce0", "alt": "Six rows, one for each of the first six modes of the cord of the lab, from one loop at the top to six loops at the bottom. Each mode is drawn at its two extreme positions, and open circles mark the nodes, including the two ends. Beside each row are the number of loops and the frequency of the simulated readings: 79, 151, 232, 308, 384 and 464 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.71pt" height="195.25pt" viewBox="0 0 321.71 195.25">
 <!-- figure m2-01-phase-plane from figs/M2/m2-01-phase-plane.py, function plane; fig:sho-phase-plane -->
-<metadata id="m3-figure">{"name": "m2-01-phase-plane", "source": "figs/M2/m2-01-phase-plane.py", "function": "plane", "labels": ["fig:sho-phase-plane"], "sha256": "0b2251e20e39994ad1999e590188cf2636141afb018164dd9e943f440a3e97f1", "alt": "A graph of the velocity in metres per second against the position in centimetres, with the origin in the middle. Four ellipses round the origin, one inside the other; the third is drawn thick. Arrows on the ellipses point clockwise. A dot at 3 centimetres and 0.2 metres per second lies on the thick ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-phase-plane", "source": "figs/M2/m2-01-phase-plane.py", "function": "plane", "labels": ["fig:sho-phase-plane"], "sha256": "0b2251e20e39994ad1999e590188cf2636141afb018164dd9e943f440a3e97f1", "sidecar": "137252f09e7a93ef6cc98925a8fe1ed2b46521ee60c97253e68df8e4db9ba2ee", "alt": "A graph of the velocity in metres per second against the position in centimetres, with the origin in the middle. Four ellipses round the origin, one inside the other; the third is drawn thick. Arrows on the ellipses point clockwise. A dot at 3 centimetres and 0.2 metres per second lies on the thick ellipse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

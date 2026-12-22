@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.58pt" height="133.65pt" viewBox="0 0 339.58 133.65">
 <!-- figure e1-07-dipole-trap from figs/E1/e1-07-dipole-trap.py, function trap; fig:mag-dipole-trap -->
-<metadata id="m3-figure">{"name": "e1-07-dipole-trap", "source": "figs/E1/e1-07-dipole-trap.py", "function": "trap", "labels": ["fig:mag-dipole-trap"], "sha256": "1517d03e7ef467c5a09fca10bda9f624226cc8277e1def594bdd2b949160c0a8", "alt": "A planet seen from the side, with the field lines of a dipole in loops from the south to the north on both sides. On the right, the computed path of a proton winds in a tight spiral along one field line, from the region above the equator up toward the north and down toward the south. It turns back at two mirror points where the field lines crowd together, at the same latitude north and south."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-dipole-trap", "source": "figs/E1/e1-07-dipole-trap.py", "function": "trap", "labels": ["fig:mag-dipole-trap"], "sha256": "1517d03e7ef467c5a09fca10bda9f624226cc8277e1def594bdd2b949160c0a8", "sidecar": "49dec7e0d2e8817942026c6390a9b6eaae144d11c86977ddf879e2e657a21ebb", "alt": "A planet seen from the side, with the field lines of a dipole in loops from the south to the north on both sides. On the right, the computed path of a proton winds in a tight spiral along one field line, from the region above the equator up toward the north and down toward the south. It turns back at two mirror points where the field lines crowd together, at the same latitude north and south."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

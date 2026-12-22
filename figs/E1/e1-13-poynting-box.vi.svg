@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.73pt" height="154.87pt" viewBox="0 0 244.73 154.87">
 <!-- figure e1-13-poynting-box from figs/E1/e1-13-poynting-box.py, function poynting_box; fig:emw-poynting-box -->
-<metadata id="m3-figure">{"name": "e1-13-poynting-box", "source": "figs/E1/e1-13-poynting-box.py", "function": "poynting_box", "labels": ["fig:emw-poynting-box"], "sha256": "0447f6dfa1c225684d7226f46ea4d5c941ad541b34214ce890905199e2b42299", "alt": "A closed curved outline marks a region V. Arrows S cross the outline outward at several places and inward at one. Inside, a short grey bar carries an arrow J for the current density and an arrow E beside it. The inside is labelled with the energy integral of u d V."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-poynting-box", "source": "figs/E1/e1-13-poynting-box.py", "function": "poynting_box", "labels": ["fig:emw-poynting-box"], "sha256": "0447f6dfa1c225684d7226f46ea4d5c941ad541b34214ce890905199e2b42299", "sidecar": "c4adb3672400afea344b1a92af1e1480605941fa090c314779b06e8c3d284a10", "alt": "A closed curved outline marks a region V. Arrows S cross the outline outward at several places and inward at one. Inside, a short grey bar carries an arrow J for the current density and an arrow E beside it. The inside is labelled with the energy integral of u d V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

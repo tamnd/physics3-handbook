@@ -47,7 +47,7 @@ Một quả bóng tennis đặt trên một quả bóng rổ, được thả t�
 :::
 
 ::: exercise exr:car-crash-calories {level=1 kind=estimation}
-Một ô tô \qty{1500}{kg} đâm vào một rào chắn cứng với tốc độ \qty{50}{km/h} và dừng lại. (a) Vụ đâm biến bao nhiêu động năng thành các dạng năng lượng khác? Hãy ghi kết quả theo kilojoule và theo calo thực phẩm (kilocalo, \qty{1}{kcal} = \qty{4184}{J}) như trên nhãn thực phẩm. (b) Vụ đâm kéo dài khoảng \qty{0.1}{s}. Công suất trung bình của vụ đâm bằng bao nhiêu? (c) Vì sao một lượng năng lượng nhỏ như thế, tính theo thực phẩm, lại gây ra nhiều thiệt hại đến vậy?
+Một ô tô \qty{1500}{kg} đâm vào một rào chắn cứng với tốc độ \qty{50}{km/h} và dừng lại. (a) Vụ đâm biến bao nhiêu động năng thành các dạng năng lượng khác? Hãy ghi kết quả theo kilôjun và theo calo thực phẩm (kilocalo, \qty{1}{kcal} = \qty{4184}{J}) như trên nhãn thực phẩm. (b) Vụ đâm kéo dài khoảng \qty{0.1}{s}. Công suất trung bình của vụ đâm bằng bao nhiêu? (c) Vì sao một lượng năng lượng nhỏ như thế, tính theo thực phẩm, lại gây ra nhiều thiệt hại đến vậy?
 :::
 
 ::: exercise exr:head-on-truck {level=2 kind=context}

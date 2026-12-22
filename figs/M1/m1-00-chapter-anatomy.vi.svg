@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.5pt" height="70.5pt" viewBox="0 0 378.5 70.5">
 <!-- figure m1-00-chapter-anatomy from figs/M1/m1-00-chapter-anatomy.py, function anatomy; fig:m1-chapter-anatomy -->
-<metadata id="m3-figure">{"name": "m1-00-chapter-anatomy", "source": "figs/M1/m1-00-chapter-anatomy.py", "function": "anatomy", "labels": ["fig:m1-chapter-anatomy"], "sha256": "d3698caff2ddbd9ac3623614f13f43a8b75a7f73f1cfd94488e86f85a73df613", "alt": "A horizontal bar of 34 pages cut into eight parts: the opening, 2 pages; the sections, 19 pages; the lab, 3; the misconceptions, 1; the summary, 1; the problems, 3; the solutions, 4; and the notes, 1."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-chapter-anatomy", "source": "figs/M1/m1-00-chapter-anatomy.py", "function": "anatomy", "labels": ["fig:m1-chapter-anatomy"], "sha256": "d3698caff2ddbd9ac3623614f13f43a8b75a7f73f1cfd94488e86f85a73df613", "sidecar": "d7a3179fe0b2881720b909f8243375bd71f6410de9cb1bc470aaebaf1c801540", "alt": "A horizontal bar of 34 pages cut into eight parts: the opening, 2 pages; the sections, 19 pages; the lab, 3; the misconceptions, 1; the summary, 1; the problems, 3; the solutions, 4; and the notes, 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

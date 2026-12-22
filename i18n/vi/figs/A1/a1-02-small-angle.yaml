@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-02-small-angle.py in Vietnamese.
+'eye': 'mắt'
+'body': 'vật'
+'not to scale': 'không theo tỉ lệ'
+'An eye at the left looks at a body of diameter D, drawn as an upright bar, at the distance d. Two lines from the eye to the ends of the bar make the angle theta. An arc of the circle of radius d about the eye joins the same two ends; its length is d theta. The straight bar D and the arc d theta are nearly equal, so theta is D divided by d in radians. The angle is drawn large, at 36 degrees, and the drawing is not to scale.': 'Một con mắt ở bên trái nhìn một vật có đường kính D, vẽ thành một thanh thẳng đứng, ở khoảng cách d. Hai đường từ mắt tới hai đầu thanh tạo thành góc theta. Một cung của đường tròn bán kính d có tâm ở mắt nối cùng hai đầu đó; độ dài của nó là d theta. Thanh thẳng D và cung d theta gần như bằng nhau, nên theta bằng D chia cho d, tính bằng radian. Góc được vẽ lớn, 36 độ, và hình vẽ không theo tỉ lệ.'

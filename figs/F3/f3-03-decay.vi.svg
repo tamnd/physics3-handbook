@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.67pt" height="150.77pt" viewBox="0 0 268.67 150.77">
 <!-- figure f3-03-decay from figs/F3/f3-03-decay.py, function decay; fig:itg-decay -->
-<metadata id="m3-figure">{"name": "f3-03-decay", "source": "figs/F3/f3-03-decay.py", "function": "decay", "labels": ["fig:itg-decay"], "sha256": "fa9bd9d1f8339312175a60ced3d70b56c92ddb3e576d4428a1ca481e48a526af", "alt": "A graph of the fraction of the nuclei that decay per unit time against the time t, from 0 to 5 tau. The curve starts at 1 over tau and falls as an exponential toward zero. The area under it from 0 to the half-life, 0.693 tau, is shaded dark and labelled 50 percent; the rest, out to the right, is shaded light. A dashed line marks the half-life, and a second dashed line, further right at tau, marks the mean life."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-decay", "source": "figs/F3/f3-03-decay.py", "function": "decay", "labels": ["fig:itg-decay"], "sha256": "fa9bd9d1f8339312175a60ced3d70b56c92ddb3e576d4428a1ca481e48a526af", "sidecar": "b0858d6ff0992af9e84528a02ee0aa897b819ed211999b50b63c3b4ffc438e75", "alt": "A graph of the fraction of the nuclei that decay per unit time against the time t, from 0 to 5 tau. The curve starts at 1 over tau and falls as an exponential toward zero. The area under it from 0 to the half-life, 0.693 tau, is shaded dark and labelled 50 percent; the rest, out to the right, is shaded light. A dashed line marks the half-life, and a second dashed line, further right at tau, marks the mean life."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

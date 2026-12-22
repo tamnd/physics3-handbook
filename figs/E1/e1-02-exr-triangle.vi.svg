@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="156.38pt" viewBox="0 0 183.7 156.38">
 <!-- figure e1-02-exr-triangle from figs/E1/e1-02-exr-triangle.py, function tri; fig:efl-exr-triangle -->
-<metadata id="m3-figure">{"name": "e1-02-exr-triangle", "source": "figs/E1/e1-02-exr-triangle.py", "function": "tri", "labels": ["fig:efl-exr-triangle"], "sha256": "a528c5592a61ea90a7d1b72aa6431c8638bdb7d55a92ccba623e1da5929d1e40", "alt": "An equilateral triangle with sides of 10 cm. A positive charge sits at the top corner A and at the lower left corner B, and a negative charge at the lower right corner C. A point O marks the centre of the triangle."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-exr-triangle", "source": "figs/E1/e1-02-exr-triangle.py", "function": "tri", "labels": ["fig:efl-exr-triangle"], "sha256": "a528c5592a61ea90a7d1b72aa6431c8638bdb7d55a92ccba623e1da5929d1e40", "sidecar": "59273acabf16f916e57ddfb1d62afdf55437ccb7521cf777a7e393ccc4393e93", "alt": "An equilateral triangle with sides of 10 cm. A positive charge sits at the top corner A and at the lower left corner B, and a negative charge at the lower right corner C. A point O marks the centre of the triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

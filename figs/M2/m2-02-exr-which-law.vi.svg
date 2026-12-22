@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.9pt" height="178.7pt" viewBox="0 0 329.9 178.7">
 <!-- figure m2-02-exr-which-law from figs/M2/m2-02-exr-which-law.py, function exr_which_law; fig:dmp-exr-which-law -->
-<metadata id="m3-figure">{"name": "m2-02-exr-which-law", "source": "figs/M2/m2-02-exr-which-law.py", "function": "exr_which_law", "labels": ["fig:dmp-exr-which-law"], "sha256": "9ce2c32507c872679c87fade1a2156075f3077ba2e490b47b0560855fb40009d", "alt": "A graph of amplitude in millimetres, from 0 to 100, against time in seconds, from 0 to 40. Three sets of five dots, joined by thin lines, all start at 100 millimetres. Record 1 falls in a straight line to 20 at 40 seconds. Record 2 falls fast at first and then slowly, to 33 at 40 seconds. Record 3 falls between them, to 24 at 40 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-which-law", "source": "figs/M2/m2-02-exr-which-law.py", "function": "exr_which_law", "labels": ["fig:dmp-exr-which-law"], "sha256": "9ce2c32507c872679c87fade1a2156075f3077ba2e490b47b0560855fb40009d", "sidecar": "15ece5667aaae0d6fe9aea290ec9a5edcb697d32fda781ecab66caac1558e8ff", "alt": "A graph of amplitude in millimetres, from 0 to 100, against time in seconds, from 0 to 40. Three sets of five dots, joined by thin lines, all start at 100 millimetres. Record 1 falls in a straight line to 20 at 40 seconds. Record 2 falls fast at first and then slowly, to 33 at 40 seconds. Record 3 falls between them, to 24 at 40 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

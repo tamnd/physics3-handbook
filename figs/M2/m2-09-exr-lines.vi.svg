@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.17pt" height="150.01pt" viewBox="0 0 373.17 150.01">
 <!-- figure m2-09-exr-lines from figs/M2/m2-09-exr-lines.py, function exr_lines; fig:fou-exr-lines -->
-<metadata id="m3-figure">{"name": "m2-09-exr-lines", "source": "figs/M2/m2-09-exr-lines.py", "function": "exr_lines", "labels": ["fig:fou-exr-lines"], "sha256": "3bebb7c6b9fbda758260af401f0c820642229b9eb42d4edf054c5f73ffa972e5", "alt": "Four bars on a frequency axis from 0 to 1.6 kilohertz. At 0 a bar of 0.5 volts, the mean. At 400 hertz a bar of 2.0 volts, at 800 hertz 1.0 volt and at 1200 hertz 0.5 volts. Each bar has its value written on top."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-exr-lines", "source": "figs/M2/m2-09-exr-lines.py", "function": "exr_lines", "labels": ["fig:fou-exr-lines"], "sha256": "3bebb7c6b9fbda758260af401f0c820642229b9eb42d4edf054c5f73ffa972e5", "sidecar": "58db6da60ab40d7426f6c243eff30387473795cd4c8ea51b5be54b96a8e527ba", "alt": "Four bars on a frequency axis from 0 to 1.6 kilohertz. At 0 a bar of 0.5 volts, the mean. At 400 hertz a bar of 2.0 volts, at 800 hertz 1.0 volt and at 1200 hertz 0.5 volts. Each bar has its value written on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

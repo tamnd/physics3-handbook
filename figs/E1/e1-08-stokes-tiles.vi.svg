@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.39pt" height="152.27pt" viewBox="0 0 380.39 152.27">
 <!-- figure e1-08-stokes-tiles from figs/E1/e1-08-stokes-tiles.py, function stokes; fig:bsv-stokes-tiles -->
-<metadata id="m3-figure">{"name": "e1-08-stokes-tiles", "source": "figs/E1/e1-08-stokes-tiles.py", "function": "stokes", "labels": ["fig:bsv-stokes-tiles"], "sha256": "31e654b1ec26de50cbd05fcbb3d82eae17ab77fba62b9fb8a1e2181487d1a8bb", "alt": "(a) A surface made of 13 small squares, each with a small counterclockwise arrow inside it. The outer edge C is drawn thick with arrows counterclockwise. On one inner edge two small arrows point in opposite directions. (b) A graph of the sum of the curl over the tiles against the number of tiles on a side, on a log scale from 1 to 32. The points rise from 1.5 toward a dashed line at 2, the circulation round C."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-stokes-tiles", "source": "figs/E1/e1-08-stokes-tiles.py", "function": "stokes", "labels": ["fig:bsv-stokes-tiles"], "sha256": "31e654b1ec26de50cbd05fcbb3d82eae17ab77fba62b9fb8a1e2181487d1a8bb", "sidecar": "4331cc76470efd6811bda11c03e9cef4908e320979e7ba99cbe247b5fbed906b", "alt": "(a) A surface made of 13 small squares, each with a small counterclockwise arrow inside it. The outer edge C is drawn thick with arrows counterclockwise. On one inner edge two small arrows point in opposite directions. (b) A graph of the sum of the curl over the tiles against the number of tiles on a side, on a log scale from 1 to 32. The points rise from 1.5 toward a dashed line at 2, the circulation round C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

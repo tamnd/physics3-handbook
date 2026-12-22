@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="138.6pt" viewBox="0 0 378.1 138.6">
 <!-- figure e1-05-dep-lines from figs/E1/e1-05-dep-lines.py, function dep_lines; fig:cap-dep-lines -->
-<metadata id="m3-figure">{"name": "e1-05-dep-lines", "source": "figs/E1/e1-05-dep-lines.py", "function": "dep_lines", "labels": ["fig:cap-dep-lines"], "sha256": "9ea41fa8d2bacd8085b057fb146bd9fbbc5cf4cf2c9645852611b3559624ffaa", "alt": "Three copies of the plates with the slab in the lower two thirds of the gap. First, D: six evenly spaced lines run from the upper plate to the lower plate, through the air and the slab alike. Second, E: six lines leave the upper plate; four end on the minus signs on the top of the slab and two go on through the slab. Third, P: four lines only inside the slab, from its top face to its bottom face. All lines point down."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-dep-lines", "source": "figs/E1/e1-05-dep-lines.py", "function": "dep_lines", "labels": ["fig:cap-dep-lines"], "sha256": "9ea41fa8d2bacd8085b057fb146bd9fbbc5cf4cf2c9645852611b3559624ffaa", "sidecar": "e6350db2a8b9b039acb109879efe3097383d0a2bfa285db5adf92bc1dff51388", "alt": "Three copies of the plates with the slab in the lower two thirds of the gap. First, D: six evenly spaced lines run from the upper plate to the lower plate, through the air and the slab alike. Second, E: six lines leave the upper plate; four end on the minus signs on the top of the slab and two go on through the slab. Third, P: four lines only inside the slab, from its top face to its bottom face. All lines point down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

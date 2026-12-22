@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.82pt" height="164.01pt" viewBox="0 0 281.82 164.01">
 <!-- figure e1-03-plane-disc from figs/E1/e1-03-plane-disc.py, function plane; fig:gau-plane-disc -->
-<metadata id="m3-figure">{"name": "e1-03-plane-disc", "source": "figs/E1/e1-03-plane-disc.py", "function": "plane", "labels": ["fig:gau-plane-disc"], "sha256": "67a0742721d27ca205810079a31d651922b843dd619c7aaf6cb08c8bef9fa888", "alt": "A graph of the field on the axis of a charged disc against the height above it, from minus 2 to 2 disc radii. The field points away from the disc on both sides, so it is negative below and positive above. Next to the disc it is close to the constant field of an infinite sheet, shown as a dashed step that jumps from minus one to one at the sheet; farther away the field of the disc falls toward zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-plane-disc", "source": "figs/E1/e1-03-plane-disc.py", "function": "plane", "labels": ["fig:gau-plane-disc"], "sha256": "7f37388b649f2bcc4d962b48e1645613c3ddac56f434b03135a348d7bfa117b4", "sidecar": "d0f85749adfc5cc4bbf6db1632371fd75e53ccb67e80f51317b41b683c804be6", "alt": "A graph of the field on the axis of a charged disc against the height above it, from minus 2 to 2 disc radii. The field points away from the disc on both sides, so it is negative below and positive above. Next to the disc it is close to the constant field of an infinite sheet, shown as a dashed step that jumps from minus one to one at the sheet; farther away the field of the disc falls toward zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

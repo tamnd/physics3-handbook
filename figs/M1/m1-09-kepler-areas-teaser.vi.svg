@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.06pt" height="110.5pt" viewBox="0 0 376.06 110.5">
 <!-- figure m1-09-kepler-areas-teaser from figs/M1/m1-09-kepler-areas-teaser.py, function teaser; fig:kepler-areas-teaser -->
-<metadata id="m3-figure">{"name": "m1-09-kepler-areas-teaser", "source": "figs/M1/m1-09-kepler-areas-teaser.py", "function": "teaser", "labels": ["fig:kepler-areas-teaser"], "sha256": "f09e64bf80137dbc31906163786139db43da560db6659a0145c0bf15e905bb46", "alt": "A long thin ellipse, about four times longer than it is wide, with the Sun near its right end. Lines from the Sun to twelve points on the ellipse cut it into twelve sectors, shaded in turn. Far from the Sun, at the left end, the sectors are long and thin; near the Sun the points are far apart and the sectors are short and wide. The distances 0.575 au and 35.3 au are marked."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-kepler-areas-teaser", "source": "figs/M1/m1-09-kepler-areas-teaser.py", "function": "teaser", "labels": ["fig:kepler-areas-teaser"], "sha256": "fbedb841027eafcb5950e4570f8a1f2862831082830e50a85e563b8fc46c2fe4", "sidecar": "d779c11fbe6d89a9db3f71b1a8736b30004feed1c6a1a98b40f7731815286107", "alt": "A long thin ellipse, about four times longer than it is wide, with the Sun near its right end. Lines from the Sun to twelve points on the ellipse cut it into twelve sectors, shaded in turn. Far from the Sun, at the left end, the sectors are long and thin; near the Sun the points are far apart and the sectors are short and wide. The distances 0.575 au and 35.3 au are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

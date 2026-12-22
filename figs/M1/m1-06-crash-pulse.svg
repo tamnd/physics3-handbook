@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.19pt" height="148.82pt" viewBox="0 0 376.19 148.82">
 <!-- figure m1-06-crash-pulse from figs/M1/m1-06-crash-pulse.py, function pulse; fig:crash-pulse -->
-<metadata id="m3-figure">{"name": "m1-06-crash-pulse", "source": "figs/M1/m1-06-crash-pulse.py", "function": "pulse", "labels": ["fig:crash-pulse"], "sha256": "505c54ec8cbc46296daf359a4e89364d6c93768bc111938b05d0eaae3d1cb19e", "alt": "A graph of the acceleration of the cabin in units of g against time in milliseconds from -10 to 200. The curve is near zero before contact, falls in a ragged way to about -42 g at 64 ms, and comes back to near zero by about 100 ms, with small swings after. A light band around the curve, the spread of four accelerometers, is a few g wide at the bottom of the pulse and thin elsewhere."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-crash-pulse", "source": "figs/M1/m1-06-crash-pulse.py", "function": "pulse", "labels": ["fig:crash-pulse"], "sha256": "9ed4421267255bae638b5e708028687044aa7701cba72f9b7eab6cbe7b3d5bda", "alt": "A graph of the acceleration of the cabin in units of g against time in milliseconds from -10 to 200. The curve is near zero before contact, falls in a ragged way to about -42 g at 64 ms, and comes back to near zero by about 100 ms, with small swings after. A light band around the curve, the spread of four accelerometers, is a few g wide at the bottom of the pulse and thin elsewhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.32pt" height="116.3pt" viewBox="0 0 376.32 116.3">
 <!-- figure e1-13-pressure from figs/E1/e1-13-pressure.py, function pressure; fig:emw-pressure -->
-<metadata id="m3-figure">{"name": "e1-13-pressure", "source": "figs/E1/e1-13-pressure.py", "function": "pressure", "labels": ["fig:emw-pressure"], "sha256": "58a349721b5a8154a3b62c6ca64fde2b999d5bef4e173ab206ef8056e32841b1", "alt": "Two panels. In the first, a wavy arrow of light labelled p comes from the left and ends on a dark vertical sheet, labelled black sheet; an arrow p on the far side of the sheet points to the right. In the second, the light comes in the same way, labelled p, hits a vertical mirror, labelled mirror, and goes back to the left as a wavy arrow labelled minus p, below it; an arrow 2 p, twice as long, points to the right from the mirror."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-pressure", "source": "figs/E1/e1-13-pressure.py", "function": "pressure", "labels": ["fig:emw-pressure"], "sha256": "58a349721b5a8154a3b62c6ca64fde2b999d5bef4e173ab206ef8056e32841b1", "sidecar": "3f26cdecef85d8d85fc1d4d0d3a4c74c9e138afd85002b15bc49f4aa45deb275", "alt": "Two panels. In the first, a wavy arrow of light labelled p comes from the left and ends on a dark vertical sheet, labelled black sheet; an arrow p on the far side of the sheet points to the right. In the second, the light comes in the same way, labelled p, hits a vertical mirror, labelled mirror, and goes back to the left as a wavy arrow labelled minus p, below it; an arrow 2 p, twice as long, points to the right from the mirror."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

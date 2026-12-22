@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.53pt" height="167.78pt" viewBox="0 0 353.53 167.78">
 <!-- figure m2-01-start-data from figs/M2/m2-01-start-data.py, function start; fig:sho-start-data -->
-<metadata id="m3-figure">{"name": "m2-01-start-data", "source": "figs/M2/m2-01-start-data.py", "function": "start", "labels": ["fig:sho-start-data"], "sha256": "a45299120ae086d36b2463bbe7d94dec9c0152249151b6fb762333896c050a38", "alt": "A graph of the position in centimetres against time from 0 to 1.2 seconds. A dot at 3 centimetres at t = 0 marks the start, with a short straight line through it that slopes up. The solid curve rises from the dot to a crest of 4.36 centimetres at 0.128 seconds, then swings between plus and minus 4.36. A dashed curve starts at the same dot at its crest, swings between plus and minus 3, and runs ahead of the solid curve."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-start-data", "source": "figs/M2/m2-01-start-data.py", "function": "start", "labels": ["fig:sho-start-data"], "sha256": "a45299120ae086d36b2463bbe7d94dec9c0152249151b6fb762333896c050a38", "sidecar": "0309532cbcc3ff2fff575bb5c1493a6f6697671608557cd2e297f6d97e9e5c88", "alt": "A graph of the position in centimetres against time from 0 to 1.2 seconds. A dot at 3 centimetres at t = 0 marks the start, with a short straight line through it that slopes up. The solid curve rises from the dot to a crest of 4.36 centimetres at 0.128 seconds, then swings between plus and minus 4.36. A dashed curve starts at the same dot at its crest, swings between plus and minus 3, and runs ahead of the solid curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

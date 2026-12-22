@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.91pt" height="137.96pt" viewBox="0 0 367.91 137.96">
 <!-- figure e1-09-curie-temp from figs/E1/e1-09-curie-temp.py, function curie_temp; fig:mmt-curie-temp -->
-<metadata id="m3-figure">{"name": "e1-09-curie-temp", "source": "figs/E1/e1-09-curie-temp.py", "function": "curie_temp", "labels": ["fig:mmt-curie-temp"], "sha256": "dcc93d9953c8c548bbc0e874eff21f71d5721672962466956601ae044ad92444", "alt": "(a) The magnetization at saturation as a fraction of its value at zero temperature, against T over T C, from the mean-field model. It stays near 1 up to about half of T C, then falls steeply to zero at T C, and is zero above. (b) A temperature axis from 0 to 1500 kelvin with the Curie temperatures of gadolinium, 292, nickel, 627, iron, 1043, and cobalt, 1388, and room temperature, 293, marked."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-curie-temp", "source": "figs/E1/e1-09-curie-temp.py", "function": "curie_temp", "labels": ["fig:mmt-curie-temp"], "sha256": "d50710f682cfff87c24541fea71f78081c77d249b7009ec99e072c97ff98c6c7", "sidecar": "87d6c2a05670322d8764b8c426352fca06fa08d66dcb1e60f1d1515a757f4cdd", "alt": "(a) The magnetization at saturation as a fraction of its value at zero temperature, against T over T C, from the mean-field model. It stays near 1 up to about half of T C, then falls steeply to zero at T C, and is zero above. (b) A temperature axis from 0 to 1500 kelvin with the Curie temperatures of gadolinium, 292, nickel, 627, iron, 1043, and cobalt, 1388, and room temperature, 293, marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,19 +1,23 @@
 ---
 title: Hiệu ứng Hall
 source: content/E1-electricity-and-magnetism/07-magnetic-field/05-mag-hall.md
-source_hash: "a29319d7"
+source_hash: "d84f9758"
 translator: agent
 reviewed_by: ""
 ---
 
-Lực mà từ trường tác dụng lên một dây dẫn tác dụng lên các điện tích chuyển động bên trong nó (@sec:mag-force-on-wire). Chúng không thể rời khỏi dây, nhưng chúng có thể dịch đi một chút về một phía của dây. Sự dịch chuyển nhỏ này tạo ra một điện áp giữa hai bên của dây, gọi là [điện áp Hall]{.idx}. Điện áp này cho biết dấu của các điện tích mang dòng điện và số điện tích đó trong mỗi mét khối, và đó là cách mà phần lớn các cảm biến đo từ trường, kể cả cảm biến trong nhiều chiếc điện thoại.
+Lực mà từ trường tác dụng lên một dây dẫn tác dụng lên các điện tích chuyển động bên trong nó (@sec:mag-force-on-wire). Chúng không thể rời khỏi dây, nhưng chúng có thể dịch đi một chút về một phía của dây. Sự dịch chuyển nhỏ này tạo ra một điện áp giữa hai bên của dây, gọi là [điện áp Hall]{.idx}. Điện áp này cho biết dấu của các điện tích mang dòng điện và số điện tích đó trong mỗi mét khối. Đó cũng là cách mà phần lớn các cảm biến đo từ trường, kể cả cảm biến trong nhiều chiếc điện thoại.
 
 ## Điện áp Hall
 
-Lấy một dải phẳng có bề rộng $w$ và bề dày $h$, có dòng điện $I$ chạy dọc theo chiều dài của nó, trong một từ trường $\mathbf{B}$ vuông góc với dải (@fig:mag-hall). Trước hết giả sử các hạt tải điện là dương, với điện tích $q$. Chúng trôi theo chiều dòng điện với tốc độ trôi $v_\mathrm{d}$, và lực $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$ đẩy chúng về phía một mép. Điện tích tích tụ trên mép đó, và mép đối diện còn lại điện tích trái dấu. Hai mép tạo ra một điện trường $\mathbf{E}_\mathrm{H}$ theo bề ngang của dải, và lực của điện trường này tác dụng lên các hạt tải điện ngược chiều với lực từ. Sau một thời gian ngắn, hai lực cân bằng nhau, và khi đó các hạt tải điện lại trôi thẳng dọc theo dải. Lực đẩy sang bên này lên các hạt tải điện, cùng với điện áp $V_\mathrm{H}$ mà nó tạo ra giữa hai mép của dải, là **hiệu ứng Hall**.
+Lấy một dải phẳng có bề rộng $w$ và bề dày $h$, có dòng điện $I$ chạy dọc theo chiều dài của nó, trong một từ trường $\mathbf{B}$ vuông góc với dải, dọc theo bề dày của nó (@fig:mag-hall). Trước hết giả sử các hạt tải điện là dương, với điện tích $q$. Chúng trôi theo chiều dòng điện với tốc độ trôi $v_\mathrm{d}$, và lực $q\mathbf{v}_\mathrm{d}\times\mathbf{B}$ đẩy chúng về phía một mép. Điện tích tích tụ trên mép đó, và mép đối diện còn lại điện tích trái dấu. Hai mép tạo ra một điện trường $\mathbf{E}_\mathrm{H}$ theo bề ngang của dải, và lực của điện trường này tác dụng lên các hạt tải điện ngược chiều với lực từ. Sau một thời gian ngắn, hai lực cân bằng nhau, và khi đó các hạt tải điện lại trôi thẳng dọc theo dải. Lực đẩy sang bên này lên các hạt tải điện, cùng với điện áp $V_\mathrm{H}$ mà nó tạo ra giữa hai mép của dải, là **hiệu ứng Hall**. @fig:mag-hall-strip cho thấy dải trong không gian: $\mathbf{B}$ dọc theo bề dày $h$, còn $V_\mathrm{H}$ đo theo bề rộng $w$.
 
 ::: figure fig:mag-hall {fig=e1-07-hall width=0.95 interactive=hall-effect}
 Một dải có dòng điện $I$ hướng sang phải trong một từ trường $\mathbf{B}$ hướng ra khỏi trang giấy. (a) Các hạt tải điện dương trôi sang phải. Lực từ đẩy chúng về phía mép dưới, mép này trở nên dương, và mép trên trở nên âm. (b) Với cùng dòng điện đó, các hạt tải điện âm trôi sang trái. Lực tác dụng lên chúng cũng hướng về phía mép dưới, và bây giờ mép này trở nên âm. Dấu của điện áp Hall giữa hai mép ngược nhau trong hai trường hợp.
+:::
+
+::: figure fig:mag-hall-strip {fig=e1-07-hall-strip width=0.7}
+Dải của @fig:mag-hall trong không gian, với các hạt tải điện dương. Dòng điện $I$ chạy dọc theo chiều dài, và từ trường $\mathbf{B}$ đi xuyên qua dải dọc theo bề dày $h$ của nó. Mặt trước trở nên dương và mặt sau trở nên âm, nên điện trường Hall $\mathbf{E}_\mathrm{H}$ hướng theo bề rộng $w$, từ mặt trước đến mặt sau. Một vôn kế nối giữa tâm của hai mặt đó đo $V_\mathrm{H}$. Bề dày được vẽ lớn hơn so với tỉ lệ thật: trong @ex:mag-hall-copper, bề rộng bằng 100 lần bề dày.
 :::
 
 ::: derivation der:mag-hall-voltage (Điện áp Hall)

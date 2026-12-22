@@ -1,0 +1,11 @@
+key: strang2016
+type: book
+authors: [Gilbert Strang]
+title: Introduction to Linear Algebra
+edition: 5
+publisher: Wellesley-Cambridge Press
+address: Wellesley, MA
+year: 2016
+isbn: 978-0-9802327-7-6
+open: false
+note: A first course in linear algebra that starts from the columns of a matrix, with networks, fits and elimination. F3 Chapter 10 gives it as further reading.

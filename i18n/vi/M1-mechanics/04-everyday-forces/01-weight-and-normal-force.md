@@ -15,10 +15,10 @@ Thả một hòn đá, một quyển sách hay một quả bóng trong không kh
 ::: definition def:weight (Trọng lượng)
 **Trọng lượng** của một vật là lực hấp dẫn của Trái Đất tác dụng lên vật:
 $$ \mathbf{F}_g = m\mathbf{g}. $$
-Nó hướng xuống, về phía tâm Trái Đất, và có độ lớn $F_g = mg$. Đơn vị của nó là newton.
+Nó hướng xuống, về phía tâm Trái Đất, và có độ lớn $F_g = mg$. Đơn vị của nó là niutơn.
 :::
 
-Trọng lượng là một lực, còn khối lượng thì không. Một túi đường khối lượng 1,0 kg có trọng lượng $\qty{1.0}{kg} \times \const{g} = \qty{9.81}{N}$. Trên Mặt Trăng, khối lượng của nó vẫn là 1,0 kg, nhưng trọng lượng chỉ còn khoảng một phần sáu, vì Mặt Trăng hút yếu hơn Trái Đất. Trong lời nói hằng ngày, "trọng lượng" thường có nghĩa là khối lượng, như trên một nhãn hàng ghi "trọng lượng 1 kg". Trong sách này, trọng lượng luôn là một lực, đo bằng newton.
+Trọng lượng là một lực, còn khối lượng thì không. Một túi đường khối lượng 1,0 kg có trọng lượng $\qty{1.0}{kg} \times \const{g} = \qty{9.81}{N}$. Trên Mặt Trăng, khối lượng của nó vẫn là 1,0 kg, nhưng trọng lượng chỉ còn khoảng một phần sáu, vì Mặt Trăng hút yếu hơn Trái Đất. Trong lời nói hằng ngày, "trọng lượng" thường có nghĩa là khối lượng, như trên một nhãn hàng ghi "trọng lượng 1 kg". Trong sách này, trọng lượng luôn là một lực, đo bằng niutơn.
 
 Trọng lượng tác dụng lên mọi phần của vật. Trong giản đồ lực, ta vẽ nó bằng một mũi tên duy nhất đặt ở tâm của vật. Chương 5 cho thấy cách vẽ này đúng khi xét chuyển động của khối tâm. Chương 8 cho thấy nó cũng đúng khi xét mômen lực, nếu $\mathbf{g}$ như nhau tại mọi điểm của vật.
 

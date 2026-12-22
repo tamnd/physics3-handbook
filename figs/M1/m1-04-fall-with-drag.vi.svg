@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.79pt" height="165.08pt" viewBox="0 0 279.79 165.08">
 <!-- figure m1-04-fall-with-drag from figs/M1/m1-04-fall-with-drag.py, function fall_drag; fig:fall-with-drag -->
-<metadata id="m3-figure">{"name": "m1-04-fall-with-drag", "source": "figs/M1/m1-04-fall-with-drag.py", "function": "fall_drag", "labels": ["fig:fall-with-drag"], "sha256": "41e4545954dde8ddbd889073156387a8b6829011b46b158f9ffb5db8e25dda00", "alt": "A graph of the speed in metres per second, from 0 to 2.6, against the time in seconds, from 0 to 1. A dashed straight line from the origin is free fall. Three curves start along it and bend over to level speeds: 1.10 metres per second for 1 filter, 1.55 for 2 filters and 2.20 for 4 filters. Each level speed is marked by a dotted line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-fall-with-drag", "source": "figs/M1/m1-04-fall-with-drag.py", "function": "fall_drag", "labels": ["fig:fall-with-drag"], "sha256": "41e4545954dde8ddbd889073156387a8b6829011b46b158f9ffb5db8e25dda00", "sidecar": "99d96f6ae61f727b85f980ae8774a8e4ab93c3c3c81a275566fd3d2427a00c05", "alt": "A graph of the speed in metres per second, from 0 to 2.6, against the time in seconds, from 0 to 1. A dashed straight line from the origin is free fall. Three curves start along it and bend over to level speeds: 1.10 metres per second for 1 filter, 1.55 for 2 filters and 2.20 for 4 filters. Each level speed is marked by a dotted line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="148.18pt" viewBox="0 0 294.45 148.18">
 <!-- figure m1-04-exr-flat-curve from figs/M1/m1-04-exr-flat-curve.py, function exr_flat; fig:exr-flat-curve -->
-<metadata id="m3-figure">{"name": "m1-04-exr-flat-curve", "source": "figs/M1/m1-04-exr-flat-curve.py", "function": "exr_flat", "labels": ["fig:exr-flat-curve"], "sha256": "45208e73229980ca184e6da72dff1af101c97920eb41d837153da6c4f42d0be4", "alt": "A view from above of a flat road that turns through a quarter of a circle around a centre point O. A dashed line from O to the middle of the road marks the radius, 50 metres. A car drives on the curve. A note gives the coefficient of static friction: 0.70 on a dry road and 0.50 on a wet road."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-flat-curve", "source": "figs/M1/m1-04-exr-flat-curve.py", "function": "exr_flat", "labels": ["fig:exr-flat-curve"], "sha256": "45208e73229980ca184e6da72dff1af101c97920eb41d837153da6c4f42d0be4", "sidecar": "7d8125b149376f29a970668c2ce6d930da919b3923b3c1495a40b9f7309e44d4", "alt": "A view from above of a flat road that turns through a quarter of a circle around a centre point O. A dashed line from O to the middle of the road marks the radius, 50 metres. A car drives on the curve. A note gives the coefficient of static friction: 0.70 on a dry road and 0.50 on a wet road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.73pt" height="204.51pt" viewBox="0 0 271.73 204.51">
 <!-- figure m2-11-energy-spheres from figs/M2/m2-11-energy-spheres.py, function spheres; fig:wsp-energy-spheres -->
-<metadata id="m3-figure">{"name": "m2-11-energy-spheres", "source": "figs/M2/m2-11-energy-spheres.py", "function": "spheres", "labels": ["fig:wsp-energy-spheres"], "sha256": "26f6dfeb362e5ea70c00ad17461003256fb37afdfb677e670586ac65d205668c", "alt": "A small source S at the centre of two circles, the cuts of two spheres of radius r 1 and r 2, the second twice the first. Two lines from S make a narrow cone; it cuts a short arc from the inner circle and an arc twice as long from the outer circle, both drawn thick. Arrows along the cone point outward, and the labels say that the power P crosses each whole sphere, with the intensity P over 4 pi r squared."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-energy-spheres", "source": "figs/M2/m2-11-energy-spheres.py", "function": "spheres", "labels": ["fig:wsp-energy-spheres"], "sha256": "26f6dfeb362e5ea70c00ad17461003256fb37afdfb677e670586ac65d205668c", "sidecar": "6493c25d9210dd35dbd6184ae4eabdd86a2487ed51b24a47bf0851fdc53e8abd", "alt": "A small source S at the centre of two circles, the cuts of two spheres of radius r 1 and r 2, the second twice the first. Two lines from S make a narrow cone; it cuts a short arc from the inner circle and an arc twice as long from the outer circle, both drawn thick. Arrows along the cone point outward, and the labels say that the power P crosses each whole sphere, with the intensity P over 4 pi r squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="152.31pt" height="136.62pt" viewBox="0 0 152.31 136.62">
 <!-- figure m1-12-exr-circle-through-centre from figs/M1/m1-12-exr-circle-through-centre.py, function circle_through_centre; fig:exr-circle-through-centre -->
-<metadata id="m3-figure">{"name": "m1-12-exr-circle-through-centre", "source": "figs/M1/m1-12-exr-circle-through-centre.py", "function": "circle_through_centre", "labels": ["fig:exr-circle-through-centre"], "sha256": "72b1dc2d09c7e0ea6b992ee46a8bebee836af4d1f7ecbd6980e0be1a1f8db4c4", "alt": "A circle that passes through the point O on its left. Its centre C and the far point D lie on the diameter through O. A body P on the upper part of the circle is joined to O by a line of length r, at the angle theta to the diameter; the line from P to D meets OP at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-exr-circle-through-centre", "source": "figs/M1/m1-12-exr-circle-through-centre.py", "function": "circle_through_centre", "labels": ["fig:exr-circle-through-centre"], "sha256": "72b1dc2d09c7e0ea6b992ee46a8bebee836af4d1f7ecbd6980e0be1a1f8db4c4", "sidecar": "6a00ed825b67e4e95712b4f5eff5c3cf679989a76f2099900e70a6e2edc7b5ac", "alt": "A circle that passes through the point O on its left. Its centre C and the far point D lie on the diameter through O. A body P on the upper part of the circle is joined to O by a line of length r, at the angle theta to the diameter; the line from P to D meets OP at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

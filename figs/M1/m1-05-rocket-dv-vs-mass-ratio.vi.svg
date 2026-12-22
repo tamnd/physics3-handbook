@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.29pt" height="192.77pt" viewBox="0 0 376.29 192.77">
 <!-- figure m1-05-rocket-dv-vs-mass-ratio from figs/M1/m1-05-rocket-dv-vs-mass-ratio.py, function dv; fig:rocket-dv-vs-mass-ratio -->
-<metadata id="m3-figure">{"name": "m1-05-rocket-dv-vs-mass-ratio", "source": "figs/M1/m1-05-rocket-dv-vs-mass-ratio.py", "function": "dv", "labels": ["fig:rocket-dv-vs-mass-ratio"], "sha256": "488592ef9255ffede7cf0c016b3dd06676ecf57e7cb72db38b2a72d39a8ec7f4", "alt": "The final speed of a rocket against the ratio of its start mass to its payload, from 1 to 1000 on a log scale, for an exhaust speed of 2.6 km/s. The dashed straight line is the rocket equation with no tanks. One stage levels off near 6 km/s; two and three stages climb past the 7.8 km/s of a low orbit."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-rocket-dv-vs-mass-ratio", "source": "figs/M1/m1-05-rocket-dv-vs-mass-ratio.py", "function": "dv", "labels": ["fig:rocket-dv-vs-mass-ratio"], "sha256": "488592ef9255ffede7cf0c016b3dd06676ecf57e7cb72db38b2a72d39a8ec7f4", "sidecar": "e492973708d3648cdc1870d78e6e9733924060e7b3dc70e6a95f5109b35dc14b", "alt": "The final speed of a rocket against the ratio of its start mass to its payload, from 1 to 1000 on a log scale, for an exhaust speed of 2.6 km/s. The dashed straight line is the rocket equation with no tanks. One stage levels off near 6 km/s; two and three stages climb past the 7.8 km/s of a low orbit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

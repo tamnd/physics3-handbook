@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.76pt" height="157.16pt" viewBox="0 0 334.76 157.16">
 <!-- figure m1-02-drag-asymmetry from figs/M1/m1-02-drag-asymmetry.py, function asymmetry; fig:drag-asymmetry -->
-<metadata id="m3-figure">{"name": "m1-02-drag-asymmetry", "source": "figs/M1/m1-02-drag-asymmetry.py", "function": "asymmetry", "labels": ["fig:drag-asymmetry"], "sha256": "45d3a85a4abe88b7ea50db195270c9f93f0a6a539d88d1a20268ef00e6e2f974", "alt": "Dots show a table tennis ball every 0.1 s. They start far apart near the origin and climb to a top near x = 6 m and y = 3.9 m. After the top they come closer together and fall steeply to land near 9.6 m. A dotted vertical line marks the top; the rise to its left lasts 0.75 s and the fall to its right lasts 1.00 s."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-drag-asymmetry", "source": "figs/M1/m1-02-drag-asymmetry.py", "function": "asymmetry", "labels": ["fig:drag-asymmetry"], "sha256": "45d3a85a4abe88b7ea50db195270c9f93f0a6a539d88d1a20268ef00e6e2f974", "sidecar": "c190f0534dba549e08ac98eee92ab6a89ceb2f83ebeef2fcca6efd0ef12a9c14", "alt": "Dots show a table tennis ball every 0.1 s. They start far apart near the origin and climb to a top near x = 6 m and y = 3.9 m. After the top they come closer together and fall steeply to land near 9.6 m. A dotted vertical line marks the top; the rise to its left lasts 0.75 s and the fall to its right lasts 1.00 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

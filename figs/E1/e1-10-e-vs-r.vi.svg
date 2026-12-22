@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.39pt" height="146.73pt" viewBox="0 0 298.39 146.73">
 <!-- figure e1-10-e-vs-r from figs/E1/e1-10-e-vs-r.py, function e_vs_r; fig:far-e-vs-r -->
-<metadata id="m3-figure">{"name": "e1-10-e-vs-r", "source": "figs/E1/e1-10-e-vs-r.py", "function": "e_vs_r", "labels": ["fig:far-e-vs-r"], "sha256": "97cd3a6194872fe063494aadab9dba3392526b717e4758af884b8767b66f2815", "alt": "A graph of the size of the induced field in millivolts per metre against the distance r from the axis, from 0 to 15 centimetres. The field rises along a straight line from 0 to 0.31 at the winding, at 5 centimetres, and then falls as 1 over r. A point marks 0.13 at 2 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-e-vs-r", "source": "figs/E1/e1-10-e-vs-r.py", "function": "e_vs_r", "labels": ["fig:far-e-vs-r"], "sha256": "97cd3a6194872fe063494aadab9dba3392526b717e4758af884b8767b66f2815", "sidecar": "8166a92d1fe0432121a42545c528f4a2cd5bb11b25268dce133a982eb5d74a0e", "alt": "A graph of the size of the induced field in millivolts per metre against the distance r from the axis, from 0 to 15 centimetres. The field rises along a straight line from 0 to 0.31 at the winding, at 5 centimetres, and then falls as 1 over r. A point marks 0.13 at 2 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

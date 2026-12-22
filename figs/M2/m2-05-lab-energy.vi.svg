@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="259.93pt" height="164.3pt" viewBox="0 0 259.93 164.3">
 <!-- figure m2-05-lab-energy from figs/M2/m2-05-lab-energy.py, function lab_energy; fig:chn-lab-energy -->
-<metadata id="m3-figure">{"name": "m2-05-lab-energy", "source": "figs/M2/m2-05-lab-energy.py", "function": "lab_energy", "labels": ["fig:chn-lab-energy"], "sha256": "bcef5a16e1e5c9fc2d5010458339f52901d638fb513eaec6a7d4eefc8a938bde", "alt": "A graph of the energy stored in the cord in joules, from 0 to 1.8, against the tension F T in newtons, from 0 to 4.5. A curve rises from the origin, slowly at first and then faster, as a parabola. A shaded band covers the tensions from 1 to 4 newtons. A dot on the curve at 2.4 newtons is at 0.48 joules, and a hollow dot at 4 newtons, the edge of the band, is at 1.33 joules, almost three times as high."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-lab-energy", "source": "figs/M2/m2-05-lab-energy.py", "function": "lab_energy", "labels": ["fig:chn-lab-energy"], "sha256": "bcef5a16e1e5c9fc2d5010458339f52901d638fb513eaec6a7d4eefc8a938bde", "sidecar": "371fa87a7c51c2c4de870efccf35cd6c6f22c5d0bc176ffcad6d4be75c6005e6", "alt": "A graph of the energy stored in the cord in joules, from 0 to 1.8, against the tension F T in newtons, from 0 to 4.5. A curve rises from the origin, slowly at first and then faster, as a parabola. A shaded band covers the tensions from 1 to 4 newtons. A dot on the curve at 2.4 newtons is at 0.48 joules, and a hollow dot at 4 newtons, the edge of the band, is at 1.33 joules, almost three times as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

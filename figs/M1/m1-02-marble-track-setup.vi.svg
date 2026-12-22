@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.32pt" height="122.12pt" viewBox="0 0 302.32 122.12">
 <!-- figure m1-02-marble-track-setup from figs/M1/m1-02-marble-track-setup.py, function setup; fig:marble-track-setup -->
-<metadata id="m3-figure">{"name": "m1-02-marble-track-setup", "source": "figs/M1/m1-02-marble-track-setup.py", "function": "setup", "labels": ["fig:marble-track-setup"], "sha256": "eca1ef838966d4b8d3d75305593afa9c188fe440fae892a90a8f89170821cece", "alt": "Not to scale. A ruler track slopes down from a pile of books onto a table and ends level at the table edge. A marble sits on the track at height h above the table. From the edge a dashed curve falls the height H to a sheet of paper on the floor, at the distance d from a plumb line under the edge. A phone on a stand faces the edge."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-marble-track-setup", "source": "figs/M1/m1-02-marble-track-setup.py", "function": "setup", "labels": ["fig:marble-track-setup"], "sha256": "eca1ef838966d4b8d3d75305593afa9c188fe440fae892a90a8f89170821cece", "sidecar": "a8e39086e74e920d2476ddd2678ce2980d8f33fdedd6d8117a4901d255eb234f", "alt": "Not to scale. A ruler track slopes down from a pile of books onto a table and ends level at the table edge. A marble sits on the track at height h above the table. From the edge a dashed curve falls the height H to a sheet of paper on the floor, at the distance d from a plumb line under the edge. A phone on a stand faces the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

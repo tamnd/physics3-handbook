@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.29pt" height="98.85pt" viewBox="0 0 343.29 98.85">
 <!-- figure z0-setups from figs/Z0/z0-setups.py, function setups; no label -->
-<metadata id="m3-figure">{"name": "z0-setups", "source": "figs/Z0/z0-setups.py", "function": "setups", "labels": [], "sha256": "8cbfb097ab524d9a3d0b5082b8d7f9ea4aedd065de3801a03168e58402ee479d", "alt": "A block of mass m on an incline, with x along the slope and y across it; a block on a spring of constant k fixed to a wall; two blocks m_1 and m_2 that hang from a rope over a pulley."}</metadata>
+<metadata id="m3-figure">{"name": "z0-setups", "source": "figs/Z0/z0-setups.py", "function": "setups", "labels": [], "sha256": "8cbfb097ab524d9a3d0b5082b8d7f9ea4aedd065de3801a03168e58402ee479d", "sidecar": "9ea9127d0a345ca5c2a41344b5bf1753a189d8fc7b4daa7e039cefb40057b348", "alt": "A block of mass m on an incline, with x along the slope and y across it; a block on a spring of constant k fixed to a wall; two blocks m_1 and m_2 that hang from a rope over a pulley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.16pt" height="205.88pt" viewBox="0 0 362.16 205.88">
 <!-- figure m2-08-opening from figs/M2/m2-08-opening.py, function opening; fig:stw-opening -->
-<metadata id="m3-figure">{"name": "m2-08-opening", "source": "figs/M2/m2-08-opening.py", "function": "opening", "labels": ["fig:stw-opening"], "sha256": "8e6f4f80cdd7d0ccfa21b013c88b00d4297a8ec049de65a7e0877f2d09b89f13", "alt": "Left: five drawings of a string fixed at both ends, one above the other. At the top the string is a triangle with its corner at one fifth of the length. Below, at later times, the corner has split into two corners that move apart, with a flat part between them that sinks toward the line of rest. Right: a bar chart of the amplitude of the modes 1 to 15. The bars fall with the mode number, and the bars of the modes 5, 10 and 15 are missing."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-opening", "source": "figs/M2/m2-08-opening.py", "function": "opening", "labels": ["fig:stw-opening"], "sha256": "8e6f4f80cdd7d0ccfa21b013c88b00d4297a8ec049de65a7e0877f2d09b89f13", "sidecar": "4ca7ea22116b17b5c5d60b02d1bd35ae9c0944ec005c9e7a613453655ed3c9da", "alt": "Left: five drawings of a string fixed at both ends, one above the other. At the top the string is a triangle with its corner at one fifth of the length. Below, at later times, the corner has split into two corners that move apart, with a flat part between them that sinks toward the line of rest. Right: a bar chart of the amplitude of the modes 1 to 15. The bars fall with the mode number, and the bars of the modes 5, 10 and 15 are missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

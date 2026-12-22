@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.01pt" height="90.38pt" viewBox="0 0 184.01 90.38">
 <!-- figure m1-13-exr-bead-on-rod from figs/M1/m1-13-exr-bead-on-rod.py, function bead; fig:exr-bead-on-rod -->
-<metadata id="m3-figure">{"name": "m1-13-exr-bead-on-rod", "source": "figs/M1/m1-13-exr-bead-on-rod.py", "function": "bead", "labels": ["fig:exr-bead-on-rod"], "sha256": "6e8a91641ff6dbba0b4b91e2935d4512a159578b26a625a4f06a857560639a09", "alt": "A rod seen from above turns anticlockwise about one end, marked by a dot. A bead sits on the rod at the distance r from the axis. A curved arrow marks the turn Omega, and an arrow along the rod shows that the bead slides outward."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-exr-bead-on-rod", "source": "figs/M1/m1-13-exr-bead-on-rod.py", "function": "bead", "labels": ["fig:exr-bead-on-rod"], "sha256": "f8d8de3ad86c5f9891294b7a451a47e48efaa769409d36412cf4c5c0a4ee6bca", "alt": "A rod seen from above turns anticlockwise about one end, marked by a dot. A bead sits on the rod at the distance r from the axis. A curved arrow marks the turn Omega, and an arrow along the rod shows that the bead slides outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

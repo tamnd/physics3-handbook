@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.73pt" height="162.16pt" viewBox="0 0 162.73 162.16">
 <!-- figure m1-11-inside-shell-cones from figs/M1/m1-11-inside-shell-cones.py, function cones; fig:inside-shell-cones -->
-<metadata id="m3-figure">{"name": "m1-11-inside-shell-cones", "source": "figs/M1/m1-11-inside-shell-cones.py", "function": "cones", "labels": ["fig:inside-shell-cones"], "sha256": "89679e8a1b0802e791a6d10d992e368f8a1ea8b8012832548684ba4c4a791a81", "alt": "A circle, the side view of a thin shell, with a point P inside it, nearer to the left side. Two thin cones with their tip at P open in opposite directions. The short cone meets the near side of the shell at the distance r1 and cuts a small patch; the long cone meets the far side at the distance r2 and cuts a larger patch. The two patches pull P with equal forces in opposite directions."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-inside-shell-cones", "source": "figs/M1/m1-11-inside-shell-cones.py", "function": "cones", "labels": ["fig:inside-shell-cones"], "sha256": "89679e8a1b0802e791a6d10d992e368f8a1ea8b8012832548684ba4c4a791a81", "sidecar": "c1a907cb10bacccc28e5617bc98affc0a09b90a5a42d4c9c3dd078ddf43b9372", "alt": "A circle, the side view of a thin shell, with a point P inside it, nearer to the left side. Two thin cones with their tip at P open in opposite directions. The short cone meets the near side of the shell at the distance r1 and cuts a small patch; the long cone meets the far side at the distance r2 and cuts a larger patch. The two patches pull P with equal forces in opposite directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

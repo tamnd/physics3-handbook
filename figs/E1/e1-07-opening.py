@@ -82,8 +82,9 @@ def opening(a, b):
     p = p[p[:, 1] > 0.05]
     w = spiral_along(p, amp=0.1, turns=16)
     b.curve(w, color="ink", width=style.CTRL)
-    b.arrow((4.3, 1.1), (3.2, 1.1), color="ink", width=style.VECTOR)
-    b.text((4.3, 1.1), "from the Sun", pos="right", size="small")
+    # the words sit above the loop L = 6 on the right; the arrow points down to the spiral on it
+    b.arrow((5.5, 2.55), (5.05, 2.05), color="ink", width=style.VECTOR)
+    b.text((6.1, 2.6), "from the Sun", pos="above left", size="small")
     # the aurora: short thick arcs where the lines L = 6 meet the ground
     lam = math.degrees(math.acos(math.sqrt(1 / 6.0)))
     for sx in (1, -1):
@@ -92,7 +93,12 @@ def opening(a, b):
             t1 = math.radians(lam + 7)
             ts = np.linspace(t0, t1, 12)
             b.path(np.stack([sx * 1.06 * np.cos(ts), sz * 1.06 * np.sin(ts)], axis=1), color="accent", width=3.6)
-    b.text((0.0, 1.12), "aurora", pos="above", size="small")
-    b.text((0, 0), "Earth", pos="center", size="small")
-    b.text((0.0, -2.45), "not to scale", pos="below", size="small", color="mutedtext")
+    # the words above the north pole, where no line passes, with leaders to the two northern arcs
+    b.text((0.0, 1.85), "aurora", pos="above", size="small")
+    for sx in (1, -1):
+        b.segment((sx * 0.15, 1.85), (sx * 0.4, 1.15), color="muted", width=style.CONSTR)
+    # the name under the south pole, with a leader up to the Earth: the word does not fit in the circle in vi
+    b.segment((0.0, -1.0), (0.0, -1.9), color="muted", width=style.CONSTR)
+    b.text((0.0, -1.9), "Earth", pos="below", size="small")
+    b.text((-6.1, 2.6), "not to scale", pos="above right", size="small", color="mutedtext")
     b.caption = "the aurora"

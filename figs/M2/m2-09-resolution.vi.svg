@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.52pt" height="90.79pt" viewBox="0 0 363.52 90.79">
 <!-- figure m2-09-resolution from figs/M2/m2-09-resolution.py, function resolution; fig:fou-resolution -->
-<metadata id="m3-figure">{"name": "m2-09-resolution", "source": "figs/M2/m2-09-resolution.py", "function": "resolution", "labels": ["fig:fou-resolution"], "sha256": "f875e9077acdb79722d764d1764eab0c3e51664581093b64855cf1416fd4917e", "alt": "Three plots, for two tones 1.1, 2.1 and 3.1 bins apart, of level in decibels from minus 40 to 0 against frequency in bins. Each plot has two curves. When the tones have equal sizes, they make one broad peak at 1.1 bins and two peaks at 2.1 and 3.1 bins. When the second tone is 16.5 decibels weaker, it makes no peak of its own at 1.1 bins, a small peak at 2.1 bins and a clear peak at 3.1 bins."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-resolution", "source": "figs/M2/m2-09-resolution.py", "function": "resolution", "labels": ["fig:fou-resolution"], "sha256": "16e9ac7b381d9253d57c398c48f1af0c5903197eef9a18b43a3a945e16cf51a1", "sidecar": "b6e6e053208a90a879e0b6d65d516d06bb44a99e17c4e1d4bcddcc201928ff09", "alt": "Three plots, for two tones 1.1, 2.1 and 3.1 bins apart, of level in decibels from minus 40 to 0 against frequency in bins. Each plot has two curves. When the tones have equal sizes, they make one broad peak at 1.1 bins and two peaks at 2.1 and 3.1 bins. When the second tone is 16.5 decibels weaker, it makes no peak of its own at 1.1 bins, a small peak at 2.1 bins and a clear peak at 3.1 bins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

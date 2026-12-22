@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.91pt" height="183.67pt" viewBox="0 0 153.91 183.67">
 <!-- figure e1-12-exr-wire-end from figs/E1/e1-12-exr-wire-end.py, function exr_wire_end; fig:mxw-exr-wire-end -->
-<metadata id="m3-figure">{"name": "e1-12-exr-wire-end", "source": "figs/E1/e1-12-exr-wire-end.py", "function": "exr_wire_end", "labels": ["fig:mxw-exr-wire-end"], "sha256": "89fc839624974d7752bf9844e535d895dac5647f327d3266387de6a599ec10e2", "alt": "A vertical wire comes up from the bottom with the current I and ends on a small ball. Above the ball, at the height z, a shaded flat disc of radius s, seen at a slant, has its centre on the axis. A dashed line continues the axis up through the disc."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-exr-wire-end", "source": "figs/E1/e1-12-exr-wire-end.py", "function": "exr_wire_end", "labels": ["fig:mxw-exr-wire-end"], "sha256": "89fc839624974d7752bf9844e535d895dac5647f327d3266387de6a599ec10e2", "sidecar": "a73625b9c17fcfcf0300a4476474975d842ce8c94783d5a0ce737453931f044d", "alt": "A vertical wire comes up from the bottom with the current I and ends on a small ball. Above the ball, at the height z, a shaded flat disc of radius s, seen at a slant, has its centre on the axis. A dashed line continues the axis up through the disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

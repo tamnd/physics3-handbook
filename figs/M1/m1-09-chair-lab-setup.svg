@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.38pt" height="162.41pt" viewBox="0 0 378.38 162.41">
 <!-- figure m1-09-chair-lab-setup from figs/M1/m1-09-chair-lab-setup.py, function setup; fig:chair-lab-setup -->
-<metadata id="m3-figure">{"name": "m1-09-chair-lab-setup", "source": "figs/M1/m1-09-chair-lab-setup.py", "function": "setup", "labels": ["fig:chair-lab-setup"], "sha256": "1ba31b453acc80e494c01120c85e23d1313bc7ef8cf4a19512e889ae6e49508f", "alt": "Two panels. Left: a person sits on a swivel chair, seen from the front, with the feet off the floor, a phone on the chest and the arms straight out with a bottle of water in each hand. A dashed vertical line is the axis of the chair. Right: two views from above of the person, with the arms out and with the arms in. An arrow r out goes from the axis to the centre of a bottle held out, and a short arrow r in to the centre of a bottle held at the chest."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-chair-lab-setup", "source": "figs/M1/m1-09-chair-lab-setup.py", "function": "setup", "labels": ["fig:chair-lab-setup"], "sha256": "92cdc609344b3a662c5996c340a8e7324b06d01af199f0c7d00eb6abf37b766d", "alt": "Two panels. Left: a person sits on a swivel chair, seen from the front, with the feet off the floor, a phone on the chest and the arms straight out with a bottle of water in each hand. A dashed vertical line is the axis of the chair. Right: two views from above of the person, with the arms out and with the arms in. An arrow r out goes from the axis to the centre of a bottle held out, and a short arrow r in to the centre of a bottle held at the chest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

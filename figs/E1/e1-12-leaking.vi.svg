@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.89pt" height="169.27pt" viewBox="0 0 271.89 169.27">
 <!-- figure e1-12-leaking from figs/E1/e1-12-leaking.py, function leaking; fig:mxw-leaking -->
-<metadata id="m3-figure">{"name": "e1-12-leaking", "source": "figs/E1/e1-12-leaking.py", "function": "leaking", "labels": ["fig:mxw-leaking"], "sha256": "d843c67878e232a2fe7a4bc9fcb80608c7fbe6a9d03e8a6cb8c390830c20070a", "alt": "A charged ball, marked plus, in a shaded conducting liquid. At eight points round it two arrows of the same length lie side by side: one in ink points outward, the current density J, and one in the accent points inward, the displacement current density. A note says that B is zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-leaking", "source": "figs/E1/e1-12-leaking.py", "function": "leaking", "labels": ["fig:mxw-leaking"], "sha256": "d843c67878e232a2fe7a4bc9fcb80608c7fbe6a9d03e8a6cb8c390830c20070a", "sidecar": "3f0d60242c9e99b13a52a39cef385d347d616b516930c9e6af5ecc9ab3b6f7c9", "alt": "A charged ball, marked plus, in a shaded conducting liquid. At eight points round it two arrows of the same length lie side by side: one in ink points outward, the current density J, and one in the accent points inward, the displacement current density. A note says that B is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

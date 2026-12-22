@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="80.8pt" viewBox="0 0 378.07 80.8">
 <!-- figure m1-03-summary-three-laws from figs/M1/m1-03-summary-notes.py, function summary_three_laws; fig:summary-three-laws -->
-<metadata id="m3-figure">{"name": "m1-03-summary-three-laws", "source": "figs/M1/m1-03-summary-notes.py", "function": "summary_three_laws", "labels": ["fig:summary-three-laws"], "sha256": "7355b92653af39844e17cad18e2f5eeb29ed2907fe856e3e2ed406857be60c9c", "alt": "Three panels: a puck with no force on a straight line with equally spaced dots; a cart with a net force and an acceleration in the same direction; two carts that push on each other."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-summary-three-laws", "source": "figs/M1/m1-03-summary-notes.py", "function": "summary_three_laws", "labels": ["fig:summary-three-laws"], "sha256": "7355b92653af39844e17cad18e2f5eeb29ed2907fe856e3e2ed406857be60c9c", "sidecar": "908f962ad0b3aeba37fd62c48eaab0f240be7b2ab600a41baa89af63f33e42b2", "alt": "Three panels: a puck with no force on a straight line with equally spaced dots; a cart with a net force and an acceleration in the same direction; two carts that push on each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

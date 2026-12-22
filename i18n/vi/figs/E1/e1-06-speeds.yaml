@@ -1,0 +1,7 @@
+# The labels of figs/E1/e1-06-speeds.py in Vietnamese.
+'drift': 'trôi'
+'random, classical': 'cổ điển'
+'random, quantum': 'lượng tử'
+'signal in a cable': 'tín hiệu'
+'$\text{factor } 2 \times 10^{10}$': '$\text{gấp } 2 \times 10^{10}$'
+'A horizontal log scale of speed from 10 to the minus 5 to 10 to the 9 metres per second. Four marks: the drift speed of the electrons, about 7 times 10 to the minus 5; the speed of their random motion from classical physics, about 1 times 10 to the 5; the Fermi speed from quantum physics, about 1.6 times 10 to the 6; and the speed of a signal along a cable, about 2 times 10 to the 8. The drift is more than 10 billion times slower than the random motion.': 'Một thang logarit nằm ngang của tốc độ, từ 10 mũ trừ 5 tới 10 mũ 9 mét trên giây. Bốn vạch: tốc độ trôi của các electron, khoảng 7 nhân 10 mũ trừ 5; tốc độ chuyển động ngẫu nhiên của chúng theo vật lí cổ điển, khoảng 1 nhân 10 mũ 5; tốc độ Fermi theo vật lí lượng tử, khoảng 1,6 nhân 10 mũ 6; và tốc độ của một tín hiệu dọc theo một dây cáp, khoảng 2 nhân 10 mũ 8. Chuyển động trôi chậm hơn chuyển động ngẫu nhiên hơn 10 tỉ lần.'
