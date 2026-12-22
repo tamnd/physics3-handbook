@@ -15,7 +15,7 @@ assert (VAN_L, VAN_H, VAN_M) == (2.0, 0.80, 50.0)
 
 T = 0.05                       # the thickness of the plank
 BOX = 0.42                     # the side of the box
-VW, VH = 1.9, 1.35             # the length and the height of the space in the van
+VW, VH = 1.9, 1.05             # the length and the height of the space in the van
 
 ALT = ("A side view of a plank that rises to the right from the street to the floor of a van, marked plank, 2.0 m. "
        "The van is open at the back, on the left, and a wheel stands under it. A box sits on the plank near its "
@@ -29,12 +29,12 @@ def van(c):
     fy = VAN_H
     x0, x1 = VAN_D, VAN_D + VW
     c.path([(x0, fy), (x1, fy), (x1, fy + VH), (x0, fy + VH)], color="ink", width=style.VECTOR, fill="muted!10")
-    c.circle((x0 + 1.4, 0.38), 0.38, color="ink", width=style.VECTOR, fill="ink!70")
+    c.circle((x0 + 1.4, 0.3), 0.3, color="ink", width=style.VECTOR, fill="ink!70")
     c.text(((x0 + x1) / 2 + 0.2, fy + VH / 2), "van", pos="center")
     b = ph.Body(s.at(0.95, BOX / 2), BOX, BOX, s.tilt)
     c.path([tuple(p) for p in b.outline()], color="ink", width=style.VECTOR, closed=True, fill="muted!30")
     c.text(tuple(b.corner("top right")), "box, 50 kg", pos="above", gap=4)
-    hand_along(c, b.side("left") + 0.06 * s.n - 0.005 * s.u, s, size=0.32)
+    hand_along(c, b.side("left") + 0.06 * s.n - 0.005 * s.u, s, size=0.5)
     c.text(tuple(s.at(1.25, 0.0)), "plank, 2.0 m", pos="below right", gap=3)
     xd = x0 + 0.35
     ph.dimension(c, (xd, 0.0), (xd, fy), None, ext=False)

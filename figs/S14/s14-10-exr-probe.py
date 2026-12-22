@@ -8,18 +8,19 @@ high in the units of the drawing), with a load on top. (b) The same block on its
 from _s14_10c import PR_M
 
 from phb.figlib import figure, style
+from phb.figlib import physics as ph
 
 assert PR_M == (0.50, 1.00, 1.50, 2.00)
 
 OX, OY = 0.55, 0.35            # the oblique view: a depth of 1 moves a point by (OX, OY)
 W = 0.9                        # the length of the block along the push
 
-ALT = ("Two panels, each a level table seen from the front and a little above, with a wooden block on it. A force "
-       "probe with a handle and a rod with a flat end comes from the left and presses on the left face of the block. "
-       "Dashed lines show the hidden edges of the face that rests on the table. (a) The block lies on its large face, "
-       "so it is low and deep, and a smaller box marked load stands on top of it. (b) The same block stands on its "
-       "narrow side, so it is higher and less deep, with no load. The face on the table is smaller in (b) than in "
-       "(a).")
+ALT = ("Two panels, each a wooden block on a level table, seen from the front and a little above. A force probe with "
+       "a handle and a rod with a flat end comes from the left and presses on the left face of the block, marked "
+       "block. Dashed lines show the hidden edges of the face that rests on the table. (a) The block lies on its "
+       "large face, so it is low and deep, and a smaller box marked load stands on top of it. (b) The same block "
+       "stands on its narrow side, so it is higher and less deep, with no load. The face on the table is smaller in "
+       "(b) than in (a).")
 
 
 def P(x, y, z=0.0):
@@ -41,23 +42,22 @@ def box(c, x0, y0, z0, w, h, d, fill="muted!25", hidden=False):
 
 
 def scene(c, h, d, load):
-    c.path([P(-1.0, 0, -0.25), P(1.3, 0, -0.25), P(1.3, 0, 1.0), P(-1.0, 0, 1.0)], color="muted", width=style.CTRL,
-           closed=True, fill="muted!8")
+    ph.ground(c, -0.85, 1.6, 0.0)
     box(c, 0.0, 0.0, 0.0, W, h, d, hidden=True)
-    c.text(P(W / 2, h / 2), "block", pos="center")
+    c.text(P(W, h / 2, d), "block", pos="right", gap=4)
     if load:
         box(c, 0.32, h, 0.1, 0.3, 0.2, 0.25, fill="muted!50")
-        c.text(P(0.62, h + 0.1, 0.1), "load", pos="right", gap=6)
-    # the force probe: a rod with a flat end on the middle of the left face, and a handle
-    tip = P(0.0, h / 2, d / 2)
-    x, y = tip
-    c.path([(x - 0.5, y), (x - 0.01, y)], color="ink", width=style.VECTOR)
-    c.path([(x - 0.01, y - 0.07), (x - 0.01, y + 0.07)], color="ink", width=style.VECTOR)
-    c.rounded_rect(x - 1.0, y - 0.08, x - 0.5, y + 0.08, 0.04, color="ink", width=style.CTRL, fill="muted!45")
-    c.text((x - 0.75, y + 0.08), "force probe", pos="above", gap=4)
+        c.text(P(0.47, h + 0.2, 0.35), "load", pos="above", gap=3)
+    # the force probe: a rod at the height of the middle of the left face, with its flat end on the left edge of
+    # the block (the rest of the left face is hidden), and a handle
+    x, y = 0.0, P(0.0, h / 2, d / 2)[1]
+    c.path([(x - 0.37, y), (x - 0.02, y)], color="ink", width=style.VECTOR)
+    c.path([(x - 0.02, y - 0.06), (x - 0.02, y + 0.06)], color="ink", width=style.VECTOR)
+    c.rounded_rect(x - 0.8, y - 0.075, x - 0.37, y + 0.075, 0.04, color="ink", width=style.CTRL, fill="muted!45")
+    c.text((x - 0.585, y + 0.075), "force probe", pos="above", gap=4)
 
 
-@figure("s14-10-exr-probe", size=(4.7, 1.35), panels=2, share=True, alt=ALT)
+@figure("s14-10-exr-probe", size=(4.7, 1.45), panels=2, share=True, alt=ALT)
 def probe(a, b):
     scene(a, 0.3, 0.45, True)
     a.caption = "on its large face, with a load"

@@ -26,7 +26,7 @@ ALT = ("A side view of a straight playground slide that falls from the upper rig
 def child(c, s, at):
     """A child sitting on the slope s at `at` along it, facing down the slope (to the left)."""
     u, n = s.u, s.n
-    hip = s.at(at, 0.12)
+    hip = s.at(at, 0.09)
     knee = hip - 0.34 * u + 0.1 * n
     foot = knee - 0.3 * u - 0.05 * n
     neck = hip + (0.0, 0.42)

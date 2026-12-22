@@ -4,7 +4,7 @@
    rolling mu_s = 1.0, dry locked mu_k = 0.7, wet rolling mu_s = 0.6, wet locked mu_k = 0.4. Friction is the only
    horizontal force, so the deceleration is a = mu g and stays the same until the car stops; the braking distance is
    v^2 / (2 mu g). The thinking time is that of the Highway Code row of 70 mph, 21 m at 31.29 m/s, kept unrounded,
-   so the thinking distance is v x 21 / 31.29 and does not depend on the road. As the still: a key, a bar of the
+   so the thinking distance is v x 21 / 31.29 and does not depend on the road. As the still: a legend, a bar of the
    Highway Code (drawn when v is one of its speeds, 20 to 70 mph), and the four cases, each a grey part (thinking)
    and a shaded part (braking), with the stopping distance at its end. The case of the reader is drawn darker. */
 phbFigure("frc-braking", (function () {
@@ -58,12 +58,11 @@ phbFigure("frc-braking", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi" ? 1 : 0, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       var k, y;
-      // the key
+      // the legend
       out.push(rect("ground", 10, 8, 16, 10), tx("lab", 31, 17, NAMES.think[vi], "start"));
       out.push(rect("soft", 200, 8, 16, 10), tx("lab", 221, 17, NAMES.brake[vi], "start"));
       // the axis
       for (k = 0; k <= XM; k += 25) {
-        out.push(ln("grid", X(k), Y0 - 6, X(k), AY));
         out.push(ln("tick", X(k), AY, X(k), AY + 4));
         if (k % 50 === 0) out.push(tx("num", X(k), AY + 15, t.num(k, 0)));
       }

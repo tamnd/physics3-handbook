@@ -59,11 +59,11 @@ say:
     en: "The board lies flat, so the whole weight of {perp} N presses into it. No part of the weight acts along the board, and there is no friction."
     vi: "Tấm ván nằm ngang, nên cả trọng lực {perp} N ép vuông góc vào nó. Không có thành phần nào dọc theo tấm ván, và không có ma sát."
   rests:
-    en: "The block rests on this straight slope, since h/d = {hd} is less than μs = {mus}. Static friction holds it with {ff} N up the slope, equal to the part along the slope."
-    vi: "Khối vật đứng yên trên mặt dốc thẳng này, vì h/d = {hd} nhỏ hơn μs = {mus}. Lực ma sát nghỉ giữ nó bằng {ff} N hướng lên dốc, bằng thành phần dọc theo mặt dốc."
+    en: "The block rests on this straight slope, since h/d = {hd} is less than μs = {mus}. Static friction holds it with {par} N up the slope, equal to the part along the slope."
+    vi: "Khối vật đứng yên trên mặt dốc thẳng này, vì h/d = {hd} nhỏ hơn μs = {mus}. Lực ma sát nghỉ giữ nó bằng {par} N hướng lên dốc, bằng thành phần dọc theo mặt dốc."
   edge:
-    en: "The block is on the point of slipping, since h/d = {hd} equals μs on this straight slope. Static friction, {ff} N up the slope, has reached its limit."
-    vi: "Khối vật sắp trượt, vì h/d = {hd} bằng μs trên mặt dốc thẳng này. Lực ma sát nghỉ, {ff} N hướng lên dốc, đã đạt tới ma sát giới hạn."
+    en: "The block is on the point of slipping, since h/d = {hd} equals μs on this straight slope. Static friction, {par} N up the slope, has reached its limit."
+    vi: "Khối vật sắp trượt, vì h/d = {hd} bằng μs trên mặt dốc thẳng này. Lực ma sát nghỉ, {par} N hướng lên dốc, đã đạt tới ma sát giới hạn."
   slips:
     en: "The block slides down this straight slope, since h/d = {hd} is more than μs = {mus}. The part along the slope, {par} N, is more than the limit of static friction, {lim} N."
     vi: "Khối vật trượt xuống mặt dốc thẳng này, vì h/d = {hd} lớn hơn μs = {mus}. Thành phần dọc theo mặt dốc, {par} N, lớn hơn ma sát giới hạn, {lim} N."

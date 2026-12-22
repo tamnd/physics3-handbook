@@ -72,16 +72,16 @@ readout:
 say:
   dry-rolling:
     en: "On a dry level road the rolling wheels grip at the limit of static friction, μs = {mu}. The deceleration stays {a} m/s² until the car stops, so it brakes in {brake} m and stops in {stop} m."
-    vi: "Trên đường khô nằm ngang, bánh lăn bám ở ma sát giới hạn, μs = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng, nên quãng đường phanh là {brake} m và quãng đường dừng là {stop} m."
+    vi: "Trên đường khô nằm ngang, bánh lăn bám ở ma sát giới hạn, μs = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng. Quãng đường phanh là {brake} m, quãng đường dừng là {stop} m."
   dry-locked:
     en: "On a dry level road the locked wheels slide, and kinetic friction gives μk = {mu}. The deceleration stays {a} m/s² until the car stops, so it brakes in {brake} m and stops in {stop} m."
-    vi: "Trên đường khô nằm ngang, bánh bị bó cứng trượt, và ma sát trượt cho μk = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng, nên quãng đường phanh là {brake} m và quãng đường dừng là {stop} m."
+    vi: "Trên đường khô nằm ngang, bánh bị bó cứng trượt, và ma sát trượt cho μk = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng. Quãng đường phanh là {brake} m, quãng đường dừng là {stop} m."
   wet-rolling:
     en: "On a wet level road the rolling wheels grip at the limit of static friction, μs = {mu}. The deceleration stays {a} m/s² until the car stops, so it brakes in {brake} m and stops in {stop} m."
-    vi: "Trên đường ướt nằm ngang, bánh lăn bám ở ma sát giới hạn, μs = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng, nên quãng đường phanh là {brake} m và quãng đường dừng là {stop} m."
+    vi: "Trên đường ướt nằm ngang, bánh lăn bám ở ma sát giới hạn, μs = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng. Quãng đường phanh là {brake} m, quãng đường dừng là {stop} m."
   wet-locked:
     en: "On a wet level road the locked wheels slide, and kinetic friction gives μk = {mu}. The deceleration stays {a} m/s² until the car stops, so it brakes in {brake} m and stops in {stop} m."
-    vi: "Trên đường ướt nằm ngang, bánh bị bó cứng trượt, và ma sát trượt cho μk = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng, nên quãng đường phanh là {brake} m và quãng đường dừng là {stop} m."
+    vi: "Trên đường ướt nằm ngang, bánh bị bó cứng trượt, và ma sát trượt cho μk = {mu}. Độ lớn gia tốc giữ ở {a} m/s² đến khi xe dừng. Quãng đường phanh là {brake} m, quãng đường dừng là {stop} m."
 # The values, from python3 with g = 9.81 m/s^2 and the thinking time 21 / 31.29 s: at 31.29 m/s the thinking
 # distance is 21.0 m, the speed 69.99373657838224 mph, and the braking and stopping distances are
 # mu 1.0: 49.901330275229355, 70.90133027522936; mu 0.7: 71.28761467889908, 92.28761467889908;

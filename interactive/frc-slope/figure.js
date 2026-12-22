@@ -3,10 +3,10 @@
    d = sqrt(L^2 - h^2). The parts of the weight are F_par = F_g h / L down the slope and F_perp = F_g d / L into it
    (eq:frc-parts). At rest the normal force is F_perp and static friction is F_par, up the slope; its limit is
    mu_s F_perp. So the book rests while h / d <= mu_s and slips when h / d > mu_s (eq:frc-slip): the slip comes at the
-   height h = mu_s L / sqrt(1 + mu_s^2). No angles: the direction of the board is the unit vector (d, h) / L.
+   height h = mu_s L / sqrt(1 + mu_s^2). No trigonometry: the direction of the board is the unit vector (d, h) / L.
    Left, the scene of the still figs/S14/s14-10-slope-tilts.py: the slope as a wedge with its sides h and d, the
    block on it, and from its centre the weight and the two parts of the weight, all to one scale (K px for each
-   newton), with dashed lines that complete the rectangle. Right, as the still figs/S14/s14-10-slip.py: F_par and
+   newton), with no dashed helper lines, as in the still. Right, as the still figs/S14/s14-10-slip.py: F_par and
    the limit mu_s F_N against h, with the slip point and the values of the reader. The start values, h = 0.60 m,
    are panel (b) of the still and ex:frc-book-parts (d = 0.80 m, 11.8 N and 15.7 N); mu_s = 0.50 is the value of
    fig:frc-slip. */
@@ -91,7 +91,6 @@ phbFigure("frc-slope", (function () {
       var gx = cx, gy = cy + K * FG;
       var px = cx - K * m.par * ux, py = cy - K * m.par * uy;      // down the slope
       var qx = cx - K * m.perp * nx, qy = cy - K * m.perp * ny;    // into the slope
-      out.push(ln("ref", px, py, gx, gy), ln("ref", qx, qy, gx, gy));
       out.push(arrow("vel", cx, cy, px, py, THIN), arrow("vel", cx, cy, qx, qy, THIN));
       out.push(arrow("vel", cx, cy, gx, gy, WIDE));
       if (m.par * K > 6) out.push(tx("lab", px - 6, py + 4, Fs("∥"), "end"));

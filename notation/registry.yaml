@@ -294,6 +294,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 3
       - scope: S14/03-acceleration-on-a-line
         meaning: stopping distance of a car, thinking distance plus braking distance
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the base of a slope, along the level floor
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -646,6 +649,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the length of a flight path; the length of Einstein's box
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the length of a slope, along it
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1160,6 +1166,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 3
       - scope: S14
         meaning: acceleration on a line, with a sign
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the size of the deceleration of a braking car
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1248,6 +1257,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: height of a fall from rest, or maximum height of a throw above the point of release
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the height of a slope, straight up
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1764,6 +1776,35 @@ symbols:
   - latex: '\Delta h'
     macro: '\Delta h'
     meaning: the height of a ride, from the fall of the air pressure
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 10
+  - latex: 'F_f'
+    macro: 'F_f'
+    meaning: the friction of a surface, the force along it
+    volume: S14
+  - latex: 'F_{f,s}'
+    macro: 'F_{f,s}'
+    meaning: static friction, while the surfaces do not slide
+    volume: S14
+  - latex: 'F_{f,k}'
+    macro: 'F_{f,k}'
+    meaning: kinetic friction, while the surfaces slide
+    volume: S14
+  - latex: '\mu_s'
+    macro: '\mu_s'
+    meaning: the coefficient of static friction of two surfaces, with no unit
+    volume: S14
+  - latex: '\mu_k'
+    macro: '\mu_k'
+    meaning: the coefficient of kinetic friction of two surfaces, with no unit
+    volume: S14
+  - latex: 'F_\parallel'
+    macro: 'F_\parallel'
+    meaning: the part of the weight along the slope, down the slope
+    volume: S14
+  - latex: 'F_\perp'
+    macro: 'F_\perp'
+    meaning: the part of the weight across the slope, into it
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
