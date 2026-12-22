@@ -184,7 +184,7 @@ and the fraction is $(2/\pi) \times 1.417975 = 0.902711$, within $1.1 \times 10^
 $$ |1 + e^{-i\omega t_0}|^2 = (1 + \cos\omega t_0)^2 + \sin^2\omega t_0 = 2 + 2\cos\omega t_0 = 4\cos^2\frac{\omega t_0}{2} . $$
 The energy spectrum of the pair is that of one pulse times fringes, which go from $0$ to $4$.
 
-(b) The fringes have neighbouring peaks where $\omega t_0/2$ grows by $\pi$, so where $\nu = \omega/2\pi$ grows by $1/t_0$. The figure shows peaks at $-2$, $-1$, $0$, $1$ and \qty{2}{THz}, \qty{1.0}{THz} apart, so $t_0 = 1/\qty{1.0}{THz} = \qty{1.0}{ps}$. Where the peaks fall depends on the phase $\omega_0 t_0$ of the carrier; their spacing does not.
+(b) The fringes have neighbouring peaks where $\omega t_0/2$ grows by $\pi$, so where $\nu = \omega/2\pi$ grows by $1/t_0$. The fringes touch the dashed envelope at $-2$, $-1$, $0$, $1$ and \qty{2}{THz}, and fall to zero halfway between, so their spacing is \qty{1.0}{THz} and $t_0 = 1/\qty{1.0}{THz} = \qty{1.0}{ps}$. Where the peaks fall depends on the phase $\omega_0 t_0$ of the carrier; their spacing does not.
 
 (c) The dashed envelope falls to half its peak at about $\pm\qty{1.33}{THz}$, so its full width is $\Delta\nu_{1/2} = \qty{2.65}{THz}$. By @eq:ftr-fwhm-product, $\Delta t_{1/2} = 0.441/\qty{2.65e12}{Hz} = \qty{0.166}{ps}$. The delay is six times the length of a pulse, so the two pulses do not overlap.
 :::

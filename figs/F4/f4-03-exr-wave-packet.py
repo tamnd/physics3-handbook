@@ -31,18 +31,19 @@ ALT = ("(a) A wave of fast oscillations against x over s from minus 5 to 5, tall
 @figure("f4-03-exr-wave-packet", size=(FULL, 1.8), panels=2, ratios=(1.3, 1.0), share=False, alt=ALT)
 def exr_wave_packet(a, b):
     f = ph.Frame(a, (-5, 5), (-1.1, 1.1), box=(0, 0, 3.0, 1.5))
-    f.axes("x/s", "", xticks=[-4, -2, 0, 2, 4], yticks=[-1, 0, 1], grid=False, xat=0.0)
+    f.axes("x/s", "", xticks=[-4, -2, 0, 2, 4], yticks=[-1, 0, 1], grid=False, xat=-1.1)
+    a.path([f(-5, 0.0), f(5, 0.0)], color="muted", width=style.GRID)
     x = np.linspace(-5, 5, 2001)
     env = np.exp(-x * x / 4)
     for s in (1, -1):
         f.curve((x, s * env), color="ink", width=style.CTRL, dash="dashed")
     f.curve((x, env * np.cos(K0 * x)), color="ink", width=style.CURVE)
-    a.caption = "\\operatorname{Re}\\psi"
+    a.caption = "$\\operatorname{Re}\\psi$"
 
     g = ph.Frame(b, (-2, 2), (0, 1.1), box=(0, 0, 2.3, 1.5))
-    g.axes("(k - k_0)s", "", xticks=[-2, -1, -0.5, 0, 0.5, 1, 2], yticks=[0, 0.5, 1], grid=False)
+    g.axes("(k - k_0)s", "", xticks=[-2, -1, 0, 1, 2], yticks=[0, 0.5, 1], grid=False)
     u = np.linspace(-2, 2, 801)
     g.curve((u, np.exp(-2 * u * u)), color="accent", width=style.CURVE)
     for s in (-0.5, 0.5):
         g.point(s, math.exp(-0.5), r=1.8)
-    b.caption = "|\\tilde{\\psi}|^2"
+    b.caption = "$|\\tilde{\\psi}|^2$"

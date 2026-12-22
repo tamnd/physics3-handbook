@@ -2,9 +2,10 @@
 
 On logarithmic axes, against x = nu tau from 0.1 to 20 and from 1e-6 to 1: the rectangle of length tau,
 |sinc(pi x)| (ink), which falls as 1/x; the triangle of base 2 tau, sinc^2(pi x) (accent), which falls as 1/x^2; and
-the Gaussian with sigma = tau/2, e^(-(pi x)^2/2) (dashed), which drops below 1e-6 at x = 1.6733 (asserted), before
-1.7. Values below 1e-6 are drawn at 1e-6, so the dips at the zeros of the sinc reach the bottom of the plot. The
-peaks of the side lobes follow 1/(pi x) and 1/(pi x)^2 to within 2 % beyond x = 5 (asserted).
+the Gaussian with sigma = tau/2, e^(-(pi x)^2/2) (dashed), which drops below 1e-6 at x = 1.6732 (asserted), before
+1.7, and is drawn up to that point. Values below 1e-6 are drawn at 1e-6, so the dips at the zeros of the sinc reach
+the bottom of the plot. The peaks of the side lobes follow 1/(pi x) and 1/(pi x)^2 to within 2 % beyond x = 5
+(asserted).
 """
 
 import math
@@ -18,7 +19,7 @@ from phb.figlib import physics as ph
 
 FLOOR = 1e-6
 XG = bracket(lambda x: math.exp(-(math.pi * x) ** 2 / 2) - FLOOR, 1.0, 3.0)
-assert round(XG, 4) == 1.6733 and XG < 1.7
+assert round(XG, 4) == 1.6732 and XG < 1.7
 LX = np.unique(np.concatenate([np.linspace(-1, math.log10(20), 2200), np.log10(np.arange(1, 21))]))
 X = 10 ** LX
 for k in range(5, 20):
@@ -45,4 +46,5 @@ def tails(c):
            grid=False, xat=-6)
     f.curve((LX, lg(sinc(math.pi * X))), color="ink", width=style.CTRL)
     f.curve((LX, lg(sinc(math.pi * X) ** 2)), color="accent", width=style.CTRL)
-    f.curve((LX, lg(np.exp(-(math.pi * X) ** 2 / 2))), color="ink", width=style.CURVE, dash="dashed")
+    g = X <= XG
+    f.curve((LX[g], lg(np.exp(-(math.pi * X[g]) ** 2 / 2))), color="ink", width=style.CURVE, dash="dashed")

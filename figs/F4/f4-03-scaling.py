@@ -32,7 +32,7 @@ def scaling(a, b):
     t = np.linspace(-3, 3, 601)
     f.curve((t, gauss(t)), color="ink", width=style.CURVE)
     f.curve((t, gauss(2 * t)), color="accent", width=style.CURVE)
-    a.caption = "f(t)\\ \\text{and}\\ f(2t)"
+    a.caption = "$f(t)$ and $f(2t)$"
 
     g = ph.Frame(b, (-5, 5), (0, 1.1), box=(0, 0, 2.6, 1.6))
     g.axes("\\sigma\\omega", "", xticks=[-4, -2, 0, 1, 2, 4], yticks=[0, 0.5, 1], grid=False)

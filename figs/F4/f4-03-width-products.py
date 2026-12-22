@@ -56,7 +56,7 @@ ALT = ("(a) Four pulses of height 1 centred at 0: a dark bell, a coloured smooth
        "one for each shape, of the lengths 0.500, 0.513, 0.548 and 0.707, with a dashed vertical line at one half.")
 
 
-@figure("f4-03-width-products", size=(FULL, 2.0), panels=3, ratios=(1.0, 1.0, 1.1), share=False, alt=ALT)
+@figure("f4-03-width-products", size=(FULL, 2.0), panels=3, ratios=(1.0, 1.0, 0.9), share=False, alt=ALT)
 def width_products(a, b, c):
     f = ph.Frame(a, (-5, 5), (0, 1.1), box=(0, 0, 2.0, 1.6))
     f.axes("t", "", xticks=[-4, -2, 0, 2, 4], yticks=[0, 0.5, 1], grid=False)
@@ -71,15 +71,15 @@ def width_products(a, b, c):
         g.curve((W, spectrum(p)), color=col, width=style.CURVE, dash=dash)
     b.caption = "the energy spectra"
 
-    h = ph.Frame(c, (0, 0.8), (0, 4), box=(0.9, 0, 2.3, 1.6))
-    h.axes("\\Delta t\\,\\Delta\\omega", "", xticks=[0, 0.5], yticks=[], grid=False)
+    h = ph.Frame(c, (0, 0.75), (0, 4), box=(0, 0, 1.3, 1.6))
+    h.axes("", "", xticks=[0, 0.5], yticks=[], grid=False)
+    c.path([h(0.5, 0), h(0.5, 4)], color="ink", width=style.CTRL, dash="dashed")
     for i, (p, (col, dash), name) in enumerate(zip(PROD, STY, NAMES)):
-        y0, y1 = 3.15 - i, 3.65 - i
+        y0, y1 = 3.1 - i, 3.45 - i
         c.path([h(0, y0), h(p, y0), h(p, y1), h(0, y1)], color=col, width=style.CURVE, dash=dash, closed=True)
         c.label(h(p, (y0 + y1) / 2), "%.3f" % p, pos="right", gap=2)
         if name == "cos^2":
-            c.label(h(0, (y0 + y1) / 2), "\\cos^2", pos="left", gap=4)
+            c.label(h(0, y1), "\cos^2", pos="above right", gap=1)
         else:
-            c.text(h(0, (y0 + y1) / 2) - (0.08, 0), name, pos="left")
-    c.path([h(0.5, 0), h(0.5, 4)], color="ink", width=style.CTRL, dash="dashed")
-    c.caption = "the products"
+            c.text(h(0, y1), name, pos="above right", gap=1)
+    c.caption = "the products $\\Delta t\\,\\Delta\\omega$"

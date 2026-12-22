@@ -37,10 +37,11 @@ def shift(a, b):
     t = np.linspace(-3, 7, 1001)
     f.curve((t, gauss(t)), color="ink", width=style.CTRL, dash="dashed")
     f.curve((t, gauss(t - T0)), color="ink", width=style.CURVE)
-    a.caption = "the pulse, delayed by 3\\sigma"
+    a.caption = "the pulse, delayed by $3\\sigma$"
 
     g = ph.Frame(b, (-3, 3), (-1.1, 1.1), box=(0, 0, 2.6, 1.6))
-    g.axes("\\sigma\\omega", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[-1, 0, 1], grid=False, xat=0.0)
+    g.axes("\\sigma\\omega", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[-1, 0, 1], grid=False, xat=-1.1)
+    b.path([g(-3, 0.0), g(3, 0.0)], color="muted", width=style.GRID)
     x = np.linspace(-3, 3, 1201)
     for s in (1, -1):
         g.curve((x, s * gauss(x)), color="ink", width=style.CTRL, dash="dashed")

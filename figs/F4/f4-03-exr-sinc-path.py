@@ -42,5 +42,5 @@ def exr_sinc_path(c):
     c.label((R, 0.0), "R", pos="below", gap=2)
     c.label((-r, 0.0), "-r", pos="below left", gap=1)
     c.label((r, 0.0), "r", pos="below right", gap=1)
-    c.label((0.0, r), "C_r", pos="above", gap=2)
+    c.label((r * math.cos(0.8), r * math.sin(0.8)), "C_r", pos="above right", gap=2)
     c.label((R * math.cos(1.0), R * math.sin(1.0)), "C_R", pos="above right", gap=2)

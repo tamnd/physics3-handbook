@@ -28,7 +28,8 @@ def exr_triangle(a, b):
     a.caption = "the triangle"
 
     g = ph.Frame(b, (-1.5, 1.5), (-1.2, 1.2), box=(0, 0, 2.6, 1.4))
-    g.axes("t/a", "af'", xticks=[-1, 0, 1], yticks=[-1, 0, 1], grid=False, xat=0.0)
+    g.axes("t/a", "af'", xticks=[-1, 0, 1], yticks=[-1, 0, 1], grid=False, xat=-1.2)
+    b.path([g(-1.5, 0.0), g(1.5, 0.0)], color="muted", width=style.GRID)
     g.curve((np.array([-1.5, -1, -1, 0, 0, 1, 1, 1.5]), np.array([0, 0, 1, 1, -1, -1, 0, 0.0])), color="accent",
             width=style.CURVE)
     b.caption = "its derivative"

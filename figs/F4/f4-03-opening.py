@@ -46,7 +46,7 @@ def opening(a, b):
     a.brace((3.9, -0.75), (1.5, -0.75), "L = 2.5\\,\\mathrm{m}")
     a.caption = "the set-up"
 
-    f = ph.Frame(b, (-70, 70), (0, 1.05), box=(0, 0, 3.0, 1.75))
+    f = ph.Frame(b, (-70, 70), (0, 1.05), box=(0, 0, 2.95, 1.75))
     f.axes("y", "I/I_0", "mm", "", xticks=[-60, -40, -20, 0, 20, 40, 60], yticks=[0, 0.5, 1], grid=False)
     f.curve((Y, I), color="accent", width=style.CURVE)
     for z in ZEROS:

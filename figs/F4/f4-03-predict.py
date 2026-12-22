@@ -22,8 +22,8 @@ ALT = ("Two graphs of a signal against the time from minus 12 to 12 milliseconds
 
 
 def burst(c, tau, cap):
-    f = ph.Frame(c, (-12, 12), (-1.2, 1.2), box=(0, 0, 2.2, 1.4))
-    f.axes("t", "", "ms", "", xticks=[-10, 0, 10], yticks=[-1, 0, 1], grid=False, xat=0.0)
+    f = ph.Frame(c, (-12, 12), (-1.3, 1.3), box=(0, 0, 2.2, 1.4))
+    f.axes("t", "", "ms", "", xticks=[-10, 0, 10], yticks=[-1, 0, 1], grid=False, xat=-1.3)
     t = np.linspace(-tau / 2, tau / 2, int(200 * tau) + 1)
     xs = np.concatenate([[-12.0, -tau / 2], t, [tau / 2, 12.0]])
     ys = np.concatenate([[0.0, 0.0], np.cos(2 * math.pi * NU0 * t), [0.0, 0.0]])
@@ -33,5 +33,5 @@ def burst(c, tau, cap):
 
 @figure("f4-03-predict", size=(WIDE, 1.5), panels=2, share=False, alt=ALT)
 def predict(a, b):
-    burst(a, TAUS[0], "\\tau = 2.0\\,\\mathrm{ms}")
-    burst(b, TAUS[1], "\\tau = 20\\,\\mathrm{ms}")
+    burst(a, TAUS[0], "$\\tau = 2.0\\,\\mathrm{ms}$")
+    burst(b, TAUS[1], "$\\tau = 20\\,\\mathrm{ms}$")

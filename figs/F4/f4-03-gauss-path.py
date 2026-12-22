@@ -46,7 +46,7 @@ def gauss_path(a, b):
         a.path([(s * R, 0.0), (s * R, 1.0)], color="ink", width=style.CTRL, dash="dashed")
     a.label((-R, 0.0), "-R", pos="below", gap=2)
     a.label((R, 0.0), "R", pos="below", gap=2)
-    a.label((0.0, 1.0), "\\operatorname{Im}z = 1", pos="above", gap=3)
+    a.label((1.6, 1.0), "\\operatorname{Im}z = 1", pos="above", gap=3)
     a.caption = "the shifted path"
 
     f = ph.Frame(b, (-3, 3), (0, 1.1), box=(0, 0, 2.4, 1.6))

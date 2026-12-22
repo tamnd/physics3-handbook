@@ -50,7 +50,8 @@ def column(c, T):
     f.curve((np.array(xs), np.array(ys)), color="ink", width=style.CURVE)
 
     g = ph.Frame(c, (-3, 3), (-0.3, 1.1), box=(0, 0, 2.0, 1.15))
-    g.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], grid=False, xat=0.0)
+    g.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], grid=False, xat=-0.3)
+    c.path([g(-3, 0.0), g(3, 0.0)], color="muted", width=style.GRID)
     u = np.linspace(-3, 3, 1201)
     g.curve((u, sinc(math.pi * u)), color="ink", width=style.CTRL, dash="dashed")
     x, h = lines(T)
@@ -58,7 +59,7 @@ def column(c, T):
         if abs(hi) > 1e-9:
             c.path([g(xi, 0.0), g(xi, hi)], color="accent", width=style.CTRL)
             g.point(xi, hi, r=1.3, color="accent")
-    c.caption = "T = %d\\tau" % T
+    c.caption = "$T = %d\\tau$" % T
 
 
 @figure("f4-03-series-transform", size=(FULL, 2.4), panels=3, share=False, alt=ALT)

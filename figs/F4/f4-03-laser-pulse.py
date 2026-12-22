@@ -41,7 +41,8 @@ ALT = ("(a) A coloured wave of about fifteen fast oscillations against the time 
 @figure("f4-03-laser-pulse", size=(FULL, 1.9), panels=2, ratios=(1.2, 1.0), share=False, alt=ALT)
 def laser_pulse(a, b):
     f = ph.Frame(a, (-20, 20), (-1.1, 1.1), box=(0, 0, 2.9, 1.6))
-    f.axes("t", "", "fs", "", xticks=[-20, -10, 0, 10, 20], yticks=[-1, 0, 1], grid=False, xat=0.0)
+    f.axes("t", "", "fs", "", xticks=[-20, -10, 0, 10, 20], yticks=[-1, 0, 1], grid=False, xat=-1.1)
+    a.path([f(-20, 0.0), f(20, 0.0)], color="muted", width=style.GRID)
     t = np.linspace(-20, 20, 2001)
     env = np.exp(-(t * 1e-15) ** 2 / (2 * SIG * SIG))
     for s in (1, -1):

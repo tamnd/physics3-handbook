@@ -42,16 +42,17 @@ def convolution(a, b, c):
     f.curve((np.clip(xs, -1.2, 1.5), ys), color="ink", width=style.CURVE)
     xs, ys = box(S - 0.5, S + 0.5)
     f.curve((np.clip(xs, -1.2, 1.5), ys), color="accent", width=style.CURVE)
-    a.caption = "a shift of 0.4\\tau"
+    a.caption = "a shift of $0.4\\tau$"
 
     g = ph.Frame(b, (-1.5, 1.5), (0, 1.15), box=(0, 0, 1.9, 1.5))
-    g.axes("t/\\tau", "", xticks=[-1, 0, 0.4, 1], yticks=[0, 0.6, 1], grid=False)
+    g.axes("t/\\tau", "", xticks=[-1, 0.4, 1], yticks=[0, 0.6, 1], grid=False)
     g.curve((np.array([-1.5, -1, 0, 1, 1.5]), np.array([0, 0, 1, 0, 0.0])), color="ink", width=style.CURVE)
     g.point(S, 1 - S, r=1.8)
     b.caption = "the overlap"
 
     h = ph.Frame(c, (-3, 3), (-0.3, 1.1), box=(0, 0, 1.9, 1.5))
-    h.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], grid=False, xat=0.0)
+    h.axes("\\omega\\tau/2\\pi", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 1], grid=False, xat=-0.3)
+    c.path([h(-3, 0.0), h(3, 0.0)], color="muted", width=style.GRID)
     u = np.linspace(-3, 3, 1201)
     h.curve((u, sinc(math.pi * u)), color="ink", width=style.CURVE)
     h.curve((u, sinc(math.pi * u) ** 2), color="accent", width=style.CURVE)

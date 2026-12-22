@@ -37,7 +37,8 @@ def rect_sinc(a, b):
 
     g = ph.Frame(b, (-4, 4), (-0.3, 1.1), box=(0, 0, 3.0, 1.6))
     g.axes("\\nu", "\\tilde{f}", "kHz", "ms\\,V", xticks=[-4, -2, 0, 2, 4], yticks=[0, 0.5, 1], grid=False,
-           xat=0.0)
+           xat=-0.3)
+    b.path([g(-4, 0.0), g(4, 0.0)], color="muted", width=style.GRID)
     u = np.linspace(-4, 4, 1601)
     g.curve((u, sinc(math.pi * u)), color="accent", width=style.CURVE)
     for k in (-3, -2, -1, 1, 2, 3):
