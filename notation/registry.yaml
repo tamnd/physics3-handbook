@@ -688,6 +688,9 @@ symbols:
       # F3 chapter 6, Divergence and curl
       - scope: F3/06-divergence-curl
         meaning: the rate of turning of a paddle wheel
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the imaginary part of $s$ or of a pole, an angular frequency'
   # E1 Electricity and Magnetism, chapter 13
   - latex: 'c'
     meaning: the speed of light in vacuum
@@ -911,6 +914,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the width of a Gaussian pulse'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the real part of $s$ or of a pole'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1053,6 +1059,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the decay time of the amplitude of a mode'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the time constant $RC$ of an RC circuit'
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1166,6 +1175,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the distance between the centres of two slits'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the complex variable of the Laplace transform'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2873,6 +2885,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the resistance'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -2919,6 +2934,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the decay rate $R/2L$ of an RLC circuit'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -4248,4 +4266,34 @@ symbols:
   - latex: '\langle T, \varphi\rangle'
     macro: '\langle T, \varphi\rangle'
     meaning: 'the number that the distribution $T$ gives the test function $\varphi$'
+    volume: F4
+  # F4 chapter 5, The Laplace transform
+  - latex: 'F(s)'
+    macro: 'F(s)'
+    meaning: 'the Laplace transform of $f(t)$'
+    volume: F4
+  - latex: '\mathcal{L}'
+    macro: '\mathcal{L}'
+    meaning: 'the Laplace transform'
+    volume: F4
+  - latex: 'V(s)'
+    macro: 'V(s)'
+    meaning: 'the transform of a voltage $v(t)$'
+    volume: F4
+  - latex: 'v_C'
+    macro: 'v_C'
+    meaning: 'the voltage on the capacitor'
+    volume: F4
+  - latex: 'H(s)'
+    macro: 'H(s)'
+    meaning: 'the transfer function'
+    concept: transfer-function
+    volume: F4
+  - latex: 'X(s)'
+    macro: 'X(s)'
+    meaning: 'the transform of the input $x(t)$'
+    volume: F4
+  - latex: 'Y(s)'
+    macro: 'Y(s)'
+    meaning: 'the transform of the output $y(t)$'
     volume: F4

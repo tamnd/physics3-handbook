@@ -1025,23 +1025,26 @@
 - id: transfer-function
   term:
     en: transfer function
+    vi: hàm truyền
   forms:
     en: [transfer functions]
-  home: F4/05-laplace
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [impulse-response]
 - id: pole-of-a-response
   term:
     en: pole of a response
+    vi: cực của đáp ứng
   forms:
-    en: [poles of a response]
-  home: F4/05-laplace
+    en: [poles of a response, pole of the response, poles of the response]
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
 - id: step-response
   term:
     en: step response
+    vi: đáp ứng bậc thang
   forms:
     en: [step responses]
-  home: F4/05-laplace
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
 - id: square-root-spreading
   term:

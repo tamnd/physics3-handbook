@@ -1,0 +1,10 @@
+key: oppenheim1997
+type: book
+authors: [Alan V. Oppenheim, Alan S. Willsky, S. Hamid Nawab]
+title: Signals and Systems
+edition: 2
+publisher: Prentice Hall
+address: Upper Saddle River, NJ
+year: 1997
+open: false
+note: The standard text of signals and systems for engineers. Chapter 9 gives the Laplace transform, the region of convergence, the transfer function and its poles and zeros, and stability. F4 Chapter 5 points to it as further reading.
