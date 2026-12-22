@@ -43,7 +43,7 @@ Hãy viết dự đoán trước, trước mọi lần chạy. Ở những lớp
 
 ## Kết quả
 
-Các số chỉ trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy một bài thực hành loại này cho kết quả ra sao. Với mỗi lần chạy, máy lấy một lực kéo bịa ra, biến đổi trơn tru, như nhau ở hai móc, đúng như định luật 3. Máy cộng vào mỗi số chỉ độ phân tán khoảng \qty{0.3}{N}, do kim rung và khung hình bị nhòe. Rồi máy làm tròn số chỉ tới \qty{0.5}{N} gần nhất. Như vậy các số chỉ cho thấy kết quả của bài thực hành nếu định luật đúng, kèm các sai số của số chỉ thật. Số chỉ của chính bạn sẽ khác.
+Các số chỉ trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy một bài thực hành loại này cho kết quả ra sao. Với mỗi lần chạy, máy lấy một lực kéo giả định, biến đổi trơn tru, như nhau ở hai móc, đúng như định luật 3. Máy cộng vào mỗi số chỉ độ phân tán khoảng \qty{0.3}{N}, do kim rung và khung hình bị nhòe. Rồi máy làm tròn số chỉ tới \qty{0.5}{N} gần nhất. Như vậy các số chỉ cho thấy kết quả của bài thực hành nếu định luật đúng, kèm các sai số của số chỉ thật. Số chỉ của chính bạn sẽ khác.
 
 Mỗi lần chạy cho 25 số chỉ của mỗi lực kế, từ 0 tới \qty{12}{s}. Bảng dưới đây cho kết quả của ba lần chạy.
 
