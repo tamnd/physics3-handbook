@@ -1,0 +1,16 @@
+{
+ "source": "IWF senior world records, categories of 2018 to 2025, via English Wikipedia revision 1298068088",
+ "valid": "categories in use from 2018-11-01 to 2025-05-31",
+ "columns": {
+  "sex": "M for men, W for women",
+  "category": "the body-weight category, in kg; + marks the open category above the last limit",
+  "limit_kg": "the upper limit of body mass of the category, in kg; empty for the open category",
+  "total_kg": "the world record of the total, the best snatch plus the best clean and jerk, in kg",
+  "kind": "record for a lift made, standard for the level set by the IWF in 2018 and not reached",
+  "athlete": "the lifter who holds the record",
+  "nation": "IOC code of the nation of the lifter",
+  "date": "date of the competition",
+  "place": "city of the competition"
+ },
+ "rows": 20
+}

@@ -1,0 +1,30 @@
+source: content/F4-mathematical-methods-for-physics-ii/volume.yaml
+source_hash: "6d2e05d6"
+translator: agent
+reviewed_by: ""
+code: F4
+title: Phương pháp toán cho vật lí II
+description: >-
+  Cuốn sách phương pháp thứ hai đưa các công cụ của F3 đến các bài toán của những năm giữa của vật lí. Các hàm phức cho dòng chảy quanh một góc tường và trường ở mép một tấm phẳng, và các tích phân quanh một cực cho biết vì sao một tấm kính làm lệch ánh sáng thì cũng phải hấp thụ nó. Các phép biến đổi Fourier, delta và Laplace biến một sợi tóc trong chùm laze, tiếng ngân của một cái cốc bị gõ và việc đóng khóa một mạch RLC thành đại số. Các phương trình của nhiệt, sóng và thế được giải bằng phương pháp tách biến, với đa thức Legendre, hàm điều hòa cầu và hàm Bessel, và bằng hàm Green. Tenxơ Descartes mô tả quán tính của một chiếc điện thoại và ứng suất trong một khối vật liệu, và phép tính biến phân tìm đường ray nhanh nhất cho một viên bi. Mỗi phương pháp bắt đầu từ một bài toán vật lí, đi kèm một hình vẽ, và kết thúc bằng một con số mà bạn kiểm tra được; các chứng minh ở lại trong Math 3.0. Cuối sách, bạn theo dõi nhiệt truyền dọc một thanh kim loại bằng bốn cảm biến, nghe các âm bồi của một cái trống ở các không điểm của hàm Bessel, và dựng lại từ trường của Trái Đất từ các hệ số đã công bố.
+slug: mathematical-methods-for-physics-ii
+level: undergraduate
+year: 2
+budget: 505
+prerequisites: [F3]
+math3: [N2, N5]
+units: SI
+status: draft
+chapters:
+  - 01-analytic
+  - 02-contour
+  - 03-fourier-transform
+  - 04-delta
+  - 05-laplace
+  - 06-pde
+  - 07-separation
+  - 08-sturm-liouville
+  - 09-legendre
+  - 10-bessel
+  - 11-green
+  - 12-tensors
+  - 13-variations

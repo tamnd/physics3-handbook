@@ -446,6 +446,34 @@ downward part of the magnetic field of the Earth: phần hướng xuống của 
 dip angle of the magnetic field of the Earth: góc từ khuynh của từ trường Trái Đất
 sensitivity of a Hall sensor: độ nhạy của một cảm biến Hall
 
+# E3 Optics, chapter 1, What light is
+
+'angle of the Sun''s disc': góc nhìn đĩa Mặt Trời
+height of an object: chiều cao của vật
+height of an image: chiều cao của ảnh
+distance of an object from a pinhole: khoảng cách từ vật tới lỗ kim
+distance of a screen from a pinhole: khoảng cách từ màn tới lỗ kim
+width of a hole or a slit: độ rộng của lỗ hoặc khe
+blur of a pinhole image: độ nhòe của ảnh qua lỗ kim
+number of teeth of a wheel: số răng của bánh xe
+rate of a toothed wheel: tốc độ quay của bánh răng
+distance to the far mirror: khoảng cách tới gương ở xa
+angular speed of a turning mirror: tốc độ góc của gương quay
+frequency of light: tần số của ánh sáng
+irradiance: độ rọi năng lượng
+amplitude of the electric field of a light wave: biên độ điện trường của sóng ánh sáng
+refractive index: chiết suất
+speed of light in a material: tốc độ ánh sáng trong một chất
+optical path length: quang lộ
+luminous efficacy: hiệu suất phát sáng
+luminous efficacy of green light of 540 THz: hiệu suất phát sáng của ánh sáng xanh lục 540 THz
+luminous efficiency function: hàm hiệu suất sáng
+luminous flux: quang thông
+background illuminance: độ rọi nền
+luminous intensity: cường độ sáng
+distance of the effective source point behind the glass of a lamp: khoảng cách từ điểm nguồn hiệu dụng tới kính của đèn
+inverse square root of an illuminance: nghịch đảo căn bậc hai của độ rọi
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời
@@ -661,6 +689,16 @@ position of a line on a photo, in pixels: vị trí của một vạch trên ả
 centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
 coefficient of a calibration: hệ số của phép hiệu chuẩn
 standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp
+
+# T1 Thermal Physics (the other names of T1 are the names above)
+
+thermodynamic temperature: nhiệt độ nhiệt động lực học
+Celsius temperature: nhiệt độ Celsius
+pressure: áp suất
+thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
+resistance of a sensor: điện trở của một cảm biến
+first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
+second coefficient of the curve of a platinum sensor: hệ số thứ hai của đường cong của cảm biến platin
 # A1 chapter 6, section 06 (part D)
 pixels from the hill to the tower in the photo from A: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ A
 pixels from the hill to the tower in the photo from B: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ B
@@ -698,3 +736,62 @@ distance to a star: khoảng cách tới một ngôi sao
 baseline of a parallax: đường đáy của thị sai
 constant of aberration: hằng số quang sai
 ecliptic latitude: vĩ độ hoàng đạo
+coefficient of restitution of a bounce: hệ số phục hồi của một lần nảy
+standard uncertainty of the coefficient of restitution: độ bất định chuẩn của hệ số phục hồi
+standard uncertainty of the drop height: độ bất định chuẩn của độ cao thả
+standard uncertainty of the bounce height: độ bất định chuẩn của độ cao nảy
+drop height of a ball: độ cao thả của quả bóng
+bounce height of a ball: độ cao nảy của quả bóng
+terminal speed of a ball: tốc độ giới hạn của quả bóng
+speed of a ball at the end of a bounce: tốc độ của quả bóng ở cuối lần nảy
+squash of a ball: độ nén của quả bóng
+largest squash of a ball: độ nén lớn nhất của quả bóng
+stiffness of the spring of a model ball: độ cứng của lò xo trong mô hình quả bóng
+constant of the damper of a model ball: hằng số của bộ giảm chấn trong mô hình quả bóng
+damping rate of a model ball: tốc độ tắt dần của mô hình quả bóng
+constant of the Hertz law: hằng số của định luật Hertz
+heat made in a ball: nhiệt sinh ra trong quả bóng
+temperature of a ball: nhiệt độ của quả bóng
+specific heat capacity of a ball: nhiệt dung riêng của quả bóng
+rim speed of a spinning ball: tốc độ mép của quả bóng đang quay
+slip speed of the bottom of a ball: tốc độ trượt của đáy quả bóng
+coefficient of friction of a bounce: hệ số ma sát của một lần nảy
+ratio of the moment of inertia of a ball to mR^2: tỉ số giữa mômen quán tính của quả bóng và mR^2
+impulse on a bat: xung lượng lên cây gậy
+friction impulse of the floor: xung lượng ma sát của sàn
+normal impulse of the floor: xung lượng pháp tuyến của sàn
+impulse at the hand: xung lượng tại bàn tay
+length of a bat: chiều dài của cây gậy
+distance of the hit from the hand: khoảng cách từ điểm đánh tới bàn tay
+distance of the centre of mass of a bat from the hand: khoảng cách từ khối tâm của cây gậy tới bàn tay
+distance of the hit from the centre of mass of a bat: khoảng cách từ điểm đánh tới khối tâm của cây gậy
+distance of the centre of percussion from the hand: khoảng cách từ tâm va chạm tới bàn tay
+moment of inertia of a bat about the hand: mômen quán tính của cây gậy quanh bàn tay
+effective mass of a bat at the hit: khối lượng hiệu dụng của cây gậy tại điểm đánh
+mass ratio of two stacked balls: tỉ số khối lượng của hai quả bóng chồng lên nhau
+rise of the top ball of a stack: độ cao nảy lên của quả bóng trên cùng của chồng bóng
+speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
+time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
+coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên
+energy factor of nutrient i, the food energy of each gram: hệ số năng lượng của chất dinh dưỡng i, năng lượng thực phẩm của mỗi gam
+age of a person: tuổi của một người
+constant for the sex in the formula of the basal rate: hằng số theo giới tính trong công thức của mức chuyển hoá cơ bản
+MET value of an activity: giá trị MET của một hoạt động
+muscle efficiency: hiệu suất của cơ
+Froude number of a walk: số Froude của một bước đi
+temperature, a mean of the skin and the walls: nhiệt độ, trung bình của da và tường
+temperature of the skin: nhiệt độ của da
+temperature of the air: nhiệt độ của không khí
+temperature of the walls: nhiệt độ của tường
+wind chill: chỉ số gió lạnh
+convective heat transfer coefficient: hệ số truyền nhiệt đối lưu
+radiative heat transfer coefficient: hệ số truyền nhiệt bức xạ
+emissivity of the skin: độ phát xạ của da
+latent heat of evaporation of water: nhiệt hoá hơi riêng của nước
+thermal resistance of the clothes: nhiệt trở của quần áo
+air temperature in degrees Celsius, as a pure number: nhiệt độ không khí theo độ C, dưới dạng một số thuần
+wind speed at 10 m in kilometres per hour, as a pure number: tốc độ gió ở độ cao 10 m theo kilômét trên giờ, dưới dạng một số thuần
+pressure of the blood: áp suất của máu
+volume flow rate, the cardiac output: lưu lượng thể tích, cung lượng tim
+respiratory quotient: thương số hô hấp
+energy set free by each litre of oxygen: năng lượng giải phóng bởi mỗi lít oxi

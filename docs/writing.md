@@ -16,6 +16,28 @@ This file is the standard for the text of Physics 3.0. Each writer, human or age
 - **No dashes.** No em dash (U+2014) and no en dash (U+2013). Ranges use "to": "pages 3 to 7", "20 to 25 °C". A pause uses a comma, a colon, a full stop or brackets.
 - **No line break inside a paragraph.** One paragraph is one line in the source.
 
+### 1.1 Write like a good teacher
+
+A chapter can follow every rule above and still be hard to learn from. Short sentences alone make a list of facts, not an explanation. A good teacher talks to one person, knows what that person wonders next, and answers it. These rules come from a reading of finished chapters. A program cannot check them, so each writer reads the chapter once for them alone, after the physics is right.
+
+- **Open each section with a reason, not with a definition.** Start from a thing the reader can see, a question that the last section left, or a wrong guess that many people make. The definition comes when the reader needs it.
+- **Say why before you say how.** Before an equation, say in words what we look for and why this step finds it. After it, say what it tells the reader about the world.
+- **Join the sentences.** Each sentence takes up something from the one before it. Use "so", "but", "because", "then" and "this" to show how two facts belong together. If two sentences can change places and nothing is lost, the link between them is missing.
+- **Vary the length.** A long run of sentences of one length and one shape puts the reader to sleep. A sentence of five words after one of twenty makes a point.
+- **Ask the question that the reader has at that moment,** then answer it at once. One or two in a section are enough.
+- **Do not repeat.** Say a thing once, in the best place. A paragraph that gives the result above it again, in other words, goes out.
+- **Prefer the particular.** "Each square centimetre of its bone" teaches more than "each unit of its cross-section". "A horse" teaches more than "a large body".
+- **Put the conditions after the idea.** First the reader understands the law, then learns where it stops. The conditions are never left out.
+- **Read the section aloud.** Where you would not say it so to a student at a table, write it again.
+
+An example, from the section on strength in F1, Chapter 7. The first version began:
+
+> A bone, a rope or a column fails when the force on each unit of its cross-section becomes too large. That force over the area is the stress.
+
+It is correct, and it gives no reason to read on. The section now begins:
+
+> The giant of the stories has the shape of a person and is ten times taller. Can such legs hold up such a body? To answer, we need a number that says how hard a leg is loaded. A thick leg carries a load more easily than a thin one, because each square centimetre of its bone carries less of it. So we divide the force $F$ by the area $A$ of the cross-section. The result is the stress.
+
 ## 2. The banned list
 
 `phb check` fails on the words of `style/banned.yaml` in content/ (case-insensitive, whole words). A word banned only in one sense, marked "(as ...)" below, is a warning for the second reading. Each entry of the file has a reason and a replacement. The list is that of Math 3.0 with a group for physics.

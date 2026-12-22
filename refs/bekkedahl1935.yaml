@@ -1,0 +1,13 @@
+key: bekkedahl1935
+type: article
+authors: [Norman Bekkedahl, Harry Matheson]
+title: Heat capacity, entropy, and free energy of rubber hydrocarbon
+journal: Journal of Research of the National Bureau of Standards
+volume: 15
+number: 5
+pages: 503-515
+year: 1935
+doi: 10.6028/jres.015.034
+url: https://nvlpubs.nist.gov/nistpubs/jres/15/jresv15n5p503_A1b.pdf
+open: true
+note: Measures the heat capacity of natural rubber hydrocarbon from 14 K to 320 K; at 298.1 K it is 1.880 J per gram per degree, about 1.9 kJ/(kg K), and there is a transition near 199 K where the rubber turns glassy. B1 Chapter 3 uses it for the specific heat of the rubber in a squash ball, to find how much a bounce warms the ball.

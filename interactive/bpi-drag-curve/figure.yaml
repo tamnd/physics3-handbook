@@ -1,0 +1,87 @@
+# F1, chapter 5, fig:bpi-drag-curve. The drag coefficient of a smooth sphere against the Reynolds number, on log-log
+# axes as figs/F1/f1-05-drag-curve.py, with the correlation of Morrison and the dashed law of Stokes. The reader sets
+# the fluid (air or water), the diameter D of the sphere through lg(D/1 m) and its speed v. A ring marks the sphere on
+# the curve and gives Re, C_D and the drag F = C_D rho v^2 A/2 (eq:bpi-cd). At the start values, the ball of
+# ex:bpi-same-re in air, the graph is the still picture with the ring on the dot.
+inputs:
+  - key: fl
+    label:
+      en: "Fluid: air (0) or water (1)"
+      vi: "Chất lưu: không khí (0) hay nước (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: e
+    label:
+      en: "Diameter, lg(<var>D</var>/1 m)"
+      vi: "Đường kính, lg(<var>D</var>/1 m)"
+    min: -5
+    max: -0.5
+    step: 0.05
+    start: -1
+  - key: v
+    label:
+      en: "Speed, <var>v</var> (m/s)"
+      vi: "Tốc độ, <var>v</var> (m/s)"
+    min: 0.1
+    max: 30
+    step: 0.1
+    start: 15
+readout:
+  - key: Re
+    label:
+      en: "Reynolds number, Re = <var>ρ</var><var>v</var><var>D</var>/<var>η</var>"
+      vi: "số Reynolds, Re = <var>ρ</var><var>v</var><var>D</var>/<var>η</var>"
+    unit: ""
+    digits: 2
+  - key: cd
+    label:
+      en: "drag coefficient, <var>C</var><sub>D</sub>"
+      vi: "hệ số cản, <var>C</var><sub>D</sub>"
+    unit: ""
+    digits: 3
+  - key: F
+    label:
+      en: "drag, <var>F</var>"
+      vi: "lực cản, <var>F</var>"
+    unit: "N"
+    digits: 4
+say:
+  below:
+    en: "Re is {Re}, below the graph. The law of Stokes holds, F = 3πηDv: the drag is proportional to the speed and the density of the fluid does not enter."
+    vi: "Re bằng {Re}, ở dưới đồ thị. Định luật Stokes đúng, F = 3πηDv: lực cản tỉ lệ với tốc độ, và khối lượng riêng của chất lưu không có mặt."
+  stokes:
+    en: "Re is {Re}, under 1. The curve is near the law of Stokes, C_D = 24/Re, and the drag is {F} N."
+    vi: "Re bằng {Re}, nhỏ hơn 1. Đường cong gần định luật Stokes, C_D = 24/Re, và lực cản bằng {F} niutơn."
+  middle:
+    en: "Re is {Re}, between 1 and 1000. Neither limit holds here: the curve bends from the law of Stokes to the flat part. C_D is {cd}."
+    vi: "Re bằng {Re}, giữa 1 và 1000. Không giới hạn nào đúng ở đây: đường cong uốn từ định luật Stokes sang phần phẳng. C_D bằng {cd}."
+  flat:
+    en: "Re is {Re}, on the flat part of the curve. C_D is {cd}, nearly constant, so the drag goes as ρv²A: here it is {F} N."
+    vi: "Re bằng {Re}, trên phần phẳng của đường cong. C_D bằng {cd}, gần như không đổi, nên lực cản tỉ lệ với ρv²A: ở đây nó bằng {F} niutơn."
+  crisis:
+    en: "Re is {Re}, in the drag crisis. The layer next to the surface becomes turbulent, and C_D falls to {cd}."
+    vi: "Re bằng {Re}, trong khủng hoảng lực cản. Lớp sát bề mặt trở nên rối, và C_D giảm xuống {cd}."
+  beyond:
+    en: "Re is {Re}, beyond the graph and beyond the range of the correlation, 10⁶. The ring stays at the edge."
+    vi: "Re bằng {Re}, ngoài đồ thị và ngoài miền của công thức Morrison, 10⁶. Vòng tròn đứng ở mép."
+checks:
+  # The start values, ex:bpi-same-re (a): Re = 9.98e4, C_D = 0.426 and F = 0.453 N in air
+  - in: {}
+    out: {Re: 99779.00552486189, cd: 0.42563565658351415, F: 0.45280049557547203, say: flat}
+  # ex:bpi-same-re (b) and (c): in water at 1.002 m/s the same Re, C_D = 0.426 and F = 1.67 N
+  - in: {fl: 1, v: 1.002}
+    out: {Re: 99800, cd: 0.42564290648681113, F: 1.6748320773045386, say: flat}
+  # chk:bpi-drag item 1: a drop of 10 um in air at 3.0e-3 m/s, Re = 2.0e-3, the law of Stokes
+  - in: {e: -5, v: 0.003}
+    out: {Re: 0.001995580110497238, cd: 12026.578073089699, F: 5.117654432697772e-12, say: below}
+  # sec The fast limit: the drag crisis, C_D = 0.173 at Re = 3e5 (D = 0.3007 m at 15 m/s in air)
+  - in: {e: -0.52191791638864}
+    out: {Re: 299999.99999999994, cd: 0.17343586879743855, F: 1.667907563703697, say: crisis}
+  # A drop of 1 mm in water at 0.1 m/s, Re = 99.6, between the limits
+  - in: {fl: 1, e: -3, v: 0.1}
+    out: {Re: 99.60079840319362, cd: 1.0401193555637938, F: 0.000004076370079553967, say: middle}
+  # The ends of the sliders: a sphere of 0.32 m in water at 30 m/s, beyond the graph
+  - in: {fl: 1, e: -0.5, v: 30}
+    out: {Re: 9448961.391760606, cd: 0.22749328700929006, F: 8024.195888223314, say: beyond}

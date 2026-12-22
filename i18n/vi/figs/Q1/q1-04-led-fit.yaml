@@ -1,0 +1,11 @@
+# The labels of figs/Q1/q1-04-led-fit.py in Vietnamese.
+'$V_\mathrm{on}\;(\mathrm{V})$': '$V_\mathrm{on}\;(\mathrm{V})$'
+'fit, $h = 7.47 \times 10^{-34}$ J s': 'phép khớp, $h = 7{,}47 \times 10^{-34}$ J s'
+'slope $h/e$': 'hệ số góc $h/e$'
+'red': 'đỏ'
+'orange': 'da cam'
+'yellow': 'vàng'
+'green': 'lục'
+'blue': 'lam'
+'violet': 'tím'
+'A plot of the turn-on voltage in volts, from 1.6 to 3.2, against the frequency from 4.5 to 7.5 times 10 to the 14 hertz. Six dots rise from left to right, the first three close together near 1.8 to 1.9 volts and the last three at 2.41, 2.61 and 3.00 volts. A solid line labelled fit, h = 7.47 times 10 to the minus 34 J s, passes near the dots. A dashed line labelled slope h over e is less steep and lies above the first three dots and below the last three. The dots are labelled red, orange, yellow, green, blue and violet.': 'Một đồ thị của điện áp mở tính bằng vôn, từ 1,6 đến 3,2, theo tần số từ 4,5 đến 7,5 nhân 10 mũ 14 héc. Sáu chấm đi lên từ trái sang phải, ba chấm đầu gần nhau ở khoảng 1,8 đến 1,9 vôn và ba chấm cuối tại 2,41; 2,61 và 3,00 vôn. Một đường liền có nhãn phép khớp, h = 7,47 nhân 10 mũ âm 34 J s, đi gần các chấm. Một đường nét đứt có nhãn hệ số góc h trên e ít dốc hơn, nằm trên ba chấm đầu và dưới ba chấm cuối. Các chấm có nhãn đỏ, da cam, vàng, lục, lam và tím.'

@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-04-lab-loglog.py in Vietnamese.
+'L (m)': 'L (m)'
+'T (s)': 'T (s)'
+'fit': 'đường khớp'
+'simulated readings': 'số đọc mô phỏng'
+'A graph on log axes of the period in seconds, from 0.8 to 3 up, against the length in metres, from 0.15 to 2 across. Five dots at 0.2, 0.5, 0.8, 1.1 and 1.5 metres lie on a straight line in the accent marked fit. Dotted lines from 1 metre on the length axis and from the line at that length to the period axis mark T one. The words simulated readings are at the lower right.': 'Đồ thị trên các trục logarit của chu kì tính bằng giây, từ 0,8 đến 3 theo chiều dọc, theo độ dài tính bằng mét, từ 0,15 đến 2 theo chiều ngang. Năm điểm tại 0,2, 0,5, 0,8, 1,1 và 1,5 mét nằm trên một đường thẳng màu nhấn ghi đường khớp. Các đường chấm từ 1 mét trên trục độ dài và từ đường thẳng tại độ dài đó đến trục chu kì đánh dấu T một. Dòng chữ số đọc mô phỏng nằm ở góc dưới bên phải.'

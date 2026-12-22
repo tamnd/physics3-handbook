@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-07-exr-two-carts.py in Vietnamese.
+'cart P': 'xe P'
+'cart Q': 'xe Q'
+'A graph of the acceleration a in metres per second squared, from 0 to 2.0, against the net force F in newtons, from 0 to 0.8. Two straight lines start at the origin. The steep solid line, marked cart P, passes through 0.5 at 0.2 N, 1.0 at 0.4 N and 1.5 at 0.6 N, with a dot at each. The shallow dashed line, marked cart Q, passes through 0.25 at 0.3 N and 0.5 at 0.6 N, with a dot at each and one more at 0.8 N.': 'Đồ thị gia tốc a tính bằng mét trên giây bình phương, từ 0 đến 2,0, theo hợp lực F tính bằng niutơn, từ 0 đến 0,8. Hai đường thẳng đi qua gốc tọa độ. Đường liền dốc, ghi xe P, đi qua 0,5 tại 0,2 N, 1,0 tại 0,4 N và 1,5 tại 0,6 N, mỗi chỗ có một chấm. Đường đứt nét thoải, ghi xe Q, đi qua 0,25 tại 0,3 N và 0,5 tại 0,6 N, mỗi chỗ có một chấm, và thêm một chấm tại 0,8 N.'

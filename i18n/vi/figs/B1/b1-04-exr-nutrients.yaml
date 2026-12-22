@@ -1,0 +1,10 @@
+# The labels of figs/B1/b1-04-exr-nutrients.py in Vietnamese.
+'egg': 'trứng'
+'table 599 kJ': 'bảng 599 kJ'
+'butter': 'bơ'
+'table 3000 kJ': 'bảng 3000 kJ'
+'fat': 'chất béo'
+'protein': 'protein'
+'carbohydrate': 'cacbohiđrat'
+? 'Two horizontal stacked bars of food energy in kilojoules, on an axis from 0 to 3000. The upper bar, butter, is nearly all fat, with a thin part of protein at its end; it ends at 3015, and a tick for the table value stands at 3000. The lower bar, egg, has a part of fat of 352, a part of protein of 214 and a thin part of carbohydrate of 12; it ends at 578, and a tick for the table value stands at 599. A key above the bars names the colours of fat, protein and carbohydrate.'
+: 'Hai thanh chồng nằm ngang của năng lượng thức ăn tính bằng kilôjun, trên một trục từ 0 tới 3000. Thanh trên, bơ, gần như toàn là chất béo, với một phần mỏng protein ở cuối; nó kết thúc ở 3015, và một vạch cho giá trị của bảng đứng ở 3000. Thanh dưới, trứng, có một phần chất béo 352, một phần protein 214 và một phần mỏng cacbohiđrat 12; nó kết thúc ở 578, và một vạch cho giá trị của bảng đứng ở 599. Một chú giải phía trên các thanh gọi tên các màu của chất béo, protein và cacbohiđrat.'

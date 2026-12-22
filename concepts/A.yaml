@@ -267,23 +267,28 @@
 - id: dwarf-planet
   term:
     en: dwarf planet
+    vi: hành tinh lùn
   forms:
     en: [dwarf planets]
+    vi: [các hành tinh lùn]
   home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [orbit]
 - id: asteroid-belt
   term:
     en: asteroid belt
+    vi: vành đai tiểu hành tinh
   home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [keplers-laws]
 - id: kuiper-belt
   term:
     en: Kuiper belt
+    vi: vành đai Kuiper
   home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [astronomical-unit]
 - id: oort-cloud
   term:
     en: Oort cloud
+    vi: đám mây Oort
   home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [astronomical-unit]
 - id: radiative-flux

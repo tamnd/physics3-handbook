@@ -1,0 +1,9 @@
+# The labels of figs/S14/s14-07-cart.py in Vietnamese.
+'$0.40\,\mathrm{N},\ 0.50\,\mathrm{kg}$': '$0{,}40\,\mathrm{N},\ 0{,}50\,\mathrm{kg}$'
+'$0.80\,\mathrm{N},\ 0.50\,\mathrm{kg}$': '$0{,}80\,\mathrm{N},\ 0{,}50\,\mathrm{kg}$'
+'$0.40\,\mathrm{N},\ 1.00\,\mathrm{kg}$': '$0{,}40\,\mathrm{N},\ 1{,}00\,\mathrm{kg}$'
+'$t = 0.5\,\mathrm{s}$': '$t = 0{,}5\,\mathrm{s}$'
+'$t = 1.0\,\mathrm{s}$': '$t = 1{,}0\,\mathrm{s}$'
+'$t = 1.5\,\mathrm{s}$': '$t = 1{,}5\,\mathrm{s}$'
+'$t = 2.0\,\mathrm{s}$': '$t = 2{,}0\,\mathrm{s}$'
+'Two panels. (a) Under the label 0.40 N, 0.50 kg, five rows, at t = 0, 0.5, 1.0, 1.5 and 2.0 s, each with the same cart on a track, further to the right in each row, by gaps that grow; a scale of x from 0 to 1.5 m is below. (b) A graph of v in metres per second, from 0 to 3, against t in seconds, from 0 to 2, with three straight lines from the origin. The steepest is marked 0.80 N, 0.50 kg, the middle one 0.40 N, 0.50 kg, and the least steep 0.40 N, 1.00 kg.': 'Hai hình. (a) Dưới nhãn 0,40 N, 0,50 kg là năm hàng, ở t = 0, 0,5, 1,0, 1,5 và 2,0 s, mỗi hàng có cùng một chiếc xe trên đường ray, ở hàng sau xe nằm xa hơn về bên phải, với các khoảng cách lớn dần; bên dưới là một thang đo x từ 0 đến 1,5 m. (b) Một đồ thị của v tính bằng mét trên giây, từ 0 đến 3, theo t tính bằng giây, từ 0 đến 2, với ba đường thẳng đi từ gốc tọa độ. Đường dốc nhất ghi 0,80 N, 0,50 kg, đường ở giữa ghi 0,40 N, 0,50 kg, và đường ít dốc nhất ghi 0,40 N, 1,00 kg.'

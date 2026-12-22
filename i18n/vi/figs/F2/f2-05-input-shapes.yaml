@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-05-input-shapes.py in Vietnamese.
+'(a)~the length of the thread': '(a)~độ dài của sợi chỉ'
+'(b)~the distance to the centre of mass': '(b)~khoảng cách tới khối tâm'
+'(c)~the period': '(c)~chu kì'
+'$\theta_0\;(\mathrm{rad})$': '$\theta_0\;(\mathrm{rad})$'
+'$u = 0.0058\ \mathrm{rad}$': '$u = 0.0058\ \mathrm{rad}$'
+'(d)~the amplitude': '(d)~biên độ'
+'Four small plots, each a curve or a rectangle over a horizontal axis, with a vertical line at the estimate and a shaded band of plus or minus u about it. (a) The length of the thread in millimetres, 702 to 706: a rounded bell that ends at 702.5 and 705.5 mm, with u = 0.500 mm. (b) The distance d in millimetres, 85 to 115: a rectangle from 90 to 110 mm, with u = 5.77 mm. (c) The period in seconds, 1.7998 to 1.8006: a normal curve centred near 1.8002, with u = 0.1225 ms. (d) The amplitude in radians, 0.10 to 0.14: a rectangle from 0.110 to 0.130, with u = 0.0058 rad.': 'Bốn đồ thị nhỏ, mỗi đồ thị là một đường cong hoặc một hình chữ nhật trên một trục nằm ngang, với một đường thẳng đứng tại ước lượng và một dải tô đậm cộng trừ u quanh nó. (a) Độ dài của sợi chỉ tính bằng milimét, từ 702 đến 706: một hình chuông tròn kết thúc tại 702,5 và 705,5 mm, với u = 0,500 mm. (b) Khoảng cách d tính bằng milimét, từ 85 đến 115: một hình chữ nhật từ 90 đến 110 mm, với u = 5,77 mm. (c) Chu kì tính bằng giây, từ 1,7998 đến 1,8006: một đường cong chuẩn có tâm gần 1,8002, với u = 0,1225 ms. (d) Biên độ tính bằng radian, từ 0,10 đến 0,14: một hình chữ nhật từ 0,110 đến 0,130, với u = 0,0058 rad.'

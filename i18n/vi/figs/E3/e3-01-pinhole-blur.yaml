@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-01-pinhole-blur.py in Vietnamese.
+'$\text{hole}$': '$\text{lỗ}$'
+'$\text{diffraction}$': '$\text{nhiễu xạ}$'
+'$\text{blur}$': '$\text{độ nhòe}$'
+'A graph of the blur in millimetres against the width of the hole in millimetres, from 0.2 to 4. A straight dashed line rises as the hole: the geometric patch. A dashed curve falls as one over the hole: the diffraction spot. Their sum, a solid curve, has a lowest point of 2.32 millimetres at a hole of 1.16 millimetres, marked with a dot.': 'Đồ thị của độ nhòe tính bằng milimét theo độ rộng của lỗ tính bằng milimét, từ 0,2 đến 4. Một đường thẳng nét đứt tăng theo độ rộng lỗ: vết sáng hình học. Một đường cong nét đứt giảm theo nghịch đảo của độ rộng lỗ: vết nhiễu xạ. Tổng của chúng, một đường liền, có điểm thấp nhất 2,32 milimét tại lỗ rộng 1,16 milimét, đánh dấu bằng một chấm.'

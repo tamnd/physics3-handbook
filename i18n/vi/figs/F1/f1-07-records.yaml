@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-07-records.py in Vietnamese.
+'$M$ (kg)': '$M$ (kg)'
+'total (kg)': 'tổng (kg)'
+'men': 'nam'
+'women': 'nữ'
+'slope $2/3$': 'độ dốc $2/3$'
+'A graph on log axes of the record total in kilograms, from 180 to 500 up, against the body mass M in kilograms, from 40 to 120 across. Nine black dots, marked men, rise from about 294 at 55 kg to about 435 at 109 kg, and eight dots in the accent, marked women, rise from about 200 at 45 kg to about 284 at 81 kg. Most dots have a short horizontal bar to their left. Each set lies close to a straight line of its own colour. A dashed grey line, marked slope 2/3, runs a little steeper than the black line.': 'Đồ thị trên các trục logarit của kỷ lục tổng tính bằng kilôgam, từ 180 đến 500 theo chiều dọc, theo khối lượng cơ thể M tính bằng kilôgam, từ 40 đến 120 theo chiều ngang. Chín chấm đen, ghi nam, đi lên từ khoảng 294 tại 55 kg đến khoảng 435 tại 109 kg, và tám chấm màu nhấn, ghi nữ, đi lên từ khoảng 200 tại 45 kg đến khoảng 284 tại 81 kg. Phần lớn các chấm có một thanh ngang ngắn ở bên trái. Mỗi nhóm nằm gần một đường thẳng cùng màu của nó. Một đường nét đứt màu xám, ghi độ dốc 2/3, dốc hơn đường đen một chút.'

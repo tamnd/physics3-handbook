@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-04-photon-buildup.py in Vietnamese.
+'(a)~20 photons': '(a)~20 photon'
+'(b)~200 photons': '(b)~200 photon'
+'(c)~2000 photons': '(c)~2000 photon'
+'(d)~20000 photons': '(d)~20000 photon'
+'(e)~histogram': '(e)~biểu đồ tần suất'
+'Five panels side by side. The first four are squares with black dots at random places: 20 dots with no pattern, 200 dots, 2000 dots in which vertical bands with more dots and bands with fewer dots alternate, and 20000 dots shown as grey shading with seven dark vertical bands, darkest in the middle. The fifth panel is a plot of the number of dots against the horizontal position, a histogram of the 20000 dots, with a smooth curve of the wave intensity, the square of a cosine under a wider envelope, drawn through it.': 'Năm khung cạnh nhau. Bốn khung đầu là các hình vuông với các chấm đen tại các chỗ ngẫu nhiên: 20 chấm không có hình mẫu nào, 200 chấm, 2000 chấm trong đó các dải thẳng đứng có nhiều chấm hơn và các dải có ít chấm hơn xen kẽ nhau, và 20000 chấm được vẽ dưới dạng tô màu xám với bảy dải thẳng đứng tối, tối nhất ở giữa. Khung thứ năm là một đồ thị của số chấm theo vị trí nằm ngang, một biểu đồ tần suất của 20000 chấm, với một đường cong trơn của cường độ sóng, bình phương của một hàm côsin dưới một đường bao rộng hơn, vẽ đi qua nó.'

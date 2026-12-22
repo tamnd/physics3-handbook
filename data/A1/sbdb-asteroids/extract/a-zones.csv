@@ -1,0 +1,11 @@
+# JPL SBDB Query API, the numbered asteroids, fetched 2026-12-22, by data/A1/sbdb-asteroids/fetch.py
+zone,a_lo_au,a_hi_au,count
+inside 1.0 au,0.0,1.0,302
+1.0 to 2.0 au,1.0,2.0,21803
+"main belt, 2.0 to 3.3 au",2.0,3.3,853636
+3.3 to 4.9 au,3.3,4.9,8265
+"Trojans of Jupiter, 4.9 to 5.5 au",4.9,5.5,10641
+5.5 to 30 au,5.5,30.0,213
+"Kuiper belt, 30 to 50 au",30.0,50.0,788
+beyond 50 au,50.0,,262
+all,,,895910

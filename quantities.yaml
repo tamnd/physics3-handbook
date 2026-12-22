@@ -3365,6 +3365,155 @@
   unit: V/T
   home: E1/07-magnetic-field
 
+# E3 Optics, chapter 1, What light is
+
+- symbol: '\alpha_\odot'
+  name: 'angle of the Sun''s disc'
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: 'h'
+  name: height of an object
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'h'''
+  name: height of an image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'
+  name: distance of an object from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'''
+  name: distance of a screen from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'a'
+  name: width of a hole or a slit
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'b'
+  name: blur of a pinhole image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'N'
+  name: number of teeth of a wheel
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'f'
+  name: rate of a toothed wheel
+  dim: T^-1
+  unit: s^{-1}
+  home: E3/01-what-light-is
+- symbol: 'L'
+  name: distance to the far mirror
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\omega'
+  name: angular speed of a turning mirror
+  dim: T^-1
+  unit: rad/s
+  home: E3/01-what-light-is
+- symbol: '\theta'
+  name: angle
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: '\nu'
+  name: frequency of light
+  dim: T^-1
+  unit: Hz
+  home: E3/01-what-light-is
+# E3 chapter 1, part 2
+- symbol: 'I'
+  name: irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/01-what-light-is
+- symbol: 'E_0'
+  name: amplitude of the electric field of a light wave
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/01-what-light-is
+- symbol: 'n'
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'v'
+  name: speed of light in a material
+  dim: L T^-1
+  unit: m/s
+  home: E3/01-what-light-is
+- symbol: 'L_\mathrm{opt}'
+  name: optical path length
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\kappa'
+  name: dielectric constant
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'K'
+  name: luminous efficacy
+  dim: J M^-1 L^-2 T^3
+  unit: lm/W
+  home: E3/01-what-light-is
+- symbol: 'K_\mathrm{cd}'
+  name: luminous efficacy of green light of 540 THz
+  dim: J M^-1 L^-2 T^3
+  unit: lm/W
+  home: E3/01-what-light-is
+- symbol: 'V'
+  name: luminous efficiency function
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: '\Phi_\mathrm{v}'
+  name: luminous flux
+  dim: J
+  unit: lm
+  home: E3/01-what-light-is
+- symbol: 'E_\mathrm{v}'
+  name: illuminance
+  dim: L^-2 J
+  unit: lx
+  home: E3/01-what-light-is
+- symbol: 'E_\mathrm{b}'
+  name: background illuminance
+  dim: L^-2 J
+  unit: lx
+  home: E3/01-what-light-is
+- symbol: 'I_\mathrm{v}'
+  name: luminous intensity
+  dim: J
+  unit: cd
+  home: E3/01-what-light-is
+- symbol: 'r_0'
+  name: distance of the effective source point behind the glass of a lamp
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'y'
+  name: inverse square root of an illuminance
+  dim: L J^-1/2
+  unit: lx^-1/2
+  home: E3/01-what-light-is
+
 # A1 Astronomy
 
 - symbol: h
@@ -4347,6 +4496,7 @@
   dim: L
   unit: m
   home: B1/02-running-and-jumping
+  chapters: [B1/04-the-body-as-an-engine]
 - symbol: W
   name: weight of the runner
   dim: L M T^-2
@@ -4566,6 +4716,55 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+
+# T1 Thermal Physics
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: '\theta'
+  name: Celsius temperature
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: T1
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: T1
+
+# T1 chapter 1, Temperature
+- symbol: X
+  name: thermometric property, as a number in its own unit
+  dim: 1
+  unit: 1
+  home: T1/01-temperature
+- symbol: R
+  name: resistance of a sensor
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: T1/01-temperature
+- symbol: A
+  name: first coefficient of the curve of a platinum sensor
+  dim: Θ^-1
+  unit: 1/K
+  home: T1/01-temperature
+- symbol: B
+  name: second coefficient of the curve of a platinum sensor
+  dim: Θ^-2
+  unit: 1/K^2
+  home: T1/01-temperature
 # A1 chapter 6, section 06 (part D)
 - symbol: n_\mathrm{A}
   name: pixels from the hill to the tower in the photo from A
@@ -4658,3 +4857,298 @@
   dim: 1
   unit: rad
   home: A1/06-distances-to-the-stars
+- symbol: e
+  name: coefficient of restitution of a bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_e
+  name: standard uncertainty of the coefficient of restitution
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_0
+  name: standard uncertainty of the drop height
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_1
+  name: standard uncertainty of the bounce height
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: h_0
+  name: drop height of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: h_1
+  name: bounce height of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: v_t
+  name: terminal speed of a ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: "v'"
+  name: speed of a ball at the end of a bounce
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: x
+  name: squash of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: x_\mathrm{m}
+  name: largest squash of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: k
+  name: stiffness of the spring of a model ball
+  dim: M T^-2
+  unit: N/m
+  home: B1/03-bounces-and-collisions
+- symbol: b
+  name: constant of the damper of a model ball
+  dim: M T^-1
+  unit: N s/m
+  home: B1/03-bounces-and-collisions
+- symbol: \gamma
+  name: damping rate of a model ball
+  dim: T^-1
+  unit: 1/s
+  home: B1/03-bounces-and-collisions
+- symbol: K
+  name: constant of the Hertz law
+  dim: M L^-1/2 T^-2
+  unit: N m^-3/2
+  home: B1/03-bounces-and-collisions
+- symbol: Q
+  name: heat made in a ball
+  dim: M L^2 T^-2
+  unit: J
+  home: B1/03-bounces-and-collisions
+- symbol: T
+  name: temperature of a ball
+  dim: Θ
+  unit: K
+  home: B1/03-bounces-and-collisions
+- symbol: c
+  name: specific heat capacity of a ball
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: B1/03-bounces-and-collisions
+- symbol: a
+  name: rim speed of a spinning ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: u
+  name: slip speed of the bottom of a ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: \mu
+  name: coefficient of friction of a bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \kappa
+  name: ratio of the moment of inertia of a ball to mR^2
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: J
+  name: impulse on a bat
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_x
+  name: friction impulse of the floor
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_y
+  name: normal impulse of the floor
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_\mathrm{P}
+  name: impulse at the hand
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: L
+  name: length of a bat
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: q
+  name: distance of the hit from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: d
+  name: distance of the centre of mass of a bat from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: s
+  name: distance of the hit from the centre of mass of a bat
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: q_\mathrm{c}
+  name: distance of the centre of percussion from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: I_\mathrm{P}
+  name: moment of inertia of a bat about the hand
+  dim: M L^2
+  unit: kg m^2
+  home: B1/03-bounces-and-collisions
+- symbol: m_\mathrm{eff}
+  name: effective mass of a bat at the hit
+  dim: M
+  unit: kg
+  home: B1/03-bounces-and-collisions
+- symbol: r
+  name: mass ratio of two stacked balls
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: H
+  name: rise of the top ball of a stack
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: v_\mathrm{top}
+  name: speed of the top ball of a stack
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: \tau_n
+  name: time between two clicks of a bounce
+  dim: T
+  unit: s
+  home: B1/03-bounces-and-collisions
+- symbol: e_0
+  name: coefficient of restitution of the first bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: f_i
+  name: energy factor of nutrient i, the food energy of each gram
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: a
+  name: age of a person
+  dim: T
+  unit: s
+  home: B1/04-the-body-as-an-engine
+- symbol: s
+  name: constant for the sex in the formula of the basal rate
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: n
+  name: MET value of an activity
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \eta
+  name: muscle efficiency
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{Fr}
+  name: Froude number of a walk
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: T
+  name: temperature, a mean of the skin and the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{s}
+  name: temperature of the skin
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{a}
+  name: temperature of the air
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{w}
+  name: temperature of the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{wc}
+  name: wind chill
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{c}
+  name: convective heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{r}
+  name: radiative heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: \varepsilon
+  name: emissivity of the skin
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: L_\mathrm{v}
+  name: latent heat of evaporation of water
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: R_\mathrm{cl}
+  name: thermal resistance of the clothes
+  dim: M^-1 T^3 Θ
+  unit: m^2 K/W
+  home: B1/04-the-body-as-an-engine
+- symbol: \theta
+  name: air temperature in degrees Celsius, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: u
+  name: wind speed at 10 m in kilometres per hour, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: p
+  name: pressure of the blood
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: B1/04-the-body-as-an-engine
+- symbol: Q
+  name: volume flow rate, the cardiac output
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{RQ}
+  name: respiratory quotient
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: e_{\mathrm{O_2}}
+  name: energy set free by each litre of oxygen
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: B1/04-the-body-as-an-engine

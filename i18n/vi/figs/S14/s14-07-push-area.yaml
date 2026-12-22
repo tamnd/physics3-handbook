@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-07-push-area.py in Vietnamese.
+'$0.60$': '$0{,}60$'
+'$1.8\,\mathrm{m/s}$': '$1{,}8\,\mathrm{m/s}$'
+'Two graphs side by side against the time t from 0 to 1.6 s. (a) The force F in newtons rises in a straight line from 0 to 150 at 0.4 s, stays at 150 until 1.0 s and falls in a straight line to 0 at 1.4 s. (b) The acceleration a in metres per second squared has the same shape, with a top of 3. The area under it is shaded in three parts: two triangles, each marked 0.60, and a rectangle between them marked 1.8 m/s.': 'Hai đồ thị đặt cạnh nhau theo thời gian t từ 0 đến 1,6 s. (a) Lực F tính bằng niutơn tăng theo một đường thẳng từ 0 đến 150 lúc 0,4 s, giữ ở 150 đến 1,0 s và giảm theo một đường thẳng xuống 0 lúc 1,4 s. (b) Gia tốc a tính bằng mét trên giây bình phương có cùng hình dạng, với đỉnh là 3. Diện tích bên dưới nó được tô thành ba phần: hai tam giác, mỗi tam giác ghi 0,60, và một hình chữ nhật giữa chúng ghi 1,8 m/s.'

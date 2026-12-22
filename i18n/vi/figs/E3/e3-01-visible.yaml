@@ -1,0 +1,11 @@
+# The labels of figs/E3/e3-01-visible.py in Vietnamese.
+'violet': 'tím'
+'blue': 'lam'
+'green': 'lục'
+'yellow': 'vàng'
+'orange': 'cam'
+'red': 'đỏ'
+'ultraviolet': 'tử ngoại'
+'infrared': 'hồng ngoại'
+'pointer, 650 nm': 'bút laze, 650 nm'
+'A horizontal band from 380 to 750 nanometres, cut into six parts named violet, blue, green, yellow, orange and red, with ultraviolet beyond the left end and infrared beyond the right end. A scale of wavelength runs below it and a scale of frequency above it, from 789 terahertz on the left to 400 terahertz on the right. An arrow marks 650 nanometres, the red of a laser pointer.': 'Một dải nằm ngang từ 380 đến 750 nanômét, chia thành sáu phần mang tên tím, lam, lục, vàng, cam và đỏ, với tử ngoại ở ngoài đầu bên trái và hồng ngoại ở ngoài đầu bên phải. Một thang bước sóng chạy bên dưới và một thang tần số chạy bên trên, từ 789 terahéc bên trái đến 400 terahéc bên phải. Một mũi tên đánh dấu 650 nanômét, màu đỏ của một bút laze.'

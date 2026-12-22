@@ -61,7 +61,7 @@ $$ d = \qty{100.0}{pc} \pm \qty{2.0}{pc} . $$
 
 Fainter and farther stars have larger relative errors. @fig:dst-inverse-bias is a model of a star at $\qty{1}{kpc}$, with a true parallax of 1 mas, measured with an error of 0.3 mas, or 30 percent. The measured parallaxes scatter in a symmetric bell curve. The distances $1/\varpi$ do not. A parallax 0.3 mas too large gives $\qty{0.77}{kpc}$, but one 0.3 mas too small gives $\qty{1.43}{kpc}$. In the model the curve of the distances peaks at $\qty{0.87}{kpc}$ and has a long tail: 4.8 percent of the distances lie beyond $\qty{2}{kpc}$. In 0.04 percent of the measurements the parallax is negative and gives no distance at all.
 
-::: figure fig:dst-inverse-bias {fig=a1-06-inverse-bias width=0.8}
+::: figure fig:dst-inverse-bias {fig=a1-06-inverse-bias width=0.8 interactive=dst-inverse-bias}
 A model of the distance from a parallax with a 30 percent error: a star at $\qty{1}{kpc}$, with a true parallax of 1 mas, measured with a normal error of 0.3 mas. (a) The distribution of the measured parallax; the band is one standard deviation on each side, 0.7 to 1.3 mas. (b) The distribution of the distance $d = 1/\varpi$ that these parallaxes give. The same band runs from $\qty{0.77}{kpc}$ to $\qty{1.43}{kpc}$, not symmetric about the true distance (dashed), and the peak is at $\qty{0.87}{kpc}$.
 :::
 

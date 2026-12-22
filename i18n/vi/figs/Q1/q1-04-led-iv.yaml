@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-04-led-iv.py in Vietnamese.
+'red': 'đỏ'
+'orange': 'da cam'
+'yellow': 'vàng'
+'green': 'lục'
+'blue': 'lam'
+'violet': 'tím'
+'A plot of the current in milliamperes, from 0.1 to 20 on a logarithmic axis, against the voltage across the LED from 1.6 to 3.4 volts. Six rows of six dots, each joined by a line, rise from left to right. They are labelled red, orange, yellow, green, blue and violet from left to right. The red row starts near 1.74 volts and the violet row near 2.86 volts. A horizontal dashed line at 1 milliampere crosses all six rows.': 'Một đồ thị của dòng điện tính bằng miliampe, từ 0,1 đến 20 trên một trục lôgarit, theo hiệu điện thế trên đèn LED từ 1,6 đến 3,4 vôn. Sáu hàng, mỗi hàng sáu chấm được nối bằng một đường, đi lên từ trái sang phải. Chúng có nhãn đỏ, da cam, vàng, lục, lam và tím từ trái sang phải. Hàng đỏ bắt đầu gần 1,74 vôn và hàng tím gần 2,86 vôn. Một đường nét đứt nằm ngang tại 1 miliampe cắt cả sáu hàng.'
