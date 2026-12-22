@@ -3502,11 +3502,6 @@ entries:
     vi: suất điện động
     home: E1
     source: GDPT 2018
-  - en: junction rule
-    vi: quy tắc nút
-    home: E1
-    source: university textbooks
-    note: Kirchhoff's first rule; định luật Kirchhoff thứ nhất or định luật nút in some textbooks
   - en: magnetometer
     vi: từ kế
     home: M1

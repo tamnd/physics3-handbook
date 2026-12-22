@@ -1,11 +1,11 @@
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/chapter.yaml
-source_hash: "1a190c58"
+source_hash: "e6d34354"
 translator: agent
 reviewed_by: ""
 title: Các định lí tích phân
-budget: 32
+budget: 46  # the draft build of phb v0.1.6 counts 46 pages; the figures stay
 concepts: [integral-form-of-a-law, differential-form-of-a-law, equation-of-continuity]
-figures: [f3-08-opening, f3-08-predict, f3-08-two-boxes, f3-08-region-boxes, f3-08-box-splitter, f3-08-cube-check, f3-08-can-flux, f3-08-theorem-limits, f3-08-any-surface, f3-08-charge-outside, f3-08-small-box, f3-08-ball-field, f3-08-earth-gravity, f3-08-fluid-box, f3-08-pipe, f3-08-node-charge, f3-08-two-loops, f3-08-loop-splitter, f3-08-green-region, f3-08-green-rectangle, f3-08-bowl-disc, f3-08-circle-circulation, f3-08-faraday-loop, f3-08-wire-ampere, f3-08-wire-hole, f3-08-magnet-lines, f3-08-wmm-br, f3-08-exr-slab, f3-08-exr-shell-hole, f3-08-exr-two-layer, f3-08-exr-field-polygon, f3-08-exr-vortex-loops, f3-08-exr-coax, f3-08-exr-magnet-end, f3-08-exr-go-cube, f3-08-lab-setup, f3-08-lab-results, f3-08-misc-shapes, f3-08-misc-hole]
+figures: [f3-08-opening, f3-08-predict, f3-08-two-boxes, f3-08-region-boxes, f3-08-box-splitter, f3-08-cube-check, f3-08-theorem-limits, f3-08-any-surface, f3-08-charge-outside, f3-08-small-box, f3-08-ball-field, f3-08-earth-gravity, f3-08-fluid-box, f3-08-pipe, f3-08-node-charge, f3-08-two-loops, f3-08-loop-splitter, f3-08-green-region, f3-08-green-rectangle, f3-08-bowl-disc, f3-08-circle-circulation, f3-08-faraday-loop, f3-08-wire-ampere, f3-08-wire-hole, f3-08-magnet-lines, f3-08-wmm-br, f3-08-exr-slab, f3-08-exr-shell-hole, f3-08-exr-two-layer, f3-08-exr-vortex-loops, f3-08-exr-coax, f3-08-exr-magnet-end, f3-08-lab-setup, f3-08-lab-results, f3-08-misc-shapes, f3-08-misc-hole]
 sims: []
 data: [wmm2025, prem]
 sources: [schey2005, feynman1964, purcell2013, griffiths2017, boas2006, riley2006, green1828, katz1979, dziewonski1981, chulliat2025, maxwell1865, crowe1967, cabrera1982, staacks2018]
