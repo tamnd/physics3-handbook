@@ -4392,6 +4392,55 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+
+# T1 Thermal Physics
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: '\theta'
+  name: Celsius temperature
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: T1
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: T1
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: T1
+
+# T1 chapter 1, Temperature
+- symbol: X
+  name: thermometric property, as a number in its own unit
+  dim: 1
+  unit: 1
+  home: T1/01-temperature
+- symbol: R
+  name: resistance of a sensor
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: T1/01-temperature
+- symbol: A
+  name: first coefficient of the curve of a platinum sensor
+  dim: Θ^-1
+  unit: 1/K
+  home: T1/01-temperature
+- symbol: B
+  name: second coefficient of the curve of a platinum sensor
+  dim: Θ^-2
+  unit: 1/K^2
+  home: T1/01-temperature
 # A1 chapter 6, section 06 (part D)
 - symbol: n_\mathrm{A}
   name: pixels from the hill to the tower in the photo from A

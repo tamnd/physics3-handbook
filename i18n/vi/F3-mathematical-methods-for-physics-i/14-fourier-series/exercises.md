@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/14-fourier-series/exercises.md
-source_hash: "e93b05c5"
+source_hash: "99d1814a"
 translator: agent
 reviewed_by: ""
 ---
@@ -94,4 +94,18 @@ Lấy 12 mẫu mỗi năm vào giữa các tháng, $t_k = (k - 1/2)/12$ tính b�
 
 ::: exercise exr:fsr-co2-quadratic {level=3 kind=data}
 Dùng 120 giá trị trung bình hằng tháng của `mauna-loa-co2` từ 2015 đến 2024. (a) Khớp parabol $a + bx + cx^2$, với $x = t - 2020$ tính bằng năm, bằng phương pháp bình phương tối thiểu. (b) Bỏ parabol đi, và tìm $A_1$ và $A_2$ bằng @eq:fsr-sampled-coefficients. So sánh chúng với @ex:fsr-co2-cycle. (c) Tìm giá trị hiệu dụng của các phần dư sau hai hoạ âm, và phần dư trung bình của mỗi năm. (d) Chương 10 tìm thấy một đường cong rõ ràng trong các giá trị trung bình hằng năm từ 1990 đến 2020. Đường cong có rõ ràng trong mười năm này không? Thay vào đó, các phần dư cho thấy điều gì?
+:::
+
+## Bài thực hành
+
+::: exercise exr:fsr-lab-predict {level=1 kind=computation}
+Trước khi bạn phát sóng vuông của @lab:fsr-square-wave, các sóng sin cho các độ cao trung bình $H_1 = 9{,}16$, $H_3 = 89{,}7$, $H_5 = 106{,}0$ và $H_7 = 96{,}9$. (a) Dự đoán tỉ số $P_3/P_1$ của các vạch của sóng vuông, và cho nó theo đêxiben. (b) Vạch nào của phổ cao nhất? (c) So sánh (a) với giá trị đo được $3{,}207(5)$.
+:::
+
+::: exercise exr:fsr-lab-sawtooth {level=2 kind=computation}
+Điện thoại A của @lab:fsr-square-wave phát một sóng răng cưa \qty{200}{Hz} có cùng đỉnh và ở cùng âm lượng. Các hệ số của nó là $\lvert b_n\rvert = 2A/(n\pi)$ với mọi $n$. (a) Những vạch nào xuất hiện trong phổ? (b) Một sóng sin có đỉnh $A$ cho độ cao $H_n$, nên hoạ âm $n$ cho $P_n = (\lvert b_n\rvert/A)\,H_n$. Dự đoán $P_1$ và $P_3$ với các độ cao của @exr:fsr-lab-predict, và so sánh chúng với các giá trị của sóng vuông. (c) Chứng tỏ rằng $P_3/P_1$ như nhau cho hai sóng. Điều gì trên màn hình phân biệt được hai sóng?
+:::
+
+::: exercise exr:fsr-lab-bins {level=2 kind=context}
+Điện thoại B của @lab:fsr-square-wave lấy 4096 mẫu với 48000 mẫu mỗi giây, và phổ của nó có các điểm cách nhau \qty{11.72}{Hz}. (a) Một bản ghi dài bao lâu, và nó chứa bao nhiêu chu kì của \qty{200}{Hz}? (b) Các tần số 200, 600, 1000 và \qty{1400}{Hz} rơi vào đâu, tính theo các bước \qty{11.72}{Hz}? (c) Với một cửa sổ Hann, như trong @fig:fsr-lab-spectrum, một vạch rơi cách điểm gần nhất một phần $\delta$ của một bước sẽ đọc thấp đi một thừa số $\operatorname{sinc}\delta/(1 - \delta^2)$, với $\operatorname{sinc}\delta = \sin(\pi\delta)/(\pi\delta)$. Tìm thừa số ở \qty{200}{Hz} và ở \qty{1400}{Hz}, và ảnh hưởng của nó lên $P_7/P_1$. (d) Vì sao @eq:fsr-lab-ratio loại bỏ sai số này? (e) Âm nào gần \qty{200}{Hz} đặt mọi hoạ âm lên một điểm?
 :::

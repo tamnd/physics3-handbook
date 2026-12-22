@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/14-fourier-series/solutions.md
-source_hash: "0be8221e"
+source_hash: "02849968"
 translator: agent
 reviewed_by: ""
 ---
@@ -256,4 +256,46 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 
 ::: hint exr:fsr-co2-quadratic
 Thêm cột thứ ba $x_i^2$ vào ma trận của phép khớp của @eq:mtx-normal, và giải ba phương trình chuẩn. Với $x$ có tâm tại 2020, các tổng của các luỹ thừa bậc lẻ của $x$ bằng không, nên $b$ là độ dốc của đường thẳng. Sau đó làm các bước của @ex:fsr-co2-cycle trên các phần dư mới.
+:::
+
+## Bài thực hành
+
+::: answer exr:fsr-lab-predict
+(a) $P_3/P_1 = 3{,}26$, tức là 10,3 dB. (b) Hoạ âm 3, ở \qty{600}{Hz}. (c) Cao hơn tỉ số đo được 1,8 phần trăm.
+:::
+
+::: solution exr:fsr-lab-predict
+(a) Sóng vuông có $A_3/A_1 = 1/3$, và chuỗi đo nhân hoạ âm $n$ với $H_n$. Vậy $P_3/P_1 = (1/3)(H_3/H_1) = (1/3)(89{,}7/9{,}16) = 3{,}26$, và $20\log_{10} 3{,}26 = 10{,}3$ dB theo @eq:fsr-decibels.
+
+(b) Các vạch đi theo $H_n/n$: 9,16, 29,9, 21,2 và 13,8 với $n = 1$, 3, 5 và 7. Hoạ âm 3 cao nhất, và hoạ âm cơ bản thấp nhất.
+
+(c) Giá trị đo được $3{,}207(5)$ thấp hơn 3,26 là 1,8 phần trăm. Dự đoán dùng $H_3/H_1$, có sai số 2,0 phần trăm từ độ tản mạn của các sóng sin, nên hai giá trị phù hợp trong một độ bất định.
+:::
+
+::: answer exr:fsr-lab-sawtooth
+(a) Các vạch ở mọi bội của \qty{200}{Hz}. (b) $P_1 = 5{,}83$ và $P_3 = 19{,}0$, bằng một nửa các giá trị của sóng vuông. (c) Tỉ số bằng $H_3/(3H_1)$ cho cả hai. Các vạch ở 400, 800 và \qty{1200}{Hz}, và độ cao bằng một nửa, phân biệt chúng.
+:::
+
+::: solution exr:fsr-lab-sawtooth
+(a) Sóng răng cưa không có đối xứng nửa sóng, nên nó có mọi hoạ âm, cả các hoạ âm chẵn. Các vạch ở 400, 800 và \qty{1200}{Hz} bây giờ mạnh bằng $1/n$ nhân với chuỗi đo, không thấp hơn 36 dB.
+
+(b) $P_1 = (2/\pi) \times 9{,}16 = 5{,}83$ và $P_3 = 2/(3\pi) \times 89{,}7 = 19{,}0$. Sóng vuông cho $(4/\pi) \times 9{,}16 = 11{,}7$ và $4/(3\pi) \times 89{,}7 = 38{,}1$, gấp đôi, vì $4A/(n\pi)$ bằng hai lần $2A/(n\pi)$.
+
+(c) Với cả hai sóng $\lvert b_3\rvert/\lvert b_1\rvert = 1/3$, nên $P_3/P_1 = H_3/(3H_1) = 3{,}26$. Chỉ với các vạch lẻ, bạn không phân biệt được hai sóng. Các vạch chẵn phân biệt được, và độ cao của hoạ âm cơ bản cũng vậy, nếu âm lượng giữ nguyên.
+:::
+
+::: answer exr:fsr-lab-bins
+(a) \qty{85.3}{ms}, 17,07 chu kì. (b) 17,07, 51,2, 85,33 và 119,47 bước. (c) 0,997 và 0,867; $P_7/P_1$ đọc thấp đi 13 phần trăm. (d) Sóng sin ở mỗi tần số rơi vào cùng chỗ giữa các điểm. (e) \qty{199.2}{Hz}.
+:::
+
+::: solution exr:fsr-lab-bins
+(a) $4096/48000 = \qty{85.33}{ms}$, và $\qty{85.33}{ms} \times \qty{200}{Hz} = 17{,}07$ chu kì.
+
+(b) Bước là $48000/4096 = \qty{11.71875}{Hz}$. Vậy \qty{200}{Hz} rơi vào $200 \times 4096/48000 = 17{,}07$ bước, và 600, 1000 và \qty{1400}{Hz} rơi vào 51,2, 85,33 và 119,47 bước.
+
+(c) Ở \qty{200}{Hz}, $\delta = 0{,}07$ và thừa số là $0{,}997$. Ở \qty{1400}{Hz}, $\delta = 0{,}47$ và thừa số là $0{,}867$. Vậy $P_7/P_1$ đọc ra bằng $0{,}867/0{,}997 = 0{,}870$ giá trị của nó, thấp đi 13 phần trăm.
+
+(d) Sóng sin \qty{1400}{Hz} rơi vào cùng chỗ, nên $H_7$ đọc thấp đi 13 phần trăm với cùng thừa số. Trong @eq:fsr-lab-ratio thừa số xuất hiện trong $P_7$ và trong $H_7$, và nó triệt tiêu. Điều tương tự đúng với đáp ứng của loa, micrô và căn phòng.
+
+(e) Một âm đúng 17 bước, $17 \times 48000/4096 = \qty{199.2}{Hz}$, đặt hoạ âm $n$ lên điểm $17n$, nên $\delta = 0$ với mọi hoạ âm.
 :::

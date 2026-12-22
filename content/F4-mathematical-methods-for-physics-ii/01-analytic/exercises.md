@@ -55,3 +55,33 @@ For the pair of line charges of @eq:anf-pair, with $+\lambda$ at $-a$ and $-\lam
 $$ \frac{\partial u}{\partial r} = \frac{1}{r}\frac{\partial v}{\partial \theta} , \qquad \frac{\partial v}{\partial r} = -\frac{1}{r}\frac{\partial u}{\partial \theta} , $$
 with $f'(z) = e^{-i\theta}(u_r + iv_r)$. (b) Use them to show that $\ln z = \ln r + i\theta$ is analytic off its cut, with $(\ln z)' = 1/z$. (c) Do the same for $\sqrt{z} = \sqrt{r}\,e^{i\theta/2}$, and find its derivative.
 :::
+
+## Flows, maps and edges
+
+::: exercise exr:anf-half-body {level=2 kind=computation}
+A uniform flow at $U = \qty{0.20}{m/s}$ along $x$ meets a source that puts out $m = \qty{0.020}{m^2/s}$ at the origin. (a) Write the complex potential and find the stagnation point. (b) The streamline through the stagnation point divides the liquid of the source from the liquid of the stream; it is the wall of a long body round the source. Find its value of $\psi$, with the principal value of $\ln z$. (c) Find the half-width of the body at $x = 0$ and its width far downstream.
+:::
+
+::: exercise exr:anf-lift {level=3 kind=derivation}
+For the flow of @eq:anf-circulation: (a) Show that the speed on the wall is $q = |2U\sin\theta + \Gamma/(2\pi a)|$. (b) Write the pressure on the wall with Bernoulli's law. (c) The force per unit length on the cylinder is $\mathbf{F} = -\int_0^{2\pi} p\,(\cos\theta, \sin\theta)\,a\,\mathrm{d}\theta$. Show that $F_x = 0$ and $F_y = \rho U\Gamma$. (d) Find the lift per metre on a cylinder of radius \qty{5.0}{cm} in air of density \qty{1.20}{kg/m^3} at $U = \qty{10}{m/s}$, with $\Gamma = 2\pi Ua$ as in @fig:anf-circulation.
+:::
+
+::: exercise exr:anf-outside-corner {level=2 kind=computation}
+Water flows round the outside of a right-angled step, so that it fills the region $0 < \theta < 270^\circ$. (a) Show that the walls $\theta = 0$ and $\theta = 270^\circ$ are streamlines of $\Phi = Az^{2/3}$ with a real $A$. (b) The speed at \qty{1.0}{cm} from the corner is \qty{0.50}{m/s}. Find the speed at \qty{1.0}{mm} and at \qty{0.10}{mm}. (c) Find the pressure at \qty{0.10}{mm} from the corner, below the pressure at \qty{1.0}{cm}, for an ideal flow of density \qty{1000}{kg/m^3}. Why does a real flow leave the wall at such a corner?
+:::
+
+::: exercise exr:anf-joukowski-ellipse {level=1 kind=computation}
+Take $a = \qty{1.0}{cm}$ in @eq:anf-joukowski. (a) Find the image of the circle $|z| = \qty{1.25}{cm}$. (b) The flow $U(z + R^2/z)$ past the cylinder of radius $R = \qty{1.25}{cm}$, carried by the map, is the flow past the elliptic cylinder of (a), at the same speed $U$ far away. Use the chain rule of @sec:anf-conformal to find the speed at the top of the ellipse, in units of $U$.
+:::
+
+::: exercise exr:anf-coax-field {level=2 kind=derivation}
+A coaxial cable has a fixed outer radius $b$ and a fixed voltage $V$ between its conductors. (a) Show that the field at the surface of the inner conductor is $V/\bigl(a\ln(b/a)\bigr)$. (b) Find the radius $a$ that makes this field least. (c) For $b = \qty{1.47}{mm}$ and $V = \qty{1.0}{kV}$, find the least field and compare it with the field for $a = \qty{0.45}{mm}$.
+:::
+
+::: exercise exr:anf-graphite-current {level=2 kind=data}
+In @lab:anf-graphite-potential a meter in series with the battery reads the current $I = \qty{0.42}{mA}$. (a) Use the image of the sheet under $w = \ln z$ to show that the resistance of the sheet between the electrodes is $R_\mathrm{s}\ln(b/a)/2\pi$, where $R_\mathrm{s}$ is the resistance of a square of the sheet. (b) Find $R_\mathrm{s}$ from the readings $V_a$ and $V_b$ of the lab. (c) Predict the current with a disc of radius \qty{1.0}{cm} and the same voltage between the electrodes.
+:::
+
+::: exercise exr:anf-strip-charge {level=3 kind=derivation}
+For the charged strip of @eq:anf-strip: (a) Show that close above the strip, at $z = x + i0$ with $|x| < c$, $\sqrt{z^2 - c^2} = i\sqrt{c^2 - x^2}$, and find the field there. (b) Find the charge per unit area on the strip, on both faces together. (c) Show that it adds up to $\lambda$. (d) For $\lambda = \qty{1.0}{nC/m}$ and $c = \qty{1.0}{cm}$, find it at the middle and at \qty{0.10}{mm} from an edge.
+:::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/exercises.md
-source_hash: "336f5f93"
+source_hash: "59d75cd5"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,4 +58,34 @@ Với cặp điện tích dây của @eq:anf-pair, với $+\lambda$ tại $-a$ v
 (a) Viết $z = re^{i\theta}$ và chỉ ra rằng các phương trình Cauchy-Riemann có dạng cực
 $$ \frac{\partial u}{\partial r} = \frac{1}{r}\frac{\partial v}{\partial \theta} , \qquad \frac{\partial v}{\partial r} = -\frac{1}{r}\frac{\partial u}{\partial \theta} , $$
 với $f'(z) = e^{-i\theta}(u_r + iv_r)$. (b) Dùng chúng để chỉ ra rằng $\ln z = \ln r + i\theta$ là giải tích ngoài lát cắt của nó, với $(\ln z)' = 1/z$. (c) Làm tương tự với $\sqrt{z} = \sqrt{r}\,e^{i\theta/2}$, và tìm đạo hàm của nó.
+:::
+
+## Dòng chảy, ánh xạ và mép
+
+::: exercise exr:anf-half-body {level=2 kind=computation}
+Một dòng chảy đều với $U = \qty{0.20}{m/s}$ dọc theo $x$ gặp một nguồn phát ra $m = \qty{0.020}{m^2/s}$ ở gốc tọa độ. (a) Viết thế phức và tìm điểm dừng. (b) Đường dòng qua điểm dừng ngăn chất lỏng của nguồn với chất lỏng của dòng chảy; nó là thành của một vật dài bao quanh nguồn. Tìm giá trị $\psi$ của nó, với giá trị chính của $\ln z$. (c) Tìm nửa bề rộng của vật tại $x = 0$ và bề rộng của nó ở xa phía hạ lưu.
+:::
+
+::: exercise exr:anf-lift {level=3 kind=derivation}
+Với dòng chảy của @eq:anf-circulation: (a) Chỉ ra rằng tốc độ trên thành là $q = |2U\sin\theta + \Gamma/(2\pi a)|$. (b) Viết áp suất trên thành bằng định luật Bernoulli. (c) Lực trên một đơn vị chiều dài tác dụng lên hình trụ là $\mathbf{F} = -\int_0^{2\pi} p\,(\cos\theta, \sin\theta)\,a\,\mathrm{d}\theta$. Chỉ ra rằng $F_x = 0$ và $F_y = \rho U\Gamma$. (d) Tìm lực nâng trên một mét của một hình trụ bán kính \qty{5.0}{cm} trong không khí có khối lượng riêng \qty{1.20}{kg/m^3} tại $U = \qty{10}{m/s}$, với $\Gamma = 2\pi Ua$ như trong @fig:anf-circulation.
+:::
+
+::: exercise exr:anf-outside-corner {level=2 kind=computation}
+Nước chảy vòng qua mặt ngoài của một bậc thềm vuông góc, nên nó lấp đầy miền $0 < \theta < 270^\circ$. (a) Chỉ ra rằng các thành $\theta = 0$ và $\theta = 270^\circ$ là các đường dòng của $\Phi = Az^{2/3}$ với một $A$ thực. (b) Tốc độ ở \qty{1.0}{cm} tới góc là \qty{0.50}{m/s}. Tìm tốc độ ở \qty{1.0}{mm} và ở \qty{0.10}{mm}. (c) Tìm áp suất ở \qty{0.10}{mm} tới góc thấp hơn áp suất ở \qty{1.0}{cm} bao nhiêu, với một dòng chảy lí tưởng có khối lượng riêng \qty{1000}{kg/m^3}. Vì sao một dòng chảy thật rời khỏi thành ở một góc như vậy?
+:::
+
+::: exercise exr:anf-joukowski-ellipse {level=1 kind=computation}
+Lấy $a = \qty{1.0}{cm}$ trong @eq:anf-joukowski. (a) Tìm ảnh của đường tròn $|z| = \qty{1.25}{cm}$. (b) Dòng chảy $U(z + R^2/z)$ qua hình trụ bán kính $R = \qty{1.25}{cm}$, được ánh xạ mang đi, là dòng chảy qua hình trụ elip của (a), với cùng tốc độ $U$ ở xa. Dùng quy tắc dây chuyền của @sec:anf-conformal để tìm tốc độ ở đỉnh của elip, theo đơn vị $U$.
+:::
+
+::: exercise exr:anf-coax-field {level=2 kind=derivation}
+Một cáp đồng trục có bán kính ngoài $b$ cố định và một hiệu điện thế $V$ cố định giữa các vật dẫn. (a) Chỉ ra rằng trường tại mặt của lõi là $V/\bigl(a\ln(b/a)\bigr)$. (b) Tìm bán kính $a$ làm cho trường này nhỏ nhất. (c) Với $b = \qty{1.47}{mm}$ và $V = \qty{1.0}{kV}$, tìm trường nhỏ nhất và so sánh nó với trường khi $a = \qty{0.45}{mm}$.
+:::
+
+::: exercise exr:anf-graphite-current {level=2 kind=data}
+Trong @lab:anf-graphite-potential một đồng hồ mắc nối tiếp với pin đọc dòng điện $I = \qty{0.42}{mA}$. (a) Dùng ảnh của tờ giấy qua $w = \ln z$ để chỉ ra rằng điện trở của tờ giấy giữa các điện cực là $R_\mathrm{s}\ln(b/a)/2\pi$, với $R_\mathrm{s}$ là điện trở của một hình vuông của tờ giấy. (b) Tìm $R_\mathrm{s}$ từ các số đọc $V_a$ và $V_b$ của bài thực hành. (c) Dự đoán dòng điện với một đĩa bán kính \qty{1.0}{cm} và cùng hiệu điện thế giữa các điện cực.
+:::
+
+::: exercise exr:anf-strip-charge {level=3 kind=derivation}
+Với dải tích điện của @eq:anf-strip: (a) Chỉ ra rằng ngay phía trên dải, tại $z = x + i0$ với $|x| < c$, $\sqrt{z^2 - c^2} = i\sqrt{c^2 - x^2}$, và tìm trường ở đó. (b) Tìm điện tích trên một đơn vị diện tích của dải, tính cả hai mặt. (c) Chỉ ra rằng tổng của nó bằng $\lambda$. (d) Với $\lambda = \qty{1.0}{nC/m}$ và $c = \qty{1.0}{cm}$, tìm nó ở giữa dải và ở \qty{0.10}{mm} tới một mép.
 :::

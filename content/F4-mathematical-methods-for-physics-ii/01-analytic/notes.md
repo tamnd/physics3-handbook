@@ -8,13 +8,17 @@ title: Notes
 The two equations between the parts of an analytic function appeared first in a study of fluids. Jean le Rond d'Alembert, in his essay on the resistance of fluids of 1752 [@dalembert1752], wrote the components of the velocity of a plane flow as two functions and found the two conditions between their partial derivatives that a steady flow without whirls and without sources must meet. Bernhard Riemann made the equations the base of a theory of functions in his doctoral thesis at Göttingen in 1851 [@riemann1851]. He defined a function of a complex variable by the demand that its derivative not depend on the direction, derived the two conditions from it, and showed that the real and imaginary parts then solve the Laplace equation and that such a function maps small figures to similar ones.
 :::
 
+::: note {for=history}
+The same essay of d'Alembert [@dalembert1752] found that a body in a steady ideal flow feels no resistance, a result that contradicted every experiment and became known as his paradox; the answer came only with the thin layer at the wall where the viscosity acts. Nikolai Joukowski, in 1910 [@joukowsky1910], used the map $z + a^2/z$ of @sec:anf-conformal to draw the profiles of wings from circles, so that the flow past a wing, and its lift, follow from the flow past a cylinder with circulation.
+:::
+
 ## Where it goes
 
-The second half of this chapter turns the complex potential into a tool: flows round a cylinder, conformal maps that carry a solved field to a new shape, and the field at an edge and in a coaxial cable. Chapter 2 integrates analytic functions along closed curves and turns the result into a way to compute real integrals and the responses of driven systems. Outside this volume, the complex potential returns for the fields of conductors in E4 Electrodynamics and for the ideal flows of M5 Fluid Mechanics, and analytic functions of the energy carry the scattering of Q2 Quantum Mechanics.
+Chapter 2 integrates analytic functions along closed curves and turns the result into a way to compute real integrals and the responses of driven systems. Outside this volume, the complex potential returns for the fields of conductors in E4 Electrodynamics and for the ideal flows of M5 Fluid Mechanics, and analytic functions of the energy carry the scattering of Q2 Quantum Mechanics.
 
 ## Data
 
-This part of the chapter uses no data set. The constant $\varepsilon_0$ is the CODATA 2022 value of `constants.yaml`.
+This chapter uses no data set. The constant $\varepsilon_0$ is the CODATA 2022 value of `constants.yaml`. The readings of @lab:anf-graphite-potential are simulated, from the model stated in the lab.
 
 ## Other books
 

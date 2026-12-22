@@ -1,0 +1,3 @@
+# The labels of figs/S14/s14-06-voyager-speed.py in Vietnamese.
+'year': 'năm'
+'Two graphs side by side of the speed v in km/s against the year, from 1990 to 2025, with one dot for each year. (a) The speed axis runs from 0 to 20. The dots form an almost flat row near 17 to 18. (b) The speed axis runs from 16.8 to 18.0. The dots fall from near 17.9 in 1990 to near 16.9 in 2025, steeply at first and then less and less steeply.': 'Hai đồ thị đặt cạnh nhau của tốc độ v theo km/s theo năm, từ 1990 đến 2025, mỗi năm một chấm. (a) Trục tốc độ chạy từ 0 đến 20. Các chấm tạo thành một hàng gần như nằm ngang ở khoảng 17 đến 18. (b) Trục tốc độ chạy từ 16,8 đến 18,0. Các chấm giảm từ gần 17,9 năm 1990 xuống gần 16,9 năm 2025, lúc đầu dốc, rồi càng về sau càng thoải.'

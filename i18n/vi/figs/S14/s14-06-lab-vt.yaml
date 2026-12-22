@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-06-lab-vt.py in Vietnamese.
+'carpet': 'thảm'
+'wooden floor': 'sàn gỗ'
+'smooth table': 'mặt bàn nhẵn'
+'A graph of the velocity v in m/s, from 0 to 1.1, against the time t in s, from 0 to 1.6. Three sets of dots with short error bars, each with a straight line fitted through it. The carpet line falls steeply from near 0.97 at 0 s to near 0.31 at 0.8 s. The wooden floor line falls from near 0.79 to near 0.41 at 1.5 s. The smooth table line falls least, from near 0.65 to near 0.51 at 1.5 s. Each line is marked with the name of its surface at its right end.': 'Một đồ thị của vận tốc v theo m/s, từ 0 đến 1,1, theo thời gian t theo s, từ 0 đến 1,6. Ba tập chấm với các thanh sai số ngắn, mỗi tập có một đường thẳng khớp qua các chấm. Đường của thảm giảm dốc từ gần 0,97 lúc 0 s xuống gần 0,31 lúc 0,8 s. Đường của sàn gỗ giảm từ gần 0,79 xuống gần 0,41 lúc 1,5 s. Đường của mặt bàn nhẵn giảm ít nhất, từ gần 0,65 xuống gần 0,51 lúc 1,5 s. Mỗi đường ghi tên mặt của nó ở đầu bên phải.'

@@ -2191,6 +2191,46 @@ entries:
     home: T1
     source: university textbooks
     note: Specific heat capacity is nhiệt dung riêng.
+  # T1, chapter 1
+  - en: thermal equilibrium
+    vi: cân bằng nhiệt
+    home: T1
+    source: GDPT 2018
+  - en: thermometer
+    vi: nhiệt kế
+    home: T1
+    source: GDPT 2018
+  - en: temperature scale
+    vi: thang nhiệt độ
+    home: T1
+    source: GDPT 2018
+    note: As in thang nhiệt độ Celsius and thang nhiệt độ Kelvin.
+  - en: absolute zero
+    vi: độ không tuyệt đối
+    home: T1
+    source: GDPT 2018
+  - en: constant-volume gas thermometer
+    vi: nhiệt kế khí đẳng tích
+    home: T1
+    source: university textbooks
+  - en: ideal-gas temperature scale
+    vi: thang nhiệt độ khí lí tưởng
+    home: T1
+    source: university textbooks
+  - en: International Temperature Scale
+    vi: Thang nhiệt độ quốc tế
+    home: T1
+    source: TCVN
+    note: ITS-90 is Thang nhiệt độ quốc tế 1990.
+  - en: triple point
+    vi: điểm ba
+    home: T1
+    source: university textbooks
+    note: The triple point of water is điểm ba của nước.
+  - en: thermistor
+    vi: điện trở nhiệt
+    home: T1
+    source: university textbooks
   # Q1 (docs/plan/volumes/Q1.md); Q2 adds its terms with its chapters
   - en: classical physics
     vi: vật lí cổ điển
@@ -3202,6 +3242,10 @@ entries:
     vi: giao thoa kế
     home: A1
     source: university textbooks
+  - en: interferometer
+    vi: giao thoa kế
+    home: F2
+    source: university textbooks
   - en: baseline
     vi: đường đáy
     home: A1
@@ -4191,6 +4235,64 @@ entries:
     home: F2
     source: university textbooks
     note: the flash of light that a particle makes in a phosphor such as zinc sulfide
+  # F2, chapter 5
+  - en: input quantity
+    vi: đại lượng đầu vào
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.50
+    note: TCVN 6165 has đại lượng đầu vào trong mô hình đo in full
+  - en: output quantity
+    vi: đại lượng đầu ra
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.51
+    note: TCVN 6165 has đại lượng đầu ra trong mô hình đo in full
+  - en: combined standard uncertainty
+    vi: độ bất định chuẩn tổng hợp
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.31
+    note: TCVN 6165 has độ không đảm bảo đo chuẩn tổng hợp
+  - en: uncertainty budget
+    vi: bảng tổng hợp độ bất định
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.33
+    note: TCVN 6165 has bảng tổng hợp độ không đảm bảo đo
+  - en: uncertainty contribution
+    vi: thành phần độ bất định
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 5.1.3
+    note: the part u_i(y) of the uncertainty of the output that comes from one input
+  - en: relative standard uncertainty
+    vi: độ bất định chuẩn tương đối
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.32
+    note: TCVN 6165 has độ không đảm bảo đo chuẩn tương đối
+  - en: sensitivity coefficient
+    vi: hệ số độ nhạy
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 5.1.3
+  - en: correction factor
+    vi: hệ số hiệu chính
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), B.2.24
+  - en: cause-and-effect diagram
+    vi: sơ đồ nhân quả
+    home: F2
+    source: university textbooks
+    note: also called sơ đồ xương cá (fishbone diagram) or biểu đồ Ishikawa
+  - en: physical pendulum
+    vi: con lắc vật lí
+    home: F2
+    source: university textbooks
+  - en: absolute gravimeter
+    vi: trọng lực kế tuyệt đối
+    home: F2
+    source: translation of the English term
+    note: measures g from the free fall of a body, with no calibration against another site
+  - en: corner cube
+    vi: gương góc
+    home: F2
+    source: translation of the English term
+    note: three mirrors at right angles that send light back the way it came
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
