@@ -9,7 +9,7 @@ A larger swing has a longer path, but the force at each point is larger in the s
 :::
 
 ::: misconception mis:sho-force-at-middle (The force is largest in the middle, where the speed is largest)
-The force of a spring is $-kx$. It is zero in the middle, at $x = 0$, and largest in size at the turning points (@eq:sho, @sec:sho-restoring-force). The speed is the other way round: largest in the middle and zero at the turning points, as @eq:sho-energy shows. @fig:sho-misc-speed-force draws the two against the position. The force does not follow the speed. It follows the displacement and changes the speed: it speeds the body up on the way to the middle and slows it down on the way out.
+The force of a spring is $-kx$. It is zero in the middle, at $x = 0$, and largest in size at the turning points (@eq:sho, @sec:sho-restoring-force). With the speed it is the other way round: it is largest in the middle and zero at the turning points, as @eq:sho-energy shows. @fig:sho-misc-speed-force draws the two against the position. The force does not follow the speed. It follows the displacement and changes the speed. On the way to the middle it speeds the body up, and on the way out it slows it down.
 :::
 
 ::: figure fig:sho-misc-speed-force {fig=m2-01-misc-speed-force width=0.8}

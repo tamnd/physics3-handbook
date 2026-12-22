@@ -157,6 +157,14 @@ elif [ "$rc" != 1 ]; then
 fi
 echo "none"
 
+# A program that reads a public source must not send the name of this project: use "Mozilla/5.0 (data check)".
+step "generic User-Agent in the data programs"
+if grep -rnIiE 'user-agent.*physics3' --include='*.py' data figs scripts; then
+  echo "ci: the lines above send the name of the project to another site" >&2
+  exit 1
+fi
+echo "ok"
+
 if [ "$sims" = 1 ]; then
   # The Go modules of the handbook: the simulations of sims/ (github.com/tamnd/physics3-handbook/sims, sims/README.md)
   # and the code of the worked examples of examples/ (github.com/tamnd/physics3-handbook/examples).

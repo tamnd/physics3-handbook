@@ -20,7 +20,7 @@ A glider coasts on a level air track. The points are the speeds from a simulated
 
 ## Inertia and the first law
 
-A body keeps its velocity unless something acts on it. This property of matter is called **inertia**. The word comes from the Latin *iners*, "idle": a body does nothing to change its own motion. A body at rest stays at rest, and a body in motion goes on in a straight line at a constant speed. Rest is not special: it is motion with the velocity $\mathbf{v} = \mathbf{0}$.
+Lay a card on a glass, put a coin on the card, and flick the card away. The coin does not go with the card: it drops into the glass. A body keeps its velocity unless something acts on it, and the quick flick hardly acts on the coin. This property of matter is called **inertia**. The word comes from the Latin *iners*, "idle": a body does nothing to change its own motion. A body at rest stays at rest, and a body in motion goes on in a straight line at a constant speed. Rest is not special: it is motion with the velocity $\mathbf{v} = \mathbf{0}$.
 
 We call the action that changes the velocity of a body a force. @sec:force-and-mass shows how to measure a force. Here we need only the idea that each force comes from another body: the floor, the air, the string, the Earth. A body that is far from all other bodies has no force on it. A body may also have several forces on it that cancel, as a book on a table has.
 
@@ -36,7 +36,7 @@ Lean states the first law for a body whose position $\mathbf{r}(t)$ has the velo
 
 ## Inertial frames
 
-A velocity is always measured relative to a frame of reference: a set of axes and clocks fixed to some body, such as the ground or a car (Chapter 2 of this volume). The first law cannot hold in every frame. @fig:inertial-and-not shows why. A puck slides on smooth ice with nothing that pushes it sideways. Seen from the ground, it moves in a straight line at a constant speed, as the first law says. Seen from a turntable that turns above the ice, the same puck moves on a curve. In the frame of the turntable the velocity of the puck changes, but no body pushes the puck. The change comes from the turning of the frame, not from a force.
+A puck slides on smooth ice, and nothing pushes it sideways. Seen from the ground, it moves in a straight line at a constant speed, as the first law says. Seen from a turntable that turns above the ice, the same puck moves on a curve, as @fig:inertial-and-not shows. For the turntable the velocity of the puck changes, but no body pushes the puck. The change comes from the turning of the turntable, not from a force. A velocity is always measured relative to a frame of reference: a set of axes and clocks fixed to some body, such as the ground or a car (Chapter 2 of this volume). So the first law cannot hold in every frame, and we need a name for the frames in which it does.
 
 ::: figure fig:inertial-and-not {fig=m1-03-inertial-and-not width=1 alt="Two panels. Left: in the frame of the ground the path of a puck is a straight line with dots at equal spacing. Right: in the frame of a turning table the path of the same puck curls into a curve, with dots at unequal spacing."}
 One puck, two frames. (a) In the frame of the ground the puck moves in a straight line at \qty{0.50}{m/s}; the dots mark its place every \qty{0.2}{s}. (b) In the frame of a table that turns at 0.5 rad/s, the same motion is a curve. No force bends it: the frame turns under the puck.

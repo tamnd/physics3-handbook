@@ -58,7 +58,7 @@ The protons carry the same charge with a plus sign. Ten million coulombs sit in 
 
 ## Millikan's oil drops
 
-How do we know that charge comes in units, and how big the unit is? [Robert Millikan]{.idx key="Millikan, Robert"} measured the charge of single tiny [oil drops]{.idx key="oil-drop experiment"} between 1909 and 1913 [@millikan1913]. @fig:chg-millikan-apparatus shows his set-up.
+How do we know that charge comes in units, and how big is one unit? [Robert Millikan]{.idx key="Millikan, Robert"} measured the charge of single tiny [oil drops]{.idx key="oil-drop experiment"} between 1909 and 1913 [@millikan1913]. @fig:chg-millikan-apparatus shows his set-up.
 
 ::: figure fig:chg-millikan-apparatus {fig=e1-01-millikan-apparatus width=1 interactive=millikan-drop alt="A cross-section of the Millikan apparatus. An atomizer sprays oil drops into a chamber above two horizontal brass plates, 16 mm apart. A few drops fall through a small hole in the upper plate. A lamp lights the space between the plates from the side, and a microscope looks at it from the front, with two cross-hairs about one centimetre apart. A battery of about 3400 volts connects to the plates through a switch. An X-ray tube to the side can make ions in the air between the plates."}
 Millikan's apparatus, simplified from his drawing. Drops from the atomizer fall through a hole in the upper plate. The lamp makes each drop a bright point in the microscope. With the switch open the drop falls; with the plates at about $\qty{3400}{V}$ it rises. X-rays change the charge of the drop now and then. The plates are $\qty{16.00}{mm}$ apart.
@@ -72,7 +72,7 @@ A tiny drop reaches a constant speed almost at once, because the drag of the air
 The forces on one drop. (a) Falling with the plates off: the drag balances the weight. (b) Rising with the plates on: the electric force balances the weight and the drag, which now points down. At constant speed the net force is zero in both cases.
 :::
 
-At a constant falling speed $v_1$, the drag balances the weight $mg$ (less the small buoyancy of the air). At a constant rising speed $v_2$, the electric force balances the weight and the drag, which now points down:
+Millikan could time two speeds of a drop, and together they give its charge. At a constant falling speed $v_1$, the drag balances the weight $mg$ (less the small buoyancy of the air). At a constant rising speed $v_2$, the electric force balances the weight and the drag, which now points down:
 
 $$
 mg = 6\pi\eta a v_1, \qquad \frac{qV}{d} = mg + 6\pi\eta a v_2.

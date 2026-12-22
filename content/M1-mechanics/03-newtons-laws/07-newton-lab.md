@@ -2,7 +2,7 @@
 title: Lab
 ---
 
-This section has two labs. In the first, a bag of small bottles hangs from a string and pulls a toy cart, and a phone on the cart records the acceleration. You test the first law with the cart and no bag, and the second law with six pulling forces. In the second lab you use the data of a real race: you fit the sprinter model of @sec:equations-of-motion to the split times of the three medallists of the \qty{100}{m} final of Berlin, 2009. Write the report of each lab as Chapter 1 does: a value, its uncertainty, a check of the pattern of the data, and a comparison with an independent value.
+You can test two of Newton's laws on a kitchen table, with a toy cart, a phone and a few bottles of water. In the first lab of this section, a bag of small bottles hangs from a string and pulls the cart. The phone on the cart records the acceleration. You test the first law with the cart and no bag, and the second law with six pulling forces. In the second lab you use the data of a real race: you fit the sprinter model of @sec:equations-of-motion to the split times of the three medallists of the \qty{100}{m} final of Berlin, 2009. Write the report of each lab as Chapter 1 does: a value, its uncertainty, a check of the pattern of the data, and a comparison with an independent value.
 
 ::: lab lab:cart-second-law (A cart pulled by a hanging bag) {kind=home kit=phone}
 The goal is to measure the mass of a cart from its acceleration, with @eq:second-law, and to compare it with the mass on a kitchen scale.

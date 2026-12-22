@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-07-sphere.py in Vietnamese.
+'$\text{Earth: } \pi R_\oplus^2$': '$\text{Trái Đất: } \pi R_\oplus^2$'
+'$4\pi\,(1\ \mathrm{au})^2$': '$4\pi\,(1\ \mathrm{au})^2$'
+'$1\ \mathrm{au}$': '$1\ \mathrm{au}$'
+'not to scale': 'không theo tỉ lệ'
+'The Sun at the centre of a large dashed circle of radius 1 au, not to scale. Thin arrows go out from the Sun in all directions. A short thick arc on the circle is labelled one square metre, which gets F earth. A small disk on the circle is the Earth, which takes in the light on its disk of area pi R earth squared. A label gives the area of the whole sphere, 4 pi times 1 au squared.': 'Mặt Trời ở tâm một đường tròn nét đứt lớn bán kính 1 au, không theo tỉ lệ. Các mũi tên mảnh đi ra từ Mặt Trời theo mọi hướng. Một cung ngắn và đậm trên đường tròn ghi một mét vuông, nhận F Trái Đất. Một đĩa nhỏ trên đường tròn là Trái Đất, nhận ánh sáng trên đĩa của nó, có diện tích pi R Trái Đất bình phương. Một nhãn cho diện tích của cả mặt cầu, 4 pi nhân 1 au bình phương.'

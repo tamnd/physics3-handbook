@@ -4743,6 +4743,16 @@
   dim: T
   unit: s
   home: T1
+- symbol: Q
+  name: heat
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: U
+  name: internal energy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
 
 # T1 chapter 1, Temperature
 - symbol: X
@@ -5042,6 +5052,83 @@
   dim: 1
   unit: 1
   home: B1/03-bounces-and-collisions
+
+# A1 chapter 7, sections 01 to 03 (part A)
+
+- symbol: F_\oplus
+  name: solar constant
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/07-the-sun-as-a-star
+  chapters: [A1/04-light-and-telescopes]
+- symbol: T_\mathrm{eff}
+  name: effective temperature of a star
+  dim: Θ
+  unit: K
+  home: A1/07-the-sun-as-a-star
+- symbol: x
+  name: ratio of lead-206 to lead-204
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: y
+  name: ratio of lead-207 to lead-204
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: \mu
+  name: ratio of uranium-238 to lead-204 today
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: k
+  name: ratio of uranium-238 to uranium-235 today
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: \lambda_8
+  name: decay constant of uranium-238
+  dim: T^-1
+  unit: 1/s
+  home: A1/07-the-sun-as-a-star
+- symbol: \lambda_5
+  name: decay constant of uranium-235
+  dim: T^-1
+  unit: 1/s
+  home: A1/07-the-sun-as-a-star
+- symbol: t_\mathrm{KH}
+  name: Kelvin-Helmholtz time
+  dim: T
+  unit: s
+  home: A1/07-the-sun-as-a-star
+
+# A1 chapter 7, sections 04 and 05 (part B)
+
+- symbol: \alpha
+  name: fine-structure constant
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: P
+  name: pressure of a gas in a star
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: A1/07-the-sun-as-a-star
+- symbol: \bar m
+  name: mean mass of a particle of a gas
+  dim: M
+  unit: kg
+  home: A1/07-the-sun-as-a-star
+- symbol: N
+  name: number of steps of a random walk
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: \Phi
+  name: flux of neutrinos, the number through a unit area each second
+  dim: L^-2 T^-1
+  unit: m^-2 s^-1
+  home: A1/07-the-sun-as-a-star
 - symbol: f_i
   name: energy factor of nutrient i, the food energy of each gram
   dim: L^2 T^-2

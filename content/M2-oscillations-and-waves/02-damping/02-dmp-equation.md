@@ -2,7 +2,7 @@
 title: The damped oscillator
 ---
 
-We now add the linear drag of @eq:dmp-linear-drag to the mass on a spring and solve the new equation of motion. The method, a [trial exponential]{.idx key="exponential trial solution"} with a complex exponent, works for every linear equation of this volume.
+Let a mass on a spring move in oil, and its swings shrink. To find how they shrink, we add the linear drag of @eq:dmp-linear-drag to the forces on the mass and solve the new equation of motion. The method, a [trial exponential]{.idx key="exponential trial solution"} with a complex exponent, works for every linear equation of this volume.
 
 ## The equation of motion
 
@@ -66,7 +66,7 @@ so $\tan\varphi = \gamma/(2\omega_\mathrm{d})$ and $A = x_0/\cos\varphi$. The en
 
 ## The roots in the complex plane
 
-The two roots are a good map of the motion. Their real part, $-\gamma/2$, is the rate at which the envelope falls, and their imaginary part, $\pm\omega_\mathrm{d}$, is the angular frequency. For weak damping
+You can read the motion from the place of the two roots in the complex plane. Their real part, $-\gamma/2$, is the rate at which the envelope falls, and their imaginary part, $\pm\omega_\mathrm{d}$, is the angular frequency. For weak damping
 $$ |s_\pm|^2 = \frac{\gamma^2}{4} + \omega_\mathrm{d}^2 = \omega_0^2 , $$
 so as $\gamma$ grows from 0 the roots move from $\pm i\omega_0$ round a circle of radius $\omega_0$, @fig:dmp-root-locus. They meet on the real axis at $-\omega_0$ when $\gamma = 2\omega_0$. With more damping they split along the real axis, one toward 0 and the other far to the left.
 
@@ -78,7 +78,7 @@ The roots $s_\pm$ of @eq:dmp-characteristic in the complex plane, in units of $\
 
 By @eq:dmp-omega-d, $\omega_\mathrm{d} = \omega_0\sqrt{1 - \gamma^2/4\omega_0^2}$. For weak damping the square root is close to 1, and with $\sqrt{1 - u} \approx 1 - u/2$,
 $$ \frac{\omega_\mathrm{d}}{\omega_0} \approx 1 - \frac{\gamma^2}{8\omega_0^2} . $$ {#eq:dmp-shift}
-The change is of second order in $\gamma$, while the decay of the amplitude is of first order.
+The change is of second order in $\gamma$, while the decay of the amplitude is of first order. So you see a small damping in the amplitude long before you can measure it in the period.
 
 ::: example ex:dmp-frequency-shift (An oscillator that decays fast keeps its period)
 An oscillator has $\gamma = \omega_0/5$. By how much is its period longer than with no damping, and how much of its amplitude does it keep in each period?

@@ -1,12 +1,12 @@
 ---
 title: Chuyển động lăn
 source: content/M1-mechanics/08-rotation/06-rolling.md
-source_hash: "eb837f2b"
+source_hash: "7481b1b8"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Một bánh xe, một quả cầu và một cái lon trên mặt dốc làm hai việc cùng lúc. Tâm của vật chuyển động dọc theo mặt đất, và vật quay quanh tâm. Trong mục này, hai chuyển động được gắn với nhau bằng một điều kiện: vật không trượt trên mặt đất. Với điều kiện này, ta có thể tìm tốc độ của một vật lăn, năng lượng trong chuyển động quay của nó, và thứ tự về đích trong cuộc đua của @fig:rolling-race-opening.
+Hãy đạp xe qua một vũng nước rồi nhìn lại vệt bánh xe trên đoạn đường khô phía sau. Lốp ướt in lại rõ từng đường gân, không hề bị nhòe. Chiếc xe chạy vài mét mỗi giây, nhưng phần cao su chạm đường lại không trượt trên mặt đường. Chỉ một điều kiện này gắn chuyển động của tâm với chuyển động quay của bánh xe. Nhờ nó ta tìm được tốc độ của một vật lăn, năng lượng trong chuyển động quay của nó, và thứ tự về đích trong cuộc đua của @fig:rolling-race-opening.
 
 ## Lăn không trượt
 
@@ -17,7 +17,7 @@ Một vật tròn bán kính $R$ lăn trên một mặt phẳng. Nếu điểm c
 $$ v_\mathrm{cm} = \omega R , \qquad a_\mathrm{cm} = \alpha R . $$ {#eq:rolling-condition}
 :::
 
-@eq:rolling-condition trông giống @eq:v-omega-r, nhưng nó nói một điều khác. Trong @eq:v-omega-r, trục cố định và $v$ là tốc độ của một điểm trên vành. Ở đây trục chuyển động, và $v_\mathrm{cm}$ là tốc độ của trục. Một bánh xe quay tít trên mặt băng, hay một ô tô bị trượt khi bánh xe bị khóa, không tuân theo @eq:rolling-condition.
+@eq:rolling-condition trông giống @eq:v-omega-r, nhưng ý nghĩa thì khác. Trong @eq:v-omega-r, trục cố định và $v$ là tốc độ của một điểm trên vành. Ở đây trục chuyển động, và $v_\mathrm{cm}$ là tốc độ của trục. Một bánh xe quay tít trên mặt băng, hay một ô tô bị trượt khi bánh xe bị khóa, không tuân theo @eq:rolling-condition.
 
 Vận tốc của mỗi điểm của một vật lăn là tổng của hai phần, như @fig:rolling-contact-point cho thấy. Phần thứ nhất là vận tốc $\mathbf{v}_\mathrm{cm}$ của tâm, như nhau cho mọi điểm. Phần thứ hai là vận tốc của chuyển động quay quanh tâm: độ lớn của nó là $\omega r'$ ở khoảng cách $r'$ đến tâm, và nó vuông góc với bán kính. Ở đáy của vật, hai phần ngược chiều nhau và triệt tiêu: $v_\mathrm{cm} - \omega R = 0$. Ở đỉnh, chúng cùng chiều, và tốc độ là $2v_\mathrm{cm}$. Đỉnh của bánh xe đạp chuyển động nhanh gấp đôi chiếc xe, vì thế trong một tấm ảnh, các nan hoa ở trên bị nhòe còn các nan hoa ở dưới thì rõ nét.
 
@@ -25,7 +25,7 @@ Vận tốc của mỗi điểm của một vật lăn là tổng của hai ph�
 Vận tốc của bốn điểm trên vành một bánh xe đang lăn. (a) Chuyển động của tâm: mọi điểm chuyển động với $\mathbf{v}_\mathrm{cm}$. (b) Chuyển động quay quanh tâm: mỗi điểm của vành chuyển động với tốc độ $\omega R = v_\mathrm{cm}$ dọc theo vành. (c) Tổng: điểm tiếp xúc P đứng yên, đỉnh chuyển động với tốc độ $2v_\mathrm{cm}$, và mỗi vận tốc vuông góc với đường nối từ P.
 :::
 
-Có một cách ngắn hơn để thấy cùng kết quả. Tại mỗi thời điểm, vật [quay quanh điểm tiếp xúc]{.idx key="điểm tiếp xúc!của vật lăn"} P với vận tốc góc $\omega$. Mỗi điểm chuyển động vuông góc với đường nối từ P, với tốc độ bằng $\omega$ nhân với khoảng cách của nó đến P. Điểm P thay đổi từ thời điểm này sang thời điểm khác, nhưng tại mỗi thời điểm nó đứng yên.
+Bạn có thể thấy cùng kết quả đó bằng một cách ngắn hơn. Tại mỗi thời điểm, vật [quay quanh điểm tiếp xúc]{.idx key="điểm tiếp xúc!của vật lăn"} P với vận tốc góc $\omega$. Mỗi điểm chuyển động vuông góc với đường nối từ P, với tốc độ bằng $\omega$ nhân với khoảng cách của nó đến P. Điểm P thay đổi từ thời điểm này sang thời điểm khác, nhưng tại mỗi thời điểm nó đứng yên.
 
 Một điểm trên vành vạch ra một đường cong gọi là [đường cycloid]{.idx}, như trong @fig:cycloid. Gọi $\phi = \omega t$ là góc mà bánh xe đã quay kể từ lúc điểm đó ở dưới cùng. Khi đó tâm ở $x = R\phi$, và điểm đó ở
 $$ x = R(\phi - \sin\phi) , \qquad y = R(1 - \cos\phi) . $$
@@ -51,14 +51,14 @@ Tỉ số $I_\mathrm{cm}/MR^2$ chỉ phụ thuộc vào hình dạng của vật
 
 ## Lăn xuống dốc
 
-Một vật lăn không trượt từ trạng thái nghỉ xuống một mặt dốc nghiêng góc $\theta$. Ba lực tác dụng lên nó: trọng lực $M\mathbf{g}$, phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ của mặt dốc, như @fig:rolling-slope-fbd cho thấy. Phản lực pháp tuyến và lực ma sát đặt tại điểm tiếp xúc. Điểm này không chuyển động trong lúc lực tác dụng lên nó, nên không lực nào trong hai lực đó sinh công lên vật. Chỉ trọng lực sinh công. Vật là vật rắn, nên cơ năng không đổi.
+Một vật lăn không trượt từ trạng thái nghỉ xuống một mặt dốc nghiêng góc $\theta$. Ba lực tác dụng lên nó: trọng lượng $M\mathbf{g}$, phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ của mặt dốc, như @fig:rolling-slope-fbd cho thấy. Phản lực pháp tuyến và lực ma sát đặt tại điểm tiếp xúc. Điểm này không chuyển động trong lúc lực tác dụng lên nó, nên không lực nào trong hai lực đó sinh công lên vật. Chỉ trọng lượng sinh công. Vật là vật rắn, nên cơ năng không đổi.
 
 ::: figure fig:rolling-slope-fbd {fig=m1-08-rolling-slope-fbd width=0.8}
-Một vật lăn xuống một mặt dốc nghiêng góc $\theta$, với ba lực tác dụng lên nó. Trọng lực $M\mathbf{g}$ đặt tại tâm. Phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ hướng lên dốc đặt tại điểm tiếp xúc P.
+Một vật lăn xuống một mặt dốc nghiêng góc $\theta$, với ba lực tác dụng lên nó. Trọng lượng $M\mathbf{g}$ đặt tại tâm. Phản lực pháp tuyến $\mathbf{F}_N$ và lực ma sát $\mathbf{F}_f$ hướng lên dốc đặt tại điểm tiếp xúc P.
 :::
 
 ::: derivation der:rolling-acceleration (Gia tốc của một vật lăn trên mặt dốc)
-Vật bắt đầu từ trạng thái nghỉ và lăn được quãng đường $s$ dọc theo mặt dốc, nên tâm của nó hạ xuống một độ cao $h = s\sin\theta$. Trọng lực sinh công $Mgh$, và với @eq:rolling-energy
+Vật bắt đầu từ trạng thái nghỉ và lăn được quãng đường $s$ dọc theo mặt dốc, nên tâm của nó hạ xuống một độ cao $h = s\sin\theta$. Trọng lượng sinh công $Mgh$, và với @eq:rolling-energy
 $$ Mgs\sin\theta = \tfrac12 Mv_\mathrm{cm}^2\left(1 + \frac{I_\mathrm{cm}}{MR^2}\right) . $$
 Lấy đạo hàm theo thời gian. Ở vế trái, $\mathrm{d}s/\mathrm{d}t = v_\mathrm{cm}$. Ở vế phải, $\mathrm{d}(v_\mathrm{cm}^2)/\mathrm{d}t = 2v_\mathrm{cm}a_\mathrm{cm}$. Chia cho $Mv_\mathrm{cm}$:
 $$ a_\mathrm{cm} = \frac{g\sin\theta}{1 + I_\mathrm{cm}/MR^2} . $$ {#eq:rolling-acceleration}
@@ -68,13 +68,13 @@ $$ a_\mathrm{cm} = \frac{g\sin\theta}{1 + I_\mathrm{cm}/MR^2} . $$ {#eq:rolling-
 Lean kiểm tra phép suy luận này từ năng lượng tại mỗi thời điểm. Vật có khối lượng $M > 0$, bán kính $R \neq 0$ và mômen quán tính $I_\mathrm{cm} \ge 0$. Quãng đường $s$, tốc độ $v_\mathrm{cm}$ và gia tốc $a_\mathrm{cm}$ của tâm vật là của cùng một chuyển động dọc theo mặt dốc. Lean giả thiết rằng $Mgs\sin\theta = \tfrac12 Mv_\mathrm{cm}^2 + \tfrac12 I_\mathrm{cm}(v_\mathrm{cm}/R)^2$ tại mỗi thời điểm. Lean chứng minh rằng @eq:rolling-acceleration đúng tại mỗi thời điểm có $v_\mathrm{cm} \neq 0$. Đây là điều kiện của bước chia cho $Mv_\mathrm{cm}$ ở trên.
 :::
 
-Gia tốc không đổi, và nó nhỏ hơn gia tốc $g\sin\theta$ của một khối trượt không ma sát. Khối lượng và bán kính không có mặt trong kết quả. Chỉ hình dạng có ảnh hưởng, qua tỉ số $I_\mathrm{cm}/MR^2$. Một vật có khối lượng tập trung gần trục lăn nhanh, và một vật có khối lượng ở vành lăn chậm, như @fig:rolling-a-vs-shape cho thấy. Trong mọi vật tròn, vành mỏng là chậm nhất, với $a = \tfrac12 g\sin\theta$. Một quả cầu đặc bằng chì và một quả cầu đặc bằng gỗ đến chân dốc cùng lúc, và một vành lớn với một vành nhỏ cũng vậy.
+Gia tốc không đổi, và nó nhỏ hơn gia tốc $g\sin\theta$ của một khối trượt không ma sát. Khối lượng và bán kính không có mặt trong kết quả. Chỉ hình dạng có ảnh hưởng, qua tỉ số $I_\mathrm{cm}/MR^2$. Một vật có khối lượng tập trung gần trục lăn nhanh, và một vật có khối lượng ở vành lăn chậm, như @fig:rolling-a-vs-shape cho thấy. Trong mọi vật lăn bằng vành ngoài của mình, vành mỏng là chậm nhất, với $a = \tfrac12 g\sin\theta$. Một quả cầu đặc bằng chì và một quả cầu đặc bằng gỗ đến chân dốc cùng lúc, và một vành lớn với một vành nhỏ cũng vậy.
 
 ::: figure fig:rolling-a-vs-shape {fig=m1-08-rolling-a-vs-shape width=1 interactive=rolling-a-vs-shape}
 Gia tốc của một vật lăn xuống dốc, tính theo phần của $g\sin\theta$, theo tỉ số $I_\mathrm{cm}/MR^2$ của hình dạng. Bốn vật đua của phần mở đầu nằm trên đường cong. Một khối trượt không ma sát nằm ở đầu bên trái, tại 1.
 :::
 
-Đây là lời giải cho câu hỏi mở đầu. Lon đầy thắng vì súp trong lon không quay cùng lon. Súp là chất lỏng, và thành lon trượt qua nó với ma sát nhỏ. Trong thời gian ngắn của cuộc đua, thành lon không làm súp quay được, nên súp đi xuống dốc mà không quay, giống như một khối trượt không ma sát. Chỉ phần thép của lon quay. Với một lon $\qty{0.45}{kg}$ có $\qty{0.05}{kg}$ thép, $I_\mathrm{cm}/MR^2$ chỉ khoảng 0,10, nhỏ hơn của quả cầu. Lon rỗng toàn là thép, và phần lớn thép nằm ở thành lon, ở bán kính $R$: tỉ số của nó khoảng 0,87, gần với tỉ số của một vành. Một lon súp đông đá quay như một vật duy nhất, gần như một hình trụ đặc với tỉ số 0,5, và nó về đích sau quả cầu.
+Đây là câu trả lời cho câu hỏi mở đầu chương. Lon đầy thắng vì súp trong lon không quay cùng lon. Súp là chất lỏng, và thành lon trượt qua nó với ma sát nhỏ. Trong thời gian ngắn của cuộc đua, thành lon không làm súp quay được, nên súp đi xuống dốc mà không quay, giống như một khối trượt không ma sát. Chỉ phần thép của lon quay. Với một lon $\qty{0.45}{kg}$ có $\qty{0.05}{kg}$ thép, $I_\mathrm{cm}/MR^2$ chỉ khoảng 0,10, nhỏ hơn của quả cầu. Lon rỗng toàn là thép, và phần lớn thép nằm ở thành lon, ở bán kính $R$: tỉ số của nó khoảng 0,87, gần với tỉ số của một vành. Một lon súp đông đá quay như một vật duy nhất, gần như một hình trụ đặc với tỉ số 0,5, và nó về đích sau quả cầu.
 
 ::: example ex:ball-ring-race (Một quả cầu và một vành trên tấm ván)
 Một quả cầu đặc và một vành mỏng lăn từ trạng thái nghỉ xuống một tấm ván dài $L = \qty{1.0}{m}$, nghiêng góc $\theta = \qty{10}{°}$ so với phương ngang, như trong @fig:predict-ball-ring. Tìm thời gian mỗi vật cần và tốc độ của nó ở cuối ván. So sánh với một khối trượt không ma sát.
@@ -88,11 +88,11 @@ Tốc độ ở cuối ván là $v = at$: $\qty{1.56}{m/s}$ với quả cầu v�
 
 ## Lực ma sát mà chuyển động lăn cần
 
-Cái gì làm vật quay nhanh dần khi lăn xuống? Trọng lực đặt tại tâm và không có mômen đối với tâm. Phản lực pháp tuyến hướng vào tâm, nên nó cũng không có mômen đối với tâm. Lực ma sát là lực duy nhất có mômen đối với tâm, nên một vật trên mặt dốc không ma sát không thể bắt đầu quay. Lực ma sát phải hướng lên dốc, để mômen của nó làm vật quay nhanh dần.
+Một quả cầu lăn xuống dốc quay mỗi lúc một nhanh, nên phải có một mômen lực tác dụng lên nó. Trọng lượng đặt tại tâm và không có mômen đối với tâm. Phản lực pháp tuyến hướng vào tâm, nên nó cũng không có mômen đối với tâm. Lực ma sát là lực duy nhất có mômen đối với tâm, nên một vật trên mặt dốc không ma sát không thể bắt đầu quay. Lực ma sát phải hướng lên dốc, để mômen của nó làm vật quay nhanh dần.
 
-Định luật II dọc theo mặt dốc, @eq:cm-motion, cho $Mg\sin\theta - F_f = Ma_\mathrm{cm}$. Với @eq:rolling-acceleration,
+Định luật 2 dọc theo mặt dốc, @eq:cm-motion, cho $Mg\sin\theta - F_f = Ma_\mathrm{cm}$. Với @eq:rolling-acceleration,
 $$ F_f = Mg\sin\theta - Ma_\mathrm{cm} = \frac{I_\mathrm{cm}/MR^2}{1 + I_\mathrm{cm}/MR^2}\,Mg\sin\theta . $$ {#eq:rolling-friction}
-Với quả cầu, lực ma sát bằng $\tfrac27$ thành phần của trọng lực dọc theo mặt dốc, và với vành nó bằng $\tfrac12$. Mômen của lực ma sát đối với tâm là $F_fR = I_\mathrm{cm}a_\mathrm{cm}/R = I_\mathrm{cm}\alpha$. Đây là định luật quay $\tau = I\alpha$ đối với khối tâm, mà @sec:translation-and-rotation suy ra cho một vật có tâm chuyển động.
+Với quả cầu, lực ma sát bằng $\tfrac27$ thành phần của trọng lượng dọc theo mặt dốc, và với vành nó bằng $\tfrac12$. Mômen của lực ma sát đối với tâm là $F_fR = I_\mathrm{cm}a_\mathrm{cm}/R = I_\mathrm{cm}\alpha$. Đây là định luật quay $\tau = I\alpha$ đối với khối tâm, mà @sec:translation-and-rotation suy ra cho một vật có tâm chuyển động.
 
 Lực ma sát này là lực ma sát nghỉ, vì điểm tiếp xúc không trượt. Lực ma sát nghỉ lớn nhất bằng $\mu_sF_N = \mu_sMg\cos\theta$, theo @eq:static-friction. Vậy vật chỉ lăn không trượt nếu $F_f \le \mu_sMg\cos\theta$, tức là nếu
 $$ \tan\theta \le \mu_s\,\frac{1 + I_\mathrm{cm}/MR^2}{I_\mathrm{cm}/MR^2} . $$ {#eq:rolling-limit}

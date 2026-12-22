@@ -24,7 +24,7 @@ A packet built from nine waves. (a) The amplitudes of the waves follow the Gauss
 
 The amplitude $A(k)$ falls to $1/e$ of its peak at $k - k_0 = \pm 2/w$. So the band of wave numbers has the half-width $2/w$, and the product of the two half-widths is
 $$ w \times \frac{2}{w} = 2, $$
-whatever the width of the packet. A short packet needs a wide band of wave numbers, and a narrow band gives a long packet, as @fig:dsp-packet-widths shows. This is the rule of Chapter 9 for a burst of sound, the duration times the width of the spectrum is about one, now in space. The exact number depends on how the widths are measured; with the half-widths at $1/e$ it is 2.
+whatever the width of the packet. A short packet needs a wide band of wave numbers, and a narrow band gives a long packet, as @fig:dsp-packet-widths shows. This is the rule of Chapter 9 for a burst of sound, now in space. There the duration times the width of the spectrum is about one. The exact number depends on how the widths are measured; with the half-widths at $1/e$ it is 2.
 
 ::: figure fig:dsp-packet-widths {fig=m2-10-packet-widths width=1}
 (a) The envelopes of three Gaussian packets, with $w = 0.5$ (dotted), 1 (solid) and 2 (dashed). (b) The amplitudes $A(k)$ of the same packets, which fall to $1/e$ at $k - k_0 = \pm 2/w$. The narrowest packet has the widest band.

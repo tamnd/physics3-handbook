@@ -1,12 +1,12 @@
 ---
 title: Dây cứng
 source: content/M2-oscillations-and-waves/10-dispersion/03-dsp-stiff-string.md
-source_hash: "e8a65b45"
+source_hash: "82994c7f"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Sợi dây lí tưởng ở Chương 6 uốn cong mà không cần chút lực nào. Chỉ có lực căng kéo nó về thẳng, và mọi sóng trên dây đều chạy cùng một tốc độ $v = \sqrt{F_\mathrm{T}/\mu}$. Các mode của nó ở Chương 8 có tần số $f_1, 2f_1, 3f_1, \dots$, một dãy điều hoà chính xác. Một sợi dây thép thật còn chống lại sự uốn. Điều này thêm một lực hồi phục thứ hai, và lực đó mạnh với sóng ngắn hơn với sóng dài. Vì vậy dây trở nên tán sắc, và các họa âm của nó không còn là bội đúng của tần số cơ bản. [Người lên dây đàn piano]{.idx key="đàn piano!lên dây"} nghe thấy hiệu ứng này ở mọi quãng tám.
+Hãy dùng ngón tay uốn cong nhẹ một đoạn dây thép mảnh rồi thả ra. Không ai kéo hai đầu dây, vậy mà nó vẫn bật thẳng trở lại. Sợi dây lí tưởng ở Chương 6 không làm được như thế. Chỉ có lực căng kéo nó về thẳng, và mọi sóng trên dây đều chạy cùng một tốc độ $v = \sqrt{F_\mathrm{T}/\mu}$. Các mode của nó ở Chương 8 có tần số $f_1, 2f_1, 3f_1, \dots$, một dãy điều hòa chính xác. Một sợi dây thép thật còn chống lại sự uốn. Điều này thêm một lực hồi phục thứ hai, và lực đó mạnh với sóng ngắn hơn với sóng dài. Vì vậy dây trở nên tán sắc, và các họa âm của nó không còn là bội đúng của tần số cơ bản. [Người lên dây đàn piano]{.idx key="đàn piano!lên dây"} nghe thấy hiệu ứng này ở mọi quãng tám.
 
 ## Lực uốn {#sec:dsp-bending}
 
@@ -16,11 +16,11 @@ Hãy uốn một sợi dây thẳng thành một cung, như ở @fig:dsp-stiff-b
 (a) Một đoạn dây bị uốn. Đường nét đứt là đường giữa của dây, có độ dài không đổi. (b) Hai sóng có cùng độ cao trên một sợi dây. Độ cong của $y = A\sin kx$ tại đỉnh sóng là $Ak^2$, nên bước sóng giảm một nửa thì độ cong tăng gấp bốn.
 :::
 
-Chỗ uốn của một sóng gắt đến mức nào? Độ cong của một đường cong thoải $y(x)$ là $\partial^2 y/\partial x^2$. Với sóng $y = A\sin kx$ nó bằng $-Ak^2\sin kx$. @fig:dsp-stiff-bending (b) cho thấy sóng có bước sóng bằng một nửa làm dây cong gắt gấp bốn lần. [Mômen uốn]{.idx key="mômen uốn"} trong dây tỉ lệ với độ cong. Lực tổng hợp lên một đoạn dây ngắn đến từ sự thay đổi của mômen đó dọc theo dây, và việc này cần thêm hai lần lấy đạo hàm. Kết quả, mà tập M7 (Cơ học môi trường liên tục và đàn hồi) suy ra từ các biến dạng trong dây, là một lực trên một đơn vị chiều dài
+Chỗ uốn của một sóng gắt đến mức nào? Độ cong của một đường cong thoải $y(x)$ là $\partial^2 y/\partial x^2$. Với sóng $y = A\sin kx$ nó bằng $-Ak^2\sin kx$. @fig:dsp-stiff-bending (b) cho thấy sóng có bước sóng bằng một nửa làm dây cong gắt gấp bốn lần. [Mômen uốn]{.idx key="mômen uốn"} trong dây tỉ lệ với độ cong. Hợp lực lên một đoạn dây ngắn là do mômen đó thay đổi dọc theo dây, nên muốn tính nó phải lấy đạo hàm thêm hai lần. Kết quả, mà tập M7 (Cơ học môi trường liên tục và đàn hồi) suy ra từ các biến dạng trong dây, là một lực trên một đơn vị chiều dài
 $$ -Y I_\text{area}\,\frac{\partial^4 y}{\partial x^4} $$ {#eq:dsp-bending-force}
-tác dụng lên dây. Ở đây $Y$ là [suất Young]{.idx key="môđun Young"} của vật liệu, còn $I_\text{area}$ là mômen diện tích của tiết diện. Nó đo xem vật liệu của tiết diện nằm xa đường giữa đến đâu. Với dây tròn bán kính $r$, $I_\text{area} = \pi r^4/4$. Nó không phải là mômen quán tính của M1, dù công thức trông giống nhau. Dây dày cứng hơn dây mảnh rất nhiều: bán kính gấp đôi cho lực uốn gấp 16 lần.
+tác dụng lên dây. Ở đây $Y$ là [suất Young]{.idx key="môđun Young"} của vật liệu, còn $I_\text{area}$ là mômen diện tích của mặt cắt. Nó cho biết vật liệu của mặt cắt nằm xa đường giữa đến đâu. Với dây tròn bán kính $r$, $I_\text{area} = \pi r^4/4$. Nó không phải là mômen quán tính của M1, dù công thức trông giống nhau. Dây dày cứng hơn dây mảnh rất nhiều: bán kính gấp đôi cho lực uốn gấp 16 lần.
 
-Cộng lực này vào lực căng của Chương 6. Định luật II Newton cho một đoạn dây ngắn, tính trên một đơn vị chiều dài, khi đó là
+Cộng lực này vào lực căng của Chương 6. Định luật 2 Newton cho một đoạn dây ngắn, tính trên một đơn vị chiều dài, khi đó là
 $$ \mu\,\frac{\partial^2 y}{\partial t^2} = F_\mathrm{T}\,\frac{\partial^2 y}{\partial x^2} - Y I_\text{area}\,\frac{\partial^4 y}{\partial x^4}. $$ {#eq:dsp-stiff-wave}
 **Dây cứng** là sợi dây mà vật liệu của nó chống lại sự uốn, nên chuyển động của nó tuân theo @eq:dsp-stiff-wave chứ không chỉ theo phương trình sóng.
 
@@ -47,14 +47,14 @@ Cả hai đều tăng theo $k$, nên trên dây cứng sóng ngắn chạy nhanh
 
 ## Các họa âm của dây cứng {#sec:dsp-overtones}
 
-Giữ chặt dây tại $x = 0$ và $x = L$. Ta xét hai đầu giữ dây đứng yên nhưng để nó xoay tự do. Khi đó các mode của Chương 8 vẫn phù hợp: $y = \sin(n\pi x/L)\cos\omega_n t$ thoả mãn @eq:dsp-stiff-wave và bằng không ở cả hai đầu. Dây đàn piano thật bị giữ chặt hơn ở hai đầu, và điều đó làm kết quả dưới đây thay đổi một chút [@fletcher1998].
+Giữ chặt dây tại $x = 0$ và $x = L$. Ta xét hai đầu giữ dây đứng yên nhưng để nó xoay tự do. Khi đó các mode của Chương 8 vẫn phù hợp: $y = \sin(n\pi x/L)\cos\omega_n t$ thỏa mãn @eq:dsp-stiff-wave và bằng không ở cả hai đầu. Dây đàn piano thật bị giữ chặt hơn ở hai đầu, và điều đó làm kết quả dưới đây thay đổi một chút [@fletcher1998].
 
 ::: derivation der:dsp-overtones (Tần số của các họa âm)
 Mode $n$ có số sóng $k_n = n\pi/L$. Thay vào @eq:dsp-stiff-string:
 $$ \omega_n^2 = v^2k_n^2 + \beta k_n^4 = v^2k_n^2\left(1 + \frac{\beta k_n^2}{v^2}\right) = v^2k_n^2\left(1 + \frac{\pi^2\beta}{v^2L^2}\,n^2\right). $$
 Lấy căn bậc hai rồi chia cho $2\pi$. Với $v k_n/(2\pi) = n v/(2L)$,
 $$ f_n = n\,\frac{v}{2L}\sqrt{1 + Bn^2}, \qquad B = \frac{\pi^2\beta}{v^2L^2}. $$ {#eq:dsp-overtones}
-Ở đây $B$ là một số thuần tuý, không phải cảm ứng từ của E1. Với dây tròn đường kính $d = 2r$, @eq:dsp-beta-wire và $v^2 = F_\mathrm{T}/\mu$ với $\mu = \rho\pi d^2/4$ cho
+Ở đây $B$ là một số thuần túy, không phải cảm ứng từ của E1. Với dây tròn đường kính $d = 2r$, @eq:dsp-beta-wire và $v^2 = F_\mathrm{T}/\mu$ với $\mu = \rho\pi d^2/4$ cho
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2}. $$ {#eq:dsp-inharmonicity}
 Tần số cơ bản là $f_1 = (v/2L)\sqrt{1 + B}$. Chia hai biểu thức:
 $$ \frac{f_n}{n f_1} = \sqrt{\frac{1 + Bn^2}{1 + B}} \approx 1 + \frac{B}{2}\left(n^2 - 1\right), $$ {#eq:dsp-overtone-ratio}
@@ -65,22 +65,22 @@ trong đó bước cuối dùng $\sqrt{1 + \epsilon} \approx 1 + \epsilon/2$ v�
 Lean kiểm tra @eq:dsp-overtones và dạng chính xác của @eq:dsp-overtone-ratio, với $v > 0$, $L > 0$, $\beta \ge 0$ và mọi mode $n \ge 1$. Nó lấy $f_n = \omega_n/(2\pi)$ với $\omega_n^2 = v^2k_n^2 + \beta k_n^4$ và $k_n = n\pi/L$. Lean không kiểm tra phép gần đúng cho $B$ nhỏ, hay @eq:dsp-inharmonicity cho một dây tròn.
 :::
 
-Số $B$ là [độ bất điều hoà]{.idx} của dây. Khi $B = 0$, các họa âm là bội đúng của $f_1$. Khi $B > 0$, họa âm $n$ cao hơn một phần $B(n^2 - 1)/2$, và phần này tăng theo $n^2$. Nhạc sĩ đo các tỉ số tần số nhỏ bằng [cent]{.idx key="cent (âm nhạc)"}: một cent là $1/1200$ quãng tám, nên tỉ số $r$ bằng $1200\log_2 r$ cent. Với $B$ nhỏ, họa âm $n$ cao hơn khoảng $865{,}6\,B(n^2 - 1)$ cent. @fig:dsp-stiff-partials vẽ tỉ số của @eq:dsp-overtone-ratio với ba giá trị của $B$. Theo @eq:dsp-inharmonicity, $B$ tăng theo $d^4$ và giảm theo $L^2$. Dây ngắn và dày bất điều hoà nhiều nhất. Chúng nằm ở đầu cao của đàn piano, và trong những cây đàn nhỏ.
+Số $B$ là [độ bất điều hòa]{.idx} của dây. Khi $B = 0$, các họa âm là bội đúng của $f_1$. Khi $B > 0$, họa âm $n$ cao hơn bội đúng một tỉ lệ $B(n^2 - 1)/2$, và tỉ lệ này tăng theo $n^2$. Nhạc sĩ đo các tỉ số tần số nhỏ bằng [cent]{.idx key="cent (âm nhạc)"}: một cent là $1/1200$ quãng tám, nên tỉ số $r$ bằng $1200\log_2 r$ cent. Với $B$ nhỏ, họa âm $n$ cao hơn khoảng $865{,}6\,B(n^2 - 1)$ cent. @fig:dsp-stiff-partials vẽ tỉ số của @eq:dsp-overtone-ratio với ba giá trị của $B$. Theo @eq:dsp-inharmonicity, $B$ tăng theo $d^4$ và giảm theo $L^2$. Dây ngắn và dày bất điều hòa nhiều nhất. Chúng nằm ở đầu cao của đàn piano, và trong những cây đàn nhỏ.
 
 ::: figure fig:dsp-stiff-partials {fig=m2-10-stiff-partials width=1.0}
 (a) $f_n/(nf_1)$ theo $n$, từ @eq:dsp-overtone-ratio. Giá trị giữa của $B$ là dây A4 ở @ex:dsp-piano-inharmonicity, và giá trị lớn nhất là dây A5 của cùng cây đàn. (b) Mười hai họa âm đầu tiên trên trục tần số. Dây lí tưởng cho các vạch cách đều; dây cứng đẩy mỗi vạch lên nhiều hơn vạch trước nó.
 :::
 
-::: example ex:dsp-piano-inharmonicity (Độ bất điều hoà của một dây đàn piano)
-Stulov cho số liệu dây của một cây đại dương cầm [@stulov2008, Table 1]. Dây A4 có $f_1 = \qty{440}{Hz}$, chiều dài $L = \qty{0.3993}{m}$, đường kính $d = \qty{0.950}{mm}$ và lực căng $F_\mathrm{T} = \qty{687}{N}$. Lấy suất Young của dây đàn piano $Y = \qty{2.0e11}{Pa}$, tức tỉ số $Y/\rho$ của Young [@young1952] nhân với khối lượng riêng $\rho = \qty{7860}{kg/m^3}$ của thép. Tìm $B$, và độ cao lên của họa âm 2 và 8. So sánh với số đo của Young.
+::: example ex:dsp-piano-inharmonicity (Độ bất điều hòa của một dây đàn piano)
+Stulov cho số liệu dây của một cây đại dương cầm [@stulov2008, Table 1]. Dây A4 có $f_1 = \qty{440}{Hz}$, chiều dài $L = \qty{0.3993}{m}$, đường kính $d = \qty{0.950}{mm}$ và lực căng $F_\mathrm{T} = \qty{687}{N}$. Lấy suất Young của dây đàn piano $Y = \qty{2.0e11}{Pa}$, tức tỉ số $Y/\rho$ của Young [@young1952] nhân với khối lượng riêng $\rho = \qty{7860}{kg/m^3}$ của thép. Tìm $B$, và xem họa âm 2 và họa âm 8 cao hơn bội đúng bao nhiêu. So sánh với số đo của Young.
 
-*Ước lượng.* Dây mảnh hơn chiều dài của nó khoảng 400 lần, nên $(d/L)^2 \approx 6 \times 10^{-6}$. Tỉ số của $Y d^2$ với lực căng là $2 \times 10^{11} \times 10^{-6}/700 \approx 300$, và $\pi^3/64 \approx 0{,}5$. Vậy $B \approx 0{,}5 \times 300 \times 6 \times 10^{-6} \approx 10^{-3}$.
+*Ước lượng.* Chiều dài của dây gấp khoảng 400 lần đường kính, nên $(d/L)^2 \approx 6 \times 10^{-6}$. Tỉ số của $Y d^2$ với lực căng là $2 \times 10^{11} \times 10^{-6}/700 \approx 300$, và $\pi^3/64 \approx 0{,}5$. Vậy $B \approx 0{,}5 \times 300 \times 6 \times 10^{-6} \approx 10^{-3}$.
 
 *Lời giải.* Theo @eq:dsp-inharmonicity,
 $$ B = \frac{\pi^3 Y d^4}{64\,F_\mathrm{T}L^2} = 7.2 \times 10^{-4}. $$
 Theo @eq:dsp-overtone-ratio, họa âm 2 cao hơn theo tỉ số $1{,}00108$, tức $1{,}9$ cent, và họa âm 8 theo tỉ số $1{,}0224$, tức 38 cent. Như vậy là hơn một phần ba nửa cung.
 
-[Young]{.idx key="Young, Robert W."} đã đo các dây thép trơn của sáu cây đàn piano [@young1952]. Tại nốt Đô giữa (C4), ông thấy mode thứ hai cao hơn khoảng 1,2 cent so với mode của một dây không có độ cứng. Trong @eq:dsp-overtones điều này là $865{,}6\,B\,n^2 = 1{,}2$ cent với $n = 2$, nên $B = 3{,}47 \times 10^{-4}$ cho C4. Phía trên Đô giữa, ông thấy độ bất điều hoà tăng gấp đôi sau mỗi tám nửa cung. A4 cao hơn C4 chín nửa cung, nên quy tắc của ông cho $B = 3{,}47 \times 10^{-4} \times 2^{9/8} = 7{,}6 \times 10^{-4}$.
+[Young]{.idx key="Young, Robert W."} đã đo các dây thép trơn của sáu cây đàn piano [@young1952]. Tại nốt Đô giữa (C4), ông thấy mode thứ hai cao hơn khoảng 1,2 cent so với mode của một dây không có độ cứng. Trong @eq:dsp-overtones điều này là $865{,}6\,B\,n^2 = 1{,}2$ cent với $n = 2$, nên $B = 3{,}47 \times 10^{-4}$ cho C4. Phía trên Đô giữa, ông thấy độ bất điều hòa tăng gấp đôi sau mỗi tám nửa cung. A4 cao hơn C4 chín nửa cung, nên quy tắc của ông cho $B = 3{,}47 \times 10^{-4} \times 2^{9/8} = 7{,}6 \times 10^{-4}$.
 
 *Kiểm tra.* Số liệu dây cho $7{,}2 \times 10^{-4}$, còn quy tắc đo được cho $7{,}6 \times 10^{-4}$: hai giá trị khớp nhau trong khoảng 5 phần trăm. Lực căng cũng khớp với số liệu: $F_\mathrm{T} = \mu(2Lf_1)^2$ với $\mu = \rho\pi d^2/4$ cho $\qty{688}{N}$. Dây A5 của cùng cây đàn ($L = \qty{0.2083}{m}$, $d = \qty{0.900}{mm}$, $F_\mathrm{T} = \qty{672}{N}$) cho $B = 2{,}2 \times 10^{-3}$, còn quy tắc của Young, $3{,}47 \times 10^{-4} \times 2^{21/8}$ cho 21 nửa cung trên C4, cho $2{,}1 \times 10^{-3}$. Hai giá trị khớp nhau trong khoảng 2 phần trăm.
 :::
@@ -88,7 +88,7 @@ Theo @eq:dsp-overtone-ratio, họa âm 2 cao hơn theo tỉ số $1{,}00108$, t�
 @fig:dsp-piano-keyboard đặt hai nguồn số liệu cạnh nhau trên toàn bàn phím. Quy tắc của Young là bản tóm tắt các cây đàn thật, không phải một định luật của tự nhiên, và phía dưới Đô giữa nó phụ thuộc vào cỡ của cây đàn. Với các dây quấn ở âm trầm, nơi dây đồng được quấn quanh một lõi thép, @eq:dsp-inharmonicity không dùng trực tiếp được. Dạng của @eq:dsp-overtones vẫn khớp với chúng, với $B$ tìm từ các họa âm đo được.
 
 ::: figure fig:dsp-piano-keyboard {fig=m2-10-piano-keyboard width=1.0}
-Độ bất điều hoà của các dây thép trơn trên toàn bàn phím, trên thang logarit. Đường thẳng là bản tóm tắt của Young cho sáu cây đàn [@young1952]. Các chấm tính từ @eq:dsp-inharmonicity với số liệu dây của một cây đại dương cầm [@stulov2008, Table 1].
+Độ bất điều hòa của các dây thép trơn trên toàn bàn phím, trên thang logarit. Đường thẳng là bản tóm tắt của Young cho sáu cây đàn [@young1952]. Các chấm tính từ @eq:dsp-inharmonicity với số liệu dây của một cây đại dương cầm [@stulov2008, Table 1].
 :::
 
 [Fletcher]{.idx key="Fletcher, Harvey"}, [Blackham]{.idx key="Blackham, E. Donnell"} và [Stratton]{.idx key="Stratton, Richard"} đã đo tần số của tới 49 họa âm của từng nốt đơn trên một cây đàn piano đứng [@fletcher1962]. @fig:dsp-piano-measured vẽ nốt thấp nhất của họ, A0. Họa âm thứ 16 của nó cao hơn 103 cent, tròn một nửa cung, và họa âm thứ 49 cao hơn 681 cent. Phép khớp của họ cho $B = 0{,}00053$. Đường cong của @eq:dsp-overtone-ratio bám theo các điểm trên toàn khoảng, dù ở các họa âm cao nhất nó nằm hơi cao hơn các điểm.

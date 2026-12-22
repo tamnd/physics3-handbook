@@ -122,7 +122,7 @@ theo định lí trục song song cho thanh. Vậy $\omega = 0{,}227/0{,}106\ \m
 ::: solution exr:helicopter-tail
 (a) Công suất là $P = \tau\omega$, nên $\tau = P/\omega = 600\,000/30\ \mathrm{N\,m} = \qty{2.0e4}{N m}$. Khi bay ổn định, lực cản của không khí lên các cánh quạt gây ra một mômen bằng như vậy theo chiều ngược lại, và $\omega$ không đổi.
 
-(b) Động cơ tác dụng lên cánh quạt và, theo định luật III, tác dụng lên thân một mômen ngược chiều. Không khí gần như không gây mômen lên thân đối với trục thẳng đứng, nên thân sẽ quay theo chiều ngược với cánh quạt. Mômen động lượng toàn phần của cánh quạt và thân đối với trục thẳng đứng sẽ vẫn bằng không.
+(b) Động cơ tác dụng lên cánh quạt và, theo định luật 3, tác dụng lên thân một mômen ngược chiều. Không khí gần như không gây mômen lên thân đối với trục thẳng đứng, nên thân sẽ quay theo chiều ngược với cánh quạt. Mômen động lượng toàn phần của cánh quạt và thân đối với trục thẳng đứng sẽ vẫn bằng không.
 
 (c) Cánh quạt đuôi phải gây ra một mômen $\qty{2.0e4}{N m}$ đối với trục của cánh quạt chính: $F = \tau/d = 2{,}0\times10^{4}/7{,}5\ \mathrm{N} = \qty{2.7}{kN}$. Phi công thay đổi lực này bằng bàn đạp để quay trực thăng sang trái hoặc sang phải.
 :::
@@ -178,7 +178,7 @@ $\Omega$ dương: bạn quay ngược chiều kim đồng hồ khi nhìn từ tr
 
 (c) Khi trục nằm ngang, chuyển động quay của bánh xe không có thành phần thẳng đứng, nên $I\Omega = I_\mathrm{w}\omega$ và $\Omega = 2{,}4/3{,}0\ \mathrm{rad/s} = \qty{0.80}{rad/s}$.
 
-(d) Để làm $\mathbf{L}$ của bánh xe quay, tay bạn tác dụng lên nó một mômen lực. Theo định luật III, bánh xe tác dụng lên tay bạn một mômen lực ngược lại. Mômen lực đó có một thành phần thẳng đứng, và nó làm bạn cùng chiếc ghế quay. Đối với cả hệ gồm bạn, chiếc ghế và bánh xe, các lực này là nội lực, nên mômen động lượng toàn phần không đổi.
+(d) Để làm $\mathbf{L}$ của bánh xe quay, tay bạn tác dụng lên nó một mômen lực. Theo định luật 3, bánh xe tác dụng lên tay bạn một mômen lực ngược lại. Mômen lực đó có một thành phần thẳng đứng, và nó làm bạn cùng chiếc ghế quay. Đối với cả hệ gồm bạn, chiếc ghế và bánh xe, các lực này là nội lực, nên mômen động lượng toàn phần không đổi.
 :::
 
 ::: answer exr:dumbbell-bearings

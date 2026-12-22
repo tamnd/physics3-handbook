@@ -2,12 +2,12 @@
 title: The matrix method
 ---
 
-Chapter 4 wrote the equations of two coupled masses as one matrix equation and found the modes as eigenvectors (@sec:cpl-eigenvalues). The method does not depend on the number of masses. This section writes the equations of a [chain]{.idx key="chain of beads"} of $N$ masses, builds its matrix, and lets a computer find the modes. The next section finds them by hand.
+When a long goods train starts, you hear its couplings pull tight one after another, from the locomotive to the last wagon. Each wagon feels only the couplings at its own two ends. A [chain]{.idx key="chain of beads"} of $N$ masses joined by springs works in the same way. In this section we write its equations and collect them in one matrix, as Chapter 4 did for two masses (@sec:cpl-eigenvalues). The method does not depend on the number of masses, so a computer can find the modes of any chain. The next section finds them by hand.
 
 ## A chain of N masses
 
 ::: model mod:chn-chain (A chain of N masses)
-$N$ blocks of mass $m$ lie in a line on a straight track between two fixed walls (@fig:chn-chain). $N + 1$ equal springs of constant $\kappa$ join each block to its neighbours, and the two end blocks to the walls. At equilibrium the blocks are a distance $a$ apart, and no spring pulls on a block. The assumptions are those of @mod:cpl-two-masses:
+Put $N$ blocks of mass $m$ in a line on a straight track between two fixed walls (@fig:chn-chain). Join each block to its neighbours, and the two end blocks to the walls, with $N + 1$ equal springs of constant $\kappa$. At equilibrium the blocks are a distance $a$ apart, and no spring pulls on a block. The assumptions are those of @mod:cpl-two-masses:
 
 - each spring obeys Hooke's law for the stretches of the motion;
 - the springs have no mass, and there is no friction and no drag;

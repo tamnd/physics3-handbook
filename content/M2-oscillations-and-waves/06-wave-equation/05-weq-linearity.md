@@ -2,7 +2,7 @@
 title: Linearity and its limits
 ---
 
-The wave equation is linear: the unknown $y$ and its derivatives appear only to the first power. This section shows what [linearity]{.idx} means for two waves on one string. Then it looks back at the conditions of @sec:weq-string, and finds where each one fails.
+Two people hold the ends of a long rope, and each sends a bump toward the other. The bumps meet in the middle, and a moment later each one runs on to the far end, unchanged. The reason is that the wave equation is linear: the unknown $y$ and its derivatives appear only to the first power. In this section we see what [linearity]{.idx} means for two waves on one string. Then we go back to the conditions of @sec:weq-string, and find where each one fails.
 
 ## Two pulses on one string
 

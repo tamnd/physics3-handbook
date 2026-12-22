@@ -16,9 +16,9 @@ Bài thực hành này kiểm tra @eq:weq-speed trên một sợi dây thừng t
 
 Bình phương @eq:weq-speed:
 $$ v^2 = \frac{1}{\mu}\,F_\mathrm{T} . $$ {#eq:weq-lab-line}
-Đồ thị của $v^2$ theo $F_\mathrm{T}$ là một đường thẳng qua gốc với hệ số góc $1/\mu$. Đồ thị của $v$ theo $F_\mathrm{T}$ sẽ là một đường cong, khó kiểm tra bằng mắt hơn. Đường thẳng kiểm tra hai điều. Hệ số góc của nó cho $\mu$, mà bạn có thể so sánh với cân nhà bếp. Tung độ gốc của nó kiểm tra mô hình: một sợi dây có độ cứng riêng thêm lực kéo về của chính nó vào lực căng, và đường thẳng của nó sẽ gặp trục $F_\mathrm{T} = 0$ ở phía trên gốc.
+Đồ thị của $v^2$ theo $F_\mathrm{T}$ là một đường thẳng qua gốc với hệ số góc $1/\mu$. Đồ thị của $v$ theo $F_\mathrm{T}$ sẽ là một đường cong, khó kiểm tra bằng mắt hơn. Đường thẳng này giúp kiểm tra hai điều. Hệ số góc của nó cho $\mu$, mà bạn có thể so sánh với cân nhà bếp. Tung độ gốc của nó kiểm tra mô hình: một sợi dây có độ cứng riêng thêm lực kéo về của chính nó vào lực căng, và đường thẳng của nó sẽ gặp trục $F_\mathrm{T} = 0$ ở phía trên gốc.
 
-Hai phần của cách bố trí cần chú ý. Phần thứ nhất là lực căng. Trọng lượng của túi kéo đầu treo của dây, nhưng dây cọ vào cán chổi ở chỗ nó đổi hướng, và lực ma sát ở đó có thể giữ vài phần trăm của trọng lượng. Cân hành lí đọc lực căng của chính đoạn dây nằm ngang, nên bài thực hành dùng số đọc của nó. Phần thứ hai là độ võng. Đoạn dây nằm ngang võng xuống ở giữa một khoảng $\mu g L^2/(8F_\mathrm{T})$, với $L = \qty{4.0}{m}$ (@sec:weq-string). Ở tải nhỏ nhất của lần chạy dưới đây, khoảng này là $\qty{0.080}{kg/m} \times \const{g} \times (\qty{4.0}{m})^2/(8 \times \qty{9.4}{N}) = \qty{0.17}{m}$. Khi đó độ dốc của dây gần hai đầu là $4 \times \qty{0.17}{m}/\qty{4.0}{m} = 0{,}17$, đủ nhỏ cho @eq:weq-speed.
+Có hai điểm cần chú ý trong cách bố trí. Điểm thứ nhất là lực căng. Trọng lượng của túi kéo đầu treo của dây, nhưng dây cọ vào cán chổi ở chỗ nó đổi hướng, và lực ma sát ở đó có thể giữ vài phần trăm của trọng lượng. Cân hành lí đọc lực căng của chính đoạn dây nằm ngang, nên bài thực hành dùng số đọc của nó. Điểm thứ hai là độ võng. Đoạn dây nằm ngang võng xuống ở giữa một khoảng $\mu g L^2/(8F_\mathrm{T})$, với $L = \qty{4.0}{m}$ (@sec:weq-string). Ở tải nhỏ nhất của lần đo dưới đây, khoảng này là $\qty{0.080}{kg/m} \times \const{g} \times (\qty{4.0}{m})^2/(8 \times \qty{9.4}{N}) = \qty{0.17}{m}$. Khi đó độ dốc của dây gần hai đầu là $4 \times \qty{0.17}{m}/\qty{4.0}{m} = 0{,}17$, đủ nhỏ cho @eq:weq-speed.
 
 Ở 240 khung hình mỗi giây, một khung kéo dài \qty{4.2}{ms}. Một xung với tốc độ \qty{20}{m/s} đi qua \qty{2.00}{m} trong \qty{0.10}{s}, tức là 24 khung. Nếu bạn đọc khung hình của mỗi lần đi qua với sai số nửa khung, thời gian của một xung có sai số tới một khung trong 20 đến 44 khung, tức 2 đến 5 phần trăm. Giá trị trung bình của năm xung có [sai số ngẫu nhiên]{.idx key="sai số!ngẫu nhiên"} nhỏ hơn khoảng $\sqrt{5}$ lần, tức 1 đến 2 phần trăm.
 
@@ -40,13 +40,13 @@ Hai phần của cách bố trí cần chú ý. Phần thứ nhất là lực c�
 9. Phát video từng khung hình một. Với mỗi xung, ghi lại khung hình mà đỉnh xung ở trên $A$ và khung hình mà nó ở trên $B$.
 
 ::: safety
-Buộc các nút thật chắc, và kiểm tra rằng tay nắm cửa và cán chổi giữ được túi trước khi bạn buông tay. Không để chân dưới túi. Một sợi dây đang căng có thể quất mạnh nếu một nút bị tuột: giữ mặt của bạn ra khỏi đường thẳng của sợi dây.
+Buộc các nút thật chắc, và kiểm tra rằng tay nắm cửa và cán chổi giữ được túi trước khi bạn buông tay. Không để chân dưới túi. Một sợi dây đang căng có thể quất mạnh nếu một nút bị tuột: không để mặt nằm trên đường thẳng của sợi dây.
 :::
 :::
 
 ## Phân tích
 
-*Số đọc mô phỏng.* Các số đọc trong bảng của mục này là số đọc mô phỏng, không phải một phép đo. Chúng được tính từ @eq:weq-speed với một sai số ngẫu nhiên 1,5 phần trăm ở mỗi tốc độ. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
+*Số đọc mô phỏng.* Các số đọc trong bảng của mục này là số đọc mô phỏng, không phải một phép đo. Chúng được tính từ @eq:weq-speed với một sai số ngẫu nhiên 1,5 phần trăm ở mỗi tốc độ. Hãy tự đo và dùng số liệu của chính bạn.
 
 Trong lần chạy mô phỏng, sợi dây có khối lượng \qty{0.400}{kg} cho \qty{5.00}{m}, nên cân nhà bếp cho $\mu = \qty{0.0800}{kg/m}$. Với mỗi tải, bảng cho số đọc của cân hành lí, lực căng, số khung hình trung bình từ $A$ đến $B$ của năm xung, tốc độ và bình phương của nó. Lực căng là số đọc nhân với $\const{g}$. Tốc độ là \qty{2.00}{m} chia cho thời gian, tức là số khung hình chia cho 240.
 
@@ -75,5 +75,5 @@ Hệ số góc cho $\mu$ với sai số 1,7 phần trăm. Ba [sai số hệ th�
 ::: check chk:weq-pulse-speed
 1. Vì sao bài thực hành vẽ $v^2$, chứ không phải $v$, theo $F_\mathrm{T}$?
 2. Cân hành lí đọc cao 2 phần trăm ở mọi tải. Hệ số góc và giá trị của $\mu$ từ đường khớp thay đổi thế nào?
-3. Ở lực căng \qty{40}{N}, một xung trên sợi dây của lần chạy mô phỏng đi từ $A$ đến $B$ hết bao nhiêu khung hình?
+3. Ở lực căng \qty{40}{N}, một xung trên sợi dây của lần đo mô phỏng đi từ $A$ đến $B$ hết bao nhiêu khung hình?
 :::

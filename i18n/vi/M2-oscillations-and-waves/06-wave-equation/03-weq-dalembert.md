@@ -1,19 +1,19 @@
 ---
 title: Nghiệm d'Alembert
 source: content/M2-oscillations-and-waves/06-wave-equation/03-weq-dalembert.md
-source_hash: "b21c5375"
+source_hash: "f4a9375b"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Phương trình sóng có một nghiệm tổng quát đơn giản: một hình dạng bất kì chuyển động sang phải với tốc độ $v$, cộng một hình dạng bất kì chuyển động sang trái với tốc độ $v$. Mục này chỉ ra rằng đó là tất cả các nghiệm, và tìm hai hình dạng từ hình dạng và vận tốc của sợi dây tại một thời điểm. Phương pháp này cho chuyển động của một [dây bị gảy]{.idx key="dây!bị gảy"} và của một [dây bị gõ]{.idx key="dây!bị gõ"} mà không cần gì hơn một cây bút chì.
+Hãy kéo một điểm của một sợi dây thừng dài lên thành một đỉnh nhỏ, giữ yên, rồi thả ra. Có thể bạn nghĩ đỉnh đó sẽ hạ xuống tại chỗ. Thay vào đó, nó tách thành hai đỉnh cao bằng một nửa, chạy về hai phía. Lí do là phương trình sóng có một nghiệm tổng quát đơn giản: một hình dạng bất kì chuyển động sang phải với tốc độ $v$, cộng một hình dạng bất kì chuyển động sang trái với tốc độ $v$. Trong mục này, ta chỉ ra rằng đó là tất cả các nghiệm, và tìm hai hình dạng từ hình dạng và vận tốc của sợi dây tại một thời điểm. Phương pháp này cho chuyển động của một [dây bị gảy]{.idx key="dây!bị gảy"} và của một [dây bị gõ]{.idx key="dây!bị gõ"} mà không cần gì hơn một cây bút chì.
 
 ## Những hình dạng chuyển động
 
 Lấy một hàm bất kì $f$ của một biến, và đặt $y(x, t) = f(x - vt)$. Tại $t = 0$, sợi dây có hình dạng $y = f(x)$. Tại một thời điểm sau $t$, giá trị mà $f$ có tại $x$ được tìm thấy tại $x + vt$, vì $(x + vt) - vt = x$. Vậy cả hình dạng đã dịch sang phải một đoạn $vt$, không thay đổi, như trong @fig:weq-travel (a). Tương tự, $g(x + vt)$ là hình dạng $g$ chuyển động sang trái với tốc độ $v$.
 
 ::: figure fig:weq-travel {fig=m2-06-travel width=1}
-(a) Hình dạng $f(x - vt)$ tại các thời điểm $0$, $t_1$ và $2t_1$. (b) Hình dạng $g(x + vt)$ tại cùng các thời điểm đó. Các hình dạng bị lệch, để bạn có thể kiểm tra rằng chúng không thay đổi. Các đường nét đứt theo các đỉnh.
+(a) Hình dạng $f(x - vt)$ tại các thời điểm $0$, $t_1$ và $2t_1$. (b) Hình dạng $g(x + vt)$ tại cùng các thời điểm đó. Các hình dạng được vẽ không đối xứng, để bạn có thể kiểm tra rằng chúng không thay đổi. Các đường nét đứt theo các đỉnh.
 :::
 
 Các hình dạng này là nghiệm của phương trình sóng. Đặt $\xi = x - vt$. Theo quy tắc đạo hàm hàm hợp (math3:N2),
@@ -24,7 +24,7 @@ Vậy $\partial^2 y/\partial t^2 = v^2\,\partial^2 y/\partial x^2$, với mọi 
 $$ y(x, t) = f(x - vt) + g(x + vt) $$ {#eq:weq-general}
 là nghiệm của @eq:weq-wave với mọi cặp hàm $f$ và $g$. Đây là **nghiệm d'Alembert**. Ông đã tìm ra nó vào năm 1747 cho sợi dây dao động [@dalembert1747].
 
-Bây giờ câu hỏi thứ hai của @fig:weq-predict đã có câu trả lời. Hình dạng $f$ có thể rộng hoặc hẹp; trong cả hai trường hợp nó chuyển động với tốc độ $v$. Xung rộng và xung hẹp chuyển động với cùng một tốc độ. Một sợi dây không nhớ đầu của nó đã được rung nhanh thế nào hay mạnh thế nào. Chỉ $F_\mathrm{T}$ và $\mu$ quyết định tốc độ.
+Bây giờ câu hỏi thứ hai của @fig:weq-predict đã có câu trả lời. Hình dạng $f$ có thể rộng hoặc hẹp; trong cả hai trường hợp nó chuyển động với tốc độ $v$. Xung rộng và xung hẹp chuyển động với cùng một tốc độ. Tốc độ của một xung không cho biết đầu dây đã được rung nhanh thế nào hay mạnh thế nào. Chỉ $F_\mathrm{T}$ và $\mu$ quyết định tốc độ.
 
 ::: derivation der:weq-general (Mọi nghiệm đều có dạng d'Alembert)
 Dùng các biến mới $\xi = x - vt$ và $\eta = x + vt$, và viết nghiệm như một hàm $\psi(\xi, \eta)$. Theo quy tắc đạo hàm hàm hợp, với $\partial\xi/\partial x = \partial\eta/\partial x = 1$, $\partial\xi/\partial t = -v$ và $\partial\eta/\partial t = v$,

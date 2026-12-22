@@ -108,7 +108,7 @@ force of a hinge on a body: lực của bản lề lên một vật
 place of a person along a ladder, as a fraction of its length from the foot: vị trí của người trên thang, tính theo phần chiều dài của thang từ chân thang
 width of the base of a box: chiều rộng của đáy hộp
 number of books at the top of a stack: số cuốn sách ở đỉnh một chồng sách
-angle at the field point in the shell theorem: góc tại điểm xét trường trong định lý vỏ cầu
+angle at the field point in the shell theorem: góc tại điểm xét trường trong định lí vỏ cầu
 torsion constant of a wire: hằng số xoắn của sợi dây
 length of the rod of a torsion balance or of a pendulum: chiều dài của thanh cân xoắn hoặc của con lắc
 semi-major axis of an orbit: bán trục lớn của quỹ đạo
@@ -695,6 +695,8 @@ standard deviation of the residuals of a fit: độ lệch chuẩn của các ph
 thermodynamic temperature: nhiệt độ nhiệt động lực học
 Celsius temperature: nhiệt độ Celsius
 pressure: áp suất
+heat: nhiệt lượng
+internal energy: nội năng
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
@@ -773,6 +775,25 @@ rise of the top ball of a stack: độ cao nảy lên của quả bóng trên c�
 speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
 time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
 coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên
+
+# A1 chapter 7, sections 01 to 03 (part A)
+
+solar constant: hằng số mặt trời
+effective temperature of a star: nhiệt độ hiệu dụng của ngôi sao
+ratio of lead-206 to lead-204: tỉ số chì-206 trên chì-204
+ratio of lead-207 to lead-204: tỉ số chì-207 trên chì-204
+ratio of uranium-238 to lead-204 today: tỉ số urani-238 trên chì-204 ngày nay
+ratio of uranium-238 to uranium-235 today: tỉ số urani-238 trên urani-235 ngày nay
+decay constant of uranium-238: hằng số phóng xạ của urani-238
+decay constant of uranium-235: hằng số phóng xạ của urani-235
+Kelvin-Helmholtz time: thời gian Kelvin-Helmholtz
+
+# A1 chapter 7, sections 04 and 05 (part B)
+
+pressure of a gas in a star: áp suất của khí trong ngôi sao
+mean mass of a particle of a gas: khối lượng trung bình của một hạt khí
+number of steps of a random walk: số bước của bước ngẫu nhiên
+flux of neutrinos, the number through a unit area each second: thông lượng neutrino, số hạt qua một đơn vị diện tích mỗi giây
 energy factor of nutrient i, the food energy of each gram: hệ số năng lượng của chất dinh dưỡng i, năng lượng thực phẩm của mỗi gam
 age of a person: tuổi của một người
 constant for the sex in the formula of the basal rate: hằng số theo giới tính trong công thức của mức chuyển hoá cơ bản

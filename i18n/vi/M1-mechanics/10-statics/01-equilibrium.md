@@ -1,18 +1,18 @@
 ---
 title: Cân bằng của vật rắn
 source: content/M1-mechanics/10-statics/01-equilibrium.md
-source_hash: "b87e92f4"
+source_hash: "8653235e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Một cái kệ trên hai giá đỡ, một cây cầu trên các trụ cầu, một cần trục đang giữ một vật nặng: mỗi vật đều đứng yên, và tiếp tục đứng yên. Tĩnh học là phần của cơ học nghiên cứu những vật như vậy. Tĩnh học hỏi những lực nào tác dụng lên một vật đứng yên, và các lực đó lớn bao nhiêu. Một vật đứng yên không có gia tốc, nên định luật 2 Newton cho ta các phương trình của các lực. Mục này tìm các phương trình đó, cho thấy chúng có dạng đơn giản trong mặt phẳng, và biến chúng thành một phương pháp.
+Một tấm biển treo trước cửa hiệu, ở đầu một thanh ngang được sợi cáp giữ lại. Không có gì chuyển động, nên tưởng như chẳng có gì xảy ra. Nhưng sợi cáp căng, và thanh ép mạnh vào tường. Các lực ấy lớn bao nhiêu? Tấm biển đứng yên nên gia tốc của nó bằng không, và định luật 2 Newton cho ta các phương trình của các lực. Phần cơ học đi tìm các lực tác dụng lên vật đứng yên là tĩnh học. Mục này tìm các phương trình đó, cho thấy chúng có dạng đơn giản trong mặt phẳng, và biến chúng thành một phương pháp.
 
 ## Hai điều kiện, không phải một
 
-Các vật trong chương này là vật rắn: khoảng cách giữa hai điểm bất kì của vật không thay đổi. Một cái dầm thật bị uốn cong một chút dưới tải trọng, nhưng độ cong nhỏ đến mức các lực hầu như không thay đổi. Chương 8 dùng cùng mô hình vật rắn này cho chuyển động quay.
+Các vật trong chương này là vật rắn: khoảng cách giữa hai điểm bất kì của vật không thay đổi. Dầm thật có cong đi một chút khi chịu tải, nhưng độ cong nhỏ đến mức các lực hầu như không thay đổi. Chương 8 dùng cùng mô hình vật rắn này cho chuyển động quay.
 
-Chương 5 đã cho thấy khối tâm của một hệ bất kì chuyển động như một chất điểm mang toàn bộ khối lượng và chịu tổng ngoại lực, $M\mathbf{a}_\mathrm{cm} = \mathbf{F}_\text{ext}$ (@der:cm-motion). Vậy một vật đứng yên cần có hợp lực bằng không. Như thế chưa đủ. Hãy đẩy một cây thước nằm trên mặt bàn nhẵn bằng hai lực bằng nhau và ngược chiều, mỗi lực ở một đầu thước và vuông góc với thước, như trên @fig:equilibrium-two-conditions (b). Các lực có tổng bằng không, và tâm của thước vẫn ở chỗ cũ. Nhưng thước quay.
+Chương 5 đã cho thấy khối tâm của một hệ bất kì chuyển động như một chất điểm mang toàn bộ khối lượng và chịu tác dụng của tổng ngoại lực, $M\mathbf{a}_\mathrm{cm} = \mathbf{F}_\text{ext}$ (@der:cm-motion). Vậy một vật đứng yên cần có hợp lực bằng không. Như thế chưa đủ. Hãy đẩy một cây thước nằm trên mặt bàn nhẵn bằng hai lực bằng nhau và ngược chiều, mỗi lực ở một đầu thước và vuông góc với thước, như trên @fig:equilibrium-two-conditions (b). Các lực có tổng bằng không, và tâm của thước vẫn ở chỗ cũ. Nhưng thước quay.
 
 ::: figure fig:equilibrium-two-conditions {fig=m1-10-equilibrium-two-conditions width=1}
 Hai lực cùng độ lớn và ngược chiều tác dụng lên một cây thước, nhìn từ trên xuống. (a) Hai lực tác dụng dọc theo cùng một đường thẳng: chúng có tổng bằng không, các mômen lực của chúng triệt tiêu nhau, và thước đứng yên. (b) Hai lực tác dụng dọc theo hai đường thẳng song song cách nhau một khoảng $d$. Chúng vẫn có tổng bằng không, nên tâm thước đứng yên. Nhưng cùng nhau chúng có mômen lực $Fd$, và thước quay quanh tâm của nó.
@@ -20,7 +20,7 @@ Hai lực cùng độ lớn và ngược chiều tác dụng lên một cây th�
 
 Tác dụng làm quay của một lực là mômen lực của nó, đã gặp ở Chương 8. Chọn một điểm $O$, và gọi $\mathbf{r}$ là vectơ từ $O$ đến điểm đặt của lực $\mathbf{F}$. Mômen lực của $\mathbf{F}$ đối với $O$ là $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. Trong chương này mọi lực đều nằm trong mặt phẳng $x$-$y$, nên mỗi mômen lực hướng theo trục $z$, và thành phần duy nhất của nó là
 $$ \tau_z = xF_y - yF_x . $$ {#eq:torque-plane}
-Độ lớn của nó là $Fd$, trong đó cánh tay đòn $d$ là khoảng cách từ $O$ đến giá của lực. Mômen lực có dấu dương khi lực làm vật quay ngược chiều kim đồng hồ quanh $O$, và có dấu âm khi lực làm vật quay theo chiều kim đồng hồ. Đơn vị là niutơn mét, N m. Một cặp lực bằng nhau và ngược chiều trên hai đường thẳng song song, như trên @fig:equilibrium-two-conditions (b), là một [ngẫu lực]{.idx}. Hợp lực của nó bằng không và mômen lực của nó bằng $Fd$.
+Độ lớn của nó là $Fd$, trong đó cánh tay đòn $d$ là khoảng cách từ $O$ đến giá của lực. Ta quy ước mômen lực là dương khi lực làm vật quay ngược chiều kim đồng hồ quanh $O$, và là âm khi lực làm vật quay theo chiều kim đồng hồ. Đơn vị là niutơn mét, N m. Một cặp lực bằng nhau và ngược chiều trên hai đường thẳng song song, như trên @fig:equilibrium-two-conditions (b), là một [ngẫu lực]{.idx}. Hợp lực của nó bằng không và mômen lực của nó bằng $Fd$.
 
 ## Các điều kiện rút ra từ các định luật Newton
 
@@ -46,7 +46,7 @@ $$ \sum\mathbf{F} = 0 , \qquad \sum\boldsymbol{\tau} = 0 . $$
 
 ## Mômen lực đối với một điểm bất kì
 
-@eq:sum-torques-zero dùng các mômen lực đối với gốc tọa độ. Gốc nào? Điểm nào cũng được, và sự tự do này là công cụ chính của tĩnh học.
+@eq:sum-torques-zero dùng các mômen lực đối với gốc tọa độ. Gốc nào? Điểm nào cũng được, và quyền tự do chọn điểm này là công cụ chính của tĩnh học.
 
 ::: derivation der:torque-any-point (Khi hợp lực bằng không, mômen lực như nhau đối với mọi điểm)
 Cho các lực $\mathbf{F}_i$ tác dụng tại các điểm $\mathbf{r}_i$, với $\sum_i\mathbf{F}_i = 0$. Tổng mômen của chúng đối với một điểm $P$ tại $\mathbf{r}_P$ là
@@ -69,7 +69,7 @@ Các mômen lực của @fig:torque-any-point, tính bằng N m, với chiều n
 | $\qty{125}{N}$ hướng lên tại $x = \qty{1.6}{m}$ | $+200$ | $+262{,}5$ | $+37{,}5$ |
 | Tổng | $0$ | $0$ | $0$ |
 
-Các lực đều thẳng đứng, nên chỉ các khoảng cách theo phương ngang có mặt trong mômen lực, và $Q$ cho cùng các con số như mọi điểm trên đường thẳng đứng đi qua nó.
+Các lực đều thẳng đứng, nên mômen lực chỉ phụ thuộc vào các khoảng cách theo phương ngang, và $Q$ cho cùng các con số như mọi điểm trên đường thẳng đứng đi qua nó.
 
 ## Ba phương trình trong mặt phẳng
 
@@ -79,7 +79,7 @@ Ba phương trình có thể xác định nhiều nhất ba ẩn số: chẳng h
 
 ## Phương pháp
 
-Mỗi bài toán tĩnh học đều đi qua cùng các bước, mà @fig:statics-method-strip minh họa trên tấm biển của ví dụ tiếp theo.
+Bài toán tĩnh học nào cũng giải theo cùng các bước. @fig:statics-method-strip minh họa các bước đó với tấm biển của ví dụ tiếp theo.
 
 1. Chọn vật. Vẽ riêng vật đó, tách khỏi các vật đỡ nó.
 2. Vẽ từng ngoại lực tại điểm đặt của nó: trọng lượng tại trọng tâm (@sec:centre-of-gravity), một lực tại mỗi điểm tiếp xúc, và lực kéo của mỗi sợi cáp dọc theo sợi cáp. Đặt một kí hiệu cho mỗi ẩn số. Nếu bạn không biết hướng của một lực, như tại một bản lề, hãy vẽ hai thành phần của nó.
@@ -108,10 +108,10 @@ Bản lề đẩy thanh ra xa tường với lực $\qty{111}{N}$ và đẩy lê
 :::
 
 ::: figure fig:sign-cable {fig=m1-10-sign-cable width=1}
-(a) Một tấm biển treo ở đầu một thanh gắn bản lề, được một sợi cáp hợp với thanh góc $40^\circ$ giữ nằm ngang. (b) Giản đồ lực của thanh: các trọng lượng $m_r g$ và $m_s g$, lực căng $F_T$, và các phần $H_x$ và $H_y$ của lực do bản lề tác dụng. Mỗi mũi tên bắt đầu tại điểm đặt của lực tương ứng.
+(a) Một tấm biển treo ở đầu một thanh gắn bản lề, được một sợi cáp hợp với thanh góc $40^\circ$ giữ cho nằm ngang. (b) Giản đồ lực của thanh: các trọng lượng $m_r g$ và $m_s g$, lực căng $F_T$, và các phần $H_x$ và $H_y$ của lực do bản lề tác dụng. Mỗi mũi tên bắt đầu tại điểm đặt của lực tương ứng.
 :::
 
-Bản lề trong @ex:sign-cable chỉ đỡ $\qty{14.7}{N}$ theo phương thẳng đứng, nhỏ hơn nhiều so với các trọng lượng. Sợi cáp làm phần lớn việc nâng đỡ, và bù lại nó ép mạnh thanh vào tường. Một sợi cáp hợp góc nhỏ hơn thì phải kéo mạnh hơn: ở $20^\circ$, lực căng là $\qty{272}{N}$. Đó là lí do các sợi cáp giữ tấm biển hay ban công chạy dốc lên tường.
+Bản lề trong @ex:sign-cable chỉ đỡ $\qty{14.7}{N}$ theo phương thẳng đứng, nhỏ hơn nhiều so với các trọng lượng. Phần lớn việc nâng đỡ là của sợi cáp, và đổi lại nó ép mạnh thanh vào tường. Góc giữa cáp và thanh càng nhỏ thì cáp phải kéo càng mạnh: ở $20^\circ$, lực căng là $\qty{272}{N}$. Vì thế cáp giữ tấm biển hay ban công thường được mắc thật dốc lên tường.
 
 ::: check chk:equilibrium
 1. Một vật chịu ba lực, và ba lực này có tổng bằng không. Vật có nhất thiết ở trạng thái cân bằng không? Cho một ví dụ.
