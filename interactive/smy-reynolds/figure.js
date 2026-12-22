@@ -104,7 +104,6 @@ phbFigure("smy-reynolds", (function () {
         var lit = on.indexOf(i) >= 0;
         out.push('<rect class="' + (lit ? "path" : "muted") + '"' + (lit ? ' style="stroke-width:1.5"' : "") + ' x="' +
           p[0] + '" y="' + p[1] + '" width="' + f(PW) + '" height="' + f(PH) + '" rx="3"/>');
-        out.push(tx(lit ? "lab a" : "lab", p[0] + 4, p[1] + 12, '<tspan>Re = </tspan>' + titles[i], "start"));
       });
       // Re = 1: the lines close behind the cylinder, the same pattern in front and behind
       out.push(flowLines(0, circlePsi, function (x, y) { return x * x + y * y < R * R; }), cyl(0));
@@ -136,6 +135,10 @@ phbFigure("smy-reynolds", (function () {
         out.push(curl(3, c[0], c[1], 0.035 + 0.012 * ((c[0] * 10) % 3), c[2]));
       });
       out.push(cyl(3));
+      // the Re of each panel, over the lines of the flow
+      PANELS.forEach(function (p, i) {
+        out.push(tx(on.indexOf(i) >= 0 ? "lab a" : "lab", p[0] + 4, p[1] + 12, '<tspan>Re = </tspan>' + titles[i], "start"));
+      });
       // the strip: a log axis of Re with the bounds of the regimes, the band of the regime and the Re of the reader
       var bounds = [KA, lg(RE_STEADY), lg(RE_3D), lg(RE_TURB), KB];
       var band = ["steady", "street", "street3d", "turbulent"].indexOf(m.say);

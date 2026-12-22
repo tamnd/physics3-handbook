@@ -10,7 +10,7 @@ Liệu Polaris có mãi chỉ hướng bắc? Cho đến giờ, trục của Tr�
 
 ## Hipparchus và Spica
 
-Vào khoảng năm 130 trước Công nguyên (TCN), nhà thiên văn Hi Lạp Hipparchus đo vị trí của ngôi sao sáng Spica. Ông thấy nó ở khoảng $\qty{6}{°}$ về phía tây của điểm thu phân, điểm mà Mặt Trời đi qua xích đạo trời xuống phía nam. Timocharis ở Alexandria đã đo cùng ngôi sao này khoảng 150 năm trước đó, và thấy nó ở $\qty{8}{°}$ về phía tây của điểm phân [@ptolemy1998]. Các ngôi sao khác cũng dịch chuyển như vậy. Vậy các ngôi sao không xích lại gần nhau: toàn bộ khung của các điểm phân đã trượt dọc theo hoàng đạo, @fig:sky-hipparchus. Hipparchus thấy rằng độ dịch chuyển ít nhất là $\qty{1}{°}$ mỗi thế kỉ.
+Vào khoảng năm 130 trước Công nguyên (TCN), nhà thiên văn Hy Lạp Hipparchus đo vị trí của ngôi sao sáng Spica. Ông thấy nó ở khoảng $\qty{6}{°}$ về phía tây của điểm thu phân, điểm mà Mặt Trời đi qua xích đạo trời xuống phía nam. Timocharis ở Alexandria đã đo cùng ngôi sao này khoảng 150 năm trước đó, và thấy nó ở $\qty{8}{°}$ về phía tây của điểm phân [@ptolemy1998]. Các ngôi sao khác cũng dịch chuyển như vậy. Vậy các ngôi sao không xích lại gần nhau: toàn bộ khung của các điểm phân đã trượt dọc theo hoàng đạo, @fig:sky-hipparchus. Hipparchus thấy rằng độ dịch chuyển ít nhất là $\qty{1}{°}$ mỗi thế kỉ.
 
 ::: figure fig:sky-hipparchus {fig=a1-01-hipparchus width=0.9}
 Spica và điểm thu phân A trên hoàng đạo, vào thời Timocharis (khoảng năm 280 TCN, hình trên) và thời Hipparchus (khoảng năm 130 TCN, hình dưới). Spica vẫn ở chỗ của nó giữa các ngôi sao. Điểm phân dịch về phía tây dọc theo hoàng đạo khoảng $\qty{2}{°}$ trong 150 năm giữa hai thời điểm, nên khoảng cách từ Spica đến điểm phân giảm từ khoảng $\qty{8}{°}$ xuống khoảng $\qty{6}{°}$.
@@ -37,7 +37,7 @@ Trục giữ nguyên độ nghiêng so với mặt phẳng quỹ đạo, $\varep
 ::: example ex:sky-precession-period (Chu kì của tuế sai)
 Một vòng đầy đủ $\qty{360}{°} = \qty{1296000}{″}$ với tốc độ $\qty{50.288}{″}$ mỗi năm mất
 $$ T = \frac{\qty{1296000}{″}}{\qty{50.288}{″/yr}} = \qty{25772}{yr} , $$
-tức khoảng 25 800 năm. Trong 72 năm, khoảng một đời người, điểm phân dịch chuyển $\qty{1.0}{°}$, bằng hai lần đường kính của Mặt Trăng tròn. Từ các danh mục sao của người Hi Lạp, khoảng 2150 năm trước, nó đã dịch chuyển $\qty{30}{°}$, tức một cung hoàng đạo.
+tức khoảng 25 800 năm. Trong 72 năm, khoảng một đời người, điểm phân dịch chuyển $\qty{1.0}{°}$, bằng hai lần đường kính của Mặt Trăng tròn. Từ các danh mục sao của người Hy Lạp, khoảng 2150 năm trước, nó đã dịch chuyển $\qty{30}{°}$, tức một cung hoàng đạo.
 :::
 
 Lực kéo của các hành tinh cũng làm chính mặt phẳng quỹ đạo quay một chút, và độ nghiêng $\varepsilon$ dao động giữa khoảng $\qty{22.1}{°}$ và $\qty{24.5}{°}$ trong 41 000 năm. Những hiệu ứng này làm đường tròn của thiên cực thay đổi khoảng một độ trong mười nghìn năm tới, nên trong chương này chúng ta bỏ qua chúng.
@@ -68,7 +68,7 @@ $$ \delta = \qty{89.264}{°} + \frac{27 \times \qty{15.8}{″}}{\qty{3600}{″/�
 
 Tuế sai cũng tạo ra hai loại năm. Lịch đi theo các mùa, nên nó đếm năm chí tuyến, từ một điểm xuân phân đến điểm xuân phân kế tiếp: $\qty{365.2422}{d}$. Trái Đất đi một vòng quanh Mặt Trời so với các ngôi sao trong một năm sao, $\qty{365.2564}{d}$. Điểm phân dịch về phía tây để gặp Mặt Trời, nên năm chí tuyến ngắn hơn một khoảng bằng thời gian Mặt Trời cần để đi hết $\qty{50.288}{″}$, khoảng 20 phút.
 
-Tuế sai là lí do các cung hoàng đạo không còn khớp với các chòm sao. Các cung bắt đầu tại điểm xuân phân, như khi người Hi Lạp vạch ra chúng. Khi đó điểm xuân phân ở trong chòm Bạch Dương (Aries), nhưng từ đó đến nay nó đã dịch $\qty{30}{°}$ về phía tây vào chòm Song Ngư (Pisces), và nó sẽ đến ranh giới của chòm Bảo Bình (Aquarius) vào khoảng năm 2600. Các mùa vẫn ở nguyên tháng của chúng, vì lịch đi theo các điểm phân. Chính các ngôi sao của mỗi mùa mới thay đổi: sau 13 000 năm, các ngôi sao của những đêm tháng 12 sẽ lên cao trong những đêm tháng 6.
+Tuế sai là lí do các cung hoàng đạo không còn khớp với các chòm sao. Các cung bắt đầu tại điểm xuân phân, như khi người Hy Lạp vạch ra chúng. Khi đó điểm xuân phân ở trong chòm Bạch Dương (Aries), nhưng từ đó đến nay nó đã dịch $\qty{30}{°}$ về phía tây vào chòm Song Ngư (Pisces), và nó sẽ đến ranh giới của chòm Bảo Bình (Aquarius) vào khoảng năm 2600. Các mùa vẫn ở nguyên tháng của chúng, vì lịch đi theo các điểm phân. Chính các ngôi sao của mỗi mùa mới thay đổi: sau 13 000 năm, các ngôi sao của những đêm tháng 12 sẽ lên cao trong những đêm tháng 6.
 
 ::: check chk:sky-moving-axis
 1. Sao cực bắc năm 2027 là ngôi sao nào, và thiên cực đang tiến lại gần hay rời xa nó?

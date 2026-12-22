@@ -1,0 +1,13 @@
+key: white2003
+type: article
+authors: [Craig R. White, Roger S. Seymour]
+title: Mammalian basal metabolic rate is proportional to body mass^2/3
+journal: Proceedings of the National Academy of Sciences
+volume: 100
+number: 7
+year: 2003
+pages: 4046-4049
+doi: 10.1073/pnas.0436428100
+url: https://doi.org/10.1073/pnas.0436428100
+open: true
+note: The basal metabolic rate of 619 mammals. The fitted exponent is 0.69, and its 95% interval excludes both 3/4 and 2/3; after a correction for body temperature it is 0.68. On Kleiber's own data it is 0.737, and 0.727 without the ruminants. F1 Chapter 8 uses it for these exponents.

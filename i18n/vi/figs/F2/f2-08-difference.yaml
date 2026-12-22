@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-08-difference.py in Vietnamese.
+'(a)~treated as independent': '(a)~coi là độc lập'
+'(b)~with the shared tape': '(b)~có tính thước dây chung'
+'Two panels, each with an axis of d in m/s^2 from -0.20 to 0.04 and a dashed vertical line at 0. In each a dot at -0.1180 has a horizontal bar labelled plus or minus 2u(d) that ends short of the dashed line. (a) Treated as independent: notes read u(d) = 0.0348 and zeta = -3.39. (b) With the shared tape: notes read u(d) = 0.0342 and zeta = -3.45. The two bars look almost the same.': 'Hai hình, mỗi hình có một trục của d tính bằng m/s^2 từ -0,20 đến 0,04 và một đường thẳng đứng nét đứt ở 0. Trong mỗi hình, một chấm ở -0,1180 có một thanh nằm ngang ghi cộng trừ 2u(d), kết thúc trước khi tới đường nét đứt. (a) Coi là độc lập: các ghi chú đọc u(d) = 0,0348 và zeta = -3,39. (b) Có tính thước dây chung: các ghi chú đọc u(d) = 0,0342 và zeta = -3,45. Hai thanh trông gần như giống nhau.'

@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-08-crab.py in Vietnamese.
+'$x$ (mg)': '$x$ (mg)'
+'$y$ (mg)': '$y$ (mg)'
+'fit': 'đường khớp'
+'slope $1$': 'độ dốc $1$'
+'A graph on log axes of the mass y of the large claw in milligrams, from 3 to 600 up, against the mass x of the rest of the body in milligrams, from 40 to 1000 across. Fifteen black dots rise from about 5 mg at 58 mg to about 320 mg at 740 mg and lie close to a straight line in the accent marked fit. A dashed grey line marked slope 1 crosses the dots near the middle and is less steep.': 'Đồ thị trên các trục logarit của khối lượng y của càng lớn tính bằng miligam, từ 3 đến 600 theo chiều dọc, theo khối lượng x của phần còn lại của cơ thể tính bằng miligam, từ 40 đến 1000 theo chiều ngang. Mười lăm chấm đen đi lên từ khoảng 5 mg tại 58 mg đến khoảng 320 mg tại 740 mg và nằm sát một đường thẳng màu nhấn ghi đường khớp. Một đường nét đứt màu xám ghi độ dốc 1 cắt các chấm gần giữa và ít dốc hơn.'

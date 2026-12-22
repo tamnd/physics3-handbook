@@ -1,0 +1,129 @@
+# A1, chapter 3, fig:kep-lab-results. The distance u of Ganymede from Jupiter in diameters of Jupiter, east
+# positive, as the still program figs/A1/a1-03-lab-results.py: the nine simulated readings of the sample record with
+# bars of the scatter s, the positions of JPL Horizons every 3 hours (dashed) and the sine fitted to the readings
+# (solid). The reader moves a time cursor and sees the line of the four moons at that time, east on the left, as in
+# fig:kep-lab-setup (b), and tries other periods T: the sine is then fitted with T held fixed, so its scatter grows
+# and the mass of Jupiter moves away from the best value. The positions come from
+# data/A1/horizons-sky/extract/jupiter-moons-2027.csv. The start values, 11 February at 15:00 UT and the best
+# period 7.155 days, give the picture of the still with the cursor on the reading of 11 February.
+inputs:
+  - key: day
+    label:
+      en: "Time in February 2027, in days (UT), every 3 hours"
+      vi: "Thời điểm trong tháng 2 năm 2027, tính bằng ngày (UT), cách nhau 3 giờ"
+    min: 6.625
+    max: 16.125
+    step: 0.125
+    start: 11.625
+  - key: T
+    label:
+      en: "Trial period of the sine, <var>T</var> (days)"
+      vi: "Chu kì thử của hàm sin, <var>T</var> (ngày)"
+    min: 6.5
+    max: 8
+    step: 0.001
+    start: 7.155
+readout:
+  - key: uI
+    label:
+      en: "Io, <var>u</var> (east positive)"
+      vi: "Io, <var>u</var> (phía đông là dương)"
+    unit: {en: "diameters", vi: "đường kính"}
+    digits: 1
+  - key: uE
+    label:
+      en: "Europa, <var>u</var> (east positive)"
+      vi: "Europa, <var>u</var> (phía đông là dương)"
+    unit: {en: "diameters", vi: "đường kính"}
+    digits: 1
+  - key: uG
+    label:
+      en: "Ganymede, <var>u</var> (east positive)"
+      vi: "Ganymede, <var>u</var> (phía đông là dương)"
+    unit: {en: "diameters", vi: "đường kính"}
+    digits: 1
+  - key: uC
+    label:
+      en: "Callisto, <var>u</var> (east positive)"
+      vi: "Callisto, <var>u</var> (phía đông là dương)"
+    unit: {en: "diameters", vi: "đường kính"}
+    digits: 1
+  - key: A
+    label:
+      en: "Amplitude of the fit, <var>A</var>"
+      vi: "Biên độ của phép khớp, <var>A</var>"
+    unit: {en: "diameters", vi: "đường kính"}
+    digits: 2
+  - key: s
+    label:
+      en: "Scatter of the readings about the fit, <var>s</var>"
+      vi: "Độ phân tán của các số đọc quanh đường khớp, <var>s</var>"
+    unit: {en: "diameters", vi: "đường kính"}
+    digits: 2
+  - key: M
+    label:
+      en: "Mass of Jupiter, <var>M</var>"
+      vi: "Khối lượng của Sao Mộc, <var>M</var>"
+    unit: "× 10<sup>27</sup> kg"
+    digits: 2
+say:
+  best:
+    en: "{date_en}: {moons_en}.{rec_en} The sine fitted to the nine readings with T = {T_en} days, the best period, has A = {A} ± {uA_en} diameters, σ_T = {uT_en} days and the scatter s = {s} diameters. Then the radius of the orbit is a = A D_J = {a_en} million km and the mass of Jupiter M = ({M} ± {uM_en}) × 10²⁷ kg, with σ_M/M = {fM_en}."
+    vi: "{date_vi}: {moons_vi}.{rec_vi} Hàm sin được khớp với chín số đọc khi T = {T_vi} ngày, chu kì tốt nhất, có A = {A} ± {uA_vi} đường kính, σ_T = {uT_vi} ngày và độ phân tán s = {s} đường kính. Khi đó bán kính quỹ đạo là a = A D_J = {a_vi} triệu kilômét và khối lượng của Sao Mộc M = ({M} ± {uM_vi}) × 10²⁷ kilôgam, với σ_M/M = {fM_vi}."
+  trial:
+    en: "{date_en}: {moons_en}.{rec_en} With the period held at T = {T_en} days the sine fits worse than with the best period, {Tb_en} days: the scatter is s = {s} diameters against {s0_en}. It gives A = {A} ± {uA_en} diameters, a = {a_en} million km and M = ({M} ± {uM_en}) × 10²⁷ kg."
+    vi: "{date_vi}: {moons_vi}.{rec_vi} Khi giữ chu kì ở T = {T_vi} ngày, hàm sin khớp kém hơn so với chu kì tốt nhất, {Tb_vi} ngày: độ phân tán là s = {s} đường kính so với {s0_vi}. Nó cho A = {A} ± {uA_vi} đường kính, a = {a_vi} triệu kilômét và M = ({M} ± {uM_vi}) × 10²⁷ kilôgam."
+checks:
+  # fig:kep-lab-setup (b): on 11 February 2027 at 22:00 in Hanoi, Io 2.3, Ganymede 5.0 and Callisto 12.9 diameters
+  # to the east, Europa 3.3 to the west, and the disk of Jupiter 45.2″ across.
+  - in: {}
+    out: {uI: 2.3114, uE: -3.2732, uG: 4.952, uC: 12.9386, diam: 45.205,
+          date_en: "11 February 2027, 15:00 UT (22:00 in Hanoi)",
+          moons_en: "Io 2.3 east, Europa 3.3 west, Ganymede 5.0 east and Callisto 12.9 east, in diameters of Jupiter"}
+  # sec:kep-jupiter-lab, the sample analysis: T = 7.155 d ± 0.030 d, A = 7.44 ± 0.07 diameters, s = 0.15 diameters,
+  # a = 7.437 × 142984 km = 1.063e6 km, M = 1.86e27 kg, σ_M/M = 0.031, so M = 1.86(6)e27 kg.
+  - in: {}
+    out: {say: best, Tb: 7.155, T_en: "7.155", A: 7.437249508514424, uA_en: "0.07", uT_en: "0.030",
+          s: 0.1529973095465598, s0_en: "0.15", a: 1063407683.7254264, a_en: "1.063", a_vi: "1,063",
+          M: 1.8613419068034518, uM_en: "0.06", fM: 0.030792761935668257, fM_en: "0.031", fM_vi: "0,031"}
+  # The table of the sample record, 7 February: u = −6.5; Horizons gives −6.66 at that hour.
+  - in: {day: 7.625}
+    out: {uG: -6.6603, read: -6.5, uFit: -6.632100140859525,
+          rec_en: " The sample record has u = \u22126.5 for Ganymede at this hour."}
+  # sec:kep-jupiter-lab, the crossings: Ganymede crosses Jupiter from west to east between 8 and 9 February. On
+  # 8 February it is 1.6 west (reading −1.7), on 9 February 4.6 east (reading 4.5) ...
+  - in: {day: 8.625}
+    out: {uG: -1.6232, read: -1.7}
+  - in: {day: 9.625}
+    out: {uG: 4.5838, read: 4.5, rec_vi: " Bản ghi mẫu có u = 4,5 cho Ganymede vào giờ này."}
+  # ... and at 21:00 UT on 8 February it is on the line of sight to the disk.
+  - in: {day: 8.875}
+    out: {uG: -0.0475, date_en: "8 February 2027, 21:00 UT (04:00 on 9 February in Hanoi)",
+          moons_en: "Io 2.8 west, Europa 2.8 east, Ganymede in front of the disk or behind it and Callisto 4.3 east, in diameters of Jupiter"}
+  # The table, 10 February: 7.6, the largest east reading ("the readings run from −6.8 to 7.6").
+  - in: {day: 10.625}
+    out: {uG: 7.4833, read: 7.6}
+  # The crossing from east to west between the readings of 11 February (5.1) and 12 February (−1.2).
+  - in: {day: 12.625}
+    out: {uG: -1.1999, read: -1.2, rec_en: " The sample record has u = \u22121.2 for Ganymede at this hour."}
+  # The table, 14 February: −6.8, the largest west reading.
+  - in: {day: 14.625}
+    out: {uG: -7.0171, read: -6.8}
+  # A trial period of 7 days, near the first period of 7 days read from the crossings: the scatter grows from 0.15 to
+  # 0.36 diameters and the mass moves to 1.93e27 kg.
+  - in: {T: 7}
+    out: {say: trial, s: 0.3608267429867475, A: 7.421547032624736, M: 1.9323937699122673, Tb_en: "7.155",
+          s0_en: "0.15", uM_en: "0.14"}
+  # The lower ends of the sliders: 6 February, 15:00 UT, and T = 6.5 days.
+  - in: {day: 6.625, T: 6.5}
+    out: {say: trial, uI: -0.5362, uE: 1.035, uG: -6.8778, uC: -6.4951, diam: 45.17, rec_en: "",
+          s: 1.4574066552334277, M: 2.0427447097346287}
+  # The upper ends: 16 February, 03:00 UT, and T = 8 days.
+  - in: {day: 16.125, T: 8}
+    out: {say: trial, uI: -1.7185, uE: 3.7566, uG: 0.7578, uC: 1.1241, diam: 45.158,
+          date_vi: "Ngày 16 tháng 2 năm 2027, 03:00 UT (10:00 ở Hà Nội)", s: 1.5440789619406365,
+          M: 1.3387316359983457}
+  # 18:00 UT on 11 February is 01:00 on 12 February in Hanoi, UT + 7 h.
+  - in: {day: 11.75}
+    out: {uG: 4.3033, rec_en: "", date_en: "11 February 2027, 18:00 UT (01:00 on 12 February in Hanoi)",
+          date_vi: "Ngày 11 tháng 2 năm 2027, 18:00 UT (01:00 ngày 12 tháng 2 ở Hà Nội)"}
