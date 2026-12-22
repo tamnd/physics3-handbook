@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.32pt" height="248.35pt" viewBox="0 0 180.32 248.35">
 <!-- figure a1-04-ladder from figs/A1/a1-04-ladder.py, function ladder; fig:tel-ladder -->
-<metadata id="m3-figure">{"name": "a1-04-ladder", "source": "figs/A1/a1-04-ladder.py", "function": "ladder", "labels": ["fig:tel-ladder"], "sha256": "be84d649b46d888c80e4ddc382afec5df4b8df1f0b2a134cfbf4d4314b3af386", "alt": "A vertical scale of apparent magnitude, from minus 27 at the top to 32 at the bottom; fainter is down. Marked on it, from the top: the Sun, minus 26.7; the full Moon, minus 12.9; Venus, minus 4.6; Jupiter, minus 2.6; Sirius, minus 1.5; Vega, 0.0; Polaris, 2.0; the faintest stars to the eye, about 6; Pluto, 14.5; and the faintest galaxies seen by JWST, about 31."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-ladder", "source": "figs/A1/a1-04-ladder.py", "function": "ladder", "labels": ["fig:tel-ladder"], "sha256": "a3a26d95941dbda70f9ca4b181e9ecc1171acefaa105fc4e4dac3b4a9bf9564f", "sidecar": "faa6b4cd8d6ec552250aea94c2597d4d279ef4a5ec3404607fde32b48471dba3", "alt": "A vertical scale of apparent magnitude, from minus 27 at the top to 32 at the bottom; fainter is down. Marked on it, from the top: the Sun, minus 26.7; the full Moon, minus 12.9; Venus, minus 4.6; Jupiter, minus 2.6; Sirius, minus 1.5; Vega, 0.0; Polaris, 2.0; the faintest stars to the eye, about 6; Pluto, 14.5; and the faintest galaxies seen by JWST, about 31."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

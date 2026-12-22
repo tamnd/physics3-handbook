@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.54pt" height="44.62pt" viewBox="0 0 299.54 44.62">
 <!-- figure a1-04-mis-closer from figs/A1/a1-04-mis-closer.py, function mis_closer; fig:tel-mis-closer -->
-<metadata id="m3-figure">{"name": "a1-04-mis-closer", "source": "figs/A1/a1-04-mis-closer.py", "function": "mis_closer", "labels": ["fig:tel-mis-closer"], "sha256": "116190eb2f44c3b4daa2b529e3056bc1856577789d25a0711f7444ae491dcc38", "alt": "A log axis of the distance from the ground, from 100 kilometres to 10 to the 14 kilometres. Five dots: Hubble at 483 km, near the left end; the Moon at 384 400 km; the point L2, where JWST orbits, at 1.5 million km; the Sun at 150 million km; and Alpha Centauri, the nearest bright star, at 4.2 times 10 to the 13 km at the right end. Each tick of the axis is a factor of 10, and Alpha Centauri is more than 10 ticks beyond Hubble."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-mis-closer", "source": "figs/A1/a1-04-mis-closer.py", "function": "mis_closer", "labels": ["fig:tel-mis-closer"], "sha256": "116190eb2f44c3b4daa2b529e3056bc1856577789d25a0711f7444ae491dcc38", "sidecar": "76a941bd89da93b918b6194935dbb791b053a3ba69cccb48613edba78aaa884e", "alt": "A log axis of the distance from the ground, from 100 kilometres to 10 to the 14 kilometres. Five dots: Hubble at 483 km, near the left end; the Moon at 384 400 km; the point L2, where JWST orbits, at 1.5 million km; the Sun at 150 million km; and Alpha Centauri, the nearest bright star, at 4.2 times 10 to the 13 km at the right end. Each tick of the axis is a factor of 10, and Alpha Centauri is more than 10 ticks beyond Hubble."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

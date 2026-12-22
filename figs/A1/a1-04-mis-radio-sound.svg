@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.03pt" height="110.61pt" viewBox="0 0 297.03 110.61">
 <!-- figure a1-04-mis-radio-sound from figs/A1/a1-04-mis-radio-sound.py, function mis_radio_sound; fig:tel-mis-radio-sound -->
-<metadata id="m3-figure">{"name": "a1-04-mis-radio-sound", "source": "figs/A1/a1-04-mis-radio-sound.py", "function": "mis_radio_sound", "labels": ["fig:tel-mis-radio-sound"], "sha256": "746dd98ed4002ce14ac7578d514b5fa011549a071403dbe447d6c5849c738d61", "alt": "Two panels, not to scale. (a) Sound: rows of dots that stand for the air, bunched together in some places and spread out in others, with an arrow along the row that shows the wave moving at 343 metres a second in air. (b) Radio: no dots, an empty space, and a wavy line of the electric field E that goes up and down across the direction of travel, with an arrow that shows the wave moving at the speed of light c."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-mis-radio-sound", "source": "figs/A1/a1-04-mis-radio-sound.py", "function": "mis_radio_sound", "labels": ["fig:tel-mis-radio-sound"], "sha256": "f5174c55ce5b8eee3632f68b97830ee470494db4ff7ff2a92106fedd32803824", "alt": "Two panels, not to scale. (a) Sound: rows of dots that stand for the air, bunched together in some places and spread out in others, with an arrow along the row that shows the wave moving at 343 metres a second in air. (b) Radio: no dots, an empty space, and a wavy line of the electric field E that goes up and down across the direction of travel, with an arrow that shows the wave moving at the speed of light c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

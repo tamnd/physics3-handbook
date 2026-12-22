@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.15pt" height="150.04pt" viewBox="0 0 301.15 150.04">
 <!-- figure a1-04-lamp-model from figs/A1/a1-04-lamp-model.py, function lamp_model; fig:tel-lamp-model -->
-<metadata id="m3-figure">{"name": "a1-04-lamp-model", "source": "figs/A1/a1-04-lamp-model.py", "function": "lamp_model", "labels": ["fig:tel-lamp-model"], "sha256": "3369e583ba65e3dca16f6390ad67fe2301d0fd57d041948fa2dd1edc204cc59a", "alt": "A graph of the reading of the phone in lux, from 0 to 200, against the distance r from the lamp, from 0.5 to 3.5 metres. A solid curve falls as one over r squared: 100 lux at 1 metre, 25 at 2 metres and 11.1 at 3 metres, marked by points. A dashed curve falls as one over r: 100 at 1 metre and 50 at 2 metres. It is a model of a small lamp in a dark room, not a measurement."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-lamp-model", "source": "figs/A1/a1-04-lamp-model.py", "function": "lamp_model", "labels": ["fig:tel-lamp-model"], "sha256": "3369e583ba65e3dca16f6390ad67fe2301d0fd57d041948fa2dd1edc204cc59a", "sidecar": "1304a99798564786a0cd50b95a1f6d3ddcd0c0bc0a6cc0f31b56e31fda1bed06", "alt": "A graph of the reading of the phone in lux, from 0 to 200, against the distance r from the lamp, from 0.5 to 3.5 metres. A solid curve falls as one over r squared: 100 lux at 1 metre, 25 at 2 metres and 11.1 at 3 metres, marked by points. A dashed curve falls as one over r: 100 at 1 metre and 50 at 2 metres. It is a model of a small lamp in a dark room, not a measurement."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

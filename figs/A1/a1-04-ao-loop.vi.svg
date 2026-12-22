@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.34pt" height="166.56pt" viewBox="0 0 288.34 166.56">
 <!-- figure a1-04-ao-loop from figs/A1/a1-04-ao-loop.py, function ao_loop; fig:tel-ao-loop -->
-<metadata id="m3-figure">{"name": "a1-04-ao-loop", "source": "figs/A1/a1-04-ao-loop.py", "function": "ao_loop", "labels": ["fig:tel-ao-loop"], "sha256": "f5bdf448fdca1800ae9bcc67dcacdaac1a8ad288525182a5738750657ae55175", "alt": "A sketch, not to scale, of adaptive optics. Light from a star comes in from the left with a wrinkled wavefront, passes the telescope and falls on a deformable mirror with actuators behind it. The mirror sends the light down to a beam splitter. Part goes on down to a wavefront sensor, which feeds a computer, and the computer drives the actuators of the mirror. The other part, now with a flat wavefront, goes to the camera."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-ao-loop", "source": "figs/A1/a1-04-ao-loop.py", "function": "ao_loop", "labels": ["fig:tel-ao-loop"], "sha256": "f5bdf448fdca1800ae9bcc67dcacdaac1a8ad288525182a5738750657ae55175", "sidecar": "fdf98aa9300278d98a7db072ad605150bffcf4d95b054faac16ff9698d3f1815", "alt": "A sketch, not to scale, of adaptive optics. Light from a star comes in from the left with a wrinkled wavefront, passes the telescope and falls on a deformable mirror with actuators behind it. The mirror sends the light down to a beam splitter. Part goes on down to a wavefront sensor, which feeds a computer, and the computer drives the actuators of the mirror. The other part, now with a flat wavefront, goes to the camera."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

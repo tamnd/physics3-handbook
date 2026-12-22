@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.03pt" height="157.62pt" viewBox="0 0 301.03 157.62">
 <!-- figure a1-04-exr-lab-dusk from figs/A1/a1-04-exr-lab-dusk.py, function exr_lab_dusk; fig:tel-exr-lab-dusk -->
-<metadata id="m3-figure">{"name": "a1-04-exr-lab-dusk", "source": "figs/A1/a1-04-exr-lab-dusk.py", "function": "exr_lab_dusk", "labels": ["fig:tel-exr-lab-dusk"], "sha256": "1b86dcf3aa97dd3406819937b0ae5d420bf44df13130e80023318eb518532733", "alt": "A graph on a log scale of a simulated record, not a measurement: the illuminance read by a phone, in lux, against the minutes after sunset in Ho Chi Minh City on 8 March 2027, every 4 minutes. The dots fall from 453 lux at sunset through 223, 97, 37, 14 and 5 to 1 lux at 24 minutes, close to a straight line on the log scale. From 28 to 40 minutes the phone reads 0, drawn as open circles on the bottom line, below the floor of the phone at 0.5 lux."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-exr-lab-dusk", "source": "figs/A1/a1-04-exr-lab-dusk.py", "function": "exr_lab_dusk", "labels": ["fig:tel-exr-lab-dusk"], "sha256": "d91d698b66fca73ceeb9f71a0e7508b598b9db6f7095c6d9bf550999c9912ebb", "alt": "A graph on a log scale of a simulated record, not a measurement: the illuminance read by a phone, in lux, against the minutes after sunset in Ho Chi Minh City on 8 March 2027, every 4 minutes. The dots fall from 453 lux at sunset through 223, 97, 37, 14 and 5 to 1 lux at 24 minutes, close to a straight line on the log scale. From 28 to 40 minutes the phone reads 0, drawn as open circles on the bottom line, below the floor of the phone at 0.5 lux."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

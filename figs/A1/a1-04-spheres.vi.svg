@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.62pt" height="132.43pt" viewBox="0 0 301.62 132.43">
 <!-- figure a1-04-spheres from figs/A1/a1-04-spheres.py, function spheres; fig:tel-spheres -->
-<metadata id="m3-figure">{"name": "a1-04-spheres", "source": "figs/A1/a1-04-spheres.py", "function": "spheres", "labels": ["fig:tel-spheres"], "sha256": "6f10e1f2305489f83b0d214950fc89ab4d95749ce0142f26d54599e39308b05a", "alt": "On the left, a side view: a point source S sends out a narrow cone of light to the right. Two arcs of spheres about S, of radius r and 2r, cross the cone. The cone crosses a patch of area A on the inner sphere and a patch twice as tall on the outer sphere. On the right, the two patches face on: a small square of area A, and a square twice as wide made of four such squares, with area 4A."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-spheres", "source": "figs/A1/a1-04-spheres.py", "function": "spheres", "labels": ["fig:tel-spheres"], "sha256": "6f10e1f2305489f83b0d214950fc89ab4d95749ce0142f26d54599e39308b05a", "sidecar": "3fd10ad7c542bbe52549ac52ac59d893aa429810391fd9559d8c74b5cc7beb82", "alt": "On the left, a side view: a point source S sends out a narrow cone of light to the right. Two arcs of spheres about S, of radius r and 2r, cross the cone. The cone crosses a patch of area A on the inner sphere and a patch twice as tall on the outer sphere. On the right, the two patches face on: a small square of area A, and a square twice as wide made of four such squares, with area 4A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

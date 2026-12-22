@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.55pt" height="125.34pt" viewBox="0 0 183.55 125.34">
 <!-- figure a1-04-exr-torch from figs/A1/a1-04-exr-torch.py, function torch; fig:tel-exr-torch -->
-<metadata id="m3-figure">{"name": "a1-04-exr-torch", "source": "figs/A1/a1-04-exr-torch.py", "function": "torch", "labels": ["fig:tel-exr-torch"], "sha256": "b8394cc78390aeee67f89c4fa469802cf26d2ceb0ed0ed3607adb4bc25ba1cd4", "alt": "A torch on the left sends a cone of light to the right, of half angle alpha about its axis. An arc of a circle of radius r about the torch crosses the cone: the light falls on a cap of the sphere of radius r. Half the cone is drawn on each side of the dashed axis."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-exr-torch", "source": "figs/A1/a1-04-exr-torch.py", "function": "torch", "labels": ["fig:tel-exr-torch"], "sha256": "b8394cc78390aeee67f89c4fa469802cf26d2ceb0ed0ed3607adb4bc25ba1cd4", "sidecar": "3bedc1861bc5ce34d47f8910fd1cd240fc2195ce0634e591313f1324da8ca2fc", "alt": "A torch on the left sends a cone of light to the right, of half angle alpha about its axis. An arc of a circle of radius r about the torch crosses the cone: the light falls on a cap of the sphere of radius r. Half the cone is drawn on each side of the dashed axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

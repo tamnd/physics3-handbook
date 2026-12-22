@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.17pt" height="172.05pt" viewBox="0 0 297.17 172.05">
 <!-- figure a1-04-magnitude-ratio from figs/A1/a1-04-magnitude-ratio.py, function magnitude_ratio; fig:tel-magnitude-ratio -->
-<metadata id="m3-figure">{"name": "a1-04-magnitude-ratio", "source": "figs/A1/a1-04-magnitude-ratio.py", "function": "magnitude_ratio", "labels": ["fig:tel-magnitude-ratio"], "sha256": "c1b4f8c36408b3e9e907f4558c745b94940acd74a843a471f69732ded14ca824", "alt": "A graph of the flux ratio of two stars on a log scale, from 1 to 10 to the 4, against their difference in magnitude from 0 to 10. The points lie on a straight line: 1 magnitude is a factor of 2.512, 2.5 magnitudes a factor of 10, 5 magnitudes 100, 7.5 magnitudes 1000 and 10 magnitudes 10 to the 4. A point at 3.48 magnitudes, Sirius against Polaris, marks a factor of about 25."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-magnitude-ratio", "source": "figs/A1/a1-04-magnitude-ratio.py", "function": "magnitude_ratio", "labels": ["fig:tel-magnitude-ratio"], "sha256": "1756cc62ec862c1950f49d615f77285f758e1fd2560e9455b3651a9455cc12a4", "alt": "A graph of the flux ratio of two stars on a log scale, from 1 to 10 to the 4, against their difference in magnitude from 0 to 10. The points lie on a straight line: 1 magnitude is a factor of 2.512, 2.5 magnitudes a factor of 10, 5 magnitudes 100, 7.5 magnitudes 1000 and 10 magnitudes 10 to the 4. A point at 3.48 magnitudes, Sirius against Polaris, marks a factor of about 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -330,27 +330,27 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="225.125" y="12.318"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 165.25 105.3 L 100.73 105.3 C 100.19 105.3 99.74 105.75 99.74 106.29 L 99.74 113.62 C 99.74 114.17 100.19 114.62 100.73 114.62 L 165.25 114.62 C 165.8 114.62 166.24 114.17 166.24 113.62 L 166.24 106.29 C 166.24 105.75 165.8 105.3 165.25 105.3 Z M 165.25 105.3 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 164.09 112.98 L 99.58 112.98 C 99.03 112.98 98.59 113.42 98.59 113.97 L 98.59 121.3 C 98.59 121.85 99.03 122.29 99.58 122.29 L 164.09 122.29 C 164.64 122.29 165.09 121.85 165.09 121.3 L 165.09 113.97 C 165.09 113.42 164.64 112.98 164.09 112.98 Z M 164.09 112.98 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="101.228" y="113.014"/>
-<use xlink:href="#glyph-3-1" x="105.553" y="113.014"/>
-<use xlink:href="#glyph-3-2" x="107.97" y="113.014"/>
-<use xlink:href="#glyph-3-1" x="111.287" y="113.014"/>
-<use xlink:href="#glyph-3-3" x="113.704" y="113.014"/>
-<use xlink:href="#glyph-3-4" x="118.439" y="113.014"/>
+<use xlink:href="#glyph-3-0" x="100.073" y="120.687"/>
+<use xlink:href="#glyph-3-1" x="104.397" y="120.687"/>
+<use xlink:href="#glyph-3-2" x="106.814" y="120.687"/>
+<use xlink:href="#glyph-3-1" x="110.131" y="120.687"/>
+<use xlink:href="#glyph-3-3" x="112.548" y="120.687"/>
+<use xlink:href="#glyph-3-4" x="117.283" y="120.687"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="124.146" y="113.014"/>
-<use xlink:href="#glyph-3-6" x="128.221" y="113.014"/>
-<use xlink:href="#glyph-3-7" x="133.054" y="113.014"/>
+<use xlink:href="#glyph-3-5" x="122.99" y="120.687"/>
+<use xlink:href="#glyph-3-6" x="127.065" y="120.687"/>
+<use xlink:href="#glyph-3-7" x="131.898" y="120.687"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-8" x="139.795" y="113.014"/>
-<use xlink:href="#glyph-3-9" x="144.619" y="113.014"/>
-<use xlink:href="#glyph-3-10" x="149.113" y="113.014"/>
-<use xlink:href="#glyph-3-5" x="151.468" y="113.014"/>
-<use xlink:href="#glyph-3-2" x="155.543" y="113.014"/>
-<use xlink:href="#glyph-3-1" x="158.86" y="113.014"/>
-<use xlink:href="#glyph-3-4" x="161.276" y="113.014"/>
+<use xlink:href="#glyph-3-8" x="138.639" y="120.687"/>
+<use xlink:href="#glyph-3-9" x="143.463" y="120.687"/>
+<use xlink:href="#glyph-3-10" x="147.958" y="120.687"/>
+<use xlink:href="#glyph-3-5" x="150.312" y="120.687"/>
+<use xlink:href="#glyph-3-2" x="154.387" y="120.687"/>
+<use xlink:href="#glyph-3-1" x="157.704" y="120.687"/>
+<use xlink:href="#glyph-3-4" x="160.121" y="120.687"/>
 </g>
 </svg>

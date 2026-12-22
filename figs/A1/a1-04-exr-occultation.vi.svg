@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.03pt" height="150.73pt" viewBox="0 0 294.03 150.73">
 <!-- figure a1-04-exr-occultation from figs/A1/a1-04-exr-occultation.py, function occultation; fig:tel-exr-occultation -->
-<metadata id="m3-figure">{"name": "a1-04-exr-occultation", "source": "figs/A1/a1-04-exr-occultation.py", "function": "occultation", "labels": ["fig:tel-exr-occultation"], "sha256": "67b2d769588d030efe48f9090da6ccc561b893a3dcca702e6eeb1c75684c4f64", "alt": "A graph of the light of a double star against time, from 0 to 9 seconds, in units of the total light. The light is 1 until 2 seconds, falls in a sharp step to 0.880, stays there for 4.4 seconds, and falls in a second sharp step to 0 at 6.4 seconds. It is a model, not a measurement."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-exr-occultation", "source": "figs/A1/a1-04-exr-occultation.py", "function": "occultation", "labels": ["fig:tel-exr-occultation"], "sha256": "f1415211688ccb874403d862e78cea535429e79ccb4eb6afdc5d4d4e728bd9c7", "sidecar": "6ac2b228b959584f5966b046b5cfa4d81e9fe36de87d8e8398650db727b9c050", "alt": "A graph of the light of a double star against time, from 0 to 9 seconds, in units of the total light. The light is 1 until 2 seconds, falls in a sharp step to 0.880, stays there for 4.4 seconds, and falls in a second sharp step to 0 at 6.4 seconds. It is a model, not a measurement."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

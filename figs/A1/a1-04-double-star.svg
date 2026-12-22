@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.79pt" height="164.6pt" viewBox="0 0 176.79 164.6">
 <!-- figure a1-04-double-star from figs/A1/a1-04-double-star.py, function double_star; fig:tel-double-star -->
-<metadata id="m3-figure">{"name": "a1-04-double-star", "source": "figs/A1/a1-04-double-star.py", "function": "double_star", "labels": ["fig:tel-double-star"], "sha256": "86e392b397046c9dcaebbb70641fd1b976efbc1d4d9051fcc695a90fc3d4089b", "alt": "A bar chart of fluxes in the units of the flux of a star of magnitude 0. The bar of star A of Alpha Centauri, magnitude minus 0.01, is 1.009 high; the bar of star B, magnitude 1.33, is 0.294 high; the bar of the two together, made of the two stacked, is 1.303 high. A scale of magnitudes on the right, uneven, gives minus 0.29 for the pair."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-double-star", "source": "figs/A1/a1-04-double-star.py", "function": "double_star", "labels": ["fig:tel-double-star"], "sha256": "23b4a5be7a20b2ad38d5711da13f509c2ce23d71082bbdb0cb72de3e97621167", "alt": "A bar chart of fluxes in the units of the flux of a star of magnitude 0. The bar of star A of Alpha Centauri, magnitude minus 0.01, is 1.009 high; the bar of star B, magnitude 1.33, is 0.294 high; the bar of the two together, made of the two stacked, is 1.303 high. A scale of magnitudes on the right, uneven, gives minus 0.29 for the pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.55pt" height="173.84pt" viewBox="0 0 298.55 173.84">
 <!-- figure a1-04-lab-airmass from figs/A1/a1-04-lab-airmass.py, function lab_airmass; fig:tel-lab-airmass -->
-<metadata id="m3-figure">{"name": "a1-04-lab-airmass", "source": "figs/A1/a1-04-lab-airmass.py", "function": "lab_airmass", "labels": ["fig:tel-lab-airmass"], "sha256": "fd82e97cc66d23a3820976a4c00d90f6c9d400e35af090ba30ad1cfafd6bbce1", "alt": "A graph of how much fainter a star looks than at the zenith, in magnitudes, against its altitude from 5 to 90 degrees, for three values of the dimming per airmass: 0.20 magnitude per airmass (dashed), 0.28 (solid) and 0.40 (dotted). The three curves are near zero above 45 degrees and rise steeply toward the horizon; at 10 degrees they reach about 1.0, 1.3 and 1.9 magnitudes. A dot marks 0.54 magnitude at 20 degrees on the solid curve. A shaded band from 9 to 23 degrees marks the altitude of Polaris seen from Vietnam."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-lab-airmass", "source": "figs/A1/a1-04-lab-airmass.py", "function": "lab_airmass", "labels": ["fig:tel-lab-airmass"], "sha256": "9faf93861e87a4c1b254bd12ca63fd5e154ca7b3829d93685592bc15981ff188", "sidecar": "801e8b27303b32064e10b658eb275e320ff2db7d9746582f7fff24d3c8dc6317", "alt": "A graph of how much fainter a star looks than at the zenith, in magnitudes, against its altitude from 5 to 90 degrees, for three values of the dimming per airmass: 0.20 magnitude per airmass (dashed), 0.28 (solid) and 0.40 (dotted). The three curves are near zero above 45 degrees and rise steeply toward the horizon; at 10 degrees they reach about 1.0, 1.3 and 1.9 magnitudes. A dot marks 0.54 magnitude at 20 degrees on the solid curve. A shaded band from 9 to 23 degrees marks the altitude of Polaris seen from Vietnam."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -330,25 +330,25 @@
 <use xlink:href="#glyph-3-5" x="166.365" y="168.288"/>
 <use xlink:href="#glyph-3-6" x="170.457" y="168.288"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 130.5 114.3 L 80.56 114.3 C 80.01 114.3 79.57 114.75 79.57 115.3 L 79.57 124.79 C 79.57 125.34 80.01 125.78 80.56 125.78 L 130.5 125.78 C 131.05 125.78 131.5 125.34 131.5 124.79 L 131.5 115.3 C 131.5 114.75 131.05 114.3 130.5 114.3 Z M 130.5 114.3 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 70.22 132.56 L 20.28 132.56 C 19.73 132.56 19.29 133 19.29 133.55 L 19.29 143.04 C 19.29 143.59 19.73 144.04 20.28 144.04 L 70.22 144.04 C 70.77 144.04 71.21 143.59 71.21 143.04 L 71.21 133.55 C 71.21 133 70.77 132.56 70.22 132.56 Z M 70.22 132.56 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="81.059" y="122.195"/>
-<use xlink:href="#glyph-3-10" x="85.222" y="122.195"/>
-<use xlink:href="#glyph-3-11" x="87.192" y="122.195"/>
-<use xlink:href="#glyph-3-12" x="91.355" y="122.195"/>
+<use xlink:href="#glyph-3-9" x="20.777" y="140.452"/>
+<use xlink:href="#glyph-3-10" x="24.94" y="140.452"/>
+<use xlink:href="#glyph-3-11" x="26.91" y="140.452"/>
+<use xlink:href="#glyph-3-12" x="31.073" y="140.452"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="97.756" y="122.195"/>
-<use xlink:href="#glyph-3-1" x="101.588" y="122.195"/>
-<use xlink:href="#glyph-3-2" x="105.679" y="122.195"/>
+<use xlink:href="#glyph-3-0" x="37.474" y="140.452"/>
+<use xlink:href="#glyph-3-1" x="41.306" y="140.452"/>
+<use xlink:href="#glyph-3-2" x="45.398" y="140.452"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-13" x="112.564" y="122.195"/>
+<use xlink:href="#glyph-3-13" x="52.282" y="140.452"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-14" x="119.288" y="122.195"/>
-<use xlink:href="#glyph-3-9" x="123.451" y="122.195"/>
-<use xlink:href="#glyph-3-15" x="127.614" y="122.195"/>
+<use xlink:href="#glyph-3-14" x="59.006" y="140.452"/>
+<use xlink:href="#glyph-3-9" x="63.169" y="140.452"/>
+<use xlink:href="#glyph-3-15" x="67.332" y="140.452"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-3-8" x="88.333" y="27.246"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.7pt" height="125.96pt" viewBox="0 0 267.7 125.96">
 <!-- figure a1-04-exr-sensor from figs/A1/a1-04-exr-sensor.py, function sensor; fig:tel-exr-sensor -->
-<metadata id="m3-figure">{"name": "a1-04-exr-sensor", "source": "figs/A1/a1-04-exr-sensor.py", "function": "sensor", "labels": ["fig:tel-exr-sensor"], "sha256": "f23b6b7cdf9ea9000fb9b02ecaf904b0cacd96a714ef263d999e9805ab46b6a3", "alt": "A camera sensor drawn to scale as a grey rectangle 23.5 millimetres wide and 15.6 millimetres high, with a scale bar of 5 millimetres. Beside it, a square of 5 by 5 pixels enlarged 600 times, each pixel 3.76 micrometres wide."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-exr-sensor", "source": "figs/A1/a1-04-exr-sensor.py", "function": "sensor", "labels": ["fig:tel-exr-sensor"], "sha256": "f23b6b7cdf9ea9000fb9b02ecaf904b0cacd96a714ef263d999e9805ab46b6a3", "sidecar": "a3523fda615ba4a82a0355c786f084df658705e597db005941659f5fd488ea8e", "alt": "A camera sensor drawn to scale as a grey rectangle 23.5 millimetres wide and 15.6 millimetres high, with a scale bar of 5 millimetres. Beside it, a square of 5 by 5 pixels enlarged 600 times, each pixel 3.76 micrometres wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

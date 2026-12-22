@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.2pt" height="135.94pt" viewBox="0 0 175.2 135.94">
 <!-- figure a1-04-exr-mercury-orbit from figs/A1/a1-04-exr-mercury-orbit.py, function mercury_orbit; fig:tel-exr-mercury-orbit -->
-<metadata id="m3-figure">{"name": "a1-04-exr-mercury-orbit", "source": "figs/A1/a1-04-exr-mercury-orbit.py", "function": "mercury_orbit", "labels": ["fig:tel-exr-mercury-orbit"], "sha256": "b8f56055ad6614eed0aee8be1215864b72cd062f254bb448e1dc7fab4fb46f56", "alt": "The orbit of Mercury drawn to scale: an ellipse with the Sun at one focus, off centre to the left. The nearest point, perihelion, is on the left, 0.307 astronomical units from the Sun; the farthest point, aphelion, is on the right, 0.467 astronomical units from the Sun."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-exr-mercury-orbit", "source": "figs/A1/a1-04-exr-mercury-orbit.py", "function": "mercury_orbit", "labels": ["fig:tel-exr-mercury-orbit"], "sha256": "af90f3fd42f99d7d4cb6e7c21b1ef32a630e5d11753cf5669888c3d4efa29391", "alt": "The orbit of Mercury drawn to scale: an ellipse with the Sun at one focus, off centre to the left. The nearest point, perihelion, is on the left, 0.307 astronomical units from the Sun; the farthest point, aphelion, is on the right, 0.467 astronomical units from the Sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

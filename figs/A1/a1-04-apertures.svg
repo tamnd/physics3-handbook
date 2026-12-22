@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.25pt" height="172.88pt" viewBox="0 0 377.25 172.88">
 <!-- figure a1-04-apertures from figs/A1/a1-04-apertures.py, function apertures; fig:tel-apertures -->
-<metadata id="m3-figure">{"name": "a1-04-apertures", "source": "figs/A1/a1-04-apertures.py", "function": "apertures", "labels": ["fig:tel-apertures"], "sha256": "8a66a8bbf7992cc72de54bb72f7390133ac9e1a46474e4db344030ecd0b67de9", "alt": "Two panels of circles drawn to scale. Panel a, with a scale bar of 5 centimetres: the pupil of the eye, 7 millimetres, a dot; one objective of 10 by 50 binoculars, 50 millimetres, gain 4.3 magnitudes; a telescope of 20 centimetres, gain 7.3. Panel b, with a scale bar of 10 metres: Hubble, 2.4 metres, gain 12.7; JWST, 6.5 metres, gain 14.8; one Keck telescope, 10 metres, gain 15.8; the ELT, 39 metres, gain 18.7. The gains are over the eye."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-apertures", "source": "figs/A1/a1-04-apertures.py", "function": "apertures", "labels": ["fig:tel-apertures"], "sha256": "8170329cf84eccdfe43397b97cebc640235d7c8593c448ae0ec5f512166d358a", "alt": "Two panels of circles drawn to scale. Panel a, with a scale bar of 5 centimetres: the pupil of the eye, 7 millimetres, a dot; one objective of 10 by 50 binoculars, 50 millimetres, gain 4.3 magnitudes; a telescope of 20 centimetres, gain 7.3. Panel b, with a scale bar of 10 metres: Hubble, 2.4 metres, gain 12.7; JWST, 6.5 metres, gain 14.8; one Keck telescope, 10 metres, gain 15.8; the ELT, 39 metres, gain 18.7. The gains are over the eye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

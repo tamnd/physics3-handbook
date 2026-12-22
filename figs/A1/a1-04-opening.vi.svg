@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="231.43pt" viewBox="0 0 373.2 231.43">
 <!-- figure a1-04-opening from figs/A1/a1-04-opening.py, function opening; fig:tel-opening -->
-<metadata id="m3-figure">{"name": "a1-04-opening", "source": "figs/A1/a1-04-opening.py", "function": "opening", "labels": ["fig:tel-opening"], "sha256": "d3f28e6c30a3510fa86fe7037e6bc27b744c5eb4782a28d9e5a1db8e99fe80c5", "alt": "(a) A model of the primary mirror of the Extremely Large Telescope, seen face on: a disc 39 metres across made of 798 small hexagons with a small hole at the centre. A stick figure of a person 1.75 metres tall stands beside the lower right of the mirror, about as tall as one hexagon is wide. A bar shows 10 metres. (b) Seven hexagons near the rim, each 1.45 metres across, beside the same person, four times larger."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-opening", "source": "figs/A1/a1-04-opening.py", "function": "opening", "labels": ["fig:tel-opening"], "sha256": "434561506997dacbaa5b482bb4d4789540409a2044951d1a130e3769463c0261", "sidecar": "91a9ed18e5db26b6cd4ef08cbd5ba9f983d8e56acf32b59a0254c7ff24b246af", "alt": "(a) A model of the primary mirror of the Extremely Large Telescope, seen face on: a disc 39 metres across made of 798 small hexagons with a small hole at the centre. A stick figure of a person 1.75 metres tall stands beside the lower right of the mirror, about as tall as one hexagon is wide. A bar shows 10 metres. (b) Seven hexagons near the rim, each 1.45 metres across, beside the same person, four times larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

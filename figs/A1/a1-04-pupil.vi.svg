@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236.94pt" height="129.63pt" viewBox="0 0 236.94 129.63">
 <!-- figure a1-04-pupil from figs/A1/a1-04-pupil.py, function pupil; fig:tel-pupil -->
-<metadata id="m3-figure">{"name": "a1-04-pupil", "source": "figs/A1/a1-04-pupil.py", "function": "pupil", "labels": ["fig:tel-pupil"], "sha256": "fe9cae9da7f2aaee4cd0f68baaf78830b9ee98bef22c55511bf467bb7580b254", "alt": "Two eyes seen from the front, drawn to scale with a scale bar of 5 millimetres. In bright light the pupil is a small black disc 1.5 millimetres across inside the coloured iris. In the dark the pupil opens to a disc 8 millimetres across that fills most of the iris. The diameter of each pupil is marked D."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-pupil", "source": "figs/A1/a1-04-pupil.py", "function": "pupil", "labels": ["fig:tel-pupil"], "sha256": "fe9cae9da7f2aaee4cd0f68baaf78830b9ee98bef22c55511bf467bb7580b254", "sidecar": "e312fdb21732a1ef4eaaa1238772a11649e52778c2b5f95fefe79879b7fa10fd", "alt": "Two eyes seen from the front, drawn to scale with a scale bar of 5 millimetres. In bright light the pupil is a small black disc 1.5 millimetres across inside the coloured iris. In the dark the pupil opens to a disc 8 millimetres across that fills most of the iris. The diameter of each pupil is marked D."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.85pt" height="106.35pt" viewBox="0 0 254.85 106.35">
 <!-- figure a1-04-predict from figs/A1/a1-04-predict.py, function predict; fig:tel-predict -->
-<metadata id="m3-figure">{"name": "a1-04-predict", "source": "figs/A1/a1-04-predict.py", "function": "predict", "labels": ["fig:tel-predict"], "sha256": "819c11a43c8bd81685609ef9e3a1b889dd34ca176cf3485a32bf22fe2687a28c", "alt": "A side view of a dark room. A small lamp stands on the left. A phone stands on the floor at 1 metre, at 2 metres and at 3 metres from the lamp, facing it. Above the phone at 1 metre the reading is 100 lux; above the phones at 2 and 3 metres the readings are question marks. The lamp and the phones are drawn larger than they are."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-predict", "source": "figs/A1/a1-04-predict.py", "function": "predict", "labels": ["fig:tel-predict"], "sha256": "cece0ff83c33c1fd375928f5ebefd057f7ee13aa9ab9b1c3d424c5e3b3c71b5c", "sidecar": "c2477f95e5e0dfa5d159fa071619eaf8800c564d3867fab0914e9033338e93e9", "alt": "A side view of a dark room. A small lamp stands on the left. A phone stands on the floor at 1 metre, at 2 metres and at 3 metres from the lamp, facing it. Above the phone at 1 metre the reading is 100 lux; above the phones at 2 and 3 metres the readings are question marks. The lamp and the phones are drawn larger than they are."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

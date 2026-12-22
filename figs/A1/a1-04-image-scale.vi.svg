@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.88pt" height="130.96pt" viewBox="0 0 304.88 130.96">
 <!-- figure a1-04-image-scale from figs/A1/a1-04-image-scale.py, function image_scale; fig:tel-image-scale -->
-<metadata id="m3-figure">{"name": "a1-04-image-scale", "source": "figs/A1/a1-04-image-scale.py", "function": "image_scale", "labels": ["fig:tel-image-scale"], "sha256": "43028ddf96387b7ac29ac84f939137b730ee6e897c46c8219329b6d60c3329e9", "alt": "A ray diagram, not to scale. A convex lens on the left and the focal plane on the right, a focal length f behind it. Parallel rays from a star on the axis meet on the axis at the focal plane. Parallel rays from a second star, at the angle theta above the axis, meet at a point below the axis, at the distance s from it. The ray through the centre of the lens goes straight on."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-image-scale", "source": "figs/A1/a1-04-image-scale.py", "function": "image_scale", "labels": ["fig:tel-image-scale"], "sha256": "43028ddf96387b7ac29ac84f939137b730ee6e897c46c8219329b6d60c3329e9", "sidecar": "6b97c5a911896b3ac1d4c5000749d9f41892907f4badd6d4ed10f00949a47593", "alt": "A ray diagram, not to scale. A convex lens on the left and the focal plane on the right, a focal length f behind it. Parallel rays from a star on the axis meet on the axis at the focal plane. Parallel rays from a second star, at the angle theta above the axis, meet at a point below the axis, at the distance s from it. The ray through the centre of the lens goes straight on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

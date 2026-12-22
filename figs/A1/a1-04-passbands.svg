@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="170.4pt" viewBox="0 0 376.25 170.4">
 <!-- figure a1-04-passbands from figs/A1/a1-04-passbands.py, function passbands; fig:tel-passbands -->
-<metadata id="m3-figure">{"name": "a1-04-passbands", "source": "figs/A1/a1-04-passbands.py", "function": "passbands", "labels": ["fig:tel-passbands"], "sha256": "5abc47e02bb0e9f95ac739c1d221dc5eefad43dc5d01cbf45d0e82601e3d97d7", "alt": "A graph of the transmission, from 0 to 1, against the wavelength from 300 to 1100 nanometres. Five narrow humps, each with a peak of 1, follow from left to right: U near 360 nanometres, B near 440, V near 550, R near 650 and I near 800; neighbouring humps overlap a little. A dashed curve, G, is much wider, from about 400 to 860 nanometres at half its peak of 0.72."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-passbands", "source": "figs/A1/a1-04-passbands.py", "function": "passbands", "labels": ["fig:tel-passbands"], "sha256": "ed27092c1feabeb3aefc09fbcf89d42b1ee7ae75d559717cdf61eff405256d5d", "alt": "A graph of the transmission, from 0 to 1, against the wavelength from 300 to 1100 nanometres. Five narrow humps, each with a peak of 1, follow from left to right: U near 360 nanometres, B near 440, V near 550, R near 650 and I near 800; neighbouring humps overlap a little. A dashed curve, G, is much wider, from about 400 to 860 nanometres at half its peak of 0.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
