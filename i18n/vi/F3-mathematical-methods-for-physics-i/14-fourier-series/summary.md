@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/14-fourier-series/summary.md
-source_hash: "dd25c852"
+source_hash: "139c4bea"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,7 @@ reviewed_by: ""
 - Theo đẳng thức Parseval, giá trị trung bình của $s^2$ bằng $(a_0/2)^2$ cộng tổng các công suất hoạ âm $A_n^2/2$, và các pha không có mặt. Hoạ âm cơ bản của một sóng vuông mang $8/\pi^2 = 81{,}1$ phần trăm công suất, và tổng cho $1 + 1/9 + 1/25 + \dots = \pi^2/8$. Hai tín hiệu có cùng các biên độ và khác các pha có cùng công suất, nhưng khác các đỉnh, và chúng nghe gần như giống nhau.
 - Một mức tính bằng đêxiben là $L_n = 20\log_{10}(A_n/A_1)$. Hoạ âm 3 của một sóng vuông ở $-9{,}5$ dB, và của một sóng tam giác ở $-19{,}1$ dB.
 - Khí cacbon điôxit hằng tháng ở Mauna Loa từ 2015 tới 2024 tăng \qty{2.46}{µmol/mol} mỗi năm. Sau khi bỏ đường thẳng, hoạ âm 1 của chu kì hằng năm có biên độ \qty{2.93}{µmol/mol} và 85 phần trăm công suất, và hoạ âm 2 có \qty{0.96}{µmol/mol}. Chu kì có đỉnh vào tháng Năm và thấp nhất vào cuối tháng Chín. Các phần dư, \qty{0.53}{µmol/mol} hiệu dụng, lớn hơn hai lần độ không đảm bảo và cho thấy mức tăng thay đổi từ năm này sang năm khác như thế nào.
+- Trong bài thực hành một điện thoại phát một sóng vuông \qty{200}{Hz}, và một điện thoại thứ hai hiện phổ của nó. Các vạch thô cho $P_3/P_1 = 3{,}2$, vì loa cho \qty{200}{Hz} đi qua thấp hơn \qty{1000}{Hz} 21 dB. Các sóng sin cùng cài đặt đo chuỗi đo, và khi chia bỏ chuỗi, các số đọc mô phỏng cho 0,327(7), 0,202(3) và 0,141(3), phù hợp với $1/n$. Một phổ là nguồn nhân với đáp ứng của chuỗi đo.
 
 ## Kí hiệu
 

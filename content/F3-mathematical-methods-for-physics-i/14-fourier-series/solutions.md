@@ -277,7 +277,7 @@ Add a third column $x_i^2$ to the matrix of the fit of @eq:mtx-normal, and solve
 
 (b) $P_1 = (2/\pi) \times 9.16 = 5.83$ and $P_3 = 2/(3\pi) \times 89.7 = 19.0$. The square wave gives $(4/\pi) \times 9.16 = 11.7$ and $4/(3\pi) \times 89.7 = 38.1$, twice as much, because $4A/(n\pi)$ is twice $2A/(n\pi)$.
 
-(c) For both waves $\lvert b_3\rvert/\lvert b_1\rvert = 1/3$, so $P_3/P_1 = H_3/(3H_1) = 3.26$. The odd lines alone cannot tell the two waves apart. The even lines can, and so can the height of the fundamental, if the volume stays the same.
+(c) For both waves $\lvert b_3\rvert/\lvert b_1\rvert = 1/3$, so $P_3/P_1 = H_3/(3H_1) = 3.26$. With the odd lines only, you cannot tell the two waves apart. The even lines can, and so can the height of the fundamental, if the volume stays the same.
 :::
 
 ::: answer exr:fsr-lab-bins
@@ -285,9 +285,9 @@ Add a third column $x_i^2$ to the matrix of the fit of @eq:mtx-normal, and solve
 :::
 
 ::: solution exr:fsr-lab-bins
-(a) $4096/48000 = \qty{85.3}{ms}$, and $\qty{85.3}{ms} \times \qty{200}{Hz} = 17.07$ periods.
+(a) $4096/48000 = \qty{85.33}{ms}$, and $\qty{85.33}{ms} \times \qty{200}{Hz} = 17.07$ periods.
 
-(b) $200/11.72 = 17.07$, $600/11.72 = 51.2$, $1000/11.72 = 85.33$ and $1400/11.72 = 119.47$.
+(b) The step is $48000/4096 = \qty{11.71875}{Hz}$. So \qty{200}{Hz} falls at $200 \times 4096/48000 = 17.07$ steps, and 600, 1000 and \qty{1400}{Hz} fall at 51.2, 85.33 and 119.47 steps.
 
 (c) At \qty{200}{Hz}, $\delta = 0.07$ and the factor is $0.997$. At \qty{1400}{Hz}, $\delta = 0.47$ and the factor is $0.867$. So $P_7/P_1$ reads $0.867/0.997 = 0.870$ of its value, 13 percent low.
 

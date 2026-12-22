@@ -29,5 +29,5 @@ The two signals of @fig:fsr-predict have the same harmonics with the same amplit
 :::
 
 ::: misconception mis:fsr-true-spectrum (A measured spectrum shows the true amplitudes of the source)
-A spectrum shows the source times the response of everything between the source and the screen. In @lab:fsr-square-wave the speaker of a phone passes \qty{200}{Hz} almost twelve times weaker than \qty{1000}{Hz}, so the line of the harmonic 3 stands 3.2 times higher than the fundamental instead of 3 times lower. Only the readings with sines of known size at the same frequencies give the true ratios, 0.327(7), 0.202(3) and 0.141(3), in agreement with $1/n$.
+A spectrum shows the source times the response of everything between the source and the screen. In @lab:fsr-square-wave the speaker of a phone passes \qty{200}{Hz} almost twelve times weaker than \qty{1000}{Hz}. So the line of the harmonic 3 stands 3.2 times higher than the fundamental, not 3 times lower. Only the readings with sines of known size at the same frequencies give the true ratios, 0.327(7), 0.202(3) and 0.141(3), in agreement with $1/n$.
 :::
