@@ -1,7 +1,7 @@
 ---
 title: Dạng vi phân
 source: content/E1-electricity-and-magnetism/03-gauss-law/05-gau-divergence.md
-source_hash: "8778f1b0"
+source_hash: "7c005a11"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Trường cũng thay đổi một chút trên mỗi mặt. Điều này thêm c�
 :::
 
 ::: lean der:gau-div-cartesian
-Lean kiểm tra phép suy ra này cho một hình lập phương cạnh $h$ có một đỉnh tại điểm đó, khi $E_x$, $E_y$ và $E_z$ có đạo hàm theo trục của chính chúng tại đó. Nó lấy thông lượng qua mỗi cặp mặt bằng độ biến thiên của thành phần đó nhân với diện tích $h^2$, và chỉ ra rằng tổng ba thông lượng chia cho $h^3$ tiến tới @eq:gau-div-cartesian khi $h$ tiến tới $0$. Sự biến thiên của điện trường trên mỗi mặt không có trong Lean. Lean cũng kiểm tra @der:gau-differential. Với một họ các mặt kín nhỏ, cho thông lượng và điện tích bên trong, chia cho thể tích, tiến tới $\nabla\cdot\mathbf{E}$ và $\rho$. Nếu định luật Gauss đúng với mỗi mặt, Lean chỉ ra @eq:gau-differential. Bước ngược lại bằng định lí divergence không có trong Lean. Nó kiểm tra @der:gau-div-spherical với $r \ne 0$ khi $r^2E_r$ có đạo hàm: thông lượng ra khỏi lớp vỏ chia cho $4\pi r^2\,\mathrm{d}r$ tiến tới @eq:gau-div-spherical. Với $E_r = c/r^2$, Lean chỉ ra rằng $r^2E_r$ có đạo hàm bằng $0$. Trong toạ độ Descartes, với $r = \sqrt{x^2 + y^2 + z^2} > 0$, nó chỉ ra rằng $x/r^3$, $y/r^3$ và $z/r^3$ có đạo hàm theo trục của chính chúng là $(r^2 - 3x^2)/r^5$, $(r^2 - 3y^2)/r^5$ và $(r^2 - 3z^2)/r^5$, và tổng của chúng bằng $0$.
+Lean kiểm tra phép suy ra này cho một hình lập phương cạnh $h$ có một đỉnh tại điểm đó, khi $E_x$, $E_y$ và $E_z$ có đạo hàm theo trục của chính chúng tại đó. Nó lấy thông lượng qua mỗi cặp mặt bằng độ biến thiên của thành phần đó nhân với diện tích $h^2$. Sau đó nó chỉ ra rằng tổng ba thông lượng chia cho $h^3$ tiến tới @eq:gau-div-cartesian khi $h$ tiến tới $0$. Sự biến thiên của điện trường trên mỗi mặt không có trong Lean. Lean cũng kiểm tra @der:gau-differential. Với một họ các mặt kín nhỏ, cho thông lượng và điện tích bên trong, chia cho thể tích, tiến tới $\nabla\cdot\mathbf{E}$ và $\rho$. Nếu định luật Gauss đúng với mỗi mặt, Lean chỉ ra @eq:gau-differential. Bước ngược lại bằng định lí divergence không có trong Lean. Nó kiểm tra @der:gau-div-spherical với $r \ne 0$ khi $r^2E_r$ có đạo hàm: thông lượng ra khỏi lớp vỏ chia cho $4\pi r^2\,\mathrm{d}r$ tiến tới @eq:gau-div-spherical. Với $E_r = c/r^2$, Lean chỉ ra rằng $r^2E_r$ có đạo hàm bằng $0$. Trong toạ độ Descartes, với $r = \sqrt{x^2 + y^2 + z^2} > 0$, nó chỉ ra rằng $x/r^3$, $y/r^3$ và $z/r^3$ có đạo hàm theo trục của chính chúng là $(r^2 - 3x^2)/r^5$, $(r^2 - 3y^2)/r^5$ và $(r^2 - 3z^2)/r^5$, và tổng của chúng bằng $0$.
 :::
 
 ::: figure fig:gau-div-box {fig=e1-03-div-box width=0.85}
