@@ -1719,10 +1719,31 @@ symbols:
     macro: 'F_\text{net}'
     meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
     volume: S14
+    local:
+      # S14 Motion and Newton's Laws, chapter 8
+      - scope: S14/08-newtons-third-law
+        meaning: for a system, the sum of the external forces on it along one line
   # S14 Motion and Newton's Laws, chapter 7
   - latex: '\propto'
     macro: '\propto'
     meaning: is proportional to
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 8
+  - latex: '\mathbf{F}_\text{AB}'
+    macro: '\mathbf{F}_\text{AB}'
+    meaning: the force of body A on body B, a vector
+    volume: S14
+  - latex: 'F_\text{AB}'
+    macro: 'F_\text{AB}'
+    meaning: 'the size of $\mathbf{F}_\text{AB}$, or its value on a line with a sign'
+    volume: S14
+  - latex: 'm_\text{A}'
+    macro: 'm_\text{A}'
+    meaning: the mass of body A
+    volume: S14
+  - latex: 'm_\text{B}'
+    macro: 'm_\text{B}'
+    meaning: the mass of body B
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'

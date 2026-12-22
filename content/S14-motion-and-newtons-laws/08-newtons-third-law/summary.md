@@ -17,4 +17,5 @@ title: Summary
 | $\mathbf{F}_\text{AB}$ | the force of body A on body B, a vector | @sec:trd-interactions |
 | $F_\text{AB}$ | the size of $\mathbf{F}_\text{AB}$, or its value on a line with a sign | @sec:trd-third-law |
 | $F_\text{net}$ | for a system, the sum of the external forces on it along one line | @sec:trd-systems |
-| $m_\text{A}$, $m_\text{B}$ | the masses of bodies A and B | @sec:trd-systems |
+| $m_\text{A}$ | the mass of body A | @sec:trd-systems |
+| $m_\text{B}$ | the mass of body B | @sec:trd-systems |

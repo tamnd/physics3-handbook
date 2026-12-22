@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S14-motion-and-newtons-laws/08-newtons-third-law/summary.md
-source_hash: "ff1cb767"
+source_hash: "89f3d272"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,4 +21,5 @@ reviewed_by: ""
 | $\mathbf{F}_\text{AB}$ | lực của vật A lên vật B, là một vectơ | @sec:trd-interactions |
 | $F_\text{AB}$ | độ lớn của $\mathbf{F}_\text{AB}$, hoặc giá trị có dấu của nó trên một đường thẳng | @sec:trd-third-law |
 | $F_\text{net}$ | với một hệ, tổng các ngoại lực tác dụng lên hệ dọc theo một đường thẳng | @sec:trd-systems |
-| $m_\text{A}$, $m_\text{B}$ | khối lượng của vật A và vật B | @sec:trd-systems |
+| $m_\text{A}$ | khối lượng của vật A | @sec:trd-systems |
+| $m_\text{B}$ | khối lượng của vật B | @sec:trd-systems |

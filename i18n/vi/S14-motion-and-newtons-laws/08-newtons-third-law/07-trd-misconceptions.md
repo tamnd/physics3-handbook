@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai về cặp lực
 source: content/S14-motion-and-newtons-laws/08-newtons-third-law/07-trd-misconceptions.md
-source_hash: "2788e891"
+source_hash: "8fb3fb60"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Mô hình vụ va chạm giữa xe A, \qty{1.0}{kg} chạy với \qty{0.50}{m/s}
 :::
 
 ::: misconception mis:trd-friction-opposes (Lực ma sát luôn hướng ngược với chuyển động)
-"Lực ma sát luôn hướng về phía sau, ngược với chuyển động của vật." Với người đi bộ, điều này sai. Bàn đo lực đo phần hướng về phía trước của lực đẩy của mặt đất lên bàn chân. Phần này hướng về phía sau không lâu sau lúc chạm đất, và hướng về phía trước trong nửa sau của bước chân, @fig:trd-walk-grf. Lúc đạp đất, bàn chân đẩy mặt đất về phía sau, và nếu không có ma sát thì nó sẽ trượt về phía sau, như trên băng nhẵn. Ma sát chống lại sự trượt này, nên lực ma sát lên bàn chân hướng về phía trước, @fig:trd-walk-foot. Quy tắc đúng là: ma sát chống lại sự trượt của hai bề mặt trên nhau, chứ không chống lại chuyển động của vật. Cái hộp trên sàn xe buýt đang nhanh dần cũng cho thấy điều này. Lực ma sát của sàn xe lên cái hộp hướng về phía trước, và chính lực này làm cái hộp nhanh dần cùng xe buýt. Chương 10 sẽ trình bày đầy đủ về ma sát.
+"Lực ma sát luôn hướng về phía sau, ngược với chuyển động của vật." Với người đi bộ, điều này sai. Bàn đo lực đo phần hướng về phía trước của lực đẩy của mặt đất lên bàn chân. Phần này hướng về phía sau không lâu sau lúc chạm đất, và hướng về phía trước trong nửa sau của bước chân, @fig:trd-walk-grf. Lúc đạp đất, bàn chân đẩy mặt đất về phía sau, và nếu không có ma sát thì nó sẽ trượt về phía sau, như trên băng nhẵn. Ma sát chống lại sự trượt này, nên lực ma sát lên bàn chân hướng về phía trước (@fig:trd-walk-foot và @sec:trd-walking). Quy tắc đúng là: ma sát chống lại sự trượt của hai bề mặt trên nhau, chứ không chống lại chuyển động của vật. Cái hộp trên sàn xe buýt đang nhanh dần cũng cho thấy điều này. Lực ma sát của sàn xe lên cái hộp hướng về phía trước, và chính lực này làm cái hộp nhanh dần cùng xe buýt. Chương 10 sẽ trình bày đầy đủ về ma sát.
 :::
 
 ::: misconception mis:trd-weight-normal-pair (Trọng lượng và lực đẩy của mặt bàn là một cặp)
