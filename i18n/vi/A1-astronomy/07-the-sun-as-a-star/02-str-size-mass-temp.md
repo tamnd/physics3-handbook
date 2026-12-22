@@ -1,7 +1,7 @@
 ---
 title: Kích thước, khối lượng và nhiệt độ
 source: content/A1-astronomy/07-the-sun-as-a-star/02-str-size-mass-temp.md
-source_hash: 1808d964
+source_hash: b3815d64
 translator: agent:m1ch08
 reviewed_by: ""
 ---

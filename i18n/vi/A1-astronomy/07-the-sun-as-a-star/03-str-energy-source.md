@@ -1,7 +1,7 @@
 ---
 title: Điều gì có thể nuôi Mặt Trời?
 source: content/A1-astronomy/07-the-sun-as-a-star/03-str-energy-source.md
-source_hash: 1382aaa6
+source_hash: 9a937557
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -81,7 +81,7 @@ Các nhà địa chất và sinh học cần nhiều thời gian hơn thế. Nă
 Nhưng vật lí của ông có hai chỗ hổng. Năm 1895, kĩ sư John Perry chỉ ra rằng bên trong Trái Đất có thể dẫn nhiệt tốt hơn lớp vỏ, chẳng hạn nhờ dòng chảy chậm. Khi đó sự nguội đi kéo dài hơn nhiều, tới hàng tỉ năm [@england2007]. Năm 1896, Henri Becquerel phát hiện ra phóng xạ, và năm 1903, Pierre Curie cùng Albert Laborde thấy rằng rađi tỏa nhiệt không ngừng [@kragh2016]. Đá phóng xạ làm nóng Trái Đất từ bên trong, đồng thời cũng cho biết tuổi của nó. Năm 1913, từ sự phân rã của urani, Arthur Holmes đưa ra tuổi 1,6 tỉ năm [@dalrymple2001]. Các con số tuổi cứ thế tăng dần cho tới kết quả của Patterson, @fig:str-age-history.
 
 ::: figure fig:str-age-history {fig=a1-07-age-history width=1}
-Các ước tính tuổi Trái Đất và thời gian Mặt Trời đã sáng, theo năm đưa ra ước tính, trên thang lôgarit của thời gian. Thời gian của Darwin cho vùng Weald (1859) [@darwin1859]; các tuổi của Kelvin cho Mặt Trời và cho Trái Đất nguội dần (1862), cùng khoảng giá trị về sau của ông (1897) [@thomson1862sun; @england2007]; Holmes (1913) [@dalrymple2001]; Patterson (1956) [@patterson1956]; những hạt cổ nhất của Hệ Mặt Trời (2012) [@connelly2012]. Các thanh cho thấy khoảng giá trị mà tác giả đưa ra.
+Các ước tính tuổi Trái Đất và thời gian Mặt Trời đã sáng, theo năm đưa ra ước tính, trên thang lôgarit của thời gian. Thời gian của Darwin cho vùng Weald (1859) [@darwin1859]. Các tuổi của Kelvin cho Mặt Trời và cho Trái Đất nguội dần (1862), cùng khoảng giá trị về sau của ông (1897) [@thomson1862sun; @england2007]. Holmes (1913) [@dalrymple2001]; Patterson (1956) [@patterson1956]; những hạt cổ nhất của Hệ Mặt Trời (2012) [@connelly2012]. Các thanh cho thấy khoảng giá trị mà tác giả đưa ra.
 :::
 
 Phóng xạ cứu được tuổi Trái Đất, nhưng không cứu được Mặt Trời. Năm 1905, Rutherford đề xuất rằng chỉ vài phần triệu rađi trong Mặt Trời là đủ giữ cho nó sáng [@kragh2016]. Nhưng rađi phân rã với chu kì bán rã 1600 năm, và phổ Mặt Trời không cho thấy dấu vết nào của nó. Mặt Trời cần một nguồn giàu năng lượng gấp một triệu lần than trên mỗi kilôgam, lại phải làm từ những nguyên tố phổ biến trong các ngôi sao.

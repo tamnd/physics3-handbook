@@ -7,7 +7,7 @@ Give each answer with the number of significant figures of the data. Take $\qty{
 ## The solar constant
 
 ::: exercise exr:str-langley (Back to zero air mass) {level=2 kind=data}
-On a clear morning on a high mountain, a radiometer turned to the Sun reads the fluxes of @fig:str-exr-langley at four air masses $X$: $\qty{1067}{W/m^2}$ at $X = 1.20$, $\qty{1008}{W/m^2}$ at 1.50, $\qty{916}{W/m^2}$ at 2.00 and $\qty{758}{W/m^2}$ at 3.00. The air dims the beam by the same factor for each air mass, so $F = F_0 e^{-\tau X}$. (a) Plot $\ln F$ against $X$, or use the figure, and find $\tau$ and $F_0$. (b) What fraction of the light above the air reaches the ground when the Sun is overhead? (c) $F_0$ comes out below $\qty{1361}{W/m^2}$. Give two reasons from @sec:str-solar-constant.
+On a clear morning on a high mountain, a radiometer turned to the Sun reads the fluxes of @fig:str-exr-langley at four air masses $X$. It gives $\qty{1067}{W/m^2}$ at $X = 1.20$, $\qty{1008}{W/m^2}$ at 1.50, $\qty{916}{W/m^2}$ at 2.00 and $\qty{758}{W/m^2}$ at 3.00. The air dims the beam by the same factor for each air mass, so $F = F_0 e^{-\tau X}$. (a) Plot $\ln F$ against $X$, or use the figure, and find $\tau$ and $F_0$. (b) What fraction of the light above the air reaches the ground when the Sun is overhead? (c) $F_0$ comes out below $\qty{1361}{W/m^2}$. Give two reasons from @sec:str-solar-constant.
 :::
 
 ::: figure fig:str-exr-langley {fig=a1-07-exr-langley width=0.8}

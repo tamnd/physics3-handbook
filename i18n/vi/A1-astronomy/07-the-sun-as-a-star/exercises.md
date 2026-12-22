@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/07-the-sun-as-a-star/exercises.md
-source_hash: 901edd0b
+source_hash: 35d6ccf8
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Ghi mỗi đáp số với số chữ số có nghĩa bằng số chữ số có
 ## Hằng số mặt trời
 
 ::: exercise exr:str-langley (Ngoại suy về khối khí quyển bằng không) {level=2 kind=data}
-Một buổi sáng trời quang trên núi cao, bức xạ kế hướng về Mặt Trời đo được các thông lượng trong @fig:str-exr-langley ở bốn khối khí quyển $X$: $\qty{1067}{W/m^2}$ ở $X = 1.20$, $\qty{1008}{W/m^2}$ ở 1,50, $\qty{916}{W/m^2}$ ở 2,00 và $\qty{758}{W/m^2}$ ở 3,00. Mỗi khối khí quyển làm chùm sáng yếu đi theo cùng một thừa số, nên $F = F_0 e^{-\tau X}$. (a) Vẽ $\ln F$ theo $X$, hoặc dùng hình, rồi tìm $\tau$ và $F_0$. (b) Khi Mặt Trời ở thiên đỉnh, bao nhiêu phần ánh sáng phía trên không khí xuống được tới mặt đất? (c) $F_0$ tính ra nhỏ hơn $\qty{1361}{W/m^2}$. Dựa vào @sec:str-solar-constant, nêu hai lí do.
+Một buổi sáng trời quang trên núi cao, bức xạ kế hướng về Mặt Trời đo được các thông lượng trong @fig:str-exr-langley ở bốn khối khí quyển $X$. Máy cho $\qty{1067}{W/m^2}$ ở $X = 1.20$, $\qty{1008}{W/m^2}$ ở 1,50, $\qty{916}{W/m^2}$ ở 2,00 và $\qty{758}{W/m^2}$ ở 3,00. Mỗi khối khí quyển làm chùm sáng yếu đi theo cùng một thừa số, nên $F = F_0 e^{-\tau X}$. (a) Vẽ $\ln F$ theo $X$, hoặc dùng hình, rồi tìm $\tau$ và $F_0$. (b) Khi Mặt Trời ở thiên đỉnh, bao nhiêu phần ánh sáng phía trên không khí xuống được tới mặt đất? (c) $F_0$ tính ra nhỏ hơn $\qty{1361}{W/m^2}$. Dựa vào @sec:str-solar-constant, nêu hai lí do.
 :::
 
 ::: figure fig:str-exr-langley {fig=a1-07-exr-langley width=0.8}

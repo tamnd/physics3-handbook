@@ -2,7 +2,7 @@
 title: Size, mass and temperature
 ---
 
-How large is the Sun, how much matter does it hold, and how hot is its surface? The luminosity of @sec:str-solar-constant needed only one flux and one distance. The radius, the mass and the temperature need little more, and each comes from a tool of an earlier chapter: an angle on the sky, the orbit of the Earth, and the law of a black body. With the astronomical unit in metres, all three turn into SI units.
+How large is the Sun, how much matter does it hold, and how hot is its surface? The luminosity of @sec:str-solar-constant needed only one flux and one distance. The radius, the mass and the temperature need little more. Each comes from a tool of an earlier chapter: an angle on the sky, the orbit of the Earth, and the law of a black body. With the astronomical unit in metres, all three turn into SI units.
 
 ## The radius
 
