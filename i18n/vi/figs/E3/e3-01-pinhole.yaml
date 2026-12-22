@@ -1,0 +1,4 @@
+# The labels of figs/E3/e3-01-pinhole.py in Vietnamese.
+'hole': 'lỗ'
+'screen': 'màn'
+'An upright arrow on the left is the object, of height h, at the distance d from a wall with a small hole. A screen is at the distance d prime behind the hole. Two straight rays, from the top and the foot of the arrow, cross at the hole and land on the screen, where they make a smaller arrow that points down, of height h prime.': 'Một mũi tên thẳng đứng ở bên trái là vật, cao h, cách một bức tường có một lỗ nhỏ một khoảng d. Một màn đặt phía sau lỗ một khoảng d phẩy. Hai tia thẳng, từ đỉnh và từ chân của mũi tên, cắt nhau tại lỗ và tới màn, ở đó chúng tạo một mũi tên nhỏ hơn chỉ xuống dưới, cao h phẩy.'

@@ -3365,6 +3365,155 @@
   unit: V/T
   home: E1/07-magnetic-field
 
+# E3 Optics, chapter 1, What light is
+
+- symbol: '\alpha_\odot'
+  name: 'angle of the Sun''s disc'
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: 'h'
+  name: height of an object
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'h'''
+  name: height of an image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'
+  name: distance of an object from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'''
+  name: distance of a screen from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'a'
+  name: width of a hole or a slit
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'b'
+  name: blur of a pinhole image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'N'
+  name: number of teeth of a wheel
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'f'
+  name: rate of a toothed wheel
+  dim: T^-1
+  unit: s^{-1}
+  home: E3/01-what-light-is
+- symbol: 'L'
+  name: distance to the far mirror
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\omega'
+  name: angular speed of a turning mirror
+  dim: T^-1
+  unit: rad/s
+  home: E3/01-what-light-is
+- symbol: '\theta'
+  name: angle
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: '\nu'
+  name: frequency of light
+  dim: T^-1
+  unit: Hz
+  home: E3/01-what-light-is
+# E3 chapter 1, part 2
+- symbol: 'I'
+  name: irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/01-what-light-is
+- symbol: 'E_0'
+  name: amplitude of the electric field of a light wave
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/01-what-light-is
+- symbol: 'n'
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'v'
+  name: speed of light in a material
+  dim: L T^-1
+  unit: m/s
+  home: E3/01-what-light-is
+- symbol: 'L_\mathrm{opt}'
+  name: optical path length
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\kappa'
+  name: dielectric constant
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'K'
+  name: luminous efficacy
+  dim: J M^-1 L^-2 T^3
+  unit: lm/W
+  home: E3/01-what-light-is
+- symbol: 'K_\mathrm{cd}'
+  name: luminous efficacy of green light of 540 THz
+  dim: J M^-1 L^-2 T^3
+  unit: lm/W
+  home: E3/01-what-light-is
+- symbol: 'V'
+  name: luminous efficiency function
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: '\Phi_\mathrm{v}'
+  name: luminous flux
+  dim: J
+  unit: lm
+  home: E3/01-what-light-is
+- symbol: 'E_\mathrm{v}'
+  name: illuminance
+  dim: L^-2 J
+  unit: lx
+  home: E3/01-what-light-is
+- symbol: 'E_\mathrm{b}'
+  name: background illuminance
+  dim: L^-2 J
+  unit: lx
+  home: E3/01-what-light-is
+- symbol: 'I_\mathrm{v}'
+  name: luminous intensity
+  dim: J
+  unit: cd
+  home: E3/01-what-light-is
+- symbol: 'r_0'
+  name: distance of the effective source point behind the glass of a lamp
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'y'
+  name: inverse square root of an illuminance
+  dim: L J^-1/2
+  unit: lx^-1/2
+  home: E3/01-what-light-is
+
 # A1 Astronomy
 
 - symbol: h
@@ -3840,6 +3989,180 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: A1/04-light-and-telescopes
+# A1 chapter 5, sections 03 and 04 (part B)
+- symbol: E_n
+  name: energy of the level n of hydrogen
+  dim: M L^2 T^-2
+  unit: J
+  home: A1/05-spectra
+- symbol: n
+  name: number of a level of hydrogen
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: B
+  name: Balmer's constant
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: X
+  name: mass fraction of hydrogen
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: Y
+  name: mass fraction of helium
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: Z
+  name: mass fraction of the elements heavier than helium
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+# A1 chapter 5, sections 01 and 02 (part A)
+- symbol: m
+  name: order of a grating spectrum
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: N
+  name: number of lit lines of a grating
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: R
+  name: resolving power of a grating
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: '\phi'
+  name: difference of phase between the waves from neighbouring lines of a grating
+  dim: 1
+  unit: rad
+  home: A1/05-spectra
+- symbol: '\theta'
+  name: angle of a diffracted beam from the straight beam
+  dim: 1
+  unit: rad
+  home: A1/05-spectra
+- symbol: d
+  name: spacing of the lines of a grating
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: f
+  name: focal length of the camera of a spectrograph
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: h
+  name: Planck constant
+  dim: M L^2 T^-1
+  unit: J s
+  home: A1/05-spectra
+- symbol: x
+  name: number hc/(lambda k_B T)
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: g
+  name: 'function x^5/(e^x - 1) of the derivation of Wien''s law'
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: M
+  name: power that each square metre of a black body sends out
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/05-spectra
+- symbol: '\sigma'
+  name: Stefan-Boltzmann constant
+  dim: M T^-3 Θ^-4
+  unit: W/(m^2 K^4)
+  home: A1/05-spectra
+- symbol: b
+  name: Wien displacement constant
+  dim: L Θ
+  unit: m K
+  home: A1/05-spectra
+- symbol: T
+  name: absolute temperature
+  dim: Θ
+  unit: K
+  home: A1/05-spectra
+- symbol: F
+  name: flux, the power on a unit area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/05-spectra
+- symbol: L
+  name: luminosity
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/05-spectra
+- symbol: 'B_\lambda'
+  name: spectral radiance, the power per unit area, unit wavelength and unit solid angle
+  dim: M L^-1 T^-3
+  unit: W/(m^3 sr)
+  home: A1/05-spectra
+- symbol: '\lambda_\mathrm{max}'
+  name: wavelength of the peak of a black-body spectrum
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: '\Delta\lambda'
+  name: smallest difference of wavelength that a grating separates
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: '\alpha'
+  name: angle that the Sun spans
+  dim: 1
+  unit: rad
+  home: A1/05-spectra
+# A1 chapter 5, index and sections 05 and 07 (part C)
+- symbol: \lambda_0
+  name: wavelength of a line at rest
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: z
+  name: redshift
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: v_\mathrm{r}
+  name: radial velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/05-spectra
+- symbol: T_0
+  name: period of the light that a star sends out
+  dim: T
+  unit: s
+  home: A1/05-spectra
+- symbol: P
+  name: period of a turn or of an orbit
+  dim: T
+  unit: s
+  home: A1/05-spectra
+- symbol: R_\odot
+  name: radius of the Sun
+  dim: L
+  unit: m
+  home: A1/05-spectra
+# A1 chapter 5, section 06 (part D)
+- symbol: k
+  name: wavelength for each pixel of a calibration
+  dim: L
+  unit: m
+  home: A1/05-spectra
 # A1 chapter 6, sections 05 and 07 (part C)
 - symbol: m_X
   name: apparent magnitude in the band X
@@ -4173,6 +4496,7 @@
   dim: L
   unit: m
   home: B1/02-running-and-jumping
+  chapters: [B1/04-the-body-as-an-engine]
 - symbol: W
   name: weight of the runner
   dim: L M T^-2
@@ -4767,3 +5091,113 @@
   dim: T
   unit: s
   home: A1/07-the-sun-as-a-star
+- symbol: f_i
+  name: energy factor of nutrient i, the food energy of each gram
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: a
+  name: age of a person
+  dim: T
+  unit: s
+  home: B1/04-the-body-as-an-engine
+- symbol: s
+  name: constant for the sex in the formula of the basal rate
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: n
+  name: MET value of an activity
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \eta
+  name: muscle efficiency
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{Fr}
+  name: Froude number of a walk
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: T
+  name: temperature, a mean of the skin and the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{s}
+  name: temperature of the skin
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{a}
+  name: temperature of the air
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{w}
+  name: temperature of the walls
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: T_\mathrm{wc}
+  name: wind chill
+  dim: Θ
+  unit: K
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{c}
+  name: convective heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: h_\mathrm{r}
+  name: radiative heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: B1/04-the-body-as-an-engine
+- symbol: \varepsilon
+  name: emissivity of the skin
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: L_\mathrm{v}
+  name: latent heat of evaporation of water
+  dim: L^2 T^-2
+  unit: J/kg
+  home: B1/04-the-body-as-an-engine
+- symbol: R_\mathrm{cl}
+  name: thermal resistance of the clothes
+  dim: M^-1 T^3 Θ
+  unit: m^2 K/W
+  home: B1/04-the-body-as-an-engine
+- symbol: \theta
+  name: air temperature in degrees Celsius, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: u
+  name: wind speed at 10 m in kilometres per hour, as a pure number
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: p
+  name: pressure of the blood
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: B1/04-the-body-as-an-engine
+- symbol: Q
+  name: volume flow rate, the cardiac output
+  dim: L^3 T^-1
+  unit: m^3/s
+  home: B1/04-the-body-as-an-engine
+- symbol: \mathrm{RQ}
+  name: respiratory quotient
+  dim: 1
+  unit: 1
+  home: B1/04-the-body-as-an-engine
+- symbol: e_{\mathrm{O_2}}
+  name: energy set free by each litre of oxygen
+  dim: M L^-1 T^-2
+  unit: J/m^3
+  home: B1/04-the-body-as-an-engine

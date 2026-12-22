@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 **A ball that comes back.** A superball is a small ball of hard synthetic rubber that loses little energy at a bounce. In 1969 Richard Garwin gave the model of @sec:bnc-spin-and-angle, in which the ball loses no energy and the slip of its bottom reverses at each bounce [@garwin1969]. His model explains why a superball thrown under a table comes back to the hand.
 
-**Balls in a stack.** In 1968 Walter Mellen described superballs dropped one on top of another, held in line, as "rebound projectiles" [@mellen1968]. Three years later William Harter measured the speed gain of a light body on a superball over a range of mass ratios and compared it with a simple theory and a fuller model [@harter1971]. The toy that sells as the "Astro-Blaster" is a stack of this kind on a stick.
+**Balls in a stack.** In 1968 Walter Mellen published a note of one page with the title "Superball rebound projectiles" [@mellen1968]. Three years later William Harter measured the speed gain of a light body on a superball over a range of mass ratios and compared it with a simple theory and a fuller model [@harter1971]. The toy that sells as the "Astro-Blaster" is a stack of this kind on a stick.
 :::
 
 ## Sources and further reading

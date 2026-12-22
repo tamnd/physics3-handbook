@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-04-sweat-rate.py in Vietnamese.
+'skin': 'da'
+'rest': 'nghỉ'
+'cyclist': 'đạp xe'
+? 'A graph of the needed evaporation rate in kilograms per hour, from 0 to 1.6, against the air temperature in degrees Celsius, from 15 to 42. Two lines are zero at low temperatures and then rise in a straight line. The line for rest leaves zero at 29.4 °C and reaches 0.23 at 40 °C. The line for the cyclist leaves zero at 24.2 °C, passes 0.94 at 35 °C and reaches 1.38 at 40 °C. A dashed vertical line marks the skin temperature of 35 °C.'
+: 'Một đồ thị của tốc độ bay hơi cần thiết tính bằng kilôgam mỗi giờ, từ 0 tới 1,6, theo nhiệt độ không khí tính bằng độ C, từ 15 tới 42. Hai đường bằng không ở nhiệt độ thấp rồi tăng theo một đường thẳng. Đường khi nghỉ rời khỏi số không ở 29,4 °C và đạt 0,23 ở 40 °C. Đường của người đạp xe rời khỏi số không ở 24,2 °C, đi qua 0,94 ở 35 °C và đạt 1,38 ở 40 °C. Một đường thẳng đứng nét đứt đánh dấu nhiệt độ da 35 °C.'

@@ -16,7 +16,7 @@ from phb.figlib import physics as ph
 
 ALT = ("Three drawings. (a) A stick person stands on ice and slides to the right. Above her an open arrow points "
        "forward, marked v, and a thin arrow points backward, marked a. (b) The skater as a box on the ice with "
-       "three arrows from its middle: push of the ice pointing backward, weight pointing down, and push of the ice "
+       "three arrows from its middle: friction of the ice pointing backward, weight pointing down, and push of the ice "
        "pointing up, as long as the weight. (c) A graph of the velocity v in metres per second against the time t "
        "in seconds: a straight line falls from 5 at 0 s to 0 at 2 s, and the triangle under it is shaded.")
 
@@ -37,7 +37,7 @@ def skater(c):
     ph.ground(c, 1.85, 2.6, m[1] - 0.15)
     ph.block(c, m, 0.36, 0.3)
     tip = ph.force(c, m, (-0.62, 0.0), kind="friction")
-    c.text(tip, "push of the ice", pos="above", gap=4, color="series2")
+    c.text((1.84, 0.47), "friction of the ice", pos="below left", gap=2, color="series2")
     tip = ph.force(c, m, (0.0, -0.5), kind="weight")
     c.text(tip, "weight", pos="right", gap=3, color="series1")
     tip = ph.force(c, m, (0.0, 0.5), kind="normal")

@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-06-pendulum-g.py in Vietnamese.
+'$\text{length}$': '$\text{chiều dài}$'
+'$\text{period}$': '$\text{chu kì}$'
+'(a)~the contributions as bars': '(a)~các thành phần dưới dạng thanh'
+'(b)~the contributions as legs': '(b)~các thành phần dưới dạng cạnh góc vuông'
+'Two panels. (a) Three horizontal bars on an axis of u in metres per second squared from 0 to 0.03: length, 0.0245; period, 0.0219; and below them, longer and shaded differently, u_c(g), 0.0329. (b) A right triangle with a horizontal leg labelled 0.0245 and a vertical leg labelled 0.0219, and a square on each side. The square below the horizontal leg is labelled length, 55.7 percent; the square beside the vertical leg is labelled period, 44.3 percent; the square on the hypotenuse is labelled u_c(g) = 0.0329, 100 percent.': 'Hai hình. (a) Ba thanh nằm ngang trên một trục u tính bằng mét trên giây bình phương từ 0 đến 0,03: chiều dài, 0,0245; chu kì, 0,0219; và bên dưới chúng, dài hơn và tô màu khác, u_c(g), 0,0329. (b) Một tam giác vuông có cạnh góc vuông nằm ngang ghi 0,0245 và cạnh góc vuông thẳng đứng ghi 0,0219, và một hình vuông trên mỗi cạnh. Hình vuông dưới cạnh nằm ngang ghi chiều dài, 55,7 phần trăm; hình vuông bên cạnh thẳng đứng ghi chu kì, 44,3 phần trăm; hình vuông trên cạnh huyền ghi u_c(g) = 0,0329, 100 phần trăm.'

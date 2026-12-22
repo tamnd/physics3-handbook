@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-04-hc-wind.py in Vietnamese.
+'still air': 'không khí lặng'
+? 'A graph of the convective heat transfer coefficient h c, in watts per square metre and kelvin, from 0 to 30, against the speed of the air v in metres per second, from 0 to 5.5. A curve rises steeply at first and then more slowly, to 15.6 at 2 metres per second and 27.1 at 5 metres per second, where dots mark it. A dashed level line at 3.4 is labelled still air, and a dotted level line at 4.5 is labelled h r.'
+: 'Một đồ thị của hệ số truyền nhiệt đối lưu h c, tính bằng oát trên mét vuông và kelvin, từ 0 tới 30, theo tốc độ của không khí v tính bằng mét trên giây, từ 0 tới 5,5. Một đường cong lúc đầu tăng nhanh rồi tăng chậm hơn, tới 15,6 ở 2 mét trên giây và 27,1 ở 5 mét trên giây, nơi các chấm đánh dấu nó. Một đường nằm ngang nét đứt ở 3,4 được ghi không khí lặng, và một đường nằm ngang chấm chấm ở 4,5 được ghi h r.'

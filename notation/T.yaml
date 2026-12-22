@@ -112,3 +112,9 @@ symbols:
     concept: absolute-zero
     volume: T1/01-temperature
     local: true
+  - latex: 'k_\mathrm{B}'
+    macro: ""
+    meaning: Boltzmann constant
+    concept: ""
+    volume: T1/01-temperature
+    local: false

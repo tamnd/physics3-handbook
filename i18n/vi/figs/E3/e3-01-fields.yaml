@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-01-fields.py in Vietnamese.
+'Sirius': 'Sao Thiên Lang'
+'full Moon': 'trăng tròn'
+'desk under a lamp': 'bàn dưới đèn'
+'pointer': 'bút laze'
+'sunlight': 'ánh sáng Mặt Trời'
+'Sun on the retina': 'Mặt Trời trên võng mạc'
+'pointer on the retina': 'bút laze trên võng mạc'
+'A graph of the field amplitude in volts per metre against the irradiance in watts per square metre, both on logarithmic scales, the irradiance from 10 to the minus 8 to 10 to the 7. A straight line rises across the graph, the field growing as the square root of the irradiance. Seven points lie on it: Sirius at 1 times 10 to the minus 7 watts per square metre and about 0.009 volts per metre, the full Moon at 0.003, a desk under a lamp at 0.05, a pointer and sunlight together near 1300 with about 1000 volts per metre, the image of the Sun on the retina at 1.5 times 10 to the 5, and a pointer focused on the retina at 1.4 times 10 to the 6, with about 30 000 volts per metre.': 'Đồ thị của biên độ điện trường tính bằng vôn trên mét theo độ rọi năng lượng tính bằng oát trên mét vuông, cả hai trên thang logarit, độ rọi năng lượng từ 10 mũ âm 8 đến 10 mũ 7. Một đường thẳng đi lên qua đồ thị, điện trường tăng theo căn bậc hai của độ rọi năng lượng. Bảy điểm nằm trên đường này: Sao Thiên Lang tại 1 nhân 10 mũ âm 7 oát trên mét vuông và khoảng 0,009 vôn trên mét, trăng tròn tại 0,003, một bàn dưới đèn tại 0,05, một bút laze và ánh sáng Mặt Trời cùng gần 1300 với khoảng 1000 vôn trên mét, ảnh của Mặt Trời trên võng mạc tại 1,5 nhân 10 mũ 5, và một bút laze hội tụ trên võng mạc tại 1,4 nhân 10 mũ 6, với khoảng 30 000 vôn trên mét.'

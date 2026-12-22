@@ -29,7 +29,7 @@ A simulated run of the lab, not a measurement. (a) The angle that phyphox reads 
 
 *Analysis, static friction.* At the slip, the board is at the angle of repose of the phone, so $\mu_s = \tan\theta_s$ by @eq:repose. The ten runs scatter more than the error of one reading. In the simulated record of @fig:tilt-angle-record (b) the slip angles go from 22.5° to 26.3°, with a standard deviation of 1.2°. Dust, a small change of place on the board and the speed of the lift all change the slip angle. So take the mean of the ten runs and its standard error, the standard deviation divided by $\sqrt{10}$:
 $$ \bar\theta_s = 24.6° \pm 0.4°, \qquad \mu_s = \tan\bar\theta_s = 0.46 \pm 0.01 . $$
-The uncertainty of $\mu_s$ is $\sigma_\theta/\cos^2\bar\theta_s$, with $\sigma_\theta$ in radians: $0.0066/0.826 = 0.008$. One run by itself gives a value of $\mu_s$ anywhere from about 0.43 to 0.48. That is why you make ten.
+The uncertainty of $\mu_s$ is $\sigma_\theta/\cos^2\bar\theta_s$, with $\sigma_\theta$ in radians: $0.0066/0.826 = 0.008$. One run by itself typically gives a value of $\mu_s$ between about 0.43 and 0.48. That is why you make ten.
 
 *Method, kinetic friction.*
 
@@ -41,7 +41,7 @@ The uncertainty of $\mu_s$ is $\sigma_\theta/\cos^2\bar\theta_s$, with $\sigma_\
 
 *Analysis, kinetic friction.* The phone starts from rest and has a constant acceleration, so $d = \tfrac12 a t^2$ and $a = 2d/t^2$. Along the slope, as in Section 4.3, $ma = mg\sin\theta - \mu_k\,mg\cos\theta$. So
 $$ \mu_k = \tan\theta - \frac{a}{g\cos\theta} . $$
-In the simulated record, $\theta = 30.0°$ and $t = \qty{0.92}{s}$. Then $a = \qty{1.89}{m/s^2}$ and $\mu_k = 0.577 - 0.222 = 0.355$. An error of one frame at the start and at the end gives about $\qty{0.03}{s}$ in $t$, $\qty{0.12}{m/s^2}$ in $a$ and $0.015$ in $\mu_k$. An error of 0.3° in $\theta$ adds 0.006. The two add in squares, so $\mu_k = 0.355 \pm 0.016$.
+In the simulated record, $\theta = 30.0°$ and $t = \qty{0.92}{s}$. Then $a = \qty{1.89}{m/s^2}$ and $\mu_k = 0.577 - 0.222 = 0.355$. An error of one frame at the start and at the end gives about $\qty{0.03}{s}$ in $t$, $\qty{0.12}{m/s^2}$ in $a$ and $0.015$ in $\mu_k$. An error of 0.3° in $\theta$ adds 0.006. The two add in quadrature, so $\mu_k = 0.355 \pm 0.016$.
 
 The phone gives a second value of $\mu_k$ by itself. Its accelerometer measures the force of the board on the phone divided by its mass, and not gravity, as in @lab:lift-height. While the phone slides, this force per unit mass has the part $g\cos\theta$ out of the board and the part $\mu_k g\cos\theta$ of friction up the board. The app takes this force to point straight up, against gravity. So it reads the angle $\arctan\mu_k$ between the force and the normal of the board, and not $\theta$. In @fig:tilt-angle-record (a) the reading drops to 19.5° during the slide, and $\tan 19.5° = 0.354$. This value does not depend on the angle of the board.
 

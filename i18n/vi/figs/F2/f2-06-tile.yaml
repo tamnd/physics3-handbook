@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-06-tile.py in Vietnamese.
+'$\text{kept: } 2a\delta = 300\ \mathrm{mm^2}$': '$\text{giữ lại: } 2a\delta = 300\ \mathrm{mm^2}$'
+'$\text{dropped: } \delta^2 = 0.25\ \mathrm{mm^2}$': '$\text{bỏ đi: } \delta^2 = 0.25\ \mathrm{mm^2}$'
+'A square with both sides labelled a, and a thin strip of width delta added along its right side and along its top, each labelled a delta and shaded. A small dashed square of side delta fills the corner between the strips, labelled delta squared. To the right: kept, 2 a delta = 300 square millimetres; dropped, delta squared = 0.25 square millimetres.': 'Một hình vuông có hai cạnh ghi a, và một dải mỏng rộng delta thêm vào dọc cạnh phải và dọc cạnh trên, mỗi dải ghi a delta và được tô màu. Một hình vuông nhỏ nét đứt cạnh delta lấp góc giữa hai dải, ghi delta bình phương. Bên phải: giữ lại, 2 a delta = 300 milimét vuông; bỏ đi, delta bình phương = 0,25 milimét vuông.'

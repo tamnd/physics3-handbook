@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-05-grating.py in Vietnamese.
+'grating': 'cách tử'
+'plane wave': 'sóng phẳng'
+'red': 'đỏ'
+'violet': 'tím'
+'A sketch of a grating: a vertical screen with five narrow clear strips, the distance d apart. Parallel arrows of a plane wave come from the left. From each strip a red ray leaves up and to the right at the angle theta from the normal, and a violet ray at a smaller angle. Between two neighbouring strips a small right triangle shows the extra path d sine theta of the lower red ray.': 'Hình vẽ một cách tử: một màn thẳng đứng có năm khe hẹp trong suốt, cách nhau d. Các mũi tên song song của một sóng phẳng đi tới từ bên trái. Từ mỗi khe một tia đỏ đi lên về bên phải dưới góc theta so với pháp tuyến, và một tia tím dưới một góc nhỏ hơn. Giữa hai khe kề nhau một tam giác vuông nhỏ chỉ ra quãng đường dài thêm d sin theta của tia đỏ ở dưới.'
