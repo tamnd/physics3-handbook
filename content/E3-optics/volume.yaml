@@ -1,0 +1,26 @@
+code: E3
+title: Optics
+description: >-
+  Light carries almost everything that you know about the universe, and this book shows how. It starts with rays: shadows and the pinhole camera, the timing of light from the moons of Jupiter to a phone sensor, the bent straw and the trapped beam of a fibre, the lenses of a camera and the eye, and the telescope and the microscope. It then treats light as a vector wave: polarizers and wave plates in the language of Jones, and the Fresnel equations that set the glare of a lake and the angle of Brewster. Interference follows, from soap films to the Michelson and Fabry-Pérot interferometers, with the coherence that decides when two beams can make fringes. Diffraction leads to Fourier optics, where a lens computes a transform, and to gratings and spectroscopy. The last chapter puts electrons on springs to explain the index of glass, the prism and the blue sky. Each idea ends with a number that you can check, and the labs use a phone, a laptop screen, a class 2 laser pointer and a DVD. At the end you check the diffraction patterns of a slit, a grating and a hair against their Fourier transforms, and you split the two yellow lines of sodium on a spectrometer that you build at home.
+slug: optics
+level: undergraduate
+year: 2
+budget: 420
+prerequisites: [M2, E1]
+math3: []
+units: SI
+status: draft
+chapters:
+  - 01-what-light-is
+  - 02-reflection-refraction
+  - 03-lenses-mirrors
+  - 04-instruments
+  - 05-polarization
+  - 06-fresnel
+  - 07-interference
+  - 08-coherence
+  - 09-fabry-perot
+  - 10-diffraction
+  - 11-fourier-optics
+  - 12-gratings
+  - 13-light-in-matter
