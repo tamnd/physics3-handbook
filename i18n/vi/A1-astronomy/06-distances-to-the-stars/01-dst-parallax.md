@@ -46,7 +46,7 @@ trong đó $d$ là khoảng cách từ Mặt Trời đến sao. Nhìn từ hai �
 Thị sai của một sao. Đường đáy $b = \qty{1}{au}$ chạy từ Mặt Trời đến Trái Đất, vuông góc với đường từ Mặt Trời đến sao ở khoảng cách $d$. Nhìn từ sao, đường đáy chắn góc $\varpi$, tức thị sai. Nhìn từ Trái Đất ở đỉnh trên và đỉnh dưới của quỹ đạo, cách nhau sáu tháng, sao gần nằm ở hai chỗ giữa các sao xa, cách nhau $2\varpi$. Không theo tỉ lệ: hình vẽ cho $\varpi$ chừng $\qty{7}{°}$, còn thị sai lớn nhất của mọi sao nhỏ hơn $\qty{1}{″}$.
 :::
 
-Chữ $\varpi$ là một dạng của chữ Hi Lạp $\pi$. Các sách cũ viết $\pi$ cho thị sai, như Chương 2 làm với Mặt Trăng. Sách này giữ $\pi$ cho số 3,14159 và viết $\varpi$ cho thị sai của một sao.
+Chữ $\varpi$ là một dạng của chữ Hy Lạp $\pi$. Các sách cũ viết $\pi$ cho thị sai, như Chương 2 làm với Mặt Trăng. Sách này giữ $\pi$ cho số 3,14159 và viết $\varpi$ cho thị sai của một sao.
 
 Các sao xa cũng có thị sai, nhưng nhỏ hơn nhiều. Một sự dịch chuyển đo so với chúng là hiệu của hai thị sai, tức thị sai tương đối. Với những phép đo đầu tiên, hiệu này nhỏ. Gaia đo chính thị sai (@sec:dst-gaia).
 
@@ -70,13 +70,13 @@ Giờ hãy nhìn lại phần Dự đoán. Trên hai tấm ảnh, một sao đã
 
 Còn một hiệu ứng nữa có thể làm sao dịch chuyển: chuyển động riêng của nó trong không gian, mà @sec:dst-motions sẽ đo. Chuyển động riêng mang sao đi tiếp theo cùng một hướng năm này qua năm khác, còn thị sai đưa nó trở về mỗi năm. Ba tấm ảnh, vào tháng 1, tháng 7 và tháng 1 năm sau, phân biệt được hai hiệu ứng.
 
-## Vì sao người Hi Lạp không thấy thị sai
+## Vì sao người Hy Lạp không thấy thị sai
 
-Người Hi Lạp biết lập luận này. Khoảng năm 280 TCN, Aristarchus ở Samos đặt Mặt Trời ở tâm và cho Trái Đất đi quanh nó. Archimedes kể lại rằng Aristarchus coi các sao ở xa đến mức quỹ đạo của Trái Đất chỉ như một điểm so với khoảng cách đến chúng [@heath1913]. Nếu Trái Đất chuyển động, các sao phải dịch đi trong năm. Không ai thấy sự dịch chuyển nào. Có hai lối ra: Trái Đất đứng yên, hoặc các sao ở quá xa để thấy được sự dịch chuyển. Aristarchus chọn lối thứ hai; Ptolemy và phần lớn các nhà thiên văn sau ông chọn lối thứ nhất.
+Người Hy Lạp biết lập luận này. Khoảng năm 280 TCN, Aristarchus ở Samos đặt Mặt Trời ở tâm và cho Trái Đất đi quanh nó. Archimedes kể lại rằng Aristarchus coi các sao ở xa đến mức quỹ đạo của Trái Đất chỉ như một điểm so với khoảng cách đến chúng [@heath1913]. Nếu Trái Đất chuyển động, các sao phải dịch đi trong năm. Không ai thấy sự dịch chuyển nào. Có hai lối ra: Trái Đất đứng yên, hoặc các sao ở quá xa để thấy được sự dịch chuyển. Aristarchus chọn lối thứ hai; Ptolemy và phần lớn các nhà thiên văn sau ông chọn lối thứ nhất.
 
 Các sao phải ở xa đến đâu để giấu được thị sai? Hipparchus và Ptolemy đo vị trí các sao chính xác đến chừng $\qty{1}{°}$ [@hog2011]. Theo @eq:dst-tan, không có thị sai lớn đến $\qty{1}{°}$ nghĩa là các sao ở xa hơn $\qty{57}{au}$. Tycho Brahe, vào khoảng năm 1590, đo chính xác đến chừng $\qty{1}{′}$ mà không cần kính thiên văn [@hog2011]. Ông cũng không thấy thị sai, nên các sao ở xa hơn $\qty{3400}{au}$. Tycho lấy việc không có thị sai làm một trong những lí do để giữ Trái Đất đứng yên [@hirshfeld2001].
 
-Sao gần nhất ở cách chừng $\qty{270000}{au}$, và thị sai của nó là $\qty{0.77}{″}$. Con số đó nhỏ hơn chừng 4700 lần so với $\qty{1}{°}$ của Ptolemy, và nhỏ hơn 78 lần so với $\qty{1}{′}$ của Tycho. Không mắt nào thấy được nó. Người Hi Lạp đã đúng khi họ không thể thấy thị sai. Họ không biết các sao ở xa ngoài tầm với của họ đến mức nào.
+Sao gần nhất ở cách chừng $\qty{270000}{au}$, và thị sai của nó là $\qty{0.77}{″}$. Con số đó nhỏ hơn chừng 4700 lần so với $\qty{1}{°}$ của Ptolemy, và nhỏ hơn 78 lần so với $\qty{1}{′}$ của Tycho. Không mắt nào thấy được nó. Người Hy Lạp đã đúng khi họ không thể thấy thị sai. Họ không biết các sao ở xa ngoài tầm với của họ đến mức nào.
 
 ## Bradley tìm ra quang sai
 
