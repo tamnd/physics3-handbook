@@ -40,7 +40,7 @@ $$ v_\mathrm{r} = c\,\frac{\Delta\lambda}{\lambda_0} = \const[4]{c} \times \frac
 Độ dịch về phía đỏ, nên ngôi sao đi ra xa ta với tốc độ khoảng $\qty{100}{km/s}$. Độ dịch biết đến hai chữ số, và tốc độ cũng vậy. Tốc độ nhỏ hơn $c$ rất nhiều, nên công thức dùng được.
 :::
 
-Đọc theo chiều ngược lại, cùng công thức đó cho độ dịch từ tốc độ. Sao Barnard có $v_\mathrm{r} = \qty{-110.47}{km/s}$ trong Gaia DR3 [@vallenari2023], nên vạch H$\alpha$ của nó dịch đi $\qty{-0.2418}{nm}$, đến $\qty{656.04}{nm}$. Độ dịch nhỏ, nhưng một máy quang phổ tốt đo được nó đến một phần nhỏ của chính nó. Một vạch đã cho được tốc độ, nhưng các nhà thiên văn đo nhiều vạch cùng lúc, và trung bình các độ dịch của chúng chính xác hơn độ dịch của bất kì vạch riêng lẻ nào.
+Đọc theo chiều ngược lại, cùng công thức đó cho độ dịch từ tốc độ. Sao Barnard có $v_\mathrm{r} = \qty{-110.47}{km/s}$ trong Gaia DR3 [@vallenari2023], nên vạch H$\alpha$ của nó dịch đi $\qty{-0.2418}{nm}$, đến $\qty{656.04}{nm}$. Độ dịch nhỏ, nhưng một máy chụp phổ tốt đo được nó đến một phần nhỏ của chính nó. Một vạch đã cho được tốc độ, nhưng các nhà thiên văn đo nhiều vạch cùng lúc, và trung bình các độ dịch của chúng chính xác hơn độ dịch của bất kì vạch riêng lẻ nào.
 
 ## Dịch chuyển đỏ
 
@@ -56,7 +56,7 @@ Giá trị $z$ chung là một phép thử. Một mẫu vạch bị dịch phả
 
 ## Các độ dịch lớn đến đâu
 
-@fig:spc-shift-scale đặt các tốc độ của chương này và của Chương 6 trên cùng một thang. Các độ dịch ở vạch H$\alpha$ đi từ vài phần nghìn nanômét với mép Mặt Trời đến hơn mười nanômét với một thiên hà. Để thấy một tốc độ $v_\mathrm{r}$, một máy quang phổ phải tách được hai bước sóng khác nhau $\lambda v_\mathrm{r}/c$. Với $\qty{2}{km/s}$, đó là một phần 150 000, nên năng suất phân giải $\lambda/\Delta\lambda$ của @sec:spc-prism-grating phải lớn hơn 150 000.
+@fig:spc-shift-scale đặt các tốc độ của chương này và của Chương 6 trên cùng một thang. Các độ dịch ở vạch H$\alpha$ đi từ vài phần nghìn nanômét với mép Mặt Trời đến hơn mười nanômét với một thiên hà. Để thấy một tốc độ $v_\mathrm{r}$, một máy chụp phổ phải tách được hai bước sóng khác nhau $\lambda v_\mathrm{r}/c$. Với $\qty{2}{km/s}$, đó là một phần 150 000, nên năng suất phân giải $\lambda/\Delta\lambda$ của @sec:spc-prism-grating phải lớn hơn 150 000.
 
 ::: figure fig:spc-shift-scale {fig=a1-05-shift-scale width=1}
 Độ lớn của một số tốc độ dọc theo đường ngắm, trên thang lôgarit (dưới), và độ dịch của vạch H$\alpha$ mà mỗi tốc độ gây ra theo @eq:spc-radial-velocity (trên). Từ trái sang phải: mép Mặt Trời (@ex:spc-sun-edge), Trái Đất trên quỹ đạo (@ex:sky-orbit-speed), cụm Hyades và sao Barnard từ Gaia DR3 [@vallenari2023] (@sec:dst-motions), và một thiên hà có $z = 0{,}02$. Ở đây chỉ độ lớn của mỗi tốc độ là đáng kể. Quá một phần mười tốc độ ánh sáng (vùng tô) thì công thức bậc nhất không còn đúng.

@@ -96,8 +96,8 @@ Trái Đất đi quanh Mặt Trời với tốc độ $\qty{29.8}{km/s}$ (@ex:sk
 Quỹ đạo của Trái Đất quanh Mặt Trời, nhìn từ phía bắc, với Trái Đất ở bốn chỗ cách nhau một phần tư năm và mũi tên vận tốc của nó ở mỗi chỗ. Mũi tên dài chỉ về một ngôi sao ở xa trong mặt phẳng quỹ đạo. Không theo tỉ lệ (@exr:spc-earth-orbit).
 :::
 
-::: exercise exr:spc-resolving-speed (Tốc độ nhỏ nhất mà một máy quang phổ thấy được) {level=1 kind=computation}
-Một máy quang phổ có năng suất phân giải $R$ tách được hai vạch có bước sóng khác nhau $\lambda/R$ (@sec:spc-prism-grating). (a) Chứng tỏ rằng vận tốc xuyên tâm làm một vạch dịch đi $\lambda/R$ là $c/R$, như nhau với mọi vạch. (b) Tìm nó với $R = 1000$ và với $R = 100\,000$. (c) Cần năng suất phân giải bao nhiêu để tách hai mép Mặt Trời trong @ex:spc-sun-edge, mà các vạch H$\alpha$ của chúng khác nhau $\qty{0.0088}{nm}$?
+::: exercise exr:spc-resolving-speed (Tốc độ nhỏ nhất mà một máy chụp phổ thấy được) {level=1 kind=computation}
+Một máy chụp phổ có năng suất phân giải $R$ tách được hai vạch có bước sóng khác nhau $\lambda/R$ (@sec:spc-prism-grating). (a) Chứng tỏ rằng vận tốc xuyên tâm làm một vạch dịch đi $\lambda/R$ là $c/R$, như nhau với mọi vạch. (b) Tìm nó với $R = 1000$ và với $R = 100\,000$. (c) Cần năng suất phân giải bao nhiêu để tách hai mép Mặt Trời trong @ex:spc-sun-edge, mà các vạch H$\alpha$ của chúng khác nhau $\qty{0.0088}{nm}$?
 :::
 
 ::: exercise exr:spc-galaxy-lines (Hai vạch của một thiên hà) {level=2 kind=computation}

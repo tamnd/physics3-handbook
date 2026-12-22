@@ -70,7 +70,7 @@ Phép hiệu chuẩn của @lab:spc-dvd-spectroscope có các bước của mọ
 - Các vạch cho thấy những nguyên tố nào có trong Mặt Trời, nhưng không cho biết ngay mỗi nguyên tố có bao nhiêu. Vì sao lượng lại khó xác định hơn sự có mặt?
 
 - Ý tưởng của Doppler sai với màu của các sao nhưng đúng với các vạch của chúng. Vì sao phải có kính quang phổ mới kiểm tra được nó?
-- Một máy quang phổ đo một dịch chuyển đỏ; tốc độ đến từ một công thức. Khi nào bước đi từ cái này sang cái kia là an toàn?
+- Một máy chụp phổ đo một dịch chuyển đỏ; tốc độ đến từ một công thức. Khi nào bước đi từ cái này sang cái kia là an toàn?
 - Hai mép của Mặt Trời cho sự quay của nó mà không cần một vết đen nào. Bạn tin phương pháp nào hơn, và vì sao?
 
 - Bản ghi mẫu của thí nghiệm là mô phỏng. Một bản ghi thật cần cho thấy điều gì để bạn tin nó hơn tin mô phỏng?

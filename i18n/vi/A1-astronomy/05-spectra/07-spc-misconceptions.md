@@ -25,7 +25,7 @@ Các vạch D của natri trong atlas Kitt Peak của Mặt Trời nhìn như m�
 :::
 
 ::: misconception mis:spc-doppler-colour (Một ngôi sao đi ra xa trông đỏ hơn)
-"Một ngôi sao đi ra xa ta trông đỏ hơn, và một ngôi sao lại gần trông lam hơn." Dịch chuyển Doppler nhân mọi bước sóng với $1 + z$, và ánh sáng phát ra của một ngôi sao là một đường cong rộng. Ở $\qty{100}{km/s}$, gần bằng vận tốc xuyên tâm của sao Barnard, $z = 3{,}3 \times 10^{-4}$. Khi đó đỉnh phổ của một vật đen 5772 K dời từ $\qty{502.0}{nm}$ đến $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. Mắt không thể thấy điều đó. Độ dịch hiện ra trong các vạch hẹp, đo bằng một máy quang phổ, @sec:spc-doppler.
+"Một ngôi sao đi ra xa ta trông đỏ hơn, và một ngôi sao lại gần trông lam hơn." Dịch chuyển Doppler nhân mọi bước sóng với $1 + z$, và ánh sáng phát ra của một ngôi sao là một đường cong rộng. Ở $\qty{100}{km/s}$, gần bằng vận tốc xuyên tâm của sao Barnard, $z = 3{,}3 \times 10^{-4}$. Khi đó đỉnh phổ của một vật đen 5772 K dời từ $\qty{502.0}{nm}$ đến $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. Mắt không thể thấy điều đó. Độ dịch hiện ra trong các vạch hẹp, đo bằng một máy chụp phổ, @sec:spc-doppler.
 :::
 
 ::: figure fig:spc-mis-doppler-colour {fig=a1-05-mis-doppler-colour width=1}
