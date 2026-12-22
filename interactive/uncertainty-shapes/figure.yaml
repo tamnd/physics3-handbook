@@ -1,0 +1,50 @@
+# F2, chapter 2, fig:ins-shapes. Four densities with one half-width a: rectangular (u = a/sqrt(3), eq:ins-rectangular),
+# triangular (u = a/sqrt(6), eq:ins-triangular), U-shaped (u = a/sqrt(2), eq:ins-u-shaped) and normal with 99.7
+# percent inside +-a (u = a/3). The reader picks a shape; its band of +-u and the value of u follow, with the fraction
+# of the probability inside the band. The still picture figs/F2/f2-02-shapes.py draws all four at once.
+inputs:
+  - key: shape
+    label:
+      en: "Shape: 0 rectangular, 1 triangular, 2 U-shaped, 3 normal"
+      vi: "Dạng: 0 chữ nhật, 1 tam giác, 2 hình chữ U, 3 chuẩn"
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: ua
+    label: "<var>u</var>/<var>a</var>"
+    unit: ""
+    digits: 3
+  - key: p
+    label:
+      en: "inside ±<var>u</var>"
+      vi: "trong ±<var>u</var>"
+    unit: "%"
+    digits: 1
+say:
+  rect:
+    en: "Rectangular: u = a/√3 = {ua}a, and the band ±u holds {p} percent of the probability."
+    vi: "Phân bố chữ nhật: u = a/√3 = {ua}a, và dải ±u chứa {p} phần trăm xác suất."
+  tri:
+    en: "Triangular: u = a/√6 = {ua}a, and the band ±u holds {p} percent of the probability."
+    vi: "Phân bố tam giác: u = a/√6 = {ua}a, và dải ±u chứa {p} phần trăm xác suất."
+  u:
+    en: "U-shaped: u = a/√2 = {ua}a, and the band ±u holds {p} percent of the probability."
+    vi: "Phân bố hình chữ U: u = a/√2 = {ua}a, và dải ±u chứa {p} phần trăm xác suất."
+  normal:
+    en: "Normal, with 99.7 percent inside ±a: u = a/3 = {ua}a, and the band ±u holds {p} percent of the probability."
+    vi: "Phân bố chuẩn, với 99,7 phần trăm trong ±a: u = a/3 = {ua}a, và dải ±u chứa {p} phần trăm xác suất."
+checks:
+  # the start, the rectangle: u = a/sqrt(3) = 0.577a, and 57.7 percent inside +-u (eq:ins-rectangular)
+  - in: {}
+    out: {ua: 0.5773502691896258, p: 57.73502691896258, say: rect}
+  # the triangle: u = a/sqrt(6) = 0.408a, and 1 - (1 - 1/sqrt(6))^2 = 65.0 percent inside
+  - in: {shape: 1}
+    out: {ua: 0.4082482904638631, p: 64.98299142610595, say: tri}
+  # the U shape: u = a/sqrt(2) = 0.707a, and exactly half inside
+  - in: {shape: 2}
+    out: {ua: 0.7071067811865475, p: 49.99999999999999, say: u}
+  # the normal shape with a = 3u: 68.3 percent inside +-u
+  - in: {shape: 3}
+    out: {ua: 0.3333333333333333, p: 68.26894723352726, say: normal}

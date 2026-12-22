@@ -14,6 +14,7 @@ title: Summary
 - A truss gives one balance of forces in $x$ and in $y$ at each joint. The truss of three bars with a load of \qty{10}{kN} has the bar forces \qty{-9.01}{kN}, \qty{-5.59}{kN} and \qty{5.00}{kN}. A determinant of zero means a mechanism that cannot carry a load.
 - The line of least squares solves the normal equations $\mathsf{X}^\mathsf{T}\mathsf{X}\,\mathbf{p} = \mathsf{X}^\mathsf{T}\mathbf{y}$. The carbon dioxide at Mauna Loa from 1990 to 2020 gives a slope of \qty{2.01}{µmol/mol} per year, and the curve in the residuals shows that the rise gets faster.
 - The condition number $\kappa = \sigma_\mathrm{max}/\sigma_\mathrm{min}$ bounds how much a relative error of the data grows in the answer. Two lines that are nearly parallel give $\kappa = 402$, and a change of 1 percent in the data moves the answer by 201 percent. A small residual does not show a good answer. Take the middle of the data as the zero of a fit.
+- In @lab:mtx-network the simulated readings of a multimeter agree with the system of the opening network to 0.6 percent, when the system has the measured resistances and the battery under load. With the marked values, the current in $R_8$, the difference of two loop currents of about \qty{4.6}{mA}, is off by 10 percent.
 
 ## Symbols
 

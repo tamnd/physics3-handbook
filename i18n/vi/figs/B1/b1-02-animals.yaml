@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-02-animals.py in Vietnamese.
+'flea': 'bọ chét'
+'froghopper': 'rầy bọt'
+'locust': 'châu chấu'
+'person': 'người'
+? 'A graph of the jump height in metres, from 0 to 0.8, against the body mass in kilograms on a logarithmic axis from ten to the minus seven to ten to the three. A dashed level line at 0.51 is the model. Dots: the flea at 0.45 milligrams and 0.05 metres; the froghopper at 12 milligrams and 0.40; the locust at about 2 grams and 0.52; a person at 70 kilograms and 0.45.'
+: 'Một đồ thị của độ cao nhảy tính bằng mét, từ 0 tới 0,8, theo khối lượng cơ thể tính bằng kilôgam trên một trục logarit từ mười mũ trừ bảy tới mười mũ ba. Một đường nằm ngang nét đứt ở 0,51 là mô hình. Các chấm: con bọ chét ở 0,45 miligam và 0,05 mét; con rầy bọt ở 12 miligam và 0,40; con châu chấu ở khoảng 2 gam và 0,52; một người ở 70 kilôgam và 0,45.'

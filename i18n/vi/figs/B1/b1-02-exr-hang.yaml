@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-02-exr-hang.py in Vietnamese.
+'$t_\mathrm{top}$': '$t_\mathrm{top}$'
+? 'A graph of the height y in metres, from 0 to 1, against the time t in seconds, from 0 to 0.9. A curve rises from 0 at time 0 to a top of 0.9 metres at about 0.43 seconds and falls back to 0 at about 0.86 seconds. A shaded band covers the heights from 0.6 to 0.9 metres. The curve stays inside the band from about 0.18 to about 0.68 seconds, and two arrows that point out from the middle mark this time, t top.'
+: 'Một đồ thị của độ cao y tính bằng mét, từ 0 tới 1, theo thời gian t tính bằng giây, từ 0 tới 0,9. Một đường cong đi lên từ 0 ở thời điểm 0 tới đỉnh 0,9 mét ở khoảng 0,43 giây và rơi trở lại 0 ở khoảng 0,86 giây. Một dải tô màu phủ các độ cao từ 0,6 tới 0,9 mét. Đường cong ở trong dải từ khoảng 0,18 tới khoảng 0,68 giây, và hai mũi tên chỉ ra ngoài từ giữa đánh dấu khoảng thời gian này, t top.'
