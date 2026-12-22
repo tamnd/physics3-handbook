@@ -30,8 +30,8 @@ def ship_drag(c):
     c.path([f(r, cf_ittc(r)) for r in RES], color="accent", width=1.2)
     c.path([f(r, cf_ittc(r) + C_R) for r in RES], color="ink", width=0.9, dash="dashed")
     c.text(f(1.5e8, cf_ittc(1.5e8)), r"$C_\mathrm{F}$, ITTC 1957", pos="below left", gap=4)
-    for re, name in ((RE_MODEL, "model"), (RE_SHIP, "ship")):
+    for re, name, pos in ((RE_MODEL, "model", "above right"), (RE_SHIP, "ship", "above")):
         top, bot = f(re, cf_ittc(re) + C_R), f(re, cf_ittc(re))
         f.mark(re, cf_ittc(re) + C_R, color="ink", r=2.2)
-        c.text(top, name, pos="above", gap=5)
+        c.text(top, name, pos=pos, gap=5)
         c.brace((bot[0] - 0.05, bot[1]), (top[0] - 0.05, top[1]), label=r"C_\mathrm{R}")
