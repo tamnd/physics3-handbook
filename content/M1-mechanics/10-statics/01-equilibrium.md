@@ -2,7 +2,7 @@
 title: Equilibrium of a rigid body
 ---
 
-A shelf on two brackets, a bridge on its piers, a crane that holds a load: each is at rest, and each stays at rest. Statics is the part of mechanics that treats such bodies. It asks what forces act on a body at rest, and how large they are. A body at rest has no acceleration, so Newton's second law gives equations for the forces. This section finds those equations, shows that they have a simple form in the plane, and turns them into a method.
+A sign hangs over the door of a shop, at the end of a rod that a cable holds level. Nothing moves, so it seems that nothing happens. But the cable is tight, and the rod presses hard on the wall. How large are these forces? The sign stays at rest, so its acceleration is zero, and Newton's second law gives equations for the forces. The part of mechanics that finds the forces on bodies at rest is **statics**. This section finds those equations, shows that they have a simple form in the plane, and turns them into a method.
 
 ## Two conditions, not one
 
@@ -16,7 +16,7 @@ Two forces of the same size and opposite directions on a ruler, seen from above.
 
 The turning effect of a force is its torque, from Chapter 8. Take a point $O$, and let $\mathbf{r}$ be the vector from $O$ to the point where the force $\mathbf{F}$ acts. The torque of $\mathbf{F}$ about $O$ is $\boldsymbol{\tau} = \mathbf{r}\times\mathbf{F}$. In this chapter all forces lie in the $x$-$y$ plane, so each torque points along $z$, and its one component is
 $$ \tau_z = xF_y - yF_x . $$ {#eq:torque-plane}
-Its size is $Fd$, where the lever arm $d$ is the distance from $O$ to the line of the force. The sign is positive when the force turns the body counterclockwise about $O$, and negative when it turns it clockwise. The unit is the newton metre, N m. A pair of equal and opposite forces on two parallel lines, as in @fig:equilibrium-two-conditions (b), is a [couple]{.idx}. Its net force is zero and its torque is $Fd$.
+Its size is $Fd$, where the lever arm $d$ is the distance from $O$ to the line of the force. We count the torque as positive when the force turns the body counterclockwise about $O$, and negative when it turns it clockwise. The unit is the newton metre, N m. A pair of equal and opposite forces on two parallel lines, as in @fig:equilibrium-two-conditions (b), is a [couple]{.idx}. Its net force is zero and its torque is $Fd$.
 
 ## The conditions from Newton's laws
 
@@ -107,7 +107,7 @@ The hinge pushes the rod away from the wall with $\qty{111}{N}$ and up with $\qt
 (a) A sign hangs from the end of a rod on a hinge, which a cable holds level at $40^\circ$. (b) The free-body diagram of the rod: the weights $m_r g$ and $m_s g$, the tension $F_T$, and the parts $H_x$ and $H_y$ of the force of the hinge. Each arrow starts at the point where its force acts.
 :::
 
-The hinge in @ex:sign-cable carries only $\qty{14.7}{N}$ up, much less than the weights. The cable does most of the lifting, and in exchange it pushes the rod hard into the wall. A cable at a smaller angle pulls harder: at $20^\circ$ the tension is $\qty{272}{N}$. This is why the cables of a sign or a balcony run steeply up to the wall.
+The hinge in @ex:sign-cable carries only $\qty{14.7}{N}$ up, much less than the weights. Most of the lifting is done by the cable, and in exchange it pushes the rod hard into the wall. A cable at a smaller angle pulls harder: at $20^\circ$ the tension is $\qty{272}{N}$. This is why the cables of a sign or a balcony run steeply up to the wall.
 
 ::: check chk:equilibrium
 1. A body has three forces on it, and they add to zero. Must it be in equilibrium? Give an example.
