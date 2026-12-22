@@ -94,6 +94,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the number of molecules
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the number of turns of the tube
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -687,6 +690,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the half-width of a strip'
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the specific heat capacity of the shot
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -2029,6 +2035,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the height of a column of mercury or water
+      # T1 chapter 3, Heat and work
+      - scope: T1/03-heat-and-work
+        meaning: the height of one fall of the shot
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3836,3 +3845,11 @@ symbols:
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
     volume: F4
+  # T1 Thermal Physics, chapter 3
+  - latex: '\Delta U'
+    meaning: 'the change of the internal energy, $U_2 - U_1$'
+    concept: internal-energy
+    volume: T1
+  - latex: 'W_{\text{by}}'
+    meaning: the work done by a system, in books on engines
+    volume: T1

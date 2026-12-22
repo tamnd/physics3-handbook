@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: bi thép ấm lên khi rơi"
 source: content/T1-thermal-physics/03-heat-and-work/06-hwk-shot-lab.md
-source_hash: "eb232ec4"
+source_hash: "56ed36da"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Joule cần quả nặng rơi, bánh guồng và nhiệt kế đọc tới vài 
 5. Đổ bi vào ống, đậy nắp lại và dán băng dính. Lật ngược ống 25 lần. Lật nhanh, đầu này qua đầu kia, mỗi lần chừng nửa giây, và đếm to số lần lật.
 6. Đổ bi trở lại cốc và đọc như ở bước 4. Lặp lại bước 5 và 6 đến khi bi đã rơi đủ 100 lần.
 
-Sao phải đổ bi ra ở mỗi lần dừng? Đầu dò đặt trong ống sẽ bị bi đập vào ở mỗi cú rơi. Trong cốc, đầu dò chạm nhiều viên bi cùng lúc, và lớp xốp giữ nhiệt lại. Sao lại bắt đầu lạnh hơn phòng? Khi đó bi ở dưới nhiệt độ phòng nửa đầu buổi đo, và ở trên nó nửa sau. Phần nhiệt bi nhận từ không khí trong nửa đầu, nó trả lại trong nửa sau. Đây chính là hao hụt mà Joule đo bằng các lần đo bức xạ.
+Sao phải đổ bi ra ở mỗi lần dừng? Đầu dò đặt trong ống sẽ bị bi đập vào ở mỗi cú rơi. Trong cốc, đầu dò chạm nhiều viên bi cùng lúc, và lớp xốp giữ nhiệt lại. Buổi đo bắt đầu lạnh hơn phòng cũng có lí do. Nhờ vậy bi ở dưới nhiệt độ phòng nửa đầu buổi đo, và ở trên nó nửa sau. Phần nhiệt bi nhận từ không khí trong nửa đầu, nó trả lại trong nửa sau. Đây chính là hao hụt mà Joule đo bằng các lần đo bức xạ.
 
 ::: safety
 Nắp mà bung ra thì nửa kilôgam bi văng khắp phòng. Dán thật chắc cả hai nắp, và lật ống hướng ra xa mặt người và cửa kính. Bi rơi vãi lăn rất xa và làm sàn trơn: hãy gom lại bằng nam châm. Để bi xa tầm tay trẻ nhỏ, kẻo các em nuốt phải. Dùng bi thép, đừng bao giờ dùng bi chì. Chì ấm lên nhiều hơn, nhưng bụi chì là chất độc và bám vào tay.
@@ -59,7 +59,7 @@ Chì chỉ cần \qty{130}{J/(kg.K)} để ấm lên cùng mức đó [@chase199
 Số đọc mô phỏng của @lab:hwk-shot-tube: nhiệt độ của bi theo số lần lật $N$, đọc sau mỗi 25 lần lật. Đường liền là đường khớp bình phương tối thiểu, hệ số góc \qty{0.01425}{K} mỗi lần lật. Đường nét đứt bắt đầu từ số đọc đầu tiên và tăng $gh/c = \qty{0.0208}{K}$ mỗi lần lật, tức độ ấm lên khi không có hao hụt.
 :::
 
-*Phần còn lại đi đâu?* Khoảng một phần ba công không ở lại trong bi. Bài thực hành không đo được từng hao hụt, nhưng có thể chỉ ra chúng.
+*Phần công còn lại.* Khoảng một phần ba công không ở lại trong bi. Bài thực hành không đo được từng hao hụt, nhưng có thể chỉ ra chúng.
 
 - *Các cú rơi ngắn hơn ống.* Bi bắt đầu trượt khi ống còn đang nghiêng. Nó cọ dọc thành ống và chạm nắp với tốc độ nhỏ hơn khi rơi tự do một độ cao $h$. Một phần công làm ấm thành ống chứ không làm ấm bi.
 - *Ống và không khí ấm lên.* Nắp phía dưới nhận một phần của mỗi cú va, và một phần năng lượng ở lại trong nắp. Một ít thoát đi dưới dạng âm thanh. Bi ấm cũng truyền nhiệt cho không khí và thành ống.

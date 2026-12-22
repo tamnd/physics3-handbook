@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/03-heat-and-work/07-hwk-misconceptions.md
-source_hash: "da87c343"
+source_hash: "e194ddca"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,11 @@ Vật nóng có nội năng lớn. Nó không chứa nhiệt lượng, cũng kh�
 :::
 
 ::: misconception mis:hwk-heat-warms (Vật nhận nhiệt lượng thì luôn nóng lên)
-Nhiệt lượng có thể đi vào trong khi nhiệt độ giữ nguyên. Cho khí lí tưởng có $nRT = \qty{100}{J}$ giãn chậm tới gấp đôi thể tích, trong khi tiếp xúc với một vật lớn cùng nhiệt độ. Theo @eq:hwk-isothermal-work, khí nhận \qty{69.3}{J} nhiệt lượng. Nó trả lại toàn bộ phần ấy dưới dạng công đẩy pit-tông, nên $U$ và $T$ không đổi. Nước đá đang tan ở \qty{0}{°C} cũng nhận nhiệt lượng, mà vẫn ở \qty{0}{°C} cho tới khi tan hết. Chương 4 sẽ đo nhiệt lượng đó. Ngược lại, một vật có thể nóng lên mà không nhận chút nhiệt lượng nào, khi có công thực hiện lên nó.
+Nhiệt lượng có thể đi vào trong khi nhiệt độ giữ nguyên. Cho khí lí tưởng có $nRT = \qty{100}{J}$ giãn chậm tới gấp đôi thể tích, trong khi tiếp xúc với một vật lớn cùng nhiệt độ. Theo @eq:hwk-isothermal-work ở @sec:hwk-pv-work, khí nhận \qty{69.3}{J} nhiệt lượng. Nó trả lại toàn bộ phần ấy dưới dạng công đẩy pit-tông, nên $U$ và $T$ không đổi. Nước đá đang tan ở \qty{0}{°C} cũng nhận nhiệt lượng, mà vẫn ở \qty{0}{°C} cho tới khi tan hết. Chương 4 sẽ đo nhiệt lượng đó. Ngược lại, một vật có thể nóng lên mà không nhận chút nhiệt lượng nào, khi có công thực hiện lên nó.
 :::
 
 ::: misconception mis:hwk-squeeze-cold (Nén khí không làm nhiệt độ của khí thay đổi)
-Điều này chỉ đúng khi nén chậm và nhiệt lượng kịp thoát ra. Nén nhanh thì khí không kịp mất nhiệt, nên công đi cả vào nội năng. Trong @ex:hwk-pump, không khí trong ống bơm nóng từ 20 lên \qty{114}{°C} khi còn nửa thể tích. Động cơ diesel dùng chính hiện tượng này. Nó nén không khí ở \qty{20}{°C} xuống còn khoảng một phần mười tám thể tích, và theo @eq:hwk-adiabat không khí sẽ đạt \qty{931}{K}, tức \qty{658}{°C}. Dù một phần nhiệt lượng thoát qua thành xilanh, không khí vẫn đủ nóng để đốt cháy nhiên liệu mà không cần tia lửa điện.
+Điều này chỉ đúng khi nén chậm và nhiệt lượng kịp thoát ra. Nén nhanh thì khí không kịp mất nhiệt, nên công đi cả vào nội năng. Trong @ex:hwk-pump ở @sec:hwk-pv-work, không khí trong ống bơm nóng từ 20 lên \qty{114}{°C} khi còn nửa thể tích. Động cơ diesel dùng chính hiện tượng này. Nó nén không khí ở \qty{20}{°C} xuống còn khoảng một phần mười tám thể tích, và theo @eq:hwk-adiabat không khí sẽ đạt \qty{931}{K}, tức \qty{658}{°C}. Dù một phần nhiệt lượng thoát qua thành xilanh, không khí vẫn đủ nóng để đốt cháy nhiên liệu mà không cần tia lửa điện.
 :::
 
 ::: misconception mis:hwk-energy-lost (Quả bóng thôi nảy là đã mất năng lượng)

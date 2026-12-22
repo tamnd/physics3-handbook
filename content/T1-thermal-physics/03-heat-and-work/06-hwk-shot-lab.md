@@ -22,7 +22,7 @@ The tube of @lab:hwk-shot-tube, not to scale. (a) A closed tube of inner length 
 5. Pour the shot into the tube, put the cap back and tape it. Turn the tube over 25 times. Turn it briskly, end over end, in about half a second, and count the turns aloud.
 6. Pour the shot back into the cup, and read it as in step 4. Repeat steps 5 and 6 until the shot has made 100 falls.
 
-Why pour the shot out at each stop? A probe inside the tube would be struck by the shot at each fall. In the cup the probe touches many balls at once, and the foam keeps the heat in. Why start below the room? Then the shot spends half the run below the room and half above it. What it gains from the air in the first half, it gives back in the second. This is the loss that Joule measured with his radiation trials.
+Why pour the shot out at each stop? A probe inside the tube would be struck by the shot at each fall. In the cup the probe touches many balls at once, and the foam keeps the heat in. The run starts below the room for a reason too. The shot then spends half the run below the room and half above it. What it gains from the air in the first half, it gives back in the second. This is the loss that Joule measured with his radiation trials.
 
 ::: safety
 A cap that comes off throws half a kilogram of shot across the room. Tape both caps hard, and turn the tube away from faces and windows. Spilled shot rolls far and makes the floor slippery: sweep it up with the magnet. Keep the shot away from small children, who may swallow it. Use steel shot, never lead. Lead would warm more, but its dust is poison, and it rubs off on the hands.
@@ -55,7 +55,7 @@ Lead needs only \qty{130}{J/(kg.K)} for the same warming [@chase1998]. So lead s
 Simulated readings of @lab:hwk-shot-tube: the temperature of the shot against the number of turns $N$, read every 25 turns. The solid line is the least-squares fit, with a slope of \qty{0.01425}{K} per turn. The dashed line starts at the first reading and rises by $gh/c = \qty{0.0208}{K}$ per turn, the warming with no losses.
 :::
 
-*Where did the rest go?* About a third of the work did not stay in the shot. The lab cannot measure each loss, but it can name them.
+*Where the rest went.* About a third of the work did not stay in the shot. The lab cannot measure each loss, but it can name them.
 
 - *The falls are shorter than the tube.* The shot starts to slide while the tube is still tilted. It rubs along the wall and meets the cap slower than a free fall of $h$ would bring it. Part of the work warms the wall, not the shot.
 - *The tube and the air warm.* The cap below takes part of each blow, and some of the energy stays in it. A little leaves as sound. The warm shot also gives heat to the air and the wall of the tube.

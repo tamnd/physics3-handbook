@@ -13,11 +13,11 @@ A hot body has a large internal energy. It does not contain heat, nor work. Thos
 :::
 
 ::: misconception mis:hwk-heat-warms (A body that takes in heat always gets warmer)
-Heat can go in while the temperature stays fixed. Let an ideal gas with $nRT = \qty{100}{J}$ expand slowly to twice its volume, in contact with a large body at its temperature. By @eq:hwk-isothermal-work it takes in \qty{69.3}{J} of heat. It gives all of it out again as work on the piston, so $U$ and $T$ do not change. Ice that melts at \qty{0}{°C} takes in heat too, and stays at \qty{0}{°C} until it has melted. Chapter 4 measures that heat. And a body can warm with no heat at all, when work is done on it.
+Heat can go in while the temperature stays fixed. Let an ideal gas with $nRT = \qty{100}{J}$ expand slowly to twice its volume, in contact with a large body at its temperature. By @eq:hwk-isothermal-work of @sec:hwk-pv-work it takes in \qty{69.3}{J} of heat. It gives all of it out again as work on the piston, so $U$ and $T$ do not change. Ice that melts at \qty{0}{°C} takes in heat too, and stays at \qty{0}{°C} until it has melted. Chapter 4 measures that heat. And a body can warm with no heat at all, when work is done on it.
 :::
 
 ::: misconception mis:hwk-squeeze-cold (Squeezing a gas does not change its temperature)
-That holds only when the squeeze is slow and heat can leave. A fast squeeze gives the gas no time to lose heat, so the work goes into its internal energy. In @ex:hwk-pump the air of a pump warms from 20 to \qty{114}{°C} at half its volume. A diesel engine uses this. It squeezes air at \qty{20}{°C} to about an eighteenth of its volume, and by @eq:hwk-adiabat the air would reach \qty{931}{K}, or \qty{658}{°C}. Some heat leaks to the walls, yet the air stays hot enough to light the fuel without a spark.
+That holds only when the squeeze is slow and heat can leave. A fast squeeze gives the gas no time to lose heat, so the work goes into its internal energy. In @ex:hwk-pump of @sec:hwk-pv-work the air of a pump warms from 20 to \qty{114}{°C} at half its volume. A diesel engine uses this. It squeezes air at \qty{20}{°C} to about an eighteenth of its volume, and by @eq:hwk-adiabat the air would reach \qty{931}{K}, or \qty{658}{°C}. Some heat leaks to the walls, yet the air stays hot enough to light the fuel without a spark.
 :::
 
 ::: misconception mis:hwk-energy-lost (A ball that stops bouncing has lost its energy)

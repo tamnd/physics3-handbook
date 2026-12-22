@@ -17,7 +17,7 @@ Năm 1847, Joule trình bày kết quả đo bằng guồng cánh trước Hiệ
 :::
 
 ::: note {for=history}
-Calo đã xuất hiện ở @sec:hwk-joule: đó là nhiệt lượng làm một gam nước ấm lên một kelvin. Nhiệt dung của nước thay đổi chút ít theo nhiệt độ, nên trước đây từng có nhiều loại calo. Calo ở \qty{15}{°C} và calo trung bình từ 0 đến \qty{100}{°C} khác nhau ở chữ số thứ tư. Tên joule cho đơn vị năng lượng được chấp nhận năm 1889. Năm 1948, Hội nghị toàn thể về Cân đo lấy joule làm cả đơn vị của nhiệt lượng. Từ đó đương lượng cơ của nhiệt chỉ còn là phép đổi đơn vị, không còn là hằng số của tự nhiên.
+Calo đã xuất hiện ở @sec:hwk-joule: đó là nhiệt lượng làm một gam nước ấm lên một kelvin. Nhiệt dung của nước thay đổi chút ít theo nhiệt độ, nên trước đây từng có nhiều loại calo. Calo ở \qty{15}{°C} và calo trung bình từ 0 đến \qty{100}{°C} khác nhau ở chữ số thứ tư. Tên jun cho đơn vị năng lượng được chấp nhận năm 1889. Năm 1948, Hội nghị toàn thể về Cân đo lấy jun làm cả đơn vị của nhiệt lượng. Từ đó đương lượng cơ của nhiệt chỉ còn là phép đổi đơn vị, không còn là hằng số của tự nhiên.
 :::
 
 ## Đi tiếp về đâu
