@@ -12,8 +12,13 @@ So the extract has three parts:
      0 to 1 811 709 770 (one for each source of DR3). The sources with random_index < 40 000 000 are a random 2.21
      percent of the catalogue, and of the 100 pc sample. The query is exact, so a new run gives the same rows.
   2. The counts of the full sample on a grid of colour and absolute magnitude (a Hess diagram), for the sources with
-     parallax > 10 mas, parallax_over_error > 10 and a BP - RP colour. The counts are made by the archive; no row of
-     the catalogue is downloaded for this part. The absolute magnitude is M_G = G + 5 log10(parallax / mas) - 10,
+     parallax > 10 mas, a BP - RP colour, and the filters of the Hertzsprung-Russell diagrams of Gaia DR2 (Gaia
+     Collaboration, Babusiaux and others 2018, section 2.1 and appendix B): parallax_over_error > 10, flux over error
+     above 50 in G and 20 in BP and RP, the BP/RP excess factor between 1.0 + 0.015 (BP-RP)^2 and 1.3 + 0.06
+     (BP-RP)^2, more than 8 visibility periods, and their cut on the chi-square of the astrometric fit. Without them
+     a smear of faint sources with wrong BP and RP fluxes fills the space between the white dwarfs and the main
+     sequence. The counts are made by the archive; no row of the catalogue is downloaded for this part. The absolute
+     magnitude is M_G = G + 5 log10(parallax / mas) - 10,
      with no correction for dust (within 100 pc the dimming is a few hundredths of a magnitude) and no correction of
      the parallax zero point (about 0.02 mas, 0.2 percent of a parallax of 10 mas). A few sources have a BP - RP
      colour but no G magnitude; they have no M_G and are left out of the counts.
@@ -27,7 +32,15 @@ The queries:
            WHERE parallax > 10 AND random_index < 40000000
   HESS   = SELECT FLOOR(bp_rp * 40) AS ci, FLOOR((phot_g_mean_mag + 5 * LOG10(parallax) - 10) * 20) AS mi,
            COUNT(*) AS n FROM gaiadr3.gaia_source
-           WHERE parallax > 10 AND parallax_over_error > 10 AND bp_rp IS NOT NULL GROUP BY ci, mi
+           WHERE parallax > 10 AND parallax_over_error > 10 AND bp_rp IS NOT NULL
+           AND phot_g_mean_flux_over_error > 50 AND phot_rp_mean_flux_over_error > 20
+           AND phot_bp_mean_flux_over_error > 20
+           AND phot_bp_rp_excess_factor < 1.3 + 0.06 * POWER(bp_rp, 2)
+           AND phot_bp_rp_excess_factor > 1.0 + 0.015 * POWER(bp_rp, 2)
+           AND visibility_periods_used > 8
+           AND astrometric_chi2_al / (astrometric_n_good_obs_al - 5)
+               < 1.44 * GREATEST(1, EXP(-0.4 * (phot_g_mean_mag - 19.5)))
+           GROUP BY ci, mi
   COUNT  = SELECT FLOOR(LOG10(parallax_over_error) * 2) AS lq, COUNT(*) AS n FROM gaiadr3.gaia_source
            WHERE parallax > 10 [AND bp_rp IS NOT NULL] GROUP BY lq
 
@@ -48,8 +61,8 @@ DIR is a new, empty directory for the downloaded files, which are not in the rep
 extracts and compares their SHA-256 with SHA256SUMS (or writes SHA256SUMS if it is missing).
 
 Checks: 574 531 sources with parallax > 10 mas; the subset holds between 1.8 and 2.6 percent of them; every
-parallax of the subset is above 10 mas; the Hess diagram sums to the number of sources with parallax_over_error > 10
-and a colour.
+parallax of the subset is above 10 mas; the Hess diagram sums to fewer than the sources with parallax_over_error
+> 10 and a colour, and to more than half of them.
 """
 
 import csv
@@ -71,7 +84,11 @@ SAMPLE = ("SELECT source_id, ra, dec, parallax, parallax_error, phot_g_mean_mag,
           "bp_rp, ruwe FROM gaiadr3.gaia_source WHERE parallax > 10 AND random_index < " + str(LIMIT))
 HESS = ("SELECT FLOOR(bp_rp * 40) AS ci, FLOOR((phot_g_mean_mag + 5 * LOG10(parallax) - 10) * 20) AS mi, "
         "COUNT(*) AS n FROM gaiadr3.gaia_source WHERE parallax > 10 AND parallax_over_error > 10 "
-        "AND bp_rp IS NOT NULL GROUP BY ci, mi")
+        "AND bp_rp IS NOT NULL AND phot_g_mean_flux_over_error > 50 AND phot_rp_mean_flux_over_error > 20 "
+        "AND phot_bp_mean_flux_over_error > 20 AND phot_bp_rp_excess_factor < 1.3 + 0.06 * POWER(bp_rp, 2) "
+        "AND phot_bp_rp_excess_factor > 1.0 + 0.015 * POWER(bp_rp, 2) AND visibility_periods_used > 8 "
+        "AND astrometric_chi2_al / (astrometric_n_good_obs_al - 5) "
+        "< 1.44 * GREATEST(1, EXP(-0.4 * (phot_g_mean_mag - 19.5))) GROUP BY ci, mi")
 COUNT = ("SELECT FLOOR(LOG10(parallax_over_error) * 2) AS lq, COUNT(*) AS n FROM gaiadr3.gaia_source "
          "WHERE parallax > 10{extra} GROUP BY lq")
 
@@ -148,14 +165,17 @@ def main() -> None:
 
     hess = adql(HESS, os.path.join(d, "hess.csv"))
     n10 = sum(v for k, v in c_col.items() if k >= 2)
-    assert sum(int(r["n"]) for r in hess) == n10, (sum(int(r["n"]) for r in hess), n10)
+    n_hess = sum(int(r["n"]) for r in hess)
+    assert n10 / 2 < n_hess < n10, (n_hess, n10)
     no_g = sum(int(r["n"]) for r in hess if r["mi"] == "")
     assert no_g < 10, no_g
     cells = sorted((int(float(r["ci"])), int(float(r["mi"])), int(r["n"])) for r in hess if r["mi"] != "")
-    print(f"{n10} sources in the Hess diagram query, {no_g} of them with no G magnitude and left out")
-    outs.append(write("hess-100pc.csv", "# Counts of the sources with parallax > 10 mas, parallax_over_error > 10 and "
-                      "a BP-RP colour, in cells of bp_rp (0.025 mag) and M_G = G + 5 log10(parallax/mas) - 10 "
-                      "(0.05 mag), " + tag, ["bp_rp_lo", "mg_lo", "n"],
+    print(f"{n10} sources with parallax_over_error > 10 and a colour, {n_hess} of them pass the filters, "
+          f"{no_g} of these with no G magnitude and left out")
+    outs.append(write("hess-100pc.csv", "# Counts of the sources with parallax > 10 mas, a BP-RP colour and the "
+                      "filters of Gaia Collaboration, Babusiaux and others (2018) (parallax_over_error > 10 and the "
+                      "cuts on the photometry and the astrometric fit), in cells of bp_rp (0.025 mag) and M_G = G + "
+                      "5 log10(parallax/mas) - 10 (0.05 mag), " + tag, ["bp_rp_lo", "mg_lo", "n"],
                       [[f"{ci / 40:.3f}", f"{mi / 20:.2f}", str(n)] for ci, mi, n in cells]))
 
     sums = os.path.join(HERE, "SHA256SUMS")
