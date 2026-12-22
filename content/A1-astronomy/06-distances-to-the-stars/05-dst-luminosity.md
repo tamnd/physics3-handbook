@@ -28,14 +28,13 @@ The distance modulus $m_V - M_V$ of @eq:dst-distance-modulus against the distanc
 @eq:dst-distance-modulus holds only in space that dims nothing, the condition of @eq:tel-inverse-square. Dust between the stars dims and reddens their light, and near the plane of the Galaxy it takes about 1 magnitude in $V$ for each kiloparsec of path [@carroll2007, Section 12.1]. With a dimming of $A_X$ magnitudes on the way, the star looks fainter by $A_X$, and $m_X - M_X = 5 \log_{10}(d/\qty{10}{pc}) + A_X$. For the stars of this section, all within a few hundred parsecs, the text takes $A_X = 0$. Chapter 10 returns to the dust.
 
 The parallax gives the distance, and with it the absolute magnitude. By @eq:dst-parsec a star of parallax $\varpi$ in arcseconds is at $d = 1/\varpi$ parsecs (@sec:dst-parsec). Put this into @eq:dst-distance-modulus with no dust: $5 \log_{10}(d/\qty{10}{pc}) = -5 \log_{10} \varpi - 5$, and
-$$ M_X = m_X + 5 + 5 \log_{10} \varpi , \qquad \varpi \text{ in arcseconds} . $$
-A parallax measured with the standard error $\sigma_\varpi$ gives $M_X$ with the standard error $(5/\ln 10)\, \sigma_\varpi / \varpi = 2.17\, \sigma_\varpi/\varpi$ magnitudes. This rule holds when $\sigma_\varpi/\varpi$ is small, say below 0.1. For larger errors $1/\varpi$ itself is biased, @sec:dst-gaia.
+$$ M_X = m_X + 5 + 5 \log_{10} \varpi . $$
+Here $\varpi$ is in arcseconds. A parallax measured with the standard error $\sigma_\varpi$ gives $M_X$ with the standard error $(5/\ln 10)\, \sigma_\varpi / \varpi = 2.17\, \sigma_\varpi/\varpi$ magnitudes. This rule holds when $\sigma_\varpi/\varpi$ is small, say below 0.1. For larger errors $1/\varpi$ itself is biased, @sec:dst-gaia.
 
 ::: example ex:dst-sirius (The absolute magnitude of Sirius)
 Sirius A has $m_V = -1.46$ and the parallax $\varpi = \qty{0.37921}{″} \pm \qty{0.00158}{″}$ [@reyle2021]. Find its distance, its distance modulus and its absolute magnitude, with the uncertainty from the parallax.
 
-By @eq:dst-parsec, $d = 1/0.37921 = \qty{2.637}{pc}$, or 8.60 light-years. By @eq:dst-distance-modulus,
-<!-- phb:allow N002 the check reads log_10 as the natural log here; 5 log_10 0.2637 is -2.894 -->
+By @eq:dst-parsec, $d = \qty{1}{pc}/0.37921 = \qty{2.637}{pc}$, or 8.60 light-years. By @eq:dst-distance-modulus,
 $$ m_V - M_V = 5 \log_{10} 0.2637 = -2.894 , $$
 so $M_V = -1.46 + 2.894 = 1.43$. The relative error of the parallax is $0.00158/0.37921 = 0.0042$, so the error of $M_V$ is $2.17 \times 0.0042 = 0.009$, and $M_V = 1.43 \pm 0.01$. Sirius is nearer than 10 pc, so its modulus is negative: moved out to 10 pc it would fade by 2.89 magnitudes to $m_V = 1.43$, still a bright star.
 :::
@@ -47,8 +46,7 @@ The Sun is the one star whose distance we know best. Its apparent magnitude at 1
 ::: example ex:dst-sun-absolute (The absolute magnitude of the Sun)
 The Sun has $m_V = -26.76$ at 1 au (@sec:tel-magnitudes). One parsec is $648000/\pi$ au, exactly, by the definition of the IAU [@mamajek2015]. Find the absolute magnitude of the Sun in $V$.
 
-In parsecs, $\qty{1}{au} = \pi/648000 = \qty{4.848e-6}{pc}$, so $d/\qty{10}{pc} = 4.848 \times 10^{-7}$. By @eq:dst-distance-modulus,
-<!-- phb:allow N002 the check reads log_10 as the natural log here; 5 log_10 4.848e-7 is -31.572 -->
+In parsecs, $\qty{1}{au} = \qty{1}{pc} \times \pi/648000 = \qty{4.848e-6}{pc}$, so $d/\qty{10}{pc} = 4.848 \times 10^{-7}$. By @eq:dst-distance-modulus,
 $$ m_V - M_V = 5 \log_{10} \left( 4.848 \times 10^{-7} \right) = -31.572 , $$
 and $M_{V,\odot} = -26.76 + 31.572 = 4.81$. Seen from 10 pc, the Sun would be a star of magnitude 4.8. The eye would still see it in a dark sky, where its limit is about magnitude 6 [@fraknoi2022].
 :::
@@ -64,10 +62,11 @@ Both sides belong to one band. $L_X$ is the power that the star sends out in the
 ::: example ex:dst-procyon (The luminosity of Procyon)
 Procyon A has $m_V = 0.37$ and $\varpi = \qty{0.28456}{″} \pm \qty{0.00126}{″}$ [@reyle2021]. Find the power it sends out in the band $V$, and compare it with that of the Sun, in two ways. Take the zero point $F_{V,0} = \qty{3.24e-9}{W/m^2}$ and the flux of the Sun in $V$ at 1 au, $\qty{164}{W/m^2}$ (@sec:tel-magnitudes).
 
-From the flux. By @eq:tel-zero-point the flux of Procyon in $V$ is $F_V = \qty{3.24e-9}{W/m^2} \times 10^{-0.4 \times 0.37} = \qty{2.30e-9}{W/m^2}$. Its distance is $d = 1/0.28456 = \qty{3.514}{pc}$, or $3.514 \times 648000/\pi = \qty{7.248e5}{au}$, which is $7.248 \times 10^5 \times \const[4]{au} = \qty{1.084e17}{m}$. By @eq:tel-luminosity,
+From the flux. By @eq:tel-zero-point the flux of Procyon in $V$ is $F_V = \qty{3.24e-9}{W/m^2} \times 10^{-0.4 \times 0.37} = \qty{2.30e-9}{W/m^2}$. Its distance is $d = \qty{1}{pc}/0.28456 = \qty{3.514}{pc}$, or $3.514 \times 648000/\pi = 7.248 \times 10^5$ au, which is $7.248 \times 10^5 \times \const[4]{au} = \qty{1.084e17}{m}$. By @eq:tel-luminosity,
 $$ L_V = 4\pi d^2 F_V = 4\pi \times (\qty{1.084e17}{m})^2 \times \qty{2.30e-9}{W/m^2} = \qty{3.40e26}{W} . $$
 The same rule for the Sun gives $L_{V,\odot} = 4\pi \times (\const[4]{au})^2 \times \qty{164}{W/m^2} = \qty{4.61e25}{W}$. The ratio is 7.4.
 
+<!-- phb:allow N002 the check reads log_10 as the natural log here; 0.37 - 5 log_10 0.3514 is 2.64 -->
 From the absolute magnitude. By @eq:dst-distance-modulus, $M_V = 0.37 - 5 \log_{10} 0.3514 = 0.37 + 2.27 = 2.64$. By @eq:dst-absolute-luminosity,
 $$ \frac{L_V}{L_{V,\odot}} = 10^{-0.4 (2.64 - 4.81)} = 10^{0.868} = 7.4 . $$
 Both ways agree: Procyon sends out 7.4 times as much light in $V$ as the Sun. The luminosity goes as $d^2$, so the 0.44 percent error of the parallax gives an error of 0.9 percent in $L_V$.

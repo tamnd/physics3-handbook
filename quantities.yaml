@@ -3791,6 +3791,21 @@
   dim: M L^2 T^-3
   unit: W
   home: A1/06-distances-to-the-stars
+- symbol: F_X
+  name: flux in the band X
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_{X,10}
+  name: flux in the band X at 10 parsecs
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: F_{V,0}
+  name: zero point of the band V
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
 - symbol: F_V
   name: flux in the band V
   dim: M T^-3

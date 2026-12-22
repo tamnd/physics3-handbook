@@ -27,7 +27,7 @@ In the Hipparcos catalogue Antares has $m_V = 1.06$ [@esa1997] and the parallax 
 :::
 
 ::: figure fig:dst-exr-antares {fig=a1-06-exr-antares width=0.8}
-The distance $d = 1/\varpi$ against the parallax for Antares (@exr:dst-antares). The shaded band is the parallax of $\qty{5.89}{mas}$ plus and minus its error of $\qty{1.00}{mas}$ [@vanleeuwen2007], and the dashed lines carry its ends and its middle to the distance axis.
+The distance $d = 1/\varpi$ against the parallax for Antares (@exr:dst-antares). The shaded band is the parallax of $\qty{0.00589}{″}$ plus and minus its error of $\qty{0.00100}{″}$ [@vanleeuwen2007], and the dashed lines carry its ends and its middle to the distance axis.
 :::
 
 ::: exercise exr:dst-dust (Dust and the distance modulus) {level=3 kind=derivation}

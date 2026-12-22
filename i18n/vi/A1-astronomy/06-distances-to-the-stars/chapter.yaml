@@ -1,0 +1,12 @@
+# A1 chapter 6, sections 05 and 07 (part C)
+title: Khoảng cách đến các ngôi sao
+budget: 48
+concepts: [absolute-magnitude, distance-modulus]
+figures: [a1-06-modulus, a1-06-neighbourhood, a1-06-absolute-apparent, a1-06-mis-constellations, a1-06-exr-sun-limit, a1-06-exr-antares, a1-06-exr-dust]
+sims: []
+data: [nearby-stars]
+sources: [esa1997, vanleeuwen2007, reyle2021, mamajek2015, carroll2007, fraknoi2022, hoffleit1991]
+source: content/A1-astronomy/06-distances-to-the-stars/chapter.yaml
+source_hash: "5322880e"
+translator: agent:m1ch12
+reviewed_by: ""

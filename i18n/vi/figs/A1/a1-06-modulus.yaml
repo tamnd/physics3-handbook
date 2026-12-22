@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-06-modulus.py in Vietnamese.
+'Proxima': 'Proxima'
+'Sirius': 'Sirius'
+'Vega': 'Vega'
+'Aldebaran': 'Aldebaran'
+'Betelgeuse': 'Betelgeuse'
+'Deneb': 'Deneb'
+'A graph of the distance modulus, m minus M, from minus 5 to 15 magnitudes, against the distance on a log scale from 1 parsec to 10 kiloparsecs. It is a straight line: minus 5 at 1 parsec, 0 at 10 parsecs, 5 at 100 parsecs, 10 at 1 kiloparsec and 15 at 10 kiloparsecs. Six stars sit on the line: Proxima at 1.3 parsecs, Sirius at 2.6, Vega at 7.7, Aldebaran at 20, Betelgeuse at 153 and Deneb at 433. Horizontal error bars from the parallax errors are hidden by the dots for the near stars and grow for the far ones, to 380 to 503 parsecs for Deneb.': 'Đồ thị môđun khoảng cách, m trừ M, từ âm 5 đến 15 cấp sao, theo khoảng cách trên thang lôgarit từ 1 parsec đến 10 kiloparsec. Nó là một đường thẳng: âm 5 ở 1 parsec, 0 ở 10 parsec, 5 ở 100 parsec, 10 ở 1 kiloparsec và 15 ở 10 kiloparsec. Sáu ngôi sao nằm trên đường thẳng: Proxima ở 1,3 parsec, Sirius ở 2,6, Vega ở 7,7, Aldebaran ở 20, Betelgeuse ở 153 và Deneb ở 433. Các thanh sai số nằm ngang từ sai số thị sai bị các chấm che khuất với các sao gần và dài ra với các sao xa, đến 380 tới 503 parsec với Deneb.'

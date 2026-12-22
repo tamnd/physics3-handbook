@@ -25,7 +25,7 @@ The distances of the stars are far outside daily life, and wrong ideas about the
 :::
 
 ::: misconception mis:dst-constellations (A constellation is a group of stars)
-"The stars of a constellation are close together in space." A constellation is a pattern of directions, seen from one place. The three stars of the belt of Orion look side by side, but Mintaka is about 212 pc away, Alnitak about 226 pc and Alnilam about 606 pc [@vanleeuwen2007], @fig:dst-mis-constellations. Five stars of the Big Dipper do lie between 24 and 27 pc, but Dubhe and Alkaid, at its two ends, are farther. Seen from another star, the patterns would change.
+"The stars of a constellation are close together in space." A constellation is a pattern of directions, seen from one place. The three stars of the belt of Orion look side by side, but Mintaka is about 212 pc away, Alnitak about 226 pc and Alnilam about 606 pc [@vanleeuwen2007], @fig:dst-mis-constellations. Five stars of the Big Dipper do lie between 24 and 27 pc, but Dubhe and Alkaid, at its two ends, are farther. The parallax of @sec:dst-parallax gives each of these distances. Seen from another star, the patterns would change.
 :::
 
 ::: figure fig:dst-mis-constellations {fig=a1-06-mis-constellations width=1}

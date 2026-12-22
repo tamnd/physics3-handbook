@@ -18,7 +18,7 @@ title: Solutions
 :::
 
 ::: solution exr:dst-vega
-(a) $d = 1/0.13023 = \qty{7.679}{pc}$, and $7.679 \times 3.2616 = \qty{25.04}{ly}$. (b) By @eq:dst-distance-modulus, $m_V - M_V = 5 \log_{10} 0.7679 = -0.574$, so $M_V = 0.03 + 0.574 = 0.604$. The error of the parallax gives $2.17 \times 0.00036/0.13023 = 0.006$ magnitude. (c) By @eq:dst-absolute-luminosity, $L_V/L_{V,\odot} = 10^{-0.4 \times (0.604 - 4.81)} = 10^{1.683} = 48$. Vega sends out about 48 times as much light in $V$ as the Sun.
+(a) $d = 1/0.13023 = \qty{7.679}{pc}$, and $7.6787 \times 3.2616 = \qty{25.04}{ly}$. (b) By @eq:dst-distance-modulus, $m_V - M_V = 5 \log_{10} 0.7679 = -0.574$, so $M_V = 0.03 + 0.574 = 0.604$. The error of the parallax gives $2.17 \times 0.00036/0.13023 = 0.006$ magnitude. (c) By @eq:dst-absolute-luminosity, $L_V/L_{V,\odot} = 10^{-0.4 \times (0.604 - 4.81)} = 10^{1.683} = 48$. Vega sends out about 48 times as much light in $V$ as the Sun.
 :::
 
 ::: answer exr:dst-sun-limit
@@ -35,7 +35,6 @@ title: Solutions
 
 ::: solution exr:dst-alpha-cen
 (a) $d = 1/0.7430 = \qty{1.346}{pc}$, and $5 \log_{10} 0.1346 = -4.35$. (b) $M_V = -0.01 + 4.35 = 4.34$ for A and $M_V = 1.33 + 4.35 = 5.68$ for B. (c) $10^{-0.4 \times (4.34 - 4.81)} = 10^{0.188} = 1.54$ for A, and $10^{-0.4 \times (5.68 - 4.81)} = 10^{-0.348} = 0.45$ for B. The ratio is $10^{0.4 \times 1.34} = 3.4$, the same as the ratio of the apparent fluxes, because the two stars are at the same distance. A is a little brighter than the Sun and B a little fainter. (d) From the pair, $M_V = -0.29 + 4.35 = 4.06$. From A and B, @eq:tel-sum gives
-<!-- phb:allow N002 the check reads log_10 as the natural log here; -2.5 log_10 (0.0183 + 0.0053) is 4.06 -->
 $$ M_V = -2.5 \log_{10} \left( 10^{-0.4 \times 4.34} + 10^{-0.4 \times 5.68} \right) = -2.5 \log_{10} (0.0183 + 0.0053) = 4.06 . $$
 The two agree, because the modulus adds the same number to every magnitude of the pair.
 :::

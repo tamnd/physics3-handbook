@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="186.17pt" viewBox="0 0 301.77 186.17">
-<!-- figure a1-06-exr-antares from figs/A1/a1-06-exr-antares.py, function antares; no label -->
-<metadata id="m3-figure">{"name": "a1-06-exr-antares", "source": "figs/A1/a1-06-exr-antares.py", "function": "antares", "labels": [], "sha256": "888e4f545bc8fcb31a00d57e355f2223effc49dac207ac9d2486508f63e4ffe2", "alt": "A graph of distance in parsecs, from 0 to 340, against parallax from 3 to 9 milliarcseconds: a curve that falls steeply at small parallax and flattens at large parallax. A shaded band covers the parallaxes from 4.89 to 6.89, and dashed lines carry 4.89, 5.89 and 6.89 up to the curve and across to the distance axis, at 204.5, 169.8 and 145.1 parsecs. The upper gap, 34.7 parsecs, is wider than the lower gap, 24.7 parsecs."}</metadata>
+<!-- figure a1-06-exr-antares from figs/A1/a1-06-exr-antares.py, function antares; fig:dst-exr-antares -->
+<metadata id="m3-figure">{"name": "a1-06-exr-antares", "source": "figs/A1/a1-06-exr-antares.py", "function": "antares", "labels": ["fig:dst-exr-antares"], "sha256": "888e4f545bc8fcb31a00d57e355f2223effc49dac207ac9d2486508f63e4ffe2", "alt": "A graph of distance in parsecs, from 0 to 340, against parallax from 3 to 9 milliarcseconds: a curve that falls steeply at small parallax and flattens at large parallax. A shaded band covers the parallaxes from 4.89 to 6.89, and dashed lines carry 4.89, 5.89 and 6.89 up to the curve and across to the distance axis, at 204.5, 169.8 and 145.1 parsecs. The upper gap, 34.7 parsecs, is wider than the lower gap, 24.7 parsecs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

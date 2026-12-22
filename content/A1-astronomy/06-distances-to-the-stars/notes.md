@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The first parallaxes of stars were measured in 1838, by Friedrich Bessel and others [@fraknoi2022, Section 19.2]. Only then could an apparent magnitude be turned into the light that a star sends out. For a century and a half the parallaxes came from the ground. The satellite Hipparcos, launched in 1989, measured them from above the air [@fraknoi2022, Section 19.2]. Its catalogue of 1997 gave parallaxes, magnitudes and spectral types for 118 218 stars [@esa1997], and van Leeuwen reduced its measurements again in 2007 [@vanleeuwen2007]. The bright stars of @sec:dst-luminosity and @sec:dst-misconceptions take their parallaxes from this new reduction.
+The first parallaxes of stars were measured in 1838, by Friedrich Bessel and others [@fraknoi2022, Section 19.2]. Only then could an apparent magnitude be turned into the light that a star sends out. For a century and a half the parallaxes came from the ground. The satellite Hipparcos, launched in 1989, measured them from above the air [@fraknoi2022, Section 19.2]. Its catalogue of 1997 gave parallaxes, magnitudes and spectral types for 118218 stars [@esa1997], and van Leeuwen reduced its measurements again in 2007 [@vanleeuwen2007]. The bright stars of @sec:dst-luminosity and @sec:dst-misconceptions take their parallaxes from this new reduction.
 
 ## Uses today
 

@@ -528,6 +528,9 @@ luminosity in the band X: độ trưng trong dải X
 luminosity in the band V: độ trưng trong dải V
 luminosity of the Sun in the band X: độ trưng của Mặt Trời trong dải X
 luminosity of the Sun in the band V: độ trưng của Mặt Trời trong dải V
+flux in the band X: thông lượng trong dải X
+flux in the band X at 10 parsecs: thông lượng trong dải X ở 10 parsec
+zero point of the band V: điểm không của dải V
 flux in the band V: thông lượng trong dải V
 dimming by dust in the band X, in magnitudes: độ suy giảm do bụi trong dải X, tính bằng cấp sao
 dimming by dust in the band V, in magnitudes: độ suy giảm do bụi trong dải V, tính bằng cấp sao
