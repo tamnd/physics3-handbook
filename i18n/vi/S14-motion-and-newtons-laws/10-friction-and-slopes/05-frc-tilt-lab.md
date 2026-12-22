@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: khi nào vật trượt?"
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/05-frc-tilt-lab.md
-source_hash: "f645610e"
+source_hash: "333b7766"
 translator: agent
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Bảng thứ nhất cho năm lần trượt trên mặt gỗ trần. Mỗi cặp
 
 Năm tỉ số trên gỗ không bằng nhau. Tỉ số nào là $\mu_s$? Không tỉ số riêng lẻ nào cả. Trung bình của năm tỉ số là giá trị tốt nhất, và nửa khoảng biến thiên của chúng cho độ bất định, @ex:frc-lab-mu.
 
-Bảng thứ hai cho tỉ số $h/d$ của cả bốn loạt, với trung bình và kết quả của mỗi loạt.
+Bảng thứ hai cho tỉ số $h/d$ của cả bốn loạt, với trung bình và kết quả của mỗi loạt, và @fig:frc-lab-slips vẽ chúng.
 
 | loạt | lần 1 | lần 2 | lần 3 | lần 4 | lần 5 | trung bình | $\mu_s$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Tìm $\mu_s$ giữa bìa sách và mặt gỗ, kèm độ bất định, từ n�
 *Ước lượng.* Năm tỉ số nằm trong khoảng từ 0,33 tới 0,36. Vậy $\mu_s$ gần 0,35, và chính xác tới khoảng 0,02.
 
 *Kết quả.* Tổng của năm tỉ số là 1,726, nên trung bình của chúng là $1{,}726 / 5 = 0{,}3452$. Tỉ số lớn nhất là 0,361 và nhỏ nhất là 0,326, nên khoảng biến thiên là 0,035. Nửa khoảng biến thiên là 0,0175, làm tròn thành 0,02. Làm tròn trung bình tới cùng hàng thập phân:
-$$ \mu_s = 0{,}35 \pm 0{,}02 . $$
+$$ \mu_s = 0.35 \pm 0.02 . $$
 
 Kiểm tra: $h$ và $d$ đều tính bằng mét, nên tỉ số của chúng không có đơn vị, đúng như hệ số ma sát phải thế. Trung bình nằm giữa tỉ số nhỏ nhất và tỉ số lớn nhất.
 :::

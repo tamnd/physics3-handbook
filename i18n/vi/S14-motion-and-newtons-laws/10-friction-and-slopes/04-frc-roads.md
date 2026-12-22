@@ -62,7 +62,7 @@ Bộ luật Giao thông Đường bộ Anh cho quãng đường phanh ở mỗi 
 *Kết quả.* Quãng đường phanh là $\Delta x = v^2/(2a)$, nên
 $$ a = \frac{v^2}{2\,\Delta x} = \frac{(\qty{31.29}{m/s})^2}{2 \times \qty{75}{m}} = \qty{6.527}{m/s^2}. $$
 Theo @eq:frc-braking, hệ số ma sát là
-$$ \frac{a}{g} = \frac{\qty{6.527}{m/s^2}}{\qty{9.81}{m/s^2}} = 0{,}6653. $$
+$$ \frac{a}{g} = \frac{\qty{6.527}{m/s^2}}{\qty{9.81}{m/s^2}} = 0.6653. $$
 
 Làm tròn tới hai chữ số, như quãng đường \qty{75}{m}, gia tốc hãm là \qty{6.5}{m/s^2} và hệ số ma sát là 0,67, gần với ước lượng.
 

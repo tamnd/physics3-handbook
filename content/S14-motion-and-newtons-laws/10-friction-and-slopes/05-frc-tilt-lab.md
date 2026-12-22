@@ -49,7 +49,7 @@ The first table gives the five slips on bare wood. Each pair of readings passes 
 
 The five ratios on wood are not equal. Which of them is $\mu_s$? No single one: the mean of the five is the best value, and half their range gives its uncertainty, @ex:frc-lab-mu.
 
-The second table gives the ratio $h/d$ of all four sets, with the mean and the result of each set.
+The second table gives the ratio $h/d$ of all four sets, with the mean and the result of each set, and @fig:frc-lab-slips plots them.
 
 | set | slip 1 | slip 2 | slip 3 | slip 4 | slip 5 | mean | $\mu_s$ |
 | --- | --- | --- | --- | --- | --- | --- | --- |

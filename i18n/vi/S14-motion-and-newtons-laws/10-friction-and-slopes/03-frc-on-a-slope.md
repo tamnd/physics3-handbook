@@ -34,7 +34,7 @@ $$ F_{f,s} = F_g \frac{h}{L} = \qty{11.772}{N} \approx \qty{12}{N} , $$
 hướng lên dốc. Theo phương vuông góc với mặt dốc, phản lực pháp tuyến cân bằng với thành phần còn lại:
 $$ F_N = F_g \frac{d}{L} = \qty{15.696}{N} \approx \qty{16}{N} . $$
 Theo @eq:frc-static, lực ma sát nghỉ chỉ lớn được như vậy khi $F_{f,s} \le \mu_s F_N$. Vậy $\mu_s$ phải ít nhất bằng
-$$ \frac{F_{f,s}}{F_N} = \frac{h}{d} = 0{,}75 . $$
+$$ \frac{F_{f,s}}{F_N} = \frac{h}{d} = 0.75 . $$
 
 Đơn vị: các lực tính bằng niutơn, và tỉ số của hai lực không có đơn vị, đúng như hệ số ma sát phải thế.
 
