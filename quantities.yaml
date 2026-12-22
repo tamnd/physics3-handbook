@@ -3365,6 +3365,79 @@
   unit: V/T
   home: E1/07-magnetic-field
 
+# E3 Optics, chapter 1, What light is
+
+- symbol: '\alpha_\odot'
+  name: 'angle of the Sun''s disc'
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: 'h'
+  name: height of an object
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'h'''
+  name: height of an image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'
+  name: distance of an object from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'd'''
+  name: distance of a screen from a pinhole
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'a'
+  name: width of a hole or a slit
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'b'
+  name: blur of a pinhole image
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'N'
+  name: number of teeth of a wheel
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'f'
+  name: rate of a toothed wheel
+  dim: T^-1
+  unit: s^{-1}
+  home: E3/01-what-light-is
+- symbol: 'L'
+  name: distance to the far mirror
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\omega'
+  name: angular speed of a turning mirror
+  dim: T^-1
+  unit: rad/s
+  home: E3/01-what-light-is
+- symbol: '\theta'
+  name: angle
+  dim: 1
+  unit: rad
+  home: E3/01-what-light-is
+- symbol: '\nu'
+  name: frequency of light
+  dim: T^-1
+  unit: Hz
+  home: E3/01-what-light-is
+
 # A1 Astronomy
 
 - symbol: h

@@ -1058,47 +1058,6 @@
     vi: mô hình sóng
   home: E3/01-what-light-is/03-lit-waves
   prerequisites: [interference, diffraction, ray-model-of-light]
-- id: irradiance
-  term:
-    en: irradiance
-    vi: độ rọi năng lượng
-  home: E3/01-what-light-is
-  prerequisites: [intensity-of-wave, poynting-vector]
-- id: square-law-detector
-  term:
-    en: square-law detector
-  forms:
-    en: [square-law detectors]
-  home: E3/01-what-light-is
-  prerequisites: [irradiance]
-- id: refractive-index
-  term:
-    en: refractive index
-    vi: chiết suất
-  forms:
-    en: [refractive indices]
-  home: E3/01-what-light-is
-  prerequisites: [speed-of-light, wave-speed]
-- id: optical-path-length
-  term:
-    en: optical path length
-    vi: quang lộ
-  forms:
-    en: [optical path lengths]
-  home: E3/01-what-light-is
-  prerequisites: [refractive-index]
-- id: illuminance
-  term:
-    en: illuminance
-    vi: độ rọi
-  home: E3/01-what-light-is
-  prerequisites: [irradiance]
-- id: luminous-efficacy
-  term:
-    en: luminous efficacy
-    vi: hiệu suất phát sáng
-  home: E3/01-what-light-is
-  prerequisites: [illuminance, irradiance]
 - id: law-of-reflection
   term:
     en: law of reflection
@@ -1110,19 +1069,19 @@
     en: refraction
     vi: sự khúc xạ ánh sáng
   home: E3/02-reflection-refraction
-  prerequisites: [refractive-index]
+  prerequisites: [ray-model-of-light, wave-model-of-light]
 - id: snells-law
   term:
     en: "Snell's law"
     vi: định luật khúc xạ ánh sáng
   home: E3/02-reflection-refraction
-  prerequisites: [refraction, refractive-index]
+  prerequisites: [refraction]
 - id: principle-of-least-time
   term:
     en: principle of least time
     vi: nguyên lý Fermat
   home: E3/02-reflection-refraction
-  prerequisites: [optical-path-length]
+  prerequisites: [snells-law, light-time]
 - id: apparent-depth
   term:
     en: apparent depth
@@ -1236,7 +1195,7 @@
     en: chromatic aberration
     vi: sắc sai
   home: E3/03-lenses-mirrors
-  prerequisites: [focal-length, refractive-index]
+  prerequisites: [focal-length]
 - id: accommodation
   term:
     en: accommodation
@@ -1348,7 +1307,7 @@
     en: birefringence
     vi: lưỡng chiết
   home: E3/05-polarization
-  prerequisites: [refractive-index, linear-polarization]
+  prerequisites: [linear-polarization]
 - id: optic-axis
   term:
     en: optic axis
@@ -1390,13 +1349,13 @@
     en: reflectance
     vi: độ phản xạ
   home: E3/06-fresnel
-  prerequisites: [fresnel-equations, irradiance]
+  prerequisites: [fresnel-equations]
 - id: transmittance
   term:
     en: transmittance
     vi: độ truyền qua
   home: E3/06-fresnel
-  prerequisites: [fresnel-equations, irradiance]
+  prerequisites: [fresnel-equations]
 - id: brewster-angle
   term:
     en: Brewster angle
@@ -1420,7 +1379,7 @@
     en: two-beam interference
     vi: giao thoa hai chùm
   home: E3/07-interference
-  prerequisites: [interference, irradiance]
+  prerequisites: [interference]
 - id: fringe-visibility
   term:
     en: fringe visibility
@@ -1444,7 +1403,7 @@
     en: thin-film interference
     vi: giao thoa trên bản mỏng
   home: E3/07-interference
-  prerequisites: [amplitude-division, optical-path-length]
+  prerequisites: [amplitude-division]
 - id: newtons-rings
   term:
     en: "Newton's rings"
@@ -1744,7 +1703,7 @@
     en: Lorentz oscillator model
     vi: mẫu dao động tử Lorentz
   home: E3/13-light-in-matter
-  prerequisites: [driven-oscillator, refractive-index]
+  prerequisites: [driven-oscillator]
 - id: complex-refractive-index
   term:
     en: complex refractive index
@@ -1782,13 +1741,13 @@
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
   home: E3/13-light-in-matter
-  prerequisites: [complex-refractive-index, irradiance]
+  prerequisites: [complex-refractive-index]
 - id: group-index
   term:
     en: group index
     vi: chiết suất nhóm
   home: E3/13-light-in-matter
-  prerequisites: [group-velocity, refractive-index]
+  prerequisites: [group-velocity]
 - id: plasma-frequency
   term:
     en: plasma frequency

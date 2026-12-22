@@ -16,7 +16,7 @@ The edge of a flat roof \qty{4.0}{m} above a floor, with the Sun high. The rays 
 :::
 :::
 
-::: exercise exr:lit-camera-obscura {level=2 kind=context-rich}
+::: exercise exr:lit-camera-obscura {level=2 kind=context}
 You want to watch a partial eclipse of the Sun safely, with a pinhole camera made from a long cardboard box. You would like an image of the Sun at least \qty{10}{mm} across, so that you can see the bite that the Moon takes out of it. (a) How long must the box be? (b) Choose the size of the hole, using @eq:lit-pinhole-blur for green light, and find the blur. Is the bite still clear? (c) The image is faint. Estimate how much of the light of the Sun that falls on the hole reaches each square millimetre of the image, compared with the sunlight on a white card outside the box. What can you do to see it better?
 :::
 
