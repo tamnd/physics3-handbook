@@ -61,7 +61,7 @@ The point dipole gives $U = pV'(0) = pV_0/a = \qty{2.0e-8}{J}$. The two differ b
 :::
 
 ::: figure fig:dlt-dipole {fig=f4-04-dipole width=1}
-The dipole as the derivative of a delta. (a) Pairs of charges $\pm q$ with the fixed moment $p = qd = 1$ and the separations $d = 0.8$, $0.4$ and $0.2$. Each charge is a Gaussian pulse of the width $0.05$, and the ink curve is $-p\,\delta_\varepsilon'$. (b) The energy of the pair of @ex:dlt-dipole in the field of a sine, as a fraction of $pV_0/a$, against $d/a$ (series 1). The point dipole is at $1$ (dashed), and the pair of the example at $d/a = 0.2$ (dot). In the moving figure, the slider sets $d$, and the pair closes on the shape of $-p\,\delta'$.
+The dipole as the derivative of a delta. (a) Pairs of charges $\pm q$ with the fixed moment $p = qd = 1$ and the separations $d = 0.4$, $0.2$ and $0.1$. Each charge is a Gaussian pulse of the width $0.05$, and the ink curve is $-p\,\delta_\varepsilon'$. (b) The energy of the pair of @ex:dlt-dipole in the field of a sine, as a fraction of $pV_0/a$, against $d/a$ (series 1). The point dipole is at $1$ (dashed), and the pair of the example at $d/a = 0.2$ (dot). In the moving figure, the slider sets $d$, and the pair closes on the shape of $-p\,\delta'$.
 :::
 
 Math 3.0 builds the rest of the theory, with the proofs, in math3:N7 and math3:N8. A physicist needs three rules from this section. A distribution acts on test functions, and two distributions are equal when they act alike. A derivative moves onto the test function with a minus sign.
