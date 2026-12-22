@@ -13,11 +13,11 @@ The partial sums of the series of $\ln(1 + x)$ against the number of terms from 
 :::
 
 ::: misconception mis:ser-small-angle-ninety (The small-angle rule holds for any angle below 90 degrees)
-The rule $\sin\theta \approx \theta$ has an error that grows as $\theta^2/6$. It is good to 1 percent up to $14^\circ$, and it is 4.7 percent off at $30^\circ$ (@ex:ser-one-percent). For the period of a pendulum the limit of 1 percent is near $23^\circ$; at $60^\circ$ the period is 7.3 percent longer than $T_0$, and at $90^\circ$ 18 percent (@sec:ser-pendulum). No angle is small in itself: the accuracy you need sets the limit.
+The rule $\sin\theta \approx \theta$ has an error that grows as $\theta^2/6$. It is good to 1 percent up to $14^\circ$, and it is 4.7 percent off at $30^\circ$ (@ex:ser-one-percent). For the period of a pendulum the limit of 1 percent is near $23^\circ$. At $60^\circ$ the period is 7.3 percent longer than $T_0$, and at $90^\circ$ 18 percent (@sec:ser-pendulum). No angle is small in itself: the accuracy you need sets the limit.
 :::
 
 ::: misconception mis:ser-first-order-wrong (A first-order formula is wrong)
-A formula to first order is not wrong; it is right to a known accuracy, and the next term tells you which. The first-order $g$ at the height of the ISS is 1.2 percent low, and the size of the next term, $3(h/R)^2 = 1.2$ percent, says so before you compute the exact value (@ex:ser-iss-gravity). For a car, the first correction to Newton's kinetic energy is 7.5 parts in $10^{15}$ (@ex:ser-car-energy). Most formulas of physics are first-order formulas, and they are good because the error is known (@sec:ser-error).
+A formula to first order is not wrong. It is right to a known accuracy, and the next term tells you which. The first-order $g$ at the height of the ISS is 1.2 percent low, and the size of the next term, $3(h/R)^2 = 1.2$ percent, says so before you compute the exact value (@ex:ser-iss-gravity). For a car, the first correction to Newton's kinetic energy is 7.5 parts in $10^{15}$ (@ex:ser-car-energy). Most formulas of physics are first-order formulas, and they are good because the error is known (@sec:ser-error).
 :::
 
 ::: misconception mis:ser-parameter-units (A small parameter can have units)

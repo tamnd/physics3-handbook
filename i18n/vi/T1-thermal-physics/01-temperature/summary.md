@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/01-temperature/summary.md
-source_hash: "37c45495"
+source_hash: "9fd6120a"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,9 @@ reviewed_by: ""
 - Một tính chất nhiệt kế, như chiều dài của một cột chất lỏng, điện trở của bạch kim, hiệu điện thế của một cặp nhiệt điện hay áp suất của một chất khí, cho một thang hai điểm, $\theta_X = \qty{100}{°C} \times (X - X_0)/(X_{100} - X_0)$. Các tính chất khác nhau cho các thang khớp nhau tại các điểm cố định và không khớp nhau ở giữa chúng: ở \qty{50.00}{°C}, một cảm biến bạch kim chỉ \qty{50.37}{°C}, một cặp nhiệt điện loại K chỉ \qty{49.39}{°C} và một điện trở nhiệt chỉ 91,2 trên thang tuyến tính. Nước không dùng được làm chất lỏng nhiệt kế ở gần cực đại khối lượng riêng của nó tại \qty{3.98}{°C}.
 - Một nhiệt kế khí đẳng tích cho số đọc $T^* = T_\mathrm{tp}\,p/p_\mathrm{tp}$ với một điểm cố định, điểm ba của nước tại $T_\mathrm{tp} = \qty{273.16}{K}$. Các số đọc của nó phụ thuộc một chút vào chất khí và vào lượng khí nạp, và ở giới hạn lượng khí nạp bằng không, chúng khớp nhau với mọi chất khí. Giới hạn đó là thang nhiệt độ khí lí tưởng. Hai lần nạp nitơ cho nhiệt độ của một bể là \qty{373.150}{K}.
 - Áp suất của một chất khí ở thể tích cố định theo nhiệt độ Celsius là một đường thẳng gặp không tại \qty{-273.15}{°C}, độ không tuyệt đối. Hai số đọc của một bình kín, với đồng hồ đo chính xác đến \qty{0.3}{kPa}, cho $-273 \pm 4$ °C. Thomson lập ra thang tuyệt đối năm 1848. Điểm ba của nước được ấn định ở \qty{273.16}{K} năm 1954, và từ năm 2019 kelvin dựa trên giá trị chính xác của $k_\mathrm{B}$. Nhiệt độ Celsius là $\theta = T - \qty{273.15}{K}$. Thang nhiệt độ quốc tế 1990 thực hiện kelvin bằng các điểm cố định và các nhiệt kế bạch kim.
+- Động năng trung bình của một phân tử khí là $\tfrac32 k_\mathrm{B} T$, với mọi chất khí, nên nhiệt độ đo năng lượng của chuyển động hỗn loạn của các phân tử, và $k_\mathrm{B}$ đổi kelvin ra jun. Ở \qty{20}{°C}, năng lượng nhiệt $k_\mathrm{B}T$ là \qty{4.05e-21}{J}, khoảng $\tfrac{1}{40}$ eV. Nhiệt độ trong tự nhiên trải trên 17 bậc của mười, từ một khí nguyên tử ở \qty{0.45}{nK} đến lõi Mặt Trời ở \qty{1.57e7}{K}. Một phân tử riêng lẻ không có nhiệt độ, và chuyển động của cả khối khí không làm tăng nhiệt độ.
+- Thực hành: một bình kín có cảm biến áp suất và đầu đo, đọc từ \qty{70}{°C} xuống đến nước đá đang tan, cho một đường thẳng gặp không tại $-275{,}1 \pm 0{,}9$ °C. Trong nước đá, hơi nước ngưng tụ và số đọc rơi xuống dưới đường thẳng; sự nở của thủy tinh dời điểm không đi \qty{-2.7}{K}. Tính cả sai số của đầu đo, kết quả là $-272{,}4 \pm 2{,}3$ °C.
+- Nhiệt độ không phải là nhiệt lượng chứa trong một vật: một cốc nước ở \qty{90}{°C} truyền nhiệt cho một bồn tắm ở \qty{40}{°C} có phần năng lượng thêm vào gấp 170 lần của cốc. Không độ Celsius là một lựa chọn, độ không tuyệt đối là một giới hạn mà không phòng thí nghiệm nào đạt tới, và tỉ số của hai nhiệt độ chỉ có nghĩa trên thang kelvin.
 
 ## Kí hiệu
 
@@ -33,3 +36,4 @@ reviewed_by: ""
 | $T$ | nhiệt độ nhiệt động lực học | @sec:tem-gas-thermometer |
 | $\theta$ | nhiệt độ Celsius | @sec:tem-absolute-zero |
 | $\theta_0$ | nhiệt độ Celsius tại đó đường thẳng của một chất khí gặp áp suất bằng không | @sec:tem-absolute-zero |
+| $k_\mathrm{B}$ | hằng số Boltzmann | @sec:tem-molecules |

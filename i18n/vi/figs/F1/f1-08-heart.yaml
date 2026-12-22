@@ -1,0 +1,8 @@
+# The labels of figs/F1/f1-08-heart.py in Vietnamese.
+'$m$ (kg)': '$m$ (kg)'
+'$f$ (min$^{-1}$)': '$f$ (phút$^{-1}$)'
+'mouse': 'chuột nhắt'
+'person': 'người'
+'elephant': 'voi'
+'blue whale': 'cá voi xanh'
+'A graph on log axes of the heart rate f in beats per minute, from 3 to 1500 up, against the mass m in kilograms, from 0.01 to one million across. A straight line in the accent falls from about 750 at 0.01 kg to about 5 at one million kilograms. Four dots on the line are marked mouse, near 600, person, near 70, elephant, near 20, and blue whale, near 9.': 'Đồ thị trên các trục logarit của nhịp tim f tính bằng số nhịp mỗi phút, từ 3 đến 1500 theo chiều dọc, theo khối lượng m tính bằng kilôgam, từ 0,01 đến một triệu theo chiều ngang. Một đường thẳng màu nhấn đi xuống từ khoảng 750 tại 0,01 kg đến khoảng 5 tại một triệu kilôgam. Bốn chấm trên đường được ghi chuột nhắt, gần 600, người, gần 70, voi, gần 20, và cá voi xanh, gần 9.'

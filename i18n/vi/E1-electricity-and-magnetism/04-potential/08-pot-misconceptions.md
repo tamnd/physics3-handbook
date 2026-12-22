@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/04-potential/08-pot-misconceptions.md
-source_hash: "a1c1a629"
+source_hash: "44a5eeb9"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Thế năng $U$ thuộc về một điện tích ở một vị trí, và đư�
 :::
 
 ::: figure fig:pot-mis-zero {fig=e1-04-mis-zero width=1}
-Điện thế $V$ (màu, theo đơn vị $kq/d$) và điện trường $E_x$ dọc theo trục (nét đứt, theo đơn vị $kq/d^2$) giữa hai điện tích cách nhau một khoảng $d$, gốc toạ độ ở chính giữa. (a) Với $+q$ và $-q$, điểm giữa có $V = 0$ nhưng $E_x = 8\,kq/d^2$. (b) Với hai điện tích $+q$, điểm giữa có $E_x = 0$ nhưng $V = 4\,kq/d$. Các đường cong bị cắt ở chỗ chúng ra khỏi khung hình gần các điện tích.
+Điện thế $V$ (màu, theo đơn vị $kq/d$) và điện trường $E_x$ dọc theo trục (nét đứt, theo đơn vị $kq/d^2$) giữa hai điện tích cách nhau một khoảng $d$, gốc tọa độ ở chính giữa. (a) Với $+q$ và $-q$, điểm giữa có $V = 0$ nhưng $E_x = 8\,kq/d^2$. (b) Với hai điện tích $+q$, điểm giữa có $E_x = 0$ nhưng $V = 4\,kq/d$. Các đường cong bị cắt ở chỗ chúng ra khỏi khung hình gần các điện tích.
 :::
 
 ::: misconception mis:pot-voltage-flows (Điện áp chạy qua mạch điện)
@@ -29,7 +29,7 @@ Trên một mặt đẳng thế, lực không có thành phần nào dọc theo 
 :::
 
 ::: misconception mis:pot-high-voltage (Điện áp cao lúc nào cũng nguy hiểm)
-Một điện thế cao cần có điện tích (@sec:pot-potential), và tác hại đến từ năng lượng và dòng điện. Vòm của một máy phát Van de Graaff ở trường học, ở \qty{300}{kV}, giữ vài micrôculông và chưa tới một jun (@exr:pot-dome-spark). Một tia lửa điện từ nó gây đau, nhưng nó mang quá ít điện tích và năng lượng để gây hại cho một người khoẻ mạnh. Quả bóng bay đã cọ xát của @ex:chg-balloon-data, với \qty{0.33}{µC} trên bán kính \qty{12}{cm}, ở khoảng \qty{25}{kV}. Một [ổ cắm điện lưới]{.idx key="điện lưới!nguy hiểm của"} ở vài trăm vôn có thể gây chết người, vì nó tiếp tục đẩy một dòng điện qua cơ thể chừng nào còn tiếp xúc. @fig:pot-mis-spark so sánh hai nguồn qua cùng một điện trở. Điện áp cao là nguy hiểm khi có một nguồn duy trì được dòng điện.
+Một điện thế cao cần có điện tích (@sec:pot-potential), nhưng thứ gây hại là năng lượng và dòng điện. Vòm của một máy phát Van de Graaff ở trường học, ở \qty{300}{kV}, giữ vài micrôculông và chưa tới một jun (@exr:pot-dome-spark). Một tia lửa điện từ nó gây đau, nhưng nó mang quá ít điện tích và năng lượng để gây hại cho một người khỏe mạnh. Quả bóng bay đã cọ xát của @ex:chg-balloon-data, với \qty{0.33}{µC} trên bán kính \qty{12}{cm}, ở khoảng \qty{25}{kV}. Một [ổ cắm điện lưới]{.idx key="điện lưới!nguy hiểm của"} ở vài trăm vôn có thể gây chết người, vì nó tiếp tục đẩy một dòng điện qua cơ thể chừng nào còn tiếp xúc. @fig:pot-mis-spark so sánh hai nguồn qua cùng một điện trở. Điện áp cao là nguy hiểm khi có một nguồn duy trì được dòng điện.
 :::
 
 ::: figure fig:pot-mis-spark {fig=e1-04-mis-spark width=0.95}
@@ -37,5 +37,5 @@ Một tia lửa điện từ vòm của @exr:pot-dome-spark (màu) và điện l
 :::
 
 ::: misconception mis:pot-battery-charge (Pin tích trữ điện tích)
-Con số "9 V" trên một cục pin là hiệu điện thế giữa hai cực của nó (@sec:pot-potential), và pin chứa lượng điện tích dương và âm bằng nhau, như mọi vật. Nó tích trữ năng lượng hoá học, và dùng năng lượng đó để nâng mỗi culông đi qua nó lên \qty{9}{J}. Một cục pin hết điện có cùng điện tích như một cục pin mới. Thứ nó đã mất là các chất hoá học thực hiện việc nâng đó.
+Con số "9 V" trên một cục pin là hiệu điện thế giữa hai cực của nó (@sec:pot-potential), và pin chứa lượng điện tích dương và âm bằng nhau, như mọi vật trung hòa điện. Nó tích trữ năng lượng hóa học, và dùng năng lượng đó để nâng mỗi culông đi qua nó lên \qty{9}{J}. Một cục pin hết điện có cùng điện tích như một cục pin mới. Thứ đã hết là các chất hóa học dùng để nâng điện tích.
 :::

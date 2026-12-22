@@ -2,10 +2,10 @@
 title: Misconceptions about light and telescopes
 ---
 
-Light from the sky and the telescopes that collect it come with many wrong ideas. Each box below names a common idea, says why it fails and points to the section that settles it.
+Many wrong ideas about light and telescopes sound right, because they come from everyday life. Each box below names a common idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:tel-magnify (A telescope is there to magnify)
-"The best telescope is the one that magnifies the most." The magnification of a telescope is set by the eyepiece, and a new eyepiece can raise it as far as one likes. So it says little about the telescope, and a high magnification also enlarges the blur of the air [@fraknoi2022, Section 6.1]. The stars stay points of light at any magnification. The main jobs of a telescope are to gather light and to split fine detail. A mirror $\qty{8.4}{m}$ wide gathers 1.44 million times as much light as an eye with a pupil $\qty{7}{mm}$ wide. By @eq:tel-gain it shows stars 15.4 magnitudes fainter, @sec:tel-light-gathering.
+"The best telescope is the one that magnifies the most." The eyepiece sets the magnification, and a new eyepiece can raise it as far as one likes. So it says little about the telescope, and a high magnification also enlarges the blur of the air [@fraknoi2022, Section 6.1]. The stars stay points of light at any magnification. The main jobs of a telescope are to gather light and to split fine detail. A mirror $\qty{8.4}{m}$ wide gathers 1.44 million times as much light as an eye with a pupil $\qty{7}{mm}$ wide. By @eq:tel-gain it shows stars 15.4 magnitudes fainter, @sec:tel-light-gathering.
 :::
 
 ::: misconception mis:tel-magnitude-bigger (A bigger magnitude means a brighter star)
@@ -13,7 +13,7 @@ Light from the sky and the telescopes that collect it come with many wrong ideas
 :::
 
 ::: misconception mis:tel-twinkle (Stars twinkle because their light pulses)
-"A star twinkles because it flickers like a flame." The light of a star is steady, and the twinkling comes from the air. Cells of air from a few centimetres to a metre or two across, warmer or cooler than the air around them, drift in the wind and bend the light a little. A star is so far away that its light reaches the eye as one thin beam, and the moving cells bend it into the eye and out of it. A planet shows a small disc, and many beams from it reach the eye. When one misses, the others still arrive, so a planet shines more steadily, @fig:tel-mis-twinkle. Above the air the stars do not twinkle [@fraknoi2022, Sections 6.2 and 6.5]. The same cells blur the images of large telescopes on the ground, @sec:tel-resolution.
+"A star twinkles because it flickers like a flame." The light of a star is steady, and the twinkling comes from the air. Cells of air from a few centimetres to a metre or two across drift in the wind. They are warmer or cooler than the air around them, so they bend the light a little. A star is so far away that its light reaches the eye as one thin beam. The moving cells bend this beam into the eye and out of it. A planet shows a small disc, and many beams from it reach the eye. When one misses, the others still arrive, so a planet shines more steadily, @fig:tel-mis-twinkle. Above the air the stars do not twinkle [@fraknoi2022, Sections 6.2 and 6.5]. The same cells blur the images of large telescopes on the ground, @sec:tel-resolution.
 :::
 
 ::: figure fig:tel-mis-twinkle {fig=a1-04-mis-twinkle width=0.9}
@@ -25,11 +25,11 @@ Light from the sky and the telescopes that collect it come with many wrong ideas
 :::
 
 ::: figure fig:tel-mis-closer {fig=a1-04-mis-closer width=0.9}
-Distances from the ground on a log scale: Hubble at $\qty{483}{km}$, the Moon at $\qty{384400}{km}$, the point L2, where JWST orbits, at $\qty{1.5e6}{km}$, the Sun at $\qty{1}{au}$ and Alpha Centauri at 4.4 light-years.
+Distances from the ground on a log scale. Hubble is at $\qty{483}{km}$, the Moon at $\qty{384400}{km}$, and the point L2, where JWST orbits, at $\qty{1.5e6}{km}$. The Sun is at $\qty{1}{au}$ and Alpha Centauri at 4.4 light-years.
 :::
 
 ::: misconception mis:tel-inverse-distance (Starlight falls off with the distance)
-"A star twice as far away looks half as bright." The light of a star spreads over a sphere, and the area of the sphere grows with the square of its radius. So by @eq:tel-inverse-square the flux falls as $1/r^2$. A star twice as far away sends a quarter of the flux, not half. In magnitudes it is $2.5\log_{10} 4 = 1.505$ fainter, twice the $0.753$ that a fall as $1/r$ would give. Ten times as far means a hundredth of the flux, 5 magnitudes fainter, @sec:tel-flux-and-luminosity.
+"A star twice as far away looks half as bright." The light of a star spreads over a sphere, whose area grows with the square of its radius. So by @eq:tel-inverse-square the flux falls as $1/r^2$. A star twice as far away sends a quarter of the flux, not half. In magnitudes it is $2.5\log_{10} 4 = 1.505$ fainter, twice the $0.753$ that a fall as $1/r$ would give. Ten times as far means a hundredth of the flux, 5 magnitudes fainter, @sec:tel-flux-and-luminosity.
 :::
 
 ::: misconception mis:tel-radio-sound (Radio telescopes listen to sound)

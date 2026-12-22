@@ -1,0 +1,7 @@
+# The labels of figs/S14/s14-09-mis-gravity.py in Vietnamese.
+'ground': 'mặt đất'
+'Everest': 'Everest'
+'airliner': 'máy bay chở khách'
+'space station': 'trạm vũ trụ'
+'8.8 km': '8,8 km'
+'A bar chart of the gravitational field strength in metres per second squared, from 0 to 10, at four heights. The ground, 0 km: 9.81. The top of Everest, 8.8 km: 9.78. An airliner, 11 km: 9.78. The space station, 420 km: 8.63. The first three bars have nearly the same height, and the last bar is a little shorter.': 'Một biểu đồ cột của cường độ trường hấp dẫn tính bằng mét trên giây bình phương, từ 0 đến 10, ở bốn độ cao. Mặt đất, 0 km: 9,81. Đỉnh Everest, 8,8 km: 9,78. Một máy bay chở khách, 11 km: 9,78. Trạm vũ trụ, 420 km: 8,63. Ba cột đầu cao gần bằng nhau, và cột cuối thấp hơn một chút.'

@@ -2,7 +2,7 @@
 title: Beats and the transfer of energy
 ---
 
-We can now answer the question of the chapter. Start one oscillator and leave the other at rest. This start is not a normal mode, so the motion is a sum of the two modes of @sec:cpl-normal-modes, with two different frequencies. This section shows that the sum is a slow exchange of the motion between the two oscillators.
+We can now go back to the two bottles and to the question of the chapter. You pull one bottle aside and leave the other at rest. This start is not a normal mode, so the motion is a sum of the two modes of @sec:cpl-normal-modes, with two different frequencies. In this section we add them, and the sum turns out to be a slow exchange of the motion between the two oscillators.
 
 ## Starting one oscillator
 
@@ -85,7 +85,7 @@ Answer the three questions of the prediction in the opening of the chapter.
 
 ## Beats in sound
 
-Beats do not need a coupling. Any sum of two oscillations with close frequencies has them. Two notes of \qty{440}{Hz} and \qty{444}{Hz} played together sound as one note at \qty{442}{Hz}, whose [loudness]{.idx} rises and falls four times per second (@fig:cpl-sound-beats). The ear hears the envelope as a slow throb. For sound, @eq:cpl-beat-period gives the beat frequency $f_\mathrm{b} = |f_2 - f_1|$, with the absolute value because either note can be the higher one.
+Play the same note on two flutes that are a little out of tune, and the sound grows and fades, though nothing joins the flutes. Beats do not need a coupling. Any sum of two oscillations with close frequencies has them. Two notes of \qty{440}{Hz} and \qty{444}{Hz} played together sound as one note at \qty{442}{Hz}, whose [loudness]{.idx} rises and falls four times per second (@fig:cpl-sound-beats). The ear hears the envelope as a slow throb. For sound, @eq:cpl-beat-period gives the beat frequency $f_\mathrm{b} = |f_2 - f_1|$, with the absolute value because either note can be the higher one.
 
 ::: figure fig:cpl-sound-beats {fig=m2-04-sound-beats width=1}
 The sum of two tones of equal amplitude at \qty{440}{Hz} and \qty{444}{Hz}. (a) The first \qty{10}{ms}: the sum looks like one tone. (b) The first second: the envelope rises and falls with the beat period $T_\mathrm{b} = \qty{0.25}{s}$.

@@ -1,0 +1,3 @@
+# The labels of figs/B1/b1-04-exr-pendulum-angle.py in Vietnamese.
+? 'A graph of the largest allowed value of v nought squared over g L, from 0 to 1, against the angle theta nought in degrees, from 0 to 50. A curve starts at 1 at 0 degrees and falls ever faster to 0 near 48 degrees. A dashed horizontal line at 0.5 is labelled Fr = 0.5.'
+: 'Một đồ thị của giá trị lớn nhất được phép của v không bình phương chia cho g L, từ 0 tới 1, theo góc theta không tính bằng độ, từ 0 tới 50. Một đường cong bắt đầu ở 1 tại 0 độ và đi xuống ngày càng nhanh tới 0 gần 48 độ. Một đường nằm ngang nét đứt ở 0,5 được ghi Fr = 0,5.'

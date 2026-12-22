@@ -15,11 +15,11 @@ Trên một mặt cầu bán kính \qty{0.25}{m}, điện trường hướng th�
 :::
 
 ::: exercise exr:gau-count-lines {level=1 kind=context}
-Bạn vẽ các đường sức điện như ở @fig:gau-lines-count, với 12 đường cho mỗi nanôculông điện tích. Một đường cong kín bao quanh một phần của hình vẽ có 30 đường đi ra và 6 đường đi vào. Bên trong nó có bao nhiêu điện tích? Bên trong nó có thể có một điện tích \qty{-1.0}{nC} cùng với các điện tích dương không?
+Bạn vẽ các đường sức điện như ở @fig:gau-lines-count, với 12 đường cho mỗi nanôculông điện tích. Một đường cong kín bao quanh một phần của hình vẽ có 30 đường đi ra và 6 đường đi vào. Điện tích bên trong nó là bao nhiêu? Bên trong nó có thể có một điện tích \qty{-1.0}{nC} cùng với các điện tích dương không?
 :::
 
 ::: exercise exr:gau-off-centre {level=1 kind=context}
-Một điện tích điểm ở tâm một mặt cầu, rồi bạn dời nó đến một điểm ở nửa đường từ tâm ra mặt cầu. Thông lượng qua mặt cầu có thay đổi không? Điện trường trên mặt cầu có thay đổi không? Bạn còn tìm được điện trường trên mặt cầu chỉ từ định luật Gauss, không có thông tin nào khác, không?
+Một điện tích điểm ở tâm một mặt cầu, rồi bạn dời nó đến một điểm ở nửa đường từ tâm ra mặt cầu. Thông lượng qua mặt cầu có thay đổi không? Điện trường trên mặt cầu có thay đổi không? Bạn có còn tìm được điện trường trên mặt cầu từ định luật Gauss mà không cần thông tin nào khác không?
 :::
 
 ::: exercise exr:gau-metal-sphere {level=1 kind=computation}
@@ -35,7 +35,7 @@ Một điện tích lệch tâm trong một vỏ cầu kim loại rỗng, và m�
 :::
 
 ::: exercise exr:gau-div-plane {level=1 kind=computation}
-Trong một miền, điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$, với $\alpha = \qty{3.0e3}{N/(C m)}$ và $\beta = \qty{-1.0e3}{N/(C m)}$, @fig:gau-exr-div-field. Tìm divergence của điện trường và điện tích trên một đơn vị thể tích. Tại gốc toạ độ điện trường bằng không. Ở đó có điện tích không?
+Trong một miền, điện trường là $\mathbf{E} = \alpha x\,\hat{\mathbf{x}} + \beta y\,\hat{\mathbf{y}}$, với $\alpha = \qty{3.0e3}{N/(C m)}$ và $\beta = \qty{-1.0e3}{N/(C m)}$, @fig:gau-exr-div-field. Tìm divergence của điện trường và điện tích trên một đơn vị thể tích. Tại gốc tọa độ điện trường bằng không. Ở đó có điện tích không?
 :::
 
 ::: figure fig:gau-exr-div-field {fig=e1-03-exr-div-field width=0.5}
@@ -107,7 +107,7 @@ Một điện tích trên trục của một đĩa. Thông lượng qua đĩa b�
 :::
 
 ::: exercise exr:gau-div-point-cart {level=3 kind=derivation}
-(a) Chứng tỏ trong toạ độ Descartes rằng điện trường của một điện tích điểm ở gốc toạ độ, $\mathbf{E} = kq\,(x, y, z)/r^3$ với $r = \sqrt{x^2 + y^2 + z^2}$, có divergence bằng không tại mọi điểm trừ gốc toạ độ. (b) Thông lượng của điện trường này qua một mặt cầu quanh gốc toạ độ là $q/\varepsilon_0$, không phải không. Vì sao định lí divergence không cho không? (c) Tìm thông lượng qua một mặt kín không bao gốc toạ độ.
+(a) Chứng tỏ trong tọa độ Descartes rằng điện trường của một điện tích điểm ở gốc tọa độ, $\mathbf{E} = kq\,(x, y, z)/r^3$ với $r = \sqrt{x^2 + y^2 + z^2}$, có divergence bằng không tại mọi điểm trừ gốc tọa độ. (b) Thông lượng của điện trường này qua một mặt cầu quanh gốc tọa độ là $q/\varepsilon_0$, khác không. Vì sao định lí divergence không cho kết quả bằng không? (c) Tìm thông lượng qua một mặt kín không bao gốc tọa độ.
 :::
 
 ## Thảo luận

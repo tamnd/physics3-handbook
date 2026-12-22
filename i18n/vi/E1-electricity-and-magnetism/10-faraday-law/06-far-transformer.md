@@ -1,12 +1,12 @@
 ---
 title: Máy biến áp
 source: content/E1-electricity-and-magnetism/10-faraday-law/06-far-transformer.md
-source_hash: "5baa469e"
+source_hash: "46c23aaa"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Một máy phát điện trong nhà máy điện cho một suất điện động cỡ \qty{20}{kV}. Các đường dây tải điện mang \qty{400}{kV} hoặc hơn, và ổ cắm trong nhà cho \qty{230}{V} (\qty{220}{V} ở Việt Nam và một số nước khác; \qty{120}{V} ở Bắc Mĩ). Một bộ sạc điện thoại cần \qty{5}{V}. Mỗi lần đổi điện áp đều được thực hiện nhờ định luật Faraday, trong một máy biến áp.
+Điện thoại của bạn sạc ở \qty{5}{V}, nhưng ổ cắm trên tường cho \qty{230}{V} (\qty{220}{V} ở Việt Nam và một số nước khác; \qty{120}{V} ở Bắc Mĩ). Các đường dây tải điện đi xa có điện áp \qty{400}{kV} hoặc hơn, còn máy phát điện trong nhà máy điện cho một suất điện động cỡ \qty{20}{kV}. Giữa hai mức điện áp liền nhau có một máy biến áp, và nó hoạt động nhờ định luật Faraday.
 
 ## Hai cuộn dây trên một lõi
 
@@ -27,10 +27,10 @@ Lean kiểm tra phép suy ra này với $N_\text{p} \ne 0$, $N_\text{s} \ne 0$ v
 
 Một cuộn thứ cấp có nhiều vòng hơn cuộn sơ cấp [làm tăng điện áp]{.idx key="máy biến áp!tăng áp"}, và một cuộn có ít vòng hơn [làm giảm điện áp]{.idx key="máy biến áp!hạ áp"}. Với một dòng điện không đổi trong cuộn sơ cấp, từ thông không biến thiên, và cuộn thứ cấp hoàn toàn không có suất điện động. Một máy biến áp chỉ hoạt động với dòng điện xoay chiều, hoặc với một dòng điện biến thiên theo cách khác.
 
-Cái gì quyết định các dòng điện? Máy biến áp lí tưởng không mất năng lượng, nên công suất đi vào bằng công suất đi ra, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, và tỉ số các dòng điện bằng nghịch đảo tỉ số số vòng. Định luật Lenz cho biết cơ chế. Khi không có tải, một dòng điện sơ cấp nhỏ tạo ra từ thông mà điện áp nguồn đòi hỏi. Khi cuộn thứ cấp đẩy một dòng điện chạy, từ trường của dòng điện đó chống lại sự biến thiên của từ thông. Từ thông vẫn phải cho suất điện động cân bằng với nguồn, nên cuộn sơ cấp lấy thêm dòng điện, cho tới khi từ trường thêm vào của nó triệt tiêu từ trường của dòng điện thứ cấp. Nguồn cảm nhận được tải qua lõi.
+Cái gì quyết định các dòng điện? Máy biến áp lí tưởng không mất năng lượng, nên công suất đi vào bằng công suất đi ra, $V_\text{p}I_\text{p} = V_\text{s}I_\text{s}$, và tỉ số các dòng điện bằng nghịch đảo tỉ số số vòng. Định luật Lenz cho biết cơ chế. Khi không có tải, một dòng điện sơ cấp nhỏ tạo ra từ thông mà điện áp nguồn đòi hỏi. Khi cuộn thứ cấp đẩy một dòng điện chạy, từ trường của dòng điện đó chống lại sự biến thiên của từ thông. Từ thông vẫn phải cho suất điện động cân bằng với nguồn, nên cuộn sơ cấp lấy thêm dòng điện, cho tới khi từ trường thêm vào của nó triệt tiêu từ trường của dòng điện thứ cấp. Công suất truyền từ nguồn tới tải qua từ trường biến thiên trong lõi, không có dây dẫn nào nối hai cuộn dây.
 
 ::: example ex:far-transformer (Một máy biến áp từ 230 V xuống 12 V)
-Lõi của một máy biến áp nhỏ có tiết diện $A = \qty{4.0}{cm^2}$, và từ trường trong sắt có thể dao động tới đỉnh $B_0 = \qty{1.2}{T}$ trước khi sắt bão hoà (Chương 9). Tìm số vòng để biến đổi $\qty{230}{V}$ thành $\qty{12}{V}$ ở tần số $\qty{50}{Hz}$. Nhãn của các thiết bị xoay chiều ghi các giá trị hiệu dụng của Chương 11, bằng các giá trị đỉnh chia cho $\sqrt2$.
+Lõi của một máy biến áp nhỏ có diện tích mặt cắt $A = \qty{4.0}{cm^2}$, và từ trường trong sắt có thể dao động tới đỉnh $B_0 = \qty{1.2}{T}$ trước khi sắt bão hòa (Chương 9). Tìm số vòng để biến đổi $\qty{230}{V}$ thành $\qty{12}{V}$ ở tần số $\qty{50}{Hz}$. Nhãn của các thiết bị xoay chiều ghi các giá trị hiệu dụng của Chương 11, bằng các giá trị đỉnh chia cho $\sqrt2$.
 
 Từ thông trong lõi là $B_0A\sin\omega t$, với đỉnh $B_0A = \qty{1.2}{T} \times \qty{4.0e-4}{m^2} = \qty{4.8e-4}{Wb}$. Mỗi vòng có suất điện động $\omega B_0A\cos\omega t$, với giá trị hiệu dụng
 $$ \frac{\omega B_0A}{\sqrt2} = \frac{2\pi \times \qty{50}{Hz} \times \qty{4.8e-4}{Wb}}{\sqrt2} = \qty{0.1066}{V} $$
@@ -50,7 +50,7 @@ khoảng ba phần trăm công suất. Ở $\qty{20}{kV}$, điện áp của má
 :::
 
 ::: figure fig:far-loss-voltage {fig=e1-10-loss-voltage width=0.8}
-Hao phí trên đường dây trong @est:far-grid, với $R = \qty{10}{\ohm}$ và $P = \qty{500}{MW}$, tính theo phần trăm công suất, theo điện áp. Cả hai thang đều là thang lôgarit. Hao phí $PR/V^2$ giảm 100 lần khi điện áp tăng 10 lần. Nó là 3,1 phần trăm ở \qty{400}{kV}, 41 phần trăm ở \qty{110}{kV} và 1250 phần trăm ở \qty{20}{kV}. Trong dải tô màu, công thức cho một hao phí lớn hơn công suất, điều mà không đường dây nào tải được. Dải này bắt đầu tại $V = \sqrt{PR} = \qty{71}{kV}$.
+Hao phí trên đường dây trong @est:far-grid, với $R = \qty{10}{\ohm}$ và $P = \qty{500}{MW}$, tính theo phần trăm công suất, theo điện áp. Cả hai thang đều là thang logarit. Hao phí $PR/V^2$ giảm 100 lần khi điện áp tăng 10 lần. Nó là 3,1 phần trăm ở \qty{400}{kV}, 41 phần trăm ở \qty{110}{kV} và 1250 phần trăm ở \qty{20}{kV}. Trong dải tô màu, công thức cho một hao phí lớn hơn công suất, điều mà không đường dây nào tải được. Dải này bắt đầu tại $V = \sqrt{PR} = \qty{71}{kV}$.
 :::
 
 Vì vậy [lưới điện]{.idx} tăng điện áp ở nhà máy điện và giảm điện áp trở lại ở gần người dùng, qua nhiều bậc, @fig:far-grid. Vào những năm 1880, [Thomas Edison]{.idx key="Edison, Thomas"} xây dựng các mạng điện dùng dòng điện một chiều ở khoảng \qty{110}{V}, các mạng này phải ở gần người dùng. Các mạng điện dùng dòng điện xoay chiều và máy biến áp, do [George Westinghouse]{.idx key="Westinghouse, George"} xây dựng với các bằng sáng chế của [Nikola Tesla]{.idx key="Tesla, Nikola"} và những người khác, có thể truyền điện đi xa, và tới những năm 1890 dòng điện xoay chiều đã thắng. Ngày nay các đường dây dài nhất tải dòng điện một chiều ở điện áp tới khoảng \qty{1100}{kV}, vì nó hao phí ít hơn trên một đường cáp dài. Ở mỗi đầu của một đường dây như vậy, các bộ biến đổi điện tử đổi dòng xoay chiều thành dòng một chiều và ngược lại, và vẫn là các máy biến áp tạo ra điện áp cao.

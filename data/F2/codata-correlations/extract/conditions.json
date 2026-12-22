@@ -1,0 +1,45 @@
+{
+ "source": "CODATA 2022 recommended values, NIST pages 'Correlation coefficient between two constants'",
+ "paper": "P. J. Mohr, D. B. Newell, B. N. Taylor, E. Tiesinga, Rev. Mod. Phys. 97, 025002 (2025), doi:10.1103/RevModPhys.97.025002",
+ "read_on": "2026-12-22",
+ "urls": {
+  "value": "https://physics.nist.gov/cgi-bin/cuu/Value?{code}",
+  "pair": "https://physics.nist.gov/cgi-bin/cuu/CCValue?{second}|ShowSecond=Browse&First={first}"
+ },
+ "page_sha256_as_read": {
+  "Value?ae": "d279b3e6e9c05e80a1a8283198964014c3c3c8e8447a2d12776b3b487c99296c",
+  "Value?alph": "f232b96766a2db0987601fa171cf45ee87185e57e9ed313538ffe4a6233cbd51",
+  "Value?are": "75dcc64fb5c8c54d990a76e38b4e197611861b7feca7abfaeff56a590cd3e3ae",
+  "Value?bohrrada0": "7c9cfb86c7cbebf1d78b9749701e6b91f24af34a2c1db4a5c7785958f86d0ad0",
+  "Value?md": "7df714eb22415cc226c9ddfaf07566f9422b69e187d925282024d7caa4d10563",
+  "Value?mdsmp": "bae9ebf197d6584a4275a840d55648b7b8a5487f88fb1b4440eb297d37ce2794",
+  "Value?me": "3465ddc83e9ff7cba2b4cc90c153213537acf8422bf8005fbe5ed3b6d0b7b487",
+  "Value?mmu": "43e91b40b32fa5ce0f23c015106165be0b5a493ea562cbd7b02b41089b44bfb9",
+  "Value?mmusme": "8112cd5e8356709ce0e0169fe7ade7a53d92558b11523f946b77d086e1e43026",
+  "Value?mn": "a3af5052e7a7d2cb97fb3d12bc186e6b13e7e7620892c6dae15f6e2c5629a5da",
+  "Value?mnsmp": "6feb16c2f4e9d8bac4eb30ebf3384946e2dc0bc00cfa3730158f14ac8aa14d68",
+  "Value?mp": "4ae672fc4fc4d53a3f206102f256b441b7ebbf68b315baa7d0905da2becbfd9c",
+  "Value?mpsme": "dd6acfb17579a453a2a88840822404d8b571d3185030385e1e6ce0fad0b169ec",
+  "Value?mpu": "7ded3f7b81b7e24b3cd15020ccb9fa834019a4268b56a559c53dfcce850d9eec",
+  "Value?rp": "dd08921058035b9f2d834689584ef39973338d2dd9e83be22da3e48253e6cda5",
+  "Value?ryd": "7cff33003a7ab5a05380b74571b1c8d8e33dea32ddb9fe2c52b1afd7cf7200e1",
+  "Value?u": "a082dec00daa1a2eb93bd25b1ab515a02409015226bc4c8e271a45ad35bb3317",
+  "CCValue me/mp": "68dfe5494843551b4de731c2f7e8a977b5c40e350d2d0e576b83b27b9eea2b1f",
+  "CCValue me/u": "51a0922bda1b3d01e5dd7ebac586f2b18c9f630e3b9409a84252cab7fdfce939",
+  "CCValue mp/u": "e3b51b689354ef8133563e4704926ed9f84a5b205c09765fc268df6f46b6c777",
+  "CCValue mp/mn": "03af5de6a164379f57c68ec200326e8ebdd6daa964a4bba92edf73fab7635a45",
+  "CCValue mp/md": "5593474dfc2beb19cec8a1679834227cd3fa09bdfd1a13c487ee933ac6c0553f",
+  "CCValue me/mmu": "9e89c9d3b09cd8b30f5f3155cf44e1e4f6cb9381852d7435fecee58f304557c8",
+  "CCValue alph/me": "bb2de1ccb541bc4b2c441b9370a283252483fbe9db0b558a4ddb8ce9e5be5c9b",
+  "CCValue alph/bohrrada0": "c3a92cc53b2c94dad0c7d3f5af21caf5401af7ea6abcbb0ec6ac7f166230290a",
+  "CCValue alph/ae": "22a2ab619ed7f33b1bd629bacbd5bdb9d1513dff47a8de48e5fad6f54c3ee86f",
+  "CCValue ryd/rp": "d358ec6cc5df70473be8f986f0819e61e8b7b85bbc8ea3430a627d2607894470"
+ },
+ "r_decimals": 5,
+ "formula": "u_r(y)^2 = p1^2 u_r1^2 + p2^2 u_r2^2 + 2 p1 p2 r u_r1 u_r2 for y = x1^p1 x2^p2",
+ "notes": [
+  "h, e, k and N_A are exact since 20 May 2019, so masses in kg share the error of m_e = 2 h R_inf/(c alpha^2).",
+  "With r near +1 or -1 the formula subtracts nearly equal terms; five decimals of r and two digits of each uncertainty then fix u_r(y) only roughly, and the published constant is the better value.",
+  "alpha^2 m_e = 2 h R_inf / c, and a_0/alpha = 1/(4 pi R_inf); h and c are exact, so both have the relative uncertainty of R_inf, 1.1e-12."
+ ]
+}

@@ -4,7 +4,7 @@ description: >-
   A ball rolls off a table, a bus brakes, a lift starts to move, a raindrop falls through the air. This volume shows how a few laws predict each of these motions, and how you can test each prediction at home with a phone, a tape measure and a stopwatch. In the first part you measure a time and a length with their uncertainty, describe a motion with position-time and velocity-time graphs, use the four equations of constant acceleration, measure the acceleration of free fall with the acoustic stopwatch of your phone, and predict where a ball rolled off a table lands. In the second part you meet Newton's three laws, draw a free-body diagram for each body in a problem, and use the laws for weight, the reading of a scale in a lift, friction on a slope, drag on a falling paper case and the stretch of a spring and of a wire. At the end you solve problems with two bodies over a pulley and check your answer with a measurement. The volume uses no calculus and no trigonometry: vectors are added by scale drawing and by Pythagoras.
 slug: motion-and-newtons-laws
 level: high
-budget: 380
+budget: 428
 prerequisites: [S8]
 math3: [S15]
 units: SI

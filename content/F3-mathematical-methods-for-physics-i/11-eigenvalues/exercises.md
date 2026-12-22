@@ -5,7 +5,7 @@ title: Exercises
 ## Directions that do not turn
 
 ::: exercise exr:eig-shear {level=1 kind=computation}
-The shear $\mathsf{S} = \begin{pmatrix} 1 & 0.5 \\ 0 & 1 \end{pmatrix}$ slides each horizontal line of a sheet to the right by half its height, as in @fig:eig-exr-shear. (a) Find the characteristic equation and the eigenvalues. (b) Find all the eigenvectors. How many directions stay on their line? (c) Explain from the picture why no other direction does, and why this does not contradict @sec:eig-symmetric.
+The shear $\mathsf{S} = \begin{pmatrix} 1 & 0.5 \\ 0 & 1 \end{pmatrix}$ slides each horizontal line of a sheet to the right by half its height above the origin, as in @fig:eig-exr-shear. (a) Find the characteristic equation and the eigenvalues. (b) Find all the eigenvectors. How many directions stay on their line? (c) Explain from the picture why no other direction does, and why this does not contradict @sec:eig-symmetric.
 :::
 
 ::: figure fig:eig-exr-shear {fig=f3-11-exr-shear width=0.7}

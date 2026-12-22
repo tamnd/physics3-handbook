@@ -1,0 +1,10 @@
+key: landau1984
+type: book
+authors: [L. D. Landau, E. M. Lifshitz, L. P. Pitaevskii]
+title: Electrodynamics of Continuous Media
+edition: 2
+publisher: Pergamon Press
+address: Oxford
+year: 1984
+open: false
+note: Volume 8 of the Course of Theoretical Physics. It proves that the permittivity of a passive medium, as a function of a complex frequency, is analytic in one half plane and has no zeros there, and derives the dispersion relations from it. F4 Chapter 2 cites it for the index of a medium as a causal response.

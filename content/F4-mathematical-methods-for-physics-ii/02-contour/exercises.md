@@ -55,3 +55,45 @@ A line of half-width $a$ sits at $x = b$. (a) For $k > 0$, show that
 $$ \int_{-\infty}^{\infty}\frac{\cos kx}{(x - b)^2 + a^2}\,\mathrm{d}x = \frac{\pi}{a}\,e^{-ka}\cos kb , \qquad \int_{-\infty}^{\infty}\frac{\sin kx}{(x - b)^2 + a^2}\,\mathrm{d}x = \frac{\pi}{a}\,e^{-ka}\sin kb . $$
 (b) Compute both for $a = 0.5$, $b = 2$ and $k = 1$. (c) Explain why the first integral is negative although the line is positive everywhere.
 :::
+
+## Response and dispersion
+
+::: exercise exr:ctr-bell-poles {level=1 kind=estimation}
+A bell rings at \qty{440}{Hz}, and its sound dies to half in \qty{2.0}{s}. (a) Estimate where the poles of its response lie, and how far they are from the real axis compared with their distance from $0$. (b) Estimate the width in \unit{Hz} of the peak of $\chi''$ round \qty{440}{Hz}, the frequencies at which $\chi''$ is half its peak value.
+:::
+
+::: exercise exr:ctr-overdamped-kick {level=1 kind=computation}
+The body of @ex:ctr-kick, of \qty{0.50}{kg} on a spring of \qty{12.5}{N/m}, sits in thick oil that sets $\gamma = \qty{13}{s^{-1}}$, and receives the same kick of \qty{0.10}{N s}. (a) Find the poles of its response. (b) Find its motion with @eq:ctr-g-from-chi and the residues. (c) Find when it reaches its largest $x$, and how far it gets.
+:::
+
+::: exercise exr:ctr-debye {level=2 kind=derivation}
+In a liquid of polar molecules, such as water in the microwave range, the polarization relaxes toward the field with a time constant $\tau$, and the response is $\chi(\omega) = \chi_0/(1 + i\omega\tau)$ (@fig:ctr-exr-debye). (a) Find its pole, and say why the response is causal. (b) Find $G(t)$ with @eq:ctr-g-from-chi. Why does the bound of @sec:ctr-residues not remove the half circle here, and what does? (c) Find $\chi'$ and $\chi''$, and check the relation @eq:ctr-kk-even at $\omega = 0$.
+:::
+
+::: figure fig:ctr-exr-debye {fig=f4-02-exr-debye width=1}
+The relaxation response of @exr:ctr-debye. (a) Its single pole on the imaginary axis of the plane of a complex $\omega\tau$ (dot), with the lower half plane shaded. (b) $\chi'/\chi_0$ (ink) and $\chi''/\chi_0$ (accent) against $\omega\tau$ on a logarithmic scale from $0.01$ to $100$.
+:::
+
+::: exercise exr:ctr-acausal {level=2 kind=derivation}
+A student writes the response of the oscillator as $\tilde\chi(\omega) = 1/\bigl(m(\omega_0^2 - \omega^2 - 2i\gamma\omega)\bigr)$, with the sign of the damping term changed. (a) Find the poles of $\tilde\chi$, for $\gamma < \omega_0$. (b) Compute $\tilde G(t)$ from @eq:ctr-g-from-chi for $t > 0$ and for $t < 0$. (c) Compare $\tilde G$ with @eq:ctr-kick-response, and say what is wrong with $\tilde\chi$ and where the student's formula would be right.
+:::
+
+::: exercise exr:ctr-glass-lines {level=2 kind=computation}
+A model glass has two narrow absorption lines, one in the ultraviolet at the wavelength $\lambda_1 = \qty{0.10}{\mu m}$ and one in the infrared at $\lambda_2 = \qty{10.0}{\mu m}$ (@fig:ctr-exr-glass). (a) Show from @eq:ctr-narrow-line that a narrow line at $\omega_j$ adds $b_j\lambda^2/(\lambda^2 - \lambda_j^2)$ to $\chi'$, with $b_j = 2S_j/(\pi\omega_j^2)$. (b) With $b_1 = 1.25$ and $b_2 = 1.00$, and $n^2 = 1 + \chi'$ away from the lines, compute $n$ at \qty{0.400}{\mu m}, \qty{0.589}{\mu m} and \qty{0.700}{\mu m}. (c) Which line makes $n$ larger in the blue than in the red? Give the share of each line in $n^2(\qty{0.400}{\mu m}) - n^2(\qty{0.700}{\mu m})$.
+:::
+
+::: figure fig:ctr-exr-glass {fig=f4-02-exr-glass width=0.8}
+The model glass of @exr:ctr-glass-lines: its index $n$ against the wavelength from \qty{0.2}{\mu m} to \qty{5}{\mu m} on a logarithmic scale (ink), with the visible shaded; the ultraviolet line sits off the plot to the left and the infrared line off it to the right.
+:::
+
+::: exercise exr:ctr-xray-index {level=2 kind=computation}
+Kronig's question of 1926 was the index of matter for X-rays. Far above all the lines of a material, each electron moves as a free one, and $n = 1 - \omega_\mathrm{p}^2/(2\omega^2)$ with $\omega_\mathrm{p}^2 = N_\mathrm{e}e^2/(\varepsilon_0 m_\mathrm{e})$. (a) Find $N_\mathrm{e}$ for water, with \qty{997}{kg/m^3}, \qty{18.015}{g/mol} and 10 electrons in each molecule, and $\hbar\omega_\mathrm{p}$ in \unit{eV}. (b) Find $1 - n$ for X-rays of \qty{10}{keV}. (c) X-rays that meet a flat water surface at a grazing angle $\theta$ below the angle $\theta_\mathrm{c}$ with $\cos\theta_\mathrm{c} = n$ are reflected in full. Find $\theta_\mathrm{c}$.
+:::
+
+::: exercise exr:ctr-lab-prism {level=2 kind=data}
+A hollow glass prism with the apex angle \qty{60}{°} is filled with water. At the minimum deviation a ray leaves it turned by $D = 2\arcsin\bigl(n\sin 30^\circ\bigr) - 60^\circ$. (a) Use the indices that the subtracted relation of @lab:ctr-water-index gives at \qty{0.400}{\mu m} and \qty{0.700}{\mu m} to find $D$ for violet and for red light, and the angle between them. (b) Do the same with the indices of the table. (c) What fraction of the measured spread of the colours does the Kramers-Kronig computation give?
+:::
+
+::: exercise exr:ctr-sum-rule-residues {level=3 kind=derivation}
+For the oscillator of @eq:ctr-oscillator-response with $\gamma < \omega_0$, show by residues that $\int_0^\infty\omega\chi''(\omega)\,\mathrm{d}\omega = \pi/(2m)$ for every $\gamma$, the sum rule @eq:ctr-sum-rule with $1/m$ in place of $\omega_\mathrm{p}^2$. Then check the large-$\omega$ limit of $\chi$ that the rule needs.
+:::

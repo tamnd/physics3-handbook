@@ -1,7 +1,7 @@
 ---
 title: Lực cản lên một quả bóng
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/02-kck-drag.md
-source_hash: "d4df1e4c"
+source_hash: "e3c18e8b"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,8 +59,8 @@ Với một quả bóng bàn có $d = \qty{0.040}{m}$ ở $\qty{10}{m/s}$, $\mat
 
 @fig:kck-drag-crisis cho thấy hệ số cản của một quả cầu nhẵn theo số Reynolds. Đường cong là đường khớp của Morrison với dữ liệu ống khí động cho các quả cầu [@morrison2016]. Từ $\mathrm{Re} = 10^3$ đến khoảng $2 \times 10^5$, hệ số thay đổi ít, từ khoảng 0,4 đến 0,5. Đây là khoảng mà định luật lực cản bậc hai của M1 đúng với một $C_\mathrm{D}$. Sau đó, giữa khoảng $2 \times 10^5$ và $4 \times 10^5$, hệ số giảm xuống khoảng một phần tư giá trị của nó. Ở một tốc độ cao hơn, quả bóng chịu lực cản nhỏ hơn ở một tốc độ thấp hơn. Sự giảm đột ngột này là **khủng hoảng lực cản**.
 
-::: figure fig:kck-drag-crisis {fig=b1-01-drag-crisis width=1 interactive=kck-drag-crisis}
-Hệ số cản của một quả cầu nhẵn theo số Reynolds trên một trục logarit, từ đường khớp của Morrison với dữ liệu ống khí động. Hệ số giảm mạnh gần $\mathrm{Re} = 3 \times 10^5$, đó là khủng hoảng lực cản. Dải tô màu là khoảng của số Reynolds tới hạn của các quả bóng đá, từ $\qty{2.2e5}{}$ đến $\qty{3.0e5}{}$, do Asai và các đồng nghiệp đo. Các dấu trên trục là bốn quả bóng của @sec:kck-flight-without-air ở các tốc độ của môn chơi của chúng. Trong hình động, một thanh trượt đặt tốc độ của một quả bóng đá, và điểm trên đường cong cùng vùng xoáy phía sau quả bóng thay đổi.
+::: figure fig:kck-drag-crisis {fig=b1-01-drag-crisis width=1}
+Hệ số cản của một quả cầu nhẵn theo số Reynolds trên một trục logarit, từ đường khớp của Morrison với dữ liệu ống khí động. Hệ số giảm mạnh gần $\mathrm{Re} = 3 \times 10^5$, đó là khủng hoảng lực cản. Dải tô màu là khoảng của số Reynolds tới hạn của các quả bóng đá, từ $\qty{2.2e5}{}$ đến $\qty{3.0e5}{}$, do Asai và các đồng nghiệp đo. Các dấu trên trục là bốn quả bóng của @sec:kck-flight-without-air ở các tốc độ của môn chơi của chúng.
 :::
 
 Nguyên nhân nằm ở lớp không khí mỏng sát bề mặt quả bóng, lớp biên. @fig:kck-wakes vẽ hai trường hợp. Ở các tốc độ thấp hơn, lớp biên là chảy tầng: không khí trong nó trượt thành các lớp trơn. Một lớp chảy tầng có ít động lượng gần thành, và nó rời bề mặt sớm, gần chỗ rộng nhất của quả bóng. Phía sau quả bóng hình thành một vùng xoáy rộng gồm không khí chậm và cuộn xoáy, và áp suất ở đó vẫn thấp. Phía trước quả bóng có áp suất cao và phía sau có áp suất thấp, và hiệu này là phần lớn lực cản.

@@ -92,7 +92,7 @@ def wakes(c):
     cyl(c, (cx, cy))
     # Re = 100: a street of vortices
     cx, cy = 0.45, 0.5
-    for k in range(5):
+    for k in range(4):
         x = cx + 0.45 + 0.4 * k
         sgn = 1 if k % 2 == 0 else -1
         curl(c, (x, cy + sgn * 0.13), 0.075, -sgn)

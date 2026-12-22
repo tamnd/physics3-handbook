@@ -2,7 +2,7 @@
 title: Symmetry and the modes
 ---
 
-Chapter 4 found the two modes of two equal masses from the symmetry of the system before any algebra. A uniform chain has a symmetry too, and a ring has more. This section reads the modes from these symmetries and then shows what a chain of two kinds of masses does.
+Take a bracelet of equal beads and turn it by one bead. It looks the same, and nobody can tell that you moved it. A straight row of equal beads looks the same only when you turn it end for end. Chapter 4 used such a symmetry to find the two modes of two equal masses before any algebra. In this section we read the modes of a chain and of a ring from their symmetries. Then we look at a chain of two kinds of masses.
 
 ## Mirror symmetry
 

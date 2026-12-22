@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-08-balance.py in Vietnamese.
+'$\text{phone pendulum},\ 22.2\%$': '$\text{con lắc điện thoại},\ 22.2\%$'
+'$\text{classmate},\ 71.0\%$': '$\text{bạn cùng lớp},\ 71.0\%$'
+'$\text{phone at rest},\ 6.8\%$': '$\text{điện thoại nằm yên},\ 6.8\%$'
+'$\text{weighted mean}\ 9.8118$': '$\text{trung bình có trọng số}\ 9.8118$'
+'$\text{plain mean}\ 9.8012$': '$\text{trung bình cộng}\ 9.8012$'
+'A balance. A thin horizontal rod with ticks every 0.01 m/s^2; a scale below gives the numbers 9.76 to 9.83. Three square blocks sit on the rod: a small one at 9.7790 labelled phone at rest, 6.8 percent; a middle one at 9.8085 labelled phone pendulum, 22.2 percent; and the largest at 9.8160 labelled classmate, 71.0 percent. A filled triangle under the rod at 9.8118 is labelled weighted mean, and a hollow triangle at 9.8012 is labelled plain mean.': 'Một cái cân. Một thanh mảnh nằm ngang có vạch chia mỗi 0,01 m/s^2; một thang bên dưới ghi các số từ 9,76 đến 9,83. Ba khối vuông đặt trên thanh: một khối nhỏ ở 9,7790 ghi điện thoại nằm yên, 6,8 phần trăm; một khối vừa ở 9,8085 ghi con lắc điện thoại, 22,2 phần trăm; và khối lớn nhất ở 9,8160 ghi bạn cùng lớp, 71,0 phần trăm. Một tam giác đặc dưới thanh ở 9,8118 ghi trung bình có trọng số, và một tam giác rỗng ở 9,8012 ghi trung bình cộng.'

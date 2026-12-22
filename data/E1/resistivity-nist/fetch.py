@@ -110,7 +110,7 @@ def main():
     for name in PDFS:
         pdf = os.path.join(out, name)
         if not os.path.exists(pdf):
-            req = urllib.request.Request(BASE + name, headers={"User-Agent": "physics3-handbook-fetch"})
+            req = urllib.request.Request(BASE + name, headers={"User-Agent": "Mozilla/5.0 (data check)"})
             with urllib.request.urlopen(req) as r, open(pdf, "wb") as f:
                 f.write(r.read())
         if sha256(pdf) != want[name]:

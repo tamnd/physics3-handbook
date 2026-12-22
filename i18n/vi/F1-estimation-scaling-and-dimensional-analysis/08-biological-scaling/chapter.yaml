@@ -1,0 +1,11 @@
+source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/chapter.yaml
+source_hash: "8d623fe1"
+translator: agent:f1
+reviewed_by: ""
+title: Tỉ lệ trong sinh học
+budget: 30
+concepts: [allometric-scaling, metabolic-rate, kleiber-law]
+figures: [f1-08-opening, f1-08-crab, f1-08-bones, f1-08-voit, f1-08-kleiber, f1-08-compilation, f1-08-exponents, f1-08-models, f1-08-network, f1-08-per-kg, f1-08-heart, f1-08-lifespan, f1-08-heartbeats, f1-08-lab-ssr, f1-08-exr-crab, f1-08-exr-residuals, f1-08-exr-local, f1-08-exr-network, f1-08-exr-elastic]
+sims: []
+data: [kleiber-1932, mammal-bmr]
+sources: [huxley1932, alexander1979, kleiber1947, kleiber1932, demagalhaes2024, dodds2001, savage2004, kolokotrones2010, white2003, mcmahon1973, west1997, mammalsociety2026, nationalzoo2026, brody1945, demagalhaes2007, levine1997, schmidtnielsen1984, mcmahon1983, west2017]

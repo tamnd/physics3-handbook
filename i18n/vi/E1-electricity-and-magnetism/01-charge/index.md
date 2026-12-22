@@ -1,7 +1,7 @@
 ---
 title: Điện tích
 source: content/E1-electricity-and-magnetism/01-charge/index.md
-source_hash: "54c85071"
+source_hash: "823909d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,17 +10,17 @@ reviewed_by: ""
 Một quả bóng bay đã cọ xát nằm trên tường, được cắt ra để nhìn bên trong. Quả bóng mang thêm electron. Bức tường không có điện tích dư, nhưng mỗi phân tử gần quả bóng bị kéo giãn một chút, với đầu dương nằm gần quả bóng hơn. Điện tích ở gần hút mạnh hơn điện tích ở xa, nên bức tường hút quả bóng.
 :::
 
-Hãy cọ một quả bóng bay lên tóc rồi áp nó vào tường. Buông tay ra, quả bóng vẫn nằm yên ở đó. Nó có thể nằm như vậy cả tiếng đồng hồ. Đưa quả bóng lại gần những mẩu giấy nhỏ, các mẩu giấy nhảy lên bám vào nó. Tóc bạn dựng lên và đi theo quả bóng. Có một lực hút, và đó không phải là lực hấp dẫn: lực hút của cả Trái Đất lên quả bóng còn yếu hơn lực hút của một quả bóng đã cọ xát này.
+Hãy cọ một quả bóng bay lên tóc rồi áp nó vào tường. Buông tay ra, quả bóng vẫn nằm yên ở đó. Nó có thể nằm như vậy cả tiếng đồng hồ. Đưa quả bóng lại gần những mẩu giấy nhỏ, các mẩu giấy nhảy lên bám vào nó. Tóc bạn dựng lên và đi theo quả bóng. Có một lực hút, và đó không phải là lực hấp dẫn: cả Trái Đất kéo mỗi mẩu giấy xuống, vậy mà một quả bóng đã cọ xát nhấc được nó lên.
 
-Câu hỏi của chương này dễ đặt ra. Việc cọ xát làm quả bóng tích điện. Nhưng bức tường không có điện tích: không ai cọ xát nó cả. Vì sao một quả bóng đã cọ xát lại dính vào một bức tường không có điện tích?
+Việc cọ xát làm quả bóng tích điện. Nhưng không ai cọ xát bức tường, nên bức tường không có điện tích. Vì sao một quả bóng đã cọ xát lại dính vào một bức tường không có điện tích?
 
-Để trả lời, chúng ta cần bốn ý tưởng. Điện tích có hai loại, và việc cọ xát chuyển điện tích từ vật này sang vật khác (@sec:chg-two-kinds). Tổng điện tích không bao giờ thay đổi, và điện tích luôn là một số nguyên lần của một điện tích nhỏ nhất (@sec:chg-conservation). Trong một số vật liệu, điện tích di chuyển tự do, trong một số vật liệu khác thì không, và một vật tích điện làm thay đổi vị trí của các điện tích trong một vật trung hoà ở gần nó (@sec:chg-conductors). Lực giữa hai điện tích giảm tỉ lệ nghịch với bình phương khoảng cách giữa chúng (@sec:chg-coulomb-law), và lực của nhiều điện tích cộng với nhau như các vectơ (@sec:chg-superposition). Với bốn ý tưởng này, @sec:chg-conductors trả lời câu hỏi về quả bóng chỉ trong vài dòng. Sau đó chương hỏi chúng ta biết định luật tỉ lệ nghịch với bình phương khoảng cách chính xác đến đâu (@sec:chg-inverse-square), và bạn đo điện tích của một quả bóng bay bằng một sợi chỉ và một cây thước (@sec:chg-balloon-lab).
+Để trả lời, chúng ta cần bốn ý tưởng. Điện tích có hai loại, và việc cọ xát chuyển điện tích từ vật này sang vật khác (@sec:chg-two-kinds). Tổng điện tích không bao giờ thay đổi, và điện tích luôn là một số nguyên lần của một điện tích nhỏ nhất (@sec:chg-conservation). Trong một số vật liệu, điện tích di chuyển tự do, trong một số vật liệu khác thì không, và một vật tích điện làm thay đổi vị trí của các điện tích trong một vật trung hòa ở gần nó (@sec:chg-conductors). Lực giữa hai điện tích giảm tỉ lệ nghịch với bình phương khoảng cách giữa chúng (@sec:chg-coulomb-law), và lực của nhiều điện tích cộng với nhau như các vectơ (@sec:chg-superposition). Với bốn ý tưởng này, @sec:chg-conductors trả lời câu hỏi về quả bóng chỉ trong vài dòng. Sau đó chương hỏi chúng ta biết định luật tỉ lệ nghịch với bình phương khoảng cách chính xác đến đâu (@sec:chg-inverse-square), và bạn đo điện tích của một quả bóng bay bằng một sợi chỉ và một cây thước (@sec:chg-balloon-lab).
 
 ## Mục tiêu
 
 - Xếp các kết quả của thí nghiệm băng dính vào hai loại điện tích, và dự đoán dấu điện tích mà một vật nhận được khi cọ xát, dựa vào dãy ma sát điện.
-- Phát biểu sự bảo toàn và sự lượng tử hoá của điện tích, và tìm $e$ từ số liệu năm 1913 của Millikan với sai số dưới một phần trăm, kèm độ bất định của nó.
-- Giải thích sự nhiễm điện do tiếp xúc và do hưởng ứng, và giải thích vì sao một vật tích điện hút một vật cách điện trung hoà.
+- Phát biểu sự bảo toàn và sự lượng tử hóa của điện tích, và tìm $e$ từ số liệu năm 1913 của Millikan với sai số dưới một phần trăm, kèm độ bất định của nó.
+- Giải thích sự nhiễm điện do tiếp xúc và do hưởng ứng, và giải thích vì sao một vật tích điện hút một vật cách điện trung hòa.
 - Tính lực giữa các điện tích điểm bằng dạng vectơ của định luật Coulomb và bằng phép chồng chất, và vẽ giản đồ vectơ cho mỗi lực.
 - Đo điện tích của một quả bóng bay với độ chính xác khoảng 20 phần trăm, chỉ với hai quả bóng bay, một sợi chỉ và một cây thước.
 

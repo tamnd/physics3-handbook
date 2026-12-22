@@ -1,0 +1,1024 @@
+species,common_name,order,adult_mass_g,max_longevity_yr,data_quality,sample_size
+Abrocoma bennettii,Bennett's chinchilla rat,Rodentia,265.5,2.3,acceptable,small
+Acinonyx jubatus,Cheetah,Carnivora,53500.0,20.5,high,large
+Acomys cahirinus,Spiny mouse,Rodentia,45.2,5.9,high,large
+Acomys wilsoni,Wilson's spiny mouse,Rodentia,20.0,5.6,acceptable,small
+Acrobates pygmaeus,Pygmy gliding possum,Diprotodontia,13.0,8.8,high,large
+Acrocodia indica,Malayan tapir,Perissodactyla,250000.0,36.5,acceptable,medium
+Addax nasomaculatus,Addax,Artiodactyla,92500.0,28.0,high,large
+Aepyceros melampus,Impala,Artiodactyla,52500.0,25.6,high,large
+Aepyprymnus rufescens,Rufous 'rat'-kangaroo,Diprotodontia,3250.0,12.8,acceptable,tiny
+Ailuropoda melanoleuca,Giant panda,Carnivora,117500.0,36.8,acceptable,small
+Ailurus fulgens,Red panda,Carnivora,4325.0,19.0,high,large
+Alcelaphus buselaphus,Hartebeest,Artiodactyla,159000.0,22.5,acceptable,medium
+Allactaga elater,Small five-toed jerboa,Rodentia,58.7,5.2,acceptable,small
+Allactaga euphratica,Euphrates jerboa,Rodentia,232.0,4.2,acceptable,small
+Allactaga major,Great jerboa,Rodentia,350.0,7.0,acceptable,tiny
+Allactaga sibirica,Mongolian five-toed jerboa,Rodentia,117.5,4.5,acceptable,small
+Allenopithecus nigroviridis,Allen's swamp monkey,Primates,4702.5,27.0,acceptable,medium
+Allochrocebus lhoesti,L'hoest's monkey,Primates,4700.0,24.1,acceptable,medium
+Allochrocebus preussi,Preuss's monkey,Primates,5250.0,26.0,acceptable,small
+Alouatta caraya,Black howler monkey,Primates,5462.5,32.4,acceptable,medium
+Alouatta palliata,Mantled howler monkey,Primates,7000.0,24.0,acceptable,small
+Alouatta seniculus,Red howler monkey,Primates,6543.2,25.0,acceptable,small
+Alticola semicanus,Mongolian silver vole,Rodentia,36.0,3.8,acceptable,small
+Ammospermophilus harrisii,Harris's antelope squirrel,Rodentia,126.0,10.6,acceptable,medium
+Ammospermophilus leucurus,White-tailed antelope squirrel,Rodentia,105.0,11.2,acceptable,small
+Ammotragus lervia,Aoudad,Artiodactyla,92500.0,21.7,acceptable,large
+Anoura geoffroyi,Geoffroy's tailless bat,Chiroptera,15.2,10.0,acceptable,small
+Antechinomys laniger,Kultarr,Dasyuromorphia,24.0,3.5,acceptable,small
+Antechinus agilis,Agile antechinus,Dasyuromorphia,18.0,4.7,acceptable,tiny
+Antechinus bellus,Fawn antechinus,Dasyuromorphia,34.0,3.4,acceptable,small
+Antechinus flavipes,Yellow-footed antechinus,Dasyuromorphia,45.0,3.9,acceptable,small
+Antechinus stuartii,Brown antechinus,Dasyuromorphia,27.5,5.4,acceptable,small
+Antechinus swainsonii,Dusky antechinus,Dasyuromorphia,41.0,3.3,acceptable,small
+Antidorcas marsupialis,Springbok,Artiodactyla,39000.0,19.8,high,large
+Antilocapra americana,Pronghorn,Artiodactyla,46100.0,17.0,acceptable,medium
+Antilope cervicapra,Blackbuck,Artiodactyla,37500.0,23.9,high,large
+Antrozous pallidus,Pallid bat,Chiroptera,20.8,14.8,acceptable,small
+Aonyx capensis,African clawless otter,Carnivora,23500.0,14.2,acceptable,small
+Aonyx cinereus,Oriental small-clawed otter,Carnivora,3000.0,23.0,acceptable,large
+Aotus azarae,Azara's night monkey,Primates,1230.0,30.0,acceptable,small
+Aotus lemurinus,Lemurine night monkey,Primates,874.0,33.8,acceptable,medium
+Aotus trivirgatus,Northern night monkey,Primates,800.0,30.1,acceptable,medium
+Aotus vociferans,Noisy night monkey,Primates,873.0,22.1,acceptable,small
+Apodemus argenteus,Small Japanese field mouse,Rodentia,23.4,5.0,acceptable,small
+Apodemus flavicollis,Yellow-necked mouse,Rodentia,29.4,4.5,acceptable,small
+Apodemus peninsulae,Korean field mouse,Rodentia,32.9,4.4,acceptable,tiny
+Apodemus speciosus,Large Japanese field mouse,Rodentia,44.0,5.3,acceptable,small
+Apodemus sylvaticus,Long-tailed field mouse,Rodentia,23.4,6.3,acceptable,medium
+Arctictis binturong,Binturong,Carnivora,12250.0,27.0,acceptable,medium
+Arctocebus calabarensis,Calabar angwantibo,Primates,257.5,13.0,acceptable,small
+Arctocephalus australis,South American fur seal,Carnivora,110000.0,30.6,acceptable,small
+Arctocephalus pusillus,South African fur seal,Carnivora,127551.0,32.1,acceptable,medium
+Arctogalidia trivirgata,Small-toothed palm civet,Carnivora,2250.0,16.1,acceptable,small
+Arctonyx collaris,Hog badger,Carnivora,10500.0,15.8,acceptable,small
+Artibeus jamaicensis,Jamaican fruit-eating bat,Chiroptera,42.2,19.2,acceptable,large
+Arvicanthis niloticus,Nile kusu,Rodentia,110.0,6.7,acceptable,medium
+Arvicola amphibius,European water vole,Rodentia,120.0,2.5,acceptable,tiny
+Atelerix albiventris,Four-toed hedgehog,Erinaceomorpha,500.0,11.4,high,large
+Ateles belzebuth,White-bellied spider monkey,Primates,7535.0,37.0,acceptable,small
+Ateles chamek,Chamek spider monkey,Primates,6000.0,42.8,acceptable,medium
+Ateles fusciceps,Brown-headed spider monkey,Primates,7000.0,46.0,acceptable,large
+Ateles geoffroyi,Central American spider monkey,Primates,7267.5,47.1,acceptable,large
+Ateles marginatus,White-whiskered spider monkey,Primates,6000.0,44.0,acceptable,tiny
+Ateles paniscus,Black spider monkey,Primates,7887.5,46.0,acceptable,medium
+Atelocynus microtis,Short-eared dog,Carnivora,9500.0,11.9,acceptable,small
+Atherurus africanus,African brush-tailed porcupine,Rodentia,2750.0,22.9,acceptable,small
+Atilax paludinosus,Marsh mongoose,Carnivora,3300.0,20.8,acceptable,small
+Axis axis,Chital,Artiodactyla,36000.0,20.8,high,large
+Axis calamianensis,Calamian deer,Artiodactyla,40500.0,17.2,acceptable,medium
+Axis kuhlii,Bawean deer,Artiodactyla,55000.0,17.8,acceptable,small
+Axis porcinus,Hog deer,Artiodactyla,43000.0,22.9,acceptable,medium
+Babyrousa babyrussa,Babirusa,Artiodactyla,71500.0,22.9,acceptable,medium
+Baiomys taylori,Northern pygmy mouse,Rodentia,8.0,3.3,acceptable,small
+Balaena mysticetus,Bowhead whale,Cetacea,100000000.0,211.0,acceptable,medium
+Balaenoptera acutorostrata,Common minke whale,Cetacea,7500000.0,50.0,acceptable,medium
+Balaenoptera borealis,Sei whale,Cetacea,20000000.0,74.0,acceptable,medium
+Balaenoptera edeni,Bryde's whale,Cetacea,16000000.0,72.0,acceptable,medium
+Balaenoptera musculus,Blue whale,Cetacea,136000000.0,110.0,acceptable,medium
+Balaenoptera physalus,Fin whale,Cetacea,70000000.0,114.0,acceptable,medium
+Barbastella barbastellus,Western barbastelle,Chiroptera,10.25,23.0,acceptable,medium
+Bassaricyon alleni,Allen's olingo,Carnivora,1235.0,25.2,acceptable,small
+Bassaricyon gabbii,Olingo,Carnivora,1235.0,21.8,acceptable,tiny
+Bassariscus astutus,Ringtail,Carnivora,1015.0,19.0,acceptable,medium
+Bassariscus sumichrasti,Cacomistle,Carnivora,900.0,24.0,acceptable,small
+Bdeogale nigripes,Black-footed mongoose,Carnivora,2000.0,15.8,acceptable,small
+Berardius bairdii,Baird's beaked whale,Cetacea,11380000.0,84.0,acceptable,medium
+Bettongia penicillata,Woylie,Diprotodontia,1500.0,18.8,acceptable,medium
+Bison bison,American bison,Artiodactyla,630000.0,33.5,high,large
+Bison bonasus,European bison,Artiodactyla,610000.0,26.4,acceptable,medium
+Blarina brevicauda,Northern short-tailed shrew,Soricomorpha,21.6,2.2,acceptable,small
+Blarina hylophaga,Elliot's short-tailed shrew,Soricomorpha,14.5,2.8,acceptable,small
+Bos frontalis,Gaur,Artiodactyla,825000.0,26.2,acceptable,medium
+Bos grunniens,Yak,Artiodactyla,667000.0,26.3,high,large
+Bos javanicus,Banteng,Artiodactyla,700000.0,27.1,acceptable,medium
+Bos taurus,Domestic cattle,Artiodactyla,750000.0,20.0,questionable,large
+Boselaphus tragocamelus,Nilgai,Artiodactyla,180000.0,21.7,high,large
+Brachyteles arachnoides,"Southern muriqui, or Woolly spider monkey, or Muriqui",Primates,11170.0,40.0,acceptable,medium
+Bubalus bubalis,Water buffalo,Artiodactyla,725000.0,34.9,acceptable,medium
+Bubalus depressicornis,Anoa,Artiodactyla,155000.0,36.1,acceptable,medium
+Bubalus quarlesi,Mountain anoa,Artiodactyla,150000.0,29.2,acceptable,tiny
+Budorcas taxicolor,Takin,Artiodactyla,180000.0,21.9,acceptable,medium
+Burramys parvus,Mountain pygmy possum,Diprotodontia,45.0,12.0,acceptable,medium
+Cacajao calvus,"Bald uacari, or Red uakari",Primates,3165.0,35.8,acceptable,small
+Callimico goeldii,Goeldi's monkey,Primates,555.0,22.2,high,large
+Callithrix geoffroyi,Geoffroy's marmoset,Primates,342.0,17.6,acceptable,large
+Callithrix jacchus,White-tufted-ear marmoset,Primates,255.2,22.8,high,large
+Callithrix kuhlii,Wied's black-tufted-ear marmoset,Primates,342.0,20.0,acceptable,medium
+Callithrix penicillata,Black-pencilled marmoset,Primates,307.0,15.4,acceptable,medium
+Callosciurus caniceps,Gray-bellied squirrel,Rodentia,257.0,13.7,acceptable,small
+Callosciurus erythraeus,Pallas's squirrel,Rodentia,272.0,17.0,acceptable,small
+Callosciurus notatus,Plantain squirrel,Rodentia,190.0,14.8,acceptable,tiny
+Callosciurus prevostii,Prevost's squirrel,Rodentia,400.0,21.1,acceptable,medium
+Callospermophilus lateralis,Golden-mantled ground squirrel,Rodentia,157.6,10.4,acceptable,small
+Calomyscus bailwardi,Mouse-like hamster,Rodentia,20.4,9.4,acceptable,small
+Caluromys derbianus,Central American woolly opossum,Didelphimorphia,330.0,8.7,acceptable,small
+Caluromys philander,Bare-tailed woolly opossum,Didelphimorphia,350.0,8.9,acceptable,tiny
+Camelus bactrianus,Bactrian camel,Artiodactyla,475000.0,35.4,high,large
+Camelus dromedarius,Dromedary,Artiodactyla,434000.0,28.4,acceptable,medium
+Canis adustus,Side-striped jackal,Carnivora,10250.0,13.7,acceptable,small
+Canis aureus,Golden jackal,Carnivora,11000.0,18.8,acceptable,medium
+Canis familiaris,Domestic dog,Carnivora,40000.0,27.0,acceptable,large
+Canis latrans,Coyote,Carnivora,13250.0,21.8,acceptable,medium
+Canis lupus,Gray wolf,Carnivora,26625.0,20.6,high,large
+Canis mesomelas,Black-backed jackal,Carnivora,10250.0,16.7,acceptable,medium
+Cannomys badius,Lesser bamboo rat,Rodentia,650.0,4.8,acceptable,small
+Capra caucasica,West Caucasian tur,Artiodactyla,70000.0,19.3,acceptable,medium
+Capra cylindricornis,East Caucasian tur,Artiodactyla,50000.0,20.2,acceptable,small
+Capra falconeri,Markhor,Artiodactyla,41000.0,19.1,high,large
+Capra hircus,Domestic goat,Artiodactyla,61000.0,20.8,high,large
+Capra ibex,Ibex,Artiodactyla,82500.0,21.0,acceptable,large
+Capra nubiana,Nubian ibex,Artiodactyla,46250.0,22.4,acceptable,large
+Capra sibirica,Siberian ibex,Artiodactyla,130000.0,22.3,acceptable,medium
+Capreolus capreolus,Western roe deer,Artiodactyla,21666.7,17.5,acceptable,medium
+Capricornis crispus,Japanese serow,Artiodactyla,80000.0,24.0,acceptable,small
+Capricornis sumatraensis,Serow,Artiodactyla,95000.0,18.5,acceptable,small
+Capromys pilorides,Desmarest's hutia,Rodentia,4683.3,13.8,acceptable,small
+Caracal caracal,Caracal,Carnivora,16000.0,20.3,acceptable,medium
+Carlito syrichta,Philippine tarsier,Primates,119.2,16.0,acceptable,tiny
+Carollia perspicillata,Seba's short-tailed bat,Chiroptera,15.0,17.0,high,large
+Castor canadensis,American beaver,Rodentia,20250.0,23.4,acceptable,small
+Catopuma temminckii,Asiatic golden cat,Carnivora,13500.0,23.0,acceptable,medium
+Cavia aperea,Brazilian guinea pig,Rodentia,341.0,6.0,high,large
+Cavia porcellus,Guinea pig,Rodentia,728.0,12.0,high,large
+Cavia tschudii,Montane guinea pig,Rodentia,637.5,6.3,acceptable,small
+Cebuella pygmaea,Pygmy marmoset,Primates,124.0,18.6,high,large
+Cebus albifrons,White-fronted capuchin,Primates,2467.5,40.4,acceptable,medium
+Cebus capucinus,White-faced capuchin,Primates,2655.0,54.0,acceptable,medium
+Cebus olivaceus,Weeping capuchin,Primates,2552.5,47.0,acceptable,medium
+Cephalopachus bancanus,Western tarsier,Primates,122.5,16.3,acceptable,small
+Cephalophus dorsalis,Bay duiker,Artiodactyla,11600.0,17.5,acceptable,small
+Cephalophus jentinki,Jentink's duiker,Artiodactyla,70000.3,21.0,acceptable,tiny
+Cephalophus natalensis,Natal duiker,Artiodactyla,10000.0,15.2,acceptable,medium
+Cephalophus niger,Black duiker,Artiodactyla,18100.0,14.8,acceptable,small
+Cephalophus nigrifrons,Black-fronted duiker,Artiodactyla,13900.0,17.9,acceptable,small
+Cephalophus rufilatus,Red-flanked duiker,Artiodactyla,13000.0,15.2,acceptable,medium
+Cephalophus silvicultor,Yellow-backed duiker,Artiodactyla,62000.0,22.5,acceptable,medium
+Cephalophus weynsi,Weyns's duiker,Artiodactyla,10000.0,15.2,acceptable,small
+Ceratotherium simum,White rhinoceros,Perissodactyla,2175000.0,45.0,high,large
+Cercartetus nanus,Eastern pygmy possum,Diprotodontia,40.0,10.3,acceptable,small
+Cercocebus agilis,Agile mangabey,Primates,8000.0,31.0,acceptable,tiny
+Cercocebus torquatus,Red-capped mangabey,Primates,9492.5,46.0,acceptable,medium
+Cercopithecus ascanius,Black-cheeked white-nosed monkey,Primates,3705.0,31.2,acceptable,medium
+Cercopithecus campbelli,Campbell's monkey,Primates,3600.0,30.0,acceptable,small
+Cercopithecus cephus,Moustached monkey,Primates,3585.0,36.0,acceptable,small
+Cercopithecus diana,Diana monkey,Primates,4550.0,35.1,acceptable,medium
+Cercopithecus erythrogaster,Red-bellied monkey,Primates,3250.0,24.0,acceptable,tiny
+Cercopithecus hamlyni,Owl-faced monkey,Primates,4425.0,28.6,acceptable,small
+Cercopithecus mitis,Blue monkey,Primates,9000.0,37.8,acceptable,medium
+Cercopithecus mona,Mona monkey,Primates,4500.0,30.0,acceptable,medium
+Cercopithecus neglectus,De Brazza's monkey,Primates,5945.0,30.8,acceptable,medium
+Cercopithecus nictitans,White-nosed guenon,Primates,5465.0,31.0,acceptable,small
+Cercopithecus petaurista,Lesser white-nosed monkey,Primates,3650.0,29.0,acceptable,medium
+Cercopithecus pogonias,Crowned guenon,Primates,3580.0,27.0,acceptable,small
+Cercopithecus wolfi,Wolf's monkey,Primates,3390.0,24.0,acceptable,small
+Cerdocyon thous,Crab-eating fox,Carnivora,6500.0,12.7,acceptable,small
+Cervus elaphus,Red deer,Artiodactyla,200000.0,31.5,high,large
+Cervus nippon,Sika deer,Artiodactyla,42000.0,26.3,high,large
+Chaetodipus fallax,San Diego pocket mouse,Rodentia,18.7,8.3,acceptable,small
+Chaetodipus formosus,Long-tailed pocket mouse,Rodentia,19.0,7.1,acceptable,small
+Chaetophractus vellerosus,Screaming hairy armadillo,Cingulata,840.0,16.2,acceptable,small
+Chaetophractus villosus,Large hairy armadillo,Cingulata,3000.0,25.2,acceptable,medium
+Chalinolobus gouldii,Gould's wattled bat,Chiroptera,15.87,7.8,acceptable,large
+Chalinolobus morio,Chocolate wattled bat,Chiroptera,8.91,9.6,acceptable,large
+Cheirogaleus major,Greater dwarf lemur,Primates,395.0,13.4,questionable,small
+Cheirogaleus medius,Fat-tailed dwarf lemur,Primates,380.0,29.0,acceptable,medium
+Chinchilla lanigera,Long-tailed chinchilla,Rodentia,642.5,17.2,acceptable,large
+Chironectes minimus,Water opossum (yapok),Didelphimorphia,700.0,3.1,acceptable,small
+Chiropodomys gliroides,Pencil-tailed tree mouse,Rodentia,29.0,3.6,acceptable,small
+Chiropotes albinasus,White-nosed bearded saki,Primates,2910.0,20.0,acceptable,small
+Chiropotes satanas,Brown-bearded saki,Primates,2942.5,19.6,acceptable,tiny
+Chlorocebus aethiops,"Grivet, or Vervet",Primates,5620.0,32.0,acceptable,medium
+Choloepus didactylus,Southern two-toed sloth,Pilosa,6250.0,36.8,acceptable,medium
+Choloepus hoffmanni,Hoffmann's two-toed sloth,Pilosa,6250.0,41.0,acceptable,medium
+Chrysocyon brachyurus,Maned wolf,Carnivora,21500.0,16.8,acceptable,medium
+Civettictis civetta,African civet,Carnivora,13666.7,28.0,acceptable,small
+Coendou prehensilis,Prehensile-tailed porcupine,Rodentia,3900.0,26.6,acceptable,medium
+Colobus angolensis,Angolan colobus,Primates,8625.0,35.3,acceptable,medium
+Colobus guereza,Guereza,Primates,9950.0,35.0,high,large
+Colobus polykomos,King colobus,Primates,9525.0,33.9,acceptable,small
+Condylura cristata,Star-nosed mole,Soricomorpha,55.3,2.5,questionable,small
+Conepatus chinga,Molina's hog-nosed skunk,Carnivora,3400.0,10.0,acceptable,small
+Conepatus leuconotus,"American hog-nosed skunk, or Hog-nosed skunk",Carnivora,1900.0,10.2,acceptable,tiny
+Conilurus penicillatus,Brush-tailed rabbit rat,Rodentia,144.0,4.5,acceptable,small
+Connochaetes gnou,Black wildebeest,Artiodactyla,132250.0,21.8,acceptable,medium
+Connochaetes taurinus,Blue wildebeest,Artiodactyla,164500.0,24.3,high,large
+Corynorhinus townsendii,Townsend's big-eared bat,Chiroptera,14.25,20.5,acceptable,medium
+Cricetomys emini,Giant rat,Rodentia,1300.0,7.4,acceptable,tiny
+Cricetomys gambianus,Gambian rat,Rodentia,1500.0,8.4,acceptable,small
+Cricetus cricetus,Black-bellied hamster,Rodentia,506.7,3.6,acceptable,small
+Crocidura flavescens,Greater red musk shrew,Soricomorpha,45.0,2.2,acceptable,small
+Crocidura leucodon,Bicolored shrew,Soricomorpha,11.0,2.9,acceptable,small
+Crocidura russula,White-toothed shrew,Soricomorpha,11.6,4.0,acceptable,tiny
+Crocidura suaveolens,Lesser shrew,Soricomorpha,7.7,2.8,acceptable,small
+Crocuta crocuta,Spotted hyena,Carnivora,63000.0,41.1,acceptable,medium
+Crossarchus obscurus,Long-nosed cusimanse,Carnivora,790.0,13.3,acceptable,small
+Cryptomys anselli,Ansell's mole-rat,Rodentia,90.0,20.6,acceptable,medium
+Cryptomys damarensis,Damaraland mole-rat,Rodentia,180.0,15.5,acceptable,medium
+Cryptomys hottentotus,African mole rat,Rodentia,132.5,11.0,questionable,small
+Cryptomys mechowii,Giant mole-rat,Rodentia,250.0,20.0,questionable,medium
+Cryptoprocta ferox,Fossa,Carnivora,9500.0,23.1,acceptable,medium
+Cryptotis parva,Least shrew,Soricomorpha,4.5,3.5,acceptable,medium
+Ctenodactylus gundi,Gundi,Rodentia,288.8,5.8,acceptable,small
+Cuniculus paca,Lowland paca,Rodentia,9000.0,16.3,acceptable,small
+Cuniculus taczanowskii,Mountain paca,Rodentia,8999.9,18.9,acceptable,small
+Cuon alpinus,Dhole,Carnivora,15750.0,16.1,acceptable,medium
+Cynictis penicillata,Yellow mongoose,Carnivora,598.5,15.2,acceptable,medium
+Cynomys ludovicianus,Black-tailed prairie dog,Rodentia,1125.0,15.0,acceptable,large
+Cynopterus brachyotis,Lesser short-nosed fruit bat,Chiroptera,45.0,10.1,acceptable,medium
+Cynopterus sphinx,Greater short-nosed fruit bat,Chiroptera,75.0,10.0,acceptable,small
+Dactylopsila trivirgata,Striped possum,Diprotodontia,318.0,9.6,acceptable,small
+Dama dama,Fallow deer,Artiodactyla,70000.0,27.0,acceptable,large
+Damaliscus lunatus,Topi,Artiodactyla,110000.0,35.0,acceptable,medium
+Damaliscus pygargus,"Bontebok, or Sassaby, or Blesbok",Artiodactyla,84500.0,23.0,high,large
+Dasycercus cristicauda,Mulgara,Dasyuromorphia,115.0,7.4,acceptable,small
+Dasyprocta azarae,Azara's agouti,Rodentia,2650.0,11.8,acceptable,medium
+Dasyprocta cristata,Crested agouti,Rodentia,2650.0,14.0,acceptable,tiny
+Dasyprocta fuliginosa,Black agouti,Rodentia,3500.0,18.0,acceptable,small
+Dasyprocta leporina,"Red-rumped agouti, or Agouti",Rodentia,3265.0,17.8,high,large
+Dasyprocta mexicana,Mexican agouti,Rodentia,2700.0,13.1,acceptable,small
+Dasyprocta prymnolopha,Black-rumped agouti,Rodentia,2900.0,16.3,acceptable,small
+Dasyprocta punctata,Central American agouti,Rodentia,2150.0,13.8,acceptable,medium
+Dasypus novemcinctus,Nine-banded armadillo,Cingulata,5500.0,22.3,acceptable,medium
+Dasypus septemcinctus,Seven-banded armadillo,Cingulata,1475.0,16.8,questionable,small
+Dasyuroides byrnei,Kowari,Dasyuromorphia,105.0,8.0,acceptable,small
+Dasyurus geoffroii,Western quoll,Dasyuromorphia,890.0,6.2,acceptable,small
+Dasyurus hallucatus,Northern quoll,Dasyuromorphia,525.0,5.9,acceptable,small
+Dasyurus maculatus,"Tiger quoll, or Australian tiger cat",Dasyuromorphia,5500.0,6.8,acceptable,small
+Dasyurus viverrinus,Eastern quoll,Dasyuromorphia,1090.0,6.8,acceptable,small
+Daubentonia madagascariensis,Aye-aye,Primates,2277.5,32.3,acceptable,small
+Delphinapterus leucas,Beluga,Cetacea,1430000.0,40.0,acceptable,medium
+Delphinus delphis,Short-beaked saddleback dolphin,Cetacea,80000.0,25.0,acceptable,medium
+Dendrohyrax arboreus,"Southern tree hyrax, or Tree hyrax",Hyracoidea,3000.0,13.6,acceptable,small
+Dendrolagus dorianus,Doria's tree kangaroo,Diprotodontia,9581.0,19.0,acceptable,tiny
+Dendrolagus goodfellowi,Goodfellow's tree kangaroo,Diprotodontia,7400.0,23.6,acceptable,medium
+Dendrolagus inustus,Grizzled tree kangaroo,Diprotodontia,11400.0,23.8,acceptable,tiny
+Dendrolagus matschiei,Matschie's tree kangaroo,Diprotodontia,7200.0,26.9,acceptable,medium
+Dendrolagus ursinus,Black tree kangaroo,Diprotodontia,8000.0,20.0,acceptable,small
+Dendromus melanotis,Gray climbing mouse,Rodentia,7.4,4.2,acceptable,small
+Dendromus mesomelas,Brant's climbing mouse,Rodentia,13.0,3.3,acceptable,small
+Desmodillus auricularis,Cape short-eared gerbil,Rodentia,54.5,6.1,acceptable,small
+Desmodus rotundus,Vampire bat,Chiroptera,33.2,29.2,acceptable,medium
+Dicerorhinus sumatrensis,Sumatran rhinoceros,Perissodactyla,1260000.0,32.8,acceptable,tiny
+Diceros bicornis,Black rhinoceros,Perissodactyla,1100000.0,57.0,acceptable,medium
+Dicrostonyx groenlandicus,Collared lemming,Rodentia,66.0,3.3,acceptable,medium
+Didelphis aurita,Big-eared opossum,Didelphimorphia,850.0,4.0,acceptable,small
+Didelphis marsupialis,Southern opossum,Didelphimorphia,1530.0,4.2,acceptable,small
+Didelphis virginiana,Virginia opossum,Didelphimorphia,3000.0,6.6,acceptable,medium
+Dinomys branickii,Pacarana,Rodentia,12250.0,12.8,acceptable,small
+Diphylla ecaudata,Hairy-legged vampire bat,Chiroptera,28.0,8.0,acceptable,medium
+Dipodillus campestris,North African gerbil,Rodentia,28.4,7.3,acceptable,medium
+Dipodomys deserti,Desert kangaroo rat,Rodentia,116.0,8.6,acceptable,small
+Dipodomys heermanni,Heermann's kangaroo rat,Rodentia,65.0,8.3,acceptable,small
+Dipodomys merriami,Merriam's kangaroo rat,Rodentia,42.0,9.7,acceptable,medium
+Dipodomys ordii,Ord's kangaroo rat,Rodentia,57.0,9.9,acceptable,small
+Dipodomys spectabilis,Banner-tailed kangaroo rat,Rodentia,145.0,12.7,acceptable,tiny
+Dobsonia moluccensis,Moluccan naked-backed fruit bat,Chiroptera,430.0,12.3,acceptable,small
+Dolichotis patagonum,Patagonian mara,Rodentia,12500.0,14.4,high,large
+Dorcopsis luctuosa,Gray dorcopsis,Diprotodontia,3570.0,13.9,acceptable,small
+Dorcopsis muelleri,Brown dorcopsis,Diprotodontia,5000.0,12.4,acceptable,small
+Dorcopsulus macleayi,"Macleay's dorcopsis, or Papuan mountain wallaby",Diprotodontia,2988.0,7.9,acceptable,small
+Dryomys nitedula,Forest dormouse,Rodentia,26.0,4.1,acceptable,small
+Dugong dugon,Dugong,Sirenia,360000.0,73.0,acceptable,small
+Echinops telfairi,Lesser hedgehog tenrec,Afrosoricida,180.0,19.0,acceptable,medium
+Echymipera rufescens,Long-nosed echymipera,Peramelemorphia,1250.0,3.1,acceptable,small
+Eidolon helvum,Straw-colored fruit bat,Chiroptera,306.25,21.8,acceptable,large
+Eira barbara,Tayra,Carnivora,4500.0,22.3,acceptable,medium
+Elaphodus cephalophus,Tufted deer,Artiodactyla,33500.0,22.7,acceptable,medium
+Elaphurus davidianus,Pere David's deer,Artiodactyla,186500.0,27.5,high,large
+Elephantulus intufi,"Bushveld elephant shrew, or Long-eared elephant shrew",Macroscelidea,52.0,9.3,acceptable,small
+Elephantulus rozeti,North African elephant shrew,Macroscelidea,48.0,7.2,acceptable,small
+Elephantulus rufescens,Rufous elephant shrew,Macroscelidea,58.0,7.9,acceptable,small
+Elephas maximus,Asiatic elephant,Proboscidea,3178000.0,79.6,acceptable,large
+Eliomys melanurus,Asian garden dormouse,Rodentia,122.5,6.2,acceptable,small
+Eliomys quercinus,Garden dormouse,Rodentia,82.5,5.5,acceptable,small
+Ellobius talpinus,Northern mole vole,Rodentia,40.0,6.4,acceptable,large
+Enhydra lutris,Sea otter,Carnivora,25850.0,27.0,acceptable,medium
+Epomophorus gambianus,Gambian epauletted fruit bat,Chiroptera,80.0,7.8,acceptable,small
+Epomophorus wahlbergi,Wahlberg's epauletted fruit bat,Chiroptera,80.0,10.1,acceptable,tiny
+Eptesicus fuscus,Big brown bat,Chiroptera,23.0,19.0,acceptable,medium
+Eptesicus nilssonii,Northern bat,Chiroptera,13.0,20.0,acceptable,medium
+Eptesicus serotinus,Serotine,Chiroptera,18.2,21.0,acceptable,medium
+Equus asinus,African wild ass,Perissodactyla,164998.0,47.0,high,large
+Equus caballus,Horse,Perissodactyla,300000.0,57.0,high,large
+Equus grevyi,Grevy's zebra,Perissodactyla,384000.0,31.0,high,large
+Equus hemionus,Kulan,Perissodactyla,230000.0,31.6,acceptable,medium
+Equus kiang,Kiang,Perissodactyla,275000.0,30.1,acceptable,medium
+Equus quagga,Quagga,Perissodactyla,280000.0,38.0,high,large
+Equus zebra,Mountain zebra,Perissodactyla,296000.0,33.2,acceptable,medium
+Erethizon dorsatus,North American porcupine,Rodentia,8600.0,23.4,acceptable,medium
+Erinaceus amurensis,Amur hedgehog,Erinaceomorpha,774.475,8.0,acceptable,tiny
+Erinaceus concolor,Eastern European hedgehog,Erinaceomorpha,719.0,7.0,acceptable,tiny
+Erinaceus europaeus,Western European hedgehog,Erinaceomorpha,750.0,11.7,acceptable,medium
+Erythrocebus patas,Patas monkey,Primates,7750.0,30.0,acceptable,medium
+Eschrichtius robustus,Gray whale,Cetacea,28500000.0,77.0,acceptable,medium
+Eubalaena australis,Southern right whale,Cetacea,45000000.0,70.0,acceptable,medium
+Eubalaena glacialis,North atlantic right whale,Cetacea,23000000.0,67.0,acceptable,medium
+Eudorcas rufifrons,Red-fronted gazelle,Artiodactyla,15011.0,14.5,acceptable,medium
+Eudorcas thomsonii,Thomson's gazelle,Artiodactyla,25000.0,20.0,acceptable,medium
+Eulemur coronatus,Crowned lemur,Primates,1645.0,27.0,acceptable,medium
+Eulemur fulvus,Brown lemur,Primates,2485.0,35.5,acceptable,medium
+Eulemur macaco,Black lemur,Primates,2467.0,37.5,acceptable,medium
+Eulemur mongoz,Mongoose lemur,Primates,1555.0,36.2,acceptable,medium
+Eulemur rubriventer,Red-bellied lemur,Primates,2191.5,31.7,acceptable,medium
+Eumetopias jubatus,Steller sea lion,Carnivora,415000.0,32.8,acceptable,small
+Euphractus sexcinctus,Six-banded armadillo,Cingulata,4850.0,22.1,acceptable,medium
+Falsistrellus tasmaniensis,Eastern false pipistrelle,Chiroptera,22.54,6.0,acceptable,small
+Felis catus,Domestic cat,Carnivora,3900.0,30.0,questionable,large
+Felis chaus,Jungle cat,Carnivora,10000.0,20.0,acceptable,medium
+Felis manul,Pallas' cat,Carnivora,3500.0,15.9,acceptable,medium
+Felis margarita,Sand cat,Carnivora,2750.0,13.9,acceptable,medium
+Felis nigripes,Black-footed cat,Carnivora,2125.0,15.6,acceptable,medium
+Felis silvestris,Wild cat,Carnivora,5500.0,19.0,acceptable,medium
+Fossa fossana,Malagasy civet,Carnivora,1540.0,21.4,acceptable,small
+Funisciurus anerythrus,Thomas's rope squirrel,Rodentia,218.0,10.0,acceptable,small
+Funisciurus pyrropus,Fire-footed rope squirrel,Rodentia,271.7,9.5,acceptable,tiny
+Galago moholi,South African galago,Primates,169.2,16.6,acceptable,medium
+Galago senegalensis,Senegal galago,Primates,192.2,17.1,acceptable,medium
+Galagoides demidoff,Demidoff's galago,Primates,60.0,13.4,acceptable,small
+Galea musteloides,Common yellow-toothed cavy,Rodentia,337.9,3.5,acceptable,small
+Galea spixii,Spix's yellow-toothed cavy,Rodentia,450.0,4.6,acceptable,small
+Galerella pulverulenta,Cape gray mongoose,Carnivora,650.0,11.7,acceptable,small
+Galerella sanguinea,Slender mongoose,Carnivora,500.0,12.6,acceptable,small
+Galictis cuja,Lesser grison,Carnivora,1000.0,10.2,acceptable,small
+Galictis vittata,Greater grison,Carnivora,2300.0,12.5,acceptable,small
+Galidia elegans,Ring-tailed mongoose,Carnivora,800.0,26.0,acceptable,small
+Gazella cuvieri,Cuvier's gazelle,Artiodactyla,17500.0,17.9,acceptable,medium
+Gazella dorcas,Dorcas gazelle,Artiodactyla,14500.0,23.7,high,large
+Gazella gazella,Mountain gazelle,Artiodactyla,23250.0,18.3,high,large
+Gazella leptoceros,Rhim gazelle,Artiodactyla,48500.0,14.6,acceptable,medium
+Gazella saudiya,Saudi gazelle,Artiodactyla,32185.7,21.0,acceptable,medium
+Gazella subgutturosa,Goitered gazelle,Artiodactyla,48500.0,16.3,high,large
+Genetta genetta,Small-spotted genet,Carnivora,1866.7,22.7,acceptable,medium
+Genetta maculata,Panther genet,Carnivora,2225.0,20.0,acceptable,tiny
+Genetta tigrina,Large-spotted genet,Carnivora,1820.0,21.3,acceptable,small
+Geocapromys brownii,Brown's hutia,Rodentia,1500.0,13.5,acceptable,small
+Geomys bursarius,Plains pocket gopher,Rodentia,176.7,12.0,acceptable,small
+Georychus capensis,Cape mole-rat,Rodentia,181.0,11.2,questionable,tiny
+Gerbilliscus afra,Cape gerbil,Rodentia,74.8,5.7,acceptable,small
+Gerbilliscus validus,Southern savanna gerbil,Rodentia,113.0,5.0,acceptable,small
+Gerbillus gerbillus,Lesser Egyptian gerbil,Rodentia,30.0,5.9,acceptable,small
+Gerbillus nanus,Baluchistan gerbil,Rodentia,18.5,4.5,questionable,small
+Gerbillus perpallidus,Pale gerbil,Rodentia,50.0,5.5,acceptable,medium
+Gerbillus pyramidum,Greater Egyptian gerbil,Rodentia,37.0,8.2,acceptable,small
+Giraffa camelopardalis,Giraffe,Artiodactyla,800000.0,39.5,high,large
+Glaucomys sabrinus,Northern flying squirrel,Rodentia,149.0,14.2,acceptable,small
+Glaucomys volans,Southern flying squirrel,Rodentia,65.4,19.0,acceptable,medium
+Glirulus japonicus,Japanese dormouse,Rodentia,27.0,7.0,acceptable,tiny
+Glis glis,Fat dormouse,Rodentia,125.0,8.7,acceptable,small
+Globicephala macrorhynchus,Short-finned pilot whale,Cetacea,2200000.0,63.0,acceptable,medium
+Globicephala melas,Long-finned pilot whale,Cetacea,1060000.0,60.0,acceptable,tiny
+Glossophaga soricina,Pallas's long-tongued bat,Chiroptera,10.0,11.0,acceptable,large
+Gorilla gorilla,Gorilla,Primates,139842.0,60.1,acceptable,large
+Gracilinanus agilis,"Agile gracile opossum, or Paraguayan slender mouse opossum",Didelphimorphia,22.0,6.1,acceptable,small
+Grammomys dolichurus,Woodland mouse,Rodentia,60.0,4.4,acceptable,small
+Grampus griseus,Risso's dolphin,Cetacea,425000.0,42.5,acceptable,tiny
+Graphiurus murinus,Woodland dormouse,Rodentia,24.0,6.9,acceptable,medium
+Graphiurus platyops,Rock dormouse,Rodentia,46.1,7.3,acceptable,small
+Gulo gulo,Wolverine,Carnivora,16333.3,19.5,acceptable,medium
+Gymnobelideus leadbeateri,Leadbeater's possum,Diprotodontia,127.0,14.1,acceptable,tiny
+Halichoerus grypus,Gray seal,Carnivora,268000.0,42.9,acceptable,medium
+Hapalemur griseus,"Gray bamboo lemur, or Bamboo lemur",Primates,1012.5,23.3,acceptable,small
+Haplonycteris fischeri,Philippine pygmy fruit bat,Chiroptera,18.0,10.0,acceptable,medium
+Helarctos malayanus,Sun bear,Carnivora,46000.0,35.9,acceptable,medium
+Heliosciurus rufobrachium,Red-legged sun squirrel,Rodentia,326.5,8.7,acceptable,small
+Helogale parvula,Dwarf mongoose,Carnivora,274.8,20.0,acceptable,large
+Hemibelideus lemuroides,Lemuroid ringtail possum,Diprotodontia,1040.0,5.4,acceptable,small
+Hemicentetes semispinosus,Streaked tenrec,Afrosoricida,180.0,2.7,questionable,small
+Hemiechinus auritus,Long-eared hedgehog,Erinaceomorpha,342.0,7.6,acceptable,small
+Hemigalus derbyanus,Banded palm civet,Carnivora,2400.0,16.0,acceptable,tiny
+Hemitragus hylocrius,Nilgiri tahr,Artiodactyla,75000.0,17.3,acceptable,small
+Hemitragus jemlahicus,Himalayan tahr,Artiodactyla,35200.0,24.0,acceptable,medium
+Herpestes edwardsi,Indian gray mongoose,Carnivora,1000.0,12.3,acceptable,small
+Herpestes javanicus,Javan mongoose,Carnivora,800.0,16.6,acceptable,small
+Herpestes smithii,Ruddy mongoose,Carnivora,1702.5,17.8,acceptable,small
+Herpestes urva,Crab-eating mongoose,Carnivora,1863.2,13.3,acceptable,small
+Herpestes vitticollis,Striped-necked mongoose,Carnivora,2250.0,12.8,acceptable,small
+Heterocephalus glaber,Naked mole-rat,Rodentia,35.0,31.0,high,large
+Hexaprotodon liberiensis,Pygmy hippopotamus,Artiodactyla,215000.0,42.3,acceptable,medium
+Hippopotamus amphibius,Hippopotamus,Artiodactyla,3750000.0,61.2,acceptable,large
+Hipposideros fulvus,Fulvus roundleaf bat,Chiroptera,7.0,13.0,acceptable,medium
+Hippotragus equinus,Roan antelope,Artiodactyla,225000.0,25.9,acceptable,medium
+Hippotragus niger,Sable antelope,Artiodactyla,225000.0,22.2,high,large
+Homo sapiens,Human,Primates,62035.0,122.5,high,huge
+Hoolock hoolock,"Western hoolock gibbon, or Hoolock gibbon",Primates,6875.0,41.0,acceptable,small
+Hoplomys gymnurus,Armored rat,Rodentia,504.0,7.0,acceptable,small
+Hyaena brunnea,Brown hyena,Carnivora,42250.0,31.9,acceptable,small
+Hyaena hyaena,Striped hyena,Carnivora,40000.0,25.0,acceptable,medium
+Hydrictis maculicollis,Spotted-necked otter,Carnivora,4000.0,22.9,acceptable,small
+Hydrochoerus hydrochaeris,Capybara,Rodentia,55000.0,15.1,high,large
+Hydromys chrysogaster,Golden-bellied water rat,Rodentia,850.0,7.3,acceptable,medium
+Hydropotes inermis,Chinese water deer,Artiodactyla,11500.0,13.9,acceptable,large
+Hylobates agilis,Agile gibbon,Primates,5925.0,49.0,acceptable,medium
+Hylobates klossii,Kloss's gibbon,Primates,5900.0,37.0,acceptable,tiny
+Hylobates lar,White-handed gibbon,Primates,6810.0,56.0,high,large
+Hylobates moloch,Silvery gibbon,Primates,6207.5,45.0,acceptable,medium
+Hylobates muelleri,Borneo gibbon,Primates,5765.0,60.0,acceptable,medium
+Hylobates pileatus,Pileated gibbon,Primates,5735.0,38.0,acceptable,medium
+Hyperoodon ampullatus,Northern bottlenose whale,Cetacea,6500000.0,37.0,acceptable,medium
+Hypogeomys antimena,Malagasy giant rat,Rodentia,1250.0,12.6,acceptable,small
+Hystrix africaeaustralis,Cape porcupine,Rodentia,24000.0,23.1,acceptable,medium
+Hystrix brachyura,Malayan porcupine,Rodentia,8000.0,27.3,acceptable,medium
+Hystrix cristata,African porcupine,Rodentia,20000.0,28.0,acceptable,medium
+Hystrix indica,Indian crested porcupine,Rodentia,20000.0,27.1,acceptable,medium
+Ichneumia albicauda,White-tailed mongoose,Carnivora,3500.0,14.8,acceptable,small
+Ictidomys tridecemlineatus,Thirteen-lined ground squirrel,Rodentia,172.7,7.9,acceptable,small
+Ictonyx striatus,Striped polecat,Carnivora,910.0,14.0,acceptable,tiny
+Inia geoffrensis,"Amazon river dolphin, or Amazon dolphin",Cetacea,84000.0,31.3,acceptable,tiny
+Isoodon auratus,Golden bandicoot,Peramelemorphia,485.0,6.7,acceptable,tiny
+Isoodon macrourus,Northern brown bandicoot,Peramelemorphia,1600.0,6.8,acceptable,small
+Isoodon obesulus,Southern brown bandicoot,Peramelemorphia,700.0,6.5,acceptable,small
+Jaculus jaculus,Lesser Egyptian jerboa,Rodentia,55.0,7.3,acceptable,medium
+Jaculus orientalis,Greater Egyptian jerboa,Rodentia,134.0,5.5,acceptable,small
+Kerodon rupestris,Rock cavy,Rodentia,950.0,12.9,acceptable,medium
+Kobus ellipsiprymnus,Waterbuck,Artiodactyla,175333.0,30.0,high,large
+Kobus kob,Kob,Artiodactyla,105000.0,21.9,acceptable,medium
+Kobus leche,Lechwe,Artiodactyla,94800.0,27.0,acceptable,large
+Kobus megaceros,Nile lechwe,Artiodactyla,90000.0,21.1,high,large
+Kogia breviceps,Pygmy sperm whale,Cetacea,424600.0,17.0,acceptable,medium
+Lagenorhynchus acutus,Atlantic white-sided dolphin,Cetacea,208000.0,27.0,acceptable,medium
+Lagenorhynchus obliquidens,Pacific white-sided dolphin,Cetacea,103000.0,46.0,acceptable,small
+Lagidium viscacia,Mountain viscacha,Rodentia,1540.0,19.5,acceptable,small
+Lagorchestes conspicillatus,Spectacled hare-wallaby,Diprotodontia,3000.0,8.8,acceptable,small
+Lagorchestes hirsutus,Rufous hare-wallaby,Diprotodontia,1310.0,13.2,acceptable,medium
+Lagostomus maximus,Plains viscacha,Rodentia,6000.0,10.8,acceptable,medium
+Lagothrix lagothricha,Humboldt's woolly monkey,Primates,7650.0,32.0,acceptable,medium
+Lagurus lagurus,Steppe lemming,Rodentia,20.3,3.8,acceptable,medium
+Lama glama,Llama,Artiodactyla,140000.0,28.9,high,large
+Lama guanicoe,Guanaco,Artiodactyla,127500.0,33.7,high,large
+Lasionycteris noctivagans,Silver-haired bat,Chiroptera,10.0,12.0,acceptable,medium
+Lasiopodomys brandtii,Brandt's vole,Rodentia,40.0,4.1,acceptable,small
+Lasiorhinus krefftii,Northern hairy-nosed wombat,Diprotodontia,31000.0,30.0,acceptable,small
+Lasiorhinus latifrons,Southern hairy-nosed wombat,Diprotodontia,25500.0,29.9,acceptable,medium
+Lasiurus cinereus,Hoary bat,Chiroptera,24.0,14.0,acceptable,medium
+Lemmus lemmus,Norway lemming,Rodentia,70.0,3.3,acceptable,small
+Lemniscomys barbarus,Barbary striped grass mouse,Rodentia,26.2,4.4,acceptable,medium
+Lemniscomys striatus,Typical striped grass mouse,Rodentia,42.3,4.8,acceptable,medium
+Lemur catta,Ring-tailed lemur,Primates,2555.0,37.3,high,large
+Leontocebus fuscicollis,Saddlebacked tamarin,Primates,456.5,24.9,acceptable,medium
+Leontocebus nigricollis,Black-mantled tamarin,Primates,519.2,20.2,acceptable,tiny
+Leontopithecus chrysomelas,Golden-headed lion tamarin,Primates,535.0,21.3,acceptable,large
+Leontopithecus chrysopygus,Golden-rumped lion tamarin,Primates,570.0,17.9,questionable,medium
+Leontopithecus rosalia,Golden lion tamarin,Primates,654.5,31.6,high,large
+Leopardus colocolo,Colocolo,Carnivora,2950.0,19.6,acceptable,small
+Leopardus geoffroyi,Geoffroy's cat,Carnivora,4000.0,23.0,acceptable,medium
+Leopardus pardalis,Ocelot,Carnivora,8800.0,28.2,acceptable,medium
+Leopardus tigrinus,Little spotted cat,Carnivora,2250.0,21.9,acceptable,medium
+Leopardus wiedii,Margay,Carnivora,3666.7,24.0,acceptable,medium
+Leporillus conditor,Greater stick-nest rat,Rodentia,332.5,5.3,acceptable,small
+Leptailurus serval,Serval,Carnivora,13350.0,22.4,high,large
+Leptonycteris curasoae,Southern long-nosed bat,Chiroptera,25.0,10.1,acceptable,medium
+Lepus brachyurus,Japanese hare,Lagomorpha,2519.0,13.0,acceptable,small
+Lepus californicus,Black-tailed jackrabbit,Lagomorpha,4175.0,11.8,acceptable,tiny
+Lepus europaeus,European hare,Lagomorpha,4175.0,10.7,acceptable,small
+Lepus timidus,Mountain hare,Lagomorpha,4175.0,18.0,acceptable,medium
+Lipotes vexillifer,"Yangzte river dolphin, or Baiji",Cetacea,83500.0,24.0,questionable,small
+Litocranius walleri,Gerenuk,Artiodactyla,43500.0,17.3,acceptable,medium
+Lontra canadensis,Northern river otter,Carnivora,9000.0,27.0,acceptable,medium
+Lophiomys imhausi,Crested rat,Rodentia,755.0,7.5,acceptable,small
+Lophocebus albigena,Gray-cheeked mangabey,Primates,9317.5,36.0,acceptable,small
+Loris tardigradus,"Red slender loris, or Slender loris",Primates,238.2,21.6,acceptable,small
+Loxodonta africana,African bush elephant,Proboscidea,4800000.0,65.0,acceptable,large
+Lutra lutra,European otter,Carnivora,6750.0,18.2,acceptable,medium
+Lutreolina crassicaudata,Lutrine opossum,Didelphimorphia,370.0,2.9,acceptable,small
+Lycalopex culpaeus,Culpeo,Carnivora,13000.0,13.1,acceptable,small
+Lycalopex griseus,Argentinian gray fox,Carnivora,3990.0,10.9,acceptable,small
+Lycalopex gymnocercus,Pampas fox,Carnivora,8500.0,13.7,acceptable,small
+Lycalopex sechurae,Sechuran fox,Carnivora,4000.0,9.9,acceptable,tiny
+Lycalopex vetulus,Hoary fox,Carnivora,5350.0,12.6,acceptable,tiny
+Lycaon pictus,African wild dog,Carnivora,26500.0,17.0,high,large
+Lynx canadensis,Canada lynx,Carnivora,10100.0,26.8,acceptable,medium
+Lynx lynx,Eurasian lynx,Carnivora,23000.0,26.0,acceptable,large
+Lynx rufus,Bobcat,Carnivora,8600.0,32.3,acceptable,medium
+Macaca arctoides,Stump-tailed macaque,Primates,9275.0,29.2,acceptable,medium
+Macaca assamensis,Assam macaque,Primates,9100.0,31.4,acceptable,medium
+Macaca fascicularis,Long-tailed macaque,Primates,6362.5,39.0,acceptable,large
+Macaca fuscata,Japanese macaque,Primates,8882.5,38.5,high,large
+Macaca maura,Moor macaque,Primates,5575.0,33.0,acceptable,small
+Macaca mulatta,Rhesus monkey,Primates,8235.0,40.0,high,large
+Macaca nemestrina,"Southern pig-tailed macaque, or Pigtail macaque",Primates,7912.5,37.6,acceptable,large
+Macaca nigra,Celebes crested macaque,Primates,7965.0,34.0,acceptable,medium
+Macaca ochreata,Booted macaque,Primates,3950.0,29.0,acceptable,tiny
+Macaca radiata,Bonnet macaque,Primates,6755.0,30.0,acceptable,medium
+Macaca silenus,Liontail macaque,Primates,7875.0,40.0,high,large
+Macaca sinica,Toque macaque,Primates,4370.0,29.3,acceptable,small
+Macaca sylvanus,Barbary macaque,Primates,10875.0,30.0,high,large
+Macaca thibetana,Tibetan macaque,Primates,10300.0,27.0,acceptable,tiny
+Macaca tonkeana,Tonkean macaque,Primates,11950.0,28.4,acceptable,medium
+Macroderma gigas,Australian false vampire bat,Chiroptera,150.0,22.6,acceptable,small
+Macropus agilis,Agile wallaby,Diprotodontia,16000.0,16.9,acceptable,medium
+Macropus antilopinus,Antilopine wallaroo,Diprotodontia,49500.0,19.8,acceptable,small
+Macropus bernardus,Black wallaroo,Diprotodontia,17500.0,11.8,acceptable,tiny
+Macropus eugenii,Tammar wallaby,Diprotodontia,6500.0,15.1,acceptable,medium
+Macropus fuliginosus,Western gray kangaroo,Diprotodontia,28250.0,23.2,high,large
+Macropus giganteus,Eastern gray kangaroo,Diprotodontia,49500.0,25.0,high,large
+Macropus parma,Parma wallaby,Diprotodontia,4250.0,15.9,high,large
+Macropus robustus,Wallaroo,Diprotodontia,30000.0,22.0,acceptable,medium
+Macropus rufogriseus,Red-necked wallaby,Diprotodontia,16200.0,15.2,acceptable,large
+Macropus rufus,Red kangaroo,Diprotodontia,55000.0,25.0,high,large
+Macroscelides proboscideus,Short-eared elephant shrew,Macroscelidea,40.0,8.7,acceptable,medium
+Macrotis lagotis,"Rabbit-bandicoot, or Bilby",Peramelemorphia,1300.0,9.6,acceptable,medium
+Macrotus californicus,California leaf-nosed bat,Chiroptera,11.6,17.0,acceptable,small
+Macrotus waterhousii,Waterhouse's leaf-nosed bat,Chiroptera,16.0,10.4,acceptable,medium
+Madoqua guentheri,Gunther's dik-dik,Artiodactyla,4550.0,17.5,acceptable,small
+Madoqua kirkii,Kirk's dik-dik,Artiodactyla,5000.0,17.3,acceptable,medium
+Mandrillus leucophaeus,Drill,Primates,18250.0,39.0,acceptable,medium
+Mandrillus sphinx,Mandrill,Primates,23000.0,40.0,high,large
+Marmosa murina,Murine mouse opossum,Didelphimorphia,26.0,3.6,questionable,small
+Marmosa robinsoni,Robinson's mouse opossum,Didelphimorphia,75.0,5.0,acceptable,small
+Marmosops noctivagus,"White-bellied slender opossum, or Rio Napo mouse opossum",Didelphimorphia,21.0,4.5,acceptable,small
+Marmota caligata,Hoary marmot,Rodentia,4300.0,12.1,questionable,small
+Marmota flaviventris,Yellow-bellied marmot,Rodentia,3500.0,21.2,acceptable,tiny
+Marmota marmota,Alpine marmot,Rodentia,3500.0,17.4,acceptable,medium
+Marmota monax,Woodchuck,Rodentia,4000.0,14.0,acceptable,medium
+Marmota vancouverensis,Vancouver marmot,Rodentia,4750.0,12.1,acceptable,medium
+Martes americana,American marten,Carnivora,884.0,17.8,acceptable,tiny
+Martes flavigula,Yellow-throated marten,Carnivora,2500.0,16.0,acceptable,medium
+Martes foina,Beech marten,Carnivora,1700.0,18.2,acceptable,small
+Martes martes,European pine marten,Carnivora,1300.0,18.2,acceptable,small
+Martes pennanti,Fisher,Carnivora,3175.0,14.3,acceptable,small
+Martes zibellina,Sable,Carnivora,1066.7,18.4,acceptable,small
+Mazama americana,Red brocket,Artiodactyla,33000.0,17.1,acceptable,medium
+Mazama gouazoubira,Gray brocket,Artiodactyla,17000.0,14.8,acceptable,small
+Megaderma lyra,Greater false vampire bat,Chiroptera,38.6,14.0,acceptable,medium
+Megaptera novaeangliae,Humpback whale,Cetacea,30000000.0,95.0,acceptable,medium
+Meles meles,"European badger, or Old World badger",Carnivora,13000.0,18.6,acceptable,medium
+Mellivora capensis,Honey badger,Carnivora,10000.0,31.3,acceptable,medium
+Melogale moschata,Chinese ferret-badger,Carnivora,672.0,19.0,acceptable,tiny
+Melursus ursinus,Sloth bear,Carnivora,100000.0,33.3,acceptable,medium
+Mephitis mephitis,Striped skunk,Carnivora,3500.0,13.9,acceptable,medium
+Meriones crassus,Sundevall's jird,Rodentia,35.0,5.6,acceptable,small
+Meriones libycus,Libyan jird,Rodentia,100.0,5.2,acceptable,medium
+Meriones meridianus,Mid-day jird,Rodentia,53.0,6.8,acceptable,medium
+Meriones persicus,Persian jird,Rodentia,100.0,6.0,acceptable,small
+Meriones unguiculatus,Mongolian jird,Rodentia,53.2,6.3,acceptable,medium
+Meriones vinogradovi,Vinogradov's jird,Rodentia,150.0,6.7,acceptable,small
+Mesembriomys gouldii,Black-footed tree rat,Rodentia,900.0,7.8,acceptable,small
+Mesembriomys macrurus,Golden-backed tree rat,Rodentia,268.5,7.1,acceptable,small
+Mesocricetus auratus,Golden hamster,Rodentia,105.0,3.9,acceptable,medium
+Mesocricetus brandti,Brandt's hamster,Rodentia,174.0,4.4,acceptable,medium
+Mesoplodon europaeus,Gervais's beaked whale,Cetacea,5600000.0,48.0,acceptable,medium
+Metachirus nudicaudatus,Brown four-eyed opossum,Didelphimorphia,440.0,3.0,acceptable,small
+Micaelamys namaquensis,"Namaqua rock rat, or Rock mouse",Rodentia,47.6,4.7,acceptable,small
+Mico argentatus,Silvery marmoset,Primates,343.2,16.5,acceptable,medium
+Mico humeralifer,Tassel-eared marmoset,Primates,355.8,15.0,acceptable,small
+Microcebus murinus,Gray mouse lemur,Primates,64.8,18.2,acceptable,medium
+Microgale dobsoni,Dobson's shrew tenrec,Afrosoricida,37.8,5.6,acceptable,small
+Microgale talazaci,Talazac's shrew tenrec,Afrosoricida,50.0,5.8,acceptable,small
+Micromys minutus,Old World harvest mouse,Rodentia,6.0,3.8,acceptable,large
+Microtus agrestis,Field vole,Rodentia,46.0,4.8,acceptable,small
+Microtus arvalis,Common vole,Rodentia,27.5,4.8,acceptable,small
+Microtus guentheri,Guenther's vole,Rodentia,51.6,3.9,acceptable,small
+Microtus ochrogaster,Prairie vole,Rodentia,40.0,5.3,acceptable,small
+Microtus pinetorum,Woodland vole,Rodentia,25.5,3.8,acceptable,small
+Millardia gleadowi,Sand-colored rat,Rodentia,70.0,4.0,acceptable,small
+Miniopterus schreibersii,Schreibers's long-fingered bat,Chiroptera,13.0,22.0,acceptable,medium
+Miopithecus talapoin,"Southern talapoin monkey, or Talapoin",Primates,1384.5,27.7,acceptable,medium
+Mirza coquereli,Giant mouse lemur,Primates,311.2,17.4,acceptable,small
+Mogera wogura,Japanese mole,Soricomorpha,97.0,3.2,acceptable,small
+Molossus molossus,Pallas's mastiff bat,Chiroptera,14.0,5.6,acceptable,tiny
+Monodelphis adusta,Sepia short-tailed opossum,Didelphimorphia,35.0,4.1,acceptable,small
+Monodelphis brevicaudata,"Northern red-sided opossum, or Short bare-tailed opossum",Didelphimorphia,90.0,3.9,acceptable,tiny
+Monodelphis domestica,Gray short-tailed opossum,Didelphimorphia,105.0,5.1,acceptable,medium
+Monodon monoceros,Narwhal,Cetacea,1250000.0,50.0,acceptable,medium
+Moschiola meminna,Indian spotted chevrotain,Artiodactyla,2450.0,14.5,acceptable,small
+Mungos mungo,Banded mongoose,Carnivora,1331.5,17.4,high,large
+Muntiacus muntjak,Indian muntjac,Artiodactyla,21000.0,18.8,acceptable,medium
+Muntiacus reevesi,Reeves's muntjac,Artiodactyla,18000.0,23.2,high,large
+Mus minutoides,"Southern African pygmy mouse, or Pygmy mouse",Rodentia,7.2,4.3,acceptable,medium
+Mus musculus,House mouse,Rodentia,20.5,4.0,high,large
+Mus spicilegus,Mound-building mouse,Rodentia,19.9,3.5,acceptable,medium
+Muscardinus avellanarius,Hazel dormouse,Rodentia,27.3,5.3,acceptable,tiny
+Mustela erminea,Ermine,Carnivora,110.3,12.5,acceptable,small
+Mustela eversmanii,Steppe polecat,Carnivora,1350.0,9.1,acceptable,small
+Mustela frenata,Long-tailed weasel,Carnivora,150.6,8.8,acceptable,tiny
+Mustela lutreola,European mink,Carnivora,590.0,8.4,acceptable,medium
+Mustela nigripes,Black-footed ferret,Carnivora,1021.0,9.4,acceptable,medium
+Mustela nivalis,Least weasel,Carnivora,46.9,9.1,acceptable,small
+Mustela putorius,European polecat,Carnivora,809.0,11.1,acceptable,large
+Mustela sibirica,Siberian weasel,Carnivora,565.0,8.8,acceptable,medium
+Myocastor coypus,Nutria,Rodentia,7850.0,19.0,acceptable,large
+Myodes glareolus,Bank vole,Rodentia,20.8,4.9,acceptable,small
+Myodes rutilus,Northern red-backed vole,Rodentia,20.0,2.1,acceptable,small
+Myoprocta acouchy,Red acouchi,Rodentia,775.0,14.8,acceptable,small
+Myosorex varius,Forest shrew,Soricomorpha,17.5,2.1,acceptable,small
+Myotis adversus,Large-footed myotis,Chiroptera,10.41,8.0,questionable,large
+Myotis bechsteinii,Bechstein's bat,Chiroptera,10.5,21.0,acceptable,medium
+Myotis blythii,Lesser mouse-eared bat,Chiroptera,23.0,33.0,acceptable,medium
+Myotis brandtii,Brandt's bat,Chiroptera,7.0,41.0,acceptable,medium
+Myotis dasycneme,Pond bat,Chiroptera,15.0,20.5,acceptable,medium
+Myotis daubentonii,Daubenton's bat,Chiroptera,8.5,28.0,acceptable,medium
+Myotis emarginatus,Geoffroy's bat,Chiroptera,11.0,22.7,acceptable,medium
+Myotis evotis,Western long-eared myotis,Chiroptera,7.4,22.0,acceptable,medium
+Myotis grisescens,Gray myotis,Chiroptera,9.25,16.5,acceptable,medium
+Myotis keenii,Keen's myotis,Chiroptera,7.4,19.0,acceptable,medium
+Myotis leibii,Eastern small-footed myotis,Chiroptera,5.6,12.0,acceptable,medium
+Myotis lucifugus,Little brown bat,Chiroptera,10.0,34.0,acceptable,medium
+Myotis myotis,Mouse-eared bat,Chiroptera,28.55,37.1,acceptable,large
+Myotis mystacinus,Whiskered bat,Chiroptera,5.3,24.0,acceptable,medium
+Myotis nattereri,Natterer's bat,Chiroptera,7.5,23.7,acceptable,medium
+Myotis nigricans,Black myotis,Chiroptera,4.2,7.0,acceptable,medium
+Myotis sodalis,Indiana bat,Chiroptera,7.7,20.0,acceptable,medium
+Myotis thysanodes,Fringed myotis,Chiroptera,6.0,18.3,acceptable,medium
+Myotis velifer,Cave myotis,Chiroptera,10.1,11.3,acceptable,medium
+Myotis vivesi,Fish-eating bat,Chiroptera,25.0,10.0,acceptable,medium
+Myotis volans,Long-legged myotis,Chiroptera,7.0,21.0,acceptable,medium
+Myotis yumanensis,Yuma myotis,Chiroptera,6.25,14.0,acceptable,medium
+Myrmecobius fasciatus,Numbat,Dasyuromorphia,471.5,11.0,acceptable,small
+Myrmecophaga tridactyla,Giant anteater,Pilosa,28500.0,31.0,acceptable,medium
+Mystacina tuberculata,New Zealand lesser short-tailed bat,Chiroptera,23.5,7.6,acceptable,small
+Mystromys albicaudatus,White-tailed mouse,Rodentia,106.0,6.3,acceptable,small
+Naemorhedus baileyi,Red goral,Artiodactyla,28863.0,19.0,acceptable,small
+Naemorhedus caudatus,Chinese goral,Artiodactyla,27000.0,20.3,acceptable,small
+Naemorhedus goral,Goral,Artiodactyla,31750.0,17.6,acceptable,small
+Nandinia binotata,African palm civet,Carnivora,1900.0,21.0,acceptable,tiny
+Nanger dama,Dama gazelle,Artiodactyla,73000.0,19.3,acceptable,large
+Nanger granti,Grant's gazelle,Artiodactyla,67000.0,23.0,acceptable,medium
+Nanger soemmerringii,Soemmerring's gazelle,Artiodactyla,48500.0,15.5,acceptable,medium
+Nasalis larvatus,Proboscis monkey,Primates,14617.5,25.1,acceptable,small
+Nasua narica,White-nosed coati,Carnivora,3750.0,26.4,acceptable,medium
+Nasua nasua,South american coati,Carnivora,4750.0,23.7,high,large
+Neofelis nebulosa,Clouded leopard,Carnivora,19500.0,19.8,acceptable,medium
+Neomys fodiens,Eurasian water shrew,Soricomorpha,15.0,3.1,acceptable,small
+Neophoca cinerea,Australian sea lion,Carnivora,190000.0,24.1,acceptable,small
+Neophocaena phocaenoides,Finless porpoise,Cetacea,32500.0,33.0,acceptable,small
+Neotoma albigula,White-throated woodrat,Rodentia,209.0,9.5,acceptable,small
+Neotoma floridana,Eastern woodrat,Rodentia,291.0,8.6,acceptable,medium
+Neotoma lepida,Desert woodrat,Rodentia,236.0,10.5,acceptable,small
+Neotragus moschatus,Suni,Artiodactyla,6500.0,13.5,acceptable,small
+Neotragus pygmaeus,Royal antelope,Artiodactyla,2250.0,11.1,acceptable,small
+Neovison vison,American mink,Carnivora,925.0,11.4,acceptable,small
+Noctilio leporinus,Greater bulldog bat,Chiroptera,50.0,11.8,acceptable,medium
+Nomascus concolor,Crested gibbon,Primates,6852.5,46.1,acceptable,small
+Nomascus leucogenys,"Northern white-cheeked gibbon, or White-cheeked gibbon",Primates,6000.0,44.1,acceptable,small
+Notomys alexis,Spinifex hopping mouse,Rodentia,35.0,6.4,acceptable,medium
+Notomys mitchellii,Mitchell's hopping mouse,Rodentia,52.0,5.3,acceptable,small
+Nyctalus leisleri,Lesser noctule,Chiroptera,16.0,16.0,acceptable,medium
+Nyctalus noctula,Noctule,Chiroptera,27.75,12.0,acceptable,medium
+Nyctereutes procyonoides,Raccoon dog,Carnivora,6500.0,16.6,acceptable,medium
+Nycticebus coucang,Slow loris,Primates,890.5,25.8,acceptable,medium
+Nycticebus pygmaeus,Pygmy slow loris,Primates,419.0,19.3,acceptable,medium
+Nycticeius humeralis,Evening bat,Chiroptera,9.75,6.0,acceptable,medium
+Nyctomys sumichrasti,Vesper rat,Rodentia,50.0,5.7,acceptable,small
+Nyctophilus geoffroyi,Lesser long-eared bat,Chiroptera,8.0,7.3,acceptable,medium
+Nyctophilus gouldi,Gould's long-eared bat,Chiroptera,11.32,4.0,questionable,medium
+Ochotona hyperborea,Northern pika,Lagomorpha,120.0,9.4,acceptable,small
+Ochotona princeps,American pika,Lagomorpha,100.0,7.0,acceptable,small
+Ochrotomys nuttalli,Golden mouse,Rodentia,22.0,8.4,acceptable,small
+Octodon degus,Degu,Rodentia,235.0,14.0,acceptable,large
+Odocoileus hemionus,Mule deer,Artiodactyla,57000.0,22.0,acceptable,medium
+Odocoileus virginianus,White-tailed deer,Artiodactyla,87000.0,23.0,high,large
+Okapia johnstoni,Okapi,Artiodactyla,225000.0,33.5,acceptable,medium
+Onychogalea fraenata,"Bridled nail-tail wallaby, or Ridled nail-tailed wallaby",Diprotodontia,5500.0,7.4,acceptable,small
+Onychogalea unguifera,Northern nail-tailed wallaby,Diprotodontia,5800.0,5.5,acceptable,small
+Onychomys leucogaster,Northern grasshopper mouse,Rodentia,32.5,5.6,acceptable,tiny
+Onychomys torridus,Southern grasshopper mouse,Rodentia,22.0,4.6,acceptable,small
+Orcaella brevirostris,Irrawaddy dolphin,Cetacea,190000.0,30.0,acceptable,medium
+Orcinus orca,Killer whale,Cetacea,3987500.0,90.0,acceptable,medium
+Oreamnos americanus,Mountain goat,Artiodactyla,90000.0,20.8,acceptable,small
+Oreotragus oreotragus,Klipspringer,Artiodactyla,12000.0,25.9,acceptable,medium
+Ornithorhynchus anatinus,Duck-billed platypus,Monotremata,1250.0,22.6,acceptable,small
+Orycteropus afer,Aardvark,Tubulidentata,60000.0,29.8,acceptable,medium
+Oryctolagus cuniculus,European rabbit,Lagomorpha,1800.0,13.0,acceptable,large
+Oryx dammah,Scimitar-horned oryx,Artiodactyla,177500.0,27.5,high,large
+Oryx gazella,Gemsbok,Artiodactyla,170000.0,23.8,high,large
+Oryx leucoryx,Arabian oryx,Artiodactyla,121350.0,20.8,high,large
+Otaria flavescens,Southern sea lion,Carnivora,207500.0,29.0,acceptable,small
+Otocyon megalotis,Bat-eared fox,Carnivora,4150.0,17.0,acceptable,medium
+Otolemur crassicaudatus,"Brown greater galago, or Greater galago",Primates,1094.5,22.7,acceptable,medium
+Otolemur garnettii,Small-eared galago,Primates,1300.0,20.0,acceptable,medium
+Otospermophilus variegatus,Rock squirrel,Rodentia,663.0,9.8,acceptable,small
+Ourebia ourebi,Oribi,Artiodactyla,17000.0,15.9,acceptable,tiny
+Ovibos moschatus,Muskox,Artiodactyla,315000.0,27.4,acceptable,medium
+Ovis ammon,Argali,Artiodactyla,160000.0,16.8,acceptable,small
+Ovis aries,"Domestic sheep, or Mouflon",Artiodactyla,80000.0,22.8,high,large
+Ovis canadensis,Bighorn sheep,Artiodactyla,70275.0,20.6,acceptable,medium
+Ovis dalli,Dall's sheep,Artiodactyla,73100.0,19.6,acceptable,medium
+Ozotoceros bezoarticus,Pampas deer,Artiodactyla,32500.0,21.9,acceptable,tiny
+Pachyuromys duprasi,Fat-tailed gerbil,Rodentia,40.0,8.3,acceptable,small
+Paguma larvata,Masked palm civet,Carnivora,4300.0,27.4,acceptable,small
+Pan paniscus,"Pygmy chimpanzee, or Bonobo",Primates,39925.0,55.0,acceptable,tiny
+Pan troglodytes,Chimpanzee,Primates,44983.5,68.0,acceptable,large
+Panthera leo,Lion,Carnivora,175000.0,28.0,acceptable,large
+Panthera onca,Jaguar,Carnivora,81150.0,28.0,high,large
+Panthera pardus,Leopard,Carnivora,53750.0,27.3,high,large
+Panthera tigris,Tiger,Carnivora,119700.0,26.3,high,large
+Papio hamadryas,Hamadryas baboon,Primates,18000.0,37.5,high,large
+Paradoxurus hermaphroditus,Asian palm civet,Carnivora,3100.0,24.5,acceptable,tiny
+Paraechinus aethiopicus,Desert hedgehog,Erinaceomorpha,188.0,6.3,acceptable,small
+Paraechinus hypomelas,Brandt's hedgehog,Erinaceomorpha,292.0,7.0,acceptable,small
+Parantechinus apicalis,Southern dibbler,Dasyuromorphia,70.0,5.5,acceptable,small
+Pecari tajacu,Collared peccary,Artiodactyla,20200.0,31.5,high,large
+Pedetes capensis,"South African springhare, or Springhare",Rodentia,3500.0,20.0,acceptable,small
+Peponocephala electra,Melon-headed whale,Cetacea,206000.0,47.0,acceptable,medium
+Perameles bougainville,Western barred bandicoot,Peramelemorphia,226.0,5.8,acceptable,small
+Perameles gunnii,Eastern barred bandicoot,Peramelemorphia,766.0,6.1,acceptable,medium
+Perameles nasuta,Long-nosed bandicoot,Peramelemorphia,859.0,5.6,acceptable,small
+Perimyotis subflavus,Eastern pipistrelle,Chiroptera,7.5,14.8,acceptable,medium
+Perodicticus potto,Potto,Primates,919.9,32.4,acceptable,small
+Perognathus amplus,Arizona pocket mouse,Rodentia,11.7,5.9,acceptable,small
+Perognathus longimembris,Little pocket mouse,Rodentia,8.0,8.3,acceptable,small
+Perognathus parvus,Great Basin pocket mouse,Rodentia,20.1,5.8,acceptable,small
+Peromyscus californicus,California mouse,Rodentia,42.0,5.5,acceptable,small
+Peromyscus crinitus,Canyon mouse,Rodentia,16.5,7.7,acceptable,small
+Peromyscus eremicus,Cactus mouse,Rodentia,25.0,7.4,acceptable,medium
+Peromyscus guatemalensis,Guatemalan deer mouse,Rodentia,40.0,5.7,acceptable,small
+Peromyscus leucopus,White-footed mouse,Rodentia,23.0,7.9,acceptable,small
+Peromyscus maniculatus,Deer mouse,Rodentia,20.5,8.3,acceptable,medium
+Peromyscus polionotus,Oldfield mouse,Rodentia,14.0,5.5,acceptable,medium
+Peromyscus truei,Pinyon mouse,Rodentia,25.0,5.4,acceptable,small
+Peroryctes raffrayana,Raffray's bandicoot,Peramelemorphia,675.0,3.2,questionable,small
+Petaurista alborufus,Red and white giant flying squirrel,Rodentia,1700.0,21.4,acceptable,small
+Petaurista leucogenys,Japanese giant flying squirrel,Rodentia,1650.0,19.2,acceptable,small
+Petaurus australis,Yellow-bellied glider,Diprotodontia,572.5,15.0,acceptable,small
+Petaurus breviceps,Sugar glider,Diprotodontia,110.0,17.8,high,large
+Petaurus norfolcensis,Squirrel glider,Diprotodontia,405.0,14.8,acceptable,medium
+Petrogale brachyotis,"Short-eared rock-wallaby, or Western rock wallaby",Diprotodontia,3700.0,10.1,acceptable,small
+Petrogale concinna,Nabarlek,Diprotodontia,1250.0,11.7,acceptable,small
+Petrogale penicillata,Brush-tailed rock wallaby,Diprotodontia,6000.0,14.3,acceptable,medium
+Petrogale xanthopus,Ringtailed rock wallaby,Diprotodontia,6000.0,14.4,acceptable,medium
+Phacochoerus africanus,Wart hog,Artiodactyla,100000.0,30.0,acceptable,large
+Phalanger gymnotis,Ground cuscus,Diprotodontia,2400.0,18.9,acceptable,small
+Phaner furcifer,"Masoala fork-marked lemur, or Fork-marked lemur",Primates,400.0,25.0,acceptable,small
+Phascogale calura,Red-tailed phascogale,Dasyuromorphia,43.0,4.7,acceptable,medium
+Phascogale tapoatafa,Brush-tailed phascogale,Dasyuromorphia,193.5,5.9,acceptable,small
+Phascolarctos cinereus,Koala,Diprotodontia,9300.0,22.1,high,large
+Philander opossum,Gray four-eyed opossum,Didelphimorphia,450.0,4.4,acceptable,small
+Philantomba maxwellii,Maxwell's duiker,Artiodactyla,7000.0,18.3,acceptable,small
+Philantomba monticola,Blue duiker,Artiodactyla,6250.0,15.9,acceptable,medium
+Phloeomys cumingi,Slender-tailed cloud rat,Rodentia,1750.0,13.6,acceptable,small
+Phloeomys pallidus,Northern Luzon slender-tailed cloud rat,Rodentia,1744.0,10.7,acceptable,medium
+Phoca vitulina,Harbor seal,Carnivora,115000.0,47.6,acceptable,medium
+Phocoena phocoena,Harbor porpoise,Cetacea,52500.0,20.4,acceptable,small
+Phocoenoides dalli,Dall's porpoise,Cetacea,120000.0,22.0,acceptable,medium
+Phodopus sungorus,Dzhungarian hamster,Rodentia,23.4,3.9,acceptable,medium
+Phyllostomus discolor,Pale spear-nosed bat,Chiroptera,43.4,9.0,acceptable,medium
+Phyllostomus hastatus,Greater spear-nosed bat,Chiroptera,81.0,18.0,acceptable,medium
+Physeter macrocephalus,Sperm whale,Cetacea,28500000.0,77.0,acceptable,medium
+Pipistrellus kuhlii,Kuhl's pipistrelle,Chiroptera,6.0,8.0,acceptable,medium
+Pipistrellus nathusii,Nathusius's pipistrelle,Chiroptera,10.0,11.0,acceptable,medium
+Pipistrellus pipistrellus,Common pipistrelle,Chiroptera,5.0,16.6,acceptable,medium
+Pithecia monachus,Monk saki,Primates,1780.0,25.0,acceptable,tiny
+Pithecia pithecia,Guianan saki,Primates,1480.0,36.0,high,large
+Plagiodontia aedium,Hispaniolan hutia,Rodentia,1267.0,15.9,acceptable,small
+Planigale maculata,Pygmy planigale,Dasyuromorphia,10.0,5.8,acceptable,small
+Planigale tenuirostris,Narrow-nosed planigale,Dasyuromorphia,5.3,5.2,acceptable,small
+Platyrrhinus lineatus,White-lined broad-nosed bat,Chiroptera,22.0,13.0,acceptable,small
+Plecotus auritus,Brown big-eared bat,Chiroptera,7.8,30.0,acceptable,medium
+Plecotus austriacus,Gray big-eared bat,Chiroptera,12.0,25.5,acceptable,medium
+Plecturocebus cupreus,Coppery titi,Primates,1120.0,26.4,acceptable,medium
+Plecturocebus donacophilus,Bolivian titi,Primates,795.0,25.0,acceptable,medium
+Plecturocebus moloch,Dusky titi,Primates,804.0,26.2,acceptable,tiny
+Podomys floridanus,Florida mouse,Rodentia,32.0,7.4,acceptable,small
+Pogonomys macrourus,"Chestnut pogonomys, or Long-tailed tree mouse",Rodentia,57.0,3.1,acceptable,small
+Poliocitellus franklinii,Franklin's ground squirrel,Rodentia,459.0,7.2,acceptable,small
+Pongo pygmaeus,Orangutan,Primates,64475.0,59.0,acceptable,large
+Potamochoerus porcus,Red river hog,Artiodactyla,88000.0,22.0,high,large
+Potorous longipes,Long-footed potoroo,Diprotodontia,1650.0,15.3,acceptable,small
+Potorous tridactylus,Long-nosed potoroo,Diprotodontia,1430.0,14.5,acceptable,medium
+Potos flavus,Kinkajou,Carnivora,3000.0,38.4,acceptable,medium
+Praomys tullbergi,"Tullberg's praomys, or Tullberg's rock rat",Rodentia,30.0,5.2,acceptable,small
+Presbytis melalophos,"Black-crested sumatran langur, or Mitred leaf monkey",Primates,6540.0,20.0,acceptable,small
+Priodontes maximus,Giant armadillo,Cingulata,33000.0,15.0,acceptable,small
+Prionailurus bengalensis,Leopard cat,Carnivora,5000.0,17.0,acceptable,medium
+Prionailurus planiceps,Flat-headed cat,Carnivora,6750.0,14.0,acceptable,small
+Prionailurus rubiginosus,Rusty-spotted cat,Carnivora,1350.0,17.9,acceptable,medium
+Prionailurus viverrinus,Fishing cat,Carnivora,10650.0,17.2,acceptable,medium
+Procapra gutturosa,Mongolian gazelle,Artiodactyla,30000.0,12.0,acceptable,small
+Procavia capensis,Rock hyrax,Hyracoidea,3600.0,14.8,acceptable,medium
+Procyon cancrivorus,Crab-eating raccoon,Carnivora,6270.0,19.0,acceptable,small
+Procyon lotor,Common raccoon,Carnivora,6000.0,21.0,acceptable,large
+Proechimys brevicauda,"Andean spiny rat, or Short-tailed spiny-rat",Rodentia,285.0,6.8,acceptable,small
+Proechimys semispinosus,"Tome's spiny rat, or Spiny rat",Rodentia,500.0,5.8,acceptable,small
+Profelis aurata,African golden cat,Carnivora,10650.0,21.0,acceptable,small
+Prolemur simus,Greater bamboo lemur,Primates,1737.5,17.6,acceptable,small
+Propithecus diadema,Diademed sifaka,Primates,5550.0,21.0,questionable,small
+Propithecus tattersalli,Golden-crowned sifaka,Primates,3545.0,20.0,questionable,small
+Propithecus verreauxi,Verreaux's sifaka,Primates,5000.0,31.0,acceptable,medium
+Proteles cristata,Aardwolf,Carnivora,10000.0,20.0,acceptable,small
+Przewalskium albirostre,Thorold's deer,Artiodactyla,135000.0,21.3,acceptable,medium
+Psammomys obesus,Fat sand rat,Rodentia,212.0,3.2,acceptable,medium
+Pseudantechinus macdonnellensis,Fat-tailed marsupial mouse,Dasyuromorphia,32.5,7.0,acceptable,small
+Pseudocheirus peregrinus,"Common ringtail, or Ring-tailed possum",Diprotodontia,850.0,10.1,acceptable,medium
+Pseudois nayaur,Bharal,Artiodactyla,55000.0,20.9,acceptable,medium
+Pseudomys australis,"Plains mouse, or Australian native mouse",Rodentia,65.0,7.9,acceptable,medium
+Pseudomys chapmani,Western pebble-mound mouse,Rodentia,12.0,6.8,acceptable,small
+Pseudomys fumeus,Smoky mouse,Rodentia,70.0,6.5,acceptable,small
+Pseudomys laborifex,Kimberly mouse,Rodentia,12.0,6.9,acceptable,small
+Pseudomys shortridgei,Heath mouse,Rodentia,64.0,6.0,acceptable,small
+Pseudorca crassidens,False killer whale,Cetacea,748000.0,62.5,acceptable,small
+Pteromys volans,Siberian flying squirrel,Rodentia,130.0,11.4,acceptable,medium
+Pteronura brasiliensis,Giant otter,Carnivora,24000.0,17.3,acceptable,small
+Pteropus alecto,Black flying fox,Chiroptera,672.1,20.3,acceptable,small
+Pteropus dasymallus,Ryukyu flying fox,Chiroptera,435.0,24.0,acceptable,small
+Pteropus giganteus,Indian flying fox,Chiroptera,1175.0,44.0,high,large
+Pteropus hypomelanus,Variable flying fox,Chiroptera,450.0,20.3,acceptable,medium
+Pteropus livingstonii,Comoro black flying fox,Chiroptera,696.5,15.0,acceptable,medium
+Pteropus lylei,Lyle's flying fox,Chiroptera,316.7,20.4,acceptable,medium
+Pteropus niger,Greater mascarene flying fox,Chiroptera,456.3,19.4,acceptable,small
+Pteropus poliocephalus,Gray-headed flying fox,Chiroptera,675.0,23.6,acceptable,medium
+Pteropus pselaphon,Bonin flying fox,Chiroptera,321.49,16.7,acceptable,small
+Pteropus pumilus,Little golden-mantled flying fox,Chiroptera,200.0,17.2,acceptable,medium
+Pteropus rodricensis,Rodriguez flying fox,Chiroptera,350.0,28.0,acceptable,large
+Pteropus scapulatus,Little red flying fox,Chiroptera,300.0,15.8,acceptable,small
+Pteropus vampyrus,Large flying fox,Chiroptera,872.0,20.9,acceptable,medium
+Pudu puda,Southern pudu,Artiodactyla,10000.0,18.3,acceptable,medium
+Puma concolor,Cougar,Carnivora,63000.0,27.0,acceptable,large
+Puma yagouaroundi,Jaguarundi,Carnivora,7000.0,18.6,acceptable,small
+Pusa hispida,Ringed seal,Carnivora,90000.0,46.0,acceptable,tiny
+Pusa sibirica,Baikal seal,Carnivora,90000.0,56.0,acceptable,small
+Pygathrix nemaeus,"Red-shanked douc langur, or Douc langur",Primates,9720.0,26.0,acceptable,medium
+Rangifer tarandus,"Caribou, or Reindeer",Artiodactyla,101250.0,21.8,high,large
+Raphicerus campestris,Steenbok,Artiodactyla,13000.0,9.3,acceptable,medium
+Rattus fuscipes,Bush rat,Rodentia,130.0,5.3,acceptable,small
+Rattus lutreolus,Australian swamp rat,Rodentia,115.0,4.4,acceptable,small
+Rattus norvegicus,Norway rat,Rodentia,300.0,3.8,acceptable,large
+Rattus rattus,Rat,Rodentia,200.0,4.2,acceptable,large
+Ratufa bicolor,Black giant squirrel,Rodentia,2000.0,19.0,acceptable,tiny
+Ratufa indica,Indian giant squirrel,Rodentia,2000.0,20.0,acceptable,small
+Redunca arundinum,Southern reedbuck,Artiodactyla,58000.0,16.8,acceptable,small
+Redunca fulvorufula,Mountain reedbuck,Artiodactyla,30000.0,15.0,acceptable,small
+Reithrodon auritus,"Bunny, or Coney rat",Rodentia,72.2,5.5,acceptable,small
+Rhabdomys pumilio,Four-striped grass mouse,Rodentia,51.0,4.5,acceptable,medium
+Rhinoceros unicornis,Indian rhinoceros,Perissodactyla,1602330.0,43.5,acceptable,medium
+Rhinolophus euryale,Mediterranean horseshoe bat,Chiroptera,8.2,13.0,questionable,medium
+Rhinolophus ferrumequinum,Greater horseshoe bat,Chiroptera,22.875,30.5,acceptable,medium
+Rhinolophus hipposideros,Lesser horseshoe bat,Chiroptera,4.6,29.4,acceptable,large
+Rhinopithecus roxellana,Golden snub-nosed monkey,Primates,14750.0,29.5,acceptable,small
+Rhombomys opimus,Great gerbil,Rodentia,285.0,4.5,acceptable,small
+Rhynchocyon chrysopygus,Golden-rumped elephant shrew,Macroscelidea,540.0,11.0,acceptable,small
+Rousettus aegyptiacus,Egyptian rousette,Chiroptera,125.0,22.9,acceptable,large
+Rousettus lanosus,Long-haired rousette,Chiroptera,103.0,18.7,acceptable,medium
+Rousettus leschenaultii,Leschenault's rousette,Chiroptera,108.25,14.0,acceptable,medium
+Rucervus duvaucelii,Barasingha,Artiodactyla,170000.0,24.5,high,large
+Rucervus eldii,Eld's deer,Artiodactyla,122500.0,20.5,high,large
+Rupicapra rupicapra,Chamois,Artiodactyla,37500.0,17.6,acceptable,medium
+Rusa alfredi,Visayan spotted deer,Artiodactyla,46475.0,18.5,acceptable,medium
+Rusa timorensis,Timor deer,Artiodactyla,63000.0,21.1,acceptable,medium
+Rusa unicolor,Sambar,Artiodactyla,185000.0,26.4,acceptable,large
+Saccopteryx bilineata,Greater sac-winged bat,Chiroptera,7.9,6.0,acceptable,medium
+Saccostomus campestris,Pouched mouse,Rodentia,47.4,4.5,acceptable,small
+Saguinus bicolor,Brazilian bare-faced tamarin,Primates,495.8,19.0,acceptable,medium
+Saguinus geoffroyi,Geoffroy's tamarin,Primates,499.3,20.5,acceptable,medium
+Saguinus imperator,Emperor tamarin,Primates,518.5,23.7,high,large
+Saguinus labiatus,Red-chested mustached tamarin,Primates,501.3,20.5,acceptable,medium
+Saguinus leucopus,Silvery-brown bare-face tamarin,Primates,490.0,15.2,acceptable,small
+Saguinus midas,Midas tamarin,Primates,553.8,21.0,high,large
+Saguinus mystax,Black-chested mustached tamarin,Primates,543.5,20.0,acceptable,small
+Saguinus oedipus,Cotton-top tamarin,Primates,445.5,26.2,high,large
+Saimiri boliviensis,Bolivian squirrel monkey,Primates,615.0,30.3,acceptable,large
+Saimiri sciureus,South American squirrel monkey,Primates,925.0,30.2,high,large
+Sapajus apella,Brown capuchin,Primates,2642.5,46.0,high,large
+Sarcophilus harrisii,Tasmanian devil,Dasyuromorphia,6500.0,13.0,acceptable,medium
+Scalopus aquaticus,Eastern mole,Soricomorpha,90.0,6.2,acceptable,medium
+Sciurus aureogaster,Red-bellied squirrel,Rodentia,600.0,11.5,acceptable,small
+Sciurus carolinensis,Eastern gray squirrel,Rodentia,533.0,23.6,acceptable,small
+Sciurus granatensis,Red-tailed squirrel,Rodentia,374.0,11.5,acceptable,tiny
+Sciurus niger,Eastern fox squirrel,Rodentia,800.0,16.0,acceptable,tiny
+Sciurus variegatoides,Variegated squirrel,Rodentia,485.0,15.1,acceptable,small
+Sciurus vulgaris,Eurasian red squirrel,Rodentia,600.0,14.8,acceptable,medium
+Scotorepens balstoni,Western broad-nosed bat,Chiroptera,11.7,9.7,acceptable,small
+Scotorepens orion,Orion broad-nosed bat,Chiroptera,11.765,11.1,acceptable,tiny
+Sekeetamys calurus,Bushy-tailed jird,Rodentia,65.0,7.3,acceptable,medium
+Semnopithecus entellus,Hanuman langur,Primates,13516.5,29.0,acceptable,medium
+Semnopithecus johnii,Hooded leaf monkey,Primates,12000.0,34.0,acceptable,tiny
+Semnopithecus vetulus,Purple-faced leaf monkey,Primates,7081.8,26.1,acceptable,small
+Setifer setosus,Greater hedgehog tenrec,Afrosoricida,225.0,14.1,acceptable,medium
+Setonix brachyurus,Quokka,Diprotodontia,3500.0,13.8,acceptable,small
+Sigmodon hispidus,Hispid cotton rat,Rodentia,185.0,5.2,acceptable,medium
+Sminthopsis crassicaudata,Fat-tailed dunnart,Dasyuromorphia,15.0,5.0,acceptable,small
+Sminthopsis griseoventer,Gray-bellied dunnart,Dasyuromorphia,17.5,3.6,acceptable,small
+Sminthopsis macroura,Stripe-faced dunnart,Dasyuromorphia,20.0,4.9,acceptable,small
+Sminthopsis virginiae,Red-cheeked dunnart,Dasyuromorphia,34.0,5.3,acceptable,tiny
+Sminthopsis youngsoni,Lesser hairy-footed dunnart,Dasyuromorphia,10.0,5.3,acceptable,small
+Solenodon paradoxus,Hispaniolan solenodon,Soricomorpha,1000.0,12.1,acceptable,small
+Sorex araneus,Eurasian shrew,Soricomorpha,9.0,3.2,acceptable,small
+Sorex caecutiens,Laxmann's shrew,Soricomorpha,5.4,3.0,acceptable,small
+Spalacopus cyanus,Coruro,Rodentia,98.0,10.8,acceptable,small
+Spalax ehrenbergi,Palestine mole rat,Rodentia,160.0,20.2,acceptable,small
+Speothos venaticus,Bush dog,Carnivora,6000.0,14.1,acceptable,medium
+Spermophilus citellus,European ground squirrel,Rodentia,217.0,6.7,acceptable,medium
+Spermophilus pygmaeus,Little ground squirrel,Rodentia,136.0,7.1,acceptable,small
+Sphiggurus mexicanus,Mexican hairy dwarf porcupine,Rodentia,2000.0,16.7,acceptable,small
+Spilocuscus maculatus,"Common spotted cuscus, or Spotted cuscus",Diprotodontia,3500.0,17.0,acceptable,tiny
+Spilogale putorius,Eastern spotted skunk,Carnivora,600.0,10.5,acceptable,small
+Stenella attenuata,Pantropical spotted dolphin,Cetacea,112500.0,46.0,acceptable,medium
+Stenella coeruleoalba,Striped dolphin,Cetacea,112500.0,57.5,acceptable,medium
+Steno bredanensis,Rough-toothed dolphin,Cetacea,114000.0,32.0,acceptable,medium
+Sturnira lilium,Little yellow-shouldered bat,Chiroptera,20.0,12.0,acceptable,small
+Suncus etruscus,White-toothed pygmy shrew,Soricomorpha,2.1,3.2,questionable,small
+Suncus murinus,Asian house shrew,Soricomorpha,45.9,3.2,acceptable,small
+Sundasciurus hippurus,Horse-tailed squirrel,Rodentia,312.5,14.0,acceptable,small
+Sundasciurus lowii,Low's squirrel,Rodentia,67.0,11.1,acceptable,small
+Sundasciurus tenuis,Slender squirrel,Rodentia,75.0,10.0,acceptable,small
+Suricata suricatta,Meerkat,Carnivora,776.0,20.6,high,large
+Sus barbatus,Bearded pig,Artiodactyla,102750.0,16.2,acceptable,medium
+Sus salvanius,Pygmy hog,Artiodactyla,8000.0,14.0,acceptable,small
+Sus scrofa,Wild boar,Artiodactyla,130000.0,27.0,high,large
+Sus verrucosus,Javan pig,Artiodactyla,76000.0,17.0,acceptable,small
+Sylvicapra grimmia,Bush duiker,Artiodactyla,18500.0,15.4,acceptable,medium
+Sylvilagus audubonii,Audubon's cottontail rabbit,Lagomorpha,900.0,7.8,acceptable,small
+Sylvilagus floridanus,Eastern cottontail,Lagomorpha,1150.0,9.8,acceptable,small
+Sylvilagus nuttallii,Mountain cottontail,Lagomorpha,760.0,7.4,acceptable,small
+Sylvilagus palustris,Marsh rabbit,Lagomorpha,1233.0,7.6,acceptable,small
+Sylvilagus transitionalis,New England cottontail,Lagomorpha,902.6,9.3,acceptable,tiny
+Symphalangus syndactylus,Siamang,Primates,10900.0,43.0,acceptable,small
+Syncerus caffer,African buffalo,Artiodactyla,700000.0,32.8,acceptable,medium
+Tachyglossus aculeatus,Short-beaked echidna,Monotremata,3500.0,49.5,acceptable,medium
+Tadarida brasiliensis,Brazilian free-tailed bat,Chiroptera,12.5,12.0,acceptable,tiny
+Tadarida teniotis,European free-tailed bat,Chiroptera,35.0,13.0,acceptable,medium
+Tamandua mexicana,Northern tamandua,Pilosa,4500.0,16.0,acceptable,tiny
+Tamandua tetradactyla,Southern tamandua,Pilosa,4500.0,19.0,acceptable,medium
+Tamias dorsalis,Cliff chipmunk,Rodentia,62.8,12.6,acceptable,tiny
+Tamias minimus,Least chipmunk,Rodentia,44.1,10.0,acceptable,small
+Tamias sibiricus,Siberian chipmunk,Rodentia,85.0,9.6,acceptable,medium
+Tamias striatus,Eastern chipmunk,Rodentia,96.0,9.5,acceptable,small
+Tamias townsendii,Townsend's chipmunk,Rodentia,75.0,9.3,acceptable,small
+Tamiasciurus hudsonicus,Red squirrel,Rodentia,200.0,9.8,acceptable,tiny
+Taphozous georgianus,Sharp-nosed tomb bat,Chiroptera,24.43,4.0,questionable,medium
+Taphozous hilli,Hill's tomb bat,Chiroptera,21.99,8.8,acceptable,small
+Tapirella bairdii,Baird's tapir,Perissodactyla,300000.0,29.6,acceptable,medium
+Tapirus pinchaque,Mountain tapir,Perissodactyla,148950.0,28.5,acceptable,small
+Tapirus terrestris,Brazilian tapir,Perissodactyla,250000.0,39.6,high,large
+Tatera indica,Indian gerbil,Rodentia,146.7,7.0,acceptable,small
+Taurotragus derbianus,Giant eland,Artiodactyla,680000.0,20.3,acceptable,medium
+Taurotragus oryx,Eland,Artiodactyla,500000.0,26.1,high,large
+Taxidea taxus,American badger,Carnivora,8000.0,25.0,acceptable,small
+Tayassu pecari,White-lipped peccary,Artiodactyla,22000.0,28.5,acceptable,medium
+Tenrec ecaudatus,"Tailess tenrec, or Tenrec",Afrosoricida,900.0,8.7,acceptable,small
+Tetracerus quadricornis,Four-horned antelope,Artiodactyla,19000.0,17.4,acceptable,small
+Theropithecus gelada,Gelada baboon,Primates,16200.0,36.0,acceptable,medium
+Thomomys bottae,Botta's pocket gopher,Rodentia,115.5,6.1,acceptable,small
+Thrichomys apereoides,"Common punare, or Brazilian spiny rat",Rodentia,373.5,7.0,acceptable,small
+Thryonomys swinderianus,Greater cane rat,Rodentia,6600.0,5.4,acceptable,tiny
+Thylogale billardierii,Tasmanian pademelon,Diprotodontia,5000.0,8.8,acceptable,tiny
+Thylogale brunii,Dusky pademelon,Diprotodontia,4796.0,9.4,acceptable,tiny
+Thylogale stigmatica,Red-legged pademelon,Diprotodontia,4100.0,9.7,acceptable,small
+Thylogale thetis,Red-necked pademelon,Diprotodontia,3800.0,9.0,acceptable,small
+Tolypeutes matacus,Southern three-banded armadillo,Cingulata,1500.0,36.8,acceptable,small
+Trachypithecus auratus,Javan langur,Primates,9720.0,31.1,acceptable,medium
+Trachypithecus cristatus,Silvered leaf monkey,Primates,6185.0,28.3,acceptable,medium
+Trachypithecus francoisi,Francois's leaf monkey,Primates,7325.0,26.3,acceptable,medium
+Trachypithecus obscurus,Dusky leaf monkey,Primates,7080.0,33.9,acceptable,medium
+Trachypithecus phayrei,Phayre's leaf monkey,Primates,8400.0,28.3,acceptable,tiny
+Trachypithecus pileatus,Capped leaf monkey,Primates,11450.0,25.2,acceptable,small
+Tragelaphus angasii,Nyala,Artiodactyla,120000.0,23.0,acceptable,medium
+Tragelaphus eurycerus,Bongo,Artiodactyla,307500.0,22.0,acceptable,large
+Tragelaphus imberbis,Lesser kudu,Artiodactyla,82500.0,19.8,acceptable,medium
+Tragelaphus scriptus,Bushbuck,Artiodactyla,60000.0,15.3,acceptable,medium
+Tragelaphus spekii,Sitatunga,Artiodactyla,87500.0,22.6,high,large
+Tragelaphus strepsiceros,Greater kudu,Artiodactyla,217500.0,23.5,high,large
+Tragulus javanicus,Lesser mouse-deer,Artiodactyla,2850.0,14.0,acceptable,medium
+Tragulus napu,Greater mouse-deer,Artiodactyla,6500.0,16.7,acceptable,medium
+Tremarctos ornatus,Spectacled bear,Carnivora,109250.0,39.0,acceptable,medium
+Trichechus inunguis,Amazonian manatee,Sirenia,480000.0,40.0,acceptable,small
+Trichechus manatus,West Indian manatee,Sirenia,322000.0,69.0,acceptable,medium
+Trichosurus vulpecula,Brush-tailed possum,Diprotodontia,2395.0,15.9,acceptable,medium
+Tupaia belangeri,Northern tree shrew,Scandentia,200.0,11.1,acceptable,medium
+Tupaia glis,Common tree shrew,Scandentia,200.0,12.4,acceptable,medium
+Tupaia minor,Pygmy tree shrew,Scandentia,58.6,12.2,acceptable,tiny
+Tupaia tana,Large tree shrew,Scandentia,197.8,11.6,acceptable,tiny
+Tursiops truncatus,Bottlenosed dolphin,Cetacea,200000.0,51.6,acceptable,medium
+Tylomys nudicaudus,Peters's climbing rat,Rodentia,280.0,5.4,acceptable,small
+Uncia uncia,Snow leopard,Carnivora,50000.0,21.2,high,large
+Urocyon cinereoargenteus,Gray fox,Carnivora,4750.0,16.2,acceptable,medium
+Urogale everetti,Mindanao tree shrew,Scandentia,350.0,11.5,acceptable,small
+Ursus americanus,American black bear,Carnivora,154250.0,34.0,acceptable,large
+Ursus arctos,Brown bear,Carnivora,277500.0,40.0,acceptable,large
+Ursus maritimus,Polar bear,Carnivora,475000.0,43.8,acceptable,medium
+Ursus thibetanus,Asiatic black bear,Carnivora,103750.0,39.2,acceptable,medium
+Varecia rubra,Red ruffed lemur,Primates,3601.3,37.5,acceptable,small
+Varecia variegata,"Black-and-white ruffed lemur, or Ruffed lemur",Primates,3482.3,40.0,high,large
+Vespadelus darlingtoni,Large forest bat,Chiroptera,6.06,8.0,acceptable,large
+Vespadelus pumilus,Eastern forest bat,Chiroptera,5.4,5.0,questionable,medium
+Vespadelus regulus,Southern forest bat,Chiroptera,5.05,8.0,acceptable,medium
+Vespadelus vulturnus,Little forest bat,Chiroptera,3.77,9.1,acceptable,medium
+Vespertilio murinus,Particolored bat,Chiroptera,18.7,14.5,questionable,medium
+Vicugna pacos,Alpaca,Artiodactyla,62000.0,25.8,high,large
+Vicugna vicugna,Vicugna,Artiodactyla,50000.0,31.6,acceptable,medium
+Viverra civettina,Malabar civet,Carnivora,12061.0,15.4,questionable,tiny
+Viverra tangalunga,Malayan civet,Carnivora,7350.0,15.0,questionable,small
+Viverra zibetha,Large indian civet,Carnivora,10000.0,21.7,acceptable,small
+Vombatus ursinus,Coarse-haired wombat,Diprotodontia,25500.0,30.0,acceptable,small
+Vormela peregusna,Marbled polecat,Carnivora,542.5,8.8,acceptable,small
+Vulpes corsac,Corsac fox,Carnivora,2700.0,13.0,acceptable,medium
+Vulpes lagopus,Arctic fox,Carnivora,5200.0,16.3,acceptable,medium
+Vulpes macrotis,Kit fox,Carnivora,2500.0,15.8,acceptable,small
+Vulpes pallida,Pale fox,Carnivora,2800.0,16.0,acceptable,small
+Vulpes rueppellii,Ruppell's sand fox,Carnivora,3200.0,14.3,acceptable,medium
+Vulpes velox,Swift fox,Carnivora,2400.0,15.9,acceptable,medium
+Vulpes vulpes,Red fox,Carnivora,4131.7,21.3,acceptable,medium
+Vulpes zerda,Fennec,Carnivora,1250.0,16.3,acceptable,medium
+Wallabia bicolor,Swamp wallaby,Diprotodontia,14625.0,16.8,acceptable,medium
+Xerospermophilus mohavensis,Mohave ground squirrel,Rodentia,150.0,7.8,acceptable,small
+Xerospermophilus tereticaudus,Round-tailed ground squirrel,Rodentia,163.3,8.9,acceptable,tiny
+Xerus erythropus,Striped ground squirrel,Rodentia,600.0,10.3,acceptable,small
+Xerus inauris,South African ground squirrel,Rodentia,588.0,11.5,acceptable,small
+Zaedyus pichiy,Pichi,Cingulata,1500.0,12.5,acceptable,small
+Zaglossus bruijni,"Western long-beaked echidna, or Long-nosed echidna",Monotremata,7500.0,41.2,acceptable,tiny
+Zalophus californianus,California sea lion,Carnivora,180000.0,35.7,high,large
+Zapus hudsonius,Meadow jumping mouse,Rodentia,18.0,5.6,acceptable,small
+Ziphius cavirostris,Cuvier's beaked whale,Cetacea,2701000.0,62.0,acceptable,medium
+Zyzomys palatilis,Carpentarian rock rat,Rodentia,123.0,6.2,acceptable,small
+Zyzomys pedunculatus,Central rock rat,Rodentia,100.0,7.5,acceptable,small

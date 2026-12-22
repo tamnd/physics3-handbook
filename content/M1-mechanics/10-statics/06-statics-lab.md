@@ -2,7 +2,7 @@
 title: "Labs: the slip of a ladder and the leaning tower"
 ---
 
-Two labs test the models of this chapter. In the first you measure two coefficients of friction, predict the slip angle of a stick that leans on a box with @eq:ladder-slip, and then lower the stick until it slips. In the second you take the published values of the Tower of Pisa and compare the tilt at which a rigid tower would tip with the tilt that the real tower reached.
+How well does the rigid body do on your own table, and how well on a real tower? In the first lab you measure two coefficients of friction. With @eq:ladder-slip you predict the slip angle of a stick that leans on a box, and then you lower the stick until it slips. In the last one you take the published values of the Tower of Pisa. You compare the tilt at which a rigid tower would tip with the tilt that the real tower reached.
 
 ::: lab lab:ladder-slip (The slip angle of a ladder) {kind=home kit=phone}
 *Goal.* Measure the coefficients of static friction $\mu_f$ at the foot and $\mu_w$ at the top of a stick that leans on a box. Predict its slip angle with @eq:ladder-slip, measure the slip angle, and compare the two to within $3^\circ$.

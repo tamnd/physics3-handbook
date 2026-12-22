@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-02-box.py in Vietnamese.
+'before': 'trước'
+'after': 'sau'
+'(a)~one molecule': '(a)~một phân tử'
+'(b)~many molecules': '(b)~nhiều phân tử'
+'Two drawings of a square box of side L. (a) One molecule hits the right wall and bounces: its velocity before the hit points up and to the right, after the hit up and to the left. The part along x is reversed and the part along y is the same. An arrow on the wall shows the momentum 2 m v x that the wall receives. (b) The same box with 24 molecules, each with an arrow for its velocity, pointing in all directions.': 'Hai hình vẽ một hộp vuông cạnh L. (a) Một phân tử va vào thành phải và nảy lại: vận tốc của nó trước va chạm chỉ lên trên và sang phải, sau va chạm chỉ lên trên và sang trái. Thành phần theo x đổi chiều còn thành phần theo y giữ nguyên. Một mũi tên trên thành cho động lượng 2 m v x mà thành nhận được. (b) Cùng hộp đó với 24 phân tử, mỗi phân tử có một mũi tên chỉ vận tốc của nó, hướng về mọi phía.'

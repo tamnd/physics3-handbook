@@ -2,7 +2,7 @@
 title: Misconceptions about rotation
 ---
 
-Rotation looks like the motion of a body along a line, and each idea of a line has a partner in a turn. But the partners do not behave in the same way, and students who know the formulas often keep ideas that the formulas do not support. A study of students in courses on mechanics found that many of them mix up force and torque. Few of them could give the speeds of the points of a rolling wheel or the direction of the friction on it [@rimoldini2005]. Each box names an idea, says why it fails and points to the place where the text settles it.
+In this chapter each quantity of the motion along a line got a partner. The angle stands for the position, the torque for the force, and the moment of inertia for the mass. The partners help you to remember the formulas, but they do not behave in the same way in all things. Students who know the formulas often keep ideas that the formulas do not support. A study of students in courses on mechanics found that many of them mix up force and torque. Few of them could give the speeds of the points of a rolling wheel or the direction of the friction on it [@rimoldini2005]. Each box names an idea, says why it fails and points to the place where the text settles it.
 
 ::: misconception mis:heavier-rolls-faster (A heavier body rolls down faster)
 "A heavy ball wins the race against a light ball." For a body that rolls without slipping, @eq:rolling-acceleration gives $a = g\sin\theta/(1 + I_\mathrm{cm}/MR^2)$. The mass and the radius cancel: only the ratio $I_\mathrm{cm}/MR^2$ is left, and that ratio depends only on the shape. All solid balls, large or small, heavy or light, arrive together, and all thin rings arrive together after them. @fig:misconception-heavier-rolls-faster shows four such races. What wins is the body that keeps its mass near its axis. The idea seems right because a heavy body falls through the air faster than a light feather. But that comes from the drag of the air, not from the weight. See @sec:rolling and @lab:rolling-race.
@@ -21,7 +21,7 @@ The times to roll $\qty{1}{m}$ down a slope of $\qty{10}{°}$ for solid balls an
 :::
 
 ::: misconception mis:torque-is-energy (A torque is an energy)
-"The torque is $\qty{50}{N m}$, so the motor gives 50 joules." A torque and a work have the same unit, the newton metre, but they are different things. A torque is a product of a force and a lever arm, at one instant, with no motion. A work needs a turn: it is the torque times the angle in radians, by @eq:work-torque. A wrench that holds a stuck bolt with $\qty{50}{N m}$ does no work on it. We write torques in $\mathrm{N\,m}$ and energies in joules, so that the two do not get mixed. See @sec:work-in-rotation.
+"The torque is $\qty{50}{N m}$, so the motor gives 50 joules." A torque and a work have the same unit, the newton metre, but they are different things. A torque is the product of a force and a lever arm at one instant, and it needs no motion. Work needs a turn: a constant torque does the work torque times angle, with the angle in radians, by @eq:work-torque. A wrench that holds a stuck bolt with $\qty{50}{N m}$ does no work on it. We write torques in $\mathrm{N\,m}$ and energies in joules, so that the two do not get mixed. See @sec:work-in-rotation.
 :::
 
 ::: misconception mis:friction-always-slows (Friction always slows a rolling body)

@@ -23,7 +23,7 @@ The spiral ramp of @exr:lsi-helix: 4 turns at the radius $r$, rising \qty{16}{m}
 ## Fields with a potential
 
 ::: exercise exr:lsi-paths {level=1 kind=computation}
-The paths of @fig:lsi-exr-paths go from O $= (0, 0)$ to P $= (2, 1)$: $C_1$ straight, and $C_2$ along the $x$ axis to $(2, 0)$ and then up. The loop $C_3$ goes round the rectangle O, $(2, 0)$, P, $(0, 1)$, anticlockwise. (a) For $\mathbf{F} = y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}}$, find the line integral on $C_1$, $C_2$ and $C_3$, and find a potential. (b) Do the same for $\mathbf{G} = y\,\hat{\mathbf{x}} - x\,\hat{\mathbf{y}}$. (c) Which field has path independence?
+The paths of @fig:lsi-exr-paths go from O $= (0, 0)$ to P $= (2, 1)$: $C_1$ straight, and $C_2$ along the $x$ axis to $(2, 0)$ and then up. The loop $C_3$ goes round the rectangle O, $(2, 0)$, P, $(0, 1)$, counterclockwise. (a) For $\mathbf{F} = y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}}$, find the line integral on $C_1$, $C_2$ and $C_3$, and find a potential. (b) Do the same for $\mathbf{G} = y\,\hat{\mathbf{x}} - x\,\hat{\mathbf{y}}$. (c) Which field has path independence?
 :::
 
 ::: figure fig:lsi-exr-paths {fig=f3-07-exr-paths width=0.7}
@@ -53,7 +53,7 @@ Let $\mathbf{F} = -\nabla U$ with $U$ a function that has continuous partial der
 ## Circulation
 
 ::: exercise exr:lsi-shear {level=2 kind=computation}
-Near the bank of a river the water flows along the bank with the speed $v = ky$, with $y$ the distance from the bank and $k = \qty{0.20}{s^{-1}}$ (@fig:lsi-exr-shear). (a) Find the circulation round a square loop of side \qty{2.0}{m} that stands on the bank, anticlockwise. (b) Which side gives the circulation? (c) A small paddle wheel in this flow: does it turn, and which way? Use the ratio of @sec:lsi-circulation.
+Near the bank of a river the water flows along the bank with the speed $v = ky$, with $y$ the distance from the bank and $k = \qty{0.20}{s^{-1}}$ (@fig:lsi-exr-shear). (a) Find the circulation round a square loop of side \qty{2.0}{m} that stands on the bank, counterclockwise. (b) Which side gives the circulation? (c) A small paddle wheel in this flow: does it turn, and which way? Use the ratio of @sec:lsi-circulation.
 :::
 
 ::: figure fig:lsi-exr-shear {fig=f3-07-exr-shear width=0.6}

@@ -1,7 +1,7 @@
 ---
 title: Đạo hàm phức
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/02-anf-derivative.md
-source_hash: "092e5a24"
+source_hash: "bf70d7e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ $$ f(z_0 + h) \approx f(z_0) + f'(z_0)\,h , $$ {#eq:anf-linear}
 với sai số co lại nhanh hơn $|h|$. Viết đạo hàm ở dạng cực, $f'(z_0) = |f'(z_0)|\,e^{i\beta}$. Nhân bước $h$ với nó sẽ giãn $h$ theo hệ số $|f'(z_0)|$ và quay nó một góc $\beta$, cùng một phép giãn và cùng một phép quay cho mọi hướng của $h$. Vậy một hình vuông nhỏ tại $z_0$ đi tới một hình vuông, bị giãn và bị quay (@fig:anf-turn-stretch), và một góc giữa hai đường cong qua $z_0$ đi tới cùng góc đó giữa ảnh của chúng. Một ánh xạ có tính chất này, tại mỗi điểm nơi $f' \ne 0$, là một *ánh xạ bảo giác* (math3:N5). Điều này trả lời câu hỏi thứ hai của @fig:anf-predict: qua $z^2$ hình vuông nhỏ vẫn gần một hình vuông.
 
 ::: figure fig:anf-turn-stretch {fig=f4-01-turn-stretch width=1 interactive=turn-stretch}
-Một hình vuông nhỏ qua $z^2$ và qua $\bar{z}$. (a) Hình vuông cạnh $0{,}2$ có tâm tại $z_0 = 1 + 0{,}5i$, với cạnh dưới $h_1$ và cạnh trái $h_2$. (b) Ảnh của nó qua $z^2$ (tô bóng) và qua ánh xạ tuyến tính @eq:anf-linear với $f'(z_0) = 2 + i$ (nét đứt): một hình vuông, giãn theo hệ số $|2 + i| = 2{,}236$ và quay $26{,}57^\circ$. (c) Ảnh của nó qua $\bar{z}$: một hình vuông cùng kích thước, bị lật gương. Trong hình động, hãy kéo $z_0$ và thay đổi kích thước của hình vuông.
+Một hình vuông nhỏ qua $z^2$ và qua $\bar{z}$. (a) Hình vuông cạnh $0{,}2$ có tâm tại $z_0 = 1 + 0{,}5i$, với cạnh dưới $h_1$ và cạnh trái $h_2$. (b) Ảnh của nó qua $z^2$ (tô bóng) và qua ánh xạ tuyến tính @eq:anf-linear với $f'(z_0) = 2 + i$ (nét đứt): một hình vuông, giãn theo hệ số $|2 + i| = 2{,}236$ và quay $26{,}57^\circ$. (c) Ảnh của nó qua $\bar{z}$: một hình vuông cùng kích thước, bị lật gương. Trong hình động, các thanh trượt đặt $z_0$ và cạnh của hình vuông.
 :::
 
 Với $z^2$ tại $z_0 = 1 + 0{,}5i$ đạo hàm là $2z_0 = 2 + i$, với $|2 + i| = \sqrt{5} = 2{,}236068$ và góc $\arctan 0{,}5 = 26{,}565^\circ$ (@fig:anf-turn-stretch). Ảnh của hình vuông cạnh $0{,}2$ là một hình gần vuông có cạnh gần $0{,}447$, quay một góc như vậy; các cạnh của nó cong đi một chút, đó là sai số của @eq:anf-linear, và độ cong co lại nhanh hơn hình vuông. Hàm liên hợp cũng giữ nguyên độ dài và độ lớn của các góc, nhưng nó lật gương hình vuông: $h_2$ cách $h_1$ một phần tư vòng ngược chiều kim đồng hồ, còn ảnh của nó cách ảnh của $h_1$ một phần tư vòng theo chiều kim đồng hồ. Một phép lật gương không phải là phép nhân với một số phức, và đây là đạo hàm mà @fig:anf-difference-quotient không tìm thấy.

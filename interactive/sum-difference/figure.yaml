@@ -1,0 +1,54 @@
+# F2, chapter 7, fig:cov-sum-difference. The standard uncertainties of the sum and the difference of the two tape
+# lengths of ex:cov-tape against the correlation coefficient r, computed from a formula, not simulated:
+# u(L1 + L2)^2 = u1^2 + u2^2 + 2 r u1 u2 and u(L1 - L2)^2 = u1^2 + u2^2 - 2 r u1 u2 (eq:cov-sum-difference), with
+# u1 = 1.418 mm and u2 = 0.971 mm (L1 = 1.200 m, L2 = 0.800 m, a tolerance of 0.2 percent read as a rectangle and a
+# reading error of 0.3 mm each). The start, r = 0.9296, is the tape's own r = 0.930, so the sum is 2.348 mm and the
+# difference 0.627 mm, against 1.719 mm for both when the errors are independent, as in figs/F2/f2-07-sum-difference.py.
+inputs:
+  - key: r
+    label:
+      en: "Correlation coefficient, <var>r</var>"
+      vi: "Hệ số tương quan, <var>r</var>"
+    min: -1
+    max: 1
+    step: 0.0001
+    start: 0.9296
+readout:
+  - key: usum
+    label: "<var>u</var>(<var>L</var><sub>1</sub> + <var>L</var><sub>2</sub>)"
+    unit: "mm"
+    digits: 3
+  - key: udif
+    label: "<var>u</var>(<var>L</var><sub>1</sub> − <var>L</var><sub>2</sub>)"
+    unit: "mm"
+    digits: 3
+  - key: uind
+    label:
+      en: "either one, independent errors"
+      vi: "mỗi cái, sai số độc lập"
+    unit: "mm"
+    digits: 3
+  - key: cov
+    label: "<var>u</var>(<var>L</var><sub>1</sub>, <var>L</var><sub>2</sub>)"
+    unit: "mm²"
+    digits: 3
+say:
+  positive:
+    en: "Computed from a formula. With r = {r} the shared part of the errors adds in the sum and cancels in the difference: u(L1 + L2) = {usum} mm and u(L1 − L2) = {udif} mm, against {uind} mm for independent errors."
+    vi: "Tính từ công thức. Với r = {r} phần sai số chung cộng vào trong tổng và triệt tiêu trong hiệu: u(L1 + L2) = {usum} mm và u(L1 − L2) = {udif} mm, so với {uind} mm khi các sai số độc lập."
+  negative:
+    en: "Computed from a formula. With r = {r} the errors tend to have opposite signs, so the sum is the better known: u(L1 + L2) = {usum} mm and u(L1 − L2) = {udif} mm."
+    vi: "Tính từ công thức. Với r = {r} các sai số thường trái dấu, nên tổng được biết chính xác hơn: u(L1 + L2) = {usum} mm và u(L1 − L2) = {udif} mm."
+  zero:
+    en: "Computed from a formula. With r = 0 the covariance term is zero, and the sum and the difference have the same uncertainty, {uind} mm, the root sum of squares."
+    vi: "Tính từ công thức. Với r = 0 số hạng hiệp phương sai bằng không, và tổng và hiệu có cùng độ bất định, {uind} mm, căn của tổng bình phương."
+checks:
+  # the start: the tape's r = 0.9296, the numbers of the text
+  - in: {}
+    out: {usum: 2.3480698787783005, udif: 0.6270841339411526, uind: 1.7185265006200323, cov: 1.2800494111463043, say: positive}
+  - in: {r: 0}
+    out: {usum: 1.7185265006200323, udif: 1.7185265006200323, cov: 0, say: zero}
+  - in: {r: -1}
+    out: {usum: 0.4464912022535518, udif: 2.3889981734980137, say: negative}
+  - in: {r: 1}
+    out: {usum: 2.3889981734980137, udif: 0.4464912022535518, say: positive}

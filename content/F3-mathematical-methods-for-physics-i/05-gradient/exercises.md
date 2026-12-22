@@ -5,7 +5,7 @@ title: Exercises
 ## Fields and maps
 
 ::: exercise exr:grd-predict-check {level=1 kind=computation}
-The hill of @fig:grd-predict has the height $h = h_0 e^{-(x^2/a^2 + y^2/b^2)}$, with $h_0 = \qty{100}{m}$, $a = \qty{600}{m}$ and $b = \qty{300}{m}$, $x$ to the east and $y$ to the north. The points are A at $(0, \qty{250}{m})$, B at $(\qty{500}{m}, 0)$ and C at $(\qty{60}{m}, \qty{30}{m})$. (a) Find the height and $\lvert \nabla h \rvert$ at each point. (b) Which point is the steepest, and which the least steep? Compare with your predictions. (c) Find the direction of $-\nabla h$ at A, and say which arrow of the figure the water follows. (d) Find $\nabla h$ at the top, and answer the student.
+The hill of @fig:grd-predict has the height $h = h_0 e^{-(x^2/a^2 + y^2/b^2)}$, with $h_0 = \qty{100}{m}$, $a = \qty{600}{m}$ and $b = \qty{300}{m}$, $x$ to the east and $y$ to the north. The points are A at $(0, \qty{250}{m})$, B at $(\qty{500}{m}, 0)$ and C at $(\qty{60}{m}, \qty{30}{m})$. (a) Find the height and $\lvert \nabla h \rvert$ at each point. (b) Which point is the steepest, and which the least steep? Compare with your predictions. (c) Find the direction of $-\nabla h$ at A, and say which arrow of the figure the water follows. (d) Find $\nabla h$ at the top, and answer the student who said that the ground is steepest there.
 :::
 
 ::: exercise exr:grd-plate {level=1 kind=computation}
@@ -53,7 +53,7 @@ A hillside rises \qty{300}{m} at a steepest slope of 0.35. A trail for walkers c
 :::
 
 ::: exercise exr:grd-ship {level=1 kind=computation}
-A ship crosses a front in the ocean, where the temperature of the water at the surface rises by \qty{2.0}{K} over \qty{10}{km} toward the north. The ship sails toward the north-east at \qty{6.0}{m/s}. Find the rate at which its thermometer in the water reads a change, in K/s and in K per hour.
+A ship crosses a front in the ocean, where the temperature of the water at the surface rises by \qty{2.0}{K} over \qty{10}{km} toward the north. The ship sails toward the north-east at \qty{6.0}{m/s}. Its thermometer is in the water. Find the rate at which the reading changes, in K/s and in K per hour.
 :::
 
 ::: exercise exr:grd-gravity-height {level=2 kind=computation}

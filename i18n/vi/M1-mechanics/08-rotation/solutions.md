@@ -167,7 +167,7 @@ Tích phân thứ nhất là $I_\mathrm{cm}$, và tích phân cuối là $M$. Kh
 :::
 
 ::: solution exr:measure-wheel-inertia
-(a) Từ trạng thái nghỉ, $h = \tfrac12 at^2$, nên $a = 2h/t^2 = 2 \times \qty{1.00}{m}/(\qty{4.0}{s})^2 = \qty{0.125}{m/s^2}$. Định luật II cho vật, chiều dương hướng xuống, là $mg - F_T = ma$, nên $F_T = m(g - a) = \qty{0.50}{kg} \times \qty{9.685}{m/s^2} = \qty{4.84}{N}$.
+(a) Từ trạng thái nghỉ, $h = \tfrac12 at^2$, nên $a = 2h/t^2 = 2 \times \qty{1.00}{m}/(\qty{4.0}{s})^2 = \qty{0.125}{m/s^2}$. Định luật 2 cho vật, chiều dương hướng xuống, là $mg - F_T = ma$, nên $F_T = m(g - a) = \qty{0.50}{kg} \times \qty{9.685}{m/s^2} = \qty{4.84}{N}$.
 
 (b) Dây không trượt trên moay ơ, nên $\alpha = a/r = \qty{0.125}{m/s^2}/\qty{0.020}{m} = \qty{6.25}{rad/s^2}$. Mômen lực của dây là $F_Tr = \qty{4.84}{N} \times \qty{0.020}{m} = \qty{0.0969}{N m}$. Theo @eq:tau-i-alpha, $I = \qty{0.0969}{N m}/\qty{6.25}{rad/s^2} = \qty{0.0155}{kg m^2}$. Trong một công thức, $I = mr^2(g/a - 1)$.
 
@@ -219,7 +219,7 @@ Tích phân thứ nhất là $I_\mathrm{cm}$, và tích phân cuối là $M$. Kh
 ::: solution exr:rolling-limit-slope
 (a) Theo @eq:rolling-limit, $\tan\theta \le \mu_s(1 + \beta)/\beta$ với $\beta = I_\mathrm{cm}/MR^2$. Lon đầy: $\tan\theta \le 0{,}30 \times 11 = 3{,}3$, $\theta \le \qty{73}{°}$. Quả cầu: $0{,}30 \times 3{,}5 = 1{,}05$, $\qty{46}{°}$. Lon rỗng: $0{,}30 \times 1{,}87/0{,}87 = 0{,}64$, $\qty{33}{°}$. Vành: $0{,}30 \times 2 = 0{,}60$, $\qty{31}{°}$.
 
-(b) Vành trượt trước. Toàn bộ khối lượng của nó nằm ở vành, nên với mỗi đơn vị gia tốc, lực ma sát phải cho nó mômen lực lớn nhất. Theo @eq:rolling-friction, lực ma sát bằng một nửa thành phần trọng lực dọc theo dốc, phần lớn nhất trong bốn vật.
+(b) Vành trượt trước. Toàn bộ khối lượng của nó nằm ở vành, nên với mỗi đơn vị gia tốc, lực ma sát phải cho nó mômen lực lớn nhất. Theo @eq:rolling-friction, lực ma sát bằng một nửa thành phần trọng lượng dọc theo dốc, phần lớn nhất trong bốn vật.
 
 (c) Một khối trên cùng tấm ván bắt đầu trượt khi $\tan\theta = 0{,}30$, tức là $\qty{17}{°}$. Cả bốn vật đua đều lăn được trên những dốc nghiêng hơn thế, vì lực ma sát giữ một vật đang lăn chỉ là một phần của $Mg\sin\theta$, còn một khối đứng yên cần toàn bộ thành phần đó.
 :::
@@ -235,7 +235,7 @@ Vậy $F_f = -rF/R - \tfrac12Ma$. Thay vào phương trình thứ nhất: $F(1 -
 $$ a = \frac{2F(1 - r/R)}{3M} = \frac{2 \times \qty{3.0}{N} \times 0.50}{3 \times \qty{2.0}{kg}} = \qty{0.50}{m/s^2} . $$
 Khi đó $F_f = Ma - F = \qty{1.0}{N} - \qty{3.0}{N} = \qty{-2.0}{N}$: $\qty{2.0}{N}$ hướng sang trái. Cuộn chỉ lăn về phía lực kéo, và dây quấn thêm vào cuộn.
 
-(b) Lúc này mômen của dây là $+rF$. Các bước như trên cho $a = 2F(1 + r/R)/(3M) = \qty{1.5}{m/s^2}$ và $F_f = Ma - F = 0$. Với $r/R = \tfrac12$, riêng sợi dây đã cho cuộn chỉ đúng chuyển động quay ứng với gia tốc của nó, và sàn không cần đẩy.
+(b) Lúc này mômen của dây là $+rF$. Các bước như trên cho $a = 2F(1 + r/R)/(3M) = \qty{1.5}{m/s^2}$ và $F_f = Ma - F = 0$. Với $r/R = \tfrac12$, chỉ sợi dây đã đủ cho cuộn chỉ đúng chuyển động quay ứng với gia tốc của nó, và sàn không cần đẩy.
 
 (c) Phản lực pháp tuyến là $Mg = \qty{19.6}{N}$, nên $\mu_s \ge 2{,}0/19{,}6 = 0{,}10$.
 :::
@@ -281,7 +281,7 @@ $h = 2{,}7R$, lớn hơn $2{,}5R$ của khối trượt.
 
 (b) Với $t = \qty{1.296}{s}$, $\beta = 0{,}43 \pm 0{,}01$. Giá trị này lớn hơn 0,4, giá trị của một quả cầu đặc, ba lần độ bất định của nó. Quả cầu chậm hơn lí thuyết 1,2 phần trăm thời gian của nó.
 
-(c) Dự đoán cho quả cầu là $\qty{1.281}{s}$, nên thời gian của nó dài hơn theo thừa số $1{,}296/1{,}281 = 1{,}012$. Thời gian đã hiệu chỉnh của lon là $\qty{1.164}{s}/1{,}012 = \qty{1.150}{s}$, và khi đó $\beta = 0{,}13 \pm 0{,}01$. Giá trị này lớn hơn giá trị khi chỉ có vỏ thép quay, 0,10, và nhỏ hơn nhiều so với giá trị của một lon mà súp quay như một vật rắn, 0,5. Vậy phần lớn súp không quay. Một ít súp quay theo thành lon, hoặc súp sóng sánh trong hộp mất một phần năng lượng thành nhiệt.
+(c) Dự đoán cho quả cầu là $\qty{1.281}{s}$, nên thời gian đo được dài hơn $1{,}296/1{,}281 = 1{,}012$ lần. Thời gian đã hiệu chỉnh của lon là $\qty{1.164}{s}/1{,}012 = \qty{1.150}{s}$, và khi đó $\beta = 0{,}13 \pm 0{,}01$. Giá trị này lớn hơn giá trị khi chỉ có vỏ thép quay, 0,10, và nhỏ hơn nhiều so với giá trị của một lon mà súp quay như một vật rắn, 0,5. Vậy phần lớn súp không quay. Một ít súp quay theo thành lon, hoặc súp sóng sánh trong hộp mất một phần năng lượng thành nhiệt.
 :::
 
 ::: answer exr:crab-age

@@ -59,7 +59,7 @@ title: Solutions
 
 (b) $\mathsf{S} - \mathsf{I}$ has the rows $(0, 0.5)$ and $(0, 0)$, so $0.5\,v_y = 0$, and every eigenvector has $v_y = 0$. The only direction that stays on its line is the $x$ axis.
 
-(c) The shear moves each point to the right by half its height and leaves its height. A vector with $v_y \ne 0$ keeps its height and gains length along $x$, so it tilts toward the $x$ axis. Only the vectors with $v_y = 0$ do not tilt. A 2 by 2 matrix with a double eigenvalue and one direction of eigenvectors is not symmetric. @sec:eig-symmetric promises two directions at right angles only for symmetric matrices, and $\mathsf{S}$ is not symmetric.
+(c) The shear moves each point sideways by half its height and leaves its height. The tip of a vector with $v_y \ne 0$ moves sideways but not up or down, so the vector tilts. Only the vectors with $v_y = 0$ do not tilt. A 2 by 2 matrix with a double eigenvalue and one direction of eigenvectors is not symmetric. @sec:eig-symmetric promises two directions at right angles only for symmetric matrices, and $\mathsf{S}$ is not symmetric.
 :::
 
 ::: answer exr:eig-rotation-3d
@@ -87,7 +87,7 @@ $$ (2 - \lambda)\big[(2 - \lambda)^2 - 1\big] + 1 \times \big[-(2 - \lambda)\big
 
 (c) $\omega = \sqrt{\lambda k/m}$: $\sqrt{0.586} = 0.765$, $\sqrt{2} = 1.414$ and $\sqrt{3.414} = 1.848$. The trace is 6, and $0.586 + 2 + 3.414 = 6$. The determinant is $2(4 - 1) - 2 = 4$, and $(2 - \sqrt{2})(2 + \sqrt{2}) \times 2 = 2 \times 2 = 4$.
 
-(d) In the mode $(1, 0, -1)$. The outer masses move in opposite directions by the same amount, so the two springs at the middle mass are both stretched or both squeezed by the same amount, and their forces on it cancel.
+(d) In the mode $(1, 0, -1)$. The outer masses move in opposite directions by the same amount. So the two springs at the middle mass are both stretched or both squeezed by the same amount, and their forces on it cancel.
 :::
 
 ::: answer exr:eig-unequal-carts
@@ -161,7 +161,7 @@ The measured band is at \qty{2284.5}{cm^-1}, \qty{2.5}{cm^-1} or \qty{0.1}{\%} h
 :::
 
 ::: solution exr:eig-go-tower
-The function `Jacobi` of `examples/F3/towermodes` sweeps over the entries off the diagonal. For each entry $b_{pq}$ it turns the plane of the axes $p$ and $q$ by the angle that sets the entry to zero, with the step below, and it stops when every entry off the diagonal is below $10^{-14}$ of the largest entry. A turn spoils the zeros made before, but each sweep makes them smaller, and a few sweeps are enough: four for the tower of three floors, six for ten. The columns of `v` collect the turns, so they end up as the mode shapes.
+The function `Jacobi` of `examples/F3/towermodes` sweeps over the entries off the diagonal. For each entry $b_{pq}$ it turns the plane of the axes $p$ and $q$ by the angle that sets the entry to zero, with the step below. It stops when every entry off the diagonal is below $10^{-14}$ of the largest entry. A turn spoils the zeros made before, but each sweep makes them smaller, and a few sweeps are enough: four for the tower of three floors, six for ten. The columns of `v` collect the turns, so they end up as the mode shapes.
 
 ```go file=examples/F3/towermodes/towermodes.go region=rotate
 // The angle that sets b[p][q] to zero: tan 2t = 2 b_pq / (b_qq - b_pp).
@@ -185,7 +185,7 @@ for k := 0; k < n; k++ {
 
 (b) For ten floors the lowest three frequencies are 1.50, 4.48 and \qty{7.35}{Hz}, so $f_2/f_1 = 2.98$ and $f_3/f_1 = 4.89$.
 
-(c) The ratios of the ten floors are close to $3$ and $5$. A wall that bends by shear is the limit of a tower of many thin floors. The lowest modes of a tower with many floors vary slowly from floor to floor, so they do not feel that the mass is in lumps. With three floors, the second and third modes change sign from one floor to the next, the lumps matter, and the ratios fall to 2.80 and 4.05.
+(c) The ratios of the ten floors are close to $3$ and $5$. A wall that bends by shear is the limit of a tower of many thin floors. The lowest modes of a tower with many floors vary slowly from floor to floor, so they do not feel that the mass is in lumps. With three floors, the second and third modes change a great deal from one floor to the next. The lumps then matter, and the ratios fall to 2.80 and 4.05.
 :::
 
 ## The tower lab
@@ -220,5 +220,5 @@ Each choice moves the ratios by 0.8 to \qty{2.0}{\%}, each in its own pattern, s
 :::
 
 ::: solution exr:eig-lab-shape
-(a) Mode 1: $(765.2, 1396.6, 1742.3)/1742.3 = (0.439, 0.802, 1)$, against $(0.445, 0.802, 1)$. Mode 3: $(50.5, 65.2, 30.2)/65.2 = (0.775, 1, 0.463)$, against $(0.802, 1, 0.445)$ for the sizes of $\mathbf{a}_3$. The shapes agree to about 0.03; mode 3 is less sure, because its peaks are small, 30 to \qty{65}{\mu m}, and the noise moves them more. (b) Compare the floors in time. Filter each record to a narrow band about the peak of mode 3, or take the phase of the Fourier transform at that peak on each floor: floors that move in step have the same phase, and floors that move against each other differ by half a turn. The middle floor moves against floors 1 and 3, so $\mathbf{a}_3 = (0.802, -1, 0.445)$ up to a sign. (c) The window multiplies the record of every floor by the same function of time. In one mode all floors move with the same time factor, so the window lowers the peak of that mode on every floor by the same factor, and the factor cancels when the shape is scaled.
+(a) Mode 1: $(765.2, 1396.6, 1742.3)/1742.3 = (0.439, 0.802, 1)$, against $(0.445, 0.802, 1)$. Mode 3: $(50.5, 65.2, 30.2)/65.2 = (0.775, 1, 0.463)$, against $(0.802, 1, 0.445)$ for the sizes of $\mathbf{a}_3$. The shapes agree to about 0.03; mode 3 is less sure, because its peaks are small, 30 to \qty{65}{\mu m}, and the noise moves them more. (b) Compare the floors in time. Filter each record to a narrow band about the peak of mode 3. Or take the phase of the Fourier transform at that peak on each floor. Floors that move in step have the same phase, and floors that move against each other differ by half a turn. The middle floor moves against floors 1 and 3, so $\mathbf{a}_3 = (0.802, -1, 0.445)$ up to a sign. (c) The window multiplies the record of every floor by the same function of time. In one mode all floors move with the same time factor. So the window lowers the peak of that mode by the same factor on every floor. The factor cancels when the shape is scaled.
 :::

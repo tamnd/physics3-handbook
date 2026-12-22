@@ -2,9 +2,9 @@
 title: Adding vectors
 ---
 
-Some physical quantities are fixed by one number and a unit: a mass of \qty{2.0}{kg}, a temperature of \qty{20}{°C}, an energy of \qty{5.0}{J}. Two masses on one scale add as numbers. Other quantities need a direction as well. A walk of \qty{300}{m} to the north and then \qty{400}{m} to the east takes you \qty{500}{m} from your start, not \qty{700}{m}. A force of \qty{10}{N} to the left and a force of \qty{10}{N} to the right on one box give no force at all. A **vector quantity** is a physical quantity that has a size and a direction, and that adds by the head-to-tail rule of this section. Displacement, velocity, acceleration, force, momentum and the electric field are vector quantities. The mathematical object behind them is the vector of math3:S23, Chapter 1.
+Walk \qty{300}{m} to the north and then \qty{400}{m} to the east. You have walked \qty{700}{m}, but you stand \qty{500}{m} from your start. Push a box with \qty{10}{N} to the left while a friend pushes with \qty{10}{N} to the right, and together you give no force at all. Masses never behave like this: two masses on one scale add as numbers. A mass of \qty{2.0}{kg}, a temperature of \qty{20}{°C} and an energy of \qty{5.0}{J} are each fixed by one number and a unit. A displacement and a force need a direction as well. A **vector quantity** is a physical quantity that has a size and a direction, and that adds by the head-to-tail rule of this section. Displacement, velocity, acceleration, force, momentum and the electric field are vector quantities. The mathematical object behind them is the vector of math3:S23, Chapter 1.
 
-The last part of the definition matters. A direction is not enough: the quantity must also add like a displacement. A turn of a book by $90^\circ$ about one axis and then by $90^\circ$ about a second axis has a size and an axis, but two such turns in the opposite order leave the book in a different position. Large turns do not add as vectors. Small turns and angular velocities do, and @sec:vec-three-dimensions uses this.
+The last part of the definition matters. A direction is not enough: the quantity must also add like a displacement. Turn a book by $90^\circ$ about one axis and then by $90^\circ$ about a second axis. Now start again and make the two turns in the opposite order: the book ends in a different position. Each turn has a size and an axis, but large turns do not add as vectors. Small turns and angular velocities do, and @sec:vec-three-dimensions uses this.
 
 The text writes a vector in bold upright type, as $\mathbf{F}$ or $\mathbf{v}$. By hand, write an arrow over the letter, $\vec{F}$. The size of the vector, its length, is $\lvert \mathbf{F} \rvert$, or $F$ in normal type when no other meaning is near. A length is never negative.
 
@@ -26,9 +26,9 @@ The two sides are equal only when the two arrows point in the same direction. In
 
 ## Components
 
-A drawing gives the sum to about 2 percent. To compute it, choose two axes at a right angle, $x$ and $y$, and write each vector as the sum of a vector along $x$ and a vector along $y$. The unit vectors $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$ have the length 1 and point along the axes. A vector $\mathbf{a}$ in the plane is then
+A drawing gives the sum to about 2 percent. For a better answer, compute it. Choose two axes at a right angle, $x$ and $y$, and write each vector as the sum of a vector along $x$ and a vector along $y$. The unit vectors $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$ have the length 1 and point along the axes. A vector $\mathbf{a}$ in the plane is then
 $$ \mathbf{a} = a_x \hat{\mathbf{x}} + a_y \hat{\mathbf{y}} , \qquad a_x = a\cos\theta , \quad a_y = a\sin\theta , $$ {#eq:vec-components}
-where $\theta$ is the angle from the $+x$ axis to $\mathbf{a}$, counted counterclockwise (@fig:vec-components). The numbers $a_x$ and $a_y$ are the components of $\mathbf{a}$. A component can be negative: a vector that points to the left has $a_x < 0$. The text writes the unit vectors as $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ and $\hat{\mathbf{z}}$, and not as $\mathbf{i}$, $\mathbf{j}$ and $\mathbf{k}$, so that $i$ stays free for the square root of $-1$ in @sec:vec-complex.
+where $\theta$ is the angle from the $+x$ axis to $\mathbf{a}$, counted counterclockwise (@fig:vec-components). The numbers $a_x$ and $a_y$ are the components of $\mathbf{a}$. A component can be negative: a vector that points to the left has $a_x < 0$. The text writes the unit vectors as $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ and $\hat{\mathbf{z}}$, and not as $\mathbf{i}$, $\mathbf{j}$ and $\mathbf{k}$, because @sec:vec-complex needs $i$ for the square root of $-1$.
 
 ::: figure fig:vec-components {fig=f3-01-components width=0.8}
 A vector $\mathbf{a}$ at the angle $\theta$ to the $x$ axis, and its components $a_x$ and $a_y$. The unit vectors $\hat{\mathbf{x}}$ and $\hat{\mathbf{y}}$ have the length 1. The vector, its components and the dashed lines make a right triangle.
@@ -36,9 +36,9 @@ A vector $\mathbf{a}$ at the angle $\theta$ to the $x$ axis, and its components 
 
 The vector and its two components make a right triangle, so Pythagoras' theorem gives the length, and the components give the angle:
 $$ a = \sqrt{a_x^2 + a_y^2} , \qquad \tan\theta = \frac{a_y}{a_x} . $$ {#eq:vec-length}
-Take care with the angle. The tangent has the same value for $\theta$ and for $\theta + 180^\circ$, so a calculator that gives $\arctan(a_y/a_x)$ can be wrong by $180^\circ$. Look at the signs of $a_x$ and $a_y$ to find the quarter of the plane, or use the function $\operatorname{atan2}(a_y, a_x)$ of a program, which does this for you.
+Take care with the angle. The tangent has the same value for $\theta$ and for $\theta + 180^\circ$, so a calculator that gives $\arctan(a_y/a_x)$ can be wrong by $180^\circ$. The signs of $a_x$ and $a_y$ tell you the quarter of the plane. In a program, the function $\operatorname{atan2}(a_y, a_x)$ looks at the signs for you.
 
-Components make addition a sum of numbers. Add the $x$ components, and add the $y$ components:
+With components, you add vectors by adding numbers. Add the $x$ components, and add the $y$ components:
 $$ \mathbf{a} + \mathbf{b} = (a_x + b_x)\,\hat{\mathbf{x}} + (a_y + b_y)\,\hat{\mathbf{y}} . $$ {#eq:vec-sum-components}
 This is the head-to-tail rule in numbers: the steps along $x$ add, and the steps along $y$ add. Write a vector in short as the list of its components, $\mathbf{a} = (a_x, a_y)$. The list has a meaning only together with the axes. Turn the axes, and the components change, but the arrow stays the same.
 
@@ -71,7 +71,7 @@ The sum is $\mathbf{F}_1 + \mathbf{F}_2 = (25.0,\ 25.98)\ \mathrm{N}$, and @eq:v
 $$ F_3 = \sqrt{25.0^2 + 25.98^2}\ \mathrm{N} = \qty{36.1}{N} . $$
 Both components are negative, so $\mathbf{F}_3$ is in the third quarter of the plane: $\arctan(25.98/25.0) = 46.1^\circ$, and the angle is $180^\circ + 46.1^\circ = 226.1^\circ$ from the $+x$ axis.
 
-*Check.* The size is less than \qty{50}{N}, as the estimate said. The law of cosines on the triangle of @fig:vec-opening b gives the same size: the angle of the triangle between the arrows of $\mathbf{F}_1$ and $\mathbf{F}_2$ is $180^\circ - 120^\circ = 60^\circ$, and $40^2 + 30^2 - 2(40)(30)\cos 60^\circ = 1300$, with $\sqrt{1300} = 36.1$. The units are newtons in each step.
+*Check.* The size is less than \qty{50}{N}, as the estimate said. The law of cosines on the triangle of @fig:vec-opening b gives the same size. The angle between its sides $\mathbf{F}_1$ and $\mathbf{F}_2$ is $180^\circ - 120^\circ = 60^\circ$, and $40^2 + 30^2 - 2(40)(30)\cos 60^\circ = 1300$, with $\sqrt{1300} = 36.1$. The units are newtons in each step.
 :::
 
 ::: figure fig:vec-ring-sum {fig=f3-01-ring-sum width=0.85}

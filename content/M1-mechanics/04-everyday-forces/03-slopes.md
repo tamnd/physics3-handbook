@@ -2,7 +2,7 @@
 title: Slopes
 ---
 
-A [slope]{.idx} is the first place where the forces of a body do not line up with one axis. The weight points straight down, the normal force points across the slope, and friction points along it. The method of Chapter 3 still works, but you choose the axes with care. This section solves the block on a slope with and without friction, finds the best angle to pull a [sledge]{.idx}, and asks what holds a car on a hill.
+Put a block on a level table, and each force on it points straight up or straight down. Now lift one end of the table. The weight still points straight down, but the normal force turns with the surface, and friction points along it. On a [slope]{.idx} the forces on a body no longer line up with one axis. The method of Chapter 3 still works, but you choose the axes with care. This section solves the block on a slope with and without friction, finds the best angle to pull a [sledge]{.idx}, and asks what holds a car on a hill.
 
 ## The block on a slope
 
@@ -22,7 +22,7 @@ A check: at $\theta = 0$ the slope is a floor, and the weight lies across it, wi
 The weight on a slope at the angle $\theta$, split into the part $F_g\sin\theta$ down the slope and the part $F_g\cos\theta$ into the slope. The angle between $\mathbf{F}_g$ and the line across the slope is $\theta$, because both lines are turned by $\theta$ from the vertical and from the floor.
 :::
 
-*Without friction.* On ice the only forces are the weight and the normal force. Newton's second law along $y$ gives $F_N - mg\cos\theta = 0$, and along $x$ it gives $mg\sin\theta = m a_x$. So
+*Without friction.* On smooth ice friction is so small that you can leave it out, and only the weight and the normal force are left. Newton's second law along $y$ gives $F_N - mg\cos\theta = 0$, and along $x$ it gives $mg\sin\theta = m a_x$. So
 $$ F_N = mg\cos\theta, \qquad a = g\sin\theta. $$ {#eq:slope-frictionless}
 The normal force is smaller than the weight, and it gets smaller as the slope gets steeper. The acceleration does not depend on the mass. [Galileo]{.idx} used this result: a ball that rolls on a gentle slope falls slowly enough to time it. (A rolling ball is a little slower than a sliding block, because a part of its motion is rotation; Chapter 8 gives the factor.)
 
@@ -73,7 +73,7 @@ With a level rope, $F_T = \mu_k mg = 0.10 \times \qty{30}{kg} \times \const{g} =
 $$ F_T = \frac{\qty{29.43}{N}}{\sqrt{1.01}} = \qty{29.28}{N}. $$
 At 30°, @eq:sledge-pull gives $F_T = \qty{29.43}{N} / (0.8660 + 0.0500) = \qty{32.13}{N}$.
 
-The best angle saves only 0.5 percent. A rope at 30°, which is how most people pull a sledge, costs 9 percent more than a level rope. On snow, where friction is small, a long and nearly level rope is best. @fig:sledge-angle compares this with a rough floor.
+The best angle saves only 0.5 percent. A rope at 30° costs 9 percent more than a level rope. On snow, where friction is small, a long and nearly level rope is best. @fig:sledge-angle compares this with a rough floor.
 :::
 
 ::: figure fig:sledge-angle {fig=m1-04-sledge-angle width=1.0}

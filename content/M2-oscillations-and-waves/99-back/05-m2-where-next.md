@@ -2,7 +2,7 @@
 title: Where to go next
 ---
 
-This book gave you one method: write the small motions of a system as a sum of normal modes, and let the number of oscillators grow to get waves. Five books of the series start from this method (@fig:m2-series-map). Each one takes an idea of this book further.
+One method handled the mass on a spring, the guitar string and the drum skin. It writes the small motions of a system as a sum of normal modes, and lets the number of oscillators grow to get waves. Five books of the series start from this method (@fig:m2-series-map). Each one takes an idea of this book further.
 
 - M3 Analytical Mechanics writes the equations of motion from one function, the Lagrangian. It finds the normal modes of any system near a minimum of its potential energy, as Chapters 4 and 5 did for springs and beads.
 - M5 Fluid Mechanics derives the dispersion relation of water waves (@eq:dsp-water) from the flow of the water under the surface. Chapter 10 used it without the proof.

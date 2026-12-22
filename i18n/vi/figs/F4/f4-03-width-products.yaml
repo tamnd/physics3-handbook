@@ -1,0 +1,8 @@
+# The labels of figs/F4/f4-03-width-products.py in Vietnamese.
+'(a)~the pulses': '(a)~các xung'
+'(b)~the energy spectra': '(b)~các phổ năng lượng'
+'Gaussian': 'Gauss'
+'triangle': 'tam giác'
+'exponential': 'hàm mũ'
+'(c)~the products $\Delta t\,\Delta\omega$': '(c)~các tích $\Delta t\,\Delta\omega$'
+'(a) Four pulses of height 1 centred at 0: a dark bell, a coloured smooth hump, a dashed triangle and a dotted curve with a sharp peak and long tails. (b) Their energy spectra against the frequency from minus 3 to 3, each of height 1 at 0; the dotted one has the sharpest peak and the longest tails. (c) Four horizontal bars, one for each shape, of the lengths 0.500, 0.513, 0.548 and 0.707, with a dashed vertical line at one half.': '(a) Bốn xung cao 1 có tâm tại 0: một chuông sẫm, một bướu trơn có màu, một tam giác nét đứt và một đường chấm chấm có đỉnh nhọn và đuôi dài. (b) Các phổ năng lượng theo tần số từ âm 3 tới 3, mỗi phổ cao 1 tại 0; đường chấm chấm có đỉnh nhọn nhất và đuôi dài nhất. (c) Bốn thanh ngang, mỗi thanh cho một dạng, có độ dài 0,500, 0,513, 0,548 và 0,707, với một đường đứng nét đứt tại một nửa.'

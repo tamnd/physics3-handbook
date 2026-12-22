@@ -1,0 +1,79 @@
+# F2, chapter 6, fig:prp-pendulum-g. The contributions of the length and the period to u_c(g) for the pendulum of
+# ex:prp-pendulum, g = 4 pi^2 L / T^2 with L = 0.800 m and T = 1.794 s, computed from a formula, not simulated:
+# c_L = 4 pi^2 / T^2, c_T = -8 pi^2 L / T^3, u_c(g)^2 = (c_L u(L))^2 + (c_T u(T))^2 (eq:prp-law). The start,
+# u(L) = 2 mm and u(T) = 2 ms, is the still picture figs/F2/f2-06-pendulum-g.py: 0.0245, 0.0219 and 0.0329 m/s^2, with
+# the shares 55.7 and 44.3 percent of the variance.
+inputs:
+  - key: uL
+    label:
+      en: "Uncertainty of the length, <var>u</var>(<var>L</var>) in mm"
+      vi: "Độ bất định của chiều dài, <var>u</var>(<var>L</var>) theo mm"
+    min: 0
+    max: 5
+    step: 0.1
+    start: 2
+  - key: uT
+    label:
+      en: "Uncertainty of the period, <var>u</var>(<var>T</var>) in ms"
+      vi: "Độ bất định của chu kỳ, <var>u</var>(<var>T</var>) theo ms"
+    min: 0
+    max: 5
+    step: 0.1
+    start: 2
+readout:
+  - key: uLg
+    label: "|<var>c</var><sub>L</sub>| <var>u</var>(<var>L</var>)"
+    unit: "m/s²"
+    digits: 4
+  - key: uTg
+    label: "|<var>c</var><sub>T</sub>| <var>u</var>(<var>T</var>)"
+    unit: "m/s²"
+    digits: 4
+  - key: uc
+    label: "<var>u</var><sub>c</sub>(<var>g</var>)"
+    unit: "m/s²"
+    digits: 4
+  - key: shareL
+    label:
+      en: "share of <var>L</var>"
+      vi: "phần của <var>L</var>"
+    unit: "%"
+    digits: 1
+  - key: shareT
+    label:
+      en: "share of <var>T</var>"
+      vi: "phần của <var>T</var>"
+    unit: "%"
+    digits: 1
+say:
+  length:
+    en: "Computed from a formula. The squares of the two contributions add to the square of u_c(g) = {uc} m/s². The length gives the larger part, {shareL} percent of the variance."
+    vi: "Tính từ công thức. Bình phương của hai thành phần cộng lại thành bình phương của u_c(g) = {uc} m/s². Chiều dài đóng góp phần lớn hơn, {shareL} phần trăm của phương sai."
+  period:
+    en: "Computed from a formula. The squares of the two contributions add to the square of u_c(g) = {uc} m/s². The period gives the larger part, {shareT} percent of the variance."
+    vi: "Tính từ công thức. Bình phương của hai thành phần cộng lại thành bình phương của u_c(g) = {uc} m/s². Chu kỳ đóng góp phần lớn hơn, {shareT} phần trăm của phương sai."
+  even:
+    en: "Computed from a formula. The two contributions are within one percent of each other, so each holds about half the variance, and u_c(g) = {uc} m/s² is about √2 times either one."
+    vi: "Tính từ công thức. Hai thành phần chênh nhau chưa đến một phần trăm, nên mỗi thành phần giữ khoảng một nửa phương sai, và u_c(g) = {uc} m/s² bằng khoảng √2 lần mỗi thành phần."
+  zero:
+    en: "Both uncertainties are zero, so u_c(g) is zero."
+    vi: "Cả hai độ bất định bằng không, nên u_c(g) bằng không."
+checks:
+  # the start, ex:prp-pendulum: u(L) = 2 mm, u(T) = 2 ms
+  - in: {}
+    out: {uLg: 0.024532672145326135, uTg: 0.021879752192041146, uc: 0.032872109128791696, shareL: 55.69735478596629, shareT: 44.30264521403369, say: length}
+  # half the uncertainty of the length: the period now rules
+  - in: {uL: 1}
+    out: {uLg: 0.012266336072663067, uTg: 0.021879752192041146, uc: 0.025083591382269097, shareL: 23.91389311506924, shareT: 76.08610688493076, say: period}
+  # the period exact: u_c(g) is the contribution of the length
+  - in: {uT: 0}
+    out: {uLg: 0.024532672145326135, uTg: 0, uc: 0.024532672145326135, shareL: 100, shareT: 0, say: length}
+  # a poor tape and a good timer
+  - in: {uL: 4, uT: 1}
+    out: {uLg: 0.04906534429065227, uTg: 0.010939876096020573, uc: 0.05027015913398848, shareL: 95.26408077583827, shareT: 4.735919224161712, say: length}
+  # the two contributions nearly equal: u(L) = 4.4 mm against u(T) = 4.9 ms
+  - in: {uL: 4.4, uT: 4.9}
+    out: {uLg: 0.0539718787197175, uTg: 0.053605392870500805, uc: 0.0760690596585539, shareL: 50.34066823828492, shareT: 49.65933176171511, say: even}
+  # both zero
+  - in: {uL: 0, uT: 0}
+    out: {uLg: 0, uTg: 0, uc: 0, shareL: 0, shareT: 0, say: zero}

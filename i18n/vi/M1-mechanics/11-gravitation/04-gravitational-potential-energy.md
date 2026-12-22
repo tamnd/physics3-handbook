@@ -1,12 +1,12 @@
 ---
 title: Thế năng hấp dẫn
 source: content/M1-mechanics/11-gravitation/04-gravitational-potential-energy.md
-source_hash: "6e6de4ec"
+source_hash: "350aa628"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Chương 6 đã cho thế năng $mgy$ của một vật ở gần mặt đất, nơi trường là đều. Ở xa mặt đất, trường giảm theo $1/r^2$, và $mgy$ không còn đúng nữa. Mục này tìm thế năng ứng với định luật hấp dẫn đầy đủ, từ công của lực. Sau đó nó định nghĩa thế, tức là năng lượng trên một đơn vị khối lượng. Cuối cùng nó tìm tốc độ nhỏ nhất mà một vật cần có để rời khỏi một hành tinh vĩnh viễn.
+Ném một hòn đá thẳng lên cao, nó sẽ rơi trở lại. Ném nhanh hơn, nó lên cao hơn rồi cũng rơi trở lại. Theo thế năng $mgy$ của Chương 6 thì mãi mãi như vậy: ném với tốc độ nào, hòn đá cũng quay về. Nhưng $mgy$ chỉ đúng ở gần mặt đất, nơi trường là đều. Ở xa, trường giảm theo $1/r^2$, và mỗi mét lên thêm lại tốn ít năng lượng hơn mét trước đó. Vậy có thể có một tốc độ mà với nó hòn đá không bao giờ trở lại. Để tìm tốc độ ấy, ta cần thế năng ứng với định luật hấp dẫn đầy đủ, và ta tìm nó từ công của lực.
 
 ## Công của lực hấp dẫn
 
@@ -16,7 +16,7 @@ Vật đi từ một điểm A cách tâm $r_A$ đến một điểm B cách tâ
 $$ \mathbf{F}\cdot\mathrm{d}\mathbf{r} = -\frac{GMm}{r^2}\,\mathrm{d}r . $$
 Một bước đi ngang qua bán kính, trên một mặt cầu quanh tâm, không sinh công. @fig:work-integral-steps vẽ một đường đi được chia thành những bước như vậy. Công từ A đến B là
 $$ W_{A\to B} = -\int_{r_A}^{r_B} \frac{GMm}{r^2}\,\mathrm{d}r = GMm\left(\frac{1}{r_B} - \frac{1}{r_A}\right) . $$ {#eq:work-gravitation}
-Công chỉ phụ thuộc vào khoảng cách của hai điểm đầu và cuối, không phụ thuộc vào đường đi. Vậy lực hấp dẫn là một [[conservative-force|lực thế]], và nó có thế năng.
+Trong kết quả này không còn dấu vết nào của đường đi, chỉ còn khoảng cách của hai điểm đầu và cuối. Vậy lực hấp dẫn là một [[conservative-force|lực thế]], và nó có thế năng.
 
 ::: figure fig:work-integral-steps {fig=m1-11-work-integral-steps width=0.6}
 Một đường đi từ A đến B ở gần một khối lượng $M$, được thay bằng các bước nhỏ dọc theo bán kính và ngang qua bán kính. Trên một bước ngang qua bán kính, lực vuông góc với bước và không sinh công. Các bước dọc theo bán kính cộng lại thành độ biến thiên của $r$ từ $r_A$ đến $r_B$, dù đường đi thế nào.
@@ -36,7 +36,7 @@ Lean kiểm tra @der:gravitational-potential-energy với mọi $G$, $M$ và $m$
 
 Đây là **thế năng hấp dẫn** của cặp vật. Nó thuộc về cả hai vật, không riêng của vật nhỏ. Nó âm ở mọi khoảng cách hữu hạn, vì gốc thế năng ở vô cùng và lực hướng vào trong: một vật ở rất xa mất thế năng khi nó rơi vào. Cuốn sách này đặt gốc của $U$ ở vô cùng khi dùng định luật hấp dẫn, và ở một độ cao được nêu rõ khi dùng $mgy$ gần mặt đất.
 
-@fig:u-of-r vẽ $U(r)$. Đường cong đi lên về phía không, dốc ở gần hành tinh và thoai thoải ở xa. Hệ số góc của nó tại mỗi $r$ bằng độ lớn của lực, $GMm/r^2$.
+Trên @fig:u-of-r, đường cong $U(r)$ đi lên về phía không, dốc ở gần hành tinh và thoai thoải ở xa. Hệ số góc của nó tại mỗi $r$ bằng độ lớn của lực, $GMm/r^2$.
 
 ::: figure fig:u-of-r {fig=m1-11-u-of-r width=0.85}
 Thế năng $U = -GMm/r$ của một vật khối lượng $m$ và Trái Đất, theo khoảng cách $r$ đến tâm, với $r \ge R_\oplus$. Đường thẳng là tiếp tuyến tại bề mặt. Hệ số góc của nó là $mg_\text{s}$, nên dọc theo nó $U$ tăng như $mg_\text{s}h$ theo độ cao $h$. Gần mặt đất, đường thẳng và đường cong trùng nhau; tại $h = R_\oplus$, đường thẳng cho độ biến thiên gấp đôi giá trị thật.
@@ -48,7 +48,7 @@ Nâng vật từ bề mặt, $r = R$, lên độ cao $h$, tức là $r = R + h$.
 $$ \Delta U = \frac{GMm}{R} - \frac{GMm}{R + h} = \frac{GMm}{R^2}\,\frac{h}{1 + h/R} . $$
 Trường tại bề mặt là $g_\text{s} = GM/R^2$. Với $h \ll R$, khai triển $1/(1 + h/R)$ thành chuỗi cấp số nhân:
 $$ \Delta U = m g_\text{s} h \left(1 - \frac{h}{R} + \frac{h^2}{R^2} - \cdots\right) . $$ {#eq:mgh-series}
-Số hạng đầu là $mg_\text{s}h$, thế năng của Chương 6. Số hạng tiếp theo cho biết công thức đó tốt đến mức nào: sai số tỉ đối của $mgh$ vào khoảng $h/R$. Với một ngọn đồi cao \qty{1}{km}, sai số này là 0,016 phần trăm. Ở độ cao của Trạm Vũ trụ Quốc tế, nó lên đến vài phần trăm.
+Bạn đã biết số hạng đầu: $mg_\text{s}h$ là thế năng của Chương 6. Số hạng tiếp theo cho biết công thức đó đúng đến mức nào: sai số tỉ đối của $mgh$ vào khoảng $h/R$. Với một ngọn đồi cao \qty{1}{km}, sai số này là 0,016 phần trăm. Ở độ cao của Trạm Vũ trụ Quốc tế, nó lên đến vài phần trăm.
 
 ::: example ex:lift-to-iss (Năng lượng để nâng một vật lên ISS)
 Tìm độ biến thiên của thế năng khi một vật $m = \qty{1.00}{kg}$ đi từ mặt đất lên độ cao $h = \qty{4.20e5}{m}$ của Trạm Vũ trụ Quốc tế (ISS). Dùng $M = \qty{5.972e24}{kg}$ và $R = \const{R_E_mean}$, rồi so sánh với $mg_\text{s}h$.
@@ -62,7 +62,7 @@ Trường tại bề mặt là $g_\text{s} = GM/R^2 = \qty{9.82}{m/s^2}$, và c�
 
 ## Thế hấp dẫn
 
-Thế năng của @eq:gravitational-potential-energy tỉ lệ với khối lượng $m$ của vật nhỏ, giống như lực. Chia cho $m$, phần còn lại chỉ phụ thuộc vào vị trí.
+Giống như lực, thế năng của @eq:gravitational-potential-energy tỉ lệ với khối lượng $m$ của vật nhỏ. Chia cho $m$, phần còn lại chỉ phụ thuộc vào vị trí.
 
 ::: definition def:gravitational-potential (Thế hấp dẫn)
 **Thế hấp dẫn** tại một điểm là thế năng của một vật thử nhỏ đặt tại điểm đó, chia cho khối lượng của vật thử:
@@ -74,7 +74,7 @@ Với một chất điểm hoặc một vật hình cầu khối lượng $M$, �
 $$ \Phi(r) = -\frac{GM}{r} . $$ {#eq:potential-point-mass}
 Tại bề mặt Trái Đất, $\Phi = -GM_\oplus/R_\oplus = \qty{-6.26e7}{J/kg}$. Thế của nhiều khối lượng bằng tổng các thế của chúng. Tổng này dễ tính hơn tổng các trường của @eq:gravitation-sum, vì các thế là những con số, không phải vectơ.
 
-Trường suy ra được từ thế. Dọc theo một đường thẳng, trường bằng số đối của hệ số góc của $\Phi$: với @eq:potential-point-mass, $g_r = -\mathrm{d}\Phi/\mathrm{d}r = -GM/r^2$. Trong không gian ba chiều, trường bằng số đối của gradient,
+Biết thế thì cũng biết trường. Dọc theo một đường thẳng, trường bằng số đối của hệ số góc của $\Phi$: với @eq:potential-point-mass, $g_r = -\mathrm{d}\Phi/\mathrm{d}r = -GM/r^2$. Trong không gian ba chiều, trường bằng số đối của gradient,
 $$ \mathbf{g} = -\nabla\Phi = -\left(\frac{\partial\Phi}{\partial x}, \frac{\partial\Phi}{\partial y}, \frac{\partial\Phi}{\partial z}\right) . $$ {#eq:field-from-potential}
 Đây là quy tắc của một trường thế trong math3:N2, Chương 12. Các mặt có $\Phi$ không đổi là các mặt đẳng thế. Trường vuông góc với chúng và hướng về phía $\Phi$ thấp hơn. Với một quả cầu, chúng là các mặt cầu đồng tâm với quả cầu. Mặt biển lặng là một mặt đẳng thế của lực hấp dẫn và chuyển động quay của Trái Đất gộp lại, như @sec:g-on-the-earth giải thích.
 
@@ -84,7 +84,7 @@ Tại tâm, $\Phi = -\tfrac32\,GM/R$. Một quả bóng thả vào đường h�
 
 ## Tốc độ vũ trụ cấp II
 
-Một vật chuyển động gần một hành tinh khối lượng $M$, mà ta coi là đứng yên, và không chịu lực nào ngoài lực hút của hành tinh. Cơ năng của nó không đổi:
+Bây giờ ta trở lại với hòn đá được ném lên. Nó chuyển động gần một hành tinh khối lượng $M$, mà ta coi là đứng yên, và không chịu lực nào ngoài lực hút của hành tinh. Cơ năng của nó không đổi:
 $$ E = \tfrac12 m v^2 - \frac{GMm}{r} . $$ {#eq:energy-gravity}
 @fig:potential-well-earth vẽ thế năng dưới dạng một giếng thế, với ba giá trị của $E$. Động năng không bao giờ âm, nên vật chỉ có thể ở những chỗ có $U(r) \le E$. Nếu $E < 0$, đường $E$ cắt đường cong $U$ tại $r = GMm/(-E)$, và vật không bao giờ đi xa hơn khoảng cách này. Nó liên kết với hành tinh. Nếu $E \ge 0$, đường $E$ nằm trên đường cong ở mọi $r$, và không gì ngăn vật đi ra xa mãi mãi.
 
@@ -94,12 +94,12 @@ Giếng thế của Trái Đất: $U(r) = -GMm/r$ ở bên ngoài bề mặt. M�
 
 ::: derivation der:escape-speed (Tốc độ vũ trụ cấp II)
 Một vật ở cách tâm một khoảng $r$ có tốc độ $v$. Năng lượng @eq:energy-gravity của nó không âm khi và chỉ khi
-$$ \tfrac12 m v^2 \ge \frac{GMm}{r}, \qquad \text{that is} \qquad v^2 \ge \frac{2GM}{r} . $$
+$$ \tfrac12 m v^2 \ge \frac{GMm}{r}, \qquad \text{tức là} \qquad v^2 \ge \frac{2GM}{r} . $$
 Vậy vật thoát ra được khi tốc độ của nó ít nhất bằng
 $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 :::
 
-Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì năng lượng không phụ thuộc vào cả hai. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau. @fig:escape-directions vẽ ba đường đi như vậy. Vật ném thẳng lên đi ra xa trên một đường thẳng. Chương 12 chứng tỏ rằng vật ném ngang chuyển động trên một parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
+Tốc độ nhỏ nhất này là **tốc độ vũ trụ cấp II** ứng với khoảng cách $r$, còn gọi là tốc độ thoát. Nó không phụ thuộc vào khối lượng của vật, cũng không phụ thuộc vào hướng của vận tốc, vì điều kiện về năng lượng không chứa hai yếu tố đó. Một vật ném thẳng lên với tốc độ $v_\text{esc}$ và một vật ném ngang với tốc độ $v_\text{esc}$ đều thoát ra, nếu đường đi theo phương ngang không chạm mặt đất. Đường đi của chúng khác nhau, như @fig:escape-directions cho thấy với ba hướng. Vật ném thẳng lên đi ra xa trên một đường thẳng. Chương 12 chứng tỏ rằng vật ném ngang chuyển động trên một parabol, và một vật có năng lượng nhỏ hơn thì chuyển động trên một đường elip. Tốc độ thoát bằng $\sqrt2$ lần tốc độ của quỹ đạo tròn ở cùng $r$. Ở sát mặt đất, tốc độ quỹ đạo tròn đó là $\sqrt{g_\text{s}R_\oplus}$, như ở @sec:law-of-gravitation.
 
 ::: figure fig:escape-directions {fig=m1-11-escape-directions width=1.0 alt="(a) Một hành tinh vẽ như một đĩa bán kính R, và ba đường đi bắt đầu từ đỉnh của nó với tốc độ vũ trụ cấp II: một đường thẳng lên, một đường nghiêng 45 độ so với phương thẳng đứng và một đường sang ngang. Đường thẳng lên là một đường thẳng; hai đường kia cong sang phải và ra xa hành tinh. Không vật nào quay lại. (b) Đồ thị tốc độ, theo đơn vị tốc độ vũ trụ cấp II ở mặt đất, theo khoảng cách đến tâm, từ R đến 3 R. Tốc độ trên ba đường đi nằm trên một đường cong, căn bậc hai của R chia cho r, giảm xuống 0,577 tại 3 R."}
 Ba vật rời đỉnh một hành tinh với tốc độ vũ trụ cấp II: thẳng lên, nghiêng $45^\circ$ so với phương thẳng đứng, và sang ngang. (a) Đường đi của chúng khác nhau, nhưng không vật nào quay lại. (b) Năng lượng không phụ thuộc vào hướng, nên ở mỗi khoảng cách $r$ ba vật có cùng tốc độ, $v_\text{esc}\sqrt{R/r}$. Ở mỗi khoảng cách, ba kí hiệu nằm chồng lên nhau.

@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-04-photon-counts.py in Vietnamese.
+'sunlight on 1 cm$^2$': 'ánh sáng Mặt Trời trên 1 cm$^2$'
+'green laser, 1 mW': 'laser lục, 1 mW'
+'laser behind a filter of $10^{-6}$': 'laser sau kính lọc $10^{-6}$'
+'dimmest flash seen': 'chớp sáng mờ nhất thấy được'
+'photomultiplier in the dark': 'ống nhân quang điện trong bóng tối'
+'A horizontal bar chart of the number of photons each second on a logarithmic axis from 1 to 10 to the 18. Five bars from top to bottom: sunlight above the air on 1 square centimetre, 6.5 times 10 to the 17; a green laser of 1 milliwatt, 2.7 times 10 to the 15; the same laser behind a filter of 10 to the minus 6, 2.7 times 10 to the 9; the dimmest flash that the eye sees, at the rate during its 1 millisecond, about 10 to the 5; a photomultiplier in the dark, about 100.': 'Một biểu đồ thanh nằm ngang của số photon mỗi giây trên một trục lôgarit từ 1 đến 10 mũ 18. Năm thanh từ trên xuống dưới: ánh sáng Mặt Trời phía trên khí quyển trên 1 xentimét vuông, 6,5 nhân 10 mũ 17; một laser lục 1 milioát, 2,7 nhân 10 mũ 15; cùng laser đó sau một kính lọc 10 mũ âm 6, 2,7 nhân 10 mũ 9; chớp sáng mờ nhất mà mắt thấy, tính theo tốc độ trong 1 mili giây của nó, khoảng 10 mũ 5; một ống nhân quang điện trong bóng tối, khoảng 100.'
