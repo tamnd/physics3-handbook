@@ -77,10 +77,10 @@ The file `EDITION` pins one release of physics3-agent, one commit of physics3-le
 
 ## Check and build
 
-The builder `phb` comes from tamnd/physics3-agent. Install the release that `EDITION` names, with Python 3.14 and `uv`:
+The builder `phb` comes from tamnd/physics3-agent. Run the release that `agent_version` of `EDITION` names, with Python 3.14 and `uv`. `uvx` keeps one environment for each release, so two checkouts with different pins on one computer do not change the phb of each other, as `uv tool install --force` does:
 
 ```sh
-uv tool install git+https://github.com/tamnd/physics3-agent@v0.0.1
+phb() { uvx -q --python 3.14 --from "git+https://github.com/tamnd/physics3-agent@$(sed -n 's/^agent_version: *\([^ #]*\).*/\1/p' "$(git rev-parse --show-toplevel)/EDITION")" phb "$@"; }
 ```
 
 Then, in the root of a checkout of this repository:

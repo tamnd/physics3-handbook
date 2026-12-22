@@ -4,19 +4,20 @@
 #
 # Usage: scripts/ci.sh [--build] [--no-install] [--no-phb] [--no-go]
 #   --build        also build a draft of every volume with `phb build --all --draft` (or PHB_BUILD=1)
-#   --no-install   use the `phb` on PATH as it is, and do not install the pinned release
+#   --no-install   use the `phb` on PATH as it is, and do not run the pinned release with uvx
 #   --no-phb       skip the phb steps: install, `phb check` and the build (or PHB_CHECK=0)
 #   --no-go        skip the Go steps of sims/ and examples/ (or SIMS_CHECK=0)
 #
 # Environment:
-#   PHB_SRC         a local checkout of physics3-agent; phb is installed from it in place of the tag in EDITION
+#   PHB_SRC         a local checkout of physics3-agent; phb runs from it (uv run --project) in place of the tag
 #   PHB_BUILD=1     the same as --build
 #   PHB_CHECK=0     the same as --no-phb; the switch in .github/workflows/ci.yml is "1"
 #   MATH3_ROADMAP   a local roadmap.yaml of math3-handbook; else the file is fetched at math3_commit of EDITION
 #   SIMS_CHECK=0    the same as --no-go
 #   GO              the go command (default: go on PATH)
 #
-# Steps: read the pins in EDITION, install phb at the pinned tag with uv, check the roadmap (roadmap.yaml is
+# Steps: read the pins in EDITION, run phb at the pinned tag with uvx (one environment for each release in the cache
+# of uv, so a run never changes the phb of another run on the same computer), check the roadmap (roadmap.yaml is
 # current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, run
 # gofmt, go vet and go test in sims/ and examples/, run `phb check`, and on request `phb build --all --draft`.
 set -euo pipefail
@@ -70,14 +71,14 @@ echo "math3-handbook ${math3_commit} from ${math3_repo}"
 command -v uv >/dev/null || { echo "ci: uv is not installed; see https://docs.astral.sh/uv/" >&2; exit 1; }
 
 if [ "$phb" = 1 ] && [ "$install" = 1 ]; then
-  step "install phb"
+  step "phb at the pin"
   if [ -n "${PHB_SRC:-}" ]; then
     if [ ! -f "${PHB_SRC}/pyproject.toml" ]; then
       echo "ci: PHB_SRC=${PHB_SRC} is not a checkout of physics3-agent (no pyproject.toml)" >&2
       exit 1
     fi
     echo "from the local checkout ${PHB_SRC}"
-    uv tool install --force --python "$python_version" "$PHB_SRC"
+    phb() { uv run --quiet --project "$PHB_SRC" --python "$python_version" phb "$@"; }
   else
     url="https://github.com/${agent_repo}"
     if ! git ls-remote --exit-code --tags "$url" "refs/tags/${agent_version}" >/dev/null 2>&1; then
@@ -86,10 +87,8 @@ if [ "$phb" = 1 ] && [ "$install" = 1 ]; then
       exit 1
     fi
     echo "from ${url} at ${agent_version}"
-    uv tool install --force --python "$python_version" "git+${url}@${agent_version}"
+    phb() { uvx --quiet --python "$python_version" --from "git+${url}@${agent_version}" phb "$@"; }
   fi
-  PATH="$(uv tool dir --bin):${PATH}"
-  export PATH
 fi
 
 if [ "$phb" = 1 ]; then
