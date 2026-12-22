@@ -3664,6 +3664,10 @@ symbols:
     macro: 'T_\mathrm{tp}'
     meaning: the temperature of the triple point of water
     volume: T1
+  - latex: 'k_\mathrm{B}'
+    macro: 'k_\mathrm{B}'
+    meaning: the Boltzmann constant
+    volume: T1
   # A1 chapter 6, section 06 (part D)
   - latex: '\Delta n'
     macro: '\Delta n'
