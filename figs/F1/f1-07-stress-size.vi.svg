@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.3pt" height="181.29pt" viewBox="0 0 325.3 181.29">
 <!-- figure f1-07-stress-size from figs/F1/f1-07-stress-size.py, function stress_size; fig:scl-stress-size -->
-<metadata id="m3-figure">{"name": "f1-07-stress-size", "source": "figs/F1/f1-07-stress-size.py", "function": "stress_size", "labels": ["fig:scl-stress-size"], "sha256": "6f49316ebc863207b738f38422d155f78905c473190ad3f3d2b25edd13a19b8c", "sidecar": "8e36f8d7be954839696dfd2c06e677066e9df0214f4c4a5be4da02619e6e7744", "alt": "A graph on log axes of the stress sigma in the thigh bone in megapascals, from 0.05 to 200 up, against the height H in metres, from 0.1 to 40 across. A straight line in the accent rises from the lower left to the upper right. A dot on it is marked person, and a dot further up is marked giant. A dashed grey horizontal line, marked the bone breaks, passes through the dot of the giant."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-stress-size", "source": "figs/F1/f1-07-stress-size.py", "function": "stress_size", "labels": ["fig:scl-stress-size"], "sha256": "6f49316ebc863207b738f38422d155f78905c473190ad3f3d2b25edd13a19b8c", "sidecar": "bd4accd37a15b2c8e90410ae1f868c095fc7416e11a678de82d45c6c614ec749", "alt": "A graph on log axes of the stress sigma in the thigh bone in megapascals, from 0.05 to 200 up, against the height H in metres, from 0.1 to 40 across. A straight line in the accent rises from the lower left to the upper right. A dot on it is marked person, and a dot further up is marked giant. A dashed grey horizontal line, marked the bone breaks, passes through the dot of the giant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

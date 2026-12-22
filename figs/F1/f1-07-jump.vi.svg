@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.73pt" height="166.46pt" viewBox="0 0 320.73 166.46">
 <!-- figure f1-07-jump from figs/F1/f1-07-jump.py, function jump; fig:scl-jump -->
-<metadata id="m3-figure">{"name": "f1-07-jump", "source": "figs/F1/f1-07-jump.py", "function": "jump", "labels": ["fig:scl-jump"], "sha256": "34a336b2eef7f0a76d93fa996009b524ab438f4d83bc670c2bc3aa009fe731a6", "sidecar": "890420c65fc1ebfd77045dbe7f005d41837c026f24bca7fdef12303bde32822b", "alt": "A bar chart of the height h of a jump in metres, from 0 to 0.6 up. Three bars stand side by side, marked flea, locust and person. The bar of the flea, in the accent, is low, at a few hundredths of a metre. The bars of the locust and the person are grey and reach about 0.5 m, the locust's a little higher."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-jump", "source": "figs/F1/f1-07-jump.py", "function": "jump", "labels": ["fig:scl-jump"], "sha256": "34a336b2eef7f0a76d93fa996009b524ab438f4d83bc670c2bc3aa009fe731a6", "sidecar": "a409ebe21fe252e3d22b7cd15d7cb852a9bce8543717fa3ad02993e7a4989abd", "alt": "A bar chart of the height h of a jump in metres, from 0 to 0.6 up. Three bars stand side by side, marked flea, locust and person. The bar of the flea, in the accent, is low, at a few hundredths of a metre. The bars of the locust and the person are grey and reach about 0.5 m, the locust's a little higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

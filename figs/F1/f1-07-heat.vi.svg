@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.6pt" height="178.96pt" viewBox="0 0 314.6 178.96">
 <!-- figure f1-07-heat from figs/F1/f1-07-heat.py, function heat; fig:scl-heat -->
-<metadata id="m3-figure">{"name": "f1-07-heat", "source": "figs/F1/f1-07-heat.py", "function": "heat", "labels": ["fig:scl-heat"], "sha256": "1969ebc127cc9ed178b8aeb3e83dda01380cc104aede4157cb6f788b912a79b8", "sidecar": "1d2290604d739b583c8d5ddbc8e8094ec2463f21885d35e80f7f6d03ee78e5a6", "alt": "A graph on log axes of a power P, from 10 to the minus 3 up to 1000, against the size L, from 0.1 to 10 across, both in relative units. A steep straight line in the accent, marked made in the volume, and a less steep black line, marked lost through the surface, cross at a dot at L = 1. To the left of the crossing the black line is higher; to the right the accent line is higher."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-heat", "source": "figs/F1/f1-07-heat.py", "function": "heat", "labels": ["fig:scl-heat"], "sha256": "1969ebc127cc9ed178b8aeb3e83dda01380cc104aede4157cb6f788b912a79b8", "sidecar": "25bfe614bf272fd2c2e26840f4732ecff5de470d30477994aaaa977eb8ca3ab0", "alt": "A graph on log axes of a power P, from 10 to the minus 3 up to 1000, against the size L, from 0.1 to 10 across, both in relative units. A steep straight line in the accent, marked made in the volume, and a less steep black line, marked lost through the surface, cross at a dot at L = 1. To the left of the crossing the black line is higher; to the right the accent line is higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

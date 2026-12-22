@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.45pt" height="181.77pt" viewBox="0 0 309.45 181.77">
 <!-- figure f1-07-cooling from figs/F1/f1-07-cooling.py, function cooling; fig:scl-cooling -->
-<metadata id="m3-figure">{"name": "f1-07-cooling", "source": "figs/F1/f1-07-cooling.py", "function": "cooling", "labels": ["fig:scl-cooling"], "sha256": "77e856c012e1a08594f77e498da6c5475b7630124ae12c2b3b567bd27b180903", "sidecar": "c9f682a93e207f84d737e46353834cd5529191d40d36163f2d85239ea8597e94", "alt": "A graph of the part of the change at the centre, from 0 to 1 up, against the time t in minutes, from 0 to 120 across. Two curves start at 0, stay flat for a short time and then rise towards 1. The curve in the accent, marked R, rises fast and has a dot at 0.9 near 23 minutes. The black curve, marked 2R, rises more slowly and has a dot at 0.9 near 90 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-cooling", "source": "figs/F1/f1-07-cooling.py", "function": "cooling", "labels": ["fig:scl-cooling"], "sha256": "77e856c012e1a08594f77e498da6c5475b7630124ae12c2b3b567bd27b180903", "sidecar": "0d308d6ae745e2384c658810f49d07e3c6cf2fc693b73a04d297c2f9bbcdde9b", "alt": "A graph of the part of the change at the centre, from 0 to 1 up, against the time t in minutes, from 0 to 120 across. Two curves start at 0, stay flat for a short time and then rise towards 1. The curve in the accent, marked R, rises fast and has a dot at 0.9 near 23 minutes. The black curve, marked 2R, rises more slowly and has a dot at 0.9 near 90 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
