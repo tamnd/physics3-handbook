@@ -1,7 +1,7 @@
 ---
 title: Các ngôi sao chuyển động
 source: content/A1-astronomy/06-distances-to-the-stars/04-dst-motions.md
-source_hash: "be095109"
+source_hash: "879bc24c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Hai thành phần vuông góc với nhau, @fig:dst-velocity-triangle. Vận tố
 $$ v = \sqrt{v_\mathrm{r}^2 + v_\mathrm{t}^2} , $$ {#eq:dst-space-velocity}
 và nó hợp với đường ngắm góc $\theta$, với $\tan\theta = v_\mathrm{t}/\lvert v_\mathrm{r}\rvert$. Ở đây $\theta$ được đo từ đường ngắm theo hướng ra xa Mặt Trời với một ngôi sao đi ra xa, và theo hướng về phía Mặt Trời với một ngôi sao đi lại gần.
 
-::: figure fig:dst-velocity-triangle {fig=a1-06-velocity-triangle width=0.8}
+::: figure fig:dst-velocity-triangle {fig=a1-06-velocity-triangle width=0.8 interactive=dst-space-velocity}
 Vận tốc của một ngôi sao ở khoảng cách $d$, hình phác không theo tỉ lệ. Vận tốc không gian $v$ (màu nhấn) tách thành vận tốc xuyên tâm $v_\mathrm{r}$ dọc theo đường ngắm và vận tốc tiếp tuyến $v_\mathrm{t}$ vuông góc với nó. Góc $\theta$ nằm giữa $v$ và đường ngắm. Trong một năm, nhìn từ Mặt Trời, ngôi sao dịch trên bầu trời một góc $\mu$.
 :::
 

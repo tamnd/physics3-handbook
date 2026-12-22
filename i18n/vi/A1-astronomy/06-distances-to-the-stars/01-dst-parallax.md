@@ -1,7 +1,7 @@
 ---
 title: Thị sai
 source: content/A1-astronomy/06-distances-to-the-stars/01-dst-parallax.md
-source_hash: "7088ff8e"
+source_hash: "8dabca0f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Giữa hai tấm ảnh cách nhau sáu tháng, sao dịch đi $2\varpi$. Trong c
 
 Hình dạng của đường đi tùy vào vị trí của sao. Hãy cho vị trí của một sao bằng hoàng kinh, đo dọc theo hoàng đạo như với Mặt Trời ở Chương 1 (@sec:sky-sun-year), và hoàng vĩ $\beta$, góc của nó tính từ hoàng đạo. Một sao ở cực hoàng đạo, $\beta = \qty{90}{°}$, nhìn quỹ đạo từ trên xuống. Nó thấy quỹ đạo là một đường tròn, và nó vạch một đường tròn bán kính $\varpi$. Một sao trên hoàng đạo thấy quỹ đạo từ cạnh bên, và nó đi tới đi lui trên một đoạn thẳng có nửa độ dài $\varpi$. Ở giữa hai trường hợp, đường đi là một elip, @fig:dst-parallax-ellipse. Bán trục của nó dọc theo hoàng đạo là $\varpi$, và bán trục vuông góc với hoàng đạo là $\varpi \sin\beta$.
 
-::: figure fig:dst-parallax-ellipse {fig=a1-06-parallax-ellipse width=1}
+::: figure fig:dst-parallax-ellipse {fig=a1-06-parallax-ellipse width=1 interactive=dst-parallax}
 Đường đi của một sao gần so với các sao xa trong một năm, theo đơn vị thị sai $\varpi$ của nó, với ba giá trị hoàng vĩ $\beta$. Hướng đông ở bên trái và cực bắc hoàng đạo ở trên. Sao nằm ở hoàng kinh mà Mặt Trời đi qua vào khoảng 21 tháng 12, và các chấm là vị trí của nó vào ngày 21 mỗi tháng. Ở cực hoàng đạo, đường đi là đường tròn bán kính $\varpi$. Ở $\beta = \qty{30}{°}$, nó là một elip có chiều cao bằng nửa chiều rộng, và trên hoàng đạo nó là một đoạn thẳng.
 :::
 
