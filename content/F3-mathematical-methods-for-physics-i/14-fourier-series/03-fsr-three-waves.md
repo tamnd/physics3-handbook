@@ -2,13 +2,13 @@
 title: Three waves
 ---
 
-Three periodic waves come up again and again in the lab. They are the square wave of a switch, the triangle wave of a steady charge and discharge, and the sawtooth of a slow ramp with a quick return. In this section we find their series, and we compare how fast the three series approach their waves. The answer depends on the corners and the jumps of the wave.
+Flip a switch on and off in a steady rhythm, and the voltage behind it is a square wave. Charge and discharge a capacitor with a steady current, and its voltage is a triangle wave. In a bamboo garden fountain the pipe fills slowly and then tips out its water in a moment. Its level is close to a sawtooth. Signal generators offer the same three waves. We find their series in this section and ask how many terms each one needs for a good copy. The answer depends on the corners and the jumps of the wave.
 
 ## The square wave
 
 The series of the square wave is @eq:fsr-square-series. Its partial sums in @fig:fsr-opening a get closer to the wave as you add terms, but slowly, because the coefficients fall only as $1/n$. Put $t = T/4$, where the wave is $A$ and $\sin n\omega t$ is $1, -1, 1, \dots$ for $n = 1, 3, 5, \dots$. The series gives
 $$ A = \frac{4A}{\pi}\left(1 - \frac{1}{3} + \frac{1}{5} - \frac{1}{7} + \dots\right) , \qquad \text{so} \qquad 1 - \frac{1}{3} + \frac{1}{5} - \dots = \frac{\pi}{4} . $$
-This sum converges, but slowly: the first 100 terms give $\pi/4$ to only 0.3 percent. At the jump itself, at $t = 0$, each sine is zero, so the series gives 0. This is the middle of the jump, between $-A$ and $A$. At a jump a Fourier series converges to the mean of the values on the two sides.
+This sum converges, but slowly: the first 100 terms give $\pi/4$ to only 0.3 percent. At the jump itself, at $t = 0$, each sine is zero, so the series gives 0, halfway between $-A$ and $A$. At a jump a Fourier series converges to the mean of the values on the two sides.
 
 ## The triangle and the sawtooth
 
@@ -33,19 +33,19 @@ The three waves (grey) with only the first harmonic (dashed) and the partial sum
 
 ## Corners, jumps and the rate of convergence
 
-The three series fall at different rates. The square wave and the sawtooth have coefficients of the size $1/n$, the triangle $1/n^2$. On a log-log plot a power of $n$ is a straight line, and its slope is the power. @fig:fsr-decay a shows the slopes $-1$ and $-2$. The rate comes from the shape:
+The three series fall at different rates. The square wave and the sawtooth have coefficients of the size $1/n$, the triangle $1/n^2$. On a log-log plot a power of $n$ is a straight line, and its slope is the power. @fig:fsr-decay a shows the slopes $-1$ and $-2$. You can read the rate from the shape:
 
 - a signal with a jump has coefficients that fall as $1/n$;
 - a signal with no jump but with a corner, a jump in its slope, has coefficients that fall as $1/n^2$;
 - each further step of smoothness gives one more power of $1/n$. A signal with no corner in any derivative, such as a sum of a few sines, has coefficients that fall faster than any power.
 
-The reason is the one of @ex:fsr-triangle. The derivative of a signal has the coefficients $n\omega$ times larger. The slope of the triangle is a square wave, with its $1/n$, so the triangle has $1/n^2$.
+You met the reason in @ex:fsr-triangle. When you differentiate a signal, the harmonic $n$ grows by the factor $n\omega$. The slope of the triangle is a square wave, with sizes that fall as $1/n$, so the triangle itself has $1/n^2$.
 
 ::: figure fig:fsr-decay {fig=f3-14-decay width=1}
 How fast the series converge, on log-log axes. (a) The size $\sqrt{a_n^2 + b_n^2}$ of the coefficients against $n$: the square wave (blue) and the sawtooth (green) fall as $1/n$, the triangle (orange) as $1/n^2$. (b) The rms error of $S_N$, as a fraction of the rms value of the wave, from @eq:fsr-parseval: it falls as $N^{-1/2}$ for the two waves with jumps, and as $N^{-3/2}$ for the triangle.
 :::
 
-The error of a partial sum falls at the same kind of rate. Take the rms error, the square root of the mean of $(s - S_N)^2$ over a period. @sec:fsr-power finds it from the coefficients that the sum leaves out. For the square wave it is 20 percent of the rms value of the wave at $N = 9$ and 6.4 percent at $N = 99$: a hundred terms give poor accuracy. For the triangle it is 1.3 percent at $N = 9$ and 0.041 percent at $N = 99$. A signal from a real circuit has no true jump, but a fast step needs many harmonics. The harmonics above the bandwidth of an amplifier are lost, and the step comes out rounded, with ripples, as in @sec:fsr-gibbs.
+The shape also sets how fast the error of a partial sum falls. Take the rms error, the square root of the mean of $(s - S_N)^2$ over a period. @sec:fsr-power finds it from the coefficients that the sum leaves out. For the square wave it is 20 percent of the rms value of the wave at $N = 9$ and 6.4 percent at $N = 99$: a hundred terms give poor accuracy. For the triangle it is 1.3 percent at $N = 9$ and 0.041 percent at $N = 99$. A real circuit makes no true jump, but a fast step still needs many harmonics. An amplifier loses those above its bandwidth, and the step comes out less steep, often with ripples, as in @sec:fsr-gibbs.
 
 ::: check chk:fsr-three-waves
 1. Use @eq:fsr-triangle-series to find $S_3$ of the triangle wave at $t = 0$ for $A = 1$, and its error.

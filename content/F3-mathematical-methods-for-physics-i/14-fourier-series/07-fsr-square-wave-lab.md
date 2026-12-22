@@ -2,7 +2,7 @@
 title: "Lab: the spectrum of a square wave"
 ---
 
-By @eq:fsr-square-series a square wave has only the odd harmonics, with the amplitudes $A_n/A_1 = 1/n$. In this lab one phone plays a square wave of \qty{200}{Hz}, and a second phone shows its spectrum. The spectrum does not show $1/n$ at first. You find out why, and you take the cause out with a second set of readings. @fig:fsr-lab-setup shows the set-up.
+Set a tone generator to a square wave, and the phone buzzes. A second phone next to it can show you what the buzz is made of. By @eq:fsr-square-series you expect only the odd harmonics, with the amplitudes $A_n/A_1 = 1/n$. The first spectrum that you record will not show $1/n$. In this lab you find out why, and you take the cause out with a second set of readings. @fig:fsr-lab-setup shows the set-up.
 
 ::: figure fig:fsr-lab-setup {fig=f3-14-lab-setup width=0.8}
 The set-up from above. Two phones lie flat on a folded towel, with their bottom edges \qty{10}{cm} apart. Phone A plays a square wave of \qty{200}{Hz} from the speaker in its bottom edge. Phone B shows the audio spectrum that its microphone records.
@@ -31,7 +31,7 @@ A square wave sounds harsh and carries more power than a sine of the same peak. 
 
 ## The analysis
 
-*Simulated readings.* The readings below are simulated readings, not a measurement. They come from a model of a phone speaker, which passes low frequencies poorly, of a phone microphone, and of a scatter of 4 percent from each placing of phone B. The program of @fig:fsr-lab-ratios makes them with a fixed seed. Use your own numbers.
+*Simulated readings.* The readings below are simulated readings, not a measurement. We made them with a model of a phone speaker, which passes low frequencies poorly, and of a phone microphone. Each placing of phone B adds a scatter of 4 percent. The program of @fig:fsr-lab-ratios makes the same numbers each time it runs. Use your own numbers.
 
 *The spectrum.* @fig:fsr-lab-spectrum shows one spectrum of the square wave. The lines stand at the odd multiples of \qty{200}{Hz}, as the series predicts. But the highest line is the harmonic 3, and the fundamental is 10.1 dB below it. A square wave has its harmonic 3 at 9.5 dB below the fundamental, by @eq:fsr-decibels. Small lines at the even harmonics, 36 to 41 dB below the harmonic 3, come from the speaker: the square wave has none.
 
@@ -49,9 +49,9 @@ The five spectra of the square wave give these heights, in the units of the scre
 | 4 | 11.9 | 38.1 | 27.7 | 17.7 |
 | 5 | 12.4 | 39.9 | 29.1 | 18.6 |
 
-The heights change by a few percent from one placing to the next, but the ratios in each spectrum stay almost fixed. Take $P_n/P_1$ in each spectrum, and then the mean of the five: $P_3/P_1 = 3.207(5)$, $P_5/P_1 = 2.337(3)$ and $P_7/P_1 = 1.493(3)$. The number in brackets is the standard deviation of the five over $\sqrt{5}$. The square wave has $1/3$, $1/5$ and $1/7$. The readings are about ten times too high.
+The heights change by a few percent from one placing to the next, but the ratios in each spectrum stay almost fixed. Take $P_n/P_1$ in each spectrum, and then the mean of the five: $P_3/P_1 = 3.207(5)$, $P_5/P_1 = 2.337(3)$ and $P_7/P_1 = 1.493(3)$. The number in brackets is the standard deviation of the five over $\sqrt{5}$. The square wave has $1/3$, $1/5$ and $1/7$, so the readings are about ten times too high.
 
-*The chain.* Between the number in phone A and the number on the screen of phone B are the speaker, the air, the microphone and the program. Each passes some frequencies better than others. The sines measure this chain: a sine of the same setting at each frequency gives the height $H_n$ that the chain gives to one unit of sound at $nf$. The sines give:
+*The chain.* Between the number in phone A and the number on the screen of phone B are the speaker, the air, the microphone and the program. This chain passes some frequencies better than others. The sines measure it: they all have the same setting, so the height $H_n$ shows how well the chain passes the frequency $nf$. The sines give:
 
 | Spectrum | $H_1$ | $H_3$ | $H_5$ | $H_7$ |
 | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ The heights change by a few percent from one placing to the next, but the ratios
 | 5 | 9.41 | 89.7 | 107 | 93.9 |
 | mean | 9.16(14) | 89.7(12) | 106.0(8) | 96.9(10) |
 
-The chain passes \qty{200}{Hz} 21.3 dB below \qty{1000}{Hz}, almost twelve times weaker in amplitude (@fig:fsr-lab-ratios a). A small speaker cannot move enough air at low frequencies. The microphone, the room and the place of each line between two points of the spectrum also enter $H_n$. The sines at the same frequencies take all of them out at once.
+The chain passes \qty{200}{Hz} 21.3 dB below \qty{1000}{Hz}, almost twelve times weaker in amplitude (@fig:fsr-lab-ratios a). A small speaker cannot move enough air at low frequencies. The microphone, the room and the place of each line between two points of the spectrum also enter $H_n$. They enter $P_n$ in the same way, so a division takes all of them out at once.
 
 *The amplitudes.* Divide each ratio by the ratio of the chain:
 $$ \frac{A_n}{A_1} = \frac{P_n/P_1}{H_n/H_1} . $$ {#eq:fsr-lab-ratio}
@@ -74,6 +74,6 @@ Simulated readings of @lab:fsr-square-wave. (a) The chain of speaker and microph
 
 *Check.* If the tone generator gives the square wave and the sine the same peak, as a digital generator does, the fundamental of the square wave is $4/\pi = 1.273$ times the sine, by @eq:fsr-square-series. The readings give $P_1/H_1 = 11.88/9.16 = 1.30(3)$, 0.9 uncertainties from $4/\pi$.
 
-*The result.* With the chain divided out, the harmonics 3, 5 and 7 of the square wave are 0.327(7), 0.202(3) and 0.141(3) of the fundamental, in agreement with $1/n$. The even harmonics are more than 36 dB below the harmonic 3.
+*The result.* After the division by the chain, the harmonics 3, 5 and 7 of the square wave are 0.327(7), 0.202(3) and 0.141(3) of the fundamental, in agreement with $1/n$. The even harmonics are more than 36 dB below the harmonic 3.
 
-*What the lab shows.* A spectrum shows the source times the response of the chain that measures it. Here the chain changes the ratios by a factor of ten, and only the readings with the sines make the spectrum agree with the series. Yet you hear a tone of \qty{200}{Hz} the whole time, though the line at \qty{200}{Hz} is the weakest of the four. @exr:fsr-lab-predict, @exr:fsr-lab-sawtooth and @exr:fsr-lab-bins take the lab further.
+*What the lab shows.* A spectrum shows the source times the response of the chain that measures it. Here the chain changes the ratios by a factor of ten, and without the sines you would think that the series is wrong. Your ear is not misled: you hear a tone of \qty{200}{Hz} the whole time, though the line at \qty{200}{Hz} is the weakest of the four. @exr:fsr-lab-predict, @exr:fsr-lab-sawtooth and @exr:fsr-lab-bins take the lab further.
