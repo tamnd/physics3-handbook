@@ -160,14 +160,18 @@ So $a_n = 4(-1)^n/n^2$.
 (d) The signal has no jump, because it is $\pi^2$ on both sides of $t = \pi$. But its slope jumps there from $2\pi$ to $-2\pi$. This corner gives the rate $1/n^2$.
 :::
 
+::: hint exr:fsr-parabola
+The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ by parts twice, and use $\sin n\pi = 0$ and $\cos n\pi = (-1)^n$. For (c), the mean of $t^4$ over one period is $\pi^4/5$.
+:::
+
 ::: answer exr:fsr-clipped
-(a) Only odd sine harmonics. (b) $-\qty{16.5}{dB}$. (c) Clipping adds harmonics that the input does not have.
+(a) Only odd sine harmonics. (b) $-16.5$ dB. (c) Clipping adds harmonics that the input does not have.
 :::
 
 ::: solution exr:fsr-clipped
 (a) The output is odd, $v(-t) = -v(t)$, so it has only sines. It also has half-wave symmetry, $v(t + T/2) = -v(t)$, so it has only odd harmonics.
 
-(b) $L_3 = 20\log_{10}(0.176/1.171) = 20\log_{10}0.150 = -\qty{16.5}{dB}$.
+(b) $L_3 = 20\log_{10}(0.176/1.171) = 20\log_{10}0.150 = -16.5 dB$.
 
 (c) The input is a pure sine and has no harmonics. The clipped output has the harmonics 3, 5, 7 and more, which a pure tone does not have. The flat tops are near a square wave. They make the sound buzz, and with a chord the many harmonics of the notes clash.
 :::
@@ -243,5 +247,9 @@ So $a_n = 4(-1)^n/n^2$.
 
 (c) The rms of the residuals is \qty{0.524}{µmol/mol}, against \qty{0.525}{µmol/mol} with the line. The mean residuals of the years are $-0.71$, $0.26$, $0.17$, $-0.32$, $0.17$, $0.27$, $0.01$, $-0.35$, $-0.27$ and $0.76$, in µmol/mol.
 
-(d) No. Over thirty years the faster rise bends the record clearly, but over ten years the bend is small. The residuals jump up in 2016 and in 2024, and they fall in the years between. They show that the rise is faster in some years than in others.
+(d) No. Over thirty years the faster rise bends the record by a visible amount, but over ten years the bend is small. The residuals jump up in 2016 and in 2024, and they fall in the years between. They show that the rise is faster in some years than in others.
+:::
+
+::: hint exr:fsr-co2-quadratic
+Add a third column $x_i^2$ to the matrix of the fit of @eq:mtx-normal, and solve the three normal equations. With $x$ centred on 2020, the sums of the odd powers of $x$ are zero, so $b$ is the slope of the line. Then do the steps of @ex:fsr-co2-cycle on the new residuals.
 :::

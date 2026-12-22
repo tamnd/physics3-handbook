@@ -2,7 +2,7 @@
 title: Three waves
 ---
 
-Three periodic waves come up again and again in the lab: the square wave of a switch, the triangle wave of a steady charge and discharge, and the sawtooth of a slow ramp with a quick return. In this section we find their series, and we compare how fast the three series approach their waves. The answer depends on the corners and the jumps of the wave.
+Three periodic waves come up again and again in the lab. They are the square wave of a switch, the triangle wave of a steady charge and discharge, and the sawtooth of a slow ramp with a quick return. In this section we find their series, and we compare how fast the three series approach their waves. The answer depends on the corners and the jumps of the wave.
 
 ## The square wave
 
@@ -28,7 +28,7 @@ $$ b_n = (-1)^{n+1}\,\frac{2A}{n\pi} , \qquad s(t) = \frac{2A}{\pi}\left(\sin\om
 @fig:fsr-three-waves shows the three waves with the partial sums $S_1$ and $S_9$.
 
 ::: figure fig:fsr-three-waves {fig=f3-14-three-waves width=1}
-The three waves (grey) with the first harmonic alone (dashed) and the partial sum $S_9$ (accent), over one and a half periods. (a) The square wave and (c) the sawtooth jump, and the sums keep ripples and an overshoot at each jump. (b) The triangle has corners but no jumps, and $S_9$ is within $0.04\,A$ of it everywhere.
+The three waves (grey) with only the first harmonic (dashed) and the partial sum $S_9$ (accent), over one and a half periods. (a) The square wave and (c) the sawtooth jump, and the sums keep ripples and an overshoot at each jump. (b) The triangle has corners but no jumps, and $S_9$ is within $0.04\,A$ of it everywhere.
 :::
 
 ## Corners, jumps and the rate of convergence
@@ -37,7 +37,7 @@ The three series fall at different rates. The square wave and the sawtooth have 
 
 - a signal with a jump has coefficients that fall as $1/n$;
 - a signal with no jump but with a corner, a jump in its slope, has coefficients that fall as $1/n^2$;
-- each further step of smoothness gives one more power of $1/n$, and a signal with no corner in any derivative, such as a sum of a few sines, has coefficients that fall faster than any power.
+- each further step of smoothness gives one more power of $1/n$. A signal with no corner in any derivative, such as a sum of a few sines, has coefficients that fall faster than any power.
 
 The reason is the one of @ex:fsr-triangle. The derivative of a signal has the coefficients $n\omega$ times larger. The slope of the triangle is a square wave, with its $1/n$, so the triangle has $1/n^2$.
 

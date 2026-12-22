@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.86pt" height="164.99pt" viewBox="0 0 375.86 164.99">
-<!-- figure f3-14-decay from figs/F3/f3-14-decay.py, function decay; no label -->
-<metadata id="m3-figure">{"name": "f3-14-decay", "source": "figs/F3/f3-14-decay.py", "function": "decay", "labels": [], "sha256": "375973ac76d31bbd2992e7ebc4ea32b249b186226f26fb6ea0f08626cf3af7f5", "alt": "Two log-log graphs. (a) The size of the coefficients against the harmonic number n from 1 to 50: the dots of the square wave (blue) and of the sawtooth (green) lie on parallel lines of slope minus 1, and the dots of the triangle (orange) on a steeper line of slope minus 2. (b) The rms error of the partial sum, as a fraction of the wave, against N from 1 to 1000: the square and the sawtooth fall slowly, along slope minus one half, to about 0.02 at N = 1000; the triangle falls fast, along slope minus three halves, to 0.00001."}</metadata>
+<!-- figure f3-14-decay from figs/F3/f3-14-decay.py, function decay; fig:fsr-decay -->
+<metadata id="m3-figure">{"name": "f3-14-decay", "source": "figs/F3/f3-14-decay.py", "function": "decay", "labels": ["fig:fsr-decay"], "sha256": "375973ac76d31bbd2992e7ebc4ea32b249b186226f26fb6ea0f08626cf3af7f5", "alt": "Two log-log graphs. (a) The size of the coefficients against the harmonic number n from 1 to 50: the dots of the square wave (blue) and of the sawtooth (green) lie on parallel lines of slope minus 1, and the dots of the triangle (orange) on a steeper line of slope minus 2. (b) The rms error of the partial sum, as a fraction of the wave, against N from 1 to 1000: the square and the sawtooth fall slowly, along slope minus one half, to about 0.02 at N = 1000; the triangle falls fast, along slope minus three halves, to 0.00001."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

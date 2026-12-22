@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="168.11pt" viewBox="0 0 377.5 168.11">
-<!-- figure f3-14-co2-cycle from figs/F3/f3-14-co2-cycle.py, function co2_cycle_fig; no label -->
-<metadata id="m3-figure">{"name": "f3-14-co2-cycle", "source": "figs/F3/f3-14-co2-cycle.py", "function": "co2_cycle_fig", "labels": [], "sha256": "a25fe194d64a6032acf13b45aebcc1ed0a089225ac9ff8d2c48f1e6cde91b4a5", "alt": "Two panels. (a) Dots for the 120 detrended monthly values against the month of the year, in ten columns of points, one for each month. They rise from about 0 in January to a top of about 3 in May and fall to about minus 3.5 in September and October. A dashed sine, one harmonic, follows them roughly; the accent curve of two harmonics follows them closely, with a slow rise and a fast fall. (b) Four bars for the amplitudes of the harmonics 1 to 4: 2.93, 0.96, and two that are almost zero."}</metadata>
+<!-- figure f3-14-co2-cycle from figs/F3/f3-14-co2-cycle.py, function co2_cycle_fig; fig:fsr-co2-cycle -->
+<metadata id="m3-figure">{"name": "f3-14-co2-cycle", "source": "figs/F3/f3-14-co2-cycle.py", "function": "co2_cycle_fig", "labels": ["fig:fsr-co2-cycle"], "sha256": "a25fe194d64a6032acf13b45aebcc1ed0a089225ac9ff8d2c48f1e6cde91b4a5", "alt": "Two panels. (a) Dots for the 120 detrended monthly values against the month of the year, in ten columns of points, one for each month. They rise from about 0 in January to a top of about 3 in May and fall to about minus 3.5 in September and October. A dashed sine, one harmonic, follows them roughly; the accent curve of two harmonics follows them closely, with a slow rise and a fast fall. (b) Four bars for the amplitudes of the harmonics 1 to 4: 2.93, 0.96, and two that are almost zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

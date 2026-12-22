@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="117.35pt" viewBox="0 0 376.62 117.35">
-<!-- figure f3-14-three-waves from figs/F3/f3-14-three-waves.py, function three_waves; no label -->
-<metadata id="m3-figure">{"name": "f3-14-three-waves", "source": "figs/F3/f3-14-three-waves.py", "function": "three_waves", "labels": [], "sha256": "8243194508d80066be6fda8c2e355ea138f232736291feced3cda3a79de5cb53", "alt": "Three graphs, each over one and a half periods. In each, the wave in grey, the first harmonic alone as a dashed curve, and the sum up to the ninth harmonic in the accent colour. (a) The square wave: the sum is flat with ripples, and overshoots at each jump. (b) The triangle wave: the sum lies on the triangle except for slightly rounded corners. (c) The sawtooth, which rises along a straight line and drops back at each jump: the sum follows the ramp with ripples, and overshoots at the jumps."}</metadata>
+<!-- figure f3-14-three-waves from figs/F3/f3-14-three-waves.py, function three_waves; fig:fsr-three-waves -->
+<metadata id="m3-figure">{"name": "f3-14-three-waves", "source": "figs/F3/f3-14-three-waves.py", "function": "three_waves", "labels": ["fig:fsr-three-waves"], "sha256": "8243194508d80066be6fda8c2e355ea138f232736291feced3cda3a79de5cb53", "alt": "Three graphs, each over one and a half periods. In each, the wave in grey, the first harmonic alone as a dashed curve, and the sum up to the ninth harmonic in the accent colour. (a) The square wave: the sum is flat with ripples, and overshoots at each jump. (b) The triangle wave: the sum lies on the triangle except for slightly rounded corners. (c) The sawtooth, which rises along a straight line and drops back at each jump: the sum follows the ramp with ripples, and overshoots at the jumps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

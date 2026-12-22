@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.34pt" height="208.12pt" viewBox="0 0 366.34 208.12">
-<!-- figure f3-14-timbre from figs/F3/f3-14-timbre.py, function timbre; no label -->
-<metadata id="m3-figure">{"name": "f3-14-timbre", "source": "figs/F3/f3-14-timbre.py", "function": "timbre", "labels": [], "sha256": "2dcce231ce9d6ed4172bb4ff41dd196a730f96bdf200d2e86450a4b01009dc36", "alt": "Four panels. (a) The waveform of a model guitar note over two periods of 4.5 milliseconds: a jagged shape with sharp peaks. (b) Its line spectrum: lines at 220, 440, 660 hertz and up, of heights 1, 0.81, 0.54, 0.25, none at 1100 hertz, and small lines above. (c) The waveform of a model flute note: nearly a sine, a little lopsided. (d) Its spectrum: three lines, 1, 0.3 and 0.1, at 220, 440 and 660 hertz."}</metadata>
+<!-- figure f3-14-timbre from figs/F3/f3-14-timbre.py, function timbre; fig:fsr-timbre -->
+<metadata id="m3-figure">{"name": "f3-14-timbre", "source": "figs/F3/f3-14-timbre.py", "function": "timbre", "labels": ["fig:fsr-timbre"], "sha256": "2dcce231ce9d6ed4172bb4ff41dd196a730f96bdf200d2e86450a4b01009dc36", "alt": "Four panels. (a) The waveform of a model guitar note over two periods of 4.5 milliseconds: a jagged shape with sharp peaks. (b) Its line spectrum: lines at 220, 440, 660 hertz and up, of heights 1, 0.81, 0.54, 0.25, none at 1100 hertz, and small lines above. (c) The waveform of a model flute note: nearly a sine, a little lopsided. (d) Its spectrum: three lines, 1, 0.3 and 0.1, at 220, 440 and 660 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

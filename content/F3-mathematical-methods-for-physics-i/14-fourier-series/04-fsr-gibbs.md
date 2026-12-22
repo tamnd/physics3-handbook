@@ -37,7 +37,7 @@ $$ \sigma_n = \frac{\sin\left(\pi n/(N+1)\right)}{\pi n/(N+1)} , $$
 which fall from almost 1 at $n = 1$ to 0.05 at $n = 19$. With $N = 19$, the overshoot falls from 0.090 to 0.012 of the jump. The cost is a slower rise: from 10 to 90 percent of the jump takes $0.041\,T$ in place of $0.022\,T$. A filter in an oscilloscope or an amplifier makes the same choice between a sharp edge and a clean edge.
 
 ::: figure fig:fsr-filter {fig=f3-14-filter width=1}
-A smooth filter removes most of the overshoot. (a) The square wave near its jump with the harmonics up to 19: the plain sum $S_{19}$ (dashed) overshoots by 0.090 of the jump, and the filtered sum (accent) by 0.012, but it rises more slowly. (b) The factor of each odd harmonic: 1 for the plain sum, and $\sigma_n$ for the filtered sum.
+A smooth filter removes most of the overshoot. (a) The square wave near its jump, with the harmonics up to 19. The plain sum $S_{19}$ (dashed) overshoots by 0.090 of the jump, and the filtered sum (accent) by 0.012, but it rises more slowly. (b) The factor of each odd harmonic: 1 for the plain sum, and $\sigma_n$ for the filtered sum.
 :::
 
 ::: check chk:fsr-gibbs

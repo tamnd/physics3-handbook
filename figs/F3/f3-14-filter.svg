@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="161.54pt" viewBox="0 0 373.25 161.54">
-<!-- figure f3-14-filter from figs/F3/f3-14-filter.py, function filt; no label -->
-<metadata id="m3-figure">{"name": "f3-14-filter", "source": "figs/F3/f3-14-filter.py", "function": "filt", "labels": [], "sha256": "3ce0fc48bf56c2e19e43b09aaf7a479f2c180e83baaa6a9ef815aa75808f36ff", "alt": "Two panels. (a) The square wave near its jump at t = 0, from minus a quarter to a quarter of a period. The plain sum up to the 19th harmonic, a dashed curve, overshoots to 1.18 and ripples. The filtered sum, in the accent colour, rises a little more slowly through the jump and reaches only 1.02, with almost no ripple. (b) The factors for the odd harmonics 1 to 19: grey dots at 1 for the plain sum, and accent dots that fall from 1 at n = 1 to 0.05 at n = 19."}</metadata>
+<!-- figure f3-14-filter from figs/F3/f3-14-filter.py, function filt; fig:fsr-filter -->
+<metadata id="m3-figure">{"name": "f3-14-filter", "source": "figs/F3/f3-14-filter.py", "function": "filt", "labels": ["fig:fsr-filter"], "sha256": "3ce0fc48bf56c2e19e43b09aaf7a479f2c180e83baaa6a9ef815aa75808f36ff", "alt": "Two panels. (a) The square wave near its jump at t = 0, from minus a quarter to a quarter of a period. The plain sum up to the 19th harmonic, a dashed curve, overshoots to 1.18 and ripples. The filtered sum, in the accent colour, rises a little more slowly through the jump and reaches only 1.02, with almost no ripple. (b) The factors for the odd harmonics 1 to 19: grey dots at 1 for the plain sum, and accent dots that fall from 1 at n = 1 to 0.05 at n = 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

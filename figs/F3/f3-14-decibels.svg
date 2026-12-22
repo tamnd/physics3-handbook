@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.46pt" height="161.62pt" viewBox="0 0 374.46 161.62">
-<!-- figure f3-14-decibels from figs/F3/f3-14-decibels.py, function decibels; no label -->
-<metadata id="m3-figure">{"name": "f3-14-decibels", "source": "figs/F3/f3-14-decibels.py", "function": "decibels", "labels": [], "sha256": "dfbee1f1f82ae39fbe7fd98253c1fdebc455ddd9969f7470c821020c76545966", "alt": "Two spectra against the harmonic number n from 1 to 15, with the level in decibels from minus 50 to 0. (a) The square wave: lines at the odd harmonics, at 0, minus 9.5, minus 14, minus 16.9 decibels and so on, falling slowly to minus 23.5 at n = 15. (b) The triangle wave: lines at 0, minus 19.1, minus 28, minus 33.8 and then below minus 40, falling twice as fast."}</metadata>
+<!-- figure f3-14-decibels from figs/F3/f3-14-decibels.py, function decibels; fig:fsr-decibels -->
+<metadata id="m3-figure">{"name": "f3-14-decibels", "source": "figs/F3/f3-14-decibels.py", "function": "decibels", "labels": ["fig:fsr-decibels"], "sha256": "dfbee1f1f82ae39fbe7fd98253c1fdebc455ddd9969f7470c821020c76545966", "alt": "Two spectra against the harmonic number n from 1 to 15, with the level in decibels from minus 50 to 0. (a) The square wave: lines at the odd harmonics, at 0, minus 9.5, minus 14, minus 16.9 decibels and so on, falling slowly to minus 23.5 at n = 15. (b) The triangle wave: lines at 0, minus 19.1, minus 28, minus 33.8 and then below minus 40, falling twice as fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

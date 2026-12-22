@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.21pt" height="121.97pt" viewBox="0 0 233.21 121.97">
-<!-- figure f3-14-exr-parabola from figs/F3/f3-14-exr-parabola.py, function parabola; no label -->
-<metadata id="m3-figure">{"name": "f3-14-exr-parabola", "source": "figs/F3/f3-14-exr-parabola.py", "function": "parabola", "labels": [], "sha256": "3cf71ec7118fc43481b5a481cf63d9a6abacb7e2e6db44705436b3d3d9b9c36c", "alt": "A graph of a periodic signal against t from minus 3 pi to 3 pi. On each period from an odd multiple of pi to the next it is the parabola t squared, shifted, so it is a row of U shapes that meet in corners at height pi squared at t = minus pi and pi, and touch zero at t = 0 and plus or minus 2 pi. Two dots mark t = 0 and t = pi."}</metadata>
+<!-- figure f3-14-exr-parabola from figs/F3/f3-14-exr-parabola.py, function parabola; fig:fsr-exr-parabola -->
+<metadata id="m3-figure">{"name": "f3-14-exr-parabola", "source": "figs/F3/f3-14-exr-parabola.py", "function": "parabola", "labels": ["fig:fsr-exr-parabola"], "sha256": "3cf71ec7118fc43481b5a481cf63d9a6abacb7e2e6db44705436b3d3d9b9c36c", "alt": "A graph of a periodic signal against t from minus 3 pi to 3 pi. On each period from an odd multiple of pi to the next it is the parabola t squared, shifted, so it is a row of U shapes that meet in corners at height pi squared at t = minus pi and pi, and touch zero at t = 0 and plus or minus 2 pi. Two dots mark t = 0 and t = pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="158.78pt" viewBox="0 0 376.62 158.78">
-<!-- figure f3-14-predict from figs/F3/f3-14-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "f3-14-predict", "source": "figs/F3/f3-14-predict.py", "function": "predict", "labels": [], "sha256": "f9cb0038e6a403f979858738a0d609caae26880264aed46b880facd40f059783", "alt": "Two graphs of a signal over two periods. (a) A square wave with rounded corners and small ripples, between about plus and minus 1.2. (b) A signal made of the same eight sines, each shifted: it has a tall narrow spike up to 2.6 at the start of each period and a spike down to minus 2.6 in the middle, with small ripples between them."}</metadata>
+<!-- figure f3-14-predict from figs/F3/f3-14-predict.py, function predict; fig:fsr-predict -->
+<metadata id="m3-figure">{"name": "f3-14-predict", "source": "figs/F3/f3-14-predict.py", "function": "predict", "labels": ["fig:fsr-predict"], "sha256": "f9cb0038e6a403f979858738a0d609caae26880264aed46b880facd40f059783", "alt": "Two graphs of a signal over two periods. (a) A square wave with rounded corners and small ripples, between about plus and minus 1.2. (b) A signal made of the same eight sines, each shifted: it has a tall narrow spike up to 2.6 at the start of each period and a spike down to minus 2.6 in the middle, with small ripples between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

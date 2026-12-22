@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.5pt" height="150.05pt" viewBox="0 0 252.5 150.05">
-<!-- figure f3-14-power from figs/F3/f3-14-power.py, function power; no label -->
-<metadata id="m3-figure">{"name": "f3-14-power", "source": "figs/F3/f3-14-power.py", "function": "power", "labels": [], "sha256": "bd044c4c4086b024386ef8c36b78d1c05a94e57b5f7d86e58c2b2666f68129a2", "alt": "A bar chart against the odd harmonic number n from 1 to 15. The bar of the first harmonic reaches 81 percent of the power; the bars of 3, 5 and 7 are 9.0, 3.2 and 1.7 percent, and the rest are smaller. Dots joined by a line show the running total: 81, 90, 93, 95 and so on, up to 97.5 percent at n = 15, below a dashed line at 100 percent."}</metadata>
+<!-- figure f3-14-power from figs/F3/f3-14-power.py, function power; fig:fsr-power -->
+<metadata id="m3-figure">{"name": "f3-14-power", "source": "figs/F3/f3-14-power.py", "function": "power", "labels": ["fig:fsr-power"], "sha256": "bd044c4c4086b024386ef8c36b78d1c05a94e57b5f7d86e58c2b2666f68129a2", "alt": "A bar chart against the odd harmonic number n from 1 to 15. The bar of the first harmonic reaches 81 percent of the power; the bars of 3, 5 and 7 are 9.0, 3.2 and 1.7 percent, and the rest are smaller. Dots joined by a line show the running total: 81, 90, 93, 95 and so on, up to 97.5 percent at n = 15, below a dashed line at 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

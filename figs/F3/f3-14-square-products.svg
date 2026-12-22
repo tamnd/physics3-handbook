@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="117.16pt" viewBox="0 0 376.62 117.16">
-<!-- figure f3-14-square-products from figs/F3/f3-14-square-products.py, function square_products; no label -->
-<metadata id="m3-figure">{"name": "f3-14-square-products", "source": "figs/F3/f3-14-square-products.py", "function": "square_products", "labels": [], "sha256": "2fc051b0c0e79edc144b47361336cd34534a3a1f507144e5b6cee344a13cf1f2", "alt": "Three graphs over one period. In each a dashed square wave in grey, and the product of the square wave with a sine in the accent colour, with the area under it shaded. (a) For n = 1 the product is two humps above the axis, and b 1 is 1.27. (b) For n = 2 the product has a lobe above and a lobe below in each half, which cancel, and b 2 is 0. (c) For n = 3 each half has two lobes above and one below, and b 3 is 0.42."}</metadata>
+<!-- figure f3-14-square-products from figs/F3/f3-14-square-products.py, function square_products; fig:fsr-square-products -->
+<metadata id="m3-figure">{"name": "f3-14-square-products", "source": "figs/F3/f3-14-square-products.py", "function": "square_products", "labels": ["fig:fsr-square-products"], "sha256": "2fc051b0c0e79edc144b47361336cd34534a3a1f507144e5b6cee344a13cf1f2", "alt": "Three graphs over one period. In each a dashed square wave in grey, and the product of the square wave with a sine in the accent colour, with the area under it shaded. (a) For n = 1 the product is two humps above the axis, and b 1 is 1.27. (b) For n = 2 the product has a lobe above and a lobe below in each half, which cancel, and b 2 is 0. (c) For n = 3 each half has two lobes above and one below, and b 3 is 0.42."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

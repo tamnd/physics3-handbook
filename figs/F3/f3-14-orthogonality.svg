@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.13pt" height="147.74pt" viewBox="0 0 378.13 147.74">
-<!-- figure f3-14-orthogonality from figs/F3/f3-14-orthogonality.py, function orthogonality; no label -->
-<metadata id="m3-figure">{"name": "f3-14-orthogonality", "source": "figs/F3/f3-14-orthogonality.py", "function": "orthogonality", "labels": [], "sha256": "1a9bdb3ec31e4fd1bad65fc7fa82172c5e4beaf1c87113cd17bd6793341b9fd4", "alt": "Two graphs over one period from 0 to 2 pi. (a) sin x and sin 2x as thin grey curves, and their product in the accent colour. The areas between the product and the axis are shaded: two lobes above the axis and two below, of the same total size, so they cancel. (b) sin squared x, two humps that never go below the axis, shaded, with a dashed line at the mean value one half; the shaded area is pi."}</metadata>
+<!-- figure f3-14-orthogonality from figs/F3/f3-14-orthogonality.py, function orthogonality; fig:fsr-orthogonality -->
+<metadata id="m3-figure">{"name": "f3-14-orthogonality", "source": "figs/F3/f3-14-orthogonality.py", "function": "orthogonality", "labels": ["fig:fsr-orthogonality"], "sha256": "1a9bdb3ec31e4fd1bad65fc7fa82172c5e4beaf1c87113cd17bd6793341b9fd4", "alt": "Two graphs over one period from 0 to 2 pi. (a) sin x and sin 2x as thin grey curves, and their product in the accent colour. The areas between the product and the axis are shaded: two lobes above the axis and two below, of the same total size, so they cancel. (b) sin squared x, two humps that never go below the axis, shaded, with a dashed line at the mean value one half; the shaded area is pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

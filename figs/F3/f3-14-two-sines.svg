@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="151.27pt" viewBox="0 0 376.62 151.27">
-<!-- figure f3-14-two-sines from figs/F3/f3-14-two-sines.py, function two_sines; no label -->
-<metadata id="m3-figure">{"name": "f3-14-two-sines", "source": "figs/F3/f3-14-two-sines.py", "function": "two_sines", "labels": [], "sha256": "b081e2ed3d6b3baf373ac06606e31390b8094be111bca034be6e99888dfd16ad", "alt": "Two graphs over two periods T of the fundamental. (a) A sine (grey), a smaller sine of twice the frequency (grey, dashed), and their sum (accent), which has a lopsided shape that repeats after each period T. (b) A sine and a sine of one and a half times the frequency (grey) and their sum (accent), whose shape repeats only once in the two periods shown, after 2T."}</metadata>
+<!-- figure f3-14-two-sines from figs/F3/f3-14-two-sines.py, function two_sines; fig:fsr-two-sines -->
+<metadata id="m3-figure">{"name": "f3-14-two-sines", "source": "figs/F3/f3-14-two-sines.py", "function": "two_sines", "labels": ["fig:fsr-two-sines"], "sha256": "b081e2ed3d6b3baf373ac06606e31390b8094be111bca034be6e99888dfd16ad", "alt": "Two graphs over two periods T of the fundamental. (a) A sine (grey), a smaller sine of twice the frequency (grey, dashed), and their sum (accent), which has a lopsided shape that repeats after each period T. (b) A sine and a sine of one and a half times the frequency (grey) and their sum (accent), whose shape repeats only once in the two periods shown, after 2T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

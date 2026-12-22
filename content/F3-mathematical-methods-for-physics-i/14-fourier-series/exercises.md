@@ -79,7 +79,7 @@ An oscilloscope with a bandwidth of \qty{20}{MHz} shows a square wave from 0 to 
 :::
 
 ::: exercise exr:fsr-decibel-spectrum {level=1 kind=computation}
-A spectrum analyser shows a periodic signal at \qty{1}{kHz} with lines at \qty{1}{kHz}, \qty{3}{kHz}, \qty{5}{kHz} and \qty{7}{kHz}, at the levels 0, $-19.1$, $-28.0$ and $-\qty{33.8}{dB}$. (a) Find $A_3/A_1$, $A_5/A_1$ and $A_7/A_1$. Which wave of @sec:fsr-three-waves is it? (b) A second signal shows the same lines and also a line at \qty{2}{kHz} at $-\qty{40}{dB}$. What does this line tell you about the shape of the wave?
+A spectrum analyser shows a periodic signal at \qty{1}{kHz} with lines at \qty{1}{kHz}, \qty{3}{kHz}, \qty{5}{kHz} and \qty{7}{kHz}, at the levels 0, $-19.1$, $-28.0$ and $-33.8$ dB. (a) Find $A_3/A_1$, $A_5/A_1$ and $A_7/A_1$. Which wave of @sec:fsr-three-waves is it? (b) A second signal shows the same lines and also a line at \qty{2}{kHz} at $-40$ dB. What does this line tell you about the shape of the wave?
 :::
 
 ## Sampled data

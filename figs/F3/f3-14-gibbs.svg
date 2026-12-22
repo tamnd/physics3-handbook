@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="121.66pt" viewBox="0 0 376.62 121.66">
-<!-- figure f3-14-gibbs from figs/F3/f3-14-gibbs.py, function gibbs; no label -->
-<metadata id="m3-figure">{"name": "f3-14-gibbs", "source": "figs/F3/f3-14-gibbs.py", "function": "gibbs", "labels": [], "sha256": "bf98e2efcb805c90312fa1f40330a1788d08c9a144e6dba308861ad11f79576b", "alt": "Three graphs of the square wave near its jump from minus A to plus A at t = 0, from t = minus 0.1 T to 0.2 T, each with a partial sum in the accent colour, for N = 9, 49 and 199. Each sum rises through the jump, overshoots to the same height, 1.18 A, marked by a dashed line, and then ripples about A. As N grows the rise gets steeper and the first peak moves closer to the jump, from 0.05 T to 0.0025 T, but its height stays the same."}</metadata>
+<!-- figure f3-14-gibbs from figs/F3/f3-14-gibbs.py, function gibbs; fig:fsr-gibbs -->
+<metadata id="m3-figure">{"name": "f3-14-gibbs", "source": "figs/F3/f3-14-gibbs.py", "function": "gibbs", "labels": ["fig:fsr-gibbs"], "sha256": "bf98e2efcb805c90312fa1f40330a1788d08c9a144e6dba308861ad11f79576b", "alt": "Three graphs of the square wave near its jump from minus A to plus A at t = 0, from t = minus 0.1 T to 0.2 T, each with a partial sum in the accent colour, for N = 9, 49 and 199. Each sum rises through the jump, overshoots to the same height, 1.18 A, marked by a dashed line, and then ripples about A. As N grows the rise gets steeper and the first peak moves closer to the jump, from 0.05 T to 0.0025 T, but its height stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

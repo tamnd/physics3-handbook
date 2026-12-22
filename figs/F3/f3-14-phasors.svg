@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.99pt" height="154.24pt" viewBox="0 0 181.99 154.24">
-<!-- figure f3-14-phasors from figs/F3/f3-14-phasors.py, function phasors; no label -->
-<metadata id="m3-figure">{"name": "f3-14-phasors", "source": "figs/F3/f3-14-phasors.py", "function": "phasors", "labels": [], "sha256": "9593813099bb81144cee4c643066e0d5d1a972051458df12d79e95c9a2a6eb9a", "alt": "The complex plane with a unit circle. An arrow from the origin at 50 degrees above the real axis, c 1 e to the i omega t, turning anticlockwise, and its mirror image 50 degrees below, c minus 1 e to the minus i omega t, turning clockwise. Dashed lines complete the parallelogram, and the sum, an accent arrow along the real axis, has the length 1.29."}</metadata>
+<!-- figure f3-14-phasors from figs/F3/f3-14-phasors.py, function phasors; fig:fsr-phasors -->
+<metadata id="m3-figure">{"name": "f3-14-phasors", "source": "figs/F3/f3-14-phasors.py", "function": "phasors", "labels": ["fig:fsr-phasors"], "sha256": "9593813099bb81144cee4c643066e0d5d1a972051458df12d79e95c9a2a6eb9a", "alt": "The complex plane with a unit circle. An arrow from the origin at 50 degrees above the real axis, c 1 e to the i omega t, turning anticlockwise, and its mirror image 50 degrees below, c minus 1 e to the minus i omega t, turning clockwise. Dashed lines complete the parallelogram, and the sum, an accent arrow along the real axis, has the length 1.29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,7 +25,7 @@ with $t_k$ in years. The samples are spaced evenly over whole periods, 12 to a y
 ::: example ex:fsr-co2-cycle (The yearly cycle of carbon dioxide)
 Find the first two harmonics of the detrended record. What is the amplitude of the yearly cycle, what part of the variation does it explain, and when in the year is carbon dioxide highest and lowest?
 
-*Coefficients.* The sums @eq:fsr-sampled-coefficients give $a_1 = -0.86$ and $b_1 = 2.80$, so $A_1 = \sqrt{0.86^2 + 2.80^2} = \qty{2.93}{µmol/mol}$. They give $a_2 = 0.73$ and $b_2 = -0.63$, so $A_2 = \qty{0.96}{µmol/mol}$. The harmonics 3 and 4 have \qty{0.03}{µmol/mol} and \qty{0.08}{µmol/mol}.
+*Coefficients.* The sums @eq:fsr-sampled-coefficients give $a_1 = -0.86$ and $b_1 = 2.80$, so the amplitude is $A_1 = \qty{2.93}{µmol/mol}$, the root of $0.86^2 + 2.80^2$. They give $a_2 = 0.73$ and $b_2 = -0.63$, so $A_2 = \qty{0.96}{µmol/mol}$. The harmonics 3 and 4 have \qty{0.03}{µmol/mol} and \qty{0.08}{µmol/mol}.
 
 *Power.* By @eq:fsr-parseval, the harmonic 1 carries $2.93^2/2 = 4.29$ of the mean square $2.24^2 = 5.03$, which is 85.3 percent. The harmonic 2 carries 9.2 percent. Together they explain 94.5 percent of the variation.
 
@@ -35,7 +35,7 @@ Find the first two harmonics of the detrended record. What is the amplitude of t
 :::
 
 ::: figure fig:fsr-co2-cycle {fig=f3-14-co2-cycle width=1 interactive=fsr-seasons}
-The yearly cycle. (a) The ten years of the detrended record folded into one year, each dot at its month, with the first harmonic alone (dashed) and the sum of the first two harmonics (accent). (b) The amplitudes of the first four harmonics in µmol/mol. In the moving figure you choose the number of harmonics and the years, and you see the fit and the residuals change.
+The yearly cycle. (a) The ten years of the detrended record folded into one year, each dot at its month, with only the first harmonic (dashed) and the sum of the first two harmonics (accent). (b) The amplitudes of the first four harmonics in µmol/mol. In the moving figure you choose the number of harmonics and the years, and you see the fit and the residuals change.
 :::
 
 The cycle is not a pure sine. From the peak in May to the trough in September takes about 4.3 months, and the climb back takes 7.7 months. The second harmonic gives the curve this lopsided shape. The cause is the plants of the northern half of the Earth, which has most of the land. From May to September they grow, and they take carbon dioxide from the air faster than the rest of the year gives it back. Over the winter, dead leaves decay and give it back slowly.
@@ -49,7 +49,7 @@ With one harmonic, the rms of the residuals is \qty{0.86}{µmol/mol}. With two, 
 Two programs of Math 2.0 do these sums for you. The simulation `series` of M2, Chapter 8 computes the partial sums of the square wave and of a pluck, with the Gibbs overshoot and Parseval's identity. The simulation `fourier` of M2, Chapter 9 finds the spectrum of a sampled signal, such as a month of the tides at Boston. Run them to check the numbers of this chapter.
 
 ::: check chk:fsr-seasons
-1. The first harmonic alone has $a_1 = -0.86$ and $b_1 = 2.80$. In which month is it highest?
+1. The first harmonic has $a_1 = -0.86$ and $b_1 = 2.80$. In which month is it highest?
 2. If you sample a signal with the period of one year only 4 times a year, which harmonics can you still find?
 3. Why do we remove the trend before we find the Fourier coefficients?
 :::

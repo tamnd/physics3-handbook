@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.78pt" height="129.17pt" viewBox="0 0 250.78 129.17">
-<!-- figure f3-14-exr-clipped from figs/F3/f3-14-exr-clipped.py, function clipped; no label -->
-<metadata id="m3-figure">{"name": "f3-14-exr-clipped", "source": "figs/F3/f3-14-exr-clipped.py", "function": "clipped", "labels": [], "sha256": "3fee289031ffce52a59c1af1877c2d6f0b3ee598e1dff647da9462db88c7b334", "alt": "A graph of voltage against time over one and a half periods. A dashed sine of amplitude 1.5 is the input. The output in the accent colour follows it until it reaches plus or minus 1, stays flat there, and follows the sine again on the way back, so its tops and bottoms are cut off."}</metadata>
+<!-- figure f3-14-exr-clipped from figs/F3/f3-14-exr-clipped.py, function clipped; fig:fsr-exr-clipped -->
+<metadata id="m3-figure">{"name": "f3-14-exr-clipped", "source": "figs/F3/f3-14-exr-clipped.py", "function": "clipped", "labels": ["fig:fsr-exr-clipped"], "sha256": "3fee289031ffce52a59c1af1877c2d6f0b3ee598e1dff647da9462db88c7b334", "alt": "A graph of voltage against time over one and a half periods. A dashed sine of amplitude 1.5 is the input. The output in the accent colour follows it until it reaches plus or minus 1, stays flat there, and follows the sine again on the way back, so its tops and bottoms are cut off."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

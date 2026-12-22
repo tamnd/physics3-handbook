@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.4pt" height="128.92pt" viewBox="0 0 254.4 128.92">
-<!-- figure f3-14-exr-full-wave from figs/F3/f3-14-exr-full-wave.py, function full_wave; no label -->
-<metadata id="m3-figure">{"name": "f3-14-exr-full-wave", "source": "figs/F3/f3-14-exr-full-wave.py", "function": "full_wave", "labels": [], "sha256": "18097ed916a4a0043861d89046fc6dee24f7ed79e31f88884c7d7ccd456f4c58", "alt": "A graph of voltage, as a fraction of the peak, against time from 0 to 40 milliseconds. A dashed sine of period 20 milliseconds swings between minus 1 and 1. The rectified wave in the accent colour is the same sine with its negative halves turned up: a row of arches of height 1, one every 10 milliseconds. A grey horizontal line at 0.64 marks its mean."}</metadata>
+<!-- figure f3-14-exr-full-wave from figs/F3/f3-14-exr-full-wave.py, function full_wave; fig:fsr-exr-full-wave -->
+<metadata id="m3-figure">{"name": "f3-14-exr-full-wave", "source": "figs/F3/f3-14-exr-full-wave.py", "function": "full_wave", "labels": ["fig:fsr-exr-full-wave"], "sha256": "18097ed916a4a0043861d89046fc6dee24f7ed79e31f88884c7d7ccd456f4c58", "alt": "A graph of voltage, as a fraction of the peak, against time from 0 to 40 milliseconds. A dashed sine of period 20 milliseconds swings between minus 1 and 1. The rectified wave in the accent colour is the same sine with its negative halves turned up: a row of arches of height 1, one every 10 milliseconds. A grey horizontal line at 0.64 marks its mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
