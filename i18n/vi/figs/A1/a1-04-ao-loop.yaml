@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-04-ao-loop.py in Vietnamese.
+'wrinkled wavefront': 'mặt sóng nhăn'
+'telescope': 'kính thiên văn'
+'deformable mirror': 'gương biến dạng'
+'beam splitter': 'bộ tách chùm'
+'camera': 'máy ảnh'
+'wavefront sensor': 'cảm biến mặt sóng'
+'computer': 'máy tính'
+'not to scale': 'không theo tỉ lệ'
+'A sketch, not to scale, of adaptive optics. Light from a star comes in from the left with a wrinkled wavefront, passes the telescope and falls on a deformable mirror with actuators behind it. The mirror sends the light down to a beam splitter. Part goes on down to a wavefront sensor, which feeds a computer, and the computer drives the actuators of the mirror. The other part, now with a flat wavefront, goes to the camera.': 'Sơ đồ quang học thích ứng, không theo tỉ lệ. Ánh sáng của một ngôi sao đến từ bên trái với mặt sóng nhăn, đi qua kính thiên văn và rơi lên một gương biến dạng có các bộ chấp hành phía sau. Gương gửi ánh sáng xuống một bộ tách chùm. Một phần đi tiếp xuống cảm biến mặt sóng, cảm biến này cấp dữ liệu cho một máy tính, và máy tính điều khiển các bộ chấp hành của gương. Phần còn lại, nay có mặt sóng phẳng, đi đến máy ảnh.'

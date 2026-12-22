@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-04-exr-occultation.py in Vietnamese.
+'$F/F_\mathrm{total}$': '$F/F_\text{tổng}$'
+'model, not a measurement': 'mô hình, không phải số đo'
+'A graph of the light of a double star against time, from 0 to 9 seconds, in units of the total light. The light is 1 until 2 seconds, falls in a sharp step to 0.880, stays there for 4.4 seconds, and falls in a second sharp step to 0 at 6.4 seconds. It is a model, not a measurement.': 'Đồ thị ánh sáng của một sao đôi theo thời gian, từ 0 đến 9 giây, tính theo đơn vị là tổng ánh sáng. Ánh sáng bằng 1 cho đến 2 giây, giảm theo một bậc dốc xuống 0,880, giữ ở đó trong 4,4 giây, rồi giảm theo một bậc dốc thứ hai xuống 0 ở 6,4 giây. Đây là mô hình, không phải số đo.'

@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-04-seeing.py in Vietnamese.
+'(a)~no air': '(a)~không có không khí'
+'(b)~short exposure': '(b)~phơi sáng ngắn'
+'(c)~100 exposures': '(c)~100 lần phơi sáng'
+'(d)~adaptive optics': '(d)~quang học thích ứng'
+'A computed model, four square panels of the image of one star, each scaled to its own brightest point and drawn in ink on white. a, with no air: a tiny round spot in the middle with a faint ring. b, one short exposure through the air: a cloud of small speckles spread over about ten times the width of the spot. c, a hundred short exposures added: one smooth blur as wide as the cloud. d, one short exposure with adaptive optics: a sharp spot almost as small as in a, with a few faint specks around it.': 'Một mô hình tính toán, bốn ô vuông là ảnh của một ngôi sao, mỗi ô được chia theo điểm sáng nhất của chính nó và vẽ bằng mực trên nền trắng. a, không có không khí: một đốm tròn rất nhỏ ở giữa với một vòng mờ. b, một lần phơi sáng ngắn qua không khí: một đám đốm sáng nhỏ trải rộng khoảng mười lần bề rộng của đốm. c, một trăm lần phơi sáng ngắn cộng lại: một vết nhòe mịn rộng bằng đám đốm. d, một lần phơi sáng ngắn với quang học thích ứng: một đốm sắc nét gần nhỏ như ở a, với vài đốm mờ quanh nó.'

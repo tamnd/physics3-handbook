@@ -3517,6 +3517,229 @@
   dim: L
   unit: m
   home: A1/02-earth-moon-and-sun
+# A1 chapter 4, index and sections 01 and 02 (part A)
+- symbol: F
+  name: flux, the power on a unit area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: L
+  name: luminosity
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/04-light-and-telescopes
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/04-light-and-telescopes
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: A1/04-light-and-telescopes
+- symbol: r
+  name: distance from a point source
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: c
+  name: speed of light
+  dim: L T^-1
+  unit: m/s
+  home: A1/04-light-and-telescopes
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: \nu
+  name: frequency of light or of a mode
+  dim: T^-1
+  unit: Hz
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: intensity of a wave, power per area
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: a
+  name: semi-major axis of an orbit
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: m_X
+  name: apparent magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{X,1}
+  name: apparent magnitude of the first star in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{X,2}
+  name: apparent magnitude of the second star in the band X
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_V
+  name: apparent magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,1}
+  name: apparent magnitude of the first star in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,2}
+  name: apparent magnitude of the second star in the band V
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_B
+  name: apparent magnitude in the band B
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: N
+  name: number of stars
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: \alpha
+  name: half angle of a cone of light
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: \ell
+  name: length of a source of light
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+# A1 chapter 4, sections 03 and 04 (part B)
+- symbol: D
+  name: diameter of the aperture
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: m
+  name: magnitude of a star
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: f
+  name: focal length of the objective
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: f_e
+  name: focal length of the eyepiece
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: M
+  name: magnification of a telescope
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: a
+  name: width of a slit
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: \theta
+  name: angle of a star from the axis of the telescope
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: x
+  name: variable of the Airy pattern, pi D sin(theta)/lambda
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: u
+  name: angle in units of lambda/D, D sin(theta)/lambda
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: J_1
+  name: Bessel function of order one
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: I
+  name: intensity in the image of a star
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: I_0
+  name: intensity at the centre of the image of a star
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/04-light-and-telescopes
+- symbol: \theta_\mathrm{R}
+  name: Rayleigh limit
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: \theta_\mathrm{s}
+  name: width of the image of a star in seeing
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: r_0
+  name: Fried parameter
+  dim: L
+  unit: m
+  home: A1/04-light-and-telescopes
+- symbol: B
+  name: baseline of an interferometer
+  dim: L
+  unit: m
+# A1 chapter 4, lab (part D)
+- symbol: X
+  name: airmass
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: z
+  name: angle from the zenith
+  dim: 1
+  unit: rad
+  home: A1/04-light-and-telescopes
+- symbol: k
+  name: dimming by the air per airmass, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: m_{V,0}
+  name: magnitude in the band V above the air
+  dim: 1
+  unit: 1
+  home: A1/04-light-and-telescopes
+- symbol: E_\mathrm{v}
+  name: illuminance
+  dim: L^-2 J
+  unit: lx
+  home: A1/04-light-and-telescopes
+# A1 chapter 4, section 05 (part C)
+- symbol: \Sigma
+  name: mass of the air above a unit area
+  dim: L^-2 M
+  unit: kg/m^2
+  home: A1/04-light-and-telescopes
+- symbol: \kappa
+  name: mass attenuation coefficient
+  dim: L^2 M^-1
+  unit: m^2/kg
+  home: A1/04-light-and-telescopes
+- symbol: p
+  name: pressure
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: A1/04-light-and-telescopes
 - symbol: I
   name: electric current
   dim: I

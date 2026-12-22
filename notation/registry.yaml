@@ -226,6 +226,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the angular size
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the angle of a star from the axis of the telescope
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -309,6 +312,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of a grain of sand; the diameter of the image of the Sun
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the distance to an object; in an exercise, the diameter of the exit pupil
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -324,6 +330,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the intensity of a sound
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the intensity in the image of a star
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -431,6 +440,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a grain of sand; the magnitude of a star
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the magnitude of a star
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -524,6 +536,9 @@ symbols:
         meaning: the length of a zigzag of a knuckleball
       - scope: F3/05-gradient
         meaning: the thermal conductivity
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the wavelength
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -546,6 +561,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the water that one person uses at home in a day
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the angle in units of lambda/D, D sin(theta)/lambda
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -696,6 +714,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a planet, a moon or a star
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the magnification of a telescope
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -789,6 +810,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the slope of the fit of $\gamma - 1$ against $K$
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the distance of an image from the axis in the focal plane
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -843,6 +867,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the reference intensity, $10^{-12}$ W/m²
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the intensity at the centre of the image of a star
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -870,6 +897,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power law; the size of a pinhole
+      # A1 chapter 4, section 05 (part C)
+      - scope: A1/04-light-and-telescopes
+        meaning: the pressure of the air
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -883,6 +913,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the number of people of a city or an area
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the power that an aperture collects
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -968,6 +1001,35 @@ symbols:
   - latex: 'h_\odot'
     macro: 'h_\odot'
     meaning: the range of the tide from the Sun
+    volume: A1
+  # A1 chapter 4, sections 03 and 04 (part B)
+  - latex: 'F'
+    macro: 'F'
+    meaning: the flux of starlight at the aperture
+    volume: A1
+  - latex: 'D'
+    macro: 'D'
+    meaning: the diameter of the aperture of a telescope
+    volume: A1
+  - latex: 'f_e'
+    macro: 'f_e'
+    meaning: the focal length of the eyepiece
+    volume: A1
+  - latex: 'J_1'
+    macro: 'J_1'
+    meaning: the Bessel function of order one
+    volume: A1
+  - latex: '\theta_\mathrm{R}'
+    macro: '\theta_\mathrm{R}'
+    meaning: the Rayleigh limit of an aperture
+    volume: A1
+  - latex: '\theta_\mathrm{s}'
+    macro: '\theta_\mathrm{s}'
+    meaning: the width of the image of a star in seeing
+    volume: A1
+  - latex: 'r_0'
+    macro: 'r_0'
+    meaning: the Fried parameter of the air
     volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
@@ -1109,6 +1171,14 @@ symbols:
         meaning: 'the sine of half the amplitude, $\sin(\theta_0/2)$'
       - scope: F3/10-matrices
         meaning: the condition number
+      # A1 chapter 4, section 05 (part C)
+      - scope: A1/04-light-and-telescopes
+        meaning: the mass attenuation coefficient of the air
+  # A1 chapter 4, section 05 (part C)
+  - latex: '\Sigma'
+    macro: '\Sigma'
+    meaning: the mass of the air above a unit area, the column of air
+    volume: A1
   - latex: 'm_\mathrm{a}'
     macro: 'm_\mathrm{a}'
     meaning: the added mass of a body in a fluid
@@ -1197,6 +1267,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the coefficient of a number in scientific notation
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the width of a slit
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1753,6 +1826,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: a positive quantity
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the variable pi D sin(theta)/lambda of the Airy pattern
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -1840,6 +1916,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the factor of uncertainty, $\mathrm{e}^{s}$
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the focal length of the objective
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -2014,6 +2093,10 @@ symbols:
     macro: 'B'
     meaning: Balmer's constant
     volume: Q1
+    local:
+      # A1 chapter 4, sections 03 and 04 (part B)
+      - scope: A1/04-light-and-telescopes
+        meaning: the baseline of an interferometer
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
