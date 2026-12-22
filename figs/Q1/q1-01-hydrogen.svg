@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.83pt" height="140.59pt" viewBox="0 0 377.83 140.59">
 <!-- figure q1-01-hydrogen from figs/Q1/q1-01-hydrogen.py, function hydrogen; fig:cri-hydrogen -->
-<metadata id="m3-figure">{"name": "q1-01-hydrogen", "source": "figs/Q1/q1-01-hydrogen.py", "function": "hydrogen", "labels": ["fig:cri-hydrogen"], "sha256": "e3b99d91ea46dfd1d2310beae505612da875626fbbf9476a396e5a06ab8b63bb", "alt": "A plot of C V over R of hydrogen gas against the temperature on a log axis from 10 K to 3000 K. Dashed horizontal lines mark 3 halves, 5 halves and 7 halves. Points from the NIST WebBook below 300 K and from the JANAF tables above 300 K. The curve is flat at 1.5 up to about 60 K, rises to near 2.5 between 100 K and 400 K, stays near 2.5 to about 1000 K, and rises towards 3.5 at 3000 K. Labels name the plateaus: translation only, plus rotation, plus vibration."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-hydrogen", "source": "figs/Q1/q1-01-hydrogen.py", "function": "hydrogen", "labels": ["fig:cri-hydrogen"], "sha256": "36dddc28c68142aab3f607d15a76a4f81caeb09f17a9688511310ddf1e2718c4", "alt": "A plot of C V over R of hydrogen gas against the temperature on a log axis from 10 K to 3000 K. Dashed horizontal lines mark 3 halves, 5 halves and 7 halves. Points from the NIST WebBook below 300 K and from the JANAF tables above 300 K. The curve is flat at 1.5 up to about 60 K, rises to near 2.5 between 100 K and 400 K, stays near 2.5 to about 1000 K, and rises towards 3.5 at 3000 K. Labels name the plateaus: translation only, plus rotation, plus vibration."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

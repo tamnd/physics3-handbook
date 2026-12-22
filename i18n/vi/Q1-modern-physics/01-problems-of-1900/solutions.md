@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/01-problems-of-1900/solutions.md
-source_hash: "ae352071"
+source_hash: "8514ceb5"
 translator: agent
 reviewed_by: ""
 ---
@@ -192,4 +192,32 @@ Khoảng $\qty{8e9}{J}$, bằng nhiệt khi đốt khoảng 300 kg than.
 
 ::: solution exr:cri-radium-life
 $\tau = 1600\ \mathrm{years}/\ln 2 = 2300$ năm $= \qty{7.3e10}{s}$. Tổng năng lượng là $P_0\tau = \qty{0.116}{W} \times \qty{7.3e10}{s} = \qty{8.5e9}{J}$. Một gam than cho $\qty{3e4}{J}$, nên rađi cho bằng $2{,}8 \times 10^5$ gam, khoảng 300 kg than. Phép ước lượng bỏ qua các sản phẩm phân rã của rađi, chúng toả thêm nhiệt.
+:::
+
+::: answer exr:cri-dvd-orders
+(a) $\qty{36.08}{°}$ và $\qty{51.49}{°}$. (b) Với $\qty{405}{nm}$: $\qty{14.66}{°}$, $\qty{30.41}{°}$ và $\qty{49.41}{°}$. Với $\qty{700}{nm}$: $\qty{25.94}{°}$, $\qty{61.04}{°}$ và không có bậc ba. (c) Bậc hai từ $\qty{607.5}{nm}$ đến $\qty{700}{nm}$ chồng lên bậc ba từ $\qty{405}{nm}$ đến $\qty{466.7}{nm}$.
+:::
+
+::: solution exr:cri-dvd-orders
+(a) $\sin\theta = \lambda/d$ cho $\sin\theta = 435{,}83/740 = 0{,}58896$, $\theta = \qty{36.08}{°}$, và $579{,}07/740 = 0{,}78253$, $\theta = \qty{51.49}{°}$. (b) $\sin\theta = n\lambda/d$ với $d = \qty{1600}{nm}$. Với $\qty{405}{nm}$ nó là $0{,}2531$, $0{,}5063$ và $0{,}7594$, nên $\theta = \qty{14.66}{°}$, $\qty{30.41}{°}$ và $\qty{49.41}{°}$. Với $\qty{700}{nm}$ nó là $0{,}4375$ và $0{,}8750$, nên $\theta = \qty{25.94}{°}$ và $\qty{61.04}{°}$; bậc ba sẽ cần $\sin\theta = 1{,}31$, và nó không tồn tại. (c) Bậc hai của $\qty{700}{nm}$, ở $\qty{61.04}{°}$, nằm xa hơn bậc ba của $\qty{405}{nm}$, ở $\qty{49.41}{°}$, nên hai bậc chồng lên nhau. Cùng một góc cần $2\lambda_2 = 3\lambda_3$. Bậc ba bắt đầu ở $\lambda_3 = \qty{405}{nm}$, ứng với $\lambda_2 = 3 \times 405/2 = \qty{607.5}{nm}$; bậc hai kết thúc ở $\lambda_2 = \qty{700}{nm}$, ứng với $\lambda_3 = 2 \times 700/3 = \qty{466.7}{nm}$. Trên một đĩa CD, màu cam và màu đỏ của bậc hai rơi vào màu tím và màu lam của bậc ba, và một vạch trong khoảng đó có hai bước sóng có thể. Đĩa DVD chỉ có bậc một trong vùng nhìn thấy, nên không có hai bậc nào chồng lên nhau, và các vạch của nó gần nhau hơn, nên bậc một trải ra trên một góc rộng hơn.
+:::
+
+::: answer exr:cri-lab-phosphor
+(a) $\qty{487.1}{nm}$. (b) $\sigma_\mathrm{fit} = \qty{0.73}{nm}$, hoặc $\qty{0.74}{nm}$ nếu không có các số hạng ngoài đường chéo; với sai số đọc, $\lambda = \qty{487.1(9)}{nm}$. (c) Đỉnh chỉ cách tâm $X_\mathrm{c}$ $51\ \mathrm{px}$. (d) Không.
+:::
+
+::: solution exr:cri-lab-phosphor
+(a) $x = 1549 - 1600 = -51\ \mathrm{px}$, và @eq:cri-calibration cho $\lambda = 496{,}48 + 0{,}18308 \times (-51) - 1{,}86 \times 10^{-5} \times 51^2 = \qty{487.09}{nm}$. (b) Với $\mathbf{J} = (1, x, x^2) = (1, -51, 2601)$, các số hạng trên đường chéo là $\sigma_0^2 = 0{,}5476$, $x^2\sigma_1^2 = 0{,}0012$ và $x^4\sigma_2^2 = \qty{0.0001}{nm^2}$. Các số hạng ngoài đường chéo là $2x\,r_{01}\sigma_0\sigma_1 = -0{,}0010$, $2x^2r_{02}\sigma_0\sigma_2 = -0{,}0147$ và $2x^3r_{12}\sigma_1\sigma_2 = \qty{0.0001}{nm^2}$. Tổng là $\qty{0.5333}{nm^2}$, nên $\sigma_\mathrm{fit} = \qty{0.73}{nm}$; các số hạng trên đường chéo cho $\qty{0.5489}{nm^2}$ và $\qty{0.74}{nm}$. Độ dốc là $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x = 0{,}1850\ \mathrm{nm/px}$, nên sai số đọc $3\ \mathrm{px}$ thêm $\qty{0.555}{nm}$. Hai phần độc lập với nhau, và $\sqrt{0{,}5333 + 0{,}555^2}\ \mathrm{nm} = \qty{0.92}{nm}$: $\lambda = \qty{487.1(9)}{nm}$. (c) Gần tâm, $x$ nhỏ, nên mọi số hạng có $x$ đều nhỏ và $\sigma_0^2$ quyết định kết quả. Hệ số tương quan lớn $r_{02}$ đi vào qua $2x^2$, ở đây là $5202$ và với đèn LED ở $x = -236\ \mathrm{px}$ là $111\,392$. (d) Không. Đỉnh của một bột huỳnh quang là một dải, không phải một vạch nhọn của một nguyên tử, bước sóng của nó phụ thuộc vào hãng sản xuất đèn, và không bảng nào cho nó chính xác hơn vài nanômét. Một vạch của phép hiệu chuẩn cần một bước sóng được biết rõ hơn số đọc.
+:::
+
+::: answer exr:cri-lab-extrapolate
+(a) $F = 2900\ \mathrm{px}$ và $X_0 = 1998\ \mathrm{px}$. (b) $\qty{423.0}{nm}$ và $\qty{677.5}{nm}$: mô hình khớp với phép khớp ở đầu lam, và phép khớp dài hơn $\qty{18}{nm}$ ở đầu đỏ. (c) Đầu lam nằm giữa các vạch của phép hiệu chuẩn còn đầu đỏ thì không.
+:::
+
+::: hint exr:cri-lab-extrapolate
+Viết mô hình cho hai vạch rồi trừ cho nhau: hiệu của hai vị trí cho $F$. Với (b), hãy đảo mô hình, $\theta = \qty{50}{°} + \arctan((X - X_0)/F)$, và dùng @eq:cri-grating.
+:::
+
+::: solution exr:cri-lab-extrapolate
+(a) @eq:cri-grating cho $\theta = \arcsin(404{,}66/740) = \qty{33.150}{°}$ và $\arcsin(579{,}07/740) = \qty{51.493}{°}$, nên $\tan(\theta - \qty{50}{°}) = -0{,}30286$ và $0{,}026056$. Hiệu của hai vị trí cho $F = (2074 - 1120)/(0{,}026056 + 0{,}30286) = 2900{,}4\ \mathrm{px}$, rồi $X_0 = 1120 + 2900{,}4 \times 0{,}30286 = 1998{,}4\ \mathrm{px}$. (b) Tại $X = 2846\ \mathrm{px}$, $\theta - \qty{50}{°} = \arctan(847{,}6/2900{,}4) = \qty{16.290}{°}$, nên $\theta = \qty{66.290}{°}$ và $\lambda = 740 \sin\theta = \qty{677.5}{nm}$. Tại $X = 1214\ \mathrm{px}$, $\theta = \qty{34.866}{°}$ và $\lambda = \qty{423.0}{nm}$. Hàm bậc hai cho $\qty{423.0}{nm}$ và $\qty{695.7}{nm}$. (c) Tại $X = 1214\ \mathrm{px}$, phép khớp nội suy giữa các vạch, nơi các phần dư của nó nhỏ hơn $\qty{0.6}{nm}$. Tại $X = 2846\ \mathrm{px}$, nó ngoại suy xa hơn vạch cuối $772\ \mathrm{px}$, và một hàm bậc hai không thể bám theo hàm tang và hàm sin của đường cong thật ở đó. Ngược lại, mô hình giả thiết rằng ánh sáng tới vuông góc với cách tử, rằng camera quay đúng $\qty{50}{°}$ và rằng thấu kính của nó không làm cong đường thẳng nào; trong hộp của bạn không điều nào trong số đó được biết. Trước khi tin mô hình, hãy thử nó trên một vạch đã biết ở vùng đỏ, như vạch neon ở $\qty{640.2}{nm}$ của một đèn báo neon.
 :::

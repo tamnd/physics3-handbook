@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.52pt" height="99.76pt" viewBox="0 0 379.52 99.76">
 <!-- figure q1-01-spectra from figs/Q1/q1-01-spectra.py, function spectra; fig:cri-spectra -->
-<metadata id="m3-figure">{"name": "q1-01-spectra", "source": "figs/Q1/q1-01-spectra.py", "function": "spectra", "labels": ["fig:cri-spectra"], "sha256": "c875958270fee0c422af13910a0244c83a92077c1538d19289fed1d11869a3e9", "alt": "Two horizontal strips of line spectra against the wavelength from 380 nm to 700 nm. The upper strip, hydrogen, has lines at 656, 486, 434 and 410 nm and more lines crowding together towards 380 nm. The lower strip, mercury, has lines at 405, 408, 436, 546, 577 and 579 nm and a few weaker lines. The height of each line shows its relative intensity on a log scale."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-spectra", "source": "figs/Q1/q1-01-spectra.py", "function": "spectra", "labels": ["fig:cri-spectra"], "sha256": "cc17d7cdc9e196ae0a4c792d4580b6fa388e53ccde595eed1071ad4e67904217", "alt": "Two horizontal strips of line spectra against the wavelength from 380 nm to 700 nm. The upper strip, hydrogen, has lines at 656, 486, 434 and 410 nm and more lines crowding together towards 380 nm. The lower strip, mercury, has lines at 405, 408, 436, 546, 577 and 579 nm and a few weaker lines. The height of each line shows its relative intensity on a log scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

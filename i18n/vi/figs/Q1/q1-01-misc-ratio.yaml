@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-misc-ratio.py in Vietnamese.
+'$\text{ratio}$': '$\text{tỉ số}$'
+'FIRAS': 'FIRAS'
+'A plot of the ratio of the Rayleigh-Jeans law at 2.725 K to the spectrum of the cosmic microwave background, on a log scale from 1 to 10 000, against the frequency on a log scale from 1 to 1000 GHz. A curve rises from near 1 at 1 GHz, through 1.04 at 4.08 GHz and 1.93 at 68 GHz, and grows fast above 100 GHz. The FIRAS points lie on the curve from 68 to about 640 GHz. Two marks show 1.42 and 4.08 GHz.': 'Đồ thị tỉ số giữa định luật Rayleigh-Jeans ở 2,725 K và phổ của bức xạ phông vi sóng vũ trụ, theo thang logarit từ 1 đến 10 000, theo tần số trên thang logarit từ 1 đến 1000 GHz. Một đường cong tăng từ gần 1 tại 1 GHz, qua 1,04 tại 4,08 GHz và 1,93 tại 68 GHz, và tăng nhanh trên 100 GHz. Các điểm FIRAS nằm trên đường cong từ 68 đến khoảng 640 GHz. Hai vạch đánh dấu 1,42 và 4,08 GHz.'

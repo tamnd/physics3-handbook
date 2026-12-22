@@ -2768,6 +2768,34 @@ entries:
     vi: bức xạ phông vi sóng vũ trụ
     home: Q1
     source: university textbooks
+  - en: diffraction grating
+    vi: cách tử nhiễu xạ
+    home: Q1
+    source: university textbooks
+    note: Short form cách tử.
+  - en: spectrometer
+    vi: máy quang phổ
+    home: Q1
+    source: university textbooks
+  - en: order of a grating
+    vi: bậc của cách tử
+    home: Q1
+    source: university textbooks
+    note: The whole number n of d sin(theta) = n lambda.
+  - en: phosphor
+    vi: bột huỳnh quang
+    home: Q1
+    source: university textbooks
+    note: The coating of a fluorescent lamp or of a white LED.
+  - en: covariance matrix
+    vi: ma trận hiệp phương sai
+    home: Q1
+    source: university textbooks
+  - en: extrapolation
+    vi: phép ngoại suy
+    home: Q1
+    source: university textbooks
+    note: Its opposite, interpolation, is phép nội suy.
   # C1
   - en: crystal lattice
     vi: mạng tinh thể
