@@ -9,7 +9,7 @@ Everyone has dropped a ball and watched it bounce. Each box below names a common
 :::
 
 ::: misconception mis:bnc-e-fixed (Each ball has one coefficient of restitution)
-"A tennis ball has $e = 0.75$, and that is that." The coefficient of restitution belongs to the collision, not to the ball alone. It falls slowly as the speed of the bounce grows, it changes with the floor, and for a squash ball it changes much with the temperature (@sec:bnc-where-energy-goes). The lab measures $e$ of one ball at several bounce speeds and at three temperatures (@sec:bnc-sound-lab).
+"A tennis ball has $e = 0.75$, and that is that." The coefficient of restitution belongs to the collision, not to the ball by itself. It falls slowly as the speed of the bounce grows, it changes with the floor, and for a squash ball it changes much with the temperature (@sec:bnc-where-energy-goes). The lab measures $e$ of one ball at several bounce speeds and at three temperatures (@sec:bnc-sound-lab).
 :::
 
 ::: misconception mis:bnc-same-height (A good ball bounces to the same height each time)

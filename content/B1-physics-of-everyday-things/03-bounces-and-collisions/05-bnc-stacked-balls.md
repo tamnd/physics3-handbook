@@ -2,7 +2,7 @@
 title: Stacked balls
 ---
 
-Hold a ping-pong ball on top of a basketball and drop the two together. The basketball bounces from the floor and at once hits the ping-pong ball, which still moves down. The small ball flies up far above the height of the drop. M1 has this experiment as an exercise for elastic collisions of points: in the limit of a very light top ball it leaves at three times its speed of arrival and rises to nine times the height of the drop (M1, Chapter 7). Here we add the losses of real balls and the drag of the air.
+Hold a ping-pong ball on top of a basketball and drop the two together. The basketball bounces from the floor and at once hits the ping-pong ball, which still moves down. The small ball flies up far above the height of the drop. M1 has this experiment as an exercise for elastic collisions of points: in the limit of a top ball with almost no mass it leaves at three times its speed of arrival and rises to nine times the height of the drop (M1, Chapter 7). Here we add the losses of real balls and the drag of the air.
 
 ::: figure fig:bnc-stack {fig=b1-03-stack width=1}
 Two stacked balls in three frames. (a) The balls fall together and reach the floor at the speed $v$. (b) The large ball has bounced from the floor and moves up at $ev$; the small ball still moves down at $v$. (c) After their collision the small ball moves up fast and the large ball moves up slowly. A small gap between the balls is drawn to show the order of the collisions.
@@ -51,11 +51,11 @@ Try the experiment outdoors and the ping-pong ball rises a few metres, not nine.
 - *The order of the collisions.* A basketball stays on the floor for some milliseconds. The ping-pong ball may hit it before it has left the floor. Then the three bodies push on each other at once, and the simple sum of two collisions does not hold.
 - *The aim.* The balls must be exactly one above the other. A small offset sends the top ball off to the side, and some of its speed goes along the ground.
 
-The height of a rise with drag is @eq:bnc-rise-drag of @sec:bnc-measuring-e, with the speed $v_0$ at the start of the rise in place of $u$. For the elastic ping-pong ball of @ex:bnc-pingpong, $v_0 = \qty{13.21}{m/s}$ and $v_0^2/v_t^2 = 2.485$, so $H = \qty{3.579}{m} \times \ln 3.485 = \qty{4.47}{m}$. The air takes half of the height. With $e = 0.8$ and the air, $v_0 = \qty{9.86}{m/s}$ and $H = \qty{3.11}{m}$. The order of the collisions and the aim take more height still.
+The height of a rise with drag is @eq:bnc-rise-drag of @sec:bnc-measuring-e, with the speed $v_0$ at the start of the rise in place of $v'$. For the elastic ping-pong ball of @ex:bnc-pingpong, $v_0 = \qty{13.21}{m/s}$ and $v_0^2/v_t^2 = 2.485$, so $H = \qty{3.579}{m} \times \ln 3.485 = \qty{4.47}{m}$. The air takes half of the height. With $e = 0.8$ and the air, $v_0 = \qty{9.86}{m/s}$ and $H = \qty{3.11}{m}$. The order of the collisions and the aim take more height still.
 
 ## Three balls
 
-Put a third, still smaller ball on top. In the limit of very small mass ratios and elastic balls, the middle ball leaves at $3v$, and it meets the top ball, which still moves down at $v$. Their relative speed is $4v$, so the top ball leaves at $3v + 4v = 7v$ and rises to $49h$. With $n$ balls the top one leaves at $(2^n - 1)v$. The losses of real balls grow with each collision, so a real stack of three balls does far less than $49h$.
+Put a third, still smaller ball on top. In the limit of mass ratios near zero and elastic balls, the middle ball leaves at $3v$, and it meets the top ball, which still moves down at $v$. Their relative speed is $4v$, so the top ball leaves at $3v + 4v = 7v$ and rises to $49h$. With $n$ balls the top one leaves at $(2^n - 1)v$. The losses of real balls grow with each collision, so a real stack of three balls does far less than $49h$.
 
 The stack shows how a large, slow body can pass its speed to a small one. The large body moves on at nearly its old speed, and the small one leaves at the speed of the large one plus the relative speed reversed. The same rule of the relative speed sets the speed of a ball that leaves a moving bat or racket, which @sec:bnc-bats-and-rackets treats.
 

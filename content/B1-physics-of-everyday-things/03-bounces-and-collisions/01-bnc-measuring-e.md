@@ -24,7 +24,7 @@ The range of the coefficient of restitution $e$ that the drop test of each sport
 
 Three things in the table need a comment.
 
-First, $e$ is not a property of the ball alone. It belongs to the pair of the ball and the surface. A tennis ball on concrete keeps more of its energy than the same ball on a soft court, because the court also deforms and does not give all of its energy back. For this reason each rule names its surface. A ping-pong ball is tested on a block of steel, which hardly deforms, so the test measures the ball.
+First, $e$ is not a property of the ball by itself. It belongs to the pair of the ball and the surface. A tennis ball on concrete keeps more of its energy than the same ball on a soft court, because the court also deforms and does not give all of its energy back. For this reason each rule names its surface. A ping-pong ball is tested on a block of steel, which hardly deforms, so the test measures the ball.
 
 Second, the fraction of the kinetic energy that a ball keeps is $e^2 = h_1/h_0$, the ratio of the heights. A ping-pong ball that passes the test keeps $79$ to $85$ percent of its energy at a bounce. A tennis ball keeps $53$ to $58$ percent. A cold squash ball may keep as little as $12$ percent, and the rule asks for nothing more. Where the rest goes is the subject of @sec:bnc-where-energy-goes.
 
@@ -45,12 +45,12 @@ The factor $\frac12$ comes from the square root: a relative error of $2$ percent
 ::: derivation der:bnc-drag-drop (The fall and the rise with drag)
 Take the drag of @eq:kck-drag-length, with $v_t^2 = g L_\mathrm{D}$ by @eq:kck-drag-length-vt. On the way down the drag acts up and the weight acts down, so $\mathrm{d}v/\mathrm{d}t = g(1 - v^2/v_t^2)$, with $v$ the speed downward. Write $\mathrm{d}v/\mathrm{d}t = v\,\mathrm{d}v/\mathrm{d}y$, with $y$ the distance fallen, and integrate from rest at $y = 0$ to the speed $v$ at $y = h_0$. The ball reaches the floor at the speed
 $$ v^2 = v_t^2\left(1 - \mathrm{e}^{-2gh_0/v_t^2}\right) . $$ {#eq:bnc-fall-drag}
-On the way up both forces act down, so $\mathrm{d}v/\mathrm{d}t = -g(1 + v^2/v_t^2)$. Integrate in the same way from the speed $u$ at the floor to the speed $0$ at the top. The ball rises to
-$$ h_1 = \frac{v_t^2}{2g}\,\ln\!\left(1 + \frac{u^2}{v_t^2}\right) . $$ {#eq:bnc-rise-drag}
-For speeds far below $v_t$, the exponential and the logarithm are close to their first terms, and the two results become $v^2 = 2gh_0$ and $h_1 = u^2/(2g)$, the motion with no air.
+On the way up both forces act down, so $\mathrm{d}v/\mathrm{d}t = -g(1 + v^2/v_t^2)$. Integrate in the same way from the speed $v'$ at the floor to the speed $0$ at the top. The ball rises to
+$$ h_1 = \frac{v_t^2}{2g}\,\ln\!\left(1 + \frac{v'^2}{v_t^2}\right) . $$ {#eq:bnc-rise-drag}
+For speeds far below $v_t$, the exponential and the logarithm are close to their first terms, and the two results become $v^2 = 2gh_0$ and $h_1 = v'^2/(2g)$, the motion with no air.
 :::
 
-The bounce turns the speed $v$ into $u = ev$. To find $e$ from a test with drag, find $v$ from $h_0$ by @eq:bnc-fall-drag, solve @eq:bnc-rise-drag for the speed $u$ that gives the measured $h_1$, and take the ratio $u/v$.
+The bounce turns the speed $v$ into $v' = ev$. To find $e$ from a test with drag, find $v$ from $h_0$ by @eq:bnc-fall-drag, solve @eq:bnc-rise-drag for the speed $v'$ that gives the measured $h_1$, and take the ratio $v'/v$.
 
 ::: example ex:bnc-pingpong-test (The drop test of a ping-pong ball)
 A ping-pong ball is dropped from $h_0 = (305 \pm 1)\ \mathrm{mm}$ onto a steel block, and a video gives the top of its bounce at $h_1 = (250 \pm 3)\ \mathrm{mm}$. (a) Find $e$ with no air and its uncertainty. (b) Find $e$ with the drag of a ball of terminal speed $v_t = \qty{8.38}{m/s}$. Is the change larger than the uncertainty?
@@ -61,11 +61,11 @@ A ping-pong ball is dropped from $h_0 = (305 \pm 1)\ \mathrm{mm}$ onto a steel b
 $$ \frac{\sigma_e}{e} = \frac12\sqrt{0.0120^2 + 0.0033^2} = 0.0062 , \qquad e = 0.905 \pm 0.006 . $$
 (b) Here $v_t^2 = \qty{70.22}{m^2/s^2}$ and $2gh_0/v_t^2 = 0.0852$. By @eq:bnc-fall-drag the ball reaches the block at
 $$ v = \qty{8.38}{m/s} \times \sqrt{1 - \mathrm{e}^{-0.0852}} = \qty{2.395}{m/s} , $$
-a little less than $\sqrt{2gh_0} = \qty{2.446}{m/s}$. Solve @eq:bnc-rise-drag for $u$: $u = v_t\sqrt{\mathrm{e}^{2gh_1/v_t^2} - 1}$. With $2gh_1/v_t^2 = 0.0698$ this gives $u = \qty{2.254}{m/s}$, more than the $\qty{2.215}{m/s}$ that would reach $\qty{250}{mm}$ with no air. Then
-$$ e = \frac{u}{v} = \frac{\qty{2.254}{m/s}}{\qty{2.395}{m/s}} = 0.941 . $$
+a little less than $\sqrt{2gh_0} = \qty{2.446}{m/s}$. Solve @eq:bnc-rise-drag for $v'$: $v' = v_t\sqrt{\mathrm{e}^{2gh_1/v_t^2} - 1}$. With $2gh_1/v_t^2 = 0.0698$ this gives $v' = \qty{2.254}{m/s}$, more than the $\qty{2.215}{m/s}$ that would reach $\qty{250}{mm}$ with no air. Then
+$$ e = \frac{v'}{v} = \frac{\qty{2.254}{m/s}}{\qty{2.395}{m/s}} = 0.941 . $$
 The drag raises $e$ by $0.036$, six times the uncertainty of part (a).
 
-*Check.* With $e = 0.941$ and no drag on the way up, the ball would rise to $u^2/(2g) = \qty{259}{mm}$. The drag on the way up takes $\qty{9}{mm}$ of this, and the drag on the way down takes the rest of the difference from $\qty{305}{mm} \times 0.941^2 = \qty{270}{mm}$.
+*Check.* With $e = 0.941$ and no drag on the way up, the ball would rise to $v'^2/(2g) = \qty{259}{mm}$. The drag on the way up takes $\qty{9}{mm}$ of this, and the drag on the way down takes the rest of the difference from $\qty{305}{mm} \times 0.941^2 = \qty{270}{mm}$.
 :::
 
 So the ITTF band of $240$ to $\qty{260}{mm}$ means $e$ from $0.921$ to $0.960$ on steel, not $0.887$ to $0.923$. @fig:bnc-drag-test shows the height of the bounce against $e$ with and without the air. A basketball dropped from $\qty{1.8}{m}$ has a value of $2gh_0/v_t^2$ close to that of the ping-pong ball, so its drop test needs the same care. A tennis ball reaches a higher speed, but its terminal speed is higher too; the exercises ask you to check how much the air changes its $e$.

@@ -15,7 +15,7 @@ title: Solutions
 ::: answer chk:bnc-measuring-e
 1. $e = \sqrt{1060/1800} = 0.767$, and it keeps $e^2 = 0.589$ of its kinetic energy.
 2. By @eq:bnc-e-heights-unc, $\frac12\sqrt{2^2 + 0.5^2}$ percent, which is $1.0$ percent.
-3. Smaller. The drag slows the ball on the way down, so it hits the floor slower than $\sqrt{2gh_0}$, and it slows the ball on the way up, so it stops below $u^2/(2g)$. Both make $h_1$ smaller than $e^2 h_0$.
+3. Smaller. The drag slows the ball on the way down, so it hits the floor slower than $\sqrt{2gh_0}$, and it slows the ball on the way up, so it stops below $v'^2/(2g)$. Both make $h_1$ smaller than $e^2 h_0$.
 :::
 
 ::: answer chk:bnc-where-energy-goes
@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:bnc-bats-and-rackets
 1. $q_\mathrm{c} = \frac23 L = \qty{0.80}{m}$ from the held end.
-2. For $q < q_\mathrm{c}$ the factor $m h q/I_\mathrm{P}$ in @eq:bnc-hand-impulse is less than 1, so $J_\mathrm{P}$ is opposite to $J$. The hand pushes against the push of the ball, so the handle pushes on the hand in the direction in which the ball pushes the bat.
+2. For $q < q_\mathrm{c}$ the factor $m d q/I_\mathrm{P}$ in @eq:bnc-hand-impulse is less than 1, so $J_\mathrm{P}$ is opposite to $J$. The hand pushes against the push of the ball, so the handle pushes on the hand in the direction in which the ball pushes the bat.
 3. At a node the bat does not move in this mode. The ball pushes on a point that stays still, so it does no work on the mode and gives it no energy. Little vibration reaches the hands.
 :::
 
@@ -59,7 +59,7 @@ title: Solutions
 :::
 
 ::: solution exr:bnc-height-unc
-(a) $e = \sqrt{31/254.0} = 0.3494$. The relative errors are $1/31 = 0.0323$ and $0.5/254.0 = 0.0020$, so by @eq:bnc-e-heights-unc $\sigma_e/e = \frac12\sqrt{0.0323^2 + 0.0020^2} = 0.0162$ and $\sigma_e = 0.0056$. (b) The lowest $e$ that the rule allows is $\sqrt{0.12} = 0.3464$. The measured $e$ is $0.0029$ above it, which is $0.52\,\sigma_e$. A true $e$ below the limit would give a reading this high quite often, so the test cannot tell whether the ball passes. (c) The rule asks for $h_1 \ge 0.12\,h_0 = \qty{30.48}{cm}$, with the uncertainty $0.12 \times \qty{0.5}{cm} = \qty{0.06}{cm}$. The difference $h_1 - 0.12\,h_0 = \qty{0.52}{cm}$ must be at least twice its standard uncertainty, so $\sqrt{\sigma_1^2 + (\qty{0.06}{cm})^2} \le \qty{0.26}{cm}$, which gives $\sigma_1 \le \qty{0.25}{cm}$.
+(a) $e = \sqrt{31/254.0} = 0.3494$. The relative errors are $1/31 = 0.0323$ and $0.5/254.0 = 0.0020$, so by @eq:bnc-e-heights-unc $\sigma_e/e = \frac12\sqrt{0.0323^2 + 0.0020^2} = 0.0162$ and $\sigma_e = 0.0056$. (b) The lowest $e$ that the rule allows is $\sqrt{0.12} = 0.3464$. The measured $e$ is $0.0029$ above it, which is $0.52\,\sigma_e$. A true $e$ below the limit often gives a reading this high, so the test cannot tell whether the ball passes. (c) The rule asks for $h_1 \ge 0.12\,h_0 = \qty{30.48}{cm}$, with the uncertainty $0.12 \times \qty{0.5}{cm} = \qty{0.06}{cm}$. The difference $h_1 - 0.12\,h_0 = \qty{0.52}{cm}$ must be at least twice its standard uncertainty, so $\sqrt{\sigma_1^2 + (\qty{0.06}{cm})^2} \le \qty{0.26}{cm}$, which gives $\sigma_1 \le \qty{0.25}{cm}$.
 :::
 
 ::: answer exr:bnc-squash-model
@@ -91,7 +91,7 @@ Write $F_0 = \qty{250}{N}$ and $X = \qty{8}{mm}$. (a) The work of the squash is 
 :::
 
 ::: solution exr:bnc-squash-cooling
-(a) By @ex:bnc-squash-warm each hit loses $\qty{8.613}{J}$. At 30 hits a minute, one hit every $\qty{2}{s}$, the mean power is $P = \qty{8.613}{J}/\qty{2}{s} = \qty{4.307}{W}$. (b) The ball stops warming when it gives heat to the air as fast as it gains it: $K\,\Delta T = P$, so $\Delta T = \qty{4.307}{W}/\qty{0.20}{W/K} = \qty{21.53}{K}$, and the ball reaches $\qty{44.5}{°C}$. (c) With $\Delta T = T - T_\mathrm{air}$ the equation is $mc\,\mathrm{d}\Delta T/\mathrm{d}t = P - K\Delta T$. From $\Delta T = 0$ at $t = 0$ its solution is $\Delta T = (P/K)\left(1 - \mathrm{e}^{-t/\tau}\right)$ with $\tau = mc/K$. Here $mc = \qty{0.024}{kg} \times \qty{1880}{J/(kg K)} = \qty{45.12}{J/K}$ and $\tau = \qty{225.6}{s}$. The rise reaches $\qty{15}{K}$ at $t = -\tau\ln(1 - 15/21.53) = \qty{225.6}{s} \times 1.193 = \qty{269}{s}$. (d) As the ball warms, $e$ grows and each hit loses less energy, so $P$ falls. The ball warms more slowly than the model says, and its steady rise is less than $\qty{21.5}{K}$.
+(a) By @ex:bnc-squash-warm each hit loses $\qty{8.613}{J}$. At 30 hits a minute, one hit every $\qty{2}{s}$, the mean power is $P = \qty{8.613}{J}/\qty{2}{s} = \qty{4.307}{W}$. (b) The ball stops warming when it gives heat to the air as fast as it gains it: $\beta\,\Delta T = P$, so $\Delta T = \qty{4.307}{W}/\qty{0.20}{W/K} = \qty{21.53}{K}$, and the ball reaches $\qty{44.5}{°C}$. (c) With $\Delta T = T - T_\mathrm{air}$ the equation is $mc\,\mathrm{d}\Delta T/\mathrm{d}t = P - \beta\Delta T$. From $\Delta T = 0$ at $t = 0$ its solution is $\Delta T = (P/\beta)\left(1 - \mathrm{e}^{-t/t_0}\right)$ with the time constant $t_0 = mc/\beta$. Here $mc = \qty{0.024}{kg} \times \qty{1880}{J/(kg K)} = \qty{45.12}{J/K}$ and $t_0 = \qty{225.6}{s}$. The rise reaches $\qty{15}{K}$ at $t = -t_0\ln(1 - 15/21.53) = \qty{225.6}{s} \times 1.193 = \qty{269}{s}$. (d) As the ball warms, $e$ grows and each hit loses less energy, so $P$ falls. The ball warms more slowly than the model says, and its steady rise is less than $\qty{21.5}{K}$.
 :::
 
 ::: answer exr:bnc-tennis-drag
@@ -99,7 +99,7 @@ Write $F_0 = \qty{250}{N}$ and $X = \qty{8}{mm}$. (a) The work of the squash is 
 :::
 
 ::: solution exr:bnc-tennis-drag
-(a) The area is $A = \pi (\qty{0.0335}{m})^2 = \qty{3.526e-3}{m^2}$, and $v_t = \sqrt{2mg/(\rho C_\mathrm{D} A)} = \qty{22.06}{m/s}$. Then $2gh_0/v_t^2 = 0.1024$, and by @eq:bnc-fall-drag $v = \qty{22.06}{m/s} \times \sqrt{1 - \mathrm{e}^{-0.1024}} = \qty{6.882}{m/s}$. With no air the speed is $\sqrt{2gh_0} = \qty{7.059}{m/s}$. (b) As in @ex:bnc-pingpong-test, $u = v_t\sqrt{\mathrm{e}^{2gh_1/v_t^2} - 1}$. For $h_1 = \qty{1.3462}{m}$ this is $\qty{5.210}{m/s}$, so $e = 5.210/6.882 = 0.757$. For $h_1 = \qty{1.4732}{m}$ it is $\qty{5.457}{m/s}$ and $e = 0.793$. With no air the band gives $0.728$ to $0.762$. (c) For the basketball $v_t = \qty{20.91}{m/s}$, $2gh_0/v_t^2 = 0.0808$, and $v = \qty{5.825}{m/s}$ in place of $\qty{5.943}{m/s}$. The band gives $u = \qty{4.559}{m/s}$ to $\qty{4.671}{m/s}$, so $e = 0.783$ to $0.802$. The air raises $e$ by $0.029$ to $0.031$ for the tennis ball and by $0.024$ to $0.026$ for the basketball. For both balls the change is larger than the width of the band of the rule, so a test that leaves out the air is not exact.
+(a) The area is $A = \pi (\qty{0.0335}{m})^2 = \qty{3.526e-3}{m^2}$, and $v_t = \sqrt{2mg/(\rho C_\mathrm{D} A)} = \qty{22.06}{m/s}$. Then $2gh_0/v_t^2 = 0.1024$, and by @eq:bnc-fall-drag $v = \qty{22.06}{m/s} \times \sqrt{1 - \mathrm{e}^{-0.1024}} = \qty{6.882}{m/s}$. With no air the speed is $\sqrt{2gh_0} = \qty{7.059}{m/s}$. (b) As in @ex:bnc-pingpong-test, $v' = v_t\sqrt{\mathrm{e}^{2gh_1/v_t^2} - 1}$. For $h_1 = \qty{1.3462}{m}$ this is $\qty{5.210}{m/s}$, so $e = 5.210/6.882 = 0.757$. For $h_1 = \qty{1.4732}{m}$ it is $\qty{5.457}{m/s}$ and $e = 0.793$. With no air the band gives $0.728$ to $0.762$. (c) For the basketball $v_t = \qty{20.91}{m/s}$, $2gh_0/v_t^2 = 0.0808$, and $v = \qty{5.825}{m/s}$ in place of $\qty{5.943}{m/s}$. The band gives $v' = \qty{4.559}{m/s}$ to $\qty{4.671}{m/s}$, so $e = 0.783$ to $0.802$. The air raises $e$ by $0.029$ to $0.031$ for the tennis ball and by $0.024$ to $0.026$ for the basketball. For both balls the change is larger than the width of the band of the rule, so a test that leaves out the air is not exact.
 :::
 
 ::: answer exr:bnc-model-peak
@@ -131,7 +131,7 @@ Write $F_0 = \qty{250}{N}$ and $X = \qty{8}{mm}$. (a) The work of the squash is 
 :::
 
 ::: solution exr:bnc-racket-cop
-(a) The centre of mass is $h = \qty{0.33}{m} - \qty{0.10}{m} = \qty{0.23}{m}$ from the hand. By @eq:bnc-percussion, $q_\mathrm{c} = \qty{0.032}{kg m^2}/(\qty{0.34}{kg} \times \qty{0.23}{m}) = \qty{0.409}{m}$ from the hand, which is $\qty{0.509}{m}$ from the butt. (b) By the parallel axis theorem (M1, @eq:parallel-axis), $I_\mathrm{cm} = \qty{0.032}{kg m^2} - \qty{0.34}{kg} \times (\qty{0.23}{m})^2 = \qty{0.01401}{kg m^2}$. For a hand at $\qty{0.05}{m}$, $h = \qty{0.28}{m}$ and $I_\mathrm{P} = \qty{0.01401}{kg m^2} + \qty{0.34}{kg} \times (\qty{0.28}{m})^2 = \qty{0.04067}{kg m^2}$. Then $q_\mathrm{c} = \qty{0.04067}{kg m^2}/(\qty{0.34}{kg} \times \qty{0.28}{m}) = \qty{0.427}{m}$ from the hand, $\qty{0.477}{m}$ from the butt. The hand moved $\qty{5}{cm}$ toward the butt, and the centre of percussion moved $\qty{3.2}{cm}$ the same way, toward the hand.
+(a) The centre of mass is $d = \qty{0.33}{m} - \qty{0.10}{m} = \qty{0.23}{m}$ from the hand. By @eq:bnc-percussion, $q_\mathrm{c} = \qty{0.032}{kg m^2}/(\qty{0.34}{kg} \times \qty{0.23}{m}) = \qty{0.409}{m}$ from the hand, which is $\qty{0.509}{m}$ from the butt. (b) By the parallel axis theorem (M1, @eq:parallel-axis), $I_\mathrm{cm} = \qty{0.032}{kg m^2} - \qty{0.34}{kg} \times (\qty{0.23}{m})^2 = \qty{0.01401}{kg m^2}$. For a hand at $\qty{0.05}{m}$, $d = \qty{0.28}{m}$ and $I_\mathrm{P} = \qty{0.01401}{kg m^2} + \qty{0.34}{kg} \times (\qty{0.28}{m})^2 = \qty{0.04067}{kg m^2}$. Then $q_\mathrm{c} = \qty{0.04067}{kg m^2}/(\qty{0.34}{kg} \times \qty{0.28}{m}) = \qty{0.427}{m}$ from the hand, $\qty{0.477}{m}$ from the butt. The hand moved $\qty{5}{cm}$ toward the butt, and the centre of percussion moved $\qty{3.2}{cm}$ the same way, toward the hand.
 :::
 
 ::: answer exr:bnc-bat-percussion
@@ -139,7 +139,7 @@ Write $F_0 = \qty{250}{N}$ and $X = \qty{8}{mm}$. (a) The work of the squash is 
 :::
 
 ::: solution exr:bnc-bat-percussion
-(a) The rod has its centre at $\qty{0.42}{m}$ from the knob, so the centre of mass of the bat is $(\qty{0.60}{kg} \times \qty{0.42}{m} + \qty{0.30}{kg} \times \qty{0.70}{m})/\qty{0.90}{kg} = \qty{0.513}{m}$ from the knob, and $h = \qty{0.363}{m}$ from the hand. About the hand the rod gives, by the parallel axis theorem, $\frac{1}{12} \times \qty{0.60}{kg} \times (\qty{0.84}{m})^2 + \qty{0.60}{kg} \times (\qty{0.27}{m})^2 = \qty{0.0790}{kg m^2}$, and the point mass gives $\qty{0.30}{kg} \times (\qty{0.55}{m})^2 = \qty{0.0908}{kg m^2}$. So $I_\mathrm{P} = \qty{0.170}{kg m^2}$. (b) By @eq:bnc-percussion, $q_\mathrm{c} = \qty{0.1698}{kg m^2}/(\qty{0.90}{kg} \times \qty{0.3633}{m}) = \qty{0.519}{m}$ from the hand. This is $\qty{0.669}{m}$ from the knob and $\qty{0.84}{m} - \qty{0.669}{m} = \qty{0.171}{m}$ from the end of the barrel. (c) Cross found a node of the first mode $\qty{17}{cm}$ from the end of the barrel. In this model the centre of percussion lies within a centimetre of it, so a hit there gives the hand neither a jolt nor much vibration.
+(a) The rod has its centre at $\qty{0.42}{m}$ from the knob, so the centre of mass of the bat is $(\qty{0.60}{kg} \times \qty{0.42}{m} + \qty{0.30}{kg} \times \qty{0.70}{m})/\qty{0.90}{kg} = \qty{0.513}{m}$ from the knob, and $d = \qty{0.363}{m}$ from the hand. About the hand the rod gives, by the parallel axis theorem, $\frac{1}{12} \times \qty{0.60}{kg} \times (\qty{0.84}{m})^2 + \qty{0.60}{kg} \times (\qty{0.27}{m})^2 = \qty{0.0790}{kg m^2}$, and the point mass gives $\qty{0.30}{kg} \times (\qty{0.55}{m})^2 = \qty{0.0908}{kg m^2}$. So $I_\mathrm{P} = \qty{0.170}{kg m^2}$. (b) By @eq:bnc-percussion, $q_\mathrm{c} = \qty{0.1698}{kg m^2}/(\qty{0.90}{kg} \times \qty{0.3633}{m}) = \qty{0.519}{m}$ from the hand. This is $\qty{0.669}{m}$ from the knob and $\qty{0.84}{m} - \qty{0.669}{m} = \qty{0.171}{m}$ from the end of the barrel. (c) Cross found a node of the first mode $\qty{17}{cm}$ from the end of the barrel. In this model the centre of percussion lies within a centimetre of it, so a hit there gives the hand neither a jolt nor much vibration.
 :::
 
 ::: answer exr:bnc-best-point
@@ -147,7 +147,7 @@ Write $F_0 = \qty{250}{N}$ and $X = \qty{8}{mm}$. (a) The work of the squash is 
 :::
 
 ::: hint exr:bnc-best-point
-(a) During the hit the point of impact acts as a free body of mass $m_\mathrm{eff}$ that moves at $\Omega z$ toward the ball. Use the momentum and the rule of @eq:collision-e for the ball and this body. (b) Here $I_\mathrm{cm} = ML^2/12$ and $b = z - L/2$. At the centre of mass $m_\mathrm{eff} = M$; at the tip $m_\mathrm{eff} = M/4$. (c) Compute $v_\mathrm{out}$ at many points, or set its derivative to zero. Further out the bat moves faster, but it seems lighter. (d) For $\Omega = 0$ only the first term is left, and it is largest where $m_\mathrm{eff}$ is largest.
+(a) During the hit the point of impact acts as a free body of mass $m_\mathrm{eff}$ that moves at $\Omega z$ toward the ball. Use the momentum and the rule of @eq:collision-e for the ball and this body. (b) Here $I_\mathrm{cm} = ML^2/12$ and $s = z - L/2$. At the centre of mass $m_\mathrm{eff} = M$; at the tip $m_\mathrm{eff} = M/4$. (c) Compute $v_\mathrm{out}$ at many points, or set its derivative to zero. Further out the bat moves faster, but it seems lighter. (d) For $\Omega = 0$ only the first term is left, and it is largest where $m_\mathrm{eff}$ is largest.
 :::
 
 ::: answer exr:bnc-stack-unequal
@@ -155,7 +155,7 @@ Write $F_0 = \qty{250}{N}$ and $X = \qty{8}{mm}$. (a) The work of the squash is 
 :::
 
 ::: solution exr:bnc-stack-unequal
-(a) The basketball leaves the floor at $e_1 v$ upward and at once meets the tennis ball, which still moves down at $v$. Take up as positive, and let the basketball leave the collision at $V$. The momentum gives $M e_1 v - m v = M V + m v_\mathrm{top}$, and the rule of restitution gives $v_\mathrm{top} - V = e_2(e_1 v + v)$. Put $V$ from the second equation into the first and divide by $M$, with $r = m/M$; this gives the result. (b) Here $r = 57.7/600 = 0.0962$, so $v_\mathrm{top}/v = (0.77 - 0.0962 + 0.70 \times 1.77)/1.0962 = 1.745$. With $v = \sqrt{2\const{g} \times \qty{1.00}{m}} = \qty{4.43}{m/s}$, $v_\mathrm{top} = \qty{7.73}{m/s}$, and the ball rises to $v_\mathrm{top}^2/(2g) = 1.745^2 \times \qty{1.00}{m} = \qty{3.05}{m}$. (c) By @eq:bnc-rise-drag with $v_\mathrm{top}$ in place of $u$, $H = \frac{(\qty{22}{m/s})^2}{2\const{g}}\ln\!\left(1 + \frac{(\qty{7.73}{m/s})^2}{(\qty{22}{m/s})^2}\right) = \qty{24.67}{m} \times 0.1164 = \qty{2.87}{m}$. (d) With $e_1 = e_2 = 1$ the factor is $(3 - r)/(1 + r) = 2.649$, and $H = 2.649^2 \times \qty{1.00}{m} = \qty{7.02}{m}$. The losses take more than half of the height, and the air takes a further $6$ percent.
+(a) The basketball leaves the floor at $e_1 v$ upward and at once meets the tennis ball, which still moves down at $v$. Take up as positive, and let the basketball leave the collision at $V$. The momentum gives $M e_1 v - m v = M V + m v_\mathrm{top}$, and the rule of restitution gives $v_\mathrm{top} - V = e_2(e_1 v + v)$. Put $V$ from the second equation into the first and divide by $M$, with $r = m/M$; this gives the result. (b) Here $r = 57.7/600 = 0.0962$, so $v_\mathrm{top}/v = (0.77 - 0.0962 + 0.70 \times 1.77)/1.0962 = 1.745$. With $v = \sqrt{2\const{g} \times \qty{1.00}{m}} = \qty{4.43}{m/s}$, $v_\mathrm{top} = \qty{7.73}{m/s}$, and the ball rises to $v_\mathrm{top}^2/(2g) = 1.745^2 \times \qty{1.00}{m} = \qty{3.05}{m}$. (c) By @eq:bnc-rise-drag with $v_\mathrm{top}$ in place of $v'$, $H = \frac{(\qty{22}{m/s})^2}{2\const{g}}\ln\!\left(1 + \frac{(\qty{7.73}{m/s})^2}{(\qty{22}{m/s})^2}\right) = \qty{24.67}{m} \times 0.1164 = \qty{2.87}{m}$. (d) With $e_1 = e_2 = 1$ the factor is $(3 - r)/(1 + r) = 2.649$, and $H = 2.649^2 \times \qty{1.00}{m} = \qty{7.02}{m}$. The losses take more than half of the height, and the air takes a further $6$ percent.
 :::
 
 ::: answer exr:bnc-three-ball-e

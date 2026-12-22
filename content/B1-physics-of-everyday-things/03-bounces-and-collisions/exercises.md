@@ -37,7 +37,7 @@ The force of the floor on a model tennis ball against its squash. The upper curv
 :::
 
 ::: exercise exr:bnc-squash-cooling (A squash ball in a rally) {level=2 kind=computation}
-A squash ball of $\qty{24}{g}$ at $\qty{23}{°C}$ is hit 30 times a minute at $\qty{30}{m/s}$, with $e = 0.45$ at each hit, as in @ex:bnc-squash-warm. Take that all the lost energy stays in the ball, and that the ball gives heat to the air at the rate $K\,(T - T_\mathrm{air})$ with $K = \qty{0.20}{W/K}$, a model value. Take the specific heat capacity of @ex:bnc-squash-warm. (a) Find the mean power of the losses. (b) Find the temperature at which the ball stops warming. (c) Solve $mc\,\mathrm{d}T/\mathrm{d}t = P - K(T - T_\mathrm{air})$, and find the time for the ball to warm by $\qty{15}{K}$. @fig:bnc-exr-cooling draws the solution. (d) The model keeps $e$ fixed. How does the real change of $e$ with the temperature change the answer?
+A squash ball of $\qty{24}{g}$ at $\qty{23}{°C}$ is hit 30 times a minute at $\qty{30}{m/s}$, with $e = 0.45$ at each hit, as in @ex:bnc-squash-warm. Take that all the lost energy stays in the ball, and that the ball gives heat to the air at the rate $\beta\,(T - T_\mathrm{air})$ with $\beta = \qty{0.20}{W/K}$, a model value. Take the specific heat capacity of @ex:bnc-squash-warm. (a) Find the mean power of the losses. (b) Find the temperature at which the ball stops warming. (c) Solve $mc\,\mathrm{d}T/\mathrm{d}t = P - \beta(T - T_\mathrm{air})$, and find the time for the ball to warm by $\qty{15}{K}$. @fig:bnc-exr-cooling draws the solution. (d) The model keeps $e$ fixed. How does the real change of $e$ with the temperature change the answer?
 :::
 
 ::: figure fig:bnc-exr-cooling {fig=b1-03-exr-cooling width=0.75}

@@ -6,25 +6,25 @@ Hit a ball with a bat near the end of the barrel and your hands sting. Hit it to
 
 ## The centre of percussion
 
-Hold a rod loosely at one end, so that it can turn about your hand, and let a ball hit it at the distance $q$ from your hand. The ball gives the rod the impulse $J$, at right angles to the rod. Your hand may have to give an impulse $J_\mathrm{P}$ too, to keep the end of the rod in place. Let the rod have the mass $m$, its centre of mass at the distance $h$ from the hand, and the moment of inertia $I_\mathrm{P}$ about the hand.
+Hold a rod loosely at one end, so that it can turn about your hand, and let a ball hit it at the distance $q$ from your hand. The ball gives the rod the impulse $J$, at right angles to the rod. Your hand may have to give an impulse $J_\mathrm{P}$ too, to keep the end of the rod in place. Let the rod have the mass $m$, its centre of mass at the distance $d$ from the hand, and the moment of inertia $I_\mathrm{P}$ about the hand.
 
 ::: derivation der:bnc-percussion (The impulse at the hand)
-Just after the hit the rod turns about the hand at the angular speed $\omega$, and its centre of mass moves at $h\omega$. The impulse of the ball about the hand gives the angular momentum: $I_\mathrm{P}\,\omega = Jq$. The two impulses together give the momentum of the centre of mass, by @eq:impulse-momentum: $m h \omega = J + J_\mathrm{P}$. Put in $\omega$:
-$$ J_\mathrm{P} = J\left(\frac{m h q}{I_\mathrm{P}} - 1\right) . $$ {#eq:bnc-hand-impulse}
+Immediately after the hit the rod turns about the hand at the angular speed $\omega$, and its centre of mass moves at $d\omega$. The impulse of the ball about the hand gives the angular momentum: $I_\mathrm{P}\,\omega = Jq$. The two impulses together give the momentum of the centre of mass, by @eq:impulse-momentum: $m d \omega = J + J_\mathrm{P}$. Put in $\omega$:
+$$ J_\mathrm{P} = J\left(\frac{m d q}{I_\mathrm{P}} - 1\right) . $$ {#eq:bnc-hand-impulse}
 :::
 
 The impulse at the hand is zero at one point:
-$$ q_\mathrm{c} = \frac{I_\mathrm{P}}{m h} . $$ {#eq:bnc-percussion}
+$$ q_\mathrm{c} = \frac{I_\mathrm{P}}{m d} . $$ {#eq:bnc-percussion}
 This point is the **centre of percussion** of the rod for that hand position. A ball that hits there makes the rod turn about the hand with no push or pull on the hand. A ball that hits nearer to the hand, $q < q_\mathrm{c}$, gives $J_\mathrm{P}$ opposite to $J$: the hand must hold the handle back. A ball that hits beyond the centre of percussion gives $J_\mathrm{P}$ in the direction of $J$: the handle tries to jump forward out of the hand. @fig:bnc-percussion shows the impulse at the hand against the point of the hit.
 
-The centre of percussion depends on where the rod is held. If you move your hand, $h$ and $I_\mathrm{P}$ change, and the point moves. The pair of points has a symmetric rule. By @eq:parallel-axis, $I_\mathrm{P} = I_\mathrm{cm} + mh^2$, so $q_\mathrm{c} - h = I_\mathrm{cm}/(mh)$: the distances of the hand and of the centre of percussion from the centre of mass, on opposite sides of it, multiply to $I_\mathrm{cm}/m$.
+The centre of percussion depends on where the rod is held. If you move your hand, $d$ and $I_\mathrm{P}$ change, and the point moves. The pair of points has a symmetric rule. By @eq:parallel-axis, $I_\mathrm{P} = I_\mathrm{cm} + md^2$, so $q_\mathrm{c} - d = I_\mathrm{cm}/(md)$: the distances of the hand and of the centre of percussion from the centre of mass, on opposite sides of it, multiply to $I_\mathrm{cm}/m$.
 
 ::: example ex:bnc-rod-percussion (The centre of percussion of a rod)
 A uniform rod of length $L = \qty{0.90}{m}$ is held at one end. Where is its centre of percussion? What impulse must the hand give if the ball hits at the middle of the rod, and if it hits at the far end?
 
 *Estimate.* The centre of percussion must lie beyond the centre of mass, since a hit at the centre of mass pushes the whole rod forward, hand and all. A guess is somewhere between $L/2$ and $L$.
 
-*Solution.* By @eq:i-rod-centre and @eq:parallel-axis, $I_\mathrm{P} = \frac{1}{12}mL^2 + m(L/2)^2 = \frac13 mL^2$, and $h = L/2$. So by @eq:bnc-percussion
+*Solution.* By @eq:i-rod-centre and @eq:parallel-axis, $I_\mathrm{P} = \frac{1}{12}mL^2 + m(L/2)^2 = \frac13 mL^2$, and $d = L/2$. So by @eq:bnc-percussion
 $$ q_\mathrm{c} = \frac{\frac13 mL^2}{m\,L/2} = \frac23 L = \qty{0.60}{m} . $$
 @eq:bnc-hand-impulse becomes $J_\mathrm{P} = J\,(3q/(2L) - 1)$. A hit at the middle, $q = L/2$, gives $J_\mathrm{P} = -0.25\,J$. A hit at the far end, $q = L$, gives $J_\mathrm{P} = +0.5\,J$.
 
@@ -37,13 +37,13 @@ The impulse at the hand, $J_\mathrm{P}/J$, against the point of the hit, $q/L$, 
 
 ## How fast the ball leaves
 
-During a hit the ball is in contact with the bat for about a millisecond. In that time the bat behaves almost as a free body, and the hands have little effect on the ball [@cross1998]. So we can treat the bat as free and ask how heavy it seems to the ball at the point of the hit. An impulse $J$ at the distance $b$ from the centre of mass changes the speed of the centre by $J/m$, and the angular speed by $Jb/I_\mathrm{cm}$. The point of the hit moves by $J/m + Jb^2/I_\mathrm{cm}$. The bat acts on the ball as a point body of the effective mass
-$$ m_\mathrm{eff} = \frac{m}{1 + m b^2/I_\mathrm{cm}} . $$ {#eq:bnc-effective-mass}
-At the centre of mass, $b = 0$, the ball meets the whole mass of the bat. Further out the bat turns more easily, and it seems lighter. A ball that hits a bat at rest leaves fastest from a hit at the centre of mass. A swung bat moves faster further out, and this pulls the point of the fastest ball out along the barrel. For a real swing the best point lies between the centre of mass and the end.
+During a hit the ball is in contact with the bat for about a millisecond. In that time the bat behaves almost as a free body, and the hands have little effect on the ball [@cross1998]. So we can treat the bat as free and ask how heavy it seems to the ball at the point of the hit. An impulse $J$ at the distance $s$ from the centre of mass changes the speed of the centre by $J/m$, and the angular speed by $Js/I_\mathrm{cm}$. The point of the hit moves by $J/m + Js^2/I_\mathrm{cm}$. The bat acts on the ball as a point body of the effective mass
+$$ m_\mathrm{eff} = \frac{m}{1 + m s^2/I_\mathrm{cm}} . $$ {#eq:bnc-effective-mass}
+At the centre of mass, $s = 0$, the ball meets the whole mass of the bat. Further out the bat turns more easily, and it seems lighter. A ball that hits a bat at rest leaves fastest from a hit at the centre of mass. A swung bat moves faster further out, and this pulls the point of the fastest ball out along the barrel. For a real swing the best point lies between the centre of mass and the end.
 
 ## The vibration of a bat
 
-A bat is not rigid. A hit makes it bend and vibrate, and the vibrations take energy that the ball does not get back. The bat vibrates in modes, as a string does (M2, @sec:stw-fixed-ends), but a bar that bends has its own set of modes. In the first mode of a uniform bar with free ends, the two ends move one way and the middle moves the other way, while two points stay still. These points are the nodes of the mode, at $0.224$ of the length from each end [@fletcher1998].
+A bat is not rigid. A hit makes it bend and vibrate, and the vibrations take energy that the ball does not get back. The bat vibrates in modes, as a string does (M2, @sec:stw-string-modes), but a bar that bends has its own set of modes. In the first mode of a uniform bar with free ends, the two ends move one way and the middle moves the other way, while two points stay still. These points are the nodes of the mode, at $0.224$ of the length from each end [@fletcher1998].
 
 ::: figure fig:bnc-bat-mode {fig=b1-03-bat-mode width=0.9}
 The shape of the first bending mode of a uniform bar with free ends, drawn far larger than it is. The two nodes, at $0.224L$ from each end, stay still. A ball that hits at a node does not start this mode.

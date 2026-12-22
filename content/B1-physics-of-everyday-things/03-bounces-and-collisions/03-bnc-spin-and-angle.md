@@ -6,7 +6,7 @@ A ball in a game seldom hits the ground straight down. A tennis ball lands at a 
 
 ## A bounce at an angle
 
-Take a ball of mass $m$ and radius $R$ that hits a flat floor. Let $x$ point along the floor in the direction of motion and $y$ point up. Just before the contact the ball has the speed $v_x$ along the floor, the speed $v_y$ down, and the angular velocity $\omega$. We count $\omega$ as positive for topspin, the spin of a ball that rolls forward, and as negative for backspin. Write $a = R\omega$ for the speed of a point of the rim relative to the centre. The bottom of the ball then moves along the floor at the speed
+Take a ball of mass $m$ and radius $R$ that hits a flat floor. Let $x$ point along the floor in the direction of motion and $y$ point up. Immediately before the contact the ball has the speed $v_x$ along the floor, the speed $v_y$ down, and the angular velocity $\omega$. We count $\omega$ as positive for topspin, the spin of a ball that rolls forward, and as negative for backspin. Write $a = R\omega$ for the speed of a point of the rim relative to the centre. The bottom of the ball then moves along the floor at the speed
 $$ u = v_x - a . $$ {#eq:bnc-slip-speed}
 A ball that rolls has $u = 0$, by @eq:rolling-condition. A ball with $u > 0$ slides forward over the floor, and a ball with $u < 0$ slides backward.
 
