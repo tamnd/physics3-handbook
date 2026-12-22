@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.35pt" height="163.28pt" viewBox="0 0 297.35 163.28">
 <!-- figure q1-02-gamma from figs/Q1/q1-02-gamma.py, function gamma_plot; fig:fst-gamma -->
-<metadata id="m3-figure">{"name": "q1-02-gamma", "source": "figs/Q1/q1-02-gamma.py", "function": "gamma_plot", "labels": ["fig:fst-gamma"], "sha256": "d119adbc0677d290c53055718cd44c128bb19fd694622ba6baac9d7ba7b9f07d", "alt": "A plot of the Lorentz factor gamma against v over c from 0 to 1. The curve starts at 1, stays below 1.2 up to 0.5, passes 2.29 at 0.9 and rises steeply toward a dashed vertical line at v over c equal to 1. Points mark the values at 0.5, 0.9 and 0.99."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-gamma", "source": "figs/Q1/q1-02-gamma.py", "function": "gamma_plot", "labels": ["fig:fst-gamma"], "sha256": "5510d0bc8f70bf232e13085d34f580d4d233916acf7873eb14e3804d395c3238", "alt": "A plot of the Lorentz factor gamma against v over c from 0 to 1. The curve starts at 1, stays below 1.2 up to 0.5, passes 2.29 at 0.9 and rises steeply toward a dashed vertical line at v over c equal to 1. Points mark the values at 0.5, 0.9 and 0.99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
