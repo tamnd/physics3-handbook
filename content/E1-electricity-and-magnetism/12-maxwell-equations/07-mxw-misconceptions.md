@@ -21,7 +21,7 @@ The displacement current is wherever $\mathbf{E}$ changes. (a) Round a radio mas
 :::
 
 ::: misconception mis:mxw-vacuum-only (The equations of Maxwell hold only in vacuum)
-The four equations hold in matter too, if $\rho$ and $\mathbf{J}$ count all the charges, bound ones included. The form with $\mathbf{D}$ and $\mathbf{H}$ is the same set of equations with the bound charges and currents hidden in the two new fields (@sec:mxw-matter). What depends on the material is the tie between $\mathbf{D}$ and $\mathbf{E}$ and between $\mathbf{H}$ and $\mathbf{B}$, and that tie is a model, not a law. @fig:mxw-mis-matter separates the two.
+The four equations hold in matter too, if $\rho$ and $\mathbf{J}$ count all the charges, bound ones included. The form with $\mathbf{D}$ and $\mathbf{H}$ is the same set of equations with the bound charges and currents hidden in the two new fields (@sec:mxw-matter). Only one thing depends on the material, the tie between $\mathbf{D}$ and $\mathbf{E}$ and between $\mathbf{H}$ and $\mathbf{B}$. That tie is a model, not a law. @fig:mxw-mis-matter separates the two.
 :::
 
 ::: figure fig:mxw-mis-matter {fig=e1-12-mis-matter width=1}

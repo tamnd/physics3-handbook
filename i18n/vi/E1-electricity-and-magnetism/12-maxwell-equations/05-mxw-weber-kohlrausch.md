@@ -1,16 +1,16 @@
 ---
 title: Tỉ số của các đơn vị
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/05-mxw-weber-kohlrausch.md
-source_hash: "bc2dc39f"
+source_hash: "169cdf28"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Các phương trình Maxwell chứa hai hằng số. $\varepsilon_0$ đến từ lực giữa các điện tích đứng yên, và $\mu_0$ đến từ lực giữa các dòng điện. Trong @sec:mxw-conservation, tổ hợp $1/\sqrt{\mu_0\varepsilon_0}$ xuất hiện như một tốc độ. Năm 1856, trước khi Maxwell viết các phương trình của ông, Wilhelm Weber và Rudolf Kohlrausch đã đo tốc độ này bằng một bình Leyden, một quả cầu lớn và một [điện kế]{.idx}. Trong mục này, chúng ta xem họ đã đo gì, đọc số liệu của họ, và theo bước đi mà Maxwell rút ra từ con số của họ.
+Muốn đo một tốc độ, bạn thường quan sát một vật chuyển động, với một cái thước và một chiếc đồng hồ. Tốc độ trong mục này được tìm ra mà không cần như thế. Ta biết $\varepsilon_0$ nhờ lực giữa các điện tích đứng yên và $\mu_0$ nhờ lực giữa các dòng điện. Trong @sec:mxw-conservation, $1/\sqrt{\mu_0\varepsilon_0}$ hóa ra là một tốc độ. Năm 1856, trước khi Maxwell viết các phương trình của ông, Wilhelm Weber và Rudolf Kohlrausch đã đo tốc độ này bằng một bình Leyden, một quả cầu lớn và một [điện kế]{.idx}. Trong mục này, chúng ta xem họ đã đo gì, đọc số liệu của họ, rồi xem Maxwell đã rút ra điều gì từ con số đó.
 
 ## Hai cách đo một điện tích
 
-Vào những năm 1850, người ta có hai cách đo một điện tích. Cách thứ nhất dùng lực giữa các điện tích đứng yên, như ở Chương 1. Đơn vị tĩnh điện của điện tích là điện tích đẩy một điện tích bằng nó ở cách \qty{1}{mm} với một đơn vị lực. Cách thứ hai dùng tác dụng từ của một điện tích chuyển động. Đơn vị từ của dòng điện được xác định bằng lực mà dòng điện tạo ra, và một dòng điện một đơn vị từ chạy trong \qty{1}{s} mang một đơn vị từ của điện tích. @fig:mxw-two-units cho thấy hai cách này. [Weber]{.idx key="Weber, Wilhelm"} và [Kohlrausch]{.idx key="Kohlrausch, Rudolf"} hỏi một đơn vị từ của điện tích chứa bao nhiêu [đơn vị tĩnh điện]{.idx}.
+Vào những năm 1850, có hai cách để nói một điện tích lớn bao nhiêu. Cách thứ nhất dùng lực giữa các điện tích đứng yên, như ở Chương 1. Đơn vị tĩnh điện của điện tích là điện tích đẩy một điện tích bằng nó ở cách \qty{1}{mm} với một đơn vị lực. Cách thứ hai dùng tác dụng từ của một điện tích chuyển động. Đơn vị từ của dòng điện được xác định bằng lực mà dòng điện tạo ra, và một dòng điện một đơn vị từ chạy trong \qty{1}{s} mang một đơn vị từ của điện tích. @fig:mxw-two-units cho thấy hai cách này. [Weber]{.idx key="Weber, Wilhelm"} và [Kohlrausch]{.idx key="Kohlrausch, Rudolf"} muốn biết một đơn vị từ của điện tích chứa bao nhiêu [đơn vị tĩnh điện]{.idx}.
 
 ::: figure fig:mxw-two-units {fig=e1-12-two-units width=1}
 Một điện tích, hai đơn vị. (a) Đứng yên: hai điện tích bằng nhau ở khoảng cách $r$ đẩy nhau, và lực xác định đơn vị tĩnh điện. (b) Chuyển động: hai dây dẫn có dòng điện bằng nhau hút nhau, lực xác định đơn vị từ của dòng điện, và điện tích chạy qua trong thời gian $t$ là $q_\mathrm{m} = I_\mathrm{m}t$.
@@ -26,12 +26,12 @@ $$ \frac{q_\mathrm{s}}{q_\mathrm{m}} = \frac{1}{\sqrt{4\pi\varepsilon_0}}\sqrt{\
 *Đơn vị.* Với chiều dài tính bằng milimét, khối lượng bằng miligam và thời gian bằng giây, một lực có đơn vị $\mathrm{mg\,mm/s^2}$. Khi đó $q_\mathrm{s} = r\sqrt{F}$ có đơn vị $\mathrm{mg^{1/2}\,mm^{3/2}\,s^{-1}}$. Dòng điện $I_\mathrm{m} = \sqrt{(F/L)\,d/2}$ là căn bậc hai của một lực, $\mathrm{mg^{1/2}\,mm^{1/2}\,s^{-1}}$, nên $q_\mathrm{m} = I_\mathrm{m}t$ có đơn vị $\mathrm{mg^{1/2}\,mm^{1/2}}$. Tỉ số của chúng có đơn vị $\mathrm{mm/s}$: đó là một tốc độ.
 :::
 
-Vậy phép đo một điện tích theo hai đơn vị cho $1/\sqrt{\mu_0\varepsilon_0}$ dưới dạng một tốc độ, từ một lực lên các điện tích đứng yên và một lực lên các dòng điện. Không có gì trong phép đo chuyển động với tốc độ này, và không có gì trong đó là ánh sáng.
+Vậy hãy đo một điện tích hai lần, một lần bằng lực lên các điện tích đứng yên và một lần bằng lực lên các dòng điện. Tỉ số của hai con số là tốc độ $1/\sqrt{\mu_0\varepsilon_0}$. Trong thí nghiệm không có gì chuyển động với tốc độ này, và ánh sáng không góp gì vào kết quả.
 
 ## Phép đo năm 1856
 
 ::: experiment xp:mxw-weber-kohlrausch (Weber và Kohlrausch đo tỉ số của các đơn vị)
-[Weber và Kohlrausch]{.idx key="thí nghiệm Weber-Kohlrausch"} tích điện cho một [bình Leyden]{.idx} nhỏ rồi chạm núm của nó vào một quả cầu lớn, đường kính khoảng 13 inch, bọc giấy thiếc (@fig:mxw-wk-apparatus). Quả cầu nhận một phần điện tích đã biết. Sau đó họ cho điện tích còn lại trong bình chạy xuống đất qua cuộn dây 5635 vòng của một điện kế, qua hai ống nước dài làm chậm sự phóng điện. Dòng điện kéo dài một thời gian ngắn so với dao động của kim nam châm, nên kim nhận một cú hích. Độ lệch đầu tiên $\varphi$ của kim, đọc bằng gương và thước, đo điện tích đã đi qua. Cùng lúc đó, họ chạm quả cầu lớn vào quả cầu cố định của một [cân xoắn]{.idx} lớn. Lực giữa quả cầu này và một quả cầu di động cho điện tích theo đơn vị tĩnh điện, và từ đó cho điện tích $E$ đã đi qua cuộn dây. Từ các hằng số của điện kế, họ tìm được thời gian $\tau = A\varphi$, với $A = \qty{0.020915}{s}$, mà một dòng điện một đơn vị từ phải chạy qua cuộn dây để cho cùng cú hích đó. Vậy $E/\tau$ là số đơn vị tĩnh điện của điện tích trong một đơn vị từ [@weber1856; @assis2003]. [Assis]{.idx key="Assis, Andre Koch Torres"} cho một bản dịch tiếng Anh của bài báo.
+[Weber và Kohlrausch]{.idx key="thí nghiệm Weber-Kohlrausch"} tích điện cho một [bình Leyden]{.idx} nhỏ rồi chạm núm của nó vào một quả cầu lớn, đường kính khoảng 13 inch, bọc giấy thiếc (@fig:mxw-wk-apparatus). Quả cầu nhận một phần điện tích đã biết. Sau đó họ cho điện tích còn lại trong bình chạy xuống đất qua cuộn dây 5635 vòng của một điện kế, qua hai ống nước dài làm chậm sự phóng điện. Dòng điện chỉ kéo dài một thời gian ngắn so với một lần đung đưa của kim nam châm, nên kim như bị hích một cái. Độ lệch đầu tiên $\varphi$ của kim, đọc bằng gương và thước, cho biết điện tích đã đi qua. Cùng lúc đó, họ chạm quả cầu lớn vào quả cầu cố định của một [cân xoắn]{.idx} lớn. Lực giữa quả cầu này và một quả cầu di động cho điện tích theo đơn vị tĩnh điện, và từ đó cho điện tích $E$ đã đi qua cuộn dây. Từ các hằng số của điện kế, họ tìm được thời gian $\tau = A\varphi$, với $A = \qty{0.020915}{s}$, mà một dòng điện một đơn vị từ phải chạy qua cuộn dây để cho cùng cú hích đó. Vậy $E/\tau$ là số đơn vị tĩnh điện của điện tích trong một đơn vị từ [@weber1856; @assis2003]. [Assis]{.idx key="Assis, Andre Koch Torres"} cho một bản dịch tiếng Anh của bài báo.
 :::
 
 ::: figure fig:mxw-wk-apparatus {fig=e1-12-wk-apparatus width=1}
@@ -75,19 +75,19 @@ Năm 1861, Maxwell thấy rằng sóng trong mô hình trường của ông sẽ
 | Ánh sáng, Foucault, 1862 | 298 000 000 |
 | Tỉ số của các đơn vị, Weber và Kohlrausch, 1856 | 310 740 000 |
 
-Ông viết về phép đo điện: "Ánh sáng chỉ được dùng trong thí nghiệm để nhìn các dụng cụ." Hai loại phép đo khớp với nhau tốt như các phép đo ánh sáng khớp với nhau (@fig:mxw-maxwell-1865). Maxwell rút ra kết luận: "ánh sáng là một nhiễu loạn điện từ lan truyền qua trường theo các định luật điện từ." Chương 13 làm cho điều này chính xác.
+Ông viết về phép đo điện: "Ánh sáng chỉ được dùng trong thí nghiệm để nhìn các dụng cụ." Hai loại phép đo phù hợp với nhau không kém gì các phép đo ánh sáng phù hợp với nhau (@fig:mxw-maxwell-1865). Maxwell rút ra kết luận: "ánh sáng là một nhiễu loạn điện từ lan truyền qua trường theo các định luật điện từ." Chương 13 trình bày điều này một cách chính xác.
 
 ::: figure fig:mxw-maxwell-1865 {fig=e1-12-maxwell-1865 width=0.8}
 Bảng trong bài báo năm 1865 của Maxwell, vẽ thành đồ thị. Ba phép đo ánh sáng trải rộng khoảng 6 phần trăm, và tỉ số các đơn vị của Weber và Kohlrausch nằm giữa chúng. Bảng không cho độ bất định; thanh sai số trên tỉ số là sai số chuẩn của năm lần đo (@fig:mxw-wk-runs). Đường nét đứt là giá trị chính xác ngày nay của $c$.
 :::
 
-Sau Maxwell, cả hai loại phép đo tiếp tục, và @fig:mxw-c-history theo dõi chúng. Ánh sáng được đo thời gian trên một quãng đường đã biết, bằng một bánh xe răng cưa rồi bằng các gương quay [@fizeau1849; @foucault1862; @michelson1880; @michelson1935]. Tỉ số của các đơn vị được đo bằng các tụ điện có điện dung tính được từ hình dạng của chúng [@rosa1907]. Sau năm 1945, các phương pháp vi sóng thay thế [@essen1950; @froome1958]. Năm 1972, tần số và bước sóng của một tia laser được đo riêng, cho $c$ với độ chính xác bốn phần tỉ [@evenson1972]. Khi đó giá trị tốt nhất bị giới hạn bởi chính [mét]{.idx key="mét!định nghĩa của"}. Vì vậy năm 1983 mét được định nghĩa từ giây và tốc độ ánh sáng, và $c = \const{c}$ trở thành chính xác [@cgpm1983].
+Sau Maxwell, người ta tiếp tục làm cả hai loại phép đo, như @fig:mxw-c-history cho thấy. Người ta đo thời gian ánh sáng đi hết một quãng đường đã biết, bằng một bánh xe răng cưa rồi bằng các gương quay [@fizeau1849; @foucault1862; @michelson1880; @michelson1935]. Tỉ số của các đơn vị được đo bằng các tụ điện có điện dung tính được từ hình dạng của chúng [@rosa1907]. Sau năm 1945, các phương pháp vi sóng thay thế [@essen1950; @froome1958]. Năm 1972, tần số và bước sóng của một tia laser được đo riêng, cho $c$ với độ chính xác bốn phần tỉ [@evenson1972]. Khi đó giá trị tốt nhất bị giới hạn bởi chính [mét]{.idx key="mét!định nghĩa của"}. Vì vậy năm 1983 mét được định nghĩa từ giây và tốc độ ánh sáng, và $c = \const{c}$ trở thành chính xác [@cgpm1983].
 
 ::: figure fig:mxw-c-history {fig=e1-12-c-history width=1}
 Các phép đo tốc độ ánh sáng và tỉ số của các đơn vị từ 1849 đến 1983, trên trục logarit của độ bất định tương đối. Các chấm đặc cho độ bất định mà tác giả công bố; Fizeau không công bố. Các vòng tròn rỗng cho mỗi giá trị cách giá trị chính xác ngày nay bao xa. Chỗ vòng tròn nằm trên chấm, độ bất định đã công bố là quá nhỏ. Trước khoảng năm 1940, các độ bất định đã công bố là sai số lớn nhất hoặc độ lệch trung bình, không phải sai số chuẩn.
 :::
 
-Hãy nhìn các vòng tròn rỗng trong @fig:mxw-c-history. Cho đến năm 1950, phần lớn chúng nằm trên chấm của mình: các giá trị cách sự thật xa hơn tác giả nghĩ. Giá trị của [Rosa]{.idx key="Rosa, E. B."} và [Dorsey]{.idx key="Dorsey, N. E."} thấp chủ yếu vì ôm quốc tế năm 1907, mà phép đo của họ dùng, về sau được thấy là lệch khoảng 0,05 phần trăm. Thanh sai số của họ không tính sai số này. Weber và Kohlrausch không công bố độ bất định, nên chấm của họ là sai số chuẩn của năm lần đo. Những sai số chung bị che giấu như vậy là phần khó nhất của một phép đo, vào năm 1856 cũng như ngày nay.
+Hãy nhìn các vòng tròn rỗng trong @fig:mxw-c-history. Cho đến năm 1950, phần lớn chúng nằm trên chấm của mình: các giá trị lệch khỏi giá trị đúng nhiều hơn tác giả nghĩ. Giá trị của [Rosa]{.idx key="Rosa, E. B."} và [Dorsey]{.idx key="Dorsey, N. E."} thấp chủ yếu vì ôm quốc tế năm 1907, mà phép đo của họ dùng, về sau được thấy là lệch khoảng 0,05 phần trăm. Thanh sai số của họ không tính sai số này. Weber và Kohlrausch không công bố độ bất định, nên chấm của họ là sai số chuẩn của năm lần đo. Sai số chung của mọi lần đo không lộ ra trong độ phân tán, nên nó là sai số khó tìm nhất, vào năm 1856 cũng như ngày nay.
 
 ::: check chk:mxw-wk
 1. Trong lần đo 3, $\varphi = 0{,}0074952$. Tìm $\tau$ và $E/\tau$ theo m/s.
