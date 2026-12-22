@@ -33,21 +33,21 @@ How long does a body take to reach the temperature of its surroundings? Two case
 *The surface sets the time.* When heat flows easily inside the body, the body has one temperature at each moment, and the surface holds the heat back. The heat to remove is proportional to $V$, and the power that leaves is proportional to $A$. So the time grows as $V/A \propto L$. This is the case for a small body of metal in still air.
 
 *The inside sets the time.* When the surface is held at the temperature of the surroundings, as in boiling water, the heat must flow from the centre to the surface by conduction. Then the only quantities are the size $L$ and the thermal diffusivity $\kappa$ of the material, in $\mathrm{m^{2}/s}$. It is the thermal conductivity over the heat capacity of each unit of volume. The only time that they give is $L^{2}/\kappa$, so the time to reach a given state is
-$$ t = C\,\frac{L^{2}}{\kappa} , $$ {#eq:scl-cooling}
-with $C$ a number that depends on the shape and on the state. This law needs the surface at the outside temperature, so a body twice as large needs 4 times as long (@fig:scl-cooling). T1 Thermal Physics treats the flow of heat by conduction, and Chapter 6 of B1 gives the Biot number, the ratio that decides between the two cases.
+$$ t_\text{cool} = \beta\,\frac{L^{2}}{\kappa} , $$ {#eq:scl-cooling}
+with $\beta$ a number that depends on the shape and on the state. This law needs the surface at the outside temperature, so a body twice as large needs 4 times as long (@fig:scl-cooling). T1 Thermal Physics treats the flow of heat by conduction, and Chapter 6 of B1 gives the Biot number, the ratio that decides between the two cases.
 
 ::: figure fig:scl-cooling {fig=f1-07-cooling width=1 interactive=scl-cooling}
 The temperature at the centre of two balls of one material, of radii $R$ and $2R$, after their surfaces are put at a higher temperature, against time. The dots mark 90 % of the change.
 :::
 
 ::: example ex:scl-potato (A potato twice the size)
-A round potato of radius 2.5 cm goes into boiling water. Take $\kappa = \qty{1.4e-7}{m^2/s}$, close to the value for water. For a ball whose surface is held at the temperature of the water, the centre reaches 90 % of the change when $\kappa t/R^{2} = 0.304$. Find the time for this potato and for a potato of twice the radius.
+A round potato of radius 2.5 cm goes into boiling water. Take $\kappa = \qty{1.4e-7}{m^2/s}$, close to the value for water. For a ball whose surface is held at the temperature of the water, the centre reaches 90 % of the change when $\kappa t_\text{cool}/R^{2} = 0.304$. Find the time for this potato and for a potato of twice the radius.
 
-*The small potato.* $t = 0.304 \times (\qty{0.025}{m})^{2}/(\qty{1.4e-7}{m^2/s}) = \qty{1.36e3}{s}$, or 22.6 min.
+*The small potato.* $t_\text{cool} = 0.304 \times (\qty{0.025}{m})^{2}/(\qty{1.4e-7}{m^2/s}) = \qty{1.36e3}{s}$, or 22.6 min.
 
 *The large potato.* By @eq:scl-cooling, the time is $2^{2} = 4$ times longer: 90.3 min.
 
-*Meaning.* Cut a large potato into pieces before you boil it. Four pieces of half the size cook in a quarter of the time. In an oven the air gives the heat to the surface slowly, the surface does not reach the temperature of the oven at once, and the time grows less than 4 times.
+*Meaning.* Cut a large potato into pieces before you boil it. Pieces of half the size cook in a quarter of the time. In an oven the air gives the heat to the surface slowly, the surface does not reach the temperature of the oven at once, and the time grows less than 4 times.
 :::
 
 ::: check chk:scl-heat

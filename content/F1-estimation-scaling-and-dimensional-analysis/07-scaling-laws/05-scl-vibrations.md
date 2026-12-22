@@ -45,7 +45,7 @@ A ruler of steel with $t = \qty{0.80}{mm}$ is held at one end. Its free length i
 *Meaning.* Halving the length raises the pitch by two octaves. A ruler of the same shape at half the size, half as thick too, would rise by one octave only.
 :::
 
-Other bodies follow other laws. A pendulum has $f \propto L^{-1/2}$ (Chapter 4), and a wave on deep water has $f \propto \lambda^{-1/2}$ for its length $\lambda$. A string, a bell and a pendulum all vibrate, but the forces that pull them back differ, and so do the exponents.
+Other bodies follow other laws. A pendulum has $f \propto L^{-1/2}$ (Chapter 4), and the frequency of a wave on deep water falls as the inverse square root of its wavelength. A string, a bell and a pendulum all vibrate, but the forces that pull them back differ, and so do the exponents.
 
 ::: check chk:scl-vibrations
 1. A guitar string vibrates over 65 cm at 110 Hz. You press it down so that it vibrates over 52 cm at the same tension. Find the new frequency.
