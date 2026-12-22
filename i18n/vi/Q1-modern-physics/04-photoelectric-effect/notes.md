@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/04-photoelectric-effect/notes.md
-source_hash: "e90e6a95"
+source_hash: "057a19a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,14 +22,16 @@ Hiện tượng quang điện là bước đầu tiên của ống nhân quang �
 
 ## Sách khác
 
-Krane trình bày hiện tượng quang điện với đường thẳng của Millikan và một bảng công thoát [@krane2019]. Eisberg và Resnick trình bày lập luận của Einstein và độ trễ cổ điển chi tiết hơn [@eisberg1985].
+Krane trình bày hiện tượng quang điện với đường thẳng của Millikan và một bảng công thoát [@krane2019]. Eisberg và Resnick trình bày lập luận của Einstein và độ trễ cổ điển chi tiết hơn [@eisberg1985]. Bài báo của Hecht, Shlaer và Pirenne về ngưỡng của thị giác ngắn và rõ ràng, và có thể đọc nó cùng với chương này [@hecht1942]. Shockley và Queisser suy ra giới hạn của hiệu suất của một pin mặt trời từ sự cân bằng giữa ánh sáng mà một pin hấp thụ và ánh sáng mà nó phát ra [@shockley1961].
 
 ## Thảo luận
 
 - Một sóng giải thích giao thoa, và các photon giải thích hiện tượng quang điện. Trước năm 1923, bạn sẽ tin vào bên nào trong hai bên, và vì sao?
 - Công thoát của một kim loại thay đổi khi có vài lớp khí trên bề mặt của nó. Điều này cho biết gì về nơi các quang electron xuất phát?
 - Lenard tìm ra các sự kiện chính năm 1902, và Einstein giải thích chúng năm 1905, nhưng phép đo quyết định chỉ đến năm 1916. Điều gì làm nó khó như vậy?
+- Thí nghiệm với đèn LED cho $h$ tới khoảng 15 phần trăm, và ống của Millikan tới khoảng 1 phần trăm. Những sai số nào của thí nghiệm với đèn LED có thể được loại bỏ bằng một thiết kế tốt hơn, và những sai số nào đến từ chính các đèn LED?
+- Các vân của Taylor vẫn sắc nét khi trong thiết bị có ít hơn nhiều so với một photon mỗi lúc. Một photon riêng lẻ giao thoa với cái gì?
 
 ## Đi tiếp đến đâu
 
-Phần còn lại của chương này làm khớp số liệu năm 1916 của Millikan, đếm các photon trong một chùm sáng, theo hiện tượng này vào pin mặt trời, máy ảnh và mắt, và đo $h$ bằng các đèn LED. Chương 5 cho photon động lượng của nó. Trong một chất bán dẫn, cùng phương trình đó, với độ rộng vùng cấm ở chỗ của công thoát, chi phối pin mặt trời và đèn LED, tập C1. Tập Q2 cho lí thuyết lượng tử về sự hấp thụ ánh sáng của một electron.
+Chương 5 cho thấy động lượng $h/\lambda$ của photon tác động thế nào, trong sự tán xạ tia X bởi các electron. Trong một chất bán dẫn, cùng phương trình đó, với độ rộng vùng cấm ở chỗ của công thoát, chi phối pin mặt trời và đèn LED, tập C1. Tập Q2 cho lí thuyết lượng tử về sự hấp thụ ánh sáng của một electron.

@@ -1,12 +1,12 @@
 ---
 title: Trọng lượng và phản lực pháp tuyến
 source: content/M1-mechanics/04-everyday-forces/01-weight-and-normal-force.md
-source_hash: "ba429fc9"
+source_hash: "ac5306b1"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Mọi vật ở gần Trái Đất đều có trọng lượng, và mọi vật đặt trên một vật khác đều chịu một phản lực pháp tuyến. Hai lực này có mặt trong gần như mọi giản đồ lực của tập sách. Chúng thường có cùng độ lớn, nên rất dễ bị nhầm với nhau. Mục này cho thấy chúng là hai lực khác nhau, có nguyên nhân khác nhau, và phản lực pháp tuyến thay đổi theo chuyển động còn trọng lượng thì không.
+Đứng trên một chiếc cân sức khỏe trong thang máy và đi lên. Lúc thang máy bắt đầu chạy, cân chỉ nhiều hơn khối lượng của bạn vài kilôgam, còn lúc nó dừng lại thì chỉ ít hơn vài kilôgam. Suốt chuyến đi, Trái Đất vẫn hút bạn với một lực như nhau. Cái thay đổi là lực mà mặt cân đẩy lên bàn chân bạn. Trọng lượng của bạn và lực đẩy này, gọi là phản lực pháp tuyến, có mặt trong gần như mọi giản đồ lực của tập sách. Chúng thường có cùng độ lớn, nên rất dễ bị nhầm với nhau. Mục này cho thấy chúng là hai lực khác nhau, có nguyên nhân khác nhau: phản lực pháp tuyến thay đổi theo chuyển động, còn trọng lượng thì không.
 
 ## Trọng lượng
 
@@ -29,7 +29,7 @@ Giá trị của $g$ thay đổi một chút từ nơi này sang nơi khác trê
 Một quyển sách nằm yên trên mặt bàn. Trọng lượng kéo nó xuống, vậy mà nó không có gia tốc. Theo định luật 2 Newton, phải có một lực khác tác dụng lên quyển sách và cân bằng với trọng lượng. Mặt bàn tạo ra lực này. @fig:weight-and-normal cho thấy quyển sách, giản đồ lực của nó, và lực của quyển sách tác dụng lên mặt bàn.
 
 ::: figure fig:weight-and-normal {fig=m1-04-weight-and-normal width=1.0}
-(a) Một quyển sách nằm yên trên mặt bàn. (b) Giản đồ lực của quyển sách: trọng lượng $\mathbf{F}_g$ và phản lực pháp tuyến $\mathbf{F}_N$ của mặt bàn. Hai lực có cùng độ lớn vì quyển sách không có gia tốc. (c) Quyển sách ép xuống mặt bàn với lực $-\mathbf{F}_N$. Chính lực này, chứ không phải trọng lượng, là lực đối của $\mathbf{F}_N$ theo định luật 3 Newton.
+(a) Một quyển sách nằm yên trên mặt bàn. (b) Giản đồ lực của quyển sách: trọng lượng $\mathbf{F}_g$ và phản lực pháp tuyến $\mathbf{F}_N$ của mặt bàn. Hai lực có cùng độ lớn vì quyển sách không có gia tốc. (c) Quyển sách ép xuống mặt bàn với lực $-\mathbf{F}_N$. Chính lực này, chứ không phải trọng lượng, là lực cùng cặp với $\mathbf{F}_N$ theo định luật 3 Newton.
 :::
 
 ::: definition def:normal-force (Phản lực pháp tuyến)
@@ -44,10 +44,10 @@ Vậy phản lực pháp tuyến không có công thức riêng. Nó là một [
 Phản lực pháp tuyến lên một quyển sách 1,0 kg nằm yên trên mặt bàn, vẽ theo tỉ lệ. (a) Không có lực nào khác: $F_N = F_g = \qty{9.81}{N}$. (b) Một bàn tay ấn xuống với lực 5,0 N: $F_N = \qty{14.81}{N}$. (c) Một sợi dây kéo lên với lực 5,0 N: $F_N = \qty{4.81}{N}$. Trọng lượng không đổi trong cả ba trường hợp.
 :::
 
-Nếu sợi dây trên @fig:normal-adjusts kéo lên với lực lớn hơn 9,81 N, phương trình cho $F_N$ âm. Bề mặt không thể kéo, nên quyển sách rời khỏi mặt bàn. Cũng phép thử này cho bạn biết khi nào một ô tô rời mặt đường ở đỉnh một con dốc, và khi nào một xe goòng rời đường ray ở đỉnh một vòng lộn (Mục 4.7).
+Nếu sợi dây trên @fig:normal-adjusts kéo lên với lực lớn hơn 9,81 N, phương trình cho $F_N$ âm. Bề mặt không thể kéo, nên quyển sách rời khỏi mặt bàn. Cũng phép thử này cho bạn biết khi nào một ô tô rời mặt đường ở đỉnh một con dốc, và khi nào một toa tàu lượn rời đường ray ở đỉnh một vòng nhào lộn (Mục 4.7).
 
 ::: pitfall
-Trọng lượng và phản lực pháp tuyến lên một quyển sách nằm yên có cùng độ lớn và ngược chiều, nhưng chúng không phải là một cặp lực theo định luật 3 Newton. Chúng tác dụng lên cùng một vật là quyển sách, và có nguyên nhân khác nhau. Lực đối của trọng lượng là lực hút của quyển sách lên Trái Đất. Lực đối của phản lực pháp tuyến là lực ép của quyển sách lên mặt bàn, hình (c) của @fig:weight-and-normal. Hai lực tác dụng lên quyển sách cân bằng nhau vì quyển sách không có gia tốc, chứ không phải vì định luật 3 Newton.
+Trọng lượng và phản lực pháp tuyến lên một quyển sách nằm yên có cùng độ lớn và ngược chiều, nhưng chúng không phải là một cặp lực theo định luật 3 Newton. Chúng tác dụng lên cùng một vật là quyển sách, và có nguyên nhân khác nhau. Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực cùng cặp với phản lực pháp tuyến là lực ép của quyển sách lên mặt bàn, hình (c) của @fig:weight-and-normal. Hai lực tác dụng lên quyển sách cân bằng nhau vì quyển sách không có gia tốc, chứ không phải vì định luật 3 Newton.
 :::
 
 ## Trọng lượng biểu kiến
@@ -85,6 +85,6 @@ Nếu cáp thang máy bị đứt, thang máy và người cùng rơi với $a_y
 ::: check chk:weight-and-normal-force
 1. Một cái hộp 2,0 kg nằm yên trên sàn, và bạn ấn xuống nó với lực 15 N. Phản lực pháp tuyến của sàn lên hộp bằng bao nhiêu?
 2. Một thang máy đi xuống và nhanh dần với gia tốc $\qty{2.0}{m/s^2}$. Cân sức khỏe chỉ bao nhiêu với một người 60 kg?
-3. Một quyển sách nằm yên trên mặt bàn. Hãy chỉ ra lực đối theo định luật 3 Newton của trọng lượng của nó, và của phản lực pháp tuyến lên nó.
+3. Một quyển sách nằm yên trên mặt bàn. Theo định luật 3 Newton, lực nào cùng cặp với trọng lượng của nó, và lực nào cùng cặp với phản lực pháp tuyến lên nó?
 4. Một em bé 30 kg đứng trên cân trong thang máy. Cân chỉ 33 kg. Bạn có biết thang máy đi lên hay đi xuống không? Bạn biết được điều gì?
 :::

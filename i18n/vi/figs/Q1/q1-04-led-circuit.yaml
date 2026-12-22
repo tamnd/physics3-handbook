@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-04-led-circuit.py in Vietnamese.
+'board': 'bo mạch'
+'GND': 'GND'
+'A circuit. A box on the left labelled board has three pins labelled 5 V, A0 and GND. A wire from the 5 V pin goes to a resistor labelled R and then to the top of an LED symbol, a triangle with a bar, with two small arrows that point away from it. The bottom of the LED goes back to the GND pin. A wire from the point between the resistor and the LED goes to the A0 pin, and a label V b is beside the LED. An arrow labelled I points down along the LED.': 'Một mạch điện. Một hộp ở bên trái có nhãn bo mạch có ba chân có nhãn 5 V, A0 và GND. Một dây từ chân 5 V đi tới một điện trở có nhãn R rồi tới đỉnh của một kí hiệu đèn LED, một tam giác với một vạch, với hai mũi tên nhỏ chỉ ra xa nó. Đáy của đèn LED nối trở lại chân GND. Một dây từ điểm giữa điện trở và đèn LED đi tới chân A0, và một nhãn V b ở cạnh đèn LED. Một mũi tên có nhãn I chỉ xuống dọc theo đèn LED.'

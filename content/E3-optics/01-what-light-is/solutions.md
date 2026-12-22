@@ -36,6 +36,33 @@ title: Solutions
 5. Radio waves have wavelengths of metres, as large as the corner, and they bend round it. Light has a wavelength of less than a micrometre, so its spread behind a house is too small to see.
 :::
 
+::: answer chk:lit-em-wave
+1. Both move at $c$ in vacuum. The microwave has $\lambda = c/\nu = 2.998 \times 10^8/(2.45 \times 10^9) = \qty{0.122}{m}$.
+2. By a factor of 2, because $I$ grows as $E_0^2$.
+3. The current follows the mean of $E^2$ over many periods, and this mean is the same for every phase of the wave.
+4. $h\nu = hc/\lambda = 6.626 \times 10^{-34} \times 2.998 \times 10^8/(532 \times 10^{-9}) = \qty{3.73e-19}{J}$, which is \qty{2.33}{eV}.
+:::
+
+::: answer chk:lit-matter
+1. $v = c/n = 2.998 \times 10^8/2.417 = \qty{1.24e8}{m/s}$.
+2. $\nu = c/\lambda = \qty{5.64e14}{Hz}$, the same in the glass, and $\lambda_n = 532/1.52 = \qty{350}{nm}$.
+3. $L_\mathrm{opt} = 1.333 \times 2.0 + 1.000 \times 3.0 = \qty{5.67}{cm}$, and $t = 0.0567/(2.998 \times 10^8) = \qty{1.89e-10}{s}$.
+4. The dielectric constant comes from slow fields, which turn the polar molecules of water. Light changes its field about $10^{15}$ times in each second, too fast for the molecules, so only the electrons respond.
+:::
+
+::: answer chk:lit-measuring
+1. The illuminance, in lux.
+2. $K = 683 \times 0.631 = \qty{431}{lm/W}$.
+3. Under the lamp $20/1.5^2 = \qty{8.9}{lx}$. At \qty{30}{°} the distance is $1.5/\cos 30° = \qty{1.73}{m}$, so $E_\mathrm{v} = 20 \times 0.866/1.73^2 = \qty{5.8}{lx}$.
+4. The sensor weights each wavelength by $V(\lambda)$, and $V$ is 0.107 at \qty{650}{nm} but close to 1 in the green.
+:::
+
+::: answer chk:lit-torch-lab
+1. Because $1/\sqrt{E_\mathrm{v} - E_\mathrm{b}}$ is a straight line in $r$, whose slope and intercept give $I_\mathrm{v}$ and $r_0$, and a curve is harder to test.
+2. All the values of $y$ fall by the same factor $1/\sqrt{1.15}$. The slope falls by this factor, so $I_\mathrm{v}$, one over the square of the slope, is 15 percent high. The ratio of the intercept to the slope, $r_0$, does not change.
+3. $E_\mathrm{v} = 27.8/(2.00 + 0.008)^2 + 0.8 = \qty{7.7}{lx}$.
+:::
+
 ## Exercises
 
 ::: answer exr:lit-predict-check
@@ -158,4 +185,145 @@ Set $\mathrm{d}b/\mathrm{d}a = 0$, or note that the product of the two terms of 
 (b) $a^* = \sqrt{2.44 \times 550 \times 10^{-9} \times 0.30} = \qty{6.35e-4}{m} = \qty{0.635}{mm}$, and the least blur is \qty{1.27}{mm}. The image of the Sun is $0.30 \times 9.30 \times 10^{-3} = \qty{2.79}{mm}$ wide, so the blur is almost half of it: you see a round spot with a soft edge, and no detail on the Sun.
 
 (c) $2a^*/d' = 2\sqrt{2.44\,\lambda d'}/d' = 2\sqrt{2.44\,\lambda/d'}$, which falls as $1/\sqrt{d'}$. The image of a distant scene grows as $d'$, but the least blur grows only as $\sqrt{d'}$. So a longer camera shows smaller angles: a camera four times longer shows details half as large.
+:::
+
+::: answer exr:lit-green-pointer
+(a) $I = \qty{566}{W/m^2}$, $E_0 = \qty{653}{V/m}$ and $B_0 = \qty{2.18}{\micro T}$. (b) \qty{3.73e-19}{J}, and \qty{2.68e15}{s^{-1}}. (c) The field is smaller, because the beam is wider, and the photons are fewer, because each one carries more energy.
+:::
+
+::: solution exr:lit-green-pointer
+(a) The area of the beam is $\pi(\qty{0.75e-3}{m})^2 = \qty{1.767e-6}{m^2}$, so $I = \qty{1.0e-3}{W}/\qty{1.767e-6}{m^2} = \qty{566}{W/m^2}$. By @eq:lit-irradiance, $E_0 = \sqrt{2 \times 566/(2.998 \times 10^8 \times 8.854 \times 10^{-12})} = \qty{653}{V/m}$, and $B_0 = E_0/c = \qty{2.18}{\micro T}$.
+
+(b) $h\nu = hc/\lambda = \qty{3.73e-19}{J}$, or \qty{2.33}{eV}. The number in each second is $\qty{1.0e-3}{W}/\qty{3.73e-19}{J} = \qty{2.68e15}{s^{-1}}$.
+
+(c) The red beam of \qty{1.0}{mm} had $E_0 = \qty{979}{V/m}$. The green beam has 2.25 times the area, so its irradiance is 2.25 times less and its field is 1.5 times less. The green photon carries $650/532 = 1.22$ times the energy of the red photon, so the same power needs 1.22 times fewer photons: $3.27 \times 10^{15}/1.22 = 2.68 \times 10^{15}$.
+:::
+
+::: answer exr:lit-square-window
+(c) $1.7 \times 10^{-7}$. (d) About 8 periods, \qty{17}{fs}.
+:::
+
+::: hint exr:lit-square-window
+Write $\cos^2$ with the angle $2\omega t$, and integrate the two terms one by one.
+:::
+
+::: solution exr:lit-square-window
+(a) Use $\cos^2 u = \tfrac{1}{2}(1 + \cos 2u)$. Then
+$$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\left[t + \frac{\sin 2\omega t}{2\omega}\right]_0^T = \frac{E_0^2}{2}\left(1 + \frac{\sin 2\omega T}{2\omega T}\right) . $$
+
+(b) The sine is between $-1$ and 1, so the second term in the bracket is at most $1/(2\omega T)$ in size. The mean differs from $\tfrac{1}{2}E_0^2$ by at most this fraction of $\tfrac{1}{2}E_0^2$.
+
+(c) $\omega = 2\pi \times 4.61 \times 10^{14} = \qty{2.90e15}{s^{-1}}$, so $2\omega T = 5.80 \times 10^{6}$, and the fraction is at most $1.7 \times 10^{-7}$. A real detector does not start and stop sharply, which makes the error still smaller.
+
+(d) The fraction is 0.01 when $2\omega T = 100$, so $T = 50/\omega = \qty{1.7e-14}{s}$. One period is $1/\nu = \qty{2.17e-15}{s}$, so this is about 8 periods. Every real detector of light averages over far more periods.
+:::
+
+::: answer exr:lit-taylor
+(a) $2.4 \times 10^{6}$. (b) \qty{4.2e-13}{W}, about \qty{1.2e6}{s^{-1}}. (c) About \qty{250}{m}, so on average 0.004 photons were in the apparatus.
+:::
+
+::: solution exr:lit-taylor
+(a) The plate needs the same energy for a good picture, so the factor is the ratio of the times: $2000 \times \qty{3600}{s}/\qty{3}{s} = 2.4 \times 10^6$.
+
+(b) The weak light has $\qty{1.0e-6}{W}/(2.4 \times 10^6) = \qty{4.2e-13}{W}$. A photon of \qty{550}{nm} carries $hc/\lambda = \qty{3.61e-19}{J}$, so about $(4.2 \times 10^{-13})/(3.61 \times 10^{-19}) = \qty{1.2e6}{s^{-1}}$ photons arrive.
+
+(c) In one second the photons fill a length of \qty{3.0e8}{m} of the beam, so they are $\qty{3.0e8}{m}/(1.2 \times 10^6) = \qty{250}{m}$ apart. In \qty{1}{m} of apparatus there is on average $1/250 = 0.004$ photon. So almost always the box held no photon or one, and the fringes still formed. The numbers of (b) are not Taylor's own, but any reasonable values give a distance much larger than the box.
+:::
+
+::: answer exr:lit-diver
+(a) \qty{5.09e14}{Hz}. (b) \qty{2.25e8}{m/s} and \qty{442}{nm}. (c) Yellow.
+:::
+
+::: solution exr:lit-diver
+(a) The frequency is the frequency in air, $\nu = c/\lambda = 2.998 \times 10^8/(589 \times 10^{-9}) = \qty{5.09e14}{Hz}$.
+
+(b) $v = c/n = \qty{2.25e8}{m/s}$, and $\lambda_n = 589/1.333 = \qty{442}{nm}$.
+
+(c) The diver sees yellow. The colour depends on the frequency, or on the energy of each photon, and the frequency does not change in the water. The light then goes into the eye of the diver, and the retina responds to its frequency (@mis:lit-colour-water).
+:::
+
+::: answer exr:lit-fibre-index
+(a) 1.469. (b) \qty{0.490}{ms}. (c) \qty{0.156}{ms} longer.
+:::
+
+::: solution exr:lit-fibre-index
+(a) The speed in the fibre is $\qty{10.0}{m}/\qty{49.0e-9}{s} = \qty{2.04e8}{m/s}$, so $n = c/v = 2.998 \times 10^8 \times 49.0 \times 10^{-9}/10.0 = 1.469$.
+
+(b) The time grows with the length: $\qty{49.0}{ns} \times 10^5/10 = \qty{4.90e-4}{s} = \qty{0.490}{ms}$.
+
+(c) In vacuum the time is $10^5/(2.998 \times 10^8) = \qty{0.334}{ms}$, so the fibre adds \qty{0.156}{ms}.
+:::
+
+::: answer exr:lit-routes
+(a) \qty{6.52}{ms} in the fibre and \qty{3.96}{ms} by microwave. (b) \qty{5.1}{ms}. (c) \qty{3.82}{ms}.
+:::
+
+::: solution exr:lit-routes
+(a) By @eq:lit-optical-path, the fibre takes $1.468 \times \qty{1331e3}{m}/c = \qty{6.52e-3}{s}$. The microwave link takes $1.0003 \times \qty{1186e3}{m}/c = \qty{3.96e-3}{s}$.
+
+(b) Each way the microwave saves \qty{2.56}{ms}, so the round trip is \qty{5.1}{ms} shorter. Two thirds of the gain come from the index of the glass, and one third from the shorter path.
+
+(c) No signal is faster than $c$ in vacuum, and the shortest path is the line on the surface, if you do not dig through the Earth. So the least time is $\qty{1145e3}{m}/c = \qty{3.82}{ms}$. The microwave route is within 4 percent of this limit.
+:::
+
+::: answer exr:lit-plate-waves
+(a) \qty{122}{\micro m}. (b) \qty{0.211}{ps}. (c) \qty{2}{\micro m}.
+:::
+
+::: solution exr:lit-plate-waves
+(a) The plate replaces the length $d$ of air by the same length of glass, so the optical path grows by $(n - 1)d$ (with $n = 1$ for air). This is 100 wavelengths when $(n - 1)d = 100\lambda$, so $d = 100 \times 633 \times 10^{-9}/0.52 = \qty{1.22e-4}{m} = \qty{122}{\micro m}$.
+
+(b) The delay is the extra optical path divided by $c$: $100 \times 633 \times 10^{-9}/(2.998 \times 10^8) = \qty{2.11e-13}{s}$. This is 100 periods of the light.
+
+(c) $d$ is proportional to $1/(n - 1)$, so an error of 0.01 in $n - 1 = 0.52$ gives a relative error of $0.01/0.52 = 1.9$ percent in $d$, about \qty{2}{\micro m}.
+:::
+
+::: answer exr:lit-maxwell-air
+(b) $2.95 \times 10^{-4}$, within 1 percent of the measured value. (c) $\kappa = 1.777$ at the frequency of light, 44 times less than at low frequency.
+:::
+
+::: solution exr:lit-maxwell-air
+(a) For $x \ll 1$, $\sqrt{1 + x} \approx 1 + x/2$, the first two terms of the binomial series. So $n = \sqrt{\kappa} \approx 1 + x/2$, and $n - 1 \approx x/2$.
+
+(b) $x = 5.9 \times 10^{-4}$, so $n - 1 = 2.95 \times 10^{-4}$. The measured value $2.93 \times 10^{-4}$ is 0.7 percent smaller. The molecules of air, $\mathrm{N_2}$ and $\mathrm{O_2}$, have no dipole, so the relation holds.
+
+(c) Read @eq:lit-maxwell-index the other way: $\kappa = n^2 = 1.333^2 = 1.777$. At low frequency $\kappa = 78.5$, 44 times more, because the dipoles of the molecules turn in a slow field but not in the field of light.
+:::
+
+::: answer exr:lit-lux-to-watts
+(a) About \qty{1000}{W/m^2}, about three quarters of the value above the air. (b) About \qty{10000}{lx}. (c) About \qty{86000}{lx}.
+:::
+
+::: solution exr:lit-lux-to-watts
+(a) $I = E_\mathrm{v}/K = \qty{100000}{lx}/\qty{100}{lm/W} = \qty{1000}{W/m^2}$. The air scatters and absorbs about a quarter of the light, and more when the Sun is low.
+
+(b) The area of the spot is $\pi(\qty{1.5e-3}{m})^2 = \qty{7.07e-6}{m^2}$, and the luminous flux of the red beam is \qty{0.073}{lm}. So $E_\mathrm{v} = 0.073/(7.07 \times 10^{-6}) = \qty{1.0e4}{lx}$.
+
+(c) The green beam has \qty{0.60}{lm}, so $E_\mathrm{v} = \qty{8.6e4}{lx}$. The red spot has a tenth of the illuminance of sunlight, and the green spot almost as much as sunlight. The irradiance of both spots is \qty{141}{W/m^2}, a tenth of sunlight: the eye weights the green light more.
+:::
+
+::: answer exr:lit-desk-lamp
+(b) \qty{400}{lx} and \qty{141}{lx}. (c) $x = 0.766h = \qty{0.38}{m}$. (d) $h = \qty{0.35}{m}$, with \qty{154}{lx}.
+:::
+
+::: solution exr:lit-desk-lamp
+(a) The point is at the distance $r = \sqrt{h^2 + x^2}$ from the lamp. The light arrives at the angle $\theta$ from the vertical, which is the normal of the desk, with $\cos\theta = h/r$. By @eq:lit-inverse-square, $E_\mathrm{v} = I_\mathrm{v}\cos\theta/r^2 = I_\mathrm{v}h/r^3 = I_\mathrm{v}h/(h^2 + x^2)^{3/2}$.
+
+(b) At $x = 0$, $E_\mathrm{v} = I_\mathrm{v}/h^2 = 100/0.25 = \qty{400}{lx}$. At $x = \qty{0.50}{m}$, $h^2 + x^2 = \qty{0.50}{m^2}$ and $(h^2 + x^2)^{3/2} = \qty{0.354}{m^3}$, so $E_\mathrm{v} = 100 \times 0.50/0.354 = \qty{141}{lx}$.
+
+(c) With $u = x/h$, the ratio to the centre is $(1 + u^2)^{-3/2}$. It is $\tfrac{1}{2}$ when $1 + u^2 = 2^{2/3} = 1.587$, so $u = 0.766$ and $x = \qty{0.383}{m}$.
+
+(d) Take the derivative of $h(h^2 + x^2)^{-3/2}$ with respect to $h$ and set it to zero: $(h^2 + x^2) - 3h^2 = 0$, so $h = x/\sqrt{2} = \qty{0.354}{m}$. Then $E_\mathrm{v} = 100 \times 0.354/(0.125 + 0.25)^{3/2} = \qty{154}{lx}$. A lamp that is too high is far from the book, and a lamp that is too low sends its light onto the book at a slant.
+:::
+
+::: answer exr:lit-lab-check
+(a) \qty{25.6}{lx\,m^2} and \qty{27.0}{lx\,m^2}. (b) \qty{27.8}{lx\,m^2} and \qty{27.3}{lx\,m^2}. (c) Smaller by 1.5 percent.
+:::
+
+::: solution exr:lit-lab-check
+(a) At \qty{0.20}{m}, $(641.8 - 0.8) \times 0.20^2 = \qty{25.6}{lx\,m^2}$. At \qty{1.50}{m}, $(12.8 - 0.8) \times 1.50^2 = \qty{27.0}{lx\,m^2}$. They differ by 5 percent, more than the errors of 2 or 4 percent. The near point is low.
+
+(b) At \qty{0.20}{m}, $641.0 \times 0.2083^2 = \qty{27.8}{lx\,m^2}$. At \qty{1.50}{m}, $12.0 \times 1.5083^2 = \qty{27.3}{lx\,m^2}$. They now agree within the error of the far point, which is 4 percent. The offset of \qty{8}{mm} matters most at small $r$: it is 4 percent of \qty{0.20}{m}, and 8 percent in $r^2$.
+
+(c) The sensor then receives the light at \qty{10}{°}, and its reading falls by $\cos 10° = 0.985$ at all distances. The fitted $I_\mathrm{v}$ falls by the same factor, 1.5 percent, and $r_0$ does not change. The error is smaller than the error of the calibration.
 :::

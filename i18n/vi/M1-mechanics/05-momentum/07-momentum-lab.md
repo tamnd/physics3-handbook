@@ -1,7 +1,7 @@
 ---
 title: Thực hành
 source: content/M1-mechanics/05-momentum/07-momentum-lab.md
-source_hash: "8adbab5b"
+source_hash: "684a7f4b"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Chương này có hai bài thực hành. Trong bài thứ nhất, bạn quay phi
 ::: lab lab:toy-car-collisions (Va chạm của hai xe đồ chơi) {kind=home kit=phone}
 *Mục tiêu.* Đo tổng động lượng của hai xe đồ chơi trước và sau va chạm, kèm độ bất định, cho các va chạm dính và các va chạm nảy.
 
-*Dụng cụ.* Hai xe đồ chơi lăn thật trơn, mỗi xe nặng từ $100$ đến $\qty{300}{g}$. Một cục đất nặn và một sợi dây chun chắc. Một cân nhà bếp đọc được tới $\qty{1}{g}$. Một điện thoại quay được 240 hình mỗi giây, và một điện thoại thứ hai, một chân máy hoặc một chồng sách để giữ nó. Một thước mét hoặc một dải giấy có vạch chia mỗi $\qty{10}{cm}$. Phần mềm miễn phí Tracker, hoặc bất kì phần mềm nào cho vị trí của một điểm trong từng hình của video.
+*Dụng cụ.* Hai xe đồ chơi lăn thật trơn, mỗi xe nặng từ $100$ đến $\qty{300}{g}$. Một cục đất nặn và một sợi dây chun chắc. Một cân nhà bếp chỉ tới $\qty{1}{g}$. Một điện thoại quay được 240 hình mỗi giây, và một điện thoại thứ hai, một chân máy hoặc một chồng sách để giữ nó. Một thước mét hoặc một dải giấy có vạch chia mỗi $\qty{10}{cm}$. Phần mềm miễn phí Tracker, hoặc bất kì phần mềm nào cho vị trí của một điểm trong từng hình của video.
 
 *Bố trí.* @fig:cart-lab-setup vẽ cách bố trí.
 
@@ -36,18 +36,18 @@ Cách bố trí bài thực hành, nhìn từ bên cạnh. Một điện thoại
 
 1. Trong Tracker, đặt thang đo theo thước mét và đặt tốc độ quay là 240 hình mỗi giây.
 2. Bám theo dấu của mỗi xe trong từng hình.
-3. Trước va chạm, khớp một đường thẳng với $x(t)$ trên 12 hình cho mỗi xe. Độ dốc là vận tốc.
+3. Trước va chạm, khớp một đường thẳng với $x(t)$ trên 12 hình cho mỗi xe. Hệ số góc là vận tốc.
 4. Sau va chạm, làm tương tự. Với hai xe dính nhau, khớp một đường thẳng cho cả hai dấu.
 5. Lấy các đoạn khớp càng gần va chạm càng tốt, nhưng bỏ các hình của chính lúc va chạm.
 6. Tính động lượng $p = m v$ của mỗi xe và tổng động lượng trước và sau.
 
-@fig:cart-lab-tracks vẽ quỹ đạo của lần chạy 1 trong bản ghi mẫu mô phỏng dưới đây. Trước va chạm, hai dấu chuyển động trên hai đường thẳng có độ dốc khác nhau; sau va chạm, chúng chuyển động trên hai đường song song, vì hai xe đi cùng nhau. Các khung hình của chính va chạm nằm trong dải xám. Chúng kéo dài khoảng $\qty{12}{ms}$, ba khung hình, và các phép khớp bỏ chúng ra.
+@fig:cart-lab-tracks vẽ vị trí theo thời gian của hai xe ở lần đo 1 trong bộ số liệu mẫu mô phỏng dưới đây. Trước va chạm, hai dấu chuyển động theo hai đường thẳng có hệ số góc khác nhau; sau va chạm, chúng theo hai đường song song, vì hai xe đi cùng nhau. Các khung hình của chính va chạm nằm trong dải xám. Chúng kéo dài khoảng $\qty{12}{ms}$, ba khung hình, và các phép khớp bỏ chúng ra.
 
 ::: figure fig:cart-lab-tracks {fig=m1-05-cart-lab-tracks width=1}
-Vị trí các dấu của hai xe trong lần chạy 1 của bản ghi mẫu mô phỏng, mỗi khung hình một chấm. Các đường đen là các phép khớp trên 12 khung hình ở mỗi bên của va chạm (dải xám); độ dốc của chúng là các vận tốc trong bảng. Sai số của một vị trí, $\qty{1}{mm}$, nhỏ hơn một chấm.
+Vị trí các dấu của hai xe trong lần đo 1 của bộ số liệu mẫu mô phỏng, mỗi khung hình một chấm. Các đường đen là các phép khớp trên 12 khung hình ở mỗi bên của va chạm (dải xám); hệ số góc của chúng là các vận tốc trong bảng. Sai số của một vị trí, $\qty{1}{mm}$, nhỏ hơn một chấm.
 :::
 
-Độ bất định của một vận tốc khớp được vào khoảng $\qty{0.02}{m/s}$ khi vị trí của dấu có sai số $\qty{1}{mm}$ trong mỗi hình. Phần mềm khớp sẽ cho bạn con số này. Cân cho mỗi khối lượng với độ chính xác $\qty{1}{g}$. Khi đó độ bất định của một động lượng là $\sigma_p = \sqrt{(m\,\sigma_v)^2 + (v\,\sigma_m)^2}$. Độ bất định của một tổng các số hạng độc lập cộng theo bình phương, nên độ bất định của tổng động lượng là căn bậc hai của tổng bình phương độ bất định của các số hạng.
+Độ bất định của một vận tốc khớp được vào khoảng $\qty{0.02}{m/s}$ khi vị trí của dấu có sai số $\qty{1}{mm}$ trong mỗi hình. Phần mềm khớp sẽ cho bạn con số này. Cân cho mỗi khối lượng với độ chính xác $\qty{1}{g}$. Khi đó độ bất định của một động lượng là $\sigma_p = \sqrt{(m\,\sigma_v)^2 + (v\,\sigma_m)^2}$. Độ bất định của các số hạng độc lập cộng theo căn bậc hai của tổng bình phương: độ bất định của tổng động lượng là căn bậc hai của tổng bình phương độ bất định của các số hạng.
 
 *Một bộ số liệu mẫu.* Bảng dưới cho kết quả của năm lần đo. Bộ số liệu này được tính từ một mô hình của các lần đo như vậy, giống như số liệu ở phần mở đầu. Nó không phải là một phép đo. Động lượng tính bằng $\mathrm{kg\,m/s}$, và mỗi độ bất định là một độ bất định chuẩn.
 
@@ -59,7 +59,7 @@ Vị trí các dấu của hai xe trong lần chạy 1 của bản ghi mẫu mô
 | 4 | nảy | 0,152 | 0,148 | $0{,}108 \pm 0{,}004$ | $0{,}102 \pm 0{,}004$ |
 | 5 | nảy | 0,152 | 0,248 | $0{,}129 \pm 0{,}006$ | $0{,}140 \pm 0{,}006$ |
 
-@fig:cart-lab-momentum-table vẽ bảng này. Trong mỗi lần đo, hiệu của hai tổng vào cỡ một độ bất định tổng hợp, đúng như sai số ngẫu nhiên. Vậy số liệu phù hợp với định luật bảo toàn động lượng, cả cho va chạm dính lẫn va chạm nảy. Trong các lần đo dính, động năng giảm khoảng một nửa hoặc hơn, nhưng động lượng thì không đổi.
+@fig:cart-lab-momentum-table vẽ bảng này. Trong mỗi lần đo, hiệu của hai tổng vào cỡ một độ bất định tổng hợp, đúng như ta chờ đợi ở sai số ngẫu nhiên. Vậy số liệu phù hợp với định luật bảo toàn động lượng, cả cho va chạm dính lẫn va chạm nảy. Trong các lần đo dính, động năng giảm khoảng một nửa hoặc hơn, nhưng động lượng thì không đổi.
 
 ::: figure fig:cart-lab-momentum-table {fig=m1-05-cart-lab-momentum-table width=1}
 Tổng động lượng trước (vòng tròn rỗng) và sau (vòng tròn đặc) của từng lần trong năm lần đo của bộ số liệu mẫu mô phỏng, với thanh sai số bằng một độ bất định chuẩn. Các lần 1 đến 3 dính, các lần 4 và 5 nảy. Trong mỗi lần đo, hai điểm phù hợp với nhau trong phạm vi thanh sai số.
@@ -88,7 +88,7 @@ Tốc độ lúc rời bệ là tốc độ của bệ phóng do Trái Đất qu
 *Xử lí số liệu.*
 
 1. Từ các khối lượng, tìm tốc độ trung bình mà tầng đốt khối lượng của nó, từ lúc rời bệ đến lúc tắt động cơ giữa. Sau đó tìm tốc độ ấy từ lúc tắt động cơ giữa đến lúc tắt các động cơ ngoài.
-2. So sánh tỉ số của hai tốc độ đốt với $4/5$. Sau lần tắt thứ nhất, bốn trong năm động cơ vẫn cháy.
+2. So sánh tỉ số của hai tốc độ đốt với $4/5$. Sau lần tắt thứ nhất, bốn trong năm động cơ vẫn hoạt động.
 3. Tính tỉ số khối lượng và tốc độ theo phương trình tên lửa tại cả hai lần tắt, với $u = \qty{2.594}{km/s}$ và tốc độ ban đầu bằng tốc độ của bệ phóng.
 4. Tìm tổn hao tại mỗi lần tắt: tốc độ lí tưởng trừ tốc độ đo được.
 5. Tính tổn hao do trọng lực $g t$ của một chuyến bay thẳng đứng tại mỗi lần tắt. Tổn hao bạn tìm được lớn hơn hay nhỏ hơn? Vì sao?
@@ -99,7 +99,7 @@ Tốc độ lúc rời bệ là tốc độ của bệ phóng do Trái Đất qu
 Bảng cân đối tốc độ của tầng thứ nhất AS-506 lúc tắt các động cơ ngoài. Phương trình tên lửa cho $\qty{3.25}{km/s}$. Tầng này thêm $\qty{2.36}{km/s}$ vào tốc độ của bệ phóng; $\qty{0.90}{km/s}$ còn lại mất do trọng lực và lực cản. Ba số này đã được làm tròn, nên tổng của chúng lệch $\qty{0.01}{km/s}$. Thanh màu xám là tổn hao $g t$ của một chuyến bay thẳng đứng, một cận trên của tổn hao do trọng lực khi quỹ đạo nghiêng dần.
 :::
 
-Tổn hao nhỏ hơn cận $g t$, vốn bằng $\qty{1.32}{km/s}$ ở lần tắt thứ nhất và $\qty{1.58}{km/s}$ ở lần thứ hai. Tên lửa chỉ bay thẳng đứng trong vài giây đầu, rồi nghiêng dần. Chỉ thành phần của trọng lượng dọc theo quỹ đạo làm nó chậm lại, và lúc tắt các động cơ ngoài quỹ đạo chỉ còn chếch $19^\circ$ so với phương ngang. Giữa hai lần tắt có một điều lạ. Tốc độ đo được tăng thêm $\qty{785}{m/s}$, nhiều hơn $\qty{763}{m/s}$ của phương trình tên lửa, dù trọng lực vẫn tác dụng. Nguyên nhân là tốc độ phụt khí. Trên độ cao $\qty{40}{km}$ không khí loãng và đẩy ít hơn vào luồng khí ở miệng loa phụt. Vì thế động cơ F-1 cho lực đẩy trên mỗi kilôgam khí lớn hơn ở mực nước biển, như thể nó phụt khí nhanh hơn.
+Tổn hao nhỏ hơn cận $g t$, vốn bằng $\qty{1.32}{km/s}$ ở lần tắt thứ nhất và $\qty{1.58}{km/s}$ ở lần thứ hai. Tên lửa chỉ bay thẳng đứng trong vài giây đầu, rồi nghiêng dần. Chỉ thành phần của trọng lượng dọc theo quỹ đạo làm nó chậm lại, và lúc tắt các động cơ ngoài quỹ đạo chỉ còn chếch $19^\circ$ so với phương ngang. Các con số giữa hai lần tắt cho thấy một điều lạ. Tốc độ đo được tăng thêm $\qty{785}{m/s}$, nhiều hơn $\qty{763}{m/s}$ của phương trình tên lửa, dù trọng lực vẫn tác dụng. Nguyên nhân là tốc độ phụt khí. Trên độ cao $\qty{40}{km}$ không khí loãng và đẩy ít hơn vào luồng khí ở miệng loa phụt. Vì thế động cơ F-1 cho lực đẩy trên mỗi kilôgam khí lớn hơn ở mực nước biển, như thể nó phụt khí nhanh hơn.
 
 *Điều còn ngờ.* Mô hình dùng tốc độ phụt khí ở mực nước biển cho toàn bộ quá trình đốt. Tốc độ phụt khí thực tăng khi không khí loãng dần, nên tốc độ lí tưởng thực lớn hơn, và tổn hao thực cũng lớn hơn: tổn hao ta tìm được là một cận dưới. Mô hình cũng so sánh các tốc độ chứ không phải các vận tốc. Với các hướng trong Table 4-2, độ biến thiên vận tốc lúc tắt các động cơ ngoài có độ lớn $\qty{2.40}{km/s}$, và tổn hao là $\qty{0.86}{km/s}$ thay vì $\qty{0.90}{km/s}$. Khối lượng tính cả mọi khối lượng rời tên lửa, không chỉ nhiên liệu đã đốt. Bộ số liệu chỉ có ba điểm, nên nó không cho thấy hình dạng của đường cong giữa các điểm.
 :::

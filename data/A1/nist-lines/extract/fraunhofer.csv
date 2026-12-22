@@ -1,0 +1,11 @@
+# The Fraunhofer letters of single lines of one atom or ion, with the NIST ASD line of each, by data/A1/nist-lines/fetch.py; wavelengths in air in nm; D3 is a bright chromospheric line, not a dark line of the disk; the hydrogen letters C, F and h are in data/Q1/nist-h-lines
+letter,spectrum,obs_wl_air_nm,unc_nm
+D1,Na I,589.592424,0.000003
+D2,Na I,588.995095,0.000003
+D3,He I,587.5621,
+E2,Fe I,527.03560,0.00008
+b1,Mg I,518.36042,
+b2,Mg I,517.26843,
+b4,Mg I,516.73216,
+H,Ca II,396.847,
+K,Ca II,393.366,

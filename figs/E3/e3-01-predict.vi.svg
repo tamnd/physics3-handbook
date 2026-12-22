@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.58pt" height="160.7pt" viewBox="0 0 251.58 160.7">
 <!-- figure e3-01-predict from figs/E3/e3-01-predict.py, function predict; fig:lit-predict -->
-<metadata id="m3-figure">{"name": "e3-01-predict", "source": "figs/E3/e3-01-predict.py", "function": "predict", "labels": ["fig:lit-predict"], "sha256": "9543e9a4966aa4a8adb1f9fb14ca1643f32fb172cf2d232d01fc1a2810193700", "sidecar": "9cd13b638fbd754061d19754934f0ee82223a68d3fdec833d6364f222943e9a8", "alt": "A card lies flat, high above a floor, with a small square hole in the middle; an inset shows the hole, 2 millimetres on a side. Sunlight comes from straight above. Lines from the Sun pass through the hole and spread a little on the way down to the floor, 2.0 metres below, where a question mark marks the patch of light."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-predict", "source": "figs/E3/e3-01-predict.py", "function": "predict", "labels": ["fig:lit-predict"], "sha256": "4aa419e50b4274cf4b0d6b707e87a9a6828de2d73f76ec7a39362274a88d0eea", "sidecar": "9cd13b638fbd754061d19754934f0ee82223a68d3fdec833d6364f222943e9a8", "alt": "A card lies flat, high above a floor, with a small square hole in the middle; an inset shows the hole, 2 millimetres on a side. Sunlight comes from straight above. Lines from the Sun pass through the hole and spread a little on the way down to the floor, 2.0 metres below, where a question mark marks the patch of light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -182,14 +182,14 @@
 <use xlink:href="#glyph-0-13" x="64.497" y="99.858"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="124.605" y="50.655"/>
-<use xlink:href="#glyph-0-14" x="127.433" y="50.655"/>
-<use xlink:href="#glyph-0-13" x="131.523" y="50.655"/>
+<use xlink:href="#glyph-0-7" x="195.934" y="57.155"/>
+<use xlink:href="#glyph-0-14" x="198.762" y="57.155"/>
+<use xlink:href="#glyph-0-13" x="202.852" y="57.155"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="140.83" y="50.655"/>
-<use xlink:href="#glyph-0-16" x="145.242" y="50.655"/>
-<use xlink:href="#glyph-0-17" x="147.668" y="50.655"/>
+<use xlink:href="#glyph-0-15" x="212.159" y="57.155"/>
+<use xlink:href="#glyph-0-16" x="216.572" y="57.155"/>
+<use xlink:href="#glyph-0-17" x="218.997" y="57.155"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="172.912" y="116.034"/>

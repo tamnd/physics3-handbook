@@ -2,7 +2,7 @@
 title: Collisions in one dimension
 ---
 
-Two carts roll toward each other on a straight track, hit and move apart. Chapter 5 gave one rule for the [collision]{.idx sub="in one dimension"}: the total momentum is the same before and after it. But there are two speeds to find after the collision, and one equation cannot give two unknowns. This section adds the second rule for two cases, the collision in which the bodies stick and the collision in which no kinetic energy is lost.
+Two carts roll toward each other on a straight track and hit. You know how fast each one came. How fast does each one leave? Chapter 5 gave one rule for the [collision]{.idx sub="in one dimension"}: the total momentum is the same before and after it. But you have two speeds to find, and one equation cannot give two unknowns. You need to know something more about how the carts meet. This section adds the second rule for two cases: the carts stick together, or they part without any loss of kinetic energy.
 
 ## The model of a short collision
 
@@ -48,7 +48,7 @@ This is the velocity of the centre of mass of the two bodies (@eq:p-equals-mv). 
 
 When body 2 is at rest before the collision, $v_\mathrm{f} = m_1 v_{1\mathrm{i}}/(m_1 + m_2)$. The ratio of the kinetic energies after and before the collision is
 $$ \frac{K_\mathrm{f}}{K_\mathrm{i}} = \frac{\tfrac12 (m_1 + m_2) v_\mathrm{f}^2}{\tfrac12 m_1 v_{1\mathrm{i}}^2} = \frac{m_1}{m_1 + m_2} . $$ {#eq:sticky-energy-ratio}
-So the fraction $m_2/(m_1 + m_2)$ of the kinetic energy is lost. A fly that hits a moving car loses almost none of the kinetic energy of the pair, because only the speed of the fly changes much. A car that hits a parked truck of the same mass loses half. A bullet that stops in a heavy block loses almost all of its kinetic energy, and that is why the block gets hot. @fig:sticky-loss-vs-mass-ratio shows the fraction for all mass ratios.
+So the fraction $m_2/(m_1 + m_2)$ of the kinetic energy is lost. A car that hits a fly in the air loses almost none of its kinetic energy, because only the speed of the fly changes much. When a car hits a parked van of the same mass, half of the kinetic energy is lost. A bullet that stops in a heavy block loses almost all of its kinetic energy, and the bullet and the wood around it get warm. @fig:sticky-loss-vs-mass-ratio shows the fraction for all mass ratios.
 
 ::: figure fig:sticky-loss-vs-mass-ratio {fig=m1-07-sticky-loss-vs-mass-ratio width=1}
 The fraction of the kinetic energy that a perfectly inelastic collision turns into other forms, against the mass ratio $m_2/m_1$ on a log scale. Body 2 is at rest before the collision. The curve is $m_2/(m_1 + m_2)$. It is one half for equal masses and goes to 1 for a light body that hits a heavy one.
@@ -91,7 +91,7 @@ So the two conservation laws have exactly two solutions: the bodies miss, or the
 Lean checks the result of this derivation on a line, for masses $m_1 > 0$ and $m_2 > 0$. The final velocities have the momentum and the kinetic energy of the start if and only if $v_{1\mathrm{f}} = v_{1\mathrm{i}}$ and $v_{2\mathrm{f}} = v_{2\mathrm{i}}$, or the final velocities are those of @eq:elastic-1d. So in Lean too the two conservation laws have exactly two solutions, and both solutions obey the two laws.
 :::
 
-@eq:relative-velocity-reverses is the useful form. In an elastic collision the relative velocity of the bodies reverses: they move apart after the collision as fast as they came together before it. @fig:relative-velocity-reverses shows this on a graph of position against time.
+@eq:relative-velocity-reverses is the form to remember. In an elastic collision the relative velocity of the bodies reverses: they move apart after the collision as fast as they came together before it. @fig:relative-velocity-reverses shows this on a graph of position against time.
 
 @fig:elastic-energy-ellipse shows the two solutions as a picture. Each pair of final velocities $(v_{1\mathrm{f}}, v_{2\mathrm{f}})$ is a point of a plane. The momentum law allows the points of a straight line, and the energy law allows the points of an ellipse. The line cuts the ellipse in two points. One is the start, and the other is the result of the collision.
 

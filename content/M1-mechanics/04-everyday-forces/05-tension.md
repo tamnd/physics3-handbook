@@ -2,7 +2,7 @@
 title: Tension, ropes and pulleys
 ---
 
-Ropes, strings, cables and chains pull. They carry a force from one place to another, and around corners. This section defines the tension of a rope, shows what a pulley does to it, and finds why a few turns of rope around a post can hold a ship.
+A sailor can hold a boat against the wind with one hand, if the rope goes a few times around a post on the quay. Ropes, strings, cables and chains carry a force from one place to another, and around corners, and they can only pull. This section defines the tension of a rope, shows what a pulley does to it, and finds why a few turns around the post are enough.
 
 ## The ideal rope
 
@@ -34,7 +34,7 @@ The [block and tackle]{.idx} does not give something for nothing. To lift the lo
 
 ## A rope around a post
 
-Sailors tie a boat to a post on the quay with a few turns of rope. A small pull on the free end holds the large pull of the boat. Friction between the rope and the post does the work, and the effect grows fast with the number of turns.
+This is how the sailor of the opening holds the boat. His pull on the free end is small, and friction between the rope and the post holds the rest. The effect grows fast with the number of turns.
 
 Take a rope wrapped around a fixed round post, as in @fig:rope-element. The load pulls one end with the tension $F_{T,1}$, and you hold the other end with the smaller tension $F_{T,2}$. Let $\theta$ be the angle of contact, in radians: one full turn is $2\pi$. Look at a short piece of the rope in contact with the post, over the small angle $\mathrm{d}\theta$.
 
@@ -50,7 +50,7 @@ $$ F_{T,1} = F_{T,2}\,e^{\mu_s\theta}. $$ {#eq:capstan}
 Both sides have the unit of force, and $\mu_s\theta$ has no unit, as the argument of an exponential must.
 :::
 
-@eq:capstan is the **capstan equation**. A capstan is the drum on a ship that the crew turned to pull in a rope or an anchor chain. The equation gives the largest load that a holding pull $F_{T,2}$ can hold. Three things about it surprise most people. The radius of the post does not appear. The load grows exponentially with the angle, so each extra turn multiplies the load by the same factor, $e^{2\pi\mu_s}$. And the factor is large: with $\mu_s = 0.30$ one turn gives a factor of 6.6, and three turns give 286. @fig:capstan-curve shows the factor against the number of turns.
+@eq:capstan is the **capstan equation**. A capstan is the drum on a ship that the crew turned to pull in a rope or an anchor chain. The equation gives the largest load that a holding pull $F_{T,2}$ can hold. Three things about it may surprise you. The radius of the post does not appear. The load grows exponentially with the angle, so each extra turn multiplies the load by the same factor, $e^{2\pi\mu_s}$. And the factor is large: with $\mu_s = 0.30$ one turn gives a factor of 6.6, and three turns give 286. @fig:capstan-curve shows the factor against the number of turns.
 
 ::: figure fig:capstan-curve {fig=m1-04-capstan-curve width=0.85}
 The largest ratio $F_{T,1}/F_{T,2}$ of the load to the holding pull, against the number of turns of rope around a post, for $\mu_s = 0.20$, 0.30 and 0.50. The vertical axis is logarithmic, so each curve is a straight line: each turn multiplies the ratio by $e^{2\pi\mu_s}$.
