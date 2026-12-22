@@ -40,6 +40,13 @@ title: Solutions
 4. $f \propto 1/\sqrt C$, so the capacitance must fall to a quarter.
 :::
 
+::: answer chk:sod-superposition
+1. $2\cos(t - 0.1) + 0.5\cos(4t - 3.0)$.
+2. The transient solves the free equation, which is linear and homogeneous, so a sum of free motions is again one; the initial values of the parts add up to the initial values of the whole.
+3. By 1.74 percent: the ratio is 1.0174.
+4. The suspension of its cone stiffens at large swings, and the air in a closed box is not a linear spring at large compressions.
+:::
+
 ## Exercises
 
 ::: answer exr:sod-predict-check
@@ -228,7 +235,7 @@ With no damping the free part is $A\cos 20t + B\sin 20t$ and the steady state is
 
 (b) The envelope is largest, $1/38 = \qty{0.0263}{m}$, at $t = \pi/2 + n\pi$, and zero at $t = n\pi$, every \qty{3.14}{s}, as the figure shows. These are beats: the transient and the steady state, at nearby frequencies, drift in and out of step, and the swing comes and goes with the beat period $2\pi/(\omega_0 - \omega) = \qty{3.14}{s}$, the time between two silences.
 
-(c) As $\omega$ nears $\omega_0$ the beats get longer and taller. In the limit, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ goes to its derivative quotient, $t\sin(\omega_0 t)/(2\omega_0)$ in units of $F_0/m$: a swing that grows in proportion to the time, the undamped case.
+(c) As $\omega$ nears $\omega_0$ the beats get longer and taller. In the limit, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ goes to its derivative quotient, $t\sin(\omega_0 t)/(2\omega_0)$ in units of $F_0/m$: a swing that grows in proportion to the time, the undamped case of @mis:sod-infinite.
 
 (d) A small damping makes the transient die with the rate $\gamma$. The beats fade, and after a few times $1/\gamma$ only the steady state is left, at the drive frequency \qty{18}{s^{-1}} with the amplitude close to $1/76 = \qty{0.0132}{m}$, half the height of the largest beat.
 :::
@@ -247,3 +254,30 @@ At \qty{1009}{kHz}, $f_0/f - f/f_0 = -0.017920$, $Q^2(\dots)^2 = 0.8028$ and the
 (c) The width is $f_0/Q = \qty{5.97}{kHz}$, less than the \qty{9}{kHz} band of the station. A tone \qty{4.5}{kHz} above the carrier keeps $1/(1 + 167.4^2 \times 0.008980^2) = 0.307$ of its power, and one below 0.305: the high notes are cut down. A single tuned circuit cannot both take a whole station and shut out its neighbours, which is why a good receiver uses several.
 :::
 
+::: answer exr:sod-square
+(a) $\sin t$: \qty{0.12498}{m}, \qty{0.0187}{rad}; $\tfrac13\sin 3t$: \qty{0.7407}{m}, $\pi/2$; $\tfrac15\sin 5t$: \qty{0.01249}{m}, \qty{3.0948}{rad}. (b) The second, 5.93 times the first. (c) Almost a pure $-\cos 3t$.
+:::
+
+::: solution exr:sod-square
+(a) $Q = 20$ gives $\gamma = 3/40 = \qty{0.075}{s^{-1}}$, and with $m = \qty{1}{kg}$ each term $F\sin\omega t$, the real part of $-iF\,e^{i\omega t}$, gives the response $X\sin(\omega t - \varphi)$ with the same $X$ and $\varphi$ as for $F\cos\omega t$, and by @eq:sod-complex-amplitude $\tilde x = F/(9 - \omega^2 + 0.15i\omega)$, in metres. For $\omega = 1$: $1/(8 + 0.15i)$, modulus $0.12498$ and lag $\arctan(0.15/8) = \qty{0.0187}{rad}$. For $\omega = 3$: $(1/3)/(0.45i)$, modulus $0.7407$ and lag $\pi/2$. For $\omega = 5$: $(1/5)/(-16 + 0.75i)$, modulus $0.012486$ and lag $\pi - \arctan(0.75/16) = \qty{3.0948}{rad}$.
+
+(b) The term at $3t$ is the weakest drive but one, and gives the largest motion: $0.7407/0.12498 = 5.93$ times the first, and 59 times the third.
+
+(c) The steady state is $0.12498\sin(t - 0.0187) - 0.7407\cos 3t + 0.0125\sin(5t - 3.0948)$, almost a pure $-\cos 3t$ with a ripple of a sixth of its size at the frequency \qty{1}{s^{-1}}. The oscillator picks the term of the series at its own frequency, as the tuner picks a station.
+:::
+
+::: answer exr:sod-lab-resistor
+(a) $\gamma = \qty{2593}{s^{-1}}$, $\omega_0 = \qty{10027}{s^{-1}}$, $\omega_\mathrm{d} = \qty{9686}{s^{-1}}$, $Q = 1.93$. (b) By 0.431; three extremes. (c) About \qty{1973}{Ω}.
+:::
+
+::: hint exr:sod-lab-resistor
+Compare the characteristic equation with $s^2 + 2\gamma s + \omega_0^2 = 0$. For (c), write $u = R/(2L)$ and $a = 1/(2R_\mathrm{d}C)$; the condition $\gamma = \omega_0$ becomes $(u + a)^2 = 1/(LC) + 4au$.
+:::
+
+::: solution exr:sod-lab-resistor
+(a) The loop now has $R = 470 + 38 = \qty{508}{Ω}$. Then $2\gamma = R/L + 1/(R_\mathrm{d}C)$ gives $\gamma = 2540 + 53.19 = \qty{2593.2}{s^{-1}}$, and $\omega_0^2 = (1 + 508/94000)/(LC) = \qty{1.005404e8}{s^{-2}}$ gives $\omega_0 = \qty{10027.0}{s^{-1}}$. So $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} = \qty{9685.9}{s^{-1}}$ and $Q = \omega_0/(2\gamma) = 1.93$.
+
+(b) The extremes of $e^{-\gamma t}\cos(\omega_\mathrm{d} t - \alpha)$ come every half period, $\pi/\omega_\mathrm{d}$, and each is $e^{-\gamma\pi/\omega_\mathrm{d}} = e^{-0.8411} = 0.431$ of the one before. From \qty{2.1}{V}: 0.906, 0.391 and \qty{0.168}{V}, so only three lie more than \qty{0.20}{V} from the final value, too few for a good fit of $\gamma$.
+
+(c) With the hint, $u^2 + 2au + a^2 = 1/(LC) + 4au$, that is $(u - a)^2 = 1/(LC)$, so $u = a + 1/\sqrt{LC} = 53.19 + 10000 = \qty{10053.2}{s^{-1}}$ and $R = 2Lu = \qty{2010.6}{Ω}$ for the loop. Less the coil, the resistor is \qty{1972.6}{Ω}, near the standard value of \qty{2.0}{kΩ}, which gives a circuit a little overdamped. Without the divider the answer would be $2\sqrt{L/C} - 38 = \qty{1962}{Ω}$.
+:::

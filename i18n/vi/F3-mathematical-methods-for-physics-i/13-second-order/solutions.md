@@ -44,6 +44,13 @@ reviewed_by: ""
 4. $f \propto 1/\sqrt C$, nên điện dung phải giảm còn một phần tư.
 :::
 
+::: answer chk:sod-superposition
+1. $2\cos(t - 0{,}1) + 0{,}5\cos(4t - 3{,}0)$.
+2. Phần chuyển tiếp là nghiệm của phương trình tự do, vốn tuyến tính và thuần nhất, nên một tổng các chuyển động tự do lại là một chuyển động tự do; các giá trị ban đầu của các phần cộng lại thành các giá trị ban đầu của toàn bộ.
+3. Dài hơn 1,74 phần trăm: tỉ số là 1,0174.
+4. Hệ treo của màng loa cứng lên khi dao động lớn, và không khí trong một hộp kín không phải là một lò xo tuyến tính khi bị nén mạnh.
+:::
+
 ## Bài tập
 
 ::: answer exr:sod-predict-check
@@ -232,7 +239,7 @@ Khi không có cản, phần tự do là $A\cos 20t + B\sin 20t$ và trạng th�
 
 (b) Đường bao lớn nhất, $1/38 = \qty{0.0263}{m}$, tại $t = \pi/2 + n\pi$, và bằng không tại $t = n\pi$, cứ mỗi \qty{3.14}{s}, như hình cho thấy. Đây là hiện tượng phách: phần chuyển tiếp và trạng thái ổn định, ở các tần số gần nhau, lúc cùng nhịp lúc lệch nhịp, và dao động đến rồi đi với chu kì phách $2\pi/(\omega_0 - \omega) = \qty{3.14}{s}$, thời gian giữa hai lần lặng.
 
-(c) Khi $\omega$ tiến gần $\omega_0$ các phách dài hơn và cao hơn. Ở giới hạn, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ tiến tới giới hạn của thương đó, $t\sin(\omega_0 t)/(2\omega_0)$ theo đơn vị $F_0/m$: một dao động tăng tỉ lệ với thời gian, trường hợp không cản.
+(c) Khi $\omega$ tiến gần $\omega_0$ các phách dài hơn và cao hơn. Ở giới hạn, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ tiến tới giới hạn của thương đó, $t\sin(\omega_0 t)/(2\omega_0)$ theo đơn vị $F_0/m$: một dao động tăng tỉ lệ với thời gian, trường hợp không cản của @mis:sod-infinite.
 
 (d) Một độ cản nhỏ làm phần chuyển tiếp tắt với tốc độ $\gamma$. Các phách mờ dần, và sau vài lần $1/\gamma$ chỉ còn lại trạng thái ổn định, ở tần số cưỡng bức \qty{18}{s^{-1}} với biên độ gần $1/76 = \qty{0.0132}{m}$, một nửa độ cao của phách lớn nhất.
 :::
@@ -251,3 +258,30 @@ Tại \qty{1009}{kHz}, $f_0/f - f/f_0 = -0{,}017920$, $Q^2(\dots)^2 = 0{,}8028$ 
 (c) Độ rộng là $f_0/Q = \qty{5.97}{kHz}$, nhỏ hơn dải \qty{9}{kHz} của đài. Một âm cao hơn sóng mang \qty{4.5}{kHz} giữ lại $1/(1 + 167{,}4^2 \times 0{,}008980^2) = 0{,}307$ công suất của nó, và một âm thấp hơn giữ lại 0,305: các nốt cao bị cắt bớt. Một mạch cộng hưởng duy nhất không thể vừa nhận trọn một đài vừa chặn các đài bên cạnh, và vì vậy một máy thu tốt dùng nhiều mạch.
 :::
 
+::: answer exr:sod-square
+(a) $\sin t$: \qty{0.12498}{m}, \qty{0.0187}{rad}; $\tfrac13\sin 3t$: \qty{0.7407}{m}, $\pi/2$; $\tfrac15\sin 5t$: \qty{0.01249}{m}, \qty{3.0948}{rad}. (b) Số hạng thứ hai, gấp 5,93 lần số hạng thứ nhất. (c) Gần như một hàm $-\cos 3t$ thuần.
+:::
+
+::: solution exr:sod-square
+(a) $Q = 20$ cho $\gamma = 3/40 = \qty{0.075}{s^{-1}}$, và với $m = \qty{1}{kg}$ mỗi số hạng $F\sin\omega t$, phần thực của $-iF\,e^{i\omega t}$, cho đáp ứng $X\sin(\omega t - \varphi)$ với cùng $X$ và $\varphi$ như với $F\cos\omega t$, và theo @eq:sod-complex-amplitude $\tilde x = F/(9 - \omega^2 + 0{,}15i\omega)$, tính bằng mét. Với $\omega = 1$: $1/(8 + 0{,}15i)$, môđun $0{,}12498$ và độ trễ pha $\arctan(0{,}15/8) = \qty{0.0187}{rad}$. Với $\omega = 3$: $(1/3)/(0{,}45i)$, môđun $0{,}7407$ và độ trễ pha $\pi/2$. Với $\omega = 5$: $(1/5)/(-16 + 0{,}75i)$, môđun $0{,}012486$ và độ trễ pha $\pi - \arctan(0{,}75/16) = \qty{3.0948}{rad}$.
+
+(b) Số hạng ở $3t$ là lực cưỡng bức yếu thứ hai, nhưng cho chuyển động lớn nhất: gấp $0{,}7407/0{,}12498 = 5{,}93$ lần số hạng thứ nhất, và 59 lần số hạng thứ ba.
+
+(c) Trạng thái ổn định là $0{,}12498\sin(t - 0{,}0187) - 0{,}7407\cos 3t + 0{,}0125\sin(5t - 3{,}0948)$, gần như một hàm $-\cos 3t$ thuần với một gợn sóng bằng một phần sáu độ lớn của nó ở tần số \qty{1}{s^{-1}}. Dao động tử chọn số hạng của chuỗi ở tần số riêng của nó, như bộ dò đài chọn một đài.
+:::
+
+::: answer exr:sod-lab-resistor
+(a) $\gamma = \qty{2593}{s^{-1}}$, $\omega_0 = \qty{10027}{s^{-1}}$, $\omega_\mathrm{d} = \qty{9686}{s^{-1}}$, $Q = 1{,}93$. (b) Một thừa số 0,431; ba cực trị. (c) Khoảng \qty{1973}{Ω}.
+:::
+
+::: hint exr:sod-lab-resistor
+So sánh phương trình đặc trưng với $s^2 + 2\gamma s + \omega_0^2 = 0$. Với (c), viết $u = R/(2L)$ và $a = 1/(2R_\mathrm{d}C)$; điều kiện $\gamma = \omega_0$ trở thành $(u + a)^2 = 1/(LC) + 4au$.
+:::
+
+::: solution exr:sod-lab-resistor
+(a) Vòng mạch bây giờ có $R = 470 + 38 = \qty{508}{Ω}$. Khi đó $2\gamma = R/L + 1/(R_\mathrm{d}C)$ cho $\gamma = 2540 + 53{,}19 = \qty{2593.2}{s^{-1}}$, và $\omega_0^2 = (1 + 508/94000)/(LC) = \qty{1.005404e8}{s^{-2}}$ cho $\omega_0 = \qty{10027.0}{s^{-1}}$. Vậy $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} = \qty{9685.9}{s^{-1}}$ và $Q = \omega_0/(2\gamma) = 1{,}93$.
+
+(b) Các cực trị của $e^{-\gamma t}\cos(\omega_\mathrm{d} t - \alpha)$ đến sau mỗi nửa chu kì, $\pi/\omega_\mathrm{d}$, và mỗi cực trị bằng $e^{-\gamma\pi/\omega_\mathrm{d}} = e^{-0{,}8411} = 0{,}431$ cực trị trước. Từ \qty{2.1}{V}: 0,906, 0,391 và \qty{0.168}{V}, nên chỉ có ba cực trị cách giá trị cuối hơn \qty{0.20}{V}, quá ít để khớp tốt $\gamma$.
+
+(c) Theo gợi ý, $u^2 + 2au + a^2 = 1/(LC) + 4au$, tức là $(u - a)^2 = 1/(LC)$, nên $u = a + 1/\sqrt{LC} = 53{,}19 + 10000 = \qty{10053.2}{s^{-1}}$ và $R = 2Lu = \qty{2010.6}{Ω}$ cho vòng mạch. Trừ đi cuộn dây, điện trở là \qty{1972.6}{Ω}, gần giá trị chuẩn \qty{2.0}{kΩ}, giá trị này cho một mạch hơi cản mạnh. Nếu không có bộ chia, đáp số sẽ là $2\sqrt{L/C} - 38 = \qty{1962}{Ω}$.
+:::
