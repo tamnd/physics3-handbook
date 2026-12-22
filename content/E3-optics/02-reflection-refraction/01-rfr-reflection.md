@@ -31,7 +31,7 @@ Where is the face that you see in a mirror? Start with one point source $P$ in f
 
 To the eye, the reflected light comes from $P'$, so the eye sees an image there. But no light reaches $P'$, because the mirror has nothing behind it. A screen at $P'$ stays dark. An image that light only seems to come from is a virtual image.
 
-Each point of an object has its image at the same distance behind the mirror. So the image has the same size as the object and the same way up. Then why does a right hand look like a left hand in a mirror? The image is reversed only in depth: a hand that points at the mirror has an image that points back at it. The mirror does not swap left and right. It swaps front and back.
+Each point of an object has its image at the same distance behind the mirror. So the image has the same size as the object and the same way up. Yet a right hand looks like a left hand in a mirror, because the image is reversed in depth. A hand that points at the mirror has an image that points back at it. The mirror does not swap left and right. It swaps front and back.
 
 ::: example ex:rfr-bathroom (The bathroom mirror)
 You are \qty{1.80}{m} tall, with your eyes \qty{0.10}{m} below the top of your head, and you stand \qty{1.5}{m} in front of a wall mirror. How far away is your image? How tall must the mirror be for you to see your whole body, and where must it hang? Does the answer change if you step back?

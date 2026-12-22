@@ -15,7 +15,7 @@ The table gives his values for air into water, and the values of the law of this
 | Ptolemy, $\theta_2$ (degrees) | 8 | 15.5 | 22.5 | 29 | 35 | 40.5 | 45.5 | 50 |
 | Snell's law, $\theta_2$ (degrees) | 7.49 | 14.87 | 22.03 | 28.83 | 35.08 | 40.52 | 44.83 | 47.63 |
 
-Up to $60^\circ$, Ptolemy's angles are within $0.7^\circ$ of the law (@fig:rfr-ptolemy). At $80^\circ$ his angle is $2.4^\circ$ too large. Why? His numbers have a pattern that real measurements do not have. They grow by $8$, $7.5$, $7$, $6.5$, $6$, $5.5$, $5$ and $4.5$ degrees: each step is half a degree less than the step before. Ptolemy seems to have measured some angles and filled in the others with this rule. A rule of this kind fits well at small angles and badly at large ones, where the true curve bends over.
+Up to $60^\circ$, Ptolemy's angles are within $0.7^\circ$ of the law (@fig:rfr-ptolemy). At $80^\circ$ his angle is $2.4^\circ$ too large. The reason is a pattern in his numbers that real measurements do not have. They grow by $8$, $7.5$, $7$, $6.5$, $6$, $5.5$, $5$ and $4.5$ degrees: each step is half a degree less than the step before. Ptolemy seems to have measured some angles and filled in the others with this rule. A rule of this kind fits well at small angles and badly at large ones, where the true curve bends over.
 
 ::: figure fig:rfr-ptolemy {fig=e3-02-ptolemy width=0.75}
 The angle of refraction $\theta_2$ from air into water against the angle of incidence $\theta_1$: Ptolemy's table (points) [@smith1996] and Snell's law with $n = 1.333$ (curve). The dashed line is $\theta_2 = \theta_1$, the path of a ray that does not bend. Ptolemy's values follow the law up to $60^\circ$ and lie above it at larger angles.
@@ -44,18 +44,18 @@ so $\theta_2 = 32.0^\circ$. The ray bends towards the normal by $45^\circ - 32.0
 *Check.* The angle is less than $45^\circ$, as it must be for a ray into a denser material. For a small angle the law gives $\theta_2 \approx \theta_1/n$, here $45/1.333 = 34^\circ$. At $45^\circ$ the sine is already less than the angle, so the true angle is a little smaller.
 :::
 
-What if the light crosses more than one boundary, such as the glass of an aquarium and then the water? Snell's law holds at each flat boundary, so the product $n\sin\theta$ is the same in each layer. So the angle in the water depends only on the angle in the air and on the index of the water. The glass between them does not enter. You use this in @exr:rfr-layers.
+Light often crosses more than one boundary, such as the glass of an aquarium and then the water. Snell's law holds at each flat boundary, so the product $n\sin\theta$ is the same in each layer. So the angle in the water depends only on the angle in the air and on the index of the water. The glass between them does not enter. You use this in @exr:rfr-layers.
 
 ## Huygens' wavefronts
 
-Why sines? The answer comes from the wave of Chapter 1, by an argument that Huygens gave in 1690 [@huygens1690]. Each point of a wavefront sends out a small wavelet, and the new wavefront is the surface that touches all the wavelets. M2 used this construction for the spread of a wave through a gap.
+The sines come from the wave of Chapter 1, by an argument that Huygens gave in 1690 [@huygens1690]. Each point of a wavefront sends out a small wavelet, and the new wavefront is the surface that touches all the wavelets. M2 used this construction for the spread of a wave through a gap.
 
 Let a plane wavefront $AB$ meet the boundary at the angle $\theta_1$, with its end $A$ on the boundary (@fig:rfr-huygens). The end $B$ still has the distance $BD = v_1 t$ to go in the first material, where $v_1 = c/n_1$. In the same time $t$ the wavelet from $A$ grows to the radius $AE = v_2 t$ in the second material. The new wavefront is the line from $D$ that touches this wavelet at $E$. The two right triangles $ABD$ and $AED$ share the side $AD$, so
 $$ \sin\theta_1 = \frac{v_1 t}{AD} , \qquad \sin\theta_2 = \frac{v_2 t}{AD} , \qquad \frac{\sin\theta_1}{v_1} = \frac{\sin\theta_2}{v_2} . $$ {#eq:rfr-huygens}
 With $v = c/n$ this is Snell's law. So the ray bends because the wave is slower on one side of the boundary. The index that sets the speed in Chapter 1 also sets the bending.
 
 ::: figure fig:rfr-huygens {fig=e3-02-huygens width=0.85 interactive=rfr-snell}
-Huygens' construction at a boundary from air into water. The end $B$ of the wavefront $AB$ goes the distance $BD$ to the boundary. In the same time the wavelet from $A$ grows to the radius $AE = BD/n$. The new wavefront $DE$ touches the wavelet, and the rays (arrows) are normal to the wavefronts. The angle $\theta_1$ between the wavefront and the boundary equals the angle between the ray and the normal. In the moving figure, drag the incident ray. The wavefronts and the refracted ray follow, and for a ray from the water side the refracted ray reaches the surface at the critical angle.
+Huygens' construction at a boundary from air into water. The end $B$ of the wavefront $AB$ goes the distance $BD$ to the boundary. In the same time the wavelet from $A$ grows to the radius $AE = BD/n$. The new wavefront $DE$ touches the wavelet, and the rays (arrows) are normal to the wavefronts. The angle $\theta_1$ between the wavefront and the boundary equals the angle between the ray and the normal. In the moving figure, drag the incident ray. The wavefronts and the refracted ray follow, For a ray from the water side at the critical angle, the refracted ray grazes the surface.
 :::
 
 The same picture also tells what happens to the wavelength. The crests in the second material are $\lambda/n$ apart, as Chapter 1 found (@eq:lit-lambda-n). Along the boundary the crests on the two sides must meet at the same points. So the distance between crests along the boundary is the same on both sides:
@@ -66,7 +66,7 @@ Newton gave another reason for the bending. In his particle picture, the water p
 
 ## The bent straw
 
-Now we can explain the broken straw. Each point of the straw under water sends rays in all directions. The rays that reach the eye leave the water at a slant and bend away from the normal at the surface (@fig:rfr-straw). The eye draws them back in straight lines, and they seem to come from a point above the true one. Every point of the straw under the water seems raised in this way, and the deeper points are raised more. So the straw seems to bend upward at the surface. How much? @sec:rfr-plates-prisms gives the answer.
+Now we can explain the broken straw. Each point of the straw under water sends rays in all directions. The rays that reach the eye leave the water at a slant and bend away from the normal at the surface (@fig:rfr-straw). The eye draws them back in straight lines, and they seem to come from a point above the true one. Every point of the straw under the water seems raised in this way, and the deeper points are raised more. So the straw seems to bend upward at the surface, by an amount that @sec:rfr-plates-prisms finds.
 
 ::: figure fig:rfr-straw {fig=e3-02-straw width=0.7}
 Why a straw looks bent. Rays from the tip $T$ of the straw bend away from the normal where they leave the water. Drawn back (dashed lines), they seem to come from $T'$, higher than $T$. The eye sees the part of the straw under water along the line from the surface to $T'$.

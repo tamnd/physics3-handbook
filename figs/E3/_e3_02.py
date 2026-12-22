@@ -67,3 +67,44 @@ T1_EXIT = snell(PRISM_A - math.degrees(math.asin(1 / N_GLASS)), N_GLASS, 1.0)
 D_MIN = math.degrees(2 * math.asin(N_GLASS * math.sin(math.radians(PRISM_A / 2)))) - PRISM_A
 T1_MIN = (PRISM_A + D_MIN) / 2
 assert round(T1_EXIT, 1) == 29.4 and round(D_MIN, 1) == 38.9 and round(T1_MIN, 1) == 49.5
+
+
+# ---------------------------------------------------------------------------------------------- drawing helpers
+def W(w):
+    """The width in inches of a figure shown at the fraction w of the text block (F007 leaves 4 pt)."""
+    return 5.35 * w - 0.1
+
+
+def unit(deg):
+    """The unit vector at the angle deg from the x axis."""
+    return np.array([math.cos(math.radians(deg)), math.sin(math.radians(deg))])
+
+
+def ray(c, p, q, color="accent", width=None, at=0.55, arrow=True, dash="solid"):
+    """A ray of light from p to q, with an arrow head at the fraction `at` of the way."""
+    from phb.figlib import style
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    w = style.CURVE if width is None else width
+    if not arrow:
+        c.segment(p, q, color=color, width=w, dash=dash)
+        return
+    m = p + at * (q - p)
+    c.arrow(p, m, color=color, width=w, dash=dash)
+    c.segment(m, q, color=color, width=w, dash=dash)
+
+
+def mark(c, v, p, q, label=None, r=11.0):
+    """The mark of the angle at v between the rays toward p and q, the smaller of the two ways round."""
+    v, p, q = (np.asarray(z, float) for z in (v, p, q))
+    a, b = p - v, q - v
+    if a[0] * b[1] - a[1] * b[0] < 0:
+        p, q = q, p
+    c.angle(v, p, q, label, r=r)
+
+
+def water(c, x0, x1, y0, y1, k=0.88):
+    c.region([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color="accent", k=k)
+
+
+def glass(c, pts, k=0.8):
+    c.region(pts, color="muted", k=k)

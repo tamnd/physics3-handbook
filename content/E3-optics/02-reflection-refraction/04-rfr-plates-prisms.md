@@ -2,7 +2,7 @@
 title: Plates, depths and prisms
 ---
 
-How deep is the water in a pool that you look into? Why does a window not move the view, while a prism turns it? Snell's law at one flat surface answers all three questions, and you can test each answer at home.
+How deep is the water in a pool that you look into? Snell's law at one flat surface answers this. It also explains why a window does not move the view while a prism turns it, and you can test each answer at home.
 
 ## The apparent depth
 
@@ -30,7 +30,7 @@ Answer the question of @fig:rfr-predict. The mug is \qty{8.0}{cm} deep and \qty{
 
 ## The shift through a plate
 
-You look through windows all day, and the world behind them does not seem bent. Why not? A ray that goes through a flat plate of glass bends towards the normal at the first face. At the second face it bends away from the normal by the same angle. The layer rule of @sec:rfr-snell says why: $n\sin\theta$ is the same in the air on both sides. So the ray leaves in its first direction, but shifted to one side (@fig:rfr-plate). Inside the plate the ray goes the length $t/\cos\theta_2$, and its line is turned by $\theta_1 - \theta_2$ from the line of the incident ray. So the sideways shift is
+You look through windows all day, and the world behind them does not seem bent. The reason lies in the two faces of the glass. A ray that goes through a flat plate of glass bends towards the normal at the first face. At the second face it bends away from the normal by the same angle. The layer rule of @sec:rfr-snell says why: $n\sin\theta$ is the same in the air on both sides. So the ray leaves in its first direction, but shifted to one side (@fig:rfr-plate). Inside the plate the ray goes the length $t/\cos\theta_2$, and its line is turned by $\theta_1 - \theta_2$ from the line of the incident ray. So the sideways shift is
 $$ s = t\,\frac{\sin(\theta_1 - \theta_2)}{\cos\theta_2} , $$ {#eq:rfr-plate}
 where $t$ is the thickness of the plate.
 
@@ -50,7 +50,7 @@ Now tilt the second face of the plate. The result is a prism, a block of glass w
 A ray through a prism of apex angle $A$. It meets the first face at $\theta_1$ and goes on in the glass at $\theta_2$. It meets the second face at $\theta_3$ and leaves at $\theta_4$. The normals (dashed) meet at the angle $180^\circ - A$, so $\theta_2 + \theta_3 = A$. The ray is turned towards the base by the deviation $\delta$.
 :::
 
-How large is the deviation? At the first face the ray turns by $\theta_1 - \theta_2$, and at the second face by $\theta_4 - \theta_3$. The two normals and the ray inside make a triangle whose angles give $\theta_2 + \theta_3 = A$. So the total turn is
+The deviation is the sum of two turns. At the first face the ray turns by $\theta_1 - \theta_2$, and at the second face by $\theta_4 - \theta_3$. The two normals and the ray inside make a triangle whose angles give $\theta_2 + \theta_3 = A$. So the total turn is
 $$ \delta = \theta_1 + \theta_4 - A . $$ {#eq:rfr-deviation}
 With Snell's law at each face, $\sin\theta_1 = n\sin\theta_2$ and $\sin\theta_4 = n\sin\theta_3$, the deviation is a function of $\theta_1$ only. @fig:rfr-deviation shows it for a glass prism of $60^\circ$. The deviation is large at small and at large angles of incidence. Between them it has a least value.
 
@@ -58,7 +58,7 @@ With Snell's law at each face, $\sin\theta_1 = n\sin\theta_2$ and $\sin\theta_4 
 The deviation $\delta$ of a glass prism with $A = 60^\circ$ and $n = 1.52$ against the angle of incidence $\theta_1$. Below $\theta_1 = 29.4^\circ$ the light does not leave by the second face. The deviation is least, $38.9^\circ$, at $\theta_1 = 49.5^\circ$, where the ray goes through the prism symmetrically. In the moving figure, turn the prism and watch the deviation pass its least value.
 :::
 
-The least value comes where the ray goes through the prism symmetrically, with $\theta_1 = \theta_4$ and $\theta_2 = \theta_3 = A/2$. Why there? Because rays can be reversed. If the least deviation came at an angle with $\theta_1 \ne \theta_4$, the reversed ray, which goes in at $\theta_4$, would have the same deviation. The curve would then have two lowest points, but it has only one. At the symmetric path, @eq:rfr-deviation gives $\theta_1 = (A + \delta_\mathrm{m})/2$, and Snell's law at the first face gives
+The least value comes where the ray goes through the prism symmetrically, with $\theta_1 = \theta_4$ and $\theta_2 = \theta_3 = A/2$, because rays can be reversed. If the least deviation came at an angle with $\theta_1 \ne \theta_4$, the reversed ray, which goes in at $\theta_4$, would have the same deviation. The curve would then have two lowest points, but it has only one. At the symmetric path, @eq:rfr-deviation gives $\theta_1 = (A + \delta_\mathrm{m})/2$, and Snell's law at the first face gives
 $$ n = \frac{\sin\big((A + \delta_\mathrm{m})/2\big)}{\sin(A/2)} . $$ {#eq:rfr-min-deviation}
 The least deviation $\delta_\mathrm{m}$ is the **angle of minimum deviation**.
 
@@ -67,12 +67,12 @@ Find the angle of minimum deviation of a glass prism with $A = 60^\circ$ and $n 
 
 *Estimate.* For a thin prism the deviation is about $(n - 1)A = 31^\circ$. A prism of $60^\circ$ is not thin, and the sines grow more slowly than the angles, so the deviation is somewhat larger.
 
-*Solution.* At the symmetric path $\theta_2 = A/2 = 30^\circ$, so $\sin\theta_1 = 1.52 \times 0.5 = 0.760$ and $\theta_1 = 49.5^\circ$. By @eq:rfr-deviation with $\theta_4 = \theta_1$, $\delta_\mathrm{m} = 2 \times 49.5^\circ - 60^\circ = 38.9^\circ$.
+*Solution.* At the symmetric path $\theta_2 = A/2 = 30^\circ$, so $\sin\theta_1 = 1.52 \times 0.5 = 0.760$ and $\theta_1 = 49.46^\circ$. By @eq:rfr-deviation with $\theta_4 = \theta_1$, $\delta_\mathrm{m} = 2 \times 49.46^\circ - 60^\circ = 38.9^\circ$.
 
 *Check.* Put $\delta_\mathrm{m}$ back into @eq:rfr-min-deviation: $\sin(49.5^\circ)/\sin(30^\circ) = 0.760/0.500 = 1.52$.
 :::
 
-Why care about the minimum? At the minimum the curve is flat, so a small error in the angle of incidence does not change the deviation. That makes it the best way to measure an index. A spectrometer turns the prism until the image of a slit stops and turns back, and reads $\delta_\mathrm{m}$ to an arcminute. For the prism of @ex:rfr-prism-60, an arcminute changes $n$ by $1.9 \times 10^{-4}$, so the index is found to about two parts in the fourth decimal place. Newton and later Fraunhofer measured indices in this way. They also saw that the index of glass is a little larger for blue light than for red light. So a prism turns blue more than red, and it spreads white light into its colours. Chapter 13 explains why, and Chapter 12 compares the prism with the grating.
+The minimum matters in the laboratory. At the minimum the curve is flat, so a small error in the angle of incidence does not change the deviation. That makes it the best way to measure an index. A spectrometer turns the prism until the image of a slit stops and turns back, and reads $\delta_\mathrm{m}$ to an arcminute. For the prism of @ex:rfr-prism-60, an arcminute changes $n$ by $1.9 \times 10^{-4}$, so the index is found to about two parts in the fourth decimal place. Newton and later Fraunhofer measured indices in this way. They also saw that the index of glass is a little larger for blue light than for red light. So a prism turns blue more than red, and it spreads white light into its colours. Chapter 13 explains why, and Chapter 12 compares the prism with the grating.
 
 ::: check chk:rfr-plates-prisms
 1. A coin lies at the bottom of a glass of water \qty{12}{cm} deep. How deep does it seem from straight above?

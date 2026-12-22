@@ -1121,7 +1121,7 @@
 - id: principle-of-least-time
   term:
     en: principle of least time
-    vi: nguyên lý Fermat
+    vi: nguyên lí Fermat
   home: E3/02-reflection-refraction/03-rfr-least-time
   prerequisites: [optical-path-length]
 - id: apparent-depth
@@ -1585,7 +1585,7 @@
 - id: huygens-fresnel-principle
   term:
     en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
   home: E3/10-diffraction
   prerequisites: [huygens-principle, interference]
 - id: fresnel-number
@@ -1621,7 +1621,7 @@
 - id: babinet-principle
   term:
     en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
   home: E3/10-diffraction
   prerequisites: [fraunhofer-diffraction]
 - id: fresnel-diffraction

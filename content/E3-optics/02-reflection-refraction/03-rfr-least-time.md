@@ -24,11 +24,11 @@ with $a = \qty{20}{m}$, $b = \qty{10}{m}$, $D = \qty{30}{m}$, $v_1 = \qty{6.0}{m
 *Check.* At the best point her paths make these angles with the normal to the waterline: $54.4^\circ$ on the sand and $11.7^\circ$ in the water. Their sines are $0.813$ and $0.203$, with the ratio $4.0$, the ratio of her two speeds.
 :::
 
-::: figure fig:rfr-lifeguard {fig=e3-02-lifeguard width=0.85}
+::: figure fig:rfr-lifeguard {fig=e3-02-lifeguard width=0.7}
 The lifeguard $L$ and the swimmer $S$. The straight line (dashed) is the shortest path. The quickest path (solid) runs farther along the sand, where she is fast, and enters the water at $x = \qty{27.9}{m}$. Its angles from the normal to the waterline are $\theta_1 = 54.4^\circ$ and $\theta_2 = 11.7^\circ$.
 :::
 
-What rule does the best point obey? The time curve in @fig:rfr-time-curve is flat at its lowest point, so a small change of $x$ there hardly changes the time. So we set the derivative of @eq:rfr-lifeguard to zero:
+The best point obeys a rule that we can read from the curve. The time curve in @fig:rfr-time-curve is flat at its lowest point, so a small change of $x$ there hardly changes the time. So we set the derivative of @eq:rfr-lifeguard to zero:
 $$ \frac{\mathrm{d}T}{\mathrm{d}x} = \frac{x}{v_1\sqrt{a^2 + x^2}} - \frac{D - x}{v_2\sqrt{b^2 + (D - x)^2}} = \frac{\sin\theta_1}{v_1} - \frac{\sin\theta_2}{v_2} = 0 . $$ {#eq:rfr-stationary}
 This is @eq:rfr-huygens, the condition that Huygens found from the wavefronts, and with $v = c/n$ it is Snell's law. So a ray that obeys Snell's law takes the quickest path. The lifeguard who saves the most time obeys Snell's law too, with $1/v$ in place of the index.
 
@@ -45,7 +45,7 @@ $$ T = \frac{1}{c}\int n\,\mathrm{d}s = \frac{L_\mathrm{opt}}{c} . $$ {#eq:rfr-t
 The **principle of least time**: light goes from one point to another along a path whose time is stationary among the paths near it. Since the time is $L_\mathrm{opt}/c$, the optical path $L_\mathrm{opt}$ is stationary too. A small change of the path changes the time by an amount of the second order in the change.
 :::
 
-Why "stationary" and not "least"? In most cases the stationary time is the least time, as for the lifeguard. But for some paths by way of a curved mirror it is the greatest time. Either way, the principle gives both laws of this chapter. With one speed it gives the law of reflection, and with two speeds it gives Snell's law.
+The principle says "stationary" and not "least" for a reason. In most cases the stationary time is the least time, as for the lifeguard. But for some paths by way of a curved mirror it is the greatest time. Either way, the principle gives both laws of this chapter. With one speed it gives the law of reflection, and with two speeds it gives Snell's law.
 
 But how can light know which path is quickest? It does not need to know, because the waves try every path. Light from $P$ goes to $Q$ along all paths, and each path brings a wave with the phase $2\pi L_\mathrm{opt}/\lambda$. Near the stationary path the phases of neighbouring paths are almost equal, and their waves add. Far from it the phases change fast from path to path, and the waves cancel. Feynman builds optics from this picture [@feynman1963]. A ray is the narrow set of paths whose waves add. This is also why the ray model fails for openings near the wavelength (@sec:lit-rays).
 
@@ -58,7 +58,7 @@ where $\alpha = 90^\circ - \theta$ is the angle of the ray above or below the ho
 Air is such a graded material. Its index minus one is proportional to its density, so at a fixed pressure $n - 1$ falls as the temperature rises. Over a road in the sun the air near the asphalt is hot, and $n$ is smallest at the road. A ray from the sky that goes down at a small angle bends up before it reaches the road. Then it comes up to the eye (@fig:rfr-mirage). The eye sees the sky below the horizon, on the road, and the brain reads it as water. This is an inferior mirage: the image lies below the object.
 
 ::: figure fig:rfr-mirage {fig=e3-02-mirage width=1}
-A mirage over a hot road. The air is hottest at the road, so its index is smallest there. A ray from the sky that goes down at a small angle bends up and reaches the eye from below the horizon. The eye sees the sky on the road, as if it were reflected by water. The angles are drawn about 100 times larger than they are.
+A mirage over a hot road. The air is hottest at the road, so its index is smallest there. A ray from the sky that goes down at a small angle bends up and reaches the eye from below the horizon. The eye sees the sky on the road, as if it were reflected by water. The angles are drawn about 50 times larger than they are.
 :::
 
 ::: example ex:rfr-mirage (How far away is the mirage?)
