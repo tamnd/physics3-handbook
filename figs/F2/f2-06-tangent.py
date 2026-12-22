@@ -58,7 +58,9 @@ def tangent(a, b):
         f.curve(lambda x: x * x, lo, hi, color="accent", width=style.VECTOR)
         c.point(f(x0, x0 * x0), color="ink")
         xe = x0 + UX
-        c.label(f(xe, xe * xe - GAP / 2), r"u^2(x)", pos="right", gap=4)
+        tip = f(xe + 0.1, xe * xe - GAP / 2 - 0.5)       # below the tangent, right of the band
+        c.segment(f(xe, xe * xe - GAP / 2), tip, color="ink", width=style.CTRL)
+        c.label(tip, r"u^2(x)", pos="below right", gap=1)
         mid = (xr[0] + xr[1]) / 2
         c.label(f(mid, yr[0]) + (0, -0.42), rf"x = {x0:g},\ u(x) = {UX:g}", pos="below", gap=0)
         c.label(f(mid, yr[0]) + (0, -0.8), rf"y = {ys},\ u(y) = {us}", pos="below", gap=0)

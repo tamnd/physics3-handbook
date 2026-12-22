@@ -52,7 +52,7 @@ def hist(c):
     for k, m in enumerate(COUNT):
         hbar(c, f, H0 + k * BIN, H0 + (k + 1) * BIN, m, color="accent")
     pts = f.curve(normal, H0, H1, color="ink", width=style.VECTOR)
-    c.label(f(46, normal(46)), r"\text{law}", pos="above left", gap=3)
+    c.label(f(41, 0.62 * YMAX), r"\text{law}", pos="right", gap=2)
     top = YMAX * 0.97
     c.segment(f(SIM_MED, 0), f(SIM_MED, top), color="ink", width=style.CTRL, dash="dashed")
     c.segment(f(SIM_MEAN, 0), f(SIM_MEAN, top), color="ink", width=style.CTRL)

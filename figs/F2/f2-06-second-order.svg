@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.15pt" height="149.16pt" viewBox="0 0 357.15 149.16">
 <!-- figure f2-06-second-order from figs/F2/f2-06-second-order.py, function second_order; fig:prp-second-order -->
-<metadata id="m3-figure">{"name": "f2-06-second-order", "source": "figs/F2/f2-06-second-order.py", "function": "second_order", "labels": ["fig:prp-second-order"], "sha256": "be0ca9f7a3606446db3085344caa9c7a6e92baf9f3a279a687be10c974882e1c", "alt": "Simulated data, in two panels. (a) A histogram of heights H in m from 40 to 80, a hump that peaks near 56 m and falls more slowly to the right than to the left. A smooth bell curve labelled law is drawn over it, centred at 57.15 m. Two close vertical lines are labelled median, 57.11, and mean, 57.71. (b) Three horizontal bars of the standard deviation in m: law, 5.74; second order, 5.97; simulation, 6.01."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-second-order", "source": "figs/F2/f2-06-second-order.py", "function": "second_order", "labels": ["fig:prp-second-order"], "sha256": "cc8fc442bbe656fb4d37fa15008e236a459eeab4fa1346fa3eff36dd36bd7f9d", "alt": "Simulated data, in two panels. (a) A histogram of heights H in m from 40 to 80, a hump that peaks near 56 m and falls more slowly to the right than to the left. A smooth bell curve labelled law is drawn over it, centred at 57.15 m. Two close vertical lines are labelled median, 57.11, and mean, 57.71. (b) Three horizontal bars of the standard deviation in m: law, 5.74; second order, 5.97; simulation, 6.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,9 +210,9 @@
 <use xlink:href="#glyph-1-2" x="183.16" y="116.899"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="12.633" y="96.785"/>
-<use xlink:href="#glyph-2-2" x="14.987" y="96.785"/>
-<use xlink:href="#glyph-2-3" x="19.061" y="96.785"/>
+<use xlink:href="#glyph-2-1" x="15.024" y="51.544"/>
+<use xlink:href="#glyph-2-2" x="17.378" y="51.544"/>
+<use xlink:href="#glyph-2-3" x="21.453" y="51.544"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="17.483" y="14.275"/>
