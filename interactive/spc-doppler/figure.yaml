@@ -45,10 +45,10 @@ say:
     vi: "Nguồn ra xa với tốc độ {vr} km/s, nên z = v_r/c = {z}. Mọi vạch lệch về phía đỏ một lượng zλ₀: H-delta lệch {d6} nanômét và H-alpha lệch {d3} nanômét, tới {l3} nanômét. Vạch càng đỏ thì độ dịch càng lớn, còn z như nhau cho cả bốn vạch."
   blue:
     en: "The source comes closer, v_r = {vr} km/s, so z = v_r/c = {z}, a blueshift. Every line moves to the blue by zλ₀: H-delta by {d6} nm and H-alpha by {d3} nm, to {l3} nm. The redder the line, the larger its shift."
-    vi: "Nguồn lại gần, v_r = {vr} km/s, nên z = v_r/c = {z}, một dịch chuyển xanh. Mọi vạch lệch về phía xanh một lượng zλ₀: H-delta lệch {d6} nanômét và H-alpha lệch {d3} nanômét, tới {l3} nanômét. Vạch càng đỏ thì độ dịch càng lớn."
+    vi: "Nguồn lại gần, v_r = {vr} km/s, nên z = v_r/c = {z}, một dịch chuyển xanh. Mọi vạch lệch về phía lam một lượng zλ₀: H-delta lệch {d6} nanômét và H-alpha lệch {d3} nanômét, tới {l3} nanômét. Vạch càng đỏ thì độ dịch càng lớn."
   rest:
     en: "The source does not move along the line of sight, so z = 0 and every line sits at its place at rest: H-alpha at {l3} nm."
-    vi: "Nguồn không chuyển động dọc theo tầm nhìn, nên z = 0 và mọi vạch nằm ở chỗ của nó khi đứng yên: H-alpha ở {l3} nanômét."
+    vi: "Nguồn không chuyển động dọc theo đường ngắm, nên z = 0 và mọi vạch nằm ở chỗ của nó khi đứng yên: H-alpha ở {l3} nanômét."
 checks:
   # The start value is the still and the caption of fig:spc-redshift-comb: z = 0.02, H-delta moves by 8.2 nm and
   # H-alpha by 13.1 nm; the still program asserts the shifts 8.20, 8.68, 9.72 and 13.13 nm.

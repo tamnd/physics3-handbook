@@ -147,8 +147,8 @@ phbFigure("spc-doppler", (function () {
       // the speed and the direction of the shift
       var vs = sgn(v.v, t.num(v.v, 2)), words = {
         red: vi ? "nguồn ra xa: mọi vạch lệch về phía đỏ" : "the source moves away: every line moves to the red",
-        blue: vi ? "nguồn lại gần: mọi vạch lệch về phía xanh" : "the source comes closer: every line moves to the blue",
-        rest: vi ? "không chuyển động dọc tầm nhìn: không lệch" : "no motion along the line of sight: no shift",
+        blue: vi ? "nguồn lại gần: mọi vạch lệch về phía lam" : "the source comes closer: every line moves to the blue",
+        rest: vi ? "không chuyển động dọc đường ngắm: không lệch" : "no motion along the line of sight: no shift",
       }[m.say];
       out.push(tx("lab a", X0, H - 10, it("v") + sub("r") + " = " + vs + " km/s", "start"));
       out.push(tx("lab", X1, H - 10, words, "end"));
