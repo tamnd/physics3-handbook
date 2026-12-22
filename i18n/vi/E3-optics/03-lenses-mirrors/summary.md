@@ -20,6 +20,16 @@ reviewed_by: ""
 - Máy chiếu đặt phim chiếu hơi ngoài $F$. Với $f = \qty{100}{mm}$ và màn ở \qty{3.0}{m}, phim chiếu ở \qty{103.4}{mm} và $m = -29{,}0$.
 - Gương cầu tuân theo cùng công thức với $f = -R/2$, và $s_\mathrm{i} > 0$ với ảnh thật ở trước gương. Gương cầu lõm có $f > 0$, gương cầu lồi có $f < 0$, và $|f| = |R|/2$.
 - Gương cạo râu có $f = \qty{0.25}{m}$ cho ảnh của khuôn mặt ở \qty{0.15}{m} cùng chiều, lớn gấp 2,5 lần, ở sau gương \qty{0.375}{m}. Gương chiếu hậu lồi có $f = -\qty{0.60}{m}$ cho ảnh của ô tô ở \qty{10}{m} bằng 0,0566 lần ô tô. Vì vậy ô tô trông như cách khoảng \qty{28}{m}.
+- Trong gần đúng cận trục, tia là cột gồm độ cao $h$ và góc $\alpha$. Mỗi khoảng trống, mặt cầu hay thấu kính là ma trận hai hàng hai cột. Khoảng trống có $\mathsf{T}(d)$ với $M_{12} = d$, thấu kính mỏng có $\mathsf{L}(f)$ với $M_{21} = -1/f$.
+- Các ma trận của hệ nhân từ phải sang trái, theo thứ tự ánh sáng gặp các bộ phận. Hệ đặt trong không khí có ma trận với định thức 1.
+- Hệ tác dụng như một thấu kính mỏng với $1/f = -M_{21}$. Từ vật tới ảnh của nó có $M_{12} = 0$, và $M_{11}$ là số phóng đại.
+- Hai thấu kính mỏng cách nhau $d$ có $1/f = 1/f_1 + 1/f_2 - d/(f_1 f_2)$. Hai thấu kính $f = \qty{50}{mm}$ cách nhau \qty{20}{mm} cho $f = \qty{31.25}{mm}$ và tiêu điểm ở sau thấu kính thứ hai \qty{18.75}{mm}.
+- Nhìn từ các mặt phẳng chính $H$ và $H'$, thấu kính dày hay cả hệ tác dụng như một thấu kính mỏng. Khoảng cách vật tính từ $H$, khoảng cách ảnh tính từ $H'$. Cả hai mặt phẳng của quả cầu thủy tinh đi qua tâm.
+- Quang sai cầu đưa các tia xa trục hội tụ gần thấu kính hơn. Trong quả cầu rộng \qty{10}{mm}, tia ở \qty{3}{mm} cắt trục trước tiêu điểm cận trục ở \qty{7.31}{mm} một đoạn \qty{0.75}{mm}. Độ dịch tăng theo $h^2$, vết mờ tăng theo $h^3$.
+- Ảnh nét nhất của một điểm là vòng tán xạ nhỏ nhất, nằm giữa tiêu điểm biên và tiêu điểm cận trục. Lỗ chắn giảm một nửa độ cao các tia thì làm vòng này nhỏ đi khoảng chín lần. Nó chỉ cho qua một phần tư ánh sáng.
+- Sắc sai đưa ánh sáng lam hội tụ gần hơn ánh sáng đỏ. Hai tiêu điểm cách nhau $\Delta f = f/V_\mathrm{d}$, với số Abbe $V_\mathrm{d} = (n_\mathrm{d} - 1)/(n_\mathrm{F} - n_\mathrm{C})$. Thấu kính N-BK7 với $V_\mathrm{d} = 64{,}17$ và $f = \qty{100}{mm}$ có $\Delta f = \qty{1.56}{mm}$.
+- Thấu kính tiêu sắc dán thấu kính crown hội tụ với thấu kính flint phân kì, với $P_1/V_1 + P_2/V_2 = 0$. Với $P = 10{,}0\ \mathrm{D}$ từ N-BK7 và N-F2, $P_1 = +23{,}13\ \mathrm{D}$ và $P_2 = -13{,}13\ \mathrm{D}$.
+- Bài thực hành dùng số đọc mô phỏng. Đồ thị $1/s_\mathrm{i}$ theo $1/s_\mathrm{o}$ là đường thẳng có hệ số góc $-0{,}989 \pm 0{,}014$, nên công thức thấu kính mỏng đúng. Tám tổng cho $f = \qty{101.8}{mm} \pm \qty{0.2}{mm}$.
 
 ## Kí hiệu
 
@@ -52,3 +62,24 @@ reviewed_by: ""
 | $h_\mathrm{i}$ | chiều cao của ảnh | @sec:lns-images |
 | $m$ | số phóng đại ảnh | @sec:lns-images |
 | $\theta$ | góc trông của vật ở xa | @sec:lns-images |
+| $d$ | độ dài của khoảng trống dọc theo trục | @sec:lns-matrices |
+| $\mathsf{M}$ | ma trận truyền tia | @sec:lns-matrices |
+| $M_{11}$ | phần tử của $\mathsf{M}$ biến độ cao thành độ cao | @sec:lns-matrices |
+| $M_{12}$ | phần tử của $\mathsf{M}$ biến góc thành độ cao | @sec:lns-matrices |
+| $M_{21}$ | phần tử của $\mathsf{M}$ biến độ cao thành góc | @sec:lns-matrices |
+| $M_{22}$ | phần tử của $\mathsf{M}$ biến góc thành góc | @sec:lns-matrices |
+| $\mathsf{T}$ | ma trận của khoảng trống | @sec:lns-matrices |
+| $\mathsf{L}$ | ma trận của thấu kính mỏng | @sec:lns-matrices |
+| $\mathsf{S}$ | ma trận của mặt cầu | @sec:lns-matrices |
+| $H$ | mặt phẳng chính thứ nhất | @sec:lns-matrices |
+| $H'$ | mặt phẳng chính thứ hai | @sec:lns-matrices |
+| $z$ | khoảng cách từ tâm quả cầu tới điểm tia cắt trục | @sec:lns-aberrations |
+| $V_\mathrm{d}$ | số Abbe của thủy tinh | @sec:lns-aberrations |
+| $n_\mathrm{d}$ | chiết suất ở vạch vàng d của heli, \qty{587.6}{nm} | @sec:lns-aberrations |
+| $n_\mathrm{F}$ | chiết suất ở vạch lam F của hiđrô, \qty{486.1}{nm} | @sec:lns-aberrations |
+| $n_\mathrm{C}$ | chiết suất ở vạch đỏ C của hiđrô, \qty{656.3}{nm} | @sec:lns-aberrations |
+| $\Delta f$ | khoảng cách giữa tiêu điểm lam và tiêu điểm đỏ | @sec:lns-aberrations |
+| $P_1$ | độ tụ của thấu kính crown trong thấu kính tiêu sắc | @sec:lns-aberrations |
+| $P_2$ | độ tụ của thấu kính flint trong thấu kính tiêu sắc | @sec:lns-aberrations |
+| $V_1$ | số Abbe của thủy tinh crown | @sec:lns-aberrations |
+| $V_2$ | số Abbe của thủy tinh flint | @sec:lns-aberrations |

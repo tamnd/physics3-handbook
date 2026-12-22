@@ -83,3 +83,65 @@ Gương tác dụng như mặt phân cách giữa hai vật liệu có $n_2 = -n
 ::: exercise exr:lns-dentist {level=2 kind=computation}
 Nha sĩ cầm một gương cầu lõm nhỏ cách răng \qty{1.5}{cm} và muốn có ảnh cùng chiều, lớn gấp đôi. (a) Tìm khoảng cách ảnh. (b) Tìm tiêu cự và bán kính của gương. (c) Gương dời tới cách răng \qty{2.5}{cm}. Nha sĩ thấy gì?
 :::
+
+## Ma trận tia
+
+::: exercise exr:lns-gap-lens {level=1 kind=computation}
+Tia song song với trục ở $h = \qty{4.0}{mm}$ gặp thấu kính mỏng có $f = \qty{80}{mm}$, rồi đi qua khoảng trống \qty{50}{mm}. (a) Viết ma trận của thấu kính và khoảng trống gộp lại, theo đúng thứ tự. (b) Tìm độ cao và góc của tia ở cuối khoảng trống. (c) Tia còn đi thêm bao xa thì gặp trục?
+:::
+
+::: exercise exr:lns-order {level=1 kind=derivation}
+(a) Nhân $\mathsf{T}(d)\,\mathsf{L}(f)$ và $\mathsf{L}(f)\,\mathsf{T}(d)$ với $f = \qty{100}{mm}$ và $d = \qty{50}{mm}$, và chứng tỏ hai tích khác nhau. (b) Mô tả bằng lời đường đi của ánh sáng mà mỗi tích biểu diễn.
+:::
+
+::: exercise exr:lns-telephoto {level=2 kind=computation}
+Ống kính tele gồm thấu kính hội tụ có $f_1 = \qty{50}{mm}$ và, cách sau nó \qty{30}{mm}, thấu kính phân kì có $f_2 = -\qty{25}{mm}$ (@fig:lns-exr-telephoto). (a) Tìm tiêu cự hiệu dụng. (b) Tìm chỗ ánh sáng song song hội tụ sau thấu kính thứ hai. (c) Tìm mặt phẳng chính thứ hai $H'$. (d) Từ mặt trước ống kính tới tiêu điểm dài bao nhiêu, so với tiêu cự?
+
+::: figure fig:lns-exr-telephoto {fig=e3-03-exr-telephoto width=0.85}
+Cặp thấu kính tele: thấu kính hội tụ $L_1$ có $f_1 = \qty{50}{mm}$ và thấu kính phân kì $L_2$ có $f_2 = -\qty{25}{mm}$, cách nhau \qty{30}{mm}. Tia song song với trục bị bẻ về phía trục ở $L_1$, bị bẻ ra xa trục ở $L_2$, và gặp trục tại $F'$.
+:::
+:::
+
+::: exercise exr:lns-det-one {level=2 kind=derivation}
+(a) Chứng tỏ ma trận $\mathsf{S}$ của @eq:lns-surface-matrix có định thức $n_1/n_2$. (b) Thấu kính dày trong không khí gồm mặt vào thủy tinh, lớp thủy tinh và mặt ra không khí. Chứng tỏ ma trận của nó có định thức 1. (c) Với ma trận từ vật tới ảnh, $M_{12} = 0$. Chứng tỏ khi đó $M_{22} = 1/M_{11}$, và cho biết $M_{22}$ tác động thế nào lên góc của tia.
+:::
+
+::: exercise exr:lns-ball-matrix {level=3 kind=derivation}
+Quả cầu thủy tinh bán kính $R$, chiết suất $n$, đặt trong không khí. (a) Viết ma trận của nó từ đỉnh trước tới đỉnh sau. Ma trận này là tích của một mặt, một khoảng $2R$ và mặt thứ hai. (b) Chứng tỏ tiêu cự hiệu dụng là $nR/\big(2(n - 1)\big)$, như trong @ex:lns-ball. (c) Chứng tỏ cả hai mặt phẳng chính đi qua tâm quả cầu.
+:::
+
+## Quang sai
+
+::: exercise exr:lns-lsa-scale {level=1 kind=computation}
+Tia ở $h = \qty{1.0}{mm}$ qua quả cầu của @ex:lns-ball-aberration cắt trục ở trước tiêu điểm cận trục \qty{0.080}{mm}. (a) Dùng luật $h^2$ để dự đoán độ lệch của các tia ở \qty{2.0}{mm} và \qty{4.0}{mm}. (b) Lần tia chính xác cho \qty{0.324}{mm} và \qty{1.415}{mm}. Tìm sai số phần trăm của luật $h^2$ ở mỗi độ cao.
+:::
+
+::: exercise exr:lns-water-drop {level=2 kind=context}
+Giọt nước trên lá gần như một quả cầu, đường kính \qty{4.0}{mm}, với $n = 1{,}333$ (@fig:lns-exr-drop). (a) Tìm tiêu điểm cận trục của giọt nước, tính từ tâm. (b) Dùng @eq:lns-ball-exact để tìm chỗ tia nắng ở $h = \qty{1.5}{mm}$ cắt trục. (c) Người làm vườn nói giọt nước làm cháy lá dưới nắng. Dùng các kết quả trên để xét xem tiêu điểm của giọt nước có nằm trên lá không.
+
+::: figure fig:lns-exr-drop {fig=e3-03-exr-drop width=0.6}
+Giọt nước đường kính \qty{4.0}{mm}, vẽ như một quả cầu tâm $C$, ánh nắng chiếu từ bên trái. Các tia cận trục hội tụ tại $F$, còn tia ở $h = \qty{1.5}{mm}$ cắt trục gần giọt nước hơn.
+:::
+:::
+
+::: exercise exr:lns-achromat-design {level=2 kind=computation}
+Thiết kế thấu kính tiêu sắc dán có $f = \qty{200}{mm}$ từ N-BK7, với $n_\mathrm{d} = 1{,}5168$ và $V_\mathrm{d} = 64{,}17$, và N-F2, với $n_\mathrm{d} = 1{,}62005$ và $V_\mathrm{d} = 36{,}43$ (@fig:lns-exr-achromat). (a) Tìm độ tụ $P_1$ và $P_2$ của hai thấu kính. (b) Thấu kính crown có hai mặt cùng bán kính. Tìm bán kính đó. (c) Thấu kính flint khớp với mặt sau của thấu kính crown. Tìm bán kính mặt thứ hai của nó.
+
+::: figure fig:lns-exr-achromat {fig=e3-03-exr-achromat width=0.6}
+Thấu kính tiêu sắc dán. Thấu kính crown hai mặt lồi, cùng bán kính $R$ ở cả hai mặt, dán với thấu kính bằng thủy tinh flint. Mặt dán có bán kính $-R$, và mặt cuối có bán kính $R_2$.
+:::
+:::
+
+::: exercise exr:lns-stop-down {level=2 kind=context}
+Ống kính máy ảnh có $f = \qty{50}{mm}$ và khẩu độ đường kính \qty{25}{mm}. Người chụp khép lỗ chắn tới khẩu độ \qty{12.5}{mm}. (a) Vết mờ do quang sai cầu giảm đi bao nhiêu lần? (b) Ánh sáng tới cảm biến giảm đi bao nhiêu lần, và thời gian phơi sáng phải thay đổi thế nào? (c) Sắc sai của ống kính có thay đổi không? Giải thích bằng @eq:lns-chromatic.
+:::
+
+## Thực hành
+
+::: exercise exr:lns-lab-intercepts {level=2 kind=data}
+Dùng đường thẳng khớp của bài thực hành ở @sec:lns-torch-lab, với hệ số góc $-0{,}989$ và tung độ gốc $9{,}78\ \mathrm{m}^{-1}$. (a) Tìm chỗ đường thẳng cắt trục hoành, và tiêu cự suy ra từ điểm đó. (b) Giải thích vì sao hai giao điểm với hai trục cho hai giá trị khác nhau, và bài thực hành báo cáo $f$ nào. (c) Mũi tên cao \qty{10}{mm}. Tìm chiều cao của ảnh ở $s_\mathrm{o} = \qty{150}{mm}$ và ở $s_\mathrm{o} = \qty{700}{mm}$.
+:::
+
+::: exercise exr:lns-exif {level=1 kind=context}
+Dữ liệu EXIF của một ảnh ghi tiêu cự \qty{5.1}{mm}, tương đương 35 mm là \qty{23}{mm} và số f 1,8. (a) Tìm đường chéo cảm biến. (b) Số f là tiêu cự chia cho đường kính khẩu độ. Tìm đường kính khẩu độ.
+:::

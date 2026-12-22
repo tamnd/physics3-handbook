@@ -44,6 +44,30 @@ title: Solutions
 5. The image is upright and virtual, so $s_\mathrm{i} = -3s_\mathrm{o}$. Then $1/s_\mathrm{o} - 1/(3s_\mathrm{o}) = 1/0.25$, which gives $s_\mathrm{o} = \qty{0.17}{m}$.
 :::
 
+::: answer chk:lns-matrices
+1. In millimetres, $\mathsf{T}(30)$ has the rows $(1, 30)$ and $(0, 1)$. $\mathsf{L}(-100)$ has the rows $(1, 0)$ and $(0.01, 1)$, because $-1/f = +\qty{0.01}{mm^{-1}}$.
+2. The height stays \qty{2}{mm}. The angle becomes $0.01 - 2/50 = -0.03$, so the ray now goes down towards the axis.
+3. The light meets the first element first, so its matrix must act on the ray first. A matrix acts on the column to its right, so the first element stands next to the ray, on the right.
+4. $1/f = 1/100 + 1/100 - 100/(100 \times 100) = \qty{0.01}{mm^{-1}}$, so $f = \qty{100}{mm}$.
+5. $M_{12}$. Then the height on the screen does not depend on the angle. So all the rays from one point of the object meet at one point of the screen.
+:::
+
+::: answer chk:lns-aberrations
+1. $\sin\theta_1 = 0.400$, so $\theta_1 = 23.58^\circ$, and $\sin\theta_2 = 0.2632$, so $\theta_2 = 15.26^\circ$. Then $z = 2.0/\sin 16.64^\circ = \qty{6.98}{mm}$ from the centre, or \qty{1.98}{mm} behind the ball. That is \qty{0.33}{mm} short of the paraxial focus, close to the $h^2$ law, $4 \times \qty{0.080}{mm}$.
+2. The radius of the blur grows as $h^3$, so it falls by $2^3 = 8$.
+3. Glass has a larger index for blue light than for red. The power of a lens grows with $n - 1$, so the lens is stronger for blue light.
+4. $\Delta f = f/V_\mathrm{d} = 200/50 = \qty{4.0}{mm}$.
+5. The crown glass, which spreads the colours less, makes the converging lens. The diverging flint lens cancels the colour of the crown lens, but it also cancels part of its power. So the crown lens must be stronger than the pair, $P_1 = PV_1/(V_1 - V_2) > P$.
+:::
+
+::: answer chk:lns-torch-lab
+1. A plot of $s_\mathrm{i}$ against $s_\mathrm{o}$ is a hyperbola, whose shape is hard to test by eye. The plot of the reciprocals is a straight line with the slope $-1$, which is easy to fit and to test. It cuts both axes at $1/f$.
+2. It cuts the horizontal axis where $1/s_\mathrm{i} = 0$, at $1/s_\mathrm{o}$ close to $9.9\ \mathrm{m}^{-1}$. There the object is at the focal point, and the image is infinitely far away.
+3. The reading at $s_\mathrm{o} = \qty{200}{mm}$, with $s_\mathrm{i} = \qty{204}{mm}$ and $m = -1.02$. The object is close to $2f$.
+4. The tree is not infinitely far away. The thin lens equation puts its image at $101.8 \times 6000/(6000 - 101.8) = \qty{103.6}{mm}$, about \qty{1.8}{mm} beyond the focal plane.
+5. $43.3 \times 6.9/24 = \qty{12.4}{mm}$.
+:::
+
 ## Exercises
 
 ::: solution exr:lns-fish-bowl
@@ -169,4 +193,99 @@ This is @eq:lns-mirror with $f = -R/2$.
 (b) $1/f = 1/1.5 - 1/3.0 = \qty{0.333}{cm^{-1}}$, so $f = \qty{3.0}{cm}$ and $R = -2f = -\qty{6.0}{cm}$. The radius is \qty{6.0}{cm}.
 
 (c) $1/s_\mathrm{i} = 1/3.0 - 1/2.5 = -\qty{0.0667}{cm^{-1}}$, so $s_\mathrm{i} = -\qty{15}{cm}$ and $m = +6.0$. The image is upright and six times as large. Near $F$ the image grows fast.
+:::
+
+::: solution exr:lns-gap-lens
+(a) The light meets the lens first, so its matrix stands on the right:
+$$ \mathsf{T}(50)\,\mathsf{L}(80) = \begin{pmatrix} 1 & 50 \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ -1/80 & 1 \end{pmatrix} = \begin{pmatrix} 0.375 & 50 \\ -0.0125 & 1 \end{pmatrix} , $$
+with lengths in millimetres.
+
+(b) With $h_1 = \qty{4.0}{mm}$ and $\alpha_1 = 0$, the ray ends at $h_2 = 0.375 \times 4.0 = \qty{1.5}{mm}$ with $\alpha_2 = -0.0125 \times 4.0 = -0.050$.
+
+(c) It falls \qty{1.5}{mm} at the slope $0.050$, so it meets the axis after a further \qty{30}{mm}. That is \qty{80}{mm} behind the lens, at $F'$, as it must be.
+:::
+
+::: solution exr:lns-order
+(a) In millimetres,
+$$ \mathsf{T}(50)\,\mathsf{L}(100) = \begin{pmatrix} 0.5 & 50 \\ -0.01 & 1 \end{pmatrix} , \qquad \mathsf{L}(100)\,\mathsf{T}(50) = \begin{pmatrix} 1 & 50 \\ -0.01 & 0.5 \end{pmatrix} . $$
+The two products differ in their diagonal entries.
+
+(b) $\mathsf{T}(50)\,\mathsf{L}(100)$ stands for light that meets the lens and then crosses \qty{50}{mm} of air. $\mathsf{L}(100)\,\mathsf{T}(50)$ stands for light that crosses \qty{50}{mm} of air and then meets the lens. A parallel ray at \qty{2}{mm} leaves the first system at \qty{1}{mm} and the second at \qty{2}{mm}.
+:::
+
+::: solution exr:lns-telephoto
+(a) @eq:lns-two-lenses gives $1/f = 1/50 + 1/(-25) - 30/\big(50 \times (-25)\big) = 0.020 - 0.040 + 0.024 = \qty{0.004}{mm^{-1}}$, so $f = \qty{250}{mm}$.
+
+(b) A parallel ray leaves the second lens at the height $M_{11}h = (1 - 30/50)h = 0.40h$, with the angle $-h/f$. It meets the axis $0.40f = \qty{100}{mm}$ behind the second lens. Lens by lens: without the second lens, the first would focus \qty{20}{mm} behind the second, a virtual object with $s_\mathrm{o} = -\qty{20}{mm}$. Then $1/s_\mathrm{i} = -1/25 + 1/20 = \qty{0.010}{mm^{-1}}$, so $s_\mathrm{i} = \qty{100}{mm}$.
+
+(c) By @eq:lns-principal-planes, $\overline{L_2H'} = -f d/f_1 = -250 \times 30/50 = -\qty{150}{mm}$. The plane $H'$ lies \qty{150}{mm} in front of the second lens, or \qty{120}{mm} in front of the first, outside the lens. It is \qty{250}{mm} in front of $F'$, as it must be.
+
+(d) From the first lens to the focus is $30 + 100 = \qty{130}{mm}$, about half of the focal length of \qty{250}{mm}. This is the point of a telephoto lens.
+:::
+
+::: solution exr:lns-det-one
+(a) $\mathsf{S}$ has a zero at the top right, so its determinant is the product of the diagonal entries, $1 \times n_1/n_2$.
+
+(b) The first surface has the determinant $1/n$, the gap 1 and the second surface $n/1$. The determinant of a product is the product of the determinants, so the thick lens has $(1/n) \times 1 \times n = 1$.
+
+(c) The determinant is $M_{11}M_{22} - M_{12}M_{21} = 1$. With $M_{12} = 0$ this is $M_{11}M_{22} = 1$, so $M_{22} = 1/M_{11}$. A ray from the foot of the object, with $h_1 = 0$, reaches the image with $\alpha_2 = M_{22}\alpha_1 = \alpha_1/M_{11}$. So an image that is $m$ times larger is reached by rays $m$ times less steep.
+:::
+
+::: solution exr:lns-ball-matrix
+(a) Write $a = (n - 1)/(nR)$. By @eq:lns-surface-matrix the front surface, from air into glass with the radius $R$, has the matrix with $-a$ and $1/n$ in its bottom row. The back surface, from glass into air with the radius $-R$, has $-(1 - n)/(-R) = -(n - 1)/R$ and $n$ in its bottom row. The matrix of the ball is
+$$ \mathsf{M} = \begin{pmatrix} 1 & 0 \\ -(n - 1)/R & n \end{pmatrix} \begin{pmatrix} 1 & 2R \\ 0 & 1 \end{pmatrix} \begin{pmatrix} 1 & 0 \\ -a & 1/n \end{pmatrix} . $$
+
+(b) The two matrices on the right give $\begin{pmatrix} 1 - 2Ra & 2R/n \\ -a & 1/n \end{pmatrix}$, where $1 - 2Ra = (2 - n)/n$. Then
+$$ \mathsf{M} = \begin{pmatrix} (2 - n)/n & 2R/n \\ -2(n - 1)/(nR) & (2 - n)/n \end{pmatrix} . $$
+By @eq:lns-system-focal, $f = -1/M_{21} = nR/\big(2(n - 1)\big)$. With $R = D/2$ this is $nD/\big(4(n - 1)\big)$, as in @ex:lns-ball. The determinant is $(2 - n)^2/n^2 + 4(n - 1)/n^2 = 1$.
+
+(c) A parallel ray leaves the back vertex at the height $M_{11}h$ with the angle $-h/f$. So it meets the axis $M_{11}f$ behind the back vertex. The plane $H'$ lies $f$ in front of that point, at $f(M_{11} - 1) = f \times 2(1 - n)/n = -R$ from the back vertex. That is the centre. The ball is the same from both sides, so $H$ lies at the centre too.
+:::
+
+::: hint exr:lns-ball-matrix
+Multiply the two matrices on the right first. For (c), find where a ray that enters parallel to the axis meets the axis, and step back by $f$.
+:::
+
+::: solution exr:lns-lsa-scale
+(a) The $h^2$ law gives $0.080 \times 4 = \qty{0.320}{mm}$ at \qty{2.0}{mm} and $0.080 \times 16 = \qty{1.28}{mm}$ at \qty{4.0}{mm}.
+
+(b) At \qty{2.0}{mm} the law is $0.004/0.324 = 1.2$ per cent low. At \qty{4.0}{mm} it is $0.135/1.415 = 9.5$ per cent low. The law holds well at small heights and fails at the edge of the ball, where the terms in $h^4$ grow.
+:::
+
+::: solution exr:lns-water-drop
+(a) The focus is $nD/\big(4(n - 1)\big) = 1.333 \times 4.0/(4 \times 0.333) = \qty{4.00}{mm}$ from the centre, or \qty{2.00}{mm} behind the drop.
+
+(b) $\sin\theta_1 = 1.5/2.0 = 0.750$, so $\theta_1 = 48.59^\circ$. $\sin\theta_2 = 0.750/1.333 = 0.5626$, so $\theta_2 = 34.24^\circ$. The ray crosses the axis at $2(\theta_1 - \theta_2) = 28.70^\circ$, so $z = 1.5/\sin 28.70^\circ = 1.5/0.4802 = \qty{3.12}{mm}$ from the centre. That is \qty{1.12}{mm} behind the drop.
+
+(c) The drop rests on the leaf, so the leaf lies at the back of the drop. The rays cross the axis between \qty{1.1}{mm} and \qty{2.0}{mm} behind it. At the leaf the light is spread over a large part of the width of the drop, so it is not concentrated much. A drop held above the leaf, for example by hairs on the leaf, could bring its focus onto the surface.
+:::
+
+::: solution exr:lns-achromat-design
+(a) $P = 1/(\qty{0.200}{m}) = 5.00\ \mathrm{D}$ and $V_1 - V_2 = 27.74$. By @eq:lns-achromat, $P_1 = 5.00 \times 64.17/27.74 = +11.57\ \mathrm{D}$ and $P_2 = -5.00 \times 36.43/27.74 = -6.57\ \mathrm{D}$. The focal lengths are $f_1 = \qty{86.5}{mm}$ and $f_2 = -\qty{152.3}{mm}$.
+
+(b) For two equal faces, $R_1 = R$ and $R_2 = -R$, @eq:lns-lensmaker gives $P_1 = 2(n - 1)/R$. So $R = 2 \times 0.5168/(\qty{11.57}{m^{-1}}) = \qty{89.4}{mm}$.
+
+(c) The first face of the flint lens has the radius $-\qty{89.4}{mm}$. @eq:lns-lensmaker gives $1/R_2 = 1/R_1 - P_2/(n - 1) = -11.19 + 6.57/0.62005 = -0.60\ \mathrm{m}^{-1}$. So $R_2 = -\qty{1.67}{m}$, and the last face is nearly flat.
+:::
+
+::: solution exr:lns-stop-down
+(a) The radius of the beam halves. The blur from spherical aberration grows as the cube of the radius, so it falls by $2^3 = 8$.
+
+(b) The area of the aperture falls by 4, and so does the light. The exposure must be four times longer for the same picture.
+
+(c) The difference $\Delta f = f/V_\mathrm{d}$ between the blue and the red focus does not change, because it depends only on the lens. But the cones of light are half as wide, so the coloured fringes at the best focus are half as wide too.
+:::
+
+::: solution exr:lns-lab-intercepts
+(a) The line $1/s_\mathrm{i} = 9.78 - 0.989/s_\mathrm{o}$, in $\mathrm{m}^{-1}$, is zero at $1/s_\mathrm{o} = 9.78/0.989 = 9.89\ \mathrm{m}^{-1}$. This gives $f = \qty{101.1}{mm}$.
+
+(b) The two intercepts are equal only for the slope $-1$. The fitted slope differs from $-1$ by less than its error, so the difference between \qty{102.3}{mm} and \qty{101.1}{mm} comes from the scatter of the readings. The lab fixes the slope at $-1$, as the theory says, and reports $f = \qty{101.8}{mm} \pm \qty{0.2}{mm}$, between the two.
+
+(c) At $s_\mathrm{o} = \qty{150}{mm}$, $m = -314/150 = -2.09$, so the image is \qty{20.9}{mm} tall and upside down. At $s_\mathrm{o} = \qty{700}{mm}$, $m = -119/700 = -0.170$, so the image is \qty{1.70}{mm} tall.
+:::
+
+::: solution exr:lns-exif
+(a) The diagonal is $43.3 \times 5.1/23 = \qty{9.6}{mm}$.
+
+(b) The diameter of the aperture is $5.1/1.8 = \qty{2.8}{mm}$.
 :::

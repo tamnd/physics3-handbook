@@ -22,12 +22,12 @@ Trong luận văn về các dụng cụ đốt viết khoảng năm 984, Ibn Sah
 
 ## Đi tiếp đến đâu
 
-Nửa sau của chương này viết một hệ thấu kính thành tích các ma trận tia. Nó cũng xét các quang sai, những sai số mà gần đúng cận trục bỏ qua. Bài thực hành của nó tìm tiêu cự các thấu kính trong bộ dụng cụ bằng đèn pin điện thoại và tấm bìa. Chương 4 ghép các thấu kính thành mắt, kính lúp, kính hiển vi, kính thiên văn và camera. Chương 10 cho thấy thấu kính không thể tạo ảnh điểm của một điểm, vì ánh sáng là sóng. Chương 11 cho thấy thấu kính tạo biến đổi Fourier của trường trên mặt phẳng tiêu của nó.
+Chương 4 ghép các thấu kính thành mắt, kính lúp, kính hiển vi, kính thiên văn và camera. Chương ấy tìm số phóng đại của kính thiên văn bằng các ma trận tia ở @sec:lns-matrices. Chương ấy cũng xét lỗ chắn, thứ giới hạn ánh sáng và các quang sai ở @sec:lns-aberrations. Chương 10 cho thấy thấu kính không thể tạo ảnh điểm của một điểm, vì ánh sáng là sóng. Chương 11 cho thấy thấu kính tạo biến đổi Fourier của trường trên mặt phẳng tiêu.
 
 ## Dữ liệu
 
-Chiết suất của thủy tinh crown, 1,52, và của nước, 1,333, là các giá trị ở Chương 1 cho ánh sáng vàng [@haynes2016]. Camera điện thoại ở @sec:lns-images có tiêu cự và cảm biến của một camera chính điển hình, không phải của một mẫu máy cụ thể.
+Chiết suất của thủy tinh crown, 1,52, và của nước, 1,333, là các giá trị ở Chương 1 cho ánh sáng vàng [@haynes2016]. Camera điện thoại ở @sec:lns-images có tiêu cự và cảm biến của một camera chính điển hình, không phải của một mẫu máy cụ thể. Chiết suất và số Abbe của thủy tinh crown N-BK7, $n_\mathrm{d} = 1{,}5168$ và $V_\mathrm{d} = 64{,}17$, lấy từ bảng dữ liệu của SCHOTT [@schott2014nbk7]. Các giá trị của thủy tinh flint N-F2, $n_\mathrm{d} = 1{,}62005$ và $V_\mathrm{d} = 36{,}43$, lấy từ catalogue thủy tinh của SCHOTT [@schott2017nf2]. Số đọc của bài thực hành là mô phỏng, như @sec:lns-torch-lab đã nói.
 
 ## Các sách khác
 
-Hecht [@hecht2017, Chapter 5] xét khúc xạ tại mặt cầu, thấu kính mỏng và gương cầu với cùng quy ước dấu như chương này. Pedrotti, Pedrotti và Pedrotti [@pedrotti2017, Chapter 2] cho cùng các kết quả với nhiều bài toán giải mẫu.
+Hecht [@hecht2017, Chapter 5] xét khúc xạ tại mặt cầu, thấu kính mỏng và gương cầu với cùng quy ước dấu như chương này. Pedrotti, Pedrotti và Pedrotti [@pedrotti2017, Chapter 2] cho cùng các kết quả với nhiều bài toán giải mẫu. Hecht [@hecht2017, Chapter 6] cũng xét thấu kính dày, ma trận tia và quang sai. Pedrotti, Pedrotti và Pedrotti [@pedrotti2017, Chapters 18 and 20] trình bày kĩ hơn phương pháp ma trận và lí thuyết quang sai.

@@ -438,6 +438,9 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the true depth'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the length of a gap along the axis'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -555,6 +558,9 @@ symbols:
         meaning: height of the table top above the floor, in the lab
       - scope: B1/03-bounces-and-collisions
         meaning: the height of the rise of the top ball
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the first principal plane'
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1007,6 +1013,10 @@ symbols:
     meaning: the mutual inductance of two coils
     concept: mutual-inductance
     volume: E1
+    local:
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the entry of a ray matrix that turns a height into an angle'
   - latex: '\mathcal{E}'
     macro: '\mathcal{E}'
     meaning: an emf
@@ -2189,6 +2199,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the dimension of mass'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the ray transfer matrix'
   - latex: '\bar\omega'
     macro: '\bar\omega'
     meaning: the mean angular frequency of the two modes
@@ -2397,6 +2410,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the third unknown exponent'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the distance from the centre of a ball to the point where a ray crosses the axis'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -3691,10 +3707,18 @@ symbols:
     macro: '\mathsf{L}'
     meaning: 'the dimension of length'
     volume: F1
+    local:
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the matrix of a thin lens'
   - latex: '\mathsf{T}'
     macro: '\mathsf{T}'
     meaning: 'the dimension of time'
     volume: F1
+    local:
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the matrix of a gap'
   - latex: '\Theta'
     macro: '\Theta'
     meaning: 'the dimension of temperature'
@@ -3991,6 +4015,63 @@ symbols:
   - latex: 'h_\mathrm{i}'
     macro: 'h_\mathrm{i}'
     meaning: 'the height of the image'
+    volume: E3
+  # E3 Optics, chapter 3, part 2
+  - latex: '\mathsf{S}'
+    macro: '\mathsf{S}'
+    meaning: 'the matrix of a spherical surface'
+    volume: E3
+  - latex: 'M_{11}'
+    macro: 'M_{11}'
+    meaning: 'the entry of a ray matrix that turns a height into a height'
+    volume: E3
+  - latex: 'M_{12}'
+    macro: 'M_{12}'
+    meaning: 'the entry of a ray matrix that turns an angle into a height'
+    volume: E3
+  - latex: 'M_{22}'
+    macro: 'M_{22}'
+    meaning: 'the entry of a ray matrix that turns an angle into an angle'
+    volume: E3
+  - latex: 'H'''
+    macro: 'H'''
+    meaning: 'the second principal plane'
+    volume: E3
+  - latex: 'V_\mathrm{d}'
+    macro: 'V_\mathrm{d}'
+    meaning: 'the Abbe number of a glass'
+    volume: E3
+  - latex: 'n_\mathrm{d}'
+    macro: 'n_\mathrm{d}'
+    meaning: 'the index at the yellow helium line d, 587.6 nm'
+    volume: E3
+  - latex: 'n_\mathrm{F}'
+    macro: 'n_\mathrm{F}'
+    meaning: 'the index at the blue hydrogen line F, 486.1 nm'
+    volume: E3
+  - latex: 'n_\mathrm{C}'
+    macro: 'n_\mathrm{C}'
+    meaning: 'the index at the red hydrogen line C, 656.3 nm'
+    volume: E3
+  - latex: '\Delta f'
+    macro: '\Delta f'
+    meaning: 'the distance between the blue and the red focus'
+    volume: E3
+  - latex: 'P_1'
+    macro: 'P_1'
+    meaning: 'the power of the crown lens of an achromat'
+    volume: E3
+  - latex: 'P_2'
+    macro: 'P_2'
+    meaning: 'the power of the flint lens of an achromat'
+    volume: E3
+  - latex: 'V_1'
+    macro: 'V_1'
+    meaning: 'the Abbe number of the crown glass'
+    volume: E3
+  - latex: 'V_2'
+    macro: 'V_2'
+    meaning: 'the Abbe number of the flint glass'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
