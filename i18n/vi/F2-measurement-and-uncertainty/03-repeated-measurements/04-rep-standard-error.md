@@ -1,7 +1,7 @@
 ---
 title: Độ lệch chuẩn của giá trị trung bình
 source: content/F2-measurement-and-uncertainty/03-repeated-measurements/04-rep-standard-error.md
-source_hash: "819f7742"
+source_hash: "460715fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ \sigma^2(\bar{q}) = \frac{\sigma^2}{n} \bigl[ 1 + (n - 1)\rho \bigr] , $$ {#e
 biểu thức này tiến tới $\rho\sigma^2$ khi $n$ lớn, không tới không. Một phần sai số mà mọi số đọc cùng chịu thì không bị trung bình hóa đi. Hình (c) cho thấy một mô phỏng trong đó mỗi sai số giữ lại 80 phần trăm sai số trước. Với $n = 100$, độ trải của giá trị trung bình lớn gấp ba lần $\sigma/\sqrt{n}$, và giá trị $s/\sqrt{n}$ từ một tập số đọc không báo cho bạn biết.
 
 ::: figure fig:rep-law-fails {fig=f2-03-law-fails width=1 interactive=law-fails}
-Ba cách quy luật $1/\sqrt{n}$ sai, trong các số đọc mô phỏng. Mỗi hình cho thấy sai số căn quân phương của 2000 giá trị trung bình của $n$ số đọc theo $n$ trên các trục logarit, với đường $\sigma/\sqrt{n}$ để so sánh. (a) Một màn hiển thị có bước $4\sigma$, và các giá trị thực trải trên một bước: đường cong chững lại ở một mức sàn. (b) Một tâm trôi $\sigma/10$ từ số đọc này sang số đọc tiếp theo, với sai số tính từ giá trị lúc bắt đầu: đường cong ngóc lên. (c) Các sai số trong đó mỗi sai số giữ lại 80 phần trăm sai số trước: đường cong nằm trên đường thẳng một hệ số gần 3.
+Ba cách quy luật $1/\sqrt{n}$ sai. Mỗi hình cho thấy sai số căn quân phương của 2000 giá trị trung bình của $n$ số đọc mô phỏng theo $n$ trên các trục logarit, với đường $\sigma/\sqrt{n}$ để so sánh. Trong hình động, cùng sai số này được tính từ các công thức, không từ các giá trị trung bình mô phỏng. (a) Một màn hiển thị có bước $4\sigma$, và các giá trị thực trải trên một bước: đường cong chững lại ở một mức sàn. (b) Một tâm trôi $\sigma/10$ từ số đọc này sang số đọc tiếp theo, với sai số tính từ giá trị lúc bắt đầu: đường cong ngóc lên. (c) Các sai số trong đó mỗi sai số giữ lại 80 phần trăm sai số trước: đường cong nằm trên đường thẳng một hệ số gần 3.
 :::
 
 Tương quan cũng có thể có lợi. Nếu tương quan âm, như khi sai số của một số đọc được bù lại một phần ở số tiếp theo, @eq:rep-var-mean-general cho một phương sai nhỏ hơn $\sigma^2/n$. Ví dụ tiếp theo là trường hợp thường gặp nhất.

@@ -1,7 +1,7 @@
 # F2, chapter 3, fig:rep-law-fails. Three ways the 1/sqrt(n) law fails, in units of the scatter sigma of a single
 # reading, with the root-mean-square error of the mean of n readings computed from formulas in figure.js: (1) a display
 # step of 4 sigma with true values spread over one step, which levels off at a floor of 0.26 sigma; (2) a drift of
-# sigma/10 per reading, with the error taken from the value at the start, which turns up after n = 6; (3) errors that
+# sigma/10 per reading, with the error taken from the value at the start, which is smallest at n = 6 for these chosen numbers and turns up after it; (3) errors that
 # keep 80 percent of the last one, which lie above sigma/sqrt(n) by a factor that tends to 3 (eq:rep-var-mean-rho has
 # the case of equal correlations). A simulation of 20 000 means agrees within 1 percent at n = 1, 10 and 100. The still
 # picture figs/F2/f2-03-law-fails.py shows the three cases in three panels.
@@ -41,14 +41,14 @@ readout:
     digits: 2
 say:
   floor:
-    en: "A display step of 4σ: the mean of {n} readings is off by {rms}σ, {ratio} times σ/√n. The rounding errors do not average away, and the error cannot fall below {floor}σ."
-    vi: "Bước hiển thị 4σ: trung bình của {n} lần đọc lệch {rms}σ, gấp {ratio} lần σ/√n. Sai số làm tròn không triệt tiêu khi lấy trung bình, và sai số không thể giảm dưới {floor}σ."
+    en: "Computed from a formula, not simulated. A display step of 4σ: the mean of {n} readings is off by {rms}σ in root mean square, {ratio} times σ/√n. The rounding errors do not average away, and the error cannot fall below {floor}σ."
+    vi: "Tính từ công thức, không mô phỏng. Bước hiển thị 4σ: trung bình của {n} lần đọc lệch {rms}σ theo căn quân phương, gấp {ratio} lần σ/√n. Sai số làm tròn không triệt tiêu khi lấy trung bình, và sai số không thể giảm dưới {floor}σ."
   drift:
-    en: "A drift of σ/10 per reading: the mean of {n} readings is off by {rms}σ from the value at the start, {ratio} times σ/√n. Beyond about 6 readings, more readings make it worse."
-    vi: "Trôi σ/10 mỗi lần đọc: trung bình của {n} lần đọc lệch {rms}σ so với giá trị lúc đầu, gấp {ratio} lần σ/√n. Sau khoảng 6 lần đọc, đọc thêm chỉ làm tệ hơn."
+    en: "Computed from a formula, not simulated. A drift of σ/10 per reading: the mean of {n} readings is off by {rms}σ in root mean square from the value at the start, {ratio} times σ/√n. With these chosen numbers the error is smallest at n = 6, and beyond that more readings make it worse."
+    vi: "Tính từ công thức, không mô phỏng. Trôi σ/10 mỗi lần đọc: trung bình của {n} lần đọc lệch {rms}σ theo căn quân phương so với giá trị lúc đầu, gấp {ratio} lần σ/√n. Với các số đã chọn này, sai số nhỏ nhất tại n = 6, và sau đó đọc thêm chỉ làm tệ hơn."
   corr:
-    en: "Each error keeps 80 percent of the last: the mean of {n} readings is off by {rms}σ, {ratio} times σ/√n. For large n the factor tends to 3."
-    vi: "Mỗi sai số giữ 80 phần trăm sai số trước: trung bình của {n} lần đọc lệch {rms}σ, gấp {ratio} lần σ/√n. Khi n lớn, hệ số này tiến tới 3."
+    en: "Computed from a formula, not simulated. Each error keeps 80 percent of the last: the mean of {n} readings is off by {rms}σ in root mean square, {ratio} times σ/√n. For large n the factor tends to 3."
+    vi: "Tính từ công thức, không mô phỏng. Mỗi sai số giữ 80 phần trăm sai số trước: trung bình của {n} lần đọc lệch {rms}σ theo căn quân phương, gấp {ratio} lần σ/√n. Khi n lớn, hệ số này tiến tới 3."
 checks:
   # the start, correlated errors and n = 100: 0.293 sigma, 2.93 times sigma/sqrt(n), as the text says
   - in: {}

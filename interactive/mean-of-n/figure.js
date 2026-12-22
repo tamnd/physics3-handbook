@@ -1,6 +1,9 @@
 /* F2, chapter 3, fig:rep-root-n. The 1/sqrt(n) law in simulated timings: each timing is T + e with T = 1.7952 s and
-   a normal error of sigma = 0.05 sqrt(2) s = 0.0707 s (two clicks of 0.05 s), not rounded. For each n a seeded
-   generator (mulberry32, seed 20261222 + n, Box-Muller) gives 1000 means of n timings, the same ones on every page.
+   a normal error of sigma = 0.05 sqrt(2) s = 0.0707 s (two clicks of 0.05 s), not rounded. 1000 rows of timings come
+   from one seeded generator (mulberry32, seed 20261222, Box-Muller using both the cosine and the sine), filled one
+   column at a time for every row, so they are the same on every page whatever the order of the steps. The mean of n
+   timings of a row is its running sum after n columns, divided by n. The sums are computed once, column by column,
+   when n first reaches them, so a step of the slider costs only the 1000 means and the histogram.
    (a) The histogram of the 1000 means in bins of 0.01 s, with the normal curve of standard deviation sigma/sqrt(n)
    that it approaches; the counts are scaled to the panel. (b) The standard deviation of the means against n on
    logarithmic axes: grey dots for n = 1, 4, 16, 64 and 256, a red dot for the present n, and the line sigma/sqrt(n)
@@ -22,31 +25,50 @@ phbFigure("mean-of-n", (function () {
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
   }
+  // the running sums of the errors in standard units: SUMS[k][i] is the sum of the first k + 1 of row i
+  var seed = 20261222 >>> 0, spare = null, SUMS = [];
+  function rnd() {
+    seed = (seed + 0x6D2B79F5) >>> 0;
+    var r = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r;
+    return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
+  }
+  function normal() {
+    if (spare !== null) { var z = spare; spare = null; return z; }
+    var rad = Math.sqrt(-2 * Math.log(1 - rnd())), ang = 2 * Math.PI * rnd();
+    spare = rad * Math.sin(ang);
+    return rad * Math.cos(ang);
+  }
+  function extend(n) {
+    while (SUMS.length < n) {
+      var last = SUMS.length ? SUMS[SUMS.length - 1] : null, col = new Float64Array(M), i;
+      for (i = 0; i < M; i += 1) col[i] = (last ? last[i] : 0) + normal();
+      SUMS.push(col);
+    }
+  }
   // the 1000 means of n timings, their standard deviation and their histogram
   function means(n) {
-    var s = (20261222 + n) >>> 0;
-    function rnd() {
-      s = (s + 0x6D2B79F5) >>> 0;
-      var r = Math.imul(s ^ (s >>> 15), 1 | s);
-      r = (r + Math.imul(r ^ (r >>> 7), 61 | r)) ^ r;
-      return ((r ^ (r >>> 14)) >>> 0) / 4294967296;
-    }
-    var out = [], sum = 0, ss = 0, hist = [], i, k;
+    extend(n);
+    var col = SUMS[n - 1], sum = 0, ss = 0, hist = [], i, k, q;
     for (k = 0; k < NB; k += 1) hist.push(0);
     for (i = 0; i < M; i += 1) {
-      var z = 0;
-      for (k = 0; k < n; k += 1) z += Math.sqrt(-2 * Math.log(1 - rnd())) * Math.cos(2 * Math.PI * rnd());
-      var q = T + SIG * z / n;
-      out.push(q);
+      q = T + SIG * col[i] / n;
       sum += q;
       k = Math.floor((q - LO) / BIN);
       hist[Math.max(0, Math.min(NB - 1, k))] += 1;
     }
     var mean = sum / M;
-    for (i = 0; i < M; i += 1) ss += (out[i] - mean) * (out[i] - mean);
+    for (i = 0; i < M; i += 1) {
+      q = T + SIG * col[i] / n;
+      ss += (q - mean) * (q - mean);
+    }
     return { sd: Math.sqrt(ss / (M - 1)), hist: hist };
   }
-  var MARKS = [1, 4, 16, 64, 256], MSD = MARKS.map(function (n) { return means(n).sd; });
+  // the grey dots: model(n).sd at these n, written out so that the page need not draw 256 columns at the start;
+  // the checks of figure.yaml at n = 1, 4, 16, 64 and 256 hold the model to them
+  var MARKS = [1, 4, 16, 64, 256];
+  var MSD = [0.06922050533842072, 0.036225861836131835, 0.017770574198963454, 0.008945225538906212,
+    0.00448436720402732];
 
   return {
     view: "0 0 " + W + " " + H,
