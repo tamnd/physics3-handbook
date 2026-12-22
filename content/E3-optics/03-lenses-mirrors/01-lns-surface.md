@@ -40,7 +40,7 @@ For the glass surface of @fig:lns-paraxial this is $1.52 \times 10/0.52 = \qty{2
 
 ## A glass ball
 
-A ball has two surfaces, and both bend a ray towards the axis. It is the strongest lens that you can make from one piece of glass, and small glass balls focus light into optical fibres.
+A ball has two surfaces, and both bend a ray towards the axis. For its size it is a strong lens, and small glass balls focus light into optical fibres.
 
 ::: example ex:lns-ball (The focus of a glass ball)
 A glass ball \qty{10}{mm} in diameter, with $n = 1.52$, stands in sunlight. Where do the paraxial rays come to a focus (@fig:lns-ball)?

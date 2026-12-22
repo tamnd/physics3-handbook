@@ -24,8 +24,6 @@ Some early microscopes had only one lens, a small glass bead. (a) Use the formul
 (a) Follow the steps of @ex:lns-ball with symbols for a ball of diameter $D$ and index $n$. Show that the paraxial focus lies at the distance
 $$ \frac{nD}{4(n - 1)} $$
 from the centre of the ball. (b) Find the distance $s_\mathrm{i}$ of the focus behind the back surface. Show that $s_\mathrm{i} < 0$ if $n > 2$, and explain what the rays do then.
-
-*Hint.* The front surface has $R = D/2$ and makes an image at $nD/\big(2(n - 1)\big)$. For the back surface, with $R = -D/2$, that image is a virtual object at $s_\mathrm{o} = D - nD/\big(2(n - 1)\big)$.
 :::
 
 ## The thin lens
@@ -58,8 +56,6 @@ A small projector has an image panel \qty{24}{mm} wide. It must make a picture \
 
 ::: exercise exr:lns-bessel {level=3 kind=derivation}
 An object and a screen stand at the fixed distance $L$ apart, and a converging lens moves between them (@fig:lns-exr-bessel). (a) Show that the lens makes a sharp image on the screen only if $L \ge 4f$. (b) For $L > 4f$ there are two places of the lens, the distance $d$ apart. Show that $f = (L^2 - d^2)/(4L)$. (c) Find the two places for $L = \qty{500}{mm}$ and $f = \qty{100}{mm}$. Find $m$ at each place, and the product of the two values of $m$.
-
-*Hint.* Put $s_\mathrm{i} = L - s_\mathrm{o}$ into the thin lens equation. You get a quadratic equation for $s_\mathrm{o}$, which has real roots only if its discriminant is not negative.
 
 ::: figure fig:lns-exr-bessel {fig=e3-03-exr-bessel width=0.85}
 An object $O$ and a screen at the fixed distance $L$ apart. A lens gives a sharp image on the screen at two places, the distance $d$ apart. At the first place the image is large, and at the second it is small. The two object distances are each other's image distances.

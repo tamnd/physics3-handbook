@@ -249,6 +249,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the volume of a gas
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the vertex of a surface'
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -459,6 +462,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3
         meaning: 'the irradiance'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'an image point'
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -605,6 +611,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the volume that a source puts out per unit time and per unit depth'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the lateral magnification'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -849,6 +858,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the centre of curvature'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1619,6 +1631,9 @@ symbols:
         meaning: the angle about the z axis in polar, cylindrical and spherical coordinates
       - scope: F3/07-line-surface
         meaning: 'a potential, with $\mathbf{F} = \nabla\varphi$'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the angle of the normal from the axis'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -2411,6 +2426,9 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the angle between two mirrors'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the angle of the refracted or reflected ray from the axis'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -2703,6 +2721,9 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the angle by which a mirror turns; the angle of a ray from the horizontal'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the angle of a ray from the axis'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -2814,6 +2835,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the rate of the wheel'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the focal length'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -3266,6 +3290,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the flux of light from a star
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the focal point in front of a lens'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -3411,6 +3438,9 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the distance along the shore from the lifeguard to the swimmer'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the diameter of a ball'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -3924,6 +3954,43 @@ symbols:
   - latex: 'P_\mathrm{in}'
     macro: 'P_\mathrm{in}'
     meaning: 'the power that enters a fibre'
+    volume: E3
+  # E3 Optics, chapter 3
+  - latex: 's_\mathrm{o}'
+    macro: 's_\mathrm{o}'
+    meaning: 'the object distance, positive for an object to the left'
+    volume: E3
+  - latex: 's_\mathrm{i}'
+    macro: 's_\mathrm{i}'
+    meaning: 'the image distance, positive for an image to the right of a lens or in front of a mirror'
+    volume: E3
+  - latex: 'O'
+    macro: 'O'
+    meaning: 'an object point'
+    volume: E3
+  - latex: 'R_1'
+    macro: 'R_1'
+    meaning: 'the radius of the first face of a lens'
+    volume: E3
+  - latex: 'R_2'
+    macro: 'R_2'
+    meaning: 'the radius of the second face of a lens'
+    volume: E3
+  - latex: 's_1'
+    macro: 's_1'
+    meaning: 'the distance of the image made by the first face'
+    volume: E3
+  - latex: 'F'''
+    macro: 'F'''
+    meaning: 'the focal point behind a lens'
+    volume: E3
+  - latex: 'h_\mathrm{o}'
+    macro: 'h_\mathrm{o}'
+    meaning: 'the height of the object'
+    volume: E3
+  - latex: 'h_\mathrm{i}'
+    macro: 'h_\mathrm{i}'
+    meaning: 'the height of the image'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'

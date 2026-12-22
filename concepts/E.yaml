@@ -1218,25 +1218,25 @@
     vi: ma trận truyền tia
   forms:
     en: [ray transfer matrices]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/05-lns-matrices
   prerequisites: [paraxial-approximation]
 - id: principal-planes
   term:
     en: principal planes
     vi: mặt phẳng chính
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/05-lns-matrices
   prerequisites: [ray-transfer-matrix, focal-length]
 - id: spherical-aberration
   term:
     en: spherical aberration
     vi: quang sai cầu
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/06-lns-aberrations
   prerequisites: [paraxial-approximation]
 - id: chromatic-aberration
   term:
     en: chromatic aberration
     vi: sắc sai
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/06-lns-aberrations
   prerequisites: [focal-length, refractive-index]
 - id: accommodation
   term:

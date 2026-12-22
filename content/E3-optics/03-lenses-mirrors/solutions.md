@@ -83,6 +83,10 @@ $$ \frac{D}{2} + \frac{D(2 - n)}{4(n - 1)} = \frac{2D(n - 1) + D(2 - n)}{4(n - 1
 (b) $s_\mathrm{i} = D(2 - n)/\big(4(n - 1)\big)$. For $n = 1.52$ and $D = \qty{10}{mm}$ this is \qty{2.31}{mm}, as in @ex:lns-ball. For $n > 2$, $s_\mathrm{i} < 0$. Then the front surface by itself brings the rays to a crossing inside the ball, at $nD/\big(2(n - 1)\big) < D$. The rays spread again and leave the back surface spreading, as if from a point inside the ball.
 :::
 
+::: hint exr:lns-ball-formula
+The front surface has $R = D/2$ and makes an image at $nD/\big(2(n - 1)\big)$. For the back surface, with $R = -D/2$, that image is a virtual object at $s_\mathrm{o} = D - nD/\big(2(n - 1)\big)$.
+:::
+
 ::: solution exr:lns-lens-flip
 (a) $1/f = 0.50 \times (1/40 + 1/60) = \qty{0.02083}{mm^{-1}}$, so $f = \qty{48.0}{mm}$ and $P = 1/\qty{0.0480}{m} = 20.8\ \mathrm{D}$.
 
@@ -137,6 +141,10 @@ The roots are real only if $L^2 - 4fL \ge 0$, which is $L \ge 4f$.
 (b) The roots are $s_\mathrm{o} = (L \pm d)/2$ with $d = \sqrt{L^2 - 4fL}$, and $d$ is their difference. Then $d^2 = L^2 - 4fL$, so $f = (L^2 - d^2)/(4L)$.
 
 (c) $d = \sqrt{500^2 - 4 \times 100 \times 500} = \qty{223.6}{mm}$. The lens is at $s_\mathrm{o} = \qty{138.2}{mm}$ or \qty{361.8}{mm} from the object. At the first place $m = -361.8/138.2 = -2.62$, and at the second $m = -138.2/361.8 = -0.382$. The product is $1.00$, because the two object distances are each other's image distances.
+:::
+
+::: hint exr:lns-bessel
+Put $s_\mathrm{i} = L - s_\mathrm{o}$ into the thin lens equation. You get a quadratic equation for $s_\mathrm{o}$, which has real roots only if its discriminant is not negative.
 :::
 
 ::: solution exr:lns-spoon
