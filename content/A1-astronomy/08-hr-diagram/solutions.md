@@ -70,7 +70,7 @@ For Q, $M_\mathrm{bol} = 9.0 - 1.2 = 7.8$ and $L/L_\odot = 10^{-0.4\,(7.8 - 4.74
 :::
 
 ::: solution exr:hrd-four-spectra
-Star 3 alone shows the line of ionized helium at $\qty{468.6}{nm}$ and lines of neutral helium, with thin hydrogen lines. It is the hottest, of class O. Star 2 has the widest Balmer lines and only thin calcium lines, so it is an A star. Star 1 has no Balmer lines, wide lines H and K of ionized calcium, and a line of neutral calcium. It is cooler than the Sun, a K star. In star 4 the line of neutral calcium is the widest, the ionized calcium is weaker and there is no hydrogen. It is the coolest, an M star. The order from hot to cool is 3, 2, 1, 4.
+Only star 3 shows the line of ionized helium at $\qty{468.6}{nm}$ and lines of neutral helium, with thin hydrogen lines. It is the hottest, of class O. Star 2 has the widest Balmer lines and only thin calcium lines, so it is an A star. Star 1 has no Balmer lines, wide lines H and K of ionized calcium, and a line of neutral calcium. It is cooler than the Sun, a K star. In star 4 the line of neutral calcium is the widest, the ionized calcium is weaker and there is no hydrogen. It is the coolest, an M star. The order from hot to cool is 3, 2, 1, 4.
 :::
 
 ::: answer exr:hrd-hot-hydrogen
@@ -108,7 +108,7 @@ E, $\sqrt{0.005} \times (5772/3200)^2 = 0.0707 \times 3.25 = 0.23$.
 :::
 
 ::: solution exr:hrd-how-far
-(a) From @eq:dst-distance-modulus, $d = \qty{10}{pc} \times 10^{(m - M)/5}$. For the K5 dwarf, $10^{(6 - 7.3)/5} = 10^{-0.26}$, so $d = \qty{5.5}{pc}$. For the Sun, $10^{1.19/5} = 1.73$, so $\qty{17}{pc}$. For Rigel, $10^{12.9/5} = 380$, so $\qty{3800}{pc}$. (b) The volume goes as $d^3$: $(3800/5.5)^3 = 3.3 \times 10^8$. (c) The eye sees a K5 dwarf only in a small sphere around the Sun, but a star like Rigel across a large part of the Galaxy. So the brightest stars of the sky are mostly rare, luminous stars, while a census of a small volume finds mostly faint dwarfs, as in @fig:hrd-russell. The dust in the plane of the Galaxy dims stars thousands of parsecs away, so the true reach for Rigel is shorter.
+(a) From @eq:dst-distance-modulus, $d = \qty{10}{pc} \times 10^{(m - M)/5}$. For the K5 dwarf, $10^{(6 - 7.3)/5} = 10^{-0.26}$, so $d = \qty{5.5}{pc}$. For the Sun, $10^{1.19/5} = 1.73$, so $\qty{17}{pc}$. For Rigel, $10^{12.9/5} = 380$, so $\qty{3800}{pc}$. (b) The volume goes as $d^3$: $(3800/5.5)^3 = 3.3 \times 10^8$. (c) The eye sees a K5 dwarf only in a small sphere around the Sun, but a star like Rigel across much of the Galaxy. So the brightest stars of the sky are mostly rare, luminous ones, while a census of a small volume finds faint dwarfs (@fig:hrd-russell). The dust in the plane of the Galaxy dims stars thousands of parsecs away, so the true reach for Rigel is shorter.
 :::
 
 ::: answer exr:hrd-equal-radius
@@ -118,7 +118,7 @@ E, $\sqrt{0.005} \times (5772/3200)^2 = 0.0707 \times 3.25 = 0.23$.
 ::: solution exr:hrd-equal-radius
 (a) At the same radius $L \propto T_\mathrm{eff}^4$, so the hotter star is $(12000/3000)^4 = 256$ times more luminous. (b) Take the logarithm of $L = 4 \pi R^2 \sigma T_\mathrm{eff}^4$:
 $$ \log_{10} L = 4 \log_{10} T_\mathrm{eff} + 2 \log_{10} R + \log_{10} (4 \pi \sigma) . $$
-For a fixed $R$, the last two terms are constant, so $\log_{10} L$ grows by 4 when $\log_{10} T_\mathrm{eff}$ grows by 1. (c) The term $2 \log_{10} R$ changes by $2 \times 2 = 4$ from $1\,R_\odot$ to $100\,R_\odot$.
+For a fixed $R$, the last two terms are constant, so $\log_{10} L$ grows by 4 when $\log_{10} T_\mathrm{eff}$ grows by 1, a slope of 4. (c) The term $2 \log_{10} R$ changes by $2 \times 2 = 4$ from $1\,R_\odot$ to $100\,R_\odot$.
 :::
 
 ::: answer exr:hrd-betelgeuse-angle

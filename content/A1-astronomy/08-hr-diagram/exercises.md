@@ -15,7 +15,7 @@ Two stars of the main sequence have $B - V = 0.30$ and $B - V = 0.80$, with no d
 :::
 
 ::: figure fig:hrd-exr-bv {fig=a1-08-exr-bv width=0.75}
-The colour $B - V$ of a black body through the bands of @fig:tel-passbands against its temperature, on a log scale that grows to the right (@exr:hrd-bv-limit). The dashed line is the limit at very high temperature.
+The colour $B - V$ of a black body through the bands of @fig:tel-passbands against its temperature, on a log scale that grows to the right (@exr:hrd-bv-limit). The dashed line is the limit as the temperature grows without bound.
 :::
 
 ::: exercise exr:hrd-bolometric (The whole light of two stars) {level=2 kind=computation}
@@ -55,7 +55,7 @@ The eye sees stars down to about $m_V = 6$ in a dark sky. Neglect the dust. (a) 
 :::
 
 ::: exercise exr:hrd-equal-radius (Along a line of equal radius) {level=2 kind=computation}
-(a) Two stars have the same radius. One has $T_\mathrm{eff} = \qty{3000}{K}$ and the other $\qty{12000}{K}$. Find the ratio of their luminosities. (b) Show from @eq:str-luminosity-radius that, on a diagram of $\log_{10} L$ against $\log_{10} T_\mathrm{eff}$, every line of equal radius rises by 4 for each step of 1 in $\log_{10} T_\mathrm{eff}$. (c) How far apart, in $\log_{10} L$, are the lines of $1\,R_\odot$ and $100\,R_\odot$?
+(a) Two stars have the same radius. One has $T_\mathrm{eff} = \qty{3000}{K}$ and the other $\qty{12000}{K}$. Find the ratio of their luminosities. (b) On a diagram of $\log_{10} L$ against $\log_{10} T_\mathrm{eff}$, show from @eq:str-luminosity-radius that every line of equal radius has a slope of 4. (c) How far apart, in $\log_{10} L$, are the lines of $1\,R_\odot$ and $100\,R_\odot$?
 :::
 
 ::: exercise exr:hrd-betelgeuse-angle (The angle of Betelgeuse) {level=3 kind=computation}
