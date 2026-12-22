@@ -208,7 +208,7 @@ Với $e^{ikx} = \cos kx + i\sin kx$ và một dạng vạch thực, phần th�
 :::
 
 ::: solution exr:ctr-bell-poles
-(a) Hiểu một nửa là một nửa của biên độ, giảm như $e^{-\gamma t}$ theo @eq:ctr-kick-response. Khi đó $e^{-\gamma \times 2.0\,\mathrm{s}} = \tfrac{1}{2}$ cho $\gamma = \ln 2/\qty{2.0}{s} = \qty{0.346574}{s^{-1}}$. Tần số góc là $\omega_0 = 2\pi \times \qty{440}{Hz} = \qty{2764.6015}{s^{-1}}$, và $\omega_\mathrm{d}$ khác nó khoảng $\gamma^2/(2\omega_0) = \qty{2.2e-5}{s^{-1}}$. Theo @eq:ctr-oscillator-poles các cực điểm ở $\pm\qty{2764.60}{s^{-1}} + \qty{0.346574}{s^{-1}}\,i$, và $\gamma/\omega_0 = 1{,}254 \times 10^{-4}$: các cực điểm nằm gần như trên trục thực.
+(a) Hiểu một nửa là một nửa của biên độ, giảm như $e^{-\gamma t}$ theo @eq:ctr-kick-response. Khi đó $e^{-\gamma \times 2{,}0\,\mathrm{s}} = \tfrac{1}{2}$ cho $\gamma = \ln 2/\qty{2.0}{s} = \qty{0.346574}{s^{-1}}$. Tần số góc là $\omega_0 = 2\pi \times \qty{440}{Hz} = \qty{2764.6015}{s^{-1}}$, và $\omega_\mathrm{d}$ khác nó khoảng $\gamma^2/(2\omega_0) = \qty{2.2e-5}{s^{-1}}$. Theo @eq:ctr-oscillator-poles các cực điểm ở $\pm\qty{2764.60}{s^{-1}} + \qty{0.346574}{s^{-1}}\,i$, và $\gamma/\omega_0 = 1{,}254 \times 10^{-4}$: các cực điểm nằm gần như trên trục thực.
 
 (b) Gần $\omega_0$, viết $\omega_0^2 - \omega^2 = (\omega_0 + \omega)(\omega_0 - \omega) \approx 2\omega_0(\omega_0 - \omega)$ và $4\gamma^2\omega^2 \approx 4\gamma^2\omega_0^2$ trong @eq:ctr-oscillator-parts. Khi đó $D \approx 4\omega_0^2\bigl((\omega - \omega_0)^2 + \gamma^2\bigr)$ và
 $$ \chi'' \approx \frac{\gamma}{2m\omega_0\bigl((\omega - \omega_0)^2 + \gamma^2\bigr)} , $$
