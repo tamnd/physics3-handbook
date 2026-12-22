@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.19pt" height="135.65pt" viewBox="0 0 300.19 135.65">
 <!-- figure a1-05-mis-line-depth from figs/A1/a1-05-mis-line-depth.py, function mis_line_depth; fig:spc-mis-line-depth -->
-<metadata id="m3-figure">{"name": "a1-05-mis-line-depth", "source": "figs/A1/a1-05-mis-line-depth.py", "function": "mis_line_depth", "labels": ["fig:spc-mis-line-depth"], "sha256": "be503588304b0a45a34a3d4965175a10624fa5f638fc1fab36a71338270b6926", "alt": "A graph of the flux divided by the continuum, from 0 to 1, against the wavelength from 588.7 to 589.9 nm. The curve stays near 1 except for two deep, narrow dips, the D2 line at 588.995 nm and the D1 line at 589.59 nm, and a few small dips. The bottoms of the two dips are marked: 0.045 and 0.053. Neither dip reaches zero."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-mis-line-depth", "source": "figs/A1/a1-05-mis-line-depth.py", "function": "mis_line_depth", "labels": ["fig:spc-mis-line-depth"], "sha256": "e019405e9738aca5588b0bb548573f1533cdac1b6e989f890a453490ab1890d7", "alt": "A graph of the flux divided by the continuum, from 0 to 1, against the wavelength from 588.7 to 589.9 nm. The curve stays near 1 except for two deep, narrow dips, the D2 line at 588.995 nm and the D1 line at 589.59 nm, and a few small dips. The bottoms of the two dips are marked: 0.045 and 0.053. Neither dip reaches zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

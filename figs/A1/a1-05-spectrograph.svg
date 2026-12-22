@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.23pt" height="137.59pt" viewBox="0 0 364.23 137.59">
 <!-- figure a1-05-spectrograph from figs/A1/a1-05-spectrograph.py, function spectrograph; fig:spc-spectrograph -->
-<metadata id="m3-figure">{"name": "a1-05-spectrograph", "source": "figs/A1/a1-05-spectrograph.py", "function": "spectrograph", "labels": ["fig:spc-spectrograph"], "sha256": "1b1aa4e42022cc387ff8c9957b7ababf26b753d642180927a79f80b1178f3949", "alt": "A side view of a spectrograph. Light from the telescope comes in from the left and converges to a focus on a narrow slit. Behind the slit the light spreads to a collimator lens, which makes it a parallel beam. The beam passes through a grating. Beyond it a violet beam and a red beam leave at different angles, upward to the right, and a camera lens brings each to its own focus on a detector, the violet one lower, nearer the axis, and the red one higher."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-spectrograph", "source": "figs/A1/a1-05-spectrograph.py", "function": "spectrograph", "labels": ["fig:spc-spectrograph"], "sha256": "27f054032ed30710c9682081da664b7c228df8cd6961345b71de49fa814efd55", "alt": "A side view of a spectrograph. Light from the telescope comes in from the left and converges to a focus on a narrow slit. Behind the slit the light spreads to a collimator lens, which makes it a parallel beam. The beam passes through a grating. Beyond it a violet beam and a red beam leave at different angles, upward to the right, and a camera lens brings each to its own focus on a detector, the violet one lower, nearer the axis, and the red one higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

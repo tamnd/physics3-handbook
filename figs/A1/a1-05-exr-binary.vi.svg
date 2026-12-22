@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.22pt" height="164.46pt" viewBox="0 0 372.22 164.46">
 <!-- figure a1-05-exr-binary from figs/A1/a1-05-exr-binary.py, function exr_binary; fig:spc-exr-binary -->
-<metadata id="m3-figure">{"name": "a1-05-exr-binary", "source": "figs/A1/a1-05-exr-binary.py", "function": "exr_binary", "labels": ["fig:spc-exr-binary"], "sha256": "a8d7da28b5e98b18824a03105b630fca9cbe89177d15ecb264e0095c71223849", "sidecar": "4ab8c60b103a84ddb55f45d877ded69dfc9e25688e40892f2812a5b1cce1ba58", "alt": "A graph of radial velocity in km/s, from -120 to +140, against the time in days from 0 to 8. Two sets of points with error bars follow two smooth waves of period 4 days around a dashed line at +12 km/s. The waves are opposite: when one is up, the other is down. Star A swings between about -43 and +67 km/s; star B swings twice as far, between about -98 and +122 km/s."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-exr-binary", "source": "figs/A1/a1-05-exr-binary.py", "function": "exr_binary", "labels": ["fig:spc-exr-binary"], "sha256": "48bbbd48ea55baff6054cf8ea06b36726393bc49de82fe04d5f64726afc5589f", "sidecar": "4ab8c60b103a84ddb55f45d877ded69dfc9e25688e40892f2812a5b1cce1ba58", "alt": "A graph of radial velocity in km/s, from -120 to +140, against the time in days from 0 to 8. Two sets of points with error bars follow two smooth waves of period 4 days around a dashed line at +12 km/s. The waves are opposite: when one is up, the other is down. Star A swings between about -43 and +67 km/s; star B swings twice as far, between about -98 and +122 km/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.62pt" height="115.65pt" viewBox="0 0 368.62 115.65">
 <!-- figure a1-05-shift-scale from figs/A1/a1-05-shift-scale.py, function shift_scale; fig:spc-shift-scale -->
-<metadata id="m3-figure">{"name": "a1-05-shift-scale", "source": "figs/A1/a1-05-shift-scale.py", "function": "shift_scale", "labels": ["fig:spc-shift-scale"], "sha256": "47aeb4a89cd93b6f8aac2760d01936f5a0fd8c7130f175a6c9c43d18e0e6f8f8", "alt": "A horizontal scale of speed along the line of sight, from 0.1 to 100 000 km/s on a log scale, with a second scale above it of the shift of the line H-alpha, from 0.0001 to 100 nm. Marks stand at the edge of the Sun, 2 km/s; the Earth on its orbit, 30 km/s; the Hyades, 39 km/s; Barnard's star, 110 km/s; and a galaxy with redshift 0.02, 6000 km/s. The part of the scale beyond 30 000 km/s, a tenth of the speed of light, is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-shift-scale", "source": "figs/A1/a1-05-shift-scale.py", "function": "shift_scale", "labels": ["fig:spc-shift-scale"], "sha256": "e5808d85acce0e25e1d0879446e02d34b49e532aca58f0d2c1e47997f1070ed3", "alt": "A horizontal scale of speed along the line of sight, from 0.1 to 100 000 km/s on a log scale, with a second scale above it of the shift of the line H-alpha, from 0.0001 to 100 nm. Marks stand at the edge of the Sun, 2 km/s; the Earth on its orbit, 30 km/s; the Hyades, 39 km/s; Barnard's star, 110 km/s; and a galaxy with redshift 0.02, 6000 km/s. The part of the scale beyond 30 000 km/s, a tenth of the speed of light, is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

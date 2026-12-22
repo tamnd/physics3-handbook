@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.37pt" height="134.42pt" viewBox="0 0 176.37 134.42">
 <!-- figure a1-05-exr-earth-orbit from figs/A1/a1-05-exr-earth-orbit.py, function exr_earth_orbit; fig:spc-exr-earth-orbit -->
-<metadata id="m3-figure">{"name": "a1-05-exr-earth-orbit", "source": "figs/A1/a1-05-exr-earth-orbit.py", "function": "exr_earth_orbit", "labels": ["fig:spc-exr-earth-orbit"], "sha256": "eedd0f5b0ea8759d62cbeb8c7e6d686f81b0c8cbc1fdd71d8bcaf38967b5b3dc", "alt": "A sketch, not to scale. The Sun at the centre of a circle, the orbit of the Earth, which the Earth goes around anticlockwise. The Earth is drawn at four places a quarter of the circle apart: A on the right, B at the top, C on the left and D at the bottom, each with a short arrow along the circle for its velocity. A long arrow on the right points to a far star."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-exr-earth-orbit", "source": "figs/A1/a1-05-exr-earth-orbit.py", "function": "exr_earth_orbit", "labels": ["fig:spc-exr-earth-orbit"], "sha256": "9c2b53608910bd7da4c35225e00fba53e21963329cb57042197cfcedf749e8be", "alt": "A sketch, not to scale. The Sun at the centre of a circle, the orbit of the Earth, which the Earth goes around anticlockwise. The Earth is drawn at four places a quarter of the circle apart: A on the right, B at the top, C on the left and D at the bottom, each with a short arrow along the circle for its velocity. A long arrow on the right points to a far star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

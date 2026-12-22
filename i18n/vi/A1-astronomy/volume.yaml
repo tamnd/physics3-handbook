@@ -1,5 +1,5 @@
 source: content/A1-astronomy/volume.yaml
-source_hash: "d40d655d"
+source_hash: "bf22e100"
 translator: agent
 reviewed_by: ""
 code: A1
@@ -9,7 +9,7 @@ description: >-
 slug: astronomy
 level: undergraduate
 year: 1
-budget: 714
+budget: 718
 prerequisites: [M1]
 math3: [N1]
 units: SI

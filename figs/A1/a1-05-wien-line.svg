@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.67pt" height="207.63pt" viewBox="0 0 299.67 207.63">
 <!-- figure a1-05-wien-line from figs/A1/a1-05-wien-line.py, function wien_line; fig:spc-wien-line -->
-<metadata id="m3-figure">{"name": "a1-05-wien-line", "source": "figs/A1/a1-05-wien-line.py", "function": "wien_line", "labels": ["fig:spc-wien-line"], "sha256": "f62a357df88455300a43dc926a3912ccde48c5afdc41f6f449e7c49f4d92bac6", "alt": "A graph of the wavelength of the peak, from 0 to 1200 nanometres, against one over the temperature, from 0 to 4.2 times ten to the minus 4 per kelvin. A straight line rises from the origin. A shaded band from 400 to 700 nanometres marks visible light. Dots on the line mark Rigel at 241 nanometres below the band, the Sun at 502 nanometres inside it, and Betelgeuse at 794 nanometres and a lamp filament at 1035 nanometres above it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-wien-line", "source": "figs/A1/a1-05-wien-line.py", "function": "wien_line", "labels": ["fig:spc-wien-line"], "sha256": "51b36df99e07383c15d6bc200d614afcbb222102047b404b53cfbe247af8eec9", "alt": "A graph of the wavelength of the peak, from 0 to 1200 nanometres, against one over the temperature, from 0 to 4.2 times ten to the minus 4 per kelvin. A straight line rises from the origin. A shaded band from 400 to 700 nanometres marks visible light. Dots on the line mark Rigel at 241 nanometres below the band, the Sun at 502 nanometres inside it, and Betelgeuse at 794 nanometres and a lamp filament at 1035 nanometres above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

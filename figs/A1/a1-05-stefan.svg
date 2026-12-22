@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.05pt" height="209.5pt" viewBox="0 0 301.05 209.5">
 <!-- figure a1-05-stefan from figs/A1/a1-05-stefan.py, function stefan; fig:spc-stefan -->
-<metadata id="m3-figure">{"name": "a1-05-stefan", "source": "figs/A1/a1-05-stefan.py", "function": "stefan", "labels": ["fig:spc-stefan"], "sha256": "548961eaf63b5fc50fa396fd0691240eead8db88b9ead4d5ddf5a0c97d40052e", "alt": "A graph of the power that one square metre of a black body sends out, from 1 to ten to the 10 watts per square metre, against its temperature, from 100 to 20 000 kelvin, both on log scales. A straight line rises with the slope 4. Dots on the line mark, from the bottom left, a body at room temperature, a stove ring, a lamp filament, Betelgeuse, the Sun and Rigel at the top right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-stefan", "source": "figs/A1/a1-05-stefan.py", "function": "stefan", "labels": ["fig:spc-stefan"], "sha256": "e5d0df68b7ca6ef687bd6aaedba972799a78c65a4e2103cf869c54503309e800", "alt": "A graph of the power that one square metre of a black body sends out, from 1 to ten to the 10 watts per square metre, against its temperature, from 100 to 20 000 kelvin, both on log scales. A straight line rises with the slope 4. Dots on the line mark, from the bottom left, a body at room temperature, a stove ring, a lamp filament, Betelgeuse, the Sun and Rigel at the top right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

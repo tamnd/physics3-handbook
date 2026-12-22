@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.84pt" height="83.8pt" viewBox="0 0 376.84 83.8">
 <!-- figure a1-05-exr-grating-angles from figs/A1/a1-05-exr-grating-angles.py, function grating_angles; fig:spc-exr-grating-angles -->
-<metadata id="m3-figure">{"name": "a1-05-exr-grating-angles", "source": "figs/A1/a1-05-exr-grating-angles.py", "function": "grating_angles", "labels": ["fig:spc-exr-grating-angles"], "sha256": "843a512549bfb9a9690374ec51d7346a3fcc9fdf7c339e0d30035665028c03a0", "sidecar": "579326803ae60204a4d0f47e46470cbcf1a44d1471a56814a3dd6bfc9177c609", "alt": "A grey strip against the angle from the straight beam, from 8 to 36 degrees, with six thin coloured lines across it. From the left: violet at 11.67 degrees, blue at 12.59, green at 15.85, then violet again at 23.87, blue at 25.84 and green at 33.10 degrees. Each angle is printed above its line."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-exr-grating-angles", "source": "figs/A1/a1-05-exr-grating-angles.py", "function": "grating_angles", "labels": ["fig:spc-exr-grating-angles"], "sha256": "9bb8f8228004a10c83eef8fbb4f7a79dfa53b52db4293c1c8ed75d7d4e64fda9", "sidecar": "579326803ae60204a4d0f47e46470cbcf1a44d1471a56814a3dd6bfc9177c609", "alt": "A grey strip against the angle from the straight beam, from 8 to 36 degrees, with six thin coloured lines across it. From the left: violet at 11.67 degrees, blue at 12.59, green at 15.85, then violet again at 23.87, blue at 25.84 and green at 33.10 degrees. Each angle is printed above its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

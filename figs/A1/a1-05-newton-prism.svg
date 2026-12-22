@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.32pt" height="137.11pt" viewBox="0 0 323.32 137.11">
 <!-- figure a1-05-newton-prism from figs/A1/a1-05-newton-prism.py, function newton_prism; fig:spc-newton-prism -->
-<metadata id="m3-figure">{"name": "a1-05-newton-prism", "source": "figs/A1/a1-05-newton-prism.py", "function": "newton_prism", "labels": ["fig:spc-newton-prism"], "sha256": "4e8a54ba5e661ffe85459cde8dda1de8ca59f3d970c95f9149574b948a7070e5", "alt": "A sketch, not to scale. A narrow beam of sunlight enters a dark room through a small hole in the shutter on the left and rises to a triangular glass prism. Inside the prism the beam splits a little, and beyond it the colours fan out downwards to the far wall on the right, where they make a band from red at the top to violet at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-newton-prism", "source": "figs/A1/a1-05-newton-prism.py", "function": "newton_prism", "labels": ["fig:spc-newton-prism"], "sha256": "738edc44eae4aed61d672867331a20568f7bdf7d00c9f9cf1f1f332981423db8", "alt": "A sketch, not to scale. A narrow beam of sunlight enters a dark room through a small hole in the shutter on the left and rises to a triangular glass prism. Inside the prism the beam splits a little, and beyond it the colours fan out downwards to the far wall on the right, where they make a band from red at the top to violet at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

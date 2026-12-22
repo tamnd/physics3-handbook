@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.25pt" height="234.12pt" viewBox="0 0 376.25 234.12">
 <!-- figure a1-05-fraunhofer-solar from figs/A1/a1-05-fraunhofer-solar.py, function fraunhofer_solar; fig:spc-fraunhofer-solar -->
-<metadata id="m3-figure">{"name": "a1-05-fraunhofer-solar", "source": "figs/A1/a1-05-fraunhofer-solar.py", "function": "fraunhofer_solar", "labels": ["fig:spc-fraunhofer-solar"], "sha256": "14153c6605ab7832d59e9e58685fe47f227eac198175062f53f943939c9857b2", "alt": "The spectrum of the Sun in two rows, 380 to 540 nm above and 540 to 700 nm below, as the flux divided by the continuum, from 0 to 1. The flux stays near 1 with thousands of narrow dips, crowded in the blue and sparser in the red. Letters mark the deepest dips: K and H at 393 and 397 nm, h at 410 nm, F at 486 nm, b near 517 nm, E at 527 nm, D at 589 nm, C at 656 nm and B near 687 nm, a band of the Earth's air."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-fraunhofer-solar", "source": "figs/A1/a1-05-fraunhofer-solar.py", "function": "fraunhofer_solar", "labels": ["fig:spc-fraunhofer-solar"], "sha256": "3b51ff2f33cd61c49beda96a9a2e350623d8771b2b1149c69986af77030c135a", "alt": "The spectrum of the Sun in two rows, 380 to 540 nm above and 540 to 700 nm below, as the flux divided by the continuum, from 0 to 1. The flux stays near 1 with thousands of narrow dips, crowded in the blue and sparser in the red. Letters mark the deepest dips: K and H at 393 and 397 nm, h at 410 nm, F at 486 nm, b near 517 nm, E at 527 nm, D at 589 nm, C at 656 nm and B near 687 nm, a band of the Earth's air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

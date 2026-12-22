@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="198.47pt" height="180.67pt" viewBox="0 0 198.47 180.67">
 <!-- figure a1-05-grating from figs/A1/a1-05-grating.py, function grating; fig:spc-grating -->
-<metadata id="m3-figure">{"name": "a1-05-grating", "source": "figs/A1/a1-05-grating.py", "function": "grating", "labels": ["fig:spc-grating"], "sha256": "e69caaac4f60f2dd1304e2060b806be54fe343570787f46759251f9d0f62b991", "sidecar": "2b2c847c5b7614603fc2e5f1c291b6a5307305d02bebc30fdb854c24c256c164", "alt": "A sketch of a grating: a vertical screen with five narrow clear strips, the distance d apart. Parallel arrows of a plane wave come from the left. From each strip a red ray leaves up and to the right at the angle theta from the normal, and a violet ray at a smaller angle. Between two neighbouring strips a small right triangle shows the extra path d sine theta of the lower red ray."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-grating", "source": "figs/A1/a1-05-grating.py", "function": "grating", "labels": ["fig:spc-grating"], "sha256": "8ded3483031ac51940e1df02a351ff1201568b8e616f7834180d592e16a8ce5a", "sidecar": "2b2c847c5b7614603fc2e5f1c291b6a5307305d02bebc30fdb854c24c256c164", "alt": "A sketch of a grating: a vertical screen with five narrow clear strips, the distance d apart. Parallel arrows of a plane wave come from the left. From each strip a red ray leaves up and to the right at the angle theta from the normal, and a violet ray at a smaller angle. Between two neighbouring strips a small right triangle shows the extra path d sine theta of the lower red ray."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

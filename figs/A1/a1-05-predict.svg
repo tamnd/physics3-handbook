@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.31pt" height="118.52pt" viewBox="0 0 296.31 118.52">
 <!-- figure a1-05-predict from figs/A1/a1-05-predict.py, function predict; fig:spc-predict -->
-<metadata id="m3-figure">{"name": "a1-05-predict", "source": "figs/A1/a1-05-predict.py", "function": "predict", "labels": ["fig:spc-predict"], "sha256": "51158db94163c818d17b2be27227b1048bd5f7d3dbc398bf656b87a5007ef73f", "alt": "Three spectra from 400 to 700 nm, one above the other, over a wavelength axis. Top, a lamp filament: an unbroken band of colour from violet to red. Middle, a sodium lamp: a dark strip with one bright yellow line near 589 nm. Bottom, the Sun: a band of colour crossed by many dark lines, with a dark line near 589 nm at the place of the bright line of the lamp."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-predict", "source": "figs/A1/a1-05-predict.py", "function": "predict", "labels": ["fig:spc-predict"], "sha256": "b9d0eb63216d18a8f83e962e09b65373f07aa78dda23f1b4e8826fc3f1b633cc", "alt": "Three spectra from 400 to 700 nm, one above the other, over a wavelength axis. Top, a lamp filament: an unbroken band of colour from violet to red. Middle, a sodium lamp: a dark strip with one bright yellow line near 589 nm. Bottom, the Sun: a band of colour crossed by many dark lines, with a dark line near 589 nm at the place of the bright line of the lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
