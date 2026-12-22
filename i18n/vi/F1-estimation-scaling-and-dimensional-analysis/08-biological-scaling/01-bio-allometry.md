@@ -1,7 +1,7 @@
 ---
 title: Sinh trưởng dị tốc
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/01-bio-allometry.md
-source_hash: "fab3d227"
+source_hash: "5e53f826"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Các số mũ này gần với $1/3$ của một hình dạng. Vậy xương th�
 Một xương chân của con vật nhỏ và ba xương của con vật nặng gấp một triệu lần, tất cả vẽ cùng một chiều dài. Xương đo được có các số mũ của Alexander và các đồng nghiệp. Đồng dạng đàn hồi là mô hình ở @sec:bio-models. Xương có cùng ứng suất theo quy tắc của Galileo.
 :::
 
-Xương có cùng ứng suất sẽ dày hơn 10 lần so với chiều dài, còn xương thật chỉ dày hơn 15 %. Vậy con vật lớn giữ cho xương khỏi gãy bằng cách nào? Chương 7 đã trả lời: chúng đứng và chạy với chân thẳng hơn, nhờ đó cơ và xương chịu lực nhỏ hơn. Hình dạng xương hầu như không đổi, còn tư thế thì đổi.
+Xương có cùng ứng suất sẽ dày hơn 10 lần so với chiều dài, còn xương thật chỉ dày hơn 15 %. Thế nên con vật lớn phải giữ xương khỏi gãy theo cách khác, mà Chương 7 đã nêu: chúng đứng và chạy với chân thẳng hơn, nhờ đó cơ và xương chịu lực nhỏ hơn. Hình dạng xương hầu như không đổi, còn tư thế thì đổi.
 
 Phép khớp che đi sự khác nhau giữa các nhóm động vật. Trong họ Trâu bò (Bovidae), gồm trâu bò và linh dương, số mũ của chiều dài gần 1/4 hơn nhiều, đúng giá trị của đồng dạng đàn hồi [@alexander1979]. Một số mũ chung cho mọi loài thú là trung bình của các nhóm như thế.
 

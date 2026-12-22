@@ -36,7 +36,7 @@ These exponents are close to the $1/3$ of one shape. So the bones of mammals kee
 A leg bone of a small animal and three bones of an animal a million times heavier, all drawn to one length. The measured bone has the exponents of Alexander and colleagues. Elastic similarity is the model of @sec:bio-models. The bone of the same stress is the rule of Galileo.
 :::
 
-The bone of the same stress would be 10 times thicker for its length. The real bone is only 15 % thicker. How then do large animals keep their bones whole? Chapter 7 gave the answer: they stand and run with straighter legs, so the muscles and the bones carry less force. The shape of the bone hardly changes, but the posture does.
+The bone of the same stress would be 10 times thicker for its length. The real bone is only 15 % thicker. So large animals must keep their bones whole in another way, and Chapter 7 gave it: they stand and run with straighter legs, so the muscles and the bones carry less force. The shape of the bone hardly changes, but the posture does.
 
 The fit hides differences between groups of animals. In one family, the Bovidae of cattle and antelopes, the exponents of the length are much nearer 1/4, the value of elastic similarity [@alexander1979]. A single exponent for all mammals is an average over such groups.
 
