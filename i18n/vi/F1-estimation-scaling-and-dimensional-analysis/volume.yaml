@@ -1,5 +1,5 @@
 source: content/F1-estimation-scaling-and-dimensional-analysis/volume.yaml
-source_hash: "da36b623"
+source_hash: "223448c2"
 translator: agent
 reviewed_by: ""
 code: F1
@@ -9,7 +9,8 @@ description: >-
 slug: estimation-scaling-and-dimensional-analysis
 level: undergraduate
 year: 1
-budget: 274
+budget: 280
+# Budget by the rule of #390: chapter 1 has 34 pages and chapter 2 has 24 pages in the draft build of 2026-12-22.
 prerequisites: [S15]
 math3: [A1, N1]
 units: SI

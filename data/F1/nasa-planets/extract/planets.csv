@@ -1,0 +1,20 @@
+# NSSDCA fact sheets of the Sun, the planets and the large moons (D. R. Williams), by data/F1/nasa-planets/fetch.py.
+# mass in kg; radius in km (planets, Moon, Pluto: half the equatorial diameter; moons: mean radius; Sun: volumetric mean);
+# density in kg/m^3; a: semi-major axis of the orbit about the parent in km; period: orbital period in days.
+body,parent,mass_kg,radius_km,density_kg_m3,a_km,period_d
+Sun,,1.9884e+30,695700,1408,,
+Mercury,Sun,3.3e+23,2439.5,5429,5.79e+07,88
+Venus,Sun,4.87e+24,6052,5243,1.082e+08,224.7
+Earth,Sun,5.97e+24,6378,5514,1.496e+08,365.2
+Moon,Earth,7.3e+22,1737.5,3340,384000,27.3
+Mars,Sun,6.42e+23,3396,3934,2.28e+08,687
+Jupiter,Sun,1.898e+27,71492,1326,7.785e+08,4331
+Saturn,Sun,5.68e+26,60268,687,1.432e+09,10747
+Uranus,Sun,8.68e+25,25559,1270,2.867e+09,30589
+Neptune,Sun,1.02e+26,24764,1638,4.515e+09,59800
+Pluto,Sun,1.3e+22,1188,1850,5.9064e+09,90560
+Io,Jupiter,8.932e+22,1821.5,3530,421800,1.769138
+Europa,Jupiter,4.8e+22,1560.8,3010,671100,3.551181
+Ganymede,Jupiter,1.4819e+23,2631.2,1940,1.0704e+06,7.154553
+Callisto,Jupiter,1.0759e+23,2410.3,1830,1.8827e+06,16.689017
+Titan,Saturn,1.3455e+23,2575,1880,1.22187e+06,15.945421

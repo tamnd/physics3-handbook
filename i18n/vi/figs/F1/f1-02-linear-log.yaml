@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-02-linear-log.py in Vietnamese.
+'2, 30, 400 and 3000': '2, 30, 400 và 3000'
+'(a)~linear axis': '(a)~trục tuyến tính'
+'(b)~log axis': '(b)~trục logarit'
+'Two horizontal axes, each with five dots. Panel a is a linear axis from 0 to 50 000 with numbers every 10 000. Four dots sit on top of each other next to 0, with the label 2, 30, 400 and 3000, and one dot at the right end is marked 50 000. Panel b is a log axis from 1 to 100 000 with a number at each power of ten. The five dots are spread along it, each with its value above: 2 near the left end, 30, 400, 3000 and 50 000 near the right end.': 'Hai trục nằm ngang, mỗi trục có năm chấm. Hình a là một trục tuyến tính từ 0 đến 50 000 với số ghi cách nhau 10 000. Bốn chấm nằm chồng lên nhau cạnh số 0, với nhãn 2, 30, 400 và 3000, và một chấm ở đầu bên phải ghi 50 000. Hình b là một trục logarit từ 1 đến 100 000 với một số ở mỗi lũy thừa của mười. Năm chấm trải dọc trục, mỗi chấm có giá trị của nó ở trên: 2 gần đầu bên trái, 30, 400, 3000 và 50 000 gần đầu bên phải.'
