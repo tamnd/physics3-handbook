@@ -1,12 +1,12 @@
 ---
 title: Vì sao là 3/4?
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/03-bio-models.md
-source_hash: "1a169e6e"
+source_hash: "97cbdb21"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Định luật bề mặt cho một lí do nhưng sai số mũ. Định luật Kleiber cho số mũ tốt hơn mà không có lí do. Nhà vật lí thì muốn cả hai. Mục này xét ba mô hình, mỗi mô hình với các giả thiết riêng, và đem từng mô hình đối chiếu với dữ liệu.
+Định luật bề mặt cho một lí do nhưng sai số mũ. Định luật Kleiber cho số mũ tốt hơn mà không có lí do. Nhà vật lí thì muốn cả hai. Mục này xét ba mô hình (@fig:bio-models), mỗi mô hình với các giả thiết riêng, và đem từng mô hình đối chiếu với dữ liệu.
 
 ::: figure fig:bio-models {fig=f1-08-models width=1}
 Ba mô hình của mục này. Trái: nhiệt thoát ra qua bề mặt. Giữa: một cột và một cột cao gấp bốn lần, uốn cong như nhau dưới trọng lượng của chính chúng. Phải: một mạng ống phân nhánh, tận cùng bằng các đơn vị nhỏ cùng một cỡ.

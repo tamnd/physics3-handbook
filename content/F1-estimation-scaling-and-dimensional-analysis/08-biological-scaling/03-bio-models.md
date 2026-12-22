@@ -2,7 +2,7 @@
 title: Why 3/4?
 ---
 
-The surface law gave a reason but the wrong exponent. Kleiber's law gives a better exponent but no reason. A physicist wants both. This section looks at three models, each with its assumptions, and tests each against the data.
+The surface law gave a reason but the wrong exponent. Kleiber's law gives a better exponent but no reason. A physicist wants both. This section looks at three models (@fig:bio-models), each with its assumptions, and tests each against the data.
 
 ::: figure fig:bio-models {fig=f1-08-models width=1}
 The three models of this section. Left: heat leaves through the surface. Middle: a column and a column four times as tall that bend in the same way under their weight. Right: a branching network of tubes that ends in small units of one size.
