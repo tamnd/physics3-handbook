@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.57pt" height="188.79pt" viewBox="0 0 252.57 188.79">
 <!-- figure f1-08-crab from figs/F1/f1-08-crab.py, function crab; fig:bio-crab -->
-<metadata id="m3-figure">{"name": "f1-08-crab", "source": "figs/F1/f1-08-crab.py", "function": "crab", "labels": ["fig:bio-crab"], "sha256": "4d55ab36efd90b76a2f0f9589623f8bdb4adda0b47f2178eeda0ffef8d0b4493", "alt": "A graph on log axes of the mass y of the large claw in milligrams, from 3 to 600 up, against the mass x of the rest of the body in milligrams, from 40 to 1000 across. Fifteen black dots rise from about 5 mg at 58 mg to about 320 mg at 740 mg and lie close to a straight line in the accent marked fit. A dashed grey line marked slope 1 crosses the dots near the middle and is less steep."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-crab", "source": "figs/F1/f1-08-crab.py", "function": "crab", "labels": ["fig:bio-crab"], "sha256": "2ae09431fd208dc57b7625ca189ec007388b6e1ef501b73ad27c323fa3300c3b", "alt": "A graph on log axes of the mass y of the large claw in milligrams, from 3 to 600 up, against the mass x of the rest of the body in milligrams, from 40 to 1000 across. Fifteen black dots rise from about 5 mg at 58 mg to about 320 mg at 740 mg and lie close to a straight line in the accent marked fit. A dashed grey line marked slope 1 crosses the dots near the middle and is less steep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

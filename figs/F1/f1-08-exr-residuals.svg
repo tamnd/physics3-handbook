@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.94pt" height="166.14pt" viewBox="0 0 257.94 166.14">
 <!-- figure f1-08-exr-residuals from figs/F1/f1-08-exr-residuals.py, function exr_residuals; fig:bio-exr-residuals -->
-<metadata id="m3-figure">{"name": "f1-08-exr-residuals", "source": "figs/F1/f1-08-exr-residuals.py", "function": "exr_residuals", "labels": ["fig:bio-exr-residuals"], "sha256": "64efd702933628e6e3e0e8fc30224bef4c9208eed868befff03a89e843e2e768", "alt": "A graph of the residual, from minus 0.08 to 0.08 up, against the mass m in kilograms on a log axis from 0.1 to 1000 across, with a line at zero. Ten black dots and three hollow dots in the accent, each with a number from 1 to 13, lie between about minus 0.06 and plus 0.06. The hollow dots 13 and 10 are above zero near 0.15 kg and 0.3 kg, and the hollow dot 9 is far below zero near 2 kg."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-exr-residuals", "source": "figs/F1/f1-08-exr-residuals.py", "function": "exr_residuals", "labels": ["fig:bio-exr-residuals"], "sha256": "9581e516c8c7017fa720ace0c1554c1223a2363206627dbd7bde82fd0e88e857", "alt": "A graph of the residual, from minus 0.08 to 0.08 up, against the mass m in kilograms on a log axis from 0.1 to 1000 across, with a line at zero. Ten black dots and three hollow dots in the accent, each with a number from 1 to 13, lie between about minus 0.06 and plus 0.06. The hollow dots 13 and 10 are above zero near 0.15 kg and 0.3 kg, and the hollow dot 9 is far below zero near 2 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

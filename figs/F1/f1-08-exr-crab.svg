@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.71pt" height="188.79pt" viewBox="0 0 256.71 188.79">
 <!-- figure f1-08-exr-crab from figs/F1/f1-08-exr-crab.py, function exr_crab; fig:bio-exr-crab -->
-<metadata id="m3-figure">{"name": "f1-08-exr-crab", "source": "figs/F1/f1-08-exr-crab.py", "function": "exr_crab", "labels": ["fig:bio-exr-crab"], "sha256": "c190ec7c0a715b441d85904fa6f5f880c04cf3830951c704b1e42e235da7994f", "alt": "A graph on log axes of the mass y of the large claw in milligrams, from 3 to 3000 up, against the mass x of the rest of the body in milligrams, from 40 to 3000 across. Fifteen black dots lie on a straight black line from about 58 mg to about 740 mg. The line goes on as a dashed line to the upper right. Ten hollow dots in the accent, from about 870 mg to about 2200 mg, lie below the dashed line, more so at larger x."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-exr-crab", "source": "figs/F1/f1-08-exr-crab.py", "function": "exr_crab", "labels": ["fig:bio-exr-crab"], "sha256": "cb86055ae6aaf211095a76f27a4370f22bc52559d905a7888809a05122769ddf", "alt": "A graph on log axes of the mass y of the large claw in milligrams, from 3 to 3000 up, against the mass x of the rest of the body in milligrams, from 40 to 3000 across. Fifteen black dots lie on a straight black line from about 58 mg to about 740 mg. The line goes on as a dashed line to the upper right. Ten hollow dots in the accent, from about 870 mg to about 2200 mg, lie below the dashed line, more so at larger x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.58pt" height="174.57pt" viewBox="0 0 248.58 174.57">
 <!-- figure f1-08-voit from figs/F1/f1-08-voit.py, function voit; fig:bio-voit -->
-<metadata id="m3-figure">{"name": "f1-08-voit", "source": "figs/F1/f1-08-voit.py", "function": "voit", "labels": ["fig:bio-voit"], "sha256": "d3f0ce388d1cde1256d476a9cd3cfb83cbc47eac0168716f775420144b5d3095", "alt": "A graph of the heat per square metre per day in kilocalories, from 600 to 1600 up, against the mass m in kilograms on a log axis from 1 to 1000. Four black dots marked hen, dog, man and horse lie near a dashed line at 1000. The dot of the horse, at 441 kg and 948, has a short arrow up. Four hollow dots in the accent lie lower and rise with the mass: hen 676, dog 776, man 926 and steer 1465 at 342 kg."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-voit", "source": "figs/F1/f1-08-voit.py", "function": "voit", "labels": ["fig:bio-voit"], "sha256": "ba449e4fb797a2290e6ef80c137d0608a903c1d374c29a5b504eff6126e6c256", "alt": "A graph of the heat per square metre per day in kilocalories, from 600 to 1600 up, against the mass m in kilograms on a log axis from 1 to 1000. Four black dots marked hen, dog, man and horse lie near a dashed line at 1000. The dot of the horse, at 441 kg and 948, has a short arrow up. Four hollow dots in the accent lie lower and rise with the mass: hen 676, dog 776, man 926 and steer 1465 at 342 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

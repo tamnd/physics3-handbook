@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.87pt" height="174.33pt" viewBox="0 0 258.87 174.33">
 <!-- figure f1-08-exr-local from figs/F1/f1-08-exr-local.py, function exr_local; fig:bio-exr-local -->
-<metadata id="m3-figure">{"name": "f1-08-exr-local", "source": "figs/F1/f1-08-exr-local.py", "function": "exr_local", "labels": ["fig:bio-exr-local"], "sha256": "f091e0560d93f7bdaa4a6a93aca87772c6ff7851a3017878fbb2fd565901cab5", "alt": "A graph of the local exponent, from 0.4 to 1.1 up, against the mass m in kilograms on a log axis from 0.001 to 10 000 across. A straight line in the accent rises from about 0.50 at 0.001 kg to about 1.01 at 10 000 kg, inside a light band that is narrowest near 1 kg and widens at both ends. Two dashed grey lines mark 2/3 and 3/4; the line in the accent crosses them near 0.2 kg and 3 kg."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-exr-local", "source": "figs/F1/f1-08-exr-local.py", "function": "exr_local", "labels": ["fig:bio-exr-local"], "sha256": "00d6d8fa167948b00e89dfd119aa3824afe6cdbe73d41fa2e332efdee7f97e0e", "alt": "A graph of the local exponent, from 0.4 to 1.1 up, against the mass m in kilograms on a log axis from 0.001 to 10 000 across. A straight line in the accent rises from about 0.50 at 0.001 kg to about 1.01 at 10 000 kg, inside a light band that is narrowest near 1 kg and widens at both ends. Two dashed grey lines mark 2/3 and 3/4; the line in the accent crosses them near 0.2 kg and 3 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

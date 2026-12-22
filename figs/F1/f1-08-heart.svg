@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.84pt" height="174.72pt" viewBox="0 0 267.84 174.72">
 <!-- figure f1-08-heart from figs/F1/f1-08-heart.py, function heart; fig:bio-heart -->
-<metadata id="m3-figure">{"name": "f1-08-heart", "source": "figs/F1/f1-08-heart.py", "function": "heart", "labels": ["fig:bio-heart"], "sha256": "076fbbd2d8445e5b5a3b17ec9b0303fc03dd36b417470fccb7c6db4fa9ab1899", "alt": "A graph on log axes of the heart rate f in beats per minute, from 3 to 1500 up, against the mass m in kilograms, from 0.01 to one million across. A straight line in the accent falls from about 750 at 0.01 kg to about 5 at one million kilograms. Four dots on the line are marked mouse, near 600, person, near 70, elephant, near 20, and blue whale, near 9."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-heart", "source": "figs/F1/f1-08-heart.py", "function": "heart", "labels": ["fig:bio-heart"], "sha256": "e6e9aa4ba13fddd6ac32941241a6f14329fe55978a08e31a37900b1b55998779", "alt": "A graph on log axes of the heart rate f in beats per minute, from 3 to 1500 up, against the mass m in kilograms, from 0.01 to one million across. A straight line in the accent falls from about 750 at 0.01 kg to about 5 at one million kilograms. Four dots on the line are marked mouse, near 600, person, near 70, elephant, near 20, and blue whale, near 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

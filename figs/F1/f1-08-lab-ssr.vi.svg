@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.81pt" height="170.94pt" viewBox="0 0 248.81 170.94">
 <!-- figure f1-08-lab-ssr from figs/F1/f1-08-lab-ssr.py, function lab_ssr; fig:bio-lab-ssr -->
-<metadata id="m3-figure">{"name": "f1-08-lab-ssr", "source": "figs/F1/f1-08-lab-ssr.py", "function": "lab_ssr", "labels": ["fig:bio-lab-ssr"], "sha256": "d5ed803c97be3e7fd0f796974b174173f4e451f88b94996d44e969ef7faadc9b", "sidecar": "101b5a9f2a3b31ba80289c4f553d1a5975342723addf833862e006412c64c412", "alt": "A graph of the sum S of the squared residuals, from 0 to 0.35 up, against the exponent alpha, from 0.62 to 0.86 across. A parabola in the accent has its lowest point near alpha = 0.74, where S is about 0.01, marked fit. A black dot on the curve at 3/4 is close to the bottom; a black dot at 2/3 is much higher, at about 0.12."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-lab-ssr", "source": "figs/F1/f1-08-lab-ssr.py", "function": "lab_ssr", "labels": ["fig:bio-lab-ssr"], "sha256": "b070a6cc4b024dc107cb0db2ba8724b1cd944a902cb365eef7e590c8bf4708de", "sidecar": "101b5a9f2a3b31ba80289c4f553d1a5975342723addf833862e006412c64c412", "alt": "A graph of the sum S of the squared residuals, from 0 to 0.35 up, against the exponent alpha, from 0.62 to 0.86 across. A parabola in the accent has its lowest point near alpha = 0.74, where S is about 0.01, marked fit. A black dot on the curve at 3/4 is close to the bottom; a black dot at 2/3 is much higher, at about 0.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
