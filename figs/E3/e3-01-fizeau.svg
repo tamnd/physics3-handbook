@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="101.02pt" viewBox="0 0 378.1 101.02">
-<!-- figure e3-01-fizeau from figs/E3/e3-01-fizeau.py, function fizeau; no label -->
-<metadata id="m3-figure">{"name": "e3-01-fizeau", "source": "figs/E3/e3-01-fizeau.py", "function": "fizeau", "labels": [], "sha256": "fdc47f02174be158ecddbe24a154a3237e6dbe7cd1b970c3fa5ea391418fa1d2", "alt": "A lamp below a slanted glass plate sends light up; the plate turns it to the right along a straight line. The light passes a gap in the rim of a toothed wheel, drawn as a column of teeth, then a lens, then a long path marked 8633 metres and broken in the middle, and meets a flat mirror on the right, which sends it back along the same line. An eye on the left looks through the plate along the line."}</metadata>
+<!-- figure e3-01-fizeau from figs/E3/e3-01-fizeau.py, function fizeau; fig:lit-fizeau -->
+<metadata id="m3-figure">{"name": "e3-01-fizeau", "source": "figs/E3/e3-01-fizeau.py", "function": "fizeau", "labels": ["fig:lit-fizeau"], "sha256": "fdc47f02174be158ecddbe24a154a3237e6dbe7cd1b970c3fa5ea391418fa1d2", "alt": "A lamp below a slanted glass plate sends light up; the plate turns it to the right along a straight line. The light passes a gap in the rim of a toothed wheel, drawn as a column of teeth, then a lens, then a long path marked 8633 metres and broken in the middle, and meets a flat mirror on the right, which sends it back along the same line. An eye on the left looks through the plate along the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

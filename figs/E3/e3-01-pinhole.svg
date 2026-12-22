@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.55pt" height="138.35pt" viewBox="0 0 271.55 138.35">
-<!-- figure e3-01-pinhole from figs/E3/e3-01-pinhole.py, function pinhole; no label -->
-<metadata id="m3-figure">{"name": "e3-01-pinhole", "source": "figs/E3/e3-01-pinhole.py", "function": "pinhole", "labels": [], "sha256": "2b3686947edd035c3510f0f41b28b22b60783eed6f02d167963714e89f915985", "alt": "An upright arrow on the left is the object, of height h, at the distance d from a wall with a small hole. A screen is at the distance d prime behind the hole. Two straight rays, from the top and the foot of the arrow, cross at the hole and land on the screen, where they make a smaller arrow that points down, of height h prime."}</metadata>
+<!-- figure e3-01-pinhole from figs/E3/e3-01-pinhole.py, function pinhole; fig:lit-pinhole -->
+<metadata id="m3-figure">{"name": "e3-01-pinhole", "source": "figs/E3/e3-01-pinhole.py", "function": "pinhole", "labels": ["fig:lit-pinhole"], "sha256": "2b3686947edd035c3510f0f41b28b22b60783eed6f02d167963714e89f915985", "alt": "An upright arrow on the left is the object, of height h, at the distance d from a wall with a small hole. A screen is at the distance d prime behind the hole. Two straight rays, from the top and the foot of the arrow, cross at the hole and land on the screen, where they make a smaller arrow that points down, of height h prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

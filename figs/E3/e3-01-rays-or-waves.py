@@ -25,7 +25,7 @@ ALT = ("Three graphs of the light across a wall 2 metres behind a slit, each aga
        "millimetres wide with weak side bands.")
 
 
-@figure("e3-01-rays-or-waves", size=(FULL, 1.9), panels=3, share=False, alt=ALT)
+@figure("e3-01-rays-or-waves", size=(FULL - 0.1, 1.9), panels=3, share=False, alt=ALT)
 def rays_or_waves(*panels):
     for p, (a, half, lab) in zip(panels, CASES):
         f = ph.Frame(p, (-half, half), (0.0, 1.15), box=(0.0, 0.0, 4.0, 2.6))

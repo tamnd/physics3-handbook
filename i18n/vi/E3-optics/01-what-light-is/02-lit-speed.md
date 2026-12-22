@@ -96,14 +96,14 @@ $$ d = \frac{c\,\Delta t}{2} . $$ {#eq:lit-tof}
 ::: example ex:lit-tof (Đồng hồ của một cảm biến thời gian bay)
 Cảm biến thời gian bay của một điện thoại đo một khoảng cách \qty{1.0}{m}. Thời gian đi và về là bao nhiêu, và cảm biến phải bấm giờ tín hiệu dội về chính xác tới mức nào để xác định khoảng cách tới \qty{1}{cm}?
 
-*Ước lượng.* Ánh sáng đi \qty{30}{cm} trong một nano giây, nên \qty{2}{m} cả đi lẫn về mất khoảng \qty{7}{ns}, và \qty{2}{cm} mất khoảng một phần năm mươi nano giây.
+*Ước lượng.* Ánh sáng đi \qty{30}{cm} trong một nanô giây, nên \qty{2}{m} cả đi lẫn về mất khoảng \qty{7}{ns}, và \qty{2}{cm} mất khoảng một phần năm mươi nanô giây.
 
 *Lời giải.* Theo @eq:lit-tof, $\Delta t = 2d/c = 2 \times 1{,}0/2{,}998 \times 10^8 = \qty{6.67e-9}{s} = \qty{6.67}{ns}$. Một thay đổi \qty{1}{cm} của khoảng cách làm thời gian đi và về thay đổi $2 \times 0{,}01/2{,}998 \times 10^8 = \qty{6.7e-11}{s}$, tức \qty{67}{ps}. Các cảm biến thực không bấm giờ một xung đơn lẻ chính xác tới \qty{67}{ps}. Chúng gửi nhiều xung, hoặc điều biến ánh sáng và đo pha của tín hiệu dội về, rồi lấy trung bình.
 
 *Kiểm tra.* Đơn vị: m chia cho m/s cho s. Và $\qty{67}{ps}$ bằng $1/100$ của \qty{6.67}{ns}, như \qty{1}{cm} bằng $1/100$ của \qty{1}{m}.
 :::
 
-@fig:lit-light-times đặt các thời gian truyền sáng của mục này cạnh nhau. Chúng trải qua mười hai bậc lũy thừa của mười, từ các nano giây của một chiếc điện thoại tới gần một giờ từ Sao Mộc.
+@fig:lit-light-times đặt các thời gian truyền sáng của mục này cạnh nhau. Chúng trải qua mười hai bậc lũy thừa của mười, từ các nanô giây của một chiếc điện thoại tới gần một giờ từ Sao Mộc.
 
 ::: figure fig:lit-light-times {fig=e3-01-light-times width=1}
 Các khoảng cách, trên thang lũy thừa của mười, và thời gian ánh sáng cần để đi hết chúng: \qty{1}{m} trong \qty{3.3}{ns}, đường truyền của Fizeau trong \qty{28.8}{\micro s}, một vòng quanh Trái Đất trong \qty{0.134}{s}, tới Mặt Trăng trong \qty{1.28}{s}, tới Mặt Trời trong \qty{8.3}{min}, và tới Sao Mộc, ở cách \qty{4.2}{au} tới \qty{6.2}{au}, trong 35 tới 52 phút.

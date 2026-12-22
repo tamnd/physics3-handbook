@@ -31,7 +31,7 @@ ALT = ("(a) Two rows. In each, a small laser on the left sends a thin red beam t
        "round trip takes 2.56 seconds.")
 
 
-@figure("e3-01-opening", size=(FULL, 2.4), panels=2, ratios=(1.45, 1.0), share=False, alt=ALT)
+@figure("e3-01-opening", size=(FULL - 0.1, 2.4), panels=2, ratios=(1.45, 1.0), share=False, alt=ALT)
 def opening(a, b):
     a.view(-0.3, 6.2, -2.35, 2.35)
     xw = 4.6

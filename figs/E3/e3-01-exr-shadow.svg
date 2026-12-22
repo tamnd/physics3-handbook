@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.77pt" height="140.3pt" viewBox="0 0 199.77 140.3">
-<!-- figure e3-01-exr-shadow from figs/E3/e3-01-exr-shadow.py, function shadow; no label -->
-<metadata id="m3-figure">{"name": "e3-01-exr-shadow", "source": "figs/E3/e3-01-exr-shadow.py", "function": "shadow", "labels": [], "sha256": "7f5c3c326569f7aee4ba765805f5a809aec91e3459145b9db7a6afa7dd041559", "alt": "A flat roof sticks out from the left and ends at an edge, 4.0 metres above a floor. Two lines from the edge go down to the floor, a little apart: the rays from the two sides of the Sun that graze the edge. Between their feet the floor has a band of half-shadow marked 37 millimetres. To the left of the band the floor is in full shadow, and to the right it is in full sunlight."}</metadata>
+<!-- figure e3-01-exr-shadow from figs/E3/e3-01-exr-shadow.py, function shadow; fig:lit-exr-shadow -->
+<metadata id="m3-figure">{"name": "e3-01-exr-shadow", "source": "figs/E3/e3-01-exr-shadow.py", "function": "shadow", "labels": ["fig:lit-exr-shadow"], "sha256": "7f5c3c326569f7aee4ba765805f5a809aec91e3459145b9db7a6afa7dd041559", "alt": "A flat roof sticks out from the left and ends at an edge, 4.0 metres above a floor. Two lines from the edge go down to the floor, a little apart: the rays from the two sides of the Sun that graze the edge. Between their feet the floor has a band of half-shadow marked 37 millimetres. To the left of the band the floor is in full shadow, and to the right it is in full sunlight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

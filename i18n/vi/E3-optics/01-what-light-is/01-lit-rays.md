@@ -60,7 +60,7 @@ Số hạng thứ nhất tăng theo lỗ và số hạng thứ hai giảm theo l
 Độ nhòe $b$ của một máy ảnh lỗ kim với $d' = \qty{1.0}{m}$ và $\lambda = \qty{550}{nm}$ theo độ rộng $a$ của lỗ. Vệt hình học tăng theo $a$ (đường thẳng nét đứt), và vệt nhiễu xạ giảm theo $1/a$ (đường cong nét đứt). Tổng của chúng, @eq:lit-pinhole-blur, nhỏ nhất, \qty{2.32}{mm}, khi $a = \qty{1.16}{mm}$. Trong hình động, hãy thay đổi lỗ và khoảng cách, và xem ảnh của Mặt Trời nét dần rồi nhòe đi.
 :::
 
-Vậy mô hình tia sáng đúng khi các lỗ và các vật lớn so với bước sóng của ánh sáng, và không còn đúng khi chúng không lớn như vậy. Bước sóng ánh sáng nhỏ hơn một micromét, nên mô hình đúng cho cửa sổ, thấu kính và phần lớn máy ảnh. Nó không còn đúng cho khe hẹp, lỗ nhỏ, sợi tóc và các rãnh của một đĩa quang. Lỗ tốt nhất của một máy ảnh lỗ kim là nơi hai hình ảnh về ánh sáng gặp nhau.
+Vậy mô hình tia sáng đúng khi các lỗ và các vật lớn so với bước sóng của ánh sáng, và không còn đúng khi chúng không lớn như vậy. Bước sóng ánh sáng nhỏ hơn một micrômét, nên mô hình đúng cho cửa sổ, thấu kính và phần lớn máy ảnh. Nó không còn đúng cho khe hẹp, lỗ nhỏ, sợi tóc và các rãnh của một đĩa quang. Lỗ tốt nhất của một máy ảnh lỗ kim là nơi hai hình ảnh về ánh sáng gặp nhau.
 
 ::: check chk:lit-rays
 1. Một ngọn đèn cách tường \qty{2.0}{m} chiếu bóng của một bàn tay đặt cách đèn \qty{0.50}{m}. Ngọn đèn nhỏ. Bóng lớn hơn bàn tay bao nhiêu lần?

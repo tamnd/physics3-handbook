@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.58pt" height="123.44pt" viewBox="0 0 377.58 123.44">
-<!-- figure e3-01-romer from figs/E3/e3-01-romer.py, function romer; no label -->
-<metadata id="m3-figure">{"name": "e3-01-romer", "source": "figs/E3/e3-01-romer.py", "function": "romer", "labels": [], "sha256": "e33d26b78298825fced0cb4bf8325b7658341eba1159f377a74df87c8ce7d8b0", "alt": "The Sun at the centre, the circular orbit of the Earth around it, and Jupiter far to the right, with the small orbit of its moon Io and Jupiter's shadow pointing away from the Sun. The Earth is drawn at two places: E1 on the side near Jupiter, 4.2 au from it, and E2 on the far side, 6.2 au from it. Dashed lines join each place to Jupiter. The difference of 2 au, the width of the Earth's orbit, is marked."}</metadata>
+<!-- figure e3-01-romer from figs/E3/e3-01-romer.py, function romer; fig:lit-romer -->
+<metadata id="m3-figure">{"name": "e3-01-romer", "source": "figs/E3/e3-01-romer.py", "function": "romer", "labels": ["fig:lit-romer"], "sha256": "e33d26b78298825fced0cb4bf8325b7658341eba1159f377a74df87c8ce7d8b0", "alt": "The Sun at the centre, the circular orbit of the Earth around it, and Jupiter far to the right, with the small orbit of its moon Io and Jupiter's shadow pointing away from the Sun. The Earth is drawn at two places: E1 on the side near Jupiter, 4.2 au from it, and E2 on the far side, 6.2 au from it. Dashed lines join each place to Jupiter. The difference of 2 au, the width of the Earth's orbit, is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

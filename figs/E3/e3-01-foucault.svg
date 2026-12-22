@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="101.3pt" viewBox="0 0 320.84 101.3">
-<!-- figure e3-01-foucault from figs/E3/e3-01-foucault.py, function foucault; no label -->
-<metadata id="m3-figure">{"name": "e3-01-foucault", "source": "figs/E3/e3-01-foucault.py", "function": "foucault", "labels": [], "sha256": "3a231699ed3dda50b66cf35d301d90e6980ee0d82f226fdf9849544ea956ffcc", "alt": "A slit S on the upper left sends light to a small plane mirror R in the middle, which turns about its centre. R sends the light to the right, a distance L, to a curved mirror M, which sends it straight back. By then R has turned a little, drawn dashed, and the returning light goes back not to S but to a point S prime beside it. The angle between the two returning directions is marked two theta."}</metadata>
+<!-- figure e3-01-foucault from figs/E3/e3-01-foucault.py, function foucault; fig:lit-foucault -->
+<metadata id="m3-figure">{"name": "e3-01-foucault", "source": "figs/E3/e3-01-foucault.py", "function": "foucault", "labels": ["fig:lit-foucault"], "sha256": "3a231699ed3dda50b66cf35d301d90e6980ee0d82f226fdf9849544ea956ffcc", "alt": "A slit S on the upper left sends light to a small plane mirror R in the middle, which turns about its centre. R sends the light to the right, a distance L, to a curved mirror M, which sends it straight back. By then R has turned a little, drawn dashed, and the returning light goes back not to S but to a point S prime beside it. The angle between the two returning directions is marked two theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

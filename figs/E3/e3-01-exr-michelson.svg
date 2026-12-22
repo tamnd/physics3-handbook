@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.11pt" height="134.96pt" viewBox="0 0 297.11 134.96">
-<!-- figure e3-01-exr-michelson from figs/E3/e3-01-exr-michelson.py, function michelson; no label -->
-<metadata id="m3-figure">{"name": "e3-01-exr-michelson", "source": "figs/E3/e3-01-exr-michelson.py", "function": "michelson", "labels": [], "sha256": "c3470fcf470922bfec88fa68edd4693a2e598408efb2641b44ee05c346dea6d6", "alt": "A graph of the 20 readings of the speed of light in air, in kilometres per second, against the number of the reading, 1 to 20. The dots scatter between 299 650 and 300 070, most of them between 299 850 and 300 000. A dashed horizontal line marks their mean, 299 909."}</metadata>
+<!-- figure e3-01-exr-michelson from figs/E3/e3-01-exr-michelson.py, function michelson; fig:lit-exr-michelson -->
+<metadata id="m3-figure">{"name": "e3-01-exr-michelson", "source": "figs/E3/e3-01-exr-michelson.py", "function": "michelson", "labels": ["fig:lit-exr-michelson"], "sha256": "c3470fcf470922bfec88fa68edd4693a2e598408efb2641b44ee05c346dea6d6", "alt": "A graph of the 20 readings of the speed of light in air, in kilometres per second, against the number of the reading, 1 to 20. The dots scatter between 299 650 and 300 070, most of them between 299 850 and 300 000. A dashed horizontal line marks their mean, 299 909."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

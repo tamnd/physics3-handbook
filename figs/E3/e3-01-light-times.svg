@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="111.67pt" viewBox="0 0 372.83 111.67">
-<!-- figure e3-01-light-times from figs/E3/e3-01-light-times.py, function light_times; no label -->
-<metadata id="m3-figure">{"name": "e3-01-light-times", "source": "figs/E3/e3-01-light-times.py", "function": "light_times", "labels": [], "sha256": "e288a3809a7094d4a19769339b32dbad09b13e3c5f255b2629fb730dc9f44179", "alt": "A horizontal scale of distance in metres, in powers of ten from 1 to 10 to the 12. Marks along it: a phone sensor at 1 metre, 3.3 nanoseconds; Fizeau's path at 8.6 kilometres, 28.8 microseconds; once round the Earth, 0.134 seconds; the Moon, 1.28 seconds; the Sun, 8.3 minutes; and Jupiter, a bar from 4.2 to 6.2 au, 35 to 52 minutes. Above each mark are its name and its light time."}</metadata>
+<!-- figure e3-01-light-times from figs/E3/e3-01-light-times.py, function light_times; fig:lit-light-times -->
+<metadata id="m3-figure">{"name": "e3-01-light-times", "source": "figs/E3/e3-01-light-times.py", "function": "light_times", "labels": ["fig:lit-light-times"], "sha256": "e288a3809a7094d4a19769339b32dbad09b13e3c5f255b2629fb730dc9f44179", "alt": "A horizontal scale of distance in metres, in powers of ten from 1 to 10 to the 12. Marks along it: a phone sensor at 1 metre, 3.3 nanoseconds; Fizeau's path at 8.6 kilometres, 28.8 microseconds; once round the Earth, 0.134 seconds; the Moon, 1.28 seconds; the Sun, 8.3 minutes; and Jupiter, a bar from 4.2 to 6.2 au, 35 to 52 minutes. Above each mark are its name and its light time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

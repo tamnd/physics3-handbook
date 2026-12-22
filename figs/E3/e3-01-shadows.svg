@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.06pt" height="98.55pt" viewBox="0 0 371.06 98.55">
-<!-- figure e3-01-shadows from figs/E3/e3-01-shadows.py, function shadows; no label -->
-<metadata id="m3-figure">{"name": "e3-01-shadows", "source": "figs/E3/e3-01-shadows.py", "function": "shadows", "labels": [], "sha256": "009df8c1154026ca12c3f1d955c5348ed600eb5e89e539e41bcf3363f8cf1bbb", "alt": "(a) A point of light on the left, a ball in the middle and a screen on the right. Two straight lines from the point graze the top and the bottom of the ball and bound a dark shadow with sharp edges on the screen. (b) The same ball lit by a tall source. Lines from the top and the bottom of the source graze the ball. On the screen they mark a dark central umbra and, above and below it, a lighter penumbra that fades out."}</metadata>
+<!-- figure e3-01-shadows from figs/E3/e3-01-shadows.py, function shadows; fig:lit-shadows -->
+<metadata id="m3-figure">{"name": "e3-01-shadows", "source": "figs/E3/e3-01-shadows.py", "function": "shadows", "labels": ["fig:lit-shadows"], "sha256": "009df8c1154026ca12c3f1d955c5348ed600eb5e89e539e41bcf3363f8cf1bbb", "alt": "(a) A point of light on the left, a ball in the middle and a screen on the right. Two straight lines from the point graze the top and the bottom of the ball and bound a dark shadow with sharp edges on the screen. (b) The same ball lit by a tall source. Lines from the top and the bottom of the source graze the ball. On the screen they mark a dark central umbra and, above and below it, a lighter penumbra that fades out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

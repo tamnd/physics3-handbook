@@ -20,7 +20,7 @@ ALT = ("A horizontal band from 380 to 750 nanometres, cut into six parts named v
        "marks 650 nanometres, the red of a laser pointer.")
 
 
-@figure("e3-01-visible", size=(FULL, 1.3), alt=ALT)
+@figure("e3-01-visible", size=(FULL - 0.1, 1.3), alt=ALT)
 def visible(c):
     c.view(5.6, 16.4, -1.2, 1.25)
     for i, (l0, l1, name) in enumerate(BANDS):
