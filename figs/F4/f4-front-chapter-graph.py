@@ -41,10 +41,10 @@ for left, right, x, w in (("I", "II", XL, WL), ("III", "IV", XR, WR)):
     BOX[right] = (x, H - height(left) - GAP - height(right), x + w, H - height(left) - GAP)
 
 ALT = ("Four rounded boxes, one for each part of the book, with the numbers and titles of its chapters. On the left, "
-       "one above the other, are Part I Complex methods, with Chapters 1 and 2, and Part II Transforms, with Chapters 3 "
-       "to 5. On the right, one above the other, are Part III Partial differential equations, with Chapters 6 to 11, "
-       "and Part IV Tensors and variations, with Chapters 12 and 13. Arrows go from Part I to Part II, from Part I to "
-       "Part III and from Part II to Part III. No arrow goes into Part IV.")
+       "one above the other, are Part I Complex methods, with Chapters 1 and 2, and Part II Transforms, with "
+       "Chapters 3 to 5. On the right, one above the other, are Part III Partial differential equations, with "
+       "Chapters 6 to 11, and Part IV Tensors and variations, with Chapters 12 and 13. Arrows go from Part I to Part "
+       "II, from Part I to Part III and from Part II to Part III. No arrow goes into Part IV.")
 
 
 @figure("f4-front-chapter-graph", size=(FULL, 2.6), alt=ALT)
