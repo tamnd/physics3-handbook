@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-05-sun-rotation.py in Vietnamese.
+'E': 'Đ'
+'W': 'T'
+'N': 'B'
+'coming closer': 'đang lại gần'
+'moving away': 'đang ra xa'
+'not to scale': 'không theo tỉ lệ'
+'east edge': 'rìa đông'
+'west edge': 'rìa tây'
+? 'Two parts. On the left, the disk of the Sun with north up and east on the left, its axis upright, and a curved arrow across it from left to right: the east edge, marked coming closer, and the west edge, marked moving away. On the right, a plot of the residual flux from 0.15 to 0.6 against the wavelength from 656.20 to 656.36 nm, with two dips of the same shape, the core of H-alpha. The dip of the east edge sits 0.0044 nm left of a dashed line at the rest core, and the dip of the west edge sits 0.0044 nm right of it.'
+: 'Hai phần. Bên trái, đĩa Mặt Trời với hướng bắc ở trên và hướng đông ở bên trái, trục của nó thẳng đứng, và một mũi tên cong chạy ngang qua đĩa từ trái sang phải: rìa đông, ghi là đang lại gần, và rìa tây, ghi là đang ra xa. Bên phải, đồ thị thông lượng dư từ 0,15 đến 0,6 theo bước sóng từ 656,20 đến 656,36 nm, với hai chỗ lõm cùng hình dạng, lõi của vạch H-alpha. Chỗ lõm của rìa đông nằm 0,0044 nm bên trái một đường nét đứt tại lõi khi đứng yên, và chỗ lõm của rìa tây nằm 0,0044 nm bên phải đường đó.'
