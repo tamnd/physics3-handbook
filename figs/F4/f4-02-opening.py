@@ -105,7 +105,7 @@ def opening(a, b, c):
 
     g = ph.Frame(c, (-1.5, 1.5), (-0.1, 0.1), box=(0, 0, 2.0, 1.9))
     g.axes("\\mathrm{Re}\\,\\omega/\\omega_0", "\\mathrm{Im}\\,\\omega/\\omega_0", xticks=[-1, 1],
-           yticks=[-0.05, 0.05], grid=False, xat=0.0, yat=0.0)
+           yticks=[-0.05, 0, 0.05], grid=False, xat=0.0)
     for p in (WD, -WD):
         g.point(p, G, r=2.0)
     c.caption = "the poles"

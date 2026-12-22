@@ -46,7 +46,7 @@ Multiplying $z$ by $i$ turns the square by $90^\circ$ and moves the right side o
 :::
 
 ::: figure fig:ctr-circle-square {fig=f4-02-circle-square width=1 interactive=path-pole}
-Round the point $0$ and past it. (a) The unit circle, the square with the corners $\pm 1 \pm i$ (accent) and the square with the corners $2 \pm i$, $4 \pm i$ (dashed), each run counterclockwise. (b) The imaginary part of $\int\mathrm{d}z/z$ from the start to the moving point, the angle turned, against the fraction $\ell/L$ of the length of the path run. The circle climbs at a steady rate to $2\pi$, the square round $0$ climbs in four equal steps of $\pi/2$ to $2\pi$, and the square past $0$ (dashed) swings up and down and ends at $0$. In the moving figure, drag the closed path: the integral jumps by $2\pi i$ when the path crosses the point $0$.
+Round the point $0$ and past it. (a) The unit circle, the square with the corners $\pm 1 \pm i$ (accent) and the square with the corners $2 \pm i$, $4 \pm i$ (dashed), each run counterclockwise. (b) The imaginary part of $\int\mathrm{d}z/z$ from the start to the moving point, the angle turned, against the fraction $\ell/L$ of the length of the path run. The circle climbs at a steady rate to $2\pi$; the square round $0$ adds $\pi/2$ on each side, at nearly the same rate, and ends at $2\pi$ too; and the square past $0$ (dashed) swings up and down and ends at $0$. In the moving figure, drag the closed path: the integral jumps by $2\pi i$ when the path crosses the point $0$.
 :::
 
 ## Cauchy's theorem
