@@ -88,13 +88,15 @@
   term:
     en: dimensional analysis
     vi: phân tích thứ nguyên
-  home: F1/04-dimensional-analysis
+  home: F1/04-dimensional-analysis/02-dan-rayleigh
   prerequisites: [dimension]
 - id: rayleigh-method
   term:
     en: Rayleigh method
     vi: phương pháp Rayleigh
-  home: F1/04-dimensional-analysis
+  forms:
+    en: [Rayleigh's method]
+  home: F1/04-dimensional-analysis/02-dan-rayleigh
   prerequisites: [dimensional-analysis]
 - id: dimensionless-constant
   term:
@@ -102,8 +104,8 @@
     vi: hằng số không thứ nguyên
   forms:
     en: [dimensionless constants]
-  home: F1/04-dimensional-analysis
-  prerequisites: [dimensional-analysis]
+  home: F1/04-dimensional-analysis/01-dan-pendulum
+  prerequisites: [dimension]
 - id: dimensionless-group
   term:
     en: dimensionless group
