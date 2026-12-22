@@ -1,0 +1,14 @@
+key: szeliski2022
+type: book
+authors: [Richard Szeliski]
+title: "Computer Vision: Algorithms and Applications"
+edition: 2
+publisher: Springer
+address: Cham
+year: 2022
+isbn: 978-3-030-34371-2
+doi: 10.1007/978-3-030-34372-9
+url: https://szeliski.org/Book/
+accessed: 2026-12-22
+open: true
+note: A textbook of computer vision, from the geometry of the camera and its calibration to stereo, where the shift of a point between two images taken a baseline apart gives its depth. The author offers the PDF free for personal use.

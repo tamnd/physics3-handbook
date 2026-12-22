@@ -1,0 +1,9 @@
+key: mamajek2015
+type: report
+authors: [E. E. Mamajek, G. Torres, A. Prsa, P. Harmanec, M. Asplund, P. D. Bennett, N. Capitaine, J. Christensen-Dalsgaard, E. Depagne, W. M. Folkner, M. Haberreiter, S. Hekker, J. L. Hilton, V. Kostov, D. W. Kurtz, J. Laskar, B. D. Mason, E. F. Milone, M. M. Montgomery, M. T. Richards, J. Schou, S. G. Stewart]
+title: "IAU 2015 Resolution B2 on Recommended Zero Points for the Absolute and Apparent Bolometric Magnitude Scales"
+publisher: International Astronomical Union
+year: 2015
+url: "https://arxiv.org/abs/1510.06262"
+open: true
+note: "The resolution of the IAU General Assembly of 2015 that fixes the zero points of the bolometric magnitudes: M_bol = 0 for a luminosity of 3.0128e28 W, m_bol = 0 for a flux of 2.518021002e-8 W/m2, and the nominal Sun at M_bol = 4.74 and m_bol = -26.832. It also takes the parsec as exactly 648000/pi au."

@@ -3224,6 +3224,38 @@ entries:
     home: A1
     source: university textbooks
     note: a band of wavelengths that the air lets through to the ground
+  # A1 chapter 6, sections 05 and 07 (part C)
+  - en: absolute magnitude
+    vi: cấp sao tuyệt đối
+    home: A1
+    source: university textbooks
+    note: the apparent magnitude a star would have at 10 parsecs
+  - en: distance modulus
+    vi: môđun khoảng cách
+    home: A1
+    source: university textbooks
+    note: the difference of the apparent and the absolute magnitude, m - M
+  # A1 chapter 6, sections 03 and 04 (part B)
+  - en: proper motion
+    vi: chuyển động riêng
+    home: A1
+    source: university textbooks
+    note: the angle by which a star moves across the sky in a year
+  - en: tangential velocity
+    vi: vận tốc tiếp tuyến
+    home: A1
+    source: university textbooks
+    note: the velocity of a star across the line of sight
+  - en: space velocity
+    vi: vận tốc không gian
+    home: A1
+    source: university textbooks
+    note: the velocity of a star relative to the Sun, from its radial and tangential parts
+  - en: convergent point
+    vi: điểm hội tụ
+    home: A1
+    source: university textbooks
+    note: the point of the sky towards which the proper motions of the stars of a moving cluster point
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
@@ -3979,6 +4011,45 @@ entries:
     home: F3
     source: university textbooks
     note: a support that gives a force in any direction and no torque
+  # F3, chapter 14
+  - en: harmonic amplitude
+    vi: biên độ hoạ âm
+    home: F3
+    source: university textbooks
+    note: the size of one harmonic of a periodic signal; hoạ âm as in M2, also called thành phần điều hoà bậc n in the books of signals
+  - en: square-wave series
+    vi: chuỗi sóng vuông
+    home: F3
+    source: university textbooks
+    note: the Fourier series of a square wave, with the odd harmonics only
+  - en: Gibbs overshoot
+    vi: độ vọt lố Gibbs
+    home: F3
+    source: university textbooks
+    note: the overshoot of a partial sum near a jump, about 9 percent of the jump; vọt lố is the word of the books of signals and control
+  - en: harmonic power
+    vi: công suất hoạ âm
+    home: F3
+    source: university textbooks
+    note: the share of one harmonic in the mean square of a signal
+  - en: "Parseval's identity"
+    vi: đẳng thức Parseval
+    home: F3
+    source: university textbooks
+    note: the mean square of a signal is the sum of the shares of its harmonics
+  - en: orthogonal functions
+    vi: các hàm trực giao
+    home: F3
+    source: university textbooks
+    note: functions whose product has zero integral over one period
+  - en: triangle wave
+    vi: sóng tam giác
+    home: F3
+    source: university textbooks
+  - en: sawtooth wave
+    vi: sóng răng cưa
+    home: F3
+    source: university textbooks
   # F3, chapter 8
   - en: point dipole
     vi: lưỡng cực điểm
@@ -4018,6 +4089,93 @@ entries:
     home: F2
     source: university textbooks
     note: the GUM name is experimental standard deviation of the mean
+  # F2, chapter 4
+  - en: histogram
+    vi: biểu đồ tần số
+    home: F2
+    source: GDPT 2018
+    note: the bars of the counts of readings in bins; Toán 11 has biểu đồ tần số ghép nhóm for grouped data
+  - en: bin
+    vi: khoảng
+    home: F2
+    source: translation of the English term
+    note: one interval of a histogram; Toán 11 (GDPT 2018) calls the class of grouped data a nhóm
+  - en: probability density
+    vi: mật độ xác suất
+    home: F2
+    source: university textbooks
+  - en: Gaussian distribution
+    vi: phân bố Gauss
+    home: F2
+    source: university textbooks
+    note: the same density as the normal distribution, phân bố chuẩn
+  - en: standard normal distribution
+    vi: phân bố chuẩn tắc
+    home: F2
+    source: university textbooks
+    note: the Gaussian with mean 0 and standard deviation 1
+  - en: central limit theorem
+    vi: định lí giới hạn trung tâm
+    home: F2
+    source: university textbooks
+  - en: Poisson distribution
+    vi: phân bố Poisson
+    home: F2
+    source: university textbooks
+  - en: Student t distribution
+    vi: phân bố t Student
+    home: F2
+    source: university textbooks
+    note: the distribution of the mean of a few readings with an estimated standard deviation; phân bố Student is also met
+  - en: heavy tail
+    vi: đuôi nặng
+    home: F2
+    source: translation of the English term
+    note: a distribution whose tails fall more slowly than the Gaussian; short tail is đuôi ngắn
+  - en: normal probability plot
+    vi: đồ thị xác suất chuẩn
+    home: F2
+    source: translation of the English term
+    note: the readings in order against the Gaussian quantiles
+  - en: quantile
+    vi: phân vị
+    home: F2
+    source: university textbooks
+    note: Toán 10 (GDPT 2018) has tứ phân vị for the quartiles
+  - en: skewness
+    vi: độ xiên
+    home: F2
+    source: university textbooks
+    note: the mean of (x - μ)³/σ³; hệ số bất đối xứng is also met
+  - en: full width at half maximum
+    vi: độ rộng toàn phần tại nửa chiều cao đỉnh
+    home: F2
+    source: translation of the English term
+    note: the width of a peak at half its height, 2.355σ for a Gaussian
+  - en: background count
+    vi: số đếm phông
+    home: F2
+    source: university textbooks
+    note: the counts with no source present, from cosmic rays and the rocks and air around
+  - en: count rate
+    vi: tốc độ đếm
+    home: F2
+    source: university textbooks
+  - en: net count rate
+    vi: tốc độ ròng
+    home: F2
+    source: translation of the English term
+    note: the count rate with the background rate subtracted; tốc độ đếm ròng in full
+  - en: dead time
+    vi: thời gian chết
+    home: F2
+    source: university textbooks
+    note: the time after each count in which a counter cannot record another event
+  - en: scintillation
+    vi: sự nhấp nháy
+    home: F2
+    source: university textbooks
+    note: the flash of light that a particle makes in a phosphor such as zinc sulfide
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
@@ -4034,6 +4192,31 @@ entries:
     home: F3
     source: university textbooks
     note: the short segments with the slope that a first-order equation gives at the points of a grid
+  # A1 chapter 6, sections 01 and 02 and index (part A)
+  - en: parsec
+    vi: parsec
+    home: A1
+    source: university textbooks
+    note: the distance at which 1 au, square to the line of sight, covers one arcsecond; symbol pc
+  - en: light-year
+    vi: năm ánh sáng
+    home: A1
+    source: university textbooks
+    note: the distance that light travels in a vacuum in one Julian year; symbol ly
+  - en: aberration of light
+    vi: quang sai
+    home: A1
+    source: university textbooks
+    note: the shift of a star towards the direction of motion of the observer, at most v/c
+  - en: arcsecond
+    vi: giây cung
+    home: A1
+    source: university textbooks
+  - en: milliarcsecond
+    vi: mili giây cung
+    home: A1
+    source: university textbooks
+    note: a thousandth of an arcsecond; symbol mas
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích

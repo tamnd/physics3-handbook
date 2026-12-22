@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: thang máy và quả bóng rơi"
 source: content/M1-mechanics/01-describing-motion/07-lab.md
-source_hash: "d34b9cd5"
+source_hash: "e145f7cd"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Hãy làm theo các bước sau:
 5. Đếm số tầng của chuyến đi. Ở cầu thang bộ, đo chiều cao của một bậc và đếm số bậc của một tầng.
 6. Xuất số liệu của mỗi chuyến thành một tệp CSV sang máy tính.
 
-@fig:lab-lift-reading cho thấy một bản ghi mô phỏng của một chuyến đi lên \qty{24}{m}, tính từ một mô hình của thang máy; nó không phải là một phép đo. Số đọc lớn hơn $R_0$ khi thang tăng tốc và nhỏ hơn $R_0$ khi thang giảm tốc. Lấy $R_0$ là giá trị trung bình của \qty{3}{s} đầu. Sau đó tìm $v(t)$ từ $a = R - R_0$ bằng quy tắc hình thang của @eq:trapezoid, bắt đầu từ $v = 0$. Cuối chuyến đi $v$ phải lại bằng không. Giá trị $v_\text{end}$ của bạn khác không vì $R_0$ không chính xác tuyệt đối. Hãy coi sai số này là một độ lệch không đổi $\delta a = v_\text{end}/T$, với $T$ là thời gian của bản ghi, và trừ $\delta a\,t$ khỏi mỗi giá trị $v$. Lấy tích phân $v$ một lần nữa để có độ cao. Với khí áp kế, dùng quy tắc ở @sec:barometer: áp suất giảm \qty{1}{hPa} ứng với độ cao tăng $1/(\rho g) \times \qty{100}{Pa} = \qty{8.5}{m}$.
+@fig:lab-lift-reading cho thấy một bản ghi mô phỏng của một chuyến đi lên \qty{24}{m}, tính từ một mô hình của thang máy; nó không phải là một phép đo. Số đọc lớn hơn $R_0$ khi thang tăng tốc và nhỏ hơn $R_0$ khi thang giảm tốc. Lấy $R_0$ là giá trị trung bình của \qty{3}{s} đầu. Sau đó tìm $v(t)$ từ $a = R - R_0$ bằng quy tắc hình thang của @eq:trapezoid, bắt đầu từ $v = 0$. Trong bảng tính, đây là một cột mới: viết @eq:trapezoid một lần ở hàng thứ hai của cột rồi kéo xuống hết các hàng. Cuối chuyến đi $v$ phải lại bằng không. Giá trị $v_\text{end}$ của bạn khác không vì $R_0$ không chính xác tuyệt đối. Hãy coi sai số này là một độ lệch không đổi $\delta a = v_\text{end}/T$, với $T$ là thời gian của bản ghi, và trừ $\delta a\,t$ khỏi mỗi giá trị $v$. Lấy tích phân $v$ một lần nữa để có độ cao. Với khí áp kế, dùng quy tắc ở @sec:barometer: áp suất giảm \qty{1}{hPa} ứng với độ cao tăng $1/(\rho g) \times \qty{100}{Pa} = \qty{8.5}{m}$.
 
 ::: figure fig:lab-lift-reading {fig=m1-01-lab-lift-reading width=0.85}
 Bản ghi mô phỏng của một chuyến đi lên \qty{24}{m}. Trên: số đọc của gia tốc kế theo trục $z$. Khi đứng yên nó là $R_0 = \qty{9.83}{m/s^2}$ (đứt nét). Nó lớn hơn $R_0$ một lượng $\qty{1.0}{m/s^2}$ trong \qty{1.5}{s} khi thang tăng tốc, và nhỏ hơn $R_0$ một lượng $\qty{1.0}{m/s^2}$ khi thang giảm tốc. Dưới: áp suất, giảm \qty{2.83}{hPa} trong chuyến đi.
@@ -51,7 +51,7 @@ Thí nghiệm "Acoustic stopwatch" (đồng hồ bấm giờ bằng âm thanh) c
 Hãy làm theo các bước sau:
 
 1. Chọn năm độ cao trong khoảng từ \qty{0.4}{m} đến \qty{1.5}{m}, ví dụ một cái bàn, một mặt bếp, một cái kệ, và một cái hộp đặt dưới đường rơi cho các lần rơi ngắn.
-2. Làm cơ cấu thả như @fig:lab-fall-setup. Đặt thước nằm phẳng, thò ra ngoài mép \qty{5}{cm}, và dùng một tay giữ thước trên bàn. Đặt quả bóng ở đầu tự do; một vòng băng dính nhỏ giữ cho bóng không lăn.
+2. Làm cơ cấu thả như @fig:lab-fall-setup. Đặt thước nằm phẳng, thò ra ngoài mép \qty{5}{cm}, và dùng một ngón tay giữ thước trên bàn, gần mép bàn. Ngón tay là điểm tựa, nên một cú đánh ngang làm đầu tự do xoay ra khỏi chỗ dưới quả bóng. Đặt quả bóng ở đầu tự do; một vòng băng dính nhỏ giữ cho bóng không lăn.
 3. Đặt tấm ván dưới quả bóng. Đo $H$ từ đáy quả bóng đến tấm ván, chính xác đến \qty{2}{mm}.
 4. Đặt điện thoại trên một chồng sách cạnh đường rơi, ở khoảng nửa $H$ và cách đường rơi dưới \qty{0.5}{m}.
 5. Dùng tay kia đánh nhanh và mạnh vào đầu tự do của thước theo phương ngang. Tiếng cách của cú đánh làm đồng hồ chạy, và tiếng bóng chạm ván làm đồng hồ dừng. Ghi lại $t$.
@@ -69,7 +69,7 @@ Vì sao lại đặt ở nửa độ cao? Âm thanh truyền với tốc độ k
 
 Vẫn còn một sai số không đổi của thời gian. Thước cần vài mili giây để rời khỏi quả bóng, trong khi đồng hồ chạy ngay từ tiếng cách. Gọi sai số này là $\tau$, như nhau ở mỗi lần thả. Khi đó $H = \tfrac12 g (t - \tau)^2$, nên
 $$ t = \sqrt{\frac{2}{g}}\,\sqrt{H} + \tau. $$
-Thời gian trung bình $t$ là một đường thẳng theo $\sqrt{H}$, có hệ số góc $\beta = \sqrt{2/g}$ và tung độ gốc $\tau$. Một sai số không đổi của thời gian làm dịch chuyển đường thẳng nhưng không làm thay đổi hệ số góc. Hãy vẽ $t$ trung bình của mỗi độ cao theo $\sqrt{H}$, với độ bất định chuẩn của mỗi giá trị trung bình làm thanh sai số. Khớp một đường thẳng và tìm $g = 2/\beta^2$. Hệ số góc được bình phương, nên $\delta g / g = 2\,\delta\beta / \beta$. Sau đó khớp $H$ theo $t^2$ như ở @sec:measuring-g, và so sánh hai giá trị của $g$.
+Thời gian trung bình $t$ là một đường thẳng theo $\sqrt{H}$, có hệ số góc $\beta = \sqrt{2/g}$ và tung độ gốc $\tau$. Một sai số không đổi của thời gian làm dịch chuyển đường thẳng nhưng không làm thay đổi hệ số góc. Hãy vẽ $t$ trung bình của mỗi độ cao theo $\sqrt{H}$, với độ bất định chuẩn của mỗi giá trị trung bình làm thanh sai số: độ lệch chuẩn của năm thời gian chia cho $\sqrt 5$. Khớp một đường thẳng bằng bất kỳ công cụ bình phương tối thiểu nào cho hệ số góc và độ bất định của nó, ví dụ LINEST trong bảng tính, và tìm $g = 2/\beta^2$. Hệ số góc được bình phương, nên $\delta g / g = 2\,\delta\beta / \beta$. Sau đó khớp $H$ theo $t^2$ như ở @sec:measuring-g, và so sánh hai giá trị của $g$.
 
 Để có giá trị tại nơi bạn ở, hãy dùng công thức của @moritz2000. Tại vĩ độ $\varphi$ và độ cao $h$ tính bằng mét, công thức cho $g = 9{,}780327\,(1 + 0{,}0053024 \sin^2\varphi - 0{,}0000058 \sin^2 2\varphi) - 3{,}086 \times 10^{-6}\,h$ tính bằng $\mathrm{m/s^2}$. Ở Hà Nội, tại vĩ độ 21,0 độ và độ cao \qty{15}{m}, công thức cho $\qty{9.787}{m/s^2}$. Ở đó một lần rơi từ \qty{1.00}{m} kéo dài \qty{0.452}{s}.
 

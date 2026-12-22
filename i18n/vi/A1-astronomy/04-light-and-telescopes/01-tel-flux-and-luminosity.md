@@ -1,7 +1,7 @@
 ---
 title: Thông lượng và độ trưng
 source: content/A1-astronomy/04-light-and-telescopes/01-tel-flux-and-luminosity.md
-source_hash: "a4b2d1ad"
+source_hash: "cea6c45d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ F = \frac{L}{4\pi r^2} . $$ {#eq:tel-inverse-square}
 Trong hình, hình nón ánh sáng đi qua diện tích $A$ của mặt cầu bán kính $r$ thì đi qua diện tích $4A$ của mặt cầu bán kính $2r$, vì mỗi cạnh của mảnh tăng gấp đôi. Cùng một công suất đi qua cả hai mảnh, nên thông lượng ở $2r$ bằng một phần tư thông lượng ở $r$.
 :::
 
-::: figure fig:tel-spheres {fig=a1-04-spheres width=0.8}
+::: figure fig:tel-spheres {fig=a1-04-spheres width=0.8 interactive=tel-lamp}
 Định luật nghịch đảo bình phương. Ánh sáng từ một nguồn điểm S đi qua hai mặt cầu quanh nó, bán kính $r$ và $2r$ (bên trái, nhìn từ bên cạnh). Hình nón phủ diện tích $A$ trên mặt cầu trong thì phủ $4A$ trên mặt cầu ngoài, vì mỗi cạnh của mảnh tăng gấp đôi (bên phải, nhìn thẳng mặt). Cùng một công suất trải ra trên diện tích lớn gấp bốn.
 :::
 

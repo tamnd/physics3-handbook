@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-14-decibels.py in Vietnamese.
+'(a)~the square wave': '(a)~sóng vuông'
+'(b)~the triangle': '(b)~sóng tam giác'
+'Two spectra against the harmonic number n from 1 to 15, with the level in decibels from minus 50 to 0. (a) The square wave: lines at the odd harmonics, at 0, minus 9.5, minus 14, minus 16.9 decibels and so on, falling slowly to minus 23.5 at n = 15. (b) The triangle wave: lines at 0, minus 19.1, minus 28, minus 33.8 and then below minus 40, falling twice as fast.': 'Hai phổ theo bậc hoạ âm n từ 1 đến 15, với mức tính bằng đêxiben từ trừ 50 đến 0. (a) Sóng vuông: các vạch ở các hoạ âm lẻ, tại 0, trừ 9,5, trừ 14, trừ 16,9 đêxiben và tiếp tục như vậy, giảm chậm tới trừ 23,5 tại n = 15. (b) Sóng tam giác: các vạch tại 0, trừ 19,1, trừ 28, trừ 33,8 rồi dưới trừ 40, giảm nhanh gấp đôi.'

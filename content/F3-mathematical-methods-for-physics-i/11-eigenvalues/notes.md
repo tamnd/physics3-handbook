@@ -14,7 +14,7 @@ The eigenvalue problem came from mechanics and astronomy. In the 1750s Leonhard 
 
 ## Where it goes
 
-Chapter 13 solves the equation of one oscillator with damping and a drive. Each mode of this chapter is such an oscillator, so a tower shaken at its base answers most near its mode frequencies. In Chapter 14 a sum of sines builds any periodic signal, as a sum of modes builds any motion here. The lab of the next pages measures the modes of the tower of @sec:eig-tower. Outside this volume, the energy levels of a quantum system are the eigenvalues of a matrix, and the states are its eigenvectors. Engineers find the modes of a building, a bridge or a car body with the same method, with thousands of floors and springs.
+Chapter 13 solves the equation of one oscillator with damping and a drive. Each mode of this chapter is such an oscillator, so a tower shaken at its base answers most near its mode frequencies. In Chapter 14 a sum of sines builds any periodic signal, as a sum of modes builds any motion here. @lab:eig-tower measures the modes of the tower of @sec:eig-tower on video. Outside this volume, the energy levels of a quantum system are the eigenvalues of a matrix, and the states are its eigenvectors. Engineers find the modes of a building, a bridge or a car body with the same method, with thousands of floors and springs.
 
 ## How a computer finds eigenvalues
 

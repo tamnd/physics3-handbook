@@ -1,7 +1,7 @@
 ---
 title: Chuyển động từ gia tốc
 source: content/M1-mechanics/01-describing-motion/04-motion-from-acceleration.md
-source_hash: "5b503e5a"
+source_hash: "7c64c0f3"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Bạn có thể kiểm tra các diện tích bằng công thức của chiếc x
 Chuyển động với **gia tốc không đổi** có cùng một $a$ tại mọi thời điểm. Khi đó hai tích phân trở nên dễ, và chúng cho [ba phương trình]{.idx key="gia tốc không đổi!các phương trình"} mà bạn đã gặp ở trường phổ thông.
 
 ::: derivation der:constant-acceleration (Các phương trình của chuyển động có gia tốc không đổi)
-Cho $a$ không đổi, và gọi $v_0$ và $x_0$ là vận tốc và vị trí tại $t = 0$. Từ @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Thay kết quả này vào @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Lấy $t = (v - v_0)/a$ từ kết quả thứ nhất và thay vào kết quả thứ hai; các số hạng chứa $v_0 v$ triệt tiêu, và phần còn lại là phương trình thứ ba:
+Cho $a$ không đổi, và gọi $v_0$ và $x_0$ là vận tốc và vị trí tại $t = 0$. Từ @eq:velocity-from-acceleration, $v(t) = v_0 + \int_0^t a\,\mathrm{d}t' = v_0 + a t$. Thay kết quả này vào @eq:position-from-velocity: $x(t) = x_0 + \int_0^t (v_0 + a t')\,\mathrm{d}t' = x_0 + v_0 t + \tfrac12 a t^2$. Lấy $t = (v - v_0)/a$ từ kết quả thứ nhất và thay vào kết quả thứ hai: $x - x_0 = v_0 (v - v_0)/a + (v - v_0)^2/(2a)$. Quy đồng mẫu số $2a$, các số hạng chứa $v_0 v$ triệt tiêu, và phần còn lại là phương trình thứ ba:
 $$ v = v_0 + a t, $$ {#eq:const-a-velocity}
 $$ x = x_0 + v_0 t + \tfrac12 a t^2, $$ {#eq:const-a-position}
 $$ v^2 = v_0^2 + 2 a (x - x_0). $$ {#eq:const-a-speed}
@@ -71,7 +71,7 @@ $$ v(t) = \int_0^t a_0 \cos \omega t'\,\mathrm{d}t' = \frac{a_0}{\omega} \sin \o
 Vận tốc dao động trong khoảng $\pm a_0/\omega = \pm 0{,}32\ \mathrm{m/s}$. Vị trí dao động giữa $0$ và $2a_0/\omega^2 = \qty{10.1}{cm}$, và điện thoại không bao giờ đi xa. @fig:changing-acceleration cho thấy ba đồ thị. Kiểm tra đơn vị: $a_0/\omega$ có đơn vị $(\mathrm{m/s^2})/(\mathrm{1/s}) = \mathrm{m/s}$.
 
 ::: figure fig:changing-acceleration {fig=m1-01-changing-acceleration width=0.85}
-Một điện thoại trên bàn rung, bắt đầu từ trạng thái nghỉ. Gia tốc là $a_0 \cos \omega t$, vận tốc là $(a_0/\omega) \sin \omega t$ và vị trí là $(a_0/\omega^2)(1 - \cos \omega t)$. Mỗi đồ thị là diện tích dưới đồ thị nằm dưới nó, đọc từ dưới lên. Đường nét đứt ở đồ thị trên cùng bắt đầu với $v(0) = \qty{0.05}{m/s}$ thay vì không, và nó trôi dần ra xa.
+Một điện thoại trên bàn rung, bắt đầu từ trạng thái nghỉ. Gia tốc là $a_0 \cos \omega t$, vận tốc là $(a_0/\omega) \sin \omega t$ và vị trí là $(a_0/\omega^2)(1 - \cos \omega t)$. Mỗi đồ thị là diện tích dưới đồ thị nằm dưới nó, đọc từ dưới lên. Đường nét đứt ở đồ thị trên cùng là vị trí tính với $v(0) = \qty{0.05}{m/s}$ thay vì không, và nó trôi dần ra xa.
 :::
 
 Các giá trị ban đầu ở đây cũng quan trọng. Giả sử bạn lấy nhầm $v(0) = \qty{0.05}{m/s}$. Khi đó @eq:position-from-velocity cộng thêm $\qty{0.05}{m/s} \times t$ vào mỗi vị trí. Sau \qty{10}{s}, điện thoại có vẻ cách vị trí thật của nó \qty{50}{cm}, gấp năm lần biên độ dao động thật. Một sai số nhỏ ở đầu một tích phân không giữ nguyên là nhỏ. @sec:sensor-data gặp lại hiệu ứng này trong mọi bản ghi của điện thoại.

@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-06-lab-readers.py in Vietnamese.
+'$d/d_\mathrm{map}$': '$d/d_\mathrm{map}$'
+'distance on the map (m)': 'khoảng cách trên bản đồ (m)'
+'without the correction for the hill': 'không hiệu chỉnh cho ngọn đồi'
+'with the correction': 'có hiệu chỉnh'
+'A graph of simulated results, not measurements: the distance of a tower found by ten readers, divided by the distance on the map, against the map distance from 180 to 950 metres. With the correction for the hill the ten dots lie between 0.985 and 1.052, with error bars of 1 to 4 percent, and eight of the ten bars reach the line at 1. Without the correction the hollow circles lie higher, from 1.02 to 1.36, most of all where the hill is close.': 'Đồ thị các kết quả mô phỏng, không phải số đo: khoảng cách đến một tòa tháp mà mười bạn đọc tìm được, chia cho khoảng cách trên bản đồ, theo khoảng cách trên bản đồ từ 180 đến 950 mét. Khi có hiệu chỉnh cho ngọn đồi, mười chấm nằm giữa 0,985 và 1,052, với thanh sai số từ 1 đến 4 phần trăm, và tám trong mười thanh chạm tới đường ở mức 1. Khi không hiệu chỉnh, các vòng tròn rỗng nằm cao hơn, từ 1,02 đến 1,36, cao nhất ở những nơi ngọn đồi gần.'
