@@ -87,7 +87,7 @@ Trạm vũ trụ bay ở độ cao $h = \qty{420}{km}$. Lực hấp dẫn yếu 
 *Ước lượng.* Khoảng cách tới tâm tăng thêm $420/6400$, khoảng 7 phần trăm. Bình phương của nó tăng khoảng 14 phần trăm, và $1/1{,}14 \approx 0{,}88$, nên $g$ vào khoảng $0{,}88 \times \qty{10}{m/s^2} \approx \qty{9}{m/s^2}$.
 
 *Kết quả.* Trạm cách tâm Trái Đất $R + h = \qty{6791}{km}$. Vậy
-$$ g_\text{ISS} = g \left(\frac{R}{R + h}\right)^2 = \qty{9.81}{m/s^2} \times \left(\frac{\qty{6371}{km}}{\qty{6791}{km}}\right)^2 = \qty{9.81}{m/s^2} \times 0{,}880 = \qty{8.63}{m/s^2}. $$
+$$ g_\text{ISS} = g \left(\frac{R}{R + h}\right)^2 = \qty{9.81}{m/s^2} \times \left(\frac{\qty{6371}{km}}{\qty{6791}{km}}\right)^2 = \qty{9.81}{m/s^2} \times 0.880 = \qty{8.63}{m/s^2}. $$
 Trọng lượng của nhà du hành là $\qty{60}{kg} \times \qty{8.63}{m/s^2} = \qty{518}{N}$, so với \qty{588.6}{N} ở mặt đất.
 
 Lực hấp dẫn ở trạm bằng 88 phần trăm giá trị ở mặt đất, đúng như ước lượng.
