@@ -2,7 +2,7 @@
 title: Position and time
 ---
 
-Ask a friend on the phone where she is. "Thirty metres past the lamp post" is a good answer. It names a place to count from and a distance, and your clock adds the time. This section turns such answers into numbers, for motion along a straight line. Think of a car on a straight road, a sprinter on a \qty{100}{m} track, a ball that falls straight down. The parts of these bodies do not all move in the same way: the sprinter swings his arms as he runs, and a ball turns as it falls. When the body is small compared with the distances it moves, this does not matter. So we follow one point of it, and this model of a body as a point is a [particle]{.idx}. A sprinter is a particle on the scale of the track, but not on the scale of his own stride. For bodies that turn, the model is not enough, and Chapter 8 treats them.
+Ask a friend on the phone where she is. "Thirty metres past the lamp post" is a good answer. It names a place to count from and a distance, and your clock adds the time. This section turns such answers into numbers, for motion along a straight line. Think of a car on a straight road, a sprinter on a \qty{100}{m} track, a ball that falls straight down. The parts of these bodies move in different ways: the sprinter swings his arms as he runs, and a ball turns as it falls. When the body is small compared with the distances it moves, this does not matter. So we follow one point of it, and this model of a body as a point is a [particle]{.idx}. A sprinter is a particle on the scale of the track, but not on the scale of his own stride. For bodies that turn, the model is not enough, and Chapter 8 treats them.
 
 ## Axis and origin {#sec:axis-and-origin}
 

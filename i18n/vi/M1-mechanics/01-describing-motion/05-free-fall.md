@@ -16,7 +16,7 @@ $$ a_y = -g. $$ {#eq:free-fall}
 Mô hình giả thiết rằng lực của không khí nhỏ so với trọng lượng, và độ cao thay đổi ít hơn nhiều so với bán kính Trái Đất.
 :::
 
-[Gia tốc rơi tự do]{.idx} $g$ không phải ở đâu cũng như nhau. Ở mực nước biển, nó vào khoảng $\qty{9.78}{m/s^2}$ tại xích đạo và $\qty{9.83}{m/s^2}$ tại hai cực [@moritz2000]. Cứ lên cao thêm \qty{100}{m}, nó lại giảm khoảng 0,003 phần trăm. Khi không nêu địa điểm, sách này dùng $g = \qty{9.81}{m/s^2}$. Chương 3 nói lực là gì, còn Chương 11 giải thích vì sao $g$ như nhau với mọi vật.
+[Gia tốc rơi tự do]{.idx key="gia tốc rơi tự do"} $g$ không phải ở đâu cũng như nhau. Ở mực nước biển, nó vào khoảng $\qty{9.78}{m/s^2}$ tại xích đạo và $\qty{9.83}{m/s^2}$ tại hai cực [@moritz2000]. Cứ lên cao thêm \qty{100}{m}, nó lại giảm khoảng 0,003 phần trăm. Khi không nêu địa điểm, sách này dùng $g = \qty{9.81}{m/s^2}$. Chương 3 nói lực là gì, còn Chương 11 giải thích vì sao $g$ như nhau với mọi vật.
 
 @fig:free-fall-strobe vẽ một quả bóng được thả rơi, sau những bước thời gian bằng nhau. Các khoảng cách tăng dần, vì sau mỗi bước vận tốc lại tăng thêm một lượng như nhau.
 

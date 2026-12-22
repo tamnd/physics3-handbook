@@ -23,7 +23,7 @@ Sau chương này, bạn có thể:
 - tính vận tốc và gia tốc từ một bản ghi vị trí, và tính vị trí từ một bản ghi gia tốc;
 - đọc và phác họa các đồ thị $x$-$t$, $v$-$t$ và $a$-$t$ của một chuyển động, và đi từ mỗi đồ thị sang các đồ thị kia;
 - suy ra các phương trình của chuyển động có gia tốc không đổi theo hai cách, bằng đồ thị và bằng tích phân;
-- kiểm tra một phương trình bằng thứ nguyên, và ước lượng một thời gian hay một quãng đường với sai lệch không quá một thừa số 2;
+- kiểm tra một phương trình bằng thứ nguyên, và ước lượng một thời gian hay một quãng đường sai không quá 2 lần;
 - tìm $g$ từ năm lần rơi có đo thời gian với sai số vài phần trăm, kèm độ bất định và một phép kiểm tra đường khớp;
 - giải thích vì sao vị trí tính bằng cách lấy tích phân bản ghi của điện thoại bị trôi, và ước lượng độ trôi sau \qty{10}{s}.
 
