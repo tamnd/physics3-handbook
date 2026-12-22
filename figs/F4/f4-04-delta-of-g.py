@@ -33,7 +33,7 @@ def delta_of_g(a, b):
         u = np.array([s * 2 - 1.0, s * 2 + 1.0])
         f.curve((u, 4 * s * (u - 2 * s)), color="ink", width=style.CTRL, dash="dashed")
         f.point(2.0 * s, 0.0, r=1.8)
-    a.label(f(2.5, 4 * 0.5), "\\text{slope } 4", pos="right", size="small")
+    a.label(f(2.4, 0.9), "\\text{slope } 4", pos="right", size="small")
     a.caption = "the function $g(x) = x^2 - 4$"
 
     g = ph.Frame(b, (-3, 3), (0, 1.0), box=(0, 0, 2.3, 1.6))
