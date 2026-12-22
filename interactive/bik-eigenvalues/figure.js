@@ -102,7 +102,10 @@ phbFigure("bik-eigenvalues", (function () {
       // the eigenvalues: the weave filled, the capsize and the castering open; the castering may lie off the left edge
       var wz = m.z.filter(function (q) { return m.om === 0 ? (q[0] === m.sw || q[0] > m.cap + 1e-9) : Math.abs(q[1]) > 1e-6; });
       wz.forEach(function (q) { out.push('<circle class="dot-a" cx="' + f(PX(q[0])) + '" cy="' + f(PY(Math.max(-12, Math.min(12, q[1])))) + '" r="3.2"/>'); });
-      if (m.om > 0) out.push(tx("lab", PX(m.sw) + (m.sw > 1 ? -6 : 6), PY(Math.min(12, m.om)) - 6, vi ? "dao động lắc" : "weave",
+      // above Im = 9 (from about v = 8.5 m/s, where Re < -2) the name stands level with the point and left of it, clear
+      // of the Im axis and its tick 12
+      if (m.om > 9) out.push(tx("lab", PX(m.sw) - 6, PY(Math.min(12, m.om)) + 3.5, vi ? "dao động lắc" : "weave", "end"));
+      else if (m.om > 0) out.push(tx("lab", PX(m.sw) + (m.sw > 1 ? -6 : 6), PY(m.om) - 6, vi ? "dao động lắc" : "weave",
         m.sw > 1 ? "end" : "start"));
       else out.push(tx("lab", PX(6) - 2, y0 - 20, vi ? "dao động lắc" : "weave", "end"));
       out.push('<circle class="dot" cx="' + f(PX(m.cap)) + '" cy="' + f(y0) + '" r="3"/>');
