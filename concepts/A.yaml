@@ -419,21 +419,23 @@
     vi: thị sai
   forms:
     en: [parallaxes]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/01-dst-parallax
   prerequisites: []
 - id: parsec
   term:
     en: parsec
+    vi: parsec
   forms:
     en: [parsecs]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/02-dst-parsec
   prerequisites: [parallax, astronomical-unit]
 - id: light-year
   term:
     en: light-year
+    vi: năm ánh sáng
   forms:
     en: [light-years]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/02-dst-parsec
   prerequisites: [speed-of-light]
 - id: proper-motion
   term:

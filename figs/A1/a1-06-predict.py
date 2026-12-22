@@ -2,7 +2,7 @@
 from a telescope with north up and east left.
 
 A model, not real photos: 40 far stars at random places (a fixed seed), the same in both, and one near star that is
-at a different place in July. Its shift is drawn some ten thousand times larger than that of any real star, so that
+at a different place in July. Its shift is drawn far larger than that of any real star, so that
 the reader can find it; the reader is asked which star it is and how far it moved.
 """
 

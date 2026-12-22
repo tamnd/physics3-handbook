@@ -318,6 +318,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the distance to an object; in an exercise, the diameter of the exit pupil
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1192,6 +1195,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the mass attenuation coefficient of the air
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the constant of aberration, v over c
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -1419,6 +1425,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the upper bound of a guess
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: 'the baseline of a parallax: 1 au for a star, or the distance between the eyes'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1684,6 +1693,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the speed in units of c, v/c
+      # A1 chapter 6, sections 01 and 02 and index (part A)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the ecliptic latitude of a star
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -2299,3 +2311,9 @@ symbols:
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
+  # A1 chapter 6, sections 01 and 02 and index (part A)
+  - latex: '\varpi'
+    macro: '\varpi'
+    meaning: the parallax of a star
+    concept: parallax
+    volume: A1

@@ -21,7 +21,7 @@ counts them on the server, in 64 pixels of level 5. A piece that fails is split 
 counting is done by the archive: no source is downloaded. The script checks that all 12288 pixels come back once and
 that the counts add up to the 1 811 709 771 sources of Gaia DR3.
 
-The stars. Proxima Centauri (Gaia DR3 5853498713190525696) and the two stars of 61 Cygni (A: 1872046574983507456,
+The stars. Proxima Centauri (Gaia DR3 5853498713190525696) and the two stars of 61 Cygni (A: 1872046609345556480,
 B: 1872046574983497216): position, parallax and its standard uncertainty, G magnitude.
 
 The answers are cached outside the repository; the extract keeps the numbers as the archive prints them.
@@ -43,7 +43,7 @@ OUT = os.path.join(HERE, "extract", "sky-counts-hpx5.csv")
 STARS_OUT = os.path.join(HERE, "extract", "stars.csv")
 NPIX5 = 12288
 TOTAL = 1811709771          # the number of sources in gaiadr3.gaia_source (Gaia Collaboration, Vallenari et al. 2023)
-STARS = (("Proxima Centauri", 5853498713190525696), ("61 Cygni A", 1872046574983507456),
+STARS = (("Proxima Centauri", 5853498713190525696), ("61 Cygni A", 1872046609345556480),
          ("61 Cygni B", 1872046574983497216))
 UA = {"User-Agent": "physics3-handbook data"}
 

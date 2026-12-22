@@ -3819,3 +3819,28 @@ entries:
     home: F3
     source: university textbooks
     note: to combine independent uncertainties as the square root of the sum of their squares
+  # A1 chapter 6, sections 01 and 02 and index (part A)
+  - en: parsec
+    vi: parsec
+    home: A1
+    source: university textbooks
+    note: the distance at which 1 au, square to the line of sight, covers one arcsecond; symbol pc
+  - en: light-year
+    vi: năm ánh sáng
+    home: A1
+    source: university textbooks
+    note: the distance that light travels in a vacuum in one Julian year; symbol ly
+  - en: aberration of light
+    vi: quang sai
+    home: A1
+    source: university textbooks
+    note: the shift of a star towards the direction of motion of the observer, at most v/c
+  - en: arcsecond
+    vi: giây cung
+    home: A1
+    source: university textbooks
+  - en: milliarcsecond
+    vi: mili giây cung
+    home: A1
+    source: university textbooks
+    note: a thousandth of an arcsecond; symbol mas
