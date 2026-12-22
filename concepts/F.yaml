@@ -1005,7 +1005,7 @@
     en: impulse response
   forms:
     en: [impulse responses]
-  home: F4/04-delta
+  home: F4/04-delta/05-dlt-response
   prerequisites: [transient-response]
 - id: point-source-density
   term:
@@ -1018,7 +1018,7 @@
 - id: response-by-convolution
   term:
     en: response by convolution
-  home: F4/04-delta
+  home: F4/04-delta/05-dlt-response
   prerequisites: [impulse-response]
 - id: transfer-function
   term:

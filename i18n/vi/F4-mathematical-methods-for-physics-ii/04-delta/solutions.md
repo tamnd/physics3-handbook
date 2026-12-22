@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/solutions.md
-source_hash: "8864356b"
+source_hash: "fc3d6e57"
 translator: agent
 reviewed_by: ""
 ---
@@ -122,7 +122,7 @@ và quy tắc chọn lọc cho $m[f(p_0) + f(-p_0)]/p_0$.
 
 (b) Với $f = 1$ kết quả là $2m/p_0$. Vì $p_0 = mv$, nó bằng $2/v$. Hạt chậm đi qua mỗi mức năng lượng chậm, nên nhiều trạng thái trên đường thẳng dồn lại gần mức năng lượng đó.
 
-(c) Với electron \qty{1.0}{eV}, $v = \sqrt{2E/m_\mathrm{e}} = \sqrt{2\times\qty{1.602e-19}{J}/\const[4]{m_e}} = \qty{5.931e5}{m/s}$, và $2/v = \qty{3.372e-6}{s/m}$. Kiểm tra đơn vị: $\delta(E)$ tính bằng \unit{J^{-1}} còn $\mathrm{d}p$ bằng \unit{kg.m/s}, và \unit{kg.m.s^{-1}.J^{-1}} là \unit{s/m}.
+(c) Với electron \qty{1.0}{eV}, $v = \sqrt{2E/m_\mathrm{e}} = \sqrt{2\times\qty{1.602e-19}{J}/\const[4]{m_e}} = \qty{5.931e5}{m/s}$, và $2/v = \qty{3.372e-6}{s/m}$. Kiểm tra đơn vị: $\delta(E)$ tính bằng \unit{J^{-1}} còn $\mathrm{d}p$ bằng \unit{kg.m/s}, và \unit{kg.m/s} chia cho \unit{J} là \unit{s/m}.
 :::
 
 ::: answer exr:dlt-kinks
