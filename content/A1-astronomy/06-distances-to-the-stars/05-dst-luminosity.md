@@ -78,7 +78,7 @@ The 10 parsec sample is a census of all known stars, white dwarfs and brown dwar
 
 @fig:dst-neighbourhood maps the 72 objects of the sample within 5 pc, to scale, as seen from above the plane of the Galaxy. Most of them are M dwarfs, small cool stars too faint for the eye. Only ten are stars of types A to K, like the Sun or hotter. In the whole sample, M stars make up about 61 percent of the stars and brown dwarfs [@reyle2021].
 
-::: figure fig:dst-neighbourhood {fig=a1-06-neighbourhood width=0.8}
+::: figure fig:dst-neighbourhood {fig=a1-06-neighbourhood width=0.8 interactive=dst-neighbourhood}
 The 72 stars, white dwarfs and brown dwarfs within 5 pc of the Sun, to scale, seen from the north pole of the Galaxy [@reyle2021]. Each object sits at its distance from the parallax along its galactic longitude, and its height above or below the plane is left out. The centre of the Galaxy is to the right. The rings mark 1 to 5 pc.
 :::
 
