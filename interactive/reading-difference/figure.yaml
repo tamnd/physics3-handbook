@@ -1,0 +1,42 @@
+# F2, chapter 2, fig:ins-triangle. The difference of two rounding errors, each spread evenly over +-a with
+# a = 0.5 mm. The pairs come from a seeded generator in figure.js, so every page shows the same ones. The reader sets
+# the number n of pairs; the histogram of the n differences approaches the triangle of half-width 2a = 1 mm, and
+# their standard deviation approaches 2a/sqrt(6) = 0.408 mm (eq:ins-triangular). At the start, n = 10 000, the
+# picture is the still picture figs/F2/f2-02-triangular-sum.py.
+inputs:
+  - key: n
+    label:
+      en: "Number of pairs, <var>n</var>"
+      vi: "Số cặp, <var>n</var>"
+    min: 1
+    max: 10000
+    step: 1
+    start: 10000
+readout:
+  - key: sd
+    label:
+      en: "standard deviation of the differences"
+      vi: "độ lệch chuẩn của các hiệu"
+    unit: "mm"
+    digits: 3
+  - key: tri
+    label: "2<var>a</var>/√6"
+    unit: "mm"
+    digits: 3
+say:
+  build:
+    en: "The {n} differences have a standard deviation of {sd} mm, which is {ratio} times the 2a/√6 of the triangle."
+    vi: "{n} hiệu có độ lệch chuẩn {sd} mm, bằng {ratio} lần 2a/√6 của phân bố tam giác."
+checks:
+  # the start: 10 000 pairs give 0.4086 mm, within 0.1 percent of 2a/sqrt(6) = 0.4082 mm
+  - in: {}
+    out: {n: 10000, sd: 0.4085723799513428, tri: 0.4082482904638631, say: build}
+  # one pair has no spread
+  - in: {n: 1}
+    out: {n: 1, sd: 0}
+  # 100 pairs: 0.415 mm
+  - in: {n: 100}
+    out: {sd: 0.4148989235516598}
+  # 1000 pairs: 0.392 mm
+  - in: {n: 1000}
+    out: {sd: 0.39158355587574056}

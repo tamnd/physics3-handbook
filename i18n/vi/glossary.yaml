@@ -3215,6 +3215,46 @@ entries:
     home: F2
     source: university textbooks
     note: TCVN 6165:2009 (VIM), 2.30, has độ không đảm bảo đo chuẩn; độ bất định is shorter and in use in textbooks
+  # F2, chapter 2
+  - en: rectangular distribution
+    vi: phân bố chữ nhật
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.7
+    note: the standard has phân bố đều hoặc hình chữ nhật; the uniform distribution of probability books is the same density
+  - en: triangular distribution
+    vi: phân bố tam giác
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.9
+    note: the standard has the long form phân bố hình tam giác
+  - en: U-shaped distribution
+    vi: phân bố hình chữ U
+    home: F2
+    source: translation of the English term
+    note: calibration guides in Vietnam write phân bố hình U; the arcsine distribution of probability books
+  - en: half-width
+    vi: nửa độ rộng
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.5
+    note: the half of the width of the interval in which a quantity lies; bán rộng is also met
+  - en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.26
+    note: the full form is sai số đo cho phép lớn nhất; giới hạn sai số is also used
+  - en: calibration certificate
+    vi: giấy chứng nhận hiệu chuẩn
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.3
+  - en: sampling rate
+    vi: tần số lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the number of samples a second; tốc độ lấy mẫu is also met
+  - en: sampling interval
+    vi: chu kì lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the time between two samples, the inverse of the sampling rate; khoảng lấy mẫu is also met
   # F3, chapter 3
   - en: mass element
     vi: phần tử khối lượng
