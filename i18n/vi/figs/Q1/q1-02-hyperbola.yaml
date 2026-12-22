@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-02-hyperbola.py in Vietnamese.
+'light': 'ánh sáng'
+'electron': 'electron'
+'A plot of the energy E against p c, both in MeV from 0 to 6. A solid curve for an electron starts at 0.511 MeV on the vertical axis, curves upward, and approaches a dashed straight line E equal to p c through the origin, labelled light. A point on the curve marks the electron of 5 MeV kinetic energy at p c 5.49 MeV and E 5.51 MeV. A short tangent near the start of the curve is labelled d E over d p equal to v.': 'Đồ thị của năng lượng E theo p c, cả hai tính bằng MeV từ 0 đến 6. Một đường cong liền cho một electron bắt đầu tại 0,511 MeV trên trục thẳng đứng, cong lên, và tiến gần một đường thẳng nét đứt E bằng p c đi qua gốc tọa độ, có nhãn ánh sáng. Một điểm trên đường cong đánh dấu electron có động năng 5 MeV, tại p c bằng 5,49 MeV và E bằng 5,51 MeV. Một tiếp tuyến ngắn gần đầu đường cong có nhãn d E chia cho d p bằng v.'

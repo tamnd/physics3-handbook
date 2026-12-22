@@ -3787,3 +3787,49 @@
   dim: L
   unit: m
   home: Q1/01-problems-of-1900
+# Q1 Modern Physics, chapter 2
+- symbol: m
+  name: mass of a particle
+  dim: M
+  unit: kg
+  home: Q1
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q1
+- symbol: \gamma
+  name: Lorentz factor
+  dim: 1
+  unit: 1
+  home: Q1
+- symbol: E
+  name: total energy of a particle or energy of a photon
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: E_0
+  name: rest energy
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: \beta
+  name: speed in units of the speed of light
+  dim: 1
+  unit: 1
+  home: Q1/02-light-and-fast-particles
+- symbol: L
+  name: length of a flight path or of a box
+  dim: L
+  unit: m
+  home: Q1/02-light-and-fast-particles
+- symbol: M
+  name: mass of a box
+  dim: M
+  unit: kg
+  home: Q1/02-light-and-fast-particles
+- symbol: P
+  name: power of a beam of light
+  dim: M L^2 T^-3
+  unit: W
+  home: Q1/02-light-and-fast-particles
