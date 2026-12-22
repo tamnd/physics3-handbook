@@ -60,7 +60,7 @@ The table gives the acceleration of each run, its mean for each mass, and half t
 | half range (m/s²) | 0.035 | 0.025 | 0.020 |
 | $m a$ (N) | 1.17 | 1.17 | 1.21 |
 
-@fig:snd-lab-fit plots the mean accelerations against $1/m$. The three points lie close to a straight line through the origin. The best line through the origin has the slope \qty{1.18}{N}. The steepest line through the origin and all the error bars has the slope \qty{1.20}{N}, and the least steep line \qty{1.17}{N}. Half the difference is \qty{0.013}{N}, so the pull from the graph is $F = \qty{1.18}{N} \pm \qty{0.01}{N}$.
+@fig:snd-lab-fit plots the mean accelerations against $1/m$. The three points lie close to a straight line through the origin. The best line through the origin has the slope \qty{1.18}{N}. The steepest line through the origin and all the error bars has the slope \qty{1.200}{N}, and the least steep line \qty{1.173}{N}. Half the difference is \qty{0.013}{N}, so the pull from the graph is $F = \qty{1.18}{N} \pm \qty{0.01}{N}$.
 
 ::: figure fig:snd-lab-fit {fig=s14-07-lab-fit width=1}
 The mean acceleration of the cart against $1/m$ for the three masses (simulated readings), with half the range of the three runs as error bars. The solid line is the best line through the origin. The dashed lines are the steepest and the least steep lines through the origin that pass through all the error bars.
@@ -74,7 +74,7 @@ The phone reads a level acceleration while the stretch is the same. A steady pul
 
 The bottom row of the table shows the second law in a short form. The mass grows by about twice from the first column to the third, and the acceleration falls by about half. The product $m a$ stays close to the same value, 1.17 to \qty{1.21}{N}. This is the pull of the band, because no other force along the path is large on a level floor.
 
-The graph gives the pull as \qty{1.18}{N}, and the bottle gives \qty{1.20}{N}. The steepest line of the graph has the slope \qty{1.20}{N}, so the two values agree at the edge of the uncertainty. The bottle measures the pull of the band in a way that has nothing to do with the acceleration. So the agreement tests the second law: $F_\text{net} = m a$ holds with the force and the mass measured by different means.
+The graph gives the pull as \qty{1.18}{N}, and the bottle gives \qty{1.20}{N}. The steepest line of the graph has the slope \qty{1.200}{N}, so the two values agree at the edge of the uncertainty. The bottle measures the pull of the band in a way that has nothing to do with the acceleration. So the agreement tests the second law: $F_\text{net} = m a$ holds with the force and the mass measured by different means.
 
 Four effects can change all the runs in the same way. They are systematic errors, and more runs do not remove them.
 
