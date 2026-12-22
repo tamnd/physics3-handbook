@@ -1,0 +1,72 @@
+# B1, chapter 2, fig:jmp-impulse-area. The model force plate record of figs/B1/b1-02-impulse-area.py, for a person of
+# 70 kg, from the still start to take-off, as F_N/mg against t, with the line of the weight. The reader sets the
+# lowest force of the dip, the highest force of the push and the time of take-off; the force is joined by cosine
+# pieces between the knots, as in the still picture. The area between the curve and the line, times m g, is the
+# impulse of the net force (eq:jmp-impulse): negative below the line, positive above it. The readout gives the two
+# parts, their sum m v_0, the take-off speed v_0 and the height h = v_0^2/(2g) that the centre of mass rises after
+# take-off. At the start values it is the still picture.
+inputs:
+  - key: dip
+    label:
+      en: "Lowest force in the dip, <var>F</var><sub>N</sub>/<var>mg</var>"
+      vi: "Lực nhỏ nhất khi hạ người, <var>F</var><sub>N</sub>/<var>mg</var>"
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.3
+  - key: peak
+    label:
+      en: "Highest force in the push, <var>F</var><sub>N</sub>/<var>mg</var>"
+      vi: "Lực lớn nhất khi đạp, <var>F</var><sub>N</sub>/<var>mg</var>"
+    min: 1.6
+    max: 3
+    step: 0.1
+    start: 2.6
+  - key: toff
+    label:
+      en: "Time of take-off (s)"
+      vi: "Thời điểm rời đất (s)"
+    min: 0.95
+    max: 1.15
+    step: 0.01
+    start: 1.1
+readout:
+  - key: jneg
+    label:
+      en: "impulse below the line"
+      vi: "xung lượng dưới đường"
+    unit: "N s"
+    digits: 1
+  - key: jpos
+    label:
+      en: "impulse above the line"
+      vi: "xung lượng trên đường"
+    unit: "N s"
+    digits: 1
+  - key: jnet
+    label: "<var>m v</var><sub>0</sub>"
+    unit: "N s"
+    digits: 1
+  - key: v0
+    label: "<var>v</var><sub>0</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: h
+    label: "<var>h</var>"
+    unit: "m"
+    digits: 2
+say:
+  jump:
+    en: "Only the area counts: the take-off speed is {v0r} m/s, and the centre of mass rises {hr} cm after take-off."
+    vi: "Chỉ diện tích là quan trọng: tốc độ rời đất là {v0r} m/s, và khối tâm lên cao thêm {hr} cm sau khi rời đất."
+  none:
+    en: "The areas below the line are as large as the area above it, or larger: the net impulse is not positive, and the feet do not leave the plate with an upward speed."
+    vi: "Các diện tích dưới đường bằng hoặc lớn hơn diện tích phía trên: xung lượng của hợp lực không dương, và bàn chân không rời bàn đo với một tốc độ hướng lên."
+# sec:jmp-standing-jump: for the record from the still start to take-off the negative parts add to -91.6 N s and the
+# positive part is 288.0 N s; their sum is m v_0 = 196.4 N s, so v_0 = 2.81 m/s, and eq:jmp-height-speed gives
+# h = 0.401 m.
+checks:
+  - in: {dip: 0.3, peak: 2.6, toff: 1.1}
+    out: {jneg: -91.58139748781399, jpos: 287.9775974878144, jnet: 196.39620000000042, say: jump}
+  - in: {dip: 0.1, peak: 1.6, toff: 0.95}
+    out: {say: none}
