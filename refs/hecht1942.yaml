@@ -1,12 +1,12 @@
 key: hecht1942
 type: article
-authors: [S. Hecht, S. Shlaer, M. H. Pirenne]
-title: "Energy, quanta, and vision"
-journal: The Journal of General Physiology
+authors: [Selig Hecht, Simon Shlaer, Maurice Henri Pirenne]
+title: Energy, quanta, and vision
+journal: Journal of General Physiology
 volume: 25
 number: 6
 year: 1942
 pages: 819-840
 doi: 10.1085/jgp.25.6.819
 open: true
-note: Three observers see flashes of 510 nm light of 1 ms on the rods 20 degrees from the centre of the retina; 54 to 148 photons at the cornea, of which 5 to 14 are absorbed, give a flash that is seen six times in ten, and the shape of the frequency-of-seeing curves agrees with Poisson statistics for 5 to 7 photons.
+note: The classic measurement of the least light the dark-adapted eye can see, in flashes of 510 nm. It finds 54 to 148 quanta at the cornea for a flash that is seen, of which only 5 to 14 are absorbed by the rods; A1 Chapter 4 takes from it the efficiency of the eye, about one in ten.
