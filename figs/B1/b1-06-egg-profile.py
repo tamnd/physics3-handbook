@@ -17,7 +17,7 @@ assert (round(TAU * S_SOFT / 60, 2), round(TAU * S_HARD / 60, 2)) == (4.78, 16.9
 
 ALT = ("A graph of the temperature in degrees Celsius, from 0 to 100, against the distance from the centre in "
        "centimetres, from 0 to 2.43, the surface. A dashed vertical line at about 1.7 centimetres marks the edge of "
-       "the yolk. The lower curve, at 4.8 minutes, rises from about 20 °C at the centre through 63 °C at the "
+       "the yolk. The lower curve, at 4.8 minutes, rises from about 17 °C at the centre through 63 °C at the "
        "dashed line to 100 °C at the surface. The upper curve, at 16.9 minutes, rises from 85 °C at the centre to "
        "100 °C at the surface. Dotted horizontal lines mark 63 °C and 85 °C.")
 

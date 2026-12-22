@@ -19,7 +19,7 @@ assert round(1 - slab(0.0, 0.2), 2) == round(1 - 4 / math.pi * math.exp(-0.2 * m
 ALT = ("A graph of the temperature, from T_0 at the bottom to T_s at the top, against the place across a slab, from "
        "0 to 1 in units of L. Five curves, labelled D t over L squared equal to 0.005, 0.02, 0.05, 0.1 and 0.2, "
        "start at T_s at both faces. The first is a flat bottom with steep sides. Later curves rise in the middle, "
-       "and the last is an arch whose middle is at about 0.82 of the way from T_0 to T_s.")
+       "and the last is a shallow dip whose middle is at about 0.82 of the way from T_0 to T_s.")
 
 
 @figure("b1-06-slab-profiles", size=(4.2, 2.6), aspect="auto", alt=ALT)
@@ -29,5 +29,8 @@ def slab_profiles(c):
     for s, col in zip(S, COL):
         pts = [(k / 200, 1 - slab(k / 200 - 0.5, s)) for k in range(201)]
         c.curve(pts, color=col)
-        c.label((0.5, 1 - slab(0.0, s)), rf"\text{{{s:g}}}", pos="above", color=col, size="footnotesize")
+        if s == S[0]:      # the first curve is flat in the middle: name it on its right side
+            c.label((0.925, 1 - slab(0.425, s)), rf"\text{{{s:g}}}", pos="right", color=col, size="footnotesize")
+        else:
+            c.label((0.5, 1 - slab(0.0, s)), rf"\text{{{s:g}}}", pos="above", color=col, size="footnotesize")
     c.label((1.0, 0.12), r"Dt/L^2", pos="left", color="mutedtext")

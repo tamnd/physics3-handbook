@@ -15,7 +15,7 @@ P, TB = pressure(Z), boiling_point(pressure(Z))
 assert (round(P, 1), round(TB, 1)) == (68.9, 89.5)
 assert round(tau(60.0) * first_term_time((round(TB, 1) - 85) / (round(TB, 1) - 4)) / 60, 1) == 24.2
 
-ALT = ("A graph of the boiling point of water in degrees Celsius, from 84 to 100, against the height above the sea "
+ALT = ("A graph of the boiling point of water in degrees Celsius, from 82 to 100, against the height above the sea "
        "in metres, from 0 to 5000. A nearly straight line falls from 100 °C at the sea to about 83.6 °C at "
        "5000 metres. A dot on it marks Fansipan, at 3143 metres and 89.5 °C.")
 

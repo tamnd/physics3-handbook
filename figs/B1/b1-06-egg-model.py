@@ -11,7 +11,7 @@ from _b1_06 import YOLK
 ALT = ("Two drawings side by side. (a) An egg cut along its length, the blunt end on the right: a thin shell, a "
        "white inside it, a round yolk near the middle and a small air cell at the blunt end, each named. (b) A "
        "circle of radius R with a dashed circle inside it of radius 0.70 R, the edge of the yolk; the words one D, "
-       "rho of water are written under it.")
+       "rho = 1000 kg/m^3 are written under it.")
 
 
 def egg(w, n=160):
@@ -49,5 +49,5 @@ def egg_model(a, b):
               width=0.6)
     b.label((0.5 * YOLK * math.cos(math.radians(-60)), 0.5 * YOLK * math.sin(math.radians(-60))), r"0.70\,R",
             pos="left")
-    b.label((0, -r), r"\text{one } D,\ \rho = \rho_\mathrm{water}", pos="below", gap=4)
+    b.label((0, -r), r"\text{one } D,\ \rho = 1000\ \mathrm{kg/m^3}", pos="below", gap=4)
     b.caption = "the model"

@@ -29,7 +29,8 @@ ALT = ("A graph of the centre temperature in degrees Celsius, from 0 to 100, aga
 def egg_centre(c):
     ph.plot_frame(c, 0, 24, 0, 100, x="t", xunit="min", y=r"T_\mathrm{c}", yunit="°C",
                   xticks=[0, 4, 8, 12, 16, 20, 24], yticks=[0, 20, 40, 60, 80, 100])
-    full = [(k / 10, TW + (T0 - TW) * sphere(0.0, 6 * k / TAU)) for k in range(241)]
+    # the series converges slowly near t = 0; before t = 0.05 tau the centre has not moved
+    full = [(k / 10, TW + (T0 - TW) * (1.0 if 6 * k / TAU < 0.05 else sphere(0.0, 6 * k / TAU))) for k in range(241)]
     c.curve(full, color="accent")
     s0 = math.log(2 * (TW - T0) / TW)
     first = [(TAU * s / 60, TW - (TW - T0) * 2 * math.exp(-s)) for s in [s0 + k * (3.6 - s0) / 120 for k in range(121)]]

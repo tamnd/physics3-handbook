@@ -29,8 +29,10 @@ def slab_balance(c):
     c.region([(xb, 0), (xb + k[0], k[1]), (xb + k[0], h + k[1]), (xb, h)], color="accent", k=0.3)
     c.polygon([(xa, 0), (xb, 0), (xb, h), (xa, h)], color="ink", width=0.8)
     c.label((xa + 0.12, h - 0.25), "A", pos="right")
-    c.arrow((0.55, 0.7), (xa - 0.05, 0.7), color="accent", width=1.2, label="q(x)", pos="above")
-    c.arrow((xb + 0.05, 0.7), (3.6, 0.7), color="accent", width=1.2, label=r"q(x + \Delta x)", pos="above")
+    c.arrow((0.45, 0.6), (xa - 0.05, 0.6), color="accent", width=1.2)
+    c.label((1.1, 0.6), "q(x)", pos="above", color="accent")
+    c.arrow((xb + k[0] + 0.1, 0.6), (3.9, 0.6), color="accent", width=1.2)
+    c.label((3.4, 0.6), r"q(x + \Delta x)", pos="above", color="accent")
     c.arrow((0, -0.45), (4.7, -0.45), color="ink", width=0.5)
     c.label((4.7, -0.45), "x", pos="right")
     for x, t in ((xa, "x"), (xb, r"x + \Delta x")):

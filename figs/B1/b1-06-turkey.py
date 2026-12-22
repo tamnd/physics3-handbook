@@ -48,7 +48,7 @@ def turkey(c):
         c.segment((lg(m0), lg(tm)), (lg(m1), lg(tm)), color="muted", width=0.5)
         c.segment((lg(mm), lg(t0)), (lg(mm), lg(t1)), color="muted", width=0.5)
         c.point((lg(mm), lg(tm)), color="accent", r=2.0)
-    xs = [3.2, 11.5]
+    xs = [3.5, 11.5]
     c.path([(lg(x), lg(math.exp(A) * x ** B)) for x in xs], color="accent", width=1.0)
     a23 = Y.mean() - 2 / 3 * X.mean()
     c.path([(lg(x), lg(math.exp(a23) * x ** (2 / 3))) for x in xs], color="ink", width=0.6, dash="dashed")
