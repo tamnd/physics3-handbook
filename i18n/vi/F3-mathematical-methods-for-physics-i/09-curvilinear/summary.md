@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/09-curvilinear/summary.md
-source_hash: "59b9e5c3"
+source_hash: "c5124979"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,3 +13,5 @@ reviewed_by: ""
 - Divergence đến từ thông lượng ra khỏi một hộp cong có các mặt thay đổi kích thước: mỗi số hạng là độ thay đổi của $h_jh_kF_i$. Một trường xuyên tâm có $\nabla \cdot (F\hat{\mathbf{r}}) = (1/r^2)\,\mathrm{d}(r^2F)/\mathrm{d}r$, nên một trường có độ dài không đổi có nguồn $2F/r$, và trường $1/r^2$ không có nguồn ở ngoài tâm. Lực hấp dẫn gần như không đổi qua manti dưới cần đá có khối lượng riêng $g_0/(2\pi G r)$, \qty{4741}{kg/m^3} tại \qty{5000}{km} so với \qty{4790}{kg/m^3} trong PREM.
 - Rôta đến từ lưu số quanh một vòng cong nhỏ. Một trường quanh một trục có rôta $(1/s)\,\mathrm{d}(sF)/\mathrm{d}s$ dọc theo $\hat{\mathbf{z}}$: trường $1/s$ bên ngoài một dây dẫn không có rôta, và một trường $B_0(s/a)^2$ bên trong một dây bán kính \qty{2.0}{mm} với $B_0 = \qty{1.0}{mT}$ cần một mật độ dòng điện tăng như $s$, tổng cộng \qty{10.0}{A}.
 - Toán tử Laplace trong các tọa độ tròn không phải là tổng các đạo hàm cấp hai. Các trường điều hòa duy nhất chỉ phụ thuộc vào $r$ hay chỉ vào $s$ là $A + B/r$ và $A + B\ln s$. Toán tử Laplace của $1/r$ bằng không ở ngoài gốc, vậy mà thông lượng của $\nabla(1/r)$ ra khỏi mọi mặt cầu là $-4\pi$: toàn bộ nguồn nằm ở gốc. Một lớp vỏ xốp từ \qty{10}{cm} tới \qty{15}{cm} giữa \qty{90}{°C} và \qty{20}{°C} có nhiệt độ \qty{48.0}{°C} ở giữa, không phải \qty{55}{°C}.
+- Tại mặt đất, số hạng lưỡng cực của Mô hình Từ trường Thế giới cho $X = B_0\cos\lambda_\mathrm{m}$ và $Z = 2B_0\sin\lambda_\mathrm{m}$, nên $\tan I = 2\tan\lambda_\mathrm{m}$ và $F = B_0\sqrt{1 + 3\sin^2\lambda_\mathrm{m}}$. Vĩ độ từ $\lambda_\mathrm{m}$ là góc tính từ xích đạo của lưỡng cực nghiêng, có cực nằm tại $80{,}87^\circ$ B, $72{,}83^\circ$ T vào đầu năm 2027. Tại Hà Nội quy tắc cho $22{,}86^\circ$ và toàn bộ mô hình cho $31{,}93^\circ$. Các số hạng bậc cao hơn giảm như $(a/r)^{n+2}$, nhanh hơn lưỡng cực, và giữa xích đạo từ khuynh và xích đạo của lưỡng cực, quy tắc cho sai cả dấu của $I$.
+- Một chiếc điện thoại được xoay nửa vòng quanh phương thẳng đứng, rồi lật úp, sẽ khử độ lệch của chính nó: $H = (B_{y,\mathrm{A}} - B_{y,\mathrm{B}})/2$ và $Z = (B_{z,\mathrm{C}} - B_{z,\mathrm{A}})/2$. Trong các số đọc mô phỏng tại Hà Nội, chỗ 2 khớp với mô hình, $H = \qty{38.78(23)}{\mu T}$ và $Z = \qty{24.17(26)}{\mu T}$, còn chỗ 1, cách đó \qty{2}{m}, lệch 3,6 và 5,4 lần sai số của nó do sắt ở gần. Xoay điện thoại không thể khử một trường gắn với nơi đo; một chỗ thứ hai có thể tìm ra nó.

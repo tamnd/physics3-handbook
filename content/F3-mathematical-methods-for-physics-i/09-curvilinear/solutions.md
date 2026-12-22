@@ -47,6 +47,13 @@ title: Solutions
 4. The Laplacian is zero at each point other than the origin, but each sphere round the origin holds the origin, where $1/r$ has no derivative. The flux counts the source there.
 :::
 
+::: answer chk:crv-earth-field
+1. On the magnetic equator, $\lambda_\mathrm{m} = 0$, the field is level and points north. It is vertical at the two poles of the dipole: down at $80.87^\circ$ N, $72.83^\circ$ W, and up at the opposite point, $80.87^\circ$ S, $107.17^\circ$ E.
+2. $\tan I = 2\tan 30^\circ = 1.1547$, so $I = 49.11^\circ$.
+3. $\tan I = 2\tan 1.65^\circ = 0.0576$, so $I = 3.30^\circ$. The terms of degree 2 to 12 add about $6.6^\circ$: the dip equator runs south of the city, farther from it than the equator of the dipole (@fig:crv-dip-map).
+4. The term of degree 4 falls as $(a/r)^6$ and the dipole as $(a/r)^3$, so their ratio falls as $(a/r)^3$: by the factor 8 at $r = 2a$.
+:::
+
 ## Exercises
 
 ::: answer exr:crv-predict-check
@@ -152,7 +159,7 @@ title: Solutions
 :::
 
 ::: solution exr:crv-earth-rotation
-(a) $\Omega R = (\qty{7.292e-5}{rad/s})(\qty{6.3710e6}{m}) = \qty{464.6}{m/s}$.
+(a) $\Omega R = (\qty{7.292e-5}{rad/s})(\const{R_E_mean}) = \qty{464.6}{m/s}$.
 
 (b) Only $F_\varphi = \Omega r\sin\theta$ is not zero. By @eq:crv-curl-sph the $\hat{\mathbf{r}}$ part is $\bigl(1/(r\sin\theta)\bigr)\,\partial(\Omega r\sin^2\theta)/\partial\theta = 2\Omega\cos\theta$, the $\hat{\boldsymbol{\theta}}$ part is $-(1/r)\,\partial(\Omega r^2\sin\theta)/\partial r = -2\Omega\sin\theta$, and the $\hat{\boldsymbol{\varphi}}$ part is zero.
 
@@ -201,4 +208,72 @@ $$ \frac{\partial^2 f}{\partial x^2} = \cos^2\varphi\,f_{rr} + \frac{\sin^2\varp
 The second gives the same with $\cos\varphi$ in place of $\sin\varphi$ and $-\sin\varphi$ in place of $\cos\varphi$, so the three terms with $\sin\varphi\cos\varphi$ change sign:
 $$ \frac{\partial^2 f}{\partial y^2} = \sin^2\varphi\,f_{rr} + \frac{\cos^2\varphi}{r}\,f_r - \frac{2\sin\varphi\cos\varphi}{r^2}\,f_\varphi + \frac{2\sin\varphi\cos\varphi}{r}\,f_{r\varphi} + \frac{\cos^2\varphi}{r^2}\,f_{\varphi\varphi} . $$
 In the sum the mixed terms cancel and $\sin^2\varphi + \cos^2\varphi = 1$, so $\nabla^2 f = f_{rr} + f_r/r + f_{\varphi\varphi}/r^2$. Since $(1/r)\,\partial(rf_r)/\partial r = f_{rr} + f_r/r$, this is @eq:crv-laplacian-cyl with $s = r$ and no $z$ term.
+:::
+
+::: answer exr:crv-dip-angles
+(a) $26.57^\circ$. (b) $40.20^\circ$, with $I = 59.39^\circ$. (c) $60^\circ$, with $I = 73.90^\circ$.
+:::
+
+::: solution exr:crv-dip-angles
+(a) $\tan\lambda_\mathrm{m} = \tan 45^\circ/2 = 0.5$, so $\lambda_\mathrm{m} = 26.57^\circ$, well below halfway to the pole.
+
+(b) $F/B_0 = \sqrt{1 + 3\sin^2\lambda_\mathrm{m}} = 1.5$ gives $\sin^2\lambda_\mathrm{m} = 1.25/3 = 0.41667$, so $\sin\lambda_\mathrm{m} = 0.64550$ and $\lambda_\mathrm{m} = 40.20^\circ$. There $\tan I = 2\tan 40.20^\circ = 2 \times 0.84515 = 1.69031$, and $I = 59.39^\circ$.
+
+(c) $H = B_0\cos\lambda_\mathrm{m} = B_0/2$ gives $\lambda_\mathrm{m} = 60^\circ$, and $\tan I = 2\tan 60^\circ = 2\sqrt3 = 3.4641$, so $I = 73.90^\circ$. The field there is $B_0\sqrt{1 + 3 \times 0.75} = 1.803\,B_0$, almost all of it down.
+:::
+
+::: answer exr:crv-orbit-field
+(a) \qty{24.53}{\mu T}. (b) By the factor 0.8257. (c) \qty{182.3}{\mu T}; the factor 774.6.
+:::
+
+::: solution exr:crv-orbit-field
+(a) At the station $r = \qty{6791.2}{km}$, so $a/r = 0.938155$ and $(a/r)^3 = 0.825704$. On the magnetic equator the field of the dipole is level and has the size $B_0(a/r)^3 = \qty{29.704}{\mu T} \times 0.825704 = \qty{24.53}{\mu T}$.
+
+(b) The term of degree 4 falls as $(a/r)^6 = 0.681786$ and the dipole as $(a/r)^3 = 0.825704$, so their ratio falls by $(a/r)^3 = 0.8257$: the term is 17 percent smaller against the dipole than at the ground. The station sees a field closer to a dipole.
+
+(c) At the top of the core $a/r = 1.830805$ and $(a/r)^3 = 6.13657$, so the field of the dipole on its equator is $\qty{29.704}{\mu T} \times 6.13657 = \qty{182.3}{\mu T}$. The term of degree 12 falls as $(a/r)^{14}$, so against the dipole it grows by $(a/r)^{11} = 774.6$. The terms of high degree, small at the ground, grow fast against the dipole on the way down, so the field at the core is far more patchy than at the ground. This takes the field down to the core as the gradient of the same potential, which holds if the mantle carries no currents and no magnetised rock, close to true for the main field.
+:::
+
+::: answer exr:crv-dip-go
+(a) $B_0 = \qty{29704.0}{nT}$ and the pole at $80.87^\circ$ N, $72.83^\circ$ W; the equator of the dipole reaches $9.13^\circ$ N at $107.17^\circ$ E. (b) At $2.5^\circ$ S, $17.5^\circ$ W: $-34.00^\circ$ from the model against $5.39^\circ$ from the rule, $39.39^\circ$ apart. (c) The wrong sign on 3.9 percent of the globe (65 cells), and more than $10^\circ$ off on 21.5 percent.
+:::
+
+::: hint exr:crv-dip-go
+The three terms of degree 1 are $(a^3/r^2)\,\mathbf{g}\cdot\hat{\mathbf{r}}$ with $\mathbf{g} = (g_1^1, h_1^1, g_1^0)$, and the unit vector to the north end of the axis is $-\mathbf{g}/B_0$; its $z$ part is $\sin\lambda_\mathrm{p}$. A point on the equator of the dipole has $\sin\lambda_\mathrm{m} = 0$ in @eq:crv-magnetic-latitude: solve it for $\tan\lambda$ and ask where $\cos(\varphi - \varphi_\mathrm{p})$ makes it largest.
+:::
+
+::: solution exr:crv-dip-go
+(a) At the start of 2027, $g_1^0 = -29351.8 + 2 \times 12.0 = \qty{-29327.8}{nT}$, $g_1^1 = -1410.8 + 2 \times 9.7 = \qty{-1391.4}{nT}$ and $h_1^1 = 4545.4 - 2 \times 21.5 = \qty{4502.4}{nT}$. Then $B_0 = |\mathbf{g}| = \qty{29704.0}{nT}$, and $-\mathbf{g}/B_0 = (0.04684, -0.15158, 0.98734)$ gives $\lambda_\mathrm{p} = 80.87^\circ$ and $\varphi_\mathrm{p} = -72.83^\circ$. With $\sin\lambda_\mathrm{m} = 0$, @eq:crv-magnetic-latitude gives $\tan\lambda = -\cos(\varphi - \varphi_\mathrm{p})\cot\lambda_\mathrm{p}$. It is largest where $\cos(\varphi - \varphi_\mathrm{p}) = -1$, at $\varphi = \varphi_\mathrm{p} + 180^\circ = 107.17^\circ$ E, with $\tan\lambda = \cot\lambda_\mathrm{p}$, so $\lambda = 90^\circ - \lambda_\mathrm{p} = 9.13^\circ$ N. The program loops over the 36 latitudes from $-87.5^\circ$ to $87.5^\circ$ and the 72 longitudes from $-177.5^\circ$ to $177.5^\circ$, and computes $\lambda_\mathrm{m}$ and then $I$ at each.
+
+(b) The two differ most at $2.5^\circ$ S, $17.5^\circ$ W, in the Atlantic west of Africa, where the model gives $-34.00^\circ$ and the rule $5.39^\circ$. There the dip equator bends north to about $12^\circ$ N, while the equator of the dipole lies near $5^\circ$ S, so the point lies between the two lines. The whole model uses the ellipsoid and the rule a sphere, which adds up to about $0.4^\circ$ to each difference, as at Hanoi in @ex:crv-field-hanoi; it does not change the cell.
+
+(c) The rule gets the sign wrong in 65 of the 2592 cells, 3.9 percent of the globe by area, all of them between the two lines of @fig:crv-dip-map. It is off by more than $10^\circ$ on 21.5 percent. (d) The line $I = 0$ of the rule is the smooth dashed wave of the map, and that of the model wanders about it, by about $17^\circ$ over West Africa.
+:::
+
+::: answer exr:crv-lab-offset
+(a) $H = \qty{19.50}{\mu T}$, $Z = \qty{45.10}{\mu T}$ and $I = 66.62^\circ$. (b) $o_y = \qty{3.60}{\mu T}$ and $o_z = \qty{2.80}{\mu T}$. (c) Yes, within half of the errors. (d) $61.36^\circ$, because the offsets do not cancel.
+:::
+
+::: solution exr:crv-lab-offset
+(a) $H = (23.1 + 15.9)/2 = \qty{19.50}{\mu T}$ and $Z = (47.9 + 42.3)/2 = \qty{45.10}{\mu T}$, so $I = \arctan(45.10/19.50) = 66.62^\circ$.
+
+(b) $o_y = (23.1 - 15.9)/2 = \qty{3.60}{\mu T}$ and $o_z = (-42.3 + 47.9)/2 = \qty{2.80}{\mu T}$.
+
+(c) Each part is half the difference of two means, so $\sigma_H = \sigma_Z = \sqrt{0.2^2 + 0.2^2}/2 = \qty{0.14}{\mu T}$, and with $F = \qty{49.14}{\mu T}$ the formula of the lab gives $\sigma_I = \sigma_H/F = 0.0029$, that is $0.165^\circ$. The differences from the model are \qty{-0.05}{\mu T} in $H$, \qty{0.02}{\mu T} in $Z$ and $0.07^\circ$ in $I$, all less than half the error. The spot agrees with the model.
+
+(d) In A only, the phone reads $H + o_y = \qty{23.1}{\mu T}$ along $y$ and $-Z + o_z = \qty{-42.3}{\mu T}$ along $z$. Taken as $H$ and $Z$, these give $\arctan(42.3/23.1) = 61.36^\circ$, $5.3^\circ$ too low: the offset adds \qty{3.6}{\mu T} to $H$ and takes \qty{2.8}{\mu T} off $Z$. An app trusts the calibration of the phone to remove the offset; turning the phone removes what the calibration leaves.
+:::
+
+::: answer exr:crv-lab-iron
+(a) \qty{1.18}{\mu T}, to the north and up, $55.0^\circ$ above the horizontal. (b) \qty{1.19}{m}; \qty{0.032}{\mu T}. (c) About \qty{0.75}{m}. (d) No.
+:::
+
+::: solution exr:crv-lab-iron
+(a) The extra field has \qty{0.68}{\mu T} to the north and, since $Z$ counts down, \qty{0.97}{\mu T} up. Its size is $\sqrt{0.68^2 + 0.97^2} = \qty{1.18}{\mu T}$, at $\arctan(0.97/0.68) = 55.0^\circ$ above the horizontal toward the north. The lab does not measure the part to the east.
+
+(b) $B = \qty{4.0}{\mu T}\,(0.50\ \mathrm{m}/r)^3$ is \qty{0.3}{\mu T} at $r = \qty{0.50}{m} \times (4.0/0.3)^{1/3} = \qty{0.50}{m} \times 2.371 = \qty{1.19}{m}$. At \qty{2.5}{m} it is $\qty{4.0}{\mu T} \times 0.2^3 = \qty{0.032}{\mu T}$, ten times below the errors. This is the reason for the rule of \qty{1}{m} in step 3 of the lab, and for the second spot.
+
+(c) $r = \qty{0.50}{m} \times (4.0/1.18)^{1/3} = \qty{0.50}{m} \times 1.500 = \qty{0.75}{m}$.
+
+(d) No. The field of the crust is at most a few hundred nanotesla, less than \qty{1.18}{\mu T}, and it changes over distances of kilometres, so the two spots \qty{2}{m} apart see the same crust. A difference between them must come from something near one of them.
 :::

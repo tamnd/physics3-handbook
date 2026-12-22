@@ -50,7 +50,7 @@ $$ B_r = -\mu_0\frac{\partial\psi}{\partial r} = \frac{\mu_0 m}{4\pi}\,\frac{2\c
 Field lines of a small magnet at the origin with its moment along $+z$. At the point of @ex:crv-dipole, $r = \qty{10}{cm}$ and $\theta = 60^\circ$, the field $\mathbf{B}$ is split into its parts $B_r\,\hat{\mathbf{r}}$ and $B_\theta\,\hat{\boldsymbol{\theta}}$.
 :::
 
-The same two lines, with the moment of the Earth in place of $m$, give the field of the Earth at any latitude; the field of the Earth later in this chapter starts from them.
+The same two lines, with the moment of the Earth in place of $m$, give the field of the Earth at any latitude; @sec:crv-earth-field starts from them.
 
 ::: check chk:crv-gradient
 1. Find $\nabla f$ for $f = s^2$ from @eq:crv-gradient-cyl, and check it against the gradient of $x^2 + y^2$ from @eq:grd-gradient.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F3-mathematical-methods-for-physics-i/09-curvilinear/notes.md
-source_hash: "0728237b"
+source_hash: "5d0f275f"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,11 @@ Gabriel Lamé đến với tọa độ cong từ dòng nhiệt dừng trong các
 
 ## Đi tiếp đến đâu
 
-Các toán tử của chương này trở lại mỗi khi một trường có hình dạng tròn. Chương 8 ghép các hộp cong nhỏ thành những hộp lớn, và thông lượng của $\nabla(1/r)$ ra khỏi một mặt cầu trở thành định lí divergence áp dụng cho một nguồn điểm. Ở phần sau của chương này, thế của một nam châm nhỏ trở thành trường của Trái Đất, và điện thoại đo nó. Ngoài tập này, E1 tính divergence của điện trường trong tọa độ cầu và điện dung của các hình trụ đồng trục, và F4 đề cập đến phép tách biến và các hàm đặc biệt mà nó mang lại.
+Các toán tử của chương này trở lại mỗi khi một trường có hình dạng tròn. Chương 8 ghép các hộp cong nhỏ thành những hộp lớn, và thông lượng của $\nabla(1/r)$ ra khỏi một mặt cầu trở thành định lí divergence áp dụng cho một nguồn điểm. Trong @sec:crv-earth-field, thế của một nam châm nhỏ trở thành trường của Trái Đất, và @lab:crv-field-here đo nó bằng một chiếc điện thoại. Ngoài tập này, E1 tính divergence của điện trường trong tọa độ cầu và điện dung của các hình trụ đồng trục, và F4 đề cập đến phép tách biến và các hàm đặc biệt mà nó mang lại.
+
+## Dữ liệu
+
+Mô hình Từ trường Thế giới năm 2025, do NOAA và Cơ quan Khảo sát Địa chất Anh xây dựng, có hiệu lực từ thời điểm 2025,0 đến 2030,0 và cho trường chính của lõi dưới dạng 168 hệ số tới bậc 12, mỗi hệ số cùng với tốc độ thay đổi của nó [@chulliat2025]. Nó bỏ qua trường của vỏ Trái Đất và của các dòng điện phía trên Trái Đất. Bộ dữ liệu `wmm2025` chứa các hệ số và một chương trình kiểm tra các tổng của nó với các giá trị kiểm thử của mô hình.
 
 ## Các sách khác
 

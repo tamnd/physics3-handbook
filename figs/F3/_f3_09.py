@@ -8,7 +8,12 @@
 - globe(c, R, eye, ...): a wire frame of meridians and circles of latitude, the near side solid and the far side
   dashed, for the 3D figures;
 - prem(): the PREM profile of data/F3/prem (r in km, the density in kg/m^3 and the mass inside), with the field
-  g = G M(r)/r^2 at each row, and G = 6.67430e-11 m^3/(kg s^2) of constants.yaml.
+  g = G M(r)/r^2 at each row, and G = 6.67430e-11 m^3/(kg s^2) of constants.yaml;
+- wmm(t) and wmm_field(...): the coefficients of data/F3/wmm2025 at the decimal year t, and the north, east and down
+  parts X, Y and Z of the field (nT) at a geodetic latitude and longitude on the WGS84 ellipsoid, summed to the degree
+  nmax by the same sums as fetch.py of the data set, which checks them against the 100 test values of NCEI;
+  wmm_pole(t) is the north geomagnetic pole of the dipole terms (n = 1), and magnetic_latitude(...) is the latitude
+  from that pole.
 """
 
 from __future__ import annotations
@@ -23,6 +28,8 @@ from phb.figlib import style
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PREM_CSV = os.path.join(HERE, "..", "..", "data", "F3", "prem", "extract", "prem-profile.csv")
+WMM_CSV = os.path.join(HERE, "..", "..", "data", "F3", "wmm2025", "extract", "wmm2025-coefficients.csv")
+WMM_A, WGS84_A, WGS84_B, WMM_EPOCH = 6371.2, 6378.137, 6356.7523142, 2025.0
 G = 6.67430e-11
 
 
@@ -103,3 +110,79 @@ def prem():
             rho.append(float(row["density_kg_m3"]))
             g.append(G * m / (r * 1e3) ** 2 if r > 0 else 0.0)
     return np.array(rs), np.array(rho), np.array(g)
+
+
+def wmm(t: float = 2027.0):
+    """The Gauss coefficients g[(n, m)] and h[(n, m)] of data/F3/wmm2025 in nT at the decimal year t."""
+    g, h = {}, {}
+    with open(WMM_CSV, newline="") as f:
+        for row in csv.DictReader(f):
+            k = (int(row["n"]), int(row["m"]))
+            g[k] = float(row["g_nT"]) + (t - WMM_EPOCH) * float(row["dg_nT_per_yr"])
+            h[k] = float(row["h_nT"]) + (t - WMM_EPOCH) * float(row["dh_nT_per_yr"])
+    return g, h
+
+
+def _legendre(nmax: int, theta: float):
+    c, s = math.cos(theta), math.sin(theta)
+    P = [[0.0] * (nmax + 2) for _ in range(nmax + 2)]
+    dP = [[0.0] * (nmax + 2) for _ in range(nmax + 2)]
+    P[0][0] = 1.0
+    for n in range(1, nmax + 1):
+        for m in range(0, n + 1):
+            if n == m:
+                k = 1.0 if n == 1 else math.sqrt(1 - 1 / (2 * n))
+                P[n][n] = k * s * P[n - 1][n - 1]
+                dP[n][n] = k * (s * dP[n - 1][n - 1] + c * P[n - 1][n - 1])
+            else:
+                a = (2 * n - 1) / math.sqrt(n * n - m * m)
+                b = math.sqrt(((n - 1) ** 2 - m * m) / (n * n - m * m)) if n > 1 else 0.0
+                P[n][m] = a * c * P[n - 1][m] - (b * P[n - 2][m] if n > 1 else 0.0)
+                dP[n][m] = a * (c * dP[n - 1][m] - s * P[n - 1][m]) - (b * dP[n - 2][m] if n > 1 else 0.0)
+    return P, dP
+
+
+def wmm_spherical(g, h, r: float, theta: float, lon: float, nmax: int = 12):
+    """B_r, B_theta and B_phi (nT) at the geocentric radius r (km), colatitude theta and longitude lon (radians)."""
+    P, dP = _legendre(nmax, theta)
+    br = bt = bp = 0.0
+    for n in range(1, nmax + 1):
+        f = (WMM_A / r) ** (n + 2)
+        for m in range(0, n + 1):
+            gc, hc = g[(n, m)], h[(n, m)]
+            cm, sm = math.cos(m * lon), math.sin(m * lon)
+            br += (n + 1) * f * (gc * cm + hc * sm) * P[n][m]
+            bt -= f * (gc * cm + hc * sm) * dP[n][m]
+            bp += f * m * (gc * sm - hc * cm) * P[n][m] / math.sin(theta)
+    return br, bt, bp
+
+
+def wmm_field(g, h, lat: float, lon: float, nmax: int = 12, height: float = 0.0):
+    """X (north), Y (east) and Z (down) in nT at a geodetic latitude and longitude (degrees) and a height (km)."""
+    la, lo = math.radians(lat), math.radians(lon)
+    a2, b2 = WGS84_A ** 2, WGS84_B ** 2
+    sl, cl = math.sin(la), math.cos(la)
+    rho = math.sqrt(a2 * cl * cl + b2 * sl * sl)
+    zz, xx = (height + b2 / rho) * sl, (height + a2 / rho) * cl
+    r, theta = math.hypot(xx, zz), math.atan2(xx, zz)
+    psi = (math.pi / 2 - theta) - la
+    br, bt, bp = wmm_spherical(g, h, r, theta, lo, nmax)
+    xc, yc, zc = -bt, bp, -br
+    return xc * math.cos(psi) - zc * math.sin(psi), yc, xc * math.sin(psi) + zc * math.cos(psi)
+
+
+def inclination(x: float, y: float, z: float) -> float:
+    return math.degrees(math.atan2(z, math.hypot(x, y)))
+
+
+def wmm_pole(g, h):
+    """The size B0 (nT) of the dipole terms and the latitude and longitude (degrees) of the north geomagnetic pole."""
+    b0 = math.sqrt(g[(1, 0)] ** 2 + g[(1, 1)] ** 2 + h[(1, 1)] ** 2)
+    return b0, 90 - math.degrees(math.acos(-g[(1, 0)] / b0)), math.degrees(math.atan2(-h[(1, 1)], -g[(1, 1)]))
+
+
+def magnetic_latitude(g, h, lat: float, lon: float) -> float:
+    """The latitude (degrees) of a place measured from the north geomagnetic pole of the dipole terms."""
+    _, plat, plon = wmm_pole(g, h)
+    la, lo, pa, po = (math.radians(v) for v in (lat, lon, plat, plon))
+    return math.degrees(math.asin(math.sin(la) * math.sin(pa) + math.cos(la) * math.cos(pa) * math.cos(lo - po)))
