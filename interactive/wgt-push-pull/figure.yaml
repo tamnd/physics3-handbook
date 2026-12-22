@@ -1,0 +1,68 @@
+# S14, chapter 9, fig:wgt-push-pull. The book of ex:wgt-book-push, 2.0 kg, on a level table, with g = 9.81 m/s^2. The
+# reader sets one force on its top, from a pull of a cord up (negative) to a push of a hand down (positive). While the
+# book stays at rest, the normal force of the table is F_N = m g + F, never below zero: at a pull equal to the weight,
+# 19.62 N, it is zero, and a stronger pull lifts the book. The start value, a push of 5.0 N, is panel (a) of the still
+# figs/S14/s14-09-push-pull.py and part (a) of ex:wgt-book-push; a pull of 5.0 N is panel (b) and part (b).
+inputs:
+  - key: F
+    label:
+      en: "Push of the hand down (+) or pull of the cord up (−), <var>F</var> (N)"
+      vi: "Lực đẩy của bàn tay xuống (+) hoặc lực kéo của sợi dây lên (−), <var>F</var> (N)"
+    min: -25
+    max: 25
+    step: 0.02
+    start: 5
+readout:
+  - key: F
+    label:
+      en: "Push (+) or pull (−), <var>F</var>"
+      vi: "Lực đẩy (+) hoặc lực kéo (−), <var>F</var>"
+    unit: "N"
+    digits: 2
+  - key: Fg
+    label:
+      en: "Weight, <var>F</var><sub>g</sub> = <var>m</var><var>g</var>"
+      vi: "Trọng lượng, <var>F</var><sub>g</sub> = <var>m</var><var>g</var>"
+    unit: "N"
+    digits: 2
+  - key: FN
+    label:
+      en: "Normal force of the table, <var>F</var><sub>N</sub>"
+      vi: "Phản lực pháp tuyến của mặt bàn, <var>F</var><sub>N</sub>"
+    unit: "N"
+    digits: 2
+say:
+  push:
+    en: "The hand pushes down on the book. The book stays at rest, so the table holds up the weight and the push. The normal force is {FN} N, more than the weight of {Fg} N."
+    vi: "Bàn tay ấn quyển sách xuống. Quyển sách vẫn đứng yên, nên mặt bàn đỡ cả trọng lượng lẫn lực ấn. Phản lực pháp tuyến là {FN} N, lớn hơn trọng lượng {Fg} N."
+  none:
+    en: "Only the weight and the normal force act on the book. The book stays at rest, so the normal force equals the weight, {FN} N."
+    vi: "Chỉ có trọng lượng và phản lực pháp tuyến tác dụng lên quyển sách. Quyển sách đứng yên, nên phản lực pháp tuyến bằng trọng lượng, {FN} N."
+  pull:
+    en: "The cord pulls up on the book. The book stays at rest, so the table holds up only the rest of the weight. The normal force is {FN} N, less than the weight of {Fg} N."
+    vi: "Sợi dây kéo quyển sách lên. Quyển sách vẫn đứng yên, nên mặt bàn chỉ đỡ phần còn lại của trọng lượng. Phản lực pháp tuyến là {FN} N, nhỏ hơn trọng lượng {Fg} N."
+  edge:
+    en: "The cord pulls up as hard as the weight, {Fg} N. The table no longer pushes: the normal force is zero, and the book is about to lift."
+    vi: "Sợi dây kéo lên mạnh đúng bằng trọng lượng, {Fg} N. Mặt bàn không còn đẩy nữa: phản lực pháp tuyến bằng không, và quyển sách sắp được nhấc lên."
+  lift:
+    en: "The cord pulls up harder than the weight. The book leaves the table, so the normal force is zero, and a net force of {net} N lifts it."
+    vi: "Sợi dây kéo lên mạnh hơn trọng lượng. Quyển sách rời mặt bàn, nên phản lực pháp tuyến bằng không, và hợp lực {net} N nhấc nó lên."
+checks:
+  # ex:wgt-book-push (a): a push of 5.0 N, F_N = 19.62 + 5.0 = 24.62 N (printed 24.6 N)
+  - in: {}
+    out: {Fg: 19.62, FN: 24.62, say: push}
+  # ex:wgt-book-push (b): a pull of 5.0 N, F_N = 19.62 - 5.0 = 14.62 N (printed 14.6 N)
+  - in: {F: -5}
+    out: {FN: 14.620000000000001, say: pull}
+  # no hand and no cord: F_N = m g
+  - in: {F: 0}
+    out: {FN: 19.62, say: none}
+  # a pull equal to the weight: F_N = 0, the book is about to lift
+  - in: {F: -19.62}
+    out: {FN: 0, net: 0, say: edge}
+  # the end of the slider, a pull of 25 N: the book lifts, with the net force 25 - 19.62 N up
+  - in: {F: -25}
+    out: {FN: 0, net: 5.379999999999999, say: lift}
+  # the other end, a push of 25 N
+  - in: {F: 25}
+    out: {FN: 44.620000000000005, say: push}
