@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-03-synodic-curve.py in Vietnamese.
+'$T_\mathrm{sid}\;(\mathrm{\mathrm{yr}})$': '$T_\mathrm{sid}\;(\text{năm})$'
+'$T_\mathrm{syn}\;(\mathrm{\mathrm{yr}})$': '$T_\mathrm{syn}\;(\text{năm})$'
+'Mercury': 'Sao Thủy'
+'Venus': 'Sao Kim'
+'Mars': 'Sao Hỏa'
+'Jupiter': 'Sao Mộc'
+'Saturn': 'Sao Thổ'
+'Earth': 'Trái Đất'
+'A graph of the synodic period against the sidereal period, both in years, with the sidereal period on a logarithmic scale from 0.15 to 40 years and the synodic period from 0 to 3 years. The curve has two branches that rise steeply on either side of a dashed vertical line at a sidereal period of 1 year, the Earth. On the left, for inner planets, the synodic period grows from close to the sidereal period, with Mercury at 0.32 year and Venus at 1.60 years. On the right, for outer planets, it falls toward a dashed horizontal line at 1 year, with Mars at 2.14, Jupiter at 1.09 and Saturn at 1.04 years.': 'Đồ thị chu kì giao hội theo chu kì thiên văn, cả hai tính bằng năm, với chu kì thiên văn trên thang logarit từ 0,15 đến 40 năm và chu kì giao hội từ 0 đến 3 năm. Đường cong có hai nhánh tăng dốc ở hai bên một đường thẳng đứng nét đứt tại chu kì thiên văn 1 năm, Trái Đất. Bên trái, cho các hành tinh trong, chu kì giao hội tăng từ gần bằng chu kì thiên văn, với Sao Thủy ở 0,32 năm và Sao Kim ở 1,60 năm. Bên phải, cho các hành tinh ngoài, nó giảm dần về một đường nằm ngang nét đứt ở 1 năm, với Sao Hỏa ở 2,14, Sao Mộc ở 1,09 và Sao Thổ ở 1,04 năm.'

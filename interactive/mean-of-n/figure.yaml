@@ -1,0 +1,54 @@
+# F2, chapter 3, fig:rep-root-n. The 1/sqrt(n) law in simulated timings with sigma = 0.0707 s. A seeded generator
+# in figure.js gives 1000 rows of normal timings, the same ones on every page; the mean of n timings of a row is its
+# running sum after n timings, divided by n, so a larger n adds timings to the same rows. The reader sets n; the
+# histogram of the means narrows, and their standard deviation follows sigma/sqrt(n) (eq:rep-var-mean) within the
+# scatter of 1000 means, about 2 percent. The running sums are computed once, when n first reaches them, so a step
+# of the slider costs about 1 ms (node on server3); the first jump from the start to n = 1000 costs about 100 ms once.
+# At n = 1, 4 and 16 the histogram shows the case of one row of the still picture figs/F2/f2-03-root-n.py, which draws
+# 10 000 means with another generator, so the bars differ in detail; panel (b) is the log-log plot of that picture.
+inputs:
+  - key: n
+    label:
+      en: "Timings in each mean, <var>n</var>"
+      vi: "Số lần bấm giờ trong mỗi trung bình, <var>n</var>"
+    min: 1
+    max: 1000
+    step: 1
+    start: 16
+readout:
+  - key: sd
+    label:
+      en: "standard deviation of the means"
+      vi: "độ lệch chuẩn của các trung bình"
+    unit: "s"
+    digits: 4
+  - key: law
+    label: "<var>σ</var>/√<var>n</var>"
+    unit: "s"
+    digits: 4
+say:
+  law:
+    en: "1000 means of {n} timings have a standard deviation of {sd} s, {ratio} times σ/√n = {law} s."
+    vi: "1000 trung bình của {n} lần bấm giờ có độ lệch chuẩn {sd} s, bằng {ratio} lần σ/√n = {law} s."
+checks:
+  # the start, n = 16: 0.0178 s against sigma/4 = 0.0177 s
+  - in: {}
+    out: {n: 16, sd: 0.017770574198963454, law: 0.01767766952966369, say: law}
+  # single timings: 0.0692 s against sigma = 0.0707 s
+  - in: {n: 1}
+    out: {sd: 0.06922050533842072, law: 0.07071067811865477}
+  # four timings: 0.0362 s against sigma/2 = 0.0354 s
+  - in: {n: 4}
+    out: {sd: 0.036225861836131835, law: 0.03535533905932738}
+  # 64 timings, a grey dot of panel (b)
+  - in: {n: 64}
+    out: {sd: 0.008945225538906212}
+  # a hundred timings: ten times narrower than single timings
+  - in: {n: 100}
+    out: {sd: 0.0070959432193979715, law: 0.007071067811865476}
+  # 256 timings, the last grey dot of panel (b)
+  - in: {n: 256}
+    out: {sd: 0.00448436720402732}
+  # a thousand timings
+  - in: {n: 1000}
+    out: {sd: 0.002232892116271061, law: 0.0022360679774997903}

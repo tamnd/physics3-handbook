@@ -1,0 +1,40 @@
+# F2, chapter 2, fig:ins-rounding. A digital display that rounds to the step dx = 0.01 mm. The reader sets the true
+# value x; the reading is r = round(x/dx) dx and the error is r - x, which stays between -a and +a with
+# a = dx/2 = 0.005 mm (eq:ins-half-width). The still picture is figs/F2/f2-02-digital-interval.py.
+inputs:
+  - key: x
+    label:
+      en: "True value, <var>x</var> (mm)"
+      vi: "Giá trị thực, <var>x</var> (mm)"
+    min: 23.2
+    max: 23.3
+    step: 0.001
+    start: 23.243
+readout:
+  - key: r
+    label:
+      en: "reading <var>r</var>"
+      vi: "số đọc <var>r</var>"
+    unit: "mm"
+    digits: 2
+  - key: err
+    label: "<var>r</var> − <var>x</var>"
+    unit: "mm"
+    digits: 3
+say:
+  inside:
+    en: "The display shows {r} mm. The error, the reading minus the true value, is {err} mm, within ±a = ±0.005 mm."
+    vi: "Màn hình hiện {r} mm. Sai số, số đọc trừ giá trị thực, là {err} mm, nằm trong ±a = ±0,005 mm."
+checks:
+  # the start: 23.243 mm reads 23.24 mm, an error of -0.003 mm
+  - in: {}
+    out: {r: 23.24, err: -0.003, a: 0.005, say: inside}
+  # 23.248 mm reads 23.25 mm, an error of +0.002 mm
+  - in: {x: 23.248}
+    out: {r: 23.25, err: 0.002, say: inside}
+  # a value on a step reads itself, with no error
+  - in: {x: 23.27}
+    out: {r: 23.27, err: 0, say: inside}
+  # 23.296 mm reads 23.30 mm, an error of +0.004 mm, still within a
+  - in: {x: 23.296}
+    out: {r: 23.3, err: 0.004, say: inside}

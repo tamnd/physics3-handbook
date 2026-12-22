@@ -1,0 +1,641 @@
+# JPL Horizons (DE441), geocentric, found by data/A1/horizons-sky/fetch.py from daily tables;
+# jd_ut is the Julian date (UT) of the event; delta_au and elong_deg are of the day before
+# (the top of the parabola for a greatest elongation)
+body,event,jd_ut,delta_au,elong_deg
+Jupiter,conjunction,2455255.95,5.980614,0.9936
+Jupiter,west quadrature,2455371.06,4.872627,89.5215
+Jupiter,opposition,2455460.98,3.953931,178.3154
+Jupiter,east quadrature,2455547.41,4.837754,90.8402
+Jupiter,conjunction,2455658.11,5.948758,1.1705
+Jupiter,west quadrature,2455775.11,4.858042,89.4700
+Jupiter,opposition,2455863.57,3.969984,178.5169
+Jupiter,east quadrature,2455948.77,4.873697,90.2545
+Jupiter,conjunction,2456061.06,6.009327,0.8966
+Jupiter,west quadrature,2456177.93,4.933429,89.6224
+Jupiter,opposition,2456264.57,4.068834,179.2020
+Jupiter,east quadrature,2456349.43,4.969321,90.8613
+Jupiter,conjunction,2456463.17,6.136686,0.5399
+Jupiter,west quadrature,2456578.13,5.074790,89.4270
+Jupiter,opposition,2456663.38,4.210438,178.9718
+Jupiter,east quadrature,2456748.82,5.123926,90.2897
+Jupiter,conjunction,2456863.36,6.282110,0.7461
+Jupiter,west quadrature,2456975.63,5.213919,89.8805
+Jupiter,opposition,2457060.26,4.346215,178.7004
+Jupiter,east quadrature,2457146.88,5.256313,90.3363
+Jupiter,conjunction,2457261.42,6.398394,1.1095
+Jupiter,west quadrature,2457371.13,5.332095,89.4105
+Jupiter,opposition,2457455.96,4.435436,178.4377
+Jupiter,east quadrature,2457543.96,5.337959,90.4032
+Jupiter,conjunction,2457657.79,6.453824,1.1150
+Jupiter,west quadrature,2457765.70,5.369910,89.8152
+Jupiter,opposition,2457851.40,4.455449,178.1272
+Jupiter,east quadrature,2457940.61,5.354530,90.0998
+Jupiter,conjunction,2458053.26,6.435237,1.1743
+Jupiter,west quadrature,2458160.47,5.350917,89.0936
+Jupiter,opposition,2458247.53,4.400167,178.7319
+Jupiter,east quadrature,2458337.48,5.278045,90.8610
+Jupiter,conjunction,2458448.77,6.347117,0.6928
+Jupiter,west quadrature,2458556.56,5.235496,89.9434
+Jupiter,opposition,2458645.14,4.284577,179.0896
+Jupiter,east quadrature,2458735.14,5.161591,90.5716
+Jupiter,conjunction,2458845.27,6.212800,0.6134
+Jupiter,west quadrature,2458954.96,5.098223,89.5926
+Jupiter,opposition,2459044.83,4.139625,179.5137
+Jupiter,east quadrature,2459134.07,5.017171,90.5101
+Jupiter,conjunction,2459243.57,6.071172,0.5268
+Jupiter,west quadrature,2459356.13,4.957926,89.4543
+Jupiter,opposition,2459446.52,4.013209,178.8157
+Jupiter,east quadrature,2459534.33,4.891326,90.7625
+Jupiter,conjunction,2459644.09,5.971980,1.0756
+Jupiter,west quadrature,2459759.54,4.858517,89.9645
+Jupiter,opposition,2459849.31,3.952566,178.1424
+Jupiter,east quadrature,2459935.54,4.852085,90.0325
+Jupiter,conjunction,2460046.42,5.954453,1.2637
+Jupiter,west quadrature,2460163.50,4.857580,89.9983
+Jupiter,opposition,2460251.71,3.982564,178.5677
+Jupiter,east quadrature,2460336.80,4.887164,90.2823
+Jupiter,conjunction,2460449.28,6.026939,0.9269
+Jupiter,west quadrature,2460565.95,4.953463,89.5976
+Jupiter,opposition,2460652.37,4.089415,178.7900
+Jupiter,east quadrature,2460737.26,4.993427,90.7022
+Jupiter,conjunction,2460851.14,6.158896,0.4835
+Jupiter,west quadrature,2460965.74,5.091161,89.7827
+Jupiter,opposition,2461050.86,4.231755,179.5072
+Jupiter,east quadrature,2461136.43,5.134855,90.8453
+Jupiter,conjunction,2461251.01,6.300955,0.6044
+Jupiter,west quadrature,2461362.90,5.235986,89.6258
+Jupiter,opposition,2461447.52,4.361140,178.9455
+Jupiter,east quadrature,2461534.32,5.263145,90.7304
+Jupiter,conjunction,2461648.81,6.408643,0.9491
+Jupiter,west quadrature,2461758.24,5.342329,89.3060
+Jupiter,opposition,2461843.15,4.440497,178.3177
+Jupiter,east quadrature,2461931.33,5.335662,90.7352
+Jupiter,conjunction,2462045.04,6.453129,1.1731
+Jupiter,west quadrature,2462152.80,5.368999,89.7218
+Jupiter,opposition,2462238.67,4.449154,178.4258
+Jupiter,east quadrature,2462328.02,5.341132,90.4570
+Jupiter,conjunction,2462440.50,6.424518,1.2531
+Jupiter,west quadrature,2462547.72,5.326311,89.7948
+Jupiter,opposition,2462634.98,4.385630,178.6972
+Jupiter,east quadrature,2462724.99,5.270064,90.4287
+Jupiter,conjunction,2462836.11,6.329619,0.7624
+Jupiter,west quadrature,2462944.10,5.225519,89.4495
+Jupiter,opposition,2463032.89,4.264951,179.3733
+Jupiter,east quadrature,2463122.83,5.146925,90.2918
+Jupiter,conjunction,2463232.82,6.193115,0.2521
+Jupiter,west quadrature,2463342.85,5.076784,89.6863
+Jupiter,opposition,2463432.86,4.121431,179.4006
+Jupiter,east quadrature,2463521.93,5.001745,90.3853
+Jupiter,conjunction,2463631.40,6.056002,0.9201
+Jupiter,west quadrature,2463744.37,4.947197,89.2485
+Jupiter,opposition,2463834.74,4.002261,178.6968
+Jupiter,east quadrature,2463922.33,4.881554,90.7585
+Jupiter,conjunction,2464032.18,5.966232,1.1383
+Jupiter,west quadrature,2464147.94,4.860870,89.6214
+Jupiter,opposition,2464237.54,3.953140,178.3681
+Jupiter,east quadrature,2464323.56,4.853314,90.0568
+Jupiter,conjunction,2464434.63,5.961061,1.0451
+Jupiter,west quadrature,2464551.78,4.870171,89.7594
+Jupiter,opposition,2464639.74,3.994020,178.6380
+Mars,opposition,2455226.32,0.664141,175.3329
+Mars,east quadrature,2455321.05,1.313832,90.3014
+Mars,conjunction,2455597.19,2.374872,1.0902
+Mars,west quadrature,2455898.05,1.313327,89.6790
+Mars,opposition,2455990.34,0.674498,175.6529
+Mars,east quadrature,2456086.60,1.243067,90.0544
+Mars,conjunction,2456400.51,2.432129,0.3989
+Mars,west quadrature,2456660.51,1.344919,89.9943
+Mars,opposition,2456756.38,0.621977,177.2325
+Mars,east quadrature,2456857.77,1.106468,90.1257
+Mars,conjunction,2457188.16,2.567512,0.6401
+Mars,west quadrature,2457426.00,1.310520,89.7304
+Mars,opposition,2457530.97,0.510172,178.7091
+Mars,east quadrature,2457645.36,0.963166,90.3128
+Mars,conjunction,2457961.54,2.655381,1.1010
+Mars,west quadrature,2458202.17,1.182608,89.7122
+Mars,opposition,2458326.72,0.386286,173.5278
+Mars,east quadrature,2458455.52,1.024636,90.0088
+Mars,conjunction,2458728.95,2.674735,1.0939
+Mars,west quadrature,2459007.30,0.976058,89.7599
+Mars,opposition,2459136.48,0.418159,176.6855
+Mars,east quadrature,2459246.94,1.192167,90.2112
+Mars,conjunction,2459495.67,2.628621,0.6551
+Mars,west quadrature,2459818.73,0.987320,89.9075
+Mars,opposition,2459921.74,0.549229,177.6900
+Mars,east quadrature,2460020.26,1.294488,90.4079
+Mars,conjunction,2460266.74,2.526421,0.1337
+Mars,west quadrature,2460597.84,1.149685,89.8203
+Mars,opposition,2460691.61,0.643587,175.7109
+Mars,east quadrature,2460786.57,1.328294,90.0360
+Mars,conjunction,2461049.99,2.403865,0.9463
+Mars,west quadrature,2461364.24,1.281620,89.5718
+Mars,opposition,2461456.16,0.678033,175.4379
+Mars,east quadrature,2461551.47,1.273603,90.5208
+Mars,conjunction,2461851.61,2.387686,0.8121
+Mars,west quadrature,2462126.83,1.342399,89.8036
+Mars,opposition,2462220.83,0.649436,176.6540
+Mars,east quadrature,2462319.65,1.166180,90.0756
+Mars,conjunction,2462646.95,2.516701,0.2957
+Mars,west quadrature,2462890.52,1.330637,89.9902
+Mars,opposition,2462991.00,0.559643,179.1261
+Mars,east quadrature,2463098.88,1.012002,90.1513
+Mars,conjunction,2463424.72,2.629006,0.9804
+Mars,west quadrature,2463661.10,1.244663,89.7121
+Mars,opposition,2463776.56,0.427298,175.4376
+Mars,east quadrature,2463903.10,0.965520,90.2016
+Mars,conjunction,2464193.72,2.675092,1.1449
+Mars,west quadrature,2464452.03,1.055145,89.8191
+Mars,opposition,2464586.32,0.381244,174.2266
+Mercury,inferior conjunction,2455201.30,0.675135,3.1377
+Mercury,greatest west elongation,2455223.74,0.999043,24.7528
+Mercury,superior conjunction,2455270.05,1.358627,1.6690
+Mercury,greatest east elongation,2455295.47,0.877674,19.3503
+Mercury,inferior conjunction,2455315.20,0.569029,1.6192
+Mercury,greatest west elongation,2455342.60,0.817407,25.1299
+Mercury,superior conjunction,2455376.01,1.324970,1.3168
+Mercury,greatest east elongation,2455415.54,0.886841,27.3666
+Mercury,inferior conjunction,2455443.03,0.630055,4.1170
+Mercury,greatest west elongation,2455459.23,0.953112,17.8699
+Mercury,superior conjunction,2455486.55,1.417497,0.8849
+Mercury,greatest east elongation,2455532.14,1.006571,21.4543
+Mercury,inferior conjunction,2455550.56,0.676861,2.0269
+Mercury,greatest west elongation,2455571.11,1.021973,23.2816
+Mercury,superior conjunction,2455617.86,1.376217,1.9183
+Mercury,greatest east elongation,2455643.54,0.901514,18.6139
+Mercury,inferior conjunction,2455661.32,0.591568,2.9391
+Mercury,greatest west elongation,2455689.30,0.833888,26.5507
+Mercury,superior conjunction,2455725.49,1.321540,1.4376
+Mercury,greatest east elongation,2455762.70,0.856784,26.8172
+Mercury,inferior conjunction,2455790.54,0.612929,4.5997
+Mercury,greatest west elongation,2455807.75,0.918545,18.1112
+Mercury,superior conjunction,2455833.35,1.391372,1.5817
+Mercury,greatest east elongation,2455879.85,1.026196,22.7475
+Mercury,inferior conjunction,2455899.87,0.678392,1.4492
+Mercury,greatest west elongation,2455918.65,1.012423,21.8420
+Mercury,superior conjunction,2455964.87,1.398508,2.0899
+Mercury,greatest east elongation,2455991.89,0.932364,18.2094
+Mercury,inferior conjunction,2456008.31,0.614350,3.6988
+Mercury,greatest west elongation,2456036.23,0.859841,27.4925
+Mercury,superior conjunction,2456074.97,1.321936,0.7249
+Mercury,greatest east elongation,2456109.58,0.831897,25.7434
+Mercury,inferior conjunction,2456137.33,0.588389,5.1638
+Mercury,greatest west elongation,2456156.00,0.915417,18.6917
+Mercury,superior conjunction,2456181.03,1.373374,1.7355
+Mercury,greatest east elongation,2456227.41,1.013046,24.0812
+Mercury,inferior conjunction,2456249.16,0.676625,1.5626
+Mercury,greatest west elongation,2456266.47,1.010110,20.5508
+Mercury,superior conjunction,2456310.87,1.422201,2.0338
+Mercury,greatest east elongation,2456340.38,0.938278,18.1316
+Mercury,inferior conjunction,2456356.04,0.632769,3.8475
+Mercury,greatest west elongation,2456383.42,0.891244,27.8286
+Mercury,superior conjunction,2456424.38,1.324759,1.0656
+Mercury,greatest east elongation,2456456.19,0.816470,24.2836
+Mercury,inferior conjunction,2456483.28,0.568222,4.8438
+Mercury,greatest west elongation,2456503.87,0.868057,19.6294
+Mercury,superior conjunction,2456529.37,1.354770,1.9743
+Mercury,greatest east elongation,2456574.92,1.007075,25.3398
+Mercury,inferior conjunction,2456598.35,0.671663,2.1067
+Mercury,greatest west elongation,2456614.62,0.996046,19.4786
+Mercury,superior conjunction,2456655.77,1.441975,1.6805
+Mercury,greatest east elongation,2456688.91,0.971816,18.3692
+Mercury,inferior conjunction,2456704.35,0.651353,4.0793
+Mercury,greatest west elongation,2456730.78,0.923615,27.5528
+Mercury,superior conjunction,2456773.64,1.328157,0.4319
+Mercury,greatest east elongation,2456802.80,0.833502,22.6811
+Mercury,inferior conjunction,2456828.45,0.553419,3.8732
+Mercury,greatest west elongation,2456851.27,0.856795,20.9132
+Mercury,superior conjunction,2456878.18,1.343165,1.8710
+Mercury,greatest east elongation,2456922.41,0.974205,26.4001
+Mercury,inferior conjunction,2456947.36,0.663746,2.5948
+Mercury,greatest west elongation,2456963.03,0.998735,18.6616
+Mercury,superior conjunction,2456999.91,1.451193,1.0370
+Mercury,greatest east elongation,2457037.33,0.974484,18.9086
+Mercury,inferior conjunction,2457053.07,0.661930,3.6257
+Mercury,greatest west elongation,2457078.19,0.968059,26.7460
+Mercury,superior conjunction,2457122.67,1.336188,0.8847
+Mercury,greatest east elongation,2457149.70,0.848418,21.1768
+Mercury,inferior conjunction,2457173.21,0.549773,2.1722
+Mercury,greatest west elongation,2457198.22,0.836328,22.4796
+Mercury,superior conjunction,2457227.31,1.333101,1.8118
+Mercury,greatest east elongation,2457269.92,0.949578,27.1366
+Mercury,inferior conjunction,2457296.11,0.653475,2.9313
+Mercury,greatest west elongation,2457311.65,0.967825,18.1240
+Mercury,superior conjunction,2457344.12,1.444862,0.4040
+Mercury,greatest east elongation,2457385.61,0.998235,19.7203
+Mercury,inferior conjunction,2457402.09,0.670770,3.2142
+Mercury,greatest west elongation,2457425.57,0.990421,25.5505
+Mercury,superior conjunction,2457471.34,1.351091,1.6266
+Mercury,greatest east elongation,2457497.08,0.855220,19.9259
+Mercury,inferior conjunction,2457518.13,0.558867,1.0013
+Mercury,greatest west elongation,2457544.87,0.812848,24.1795
+Mercury,superior conjunction,2457576.64,1.328837,1.3812
+Mercury,greatest east elongation,2457617.38,0.905186,27.4328
+Mercury,inferior conjunction,2457644.49,0.638006,4.1209
+Mercury,greatest west elongation,2457660.32,0.960879,17.8750
+Mercury,superior conjunction,2457689.18,1.426992,0.7371
+Mercury,greatest east elongation,2457733.67,1.012990,20.7679
+Mercury,inferior conjunction,2457751.28,0.676891,2.9060
+Mercury,greatest west elongation,2457772.91,1.001645,24.1329
+Mercury,superior conjunction,2457819.52,1.363264,1.6890
+Mercury,greatest east elongation,2457844.93,0.898918,18.9946
+Mercury,inferior conjunction,2457863.75,0.575760,1.7558
+Mercury,greatest west elongation,2457891.48,0.822539,25.7807
+Mercury,superior conjunction,2457926.09,1.323379,1.2491
+Mercury,greatest east elongation,2457964.69,0.874204,27.2018
+Mercury,inferior conjunction,2457992.36,0.620864,4.6450
+Mercury,greatest west elongation,2458008.93,0.925039,17.9334
+Mercury,superior conjunction,2458035.37,1.403791,1.3582
+Mercury,greatest east elongation,2458081.50,1.017546,21.9923
+Mercury,inferior conjunction,2458100.58,0.677891,1.7097
+Mercury,greatest west elongation,2458120.35,1.019099,22.6587
+Mercury,superior conjunction,2458167.02,1.386124,2.0399
+Mercury,greatest east elongation,2458193.13,0.899293,18.3999
+Mercury,inferior conjunction,2458210.24,0.600950,3.2575
+Mercury,greatest west elongation,2458238.27,0.843435,27.0221
+Mercury,superior conjunction,2458275.58,1.321878,0.7316
+Mercury,greatest east elongation,2458311.72,0.845861,26.4182
+Mercury,inferior conjunction,2458339.59,0.603705,4.8128
+Mercury,greatest west elongation,2458357.36,0.919687,18.3163
+Mercury,superior conjunction,2458382.58,1.387008,1.5063
+Mercury,greatest east elongation,2458429.14,1.011327,23.3157
+Mercury,inferior conjunction,2458449.89,0.677995,1.2074
+Mercury,greatest west elongation,2458467.99,1.002502,21.2706
+Mercury,superior conjunction,2458513.62,1.407531,2.0849
+Mercury,greatest east elongation,2458541.55,0.931537,18.1370
+Mercury,inferior conjunction,2458557.57,0.618542,3.5052
+Mercury,greatest west elongation,2458585.33,0.872182,27.7128
+Mercury,superior conjunction,2458625.05,1.322587,0.7116
+Mercury,greatest east elongation,2458658.47,0.824576,25.1563
+Mercury,inferior conjunction,2458686.02,0.580343,5.0181
+Mercury,greatest west elongation,2458705.47,0.892737,19.0464
+Mercury,superior conjunction,2458730.57,1.368717,1.7109
+Mercury,greatest east elongation,2458776.65,1.012630,24.6333
+Mercury,inferior conjunction,2458799.14,0.674889,1.5099
+Mercury,greatest west elongation,2458815.95,0.994233,20.0644
+Mercury,superior conjunction,2458859.14,1.432224,1.9363
+Mercury,greatest east elongation,2458890.07,0.937553,18.1975
+Mercury,inferior conjunction,2458905.57,0.637316,3.7240
+Mercury,greatest west elongation,2458932.60,0.904617,27.7823
+Mercury,superior conjunction,2458974.40,1.326755,1.1046
+Mercury,greatest east elongation,2459005.05,0.814319,23.6050
+Mercury,inferior conjunction,2459031.62,0.562241,4.4367
+Mercury,greatest west elongation,2459053.13,0.874700,20.1333
+Mercury,superior conjunction,2459079.13,1.350483,1.8786
+Mercury,greatest east elongation,2459124.16,0.985073,25.8245
+Mercury,inferior conjunction,2459148.27,0.668743,2.0993
+Mercury,greatest west elongation,2459164.23,1.000990,19.0972
+Mercury,superior conjunction,2459203.64,1.447444,1.4425
+Mercury,greatest east elongation,2459238.56,0.970239,18.5644
+Mercury,inferior conjunction,2459254.07,0.655269,3.7937
+Mercury,greatest west elongation,2459279.98,0.936075,27.2670
+Mercury,superior conjunction,2459323.58,1.330852,0.5903
+Mercury,greatest east elongation,2459351.74,0.838677,22.0170
+Mercury,inferior conjunction,2459376.55,0.550595,3.1258
+Mercury,greatest west elongation,2459400.33,0.845565,21.5507
+Mercury,superior conjunction,2459428.09,1.339255,1.7921
+Mercury,greatest east elongation,2459471.67,0.965140,26.7607
+Mercury,inferior conjunction,2459497.18,0.659926,2.5734
+Mercury,greatest west elongation,2459512.75,0.973664,18.3995
+Mercury,superior conjunction,2459547.69,1.450720,0.7065
+Mercury,greatest east elongation,2459586.95,0.997661,19.2213
+Mercury,inferior conjunction,2459602.94,0.665370,3.3807
+Mercury,greatest west elongation,2459627.39,0.978090,26.2770
+Mercury,superior conjunction,2459672.47,1.344046,1.5472
+Mercury,greatest east elongation,2459698.84,0.860552,20.6080
+Mercury,inferior conjunction,2459721.30,0.552408,1.5929
+Mercury,greatest west elongation,2459747.12,0.831435,23.1995
+Mercury,superior conjunction,2459777.32,1.329961,1.7462
+Mercury,greatest east elongation,2459819.17,0.923198,27.3200
+Mercury,inferior conjunction,2459845.79,0.649272,2.9978
+Mercury,greatest west elongation,2459861.40,0.968291,17.9818
+Mercury,superior conjunction,2459892.20,1.438105,0.4565
+Mercury,greatest east elongation,2459935.13,0.992526,20.1399
+Mercury,inferior conjunction,2459952.04,0.673225,2.9579
+Mercury,greatest west elongation,2459974.76,0.996127,24.9645
+Mercury,superior conjunction,2460020.95,1.355675,1.5766
+Mercury,greatest east elongation,2460046.42,0.872907,19.4899
+Mercury,inferior conjunction,2460066.48,0.567375,1.8502
+Mercury,greatest west elongation,2460093.74,0.814686,24.8900
+Mercury,superior conjunction,2460126.71,1.326320,1.2710
+Mercury,greatest east elongation,2460166.57,0.892571,27.4003
+Mercury,inferior conjunction,2460193.97,0.632938,3.9645
+Mercury,greatest west elongation,2460210.06,0.960742,17.8601
+Mercury,superior conjunction,2460237.74,1.419882,0.8306
+Mercury,greatest east elongation,2460283.09,1.003969,21.2721
+Mercury,inferior conjunction,2460301.29,0.678119,2.6924
+Mercury,greatest west elongation,2460322.12,1.020732,23.5017
+Mercury,superior conjunction,2460368.86,1.373180,1.8777
+Mercury,greatest east elongation,2460394.43,0.895381,18.7016
+Mercury,inferior conjunction,2460412.46,0.589040,2.9393
+Mercury,greatest west elongation,2460440.40,0.829668,26.3656
+Mercury,superior conjunction,2460476.19,1.322220,1.2042
+Mercury,greatest east elongation,2460513.77,0.862052,26.9355
+Mercury,inferior conjunction,2460541.58,0.615788,4.5188
+Mercury,greatest west elongation,2460558.61,0.925595,18.0535
+Mercury,superior conjunction,2460584.38,1.394356,1.5417
+Mercury,greatest east elongation,2460630.83,1.025657,22.5501
+Mercury,inferior conjunction,2460650.60,0.678363,1.3781
+Mercury,greatest west elongation,2460669.63,1.013385,22.0493
+Mercury,superior conjunction,2460716.00,1.395652,2.0950
+Mercury,greatest east elongation,2460742.75,0.925326,18.2478
+Mercury,inferior conjunction,2460759.32,0.611201,3.6284
+Mercury,greatest west elongation,2460787.29,0.854496,27.3902
+Mercury,superior conjunction,2460825.68,1.321692,0.5842
+Mercury,greatest east elongation,2460860.69,0.836182,25.9335
+Mercury,inferior conjunction,2460888.49,0.591070,5.2382
+Mercury,greatest west elongation,2460906.91,0.895115,18.5836
+Mercury,superior conjunction,2460931.95,1.376578,1.6832
+Mercury,greatest east elongation,2460978.40,1.014251,23.8827
+Mercury,inferior conjunction,2460999.89,0.677219,1.0128
+Mercury,greatest west elongation,2461017.40,1.013098,20.7293
+Mercury,superior conjunction,2461062.16,1.419847,2.0840
+Mercury,greatest east elongation,2461091.23,0.930916,18.1231
+Mercury,inferior conjunction,2461106.96,0.629395,3.7731
+Mercury,greatest west elongation,2461134.45,0.885353,27.8195
+Mercury,superior conjunction,2461175.10,1.323821,0.7293
+Mercury,greatest east elongation,2461207.33,0.819219,24.5169
+Mercury,inferior conjunction,2461234.56,0.573028,4.8348
+Mercury,greatest west elongation,2461254.84,0.872460,19.4680
+Mercury,superior conjunction,2461280.21,1.357993,1.8977
+Mercury,greatest east elongation,2461325.91,1.009993,25.1605
+Mercury,inferior conjunction,2461349.10,0.672831,1.5030
+Mercury,greatest west elongation,2461365.50,1.000869,19.6217
+Mercury,superior conjunction,2461407.21,1.440430,1.7686
+Mercury,greatest east elongation,2461439.75,0.964762,18.3148
+Mercury,inferior conjunction,2461455.19,0.648049,3.9705
+Mercury,greatest west elongation,2461481.79,0.917849,27.6302
+Mercury,superior conjunction,2461524.39,1.329271,1.1312
+Mercury,greatest east elongation,2461553.91,0.834023,22.9188
+Mercury,inferior conjunction,2461579.83,0.555624,3.9595
+Mercury,greatest west elongation,2461602.31,0.859584,20.7015
+Mercury,superior conjunction,2461628.96,1.346113,1.8058
+Mercury,greatest east elongation,2461673.40,0.978277,26.2606
+Mercury,inferior conjunction,2461698.15,0.665490,2.1137
+Mercury,greatest west elongation,2461713.88,0.977955,18.7676
+Mercury,superior conjunction,2461751.43,1.450787,1.1937
+Mercury,greatest east elongation,2461788.20,0.968172,18.8108
+Mercury,inferior conjunction,2461803.87,0.659161,3.5662
+Mercury,greatest west elongation,2461829.20,0.962940,26.8938
+Mercury,superior conjunction,2461873.46,1.337683,1.3916
+Mercury,greatest east elongation,2461900.76,0.846729,21.3875
+Mercury,inferior conjunction,2461924.62,0.549145,2.3513
+Mercury,greatest west elongation,2461949.32,0.837018,22.2327
+Mercury,superior conjunction,2461978.05,1.335565,1.7167
+Mercury,greatest east elongation,2462020.93,0.954695,27.0538
+Mercury,inferior conjunction,2462046.94,0.655829,2.6177
+Mercury,greatest west elongation,2462062.48,0.974937,18.1862
+Mercury,superior conjunction,2462095.57,1.447729,0.3672
+Mercury,greatest east elongation,2462136.51,0.993297,19.5831
+Mercury,inferior conjunction,2462152.84,0.668618,3.1426
+Mercury,greatest west elongation,2462176.59,0.986561,25.7461
+Mercury,superior conjunction,2462222.19,1.348403,1.4875
+Mercury,greatest east elongation,2462248.07,0.851646,20.0920
+Mercury,inferior conjunction,2462269.48,0.557861,1.5287
+Mercury,greatest west elongation,2462296.00,0.811214,23.9273
+Mercury,superior conjunction,2462327.36,1.327289,1.6884
+Mercury,greatest east elongation,2462368.40,0.910832,27.4210
+Mercury,inferior conjunction,2462395.38,0.640692,3.8986
+Mercury,greatest west elongation,2462411.14,0.968396,17.8929
+Mercury,superior conjunction,2462440.47,1.428865,0.8078
+Mercury,greatest east elongation,2462484.60,1.009652,20.5982
+Mercury,inferior conjunction,2462502.02,0.675322,2.7023
+Mercury,greatest west elongation,2462523.93,0.999504,24.3516
+Mercury,superior conjunction,2462570.45,1.365242,1.9274
+Mercury,greatest east elongation,2462595.84,0.893384,19.1115
+Mercury,inferior conjunction,2462614.97,0.573613,1.7203
+Mercury,greatest west elongation,2462642.60,0.819082,25.5604
+Mercury,superior conjunction,2462676.80,1.324403,1.1604
+Mercury,greatest east elongation,2462715.73,0.879864,27.2702
+Mercury,inferior conjunction,2462743.34,0.623808,4.5372
+Mercury,greatest west elongation,2462759.78,0.932454,17.9041
+Mercury,superior conjunction,2462786.49,1.406518,1.3437
+Mercury,greatest east elongation,2462832.46,1.015843,21.8018
+Mercury,inferior conjunction,2462851.30,0.678861,2.4979
+Mercury,greatest west elongation,2462871.35,1.018780,22.8756
+Mercury,superior conjunction,2462918.06,1.383080,2.0228
+Mercury,greatest east elongation,2462944.00,0.892737,18.4674
+Mercury,inferior conjunction,2462961.33,0.598084,3.2123
+Mercury,greatest west elongation,2462989.36,0.838627,26.8688
+Mercury,superior conjunction,2463026.28,1.321630,1.1844
+Mercury,greatest east elongation,2463062.81,0.850807,26.5677
+Mercury,inferior conjunction,2463090.67,0.606538,4.7635
+Mercury,greatest west elongation,2463108.24,0.926528,18.2369
+Mercury,superior conjunction,2463133.56,1.390144,1.4577
+Mercury,greatest east elongation,2463180.12,1.011290,23.1177
+Mercury,inferior conjunction,2463200.61,0.678236,1.0383
+Mercury,greatest west elongation,2463218.94,1.004483,21.4670
+Mercury,superior conjunction,2463264.81,1.404776,2.0956
+Mercury,greatest east elongation,2463292.40,0.924287,18.1563
+Mercury,inferior conjunction,2463308.55,0.615343,3.4320
+Mercury,greatest west elongation,2463336.37,0.866571,27.6479
+Mercury,superior conjunction,2463375.75,1.322066,0.4729
+Mercury,greatest east elongation,2463409.59,0.828230,25.3684
+Mercury,inferior conjunction,2463437.23,0.582815,5.1073
+Mercury,greatest west elongation,2463456.40,0.898300,18.9147
+Mercury,superior conjunction,2463481.45,1.365835,1.9429
+Mercury,greatest east elongation,2463527.65,1.014506,24.4427
+Mercury,inferior conjunction,2463549.88,0.675766,0.8944
+Mercury,greatest west elongation,2463566.86,0.998161,20.2290
+Mercury,superior conjunction,2463610.50,1.430189,2.0258
+Mercury,greatest east elongation,2463640.92,0.958414,18.1678
+Mercury,inferior conjunction,2463656.46,0.640747,4.2001
+Mercury,greatest west elongation,2463683.61,0.898736,27.8110
+Mercury,superior conjunction,2463725.13,1.325537,0.7711
+Mercury,greatest east elongation,2463756.18,0.816272,23.8450
+Mercury,inferior conjunction,2463782.95,0.564007,4.5767
+Mercury,greatest west elongation,2463804.13,0.878605,19.9498
+Mercury,superior conjunction,2463829.94,1.353564,1.8206
+Mercury,greatest east elongation,2463875.16,0.988460,25.6589
+Mercury,inferior conjunction,2463899.03,0.670281,1.5439
+Mercury,greatest west elongation,2463915.08,1.006345,19.2241
+Mercury,superior conjunction,2463955.13,1.446430,1.5366
+Mercury,greatest east elongation,2463989.41,0.963495,18.4907
+Mercury,inferior conjunction,2464004.89,0.652190,3.7308
+Mercury,greatest west elongation,2464030.99,0.930559,27.3780
+Mercury,superior conjunction,2464074.34,1.332210,1.1485
+Mercury,greatest east elongation,2464102.84,0.838232,22.2471
+Mercury,inferior conjunction,2464127.96,0.551340,3.3531
+Mercury,greatest west elongation,2464151.40,0.847328,21.3224
+Mercury,superior conjunction,2464178.85,1.341947,1.7402
+Mercury,greatest east elongation,2464222.67,0.969832,26.6407
+Mercury,inferior conjunction,2464247.98,0.662054,2.1759
+Mercury,greatest west elongation,2464263.59,0.980362,18.4857
+Mercury,superior conjunction,2464299.20,1.450836,0.8611
+Mercury,greatest east elongation,2464337.82,0.992011,19.1056
+Mercury,inferior conjunction,2464353.71,0.662863,3.3655
+Mercury,greatest west elongation,2464378.41,0.973412,26.4491
+Mercury,superior conjunction,2464423.28,1.341587,1.3593
+Mercury,greatest east elongation,2464449.86,0.857870,20.8013
+Mercury,inferior conjunction,2464472.70,0.550243,1.5181
+Mercury,greatest west elongation,2464498.25,0.831157,22.9460
+Mercury,superior conjunction,2464528.05,1.332161,1.6410
+Mercury,greatest east elongation,2464570.17,0.928549,27.2650
+Mercury,inferior conjunction,2464596.64,0.651897,2.7743
+Mercury,greatest west elongation,2464612.22,0.975685,18.0244
+Mercury,superior conjunction,2464643.58,1.442303,0.0522
+Mercury,greatest east elongation,2464686.05,0.987978,19.9889
+Saturn,opposition,2455277.53,8.503804,177.4321
+Saturn,east quadrature,2455367.05,9.462795,90.5102
+Saturn,conjunction,2455470.53,10.557958,2.1642
+Saturn,west quadrature,2455569.08,9.546094,89.4253
+Saturn,opposition,2455655.50,8.614073,177.0671
+Saturn,east quadrature,2455745.51,9.585589,90.0108
+Saturn,conjunction,2455848.38,10.666175,2.3769
+Saturn,west quadrature,2455946.39,9.662211,89.1265
+Saturn,opposition,2456033.27,8.719704,177.1132
+Saturn,east quadrature,2456123.68,9.691023,90.1625
+Saturn,conjunction,2456225.86,10.767864,2.2535
+Saturn,west quadrature,2456323.45,9.766007,89.0676
+Saturn,opposition,2456410.85,8.816214,177.2916
+Saturn,east quadrature,2456501.55,9.791034,90.0419
+Saturn,conjunction,2456603.00,10.858438,2.1628
+Saturn,west quadrature,2456700.33,9.854183,89.1874
+Saturn,opposition,2456788.27,8.899769,177.3903
+Saturn,east quadrature,2456879.13,9.864770,90.5856
+Saturn,conjunction,2456979.87,10.934278,1.9429
+Saturn,west quadrature,2457077.08,9.924033,89.4345
+Saturn,opposition,2457165.57,8.966698,177.8141
+Saturn,east quadrature,2457256.49,9.924816,90.9187
+Saturn,conjunction,2457356.51,10.992390,1.6372
+Saturn,west quadrature,2457453.75,9.973690,89.7554
+Saturn,opposition,2457542.78,9.014923,178.1747
+Saturn,east quadrature,2457633.64,9.984870,90.1313
+Saturn,conjunction,2457732.99,11.030810,1.3708
+Saturn,west quadrature,2457830.41,10.018895,89.1263
+Saturn,opposition,2457919.93,9.042726,178.5763
+Saturn,east quadrature,2458010.62,10.009581,90.1167
+Saturn,conjunction,2458109.38,11.048114,1.2053
+Saturn,west quadrature,2458207.09,10.025803,89.4316
+Saturn,opposition,2458297.06,9.048891,178.9704
+Saturn,east quadrature,2458387.49,9.997085,90.9423
+Saturn,conjunction,2458485.74,11.043478,0.5293
+Saturn,west quadrature,2458583.87,10.011328,89.6522
+Saturn,opposition,2458674.21,9.032905,179.2008
+Saturn,east quadrature,2458764.30,9.979338,90.7607
+Saturn,conjunction,2458862.14,11.016498,0.5738
+Saturn,west quadrature,2458960.79,9.976440,89.7247
+Saturn,opposition,2459051.44,8.994889,179.0098
+Saturn,east quadrature,2459141.08,9.939025,90.5595
+Saturn,conjunction,2459238.63,10.967653,0.4284
+Saturn,west quadrature,2459337.92,9.922367,89.6086
+Saturn,opposition,2459428.76,8.935320,179.1763
+Saturn,east quadrature,2459517.91,9.876195,90.3987
+Saturn,conjunction,2459615.29,10.898227,1.1081
+Saturn,west quadrature,2459715.28,9.851741,89.2704
+Saturn,opposition,2459806.22,8.856966,178.5023
+Saturn,east quadrature,2459894.84,9.792809,90.3267
+Saturn,conjunction,2459992.20,10.811398,1.4043
+Saturn,west quadrature,2460092.95,9.752343,89.5844
+Saturn,opposition,2460183.85,8.763046,178.1819
+Saturn,east quadrature,2460271.91,9.691890,90.3982
+Saturn,conjunction,2460369.39,10.711143,1.8011
+Saturn,west quadrature,2460470.94,9.645603,89.5927
+Saturn,opposition,2460561.69,8.658082,177.7998
+Saturn,east quadrature,2460649.18,9.577012,90.6668
+Saturn,conjunction,2460746.94,10.602164,1.9527
+Saturn,west quadrature,2460849.27,9.536506,89.2877
+Saturn,opposition,2460939.74,8.546789,177.4778
+Saturn,east quadrature,2461026.69,9.469088,90.1868
+Saturn,conjunction,2461124.87,10.489301,2.1492
+Saturn,west quadrature,2461227.95,9.413708,89.5876
+Saturn,opposition,2461318.02,8.434307,177.2308
+Saturn,east quadrature,2461404.48,9.339741,90.9626
+Saturn,conjunction,2461503.22,10.377925,2.3172
+Saturn,west quadrature,2461606.95,9.299273,89.5863
+Saturn,opposition,2461696.52,8.325995,177.2165
+Saturn,east quadrature,2461782.56,9.244047,90.0635
+Saturn,conjunction,2461882.01,10.273781,2.2679
+Saturn,west quadrature,2461986.25,9.198577,89.3116
+Saturn,opposition,2462075.23,8.227647,177.1821
+Saturn,east quadrature,2462160.96,9.137878,90.4540
+Saturn,conjunction,2462261.21,10.182327,2.1803
+Saturn,west quadrature,2462365.78,9.099850,89.7424
+Saturn,opposition,2462454.13,8.144456,177.4358
+Saturn,east quadrature,2462539.68,9.059956,90.1748
+Saturn,conjunction,2462640.77,10.108992,1.8600
+Saturn,west quadrature,2462745.46,9.040256,89.1058
+Saturn,opposition,2462833.16,8.081576,177.7864
+Saturn,east quadrature,2462918.68,8.999204,90.1782
+Saturn,conjunction,2463020.62,10.058249,1.4875
+Saturn,west quadrature,2463125.22,8.989870,89.3281
+Saturn,opposition,2463212.29,8.043136,178.1965
+Saturn,east quadrature,2463297.93,8.960347,90.4145
+Saturn,conjunction,2463400.68,10.033429,1.0401
+Saturn,west quadrature,2463504.94,8.966577,89.5871
+Saturn,opposition,2463591.46,8.031699,178.5695
+Saturn,east quadrature,2463677.37,8.946673,90.8313
+Saturn,conjunction,2463780.82,10.036200,0.5744
+Saturn,west quadrature,2463884.52,8.970089,89.9807
+Saturn,opposition,2463970.59,8.048067,179.6855
+Saturn,east quadrature,2464056.92,8.976818,90.3942
+Saturn,conjunction,2464160.91,10.066617,0.3397
+Saturn,west quadrature,2464263.90,9.015181,89.6180
+Saturn,opposition,2464349.64,8.091613,179.5844
+Saturn,east quadrature,2464436.48,9.017629,90.9268
+Saturn,conjunction,2464540.84,10.122787,0.6414
+Saturn,west quadrature,2464643.00,9.081677,89.5173
+Venus,superior conjunction,2455208.38,1.711147,0.8223
+Venus,greatest east elongation,2455428.66,0.685147,45.9664
+Venus,inferior conjunction,2455498.55,0.271620,5.9898
+Venus,greatest west elongation,2455570.17,0.676681,46.9566
+Venus,superior conjunction,2455790.01,1.730664,1.2918
+Venus,greatest east elongation,2456013.82,0.711386,46.0409
+Venus,inferior conjunction,2456084.55,0.288703,0.1835
+Venus,greatest west elongation,2456154.89,0.704606,45.8027
+Venus,superior conjunction,2456380.21,1.723534,1.3537
+Venus,greatest east elongation,2456597.82,0.669703,47.0739
+Venus,inferior conjunction,2456669.02,0.266125,5.1475
+Venus,greatest west elongation,2456739.32,0.679746,46.5571
+Venus,superior conjunction,2456955.81,1.716618,1.0226
+Venus,greatest east elongation,2457180.27,0.707532,45.3945
+Venus,inferior conjunction,2457250.31,0.288590,7.8597
+Venus,greatest west elongation,2457321.80,0.690806,46.4413
+Venus,superior conjunction,2457546.41,1.735432,0.2505
+Venus,greatest east elongation,2457766.06,0.680744,47.1461
+Venus,inferior conjunction,2457837.93,0.281056,8.3550
+Venus,greatest west elongation,2457908.03,0.704323,45.8663
+Venus,superior conjunction,2458127.79,1.711034,0.7620
+Venus,greatest east elongation,2458348.22,0.682659,45.9278
+Venus,inferior conjunction,2458418.09,0.272440,6.4311
+Venus,greatest west elongation,2458489.71,0.672576,46.9560
+Venus,superior conjunction,2458709.76,1.731042,1.2676
+Venus,greatest east elongation,2458933.42,0.708178,46.0774
+Venus,inferior conjunction,2459004.24,0.288656,1.3455
+Venus,greatest west elongation,2459074.51,0.707428,45.7910
+Venus,superior conjunction,2459299.79,1.723041,1.3585
+Venus,greatest east elongation,2459517.36,0.666461,47.0451
+Venus,inferior conjunction,2459588.53,0.265849,4.8453
+Venus,greatest west elongation,2459658.90,0.674774,46.5863
+Venus,superior conjunction,2459875.39,1.717119,1.0993
+Venus,greatest east elongation,2460099.96,0.713293,45.3993
+Venus,inferior conjunction,2460169.97,0.288773,7.6727
+Venus,greatest west elongation,2460241.47,0.694400,46.4132
+Venus,superior conjunction,2460466.15,1.735245,0.1952
+Venus,greatest east elongation,2460685.70,0.684308,47.1687
+Venus,inferior conjunction,2460757.55,0.280619,8.4151
+Venus,greatest west elongation,2460827.65,0.698691,45.8830
+Venus,superior conjunction,2461047.19,1.710860,0.7063
+Venus,greatest east elongation,2461267.77,0.688191,45.8922
+Venus,inferior conjunction,2461337.66,0.272968,6.5450
+Venus,greatest west elongation,2461409.25,0.676157,46.9502
+Venus,superior conjunction,2461629.51,1.731372,1.2458
+Venus,greatest east elongation,2461853.01,0.704815,46.1166
+Venus,inferior conjunction,2461923.92,0.288460,1.1305
+Venus,greatest west elongation,2461994.17,0.710240,45.7826
+Venus,superior conjunction,2462219.34,1.722402,1.3976
+Venus,greatest east elongation,2462436.96,0.670876,47.0189
+Venus,inferior conjunction,2462508.05,0.265502,4.4750
+Venus,greatest west elongation,2462578.50,0.677718,46.6084
+Venus,superior conjunction,2462794.97,1.717495,1.1098
+Venus,greatest east elongation,2463019.64,0.710871,45.4032
+Venus,inferior conjunction,2463089.63,0.288943,7.5148
+Venus,greatest west elongation,2463161.09,0.698027,46.3854
+Venus,superior conjunction,2463385.88,1.735095,0.1642
+Venus,greatest east elongation,2463605.33,0.680431,47.1910
+Venus,inferior conjunction,2463677.17,0.280124,8.6213
+Venus,greatest west elongation,2463747.23,0.701094,45.8979
+Venus,superior conjunction,2463966.59,1.710797,0.6486
+Venus,greatest east elongation,2464187.29,0.685731,45.8558
+Venus,inferior conjunction,2464257.21,0.273902,6.9646
+Venus,greatest west elongation,2464328.81,0.672134,46.9459
+Venus,superior conjunction,2464549.28,1.731927,1.2233

@@ -201,141 +201,172 @@
 - id: retrograde-motion
   term:
     en: retrograde motion
-  home: A1/03-planets-and-keplers-laws
+    vi: chuyển động nghịch hành
+  home: A1/03-planets-and-keplers-laws/01-kep-wanderers
   prerequisites: [ecliptic]
 - id: conjunction
   term:
     en: conjunction
+    vi: giao hội
   forms:
     en: [conjunctions]
-  home: A1/03-planets-and-keplers-laws
+    vi: [các lần giao hội]
+  home: A1/03-planets-and-keplers-laws/01-kep-wanderers
   prerequisites: []
 - id: opposition
   term:
     en: opposition
+    vi: xung đối
   forms:
     en: [oppositions]
-  home: A1/03-planets-and-keplers-laws
+    vi: [các lần xung đối]
+  home: A1/03-planets-and-keplers-laws/01-kep-wanderers
   prerequisites: []
 - id: elongation
   term:
     en: elongation
-  home: A1/03-planets-and-keplers-laws
+    vi: ly giác
+  home: A1/03-planets-and-keplers-laws/01-kep-wanderers
   prerequisites: []
 - id: sidereal-period
   term:
     en: sidereal period
+    vi: chu kì thiên văn
   forms:
     en: [sidereal periods]
-  home: A1/03-planets-and-keplers-laws
+    vi: [các chu kì thiên văn]
+  home: A1/03-planets-and-keplers-laws/01-kep-wanderers
   prerequisites: [orbit]
 - id: synodic-period
   term:
     en: synodic period
+    vi: chu kì giao hội
   forms:
     en: [synodic periods]
-  home: A1/03-planets-and-keplers-laws
+    vi: [các chu kì giao hội]
+  home: A1/03-planets-and-keplers-laws/01-kep-wanderers
   prerequisites: [sidereal-period, conjunction]
 - id: astronomical-unit
   term:
     en: astronomical unit
+    vi: đơn vị thiên văn
   forms:
     en: [astronomical units]
-  home: A1/03-planets-and-keplers-laws
+    vi: [các đơn vị thiên văn]
+  home: A1/03-planets-and-keplers-laws/04-kep-au
   prerequisites: [orbit]
 - id: transit-of-venus
   term:
     en: transit of Venus
+    vi: sự đi qua của Sao Kim
   forms:
     en: [transits of Venus]
-  home: A1/03-planets-and-keplers-laws
+    vi: [các lần đi qua của Sao Kim]
+  home: A1/03-planets-and-keplers-laws/04-kep-au
   prerequisites: [astronomical-unit]
 - id: dwarf-planet
   term:
     en: dwarf planet
   forms:
     en: [dwarf planets]
-  home: A1/03-planets-and-keplers-laws
+  home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [orbit]
 - id: asteroid-belt
   term:
     en: asteroid belt
-  home: A1/03-planets-and-keplers-laws
+  home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [keplers-laws]
 - id: kuiper-belt
   term:
     en: Kuiper belt
-  home: A1/03-planets-and-keplers-laws
+  home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [astronomical-unit]
 - id: oort-cloud
   term:
     en: Oort cloud
-  home: A1/03-planets-and-keplers-laws
+  home: A1/03-planets-and-keplers-laws/06-kep-solar-system
   prerequisites: [astronomical-unit]
 - id: radiative-flux
   term:
     en: flux
-  home: A1/04-light-and-telescopes
+    vi: thông lượng bức xạ
+  forms:
+    en: [fluxes]
+  home: A1/04-light-and-telescopes/01-tel-flux-and-luminosity
   prerequisites: [power, inverse-square-law-of-intensity]
 - id: luminosity
   term:
     en: luminosity
+    vi: độ trưng
   forms:
     en: [luminosities]
-  home: A1/04-light-and-telescopes
+  home: A1/04-light-and-telescopes/01-tel-flux-and-luminosity
   prerequisites: [energy, radiative-flux]
 - id: apparent-magnitude
   term:
     en: apparent magnitude
+    vi: cấp sao biểu kiến
   forms:
     en: [apparent magnitudes]
-  home: A1/04-light-and-telescopes
+    vi: [các cấp sao biểu kiến]
+  home: A1/04-light-and-telescopes/02-tel-magnitudes
   prerequisites: [radiative-flux]
 - id: photometric-band
   term:
     en: photometric band
+    vi: dải trắc quang
   forms:
     en: [photometric bands]
-  home: A1/04-light-and-telescopes
+    vi: [các dải trắc quang]
+  home: A1/04-light-and-telescopes/02-tel-magnitudes
   prerequisites: [wavelength]
+# A1 chapter 4, sections 03 and 04 (part B): homes and vi terms of the next six concepts
 - id: aperture
   term:
     en: aperture
+    vi: khẩu độ
   forms:
     en: [apertures]
-  home: A1/04-light-and-telescopes
+  home: A1/04-light-and-telescopes/03-tel-light-gathering
   prerequisites: []
 - id: light-gathering-power
   term:
     en: light-gathering power
-  home: A1/04-light-and-telescopes
+    vi: khả năng thu ánh sáng
+  home: A1/04-light-and-telescopes/03-tel-light-gathering
   prerequisites: [aperture, radiative-flux]
 - id: limiting-magnitude
   term:
     en: limiting magnitude
-  home: A1/04-light-and-telescopes
+    vi: cấp sao giới hạn
+  home: A1/04-light-and-telescopes/03-tel-light-gathering
   prerequisites: [apparent-magnitude, light-gathering-power]
 - id: angular-resolution
   term:
     en: angular resolution
-  home: A1/04-light-and-telescopes
+    vi: độ phân giải góc
+  home: A1/04-light-and-telescopes/04-tel-resolution
   prerequisites: [diffraction, aperture]
 - id: seeing
   term:
     en: seeing
-  home: A1/04-light-and-telescopes
+    vi: độ nhòe khí quyển
+  home: A1/04-light-and-telescopes/04-tel-resolution
   prerequisites: [angular-resolution]
 - id: adaptive-optics
   term:
     en: adaptive optics
-  home: A1/04-light-and-telescopes
+    vi: quang học thích ứng
+  home: A1/04-light-and-telescopes/04-tel-resolution
   prerequisites: [seeing]
 - id: atmospheric-window
   term:
     en: atmospheric window
+    vi: cửa sổ khí quyển
   forms:
     en: [atmospheric windows]
-  home: A1/04-light-and-telescopes
+    vi: [các cửa sổ khí quyển]
+  home: A1/04-light-and-telescopes/05-tel-across-spectrum
   prerequisites: [electromagnetic-wave]
 - id: continuous-spectrum
   term:
@@ -402,50 +433,69 @@
     vi: thị sai
   forms:
     en: [parallaxes]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/01-dst-parallax
   prerequisites: []
 - id: parsec
   term:
     en: parsec
+    vi: parsec
   forms:
     en: [parsecs]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/02-dst-parsec
   prerequisites: [parallax, astronomical-unit]
 - id: light-year
   term:
     en: light-year
+    vi: năm ánh sáng
   forms:
     en: [light-years]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/02-dst-parsec
   prerequisites: [speed-of-light]
 - id: proper-motion
   term:
     en: proper motion
+    vi: chuyển động riêng
   forms:
     en: [proper motions]
-  home: A1/06-distances-to-the-stars
+    vi: [các chuyển động riêng]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: []
 - id: tangential-velocity
   term:
     en: tangential velocity
-  home: A1/06-distances-to-the-stars
+    vi: vận tốc tiếp tuyến
+  forms:
+    en: [tangential velocities]
+    vi: [các vận tốc tiếp tuyến]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: [proper-motion, parallax]
 - id: space-velocity
   term:
     en: space velocity
-  home: A1/06-distances-to-the-stars
+    vi: vận tốc không gian
+  forms:
+    en: [space velocities]
+    vi: [các vận tốc không gian]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: [tangential-velocity, radial-velocity]
+# A1 chapter 6, sections 05 and 07 (part C)
 - id: absolute-magnitude
   term:
     en: absolute magnitude
+    vi: cấp sao tuyệt đối
   forms:
     en: [absolute magnitudes]
-  home: A1/06-distances-to-the-stars
+    vi: [các cấp sao tuyệt đối]
+  home: A1/06-distances-to-the-stars/05-dst-luminosity
   prerequisites: [apparent-magnitude, parsec]
 - id: distance-modulus
   term:
     en: distance modulus
-  home: A1/06-distances-to-the-stars
+    vi: môđun khoảng cách
+  forms:
+    en: [distance moduli]
+    vi: [các môđun khoảng cách]
+  home: A1/06-distances-to-the-stars/05-dst-luminosity
   prerequisites: [absolute-magnitude]
 - id: solar-constant
   term:

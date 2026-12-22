@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-12-lag.py in Vietnamese.
+'water': 'nước'
+'probe': 'đầu đo'
+'A graph of temperature against the time from 0 to 40 seconds. A straight line, the water, rises from 20 degrees at the start to 32 degrees at 40 seconds. A curve, the reading of the probe, starts at the same point, stays level for a moment and then bends up and runs parallel to the line, a little below it. At 30 seconds a short vertical step marks the gap of about 1.8 degrees, and a horizontal step marks the delay of 6 seconds.': 'Đồ thị của nhiệt độ theo thời gian từ 0 đến 40 giây. Một đường thẳng, là nước, tăng từ 20 độ lúc đầu tới 32 độ tại 40 giây. Một đường cong, là số đọc của đầu đo, bắt đầu tại cùng điểm, nằm ngang trong chốc lát rồi uốn lên và chạy song song với đường thẳng, thấp hơn nó một chút. Tại 30 giây, một bậc thẳng đứng ngắn đánh dấu khoảng hở khoảng 1,8 độ, và một bậc nằm ngang đánh dấu độ trễ 6 giây.'

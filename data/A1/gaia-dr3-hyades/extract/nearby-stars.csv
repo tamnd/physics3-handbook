@@ -1,0 +1,5 @@
+# Barnard's star and 61 Cygni A and B, Gaia DR3 (Gaia Collaboration, Vallenari and others 2023), ESA Gaia archive, by data/A1/gaia-dr3-hyades/fetch.py
+name,source_id,ra,dec,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,phot_g_mean_mag,bp_rp,radial_velocity,radial_velocity_error
+61 Cyg A,1872046609345556480,316.74847929,38.76386245,285.9949,0.0599,4164.2087,0.0553,3249.6139,0.0550,4.7667,1.4626,-65.97,0.12
+61 Cyg B,1872046574983497216,316.75366275,38.75607277,286.0054,0.0289,4105.9764,0.0258,3155.9416,0.0268,5.4506,1.7153,-64.59,0.12
+Barnard's star,4472832130942575872,269.44850253,4.73942005,546.9759,0.0401,-801.5510,0.0318,10362.3942,0.0361,8.1940,2.8337,-110.47,0.13

@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-11-misc-starts.py in Vietnamese.
+'size (mm)': 'biên độ (mm)'
+'tap on floor 1': 'gõ vào tầng 1'
+'tap on floor 2': 'gõ vào tầng 2'
+'tap on floor 3': 'gõ vào tầng 3'
+'Simulated readings. Three spectra of the top floor, in three colours, after a tap on floor 1, on floor 2 and on floor 3: the size in millimetres on a log scale from 0.0001 to 1 against the frequency from 0 to 24 hertz. All three have their peaks on the same three dashed lines, at 4.42, 12.37 and 17.82 hertz; the heights differ, the first peak from about 0.8 to 1.7 millimetres and the third from about 0.02 to 0.03.': 'Số đọc mô phỏng. Ba phổ của tầng trên cùng, với ba màu, sau một cú gõ vào tầng 1, vào tầng 2 và vào tầng 3: biên độ tính bằng milimét trên thang lôgarit từ 0,0001 đến 1 theo tần số từ 0 đến 24 héc. Cả ba có các đỉnh trên cùng ba đường nét đứt, tại 4,42; 12,37 và 17,82 héc; độ cao khác nhau, đỉnh đầu từ khoảng 0,8 đến 1,7 milimét và đỉnh thứ ba từ khoảng 0,02 đến 0,03.'

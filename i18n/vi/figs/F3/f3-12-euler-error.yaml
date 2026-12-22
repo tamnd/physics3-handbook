@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-12-euler-error.py in Vietnamese.
+'$|\mathrm{error}|\;(\mathrm{^\circ C})$': '$|\text{sai số}|\;(\mathrm{^\circ C})$'
+'Euler': 'Euler'
+'improved': 'cải tiến'
+'(a)~error against step': '(a)~sai số theo bước'
+'(b)~steps too long': '(b)~bước quá dài'
+'(a) A graph with logarithmic scales of the error at 30 minutes against the step, from 0.01 to 10 minutes. The points of Euler''s method lie on a straight line that falls by one power of ten for each power of ten of the step. The points of the improved method lie much lower, on a line twice as steep. (b) Steps that are too long, on a decay. The exact curve falls smoothly from 1 toward zero. Steps of one and a half time constants jump from 1 to minus 0.5, then to 0.25 and on, changing sign at each step but shrinking. Steps of two and a half time constants jump from 1 to minus 1.5, then to 2.25 and to minus 3.4, growing.': '(a) Đồ thị với các thang logarit của sai số tại 30 phút theo bước, từ 0,01 đến 10 phút. Các điểm của phương pháp Euler nằm trên một đường thẳng giảm một lũy thừa của mười cho mỗi lũy thừa của mười của bước. Các điểm của phương pháp cải tiến nằm thấp hơn nhiều, trên một đường dốc gấp đôi. (b) Các bước quá dài, trên một quá trình phân rã. Đường cong chính xác giảm trơn từ 1 về không. Các bước dài một rưỡi hằng số thời gian nhảy từ 1 tới âm 0,5, rồi tới 0,25 và tiếp nữa, đổi dấu ở mỗi bước nhưng nhỏ dần. Các bước dài hai rưỡi hằng số thời gian nhảy từ 1 tới âm 1,5, rồi tới 2,25 và tới âm 3,4, lớn dần.'

@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-05-returns.py in Vietnamese.
+'$\text{factor}$': '$\text{hệ số}$'
+'$\text{target}$': '$\text{mục tiêu}$'
+'A graph of u_c(g) in m/s^2, from 0.008 to 0.020, against a factor from 1 to 10 on a logarithmic axis. Three curves start together at 0.0187 at the factor 1 and level off as the factor grows: the curve labelled d falls to about 0.0108, the curve labelled r_g^2 to about 0.0169, and the curve labelled l to about 0.0176. A dashed horizontal line at 0.0098 is labelled target; no curve reaches it.': 'Một đồ thị của u_c(g) tính bằng m/s^2, từ 0,008 đến 0,020, theo một hệ số từ 1 đến 10 trên một trục logarit. Ba đường cong bắt đầu cùng nhau tại 0,0187 ở hệ số 1 và nằm ngang dần khi hệ số tăng: đường ghi d giảm tới khoảng 0,0108, đường ghi r_g^2 tới khoảng 0,0169, và đường ghi l tới khoảng 0,0176. Một đường nằm ngang nét đứt tại 0,0098 ghi mục tiêu; không đường cong nào chạm tới nó.'

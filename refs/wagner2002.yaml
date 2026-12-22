@@ -1,0 +1,12 @@
+key: wagner2002
+type: article
+authors: [Wolfgang Wagner, Andreas Pruß]
+title: The IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use
+journal: Journal of Physical and Chemical Reference Data
+volume: 31
+number: 2
+year: 2002
+pages: 387-535
+doi: 10.1063/1.1461829
+open: false
+note: The reference equation of state of water of the International Association for the Properties of Water and Steam, with the equations for the vapour pressure of water along the line of saturation. F3 Chapter 12 uses its vapour-pressure equation for the evaporation from an open cup.

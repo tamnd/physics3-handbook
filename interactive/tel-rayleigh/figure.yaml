@@ -1,0 +1,131 @@
+# A1, chapter 4, fig:tel-rayleigh. Two like stars seen through a round aperture, as the middle column of the still
+# program figs/A1/a1-04-rayleigh.py (with the Airy function of figs/A1/_a1_04.py): above, the image, darker where
+# there is more light; below, the light along the line through the two stars, the two single Airy patterns (dashed)
+# and their sum (solid), with the dip at the middle. The Airy pattern is [2 J1(x)/x]^2 with x = pi D theta/lambda
+# (eq:tel-airy), with J1 from its power series and, past x = 12, its asymptotic series. The reader sets the aperture
+# D on a log scale from the 3 mm pupil to 39 m, the wavelength from 400 nm to 2500 nm, and the separation of the
+# stars on a log scale from 0.001 to 316 arcseconds. The model gives the Rayleigh limit 1.22 lambda/D
+# (eq:tel-rayleigh) in radians and arcseconds, the separation over it, the dip of the sum (the middle over the
+# peak), and the verdict. At the start values the pair sits at the Rayleigh limit of the 2.4 m mirror of Hubble at
+# 500 nm (ex:tel-hubble) and the dip is the 0.735 of the text.
+inputs:
+  - key: lD
+    label:
+      en: "Aperture, log<sub>10</sub>(<var>D</var>/m)"
+      vi: "Khẩu độ, log<sub>10</sub>(<var>D</var>/m)"
+    min: -2.5229
+    max: 1.5911
+    step: 0.0001
+    start: 0.3802
+  - key: lam
+    label:
+      en: "Wavelength, <var>λ</var> (nm)"
+      vi: "Bước sóng, <var>λ</var> (nm)"
+    min: 400
+    max: 2500
+    step: 1
+    start: 500
+  - key: lsep
+    label:
+      en: "Separation of the stars, log<sub>10</sub>(<var>θ</var>/″)"
+      vi: "Khoảng cách góc giữa hai ngôi sao, log<sub>10</sub>(<var>θ</var>/″)"
+    min: -3
+    max: 2.5
+    step: 0.0001
+    start: -1.2805
+readout:
+  - key: thR
+    label:
+      en: "Rayleigh limit, <var>θ</var><sub>R</sub> = 1.22 <var>λ</var>/<var>D</var>"
+      vi: "Giới hạn Rayleigh, <var>θ</var><sub>R</sub> = 1,22 <var>λ</var>/<var>D</var>"
+    unit: "″"
+    digits: 4
+  - key: sep
+    label:
+      en: "Separation, <var>θ</var>"
+      vi: "Khoảng cách góc, <var>θ</var>"
+    unit: "″"
+    digits: 4
+  - key: ratio
+    label:
+      en: "<var>θ</var>/<var>θ</var><sub>R</sub>"
+      vi: "<var>θ</var>/<var>θ</var><sub>R</sub>"
+    unit: ""
+    digits: 2
+  - key: dip
+    label:
+      en: "Middle of the sum over its peak"
+      vi: "Giữa của tổng so với đỉnh của nó"
+    unit: ""
+    digits: 3
+say:
+  resolved:
+    en: "An aperture of D = {D_en} at λ = {lam} nm has the Rayleigh limit θR = 1.22 λ/D = {thR_en}″. The stars at {sep_en}″ are {ratio_en} θR apart, and the pair is resolved. Between them the sum falls to {dip} of its peak."
+    vi: "Một khẩu độ D = {D_vi} ở bước sóng λ = {lam} nanômét có giới hạn Rayleigh θR = 1,22 λ/D = {thR_vi} giây cung. Hai ngôi sao cách nhau {sep_vi} giây cung, tức {ratio_vi} θR, và cặp sao được phân giải. Giữa hai ảnh, tổng giảm xuống {dip} của đỉnh."
+  far:
+    en: "An aperture of D = {D_en} at λ = {lam} nm has the Rayleigh limit θR = 1.22 λ/D = {thR_en}″. The stars at {sep_en}″ are {ratio_en} θR apart, and the pair is resolved. The two patterns lie far apart, so the axis is broken between the stars."
+    vi: "Một khẩu độ D = {D_vi} ở bước sóng λ = {lam} nanômét có giới hạn Rayleigh θR = 1,22 λ/D = {thR_vi} giây cung. Hai ngôi sao cách nhau {sep_vi} giây cung, tức {ratio_vi} θR, và cặp sao được phân giải. Hai ảnh nằm xa nhau, nên trục bị ngắt giữa hai ngôi sao."
+  limit:
+    en: "An aperture of D = {D_en} at λ = {lam} nm has the Rayleigh limit θR = 1.22 λ/D = {thR_en}″. The stars at {sep_en}″ are {ratio_en} θR apart: each sits on the first dark ring of the other. The sum dips to {dip} of its peak, and the pair is barely resolved."
+    vi: "Một khẩu độ D = {D_vi} ở bước sóng λ = {lam} nanômét có giới hạn Rayleigh θR = 1,22 λ/D = {thR_vi} giây cung. Hai ngôi sao cách nhau {sep_vi} giây cung, tức {ratio_vi} θR: tâm của ảnh này rơi vào vòng tối đầu tiên của ảnh kia. Tổng giảm xuống {dip} của đỉnh, và cặp sao vừa được phân giải."
+  dip:
+    en: "An aperture of D = {D_en} at λ = {lam} nm has the Rayleigh limit θR = 1.22 λ/D = {thR_en}″. The stars at {sep_en}″ are {ratio_en} θR apart, inside the limit, and the pair is not resolved. The sum still dips to {dip} of its peak; the dip vanishes at {sp} θR."
+    vi: "Một khẩu độ D = {D_vi} ở bước sóng λ = {lam} nanômét có giới hạn Rayleigh θR = 1,22 λ/D = {thR_vi} giây cung. Hai ngôi sao cách nhau {sep_vi} giây cung, tức {ratio_vi} θR, gần hơn giới hạn, và cặp sao không được phân giải. Tổng vẫn giảm xuống {dip} của đỉnh; chỗ lõm biến mất ở {sp} θR."
+  shallow:
+    en: "An aperture of D = {D_en} at λ = {lam} nm has the Rayleigh limit θR = 1.22 λ/D = {thR_en}″. The stars at {sep_en}″ are {ratio_en} θR apart, inside the limit, and the pair is not resolved. The dip is too shallow to see; it vanishes at {sp} θR."
+    vi: "Một khẩu độ D = {D_vi} ở bước sóng λ = {lam} nanômét có giới hạn Rayleigh θR = 1,22 λ/D = {thR_vi} giây cung. Hai ngôi sao cách nhau {sep_vi} giây cung, tức {ratio_vi} θR, gần hơn giới hạn, và cặp sao không được phân giải. Chỗ lõm quá nông để thấy; nó biến mất ở {sp} θR."
+  merged:
+    en: "An aperture of D = {D_en} at λ = {lam} nm has the Rayleigh limit θR = 1.22 λ/D = {thR_en}″. The stars at {sep_en}″ are {ratio_en} θR apart, closer than {sp} θR. The sum has one peak and no dip, and the pair is not resolved."
+    vi: "Một khẩu độ D = {D_vi} ở bước sóng λ = {lam} nanômét có giới hạn Rayleigh θR = 1,22 λ/D = {thR_vi} giây cung. Hai ngôi sao cách nhau {sep_vi} giây cung, tức {ratio_vi} θR, gần hơn {sp} θR. Tổng chỉ có một đỉnh, không có chỗ lõm, và cặp sao không được phân giải."
+checks:
+  # The start values: D = 10^0.3802 m (2.40 m, Hubble) at 500 nm, a separation of 0.9999 theta_R. The sum dips to
+  # 0.735 of its peaks, the 73.5 percent of the text after eq:tel-rayleigh and the 0.735 of the caption of
+  # fig:tel-rayleigh. The first zero of the Airy pattern is x = 3.832 (eq:tel-airy), the first dark ring is at
+  # 1.220 lambda/D and the first bright ring is 0.0175 of the peak (exr:tel-airy-grid and its solution). The dip
+  # vanishes at 0.776 theta_R, the 0.78 theta_R of the text.
+  - in: {}
+    out: {thR_rad: 2.541732458553649e-7, thR: 0.052426995309552436, sep: 0.05242036010084629, ratio: 0.9998734390810122, dip: 0.7347985735402706, sp: 0.7763567650941695, x1: 3.831705970207512, u1: 1.2196698912665045, ring: 0.017497862785775135, say: limit}
+  # ex:tel-hubble: D = 2.4 m at 500 nm gives theta_R = 2.54e-7 rad = 0.052 arcseconds. At exactly theta_R the dip
+  # is 0.7346, the 73.5 percent of the text.
+  - in: {lD: 0.38021124171160603, lam: 500, lsep: -1.2804562735243794}
+    out: {thR_rad: 2.5416666666666674e-7, thR: 0.05242563825447034, ratio: 1, dip: 0.7345937427283706, say: limit}
+  # The left column of the still, fig:tel-rayleigh: at 1.5 theta_R the pair is resolved and the sum falls to 0.141.
+  - in: {lD: 0.38021124171160603, lam: 500, lsep: -1.104365014468698}
+    out: {ratio: 1.5000000000000002, dip: 0.14127093889305414, say: resolved}
+  # The right column of the still and its caption: at 0.6 theta_R the sum has one peak.
+  - in: {lD: 0.38021124171160603, lam: 500, lsep: -1.5023050231407358}
+    out: {ratio: 0.6, dip: 1, say: merged}
+  # The text after eq:tel-rayleigh: closer than 0.78 theta_R the dip vanishes. At 0.78 theta_R a dip of 0.9999
+  # remains; at 0.77 theta_R the sum has one peak.
+  - in: {lD: 0.38021124171160603, lam: 500, lsep: -1.388361670833899}
+    out: {ratio: 0.7799999999999998, dip: 0.9998607272736728, say: shallow}
+  - in: {lD: 0.38021124171160603, lam: 500, lsep: -1.3939655483518976}
+    out: {ratio: 0.7699999999999999, dip: 1, say: merged}
+  # The eye in the text of sec 04: a pupil of 3 mm at 550 nm gives 46 arcseconds. Two stars 46 arcseconds apart
+  # sit at the limit.
+  - in: {lD: -2.5228787452803374, lam: 550, lsep: 1.662757831681574}
+    out: {thR_rad: 0.0002236666666666666, thR: 46.13456166393387, ratio: 0.9970832785859313, say: limit}
+  # exr:tel-headlights and its solution: a pupil of 7 mm at 550 nm gives 9.59e-5 rad.
+  - in: {lD: -2.154901959985743, lam: 550}
+    out: {thR_rad: 0.00009585714285714284, thR: 19.771954998828804, say: merged}
+  # chk:tel-resolution, item 2, and its solution: a 4 m telescope at 550 nm gives 1.68e-7 rad = 0.035 arcseconds,
+  # and the seeing of 0.8 arcseconds is 23 times larger.
+  - in: {lD: 0.6020599913279624, lam: 550, lsep: -0.09691001300805639}
+    out: {thR_rad: 1.6775e-7, thR: 0.03460092124795042, ratio: 23.12077167735492, say: far}
+  # exr:tel-seeing-ao and its solution: D = 10 m at 500 nm gives 0.0126 arcseconds, and the seeing of 1.03
+  # arcseconds is 82 times larger; at 2.2 micrometres it gives 0.055 arcseconds, and 0.77 arcseconds is 14 times
+  # larger.
+  - in: {lD: 1, lam: 500, lsep: 0.012837224705172217}
+    out: {thR_rad: 6.1e-8, thR: 0.01258215318107288, ratio: 81.86198222013476, say: far}
+  - in: {lD: 1, lam: 2200, lsep: -0.11350927482751812}
+    out: {thR_rad: 2.684e-7, thR: 0.055361473996720666, ratio: 13.90858921215882, say: far}
+  # 05-tel-across-spectrum: the 8.4 m mirror of Rubin at 500 nm resolves 0.015 arcseconds.
+  - in: {lD: 0.9242792860618817, lam: 500}
+    out: {thR_rad: 7.261904761904763e-8, thR: 0.014978753786991525, say: resolved}
+  # The ends of the sliders: the pupil in blue with the closest pair, and 39 m in the near infrared with the widest.
+  - in: {lD: -2.5229, lam: 400, lsep: -3}
+    out: {thR: 33.55405060477896, sep: 0.001, ratio: 0.000029802661138550418, dip: 1, say: merged}
+  - in: {lD: 1.5911, lam: 2500, lsep: 2.5}
+    out: {thR: 0.016129651071908016, sep: 316.22776601683796, ratio: 19605.369304460135, say: far}
+  - in: {lD: -2.5229, lam: 2500, lsep: 2.5}
+    out: {thR: 209.7128162798685, ratio: 1.507908632512101, dip: 0.13601908406862892, say: resolved}

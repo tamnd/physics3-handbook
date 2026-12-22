@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-01-probe-lag.py in Vietnamese.
+'water': 'nước'
+'$79.9\,^\circ\mathrm{C}\ \text{at}\ 26\ \mathrm{s}$': '$79{,}9\,^\circ\mathrm{C}\ \text{lúc}\ 26\ \mathrm{s}$'
+'Simulated readings. A graph of the reading of a probe in degrees Celsius against the time in seconds, from 0 to 40. The reading starts at 20 and rises fast, then more slowly, towards a dashed level line at 80, the temperature of the water. A dashed upright line at 4 seconds, the time constant, meets the curve at 57.9 degrees. A point at 26 seconds marks 79.9 degrees.': 'Số đọc mô phỏng. Một đồ thị của số chỉ của một đầu đo tính bằng độ Celsius theo thời gian tính bằng giây, từ 0 đến 40. Số chỉ bắt đầu ở 20 và tăng nhanh, rồi chậm dần, về phía một đường nằm ngang nét đứt tại 80, nhiệt độ của nước. Một đường thẳng đứng nét đứt tại 4 giây, hằng số thời gian, gặp đường cong tại 57,9 độ. Một điểm tại 26 giây đánh dấu 79,9 độ.'

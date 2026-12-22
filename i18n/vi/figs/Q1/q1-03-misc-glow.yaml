@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-03-misc-glow.py in Vietnamese.
+'$M_\mathrm{vis}\;(\mathrm{W/m^2})$': '$M_\mathrm{vis}\;(\mathrm{W/m^2})$'
+'800 K, dim red': '800 K, đỏ mờ'
+'lamp, 2700 K': 'bóng đèn, 2700 K'
+'Sun, 5772 K': 'Mặt Trời, 5772 K'
+'A plot of the visible exitance in watts per square metre, from 10 to the minus 8 to 10 to the 8 on a logarithmic axis, against temperature from 600 to 6000 K. One curve rises steeply from 10 to the minus 7 at 600 K, then less steeply, to 3 times 10 to the 7 at 6000 K. Three dots on it are labelled 800 K dim red, near 5 times 10 to the minus 4, lamp 2700 K, near 10 to the 5, and Sun 5772 K, near 10 to the 7.': 'Một đồ thị của độ trưng nhìn thấy theo oát trên mét vuông, từ 10 mũ âm 8 đến 10 mũ 8 trên một trục logarit, theo nhiệt độ từ 600 đến 6000 K. Một đường cong đi lên dốc từ 10 mũ âm 7 tại 600 K, rồi bớt dốc hơn, đến 3 nhân 10 mũ 7 tại 6000 K. Ba chấm trên nó có nhãn 800 K đỏ mờ, gần 5 nhân 10 mũ âm 4, bóng đèn 2700 K, gần 10 mũ 5, và Mặt Trời 5772 K, gần 10 mũ 7.'
