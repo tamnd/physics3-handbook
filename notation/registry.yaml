@@ -2135,6 +2135,10 @@ symbols:
     meaning: the Bohr radius
     concept: bohr-radius
     volume: F1
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the constant term of the maximum permissible error of a tape
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -2240,10 +2244,6 @@ symbols:
   - latex: 'a_\mathrm{T}'
     macro: 'a_\mathrm{T}'
     meaning: the half-width of a triangular distribution
-    volume: F2
-  - latex: 'a_0'
-    macro: 'a_0'
-    meaning: the constant term of the maximum permissible error of a tape
     volume: F2
   - latex: '\nu'
     macro: '\nu'
