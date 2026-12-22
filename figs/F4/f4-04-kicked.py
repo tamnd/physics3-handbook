@@ -57,11 +57,11 @@ def kicked(a, b):
     f.curve((TV * 1e3, V3), color="ink", width=style.CURVE, dash="dashed")
     f.curve((TV * 1e3, V1), color="ink", width=style.CURVE, dash="dotted")
     f.curve((TV * 1e3, VK), color="accent", width=style.CURVE)
-    a.label(f(0.02, 0.105), "\\text{kick}", pos="right", size="small")
+    a.label(f(0.015, 0.114), "\\text{kick}", pos="right", size="small")
     a.caption = "the velocity"
 
     g = ph.Frame(b, (0, 50), (-20, 20), box=(0, 0, 2.3, 1.6))
-    g.axes("t", "x", "ms", "\\mu m", xticks=[0, 10, 20, 30, 40, 50], yticks=[-20, -10, 0, 10, 20], grid=False,
+    g.axes("t", "x", "ms", "µm", xticks=[0, 10, 20, 30, 40, 50], yticks=[-20, -10, 0, 10, 20], grid=False,
            xat=-20)
     g.curve((TR * 1e3, XR), color="accent", width=style.VECTOR)
     g.curve((TR * 1e3, ENV), color="ink", width=style.CTRL, dash="dashed")

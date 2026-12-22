@@ -38,7 +38,7 @@ ALT = ("Two graphs of the displacement in micrometres against time in millisecon
 
 def panel(c, tp, x, cap):
     f = ph.Frame(c, (-0.2, 3.0), (-0.75, 0.75), box=(0, 0, 2.3, 1.6))
-    f.axes("t", "x", "ms", "\\mu m", xticks=[0, 1, 2, 3], yticks=[-0.6, -0.3, 0, 0.3, 0.6], grid=False, xat=-0.75)
+    f.axes("t", "x", "ms", "µm", xticks=[0, 1, 2, 3], yticks=[-0.6, -0.3, 0, 0.3, 0.6], grid=False, xat=-0.75)
     c.region([tuple(f(0, -0.75)), tuple(f(tp * 1e3, -0.75)), tuple(f(tp * 1e3, 0.75)), tuple(f(0, 0.75))],
              color="muted", k=0.85)
     c.path([f(-0.2, 0.0), f(3.0, 0.0)], color="muted", width=style.GRID)
