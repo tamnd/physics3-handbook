@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: một kính quang phổ bằng đĩa DVD"
 source: content/A1-astronomy/05-spectra/06-spc-dvd-lab.md
-source_hash: "b1b16dfc"
+source_hash: "2a880b37"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Một góc $\theta$ ở phía bên kia pháp tuyến được tính là âm. V�
 
 Ở bậc không, $m = 0$, ánh sáng đi thẳng qua đĩa DVD ở $\theta = -\alpha$. Ở bậc một, bước sóng $\lambda = d\sin\alpha$ đi ra dọc theo pháp tuyến. Với $\alpha = \qty{45}{°}$ bước sóng này là $\qty{523.3}{nm}$, một màu lục. Theo @eq:spc-lab-oblique, vạch tím của thuỷ ngân ở $\qty{404.7}{nm}$ đi ra ở $\theta = \qty{-9.2}{°}$, vạch lục ở $\qty{1.8}{°}$ và ánh sáng đỏ $\qty{700}{nm}$ ở $\qty{13.8}{°}$. Điện thoại mô hình của thí nghiệm ở Chương 6 nhìn được $\qty{33.7}{°}$ về mỗi phía của trục, nên cả quang phổ nhìn thấy nằm vừa ở giữa ảnh của nó.
 
-::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.8}
+::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.9}
 Kính quang phổ bằng đĩa DVD nhìn từ trên xuống, hình vẽ không theo tỉ lệ. Ánh sáng của khe đi dọc theo ống và gặp mảnh DVD dưới góc $\alpha = \qty{45}{°}$ so với pháp tuyến của nó. Bậc một đi ra dưới góc $\theta$, @eq:spc-lab-oblique, vẽ đúng góc từ $\qty{405}{nm}$ đến $\qty{700}{nm}$, vào camera của điện thoại, vốn nhìn dọc theo pháp tuyến. Bậc không không tới điện thoại.
 :::
 

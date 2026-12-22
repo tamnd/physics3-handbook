@@ -18,7 +18,7 @@ An angle $\theta$ on the other side of the normal counts as negative. For $\alph
 
 In the zero order, $m = 0$, the light goes straight on through the DVD at $\theta = -\alpha$. In the first order, the wavelength $\lambda = d\sin\alpha$ leaves along the normal. For $\alpha = \qty{45}{°}$ this is $\qty{523.3}{nm}$, a green. By @eq:spc-lab-oblique the violet line of mercury at $\qty{404.7}{nm}$ leaves at $\theta = \qty{-9.2}{°}$, the green line at $\qty{1.8}{°}$ and red light of $\qty{700}{nm}$ at $\qty{13.8}{°}$. The model phone of the lab of Chapter 6 takes in $\qty{33.7}{°}$ on each side of its axis, so the whole visible spectrum fits across the middle of its photo.
 
-::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.8}
+::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.9}
 The DVD spectroscope seen from above, a sketch not to scale. The light of the slit comes down the tube and meets the piece of DVD at $\alpha = \qty{45}{°}$ to its normal. The first order leaves at $\theta$, @eq:spc-lab-oblique, drawn at the true angles from $\qty{405}{nm}$ to $\qty{700}{nm}$, into the camera of the phone, which looks along the normal. The zero order misses the phone.
 :::
 
