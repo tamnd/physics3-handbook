@@ -44,7 +44,7 @@ A long copper wire of radius $a = \qty{1.0e-3}{m}$ carries the current $I = \qty
 *Outside.* By symmetry the field runs in circles about the axis, with a size $B$ that depends only on $s$. A circle of radius $s_1$ gives $2\pi s_1 B_1 = \mu_0 I$, so
 $$ B_1 = \frac{\mu_0 I}{2\pi s_1} = \qty{4.00e-5}{T} . $$
 
-*Inside.* The current density is $J = I/(\pi a^2) = \qty{3.183e6}{A/m^2}$. A circle of radius $s$ inside the wire holds the current $J\pi s^2$, so $2\pi s B = \mu_0 J \pi s^2$ and $B = \tfrac{1}{2}\mu_0 J s$. So $\mathbf{B} = \tfrac{1}{2}\mu_0 J\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$, the turntable of @ex:ith-turntable with $\omega = \tfrac{1}{2}\mu_0 J$. Its curl is $\mu_0 J\,\hat{\mathbf{z}}$, with the size
+*Inside.* The current density is $J = I/(\pi a^2) = \qty{3.183e6}{A/m^2}$. A circle of radius $s$ inside the wire holds the current $J\pi s^2$, so $2\pi s B = \mu_0 J \pi s^2$ and $B = \tfrac{1}{2}\mu_0 J s$. So $\mathbf{B} = \tfrac{1}{2}\mu_0 J\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$, the turntable of @ex:ith-turntable with $\tfrac{1}{2}\mu_0 J$ in the place of $\omega$. Its curl is $\mu_0 J\,\hat{\mathbf{z}}$, with the size
 $$ \mu_0 J = \qty{4.000}{T/m} , $$
 as @eq:ith-ampere-differential says.
 

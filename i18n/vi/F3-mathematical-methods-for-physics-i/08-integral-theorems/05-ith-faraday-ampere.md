@@ -1,7 +1,7 @@
 ---
 title: Định luật Faraday và định luật Ampère ở hai dạng
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/05-ith-faraday-ampere.md
-source_hash: "2f0f3c9c"
+source_hash: "c3873bce"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Một dây đồng dài bán kính $a = \qty{1.0e-3}{m}$ mang dòng điện $I =
 *Bên ngoài.* Theo tính đối xứng, trường chạy theo các đường tròn quanh trục, với độ lớn $B$ chỉ phụ thuộc vào $s$. Một đường tròn bán kính $s_1$ cho $2\pi s_1 B_1 = \mu_0 I$, nên
 $$ B_1 = \frac{\mu_0 I}{2\pi s_1} = \qty{4.00e-5}{T} . $$
 
-*Bên trong.* Mật độ dòng điện là $J = I/(\pi a^2) = \qty{3.183e6}{A/m^2}$. Một đường tròn bán kính $s$ ở trong dây bao dòng điện $J\pi s^2$, nên $2\pi s B = \mu_0 J \pi s^2$ và $B = \tfrac{1}{2}\mu_0 J s$. Vậy $\mathbf{B} = \tfrac{1}{2}\mu_0 J\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$, là mâm quay của @ex:ith-turntable với $\omega = \tfrac{1}{2}\mu_0 J$. Rôta của nó là $\mu_0 J\,\hat{\mathbf{z}}$, với độ lớn
+*Bên trong.* Mật độ dòng điện là $J = I/(\pi a^2) = \qty{3.183e6}{A/m^2}$. Một đường tròn bán kính $s$ ở trong dây bao dòng điện $J\pi s^2$, nên $2\pi s B = \mu_0 J \pi s^2$ và $B = \tfrac{1}{2}\mu_0 J s$. Vậy $\mathbf{B} = \tfrac{1}{2}\mu_0 J\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$, là mâm quay của @ex:ith-turntable với $\tfrac{1}{2}\mu_0 J$ thay cho $\omega$. Rôta của nó là $\mu_0 J\,\hat{\mathbf{z}}$, với độ lớn
 $$ \mu_0 J = \qty{4.000}{T/m} , $$
 như @eq:ith-ampere-differential nói.
 
