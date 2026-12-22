@@ -1,0 +1,10 @@
+key: standish2026
+type: web
+authors: [E. M. Standish, J. G. Williams]
+title: Approximate Positions of the Planets
+publisher: NASA Jet Propulsion Laboratory, Solar System Dynamics group
+year: 2026
+url: https://ssd.jpl.nasa.gov/planets/approx_pos.html
+accessed: 2026-12-22
+open: true
+note: The mean orbital elements of the planets and their rates of change, valid from 1800 to 2050, with the method to find a position from them by Kepler's equation. The program skychart and the figures of A1 Chapter 3 use the elements of J2000.

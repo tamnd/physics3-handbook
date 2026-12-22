@@ -1,0 +1,11 @@
+key: st2024lsm6dso
+type: report
+authors: [STMicroelectronics]
+title: "LSM6DSO: iNEMO inertial module, always-on 3-axis accelerometer and 3-axis gyroscope, datasheet"
+publisher: STMicroelectronics
+year: 2024
+number: DS12140, revision 3
+url: https://www.st.com/resource/en/datasheet/lsm6dso.pdf
+accessed: 2026-12-22
+open: true
+note: The data sheet of an accelerometer and gyroscope used in many phones. It gives the output data rates from 1.6 Hz to 6664 Hz, an acceleration noise density of 70 µg/√Hz in the range ±2 g that does not depend on the rate, a timestamp of 25 µs per step, and a register that gives the difference of the actual rate from the typical one in steps of 0.15 percent. The data set data/F2/accelerometer-specs holds these values.

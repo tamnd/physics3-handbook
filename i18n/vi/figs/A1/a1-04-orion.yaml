@@ -1,0 +1,13 @@
+# The labels of figs/A1/a1-04-orion.py in Vietnamese.
+'Betelgeuse': 'Betelgeuse'
+'Rigel': 'Rigel'
+'Bellatrix': 'Bellatrix'
+'Saiph': 'Saiph'
+'Meissa': 'Meissa'
+'Mintaka': 'Mintaka'
+'Alnilam': 'Alnilam'
+'Alnitak': 'Alnitak'
+'Hatysa': 'Hatysa'
+'west': 'tây'
+'east': 'đông'
+'A map of the stars of Orion with east on the left. Each star is a dot whose size grows with its brightness, and nine are named with their V magnitudes: Betelgeuse 0.50 at the upper left, Bellatrix 1.64 at the upper right, Meissa 3.54 at the top, the three stars of the belt, Alnitak 2.05, Alnilam 1.70 and Mintaka 2.23, across the middle, Hatysa 2.77 below them, Saiph 2.06 at the lower left and Rigel 0.12 at the lower right. Grey lines join the main stars. A key below gives the dots of magnitude 0 to 4.': 'Bản đồ các sao của chòm Lạp Hộ với phía đông ở bên trái. Mỗi sao là một chấm có kích thước tăng theo độ sáng của nó, và chín sao được ghi tên cùng cấp sao V: Betelgeuse 0,50 ở phía trên bên trái, Bellatrix 1,64 ở phía trên bên phải, Meissa 3,54 ở trên cùng, ba sao của thắt lưng, Alnitak 2,05, Alnilam 1,70 và Mintaka 2,23, ngang qua giữa, Hatysa 2,77 bên dưới chúng, Saiph 2,06 ở phía dưới bên trái và Rigel 0,12 ở phía dưới bên phải. Các đường xám nối các sao chính. Một hàng chấm bên dưới cho kích thước chấm của cấp sao 0 đến 4.'

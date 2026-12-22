@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-11-tower-model.py in Vietnamese.
+'(a)~the tower': '(a)~tòa tháp'
+'(b)~on its side': '(b)~đặt nằm ngang'
+'(c)~the matrix': '(c)~ma trận'
+'Three panels. (a) A tower of three floors, each a block labelled m, on two columns, leaning a little to the right; each storey is labelled k, and arrows from the dashed rest lines give the shifts x1, x2 and x3 of the floors. (b) The same tower on its side: a wall, then a spring k, a mass m, a spring k, a mass m, a spring k and a last mass m with nothing beyond it. (c) A grid of three by three numbers: 2, minus 1, 0; minus 1, 2, minus 1; 0, minus 1, 1. The four entries in the top left corner are shaded.': 'Ba ô. (a) Một tòa tháp ba tầng, mỗi tầng là một khối ghi m, đặt trên hai cột, hơi nghiêng sang phải; mỗi tầng cột ghi k, và các mũi tên từ các đường cân bằng nét đứt cho các độ dời x1, x2 và x3 của các tầng. (b) Cũng tòa tháp đó đặt nằm ngang: một bức tường, rồi một lò xo k, một khối m, một lò xo k, một khối m, một lò xo k và một khối m cuối cùng, phía sau không còn gì. (c) Một lưới ba nhân ba các số: 2, trừ 1, 0; trừ 1, 2, trừ 1; 0, trừ 1, 1. Bốn ô ở góc trên bên trái được tô.'

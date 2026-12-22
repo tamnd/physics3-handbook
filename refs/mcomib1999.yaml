@@ -1,0 +1,9 @@
+key: mcomib1999
+type: report
+authors: [Mars Climate Orbiter Mishap Investigation Board]
+title: Mars Climate Orbiter Mishap Investigation Board Phase I Report
+publisher: NASA
+year: 1999
+url: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
+open: true
+note: The report of 10 November 1999 on the loss of the Mars Climate Orbiter on 23 September 1999. It found the root cause in a file of the ground software, Small Forces, that gave the impulse of the thruster firings in pound-force seconds where the interface called for newton seconds, a factor of 4.45. F1 Chapter 3 cites it as an error of units.

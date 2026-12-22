@@ -1,0 +1,10 @@
+key: williams2024sun
+type: web
+authors: [David R. Williams]
+title: Sun Fact Sheet
+publisher: NASA Goddard Space Flight Center, NASA Space Science Data Coordinated Archive
+year: 2024
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html
+accessed: 2026-12-22
+open: true
+note: The bulk data of the Sun, updated 9 May 2024. F1 takes from it the mass, 1 988 400e24 kg, the volumetric mean radius, 695 700 km, the luminosity, 382.8e24 W, the visual magnitude, -26.74, and the apparent diameter at 1 au, 1919 seconds of arc.

@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-02-predict.py in Vietnamese.
+'proton': 'proton'
+'observable universe': 'vũ trụ quan sát được'
+'A horizontal log axis of lengths in metres, with a tick at each power of ten and the numbers 10 to the minus 15, minus 9, minus 3, 3, 9, 15, 21 and 27 below it. A dot at the left end is marked proton, and a dot at the right end is marked observable universe. The axis between them is empty.': 'Một trục logarit nằm ngang của độ dài tính bằng mét, có một vạch ở mỗi lũy thừa của mười và các số 10 mũ trừ 15, trừ 9, trừ 3, 3, 9, 15, 21 và 27 ở dưới. Một chấm ở đầu bên trái ghi proton, và một chấm ở đầu bên phải ghi vũ trụ quan sát được. Phần trục giữa hai chấm để trống.'
