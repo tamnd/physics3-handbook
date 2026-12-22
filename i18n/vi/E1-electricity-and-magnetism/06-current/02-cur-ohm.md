@@ -1,16 +1,16 @@
 ---
 title: Định luật Ohm và điện trở suất
 source: content/E1-electricity-and-magnetism/06-current/02-cur-ohm.md
-source_hash: "6162e325"
+source_hash: "938eb3fb"
 translator: agent
 reviewed_by: ""
 ---
 
-Một bộ pin giữ một hiệu điện thế $V$ giữa hai đầu một dây dẫn, và một dòng điện $I$ chạy qua dây. Nếu tăng $V$ lên gấp đôi thì $I$ thay đổi thế nào? Câu trả lời phụ thuộc vào vật liệu, nhưng với một kim loại ở nhiệt độ không đổi thì nó đơn giản: dòng điện cũng tăng gấp đôi. Trong mục này ta tìm ra định luật đó, gán cho mỗi vật liệu một con số, giải thích định luật bằng một mô hình của các electron trong kim loại, và xem nó không còn đúng ở đâu.
+Một bộ pin giữ một hiệu điện thế $V$ giữa hai đầu một dây dẫn, và một dòng điện $I$ chạy qua dây. Nếu tăng $V$ lên gấp đôi thì $I$ thay đổi thế nào? Câu trả lời phụ thuộc vào vật liệu, nhưng với một kim loại ở nhiệt độ không đổi thì nó đơn giản: dòng điện cũng tăng gấp đôi. Trong mục này ta tìm ra định luật đó, tìm cho mỗi vật liệu một con số, giải thích định luật bằng một mô hình của các electron trong kim loại, và xem nó không còn đúng ở đâu.
 
 ## Các phép đo của Ohm
 
-Năm 1826, Georg Simon Ohm, một giáo viên toán và vật lí ở Cologne, thực hiện những phép đo cẩn thận đầu tiên về dòng điện theo chiều dài của dây dẫn [@ohm1826]. Các bộ pin thời đó, những chồng đĩa kẽm và đồng ngâm trong axit, không cho một dòng điện ổn định. Vì vậy ông dùng một cặp nhiệt điện, một thanh bitmut nối với đồng, một mối hàn nhúng trong nước sôi và mối hàn kia trong nước đá. Một cặp nhiệt điện cho một điện áp nhỏ, và điện áp này giữ ổn định chừng nào hai nhiệt độ còn giữ nguyên.
+Năm 1826, Georg Simon Ohm, một giáo viên toán và vật lí ở Cologne, đo một cách cẩn thận xem dòng điện phụ thuộc thế nào vào chiều dài của dây dẫn [@ohm1826]. Các bộ pin thời đó, những chồng đĩa kẽm và đồng ngâm trong axit, không cho một dòng điện ổn định. Vì vậy ông dùng một cặp nhiệt điện, một thanh bitmut nối với đồng, một mối hàn nhúng trong nước sôi và mối hàn kia trong nước đá. Một cặp nhiệt điện cho một điện áp nhỏ, và điện áp này giữ ổn định chừng nào hai nhiệt độ còn giữ nguyên.
 
 ::: experiment xp:cur-ohm (Các dây dẫn của Ohm)
 Ohm lần lượt mắc tám dây đồng có chiều dài $x$ khác nhau vào giữa hai đầu cặp nhiệt điện của mình [@ohm1826]. Phía trên mỗi dây, ông treo một kim nam châm vào một sợi dây xoắn mảnh. Dòng điện trong dây làm kim quay đi, và Ohm vặn đầu sợi dây xoắn ngược lại cho đến khi kim trở về vị trí ban đầu. Góc $X$ của đầu dây xoắn đo lực của dòng điện tác dụng lên kim, và lực này tỉ lệ với dòng điện (Chương 7 và Chương 8 cho biết vì sao). Cả tám số đọc đều khớp với một công thức,
@@ -18,7 +18,7 @@ $$ X = \frac{a}{b + x} , $$
 với hai hằng số $a$ và $b$. Khi ông thay đổi nhiệt độ của các mối hàn, $a$ thay đổi nhưng $b$ giữ nguyên. Năm sau, ông trình bày lí thuyết trong một cuốn sách [@ohm1827].
 :::
 
-Theo cách nói ngày nay, $a$ tỉ lệ với điện áp của cặp nhiệt điện, $x$ tỉ lệ với điện trở của dây cần đo, và $b$ tỉ lệ với điện trở của cặp nhiệt điện và phần còn lại của mạch. Dòng điện bằng điện áp chia cho điện trở toàn phần. Dây dài hơn cho dòng điện nhỏ hơn, và điện áp lớn hơn cho dòng điện lớn hơn theo cùng tỉ lệ.
+Theo cách nói ngày nay, $a$ tỉ lệ với điện áp của cặp nhiệt điện, $x$ tỉ lệ với điện trở của dây cần đo, và $b$ tỉ lệ với điện trở của cặp nhiệt điện và phần còn lại của mạch. Dòng điện bằng điện áp chia cho điện trở tổng của mạch. Dây dài hơn cho dòng điện nhỏ hơn, và điện áp lớn hơn cho dòng điện lớn hơn theo cùng tỉ lệ.
 
 ## Điện trở và định luật Ohm
 
@@ -35,10 +35,10 @@ Với một kim loại ở nhiệt độ không đổi, dòng điện tỉ lệ 
 $$ V = IR . $$ {#eq:cur-ohm}
 :::
 
-**Định luật Ohm** không phải là một định luật của tự nhiên theo nghĩa như định luật bảo toàn điện tích. Nó là một tính chất của một số vật liệu, trong một số điều kiện. Một linh kiện tuân theo định luật này được gọi là linh kiện ohmic, và đồ thị của $I$ theo $V$ của nó là một đường thẳng đi qua gốc toạ độ. @fig:cur-iv-curves cho thấy một đường như vậy, cùng hai linh kiện không tuân theo định luật. Dây tóc của bóng đèn nóng lên khi dòng điện tăng, và vonfram nóng có điện trở lớn hơn vonfram nguội. Một điôt phát quang (LED) được làm từ hai lớp chất bán dẫn; nó gần như không cho dòng điện đi qua khi điện áp còn dưới một ngưỡng, và hoàn toàn không cho dòng điện đi theo chiều ngược lại. Với cả hai linh kiện này, $V/I$ vẫn cho một điện trở tại mỗi điểm, nhưng điện trở đó không phải là hằng số.
+**Định luật Ohm** không phải là một định luật của tự nhiên theo nghĩa như định luật bảo toàn điện tích. Nó là một tính chất của một số vật liệu, trong một số điều kiện. Một linh kiện tuân theo định luật này được gọi là linh kiện ohmic, và đồ thị của $I$ theo $V$ của nó là một đường thẳng đi qua gốc tọa độ. @fig:cur-iv-curves cho thấy một đường như vậy, cùng hai linh kiện không tuân theo định luật. Khi dòng điện qua bóng đèn tăng, dây tóc nóng lên, và vonfram nóng có điện trở lớn hơn vonfram nguội. Một điốt phát quang (LED) được làm từ hai lớp chất bán dẫn; nó gần như không cho dòng điện đi qua khi điện áp còn dưới một ngưỡng, và hoàn toàn không cho dòng điện đi theo chiều ngược lại. Với cả hai linh kiện này, $V/I$ vẫn cho một điện trở tại mỗi điểm, nhưng điện trở đó không phải là hằng số.
 
 ::: figure fig:cur-iv-curves {fig=e1-06-iv-curves width=1}
-Dòng điện theo điện áp của ba linh kiện. (a) Một điện trở $\qty{20}{Ω}$: một đường thẳng đi qua gốc toạ độ. (b) Một bóng đèn ghi $\qty{6}{V}$, $\qty{0.3}{A}$, theo một mô hình dây tóc vonfram của nó: dây tóc nguội có điện trở gần $\qty{1.3}{Ω}$, còn dây tóc nóng có điện trở $\qty{20}{Ω}$, nên đường cong lúc đầu dốc rồi uốn cong xuống. Đường nét đứt là điện trở của (a). (c) Một LED đỏ, theo một mô hình đơn giản của điôt: gần như không có dòng điện dưới $\qty{1.6}{V}$, sau đó dòng điện tăng nhanh.
+Dòng điện theo điện áp của ba linh kiện. (a) Một điện trở $\qty{20}{Ω}$: một đường thẳng đi qua gốc tọa độ. (b) Một bóng đèn ghi $\qty{6}{V}$, $\qty{0.3}{A}$, theo một mô hình dây tóc vonfram của nó: dây tóc nguội có điện trở gần $\qty{1.3}{Ω}$, còn dây tóc nóng có điện trở $\qty{20}{Ω}$, nên đường cong lúc đầu dốc rồi uốn cong xuống. Đường nét đứt là điện trở của (a). (c) Một LED đỏ, theo một mô hình đơn giản của điốt: gần như không có dòng điện dưới $\qty{1.6}{V}$, sau đó dòng điện tăng nhanh.
 :::
 
 ## Điện trở suất
@@ -135,17 +135,17 @@ trong đó $\rho_0$ là điện trở suất ở một nhiệt độ tham chiế
 Điện trở suất của đồng theo nhiệt độ, theo các giá trị tham chiếu của Matula [@matula1979], cùng độ bất định của chúng. (a) Thang tuyến tính, từ $\qty{0}{K}$ đến nhiệt độ nóng chảy. Trên khoảng $\qty{150}{K}$, đường cong gần với một đường thẳng. Đường nét đứt là đường làm khớp gần nhiệt độ phòng cho giá trị $\alpha$. (b) Thang logarit, từ $\qty{1}{K}$. Dưới khoảng $\qty{10}{K}$, điện trở suất thôi giảm, dừng ở giá trị dư $\qty{2.0e-11}{Ω m}$ của mẫu này. Ở giữa, nó giảm rất dốc.
 :::
 
-Thang logarit của @fig:cur-resistivity-copper(b) cho thấy điều gì xảy ra khi đồng bị làm lạnh. Dao động của các ion tắt dần, và điện trở suất giảm nhanh, gần như theo $T^5$ trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$. Dưới $\qty{10}{K}$ chỉ còn lại các khuyết tật và nguyên tử lạ, và điện trở suất dừng ở một giá trị dư. Tỉ số giữa điện trở suất ở nhiệt độ phòng và giá trị dư đo độ tinh khiết của một mẫu. Với đồng trong bảng, tỉ số này vào khoảng 840.
+Bây giờ hãy nhìn đồng ở nhiệt độ thấp, trên thang logarit của @fig:cur-resistivity-copper(b). Khi dao động của các ion tắt dần, điện trở suất giảm nhanh, gần như theo $T^5$ trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$. Dưới $\qty{10}{K}$ chỉ còn lại các khuyết tật và nguyên tử lạ, và điện trở suất dừng ở một giá trị dư. Tỉ số giữa điện trở suất ở nhiệt độ phòng và giá trị dư đo độ tinh khiết của một mẫu. Với đồng trong bảng, tỉ số này vào khoảng 840.
 
 ## Điện trở bằng không
 
-Điện trở suất của một kim loại tinh khiết có giảm về không ở độ không tuyệt đối hay không? Năm 1911, Heike Kamerlingh Onnes ở Leiden đặt ra câu hỏi này. Ba năm trước đó, lần đầu tiên ông đã hoá lỏng được heli, nên ông có thể làm lạnh kim loại xuống $\qty{4}{K}$ và thấp hơn. Ông chọn thuỷ ngân, vì có thể làm cho nó có độ tinh khiết cao. Ông thấy một điều mới: ở khoảng $\qty{4.2}{K}$, điện trở của thuỷ ngân không dừng lại ở một giá trị nào, mà giảm đột ngột hơn mười nghìn lần, xuống một giá trị mà các dụng cụ của ông không đo được [@kamerlinghonnes1911; @kamerlinghonnes1912]. @fig:cur-onnes cho thấy số liệu của ông.
+Điện trở suất của một kim loại tinh khiết có giảm về không ở độ không tuyệt đối hay không? Năm 1911, Heike Kamerlingh Onnes ở Leiden đặt ra câu hỏi này. Ba năm trước đó, lần đầu tiên ông đã hóa lỏng được heli, nên ông có thể làm lạnh kim loại xuống $\qty{4}{K}$ và thấp hơn. Ông chọn thủy ngân, vì có thể làm cho nó có độ tinh khiết cao. Điều ông tìm thấy là mới: ở khoảng $\qty{4.2}{K}$, điện trở của thủy ngân không dừng lại ở một giá trị dư, mà giảm đột ngột hơn mười nghìn lần, xuống một giá trị mà các dụng cụ của ông không đo được [@kamerlinghonnes1911; @kamerlinghonnes1912]. @fig:cur-onnes cho thấy số liệu của ông.
 
 ::: figure fig:cur-onnes {fig=e1-06-onnes width=1}
-Điện trở của thuỷ ngân gần $\qty{4.2}{K}$. (a) Sáu điểm trên hình của Thông báo 124c [@kamerlinghonnes1912]: khoảng $\qty{0.12}{Ω}$ trên $\qty{4.22}{K}$, và nhỏ hơn $\qty{1e-5}{Ω}$ (vẽ ở giá trị không) dưới $\qty{4.21}{K}$. Đường nét đứt chỉ nối hai nhóm điểm. (b) Các giá trị trong bài của Thông báo 122b [@kamerlinghonnes1911] cho một sợi thuỷ ngân khác, tính theo phần của điện trở của nó ở $\qty{0}{°C}$, trên thang logarit. Ở $\qty{3}{K}$ và $\qty{1.5}{K}$, bài chỉ cho một giới hạn trên.
+Điện trở của thủy ngân gần $\qty{4.2}{K}$. (a) Sáu điểm trên hình của Thông báo 124c [@kamerlinghonnes1912]: khoảng $\qty{0.12}{Ω}$ trên $\qty{4.22}{K}$, và nhỏ hơn $\qty{1e-5}{Ω}$ (vẽ ở giá trị không) dưới $\qty{4.21}{K}$. Đường nét đứt chỉ nối hai nhóm điểm. (b) Các giá trị trong bài của Thông báo 122b [@kamerlinghonnes1911] cho một sợi thủy ngân khác, chia cho điện trở của nó ở $\qty{0}{°C}$, trên thang logarit. Ở $\qty{3}{K}$ và $\qty{1.5}{K}$, bài chỉ cho một giới hạn trên.
 :::
 
-Đây là **hiện tượng siêu dẫn**. Một chất siêu dẫn tải dòng điện mà hoàn toàn không có điện trở: một dòng điện trong một vòng kín bằng dây siêu dẫn chạy suốt nhiều năm mà không cần pin. Nhiều kim loại và hợp chất trở thành siêu dẫn ở nhiệt độ thấp. Nam châm của các máy chụp cộng hưởng từ (MRI) trong bệnh viện và của các máy gia tốc hạt dùng dây làm từ hợp kim siêu dẫn được làm lạnh bằng heli lỏng. Mô hình Drude không giải thích được điều này. Lời giải thích chỉ đến vào năm 1957, từ vật lí lượng tử.
+Đây là **hiện tượng siêu dẫn**. Một chất siêu dẫn tải dòng điện mà hoàn toàn không có điện trở: một dòng điện trong một vòng kín bằng dây siêu dẫn chạy suốt nhiều năm mà không cần pin. Nhiều kim loại và hợp chất trở thành siêu dẫn ở nhiệt độ thấp. Nam châm của các máy chụp cộng hưởng từ (MRI) trong bệnh viện và của các máy gia tốc hạt dùng dây làm từ hợp kim siêu dẫn được làm lạnh bằng heli lỏng. Mô hình Drude không giải thích được điều này. Mãi tới năm 1957, vật lí lượng tử mới giải thích được.
 
 ::: lab lab:cur-resistivity-data (Điện trở suất của ba kim loại) {kind=data data=resistivity-nist}
 *Mục tiêu.* Tìm hệ số nhiệt $\alpha$ của đồng, nhôm và vonfram từ số liệu tham chiếu, và kiểm tra xem @eq:cur-alpha còn đúng đến đâu khi đi xa nhiệt độ phòng.
@@ -164,11 +164,11 @@ Thang logarit của @fig:cur-resistivity-copper(b) cho thấy điều gì xảy 
 
 1. Với mỗi kim loại, vẽ đồ thị $\rho$ theo $T$ trên thang tuyến tính, có thanh sai số.
 2. Với mỗi kim loại, làm khớp một đường thẳng với các hàng từ $\qty{250}{K}$ đến $\qty{350}{K}$, có trọng số theo độ bất định. Chia hệ số góc cho giá trị của đường thẳng ở $\qty{293}{K}$ để được $\alpha$.
-3. Kéo dài mỗi đường thẳng tới $\rho = 0$. Nó chạm không ở nhiệt độ nào? Vì sao đó không phải là $\qty{0}{K}$?
+3. Kéo dài mỗi đường thẳng tới $\rho = 0$. Nó bằng không ở nhiệt độ nào? Vì sao đó không phải là $\qty{0}{K}$?
 4. Dùng @eq:cur-alpha với giá trị $\alpha$ của bạn để dự đoán điện trở suất của đồng ở $\qty{1000}{K}$ và của vonfram ở $\qty{2600}{K}$. So sánh với các bảng.
 5. Với đồng, vẽ đồ thị $\log\rho$ theo $\log T$. Tìm hệ số góc trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$ sau khi trừ đi giá trị dư $\qty{2.0e-11}{Ω m}$.
 
-*Kết quả.* Các đường làm khớp cho $\alpha = \qty{4.0e-3}{1/K}$ với đồng, $\qty{4.4e-3}{1/K}$ với nhôm và $\qty{4.3e-3}{1/K}$ với vonfram. Ba giá trị này gần nhau, và đều lớn hơn một chút so với $1/\qty{293}{K} = \qty{3.4e-3}{1/K}$, giá trị ứng với một điện trở suất tỉ lệ đúng với $T$. Đường thẳng của đồng chạm không ở gần $\qty{45}{K}$, chứ không phải ở $\qty{0}{K}$: dưới khoảng $\qty{150}{K}$, đường cong thật uốn xa khỏi đường thẳng. Với đồng ở $\qty{1000}{K}$, đường thẳng cho $\qty{6.4e-8}{Ω m}$, còn bảng cho $\qty{6.86e-8}{Ω m}$, lớn hơn 7 %. Với vonfram ở $\qty{2600}{K}$, đường thẳng cho $\qty{58e-8}{Ω m}$, còn bảng cho $\qty{79e-8}{Ω m}$: đường thẳng thấp hơn 27 %. Vậy @eq:cur-alpha chỉ tốt ở gần nhiệt độ phòng. Tỉ số giữa các giá trị của vonfram ở $\qty{2600}{K}$ và $\qty{293}{K}$ là 15. Một bóng đèn có điện trở $\qty{20}{Ω}$ khi nóng có dây tóc khoảng $\qty{1.3}{Ω}$ khi nguội, và ngay lúc bật, nó lấy dòng điện gấp 15 lần dòng điện bình thường. Đó là lí do bóng đèn thường hỏng đúng lúc được bật. Hệ số góc log-log của đồng trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$ là 4,8, gần với định luật $T^5$ mà lí thuyết lượng tử về dao động của các ion đưa ra.
+*Kết quả.* Các đường làm khớp cho $\alpha = \qty{4.0e-3}{1/K}$ với đồng, $\qty{4.4e-3}{1/K}$ với nhôm và $\qty{4.3e-3}{1/K}$ với vonfram. Ba giá trị này gần nhau, và đều lớn hơn một chút so với $1/\qty{293}{K} = \qty{3.4e-3}{1/K}$, giá trị ứng với một điện trở suất tỉ lệ đúng với $T$. Đường thẳng của đồng bằng không ở gần $\qty{45}{K}$, chứ không phải ở $\qty{0}{K}$: dưới khoảng $\qty{150}{K}$, đường cong thật uốn xa khỏi đường thẳng. Với đồng ở $\qty{1000}{K}$, đường thẳng cho $\qty{6.4e-8}{Ω m}$, còn bảng cho $\qty{6.86e-8}{Ω m}$, lớn hơn 7 %. Với vonfram ở $\qty{2600}{K}$, đường thẳng cho $\qty{58e-8}{Ω m}$, còn bảng cho $\qty{79e-8}{Ω m}$: đường thẳng thấp hơn 27 %. Vậy @eq:cur-alpha chỉ tốt ở gần nhiệt độ phòng. Tỉ số giữa các giá trị của vonfram ở $\qty{2600}{K}$ và $\qty{293}{K}$ là 15. Một bóng đèn có điện trở $\qty{20}{Ω}$ khi nóng có dây tóc khoảng $\qty{1.3}{Ω}$ khi nguội, và ngay lúc bật, nó lấy dòng điện gấp 15 lần dòng điện bình thường. Đó là lí do bóng đèn thường hỏng đúng lúc được bật. Hệ số góc log-log của đồng trong khoảng từ $\qty{20}{K}$ đến $\qty{40}{K}$ là 4,8, gần với định luật $T^5$ mà lí thuyết lượng tử về dao động của các ion đưa ra.
 
 *Điều còn ngờ.* Đây là các giá trị khuyến nghị, không phải các phép đo riêng lẻ. Mỗi giá trị lấy từ một đường cong trơn đi qua số liệu của nhiều phòng thí nghiệm, và độ bất định của nó là đánh giá của các tác giả. Dưới khoảng $\qty{100}{K}$, điện trở suất phụ thuộc vào độ tinh khiết của mẫu, nên các giá trị thấp trong bảng của đồng chỉ đúng cho đồng có độ tinh khiết cao. Một sợi dây mua ở cửa hàng có giá trị dư lớn hơn mười hay một trăm lần.
 :::

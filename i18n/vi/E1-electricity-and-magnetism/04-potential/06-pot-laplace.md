@@ -1,12 +1,12 @@
 ---
 title: Phương trình Poisson và phương trình Laplace
 source: content/E1-electricity-and-magnetism/04-potential/06-pot-laplace.md
-source_hash: "8ad2741c"
+source_hash: "971e060e"
 translator: agent
 reviewed_by: ""
 ---
 
-Cho tới giờ ta xuất phát từ các điện tích và cộng điện thế của chúng lại. Trong một thiết bị thật, ta thường biết một điều khác. Hai cực của một pin giữ hai điện cực ở \qty{9}{V} và \qty{0}{V}, như trong @fig:pot-opening, nhưng không ai cho ta biết các điện tích trên điện cực nằm ở đâu. Trong mục này, ta biến định luật Gauss thành một phương trình cho chính $V$. Sau đó ta giải nó trên một lưới bằng một quy tắc đơn giản mà máy tính lặp lại nhiều lần.
+Hãy nhìn lại khay nước của @fig:pot-opening. Pin giữ hai điện cực ở \qty{9}{V} và \qty{0}{V}, nhưng không ai cho ta biết các điện tích trên điện cực nằm ở đâu. Vì vậy ta không thể cộng điện thế của các điện tích như đã làm cho tới giờ. Trong mục này, ta biến định luật Gauss thành một phương trình cho chính $V$. Sau đó ta giải nó trên một lưới bằng một quy tắc đơn giản mà máy tính lặp lại nhiều lần.
 
 ## Các phương trình
 
@@ -27,7 +27,7 @@ Lean kiểm tra phép suy ra này cho mọi hàm $V$ của $x$, $y$ và $z$, v�
 $$ \nabla^2 V = 0 . $$ {#eq:pot-laplace}
 Đây là **phương trình Laplace**. Phần lớn các bài toán về vật dẫn điện là bài toán cho phương trình Laplace: điện thế đã biết trên các vật dẫn, và ta muốn tìm nó trong khoảng trống giữa chúng.
 
-Ta có thể kiểm tra @eq:pot-poisson trên quả cầu tích điện của @eq:pot-ball. Bên trong quả cầu, $V = kQ(3R^2 - r^2)/(2R^3)$, và $r^2 = x^2 + y^2 + z^2$. Mỗi số hạng $x^2$, $y^2$ và $z^2$ có đạo hàm bậc hai bằng 2 theo trục của nó, nên $\nabla^2 r^2 = 6$ và $\nabla^2 V = -6kQ/(2R^3) = -3kQ/R^3$. Điện tích trên một đơn vị thể tích là $\rho = Q/(\tfrac43\pi R^3)$, nên $\rho/\varepsilon_0 = 3Q/(4\pi\varepsilon_0R^3) = 3kQ/R^3$. Hai vế bằng nhau. Bên ngoài quả cầu, $V = kQ/r$ thoả mãn phương trình Laplace, như @exr:pot-laplace-check yêu cầu bạn chứng tỏ.
+Ta có thể kiểm tra @eq:pot-poisson trên quả cầu tích điện của @eq:pot-ball. Bên trong quả cầu, $V = kQ(3R^2 - r^2)/(2R^3)$, và $r^2 = x^2 + y^2 + z^2$. Mỗi số hạng $x^2$, $y^2$ và $z^2$ có đạo hàm bậc hai bằng 2 theo trục của nó, nên $\nabla^2 r^2 = 6$ và $\nabla^2 V = -6kQ/(2R^3) = -3kQ/R^3$. Điện tích trên một đơn vị thể tích là $\rho = Q/(\tfrac43\pi R^3)$, nên $\rho/\varepsilon_0 = 3Q/(4\pi\varepsilon_0R^3) = 3kQ/R^3$. Hai vế bằng nhau. Bên ngoài quả cầu, $V = kQ/r$ thỏa mãn phương trình Laplace, như @exr:pot-laplace-check yêu cầu bạn chứng tỏ.
 
 ## Trung bình của các điểm lân cận
 
@@ -43,11 +43,11 @@ Trong khoảng không, điện thế tại mỗi điểm là trung bình của c
 
 Quy tắc này có một hệ quả mạnh. Một giá trị trung bình không thể lớn hơn mọi giá trị mà nó là trung bình. Vậy trong khoảng không, điện thế không có cực đại và không có cực tiểu: giá trị cao nhất và thấp nhất của $V$ nằm trên các vật dẫn hoặc trên biên của vùng. Với một điện tích $q$, thế năng là $qV$, nên trong một vùng không có điện tích nào khác, nó cũng không có cực tiểu. Một điện tích không thể nằm yên ở cân bằng bền trong một điện trường tĩnh trong khoảng không. Đẩy nó đi, và theo ít nhất một hướng, lực sẽ đẩy nó ra xa hơn. Đây là [định lí Earnshaw]{.idx}, và đó là lí do các [bẫy cho từng ion riêng lẻ]{.idx key="bẫy ion"} dùng những điện trường thay đổi theo thời gian, hoặc từ trường.
 
-Hệ quả thứ hai là điện thế trên biên của một vùng xác định điện thế bên trong nó, nếu các điện tích bên trong vùng đã cho trước. Xét hai nghiệm có cùng các điện tích bên trong và cùng giá trị trên biên. Hiệu của chúng không có điện tích, nên nó thoả mãn phương trình Laplace, và nó bằng không trên biên. Nó không có cực đại hay cực tiểu bên trong, nên nó bằng không ở mọi chỗ. Chương 5 dùng [tính duy nhất]{.idx key="định lí duy nhất"} này cho phương pháp ảnh điện (@sec:cap-images).
+Hệ quả thứ hai là điện thế trên biên của một vùng xác định điện thế bên trong nó, nếu các điện tích bên trong vùng đã cho trước. Xét hai nghiệm có cùng các điện tích bên trong và cùng giá trị trên biên. Hiệu của chúng không có điện tích, nên nó thỏa mãn phương trình Laplace, và nó bằng không trên biên. Nó không có cực đại hay cực tiểu bên trong, nên nó bằng không ở mọi chỗ. Chương 5 dùng [tính duy nhất]{.idx key="định lí duy nhất"} này cho phương pháp ảnh điện (@sec:cap-images).
 
 ## Phương pháp hồi phục
 
-@eq:pot-mean-value cho ta một cách tính $V$. Cố định điện thế trên các vật dẫn và trên biên. Đoán điện thế tại các nút tự do, chẳng hạn bằng không. Rồi thay giá trị tại mỗi nút tự do bằng trung bình của bốn điểm lân cận, và làm lại nhiều lần. Mỗi lần đi qua cả lưới là một lượt quét. Các giá trị dần ổn định, và khi chúng thôi thay đổi, mỗi nút tự do là trung bình của các điểm lân cận: lưới thoả mãn phương trình Laplace. Cách làm này được gọi là [phương pháp hồi phục]{.idx} (relaxation). Nó không cần công thức nào cho điện trường, cũng không cần biết các điện tích nằm ở đâu. Năm 1911, [Lewis Fry Richardson]{.idx key="Richardson, Lewis Fry"} đã dùng nó, với các lượt quét làm bằng tay, để tìm ứng suất trong một con đập [@richardson1911].
+@eq:pot-mean-value cho ta một cách tính $V$. Cố định điện thế trên các vật dẫn và trên biên. Đoán điện thế tại các nút tự do, chẳng hạn bằng không. Rồi thay giá trị tại mỗi nút tự do bằng trung bình của bốn điểm lân cận, và làm lại nhiều lần. Mỗi lần đi qua cả lưới là một lượt quét. Các giá trị dần ổn định, và khi chúng thôi thay đổi, mỗi nút tự do là trung bình của các điểm lân cận: lưới thỏa mãn phương trình Laplace. Cách làm này được gọi là [phương pháp hồi phục]{.idx} (relaxation). Nó không cần công thức nào cho điện trường, cũng không cần biết các điện tích nằm ở đâu. Năm 1911, [Lewis Fry Richardson]{.idx key="Richardson, Lewis Fry"} đã dùng nó, với các lượt quét làm bằng tay, để tìm ứng suất trong một con đập [@richardson1911].
 
 ::: example ex:pot-relax-hand (Hồi phục bằng tay)
 Một hộp vuông có $3 \times 3$ nút tự do bên trong. Cạnh trên của hộp ở $V_\text{top} = \qty{100}{V}$ và ba cạnh kia ở \qty{0}{V}. Bắt đầu với \qty{0}{V} tại mọi nút tự do, và trong mỗi lượt quét, tính mọi giá trị mới từ các giá trị cũ. @fig:pot-relax-steps cho thấy các lưới.
@@ -89,7 +89,7 @@ Các đường sức điện bắt đầu cách nhau những bước thông lư�
 
 Thông lượng của $\mathbf{E}$ qua đường đẳng thế đó là $3{,}91\,\varepsilon_0V$ trên mỗi đơn vị chiều dài của vật dẫn. Theo định luật Gauss, nó bằng $Q/\varepsilon_0$, và điện tích mà lưới tìm được trên vật dẫn là $3{,}92\,\varepsilon_0V$. Đây là một phép kiểm tra cho toàn bộ phép tính.
 
-Giá trị tại mũi cần được xem xét cẩn thận. Tại một mũi nhọn thật sự, không có bán kính nào cả, điện trường không có giới hạn trên. Trên lưới, mũi nhọn tới mức bằng bước lưới, nên giá trị tại mũi tăng khi bước lưới nhỏ đi: nó là $1{,}14\,V/R$ với bước $0{,}05R$ và $1{,}74\,V/R$ với bước $0{,}025R$. Con số cho thấy xu hướng, không phải một giới hạn. Một mũi thật có một bán kính cong, và bán kính đó quyết định điện trường.
+Giá trị tại mũi cần được xem xét cẩn thận. Tại một mũi nhọn thật sự, không có bán kính nào cả, điện trường không có giới hạn trên. Trên lưới, mũi nhọn tới mức bằng bước lưới, nên giá trị tại mũi tăng khi bước lưới nhỏ đi: nó là $1{,}14\,V/R$ với bước $0{,}05R$ và $1{,}74\,V/R$ với bước $0{,}025R$. Con số này cho thấy một xu hướng, không phải một giới hạn. Một mũi thật có một bán kính cong, và bán kính đó quyết định điện trường.
 
 ::: figure fig:pot-sharp-point {fig=e1-04-sharp-point width=1}
 Một vật dẫn có một mũi nhọn ở điện thế $V$, tính bằng `sims/E1/laplace` trên một lưới có bước $0{,}025R$. Nó là một đường tròn bán kính $R$ với hai sườn gặp nhau tại một mũi $45^\circ$, cách tâm $2{,}6R$, trong một hộp nối đất có cạnh $12R$. (a) Các đường sức điện bắt đầu cách nhau những bước thông lượng bằng nhau: 14 trong 26 đường rời khỏi hai sườn và mũi, và chúng dày đặc ở mũi. Các đường đẳng thế nét đứt, $0{,}3V$ tới $0{,}9V$, theo hình dạng của vật dẫn khi ở gần nó và trở nên tròn khi ở xa hơn. (b) Độ lớn của điện trường dọc theo đường đẳng thế $0{,}95V$, theo độ dài cung $s$ tính từ mũi. Nó là $1{,}74\,V/R$ tại mũi và $0{,}49\,V/R$ ở mặt lưng tròn, nhỏ hơn 3,6 lần, và trên hai sườn thì yếu hơn so với ở mặt lưng. Đường nét đứt là giá trị trung bình, $0{,}43\,V/R$.
@@ -103,7 +103,7 @@ Gần một mũi nhọn, điện trường đạt tới điện trường đánh
 Định luật Peek cho một quả cầu trong không khí. (a) Điện trường bề mặt $E_\mathrm{c}$ ở đó vầng quang xuất hiện, nét liền trên miền bán kính đã đo từ \qty{1.5}{mm} tới \qty{12}{mm} và nét đứt bên ngoài miền đó. Nó bằng \qty{6.7e6}{V/m} tại \qty{1.5}{mm} và \qty{1.7e7}{V/m} tại \qty{0.1}{mm}, cao hơn nhiều so với $E_\mathrm{b}$ (nét đứt). (b) Điện áp $E_\mathrm{c}r$ của một quả cầu đứng riêng khi vầng quang bắt đầu, so với $E_\mathrm{b}r$ của @eq:pot-sphere-limit: \qty{1.7}{kV} so với \qty{300}{V} tại \qty{0.1}{mm}.
 :::
 
-Trong điện trường mạnh gần mũi, một electron tự do nhận đủ năng lượng giữa hai lần va chạm để đánh bật electron ra khỏi các phân tử không khí. Không khí gần mũi phát sáng mờ và dẫn điện, và điện tích rò vào không khí thành một dòng ion đều đặn. Ánh sáng này là **phóng điện vầng quang**. Điện trường giảm nhanh khi ra xa mũi, nên ánh sáng chỉ nằm trong một lớp mỏng quanh mũi và không phát triển thành một tia lửa điện vượt qua khe. Các thuỷ thủ thấy nó trên cột buồm của tàu trong cơn bão và gọi nó là [lửa thánh Elmo]{.idx}.
+Trong điện trường mạnh gần mũi, một electron tự do nhận đủ năng lượng giữa hai lần va chạm để đánh bật electron ra khỏi các phân tử không khí. Không khí gần mũi phát sáng mờ và dẫn điện, và điện tích rò vào không khí thành một dòng ion đều đặn. Ánh sáng này là **phóng điện vầng quang**. Điện trường giảm nhanh khi ra xa mũi, nên ánh sáng chỉ nằm trong một lớp mỏng quanh mũi và không phát triển thành một tia lửa điện vượt qua khe. Các thủy thủ thấy nó trên cột buồm của tàu trong cơn bão và gọi nó là [lửa thánh Elmo]{.idx}.
 
 Vì lí do này, vòm của một máy điện áp cao là một quả cầu lớn và trơn nhẵn (@sec:cap-conductors). Một chỗ lồi hay một hạt bụi trên vòm làm điện trường gần nó vượt quá $E_\mathrm{b}$, và vòm rò điện tích ở đó bằng phóng điện vầng quang. Một máy phát Van de Graaff cũng cố ý dùng phóng điện vầng quang: những chiếc lược có các mũi nhọn phun điện tích lên dây đai của nó và lấy điện tích ra lại.
 

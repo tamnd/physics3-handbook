@@ -486,6 +486,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance of the object from the hole'
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the width of a slit or a hair'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the true depth'
@@ -567,6 +570,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: a point of the plane of the values, $w = u + iv$
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the radius of a Gaussian beam'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the work of one push of each kilogram of muscle'
@@ -1082,6 +1088,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the distance from the screen to the wall'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the side of a cubic box
@@ -1294,6 +1303,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the constant for the sex in the formula of the basal rate
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the distance between the centres of two slits'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
@@ -1719,6 +1731,10 @@ symbols:
     macro: 'T_\mathrm{s}'
     meaning: the temperature of the skin
     volume: B1
+    local:
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the step between samples'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -4832,6 +4848,18 @@ symbols:
   - latex: '\Delta\nu_{1/2}'
     macro: '\Delta\nu_{1/2}'
     meaning: 'the full width at half maximum of a spectrum'
+    volume: F4
+  - latex: 'a(x)'
+    macro: 'a(x)'
+    meaning: 'the amplitude that a screen lets through at the height $x$'
+    volume: F4
+  - latex: '\omega_\mathrm{s}'
+    macro: '\omega_\mathrm{s}'
+    meaning: 'the angular sampling rate $2\pi/T_\mathrm{s}$'
+    volume: F4
+  - latex: 'F_k'
+    macro: 'F_k'
+    meaning: 'the discrete transform of $N$ samples'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'
