@@ -147,7 +147,8 @@
 - id: square-cube-law
   term:
     en: square-cube law
-  home: F1/07-scaling-laws
+    vi: định luật bình phương-lập phương
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [dimension]
 - id: scaling-exponent
   term:
@@ -155,12 +156,13 @@
     vi: số mũ tỉ lệ
   forms:
     en: [scaling exponents]
-  home: F1/07-scaling-laws
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [dimensional-analysis]
 - id: isometric-scaling
   term:
     en: isometric scaling
-  home: F1/07-scaling-laws
+    vi: tỉ lệ đẳng cự
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [scaling-exponent]
 - id: allometric-scaling
   term:
@@ -522,21 +524,24 @@
 - id: sensitivity-coefficient
   term:
     en: sensitivity coefficient
+    vi: hệ số độ nhạy
   forms:
     en: [sensitivity coefficients]
-  home: F2/06-propagation
+  home: F2/06-propagation/02-prp-law
   prerequisites: [measurement-model, input-quantity]
 - id: law-of-propagation-of-uncertainty
   term:
     en: law of propagation of uncertainty
-  home: F2/06-propagation
+    vi: định luật lan truyền độ bất định
+  home: F2/06-propagation/02-prp-law
   prerequisites: [sensitivity-coefficient, combined-standard-uncertainty]
 - id: relative-standard-uncertainty
   term:
     en: relative standard uncertainty
+    vi: độ bất định chuẩn tương đối
   forms:
     en: [relative standard uncertainties]
-  home: F2/06-propagation
+  home: F2/06-propagation/03-prp-products
   prerequisites: [standard-uncertainty]
 - id: correlated-inputs
   term:
@@ -967,7 +972,7 @@
     vi: hệ thức Kramers-Kronig
   forms:
     en: [Kramers-Kronig relations]
-  home: F4/02-contour
+  home: F4/02-contour/06-ctr-kramers-kronig
   prerequisites: [causal-response]
 - id: pulse-spectrum
   term:

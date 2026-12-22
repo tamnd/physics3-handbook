@@ -148,11 +148,11 @@ Divide @eq:jmp-contact-exact by $\pi\sqrt{m/k}$, and write $mg/(F_\mathrm{max} -
 :::
 
 ::: answer exr:jmp-beamon-altitude
-(a) $\qty{3.0}{cm}$. (b) $\qty{3.3}{cm}$. (c) $\qty{8.84}{m}$; the two effects explain $\qty{6.3}{cm}$, about 11 percent of the gain.
+(a) $\qty{2.8}{cm}$. (b) $\qty{3.6}{cm}$. (c) $\qty{8.84}{m}$; the two effects explain $\qty{6.4}{cm}$, about 12 percent of the gain.
 :::
 
 ::: solution exr:jmp-beamon-altitude
-(a) At sea level the same flight would reach $\qty{8.90}{m} \times \qty{9.777}{m/s^2}/\const{g} = \qty{8.870}{m}$, so the lower $g$ added $\qty{2.99}{cm}$. (b) In Mexico City the air took $2 \times 0.98/1.2 = 1.63$ percent of the range. At sea level it would take 2 percent, so the jump would be $\qty{8.870}{m} \times 0.98/0.9837 = \qty{8.837}{m}$. The thinner air added $\qty{3.3}{cm}$. (c) At sea level the jump would have been about $\qty{8.84}{m}$, still $\qty{0.49}{m}$ beyond the old record of $\qty{8.35}{m}$. The two effects explain $\qty{6.3}{cm}$ of the $\qty{0.55}{m}$, about 11 percent. The model leaves out the faster run-up that the thin air allows, the wind and the shape of the jumper, and the value of 2 percent is itself a model value.
+(a) At sea level the same flight would reach $\qty{8.90}{m} \times \qty{9.779}{m/s^2}/\const{g} = \qty{8.872}{m}$, so the lower $g$ added $\qty{2.8}{cm}$. (b) In Mexico City the air took $2 \times 0.982/1.225 = 1.60$ percent of the range. At sea level it would take 2 percent, so the jump would be $\qty{8.872}{m} \times 0.98/0.9840 = \qty{8.836}{m}$. The thinner air added $\qty{3.6}{cm}$. (c) At sea level the jump would have been about $\qty{8.84}{m}$, still $\qty{0.49}{m}$ beyond the old record of $\qty{8.35}{m}$. The two effects explain $\qty{8.90}{m} - \qty{8.836}{m} = \qty{6.4}{cm}$ of the $\qty{0.55}{m}$, about 12 percent. The model leaves out the faster run-up that the thin air allows, the wind and the shape of the jumper, and the value of 2 percent is itself a model value. Most of the change in $g$ comes from the latitude, not from the height: at sea level at $19^\circ$ north the normal gravity is already $\qty{9.786}{m/s^2}$.
 :::
 
 ::: answer exr:jmp-arch-trunk

@@ -1,5 +1,5 @@
 source: content/T1-thermal-physics/volume.yaml
-source_hash: "d6172936"
+source_hash: "e3f30c6c"
 translator: agent
 reviewed_by: ""
 code: T1
@@ -9,8 +9,8 @@ description: >-
 slug: thermal-physics
 level: undergraduate
 year: 2
-budget: 380
-# The budget of the plan, docs/plan/volumes/T1.md: chapters of 346 pages and an apparatus of 34 pages. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+budget: 390
+# The budget of the plan, docs/plan/volumes/T1.md: chapters of 356 pages and an apparatus of 34 pages. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build: chapter 1 has 40 pages, from 39 in the draft build of 2026-12-22.
 prerequisites: [M1]
 math3: [N2, P1]
 units: SI

@@ -237,8 +237,26 @@
     vi: ống nhân quang điện
   forms:
     en: [photomultipliers]
-  home: Q1/04-photoelectric-effect/06-pho-applications
+  home: Q1/04-photoelectric-effect/05-pho-photons
   prerequisites: [photoelectric-effect]
+- id: contact-potential
+  term:
+    en: contact potential
+    vi: hiệu điện thế tiếp xúc
+  home: Q1/04-photoelectric-effect/04-pho-millikan
+  prerequisites: [work-function]
+- id: quantum-efficiency
+  term:
+    en: quantum efficiency
+    vi: hiệu suất lượng tử
+  home: Q1/04-photoelectric-effect/05-pho-photons
+  prerequisites: [photon, photoelectric-effect]
+- id: turn-on-voltage
+  term:
+    en: turn-on voltage
+    vi: điện áp mở
+  home: Q1/04-photoelectric-effect/07-pho-led-lab
+  prerequisites: [photon]
 - id: x-ray
   term:
     en: X-ray

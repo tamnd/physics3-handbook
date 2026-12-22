@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-exr-lab-cal.py in Vietnamese.
+'$\text{rest}$': '$\text{nghỉ}$'
+'$\text{walk}$': '$\text{đi bộ}$'
+? 'A graph of the metabolic power in watts, from 0 to 500, against the heart rate per minute, from 60 to 130. A straight line rises through two solid dots: rest at 68 per minute and 81 watts, and walk at 112 per minute and 390 watts. Two hollow dots on the line, beyond the walk, are labelled 0.20 metre at 114 per minute and 404 watts, and 0.25 metre at 124 per minute and 475 watts.'
+: 'Một đồ thị của công suất chuyển hoá tính bằng oát, từ 0 tới 500, theo nhịp tim mỗi phút, từ 60 tới 130. Một đường thẳng đi lên qua hai chấm đặc: nghỉ ở 68 mỗi phút và 81 oát, và đi bộ ở 112 mỗi phút và 390 oát. Hai chấm rỗng trên đường, sau điểm đi bộ, được ghi 0,20 mét ở 114 mỗi phút và 404 oát, và 0,25 mét ở 124 mỗi phút và 475 oát.'

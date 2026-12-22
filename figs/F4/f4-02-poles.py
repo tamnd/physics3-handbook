@@ -47,7 +47,9 @@ ALT = ("(a) A plane with axes x and y and dots at i and minus i. Small closed cu
 def poles(a, b):
     box = (-2.0, 2.0, -2.0, 2.0)
     a.view(-2.3, 2.6, -2.3, 2.5)
-    zaxes(a, -2.1, 2.1, -2.1, 2.1, xticks=[-1, 1], yticks=[])
+    zaxes(a, -2.1, 2.1, -2.1, 2.1, xticks=[-1, 1], yticks=[], xticklabels=["", ""])
+    a.label((-1.0, 0.0), "-1", pos="below left", gap=3)      # outside the level 0.5, which passes through -1 and 1
+    a.label((1.0, 0.0), "1", pos="below right", gap=3)
     for lev in LEVELS:
         for pts in ph.contour(mod, box, 1 / lev, n=260):
             a.path(pts, color="ink", width=style.VECTOR)

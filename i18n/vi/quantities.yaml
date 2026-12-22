@@ -742,3 +742,25 @@ rise of the top ball of a stack: độ cao nảy lên của quả bóng trên c�
 speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
 time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
 coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên
+energy factor of nutrient i, the food energy of each gram: hệ số năng lượng của chất dinh dưỡng i, năng lượng thực phẩm của mỗi gam
+age of a person: tuổi của một người
+constant for the sex in the formula of the basal rate: hằng số theo giới tính trong công thức của mức chuyển hoá cơ bản
+MET value of an activity: giá trị MET của một hoạt động
+muscle efficiency: hiệu suất của cơ
+Froude number of a walk: số Froude của một bước đi
+temperature, a mean of the skin and the walls: nhiệt độ, trung bình của da và tường
+temperature of the skin: nhiệt độ của da
+temperature of the air: nhiệt độ của không khí
+temperature of the walls: nhiệt độ của tường
+wind chill: chỉ số gió lạnh
+convective heat transfer coefficient: hệ số truyền nhiệt đối lưu
+radiative heat transfer coefficient: hệ số truyền nhiệt bức xạ
+emissivity of the skin: độ phát xạ của da
+latent heat of evaporation of water: nhiệt hoá hơi riêng của nước
+thermal resistance of the clothes: nhiệt trở của quần áo
+air temperature in degrees Celsius, as a pure number: nhiệt độ không khí theo độ C, dưới dạng một số thuần
+wind speed at 10 m in kilometres per hour, as a pure number: tốc độ gió ở độ cao 10 m theo kilômét trên giờ, dưới dạng một số thuần
+pressure of the blood: áp suất của máu
+volume flow rate, the cardiac output: lưu lượng thể tích, cung lượng tim
+respiratory quotient: thương số hô hấp
+energy set free by each litre of oxygen: năng lượng giải phóng bởi mỗi lít oxi

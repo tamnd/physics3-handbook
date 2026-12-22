@@ -1,0 +1,21 @@
+sex,category,limit_kg,total_kg,kind,athlete,nation,date,place
+M,55,55,294,record,Om Yun-chol,PRK,2019-09-18,Pattaya
+M,61,61,318,record,Li Fabin,CHN,2019-09-19,Pattaya
+M,67,67,339,record,Chen Lijun,CHN,2019-04-21,Ningbo
+M,73,73,365,record,Rizki Juniansyah,INA,2024-04-04,Phuket
+M,81,81,378,record,Lü Xiaojun,CHN,2019-09-22,Pattaya
+M,89,89,405,record,Karlos Nasar,BUL,2024-12-11,Manama
+M,96,96,417,record,Karlos Nasar,BUL,2025-04-19,Chisinau
+M,102,102,413,record,Liu Huanhua,CHN,2024-04-08,Phuket
+M,109,109,435,record,Simon Martirosyan,ARM,2018-11-09,Ashgabat
+M,+109,,492,record,Lasha Talakhadze,GEO,2021-12-17,Tashkent
+W,45,45,200,record,Zhao Jinhong,CHN,2024-12-06,Manama
+W,49,49,221,record,Ri Song-gum,PRK,2024-04-01,Phuket
+W,55,55,234,record,Kang Hyon-gyong,PRK,2024-04-02,Phuket
+W,59,59,249,record,Kim Il-gyong,PRK,2024-12-09,Manama
+W,64,64,264,record,Ri Suk,PRK,2024-12-10,Manama
+W,71,71,276,record,Song Kuk-hyang,PRK,2025-05-13,Jiangshan
+W,76,76,279,record,Liao Guifang,CHN,2025-05-13,Jiangshan
+W,81,81,284,record,Liang Xiaomei,CHN,2023-12-12,Doha
+W,87,87,294,standard,,,,
+W,+87,,335,record,Li Wenwen,CHN,2021-04-25,Tashkent
