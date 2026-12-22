@@ -40,6 +40,20 @@ title: Solutions
 4. By @eq:ctr-cos-integral with $a = 1$ and $k = 1$: $\pi/e = 1.155727$.
 :::
 
+::: answer chk:ctr-response
+1. For $\gamma = \qty{3}{s^{-1}}$, $\omega_\mathrm{d} = \sqrt{25 - 9} = 4$, and the poles are $\pm 4 + 3i$ in $\unit{s^{-1}}$. For $\gamma = \qty{13}{s^{-1}}$ they are $i(13 \pm \sqrt{169 - 25}) = i(13 \pm 12)$, so $i$ and $25i$ in $\unit{s^{-1}}$. All four are in the upper half plane.
+2. No. A causal response is analytic in the lower half plane, and $2 - 0.1i$ lies there. In the convention $e^{-i\omega t}$ it could be.
+3. For $t < 0$, at $\omega = u - iv$ with $v > 0$, $|e^{i\omega t}| = e^{vt} \le 1$, and $|\chi|$ falls as $1/R^2$ on the half circle of radius $R$, so its part is at most $\pi R$ times a quantity of the order of $1/R^2$, which goes to zero. For $t > 0$, $|e^{i\omega t}| = e^{vt}$ grows without bound in the lower half plane, and the part of the half circle does not go to zero.
+4. The one with the poles farther out has twice the damping rate, so its swing dies twice as fast. Its poles are also closer to the imaginary axis, since $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2}$, so it swings a little more slowly.
+:::
+
+::: answer chk:ctr-kramers-kronig
+1. $[\ln|x - 1|]_0^3 = \ln 2 - \ln 1 = \ln 2 = 0.693147$: the parts from $0$ to $1 - \varepsilon$ and from $1 + \varepsilon$ to $2$ cancel, and $\int_2^3$ is left.
+2. Above 1, since the weight $1/(\omega_1^2 - \omega^2)$ of a line at $\omega_1$ above $\omega$ is positive. It grows toward the blue, since the weight grows as $\omega$ comes closer to $\omega_1$.
+3. At $\omega = \omega_0$, $\chi' = 0$ and $\chi'' = 2\gamma\omega_0/(m \cdot 4\gamma^2\omega_0^2) = 1/(2m\gamma\omega_0) = \qty{0.5}{m/N}$. Then $\bar P = (\omega_0/2)\,\chi''|\tilde F|^2 = 2.5 \times 0.5 \times 0.01\ \unit{W} = \qty{0.0125}{W}$.
+4. The peak value $1/(2m\gamma\omega_0)$ halves, and the line becomes twice as wide. Far from the line $\chi'$ does not change: by @eq:ctr-narrow-line it depends only on the strength $S$.
+:::
+
 ## Exercises
 
 ::: answer exr:ctr-predict-check
