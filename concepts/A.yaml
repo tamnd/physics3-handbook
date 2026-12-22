@@ -505,17 +505,20 @@
 - id: solar-constant
   term:
     en: solar constant
-  home: A1/07-the-sun-as-a-star
+    vi: hằng số mặt trời
+  home: A1/07-the-sun-as-a-star/01-str-solar-constant
   prerequisites: [radiative-flux, astronomical-unit]
 - id: effective-temperature
   term:
     en: effective temperature
-  home: A1/07-the-sun-as-a-star
+    vi: nhiệt độ hiệu dụng
+  home: A1/07-the-sun-as-a-star/02-str-size-mass-temp
   prerequisites: [luminosity, temperature]
 - id: kelvin-helmholtz-time
   term:
     en: Kelvin-Helmholtz time
-  home: A1/07-the-sun-as-a-star
+    vi: thời gian Kelvin-Helmholtz
+  home: A1/07-the-sun-as-a-star/03-str-energy-source
   prerequisites: [luminosity, gravitational-potential-energy]
 - id: proton-proton-chain
   term:
