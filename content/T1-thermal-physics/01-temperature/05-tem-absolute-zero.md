@@ -39,14 +39,14 @@ $$ 0.3 \times \sqrt{10.2^2 + 7.5^2} = 3.8 $$
 kelvins. So the jar gives $\theta_0 = -273 \pm 4$ °C. The extrapolation is long: the line runs 273 kelvins past readings that span 100. A small error in the slope becomes a large error at zero. @fig:tem-jar-extrapolate shows the band of lines that the readings allow. The lab of part 2 uses more readings to narrow it.
 
 ::: figure fig:tem-jar-extrapolate {fig=t1-01-jar-extrapolate width=0.8}
-The two readings of @ex:tem-jar-zero with error bars of \qty{0.3}{kPa}, the line through them and the band of lines that the error bars allow. The band meets zero pressure between about \qty{-277}{°C} and \qty{-269}{°C}. Simulated readings.
+The two readings of @ex:tem-jar-zero with error bars of \qty{0.3}{kPa}, the line through them and the steepest and the shallowest lines that pass through the error bars. The steepest line meets zero pressure at about \qty{-268}{°C} and the shallowest at about \qty{-279}{°C}. Simulated readings.
 :::
 
 ## Kelvin's scale
 
 In 1848 William Thomson, later Lord Kelvin, proposed a scale with its zero at the point where the line of the air thermometer meets zero pressure [@thomson1848]. With Regnault's factor of 1.366, that point was at $-100/0.366$, about \qty{-273}{°C}. Thomson did not want a scale tied to air. He built his scale on the efficiency of a perfect engine, as Chapter 7 does, and in the 1850s he and Joule showed that it agrees with the air thermometer to within a small correction. The temperature of the rest of this book is Thomson's.
 
-The unit of that scale has had three definitions. In 1954 the 10th General Conference on Weights and Measures fixed the temperature of the triple point of water at exactly \qty{273.16}{K}. The number made one step of the new scale equal to one step of the Celsius scale, which was then set by melting ice and boiling water. In 1967 the unit got its present name, the kelvin, with the symbol K and no degree sign. Since 20 May 2019 the kelvin rests on a constant of nature: the Boltzmann constant has the exact value $k_\mathrm{B} = \const{k_B}$ [@bipm2019]. A kelvin is the change of temperature that changes the thermal energy $k_\mathrm{B} T$ by the value of $k_\mathrm{B}$ in joules. Part 2 of this chapter explains what that energy is. The triple point of water is now a measured value, $273.16$ K with an uncertainty of about \qty{0.1}{mK}.
+The unit of that scale has had three definitions. In 1954 the 10th General Conference on Weights and Measures fixed the temperature of the triple point of water at exactly \qty{273.16}{K}. The number made one step of the new scale equal to one step of the Celsius scale, which was then set by melting ice and boiling water. In 1967 the unit got its present name, the kelvin, with the symbol K and no degree sign. Since 20 May 2019 the kelvin rests on a constant of nature: the Boltzmann constant has the exact value $k_\mathrm{B} = \const{k_B}$ [@bipm2019]. A kelvin is the change of temperature that changes the thermal energy $k_\mathrm{B} T$ by the value of $k_\mathrm{B}$ in joules. Part 2 of this chapter explains what that energy is. The triple point of water is now a measured value, \qty{273.16}{K} with an uncertainty of about \qty{0.1}{mK}.
 
 The Celsius scale today is defined from the kelvin, not from ice and boiling water.
 

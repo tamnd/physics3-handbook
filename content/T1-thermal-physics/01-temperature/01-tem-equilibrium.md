@@ -23,7 +23,7 @@ Take two bodies, each in a state that does not change while nothing touches it. 
 The changes depend on the wall between the bodies. A thin sheet of copper lets them happen fast. A thick sheet of foam plastic slows them down a great deal, and the double wall of a vacuum flask, with a vacuum between two silvered glass walls, slows them down so much that a hot drink stays hot for a day. Physics gives a name to the two ideal limits. A *diathermal* wall lets the states of the bodies on its two sides change in this way, with no work and no matter crossing it. An *adiabatic* wall does not: two bodies on its two sides keep their states, whatever they are, as long as nothing does work on them. @fig:tem-walls compares the two.
 
 ::: figure fig:tem-walls {fig=t1-01-walls width=1}
-Two bodies in contact through two kinds of wall, drawn with the reading of a gauge on each body against time. (a) Through a diathermal wall the readings of the two bodies change until they stop together. (b) Through an adiabatic wall each reading stays where it started. The readings are simulated, in arbitrary units.
+Two bodies in contact through two kinds of wall, drawn with the reading of a gauge on each body against time. (a) Through a diathermal wall the readings of the two bodies change until they stop together. (b) Through an adiabatic wall each reading stays where it started. Simulated readings, in arbitrary units.
 :::
 
 What crosses a diathermal wall is energy. M1 met energy that moves when a force does work. Here energy moves with no force moving anything that you can see, and Chapter 3 gives that energy its name, heat. This chapter needs only the result: the changes stop.
@@ -45,7 +45,7 @@ $$ \Delta T = \Delta T_0\, \mathrm{e}^{-t/\tau} , $$ {#eq:tem-lag}
 where $\Delta T_0$ is the difference at the start and $\tau$ is the time constant of the probe. In a time $\tau$ the difference falls to $1/\mathrm{e} = 0.37$ of its value, in $3\tau$ to $0.05$ and in $5\tau$ to $0.007$. @fig:tem-probe-lag shows readings of this kind. The time constant depends on the probe and on the water around it. A thin wire in stirred water may have $\tau$ of a fraction of a second, and a thick glass thermometer in still air a minute or more.
 
 ::: figure fig:tem-probe-lag {fig=t1-01-probe-lag width=0.8 interactive=tem-probe-lag}
-The reading of a probe with a time constant of \qty{4}{s}, moved from air at \qty{20}{°C} into stirred water at \qty{80}{°C} at the time zero. The reading reaches \qty{79.9}{°C} after \qty{26}{s}. The dashed line marks the time constant, when the reading has gone 63 % of the way. The readings are simulated.
+The reading of a probe with a time constant of \qty{4}{s}, moved from air at \qty{20}{°C} into stirred water at \qty{80}{°C} at the time zero. The reading reaches \qty{79.9}{°C} after \qty{26}{s}. The dashed line marks the time constant, when the reading has gone 63 % of the way. Simulated readings.
 :::
 
 ::: example ex:tem-probe-lag (When to read a probe)

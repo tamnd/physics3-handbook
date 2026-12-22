@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-01-walls.py in Vietnamese.
+'$\text{reading}$': '$\text{số chỉ}$'
+'(a)~diathermal wall': '(a)~thành truyền nhiệt'
+'(b)~adiabatic wall': '(b)~thành đoạn nhiệt'
+'Simulated readings. Two panels, each with a sketch of two boxes A and B side by side and a graph below. (a) The boxes share a thin wall. The reading of A starts at 80 and falls, the reading of B starts at 20 and rises, and both level off together at 50. (b) The boxes are separated by a thick insulating wall. The two readings stay flat, at 80 and at 20.': 'Số đọc mô phỏng. Hai hình, mỗi hình có phác họa hai hộp A và B cạnh nhau và một đồ thị bên dưới. (a) Hai hộp chung một thành mỏng. Số chỉ của A bắt đầu ở 80 và giảm, số chỉ của B bắt đầu ở 20 và tăng, và cả hai cùng ổn định tại 50. (b) Hai hộp được ngăn bằng một thành cách nhiệt dày. Hai số chỉ giữ nằm ngang, ở 80 và ở 20.'

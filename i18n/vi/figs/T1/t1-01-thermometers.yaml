@@ -1,0 +1,11 @@
+# The labels of figs/T1/t1-01-thermometers.py in Vietnamese.
+'(a)~liquid in glass': '(a)~chất lỏng trong ống thủy tinh'
+'coil': 'cuộn dây'
+'(b)~platinum': '(b)~bạch kim'
+'hot end': 'đầu nóng'
+'chromel': 'cromen'
+'alumel': 'alumen'
+'(c)~type K': '(c)~loại K'
+'bead': 'hạt'
+'(d)~thermistor': '(d)~điện trở nhiệt'
+'Four sketches. (a) A glass thermometer: a bulb at the bottom and a thin bore above it, with a column of liquid of length L marked by a brace. (b) A platinum sensor: a thin sheath with a coil of wire at its lower tip and two leads at the top, marked R. (c) A thermocouple: two wires of different metals joined at a dot at the bottom, the hot end, and their free ends at the top going to a meter that reads the voltage U. (d) A thermistor: a small bead with two leads, marked R.': 'Bốn hình phác. (a) Một nhiệt kế thủy tinh: một bầu ở dưới và một ống mao dẫn mảnh ở trên, với một cột chất lỏng có chiều dài L đánh dấu bằng một dấu ngoặc. (b) Một cảm biến bạch kim: một vỏ mảnh với một cuộn dây ở đầu dưới và hai dây dẫn ở trên, ghi R. (c) Một cặp nhiệt điện: hai dây của hai kim loại khác nhau nối tại một chấm ở dưới, đầu nóng, và các đầu tự do của chúng ở trên đi tới một máy đo chỉ hiệu điện thế U. (d) Một điện trở nhiệt: một hạt nhỏ với hai dây dẫn, ghi R.'

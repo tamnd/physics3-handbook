@@ -14,7 +14,7 @@ title: Solutions
 
 ::: answer chk:tem-equilibrium
 1. Both are at the temperature of the room. The tile carries energy away from the foot faster than the carpet, so the skin cools faster, and the nerves report cold.
-2. It is close to an adiabatic wall, but not quite one. A hot drink stays hot for hours, so little energy crosses the wall; over a day the drink cools, so some does.
+2. It is close to an adiabatic wall, but it is not one. A hot drink stays hot for hours, so little energy crosses the wall; over a day the drink cools, so some does.
 3. The copper sheet is a diathermal wall, and neither body changed, so the two bodies are in thermal equilibrium with each other.
 4. The difference falls to 5 % when $\mathrm{e}^{-t/\tau} = 0.05$, at $t = \tau \ln 20 = 2 \times 3.0 = 6.0$ s.
 :::
@@ -50,53 +50,105 @@ title: Solutions
 ## Exercises
 
 ::: answer exr:tem-predict-check
+(a) and (b) Your own values. (c) No: the pressure of a gas cannot be negative.
+:::
+
+::: solution exr:tem-predict-check
 (a) and (b) depend on your answer. A guess within 4 kelvins of \qty{-273.2}{°C} lies inside the uncertainty. (c) The pressure of a gas is the force of its molecules on the walls, and it cannot be negative. So the line cannot go below zero pressure, and no gas can be colder than the point where it meets zero. A real gas condenses before it gets there.
 :::
 
 ::: answer exr:tem-probe-two
+(a) $\tau = 4.55$ s. (b) 29.1 s.
+:::
+
+::: solution exr:tem-probe-two
 (a) The difference falls from \qty{60.0}{K} to \qty{20.0}{K} in \qty{5.0}{s}, a factor of 3. So $\mathrm{e}^{-5.0/\tau} = 1/3$, and $\tau = 5.0/\ln 3 = 4.55$ s. (b) The difference must fall by a factor of 600, which takes $\tau \ln 600 = 4.55 \times 6.40 = 29.1$ s.
 :::
 
 ::: answer exr:tem-fever
+(a) About \qty{36.4}{°C}. (b) About 96 s. (c) It computes the end value from the first readings.
+:::
+
+::: solution exr:tem-fever
 (a) The start difference is \qty{12}{K}. After \qty{60}{s}, three time constants, it is $12\,\mathrm{e}^{-3} = 0.60$ K. The thermometer reads about \qty{36.4}{°C}. (b) $20 \ln(12/0.1) = 20 \ln 120 = 96$ s, about a minute and a half. (c) An electronic thermometer fits the exponential to the readings of the first seconds and computes its end value, so it does not need to wait for the probe.
 :::
 
 ::: answer exr:tem-not-equal
+A is not in equilibrium with C.
+:::
+
+::: solution exr:tem-not-equal
 Suppose that A were in equilibrium with C. B is in equilibrium with A, and by symmetry so is C. Then B and C are each in equilibrium with the third body A, and by the zeroth law they are in equilibrium with each other. That contradicts the statement that B is not in equilibrium with C. So A is not in equilibrium with C.
 :::
 
 ::: answer exr:tem-column
+(a) 12.0, 172.0 and 60.0 mm. (b) 30.0. (c) 86.0 degrees Fahrenheit.
+:::
+
+::: solution exr:tem-column
 (a) The column is \qty{12.0}{mm} in melting ice, \qty{172.0}{mm} in boiling water and \qty{60.0}{mm} in the bath. (b) $(60.0 - 12.0)/(172.0 - 12.0) \times 100 = 48.0/160.0 \times 100 = 30.0$. (c) $1.8 \times 30.0 + 32 = 86.0$ degrees Fahrenheit.
 :::
 
 ::: answer exr:tem-pt-room
+(a) \qty{20.23}{°C}. (b) \qty{19.99}{°C}. (c) The straight line reads \qty{0.24}{K} high.
+:::
+
+::: solution exr:tem-pt-room
 (a) $(107.790 - 100.000)/38.506 \times 100 = 20.23$ °C. (b) Solve $1 + A\theta + B\theta^2 = 1.07790$ for $\theta$, with the root near 20: $\theta = 19.99$ °C. The sensor is at \qty{20.0}{°C}. (c) The straight line reads \qty{0.24}{K} high. At \qty{50}{°C} it read \qty{0.37}{K} high. The difference is largest in the middle of the range and zero at the fixed points.
 :::
 
 ::: answer exr:tem-thermistor
+(a) 33.62 and 0.698 kilohms. (b) 5.99 kilohms. (c) 83.9 and 44.5.
+:::
+
+::: solution exr:tem-thermistor
 (a) In melting ice, $R = 10.00 \times \exp(3950 \times (1/273.15 - 1/298.15)) = 33.62$ kilohms. In boiling water, $R = 0.698$ kilohms. (b) At \qty{310.15}{K}, $R = 5.99$ kilohms. (c) On the straight-line scale of the resistance: $(5.99 - 33.62)/(0.698 - 33.62) \times 100 = 83.9$. On the scale of the logarithm: $(\ln 5.99 - \ln 33.62)/(\ln 0.698 - \ln 33.62) \times 100 = 44.5$. Neither is near 37. A thermistor is calibrated against a curve, never on a two-point scale.
 :::
 
 ::: answer exr:tem-agree
+(a) $-40$. (b) \qty{574.59}{K}.
+:::
+
+::: solution exr:tem-agree
 (a) Set $1.8\,\theta + 32 = \theta$, which gives $\theta = -40$: minus forty is the same on both scales. (b) A kelvin reading $T$ is $1.8\,(T - 273.15) + 32$ in Fahrenheit. Setting this equal to $T$ gives $0.8\,T = 459.67$, so $T = 574.59$ K, which is \qty{301.44}{°C}.
 :::
 
 ::: answer exr:tem-bath-data
+(a) $T^* = 302.9135 + 0.002645\,p_\mathrm{tp}$. (b) \qty{302.914}{K}, with an uncertainty of \qty{0.003}{K}. (c) Yes.
+:::
+
+::: solution exr:tem-bath-data
 (a) The least-squares line is $T^* = 302.9135 + 0.002645\,p_\mathrm{tp}$, with $T^*$ in kelvins and $p_\mathrm{tp}$ in kilopascals. (b) The value at zero filling is \qty{302.914}{K}. The scatter of the points about the line is \qty{0.002}{K}, which gives an uncertainty of \qty{0.003}{K} on the value at zero. (c) Yes: \qty{302.9146}{K} lies well inside the uncertainty.
 :::
 
 ::: answer exr:tem-co2
+(a) \qty{373.151}{K}. (b) Below about \qty{0.8}{kPa}. (c) Helium.
+:::
+
+::: solution exr:tem-co2
 (a) The slope is $(374.415 - 373.783)/50 = 0.01264$ kelvins for each kilopascal, and the line reaches $373.783 - 50 \times 0.01264 = 373.151$ K at zero filling. (b) The error is $0.01264$ kelvins for each kilopascal of filling, so a filling below about \qty{0.8}{kPa} gives an error below \qty{0.01}{K}. At such a low pressure the gauge must read to a few pascals. (c) Helium has the smallest slope of all, so a moderate filling of helium already reads close to the limit, and the gauge can work at a pressure where it is accurate. Helium also stays a gas down to a few kelvins.
 :::
 
 ::: answer exr:tem-freezer
+\qty{88.2}{kPa}, and a force of about \qty{65}{N} on the lid.
+:::
+
+::: solution exr:tem-freezer
 At a fixed volume the pressure is proportional to $T$: $101.3 \times 255.15/293.15 = 88.2$ kPa. The air outside presses on the lid with \qty{101.3}{kPa}, and the air inside with only \qty{88.2}{kPa}. On a lid of \qty{50}{cm^2} the difference is a force of about \qty{65}{N}.
 :::
 
 ::: answer exr:tem-twice
+\qty{293.15}{°C}.
+:::
+
+::: solution exr:tem-twice
 The pressure doubles when the temperature in kelvins doubles: from \qty{283.15}{K} to \qty{566.3}{K}, which is \qty{293.15}{°C}. A ratio of temperatures means something on the kelvin scale only, and \qty{20}{°C} is warmer than \qty{10}{°C} by 3.5 %, not by a factor of 2.
 :::
 
 ::: answer exr:tem-its90
+\qty{-38.8344}{°C} and $-37.90$ degrees Fahrenheit.
+:::
+
+::: solution exr:tem-its90
 $234.3156 - 273.15 = -38.8344$ degrees Celsius, and $1.8 \times (-38.8344) + 32 = -37.90$ degrees Fahrenheit. A mercury thermometer freezes at about \qty{-39}{°C}, and an Arctic winter is often colder than that. Thermometers for the cold use alcohol, which freezes at about \qty{-114}{°C}.
 :::

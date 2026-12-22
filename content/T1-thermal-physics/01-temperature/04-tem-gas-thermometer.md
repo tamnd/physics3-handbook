@@ -18,7 +18,7 @@ where the number $T_\mathrm{tp}$ is a choice, made so that one step of the scale
 
 ## Every gas, every filling
 
-Now do the test that @sec:tem-thermometers did for platinum and the thermocouple. Fill the bulb with nitrogen to the pressure $p_\mathrm{tp} = \qty{100}{kPa}$ at the triple point and put it in boiling water at one standard atmosphere. Then do the same with other gases, and with less gas in the bulb, so that $p_\mathrm{tp}$ is 50 or \qty{25}{kPa}. The table gives the readings $T^*$. They are computed from the measured second virial coefficients of the gases, which Chapter 13 explains [@dymond1980]; a careful gas thermometer gives the same numbers.
+Now do the test that @sec:tem-thermometers did for platinum and the thermocouple. Fill the bulb with nitrogen to the pressure $p_\mathrm{tp} = \qty{100}{kPa}$ at the triple point and put it in a stirred bath of oil held at a steady temperature near \qty{100}{°C}. Then do the same with other gases, and with less gas in the bulb, so that $p_\mathrm{tp}$ is 50 or \qty{25}{kPa}. The table gives the readings $T^*$. They are computed from the measured second virial coefficients of the gases, which Chapter 13 explains [@dymond1980]; a careful gas thermometer gives the same numbers.
 
 | Gas | $p_\mathrm{tp} = \qty{100}{kPa}$ | $p_\mathrm{tp} = \qty{50}{kPa}$ | $p_\mathrm{tp} = \qty{25}{kPa}$ |
 | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Now do the test that @sec:tem-thermometers did for platinum and the thermocouple
 The readings depend on the gas, as the readings of the other thermometers depend on the substance. But two things are new. The differences are small: nitrogen and helium differ by \qty{0.28}{K} at \qty{100}{kPa}, while platinum and the thermocouple differed by a kelvin. And the differences shrink as the filling falls. Halve the filling, and each reading moves about halfway to a common value. @fig:tem-gas-limit plots the readings against the filling: each gas lies on a straight line, and all the lines meet at zero filling, at \qty{373.15}{K}.
 
 ::: figure fig:tem-gas-limit {fig=t1-01-gas-limit width=0.8 interactive=tem-gas-limit}
-The reading $T^*$ of a constant-volume gas thermometer in boiling water at one standard atmosphere, against the pressure $p_\mathrm{tp}$ of the filling at the triple point, for five gases. The lines meet at zero filling at \qty{373.15}{K}, the ideal-gas temperature of the bath. The readings are computed from the second virial coefficients of the gases.
+The reading $T^*$ of a constant-volume gas thermometer in a bath of oil near \qty{100}{°C}, against the pressure $p_\mathrm{tp}$ of the filling at the triple point, for five gases. The lines meet at zero filling at \qty{373.15}{K}, the ideal-gas temperature of the bath. The readings are computed from the second virial coefficients of the gases.
 :::
 
 The reason is in the molecules. In a gas at low pressure the molecules are far apart, and they spend almost all their time in flight between collisions. What each kind of molecule does when it meets another, which is where helium and carbon dioxide differ, counts less and less as the gas thins out. In the limit the pressure depends only on the number of molecules and on the temperature, as Chapter 2 shows, and not on what the molecules are.
@@ -43,7 +43,7 @@ A constant-volume gas thermometer of nitrogen reads the pressure $p_{\mathrm{tp}
 $$ T_1 = T_\mathrm{tp} \frac{p_1}{p_{\mathrm{tp},1}} = \qty{373.424}{K} , \qquad T_2 = T_\mathrm{tp} \frac{p_2}{p_{\mathrm{tp},2}} = \qty{373.287}{K} . $$
 *The limit.* The reading falls along a straight line as the filling falls. The second filling is half of the first, so the line falls from $T_1$ to $T_2$ over half the way to zero, and the value at zero is lower by the same step again:
 $$ T = 2 T_2 - T_1 = \qty{373.150}{K} . $$
-*Check.* The bath is boiling water at one standard atmosphere, and on the ideal-gas scale its temperature is \qty{373.15}{K}. The thermometer at a filling of \qty{100}{kPa} was \qty{0.27}{K} too high. A second filling of a lower pressure is the way that national laboratories correct a gas thermometer.
+*Check.* The nitrogen readings of the table are those of a bath at \qty{373.15}{K} on the ideal-gas scale, and the limit gives that temperature back. The thermometer at a filling of \qty{100}{kPa} was \qty{0.27}{K} too high. A second filling of a lower pressure is the way that national laboratories correct a gas thermometer.
 :::
 
 ## The ideal-gas temperature scale
