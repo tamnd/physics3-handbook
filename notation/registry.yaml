@@ -399,6 +399,9 @@ symbols:
         meaning: a reading of an instrument
       - scope: B1/03-bounces-and-collisions
         meaning: 'the mass ratio $m/M$'
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the radius of a track'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of the front wheel with its tyre
@@ -1120,6 +1123,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the distance from the card to the disc'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the spin angular momentum of the front wheel
@@ -2032,6 +2038,9 @@ symbols:
         meaning: the angle about the z axis in polar, cylindrical and spherical coordinates
       - scope: F3/07-line-surface
         meaning: 'a potential, with $\mathbf{F} = \nabla\varphi$'
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the angle of the recoil electron'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -2092,6 +2101,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the modulus of Young'
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the energy of the photon before the collision'
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -2704,6 +2716,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the emissivity of the skin
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -2952,6 +2967,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the shift of Einstein's box
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the distance of the point of annihilation from the middle of the line'
   - latex: '\mathrm{d}x'
     macro: '\mathrm{d}x'
     meaning: the width of a strip in the limit
@@ -3069,6 +3087,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'a light time or a round-trip time'
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the difference of the arrival times of two photons'
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the rms duration of a pulse'
@@ -3991,6 +4012,10 @@ symbols:
     macro: 'u_\lambda'
     meaning: the energy of radiation per unit volume and unit wavelength
     volume: Q1
+    local:
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the standard uncertainty of the wavelength'
   - latex: 'B_\nu'
     macro: 'B_\nu'
     meaning: the power per unit area, unit frequency and unit solid angle
@@ -4012,6 +4037,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the second coefficient of the curve of a platinum sensor
+      # Q1 chapter 5, X-rays and the Compton effect
+      - scope: Q1/05-compton-effect
+        meaning: 'the magnetic field'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the second virial coefficient of a gas
@@ -4207,6 +4235,33 @@ symbols:
     macro: 'm_\mathrm{p}'
     meaning: 'the mass of a proton'
     volume: A1
+    local:
+      - scope: Q1
+        meaning: the mass of the proton
+  - latex: '\theta_n'
+    macro: '\theta_n'
+    meaning: 'the angle of the order $n$ of a grating, from the normal'
+    volume: Q1
+  - latex: 'D_n'
+    macro: 'D_n'
+    meaning: 'the distance between the two spots of the order $n$'
+    volume: Q1
+  - latex: 'n_\mathrm{p}'
+    macro: 'n_\mathrm{p}'
+    meaning: 'the refractive index of the plastic of a disc'
+    volume: Q1
+  - latex: 'u_d'
+    macro: 'u_d'
+    meaning: 'the standard uncertainty of the spacing $d$'
+    volume: Q1
+  - latex: 'u_D'
+    macro: 'u_D'
+    meaning: 'the standard uncertainty of a distance $D_n$'
+    volume: Q1
+  - latex: 'u_L'
+    macro: 'u_L'
+    meaning: 'the standard uncertainty of the distance $L$'
+    volume: Q1
   - latex: 'm_\alpha'
     macro: 'm_\alpha'
     meaning: 'the mass of a helium-4 nucleus'
@@ -4346,6 +4401,55 @@ symbols:
   - latex: '\sigma_{Z_0}'
     macro: '\sigma_{Z_0}'
     meaning: 'the standard error of $Z_0$'
+    volume: Q1
+  - latex: '\lambda'''
+    macro: '\lambda'''
+    meaning: 'the wavelength of the scattered photon'
+    volume: Q1
+  - latex: '\lambda_\mathrm{C}'
+    macro: '\lambda_\mathrm{C}'
+    meaning: 'the Compton wavelength of the electron, $h/(m_\mathrm{e}c)$'
+    concept: compton-wavelength
+    volume: Q1
+  - latex: '\mathbf{p}'
+    macro: '\mathbf{p}'
+    meaning: 'the momentum of the photon before the collision'
+    volume: Q1
+  - latex: '\mathbf{p}'''
+    macro: '\mathbf{p}'''
+    meaning: 'the momentum of the photon after the collision'
+    volume: Q1
+  - latex: '\mathbf{p}_\mathrm{e}'
+    macro: '\mathbf{p}_\mathrm{e}'
+    meaning: 'the momentum of the recoil electron'
+    volume: Q1
+  - latex: 'p_\mathrm{e}'
+    macro: 'p_\mathrm{e}'
+    meaning: 'the size of the momentum of the recoil electron'
+    volume: Q1
+  - latex: 'E'''
+    macro: 'E'''
+    meaning: 'the energy of the scattered photon'
+    volume: Q1
+  - latex: 'E_\mathrm{e}'
+    macro: 'E_\mathrm{e}'
+    meaning: 'the total energy of the recoil electron'
+    volume: Q1
+  - latex: 'm_\mathrm{e}'
+    macro: 'm_\mathrm{e}'
+    meaning: 'the mass of the electron'
+    volume: Q1
+  - latex: '\theta_\mathrm{B}'
+    macro: '\theta_\mathrm{B}'
+    meaning: 'the glancing angle of the unshifted peak'
+    volume: Q1
+  - latex: '\theta_\mathrm{B}'''
+    macro: '\theta_\mathrm{B}'''
+    meaning: 'the glancing angle of the shifted peak'
+    volume: Q1
+  - latex: 'E_\gamma'
+    macro: 'E_\gamma'
+    meaning: 'the energy of a gamma photon'
     volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
