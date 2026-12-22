@@ -46,7 +46,7 @@ $$ v_\mathrm{r} = c\,\frac{\Delta\lambda}{\lambda_0} = \const[4]{c} \times \frac
 
 Mọi vạch của một nguồn chuyển động đều dịch, nhưng vạch đỏ dịch nhiều nanômét hơn vạch lam. Một con số duy nhất dùng được cho tất cả: chia độ dịch của một vạch cho bước sóng khi đứng yên của nó. Tỉ số đó là **dịch chuyển đỏ** $z$ của nguồn:
 $$ z = \frac{\Delta\lambda}{\lambda_0} = \frac{\lambda - \lambda_0}{\lambda_0} . $$ {#eq:spc-redshift}
-Khi $v_\mathrm{r} \ll c$, @eq:spc-radial-velocity cho $z = v_\mathrm{r}/c$, nên $z$ phụ thuộc vào chuyển động chứ không phụ thuộc vào vạch: mọi vạch của nguồn có cùng $z$. Do đó độ dịch tính bằng nanômét tăng theo bước sóng, @fig:spc-redshift-comb. Nguồn lại gần có $z < 0$, gọi là dịch chuyển về phía lam.
+Khi $v_\mathrm{r} \ll c$, @eq:spc-radial-velocity cho $z = v_\mathrm{r}/c$, nên $z$ phụ thuộc vào chuyển động chứ không phụ thuộc vào vạch: mọi vạch của nguồn có cùng $z$. Do đó độ dịch tính bằng nanômét tăng theo bước sóng, @fig:spc-redshift-comb. Nguồn lại gần có $z < 0$, gọi là dịch chuyển xanh.
 
 ::: figure fig:spc-redshift-comb {fig=a1-05-redshift-comb width=1 interactive=spc-doppler}
 Bốn vạch Balmer của hiđrô khi đứng yên (trên) và với dịch chuyển đỏ $z = 0{,}02$ (dưới), với bước sóng của chúng trong không khí [@kramida2026]. Mỗi vạch dịch đi $z\lambda_0$: H$\delta$ dịch $\qty{8.2}{nm}$ còn H$\alpha$ dịch $\qty{13.1}{nm}$. Vạch càng đỏ thì độ dịch tính bằng nanômét càng lớn, nhưng $z$ như nhau cho cả bốn vạch.

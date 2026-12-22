@@ -46,7 +46,7 @@ IAU cố định điểm không của cấp sao tuyệt đối toàn phần vào
 
 Mẫu 10 parsec đếm mọi ngôi sao, sao lùn trắng, sao lùn nâu và hành tinh đã biết trong vòng 10 pc quanh Mặt Trời. Phiên bản năm 2021 của mẫu chứa 540 thiên thể trong 339 hệ [@reyle2021]. Nó là mẫu sao duy nhất gần như đầy đủ, nên nó cho biết mỗi loại sao phổ biến đến đâu. Nó cũng liệt kê các mục tiêu gần trong việc tìm kiếm hành tinh. Bộ dữ liệu của @fig:dst-neighbourhood và @fig:dst-absolute-apparent lấy từ phiên bản năm 2023 của nó, còn @fig:dst-census dùng phiên bản năm 2021.
 
-Hai camera đặt cách nhau một đường đáy đã biết tìm độ sâu bằng cùng tam giác như một thị sai. Độ dịch của một điểm giữa hai ảnh cho khoảng cách của nó, bằng đường đáy nhân tiêu cự tính bằng điểm ảnh rồi chia cho độ dịch [@szeliski2022]. Ngày nay việc hiệu chuẩn một camera theo cách của Zhang. Các ảnh chụp một mẫu phẳng đã biết kích thước từ vài hướng cho tiêu cự tính bằng điểm ảnh và độ méo của ống kính [@zhang2000]. Vật đã biết kích thước của thí nghiệm là trường hợp đơn giản nhất của cách này.
+Hai camera đặt cách nhau một đường đáy đã biết tìm độ sâu bằng cùng tam giác như một thị sai. Độ dịch của một điểm giữa hai ảnh cho khoảng cách của nó, bằng đường đáy nhân tiêu cự tính bằng điểm ảnh rồi chia cho độ dịch [@szeliski2022]. Ngày nay việc hiệu chuẩn một camera được làm theo cách của Zhang. Các ảnh chụp một mẫu phẳng đã biết kích thước từ vài hướng cho tiêu cự tính bằng điểm ảnh và độ méo của ống kính [@zhang2000]. Vật đã biết kích thước của thí nghiệm là trường hợp đơn giản nhất của cách này.
 
 ## Sách khác
 
