@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/07-the-sun-as-a-star/solutions.md
-source_hash: 40535e67
+source_hash: 0523fb81
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -40,6 +40,22 @@ reviewed_by: ""
 4. $t_\mathrm{KH} = GM^2/(RL)$ tỉ lệ nghịch với $L$, nên ngắn đi mười lần.
 5. Mỗi năm bán kính góc chỉ giảm $\qty{74}{m}/\qty{1}{au}$, tức $5 \times 10^{-10}$ radian hay $\qty{1e-4}{″}$. Sau một thế kỉ mới được $\qty{0.01}{″}$, quá nhỏ so với khả năng đo mép Mặt Trời của kính thiên văn thời ấy.
 6. $\Delta m = L_\odot / c^2 = \qty{3.828e26}{W} / (\const{c})^2 = \qty{4.26e9}{kg}$ mỗi giây, hơn bốn triệu tấn.
+:::
+
+::: answer chk:str-fusion
+1. Rào tỉ lệ với tích điện tích của hai hạt. Cacbon có sáu proton, nên ở cùng khoảng cách, thế năng đẩy lớn gấp sáu lần thế năng đẩy giữa hai proton.
+2. Bước đầu tiên, trong đó hai proton tạo thành deuteron. Một proton phải biến thành neutron, và chỉ lực yếu làm được việc đó.
+3. Bốn proton, và có hai neutrino thoát ra.
+4. $(4.0291 - 4.0015)/4.0291 = 0.0069$, tức 0,7 phần trăm.
+5. Thời gian sống tỉ lệ với $M/L$: $2/16 \times \qty{1.05e10}{yr} = \qty{1.3e9}{yr}$.
+:::
+
+::: answer chk:str-interior
+1. Mỗi lớp phải mang trọng lượng của tất cả các lớp phía trên. Lớp càng sâu thì càng có nhiều khí đè lên, nên áp suất tăng dần vào trong (@eq:str-hydrostatic).
+2. $P_\mathrm{c} \approx GM^2/R^4$, nên bán kính giảm một nửa thì áp suất tăng $2^4 = 16$ lần.
+3. Thời gian tỉ lệ với $R^2/(\ell c)$, nên bước ngắn đi một nửa thì thời gian tăng gấp đôi.
+4. Neutrino của bước đầu có năng lượng nhiều nhất là $\qty{0.42}{MeV}$, thấp hơn mức $\qty{0.814}{MeV}$ mà clo cần.
+5. Phản ứng chỉ thấy neutrino electron tìm được một phần ba thông lượng bo-8 dự đoán. Phản ứng thấy cả ba loại tìm được đủ thông lượng. Vậy Mặt Trời tạo ra đủ số neutrino như mô hình nói, và hai phần ba số đó đổi loại trên đường đi.
 :::
 
 ## Bài tập
@@ -152,4 +168,64 @@ reviewed_by: ""
 (a) $m(r) = \int_0^r 4\pi r'^2 \rho_\mathrm{c}(1 - r'/R)\, \mathrm{d}r' = 4\pi\rho_\mathrm{c}(r^3/3 - r^4/(4R))$. Tại $r = R$, biểu thức này bằng $4\pi\rho_\mathrm{c} R^3 (1/3 - 1/4) = \pi\rho_\mathrm{c} R^3/3$. (b) Đặt $x = r/R$. Khi đó $m = 12M(x^3/3 - x^4/4)$ và $\mathrm{d}m = 12M x^2(1 - x)\, \mathrm{d}x$. Cộng tất cả các lớp vỏ, ta được
 $$ U = -\int \frac{G m\, \mathrm{d}m}{r} = -\frac{144\, G M^2}{R} \int_0^1 \left( \frac{x^4}{3} - \frac{x^5}{4} \right)(1 - x)\, \mathrm{d}x . $$
 Tích phân bằng $\frac{1}{15} - \frac{1}{18} - \frac{1}{24} + \frac{1}{28} = \frac{13}{2520}$, và $144 \times 13/2520 = 26/35$. (c) $26/35 = 0.743$, lớn hơn $3/5$ 24 phần trăm, vì khối lượng gần tâm nằm sát nhau hơn nên liên kết chặt hơn. Một nửa $|U|$ là $\frac{13}{35} GM^2/R$, nên Mặt Trời sáng được $0.371\, t_\mathrm{KH} = \qty{1.2e7}{yr}$. Mặt Trời thật còn dồn khối lượng về tâm nhiều hơn, nên thừa số của nó còn lớn hơn nữa.
+:::
+
+::: answer exr:str-barrier-heat
+(a) $\qty{8.3e9}{K}$. (b) Khoảng 530 lần. (c) Xuyên hầm qua bức tường.
+:::
+
+::: solution exr:str-barrier-heat
+(a) $T = U/k_\mathrm{B} = \qty{1.15e-13}{J} / \const{k_B} = \qty{8.3e9}{K}$. (b) $8.3 \times 10^9 / 1.56 \times 10^7 = 530$. (c) Vật lí lượng tử cho phép proton đi xuyên qua bức tường dù năng lượng của nó thấp hơn đỉnh tường. Xác suất nhỏ, nhưng Mặt Trời có nhiều proton đến mức vẫn đủ số proton kết hợp được.
+:::
+
+::: answer exr:str-pp-energy
+(a) $\qty{26.73}{MeV}$. (b) 0,712 phần trăm. (c) $\qty{6.40e14}{J/kg}$, gấp 21 triệu lần than.
+:::
+
+::: solution exr:str-pp-energy
+(a) $\Delta m = 4 \times \qty{1.00782503}{u} - \qty{4.00260325}{u} = \qty{0.02869687}{u}$, và $0.02869687 \times \qty{931.494}{MeV} = \qty{26.73}{MeV}$. (b) $0.02869687/4.03130012 = 0.00712$. (c) Một kilôgam hiđrô cho $0.00712 \times \qty{1}{kg} \times (\const{c})^2 = \qty{6.40e14}{J}$. Than cho $\qty{3e7}{J/kg}$, nên nhiệt hạch cho gấp khoảng 21 triệu lần.
+:::
+
+::: answer exr:str-ms-lifetimes
+(b) $\qty{5.9e10}{yr}$, $\qty{1.9e9}{yr}$ và $\qty{3.3e7}{yr}$. (c) Chỉ có sao nặng 0,5 lần Mặt Trời.
+:::
+
+::: solution exr:str-ms-lifetimes
+(a) Nhiên liệu tỉ lệ với $M$, còn tốc độ đốt tỉ lệ với $L \propto M^{3.5}$, nên $t \propto M/M^{3.5} = M^{-2.5}$. (b) $t = \qty{1.05e10}{yr} \times (M/M_\odot)^{-2.5}$: $0.5^{-2.5} = 5.66$ cho $\qty{5.9e10}{yr}$, $2^{-2.5} = 0.177$ cho $\qty{1.9e9}{yr}$, và $10^{-2.5} = 0.00316$ cho $\qty{3.3e7}{yr}$. (c) Chỉ sao nhỏ sống lâu hơn 13 tỉ năm. Những sao nặng bằng Mặt Trời hình thành vào thời ấy đều đã rời dãy chính.
+:::
+
+::: answer exr:str-model-balance
+(a) $\qty{-7.30e5}{Pa/m}$. (b) $\qty{7.30e5}{Pa/m}$. (c) Có, sai khác dưới 0,1 phần trăm.
+:::
+
+::: solution exr:str-model-balance
+(a) $\mathrm{d}r = 0.010 \times \qty{6.9598e8}{m} = \qty{6.96e6}{m}$, và $\mathrm{d}P/\mathrm{d}r = (\qty{3.926e13}{Pa} - \qty{4.434e13}{Pa}) / \qty{6.96e6}{m} = \qty{-7.30e5}{Pa/m}$. (b) $m = 0.9175 \times \qty{1.989e30}{kg} = \qty{1.825e30}{kg}$ và $r = 0.545 \times \qty{6.9598e8}{m} = \qty{3.793e8}{m}$, nên $G m \rho / r^2 = \const{G} \times \qty{1.825e30}{kg} \times \qty{862}{kg/m^3} / (\qty{3.793e8}{m})^2 = \qty{7.30e5}{Pa/m}$. (c) Hai vế khớp nhau trong phạm vi làm tròn của bảng, sai khác dưới 0,1 phần trăm. Mô hình được dựng để tuân theo @eq:str-hydrostatic, và phép kiểm này cho thấy ta đã đọc bảng đúng.
+:::
+
+::: answer exr:str-photon-walk
+(a) $4.8 \times 10^{21}$ bước, khoảng 5100 năm. (b) $4.8 \times 10^{25}$ bước, khoảng 510 000 năm. (c) Khoảng $\qty{0.3}{mm}$.
+:::
+
+::: solution exr:str-photon-walk
+(a) $N = (R_\odot/\ell)^2 = (\qty{6.957e8}{m}/\qty{0.01}{m})^2 = 4.8 \times 10^{21}$, và $t = R_\odot^2/(\ell c) = (\qty{6.957e8}{m})^2 / (\qty{0.01}{m} \times \const{c}) = \qty{1.6e11}{s}$, khoảng 5100 năm. (b) Bước ngắn đi 100 lần thì cần số bước nhiều gấp $100^2$ lần, tức $4.8 \times 10^{25}$, và thời gian dài gấp 100 lần, khoảng 510 000 năm. (c) Thời gian tỉ lệ với $1/\ell$, nên muốn được 170 000 năm thì cần $\ell = \qty{1}{mm} \times 51\,000/170\,000 = \qty{0.3}{mm}$.
+:::
+
+::: answer exr:str-homestake
+(a) $2.16 \times 10^{30}$. (b) Khoảng 0,48 nguyên tử mỗi ngày. (c) Agon phân rã; sau vài chu kì bán rã, số nguyên tử phân rã bằng số nguyên tử được tạo ra.
+:::
+
+::: hint exr:str-homestake
+Trước hết hãy tìm số mol $\mathrm{C_2Cl_4}$; mỗi phân tử có bốn nguyên tử clo. Một SNU trên $N$ nguyên tử cho $10^{-36} N$ lần bắt mỗi giây, và một ngày có $\qty{86400}{s}$.
+:::
+
+::: solution exr:str-homestake
+(a) $\qty{615e6}{g} / \qty{165.8}{g/mol} = \qty{3.71e6}{mol}$ phân tử, mỗi phân tử có bốn nguyên tử clo, nên có $\qty{1.484e7}{mol}$ clo. Trong đó $0.242 \times 1.484 \times 10^7 \times 6.022 \times 10^{23} = 2.16 \times 10^{30}$ nguyên tử là clo-37. (b) $2.56 \times 10^{-36} \times 2.16 \times 10^{30} = 5.53 \times 10^{-6}$ mỗi giây, tức 0,48 mỗi ngày. (c) Agon phân rã ngay trong lúc tích tụ. Sau vài chu kì bán rã, số nguyên tử trong bể dừng ở mức mà mỗi ngày số phân rã bằng số được tạo ra, khoảng $0.48 \times 35/\ln 2 = 24$ nguyên tử, và chờ lâu hơn cũng không thêm được gì. Davis gom agon khỏi bể khoảng hai tháng một lần.
+:::
+
+::: answer exr:str-sno
+(a) 0,35. (b) $\qty{3.33e6}{cm^-2 s^-1}$. (c) Có: 5,09 so với 5,46, nằm trong phạm vi sai số.
+:::
+
+::: solution exr:str-sno
+(a) $1.76/5.09 = 0.35$, khoảng một phần ba. (b) $\qty{5.09e6}{cm^-2 s^-1} - \qty{1.76e6}{cm^-2 s^-1} = \qty{3.33e6}{cm^-2 s^-1}$. (c) $5.09/5.46 = 0.93$. Dự đoán có sai số 12 phần trăm, tức $\qty{0.66e6}{cm^-2 s^-1}$, và phép đo cũng có sai số khoảng 12 phần trăm, nên mức chênh 7 phần trăm nằm gọn trong phạm vi sai số. Mặt Trời tạo ra đúng số neutrino mà mô hình nói.
 :::

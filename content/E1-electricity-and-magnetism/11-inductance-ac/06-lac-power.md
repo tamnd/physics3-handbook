@@ -55,10 +55,10 @@ The factor $\cos\varphi$ is the **power factor** of the circuit. It is 1 for a r
 
 Take the circuit of @ex:lac-driven. At resonance, $I_\mathrm{rms} = \qty{0.10}{A}/\sqrt{2}$ and $P = RI_\mathrm{rms}^2 = \qty{50}{mW}$. At $\qty{2.00}{kHz}$ the power factor is $R/|Z| = 0.212$ and the current amplitude is $\qty{21.2}{mA}$, so $P = \tfrac12 R I_0^2 = \qty{2.25}{mW}$. Half of the peak power, $\qty{25}{mW}$, comes at the half-power points of @eq:lac-half-power, as their name says.
 
-Engineers draw the power factor as a right triangle, @fig:lac-power-triangle. The long side is $V_\mathrm{rms}I_\mathrm{rms}$, the [apparent power]{.idx}, in volt-amperes. The side along it at the angle $\varphi$ is the mean power $P$, in watts. The third side, $V_\mathrm{rms}I_\mathrm{rms}\sin\varphi$, is the [reactive power]{.idx}. It measures the energy that swings to and fro between the source and the coils and capacitors. A power company must carry the whole current, so it often charges large users for a low power factor.
+Engineers draw the power factor as a right triangle, @fig:lac-power-triangle. The long side is $V_\mathrm{rms}I_\mathrm{rms}$, the [apparent power]{.idx}, in volt-amperes. The side that makes the angle $\varphi$ with it is the mean power $P$, in watts. The third side, $V_\mathrm{rms}I_\mathrm{rms}\sin\varphi$, is the [reactive power]{.idx}. It measures the energy that swings to and fro between the source and the coils and capacitors. A power company must carry the whole current, so it often charges large users for a low power factor.
 
 ::: figure fig:lac-power-triangle {fig=e1-11-power-triangle width=0.7}
-The power triangle of the motor of @ex:lac-motor. The long side is the apparent power $V_\mathrm{rms}I_\mathrm{rms} = \qty{1875}{V.A}$. The side along it at the angle $\varphi = 36.9^\circ$ is the mean power, $\qty{1500}{W}$. The third side is the reactive power, $\qty{1125}{V.A}$. A capacitor in parallel takes a reactive power of the opposite sign, and cancels it.
+The power triangle of the motor of @ex:lac-motor. The long side is the apparent power $V_\mathrm{rms}I_\mathrm{rms} = \qty{1875}{V.A}$. The side that makes the angle $\varphi = 36.9^\circ$ with it is the mean power, $\qty{1500}{W}$. The third side is the reactive power, $\qty{1125}{V.A}$. A capacitor in parallel takes a reactive power of the opposite sign, and cancels it.
 :::
 
 ::: example ex:lac-motor (The power factor of a motor)

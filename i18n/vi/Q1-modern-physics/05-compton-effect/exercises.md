@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/05-compton-effect/exercises.md
-source_hash: "06fd0f64"
+source_hash: "2b7a1cbf"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,4 +48,44 @@ Viết năng lượng K-alpha dưới dạng $E = \frac{3}{4}h\nu_\mathrm{R}(Z -
 
 ::: exercise exr:xry-moseley-l (Vạch L của Moseley) {level=3 kind=data}
 Dùng tệp `moseley1914/extract/l-series.csv`. (a) Tính $\sqrt{\nu}$ của vạch L-alpha cho 24 nguyên tố, rồi khớp đường thẳng $\sqrt{\nu} = a + bZ$. (b) Tìm $Z_0 = -a/b$ cùng sai số chuẩn, có và không có hiệp phương sai của $a$ và $b$. (c) So $b$ với $\sqrt{\frac{5}{36}\nu_\mathrm{R}}$, và $Z_0$ với giá trị 7,4 của Moseley. (d) Xem các phần dư. Đường thẳng có phải là mô hình tốt cho các điểm này không?
+:::
+
+## Độ dịch Compton
+
+::: exercise exr:xry-cs-60 (Tia gamma ở 60 độ) {level=1 kind=computation}
+Photon $\qty{662}{keV}$ bị electron tự do đứng yên tán xạ ở $60°$. Tìm bước sóng của photon trước và sau tán xạ, năng lượng sau tán xạ, và động năng của electron.
+:::
+
+::: exercise exr:xry-electron-angle (Góc của electron giật lùi) {level=2 kind=derivation}
+Cho photon ra đi ở góc $\theta$ và electron ở góc $\varphi$ phía bên kia chùm tia, và đặt $\varepsilon = E/(m_\mathrm{e}c^2)$. (a) Dùng hai thành phần của @eq:xry-c-momentum và @eq:xry-compton, chứng minh $\cot\varphi = (1 + \varepsilon)\tan(\theta/2)$. (b) Kiểm tra kết quả với @ex:xry-shift-90. (c) Tìm $\varphi$ cho photon của @exr:xry-cs-60.
+:::
+
+::: exercise exr:xry-co60-edge (Mép Compton của coban 60) {level=2 kind=computation}
+Coban 60 phát tia gamma $\qty{1173.2}{keV}$ và $\qty{1332.5}{keV}$. Máy dò tia gamma ghi các electron giật lùi do những photon tán xạ trong máy rồi thoát ra ngoài. Với mỗi vạch, tìm năng lượng lớn nhất của các electron này, và khoảng cách từ mép ấy đến năng lượng toàn phần.
+:::
+
+## Số liệu của Compton và từng sự kiện
+
+::: exercise exr:xry-compton-two (Bỏ điểm ở 45 độ) {level=3 kind=data}
+Dùng tệp `compton1923/extract/compton-fig4.csv` và @eq:xry-ratio với $\lambda = \qty{71.07}{pm}$. (a) Chỉ dùng hai điểm ở $90°$ và $135°$, khớp $\Delta\lambda = \lambda_\mathrm{C}(1 - \cos\theta)$ qua gốc. (b) Tìm sai số chuẩn của hệ số góc từ độ tản mạn của hai điểm. Tìm lại nó từ sai số đọc $\qty{0.075}{pm}$ của mỗi độ dịch. Bạn tin con số nào hơn? (c) Bỏ điểm ở $45°$ có công bằng không?
+:::
+
+## Ánh sáng thành vật chất: sự tạo cặp và sự huỷ cặp
+
+::: exercise exr:xry-pair-tracks (Vết của cặp hạt) {level=1 kind=computation}
+Photon $\qty{2.0}{MeV}$ tạo cặp gần hạt nhân nặng, và electron với positron chia đều động năng. Tìm động năng và động lượng $pc$ của mỗi hạt, cùng bán kính vết của chúng trong từ trường $\qty{1.5}{T}$ của Anderson.
+:::
+
+::: exercise exr:xry-threshold-electron (Tạo cặp gần electron) {level=2 kind=derivation}
+Photon năng lượng $E_\gamma$ gặp electron tự do đứng yên và tạo cặp. Ở ngưỡng, ba hạt cùng chuyển động như một khối. Dùng tính bất biến của $E^2 - (pc)^2$ (@eq:fst-energy-momentum) trước và sau, chứng minh $E_\gamma = 4m_\mathrm{e}c^2$, rồi so với @eq:xry-pair-threshold khi $M = m_\mathrm{e}$.
+:::
+
+## Thí nghiệm: đĩa CD như một tinh thể
+
+::: exercise exr:xry-dvd-green (DVD dưới ánh sáng lục và tím) {level=1 kind=computation}
+Laser lục $\qty{532}{nm}$ chiếu vuông góc lên DVD có $d = \qty{0.74}{\micro m}$, và tấm bìa đặt ở $L = \qty{60}{mm}$. (a) Tìm $\theta_1$ và $D_1$. (b) Ánh sáng tím $\qty{405}{nm}$ có cho bậc hai trên DVD không?
+:::
+
+::: exercise exr:xry-cd-distance (Nên đặt tấm bìa xa bao nhiêu?) {level=2 kind=computation}
+Xét bậc một của đĩa CD ở $\qty{650}{nm}$, lấy $u_D = u_L = \qty{1}{mm}$ và coi $\lambda$ là chính xác. (a) Tìm $u_d/d$ từ @eq:xry-cd-uncertainty khi $L = \qty{80}{mm}$. (b) Nó đổi thế nào theo $L$? Tìm $L$ lớn nhất mà hai vết vẫn nằm vừa tấm bìa rộng $\qty{297}{mm}$, và $u_d/d$ khi đó. (c) So cả hai với phần đóng góp của $u_\lambda = \qty{10}{nm}$.
 :::
