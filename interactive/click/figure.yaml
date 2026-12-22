@@ -1,0 +1,46 @@
+# F4, chapter 4, fig:dlt-click. A tap of the impulse J = 0.010 N s shaped as half a sine, whose length tau the reader
+# sets, and the size of its spectrum, computed from a formula, not simulated: |F~(nu)| = J |pi^2 cos(x/2)/(pi^2 - x^2)|
+# with x = 2 pi nu tau. At 880 Hz, the note of the glass, the taps of 1.0, 0.30 and 0.10 ms of the
+# still picture figs/F4/f4-04-click.py give 0.443, 0.936 and 0.993 of J; the start, tau = 0.30 ms, is the second.
+inputs:
+  - key: tau
+    label:
+      en: "Length of the tap, <var>τ</var> (ms)"
+      vi: "Độ dài cú gõ, <var>τ</var> (ms)"
+    min: 0.1
+    max: 1.5
+    step: 0.01
+    start: 0.3
+readout:
+  - key: peak
+    label:
+      en: "peak force"
+      vi: "lực cực đại"
+    unit: "N"
+    digits: 1
+  - key: s880
+    label:
+      en: "|<var>F̃</var>| at 880 Hz"
+      vi: "|<var>F̃</var>| tại 880 Hz"
+    unit: "mN s"
+    digits: 2
+  - key: ratio
+    label:
+      en: "fraction of <var>J</var>"
+      vi: "phần của <var>J</var>"
+    unit: ""
+    digits: 3
+say:
+  click:
+    en: "Computed from a formula. A tap of {tau} ms is short against the period of 1.14 ms at 880 Hz, so the glass hears {ratio} of J: almost a click."
+    vi: "Tính từ công thức. Cú gõ dài {tau} ms là ngắn so với chu kì 1,14 ms ở 880 Hz, nên ly nhận được {ratio} của J: gần như cú hích."
+  push:
+    en: "Computed from a formula. A tap of {tau} ms is not short against the period of 1.14 ms at 880 Hz, so the glass hears only {ratio} of J."
+    vi: "Tính từ công thức. Cú gõ dài {tau} ms không ngắn so với chu kì 1,14 ms ở 880 Hz, nên ly chỉ nhận được {ratio} của J."
+checks:
+  - in: {tau: 0.3}
+    out: {peak: 52.3598775598299, ratio: 0.9363807903887662, s880: 9.363807903887661, say: click}
+  - in: {tau: 0.8}
+    out: {peak: 19.634954084936208, ratio: 0.6085769891390614, s880: 6.085769891390615, say: push}
+  - in: {tau: 1.5}
+    out: {peak: 10.471975511965978, ratio: 0.08975924600961475, s880: 0.8975924600961476, say: push}

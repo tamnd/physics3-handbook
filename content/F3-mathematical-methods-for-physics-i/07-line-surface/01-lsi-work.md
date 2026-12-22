@@ -47,7 +47,7 @@ The work of a spring in @eq:itg-spring-work and the work against gravity in @eq:
 
 ## Gravity on two routes
 
-Now go back to the walker on the hill. Now go back to the walker on the hill. Near the ground the weight $\mathbf{F} = -mg\,\hat{\mathbf{z}}$ is the same at each point. With $\mathrm{d}\boldsymbol{\ell} = \mathrm{d}x\,\hat{\mathbf{x}} + \mathrm{d}y\,\hat{\mathbf{y}} + \mathrm{d}z\,\hat{\mathbf{z}}$ the dot product is $\mathbf{F} \cdot \mathrm{d}\boldsymbol{\ell} = -mg\,\mathrm{d}z$. The horizontal part of a step does not count, and the rises add up:
+Now go back to the walker on the hill. Near the ground the weight $\mathbf{F} = -mg\,\hat{\mathbf{z}}$ is the same at each point. With $\mathrm{d}\boldsymbol{\ell} = \mathrm{d}x\,\hat{\mathbf{x}} + \mathrm{d}y\,\hat{\mathbf{y}} + \mathrm{d}z\,\hat{\mathbf{z}}$ the dot product is $\mathbf{F} \cdot \mathrm{d}\boldsymbol{\ell} = -mg\,\mathrm{d}z$. The horizontal part of a step does not count, and the rises add up:
 $$ W = -mg \int_C \mathrm{d}z = -mg\,(z_\mathrm{B} - z_\mathrm{A}) . $$ {#eq:lsi-gravity-work}
 The work of gravity depends on the heights of the two ends and not on the path between them. @fig:lsi-gravity-paths compares a ramp with a flight of steps.
 

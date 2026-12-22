@@ -1,7 +1,7 @@
 ---
 title: Các định luật Stefan và Wien
 source: content/Q1-modern-physics/03-heat-radiation/02-bbr-stefan-wien.md
-source_hash: "b3ca2fa6"
+source_hash: "f65b99c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Một vật nóng chuyển từ đỏ sang vàng rồi sang trắng khi nó nón
 Vậy $\lambda_\mathrm{max} = b/T$. Với Mặt Trời ở $\qty{5772}{K}$ nó là $\qty{502}{nm}$, ánh sáng màu lục. Với một dây tóc bóng đèn ở $\qty{2800}{K}$ nó là $\qty{1.035}{\micro m}$, trong vùng hồng ngoại: phần lớn công suất của một bóng đèn dây tóc là nhiệt, và chỉ khoảng 6 phần trăm bức xạ của một vật đen ở $\qty{2800}{K}$ nằm giữa $\qty{400}{nm}$ và $\qty{700}{nm}$. Với da ở $\qty{307}{K}$ nó là $\qty{9.44}{\micro m}$, dải mà các camera nhiệt làm việc. @fig:bbr-planck-family cho thấy phổ của bốn nhiệt độ cùng với các đỉnh của chúng.
 
 ::: figure fig:bbr-planck-family {fig=q1-03-planck-family width=1 interactive=planck-temperature}
-Độ chói phổ trên một đơn vị bước sóng của một vật đen ở bốn nhiệt độ. Một vật nóng hơn phát ra nhiều hơn ở mọi bước sóng, và đỉnh của nó ở bước sóng ngắn hơn; đường nét đứt nối các đỉnh. Dải ánh sáng nhìn thấy được tô bóng. Trong phiên bản động, bạn chọn nhiệt độ bằng một thanh trượt, từ $\qty{2.7}{K}$ đến $\qty{30000}{K}$.
+Độ chói phổ trên một đơn vị bước sóng của một vật đen ở bốn nhiệt độ. Một vật nóng hơn phát ra nhiều hơn ở mọi bước sóng, và đỉnh của nó ở bước sóng ngắn hơn; đường nét đứt nối các đỉnh. Dải ánh sáng nhìn thấy được tô bóng. Trong bản động, bạn chọn nhiệt độ từ $\qty{2000}{K}$ đến $\qty{6000}{K}$. Bạn đọc đỉnh và phần độ chói nằm giữa 400 và 700 nm.
 :::
 
 ## Đỉnh phụ thuộc vào biến số

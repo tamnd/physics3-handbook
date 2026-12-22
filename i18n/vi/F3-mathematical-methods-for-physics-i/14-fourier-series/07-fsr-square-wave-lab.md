@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: phổ của một sóng vuông"
 source: content/F3-mathematical-methods-for-physics-i/14-fourier-series/07-fsr-square-wave-lab.md
-source_hash: "f061dd6b"
+source_hash: "7e6306e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Một sóng vuông nghe chói tai và mang nhiều công suất hơn một sóng
 *Phổ.* @fig:fsr-lab-spectrum cho thấy một phổ của sóng vuông. Các vạch nằm ở các bội lẻ của \qty{200}{Hz}, đúng như dự đoán của chuỗi. Nhưng vạch cao nhất là hoạ âm 3, và hoạ âm cơ bản nằm dưới nó 10,1 dB. Trong khi đó, theo @eq:fsr-decibels, hoạ âm 3 của một sóng vuông phải nằm dưới hoạ âm cơ bản 9,5 dB. Các vạch nhỏ ở các hoạ âm chẵn, thấp hơn hoạ âm 3 từ 36 đến 41 dB, là do loa gây ra: sóng vuông không có chúng.
 
 ::: figure fig:fsr-lab-spectrum {fig=f3-14-lab-spectrum width=0.8}
-Số đọc mô phỏng của @lab:fsr-square-wave: một phổ của sóng vuông \qty{200}{Hz} trên màn hình điện thoại B, tính bằng đêxiben dưới vạch cao nhất. Các con số cho biết hoạ âm của mỗi vạch. Các hoạ âm lẻ (màu nhấn) là của sóng; hoạ âm cơ bản nằm dưới hoạ âm 3 10,1 dB. Các hoạ âm chẵn (màu xám), gần -40 dB, là do loa.
+Số đọc mô phỏng của @lab:fsr-square-wave: một phổ của sóng vuông \qty{200}{Hz} trên màn hình điện thoại B, tính bằng đêxiben dưới vạch cao nhất. Các con số cho biết hoạ âm của mỗi vạch. Các hoạ âm lẻ (màu nhấn) là của sóng; hoạ âm cơ bản nằm dưới hoạ âm 3 10,1 dB. Các hoạ âm chẵn (màu xám), gần $-40$ dB, là do loa.
 :::
 
 Năm phổ của sóng vuông cho các độ cao sau, theo đơn vị của màn hình:

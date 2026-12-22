@@ -1,7 +1,7 @@
 ---
 title: Bay khi không có không khí
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/01-kck-flight-without-air.md
-source_hash: "85b3f0fd"
+source_hash: "479da670"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Vậy mô hình không có không khí cho tầm xa sai không quá 10 phần tr
 
 Phép thử có các điều kiện. Một quả bóng được thả ra ở trên mặt đất, như quả tạ, bay lâu hơn và xa hơn, và góc tốt nhất của nó nhỏ hơn $\qty{45}{°}$ ngay cả khi không có không khí. Xoáy thêm vào một lực mà phép thử bỏ qua. Và hệ số cản của một quả bóng có thể thay đổi khi bay, như @sec:kck-drag cho thấy.
 
-Với một quả bóng đá, không khí có ảnh hưởng. @fig:kck-range cho thấy tầm xa của một cú sút ở $\qty{25}{m/s}$ theo góc, có và không có lực cản. Với $C_\mathrm{D} = 0{,}25$, cú sút xa nhất đi được $\qty{40.1}{m}$ ở $\qty{41.5}{°}$, so với $\qty{63.7}{m}$ ở $\qty{45}{°}$ trong chân không. Với $C_\mathrm{D} = 0{,}5$, giá trị cho một quả bóng nhẵn, nó đi được $\qty{30.5}{m}$ ở $\qty{39.5}{°}$. Không khí lấy đi hơn một phần ba tầm xa, và nó làm góc tốt nhất nhỏ đi, như trong @sec:best-angle của M1.
+Với một quả bóng đá, không khí có ảnh hưởng. @fig:kck-range cho thấy tầm xa của một cú sút ở $\qty{25}{m/s}$ theo góc, có và không có lực cản. Với $C_\mathrm{D} = 0{,}25$, cú sút xa nhất đi được $\qty{40.1}{m}$ ở $\qty{41.4}{°}$, so với $\qty{63.7}{m}$ ở $\qty{45}{°}$ trong chân không. Với $C_\mathrm{D} = 0{,}5$, giá trị cho một quả bóng nhẵn, nó đi được $\qty{30.5}{m}$ ở $\qty{39.4}{°}$. Không khí lấy đi hơn một phần ba tầm xa, và nó làm góc tốt nhất nhỏ đi, như trong @sec:best-angle của M1.
 
 ::: figure fig:kck-range {fig=b1-01-range width=0.9 interactive=kck-range}
 Tầm xa của một quả bóng đá được sút từ mặt đất ở $\qty{25}{m/s}$, theo góc phóng. Đường cong nét đứt không có không khí. Các đường cong nét liền có lực cản bậc hai với $C_\mathrm{D} = 0{,}25$ và $C_\mathrm{D} = 0{,}5$. Một chấm đánh dấu góc tốt nhất của mỗi đường cong. Trong hình động, các thanh trượt đặt tốc độ và góc, và hai đường đi được vẽ cùng với tầm xa của chúng.

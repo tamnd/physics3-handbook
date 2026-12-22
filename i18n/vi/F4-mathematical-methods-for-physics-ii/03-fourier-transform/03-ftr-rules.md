@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/03-ftr-rules.md
-source_hash: "8cb43df8"
+source_hash: "157d192c"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,12 +54,12 @@ Mỗi giá trị của $f$ tại $t'$ đặt xuống bản sao của $g$, dời 
 $$ \widetilde{f * g}(\omega) = \tilde{f}(\omega)\,\tilde{g}(\omega) . $$ {#eq:ftr-convolution-rule}
 Với dao động tử, đây lại là $\tilde{x} = \chi\tilde{F}$, vì $\chi$ là biến đổi của $G$ (@eq:ctr-chi-from-g).
 
-Hai xung chữ nhật độ dài $\tau$ và độ cao $1$ cho thấy quy tắc hoạt động thế nào. Hãy trượt xung này qua xung kia. Phần chồng nhau tăng từ không tới $\tau$ khi độ dời đi từ $-\tau$ tới $0$, rồi giảm về không tại $\tau$. Tích chập là tam giác đáy $2\tau$, cao $\tau$, và biến đổi của nó là bình phương của @eq:ftr-rect,
+Hai xung chữ nhật độ dài $\tau$ và độ cao $1$ cho thấy quy tắc hoạt động thế nào. Hãy trượt xung này qua xung kia. Phần chồng nhau tăng từ không tới $\tau$ khi độ dịch đi từ $-\tau$ tới $0$, rồi giảm về không tại $\tau$. Tích chập là tam giác đáy $2\tau$, cao $\tau$, và biến đổi của nó là bình phương của @eq:ftr-rect,
 $$ \tau^2\operatorname{sinc}^2\frac{\omega\tau}{2} , $$
 dương ở mọi nơi, có cùng các không điểm với hàm sinc và có đuôi giảm như $1/\omega^2$ (@fig:ftr-convolution).
 
 ::: figure fig:ftr-convolution {fig=f4-03-convolution width=1 interactive=convolution-slide}
-Tích chập của hai xung chữ nhật. (a) Xung chữ nhật độ dài $\tau$ (màu mực) và bản sao bị dời $t = 0{,}4\tau$ (màu nhấn); phần chồng nhau của chúng (tô bóng) có diện tích $0{,}6\tau$. (b) Tích chập, phần chồng nhau theo độ dời $t/\tau$: tam giác từ $-1$ tới $1$ với đỉnh $\tau$, và điểm ứng với $t = 0{,}4\tau$ (chấm). (c) Các biến đổi theo $\omega\tau/2\pi$, chia cho $\tau$ và cho $\tau^2$: hàm sinc của xung chữ nhật (màu mực), có đổi dấu, và bình phương hàm sinc của tam giác (màu nhấn), không đổi dấu. Trong hình động, thanh trượt đặt độ dời.
+Tích chập của hai xung chữ nhật. (a) Xung chữ nhật độ dài $\tau$ (màu mực) và bản sao bị dời $t = 0{,}4\tau$ (màu nhấn); phần chồng nhau của chúng (tô bóng) có diện tích $0{,}6\tau$. (b) Tích chập, phần chồng nhau theo độ dịch $t/\tau$: tam giác từ $-1$ tới $1$ với đỉnh $\tau$, và điểm ứng với $t = 0{,}4\tau$ (chấm). (c) Các biến đổi theo $\omega\tau/2\pi$, chia cho $\tau$ và cho $\tau^2$: hàm sinc của xung chữ nhật (màu mực), có đổi dấu, và bình phương hàm sinc của tam giác (màu nhấn), không đổi dấu. Trong hình động, thanh trượt đặt độ dịch $t$, và chấm vẽ lại tam giác khi phần chồng nhau lớn lên rồi nhỏ đi. Hình động bỏ qua phần (c), vốn không phụ thuộc độ dịch.
 :::
 
 ::: example ex:ftr-running-mean (Làm trơn bằng trung bình trượt)

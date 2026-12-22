@@ -61,7 +61,7 @@ The emf of @exr:fod-square, \qty{9.0}{V} and zero in turn for a second each (das
 ## Drag
 
 ::: exercise exr:fod-fog {level=2 kind=computation}
-A droplet of fog is a sphere of water, of density \qty{1000}{kg/m^3} and radius \qty{10}{\micro m}, in air of viscosity $\eta = \qty{1.8e-5}{Pa.s}$ and density \qty{1.2}{kg/m^3}. Its drag is $6\pi\eta r v$, and $g = \const{g}$. (a) Find its terminal speed. (b) Find the time constant of @eq:fod-linear-drag. (c) How long does it take to settle by \qty{100}{m} in still air? (d) Find its Reynolds number $\rho_\mathrm{air}v\,(2r)/\eta$, and say whether linear drag was the right choice.
+A droplet of fog is a sphere of water, of density \qty{1000}{kg/m^3} and radius \qty{10}{\micro m}, in air of viscosity $\eta = \qty{1.8e-5}{Pa.s}$ and density \qty{1.2}{kg/m^3}. Its drag is $6\pi\eta r v$, and $g = \const{g}$. (a) Find its terminal speed. (b) Find the time constant of @eq:fod-linear-drag. (c) How long does it take to settle by \qty{100}{m} in still air? (d) Find its Reynolds number $\rho_\text{air}v\,(2r)/\eta$, and say whether linear drag was the right choice.
 :::
 
 ::: exercise exr:fod-skydiver {level=2 kind=computation}

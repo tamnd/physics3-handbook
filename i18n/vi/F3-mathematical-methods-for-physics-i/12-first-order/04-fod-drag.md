@@ -1,7 +1,7 @@
 ---
 title: Lực cản và tốc độ giới hạn
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/04-fod-drag.md
-source_hash: "8b6a4242"
+source_hash: "eb03621d"
 translator: agent
 reviewed_by: ""
 ---

@@ -73,3 +73,65 @@ The comb gives a sum rule, the Poisson sum. (a) Integrate $f(t)$ times both side
 ::: figure fig:dlt-exr-poisson {fig=f4-04-exr-poisson width=1}
 The Poisson sum of @exr:dlt-poisson for $\sigma = 0.5$. (a) The Gaussian $e^{-t^2/2\sigma^2}$ (ink) and its samples at the whole numbers (dots), whose sum is $1.271342$. (b) Its transform $\sigma\sqrt{2\pi}\,e^{-\sigma^2\omega^2/2}$ (dashed) and its copies $2\pi$ apart. Their sum (accent) is $1.271342$ at $\omega = 0$, against $\sigma\sqrt{2\pi} = 1.253314$ for one copy.
 :::
+
+## Impulse response
+
+::: exercise exr:dlt-kick-spring {level=1 kind=computation}
+A cart of \qty{0.50}{kg} on a spring of \qty{200}{N/m}, with no friction, rests at its centre. A hammer gives it the kick \qty{0.30}{N s}. (a) Find its speed right after the kick. (b) Write its impulse response $h(t)$ with numbers. (c) Find the amplitude of the motion that follows.
+:::
+
+::: exercise exr:dlt-half-sine-ring {level=3 kind=derivation}
+How short must a push be to count as a kick? Take the mode of @ex:dlt-kick-ring and half a sine of the length $\tau$ and the impulse $J$. (a) Use @eq:dlt-convolution to show that after the push the ring equals that of a kick $J$ at $t = \tau/2$, times the factor $\lvert\int F(t')\,e^{(\gamma - i\omega_\mathrm{d})(t' - \tau/2)}\,\mathrm{d}t'\rvert/J$. (b) For light damping, show that this factor is $\lvert\tilde{F}(\omega_0)\rvert/J = \lvert\cos(\omega_0\tau/2)\rvert/\lvert 1 - (\omega_0\tau/\pi)^2\rvert$. (c) Compute it for $\tau = \qty{0.10}{ms}$, \qty{0.30}{ms} and \qty{1.0}{ms}. (d) For what length does the push leave no ring at all? @fig:dlt-exr-half-sine draws the factor.
+:::
+
+::: figure fig:dlt-exr-half-sine {fig=f4-04-exr-half-sine width=0.8}
+The ring after half a sine of the length $\tau$ on the mode at \qty{880}{Hz} (ink). It is drawn as a fraction of the ring after a kick of the same impulse. The dots mark the taps of \qty{0.10}{ms}, \qty{0.30}{ms} and \qty{1.0}{ms}, and the push of \qty{1.705}{ms} leaves no ring.
+:::
+
+::: exercise exr:dlt-swing-kicks {level=2 kind=computation}
+The swing of @exr:dlt-predict-check, with the mass \qty{25}{kg} and the period \qty{3.0}{s}, has $Q = 30$. A parent gives it the kick \qty{2.0}{N s} once in every period, each time it passes the bottom moving forward. (a) Find the amplitude after the first kick. (b) Use the sum of rings to show that after $n$ kicks the amplitude is $A_1(1 - e^{-n\gamma T})/(1 - e^{-\gamma T})$, with $T$ the period. (c) What amplitude does the swing approach? (d) After how many kicks does it reach $90\,\%$ of that? @fig:dlt-exr-swing draws the amplitudes.
+:::
+
+::: figure fig:dlt-exr-swing {fig=f4-04-exr-swing width=0.8}
+The amplitude of the swing of @exr:dlt-swing-kicks right after each of its first 40 kicks (dots), with the limit \qty{38.4}{cm} (dashed). The first kick gives \qty{3.82}{cm}, and the swing passes $90\,\%$ of the limit at the 22nd.
+:::
+
+::: exercise exr:dlt-step-response {level=2 kind=derivation}
+(a) Integrate @eq:dlt-impulse-response from $0$ to $t$, and show that the answer to a unit step of force is the $s(t)$ of @ex:dlt-square-push. (b) Show that $s(t) \to 1/m\omega_0^2$, the stretch of a spring under a steady force of \qty{1}{N}. (c) Check that $s(0) = 0$ and $s'(0) = 0$, and explain why a step of force, unlike a kick, does not set the velocity jumping.
+:::
+
+::: exercise exr:dlt-transfer-peak {level=2 kind=computation}
+(a) Show from @eq:dlt-transfer that $\lvert\tilde{h}(\omega_0)\rvert = Q/m\omega_0^2$. (b) For light damping, show that $\lvert\tilde{h}\rvert^2$ falls to half its peak at $\omega \approx \omega_0 \pm \gamma$. (c) Compute the peak and the full width in hertz for the mode of @ex:dlt-kick-ring. (d) A steady force of amplitude \qty{1.0}{N} at \qty{880}{Hz} drives the mode. What amplitude does it reach?
+:::
+
+::: exercise exr:dlt-rc-pulse {level=2 kind=computation}
+A filter of a resistor and a capacitor has the time constant $\tau = \qty{1.0}{ms}$. A unit kick of voltage gives the output $h(t) = \Theta(t)\,e^{-t/\tau}/\tau$, its impulse response. The input is a pulse of \qty{1.0}{V} that lasts \qty{2.0}{ms} from $t = 0$. (a) Find the output by @eq:dlt-convolution, during the pulse and after it. (b) What is the output at \qty{2.0}{ms} and at \qty{4.0}{ms}? (c) Show that the output has the same area as the input. @fig:dlt-exr-rc draws the two.
+:::
+
+::: figure fig:dlt-exr-rc {fig=f4-04-exr-rc width=0.8}
+The pulse of @exr:dlt-rc-pulse, \qty{1.0}{V} for \qty{2.0}{ms} (ink), and the output of the filter (accent). The output climbs to \qty{0.865}{V} at the end of the pulse and falls to \qty{0.117}{V} at \qty{4.0}{ms}.
+:::
+
+## What the delta is
+
+::: exercise exr:dlt-distribution-rules {level=1 kind=computation}
+Use $\langle\delta', \varphi\rangle = -\varphi'(0)$ and $\langle\delta'', \varphi\rangle = \varphi''(0)$. (a) Compute $\int_{-\infty}^{\infty}\delta'(x)\,e^{x}\cos x\,\mathrm{d}x$. (b) Compute $\int_{-\infty}^{\infty}\delta''(x)\,(x^2 + 3x)\,\mathrm{d}x$. (c) Show that $\delta'(-x) = -\delta'(x)$, so the derivative of the delta is odd.
+:::
+
+::: exercise exr:dlt-bump-smooth {level=2 kind=derivation}
+Why is the bump @eq:dlt-bump a test function? Let $g(x) = e^{-1/x}$ for $x > 0$ and $g(x) = 0$ for $x \le 0$. (a) Show that for $x > 0$ each derivative of $g$ is $P_n(1/x)\,e^{-1/x}$, with $P_n$ a polynomial. (b) Show that each tends to $0$ as $x \to 0^+$, so every derivative of $g$ exists at $0$ and is $0$. (c) Write the bump with $g$, and say why it is smooth and zero outside $(-1, 1)$.
+:::
+
+::: exercise exr:dlt-quadrupole {level=2 kind=computation}
+The charges $q$ at $x = \pm d$ and $-2q$ at $x = 0$ have no charge and no dipole moment in all. (a) Show that their density tends to $q d^2\,\delta''(x)$ as $d$ shrinks with $qd^2$ fixed. (b) Show that the energy in the potential $V$ then tends to $qd^2\,V''(0)$. (c) Take $q = \qty{1.0}{nC}$, $d = \qty{2.0}{mm}$ and $V = V_0\cos(x/a)$, with $V_0 = \qty{100}{V}$ and $a = \qty{1.0}{cm}$. Compare the exact energy with that of (b). @fig:dlt-exr-quadrupole draws the three charges.
+:::
+
+::: figure fig:dlt-exr-quadrupole {fig=f4-04-exr-quadrupole width=1}
+The charges of @exr:dlt-quadrupole. (a) The three charges $q$, $-2q$ and $q$ drawn as Gaussian pulses of the width $0.05$, with $qd^2 = 1$ and $d = 0.5$ (dashed) and $d = 0.25$ (ink). (b) The limit $qd^2\,\delta_\varepsilon''$ for $\varepsilon = 0.1$ (accent): a spike down in the middle between two bumps up.
+:::
+
+## The lab
+
+::: exercise exr:dlt-glass-lab-q {level=2 kind=computation}
+Use the results of the lab of @sec:dlt-tap-lab, $Q_1 = 1100$ at \qty{880.4}{Hz}. (a) How many cycles does the strongest mode ring before its amplitude falls to $1\,\%$? (b) Find the full width of its line in hertz, and the length of record whose transform has four points across that width. (c) Water poured into the glass lowers that mode to \qty{700}{Hz} with the same $Q$. What is its decay time now?
+:::

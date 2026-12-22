@@ -1,7 +1,7 @@
 ---
 title: Tọa độ trụ và tọa độ cầu
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/04-mul-cylindrical-spherical.md
-source_hash: "af713c33"
+source_hash: "80536e5f"
 translator: agent
 reviewed_by: ""
 ---

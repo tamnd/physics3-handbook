@@ -1,7 +1,7 @@
 ---
 title: Định thức Jacobi
 source: content/F3-mathematical-methods-for-physics-i/04-multiple-integrals/05-mul-jacobian.md
-source_hash: "b0b8ae76"
+source_hash: "37639f73"
 translator: agent
 reviewed_by: ""
 ---

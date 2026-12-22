@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/exercises.md
-source_hash: "7f5addb1"
+source_hash: "8f81ac50"
 translator: agent
 reviewed_by: ""
 ---

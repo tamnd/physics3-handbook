@@ -67,7 +67,7 @@ So the model without air gives the range to within 10 percent when $(v_0/v_t)^2$
 
 The test has conditions. A ball released above the ground, as a shot is, flies longer and farther, and its best angle is less than $\qty{45}{°}$ even with no air. Spin adds a force that the test leaves out. And the drag coefficient of a ball can change in flight, as @sec:kck-drag shows.
 
-For a football the air matters. @fig:kck-range shows the range of a kick at $\qty{25}{m/s}$ against the angle, with and without drag. With $C_\mathrm{D} = 0.25$ the longest kick goes $\qty{40.1}{m}$ at $\qty{41.5}{°}$, against $\qty{63.7}{m}$ at $\qty{45}{°}$ in a vacuum. With $C_\mathrm{D} = 0.5$, the value for a smooth ball, it goes $\qty{30.5}{m}$ at $\qty{39.5}{°}$. The air takes more than a third of the range, and it moves the best angle down, as in @sec:best-angle of M1.
+For a football the air matters. @fig:kck-range shows the range of a kick at $\qty{25}{m/s}$ against the angle, with and without drag. With $C_\mathrm{D} = 0.25$ the longest kick goes $\qty{40.1}{m}$ at $\qty{41.4}{°}$, against $\qty{63.7}{m}$ at $\qty{45}{°}$ in a vacuum. With $C_\mathrm{D} = 0.5$, the value for a smooth ball, it goes $\qty{30.5}{m}$ at $\qty{39.4}{°}$. The air takes more than a third of the range, and it moves the best angle down, as in @sec:best-angle of M1.
 
 ::: figure fig:kck-range {fig=b1-01-range width=0.9 interactive=kck-range}
 The range of a football kicked from the ground at $\qty{25}{m/s}$, against the launch angle. The dashed curve has no air. The solid curves have quadratic drag with $C_\mathrm{D} = 0.25$ and $C_\mathrm{D} = 0.5$. A dot marks the best angle of each curve. In the moving figure, sliders set the speed and the angle, and the two paths are drawn with their ranges.

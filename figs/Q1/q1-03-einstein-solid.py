@@ -1,6 +1,7 @@
 """Q1, Chapter 3, fig:bbr-einstein-solid. Weber's heat capacity of diamond (data/Q1/weber1875-diamond), with
 Einstein's curve for the Einstein temperature that he chose, 1325 K, and for the least-squares value, 1296 K. Right:
-the residuals from the least-squares curve. The moving figure einstein-solid lets the reader drag the temperature.
+the residuals from the least-squares curve. The moving figure einstein-solid lets the reader drag the Einstein
+temperature and watch the curve, the residuals and their sum of squares.
 
 The program checks the numbers of the text: the fit gives 1296.0 K, the residuals run from +0.68 J/(mol K) at 222.4 K
 to -0.51 at 413.0 K, and the point at 879.7 K lies 1.25 above the curve.

@@ -1,7 +1,7 @@
 ---
 title: Tán sắc và hấp thụ
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/06-ctr-kramers-kronig.md
-source_hash: "577fa178"
+source_hash: "b38f59ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ n(\omega) - 1 = \frac{2}{\pi}\,\mathrm{P}\!\int_0^{\infty}\frac{\omega'\kappa
 Hãy đọc trọng số $1/(\omega'^2 - \omega^2)$. Sự hấp thụ ở các tần số cao hơn $\omega$ làm tăng chiết suất tại $\omega$, và sự hấp thụ ở các tần số thấp hơn làm giảm nó. Thủy tinh hấp thụ mạnh trong vùng tử ngoại, phía trên vùng khả kiến, nên chiết suất của nó lớn hơn 1 và tăng dần về phía màu lam, như lăng kính của @fig:ctr-opening cho thấy. Phía trên vạch của môi trường mẫu, chiết suất giảm xuống dưới 1. Và nếu $\kappa$ bằng không ở mọi tần số thì $n$ sẽ bằng 1 ở mọi tần số: một vật liệu làm lệch ánh sáng phải hấp thụ nó ở đâu đó (@fig:ctr-kk-lorentz).
 
 ::: figure fig:ctr-kk-lorentz {fig=f4-02-kk-lorentz width=1 interactive=kramers-kronig}
-(a) Vạch của môi trường mẫu của @fig:ctr-opening, với $\omega_\mathrm{p} = 0{,}6\,\omega_0$ và $\gamma = 0{,}05\,\omega_0$: $\chi''$ (màu nhấn) và $\chi'$ (màu mực) theo $\omega/\omega_0$, và các giá trị của $\chi'$ tính chỉ từ $\chi''$, bằng @eq:ctr-kk-even (các chấm). (b) Chiết suất $n$ của nó (màu mực) và ước lượng vạch hẹp của @ex:ctr-model-index (nét đứt) theo $\omega/\omega_0$; các chấm đánh dấu $\omega = 0{,}5\,\omega_0$ và $2\,\omega_0$. Trong hình động, người đọc vẽ một dải hấp thụ và chiết suất mà tính nhân quả đòi hỏi đi theo.
+(a) Vạch của môi trường mẫu của @fig:ctr-opening, với $\omega_\mathrm{p} = 0{,}6\,\omega_0$ và $\gamma = 0{,}05\,\omega_0$: $\chi''$ (màu nhấn) và $\chi'$ (màu mực) theo $\omega/\omega_0$, và các giá trị của $\chi'$ tính chỉ từ $\chi''$, bằng @eq:ctr-kk-even (các chấm). (b) Chiết suất $n$ của nó (màu mực) và ước lượng vạch hẹp của @ex:ctr-model-index (nét đứt) theo $\omega/\omega_0$; các chấm đánh dấu $\omega = 0{,}5\,\omega_0$ và $2\,\omega_0$. Trong hình động, các thanh trượt đặt tâm, độ rộng và cường độ của dải hấp thụ, và chiết suất mà tính nhân quả đòi hỏi thay đổi theo.
 :::
 
 ## Một vạch hẹp và quy tắc tổng

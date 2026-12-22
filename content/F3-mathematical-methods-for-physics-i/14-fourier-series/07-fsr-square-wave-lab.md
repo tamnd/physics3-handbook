@@ -36,7 +36,7 @@ A square wave sounds harsh and carries more power than a sine of the same peak. 
 *The spectrum.* @fig:fsr-lab-spectrum shows one spectrum of the square wave. The lines stand at the odd multiples of \qty{200}{Hz}, as the series predicts. But the highest line is the harmonic 3, and the fundamental is 10.1 dB below it. A square wave has its harmonic 3 at 9.5 dB below the fundamental, by @eq:fsr-decibels. Small lines at the even harmonics, 36 to 41 dB below the harmonic 3, come from the speaker: the square wave has none.
 
 ::: figure fig:fsr-lab-spectrum {fig=f3-14-lab-spectrum width=0.8}
-Simulated readings of @lab:fsr-square-wave: one spectrum of the square wave of \qty{200}{Hz}, as phone B shows it, in decibels below the highest line. The numbers give the harmonic of each line. The odd harmonics (accent) are the wave; the fundamental is 10.1 dB below the harmonic 3. The even harmonics (grey), near -40 dB, come from the speaker.
+Simulated readings of @lab:fsr-square-wave: one spectrum of the square wave of \qty{200}{Hz}, as phone B shows it, in decibels below the highest line. The numbers give the harmonic of each line. The odd harmonics (accent) are the wave; the fundamental is 10.1 dB below the harmonic 3. The even harmonics (grey), near $-40$ dB, come from the speaker.
 :::
 
 The five spectra of the square wave give these heights, in the units of the screen:

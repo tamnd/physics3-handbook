@@ -1,7 +1,7 @@
 ---
 title: Các cặp điều hòa và thế phức
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/03-anf-potentials.md
-source_hash: "75e1e9b6"
+source_hash: "b03f1ba5"
 translator: agent
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ $$ \Phi(z) = -\frac{\lambda}{2\pi\varepsilon_0} \ln(z + a) + \frac{\lambda}{2\pi
 Phần thực là $\phi = (\lambda/2\pi\varepsilon_0)\ln m$ với $m = |z - a|/|z + a|$. Các mặt đẳng thế là các đường cong có $m$ không đổi, đó là các đường tròn quanh mỗi điện tích, các đường tròn Apollonius, và $m = 1$ là đường thẳng $x = 0$ ở chính giữa, nơi $\phi = 0$. Phần ảo là $\psi = (\lambda/2\pi\varepsilon_0)\bigl(\arg(z - a) - \arg(z + a)\bigr)$, góc mà đoạn thẳng giữa hai điện tích chắn tại $z$, có dấu. Một đường cong trên đó góc này không đổi là một cung của một đường tròn đi qua cả hai điện tích, nên các đường sức là những cung như vậy (@fig:anf-charge-pair).
 
 ::: figure fig:anf-charge-pair {fig=f4-01-charge-pair width=1 interactive=line-charge-pair}
-Điện trường của các điện tích dây $+\lambda$ tại $z = -a$ và $-\lambda$ tại $z = +a$, với $a = \qty{5.0}{cm}$, từ @eq:anf-pair. Các mặt đẳng thế $m = \tfrac{1}{8}$, $\tfrac{1}{4}$, $\tfrac{1}{2}$, $1$, $2$, $4$ và $8$ là các đường tròn (nét đứt), cách nhau những bước thế bằng nhau, và $m = 1$ là đường thẳng ở chính giữa. Các đường sức là các cung của những đường tròn đi qua cả hai điện tích. Tại $P = (3, 4)\,\unit{cm}$, điện trường $\mathbf{E}$ của @ex:anf-line-pair (màu nhấn) tiếp tuyến với đường sức qua $P$. Trong hình động, hãy kéo một trong hai điện tích và đổi dấu của nó.
+Điện trường của các điện tích dây $+\lambda$ tại $z = -a$ và $-\lambda$ tại $z = +a$, với $a = \qty{5.0}{cm}$, từ @eq:anf-pair. Các mặt đẳng thế $m = \tfrac{1}{8}$, $\tfrac{1}{4}$, $\tfrac{1}{2}$, $1$, $2$, $4$ và $8$ là các đường tròn (nét đứt), cách nhau những bước thế bằng nhau, và $m = 1$ là đường thẳng ở chính giữa. Các đường sức là các cung của những đường tròn đi qua cả hai điện tích. Tại $P = (3, 4)\,\unit{cm}$, điện trường $\mathbf{E}$ của @ex:anf-line-pair (màu nhấn) tiếp tuyến với đường sức qua $P$. Trong hình động, các thanh trượt đặt dấu của điện tích bên phải và khoảng cách $a$ từ mỗi điện tích tới gốc.
 :::
 
 ::: example ex:anf-line-pair (Điện trường của một cặp dây)

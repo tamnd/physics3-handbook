@@ -35,7 +35,7 @@ In three dimensions there are three edge vectors, one for each coordinate. The s
 An ellipse with the semi-axes $a$ and $b$ is the region $x^2/a^2 + y^2/b^2 \le 1$. In Cartesian coordinates its area needs the same substitution as the half disc of @sec:mul-double. It is easier to stretch a disc. Put
 $$ x = a\xi , \qquad y = b\eta , $$ {#eq:mul-stretch}
 where $\xi$ and $\eta$ are pure numbers. The ellipse becomes the unit disc $\xi^2 + \eta^2 \le 1$, whose area is $\pi$. The derivatives are $\partial x/\partial\xi = a$, $\partial y/\partial\eta = b$ and zero for the other two, so $J = ab$. Every small square of the $\xi\eta$ plane is stretched by $a$ along $x$ and by $b$ along $y$ (@fig:mul-ellipse-map). Then
-$$ A = \iint_\mathrm{disc} ab\,\mathrm{d}\xi\,\mathrm{d}\eta = \pi ab . $$ {#eq:mul-ellipse-area}
+$$ A = \iint_\text{disc} ab\,\mathrm{d}\xi\,\mathrm{d}\eta = \pi ab . $$ {#eq:mul-ellipse-area}
 For $a = b$ this is the disc, $\pi a^2$. The stretch also gives the centre of mass of a half ellipse without a new integral. In the half disc it is at $4/(3\pi)$ of the radius. The stretch along $y$ multiplies every height by $b$, so in the half ellipse it is at $4b/(3\pi)$.
 
 ::: figure fig:mul-ellipse-map {fig=f3-04-ellipse-map width=1}

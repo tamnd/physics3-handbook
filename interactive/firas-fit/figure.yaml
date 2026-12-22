@@ -1,0 +1,56 @@
+# Q1, chapter 3, fig:bbr-firas-fit. The 43 FIRAS points against Planck's law at T = 2.725 K + d, with d set by the
+# reader in micro kelvin. Left: the residuals in units of their standard uncertainties. Right: chi^2 against d, a
+# parabola with its lowest point 45.1 at d = 15.0 uK (T = 2.725015 K), and a dotted line 1 above the minimum. The
+# start value d = 15 is the best value of the still picture figs/Q1/q1-03-firas-fit.py to 0.1 uK. When the dot
+# passes the dotted line, T is more than one standard uncertainty, 7.6e-6 K, from the best value.
+inputs:
+  - key: d
+    label:
+      en: "<var>T</var> − 2.725 K (µK)"
+      vi: "<var>T</var> − 2,725 K (µK)"
+    min: -10
+    max: 40
+    step: 0.1
+    start: 15
+readout:
+  - key: T
+    label: "<var>T</var>"
+    unit: "K"
+    digits: 6
+  - key: chi2
+    label: "<var>χ</var><sup>2</sup>"
+    unit: ""
+    digits: 2
+  - key: dchi
+    label:
+      en: "Rise above the minimum"
+      vi: "Phần tăng so với cực tiểu"
+    unit: ""
+    digits: 2
+  - key: n1
+    label:
+      en: "Points within one <var>σ</var>"
+      vi: "Số điểm trong khoảng một <var>σ</var>"
+    unit: ""
+    digits: 0
+say:
+  inside:
+    en: "The rise of chi squared is less than 1, so this T lies within one standard uncertainty of the best value."
+    vi: "Chi bình phương tăng ít hơn 1, nên T này nằm trong khoảng một độ bất định chuẩn quanh giá trị tốt nhất."
+  outside:
+    en: "Chi squared is {dchi} above its minimum. This T lies more than one standard uncertainty from the best value."
+    vi: "Chi bình phương lớn hơn cực tiểu {dchi}. T này cách giá trị tốt nhất hơn một độ bất định chuẩn."
+checks:
+  # chi^2 = sum ((I - B_nu(T))/sigma)^2 of the 43 points and the number of |residual| < 1, computed in Python as in
+  # figs/Q1/q1-03-firas-fit.py with b_nu() and firas() of figs/Q1/_q1_03.py; the minimum is 45.09642191601232 at
+  # 2.7250153321561994 K. 0 gives the 49.2 at 2.725 K of the text and 31 of 43 within one sigma at the start
+  - in: {}
+    out: {T: 2.725015, chi2: 45.098343212321936, n1: 31, say: inside}
+  - in: {d: 0}
+    out: {T: 2.725, chi2: 49.19006886013264, dchi: 4.093646944120323, n1: 26, say: outside}
+  - in: {d: -10}
+    out: {T: 2.72499, chi2: 56.27134220907777, dchi: 11.174920293065455, n1: 28, say: outside}
+  - in: {d: 40}
+    out: {T: 2.72504, chi2: 55.69338622301063, dchi: 10.59696430699831, n1: 28, say: outside}
+  - in: {d: 25}
+    out: {T: 2.725025, chi2: 46.724115495964156, dchi: 1.6276935799518384, n1: 31, say: outside}
