@@ -44,7 +44,7 @@ The two parts are at right angles, @fig:dst-velocity-triangle. The velocity of t
 $$ v = \sqrt{v_\mathrm{r}^2 + v_\mathrm{t}^2} , $$ {#eq:dst-space-velocity}
 and it makes the angle $\theta$ with the line of sight, with $\tan\theta = v_\mathrm{t}/\lvert v_\mathrm{r}\rvert$. Here $\theta$ is measured from the line of sight away from the Sun for a star that moves away, and towards the Sun for one that comes closer.
 
-::: figure fig:dst-velocity-triangle {fig=a1-06-velocity-triangle width=0.8}
+::: figure fig:dst-velocity-triangle {fig=a1-06-velocity-triangle width=0.8 interactive=dst-space-velocity}
 The velocity of a star at the distance $d$, a sketch not to scale. The space velocity $v$ (accent) splits into the radial velocity $v_\mathrm{r}$ along the line of sight and the tangential velocity $v_\mathrm{t}$ across it. The angle $\theta$ lies between $v$ and the line of sight. In one year the star moves across the sky by the angle $\mu$, seen from the Sun.
 :::
 

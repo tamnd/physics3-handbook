@@ -1,0 +1,11 @@
+key: ittc2021
+type: standard
+authors: [International Towing Tank Conference]
+title: "Resistance Test, ITTC Recommended Procedures and Guidelines 7.5-02-02-01"
+edition: Revision 05
+publisher: International Towing Tank Conference
+year: 2021
+url: https://www.ittc.info/media/11780/75-02-02-01.pdf
+accessed: 2026-12-22
+open: true
+note: The procedure for the resistance test of a ship model in a towing tank, approved by the 29th ITTC in 2021. It gives the ITTC 1957 model-ship correlation line, C_F = 0.075/(log10 Re - 2)^2, and states that the line was based on the Hughes version of a flat plate friction line. The wave part of the resistance is found by subtracting (1 + k) times C_F from the total. The line itself was adopted by the 8th ITTC in 1957. F1 Chapter 6 cites it for the friction line used to scale ship model tests.

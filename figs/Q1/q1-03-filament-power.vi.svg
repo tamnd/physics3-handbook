@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.26pt" height="166.47pt" viewBox="0 0 375.26 166.47">
 <!-- figure q1-03-filament-power from figs/Q1/q1-03-filament-power.py, function filament_power; fig:bbr-filament-power -->
-<metadata id="m3-figure">{"name": "q1-03-filament-power", "source": "figs/Q1/q1-03-filament-power.py", "function": "filament_power", "labels": ["fig:bbr-filament-power"], "sha256": "1bc437ef312e15f733da4682b4a24b0cba219576252afc653bb2263030292a30", "sidecar": "c1a9786b71f246a1988c402d7ac4459be802099db1ff35b8014514a8adb20477", "alt": "A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper."}</metadata>
+<metadata id="m3-figure">{"name": "q1-03-filament-power", "source": "figs/Q1/q1-03-filament-power.py", "function": "filament_power", "labels": ["fig:bbr-filament-power"], "sha256": "20c8a392db944964459bf0fb5c2bd60d7fcc2080e8c9ab178cd3927491a7e15d", "sidecar": "c1a9786b71f246a1988c402d7ac4459be802099db1ff35b8014514a8adb20477", "alt": "A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -198,43 +198,43 @@
 <use xlink:href="#glyph-1-2" x="42.281" y="10.006"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="315.088" y="21.32"/>
-<use xlink:href="#glyph-2-3" x="319.897" y="21.32"/>
+<use xlink:href="#glyph-2-2" x="176.432" y="36.663"/>
+<use xlink:href="#glyph-2-3" x="181.241" y="36.663"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="326.127" y="21.32"/>
-<use xlink:href="#glyph-2-5" x="329.613" y="21.32"/>
+<use xlink:href="#glyph-2-4" x="187.47" y="36.663"/>
+<use xlink:href="#glyph-2-5" x="190.956" y="36.663"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-6" x="336.352" y="21.32"/>
-<use xlink:href="#glyph-2-7" x="340.821" y="21.32"/>
+<use xlink:href="#glyph-2-6" x="197.695" y="36.663"/>
+<use xlink:href="#glyph-2-7" x="202.164" y="36.663"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-8" x="345.388" y="21.32"/>
+<use xlink:href="#glyph-2-8" x="206.732" y="36.663"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-9" x="351.448" y="21.32"/>
-<use xlink:href="#glyph-2-10" x="355.604" y="21.32"/>
-<use xlink:href="#glyph-2-11" x="357.57" y="21.32"/>
-<use xlink:href="#glyph-2-12" x="361.726" y="21.32"/>
+<use xlink:href="#glyph-2-9" x="212.792" y="36.663"/>
+<use xlink:href="#glyph-2-10" x="216.948" y="36.663"/>
+<use xlink:href="#glyph-2-11" x="218.914" y="36.663"/>
+<use xlink:href="#glyph-2-12" x="223.07" y="36.663"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="322.125" y="35.574"/>
-<use xlink:href="#glyph-2-3" x="326.933" y="35.574"/>
+<use xlink:href="#glyph-2-2" x="238.173" y="73.708"/>
+<use xlink:href="#glyph-2-3" x="242.982" y="73.708"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="333.163" y="35.574"/>
-<use xlink:href="#glyph-2-5" x="336.649" y="35.574"/>
+<use xlink:href="#glyph-2-4" x="249.212" y="73.708"/>
+<use xlink:href="#glyph-2-5" x="252.697" y="73.708"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="343.388" y="35.574"/>
-<use xlink:href="#glyph-2-7" x="347.857" y="35.574"/>
+<use xlink:href="#glyph-2-6" x="259.437" y="73.708"/>
+<use xlink:href="#glyph-2-7" x="263.906" y="73.708"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-8" x="352.424" y="35.574"/>
+<use xlink:href="#glyph-2-8" x="268.473" y="73.708"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-9" x="358.484" y="35.574"/>
+<use xlink:href="#glyph-2-9" x="274.533" y="73.708"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-2-2" x="99.46" y="133.061"/>

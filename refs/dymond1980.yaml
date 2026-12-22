@@ -1,0 +1,10 @@
+key: dymond1980
+type: book
+authors: [J. H. Dymond, E. B. Smith]
+title: "The Virial Coefficients of Pure Gases and Mixtures: A Critical Compilation"
+publisher: Clarendon Press
+address: Oxford
+year: 1980
+isbn: 0-19-855361-7
+open: false
+note: The measured second virial coefficients of the gases. T1 Chapter 1 computes from them the readings of gas thermometers at a finite filling, and Chapter 13 uses them for real gases.

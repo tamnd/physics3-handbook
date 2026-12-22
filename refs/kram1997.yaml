@@ -1,0 +1,13 @@
+key: kram1997
+type: article
+authors: [Rodger Kram, Antoinette Domingo, Daniel P. Ferris]
+title: Effect of reduced gravity on the preferred walk-run transition speed
+journal: Journal of Experimental Biology
+volume: 200
+number: 4
+year: 1997
+pages: 821-826
+doi: 10.1242/jeb.200.4.821
+url: https://spot.colorado.edu/~kram/walk-run.pdf
+open: true
+note: Nine subjects walked and ran on a treadmill while a harness pulled them up to simulate gravity from 1.0 g down to 0.1 g. The walk-run transition speed was 1.98 m/s at 1.0 g, a Froude number of 0.45. The Froude number at the transition stayed between 0.45 and 0.56 from 1.0 g down to 0.4 g, but rose to 0.83 at 0.2 g and 1.13 at 0.1 g. The paper states that walking is impossible above a Froude number of 1.0 for the inverted pendulum model. F1 Chapter 6 cites it for the walk-run transition at a Froude number near 0.5 and its test in reduced gravity.

@@ -312,6 +312,55 @@ symbols:
     concept: stream-function
     volume: F4/01-analytic
     local: true
+  # Chapter 2 integrates along paths in the complex plane. C is a path and p the order of a pole in the chapter.
+  - latex: 'C'
+    macro: ""
+    meaning: path in the complex plane
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\oint'
+    macro: ""
+    meaning: integral once round a closed path, counterclockwise
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'z_0'
+    macro: ""
+    meaning: point inside a closed path
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'f^{(n)}'
+    macro: ""
+    meaning: derivative of order n
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'a_n'
+    macro: ""
+    meaning: coefficient of (z - z_0)^n in a Laurent series
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: order of a pole
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\operatorname{Res}_{z_0} f'
+    macro: ""
+    meaning: residue of f at z_0
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'C_R'
+    macro: ""
+    meaning: closing half circle
+    concept: ""
+    volume: F4/02-contour
+    local: true
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck
