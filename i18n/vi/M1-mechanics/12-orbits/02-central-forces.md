@@ -1,7 +1,7 @@
 ---
 title: Lực xuyên tâm
 source: content/M1-mechanics/12-orbits/02-central-forces.md
-source_hash: "b0cadc7b"
+source_hash: "f43024de"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Lực hấp dẫn trong [bài toán Kepler]{.idx} là lực xuyên tâm, với $
 Xét động lượng góc $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ đối với $O$ và lấy đạo hàm theo quy tắc đạo hàm của tích:
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{v} \times m\mathbf{v} + \mathbf{r} \times m\dot{\mathbf{v}}. $$
 Số hạng thứ nhất bằng không, vì tích có hướng của một vectơ với chính nó bằng không. Trong số hạng thứ hai, $m\dot{\mathbf{v}} = F(r)\,\hat{\mathbf{r}}$ theo định luật 2 Newton và @eq:central-force, và $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. Vậy
-$$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{0}, $$ {#eq:L-constant}
+$$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{0}, $$ {#eq:l-constant}
 và $\mathbf{L}$ giữ nguyên độ lớn và hướng của nó mãi mãi.
 :::
 
@@ -58,7 +58,7 @@ Thành phần xuyên tâm của vận tốc, $\dot r$, cho biết vật ra xa $O
 :::
 
 Chỉ thành phần ngang của $\mathbf{v}$ góp vào động lượng góc, vì $\hat{\mathbf{r}} \times \hat{\mathbf{r}} = \mathbf{0}$. Độ lớn của nó là
-$$ L = m r^2 \dot\theta. $$ {#eq:L-polar}
+$$ L = m r^2 \dot\theta. $$ {#eq:l-polar}
 Với @eq:central-force, định luật 2 Newton trong tọa độ cực có dạng
 $$ m\left( \ddot r - r\dot\theta^2 \right) = F(r), \qquad \frac{m}{r}\,\frac{\mathrm{d}}{\mathrm{d}t}\left( r^2\dot\theta \right) = 0. $$ {#eq:polar-newton}
 Từ phương trình thứ hai, bạn lại thấy rằng $L = m r^2\dot\theta$ không đổi. Định luật của lực chỉ có mặt trong phương trình thứ nhất. Mục 12.3 và 12.4 giải nó cho lực hấp dẫn.
@@ -68,7 +68,7 @@ Từ phương trình thứ hai, bạn lại thấy rằng $L = m r^2\dot\theta$ 
 ::: derivation der:kepler-second-law (Diện tích bằng nhau trong những khoảng thời gian bằng nhau)
 Trong khoảng thời gian $\mathrm{d}t$, đoạn thẳng nối $O$ với vật quay một góc $\mathrm{d}\theta = \dot\theta\,\mathrm{d}t$ và quét diện tích $\mathrm{d}A = \tfrac12 r^2\,\mathrm{d}\theta$ của @fig:polar-velocity (b). Vậy tốc độ quét diện tích của nó là
 $$ \frac{\mathrm{d}A}{\mathrm{d}t} = \frac12 r^2\dot\theta = \frac{L}{2m}. $$ {#eq:areal-velocity}
-Vế phải không đổi theo @eq:L-constant. Lấy tích phân từ $t_0$ đến $t_1$:
+Vế phải không đổi theo @eq:l-constant. Lấy tích phân từ $t_0$ đến $t_1$:
 $$ A(t_1) - A(t_0) = \frac{L}{2m}\,(t_1 - t_0). $$ {#eq:kepler-second}
 Diện tích quét được chỉ phụ thuộc vào độ dài của khoảng thời gian, không phụ thuộc vào thời điểm bắt đầu của khoảng đó.
 :::

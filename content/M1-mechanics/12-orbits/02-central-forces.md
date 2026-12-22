@@ -28,7 +28,7 @@ Gravity in the [Kepler problem]{.idx} is central, with $F(r) = -GMm/r^2$. A mass
 Take the angular momentum $\mathbf{L} = \mathbf{r} \times m\mathbf{v}$ about $O$ and differentiate it with the product rule:
 $$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{v} \times m\mathbf{v} + \mathbf{r} \times m\dot{\mathbf{v}}. $$
 The first term is zero, because the cross product of a vector with itself is zero. In the second term, $m\dot{\mathbf{v}} = F(r)\,\hat{\mathbf{r}}$ by Newton's second law and @eq:central-force, and $\mathbf{r} \times \hat{\mathbf{r}} = \mathbf{0}$. So
-$$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{0}, $$ {#eq:L-constant}
+$$ \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = \mathbf{0}, $$ {#eq:l-constant}
 and $\mathbf{L}$ keeps its size and its direction for all time.
 :::
 
@@ -55,7 +55,7 @@ The radial part of the velocity, $\dot r$, says how fast the body moves away fro
 :::
 
 Only the transverse part of $\mathbf{v}$ enters the angular momentum, because $\hat{\mathbf{r}} \times \hat{\mathbf{r}} = \mathbf{0}$. Its size is
-$$ L = m r^2 \dot\theta. $$ {#eq:L-polar}
+$$ L = m r^2 \dot\theta. $$ {#eq:l-polar}
 With @eq:central-force, Newton's second law in polar coordinates reads
 $$ m\left( \ddot r - r\dot\theta^2 \right) = F(r), \qquad \frac{m}{r}\,\frac{\mathrm{d}}{\mathrm{d}t}\left( r^2\dot\theta \right) = 0. $$ {#eq:polar-newton}
 From the second equation you read again that $L = m r^2\dot\theta$ is constant. The law of the force enters only the first one. Sections 12.3 and 12.4 solve it for gravity.
@@ -65,7 +65,7 @@ From the second equation you read again that $L = m r^2\dot\theta$ is constant. 
 ::: derivation der:kepler-second-law (Equal areas in equal times)
 In the time $\mathrm{d}t$ the line from $O$ to the body turns by $\mathrm{d}\theta = \dot\theta\,\mathrm{d}t$ and sweeps the area $\mathrm{d}A = \tfrac12 r^2\,\mathrm{d}\theta$ of @fig:polar-velocity (b). So the rate at which it sweeps area is
 $$ \frac{\mathrm{d}A}{\mathrm{d}t} = \frac12 r^2\dot\theta = \frac{L}{2m}. $$ {#eq:areal-velocity}
-The right side is constant by @eq:L-constant. Integrate from $t_0$ to $t_1$:
+The right side is constant by @eq:l-constant. Integrate from $t_0$ to $t_1$:
 $$ A(t_1) - A(t_0) = \frac{L}{2m}\,(t_1 - t_0). $$ {#eq:kepler-second}
 The area swept depends only on the length of the time interval, not on where the interval starts.
 :::
