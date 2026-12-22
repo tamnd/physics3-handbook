@@ -2,7 +2,7 @@
 title: The energy of the Trinity test
 ---
 
-Now the question of the chapter. An explosion puts the energy $E$ into a small volume of air in a short time. A shock front runs out into the air, and behind it is the hot fireball. Taylor took the radius $R$ of the front at the time $t$ to depend on $E$, the density $\rho_0$ of the air before the shock and the ratio $\gamma$ of the heat capacities of the air [@taylor1950a].
+Now the question of the chapter. An explosion puts the energy $E$ into a small volume of air in a short time. A shock front runs out into the air, and behind it is the hot fireball. Taylor took the radius $R$ of the front at the time $t$ to depend on three quantities [@taylor1950a]. They are $E$, the density $\rho_0$ of the air before the shock and the ratio $\gamma$ of the heat capacities of the air.
 
 ## The groups of the blast
 

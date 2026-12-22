@@ -23,7 +23,7 @@ Left: the period against the amplitude for pendulums of 1 m and 0.25 m on the Ea
 Why must a law of physics be a relation between groups? The answer is the rule of homogeneity of Chapter 3. Each side of a law of physics has one dimension, so the law holds in every system of units. Take a unit of length 10 times smaller. The numbers of $L$ and $g$ become 10 times larger, and the number of $T$ stays the same. A true law must still hold. A group has the same value in the two systems, so a relation between groups holds in both. The relation $T = 2\sqrt{L}$, with $T$ in s and $L$ in m, fits a pendulum on the Earth, but it fails when the unit of length changes. It is a rule for one place and one set of units, not a law of nature.
 
 ::: example ex:bpi-is-group (Which products are groups?)
-Find which of the three products are dimensionless: $\rho v D/\eta$ for a ball of diameter $D$ at speed $v$ in a fluid of density $\rho$ and viscosity $\eta$; $F/(\rho v D)$ for the drag force $F$ on the ball; and $v^{2}/(g D)$.
+A ball of diameter $D$ moves at the speed $v$ in a fluid of density $\rho$ and viscosity $\eta$, and $F$ is the drag force on it. Find which of the three products $\rho v D/\eta$, $F/(\rho v D)$ and $v^{2}/(g D)$ are dimensionless.
 
 *The dimensions.* $\dim\eta = \mathsf{M}\mathsf{L}^{-1}\mathsf{T}^{-1}$ from @chk:bpi-ready, and $\dim\rho = \mathsf{M}\mathsf{L}^{-3}$.
 

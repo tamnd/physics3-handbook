@@ -19,7 +19,7 @@ Why can the law use only groups? Pick $r$ quantities of the list whose columns a
 Each condition can fail, and then the count is wrong.
 
 - *The list is complete.* A missing quantity is a missing column. The law of a pendulum without $g$ in its list has no group with $T$ in it, as @sec:dan-limits found.
-- *The law does not depend on the units.* A rule that holds only in one set of units, such as a rule of thumb with a number fitted in feet, is not a law of this kind.
+- *The law does not depend on the units.* A rule of thumb with a number fitted in feet holds only in one set of units. It is not a law of this kind.
 - *The rank is the rank of the matrix.* The count uses $r$, not the number of base dimensions. The two can differ, as the next example shows.
 
 ::: example ex:bpi-rank-two (A matrix of rank 2)

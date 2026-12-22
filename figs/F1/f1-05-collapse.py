@@ -32,7 +32,7 @@ def collapse(c):
         c.path([a(th, pend_period(L, g, th)) for th in THS], color="muted", width=0.8)
         for th in MARKS:
             a.mark(th, pend_period(L, g, th), r=2.0, **sh)
-        c.text(a(4, pend_period(L, g, 4)), name, pos="above right", gap=4)
+        c.text(a(4, pend_period(L, g, 4)), name, pos="below right" if g < 5 else "above right", gap=4)
     b = Frame(c, (0, 120), (0, 10), (2.95, 0, 5.0, 1.9))
     b.axes(xlabel=r"$\theta_0$ (°)", xticks=[0, 30, 60, 90, 120], yticks=[0, 2, 4, 6, 8, 10],
            xticklabels=["0", "30", "60", "90", "120"], yticklabels=["0", "2", "4", "6", "8", "10"])

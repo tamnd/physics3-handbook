@@ -61,7 +61,7 @@ title: Solutions
 :::
 
 ::: solution exr:bpi-star
-(a) $\dim G = \mathsf{M}^{-1}\mathsf{L}^{3}\mathsf{T}^{-2}$. The columns of $T$, $R$ and $\rho$ are independent, so $r = 3$ and $k = 1$. (b) $G\rho$ has the dimension $\mathsf{T}^{-2}$, so the group is $T\sqrt{G\rho}$, and it is a constant: $T = C/\sqrt{G\rho}$. The radius is in no group, so a large star and a small star of one density have one period. (c) $1/\sqrt{6.674 \times 10^{-11} \times 1410} = \qty{3260}{s}$.
+(a) $\dim G = \mathsf{M}^{-1}\mathsf{L}^{3}\mathsf{T}^{-2}$. The columns of $T$, $R$ and $\rho$ are independent, so $r = 3$ and $k = 1$. (b) $G\rho$ has the dimension $\mathsf{T}^{-2}$, so the group is $T\sqrt{G\rho}$, and it is a constant: $T = C/\sqrt{G\rho}$. The radius is in no group, so a large star and a small star of one density have one period. (c) With $G = \const{G}$, $1/\sqrt{G \times 1410} = \qty{3260}{s}$.
 :::
 
 ::: answer exr:bpi-spring-stretch
@@ -93,7 +93,7 @@ Use $k = n - r$. A column that is a combination of the old columns does not chan
 :::
 
 ::: solution exr:bpi-stokes
-(a) $3\pi\eta D v = (\rho_\text{b} - \rho) g \pi D^{3}/6$ gives $v = D^{2}(\rho_\text{b} - \rho) g/(18\eta) = (0.0020)^{2} \times 6400 \times 9.807/(18 \times 10) = \qty{1.39e-3}{m/s}$. (b) $\mathrm{Re} = 1400 \times 1.39 \times 10^{-3} \times 0.0020/10 = 3.9 \times 10^{-4}$, much smaller than 1. (c) $0.10/(1.39 \times 10^{-3}) = 72$ s. The same equation solved for $\eta$ gives the viscosity from the measured time of fall: $\eta = D^{2}(\rho_\text{b} - \rho) g t/(18 \times \qty{0.10}{m})$.
+(a) $3\pi\eta D v = (\rho_\text{b} - \rho) g \pi D^{3}/6$ gives $v = D^{2}(\rho_\text{b} - \rho) g/(18\eta) = (0.0020)^{2} \times 6400 \times g/(18 \times 10) = \qty{1.39e-3}{m/s}$, with $g = \const{g_n}$. (b) $\mathrm{Re} = 1400 \times 1.39 \times 10^{-3} \times 0.0020/10 = 3.9 \times 10^{-4}$, much smaller than 1. (c) $0.10/(1.39 \times 10^{-3}) = 72$ s. The same equation solved for $\eta$ gives the viscosity from the measured time of fall: $\eta = D^{2}(\rho_\text{b} - \rho) g t/(18 \times \qty{0.10}{m})$.
 :::
 
 ::: answer exr:bpi-sand
@@ -101,7 +101,7 @@ $\mathrm{Re} = 5.3$ and $v = \qty{0.027}{m/s}$. The law of Stokes gives 0.036 m/
 :::
 
 ::: hint exr:bpi-sand
-The weight less the buoyancy is $F = (2650 - 998) \times 9.807 \times \pi (2.0 \times 10^{-4})^{3}/6 = \qty{6.79e-8}{N}$. With @eq:bpi-cd, $C_\mathrm{D}\mathrm{Re}^{2} = (8/\pi)\rho F/\eta^{2} = 172$, and this group holds no speed. Try values of $\mathrm{Re}$ on the curve until $C_\mathrm{D}\mathrm{Re}^{2} = 172$. Then $v = \mathrm{Re}\,\eta/(\rho D)$.
+The weight less the buoyancy is $F = (2650 - 998) \times g \times \pi (2.0 \times 10^{-4})^{3}/6 = \qty{6.79e-8}{N}$, with $g = \const{g_n}$. With @eq:bpi-cd, $C_\mathrm{D}\mathrm{Re}^{2} = (8/\pi)\rho F/\eta^{2} = 172$, and this group holds no speed. Try values of $\mathrm{Re}$ on the curve until $C_\mathrm{D}\mathrm{Re}^{2} = 172$. Then $v = \mathrm{Re}\,\eta/(\rho D)$.
 :::
 
 ::: answer exr:bpi-ship
@@ -141,5 +141,5 @@ The weight less the buoyancy is $F = (2650 - 998) \times 9.807 \times \pi (2.0 \
 :::
 
 ::: solution exr:bpi-tin-data
-(a) With $h_2 = 0$, @eq:bpi-drain gives $t \propto \sqrt{H}$ at one $d$ and one $D$. (b) $\log(129.8/57.6)/\log(0.20/0.04) = 0.505$. (c) $0.505 - 0.500 = 0.005$, less than the uncertainty 0.007. (d) For $H = 0.04$ m, $57.6 \times \sqrt{9.807/0.04} = 902$, and the other points give 920, 906, 919 and 909. The group is constant, as the law says for one tin. @eq:bpi-drain gives the constant $(D/d)^{2}\sqrt{2}/c$, so $c$ is near 0.62.
+(a) With $h_2 = 0$, @eq:bpi-drain gives $t \propto \sqrt{H}$ at one $d$ and one $D$. (b) $\log(129.8/57.6)/\log(0.20/0.04) = 0.505$. (c) $0.505 - 0.500 = 0.005$, less than the uncertainty 0.007. (d) For $H = 0.04$ m, $57.6 \times \sqrt{g/0.04} = 902$ with $g = \const{g_n}$, and the other points give 920, 906, 919 and 909. The group is constant, as the law says for one tin. @eq:bpi-drain gives the constant $(D/d)^{2}\sqrt{2}/c$, so $c$ is near 0.62.
 :::

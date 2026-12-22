@@ -2,7 +2,7 @@
 title: "Lab: draining bottles"
 ---
 
-Water runs out of a bottle through a small hole in its cap. The time $t_\text{d}$ for the level to fall from the height $h_1$ to the height $h_2$ above the hole depends on the diameter $d$ of the hole, the inner diameter $D$ of the bottle, the two heights and $g$. The density of the water is the only quantity with $\mathsf{M}$, so it drops out. The list $t_\text{d}$, $d$, $D$, $h_1$, $h_2$, $g$ has $n = 6$ and the rank 2, so it has four groups:
+Water runs out of a bottle through a small hole in its cap. The level falls from the height $h_1$ to the height $h_2$ above the hole in the time $t_\text{d}$. This time depends on the diameter $d$ of the hole, the inner diameter $D$ of the bottle, the two heights and $g$. The density of the water is the only quantity with $\mathsf{M}$, so it drops out. The list $t_\text{d}$, $d$, $D$, $h_1$, $h_2$, $g$ has $n = 6$ and the rank 2, so it has four groups:
 $$ t_\text{d}\sqrt{\frac{g}{h_1}} = f\left( \frac{d}{D}, \frac{h_2}{h_1}, \frac{d}{h_1} \right) . $$ {#eq:bpi-drain-groups}
 The viscosity and the surface tension of the water are not on the list. So the law holds when the jet is fast and the hole is not so small that the water drips.
 

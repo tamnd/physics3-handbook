@@ -13,7 +13,7 @@ In 1915 Lord Rayleigh asked physicists to use the method of dimensions more ofte
 :::
 
 ::: note {for=history}
-G. I. Taylor worked out the theory of the blast wave of a large explosion during the war, and published it in 1950 [@taylor1950a]. In a second paper he measured the photographs of the Trinity test, which had been published in 1947, and found the energy [@taylor1950b]. His estimate was 16 800 tons of TNT. He also gave a higher estimate, 23 700 tons, and he said that it probably overestimates the energy. The yield was still secret at that time.
+G. I. Taylor worked out the theory of the blast wave of a large explosion during the war, and published it in 1950 [@taylor1950a]. In a second paper he measured the photographs of the Trinity test, which had been published in 1947, and found the energy [@taylor1950b]. He gave the energy as the mass of TNT with the same energy, and his estimate was 16 800 tons. He also gave a higher estimate, 23 700 tons, and he said that it probably overestimates the energy. The yield was still secret at that time.
 :::
 
 ## Uses today
