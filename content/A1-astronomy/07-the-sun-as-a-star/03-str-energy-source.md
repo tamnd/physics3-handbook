@@ -2,7 +2,7 @@
 title: What could power the Sun?
 ---
 
-The Sun sends out $\qty{3.83e26}{W}$, and it has done so for a very long time. How long, and what feeds it? In the nineteenth century the question set physicists against geologists and biologists. Physics knew two sources of heat, chemistry and gravity, and neither could keep the Sun shining for as long as the rocks and the fossils seemed to need. This section dates the Earth, tries the two old sources, and follows the way out that opened in 1920.
+The Sun sends out $\qty{3.83e26}{W}$, and it has done so for a long time. How long, and what feeds it? In the nineteenth century the question set physicists against geologists and biologists. Physics knew two sources of heat, chemistry and gravity, and neither could keep the Sun shining for as long as the rocks and the fossils seemed to need. This section dates the Earth, tries the two old sources, and follows the way out that opened in 1920.
 
 ## How old is the Earth?
 
@@ -22,7 +22,7 @@ In 1956 Clair Patterson measured the lead in three stony meteorites and two iron
 The lead isochron of Patterson [@patterson1956]. The ratio of lead-207 to lead-204 against that of lead-206 to lead-204, in three stony meteorites (Nuevo Laredo, Forest City and Modoc) and two iron meteorites (Henbury and Canyon Diablo). The solid line is the fit to the five points, of slope 0.603. The dashed lines show the slopes of @eq:str-isochron for ages of 3.0 and 6.0 billion years, through the lead of the iron meteorites.
 :::
 
-The ages have since become far more precise. The oldest solid grains of the Solar System, white inclusions in some meteorites, formed $\qty{4567.30}{Myr} \pm \qty{0.16}{Myr}$ ago [@connelly2012]. The Earth is about $\qty{4.54e9}{yr}$ old, to about 1 percent [@dalrymple2001]. Grains of the mineral zircon from Western Australia, $\qty{4.4e9}{yr}$ old, carry the mark of liquid water [@wilde2001]. The Sun formed with the Solar System, and for most of that time it has kept the Earth warm enough for liquid water.
+The ages have since become far more precise. The oldest solid grains of the Solar System, white inclusions in some meteorites, formed $\qty{4567.30e6}{yr} \pm \qty{0.16e6}{yr}$ ago [@connelly2012]. The Earth is about $\qty{4.54e9}{yr}$ old, to about 1 percent [@dalrymple2001]. Grains of the mineral zircon from Western Australia, $\qty{4.4e9}{yr}$ old, carry the mark of liquid water [@wilde2001]. The Sun formed with the Solar System, and for most of that time it has kept the Earth warm enough for liquid water.
 
 To shine at today's power for $t = \qty{4.57e9}{yr}$, the Sun must give out
 $$ \frac{L_\odot t}{M_\odot} = \frac{\qty{3.828e26}{W} \times \qty{1.44e17}{s}}{\qty{1.988e30}{kg}} = \qty{2.8e13}{J/kg} $$
@@ -37,7 +37,7 @@ Suppose that the Sun were made of coal that burns at the rate needed to send out
 
 The whole energy is $E = M_\odot \times \qty{3e7}{J/kg} = \qty{1.988e30}{kg} \times \qty{3e7}{J/kg} = \qty{6.0e37}{J}$. At the rate $L_\odot$ it lasts
 $$ t = \frac{E}{L_\odot} = \frac{\qty{6.0e37}{J}}{\qty{3.828e26}{W}} = \qty{1.6e11}{s} , $$
-or $\qty{1.6e11}{s} / \qty{3.156e7}{s/yr} = 4900$ years. The oxygen to burn the coal would add 2.7 times its mass and no more energy, so a real Sun of coal and oxygen would last less, about 1300 years.
+or $\qty{4.9e3}{yr}$, as one year is $\qty{3.156e7}{s}$. The oxygen to burn the coal would add 2.7 times its mass and no more energy, so a real Sun of coal and oxygen would last less, about 1300 years.
 :::
 
 A Sun of coal lit when the pyramids of Egypt were built, about 4500 years ago, would be nearly burnt out today. The best chemical fuels give at most a few times more than coal for each kilogram. The reason is the size of chemical energy: a reaction moves electrons between atoms and gives a few electronvolts for each atom. The need of $\qty{2.8e13}{J/kg}$ is, for each nucleon, $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, or $\qty{0.29}{MeV}$, about a hundred thousand times more than chemistry gives.
@@ -62,7 +62,7 @@ $$ t_\mathrm{KH} = \frac{G M^2}{R L} . $$ {#eq:str-kh}
 Find $t_\mathrm{KH}$ for the Sun. Then find the time for which the Sun could have shone at today's power if it shrank from a thin cloud to its present size with a uniform density.
 
 By @eq:str-kh,
-$$ t_\mathrm{KH} = \frac{\const{G} \times (\qty{1.988e30}{kg})^2}{\qty{6.957e8}{m} \times \qty{3.828e26}{W}} = \qty{9.91e14}{s} = \qty{3.14e7}{yr} . $$
+$$ t_\mathrm{KH} = \frac{\const{G} \times (\qty{1.988e30}{kg})^2}{\qty{6.957e8}{m} \times \qty{3.828e26}{W}} = \qty{9.90e14}{s} = \qty{3.14e7}{yr} . $$
 A uniform ball has $|U| = \frac{3}{5}GM^2/R$, and half of it was radiated, so the Sun could have shone for $\frac{3}{10} t_\mathrm{KH} = \qty{9.4e6}{yr}$.
 :::
 
@@ -91,13 +91,13 @@ In August 1920 Arthur Eddington took this up in his address to the British Assoc
 @fig:str-timescales sets the three sources side by side, each as the time it could feed the Sun at today's power.
 
 ::: figure fig:str-timescales {fig=a1-07-timescales width=1}
-How long each source could keep the Sun shining at today's power, on a log scale of time in years: a Sun of coal, a few thousand years (@ex:str-coal); the shrinking Sun, tens of millions of years (@ex:str-kh); the fusion of hydrogen into helium in a tenth of its mass, about 10 billion years. The age of the Earth and of the oldest grains of the Solar System, 4.5 to 4.6 billion years, is marked for comparison [@connelly2012].
+How long each source could keep the Sun shining at today's power, on a log scale of time in years. A Sun of coal lasts a few thousand years (@ex:str-coal), and the shrinking Sun tens of millions of years (@ex:str-kh). The fusion of hydrogen into helium in a tenth of its mass lasts about 10 billion years. The age of the Earth and of the oldest grains of the Solar System, 4.5 to 4.6 billion years, is marked for comparison [@connelly2012].
 :::
 
 Eddington knew where the energy could come from, but not how. Two protons repel each other, and at the temperature of the core they seemed far too slow to touch. Quantum physics, and Hans Bethe in 1939, gave the answer [@bethe1939]. The next section follows the reactions.
 
 ::: check chk:str-energy-source
-1. In @eq:str-isochron, what is the slope of the line for a body that formed very recently, with $t$ near zero?
+1. In @eq:str-isochron, what is the slope of the line for a body that formed a short time ago, with $t$ near zero?
 2. Why does the lead of iron meteorites mark the start of the line?
 3. Coal gives $\qty{3e7}{J/kg}$. How many joules is that for each atom of carbon, in electronvolts? Take the mass of a carbon atom as $12\,m_\mathrm{u}$.
 4. By how much does the Kelvin-Helmholtz time change if a star of the same mass and radius is ten times as luminous?

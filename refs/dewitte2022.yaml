@@ -1,0 +1,12 @@
+key: dewitte2022
+type: article
+authors: [Steven Dewitte, Jan Cornelis, Mustapha Meftah]
+title: "Centennial Total Solar Irradiance Variation"
+journal: Remote Sensing
+volume: 14
+number: 5
+year: 2022
+pages: "1072"
+doi: 10.3390/rs14051072
+open: true
+note: The ROB composite of the total solar irradiance and its reconstruction back over a century; under CC BY 4.0. Cited by ROB for the file ROB_TSI_composite_latest.txt that the data set tsi-composite uses.

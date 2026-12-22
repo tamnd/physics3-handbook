@@ -19,7 +19,7 @@ A pyrheliometer of the kind of Pouillet has a blackened face of area $\qty{78.5}
 :::
 
 ::: exercise exr:str-aperture (An aperture to a fraction of a micrometre) {level=2 kind=computation}
-A radiometer has a round precision aperture of area $\qty{0.500}{cm^2}$. (a) Find its diameter, and the power of the sunlight that passes it at $F_\oplus$. (b) The flux must be known to 30 parts in a million from the area alone. To what fraction, and to how many micrometres, must the diameter be known? (c) The electrical power is measured to $\qty{1}{\micro W}$. What fraction of the power in (a) is that?
+A radiometer has a round precision aperture of area $\qty{0.500}{cm^2}$. (a) Find its diameter, and the power of the sunlight that passes it at $F_\oplus$. (b) The flux must be known to 30 parts in a million from the area by itself. To what fraction, and to how many micrometres, must the diameter be known? (c) The electrical power is measured to $\qty{1}{\micro W}$. What fraction of the power in (a) is that?
 :::
 
 ::: exercise exr:str-year (Sunlight over the year) {level=2 kind=data}
@@ -37,7 +37,7 @@ The Earth takes in $\qty{1.74e17}{W}$ of sunlight (@ex:str-luminosity). Suppose 
 ## Size, mass and temperature
 
 ::: exercise exr:str-angle-year (The Sun's angle over the year) {level=2 kind=computation}
-The angular diameter of the Sun is $\qty{32.52}{′}$ at perihelion, at the distance 0.9833 au, and $\qty{31.45}{′}$ at aphelion, at 1.0167 au. (a) Find the radius of the Sun from each pair of values. Do they agree? (b) Find the eccentricity of the Earth's orbit from the two angles alone, without the distances.
+The angular diameter of the Sun is $\qty{32.52}{′}$ at perihelion, at the distance 0.9833 au, and $\qty{31.45}{′}$ at aphelion, at 1.0167 au. (a) Find the radius of the Sun from each pair of values. Do they agree? (b) Find the eccentricity of the Earth's orbit from the two angles only, without the distances.
 :::
 
 ::: exercise exr:str-surface-gravity (Gravity at the surface) {level=1 kind=computation}

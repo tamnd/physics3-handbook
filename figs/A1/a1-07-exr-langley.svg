@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.99pt" height="157.43pt" viewBox="0 0 299.99 157.43">
-<!-- figure a1-07-exr-langley from figs/A1/a1-07-exr-langley.py, function langley; no label -->
-<metadata id="m3-figure">{"name": "a1-07-exr-langley", "source": "figs/A1/a1-07-exr-langley.py", "function": "langley", "labels": [], "sha256": "f37211625bcfd8de3091fc4193eb2a93298e0abd927ea904e2d5e06aa2ad1566", "alt": "A plot of the flux of sunlight, on a log scale from 700 to 1500 watts per square metre, against the air mass from 0 to 3.2. Four points fall on a straight line: 1067 at air mass 1.2, 1008 at 1.5, 916 at 2.0 and 758 at 3.0. A dashed line through them goes back to air mass zero, where it meets the flux axis near 1340."}</metadata>
+<!-- figure a1-07-exr-langley from figs/A1/a1-07-exr-langley.py, function langley; fig:str-exr-langley -->
+<metadata id="m3-figure">{"name": "a1-07-exr-langley", "source": "figs/A1/a1-07-exr-langley.py", "function": "langley", "labels": ["fig:str-exr-langley"], "sha256": "f37211625bcfd8de3091fc4193eb2a93298e0abd927ea904e2d5e06aa2ad1566", "alt": "A plot of the flux of sunlight, on a log scale from 700 to 1500 watts per square metre, against the air mass from 0 to 3.2. Four points fall on a straight line: 1067 at air mass 1.2, 1008 at 1.5, 916 at 2.0 and 758 at 3.0. A dashed line through them goes back to air mass zero, where it meets the flux axis near 1340."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

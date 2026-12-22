@@ -53,7 +53,7 @@ title: Solutions
 :::
 
 ::: solution exr:str-pouillet
-(a) The water takes in $\qty{500}{J/K} \times \qty{4.2}{K} = \qty{2100}{J}$ in $\qty{300}{s}$, or $\qty{7.0}{W}$. The face has the area $\qty{7.85e-3}{m^2}$, so the flux is $\qty{7.0}{W} / \qty{7.85e-3}{m^2} = \qty{890}{W/m^2}$. (b) Part of the power of the sunlight leaves the box as heat to the air and does not warm the water. The water warms more slowly than the sunlight alone would make it, and the flux comes out too low. Pouillet corrected for this by watching the box cool in the shade, but not perfectly. (c) $(1361 - 1230)/1361 = 0.096$, 9.6 percent.
+(a) The water takes in $\qty{500}{J/K} \times \qty{4.2}{K} = \qty{2100}{J}$ in $\qty{300}{s}$, or $\qty{7.0}{W}$. The face has the area $\qty{7.85e-3}{m^2}$, so the flux is $\qty{7.0}{W} / \qty{7.85e-3}{m^2} = \qty{890}{W/m^2}$. (b) Part of the power of the sunlight leaves the box as heat to the air and does not warm the water. The water warms more slowly than the sunlight by itself would make it, and the flux comes out too low. Pouillet corrected for this by watching the box cool in the shade, but not perfectly. (c) $(1361 - 1230)/1361 = 0.096$, 9.6 percent.
 :::
 
 ::: answer exr:str-aperture
@@ -109,11 +109,11 @@ title: Solutions
 :::
 
 ::: solution exr:str-black-earth
-(a) The sphere of radius $r$ takes in $\pi r^2 F$ and sends out $4\pi r^2 \sigma T^4$. In balance the two are equal, so $T^4 = F/(4\sigma)$. At $\qty{1}{au}$, $T = (\qty{1361}{W/m^2} / (4 \times \const{sigma}))^{1/4} = \qty{278}{K}$. (b) The flux at $d$ is $F = L_\odot/(4\pi d^2) = R_\odot^2 \sigma T_\mathrm{eff}^4/d^2$ by @eq:str-luminosity-radius. Then $T^4 = T_\mathrm{eff}^4 R_\odot^2/(4 d^2)$, and $T = T_\mathrm{eff}\sqrt{R_\odot/(2d)}$. With the numbers, $\qty{5772}{K} \times \sqrt{\qty{6.957e8}{m}/(2 \times \const{au})} = \qty{5772}{K} \times 0.04822 = \qty{278}{K}$. (c) It takes in 0.70 of the light, so $T = \qty{278}{K} \times 0.70^{1/4} = \qty{255}{K}$. The ground is some $\qty{33}{K}$ warmer: the air lets the sunlight through but absorbs much of the infrared from the ground and sends part of it back, the greenhouse effect.
+(a) The sphere of radius $r$ takes in $\pi r^2 F$ and sends out $4\pi r^2 \sigma T^4$. In balance the two are equal, so $T^4 = F/(4\sigma)$. At $\qty{1}{au}$, $T = (\qty{1361}{W/m^2} / (4 \times \const{sigma}))^{1/4} = \qty{278}{K}$. (b) The flux at $d$ is $F = L_\odot/(4\pi d^2) = R_\odot^2 \sigma T_\mathrm{eff}^4/d^2$ by @eq:str-luminosity-radius. Then $T^4 = T_\mathrm{eff}^4 R_\odot^2/(4 d^2)$, and $T = T_\mathrm{eff}\sqrt{R_\odot/(2d)}$. With the numbers, $\qty{5772}{K} \times \sqrt{\qty{6.957e8}{m}/(2 \times \const{au})} = \qty{5772}{K} \times 0.04822 = \qty{278}{K}$. (c) It takes in 0.70 of the light, so $T = \qty{278.3}{K} \times 0.70^{1/4} = \qty{254.6}{K}$, about $\qty{255}{K}$. The ground is some $\qty{33}{K}$ warmer: the air lets the sunlight through but absorbs much of the infrared from the ground and sends part of it back, the greenhouse effect.
 :::
 
 ::: answer exr:str-isochron-fit
-(a) 0.603. (b) 0.5571, 0.5967 and 0.6393; the age is $\qty{4.51e9}{yr}$. (c) About $\qty{14}{Myr}$.
+(a) 0.603. (b) 0.5571, 0.5967 and 0.6393; the age is $\qty{4.51e9}{yr}$. (c) About $\qty{1.4e7}{yr}$.
 :::
 
 ::: solution exr:str-isochron-fit
@@ -133,11 +133,15 @@ title: Solutions
 :::
 
 ::: solution exr:str-kh-stars
-(a) $t_\mathrm{KH} \propto M^2/(RL)$, so the factor is $10^2/(5 \times 5000) = 0.004$, and $t_\mathrm{KH} = 0.004 \times \qty{3.14e7}{yr} = \qty{1.3e5}{yr}$. (b) $0.2^2/(0.2 \times 0.005) = 40$, and $t_\mathrm{KH} = \qty{1.3e9}{yr}$. (c) The small star could shine on gravity alone for over a billion years, still short of the age of the Solar System. A massive star would use up its gravitational energy in a hundred thousand years, so it needs a fuel that lasts most of all.
+(a) $t_\mathrm{KH} \propto M^2/(RL)$, so the factor is $10^2/(5 \times 5000) = 0.004$, and $t_\mathrm{KH} = 0.004 \times \qty{3.14e7}{yr} = \qty{1.3e5}{yr}$. (b) $0.2^2/(0.2 \times 0.005) = 40$, and $t_\mathrm{KH} = \qty{1.3e9}{yr}$. (c) The small star could shine on gravity by itself for over a billion years, still short of the age of the Solar System. A massive star would use up its gravitational energy in a hundred thousand years, so it needs a fuel that lasts most of all.
 :::
 
 ::: answer exr:str-condensed
 (a) $m(r) = 4\pi\rho_\mathrm{c}(r^3/3 - r^4/(4R))$. (b) $U = -\frac{26}{35} GM^2/R$. (c) 0.743 against 0.600, 24 percent more; about $\qty{1.2e7}{yr}$.
+:::
+
+::: hint exr:str-condensed
+Write $x = r/R$, so that $m = 12M(x^3/3 - x^4/4)$ and $\mathrm{d}m = 12M x^2(1 - x)\, \mathrm{d}x$. The shell at $r$ adds $-G m\, \mathrm{d}m/r$. Multiply out the powers of $x$ before you integrate from 0 to 1.
 :::
 
 ::: solution exr:str-condensed

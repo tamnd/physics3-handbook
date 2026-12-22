@@ -523,56 +523,56 @@
 - id: proton-proton-chain
   term:
     en: proton-proton chain
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: cno-cycle
   term:
     en: CNO cycle
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: main-sequence-lifetime
   term:
     en: main-sequence lifetime
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [luminosity, proton-proton-chain]
 - id: solar-neutrino
   term:
     en: solar neutrino
   forms:
     en: [solar neutrinos]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/05-str-interior
   prerequisites: [proton-proton-chain]
 - id: photosphere
   term:
     en: photosphere
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [effective-temperature]
 - id: limb-darkening
   term:
     en: limb darkening
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: sunspot
   term:
     en: sunspot
   forms:
     en: [sunspots]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-cycle
   term:
     en: solar cycle
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [sunspot]
 - id: corona
   term:
     en: corona
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-wind
   term:
     en: solar wind
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [corona]
 - id: colour-index
   term:

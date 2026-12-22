@@ -117,3 +117,47 @@ M_H, M_HE = 1.007825032, 4.002603254                         # u, the masses of 
 DEFECT = (4 * M_H - M_HE) / (4 * M_H)                        # 0.0071
 T_NUC = 0.1 * M_SUN * DEFECT * C * C / L_SUN / YEAR         # 1.0e10 yr, a tenth of the mass turned into helium
 AGE = 4.5673e9               # yr, the oldest solids of the Solar System (connelly2012)
+
+
+# The images of SDO (data/A1/sdo-hmi): 256 x 256 grey images made from the browse JPEGs of HMI and AIA, with the
+# centre and the radius of the disk of each in images.csv (row 0 at the top, north up). Courtesy of NASA/SDO and the
+# AIA, EVE, and HMI science teams.
+SDO = os.path.join(ROOT, "data", "A1", "sdo-hmi", "extract")
+
+
+def sdo_image(name: str) -> np.ndarray:
+    """The grey image `name` (as hmi-20240508.csv) as an array 256 x 256 of 0 to 255, row 0 at the top."""
+    img = np.zeros((256, 256), dtype=int)
+    with open(os.path.join(SDO, name), encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("#") or line.startswith("row"):
+                continue
+            r, c0, h = line.strip().split(",")
+            v = list(bytes.fromhex(h))
+            img[int(r), int(c0): int(c0) + len(v)] = v
+    return img
+
+
+def sdo_info(name: str) -> dict:
+    """The row of images.csv for the image `name`: the centre x_c_256, y_c_256 and the radius r_256 in pixels."""
+    for r in rows(os.path.join(SDO, "images.csv")):
+        if r["file"] == name:
+            return r
+    raise KeyError(name)
+
+
+def runs(levels: np.ndarray):
+    """The runs of equal level along each row of an image of levels: (row, first column, last column, level), for
+    the levels of 0 and up (a level below 0 is left out)."""
+    out = []
+    for j, row in enumerate(levels):
+        i, n = 0, len(row)
+        while i < n:
+            s = row[i]
+            e = i
+            while e + 1 < n and row[e + 1] == s:
+                e += 1
+            if s >= 0:
+                out.append((j, i, e, int(s)))
+            i = e + 1
+    return out

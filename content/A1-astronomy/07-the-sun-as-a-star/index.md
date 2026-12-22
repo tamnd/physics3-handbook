@@ -3,12 +3,12 @@ title: The Sun as a star
 ---
 
 ::: figure fig:str-opening {fig=a1-07-opening width=1}
-OPENING-CAPTION
+The Sun on 8 May 2024 at 00:00 UT, seen by the Solar Dynamics Observatory [@pesnell2012]. (a) In visible light, by the HMI [@scherrer2012], with the darkening towards the edge taken out. The large group of spots 13664 lies south of the centre. (b) Six minutes later at $\qty{17.1}{nm}$, by the AIA [@lemen2012], the light of iron ions in gas near $\qty{6e5}{K}$. It is drawn as a negative, so the brightest gas is the darkest: loops of hot gas stand above the groups of spots. Both are drawn from small copies of the browse images [@sdo2026]. Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
 :::
 
 Each second the Sun sends out about $\qty{3.8e26}{J}$ as light. Its power has stayed nearly the same for billions of years: grains of rock on the Earth carry the mark of liquid water from 4.4 billion years ago. A fire the size of the Sun would have burned out in a few thousand years. @fig:str-opening shows the Sun twice, on one day, in two kinds of light. In visible light it is a smooth disk with a few dark spots. In the far ultraviolet it shows hot gas held in loops above the spots.
 
-The question of this chapter is: what keeps the Sun shining for billions of years? To answer it we first measure the Sun as a star, with the tools of the earlier chapters: its power from the flux of Chapter 4 and the astronomical unit of Chapter 3, its size from its angle, its mass from the orbit of the Earth, and its temperature from the law of a black body. Then we try three sources of power, and two of them fail.
+The question of this chapter is: what keeps the Sun shining for billions of years? To answer it we first measure the Sun as a star, with the tools of the earlier chapters. Its power comes from the flux of Chapter 4 and the astronomical unit of Chapter 3, its size from its angle, its mass from the orbit of the Earth, and its temperature from the law of a black body. Then we try three sources of power, and two of them fail.
 
 @sec:str-solar-constant measures the flux of sunlight above the air and turns it into the luminosity of the Sun. @sec:str-size-mass-temp finds the radius, the mass, the mean density and the surface temperature. @sec:str-energy-source dates the Earth and asks how long a chemical fire or a slow squeeze could feed the Sun, and how Eddington pointed to the mass of the atoms. The later sections follow the fusion of hydrogen in the core, look inside the Sun and at its surface, and measure in a lab how fast the Sun turns.
 

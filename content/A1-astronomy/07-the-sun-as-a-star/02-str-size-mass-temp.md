@@ -6,7 +6,7 @@ The luminosity of @sec:str-solar-constant needed one flux and one distance. Thre
 
 ## The radius
 
-The disk of the Sun covers about half a degree, as the pinhole lab of @sec:ems-shadow-lab showed. At the mean distance of 1 au its angular diameter is $\qty{31.97}{′}$, so its angular radius is $s_\odot = \qty{959.2}{″}$. The Earth's orbit is not quite a circle, so the angle changes over the year: $\qty{32.52}{′}$ at perihelion in early January, and $\qty{31.45}{′}$ at aphelion in early July. Seen from the Earth the Sun is a small angle, and @eq:ems-small-angle turns it into a length, @fig:str-radius:
+The disk of the Sun covers about half a degree, as the pinhole lab of @sec:ems-shadow-lab showed. At the mean distance of 1 au its angular diameter is $\qty{31.97}{′}$, so its angular radius is $s_\odot = \qty{959.2}{″}$. The Earth's orbit is not exactly a circle, so the angle changes over the year: $\qty{32.52}{′}$ at perihelion in early January, and $\qty{31.45}{′}$ at aphelion in early July. Seen from the Earth the Sun is a small angle, and @eq:ems-small-angle turns it into a length, @fig:str-radius:
 $$ R_\odot = s_\odot \, d , $$ {#eq:str-radius}
 with $s_\odot$ in radians and $d$ the distance of the Sun.
 
@@ -18,8 +18,8 @@ The radius of the Sun from its angle. Seen from the Earth at the distance $d$, t
 At the mean distance $d = \const{au}$ the Sun has the angular radius $s_\odot = \qty{959.2}{″}$. Find its radius in metres, in radii of the Earth and in radii of Jupiter. Take $R_\oplus = \qty{6378}{km}$ and $\qty{71492}{km}$ for the radius of Jupiter at its equator.
 
 One arcsecond is $\pi/648000$ radian, so $s_\odot = 959.2 \times \pi/648000 = \qty{4.650e-3}{rad}$. By @eq:str-radius,
-$$ R_\odot = \qty{4.650e-3}{rad} \times \const{au} = \qty{6.957e8}{m} . $$
-That is $\qty{6.957e8}{m} / \qty{6.378e6}{m} = 109$ radii of the Earth, and $\qty{6.957e8}{m} / \qty{7.149e7}{m} = 9.73$ radii of Jupiter. A row of 109 Earths would reach across the radius of the Sun, and 218 across its disk.
+$$ R_\odot = \qty{4.650e-3}{rad} \times \const{au} = \qty{6.956e8}{m} . $$
+That is $\qty{6.956e8}{m} / \qty{6.378e6}{m} = 109$ radii of the Earth, and $\qty{6.956e8}{m} / \qty{7.149e7}{m} = 9.73$ radii of Jupiter. A row of 109 Earths would reach across the radius of the Sun, and 218 across its disk.
 :::
 
 The IAU takes $R_\odot = \qty{6.957e8}{m}$ as the nominal radius of the Sun [@prsa2016]. It rests on measurements of the edge of the disk and on the oscillations of the Sun, which give $\qty{695658}{km} \pm \qty{140}{km}$ for the radius where the light leaves [@haberreiter2008]. A ball of gas has no hard surface. Its edge looks sharp because the gas turns from opaque to clear within a few hundred kilometres, less than $\qty{0.5}{″}$ at our distance. The radius is the place where the light we see comes from, and a later section of this chapter looks at that layer.
@@ -32,7 +32,7 @@ The Sun and the eight planets to one scale, by their radii at the equator. Only 
 
 ## The mass
 
-The Earth goes around the Sun in one sidereal year, $T = \qty{365.256}{d}$, on a nearly round orbit of radius $a = \qty{1}{au}$. The mass of the Earth is three millionths of the mass of the Sun, so by @eq:kep-mass the orbit weighs the Sun alone:
+The Earth goes around the Sun in one sidereal year, $T = \qty{365.256}{d}$, on a nearly round orbit of radius $a = \qty{1}{au}$. The mass of the Earth is three millionths of the mass of the Sun, so by @eq:kep-mass the orbit weighs the Sun by itself:
 $$ G M_\odot = \frac{4\pi^2 a^3}{T^2} = \frac{4\pi^2 \times (\const{au})^3}{(\qty{3.15581e7}{s})^2} = \qty{1.3271e20}{m^3/s^2} . $$
 The orbits of the planets and of spacecraft give the product $GM_\odot$ to ten figures, $\qty{1.32712440e20}{m^3/s^2}$, and the IAU uses this value as nominal [@prsa2016]. The constant $G$ is known only to 22 parts in a million [@mohr2025], so the mass in kilograms is known to the same fraction:
 $$ M_\odot = \frac{\qty{1.32712440e20}{m^3/s^2}}{\const{G}} = \qty{1.98841e30}{kg} . $$

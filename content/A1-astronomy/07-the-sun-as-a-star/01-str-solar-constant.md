@@ -22,14 +22,18 @@ The Total Irradiance Monitor (TIM) flew on the satellite SORCE from 2003 to 2020
 An electrical-substitution radiometer, in a cut through its axis. Sunlight passes the shutter and a precision aperture of known area $A$ and falls into a black cone. A heater keeps the cone at a fixed temperature. When the shutter opens, the heater power drops by $\Delta P$, the power of the sunlight, and the flux is $\Delta P/A$. Drawn after the Total Irradiance Monitor [@kopp2005]; not to scale.
 :::
 
-The TIM gave $\qty{1360.8}{W/m^2} \pm \qty{0.5}{W/m^2}$ for the solar minimum of 2008, lower than the value of about $\qty{1365.4}{W/m^2}$ of the instruments before it [@kopp2011]. The difference is 0.34 percent, seven times the uncertainty. Tests in a laboratory with a laser and a vacuum chamber found the cause. In the older radiometers the precision aperture sat deep inside, behind a wider opening at the front. Light that came in through the wider opening, scattered off the walls and then went through the precision aperture added to the reading. The TIM puts the precision aperture at the front, and its reading agrees with the reference in the laboratory [@kopp2011]. Other radiometers have since moved towards the value of the TIM.
+The TIM gave $\qty{1360.8}{W/m^2} \pm \qty{0.5}{W/m^2}$ for the solar minimum of 2008, lower than the value of about $\qty{1365.4}{W/m^2}$ of the instruments before it [@kopp2011]. The difference is 0.34 percent, seven times the uncertainty. Tests in a laboratory with a laser and a vacuum chamber found the cause. In the older radiometers the precision aperture sat far inside, behind a wider opening at the front. Light that came in through the wider opening, scattered off the walls and then went through the precision aperture added to the reading. The TIM puts the precision aperture at the front, and its reading agrees with the reference in the laboratory [@kopp2011]. Other radiometers have since moved towards the value of the TIM.
 
 ## Thirty years of sunlight
 
-TSI-RECORD
+No radiometer has lasted the whole time since 1978. Each flew for some years and had its own scale, so the record of the total solar irradiance is a composite: the instruments are joined where they overlap, and the level of the whole is set by the mean of the instruments, weighted by their uncertainties [@dudokdewit2017; @kopp2025tsi]. @fig:str-tsi shows the composite from 1978 to 2025.
+
+The flux rises and falls with the eleven-year cycle of the sunspots. The mean over a year is $\qty{1361.1}{W/m^2}$ to $\qty{1361.4}{W/m^2}$ at the four minima of 1986, 1996, 2008 and 2019, and $\qty{1362.0}{W/m^2}$ to $\qty{1362.4}{W/m^2}$ at the four maxima: a change of about $\qty{0.9}{W/m^2}$, 0.07 percent. The Sun is brighter when it has more spots, because bright patches around the spot groups more than make up for the dark spots. Over days the flux changes more. When a large group of spots crosses the disk, the flux drops by up to a few tenths of a percent. The lowest day of the record, 29 October 2003, gave $\qty{1358.3}{W/m^2}$, $\qty{3.5}{W/m^2}$ or 0.26 percent below the mean of the year around it.
+
+The error bars of @fig:str-tsi are a few tenths of a watt per square metre in the early years and less than a tenth after 2003. They give only the scatter from day to day. The level is less sure: the composite of 2008 lies about $\qty{0.5}{W/m^2}$ above the TIM value, and a second composite, made from other instruments at the Royal Observatory of Belgium, lies $\qty{1.6}{W/m^2}$ above this one from 2003 to 2025 [@dewitte2016]. The changes of the Sun are known far better than its level.
 
 ::: figure fig:str-tsi {fig=a1-07-tsi width=1}
-TSI-CAPTION
+The total solar irradiance from 1978 to 2025, the Community-Consensus composite of all the radiometers in space [@kopp2025tsi]. Thin grey line: the mean of each 27 days, one turn of the Sun. Thick line: the mean over a year. Points with bars: a sample of the 27-day means, one every four years, with the uncertainty from day to day ($1\sigma$). Open circle: the lowest single day, 29 October 2003. The cycles of the sunspots are numbered at their maxima of the sunspot number [@silso2026].
 :::
 
 ## The solar constant
