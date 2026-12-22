@@ -1,0 +1,111 @@
+# A1, chapter 3, fig:kep-loop-geometry. Why Mars loops, as the still program figs/A1/a1-03-loop-geometry.py: the
+# orbits of the Earth and Mars from above, to scale, with their places every 16 days from 10 November 2024 to
+# 18 March 2025 and the line of sight from the Earth to Mars at each date, and above them the band of the sky with the
+# place of Mars at the same dates, east on the left. The vectors are those of the still, from JPL Horizons
+# (data/A1/horizons-sky, earth-mars-2024-2025.csv, every 2 days), interpolated between the rows. The reader sets the
+# date, in days from 10 November 2024 at 0 h; an accent line of sight joins the Earth and Mars at that date, rings
+# mark the two planets, and a ring marks Mars on the band. The model gives the geocentric ecliptic longitude lambda of
+# Mars, its motion along the ecliptic d lambda/dt (east positive), the angle lambda - lambda_sun east of the Sun, the
+# distance from the Earth and the speeds of the two planets on their orbits. It also finds the two stationary points
+# in right ascension (7 December 2024 and 24 February 2025, 79 days apart), the size of the loop between them
+# (20.4 degrees in right ascension, about 19 degrees along the ecliptic), the nearest approach (12 January, 0.642 au)
+# and the opposition (16 January), the numbers of sec:kep-wanderers. The start value, 13 January 2025, is place 5 of
+# the still, and the picture is the still.
+inputs:
+  - key: day
+    label:
+      en: "Date, days after 10 November 2024 (0) up to 18 March 2025 (128), at 0 h"
+      vi: "Ngày, số ngày sau ngày 10 tháng 11 năm 2024 (0) đến ngày 18 tháng 3 năm 2025 (128), lúc 0 giờ"
+    min: 0
+    max: 128
+    step: 1
+    start: 64
+readout:
+  - key: lam
+    label:
+      en: "Longitude of Mars on the ecliptic, seen from the Earth, <var>λ</var>"
+      vi: "Hoàng kinh của Sao Hỏa nhìn từ Trái Đất, <var>λ</var>"
+    unit: "°"
+    digits: 2
+  - key: rate
+    label:
+      en: "Motion of Mars along the ecliptic, east positive, d<var>λ</var>/d<var>t</var>"
+      vi: "Chuyển động của Sao Hỏa dọc theo hoàng đạo, dương về phía đông, d<var>λ</var>/d<var>t</var>"
+    unit:
+      en: "°/d"
+      vi: "°/ngày"
+    digits: 3
+  - key: elong
+    label:
+      en: "Angle of Mars east of the Sun along the ecliptic, <var>λ</var> − <var>λ</var><sub>☉</sub>"
+      vi: "Góc của Sao Hỏa về phía đông Mặt Trời dọc theo hoàng đạo, <var>λ</var> − <var>λ</var><sub>☉</sub>"
+    unit: "°"
+    digits: 1
+  - key: dist
+    label:
+      en: "Distance from the Earth to Mars"
+      vi: "Khoảng cách từ Trái Đất đến Sao Hỏa"
+    unit: "au"
+    digits: 3
+  - key: vE
+    label:
+      en: "Speed of the Earth on its orbit"
+      vi: "Tốc độ của Trái Đất trên quỹ đạo"
+    unit: "km/s"
+    digits: 1
+  - key: vM
+    label:
+      en: "Speed of Mars on its orbit"
+      vi: "Tốc độ của Sao Hỏa trên quỹ đạo"
+    unit: "km/s"
+    digits: 1
+say:
+  east:
+    en: "On {date_en} Mars moves east among the stars, {rate}° a day along the ecliptic: the line of sight from the Earth to Mars turns anticlockwise. Mars is {dist} au from the Earth."
+    vi: "Ngày {date_vi}, Sao Hỏa đi về phía đông giữa các sao, {rate}° mỗi ngày dọc theo hoàng đạo: đường ngắm từ Trái Đất đến Sao Hỏa quay ngược chiều kim đồng hồ. Sao Hỏa cách Trái Đất {dist} au."
+  west:
+    en: "On {date_en} the Earth, faster on the inner orbit, overtakes Mars, and the line of sight turns back, clockwise: Mars moves west among the stars, {west_en}° a day, though on its orbit it still moves anticlockwise. It is {dist} au from the Earth."
+    vi: "Ngày {date_vi}, Trái Đất, đi nhanh hơn trên quỹ đạo bên trong, vượt Sao Hỏa, và đường ngắm quay ngược lại, theo chiều kim đồng hồ: Sao Hỏa đi về phía tây giữa các sao, {west_vi}° mỗi ngày, dù trên quỹ đạo của nó Sao Hỏa vẫn đi ngược chiều kim đồng hồ. Nó cách Trái Đất {dist} au."
+  still:
+    en: "On {date_en} Mars stands still in right ascension, at {ra}°. Its two stationary points, 7 December 2024 and 24 February 2025, are {loop_days} days apart, and between them it moves {loop_ra}° west in right ascension and {loop_lam}° along the ecliptic."
+    vi: "Ngày {date_vi}, Sao Hỏa đứng yên theo xích kinh, ở {ra}°. Hai điểm dừng của nó, ngày 7 tháng 12 năm 2024 và ngày 24 tháng 2 năm 2025, cách nhau {loop_days} ngày, và giữa hai điểm đó nó đi về phía tây {loop_ra}° theo xích kinh và {loop_lam}° dọc theo hoàng đạo."
+  opposition:
+    en: "On {date_en} Mars is at opposition, {elong}° from the Sun along the ecliptic: the Earth is between it and the Sun, and Mars is up all night. This is the middle of the loop. Mars moves west, {west_en}° a day, {dist} au from the Earth."
+    vi: "Ngày {date_vi}, Sao Hỏa ở xung đối, cách Mặt Trời {elong}° dọc theo hoàng đạo: Trái Đất ở giữa nó và Mặt Trời, và Sao Hỏa ở trên bầu trời suốt đêm. Đây là điểm giữa của vòng. Sao Hỏa đi về phía tây {west_vi}° mỗi ngày, cách Trái Đất {dist} au."
+  nearest:
+    en: "On {date_en} Mars passes nearest the Earth, {dist} au away, four days before the opposition, and moves west, {west_en}° a day."
+    vi: "Ngày {date_vi}, Sao Hỏa đi qua điểm gần Trái Đất nhất, cách {dist} au, bốn ngày trước lần xung đối, và đi về phía tây {west_vi}° mỗi ngày."
+checks:
+  # The start value, place 5 of the still, 13 January 2025: the Earth 0.983 au and Mars 1.624 au from the Sun (the
+  # asserts of the still), the Earth at about 30 km/s and Mars, near the far end of its orbit, at about 23 km/s
+  # (sec:kep-wanderers). Mars moves west on the sky, though it moves anticlockwise on its orbit (chk:kep-wanderers 4).
+  - in: {}
+    out: {rE: 0.9835125619543758, rM: 1.6236053958982641, vE: 30.266961769798456, vM: 22.595889116750897, rate: -0.3989205023344766, date_en: "13 January 2025", date_vi: "13 tháng 1 năm 2025", say: west}
+  # sec:kep-wanderers: Mars stood still on 7 December 2024 and on 24 February 2025, 79 days apart, and in between it
+  # moved 20.4 degrees west in right ascension, about 19 degrees along the ecliptic
+  - in: {day: 27}
+    out: {st1: 27, st2: 106, loop_days: 79, loop_ra: 20.37080991197263, loop_lam: 19.15379761046654, ra: 128.93964707180476, date_en: "7 December 2024", say: still}
+  - in: {day: 106}
+    out: {ra: 108.5750591970841, date_en: "24 February 2025", say: still}
+  # sec:kep-wanderers: four days before the opposition Mars passed closest to the Earth, 0.642 au away
+  - in: {day: 63}
+    out: {near: 63, dist: 0.6423182025716425, date_en: "12 January 2025", say: nearest}
+  # sec:kep-wanderers and the caption: the opposition of 16 January 2025, the middle of the loop, near place 5
+  - in: {day: 67}
+    out: {opp: 67, elong: 180.1498886466096, date_en: "16 January 2025", say: opposition}
+  # place 1 of the still, 10 November 2024: far from opposition the line of sight turns anticlockwise and Mars moves
+  # east on the sky
+  - in: {day: 0}
+    out: {rate: 0.2953489870833437, dist: 0.9529774115262125, date_en: "10 November 2024", say: east}
+  # the caption: from 3 to 8 Mars moves west; at place 3, 32 days in, it has turned west
+  - in: {day: 32}
+    out: {lam: 125.6521052849746, rate: -0.06837006280875357, say: west}
+  # at place 8, 112 days in, past the second stationary point, Mars has turned east again, though it is still west
+  # of place 7 on the band; from 8 to 9 it moves east (the still)
+  - in: {day: 112}
+    out: {lam: 106.87573723786153, rate: 0.07088515392865702, say: east}
+  - in: {day: 96}
+    out: {lam: 107.31378511210164, rate: -0.13044053143858036, say: west}
+  # place 9 of the still, 18 March 2025: Mars moves east again
+  - in: {day: 128}
+    out: {rate: 0.22751484667651312, date_en: "18 March 2025", say: east}
