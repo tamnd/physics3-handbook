@@ -120,10 +120,10 @@ phbFigure("frc-slope", (function () {
       out.push('<polyline class="path" points="' + lim.join(" ") + '"/>');
       out.push(ln("line", PX(0), PY(0), PX(1), PY(FG)));
       out.push(tx("lab", PX(0.92) + 5, PY(FG * 0.92) + 13, Fs("∥"), "start"));
-      out.push(tx("lab a", PX(0.04), PY(m.mus * FG) - 7, sym("μ", "s") + Fs("N"), "start"));
+      out.push(tx("lab a", PX(0.04), PY(m.mus * FG) + (m.mus * FG > 15 ? 17 : -7), sym("μ", "s") + Fs("N"), "start"));
       out.push(ln("ref", PX(m.hs), PY(m.Fs), PX(m.hs), PY0, ' style="stroke-dasharray:1.5 2.5"'));
       out.push('<circle class="dot" cx="' + f(PX(m.hs)) + '" cy="' + f(PY(m.Fs)) + '" r="2.4"/>');
-      out.push(tx("num a", (PX(m.hs) + PX1) / 2, PY1 + 11, NAMES.slip[vi]));
+      out.push(tx("num a", PX(m.hs) + 4, PY1 + 11, NAMES.slip[vi], "start"));
       out.push(ln("ref", PX(h), PY0, PX(h), Math.min(PY(m.par), PY(m.lim))));
       out.push('<circle class="dot-a" cx="' + f(PX(h)) + '" cy="' + f(PY(m.lim)) + '" r="3.4"/>');
       out.push('<circle class="dot" cx="' + f(PX(h)) + '" cy="' + f(PY(m.par)) + '" r="3.4"/>');

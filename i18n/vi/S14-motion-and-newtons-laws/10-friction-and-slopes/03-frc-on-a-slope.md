@@ -96,7 +96,7 @@ Kiểm tra: kết quả dương, nên gói hàng nhanh dần. Nó nhỏ hơn \qt
 Gói hàng của @ex:frc-slide-down. (a) Ba lực tác dụng lên gói hàng khi nó trượt xuống. Lực ma sát của máng trượt hướng lên dốc, ngược chiều sự trượt. (b) Các lực dọc theo mặt dốc, vẽ nằm ngang. Thành phần của trọng lượng dọc theo mặt dốc và lực ma sát, nối đầu với đuôi, cho hợp lực.
 :::
 
-Ở đây khối lượng cũng bị triệt tiêu: viết mỗi lực theo $m g$, và bạn được $a = g\,(h - \mu_k d)/L$. Gói hàng nặng và gói hàng nhẹ cùng loại trượt xuống với cùng gia tốc. Điều này cần gói hàng tự bắt đầu trượt. Nếu $\mu_s$ lớn hơn $h/d = 0{,}75$, gói hàng sẽ nằm yên trên máng.
+Gói hàng nặng có trượt xuống nhanh hơn gói hàng nhẹ không? Ở đây khối lượng cũng bị triệt tiêu: viết mỗi lực theo $m g$, và bạn được $a = g\,(h - \mu_k d)/L$. Gói hàng nặng và gói hàng nhẹ cùng loại trượt xuống với cùng gia tốc. Điều này cần gói hàng tự bắt đầu trượt. Nếu $\mu_s$ lớn hơn $h/d = 0{,}75$, gói hàng sẽ nằm yên trên máng.
 
 ## Đẩy lên dốc
 
@@ -128,7 +128,7 @@ Kiểm tra: lực đẩy nhỏ hơn trọng lượng, \qty{294}{N}, là lực c�
 Thùng hàng của @ex:frc-push-up. (a) Bàn tay đẩy thùng hàng lên mặt dốc, dọc theo bề mặt dốc. (b) Bốn lực tác dụng lên thùng hàng, theo cùng một tỉ lệ. Lúc này lực ma sát của mặt dốc hướng xuống dốc. (c) Các lực dọc theo mặt dốc, vẽ nằm ngang. Thành phần của trọng lượng dọc theo mặt dốc và lực ma sát, nối đầu với đuôi, dài bằng lực đẩy.
 :::
 
-Mặt dốc giúp bạn nâng vật bằng lực nhỏ hơn trọng lượng, kể cả khi có ma sát. Cái giá là quãng đường dài hơn. Tập S15 biến điều này thành khái niệm công, và cũng viết các thành phần của trọng lượng theo góc của mặt dốc. Chương 13 nối hai khối vật bằng sợi dây vắt qua ròng rọc, với một khối nằm trên mặt dốc.
+Vì sao lại dùng mặt dốc? Nó giúp bạn nâng vật bằng lực nhỏ hơn trọng lượng, kể cả khi có ma sát. Cái giá là quãng đường dài hơn. Tập S15 biến điều này thành khái niệm công, và cũng viết các thành phần của trọng lượng theo góc của mặt dốc. Chương 13 nối hai khối vật bằng sợi dây vắt qua ròng rọc, với một khối nằm trên mặt dốc.
 
 ::: check chk:frc-on-a-slope
 1. Cái hộp trọng lượng \qty{10}{N} nằm yên trên tấm ván có $h/L = 0{,}60$ và $d/L = 0{,}80$. Tìm lực ma sát và phản lực pháp tuyến lên hộp.

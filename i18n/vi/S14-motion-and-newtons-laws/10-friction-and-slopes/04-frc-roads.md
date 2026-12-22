@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Bánh xe lăn
 
-Trên ảnh chụp xe đạp đang chạy, các nan hoa ở phần trên mỗi bánh bị nhòe, còn các nan hoa gần mặt đất thì rõ nét. Phần trên của bánh xe chuyển động nhanh, còn phần dưới hầu như không chuyển động.
+Trên ảnh chụp xe đạp đang chạy, các nan hoa ở phần trên mỗi bánh bị nhòe, còn các nan hoa gần mặt đất thì rõ nét. Vì sao cùng một bánh xe lại nhòe ở trên và rõ ở dưới? Phần trên của bánh xe chuyển động nhanh, còn phần dưới hầu như không chuyển động.
 
 Mỗi điểm trên lốp có hai chuyển động cùng lúc, @fig:frc-rolling-wheel. Xe đạp mang cả bánh xe tới trước với tốc độ $v$ của xe. Bánh xe còn quay quanh trục, và chuyển động quay mang mỗi điểm của vành đi theo một đường tròn. Khi bánh xe lăn không trượt, mỗi vòng quay đưa xe đạp tới trước một quãng bằng chu vi vành. Vậy vành quay quanh trục với cùng tốc độ $v$. Ở đỉnh bánh xe, chuyển động quay hướng tới trước, và hai chuyển động cộng lại thành $2v$. Ở trục chỉ còn chuyển động tới trước, $v$. Ở đáy bánh xe, chuyển động quay hướng ra sau, và hai chuyển động triệt tiêu nhau.
 
@@ -38,7 +38,7 @@ Lực ma sát của mặt đường lên lốp khi ô tô chuyển động sang 
 
 Lực ma sát lên lốp đang phanh tăng khi người lái đạp phanh mạnh hơn, nhưng chỉ tới giới hạn của ma sát nghỉ. Nếu người lái đạp mạnh hơn nữa, phanh làm bánh xe ngừng quay trong khi ô tô vẫn chuyển động. Khi đó bánh xe bị bó cứng, và lốp trượt trên mặt đường. Lực ma sát trở thành lực ma sát trượt, $\mu_k F_N$ theo @eq:frc-kinetic. Với cao su trên bê tông khô, $\mu_s$ khoảng 1,0 và $\mu_k$ khoảng 0,7 [@ling2016, Table 6.1]. Vậy ô tô có bánh bị bó cứng chậm lại ít hơn ô tô có bánh lăn ở giới hạn của ma sát nghỉ.
 
-Bánh bị bó cứng còn gây nguy hiểm thứ hai. Lực ma sát lên lốp đang trượt ngược hướng trượt của lốp, dù bánh trước quay về hướng nào. Vì vậy người lái không đánh lái được, và ô tô cứ trượt theo đường thẳng. Hệ thống chống bó cứng phanh (ABS) nhận biết bánh xe bắt đầu bó cứng. Nó nhả phanh ở bánh đó trong chốc lát rồi lại phanh, nhiều lần mỗi giây. Các bánh xe vẫn lăn gần giới hạn của ma sát nghỉ, và người lái vẫn đánh lái được.
+Bánh bị bó cứng còn gây nguy hiểm thứ hai. Lực ma sát lên lốp đang trượt ngược hướng trượt của lốp, dù bánh trước quay về hướng nào. Vì vậy người lái không đánh lái được, và ô tô cứ trượt theo đường thẳng. Làm sao ô tô vừa phanh gấp vừa đánh lái được? Hệ thống chống bó cứng phanh (ABS) nhận biết bánh xe bắt đầu bó cứng. Nó nhả phanh ở bánh đó trong chốc lát rồi lại phanh, nhiều lần mỗi giây. Các bánh xe vẫn lăn gần giới hạn của ma sát nghỉ, và người lái vẫn đánh lái được.
 
 ## Phanh tốt nhất trên đường nằm ngang
 

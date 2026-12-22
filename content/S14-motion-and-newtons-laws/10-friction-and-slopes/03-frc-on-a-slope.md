@@ -92,7 +92,7 @@ Check: the answer is positive, so the parcel speeds up, and it is less than the 
 The parcel of @ex:frc-slide-down. (a) The three forces on the parcel as it slides down. The friction of the chute points up the slope, against the sliding. (b) The forces along the slope, laid flat. The part of the weight along the slope and the friction, head to tail, give the net force.
 :::
 
-The mass cancels here too: write each force in terms of $m g$, and you find $a = g\,(h - \mu_k d)/L$. A heavy parcel and a light parcel of the same kind slide down with the same acceleration. This needs a parcel that starts to slide by itself, since with $\mu_s$ above $h/d = 0.75$ it would stay at rest on the chute.
+Does a heavy parcel slide down faster than a light one? The mass cancels here too: write each force in terms of $m g$, and you find $a = g\,(h - \mu_k d)/L$. A heavy parcel and a light parcel of the same kind slide down with the same acceleration. This needs a parcel that starts to slide by itself, since with $\mu_s$ above $h/d = 0.75$ it would stay at rest on the chute.
 
 ## Pushing up a slope
 
@@ -124,7 +124,7 @@ Check: the push is less than the weight, \qty{294}{N}, which you would need to l
 The crate of @ex:frc-push-up. (a) A hand pushes the crate up the ramp, along its surface. (b) The four forces on the crate, to one scale. The friction of the ramp now points down the slope. (c) The forces along the slope, laid flat. The part of the weight along the slope and the friction, head to tail, are as long as the push.
 :::
 
-A ramp lets you raise a load with a force smaller than its weight, even with friction, at the price of a longer path. S15 turns this into the idea of work, and it also writes the parts of the weight with the angle of the slope. Chapter 13 joins two blocks by a rope over a pulley, with one block on a slope.
+Why use a ramp at all? It lets you raise a load with a force smaller than its weight, even with friction, at the price of a longer path. S15 turns this into the idea of work, and it also writes the parts of the weight with the angle of the slope. Chapter 13 joins two blocks by a rope over a pulley, with one block on a slope.
 
 ::: check chk:frc-on-a-slope
 1. A box of weight \qty{10}{N} rests on a board with $h/L = 0.60$ and $d/L = 0.80$. Find the friction on it and the normal force.

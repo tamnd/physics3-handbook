@@ -6,7 +6,7 @@ Press the brake pedal of a car, and pads squeeze a disc on each wheel to slow th
 
 ## A wheel that rolls
 
-In a photograph of a moving bicycle, the spokes at the top of each wheel are blurred, and the spokes near the ground are sharp. The top of the wheel moves fast, and the bottom hardly moves.
+In a photograph of a moving bicycle, the spokes at the top of each wheel are blurred, and the spokes near the ground are sharp. Why would the same wheel be blurred at the top and sharp at the bottom? The top of the wheel moves fast, and the bottom hardly moves.
 
 A point on the tyre has two motions at once, @fig:frc-rolling-wheel. The bicycle carries the whole wheel forward with its speed $v$. The wheel also turns about its axle, and the turning carries each point of the rim around a circle. When the wheel rolls without slipping, the bicycle moves forward by the distance around the rim in each turn. So the rim goes around the axle with the same speed $v$. At the top of the wheel the turning points forward, and the two motions add to $2v$. At the axle only the forward motion is left, $v$. At the bottom the turning points backward, and the two motions cancel.
 
@@ -34,7 +34,7 @@ The friction of the road on a tyre while the car moves to the right. (a) The eng
 
 The friction on a braking tyre grows as the driver presses the pedal harder, but only up to the static limit. If the driver presses harder still, the brakes stop the turning of the wheels while the car still moves. The wheels are then locked, and the tyres slide over the road. The friction becomes kinetic friction, $\mu_k F_N$ by @eq:frc-kinetic. For rubber on dry concrete, $\mu_s$ is about 1.0 and $\mu_k$ about 0.7 [@ling2016, Table 6.1]. So a car with locked wheels slows less than a car whose wheels roll at the static limit.
 
-Locked wheels bring a second danger, because the friction on a sliding tyre points against its sliding, whatever the direction of the front wheels. So the driver cannot steer, and the car slides on in a straight line. An anti-lock braking system (ABS) senses a wheel that starts to lock. It eases the brake on that wheel for a moment and then brakes again, many times each second. The wheels keep rolling near the static limit, and the driver can still steer.
+Locked wheels bring a second danger, because the friction on a sliding tyre points against its sliding, whatever the direction of the front wheels. So the driver cannot steer, and the car slides on in a straight line. How can a car brake hard and still steer? An anti-lock braking system (ABS) senses a wheel that starts to lock. It eases the brake on that wheel for a moment and then brakes again, many times each second. The wheels keep rolling near the static limit, and the driver can still steer.
 
 ## The best braking on a level road
 

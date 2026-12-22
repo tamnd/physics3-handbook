@@ -6,7 +6,7 @@ Push gently at first on a heavy box that stands on the floor, and nothing happen
 
 ## A push that does not move the box
 
-The box stays at rest while you push it, so the net force on it is zero (@law:inr-first-law). Some force must point against your push and match it. Only the floor touches the box, so the floor exerts this force along its surface: the friction of the floor, $F_f$. Up and down, the normal force of the floor balances the weight, as in @sec:wgt-normal.
+The box stays at rest while you push it, so the net force on it is zero (@law:inr-first-law). Some force must point against your push and match it. Which body can exert it? Only the floor touches the box, so the floor exerts this force along its surface: the friction of the floor, $F_f$. Up and down, the normal force of the floor balances the weight, as in @sec:wgt-normal.
 
 While the box and the floor do not slide over each other, the friction is **static friction**, $F_{f,s}$. Push with \qty{10}{N}, and static friction is \qty{10}{N} the other way. Push with \qty{30}{N}, and it is \qty{30}{N}. Static friction takes the size that keeps the surfaces from sliding, and no more, @fig:frc-push-box. With no push at all there is no static friction: a book at rest on a level table, with nothing else pushing it, feels none.
 

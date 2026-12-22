@@ -10,7 +10,7 @@ Thoạt tiên hãy đẩy nhẹ cái hộp nặng đặt trên sàn, và không 
 
 ## Lực đẩy không làm hộp chuyển động
 
-Hộp đứng yên trong khi bạn đẩy, nên hợp lực tác dụng lên nó bằng không (@law:inr-first-law). Phải có lực nào đó ngược chiều lực đẩy và bằng lực đẩy. Chỉ có sàn chạm vào hộp, nên sàn tác dụng lực này dọc theo bề mặt của sàn: đó là lực ma sát của sàn, $F_f$. Theo phương thẳng đứng, phản lực pháp tuyến của sàn cân bằng với trọng lượng, như ở @sec:wgt-normal.
+Hộp đứng yên trong khi bạn đẩy, nên hợp lực tác dụng lên nó bằng không (@law:inr-first-law). Phải có lực nào đó ngược chiều lực đẩy và bằng lực đẩy. Vật nào có thể tác dụng lực ấy? Chỉ có sàn chạm vào hộp, nên sàn tác dụng lực này dọc theo bề mặt của sàn: đó là lực ma sát của sàn, $F_f$. Theo phương thẳng đứng, phản lực pháp tuyến của sàn cân bằng với trọng lượng, như ở @sec:wgt-normal.
 
 Khi hộp và sàn chưa trượt lên nhau, lực ma sát là **lực ma sát nghỉ**, $F_{f,s}$. Đẩy với \qty{10}{N}, và lực ma sát nghỉ bằng \qty{10}{N} theo chiều ngược lại. Đẩy với \qty{30}{N}, và nó bằng \qty{30}{N}. Lực ma sát nghỉ lớn đúng bằng mức giữ cho hai bề mặt không trượt, không hơn, @fig:frc-push-box. Không có lực đẩy thì không có lực ma sát nghỉ. Quyển sách nằm yên trên mặt bàn nằm ngang, không bị gì khác đẩy, không chịu lực ma sát nào.
 
