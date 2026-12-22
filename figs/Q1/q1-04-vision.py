@@ -30,6 +30,6 @@ def vision(c):
     for k, n in enumerate((1, 3, 6, 9)):
         pts = g.curve(lambda u, n=n: seeing(n, 10 ** u), color=f"series{k + 1}", dash=style.SERIES_DASH[k], n=300)
         a_half = next(10 ** (u / 1000) for u in range(-301, 1700) if seeing(n, 10 ** (u / 1000)) >= 0.5)
-        pos = "below right" if n == 1 else "above left"
+        pos = "below right" if n in (1, 9) else "above left"
         c.label(g(math.log10(a_half), 0.5), f"n = {n}", pos=pos, gap=3, color=f"series{k + 1}")
         del pts

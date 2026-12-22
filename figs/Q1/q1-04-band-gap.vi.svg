@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.32pt" height="150.14pt" viewBox="0 0 302.32 150.14">
 <!-- figure q1-04-band-gap from figs/Q1/q1-04-band-gap.py, function band_gap; fig:pho-band-gap -->
-<metadata id="m3-figure">{"name": "q1-04-band-gap", "source": "figs/Q1/q1-04-band-gap.py", "function": "band_gap", "labels": ["fig:pho-band-gap"], "sha256": "ef29e73ffe567d73ca7feb2e9ea7be5758611dab823cd47deb4074b62e827f6f", "sidecar": "690ecf8420678143c27c2162b0c5fdd9d852b0d8df588fe4c80fdbe379151773", "alt": "An energy scheme. A shaded horizontal band at the bottom is labelled valence band, full. An empty band higher up is labelled conduction band. The space between them is marked by a double arrow labelled E g. A wavy arrow labelled h nu comes from the left to a point at the top of the valence band. A vertical arrow rises from that point to a dot in the conduction band, and an open circle labelled hole stays at the start of the arrow. A short wavy arrow labelled h nu less than E g on the far left ends in the gap with a cross."}</metadata>
+<metadata id="m3-figure">{"name": "q1-04-band-gap", "source": "figs/Q1/q1-04-band-gap.py", "function": "band_gap", "labels": ["fig:pho-band-gap"], "sha256": "77a1fe4a3029ef1389ef50b246727364249a83a93e6815236b3de14e92089101", "sidecar": "690ecf8420678143c27c2162b0c5fdd9d852b0d8df588fe4c80fdbe379151773", "alt": "An energy scheme. A shaded horizontal band at the bottom is labelled valence band, full. An empty band higher up is labelled conduction band. The space between them is marked by a double arrow labelled E g. A wavy arrow labelled h nu comes from the left to a point at the top of the valence band. A vertical arrow rises from that point to a dot in the conduction band, and an open circle labelled hole stays at the start of the arrow. A short wavy arrow labelled h nu less than E g on the far left ends in the gap with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,8 +141,8 @@
 <use xlink:href="#glyph-2-0" x="294.195" y="77.963"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="95.266" y="76.348"/>
-<use xlink:href="#glyph-1-2" x="99.697" y="76.348"/>
+<use xlink:href="#glyph-1-1" x="119.665" y="71.5"/>
+<use xlink:href="#glyph-1-2" x="124.096" y="71.5"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="128.513" y="122.394"/>

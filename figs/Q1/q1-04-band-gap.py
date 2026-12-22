@@ -31,7 +31,7 @@ def band_gap(c):
     c.arrow((X1 + 0.25, V1), (X1 + 0.25, C0), both=True, width=style.CTRL)
     c.label((X1 + 0.25, (V1 + C0) / 2), r"E_\mathrm{g}", pos="right")
     wavy(c, (0.2, 0.25), (1.45, V1 + 0.05), color="accent", width=style.VECTOR, waves=3.5)
-    c.label((0.75, 0.0), r"h\nu", pos="above left", color="accent")
+    c.label((0.95, 0.1), r"h\nu", pos="above right", color="accent")
     c.arrow((1.5, V1 + 0.08), (1.5, C0 + 0.45), color="ink", width=style.VECTOR)
     c.point((1.5, C0 + 0.45), color="ink", r=2.2)
     c.point((1.5, V1 - 0.12), color="ink", hollow=True, r=2.4)

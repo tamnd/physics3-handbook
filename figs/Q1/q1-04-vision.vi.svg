@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.79pt" height="165.08pt" viewBox="0 0 337.79 165.08">
 <!-- figure q1-04-vision from figs/Q1/q1-04-vision.py, function vision; fig:pho-vision -->
-<metadata id="m3-figure">{"name": "q1-04-vision", "source": "figs/Q1/q1-04-vision.py", "function": "vision", "labels": ["fig:pho-vision"], "sha256": "67dac3eb3bf0e179929e7cee7a8c6c931f70d2437fe799fc3810e7bdcf5ae177", "sidecar": "1dcf3aa46e8074f6022b00fabf136e312405a30686414df201fc3bf13e9fa03b", "alt": "A plot of the probability of seeing, from 0 to 1, against the mean number of absorbed photons a, from 0.5 to 50 on a logarithmic axis. Four S-shaped curves, labelled n = 1, 3, 6 and 9 from left to right, rise from near 0 to near 1. The curve for n = 1 is the least steep, and the curves become steeper as n grows. A horizontal dotted line at 0.6 crosses them."}</metadata>
+<metadata id="m3-figure">{"name": "q1-04-vision", "source": "figs/Q1/q1-04-vision.py", "function": "vision", "labels": ["fig:pho-vision"], "sha256": "5af371af41d6eb8570bf5d99794b946cc2e33d32f5eaa41ad09629d0368c8d18", "sidecar": "1dcf3aa46e8074f6022b00fabf136e312405a30686414df201fc3bf13e9fa03b", "alt": "A plot of the probability of seeing, from 0 to 1, against the mean number of absorbed photons a, from 0.5 to 50 on a logarithmic axis. Four S-shaped curves, labelled n = 1, 3, 6 and 9 from left to right, rise from near 0 to near 1. The curve for n = 1 is the least steep, and the curves become steeper as n grows. A horizontal dotted line at 0.6 crosses them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -191,12 +191,12 @@
 <use xlink:href="#glyph-1-6" x="163.94" y="82.356"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-2" x="175.878" y="82.347"/>
+<use xlink:href="#glyph-1-2" x="202.553" y="95.49"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-3" x="182.548" y="82.347"/>
+<use xlink:href="#glyph-1-3" x="209.223" y="95.49"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-7" x="190.804" y="82.347"/>
+<use xlink:href="#glyph-1-7" x="217.48" y="95.49"/>
 </g>
 </svg>
