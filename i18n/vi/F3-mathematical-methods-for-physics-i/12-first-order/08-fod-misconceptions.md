@@ -13,7 +13,7 @@ Tốc độ tỉ lệ với phần vượt so với nhiệt độ phòng, và ph
 :::
 
 ::: misconception mis:fod-half-life-amount (Chu kì bán rã phụ thuộc vào lượng còn lại)
-Với một sự phân rã có tốc độ tỉ lệ với lượng chất, $N(t + \tau\ln 2) = N(t)/2$ với mọi $t$ và mọi $N_0$ (@eq:fod-half-life, @sec:fod-separable): một gam radon-222 và một microgam radon-222 đều giảm một nửa sau \qty{3.8232}{d}. Một thời gian giảm một nửa thay đổi là dấu hiệu của một định luật khác, như đối lưu tự nhiên của @sec:fod-limits, nơi mỗi lần phần vượt giảm một nửa kéo dài gấp 1,189 lần lần trước.
+Với một sự phân rã có tốc độ tỉ lệ với lượng chất, $N(t + \tau\ln 2) = N(t)/2$ với mọi $t$ và mọi $N_0$ (@eq:fod-half-life, @sec:fod-separable): một gam radon-222 và một micrôgam radon-222 đều giảm một nửa sau \qty{3.8232}{d}. Một thời gian giảm một nửa thay đổi là dấu hiệu của một định luật khác, như đối lưu tự nhiên của @sec:fod-limits, nơi mỗi lần phần vượt giảm một nửa kéo dài gấp 1,189 lần lần trước.
 :::
 
 ::: misconception mis:fod-no-limit (Một vật rơi trong không khí ngày càng nhanh hơn mãi)
