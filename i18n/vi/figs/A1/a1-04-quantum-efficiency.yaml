@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-04-quantum-efficiency.py in Vietnamese.
+'CCD': 'CCD'
+'schematic': 'sơ đồ'
+'eye': 'mắt'
+'film': 'phim'
+'A schematic graph, not measured curves, of the quantum efficiency in percent, on a logarithmic axis from 0.1 to 100, against the wavelength from 350 to 1100 nanometres. The eye is a narrow bell that peaks near 10 percent in blue-green light at 510 nanometres. Film is a flat band near 1 percent across the visible light. A CCD is a broad bump that reaches 90 percent in red light and falls to almost nothing near 1100 nanometres.': 'Một đồ thị sơ đồ, không phải các đường đo, của hiệu suất lượng tử tính bằng phần trăm, trên một trục logarit từ 0,1 đến 100, theo bước sóng từ 350 đến 1100 nanômét. Mắt là một hình chuông hẹp có đỉnh gần 10 phần trăm ở ánh sáng lam lục 510 nanômét. Phim là một dải phẳng gần 1 phần trăm trên toàn vùng ánh sáng nhìn thấy. CCD là một bướu rộng đạt 90 phần trăm ở ánh sáng đỏ và giảm gần về không ở gần 1100 nanômét.'

@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-04-lab-dusk.py in Vietnamese.
+'minutes after sunset': 'số phút sau khi Mặt Trời lặn'
+'floor of the phone, 0.5 lx': 'ngưỡng dưới của điện thoại, 0,5 lx'
+'stars and airglow': 'sao và khí quang'
+'reads 0': 'đọc 0'
+'fit to the readings': 'đường khớp với số đọc'
+'model of the dusk': 'mô hình của hoàng hôn'
+'Sun at -6°': 'Mặt Trời ở -6°'
+'Sun at -12°': 'Mặt Trời ở -12°'
+'Sun at -18°': 'Mặt Trời ở -18°'
+'A graph on a log scale of the illuminance read by a model phone, in lux, against the minutes after sunset in Hanoi on 7 January 2027, from sunset to 50 minutes after. These are simulated readings, not measurements. The dots fall from about 430 lux at sunset to 1 lux at 30 minutes, close to a straight line on the log scale that falls a factor of 10 every 11 minutes. From 32 minutes on the phone reads 0, drawn as open circles on the bottom line, below the floor of the phone at 0.5 lux. A dashed curve, the model of the dusk, goes on down to about 0.003 lux at 90 minutes, the light of the stars and the airglow. Marks at 24, 52 and 79 minutes show the Sun 6, 12 and 18 degrees below the horizon.': 'Đồ thị theo thang lôga của độ rọi mà một điện thoại mô hình đọc được, tính bằng lux, theo số phút sau khi Mặt Trời lặn ở Hà Nội ngày 7 tháng 1 năm 2027, từ lúc Mặt Trời lặn đến 50 phút sau. Đây là các số đọc mô phỏng, không phải số đo. Các chấm giảm từ khoảng 430 lux lúc Mặt Trời lặn xuống 1 lux ở phút thứ 30, gần một đường thẳng trên thang lôga, cứ 11 phút giảm 10 lần. Từ phút 32 trở đi điện thoại đọc 0, vẽ bằng các vòng tròn rỗng trên đường dưới cùng, dưới ngưỡng dưới của điện thoại ở 0,5 lux. Một đường nét đứt, mô hình của hoàng hôn, tiếp tục giảm đến khoảng 0,003 lux ở phút thứ 90, ánh sáng của các sao và của khí quang. Các vạch ở phút 24, 52 và 79 cho biết Mặt Trời ở 6, 12 và 18 độ dưới chân trời.'

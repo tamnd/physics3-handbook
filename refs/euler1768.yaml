@@ -1,0 +1,9 @@
+key: euler1768
+type: book
+authors: [Leonhard Euler]
+title: Institutionum calculi integralis volumen primum
+publisher: Imperial Academy of Sciences, St. Petersburg
+year: 1768
+url: https://scholarlycommons.pacific.edu/euler-works/342/
+open: true
+note: The first volume of Euler's integral calculus (E342 of the Euler Archive), in Latin. Chapter 7 of its second section, on the integration of differential equations by approximation, steps the solution of a first-order equation forward in small steps on which the rate is held fixed, the method that now bears his name. F3 Chapter 12 cites it for Euler's method.

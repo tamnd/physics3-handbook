@@ -89,6 +89,20 @@ entries:
     vi: phân tích thứ nguyên
     home: F1
     source: university textbooks
+  - en: base quantity
+    vi: đại lượng cơ bản
+    home: F1
+    source: GDPT 2018
+    note: one of the seven quantities of the SI from which the others are made
+  - en: dimensional homogeneity
+    vi: tính đồng nhất thứ nguyên
+    home: F1
+    source: university textbooks
+    note: the rule that each term of an equation has one dimension
+  - en: dimensionless quantity
+    vi: đại lượng không thứ nguyên
+    home: F1
+    source: university textbooks
   # M1, motion and its laws
   - en: particle
     vi: chất điểm
@@ -2940,6 +2954,276 @@ entries:
     home: A1
     source: university textbooks
     note: the angle that a body covers seen from a point
+  # A1, chapter 3
+  - en: inner planet
+    vi: hành tinh trong
+    home: A1
+    source: university textbooks
+    note: a planet whose orbit lies inside the orbit of the Earth, Mercury or Venus
+  - en: outer planet
+    vi: hành tinh ngoài
+    home: A1
+    source: university textbooks
+    note: a planet whose orbit lies outside the orbit of the Earth
+  - en: elongation
+    vi: ly giác
+    home: A1
+    source: university textbooks
+    note: the angle between a planet and the Sun seen from the Earth; góc ly giác is also used
+  - en: greatest elongation
+    vi: ly giác cực đại
+    home: A1
+    source: university textbooks
+  - en: conjunction
+    vi: giao hội
+    home: A1
+    source: university textbooks
+    note: a planet in the same direction as the Sun seen from the Earth
+  - en: inferior conjunction
+    vi: giao hội dưới
+    home: A1
+    source: university textbooks
+    note: an inner planet between the Earth and the Sun
+  - en: superior conjunction
+    vi: giao hội trên
+    home: A1
+    source: university textbooks
+    note: a planet on the far side of the Sun
+  - en: opposition
+    vi: xung đối
+    home: A1
+    source: university textbooks
+    note: an outer planet opposite the Sun in the sky
+  - en: quadrature
+    vi: vị trí vuông góc
+    home: A1
+    source: university textbooks
+    note: an outer planet 90 degrees from the Sun in the sky; the usage in Vietnamese texts varies
+  - en: retrograde motion
+    vi: chuyển động nghịch hành
+    home: A1
+    source: university textbooks
+    note: the westward motion of a planet among the stars
+  - en: stationary point
+    vi: điểm dừng
+    home: A1
+    source: university textbooks
+    note: where a planet stops before or after its retrograde motion
+  - en: sidereal period
+    vi: chu kì thiên văn
+    home: A1
+    source: university textbooks
+    note: the period of a planet relative to the stars; also chu kì sao
+  - en: synodic period
+    vi: chu kì giao hội
+    home: A1
+    source: university textbooks
+    note: the time between two like configurations, such as two oppositions
+  - en: astronomical unit
+    vi: đơn vị thiên văn
+    home: A1
+    source: university textbooks
+    note: written au in both languages
+  - en: solar parallax
+    vi: thị sai Mặt Trời
+    home: A1
+    source: university textbooks
+    note: the angle of the equatorial radius of the Earth seen from 1 au
+  - en: transit of Venus
+    vi: sự đi qua của Sao Kim
+    home: A1
+    source: Vietnamese Wikipedia
+    note: Venus seen as a black disc crossing the face of the Sun
+  - en: black drop
+    vi: hiệu ứng giọt đen
+    home: A1
+    source: Vietnamese Wikipedia
+    note: the dark band that seems to join Venus to the edge of the Sun at contact
+  - en: comet
+    vi: sao chổi
+    home: A1
+    source: university textbooks
+  - en: radar
+    vi: radar
+    home: A1
+    source: university textbooks
+    note: also written ra-đa
+    kept: true
+  - en: ephemeris
+    vi: lịch thiên văn
+    home: A1
+    source: university textbooks
+    note: a table of the positions of the bodies of the Solar System
+  # A1, chapter 4 (part A)
+  - en: flux
+    vi: thông lượng bức xạ
+    home: A1
+    source: university textbooks
+    note: the power of light on a unit area held square on to it; short form thông lượng when the sense is clear
+  - en: luminosity
+    vi: độ trưng
+    home: A1
+    source: university textbooks
+    note: the whole power that a star sends out as light
+  - en: apparent magnitude
+    vi: cấp sao biểu kiến
+    home: A1
+    source: university textbooks
+  - en: photometric band
+    vi: dải trắc quang
+    home: A1
+    source: university textbooks
+  - en: colour index
+    vi: chỉ số màu
+    home: A1
+    source: university textbooks
+  - en: illuminance
+    vi: độ rọi
+    home: A1
+    source: TCVN
+  - en: ultraviolet
+    vi: tử ngoại
+    home: A1
+    source: GDPT 2018
+  - en: infrared
+    vi: hồng ngoại
+    home: A1
+    source: GDPT 2018
+  - en: radio wave
+    vi: sóng vô tuyến
+    home: A1
+    source: GDPT 2018
+  # A1 chapter 4, sections 03 and 04 (part B)
+  - en: aperture
+    vi: khẩu độ
+    home: A1
+    source: university textbooks
+    note: the opening that collects the light; for a telescope, the diameter of its main lens or mirror
+  - en: light-gathering power
+    vi: khả năng thu ánh sáng
+    home: A1
+    source: university textbooks
+  - en: limiting magnitude
+    vi: cấp sao giới hạn
+    home: A1
+    source: university textbooks
+    note: the faintest magnitude seen with an instrument under a given sky
+  - en: pupil
+    vi: đồng tử
+    home: A1
+    source: university textbooks
+  - en: exit pupil
+    vi: đồng tử ra
+    home: A1
+    source: university textbooks
+    note: the beam that leaves the eyepiece
+  - en: refractor
+    vi: kính thiên văn khúc xạ
+    home: A1
+    source: university textbooks
+  - en: reflector
+    vi: kính thiên văn phản xạ
+    home: A1
+    source: university textbooks
+  - en: objective
+    vi: vật kính
+    home: A1
+    source: university textbooks
+  - en: eyepiece
+    vi: thị kính
+    home: A1
+    source: university textbooks
+  - en: focal length
+    vi: tiêu cự
+    home: A1
+    source: university textbooks
+  - en: focal plane
+    vi: mặt phẳng tiêu
+    home: A1
+    source: university textbooks
+  - en: image scale
+    vi: tỉ lệ ảnh
+    home: A1
+    source: university textbooks
+  - en: chromatic aberration
+    vi: sắc sai
+    home: A1
+    source: university textbooks
+  - en: quantum efficiency
+    vi: hiệu suất lượng tử
+    home: A1
+    source: university textbooks
+  - en: Airy pattern
+    vi: ảnh nhiễu xạ Airy
+    home: A1
+    source: university textbooks
+  - en: angular resolution
+    vi: độ phân giải góc
+    home: A1
+    source: university textbooks
+  - en: Rayleigh criterion
+    vi: tiêu chuẩn Rayleigh
+    home: A1
+    source: university textbooks
+  - en: diffraction limit
+    vi: giới hạn nhiễu xạ
+    home: A1
+    source: university textbooks
+  - en: seeing
+    vi: độ nhòe khí quyển
+    home: A1
+    source: university textbooks
+    note: the blur of the image of a star by the moving air; astronomers in Vietnam also keep the English word seeing
+  - en: Fried parameter
+    vi: tham số Fried
+    home: A1
+    source: university textbooks
+  - en: speckle
+    vi: đốm sáng
+    home: A1
+    source: university textbooks
+  - en: adaptive optics
+    vi: quang học thích ứng
+    home: A1
+    source: university textbooks
+  - en: deformable mirror
+    vi: gương biến dạng
+    home: A1
+    source: university textbooks
+  - en: wavefront sensor
+    vi: cảm biến mặt sóng
+    home: A1
+    source: university textbooks
+  - en: guide star
+    vi: sao dẫn
+    home: A1
+    source: university textbooks
+  - en: interferometer
+    vi: giao thoa kế
+    home: A1
+    source: university textbooks
+  - en: baseline
+    vi: đường đáy
+    home: A1
+    source: university textbooks
+    note: the distance between the telescopes of an interferometer
+  # A1 chapter 4, lab (part D)
+  - en: airmass
+    vi: khối khí quyển
+    home: A1
+    source: university textbooks
+    note: the length of the path of light through the air, in units of the path straight up
+  - en: civil twilight
+    vi: chạng vạng dân sự
+    home: A1
+    source: university textbooks
+    note: the Sun from 0 to 6 degrees below the horizon; hàng hải for nautical (to 12 degrees), thiên văn for astronomical (to 18 degrees)
+  # A1, chapter 4, section 05 (part C)
+  - en: atmospheric window
+    vi: cửa sổ khí quyển
+    home: A1
+    source: university textbooks
+    note: a band of wavelengths that the air lets through to the ground
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
@@ -3534,6 +3818,16 @@ entries:
     home: F3
     source: university textbooks
     note: the mass per unit time and unit area, rho v
+  - en: mode shape
+    vi: dạng mode
+    home: F3
+    source: university textbooks
+    note: the pattern of the sizes of the shifts in a normal mode (mode chuẩn of M2); dạng dao động is also in use
+  - en: zero mode
+    vi: mode không
+    home: F3
+    source: university textbooks
+    note: a mode of zero frequency, a motion of the whole body with no restoring force
   - en: steady flow
     vi: dòng chảy ổn định
     home: F3
@@ -3598,6 +3892,26 @@ entries:
     source: translation of the English term
     note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
   # F1, chapter 1
+  - en: ground reaction force
+    vi: phản lực của mặt đất
+    home: B1
+    source: Vietnamese sports science texts
+    note: the force of the ground on the feet; a force plate measures its vertical part
+  - en: flight time
+    vi: thời gian bay
+    home: B1
+    source: university textbooks
+    note: of a jump, from take-off to landing; the same Vietnamese term as time of flight in M1
+  - en: spring-mass model
+    vi: mô hình lò xo khối lượng
+    home: B1
+    source: translation of the English term
+    note: a point mass on a massless linear spring leg, the model of running and hopping
+  - en: leg stiffness
+    vi: độ cứng của chân
+    home: B1
+    source: translation of the English term
+    note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1
@@ -3791,3 +4105,19 @@ entries:
     home: F2
     source: university textbooks
     note: the flash of light that a particle makes in a phosphor such as zinc sulfide
+  # F3, chapter 12
+  - en: "Newton's law of cooling"
+    vi: định luật làm nguội Newton
+    home: F3
+    source: university textbooks
+    note: the rate of cooling of a body in proportion to its excess of temperature over its surroundings
+  - en: exponential relaxation
+    vi: hồi phục hàm mũ
+    home: F3
+    source: university textbooks
+    note: the approach of a quantity to a steady value along an exponential with one time constant
+  - en: direction field
+    vi: trường hướng
+    home: F3
+    source: university textbooks
+    note: the short segments with the slope that a first-order equation gives at the points of a grid

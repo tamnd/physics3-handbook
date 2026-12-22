@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-13-two-drives.py in Vietnamese.
+'(a)~force': '(a)~lực'
+'(b)~response': '(b)~đáp ứng'
+'(a) The force in newtons against the time from 0 to 20 seconds: a fast wave of amplitude 1 riding on a slow wave of amplitude 0.2, with the two parts drawn in grey. (b) The position in metres against the same time: a slow wave of amplitude 2 with a small fast ripple of about 0.12 on it. The two parts are drawn in grey: the large slow one and the small fast one.': '(a) Lực, tính bằng niutơn, theo thời gian từ 0 đến 20 giây: một sóng nhanh biên độ 1 cưỡi trên một sóng chậm biên độ 0,2, với hai phần được vẽ màu xám. (b) Vị trí, tính bằng mét, theo cùng thời gian: một sóng chậm biên độ 2 với một gợn nhanh nhỏ khoảng 0,12 trên nó. Hai phần được vẽ màu xám: phần chậm lớn và phần nhanh nhỏ.'

@@ -1,7 +1,7 @@
 ---
 title: Ma trận và hệ phương trình tuyến tính
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/index.md
-source_hash: "85764a39"
+source_hash: "ab70db43"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Mỗi quy tắc của mạch cho một phương trình tuyến tính: một tổ
 
 Bảng $\mathsf{A}$ của các số đứng trước các ẩn là một ma trận. Bạn giải hệ bằng phép khử, bằng tay khi có ba ẩn và bằng một chương trình máy tính khi có nhiều ẩn hơn. Một ma trận cũng tác dụng lên các vectơ: nó quay, kéo giãn hay ép dẹt chúng. Định thức của một ma trận cho biết một ánh xạ làm thay đổi diện tích và thể tích bao nhiêu. Nó bằng không khi hệ không có một nghiệm duy nhất. Một phép quay là một ma trận giữ nguyên mọi độ dài. Ở cuối chương bạn thấy vì sao một số hệ rất nhạy: một sai số nhỏ trong dữ liệu cho một sai số lớn trong nghiệm.
 
-Toán 3.0 cho các chứng minh. Hệ phương trình tuyến tính và phép khử ở math3:A1, Chương 2, ma trận ở Chương 3, ánh xạ tuyến tính ở Chương 6, định thức ở Chương 7 và bình phương tối thiểu ở Chương 11. Ở đây mỗi hệ đến từ một mạch điện, một kết cấu hay một tập dữ liệu. Trong bài thí nghiệm bạn lắp một mạng điện có ba mạch vòng, đo nó, và so sánh các dòng điện với nghiệm của hệ của nó.
+Toán 3.0 cho các chứng minh. Hệ phương trình tuyến tính và phép khử ở math3:A1, Chương 2, ma trận ở Chương 3, ánh xạ tuyến tính ở Chương 6, định thức ở Chương 7 và bình phương tối thiểu ở Chương 11. Ở đây mỗi hệ đến từ một mạch điện, một kết cấu hay một tập dữ liệu. Trong bài thực hành bạn lắp mạng điện của phần mở đầu, đo nó bằng một đồng hồ vạn năng, và so sánh các dòng điện với nghiệm của hệ của nó.
 
 ## Mục tiêu
 
