@@ -8,13 +8,13 @@ A ring of an electric stove, a lamp filament, the Sun and the stars all glow bec
 
 Turn on an electric stove in a dark kitchen. At first the ring gives no light that you can see, but your hand feels its warmth from a distance: it sends out infrared light. At about $\qty{800}{K}$ it glows dull red. A lamp filament at $\qty{2800}{K}$ glows yellow-white. A hotter body glows white, and a hotter one still, bluish white.
 
-The stars show the same range. In Orion, Betelgeuse is orange-red and Rigel is bluish white. Chapter 4 measured the difference with the colour index: Betelgeuse has $B - V = 1.85$ and Rigel $B - V = -0.03$ [@hoffleit1991]. Betelgeuse is the cooler of the two. The colours of hot bodies run the other way from the red and blue marks of hot and cold on a tap, @sec:spc-misconceptions.
+The stars show the same range. In Orion, Betelgeuse is orange-red and Rigel is bluish white. Chapter 4 measured the difference with the colour index: Betelgeuse has $B - V = 1.85$ and Rigel $B - V = -0.03$ [@hoffleit1991]. Betelgeuse is the cooler of the two. @fig:spc-colour-temperature shows the colour of a glowing body against its temperature. The colours of hot bodies run the other way from the red and blue marks of hot and cold on a tap, @sec:spc-misconceptions.
 
 ::: figure fig:spc-colour-temperature {fig=a1-05-colour-temperature width=1}
 The colour of the light of a black body against its temperature, from 1000 K to 12 000 K. The colours are computed from Planck's law and the colour matching functions of the eye (CIE 1931), with the brightness set equal along the strip. The marks show a lamp filament (2800 K), Betelgeuse (3650 K), the Sun (5772 K) and Rigel (12 000 K). Printed colours are close to the true ones, not exact.
 :::
 
-Look at a filament or at the Sun through a grating, and the colours run from violet to red with no gaps, @fig:spc-colour-temperature. A spectrum with light at all wavelengths over a wide band, with no gaps and no sharp lines, is a **continuous spectrum**. A hot solid, a hot liquid and a hot dense gas give continuous spectra. The lines of a thin gas are the subject of @sec:spc-lines.
+Look through a grating at a lamp filament, or at sunlight on a sheet of white paper, and the colours run from violet to red with no gaps. Never look at the Sun itself, not even through a grating. A spectrum with light at all wavelengths over a wide band, with no gaps and no sharp lines, is a **continuous spectrum**. A hot solid, a hot liquid and a hot dense gas give continuous spectra. The lines of a thin gas are the subject of @sec:spc-lines.
 
 ## The black body
 
@@ -24,13 +24,13 @@ A black body is black only when it is cold. Heated, it glows, and at $\qty{6000}
 
 Max Planck found the spectrum of a black body in 1900 [@planck1901]. Volume Q1 derives it with the idea of the quantum, [[planck-law>]]. Here we state it and use it. The power that a black body at the temperature $T$ sends out per unit area of its surface, per unit wavelength and per unit solid angle is the spectral radiance
 $$ B_\lambda(T) = \frac{2 h c^2}{\lambda^5} \, \frac{1}{e^{hc/(\lambda k_\mathrm{B} T)} - 1} , $$ {#eq:spc-planck}
-with the Planck constant $h = \const{h}$, the speed of light $c$ and the Boltzmann constant $k_\mathrm{B} = \const{k_B}$. The Physlib library of Lean states the same law, in the file `Physlib/QuantumMechanics/Blackbody/PlancksLaw.lean`. A flat surface sends $\pi B_\lambda$ per unit area and per unit wavelength into the half space in front of it. This is the measure of the curves below.
+with the Planck constant $h = \const{h}$, the speed of light $c$ and the Boltzmann constant $k_\mathrm{B} = \const{k_B}$. A flat surface sends $\pi B_\lambda$ per unit area and per unit wavelength into the half space in front of it. This is the measure of the curves below.
+
+@fig:spc-planck-linear shows the curves for three temperatures. Each rises steeply from almost nothing at short wavelengths, reaches a peak and falls off slowly into the infrared. A hotter body sends out more at every wavelength, and its peak lies at a shorter wavelength. The rise is fast: at its peak, the body at $\qty{10000}{K}$ gives $(10000/3000)^5 = 412$ times as much as the body at $\qty{3000}{K}$ at its own peak.
 
 ::: figure fig:spc-planck-linear {fig=a1-05-planck-linear width=1}
 The power that one square metre of a black body sends out per nanometre of wavelength, $\pi B_\lambda$, at 3000 K, 5800 K and 10 000 K, from @eq:spc-planck, on linear axes. The visible band is drawn as a strip of colour along the wavelength axis. The dots mark the peaks, at 966 nm, 500 nm and 290 nm. The curve of 10 000 K peaks 412 times higher than the curve of 3000 K, which is a thin line near the axis at this scale.
 :::
-
-@fig:spc-planck-linear shows the curves for three temperatures. Each rises steeply from almost nothing at short wavelengths, reaches a peak and falls off slowly into the infrared. A hotter body sends out more at every wavelength, and its peak lies at a shorter wavelength. The rise is fast: at its peak, the body at $\qty{10000}{K}$ gives $(10000/3000)^5 = 412$ times as much as the body at $\qty{3000}{K}$ at its own peak.
 
 On linear axes the cool curve vanishes. A log scale on both axes shows all three at once, @fig:spc-planck-log. There the three curves have the same shape, shifted to the left and up as $T$ grows. They never cross. On the long side each falls as $1/\lambda^4$, a straight line of slope $-4$.
 
@@ -81,18 +81,18 @@ The area under a curve of $\pi B_\lambda$ is the total power that one square met
 $$ M = \sigma T^4 , \qquad \sigma = \const{sigma} . $$ {#eq:spc-stefan}
 Here $M$ is the power that one square metre of the surface of a black body at the temperature $T$ sends out. The law holds for a black body. A real surface sends out less, a fraction of $\sigma T^4$ that Volume Q1 calls its emissivity. @exr:spc-stefan-program checks the law by adding up the area under the curve with a short program.
 
+On log scales the law is a straight line of slope 4, @fig:spc-stefan. Double the temperature and the power per square metre grows $2^4 = 16$ times. A body at room temperature, $\qty{300}{K}$, sends out $\qty{459}{W}$ from each square metre, all in the infrared. Each square metre of Rigel sends out $(12000/3650)^4 = 117$ times as much as a square metre of Betelgeuse.
+
 ::: figure fig:spc-stefan {fig=a1-05-stefan width=0.8}
 The power that one square metre of a black body sends out, $M = \sigma T^4$ from @eq:spc-stefan, against the temperature, on log scales of both. The line has the slope 4: ten times the temperature gives $10^4$ times the power. The dots mark a body at room temperature (300 K), a stove ring (800 K), a lamp filament (2800 K), Betelgeuse (3650 K), the Sun (5772 K) and Rigel (12 000 K).
 :::
-
-On log scales the law is a straight line of slope 4, @fig:spc-stefan. Double the temperature and the power per square metre grows $2^4 = 16$ times. A body at room temperature, $\qty{300}{K}$, sends out $\qty{459}{W}$ from each square metre, all in the infrared. Each square metre of Rigel sends out $(12000/3650)^4 = 117$ times as much as a square metre of Betelgeuse.
 
 ::: example ex:spc-sun-power (The power of one square metre of the Sun)
 Find the power that one square metre of the surface of the Sun sends out, taken as a black body at $\qty{5772}{K}$. Multiply by the area of the surface, with the radius $R_\odot = \const{R_sun}$, and compare with the luminosity of the Sun.
 
 By @eq:spc-stefan,
 $$ M = \sigma T^4 = \const{sigma} \times (\qty{5772}{K})^4 = \qty{6.294e7}{W/m^2} . $$
-Each square metre sends out about 63 megawatts. The surface has the area $4\pi R_\odot^2 = \qty{6.082e18}{m^2}$, so the whole Sun sends out $\qty{6.294e7}{W/m^2} \times \qty{6.082e18}{m^2} = \qty{3.828e26}{W}$. This is the luminosity of the Sun of Chapter 4, $\qty{3.828e26}{W}$ [@prsa2016]. The match is exact because the value $\qty{5772}{K}$ is defined from the luminosity and the radius, as the next part shows.
+Each square metre sends out about 63 megawatts. The surface has the area $4\pi R_\odot^2 = \qty{6.082e18}{m^2}$, so the whole Sun sends out $\qty{6.294e7}{W/m^2} \times \qty{6.082e18}{m^2} = \qty{3.828e26}{W}$. This is the luminosity of the Sun of Chapter 4, $\qty{3.828e26}{W}$ [@prsa2016]. The two agree to four figures because the value $\qty{5772}{K}$ is defined from the luminosity and the radius, as the next part shows.
 :::
 
 ## The temperature of the surface of the Sun
@@ -105,7 +105,7 @@ The spectrum of sunlight above the air at 1 au, per micrometre of wavelength, fr
 
 The highest point of the measured spectrum is at $\qty{0.4505}{\mu m}$ [@astm2000]. Wien's law turns it into $\const{b}/\qty{0.4505e-6}{m} = \qty{6432}{K}$, far above $\qty{5772}{K}$. The peak is at the part of the spectrum where the dark lines and the layers of the Sun at different depths change the curve most. A peak is a rough thermometer for a real star.
 
-The total power is a better one. Above the air, sunlight brings $F = \qty{1361}{W/m^2}$ to the Earth [@kopp2011]. Chapter 4 found from it the luminosity of the Sun (@eq:tel-luminosity). Divided by the area of the surface of the Sun, it gives $M$, and @eq:spc-stefan then gives $T = \qty{5772}{K}$, @exr:spc-sun-from-flux. The temperature of the black body that sends out the same power per square metre as a star is the *effective temperature* of the star. The effective temperature of the Sun, $\qty{5772}{K}$, is the value that the IAU fixed in 2015 [@prsa2016].
+The total power is a better one. Above the air, sunlight brings $F = \qty{1361}{W/m^2}$ to the Earth [@kopp2011]. Chapter 4 found from it the luminosity of the Sun (@eq:tel-luminosity). Divided by the area of the surface of the Sun, it gives $M$, and @eq:spc-stefan then gives $T = \qty{5772}{K}$, @exr:spc-sun-from-flux. The temperature of the black body that sends out the same power per square metre as a star is the [[effective-temperature>]] of the star. The effective temperature of the Sun, $\qty{5772}{K}$, is the value that the IAU fixed in 2015 [@prsa2016].
 
 ::: check chk:spc-blackbody
 1. One hot body glows dull red, and another yellow-white. Which is hotter?

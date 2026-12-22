@@ -1,0 +1,11 @@
+# The labels of figs/A1/a1-05-spectrograph.py in Vietnamese.
+'from the telescope': 'từ kính thiên văn'
+'slit': 'khe'
+'collimator': 'ống chuẩn trực'
+'grating': 'cách tử'
+'red': 'đỏ'
+'violet': 'tím'
+'camera': 'buồng ảnh'
+'detector': 'đầu thu'
+'not to scale': 'không theo tỉ lệ'
+'A side view of a spectrograph. Light from the telescope comes in from the left and converges to a focus on a narrow slit. Behind the slit the light spreads to a collimator lens, which makes it a parallel beam. The beam passes through a grating. Beyond it a violet beam and a red beam leave at different angles, upward to the right, and a camera lens brings each to its own focus on a detector, the violet one lower, nearer the axis, and the red one higher.': 'Hình nhìn ngang của một máy quang phổ. Ánh sáng từ kính thiên văn đi vào từ bên trái và hội tụ tại một khe hẹp. Sau khe ánh sáng toả ra tới thấu kính chuẩn trực, thấu kính này biến nó thành một chùm song song. Chùm sáng đi qua một cách tử. Sau cách tử một chùm tím và một chùm đỏ đi ra dưới các góc khác nhau, lên phía bên phải, và thấu kính của buồng ảnh hội tụ mỗi chùm tại điểm riêng của nó trên đầu thu, chùm tím ở thấp hơn, gần trục hơn, và chùm đỏ ở cao hơn.'

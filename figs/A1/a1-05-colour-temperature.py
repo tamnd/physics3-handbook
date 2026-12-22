@@ -25,7 +25,7 @@ assert rgb(1000.0)[0] == 255 and rgb(1000.0)[2] < 40
 assert rgb(12000.0)[2] == 255 and rgb(12000.0)[0] < 255
 
 ALT = ("A horizontal strip of colour against the temperature of a black body from 1000 to 12 000 kelvin. It runs from "
-       "deep red at 1000 kelvin through orange and pale yellow to white near 6000 kelvin and pale blue at 12 000 "
+       "red at 1000 kelvin through orange and pale yellow to white near 6000 kelvin and pale blue at 12 000 "
        "kelvin. Marks above the strip show a lamp filament at 2800 kelvin, Betelgeuse at 3650 kelvin, the Sun at "
        "5772 kelvin and Rigel at 12 000 kelvin.")
 

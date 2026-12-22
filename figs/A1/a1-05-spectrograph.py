@@ -84,7 +84,8 @@ def spectrograph(c):
             p = np.array([GRAT_X, y])
             q = at_lens(p, u)
             c.path([p, q, fp], color=COL[name], width=0.6)
-        c.point(fp, color=COL[name], r=1.8)
+        c.polygon([fp + 0.06 * np.array([math.cos(a), math.sin(a)]) for a in np.linspace(0, 2 * math.pi, 24)],
+                  fill=COL[name], color="ink", width=0.3)
         c.text(fp, name, pos="right", gap=6)
     lens(c, L2, AX, 0.95)
     c.text(L2 - 0.95 * PERP, "camera", pos="below right", gap=3)

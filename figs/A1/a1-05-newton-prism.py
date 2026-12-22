@@ -1,4 +1,4 @@
-"""A1, Chapter 5, fig:spc-newton-prism. Newton's prism of 1666 (newton1672), seen from above and not to scale. A
+"""A1, Chapter 5, fig:spc-newton-prism. Newton's prism of 1666 (newton1672), not to scale. A
 narrow beam of sunlight comes through a hole in the shutter, passes through a glass prism with angles of 60 degrees,
 and fans out into a band of colours on the far wall. The rays are traced by Snell's law with an exaggerated
 dispersion, n = A + B / lambda^2 with n = 1.50 at 700 nm and n = 1.60 at 400 nm (real glass spreads the colours about
@@ -69,7 +69,7 @@ def trace(nm: float):
 RAYS = {nm: trace(nm) for nm in WAVES}
 assert RAYS[400][1][1] < RAYS[700][1][1]
 
-ALT = ("A sketch seen from above. A narrow beam of sunlight enters a dark room through a small hole in the shutter on "
+ALT = ("A sketch, not to scale. A narrow beam of sunlight enters a dark room through a small hole in the shutter on "
        "the left and rises to a triangular glass prism. Inside the prism the beam splits a little, and beyond it the "
        "colours fan out downwards to the far wall on the right, where they make a band from red at the top to violet "
        "at the bottom.")
