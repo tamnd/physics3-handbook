@@ -2,6 +2,64 @@
 title: Solutions
 ---
 
+## Check yourself
+
+::: answer chk:wgt-ready
+1. The acceleration is $g = \const{g}$, and it points down.
+2. Zero. The book is at rest, so it is in equilibrium: the push of the table balances the weight.
+3. $F_\text{net} = m a = \qty{2.0}{kg} \times \qty{1.5}{m/s^2} = \qty{3.0}{N}$, up.
+4. The push of the book on the table. It points down, and it acts on the table.
+5. A dot with two arrows of the same length: the pull of the cord, up, and the weight, down.
+:::
+
+::: answer chk:wgt-weight
+1. The weight of a body is the pull of the Earth on it. It points down. Its symbol is $F_g$, and its unit is the newton, \unit{N}.
+2. $F_g = m g = \qty{4.0}{kg} \times \const{g} = \qty{39}{N}$.
+3. $m = F_g / g = \qty{147}{N} / \const{g} = \qty{15.0}{kg}$.
+4. $F_g = \qty{80}{kg} \times \qty{1.62}{N/kg} = \qty{130}{N}$. Her mass does not change: it is \qty{80}{kg} on the Moon too.
+5. The Earth spins, and at the equator part of the pull of the Earth carries you round a circle. Also, the spin has flattened the Earth, so the poles are about \qty{21}{km} closer to its centre.
+:::
+
+::: answer chk:wgt-normal
+1. The normal force is the push of a surface that is pressed by a body. It points perpendicular to the surface, away from the surface and into the body.
+2. The box is at rest, so $F_N = m g = \qty{1.5}{kg} \times \const{g} = \qty{14.7}{N}$, up.
+3. The box is still at rest, so $F_N = \qty{14.7}{N} + \qty{10}{N} = \qty{24.7}{N}$.
+4. The weight is $\qty{3.0}{kg} \times \const{g} = \qty{29.4}{N}$, so $F_N = \qty{29.4}{N} - \qty{20}{N} = \qty{9.4}{N}$. A pull of \qty{30}{N} is more than the weight. The floor cannot pull, so the normal force is zero, and the bag rises.
+5. The top of the table is pressed in by a tiny amount, too small to see. Its atoms move a little closer, and the bonds between them push back like stiff springs.
+:::
+
+::: answer chk:wgt-scales
+1. It measures the push of your feet on it, which has the same size as its normal force on you. You stand still on a level floor, so this push equals your weight, $m g$. The scale divides it by \const{g} and shows $m$.
+2. The push of your feet on the scale. It points down, and it acts on the scale.
+3. The scale carries $\qty{0.250}{kg} \times \const{g} + \qty{0.50}{N} = \qty{2.95}{N}$. It shows $\qty{2.95}{N} / \const{g} = \qty{0.301}{kg}$, or \qty{301}{g}.
+4. Your apparent weight is the size of the push of a scale or another support up on you. It equals your weight when you stand still on a level support, and nothing else pushes or pulls you up or down.
+5. It goes down. The normal force is perpendicular to the tilted top of the scale, and the friction on your shoes shares the job of holding you up. So the normal force is smaller than your weight.
+:::
+
+::: answer chk:wgt-lifts
+1. More than the weight. The lift moves down and slows, so its acceleration points up.
+2. Now $a = \qty{-1.2}{m/s^2}$, so $F_N = \qty{60}{kg} \times (\const{g} - \qty{1.2}{m/s^2}) = \qty{516.6}{N}$. A scale in kilograms shows \qty{52.7}{kg}.
+3. The speed is steady, so $a = 0$ and $F_N = m g$: the scale reads the weight. The velocity does not appear in @eq:wgt-lift.
+4. No. The weight is still $m g$, for example \qty{588.6}{N} for \qty{60}{kg}. The normal force of the scale is zero.
+5. The station, the astronaut and the scale all fall toward the Earth with the same acceleration. They are in free fall together, so the scale does not push on the astronaut.
+:::
+
+::: answer chk:wgt-lift-lab
+1. It is the offset of the sensor: the phone reads \qty{0.02}{m/s^2} even at rest. The lab subtracts it from the mean of each stage.
+2. No. The acceleration is $\qty{0.03}{m/s^2} - \qty{0.02}{m/s^2} = \qty{0.01}{m/s^2}$, so the scale reads $\qty{60}{kg} \times (\const{g} + \qty{0.01}{m/s^2}) = \qty{589.2}{N}$. This is \qty{0.6}{N} more than the weight, \qty{588.6}{N}. The offset is known only to about \qty{0.01}{m/s^2}, so the scale reads the weight within the errors.
+3. Negative while the lift speeds up downward, about zero while it moves steadily, and positive while it slows. A scale under you reads the most in the last stage, while the lift slows.
+4. $\Delta h = \qty{47}{Pa} / \qty{11.77}{Pa/m} = \qty{4.0}{m}$.
+5. The app turns the pressure into a height with air of a standard day, near 15 °C. This air is about 2 % denser than the air in the lift. So the app gives each pascal less height, and its result is about 1.5 % short of the $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ of the stairs. The barometer works.
+:::
+
+::: answer chk:wgt-misconceptions
+1. The acceleration is \qty{2.0}{m/s^2}, down, so $a = \qty{-2.0}{m/s^2}$. By @eq:wgt-lift, $F_N = \qty{5.0}{kg} \times (\const{g} - \qty{2.0}{m/s^2}) = \qty{39}{N}$, less than the weight.
+2. The book presses the top of the table in by a tiny amount. The bonds between its atoms act like stiff springs and push back on the book (@mis:wgt-table-cannot-push).
+3. Their weight is 88 % of their weight on the ground, far from zero. They, the station and everything in it fall with the same acceleration, so nothing pushes on them. They are in free fall around the Earth.
+4. The scale shows $\qty{70}{kg} \times \qty{1.62}{m/s^2} / \const{g} = \qty{11.6}{kg}$. Her mass is still \qty{70}{kg}.
+5. The balance with two pans. It compares the bag with known masses, and both pans feel the same field $g_\mathrm{M}$. The bathroom scale divides the push by \const{g}, so on the Moon it shows only about a sixth of the mass.
+:::
+
 ## Problems
 
 ::: answer exr:wgt-other-worlds
