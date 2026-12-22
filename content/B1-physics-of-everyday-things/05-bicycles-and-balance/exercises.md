@@ -85,3 +85,43 @@ The road bicycle of @ex:bik-trail crashes into a wall. Its fork is bent back, an
 ::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.85}
 The front of a road bicycle from the side, with the front of the bicycle to the right. (a) The straight fork holds the axle at the offset $\qty{45}{mm}$ from the steering axis. (b) After the crash, the bent fork holds it at $\qty{30}{mm}$. The contact point of the wheel is now farther behind the place where the axis meets the ground. Not to scale: the head angle is drawn smaller and the offsets larger.
 :::
+
+## Self-stability
+
+::: exercise exr:bik-weave-6 (The weave at 6 m/s) {level=1 kind=computation}
+At $\qty{6.0}{m/s}$ the weave of the benchmark bicycle has the eigenvalues $-1.526 \pm 5.877i$ in $\unit{s^{-1}}$ [@meijaard2007]. (a) Find the time of one swing and the distance that the bicycle rolls in it. (b) In what time does the size of the swing fall to one tenth? (c) At $\qty{7.0}{m/s}$ the capsize eigenvalue is $\qty{0.103}{s^{-1}}$. In what time does a small lean double? Compare with a still bicycle with $h = \qty{1.1}{m}$, whose lean doubles in $T_\mathrm{f}\operatorname{arcosh} 2$ (@eq:bik-fall-time).
+:::
+
+::: exercise exr:bik-still-eigen (The benchmark bicycle at rest) {level=2 kind=derivation}
+At rest the benchmark bicycle has an eigenvalue of $\qty{3.13}{s^{-1}}$ whose motion is mostly lean. (a) Put $\phi = \phi_0 e^{\lambda t}$ into the equation of the fall, @eq:bik-fall, and show that $\lambda = \pm 1/T_\mathrm{f} = \pm\sqrt{\const{g}/h}$. (b) For what $h$ is $\lambda = \qty{3.13}{s^{-1}}$? (c) The masses in the table of @sec:bik-self-stability put the centre of mass of the whole bicycle $\qty{0.861}{m}$ high. Find $\sqrt{\const{g}/h}$ for this height. Give two reasons why the eigenvalue of the benchmark bicycle is smaller.
+:::
+
+::: exercise exr:bik-gyro-child (The gyroscope of a small wheel) {level=2 kind=estimation}
+A child's bicycle has a front wheel of radius $\qty{0.20}{m}$ and mass $\qty{0.8}{kg}$, most of it near the rim. The child rides at $\qty{3}{m/s}$. All are model values. (a) Estimate the moment of inertia of the wheel about its axle, and its spin angular momentum. (b) Find the torque $L\dot\phi$ that turns the wheel into the lean at a lean rate of $\qty{0.2}{rad/s}$. Compare it with the $\qty{0.8}{N m}$ of the benchmark bicycle at $\qty{5}{m/s}$ in @sec:bik-self-stability. (c) Children learn to ride such bicycles. What does that say about the part that the gyroscope plays?
+:::
+
+## Power and braking
+
+::: exercise exr:bik-tuck (Riding in a crouch) {level=1 kind=computation}
+The model rider of @sec:bik-power-and-braking rides with $\qty{200}{W}$ on a flat road in still air. In a crouch, $C_\mathrm{D}A$ falls from $\qty{0.40}{m^2}$ to $\qty{0.30}{m^2}$, a model value. (a) Check that $\qty{31.8}{km/h}$ needs $\qty{200}{W}$ when the rider sits up. (b) Find the speed in the crouch, by trying speeds in @eq:bik-power. (c) By what percent does the crouch raise the speed?
+:::
+
+::: exercise exr:bik-hill (A climb) {level=1 kind=computation}
+The model rider climbs a road that rises $\qty{4}{m}$ for each $\qty{100}{m}$ along the road, at $\qty{15}{km/h}$, in still air. (a) Find the part of the weight that acts down the slope. (b) Find the power, with the rolling resistance and the drag of @sec:bik-power-and-braking. Take the rolling resistance as on flat ground. (c) What part of the power lifts the rider and the bicycle?
+:::
+
+::: exercise exr:bik-headwind (Out and back in the wind) {level=2 kind=computation}
+The drag of @eq:drag-quadratic depends on the speed of the rider through the air. The model rider rides at $\qty{25}{km/h}$ on a flat road, out against a wind of $\qty{15}{km/h}$ and back with it. (a) Find the power on the way out and on the way back. (b) Out and back take the same time. Find the mean power, and compare with the $\qty{107.6}{W}$ of @ex:bik-power-25 in still air. (c) Why does the wind cost more on the way out than it gives back?
+:::
+
+::: exercise exr:bik-rear-brake (The back brake) {level=2 kind=derivation}
+The model bicycle of @ex:bik-brake-limit brakes with the back brake only, on a road with $\mu_s = 0.8$. (a) The friction on the back tyre is at most $\mu_s F_\mathrm{N,R}$. Use @eq:bik-rear-load to show that the largest deceleration is
+$$ a = \frac{\mu_s\const{g}b}{w + \mu_s h} . $$
+(b) Find $a$, and compare it with $a_\mathrm{max}$ of the front brake. (c) A rider brakes hard with the back brake. Why does the back wheel skid more easily as the bicycle slows harder?
+:::
+
+## The lab
+
+::: exercise exr:bik-lab-weave (The weave speed from the lab) {level=2 kind=data}
+Use the sample record of @lab:bik-riderless. (a) The weave grows with $\sigma = \qty{0.673}{s^{-1}}$ at $\qty{3.79}{m/s}$ and dies out with $\sigma = \qty{-0.641}{s^{-1}}$ at $\qty{4.86}{m/s}$. Draw a straight line between these points and find the speed where $\sigma = 0$. Compare with $v_\mathrm{w} = \qty{4.29}{m/s}$. (b) Do the same with the speeds at the release, $\qty{4.0}{m/s}$ and $\qty{5.0}{m/s}$. Why is this estimate worse? (c) The push at $\qty{5.0}{m/s}$ slows at $\qty{0.10}{m/s^2}$. How far does it roll before its speed falls to $v_\mathrm{w}$? Does this fit the record?
+:::

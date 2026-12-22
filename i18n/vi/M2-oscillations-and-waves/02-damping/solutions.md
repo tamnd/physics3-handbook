@@ -252,7 +252,7 @@ Cùng một lực cản lên một vật khối lượng $m$ cho hệ số tắt
 
 (b) Lần đưa 0 và 50: $\Lambda = \ln(150{,}7/114{,}2)/50 = 0{,}00555$ và $Q = 566$. Lần đưa 50 và 100: $\Lambda = \ln(114{,}2/91{,}5)/50 = 0{,}00443$ và $Q = 709$. Sai số của chúng là 3 và 5 phần trăm.
 
-(c) Giá trị từ hai đầu khớp với phép khớp, $Q \approx 620$, trong phạm vi sai số của nó. Hai nửa chênh nhau nhiều hơn hẳn sai số của chúng, như phép khớp hai nửa trong @sec:dmp-decay-lab, cho 573 và 663. Hai điểm chỉ dùng hai trong 101 số đo, nên chúng kém chính xác hơn phép khớp. Chúng còn che giấu hình dạng: một cặp điểm bao giờ cũng nằm trên một đường thẳng nào đó, và chỉ các điểm ở giữa mới cho thấy chỗ võng.
+(c) Giá trị từ hai đầu khớp với phép khớp, $Q \approx 620$, trong phạm vi sai số của nó. Hai nửa chênh nhau nhiều hơn hẳn sai số của chúng, như phép khớp hai nửa trong @sec:dmp-decay-lab, cho 573 và 663. Hai điểm chỉ dùng hai trong 101 số đọc, nên chúng kém chính xác hơn phép khớp. Chúng còn che giấu hình dạng: một cặp điểm bao giờ cũng nằm trên một đường thẳng nào đó, và chỉ các điểm ở giữa mới cho thấy chỗ võng.
 :::
 
 ::: answer exr:dmp-lab-water-period
