@@ -13,6 +13,24 @@ The answer of Horizons has a header with the date of the request, so it changes 
 keeps the answers in a cache outside the repository, keeps the numbers as Horizons prints them with EXTRA_PREC
 (1e-9 degree) and writes extract/geocentric-2027.csv. SHA256SUMS holds the checksum of the extract.
 
+Chapter 3 (Planets and Kepler's laws) adds three extracts, from queries of the same API and ephemeris, fetched on
+2026-12-22:
+
+- extract/planets-2024-2027.csv: the geocentric astrometric right ascension and declination of J2000 (quantity 1),
+  the distance from the Earth (quantity 20) and the elongation from the Sun with the flag L (the planet leads the
+  Sun: morning sky) or T (it trails the Sun: evening sky) (quantity 23), at 12:00 UT, from 2024-07-01 to 2027-12-31:
+  Mercury, Venus and Mars each day, Jupiter and Saturn each fifth day. The angles are rounded to 1e-5 degree and the
+  distances to 1e-7 au.
+- extract/events-2010-2035.csv: the oppositions, conjunctions and quadratures of Mars, Jupiter and Saturn, and the
+  greatest elongations and the inferior and superior conjunctions of Mercury and Venus, from 2010 to 2035. The script
+  finds them in daily tables, at 0:00 UT, of the geocentric ecliptic longitude of the date (quantity 31) of each
+  planet and of the Sun, and of the elongation (quantity 23). An opposition, a conjunction or a quadrature is the
+  instant when the difference of the longitudes passes 180, 0 or 90 degrees, by linear interpolation between two
+  days. A greatest elongation is the top of the parabola through the three days around a largest daily elongation.
+  The dates are in UT to 0.01 day.
+- extract/earth-mars-2024-2025.csv: the heliocentric positions of the Earth (399) and Mars (499) in the ecliptic and
+  mean equinox of J2000, in au, each second day from 2024-09-01 to 2025-05-31 (TDB), rounded to 1e-7 au.
+
 Run: python fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/horizons-sky.
 """
 import csv
@@ -47,6 +65,14 @@ def fetch(name: str, code: str) -> str:
 
 def main():
     os.makedirs(RAW, exist_ok=True)
+    geocentric_2027()
+    planets_2024_2027()
+    events_2010_2035()
+    earth_mars()
+    check_sums()
+
+
+def geocentric_2027():
     rows = []
     for name, code in BODIES:
         text = fetch(name, code)
@@ -66,16 +92,167 @@ def main():
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["body", "jd_ut", "date_ut", "ra_j2000", "dec_j2000", "ra_app", "dec_app"])
         w.writerows(rows)
-    digest = hashlib.sha256(open(OUT, "rb").read()).hexdigest()
+    print(f"geocentric-2027.csv: {len(rows)} rows")
+
+
+def query(name: str, params: dict) -> str:
+    """The text answer of Horizons for one query, from the cache when it is there."""
+    path = os.path.join(RAW, f"{name}.txt")
+    if not os.path.exists(path):
+        q = {"format": "text", "OBJ_DATA": "'NO'", "MAKE_EPHEM": "'YES'", "CSV_FORMAT": "'YES'"}
+        q.update(params)
+        url = API + "?" + urllib.parse.urlencode(q, quote_via=urllib.parse.quote)
+        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data"})
+        with urllib.request.urlopen(req, timeout=600) as r, open(path, "w", encoding="utf-8") as f:
+            f.write(r.read().decode())
+    text = open(path, encoding="utf-8").read()
+    assert "DE441" in text, f"{name}: the answer does not name the ephemeris DE441"
+    return text
+
+
+def table(text: str) -> list[list[str]]:
+    """The rows between $$SOE and $$EOE, split at the commas."""
+    body = text.split("$$SOE")[1].split("$$EOE")[0]
+    return [[s.strip() for s in ln.split(",")] for ln in body.strip().splitlines() if ln.strip()]
+
+
+PLANETS = [("Mercury", "199", "1d"), ("Venus", "299", "1d"), ("Mars", "499", "1d"), ("Jupiter", "599", "5d"),
+           ("Saturn", "699", "5d")]
+OUT_PLANETS = os.path.join(HERE, "extract", "planets-2024-2027.csv")
+OUT_EVENTS = os.path.join(HERE, "extract", "events-2010-2035.csv")
+OUT_VECTORS = os.path.join(HERE, "extract", "earth-mars-2024-2025.csv")
+
+
+def observer(name: str, code: str, start: str, stop: str, step: str, quantities: str) -> list[list[str]]:
+    return table(query(name, {"COMMAND": f"'{code}'", "EPHEM_TYPE": "'OBSERVER'", "CENTER": "'500@399'",
+                              "START_TIME": f"'{start}'", "STOP_TIME": f"'{stop}'", "STEP_SIZE": f"'{step}'",
+                              "QUANTITIES": f"'{quantities}'", "ANG_FORMAT": "'DEG'", "EXTRA_PREC": "'YES'"}))
+
+
+def planets_2024_2027():
+    rows = []
+    for name, code, step in PLANETS:
+        for p in observer(f"{name.lower()}-2024-2027", code, "2024-07-01 12:00", "2027-12-31 12:00", step, "1,20,23"):
+            # date, solar presence, lunar presence, RA, DEC, delta, deldot, S-O-T, /r
+            date, ra, dec, delta, elong, flag = p[0], float(p[3]), float(p[4]), float(p[5]), float(p[7]), p[8]
+            assert flag in ("/L", "/T", "/?"), (name, p)
+            rows.append((name, date.split()[0], f"{ra:.5f}", f"{dec:.5f}", f"{delta:.7f}", f"{elong:.5f}",
+                         flag[1]))
+    assert len([r for r in rows if r[0] == "Venus"]) == 1279, "Venus: one row a day from 2024-07-01 to 2027-12-31"
+    with open(OUT_PLANETS, "w", newline="") as f:
+        f.write("# JPL Horizons (DE441), geocentric at 12:00 UT, by data/A1/horizons-sky/fetch.py; degrees and au;\n"
+                "# flag L: the planet leads the Sun (morning sky), T: it trails the Sun (evening sky)\n")
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["body", "date_ut", "ra_j2000", "dec_j2000", "delta_au", "elong_deg", "flag"])
+        w.writerows(rows)
+    print(f"planets-2024-2027.csv: {len(rows)} rows")
+
+
+def _cross(t0, d0, t1, d1, level):
+    """The instant when the difference d (degrees, unwrapped) passes the level between two days."""
+    return t0 + (level - d0) / (d1 - d0) * (t1 - t0)
+
+
+def events_2010_2035():
+    def daily(name, code):
+        out = []
+        for p in observer(f"{name.lower()}-2010-2035", code, "2010-01-01", "2036-01-01", "1d", "20,23,31"):
+            # date, solar presence, lunar presence, delta, deldot, S-O-T, /r, ObsEcLon, ObsEcLat
+            jd_date = p[0]
+            out.append((jd_date, float(p[3]), float(p[5]), float(p[7]), float(p[8])))
+        return out
+
+    sun = [(p[0], float(p[3])) for p in observer("sun-2010-2035", "10", "2010-01-01", "2036-01-01", "1d", "31")]
+    t = list(range(len(sun)))   # the day count from 2010-01-01 0:00 UT
+    dates = [d for d, _ in sun]
+    jd0 = 2455197.5             # 2010-01-01 0:00 UT
+    rows = []
+    for name, code, _ in PLANETS:
+        tab = daily(name, code)
+        assert [d for d, *_ in tab] == dates, name
+        diff = [((lon - s + 180) % 360) - 180 for (_, _, _, lon, _), (_, s) in zip(tab, sun)]   # -180 to 180
+        elong = [e for _, _, e, _, _ in tab]
+        delta = [d for _, d, _, _, _ in tab]
+        inner = name in ("Mercury", "Venus")
+        for i in range(len(t) - 1):
+            a, b = diff[i], diff[i + 1]
+            # passes 0: conjunction (inferior or superior for an inner planet)
+            if abs(b - a) < 90 and a * b < 0 or a == 0:
+                kind = ("inferior conjunction" if delta[i] < 1 else "superior conjunction") if inner else "conjunction"
+                rows.append((name, kind, jd0 + _cross(t[i], a, t[i + 1], b, 0.0), delta[i], elong[i]))
+            if not inner:
+                # passes 180 (the difference falls from near -180, which is 180, to near 180): opposition
+                if a < -90 and b > 90:
+                    rows.append((name, "opposition", jd0 + _cross(t[i], a + 360, t[i + 1], b, 180.0), delta[i],
+                                 elong[i]))
+                for level, kind in ((90.0, "east quadrature"), (-90.0, "west quadrature")):
+                    if (a - level) * (b - level) < 0 and abs(b - a) < 90:
+                        rows.append((name, kind, jd0 + _cross(t[i], a, t[i + 1], b, level), delta[i], elong[i]))
+        if inner:
+            for i in range(1, len(t) - 1):
+                if elong[i] > elong[i - 1] and elong[i] >= elong[i + 1]:
+                    y0, y1, y2 = elong[i - 1], elong[i], elong[i + 1]
+                    den = y0 - 2 * y1 + y2
+                    x = 0.5 * (y0 - y2) / den if den else 0.0
+                    top = y1 - 0.25 * (y0 - y2) * x
+                    kind = "greatest east elongation" if diff[i] > 0 else "greatest west elongation"
+                    rows.append((name, kind, jd0 + t[i] + x, delta[i], top))
+    rows.sort(key=lambda r: (r[0], r[2]))
+    with open(OUT_EVENTS, "w", newline="") as f:
+        f.write("# JPL Horizons (DE441), geocentric, found by data/A1/horizons-sky/fetch.py from daily tables;\n"
+                "# jd_ut is the Julian date (UT) of the event; delta_au and elong_deg are of the day before\n"
+                "# (the top of the parabola for a greatest elongation)\n")
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["body", "event", "jd_ut", "delta_au", "elong_deg"])
+        for name, kind, jd, d, e in rows:
+            w.writerow([name, kind, f"{jd:.2f}", f"{d:.6f}", f"{e:.4f}"])
+    n_opp = sum(1 for r in rows if r[0] == "Mars" and r[1] == "opposition")
+    assert n_opp == 13, n_opp   # 2010 January to 2035 September
+    print(f"events-2010-2035.csv: {len(rows)} rows")
+
+
+def earth_mars():
+    rows = []
+    for name, code in (("Earth", "399"), ("Mars", "499")):
+        text = query(f"{name.lower()}-vectors-2024-2025",
+                     {"COMMAND": f"'{code}'", "EPHEM_TYPE": "'VECTORS'", "CENTER": "'500@10'",
+                      "START_TIME": "'2024-09-01'", "STOP_TIME": "'2025-05-31'", "STEP_SIZE": "'2d'",
+                      "VEC_TABLE": "'1'", "REF_PLANE": "'ECLIPTIC'", "REF_SYSTEM": "'ICRF'", "OUT_UNITS": "'AU-D'",
+                      "VEC_LABELS": "'NO'"})
+        for p in table(text):
+            jd, date = float(p[0]), p[1].replace("A.D. ", "").split()[0]
+            x, y, z = (float(s) for s in p[2:5])
+            rows.append((name, f"{jd:.1f}", date, f"{x:.7f}", f"{y:.7f}", f"{z:.7f}"))
+    assert len(rows) == 2 * 137, len(rows)
+    with open(OUT_VECTORS, "w", newline="") as f:
+        f.write("# JPL Horizons (DE441), heliocentric, ecliptic and mean equinox of J2000, by "
+                "data/A1/horizons-sky/fetch.py; au\n")
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["body", "jd_tdb", "date_tdb", "x_au", "y_au", "z_au"])
+        w.writerows(rows)
+    print(f"earth-mars-2024-2025.csv: {len(rows)} rows")
+
+
+def check_sums():
+    """Compare each extract with SHA256SUMS; add the line of an extract that is not there yet."""
     sums = os.path.join(HERE, "SHA256SUMS")
+    old = {}
     if os.path.exists(sums):
-        old = open(sums).read().split()[0]
-        print("the extract is as before" if old == digest else
-              f"the extract changed: SHA-256 {digest}, before {old}; check the ephemeris of Horizons")
-    else:
-        with open(sums, "w") as f:
-            f.write(f"{digest}  extract/geocentric-2027.csv\n")
-    print(f"{len(rows)} rows")
+        for ln in open(sums):
+            if ln.strip():
+                digest, name = ln.split()
+                old[name] = digest
+    for path in (OUT, OUT_PLANETS, OUT_EVENTS, OUT_VECTORS):
+        name = os.path.relpath(path, HERE)
+        digest = hashlib.sha256(open(path, "rb").read()).hexdigest()
+        if name in old:
+            print(f"{name}: as before" if old[name] == digest else
+                  f"{name} changed: SHA-256 {digest}, before {old[name]}; check the ephemeris of Horizons")
+        else:
+            old[name] = digest
+    with open(sums, "w") as f:
+        for name in sorted(old):
+            f.write(f"{old[name]}  {name}\n")
 
 
 if __name__ == "__main__":
