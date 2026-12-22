@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.3pt" height="150.11pt" viewBox="0 0 350.3 150.11">
 <!-- figure s14-01-lab-setup from figs/S14/s14-01-lab-setup.py, function setup; fig:msr-lab-setup -->
-<metadata id="m3-figure">{"name": "s14-01-lab-setup", "source": "figs/S14/s14-01-lab-setup.py", "function": "setup", "labels": ["fig:msr-lab-setup"], "sha256": "8988f938d0d6e9ccab33fd8bbc2ebe3cc017e1969abd6e4252ad9939e43d50df", "alt": "A table on a floor, seen from the side. A ball sits on the right edge of the table top, and a ruler lies on the table behind it. A dashed curve shows the path of the ball down to the floor. A phone lies on the floor to the right of the place where the ball lands. A person stands at the right with a second phone in the hand. A dimension line at the left of the table gives the height h."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-lab-setup", "source": "figs/S14/s14-01-lab-setup.py", "function": "setup", "labels": ["fig:msr-lab-setup"], "sha256": "8988f938d0d6e9ccab33fd8bbc2ebe3cc017e1969abd6e4252ad9939e43d50df", "sidecar": "eca248f90addc95e61a06177c032d2b4167aa84c41ea2ba2cb6772dbe15974eb", "alt": "A table on a floor, seen from the side. A ball sits on the right edge of the table top, and a ruler lies on the table behind it. A dashed curve shows the path of the ball down to the floor. A phone lies on the floor to the right of the place where the ball lands. A person stands at the right with a second phone in the hand. A dimension line at the left of the table gives the height h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

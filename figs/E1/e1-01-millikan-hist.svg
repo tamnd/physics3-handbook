@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.9pt" height="141.68pt" viewBox="0 0 297.9 141.68">
 <!-- figure e1-01-millikan-hist from figs/E1/e1-01-millikan-hist.py, function hist; fig:chg-millikan-hist -->
-<metadata id="m3-figure">{"name": "e1-01-millikan-hist", "source": "figs/E1/e1-01-millikan-hist.py", "function": "hist", "labels": ["fig:chg-millikan-hist"], "sha256": "b07b0e37a77ff76124f7563bcd96f56608bcc60904846d2cbc860d4a47c86e4b", "alt": "A histogram of the charge e of the 58 drops of Table XX after Millikan's correction, in units of 10 to the minus 19 coulomb, from 1.58 to 1.61. The bars form a narrow peak near 1.595. A vertical line marks the mean of the drops, and a second vertical line at 1.602 marks the exact SI value, to the right of all but five drops."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-millikan-hist", "source": "figs/E1/e1-01-millikan-hist.py", "function": "hist", "labels": ["fig:chg-millikan-hist"], "sha256": "35c5832aba1708cab7e122ef16a69ecdcc625bcc4d2044a0feda0a8316afdcce", "alt": "A histogram of the charge e of the 58 drops of Table XX after Millikan's correction, in units of 10 to the minus 19 coulomb, from 1.58 to 1.61. The bars form a narrow peak near 1.595. A vertical line marks the mean of the drops, and a second vertical line at 1.602 marks the exact SI value, to the right of all but five drops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

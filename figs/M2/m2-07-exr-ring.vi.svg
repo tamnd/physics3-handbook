@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.54pt" height="139.71pt" viewBox="0 0 204.54 139.71">
 <!-- figure m2-07-exr-ring from figs/M2/m2-07-exr-ring.py, function ring; fig:trw-exr-ring -->
-<metadata id="m3-figure">{"name": "m2-07-exr-ring", "source": "figs/M2/m2-07-exr-ring.py", "function": "ring", "labels": ["fig:trw-exr-ring"], "sha256": "eb0337593a92787d8893d39d90b7bd0982140903e89a51e10eca8f6a5446a531", "alt": "A vertical pole on the right with a small ring on it. A string comes from the left, rising gently, and ends at the ring. An arrow at the ring points back along the string, down and to the left, marked F T. The ring is marked m, the string Z, and the axes x and y are drawn at the lower left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-exr-ring", "source": "figs/M2/m2-07-exr-ring.py", "function": "ring", "labels": ["fig:trw-exr-ring"], "sha256": "eb0337593a92787d8893d39d90b7bd0982140903e89a51e10eca8f6a5446a531", "sidecar": "e4aecb326a15735957ad7a3a4b7902a12a80267ef74240313635ec4687aa85ac", "alt": "A vertical pole on the right with a small ring on it. A string comes from the left, rising gently, and ends at the ring. An arrow at the ring points back along the string, down and to the left, marked F T. The ring is marked m, the string Z, and the axes x and y are drawn at the lower left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

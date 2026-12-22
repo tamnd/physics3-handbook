@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="212.57pt" viewBox="0 0 372.91 212.57">
 <!-- figure s14-01-lab-histogram from figs/S14/s14-01-lab-histogram.py, function histograms; fig:msr-lab-histogram -->
-<metadata id="m3-figure">{"name": "s14-01-lab-histogram", "source": "figs/S14/s14-01-lab-histogram.py", "function": "histograms", "labels": ["fig:msr-lab-histogram"], "sha256": "3df1e36b0179e2091ae74ca4d1e6042893338a05106679db74da2eaca2782b23", "alt": "Two histograms of time, one above the other, on the same axis from 0.28 to 0.52 seconds, with the number of times up to 10. (a) The hand times spread in wide bars from 0.30 to 0.50 seconds, highest near 0.40. (b) The acoustic times make a narrow spike of thin bars between 0.386 and 0.400 seconds. A vertical line in each panel marks the mean, near 0.40 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-lab-histogram", "source": "figs/S14/s14-01-lab-histogram.py", "function": "histograms", "labels": ["fig:msr-lab-histogram"], "sha256": "3df1e36b0179e2091ae74ca4d1e6042893338a05106679db74da2eaca2782b23", "sidecar": "698fb970391296227788b47d55e8d3ca5114bc0f9680ffbe1433a3667dcb40a6", "alt": "Two histograms of time, one above the other, on the same axis from 0.28 to 0.52 seconds, with the number of times up to 10. (a) The hand times spread in wide bars from 0.30 to 0.50 seconds, highest near 0.40. (b) The acoustic times make a narrow spike of thin bars between 0.386 and 0.400 seconds. A vertical line in each panel marks the mean, near 0.40 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

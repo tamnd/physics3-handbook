@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.49pt" height="170.16pt" viewBox="0 0 265.49 170.16">
 <!-- figure f3-03-cone from figs/F3/f3-03-cone.py, function cone; fig:itg-cone -->
-<metadata id="m3-figure">{"name": "f3-03-cone", "source": "figs/F3/f3-03-cone.py", "function": "cone", "labels": ["fig:itg-cone"], "sha256": "3e40c547f490708266c627323c373cebba61b5a34119ea3d6718e33c838eb8a6", "alt": "A solid cone lying on its side, seen from the side: its apex at the left on a horizontal x axis, and its round base of radius R on the right, at the height h from the apex. A thin disc across the cone at the position x is shaded, with its radius r marked from the axis to its rim and its thickness d x marked by a brace above it. A centre of mass sign sits on the axis three quarters of the way from the apex to the base."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-cone", "source": "figs/F3/f3-03-cone.py", "function": "cone", "labels": ["fig:itg-cone"], "sha256": "3e40c547f490708266c627323c373cebba61b5a34119ea3d6718e33c838eb8a6", "sidecar": "6cf8ca3e102eded80519464ff6cda674633f14f7f4f8f423348103297d68fd12", "alt": "A solid cone lying on its side, seen from the side: its apex at the left on a horizontal x axis, and its round base of radius R on the right, at the height h from the apex. A thin disc across the cone at the position x is shaded, with its radius r marked from the axis to its rim and its thickness d x marked by a brace above it. A centre of mass sign sits on the axis three quarters of the way from the apex to the base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

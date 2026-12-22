@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.71pt" height="179.9pt" viewBox="0 0 230.71 179.9">
 <!-- figure a1-01-exr-arcturus from figs/A1/a1-01-exr-arcturus.py, function arcturus; fig:sky-exr-arcturus -->
-<metadata id="m3-figure">{"name": "a1-01-exr-arcturus", "source": "figs/A1/a1-01-exr-arcturus.py", "function": "arcturus", "labels": ["fig:sky-exr-arcturus"], "sha256": "67f103431b32527052578e41f4f1bf0590ea14f34b175899a9bb3145a447c7cf", "alt": "A circle about the north celestial pole P, seen from above the pole, is the daily path of Arcturus. A line from P straight down is the meridian, toward the south. The sky turns clockwise in this view, toward the west, which is on the left. Arcturus is on the circle 30 degrees clockwise from the meridian, at the hour angle H of plus 30 degrees, west of the meridian."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-exr-arcturus", "source": "figs/A1/a1-01-exr-arcturus.py", "function": "arcturus", "labels": ["fig:sky-exr-arcturus"], "sha256": "3da04146cf6936e11f7f573b9bf1017581cdf62ff2169832fa26c6a6ee853f42", "alt": "A circle about the north celestial pole P, seen from above the pole, is the daily path of Arcturus. A line from P straight down is the meridian, toward the south. The sky turns clockwise in this view, toward the west, which is on the left. Arcturus is on the circle 30 degrees clockwise from the meridian, at the hour angle H of plus 30 degrees, west of the meridian."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

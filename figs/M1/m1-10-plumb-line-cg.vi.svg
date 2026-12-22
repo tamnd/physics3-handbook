@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="162.33pt" viewBox="0 0 302.02 162.33">
 <!-- figure m1-10-plumb-line-cg from figs/M1/m1-10-plumb-line-cg.py, function plumb; fig:plumb-line-cg -->
-<metadata id="m3-figure">{"name": "m1-10-plumb-line-cg", "source": "figs/M1/m1-10-plumb-line-cg.py", "function": "plumb", "labels": ["fig:plumb-line-cg"], "sha256": "2043e3e0673132d6c2895973d4e0a90d3dbfff28809ee288dcd8e10354e86df4", "alt": "Two drawings of the same flat card of irregular shape, with seven corners. (a) The card hangs from a pin through the point A near its upper left edge. A plumb line hangs from the pin, and a dashed line along it crosses the card. (b) The card hangs from a pin through a second point B near its upper right edge. The line from (a) turns with the card, and the new plumb line through B crosses it at the point G, the centre of gravity."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-plumb-line-cg", "source": "figs/M1/m1-10-plumb-line-cg.py", "function": "plumb", "labels": ["fig:plumb-line-cg"], "sha256": "2043e3e0673132d6c2895973d4e0a90d3dbfff28809ee288dcd8e10354e86df4", "sidecar": "9b8263ec0d06c43d6c0cc045e625b9534f9af8f9074d52565b30f3fb1d49cd9e", "alt": "Two drawings of the same flat card of irregular shape, with seven corners. (a) The card hangs from a pin through the point A near its upper left edge. A plumb line hangs from the pin, and a dashed line along it crosses the card. (b) The card hangs from a pin through a second point B near its upper right edge. The line from (a) turns with the card, and the new plumb line through B crosses it at the point G, the centre of gravity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

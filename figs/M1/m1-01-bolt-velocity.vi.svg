@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.19pt" height="170.31pt" viewBox="0 0 296.19 170.31">
 <!-- figure m1-01-bolt-velocity from figs/M1/m1-01-bolt-velocity.py, function bolt_velocity; fig:bolt-velocity -->
-<metadata id="m3-figure">{"name": "m1-01-bolt-velocity", "source": "figs/M1/m1-01-bolt-velocity.py", "function": "bolt_velocity", "labels": ["fig:bolt-velocity"], "sha256": "d55812b8946d11d7fae9abe4487c260117666282357f5bad686836c406cd9aaf", "alt": "A step graph of velocity against time from 0 to 9.4 seconds. The first step is at about 5.7 metres per second, the second at 10.0, and the steps rise to about 12.3 at 6 to 7 seconds and then drop a little. Each step has an error bar at its middle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-bolt-velocity", "source": "figs/M1/m1-01-bolt-velocity.py", "function": "bolt_velocity", "labels": ["fig:bolt-velocity"], "sha256": "d55812b8946d11d7fae9abe4487c260117666282357f5bad686836c406cd9aaf", "sidecar": "f813315f0a225e5b25a26cb1f4982eac49d1137b2a773b3cca42a12a756d45a3", "alt": "A step graph of velocity against time from 0 to 9.4 seconds. The first step is at about 5.7 metres per second, the second at 10.0, and the steps rise to about 12.3 at 6 to 7 seconds and then drop a little. Each step has an error bar at its middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

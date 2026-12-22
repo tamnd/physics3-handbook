@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.56pt" height="87.28pt" viewBox="0 0 357.56 87.28">
 <!-- figure m2-07-predict from figs/M2/m2-07-predict.py, function predict; fig:trw-predict -->
-<metadata id="m3-figure">{"name": "m2-07-predict", "source": "figs/M2/m2-07-predict.py", "function": "predict", "labels": ["fig:trw-predict"], "sha256": "aae1b6cebfd923f14ec558bcd8375816da47683fe0eeeb10004133efd6e60693", "alt": "Two drawings. (a) A thick heavy rope on the left joined by a knot to a thin light string on the right. An upward pulse on the heavy rope moves right toward the knot, with a question mark at the knot. (b) A string whose right end is a small ring on a vertical pole. An upward pulse moves right toward the ring, with a question mark near the pole."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-predict", "source": "figs/M2/m2-07-predict.py", "function": "predict", "labels": ["fig:trw-predict"], "sha256": "aae1b6cebfd923f14ec558bcd8375816da47683fe0eeeb10004133efd6e60693", "sidecar": "cb63e53e1cce56015c4b3a078c4dd64d129c67800ab5b580fa5cf0907a5e17fe", "alt": "Two drawings. (a) A thick heavy rope on the left joined by a knot to a thin light string on the right. An upward pulse on the heavy rope moves right toward the knot, with a question mark at the knot. (b) A string whose right end is a small ring on a vertical pole. An upward pulse moves right toward the ring, with a question mark near the pole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

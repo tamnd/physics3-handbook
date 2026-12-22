@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.03pt" height="140.47pt" viewBox="0 0 279.03 140.47">
 <!-- figure e1-09-predict from figs/E1/e1-09-predict.py, function predict; fig:mmt-predict -->
-<metadata id="m3-figure">{"name": "e1-09-predict", "source": "figs/E1/e1-09-predict.py", "function": "predict", "labels": ["fig:mmt-predict"], "sha256": "85af5b88c5b4feb5ce3b40a529996d2d4c7650ca3df8e831605412d9609a44a7", "alt": "A large magnet stands at the bottom, north face up. Above it, five small objects hang on threads at the same height: an iron paper clip, a copper coin, a ball of aluminium foil, a grape and a gold ring. Each has a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-predict", "source": "figs/E1/e1-09-predict.py", "function": "predict", "labels": ["fig:mmt-predict"], "sha256": "85af5b88c5b4feb5ce3b40a529996d2d4c7650ca3df8e831605412d9609a44a7", "sidecar": "8d10b7ebe766b5bd39cee523c7eaa7c97f15190712e4feb3d36d8ccb34c1ffdf", "alt": "A large magnet stands at the bottom, north face up. Above it, five small objects hang on threads at the same height: an iron paper clip, a copper coin, a ball of aluminium foil, a grape and a gold ring. Each has a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

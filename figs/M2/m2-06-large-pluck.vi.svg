@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.67pt" height="137.02pt" viewBox="0 0 380.67 137.02">
 <!-- figure m2-06-large-pluck from figs/M2/m2-06-large-pluck.py, function large_pluck; fig:weq-large-pluck -->
-<metadata id="m3-figure">{"name": "m2-06-large-pluck", "source": "figs/M2/m2-06-large-pluck.py", "function": "large_pluck", "labels": ["fig:weq-large-pluck"], "sha256": "51a6110d3824549ba5e57b92405e55ac9970c299da452db4a68476f218a5c2b0", "alt": "(a) A graph of the error of the small-slope step, in percent, against the slope of the string from 0 to 0.5. It starts at zero and grows faster and faster, to about 11 percent at a slope of 0.5. (b) A graph of the rise of the tension of a guitar string, in percent, against how far its middle is pulled aside, from 0 to 10 millimetres. It is a parabola: below 1 percent for 3 millimetres, near 10 percent for 10 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-large-pluck", "source": "figs/M2/m2-06-large-pluck.py", "function": "large_pluck", "labels": ["fig:weq-large-pluck"], "sha256": "51a6110d3824549ba5e57b92405e55ac9970c299da452db4a68476f218a5c2b0", "sidecar": "883c7668a2e3f942950e54e7d0ba03714273c3cc7d31a821164e8216cad5e9a9", "alt": "(a) A graph of the error of the small-slope step, in percent, against the slope of the string from 0 to 0.5. It starts at zero and grows faster and faster, to about 11 percent at a slope of 0.5. (b) A graph of the rise of the tension of a guitar string, in percent, against how far its middle is pulled aside, from 0 to 10 millimetres. It is a parabola: below 1 percent for 3 millimetres, near 10 percent for 10 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.98pt" height="196.58pt" viewBox="0 0 266.98 196.58">
 <!-- figure m2-08-fixed-end from figs/M2/m2-08-fixed-end.py, function fixed_end; fig:stw-fixed-end -->
-<metadata id="m3-figure">{"name": "m2-08-fixed-end", "source": "figs/M2/m2-08-fixed-end.py", "function": "fixed_end", "labels": ["fig:stw-fixed-end"], "sha256": "28111a00786cd4d2dc685a9c6ca693af7cba614e529430877e6f27d1a152e2dd", "alt": "Three rows, each a later time. A wall stands at the left end of a string. In each row a wave coming from the right, a reflected wave going back to the right upside down, and their sum are drawn. The sum is zero at the wall in every row, and also at half a wavelength and at one wavelength from the wall."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-fixed-end", "source": "figs/M2/m2-08-fixed-end.py", "function": "fixed_end", "labels": ["fig:stw-fixed-end"], "sha256": "28111a00786cd4d2dc685a9c6ca693af7cba614e529430877e6f27d1a152e2dd", "sidecar": "c7fe29067028c72e026da4f012f67dc55ee6faf2a6890aed4c765c373570816e", "alt": "Three rows, each a later time. A wall stands at the left end of a string. In each row a wave coming from the right, a reflected wave going back to the right upside down, and their sum are drawn. The sum is zero at the wall in every row, and also at half a wavelength and at one wavelength from the wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

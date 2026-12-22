@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.55pt" height="72.57pt" viewBox="0 0 335.55 72.57">
 <!-- figure s14-01-dot-plot from figs/S14/s14-01-dot-plot.py, function dots; fig:msr-dot-plot -->
-<metadata id="m3-figure">{"name": "s14-01-dot-plot", "source": "figs/S14/s14-01-dot-plot.py", "function": "dots", "labels": ["fig:msr-dot-plot"], "sha256": "00847e00747d964ac071a03169e2563cb37b63b130548495d2ac81481e374761", "alt": "A number line of time from 14.25 to 14.55 seconds. Twenty dots stand above it, one for each time, with two dots stacked at 14.36. A dashed line marks the mean at about 14.38. A bracket above the dots spans the range from 14.27 to 14.52."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-dot-plot", "source": "figs/S14/s14-01-dot-plot.py", "function": "dots", "labels": ["fig:msr-dot-plot"], "sha256": "00847e00747d964ac071a03169e2563cb37b63b130548495d2ac81481e374761", "sidecar": "5c81cebd511b4d2871f2fb9770be474a198c166aee6c6636efe5ea60027df296", "alt": "A number line of time from 14.25 to 14.55 seconds. Twenty dots stand above it, one for each time, with two dots stacked at 14.36. A dashed line marks the mean at about 14.38. A bracket above the dots spans the range from 14.27 to 14.52."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

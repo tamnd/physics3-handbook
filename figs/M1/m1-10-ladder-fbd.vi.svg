@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.81pt" height="167.71pt" viewBox="0 0 303.81 167.71">
 <!-- figure m1-10-ladder-fbd from figs/M1/m1-10-ladder-fbd.py, function fbd; fig:ladder-fbd -->
-<metadata id="m3-figure">{"name": "m1-10-ladder-fbd", "source": "figs/M1/m1-10-ladder-fbd.py", "function": "fbd", "labels": ["fig:ladder-fbd"], "sha256": "4033c139917572f3d5b587d86dcb3863f3d0b41a1fc9c9e735cb4129268a8cca", "alt": "(a) A ladder of length l leans to the right against a wall, at the angle theta to the floor. (b) The ladder by itself with its five forces. The weight m g points down from the middle. At the foot, marked O, the normal force F_N of the floor points up and the friction F_f points toward the wall. At the top the normal force F_w of the wall points away from the wall, and a short arrow F_f,w, the friction of the wall, points up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-ladder-fbd", "source": "figs/M1/m1-10-ladder-fbd.py", "function": "fbd", "labels": ["fig:ladder-fbd"], "sha256": "4033c139917572f3d5b587d86dcb3863f3d0b41a1fc9c9e735cb4129268a8cca", "sidecar": "f670e2e26cccb860be41ec789dd881a61a1af9835a7e1fcfea4d8f47784cd77f", "alt": "(a) A ladder of length l leans to the right against a wall, at the angle theta to the floor. (b) The ladder by itself with its five forces. The weight m g points down from the middle. At the foot, marked O, the normal force F_N of the floor points up and the friction F_f points toward the wall. At the top the normal force F_w of the wall points away from the wall, and a short arrow F_f,w, the friction of the wall, points up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

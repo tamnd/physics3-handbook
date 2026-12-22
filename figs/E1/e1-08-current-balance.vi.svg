@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.96pt" height="115.81pt" viewBox="0 0 300.96 115.81">
 <!-- figure e1-08-current-balance from figs/E1/e1-08-current-balance.py, function balance; fig:bsv-current-balance -->
-<metadata id="m3-figure">{"name": "e1-08-current-balance", "source": "figs/E1/e1-08-current-balance.py", "function": "balance", "labels": ["fig:bsv-current-balance"], "sha256": "cca9a8f88650fd0ddcdf87396e2ee888f6c03abc8a0aca9d3ae705781d43620b", "alt": "A balance beam on a triangular pivot. From the left end hangs a flat coil, seen edge on, between a fixed coil above it and a fixed coil below it; each coil shows a dot in a circle on one side and a cross in a circle on the other for the current I. An arrow F on the hanging coil points down. From the right end hangs a pan with a mass m, and an arrow mg points down."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-current-balance", "source": "figs/E1/e1-08-current-balance.py", "function": "balance", "labels": ["fig:bsv-current-balance"], "sha256": "cca9a8f88650fd0ddcdf87396e2ee888f6c03abc8a0aca9d3ae705781d43620b", "sidecar": "a68d278391d9c044670de06cd4f8c64243cb45c81ac7637a8a97c7458d2b83ee", "alt": "A balance beam on a triangular pivot. From the left end hangs a flat coil, seen edge on, between a fixed coil above it and a fixed coil below it; each coil shows a dot in a circle on one side and a cross in a circle on the other for the current I. An arrow F on the hanging coil points down. From the right end hangs a pan with a mass m, and an arrow mg points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

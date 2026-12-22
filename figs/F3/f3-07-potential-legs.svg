@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="160.28pt" height="186.8pt" viewBox="0 0 160.28 186.8">
 <!-- figure f3-07-potential-legs from figs/F3/f3-07-potential-legs.py, function potential_legs; fig:lsi-potential-legs -->
-<metadata id="m3-figure">{"name": "f3-07-potential-legs", "source": "figs/F3/f3-07-potential-legs.py", "function": "potential_legs", "labels": ["fig:lsi-potential-legs"], "sha256": "59a5ef2d9a3a4c6c9358468c6b0fff4362cef028fee2232cae63cab7a239cb54", "alt": "A square region with thin grey curves where x squared times y is 0.25, 0.5, 1, 1.5 and 2; they come down from the top and bend to the right, like hyperbolas. Arrows of the field cross them at a right angle. From the origin O a path runs along the x axis to x equal to 1.2, marked zero, and then up to the point Q at height 1.5, marked 2.16."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-potential-legs", "source": "figs/F3/f3-07-potential-legs.py", "function": "potential_legs", "labels": ["fig:lsi-potential-legs"], "sha256": "a81f0569bebd4795b64b724eedec4d1b7ca4d6dfc45d384ec447656517d603bb", "alt": "A square region with thin grey curves where x squared times y is 0.25, 0.5, 1, 1.5 and 2; they come down from the top and bend to the right, like hyperbolas. Arrows of the field cross them at a right angle. From the origin O a path runs along the x axis to x equal to 1.2, marked zero, and then up to the point Q at height 1.5, marked 2.16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

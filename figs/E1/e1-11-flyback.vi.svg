@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.35pt" height="137.63pt" viewBox="0 0 355.35 137.63">
 <!-- figure e1-11-flyback from figs/E1/e1-11-flyback.py, function flyback; fig:lac-flyback -->
-<metadata id="m3-figure">{"name": "e1-11-flyback", "source": "figs/E1/e1-11-flyback.py", "function": "flyback", "labels": ["fig:lac-flyback"], "sha256": "0174c89d4ae5ede9a5daa3dbe1f8cacca46ad23bf929f93835801b3c213c00f8", "alt": "Two circuits, each with a battery, a switch and a coil with its resistance. In the first the switch has opened, and a jagged spark jumps across the gap of the switch. In the second a diode sits across the coil, and the current of the coil goes round through the diode, shown by arrows, while the switch is open."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-flyback", "source": "figs/E1/e1-11-flyback.py", "function": "flyback", "labels": ["fig:lac-flyback"], "sha256": "0174c89d4ae5ede9a5daa3dbe1f8cacca46ad23bf929f93835801b3c213c00f8", "sidecar": "1ca50d9759a7e85fc3acca7bcc05954b32ae6927e582173b4e7c71b4fd3896a4", "alt": "Two circuits, each with a battery, a switch and a coil with its resistance. In the first the switch has opened, and a jagged spark jumps across the gap of the switch. In the second a diode sits across the coil, and the current of the coil goes round through the diode, shown by arrows, while the switch is open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

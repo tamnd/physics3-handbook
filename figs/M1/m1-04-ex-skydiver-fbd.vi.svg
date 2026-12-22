@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.46pt" height="182.52pt" viewBox="0 0 266.46 182.52">
 <!-- figure m1-04-ex-skydiver-fbd from figs/M1/m1-04-ex-skydiver-fbd.py, function skydiver; fig:ex-skydiver-fbd -->
-<metadata id="m3-figure">{"name": "m1-04-ex-skydiver-fbd", "source": "figs/M1/m1-04-ex-skydiver-fbd.py", "function": "skydiver", "labels": ["fig:ex-skydiver-fbd"], "sha256": "15769a5cdf1c260988917e6de2b0349400abe80c7d3f02dd31d032106a0c5448", "alt": "Two free-body diagrams. Left: a skydiver seen from the side, lying flat with arms and legs spread, with an arrow down for her weight, 785 newtons, and an arrow of the same length up for the drag. Right: a small round raindrop with an arrow down for its weight, 4.1 times 10 to the minus 5 newtons, and an arrow of the same length up for the drag. A short arrow beside each body shows that it moves down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ex-skydiver-fbd", "source": "figs/M1/m1-04-ex-skydiver-fbd.py", "function": "skydiver", "labels": ["fig:ex-skydiver-fbd"], "sha256": "15769a5cdf1c260988917e6de2b0349400abe80c7d3f02dd31d032106a0c5448", "sidecar": "7e9e9e352f8ad02ce19c631963012b206cfbba86241a530f690522d23074450a", "alt": "Two free-body diagrams. Left: a skydiver seen from the side, lying flat with arms and legs spread, with an arrow down for her weight, 785 newtons, and an arrow of the same length up for the drag. Right: a small round raindrop with an arrow down for its weight, 4.1 times 10 to the minus 5 newtons, and an arrow of the same length up for the drag. A short arrow beside each body shows that it moves down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

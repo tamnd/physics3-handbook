@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.16pt" height="157.71pt" viewBox="0 0 283.16 157.71">
 <!-- figure f2-01-exr-four-results from figs/F2/f2-01-exr-four-results.py, function four_results; fig:msr-exr-four-results -->
-<metadata id="m3-figure">{"name": "f2-01-exr-four-results", "source": "figs/F2/f2-01-exr-four-results.py", "function": "four_results", "labels": ["fig:msr-exr-four-results"], "sha256": "b43719675f058eac7b57caa35709eb206da2ff53b9ed6472fef7b29222f23afe", "alt": "A plot of four results, A, B, C and D, from left to right, against a mass axis from 199.99 g to 200.03 g, with a dashed horizontal line at 200.000 g. A is a dot at 200.012 g with a bar of 0.005 g, B at 200.020 g with 0.004 g, C at 199.998 g with 0.006 g and D at 200.009 g with 0.003 g."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-exr-four-results", "source": "figs/F2/f2-01-exr-four-results.py", "function": "four_results", "labels": ["fig:msr-exr-four-results"], "sha256": "b43719675f058eac7b57caa35709eb206da2ff53b9ed6472fef7b29222f23afe", "sidecar": "9e514bd8105d5c85aae1a4285fbaa0a44c25b1e151ca8e494e31c8cacfc96ff4", "alt": "A plot of four results, A, B, C and D, from left to right, against a mass axis from 199.99 g to 200.03 g, with a dashed horizontal line at 200.000 g. A is a dot at 200.012 g with a bar of 0.005 g, B at 200.020 g with 0.004 g, C at 199.998 g with 0.006 g and D at 200.009 g with 0.003 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

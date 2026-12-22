@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.5pt" height="178.74pt" viewBox="0 0 336.5 178.74">
 <!-- figure s14-01-bolt-splits from figs/S14/s14-01-bolt-splits.py, function splits; fig:msr-bolt-splits -->
-<metadata id="m3-figure">{"name": "s14-01-bolt-splits", "source": "figs/S14/s14-01-bolt-splits.py", "function": "splits", "labels": ["fig:msr-bolt-splits"], "sha256": "6eec33ce3927ad7f5d70acd9051e259ae0e09e63697cd776acfd2602a6adb30e", "alt": "A graph of position x from 0 to 100 metres against time t from 0 to 10 seconds. Eleven points: the first is at 0 m and about 0.15 s, the last at 100 m and 9.58 s. The points curve up at the start and then lie nearly on a straight line. A dashed line joins the points at 0 m and 10 m and is marked 5.77 m/s. A second dashed line joins the points at 60 m and 80 m and is marked 12.27 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-bolt-splits", "source": "figs/S14/s14-01-bolt-splits.py", "function": "splits", "labels": ["fig:msr-bolt-splits"], "sha256": "6eec33ce3927ad7f5d70acd9051e259ae0e09e63697cd776acfd2602a6adb30e", "sidecar": "c2add44a9547ab4df195084e6a8798a89896c06a652cf3933a1c8c92ee076d51", "alt": "A graph of position x from 0 to 100 metres against time t from 0 to 10 seconds. Eleven points: the first is at 0 m and about 0.15 s, the last at 100 m and 9.58 s. The points curve up at the start and then lie nearly on a straight line. A dashed line joins the points at 0 m and 10 m and is marked 5.77 m/s. A second dashed line joins the points at 60 m and 80 m and is marked 12.27 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

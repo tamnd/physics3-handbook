@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.75pt" height="99.27pt" viewBox="0 0 373.75 99.27">
 <!-- figure m1-08-angular-kinematics-graphs from figs/M1/m1-08-angular-kinematics-graphs.py, function graphs; fig:angular-kinematics-graphs -->
-<metadata id="m3-figure">{"name": "m1-08-angular-kinematics-graphs", "source": "figs/M1/m1-08-angular-kinematics-graphs.py", "function": "graphs", "labels": ["fig:angular-kinematics-graphs"], "sha256": "5a0a67c101c78d0afc16b5173ac70bd66fde44d2257527c58a8c357d3e785272", "alt": "Three graphs against time from 0 to 10 s. (a) The angular acceleration is a flat line at minus 15.7 rad per second squared until 8 s, then zero. (b) The angular velocity falls on a straight line from 125.7 rad per second to zero at 8 s, then stays zero. (c) The angle rises on a curve that bends over and levels off at 502.7 rad, 80 turns, at 8 s."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-angular-kinematics-graphs", "source": "figs/M1/m1-08-angular-kinematics-graphs.py", "function": "graphs", "labels": ["fig:angular-kinematics-graphs"], "sha256": "d58514a2fe68e389213a5a2c88432ad21f32a9273068a0bee06f779bb3f6f54d", "alt": "Three graphs against time from 0 to 10 s. (a) The angular acceleration is a flat line at minus 15.7 rad per second squared until 8 s, then zero. (b) The angular velocity falls on a straight line from 125.7 rad per second to zero at 8 s, then stays zero. (c) The angle rises on a curve that bends over and levels off at 502.7 rad, 80 turns, at 8 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

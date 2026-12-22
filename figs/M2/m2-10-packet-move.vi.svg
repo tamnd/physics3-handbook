@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.18pt" height="223.55pt" viewBox="0 0 373.18 223.55">
 <!-- figure m2-10-packet-move from figs/M2/m2-10-packet-move.py, function packet_move; fig:dsp-packet-move -->
-<metadata id="m3-figure">{"name": "m2-10-packet-move", "source": "figs/M2/m2-10-packet-move.py", "function": "packet_move", "labels": ["fig:dsp-packet-move"], "sha256": "e0f686c6a39cedb1beeb578b59271f9e2877cc0496be6a81d9b500a0128ca50a", "alt": "Two sets of three snapshots of a packet of waves, at three equal steps of time, each snapshot further to the right. Top: when the angular frequency is proportional to the wave number, the packet keeps its shape. Bottom: on deep water the packet moves the same distance but grows wider and lower, and its waves are longer at the front than at the back."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-packet-move", "source": "figs/M2/m2-10-packet-move.py", "function": "packet_move", "labels": ["fig:dsp-packet-move"], "sha256": "e0f686c6a39cedb1beeb578b59271f9e2877cc0496be6a81d9b500a0128ca50a", "sidecar": "48a17314db491fe739dcbe0af2c03837b152199eb285c468f4aa04ec6f2e17b6", "alt": "Two sets of three snapshots of a packet of waves, at three equal steps of time, each snapshot further to the right. Top: when the angular frequency is proportional to the wave number, the packet keeps its shape. Bottom: on deep water the packet moves the same distance but grows wider and lower, and its waves are longer at the front than at the back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

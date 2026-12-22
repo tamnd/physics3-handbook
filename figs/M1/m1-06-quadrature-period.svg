@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.68pt" height="167.04pt" viewBox="0 0 294.68 167.04">
 <!-- figure m1-06-quadrature-period from figs/M1/m1-06-quadrature-period.py, function period; fig:quadrature-period -->
-<metadata id="m3-figure">{"name": "m1-06-quadrature-period", "source": "figs/M1/m1-06-quadrature-period.py", "function": "period", "labels": ["fig:quadrature-period"], "sha256": "e729e6d987bb707e59ab5ef250b1ff5c9ccb7e0a590d31eae6d0a52d229bbbe1", "alt": "A graph of the period of a pendulum, divided by its small-swing period, against the amplitude in degrees from 0 to 160. A horizontal line at 1 is the spring. The pendulum curve starts at 1, stays close to it up to about 20 degrees, is 1.017 at 30 degrees and 1.18 at 90 degrees, and then rises steeply to about 2 at 160 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-quadrature-period", "source": "figs/M1/m1-06-quadrature-period.py", "function": "period", "labels": ["fig:quadrature-period"], "sha256": "3dfa23a8f4d8be2001562effcee3ea2c0686553376f1dfa5a2b9748d5fa5ecd6", "alt": "A graph of the period of a pendulum, divided by its small-swing period, against the amplitude in degrees from 0 to 160. A horizontal line at 1 is the spring. The pendulum curve starts at 1, stays close to it up to about 20 degrees, is 1.017 at 30 degrees and 1.18 at 90 degrees, and then rises steeply to about 2 at 160 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

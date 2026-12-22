@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.49pt" height="252.85pt" viewBox="0 0 330.49 252.85">
 <!-- figure m1-01-xt-vt-at-stack from figs/M1/m1-01-xt-vt-at-stack.py, function stack; fig:xt-vt-at-stack -->
-<metadata id="m3-figure">{"name": "m1-01-xt-vt-at-stack", "source": "figs/M1/m1-01-xt-vt-at-stack.py", "function": "stack", "labels": ["fig:xt-vt-at-stack"], "sha256": "29a08396db8124c549c078b767c64e9eb5ec16e3f38438b6d794cedfc52a4ab1", "alt": "Three graphs stacked on one time axis from 0 to 15 seconds. Top, position: a curve bending up to 20 metres, a straight rise to 80 metres, and a curve bending down to 105 metres. Middle, velocity: a straight rise to 10 metres per second, a flat part, and a straight fall to zero. Bottom, acceleration: 2.5, then 0, then minus 2. A dashed vertical line at 12 seconds crosses all three."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-xt-vt-at-stack", "source": "figs/M1/m1-01-xt-vt-at-stack.py", "function": "stack", "labels": ["fig:xt-vt-at-stack"], "sha256": "29a08396db8124c549c078b767c64e9eb5ec16e3f38438b6d794cedfc52a4ab1", "sidecar": "1428b2ac448a10998bf8605f7daaeceaebf549c1080d46947a26b7afa8f5aff8", "alt": "Three graphs stacked on one time axis from 0 to 15 seconds. Top, position: a curve bending up to 20 metres, a straight rise to 80 metres, and a curve bending down to 105 metres. Middle, velocity: a straight rise to 10 metres per second, a flat part, and a straight fall to zero. Bottom, acceleration: 2.5, then 0, then minus 2. A dashed vertical line at 12 seconds crosses all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

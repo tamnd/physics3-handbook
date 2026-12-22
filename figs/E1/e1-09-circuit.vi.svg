@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.62pt" height="150.07pt" viewBox="0 0 374.62 150.07">
 <!-- figure e1-09-circuit from figs/E1/e1-09-circuit.py, function circuit; fig:mmt-circuit -->
-<metadata id="m3-figure">{"name": "e1-09-circuit", "source": "figs/E1/e1-09-circuit.py", "function": "circuit", "labels": ["fig:mmt-circuit"], "sha256": "1af63c1d106cc816d6ad7144aa4b40631f4e0aaee17310357c55e399d29c8093", "alt": "(a) A thick iron ring with a narrow gap at the right, and a coil of wire wound round the left side of the ring, carrying a current I. A dashed circle runs round the middle of the ring and across the gap. (b) The field in the gap against the gap width, from 0 to 2 millimetres: it falls from 1.68 tesla at no gap to half of that at 0.15 millimetre and to 0.12 tesla at 2 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-circuit", "source": "figs/E1/e1-09-circuit.py", "function": "circuit", "labels": ["fig:mmt-circuit"], "sha256": "7667448b51d3a811c77858db00c304aa1c5d88522edefb86dc23c67fa7be952a", "sidecar": "b52ae75b41d69aee2c17cc338b933b56bca43558d33fc09abe5b105bd65245f9", "alt": "(a) A thick iron ring with a narrow gap at the right, and a coil of wire wound round the left side of the ring, carrying a current I. A dashed circle runs round the middle of the ring and across the gap. (b) The field in the gap against the gap width, from 0 to 2 millimetres: it falls from 1.68 tesla at no gap to half of that at 0.15 millimetre and to 0.12 tesla at 2 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

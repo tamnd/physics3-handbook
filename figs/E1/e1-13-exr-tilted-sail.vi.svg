@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.29pt" height="140.47pt" viewBox="0 0 174.29 140.47">
 <!-- figure e1-13-exr-tilted-sail from figs/E1/e1-13-exr-tilted-sail.py, function exr_tilted_sail; fig:emw-exr-tilted-sail -->
-<metadata id="m3-figure">{"name": "e1-13-exr-tilted-sail", "source": "figs/E1/e1-13-exr-tilted-sail.py", "function": "exr_tilted_sail", "labels": ["fig:emw-exr-tilted-sail"], "sha256": "4561ed4a49619a23b29c24e2657f9540effb7206ffd1c5cfc0b1a2d170390a30", "alt": "A flat sail drawn as a thick line, tilted. Three parallel arrows of sunlight come from the left and hit it. A dashed normal stands on the lit side. The angle theta is marked between the normal and an incoming ray, and again between the normal and a reflected ray, which leaves up and to the left."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-exr-tilted-sail", "source": "figs/E1/e1-13-exr-tilted-sail.py", "function": "exr_tilted_sail", "labels": ["fig:emw-exr-tilted-sail"], "sha256": "4561ed4a49619a23b29c24e2657f9540effb7206ffd1c5cfc0b1a2d170390a30", "sidecar": "e7e0f7fc9cd1b7fc0fc023f0ee700e8277e8f2cbdb5556c12899d4461e334ade", "alt": "A flat sail drawn as a thick line, tilted. Three parallel arrows of sunlight come from the left and hit it. A dashed normal stands on the lit side. The angle theta is marked between the normal and an incoming ray, and again between the normal and a reflected ray, which leaves up and to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.59pt" height="128.42pt" viewBox="0 0 319.59 128.42">
 <!-- figure m1-11-gravity-anomaly from figs/M1/m1-11-gravity-anomaly.py, function anomaly; fig:gravity-anomaly -->
-<metadata id="m3-figure">{"name": "m1-11-gravity-anomaly", "source": "figs/M1/m1-11-gravity-anomaly.py", "function": "anomaly", "labels": ["fig:gravity-anomaly"], "sha256": "da2b78472d1a649329d489b8bbb0acf39c2e5a4925b275655cc8d80827b93364", "alt": "(a) A graph of the extra gravity along a line on the ground, from 600 metres on one side to 600 metres on the other. It is a bump with its peak of 7.0 millionths of a metre per second squared above the ball, and half of the peak at 153 metres on each side. (b) A section of the ground: a ball of radius 100 metres with its centre 200 metres below the surface, right under the peak."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-gravity-anomaly", "source": "figs/M1/m1-11-gravity-anomaly.py", "function": "anomaly", "labels": ["fig:gravity-anomaly"], "sha256": "da2b78472d1a649329d489b8bbb0acf39c2e5a4925b275655cc8d80827b93364", "sidecar": "73cd56e045c429d55b228768d6fd4e2a7e21c171d53f0eed2c7dc006437a94c0", "alt": "(a) A graph of the extra gravity along a line on the ground, from 600 metres on one side to 600 metres on the other. It is a bump with its peak of 7.0 millionths of a metre per second squared above the ball, and half of the peak at 153 metres on each side. (b) A section of the ground: a ball of radius 100 metres with its centre 200 metres below the surface, right under the peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

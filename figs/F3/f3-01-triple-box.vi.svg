@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.74pt" height="177.19pt" viewBox="0 0 254.74 177.19">
 <!-- figure f3-01-triple-box from figs/F3/f3-01-triple-box.py, function box; fig:vec-triple-box -->
-<metadata id="m3-figure">{"name": "f3-01-triple-box", "source": "figs/F3/f3-01-triple-box.py", "function": "box", "labels": ["fig:vec-triple-box"], "sha256": "0d83038580b9d50395688ffca49bed652ba8b261e974bd46e62a515cd8646304", "alt": "A slanted box in space. Three arrows from one corner form three of its edges: a along the front of the base, b going back along the base, and c leaning up and to the side. The base, made by a and b, is shaded. From the same corner an arrow a cross b stands straight up from the base, longer than the box is high. A dashed line drops from the tip of c straight down to the base, to a dot; it is the height h of the box."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-triple-box", "source": "figs/F3/f3-01-triple-box.py", "function": "box", "labels": ["fig:vec-triple-box"], "sha256": "0d83038580b9d50395688ffca49bed652ba8b261e974bd46e62a515cd8646304", "sidecar": "3585b0d6c0b67c8bf3549a3f533375361a62d3a6a477e93962c6a7920bac00a2", "alt": "A slanted box in space. Three arrows from one corner form three of its edges: a along the front of the base, b going back along the base, and c leaning up and to the side. The base, made by a and b, is shaded. From the same corner an arrow a cross b stands straight up from the base, longer than the box is high. A dashed line drops from the tip of c straight down to the base, to a dot; it is the height h of the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

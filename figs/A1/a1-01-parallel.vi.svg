@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.27pt" height="189.08pt" viewBox="0 0 260.27 189.08">
 <!-- figure a1-01-parallel from figs/A1/a1-01-parallel.py, function parallel; fig:sky-parallel -->
-<metadata id="m3-figure">{"name": "a1-01-parallel", "source": "figs/A1/a1-01-parallel.py", "function": "parallel", "labels": ["fig:sky-parallel"], "sha256": "f15f245c92907d1cc8636a01dca9406feda0652557967a5e8baae4179418e900", "alt": "A circle is the Earth, with two observers O1 and O2 on it. Each stands on a thick line, the local horizon, which touches the circle. From each observer an arrow goes up to the right toward the same far star, and the two arrows are parallel. The arrow from O1 makes the angle h1, 60 degrees, with its horizon, and the arrow from O2 the smaller angle h2, 30 degrees, with its own. The drawing is not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-parallel", "source": "figs/A1/a1-01-parallel.py", "function": "parallel", "labels": ["fig:sky-parallel"], "sha256": "674f38c544789c3d3dac65608375ce39fcb4a58fbeea54f6d32f76704a22317f", "sidecar": "5f15e7fc7c7146a64f561a450a59c5410ec8fdba5626ec5fef84a56cc6d797cd", "alt": "A circle is the Earth, with two observers O1 and O2 on it. Each stands on a thick line, the local horizon, which touches the circle. From each observer an arrow goes up to the right toward the same far star, and the two arrows are parallel. The arrow from O1 makes the angle h1, 60 degrees, with its horizon, and the arrow from O2 the smaller angle h2, 30 degrees, with its own. The drawing is not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.67pt" height="138.7pt" viewBox="0 0 237.67 138.7">
 <!-- figure f3-08-two-loops from figs/F3/f3-08-two-loops.py, function two_loops; fig:ith-two-loops -->
-<metadata id="m3-figure">{"name": "f3-08-two-loops", "source": "figs/F3/f3-08-two-loops.py", "function": "two_loops", "labels": ["fig:ith-two-loops"], "sha256": "fd05ed9faede8d6620d438f2a11d307909267b97d9af38c464deddc4e9cd02ed", "alt": "Two equal squares side by side that share their middle vertical edge. Each square has arrows on its four edges that run counterclockwise. On the shared edge the left square's arrow points up and the right square's arrow points down, both in the accent, side by side. A label under the shared edge says that it cancels; what is left is the path around the outer edge of the pair."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-two-loops", "source": "figs/F3/f3-08-two-loops.py", "function": "two_loops", "labels": ["fig:ith-two-loops"], "sha256": "fd05ed9faede8d6620d438f2a11d307909267b97d9af38c464deddc4e9cd02ed", "sidecar": "5dc2829ed41a914971df8fcefd6df92a539f995b862afc5940385bf53ddee6a6", "alt": "Two equal squares side by side that share their middle vertical edge. Each square has arrows on its four edges that run counterclockwise. On the shared edge the left square's arrow points up and the right square's arrow points down, both in the accent, side by side. A label under the shared edge says that it cancels; what is left is the path around the outer edge of the pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

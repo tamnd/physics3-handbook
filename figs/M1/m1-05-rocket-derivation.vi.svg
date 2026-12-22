@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.1pt" height="164.31pt" viewBox="0 0 351.1 164.31">
 <!-- figure m1-05-rocket-derivation from figs/M1/m1-05-rocket-derivation.py, function deriv; fig:rocket-derivation -->
-<metadata id="m3-figure">{"name": "m1-05-rocket-derivation", "source": "figs/M1/m1-05-rocket-derivation.py", "function": "deriv", "labels": ["fig:rocket-derivation"], "sha256": "9440ec86814b92cfc1349fa146bb7c38203955819d4d50694dd525055b1c4945", "alt": "Top: a rocket of mass m moves to the right at the speed v at time t. Bottom: at time t plus dt the rocket has mass m plus dm and speed v plus dv, and behind it a puff of gas of mass minus dm moves at v minus u. A dashed boundary holds the same particles in both pictures."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-rocket-derivation", "source": "figs/M1/m1-05-rocket-derivation.py", "function": "deriv", "labels": ["fig:rocket-derivation"], "sha256": "9440ec86814b92cfc1349fa146bb7c38203955819d4d50694dd525055b1c4945", "sidecar": "1d02783c4ff3c8d68871b7f67d5ddecfa1423aa2ca89f4738e6770f9f92ad0f1", "alt": "Top: a rocket of mass m moves to the right at the speed v at time t. Bottom: at time t plus dt the rocket has mass m plus dm and speed v plus dv, and behind it a puff of gas of mass minus dm moves at v minus u. A dashed boundary holds the same particles in both pictures."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

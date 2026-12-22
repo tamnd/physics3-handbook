@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.39pt" height="189.78pt" viewBox="0 0 304.39 189.78">
 <!-- figure f3-02-lift-pressure from figs/F3/f3-02-lift-pressure.py, function lift; fig:ser-lift-pressure -->
-<metadata id="m3-figure">{"name": "f3-02-lift-pressure", "source": "figs/F3/f3-02-lift-pressure.py", "function": "lift", "labels": ["fig:ser-lift-pressure"], "sha256": "0c63770194b800a2e744a76e5dc94646dba37b46a4e4c19dac4290061db32003", "alt": "A graph of the pressure p in hectopascals against the time t in seconds, from 0 to 38 seconds. The pressure is flat at 1013.0 for the first 3 seconds, then falls in a straight line with the slope minus 35.3 pascals per second, and is flat again at 1002.4 after 35 seconds. Grey circles mark the two short rounded bends where the lift speeds up and slows down."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-lift-pressure", "source": "figs/F3/f3-02-lift-pressure.py", "function": "lift", "labels": ["fig:ser-lift-pressure"], "sha256": "0c63770194b800a2e744a76e5dc94646dba37b46a4e4c19dac4290061db32003", "sidecar": "2dcffb59b642e72ca318d70a3958306d8a3f79ac012dd4cd11e1e30465525ccf", "alt": "A graph of the pressure p in hectopascals against the time t in seconds, from 0 to 38 seconds. The pressure is flat at 1013.0 for the first 3 seconds, then falls in a straight line with the slope minus 35.3 pascals per second, and is flat again at 1002.4 after 35 seconds. Grey circles mark the two short rounded bends where the lift speeds up and slows down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

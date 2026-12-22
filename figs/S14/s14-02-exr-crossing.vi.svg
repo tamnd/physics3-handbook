@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="164.35pt" viewBox="0 0 322.51 164.35">
 <!-- figure s14-02-exr-crossing from figs/S14/s14-02-exr-crossing.py, function crossing; fig:vel-exr-crossing -->
-<metadata id="m3-figure">{"name": "s14-02-exr-crossing", "source": "figs/S14/s14-02-exr-crossing.py", "function": "crossing", "labels": ["fig:vel-exr-crossing"], "sha256": "007e2c423d1c0f8525ee98783c59f75e15cfaaa6b17e5bc614db67fbf2161eca", "alt": "A graph of position x from 0 to 30 metres against time t from 0 to 10 seconds, with a light grid. Line P rises from 0 m at 0 s to 30 m at 10 s. Line Q falls from 18 m at 0 s to 3 m at 10 s. The two lines cross."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-crossing", "source": "figs/S14/s14-02-exr-crossing.py", "function": "crossing", "labels": ["fig:vel-exr-crossing"], "sha256": "007e2c423d1c0f8525ee98783c59f75e15cfaaa6b17e5bc614db67fbf2161eca", "sidecar": "73cc983a8c5fed7349c36abf60364c081634a906d64feeddb6e03ddf55877422", "alt": "A graph of position x from 0 to 30 metres against time t from 0 to 10 seconds, with a light grid. Line P rises from 0 m at 0 s to 30 m at 10 s. Line Q falls from 18 m at 0 s to 3 m at 10 s. The two lines cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

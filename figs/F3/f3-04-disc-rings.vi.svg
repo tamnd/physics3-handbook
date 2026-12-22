@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.93pt" height="183.36pt" viewBox="0 0 321.93 183.36">
 <!-- figure f3-04-disc-rings from figs/F3/f3-04-disc-rings.py, function disc_rings; fig:mul-disc-rings -->
-<metadata id="m3-figure">{"name": "f3-04-disc-rings", "source": "figs/F3/f3-04-disc-rings.py", "function": "disc_rings", "labels": ["fig:mul-disc-rings"], "sha256": "46372b2a015c885d5d977af0910c4f98128dc59831611d6754daf5cf44072e36", "alt": "A disc of radius R cut into eight rings of equal width, shaded in two alternating light greys. The fifth ring from the centre is highlighted, with a note: length 2 pi r, width d r. A dashed circle a little beyond it, at R over the root of 2, is marked half the area. A note says that the outer ring has 15 times the area of the inner one."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-disc-rings", "source": "figs/F3/f3-04-disc-rings.py", "function": "disc_rings", "labels": ["fig:mul-disc-rings"], "sha256": "46372b2a015c885d5d977af0910c4f98128dc59831611d6754daf5cf44072e36", "sidecar": "ac02ce0b19045d1d4b86236912e2292a6b92cd5e19174d9f4afd119a8020cdc5", "alt": "A disc of radius R cut into eight rings of equal width, shaded in two alternating light greys. The fifth ring from the centre is highlighted, with a note: length 2 pi r, width d r. A dashed circle a little beyond it, at R over the root of 2, is marked half the area. A note says that the outer ring has 15 times the area of the inner one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

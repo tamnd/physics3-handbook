@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.26pt" height="177.59pt" viewBox="0 0 329.26 177.59">
 <!-- figure m2-02-exr-lab-mixed from figs/M2/m2-02-exr-lab-mixed.py, function exr_lab_mixed; fig:dmp-exr-lab-mixed -->
-<metadata id="m3-figure">{"name": "m2-02-exr-lab-mixed", "source": "figs/M2/m2-02-exr-lab-mixed.py", "function": "exr_lab_mixed", "labels": ["fig:dmp-exr-lab-mixed"], "sha256": "8941556bcf2612c3957a4a80db1b1f8e7da8c583d67aa58f92d9601d9cc072e3", "alt": "Simulated readings. A graph of the logarithmic decrement times 1000, from 3 to 7, against the mean amplitude in millimetres, from 80 to 150. Five points with error bars of about 0.2 to 0.3 rise from about 4.0 at 95 millimetres to about 5.7 at 142 millimetres; the middle points scatter about a rising trend."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-lab-mixed", "source": "figs/M2/m2-02-exr-lab-mixed.py", "function": "exr_lab_mixed", "labels": ["fig:dmp-exr-lab-mixed"], "sha256": "cd189a8f29fafaf2f084a6c1f31ef212c0e969d1d6f90d254c6bfaef0bd7c6f3", "sidecar": "5e3eea1f939f2079a8555b7397b75a2af36313d5bf5fc78c3b9017cced5b8036", "alt": "Simulated readings. A graph of the logarithmic decrement times 1000, from 3 to 7, against the mean amplitude in millimetres, from 80 to 150. Five points with error bars of about 0.2 to 0.3 rise from about 4.0 at 95 millimetres to about 5.7 at 142 millimetres; the middle points scatter about a rising trend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

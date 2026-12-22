@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.39pt" height="119.53pt" viewBox="0 0 293.39 119.53">
 <!-- figure m1-04-block-on-slope-fbd from figs/M1/m1-04-block-on-slope-fbd.py, function slope_fbd; fig:block-on-slope-fbd -->
-<metadata id="m3-figure">{"name": "m1-04-block-on-slope-fbd", "source": "figs/M1/m1-04-block-on-slope-fbd.py", "function": "slope_fbd", "labels": ["fig:block-on-slope-fbd"], "sha256": "bb1a1b7bd936359849aa2bdcdea0c6ba3eedcdd585f85dc02b657c7f9c715854", "alt": "Left: a block on a slope that rises at the angle theta to the right. The weight points straight down from the centre of the block, the normal force points out of the slope, and the static friction points up the slope along the face of contact. Right: the same three forces drawn from one point, with an x axis down the slope and a y axis out of it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-block-on-slope-fbd", "source": "figs/M1/m1-04-block-on-slope-fbd.py", "function": "slope_fbd", "labels": ["fig:block-on-slope-fbd"], "sha256": "bb1a1b7bd936359849aa2bdcdea0c6ba3eedcdd585f85dc02b657c7f9c715854", "sidecar": "0e75623267fa85670360acdf5be5c46085976a7859656a5320454ffb18db4a1e", "alt": "Left: a block on a slope that rises at the angle theta to the right. The weight points straight down from the centre of the block, the normal force points out of the slope, and the static friction points up the slope along the face of contact. Right: the same three forces drawn from one point, with an x axis down the slope and a y axis out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

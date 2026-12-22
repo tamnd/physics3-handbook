@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.63pt" height="84.39pt" viewBox="0 0 230.63 84.39">
 <!-- figure m1-07-predict-billiards from figs/M1/m1-07-predict-billiards.py, function predict; fig:predict-billiards -->
-<metadata id="m3-figure">{"name": "m1-07-predict-billiards", "source": "figs/M1/m1-07-predict-billiards.py", "function": "predict", "labels": ["fig:predict-billiards"], "sha256": "a74441571013bfe5d832bb171471255b0a742373e54b76ce577f42abd87cf12f", "alt": "A ball on the left moves to the right along a dashed line. A second ball of the same size is at rest on the right, a little above that line, so that the first ball will hit it off centre. Two question marks on the right stand for the unknown paths after the collision."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-predict-billiards", "source": "figs/M1/m1-07-predict-billiards.py", "function": "predict", "labels": ["fig:predict-billiards"], "sha256": "aa530872dc4c8b7bbfbd3aa66ea9b4846bafd18444559525df82d83edaf21888", "sidecar": "aa85049d9311cdb9d647e082604f59c6eb8efaeaf925a357881615e23ecac9a2", "alt": "A ball on the left moves to the right along a dashed line. A second ball of the same size is at rest on the right, a little above that line, so that the first ball will hit it off centre. Two question marks on the right stand for the unknown paths after the collision."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

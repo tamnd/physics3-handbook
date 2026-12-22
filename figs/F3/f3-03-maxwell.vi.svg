@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.45pt" height="157.58pt" viewBox="0 0 288.45 157.58">
 <!-- figure f3-03-maxwell from figs/F3/f3-03-maxwell.py, function maxwell; fig:itg-maxwell -->
-<metadata id="m3-figure">{"name": "f3-03-maxwell", "source": "figs/F3/f3-03-maxwell.py", "function": "maxwell", "labels": ["fig:itg-maxwell"], "sha256": "b0e84463cc156743b9c03b02f29725bbd0502ad3c870665cb2da3fedd843f6e9", "alt": "A graph of the speed distribution f, in units of 0.001 seconds per metre, against the speed v in metres per second, from 0 to 1500. The curve starts at zero, rises to a peak of about 2 at 422 metres per second, and falls with a long tail to the right, near zero by 1200. Three dashed lines mark the most likely speed v p at the peak, the mean speed v bar a little to the right of it, and the root mean square speed v rms further right."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-maxwell", "source": "figs/F3/f3-03-maxwell.py", "function": "maxwell", "labels": ["fig:itg-maxwell"], "sha256": "b0e84463cc156743b9c03b02f29725bbd0502ad3c870665cb2da3fedd843f6e9", "sidecar": "baae290f8e65fea6f3fb342259468cadf55f8804326a836227cb30bc4e434ee6", "alt": "A graph of the speed distribution f, in units of 0.001 seconds per metre, against the speed v in metres per second, from 0 to 1500. The curve starts at zero, rises to a peak of about 2 at 422 metres per second, and falls with a long tail to the right, near zero by 1200. Three dashed lines mark the most likely speed v p at the peak, the mean speed v bar a little to the right of it, and the root mean square speed v rms further right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

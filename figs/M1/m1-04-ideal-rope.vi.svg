@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.89pt" height="136.67pt" viewBox="0 0 308.89 136.67">
 <!-- figure m1-04-ideal-rope from figs/M1/m1-04-ideal-rope.py, function ideal_rope; fig:ideal-rope -->
-<metadata id="m3-figure">{"name": "m1-04-ideal-rope", "source": "figs/M1/m1-04-ideal-rope.py", "function": "ideal_rope", "labels": ["fig:ideal-rope"], "sha256": "ddf0191dd47c4d3dcf1cbe2b593610bdce7abfb6bbe082604c44b6e7d643d8a8", "alt": "Left: a short piece of rope, cut out of a longer rope shown dashed, with an arrow at each end pulling outward: the tension F T 1 to the left and the tension F T 2 to the right, of equal length. Right: a thick rope hangs from a hook in a ceiling. Beside it a shaded triangle shows the tension: zero at the free lower end, growing steadily to the full weight W of the rope at the top."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ideal-rope", "source": "figs/M1/m1-04-ideal-rope.py", "function": "ideal_rope", "labels": ["fig:ideal-rope"], "sha256": "ddf0191dd47c4d3dcf1cbe2b593610bdce7abfb6bbe082604c44b6e7d643d8a8", "sidecar": "a51143a0b440aeafb4afd2783997e618909d28a20ffff54cac5f4e062a69e001", "alt": "Left: a short piece of rope, cut out of a longer rope shown dashed, with an arrow at each end pulling outward: the tension F T 1 to the left and the tension F T 2 to the right, of equal length. Right: a thick rope hangs from a hook in a ceiling. Beside it a shaded triangle shows the tension: zero at the free lower end, growing steadily to the full weight W of the rope at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.74pt" height="169.33pt" viewBox="0 0 136.74 169.33">
 <!-- figure m2-01-exr-u-tube from figs/M2/m2-01-exr-u-tube.py, function utube; fig:sho-exr-u-tube -->
-<metadata id="m3-figure">{"name": "m2-01-exr-u-tube", "source": "figs/M2/m2-01-exr-u-tube.py", "function": "utube", "labels": ["fig:sho-exr-u-tube"], "sha256": "6d7e5f1ae91155634e01211f23200c9331c53219c7a953e16168247a325fd2ed", "alt": "A U-shaped glass tube with liquid in it. A dashed horizontal line marks the level of the liquid at rest. The liquid in the left arm stands a height x above the line, and in the right arm a height x below it."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-u-tube", "source": "figs/M2/m2-01-exr-u-tube.py", "function": "utube", "labels": ["fig:sho-exr-u-tube"], "sha256": "6d7e5f1ae91155634e01211f23200c9331c53219c7a953e16168247a325fd2ed", "sidecar": "f9ab43baa98680d591f0b0bf2498f8c27a660d787a48ec6ee37e2523c232a6d7", "alt": "A U-shaped glass tube with liquid in it. A dashed horizontal line marks the level of the liquid at rest. The liquid in the left arm stands a height x above the line, and in the right arm a height x below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

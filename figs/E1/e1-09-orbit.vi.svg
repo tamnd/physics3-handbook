@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.56pt" height="144.33pt" viewBox="0 0 232.56 144.33">
 <!-- figure e1-09-orbit from figs/E1/e1-09-orbit.py, function orbit; fig:mmt-orbit -->
-<metadata id="m3-figure">{"name": "e1-09-orbit", "source": "figs/E1/e1-09-orbit.py", "function": "orbit", "labels": ["fig:mmt-orbit"], "sha256": "e77bf9afcf9c84b3f3a0a0c06f6a08f49f50e1d80a5bd75451dcede901de72af", "alt": "A circular orbit seen at a slant, with the nucleus at its centre. The electron moves counterclockwise seen from above, with its velocity v along the orbit. The current I, drawn on the far side of the orbit, goes the other way. The angular momentum L points up from the nucleus and the magnetic moment m points down."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-orbit", "source": "figs/E1/e1-09-orbit.py", "function": "orbit", "labels": ["fig:mmt-orbit"], "sha256": "e77bf9afcf9c84b3f3a0a0c06f6a08f49f50e1d80a5bd75451dcede901de72af", "sidecar": "792a6b672b6591411c7e43c876af03553cfa50480b407cbed9df4e1d1eda4508", "alt": "A circular orbit seen at a slant, with the nucleus at its centre. The electron moves counterclockwise seen from above, with its velocity v along the orbit. The current I, drawn on the far side of the orbit, goes the other way. The angular momentum L points up from the nucleus and the magnetic moment m points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.52pt" height="121.2pt" viewBox="0 0 377.52 121.2">
 <!-- figure m2-front-sound-speed from figs/M2/m2-front-sound-speed.py, function sound_speed; fig:m2-sound-speed -->
-<metadata id="m3-figure">{"name": "m2-front-sound-speed", "source": "figs/M2/m2-front-sound-speed.py", "function": "sound_speed", "labels": ["fig:m2-sound-speed"], "sha256": "9dea1418b80d8351f7c3af0ba095dd392fd96945f26b4508dba48c01c6736df0", "alt": "A graph of the speed of sound in metres per second against the temperature in degrees Celsius, from 0 to 30 degrees. Three nearly straight lines rise from about 331.5 to between 349 and 351.5 metres per second: dry air at the bottom, air with 50 percent humidity in the middle and air with 100 percent humidity at the top. A dot on the line of dry air marks 343.4 metres per second at 20 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m2-front-sound-speed", "source": "figs/M2/m2-front-sound-speed.py", "function": "sound_speed", "labels": ["fig:m2-sound-speed"], "sha256": "cd59fcb842b48f718fae04097c3f19e0467963a4dac690b591839317a4bdb9cf", "sidecar": "8cd1f884b0b7b9a7c0c9312cb102999636c480b09392f003a69582f2c28edc50", "alt": "A graph of the speed of sound in metres per second against the temperature in degrees Celsius, from 0 to 30 degrees. Three nearly straight lines rise from about 331.5 to between 349 and 351.5 metres per second: dry air at the bottom, air with 50 percent humidity in the middle and air with 100 percent humidity at the top. A dot on the line of dry air marks 343.4 metres per second at 20 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

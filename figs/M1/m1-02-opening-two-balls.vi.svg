@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.46pt" height="198.23pt" viewBox="0 0 333.46 198.23">
 <!-- figure m1-02-opening-two-balls from figs/M1/m1-02-opening-two-balls.py, function opening; fig:opening-two-balls -->
-<metadata id="m3-figure">{"name": "m1-02-opening-two-balls", "source": "figs/M1/m1-02-opening-two-balls.py", "function": "opening", "labels": ["fig:opening-two-balls"], "sha256": "c0167c6cf27347e6567459990458b2827831b89aeacf6cc794891fb915ab665e", "alt": "Two strobe sequences start at the edge of a table 0.80 m high. The dropped ball falls straight down; the thrown ball moves to the right on a curve. In each frame the two balls are at the same height, and both reach the floor in the ninth frame, the thrown one about 0.81 m from the table."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-opening-two-balls", "source": "figs/M1/m1-02-opening-two-balls.py", "function": "opening", "labels": ["fig:opening-two-balls"], "sha256": "c0167c6cf27347e6567459990458b2827831b89aeacf6cc794891fb915ab665e", "sidecar": "08a99f4ff32c5cc2cb720dbf2a9ad8900c4131d457f9aabe96007525be4168a2", "alt": "Two strobe sequences start at the edge of a table 0.80 m high. The dropped ball falls straight down; the thrown ball moves to the right on a curve. In each frame the two balls are at the same height, and both reach the floor in the ninth frame, the thrown one about 0.81 m from the table."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

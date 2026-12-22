@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.22pt" height="190pt" viewBox="0 0 256.22 190">
 <!-- figure f3-01-magnetic-force from figs/F3/f3-01-magnetic-force.py, function magnetic; fig:vec-magnetic-force -->
-<metadata id="m3-figure">{"name": "f3-01-magnetic-force", "source": "figs/F3/f3-01-magnetic-force.py", "function": "magnetic", "labels": ["fig:vec-magnetic-force"], "sha256": "170099970b770ea17e458ea548699a3597300e71a6856f2459570963836e9f72", "alt": "A field of small grey crosses fills the picture: the magnetic field B into the page. A circle with arrows shows the path of a positive charge, counterclockwise. At three points of the circle the charge, a small circle with a plus, has a velocity arrow v along the circle and a force arrow q v cross B that points to the centre of the circle, at a right angle to v."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-magnetic-force", "source": "figs/F3/f3-01-magnetic-force.py", "function": "magnetic", "labels": ["fig:vec-magnetic-force"], "sha256": "e9a7ffbc2fa4791b36a3e228c7113a784f3eca96554d45bdef757f2257671619", "sidecar": "fdb52c61749a87dad0834d43e3ecbc86253e492660e3c4f4a209b1c561cea227", "alt": "A field of small grey crosses fills the picture: the magnetic field B into the page. A circle with arrows shows the path of a positive charge, counterclockwise. At three points of the circle the charge, a small circle with a plus, has a velocity arrow v along the circle and a force arrow q v cross B that points to the centre of the circle, at a right angle to v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

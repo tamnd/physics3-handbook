@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.79pt" height="151.99pt" viewBox="0 0 377.79 151.99">
 <!-- figure e1-09-curie from figs/E1/e1-09-curie.py, function curie; fig:mmt-curie -->
-<metadata id="m3-figure">{"name": "e1-09-curie", "source": "figs/E1/e1-09-curie.py", "function": "curie", "labels": ["fig:mmt-curie"], "sha256": "d86de68a13dc46f955b4d1f5cae956c71906430fa3c26005c28f657a79a8b8cc", "alt": "(a) A falling curve of the susceptibility of oxygen gas against temperature, from 100 to 400 kelvin, with one measured point at 293 kelvin that lies just above the curve. (b) The inverse of the susceptibility against temperature: a straight line that would pass through the origin, with the same measured point just below it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-curie", "source": "figs/E1/e1-09-curie.py", "function": "curie", "labels": ["fig:mmt-curie"], "sha256": "83076c61f0ae218acd5b6017e60cc5cec911d00847b661493ccaefe2710ee2d9", "sidecar": "0867a3a35d5770652991b81bb0b92051418a317d5626750437ea7dc14a832f25", "alt": "(a) A falling curve of the susceptibility of oxygen gas against temperature, from 100 to 400 kelvin, with one measured point at 293 kelvin that lies just above the curve. (b) The inverse of the susceptibility against temperature: a straight line that would pass through the origin, with the same measured point just below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

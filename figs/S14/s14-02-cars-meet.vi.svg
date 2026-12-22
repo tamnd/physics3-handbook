@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.61pt" height="164.3pt" viewBox="0 0 321.61 164.3">
 <!-- figure s14-02-cars-meet from figs/S14/s14-02-cars-meet.py, function meet; fig:vel-cars-meet -->
-<metadata id="m3-figure">{"name": "s14-02-cars-meet", "source": "figs/S14/s14-02-cars-meet.py", "function": "meet", "labels": ["fig:vel-cars-meet"], "sha256": "768fffb1a7c9129237019ae605a512c21144a9d17dd5c2d28b5b2a3cb957140f", "alt": "A graph of position x from 0 to 1000 metres against time t from 0 to 40 seconds. A straight line A rises from 0 m at 0 s to 720 m at 36 s. A straight line B falls from 900 m at 0 s to 0 m at 36 s. The lines cross at a dot at 20 s and 400 m, with dashed lines from the dot down to the time axis and across to the position axis."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-cars-meet", "source": "figs/S14/s14-02-cars-meet.py", "function": "meet", "labels": ["fig:vel-cars-meet"], "sha256": "768fffb1a7c9129237019ae605a512c21144a9d17dd5c2d28b5b2a3cb957140f", "sidecar": "94171f7ab64b7e63dcf5dc7db89c4302577385a6352ee98e4a48cbe43cebde9d", "alt": "A graph of position x from 0 to 1000 metres against time t from 0 to 40 seconds. A straight line A rises from 0 m at 0 s to 720 m at 36 s. A straight line B falls from 900 m at 0 s to 0 m at 36 s. The lines cross at a dot at 20 s and 400 m, with dashed lines from the dot down to the time axis and across to the position axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

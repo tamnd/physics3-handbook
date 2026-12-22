@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.58pt" height="163.47pt" viewBox="0 0 283.58 163.47">
 <!-- figure e1-07-helix from figs/E1/e1-07-helix.py, function helix; fig:mag-helix -->
-<metadata id="m3-figure">{"name": "e1-07-helix", "source": "figs/E1/e1-07-helix.py", "function": "helix", "labels": ["fig:mag-helix"], "sha256": "b57aa95a33d6fa380f125de13880d1bb1c8fc4d40905e90397fb4c244f530ab8", "alt": "A drawing in space. A field B points to the right along a horizontal axis. A charge moves on a helix round the axis. At one point its velocity is split into a part along B, v parallel, and a part round the circle, v perpendicular. The radius of the helix is r and the distance along B between two turns is the pitch d."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-helix", "source": "figs/E1/e1-07-helix.py", "function": "helix", "labels": ["fig:mag-helix"], "sha256": "b57aa95a33d6fa380f125de13880d1bb1c8fc4d40905e90397fb4c244f530ab8", "sidecar": "9f5f82c00814376be9516c420fde3c4e2d7227dc95fb3d7080cb36428c1326cb", "alt": "A drawing in space. A field B points to the right along a horizontal axis. A charge moves on a helix round the axis. At one point its velocity is split into a part along B, v parallel, and a part round the circle, v perpendicular. The radius of the helix is r and the distance along B between two turns is the pitch d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

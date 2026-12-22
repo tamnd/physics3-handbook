@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="150.07pt" viewBox="0 0 377.67 150.07">
 <!-- figure m2-03-exr-curve from figs/M2/m2-03-exr-curve.py, function exr_curve; fig:rsn-exr-curve -->
-<metadata id="m3-figure">{"name": "m2-03-exr-curve", "source": "figs/M2/m2-03-exr-curve.py", "function": "exr_curve", "labels": ["fig:rsn-exr-curve"], "sha256": "b94841cb604e4c5514f654b8099e4a1b291fbf2ff504288ca3acd02b7db9cc01", "alt": "A graph of the mean power in milliwatts, from 0 to 45, against the drive frequency in hertz, from 2.5 to 3.5, on a fine grid. Twenty-one measured points rise from about 2 milliwatts at the ends to a peak of about 40 milliwatts at 3.0 hertz, and lie on a smooth, narrow peak."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-exr-curve", "source": "figs/M2/m2-03-exr-curve.py", "function": "exr_curve", "labels": ["fig:rsn-exr-curve"], "sha256": "b94841cb604e4c5514f654b8099e4a1b291fbf2ff504288ca3acd02b7db9cc01", "sidecar": "beef4de508dbe3db5846339625ce875862a3e5bd8f38a2e00c0205c378aa8b25", "alt": "A graph of the mean power in milliwatts, from 0 to 45, against the drive frequency in hertz, from 2.5 to 3.5, on a fine grid. Twenty-one measured points rise from about 2 milliwatts at the ends to a peak of about 40 milliwatts at 3.0 hertz, and lie on a smooth, narrow peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure m2-04-exr-three-blocks from figs/M2/m2-04-exr-three-blocks.py, function exr_three_blocks; fig:cpl-exr-three-blocks -->
-<metadata id="m3-figure">{"name": "m2-04-exr-three-blocks", "source": "figs/M2/m2-04-exr-three-blocks.py", "function": "exr_three_blocks", "labels": ["fig:cpl-exr-three-blocks"], "sha256": "d6c97c58092f2038afdcf5d55a30080db4cc83f075475752683c4b2f68ed325c", "alt": "Three blocks of mass m on a floor between two walls, joined by four springs, each labelled k: one from the left wall to block 1, one between blocks 1 and 2, one between blocks 2 and 3, and one from block 3 to the right wall. Dotted lines through the blocks mark their places at equilibrium, labelled x 1, x 2 and x 3."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-exr-three-blocks", "source": "figs/M2/m2-04-exr-three-blocks.py", "function": "exr_three_blocks", "labels": ["fig:cpl-exr-three-blocks"], "sha256": "d6c97c58092f2038afdcf5d55a30080db4cc83f075475752683c4b2f68ed325c", "sidecar": "c9066d2ed97a3efb207dffd8470d77d3b4a4a8b2eecc4269527edf953812bf69", "alt": "Three blocks of mass m on a floor between two walls, joined by four springs, each labelled k: one from the left wall to block 1, one between blocks 1 and 2, one between blocks 2 and 3, and one from block 3 to the right wall. Dotted lines through the blocks mark their places at equilibrium, labelled x 1, x 2 and x 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

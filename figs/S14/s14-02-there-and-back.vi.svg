@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.61pt" height="71.27pt" viewBox="0 0 339.61 71.27">
 <!-- figure s14-02-there-and-back from figs/S14/s14-02-there-and-back.py, function trip; fig:vel-there-and-back -->
-<metadata id="m3-figure">{"name": "s14-02-there-and-back", "source": "figs/S14/s14-02-there-and-back.py", "function": "trip", "labels": ["fig:vel-there-and-back"], "sha256": "5c2af3b0a6f8e0b3afbd98522e310b338cc6522997ef32356e9f3e08e1188a09", "alt": "An axis x in metres from 0 to 35 with ticks every 5 m. A stick person stands at 0 and a ball lies at 30. Above the axis a grey path goes right from 0 to 30 and is marked out 30 m, turns down, and comes back left to 10, marked back 20 m. A thick accent arrow from 0 to 10, under the paths, is marked displacement +10 m. Text at the right says distance 50 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-there-and-back", "source": "figs/S14/s14-02-there-and-back.py", "function": "trip", "labels": ["fig:vel-there-and-back"], "sha256": "5c2af3b0a6f8e0b3afbd98522e310b338cc6522997ef32356e9f3e08e1188a09", "sidecar": "e38f4bf2d2475a96b16613a59fccfc56660093b5a916c0b7f77960894b8cdc16", "alt": "An axis x in metres from 0 to 35 with ticks every 5 m. A stick person stands at 0 and a ball lies at 30. Above the axis a grey path goes right from 0 to 30 and is marked out 30 m, turns down, and comes back left to 10, marked back 20 m. A thick accent arrow from 0 to 10, under the paths, is marked displacement +10 m. Text at the right says distance 50 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

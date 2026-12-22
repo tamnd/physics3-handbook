@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.98pt" height="136.51pt" viewBox="0 0 374.98 136.51">
 <!-- figure m1-06-exr-incline-work from figs/M1/m1-06-exr-incline-work.py, function incline; fig:exr-incline-work -->
-<metadata id="m3-figure">{"name": "m1-06-exr-incline-work", "source": "figs/M1/m1-06-exr-incline-work.py", "function": "incline", "labels": ["fig:exr-incline-work"], "sha256": "83f4d8d61db7ac8ff16f11bca3267a875db919a447c24da78b651d810cc30c8b", "alt": "Left: a crate on a ramp that rises to the right at 25 degrees. A horizontal arrow F pushes the crate from the left. A brace along the ramp marks 3.0 metres. Right: the free-body diagram of the crate as a dot, with the weight straight down, the normal force at a right angle to the ramp, the friction down along the ramp and the horizontal push F."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-exr-incline-work", "source": "figs/M1/m1-06-exr-incline-work.py", "function": "incline", "labels": ["fig:exr-incline-work"], "sha256": "c951d01eebc9fd1d3dde13624926317f31a83c75292981ed95951f84ccad3d6f", "alt": "Left: a crate on a ramp that rises to the right at 25 degrees. A horizontal arrow F pushes the crate from the left. A brace along the ramp marks 3.0 metres. Right: the free-body diagram of the crate as a dot, with the weight straight down, the normal force at a right angle to the ramp, the friction down along the ramp and the horizontal push F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

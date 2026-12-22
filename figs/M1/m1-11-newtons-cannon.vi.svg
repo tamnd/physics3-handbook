@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.27pt" height="205.27pt" viewBox="0 0 288.27 205.27">
 <!-- figure m1-11-newtons-cannon from figs/M1/m1-11-newtons-cannon.py, function cannon; fig:newtons-cannon -->
-<metadata id="m3-figure">{"name": "m1-11-newtons-cannon", "source": "figs/M1/m1-11-newtons-cannon.py", "function": "cannon", "labels": ["fig:newtons-cannon"], "sha256": "5b7c6386bba3254bebc5e900d398b29831f20938357f19498fdb14f89306cd12", "alt": "The Earth with a very tall mountain on top, and a cannon on its peak that fires horizontally. Five paths start at the peak. At 0.6 and 0.8 times the circular speed the ball curves down and hits the ground. At the circular speed the path is a circle around the Earth. At 1.1 times it is an ellipse that goes far out and comes back. At 1.5 times the ball does not come back."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-newtons-cannon", "source": "figs/M1/m1-11-newtons-cannon.py", "function": "cannon", "labels": ["fig:newtons-cannon"], "sha256": "5b7c6386bba3254bebc5e900d398b29831f20938357f19498fdb14f89306cd12", "sidecar": "ed16ceacc4474c32d955930fa161a401d8a4035bb973dc64fed1405883765b83", "alt": "The Earth with a very tall mountain on top, and a cannon on its peak that fires horizontally. Five paths start at the peak. At 0.6 and 0.8 times the circular speed the ball curves down and hits the ground. At the circular speed the path is a circle around the Earth. At 1.1 times it is an ellipse that goes far out and comes back. At 1.5 times the ball does not come back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

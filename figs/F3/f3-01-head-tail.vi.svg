@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.37pt" height="102.83pt" viewBox="0 0 363.37 102.83">
 <!-- figure f3-01-head-tail from figs/F3/f3-01-head-tail.py, function headtail; fig:vec-head-tail -->
-<metadata id="m3-figure">{"name": "f3-01-head-tail", "source": "figs/F3/f3-01-head-tail.py", "function": "headtail", "labels": ["fig:vec-head-tail"], "sha256": "6b8ae8054b5e03c77f6808621e5ad871d4a8fa6f746ad20aadfb4bd331f5b1cf", "alt": "Three panels with the same two arrows a and b. (a) b starts at the tip of a, and the sum a + b goes from the tail of a to the tip of b. (b) a and b start at one point; dashed copies complete a parallelogram, and a + b is its diagonal from the common point. (c) a and b start at one point, and a minus b is the arrow from the tip of b to the tip of a."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-head-tail", "source": "figs/F3/f3-01-head-tail.py", "function": "headtail", "labels": ["fig:vec-head-tail"], "sha256": "6b8ae8054b5e03c77f6808621e5ad871d4a8fa6f746ad20aadfb4bd331f5b1cf", "sidecar": "593d6a017a7a8afd86520663e6a8af6cdd7ea01b6a75ec8297c0879c7e3c84af", "alt": "Three panels with the same two arrows a and b. (a) b starts at the tip of a, and the sum a + b goes from the tail of a to the tip of b. (b) a and b start at one point; dashed copies complete a parallelogram, and a + b is its diagonal from the common point. (c) a and b start at one point, and a minus b is the arrow from the tip of b to the tip of a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.53pt" height="175.84pt" viewBox="0 0 165.53 175.84">
 <!-- figure e1-03-hemisphere from figs/E1/e1-03-hemisphere.py, function hemi; fig:gau-hemisphere -->
-<metadata id="m3-figure">{"name": "e1-03-hemisphere", "source": "figs/E1/e1-03-hemisphere.py", "function": "hemi", "labels": ["fig:gau-hemisphere"], "sha256": "5301f85bcf719ef15b60049ef48cdc4c08d7ad5450c0feeb907974e196f4c032", "alt": "A hemisphere of radius R, its dome up, in a uniform field E that points up along its axis. Vertical field lines enter through the flat disc at the bottom and leave through the dome. Every line that crosses the disc also crosses the dome, so both have the flux pi R squared E."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-hemisphere", "source": "figs/E1/e1-03-hemisphere.py", "function": "hemi", "labels": ["fig:gau-hemisphere"], "sha256": "88952d43bc3daa294a2f506c628308ecfa3f5a0c1f43dba9b855254bf0a42f3a", "alt": "A hemisphere of radius R, its dome up, in a uniform field E that points up along its axis. Vertical field lines enter through the flat disc at the bottom and leave through the dome. Every line that crosses the disc also crosses the dome, so both have the flux pi R squared E."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

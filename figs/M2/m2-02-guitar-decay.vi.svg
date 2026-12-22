@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="132.65pt" viewBox="0 0 374.36 132.65">
 <!-- figure m2-02-guitar-decay from figs/M2/m2-02-guitar-decay.py, function guitar_decay; fig:dmp-guitar-decay -->
-<metadata id="m3-figure">{"name": "m2-02-guitar-decay", "source": "figs/M2/m2-02-guitar-decay.py", "function": "guitar_decay", "labels": ["fig:dmp-guitar-decay"], "sha256": "c09f5adc387b2e381bd267e97078aa8fb6e89189c7d3ed9d9bf8a891cb809678", "alt": "Two graphs. The first shows a shaded band between two curves that close in from 1 and minus 1 over 4 seconds: the envelope of the vibration of the string. The second shows the energy in decibels against time from 0 to 12 seconds: a straight line that falls from 0 to minus 60 decibels at 11.2 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-guitar-decay", "source": "figs/M2/m2-02-guitar-decay.py", "function": "guitar_decay", "labels": ["fig:dmp-guitar-decay"], "sha256": "c09f5adc387b2e381bd267e97078aa8fb6e89189c7d3ed9d9bf8a891cb809678", "sidecar": "7568855fcb29f22d690100c3bcc7740c9f7dc2dbe813365a45482bef58be4bb0", "alt": "Two graphs. The first shows a shaded band between two curves that close in from 1 and minus 1 over 4 seconds: the envelope of the vibration of the string. The second shows the energy in decibels against time from 0 to 12 seconds: a straight line that falls from 0 to minus 60 decibels at 11.2 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.4pt" height="114.67pt" viewBox="0 0 216.4 114.67">
 <!-- figure q1-01-thomson from figs/Q1/q1-01-thomson.py, function thomson; fig:cri-thomson -->
-<metadata id="m3-figure">{"name": "q1-01-thomson", "source": "figs/Q1/q1-01-thomson.py", "function": "thomson", "labels": ["fig:cri-thomson"], "sha256": "fc452c21cc2b443e0294edc66947e9ebb8044a135c148b20ccdb7920255478de", "alt": "A shaded circle, the sphere of positive charge, with six small dots for electrons inside it. One electron is drawn moved from its place, with a double arrow for its oscillation and wavy lines for the light it sends out."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-thomson", "source": "figs/Q1/q1-01-thomson.py", "function": "thomson", "labels": ["fig:cri-thomson"], "sha256": "fc452c21cc2b443e0294edc66947e9ebb8044a135c148b20ccdb7920255478de", "sidecar": "07d9a1aa7d9569b7cd838b102b08bfd5e0368dc8b351135a64d9f5ffedd1a87d", "alt": "A shaded circle, the sphere of positive charge, with six small dots for electrons inside it. One electron is drawn moved from its place, with a double arrow for its oscillation and wavy lines for the light it sends out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

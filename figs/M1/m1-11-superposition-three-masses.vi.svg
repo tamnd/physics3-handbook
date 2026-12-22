@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.56pt" height="155.23pt" viewBox="0 0 299.56 155.23">
 <!-- figure m1-11-superposition-three-masses from figs/M1/m1-11-superposition-three-masses.py, function superpose; fig:superposition-three-masses -->
-<metadata id="m3-figure">{"name": "m1-11-superposition-three-masses", "source": "figs/M1/m1-11-superposition-three-masses.py", "function": "superpose", "labels": ["fig:superposition-three-masses"], "sha256": "41950530338cf8973e33981889fc9aa7757e62b4abd4a2a55161719908eb5e4c", "alt": "Left: three balls of mass m, 2m and 3m around a test mass at the point P. From P three arrows point toward the three balls; the longest points toward 3m, the nearest and heaviest. Right: the same three arrows put tip to tail, and the net force from the start of the first to the tip of the last."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-superposition-three-masses", "source": "figs/M1/m1-11-superposition-three-masses.py", "function": "superpose", "labels": ["fig:superposition-three-masses"], "sha256": "41950530338cf8973e33981889fc9aa7757e62b4abd4a2a55161719908eb5e4c", "sidecar": "f9f183a5b10891b7139e78aff4c2c41a6e4f80bbf3cef5a9c9405d06bbf6c07f", "alt": "Left: three balls of mass m, 2m and 3m around a test mass at the point P. From P three arrows point toward the three balls; the longest points toward 3m, the nearest and heaviest. Right: the same three arrows put tip to tail, and the net force from the start of the first to the tip of the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

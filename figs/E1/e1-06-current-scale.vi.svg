@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.61pt" height="62.86pt" viewBox="0 0 376.61 62.86">
 <!-- figure e1-06-current-scale from figs/E1/e1-06-current-scale.py, function scale; fig:cur-current-scale -->
-<metadata id="m3-figure">{"name": "e1-06-current-scale", "source": "figs/E1/e1-06-current-scale.py", "function": "scale", "labels": ["fig:cur-current-scale"], "sha256": "e94766b8f8689e0ecc5ce273c421d8802228682a7d98e5dd4a3ec927c793382b", "alt": "A horizontal log scale of current from 10 to the minus 7 to 10 to the 5 amperes. Marks show a quartz watch at about 1 microampere, an LED at 20 milliamperes, a phone charger at 2 amperes, a kettle at about 9 amperes, the starter motor of a car at about 200 amperes and a lightning stroke at about 30 kiloamperes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-current-scale", "source": "figs/E1/e1-06-current-scale.py", "function": "scale", "labels": ["fig:cur-current-scale"], "sha256": "bb41b52890b1a963dd2f85f3d7a4ee091cf8571d51a34b03bb2149e03e9e81e3", "sidecar": "47e448df6bef0f64f435c516e6a5590c5373e096b815af884bce981c0572b589", "alt": "A horizontal log scale of current from 10 to the minus 7 to 10 to the 5 amperes. Marks show a quartz watch at about 1 microampere, an LED at 20 milliamperes, a phone charger at 2 amperes, a kettle at about 9 amperes, the starter motor of a car at about 200 amperes and a lightning stroke at about 30 kiloamperes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

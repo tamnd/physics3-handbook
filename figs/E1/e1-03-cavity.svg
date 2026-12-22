@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="197.47pt" height="197.44pt" viewBox="0 0 197.47 197.44">
 <!-- figure e1-03-cavity from figs/E1/e1-03-cavity.py, function cavity; fig:gau-cavity -->
-<metadata id="m3-figure">{"name": "e1-03-cavity", "source": "figs/E1/e1-03-cavity.py", "function": "cavity", "labels": ["fig:gau-cavity"], "sha256": "f1fac5f44de4b403412bb6bb49a13a40a23266f5022e5c0fb1a0466fb2476709", "alt": "The cut through a thick metal rod with a round hole off its centre. A positive charged wire sits in the hole, off the centre of the hole. Sixteen field lines leave the wire and end on the wall of the hole, where minus signs crowd on the side nearest the wire. The metal has no lines. Outside, plus signs are spread evenly round the rod and sixteen straight lines point out from its centre, as for a charge on the axis of the rod."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-cavity", "source": "figs/E1/e1-03-cavity.py", "function": "cavity", "labels": ["fig:gau-cavity"], "sha256": "9bbac0bab4c4379e3686c2d99ff3a52036b1cdcb45717e6a1b3daf594bb04ef0", "alt": "The cut through a thick metal rod with a round hole off its centre. A positive charged wire sits in the hole, off the centre of the hole. Sixteen field lines leave the wire and end on the wall of the hole, where minus signs crowd on the side nearest the wire. The metal has no lines. Outside, plus signs are spread evenly round the rod and sixteen straight lines point out from its centre, as for a charge on the axis of the rod."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

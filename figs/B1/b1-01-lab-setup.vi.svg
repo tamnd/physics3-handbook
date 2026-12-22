@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.62pt" height="198.07pt" viewBox="0 0 240.62 198.07">
 <!-- figure b1-01-lab-setup from figs/B1/b1-01-lab-setup.py, function lab_setup; fig:kck-lab-setup -->
-<metadata id="m3-figure">{"name": "b1-01-lab-setup", "source": "figs/B1/b1-01-lab-setup.py", "function": "lab_setup", "labels": ["fig:kck-lab-setup"], "sha256": "af9d7786536589f03fcafe582b354e2145ff6d1ff56f26d3285926070e3cfebc", "alt": "A plan of the lab from above, with a scale in metres. The thrower stands at the left end of a line along which the ball flies, and the ball lands about 5 metres away. A metre stick lies on that line near its middle. A phone on a tripod stands 5 metres in front of the middle of the line and points at it. Two lines from the phone show the edges of its view, which take in the whole line from the thrower to the landing point."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-lab-setup", "source": "figs/B1/b1-01-lab-setup.py", "function": "lab_setup", "labels": ["fig:kck-lab-setup"], "sha256": "af9d7786536589f03fcafe582b354e2145ff6d1ff56f26d3285926070e3cfebc", "sidecar": "5098983e1f6b73a47803d334fe1072198ded812b408aead11c63bc4aceae5ab7", "alt": "A plan of the lab from above, with a scale in metres. The thrower stands at the left end of a line along which the ball flies, and the ball lands about 5 metres away. A metre stick lies on that line near its middle. A phone on a tripod stands 5 metres in front of the middle of the line and points at it. Two lines from the phone show the edges of its view, which take in the whole line from the thrower to the landing point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

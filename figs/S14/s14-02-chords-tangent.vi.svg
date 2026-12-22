@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="178.7pt" viewBox="0 0 322.51 178.7">
 <!-- figure s14-02-chords-tangent from figs/S14/s14-02-chords-tangent.py, function chords; fig:vel-chords-tangent -->
-<metadata id="m3-figure">{"name": "s14-02-chords-tangent", "source": "figs/S14/s14-02-chords-tangent.py", "function": "chords", "labels": ["fig:vel-chords-tangent"], "sha256": "7e778543fc56e9656396e14989016eaa0620c8f8d59c1df567fcb2fafe0667a4", "alt": "A graph of position x from 0 to 10 metres against time t from 0 to 4.5 seconds. A curve rises from the origin, slowly at first and then more steeply. Three straight chords start at the point P at 2 seconds and 2 metres and end on the curve at 4, 3 and 2.5 seconds; they are marked 3.0 m/s, 2.5 m/s and 2.25 m/s. A dashed straight line touches the curve at P and is marked tangent, 2.0 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-chords-tangent", "source": "figs/S14/s14-02-chords-tangent.py", "function": "chords", "labels": ["fig:vel-chords-tangent"], "sha256": "7e778543fc56e9656396e14989016eaa0620c8f8d59c1df567fcb2fafe0667a4", "sidecar": "c75d7cd70fecac7d063af31d5c1a61042c2b3eadee6305fc5b9dafd044a980a4", "alt": "A graph of position x from 0 to 10 metres against time t from 0 to 4.5 seconds. A curve rises from the origin, slowly at first and then more steeply. Three straight chords start at the point P at 2 seconds and 2 metres and end on the curve at 4, 3 and 2.5 seconds; they are marked 3.0 m/s, 2.5 m/s and 2.25 m/s. A dashed straight line touches the curve at P and is marked tangent, 2.0 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

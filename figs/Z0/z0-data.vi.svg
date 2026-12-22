@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="154.28pt" viewBox="0 0 372.91 154.28">
 <!-- figure z0-data from figs/Z0/z0-data.py, function data; no label -->
-<metadata id="m3-figure">{"name": "z0-data", "source": "figs/Z0/z0-data.py", "function": "data", "labels": [], "sha256": "e3b97b3fe1ffe303f8eba56969ea9d2ca3b6fbb58581441007dac3e671cdff9f", "alt": "Left: the extension of a spring in centimetres against the load in newtons, six points with error bars and the fitted line, k about 25 N/m. Right: the position of a damped oscillator against time."}</metadata>
+<metadata id="m3-figure">{"name": "z0-data", "source": "figs/Z0/z0-data.py", "function": "data", "labels": [], "sha256": "e3b97b3fe1ffe303f8eba56969ea9d2ca3b6fbb58581441007dac3e671cdff9f", "sidecar": "e4e658c712a9417b9e9a7968b18addcd07331cf1fbcf4c4176fed87965da7b59", "alt": "Left: the extension of a spring in centimetres against the load in newtons, six points with error bars and the fitted line, k about 25 N/m. Right: the position of a damped oscillator against time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

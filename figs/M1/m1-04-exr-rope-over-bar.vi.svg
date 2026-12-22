@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="133.19pt" height="181.32pt" viewBox="0 0 133.19 181.32">
 <!-- figure m1-04-exr-rope-over-bar from figs/M1/m1-04-exr-rope-over-bar.py, function rope_bar; fig:exr-rope-over-bar -->
-<metadata id="m3-figure">{"name": "m1-04-exr-rope-over-bar", "source": "figs/M1/m1-04-exr-rope-over-bar.py", "function": "rope_bar", "labels": ["fig:exr-rope-over-bar"], "sha256": "f74d3a7c4b047d7962d24b758ab598073b7ade208202eabf276a2d3439173400", "alt": "A fixed round bar that does not turn, seen end on. A rope goes over the top of the bar and touches it over half a turn. From the left side of the bar the rope hangs down to a bucket of 20 kilograms. From the right side the rope hangs down to its free end, where an arrow F pulls down. A note gives mu equal to 0.25."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-rope-over-bar", "source": "figs/M1/m1-04-exr-rope-over-bar.py", "function": "rope_bar", "labels": ["fig:exr-rope-over-bar"], "sha256": "f74d3a7c4b047d7962d24b758ab598073b7ade208202eabf276a2d3439173400", "sidecar": "0f61b561bf909988eff63d5b2eb9c909b912e3abf8e91f4360c5d24321f7233d", "alt": "A fixed round bar that does not turn, seen end on. A rope goes over the top of the bar and touches it over half a turn. From the left side of the bar the rope hangs down to a bucket of 20 kilograms. From the right side the rope hangs down to its free end, where an arrow F pulls down. A note gives mu equal to 0.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.97pt" height="121.61pt" viewBox="0 0 377.97 121.61">
 <!-- figure m2-03-lorentzian from figs/M2/m2-03-lorentzian.py, function lorentzian; fig:rsn-lorentzian -->
-<metadata id="m3-figure">{"name": "m2-03-lorentzian", "source": "figs/M2/m2-03-lorentzian.py", "function": "lorentzian", "labels": ["fig:rsn-lorentzian"], "sha256": "7d4e6b78fffb16c2ad874df3bcce4ecd222c305d61fe50056efa808db31a4da7", "alt": "Two graphs of the mean power against the drive frequency, each with the exact curve and a dashed Lorentzian of the same peak at 1 and the same width. For Q equal to 2 the exact curve is lopsided: it starts at zero at zero frequency, rises more slowly than the Lorentzian on the left and falls more slowly on the right. For Q equal to 10 the two curves are hard to tell apart."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-lorentzian", "source": "figs/M2/m2-03-lorentzian.py", "function": "lorentzian", "labels": ["fig:rsn-lorentzian"], "sha256": "7d4e6b78fffb16c2ad874df3bcce4ecd222c305d61fe50056efa808db31a4da7", "sidecar": "8b7487454150d82b5949c51547bb87f815ddda566260c7bc0279a9c14adf3a51", "alt": "Two graphs of the mean power against the drive frequency, each with the exact curve and a dashed Lorentzian of the same peak at 1 and the same width. For Q equal to 2 the exact curve is lopsided: it starts at zero at zero frequency, rises more slowly than the Lorentzian on the left and falls more slowly on the right. For Q equal to 10 the two curves are hard to tell apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

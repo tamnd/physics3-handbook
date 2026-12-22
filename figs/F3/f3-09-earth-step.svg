@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.36pt" height="183.36pt" viewBox="0 0 183.36 183.36">
 <!-- figure f3-09-earth-step from figs/F3/f3-09-earth-step.py, function earth_step; fig:crv-earth-step -->
-<metadata id="m3-figure">{"name": "f3-09-earth-step", "source": "figs/F3/f3-09-earth-step.py", "function": "earth_step", "labels": ["fig:crv-earth-step"], "sha256": "0499f026277ec3494553a17623b890160621d066b08e40420bfb8562165fca10", "alt": "A globe seen from a little above the equator, covered with lines of latitude and longitude every 15 degrees. At 45 degrees north two arrows start from one point, drawn much larger than one degree: one points north along the meridian and is labelled 111.2 km, the other points east along the circle of latitude and is shorter, labelled 78.6 km. The small shaded cell they span has a right angle at the point."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-earth-step", "source": "figs/F3/f3-09-earth-step.py", "function": "earth_step", "labels": ["fig:crv-earth-step"], "sha256": "e492164a8ced6cfe5f6f05aa1b35ce8d30b3deee32fc2d5c90698998124aa1a4", "alt": "A globe seen from a little above the equator, covered with lines of latitude and longitude every 15 degrees. At 45 degrees north two arrows start from one point, drawn much larger than one degree: one points north along the meridian and is labelled 111.2 km, the other points east along the circle of latitude and is shorter, labelled 78.6 km. The small shaded cell they span has a right angle at the point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

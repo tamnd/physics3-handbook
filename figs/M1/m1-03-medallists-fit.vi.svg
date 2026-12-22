@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.02pt" height="207.34pt" viewBox="0 0 339.02 207.34">
 <!-- figure m1-03-medallists-fit from figs/M1/m1-03-labs.py, function medallists_fit; fig:medallists-fit -->
-<metadata id="m3-figure">{"name": "m1-03-medallists-fit", "source": "figs/M1/m1-03-labs.py", "function": "medallists_fit", "labels": ["fig:medallists-fit"], "sha256": "ad25cc8e36ac70e821063b3e9be2beb071dc77f403cc9fad4c8bb818d97a145a", "alt": "The residuals of the fit of the sprinter model to the 10 metre split times of Bolt, Gay and Powell in Berlin 2009, with error bars of 0.02 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-medallists-fit", "source": "figs/M1/m1-03-labs.py", "function": "medallists_fit", "labels": ["fig:medallists-fit"], "sha256": "e06482d364b3f494b374dedf02c033b4bda3b7ec7bdd6c0137e682bf30e8bfa8", "sidecar": "be9dea5e37b40f40400c858d9f3606abd0a7eeb15f6f93f1acb71fb982029204", "alt": "The residuals of the fit of the sprinter model to the 10 metre split times of Bolt, Gay and Powell in Berlin 2009, with error bars of 0.02 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.98pt" height="154.01pt" viewBox="0 0 379.98 154.01">
 <!-- figure e1-11-driven from figs/E1/e1-11-driven.py, function driven; fig:lac-driven -->
-<metadata id="m3-figure">{"name": "e1-11-driven", "source": "figs/E1/e1-11-driven.py", "function": "driven", "labels": ["fig:lac-driven"], "sha256": "7f007b0c911c32f1979876ea78461e7f7cfaf0acde8f76ca623ab988549edbd3", "alt": "Two panels. The first is a circuit loop: an alternating source, a circle with a wave in it, on the left; a resistor R along the top; a coil L down the right side; and a capacitor C along the bottom. An arrow I shows the current. The second is a bar chart of the amplitudes of the voltages at resonance: the source and the resistor each 1 volt, the coil and the capacitor each 10 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-driven", "source": "figs/E1/e1-11-driven.py", "function": "driven", "labels": ["fig:lac-driven"], "sha256": "7f007b0c911c32f1979876ea78461e7f7cfaf0acde8f76ca623ab988549edbd3", "sidecar": "5af895b87d61a464225974b19bf29a41f23da2f1ce050699536efe02cef320d4", "alt": "Two panels. The first is a circuit loop: an alternating source, a circle with a wave in it, on the left; a resistor R along the top; a coil L down the right side; and a capacitor C along the bottom. An arrow I shows the current. The second is a bar chart of the amplitudes of the voltages at resonance: the source and the resistor each 1 volt, the coil and the capacitor each 10 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

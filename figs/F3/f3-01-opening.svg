@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.93pt" height="186.67pt" viewBox="0 0 368.93 186.67">
 <!-- figure f3-01-opening from figs/F3/f3-01-opening.py, function opening; fig:vec-opening -->
-<metadata id="m3-figure">{"name": "f3-01-opening", "source": "figs/F3/f3-01-opening.py", "function": "opening", "labels": ["fig:vec-opening"], "sha256": "9ca25031e4aa2e9735178cb1c6b6f428c904bf56559016504975a064955c7e05", "alt": "(a) A metal ring at the centre with three ropes. One rope goes to the right and pulls with an arrow labelled F 1 = 40 N. A second rope goes up to the left, at 120 degrees to the first, with an arrow F 2 = 30 N. The third rope goes down to the left, with an arrow F 3 and a question mark. (b) The three arrows drawn one after another, the tail of each at the tip of the one before: F 1 to the right, F 2 up to the left, and F 3 back down to the start. They close a triangle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-opening", "source": "figs/F3/f3-01-opening.py", "function": "opening", "labels": ["fig:vec-opening"], "sha256": "d5238783ed1b9b38096fd4d76c3e64028d8971ab6e2c7fa1f23f645c4f8a74c4", "alt": "(a) A metal ring at the centre with three ropes. One rope goes to the right and pulls with an arrow labelled F 1 = 40 N. A second rope goes up to the left, at 120 degrees to the first, with an arrow F 2 = 30 N. The third rope goes down to the left, with an arrow F 3 and a question mark. (b) The three arrows drawn one after another, the tail of each at the tip of the one before: F 1 to the right, F 2 up to the left, and F 3 back down to the start. They close a triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

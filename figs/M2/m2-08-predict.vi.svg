@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.16pt" height="99.36pt" viewBox="0 0 378.16 99.36">
 <!-- figure m2-08-predict from figs/M2/m2-08-predict.py, function predict; fig:stw-predict -->
-<metadata id="m3-figure">{"name": "m2-08-predict", "source": "figs/M2/m2-08-predict.py", "function": "predict", "labels": ["fig:stw-predict"], "sha256": "16d919a0b18b22729f5397535ee7f7fd2e4139db812a5cf54793136ff26b227c", "alt": "Two drawings of the same string held at both ends. Left: it is pulled aside at the middle into a symmetric triangle. Right: it is pulled aside close to one end, at one tenth of the length, into a triangle with a steep short side and a long gentle side. A small arrow marks the pick in each."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-predict", "source": "figs/M2/m2-08-predict.py", "function": "predict", "labels": ["fig:stw-predict"], "sha256": "16d919a0b18b22729f5397535ee7f7fd2e4139db812a5cf54793136ff26b227c", "sidecar": "042e3a0be8b723a3b9e01b4839d240a33cf4f22db0a830667f0c75b4b84cf54e", "alt": "Two drawings of the same string held at both ends. Left: it is pulled aside at the middle into a symmetric triangle. Right: it is pulled aside close to one end, at one tenth of the length, into a triangle with a steep short side and a long gentle side. A small arrow marks the pick in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

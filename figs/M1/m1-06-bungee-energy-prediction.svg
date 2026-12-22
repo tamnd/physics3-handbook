@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.84pt" height="179.44pt" viewBox="0 0 289.84 179.44">
 <!-- figure m1-06-bungee-energy-prediction from figs/M1/m1-06-bungee-energy-prediction.py, function energy; fig:bungee-energy-prediction -->
-<metadata id="m3-figure">{"name": "m1-06-bungee-energy-prediction", "source": "figs/M1/m1-06-bungee-energy-prediction.py", "function": "energy", "labels": ["fig:bungee-energy-prediction"], "sha256": "cd595e60bca1e407b7ad19e9381bde652f182c69a91ab7ded16042c1912c229a", "alt": "A sketch of energy against stretch s, without numbers. A curve A(s) starts at zero and bends upward ever more steeply; a shaded band around it shows its uncertainty. A straight line, the potential energy lost, starts above zero and rises slowly. The curve crosses the line at s_max, marked on the s axis together with a short interval that comes from where the edges of the band cross the line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-bungee-energy-prediction", "source": "figs/M1/m1-06-bungee-energy-prediction.py", "function": "energy", "labels": ["fig:bungee-energy-prediction"], "sha256": "f0e4e4207417d7fe9dd276372b6d725140ea176505298bd6ae3dd6fd49caae2a", "alt": "A sketch of energy against stretch s, without numbers. A curve A(s) starts at zero and bends upward ever more steeply; a shaded band around it shows its uncertainty. A straight line, the potential energy lost, starts above zero and rises slowly. The curve crosses the line at s_max, marked on the s axis together with a short interval that comes from where the edges of the band cross the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.37pt" height="169.74pt" viewBox="0 0 333.37 169.74">
 <!-- figure m1-12-iss from figs/M1/m1-12-iss.py, function iss; fig:iss -->
-<metadata id="m3-figure">{"name": "m1-12-iss", "source": "figs/M1/m1-12-iss.py", "function": "iss", "labels": ["fig:iss"], "sha256": "b7d9d8a61a34b83bf1c391a9c8b51957da2cfe7f35dcaaab2cb113316645e3a6", "alt": "Two panels. Left: a large circle for the Earth with a thin coloured ring a little outside it, the orbit of the station. Right: a small piece of the same drawing, enlarged, with the ground, the orbit 417 km above it, and a bar for 100 km."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-iss", "source": "figs/M1/m1-12-iss.py", "function": "iss", "labels": ["fig:iss"], "sha256": "b7d9d8a61a34b83bf1c391a9c8b51957da2cfe7f35dcaaab2cb113316645e3a6", "sidecar": "dda71e7f9e832e974616cbb1762358595ce838df8f2148ff13fac175b52ef347", "alt": "Two panels. Left: a large circle for the Earth with a thin coloured ring a little outside it, the orbit of the station. Right: a small piece of the same drawing, enlarged, with the ground, the orbit 417 km above it, and a bar for 100 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

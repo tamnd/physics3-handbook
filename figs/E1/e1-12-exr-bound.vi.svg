@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="202.01pt" height="129.33pt" viewBox="0 0 202.01 129.33">
 <!-- figure e1-12-exr-bound from figs/E1/e1-12-exr-bound.py, function exr_bound; fig:mxw-exr-bound -->
-<metadata id="m3-figure">{"name": "e1-12-exr-bound", "source": "figs/E1/e1-12-exr-bound.py", "function": "exr_bound", "labels": ["fig:mxw-exr-bound"], "sha256": "a1fd55ed1ace90284439924bb13b72ad5d18c37a98928476f85492c5fd6f90f8", "alt": "A slab of dielectric between x equals 0 and x equals L. Arrows of the polarization P point to the right, and they grow from nothing at the left face to their longest at the right face. Plus signs mark bound charge on the right face; the left face has none."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-exr-bound", "source": "figs/E1/e1-12-exr-bound.py", "function": "exr_bound", "labels": ["fig:mxw-exr-bound"], "sha256": "a1fd55ed1ace90284439924bb13b72ad5d18c37a98928476f85492c5fd6f90f8", "sidecar": "4ac83d4eaebb7b4deecaa94e2a85cfb04b0ac6b4a664b3792406100dca1e7697", "alt": "A slab of dielectric between x equals 0 and x equals L. Arrows of the polarization P point to the right, and they grow from nothing at the left face to their longest at the right face. Plus signs mark bound charge on the right face; the left face has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

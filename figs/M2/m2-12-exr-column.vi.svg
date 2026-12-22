@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.81pt" height="131.73pt" viewBox="0 0 209.81 131.73">
 <!-- figure m2-12-exr-column from figs/M2/m2-12-exr-column.py, function column; fig:itf-exr-column -->
-<metadata id="m3-figure">{"name": "m2-12-exr-column", "source": "figs/M2/m2-12-exr-column.py", "function": "column", "labels": ["fig:itf-exr-column"], "sha256": "1505b7dab2b9c832b9731770ab8cd5a59e1d4543f7c577fa4866ef74699535fa", "alt": "Six small speakers in a vertical column, 0.15 metres apart. A dashed horizontal line leaves the middle of the column. A second line leaves the middle at an angle theta above it and goes to a listener far away."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-exr-column", "source": "figs/M2/m2-12-exr-column.py", "function": "column", "labels": ["fig:itf-exr-column"], "sha256": "1505b7dab2b9c832b9731770ab8cd5a59e1d4543f7c577fa4866ef74699535fa", "sidecar": "df8f96679e6b0bc55ea752b6bee2d39f47d877e90e5c62509e9f97de385e2c92", "alt": "Six small speakers in a vertical column, 0.15 metres apart. A dashed horizontal line leaves the middle of the column. A second line leaves the middle at an angle theta above it and goes to a listener far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.8pt" height="164.3pt" viewBox="0 0 279.8 164.3">
 <!-- figure e1-06-terminal-voltage from figs/E1/e1-06-terminal-voltage.py, function terminal; fig:cur-terminal-voltage -->
-<metadata id="m3-figure">{"name": "e1-06-terminal-voltage", "source": "figs/E1/e1-06-terminal-voltage.py", "function": "terminal", "labels": ["fig:cur-terminal-voltage"], "sha256": "b61f4cbcfb5f4fce3a83a0b5ecb959c50f640aaf7d5f1db10662d912aba1e45c", "alt": "A graph of terminal voltage V against current I. A straight line, labelled V equals script E minus I r, falls from 1.5 volts at zero current to zero at the short-circuit current of 3 amperes; its slope is minus r. A second line through the origin, labelled V equals I R for a load of 2.5 ohms, rises. The two lines cross at 0.5 amperes and 1.25 volts, which is where the circuit works."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-terminal-voltage", "source": "figs/E1/e1-06-terminal-voltage.py", "function": "terminal", "labels": ["fig:cur-terminal-voltage"], "sha256": "b61f4cbcfb5f4fce3a83a0b5ecb959c50f640aaf7d5f1db10662d912aba1e45c", "sidecar": "e628395a52dacb2ca3d63b239ca435a97e87a95a213edd00709b19f58d7ebb04", "alt": "A graph of terminal voltage V against current I. A straight line, labelled V equals script E minus I r, falls from 1.5 volts at zero current to zero at the short-circuit current of 3 amperes; its slope is minus r. A second line through the origin, labelled V equals I R for a load of 2.5 ohms, rises. The two lines cross at 0.5 amperes and 1.25 volts, which is where the circuit works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.22pt" height="90.83pt" viewBox="0 0 327.22 90.83">
 <!-- figure s14-03-exr-ramp from figs/S14/s14-03-exr-ramp.py, function ramp; fig:acc-exr-ramp -->
-<metadata id="m3-figure">{"name": "s14-03-exr-ramp", "source": "figs/S14/s14-03-exr-ramp.py", "function": "ramp", "labels": ["fig:acc-exr-ramp"], "sha256": "3ca7bbd38810b89f8366a3ac2d155e3b75552432b4ccd4d6b7f4960ef126767b", "alt": "A long ramp that rises to the right, with a ball near its foot. An open arrow from the ball points up the ramp and is marked v0 = 3.0 m/s. A thin solid arrow from the ball points down the ramp and is marked a = -1.2 m/s². An axis x along the ramp points up the ramp."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-ramp", "source": "figs/S14/s14-03-exr-ramp.py", "function": "ramp", "labels": ["fig:acc-exr-ramp"], "sha256": "3ca7bbd38810b89f8366a3ac2d155e3b75552432b4ccd4d6b7f4960ef126767b", "sidecar": "8fcf84d9308b3bca0c9605b4fbbb6269738690cba83d996a48c868dc5fcd815b", "alt": "A long ramp that rises to the right, with a ball near its foot. An open arrow from the ball points up the ramp and is marked v0 = 3.0 m/s. A thin solid arrow from the ball points down the ramp and is marked a = -1.2 m/s². An axis x along the ramp points up the ramp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

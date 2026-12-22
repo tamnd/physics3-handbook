@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.21pt" height="129.25pt" viewBox="0 0 378.21 129.25">
 <!-- figure m1-07-opening-bounce-sound from figs/M1/m1-07-opening-bounce-sound.py, function opening; fig:opening-bounce-sound -->
-<metadata id="m3-figure">{"name": "m1-07-opening-bounce-sound", "source": "figs/M1/m1-07-opening-bounce-sound.py", "function": "opening", "labels": ["fig:opening-bounce-sound"], "sha256": "8fa332e621129ee42035eb9fe511193232192adaf45a23792a003e5cf162d5d6", "alt": "(a) A sound record against time from 0 to 4 seconds: sharp clicks that come closer and closer together and get weaker, from the first click at 0.32 seconds to the end near 3.9 seconds. (b) The time between neighbouring clicks against the number of the bounce, on a log scale: the points fall on a straight line, from 0.54 seconds for the first time to below 0.05 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-opening-bounce-sound", "source": "figs/M1/m1-07-opening-bounce-sound.py", "function": "opening", "labels": ["fig:opening-bounce-sound"], "sha256": "9be506e17f891a521366b8b011c305916892d6c53975bf4bc9b302da5b49424f", "sidecar": "9b9034a7a20447c173d11cac4b4a065778d4442ac4fb75cf65874cf9f2244645", "alt": "(a) A sound record against time from 0 to 4 seconds: sharp clicks that come closer and closer together and get weaker, from the first click at 0.32 seconds to the end near 3.9 seconds. (b) The time between neighbouring clicks against the number of the bounce, on a log scale: the points fall on a straight line, from 0.54 seconds for the first time to below 0.05 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

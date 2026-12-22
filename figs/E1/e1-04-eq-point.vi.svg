@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.34pt" height="183.34pt" viewBox="0 0 183.34 183.34">
 <!-- figure e1-04-eq-point from figs/E1/e1-04-eq-point.py, function eq_point; fig:pot-eq-point -->
-<metadata id="m3-figure">{"name": "e1-04-eq-point", "source": "figs/E1/e1-04-eq-point.py", "function": "eq_point", "labels": ["fig:pot-eq-point"], "sha256": "b8b4be86df67271df70b3001082227f5a589df8161dd167b17005ba858a4076c", "alt": "A positive point charge at the centre with sixteen straight field lines going out from it, and six dashed circles round it for equal steps of potential. The circles are far apart at large radius and crowd together near the charge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-eq-point", "source": "figs/E1/e1-04-eq-point.py", "function": "eq_point", "labels": ["fig:pot-eq-point"], "sha256": "b8b4be86df67271df70b3001082227f5a589df8161dd167b17005ba858a4076c", "sidecar": "b3d5939837705a69438f099f50aee53e79985ec6817dfb325d59207b18f2b331", "alt": "A positive point charge at the centre with sixteen straight field lines going out from it, and six dashed circles round it for equal steps of potential. The circles are far apart at large radius and crowd together near the charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

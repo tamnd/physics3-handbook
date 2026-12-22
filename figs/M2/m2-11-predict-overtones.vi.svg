@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.89pt" height="101.13pt" viewBox="0 0 357.89 101.13">
 <!-- figure m2-11-predict-overtones from figs/M2/m2-11-predict-overtones.py, function predict; fig:wsp-predict-overtones -->
-<metadata id="m3-figure">{"name": "m2-11-predict-overtones", "source": "figs/M2/m2-11-predict-overtones.py", "function": "predict", "labels": ["fig:wsp-predict-overtones"], "sha256": "a69229af7839206a93994ece8d62bea0cfd859757e0c4695b52194e423b5bd13", "alt": "Two spectra side by side, frequency from 0 to 450 hertz. Left, a string: four equal spikes at 100, 200, 300 and 400 hertz. Right, a drum: one spike at 100 hertz, and a question mark where the next frequency should go."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-predict-overtones", "source": "figs/M2/m2-11-predict-overtones.py", "function": "predict", "labels": ["fig:wsp-predict-overtones"], "sha256": "a69229af7839206a93994ece8d62bea0cfd859757e0c4695b52194e423b5bd13", "sidecar": "899ac383e06233354d77f58d47d1c4547dfeac2543e3d22b6ce5e88cf1a9448a", "alt": "Two spectra side by side, frequency from 0 to 450 hertz. Left, a string: four equal spikes at 100, 200, 300 and 400 hertz. Right, a drum: one spike at 100 hertz, and a question mark where the next frequency should go."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

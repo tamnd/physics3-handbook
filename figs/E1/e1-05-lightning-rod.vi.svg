@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.63pt" height="203.98pt" viewBox="0 0 217.63 203.98">
 <!-- figure e1-05-lightning-rod from figs/E1/e1-05-lightning-rod.py, function lightning_rod; fig:cap-lightning-rod -->
-<metadata id="m3-figure">{"name": "e1-05-lightning-rod", "source": "figs/E1/e1-05-lightning-rod.py", "function": "lightning_rod", "labels": ["fig:cap-lightning-rod"], "sha256": "03e6c2dabc30798a5cf1a46c536bd93eada5dd6583b4357c05658038bf857ab4", "alt": "Flat ground with a thin vertical rod standing on it, under the negative base of a cloud at the top. Field lines come up from the ground and go straight up to the cloud far from the rod. Near the rod they bend toward it, and many of them end on its tip. Dashed grey equipotentials run flat and evenly spaced far from the rod; near the rod they bend up over it, and they are crowded together directly above the tip."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-lightning-rod", "source": "figs/E1/e1-05-lightning-rod.py", "function": "lightning_rod", "labels": ["fig:cap-lightning-rod"], "sha256": "03e6c2dabc30798a5cf1a46c536bd93eada5dd6583b4357c05658038bf857ab4", "sidecar": "6e929abb367b4bf940d8371aaf0fc04733d5f8be2d9e5da6ba4046ccfda859b9", "alt": "Flat ground with a thin vertical rod standing on it, under the negative base of a cloud at the top. Field lines come up from the ground and go straight up to the cloud far from the rod. Near the rod they bend toward it, and many of them end on its tip. Dashed grey equipotentials run flat and evenly spaced far from the rod; near the rod they bend up over it, and they are crowded together directly above the tip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

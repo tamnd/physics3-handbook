@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.77pt" height="147.45pt" viewBox="0 0 372.77 147.45">
 <!-- figure z0-orbit-drift from figs/Z0/z0-orbit-drift.py, function orbit_drift; no label -->
-<metadata id="m3-figure">{"name": "z0-orbit-drift", "source": "figs/Z0/z0-orbit-drift.py", "function": "orbit_drift", "labels": [], "sha256": "da22644a42bfe6cf15e5648281bd0f77a8ecee2f6bbc65871ca1b077e3d7cd4e", "alt": "Left: the two bodies of the simulation orbit on ellipses about their centre of mass. Right: the relative error of the energy in each of 1000 orbits stays between 0 and about 6.4 parts in a billion, with no growth, under the limit of 1 part in 10^8."}</metadata>
+<metadata id="m3-figure">{"name": "z0-orbit-drift", "source": "figs/Z0/z0-orbit-drift.py", "function": "orbit_drift", "labels": [], "sha256": "0457a8520afa58efcde89918fea25f506d97a15745716920920dcd07fc790f67", "sidecar": "1b4e2173af67b7b8c984ed062a49b6e1b14d5e7249a8f1a8c3e5fba43179ca55", "alt": "Left: the two bodies of the simulation orbit on ellipses about their centre of mass. Right: the relative error of the energy in each of 1000 orbits stays between 0 and about 6.4 parts in a billion, with no growth, under the limit of 1 part in 10^8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

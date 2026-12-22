@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.96pt" height="89.04pt" viewBox="0 0 183.96 89.04">
 <!-- figure m2-07-end-force from figs/M2/m2-07-end-force.py, function end_force; fig:trw-end-force -->
-<metadata id="m3-figure">{"name": "m2-07-end-force", "source": "figs/M2/m2-07-end-force.py", "function": "end_force", "labels": ["fig:trw-end-force"], "sha256": "e3a3eff13648da4ac086724374dd76168c867f17038c0fb15fcacef19b92def8", "alt": "A pulse on a string moving to the right. At a point on its front side, where the string slopes down to the right, an arrow of the tension pulls along the string up and to the left, from the left part on the right part. Its vertical part points up. A second arrow at the same point shows the velocity of the string, pointing up."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-end-force", "source": "figs/M2/m2-07-end-force.py", "function": "end_force", "labels": ["fig:trw-end-force"], "sha256": "e3a3eff13648da4ac086724374dd76168c867f17038c0fb15fcacef19b92def8", "sidecar": "a1c35318a0810f8b458af16551f5cb4f57037397eb0231b2d77aa762d6a4f086", "alt": "A pulse on a string moving to the right. At a point on its front side, where the string slopes down to the right, an arrow of the tension pulls along the string up and to the left, from the left part on the right part. Its vertical part points up. A second arrow at the same point shows the velocity of the string, pointing up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

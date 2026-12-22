@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.45pt" height="157.56pt" viewBox="0 0 275.45 157.56">
 <!-- figure m1-11-g-vs-height from figs/M1/m1-11-g-vs-height.py, function height; fig:g-vs-height -->
-<metadata id="m3-figure">{"name": "m1-11-g-vs-height", "source": "figs/M1/m1-11-g-vs-height.py", "function": "height", "labels": ["fig:g-vs-height"], "sha256": "ef66319044e371b98d2801d65769ca3ebe7dd60c974be9c19d2277e86405371c", "alt": "A graph of the field of gravity against the height above the ground, from 0 to 40 000 kilometres. The curve falls from 9.81 metres per second squared at the ground: to 8.63 at the space station, 420 kilometres up, to 0.56 at the navigation satellites, 20 200 kilometres up, and to 0.22 at the geostationary orbit, 35 786 kilometres up. A dashed straight line follows the curve near the ground and falls to zero at 3186 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-g-vs-height", "source": "figs/M1/m1-11-g-vs-height.py", "function": "height", "labels": ["fig:g-vs-height"], "sha256": "ef66319044e371b98d2801d65769ca3ebe7dd60c974be9c19d2277e86405371c", "sidecar": "c42bccf5bb4abc8fe40fb2c210dc236acd6195ca5bff8fd59f39fc1cc7431c6f", "alt": "A graph of the field of gravity against the height above the ground, from 0 to 40 000 kilometres. The curve falls from 9.81 metres per second squared at the ground: to 8.63 at the space station, 420 kilometres up, to 0.56 at the navigation satellites, 20 200 kilometres up, and to 0.22 at the geostationary orbit, 35 786 kilometres up. A dashed straight line follows the curve near the ground and falls to zero at 3186 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

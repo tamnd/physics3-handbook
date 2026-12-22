@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.76pt" height="179.44pt" viewBox="0 0 235.76 179.44">
 <!-- figure m2-12-exr-ripple from figs/M2/m2-12-exr-ripple.py, function ripple; fig:itf-exr-ripple -->
-<metadata id="m3-figure">{"name": "m2-12-exr-ripple", "source": "figs/M2/m2-12-exr-ripple.py", "function": "ripple", "labels": ["fig:itf-exr-ripple"], "sha256": "bc388ee6a3f282a486eb22533cf20051497be2454f00a73f1090f58c93b0515b", "alt": "A view from above of ripples on water, in a rectangle 13 centimetres long. Two dippers 4.0 centimetres apart on the left edge send out rings of red crests and grey troughs. The rings cross. Along two curves that fan out to the right, one above and one below the middle, the water stays flat. Two dashed straight lines from the point between the dippers follow these curves, each at 17 degrees from the middle line."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-exr-ripple", "source": "figs/M2/m2-12-exr-ripple.py", "function": "ripple", "labels": ["fig:itf-exr-ripple"], "sha256": "bc388ee6a3f282a486eb22533cf20051497be2454f00a73f1090f58c93b0515b", "sidecar": "7cb00fccccc50b73f086064eee2185b19e62f4a9a1552acd106aef4720dc9b1d", "alt": "A view from above of ripples on water, in a rectangle 13 centimetres long. Two dippers 4.0 centimetres apart on the left edge send out rings of red crests and grey troughs. The rings cross. Along two curves that fan out to the right, one above and one below the middle, the water stays flat. Two dashed straight lines from the point between the dippers follow these curves, each at 17 degrees from the middle line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

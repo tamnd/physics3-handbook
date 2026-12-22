@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.42pt" height="166.28pt" viewBox="0 0 343.42 166.28">
 <!-- figure m1-04-loop-top from figs/M1/m1-04-loop-top.py, function loop_top; fig:loop-top -->
-<metadata id="m3-figure">{"name": "m1-04-loop-top", "source": "figs/M1/m1-04-loop-top.py", "function": "loop_top", "labels": ["fig:loop-top"], "sha256": "11b551af8a8f21a2ddaa65f1c6fbb24756cbbb69db2cd2ad6d306d3d4c2cf53f", "alt": "Left: a vertical loop of track, a circle with its centre marked, and a cart on the inside of the track at the top, upside down. Right: the free-body diagram of the cart at the top: the weight and the normal force of the track, both pointing down toward the centre of the loop."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-loop-top", "source": "figs/M1/m1-04-loop-top.py", "function": "loop_top", "labels": ["fig:loop-top"], "sha256": "11b551af8a8f21a2ddaa65f1c6fbb24756cbbb69db2cd2ad6d306d3d4c2cf53f", "sidecar": "b4f71276afa5c2cfb51ec711e0b7282f86d6426880ee8daba05052c49271735a", "alt": "Left: a vertical loop of track, a circle with its centre marked, and a cart on the inside of the track at the top, upside down. Right: the free-body diagram of the cart at the top: the weight and the normal force of the track, both pointing down toward the centre of the loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

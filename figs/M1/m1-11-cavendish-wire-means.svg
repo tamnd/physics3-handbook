@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.23pt" height="152.29pt" viewBox="0 0 256.23 152.29">
 <!-- figure m1-11-cavendish-wire-means from figs/M1/m1-11-cavendish-wire-means.py, function means; fig:cavendish-wire-means -->
-<metadata id="m3-figure">{"name": "m1-11-cavendish-wire-means", "source": "figs/M1/m1-11-cavendish-wire-means.py", "function": "means", "labels": ["fig:cavendish-wire-means"], "sha256": "53c4077fda38ce2073f6f6176b61c54d32b13cfcdab65c7a1428ed45a338f093", "alt": "Four rows of grey dots on a scale of density from 4.8 to 6.0 times that of water, each with a coloured bar for the mean and its uncertainty. The first 6 values: 5.312 plus or minus 0.120. The last 23: 5.483 plus or minus 0.040. All 29: 5.448 plus or minus 0.041. All but 4.88: 5.468 plus or minus 0.037. A dashed line marks the value of today, 5.513."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-cavendish-wire-means", "source": "figs/M1/m1-11-cavendish-wire-means.py", "function": "means", "labels": ["fig:cavendish-wire-means"], "sha256": "a51e3b05c37dccb74097744f61e2fa699025925b4e8f94424ed56b9011d294a1", "alt": "Four rows of grey dots on a scale of density from 4.8 to 6.0 times that of water, each with a coloured bar for the mean and its uncertainty. The first 6 values: 5.312 plus or minus 0.120. The last 23: 5.483 plus or minus 0.040. All 29: 5.448 plus or minus 0.041. All but 4.88: 5.468 plus or minus 0.037. A dashed line marks the value of today, 5.513."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

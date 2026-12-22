@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.62pt" height="147.95pt" viewBox="0 0 290.62 147.95">
 <!-- figure f3-07-vortex-source from figs/F3/f3-07-vortex-source.py, function vortex_source; fig:lsi-vortex-source -->
-<metadata id="m3-figure">{"name": "f3-07-vortex-source", "source": "figs/F3/f3-07-vortex-source.py", "function": "vortex_source", "labels": ["fig:lsi-vortex-source"], "sha256": "e3b130e2ffcf0bb4da5746a499bdcf1875e0745202e51cd554f7464128545de7", "alt": "Two drawings of water seen from above, each with a circle round the centre. (a) Arrows go round the centre anticlockwise, longer far from it; on the circle they point along it. (b) Arrows point straight out from the centre, longer far from it; on the circle they cross it at a right angle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-vortex-source", "source": "figs/F3/f3-07-vortex-source.py", "function": "vortex_source", "labels": ["fig:lsi-vortex-source"], "sha256": "ef6aa7814b42187258bcd633597836ce530fded8c24440ab10723c565be3219a", "alt": "Two drawings of water seen from above, each with a circle round the centre. (a) Arrows go round the centre anticlockwise, longer far from it; on the circle they point along it. (b) Arrows point straight out from the centre, longer far from it; on the circle they cross it at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

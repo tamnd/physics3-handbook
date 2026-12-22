@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.27pt" height="182.28pt" viewBox="0 0 346.27 182.28">
 <!-- figure m2-01-force-curves from figs/M2/m2-01-force-curves.py, function force_curves; fig:sho-force-curves -->
-<metadata id="m3-figure">{"name": "m2-01-force-curves", "source": "figs/M2/m2-01-force-curves.py", "function": "force_curves", "labels": ["fig:sho-force-curves"], "sha256": "4eeae3b012937dcd16d13e1a869be5ff4c2bdf3fcbb94147f539aa7c70bcbbc4", "alt": "A graph of the restoring force, divided by its slope at zero, against the displacement from minus 1.6 to 1.6. A dashed straight line through the origin falls from upper left to lower right. The steel spring lies on it everywhere. The rubber band leaves it outward: its curve is steeper at both ends. The pendulum leaves it inward: its curve, minus the sine, bends back toward the axis at both ends."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-force-curves", "source": "figs/M2/m2-01-force-curves.py", "function": "force_curves", "labels": ["fig:sho-force-curves"], "sha256": "4eeae3b012937dcd16d13e1a869be5ff4c2bdf3fcbb94147f539aa7c70bcbbc4", "sidecar": "339a0bcc9520d018a4024da4a9b56dc06a83625001f82d3f0ea9a3a0b83df35c", "alt": "A graph of the restoring force, divided by its slope at zero, against the displacement from minus 1.6 to 1.6. A dashed straight line through the origin falls from upper left to lower right. The steel spring lies on it everywhere. The rubber band leaves it outward: its curve is steeper at both ends. The pendulum leaves it inward: its curve, minus the sine, bends back toward the axis at both ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

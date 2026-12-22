@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.76pt" height="175.35pt" viewBox="0 0 302.76 175.35">
 <!-- figure e1-10-loss-voltage from figs/E1/e1-10-loss-voltage.py, function loss_voltage; fig:far-loss-voltage -->
-<metadata id="m3-figure">{"name": "e1-10-loss-voltage", "source": "figs/E1/e1-10-loss-voltage.py", "function": "loss_voltage", "labels": ["fig:far-loss-voltage"], "sha256": "5992841183eecd88c4367143f83879b0109ba7eb201f79b0da8eb0828f5cd071", "alt": "A graph with logarithmic scales of the loss in the line, in percent of the power, against the voltage from 10 to 1000 kilovolts. A straight line falls from left to right, by a factor 100 for each factor 10 in voltage. Points mark 1250 percent at 20 kilovolts, 41 percent at 110 kilovolts and 3.1 percent at 400 kilovolts. A horizontal line at 100 percent meets it at 71 kilovolts; the band above that line is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-loss-voltage", "source": "figs/E1/e1-10-loss-voltage.py", "function": "loss_voltage", "labels": ["fig:far-loss-voltage"], "sha256": "5992841183eecd88c4367143f83879b0109ba7eb201f79b0da8eb0828f5cd071", "sidecar": "55687fb34ebdcc0fb75a43ac4ee912221e1c5873a788038211b2aa6ddbf6f24e", "alt": "A graph with logarithmic scales of the loss in the line, in percent of the power, against the voltage from 10 to 1000 kilovolts. A straight line falls from left to right, by a factor 100 for each factor 10 in voltage. Points mark 1250 percent at 20 kilovolts, 41 percent at 110 kilovolts and 3.1 percent at 400 kilovolts. A horizontal line at 100 percent meets it at 71 kilovolts; the band above that line is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

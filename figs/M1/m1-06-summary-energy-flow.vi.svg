@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.76pt" height="133.14pt" viewBox="0 0 298.76 133.14">
 <!-- figure m1-06-summary-energy-flow from figs/M1/m1-06-summary-energy-flow.py, function flow; fig:summary-energy-flow -->
-<metadata id="m3-figure">{"name": "m1-06-summary-energy-flow", "source": "figs/M1/m1-06-summary-energy-flow.py", "function": "flow", "labels": ["fig:summary-energy-flow"], "sha256": "574602ce098c15cf711801259974418a8f57c07c12a72b7d54fbc2b264f3a395", "alt": "Three boxes in a row: potential energy U on the left, kinetic energy K in the middle, internal energy E_int on the right. An arrow from above, labelled net work, points into K. Two arrows between U and K, one each way, are labelled conservative forces. One arrow from K to E_int is labelled friction; no arrow comes back."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-summary-energy-flow", "source": "figs/M1/m1-06-summary-energy-flow.py", "function": "flow", "labels": ["fig:summary-energy-flow"], "sha256": "574602ce098c15cf711801259974418a8f57c07c12a72b7d54fbc2b264f3a395", "sidecar": "f4877d4873a7f3a0eb846c3ad8fbf3add54668c92fe5ed3dd39ccc99668aff0e", "alt": "Three boxes in a row: potential energy U on the left, kinetic energy K in the middle, internal energy E_int on the right. An arrow from above, labelled net work, points into K. Two arrows between U and K, one each way, are labelled conservative forces. One arrow from K to E_int is labelled friction; no arrow comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

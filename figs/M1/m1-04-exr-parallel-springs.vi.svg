@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.22pt" height="168.74pt" viewBox="0 0 162.22 168.74">
 <!-- figure m1-04-exr-parallel-springs from figs/M1/m1-04-exr-parallel-springs.py, function parallel; fig:exr-parallel-springs -->
-<metadata id="m3-figure">{"name": "m1-04-exr-parallel-springs", "source": "figs/M1/m1-04-exr-parallel-springs.py", "function": "parallel", "labels": ["fig:exr-parallel-springs"], "sha256": "3b52c75790a335be0811d61ddfcfb2f869d315eb6a0a1bcea210d2be02a47eef", "alt": "Two coil springs hang side by side from a ceiling. The left spring is marked k 1 and the right spring k 2. Their lower ends hold a level bar. A box of 3.0 kilograms hangs from the bar on a short string, a little to the right of the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-parallel-springs", "source": "figs/M1/m1-04-exr-parallel-springs.py", "function": "parallel", "labels": ["fig:exr-parallel-springs"], "sha256": "3b52c75790a335be0811d61ddfcfb2f869d315eb6a0a1bcea210d2be02a47eef", "sidecar": "26cf3fa22a040ffc52bfb5494e66447a8b46445c9ced7efbf13c44a220df2d07", "alt": "Two coil springs hang side by side from a ceiling. The left spring is marked k 1 and the right spring k 2. Their lower ends hold a level bar. A box of 3.0 kilograms hangs from the bar on a short string, a little to the right of the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

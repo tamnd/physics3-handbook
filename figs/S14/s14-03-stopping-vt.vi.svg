@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="136.59pt" viewBox="0 0 322.51 136.59">
 <!-- figure s14-03-stopping-vt from figs/S14/s14-03-stopping-vt.py, function vt; fig:acc-stopping-vt -->
-<metadata id="m3-figure">{"name": "s14-03-stopping-vt", "source": "figs/S14/s14-03-stopping-vt.py", "function": "vt", "labels": ["fig:acc-stopping-vt"], "sha256": "3eef8623de1ba5fe4cd12fc28f8af5a451b4002b2cb5c5c6d0be5f7fa53e9465", "alt": "A graph of velocity v from 0 to 15 m/s against time t from 0 to 3 s. The line is flat at 13.4 m/s from 0 to 0.67 s and then falls in a straight line to zero at 2.76 s. The rectangle under the flat part is grey and is marked thinking, 9 m. The triangle under the falling part is shaded and is marked braking, 14 m. Words above the line mark the hazard seen at the start and the brakes on at the corner."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-stopping-vt", "source": "figs/S14/s14-03-stopping-vt.py", "function": "vt", "labels": ["fig:acc-stopping-vt"], "sha256": "7073da83d9e9b03656d827d79870ab83a7b0a86d6b44d07d2f98477ddf4e0d3e", "sidecar": "42cf7bdce721416a0ec42db9178ea1c19f363c42776ad6fd67aea0f9b2a1b511", "alt": "A graph of velocity v from 0 to 15 m/s against time t from 0 to 3 s. The line is flat at 13.4 m/s from 0 to 0.67 s and then falls in a straight line to zero at 2.76 s. The rectangle under the flat part is grey and is marked thinking, 9 m. The triangle under the falling part is shaded and is marked braking, 14 m. Words above the line mark the hazard seen at the start and the brakes on at the corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.79pt" height="153.51pt" viewBox="0 0 352.79 153.51">
 <!-- figure m2-02-exr-cross from figs/M2/m2-02-exr-cross.py, function exr_cross; fig:dmp-exr-cross -->
-<metadata id="m3-figure">{"name": "m2-02-exr-cross", "source": "figs/M2/m2-02-exr-cross.py", "function": "exr_cross", "labels": ["fig:dmp-exr-cross"], "sha256": "2a2a02e9e3bfd0706b17929c7aa7fa35ed653cfce37c202608b86a6f6a4f4019", "alt": "A graph of displacement against omega zero times t from 0 to 10 for four motions that start at the same point with different velocities. The one thrown outward first rises a little and then falls. The one released from rest and the one thrown inward slowly fall to zero without crossing it. The one thrown inward fastest crosses zero once, goes a little below and creeps back to zero from below."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-cross", "source": "figs/M2/m2-02-exr-cross.py", "function": "exr_cross", "labels": ["fig:dmp-exr-cross"], "sha256": "2a2a02e9e3bfd0706b17929c7aa7fa35ed653cfce37c202608b86a6f6a4f4019", "sidecar": "ecc454874467c019a1cdce3cba8298c82c4b98d7be7a6493d892323890fa26a1", "alt": "A graph of displacement against omega zero times t from 0 to 10 for four motions that start at the same point with different velocities. The one thrown outward first rises a little and then falls. The one released from rest and the one thrown inward slowly fall to zero without crossing it. The one thrown inward fastest crosses zero once, goes a little below and creeps back to zero from below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

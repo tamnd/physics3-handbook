@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.56pt" height="162.07pt" viewBox="0 0 266.56 162.07">
 <!-- figure f3-08-green-region from figs/F3/f3-08-green-region.py, function green_region; fig:ith-green-region -->
-<metadata id="m3-figure">{"name": "f3-08-green-region", "source": "figs/F3/f3-08-green-region.py", "function": "green_region", "labels": ["fig:ith-green-region"], "sha256": "3b2ddd4f3018dbb58dc324fa3efb6041528d6779a479d4821c45742c0f191218", "alt": "A smooth closed region D, shaded light grey, with a smaller hole inside it, to the right of its centre. The outer boundary C carries black arrows that run counterclockwise. The edge of the hole carries arrows in the accent colour that run clockwise. At one point of each boundary a short grey arrow points to the left of the direction of the run, and in both cases it points into D: D is on the left of the arrows."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-green-region", "source": "figs/F3/f3-08-green-region.py", "function": "green_region", "labels": ["fig:ith-green-region"], "sha256": "3b2ddd4f3018dbb58dc324fa3efb6041528d6779a479d4821c45742c0f191218", "sidecar": "ad1eac22f57ea883581135d629d7efa4805a28a6a67a54c0f77f67d6ba57db52", "alt": "A smooth closed region D, shaded light grey, with a smaller hole inside it, to the right of its centre. The outer boundary C carries black arrows that run counterclockwise. The edge of the hole carries arrows in the accent colour that run clockwise. At one point of each boundary a short grey arrow points to the left of the direction of the run, and in both cases it points into D: D is on the left of the arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

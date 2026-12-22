@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.27pt" height="130.88pt" viewBox="0 0 231.27 130.88">
 <!-- figure e1-01-exr-triangle from figs/E1/e1-01-exr-triangle.py, function exr_triangle; fig:chg-exr-triangle -->
-<metadata id="m3-figure">{"name": "e1-01-exr-triangle", "source": "figs/E1/e1-01-exr-triangle.py", "function": "exr_triangle", "labels": ["fig:chg-exr-triangle"], "sha256": "eb818473f1c7a29ffafc5b46f430e602c2bbe037f810b65bb33b31013f6eef4c", "alt": "An equilateral triangle with side 0.10 m. Two positive charges q1 and q2 of 2.0 microcoulombs are at the base corners, and a negative charge q3 of minus 2.0 microcoulombs is at the top corner."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-exr-triangle", "source": "figs/E1/e1-01-exr-triangle.py", "function": "exr_triangle", "labels": ["fig:chg-exr-triangle"], "sha256": "0646fcec8121cae7a5aa5a26b8e7968496e02b0a905096f453de303ff1b4d737", "alt": "An equilateral triangle with side 0.10 m. Two positive charges q1 and q2 of 2.0 microcoulombs are at the base corners, and a negative charge q3 of minus 2.0 microcoulombs is at the top corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

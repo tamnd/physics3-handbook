@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.83pt" height="84.76pt" viewBox="0 0 166.83 84.76">
 <!-- figure e1-09-hysteresis from figs/E1/e1-09-hysteresis.py, function hysteresis; fig:mmt-hysteresis -->
-<metadata id="m3-figure">{"name": "e1-09-hysteresis", "source": "figs/E1/e1-09-hysteresis.py", "function": "hysteresis", "labels": ["fig:mmt-hysteresis"], "sha256": "8c547d4d19e482b258c3cfa63a657ce41671771dc0eb8cb7920ed44081fa3525", "alt": "A closed loop of B against H, wide in the middle and pinched at both ends where the iron saturates. A dashed curve starts at the origin and rises to the upper right tip of the loop. The loop crosses the vertical axis at plus and minus B r, and the horizontal axis at plus and minus H c. Arrows show that the loop is traced against the clock."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-hysteresis", "source": "figs/E1/e1-09-hysteresis.py", "function": "hysteresis", "labels": ["fig:mmt-hysteresis"], "sha256": "8c547d4d19e482b258c3cfa63a657ce41671771dc0eb8cb7920ed44081fa3525", "sidecar": "6c34d28528822b717aa1be570b12ef60cb4e0ed49156774341c41ac0562279aa", "alt": "A closed loop of B against H, wide in the middle and pinched at both ends where the iron saturates. A dashed curve starts at the origin and rises to the upper right tip of the loop. The loop crosses the vertical axis at plus and minus B r, and the horizontal axis at plus and minus H c. Arrows show that the loop is traced against the clock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

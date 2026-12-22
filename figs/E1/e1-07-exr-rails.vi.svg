@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="228.37pt" height="77.56pt" viewBox="0 0 228.37 77.56">
 <!-- figure e1-07-exr-rails from figs/E1/e1-07-exr-rails.py, function rails; fig:mag-exr-rails -->
-<metadata id="m3-figure">{"name": "e1-07-exr-rails", "source": "figs/E1/e1-07-exr-rails.py", "function": "rails", "labels": ["fig:mag-exr-rails"], "sha256": "399611c3bc4bb061613a87865280becb5daa0fcb5472ccd67f1a1343eea41b5b", "alt": "Two long parallel rails run across the page, seen from above, joined on the left by a battery. A metal rod lies across the rails. Arrows show the current along the upper rail to the right, down through the rod, and back along the lower rail. Crosses show a field into the page. The distance between the rails is 20 cm."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-exr-rails", "source": "figs/E1/e1-07-exr-rails.py", "function": "rails", "labels": ["fig:mag-exr-rails"], "sha256": "399611c3bc4bb061613a87865280becb5daa0fcb5472ccd67f1a1343eea41b5b", "sidecar": "02527e02a2db26bcc2cc32b8246ae9be3d8f3e1318d4216a56fb2e9b237b70d3", "alt": "Two long parallel rails run across the page, seen from above, joined on the left by a battery. A metal rod lies across the rails. Arrows show the current along the upper rail to the right, down through the rod, and back along the lower rail. Crosses show a field into the page. The distance between the rails is 20 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

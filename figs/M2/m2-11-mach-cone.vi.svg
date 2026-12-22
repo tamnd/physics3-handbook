@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.6pt" height="176.53pt" viewBox="0 0 272.6 176.53">
 <!-- figure m2-11-mach-cone from figs/M2/m2-11-mach-cone.py, function cone; fig:wsp-mach-cone -->
-<metadata id="m3-figure">{"name": "m2-11-mach-cone", "source": "figs/M2/m2-11-mach-cone.py", "function": "cone", "labels": ["fig:wsp-mach-cone"], "sha256": "3262f108b8bf4fb5740858a084c198478c2c93575b723eac3fe5fbf453d10eed", "alt": "A source at the right tip of a cone of two straight lines that open to the left. Circles of growing size, with centres on the axis behind the source, all touch the two lines. For the largest circle a radius v t goes from its centre to the point where it touches the cone, at a right angle, and the distance v src t from the centre to the source is marked along the axis. The angle theta M between the axis and the cone is marked at the source."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-mach-cone", "source": "figs/M2/m2-11-mach-cone.py", "function": "cone", "labels": ["fig:wsp-mach-cone"], "sha256": "3262f108b8bf4fb5740858a084c198478c2c93575b723eac3fe5fbf453d10eed", "sidecar": "ddaef34937e18728931fd1ed939c1794e92fe919c1d56e0d3dfda6a27fb0a36c", "alt": "A source at the right tip of a cone of two straight lines that open to the left. Circles of growing size, with centres on the axis behind the source, all touch the two lines. For the largest circle a radius v t goes from its centre to the point where it touches the cone, at a right angle, and the distance v src t from the centre to the source is marked along the axis. The angle theta M between the axis and the cone is marked at the source."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

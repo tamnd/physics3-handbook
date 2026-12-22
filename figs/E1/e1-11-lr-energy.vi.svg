@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.47pt" height="157.22pt" viewBox="0 0 295.47 157.22">
 <!-- figure e1-11-lr-energy from figs/E1/e1-11-lr-energy.py, function lr_energy; fig:lac-lr-energy -->
-<metadata id="m3-figure">{"name": "e1-11-lr-energy", "source": "figs/E1/e1-11-lr-energy.py", "function": "lr_energy", "labels": ["fig:lac-lr-energy"], "sha256": "e9e312a5685ee79359e3f930ed8e21b5b1caca0be4974da25917fdef5e29d222", "alt": "A graph of power against t over tau. The power of the battery rises from 0 toward 1. The heating of the resistor starts at zero with zero slope and rises toward the same value more slowly. The shaded area between the two curves is the energy that goes into the coil; it is largest near 0.7 tau and dies away after a few tau."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-lr-energy", "source": "figs/E1/e1-11-lr-energy.py", "function": "lr_energy", "labels": ["fig:lac-lr-energy"], "sha256": "e9e312a5685ee79359e3f930ed8e21b5b1caca0be4974da25917fdef5e29d222", "sidecar": "358f17da99f4195fdf93ef4f30154a695081d779ad9c32a264a1fc82fcf99ca2", "alt": "A graph of power against t over tau. The power of the battery rises from 0 toward 1. The heating of the resistor starts at zero with zero slope and rises toward the same value more slowly. The shaded area between the two curves is the energy that goes into the coil; it is largest near 0.7 tau and dies away after a few tau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

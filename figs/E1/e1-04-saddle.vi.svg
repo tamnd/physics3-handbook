@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.96pt" height="205.27pt" viewBox="0 0 220.96 205.27">
 <!-- figure e1-04-saddle from figs/E1/e1-04-saddle.py, function saddle; fig:pot-saddle -->
-<metadata id="m3-figure">{"name": "e1-04-saddle", "source": "figs/E1/e1-04-saddle.py", "function": "saddle", "labels": ["fig:pot-saddle"], "sha256": "7292e36452267d98da096ce25c9daaf8a691a2a5b0eca92024a0191b40e792ce", "alt": "A square map near the centre of four charges, with a positive charge off each side on the x axis and a negative charge off the top and the bottom. The dashed equipotentials are hyperbolas, opening left and right and up and down, with two crossing straight lines for zero potential. Arrows of the field point toward the centre along x and away from it along y. A dot marks the point 0.10, 0.20 metres with its field arrow."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-saddle", "source": "figs/E1/e1-04-saddle.py", "function": "saddle", "labels": ["fig:pot-saddle"], "sha256": "7292e36452267d98da096ce25c9daaf8a691a2a5b0eca92024a0191b40e792ce", "sidecar": "be335f066b3b94183b9acfaa6c8d9575b9e6de91308be2e144c5dfebab2e3a25", "alt": "A square map near the centre of four charges, with a positive charge off each side on the x axis and a negative charge off the top and the bottom. The dashed equipotentials are hyperbolas, opening left and right and up and down, with two crossing straight lines for zero potential. Arrows of the field point toward the centre along x and away from it along y. A dot marks the point 0.10, 0.20 metres with its field arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

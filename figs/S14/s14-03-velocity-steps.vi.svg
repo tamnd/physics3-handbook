@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="150.05pt" viewBox="0 0 322.51 150.05">
 <!-- figure s14-03-velocity-steps from figs/S14/s14-03-velocity-steps.py, function steps; fig:acc-velocity-steps -->
-<metadata id="m3-figure">{"name": "s14-03-velocity-steps", "source": "figs/S14/s14-03-velocity-steps.py", "function": "steps", "labels": ["fig:acc-velocity-steps"], "sha256": "8ed4a79c1358686063704983383741ebb7e942b2ad92c9b89c571a538803d85f", "alt": "A bar chart of velocity v from 0 to 20 m/s against time t from 0 to 8 s. There is one thin bar at each whole second, and each bar is 2.5 m/s taller than the one before it, from 0 at 0 s to 20 m/s at 8 s. Between the bars at 5 s and 6 s a small step is marked +2.5 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-velocity-steps", "source": "figs/S14/s14-03-velocity-steps.py", "function": "steps", "labels": ["fig:acc-velocity-steps"], "sha256": "8ed4a79c1358686063704983383741ebb7e942b2ad92c9b89c571a538803d85f", "sidecar": "f1ec631c67df6913332b0455b181eb322ffc3bad36843e1ac8dd4ad5a87cba3e", "alt": "A bar chart of velocity v from 0 to 20 m/s against time t from 0 to 8 s. There is one thin bar at each whole second, and each bar is 2.5 m/s taller than the one before it, from 0 at 0 s to 20 m/s at 8 s. Between the bars at 5 s and 6 s a small step is marked +2.5 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

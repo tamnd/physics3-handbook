@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.47pt" height="157.06pt" viewBox="0 0 283.47 157.06">
 <!-- figure e1-03-shell-test from figs/E1/e1-03-shell-test.py, function shell; fig:gau-shell-test -->
-<metadata id="m3-figure">{"name": "e1-03-shell-test", "source": "figs/E1/e1-03-shell-test.py", "function": "shell", "labels": ["fig:gau-shell-test"], "sha256": "2aa4206778aecd480a43e7397cbabb6f37ee6cde3d94a18cf9b92874acff8db3", "alt": "A graph of the field inside a charged shell against the position along a diameter, from minus 0.9 to 0.9 of the radius. For an exact inverse square law the field is zero everywhere. For an exponent a little above 2 the field inside points toward the centre, and for an exponent a little below 2 it points away from the centre; both grow toward the shell."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-shell-test", "source": "figs/E1/e1-03-shell-test.py", "function": "shell", "labels": ["fig:gau-shell-test"], "sha256": "edd8c7164b4ae38d8a4420e37fa619a5cebd9ce0e54ac9bcea357af4f4b0f8b2", "alt": "A graph of the field inside a charged shell against the position along a diameter, from minus 0.9 to 0.9 of the radius. For an exact inverse square law the field is zero everywhere. For an exponent a little above 2 the field inside points toward the centre, and for an exponent a little below 2 it points away from the centre; both grow toward the shell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

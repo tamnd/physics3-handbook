@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.2pt" height="115.87pt" viewBox="0 0 264.2 115.87">
 <!-- figure m1-08-i-rod-strips from figs/M1/m1-08-i-rod-strips.py, function rod; fig:i-rod-strips -->
-<metadata id="m3-figure">{"name": "m1-08-i-rod-strips", "source": "figs/M1/m1-08-i-rod-strips.py", "function": "rod", "labels": ["fig:i-rod-strips"], "sha256": "e2318d0971ae04da0694020d0d140ec844e77b34691d8763e1ace2d390c2177a", "alt": "A thin horizontal rod of length L with a vertical dashed axis through its centre. A short piece of the rod of length dx, at the distance x from the axis, is shaded. A brace marks x from the axis to the piece; the ends of the rod are at minus L over 2 and L over 2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-i-rod-strips", "source": "figs/M1/m1-08-i-rod-strips.py", "function": "rod", "labels": ["fig:i-rod-strips"], "sha256": "e2318d0971ae04da0694020d0d140ec844e77b34691d8763e1ace2d390c2177a", "sidecar": "1ed43c660334a0395647050c6a12550bd4b4550e7b9be0b98ccd5089756846f1", "alt": "A thin horizontal rod of length L with a vertical dashed axis through its centre. A short piece of the rod of length dx, at the distance x from the axis, is shaded. A brace marks x from the axis to the piece; the ends of the rod are at minus L over 2 and L over 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

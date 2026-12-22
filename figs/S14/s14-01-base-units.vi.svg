@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.4pt" height="90pt" viewBox="0 0 368.4 90">
 <!-- figure s14-01-base-units from figs/S14/s14-01-base-units.py, function base_units; fig:msr-base-units -->
-<metadata id="m3-figure">{"name": "s14-01-base-units", "source": "figs/S14/s14-01-base-units.py", "function": "base_units", "labels": ["fig:msr-base-units"], "sha256": "8c2ed2311314ab2ef7e0cf4de41da282e3369ffc281d537a1e5f886681ab075d", "alt": "Three panels. (a) An atom drawn as a dot with a ring sends a wave to a clock face. (b) A lamp sends a beam of light along a dimension line marked 1 m. (c) A balance holds a block marked 1 kg on one side and a coil between two magnets on the other side."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-base-units", "source": "figs/S14/s14-01-base-units.py", "function": "base_units", "labels": ["fig:msr-base-units"], "sha256": "8c2ed2311314ab2ef7e0cf4de41da282e3369ffc281d537a1e5f886681ab075d", "sidecar": "4387af542245189bfa82421f7e0d08bd095432d6566f39023342c228d53605da", "alt": "Three panels. (a) An atom drawn as a dot with a ring sends a wave to a clock face. (b) A lamp sends a beam of light along a dimension line marked 1 m. (c) A balance holds a block marked 1 kg on one side and a coil between two magnets on the other side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

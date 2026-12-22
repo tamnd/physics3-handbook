@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.57pt" height="119.97pt" viewBox="0 0 265.57 119.97">
 <!-- figure m1-10-exr-seesaw from figs/M1/m1-10-exr-seesaw.py, function seesaw; fig:exr-seesaw -->
-<metadata id="m3-figure">{"name": "m1-10-exr-seesaw", "source": "figs/M1/m1-10-exr-seesaw.py", "function": "seesaw", "labels": ["fig:exr-seesaw"], "sha256": "ccd5ac48d9ec94a58c67758a045202d95fb282f3baa6a649ae2f635ab642827e", "alt": "A see-saw: a level plank on a pivot at its middle. A child of 30 kilograms sits at the left end. A child of 32 kilograms sits on the right, at a distance x from the pivot, a little nearer the middle than the end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-seesaw", "source": "figs/M1/m1-10-exr-seesaw.py", "function": "seesaw", "labels": ["fig:exr-seesaw"], "sha256": "ccd5ac48d9ec94a58c67758a045202d95fb282f3baa6a649ae2f635ab642827e", "sidecar": "3589abf7154c4ea0e832d13bb0187ffbb165de31752eadc547468d45d8063ac2", "alt": "A see-saw: a level plank on a pivot at its middle. A child of 30 kilograms sits at the left end. A child of 32 kilograms sits on the right, at a distance x from the pivot, a little nearer the middle than the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

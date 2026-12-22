@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.76pt" height="64.88pt" viewBox="0 0 341.76 64.88">
 <!-- figure s14-01-exr-ruler from figs/S14/s14-01-exr-ruler.py, function ruler; fig:msr-exr-ruler -->
-<metadata id="m3-figure">{"name": "s14-01-exr-ruler", "source": "figs/S14/s14-01-exr-ruler.py", "function": "ruler", "labels": ["fig:msr-exr-ruler"], "sha256": "2df33b8bd0c8c68f676ec5820ab45cd0b360ebfb44bdd25265e4aabb043e5b17", "alt": "A ruler from 0 to 8 centimetres with a mark every millimetre and a number at each centimetre. A key lies along the ruler: its round head is on the left, at the mark of 2, and the tip of its blade is on the right, between the marks at 6.3 and 6.4 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-exr-ruler", "source": "figs/S14/s14-01-exr-ruler.py", "function": "ruler", "labels": ["fig:msr-exr-ruler"], "sha256": "2df33b8bd0c8c68f676ec5820ab45cd0b360ebfb44bdd25265e4aabb043e5b17", "sidecar": "a90163c0071885096a7b3f6d6dc221f7e5a8d0849898a85a564ac820ba1a1205", "alt": "A ruler from 0 to 8 centimetres with a mark every millimetre and a number at each centimetre. A key lies along the ruler: its round head is on the left, at the mark of 2, and the tip of its blade is on the right, between the marks at 6.3 and 6.4 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

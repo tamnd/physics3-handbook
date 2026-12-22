@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="161.46pt" height="156.16pt" viewBox="0 0 161.46 156.16">
 <!-- figure m1-08-tangential-radial-accel from figs/M1/m1-08-tangential-radial-accel.py, function acc; fig:tangential-radial-accel -->
-<metadata id="m3-figure">{"name": "m1-08-tangential-radial-accel", "source": "figs/M1/m1-08-tangential-radial-accel.py", "function": "acc", "labels": ["fig:tangential-radial-accel"], "sha256": "2a0ff7f5724cdbf7e8ee31118ad6a2e84cbf73a9517d81b9821225685cf8d09d", "alt": "A wheel seen face on, turning counterclockwise and speeding up. At a point P on the rim, the velocity arrow points along the rim. The acceleration has two parts: a short arrow along the velocity, alpha r, and a longer arrow toward the centre, omega squared r. Their sum, the total acceleration a, points inward and forward."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-tangential-radial-accel", "source": "figs/M1/m1-08-tangential-radial-accel.py", "function": "acc", "labels": ["fig:tangential-radial-accel"], "sha256": "2dc8b85ecc0f1ac93bbe5d7d9798fc3521b1a4c3383ae5bac7aaec3cdd4085dd", "sidecar": "96668c24e1b2b9ef38aaa282944e07fdba38020b863a0145eff39645e139c39c", "alt": "A wheel seen face on, turning counterclockwise and speeding up. At a point P on the rim, the velocity arrow points along the rim. The acceleration has two parts: a short arrow along the velocity, alpha r, and a longer arrow toward the centre, omega squared r. Their sum, the total acceleration a, points inward and forward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.21pt" height="177.38pt" viewBox="0 0 364.21 177.38">
 <!-- figure m2-08-square-partial from figs/M2/m2-08-square-partial.py, function square_partial; fig:stw-square-partial -->
-<metadata id="m3-figure">{"name": "m2-08-square-partial", "source": "figs/M2/m2-08-square-partial.py", "function": "square_partial", "labels": ["fig:stw-square-partial"], "sha256": "4555740497de6cdbd8d21ff0c0fcb675300fc1f175d4c4160a29f7a6e5072ef6", "alt": "Four small graphs. In each, a dashed square wave jumps between plus and minus h at x = 0 and x = L, and a solid curve is the sum of the first terms of the series. With one term it is a single sine wave. With more terms it hugs the flat parts, but next to every jump it overshoots and wiggles; the first peak stays about as high for 27 terms as for 9, and only moves closer to the jump."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-square-partial", "source": "figs/M2/m2-08-square-partial.py", "function": "square_partial", "labels": ["fig:stw-square-partial"], "sha256": "4555740497de6cdbd8d21ff0c0fcb675300fc1f175d4c4160a29f7a6e5072ef6", "sidecar": "1d64d4f55a60984663b589177300510064388eefde3a00d08312415b72710d16", "alt": "Four small graphs. In each, a dashed square wave jumps between plus and minus h at x = 0 and x = L, and a solid curve is the sum of the first terms of the series. With one term it is a single sine wave. With more terms it hugs the flat parts, but next to every jump it overshoots and wiggles; the first peak stays about as high for 27 terms as for 9, and only moves closer to the jump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

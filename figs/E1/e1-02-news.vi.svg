@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="182.99pt" viewBox="0 0 378.1 182.99">
 <!-- figure e1-02-news from figs/E1/e1-02-news.py, function news; fig:efl-news -->
-<metadata id="m3-figure">{"name": "e1-02-news", "source": "figs/E1/e1-02-news.py", "function": "news", "labels": ["fig:efl-news"], "sha256": "781d6a3c191888a6ea82c1c86181335964779b6efcc129d45c39448cf4b86338", "alt": "A charge that was at rest at a point A now moves to the right and is at B. A dashed circle of radius c t about A marks how far the news of the start has gone. Outside the circle, the field lines are straight and point away from A. Inside a slightly smaller circle, they point away from B. In the thin shell between the two circles, each line bends sharply to join its two parts."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-news", "source": "figs/E1/e1-02-news.py", "function": "news", "labels": ["fig:efl-news"], "sha256": "781d6a3c191888a6ea82c1c86181335964779b6efcc129d45c39448cf4b86338", "sidecar": "63a827369abbcbab1ad1019894eab79dbe5ec3da0ca335853d16a5b41f2a5ad2", "alt": "A charge that was at rest at a point A now moves to the right and is at B. A dashed circle of radius c t about A marks how far the news of the start has gone. Outside the circle, the field lines are straight and point away from A. Inside a slightly smaller circle, they point away from B. In the thin shell between the two circles, each line bends sharply to join its two parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

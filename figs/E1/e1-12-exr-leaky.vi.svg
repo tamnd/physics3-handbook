@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.27pt" height="135.49pt" viewBox="0 0 222.27 135.49">
 <!-- figure e1-12-exr-leaky from figs/E1/e1-12-exr-leaky.py, function exr_leaky; fig:mxw-exr-leaky -->
-<metadata id="m3-figure">{"name": "e1-12-exr-leaky", "source": "figs/E1/e1-12-exr-leaky.py", "function": "exr_leaky", "labels": ["fig:mxw-exr-leaky"], "sha256": "352eb30652e9cf9c8bc8ff450242623cf83fc4f75d3a2b14c8c1dc7d32090373", "alt": "A graph of the voltage across a charged capacitor against the time, from 0 to 150 minutes. The voltage falls from 9 volts along an exponential curve. A dot at 40 minutes and 3.3 volts has grey lines to the two axes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-exr-leaky", "source": "figs/E1/e1-12-exr-leaky.py", "function": "exr_leaky", "labels": ["fig:mxw-exr-leaky"], "sha256": "352eb30652e9cf9c8bc8ff450242623cf83fc4f75d3a2b14c8c1dc7d32090373", "sidecar": "0c0bf560e7ca570fac3cd7c16c85d304dc3d43f75e973cdf3a848aef3d69d646", "alt": "A graph of the voltage across a charged capacitor against the time, from 0 to 150 minutes. The voltage falls from 9 volts along an exponential curve. A dot at 40 minutes and 3.3 volts has grey lines to the two axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.4pt" height="115.14pt" viewBox="0 0 268.4 115.14">
 <!-- figure m1-08-rolling-energy-split from figs/M1/m1-08-rolling-energy-split.py, function split; fig:rolling-energy-split -->
-<metadata id="m3-figure">{"name": "m1-08-rolling-energy-split", "source": "figs/M1/m1-08-rolling-energy-split.py", "function": "split", "labels": ["fig:rolling-energy-split"], "sha256": "ba77d7f9a18a40a856fa3ef10e08c187048705f387744170c3f94209fc1074c7", "alt": "Four horizontal bars of the same length, one for each racer: the full can, the solid ball, the empty can and the ring. Each bar is the whole kinetic energy at the end of the board and is split in two parts: a dark part for the motion of the centre and a light part for the turn. The light part is 9 percent of the bar for the full can, 29 percent for the ball, 47 percent for the empty can and 50 percent for the ring."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-rolling-energy-split", "source": "figs/M1/m1-08-rolling-energy-split.py", "function": "split", "labels": ["fig:rolling-energy-split"], "sha256": "9e84efd6a88df488dff5fa97f896ae394f7e378bc6bd406c371be3a3cd833d61", "alt": "Four horizontal bars of the same length, one for each racer: the full can, the solid ball, the empty can and the ring. Each bar is the whole kinetic energy at the end of the board and is split in two parts: a dark part for the motion of the centre and a light part for the turn. The light part is 9 percent of the bar for the full can, 29 percent for the ball, 47 percent for the empty can and 50 percent for the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

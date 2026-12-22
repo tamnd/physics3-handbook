@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.57pt" height="125.62pt" viewBox="0 0 247.57 125.62">
 <!-- figure m2-12-exr-stage from figs/M2/m2-12-exr-stage.py, function stage; fig:itf-exr-stage -->
-<metadata id="m3-figure">{"name": "m2-12-exr-stage", "source": "figs/M2/m2-12-exr-stage.py", "function": "stage", "labels": ["fig:itf-exr-stage"], "sha256": "c9583362bc1216318992907dc60f43faf1c84bae247899be217f1f259fed8d17", "alt": "A plan of a hall seen from above. A stage runs along the left side, with a speaker L near its top end and a speaker R near its bottom end, 8.0 metres apart. A seat sits 20 metres to the right of the stage and 3.0 metres above the middle line of the hall. Two straight lines join the seat to the two speakers. A dashed line marks the middle line."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-exr-stage", "source": "figs/M2/m2-12-exr-stage.py", "function": "stage", "labels": ["fig:itf-exr-stage"], "sha256": "c9583362bc1216318992907dc60f43faf1c84bae247899be217f1f259fed8d17", "sidecar": "6bbf5283d0fc6d6b1652b189f6f29494a5f9effb1298b6aa09596a9d49c1c072", "alt": "A plan of a hall seen from above. A stage runs along the left side, with a speaker L near its top end and a speaker R near its bottom end, 8.0 metres apart. A seat sits 20 metres to the right of the stage and 3.0 metres above the middle line of the hall. Two straight lines join the seat to the two speakers. A dashed line marks the middle line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

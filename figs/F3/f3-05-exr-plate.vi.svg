@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.54pt" height="168.79pt" viewBox="0 0 218.54 168.79">
 <!-- figure f3-05-exr-plate from figs/F3/f3-05-exr-plate.py, function plate; fig:grd-exr-plate -->
-<metadata id="m3-figure">{"name": "f3-05-exr-plate", "source": "figs/F3/f3-05-exr-plate.py", "function": "plate", "labels": ["fig:grd-exr-plate"], "sha256": "cc0cd597b9e9dd87055b93854b52b253aaa1c43fe02792e29ab41a0932c89e3c", "alt": "A rectangle, 0.4 metres wide and 0.3 metres high, with axes x and y in metres through its centre, ticks every 0.1 metres. It is shaded in grey, darkest at the centre, where a dot marks the hot point. Thin lines of equal temperature, 0.5 degrees apart, make closed rings round the centre, longer along x than along y; some are marked 39.5, 38.5 and 37.5. A second dot sits at x = 0.10 and y = 0.10, on the line marked 38.5."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-exr-plate", "source": "figs/F3/f3-05-exr-plate.py", "function": "plate", "labels": ["fig:grd-exr-plate"], "sha256": "f148677c5b8afd50df8798780f4f80552290fa4e4762095a7747a8f11fa40aef", "sidecar": "971dc7f7ad4c604bf808272851eddf95b9c2d721d498ef291334f9592517fdd6", "alt": "A rectangle, 0.4 metres wide and 0.3 metres high, with axes x and y in metres through its centre, ticks every 0.1 metres. It is shaded in grey, darkest at the centre, where a dot marks the hot point. Thin lines of equal temperature, 0.5 degrees apart, make closed rings round the centre, longer along x than along y; some are marked 39.5, 38.5 and 37.5. A second dot sits at x = 0.10 and y = 0.10, on the line marked 38.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

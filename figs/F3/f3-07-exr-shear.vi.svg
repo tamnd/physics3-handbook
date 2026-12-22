@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="136.62pt" viewBox="0 0 183.7 136.62">
 <!-- figure f3-07-exr-shear from figs/F3/f3-07-exr-shear.py, function exr_shear; fig:lsi-exr-shear -->
-<metadata id="m3-figure">{"name": "f3-07-exr-shear", "source": "figs/F3/f3-07-exr-shear.py", "function": "exr_shear", "labels": ["fig:lsi-exr-shear"], "sha256": "ef6eabbde2192033dfe3b41fb8750f1a24139a31195c3c4be7e40995d1185550", "alt": "A river bank along the bottom of the drawing, with water that flows to the right above it. The arrows of the flow are short near the bank and longer away from it. A square loop of side 2.0 metres stands on the bank, with an arrow that shows the way round, anticlockwise."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-shear", "source": "figs/F3/f3-07-exr-shear.py", "function": "exr_shear", "labels": ["fig:lsi-exr-shear"], "sha256": "c8fb82e47a39f6e2c4ea445fe2942bf33a26062d7fd466fbcb63e28f02b66127", "sidecar": "22fa90f87f88ca5a428f878ac3183587c294ba84bc56e90e5a44859001f8c355", "alt": "A river bank along the bottom of the drawing, with water that flows to the right above it. The arrows of the flow are short near the bank and longer away from it. A square loop of side 2.0 metres stands on the bank, with an arrow that shows the way round, anticlockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

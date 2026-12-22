@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.11pt" height="122.18pt" viewBox="0 0 308.11 122.18">
 <!-- figure s14-03-exr-stop-graph from figs/S14/s14-03-exr-stop-graph.py, function stop; fig:acc-exr-stop-graph -->
-<metadata id="m3-figure">{"name": "s14-03-exr-stop-graph", "source": "figs/S14/s14-03-exr-stop-graph.py", "function": "stop", "labels": ["fig:acc-exr-stop-graph"], "sha256": "90f7097be7cbb69117c4c25da73f3e09a600be0c7282d8ab66efd7f81d55f768", "alt": "A graph of velocity v from 0 to 25 m/s against time t from 0 to 5 s. The line is flat at 20 m/s from 0 to 0.8 s and then falls in a straight line to zero at 4.8 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-stop-graph", "source": "figs/S14/s14-03-exr-stop-graph.py", "function": "stop", "labels": ["fig:acc-exr-stop-graph"], "sha256": "90f7097be7cbb69117c4c25da73f3e09a600be0c7282d8ab66efd7f81d55f768", "sidecar": "db95d95eb21c1b8f6a895d90af1ef41da98f11344b8fd9d66bfa442f5acabfd0", "alt": "A graph of velocity v from 0 to 25 m/s against time t from 0 to 5 s. The line is flat at 20 m/s from 0 to 0.8 s and then falls in a straight line to zero at 4.8 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.82pt" height="175.67pt" viewBox="0 0 363.82 175.67">
 <!-- figure m1-04-banked-curve from figs/M1/m1-04-banked-curve.py, function banked; fig:banked-curve -->
-<metadata id="m3-figure">{"name": "m1-04-banked-curve", "source": "figs/M1/m1-04-banked-curve.py", "function": "banked", "labels": ["fig:banked-curve"], "sha256": "586ff3d1a24811e152fbc917a716d0ca49a16392e3ab176b8b3ab63e30e321c0", "alt": "Three drawings of a car on a road banked at 10 degrees, seen from behind, with the centre of the curve to the left. In each, the weight points down and the normal force points away from the road at right angles to it. At 10 metres per second the friction points up the bank. At the design speed, 18.6 metres per second, there is no friction. At 25 metres per second the friction points down the bank."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-banked-curve", "source": "figs/M1/m1-04-banked-curve.py", "function": "banked", "labels": ["fig:banked-curve"], "sha256": "586ff3d1a24811e152fbc917a716d0ca49a16392e3ab176b8b3ab63e30e321c0", "sidecar": "8809197bd836c1eea13eab3071e425333eb6a2d2164cd4be5d199c48b6831850", "alt": "Three drawings of a car on a road banked at 10 degrees, seen from behind, with the centre of the curve to the left. In each, the weight points down and the normal force points away from the road at right angles to it. At 10 metres per second the friction points up the bank. At the design speed, 18.6 metres per second, there is no friction. At 25 metres per second the friction points down the bank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

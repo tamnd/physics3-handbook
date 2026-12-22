@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.32pt" height="210.01pt" viewBox="0 0 363.32 210.01">
 <!-- figure m1-08-opening-rolling-race from figs/M1/m1-08-opening-rolling-race.py, function race; fig:rolling-race-opening -->
-<metadata id="m3-figure">{"name": "m1-08-opening-rolling-race", "source": "figs/M1/m1-08-opening-rolling-race.py", "function": "race", "labels": ["fig:rolling-race-opening"], "sha256": "50f1b7745899a4ef1feaf06df213af365dd3fe31836fbac4c715fd861e2b7f80", "alt": "Four parallel boards slope down to the right, one above the other. On each a round body rolls from the top left: a full can, a solid ball, an empty can and a ring. Faint copies mark each body every 0.2 s. When the full can reaches the bottom end, the ball is close behind it, the empty can is further back, and the ring is last. The time of each racer to the end is written at the right: 1.13, 1.28, 1.48 and 1.53 s."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-opening-rolling-race", "source": "figs/M1/m1-08-opening-rolling-race.py", "function": "race", "labels": ["fig:rolling-race-opening"], "sha256": "21ec4b4e6d2f212f1a97875f62bf21ebb7205ba443afaaae8dc5f68675ca6991", "alt": "Four parallel boards slope down to the right, one above the other. On each a round body rolls from the top left: a full can, a solid ball, an empty can and a ring. Faint copies mark each body every 0.2 s. When the full can reaches the bottom end, the ball is close behind it, the empty can is further back, and the ring is last. The time of each racer to the end is written at the right: 1.13, 1.28, 1.48 and 1.53 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

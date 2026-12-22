@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.72pt" height="177.66pt" viewBox="0 0 163.72 177.66">
 <!-- figure m1-02-circular-changing-speed from figs/M1/m1-02-circular-changing-speed.py, function changing_speed; fig:circular-changing-speed -->
-<metadata id="m3-figure">{"name": "m1-02-circular-changing-speed", "source": "figs/M1/m1-02-circular-changing-speed.py", "function": "changing_speed", "labels": ["fig:circular-changing-speed"], "sha256": "c37202ff88467300ce4c9c4c5c4abbcad3def41ef605c4a18dca961270da37e3", "alt": "A circle with its centre and a body on it, up and to the right. A velocity arrow points along the circle, counterclockwise. From the body a longer grey arrow points to the centre and a shorter grey arrow points along the motion. Their sum, the acceleration a, points inward and forward, at 31 degrees from the line to the centre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-circular-changing-speed", "source": "figs/M1/m1-02-circular-changing-speed.py", "function": "changing_speed", "labels": ["fig:circular-changing-speed"], "sha256": "c37202ff88467300ce4c9c4c5c4abbcad3def41ef605c4a18dca961270da37e3", "sidecar": "bbe2bfbf47c109325c9fc7c3e8d962ddd47a0c5157666731174e4aac955e5645", "alt": "A circle with its centre and a body on it, up and to the right. A velocity arrow points along the circle, counterclockwise. From the body a longer grey arrow points to the centre and a shorter grey arrow points along the motion. Their sum, the acceleration a, points inward and forward, at 31 degrees from the line to the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

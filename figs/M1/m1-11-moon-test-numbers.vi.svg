@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.4pt" height="96.2pt" viewBox="0 0 377.4 96.2">
 <!-- figure m1-11-moon-test-numbers from figs/M1/m1-11-moon-test-numbers.py, function numbers; fig:moon-test-numbers -->
-<metadata id="m3-figure">{"name": "m1-11-moon-test-numbers", "source": "figs/M1/m1-11-moon-test-numbers.py", "function": "numbers", "labels": ["fig:moon-test-numbers"], "sha256": "4d29ceec3852a4173ee73e0fd2bdfee97d3e875e9c5d6a7c24edf00ec7546d4a", "alt": "The Earth and the Moon drawn to scale on one line: the Moon is 60.3 Earth radii from the centre of the Earth. At the ground the acceleration of free fall is 9.81 metres per second squared. At the Moon the centripetal acceleration is 0.00272 metres per second squared. The ratio of the two accelerations is about 3600, and the square of the ratio of the distances is about 3640."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-moon-test-numbers", "source": "figs/M1/m1-11-moon-test-numbers.py", "function": "numbers", "labels": ["fig:moon-test-numbers"], "sha256": "4d29ceec3852a4173ee73e0fd2bdfee97d3e875e9c5d6a7c24edf00ec7546d4a", "sidecar": "b39f58d8da3d13f2fb3b178ffb33d3f1b3e0d01e5d5d1cef191c1bb146f9d5cb", "alt": "The Earth and the Moon drawn to scale on one line: the Moon is 60.3 Earth radii from the centre of the Earth. At the ground the acceleration of free fall is 9.81 metres per second squared. At the Moon the centripetal acceleration is 0.00272 metres per second squared. The ratio of the two accelerations is about 3600, and the square of the ratio of the distances is about 3640."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

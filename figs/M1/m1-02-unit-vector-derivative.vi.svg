@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.16pt" height="190.22pt" viewBox="0 0 199.16 190.22">
 <!-- figure m1-02-unit-vector-derivative from figs/M1/m1-02-unit-vector-derivative.py, function unit_derivative; fig:unit-vector-derivative -->
-<metadata id="m3-figure">{"name": "m1-02-unit-vector-derivative", "source": "figs/M1/m1-02-unit-vector-derivative.py", "function": "unit_derivative", "labels": ["fig:unit-vector-derivative"], "sha256": "05aba6460e350777e1648cd8b69f0bf7eeaa7c3c7c05705d92a5441ae3d4d8d4", "alt": "A circle about a centre, with a body drawn at four places a quarter turn apart. At each place two short grey arrows point outward and along the circle; a longer arrow v points along the circle, counterclockwise; an arrow a points to the centre. The arrows turn with the body from place to place."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-unit-vector-derivative", "source": "figs/M1/m1-02-unit-vector-derivative.py", "function": "unit_derivative", "labels": ["fig:unit-vector-derivative"], "sha256": "05aba6460e350777e1648cd8b69f0bf7eeaa7c3c7c05705d92a5441ae3d4d8d4", "sidecar": "8401cb45eaa29973f5545d017a60f1dd725868a24963d182deed9fc6895f32a0", "alt": "A circle about a centre, with a body drawn at four places a quarter turn apart. At each place two short grey arrows point outward and along the circle; a longer arrow v points along the circle, counterclockwise; an arrow a points to the centre. The arrows turn with the body from place to place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

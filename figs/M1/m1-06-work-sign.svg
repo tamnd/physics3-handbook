@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.62pt" height="106.75pt" viewBox="0 0 349.62 106.75">
 <!-- figure m1-06-work-sign from figs/M1/m1-06-work-sign.py, function signs; fig:work-sign -->
-<metadata id="m3-figure">{"name": "m1-06-work-sign", "source": "figs/M1/m1-06-work-sign.py", "function": "signs", "labels": ["fig:work-sign"], "sha256": "2890ef9ac8708ca820bedc497c1f64d46975b0829039a9d0892c9157c09f8188", "alt": "Three blocks on a floor, each with a displacement arrow to the right. In the first a force points up and to the right; the work is positive. In the second the force points straight up; the work is zero. In the third the force points up and to the left; the work is negative."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-work-sign", "source": "figs/M1/m1-06-work-sign.py", "function": "signs", "labels": ["fig:work-sign"], "sha256": "6e2bd78f732633eb110327d47ba600e4975a33c09669b41b65e7bc59cfb4ebe3", "alt": "Three blocks on a floor, each with a displacement arrow to the right. In the first a force points up and to the right; the work is positive. In the second the force points straight up; the work is zero. In the third the force points up and to the left; the work is negative."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

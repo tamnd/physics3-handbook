@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.09pt" height="148.77pt" viewBox="0 0 374.09 148.77">
 <!-- figure m2-02-energy-log from figs/M2/m2-02-energy-log.py, function energy_log; fig:dmp-energy-log -->
-<metadata id="m3-figure">{"name": "m2-02-energy-log", "source": "figs/M2/m2-02-energy-log.py", "function": "energy_log", "labels": ["fig:dmp-energy-log"], "sha256": "86ce0aad86f187dfc2f6e68b48adb4ea80be8f07baae4e851cfb6f5d4da8c3bb", "alt": "A graph of the energy against time over six periods, on a logarithmic scale from 1 down to one hundredth. A dashed straight line falls from 1 to about 0.02. The exact energy follows it in a staircase: it drops steeply twice in each period and is flat between the drops, touching the line at each turning point. A mark at 1.59 periods shows where the energy is one over e of its start."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-energy-log", "source": "figs/M2/m2-02-energy-log.py", "function": "energy_log", "labels": ["fig:dmp-energy-log"], "sha256": "86ce0aad86f187dfc2f6e68b48adb4ea80be8f07baae4e851cfb6f5d4da8c3bb", "sidecar": "21ca1c0258c8d1331eb19ea3e5574ed1af0d0bad2e36bcd3801b907c0e2df32b", "alt": "A graph of the energy against time over six periods, on a logarithmic scale from 1 down to one hundredth. A dashed straight line falls from 1 to about 0.02. The exact energy follows it in a staircase: it drops steeply twice in each period and is flat between the drops, touching the line at each turning point. A mark at 1.59 periods shows where the energy is one over e of its start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

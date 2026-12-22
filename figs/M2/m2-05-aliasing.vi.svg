@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="109.55pt" viewBox="0 0 378.1 109.55">
 <!-- figure m2-05-aliasing from figs/M2/m2-05-aliasing.py, function aliasing; fig:chn-aliasing -->
-<metadata id="m3-figure">{"name": "m2-05-aliasing", "source": "figs/M2/m2-05-aliasing.py", "function": "aliasing", "labels": ["fig:chn-aliasing"], "sha256": "fa159163cd4c895d48648bff8a32e27239dc4c6f863c1b1640e43a728295fa8b", "alt": "Two cosine curves over nine blocks at x equals 0 to 8 a. The solid one has the wavelength 4 a, the dashed one three times shorter, 4 a over 3. Both pass through the same dots: 1, 0, minus 1, 0, 1 and so on, one at each block."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-aliasing", "source": "figs/M2/m2-05-aliasing.py", "function": "aliasing", "labels": ["fig:chn-aliasing"], "sha256": "fa159163cd4c895d48648bff8a32e27239dc4c6f863c1b1640e43a728295fa8b", "sidecar": "53216f70862c8d96b691dd5d55dbf825fda6c73e61afa5d59039bfbcd2857f34", "alt": "Two cosine curves over nine blocks at x equals 0 to 8 a. The solid one has the wavelength 4 a, the dashed one three times shorter, 4 a over 3. Both pass through the same dots: 1, 0, minus 1, 0, 1 and so on, one at each block."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

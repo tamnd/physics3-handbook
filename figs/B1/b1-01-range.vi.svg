@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.39pt" height="171.55pt" viewBox="0 0 324.39 171.55">
 <!-- figure b1-01-range from figs/B1/b1-01-range.py, function range_fig; fig:kck-range -->
-<metadata id="m3-figure">{"name": "b1-01-range", "source": "figs/B1/b1-01-range.py", "function": "range_fig", "labels": ["fig:kck-range"], "sha256": "95ffb1cf1f1da1366e1e24e092aff89571c58cb6afff23d0b02d566229f7ea25", "alt": "A graph of range in metres, from 0 to 70, against the launch angle in degrees, from 0 to 90. A dashed hump for no air peaks at 45 degrees near 64 metres. Two solid humps lie below it: one for a drag coefficient of 0.25 peaks near 41 degrees and 40 metres, and one for 0.5 peaks near 39 degrees and 30 metres. A dot marks the top of each hump."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-range", "source": "figs/B1/b1-01-range.py", "function": "range_fig", "labels": ["fig:kck-range"], "sha256": "95ffb1cf1f1da1366e1e24e092aff89571c58cb6afff23d0b02d566229f7ea25", "sidecar": "595c9f7372b37dd0bbb17f0943c7b3b2bc13ff4b24b97b40e47aa8994137bdb7", "alt": "A graph of range in metres, from 0 to 70, against the launch angle in degrees, from 0 to 90. A dashed hump for no air peaks at 45 degrees near 64 metres. Two solid humps lie below it: one for a drag coefficient of 0.25 peaks near 41 degrees and 40 metres, and one for 0.5 peaks near 39 degrees and 30 metres. A dot marks the top of each hump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

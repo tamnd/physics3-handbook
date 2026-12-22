@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="214.48pt" height="125.93pt" viewBox="0 0 214.48 125.93">
 <!-- figure m1-06-predict-two-tracks from figs/M1/m1-06-predict-two-tracks.py, function tracks; fig:predict-two-tracks -->
-<metadata id="m3-figure">{"name": "m1-06-predict-two-tracks", "source": "figs/M1/m1-06-predict-two-tracks.py", "function": "tracks", "labels": ["fig:predict-two-tracks"], "sha256": "9196a849bbec4b2b82ce0ac9b9a48b136838fe6d43af6a0b3dd6306178217834", "alt": "Two tracks start at the point A on the left and end at the point B, lower on the right. The upper track is a straight slope. The lower track drops well below it and climbs back up to B. A small block sits at A on each."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-predict-two-tracks", "source": "figs/M1/m1-06-predict-two-tracks.py", "function": "tracks", "labels": ["fig:predict-two-tracks"], "sha256": "4ee88d28941f6993ac919690572bac72ea7715d730645a02c9eaeb7d5db8990e", "sidecar": "a44360ec0c458f975205196b93e7cfc07834fde1a90fb30c3a50bfcb72a7debe", "alt": "Two tracks start at the point A on the left and end at the point B, lower on the right. The upper track is a straight slope. The lower track drops well below it and climbs back up to B. A small block sits at A on each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

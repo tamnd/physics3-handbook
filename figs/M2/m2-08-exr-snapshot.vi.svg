@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.96pt" height="96.37pt" viewBox="0 0 376.96 96.37">
 <!-- figure m2-08-exr-snapshot from figs/M2/m2-08-exr-snapshot.py, function exr_snapshot; fig:stw-exr-snapshot -->
-<metadata id="m3-figure">{"name": "m2-08-exr-snapshot", "source": "figs/M2/m2-08-exr-snapshot.py", "function": "exr_snapshot", "labels": ["fig:stw-exr-snapshot"], "sha256": "02ba23b30862824a52ed627068b91dcacd4fec73f27b3ae3ce6453c9bb88a871", "alt": "A string one metre long held at both ends, drawn at two times half a period apart. The two curves are mirror images of each other and cross the line of rest at the ends and at three points between, making four equal loops. Small ticks every 10 centimetres run along the line of rest."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-exr-snapshot", "source": "figs/M2/m2-08-exr-snapshot.py", "function": "exr_snapshot", "labels": ["fig:stw-exr-snapshot"], "sha256": "02ba23b30862824a52ed627068b91dcacd4fec73f27b3ae3ce6453c9bb88a871", "sidecar": "37c702e64b59e979dbfec3116f4fabbb90326850f2379ce90126500f44ae0e13", "alt": "A string one metre long held at both ends, drawn at two times half a period apart. The two curves are mirror images of each other and cross the line of rest at the ends and at three points between, making four equal loops. Small ticks every 10 centimetres run along the line of rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

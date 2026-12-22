@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.92pt" height="205.27pt" viewBox="0 0 216.92 205.27">
 <!-- figure m1-12-hohmann-transfer from figs/M1/m1-12-hohmann-transfer.py, function hohmann_transfer; fig:hohmann-transfer -->
-<metadata id="m3-figure">{"name": "m1-12-hohmann-transfer", "source": "figs/M1/m1-12-hohmann-transfer.py", "function": "hohmann_transfer", "labels": ["fig:hohmann-transfer"], "sha256": "0cf7084647adb0afb2408da32c459a6cb0f3e4d698c6a9ca1046f1f4e70984d0", "alt": "A dot at the centre with two circles around it, a small one and one two and a half times as large. A coloured half ellipse goes from the point P on the right of the small circle, over the top, to the point A on the left of the large circle; the other half of the ellipse is dashed. A short arrow at P points up, along the motion, and a shorter arrow at A points down, also along the motion."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-hohmann-transfer", "source": "figs/M1/m1-12-hohmann-transfer.py", "function": "hohmann_transfer", "labels": ["fig:hohmann-transfer"], "sha256": "0cf7084647adb0afb2408da32c459a6cb0f3e4d698c6a9ca1046f1f4e70984d0", "sidecar": "8da3e0f0fe611a707b0e423f871712a506a08e07d8e06eaaf1066c6647890c8b", "alt": "A dot at the centre with two circles around it, a small one and one two and a half times as large. A coloured half ellipse goes from the point P on the right of the small circle, over the top, to the point A on the left of the large circle; the other half of the ellipse is dashed. A short arrow at P points up, along the motion, and a shorter arrow at A points down, also along the motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

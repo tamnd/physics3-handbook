@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.65pt" height="154.54pt" viewBox="0 0 375.65 154.54">
 <!-- figure e1-11-solenoid from figs/E1/e1-11-solenoid.py, function solenoid; fig:lac-solenoid -->
-<metadata id="m3-figure">{"name": "e1-11-solenoid", "source": "figs/E1/e1-11-solenoid.py", "function": "solenoid", "labels": ["fig:lac-solenoid"], "sha256": "665c199ce1ce4585372a2a71776002c86bdca9ba8684fda384a0da7923c08dac", "alt": "Two panels. The first shows a coil of wire wound along a tube, with its length l and its diameter d marked. The second is a graph of the Nagaoka factor against the ratio d over l on a log scale from 0.01 to 10. The factor is close to 1 for a long thin coil and falls toward zero for a short wide coil. A dot marks the coil of the example at d over l equal to 0.2, where the factor is 0.920."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-solenoid", "source": "figs/E1/e1-11-solenoid.py", "function": "solenoid", "labels": ["fig:lac-solenoid"], "sha256": "665c199ce1ce4585372a2a71776002c86bdca9ba8684fda384a0da7923c08dac", "sidecar": "6afeb9e83ad089fdbf204b0335a24dce9e2293b14564c6e888a806de0f9765c0", "alt": "Two panels. The first shows a coil of wire wound along a tube, with its length l and its diameter d marked. The second is a graph of the Nagaoka factor against the ratio d over l on a log scale from 0.01 to 10. The factor is close to 1 for a long thin coil and falls toward zero for a short wide coil. A dot marks the coil of the example at d over l equal to 0.2, where the factor is 0.920."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

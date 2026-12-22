@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.52pt" height="164.31pt" viewBox="0 0 334.52 164.31">
 <!-- figure s14-01-car-line from figs/S14/s14-01-car-line.py, function car; fig:msr-car-line -->
-<metadata id="m3-figure">{"name": "s14-01-car-line", "source": "figs/S14/s14-01-car-line.py", "function": "car", "labels": ["fig:msr-car-line"], "sha256": "ed41eb9986c9748cb2a9b8899e432cc57ee0d826ec3ed397cd86c43b5263ec4d", "alt": "A graph of position x in metres from 0 to 2.5 against time t in seconds from 0 to 5. Four points at 1, 2, 3 and 4 seconds with short error bars lie on a straight rising line. Two hollow points on the line, at 0.5 s and 4.5 s, are joined by a dashed run of 4.0 s and a dashed rise of 2.00 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-car-line", "source": "figs/S14/s14-01-car-line.py", "function": "car", "labels": ["fig:msr-car-line"], "sha256": "ed41eb9986c9748cb2a9b8899e432cc57ee0d826ec3ed397cd86c43b5263ec4d", "sidecar": "8f5d34d4131ae9d66aee6013c5719dd7c5cc64ce8d71c102f4b368327f94f23c", "alt": "A graph of position x in metres from 0 to 2.5 against time t in seconds from 0 to 5. Four points at 1, 2, 3 and 4 seconds with short error bars lie on a straight rising line. Two hollow points on the line, at 0.5 s and 4.5 s, are joined by a dashed run of 4.0 s and a dashed rise of 2.00 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

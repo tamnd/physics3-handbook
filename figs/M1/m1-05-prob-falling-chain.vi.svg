@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="99.74pt" height="168.84pt" viewBox="0 0 99.74 168.84">
 <!-- figure m1-05-prob-falling-chain from figs/M1/m1-05-prob-falling-chain.py, function chain; fig:prob-falling-chain -->
-<metadata id="m3-figure">{"name": "m1-05-prob-falling-chain", "source": "figs/M1/m1-05-prob-falling-chain.py", "function": "chain", "labels": ["fig:prob-falling-chain"], "sha256": "681e12399ad6baf5ec55ea6ddf8c80bf3f2275c78c77831dd464579fe35e652b", "alt": "A chain falls straight down onto the pan of a scale. A length x of it already lies in a heap on the pan, and the rest of the chain, of length L minus x, falls above it at the speed v."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-falling-chain", "source": "figs/M1/m1-05-prob-falling-chain.py", "function": "chain", "labels": ["fig:prob-falling-chain"], "sha256": "681e12399ad6baf5ec55ea6ddf8c80bf3f2275c78c77831dd464579fe35e652b", "sidecar": "8c582bc6931affadf42427dd6c6a5a987d05cd848229ceec4147f09fe6108e3d", "alt": "A chain falls straight down onto the pan of a scale. A length x of it already lies in a heap on the pan, and the rest of the chain, of length L minus x, falls above it at the speed v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

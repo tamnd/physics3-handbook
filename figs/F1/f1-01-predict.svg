@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.89pt" height="44.36pt" viewBox="0 0 300.89 44.36">
 <!-- figure f1-01-predict from figs/F1/f1-01-predict.py, function predict; fig:fer-predict -->
-<metadata id="m3-figure">{"name": "f1-01-predict", "source": "figs/F1/f1-01-predict.py", "function": "predict", "labels": ["fig:fer-predict"], "sha256": "8df23c2cb4b23f0c2d3840ac119b48bf5f751302946e056533d9ebbbf9e79633", "alt": "A horizontal number line on a log scale, with long ticks at 1, 10, 100, 1000, 10 000 and 100 000, equally spaced, and short ticks for 2 to 9 times each power of ten between them. The words above the line read: number of piano tuners in the Chicago area."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-predict", "source": "figs/F1/f1-01-predict.py", "function": "predict", "labels": ["fig:fer-predict"], "sha256": "fe99d6152719a1c47ca6951d8968afd5873bcc3c38f2bc9f61da3c17026dec6a", "alt": "A horizontal number line on a log scale, with long ticks at 1, 10, 100, 1000, 10 000 and 100 000, equally spaced, and short ticks for 2 to 9 times each power of ten between them. The words above the line read: number of piano tuners in the Chicago area."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

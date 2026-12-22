@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.34pt" height="179.89pt" viewBox="0 0 307.34 179.89">
 <!-- figure m2-07-fixed-end from figs/M2/m2-07-fixed-end.py, function fixed_end; fig:trw-fixed-end -->
-<metadata id="m3-figure">{"name": "m2-07-fixed-end", "source": "figs/M2/m2-07-fixed-end.py", "function": "fixed_end", "labels": ["fig:trw-fixed-end"], "sha256": "466aed8e9b829c683a5cf5a8915eb038f0a04f96e47c155436e0d99e9620e596", "alt": "Three rows, time growing downward, of a string that ends at a wall on the right. Beyond the wall a dashed grey string carries an upside-down image pulse that moves left while the real pulse moves right. In the middle row the two overlap at the wall and the string there stays at zero. In the bottom row the real string carries the pulse upside down, moving left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-fixed-end", "source": "figs/M2/m2-07-fixed-end.py", "function": "fixed_end", "labels": ["fig:trw-fixed-end"], "sha256": "466aed8e9b829c683a5cf5a8915eb038f0a04f96e47c155436e0d99e9620e596", "sidecar": "0face9eacbd4b022d3126ed7e876c3f672ab95d344e2d5c7daffcfe47d10098c", "alt": "Three rows, time growing downward, of a string that ends at a wall on the right. Beyond the wall a dashed grey string carries an upside-down image pulse that moves left while the real pulse moves right. In the middle row the two overlap at the wall and the string there stays at zero. In the bottom row the real string carries the pulse upside down, moving left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

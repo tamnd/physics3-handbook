@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="222.03pt" height="133.27pt" viewBox="0 0 222.03 133.27">
 <!-- figure e1-12-exr-closed-plate from figs/E1/e1-12-exr-closed-plate.py, function exr_closed_plate; fig:mxw-exr-closed-plate -->
-<metadata id="m3-figure">{"name": "e1-12-exr-closed-plate", "source": "figs/E1/e1-12-exr-closed-plate.py", "function": "exr_closed_plate", "labels": ["fig:mxw-exr-closed-plate"], "sha256": "4cdc1bb6cfa1bd6b7cb4f32bef8ff875c94ef0bfcbd78a927cd473a2af6a5941", "alt": "A side view of a capacitor while a current I charges it. A dashed closed surface S holds the left plate: the wire with the current I enters it from the left, and its right side passes through the gap, where the field lines of E cross it to the right plate."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-exr-closed-plate", "source": "figs/E1/e1-12-exr-closed-plate.py", "function": "exr_closed_plate", "labels": ["fig:mxw-exr-closed-plate"], "sha256": "4cdc1bb6cfa1bd6b7cb4f32bef8ff875c94ef0bfcbd78a927cd473a2af6a5941", "sidecar": "47f1ec56ac38573bf2b1d5e9fc62869eafcdac5727066075da7054b218c6d854", "alt": "A side view of a capacitor while a current I charges it. A dashed closed surface S holds the left plate: the wire with the current I enters it from the left, and its right side passes through the gap, where the field lines of E cross it to the right plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

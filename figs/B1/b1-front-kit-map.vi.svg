@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="206.46pt" viewBox="0 0 374.68 206.46">
 <!-- figure b1-front-kit-map from figs/B1/b1-front-kit-map.py, function kit_map; fig:b1-kit-map -->
-<metadata id="m3-figure">{"name": "b1-front-kit-map", "source": "figs/B1/b1-front-kit-map.py", "function": "kit_map", "labels": ["fig:b1-kit-map"], "sha256": "8d5e9d51f6cb89acf6291b538441b4d07da63762daeeeba396dafb640e50e3fe", "alt": "A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone is used in all twelve chapters. The tape measure is used in Chapters 1, 2, 3, 5, 9 and 12, the tripod in Chapters 1, 3, 5, 8 and 10. Each of the last eight items is used in one or two chapters."}</metadata>
+<metadata id="m3-figure">{"name": "b1-front-kit-map", "source": "figs/B1/b1-front-kit-map.py", "function": "kit_map", "labels": ["fig:b1-kit-map"], "sha256": "8d5e9d51f6cb89acf6291b538441b4d07da63762daeeeba396dafb640e50e3fe", "sidecar": "e91ea34420ff967e48fa702b28d197969fd033267233f16be79fbf46e5f40fdc", "alt": "A grid with the fourteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone is used in all twelve chapters. The tape measure is used in Chapters 1, 2, 3, 5, 9 and 12, the tripod in Chapters 1, 3, 5, 8 and 10. Each of the last eight items is used in one or two chapters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.85pt" height="164.28pt" viewBox="0 0 314.85 164.28">
 <!-- figure b1-01-knuckle from figs/B1/b1-01-knuckle.py, function knuckle; fig:kck-knuckle -->
-<metadata id="m3-figure">{"name": "b1-01-knuckle", "source": "figs/B1/b1-01-knuckle.py", "function": "knuckle", "labels": ["fig:kck-knuckle"], "sha256": "24f0b729e39c8af7254664ea77c9e691bd3efaaf7b55dd72dce80f3efb33d42e", "alt": "A graph of the sideways shift in centimetres, from minus 30 to 30, against the distance along the kick in metres, from 0 to 30. Four wavy curves start at zero. Each one bends back and forth with a wavelength of about 13.5 metres while it drifts to one side or the other, and they end between about minus 25 and 25 centimetres. Vertical lines mark 13.5 and 27 metres."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-knuckle", "source": "figs/B1/b1-01-knuckle.py", "function": "knuckle", "labels": ["fig:kck-knuckle"], "sha256": "24f0b729e39c8af7254664ea77c9e691bd3efaaf7b55dd72dce80f3efb33d42e", "sidecar": "64e578a8c14fd83e8a5f54c354e722df36f319d9a12f1e7e157a7050610e0917", "alt": "A graph of the sideways shift in centimetres, from minus 30 to 30, against the distance along the kick in metres, from 0 to 30. Four wavy curves start at zero. Each one bends back and forth with a wavelength of about 13.5 metres while it drifts to one side or the other, and they end between about minus 25 and 25 centimetres. Vertical lines mark 13.5 and 27 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

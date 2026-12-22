@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="143.36pt" viewBox="0 0 373.2 143.36">
 <!-- figure m2-02-swing-peaks from figs/M2/m2-02-swing-peaks.py, function swing_peaks; fig:dmp-swing-peaks -->
-<metadata id="m3-figure">{"name": "m2-02-swing-peaks", "source": "figs/M2/m2-02-swing-peaks.py", "function": "swing_peaks", "labels": ["fig:dmp-swing-peaks"], "sha256": "93c060cb10978fd5702d2441ace07c8924acd9298a379f6061f8e3def05f6f2f", "alt": "Two graphs of the amplitude of a swing against the number of the swing, from 0 to 30. In the first, the points fall along a curve, from 1 to one half at swing 10, one quarter at swing 20 and one eighth at swing 30. In the second the vertical scale is logarithmic, and the same points lie on a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-swing-peaks", "source": "figs/M2/m2-02-swing-peaks.py", "function": "swing_peaks", "labels": ["fig:dmp-swing-peaks"], "sha256": "93c060cb10978fd5702d2441ace07c8924acd9298a379f6061f8e3def05f6f2f", "sidecar": "e697747ac5ebe35eeff23893fdddc0134a3908909b94487c0f98700af3de9197", "alt": "Two graphs of the amplitude of a swing against the number of the swing, from 0 to 30. In the first, the points fall along a curve, from 1 to one half at swing 10, one quarter at swing 20 and one eighth at swing 30. In the second the vertical scale is logarithmic, and the same points lie on a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

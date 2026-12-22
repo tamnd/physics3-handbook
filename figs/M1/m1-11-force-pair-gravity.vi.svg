@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.3pt" height="94.99pt" viewBox="0 0 278.3 94.99">
 <!-- figure m1-11-force-pair-gravity from figs/M1/m1-11-force-pair-gravity.py, function pair; fig:force-pair-gravity -->
-<metadata id="m3-figure">{"name": "m1-11-force-pair-gravity", "source": "figs/M1/m1-11-force-pair-gravity.py", "function": "pair", "labels": ["fig:force-pair-gravity"], "sha256": "59bc6137d711d81a9c043f16cf05a23cbf36d5583180ae0fc8de0436e79e7c6b", "alt": "Two balls, mass m1 on the left and the larger mass m2 on the right, a distance r apart. A unit vector r-hat points from 1 toward 2. The force of 1 on 2 acts on ball 2 and points to the left, toward ball 1. The force of 2 on 1 acts on ball 1 and points to the right, toward ball 2. The two arrows have the same length."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-force-pair-gravity", "source": "figs/M1/m1-11-force-pair-gravity.py", "function": "pair", "labels": ["fig:force-pair-gravity"], "sha256": "59bc6137d711d81a9c043f16cf05a23cbf36d5583180ae0fc8de0436e79e7c6b", "sidecar": "522db62ebd11fdf0ebede72aad815bec7cd20db14f7b8bc6d01a07fbd10de3b6", "alt": "Two balls, mass m1 on the left and the larger mass m2 on the right, a distance r apart. A unit vector r-hat points from 1 toward 2. The force of 1 on 2 acts on ball 2 and points to the left, toward ball 1. The force of 2 on 1 acts on ball 1 and points to the right, toward ball 2. The two arrows have the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.62pt" height="101.65pt" viewBox="0 0 179.62 101.65">
 <!-- figure e1-08-exr-hairpin from figs/E1/e1-08-exr-hairpin.py, function hairpin; fig:bsv-exr-hairpin -->
-<metadata id="m3-figure">{"name": "e1-08-exr-hairpin", "source": "figs/E1/e1-08-exr-hairpin.py", "function": "hairpin", "labels": ["fig:bsv-exr-hairpin"], "sha256": "59881fff8f15dc2b4ea41a63f50c025700851b4be5992d6a8b7330668172d948", "alt": "A wire bent like a hairpin: a half circle of radius R on the left round the point C, and two long straight parallel parts to the right. Arrows show the current coming in along the upper part, round the half circle, and out along the lower part."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-exr-hairpin", "source": "figs/E1/e1-08-exr-hairpin.py", "function": "hairpin", "labels": ["fig:bsv-exr-hairpin"], "sha256": "59881fff8f15dc2b4ea41a63f50c025700851b4be5992d6a8b7330668172d948", "sidecar": "68a79b6bcfb29f3254f91510d63eb60008c973d4270fe2eea6585ce2aaff6407", "alt": "A wire bent like a hairpin: a half circle of radius R on the left round the point C, and two long straight parallel parts to the right. Arrows show the current coming in along the upper part, round the half circle, and out along the lower part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

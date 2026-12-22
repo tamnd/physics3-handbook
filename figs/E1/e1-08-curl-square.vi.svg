@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.33pt" height="154.87pt" viewBox="0 0 276.33 154.87">
 <!-- figure e1-08-curl-square from figs/E1/e1-08-curl-square.py, function curlsq; fig:bsv-curl-square -->
-<metadata id="m3-figure">{"name": "e1-08-curl-square", "source": "figs/E1/e1-08-curl-square.py", "function": "curlsq", "labels": ["fig:bsv-curl-square"], "sha256": "3b30117be0703478da96b806445d9843809e5f2e3a9a9e75efddaca03fb441e3", "alt": "A square with its lower left corner at the point (x, y) and sides dx and dy, with arrows counterclockwise round it. Horizontal arrows of the field F to the right lie in rows; they grow longer upward. The bottom side is marked F_x(x, y) dx and the top side minus F_x(x, y + dy) dx. A small paddle wheel at the centre has a curved arrow clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-curl-square", "source": "figs/E1/e1-08-curl-square.py", "function": "curlsq", "labels": ["fig:bsv-curl-square"], "sha256": "3b30117be0703478da96b806445d9843809e5f2e3a9a9e75efddaca03fb441e3", "sidecar": "f3e27c43cea48aaa0094a51f5833f1900d8e9c62343a623c3b01cc80f68599c7", "alt": "A square with its lower left corner at the point (x, y) and sides dx and dy, with arrows counterclockwise round it. Horizontal arrows of the field F to the right lie in rows; they grow longer upward. The bottom side is marked F_x(x, y) dx and the top side minus F_x(x, y + dy) dx. A small paddle wheel at the centre has a curved arrow clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

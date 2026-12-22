@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.73pt" height="57.07pt" viewBox="0 0 374.73 57.07">
 <!-- figure s14-01-length-ladder from figs/S14/s14-01-length-ladder.py, function ladder; fig:msr-length-ladder -->
-<metadata id="m3-figure">{"name": "s14-01-length-ladder", "source": "figs/S14/s14-01-length-ladder.py", "function": "ladder", "labels": ["fig:msr-length-ladder"], "sha256": "ea23a22496af85b4fe533536e21980d6431b94522053dd1e54fb05fe611be729", "alt": "A horizontal axis of length on a log scale from 10 to the minus 6 metres to 10 to the 7 metres, with a tick at each power of ten. Eight dots on the axis, from left to right: bacterium, sheet of paper, fingernail, phone, person, 100 m track, marathon and Earth."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-length-ladder", "source": "figs/S14/s14-01-length-ladder.py", "function": "ladder", "labels": ["fig:msr-length-ladder"], "sha256": "ea23a22496af85b4fe533536e21980d6431b94522053dd1e54fb05fe611be729", "sidecar": "3b1ed4031f711c41cc068d0bef2bfbd134e4a57adb342aa9dd35ef0ed4921e59", "alt": "A horizontal axis of length on a log scale from 10 to the minus 6 metres to 10 to the 7 metres, with a tick at each power of ten. Eight dots on the axis, from left to right: bacterium, sheet of paper, fingernail, phone, person, 100 m track, marathon and Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

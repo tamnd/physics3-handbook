@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.62pt" height="147.95pt" viewBox="0 0 290.62 147.95">
 <!-- figure e1-02-point-field-grid from figs/E1/e1-02-point-field-grid.py, function grid; fig:efl-point-field-grid -->
-<metadata id="m3-figure">{"name": "e1-02-point-field-grid", "source": "figs/E1/e1-02-point-field-grid.py", "function": "grid", "labels": ["fig:efl-point-field-grid"], "sha256": "dfb46c55fa9c2d3f357514c51f2ae29660baeacb40f862f9d513d78bb8ca023c", "alt": "Two square grids of arrows. In the first, a positive charge sits at the centre and every arrow points straight away from it; in the second, a negative charge sits at the centre and every arrow points toward it. In both, the arrows are long near the charge and short far from it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-point-field-grid", "source": "figs/E1/e1-02-point-field-grid.py", "function": "grid", "labels": ["fig:efl-point-field-grid"], "sha256": "dfb46c55fa9c2d3f357514c51f2ae29660baeacb40f862f9d513d78bb8ca023c", "sidecar": "4015a81376a3adc329dd65e4c46d025998cc80a7226bb7a45c06ece2787ae3ac", "alt": "Two square grids of arrows. In the first, a positive charge sits at the centre and every arrow points straight away from it; in the second, a negative charge sits at the centre and every arrow points toward it. In both, the arrows are long near the charge and short far from it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

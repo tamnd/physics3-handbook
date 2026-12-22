@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.81pt" height="205.62pt" viewBox="0 0 201.81 205.62">
 <!-- figure q1-01-k-space from figs/Q1/q1-01-k-space.py, function k_space; fig:cri-k-space -->
-<metadata id="m3-figure">{"name": "q1-01-k-space", "source": "figs/Q1/q1-01-k-space.py", "function": "k_space", "labels": ["fig:cri-k-space"], "sha256": "b4e3877201aeb3cf6c5c82601f87a4efbd53b38d4c56ca91ee67461cc0ef7ca1", "alt": "The positive octant of the space of wave vectors, drawn as a square grid of points in the k x, k y plane with spacing pi over L. A quarter circle of radius K is drawn about the origin. The points inside the quarter circle are filled and those outside are open. A thin shell between K and K plus d K is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-k-space", "source": "figs/Q1/q1-01-k-space.py", "function": "k_space", "labels": ["fig:cri-k-space"], "sha256": "b4e3877201aeb3cf6c5c82601f87a4efbd53b38d4c56ca91ee67461cc0ef7ca1", "sidecar": "58a922a920830f919e5820813eb8ad495151b194023937f437d717823b4d9009", "alt": "The positive octant of the space of wave vectors, drawn as a square grid of points in the k x, k y plane with spacing pi over L. A quarter circle of radius K is drawn about the origin. The points inside the quarter circle are filled and those outside are open. A thin shell between K and K plus d K is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

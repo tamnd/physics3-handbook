@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.37pt" height="98.56pt" viewBox="0 0 377.37 98.56">
 <!-- figure f2-01-accuracy-precision from figs/F2/f2-01-accuracy-precision.py, function accuracy_precision; fig:msr-accuracy-precision -->
-<metadata id="m3-figure">{"name": "f2-01-accuracy-precision", "source": "figs/F2/f2-01-accuracy-precision.py", "function": "accuracy_precision", "labels": ["fig:msr-accuracy-precision"], "sha256": "881ec9f1b0a502748f9bc0bc0daab688331df99deafbe902dd9e025f778382f3", "alt": "Four targets, each of three rings with a cross at the centre, and ten dots on each. (a) The ten dots form a tight group at the centre. (b) They form a tight group up and to the right of the centre. (c) They are spread widely over the target, around the centre. (d) They are spread widely around a point up and to the right of the centre."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-accuracy-precision", "source": "figs/F2/f2-01-accuracy-precision.py", "function": "accuracy_precision", "labels": ["fig:msr-accuracy-precision"], "sha256": "881ec9f1b0a502748f9bc0bc0daab688331df99deafbe902dd9e025f778382f3", "sidecar": "50b6ea8caf77193265fbefe757103c19d247922e22bfbb89e76b0fcd7c59722e", "alt": "Four targets, each of three rings with a cross at the centre, and ten dots on each. (a) The ten dots form a tight group at the centre. (b) They form a tight group up and to the right of the centre. (c) They are spread widely over the target, around the centre. (d) They are spread widely around a point up and to the right of the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

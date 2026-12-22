@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="189.83pt" height="171.3pt" viewBox="0 0 189.83 171.3">
 <!-- figure m1-09-exr-l-two-points from figs/M1/m1-09-exr-l-two-points.py, function points; fig:exr-l-two-points -->
-<metadata id="m3-figure">{"name": "m1-09-exr-l-two-points", "source": "figs/M1/m1-09-exr-l-two-points.py", "function": "points", "labels": ["fig:exr-l-two-points"], "sha256": "72dced7a6136142a7a75c9034a8a1f42775e34a8069b2996ace815256633d6ec", "alt": "A grid in the x y plane from 0 to 5 metres. A ball at the point 3, 4 has a velocity arrow v that points up and to the left, with components minus 2 and 1. The line of motion is dashed. The origin O and the point A at 1, 1 are marked."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-exr-l-two-points", "source": "figs/M1/m1-09-exr-l-two-points.py", "function": "points", "labels": ["fig:exr-l-two-points"], "sha256": "f71c3271e4e6edeaa4f2e9a3ef3e4b0acc9a6b9206602db9fc632d43c2ed5515", "sidecar": "b08326521b81f2acf648514ac248546986c288279f24808a17be2730f0ff6d26", "alt": "A grid in the x y plane from 0 to 5 metres. A ball at the point 3, 4 has a velocity arrow v that points up and to the left, with components minus 2 and 1. The line of motion is dashed. The origin O and the point A at 1, 1 are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

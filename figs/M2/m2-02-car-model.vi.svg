@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="169.82pt" viewBox="0 0 363.81 169.82">
 <!-- figure m2-02-car-model from figs/M2/m2-02-car-model.py, function car_model; fig:dmp-car-model -->
-<metadata id="m3-figure">{"name": "m2-02-car-model", "source": "figs/M2/m2-02-car-model.py", "function": "car_model", "labels": ["fig:dmp-car-model"], "sha256": "7b73ff6324a68d015f1ab8b74438ba80097924663ccd322c72e5b6a8ea2297db", "alt": "Two panels. The first shows a block, a quarter of a car body, held above a wheel on the road by a coil spring and a damper side by side. The second is a graph of the displacement of the body against time from 0 to 2 seconds after it is pushed down and let go. For the real car the curve passes zero, overshoots to minus 0.37 at 0.4 seconds, and settles after one bounce. For critical damping it returns to zero without crossing."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-car-model", "source": "figs/M2/m2-02-car-model.py", "function": "car_model", "labels": ["fig:dmp-car-model"], "sha256": "7b73ff6324a68d015f1ab8b74438ba80097924663ccd322c72e5b6a8ea2297db", "sidecar": "e4f7f949203657d58abfd84e1b707793bd09cabf517f559d3b59e420c45cdce0", "alt": "Two panels. The first shows a block, a quarter of a car body, held above a wheel on the road by a coil spring and a damper side by side. The second is a graph of the displacement of the body against time from 0 to 2 seconds after it is pushed down and let go. For the real car the curve passes zero, overshoots to minus 0.37 at 0.4 seconds, and settles after one bounce. For critical damping it returns to zero without crossing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

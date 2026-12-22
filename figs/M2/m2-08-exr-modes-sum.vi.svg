@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.7pt" height="152.64pt" viewBox="0 0 268.7 152.64">
 <!-- figure m2-08-exr-modes-sum from figs/M2/m2-08-exr-modes-sum.py, function exr_modes_sum; fig:stw-exr-modes-sum -->
-<metadata id="m3-figure">{"name": "m2-08-exr-modes-sum", "source": "figs/M2/m2-08-exr-modes-sum.py", "function": "exr_modes_sum", "labels": ["fig:stw-exr-modes-sum"], "sha256": "8d650e0946579076138a2d856a89e7a1b258549caf906f93a466bd1634b1854c", "alt": "A graph of the shape of a string, from 0 to L, in millimetres. The shape rises steeply to a broad top with two humps and a dip at the middle, and falls back to zero at L. Two points are marked: 2.5 millimetres at one sixth of the length, and 2.0 millimetres at the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-exr-modes-sum", "source": "figs/M2/m2-08-exr-modes-sum.py", "function": "exr_modes_sum", "labels": ["fig:stw-exr-modes-sum"], "sha256": "8d650e0946579076138a2d856a89e7a1b258549caf906f93a466bd1634b1854c", "sidecar": "3cda38f56260cc6879c3ce4c9da638609e9b609eb69df43d4ad0a42d1c04856a", "alt": "A graph of the shape of a string, from 0 to L, in millimetres. The shape rises steeply to a broad top with two humps and a dip at the middle, and falls back to zero at L. Two points are marked: 2.5 millimetres at one sixth of the length, and 2.0 millimetres at the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

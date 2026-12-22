@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.9pt" height="178.71pt" viewBox="0 0 254.9 178.71">
 <!-- figure q1-02-hyperbola from figs/Q1/q1-02-hyperbola.py, function hyperbola; fig:fst-hyperbola -->
-<metadata id="m3-figure">{"name": "q1-02-hyperbola", "source": "figs/Q1/q1-02-hyperbola.py", "function": "hyperbola", "labels": ["fig:fst-hyperbola"], "sha256": "400b93ad3f3ea074925b6295d695b54a5f5d4e425ae82c0d0f304599e2d5d259", "alt": "A plot of the energy E against p c, both in MeV from 0 to 6. A solid curve for an electron starts at 0.511 MeV on the vertical axis, curves upward, and approaches a dashed straight line E equal to p c through the origin, labelled light. A point on the curve marks the electron of 5 MeV kinetic energy at p c 5.49 MeV and E 5.51 MeV. A short tangent near the start of the curve is labelled d E over d p equal to v."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-hyperbola", "source": "figs/Q1/q1-02-hyperbola.py", "function": "hyperbola", "labels": ["fig:fst-hyperbola"], "sha256": "809215364b979c81a0e01215f22c4d67cf2c5e479c957d521092f530234bdb0f", "alt": "A plot of the energy E against p c, both in MeV from 0 to 6. A solid curve for an electron starts at 0.511 MeV on the vertical axis, curves upward, and approaches a dashed straight line E equal to p c through the origin, labelled light. A point on the curve marks the electron of 5 MeV kinetic energy at p c 5.49 MeV and E 5.51 MeV. A short tangent near the start of the curve is labelled d E over d p equal to v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

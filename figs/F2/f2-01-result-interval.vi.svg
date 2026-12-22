@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.31pt" height="98.94pt" viewBox="0 0 317.31 98.94">
 <!-- figure f2-01-result-interval from figs/F2/f2-01-result-interval.py, function result_interval; fig:msr-result-interval -->
-<metadata id="m3-figure">{"name": "f2-01-result-interval", "source": "figs/F2/f2-01-result-interval.py", "function": "result_interval", "labels": ["fig:msr-result-interval"], "sha256": "3b386b12d56787f713db4e8b1cfe503f51caea556d1f1d46637fa165163b5934", "alt": "A line of mass from 490 g to 510 g. A dot at 500 g sits on two bars: a dark bar from 497 g to 503 g, one standard uncertainty of 3 g on each side, and a light bar from 494 g to 506 g, twice as far. Two arrows above the bars, from the dot to the left, are labelled u = 3 g and 2u = 6 g. Behind the bars a grey shading is darkest at the dot and fades away on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-result-interval", "source": "figs/F2/f2-01-result-interval.py", "function": "result_interval", "labels": ["fig:msr-result-interval"], "sha256": "3b386b12d56787f713db4e8b1cfe503f51caea556d1f1d46637fa165163b5934", "sidecar": "3452e77134789f9e95876ce4fd6607aa66a340a3976e168c677b846f51b41e62", "alt": "A line of mass from 490 g to 510 g. A dot at 500 g sits on two bars: a dark bar from 497 g to 503 g, one standard uncertainty of 3 g on each side, and a light bar from 494 g to 506 g, twice as far. Two arrows above the bars, from the dot to the left, are labelled u = 3 g and 2u = 6 g. Behind the bars a grey shading is darkest at the dot and fades away on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

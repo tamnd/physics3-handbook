@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="89.58pt" height="196.24pt" viewBox="0 0 89.58 196.24">
 <!-- figure e1-01-bead from figs/E1/e1-01-bead.py, function bead; fig:chg-bead -->
-<metadata id="m3-figure">{"name": "e1-01-bead", "source": "figs/E1/e1-01-bead.py", "function": "bead", "labels": ["fig:chg-bead"], "sha256": "7dde968cad2ab072ae8582758be67f03eb95a0aaac78c70d22560fbd0622a7b3", "alt": "A small fixed ball with charge Q at the bottom and a bead with charge q 5 cm above it. On the bead, the Coulomb force F points up and the weight mg points down, with equal lengths."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-bead", "source": "figs/E1/e1-01-bead.py", "function": "bead", "labels": ["fig:chg-bead"], "sha256": "f7fc7e20cbdab40fe522fa75e052df92aa4763f5497eea589d523215797918e5", "sidecar": "12efc757c6d3bcf79da4e0d72234144ec4d3db8cfed37d5f8184338828c52111", "alt": "A small fixed ball with charge Q at the bottom and a bead with charge q 5 cm above it. On the bead, the Coulomb force F points up and the weight mg points down, with equal lengths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

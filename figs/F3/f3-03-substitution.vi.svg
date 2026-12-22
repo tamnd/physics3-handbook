@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.34pt" height="148.45pt" viewBox="0 0 376.34 148.45">
 <!-- figure f3-03-substitution from figs/F3/f3-03-substitution.py, function sub; fig:itg-substitution -->
-<metadata id="m3-figure">{"name": "f3-03-substitution", "source": "figs/F3/f3-03-substitution.py", "function": "sub", "labels": ["fig:itg-substitution"], "sha256": "0b0adff879f1401193a3f2f2040b3f34ac7ae9b3735a7328aef080f612909647", "alt": "Two graphs. (a) One over v, in units of one over omega A, against x over A from 0 to 1. The curve starts at 1 and rises slowly, then shoots up without limit as x over A nears 1. The area under it is shaded and labelled t one quarter. (b) The same integrand in the variable theta, in units of one over omega, against theta from 0 to pi over 2: a flat line at the height 1, with a shaded rectangle under it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-substitution", "source": "figs/F3/f3-03-substitution.py", "function": "sub", "labels": ["fig:itg-substitution"], "sha256": "0b0adff879f1401193a3f2f2040b3f34ac7ae9b3735a7328aef080f612909647", "sidecar": "db6021afd6719c9d75eb8ea02cbf7424e99b880b4abe294d35d3dbd6ecd7560c", "alt": "Two graphs. (a) One over v, in units of one over omega A, against x over A from 0 to 1. The curve starts at 1 and rises slowly, then shoots up without limit as x over A nears 1. The area under it is shaded and labelled t one quarter. (b) The same integrand in the variable theta, in units of one over omega, against theta from 0 to pi over 2: a flat line at the height 1, with a shaded rectangle under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

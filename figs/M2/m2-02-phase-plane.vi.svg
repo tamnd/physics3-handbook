@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.13pt" height="179.84pt" viewBox="0 0 377.13 179.84">
 <!-- figure m2-02-phase-plane from figs/M2/m2-02-phase-plane.py, function phase_plane; fig:dmp-phase-plane -->
-<metadata id="m3-figure">{"name": "m2-02-phase-plane", "source": "figs/M2/m2-02-phase-plane.py", "function": "phase_plane", "labels": ["fig:dmp-phase-plane"], "sha256": "5b6a4e3ef82e954e7dbdd58afc196409f1a98733c4c473dbda50c099a2495096", "alt": "Two square graphs with displacement across and velocity up. In the first, a curve starts at the right on the axis and spirals clockwise into the origin, five turns or so. In the second, eight curves start on a circle; each runs quickly toward a dashed straight line through the origin with a small downward slope, and then slides slowly along it into the origin."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-phase-plane", "source": "figs/M2/m2-02-phase-plane.py", "function": "phase_plane", "labels": ["fig:dmp-phase-plane"], "sha256": "5b6a4e3ef82e954e7dbdd58afc196409f1a98733c4c473dbda50c099a2495096", "sidecar": "a0658f9c8d445cc74e1a19606d84a28fd9c43cb3c35df0346fabd3e0264a0746", "alt": "Two square graphs with displacement across and velocity up. In the first, a curve starts at the right on the axis and spirals clockwise into the origin, five turns or so. In the second, eight curves start on a circle; each runs quickly toward a dashed straight line through the origin with a small downward slope, and then slides slowly along it into the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

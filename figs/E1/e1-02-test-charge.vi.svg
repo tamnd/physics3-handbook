@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.65pt" height="124.22pt" viewBox="0 0 301.65 124.22">
 <!-- figure e1-02-test-charge from figs/E1/e1-02-test-charge.py, function test; fig:efl-test-charge -->
-<metadata id="m3-figure">{"name": "e1-02-test-charge", "source": "figs/E1/e1-02-test-charge.py", "function": "test", "labels": ["fig:efl-test-charge"], "sha256": "965a3f3d5e7a7a9dc97df481fc14f23ebbafe4685059198e22c62aac866288bb", "alt": "Two panels with a positive source charge Q on the left and a point P to its upper right. In both panels an arrow E at P points away from Q. In the first panel a positive test charge at P feels a force F along E; in the second a negative test charge feels a force F of the same size in the opposite direction."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-test-charge", "source": "figs/E1/e1-02-test-charge.py", "function": "test", "labels": ["fig:efl-test-charge"], "sha256": "965a3f3d5e7a7a9dc97df481fc14f23ebbafe4685059198e22c62aac866288bb", "sidecar": "23f5340e2c091c1863ef7a7a5271b4c20694efce49d8de5cf4e918269fa9775e", "alt": "Two panels with a positive source charge Q on the left and a point P to its upper right. In both panels an arrow E at P points away from Q. In the first panel a positive test charge at P feels a force F along E; in the second a negative test charge feels a force F of the same size in the opposite direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

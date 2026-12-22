@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="187.93pt" height="169.27pt" viewBox="0 0 187.93 169.27">
 <!-- figure m2-07-exr-sphere from figs/M2/m2-07-exr-sphere.py, function sphere; fig:trw-exr-sphere -->
-<metadata id="m3-figure">{"name": "m2-07-exr-sphere", "source": "figs/M2/m2-07-exr-sphere.py", "function": "sphere", "labels": ["fig:trw-exr-sphere"], "sha256": "c26463146457d6a5bd4a264ca67f61ce6a1b24686db3ace3d3f5e8f251a72dbb", "alt": "A dot, the source, at the centre of two circles, one of radius r and one of radius 2 r. Two straight lines from the source open to the right at a small angle. They cut a short arc from the small circle, marked A, and an arc twice as long from the large circle, marked 4 A."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-exr-sphere", "source": "figs/M2/m2-07-exr-sphere.py", "function": "sphere", "labels": ["fig:trw-exr-sphere"], "sha256": "c26463146457d6a5bd4a264ca67f61ce6a1b24686db3ace3d3f5e8f251a72dbb", "sidecar": "a5e32ec7e53ce8551ad1201b1efaf8ab4c90c65828c98eb091315dd914b824e0", "alt": "A dot, the source, at the centre of two circles, one of radius r and one of radius 2 r. Two straight lines from the source open to the right at a small angle. They cut a short arc from the small circle, marked A, and an arc twice as long from the large circle, marked 4 A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

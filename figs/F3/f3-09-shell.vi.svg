@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.57pt" height="135.51pt" viewBox="0 0 256.57 135.51">
 <!-- figure f3-09-shell from figs/F3/f3-09-shell.py, function shell; fig:crv-shell -->
-<metadata id="m3-figure">{"name": "f3-09-shell", "source": "figs/F3/f3-09-shell.py", "function": "shell", "labels": ["fig:crv-shell"], "sha256": "a46579ae742720b2cafa060790557660abe1830a7b7660f3ff8375395b0db750", "alt": "A graph of temperature against the radius from 10 to 15 cm. A dashed straight line goes from 90 degrees Celsius at 10 cm to 20 degrees at 15 cm: a flat wall. The curve for the shell joins the same two ends but sags below the line: it falls fast near 10 cm and slowly near 15 cm. At the middle, 12.5 cm, a dotted line marks 48 degrees on the curve and 55 degrees on the line."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-shell", "source": "figs/F3/f3-09-shell.py", "function": "shell", "labels": ["fig:crv-shell"], "sha256": "a46579ae742720b2cafa060790557660abe1830a7b7660f3ff8375395b0db750", "sidecar": "f0937d7a2819d61ccca20ef63bede92de8985b7065c7bd4c51507d47dd2371a6", "alt": "A graph of temperature against the radius from 10 to 15 cm. A dashed straight line goes from 90 degrees Celsius at 10 cm to 20 degrees at 15 cm: a flat wall. The curve for the shell joins the same two ends but sags below the line: it falls fast near 10 cm and slowly near 15 cm. At the middle, 12.5 cm, a dotted line marks 48 degrees on the curve and 55 degrees on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

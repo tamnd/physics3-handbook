@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.46pt" height="32.82pt" viewBox="0 0 376.46 32.82">
 <!-- figure f1-01-exr-log-axis from figs/F1/f1-01-exr-log-axis.py, function log_axis; fig:fer-exr-log-axis -->
-<metadata id="m3-figure">{"name": "f1-01-exr-log-axis", "source": "figs/F1/f1-01-exr-log-axis.py", "function": "log_axis", "labels": ["fig:fer-exr-log-axis"], "sha256": "3a81334aad69982bb6b5d9042a9b462947f644966d8cf287d1880b4ad29b65b2", "alt": "A horizontal number line on a log scale, with long ticks at 1, 10, 100, 1000, 10 000 and 100 000, equally spaced, and short ticks for 2 to 9 times each power of ten. Four dots are marked on the line with the letters A, B, C and D above them: A between 1 and 10, about half the way; B and C close together between 100 and 1000, C to the left of B; and D between 10 000 and 100 000, past the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-exr-log-axis", "source": "figs/F1/f1-01-exr-log-axis.py", "function": "log_axis", "labels": ["fig:fer-exr-log-axis"], "sha256": "a97e3b139a22d4df04a3ff69d42fe37cebf6ffafae81ae6a983dc4bcf747957f", "sidecar": "7f3080a927abe9bf0ec1ae55211e571339f497426d0edd3d045ccdb61e74047b", "alt": "A horizontal number line on a log scale, with long ticks at 1, 10, 100, 1000, 10 000 and 100 000, equally spaced, and short ticks for 2 to 9 times each power of ten. Four dots are marked on the line with the letters A, B, C and D above them: A between 1 and 10, about half the way; B and C close together between 100 and 1000, C to the left of B; and D between 10 000 and 100 000, past the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

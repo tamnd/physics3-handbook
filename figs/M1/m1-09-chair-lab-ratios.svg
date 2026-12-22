@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.96pt" height="164.4pt" viewBox="0 0 334.96 164.4">
 <!-- figure m1-09-chair-lab-ratios from figs/M1/m1-09-chair-lab-ratios.py, function ratios; fig:chair-lab-ratios -->
-<metadata id="m3-figure">{"name": "m1-09-chair-lab-ratios", "source": "figs/M1/m1-09-chair-lab-ratios.py", "function": "ratios", "labels": ["fig:chair-lab-ratios"], "sha256": "d702fef4a542ae905bb89e115c93f17fefcca5e5836feaecea62ff2c8ebbb4f4", "alt": "A simulated record, not a measurement. A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots of A lie near 1.71, those of B near 2.33, and those of C near 1.92. Beside each group a larger point with a short error bar gives the mean. A thin shaded band across group C, from 1.916 to 1.934, is the prediction made from runs A and B; the three dots of C lie in it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-chair-lab-ratios", "source": "figs/M1/m1-09-chair-lab-ratios.py", "function": "ratios", "labels": ["fig:chair-lab-ratios"], "sha256": "4d2fc858f53d7dd8569e40c3a3a482b8a73480d4041d3775bf0f41177f415e82", "alt": "A simulated record, not a measurement. A graph of the ratio k for nine runs in three groups, A, B and C, on a scale from 1.6 to 2.4. The three dots of A lie near 1.71, those of B near 2.33, and those of C near 1.92. Beside each group a larger point with a short error bar gives the mean. A thin shaded band across group C, from 1.916 to 1.934, is the prediction made from runs A and B; the three dots of C lie in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

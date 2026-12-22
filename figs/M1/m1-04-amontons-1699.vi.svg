@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="143.58pt" viewBox="0 0 377.57 143.58">
 <!-- figure m1-04-amontons-1699 from figs/M1/m1-04-amontons-1699.py, function amontons; fig:amontons-1699 -->
-<metadata id="m3-figure">{"name": "m1-04-amontons-1699", "source": "figs/M1/m1-04-amontons-1699.py", "function": "amontons", "labels": ["fig:amontons-1699"], "sha256": "e4c600116a52819b60c960cf22bad644c2ea85cd65982a0dd5807e1c3ed9eae9", "alt": "A schematic in two panels. In each, a level board with a pulley at its right end; a block on the board is tied to a string that runs over the pulley to a hanging weight. On the left the block lies on its large face, on the right on its narrow face. The hanging weights are the same, and the friction arrows on the two blocks are the same length."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-amontons-1699", "source": "figs/M1/m1-04-amontons-1699.py", "function": "amontons", "labels": ["fig:amontons-1699"], "sha256": "e4c600116a52819b60c960cf22bad644c2ea85cd65982a0dd5807e1c3ed9eae9", "sidecar": "977671701f4f550cc169cbd325bd081d7be788e1a32e3ecdaa81840a0b47f8df", "alt": "A schematic in two panels. In each, a level board with a pulley at its right end; a block on the board is tied to a string that runs over the pulley to a hanging weight. On the left the block lies on its large face, on the right on its narrow face. The hanging weights are the same, and the friction arrows on the two blocks are the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

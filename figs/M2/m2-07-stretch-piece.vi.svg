@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.1pt" height="112.1pt" viewBox="0 0 201.1 112.1">
 <!-- figure m2-07-stretch-piece from figs/M2/m2-07-stretch-piece.py, function stretch; fig:trw-stretch-piece -->
-<metadata id="m3-figure">{"name": "m2-07-stretch-piece", "source": "figs/M2/m2-07-stretch-piece.py", "function": "stretch", "labels": ["fig:trw-stretch-piece"], "sha256": "91fcf740a5b12382c0e6441e97600eb592f84c6b3c76782ad0444a63b5b3a23e", "alt": "A short horizontal piece of string of length d x, and above it the same piece tilted so that its right end is higher by d y. The tilted piece is the long side of a right triangle with sides d x and d y. Two arrows of the tension pull on its ends along the string."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-stretch-piece", "source": "figs/M2/m2-07-stretch-piece.py", "function": "stretch", "labels": ["fig:trw-stretch-piece"], "sha256": "91fcf740a5b12382c0e6441e97600eb592f84c6b3c76782ad0444a63b5b3a23e", "sidecar": "df980d2e2f53dabf9dbadee516abb3114e89f530fcd9d54b78d1fba135b7d1ed", "alt": "A short horizontal piece of string of length d x, and above it the same piece tilted so that its right end is higher by d y. The tilted piece is the long side of a right triangle with sides d x and d y. Two arrows of the tension pull on its ends along the string."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

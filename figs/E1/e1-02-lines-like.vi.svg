@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure e1-02-lines-like from figs/E1/e1-02-lines-like.py, function like; fig:efl-lines-like -->
-<metadata id="m3-figure">{"name": "e1-02-lines-like", "source": "figs/E1/e1-02-lines-like.py", "function": "like", "labels": ["fig:efl-lines-like"], "sha256": "9c37e558be3359951380f79b2fd1e9fe46ebedaad03c77d236a6911eefc55801", "alt": "The field lines of two equal positive charges side by side. Each charge sends out lines in all directions. The lines between the charges bend away from each other, and no line goes from one charge to the other. A point midway between the charges marks where the field is zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-lines-like", "source": "figs/E1/e1-02-lines-like.py", "function": "like", "labels": ["fig:efl-lines-like"], "sha256": "9c37e558be3359951380f79b2fd1e9fe46ebedaad03c77d236a6911eefc55801", "sidecar": "465a8c222cf1e74cf9bf13f1d483cd58619ae9c0b30913733398561511821284", "alt": "The field lines of two equal positive charges side by side. Each charge sends out lines in all directions. The lines between the charges bend away from each other, and no line goes from one charge to the other. A point midway between the charges marks where the field is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

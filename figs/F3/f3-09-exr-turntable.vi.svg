@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="166.58pt" height="162.07pt" viewBox="0 0 166.58 162.07">
 <!-- figure f3-09-exr-turntable from figs/F3/f3-09-exr-turntable.py, function exr_turntable; fig:crv-exr-turntable -->
-<metadata id="m3-figure">{"name": "f3-09-exr-turntable", "source": "figs/F3/f3-09-exr-turntable.py", "function": "exr_turntable", "labels": ["fig:crv-exr-turntable"], "sha256": "dd1faa88faa7a0a4b718ce4ac5ff265ac6a20c9521084ae2da5f6c55ef0cc072", "alt": "A round platform seen from above, with a curved arrow outside its rim showing that it turns counterclockwise at the rate omega. A dashed line runs straight from the centre to the rim. A dot on the line, two thirds of the way out, is the child, at the distance r from the centre, and an arrow r dot along the line shows her walking outward."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-exr-turntable", "source": "figs/F3/f3-09-exr-turntable.py", "function": "exr_turntable", "labels": ["fig:crv-exr-turntable"], "sha256": "3f5e903fe1d16adfb516ad2d791dde0f9aadda90ec363fce4431f4f4ad808e5f", "sidecar": "12878a536d8b6297e72bacfd718d29b7af3db204597c5fd689976fdcc2dd36e9", "alt": "A round platform seen from above, with a curved arrow outside its rim showing that it turns counterclockwise at the rate omega. A dashed line runs straight from the centre to the rim. A dot on the line, two thirds of the way out, is the child, at the distance r from the centre, and an arrow r dot along the line shows her walking outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

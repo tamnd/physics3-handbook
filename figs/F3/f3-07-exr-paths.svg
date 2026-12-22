@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.5pt" height="129.53pt" viewBox="0 0 212.5 129.53">
 <!-- figure f3-07-exr-paths from figs/F3/f3-07-exr-paths.py, function exr_paths; fig:lsi-exr-paths -->
-<metadata id="m3-figure">{"name": "f3-07-exr-paths", "source": "figs/F3/f3-07-exr-paths.py", "function": "exr_paths", "labels": ["fig:lsi-exr-paths"], "sha256": "894a9164c524174671d91645415d4adaf7a8e3d61694c96d9fafa14b4e5b7ca5", "alt": "A plane with a field of grey arrows that turn clockwise round the origin. The straight path C1 runs from the origin O to the point P at x equal to 2 and y equal to 1. The path C2 runs along the x axis to x equal to 2 and then up to P. The closed loop C3 goes round the rectangle with the corners O, (2, 0), P and (0, 1), anticlockwise."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-paths", "source": "figs/F3/f3-07-exr-paths.py", "function": "exr_paths", "labels": ["fig:lsi-exr-paths"], "sha256": "c535795fee17597e37329ad05fdb9dc675be36251b240cbc9da936e0c466d4db", "alt": "A plane with a field of grey arrows that turn clockwise round the origin. The straight path C1 runs from the origin O to the point P at x equal to 2 and y equal to 1. The path C2 runs along the x axis to x equal to 2 and then up to P. The closed loop C3 goes round the rectangle with the corners O, (2, 0), P and (0, 1), anticlockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

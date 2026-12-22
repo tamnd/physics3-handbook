@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.99pt" height="155.45pt" viewBox="0 0 370.99 155.45">
 <!-- figure e1-08-solenoid from figs/E1/e1-08-solenoid.py, function solenoid; fig:bsv-solenoid -->
-<metadata id="m3-figure">{"name": "e1-08-solenoid", "source": "figs/E1/e1-08-solenoid.py", "function": "solenoid", "labels": ["fig:bsv-solenoid"], "sha256": "b86566913381d406b9263d957e79f92df8196ff27d3ee2ad1fd1e1702d248db1", "alt": "(a) A long solenoid cut along its axis: a row of dots above the axis and a row of crosses below it, for the turns. Field lines run straight and evenly spaced along the inside, leave one end, spread wide outside and come back to the other end. (b) The middle part of a long solenoid with a rectangle abcd: the side ab lies inside along the field, the side cd lies outside above the row of turns, and the sides bc and da cross the turns."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-solenoid", "source": "figs/E1/e1-08-solenoid.py", "function": "solenoid", "labels": ["fig:bsv-solenoid"], "sha256": "b86566913381d406b9263d957e79f92df8196ff27d3ee2ad1fd1e1702d248db1", "sidecar": "9b68b9a2405a03a0de4d9ac21a7c91c9cd574c5652260fdc14b905e21e177b57", "alt": "(a) A long solenoid cut along its axis: a row of dots above the axis and a row of crosses below it, for the turns. Field lines run straight and evenly spaced along the inside, leave one end, spread wide outside and come back to the other end. (b) The middle part of a long solenoid with a rectangle abcd: the side ab lies inside along the field, the side cd lies outside above the row of turns, and the sides bc and da cross the turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.04pt" height="165.22pt" viewBox="0 0 302.04 165.22">
 <!-- figure q1-01-lenard from figs/Q1/q1-01-lenard.py, function lenard; fig:cri-lenard -->
-<metadata id="m3-figure">{"name": "q1-01-lenard", "source": "figs/Q1/q1-01-lenard.py", "function": "lenard", "labels": ["fig:cri-lenard"], "sha256": "648c81594b51df1c094578bbcf2eea33a137f64f04170e410373fc75d98f9a08", "alt": "A sketch of a glass vacuum tube. Light enters from the left through a quartz window and falls on a metal plate. Electrons leave the plate and fly to a collector on the right. A battery with a variable voltage V and a current meter are connected between the plate and the collector, with the collector negative, so that the voltage slows the electrons."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-lenard", "source": "figs/Q1/q1-01-lenard.py", "function": "lenard", "labels": ["fig:cri-lenard"], "sha256": "648c81594b51df1c094578bbcf2eea33a137f64f04170e410373fc75d98f9a08", "sidecar": "36e4fb1a988b2cce89857371cec514ffb83e4c956b5d519866fcd5e8dd7dd72a", "alt": "A sketch of a glass vacuum tube. Light enters from the left through a quartz window and falls on a metal plate. Electrons leave the plate and fly to a collector on the right. A battery with a variable voltage V and a current meter are connected between the plate and the collector, with the collector negative, so that the voltage slows the electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

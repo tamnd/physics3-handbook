@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.59pt" height="154.54pt" viewBox="0 0 176.59 154.54">
 <!-- figure q1-01-cavity-waves from figs/Q1/q1-01-cavity-waves.py, function cavity_waves; fig:cri-cavity-waves -->
-<metadata id="m3-figure">{"name": "q1-01-cavity-waves", "source": "figs/Q1/q1-01-cavity-waves.py", "function": "cavity_waves", "labels": ["fig:cri-cavity-waves"], "sha256": "91f80e4ba6e81f545b9195446568acfd0c3911c730a05a714427327e5ffc00da", "alt": "A box of width L drawn as two vertical walls. Between the walls three standing waves, one above the other: one half wavelength, two half wavelengths and three half wavelengths fit between the walls. Each wave is zero at both walls. Labels give n equals 1, 2 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-cavity-waves", "source": "figs/Q1/q1-01-cavity-waves.py", "function": "cavity_waves", "labels": ["fig:cri-cavity-waves"], "sha256": "91f80e4ba6e81f545b9195446568acfd0c3911c730a05a714427327e5ffc00da", "sidecar": "2bfa5b1b8e2e54ec9d0a82057cb2174d53f3760989af553facbd8d41f7f8753d", "alt": "A box of width L drawn as two vertical walls. Between the walls three standing waves, one above the other: one half wavelength, two half wavelengths and three half wavelengths fit between the walls. Each wave is zero at both walls. Labels give n equals 1, 2 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

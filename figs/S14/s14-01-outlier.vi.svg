@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.52pt" height="164.31pt" viewBox="0 0 334.52 164.31">
 <!-- figure s14-01-outlier from figs/S14/s14-01-outlier.py, function outlier; fig:msr-outlier -->
-<metadata id="m3-figure">{"name": "s14-01-outlier", "source": "figs/S14/s14-01-outlier.py", "function": "outlier", "labels": ["fig:msr-outlier"], "sha256": "681dc6fdd1950bae8552492374467a5a287f2b053028a832369c35ff38c424cc", "alt": "A graph of position x in metres from 0 to 2.5 against time t in seconds from 0 to 5. Three points with short error bars lie on a straight rising line. The point at 3 seconds is far above the line. A hollow point at 3 seconds sits on the line and is marked 'measured again'."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-outlier", "source": "figs/S14/s14-01-outlier.py", "function": "outlier", "labels": ["fig:msr-outlier"], "sha256": "681dc6fdd1950bae8552492374467a5a287f2b053028a832369c35ff38c424cc", "sidecar": "f623143761d7939e4f70407843ec0df0d505a6e6db7757356bad45c9acc6c6fb", "alt": "A graph of position x in metres from 0 to 2.5 against time t in seconds from 0 to 5. Three points with short error bars lie on a straight rising line. The point at 3 seconds is far above the line. A hollow point at 3 seconds sits on the line and is marked 'measured again'."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

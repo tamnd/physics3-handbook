@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.89pt" height="142.05pt" viewBox="0 0 281.89 142.05">
 <!-- figure m1-11-earth-moon-pair from figs/M1/m1-11-earth-moon-pair.py, function pair; fig:earth-moon-pair -->
-<metadata id="m3-figure">{"name": "m1-11-earth-moon-pair", "source": "figs/M1/m1-11-earth-moon-pair.py", "function": "pair", "labels": ["fig:earth-moon-pair"], "sha256": "ddfb5fd64b2aef5cd269abb16ae855a8de75eee6e04908734e554a6fb6b29f95", "alt": "Two rows, each with the Earth on the left and the smaller Moon on the right. (a) Wrong: a long arrow on the Moon toward the Earth and a short arrow on the Earth toward the Moon. (b) Right: the two arrows F have the same length. Under the Moon its acceleration is 2.70 times 10 to the minus 3 metres per second squared, and under the Earth 3.32 times 10 to the minus 5, 81 times less."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-earth-moon-pair", "source": "figs/M1/m1-11-earth-moon-pair.py", "function": "pair", "labels": ["fig:earth-moon-pair"], "sha256": "ddfb5fd64b2aef5cd269abb16ae855a8de75eee6e04908734e554a6fb6b29f95", "sidecar": "5003fb7e1fc786fc734aaa2bbcbd97244ef0e9b4fe53434ba8ee32f90f87d918", "alt": "Two rows, each with the Earth on the left and the smaller Moon on the right. (a) Wrong: a long arrow on the Moon toward the Earth and a short arrow on the Earth toward the Moon. (b) Right: the two arrows F have the same length. Under the Moon its acceleration is 2.70 times 10 to the minus 3 metres per second squared, and under the Earth 3.32 times 10 to the minus 5, 81 times less."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

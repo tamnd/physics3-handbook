@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.2pt" height="146.88pt" viewBox="0 0 295.2 146.88">
 <!-- figure m1-08-flywheel-energy from figs/M1/m1-08-flywheel-energy.py, function flywheel; fig:flywheel-energy -->
-<metadata id="m3-figure">{"name": "m1-08-flywheel-energy", "source": "figs/M1/m1-08-flywheel-energy.py", "function": "flywheel", "labels": ["fig:flywheel-energy"], "sha256": "fc2ff8075c41d4ca2508aa0cde6f8896d301770aeacb873e8c451c24d68ccba6", "alt": "A graph of kinetic energy in megajoules against the rate of turn omega in radians per second, from 0 to 380. Three curves of three wheels of 100 kg and radius 0.50 m rise as parabolas from zero. The ring is the steepest and reaches 1.23 MJ at 314 rad per second, which is 3000 rpm. The uniform disc reaches 0.62 MJ there, a dot marks it. The disc with a heavy hub is the lowest, at 0.28 MJ."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-flywheel-energy", "source": "figs/M1/m1-08-flywheel-energy.py", "function": "flywheel", "labels": ["fig:flywheel-energy"], "sha256": "286bc673b851dc615648b50de4a73b4ea352eaae466fb1e4e0a28b0bf23fb6f6", "alt": "A graph of kinetic energy in megajoules against the rate of turn omega in radians per second, from 0 to 380. Three curves of three wheels of 100 kg and radius 0.50 m rise as parabolas from zero. The ring is the steepest and reaches 1.23 MJ at 314 rad per second, which is 3000 rpm. The uniform disc reaches 0.62 MJ there, a dot marks it. The disc with a heavy hub is the lowest, at 0.28 MJ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

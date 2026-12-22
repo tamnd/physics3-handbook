@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.76pt" height="140.47pt" viewBox="0 0 353.76 140.47">
 <!-- figure e1-09-rod-solenoid from figs/E1/e1-09-rod-solenoid.py, function rodsol; fig:mmt-rod-solenoid -->
-<metadata id="m3-figure">{"name": "e1-09-rod-solenoid", "source": "figs/E1/e1-09-rod-solenoid.py", "function": "rodsol", "labels": ["fig:mmt-rod-solenoid"], "sha256": "bdcb243614b50308d09e090bfe3a9202d28b47e1f32ee988c10b329df31ba22c", "alt": "A long coil cut along its axis, with an iron rod inside. Above the rod the wires carry current out of the page, below it into the page. On the surface of the rod there is a second row of current marks in the accent colour, in the same sense: the bound current. Inside the rod three arrows point to the right: a short one, H, a long one, M, and the longest, B. A note says that the arrows are not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-rod-solenoid", "source": "figs/E1/e1-09-rod-solenoid.py", "function": "rodsol", "labels": ["fig:mmt-rod-solenoid"], "sha256": "bdcb243614b50308d09e090bfe3a9202d28b47e1f32ee988c10b329df31ba22c", "sidecar": "534f3080d6f7bc53c97173a337e8344cf8a8a96e9ad07e5be1995ca46e6341b1", "alt": "A long coil cut along its axis, with an iron rod inside. Above the rod the wires carry current out of the page, below it into the page. On the surface of the rod there is a second row of current marks in the accent colour, in the same sense: the bound current. Inside the rod three arrows point to the right: a short one, H, a long one, M, and the longest, B. A note says that the arrows are not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

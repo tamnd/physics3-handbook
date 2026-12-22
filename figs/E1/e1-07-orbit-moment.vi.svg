@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.84pt" height="156.65pt" viewBox="0 0 179.84 156.65">
 <!-- figure e1-07-orbit-moment from figs/E1/e1-07-orbit-moment.py, function orbit_moment; fig:mag-orbit-moment -->
-<metadata id="m3-figure">{"name": "e1-07-orbit-moment", "source": "figs/E1/e1-07-orbit-moment.py", "function": "orbit_moment", "labels": ["fig:mag-orbit-moment"], "sha256": "729df7f4e07b37c0b86153243078865a48d7e044dd503bb194fc585530cd1c3d", "alt": "A circle in a horizontal plane, drawn in perspective as an ellipse, with a small negative charge, the electron, on its front. An arrow v along the circle shows that the electron goes round anticlockwise seen from above. An arrow I on the far side of the circle shows that the current goes the other way. From the centre, an arrow L points up and an arrow m points down."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-orbit-moment", "source": "figs/E1/e1-07-orbit-moment.py", "function": "orbit_moment", "labels": ["fig:mag-orbit-moment"], "sha256": "729df7f4e07b37c0b86153243078865a48d7e044dd503bb194fc585530cd1c3d", "sidecar": "0ecd30d213d77a8c41b7f8a7116d5ca7331a0aeafb5d0edb89809a230e7f26ad", "alt": "A circle in a horizontal plane, drawn in perspective as an ellipse, with a small negative charge, the electron, on its front. An arrow v along the circle shows that the electron goes round anticlockwise seen from above. An arrow I on the far side of the circle shows that the current goes the other way. From the centre, an arrow L points up and an arrow m points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.71pt" height="119.2pt" viewBox="0 0 376.71 119.2">
 <!-- figure m2-06-snapshot-history from figs/M2/m2-06-snapshot-history.py, function snapshot_history; fig:weq-snapshot-history -->
-<metadata id="m3-figure">{"name": "m2-06-snapshot-history", "source": "figs/M2/m2-06-snapshot-history.py", "function": "snapshot_history", "labels": ["fig:weq-snapshot-history"], "sha256": "382d1065052e9ab80a18f4ecc17a41279db63d2d51baa6caa9c98ac171d51b76", "alt": "(a) A cosine wave against x at one time. An arrow labelled v shows that the shape moves to the right. A double arrow from one crest to the next is the wavelength lambda, and a double arrow from the middle line down to a trough is the amplitude A. (b) The motion of one point of the string against time, a cosine. A double arrow from one crest to the next is the period T."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-snapshot-history", "source": "figs/M2/m2-06-snapshot-history.py", "function": "snapshot_history", "labels": ["fig:weq-snapshot-history"], "sha256": "382d1065052e9ab80a18f4ecc17a41279db63d2d51baa6caa9c98ac171d51b76", "sidecar": "0295a64a935c6d942a09a843bceb772c8acb682603d6b2e713e6decaaca34826", "alt": "(a) A cosine wave against x at one time. An arrow labelled v shows that the shape moves to the right. A double arrow from one crest to the next is the wavelength lambda, and a double arrow from the middle line down to a trough is the amplitude A. (b) The motion of one point of the string against time, a cosine. A double arrow from one crest to the next is the period T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

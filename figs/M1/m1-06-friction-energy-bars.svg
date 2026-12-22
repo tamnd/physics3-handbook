@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341pt" height="198.94pt" viewBox="0 0 341 198.94">
 <!-- figure m1-06-friction-energy-bars from figs/M1/m1-06-friction-energy-bars.py, function fric; fig:friction-energy-bars -->
-<metadata id="m3-figure">{"name": "m1-06-friction-energy-bars", "source": "figs/M1/m1-06-friction-energy-bars.py", "function": "fric", "labels": ["fig:friction-energy-bars"], "sha256": "37ed01e7c1c0f012bf57ceac02b54fefc662e3c29f0d2c2e0e385721da3c87ad", "alt": "Top: a ramp at 30 degrees, 1 metre high, meets a level floor. A box is drawn at four places, numbered 1 to 4: at the top of the ramp, at its foot, half way along the floor, and where it stops, about 2.3 metres from the foot. Bottom: four groups of three bars, K, U and E_int, one group for each place. At 1 all the energy is U, at 2 it is shared between K and E_int, at 4 all of it is E_int. A dashed line at 19.6 joules runs over the groups."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-friction-energy-bars", "source": "figs/M1/m1-06-friction-energy-bars.py", "function": "fric", "labels": ["fig:friction-energy-bars"], "sha256": "4211a843a98e527946851238a60eee9fbd6e648a42c70d8932255809d6f05176", "alt": "Top: a ramp at 30 degrees, 1 metre high, meets a level floor. A box is drawn at four places, numbered 1 to 4: at the top of the ramp, at its foot, half way along the floor, and where it stops, about 2.3 metres from the foot. Bottom: four groups of three bars, K, U and E_int, one group for each place. At 1 all the energy is U, at 2 it is shared between K and E_int, at 4 all of it is E_int. A dashed line at 19.6 joules runs over the groups."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

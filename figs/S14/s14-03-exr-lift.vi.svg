@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.96pt" height="144.33pt" viewBox="0 0 323.96 144.33">
 <!-- figure s14-03-exr-lift from figs/S14/s14-03-exr-lift.py, function lift; fig:acc-exr-lift -->
-<metadata id="m3-figure">{"name": "s14-03-exr-lift", "source": "figs/S14/s14-03-exr-lift.py", "function": "lift", "labels": ["fig:acc-exr-lift"], "sha256": "eeb4656c90ec05e17ebe6dbd2cf9ac7d599dd658a978b9557d833ba615447e67", "alt": "A graph of velocity v from -3 to 3 m/s against time t from 0 to 18 s, with the time axis across the middle and a grid. The line rises from 0 to 2 m/s at 2 s, stays at 2 m/s to 8 s, falls to 0 at 10 s, stays at 0 to 12 s, falls to -2 m/s at 14 s, stays at -2 m/s to 16 s, and rises to 0 at 18 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-lift", "source": "figs/S14/s14-03-exr-lift.py", "function": "lift", "labels": ["fig:acc-exr-lift"], "sha256": "eeb4656c90ec05e17ebe6dbd2cf9ac7d599dd658a978b9557d833ba615447e67", "sidecar": "5276c292acef73f973ef7c488542a035c99aeeecb66548d680423850a1a029dc", "alt": "A graph of velocity v from -3 to 3 m/s against time t from 0 to 18 s, with the time axis across the middle and a grid. The line rises from 0 to 2 m/s at 2 s, stays at 2 m/s to 8 s, falls to 0 at 10 s, stays at 0 to 12 s, falls to -2 m/s at 14 s, stays at -2 m/s to 16 s, and rises to 0 at 18 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

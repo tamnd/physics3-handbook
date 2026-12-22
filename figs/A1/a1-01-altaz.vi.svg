@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.02pt" height="201.26pt" viewBox="0 0 290.02 201.26">
 <!-- figure a1-01-altaz from figs/A1/a1-01-altaz.py, function altaz; fig:sky-altaz -->
-<metadata id="m3-figure">{"name": "a1-01-altaz", "source": "figs/A1/a1-01-altaz.py", "function": "altaz", "labels": ["fig:sky-altaz"], "sha256": "9654d205a98fe999e5fa844c72af9a34f0984c7d6655fe9bec086b9c9d3c9408", "alt": "A sphere seen from outside, with the observer O at its centre and the horizon as a tilted circle with the points N, E, S and W; the zenith Z is at the top. A star X is in the east-south-east. The great circle from Z down through X meets the horizon at F. The arc from F up to X is the altitude h. The arc along the horizon from N through E to F is the azimuth A, about 115 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-altaz", "source": "figs/A1/a1-01-altaz.py", "function": "altaz", "labels": ["fig:sky-altaz"], "sha256": "b5a6160a119194a4330a35440877062000b4ea8732f5618be32455e36e2b2b24", "sidecar": "9df085602ab5499716aeac95825ac303a1e28a6d689ed08fbc6a66c4c37c84a1", "alt": "A sphere seen from outside, with the observer O at its centre and the horizon as a tilted circle with the points N, E, S and W; the zenith Z is at the top. A star X is in the east-south-east. The great circle from Z down through X meets the horizon at F. The arc from F up to X is the altitude h. The arc along the horizon from N through E to F is the azimuth A, about 115 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.26pt" height="165.33pt" viewBox="0 0 337.26 165.33">
 <!-- figure f3-03-normal-areas from figs/F3/f3-03-normal-areas.py, function normal; fig:itg-normal-areas -->
-<metadata id="m3-figure">{"name": "f3-03-normal-areas", "source": "figs/F3/f3-03-normal-areas.py", "function": "normal", "labels": ["fig:itg-normal-areas"], "sha256": "3f246df1a347e83a38d0f3919fb9c89a2efe51cd879518e986c2c651700568ba", "alt": "A bell curve, the normal distribution, against x from mu minus 4 sigma to mu plus 4 sigma, with ticks at mu and at one, two and three sigma on each side. The area under it is shaded in three bands, darkest within one sigma of the mean, lighter out to two sigma, and lightest out to three sigma. Under the axis, three double arrows span the bands, labelled 68.27 percent, 95.45 percent and 99.73 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-normal-areas", "source": "figs/F3/f3-03-normal-areas.py", "function": "normal", "labels": ["fig:itg-normal-areas"], "sha256": "3f246df1a347e83a38d0f3919fb9c89a2efe51cd879518e986c2c651700568ba", "sidecar": "7056e051e537b46bc75d50fdf500dc7fcc1317f241c44431f553ad774d7bb200", "alt": "A bell curve, the normal distribution, against x from mu minus 4 sigma to mu plus 4 sigma, with ticks at mu and at one, two and three sigma on each side. The area under it is shaded in three bands, darkest within one sigma of the mean, lighter out to two sigma, and lightest out to three sigma. Under the axis, three double arrows span the bands, labelled 68.27 percent, 95.45 percent and 99.73 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.82pt" height="175.87pt" viewBox="0 0 205.82 175.87">
 <!-- figure q1-01-neptune from figs/Q1/q1-01-neptune.py, function neptune; fig:cri-neptune -->
-<metadata id="m3-figure">{"name": "q1-01-neptune", "source": "figs/Q1/q1-01-neptune.py", "function": "neptune", "labels": ["fig:cri-neptune"], "sha256": "0c89cadd416afa061318dc844ac1ac27bd51d319368121599a1a27412825557b", "alt": "The Sun at the centre with two circular orbits, not to scale. Uranus is on the inner orbit and Neptune on the outer orbit. An arrow from Uranus towards Neptune marks the pull of Neptune. A dashed arc beside the orbit of Uranus marks the path computed without Neptune, and the solid orbit is the observed one."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-neptune", "source": "figs/Q1/q1-01-neptune.py", "function": "neptune", "labels": ["fig:cri-neptune"], "sha256": "0c89cadd416afa061318dc844ac1ac27bd51d319368121599a1a27412825557b", "sidecar": "6980b37a34df4d146fa7ec2753979313e7e6690942b887521af92c6d355a13d8", "alt": "The Sun at the centre with two circular orbits, not to scale. Uranus is on the inner orbit and Neptune on the outer orbit. An arrow from Uranus towards Neptune marks the pull of Neptune. A dashed arc beside the orbit of Uranus marks the path computed without Neptune, and the solid orbit is the observed one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

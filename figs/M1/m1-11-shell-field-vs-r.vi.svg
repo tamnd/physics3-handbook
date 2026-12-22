@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.3pt" height="158.55pt" viewBox="0 0 273.3 158.55">
 <!-- figure m1-11-shell-field-vs-r from figs/M1/m1-11-shell-field-vs-r.py, function shell; fig:shell-field-vs-r -->
-<metadata id="m3-figure">{"name": "m1-11-shell-field-vs-r", "source": "figs/M1/m1-11-shell-field-vs-r.py", "function": "shell", "labels": ["fig:shell-field-vs-r"], "sha256": "1d8687cfafb06e4a7eb9ac09f9fbfd4797b2f4a9928888f1f1e7b2279fe3ab27", "alt": "A graph of the field of a thin shell against the distance from its centre, in units of the radius R. Inside the shell, for r less than R, the field is zero. At r equal to R it jumps to GM over R squared, and outside it falls as one over r squared. Nine dots from a numerical sum over 2000 rings lie on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-shell-field-vs-r", "source": "figs/M1/m1-11-shell-field-vs-r.py", "function": "shell", "labels": ["fig:shell-field-vs-r"], "sha256": "1d8687cfafb06e4a7eb9ac09f9fbfd4797b2f4a9928888f1f1e7b2279fe3ab27", "sidecar": "71f0fe190ddb049daac7e96ce5a11c3f744621bee572930f6f7c866712aef189", "alt": "A graph of the field of a thin shell against the distance from its centre, in units of the radius R. Inside the shell, for r less than R, the field is zero. At r equal to R it jumps to GM over R squared, and outside it falls as one over r squared. Nine dots from a numerical sum over 2000 rings lie on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

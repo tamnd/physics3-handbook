@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="196.66pt" height="174.35pt" viewBox="0 0 196.66 174.35">
 <!-- figure e1-03-exr-thick-shell from figs/E1/e1-03-exr-thick-shell.py, function shell; fig:gau-exr-thick-shell -->
-<metadata id="m3-figure">{"name": "e1-03-exr-thick-shell", "source": "figs/E1/e1-03-exr-thick-shell.py", "function": "shell", "labels": ["fig:gau-exr-thick-shell"], "sha256": "f857e6802637e0dbbbc0f82a7f7219dfd77cea1b8ba91690dec6bdc2ce4dae23", "alt": "The cross-section of a thick spherical shell of charge with inner radius a and outer radius b. Point P1 is in the empty middle, point P2 is inside the charged material, and point P3 is outside the shell."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-thick-shell", "source": "figs/E1/e1-03-exr-thick-shell.py", "function": "shell", "labels": ["fig:gau-exr-thick-shell"], "sha256": "f857e6802637e0dbbbc0f82a7f7219dfd77cea1b8ba91690dec6bdc2ce4dae23", "sidecar": "ec7caf6114633c69d11e4b29e2c14b71b7ccad78c820bf2c4de74bfca7643db1", "alt": "The cross-section of a thick spherical shell of charge with inner radius a and outer radius b. Point P1 is in the empty middle, point P2 is inside the charged material, and point P3 is outside the shell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.91pt" height="124.95pt" viewBox="0 0 376.91 124.95">
 <!-- figure e1-13-sine from figs/E1/e1-13-sine.py, function sine; fig:emw-sine -->
-<metadata id="m3-figure">{"name": "e1-13-sine", "source": "figs/E1/e1-13-sine.py", "function": "sine", "labels": ["fig:emw-sine"], "sha256": "fe4bd3c33b809be0a019cc41b3168416b6e085776c1a42c7dd78ec9006015141", "alt": "Two graphs. The first shows the field E x against z at one moment: a cosine curve, solid, with a crest at z equals 0 and the next at one wavelength, lambda, marked by an arrow between them. A dashed copy, a quarter of a period later, is shifted to the right by a quarter of a wavelength. The second graph shows E x at the point z equals 0 against the time t: a cosine with crests one period T apart."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-sine", "source": "figs/E1/e1-13-sine.py", "function": "sine", "labels": ["fig:emw-sine"], "sha256": "fe4bd3c33b809be0a019cc41b3168416b6e085776c1a42c7dd78ec9006015141", "sidecar": "57f97ef8137fc0e6507ded53f331ee7e88844a0b9bfb56e68b0d931f189e1a0c", "alt": "Two graphs. The first shows the field E x against z at one moment: a cosine curve, solid, with a crest at z equals 0 and the next at one wavelength, lambda, marked by an arrow between them. A dashed copy, a quarter of a period later, is shifted to the right by a quarter of a wavelength. The second graph shows E x at the point z equals 0 against the time t: a cosine with crests one period T apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

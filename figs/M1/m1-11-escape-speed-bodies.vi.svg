@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="271.96pt" height="182.05pt" viewBox="0 0 271.96 182.05">
 <!-- figure m1-11-escape-speed-bodies from figs/M1/m1-11-escape-speed-bodies.py, function bodies; fig:escape-speed-bodies -->
-<metadata id="m3-figure">{"name": "m1-11-escape-speed-bodies", "source": "figs/M1/m1-11-escape-speed-bodies.py", "function": "bodies", "labels": ["fig:escape-speed-bodies"], "sha256": "7bbc5a6654baabe10645b6e18a9023d4dbb2debac437a31dc4e84eb677e2299a", "alt": "A bar chart of the escape speed from the surface, in kilometres per second, on a log scale from 1 to 100: Mercury 4.3, Venus 10.4, Earth 11.2, Moon 2.4, Mars 5.0, Jupiter 59.5, Saturn 35.5, Uranus 21.3, Neptune 23.5 and Pluto 1.2. The bar of the Earth is in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-escape-speed-bodies", "source": "figs/M1/m1-11-escape-speed-bodies.py", "function": "bodies", "labels": ["fig:escape-speed-bodies"], "sha256": "7bbc5a6654baabe10645b6e18a9023d4dbb2debac437a31dc4e84eb677e2299a", "sidecar": "dc52af0d2f41b8cc129316107bc5dc56023d1c253462b8c4a96fcc60af5726d8", "alt": "A bar chart of the escape speed from the surface, in kilometres per second, on a log scale from 1 to 100: Mercury 4.3, Venus 10.4, Earth 11.2, Moon 2.4, Mars 5.0, Jupiter 59.5, Saturn 35.5, Uranus 21.3, Neptune 23.5 and Pluto 1.2. The bar of the Earth is in the accent colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

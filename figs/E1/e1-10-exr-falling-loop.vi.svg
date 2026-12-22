@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.94pt" height="168.54pt" viewBox="0 0 164.94 168.54">
 <!-- figure e1-10-exr-falling-loop from figs/E1/e1-10-exr-falling-loop.py, function falling_loop; fig:far-exr-falling-loop -->
-<metadata id="m3-figure">{"name": "e1-10-exr-falling-loop", "source": "figs/E1/e1-10-exr-falling-loop.py", "function": "falling_loop", "labels": ["fig:far-exr-falling-loop"], "sha256": "3002248bbdd4e2ee02ea437e9325c7a5bfeb9e0f371d43555215a49e25e9f0e3", "alt": "A rectangular loop of wire hangs across the lower edge of a region with crosses for a uniform field into the page. Its upper side, of length l, is in the field and its lower side is below the field. An arrow v shows that the loop falls."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-exr-falling-loop", "source": "figs/E1/e1-10-exr-falling-loop.py", "function": "falling_loop", "labels": ["fig:far-exr-falling-loop"], "sha256": "3002248bbdd4e2ee02ea437e9325c7a5bfeb9e0f371d43555215a49e25e9f0e3", "sidecar": "bd226110f85e1632243db4eff1ccdf7a10391ff76b00159488de7285818d1f35", "alt": "A rectangular loop of wire hangs across the lower edge of a region with crosses for a uniform field into the page. Its upper side, of length l, is in the field and its lower side is below the field. An arrow v shows that the loop falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

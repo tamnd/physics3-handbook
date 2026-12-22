@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.69pt" height="133.23pt" viewBox="0 0 296.69 133.23">
 <!-- figure e1-05-induced from figs/E1/e1-05-induced.py, function induced; fig:cap-induced -->
-<metadata id="m3-figure">{"name": "e1-05-induced", "source": "figs/E1/e1-05-induced.py", "function": "induced", "labels": ["fig:cap-induced"], "sha256": "20939c074d0df8af093e8bd08deed07f77e3df346aa629ce00c2e3798d9acf9b", "alt": "A graph against r over a, from 0 to 4, with two curves. The induced surface density starts at 1 under the charge, falls smoothly, and is close to zero beyond r equal to 3a. The part of the induced charge inside the radius r, drawn dashed, starts at 0 and rises toward 1. At r equal to the square root of 3 times a, marked by a vertical line, the charge curve passes one half and the density is one eighth."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-induced", "source": "figs/E1/e1-05-induced.py", "function": "induced", "labels": ["fig:cap-induced"], "sha256": "20939c074d0df8af093e8bd08deed07f77e3df346aa629ce00c2e3798d9acf9b", "sidecar": "b845baab43e4c76303eea5607879d861e2b21645dbad8b1e8409df11c64cd2e0", "alt": "A graph against r over a, from 0 to 4, with two curves. The induced surface density starts at 1 under the charge, falls smoothly, and is close to zero beyond r equal to 3a. The part of the induced charge inside the radius r, drawn dashed, starts at 0 and rises toward 1. At r equal to the square root of 3 times a, marked by a vertical line, the charge curve passes one half and the density is one eighth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

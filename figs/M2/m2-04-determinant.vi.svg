@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m2-04-determinant from figs/M2/m2-04-determinant.py, function determinant; fig:cpl-determinant -->
-<metadata id="m3-figure">{"name": "m2-04-determinant", "source": "figs/M2/m2-04-determinant.py", "function": "determinant", "labels": ["fig:cpl-determinant"], "sha256": "57762895a5436a33447916fe6227eb20228df2f490a1366de2fd05c4a7b79ad1", "alt": "A graph of the determinant D, in newtons squared per metre squared, against omega squared from 60 to 200 per second squared, for three coupling springs. Each curve is a parabola that opens upward. All three cross zero at 100 per second squared. The second zero is at 120 for k c equal to 5 newtons per metre, at 140 for 10, and at 180 for 20. The stronger the coupling, the deeper the dip between the zeros."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-determinant", "source": "figs/M2/m2-04-determinant.py", "function": "determinant", "labels": ["fig:cpl-determinant"], "sha256": "57762895a5436a33447916fe6227eb20228df2f490a1366de2fd05c4a7b79ad1", "sidecar": "39573206bf0a48c0f25df0fea55ebdcf1ddea1884915cc4c8865e624a8149182", "alt": "A graph of the determinant D, in newtons squared per metre squared, against omega squared from 60 to 200 per second squared, for three coupling springs. Each curve is a parabola that opens upward. All three cross zero at 100 per second squared. The second zero is at 120 for k c equal to 5 newtons per metre, at 140 for 10, and at 180 for 20. The stronger the coupling, the deeper the dip between the zeros."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

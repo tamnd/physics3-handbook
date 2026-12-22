@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.91pt" height="92.42pt" viewBox="0 0 328.91 92.42">
 <!-- figure s14-02-number-line from figs/S14/s14-02-number-line.py, function number_line; fig:vel-number-line -->
-<metadata id="m3-figure">{"name": "s14-02-number-line", "source": "figs/S14/s14-02-number-line.py", "function": "number_line", "labels": ["fig:vel-number-line"], "sha256": "c557626e7fbcdd1d4b726bed2097ff4ebbf9ffa381ec968af81d9e7b6d1eea06", "alt": "A horizontal number line from -4 to 4 with a tick at each metre and an arrow at the right end marked x (m). The word origin is under 0. Under the right part an arrow points right and is marked positive direction. Three stick people stand on the line, marked A at -3, B at 1 and C at 3."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-number-line", "source": "figs/S14/s14-02-number-line.py", "function": "number_line", "labels": ["fig:vel-number-line"], "sha256": "c557626e7fbcdd1d4b726bed2097ff4ebbf9ffa381ec968af81d9e7b6d1eea06", "sidecar": "238c32e9e7009dc6e1b84e3b97f0918515025d5e4161515b74ad3d54c9068c4b", "alt": "A horizontal number line from -4 to 4 with a tick at each metre and an arrow at the right end marked x (m). The word origin is under 0. Under the right part an arrow points right and is marked positive direction. Three stick people stand on the line, marked A at -3, B at 1 and C at 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

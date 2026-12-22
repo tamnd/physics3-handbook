@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.4pt" height="163.86pt" viewBox="0 0 297.4 163.86">
 <!-- figure m1-06-braking-distance-vs-v from figs/M1/m1-06-braking-distance-vs-v.py, function braking; fig:braking-distance-vs-v -->
-<metadata id="m3-figure">{"name": "m1-06-braking-distance-vs-v", "source": "figs/M1/m1-06-braking-distance-vs-v.py", "function": "braking", "labels": ["fig:braking-distance-vs-v"], "sha256": "ecf1e6d9900a978aba31c3fba9bdad947029cc8ad872eda0f02858752767e8b2", "alt": "A graph of braking distance, 0 to 160 metres, against the starting speed, 0 to 35 metres per second. Two parabolas rise from the origin: the lower one for a dry road, the steeper one for a wet road. On the dry curve the points at 25 and 30 metres per second are marked at 45.5 and 65.5 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-braking-distance-vs-v", "source": "figs/M1/m1-06-braking-distance-vs-v.py", "function": "braking", "labels": ["fig:braking-distance-vs-v"], "sha256": "1165c1b1dad87994898210a6ebd3763fc9c06d5333049d4a68836298d384b834", "alt": "A graph of braking distance, 0 to 160 metres, against the starting speed, 0 to 35 metres per second. Two parabolas rise from the origin: the lower one for a dry road, the steeper one for a wet road. On the dry curve the points at 25 and 30 metres per second are marked at 45.5 and 65.5 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.9pt" height="114.33pt" viewBox="0 0 361.9 114.33">
 <!-- figure q1-01-solids from figs/Q1/q1-01-solids.py, function solids; fig:cri-solids -->
-<metadata id="m3-figure">{"name": "q1-01-solids", "source": "figs/Q1/q1-01-solids.py", "function": "solids", "labels": ["fig:cri-solids"], "sha256": "b503b39a1b1f5902456bd7f64b966a231934c67cac8be880a5c7bf11ea023ab9", "alt": "A bar chart of C p over 3 R at 298 K for twelve solid elements, from the JANAF tables, sorted from high to low: sodium 1.13, lead 1.08, nickel 1.04, iron 1.01, magnesium 1.00, copper 0.98, tungsten 0.97, aluminium 0.97, silicon 0.80, beryllium 0.66, boron 0.45 and graphite 0.34. A dashed line at 1 marks the law of Dulong and Petit."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-solids", "source": "figs/Q1/q1-01-solids.py", "function": "solids", "labels": ["fig:cri-solids"], "sha256": "a0af2541b357b5c9143236984bd08d8ff68ca1b90e696e53545a57e9bd8e259e", "sidecar": "ff6a79108bf7edf8cdeec32e5748217d5890c9674d70b18101c8c03276d661a2", "alt": "A bar chart of C p over 3 R at 298 K for twelve solid elements, from the JANAF tables, sorted from high to low: sodium 1.13, lead 1.08, nickel 1.04, iron 1.01, magnesium 1.00, copper 0.98, tungsten 0.97, aluminium 0.97, silicon 0.80, beryllium 0.66, boron 0.45 and graphite 0.34. A dashed line at 1 marks the law of Dulong and Petit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

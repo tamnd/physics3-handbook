@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.4pt" height="148.22pt" viewBox="0 0 334.4 148.22">
 <!-- figure f2-01-misc-digits from figs/F2/f2-01-misc-digits.py, function misc_digits; fig:msr-misc-digits -->
-<metadata id="m3-figure">{"name": "f2-01-misc-digits", "source": "figs/F2/f2-01-misc-digits.py", "function": "misc_digits", "labels": ["fig:msr-misc-digits"], "sha256": "2ecc2c833eb3848dbb67b43e5ea44b2c9699f5f740b3ad51bf5dca3539c29e34", "alt": "Two kitchen scales with one mass of 500.0 g on each pan. The display of scale A reads 503.0 g, the display of scale B reads 500 g. Below, a line of mass from 498 g to 505 g with a dashed vertical line at 500.0 g. Scale A is a dot at 503.0 g with a very short bar; scale B is a dot at 500 g with a bar of 0.5 g on each side, which covers the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-misc-digits", "source": "figs/F2/f2-01-misc-digits.py", "function": "misc_digits", "labels": ["fig:msr-misc-digits"], "sha256": "2ecc2c833eb3848dbb67b43e5ea44b2c9699f5f740b3ad51bf5dca3539c29e34", "sidecar": "86aa0b26b66f9f79f7e2ba003773a28db504c4c0e323e333f270aa0c71d0f8ce", "alt": "Two kitchen scales with one mass of 500.0 g on each pan. The display of scale A reads 503.0 g, the display of scale B reads 500 g. Below, a line of mass from 498 g to 505 g with a dashed vertical line at 500.0 g. Scale A is a dot at 503.0 g with a very short bar; scale B is a dot at 500 g with a bar of 0.5 g on each side, which covers the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

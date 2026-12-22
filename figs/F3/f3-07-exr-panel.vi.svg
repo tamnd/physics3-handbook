@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.59pt" height="127.32pt" viewBox="0 0 180.59 127.32">
 <!-- figure f3-07-exr-panel from figs/F3/f3-07-exr-panel.py, function exr_panel; fig:lsi-exr-panel -->
-<metadata id="m3-figure">{"name": "f3-07-exr-panel", "source": "figs/F3/f3-07-exr-panel.py", "function": "exr_panel", "labels": ["fig:lsi-exr-panel"], "sha256": "63472a9fbfeec45af1fb2b36340931c1469169401536c575ee7e1b6e089629d5", "alt": "A side view of a flat panel on the ground that leans up toward the left at 30 degrees. Parallel rays of sunlight come down from the upper right at 50 degrees above the horizon. An arrow at the middle of the panel shows its unit normal, which points up and to the right, close to the way back to the sun."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-panel", "source": "figs/F3/f3-07-exr-panel.py", "function": "exr_panel", "labels": ["fig:lsi-exr-panel"], "sha256": "63472a9fbfeec45af1fb2b36340931c1469169401536c575ee7e1b6e089629d5", "sidecar": "2ab9b4726af0844baf79b85b29fb33c8d6bfaa355f0ad9e4b9619bbb5ece02ae", "alt": "A side view of a flat panel on the ground that leans up toward the left at 30 degrees. Parallel rays of sunlight come down from the upper right at 50 degrees above the horizon. An arrow at the middle of the panel shows its unit normal, which points up and to the right, close to the way back to the sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

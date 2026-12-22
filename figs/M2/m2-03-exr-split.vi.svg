@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.67pt" height="151.84pt" viewBox="0 0 377.67 151.84">
 <!-- figure m2-03-exr-split from figs/M2/m2-03-exr-split.py, function exr_split; fig:rsn-exr-split -->
-<metadata id="m3-figure">{"name": "m2-03-exr-split", "source": "figs/M2/m2-03-exr-split.py", "function": "exr_split", "labels": ["fig:rsn-exr-split"], "sha256": "3b76d916ad307bec7d9c369a901dee24d769c34194c3147f6063f3a9d54ae481", "alt": "A graph of the amplitude of a floor, from 0 to 60, against the frequency of the shaker, from 1.5 to 2.5 hertz, on a grid of 0.05 hertz and 5 units. A dashed curve, the floor on its own, has one spike of 50 at 2.0 hertz. A solid curve, the floor with a damper, falls to zero at 2.0 hertz and has two spikes, one of about 56 a little below 1.8 hertz and one of about 45 a little above 2.2 hertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-exr-split", "source": "figs/M2/m2-03-exr-split.py", "function": "exr_split", "labels": ["fig:rsn-exr-split"], "sha256": "feb7ec390a5e6712d50bd1e8c92f4d8ae65c3a95aa8a48ade66642774f3aef8d", "sidecar": "cfd5f593b5f417461b98dc2e78cc2f19e28d2fba9735359c99dbf9171a122a3c", "alt": "A graph of the amplitude of a floor, from 0 to 60, against the frequency of the shaker, from 1.5 to 2.5 hertz, on a grid of 0.05 hertz and 5 units. A dashed curve, the floor on its own, has one spike of 50 at 2.0 hertz. A solid curve, the floor with a damper, falls to zero at 2.0 hertz and has two spikes, one of about 56 a little below 1.8 hertz and one of about 45 a little above 2.2 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

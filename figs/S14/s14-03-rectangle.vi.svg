@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="135.61pt" viewBox="0 0 322.51 135.61">
 <!-- figure s14-03-rectangle from figs/S14/s14-03-rectangle.py, function rectangle; fig:acc-rectangle -->
-<metadata id="m3-figure">{"name": "s14-03-rectangle", "source": "figs/S14/s14-03-rectangle.py", "function": "rectangle", "labels": ["fig:acc-rectangle"], "sha256": "1ba0c912b346147989d871271e61c6813f6be8595e887ed00db1b45eaad770fc", "alt": "A graph of velocity v from 0 to 15 m/s against time t from 0 to 12 s. A flat line at 12 m/s runs from 0 to 10 s, and the rectangle under it, down to the time axis, is shaded. Inside the rectangle is written 12 m/s × 10 s = 120 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-rectangle", "source": "figs/S14/s14-03-rectangle.py", "function": "rectangle", "labels": ["fig:acc-rectangle"], "sha256": "1ba0c912b346147989d871271e61c6813f6be8595e887ed00db1b45eaad770fc", "sidecar": "267a731407aae73047c83d410c3b7b22109341afeb06baebb0db0a20ddf7b020", "alt": "A graph of velocity v from 0 to 15 m/s against time t from 0 to 12 s. A flat line at 12 m/s runs from 0 to 10 s, and the rectangle under it, down to the time axis, is shaded. Inside the rectangle is written 12 m/s × 10 s = 120 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

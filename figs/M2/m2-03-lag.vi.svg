@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.34pt" height="142.7pt" viewBox="0 0 377.34 142.7">
 <!-- figure m2-03-lag from figs/M2/m2-03-lag.py, function lag_plot; fig:rsn-lag -->
-<metadata id="m3-figure">{"name": "m2-03-lag", "source": "figs/M2/m2-03-lag.py", "function": "lag_plot", "labels": ["fig:rsn-lag"], "sha256": "364058039f4f640e125121aa176476be9e219ad73e53c7e23c5b744287307673", "alt": "A graph of the phase lag in degrees, from 0 to 180, against the drive frequency over the natural frequency from 0 to 3, for quality factors 1, 2, 5, 10 and 30. All curves start at 0 and end near 180, and all pass 90 degrees at the natural frequency. For Q equal to 1 the change is gradual; for Q equal to 30 it is almost a step at 1. Two dots on the curve for Q equal to 5 mark 45 degrees at 0.905 and 135 degrees at 1.105."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-lag", "source": "figs/M2/m2-03-lag.py", "function": "lag_plot", "labels": ["fig:rsn-lag"], "sha256": "364058039f4f640e125121aa176476be9e219ad73e53c7e23c5b744287307673", "sidecar": "5fb48b18d0e44b80c416be4d290802c338a01ce3e646ff18718c614c91f87495", "alt": "A graph of the phase lag in degrees, from 0 to 180, against the drive frequency over the natural frequency from 0 to 3, for quality factors 1, 2, 5, 10 and 30. All curves start at 0 and end near 180, and all pass 90 degrees at the natural frequency. For Q equal to 1 the change is gradual; for Q equal to 30 it is almost a step at 1. Two dots on the curve for Q equal to 5 mark 45 degrees at 0.905 and 135 degrees at 1.105."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

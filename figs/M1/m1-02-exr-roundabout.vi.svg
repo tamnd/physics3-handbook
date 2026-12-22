@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="110.86pt" height="176.14pt" viewBox="0 0 110.86 176.14">
 <!-- figure m1-02-exr-roundabout from figs/M1/m1-02-exr-roundabout.py, function roundabout; fig:exr-roundabout -->
-<metadata id="m3-figure">{"name": "m1-02-exr-roundabout", "source": "figs/M1/m1-02-exr-roundabout.py", "function": "roundabout", "labels": ["fig:exr-roundabout"], "sha256": "f15da91749b75c2174cc7b170ce7bc2f3286df689587204a69b8454fdbcce5a5", "alt": "Part of a circular road with its centre to the left. A car on the road moves upward, counterclockwise, as the velocity arrow shows. The acceleration arrow points from the car toward the inside and backward, at 40 degrees from the dashed line to the centre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-roundabout", "source": "figs/M1/m1-02-exr-roundabout.py", "function": "roundabout", "labels": ["fig:exr-roundabout"], "sha256": "f15da91749b75c2174cc7b170ce7bc2f3286df689587204a69b8454fdbcce5a5", "sidecar": "f21661cb4c78c04c5ecdb2bb1f5a5432b2b866abf0cb5c4ad07a3c70590b6a9c", "alt": "Part of a circular road with its centre to the left. A car on the road moves upward, counterclockwise, as the velocity arrow shows. The acceleration arrow points from the car toward the inside and backward, at 40 degrees from the dashed line to the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

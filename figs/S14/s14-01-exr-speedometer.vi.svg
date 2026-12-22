@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.96pt" height="168.96pt" viewBox="0 0 168.96 168.96">
 <!-- figure s14-01-exr-speedometer from figs/S14/s14-01-exr-speedometer.py, function dial; fig:msr-exr-speedometer -->
-<metadata id="m3-figure">{"name": "s14-01-exr-speedometer", "source": "figs/S14/s14-01-exr-speedometer.py", "function": "dial", "labels": ["fig:msr-exr-speedometer"], "sha256": "4e9a89b226b54ec7b3730734ad51abce85fe0718c81cc3eabe193ab9bfd6ffd7", "alt": "A round dial with marks every 10 and the numbers 0, 20, 40 up to 140 around it, and km/h written in the middle. The pointer points between the marks at 60 and 70."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-exr-speedometer", "source": "figs/S14/s14-01-exr-speedometer.py", "function": "dial", "labels": ["fig:msr-exr-speedometer"], "sha256": "4e9a89b226b54ec7b3730734ad51abce85fe0718c81cc3eabe193ab9bfd6ffd7", "sidecar": "3bdadea2b2437061ab794bb57acc814d0491e4a1257f23dec36cba9bbbec8b79", "alt": "A round dial with marks every 10 and the numbers 0, 20, 40 up to 140 around it, and km/h written in the middle. The pointer points between the marks at 60 and 70."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

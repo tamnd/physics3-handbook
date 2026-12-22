@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.03pt" height="165.7pt" viewBox="0 0 301.03 165.7">
 <!-- figure m1-01-fall-g-per-height from figs/M1/m1-01-fall-g-per-height.py, function gper; fig:fall-g-per-height -->
-<metadata id="m3-figure">{"name": "m1-01-fall-g-per-height", "source": "figs/M1/m1-01-fall-g-per-height.py", "function": "gper", "labels": ["fig:fall-g-per-height"], "sha256": "749bab9d243ba76fa7d6f208f5c551d29fce1a5b07cc02bb51894fe827acae3d", "alt": "Five points with error bars: the value of g from each height, from 0.6 to 1.4 metres. The points are at 11.0, 10.4, 10.0, 10.3 and 10.3 metres per second squared; the first three have large bars and the last two small ones. A horizontal line at 9.784 lies below all five points."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-fall-g-per-height", "source": "figs/M1/m1-01-fall-g-per-height.py", "function": "gper", "labels": ["fig:fall-g-per-height"], "sha256": "749bab9d243ba76fa7d6f208f5c551d29fce1a5b07cc02bb51894fe827acae3d", "sidecar": "2567fd795a129ccae517076b00fd153a5ffff45d1f7063f719bf3516c60eeccd", "alt": "Five points with error bars: the value of g from each height, from 0.6 to 1.4 metres. The points are at 11.0, 10.4, 10.0, 10.3 and 10.3 metres per second squared; the first three have large bars and the last two small ones. A horizontal line at 9.784 lies below all five points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="154.08pt" viewBox="0 0 372.91 154.08">
 <!-- figure s14-03-trapezoid from figs/S14/s14-03-trapezoid.py, function trapezoid; fig:acc-trapezoid -->
-<metadata id="m3-figure">{"name": "s14-03-trapezoid", "source": "figs/S14/s14-03-trapezoid.py", "function": "trapezoid", "labels": ["fig:acc-trapezoid"], "sha256": "8d07860ea22e208dea9ede02f9cdb5c9a5ea251a24dfbd48b6e3cd0191ddfeb5", "alt": "Two graphs side by side. Left: velocity v from 0 to 20 m/s against time t from 0 to 6 s. A straight line rises from v0 = 4 m/s at 0 s to v = 16 m/s at 6 s. The area under it is split by a horizontal line at 4 m/s into a rectangle at the bottom, marked 24 m, and a triangle above it, marked 36 m. Right: position x from 0 to 60 m against time t from 0 to 6 s, a curve that bends upward from 0 at 0 s to 60 m at 6 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-trapezoid", "source": "figs/S14/s14-03-trapezoid.py", "function": "trapezoid", "labels": ["fig:acc-trapezoid"], "sha256": "8d07860ea22e208dea9ede02f9cdb5c9a5ea251a24dfbd48b6e3cd0191ddfeb5", "sidecar": "4a0644ad9ace3fd8800cdc0164674ecd694fda77c0413819c5191dba2138c25a", "alt": "Two graphs side by side. Left: velocity v from 0 to 20 m/s against time t from 0 to 6 s. A straight line rises from v0 = 4 m/s at 0 s to v = 16 m/s at 6 s. The area under it is split by a horizontal line at 4 m/s into a rectangle at the bottom, marked 24 m, and a triangle above it, marked 36 m. Right: position x from 0 to 60 m against time t from 0 to 6 s, a curve that bends upward from 0 at 0 s to 60 m at 6 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.73pt" height="124.21pt" viewBox="0 0 326.73 124.21">
 <!-- figure m1-06-braking-fbd from figs/M1/m1-06-braking-fbd.py, function brake; fig:braking-fbd -->
-<metadata id="m3-figure">{"name": "m1-06-braking-fbd", "source": "figs/M1/m1-06-braking-fbd.py", "function": "brake", "labels": ["fig:braking-fbd"], "sha256": "112bf198bef0131333bd5bf494a781b40592cd541619ed91e432d0fb2ec865f0", "alt": "Left: the side view of a car on a flat road with an arrow v to the right. Right: a dot with three forces: the normal force up, the weight down, of the same length, and the friction to the left, about two thirds as long."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-braking-fbd", "source": "figs/M1/m1-06-braking-fbd.py", "function": "brake", "labels": ["fig:braking-fbd"], "sha256": "bc69e7df8b68f8e4612baf733a89fd179d1e46a06ec09c2d5da0cfa21fc1fa0f", "alt": "Left: the side view of a car on a flat road with an arrow v to the right. Right: a dot with three forces: the normal force up, the weight down, of the same length, and the friction to the left, about two thirds as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

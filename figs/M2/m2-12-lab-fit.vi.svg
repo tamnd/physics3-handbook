@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.72pt" height="188.43pt" viewBox="0 0 238.72 188.43">
 <!-- figure m2-12-lab-fit from figs/M2/m2-12-lab-fit.py, function fit; fig:itf-lab-fit -->
-<metadata id="m3-figure">{"name": "m2-12-lab-fit", "source": "figs/M2/m2-12-lab-fit.py", "function": "fit", "labels": ["fig:itf-lab-fit"], "sha256": "a8b8fb8cc777ccadb3393ab78015522b226bb5b30ffe31e295177aaf022ab204", "alt": "Simulated readings, not a measurement: the path difference in metres against n plus one half, for n equal to 0, 1 and 2. The three points, at 0.086, 0.249 and 0.428 metres, lie close to a straight line through the origin with the slope 0.1700 metres. A dashed line with the slope 0.1715 metres lies just above it. The middle point lies a little below both lines."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-lab-fit", "source": "figs/M2/m2-12-lab-fit.py", "function": "fit", "labels": ["fig:itf-lab-fit"], "sha256": "a8b8fb8cc777ccadb3393ab78015522b226bb5b30ffe31e295177aaf022ab204", "sidecar": "cfb7145768f227bd0ef8216e1e73d425f5e9a1693448c49241176438922a750c", "alt": "Simulated readings, not a measurement: the path difference in metres against n plus one half, for n equal to 0, 1 and 2. The three points, at 0.086, 0.249 and 0.428 metres, lie close to a straight line through the origin with the slope 0.1700 metres. A dashed line with the slope 0.1715 metres lies just above it. The middle point lies a little below both lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

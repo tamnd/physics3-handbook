@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.66pt" height="138.06pt" viewBox="0 0 373.66 138.06">
 <!-- figure m2-02-q-slice from figs/M2/m2-02-q-slice.py, function q_slice; fig:dmp-q-slice -->
-<metadata id="m3-figure">{"name": "m2-02-q-slice", "source": "figs/M2/m2-02-q-slice.py", "function": "q_slice", "labels": ["fig:dmp-q-slice"], "sha256": "62e3427b5aa0a1b5e5a0807c8c4af7d3b228dc782f140a26ec01daefcbf472e9", "alt": "A bar chart of the energy at the start of each of eight cycles. The bars shrink from 1 to about 0.37. The top of each bar is shaded dark: it is the energy lost in that cycle, about 12 percent of the bar each time."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-q-slice", "source": "figs/M2/m2-02-q-slice.py", "function": "q_slice", "labels": ["fig:dmp-q-slice"], "sha256": "62e3427b5aa0a1b5e5a0807c8c4af7d3b228dc782f140a26ec01daefcbf472e9", "sidecar": "9c752ca078577e2c0136825f9ecda2b0903e6163a1a7eef3c153fe07825fc619", "alt": "A bar chart of the energy at the start of each of eight cycles. The bars shrink from 1 to about 0.37. The top of each bar is shaded dark: it is the energy lost in that cycle, about 12 percent of the bar each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

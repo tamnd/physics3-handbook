@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="66.78pt" viewBox="0 0 376.94 66.78">
 <!-- figure e1-01-two-spheres from figs/E1/e1-01-two-spheres.py, function two_spheres; fig:chg-two-spheres -->
-<metadata id="m3-figure">{"name": "e1-01-two-spheres", "source": "figs/E1/e1-01-two-spheres.py", "function": "two_spheres", "labels": ["fig:chg-two-spheres"], "sha256": "703dbe58abbda6ea20337f82b09f141f993350d81a0d2e64bf4b9cd28fcba08c", "alt": "Three panels. Two metal spheres on insulating stands touch each other, with a positive rod near the left sphere; electrons gather on the left sphere and the right sphere becomes positive. The spheres are pulled apart while the rod stays. The rod is removed: the left sphere is negative and the right sphere positive, with equal charges."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-two-spheres", "source": "figs/E1/e1-01-two-spheres.py", "function": "two_spheres", "labels": ["fig:chg-two-spheres"], "sha256": "422e97bcbb3596eb2128e34ae1d10a5cc847d71f469ca562bb86a44177c20a57", "alt": "Three panels. Two metal spheres on insulating stands touch each other, with a positive rod near the left sphere; electrons gather on the left sphere and the right sphere becomes positive. The spheres are pulled apart while the rod stays. The rod is removed: the left sphere is negative and the right sphere positive, with equal charges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

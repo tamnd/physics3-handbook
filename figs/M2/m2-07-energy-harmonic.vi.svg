@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.77pt" height="194.29pt" viewBox="0 0 347.77 194.29">
 <!-- figure m2-07-energy-harmonic from figs/M2/m2-07-energy-harmonic.py, function energy; fig:trw-energy-harmonic -->
-<metadata id="m3-figure">{"name": "m2-07-energy-harmonic", "source": "figs/M2/m2-07-energy-harmonic.py", "function": "energy", "labels": ["fig:trw-energy-harmonic"], "sha256": "7ee8f3cd482582a82d76a811f64767d6167294435aa18ffda8cac213681a49aa", "alt": "Two graphs, one above the other, over two wavelengths. Top: a cosine wave of the string. Bottom: the energy per length, one curve of the shape sine squared, zero at the crests and the troughs of the string and largest where the string crosses zero. Labels say that the kinetic and the potential energy per length both follow this curve. A dashed line marks its mean, one half."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-energy-harmonic", "source": "figs/M2/m2-07-energy-harmonic.py", "function": "energy", "labels": ["fig:trw-energy-harmonic"], "sha256": "7ee8f3cd482582a82d76a811f64767d6167294435aa18ffda8cac213681a49aa", "sidecar": "203c441f7610572e91f6336719aec3d73a0197e14bc0ca47e83bd607b5ca48f0", "alt": "Two graphs, one above the other, over two wavelengths. Top: a cosine wave of the string. Bottom: the energy per length, one curve of the shape sine squared, zero at the crests and the troughs of the string and largest where the string crosses zero. Labels say that the kinetic and the potential energy per length both follow this curve. A dashed line marks its mean, one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

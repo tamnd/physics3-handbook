@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.23pt" height="148.73pt" viewBox="0 0 341.23 148.73">
 <!-- figure m1-02-rain-on-car from figs/M1/m1-02-rain-on-car.py, function rain; fig:rain-on-car -->
-<metadata id="m3-figure">{"name": "m1-02-rain-on-car", "source": "figs/M1/m1-02-rain-on-car.py", "function": "rain", "labels": ["fig:rain-on-car"], "sha256": "9c6c2da9a2f8f244b9353c715eb78b08ba1cb452c27b3798b027aeab0ab0de42", "alt": "Two panels. Left, in the frame of the ground: short vertical streaks of rain fall above a car, an arrow v R points down, and an arrow v C on the car points to the right. Right, in the frame of the car: the streaks slant down toward the back of the car, and a triangle of arrows shows v R down, minus v C to the left, and their sum v RC, 75.4 degrees from the vertical."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-rain-on-car", "source": "figs/M1/m1-02-rain-on-car.py", "function": "rain", "labels": ["fig:rain-on-car"], "sha256": "9c6c2da9a2f8f244b9353c715eb78b08ba1cb452c27b3798b027aeab0ab0de42", "sidecar": "a503ac2cbbe111d273932fa67bf42bae38ddab5fb46e37f7071dc4a08d375ed8", "alt": "Two panels. Left, in the frame of the ground: short vertical streaks of rain fall above a car, an arrow v R points down, and an arrow v C on the car points to the right. Right, in the frame of the car: the streaks slant down toward the back of the car, and a triangle of arrows shows v R down, minus v C to the left, and their sum v RC, 75.4 degrees from the vertical."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

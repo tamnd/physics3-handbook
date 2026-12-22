@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.53pt" height="164.22pt" viewBox="0 0 279.53 164.22">
 <!-- figure e1-03-ball-field from figs/E1/e1-03-ball-field.py, function ball; fig:gau-ball-field -->
-<metadata id="m3-figure">{"name": "e1-03-ball-field", "source": "figs/E1/e1-03-ball-field.py", "function": "ball", "labels": ["fig:gau-ball-field"], "sha256": "3ceddcd7717878a240904830ea0e8ce3abbc527a4001b4eba6504bb662db2980", "alt": "A graph of the field against r over R from 0 to 3 for two bodies with the same charge and radius. For a uniform ball the field grows in a straight line from zero at the centre to its largest value at the surface, then falls as one over r squared. For a thin shell the field is zero inside and jumps to the same largest value at the surface. Dots summed from many point charges in the ball lie on the line of the ball."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-ball-field", "source": "figs/E1/e1-03-ball-field.py", "function": "ball", "labels": ["fig:gau-ball-field"], "sha256": "5479f60ec7f7735318d93061f5d0c4b3b8eb31f06a04ca5b8478536b5e73582d", "alt": "A graph of the field against r over R from 0 to 3 for two bodies with the same charge and radius. For a uniform ball the field grows in a straight line from zero at the centre to its largest value at the surface, then falls as one over r squared. For a thin shell the field is zero inside and jumps to the same largest value at the surface. Dots summed from many point charges in the ball lie on the line of the ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

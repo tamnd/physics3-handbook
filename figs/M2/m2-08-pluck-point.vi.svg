@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.63pt" height="102.4pt" viewBox="0 0 373.63 102.4">
 <!-- figure m2-08-pluck-point from figs/M2/m2-08-pluck-point.py, function pluck_point; fig:stw-pluck-point -->
-<metadata id="m3-figure">{"name": "m2-08-pluck-point", "source": "figs/M2/m2-08-pluck-point.py", "function": "pluck_point", "labels": ["fig:stw-pluck-point"], "sha256": "4ccd6a21afa4b111cf9900f5e0ddae4521629b6feff9f295efacec5a6c61b2f7", "alt": "Three bar charts of the size of the first 12 coefficients. For a pluck at the middle the first bar is 0.81 and the even modes are missing, marked by open circles. For a pluck at a quarter the first bar is lower, 0.76, the second harmonic is strong, and the modes 4, 8 and 12 are missing. For a pluck at a fifth the first bar is 0.74, the harmonics 2 to 4 are stronger still, and the modes 5 and 10 are missing."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-pluck-point", "source": "figs/M2/m2-08-pluck-point.py", "function": "pluck_point", "labels": ["fig:stw-pluck-point"], "sha256": "4ccd6a21afa4b111cf9900f5e0ddae4521629b6feff9f295efacec5a6c61b2f7", "sidecar": "b251a97f8d04b6f065837fdf3407f7a728f1a4eb4977a2302f88cee767e9ddba", "alt": "Three bar charts of the size of the first 12 coefficients. For a pluck at the middle the first bar is 0.81 and the even modes are missing, marked by open circles. For a pluck at a quarter the first bar is lower, 0.76, the second harmonic is strong, and the modes 4, 8 and 12 are missing. For a pluck at a fifth the first bar is 0.74, the harmonics 2 to 4 are stronger still, and the modes 5 and 10 are missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

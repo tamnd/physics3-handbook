@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.57pt" height="157.34pt" viewBox="0 0 204.57 157.34">
 <!-- figure m2-08-exr-loop-count from figs/M2/m2-08-exr-loop-count.py, function exr_loop_count; fig:stw-exr-loop-count -->
-<metadata id="m3-figure">{"name": "m2-08-exr-loop-count", "source": "figs/M2/m2-08-exr-loop-count.py", "function": "exr_loop_count", "labels": ["fig:stw-exr-loop-count"], "sha256": "10464d23b2ab692da6b5bc6ca5b5015c47d57595e3732c80e4f872d6db99c9f0", "alt": "A graph of the frequency in hertz, from 0 to 500, against the number that a student gave each mode, from 0 to 6. Five dots, at 154, 231, 309, 386 and 463 hertz for the numbers 1 to 5, lie on a straight line, but the line they suggest does not pass through the origin."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-exr-loop-count", "source": "figs/M2/m2-08-exr-loop-count.py", "function": "exr_loop_count", "labels": ["fig:stw-exr-loop-count"], "sha256": "eea38bd0113d44c576f33d99c092143aae186a69396dc4c7f7001336ea5dab57", "alt": "A graph of the frequency in hertz, from 0 to 500, against the number that a student gave each mode, from 0 to 6. Five dots, at 154, 231, 309, 386 and 463 hertz for the numbers 1 to 5, lie on a straight line, but the line they suggest does not pass through the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

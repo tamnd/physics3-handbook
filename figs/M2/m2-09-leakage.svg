@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.24pt" height="125.32pt" viewBox="0 0 378.24 125.32">
 <!-- figure m2-09-leakage from figs/M2/m2-09-leakage.py, function leakage; fig:fou-leakage -->
-<metadata id="m3-figure">{"name": "m2-09-leakage", "source": "figs/M2/m2-09-leakage.py", "function": "leakage", "labels": ["fig:fou-leakage"], "sha256": "08ac18d7df8db3241d1b170019aba5b7554eacd191ef55e114c11d622560b9b6", "alt": "Two plots of level in decibels from minus 100 to 0 against frequency from 80 to 120 hertz, one dot for each bin. (a) A tone on a bin: one dot at 0 decibels at 100 hertz, all others below the bottom. (b) A tone half way between two bins. With no window, the dots fall slowly from about minus 4 decibels at the peak to about minus 35 decibels 20 bins away. With the Hann window, the dots fall fast, below minus 80 decibels 20 bins away."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-leakage", "source": "figs/M2/m2-09-leakage.py", "function": "leakage", "labels": ["fig:fou-leakage"], "sha256": "100f05a7c16143c6411f4324b1c4379e701c47cd14f7f4f434732399bccf9d47", "alt": "Two plots of level in decibels from minus 100 to 0 against frequency from 80 to 120 hertz, one dot for each bin. (a) A tone on a bin: one dot at 0 decibels at 100 hertz, all others below the bottom. (b) A tone half way between two bins. With no window, the dots fall slowly from about minus 4 decibels at the peak to about minus 35 decibels 20 bins away. With the Hann window, the dots fall fast, below minus 80 decibels 20 bins away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

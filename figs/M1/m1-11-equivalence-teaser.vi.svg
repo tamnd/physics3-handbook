@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.36pt" height="162.43pt" viewBox="0 0 183.36 162.43">
 <!-- figure m1-11-equivalence-teaser from figs/M1/m1-11-equivalence-teaser.py, function teaser; fig:equivalence-teaser -->
-<metadata id="m3-figure">{"name": "m1-11-equivalence-teaser", "source": "figs/M1/m1-11-equivalence-teaser.py", "function": "teaser", "labels": ["fig:equivalence-teaser"], "sha256": "6449777dc94632a8798acecaa6ad8234b7b60eddda338e21e0af8cb05b14d9ff", "alt": "Two columns of strobe images, every 0.4 second, of a hammer and a feather that fall from rest from 1.6 metres where there is no air. At each time the hammer and the feather are at the same height. The gaps between images grow as the bodies speed up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-equivalence-teaser", "source": "figs/M1/m1-11-equivalence-teaser.py", "function": "teaser", "labels": ["fig:equivalence-teaser"], "sha256": "6449777dc94632a8798acecaa6ad8234b7b60eddda338e21e0af8cb05b14d9ff", "sidecar": "744302e5615f3ac6a72a6af263aa6f3cc800e9e327aeb8cc0e06716a773ef0db", "alt": "Two columns of strobe images, every 0.4 second, of a hammer and a feather that fall from rest from 1.6 metres where there is no air. At each time the hammer and the feather are at the same height. The gaps between images grow as the bodies speed up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

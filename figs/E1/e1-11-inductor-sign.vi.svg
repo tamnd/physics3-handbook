@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376pt" height="92.82pt" viewBox="0 0 376 92.82">
 <!-- figure e1-11-inductor-sign from figs/E1/e1-11-inductor-sign.py, function inductor_sign; fig:lac-inductor-sign -->
-<metadata id="m3-figure">{"name": "e1-11-inductor-sign", "source": "figs/E1/e1-11-inductor-sign.py", "function": "inductor_sign", "labels": ["fig:lac-inductor-sign"], "sha256": "d1afa05221544ae4268f9501924f8c3232ef4dc10c71a9b840791276f934c253", "alt": "Two panels, each with an inductor between a point a on the left and a point b on the right, and an arrow of the current I from a to b. In the first panel the current grows, a plus sign is at a and a minus sign at b. In the second panel the current falls, and the signs are the other way round."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-inductor-sign", "source": "figs/E1/e1-11-inductor-sign.py", "function": "inductor_sign", "labels": ["fig:lac-inductor-sign"], "sha256": "d1afa05221544ae4268f9501924f8c3232ef4dc10c71a9b840791276f934c253", "sidecar": "8116955cbe7cd10c52b86ff4ed4ad193367ae8941a50df8b9b01ecf9b31795ee", "alt": "Two panels, each with an inductor between a point a on the left and a point b on the right, and an arrow of the current I from a to b. In the first panel the current grows, a plus sign is at a and a minus sign at b. In the second panel the current falls, and the signs are the other way round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

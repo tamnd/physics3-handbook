@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="261.48pt" height="178.93pt" viewBox="0 0 261.48 178.93">
 <!-- figure e1-04-pair-energy from figs/E1/e1-04-pair-energy.py, function pair_energy; fig:pot-pair-energy -->
-<metadata id="m3-figure">{"name": "e1-04-pair-energy", "source": "figs/E1/e1-04-pair-energy.py", "function": "pair_energy", "labels": ["fig:pot-pair-energy"], "sha256": "c3fbdd5de1f36975ebf2e96cc7cc057978c08d9317a340f15fdbf4eac9970b7c", "alt": "A graph of potential energy U against distance r. The curve for like charges is above the axis; it is high at small r and falls toward zero. The dashed curve for unlike charges is its mirror image below the axis; it is deep at small r and rises toward zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-pair-energy", "source": "figs/E1/e1-04-pair-energy.py", "function": "pair_energy", "labels": ["fig:pot-pair-energy"], "sha256": "c3fbdd5de1f36975ebf2e96cc7cc057978c08d9317a340f15fdbf4eac9970b7c", "sidecar": "5dc4ed599642e67617391b84076e0f60faabfca28285c055e603fcf4dd450a8d", "alt": "A graph of potential energy U against distance r. The curve for like charges is above the axis; it is high at small r and falls toward zero. The dashed curve for unlike charges is its mirror image below the axis; it is deep at small r and rises toward zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

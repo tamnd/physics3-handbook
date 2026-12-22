@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="221.6pt" height="128.21pt" viewBox="0 0 221.6 128.21">
 <!-- figure m1-00-ready-graph from figs/M1/m1-00-ready-graph.py, function ready; fig:m1-ready-graph -->
-<metadata id="m3-figure">{"name": "m1-00-ready-graph", "source": "figs/M1/m1-00-ready-graph.py", "function": "ready", "labels": ["fig:m1-ready-graph"], "sha256": "4a884e5da788a43b812037d12d8a0480f54a30c09996560f824d7848db941c82", "alt": "A graph of velocity against time. The line rises straight from 0 at time 0 to 12 metres per second at 4 seconds, stays flat at 12 to 10 seconds, and falls straight to 0 at 16 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-ready-graph", "source": "figs/M1/m1-00-ready-graph.py", "function": "ready", "labels": ["fig:m1-ready-graph"], "sha256": "4a884e5da788a43b812037d12d8a0480f54a30c09996560f824d7848db941c82", "sidecar": "1cddd6d1af050ec777e8740d69b8010a1001dad39230389430b5a1f23026cabe", "alt": "A graph of velocity against time. The line rises straight from 0 at time 0 to 12 metres per second at 4 seconds, stays flat at 12 to 10 seconds, and falls straight to 0 at 16 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

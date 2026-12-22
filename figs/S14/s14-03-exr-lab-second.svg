@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.96pt" height="142.71pt" viewBox="0 0 276.96 142.71">
 <!-- figure s14-03-exr-lab-second from figs/S14/s14-03-exr-lab-second.py, function second; fig:acc-exr-lab-second -->
-<metadata id="m3-figure">{"name": "s14-03-exr-lab-second", "source": "figs/S14/s14-03-exr-lab-second.py", "function": "second", "labels": ["fig:acc-exr-lab-second"], "sha256": "867711d0c9ddd8530af4c13fa98ca0f5967c525f683e63a012d84097d92a77f5", "alt": "A graph of the distance Δx from 0 to 1.6 m against t squared from 0 to 5.5 s squared, on a fine grid. Five points rise from left to right, at 0.30, 0.60, 0.90, 1.20 and 1.50 m, close to a straight line. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-lab-second", "source": "figs/S14/s14-03-exr-lab-second.py", "function": "second", "labels": ["fig:acc-exr-lab-second"], "sha256": "dabb1de148b3ec142b1a424280f838cd00fd5217f02417b568fc53b48b918077", "alt": "A graph of the distance Δx from 0 to 1.6 m against t squared from 0 to 5.5 s squared, on a fine grid. Five points rise from left to right, at 0.30, 0.60, 0.90, 1.20 and 1.50 m, close to a straight line. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

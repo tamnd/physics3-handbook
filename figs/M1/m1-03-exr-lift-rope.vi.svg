@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="117.04pt" height="179.52pt" viewBox="0 0 117.04 179.52">
 <!-- figure m1-03-exr-lift-rope from figs/M1/m1-03-problems.py, function lift_rope; fig:exr-lift-rope -->
-<metadata id="m3-figure">{"name": "m1-03-exr-lift-rope", "source": "figs/M1/m1-03-problems.py", "function": "lift_rope", "labels": ["fig:exr-lift-rope"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "alt": "A lift car hangs from a cable with a tension of 5.5 kilonewtons; inside, a person stands on a scale."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-exr-lift-rope", "source": "figs/M1/m1-03-problems.py", "function": "lift_rope", "labels": ["fig:exr-lift-rope"], "sha256": "3db1802a062c8a11d5cc770a31dbc41bcb74b4936b056243ef38e41857fc5371", "sidecar": "41ae3d846ce80d1ae8b1435b8bf5253c8b03edd9b2c44cb08e7ba8e9aaa926fb", "alt": "A lift car hangs from a cable with a tension of 5.5 kilonewtons; inside, a person stands on a scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

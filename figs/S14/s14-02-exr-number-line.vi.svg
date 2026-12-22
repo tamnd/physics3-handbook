@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.91pt" height="43.14pt" viewBox="0 0 328.91 43.14">
 <!-- figure s14-02-exr-number-line from figs/S14/s14-02-exr-number-line.py, function street; fig:vel-exr-number-line -->
-<metadata id="m3-figure">{"name": "s14-02-exr-number-line", "source": "figs/S14/s14-02-exr-number-line.py", "function": "street", "labels": ["fig:vel-exr-number-line"], "sha256": "c7bafcd6cb9ba84a50d778235a2491b4b1e453031e4e740a213c0dd924fda2ee", "alt": "A horizontal axis x in metres from -5 to 5, with a tick at each metre but numbers only at -5, 0 and 5. A lamp post stands at 0. The word east is at the right end of the axis, next to its arrow, and west at the left end. Three dots on the axis are marked P, Q and R."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-number-line", "source": "figs/S14/s14-02-exr-number-line.py", "function": "street", "labels": ["fig:vel-exr-number-line"], "sha256": "c7bafcd6cb9ba84a50d778235a2491b4b1e453031e4e740a213c0dd924fda2ee", "sidecar": "66acb6fd1d182efbfdc1b53c1237cfdb04edab905e95894a9349a02e5487478a", "alt": "A horizontal axis x in metres from -5 to 5, with a tick at each metre but numbers only at -5, 0 and 5. A lamp post stands at 0. The word east is at the right end of the axis, next to its arrow, and west at the left end. Three dots on the axis are marked P, Q and R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

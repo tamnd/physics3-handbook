@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.02pt" height="120.85pt" viewBox="0 0 302.02 120.85">
 <!-- figure q1-01-lab-box from figs/Q1/q1-01-lab-box.py, function box; fig:cri-lab-box -->
-<metadata id="m3-figure">{"name": "q1-01-lab-box", "source": "figs/Q1/q1-01-lab-box.py", "function": "box", "labels": ["fig:cri-lab-box"], "sha256": "d25f016fe184f20c860ff4dad5dcc97b991df7c8d0711d1e8f8fca455164aa1f", "alt": "A view from above into an open rectangular box. Light enters through a narrow slit in the left end and goes to the right along the box. At the right end it passes through a small piece of DVD and spreads into a fan of rays from violet to red, at angles from about 33 to 71 degrees to the line of the box. A phone beyond the grating rests on a wedge, with its camera turned by 50 degrees towards the fan."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-lab-box", "source": "figs/Q1/q1-01-lab-box.py", "function": "box", "labels": ["fig:cri-lab-box"], "sha256": "2ab60e21ac2d4342427064c44209b42927737a3118095c6fa6121eb26d32926a", "alt": "A view from above into an open rectangular box. Light enters through a narrow slit in the left end and goes to the right along the box. At the right end it passes through a small piece of DVD and spreads into a fan of rays from violet to red, at angles from about 33 to 71 degrees to the line of the box. A phone beyond the grating rests on a wedge, with its camera turned by 50 degrees towards the fan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

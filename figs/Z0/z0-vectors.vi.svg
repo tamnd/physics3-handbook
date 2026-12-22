@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.08pt" height="115.69pt" viewBox="0 0 362.08 115.69">
 <!-- figure z0-vectors from figs/Z0/z0-vectors.py, function vectors; no label -->
-<metadata id="m3-figure">{"name": "z0-vectors", "source": "figs/Z0/z0-vectors.py", "function": "vectors", "labels": [], "sha256": "9ad72888e6bc5fe30be808e275c96ec5b810f4799ce621e6a2537bcc34463aeb", "alt": "A force F with its components F_x and F_y; three forces tip to tail and their sum F; a block with its length marked."}</metadata>
+<metadata id="m3-figure">{"name": "z0-vectors", "source": "figs/Z0/z0-vectors.py", "function": "vectors", "labels": [], "sha256": "9ad72888e6bc5fe30be808e275c96ec5b810f4799ce621e6a2537bcc34463aeb", "sidecar": "ee2a0a619daa0f078f3a1ee38e9fd1d2616988926502652d3f117fe4f80532c1", "alt": "A force F with its components F_x and F_y; three forces tip to tail and their sum F; a block with its length marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

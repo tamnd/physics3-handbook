@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.75pt" height="118.87pt" viewBox="0 0 184.75 118.87">
 <!-- figure e1-02-predict from figs/E1/e1-02-predict.py, function predict; fig:efl-predict -->
-<metadata id="m3-figure">{"name": "e1-02-predict", "source": "figs/E1/e1-02-predict.py", "function": "predict", "labels": ["fig:efl-predict"], "sha256": "ee88260580ed30c7d64ab64bdd62188a7ef2c4cb11f440f44790fcc7d03ade98", "alt": "A charge +q on the left and a charge -q on the right, 10 cm apart on a horizontal line. A point M is midway between them, and a point P is 5 cm above M."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-predict", "source": "figs/E1/e1-02-predict.py", "function": "predict", "labels": ["fig:efl-predict"], "sha256": "ee88260580ed30c7d64ab64bdd62188a7ef2c4cb11f440f44790fcc7d03ade98", "sidecar": "ddc502f6d00518ee329f960e3bba81ffdea4b25fcf91b1658eedf0a9a3e1c206", "alt": "A charge +q on the left and a charge -q on the right, 10 cm apart on a horizontal line. A point M is midway between them, and a point P is 5 cm above M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.1pt" height="158.09pt" viewBox="0 0 260.1 158.09">
 <!-- figure m1-13-foucault-rate-vs-latitude from figs/M1/m1-13-foucault-rate-vs-latitude.py, function rate; fig:foucault-rate-vs-latitude -->
-<metadata id="m3-figure">{"name": "m1-13-foucault-rate-vs-latitude", "source": "figs/M1/m1-13-foucault-rate-vs-latitude.py", "function": "rate", "labels": ["fig:foucault-rate-vs-latitude"], "sha256": "bf7ebfdc138bc7f4b0ef635f8a6ca87aa74d4bd12cf641d583b32c44b05ca623", "alt": "A graph of the turn rate of a Foucault pendulum in degrees an hour against the latitude from 90 degrees south to 90 degrees north. The curve is a sine: 15.04 at the North Pole, zero at the equator and minus 15.04 at the South Pole. Points mark Paris at 11.33, Hanoi at 5.40, Ho Chi Minh City at 2.81 and Sydney at minus 8.39. Positive rates are clockwise seen from above, negative rates anticlockwise."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-foucault-rate-vs-latitude", "source": "figs/M1/m1-13-foucault-rate-vs-latitude.py", "function": "rate", "labels": ["fig:foucault-rate-vs-latitude"], "sha256": "0e8772588c2935cc1f29497f4da24efb6adac6095027ee8007f09bd2d16df68a", "alt": "A graph of the turn rate of a Foucault pendulum in degrees an hour against the latitude from 90 degrees south to 90 degrees north. The curve is a sine: 15.04 at the North Pole, zero at the equator and minus 15.04 at the South Pole. Points mark Paris at 11.33, Hanoi at 5.40, Ho Chi Minh City at 2.81 and Sydney at minus 8.39. Positive rates are clockwise seen from above, negative rates anticlockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

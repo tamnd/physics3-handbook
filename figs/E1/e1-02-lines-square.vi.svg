@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.62pt" height="147.95pt" viewBox="0 0 290.62 147.95">
 <!-- figure e1-02-lines-square from figs/E1/e1-02-lines-square.py, function square; fig:efl-lines-square -->
-<metadata id="m3-figure">{"name": "e1-02-lines-square", "source": "figs/E1/e1-02-lines-square.py", "function": "square", "labels": ["fig:efl-lines-square"], "sha256": "beba3e6095e2c279a8addbf0e6f58808c4f2988a0ebb00460db445639dc2c172", "alt": "Two panels with four charges on the corners of a square. In the first, all four charges are positive; their lines go outward and bend away from the centre, where the field is zero. In the second, the signs alternate round the square; the lines go from each positive charge to the two negative charges next to it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-lines-square", "source": "figs/E1/e1-02-lines-square.py", "function": "square", "labels": ["fig:efl-lines-square"], "sha256": "beba3e6095e2c279a8addbf0e6f58808c4f2988a0ebb00460db445639dc2c172", "sidecar": "56f668d1510fd3a52cd835c07e865e5600d95f23f5b539a7ba6b2782e6ce8891", "alt": "Two panels with four charges on the corners of a square. In the first, all four charges are positive; their lines go outward and bend away from the centre, where the field is zero. In the second, the signs alternate round the square; the lines go from each positive charge to the two negative charges next to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

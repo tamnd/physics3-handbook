@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.7pt" height="118.87pt" viewBox="0 0 226.7 118.87">
 <!-- figure e1-02-water from figs/E1/e1-02-water.py, function water; fig:efl-water -->
-<metadata id="m3-figure">{"name": "e1-02-water", "source": "figs/E1/e1-02-water.py", "function": "water", "labels": ["fig:efl-water"], "sha256": "5e8429a062e1dda6c256cb175be601e736c888f8c4eec5564ce9d563d01aaa83", "alt": "A water molecule drawn to scale: a large oxygen atom with two smaller hydrogen atoms attached at an angle of 104.5 degrees, each 95.8 picometres from the oxygen. The oxygen side is marked with a negative sign, the hydrogen side with positive signs, and an arrow p points from the oxygen toward the point midway between the two hydrogen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-water", "source": "figs/E1/e1-02-water.py", "function": "water", "labels": ["fig:efl-water"], "sha256": "5e8429a062e1dda6c256cb175be601e736c888f8c4eec5564ce9d563d01aaa83", "sidecar": "4b3f7f81ee04a0a4e290bce25eea15ae68d258992f3ce850ee1795c9d54f5da3", "alt": "A water molecule drawn to scale: a large oxygen atom with two smaller hydrogen atoms attached at an angle of 104.5 degrees, each 95.8 picometres from the oxygen. The oxygen side is marked with a negative sign, the hydrogen side with positive signs, and an arrow p points from the oxygen toward the point midway between the two hydrogen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

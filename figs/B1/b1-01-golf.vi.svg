@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.83pt" height="135.51pt" viewBox="0 0 313.83 135.51">
 <!-- figure b1-01-golf from figs/B1/b1-01-golf.py, function golf; fig:kck-golf -->
-<metadata id="m3-figure">{"name": "b1-01-golf", "source": "figs/B1/b1-01-golf.py", "function": "golf", "labels": ["fig:kck-golf"], "sha256": "2de39489fbd811b4e4779fdff1166b63a2c01b04fea0e0f4f06a1a0e6d9f6aa3", "alt": "A side view of two golf drives: the height in metres, from 0 to 25, against the distance in metres, from 0 to 220. Both leave the origin at the same angle. The drive with backspin, solid, climbs to about 20 metres and lands near 206 metres. The drive with no spin, dashed, rises only to about 6 metres and lands near 116 metres."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-golf", "source": "figs/B1/b1-01-golf.py", "function": "golf", "labels": ["fig:kck-golf"], "sha256": "2de39489fbd811b4e4779fdff1166b63a2c01b04fea0e0f4f06a1a0e6d9f6aa3", "sidecar": "ac53c8468c621813a11c4bf677c37e66977905861bc6681b24f1bc4ee6d45fb9", "alt": "A side view of two golf drives: the height in metres, from 0 to 25, against the distance in metres, from 0 to 220. Both leave the origin at the same angle. The drive with backspin, solid, climbs to about 20 metres and lands near 206 metres. The drive with no spin, dashed, rises only to about 6 metres and lands near 116 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

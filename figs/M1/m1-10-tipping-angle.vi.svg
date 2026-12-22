@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="161.31pt" viewBox="0 0 377.57 161.31">
 <!-- figure m1-10-tipping-angle from figs/M1/m1-10-tipping-angle.py, function tipping; fig:tipping-angle -->
-<metadata id="m3-figure">{"name": "m1-10-tipping-angle", "source": "figs/M1/m1-10-tipping-angle.py", "function": "tipping", "labels": ["fig:tipping-angle"], "sha256": "be0053108989ab995d2fb6dfd48011351df3ac212e10e19e7157805cfde268dd", "alt": "Three drawings in a row, each tilted to the right about the lower right edge of its base, with its centre of gravity marked and a dashed vertical line from it down through that edge. (a) A tall box at 26.6 degrees. (b) A bus seen from the front, tilted about its right wheels, at 46 degrees. (c) The Tower of Pisa, a tall cylinder on a wider foundation, at 23 degrees. The panels are not to the same scale."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-tipping-angle", "source": "figs/M1/m1-10-tipping-angle.py", "function": "tipping", "labels": ["fig:tipping-angle"], "sha256": "be0053108989ab995d2fb6dfd48011351df3ac212e10e19e7157805cfde268dd", "sidecar": "f244a4faa28d4df95d396d54c091d3e3b35cd016b33820f462090d505607657c", "alt": "Three drawings in a row, each tilted to the right about the lower right edge of its base, with its centre of gravity marked and a dashed vertical line from it down through that edge. (a) A tall box at 26.6 degrees. (b) A bus seen from the front, tilted about its right wheels, at 46 degrees. (c) The Tower of Pisa, a tall cylinder on a wider foundation, at 23 degrees. The panels are not to the same scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.52pt" height="89.14pt" viewBox="0 0 226.52 89.14">
 <!-- figure e1-03-exr-cavity from figs/E1/e1-03-exr-cavity.py, function cav; fig:gau-exr-cavity -->
-<metadata id="m3-figure">{"name": "e1-03-exr-cavity", "source": "figs/E1/e1-03-exr-cavity.py", "function": "cav", "labels": ["fig:gau-exr-cavity"], "sha256": "4c15ccff705a6e925c9544df3b6862b12d4a7f8fb274af96d11512346d42f94a", "alt": "The cut through a thick metal spherical shell with centre O. A positive point charge q sits in the hole, off the centre, halfway to the inner wall. A point P lies outside the shell, on a line from O, at about four times the outer radius."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-cavity", "source": "figs/E1/e1-03-exr-cavity.py", "function": "cav", "labels": ["fig:gau-exr-cavity"], "sha256": "9c93fa6d7a8469d89daa7763c5a502b290d3eb19428f19fede39278fb6dd2f93", "alt": "The cut through a thick metal spherical shell with centre O. A positive point charge q sits in the hole, off the centre, halfway to the inner wall. A point P lies outside the shell, on a line from O, at about four times the outer radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

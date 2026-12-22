@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.34pt" height="158.68pt" viewBox="0 0 367.34 158.68">
 <!-- figure e1-08-wire-compass from figs/E1/e1-08-wire-compass.py, function compass; fig:bsv-wire-compass -->
-<metadata id="m3-figure">{"name": "e1-08-wire-compass", "source": "figs/E1/e1-08-wire-compass.py", "function": "compass", "labels": ["fig:bsv-wire-compass"], "sha256": "7a8773e3eec180912326be6c54234d29c23f3709c847f0f47404ef17826cb002", "alt": "(a) A side view: a horizontal wire with an arrow toward the north, 5 centimetres above a flat compass on a table. (b) A top view with north up: an arrow north for the field of the Earth, 20 microtesla, an arrow west for the field of the wire, 40 microtesla, twice as long, and their sum pointing up and to the left. The compass needle lies along the sum, 63 degrees west of north."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-wire-compass", "source": "figs/E1/e1-08-wire-compass.py", "function": "compass", "labels": ["fig:bsv-wire-compass"], "sha256": "7a8773e3eec180912326be6c54234d29c23f3709c847f0f47404ef17826cb002", "sidecar": "6128cc2940cc4252ac9a619290d185568425a482cf5cf75f1bf32c846d624dd6", "alt": "(a) A side view: a horizontal wire with an arrow toward the north, 5 centimetres above a flat compass on a table. (b) A top view with north up: an arrow north for the field of the Earth, 20 microtesla, an arrow west for the field of the wire, 40 microtesla, twice as long, and their sum pointing up and to the left. The compass needle lies along the sum, 63 degrees west of north."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

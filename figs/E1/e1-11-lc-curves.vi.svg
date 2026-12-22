@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.62pt" height="139.86pt" viewBox="0 0 376.62 139.86">
 <!-- figure e1-11-lc-curves from figs/E1/e1-11-lc-curves.py, function lc_curves; fig:lac-lc-curves -->
-<metadata id="m3-figure">{"name": "e1-11-lc-curves", "source": "figs/E1/e1-11-lc-curves.py", "function": "lc_curves", "labels": ["fig:lac-lc-curves"], "sha256": "2b6418bfc2f858e01f9d127de95c67b759a486ac5ae77e26b834709465f17b74", "alt": "Two graphs against t over T from 0 to 2. The first shows the charge as a cosine and the current as a minus sine, each between minus 1 and 1. The second shows the energy of the capacitor as cosine squared and the energy of the coil as sine squared, both between 0 and 1, with their sum, a flat line at 1."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-lc-curves", "source": "figs/E1/e1-11-lc-curves.py", "function": "lc_curves", "labels": ["fig:lac-lc-curves"], "sha256": "2b6418bfc2f858e01f9d127de95c67b759a486ac5ae77e26b834709465f17b74", "sidecar": "b99b990f63484aae0e82a76f34afa202f7d44586ff77257e5a4ff1ee1b659020", "alt": "Two graphs against t over T from 0 to 2. The first shows the charge as a cosine and the current as a minus sine, each between minus 1 and 1. The second shows the energy of the capacitor as cosine squared and the energy of the coil as sine squared, both between 0 and 1, with their sum, a flat line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

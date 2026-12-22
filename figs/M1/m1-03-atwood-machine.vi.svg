@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.78pt" height="183.17pt" viewBox="0 0 364.78 183.17">
 <!-- figure m1-03-atwood-machine from figs/M1/m1-03-free-body-diagrams.py, function atwood_machine; fig:atwood-machine -->
-<metadata id="m3-figure">{"name": "m1-03-atwood-machine", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "atwood_machine", "labels": ["fig:atwood-machine"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "alt": "An Atwood machine with masses of 1.0 and 1.2 kilograms, the free-body diagrams of the two masses, and the tension between the two weights for three pairs of masses."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-atwood-machine", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "atwood_machine", "labels": ["fig:atwood-machine"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "sidecar": "5fdb7c31de971f2b536672c8d2e893eba0ec990357db5c72b82da7e4fa667d07", "alt": "An Atwood machine with masses of 1.0 and 1.2 kilograms, the free-body diagrams of the two masses, and the tension between the two weights for three pairs of masses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

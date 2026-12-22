@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126.86pt" height="159.16pt" viewBox="0 0 126.86 159.16">
 <!-- figure e1-03-exr-disc-cone from figs/E1/e1-03-exr-disc-cone.py, function cone; fig:gau-exr-disc-cone -->
-<metadata id="m3-figure">{"name": "e1-03-exr-disc-cone", "source": "figs/E1/e1-03-exr-disc-cone.py", "function": "cone", "labels": ["fig:gau-exr-disc-cone"], "sha256": "0453fe3a6acf561b9f4bb5e136dce12928f490f1a499b7c66374df59652e2531", "alt": "A side view of a flat disc of radius a with a positive charge q on its axis at the distance d. Two straight lines from the charge to the rim of the disc make the half angle theta with the axis, and a dashed arc of a sphere centred on the charge passes through the rim."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-disc-cone", "source": "figs/E1/e1-03-exr-disc-cone.py", "function": "cone", "labels": ["fig:gau-exr-disc-cone"], "sha256": "db5cbc0f3856c802104a5f61a3711c44d86cd62404d68df24c1ed7da6965e63d", "sidecar": "aed5584552d37ff181e51d31a4f175a6945c7359ffd54a464f4f1d174289cf2c", "alt": "A side view of a flat disc of radius a with a positive charge q on its axis at the distance d. Two straight lines from the charge to the rim of the disc make the half angle theta with the axis, and a dashed arc of a sphere centred on the charge passes through the rim."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.41pt" height="173.78pt" viewBox="0 0 210.41 173.78">
 <!-- figure e1-07-circle from figs/E1/e1-07-circle.py, function circle; fig:mag-circle -->
-<metadata id="m3-figure">{"name": "e1-07-circle", "source": "figs/E1/e1-07-circle.py", "function": "circle", "labels": ["fig:mag-circle"], "sha256": "a956386d131676d6bce26c30242ea8fd76b290a2af21541f846bff266f0c910a", "alt": "A circle in a region of crosses, a field into the page. A positive charge goes round the circle against the turn of a clock. At three points the velocity v is drawn along the circle and the force F toward the centre. A radius from the centre is labelled r."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-circle", "source": "figs/E1/e1-07-circle.py", "function": "circle", "labels": ["fig:mag-circle"], "sha256": "a956386d131676d6bce26c30242ea8fd76b290a2af21541f846bff266f0c910a", "sidecar": "5413ea973ca64410bcf120210c039c8122b512a48745ce0a2c56b03021b3461f", "alt": "A circle in a region of crosses, a field into the page. A positive charge goes round the circle against the turn of a clock. At three points the velocity v is drawn along the circle and the force F toward the centre. A radius from the centre is labelled r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

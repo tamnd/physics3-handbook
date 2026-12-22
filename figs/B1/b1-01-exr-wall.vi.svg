@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.26pt" height="135.51pt" viewBox="0 0 314.26 135.51">
 <!-- figure b1-01-exr-wall from figs/B1/b1-01-exr-wall.py, function wall; fig:kck-exr-wall -->
-<metadata id="m3-figure">{"name": "b1-01-exr-wall", "source": "figs/B1/b1-01-exr-wall.py", "function": "wall", "labels": ["fig:kck-exr-wall"], "sha256": "fa0108c42be61f6f71b526248da98dfa69980b6aecc553e1e082e6e8a7e7915e", "alt": "A side view of a free kick, with the distance x in metres from 0 to 27 and the height z in metres from 0 to 4. A wall stands at 9.15 metres, 2 metres high, and a goal post at 25 metres holds the crossbar 2.44 metres up. A curve starts on the ground at 0, passes just over the wall, and passes the goal line about 3.5 metres up, over the bar."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-exr-wall", "source": "figs/B1/b1-01-exr-wall.py", "function": "wall", "labels": ["fig:kck-exr-wall"], "sha256": "fa0108c42be61f6f71b526248da98dfa69980b6aecc553e1e082e6e8a7e7915e", "sidecar": "0dddcc09563dab981958f2becca56ab6d4e913d61c6bd9ee791ef1e9f87de583", "alt": "A side view of a free kick, with the distance x in metres from 0 to 27 and the height z in metres from 0 to 4. A wall stands at 9.15 metres, 2 metres high, and a goal post at 25 metres holds the crossbar 2.44 metres up. A curve starts on the ground at 0, passes just over the wall, and passes the goal line about 3.5 metres up, over the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.91pt" height="188.13pt" viewBox="0 0 209.91 188.13">
 <!-- figure f3-01-methane from figs/F3/f3-01-methane.py, function methane; fig:vec-methane -->
-<metadata id="m3-figure">{"name": "f3-01-methane", "source": "figs/F3/f3-01-methane.py", "function": "methane", "labels": ["fig:vec-methane"], "sha256": "93da7e3fc32e9c44fd8d20cf6580b8da83d859736be6c1331b1d5dcbca213c3b", "alt": "A cube drawn in perspective, with a dot C at its centre. Four of its eight corners, no two on one edge, carry dots H, and dashed lines along the diagonals of the faces join each pair of them. A line goes from C to each H: the four bonds. Two of the bonds are shaded, and an arc between them is marked 109.47 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-methane", "source": "figs/F3/f3-01-methane.py", "function": "methane", "labels": ["fig:vec-methane"], "sha256": "93da7e3fc32e9c44fd8d20cf6580b8da83d859736be6c1331b1d5dcbca213c3b", "sidecar": "9739bb15c00c8da7c920e139b604c54019242d83a0c7d73c1e8e1fe8987c7e85", "alt": "A cube drawn in perspective, with a dot C at its centre. Four of its eight corners, no two on one edge, carry dots H, and dashed lines along the diagonals of the faces join each pair of them. A line goes from C to each H: the four bonds. Two of the bonds are shaded, and an arc between them is marked 109.47 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

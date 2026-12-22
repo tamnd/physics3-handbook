@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.95pt" height="89.38pt" viewBox="0 0 339.95 89.38">
 <!-- figure e1-07-force-signs from figs/E1/e1-07-force-signs.py, function signs; fig:mag-force-signs -->
-<metadata id="m3-figure">{"name": "e1-07-force-signs", "source": "figs/E1/e1-07-force-signs.py", "function": "signs", "labels": ["fig:mag-force-signs"], "sha256": "83a9eaa5ef904751032a4c9b55670b066208a21c20c39f363f20966d363a8137", "alt": "Four panels, each with crosses for a field into the page. In the first, a positive charge moves to the right, and its force points up. In the second, a negative charge moves to the right, and its force points down. In the third, a charge moves into the page, along the field, and feels no force. In the fourth, a charge at rest feels no force."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-force-signs", "source": "figs/E1/e1-07-force-signs.py", "function": "signs", "labels": ["fig:mag-force-signs"], "sha256": "83a9eaa5ef904751032a4c9b55670b066208a21c20c39f363f20966d363a8137", "sidecar": "34a06f547aa43264278bd04069a7d7eac16a1c12344e55c2dffcdaeace234feb", "alt": "Four panels, each with crosses for a field into the page. In the first, a positive charge moves to the right, and its force points up. In the second, a negative charge moves to the right, and its force points down. In the third, a charge moves into the page, along the field, and feels no force. In the fourth, a charge at rest feels no force."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

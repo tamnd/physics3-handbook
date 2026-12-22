@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.64pt" height="236.01pt" viewBox="0 0 383.64 236.01">
 <!-- figure e1-01-balloon-setup from figs/E1/e1-01-balloon-setup.py, function setup; fig:chg-balloon-setup -->
-<metadata id="m3-figure">{"name": "e1-01-balloon-setup", "source": "figs/E1/e1-01-balloon-setup.py", "function": "setup", "labels": ["fig:chg-balloon-setup"], "sha256": "2bd787730c71769831313cab6910fe729850c6cc59fd2b8fb2ed2cfc1c693d9a", "alt": "Two equal balloons hang from one point on a shelf by threads of length L. After both are rubbed, they push each other apart, and each thread makes an angle theta with the vertical. The distance between the centres of the balloons is d. A ruler is held behind the balloons at the height of their centres, and a phone takes a photo from the front."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-balloon-setup", "source": "figs/E1/e1-01-balloon-setup.py", "function": "setup", "labels": ["fig:chg-balloon-setup"], "sha256": "84a88205e3f536cdc3a66b34ad37addd67672f4d5efaf636175a1d00ff2805bd", "sidecar": "d676ad6dec53cc44b494da6a3cae007b3f0f043d8b12bb9bf49170be0d6cc0b3", "alt": "Two equal balloons hang from one point on a shelf by threads of length L. After both are rubbed, they push each other apart, and each thread makes an angle theta with the vertical. The distance between the centres of the balloons is d. A ruler is held behind the balloons at the height of their centres, and a phone takes a photo from the front."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

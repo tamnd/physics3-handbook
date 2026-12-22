@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.52pt" height="112.97pt" viewBox="0 0 377.52 112.97">
 <!-- figure b1-01-wakes from figs/B1/b1-01-wakes.py, function wakes; fig:kck-wakes -->
-<metadata id="m3-figure">{"name": "b1-01-wakes", "source": "figs/B1/b1-01-wakes.py", "function": "wakes", "labels": ["fig:kck-wakes"], "sha256": "6a6587d7749297512d924f682ce2ff97dcf01abf2f2478e7c40ed46add301bf7", "alt": "Two balls side by side, with the air coming from the left. In the left drawing, marked laminar, the flow leaves the ball at dots 75 degrees from the front, a little before the top and the bottom, and a wide shaded wake trails behind the ball. In the right drawing, marked turbulent, the flow leaves at dots 135 degrees from the front, on the back of the ball, and the shaded wake behind it is narrower."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-wakes", "source": "figs/B1/b1-01-wakes.py", "function": "wakes", "labels": ["fig:kck-wakes"], "sha256": "6a6587d7749297512d924f682ce2ff97dcf01abf2f2478e7c40ed46add301bf7", "sidecar": "500b912e604f842ab8718d73f250f84a046cda64ff8ebeb292f08b8a7ad7f990", "alt": "Two balls side by side, with the air coming from the left. In the left drawing, marked laminar, the flow leaves the ball at dots 75 degrees from the front, a little before the top and the bottom, and a wide shaded wake trails behind the ball. In the right drawing, marked turbulent, the flow leaves at dots 135 degrees from the front, on the back of the ball, and the shaded wake behind it is narrower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

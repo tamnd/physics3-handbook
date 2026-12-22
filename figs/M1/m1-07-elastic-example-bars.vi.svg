@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.74pt" height="157.34pt" viewBox="0 0 238.74 157.34">
 <!-- figure m1-07-elastic-example-bars from figs/M1/m1-07-elastic-example-bars.py, function bars; fig:elastic-example-bars -->
-<metadata id="m3-figure">{"name": "m1-07-elastic-example-bars", "source": "figs/M1/m1-07-elastic-example-bars.py", "function": "bars", "labels": ["fig:elastic-example-bars"], "sha256": "9c3408ac6bd35c812c3ba075173f007f2f427acf48a8e4900a152e448ba3e617", "alt": "Two pairs of stacked bars. Left, momentum in kilogram metres per second: before, 6.0 all from cart 1; after, 2.0 from cart 1 and 4.0 from cart 2, the same total. Right, kinetic energy in joules: before, 9.0 all from cart 1; after, 1.0 from cart 1 and 8.0 from cart 2, the same total. A dashed line marks each total."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-elastic-example-bars", "source": "figs/M1/m1-07-elastic-example-bars.py", "function": "bars", "labels": ["fig:elastic-example-bars"], "sha256": "9c3408ac6bd35c812c3ba075173f007f2f427acf48a8e4900a152e448ba3e617", "sidecar": "d9936b293ca94ed3f985925aec6cb09f4050eb4f588120c02a6ff21f2892799a", "alt": "Two pairs of stacked bars. Left, momentum in kilogram metres per second: before, 6.0 all from cart 1; after, 2.0 from cart 1 and 4.0 from cart 2, the same total. Right, kinetic energy in joules: before, 9.0 all from cart 1; after, 1.0 from cart 1 and 8.0 from cart 2, the same total. A dashed line marks each total."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

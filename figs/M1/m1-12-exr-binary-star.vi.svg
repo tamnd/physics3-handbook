@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.57pt" height="160.91pt" viewBox="0 0 182.57 160.91">
 <!-- figure m1-12-exr-binary-star from figs/M1/m1-12-exr-binary-star.py, function binary_star; fig:exr-binary-star -->
-<metadata id="m3-figure">{"name": "m1-12-exr-binary-star", "source": "figs/M1/m1-12-exr-binary-star.py", "function": "binary_star", "labels": ["fig:exr-binary-star"], "sha256": "be633c159aebd3db0a3cd39298918ee1cc78c4ee13a951bc785b1719b2fec50e", "alt": "Two circles around a common centre C, a smaller one and a larger one. A large dot, star 1, sits on the small circle and a smaller dot, star 2, on the large circle, on the opposite side of C along one straight line. Arrows at the stars show their velocities, in opposite directions, the one of star 2 longer."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-exr-binary-star", "source": "figs/M1/m1-12-exr-binary-star.py", "function": "binary_star", "labels": ["fig:exr-binary-star"], "sha256": "be633c159aebd3db0a3cd39298918ee1cc78c4ee13a951bc785b1719b2fec50e", "sidecar": "60d3a8f28552eb08ca239c41704c9b640c86faded9eb7e57f69102c6a3fb4738", "alt": "Two circles around a common centre C, a smaller one and a larger one. A large dot, star 1, sits on the small circle and a smaller dot, star 2, on the large circle, on the opposite side of C along one straight line. Arrows at the stars show their velocities, in opposite directions, the one of star 2 longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="110.23pt" viewBox="0 0 320.5 110.23">
 <!-- figure s14-01-sig-figs from figs/S14/s14-01-sig-figs.py, function figs; fig:msr-sig-figs -->
-<metadata id="m3-figure">{"name": "s14-01-sig-figs", "source": "figs/S14/s14-01-sig-figs.py", "function": "figs", "labels": ["fig:msr-sig-figs"], "sha256": "065a55756af82d473a3ebf006af6368139fbf5074dd1b8a5a6474260c35fbea0", "alt": "Left, a calculator screen shows 1.633986928; the first three digits 1.63 are dark and the rest are grey. A brace under 1.63 is marked 'from the measurement', and a brace over the grey digits is marked 'from the division only'. An arrow leads to a box on the right that shows 1.63 m/s, marked 'the result'."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-sig-figs", "source": "figs/S14/s14-01-sig-figs.py", "function": "figs", "labels": ["fig:msr-sig-figs"], "sha256": "065a55756af82d473a3ebf006af6368139fbf5074dd1b8a5a6474260c35fbea0", "sidecar": "1b1afc8bb43349e9d7c7815c5f548c26cdfb2014ee1e3a69f9afa7e87e4ec922", "alt": "Left, a calculator screen shows 1.633986928; the first three digits 1.63 are dark and the rest are grey. A brace under 1.63 is marked 'from the measurement', and a brace over the grey digits is marked 'from the division only'. An arrow leads to a box on the right that shows 1.63 m/s, marked 'the result'."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

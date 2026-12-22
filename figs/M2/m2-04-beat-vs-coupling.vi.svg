@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m2-04-beat-vs-coupling from figs/M2/m2-04-beat-vs-coupling.py, function beat_vs_coupling; fig:cpl-beat-vs-coupling -->
-<metadata id="m3-figure">{"name": "m2-04-beat-vs-coupling", "source": "figs/M2/m2-04-beat-vs-coupling.py", "function": "beat_vs_coupling", "labels": ["fig:cpl-beat-vs-coupling"], "sha256": "9a1e682aa330b676aea803df0a436fd7c400a55a39f58005278004f153beb9b8", "alt": "A graph with logarithmic scales of the beat period in seconds, from 2 to 2000, against the coupling ratio, from 0.003 to 0.3. Three nearly straight lines fall from upper left to lower right with slope minus one, for pendulum lengths of 0.5, 1 and 2 metres; the longer pendulum has the longer beat period. A dot on the 1 metre line marks a coupling of 0.01 and a beat period of about 200 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-beat-vs-coupling", "source": "figs/M2/m2-04-beat-vs-coupling.py", "function": "beat_vs_coupling", "labels": ["fig:cpl-beat-vs-coupling"], "sha256": "9a1e682aa330b676aea803df0a436fd7c400a55a39f58005278004f153beb9b8", "sidecar": "2592e045c5bcfa78da426bda266ae54db8b210b4d8887b09eb5850e13cd12b56", "alt": "A graph with logarithmic scales of the beat period in seconds, from 2 to 2000, against the coupling ratio, from 0.003 to 0.3. Three nearly straight lines fall from upper left to lower right with slope minus one, for pendulum lengths of 0.5, 1 and 2 metres; the longer pendulum has the longer beat period. A dot on the 1 metre line marks a coupling of 0.01 and a beat period of about 200 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

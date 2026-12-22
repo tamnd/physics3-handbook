@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.61pt" height="160.17pt" viewBox="0 0 298.61 160.17">
 <!-- figure q1-02-bertozzi-v2 from figs/Q1/q1-02-bertozzi-v2.py, function bertozzi_v2; fig:fst-bertozzi-v2 -->
-<metadata id="m3-figure">{"name": "q1-02-bertozzi-v2", "source": "figs/Q1/q1-02-bertozzi-v2.py", "function": "bertozzi_v2", "labels": ["fig:fst-bertozzi-v2"], "sha256": "44239b19cf4d90fefcaf177a88e02a5a1535f2afcb645e85a65b56611a8e1a85", "alt": "A plot of the square of the speed, in units of 10 to the 16 square metres per square second, against the kinetic energy from 0 to 16 MeV. A straight line from the origin, labelled Newton, rises steeply and leaves the top of the plot at about 0.34 MeV. A dashed horizontal line at 8.99 is labelled c squared. Five measured points lie at 6.76, 7.44, 8.28, 8.75 and 9.00 for 0.5, 1.0, 1.5, 4.5 and 15 MeV: they rise at first and then stay near the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-bertozzi-v2", "source": "figs/Q1/q1-02-bertozzi-v2.py", "function": "bertozzi_v2", "labels": ["fig:fst-bertozzi-v2"], "sha256": "46b9f24a466459888b3bdf7cbc63a91a5061d2af319f80973b7f221c85ffe273", "alt": "A plot of the square of the speed, in units of 10 to the 16 square metres per square second, against the kinetic energy from 0 to 16 MeV. A straight line from the origin, labelled Newton, rises steeply and leaves the top of the plot at about 0.34 MeV. A dashed horizontal line at 8.99 is labelled c squared. Five measured points lie at 6.76, 7.44, 8.28, 8.75 and 9.00 for 0.5, 1.0, 1.5, 4.5 and 15 MeV: they rise at first and then stay near the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

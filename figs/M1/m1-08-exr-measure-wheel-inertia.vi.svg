@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="97.08pt" height="197.74pt" viewBox="0 0 97.08 197.74">
 <!-- figure m1-08-exr-measure-wheel-inertia from figs/M1/m1-08-exr-measure-wheel-inertia.py, function wheel; fig:exr-measure-wheel-inertia -->
-<metadata id="m3-figure">{"name": "m1-08-exr-measure-wheel-inertia", "source": "figs/M1/m1-08-exr-measure-wheel-inertia.py", "function": "wheel", "labels": ["fig:exr-measure-wheel-inertia"], "sha256": "e0e0fa274bf37407c1e6ba69da73916ceed978a6a346b3819345f5e0d2ac3582", "alt": "A large wheel on a fixed axle, seen along the axle, with a small hub of radius r at its centre. A cord wound on the hub hangs down from the right side of the hub and carries a block of mass m. A dashed outline lower down shows the block after it has fallen the height h."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-exr-measure-wheel-inertia", "source": "figs/M1/m1-08-exr-measure-wheel-inertia.py", "function": "wheel", "labels": ["fig:exr-measure-wheel-inertia"], "sha256": "2f266f4091fc00e9f66b67ba679c18fec72423e373bc6d8f442b1ddb96438174", "sidecar": "299b1c5cb01ad0776b2aa761260429108a005bde726f323604687078256dd754", "alt": "A large wheel on a fixed axle, seen along the axle, with a small hub of radius r at its centre. A cord wound on the hub hangs down from the right side of the hub and carries a block of mass m. A dashed outline lower down shows the block after it has fallen the height h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="98.96pt" height="150.76pt" viewBox="0 0 98.96 150.76">
 <!-- figure b1-01-predict from figs/B1/b1-01-predict.py, function predict; fig:kck-predict -->
-<metadata id="m3-figure">{"name": "b1-01-predict", "source": "figs/B1/b1-01-predict.py", "function": "predict", "labels": ["fig:kck-predict"], "sha256": "13d0faf6597016e24dcea9d68149277abbbfe57089790d3373fb96f10c144a4f", "alt": "A ball seen from above at the bottom, with an arrow up the page for its motion and a curved arrow round it against the turn of the hands of a clock for its spin. Three paths leave the ball: A bends to the left, B goes straight up and C bends to the right."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-predict", "source": "figs/B1/b1-01-predict.py", "function": "predict", "labels": ["fig:kck-predict"], "sha256": "13d0faf6597016e24dcea9d68149277abbbfe57089790d3373fb96f10c144a4f", "sidecar": "d56fafc2bb07408d37a4f6e5c84de939820056b9eb457c188f44c83a1c5a6926", "alt": "A ball seen from above at the bottom, with an arrow up the page for its motion and a curved arrow round it against the turn of the hands of a clock for its spin. Three paths leave the ball: A bends to the left, B goes straight up and C bends to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.91pt" height="205.68pt" viewBox="0 0 348.91 205.68">
 <!-- figure m1-09-diver-tuck from figs/M1/m1-09-diver-tuck.py, function dive; fig:diver-tuck -->
-<metadata id="m3-figure">{"name": "m1-09-diver-tuck", "source": "figs/M1/m1-09-diver-tuck.py", "function": "dive", "labels": ["fig:diver-tuck"], "sha256": "6a2cb025b80b70d9d8322f7361961643b496014036979c99d2013208f89b5d07", "alt": "Two panels. Left: a diver leaves a board at the left. Her centre of mass, a dot, rises and falls on a dashed parabola to the water. She is drawn at five times: straight at the start, then curled into a tight ball that turns fast, then straight again head first into the water. Right: a graph of her angular velocity against time: 2 radians per second, then about 8 in the tuck, then 2 again."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-diver-tuck", "source": "figs/M1/m1-09-diver-tuck.py", "function": "dive", "labels": ["fig:diver-tuck"], "sha256": "ffe4c87d08ffc89b2f57495259c1de9f8fc8c70f74a457e4f4dbc41b50f54acc", "sidecar": "0db9dd38a6d33fb0d509186e67a52c4479f0cc32dd868fabea7e605643c3d74f", "alt": "Two panels. Left: a diver leaves a board at the left. Her centre of mass, a dot, rises and falls on a dashed parabola to the water. She is drawn at five times: straight at the start, then curled into a tight ball that turns fast, then straight again head first into the water. Right: a graph of her angular velocity against time: 2 radians per second, then about 8 in the tuck, then 2 again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

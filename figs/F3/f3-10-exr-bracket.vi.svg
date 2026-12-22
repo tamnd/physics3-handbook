@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.38pt" height="121.74pt" viewBox="0 0 162.38 121.74">
 <!-- figure f3-10-exr-bracket from figs/F3/f3-10-exr-bracket.py, function bracket; fig:mtx-exr-bracket -->
-<metadata id="m3-figure">{"name": "f3-10-exr-bracket", "source": "figs/F3/f3-10-exr-bracket.py", "function": "bracket", "labels": ["fig:mtx-exr-bracket"], "sha256": "ddfec31c2af47086ceb80f69127efeeb153306611f7db65333f9bb456695636d", "alt": "A wall on the left, hatched. A level bar BC sticks out from the point B on the wall, 1.2 metres long, and a slanting bar AC runs from the point A on the wall, 0.80 metres above B, down to C. A load of 2.0 kilonewtons hangs from C."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-exr-bracket", "source": "figs/F3/f3-10-exr-bracket.py", "function": "bracket", "labels": ["fig:mtx-exr-bracket"], "sha256": "ddfec31c2af47086ceb80f69127efeeb153306611f7db65333f9bb456695636d", "sidecar": "5e276a308e27c6febe9e205446354fb8d9186489af9635f288af04ce2b38390f", "alt": "A wall on the left, hatched. A level bar BC sticks out from the point B on the wall, 1.2 metres long, and a slanting bar AC runs from the point A on the wall, 0.80 metres above B, down to C. A load of 2.0 kilonewtons hangs from C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

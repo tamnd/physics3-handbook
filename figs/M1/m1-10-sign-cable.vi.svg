@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.81pt" height="167.71pt" viewBox="0 0 312.81 167.71">
 <!-- figure m1-10-sign-cable from figs/M1/m1-10-sign-cable.py, function sign; fig:sign-cable -->
-<metadata id="m3-figure">{"name": "m1-10-sign-cable", "source": "figs/M1/m1-10-sign-cable.py", "function": "sign", "labels": ["fig:sign-cable"], "sha256": "b37461e9a372e40618d907a151e535adcdb1a6f031167a6cabc9995e33ab062b", "alt": "(a) A rod sticks out level from a wall on a hinge. A cable runs from the far end of the rod up to the wall, at 40 degrees to the rod. A sign hangs from the far end on two short chains. (b) The rod by itself, with its forces drawn to scale: the tension F_T along the cable toward the wall, the weight of the rod at its middle, the pull of the sign at the far end, and at the hinge a long arrow H_x away from the wall and a short arrow H_y up."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-sign-cable", "source": "figs/M1/m1-10-sign-cable.py", "function": "sign", "labels": ["fig:sign-cable"], "sha256": "b37461e9a372e40618d907a151e535adcdb1a6f031167a6cabc9995e33ab062b", "sidecar": "a1410bb963466a8206406bda40dd5bb7e55168537c29dcd1b3267f2e08678e9c", "alt": "(a) A rod sticks out level from a wall on a hinge. A cable runs from the far end of the rod up to the wall, at 40 degrees to the rod. A sign hangs from the far end on two short chains. (b) The rod by itself, with its forces drawn to scale: the tension F_T along the cable toward the wall, the weight of the rod at its middle, the pull of the sign at the far end, and at the hinge a long arrow H_x away from the wall and a short arrow H_y up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

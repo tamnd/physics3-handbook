@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.04pt" height="174.96pt" viewBox="0 0 158.04 174.96">
 <!-- figure m1-02-position-vector from figs/M1/m1-02-position-vector.py, function position_vector; fig:position-vector -->
-<metadata id="m3-figure">{"name": "m1-02-position-vector", "source": "figs/M1/m1-02-position-vector.py", "function": "position_vector", "labels": ["fig:position-vector"], "sha256": "73f50c664e9e608f8a94d8981bd4fa2a8c29efcbfe3f22817d4c4deb036bf424", "alt": "Three axes x, y and z meet at the origin O. An arrow r goes from O to a point P. Dashed lines drop from P to the floor plane and then to the x and y axes, which shows the components x, y and z. Three short arrows of length 1 along the axes are the unit vectors."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-position-vector", "source": "figs/M1/m1-02-position-vector.py", "function": "position_vector", "labels": ["fig:position-vector"], "sha256": "73f50c664e9e608f8a94d8981bd4fa2a8c29efcbfe3f22817d4c4deb036bf424", "sidecar": "20ac728fe5b731fd634c9d9a4e86de46a2fc984e5af6ef5022a4343dcefd8cd3", "alt": "Three axes x, y and z meet at the origin O. An arrow r goes from O to a point P. Dashed lines drop from P to the floor plane and then to the x and y axes, which shows the components x, y and z. Three short arrows of length 1 along the axes are the unit vectors."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

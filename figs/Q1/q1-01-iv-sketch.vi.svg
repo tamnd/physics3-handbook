@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.42pt" height="151.25pt" viewBox="0 0 255.42 151.25">
 <!-- figure q1-01-iv-sketch from figs/Q1/q1-01-iv-sketch.py, function iv; fig:cri-iv-sketch -->
-<metadata id="m3-figure">{"name": "q1-01-iv-sketch", "source": "figs/Q1/q1-01-iv-sketch.py", "function": "iv", "labels": ["fig:cri-iv-sketch"], "sha256": "500220fb0e728be5aa7dfffb542ff2351842d102394af47e5c195750f2658c96", "alt": "A sketch of the current against the voltage that slows the electrons. Two curves for bright and dim light of the same colour: both are flat at large negative voltage, where every electron reaches the collector, with the bright curve higher, and both fall to zero at the same voltage. A third curve for light of a shorter wavelength falls to zero at a larger voltage."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-iv-sketch", "source": "figs/Q1/q1-01-iv-sketch.py", "function": "iv", "labels": ["fig:cri-iv-sketch"], "sha256": "500220fb0e728be5aa7dfffb542ff2351842d102394af47e5c195750f2658c96", "sidecar": "5f971e7f99f91f2848bbbb773e7a22840bd2fc06f90fb9ba572c7729712168bc", "alt": "A sketch of the current against the voltage that slows the electrons. Two curves for bright and dim light of the same colour: both are flat at large negative voltage, where every electron reaches the collector, with the bright curve higher, and both fall to zero at the same voltage. A third curve for light of a shorter wavelength falls to zero at a larger voltage."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

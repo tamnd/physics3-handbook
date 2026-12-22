@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.79pt" height="152.61pt" viewBox="0 0 375.79 152.61">
 <!-- figure f3-07-wire-loops from figs/F3/f3-07-wire-loops.py, function wire_loops; fig:lsi-wire-loops -->
-<metadata id="m3-figure">{"name": "f3-07-wire-loops", "source": "figs/F3/f3-07-wire-loops.py", "function": "wire_loops", "labels": ["fig:lsi-wire-loops"], "sha256": "a435dab55eef5d74ae085f8d4542c5d6b5b34fd384f92f7004345cec25e798c1", "alt": "(a) Arrows that go round a dot at the centre anticlockwise, long next to the dot and short far from it. A circle C1 goes round the dot. A smaller circle C2 sits to the right of it and does not go round the dot. (b) A graph of the work so far against the angle round each loop. For C1 it is a straight line from 0 up to 2 pi. For C2 it rises, falls below zero and comes back to 0."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-wire-loops", "source": "figs/F3/f3-07-wire-loops.py", "function": "wire_loops", "labels": ["fig:lsi-wire-loops"], "sha256": "c31fed3978809cd55d8521dbd6e3474f92a1a7e56cc421b240192e607a8c365b", "sidecar": "1efc83d0254abe06cc06db04c25719dbc054ba99e696a448f8c5ba3f75c35dc4", "alt": "(a) Arrows that go round a dot at the centre anticlockwise, long next to the dot and short far from it. A circle C1 goes round the dot. A smaller circle C2 sits to the right of it and does not go round the dot. (b) A graph of the work so far against the angle round each loop. For C1 it is a straight line from 0 up to 2 pi. For C2 it rises, falls below zero and comes back to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

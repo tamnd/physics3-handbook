@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.99pt" viewBox="0 0 378.1 115.99">
 <!-- figure m1-03-misconception-motion-needs-force from figs/M1/m1-03-misconceptions.py, function motion_needs_force; fig:misconception-motion-needs-force -->
-<metadata id="m3-figure">{"name": "m1-03-misconception-motion-needs-force", "source": "figs/M1/m1-03-misconceptions.py", "function": "motion_needs_force", "labels": ["fig:misconception-motion-needs-force"], "sha256": "42e85739d649d32167403943cade3b99cfe849cf8ab64d5be341534fbdffb314", "alt": "Left: a crate that slides to the right after a push, drawn with a wrong forward arrow for the push that it carries. Right: the same crate with its true forces, weight down, normal force up and friction back, and its velocity arrows that get shorter."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-misconception-motion-needs-force", "source": "figs/M1/m1-03-misconceptions.py", "function": "motion_needs_force", "labels": ["fig:misconception-motion-needs-force"], "sha256": "42e85739d649d32167403943cade3b99cfe849cf8ab64d5be341534fbdffb314", "sidecar": "fe23bf1e8e19d048e1fb7932ffcaf40088f3d07dc4e5d5218499645bf4f353d3", "alt": "Left: a crate that slides to the right after a push, drawn with a wrong forward arrow for the push that it carries. Right: the same crate with its true forces, weight down, normal force up and friction back, and its velocity arrows that get shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

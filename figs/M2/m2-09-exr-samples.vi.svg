@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="126.62pt" viewBox="0 0 374.36 126.62">
 <!-- figure m2-09-exr-samples from figs/M2/m2-09-exr-samples.py, function exr_samples; fig:fou-exr-samples -->
-<metadata id="m3-figure">{"name": "m2-09-exr-samples", "source": "figs/M2/m2-09-exr-samples.py", "function": "exr_samples", "labels": ["fig:fou-exr-samples"], "sha256": "bf0340b5def49597a54ed1efa8eadd788a72d68355cffae5b27a30c7f065bf30", "alt": "Twenty-one dots, one every 0.05 seconds from 0 to 1 second, at heights between minus 1 and 1. A dashed smooth wave that makes three full cycles in the second passes through all the dots."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-exr-samples", "source": "figs/M2/m2-09-exr-samples.py", "function": "exr_samples", "labels": ["fig:fou-exr-samples"], "sha256": "bf0340b5def49597a54ed1efa8eadd788a72d68355cffae5b27a30c7f065bf30", "sidecar": "dba73b0416a34fec66425e86fc04c30c8fd24dc20b394cab9897b58582cfac7a", "alt": "Twenty-one dots, one every 0.05 seconds from 0 to 1 second, at heights between minus 1 and 1. A dashed smooth wave that makes three full cycles in the second passes through all the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

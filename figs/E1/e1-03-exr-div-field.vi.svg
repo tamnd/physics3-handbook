@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.67pt" height="168.64pt" viewBox="0 0 168.67 168.64">
 <!-- figure e1-03-exr-div-field from figs/E1/e1-03-exr-div-field.py, function divf; fig:gau-exr-div-field -->
-<metadata id="m3-figure">{"name": "e1-03-exr-div-field", "source": "figs/E1/e1-03-exr-div-field.py", "function": "divf", "labels": ["fig:gau-exr-div-field"], "sha256": "f03827833d0422a1b98a39c1edf81e228e0e90917179455923f46f6ade364095", "alt": "An arrow map of a field in the plane over a square from minus 1 to 1 metre. The arrows point away from the vertical axis, strongly, and toward the horizontal axis, more weakly: the field spreads out along x and comes together along y."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-div-field", "source": "figs/E1/e1-03-exr-div-field.py", "function": "divf", "labels": ["fig:gau-exr-div-field"], "sha256": "f03827833d0422a1b98a39c1edf81e228e0e90917179455923f46f6ade364095", "sidecar": "38dab665b78ee6b533af742ac0898c2beb1803418e49ba311dc1a8cf81f67c90", "alt": "An arrow map of a field in the plane over a square from minus 1 to 1 metre. The arrows point away from the vertical axis, strongly, and toward the horizontal axis, more weakly: the field spreads out along x and comes together along y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

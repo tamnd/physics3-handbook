@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.58pt" height="155.45pt" viewBox="0 0 335.58 155.45">
 <!-- figure f3-06-paddles from figs/F3/f3-06-paddles.py, function paddles; fig:dvc-paddles -->
-<metadata id="m3-figure">{"name": "f3-06-paddles", "source": "figs/F3/f3-06-paddles.py", "function": "paddles", "labels": ["fig:dvc-paddles"], "sha256": "d239b957f20890c6946eccc3c7c44b0da713a00dae04ec7fb7005e4c2eeae4bc", "alt": "Two drawings of a small paddle wheel carried round a centre, shown at eight places on a dashed circle, with an arrow on the circle going counterclockwise. One vane of the wheel is coloured. (a) Rigid rotation: at every place the coloured vane points at the centre, so the wheel turns once as it goes round once. (b) The vortex: at every place the coloured vane points straight up, so the wheel goes round without turning."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-paddles", "source": "figs/F3/f3-06-paddles.py", "function": "paddles", "labels": ["fig:dvc-paddles"], "sha256": "c5aaeddf9c2da6a651f65e588474b101176c1becfcb75b659d5be64b5be960fb", "alt": "Two drawings of a small paddle wheel carried round a centre, shown at eight places on a dashed circle, with an arrow on the circle going counterclockwise. One vane of the wheel is coloured. (a) Rigid rotation: at every place the coloured vane points at the centre, so the wheel turns once as it goes round once. (b) The vortex: at every place the coloured vane points straight up, so the wheel goes round without turning."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

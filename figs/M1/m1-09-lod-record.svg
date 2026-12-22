@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.05pt" height="171.45pt" viewBox="0 0 378.05 171.45">
 <!-- figure m1-09-lod-record from figs/M1/m1-09-lod-record.py, function record; fig:lod-record -->
-<metadata id="m3-figure">{"name": "m1-09-lod-record", "source": "figs/M1/m1-09-lod-record.py", "function": "record", "labels": ["fig:lod-record"], "sha256": "c02aa68bfb60ed8378ce03a523b9b45ff4a9163aa497b826727c1441788d72cd", "alt": "A graph of the length of the day less 86 400 seconds, in milliseconds, against the year from 1962 to 2026. A thin grey line of daily values wiggles up and down by about one millisecond each year. A thick line, the mean over 12 months, rises from about 1.3 ms in 1962 to a peak of 3.1 ms in 1972, falls to about 0.7 ms near 2000, stays there to about 2010, and falls to -0.3 ms in 2022. A dashed straight line through all the days falls by 4.2 ms per century."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-lod-record", "source": "figs/M1/m1-09-lod-record.py", "function": "record", "labels": ["fig:lod-record"], "sha256": "0d07469f084bb133bd86dcab374536b9800d4cf02b3385cb97c630dd3ba7ae27", "alt": "A graph of the length of the day less 86 400 seconds, in milliseconds, against the year from 1962 to 2026. A thin grey line of daily values wiggles up and down by about one millisecond each year. A thick line, the mean over 12 months, rises from about 1.3 ms in 1962 to a peak of 3.1 ms in 1972, falls to about 0.7 ms near 2000, stays there to about 2010, and falls to -0.3 ms in 2022. A dashed straight line through all the days falls by 4.2 ms per century."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

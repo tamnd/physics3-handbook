@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.36pt" height="169.36pt" viewBox="0 0 169.36 169.36">
 <!-- figure e1-11-exr-coax from figs/E1/e1-11-exr-coax.py, function exr_coax; fig:lac-exr-coax -->
-<metadata id="m3-figure">{"name": "e1-11-exr-coax", "source": "figs/E1/e1-11-exr-coax.py", "function": "exr_coax", "labels": ["fig:lac-exr-coax"], "sha256": "9f531f3b9195bfa6dd228dd179c11ab0e5b61914b78879ff991744134b50f4c8", "alt": "The end of a coaxial cable: a small circle in the middle with a dot, the inner wire carrying the current toward you, and a large thin ring, the outer tube, with crosses on it where the current goes away from you. A dashed circle between them with an arrow going anticlockwise is a field line of B. Two radius lines are marked a, to the edge of the inner wire, and b, to the outer tube."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-exr-coax", "source": "figs/E1/e1-11-exr-coax.py", "function": "exr_coax", "labels": ["fig:lac-exr-coax"], "sha256": "9f531f3b9195bfa6dd228dd179c11ab0e5b61914b78879ff991744134b50f4c8", "sidecar": "1328edefa16a0bac38f8e57a64a5fa3c95d006db2be676683f23dc2b5565ce3a", "alt": "The end of a coaxial cable: a small circle in the middle with a dot, the inner wire carrying the current toward you, and a large thin ring, the outer tube, with crosses on it where the current goes away from you. A dashed circle between them with an arrow going anticlockwise is a field line of B. Two radius lines are marked a, to the edge of the inner wire, and b, to the outer tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

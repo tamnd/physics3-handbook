@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="129.77pt" viewBox="0 0 377.47 129.77">
 <!-- figure s14-01-targets from figs/S14/s14-01-targets.py, function targets; fig:msr-targets -->
-<metadata id="m3-figure">{"name": "s14-01-targets", "source": "figs/S14/s14-01-targets.py", "function": "targets", "labels": ["fig:msr-targets"], "sha256": "7560a09f05d7919d3bed39d46af072780a77c9a717d5266a926480c6ebf678fe", "alt": "Four targets with three rings each and six shots on each. (a) The shots are close together at the centre. (b) The shots are close together, up and to the right of the centre. (c) The shots are spread out around the centre. (d) The shots are spread out, up and to the right of the centre."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-targets", "source": "figs/S14/s14-01-targets.py", "function": "targets", "labels": ["fig:msr-targets"], "sha256": "7560a09f05d7919d3bed39d46af072780a77c9a717d5266a926480c6ebf678fe", "sidecar": "9fc09b4f3e54bbca1836dea57cdd244275a89265aec061af45bfa0b565f83b11", "alt": "Four targets with three rings each and six shots on each. (a) The shots are close together at the centre. (b) The shots are close together, up and to the right of the centre. (c) The shots are spread out around the centre. (d) The shots are spread out, up and to the right of the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

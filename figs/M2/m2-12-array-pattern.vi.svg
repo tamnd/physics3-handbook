@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.01pt" height="236.66pt" viewBox="0 0 377.01 236.66">
 <!-- figure m2-12-array-pattern from figs/M2/m2-12-array-pattern.py, function pattern; fig:itf-array-pattern -->
-<metadata id="m3-figure">{"name": "m2-12-array-pattern", "source": "figs/M2/m2-12-array-pattern.py", "function": "pattern", "labels": ["fig:itf-array-pattern"], "sha256": "e78add8d9f70d7295253648c5059ce7132e7ee28deb182f2c112f6de2770f735", "alt": "Three graphs one above the other, of intensity divided by its peak value against the phase step phi from minus pi to 3 pi, for 2, 4 and 8 sources. Each graph has tall main peaks of height 1 at phi equal to 0 and 2 pi. With more sources the main peaks are narrower: the first zero, marked with a dot, is at 2 pi over N. Between the main peaks there are small side peaks: none for 2 sources, two for 4 and six for 8."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-array-pattern", "source": "figs/M2/m2-12-array-pattern.py", "function": "pattern", "labels": ["fig:itf-array-pattern"], "sha256": "e78add8d9f70d7295253648c5059ce7132e7ee28deb182f2c112f6de2770f735", "sidecar": "6accb30f08af18765187046d8a51aa21979105cfb8a7fe4bc91af79460e0ebbd", "alt": "Three graphs one above the other, of intensity divided by its peak value against the phase step phi from minus pi to 3 pi, for 2, 4 and 8 sources. Each graph has tall main peaks of height 1 at phi equal to 0 and 2 pi. With more sources the main peaks are narrower: the first zero, marked with a dot, is at 2 pi over N. Between the main peaks there are small side peaks: none for 2 sources, two for 4 and six for 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

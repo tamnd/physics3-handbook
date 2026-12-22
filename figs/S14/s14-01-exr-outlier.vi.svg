@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.34pt" height="164.31pt" viewBox="0 0 337.34 164.31">
 <!-- figure s14-01-exr-outlier from figs/S14/s14-01-exr-outlier.py, function outlier; fig:msr-exr-outlier -->
-<metadata id="m3-figure">{"name": "s14-01-exr-outlier", "source": "figs/S14/s14-01-exr-outlier.py", "function": "outlier", "labels": ["fig:msr-exr-outlier"], "sha256": "899a1fdc1730d81f9ca4ec9b67a820265a664fc48ef644b54374a44a18e86ce8", "alt": "A graph of position x from 0 to 5 metres against time t from 0 to 6 seconds, with a light grid. Five points with error bars at 1, 2, 3, 4 and 5 seconds. Four of them lie in a straight rising row; the point at 4 seconds is well above it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-exr-outlier", "source": "figs/S14/s14-01-exr-outlier.py", "function": "outlier", "labels": ["fig:msr-exr-outlier"], "sha256": "899a1fdc1730d81f9ca4ec9b67a820265a664fc48ef644b54374a44a18e86ce8", "sidecar": "9e864dda9df8c15cac75a032a7e77f6af4dbf3a0f18f492ead19b77280746b8f", "alt": "A graph of position x from 0 to 5 metres against time t from 0 to 6 seconds, with a light grid. Five points with error bars at 1, 2, 3, 4 and 5 seconds. Four of them lie in a straight rising row; the point at 4 seconds is well above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

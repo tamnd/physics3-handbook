@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.57pt" height="81.24pt" viewBox="0 0 298.57 81.24">
 <!-- figure f3-08-fluid-box from figs/F3/f3-08-fluid-box.py, function fluid_box; fig:ith-fluid-box -->
-<metadata id="m3-figure">{"name": "f3-08-fluid-box", "source": "figs/F3/f3-08-fluid-box.py", "function": "fluid_box", "labels": ["fig:ith-fluid-box"], "sha256": "0c1f7610c8163d44e800d89b4e5d4213cba1004fb54f7d186bd06ca23cdb3900", "alt": "The same small box drawn twice side by side, at the time t on the left and at t plus dt on the right. In each copy, arrows of rho v point along x: short arrows enter the left face and longer arrows leave the right face. The left box is shaded darker grey than the right one, because the density inside has fallen. The box edges are in the accent, and accent words under the boxes say: flux out greater than 0, mass inside falls."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-fluid-box", "source": "figs/F3/f3-08-fluid-box.py", "function": "fluid_box", "labels": ["fig:ith-fluid-box"], "sha256": "0c1f7610c8163d44e800d89b4e5d4213cba1004fb54f7d186bd06ca23cdb3900", "sidecar": "e48de7bcc3fa1e76fdd2abc7651df5428268f1bd352f7cc6d5ebb115cf4cb710", "alt": "The same small box drawn twice side by side, at the time t on the left and at t plus dt on the right. In each copy, arrows of rho v point along x: short arrows enter the left face and longer arrows leave the right face. The left box is shaded darker grey than the right one, because the density inside has fallen. The box edges are in the accent, and accent words under the boxes say: flux out greater than 0, mass inside falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.46pt" height="168.15pt" viewBox="0 0 376.46 168.15">
 <!-- figure m1-04-normal-adjusts from figs/M1/m1-04-normal-adjusts.py, function normal_adjusts; fig:normal-adjusts -->
-<metadata id="m3-figure">{"name": "m1-04-normal-adjusts", "source": "figs/M1/m1-04-normal-adjusts.py", "function": "normal_adjusts", "labels": ["fig:normal-adjusts"], "sha256": "a564c352dc08cdc3d5bd0fbc98e4c3dc5bd4e00ad51fdc5c2a5fc91334c2e677", "alt": "Three panels, each with a book on a table and the forces on it drawn to scale. Left: the book alone, the weight of 9.81 newtons down and the normal force of 9.81 newtons up. Middle: a hand presses down with 5 newtons; the normal force grows to 14.81 newtons. Right: a string pulls up with 5 newtons; the normal force falls to 4.81 newtons."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-normal-adjusts", "source": "figs/M1/m1-04-normal-adjusts.py", "function": "normal_adjusts", "labels": ["fig:normal-adjusts"], "sha256": "a564c352dc08cdc3d5bd0fbc98e4c3dc5bd4e00ad51fdc5c2a5fc91334c2e677", "sidecar": "81029d4b1dad4b8865789c9e0c3e8a12482aff2bd586e6135faa4603f756c224", "alt": "Three panels, each with a book on a table and the forces on it drawn to scale. Left: the book alone, the weight of 9.81 newtons down and the normal force of 9.81 newtons up. Middle: a hand presses down with 5 newtons; the normal force grows to 14.81 newtons. Right: a string pulls up with 5 newtons; the normal force falls to 4.81 newtons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.71pt" height="160.98pt" viewBox="0 0 306.71 160.98">
 <!-- figure m1-04-flat-curve from figs/M1/m1-04-flat-curve.py, function flat_curve; fig:flat-curve -->
-<metadata id="m3-figure">{"name": "m1-04-flat-curve", "source": "figs/M1/m1-04-flat-curve.py", "function": "flat_curve", "labels": ["fig:flat-curve"], "sha256": "8f29e0b374340a9199223e118d88b5d0215d5e6ce8deeee657cfe87a03c5ab3f", "alt": "Left: a view from above of a road that curves around a centre point O, with the radius r. A car on the road has its velocity along the road, and the friction on it points to O. Right: the free-body diagram of the car seen from behind: the weight down, the normal force up, and the friction toward the centre, to the left."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-flat-curve", "source": "figs/M1/m1-04-flat-curve.py", "function": "flat_curve", "labels": ["fig:flat-curve"], "sha256": "8f29e0b374340a9199223e118d88b5d0215d5e6ce8deeee657cfe87a03c5ab3f", "sidecar": "9f4bb93770f2782e0c658b26b182718dba99c0757d5eb4a21743421aa1fc9bbb", "alt": "Left: a view from above of a road that curves around a centre point O, with the radius r. A car on the road has its velocity along the road, and the friction on it points to O. Right: the free-body diagram of the car seen from behind: the weight down, the normal force up, and the friction toward the centre, to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.55pt" height="141.05pt" viewBox="0 0 357.55 141.05">
 <!-- figure f3-07-normal from figs/F3/f3-07-normal.py, function normal; fig:lsi-normal -->
-<metadata id="m3-figure">{"name": "f3-07-normal", "source": "figs/F3/f3-07-normal.py", "function": "normal", "labels": ["fig:lsi-normal"], "sha256": "16cfddfc5e2168c0f983585a7674966cbac2aa2cc5754089a663ef01c77b30e3", "alt": "(a) A flat surface seen edge on as a horizontal segment, with parallel arrows of a field going up and to the right through it. A normal arrow n1 points up from the surface and another, n2, points down. (b) A closed curve like an egg, a closed surface seen in cut, with eight short arrows that point out of it at right angles. The same field arrows pass through it: they go in on the lower left and come out on the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-normal", "source": "figs/F3/f3-07-normal.py", "function": "normal", "labels": ["fig:lsi-normal"], "sha256": "16cfddfc5e2168c0f983585a7674966cbac2aa2cc5754089a663ef01c77b30e3", "sidecar": "3e229a1ad2ad45a13b60eb9b981d0dc3cae9fcf63ad80d6bbe0c25f2f5b2dde0", "alt": "(a) A flat surface seen edge on as a horizontal segment, with parallel arrows of a field going up and to the right through it. A normal arrow n1 points up from the surface and another, n2, points down. (b) A closed curve like an egg, a closed surface seen in cut, with eight short arrows that point out of it at right angles. The same field arrows pass through it: they go in on the lower left and come out on the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

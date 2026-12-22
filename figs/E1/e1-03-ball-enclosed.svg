@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.03pt" height="161.8pt" viewBox="0 0 377.03 161.8">
 <!-- figure e1-03-ball-enclosed from figs/E1/e1-03-ball-enclosed.py, function enclosed; fig:gau-ball-enclosed -->
-<metadata id="m3-figure">{"name": "e1-03-ball-enclosed", "source": "figs/E1/e1-03-ball-enclosed.py", "function": "enclosed", "labels": ["fig:gau-ball-enclosed"], "sha256": "e5e021ad40b3fbda3520acc272008ad1d280756c453f4e6c567b758181f65b56", "alt": "(a) A disc in light colour, the cross-section of a uniform ball of radius R, with a dashed circle of radius r inside it; the region inside the dashed circle is darker. (b) A graph against r over R from 0 to 1: the enclosed charge rises as the cube, the area as the square, and the field, their ratio, as a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-ball-enclosed", "source": "figs/E1/e1-03-ball-enclosed.py", "function": "enclosed", "labels": ["fig:gau-ball-enclosed"], "sha256": "d7da1e6db567d8b582c8aa3d3f10f8a125b460799f02bd5ed5651256ad3ee16b", "alt": "(a) A disc in light colour, the cross-section of a uniform ball of radius R, with a dashed circle of radius r inside it; the region inside the dashed circle is darker. (b) A graph against r over R from 0 to 1: the enclosed charge rises as the cube, the area as the square, and the field, their ratio, as a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

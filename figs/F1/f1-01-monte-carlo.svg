@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.11pt" height="165.09pt" viewBox="0 0 250.11 165.09">
 <!-- figure f1-01-monte-carlo from figs/F1/f1-01-monte-carlo.py, function monte_carlo; fig:fer-monte-carlo -->
-<metadata id="m3-figure">{"name": "f1-01-monte-carlo", "source": "figs/F1/f1-01-monte-carlo.py", "function": "monte_carlo", "labels": ["fig:fer-monte-carlo"], "sha256": "4f3b663bf8aef06d02c8b4cc5879d6dc9ea9fe729c509a07ecd7a01b8afaacd2", "alt": "A histogram of 10 000 simulated values of the number of tuners, on a log axis from 10 to 2500, with the count of runs in each bin up to about 1000. The bars form a hump that peaks near 157. A shaded band covers 59 to 414, which holds most of the hump. Dashed vertical lines at 26 and 940 mark the worst case, and few bars lie beyond them."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-monte-carlo", "source": "figs/F1/f1-01-monte-carlo.py", "function": "monte_carlo", "labels": ["fig:fer-monte-carlo"], "sha256": "16107c0527f67e9f7c654c5cf0507a1e2577b9aeb06bfe9505a695697f0de6c4", "alt": "A histogram of 10 000 simulated values of the number of tuners, on a log axis from 10 to 2500, with the count of runs in each bin up to about 1000. The bars form a hump that peaks near 157. A shaded band covers 59 to 414, which holds most of the hump. Dashed vertical lines at 26 and 940 mark the worst case, and few bars lie beyond them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

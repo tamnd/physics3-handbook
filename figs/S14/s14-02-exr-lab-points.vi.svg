@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.12pt" height="165.28pt" viewBox="0 0 320.12 165.28">
 <!-- figure s14-02-exr-lab-points from figs/S14/s14-02-exr-lab-points.py, function points; fig:vel-exr-lab-points -->
-<metadata id="m3-figure">{"name": "s14-02-exr-lab-points", "source": "figs/S14/s14-02-exr-lab-points.py", "function": "points", "labels": ["fig:vel-exr-lab-points"], "sha256": "bd2fc91cf1ce5ca3ae99c37b9f6cb07335fae9434482a7b432703e3831147b73", "alt": "A graph of position x from 0 to 0.8 metres against time t from 0 to 2.6 seconds, with a light grid. Seven points with short error bars, one each 0.4 s from 0 to 2.4 s, rise from 0.10 m to 0.70 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-lab-points", "source": "figs/S14/s14-02-exr-lab-points.py", "function": "points", "labels": ["fig:vel-exr-lab-points"], "sha256": "bd2fc91cf1ce5ca3ae99c37b9f6cb07335fae9434482a7b432703e3831147b73", "sidecar": "60626127fc932ba4e0238d7d520fdce1b1485b4dde111b5a0cf22be0a238cf3d", "alt": "A graph of position x from 0 to 0.8 metres against time t from 0 to 2.6 seconds, with a light grid. Seven points with short error bars, one each 0.4 s from 0 to 2.4 s, rise from 0.10 m to 0.70 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

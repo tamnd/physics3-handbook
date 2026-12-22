@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.92pt" height="87.34pt" viewBox="0 0 379.92 87.34">
 <!-- figure e1-05-opening from figs/E1/e1-05-opening.py, function opening; fig:cap-opening -->
-<metadata id="m3-figure">{"name": "e1-05-opening", "source": "figs/E1/e1-05-opening.py", "function": "opening", "labels": ["fig:cap-opening"], "sha256": "10a5d68353fc2607de5019c413c167cba6d541d31f6bdeb070a7f4eab84a7e34", "alt": "Two drawings side by side. Left: a circuit. A 1.5 volt cell feeds a box marked step-up circuit. The box charges a capacitor C to 330 volts, and a switch joins the capacitor to a flash tube. Right: a side view of a stack on a table: a sheet of foil, some sheets of paper, a second sheet of foil, and a heavy book on top. A wire from each foil goes to a multimeter."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-opening", "source": "figs/E1/e1-05-opening.py", "function": "opening", "labels": ["fig:cap-opening"], "sha256": "10a5d68353fc2607de5019c413c167cba6d541d31f6bdeb070a7f4eab84a7e34", "sidecar": "5dd5204795861f2f064b36ce35231bdd3dc4a60bc5d70bbb63636c363d8fd5d9", "alt": "Two drawings side by side. Left: a circuit. A 1.5 volt cell feeds a box marked step-up circuit. The box charges a capacitor C to 330 volts, and a switch joins the capacitor to a flash tube. Right: a side view of a stack on a table: a sheet of foil, some sheets of paper, a second sheet of foil, and a heavy book on top. A wire from each foil goes to a multimeter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

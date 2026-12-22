@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.66pt" height="154.24pt" viewBox="0 0 304.66 154.24">
 <!-- figure e1-11-rms from figs/E1/e1-11-rms.py, function rms; fig:lac-rms -->
-<metadata id="m3-figure">{"name": "e1-11-rms", "source": "figs/E1/e1-11-rms.py", "function": "rms", "labels": ["fig:lac-rms"], "sha256": "e3b00224b51e60799745a5324bd0279b32d26e04ecad4428b4f4bc23ffda2bfa", "alt": "A graph against time over two periods. A cosine curve swings between minus 1 and plus 1. Its square is a curve that swings between 0 and 1 at twice the rate and is never negative. A dotted horizontal line at 0.5 is the mean of the square, and a dashed horizontal line at 0.707 is its square root, the RMS value."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-rms", "source": "figs/E1/e1-11-rms.py", "function": "rms", "labels": ["fig:lac-rms"], "sha256": "e3b00224b51e60799745a5324bd0279b32d26e04ecad4428b4f4bc23ffda2bfa", "sidecar": "7d8fa04875105c68730f8d82dec1df446fcc842c47f029e6858004b28cac776c", "alt": "A graph against time over two periods. A cosine curve swings between minus 1 and plus 1. Its square is a curve that swings between 0 and 1 at twice the rate and is never negative. A dotted horizontal line at 0.5 is the mean of the square, and a dashed horizontal line at 0.707 is its square root, the RMS value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

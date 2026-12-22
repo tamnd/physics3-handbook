@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.37pt" height="166.14pt" viewBox="0 0 283.37 166.14">
 <!-- figure m2-07-energy-fractions from figs/M2/m2-07-energy-fractions.py, function fractions; fig:trw-energy-fractions -->
-<metadata id="m3-figure">{"name": "m2-07-energy-fractions", "source": "figs/M2/m2-07-energy-fractions.py", "function": "fractions", "labels": ["fig:trw-energy-fractions"], "sha256": "ab55e468e6f7a7906c9b3923777733c38337327c12749372adcdfcd4664d5656", "alt": "A graph of two curves against the impedance ratio on a log scale from 0.1 to 10. The transmitted fraction is 1 at a ratio of 1 and falls to about 0.33 at both ends of the range, in the same way to the left and to the right. The reflected fraction is 0 at a ratio of 1 and rises to about 0.67 at both ends. At each ratio the two add to 1. Dots at a ratio of 2 mark one ninth and eight ninths."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-energy-fractions", "source": "figs/M2/m2-07-energy-fractions.py", "function": "fractions", "labels": ["fig:trw-energy-fractions"], "sha256": "ab55e468e6f7a7906c9b3923777733c38337327c12749372adcdfcd4664d5656", "sidecar": "720f96b0b53f552a387e0eca2707a2e1db00ff481a45b4fc74006b18b36a757b", "alt": "A graph of two curves against the impedance ratio on a log scale from 0.1 to 10. The transmitted fraction is 1 at a ratio of 1 and falls to about 0.33 at both ends of the range, in the same way to the left and to the right. The reflected fraction is 0 at a ratio of 1 and rises to about 0.67 at both ends. At each ratio the two add to 1. Dots at a ratio of 2 mark one ninth and eight ninths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148.78pt" height="183.14pt" viewBox="0 0 148.78 183.14">
 <!-- figure m1-04-exr-spring-in-lift from figs/M1/m1-04-exr-spring-in-lift.py, function spring_lift; fig:exr-spring-in-lift -->
-<metadata id="m3-figure">{"name": "m1-04-exr-spring-in-lift", "source": "figs/M1/m1-04-exr-spring-in-lift.py", "function": "spring_lift", "labels": ["fig:exr-spring-in-lift"], "sha256": "27b586998f35fbcad4919893ef4e5eddd0f873f533fbbf08976158fa47a3c803", "alt": "A lift cage hangs from a cable. Inside, a coil spring marked k equals 250 newtons per metre hangs from the ceiling of the cage, and a block of 2.0 kilograms hangs from the spring."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-spring-in-lift", "source": "figs/M1/m1-04-exr-spring-in-lift.py", "function": "spring_lift", "labels": ["fig:exr-spring-in-lift"], "sha256": "27b586998f35fbcad4919893ef4e5eddd0f873f533fbbf08976158fa47a3c803", "sidecar": "dbb753e47f051ea574ad7a1633ef7e73839c6efdefb704a382b730f61fc88943", "alt": "A lift cage hangs from a cable. Inside, a coil spring marked k equals 250 newtons per metre hangs from the ceiling of the cage, and a block of 2.0 kilograms hangs from the spring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

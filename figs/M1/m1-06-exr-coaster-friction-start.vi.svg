@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.13pt" height="101.16pt" viewBox="0 0 184.13 101.16">
 <!-- figure m1-06-exr-coaster-friction-start from figs/M1/m1-06-exr-coaster-friction-start.py, function start; fig:exr-coaster-friction-start -->
-<metadata id="m3-figure">{"name": "m1-06-exr-coaster-friction-start", "source": "figs/M1/m1-06-exr-coaster-friction-start.py", "function": "start", "labels": ["fig:exr-coaster-friction-start"], "sha256": "43c41f9f52b4ad81e6a59f18a815d958e84edc2396508ee403e1911d1e869625", "alt": "A track drops from a start at the height h, marked with a question mark, down to the floor and into a loop of radius R equal to 5.0 metres. A small train sits at the start."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-exr-coaster-friction-start", "source": "figs/M1/m1-06-exr-coaster-friction-start.py", "function": "start", "labels": ["fig:exr-coaster-friction-start"], "sha256": "7737494577d9953ae98c781e50618f83e96c4aafc08b3eb478a8a9178179d6c4", "sidecar": "8c77deec0d8b8137efa75ac091ce376181fe540778dd5a19ff26b2c1b07453a1", "alt": "A track drops from a start at the height h, marked with a question mark, down to the floor and into a loop of radius R equal to 5.0 metres. A small train sits at the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

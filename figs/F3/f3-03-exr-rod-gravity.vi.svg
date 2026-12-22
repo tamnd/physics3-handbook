@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.22pt" height="97.27pt" viewBox="0 0 237.22 97.27">
 <!-- figure f3-03-exr-rod-gravity from figs/F3/f3-03-exr-rod-gravity.py, function rod; fig:itg-exr-rod-gravity -->
-<metadata id="m3-figure">{"name": "f3-03-exr-rod-gravity", "source": "figs/F3/f3-03-exr-rod-gravity.py", "function": "rod", "labels": ["fig:itg-exr-rod-gravity"], "sha256": "abc6907aac7734cccb1d61958036cec47a2e55da7ce14e8ee361aaf2374e692a", "alt": "A horizontal x axis. A dot labelled m sits at the origin. A thin grey rod lies on the axis from d to d plus L, with L equal to d in the drawing. A short darker piece of the rod, of length dx, sits at the distance x from the origin. Dimension lines below the axis mark d, from the origin to the near end of the rod, and L, the length of the rod; one above marks x, from the origin to the element."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-exr-rod-gravity", "source": "figs/F3/f3-03-exr-rod-gravity.py", "function": "rod", "labels": ["fig:itg-exr-rod-gravity"], "sha256": "df301b6fb47b0aa61087562d45a85c0768be3a06a9d2bbbe71e4af3480097612", "sidecar": "a436c8a5d8af5772ca210107287867e60dcdae8ff02d3bc4afe251de5037feba", "alt": "A horizontal x axis. A dot labelled m sits at the origin. A thin grey rod lies on the axis from d to d plus L, with L equal to d in the drawing. A short darker piece of the rod, of length dx, sits at the distance x from the origin. Dimension lines below the axis mark d, from the origin to the near end of the rod, and L, the length of the rod; one above marks x, from the origin to the element."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

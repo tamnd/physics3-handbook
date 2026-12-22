@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="109.29pt" viewBox="0 0 183.7 109.29">
 <!-- figure e1-02-exr-semicircle from figs/E1/e1-02-exr-semicircle.py, function semi; fig:efl-exr-semicircle -->
-<metadata id="m3-figure">{"name": "e1-02-exr-semicircle", "source": "figs/E1/e1-02-exr-semicircle.py", "function": "semi", "labels": ["fig:efl-exr-semicircle"], "sha256": "7559c566f473bf897486d4fb9be8f4c9a3cba02e90544e4b4dc961ccb8afe758", "alt": "A thin rod bent into the upper half of a circle of radius R, with its centre O marked on the line between the two ends of the rod. The rod carries the charge Q."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-exr-semicircle", "source": "figs/E1/e1-02-exr-semicircle.py", "function": "semi", "labels": ["fig:efl-exr-semicircle"], "sha256": "7559c566f473bf897486d4fb9be8f4c9a3cba02e90544e4b4dc961ccb8afe758", "sidecar": "c79233d607f224d9ec20e2144bdcc739573975bb5a223a8bb9b1da600233e523", "alt": "A thin rod bent into the upper half of a circle of radius R, with its centre O marked on the line between the two ends of the rod. The rod carries the charge Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

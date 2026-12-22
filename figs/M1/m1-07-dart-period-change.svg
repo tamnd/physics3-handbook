@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="215.86pt" height="173.2pt" viewBox="0 0 215.86 173.2">
 <!-- figure m1-07-dart-period-change from figs/M1/m1-07-dart-period-change.py, function period; fig:dart-period-change -->
-<metadata id="m3-figure">{"name": "m1-07-dart-period-change", "source": "figs/M1/m1-07-dart-period-change.py", "function": "period", "labels": ["fig:dart-period-change"], "sha256": "b3ca1c39f50aff464290c03bca035ed87f94f8fefbf4ca9254a22e4fe3a5a35b", "alt": "A graph of the orbit period P of Dimorphos in hours, before and after the DART impact. Before, the period is 11.921 hours, with an error bar too short to see. After, it is 11.372 hours, with an error bar of 0.017 hours. An arrow between them marks the fall of 33.0 minutes. A dashed level at 11.766 hours, labelled beta equal to 1, shows the period that the push of DART would give with no ejecta."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-dart-period-change", "source": "figs/M1/m1-07-dart-period-change.py", "function": "period", "labels": ["fig:dart-period-change"], "sha256": "40e2b726c0bff6676341f795fc4b1b5880ee607c33751d78f23a04c495be6286", "alt": "A graph of the orbit period P of Dimorphos in hours, before and after the DART impact. Before, the period is 11.921 hours, with an error bar too short to see. After, it is 11.372 hours, with an error bar of 0.017 hours. An arrow between them marks the fall of 33.0 minutes. A dashed level at 11.766 hours, labelled beta equal to 1, shows the period that the push of DART would give with no ejecta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

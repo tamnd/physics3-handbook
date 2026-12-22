@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.18pt" height="152.32pt" viewBox="0 0 256.18 152.32">
 <!-- figure e1-11-lr-circuit from figs/E1/e1-11-lr-circuit.py, function lr_circuit; fig:lac-lr-circuit -->
-<metadata id="m3-figure">{"name": "e1-11-lr-circuit", "source": "figs/E1/e1-11-lr-circuit.py", "function": "lr_circuit", "labels": ["fig:lac-lr-circuit"], "sha256": "7f2f896c7312877e688870e4aa33ea0f657a293e43ccff5f3a109d09a9473ac1", "alt": "A circuit loop. A battery on the left. At the top left a two-way switch: in position 1 it joins the battery to the loop, and in position 2 it joins the loop to a wire that goes straight down to the bottom, past the battery. A resistor R is along the top and an inductor L is on the right side. An arrow I shows the current going round the loop clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-lr-circuit", "source": "figs/E1/e1-11-lr-circuit.py", "function": "lr_circuit", "labels": ["fig:lac-lr-circuit"], "sha256": "7f2f896c7312877e688870e4aa33ea0f657a293e43ccff5f3a109d09a9473ac1", "sidecar": "5aed0dca02177560ddfe036b1d8f0a01ed55e4f134801622e936e4061d966e20", "alt": "A circuit loop. A battery on the left. At the top left a two-way switch: in position 1 it joins the battery to the loop, and in position 2 it joins the loop to a wire that goes straight down to the bottom, past the battery. A resistor R is along the top and an inductor L is on the right side. An arrow I shows the current going round the loop clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

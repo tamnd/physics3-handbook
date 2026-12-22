@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.74pt" height="175.74pt" viewBox="0 0 294.74 175.74">
 <!-- figure m1-02-boat-river from figs/M1/m1-02-boat-river.py, function boat; fig:boat-river -->
-<metadata id="m3-figure">{"name": "m1-02-boat-river", "source": "figs/M1/m1-02-boat-river.py", "function": "boat", "labels": ["fig:boat-river"], "sha256": "2e883128ea6023acdab904ab07a705d5c714449faa2e65ee29feff4c0096f082", "alt": "A river seen from above, between two banks, with the water flowing to the right. From a boat on the near bank, an arrow v prime points up and to the left, 36.9 degrees from the line across. From its tip an arrow u points to the right, and the sum v points straight across the river to the far bank."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-boat-river", "source": "figs/M1/m1-02-boat-river.py", "function": "boat", "labels": ["fig:boat-river"], "sha256": "2e883128ea6023acdab904ab07a705d5c714449faa2e65ee29feff4c0096f082", "sidecar": "e14c9555fde0cd179a680bdcd5c9706dfc083f2676614f65bc6c2635c4e26d8b", "alt": "A river seen from above, between two banks, with the water flowing to the right. From a boat on the near bank, an arrow v prime points up and to the left, 36.9 degrees from the line across. From its tip an arrow u points to the right, and the sum v points straight across the river to the far bank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

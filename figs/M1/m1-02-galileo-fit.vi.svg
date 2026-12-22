@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.8pt" height="168.7pt" viewBox="0 0 380.8 168.7">
 <!-- figure m1-02-galileo-fit from figs/M1/m1-02-galileo-fit.py, function fit; fig:galileo-fit -->
-<metadata id="m3-figure">{"name": "m1-02-galileo-fit", "source": "figs/M1/m1-02-galileo-fit.py", "function": "fit", "labels": ["fig:galileo-fit"], "sha256": "f789fa29af8625c582e246b3a27fd142b084afba497c38dfb7c64061f1ae96a2", "alt": "Five points of d against the square root of h lie close to a straight line through the origin, each with an error bar of 15 punti. A dashed line for a rolling sphere lies about 3 percent above them. In a second panel, the residuals scatter about zero by less than 19 punti."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-galileo-fit", "source": "figs/M1/m1-02-galileo-fit.py", "function": "fit", "labels": ["fig:galileo-fit"], "sha256": "f789fa29af8625c582e246b3a27fd142b084afba497c38dfb7c64061f1ae96a2", "sidecar": "b0d8dacf1af215c9211f08b918cddf00d565b93bf42df022fb251049b60ff6df", "alt": "Five points of d against the square root of h lie close to a straight line through the origin, each with an error bar of 15 punti. A dashed line for a rolling sphere lies about 3 percent above them. In a second panel, the residuals scatter about zero by less than 19 punti."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.89pt" height="224.22pt" viewBox="0 0 327.89 224.22">
 <!-- figure m1-06-u-from-f from figs/M1/m1-06-u-from-f.py, function slope; fig:u-from-f -->
-<metadata id="m3-figure">{"name": "m1-06-u-from-f", "source": "figs/M1/m1-06-u-from-f.py", "function": "slope", "labels": ["fig:u-from-f"], "sha256": "f702a41b7c85a9e58d17426044665729e5e015eccadbc6c649b33077ab71de9e", "alt": "Two graphs one above the other share the x axis. Top: a potential energy curve with two wells and a hump between them, with short tangent lines at three points. Bottom: the force, minus the slope of the top curve. It crosses zero right below the two minima and the maximum of the top curve, and it is negative where the top curve rises."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-u-from-f", "source": "figs/M1/m1-06-u-from-f.py", "function": "slope", "labels": ["fig:u-from-f"], "sha256": "639e4fb46978e51a2875b7ccc7f5b2fffb679b4db049ecde9ca3d270770b35c0", "sidecar": "510af3de82f573fbacdae53042c1eca8d0bae5bdf960b4b503aaa1296e60257a", "alt": "Two graphs one above the other share the x axis. Top: a potential energy curve with two wells and a hump between them, with short tangent lines at three points. Bottom: the force, minus the slope of the top curve. It crosses zero right below the two minima and the maximum of the top curve, and it is negative where the top curve rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.94pt" height="134.63pt" viewBox="0 0 379.94 134.63">
 <!-- figure m2-09-click from figs/M2/m2-09-click.py, function click; fig:fou-click -->
-<metadata id="m3-figure">{"name": "m2-09-click", "source": "figs/M2/m2-09-click.py", "function": "click", "labels": ["fig:fou-click"], "sha256": "23c53a427f49387329651b7b0445719c0c56733b3e0beafaa8f0037d8d10494f", "alt": "(a) Two rectangular clicks of the same height, one 1 millisecond long and one a quarter of a millisecond long. (b) Their spectra from 0 to 10 kilohertz. The long click has a tall narrow main lobe that reaches its first zero at 1 kilohertz, then smaller lobes. The short click has a main lobe a quarter as tall that reaches its first zero at 4 kilohertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-click", "source": "figs/M2/m2-09-click.py", "function": "click", "labels": ["fig:fou-click"], "sha256": "23c53a427f49387329651b7b0445719c0c56733b3e0beafaa8f0037d8d10494f", "sidecar": "ff7c2e701796dd2ba4b6dfa615d783e5454cc145848f418029b78c067a86b70b", "alt": "(a) Two rectangular clicks of the same height, one 1 millisecond long and one a quarter of a millisecond long. (b) Their spectra from 0 to 10 kilohertz. The long click has a tall narrow main lobe that reaches its first zero at 1 kilohertz, then smaller lobes. The short click has a main lobe a quarter as tall that reaches its first zero at 4 kilohertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

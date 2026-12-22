@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="388.55pt" height="254.02pt" viewBox="0 0 388.55 254.02">
 <!-- figure m2-front-kit-map from figs/M2/m2-front-kit-map.py, function kit_map; fig:m2-kit-map -->
-<metadata id="m3-figure">{"name": "m2-front-kit-map", "source": "figs/M2/m2-front-kit-map.py", "function": "kit_map", "labels": ["fig:m2-kit-map"], "sha256": "257b5be64b8e80ec41543fe7b5db1414e4d47480481cf389e4cf2aa9a1a0c7e9", "alt": "A grid with the seventeen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone with phyphox is used in Chapters 1, 3, 8, 9, 10, 11 and 12. Tracker and the phone camera are used in Chapters 2, 4, 5, 6, 7 and 10. Every chapter uses at least one item."}</metadata>
+<metadata id="m3-figure">{"name": "m2-front-kit-map", "source": "figs/M2/m2-front-kit-map.py", "function": "kit_map", "labels": ["fig:m2-kit-map"], "sha256": "257b5be64b8e80ec41543fe7b5db1414e4d47480481cf389e4cf2aa9a1a0c7e9", "sidecar": "3670430d35b6de5d0e780013eafc8b676b9aacc8582f2ce18ca566a05679ba3e", "alt": "A grid with the seventeen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The phone with phyphox is used in Chapters 1, 3, 8, 9, 10, 11 and 12. Tracker and the phone camera are used in Chapters 2, 4, 5, 6, 7 and 10. Every chapter uses at least one item."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

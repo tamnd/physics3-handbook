@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.94pt" viewBox="0 0 378.1 147.94">
 <!-- figure m1-09-misconception-l-needs-motion from figs/M1/m1-09-misconception-l-needs-motion.py, function needs_motion; fig:misconception-l-needs-motion -->
-<metadata id="m3-figure">{"name": "m1-09-misconception-l-needs-motion", "source": "figs/M1/m1-09-misconception-l-needs-motion.py", "function": "needs_motion", "labels": ["fig:misconception-l-needs-motion"], "sha256": "c3aed78960d0a06125a72b2bcedb34461ff332f9968d210f660612d3d8e1973d", "alt": "Two panels. Left: a point O below a horizontal straight line, at the distance d from it. A puck on the line, straight above O, has a momentum arrow p along the line. Right: a point O at the centre of a dashed circle of radius d. A puck at the top of the circle has the same arrow p along the circle. Both panels say L = d p."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-misconception-l-needs-motion", "source": "figs/M1/m1-09-misconception-l-needs-motion.py", "function": "needs_motion", "labels": ["fig:misconception-l-needs-motion"], "sha256": "c3aed78960d0a06125a72b2bcedb34461ff332f9968d210f660612d3d8e1973d", "sidecar": "20f025e673867e5769faa4d7dd976e7e704d354e0e5d6a3db238eb6b1229b914", "alt": "Two panels. Left: a point O below a horizontal straight line, at the distance d from it. A puck on the line, straight above O, has a momentum arrow p along the line. Right: a point O at the centre of a dashed circle of radius d. A puck at the top of the circle has the same arrow p along the circle. Both panels say L = d p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

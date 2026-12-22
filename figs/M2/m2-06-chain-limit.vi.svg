@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.56pt" height="183.67pt" viewBox="0 0 312.56 183.67">
 <!-- figure m2-06-chain-limit from figs/M2/m2-06-chain-limit.py, function chain_limit; fig:weq-chain-limit -->
-<metadata id="m3-figure">{"name": "m2-06-chain-limit", "source": "figs/M2/m2-06-chain-limit.py", "function": "chain_limit", "labels": ["fig:weq-chain-limit"], "sha256": "2ae818aa6a640830f095b7c862c6e75f21ded8e5008e020896408b82c699c755", "alt": "Four rows with the same bump. The first row is a cord with 8 large beads joined by straight pieces, the second has 16 smaller beads, the third has 48 small beads, and the fourth is a smooth string. The rows have the same length and the same total mass, so the beads become smaller and closer as their number grows."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-chain-limit", "source": "figs/M2/m2-06-chain-limit.py", "function": "chain_limit", "labels": ["fig:weq-chain-limit"], "sha256": "2ae818aa6a640830f095b7c862c6e75f21ded8e5008e020896408b82c699c755", "sidecar": "8713b67781faaacfea3dfced2452daee6408d37c8219c3e16e81525f2351e40d", "alt": "Four rows with the same bump. The first row is a cord with 8 large beads joined by straight pieces, the second has 16 smaller beads, the third has 48 small beads, and the fourth is a smooth string. The rows have the same length and the same total mass, so the beads become smaller and closer as their number grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

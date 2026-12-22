@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.19pt" height="150.78pt" viewBox="0 0 378.19 150.78">
 <!-- figure m2-06-whip from figs/M2/m2-06-whip.py, function whip; fig:weq-whip -->
-<metadata id="m3-figure">{"name": "m2-06-whip", "source": "figs/M2/m2-06-whip.py", "function": "whip", "labels": ["fig:weq-whip"], "sha256": "05cc557080e6307f28562dfbef7f09f4684fc2cdf30cdfc8f9ff4be09d263f3d", "alt": "A whip drawn three times, one under the other, as a band that is thick at the handle on the left and thin at the tip on the right. In each copy a bump travels along the whip from left to right. In the top copy the bump is wide and low near the handle, in the middle copy it is narrower and higher, and in the bottom copy it is a narrow tall loop near the tip. An arrow at each bump shows its speed, and the arrow is longer each time."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-whip", "source": "figs/M2/m2-06-whip.py", "function": "whip", "labels": ["fig:weq-whip"], "sha256": "05cc557080e6307f28562dfbef7f09f4684fc2cdf30cdfc8f9ff4be09d263f3d", "sidecar": "f99703c216b40711bc0cf095ce7e7a92f2872c8a17e65172a874990625495bcc", "alt": "A whip drawn three times, one under the other, as a band that is thick at the handle on the left and thin at the tip on the right. In each copy a bump travels along the whip from left to right. In the top copy the bump is wide and low near the handle, in the middle copy it is narrower and higher, and in the bottom copy it is a narrow tall loop near the tip. An arrow at each bump shows its speed, and the arrow is longer each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

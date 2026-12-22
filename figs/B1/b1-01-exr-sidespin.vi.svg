@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.44pt" height="128.51pt" viewBox="0 0 311.44 128.51">
 <!-- figure b1-01-exr-sidespin from figs/B1/b1-01-exr-sidespin.py, function sidespin; fig:kck-exr-sidespin -->
-<metadata id="m3-figure">{"name": "b1-01-exr-sidespin", "source": "figs/B1/b1-01-exr-sidespin.py", "function": "sidespin", "labels": ["fig:kck-exr-sidespin"], "sha256": "06bce424ed51a17a84dc61a0278e571376393b69cf2bc3897a7f26504de494fd", "alt": "A view from above, with the distance x along the throw in metres from 0 to 3.3 and the sideways distance y in metres from 0 to 0.35. A dashed straight line runs along y equal to 0. A solid curve starts at the origin along the dashed line and bends away from it, more and more, to about 0.26 metres at 3 metres. A double arrow at 3 metres between the line and the curve is marked y."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-exr-sidespin", "source": "figs/B1/b1-01-exr-sidespin.py", "function": "sidespin", "labels": ["fig:kck-exr-sidespin"], "sha256": "06bce424ed51a17a84dc61a0278e571376393b69cf2bc3897a7f26504de494fd", "sidecar": "011e9e6857755ac8dcb38f06ba1909abfcac4e22e4025214884006a84e589f5b", "alt": "A view from above, with the distance x along the throw in metres from 0 to 3.3 and the sideways distance y in metres from 0 to 0.35. A dashed straight line runs along y equal to 0. A solid curve starts at the origin along the dashed line and bends away from it, more and more, to about 0.26 metres at 3 metres. A double arrow at 3 metres between the line and the curve is marked y."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

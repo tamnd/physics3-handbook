@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.9pt" height="62.44pt" viewBox="0 0 298.9 62.44">
 <!-- figure s14-01-unit-chain from figs/S14/s14-01-unit-chain.py, function chain; fig:msr-unit-chain -->
-<metadata id="m3-figure">{"name": "s14-01-unit-chain", "source": "figs/S14/s14-01-unit-chain.py", "function": "chain", "labels": ["fig:msr-unit-chain"], "sha256": "32e501d9b1913770740dcbac2ccf61d3266a0e08facbac4b9cc1a7403c94c783", "alt": "A row of fractions: 50 km over 1 h, times 1000 m over 1 km, times 1 h over 3600 s, equals 13.9 m/s. The units km in the first and second fractions are struck through, and so are the units h in the first and third fractions."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-unit-chain", "source": "figs/S14/s14-01-unit-chain.py", "function": "chain", "labels": ["fig:msr-unit-chain"], "sha256": "32e501d9b1913770740dcbac2ccf61d3266a0e08facbac4b9cc1a7403c94c783", "sidecar": "55164c085b10149f5affe7f37ca323b27d19630c0469c1df8c08cb968e055665", "alt": "A row of fractions: 50 km over 1 h, times 1000 m over 1 km, times 1 h over 3600 s, equals 13.9 m/s. The units km in the first and second fractions are struck through, and so are the units h in the first and third fractions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

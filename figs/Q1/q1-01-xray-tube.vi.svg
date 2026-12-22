@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.08pt" height="108.37pt" viewBox="0 0 281.08 108.37">
 <!-- figure q1-01-xray-tube from figs/Q1/q1-01-xray-tube.py, function tube; fig:cri-xray-tube -->
-<metadata id="m3-figure">{"name": "q1-01-xray-tube", "source": "figs/Q1/q1-01-xray-tube.py", "function": "tube", "labels": ["fig:cri-xray-tube"], "sha256": "89443f7c1753f5bb505fde853e3fe2cff433c9ec3132fdb0ca8b0c7f43296f63", "alt": "A sketch of a glass tube with a cathode on the left and an anode at the side. Cathode rays go from the cathode to the right end of the glass. From the spot where they hit the glass, straight lines of X-rays spread out to the right through a black card to a screen, which glows. A hand between the card and the screen casts a shadow of its bones."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-xray-tube", "source": "figs/Q1/q1-01-xray-tube.py", "function": "tube", "labels": ["fig:cri-xray-tube"], "sha256": "89443f7c1753f5bb505fde853e3fe2cff433c9ec3132fdb0ca8b0c7f43296f63", "sidecar": "d9fe97ccab4f955551227844a27732f9c8845b65387d4dbe7752f2539f4fd099", "alt": "A sketch of a glass tube with a cathode on the left and an anode at the side. Cathode rays go from the cathode to the right end of the glass. From the spot where they hit the glass, straight lines of X-rays spread out to the right through a black card to a screen, which glows. A hand between the card and the screen casts a shadow of its bones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

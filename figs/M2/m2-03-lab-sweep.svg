@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.29pt" height="148.5pt" viewBox="0 0 375.29 148.5">
 <!-- figure m2-03-lab-sweep from figs/M2/m2-03-lab-sweep.py, function lab_sweep; fig:rsn-lab-sweep -->
-<metadata id="m3-figure">{"name": "m2-03-lab-sweep", "source": "figs/M2/m2-03-lab-sweep.py", "function": "lab_sweep", "labels": ["fig:rsn-lab-sweep"], "sha256": "7f37a2140d2ddf830a48140fbe2fc2f41efa67d7ea6010c05c50a7fedf8c4dc3", "alt": "Simulated readings. A graph of the square of the amplitude, from 0 to 1.2, against the frequency of the tone, from 808 to 812 hertz. Forty-one dots rise from about 0.05 at both ends to a sharp peak of about 1.05 at 810 hertz, and a smooth curve passes through them. A dashed line at half the height meets the curve at 809.55 and 810.45 hertz, and a double arrow between these points is marked with the width 0.895 hertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-lab-sweep", "source": "figs/M2/m2-03-lab-sweep.py", "function": "lab_sweep", "labels": ["fig:rsn-lab-sweep"], "sha256": "d6e95ce77b4b8989de46b0dedcacccf6007773c509126f3823fc6beaaf481881", "alt": "Simulated readings. A graph of the square of the amplitude, from 0 to 1.2, against the frequency of the tone, from 808 to 812 hertz. Forty-one dots rise from about 0.05 at both ends to a sharp peak of about 1.05 at 810 hertz, and a smooth curve passes through them. A dashed line at half the height meets the curve at 809.55 and 810.45 hertz, and a double arrow between these points is marked with the width 0.895 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

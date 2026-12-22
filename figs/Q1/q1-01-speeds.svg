@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.93pt" height="150.38pt" viewBox="0 0 292.93 150.38">
 <!-- figure q1-01-speeds from figs/Q1/q1-01-speeds.py, function speeds; fig:cri-speeds -->
-<metadata id="m3-figure">{"name": "q1-01-speeds", "source": "figs/Q1/q1-01-speeds.py", "function": "speeds", "labels": ["fig:cri-speeds"], "sha256": "d1ccb36a6a62bb18100717d99fba5678a08fa1ea429a7b17e35b67750bf4e297", "alt": "A curve of the fraction of molecules per unit speed against the speed from 0 to 1500 m/s, for nitrogen at 300 K. The curve rises from zero, peaks at 422 m/s, and falls with a long tail to the right. Vertical marks show the most probable speed 422 m/s, the mean speed 476 m/s and the root-mean-square speed 517 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-speeds", "source": "figs/Q1/q1-01-speeds.py", "function": "speeds", "labels": ["fig:cri-speeds"], "sha256": "1ebb217a1261324f266d20c6e590d9d3d0fea5d61a7efeef03533b1b431b5c81", "alt": "A curve of the fraction of molecules per unit speed against the speed from 0 to 1500 m/s, for nitrogen at 300 K. The curve rises from zero, peaks at 422 m/s, and falls with a long tail to the right. Vertical marks show the most probable speed 422 m/s, the mean speed 476 m/s and the root-mean-square speed 517 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

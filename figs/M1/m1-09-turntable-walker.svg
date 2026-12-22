@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.68pt" height="167.52pt" viewBox="0 0 369.68 167.52">
 <!-- figure m1-09-turntable-walker from figs/M1/m1-09-turntable-walker.py, function walker; fig:turntable-walker -->
-<metadata id="m3-figure">{"name": "m1-09-turntable-walker", "source": "figs/M1/m1-09-turntable-walker.py", "function": "walker", "labels": ["fig:turntable-walker"], "sha256": "b4f985518267f8725e4497498ec6a5c482682db3b4c6cafa2e6ead4f6e5e5b15", "alt": "Two panels. Left: a turntable seen from above, a disc with spokes. A person stands on its edge at the top and walks counterclockwise, with an arrow u. A curved arrow inside the disc shows that the table turns clockwise. Right: a graph of the angle turned against time for one lap of the walker relative to the table, 9.4 seconds. The angle of the walker rises to two thirds of a turn, and the angle of the table falls to minus one third of a turn."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-turntable-walker", "source": "figs/M1/m1-09-turntable-walker.py", "function": "walker", "labels": ["fig:turntable-walker"], "sha256": "14af6d85d0d867c55721d36067cb8816265e24096980f6dc8c8fb8f34323c76e", "alt": "Two panels. Left: a turntable seen from above, a disc with spokes. A person stands on its edge at the top and walks counterclockwise, with an arrow u. A curved arrow inside the disc shows that the table turns clockwise. Right: a graph of the angle turned against time for one lap of the walker relative to the table, 9.4 seconds. The angle of the walker rises to two thirds of a turn, and the angle of the table falls to minus one third of a turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

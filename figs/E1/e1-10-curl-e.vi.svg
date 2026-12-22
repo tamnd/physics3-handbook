@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.45pt" height="144.71pt" viewBox="0 0 355.45 144.71">
 <!-- figure e1-10-curl-e from figs/E1/e1-10-curl-e.py, function curl_e; fig:far-curl-e -->
-<metadata id="m3-figure">{"name": "e1-10-curl-e", "source": "figs/E1/e1-10-curl-e.py", "function": "curl_e", "labels": ["fig:far-curl-e"], "sha256": "04c5f1e1cc1d6e647305b6ae1ccccd1a4c7f0e9f68b0e07250fbef73f56cae42", "alt": "Two panels. (a) A positive and a negative charge, with field lines that start on the positive charge and end on the negative one, and a dashed closed path. (b) A small disc with dots for a field out of the page that changes, and three closed circles of field round it with arrows clockwise. The same dashed closed path is drawn above the disc."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-curl-e", "source": "figs/E1/e1-10-curl-e.py", "function": "curl_e", "labels": ["fig:far-curl-e"], "sha256": "04c5f1e1cc1d6e647305b6ae1ccccd1a4c7f0e9f68b0e07250fbef73f56cae42", "sidecar": "4a78511eae6e3df97abfad1a3f614222017758164c2369537e67c6177c1b9d31", "alt": "Two panels. (a) A positive and a negative charge, with field lines that start on the positive charge and end on the negative one, and a dashed closed path. (b) A small disc with dots for a field out of the page that changes, and three closed circles of field round it with arrows clockwise. The same dashed closed path is drawn above the disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

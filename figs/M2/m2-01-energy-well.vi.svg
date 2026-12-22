@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.02pt" height="162.01pt" viewBox="0 0 272.02 162.01">
 <!-- figure m2-01-energy-well from figs/M2/m2-01-energy-well.py, function well; fig:sho-energy-well -->
-<metadata id="m3-figure">{"name": "m2-01-energy-well", "source": "figs/M2/m2-01-energy-well.py", "function": "well", "labels": ["fig:sho-energy-well"], "sha256": "3c36a058ae614113680ace86cc37521175357d6c84fcbba166bcaf670451a14c", "alt": "A graph of energy against position from minus 1.4 A to 1.4 A. A parabola U with its lowest point at the origin, and a horizontal line E that meets the parabola at x = minus A and x = A, marked with dots. At a position x between 0 and A, a vertical bar from the axis to the parabola is labelled U, and a bar from the parabola up to the line E is labelled K."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-energy-well", "source": "figs/M2/m2-01-energy-well.py", "function": "well", "labels": ["fig:sho-energy-well"], "sha256": "3c36a058ae614113680ace86cc37521175357d6c84fcbba166bcaf670451a14c", "sidecar": "88db519e924c5b87121ca7ef922554b396bed4ef297a4271733663fff506b2cb", "alt": "A graph of energy against position from minus 1.4 A to 1.4 A. A parabola U with its lowest point at the origin, and a horizontal line E that meets the parabola at x = minus A and x = A, marked with dots. At a position x between 0 and A, a vertical bar from the axis to the parabola is labelled U, and a bar from the parabola up to the line E is labelled K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

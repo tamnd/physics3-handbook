@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.26pt" height="211.3pt" viewBox="0 0 217.26 211.3">
 <!-- figure e1-10-predict from figs/E1/e1-10-predict.py, function predict; fig:far-predict -->
-<metadata id="m3-figure">{"name": "e1-10-predict", "source": "figs/E1/e1-10-predict.py", "function": "predict", "labels": ["fig:far-predict"], "sha256": "1707ccb7e29d2bf0771056db924e5ccfe7859fe12ef46a692d851e994d07f290", "alt": "Three upright pipes of the same size side by side, marked plastic, copper, and copper, cut. The third pipe has a thin gap along its whole length on its front. Above the mouth of each pipe the same magnet waits, north pole down, with a dashed arrow down beside it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-predict", "source": "figs/E1/e1-10-predict.py", "function": "predict", "labels": ["fig:far-predict"], "sha256": "1707ccb7e29d2bf0771056db924e5ccfe7859fe12ef46a692d851e994d07f290", "sidecar": "0dde5e0e95fe0206fe45339670eef6d6ecac4059370c0f7f51ef7ef8ccf2d9a1", "alt": "Three upright pipes of the same size side by side, marked plastic, copper, and copper, cut. The third pipe has a thin gap along its whole length on its front. Above the mouth of each pipe the same magnet waits, north pole down, with a dashed arrow down beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

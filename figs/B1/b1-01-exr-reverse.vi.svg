@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.9pt" height="154.87pt" viewBox="0 0 226.9 154.87">
 <!-- figure b1-01-exr-reverse from figs/B1/b1-01-exr-reverse.py, function reverse; fig:kck-exr-reverse -->
-<metadata id="m3-figure">{"name": "b1-01-exr-reverse", "source": "figs/B1/b1-01-exr-reverse.py", "function": "reverse", "labels": ["fig:kck-exr-reverse"], "sha256": "0d57533fb5e275de950fa698d4fc06245497da9c7b78f1d44392eb008d62bc7f", "alt": "A ball seen from above, with the air coming from the left. A seam line crosses the ball, tilted so that its front end points toward the upper side, marked seam side; the lower side is marked smooth side. The flow leaves the upper side at a dot a little behind the widest point of the ball, and the lower side at a dot farther back. The shaded wake behind the ball is turned upward, toward the seam side."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-exr-reverse", "source": "figs/B1/b1-01-exr-reverse.py", "function": "reverse", "labels": ["fig:kck-exr-reverse"], "sha256": "0d57533fb5e275de950fa698d4fc06245497da9c7b78f1d44392eb008d62bc7f", "sidecar": "216a24b373748a8e713d30e9fe96c1e923e3a09a3401dbcada28a6b1ffde2176", "alt": "A ball seen from above, with the air coming from the left. A seam line crosses the ball, tilted so that its front end points toward the upper side, marked seam side; the lower side is marked smooth side. The flow leaves the upper side at a dot a little behind the widest point of the ball, and the lower side at a dot farther back. The shaded wake behind the ball is turned upward, toward the seam side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.96pt" height="151.53pt" viewBox="0 0 323.96 151.53">
 <!-- figure s14-03-area-below from figs/S14/s14-03-area-below.py, function below; fig:acc-area-below -->
-<metadata id="m3-figure">{"name": "s14-03-area-below", "source": "figs/S14/s14-03-area-below.py", "function": "below", "labels": ["fig:acc-area-below"], "sha256": "0a9ae33f90a9cb80dc67dc02869c3e56441df76d12b246a7a19c46b1c443ed65", "alt": "A graph of velocity v from -3 to 3 m/s against time t from 0 to 5 s, with the time axis across the middle. A straight line falls from 3 m/s at 0 s, crosses the time axis at 3 s and reaches -2 m/s at 5 s. The triangle above the axis is shaded and marked +4.5 m; the triangle below the axis is shaded grey and marked -2 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-area-below", "source": "figs/S14/s14-03-area-below.py", "function": "below", "labels": ["fig:acc-area-below"], "sha256": "0a9ae33f90a9cb80dc67dc02869c3e56441df76d12b246a7a19c46b1c443ed65", "sidecar": "515864e69fc4209310ba964cd2bd6861f72d85282999f61b4078a1caa9b041c3", "alt": "A graph of velocity v from -3 to 3 m/s against time t from 0 to 5 s, with the time axis across the middle. A straight line falls from 3 m/s at 0 s, crosses the time axis at 3 s and reaches -2 m/s at 5 s. The triangle above the axis is shaded and marked +4.5 m; the triangle below the axis is shaded grey and marked -2 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

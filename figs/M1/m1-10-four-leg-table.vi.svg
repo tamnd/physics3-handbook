@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.39pt" height="138.1pt" viewBox="0 0 251.39 138.1">
 <!-- figure m1-10-four-leg-table from figs/M1/m1-10-four-leg-table.py, function table; fig:four-leg-table -->
-<metadata id="m3-figure">{"name": "m1-10-four-leg-table", "source": "figs/M1/m1-10-four-leg-table.py", "function": "table", "labels": ["fig:four-leg-table"], "sha256": "6d4adcc8006c0f5516ceef2ec54c8b08709eb0ee165bfc4a4eb553eab88fe629", "alt": "Two square tables seen from above, with a leg at each corner and the load W at the centre. (a) A disc at each leg, all of the same size, each marked W/4. (b) Large discs at two opposite corners, marked W/2, and no disc at the other two corners, marked 0."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-four-leg-table", "source": "figs/M1/m1-10-four-leg-table.py", "function": "table", "labels": ["fig:four-leg-table"], "sha256": "6d4adcc8006c0f5516ceef2ec54c8b08709eb0ee165bfc4a4eb553eab88fe629", "sidecar": "040108027e47fd31c5f85eb41ca56d60d1758e28597793d592eff441a7dc61f6", "alt": "Two square tables seen from above, with a leg at each corner and the load W at the centre. (a) A disc at each leg, all of the same size, each marked W/4. (b) Large discs at two opposite corners, marked W/2, and no disc at the other two corners, marked 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

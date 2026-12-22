@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.96pt" height="124.09pt" viewBox="0 0 334.96 124.09">
 <!-- figure f2-01-lab-setup from figs/F2/f2-01-lab-setup.py, function lab_setup; fig:msr-scale-lab-setup -->
-<metadata id="m3-figure">{"name": "f2-01-lab-setup", "source": "figs/F2/f2-01-lab-setup.py", "function": "lab_setup", "labels": ["fig:msr-scale-lab-setup"], "sha256": "b27d8166f9fa232e5e9861ff04c537861a14d6e345c4a09b84bf8467aafc037a", "alt": "A kitchen scale seen from the side on a table, with a display on its front and a stack of five coins in the middle of its pan. To its right, fifteen coins lie in a row on the table. Further right, a sheet holds a table with the columns n, n m 0, r 1, r 2 and r 3, and the rows 1, 2, 5, 10 and 20, with empty cells for the readings."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-lab-setup", "source": "figs/F2/f2-01-lab-setup.py", "function": "lab_setup", "labels": ["fig:msr-scale-lab-setup"], "sha256": "b27d8166f9fa232e5e9861ff04c537861a14d6e345c4a09b84bf8467aafc037a", "sidecar": "f2b78e3b57f6a400048e2ae47ca702f724a83cb24b0177192cae95d7606fd807", "alt": "A kitchen scale seen from the side on a table, with a display on its front and a stack of five coins in the middle of its pan. To its right, fifteen coins lie in a row on the table. Further right, a sheet holds a table with the columns n, n m 0, r 1, r 2 and r 3, and the rows 1, 2, 5, 10 and 20, with empty cells for the readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

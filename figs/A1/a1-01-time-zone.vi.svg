@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.68pt" height="178.92pt" viewBox="0 0 299.68 178.92">
 <!-- figure a1-01-time-zone from figs/A1/a1-01-time-zone.py, function time_zone; fig:sky-time-zone -->
-<metadata id="m3-figure">{"name": "a1-01-time-zone", "source": "figs/A1/a1-01-time-zone.py", "function": "time_zone", "labels": ["fig:sky-time-zone"], "sha256": "90e5ace2f3bb9271f748defb6928e4256cb03df85ca777e13810df271112f76c", "alt": "A graph of the clock time of the mean solar noon, from 11:48 to 12:08 in the zone UTC+7, against the longitude, from 103 to 108 degrees east. A straight line falls by 4 minutes for each degree and crosses 12:00 at 105 degrees east, the meridian of the zone. On it lie six places in Vietnam: Điện Biên Phủ at 12:07.9, Hà Giang and Cà Mau near 12:00, Hanoi at 11:56.6, Ho Chi Minh City at 11:53.2 and Đà Nẵng at 11:47.1."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-time-zone", "source": "figs/A1/a1-01-time-zone.py", "function": "time_zone", "labels": ["fig:sky-time-zone"], "sha256": "90e5ace2f3bb9271f748defb6928e4256cb03df85ca777e13810df271112f76c", "sidecar": "faba8b405c8405652074e1cef10f7630ca320043486c740ce0eddbf9399d652c", "alt": "A graph of the clock time of the mean solar noon, from 11:48 to 12:08 in the zone UTC+7, against the longitude, from 103 to 108 degrees east. A straight line falls by 4 minutes for each degree and crosses 12:00 at 105 degrees east, the meridian of the zone. On it lie six places in Vietnam: Điện Biên Phủ at 12:07.9, Hà Giang and Cà Mau near 12:00, Hanoi at 11:56.6, Ho Chi Minh City at 11:53.2 and Đà Nẵng at 11:47.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

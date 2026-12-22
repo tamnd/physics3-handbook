@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.49pt" height="85.04pt" viewBox="0 0 320.49 85.04">
 <!-- figure m1-01-exr-two-trains from figs/M1/m1-01-exr-two-trains.py, function trains; fig:exr-two-trains -->
-<metadata id="m3-figure">{"name": "m1-01-exr-two-trains", "source": "figs/M1/m1-01-exr-two-trains.py", "function": "trains", "labels": ["fig:exr-two-trains"], "sha256": "86d6c1aa3e00466ca68a62ea07ebc1f414be0f2f4d7df1968da23f70a6c85b58", "alt": "A straight track with station P on the left and station Q on the right, 10.0 kilometres apart. Train A at P has an arrow to the right marked 25 metres per second. Train B at Q has an arrow to the left marked 15 metres per second. An x axis below the track starts at P."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-exr-two-trains", "source": "figs/M1/m1-01-exr-two-trains.py", "function": "trains", "labels": ["fig:exr-two-trains"], "sha256": "86d6c1aa3e00466ca68a62ea07ebc1f414be0f2f4d7df1968da23f70a6c85b58", "sidecar": "7cdc35c332a43fe52c0a36b729b767c5c48e56e477c7fbc5babac2ab33662392", "alt": "A straight track with station P on the left and station Q on the right, 10.0 kilometres apart. Train A at P has an arrow to the right marked 25 metres per second. Train B at Q has an arrow to the left marked 15 metres per second. An x axis below the track starts at P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

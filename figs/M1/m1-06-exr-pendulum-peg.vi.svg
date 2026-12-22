@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.04pt" height="124.62pt" viewBox="0 0 183.04 124.62">
 <!-- figure m1-06-exr-pendulum-peg from figs/M1/m1-06-exr-pendulum-peg.py, function peg; fig:exr-pendulum-peg -->
-<metadata id="m3-figure">{"name": "m1-06-exr-pendulum-peg", "source": "figs/M1/m1-06-exr-pendulum-peg.py", "function": "peg", "labels": ["fig:exr-pendulum-peg"], "sha256": "060ef34d0f9b18b69d436a981bb864ab976e152cffe3b0475b2084a4e7d9603a", "alt": "A pivot O at the top. A string of length L runs horizontally to the right to the bob at rest. A dashed quarter circle shows the swing down to the lowest point, right below O. A peg P sits at the distance d below O, and a dashed small circle of radius r about P shows the path of the bob after the string meets the peg."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-exr-pendulum-peg", "source": "figs/M1/m1-06-exr-pendulum-peg.py", "function": "peg", "labels": ["fig:exr-pendulum-peg"], "sha256": "060ef34d0f9b18b69d436a981bb864ab976e152cffe3b0475b2084a4e7d9603a", "sidecar": "7d2a33d621c9e07a252443b71907018f112a3b57da6b0a81b13af7f5aa16130a", "alt": "A pivot O at the top. A string of length L runs horizontally to the right to the bob at rest. A dashed quarter circle shows the swing down to the lowest point, right below O. A peg P sits at the distance d below O, and a dashed small circle of radius r about P shows the path of the bob after the string meets the peg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

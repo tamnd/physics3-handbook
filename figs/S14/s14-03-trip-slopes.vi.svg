@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="142.81pt" viewBox="0 0 322.51 142.81">
 <!-- figure s14-03-trip-slopes from figs/S14/s14-03-trip-slopes.py, function trip; fig:acc-trip-slopes -->
-<metadata id="m3-figure">{"name": "s14-03-trip-slopes", "source": "figs/S14/s14-03-trip-slopes.py", "function": "trip", "labels": ["fig:acc-trip-slopes"], "sha256": "d94b28626f12bb24d9284a1639d46742d98a473324c7a6f64980e62e2c6be6e8", "alt": "A graph of velocity v from 0 to 15 m/s against time t from 0 to 20 seconds. A straight line rises from 0 at 0 s to 12 m/s at 6 s and is marked a = 2 m/s². A flat line at 12 m/s runs from 6 s to 16 s and is marked a = 0. A straight line falls from 12 m/s at 16 s to 0 at 20 s and is marked a = -3 m/s²."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-trip-slopes", "source": "figs/S14/s14-03-trip-slopes.py", "function": "trip", "labels": ["fig:acc-trip-slopes"], "sha256": "d94b28626f12bb24d9284a1639d46742d98a473324c7a6f64980e62e2c6be6e8", "sidecar": "ed6b4ccd349ca0f06f29588530274874c164c3ccf8dca1b0e08896462b400ee8", "alt": "A graph of velocity v from 0 to 15 m/s against time t from 0 to 20 seconds. A straight line rises from 0 at 0 s to 12 m/s at 6 s and is marked a = 2 m/s². A flat line at 12 m/s runs from 6 s to 16 s and is marked a = 0. A straight line falls from 12 m/s at 16 s to 0 at 20 s and is marked a = -3 m/s²."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

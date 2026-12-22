@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.76pt" height="163.93pt" viewBox="0 0 302.76 163.93">
 <!-- figure e1-03-div-box from figs/E1/e1-03-div-box.py, function divbox; fig:gau-div-box -->
-<metadata id="m3-figure">{"name": "e1-03-div-box", "source": "figs/E1/e1-03-div-box.py", "function": "divbox", "labels": ["fig:gau-div-box"], "sha256": "36e72120e9a86c636e19211947f4c7752b5642b4108dbb43564c51657b6a299c", "alt": "A small box with edges dx, dy and dz. A field that points along x enters the left face and leaves the right face; the arrows on the right face are longer, because the field grows with x. The left face is marked minus E x at x times dy dz and the right face plus E x at x plus dx times dy dz."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-div-box", "source": "figs/E1/e1-03-div-box.py", "function": "divbox", "labels": ["fig:gau-div-box"], "sha256": "13f93b137dc8c3fb54e2a475e76fc48d2d684ca058210c9e9ba30f5e304555cf", "alt": "A small box with edges dx, dy and dz. A field that points along x enters the left face and leaves the right face; the arrows on the right face are longer, because the field grows with x. The left face is marked minus E x at x times dy dz and the right face plus E x at x plus dx times dy dz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

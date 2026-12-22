@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.17pt" height="203.74pt" viewBox="0 0 183.17 203.74">
 <!-- figure m1-10-cg-tall-building from figs/M1/m1-10-cg-tall-building.py, function tower; fig:cg-tall-building -->
-<metadata id="m3-figure">{"name": "m1-10-cg-tall-building", "source": "figs/M1/m1-10-cg-tall-building.py", "function": "tower", "labels": ["fig:cg-tall-building"], "sha256": "66261be25fc6e0c574b7d7fab83792e0616945cc753e0b8e3c775a484b8991a9", "alt": "A tall uniform tower, tilted a little to the right, on the ground. Seven arrows point straight down from the middles of seven equal slices of the tower; they get shorter toward the top. A mark CM is at half the height of the tower and a mark G is a little lower on its axis. A note says the drawing is not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-cg-tall-building", "source": "figs/M1/m1-10-cg-tall-building.py", "function": "tower", "labels": ["fig:cg-tall-building"], "sha256": "66261be25fc6e0c574b7d7fab83792e0616945cc753e0b8e3c775a484b8991a9", "sidecar": "23229f28da5c79def799d3ba927b8ebf110c98ddbb4e84a42332993d146f7dea", "alt": "A tall uniform tower, tilted a little to the right, on the ground. Seven arrows point straight down from the middles of seven equal slices of the tower; they get shorter toward the top. A mark CM is at half the height of the tower and a mark G is a little lower on its axis. A note says the drawing is not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

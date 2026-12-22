@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="211.03pt" height="175.68pt" viewBox="0 0 211.03 175.68">
 <!-- figure m1-13-mercury-perihelion from figs/M1/m1-13-mercury-perihelion.py, function mercury; fig:mercury-perihelion -->
-<metadata id="m3-figure">{"name": "m1-13-mercury-perihelion", "source": "figs/M1/m1-13-mercury-perihelion.py", "function": "mercury", "labels": ["fig:mercury-perihelion"], "sha256": "56b0c0d3d88c9fa1906d13fac5c8841af2485055b83a80273e7e1501351740c7", "alt": "A small disc, the Sun, near the middle. Around it an orbit shaped like an ellipse is drawn three times, each time turned a little further anticlockwise, so that the three loops form a rosette. Dots mark the point of each loop nearest to the Sun, the perihelion, and a curved arrow shows that the perihelion moves around the Sun in the same direction as the planet."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-mercury-perihelion", "source": "figs/M1/m1-13-mercury-perihelion.py", "function": "mercury", "labels": ["fig:mercury-perihelion"], "sha256": "16f41abc8cd2ccdba49b8adc9537327c3683f6625e714edcd3b0a35afa147d3a", "alt": "A small disc, the Sun, near the middle. Around it an orbit shaped like an ellipse is drawn three times, each time turned a little further anticlockwise, so that the three loops form a rosette. Dots mark the point of each loop nearest to the Sun, the perihelion, and a curved arrow shows that the perihelion moves around the Sun in the same direction as the planet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

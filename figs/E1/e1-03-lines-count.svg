@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.64pt" height="194.47pt" viewBox="0 0 360.64 194.47">
 <!-- figure e1-03-lines-count from figs/E1/e1-03-lines-count.py, function count; fig:gau-lines-count -->
-<metadata id="m3-figure">{"name": "e1-03-lines-count", "source": "figs/E1/e1-03-lines-count.py", "function": "count", "labels": ["fig:gau-lines-count"], "sha256": "f0c0a78bfcc1455209fe7981d37d7776e362224612670a7e7654c180a87d9366", "alt": "The field lines of a charge plus 2q on the left and minus q on the right. Sixteen lines leave plus 2q; eight end on minus q and eight go far away. Four dashed closed curves: round plus 2q, 16 lines go out; round minus q, 8 lines come in; round both, 8 more lines go out than come in; and a curve that encloses no charge has as many lines in as out."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-lines-count", "source": "figs/E1/e1-03-lines-count.py", "function": "count", "labels": ["fig:gau-lines-count"], "sha256": "4e0bfbe9d0f525191ea0ce6a9048ba9204bb0d53c6108061ad920b7e31b74713", "alt": "The field lines of a charge plus 2q on the left and minus q on the right. Sixteen lines leave plus 2q; eight end on minus q and eight go far away. Four dashed closed curves: round plus 2q, 16 lines go out; round minus q, 8 lines come in; round both, 8 more lines go out than come in; and a curve that encloses no charge has as many lines in as out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

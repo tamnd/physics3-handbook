@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.53pt" height="226.14pt" viewBox="0 0 256.53 226.14">
 <!-- figure e1-10-generator from figs/E1/e1-10-generator.py, function generator; fig:far-generator -->
-<metadata id="m3-figure">{"name": "e1-10-generator", "source": "figs/E1/e1-10-generator.py", "function": "generator", "labels": ["fig:far-generator"], "sha256": "412a5f32dcaf2dde970818811e5c94ef5e6a5d1b32fe29d1fdd733e2c8b3f4a3", "alt": "A sketch of an AC generator. A north pole block on the left and a south pole block on the right have a field B pointing from left to right between them. A rectangular coil in the gap turns about a vertical axis, with a curved arrow omega at the top. Its normal n makes the angle theta with B. Below the coil, two slip rings on the shaft touch two brushes, which join a lamp outside."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-generator", "source": "figs/E1/e1-10-generator.py", "function": "generator", "labels": ["fig:far-generator"], "sha256": "412a5f32dcaf2dde970818811e5c94ef5e6a5d1b32fe29d1fdd733e2c8b3f4a3", "sidecar": "a0fa02c8e2c904c580241133c0d18632e186c549b30de4fb43f2f7d6ff4ad324", "alt": "A sketch of an AC generator. A north pole block on the left and a south pole block on the right have a field B pointing from left to right between them. A rectangular coil in the gap turns about a vertical axis, with a curved arrow omega at the top. Its normal n makes the angle theta with B. Below the coil, two slip rings on the shaft touch two brushes, which join a lamp outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

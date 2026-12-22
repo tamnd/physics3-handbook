@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.95pt" height="155.18pt" viewBox="0 0 356.95 155.18">
 <!-- figure e1-09-dia-orbit from figs/E1/e1-09-dia-orbit.py, function dia; fig:mmt-dia-orbit -->
-<metadata id="m3-figure">{"name": "e1-09-dia-orbit", "source": "figs/E1/e1-09-dia-orbit.py", "function": "dia", "labels": ["fig:mmt-dia-orbit"], "sha256": "c03aed88874eb85666715a8f88ec74869a8a42745bcfe002b3e8a8cb0180dcde", "alt": "Two circular orbits seen from above, in a field B that points out of the page, shown by small dots. (a) The electron goes counterclockwise; the magnetic force on it points to the centre, and the electron speeds up. (b) The electron goes clockwise; the magnetic force points away from the centre, and the electron slows down. At the centre of both orbits a cross in a circle marks the change of the moment, which points into the page, against B."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-dia-orbit", "source": "figs/E1/e1-09-dia-orbit.py", "function": "dia", "labels": ["fig:mmt-dia-orbit"], "sha256": "c03aed88874eb85666715a8f88ec74869a8a42745bcfe002b3e8a8cb0180dcde", "sidecar": "742cf65cfa3a36497022228e79f7ce9bd8be4324b9bbc1917b56f22f783424a2", "alt": "Two circular orbits seen from above, in a field B that points out of the page, shown by small dots. (a) The electron goes counterclockwise; the magnetic force on it points to the centre, and the electron speeds up. (b) The electron goes clockwise; the magnetic force points away from the centre, and the electron slows down. At the centre of both orbits a cross in a circle marks the change of the moment, which points into the page, against B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

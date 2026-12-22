@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.58pt" height="161.54pt" viewBox="0 0 292.58 161.54">
 <!-- figure m1-10-exr-crate-slope from figs/M1/m1-10-exr-crate-slope.py, function crate; fig:exr-crate-slope -->
-<metadata id="m3-figure">{"name": "m1-10-exr-crate-slope", "source": "figs/M1/m1-10-exr-crate-slope.py", "function": "crate", "labels": ["fig:exr-crate-slope"], "sha256": "963468c1300a55b2a60ec0df0e7390908e9b4799405d099da1fc13a0d610f68f", "alt": "A ramp rises to the right at the angle alpha. A tall crate stands square on it, 0.60 metres wide and 1.20 metres high. From its centre the weight points straight down. The normal force of the ramp points out of the slope from a point of the base, and the friction of the ramp points up the slope along the base."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-crate-slope", "source": "figs/M1/m1-10-exr-crate-slope.py", "function": "crate", "labels": ["fig:exr-crate-slope"], "sha256": "963468c1300a55b2a60ec0df0e7390908e9b4799405d099da1fc13a0d610f68f", "sidecar": "d374ca67f4c6c332f839dbcb577ebfa33a553aa63847dffdbb3af3cca5ec239d", "alt": "A ramp rises to the right at the angle alpha. A tall crate stands square on it, 0.60 metres wide and 1.20 metres high. From its centre the weight points straight down. The normal force of the ramp points out of the slope from a point of the base, and the friction of the ramp points up the slope along the base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

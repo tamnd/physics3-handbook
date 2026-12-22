@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.96pt" height="85.07pt" viewBox="0 0 381.96 85.07">
 <!-- figure f2-01-predict from figs/F2/f2-01-predict.py, function predict; fig:msr-predict -->
-<metadata id="m3-figure">{"name": "f2-01-predict", "source": "figs/F2/f2-01-predict.py", "function": "predict", "labels": ["fig:msr-predict"], "sha256": "343fe2ba5ee194deb97b6631b692736e66d2b4d5716376f28cf2794e84906d9d", "alt": "Two panels, each a line with two dots, one above the other, and a bar of one standard uncertainty on each side of each dot. (a) A line of mass from 490 g to 510 g with the results 497 g and 503 g, each with a bar of 3 g; the two bars meet at 500 g. (b) A line of length from 1501 mm to 1505 mm with the results 1502.0 mm and 1504.0 mm, each with a bar of 0.5 mm; the two bars are far apart."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-predict", "source": "figs/F2/f2-01-predict.py", "function": "predict", "labels": ["fig:msr-predict"], "sha256": "343fe2ba5ee194deb97b6631b692736e66d2b4d5716376f28cf2794e84906d9d", "sidecar": "deba208d1ff608b1211f5a8b1972cfb7e7607aaaf19f5a261c58a52cc2848ced", "alt": "Two panels, each a line with two dots, one above the other, and a bar of one standard uncertainty on each side of each dot. (a) A line of mass from 490 g to 510 g with the results 497 g and 503 g, each with a bar of 3 g; the two bars meet at 500 g. (b) A line of length from 1501 mm to 1505 mm with the results 1502.0 mm and 1504.0 mm, each with a bar of 0.5 mm; the two bars are far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

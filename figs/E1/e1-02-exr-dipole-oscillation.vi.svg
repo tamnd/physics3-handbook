@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="153.99pt" height="115.73pt" viewBox="0 0 153.99 115.73">
 <!-- figure e1-02-exr-dipole-oscillation from figs/E1/e1-02-exr-dipole-oscillation.py, function osc; fig:efl-exr-dipole-oscillation -->
-<metadata id="m3-figure">{"name": "e1-02-exr-dipole-oscillation", "source": "figs/E1/e1-02-exr-dipole-oscillation.py", "function": "osc", "labels": ["fig:efl-exr-dipole-oscillation"], "sha256": "60c474746d41cfcefbceccaf1a53bdca182cdfec94fbf876486821d66e6569e9", "alt": "A uniform field E points to the right, shown by faint horizontal lines. A dumbbell with a ball +q on the right and a ball -q on the left turns about a pivot at its middle. It makes a small angle theta with the field. A curved double arrow near the +q ball shows that it swings back and forth."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-exr-dipole-oscillation", "source": "figs/E1/e1-02-exr-dipole-oscillation.py", "function": "osc", "labels": ["fig:efl-exr-dipole-oscillation"], "sha256": "60c474746d41cfcefbceccaf1a53bdca182cdfec94fbf876486821d66e6569e9", "sidecar": "4935a0dd55689f128d67a167adc8128bf067437dfd5cf78c82f9fd3ffa68b4dc", "alt": "A uniform field E points to the right, shown by faint horizontal lines. A dumbbell with a ball +q on the right and a ball -q on the left turns about a pivot at its middle. It makes a small angle theta with the field. A curved double arrow near the +q ball shows that it swings back and forth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

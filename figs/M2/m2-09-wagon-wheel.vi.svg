@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.41pt" height="122.27pt" viewBox="0 0 354.41 122.27">
 <!-- figure m2-09-wagon-wheel from figs/M2/m2-09-wagon-wheel.py, function wagon; fig:fou-wagon-wheel -->
-<metadata id="m3-figure">{"name": "m2-09-wagon-wheel", "source": "figs/M2/m2-09-wagon-wheel.py", "function": "wagon", "labels": ["fig:fou-wagon-wheel"], "sha256": "b6d6a2100c723f120b1411b012202bd33aac8e560276217d28e6050ce0848c89", "alt": "Three frames of a wheel with four spokes, one spoke drawn in colour. From frame to frame the coloured spoke turns 80 degrees counterclockwise. In frames 2 and 3 a grey copy of the first spokes is drawn, and a short arrow shows that the nearest spoke sits 10 and then 20 degrees clockwise of a first spoke, so the wheel seems to turn backward by 10 degrees a frame."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-wagon-wheel", "source": "figs/M2/m2-09-wagon-wheel.py", "function": "wagon", "labels": ["fig:fou-wagon-wheel"], "sha256": "b6d6a2100c723f120b1411b012202bd33aac8e560276217d28e6050ce0848c89", "sidecar": "142fe03ddc622148f07ac4396e989b5dc2c8243ee8ac9e47b99840117cc1f239", "alt": "Three frames of a wheel with four spokes, one spoke drawn in colour. From frame to frame the coloured spoke turns 80 degrees counterclockwise. In frames 2 and 3 a grey copy of the first spokes is drawn, and a short arrow shows that the nearest spoke sits 10 and then 20 degrees clockwise of a first spoke, so the wheel seems to turn backward by 10 degrees a frame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

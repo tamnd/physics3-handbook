@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.97pt" height="162.07pt" viewBox="0 0 188.97 162.07">
 <!-- figure e1-09-ampere-m from figs/E1/e1-09-ampere-m.py, function amp; fig:mmt-ampere-m -->
-<metadata id="m3-figure">{"name": "e1-09-ampere-m", "source": "figs/E1/e1-09-ampere-m.py", "function": "amp", "labels": ["fig:mmt-ampere-m"], "sha256": "cb82e0bc8c6b7cb3efe8a42121c24181cad3824e177f12642b4edd31da712482", "alt": "A cut through the side of a magnetized rod: the rod is shaded on the left, with arrows M pointing up, and its surface is a vertical line with crosses in circles along it for the bound current into the page. A rectangle of height l crosses the surface, with its left side inside the rod and its right side outside, and arrows show that it is taken clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-ampere-m", "source": "figs/E1/e1-09-ampere-m.py", "function": "amp", "labels": ["fig:mmt-ampere-m"], "sha256": "cb82e0bc8c6b7cb3efe8a42121c24181cad3824e177f12642b4edd31da712482", "sidecar": "3230954cacbf4b9b957c3c8fa75ce0232137700d13527c7d91e1b870b3a8f433", "alt": "A cut through the side of a magnetized rod: the rod is shaded on the left, with arrows M pointing up, and its surface is a vertical line with crosses in circles along it for the bound current into the page. A rectangle of height l crosses the surface, with its left side inside the rod and its right side outside, and arrows show that it is taken clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

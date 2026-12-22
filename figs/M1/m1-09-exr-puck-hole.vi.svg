@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="227.16pt" height="111.19pt" viewBox="0 0 227.16 111.19">
 <!-- figure m1-09-exr-puck-hole from figs/M1/m1-09-exr-puck-hole.py, function puck; fig:exr-puck-hole -->
-<metadata id="m3-figure">{"name": "m1-09-exr-puck-hole", "source": "figs/M1/m1-09-exr-puck-hole.py", "function": "puck", "labels": ["fig:exr-puck-hole"], "sha256": "a7a01de18b9b23ed39f65177bb262a8e628885a02df5e531e6c3cbf60b23fb89", "alt": "A table seen at a slant with a small hole in the middle. A puck on the table moves on a dashed circle round the hole, with a velocity arrow along the circle. A string goes from the puck to the hole and down below the table, where a hand pulls it down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-exr-puck-hole", "source": "figs/M1/m1-09-exr-puck-hole.py", "function": "puck", "labels": ["fig:exr-puck-hole"], "sha256": "a7a01de18b9b23ed39f65177bb262a8e628885a02df5e531e6c3cbf60b23fb89", "sidecar": "a95b3ef3d2d41074fb1296d63e0d41d3bc2fdaef368e09384893c6ce499edb0c", "alt": "A table seen at a slant with a small hole in the middle. A puck on the table moves on a dashed circle round the hole, with a velocity arrow along the circle. A string goes from the puck to the hole and down below the table, where a hand pulls it down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

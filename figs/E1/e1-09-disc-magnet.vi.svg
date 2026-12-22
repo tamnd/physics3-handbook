@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.17pt" height="130.13pt" viewBox="0 0 348.17 130.13">
 <!-- figure e1-09-disc-magnet from figs/E1/e1-09-disc-magnet.py, function disc; fig:mmt-disc-magnet -->
-<metadata id="m3-figure">{"name": "e1-09-disc-magnet", "source": "figs/E1/e1-09-disc-magnet.py", "function": "disc", "labels": ["fig:mmt-disc-magnet"], "sha256": "d549c8faf288eaa59b79a63d4fa0bdfb07bf6b2aaaa705ec21c8a292279b3044", "alt": "(a) A flat disc magnet, 10 millimetres across and 5 millimetres thick, with an arrow M up inside it and rings of current round its side in the accent colour, labelled K b equals M. (b) A single ring of wire of the same size, carrying a current I of 5.1 kiloamperes in the same sense."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-disc-magnet", "source": "figs/E1/e1-09-disc-magnet.py", "function": "disc", "labels": ["fig:mmt-disc-magnet"], "sha256": "d549c8faf288eaa59b79a63d4fa0bdfb07bf6b2aaaa705ec21c8a292279b3044", "sidecar": "d579499c9a12932bef98ac64ec17dd9cf10cefc6b6e569682f177cb42e8b0a4b", "alt": "(a) A flat disc magnet, 10 millimetres across and 5 millimetres thick, with an arrow M up inside it and rings of current round its side in the accent colour, labelled K b equals M. (b) A single ring of wire of the same size, carrying a current I of 5.1 kiloamperes in the same sense."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

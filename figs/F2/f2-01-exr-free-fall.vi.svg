@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.98pt" height="157.58pt" viewBox="0 0 178.98 157.58">
 <!-- figure f2-01-exr-free-fall from figs/F2/f2-01-exr-free-fall.py, function free_fall; fig:msr-exr-free-fall -->
-<metadata id="m3-figure">{"name": "f2-01-exr-free-fall", "source": "figs/F2/f2-01-exr-free-fall.py", "function": "free_fall", "labels": ["fig:msr-exr-free-fall"], "sha256": "6308df3fe9d9aea16a652a2408fee77607eeb115e8585c25e9fa50549e94d072", "alt": "A hand at the top holds a ball over the floor; the ball is drawn again on the floor below. A dimension of 1.000 m spans the fall. A phone lies on the floor to the right of the landing point. A dashed line from the ball in the hand to the phone is labelled 1.12 m, and a dashed line along the floor from the landing point to the phone is labelled 0.50 m."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-exr-free-fall", "source": "figs/F2/f2-01-exr-free-fall.py", "function": "free_fall", "labels": ["fig:msr-exr-free-fall"], "sha256": "6308df3fe9d9aea16a652a2408fee77607eeb115e8585c25e9fa50549e94d072", "sidecar": "7bd051729674d10211392f515dfa900ee590cc9b5531232545a0d28b0966db30", "alt": "A hand at the top holds a ball over the floor; the ball is drawn again on the floor below. A dimension of 1.000 m spans the fall. A phone lies on the floor to the right of the landing point. A dashed line from the ball in the hand to the phone is labelled 1.12 m, and a dashed line along the floor from the landing point to the phone is labelled 0.50 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

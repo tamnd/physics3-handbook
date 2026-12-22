@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.67pt" height="178.8pt" viewBox="0 0 282.67 178.8">
 <!-- figure m2-06-speed-tension from figs/M2/m2-06-speed-tension.py, function speed_tension; fig:weq-speed-tension -->
-<metadata id="m3-figure">{"name": "m2-06-speed-tension", "source": "figs/M2/m2-06-speed-tension.py", "function": "speed_tension", "labels": ["fig:weq-speed-tension"], "sha256": "fba12f72519cb729aed40d059462710a655abeda6ea67f9aa296b527dfbd3211", "alt": "A graph of the wave speed against the tension, both on logarithmic scales from 1 to 1000 newtons and from 1 to 3000 metres per second. Three parallel straight lines rise to the right: the guitar string at the top, the lab rope in the middle, and the heavy rope at the bottom. A dot on the top line marks the guitar string at 70 newtons, and a dot on the bottom line marks the heavy rope at 10 metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-speed-tension", "source": "figs/M2/m2-06-speed-tension.py", "function": "speed_tension", "labels": ["fig:weq-speed-tension"], "sha256": "fba12f72519cb729aed40d059462710a655abeda6ea67f9aa296b527dfbd3211", "sidecar": "e6910f6e9cbd997ed67178cb517917ce58fc82fec769b9fd483a538742b27c4c", "alt": "A graph of the wave speed against the tension, both on logarithmic scales from 1 to 1000 newtons and from 1 to 3000 metres per second. Three parallel straight lines rise to the right: the guitar string at the top, the lab rope in the middle, and the heavy rope at the bottom. A dot on the top line marks the guitar string at 70 newtons, and a dot on the bottom line marks the heavy rope at 10 metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

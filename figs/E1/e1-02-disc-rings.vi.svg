@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.92pt" height="169.27pt" viewBox="0 0 270.92 169.27">
 <!-- figure e1-02-disc-rings from figs/E1/e1-02-disc-rings.py, function disc; fig:efl-disc-rings -->
-<metadata id="m3-figure">{"name": "e1-02-disc-rings", "source": "figs/E1/e1-02-disc-rings.py", "function": "disc", "labels": ["fig:efl-disc-rings"], "sha256": "7ca6d3a9faf7f01f5a145242898caa6ab8cf7193804fc199a186f0cf9b903503", "alt": "A disc seen at a slant, as an ellipse, with its axis drawn horizontally through its centre and a point P on the axis at a distance z. A thin ring of the disc, of radius s and width ds, is shaded. Dotted lines join the ring to P, and at P an arrow dE_z points along the axis, away from the disc."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-disc-rings", "source": "figs/E1/e1-02-disc-rings.py", "function": "disc", "labels": ["fig:efl-disc-rings"], "sha256": "7ca6d3a9faf7f01f5a145242898caa6ab8cf7193804fc199a186f0cf9b903503", "sidecar": "301bacbe81bc492be28cbdc12c96f2bed1362504f74ff4ec0cf8dc6bc94925da", "alt": "A disc seen at a slant, as an ellipse, with its axis drawn horizontally through its centre and a point P on the axis at a distance z. A thin ring of the disc, of radius s and width ds, is shaded. Dotted lines join the ring to P, and at P an arrow dE_z points along the axis, away from the disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

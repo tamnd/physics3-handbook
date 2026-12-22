@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="59.95pt" viewBox="0 0 301.87 59.95">
 <!-- figure m1-05-prob-bullet-block from figs/M1/m1-05-prob-bullet-block.py, function bullet; fig:prob-bullet-block -->
-<metadata id="m3-figure">{"name": "m1-05-prob-bullet-block", "source": "figs/M1/m1-05-prob-bullet-block.py", "function": "bullet", "labels": ["fig:prob-bullet-block"], "sha256": "b5278df7e7dfc571ff4ed0c1dbae5e0ba65377dd328b81c373b34b2059ea9fa6", "alt": "A bullet moves to the right toward a wooden block at rest on a rough table. The bullet stays in the block, and the block slides a distance d before it stops; the stopped block is drawn dashed."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-prob-bullet-block", "source": "figs/M1/m1-05-prob-bullet-block.py", "function": "bullet", "labels": ["fig:prob-bullet-block"], "sha256": "b5278df7e7dfc571ff4ed0c1dbae5e0ba65377dd328b81c373b34b2059ea9fa6", "sidecar": "3cfad97305eee3d514fa823080feb5e0e254fb7ae310c4dc89f3842582556907", "alt": "A bullet moves to the right toward a wooden block at rest on a rough table. The bullet stays in the block, and the block slides a distance d before it stops; the stopped block is drawn dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

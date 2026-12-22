@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.73pt" height="123.17pt" viewBox="0 0 370.73 123.17">
 <!-- figure f3-10-lines from figs/F3/f3-10-lines.py, function lines; fig:mtx-lines -->
-<metadata id="m3-figure">{"name": "f3-10-lines", "source": "figs/F3/f3-10-lines.py", "function": "lines", "labels": ["fig:mtx-lines"], "sha256": "e169974608f6b2dc737f4aa6ff168a8acee744bceaf7b81e77df7d2a80039202", "alt": "Three small graphs, each with the axes x and y from 0 to 3. (a) Two lines cross: one falls and one rises, and they meet at a dot at the point 2, 1, marked one answer. (b) Two parallel falling lines that never meet, marked 0 equals 1. (c) Two equations that give the same falling line, drawn one on the other, marked 0 equals 0."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-lines", "source": "figs/F3/f3-10-lines.py", "function": "lines", "labels": ["fig:mtx-lines"], "sha256": "e169974608f6b2dc737f4aa6ff168a8acee744bceaf7b81e77df7d2a80039202", "sidecar": "c43fe73a4c1a145075f7d4f4dfd831f1e6506ae858fab28540431b40e5dad3c8", "alt": "Three small graphs, each with the axes x and y from 0 to 3. (a) Two lines cross: one falls and one rises, and they meet at a dot at the point 2, 1, marked one answer. (b) Two parallel falling lines that never meet, marked 0 equals 1. (c) Two equations that give the same falling line, drawn one on the other, marked 0 equals 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

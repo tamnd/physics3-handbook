@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.09pt" height="159.5pt" viewBox="0 0 298.09 159.5">
 <!-- figure a1-02-exr-lab-data from figs/A1/a1-02-exr-lab-data.py, function exr_lab_data; fig:ems-exr-lab-data -->
-<metadata id="m3-figure">{"name": "a1-02-exr-lab-data", "source": "figs/A1/a1-02-exr-lab-data.py", "function": "exr_lab_data", "labels": ["fig:ems-exr-lab-data"], "sha256": "d51c60dc95318441d42a42266d4676cb82c618184b7dcf88a40d661626efdd1a", "alt": "A graph of the simulated shadow record of the exercise: the length of the shadow of a stick 1.000 metre tall in Ho Chi Minh City on 15 October 2027, in metres, against the local time. Nine dots from 11:00 to 12:20, every 10 minutes, fall from 0.399 metres to 0.348 metres at 11:30 and rise again to 0.397 metres. A parabola fitted to them has its lowest point, 0.349 metres, at 11:39."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-exr-lab-data", "source": "figs/A1/a1-02-exr-lab-data.py", "function": "exr_lab_data", "labels": ["fig:ems-exr-lab-data"], "sha256": "d51c60dc95318441d42a42266d4676cb82c618184b7dcf88a40d661626efdd1a", "sidecar": "378094989cfdca5a992f2af420d0010fc2b598c31de8ca40c49975331000ffb1", "alt": "A graph of the simulated shadow record of the exercise: the length of the shadow of a stick 1.000 metre tall in Ho Chi Minh City on 15 October 2027, in metres, against the local time. Nine dots from 11:00 to 12:20, every 10 minutes, fall from 0.399 metres to 0.348 metres at 11:30 and rise again to 0.397 metres. A parabola fitted to them has its lowest point, 0.349 metres, at 11:39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

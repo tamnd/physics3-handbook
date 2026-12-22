@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.58pt" height="130.64pt" viewBox="0 0 174.58 130.64">
 <!-- figure m1-10-exr-stool from figs/M1/m1-10-exr-stool.py, function stool; fig:exr-stool -->
-<metadata id="m3-figure">{"name": "m1-10-exr-stool", "source": "figs/M1/m1-10-exr-stool.py", "function": "stool", "labels": ["fig:exr-stool"], "sha256": "377e395c4f2cb2a5c54d1f54179d4d248918aa80bfa1d102231306b467a2799c", "alt": "The seat of a stool seen from above, with three feet at the corners of a triangle: (0, 0), (0.60, 0) and (0.30, 0.52) metres. A mark at (0.30, 0.20) metres, inside the triangle and nearer its base, shows the point below the centre of gravity of the person."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-exr-stool", "source": "figs/M1/m1-10-exr-stool.py", "function": "stool", "labels": ["fig:exr-stool"], "sha256": "377e395c4f2cb2a5c54d1f54179d4d248918aa80bfa1d102231306b467a2799c", "sidecar": "315d51e2ca87030a91b3c406041d0bdc69ba4bd3907959245def55375a6eee83", "alt": "The seat of a stool seen from above, with three feet at the corners of a triangle: (0, 0), (0.60, 0) and (0.30, 0.52) metres. A mark at (0.30, 0.20) metres, inside the triangle and nearer its base, shows the point below the centre of gravity of the person."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

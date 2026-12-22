@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.72pt" height="150.93pt" viewBox="0 0 375.72 150.93">
 <!-- figure m2-03-power from figs/M2/m2-03-power.py, function power_plot; fig:rsn-power -->
-<metadata id="m3-figure">{"name": "m2-03-power", "source": "figs/M2/m2-03-power.py", "function": "power_plot", "labels": ["fig:rsn-power"], "sha256": "381a5b413086853f9a4357a4daf5abd6f212431f78d435747c58587cf5516914", "alt": "A graph of the mean power, divided by its peak value, against the drive frequency over the natural frequency from 0.5 to 1.5, for Q equal to 5. The curve is a peak at exactly 1. A dashed line at one half cuts it at 0.905 and 1.105, and a double arrow between these points is labelled with the width gamma, equal to omega zero over Q. The lag is 45 degrees at the left point and 135 degrees at the right."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-power", "source": "figs/M2/m2-03-power.py", "function": "power_plot", "labels": ["fig:rsn-power"], "sha256": "381a5b413086853f9a4357a4daf5abd6f212431f78d435747c58587cf5516914", "sidecar": "bb8a650ba397a404e4ed8b7278065b6dc76c5ff71038fa8ec6af72109d91f529", "alt": "A graph of the mean power, divided by its peak value, against the drive frequency over the natural frequency from 0.5 to 1.5, for Q equal to 5. The curve is a peak at exactly 1. A dashed line at one half cuts it at 0.905 and 1.105, and a double arrow between these points is labelled with the width gamma, equal to omega zero over Q. The lag is 45 degrees at the left point and 135 degrees at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

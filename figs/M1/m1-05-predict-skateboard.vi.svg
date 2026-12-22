@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="88.86pt" viewBox="0 0 183.07 88.86">
 <!-- figure m1-05-predict-skateboard from figs/M1/m1-05-predict-skateboard.py, function predict; fig:predict-skateboard -->
-<metadata id="m3-figure">{"name": "m1-05-predict-skateboard", "source": "figs/M1/m1-05-predict-skateboard.py", "function": "predict", "labels": ["fig:predict-skateboard"], "sha256": "4da9b6fb2415af91d98d37f3068cc9aee28093099d34145415e2ec2bfd3f25f6", "alt": "A person stands still on a skateboard on a flat floor and holds a heavy ball out in front. An arrow shows the throw to the right; question marks ask how the person and the board will move."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-predict-skateboard", "source": "figs/M1/m1-05-predict-skateboard.py", "function": "predict", "labels": ["fig:predict-skateboard"], "sha256": "4da9b6fb2415af91d98d37f3068cc9aee28093099d34145415e2ec2bfd3f25f6", "sidecar": "95857a01a8e618005fc938660a2d9fd9c655feac3ba25bb3da6e6a7644f5901c", "alt": "A person stands still on a skateboard on a flat floor and holds a heavy ball out in front. An arrow shows the throw to the right; question marks ask how the person and the board will move."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

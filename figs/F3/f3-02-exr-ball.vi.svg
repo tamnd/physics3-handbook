@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.36pt" height="165.5pt" viewBox="0 0 239.36 165.5">
 <!-- figure f3-02-exr-ball from figs/F3/f3-02-exr-ball.py, function ball; fig:ser-exr-ball -->
-<metadata id="m3-figure">{"name": "f3-02-exr-ball", "source": "figs/F3/f3-02-exr-ball.py", "function": "ball", "labels": ["fig:ser-exr-ball"], "sha256": "a5cb79c6ac3405af61fdea84cee918a0fc08f7c0db99db7f7268021f9b8de1a4", "alt": "A graph of the height y, in metres from 1.1 to 2.1, against the time t from 0 to 0.8 s. Nine dots, one every 0.1 s, at 1.20, 1.55, 1.80, 1.96, 2.02, 1.97, 1.83, 1.60 and 1.26 m. A faint dashed parabola passes close to all of them, with its top between 0.4 and 0.5 s, nearer 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-exr-ball", "source": "figs/F3/f3-02-exr-ball.py", "function": "ball", "labels": ["fig:ser-exr-ball"], "sha256": "a5cb79c6ac3405af61fdea84cee918a0fc08f7c0db99db7f7268021f9b8de1a4", "sidecar": "ef5c689ce630da162e4a7da50f0265f5831bdc11cbac9a2464300bfe14bf82c1", "alt": "A graph of the height y, in metres from 1.1 to 2.1, against the time t from 0 to 0.8 s. Nine dots, one every 0.1 s, at 1.20, 1.55, 1.80, 1.96, 2.02, 1.97, 1.83, 1.60 and 1.26 m. A faint dashed parabola passes close to all of them, with its top between 0.4 and 0.5 s, nearer 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

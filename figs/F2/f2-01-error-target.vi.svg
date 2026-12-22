@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="316.4pt" height="91.93pt" viewBox="0 0 316.4 91.93">
 <!-- figure f2-01-error-target from figs/F2/f2-01-error-target.py, function error_target; fig:msr-error-target -->
-<metadata id="m3-figure">{"name": "f2-01-error-target", "source": "figs/F2/f2-01-error-target.py", "function": "error_target", "labels": ["fig:msr-error-target"], "sha256": "277fe2acbd49b716b527b2eea8cfc95fe81f7618048143fa918344d48523aefc", "alt": "A line of mass from 496 g to 506 g. A faint hollow circle at 500 g is labelled true value, not known. A dot at 502.5 g is labelled measured value, with a bar from 501 g to 504 g and a brace under the bar labelled uncertainty: known. Above them an arrow from the hollow circle to the dot is labelled error: fixed, not known. The bar does not reach the hollow circle."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-error-target", "source": "figs/F2/f2-01-error-target.py", "function": "error_target", "labels": ["fig:msr-error-target"], "sha256": "277fe2acbd49b716b527b2eea8cfc95fe81f7618048143fa918344d48523aefc", "sidecar": "acd2047140b8c3faeb8a5dcd2434ff215be953bada84147cfa9ccbd5ca4c5e72", "alt": "A line of mass from 496 g to 506 g. A faint hollow circle at 500 g is labelled true value, not known. A dot at 502.5 g is labelled measured value, with a bar from 501 g to 504 g and a brace under the bar labelled uncertainty: known. Above them an arrow from the hollow circle to the dot is labelled error: fixed, not known. The bar does not reach the hollow circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.26pt" height="124.62pt" viewBox="0 0 351.26 124.62">
 <!-- figure e1-06-series-parallel from figs/E1/e1-06-series-parallel.py, function series_parallel; fig:cur-series-parallel -->
-<metadata id="m3-figure">{"name": "e1-06-series-parallel", "source": "figs/E1/e1-06-series-parallel.py", "function": "series_parallel", "labels": ["fig:cur-series-parallel"], "sha256": "04eb81b8e8675ed873162050adf1b9ff2e8a8ab9ac8225e17bcf1a1b996f268e", "alt": "Two circuits, each with a battery on the left. In the first, two resistors R1 and R2 sit one after the other in the top wire, so the one current I goes through both; the voltages V1 and V2 across them add up. In the second, two resistors R1 and R2 stand side by side between the top wire and the bottom wire, each across the battery; the current I from the battery splits into I1 and I2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-series-parallel", "source": "figs/E1/e1-06-series-parallel.py", "function": "series_parallel", "labels": ["fig:cur-series-parallel"], "sha256": "04eb81b8e8675ed873162050adf1b9ff2e8a8ab9ac8225e17bcf1a1b996f268e", "sidecar": "859442fdf30c61fcfa912b06bf12f846e26380044ffae8a301cefc1e2c7842f7", "alt": "Two circuits, each with a battery on the left. In the first, two resistors R1 and R2 sit one after the other in the top wire, so the one current I goes through both; the voltages V1 and V2 across them add up. In the second, two resistors R1 and R2 stand side by side between the top wire and the bottom wire, each across the battery; the current I from the battery splits into I1 and I2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

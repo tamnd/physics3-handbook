@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.65pt" height="125.6pt" viewBox="0 0 376.65 125.6">
 <!-- figure m1-06-force-distance-area from figs/M1/m1-06-force-distance-area.py, function areas; fig:force-distance-area -->
-<metadata id="m3-figure">{"name": "m1-06-force-distance-area", "source": "figs/M1/m1-06-force-distance-area.py", "function": "areas", "labels": ["fig:force-distance-area"], "sha256": "b1cdc94012369596683cdec0cd1b8e366f7ee3d67a3c5c7fd440a4bcd5fdf317", "alt": "Left: a curve of force against position, with thin vertical strips under it from x_A to x_B; the strips fill the area under the curve. Right: a straight line of force against stretch for a spring, from 0 to 70 newtons over 0 to 0.35 metres, with the trapezoid between 0.10 and 0.30 metres shaded; its area is 8.0 joules."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-force-distance-area", "source": "figs/M1/m1-06-force-distance-area.py", "function": "areas", "labels": ["fig:force-distance-area"], "sha256": "c011eb62106dad903bfde21986b98e9be9a0191d7150cf964112f5ed77820560", "sidecar": "ff9f698abedce67b7e8b12f5cc20e275eac39da0f634d77430571c86f4932aee", "alt": "Left: a curve of force against position, with thin vertical strips under it from x_A to x_B; the strips fill the area under the curve. Right: a straight line of force against stretch for a spring, from 0 to 70 newtons over 0 to 0.35 metres, with the trapezoid between 0.10 and 0.30 metres shaded; its area is 8.0 joules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

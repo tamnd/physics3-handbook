@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.59pt" height="180.2pt" viewBox="0 0 366.59 180.2">
 <!-- figure s14-02-table-graph from figs/S14/s14-02-table-graph.py, function table_graph; fig:vel-table-graph -->
-<metadata id="m3-figure">{"name": "s14-02-table-graph", "source": "figs/S14/s14-02-table-graph.py", "function": "table_graph", "labels": ["fig:vel-table-graph"], "sha256": "905690c61fd3e9534e3652041c82ae6e6b13437016ed059d950f4123e5420f9a", "alt": "Left: a table with two columns, t in seconds and x in metres, and five rows: 0 and -3.0, 2 and -1.4, 4 and 0.2, 6 and 1.8, 8 and 3.4. Right: a graph of position x from -4 to 4 metres against time t from 0 to 9 seconds, with a light grid and the time axis at x = 0. The five points of the table lie on a straight rising line that crosses the time axis between 2 and 4 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-table-graph", "source": "figs/S14/s14-02-table-graph.py", "function": "table_graph", "labels": ["fig:vel-table-graph"], "sha256": "905690c61fd3e9534e3652041c82ae6e6b13437016ed059d950f4123e5420f9a", "sidecar": "b9ef90ed576a4cba2092acc6bbf76e633256198ac2d7fc739eda2a11fe238d12", "alt": "Left: a table with two columns, t in seconds and x in metres, and five rows: 0 and -3.0, 2 and -1.4, 4 and 0.2, 6 and 1.8, 8 and 3.4. Right: a graph of position x from -4 to 4 metres against time t from 0 to 9 seconds, with a light grid and the time axis at x = 0. The five points of the table lie on a straight rising line that crosses the time axis between 2 and 4 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

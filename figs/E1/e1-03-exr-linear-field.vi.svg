@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.31pt" height="149.31pt" viewBox="0 0 180.31 149.31">
 <!-- figure e1-03-exr-linear-field from figs/E1/e1-03-exr-linear-field.py, function linear; fig:gau-exr-linear-field -->
-<metadata id="m3-figure">{"name": "e1-03-exr-linear-field", "source": "figs/E1/e1-03-exr-linear-field.py", "function": "linear", "labels": ["fig:gau-exr-linear-field"], "sha256": "8605ec5b1dc70608f22ea5075bdd817148e12130c4c620f70df44f9c3ece8cbc", "alt": "A square, the side view of a cube with its left face on the plane x equals zero. Horizontal arrows point to the right; there is no arrow at x equals zero, and the arrows are longer the farther they are to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-linear-field", "source": "figs/E1/e1-03-exr-linear-field.py", "function": "linear", "labels": ["fig:gau-exr-linear-field"], "sha256": "8605ec5b1dc70608f22ea5075bdd817148e12130c4c620f70df44f9c3ece8cbc", "sidecar": "2f1fb82366ca4b19242655b6ebe6087f9f74ceffc2f86809504b8781d32ddde1", "alt": "A square, the side view of a cube with its left face on the plane x equals zero. Horizontal arrows point to the right; there is no arrow at x equals zero, and the arrows are longer the farther they are to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

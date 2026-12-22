@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.23pt" height="187.34pt" viewBox="0 0 295.23 187.34">
 <!-- figure e1-02-rod-field from figs/E1/e1-02-rod-field.py, function rodfield; fig:efl-rod-field -->
-<metadata id="m3-figure">{"name": "e1-02-rod-field", "source": "figs/E1/e1-02-rod-field.py", "function": "rodfield", "labels": ["fig:efl-rod-field"], "sha256": "35e9c3368888648a4638513bab4ad067afae752800f48292199e41d8ebdadbbb", "alt": "A log-log graph of the field of a charged rod on its bisector against the distance in units of the rod length, from 0.01 to 100. Close to the rod the curve follows a dashed line of slope -1, the field of an infinite line. Far from the rod it follows a dotted line of slope -2, the field of a point charge. The bend between the two is near x = L/2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-rod-field", "source": "figs/E1/e1-02-rod-field.py", "function": "rodfield", "labels": ["fig:efl-rod-field"], "sha256": "35e9c3368888648a4638513bab4ad067afae752800f48292199e41d8ebdadbbb", "sidecar": "beef838aa6aca4d36404ffb2e0993a889ef130c26e5d9b858e7cbcf7e07c5a97", "alt": "A log-log graph of the field of a charged rod on its bisector against the distance in units of the rod length, from 0.01 to 100. Close to the rod the curve follows a dashed line of slope -1, the field of an infinite line. Far from the rod it follows a dotted line of slope -2, the field of a point charge. The bend between the two is near x = L/2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

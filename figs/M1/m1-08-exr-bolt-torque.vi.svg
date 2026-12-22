@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="216.3pt" height="117.34pt" viewBox="0 0 216.3 117.34">
 <!-- figure m1-08-exr-bolt-torque from figs/M1/m1-08-exr-bolt-torque.py, function bolt; fig:exr-bolt-torque -->
-<metadata id="m3-figure">{"name": "m1-08-exr-bolt-torque", "source": "figs/M1/m1-08-exr-bolt-torque.py", "function": "bolt", "labels": ["fig:exr-bolt-torque"], "sha256": "d2872182ead140a61064056f9eb59ef4c057aeceb14c6412e3d62e02cab6df30", "alt": "A spanner on a wheel nut, seen face on. The handle runs to the right; a hand pushes down at its end, 0.20 m from the centre of the nut. A solid arrow pushes at right angles to the handle, and a dashed arrow pushes at 60 degrees to it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-exr-bolt-torque", "source": "figs/M1/m1-08-exr-bolt-torque.py", "function": "bolt", "labels": ["fig:exr-bolt-torque"], "sha256": "d2872182ead140a61064056f9eb59ef4c057aeceb14c6412e3d62e02cab6df30", "sidecar": "dd6b9d86fe58d3e250cbb8792e059fa57b546fdc28fd31149ddb0d95e5640c5b", "alt": "A spanner on a wheel nut, seen face on. The handle runs to the right; a hand pushes down at its end, 0.20 m from the centre of the nut. A solid arrow pushes at right angles to the handle, and a dashed arrow pushes at 60 degrees to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

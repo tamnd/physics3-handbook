@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.24pt" height="190.87pt" viewBox="0 0 231.24 190.87">
 <!-- figure e1-02-dipole-arrows from figs/E1/e1-02-dipole-arrows.py, function arrows; fig:efl-dipole-arrows -->
-<metadata id="m3-figure">{"name": "e1-02-dipole-arrows", "source": "figs/E1/e1-02-dipole-arrows.py", "function": "arrows", "labels": ["fig:efl-dipole-arrows"], "sha256": "e36683a087f47fabf0598a22502b22c414b9b710909480980f3332fe4a0da731", "alt": "A dipole drawn upright at the centre of a grid of short arrows of equal length. The arrows show the direction of the field: up along the axis above and below the dipole, down along the horizontal line through its centre, and round in loops between. Six grey field lines go from the top charge round to the bottom one in loops on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-dipole-arrows", "source": "figs/E1/e1-02-dipole-arrows.py", "function": "arrows", "labels": ["fig:efl-dipole-arrows"], "sha256": "e36683a087f47fabf0598a22502b22c414b9b710909480980f3332fe4a0da731", "sidecar": "d38570adf24f5818c9d83bab4c4984fed15c970c228c0b9e68820dd82008fb81", "alt": "A dipole drawn upright at the centre of a grid of short arrows of equal length. The arrows show the direction of the field: up along the axis above and below the dipole, down along the horizontal line through its centre, and round in loops between. Six grey field lines go from the top charge round to the bottom one in loops on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

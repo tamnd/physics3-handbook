@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.36pt" height="150.05pt" viewBox="0 0 323.36 150.05">
 <!-- figure m1-11-cavendish-swing from figs/M1/m1-11-cavendish-swing.py, function swing; fig:cavendish-swing -->
-<metadata id="m3-figure">{"name": "m1-11-cavendish-swing", "source": "figs/M1/m1-11-cavendish-swing.py", "function": "swing", "labels": ["fig:cavendish-swing"], "sha256": "77bf63d50c92bfcb6c17420029e704d6f66a5e7a75727858a6db0c9b9874bc9f", "alt": "A graph of the angle of the rod, in milliradians, against the time in minutes. Before time zero the rod rests at plus 1. At time zero the large balls move to the other side. The rod then swings between plus 1 and minus 3, about a new rest position at minus 1, with a period of 7 minutes. Dashed lines mark the two rest positions, 2 theta apart."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-cavendish-swing", "source": "figs/M1/m1-11-cavendish-swing.py", "function": "swing", "labels": ["fig:cavendish-swing"], "sha256": "77bf63d50c92bfcb6c17420029e704d6f66a5e7a75727858a6db0c9b9874bc9f", "sidecar": "e18fa16054e9eb49a257a3df5bf0f46e7b0c7c1b1e72f29346cfd989c2b3c654", "alt": "A graph of the angle of the rod, in milliradians, against the time in minutes. Before time zero the rod rests at plus 1. At time zero the large balls move to the other side. The rod then swings between plus 1 and minus 3, about a new rest position at minus 1, with a period of 7 minutes. Dashed lines mark the two rest positions, 2 theta apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

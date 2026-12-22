@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="131.56pt" height="146.3pt" viewBox="0 0 131.56 146.3">
 <!-- figure f3-07-exr-cube from figs/F3/f3-07-exr-cube.py, function exr_cube; fig:lsi-exr-cube -->
-<metadata id="m3-figure">{"name": "f3-07-exr-cube", "source": "figs/F3/f3-07-exr-cube.py", "function": "exr_cube", "labels": ["fig:lsi-exr-cube"], "sha256": "50b4ca4dd69654804011dd9bfea6268df670242d766376d2b7bbbcdb4d239496", "alt": "A drawing in space of a cube with one corner at the origin and its edges along the x, y and z axes. Arrows of the field point along x. They are zero on the back face at x equal to 0 and grow toward the front face at x equal to a, where they are longest."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-cube", "source": "figs/F3/f3-07-exr-cube.py", "function": "exr_cube", "labels": ["fig:lsi-exr-cube"], "sha256": "50b4ca4dd69654804011dd9bfea6268df670242d766376d2b7bbbcdb4d239496", "sidecar": "633d70546c96c30713488f0f3db6aacd461ab48d5467f9a32ad8438c463d28e3", "alt": "A drawing in space of a cube with one corner at the origin and its edges along the x, y and z axes. Arrows of the field point along x. They are zero on the back face at x equal to 0 and grow toward the front face at x equal to a, where they are longest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

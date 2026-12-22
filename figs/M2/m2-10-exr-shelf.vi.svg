@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.38pt" height="119.73pt" viewBox="0 0 288.38 119.73">
 <!-- figure m2-10-exr-shelf from figs/M2/m2-10-exr-shelf.py, function shelf; fig:dsp-exr-shelf -->
-<metadata id="m3-figure">{"name": "m2-10-exr-shelf", "source": "figs/M2/m2-10-exr-shelf.py", "function": "shelf", "labels": ["fig:dsp-exr-shelf"], "sha256": "cd57b0c2bfcb4bfa066f5ab8b38e333f75c8e38a07c0ee7192c2a9d250a8c840", "alt": "A section through the sea, not to scale. On the left a source sends out a wave. The wave crosses deep ocean, 4000 metres deep and 3000 kilometres wide, then a slope up to a shelf 100 metres deep and 200 kilometres wide, and then reaches the coast on the right."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-exr-shelf", "source": "figs/M2/m2-10-exr-shelf.py", "function": "shelf", "labels": ["fig:dsp-exr-shelf"], "sha256": "cd57b0c2bfcb4bfa066f5ab8b38e333f75c8e38a07c0ee7192c2a9d250a8c840", "sidecar": "364bb758e10e7a5f20e927a218d9da87357a1e66d7dfd3c3087c3670e79bded7", "alt": "A section through the sea, not to scale. On the left a source sends out a wave. The wave crosses deep ocean, 4000 metres deep and 3000 kilometres wide, then a slope up to a shelf 100 metres deep and 200 kilometres wide, and then reaches the coast on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

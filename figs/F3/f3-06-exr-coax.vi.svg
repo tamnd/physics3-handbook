@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.79pt" height="154.87pt" viewBox="0 0 204.79 154.87">
 <!-- figure f3-06-exr-coax from figs/F3/f3-06-exr-coax.py, function coax; fig:dvc-exr-coax -->
-<metadata id="m3-figure">{"name": "f3-06-exr-coax", "source": "figs/F3/f3-06-exr-coax.py", "function": "coax", "labels": ["fig:dvc-exr-coax"], "sha256": "d650373ff2d3b67f9929de2e8c7c76dddfdb041767e2cb43c5a20ed904c7bc8a", "alt": "The cross-section of a coaxial cable: a small shaded disc at the centre, the inner wire of radius a, marked with dots for a current out of the page; an empty gap; and a shaded ring between the radii b and c, the outer tube, marked with crosses for a current into the page. Three lines from the centre mark the radii a, b and c."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-exr-coax", "source": "figs/F3/f3-06-exr-coax.py", "function": "coax", "labels": ["fig:dvc-exr-coax"], "sha256": "d650373ff2d3b67f9929de2e8c7c76dddfdb041767e2cb43c5a20ed904c7bc8a", "sidecar": "6a2720e9915543c0c8dae12cd169af92e184afe31b67ad33e0e5eebc9cb6f0cd", "alt": "The cross-section of a coaxial cable: a small shaded disc at the centre, the inner wire of radius a, marked with dots for a current out of the page; an empty gap; and a shaded ring between the radii b and c, the outer tube, marked with crosses for a current into the page. Three lines from the centre mark the radii a, b and c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.84pt" height="131.88pt" viewBox="0 0 335.84 131.88">
 <!-- figure s14-03-mis-area from figs/S14/s14-03-mis-area.py, function area; fig:acc-mis-area -->
-<metadata id="m3-figure">{"name": "s14-03-mis-area", "source": "figs/S14/s14-03-mis-area.py", "function": "area", "labels": ["fig:acc-mis-area"], "sha256": "c59847031d68f558c62b8fbb61cb8ce96730265845353d8834ae2ca94c5d8d42", "alt": "A graph of velocity v from -2 to 2 m/s against time t from 0 to 80 s. The line is flat at 1.5 m/s from 0 to 40 s, drops at 40 s, and is flat at -1.5 m/s from 40 s to 80 s. The rectangle above the time axis is shaded and marked +60 m. The rectangle below it is grey and marked -60 m. Words beside the graph give the displacement as 60 m - 60 m = 0 and the distance as 60 m + 60 m = 120 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-mis-area", "source": "figs/S14/s14-03-mis-area.py", "function": "area", "labels": ["fig:acc-mis-area"], "sha256": "7d92289cae037009d6b47340714895158679c837c743241a55f8aba872413381", "sidecar": "9485ccfa096aa74b14adb97aa80fd08da97e47cdd8201f4345c72fafd3f674ce", "alt": "A graph of velocity v from -2 to 2 m/s against time t from 0 to 80 s. The line is flat at 1.5 m/s from 0 to 40 s, drops at 40 s, and is flat at -1.5 m/s from 40 s to 80 s. The rectangle above the time axis is shaded and marked +60 m. The rectangle below it is grey and marked -60 m. Words beside the graph give the displacement as 60 m - 60 m = 0 and the distance as 60 m + 60 m = 120 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

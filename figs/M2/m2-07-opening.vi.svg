@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.02pt" height="232.33pt" viewBox="0 0 372.02 232.33">
 <!-- figure m2-07-opening from figs/M2/m2-07-opening.py, function opening; fig:trw-opening -->
-<metadata id="m3-figure">{"name": "m2-07-opening", "source": "figs/M2/m2-07-opening.py", "function": "opening", "labels": ["fig:trw-opening"], "sha256": "6873020c2dc41d2f594b619bacc97ee325f6993efa861ba2605e24941c33872b", "alt": "Six frames of a rope on the left joined at a knot to a slinky on the right, one under the other, with time growing downward. In the first frames an upward pulse on the rope moves right toward the knot. In the last frames a smaller pulse that is upside down moves back to the left on the rope, and a still smaller and narrower upward pulse moves slowly to the right on the slinky."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-opening", "source": "figs/M2/m2-07-opening.py", "function": "opening", "labels": ["fig:trw-opening"], "sha256": "6873020c2dc41d2f594b619bacc97ee325f6993efa861ba2605e24941c33872b", "sidecar": "86a68e39a175837473acf21f40ef97843415e2c4e0926e3cfb7c17d3bd37b20a", "alt": "Six frames of a rope on the left joined at a knot to a slinky on the right, one under the other, with time growing downward. In the first frames an upward pulse on the rope moves right toward the knot. In the last frames a smaller pulse that is upside down moves back to the left on the rope, and a still smaller and narrower upward pulse moves slowly to the right on the slinky."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

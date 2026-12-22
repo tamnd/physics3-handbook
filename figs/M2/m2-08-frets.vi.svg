@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.19pt" height="106.29pt" viewBox="0 0 382.19 106.29">
 <!-- figure m2-08-frets from figs/M2/m2-08-frets.py, function frets; fig:stw-frets -->
-<metadata id="m3-figure">{"name": "m2-08-frets", "source": "figs/M2/m2-08-frets.py", "function": "frets", "labels": ["fig:stw-frets"], "sha256": "58b279a356dbe7724e7ce77994ad7dc3c0543ed5f3eea8dcd05bf93ed21f5011", "alt": "A guitar neck drawn to scale from the nut at the left to the bridge at the right, 0.65 metres long. Twelve frets cross the neck in the left half. The spaces between them shrink steadily toward the right, and the twelfth fret is at the middle. Three arrows below show the length that vibrates: the whole string, the part from the seventh fret to the bridge, and the part from the twelfth fret to the bridge, half the string."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-frets", "source": "figs/M2/m2-08-frets.py", "function": "frets", "labels": ["fig:stw-frets"], "sha256": "58b279a356dbe7724e7ce77994ad7dc3c0543ed5f3eea8dcd05bf93ed21f5011", "sidecar": "41041b388f9564ab209050d148e0f2ed36b967ea11c92e345b2ce75b9207d908", "alt": "A guitar neck drawn to scale from the nut at the left to the bridge at the right, 0.65 metres long. Twelve frets cross the neck in the left half. The spaces between them shrink steadily toward the right, and the twelfth fret is at the middle. Three arrows below show the length that vibrates: the whole string, the part from the seventh fret to the bridge, and the part from the twelfth fret to the bridge, half the string."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.25pt" height="86.02pt" viewBox="0 0 366.25 86.02">
 <!-- figure e1-06-speeds from figs/E1/e1-06-speeds.py, function speeds; fig:cur-speeds -->
-<metadata id="m3-figure">{"name": "e1-06-speeds", "source": "figs/E1/e1-06-speeds.py", "function": "speeds", "labels": ["fig:cur-speeds"], "sha256": "7d063d2b8cd84c7844ce16c7b479dc991e550658c0020430302bedaad9bc13f0", "alt": "A horizontal log scale of speed from 10 to the minus 5 to 10 to the 9 metres per second. Four marks: the drift speed of the electrons, about 7 times 10 to the minus 5; the speed of their random motion from classical physics, about 1 times 10 to the 5; the Fermi speed from quantum physics, about 1.6 times 10 to the 6; and the speed of a signal along a cable, about 2 times 10 to the 8. The drift is more than 10 billion times slower than the random motion."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-speeds", "source": "figs/E1/e1-06-speeds.py", "function": "speeds", "labels": ["fig:cur-speeds"], "sha256": "0968783ae53aa32a1715975206efb1a1f77da99fe324412af88a5607c86c8cf0", "alt": "A horizontal log scale of speed from 10 to the minus 5 to 10 to the 9 metres per second. Four marks: the drift speed of the electrons, about 7 times 10 to the minus 5; the speed of their random motion from classical physics, about 1 times 10 to the 5; the Fermi speed from quantum physics, about 1.6 times 10 to the 6; and the speed of a signal along a cable, about 2 times 10 to the 8. The drift is more than 10 billion times slower than the random motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

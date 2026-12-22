@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.66pt" height="92.86pt" viewBox="0 0 378.66 92.86">
 <!-- figure f2-01-opening from figs/F2/f2-01-opening.py, function opening; fig:msr-three-scales -->
-<metadata id="m3-figure">{"name": "f2-01-opening", "source": "figs/F2/f2-01-opening.py", "function": "opening", "labels": ["fig:msr-three-scales"], "sha256": "687502e8242be24608cb83b503c8512a4957c4358c0fedbe6da47d77572966c1", "alt": "Two panels. (a) Three kitchen scales side by side, each with the same bag of flour on its pan; their displays read 497 g, 500 g and 503 g. (b) A line of mass from 490 g to 510 g with the three readings as dots, one above the other, each with a bar of 3 g on each side; the three bars overlap."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-opening", "source": "figs/F2/f2-01-opening.py", "function": "opening", "labels": ["fig:msr-three-scales"], "sha256": "687502e8242be24608cb83b503c8512a4957c4358c0fedbe6da47d77572966c1", "sidecar": "16ee753c6078f4b2578a77c480d01c76a75b46603595dfdb46bbc4faf019fea1", "alt": "Two panels. (a) Three kitchen scales side by side, each with the same bag of flour on its pan; their displays read 497 g, 500 g and 503 g. (b) A line of mass from 490 g to 510 g with the three readings as dots, one above the other, each with a bar of 3 g on each side; the three bars overlap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

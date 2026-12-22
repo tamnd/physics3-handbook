@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.54pt" height="201.15pt" viewBox="0 0 360.54 201.15">
 <!-- figure e1-05-kappa-liquids from figs/E1/e1-05-kappa-liquids.py, function kappa_liquids; fig:cap-kappa-liquids -->
-<metadata id="m3-figure">{"name": "e1-05-kappa-liquids", "source": "figs/E1/e1-05-kappa-liquids.py", "function": "kappa_liquids", "labels": ["fig:cap-kappa-liquids"], "sha256": "5794ac96243dbfa6118ea24c5d45fe1ca3c0d5d40645dedbba2ed37afcb95bdc", "alt": "A bar chart of the dielectric constant of eleven liquids at 25 degrees Celsius, on a log scale from 1 to 100. Three grey bars, for the non-polar liquids cyclohexane, carbon tetrachloride and benzene, end near 2. Coloured bars for the polar liquids: chlorobenzene 5.6, 1,2-dichloroethane 10.4, acetone 20.7, ethanol 24.3, methanol 32.6, nitrobenzene 34.8, glycerol 42.5 and water 78.5."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-kappa-liquids", "source": "figs/E1/e1-05-kappa-liquids.py", "function": "kappa_liquids", "labels": ["fig:cap-kappa-liquids"], "sha256": "de7e2a676c0305f3eb66ae59f502d71ba59dbe3acccc2c3edd5a891c35bbf976", "alt": "A bar chart of the dielectric constant of eleven liquids at 25 degrees Celsius, on a log scale from 1 to 100. Three grey bars, for the non-polar liquids cyclohexane, carbon tetrachloride and benzene, end near 2. Coloured bars for the polar liquids: chlorobenzene 5.6, 1,2-dichloroethane 10.4, acetone 20.7, ethanol 24.3, methanol 32.6, nitrobenzene 34.8, glycerol 42.5 and water 78.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

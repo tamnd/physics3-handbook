@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.64pt" height="164.31pt" viewBox="0 0 281.64 164.31">
 <!-- figure q1-01-balmer from figs/Q1/q1-01-balmer.py, function balmer_plot; fig:cri-balmer -->
-<metadata id="m3-figure">{"name": "q1-01-balmer", "source": "figs/Q1/q1-01-balmer.py", "function": "balmer_plot", "labels": ["fig:cri-balmer"], "sha256": "5f44028ab6d63d90f992053d9b4df1da47595992d7f10cb0a0b911874c6fecc9", "alt": "A plot of the wavelength of the lines of hydrogen in air against the whole number n from 3 to 20. Dots from NIST fall from 656 nm at n equals 3 towards 365 nm. A curve, Balmer's formula with B from the line n equals 3, passes through every dot. A dashed horizontal line at 364.6 nm marks the limit of the series."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-balmer", "source": "figs/Q1/q1-01-balmer.py", "function": "balmer_plot", "labels": ["fig:cri-balmer"], "sha256": "ab1c94a8916e5f74603732e9049a25963064afa93bf948766d774ae2c86c61be", "sidecar": "6ae2fefac5a676f6f21071de98908c23f257b1336eb0ee6f2639e1ac5d3201d1", "alt": "A plot of the wavelength of the lines of hydrogen in air against the whole number n from 3 to 20. Dots from NIST fall from 656 nm at n equals 3 towards 365 nm. A curve, Balmer's formula with B from the line n equals 3, passes through every dot. A dashed horizontal line at 364.6 nm marks the limit of the series."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

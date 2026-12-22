@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="129.36pt" viewBox="0 0 374.36 129.36">
 <!-- figure m2-03-exr-beats from figs/M2/m2-03-exr-beats.py, function exr_beats; fig:rsn-exr-beats -->
-<metadata id="m3-figure">{"name": "m2-03-exr-beats", "source": "figs/M2/m2-03-exr-beats.py", "function": "exr_beats", "labels": ["fig:rsn-exr-beats"], "sha256": "d493a5f2e1c34f8687bae07af8e96ec6b071b7300fa96d4173c99f96c0a2b7c8", "alt": "A graph of displacement in units of the static stretch, from minus 6 to 6, against time in seconds, from 0 to 30, on a grid of 1 second and 1 unit. The motion starts at zero and grows to about 4.8 in the first few seconds, then shrinks and grows again in beats that repeat every 5 seconds and fade. After about 20 seconds it is a steady oscillation of amplitude about 2.8."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-exr-beats", "source": "figs/M2/m2-03-exr-beats.py", "function": "exr_beats", "labels": ["fig:rsn-exr-beats"], "sha256": "d493a5f2e1c34f8687bae07af8e96ec6b071b7300fa96d4173c99f96c0a2b7c8", "sidecar": "0abfc8fba3b41e468334db4149ea99fbdc18c5971829ee5cfd76af9984eda2ca", "alt": "A graph of displacement in units of the static stretch, from minus 6 to 6, against time in seconds, from 0 to 30, on a grid of 1 second and 1 unit. The motion starts at zero and grows to about 4.8 in the first few seconds, then shrinks and grows again in beats that repeat every 5 seconds and fade. After about 20 seconds it is a steady oscillation of amplitude about 2.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

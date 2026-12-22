@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.16pt" height="134.08pt" viewBox="0 0 378.16 134.08">
 <!-- figure m1-01-motion-maps from figs/M1/m1-01-motion-maps.py, function maps; fig:motion-maps -->
-<metadata id="m3-figure">{"name": "m1-01-motion-maps", "source": "figs/M1/m1-01-motion-maps.py", "function": "maps", "labels": ["fig:motion-maps"], "sha256": "945dc9a2c5dc173a2d3e07472e0a74e1765a340394e507fe87c7bc2b16f0e7db", "alt": "Four rows of dots, each with arrows above the dots and one black arrow below. In the first row the dots move right with growing gaps; the coloured velocity arrows point right and grow, and the black acceleration arrow points right. In the second the dots move right with shrinking gaps and the acceleration points left. The third and fourth rows are the mirror images."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-motion-maps", "source": "figs/M1/m1-01-motion-maps.py", "function": "maps", "labels": ["fig:motion-maps"], "sha256": "945dc9a2c5dc173a2d3e07472e0a74e1765a340394e507fe87c7bc2b16f0e7db", "sidecar": "848f1b5ba731291f6211d7d1b920be588e0e89d0836e5d279553f8ecb1fd778d", "alt": "Four rows of dots, each with arrows above the dots and one black arrow below. In the first row the dots move right with growing gaps; the coloured velocity arrows point right and grow, and the black acceleration arrow points right. In the second the dots move right with shrinking gaps and the acceleration points left. The third and fourth rows are the mirror images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

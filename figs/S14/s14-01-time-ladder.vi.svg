@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.96pt" height="59.23pt" viewBox="0 0 373.96 59.23">
 <!-- figure s14-01-time-ladder from figs/S14/s14-01-time-ladder.py, function ladder; fig:msr-time-ladder -->
-<metadata id="m3-figure">{"name": "s14-01-time-ladder", "source": "figs/S14/s14-01-time-ladder.py", "function": "ladder", "labels": ["fig:msr-time-ladder"], "sha256": "f0340713bb815c99c4e53218586f10326ed486191563cc33fabec4ad297f695b", "alt": "A horizontal axis of time on a log scale from 10 to the minus 3 seconds to 10 to the 8 seconds, with a tick at each power of ten. Seven dots on the axis, from left to right: camera shutter, reaction at the start, blink, 100 m of Bolt, school lesson, day and year."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-time-ladder", "source": "figs/S14/s14-01-time-ladder.py", "function": "ladder", "labels": ["fig:msr-time-ladder"], "sha256": "f0340713bb815c99c4e53218586f10326ed486191563cc33fabec4ad297f695b", "sidecar": "6123f225256494a33c181dbdeddc4999ea7457247a0ec14e796db1dc9f2cdb2a", "alt": "A horizontal axis of time on a log scale from 10 to the minus 3 seconds to 10 to the 8 seconds, with a tick at each power of ten. Seven dots on the axis, from left to right: camera shutter, reaction at the start, blink, 100 m of Bolt, school lesson, day and year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

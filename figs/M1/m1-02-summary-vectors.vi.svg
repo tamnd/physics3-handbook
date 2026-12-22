@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.73pt" height="180.5pt" viewBox="0 0 183.73 180.5">
 <!-- figure m1-02-summary-vectors from figs/M1/m1-02-summary-vectors.py, function summary; fig:summary-vectors -->
-<metadata id="m3-figure">{"name": "m1-02-summary-vectors", "source": "figs/M1/m1-02-summary-vectors.py", "function": "summary", "labels": ["fig:summary-vectors"], "sha256": "bd0befeb293cc9a6899d0e97773ea244f3fc6d1c136e0bdd65119dd4e181c7df", "alt": "A curved path bends upward from left to right. An arrow r goes from the origin O to a point P on the path. At P the velocity v points along the tangent, and the acceleration a points up and to the inner side of the bend. Dashed lines split a into a part along the tangent and a part toward the centre of a dashed circle that fits the path at P, of radius rho."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-summary-vectors", "source": "figs/M1/m1-02-summary-vectors.py", "function": "summary", "labels": ["fig:summary-vectors"], "sha256": "bd0befeb293cc9a6899d0e97773ea244f3fc6d1c136e0bdd65119dd4e181c7df", "sidecar": "83221bcaf765f2bcfe7197fd42bc46b1b610f9af67c79d208af111f1159bb5ee", "alt": "A curved path bends upward from left to right. An arrow r goes from the origin O to a point P on the path. At P the velocity v points along the tangent, and the acceleration a points up and to the inner side of the bend. Dashed lines split a into a part along the tangent and a part toward the centre of a dashed circle that fits the path at P, of radius rho."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="139.35pt" viewBox="0 0 302.5 139.35">
 <!-- figure f3-06-stencil from figs/F3/f3-06-stencil.py, function stencil; fig:dvc-stencil -->
-<metadata id="m3-figure">{"name": "f3-06-stencil", "source": "figs/F3/f3-06-stencil.py", "function": "stencil", "labels": ["fig:dvc-stencil"], "sha256": "ea0145ddf2fac5459f813e41d7a8fbbc2d22b21d5a9403b0c0b8b46cf586c688", "alt": "Two drawings of a centre point with four neighbours, E to the right, W to the left, N above and S below, each with a black arrow of the field in some direction. (a) At each neighbour a coloured arrow shows the part of the field along the line from the centre. (b) At each neighbour a coloured arrow shows the part of the field across that line, in the counterclockwise sense."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-stencil", "source": "figs/F3/f3-06-stencil.py", "function": "stencil", "labels": ["fig:dvc-stencil"], "sha256": "ea0145ddf2fac5459f813e41d7a8fbbc2d22b21d5a9403b0c0b8b46cf586c688", "sidecar": "96842b3c8e94b30ca2ef21dde38d82e268c21470371a9aa4c240ac44dabf8fa0", "alt": "Two drawings of a centre point with four neighbours, E to the right, W to the left, N above and S below, each with a black arrow of the field in some direction. (a) At each neighbour a coloured arrow shows the part of the field along the line from the centre. (b) At each neighbour a coloured arrow shows the part of the field across that line, in the counterclockwise sense."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.23pt" height="137.88pt" viewBox="0 0 326.23 137.88">
 <!-- figure m1-10-phone-balance from figs/M1/m1-10-phone-balance.py, function balance; fig:phone-balance -->
-<metadata id="m3-figure">{"name": "m1-10-phone-balance", "source": "figs/M1/m1-10-phone-balance.py", "function": "balance", "labels": ["fig:phone-balance"], "sha256": "3e4122f9eb5bccffa1d7721273b7362fe7c545cb484acb5cdfe98d99c53fa44e", "alt": "Two side views of a phone resting on a pencil, seen end on as a small circle. (a) The pencil is straight below the centre of gravity G. An arrow F_N points up from the pencil and an arrow M g points down from G, on the same vertical line. (b) The pencil is a distance d to the left of G. The two arrows are now on parallel lines a distance d apart, and a curved arrow shows the phone turning clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-phone-balance", "source": "figs/M1/m1-10-phone-balance.py", "function": "balance", "labels": ["fig:phone-balance"], "sha256": "3e4122f9eb5bccffa1d7721273b7362fe7c545cb484acb5cdfe98d99c53fa44e", "sidecar": "c67c481a8502bca62a4977ff66810bd425ee630796a73c6e7d3bf0b93d2f4aa4", "alt": "Two side views of a phone resting on a pencil, seen end on as a small circle. (a) The pencil is straight below the centre of gravity G. An arrow F_N points up from the pencil and an arrow M g points down from G, on the same vertical line. (b) The pencil is a distance d to the left of G. The two arrows are now on parallel lines a distance d apart, and a curved arrow shows the phone turning clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

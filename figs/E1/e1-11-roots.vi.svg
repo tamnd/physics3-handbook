@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.92pt" height="170.64pt" viewBox="0 0 301.92 170.64">
 <!-- figure e1-11-roots from figs/E1/e1-11-roots.py, function roots_fig; fig:lac-roots -->
-<metadata id="m3-figure">{"name": "e1-11-roots", "source": "figs/E1/e1-11-roots.py", "function": "roots_fig", "labels": ["fig:lac-roots"], "sha256": "e1add88c00a119b0a15d49a5fb1e7f6bc73a171b5c5e3496d4620bfd2ed544ba", "alt": "The complex plane with the real part of s across and the imaginary part up, in units of omega 0. A half circle of radius 1 on the left side shows where the pair of rates lies for light damping. Dots mark the pair for gamma over omega 0 equal to 0.1 near the top and bottom of the circle, and for 0.5 further round. The pair meets at minus 1 for critical damping. For gamma equal to 2 the two rates lie on the real axis at minus 0.27 and minus 3.73."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-roots", "source": "figs/E1/e1-11-roots.py", "function": "roots_fig", "labels": ["fig:lac-roots"], "sha256": "e1add88c00a119b0a15d49a5fb1e7f6bc73a171b5c5e3496d4620bfd2ed544ba", "sidecar": "523011c00ef141d03510c4fc39cc8fb50e320106f4260f37de687c7b52400840", "alt": "The complex plane with the real part of s across and the imaginary part up, in units of omega 0. A half circle of radius 1 on the left side shows where the pair of rates lies for light damping. Dots mark the pair for gamma over omega 0 equal to 0.1 near the top and bottom of the circle, and for 0.5 further round. The pair meets at minus 1 for critical damping. For gamma equal to 2 the two rates lie on the real axis at minus 0.27 and minus 3.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

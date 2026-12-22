@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.08pt" height="161.39pt" viewBox="0 0 130.08 161.39">
 <!-- figure m1-04-predict-filters from figs/M1/m1-04-predict-filters.py, function predict; fig:predict-filters -->
-<metadata id="m3-figure">{"name": "m1-04-predict-filters", "source": "figs/M1/m1-04-predict-filters.py", "function": "predict", "labels": ["fig:predict-filters"], "sha256": "a17763c6bc45e1efed8e47c8ef18068aed47ed18307df7ca6d1aca763e83126d", "alt": "One paper coffee filter and a stack of four nested filters are held side by side 2 metres above the floor, ready to drop. A question mark asks which one lands first, and how much sooner."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-predict-filters", "source": "figs/M1/m1-04-predict-filters.py", "function": "predict", "labels": ["fig:predict-filters"], "sha256": "a17763c6bc45e1efed8e47c8ef18068aed47ed18307df7ca6d1aca763e83126d", "sidecar": "f0d0f77ffa27a9dffbef7198001b96ff6b3198254865a171c7b24a21605a98ec", "alt": "One paper coffee filter and a stack of four nested filters are held side by side 2 metres above the floor, ready to drop. A question mark asks which one lands first, and how much sooner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

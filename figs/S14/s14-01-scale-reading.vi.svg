@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.76pt" height="107.76pt" viewBox="0 0 341.76 107.76">
 <!-- figure s14-01-scale-reading from figs/S14/s14-01-scale-reading.py, function reading; fig:msr-scale-reading -->
-<metadata id="m3-figure">{"name": "s14-01-scale-reading", "source": "figs/S14/s14-01-scale-reading.py", "function": "reading", "labels": ["fig:msr-scale-reading"], "sha256": "1458ce788f8d2f96a1cc6f9b57a6752639f45145fe4fc69069a74819501028b8", "alt": "A ruler with a mark every millimetre and numbers 140, 145, 150 and 155. A pencil lies above it, and its pointed end is between the marks at 147 and 148. A shaded band covers the ruler from 147 to 148. A label gives 147.5 mm plus or minus 0.5 mm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-scale-reading", "source": "figs/S14/s14-01-scale-reading.py", "function": "reading", "labels": ["fig:msr-scale-reading"], "sha256": "1458ce788f8d2f96a1cc6f9b57a6752639f45145fe4fc69069a74819501028b8", "sidecar": "f74096204e6e6731674f880d4cb2c0a52f9b1dec89d307ac2b5a2a3885d4baa3", "alt": "A ruler with a mark every millimetre and numbers 140, 145, 150 and 155. A pencil lies above it, and its pointed end is between the marks at 147 and 148. A shaded band covers the ruler from 147 to 148. A label gives 147.5 mm plus or minus 0.5 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.25pt" height="89.87pt" viewBox="0 0 377.25 89.87">
 <!-- figure f3-01-exr-door from figs/F3/f3-01-exr-door.py, function door; fig:vec-exr-door -->
-<metadata id="m3-figure">{"name": "f3-01-exr-door", "source": "figs/F3/f3-01-exr-door.py", "function": "door", "labels": ["fig:vec-exr-door"], "sha256": "195be7b329bc219440b016c73d3c7f71a39c7ff554cea695c30a2f42835d3674", "alt": "Three drawings of a door seen from above: a thin slab from hinges at a wall on the left. (a) An arrow of 30 N pushes on the free end of the door at a right angle. (b) The same push at the middle of the door, 0.45 m from the hinges. (c) A push of 30 N at the free end at 60 degrees to the door. The width of the door, 0.90 m, is marked in the first drawing."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-exr-door", "source": "figs/F3/f3-01-exr-door.py", "function": "door", "labels": ["fig:vec-exr-door"], "sha256": "430e900c666966837f452ec28f99be0e3bc2438d25f8767d9db94c5471ada4ca", "alt": "Three drawings of a door seen from above: a thin slab from hinges at a wall on the left. (a) An arrow of 30 N pushes on the free end of the door at a right angle. (b) The same push at the middle of the door, 0.45 m from the hinges. (c) A push of 30 N at the free end at 60 degrees to the door. The width of the door, 0.90 m, is marked in the first drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

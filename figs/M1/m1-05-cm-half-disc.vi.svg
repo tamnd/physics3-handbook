@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.07pt" height="95.64pt" viewBox="0 0 183.07 95.64">
 <!-- figure m1-05-cm-half-disc from figs/M1/m1-05-cm-half-disc.py, function half_disc; fig:cm-half-disc -->
-<metadata id="m3-figure">{"name": "m1-05-cm-half-disc", "source": "figs/M1/m1-05-cm-half-disc.py", "function": "half_disc", "labels": ["fig:cm-half-disc"], "sha256": "0168d3a68dfc073c545529f9556b209f21066ee8e26e69edc9db787af500511a", "alt": "A half disc of radius R above the x axis. A small piece of area r dr dtheta sits at distance r from the centre and angle theta. The centre of mass is on the y axis at height 4R/(3 pi), about 0.42 R."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cm-half-disc", "source": "figs/M1/m1-05-cm-half-disc.py", "function": "half_disc", "labels": ["fig:cm-half-disc"], "sha256": "0168d3a68dfc073c545529f9556b209f21066ee8e26e69edc9db787af500511a", "sidecar": "1e0b0c68212f016e96bb4a519133857479ada26c9af8bdc71c7e881ea712fb4e", "alt": "A half disc of radius R above the x axis. A small piece of area r dr dtheta sits at distance r from the centre and angle theta. The centre of mass is on the y axis at height 4R/(3 pi), about 0.42 R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

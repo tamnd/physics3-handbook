@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="315.81pt" height="134.28pt" viewBox="0 0 315.81 134.28">
 <!-- figure e1-13-exr-three-polarizers from figs/E1/e1-13-exr-three-polarizers.py, function three; fig:emw-exr-three-polarizers -->
-<metadata id="m3-figure">{"name": "e1-13-exr-three-polarizers", "source": "figs/E1/e1-13-exr-three-polarizers.py", "function": "three", "labels": ["fig:emw-exr-three-polarizers"], "sha256": "0152914306cbcbe9b8699a0b9344b32df41edbda2724318eaa5dde64775816ee", "alt": "A drawing in space of light moving to the right along an axis. On the left, a star of arrows shows unpolarized light. Three square sheets stand across the axis. The lines on the first sheet are vertical, on the second turned by 45 degrees, and on the third horizontal. The sheets carry the labels 0 degrees, 45 degrees and 90 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-exr-three-polarizers", "source": "figs/E1/e1-13-exr-three-polarizers.py", "function": "three", "labels": ["fig:emw-exr-three-polarizers"], "sha256": "0152914306cbcbe9b8699a0b9344b32df41edbda2724318eaa5dde64775816ee", "sidecar": "12c0ed7ba4b30b8b57f580d7b668d8e3fc5da4f208e3ba854eaa983ab441c80e", "alt": "A drawing in space of light moving to the right along an axis. On the left, a star of arrows shows unpolarized light. Three square sheets stand across the axis. The lines on the first sheet are vertical, on the second turned by 45 degrees, and on the third horizontal. The sheets carry the labels 0 degrees, 45 degrees and 90 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

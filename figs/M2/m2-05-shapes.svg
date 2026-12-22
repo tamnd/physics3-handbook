@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.36pt" height="177.36pt" viewBox="0 0 379.36 177.36">
 <!-- figure m2-05-shapes from figs/M2/m2-05-shapes.py, function shapes; fig:chn-shapes -->
-<metadata id="m3-figure">{"name": "m2-05-shapes", "source": "figs/M2/m2-05-shapes.py", "function": "shapes", "labels": ["fig:chn-shapes"], "sha256": "a50f2e376765aeccb1b3c6e1a2b76be34bc963ec01e7812e976337532a439025", "alt": "A triangle of small panels in five rows. Row N, for N from 1 to 5, has N panels, the modes 1 to N of a chain of N masses between two walls. Each panel shows a dot for each mass and a thin sine curve through the dots that is zero at both walls. Down the first column the dots lie on one arch; down the second column on one up and one down half wave; and so on: mode n always has n half waves. In the last panel of each row, the highest mode, the dots alternate up and down."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-shapes", "source": "figs/M2/m2-05-shapes.py", "function": "shapes", "labels": ["fig:chn-shapes"], "sha256": "9966fa1d191dcd72413a5086dd3fe06d2b6d935afa7fa71a2f10afad134bca34", "alt": "A triangle of small panels in five rows. Row N, for N from 1 to 5, has N panels, the modes 1 to N of a chain of N masses between two walls. Each panel shows a dot for each mass and a thin sine curve through the dots that is zero at both walls. Down the first column the dots lie on one arch; down the second column on one up and one down half wave; and so on: mode n always has n half waves. In the last panel of each row, the highest mode, the dots alternate up and down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

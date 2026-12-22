@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.96pt" height="87.83pt" viewBox="0 0 376.96 87.83">
 <!-- figure m2-08-exr-tube from figs/M2/m2-08-exr-tube.py, function exr_tube; fig:stw-exr-tube -->
-<metadata id="m3-figure">{"name": "m2-08-exr-tube", "source": "figs/M2/m2-08-exr-tube.py", "function": "exr_tube", "labels": ["fig:stw-exr-tube"], "sha256": "22d01f94a3b069f308488a2f64991c7ca3adf8b6d51d1f176cb1f86991b24290", "alt": "A tube 0.85 metres long, drawn as two horizontal lines, with a curve and its mirror image inside giving the largest displacement of the air. At the left end the curves meet at zero; at the right end they are spread widest. Between, the curves meet at zero twice more, making two and a half loops. Small ticks every 5 centimetres run along the bottom of the tube."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-exr-tube", "source": "figs/M2/m2-08-exr-tube.py", "function": "exr_tube", "labels": ["fig:stw-exr-tube"], "sha256": "22d01f94a3b069f308488a2f64991c7ca3adf8b6d51d1f176cb1f86991b24290", "sidecar": "363ac4faef96fc27a00b24a77fa8e980d238c87d3261d688452469a98b899c86", "alt": "A tube 0.85 metres long, drawn as two horizontal lines, with a curve and its mirror image inside giving the largest displacement of the air. At the left end the curves meet at zero; at the right end they are spread widest. Between, the curves meet at zero twice more, making two and a half loops. Small ticks every 5 centimetres run along the bottom of the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

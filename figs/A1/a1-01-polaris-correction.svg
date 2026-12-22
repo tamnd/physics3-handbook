@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.27pt" height="157.33pt" viewBox="0 0 298.27 157.33">
 <!-- figure a1-01-polaris-correction from figs/A1/a1-01-polaris-correction.py, function polaris_correction; fig:sky-polaris-correction -->
-<metadata id="m3-figure">{"name": "a1-01-polaris-correction", "source": "figs/A1/a1-01-polaris-correction.py", "function": "polaris_correction", "labels": ["fig:sky-polaris-correction"], "sha256": "36775f5f8dbf788e6b9ad8575d7c79a25898f543cb781ebf8d04f9f8e8f48195", "alt": "A graph of the correction for Polaris, the altitude of Polaris less the latitude, in degrees, against the local sidereal time from 0 to 24 hours. It is a cosine curve of amplitude 0.62 degrees, with its top, plus 0.62, at 3.15 hours, its bottom, minus 0.62, at 15.15 hours, and zeros at 9.15 and 21.15 hours. A dot at 2.79 hours, 20:00 in Hanoi on 1 January 2027, marks the correction plus 0.617 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-polaris-correction", "source": "figs/A1/a1-01-polaris-correction.py", "function": "polaris_correction", "labels": ["fig:sky-polaris-correction"], "sha256": "c8f0392968e1159b31fcf8cc55736f64e77e40039c7c784dd6966e65f414124f", "alt": "A graph of the correction for Polaris, the altitude of Polaris less the latitude, in degrees, against the local sidereal time from 0 to 24 hours. It is a cosine curve of amplitude 0.62 degrees, with its top, plus 0.62, at 3.15 hours, its bottom, minus 0.62, at 15.15 hours, and zeros at 9.15 and 21.15 hours. A dot at 2.79 hours, 20:00 in Hanoi on 1 January 2027, marks the correction plus 0.617 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
