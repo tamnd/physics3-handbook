@@ -1,0 +1,13 @@
+# The labels of figs/F3/f3-13-exr-curve.py in Vietnamese.
+'$2.0$': '$2{,}0$'
+'$2.1$': '$2{,}1$'
+'$2.2$': '$2{,}2$'
+'$2.3$': '$2{,}3$'
+'$2.4$': '$2{,}4$'
+'$2.5$': '$2{,}5$'
+'$2.6$': '$2{,}6$'
+'$2.7$': '$2{,}7$'
+'$2.8$': '$2{,}8$'
+'$2.9$': '$2{,}9$'
+'$3.0$': '$3{,}0$'
+'A graph of the mean power in milliwatts against the drive frequency from 2.0 to 3.0 hertz on a fine grid. A single peak rises from about 1 milliwatt to 12 milliwatts at 2.5 hertz and falls again; it is at 6 milliwatts near 2.35 and 2.66 hertz.': 'Đồ thị công suất trung bình, tính bằng miliwat, theo tần số kích thích từ 2,0 đến 3,0 héc trên một lưới mịn. Một đỉnh duy nhất đi lên từ khoảng 1 miliwat tới 12 miliwat tại 2,5 héc rồi lại đi xuống; nó bằng 6 miliwat ở gần 2,35 và 2,66 héc.'

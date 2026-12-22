@@ -1,0 +1,7 @@
+# JPL Horizons (DE441), geocentric apparent V magnitude (APmag) through 2027, by data/A1/horizons-magnitudes/fetch.py
+body,step,mag_min,date_min_ut,mag_mean,mag_max
+Sun,1 d,-26.779,2027-Jan-01 00:00,-26.742,-26.706
+Moon,1 h,-12.863,2027-Jan-22 12:00,-9.506,-3.809
+Venus,1 d,-4.565,2027-Jan-01 00:00,-3.972,-3.863
+Jupiter,1 d,-2.556,2027-Feb-08 00:00,-2.029,-1.700
+Pluto,1 d,14.485,2027-Jul-27 00:00,14.580,14.640

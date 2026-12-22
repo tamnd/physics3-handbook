@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-13-driven-start.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'A graph of the position in millimetres against the time from 0 to 3 seconds. A dashed curve is a steady cosine of amplitude about 13 millimetres. A solid curve starts at zero, swings unevenly at first, up to about 15 millimetres, and by about 2 seconds lies on the dashed curve, which it then follows.': 'Đồ thị vị trí, tính bằng milimét, theo thời gian từ 0 đến 3 giây. Một đường cong nét đứt là một cosin đều có biên độ khoảng 13 milimét. Một đường cong liền bắt đầu từ không, lúc đầu dao động không đều, lên tới khoảng 15 milimét, và tới khoảng 2 giây thì nằm trên đường nét đứt, rồi đi theo nó.'

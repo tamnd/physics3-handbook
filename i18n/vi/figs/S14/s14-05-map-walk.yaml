@@ -1,0 +1,8 @@
+# The labels of figs/S14/s14-05-map-walk.py in Vietnamese.
+'start': 'xuất phát'
+'end': 'đích'
+'path: 700 m': 'đường đi: 700 m'
+'displacement: 500 m': 'độ dời: 500 m'
+'N': 'B'
+'100 m': '100 m'
+'A map on squared paper. A path of street lines starts at a point marked start, goes 2 squares to the right, 3 squares up and 2 squares to the right to a point marked end. The path is marked path: 700 m. A straight arrow goes from the start to the end and is marked displacement: 500 m. On the right are a north arrow that points up, marked N, and a scale bar of one square marked 100 m.': 'Một bản đồ trên giấy kẻ ô. Một đường đi theo các phố bắt đầu tại một điểm ghi xuất phát, đi 2 ô sang phải, 3 ô lên trên và 2 ô sang phải đến một điểm ghi đích. Đường đi được ghi đường đi: 700 m. Một mũi tên thẳng đi từ điểm xuất phát đến đích và ghi độ dời: 500 m. Bên phải có một mũi tên chỉ hướng bắc chỉ lên trên, ghi B, và một thước tỉ lệ dài một ô ghi 100 m.'

@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-13-width.py in Vietnamese.
+'$0.8$': '$0{,}8$'
+'$0.9$': '$0{,}9$'
+'$1.1$': '$1{,}1$'
+'$1.2$': '$1{,}2$'
+'$0.5$': '$0{,}5$'
+'A single peaked curve of the power, in units of its peak, against the drive frequency over the natural frequency from 0.8 to 1.2. It rises from near zero to 1 at exactly 1 and falls again. A dashed horizontal line at one half meets the curve at two dots, at about 0.95 and 1.05.': 'Một đường cong có một đỉnh của công suất, tính theo đơn vị là giá trị đỉnh, theo tỉ số giữa tần số kích thích và tần số riêng từ 0,8 đến 1,2. Nó đi lên từ gần không tới 1 tại đúng 1 rồi lại đi xuống. Một đường nét đứt nằm ngang tại một nửa gặp đường cong tại hai chấm, ở khoảng 0,95 và 1,05.'
