@@ -16,7 +16,7 @@ ALT = ("A cut through a panel of glass wool, 10 centimetres thick, between two t
 @figure("t1-05-exr-bridge", size=(WIDE, 2.3), alt=ALT)
 def bridge(c):
     h, w = 1.75, 0.8
-    rect(c, 0, 0, w, h, fill=tint("series2", 0.85), color=None)
+    rect(c, 0, 0, w, h, fill=tint("muted", 0.88), color=None)
     # the fibres of the wool: short strokes in a fixed pattern
     for i in range(9):
         for j in range(20):
@@ -25,14 +25,14 @@ def bridge(c):
             if any(abs(y - (0.175 + 0.35 * k)) < 0.07 for k in range(5)):
                 continue
             dx, dy = (0.05, 0.03) if (i + j) % 2 else (0.05, -0.03)
-            c.path([(x, y), (x + dx, y + dy)], color="series2", width=style.CONSTR)
+            c.path([(x, y), (x + dx, y + dy)], color="muted", width=style.CONSTR)
     for x0 in (-0.07, w):
         rect(c, x0, 0, x0 + 0.07, h, fill=tint("muted", 0.6), color="ink", width=style.CTRL)
     for k in range(5):
         y = 0.175 + 0.35 * k
-        rect(c, -0.07, y - 0.03, w + 0.07, y + 0.03, fill="muted", color="ink", width=style.CTRL)
+        rect(c, -0.07, y - 0.03, w + 0.07, y + 0.03, fill=tint("ink", 0.35), color="ink", width=style.CTRL)
         for x0 in (-0.14, w + 0.07):
-            rect(c, x0, y - 0.07, x0 + 0.07, y + 0.07, fill="muted", color="ink", width=style.CTRL)
+            rect(c, x0, y - 0.07, x0 + 0.07, y + 0.07, fill=tint("ink", 0.35), color="ink", width=style.CTRL)
     c.label((-0.35, 1.45), r"20\ {}^\circ\mathrm{C}", pos="left", gap=2)
     c.label((w + 0.35, 1.45), r"0\ {}^\circ\mathrm{C}", pos="right", gap=2)
     c.arrow((-1.0, 0.7), (-0.3, 0.7), color="accent", width=1.6)

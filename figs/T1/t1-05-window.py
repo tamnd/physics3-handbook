@@ -12,7 +12,7 @@ from phb.figlib import physics as ph
 
 DI, DO = 1000 * R_IN * K_AIR, 1000 * R_OUT * K_AIR
 assert round(DI, 1) == 3.4 and round(DO, 1) == 1.1
-GLASS = tint("series1", 0.7)
+GLASS = tint("muted", 0.65)
 ALT = ("Two graphs of the temperature against the position, from a room at 20 degrees to a night at 0 degrees. (a) "
        "Through a single pane: the temperature falls steeply from 20 to 5.0 degrees in a thin layer of air in front of "
        "the glass, stays nearly level in the glass, and falls steeply to 0 in a thin layer behind it. (b) Through a "

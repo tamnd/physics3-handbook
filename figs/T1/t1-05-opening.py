@@ -12,7 +12,7 @@ from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph
 
 W, H = 1.75, 1.15                   # a house: its width and the height of its wall
-SKY = tint("series1", 0.88)
+SKY = tint("muted", 0.82)
 ALT = ("Two houses side by side at night, coloured by the temperature of their outer faces. The walls of the old house "
        "are pale red, at 1.7 degrees, and its four windows are strong red, at 4.6 degrees. The walls of the new house "
        "are nearly white, at 0.3 degrees, and its windows are of a middle red, at 2.3 degrees. A scale at the right "
