@@ -1,7 +1,7 @@
 ---
 title: Cấp sao
 source: content/A1-astronomy/04-light-and-telescopes/02-tel-magnitudes.md
-source_hash: "a55730c3"
+source_hash: "2a79b25e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Số $m_X$ là **cấp sao biểu kiến** của một ngôi sao trong dải $X$
 
 @fig:tel-magnitude-ratio vẽ @eq:tel-flux-ratio. Trên thang lôgarit của thông lượng, đường này thẳng. Một hiệu 2,5 cấp sao là hệ số 10, năm cấp sao là hệ số 100, và mười cấp sao là hệ số $10^4$. Có hai con số nên nhớ: một cấp sao là hệ số chừng 2,5, và hệ số 2 của thông lượng là $2{,}5 \log_{10} 2 = 0{,}75$ cấp sao.
 
-::: figure fig:tel-magnitude-ratio {fig=a1-04-magnitude-ratio width=0.8}
+::: figure fig:tel-magnitude-ratio {fig=a1-04-magnitude-ratio width=0.8 interactive=tel-magnitudes}
 Tỉ số thông lượng của hai ngôi sao theo hiệu cấp sao của chúng, @eq:tel-flux-ratio, trên thang lôgarit. Một cấp sao là hệ số 2,512, và mỗi 2,5 cấp sao là hệ số 10. Điểm đánh dấu là Sirius so với Polaris (@ex:tel-sirius-polaris).
 :::
 

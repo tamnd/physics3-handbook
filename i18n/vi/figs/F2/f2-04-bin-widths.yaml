@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-04-bin-widths.py in Vietnamese.
+'(a)~bins 0.0005': '(a)~khoảng chia 0,0005'
+'(b)~bins 0.002': '(b)~khoảng chia 0,002'
+'(c)~bins 0.01': '(c)~khoảng chia 0,01'
+'Simulated data, in three panels, each a histogram of the same readings of acceleration from 9.76 m/s^2 to 9.85 m/s^2 drawn as a density, with a smooth bell curve over it. (a) Narrow bars whose heights jump up and down around the curve. (b) Bars of medium width whose tops follow the curve closely. (c) Nine wide bars in steps: the tallest is lower than the peak of the curve, and the shape of the bell is hidden.': 'Số liệu mô phỏng, trong ba hình, mỗi hình là một biểu đồ tần số của cùng các số đọc gia tốc từ 9,76 m/s^2 đến 9,85 m/s^2, vẽ dưới dạng mật độ, với một đường cong hình chuông trơn vẽ chồng lên. (a) Các cột hẹp có chiều cao nhảy lên xuống quanh đường cong. (b) Các cột rộng vừa có đỉnh bám sát đường cong. (c) Chín cột rộng thành bậc: cột cao nhất thấp hơn đỉnh của đường cong, và hình chuông bị che mất.'

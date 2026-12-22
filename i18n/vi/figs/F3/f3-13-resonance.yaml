@@ -1,0 +1,7 @@
+# The labels of figs/F3/f3-13-resonance.py in Vietnamese.
+'(a)~amplitude': '(a)~biên độ'
+'(b)~lag': '(b)~độ trễ pha'
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'$2.5$': '$2{,}5$'
+'(a) Three curves of the amplitude, in units of the static stretch, against the drive frequency over the natural frequency from 0 to 2.5. All start at 1. The dotted one, Q equal to 1, rises a little to 1.15 near 0.71 and falls. The dashed one, Q equal to 3, peaks at about 3 near 0.97. The solid one, Q equal to 10, has a narrow peak of 10 near 1. All fall toward zero at high frequency. Dots mark the peaks. (b) Three curves of the lag from 0 to pi against the same frequency ratio. All rise from 0 to pi and cross pi over 2 at 1; the solid one rises in a narrow step, the dotted one slowly.': '(a) Ba đường cong của biên độ, tính theo đơn vị là độ giãn tĩnh, theo tỉ số giữa tần số kích thích và tần số riêng từ 0 đến 2,5. Tất cả bắt đầu ở 1. Đường chấm, Q bằng 1, đi lên một chút tới 1,15 ở gần 0,71 rồi đi xuống. Đường nét đứt, Q bằng 3, có đỉnh khoảng 3 ở gần 0,97. Đường liền, Q bằng 10, có một đỉnh hẹp cao 10 ở gần 1. Tất cả đi xuống về phía không ở tần số cao. Các chấm đánh dấu các đỉnh. (b) Ba đường cong của độ trễ pha từ 0 đến pi theo cùng tỉ số tần số. Tất cả đi lên từ 0 tới pi và cắt pi chia 2 tại 1; đường liền đi lên thành một bậc hẹp, đường chấm đi lên chậm.'

@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-04-dice-sums.py in Vietnamese.
+'(a)~one die': '(a)~một con xúc xắc'
+'(b)~two dice': '(b)~hai con xúc xắc'
+'(c)~five dice': '(c)~năm con xúc xắc'
+'(d)~twenty dice': '(d)~hai mươi con xúc xắc'
+'Four bar charts of the probability of the sum of n dice. (a) n = 1: six equal bars at 1 to 6. (b) n = 2: a triangle of bars from 2 to 12, highest at 7, with a bell curve over it. (c) n = 5: a rounded hump from 5 to 30, highest at 17 and 18, that the bell curve follows. (d) n = 20: a narrow symmetric hump near 70, on an axis from 20 to 120, that the bell curve fits.': 'Bốn biểu đồ cột của xác suất của tổng n con xúc xắc. (a) n = 1: sáu cột bằng nhau tại 1 đến 6. (b) n = 2: một tam giác các cột từ 2 đến 12, cao nhất tại 7, với một đường cong hình chuông vẽ chồng lên. (c) n = 5: một gò tròn từ 5 đến 30, cao nhất tại 17 và 18, mà đường cong hình chuông bám theo. (d) n = 20: một gò đối xứng hẹp gần 70, trên một trục từ 20 đến 120, mà đường cong hình chuông khớp.'

@@ -29,7 +29,7 @@ The number $m_X$ is the **apparent magnitude** of a star in the band $X$: a meas
 
 @fig:tel-magnitude-ratio plots @eq:tel-flux-ratio. On a log scale of flux the line is straight. A difference of 2.5 magnitudes is a factor of 10, five magnitudes are a factor of 100, and ten magnitudes a factor of $10^4$. Two numbers are worth keeping in mind: one magnitude is a factor of about 2.5, and a factor of 2 in flux is $2.5 \log_{10} 2 = 0.75$ magnitude.
 
-::: figure fig:tel-magnitude-ratio {fig=a1-04-magnitude-ratio width=0.8}
+::: figure fig:tel-magnitude-ratio {fig=a1-04-magnitude-ratio width=0.8 interactive=tel-magnitudes}
 The ratio of the fluxes of two stars against their difference in magnitude, @eq:tel-flux-ratio, on a log scale. One magnitude is a factor of 2.512, and each 2.5 magnitudes is a factor of 10. The point marks Sirius against Polaris (@ex:tel-sirius-polaris).
 :::
 

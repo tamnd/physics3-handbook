@@ -187,3 +187,38 @@ for k := 0; k < n; k++ {
 
 (c) The ratios of the ten floors are close to $3$ and $5$. A wall that bends by shear is the limit of a tower of many thin floors. The lowest modes of a tower with many floors vary slowly from floor to floor, so they do not feel that the mass is in lumps. With three floors, the second and third modes change sign from one floor to the next, the lumps matter, and the ratios fall to 2.80 and 4.05.
 :::
+
+## The tower lab
+
+::: answer exr:eig-lab-predict
+(a) \qty{4.480(56)}{Hz}, \qty{12.55(16)}{Hz} and \qty{18.14(23)}{Hz}. (b) $-1.1$, $-1.2$ and $-1.4$ uncertainties. (c) \qty{205.4}{g}, about \qty{5}{g} more, close to the \qty{6.0}{g} of the columns on average.
+:::
+
+::: solution exr:eig-lab-predict
+(a) With $k = \qty{800}{N/m}$ and $m = \qty{0.200}{kg}$, @ex:eig-tower gives 4.480, 12.552 and \qty{18.138}{Hz}. Each $f$ goes as $\sqrt{k}$, so a \qty{2.5}{\%} error of $k$, common to all, gives \qty{1.25}{\%} on each: \qty{4.480(56)}{Hz}, \qty{12.55(16)}{Hz} and \qty{18.14(23)}{Hz}. (b) The gaps are $-0.060$, $-0.182$ and \qty{-0.318}{Hz}, so $-1.1$, $-1.2$ and $-1.4$ uncertainties: each agrees, though all three are low. (c) $f$ goes as $1/\sqrt{m}$, so $m = \qty{200}{g} \times (4.480/4.42)^2 = \qty{205.4}{g}$, about \qty{5}{g} more on each floor. The columns add 7.2, 7.2 and \qty{3.6}{g} to the three floors, \qty{6.0}{g} on average, enough to explain the gap.
+:::
+
+::: answer exr:eig-lab-ratios
+(b) Each $k$ is \qty{2}{\%} too small, the frequencies \qty{1}{\%} too low, the ratios unchanged. (c) Storey 1: 2.779 and 3.970; storey 2: 2.771 and 4.092; storey 3: 2.858 and 4.102; yes.
+:::
+
+::: solution exr:eig-lab-ratios
+(a) $\mathsf{K}$ becomes $s\mathsf{K}$ and $\mathsf{M}$ becomes $\mu\mathsf{M}$, so $s\mathsf{K}\mathbf{a} = \omega'^2\mu\mathsf{M}\mathbf{a}$ holds for the old shapes with $\omega'^2 = (s/\mu)\,\omega^2$. Every frequency is multiplied by $\sqrt{s/\mu}$, and the factor cancels in a ratio. (b) The storey shifts are \qty{2}{\%} too large, so each $k = F/d$ is \qty{2}{\%} too small, $s = 0.98$. The model frequencies fall by \qty{1}{\%}, about $\sqrt{0.98} = 0.990$; the ratios do not change. (c) The program gives:
+
+| Stiff storey | $f_1$ (Hz) | $f_2/f_1$ | $f_3/f_1$ |
+| --- | --- | --- | --- |
+| none | 4.480 | 2.802 | 4.049 |
+| 1 | 4.594 | 2.779 | 3.970 |
+| 2 | 4.552 | 2.771 | 4.092 |
+| 3 | 4.502 | 2.858 | 4.102 |
+
+Each choice moves the ratios by 0.8 to \qty{2.0}{\%}, each in its own pattern, so ratios measured to \qty{0.1}{\%} tell the three apart. A stiff base lowers both ratios; a stiff top raises both.
+:::
+
+::: answer exr:eig-lab-shape
+(a) $(0.439, 0.802, 1)$ and $(0.775, 1, 0.463)$. (b) From the phase of each floor at the peak of mode 3. (c) The window scales every floor by the same factor.
+:::
+
+::: solution exr:eig-lab-shape
+(a) Mode 1: $(765.2, 1396.6, 1742.3)/1742.3 = (0.439, 0.802, 1)$, against $(0.445, 0.802, 1)$. Mode 3: $(50.5, 65.2, 30.2)/65.2 = (0.775, 1, 0.463)$, against $(0.802, 1, 0.445)$ for the sizes of $\mathbf{a}_3$. The shapes agree to about 0.03; mode 3 is less sure, because its peaks are small, 30 to \qty{65}{\mu m}, and the noise moves them more. (b) Compare the floors in time. Filter each record to a narrow band about the peak of mode 3, or take the phase of the Fourier transform at that peak on each floor: floors that move in step have the same phase, and floors that move against each other differ by half a turn. The middle floor moves against floors 1 and 3, so $\mathbf{a}_3 = (0.802, -1, 0.445)$ up to a sign. (c) The window multiplies the record of every floor by the same function of time. In one mode all floors move with the same time factor, so the window lowers the peak of that mode on every floor by the same factor, and the factor cancels when the shape is scaled.
+:::
