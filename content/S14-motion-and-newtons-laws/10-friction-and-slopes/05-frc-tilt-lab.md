@@ -47,6 +47,8 @@ The first table gives the five slips on bare wood. Each pair of readings passes 
 | $d$ (m) | 0.951 | 0.946 | 0.940 | 0.940 | 0.943 |
 | $h/d$ | 0.326 | 0.336 | 0.361 | 0.354 | 0.349 |
 
+The five ratios on wood are not equal. Which of them is $\mu_s$? No single one: the mean of the five is the best value, and half their range gives its uncertainty, @ex:frc-lab-mu.
+
 The second table gives the ratio $h/d$ of all four sets, with the mean and the result of each set.
 
 | set | slip 1 | slip 2 | slip 3 | slip 4 | slip 5 | mean | $\mu_s$ |
@@ -73,7 +75,7 @@ Check: $h$ and $d$ are both in metres, so their ratio has no unit, as a coeffici
 
 ## What the lab shows
 
-The three surfaces give three different coefficients, 0.35, 0.45 and 0.60, and no two of their intervals overlap. The book holds on cloth at a much steeper tilt than on wood. The coefficient belongs to the pair of surfaces, as @sec:frc-friction said.
+The three surfaces give three different coefficients, 0.35, 0.45 and 0.60, and no two of their intervals overlap. The book holds on cloth at a much steeper tilt than on wood. What sets the tilt at the slip, then? The pair of surfaces sets it: the coefficient belongs to the pair, as @sec:frc-friction said.
 
 The two books on wood give $\mu_s = 0.35 \pm 0.02$, the same result as one book. The two means differ by 0.005, much less than the uncertainty. So a load of twice the mass slips at the same tilt, and this answers the Predict of the chapter opening. @eq:frc-slip says why. With twice the mass, the part of the weight along the slope and the limit of static friction both double. Their ratio stays the same, and so does the tilt at the slip.
 
