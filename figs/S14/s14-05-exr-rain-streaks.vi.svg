@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.31pt" height="140.1pt" viewBox="0 0 208.31 140.1">
-<!-- figure s14-05-exr-rain-streaks from figs/S14/s14-05-exr-rain-streaks.py, function rain_streaks; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-rain-streaks", "source": "figs/S14/s14-05-exr-rain-streaks.py", "function": "rain_streaks", "labels": [], "sha256": "e81d2ee12d350662501b5c1d7dfeb9a4423d90d21c2fcc17e19e9bec765b604a", "sidecar": "165253d11e5d1ca36675c0f0cfa15b47b6bb7d39179144b72353b4cc4690d082", "alt": "A car window, a rounded rectangle with a grid of small squares on it. Four straight streaks go down and to the left; each one covers 3 squares across and 2 squares down. Above the window an open arrow points to the right, marked 9.0 m/s."}</metadata>
+<!-- figure s14-05-exr-rain-streaks from figs/S14/s14-05-exr-rain-streaks.py, function rain_streaks; fig:tdm-exr-rain-streaks -->
+<metadata id="m3-figure">{"name": "s14-05-exr-rain-streaks", "source": "figs/S14/s14-05-exr-rain-streaks.py", "function": "rain_streaks", "labels": ["fig:tdm-exr-rain-streaks"], "sha256": "e81d2ee12d350662501b5c1d7dfeb9a4423d90d21c2fcc17e19e9bec765b604a", "sidecar": "165253d11e5d1ca36675c0f0cfa15b47b6bb7d39179144b72353b4cc4690d082", "alt": "A car window, a rounded rectangle with a grid of small squares on it. Four straight streaks go down and to the left; each one covers 3 squares across and 2 squares down. Above the window an open arrow points to the right, marked 9.0 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

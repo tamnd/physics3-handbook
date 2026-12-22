@@ -1,7 +1,7 @@
 ---
 title: Ném ngang
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/05-tdm-horizontal-launch.md
-source_hash: "00000000"
+source_hash: "a4f7affd"
 translator: agent
 reviewed_by: ""
 ---
@@ -100,18 +100,18 @@ Vào khoảng năm 1608, theo niên đại mà Drake đưa ra, Galileo cho một
 | chênh lệch (phần trăm) | 0 | +3,6 | +1,7 | +0,8 | +2,7 |
 | $d/\sqrt{h}$ ($\sqrt{\text{punti}}$) | 46,2 | 47,8 | 47,0 | 46,6 | 47,4 |
 
-Hàng thứ ba là một phép kiểm tra của cuốn sách này, không phải của Galileo. Nếu máng giữ cùng một độ dốc, quả bóng có cùng một gia tốc không đổi $a$ xuống dọc theo máng mỗi lần, và nó bắt đầu từ trạng thái đứng yên. Theo @eq:acc-v2, $v^2 = 2as$, trong đó $s$ là độ dài dọc theo máng, và $s$ tỉ lệ với $h$. Vậy $v$ tăng theo $\sqrt{h}$. Cái bàn là như nhau mỗi lần, nên thời gian rơi là như nhau, và theo @eq:tdm-range $d$ cũng tăng theo $\sqrt{h}$. Từ hàng thứ nhất, $d = 800\sqrt{h/300}$ punti.
+Hàng thứ ba là một phép kiểm tra của cuốn sách này, không phải của Galileo. Nếu máng giữ cùng một độ dốc, quả bóng có cùng một gia tốc không đổi $a$ xuống dọc theo máng mỗi lần, và nó bắt đầu từ trạng thái đứng yên. Theo @eq:acc-v2, $v^2 = 2as$, trong đó $s$ là độ dài dọc theo máng, và $s$ tỉ lệ với $h$. Vậy $v$ tăng theo $\sqrt{h}$. Cái bàn là như nhau mỗi lần, nên thời gian rơi là như nhau, và theo @eq:tdm-range $d$ cũng tăng theo $\sqrt{h}$. Từ cột thứ nhất, $d = 800\sqrt{h/300}$ punti.
 
-::: example ex:tdm-folio (Hàng thứ hai của Galileo)
-Dự đoán $d$ với $h = 600$ punti từ hàng thứ nhất, và so sánh.
+::: example ex:tdm-folio (Cột thứ hai của Galileo)
+Dự đoán $d$ với $h = 600$ punti từ cột thứ nhất, và so sánh.
 
 Độ cao gấp đôi cho khoảng cách gấp $\sqrt{2}$ lần: $800 \times \sqrt{2} = 1131$ punti. Tờ ghi chép cho 1172 punti, nhiều hơn 41 punti hay 3,6 phần trăm.
 :::
 
-Cả năm giá trị của $d/\sqrt{h}$ đều nằm trong khoảng 2 phần trăm quanh 47,0. Vậy các khoảng cách tăng theo căn bậc hai của độ cao, với sai lệch khoảng 2 phần trăm. Hàng thứ nhất có tỉ số nhỏ nhất, nên mọi dự đoán từ nó đều ra hơi ngắn.
+Cả năm giá trị của $d/\sqrt{h}$ đều nằm trong khoảng 2 phần trăm quanh 47,0. Vậy các khoảng cách tăng theo căn bậc hai của độ cao, với sai lệch khoảng 2 phần trăm. Cột thứ nhất có tỉ số nhỏ nhất, nên mọi dự đoán từ nó đều ra hơi ngắn.
 
 ::: figure fig:tdm-folio {fig=s14-05-folio width=1}
-Tờ 116v của Galileo được vẽ lại theo tỉ lệ từ các con số của nó, theo cách đọc của Drake [@drake1973]. Quả bóng rời một cái bàn cao 828 punti và chạm sàn tại các dấu chấm. Các hình tam giác bên dưới sàn là các điểm chạm sàn mà $d = 800\sqrt{h/300}$ punti dự đoán từ hàng thứ nhất.
+Tờ 116v của Galileo được vẽ lại theo tỉ lệ từ các con số của nó, theo cách đọc của Drake [@drake1973]. Quả bóng rời một cái bàn cao 828 punti và chạm sàn tại các dấu chấm. Các hình tam giác bên dưới sàn là các điểm chạm sàn mà $d = 800\sqrt{h/300}$ punti dự đoán từ cột thứ nhất.
 :::
 
 ::: check chk:tdm-horizontal-launch

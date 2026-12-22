@@ -1,7 +1,7 @@
 ---
-title: "Thực hành: một quả bóng rời khỏi mặt bàn"
+title: "Thực hành: một viên bi rời khỏi mặt bàn"
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/06-tdm-table-lab.md
-source_hash: "00000000"
+source_hash: "2fd9f856"
 translator: agent
 reviewed_by: ""
 ---

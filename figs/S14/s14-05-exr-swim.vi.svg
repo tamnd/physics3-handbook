@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.9pt" height="148.64pt" viewBox="0 0 242.9 148.64">
-<!-- figure s14-05-exr-swim from figs/S14/s14-05-exr-swim.py, function swim; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-swim", "source": "figs/S14/s14-05-exr-swim.py", "function": "swim", "labels": [], "sha256": "38250dd7875cc043e9c3a978321b0de64e9d6439c0c29999fac2620f08d13c00", "sidecar": "c841a7082d778b34527821986db223f5675b0f90d914450ecbcdb94b2aac91d5", "alt": "A river seen from above between two straight banks, the water flowing to the right. A dimension line across the river is marked 80 m. A point S on the lower bank and a jetty J on the upper bank, straight across. From S two open arrows of the same length: one points up and to the left, marked plan 1, and one points straight up, marked plan 2. An open arrow in the water points to the right, marked current 0.6 m/s."}</metadata>
+<!-- figure s14-05-exr-swim from figs/S14/s14-05-exr-swim.py, function swim; fig:tdm-exr-swim -->
+<metadata id="m3-figure">{"name": "s14-05-exr-swim", "source": "figs/S14/s14-05-exr-swim.py", "function": "swim", "labels": ["fig:tdm-exr-swim"], "sha256": "38250dd7875cc043e9c3a978321b0de64e9d6439c0c29999fac2620f08d13c00", "sidecar": "c841a7082d778b34527821986db223f5675b0f90d914450ecbcdb94b2aac91d5", "alt": "A river seen from above between two straight banks, the water flowing to the right. A dimension line across the river is marked 80 m. A point S on the lower bank and a jetty J on the upper bank, straight across. From S two open arrows of the same length: one points up and to the left, marked plan 1, and one points straight up, marked plan 2. An open arrow in the water points to the right, marked current 0.6 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

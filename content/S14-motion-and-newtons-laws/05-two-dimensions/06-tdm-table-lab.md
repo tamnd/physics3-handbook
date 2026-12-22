@@ -1,5 +1,5 @@
 ---
-title: "Lab: a ball off a table"
+title: "Lab: a marble off a table"
 ---
 
 This lab answers the question of the chapter with a measurement. A marble rolls down a short ramp, along the table and off its edge. You measure its launch speed from a video, predict the landing point with @eq:tdm-range, and test the prediction on carbon paper. As in Galileo's folio, you change the start height on the ramp.

@@ -166,19 +166,19 @@ A kitchen counter is about \qty{0.9}{m} high, and a walk is about \qty{1.4}{m/s}
 ::: solution exr:tdm-range-rule
 (a) Put $4h$ in place of $h$: $\sqrt{4} = 2$ comes out of the root, so the range doubles.
 
-(b) $R$ goes as $1/\sqrt{g}$ for the same $v$ and $h$. The range on the Moon is $\sqrt{9.81/1.62} = 2.46$ times larger.
+(b) $R$ goes as $1/\sqrt{g}$ for the same $v$ and $h$. The range on the Moon is $\sqrt{\const{g} / \qty{1.62}{m/s^2}} = 2.46$ times larger.
 
 (c) The ball lands at $t = \sqrt{2h/g}$, with $v_y = -gt$. So $v_y^2 = g^2 \times 2h/g = 2gh$. The parts are perpendicular, and $v_x = v$, so @eq:tdm-pythagoras gives the speed $\sqrt{v^2 + 2gh}$. For the ball of @ex:tdm-landing-velocity, $\sqrt{(\qty{1.5}{m/s})^2 + 2 \times \const{g} \times \qty{0.80}{m}} = \qty{4.24}{m/s}$, as before.
 :::
 
 ::: answer exr:tdm-stairs
-(a) On step 2, \qty{1.2}{cm} from its edge. (b) Faster than \qty{1.85}{m/s}.
+(a) On step 2, \qty{1.2}{cm} from its edge. (b) Faster than \qty{1.85}{m/s} and slower than \qty{2.26}{m/s}.
 :::
 
 ::: solution exr:tdm-stairs
 (a) Step 1 is \qty{0.18}{m} below the top and ends \qty{0.25}{m} across. The ball falls \qty{0.18}{m} in $\sqrt{2 \times \qty{0.18}{m}/\const{g}} = \qty{0.192}{s}$ and is then \qty{0.345}{m} across, past step 1. Step 2 is \qty{0.36}{m} down and ends \qty{0.50}{m} across. The ball falls \qty{0.36}{m} in \qty{0.271}{s} and is then \qty{0.488}{m} across, so it lands on step 2, \qty{1.2}{cm} from the edge.
 
-(b) To pass step 2, the ball must be more than \qty{0.50}{m} across after \qty{0.271}{s}: $v > \qty{0.50}{m}/\qty{0.271}{s} = \qty{1.85}{m/s}$. At this speed it is \qty{0.61}{m} across at the level of step 3, which ends at \qty{0.75}{m}, so it lands on step 3. A small change of speed moves the landing by a whole step.
+(b) To pass step 2, the ball must be more than \qty{0.50}{m} across after \qty{0.271}{s}: $v > \qty{0.50}{m}/\qty{0.271}{s} = \qty{1.85}{m/s}$. At this speed it is \qty{0.61}{m} across at the level of step 3, which ends at \qty{0.75}{m}, so it lands on step 3. To land on step 3 and not past it, the ball must be less than \qty{0.75}{m} across when it has fallen \qty{0.54}{m}, after \qty{0.332}{s}: $v < \qty{0.75}{m}/\qty{0.332}{s} = \qty{2.26}{m/s}$. So the speed must lie between \qty{1.85}{m/s} and \qty{2.26}{m/s}. A small change of speed, from \qty{1.80}{m/s} to \qty{1.85}{m/s}, moves the landing by a whole step.
 :::
 
 ::: answer exr:tdm-folio-root
@@ -190,7 +190,7 @@ A kitchen counter is about \qty{0.9}{m} high, and a walk is about \qty{1.4}{m/s}
 
 (b) For example, $47.0 \times \sqrt{600} = 1151$ punti, and the folio gives 1172, so the difference is $+1.8$ percent. All five differences are within 2 percent, with both signs.
 
-(c) The first row has the smallest ratio, 46.2, so every prediction from it is short, by up to 3.6 percent. The mean uses all five rows, so the error of one row counts for less.
+(c) The first column has the smallest ratio, 46.2, so every prediction from it is short, by up to 3.6 percent. The mean uses all five columns, so the error of one column counts for less.
 :::
 
 ::: answer exr:tdm-swim-plan

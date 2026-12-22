@@ -1,7 +1,7 @@
 ---
 title: Chuyển động trong hai chiều
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/index.md
-source_hash: "00000000"
+source_hash: "8088893d"
 translator: agent
 reviewed_by: ""
 ---

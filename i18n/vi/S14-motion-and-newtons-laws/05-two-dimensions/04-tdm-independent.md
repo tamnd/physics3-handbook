@@ -1,7 +1,7 @@
 ---
 title: Hai chuyển động cùng lúc
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/04-tdm-independent.md
-source_hash: "00000000"
+source_hash: "f7523e94"
 translator: agent
 reviewed_by: ""
 ---

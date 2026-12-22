@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/notes.md
-source_hash: "00000000"
+source_hash: "38128e76"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Newton phát biểu quy tắc hình bình hành như hệ quả thứ nhất c�
 
 Một máy bay hạ cánh trong gió ngang hướng mũi của nó hơi chếch vào gió, như ở @ex:tdm-plane, để quỹ đạo của nó so với mặt đất vẫn nằm trên đường thẳng của đường băng. Một chiếc phà trên một con sông chảy xiết hướng mũi ngược lên phía thượng nguồn để tới bến ở thẳng phía bên kia.
 
-Một ứng dụng chạy bộ cộng độ lớn của nhiều độ dịch chuyển nhỏ để tìm độ dài của đường đi. Một độ dịch chuyển duy nhất từ điểm đầu tới điểm cuối cho quãng đường "theo đường thẳng".
+Một ứng dụng chạy bộ cộng độ lớn của nhiều độ dịch chuyển nhỏ để tìm độ dài của đường đi. "Khoảng cách theo đường thẳng" mà nó cũng hiện ra là độ lớn của một độ dịch chuyển duy nhất, từ điểm đầu tới điểm cuối.
 
 Nước từ một vòi được cầm nằm ngang đi theo parabol của @eq:tdm-path, chừng nào không khí còn không đáng kể. Một tia nước nhanh hơn đi xa hơn, nhưng từ cùng một độ cao mọi tia nước đều cần cùng một thời gian để rơi.
 

@@ -1,7 +1,7 @@
 ---
 title: Vận tốc tương đối
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/03-tdm-relative.md
-source_hash: "00000000"
+source_hash: "4ab1bc38"
 translator: agent
 reviewed_by: ""
 ---

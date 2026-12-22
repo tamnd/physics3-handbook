@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/solutions.md
-source_hash: "00000000"
+source_hash: "078c09fb"
 translator: agent
 reviewed_by: ""
 ---
@@ -170,19 +170,19 @@ Mặt bếp cao khoảng \qty{0.9}{m}, và tốc độ đi bộ khoảng \qty{1.
 ::: solution exr:tdm-range-rule
 (a) Thay $h$ bằng $4h$: $\sqrt{4} = 2$ ra ngoài dấu căn, nên tầm xa tăng gấp đôi.
 
-(b) Với cùng $v$ và $h$, $R$ tỉ lệ với $1/\sqrt{g}$. Tầm xa trên Mặt Trăng lớn hơn $\sqrt{9{,}81/1{,}62} = 2{,}46$ lần.
+(b) Với cùng $v$ và $h$, $R$ tỉ lệ với $1/\sqrt{g}$. Tầm xa trên Mặt Trăng lớn hơn $\sqrt{\const{g} / \qty{1.62}{m/s^2}} = 2{,}46$ lần.
 
 (c) Quả bóng chạm sàn ở $t = \sqrt{2h/g}$, với $v_y = -gt$. Vậy $v_y^2 = g^2 \times 2h/g = 2gh$. Các thành phần vuông góc với nhau, và $v_x = v$, nên @eq:tdm-pythagoras cho tốc độ $\sqrt{v^2 + 2gh}$. Với quả bóng của @ex:tdm-landing-velocity, $\sqrt{(\qty{1.5}{m/s})^2 + 2 \times \const{g} \times \qty{0.80}{m}} = \qty{4.24}{m/s}$, như trước.
 :::
 
 ::: answer exr:tdm-stairs
-(a) Trên bậc 2, cách mép của nó \qty{1.2}{cm}. (b) Nhanh hơn \qty{1.85}{m/s}.
+(a) Trên bậc 2, cách mép của nó \qty{1.2}{cm}. (b) Nhanh hơn \qty{1.85}{m/s} và chậm hơn \qty{2.26}{m/s}.
 :::
 
 ::: solution exr:tdm-stairs
 (a) Bậc 1 thấp hơn bậc trên cùng \qty{0.18}{m} và kết thúc ở \qty{0.25}{m} sang ngang. Quả bóng rơi \qty{0.18}{m} trong $\sqrt{2 \times \qty{0.18}{m}/\const{g}} = \qty{0.192}{s}$ và khi đó ở \qty{0.345}{m} sang ngang, đã vượt qua bậc 1. Bậc 2 thấp hơn \qty{0.36}{m} và kết thúc ở \qty{0.50}{m} sang ngang. Quả bóng rơi \qty{0.36}{m} trong \qty{0.271}{s} và khi đó ở \qty{0.488}{m} sang ngang, nên nó chạm bậc 2, cách mép \qty{1.2}{cm}.
 
-(b) Để vượt qua bậc 2, quả bóng phải ở xa hơn \qty{0.50}{m} sang ngang sau \qty{0.271}{s}: $v > \qty{0.50}{m}/\qty{0.271}{s} = \qty{1.85}{m/s}$. Với tốc độ này, nó ở \qty{0.61}{m} sang ngang khi xuống đến mức của bậc 3, bậc kết thúc ở \qty{0.75}{m}, nên nó chạm bậc 3. Một thay đổi nhỏ của tốc độ làm điểm chạm dịch đi cả một bậc.
+(b) Để vượt qua bậc 2, quả bóng phải ở xa hơn \qty{0.50}{m} sang ngang sau \qty{0.271}{s}: $v > \qty{0.50}{m}/\qty{0.271}{s} = \qty{1.85}{m/s}$. Với tốc độ này, nó ở \qty{0.61}{m} sang ngang khi xuống đến mức của bậc 3, bậc kết thúc ở \qty{0.75}{m}, nên nó chạm bậc 3. Để chạm bậc 3 mà không vượt qua nó, quả bóng phải ở gần hơn \qty{0.75}{m} sang ngang khi đã rơi \qty{0.54}{m}, sau \qty{0.332}{s}: $v < \qty{0.75}{m}/\qty{0.332}{s} = \qty{2.26}{m/s}$. Vậy tốc độ phải nằm giữa \qty{1.85}{m/s} và \qty{2.26}{m/s}. Một thay đổi nhỏ của tốc độ, từ \qty{1.80}{m/s} lên \qty{1.85}{m/s}, làm điểm chạm dịch đi cả một bậc.
 :::
 
 ::: answer exr:tdm-folio-root
@@ -194,7 +194,7 @@ Mặt bếp cao khoảng \qty{0.9}{m}, và tốc độ đi bộ khoảng \qty{1.
 
 (b) Ví dụ, $47{,}0 \times \sqrt{600} = 1151$ punti, còn tờ 116v cho 1172, nên hiệu số là $+1{,}8$ phần trăm. Cả năm hiệu số đều nằm trong khoảng 2 phần trăm, với cả hai dấu.
 
-(c) Hàng đầu tiên có tỉ số nhỏ nhất, 46,2, nên mọi dự đoán từ nó đều thiếu, tới 3,6 phần trăm. Giá trị trung bình dùng cả năm hàng, nên sai số của một hàng có ảnh hưởng ít hơn.
+(c) Cột đầu tiên có tỉ số nhỏ nhất, 46,2, nên mọi dự đoán từ nó đều thiếu, tới 3,6 phần trăm. Giá trị trung bình dùng cả năm cột, nên sai số của một cột có ảnh hưởng ít hơn.
 :::
 
 ::: answer exr:tdm-swim-plan

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.14pt" height="171.51pt" viewBox="0 0 312.14 171.51">
-<!-- figure s14-05-exr-lab-second from figs/S14/s14-05-exr-lab-second.py, function exr_lab_second; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-lab-second", "source": "figs/S14/s14-05-exr-lab-second.py", "function": "exr_lab_second", "labels": [], "sha256": "7323067bec35f6a4db4932058b11705bfcd5228e437c10b2a4a5eb311e545f61", "alt": "A graph of the range R in centimetres, from 0 to 55, against the launch speed v in metres per second, from 0 to 1.2. A straight line marked predicted rises from the origin to about 51 cm at 1.2 m/s. Three dots with small error bars, at v = 0.59, 0.85 and 1.05 m/s and R = 28.5, 39.6 and 48.1 cm, all lie about 3 cm above the line."}</metadata>
+<!-- figure s14-05-exr-lab-second from figs/S14/s14-05-exr-lab-second.py, function exr_lab_second; fig:tdm-exr-lab-second -->
+<metadata id="m3-figure">{"name": "s14-05-exr-lab-second", "source": "figs/S14/s14-05-exr-lab-second.py", "function": "exr_lab_second", "labels": ["fig:tdm-exr-lab-second"], "sha256": "7323067bec35f6a4db4932058b11705bfcd5228e437c10b2a4a5eb311e545f61", "alt": "A graph of the range R in centimetres, from 0 to 55, against the launch speed v in metres per second, from 0 to 1.2. A straight line marked predicted rises from the origin to about 51 cm at 1.2 m/s. Three dots with small error bars, at v = 0.59, 0.85 and 1.05 m/s and R = 28.5, 39.6 and 48.1 cm, all lie about 3 cm above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,7 @@ The curved tube of @mis:tdm-curved-tube comes from a study of the ideas of stude
 
 A plane that lands in a side wind points its nose a little into the wind, as in @ex:tdm-plane, so that its path over the ground stays on the line of the runway. A ferry on a fast river points up the river to reach the landing straight across.
 
-A running app adds the sizes of many small displacements to find the length of the path. One displacement from the start to the end gives the distance "in a straight line".
+A running app adds the sizes of many small displacements to find the length of the path. The "straight-line distance" that it also shows is the size of one displacement, from the start to the end.
 
 Water from a hose that is held level follows the parabola of @eq:tdm-path, as long as the air does not matter. A faster jet reaches farther, but from the same height every jet takes the same time to fall.
 

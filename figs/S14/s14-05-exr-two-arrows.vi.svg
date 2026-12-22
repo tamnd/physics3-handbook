@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.53pt" height="158.02pt" viewBox="0 0 178.53 158.02">
-<!-- figure s14-05-exr-two-arrows from figs/S14/s14-05-exr-two-arrows.py, function two_arrows; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-two-arrows", "source": "figs/S14/s14-05-exr-two-arrows.py", "function": "two_arrows", "labels": [], "sha256": "bcc457c7ff2758013aa61788a09366b089ae896db1e5c1ca17bc188de093ac75", "sidecar": "85d7cf01f3ac410b7e5acb4757a4df5a659f6f9c4bee50ac6c2e577263058a16", "alt": "Squared paper with the axes x and y through a point O. An arrow A goes from O 3 squares to the right and 2 up. An arrow B goes from O 1 square to the right and 3 down. A scale bar of one square is marked 1 km."}</metadata>
+<!-- figure s14-05-exr-two-arrows from figs/S14/s14-05-exr-two-arrows.py, function two_arrows; fig:tdm-exr-two-arrows -->
+<metadata id="m3-figure">{"name": "s14-05-exr-two-arrows", "source": "figs/S14/s14-05-exr-two-arrows.py", "function": "two_arrows", "labels": ["fig:tdm-exr-two-arrows"], "sha256": "bcc457c7ff2758013aa61788a09366b089ae896db1e5c1ca17bc188de093ac75", "sidecar": "85d7cf01f3ac410b7e5acb4757a4df5a659f6f9c4bee50ac6c2e577263058a16", "alt": "Squared paper with the axes x and y through a point O. An arrow A goes from O 3 squares to the right and 2 up. An arrow B goes from O 1 square to the right and 3 down. A scale bar of one square is marked 1 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

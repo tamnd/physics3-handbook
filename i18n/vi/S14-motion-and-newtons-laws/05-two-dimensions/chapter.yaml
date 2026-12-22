@@ -6,6 +6,6 @@ sims: []
 data: [galileo-folio-116v]
 sources: [drake1973, naylor1976, galilei1914, newton1999, crowe1967, mccloskey1980, ling2016]
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/chapter.yaml
-source_hash: "00000000"
+source_hash: "527b28c2"
 translator: agent
 reviewed_by: ""

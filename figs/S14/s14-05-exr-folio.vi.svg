@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.75pt" height="171.73pt" viewBox="0 0 317.75 171.73">
-<!-- figure s14-05-exr-folio from figs/S14/s14-05-exr-folio.py, function exr_folio; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-folio", "source": "figs/S14/s14-05-exr-folio.py", "function": "exr_folio", "labels": [], "sha256": "4eb76c8fd226ef0fe91ddbc9777488c85d1303a5d0eb8003bbb363fd0e5e3d86", "sidecar": "0ddc8bf173da6dda6be425827d4a9b8f37f1cbf4babd8dc1100cba92e4b4fa84", "alt": "A graph of the landing distance d in punti, from 0 to 1600, against the square root of h, from 0 to 35, with a grid. Five points at the square root of h = 17.3, 24.5, 28.3, 28.8 and 31.6 and d = 800, 1172, 1328, 1340 and 1500. The two points near 28 nearly touch. No line is drawn."}</metadata>
+<!-- figure s14-05-exr-folio from figs/S14/s14-05-exr-folio.py, function exr_folio; fig:tdm-exr-folio -->
+<metadata id="m3-figure">{"name": "s14-05-exr-folio", "source": "figs/S14/s14-05-exr-folio.py", "function": "exr_folio", "labels": ["fig:tdm-exr-folio"], "sha256": "4eb76c8fd226ef0fe91ddbc9777488c85d1303a5d0eb8003bbb363fd0e5e3d86", "sidecar": "0ddc8bf173da6dda6be425827d4a9b8f37f1cbf4babd8dc1100cba92e4b4fa84", "alt": "A graph of the landing distance d in punti, from 0 to 1600, against the square root of h, from 0 to 35, with a grid. Five points at the square root of h = 17.3, 24.5, 28.3, 28.8 and 31.6 and d = 800, 1172, 1328, 1340 and 1500. The two points near 28 nearly touch. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

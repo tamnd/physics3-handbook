@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.36pt" height="174.81pt" viewBox="0 0 270.36 174.81">
-<!-- figure s14-05-exr-stairs from figs/S14/s14-05-exr-stairs.py, function exr_stairs; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-stairs", "source": "figs/S14/s14-05-exr-stairs.py", "function": "exr_stairs", "labels": [], "sha256": "1fa7d6b44fe010842ce3e62b00610162e41ad844ca541073ed905d713030374d", "sidecar": "3b45d7b4ccf3811644c99d638ca27ec8552f181cfe41e22730dad6a464fd5f61", "alt": "A side view of a stair of four steps that go down to the right from a top landing. The steps are numbered 1 to 4 from the top. Dimensions mark the height of a step, 18 cm, and the depth of a step, 25 cm. A ball sits at the right edge of the top landing, with an open arrow above it pointing to the right, marked 1.8 m/s."}</metadata>
+<!-- figure s14-05-exr-stairs from figs/S14/s14-05-exr-stairs.py, function exr_stairs; fig:tdm-exr-stairs -->
+<metadata id="m3-figure">{"name": "s14-05-exr-stairs", "source": "figs/S14/s14-05-exr-stairs.py", "function": "exr_stairs", "labels": ["fig:tdm-exr-stairs"], "sha256": "1fa7d6b44fe010842ce3e62b00610162e41ad844ca541073ed905d713030374d", "sidecar": "3b45d7b4ccf3811644c99d638ca27ec8552f181cfe41e22730dad6a464fd5f61", "alt": "A side view of a stair of four steps that go down to the right from a top landing. The steps are numbered 1 to 4 from the top. Dimensions mark the height of a step, 18 cm, and the depth of a step, 25 cm. A ball sits at the right edge of the top landing, with an open arrow above it pointing to the right, marked 1.8 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

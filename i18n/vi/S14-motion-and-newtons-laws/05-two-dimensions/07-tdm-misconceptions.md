@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai về chuyển động trong hai chiều
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/07-tdm-misconceptions.md
-source_hash: "00000000"
+source_hash: "73f3466d"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,5 +25,5 @@ Một quả bóng ra khỏi một ống cong trên một mặt bàn phẳng, nh�
 :::
 
 ::: misconception mis:tdm-velocity-force (Vận tốc hướng theo hướng của lực)
-"Quả bóng chuyển động về phía trước và xuống dưới, nên có một lực đẩy nó về phía trước và xuống dưới." Ở mép bàn vận tốc của quả bóng nằm ngang, và lực đáng kể duy nhất tác dụng lên nó, trọng lượng của nó, hướng thẳng xuống. Tại sàn vận tốc hướng về phía trước và chúi mạnh xuống dưới, @fig:tdm-landing-velocity, và trọng lượng vẫn hướng thẳng xuống. Lực làm thay đổi vận tốc: nó thêm \qty{9.81}{m/s} theo hướng xuống trong mỗi giây. Nó không quyết định hướng của vận tốc. Chương 6 bàn về mối liên hệ giữa lực và chuyển động.
+"Quả bóng chuyển động về phía trước và xuống dưới, nên có một lực đẩy nó về phía trước và xuống dưới." Ở mép bàn vận tốc của quả bóng nằm ngang, và lực đáng kể duy nhất tác dụng lên nó, trọng lượng của nó, hướng thẳng xuống. Tại sàn vận tốc hướng về phía trước và chúi mạnh xuống dưới, @fig:tdm-landing-velocity của @sec:tdm-horizontal-launch, và trọng lượng vẫn hướng thẳng xuống. Lực làm thay đổi vận tốc: nó thêm \qty{9.81}{m/s} theo hướng xuống trong mỗi giây. Nó không quyết định hướng của vận tốc. Chương 6 bàn về mối liên hệ giữa lực và chuyển động.
 :::

@@ -374,6 +374,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2
         meaning: the height of a fall
+      # S14 Motion and Newton's Laws, chapter 5
+      - scope: S14/05-two-dimensions
+        meaning: height of the table top above the floor, in the lab
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1168,6 +1171,9 @@ symbols:
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: velocity at an instant
+      # S14 Motion and Newton's Laws, chapter 5
+      - scope: S14/05-two-dimensions
+        meaning: 'the size of the vector $\mathbf{v}$, never negative; in a launch, the launch speed'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the second coordinate of a change of coordinates
@@ -1668,9 +1674,34 @@ symbols:
     macro: 'v_y'
     meaning: velocity along the axis y, positive up
     volume: S14
+    local:
+      # S14 Motion and Newton's Laws, chapter 5
+      - scope: S14/05-two-dimensions
+        meaning: 'perpendicular parts of $\mathbf{v}$ along the axes $x$ and $y$, with signs'
   - latex: 'g_\mathrm{M}'
     macro: 'g_\mathrm{M}'
     meaning: acceleration of free fall on the Moon, 1.62 m/s^2
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 5
+  - latex: '\mathbf{v}'
+    macro: '\mathbf{v}'
+    meaning: a vector, here a velocity; bold upright
+    volume: S14
+  - latex: '-\mathbf{v}'
+    macro: '-\mathbf{v}'
+    meaning: 'the vector of the same size as $\mathbf{v}$, in the opposite direction'
+    volume: S14
+  - latex: '\Delta\mathbf{v}'
+    macro: '\Delta\mathbf{v}'
+    meaning: 'change of the velocity, $\mathbf{v}_2 - \mathbf{v}_1$'
+    volume: S14
+  - latex: 'v_x'
+    macro: 'v_x'
+    meaning: 'perpendicular parts of $\mathbf{v}$ along the axes $x$ and $y$, with signs'
+    volume: S14
+  - latex: '\mathbf{v}_\text{BG}'
+    macro: '\mathbf{v}_\text{BG}'
+    meaning: velocity of B relative to G; the letters name the body and the observer
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
@@ -1690,6 +1721,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the rate of a heart at rest
+      # S14 Motion and Newton's Laws, chapter 5
+      - scope: S14/05-two-dimensions
+        meaning: range of a horizontal launch, from the point below the launch point to the landing point
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate

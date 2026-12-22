@@ -96,18 +96,18 @@ Near 1608, by the date that Drake gives, Galileo rolled a ball down a sloping pl
 | difference (percent) | 0 | +3.6 | +1.7 | +0.8 | +2.7 |
 | $d/\sqrt{h}$ ($\sqrt{\text{punti}}$) | 46.2 | 47.8 | 47.0 | 46.6 | 47.4 |
 
-The third row is a check of this book, not Galileo's. If the ramp keeps the same slope, the ball has the same constant acceleration $a$ down it each time, and it starts from rest. By @eq:acc-v2, $v^2 = 2as$, where $s$ is the length along the ramp, and $s$ is proportional to $h$. So $v$ grows as $\sqrt{h}$. The table is the same each time, so the fall time is the same, and by @eq:tdm-range $d$ grows as $\sqrt{h}$ too. From the first row, $d = 800\sqrt{h/300}$ punti.
+The third row is a check of this book, not Galileo's. If the ramp keeps the same slope, the ball has the same constant acceleration $a$ down it each time, and it starts from rest. By @eq:acc-v2, $v^2 = 2as$, where $s$ is the length along the ramp, and $s$ is proportional to $h$. So $v$ grows as $\sqrt{h}$. The table is the same each time, so the fall time is the same, and by @eq:tdm-range $d$ grows as $\sqrt{h}$ too. From the first column, $d = 800\sqrt{h/300}$ punti.
 
-::: example ex:tdm-folio (Galileo's second row)
-Predict $d$ for $h = 600$ punti from the first row, and compare.
+::: example ex:tdm-folio (Galileo's second column)
+Predict $d$ for $h = 600$ punti from the first column, and compare.
 
 Twice the height gives $\sqrt{2}$ times the distance: $800 \times \sqrt{2} = 1131$ punti. The folio gives 1172 punti, 41 punti or 3.6 percent more.
 :::
 
-All five values of $d/\sqrt{h}$ lie within 2 percent of 47.0. So the distances grow as the square root of the height, to about 2 percent. The first row has the smallest ratio, so every prediction from it comes out a little short.
+All five values of $d/\sqrt{h}$ lie within 2 percent of 47.0. So the distances grow as the square root of the height, to about 2 percent. The first column has the smallest ratio, so every prediction from it comes out a little short.
 
 ::: figure fig:tdm-folio {fig=s14-05-folio width=1}
-Galileo's folio 116v redrawn to scale from its numbers, as read by Drake [@drake1973]. The ball leaves a table 828 punti high and lands at the dots. The triangles below the floor are the landing points that $d = 800\sqrt{h/300}$ punti predicts from the first row.
+Galileo's folio 116v redrawn to scale from its numbers, as read by Drake [@drake1973]. The ball leaves a table 828 punti high and lands at the dots. The triangles below the floor are the landing points that $d = 800\sqrt{h/300}$ punti predicts from the first column.
 :::
 
 ::: check chk:tdm-horizontal-launch

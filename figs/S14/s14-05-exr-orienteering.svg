@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.96pt" height="152.12pt" viewBox="0 0 244.96 152.12">
-<!-- figure s14-05-exr-orienteering from figs/S14/s14-05-exr-orienteering.py, function orienteering; no label -->
-<metadata id="m3-figure">{"name": "s14-05-exr-orienteering", "source": "figs/S14/s14-05-exr-orienteering.py", "function": "orienteering", "labels": [], "sha256": "63a25d45e389628cba62e0d531518957d62ed9de57251602e8e0e4ab8c5ddd58", "alt": "A map on squared paper. From a triangle marked start, an arrow goes 6 squares up to a circle marked 1, and is marked 600 m. From there an arrow goes 8 squares to the right to a circle marked 2, marked 800 m. From there an arrow goes 2 squares down to a double circle marked finish, marked 200 m. On the right are a north arrow marked N and a scale bar of one square marked 100 m."}</metadata>
+<!-- figure s14-05-exr-orienteering from figs/S14/s14-05-exr-orienteering.py, function orienteering; fig:tdm-exr-orienteering -->
+<metadata id="m3-figure">{"name": "s14-05-exr-orienteering", "source": "figs/S14/s14-05-exr-orienteering.py", "function": "orienteering", "labels": ["fig:tdm-exr-orienteering"], "sha256": "63a25d45e389628cba62e0d531518957d62ed9de57251602e8e0e4ab8c5ddd58", "alt": "A map on squared paper. From a triangle marked start, an arrow goes 6 squares up to a circle marked 1, and is marked 600 m. From there an arrow goes 8 squares to the right to a circle marked 2, marked 800 m. From there an arrow goes 2 squares down to a double circle marked finish, marked 200 m. On the right are a north arrow marked N and a scale bar of one square marked 100 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
