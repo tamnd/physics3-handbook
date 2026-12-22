@@ -80,7 +80,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-wet-bend
-(a) By @eq:bik-min-radius with $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0.45 \times \const{g} \times \qty{12}{m} = \qty{52.96}{m^2/s^2}$, so $v = \qty{7.28}{m/s}$, and $\qty{7.28}{m/s} \times 3.6 = \qty{26.2}{km/h}$.
+(a) By @eq:bik-min-radius with $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0.45 \times \const{g} \times \qty{12}{m} = \qty{52.96}{m^2/s^2}$, so $v = \qty{7.28}{m/s}$, which is $\qty{26.2}{km/h}$.
 
 (b) At the limit, $\tan\phi = \mu_s = 0.45$ by @eq:bik-lean-limit, so $\phi = 24.2°$.
 

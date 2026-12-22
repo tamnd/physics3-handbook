@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/solutions.md
-source_hash: "32953524"
+source_hash: "415d9e13"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-wet-bend
-(a) Theo @eq:bik-min-radius với $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0{,}45 \times \const{g} \times \qty{12}{m} = \qty{52.96}{m^2/s^2}$, nên $v = \qty{7.28}{m/s}$, và $\qty{7.28}{m/s} \times 3{,}6 = \qty{26.2}{km/h}$.
+(a) Theo @eq:bik-min-radius với $R_\mathrm{min} = \qty{12}{m}$, $v^2 = \mu_s\const{g}R = 0{,}45 \times \const{g} \times \qty{12}{m} = \qty{52.96}{m^2/s^2}$, nên $v = \qty{7.28}{m/s}$, tức là $\qty{26.2}{km/h}$.
 
 (b) Ở giới hạn, $\tan\phi = \mu_s = 0{,}45$ theo @eq:bik-lean-limit, nên $\phi = 24{,}2°$.
 

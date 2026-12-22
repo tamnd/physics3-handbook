@@ -28,7 +28,7 @@ where the second form holds when $\phi_1$ is many times $\phi_0$, because then $
 
 The model has four conditions. The lean is small, the mass is at one point, the bicycle stands still with straight handlebars, and the tyres do not slide. The first condition is weaker than it looks, because the lean does not have to be tiny. At $30°$, $\sin\phi$ is 0.500 and $\phi$ is 0.524 rad, a difference of less than 5 percent.
 
-@eq:bik-fall-time has a surprise in it. The time to fall depends on the start only through a logarithm. A bicycle that starts ten times closer to upright takes only $T_\mathrm{f}\ln 10 = 2.3\,T_\mathrm{f}$ longer to fall. Once the lean is a few times $\phi_0$, it grows by the factor $\mathrm{e}$ in each time $T_\mathrm{f}$. A small lean soon becomes a large one. A still bicycle can never be held upright by luck.
+@eq:bik-fall-time has a surprise in it. The time to fall depends on the start only through a logarithm. A bicycle that starts ten times closer to upright takes only $T_\mathrm{f}\ln 10 = 2.3\,T_\mathrm{f}$ longer to fall. Once the lean is a few times $\phi_0$, it grows by the factor $\mathrm{e}$ in each time $T_\mathrm{f}$. A small lean soon becomes a large one (@fig:bik-fall-time). A still bicycle can never be held upright by luck.
 
 ::: example ex:bik-fall (The fall from a lean of 5°)
 A rider sits still on a bicycle at a red light, with the feet on the pedals. The centre of mass of the rider and the bicycle is $h = \qty{1.1}{m}$ above the ground, a model value. The bicycle leans by $5°$. How long does it take to reach a lean of $30°$, where the rider can no longer save it? How long does it take from a lean of $1°$?
@@ -71,7 +71,7 @@ $$ h\,\ddot\phi = \const{g}\phi - \frac{v^2}{w}\,\delta . $$ {#eq:bik-steer-lean
 
 What does @eq:bik-steer-lean tell the rider? Its first term is the fall of a still bicycle. The second term is the rider's tool. A steer to the side of the lean, $\delta > 0$ when $\phi > 0$, slows the fall or turns it back. The steer that holds a lean $\phi$ fixed, with $\ddot\phi = 0$, is
 $$ \delta = \frac{\const{g}w\phi}{v^2} . $$
-Take a wheelbase of $w = \qty{1.0}{m}$, a model value, and a lean of $5° = \qty{0.0873}{rad}$. At $\qty{2.0}{m/s}$, a slow walk beside the bicycle, the steer is $\const{g} \times \qty{1.0}{m} \times 0.0873/(\qty{2.0}{m/s})^2 = \qty{0.214}{rad}$, or $12.3°$. At $\qty{20}{km/h}$, $\qty{5.56}{m/s}$, it is $\qty{0.0278}{rad}$, or $1.59°$. A fast bicycle needs only small turns of the handlebars to stay up, and a slow one needs large ones. At $v = 0$ no steer helps at all. This is why a still bicycle falls and a moving one need not.
+Take a wheelbase of $w = \qty{1.0}{m}$, a model value, and a lean of $5° = \qty{0.0873}{rad}$. At $\qty{2.0}{m/s}$, a slow walk beside the bicycle, the steer is $\const{g} \times \qty{1.0}{m} \times 0.0873/(\qty{2.0}{m/s})^2 = \qty{0.214}{rad}$, or $12.3°$. At $\qty{20}{km/h}$, $\qty{5.56}{m/s}$, it is $\qty{0.0277}{rad}$, or $1.59°$. A fast bicycle needs only small turns of the handlebars to stay up, and a slow one needs large ones. At $v = 0$ no steer helps at all. This is why a still bicycle falls and a moving one need not.
 
 To bring the bicycle back to upright, the rider steers a little more than this, so that the second term wins. Then the bicycle turns a little to the side of the lean while it comes up. A rider makes such small corrections all the time, mostly without knowing it.
 

@@ -30,7 +30,7 @@ A rider takes a turn of radius $R = \qty{10}{m}$ at $\qty{20}{km/h}$ on a flat r
 
 *Estimate.* $v$ is a little more than $\qty{5}{m/s}$, so $v^2 \approx \qty{30}{m^2/s^2}$, and $\const{g}R \approx \qty{100}{m^2/s^2}$. The tangent is about 0.3, an angle of about $17°$.
 
-*Solution.* $v = \qty{20}{km/h} = \qty{5.56}{m/s}$, so $v^2 = \qty{30.86}{m^2/s^2}$. By @eq:bik-lean,
+*Solution.* $v = \qty{20}{km/h} = \qty{5.5556}{m/s}$, so $v^2 = \qty{30.86}{m^2/s^2}$. By @eq:bik-lean,
 $$ \tan\phi = \frac{\qty{30.86}{m^2/s^2}}{\const{g} \times \qty{10}{m}} = 0.315 , $$
 and $\phi = 17.5°$.
 
@@ -63,7 +63,7 @@ and by @eq:bik-lean-limit the lean is $\arctan 0.8 = 38.7°$. With $\mu_s = 0.4$
 
 ## Countersteering
 
-A bicycle must lean into a turn before it can turn. So a rider on a straight road who wants to go to the left must first make the bicycle lean to the left. How? @sec:bik-balance-by-steering gives the answer: the contacts must move to the right, out from under the centre of mass. So the rider first steers to the right. The bicycle starts a small turn to the right, the contacts run to the right, and the bicycle starts to lean to the left. Then the rider steers to the left, into the turn, and holds the lean that @eq:bik-lean asks for. To turn left, you first steer right. This first steer away from the turn is **countersteering**, and it answers the second Predict question: to the right.
+A bicycle must lean into a turn before it can turn. So a rider on a straight road who wants to go to the left must first make the bicycle lean to the left. How? @sec:bik-balance-by-steering gives the answer: the contacts must move to the right, out from under the centre of mass. So the rider first steers to the right. The bicycle starts a small turn to the right, the contacts run to the right, and the bicycle starts to lean to the left. Then the rider steers to the left, into the turn, and holds the lean that @eq:bik-lean asks for (@fig:bik-countersteer). To turn left, you first steer right. This first steer away from the turn is **countersteering**, and it answers the second Predict question: to the right.
 
 ::: figure fig:bik-countersteer {fig=b1-05-countersteer width=1 interactive=bik-countersteer}
 A turn to the left with countersteering, computed from the model of @eq:bik-steer-lean at $\qty{20}{km/h}$, in four frames. Top: the bicycle seen from above. The dashed line is the first direction of travel, and the steer angles are drawn three times larger than in the model. Bottom: the bicycle seen from behind. (a) Upright, going straight. (b) After $\qty{0.1}{s}$: the rider steers to the right, the contacts run to the right, and the bicycle starts to lean to the left. (c) After $\qty{0.6}{s}$: the rider steers to the left, and the lean grows. (d) After $\qty{2.5}{s}$: nearly the steady turn to the left, with the lean of @eq:bik-lean. In the moving figure you turn the handlebars, and the path and the lean follow.

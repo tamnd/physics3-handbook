@@ -1,7 +1,7 @@
 ---
 title: Rẽ và nghiêng
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/02-bik-turning.md
-source_hash: "93c4d73c"
+source_hash: "ab0c3951"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Người đi xe rẽ trên khúc rẽ bán kính $R = \qty{10}{m}$ với tốc �
 
 *Ước lượng.* $v$ hơn $\qty{5}{m/s}$ một chút, nên $v^2 \approx \qty{30}{m^2/s^2}$, còn $\const{g}R \approx \qty{100}{m^2/s^2}$. Tang vào khoảng 0,3, tức góc chừng $17°$.
 
-*Lời giải.* $v = \qty{20}{km/h} = \qty{5.56}{m/s}$, nên $v^2 = \qty{30.86}{m^2/s^2}$. Theo @eq:bik-lean,
+*Lời giải.* $v = \qty{20}{km/h} = \qty{5.5556}{m/s}$, nên $v^2 = \qty{30.86}{m^2/s^2}$. Theo @eq:bik-lean,
 $$ \tan\phi = \frac{\qty{30.86}{m^2/s^2}}{\const{g} \times \qty{10}{m}} = 0.315 , $$
 và $\phi = 17{,}5°$.
 
@@ -67,7 +67,7 @@ và theo @eq:bik-lean-limit góc nghiêng là $\arctan 0{,}8 = 38{,}7°$. Với 
 
 ## Đánh lái ngược
 
-Xe đạp phải nghiêng vào khúc rẽ rồi mới rẽ được. Vậy người đang đi đường thẳng muốn sang trái thì trước hết phải làm xe nghiêng sang trái. Bằng cách nào? @sec:bik-balance-by-steering đã trả lời: các điểm tiếp xúc phải dịch sang phải, ra khỏi chỗ dưới khối tâm. Nên trước tiên người đi xe lái sang phải. Xe bắt đầu rẽ nhẹ sang phải, các điểm tiếp xúc chạy sang phải, và xe bắt đầu nghiêng sang trái. Rồi người đi xe lái sang trái, vào khúc rẽ, và giữ góc nghiêng mà @eq:bik-lean đòi hỏi. Muốn rẽ trái, trước hết bạn lái sang phải. Cú lái đầu tiên ngược hướng rẽ này là **đánh lái ngược**, và nó trả lời câu hỏi thứ hai của ô Dự đoán: sang phải.
+Xe đạp phải nghiêng vào khúc rẽ rồi mới rẽ được. Vậy người đang đi đường thẳng muốn sang trái thì trước hết phải làm xe nghiêng sang trái. Bằng cách nào? @sec:bik-balance-by-steering đã trả lời: các điểm tiếp xúc phải dịch sang phải, ra khỏi chỗ dưới khối tâm. Nên trước tiên người đi xe lái sang phải. Xe bắt đầu rẽ nhẹ sang phải, các điểm tiếp xúc chạy sang phải, và xe bắt đầu nghiêng sang trái. Rồi người đi xe lái sang trái, vào khúc rẽ, và giữ góc nghiêng mà @eq:bik-lean đòi hỏi (@fig:bik-countersteer). Muốn rẽ trái, trước hết bạn lái sang phải. Cú lái đầu tiên ngược hướng rẽ này là **đánh lái ngược**, và nó trả lời câu hỏi thứ hai của ô Dự đoán: sang phải.
 
 ::: figure fig:bik-countersteer {fig=b1-05-countersteer width=1 interactive=bik-countersteer}
 Lần rẽ trái có đánh lái ngược, tính từ mô hình của @eq:bik-steer-lean ở $\qty{20}{km/h}$, qua bốn khung hình. Hàng trên: xe nhìn từ trên xuống. Đường nét đứt là hướng đi ban đầu, và góc lái được vẽ lớn gấp ba so với mô hình. Hàng dưới: xe nhìn từ phía sau. (a) Xe đứng thẳng, đi thẳng. (b) Sau $\qty{0.1}{s}$: người đi xe lái sang phải, các điểm tiếp xúc chạy sang phải, và xe bắt đầu nghiêng sang trái. (c) Sau $\qty{0.6}{s}$: người đi xe lái sang trái, và góc nghiêng tăng lên. (d) Sau $\qty{2.5}{s}$: gần như đã rẽ đều sang trái, với góc nghiêng của @eq:bik-lean. Trong hình động, bạn xoay tay lái, rồi quỹ đạo và góc nghiêng thay đổi theo.
