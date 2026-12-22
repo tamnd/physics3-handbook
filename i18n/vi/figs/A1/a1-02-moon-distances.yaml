@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-02-moon-distances.py in Vietnamese.
+'Hipparchus, first book': 'Hipparchus, quyển thứ nhất'
+'Hipparchus, second book': 'Hipparchus, quyển thứ hai'
+'Ptolemy': 'Ptolemy'
+'true, 2026 and 2027': 'thật, 2026 và 2027'
+'A horizontal scale of the distance of the Moon in radii of the Earth, from 50 to 90. A shaded band from 55.9 to 63.8 is the range of the true distance over 2026 and 2027 from JPL Horizons, with a dashed line at the mean, 60.27. Above it, three rows: Hipparchus, first book, a bar from 71 to 83; Hipparchus, second book, a bar from 62 to 72 and two thirds with a dot at the mean, 67 and one third; and Ptolemy, a dot at 59. Ptolemy and the second book of Hipparchus overlap the true range; the first book lies beyond it.': 'Một thang nằm ngang của khoảng cách tới Mặt Trăng tính bằng bán kính Trái Đất, từ 50 đến 90. Một dải tô màu từ 55,9 đến 63,8 là khoảng biến thiên của khoảng cách thật trong năm 2026 và 2027 theo JPL Horizons, với một đường đứt nét ở giá trị trung bình, 60,27. Phía trên có ba hàng: Hipparchus, quyển thứ nhất, một thanh từ 71 đến 83; Hipparchus, quyển thứ hai, một thanh từ 62 đến 72 và hai phần ba, với một chấm ở giá trị trung bình, 67 và một phần ba; và Ptolemy, một chấm ở 59. Ptolemy và quyển thứ hai của Hipparchus chồng lên khoảng thật; quyển thứ nhất nằm ngoài nó.'

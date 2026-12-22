@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-02-moonrise.py in Vietnamese.
+'day of January 2027': 'ngày trong tháng 1 năm 2027'
+'new Moon': 'trăng non'
+'full Moon': 'trăng tròn'
+'32 min a day': '32 phút mỗi ngày'
+'71 min a day': '71 phút mỗi ngày'
+'29 January: no moonrise': 'ngày 29/1: không có trăng mọc'
+'A graph of the clock time of moonrise in Hanoi, from 0 to 24 hours, for each day of January 2027. The dots climb from 00:47 on 1 January to 23:34 on 28 January; 29 January has no moonrise, and the dots start again near midnight, at 00:29 on 30 January. A dashed straight line climbs 50.5 minutes a day, the mean delay. The dots climb slowly around 13 January, only 32 minutes a day, five days after the new Moon of 8 January, and fast around 22 January, 71 minutes a day, at the full Moon.': 'Đồ thị giờ trăng mọc ở Hà Nội, từ 0 đến 24 giờ, cho mỗi ngày của tháng 1 năm 2027. Các chấm đi lên từ 00:47 ngày 1 tháng 1 đến 23:34 ngày 28 tháng 1; ngày 29 tháng 1 không có trăng mọc, và các chấm bắt đầu lại gần nửa đêm, lúc 00:29 ngày 30 tháng 1. Một đường thẳng nét đứt đi lên 50,5 phút mỗi ngày, độ trễ trung bình. Các chấm đi lên chậm quanh ngày 13 tháng 1, chỉ 32 phút mỗi ngày, năm ngày sau trăng non ngày 8 tháng 1, và đi lên nhanh quanh ngày 22 tháng 1, 71 phút mỗi ngày, lúc trăng tròn.'

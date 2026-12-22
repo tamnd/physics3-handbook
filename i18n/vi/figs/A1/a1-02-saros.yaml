@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-02-saros.py in Vietnamese.
+'synodic': 'tháng giao hội'
+'draconic': 'tháng giao điểm'
+'anomalistic': 'tháng cận điểm'
+'days': 'ngày'
+'0.22 d': '0,22 d'
+'Three rows of tick marks on a line of time from 6520 to 6650 days, one row each for the synodic, the draconic and the anomalistic month, with a mark at the end of each whole number of months. Near 6585 days the marks of 223 synodic, 242 draconic and 239 anomalistic months fall at the same place, while the other marks do not line up. Below, the half day from 6585.25 to 6585.60 days is enlarged: the three marks fall at 6585.321, 6585.357 and 6585.537 days, within 0.22 day of one another.': 'Ba hàng vạch trên một trục thời gian từ 6520 đến 6650 ngày, mỗi hàng cho một loại tháng: tháng giao hội, tháng giao điểm và tháng cận điểm, với một vạch ở cuối mỗi số nguyên tháng. Gần 6585 ngày, các vạch của 223 tháng giao hội, 242 tháng giao điểm và 239 tháng cận điểm rơi vào cùng một chỗ, còn các vạch khác không thẳng hàng. Bên dưới, nửa ngày từ 6585,25 đến 6585,60 ngày được phóng to: ba vạch rơi vào 6585,321, 6585,357 và 6585,537 ngày, cách nhau không quá 0,22 ngày.'

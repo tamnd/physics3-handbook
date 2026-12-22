@@ -297,3 +297,43 @@ func TestStarsMatchTheExtract(t *testing.T) {
 		t.Errorf("the extract has %d stars, stars.go %d", i, len(Stars))
 	}
 }
+
+// The phase of the Moon agrees with JPL Horizons (data/A1/horizons-moon, every 6 hours of 2026 and 2027): the
+// elongation within 0.5 degree and the lit fraction within 0.005, the errors that the series of the Almanac allows.
+// The phase angle and the elongation add to nearly 180 degrees, and the lit fraction is (1 + cos phase)/2.
+func TestMoonPhaseAgainstHorizons(t *testing.T) {
+	f, err := os.Open(filepath.Join(dataDir, "A1/horizons-moon/extract/moon-sun.csv"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer f.Close()
+	n := 0
+	var worstE, worstK float64
+	sc := bufio.NewScanner(f)
+	for sc.Scan() {
+		c := strings.Split(sc.Text(), ",")
+		if len(c) != 12 || c[0] != "year" {
+			continue
+		}
+		var v [4]float64
+		for i, k := range []int{1, 9, 10, 11} {
+			if v[i], err = strconv.ParseFloat(c[k], 64); err != nil {
+				t.Fatal(err)
+			}
+		}
+		e, ph, k := MoonPhase(Time(v[0]))
+		worstE = math.Max(worstE, math.Abs(e-v[2]))
+		worstK = math.Max(worstK, math.Abs(k-v[1]/100))
+		if math.Abs(e-v[2]) > 0.5 || math.Abs(k-v[1]/100) > 0.005 {
+			t.Errorf("JD %.2f: elongation %.3f, lit %.4f; Horizons %.3f, %.4f", v[0], e, k, v[2], v[1]/100)
+		}
+		if math.Abs(e+ph-180) > 0.2 || math.Abs(k-(1+math.Cos(ph*deg))/2) > 1e-12 {
+			t.Errorf("JD %.2f: elongation %.3f and phase angle %.3f", v[0], e, ph)
+		}
+		n++
+	}
+	if n != 2921 {
+		t.Fatalf("%d rows of Horizons for 2026 and 2027, want 2921", n)
+	}
+	t.Logf("largest differences from Horizons: elongation %.3f degree, lit fraction %.4f", worstE, worstK)
+}

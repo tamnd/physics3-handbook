@@ -2813,6 +2813,46 @@ entries:
     home: A1
     source: university textbooks
     note: the slow turn of the axis of the Earth and of the equinoxes; tiến động is the word of mechanics
+  - en: phase of the Moon
+    vi: pha của Mặt Trăng
+    home: A1
+    source: university textbooks
+    note: tuần trăng is the everyday word for the phases over a month
+  - en: sidereal month
+    vi: tháng thiên văn
+    home: A1
+    source: university textbooks
+    note: the month relative to the stars
+  - en: synodic month
+    vi: tháng giao hội
+    home: A1
+    source: university textbooks
+    note: the month from new Moon to new Moon; tháng âm lịch in the calendar
+  - en: umbra
+    vi: bóng tối
+    home: A1
+    source: university textbooks
+  - en: penumbra
+    vi: bóng nửa tối
+    home: A1
+    source: university textbooks
+  - en: lunar eclipse
+    vi: nguyệt thực
+    home: A1
+    source: university textbooks
+  - en: solar eclipse
+    vi: nhật thực
+    home: A1
+    source: university textbooks
+  - en: saros
+    vi: chu kì saros
+    home: A1
+    source: university textbooks
+  - en: angular size
+    vi: kích thước góc
+    home: A1
+    source: university textbooks
+    note: the angle that a body covers seen from a point
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính

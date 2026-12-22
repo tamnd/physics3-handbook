@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-02-llr.py in Vietnamese.
+'Earth': 'Trái Đất'
+'Moon': 'Mặt Trăng'
+'telescope': 'kính thiên văn'
+'pulse out': 'xung đi'
+'pulse back': 'xung về'
+'round trip 2.564 s': 'đi và về 2,564 s'
+'corner reflector': 'gương phản xạ góc'
+'not to scale': 'không theo tỉ lệ'
+'At the left, the edge of the Earth with a telescope; at the right, the Moon with a corner reflector on the side that faces the Earth. A laser pulse goes from the telescope to the reflector and comes back along the same line; the round trip takes 2.564 seconds at the mean distance. An inset below shows a section of the corner reflector: two mirrors at right angles. A ray that comes in bounces off one mirror, then the other, and goes back parallel to the way it came. The drawing is not to scale.': 'Bên trái là mép Trái Đất với một kính thiên văn; bên phải là Mặt Trăng với một gương phản xạ góc ở mặt hướng về Trái Đất. Một xung laser đi từ kính thiên văn tới gương phản xạ và quay về theo cùng đường đó; chuyến đi và về mất 2,564 giây ở khoảng cách trung bình. Một hình nhỏ bên dưới cho thấy một mặt cắt của gương phản xạ góc: hai gương vuông góc với nhau. Một tia tới phản xạ trên gương này, rồi trên gương kia, và đi ngược lại song song với đường nó tới. Hình vẽ không theo tỉ lệ.'

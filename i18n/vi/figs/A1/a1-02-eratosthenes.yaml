@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-02-eratosthenes.py in Vietnamese.
+'centre of the Earth': 'tâm Trái Đất'
+'parallel rays of the Sun': 'các tia song song của Mặt Trời'
+'shadow': 'bóng'
+'Syene': 'Syene'
+'no shadow': 'không có bóng'
+'Alexandria': 'Alexandria'
+'$s = 5000$ stadia': '$s = 5000$ stadia'
+'not to scale': 'không theo tỉ lệ'
+'A cut through the Earth, a large circle, with its centre marked. Parallel vertical rays of the Sun come down from above. At the top of the circle stands the pointer of Syene; one ray runs straight down along it, so it casts no shadow. To the left, further north, stands the pointer of Alexandria, tilted with the curve of the Earth. The ray that grazes its top reaches the ground beyond its foot, so it casts a short shadow, and the ray makes the angle delta theta with the pointer. Dashed lines from the centre of the Earth through the two cities meet at the same angle delta theta. The arc of the surface between the cities is s. The values are delta theta = 7.2 degrees and s = 5000 stadia. The drawing is not to scale.': 'Một mặt cắt qua Trái Đất, một đường tròn lớn, có đánh dấu tâm. Các tia song song thẳng đứng của Mặt Trời chiếu từ trên xuống. Ở đỉnh đường tròn là cây kim của Syene; một tia chạy thẳng xuống dọc theo nó, nên nó không có bóng. Bên trái, xa hơn về phía bắc, là cây kim của Alexandria, nghiêng theo độ cong của Trái Đất. Tia sượt qua đỉnh của nó chạm đất ở bên kia chân kim, nên nó có một cái bóng ngắn, và tia tạo với cây kim góc delta theta. Các đường nét đứt từ tâm Trái Đất qua hai thành phố gặp nhau dưới cùng góc delta theta. Cung của mặt đất giữa hai thành phố là s. Các giá trị là delta theta = 7,2 độ và s = 5000 stadia. Hình vẽ không theo tỉ lệ.'

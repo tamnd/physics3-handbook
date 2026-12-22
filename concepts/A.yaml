@@ -136,57 +136,67 @@
 - id: lunar-phase
   term:
     en: phase of the Moon
+    vi: pha của Mặt Trăng
   forms:
     en: [phases of the Moon]
-  home: A1/02-earth-moon-and-sun
+    vi: [các pha của Mặt Trăng]
+  home: A1/02-earth-moon-and-sun/02-ems-phases
   prerequisites: []
 - id: sidereal-month
   term:
     en: sidereal month
-  home: A1/02-earth-moon-and-sun
+    vi: tháng thiên văn
+  home: A1/02-earth-moon-and-sun/02-ems-phases
   prerequisites: [orbit]
 - id: synodic-month
   term:
     en: synodic month
-  home: A1/02-earth-moon-and-sun
+    vi: tháng giao hội
+  home: A1/02-earth-moon-and-sun/02-ems-phases
   prerequisites: [sidereal-month, lunar-phase]
 - id: umbra
   term:
     en: umbra
+    vi: bóng tối
   forms:
     en: [umbrae]
-  home: A1/02-earth-moon-and-sun
+  home: A1/02-earth-moon-and-sun/03-ems-eclipses
   prerequisites: []
 - id: penumbra
   term:
     en: penumbra
+    vi: bóng nửa tối
   forms:
     en: [penumbrae]
-  home: A1/02-earth-moon-and-sun
+  home: A1/02-earth-moon-and-sun/03-ems-eclipses
   prerequisites: [umbra]
 - id: lunar-eclipse
   term:
     en: lunar eclipse
+    vi: nguyệt thực
   forms:
-    en: [lunar eclipses]
-  home: A1/02-earth-moon-and-sun
+    en: [lunar eclipses, eclipse of the Moon, eclipses of the Moon]
+  home: A1/02-earth-moon-and-sun/03-ems-eclipses
   prerequisites: [umbra, penumbra]
 - id: solar-eclipse
   term:
     en: solar eclipse
+    vi: nhật thực
   forms:
-    en: [solar eclipses]
-  home: A1/02-earth-moon-and-sun
+    en: [solar eclipses, eclipse of the Sun, eclipses of the Sun]
+  home: A1/02-earth-moon-and-sun/03-ems-eclipses
   prerequisites: [umbra, penumbra]
 - id: saros
   term:
     en: saros
-  home: A1/02-earth-moon-and-sun
+    vi: chu kì saros
+  home: A1/02-earth-moon-and-sun/03-ems-eclipses
   prerequisites: [lunar-eclipse, solar-eclipse]
 - id: angular-size
   term:
     en: angular size
-  home: A1/02-earth-moon-and-sun
+    vi: kích thước góc
+  home: A1/02-earth-moon-and-sun/03-ems-eclipses
   prerequisites: []
 - id: retrograde-motion
   term:
