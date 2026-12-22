@@ -1,0 +1,13 @@
+# The labels of figs/A1/a1-04-ladder.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'full Moon': 'trăng tròn'
+'Venus': 'Sao Kim'
+'Jupiter': 'Sao Mộc'
+'Sirius': 'Sirius'
+'Vega': 'Vega'
+'Polaris': 'Polaris'
+'faintest stars to the eye': 'sao mờ nhất mắt thấy'
+'Pluto': 'Sao Diêm Vương'
+'faintest JWST galaxies': 'thiên hà mờ nhất của JWST'
+'fainter': 'mờ hơn'
+'A vertical scale of apparent magnitude, from minus 27 at the top to 32 at the bottom; fainter is down. Marked on it, from the top: the Sun, minus 26.7; the full Moon, minus 12.9; Venus, minus 4.6; Jupiter, minus 2.6; Sirius, minus 1.5; Vega, 0.0; Polaris, 2.0; the faintest stars to the eye, about 6; Pluto, 14.5; and the faintest galaxies seen by JWST, about 31.': 'Một thang dọc của cấp sao biểu kiến, từ âm 27 ở trên cùng đến 32 ở dưới cùng; càng xuống càng mờ. Trên thang đánh dấu, từ trên xuống: Mặt Trời, âm 26,7; trăng tròn, âm 12,9; Sao Kim, âm 4,6; Sao Mộc, âm 2,6; Sirius, âm 1,5; Vega, 0,0; Polaris, 2,0; các sao mờ nhất mắt thấy được, chừng 6; Sao Diêm Vương, 14,5; và các thiên hà mờ nhất mà JWST thấy, chừng 31.'

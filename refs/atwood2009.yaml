@@ -1,0 +1,12 @@
+key: atwood2009
+type: article
+authors: [W. B. Atwood, Fermi LAT Collaboration]
+title: "The Large Area Telescope on the Fermi Gamma-ray Space Telescope Mission"
+journal: The Astrophysical Journal
+volume: 697
+year: 2009
+pages: "1071-1102"
+doi: 10.1088/0004-637X/697/2/1071
+url: https://arxiv.org/abs/0902.1089
+open: true
+note: The gamma-ray telescope of Fermi, which turns each photon from below 20 MeV to more than 300 GeV into a pair of an electron and a positron and tracks them; it orbits at about 565 km.

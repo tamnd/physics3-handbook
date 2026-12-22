@@ -18,6 +18,12 @@ hyperfine transition frequency of caesium-133: tần số chuyển tiếp siêu 
 voltage across the coil of a Kibble balance: hiệu điện thế giữa hai đầu cuộn dây của cân Kibble
 speed of the coil of a Kibble balance: tốc độ của cuộn dây của cân Kibble
 magnetic flux density: cảm ứng từ
+sampling rate: tần số lấy mẫu
+sampling interval: chu kì lấy mẫu
+amplitude of the acceleration of a swing: biên độ gia tốc của dao động
+angular frequency of a swing: tần số góc của dao động
+RMS noise of an accelerometer: giá trị hiệu dụng của nhiễu cảm biến gia tốc
+half-width of a peak time set by the noise: nửa độ rộng của thời điểm đỉnh do nhiễu
 
 # M1 Mechanics
 
@@ -477,6 +483,56 @@ horizontal parallax of the Moon: thị sai chân trời của Mặt Trăng
 horizontal parallax of the Sun: thị sai chân trời của Mặt Trời
 range of the tide from the Moon: biên độ thủy triều do Mặt Trăng
 range of the tide from the Sun: biên độ thủy triều do Mặt Trời
+sidereal period of a planet: chu kì thiên văn của một hành tinh
+synodic period of a planet: chu kì giao hội của một hành tinh
+radius or semi-major axis of the orbit of a planet: bán kính hoặc bán trục lớn của quỹ đạo một hành tinh
+radius of the orbit of the Earth: bán kính quỹ đạo của Trái Đất
+greatest elongation of an inner planet: ly giác cực đại của một hành tinh trong
+angle at the Sun between the Earth and an outer planet: góc tại Mặt Trời giữa Trái Đất và một hành tinh ngoài
+time from opposition to quadrature: thời gian từ xung đối đến vị trí vuông góc
+difference of the ecliptic longitudes of a planet and the Sun: hiệu hoàng kinh của một hành tinh và Mặt Trời
+# A1 chapter 4, sections 03 and 04 (part B)
+diameter of the aperture: đường kính của khẩu độ
+magnitude of a star: cấp sao của một ngôi sao
+focal length of the objective: tiêu cự của vật kính
+focal length of the eyepiece: tiêu cự của thị kính
+magnification of a telescope: độ phóng đại của kính thiên văn
+width of a slit: bề rộng của khe
+angle of a star from the axis of the telescope: góc của một ngôi sao so với trục của kính thiên văn
+variable of the Airy pattern, pi D sin(theta)/lambda: biến của ảnh nhiễu xạ Airy, pi D sin(theta)/lambda
+angle in units of lambda/D, D sin(theta)/lambda: góc tính theo đơn vị lambda/D, D sin(theta)/lambda
+Bessel function of order one: hàm Bessel bậc một
+intensity in the image of a star: cường độ trong ảnh của một ngôi sao
+intensity at the centre of the image of a star: cường độ tại tâm ảnh của một ngôi sao
+Rayleigh limit: giới hạn Rayleigh
+width of the image of a star in seeing: bề rộng ảnh của một ngôi sao do độ nhòe khí quyển
+Fried parameter: tham số Fried
+baseline of an interferometer: đường đáy của giao thoa kế
+# A1 chapter 4, lab (part D)
+airmass: khối khí quyển
+angle from the zenith: góc tính từ thiên đỉnh
+dimming by the air per airmass, in magnitudes: độ mờ đi do không khí trên một khối khí quyển, tính bằng cấp sao
+magnitude in the band V above the air: cấp sao trong dải V phía trên không khí
+illuminance: độ rọi
+
+# A1 chapter 4, index and sections 01 and 02 (part A)
+
+flux, the power on a unit area: thông lượng bức xạ, công suất trên một đơn vị diện tích
+luminosity: độ trưng
+distance from a point source: khoảng cách tới một nguồn điểm
+apparent magnitude in the band X: cấp sao biểu kiến trong dải X
+apparent magnitude of the first star in the band X: cấp sao biểu kiến của ngôi sao thứ nhất trong dải X
+apparent magnitude of the second star in the band X: cấp sao biểu kiến của ngôi sao thứ hai trong dải X
+apparent magnitude in the band V: cấp sao biểu kiến trong dải V
+apparent magnitude of the first star in the band V: cấp sao biểu kiến của ngôi sao thứ nhất trong dải V
+apparent magnitude of the second star in the band V: cấp sao biểu kiến của ngôi sao thứ hai trong dải V
+apparent magnitude in the band B: cấp sao biểu kiến trong dải B
+number of stars: số ngôi sao
+half angle of a cone of light: nửa góc ở đỉnh của một nón ánh sáng
+length of a source of light: chiều dài của một nguồn sáng
+# A1 chapter 4, section 05 (part C)
+mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
+mass attenuation coefficient: hệ số suy giảm khối lượng
 
 # B1 Physics of Everyday Things
 
@@ -487,6 +543,21 @@ unit vector along the spin axis: vectơ đơn vị dọc theo trục quay
 unit vector along the velocity: vectơ đơn vị dọc theo vận tốc
 spin parameter: tham số quay
 slope of a dimensionless law: hệ số tỉ lệ không thứ nguyên
+step length of a run: bước chạy
+step frequency of a run: tần số bước chạy
+contact length of a step: độ dài tiếp xúc của một bước
+rest length of the leg: chiều dài nghỉ của chân
+length of the leg: chiều dài của chân
+weight of the runner: trọng lượng của người chạy
+amplitude of the motion on the leg: biên độ của chuyển động trên chân
+leg stiffness of a runner: độ cứng của chân người chạy
+vertical stiffness of a runner: độ cứng thẳng đứng của người chạy
+work of one kilogram of jump muscle: công của một kilôgam cơ nhảy
+fraction of the body mass in the jump muscles: phần khối lượng cơ thể ở các cơ nhảy
+half angle of an arched body: nửa góc của một cơ thể uốn cong
+gap from the top of the arc to the centre of mass: khoảng từ đỉnh cung tới khối tâm
+reading of the phone along y: số đọc của điện thoại theo trục y
+still reading of the phone: số đọc đứng yên của điện thoại
 
 # Q1 Modern Physics
 frequency of light or of a mode: tần số của ánh sáng hoặc của một mode
