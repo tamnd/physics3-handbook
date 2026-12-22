@@ -30,6 +30,22 @@ title: Solutions
 3. At the same Froude number $v \propto \sqrt{gL}$, so the speed changes by the factor $\sqrt{0.38} = 0.62$.
 :::
 
+::: answer chk:bdy-keeping-warm
+1. Convection, radiation and evaporation. When the air and the walls are warmer than the skin, only evaporation still takes heat away.
+2. A fan raises $h_\mathrm{c}$. At $\qty{25}{°C}$ the skin is warmer than the air, so the fan makes the flow of heat out of the body larger. At $\qty{40}{°C}$ the air is warmer than the skin, so the fan makes the flow of heat into the body larger; it helps only if it makes more sweat evaporate than the heat it brings in.
+3. No. Light and dark skin both have the emissivity $0.98 \pm 0.01$ in the infrared [@steketee1973].
+4. Each kilogram of water takes its latent heat only when it turns into vapour. Water that drips off leaves as a liquid at about the temperature of the skin, and it takes almost no heat with it.
+5. Water fills the spaces between the fibres in place of still air, and water conducts heat far better than still air. So $R_\mathrm{cl}$ falls, and by @eq:bdy-clothes the heat flow grows. The water that evaporates from the shirt also takes heat.
+:::
+
+::: answer chk:bdy-heart-and-breath
+1. $\unit{Pa} \cdot \unit{m^3/s} = \unit{N/m^2} \cdot \unit{m^3/s} = \unit{N m/s} = \unit{J/s} = \unit{W}$.
+2. $Q = 60 \times \qty{80}{mL/min} = \qty{4.8}{L/min}$.
+3. The work done on the blood when the volume changes by $\mathrm{d}V$ is $-p\,\mathrm{d}V$. Around the closed loop the work of the filling and of the ejection add to the area inside the loop, and the parts at a fixed volume do no work.
+4. Each fuel needs a different volume of oxygen for each joule that it sets free. Burning fat gives $\qty{19.73}{kJ}$ for each litre, burning carbohydrate $\qty{21.12}{kJ}$, by the formula of Weir [@weir1949].
+5. By the factor 2, if the fuel and so $e_{\mathrm{O_2}}$ stay the same (@eq:bdy-oxygen-power).
+:::
+
 ## Problems
 
 ::: answer exr:bdy-egg-butter
@@ -118,4 +134,60 @@ title: Solutions
 
 ::: hint exr:bdy-pendulum-angle
 (a) At the angle $\theta$ the hip is lower than at the top by $L(1 - \cos\theta)$. (b) Write the second law along the leg, toward the foot. The part of gravity along the leg is $mg\cos\theta$, the leg pushes out with the force $N$, and the mass needs the centripetal acceleration $v^2/L$ toward the foot. (c) Put (a) into (b). The left side grows and the right side falls as $\theta$ grows. (d) $\cos 20^\circ = 0.940$; the limit is $0$ where $\cos\theta_0 = 2/3$.
+:::
+
+::: answer exr:bdy-heat-store
+(a) $\qty{9.30}{K/h}$. (b) $\qty{12.9}{min}$. (c) $\qty{25.8}{min}$. (d) See the solution.
+:::
+
+::: solution exr:bdy-heat-store
+(a) All the heat is stored: $P_\mathrm{store} = \qty{633}{W}$ by @eq:bdy-heat-balance. The temperature rises at $\qty{633}{W}/(\qty{70}{kg} \times \qty{3500}{J/(kg K)}) = \qty{2.584e-3}{K/s}$, which is $\qty{9.30}{K/h}$. (b) $t = \qty{2}{K}/(\qty{9.30}{K/h}) = \qty{0.215}{h} = \qty{12.9}{min}$. (c) Now $\qty{316.5}{W}$ is stored, the rate is $\qty{4.65}{K/h}$, and the time doubles to $\qty{25.8}{min}$. (d) As the skin warms above the air at $\qty{35}{°C}$, convection and radiation start to take heat away, so the real times are longer. But the heat is made in the muscles of the legs, and they warm before the rest of the body, so the legs reach a given rise sooner than the model says. A rise of $\qty{2}{K}$ in the core is a serious strain, which is why a ride in humid heat is dangerous.
+:::
+
+::: answer exr:bdy-wind-chill-face
+(a) $\qty{-30.5}{°C}$. (b) About $\qty{51}{km/h}$. (c) The formula holds only at or below $\qty{0}{°C}$. (d) No.
+:::
+
+::: solution exr:bdy-wind-chill-face
+(a) $u^{0.16} = 20^{0.16} = 1.615$, so @eq:bdy-wind-chill gives $13.12 - 12.43 - 18.36 - 12.81 = -30.5$, a wind chill of $\qty{-30.5}{°C}$. (b) With $\theta = -5$, $-15 = 13.12 - 3.108 - (11.37 + 1.983)\,u^{0.16}$, so $u^{0.16} = 25.01/13.35 = 1.873$ and $u = 1.873^{1/0.16} = 50.5$. The wind must blow at about $\qty{51}{km/h}$. (c) The weather services give the formula for $T_\mathrm{a} \le \qty{0}{°C}$ only [@eccc2023windchill]. It is a fit for the cold, and it does not hold outside that range. (d) No. The wind makes the bottle cool faster, but heat flows only from the warmer body to the colder air, so the bottle cools toward $\qty{-20}{°C}$ and not below it. The wind chill is not the temperature of anything.
+:::
+
+::: answer exr:bdy-sitting-cold
+(a) About 5.6 clo. (b) $\qty{65.9}{W}$. (c) About $\qty{120}{W}$; the walker opens the coat or takes off a layer.
+:::
+
+::: solution exr:bdy-sitting-cold
+(a) At 1 MET, $P_\mathrm{m} = \qty{81.3}{W}$, and the dry heat flow is $0.76 \times \qty{81.3}{W} = \qty{61.8}{W}$. By @eq:bdy-clothes, the whole resistance is $\qty{1.85}{m^2} \times \qty{33}{K}/\qty{61.8}{W} = \qty{0.988}{m^2 K/W}$. The air takes $1/(\qty{7.9}{W/(m^2 K)}) = \qty{0.127}{m^2 K/W}$, so $R_\mathrm{cl} = \qty{0.861}{m^2 K/W}$, which is $0.861/0.155 = 5.6$ clo. This is a thick suit for the polar cold, which is why people who sit still in the cold freeze in normal clothes. (b) $h_\mathrm{c} = 10.3 \times 1.1^{0.6} = \qty{10.9}{W/(m^2 K)}$, so $h_\mathrm{c} + h_\mathrm{r} = \qty{15.4}{W/(m^2 K)}$, and the air takes $\qty{0.065}{m^2 K/W}$. The dry heat flow is $\qty{1.85}{m^2} \times \qty{33}{K}/(\qty{0.926}{m^2 K/W}) = \qty{65.9}{W}$. The clothes set most of the resistance, so the wind changes little. (c) The walk makes $P_\mathrm{m} = 3.0 \times \qty{1.162}{W/kg} \times \qty{70}{kg} = \qty{244.0}{W}$. A walk on the level does almost no work on the outside, so nearly all of it is heat. Evaporation takes $0.24 \times \qty{244.0}{W} = \qty{58.6}{W}$, and $\qty{244.0}{W} - \qty{65.9}{W} - \qty{58.6}{W} = \qty{119.6}{W}$ is left. The body must sweat more or store it and warm up. A walker opens the coat or takes off a layer, which lowers $R_\mathrm{cl}$.
+:::
+
+::: answer exr:bdy-radiation-error
+(a) $T_\mathrm{s}^4 - T_\mathrm{w}^4 = (T_\mathrm{s}^2 - T_\mathrm{w}^2)(T_\mathrm{s}^2 + T_\mathrm{w}^2)$. (b) $4.7 \times 10^{-4}$, or 0.05 percent. (c) 1.8 percent; $\qty{324}{W/m^2}$. (d) About $\qty{60}{K}$.
+:::
+
+::: hint exr:bdy-radiation-error
+(a) Factor the difference of the fourth powers twice: $T_\mathrm{s}^2 - T_\mathrm{w}^2 = 2\delta \cdot 2T$ and $T_\mathrm{s}^2 + T_\mathrm{w}^2 = 2T^2 + 2\delta^2$. (b) The relative error is $\delta^2/T^2$, with $T = \qty{299.65}{K}$ and $\delta = \qty{6.5}{K}$. (c) Now $T = \qty{269.65}{K}$ and $\delta = \qty{36.5}{K}$; use @eq:bdy-radiation for one square metre, with $T_\mathrm{w} = \qty{233.15}{K}$. (d) Solve $\delta/T = 0.1$; the difference is $2\delta$.
+:::
+
+::: answer exr:bdy-heart-exercise
+(a) $\qty{90}{mL}$; $\qty{15.3}{L/min}$. (b) $\qty{1.44}{J}$; $\qty{4.08}{W}$. (c) $\qty{3.74}{W}$, 8 percent less than (b). (d) $0.0034$, about a third of a percent.
+:::
+
+::: solution exr:bdy-heart-exercise
+(a) $V_\mathrm{s} = \qty{150}{mL} - \qty{60}{mL} = \qty{90}{mL}$, and by @eq:bdy-cardiac-output $Q = 170 \times \qty{90}{mL/min} = \qty{15.3}{L/min}$. (b) The ejection path lies under two straight lines: from $\qty{150}{mL}$ to $\qty{120}{mL}$ the mean pressure is $\qty{120}{mmHg}$, and from $\qty{120}{mL}$ to $\qty{60}{mL}$ it is $\qty{135}{mmHg}$. The area under it is $120 \times 30 + 135 \times 60 = 11\,700$ in $\unit{mmHg} \cdot \unit{mL}$. Under the filling path it is $10 \times 90 = 900$. The parts at a fixed volume add no area, so the loop has $10\,800$ in $\unit{mmHg} \cdot \unit{mL}$, which is $10\,800 \times \qty{133.322}{Pa} \times \qty{1e-6}{m^3} = \qty{1.44}{J}$. The power is $\qty{1.44}{J} \times 170/\qty{60}{s} = \qty{4.08}{W}$. (c) $\Delta p = 110 \times \qty{133.322}{Pa} = \qty{14.67}{kPa}$ and $Q = \qty{15.3e-3}{m^3}/\qty{60}{s} = \qty{2.55e-4}{m^3/s}$, so $P = \qty{3.74}{W}$. This is 8 percent less than the area gives, because the heart pushes the blood out at pressures above the mean, as in @sec:bdy-heart-and-breath. (d) $\qty{4.08}{W}/\qty{1200}{W} = 0.0034$. Even in a race the heart uses a small part of the power of the body as work on the blood.
+:::
+
+::: answer exr:bdy-lab-height
+(a) $\qty{54.9}{W}$, $\qty{323}{W}$, $0.170$. (b) $0.97$. (c) $0.97 \pm 0.06$. (d) No difference can be seen.
+:::
+
+::: hint exr:bdy-lab-height
+(a) Use @eq:bdy-step-net with the slope $\qty{7.025}{W}$ for each beat a minute of the lab. (b) Divide by $\eta_\mathrm{net} = 0.1746$ of the lab. (c) Write the ratio as $(h_\mathrm{low}/h_\mathrm{high}) \times (f_\mathrm{high} - f_\mathrm{rest})/(f_\mathrm{low} - f_\mathrm{rest})$, with $f_\mathrm{high} = 124$ and $f_\mathrm{low} = 114$ per minute. The slope, and with it the MET values and $f_\mathrm{walk}$, has gone. The two rates after stepping give $2/46$ and $2/56$. The rate at rest is in both differences, so do not add its two parts in squares: move it by 2 per minute in both at once, which gives $2 \times (1/46 - 1/56)$. Add the three parts in squares. (d) Compare the distance of the ratio from 1 with its uncertainty.
+:::
+
+::: answer exr:bdy-lecture-hall
+(a) About $\qty{49}{MJ}$. (b) About $\qty{34}{K}$. (c) Fresh air from the ventilation carries it out, the walls, the floor and the seats take it up, and a part leaves as water vapour.
+:::
+
+::: solution exr:bdy-lecture-hall
+(a) By @eq:bdy-met each student makes $\qty{1.162}{W/kg} \times \qty{65}{kg} = \qty{75.5}{W}$, and the 120 students make $\qty{9.06}{kW}$. In $\qty{5400}{s}$ this is $\qty{48.9}{MJ}$. (b) The air has the mass $\qty{1200}{m^3} \times \qty{1.2}{kg/m^3} = \qty{1440}{kg}$, and it would warm by $\qty{48.9}{MJ}/(\qty{1440}{kg} \times \qty{1.0}{kJ/(kg K)}) = \qty{34}{K}$. (c) The ventilation replaces the warm air with fresh air. The walls, the floor and the seats have a far larger heat capacity than the air, and they take up heat. About a quarter of the heat of the students leaves by evaporation (@sec:bdy-keeping-warm), and it goes into the water vapour of the air, not into its temperature. So the answer of (b) is an upper value, and it shows why a full hall needs its ventilation.
 :::

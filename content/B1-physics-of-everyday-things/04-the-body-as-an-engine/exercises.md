@@ -65,3 +65,51 @@ In @der:bdy-walk-limit the condition $v^2/L \le g$ is applied at the top of the 
 ::: figure fig:bdy-exr-pendulum-angle {fig=b1-04-exr-pendulum-angle width=0.75}
 The largest value of $v_0^2/(gL)$ at the top of the arc for which a point mass on a stiff leg stays on the circle over the whole step, against the angle $\theta_0$ of the leg at the end of the step. The dashed line is $\mathrm{Fr} = 0.5$.
 :::
+
+## Keeping warm
+
+::: exercise exr:bdy-heat-store (A ride with no sweat) {level=2 kind=computation}
+The cyclist of @ex:bdy-cyclist-sweat makes $\qty{633}{W}$ of heat at $\qty{35}{°C}$, with no loss by convection or radiation. The mass is $\qty{70}{kg}$, and the specific heat capacity of the body is $\qty{3.5}{kJ/(kg K)}$, a model value. Take the temperature to be the same in the whole body. (a) The air is so humid that no sweat evaporates. At what rate does the temperature of the body rise, in kelvins per hour? (b) How long does it take to rise by $\qty{2}{K}$? (c) Evaporation now takes half of the heat. Find the time again. @fig:bdy-exr-heat-store draws both cases. (d) Which condition of the model makes the answers too short or too long?
+:::
+
+::: figure fig:bdy-exr-heat-store {fig=b1-04-exr-heat-store width=0.75}
+The rise of the temperature of a model cyclist who makes $\qty{633}{W}$ of heat, against the time, for a body of $\qty{70}{kg}$ with the model value $\qty{3.5}{kJ/(kg K)}$. The steeper line has no evaporation; the other has half of the heat taken by evaporation. The dashed line is a rise of $\qty{2}{K}$.
+:::
+
+::: exercise exr:bdy-wind-chill-face (A cold wind on the face) {level=1 kind=computation}
+(a) Find the wind chill of @eq:bdy-wind-chill at $\qty{-20}{°C}$ and a wind of $\qty{20}{km/h}$. (b) The air is at $\qty{-5}{°C}$. At what wind speed does the wind chill reach $\qty{-15}{°C}$? (c) Why does the formula give no value at $\qty{5}{°C}$? (d) A bottle of water stands in the wind of (a). Can it cool below $\qty{-20}{°C}$?
+:::
+
+::: exercise exr:bdy-sitting-cold (Sitting still in the cold) {level=2 kind=computation}
+A person of $\qty{70}{kg}$ with a skin area of $\qty{1.85}{m^2}$ sits at rest, at 1 MET, outdoors in still air at $\qty{0}{°C}$, with the skin at $\qty{33}{°C}$. Take 24 percent of the heat to leave by evaporation, as in @sec:bdy-keeping-warm, and $h_\mathrm{c} + h_\mathrm{r} = \qty{7.9}{W/(m^2 K)}$ in still air. (a) How many clo must the clothes have for a steady state? (b) In these clothes the person walks at $\qty{4.0}{km/h}$, 3.0 MET (@fig:bdy-met-chart). The walk makes a wind of $\qty{1.1}{m/s}$ on the body. Find the dry heat flow through the clothes now, with $h_\mathrm{c}$ from the manikin formula. (c) Take again 24 percent of the heat by evaporation. How much heat must the body lose in some other way, or store? What does a walker in warm clothes do?
+:::
+
+::: exercise exr:bdy-radiation-error (How good is the straight line?) {level=3 kind=derivation}
+@eq:bdy-radiation-linear replaces $T_\mathrm{s}^4 - T_\mathrm{w}^4$ by $4T^3(T_\mathrm{s} - T_\mathrm{w})$, with $T$ the mean of the two temperatures. (a) Write $T_\mathrm{s} = T + \delta$ and $T_\mathrm{w} = T - \delta$, and show that the exact difference is $4T^3(T_\mathrm{s} - T_\mathrm{w})\,(1 + \delta^2/T^2)$. (b) Find the relative error of the straight line for skin at $\qty{33}{°C}$ and walls at $\qty{20}{°C}$. (c) On a clear winter night, a person looks up at a sky that radiates like a black body at $\qty{-40}{°C}$, a model value. Find the relative error for skin at $\qty{33}{°C}$, and the net radiation of a square metre of skin that faces the sky, with $\varepsilon = 0.98$. (d) For what difference of temperature is the error 1 percent, near $T = \qty{300}{K}$?
+:::
+
+## The heart and the breath
+
+::: exercise exr:bdy-heart-exercise (The heart in a race) {level=2 kind=computation}
+@fig:bdy-exr-pv-loop shows a model loop of the left heart of an athlete in hard exercise. The heart fills from $\qty{60}{mL}$ to $\qty{150}{mL}$ while the pressure rises from 8 to $\qty{12}{mmHg}$, squeezes at a fixed volume to $\qty{90}{mmHg}$, pushes out the blood while the pressure rises to $\qty{150}{mmHg}$ at $\qty{120}{mL}$ and falls to $\qty{120}{mmHg}$ at $\qty{60}{mL}$, and relaxes at a fixed volume. The heart beats 170 times a minute. All values are model values. (a) Find the stroke volume and the cardiac output. (b) Find the work of one beat from the area of the loop, and the power of the left heart. (c) Find the power by @eq:bdy-heart-power with a mean arterial pressure of $\qty{110}{mmHg}$, a model value, and compare. (d) What fraction is the power of (b) of a metabolic power of $\qty{1.2}{kW}$?
+:::
+
+::: figure fig:bdy-exr-pv-loop {fig=b1-04-exr-pv-loop width=0.75}
+A model loop of the pressure $p$ in the left heart against its volume $V$ for one beat of an athlete in hard exercise. The corners are at $(\qty{60}{mL}, \qty{8}{mmHg})$, $(\qty{150}{mL}, \qty{12}{mmHg})$, $(\qty{150}{mL}, \qty{90}{mmHg})$, $(\qty{120}{mL}, \qty{150}{mmHg})$ and $(\qty{60}{mL}, \qty{120}{mmHg})$, joined by straight lines. The values are model values.
+:::
+
+## The lab
+
+::: exercise exr:bdy-lab-height (A lower step) {level=3 kind=data}
+The model person of @lab:bdy-step-test, of $\qty{70}{kg}$, repeats the stepping on a step of $\qty{0.20}{m}$, with the same 72 climbs in $\qty{180}{s}$. The simulated heart rate after the stepping is 114 per minute; the rates at rest and after the walk are those of the sample record, 68 and 112 per minute. (a) Find $P_\mathrm{mech}$, $P_\mathrm{net}$ and $\eta_\mathrm{net}$ with @eq:bdy-step-net. @fig:bdy-exr-lab-cal shows the calibration line and both steps. (b) Find the ratio of $\eta_\mathrm{net}$ on the low step to $\eta_\mathrm{net}$ on the step of $\qty{0.25}{m}$ of the lab. (c) The MET values have errors of 10 percent, but these errors are the same for both steps. Show that they cancel in the ratio, and find the uncertainty of the ratio from heart rates with errors of 2 per minute. Remember that the rate at rest enters both efficiencies. (d) Does the efficiency depend on the height of the step, within the errors?
+:::
+
+::: figure fig:bdy-exr-lab-cal {fig=b1-04-exr-lab-cal width=0.75}
+The calibration of the step lab for the model person of $\qty{70}{kg}$: the metabolic power against the heart rate, a straight line through rest, $\qty{81.3}{W}$ at 68 per minute, and the brisk walk, $\qty{390.4}{W}$ at 112 per minute. The hollow dots are the stepping on a step of $\qty{0.25}{m}$, at 124 per minute, and on a step of $\qty{0.20}{m}$, at 114 per minute. The heart rates are simulated, not measured.
+:::
+
+## The body as a heater
+
+::: exercise exr:bdy-lecture-hall (A hall full of heaters) {level=1 kind=estimation}
+A lecture hall of $\qty{15}{m} \times \qty{20}{m} \times \qty{4}{m}$ holds 120 students of $\qty{65}{kg}$, who sit for $\qty{90}{min}$ at about 1.0 MET. The air has a density of $\qty{1.2}{kg/m^3}$ and a specific heat capacity of $\qty{1.0}{kJ/(kg K)}$. (a) Find the heat that the students give off in the lecture. (b) If all of it went into the air of the hall, by how much would the air warm? (c) The air of a real hall warms by a few kelvins at most. Where does the rest of the heat go?
+:::

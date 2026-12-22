@@ -32,7 +32,7 @@ Skin radiates in the infrared like a nearly black body. Its emissivity does not 
 $$ P_\mathrm{rad} = \varepsilon \const{sigma} A_\mathrm{r} \left( T_\mathrm{s}^4 - T_\mathrm{w}^4 \right) , $$ {#eq:bdy-radiation}
 where $T_\mathrm{w}$ is the temperature of the walls, both temperatures are in kelvins, and $A_\mathrm{r}$ is the radiating area. The formula assumes walls that are large and nearly black in the infrared, which holds for most rooms.
 
-For skin at $\qty{33}{°C} = \qty{306.15}{K}$ and walls at $\qty{20}{°C} = \qty{293.15}{K}$, each square metre of radiating skin loses $0.98 \times \const{sigma} \times (306.15^4 - 293.15^4)\ \unit{K^4} = \qty{77.8}{W/m^2}$. That is as much as the convection of still air, so radiation matters at rest.
+For skin at $\qty{33}{°C} = \qty{306.15}{K}$ and walls at $\qty{20}{°C} = \qty{293.15}{K}$, each square metre of radiating skin loses $0.98 \times \const{sigma} \times (306.15^4 - 293.15^4)\ \unit{K^4} = \qty{77.8}{W/m^2}$. That is more than the convection in still air, $\qty{3.4}{W/(m^2 K)} \times \qty{13}{K} = \qty{44.2}{W/m^2}$, so radiation matters at rest.
 
 When $T_\mathrm{s}$ and $T_\mathrm{w}$ differ by a few kelvins only, we can write the radiation in the same form as the convection, $P_\mathrm{rad} = h_\mathrm{r} A_\mathrm{r} (T_\mathrm{s} - T_\mathrm{w})$, with the radiative coefficient
 $$ h_\mathrm{r} = 4 \varepsilon \const{sigma} T^3 , $$ {#eq:bdy-radiation-linear}
@@ -85,7 +85,7 @@ if all the sweat evaporates.
 The evaporation rate $\dot m_\mathrm{sw}$ needed in a steady state against the air temperature $T_\mathrm{a}$, by @eq:bdy-sweat with $L_\mathrm{v} = \qty{2.42}{MJ/kg}$. The model has the skin at $\qty{35}{°C}$ and the walls at the temperature of the air. At rest, $\qty{81.3}{W}$ in still air with $h_\mathrm{c} + h_\mathrm{r} = \qty{7.9}{W/(m^2 K)}$: sweat is needed above $\qty{29.4}{°C}$. The cyclist, $\qty{633}{W}$ of heat in a wind of $\qty{5}{m/s}$ with $h_\mathrm{c} + h_\mathrm{r} = \qty{31.6}{W/(m^2 K)}$: sweat is needed above $\qty{24.2}{°C}$, and $\qty{1.38}{kg/h}$ at $\qty{40}{°C}$. Both curves are model values.
 :::
 
-Evaporation also needs dry enough air. Water leaves the skin only while the water vapour in the air has a lower pressure than the saturation vapour pressure at the temperature of the skin. That pressure is $\qty{5.04}{kPa}$ at $\qty{33}{°C}$ and $\qty{5.63}{kPa}$ at $\qty{35}{°C}$ [@lemmon2026]. Saturated air at $\qty{36}{°C}$ has a vapour pressure of $\qty{5.95}{kPa}$, so air at $\qty{36}{°C}$ with a relative humidity above $5.04/5.95 = 0.85$ takes no water from skin at $\qty{33}{°C}$. This is case (d) of @fig:bdy-heat-balance: in hot and humid air the sweat drips and does not cool.
+Evaporation also needs dry enough air. Water leaves the skin only while the water vapour in the air has a lower pressure than the saturation vapour pressure at the temperature of the skin. That pressure is $\qty{5.04}{kPa}$ at $\qty{33}{°C}$ and $\qty{5.63}{kPa}$ at $\qty{35}{°C}$ [@lemmon2026]. Saturated air at $\qty{36}{°C}$ has a vapour pressure of $\qty{5.95}{kPa}$, so air at $\qty{36}{°C}$ with a relative humidity above $5.04/5.95 = 0.85$ takes no water from skin at $\qty{33}{°C}$. The saturation vapour pressure rises with the temperature, so at $\qty{37}{°C}$, as in case (d) of @fig:bdy-heat-balance, a smaller relative humidity is enough. In hot and humid air the sweat drips and does not cool.
 
 ## Clothes
 
@@ -110,7 +110,7 @@ A person with skin area $\qty{1.85}{m^2}$ walks in air at $\qty{-5}{°C}$ agains
 $$ R_\mathrm{cl} + \frac{1}{h_\mathrm{c} + h_\mathrm{r}} = \frac{A (T_\mathrm{s} - T_\mathrm{a})}{P} = \frac{\qty{1.85}{m^2} \times \qty{38}{K}}{\qty{200}{W}} = \qty{0.3515}{m^2 K/W} . $$
 So $R_\mathrm{cl} = \qty{0.3515}{m^2 K/W} - \qty{0.0497}{m^2 K/W} = \qty{0.3018}{m^2 K/W}$, or $0.3018/0.155 = 1.95$ clo.
 
-*Check.* The air resistance is a sixth of the whole, so the clothes do most of the work. The manikin formula was measured indoors; outdoors it is a model. The answer, about 2 clo, is twice the insulation of the clothes that define the clo.
+*Check.* The air resistance is about a seventh of the whole, so the clothes do most of the work. The manikin formula was measured indoors; outdoors it is a model. The answer, about 2 clo, is twice the insulation of the clothes that define the clo.
 :::
 
 ## Wind chill
