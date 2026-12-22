@@ -1543,6 +1543,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the step between samples'
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the spacing of the kicks of a comb'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2372,6 +2375,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the emissivity of the skin
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the width of a narrow pulse'
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -2659,6 +2665,9 @@ symbols:
         meaning: the correlation coefficient of two readings
       - scope: E1/06-current
         meaning: the resistivity
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the density of charge'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -2811,6 +2820,9 @@ symbols:
         meaning: the impulse of the ground force over the push
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
+        meaning: 'the impulse of a kick'
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
         meaning: 'the impulse of a kick'
   - latex: 'R'
     macro: 'R'
@@ -4185,4 +4197,21 @@ symbols:
   - latex: 'F_k'
     macro: 'F_k'
     meaning: 'the discrete transform of $N$ samples'
+    volume: F4
+  # F4 chapter 4, The Dirac delta
+  - latex: '\delta(x)'
+    macro: '\delta(x)'
+    meaning: 'the Dirac delta'
+    volume: F4
+  - latex: '\delta_\varepsilon'
+    macro: '\delta_\varepsilon'
+    meaning: 'a narrow pulse of the area $1$ and the width $\varepsilon$'
+    volume: F4
+  - latex: '\Theta(x)'
+    macro: '\Theta(x)'
+    meaning: 'the step function'
+    volume: F4
+  - latex: '\delta^3(\mathbf{r})'
+    macro: '\delta^3(\mathbf{r})'
+    meaning: 'the delta in three dimensions'
     volume: F4

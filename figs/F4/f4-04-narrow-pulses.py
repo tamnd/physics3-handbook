@@ -1,7 +1,7 @@
 """F4, Chapter 4, fig:dlt-narrow-pulses. Gaussian pulses of area 1 grow taller and narrower as their width shrinks.
 
 (a) The Gaussian delta_eps(x) = exp(-x^2/2 eps^2)/(eps sqrt(2 pi)) of eq:dlt-families for eps = 1, 0.5, 0.25 and
-0.125 (series1 to series4), with the peaks 0.399, 0.798, 1.596 and 3.191 (asserted), against x from -3 to 3. (b)
+0.125 (series1 to series4), with the peaks 0.399, 0.798, 1.596 and 3.192 (asserted), against x from -3 to 3. (b)
 Their running areas from -infinity to x, the smooth steps (1 + erf(x/(eps sqrt 2)))/2; the trapezoid sum of each
 pulse over the window agrees with 1 to 1e-6 (asserted for eps <= 0.5; eps = 1 loses 0.0027 beyond |x| = 3).
 """
@@ -17,7 +17,7 @@ from phb.figlib import physics as ph
 EPS = (1.0, 0.5, 0.25, 0.125)
 X = np.linspace(-3, 3, 6001)
 PEAKS = [round(1 / (e * math.sqrt(2 * math.pi)), 3) for e in EPS]
-assert PEAKS == [0.399, 0.798, 1.596, 3.191]
+assert PEAKS == [0.399, 0.798, 1.596, 3.192]
 for e in EPS[1:]:
     assert abs(running(X, pulse(X, e))[-1] - 1) < 1e-6
 
