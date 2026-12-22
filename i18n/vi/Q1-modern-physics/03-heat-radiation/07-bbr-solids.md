@@ -1,7 +1,7 @@
 ---
 title: "Lượng tử trong chất rắn: nhiệt dung của Einstein"
 source: content/Q1-modern-physics/03-heat-radiation/07-bbr-solids.md
-source_hash: "661cd2ff"
+source_hash: "48730841"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Einstein đã làm như vậy với điểm này. Bảng của ông cho $T/\Thet
 Một điểm xác định $\Theta_\mathrm{E}$, nhưng mười một điểm kia kiểm tra mô hình. Một phép khớp bình phương tối thiểu với cả mười hai điểm, với trọng số bằng nhau, cho $\Theta_\mathrm{E} = \qty{1296}{K}$, $\nu_\mathrm{E} = \qty{2.700e13}{Hz}$, và căn quân phương của phần dư là $\qty{0.50}{J/(mol.K)}$, @fig:bbr-einstein-solid. Đường cong ứng với $\qty{1325}{K}$ gần nó ở mọi chỗ. Mô hình tốt: một con số mô tả một nhiệt dung thay đổi theo thừa số 7.
 
 ::: figure fig:bbr-einstein-solid {fig=q1-03-einstein-solid width=1 interactive=einstein-solid}
-Nhiệt dung của kim cương do Weber đo, như Einstein đã in [@weber1875; @einstein1907], với @eq:bbr-einstein cho giá trị bình phương tối thiểu $\Theta_\mathrm{E} = \qty{1296}{K}$ (liền) và cho giá trị $\qty{1325}{K}$ của Einstein (đứt). Phải: các phần dư so với đường liền. Chúng không ngẫu nhiên: chúng giảm từ $+0{,}68$ đến $-0{,}51$ giữa $\qty{222.4}{K}$ và $\qty{413}{K}$ rồi tăng trở lại, và điểm tại $\qty{879.7}{K}$ nằm xa các điểm khác. Trong bản động, bạn đặt nhiệt độ bằng một thanh trượt, các mức của nhiều dao động tử được lấp đầy, và một điểm trên đường cong đi theo dữ liệu.
+Nhiệt dung của kim cương do Weber đo, như Einstein đã in [@weber1875; @einstein1907], với @eq:bbr-einstein cho giá trị bình phương tối thiểu $\Theta_\mathrm{E} = \qty{1296}{K}$ (liền) và cho giá trị $\qty{1325}{K}$ của Einstein (đứt). Phải: các phần dư so với đường liền. Chúng không ngẫu nhiên: chúng giảm từ $+0{,}68$ đến $-0{,}51$ giữa $\qty{222.4}{K}$ và $\qty{413}{K}$ rồi tăng trở lại, và điểm tại $\qty{879.7}{K}$ nằm xa các điểm khác. Trong bản động, bạn đặt $\Theta_\mathrm{E}$ từ $\qty{1000}{K}$ đến $\qty{1600}{K}$ rồi theo dõi đường cong, các phần dư và tổng bình phương của chúng.
 :::
 
 Các phần dư có một quy luật, và một quy luật cho biết nhiều hơn độ lớn của chúng. Phép khớp cho độ bất định chuẩn hình thức $\qty{15}{K}$, nhưng con số đó giả thiết tản mát ngẫu nhiên quanh một mô hình đúng, và các phần dư cho thấy hình dạng của đường cong không đúng trong chi tiết. Điểm tại $\qty{879.7}{K}$ cao hơn đường cong $\qty{1.25}{J/(mol.K)}$, trong khi các điểm lân cận tại $\qty{520}{K}$ và $\qty{1079.7}{K}$ cách nó trong phạm vi $\qty{0.4}{J/(mol.K)}$; có lẽ đó là một phép đo kém. Không có điểm này, phép khớp cho $\Theta_\mathrm{E} = \qty{1302}{K}$. Các điểm ở nhiệt độ thấp nhất nằm trên đường cong, và điểm thấp nhất, tại $\qty{222.4}{K}$, cao hơn nó 27 phần trăm. Ở đó mô hình sai, và phần sau cho biết vì sao.

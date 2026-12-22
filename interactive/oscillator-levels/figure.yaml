@@ -1,0 +1,58 @@
+# Q1, chapter 3, fig:bbr-levels. The levels of one oscillator of frequency nu at the temperature T, for the ratio
+# y = h nu/(k_B T) that the reader sets. Each bar is the Boltzmann probability (1 - e^-y) e^-ny of the level n h nu,
+# the dashed line is the mean energy h nu/(e^y - 1), and the graph on the right gives the mean energy in units of
+# k_B T, y/(e^y - 1). The start value y = 1 is the left panel of the still picture figs/Q1/q1-03-levels.py; y = 3 is
+# its right panel.
+inputs:
+  - key: y
+    label:
+      en: "<var>hν</var>/(<var>k</var><sub>B</sub><var>T</var>)"
+      vi: "<var>hν</var>/(<var>k</var><sub>B</sub><var>T</var>)"
+    min: 0.2
+    max: 5
+    step: 0.01
+    start: 1
+readout:
+  - key: p0
+    label:
+      en: "Probability of the lowest level"
+      vi: "Xác suất của mức thấp nhất"
+    unit: ""
+    digits: 3
+  - key: ehv
+    label:
+      en: "Mean energy in units of <var>hν</var>"
+      vi: "Năng lượng trung bình theo đơn vị <var>hν</var>"
+    unit: ""
+    digits: 3
+  - key: ekt
+    label:
+      en: "Mean energy in units of <var>k</var><sub>B</sub><var>T</var>"
+      vi: "Năng lượng trung bình theo đơn vị <var>k</var><sub>B</sub><var>T</var>"
+    unit: ""
+    digits: 3
+say:
+  classical:
+    en: "The step is small next to the thermal energy. Many levels are filled, and the mean energy is near the classical value."
+    vi: "Bước năng lượng nhỏ so với năng lượng nhiệt. Nhiều mức có hạt, và năng lượng trung bình gần giá trị cổ điển."
+  between:
+    en: "The mean energy is {ekt} of the classical value. The higher levels fill less and less."
+    vi: "Năng lượng trung bình bằng {ekt} lần giá trị cổ điển. Các mức cao càng ít được chiếm."
+  frozen:
+    en: "The step is large. The lowest level has the probability {p0}, and the mean energy is almost zero."
+    vi: "Bước năng lượng lớn. Mức thấp nhất có xác suất {p0}, và năng lượng trung bình gần bằng không."
+checks:
+  # p0 = 1 - e^-y, p1 = p0 e^-y, the mean energy 1/(e^y - 1) in units of h nu and y/(e^y - 1) in units of k_B T,
+  # computed in Python with math.expm1; y = 1 and y = 3 are the two panels of the still picture
+  - in: {}
+    out: {p0: 0.6321205588285577, p1: 0.23254415793482963, ehv: 0.5819767068693263, ekt: 0.5819767068693263,
+          say: between}
+  - in: {y: 3}
+    out: {p0: 0.950212931632136, p1: 0.04730831619119759, ehv: 0.05239569649125595, ekt: 0.15718708947376786,
+          say: frozen}
+  - in: {y: 5}
+    out: {p0: 0.9932620530009145, p1: 0.006692547069322982, ehv: 0.006783654906304231, ekt: 0.03391827453152116,
+          say: frozen}
+  - in: {y: 0.2}
+    out: {p0: 0.18126924692201815, p1: 0.14841070704234255, ehv: 4.516655566126994, ekt: 0.9033311132253989,
+          say: classical}
