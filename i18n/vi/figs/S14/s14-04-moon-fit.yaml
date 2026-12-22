@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-04-moon-fit.py in Vietnamese.
+'Earth': 'Trái Đất'
+'1.6 m of the report': '1,6 m của báo cáo'
+'Apollo 15': 'Apollo 15'
+'A graph of the height fallen h in metres, from 0 to 1.8, against the time t in seconds, from 0 to 1.5. A steep curve marked Earth rises from the origin and reaches 1.8 m before 0.7 s. A solid curve marked 1.57 m/s squared rises slowly and passes through a filled point at 1.20 s and 1.13 m, which has error bars in both directions. A dashed curve marked 1.62 m/s squared lies close to it and passes through the error bars. An open point at 1.20 s and 1.6 m lies well above both curves.': 'Đồ thị của độ cao đã rơi h tính bằng mét, từ 0 đến 1,8, theo thời gian t tính bằng giây, từ 0 đến 1,5. Một đường cong dốc ghi Trái Đất đi lên từ gốc tọa độ và đạt 1,8 m trước 0,7 s. Một đường cong liền ghi 1,57 m/s bình phương đi lên chậm và qua một điểm đặc ở 1,20 s và 1,13 m, có thanh sai số theo cả hai phương. Một đường cong nét đứt ghi 1,62 m/s bình phương nằm sát nó và đi qua các thanh sai số. Một điểm rỗng ở 1,20 s và 1,6 m nằm cao hơn hẳn cả hai đường cong.'

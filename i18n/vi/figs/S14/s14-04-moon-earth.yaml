@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-04-moon-earth.py in Vietnamese.
+'Earth': 'Trái Đất'
+'Moon': 'Mặt Trăng'
+'Two graphs side by side with the same scales: the height y in metres, from 0 to 1.2, against the time t in seconds, from 0 to 1.3. Each shows a ball every 0.1 s, starting at 1.13 m. (a) On the Earth the balls drop fast and the ball lands at 0.480 s, after five images. (b) On the Moon the balls drop slowly and the ball lands at 1.18 s, after twelve images.': 'Hai đồ thị cạnh nhau với cùng thang đo: độ cao y tính bằng mét, từ 0 đến 1,2, theo thời gian t tính bằng giây, từ 0 đến 1,3. Mỗi đồ thị cho thấy một quả bóng sau mỗi 0,1 s, bắt đầu ở 1,13 m. (a) Trên Trái Đất các quả bóng rơi nhanh và quả bóng chạm đất ở 0,480 s, sau năm hình. (b) Trên Mặt Trăng các quả bóng rơi chậm và quả bóng chạm đất ở 1,18 s, sau mười hai hình.'

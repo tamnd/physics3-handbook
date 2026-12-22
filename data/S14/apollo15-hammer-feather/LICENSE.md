@@ -1,0 +1,5 @@
+# Licence of the data
+
+- The video clip a15v_1672206.mpg is NASA television from the Moon of 2 August 1971, digitized by Kipp Teague for the Apollo 15 Video Library of the Apollo Lunar Surface Journal. The Video Library says: "The video clips are in the public domain. Credits to those who did the digitization would be appreciated." The repository does not hold the clip. `fetch.py` downloads it to a cache outside the repository and checks its SHA-256.
+- The values in `extract/drop.csv` are facts (a count of frames, a frame rate, a length, a height and masses) that the Apollo Lunar Surface Journal gives in its chapter "The Hammer and the Feather". The corrected transcript and commentary of the Journal are copyright 1996 Eric M. Jones, all rights reserved: the repository holds only these facts and short quotes in `fetch.py` that find them on the page, and the book cites the Journal each time, as CITATION.md says.
+- The processing in `fetch.py` is under the code licence of this repository (LICENSE-CODE).

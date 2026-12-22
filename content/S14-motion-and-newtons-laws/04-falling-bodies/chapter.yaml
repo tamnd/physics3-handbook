@@ -1,0 +1,7 @@
+title: Free fall
+budget: 36
+concepts: [free-fall-s14, acceleration-of-free-fall]
+figures: [s14-04-opening, s14-04-predict, s14-04-tied-stones, s14-04-ramp-steeper, s14-04-drop-graphs, s14-04-strobe-ruler, s14-04-odd-gaps, s14-04-well, s14-04-throw, s14-04-throw-graphs, s14-04-max-height, s14-04-feather-coin, s14-04-paper, s14-04-apollo-drop, s14-04-moon-fit, s14-04-moon-earth, s14-04-lab-setup, s14-04-lab-graph, s14-04-mis-force, s14-04-exr-strobe, s14-04-exr-drips, s14-04-exr-balcony, s14-04-exr-video, s14-04-exr-two-balls, s14-04-exr-lab-second, s14-04-exr-ruler]
+sims: []
+data: [galileo-1638-ramp, apollo15-hammer-feather]
+sources: [galilei1914, moritz2000, trowbridge1981, jones1996, williams2024, cramer1993, phyphox-acoustic-stopwatch, ling2016]
