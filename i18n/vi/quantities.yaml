@@ -651,6 +651,8 @@ standard deviation of the residuals of a fit: độ lệch chuẩn của các ph
 thermodynamic temperature: nhiệt độ nhiệt động lực học
 Celsius temperature: nhiệt độ Celsius
 pressure: áp suất
+heat: nhiệt lượng
+internal energy: nội năng
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin

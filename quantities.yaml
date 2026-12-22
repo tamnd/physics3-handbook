@@ -4492,6 +4492,16 @@
   dim: T
   unit: s
   home: T1
+- symbol: Q
+  name: heat
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: U
+  name: internal energy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
 
 # T1 chapter 1, Temperature
 - symbol: X
