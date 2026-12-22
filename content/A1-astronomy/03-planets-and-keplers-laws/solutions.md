@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:kep-au
 1. Venus is nearer than the Sun, so its shift between two observers is larger, and it is measured against the face of the Sun, which the observers both see. Timing the transit turns the shift into minutes, and Kepler's ratio $a/a_\oplus$ turns the shift into the solar parallax.
-2. $B/a_\oplus = \qty{8000}{km}/\qty{1.496e8}{km} = 5.35 \times 10^{-5}$ radians, or $\qty{11.0}{″}$. By @eq:kep-transit-shift, $\delta = 2.61 \times \qty{11.0}{″} = \qty{28.8}{″}$.
+2. $B/a_\oplus = \qty{8000}{km}/\qty{1.496e8}{km} = 5.35 \times 10^{-5}$ radians, or $\qty{11.04}{″}$. By @eq:kep-transit-shift, $\delta = 2.61 \times \qty{11.04}{″} = \qty{28.8}{″}$.
 3. The pulse goes there and back, so the distance is the distance light covers in 5.00 minutes, $\qty{300}{s}$. Light crosses $\qty{1}{au}$ in $\qty{499.0}{s}$, so Venus is $300/499.0 = \qty{0.601}{au}$ away.
 4. No. Since 2012 the astronomical unit is exactly $\qty{149597870700}{m}$ by definition. What is measured, more precisely each year, is the distance of each planet in metres.
 :::

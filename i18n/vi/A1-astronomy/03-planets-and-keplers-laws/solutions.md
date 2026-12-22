@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/03-planets-and-keplers-laws/solutions.md
-source_hash: "87dd3160"
+source_hash: "f68ab8c5"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:kep-au
 1. Sao Kim ở gần hơn Mặt Trời, nên độ dịch của nó giữa hai người quan sát lớn hơn, và nó được đo trên nền đĩa Mặt Trời, mà cả hai người quan sát đều thấy. Việc đo thời gian của lần đi qua biến độ dịch thành các phút, và tỉ số $a/a_\oplus$ của Kepler biến độ dịch thành thị sai Mặt Trời.
-2. $B/a_\oplus = \qty{8000}{km}/\qty{1.496e8}{km} = 5{,}35 \times 10^{-5}$ radian, tức $\qty{11.0}{″}$. Theo @eq:kep-transit-shift, $\delta = 2{,}61 \times \qty{11.0}{″} = \qty{28.8}{″}$.
+2. $B/a_\oplus = \qty{8000}{km}/\qty{1.496e8}{km} = 5{,}35 \times 10^{-5}$ radian, tức $\qty{11.04}{″}$. Theo @eq:kep-transit-shift, $\delta = 2{,}61 \times \qty{11.04}{″} = \qty{28.8}{″}$.
 3. Xung đi tới đó rồi quay về, nên khoảng cách là quãng đường ánh sáng đi trong 5,00 phút, $\qty{300}{s}$. Ánh sáng đi hết $\qty{1}{au}$ trong $\qty{499.0}{s}$, nên Sao Kim cách $300/499{,}0 = \qty{0.601}{au}$.
 4. Không. Từ năm 2012 đơn vị thiên văn đúng bằng $\qty{149597870700}{m}$ theo định nghĩa. Điều được đo, mỗi năm một chính xác hơn, là khoảng cách đến từng hành tinh tính bằng mét.
 :::

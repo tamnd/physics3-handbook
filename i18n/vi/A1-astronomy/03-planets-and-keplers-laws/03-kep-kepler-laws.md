@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler trên bầu trời
 source: content/A1-astronomy/03-planets-and-keplers-laws/03-kep-kepler-laws.md
-source_hash: "25c0a715"
+source_hash: "7868e61a"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Các định luật Kepler, cùng nơi chúng được phát biểu trong M1:
 2. Đường nối Mặt Trời với một hành tinh quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau (M1, @law:kepler-second).
 3. Bình phương của chu kì tỉ lệ với lập phương của bán trục lớn, với cùng một hằng số cho mọi hành tinh (M1, @law:kepler-third-circular). Với lực hấp dẫn của Newton, hằng số đó là $4\pi^2/G(M + m)$, @eq:kepler-third-law.
 
-@fig:kepler-three-laws của M1 vẽ mỗi định luật một hình. Kepler tìm ra hai định luật đầu vào năm 1609 [@kepler1609] và định luật thứ ba vào năm 1619 [@kepler1619], chỉ từ số liệu; Newton giải thích chúng vào năm 1687. Bài thực hành @lab:mars-orbit của M1 làm lại công việc của Kepler với các vị trí của Sao Hỏa từ JPL Horizons, và một bạn đọc có bảng tính có thể tìm ra elip trong một buổi tối.
+@fig:kepler-three-laws của M1 vẽ mỗi định luật một hình. Kepler tìm ra hai định luật đầu vào năm 1609 [@kepler1609] và định luật thứ ba vào năm 1619 [@kepler1619], chỉ từ số liệu; Newton giải thích chúng vào năm 1687. Trong M1, @lab:mars-orbit làm lại công việc của Kepler với các vị trí của Sao Hỏa từ JPL Horizons, và một bạn đọc có bảng tính có thể tìm ra elip trong một buổi tối.
 
 Quỹ đạo của các hành tinh gần như là các đường tròn. Tâm sai $e$ của một elip là khoảng cách từ tâm đến một tiêu điểm chia cho bán trục lớn $a$. Nó bằng 0,0167 với Trái Đất, 0,093 với Sao Hỏa và 0,206 với Sao Thủy, lớn nhất trong các hành tinh. Một elip có $e = 0{,}093$ vẽ bằng bút chì trông như một đường tròn: trục ngắn của nó chỉ ngắn hơn trục dài $1 - \sqrt{1 - e^2} = 0{,}4$ phần trăm. Điều nhìn thấy được là Mặt Trời lệch khỏi tâm một đoạn $ae$. Khoảng cách từ hành tinh đến Mặt Trời chạy từ $a(1 - e)$ ở điểm cận nhật, điểm gần Mặt Trời nhất, đến $a(1 + e)$ ở điểm viễn nhật, điểm xa nhất. Vì lí do này các đường tròn của @sec:kep-copernicus-scale đúng đến vài phần trăm, và độ tản mát của @fig:kep-quadrature-times và @fig:kep-mercury-elongations có cỡ bằng $e$.
 

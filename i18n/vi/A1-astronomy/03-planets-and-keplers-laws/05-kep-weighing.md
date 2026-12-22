@@ -1,7 +1,7 @@
 ---
 title: Cân Mặt Trời và các hành tinh
 source: content/A1-astronomy/03-planets-and-keplers-laws/05-kep-weighing.md
-source_hash: "26e5e7a7"
+source_hash: "9d2692a6"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ $$ \frac{M_\mathrm{J}}{M_\odot} = \frac{0.012585^3}{0.045691^2} = 9.548 \times 1
 Sao Mộc bằng một phần nghìn Mặt Trời. Các tàu vũ trụ bay qua Sao Mộc cho $1/1047{,}6$ chỉ riêng cho hành tinh [@jplplanphys2026]. Callisto còn cân cả ba vệ tinh ở bên trong quỹ đạo của nó, chúng thêm 2 phần vạn (M1, @fig:jupiter-moons).
 :::
 
-Newton đã làm phép tính này trong cuốn Principia, từ các ly giác của các vệ tinh do James Pound và những người khác đo [@newton1999]. Lần xuất bản thứ ba năm 1726 cho khối lượng của Sao Mộc, Sao Thổ và Trái Đất là $1/1067$, $1/3021$ và $1/169\,282$ khối lượng Mặt Trời. Sao Mộc lệch 2 phần trăm và Sao Thổ 16 phần trăm, do các góc nhỏ. Trái Đất là trường hợp lạ: Trái Đất của Newton nặng gấp đôi giá trị thật, vốn bằng $1/332\,946$ khối lượng Mặt Trời.
+Newton đã làm phép tính này trong cuốn Principia, từ các ly giác của các vệ tinh do James Pound và những người khác đo [@newton1999]. Lần xuất bản thứ ba năm 1726 cho khối lượng của Sao Mộc, Sao Thổ và Trái Đất là $1/1067$, $1/3021$ và $1/169\,282$ khối lượng Mặt Trời (@fig:kep-masses). Sao Mộc lệch 2 phần trăm và Sao Thổ 16 phần trăm, do các góc nhỏ. Trái Đất là trường hợp lạ: Trái Đất của Newton nặng gấp đôi giá trị thật, vốn bằng $1/332\,946$ khối lượng Mặt Trời.
 
 ## Trái Đất cần đơn vị thiên văn
 

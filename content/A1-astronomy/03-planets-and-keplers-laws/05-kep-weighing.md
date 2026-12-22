@@ -24,7 +24,7 @@ $$ \frac{M_\mathrm{J}}{M_\odot} = \frac{0.012585^3}{0.045691^2} = 9.548 \times 1
 Jupiter is a thousandth of the Sun. The spacecraft that flew past Jupiter give $1/1047.6$ for the planet without its moons [@jplplanphys2026]. Callisto also weighs the three moons inside its orbit, which add 2 parts in ten thousand (M1, @fig:jupiter-moons).
 :::
 
-Newton made this calculation in the Principia, from the elongations of the moons measured by James Pound and others [@newton1999]. The third edition of 1726 gives the masses of Jupiter, Saturn and the Earth as $1/1067$, $1/3021$ and $1/169\,282$ of the mass of the Sun. Jupiter is 2 percent off and Saturn 16 percent, from the small angles. The Earth is the odd one: Newton's Earth has twice the true mass, which is $1/332\,946$ of the Sun.
+Newton made this calculation in the Principia, from the elongations of the moons measured by James Pound and others [@newton1999]. The third edition of 1726 gives the masses of Jupiter, Saturn and the Earth as $1/1067$, $1/3021$ and $1/169\,282$ of the mass of the Sun (@fig:kep-masses). Jupiter is 2 percent off and Saturn 16 percent, from the small angles. The Earth is the odd one: Newton's Earth has twice the true mass, which is $1/332\,946$ of the Sun.
 
 ## The Earth needs the astronomical unit
 
