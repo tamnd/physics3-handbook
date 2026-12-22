@@ -24,7 +24,7 @@ ALT = ("Two panels. (a) A car on a road, facing right. Above it an open arrow to
        "forward push, is marked F net.")
 
 
-@figure("s14-07-law-car", size=(5.2, 2.2), panels=2, ratios=(1.0, 1.45), alt=ALT)
+@figure("s14-07-law-car", size=(5.2, 2.2), panels=2, ratios=(0.8, 1.65), alt=ALT)
 def law_car(a, b):
     ph.ground(a, -0.2, 1.9, 0.0)
     car_side(a, 0.05, 0.16, w=1.6, h=0.6, color="muted!35")
@@ -34,7 +34,7 @@ def law_car(a, b):
 
     m = (0.0, 0.0)
     ph.force(b, m, (K * CAR_PUSH, 0.0))
-    b.text((0.95, 0.03), "forward push of the road", pos="above", gap=2)
+    b.text((0.08, 0.03), "forward push of the road", pos="above right", gap=2)
     ph.force(b, m, (-K * CAR_DRAG, 0.0))
     b.text((-K * CAR_DRAG, 0.0), "drag of the air", pos="left", gap=4)
     ph.force(b, m, (0.0, UP))

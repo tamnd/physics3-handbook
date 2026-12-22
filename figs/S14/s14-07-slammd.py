@@ -27,7 +27,8 @@ def slammd(a, b):
     zz = [(0.1 + 0.04 * k, 0.675 + (0.05 if k % 2 else -0.05) * (0 < k < 10)) for k in range(11)]
     a.path(zz, color="ink", width=style.CTRL)
     a.text((0.3, 2.1), "rack", pos="above", gap=3)
-    a.text((0.3, 0.5), "drawer", pos="below", gap=2)
+    a.text((0.7, 0.98), "drawer", pos="right", gap=1)
+    a.path([(0.72, 0.93), (0.58, 0.83)], color="ink", width=style.CTRL)
     # the guide arm and its frame
     a.path([(0.5, 0.675), (1.4, 0.675)], color="ink", width=2.2)
     a.path([(1.4, 0.35), (1.4, 1.75)], color="ink", width=2.2)
@@ -35,7 +36,8 @@ def slammd(a, b):
     a.rounded_rect(1.42, 1.55, 1.52, 1.75, 0.03, color="ink", width=style.CTRL, fill="muted!60")
     a.path([(1.4, 0.45), (1.62, 0.45)], color="ink", width=2.2)
     a.circle((1.62, 0.45), 0.04, color="ink", width=style.CTRL, fill="muted!60")
-    a.text((0.95, 0.675), "guide arm", pos="below", gap=3)
+    a.text((0.66, 0.15), "guide arm", pos="right", gap=1)
+    a.path([(0.9, 0.23), (0.9, 0.64)], color="ink", width=style.CTRL)
     # the astronaut, facing the pad
     a.circle((1.68, 1.62), 0.12, color="ink", width=style.VECTOR, fill="white")
     a.path([(1.66, 1.48), (1.7, 0.95)], color="ink", width=style.CURVE)
