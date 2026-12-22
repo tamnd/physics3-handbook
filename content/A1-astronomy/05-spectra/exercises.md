@@ -2,6 +2,50 @@
 title: Problems
 ---
 
+## Prisms and gratings
+
+::: exercise exr:spc-newton-band (The size of Newton's band) {level=2 kind=data}
+Newton's band of colours, @fig:spc-exr-newton-band, fell on a wall 22 feet, or 264 inches, from the prism. The hole in the shutter was a quarter of an inch wide, and the prism stood close to it [@newton1672]. (a) Light of one colour alone makes a round image of the Sun, as wide as the band. Each point of the hole sends a cone of sunlight as wide as the angle of the Sun. Find this angle, in minutes of arc, from the breadth of the band less the width of the hole. Compare it with the angle of the Sun, about half a degree. (b) The band is a row of such round images, one for each colour. Find the angle by which the prism turns violet light more than red light. (c) Newton expected a round spot. By what factor did the length of the band exceed its breadth?
+:::
+
+::: figure fig:spc-exr-newton-band {fig=a1-05-exr-newton-band width=1}
+Newton's band of colours on the wall, to scale, from the sizes in his letter [@newton1672]. On his wall the band stood upright; here it lies flat, with violet on the left. The dashed circles are the round images that violet light alone and red light alone would make (@exr:spc-newton-band).
+:::
+
+::: exercise exr:spc-grating-angles (Six lines from one lamp) {level=1 kind=data}
+A lamp is seen through a grating of 500 lines per millimetre, with its light falling square onto the grating. @fig:spc-exr-grating-angles gives the angles of six lines on one side of the straight beam, measured from it. (a) Take every line to be in the first order and find its wavelength from @eq:spc-grating. (b) Three of your wavelengths lie in the infrared, yet those lines look violet, blue and green. Show that they are the second order of the first three lines. (c) Which element is in the lamp? Compare with @fig:spc-element-strips.
+:::
+
+::: figure fig:spc-exr-grating-angles {fig=a1-05-exr-grating-angles width=1}
+The lines of a lamp seen through a grating of 500 lines per millimetre, on one side of the straight beam, with the angle of each line from that beam (@exr:spc-grating-angles). The angles are a model of a measurement: they are computed from wavelengths in air of the NIST Atomic Spectra Database [@kramida2026] and rounded to 0.01°.
+:::
+
+::: exercise exr:spc-echelle (A coarse grating in a high order) {level=3 kind=computation}
+A grating for high resolution, an echelle, has only 31.6 lines per millimetre but is used at large angles, near $\theta = \qty{63}{°}$. Take the light to fall square onto it, as @eq:spc-grating assumes; a real echelle is tilted, which changes the numbers but not the idea. (a) Which order of H-alpha, $\qty{656.279}{nm}$ in air, leaves nearest to $\qty{63}{°}$, and at what angle? (b) The beam lights $\qty{100}{mm}$ of the grating. Find the resolving power and the smallest difference of wavelength that it separates at H-alpha. (c) A line shifted by $\Delta\lambda$ belongs to a source that moves along the line of sight with the speed $v = c\,\Delta\lambda/\lambda$ (@eq:spc-radial-velocity). Which speed matches the $\Delta\lambda$ of part (b)? (d) Which wavelengths of the orders $m - 1$ and $m + 1$ leave at the same angle as H-alpha? Why does an echelle spectrograph need a second element that spreads the light at right angles to the first?
+:::
+
+## The glow of hot bodies
+
+::: exercise exr:spc-three-curves (Three stars by their curves) {level=1 kind=data}
+@fig:spc-exr-three-curves shows the spectra of three stars A, B and C, each scaled to the same peak height. Take each star as a black body. (a) Read the wavelength of each peak. (b) Find the temperature of each star from @eq:spc-wien. (c) Which star looks reddish, which white and which bluish? (d) A square metre of which star sends out the most power, and how many times as much as a square metre of the coolest star? Can you read this from the figure?
+:::
+
+::: figure fig:spc-exr-three-curves {fig=a1-05-exr-three-curves width=1}
+The spectra of three stars A, B and C, taken as black bodies and each scaled so that its peak has the height 1, against the wavelength, with a grid line every 100 nm (@exr:spc-three-curves). The strip of colour marks the visible band.
+:::
+
+::: exercise exr:spc-giant (A giant at the temperature of the Sun) {level=1 kind=computation}
+A giant star has the same surface temperature as the Sun, $\qty{5772}{K}$, and 10 times its radius. Take both as black bodies. (a) Do the two stars have the same colour? Where does the spectrum of each peak? (b) Compare the power that a square metre of the giant sends out with that of a square metre of the Sun. (c) How many times as luminous as the Sun is the giant? (d) A second star is as luminous as the giant but has the radius of the Sun. Find its temperature, and say where its spectrum peaks.
+:::
+
+::: exercise exr:spc-sun-from-flux (The temperature of the Sun from its flux) {level=2 kind=computation}
+Above the air, sunlight brings the flux $F = \qty{1361}{W/m^2}$ to the Earth at the mean distance of $\qty{1}{au}$ [@kopp2011]. (a) The power of the Sun that crosses a sphere of radius $\qty{1}{au}$ also crosses the surface of the Sun. Show that each square metre of the surface sends out $M = F\,(\mathrm{au}/R_\odot)^2$, and compute $M$ with $\mathrm{au} = \const{au}$ and $R_\odot = \const{R_sun}$. (b) Find the effective temperature of the Sun from @eq:spc-stefan. (c) Over the eleven-year cycle of the activity of the Sun, $F$ changes by about 0.1 percent [@kopp2011]. By how many kelvin does the effective temperature change?
+:::
+
+::: exercise exr:spc-stefan-program (Adding up Planck's curve) {level=3 kind=computation}
+Write a short program, or a spreadsheet, that adds up $\pi B_\lambda$ of @eq:spc-planck in strips $\qty{1}{nm}$ wide, each with the value at its middle. (a) For $T = \qty{5772}{K}$, add the strips from $\qty{10}{nm}$ to $\qty{100}{\mu m}$, and compare the sum with $\sigma T^4$ of @eq:spc-stefan. (b) What fraction of the power of a black body at $\qty{5772}{K}$ lies in the visible band, from $\qty{400}{nm}$ to $\qty{700}{nm}$? (c) Find the same fraction for a lamp filament, taken as a black body at $\qty{2800}{K}$. (d) What do (b) and (c) say about a filament lamp as a source of light for the eye?
+:::
+
 ## Line spectra
 
 ::: exercise exr:spc-paschen (The first line of Paschen) {level=1 kind=computation}
