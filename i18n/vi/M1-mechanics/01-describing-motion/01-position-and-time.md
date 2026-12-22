@@ -1,7 +1,7 @@
 ---
 title: Vị trí và thời gian
 source: content/M1-mechanics/01-describing-motion/01-position-and-time.md
-source_hash: "ed8b4921"
+source_hash: "da9b5de0"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Theo nguồn số liệu, độ bất định của mỗi thời điểm là \qt
 Vị trí của Usain Bolt tại mỗi mốc \qty{10}{m} trong trận chung kết \qty{100}{m} ở Berlin năm 2009, theo thời gian tính từ tiếng súng [@graubner2011]. Các vạch sai số cho độ bất định \qty{0.02}{s} của mỗi thời điểm. Mũi tên đánh dấu lúc anh bắt đầu chuyển động, \qty{0.146}{s} sau tiếng súng.
 :::
 
-Hãy đọc đồ thị trước khi tính bất cứ điều gì. Lúc mới xuất phát, các điểm đi lên chậm, sau đó đi lên nhanh hơn, và từ khoảng \qty{5}{s} trở đi thì nằm gần một đường thẳng. Bảng cũng nói như vậy bằng con số: Bolt chạy \qty{10}{m} đầu tiên hết \qty{1.88}{s}, còn mỗi đoạn \qty{10}{m} sau đó hết chưa đến \qty{1}{s}. Vậy là anh tăng tốc, rồi chạy đều, còn nhanh đến mức nào thì @sec:velocity sẽ cho biết.
+Hãy đọc đồ thị trước khi tính bất cứ điều gì. Lúc mới xuất phát, các điểm đi lên chậm, sau đó đi lên nhanh hơn, và từ khoảng \qty{5}{s} trở đi thì nằm gần một đường thẳng. Bảng cũng nói như vậy bằng con số: Bolt chạy \qty{10}{m} đầu tiên hết \qty{1.88}{s}, còn mỗi đoạn \qty{10}{m} sau đó hết không quá \qty{1}{s}. Vậy là anh tăng tốc, rồi chạy đều, còn nhanh đến mức nào thì @sec:velocity sẽ cho biết.
 
 Có thể bạn muốn nối các điểm bằng một đường cong trơn, rồi đọc vị trí ở giữa chúng. Nhưng bảng chỉ cho biết Bolt ở đâu tại mười một thời điểm, nên giữa các thời điểm ấy đường cong chỉ là phỏng đoán. Ở đây phỏng đoán này là tốt, vì người chạy không thể đột ngột nhanh lên hay chậm lại.
 

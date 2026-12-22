@@ -99,7 +99,7 @@ $$ g = 9.81 \pm 0.37\ \mathrm{m/s^2}, \qquad H_0 = 5.0 \pm 3.8\ \mathrm{cm}. $$
 The height of each fall against the square of its mean time, with the uncertainty of $t^2$ as a horizontal bar. The solid line is the fit $H = \tfrac12 g t^2 + H_0$, with slope $\tfrac12 g = \qty{4.91}{m/s^2}$. The dashed line goes through the origin with the local value of $g$; the points lie 2 to \qty{7}{cm} above it.
 :::
 
-Why the same weight for each point? The SD of three drops is itself a rough number. Two of the five SDs are \qty{0.002}{s}, five times smaller than the others, and three drops cannot tell whether that is real. A fit that trusts them would hang on two points. This subsection is also a model for your own lab reports. Give a value, its uncertainty, a check of the pattern of the data, and a comparison with an independent value.
+Why the same weight for each point? The SD of three drops is itself a rough number. Two of the five SDs are \qty{0.002}{s}, much smaller than the others, and three drops cannot tell whether that is real. A fit that trusts them would hang on two points. This subsection is also a model for your own lab reports. Give a value, its uncertainty, a check of the pattern of the data, and a comparison with an independent value.
 
 ## Uncertainty and significant figures {#sec:significant-figures}
 

@@ -1,7 +1,7 @@
 ---
 title: Rơi tự do
 source: content/M1-mechanics/01-describing-motion/05-free-fall.md
-source_hash: "03404b37"
+source_hash: "e06a8cda"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ $$ g = 9.81 \pm 0.37\ \mathrm{m/s^2}, \qquad H_0 = 5.0 \pm 3.8\ \mathrm{cm}. $$
 Độ cao của mỗi lần rơi theo bình phương thời gian trung bình của nó, với độ bất định của $t^2$ là một vạch nằm ngang. Đường liền là đường khớp $H = \tfrac12 g t^2 + H_0$, với hệ số góc $\tfrac12 g = \qty{4.91}{m/s^2}$. Đường nét đứt đi qua gốc tọa độ với giá trị $g$ tại chỗ; các điểm nằm phía trên nó từ 2 đến \qty{7}{cm}.
 :::
 
-Vì sao mọi điểm có cùng trọng số? Vì SD của ba lần thả cũng chỉ là một con số thô. Hai trong năm SD là \qty{0.002}{s}, nhỏ hơn năm lần so với các SD khác, mà chỉ với ba lần thả thì không biết được điều đó có thật hay không. Nếu tin vào hai SD ấy, đường khớp sẽ gần như chỉ dựa vào hai điểm. Mục nhỏ này cũng là một mẫu cho báo cáo thí nghiệm của bạn. Hãy nêu giá trị, độ bất định, một bước kiểm tra quy luật của số liệu, và một phép so sánh với một giá trị độc lập.
+Vì sao mọi điểm có cùng trọng số? Vì SD của ba lần thả cũng chỉ là một con số thô. Hai trong năm SD là \qty{0.002}{s}, nhỏ hơn nhiều so với các SD khác, mà chỉ với ba lần thả thì không biết được điều đó có thật hay không. Nếu tin vào hai SD ấy, đường khớp sẽ gần như chỉ dựa vào hai điểm. Mục nhỏ này cũng là một mẫu cho báo cáo thí nghiệm của bạn. Hãy nêu giá trị, độ bất định, một bước kiểm tra quy luật của số liệu, và một phép so sánh với một giá trị độc lập.
 
 ## Độ bất định và chữ số có nghĩa {#sec:significant-figures}
 
