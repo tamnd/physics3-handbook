@@ -29,7 +29,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses the net force of Chapter 6 and the second law of Chapter 7. It also uses the free-body diagrams of Chapter 8 and the normal force of Chapter 9. The theorem of Pythagoras comes from Chapter 5. Try the questions. If an answer is wrong, read again the place named after the question.
+This chapter uses the net force of Chapter 6 and the second law of Chapter 7. It also uses the free-body diagrams of Chapter 8 and the normal force of Chapter 9. The theorem of Pythagoras comes from Chapter 5. Try the questions, and if an answer is wrong, read again the place named after the question.
 
 ::: check chk:frc-ready
 1. A box of \qty{5.0}{kg} lies at rest on a level floor. Find its weight and the normal force of the floor on it. (@sec:wgt-normal)
@@ -41,7 +41,7 @@ This chapter uses the net force of Chapter 6 and the second law of Chapter 7. It
 
 ## Predict
 
-Put one book on a board. On a second board of the same kind, put two books of the same kind, one on top of the other. Lift the ends of the two boards slowly and together, as in @fig:frc-predict. Does the pair of books slide at a smaller tilt than the single book, at the same tilt, or at a larger tilt? Write down your answer and your reason. @sec:frc-on-a-slope gives the answer.
+Put one book on a board. On a second board of the same kind, put two books of the same kind, one on top of the other. Lift the ends of the two boards slowly and together, as in @fig:frc-predict. Does the pair of books slide at a smaller tilt than the single book, at the same tilt, or at a larger tilt? Write down your answer and your reason, and find the answer in @sec:frc-on-a-slope.
 
 ::: figure fig:frc-predict {fig=s14-10-predict width=0.9}
 Two boards of the same kind, lifted slowly and together. (a) One book. (b) Two books of the same kind, one on top of the other. Predict which of them starts to slide first as the tilt grows.

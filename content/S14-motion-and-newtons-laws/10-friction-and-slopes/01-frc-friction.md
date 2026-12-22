@@ -2,11 +2,11 @@
 title: Friction
 ---
 
-Push on a heavy box that stands on the floor, gently at first. Nothing happens. Push harder, and at some point the box starts to slide all at once. Once it slides, a smaller push keeps it moving. One force of the floor explains all three things that you feel, and this section builds a model of it.
+Push gently at first on a heavy box that stands on the floor, and nothing happens. Push harder, and at some point the box starts to slide all at once. Once it slides, a smaller push keeps it moving. One force of the floor explains all three things that you feel, and this section builds a model of it.
 
 ## A push that does not move the box
 
-The box stays at rest while you push it, so the net force on it is zero (@law:inr-first-law). Some force must point against your push and match it. Only the floor touches the box, so the floor exerts this force, along its surface. It is the friction of the floor, $F_f$. Up and down, the normal force of the floor balances the weight, as in @sec:wgt-normal.
+The box stays at rest while you push it, so the net force on it is zero (@law:inr-first-law). Some force must point against your push and match it. Only the floor touches the box, so the floor exerts this force along its surface: the friction of the floor, $F_f$. Up and down, the normal force of the floor balances the weight, as in @sec:wgt-normal.
 
 While the box and the floor do not slide over each other, the friction is **static friction**, $F_{f,s}$. Push with \qty{10}{N}, and static friction is \qty{10}{N} the other way. Push with \qty{30}{N}, and it is \qty{30}{N}. Static friction takes the size that keeps the surfaces from sliding, and no more, @fig:frc-push-box. With no push at all there is no static friction: a book at rest on a level table, with nothing else pushing it, feels none.
 
@@ -14,7 +14,7 @@ While the box and the floor do not slide over each other, the friction is **stat
 A hand pushes a box along a level floor, with the forces along the floor drawn to the right of the box, to one scale. (a) A small push: the box stays at rest, and the friction of the floor matches the push. (b) A larger push: the friction grows with it and reaches its limit. (c) The box slides: the friction is now smaller than the push. Look at the length of the friction arrow in each panel.
 :::
 
-Static friction cannot grow without end. At some push the box starts to slide, so the floor has a largest static friction for this box. This largest value is the **limiting friction**. Experiments with blocks and weights show that it is proportional to the normal force: put a second, equal box on top, and the limit doubles. So the limit is a number times $F_N$, and the number $\mu_s$ depends on the two surfaces:
+Static friction cannot grow without end. At some push the box starts to slide, so the floor has a largest static friction for this box, the **limiting friction**. Experiments with blocks and weights show that it is proportional to the normal force: put a second, equal box on top, and the limit doubles. So the limit is a number times $F_N$, and the number $\mu_s$ depends on the two surfaces:
 
 $$ F_{f,s} \le \mu_s F_N . $$ {#eq:frc-static}
 
@@ -22,11 +22,11 @@ The rule says two things. Below the limit, static friction is whatever the other
 
 ## Kinetic friction
 
-What happens to the friction once the box slides? The floor still pulls back on it along the surface. Friction between surfaces that slide over each other is **kinetic friction**, $F_{f,k}$. It points against the sliding of the box over the floor. For dry surfaces it is nearly the same at any push and any speed, and it is proportional to the normal force:
+What happens to the friction once the box slides? The floor still pulls back on it along the surface. Friction between surfaces that slide over each other is **kinetic friction**, $F_{f,k}$, and it points against the sliding of the box over the floor. For dry surfaces it is nearly the same at any push and any speed, and it is proportional to the normal force:
 
 $$ F_{f,k} = \mu_k F_N . $$ {#eq:frc-kinetic}
 
-The numbers $\mu_s$ and $\mu_k$ are the **coefficients of friction** of the two surfaces, static and kinetic. They are ratios of two forces, so they have no unit. For most pairs of surfaces $\mu_k$ is smaller than $\mu_s$. This is why the box starts with a jerk. At the moment it starts to slide, your push equals the limit, which is larger than the kinetic friction. The net force then speeds the box up, unless you ease off.
+The numbers $\mu_s$ and $\mu_k$ are the **coefficients of friction** of the two surfaces, static and kinetic. They are ratios of two forces, so they have no unit. For most pairs of surfaces $\mu_k$ is smaller than $\mu_s$, and this is why the box starts with a jerk. At the moment it starts to slide, your push equals the limit, which is larger than the kinetic friction. The net force then speeds the box up, unless you ease off.
 
 @fig:frc-friction-graph puts the whole story on one graph. While the box stays at rest, the friction equals the push, so the graph is a straight line through zero. At the limit the box slides, the friction drops to $\mu_k F_N$, and it stays there however hard you push.
 
@@ -35,7 +35,7 @@ The friction of the floor on the box of @ex:frc-box-start against the push of th
 :::
 
 ::: example ex:frc-box-start (Starting a box and keeping it moving)
-A box of mass \qty{10}{kg} stands on a level floor. Between the box and the floor $\mu_s = 0.5$ and $\mu_k = 0.4$. You push it along the floor. (a) Find the friction when you push with \qty{30}{N}. (b) Find the push that starts the box. (c) Find the push that keeps it sliding at a steady speed. (d) You keep pushing with the starting push after the box slides. Find its acceleration.
+A box of mass \qty{10}{kg} stands on a level floor. Between the box and the floor $\mu_s = 0.5$ and $\mu_k = 0.4$, and you push it along the floor. (a) Find the friction when you push with \qty{30}{N}. (b) Find the push that starts the box. (c) Find the push that keeps it sliding at a steady speed. (d) You keep pushing with the starting push after the box slides. Find its acceleration.
 
 Inputs: $m = \qty{10}{kg}$; $g = \const{g}$; $\mu_s = 0.5$; $\mu_k = 0.4$. Nothing else pushes up or down on the box.
 
