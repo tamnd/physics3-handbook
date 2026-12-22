@@ -68,7 +68,7 @@ How many photons does the pointer of @ex:lit-pointer-field send in each second? 
 In 1909 Geoffrey Taylor photographed the fringes in the shadow of a needle with light so weak that the longest exposure took about three months [@taylor1909]. The photons were then kilometres apart along the beam, so at most one was in the apparatus at any time. The fringes were as sharp as with strong light. @fig:lit-photons shows how such a picture builds up. Each photon makes one dot at one place, and the wave sets only the probability of each place. Only many dots show the pattern of the wave.
 
 ::: figure fig:lit-photons {fig=e3-01-photons width=1}
-A simulated picture of two-slit fringes in weak light, made of single photons: (a) 30 photons, (b) 300, (c) 3000 and (d) 30 000. Each dot is one photon. The program puts each photon at a random place, with a probability proportional to the irradiance of the wave pattern. The pattern is not a measurement.
+A simulated picture of two-slit fringes in weak light, made of single photons: (a) 20 photons, (b) 200 and (c) 2000. (d) 20 000 photons counted in narrow strips, with the irradiance of the wave pattern (line). Each dot is one photon. The program puts each photon at a random place, with a probability proportional to the irradiance of the wave pattern. The pattern is not a measurement.
 :::
 
 So light is neither a stream of small balls nor a smooth wave. It gives its energy in photons, and the wave tells where the photons can arrive. For a beam of a milliwatt, the photons are so many that the wave and the irradiance of this section describe everything that you can measure. Q1 takes the photons further, and Q6 treats weak light with the quantum theory.

@@ -11,7 +11,7 @@ Radiometry measures light as energy. Its quantities are the power of a source in
 The eye does not respond equally. A watt of green light looks much brighter than a watt of red light, and a watt of infrared light gives no sight at all. Photometry weights the power at each wavelength by the response of a standard eye. The **luminous efficiency function** $V(\lambda)$ gives this weight (@fig:lit-vlambda). It is 1 at \qty{555}{nm}, in the green, and it falls to 0.107 at \qty{650}{nm} and to 0.038 at \qty{450}{nm}. The function is a mean over many observers with normal vision in bright light, which the CIE set in 1924 [@cie2019].
 
 ::: figure fig:lit-vlambda {fig=e3-01-vlambda width=0.9}
-The luminous efficiency function $V(\lambda)$ of the eye in bright light, from 360 to \qty{830}{nm} [@cie2019]. The points mark the wavelengths of a red pointer (\qty{650}{nm}), the yellow light of sodium (\qty{589}{nm}), a green pointer (\qty{532}{nm}) and the peak (\qty{555}{nm}). The right scale gives the luminous efficacy $K_\mathrm{cd} V(\lambda)$ of light of one wavelength.
+The luminous efficiency function $V(\lambda)$ of the eye in bright light, from 360 to \qty{830}{nm} [@cie2019]. The points mark the wavelengths of a red pointer (\qty{650}{nm}), the yellow light of sodium (\qty{589}{nm}), a green pointer (\qty{532}{nm}) and the peak (\qty{555}{nm}). Each label gives the luminous efficacy $K_\mathrm{cd} V(\lambda)$ of light of that one wavelength.
 :::
 
 The photometric quantities match the radiometric ones, with the lumen in place of the watt:
@@ -37,7 +37,7 @@ A red pointer of \qty{650}{nm} and a green pointer of \qty{532}{nm} each send \q
 
 *Solution.* By @eq:lit-efficacy, the red beam has $\Phi_\mathrm{v} = \qty{683}{lm/W} \times 0.107 \times \qty{1.0e-3}{W} = \qty{0.073}{lm}$. The green beam has $\qty{683}{lm/W} \times 0.885 \times \qty{1.0e-3}{W} = \qty{0.60}{lm}$.
 
-*Check.* The ratio $0.60/0.073 = 8.3$ agrees with the estimate. A green pointer of the same power is much brighter to the eye, and it is more dangerous at the same power, because the eye sees it at a larger distance. This volume does not use green pointers.
+*Check.* The ratio $0.60/0.073 = 8.3$ agrees with the estimate. A green pointer of the same power is much brighter to the eye, so its glare reaches farther, for example to the pilot of an aircraft. Cheap green pointers can also send out infrared light that the eye does not see. This volume does not use green pointers.
 :::
 
 ## The inverse square and the cosine laws

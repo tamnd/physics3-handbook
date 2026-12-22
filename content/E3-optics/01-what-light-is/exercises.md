@@ -59,3 +59,71 @@ A beam of unknown wavelength passes the straight edge of a razor blade. On a scr
 ::: exercise exr:lit-best-pinhole {level=3 kind=derivation}
 (a) Start from @eq:lit-pinhole-blur and show that the blur is least for the hole $a^* = \sqrt{2.44\,\lambda d'}$, and that the least blur is $2a^*$. (b) For a box \qty{0.30}{m} deep and green light of \qty{550}{nm}, find $a^*$ and the least blur, and compare the blur with the image of the Sun. (c) Show that the angle that the least blur subtends at the hole, $2a^*/d'$, falls as $1/\sqrt{d'}$. Why does a longer camera give a sharper picture of a distant scene?
 :::
+
+## The electromagnetic wave
+
+::: exercise exr:lit-green-pointer {level=1 kind=computation}
+A green pointer of \qty{532}{nm} sends \qty{1.0}{mW} in a beam \qty{1.5}{mm} across. (a) Find the irradiance in the beam and the amplitudes $E_0$ and $B_0$, with the power spread evenly over the beam. (b) Find the energy of one photon and the number of photons that leave in each second. (c) Compare your answers with the red pointer of @ex:lit-pointer-field and @ex:lit-photon-rate.
+:::
+
+::: exercise exr:lit-square-window {level=3 kind=derivation}
+A detector averages $E^2 = E_0^2\cos^2(\omega t)$ over the time from $t = 0$ to $t = T$, which is not a whole number of periods. (a) Show that the mean is
+$$ \overline{E^2} = \frac{E_0^2}{2}\left(1 + \frac{\sin 2\omega T}{2\omega T}\right) . $$
+(b) Show that the mean differs from $\tfrac{1}{2}E_0^2$ by at most the fraction $1/(2\omega T)$ (@fig:lit-exr-window). (c) Find this fraction for red light of \qty{461}{THz} and a photodiode with $T = \qty{1}{ns}$. (d) Over how many periods must the detector average to read $\tfrac{1}{2}E_0^2$ within 1 percent at the worst?
+
+::: figure fig:lit-exr-window {fig=e3-01-exr-window width=0.8}
+The mean of $\cos^2(\omega t)$ over the time from 0 to $T$, against $T$ in periods. The mean swings round $\tfrac{1}{2}$ and settles inside the bounds $\tfrac{1}{2}(1 \pm 1/(2\omega T))$, drawn dashed.
+:::
+:::
+
+::: exercise exr:lit-taylor {level=2 kind=estimation}
+Taylor's weakest light needed an exposure of 2000 hours (@fig:lit-exr-taylor). Suppose that with the full light of his lamp a good picture of the fringes takes \qty{3}{s}, and that the full light puts \qty{1.0e-6}{W} of light of \qty{550}{nm} on the needle and the plate. (a) By what factor did the screens of smoked glass make the light weaker? (b) Find the power of the weak light and the number of photons in each second. (c) Find the mean distance between the photons along the beam. The apparatus was about \qty{1}{m} long. How many photons were in it at a time, on average?
+
+::: figure fig:lit-exr-taylor {fig=e3-01-exr-taylor width=1}
+Taylor's experiment, drawn after his description. A lamp sends light through a slit and screens of smoked glass into a long box. The light passes a needle and makes the fringes of its shadow on a photographic plate. The box is about \qty{1}{m} long, and it is dark inside except for this light.
+:::
+:::
+
+## Light in matter
+
+::: exercise exr:lit-diver {level=1 kind=computation}
+A diver under water looks at the yellow light of a sodium lamp, \qty{589}{nm} in vacuum. The index of water is 1.333. (a) Find the frequency of the light in the water. (b) Find its speed and its wavelength in the water. (c) The wavelength in the water is that of violet light in air. What colour does the diver see, and why?
+:::
+
+::: exercise exr:lit-fibre-index {level=1 kind=computation}
+A short pulse of light takes \qty{49.0}{ns} to go through a coil of optical fibre \qty{10.0}{m} long. (a) Find the index of the fibre for the pulse. (b) How long does the pulse need for \qty{100}{km} of the same fibre? (c) How much longer is this than the time in vacuum?
+:::
+
+::: exercise exr:lit-routes {level=2 kind=context}
+Traders send orders between Chicago and New York, and a millisecond matters to them (@fig:lit-exr-routes). A fibre route is \qty{1331}{km} long, in glass with the index 1.468 for the signal. A chain of microwave towers sends the signal through the air, with $n = 1.0003$, on a path of \qty{1186}{km}. (a) Find the time from one city to the other on each route. (b) By how much is the round trip shorter on the microwave route? (c) The distance on the surface of the Earth is about \qty{1145}{km}. What is the least time that any signal can take?
+
+::: figure fig:lit-exr-routes {fig=e3-01-exr-routes width=0.9}
+Two routes from Chicago to New York, drawn schematically. The fibre follows roads and railways for \qty{1331}{km}. The microwave link jumps from tower to tower, almost on a straight line, for \qty{1186}{km}. The towers are some tens of kilometres apart.
+:::
+:::
+
+::: exercise exr:lit-plate-waves {level=2 kind=computation}
+A thin glass plate with $n = 1.52$ is put into one of two beams of red light of \qty{633}{nm}. It makes the optical path of the beam longer by 100 wavelengths. (a) Find the thickness of the plate. (b) By how much does the plate delay the light? (c) The index is known only to $\pm 0.01$. Find the error of the thickness from (a).
+:::
+
+::: exercise exr:lit-maxwell-air {level=2 kind=derivation}
+(a) For a gas, $\kappa = 1 + x$ with $x \ll 1$. Show that @eq:lit-maxwell-index gives $n - 1 \approx x/2$. (b) Air at \qty{0}{°C} and 1 atm has $\kappa = 1.00059$. Predict $n - 1$ and compare it with the measured $2.93 \times 10^{-4}$. (c) The index of water for yellow light is 1.333. Find the dielectric constant of water at the frequency of this light, and compare it with $\kappa = 78.5$ at low frequency.
+:::
+
+## How much light
+
+::: exercise exr:lit-lux-to-watts {level=1 kind=computation}
+(a) At noon on a clear day a phone reads \qty{100000}{lx} in direct sunlight. Sunlight at the ground has a luminous efficacy of about \qty{100}{lm/W}. Find the irradiance, and compare it with \qty{1361}{W/m^2} above the air. (b) The red pointer of @ex:lit-pointer-lux makes a spot \qty{3.0}{mm} across on a card. Find the illuminance in the spot. (c) Do the same for the green pointer of the same example, and compare both with sunlight.
+:::
+
+::: exercise exr:lit-desk-lamp {level=2 kind=computation}
+A small lamp with the luminous intensity \qty{100}{cd} in all downward directions hangs at the height $h = \qty{0.50}{m}$ above a desk (@fig:lit-exr-desk-lamp). (a) Use @eq:lit-inverse-square to show that the illuminance at the distance $x$ from the point under the lamp is $E_\mathrm{v} = I_\mathrm{v}h/(h^2 + x^2)^{3/2}$. (b) Find the illuminance at $x = 0$ and at $x = \qty{0.50}{m}$. (c) At what distance $x$ is the illuminance half of its value under the lamp? (d) A book lies at $x = \qty{0.50}{m}$. At what height of the lamp is the illuminance on the book largest, and what is it?
+
+::: figure fig:lit-exr-desk-lamp {fig=e3-01-exr-desk-lamp width=0.8}
+A small lamp at the height $h$ above a desk. The light reaches a point at the distance $x$ along the desk from the distance $r = \sqrt{h^2 + x^2}$, at the angle $\theta$ from the vertical, where $\cos\theta = h/r$. The curve shows the illuminance along the desk for $h = \qty{0.50}{m}$.
+:::
+:::
+
+::: exercise exr:lit-lab-check {level=2 kind=data}
+Use the simulated readings of @sec:lit-torch-lab, with $E_\mathrm{b} = \qty{0.8}{lx}$. (a) Find $(E_\mathrm{v} - E_\mathrm{b})\,r^2$ at $r = \qty{0.20}{m}$ and at $r = \qty{1.50}{m}$. The inverse square law says that the two are equal. Are they? (b) Do the same with $(r + r_0)^2$ in place of $r^2$, with $r_0 = \qty{8.3}{mm}$. (c) The sensor phone of a reader leans back by \qty{10}{°} at all distances. By what factor does this change the fitted $I_\mathrm{v}$? Which way?
+:::

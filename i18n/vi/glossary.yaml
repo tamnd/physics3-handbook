@@ -4371,6 +4371,22 @@ entries:
     vi: hiệu suất phát sáng
     home: E3
     source: university textbooks
+  - en: square-law detector
+    vi: đầu thu bậc hai
+    home: E3
+    source: university textbooks
+  - en: luminous flux
+    vi: quang thông
+    home: E3
+    source: university textbooks
+  - en: luminous intensity
+    vi: cường độ sáng
+    home: E3
+    source: university textbooks
+  - en: luminous efficiency function
+    vi: hàm hiệu suất sáng
+    home: E3
+    source: university textbooks
   - en: law of reflection
     vi: định luật phản xạ ánh sáng
     home: E3

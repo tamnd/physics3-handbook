@@ -10,12 +10,12 @@ This lab tests @eq:lit-inverse-square with the torch of one phone and the light 
 
 ## A straight line from the inverse square
 
-Three effects move the readings away from $I_\mathrm{v}/r^2$. The room is not quite dark, so the sensor reads a background $E_\mathrm{b}$ with the torch off. You measure $r$ from the glass of the torch, but the light seems to come from a point $r_0$ behind it, inside the lens of the LED. And the torch is not a point at a short distance. The lab keeps $r$ at least \qty{0.20}{m}, twenty times the size of the LED, so that the third effect is small. With the first two,
+Three effects move the readings away from $I_\mathrm{v}/r^2$. The room is not fully dark, so the sensor reads a background $E_\mathrm{b}$ with the torch off. You measure $r$ from the glass of the torch, but the light seems to come from a point $r_0$ behind it, inside the lens of the LED. And the torch is not a point at a short distance. The lab keeps $r$ at least \qty{0.20}{m}, twenty times the size of the LED, so that the third effect is small. With the first two,
 $$ E_\mathrm{v} = \frac{I_\mathrm{v}}{(r + r_0)^2} + E_\mathrm{b} . $$ {#eq:lit-lab-model}
 
 Subtract the background and take the inverse square root of both sides:
 $$ y = \frac{1}{\sqrt{E_\mathrm{v} - E_\mathrm{b}}} = \frac{1}{\sqrt{I_\mathrm{v}}}\,r + \frac{r_0}{\sqrt{I_\mathrm{v}}} . $$ {#eq:lit-lab-line}
-A plot of $y$ against $r$ is a straight line. Its slope gives the luminous intensity, $I_\mathrm{v} = 1/\text{slope}^2$, and the ratio of the intercept to the slope gives $r_0$. If the light did not fall as the inverse square, the points would lie on a curve.
+A plot of $y$ against $r$ is a straight line. Its slope gives the luminous intensity: $I_\mathrm{v}$ is one over the square of the slope. The ratio of the intercept to the slope gives $r_0$. If the light did not fall as the inverse square, the points would lie on a curve.
 
 ::: lab lab:lit-torch-inverse-square (A torch and the inverse square) {kind=home kit=phone}
 *Goal.* Measure the illuminance of a phone torch at ten distances from \qty{0.20}{m} to \qty{1.50}{m}. Find its luminous intensity to a few percent and the distance $r_0$ of its effective source point. At \qty{0.50}{m}, measure the illuminance at six angles and compare it with the cosine law.
@@ -50,10 +50,10 @@ The background is $E_\mathrm{b} = \qty{0.8}{lx}$. The table gives the readings a
 
 In the first row, $y = 1/\sqrt{\qty{641.8}{lx} - \qty{0.8}{lx}} = \qty{0.0395}{lx^{-1/2}}$. An error $\sigma_E$ in a reading gives the error $\sigma_y = \tfrac{1}{2}\,y\,\sigma_E/(E_\mathrm{v} - E_\mathrm{b})$ in $y$, so a reading with an error of 2 percent gives $y$ with an error of 1 percent. The far points, where the background error of \qty{0.2}{lx} counts more, have larger errors. The straight line that fits best, with each point weighted by $1/\sigma_y^2$, has the slope $0.18975$ with a standard error of $0.00151$, in $\mathrm{lx^{-1/2}\,m^{-1}}$, and the intercept $0.00158$ with a standard error of $0.00052$, in $\mathrm{lx^{-1/2}}$. So
 $$ I_\mathrm{v} = \frac{1}{0.18975^2}\ \mathrm{cd} = \qty{27.8}{cd} , \qquad r_0 = \frac{0.00158}{0.18975}\ \mathrm{m} = \qty{8}{mm} , $$
-with the standard errors \qty{0.4}{cd} and \qty{3}{mm}. The error of $I_\mathrm{v}$ is twice the relative error of the slope, 1.6 percent. The unit of $1/\text{slope}^2$ is $\mathrm{lx\,m^2}$, which is the candela.
+with the standard errors \qty{0.4}{cd} and \qty{3}{mm}. The relative error of $I_\mathrm{v}$, 1.6 percent, is twice the relative error of the slope. The slope has the unit $\mathrm{lx^{-1/2}\,m^{-1}}$, so one over its square has the unit $\mathrm{lx\,m^2}$, which is the candela.
 
 ::: figure fig:lit-lab-record {fig=e3-01-lab-record width=1}
-Simulated readings of the lab, not a measurement. (a) The illuminance against the distance, on logarithmic scales, with the background subtracted. The solid line is @eq:lit-lab-model with the fitted $I_\mathrm{v}$ and $r_0$; the dashed line is the best power law with no $r_0$, whose exponent is $-1.97$. (b) $y$ against $r$ with the straight line that fits best, drawn back to $r = 0$, where its intercept gives $r_0$. (c) The ratio of the reading at the angle $\theta$ to the reading at $\theta = 0$, with the background subtracted, against $\cos\theta$ (dashed line).
+Simulated readings of the lab, not a measurement. (a) The illuminance against the distance, on logarithmic scales, with the background subtracted. The solid line is @eq:lit-lab-model with the fitted $I_\mathrm{v}$ and $r_0$; the dashed line is the best power law with no $r_0$, whose exponent is $-1.97$. (b) $y$ against $r$ with the straight line that fits best, drawn back to $r = 0$, where its intercept gives $r_0$. (c) The ratio of the reading at the angle $\theta$ to the reading at $\theta = 0$, with the background subtracted, against $\theta$, with $\cos\theta$ (dashed line).
 :::
 
 The line passes through all ten points within their errors: the sum of the squares of the residuals, each divided by its error squared, is 4.1 for 8 degrees of freedom. The inverse square law holds from \qty{0.2}{m} to \qty{1.5}{m}. The fitted $I_\mathrm{v}$ agrees with the value of the model, \qty{28.0}{cd}, within one standard error, and so does $r_0$.

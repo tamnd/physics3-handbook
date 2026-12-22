@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/01-what-light-is/solutions.md
-source_hash: "d581382e"
+source_hash: "f3b89107"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,33 @@ reviewed_by: ""
 3. $\nu = c/\lambda = 3{,}00 \times 10^8/(532 \times 10^{-9}) = \qty{5.64e14}{Hz}$, và $\lambda = 3{,}00 \times 10^8/(6{,}00 \times 10^{14}) = \qty{500}{nm}$.
 4. Theo @eq:lit-spread, ánh sáng loe ra mỗi bên khoảng $\lambda L/a = 500 \times 10^{-9} \times 3{,}0/(0{,}20 \times 10^{-3}) = \qty{7.5}{mm}$, nên vệt sáng rộng khoảng \qty{15}{mm}, rộng hơn khe rất nhiều.
 5. Sóng vô tuyến có bước sóng cỡ mét, lớn ngang góc nhà, và chúng uốn quanh góc đó. Ánh sáng có bước sóng chưa tới một micrômét, nên sự loe ra của nó sau một ngôi nhà quá nhỏ để thấy được.
+:::
+
+::: answer chk:lit-em-wave
+1. Cả hai đều chuyển động với tốc độ $c$ trong chân không. Vi sóng có $\lambda = c/\nu = 2{,}998 \times 10^8/(2{,}45 \times 10^9) = \qty{0.122}{m}$.
+2. Tăng 2 lần, vì $I$ tăng theo $E_0^2$.
+3. Dòng điện bám theo giá trị trung bình của $E^2$ qua nhiều chu kì, và giá trị trung bình này như nhau với mọi pha của sóng.
+4. $h\nu = hc/\lambda = 6{,}626 \times 10^{-34} \times 2{,}998 \times 10^8/(532 \times 10^{-9}) = \qty{3.73e-19}{J}$, tức \qty{2.33}{eV}.
+:::
+
+::: answer chk:lit-matter
+1. $v = c/n = 2{,}998 \times 10^8/2{,}417 = \qty{1.24e8}{m/s}$.
+2. $\nu = c/\lambda = \qty{5.64e14}{Hz}$, như nhau trong thủy tinh, và $\lambda_n = 532/1{,}52 = \qty{350}{nm}$.
+3. $L_\mathrm{opt} = 1{,}333 \times 2{,}0 + 1{,}000 \times 3{,}0 = \qty{5.67}{cm}$, và $t = 0{,}0567/(2{,}998 \times 10^8) = \qty{1.89e-10}{s}$.
+4. Hằng số điện môi đến từ các trường chậm, vốn làm quay các phân tử có cực của nước. Ánh sáng đổi trường của nó khoảng $10^{15}$ lần mỗi giây, quá nhanh đối với các phân tử, nên chỉ các electron đáp ứng.
+:::
+
+::: answer chk:lit-measuring
+1. Độ rọi, tính bằng lux.
+2. $K = 683 \times 0{,}631 = \qty{431}{lm/W}$.
+3. Ngay dưới đèn, $20/1{,}5^2 = \qty{8.9}{lx}$. Ở \qty{30}{°}, khoảng cách là $1{,}5/\cos 30° = \qty{1.73}{m}$, nên $E_\mathrm{v} = 20 \times 0{,}866/1{,}73^2 = \qty{5.8}{lx}$.
+4. Cảm biến gán cho mỗi bước sóng trọng số $V(\lambda)$, và $V$ bằng 0,107 ở \qty{650}{nm} nhưng gần bằng 1 ở vùng lục.
+:::
+
+::: answer chk:lit-torch-lab
+1. Vì $1/\sqrt{E_\mathrm{v} - E_\mathrm{b}}$ là một đường thẳng theo $r$, có độ dốc và tung độ gốc cho $I_\mathrm{v}$ và $r_0$, còn một đường cong thì khó kiểm tra hơn.
+2. Mọi giá trị của $y$ giảm theo cùng hệ số $1/\sqrt{1{,}15}$. Độ dốc giảm theo hệ số này, nên $I_\mathrm{v}$, một chia cho bình phương của độ dốc, cao hơn 15 phần trăm. Tỉ số giữa tung độ gốc và độ dốc, $r_0$, không thay đổi.
+3. $E_\mathrm{v} = 27{,}8/(2{,}00 + 0{,}008)^2 + 0{,}8 = \qty{7.7}{lx}$.
 :::
 
 ## Bài tập
@@ -162,4 +189,141 @@ reviewed_by: ""
 (b) $a^* = \sqrt{2{,}44 \times 550 \times 10^{-9} \times 0{,}30} = \qty{6.35e-4}{m} = \qty{0.635}{mm}$, và độ nhòe nhỏ nhất là \qty{1.27}{mm}. Ảnh Mặt Trời rộng $0{,}30 \times 9{,}30 \times 10^{-3} = \qty{2.79}{mm}$, nên độ nhòe gần bằng một nửa ảnh: bạn thấy một đốm tròn có mép mờ, và không thấy chi tiết nào trên Mặt Trời.
 
 (c) $2a^*/d' = 2\sqrt{2{,}44\,\lambda d'}/d' = 2\sqrt{2{,}44\,\lambda/d'}$, giảm theo $1/\sqrt{d'}$. Ảnh của một cảnh ở xa tăng theo $d'$, nhưng độ nhòe nhỏ nhất chỉ tăng theo $\sqrt{d'}$. Vì thế một máy ảnh dài hơn cho thấy các góc nhỏ hơn: một máy ảnh dài gấp bốn lần cho thấy các chi tiết nhỏ bằng một nửa.
+:::
+
+::: answer exr:lit-green-pointer
+(a) $I = \qty{566}{W/m^2}$, $E_0 = \qty{653}{V/m}$ và $B_0 = \qty{2.18}{\micro T}$. (b) \qty{3.73e-19}{J}, và \qty{2.68e15}{s^{-1}}. (c) Trường nhỏ hơn, vì chùm sáng rộng hơn, và các photon ít hơn, vì mỗi photon mang nhiều năng lượng hơn.
+:::
+
+::: solution exr:lit-green-pointer
+(a) Diện tích của chùm sáng là $\pi(\qty{0.75e-3}{m})^2 = \qty{1.77e-6}{m^2}$, nên $I = \qty{1.0e-3}{W}/\qty{1.77e-6}{m^2} = \qty{566}{W/m^2}$. Theo @eq:lit-irradiance, $E_0 = \sqrt{2 \times 566/(2{,}998 \times 10^8 \times 8{,}854 \times 10^{-12})} = \qty{653}{V/m}$, và $B_0 = E_0/c = \qty{2.18}{\micro T}$.
+
+(b) $h\nu = hc/\lambda = \qty{3.73e-19}{J}$, tức \qty{2.33}{eV}. Số photon trong mỗi giây là $\qty{1.0e-3}{W}/\qty{3.73e-19}{J} = \qty{2.68e15}{s^{-1}}$.
+
+(c) Chùm sáng đỏ rộng \qty{1.0}{mm} có $E_0 = \qty{979}{V/m}$. Chùm sáng lục có diện tích gấp 2,25 lần, nên độ rọi năng lượng của nó nhỏ hơn 2,25 lần và trường của nó nhỏ hơn 1,5 lần. Photon lục mang năng lượng gấp $650/532 = 1{,}22$ lần photon đỏ, nên cùng một công suất cần ít photon hơn 1,22 lần: $3{,}27 \times 10^{15}/1{,}22 = \num{2.68e15}$.
+:::
+
+::: answer exr:lit-square-window
+(c) $1{,}7 \times 10^{-7}$. (d) Khoảng 8 chu kì, \qty{17}{fs}.
+:::
+
+::: solution exr:lit-square-window
+(a) Dùng $\cos^2 u = \tfrac{1}{2}(1 + \cos 2u)$. Khi đó
+$$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\left[t + \frac{\sin 2\omega t}{2\omega}\right]_0^T = \frac{E_0^2}{2}\left(1 + \frac{\sin 2\omega T}{2\omega T}\right) . $$
+
+(b) Sin nằm giữa $-1$ và 1, nên số hạng thứ hai trong ngoặc có độ lớn nhiều nhất bằng $1/(2\omega T)$. Giá trị trung bình khác $\tfrac{1}{2}E_0^2$ nhiều nhất bằng phần này của $\tfrac{1}{2}E_0^2$.
+
+(c) $\omega = 2\pi \times 4{,}61 \times 10^{14} = \qty{2.90e15}{s^{-1}}$, nên $2\omega T = 5{,}80 \times 10^{6}$, và phần này nhiều nhất bằng $1{,}7 \times 10^{-7}$. Một đầu thu thực không bắt đầu và dừng đột ngột, điều này làm sai số còn nhỏ hơn nữa.
+
+(d) Phần này bằng 0,01 khi $2\omega T = 100$, nên $T = 50/\omega = \qty{1.7e-14}{s}$. Một chu kì là $1/\nu = \qty{2.17e-15}{s}$, nên thời gian này khoảng 8 chu kì. Mọi đầu thu ánh sáng thực đều lấy trung bình qua nhiều chu kì hơn thế rất nhiều.
+:::
+
+::: answer exr:lit-taylor
+(a) $2{,}4 \times 10^{6}$. (b) \qty{4.2e-13}{W}, khoảng \qty{1.2e6}{s^{-1}}. (c) Khoảng \qty{260}{m}, nên trung bình có 0,004 photon trong dụng cụ.
+:::
+
+::: solution exr:lit-taylor
+(a) Tấm kính ảnh cần cùng một năng lượng cho một bức ảnh tốt, nên hệ số là tỉ số của các thời gian: $2000 \times \qty{3600}{s}/\qty{3}{s} = \num{2.4e6}$.
+
+(b) Ánh sáng yếu có $\qty{1.0e-6}{W}/\num{2.4e6} = \qty{4.2e-13}{W}$. Một photon \qty{550}{nm} mang $hc/\lambda = \qty{3.61e-19}{J}$, nên khoảng $4{,}2 \times 10^{-13}/3{,}61 \times 10^{-19} = \qty{1.2e6}{s^{-1}}$ photon tới nơi.
+
+(c) Trong một giây, các photon lấp đầy một đoạn chùm sáng dài \qty{3.0e8}{m}, nên chúng cách nhau $\qty{3.0e8}{m}/\num{1.2e6} = \qty{260}{m}$. Trong \qty{1}{m} của dụng cụ, trung bình có $1/260 = 0{,}004$ photon. Vậy hầu như lúc nào trong hộp cũng không có photon nào hoặc chỉ có một photon, và các vân vẫn hình thành. Các con số của (b) không phải của chính Taylor, nhưng mọi giá trị hợp lí đều cho một khoảng cách lớn hơn hộp rất nhiều.
+:::
+
+::: answer exr:lit-diver
+(a) \qty{5.09e14}{Hz}. (b) \qty{2.25e8}{m/s} và \qty{442}{nm}. (c) Vàng.
+:::
+
+::: solution exr:lit-diver
+(a) Tần số là tần số trong không khí, $\nu = c/\lambda = 2{,}998 \times 10^8/(589 \times 10^{-9}) = \qty{5.09e14}{Hz}$.
+
+(b) $v = c/n = \qty{2.25e8}{m/s}$, và $\lambda_n = 589/1{,}333 = \qty{442}{nm}$.
+
+(c) Thợ lặn thấy màu vàng. Màu phụ thuộc vào tần số, hay vào năng lượng của mỗi photon, và tần số không thay đổi trong nước. Sau đó ánh sáng đi vào mắt của thợ lặn, và võng mạc đáp ứng với tần số của nó (@mis:lit-colour-water).
+:::
+
+::: answer exr:lit-fibre-index
+(a) 1,469. (b) \qty{0.490}{ms}. (c) Dài hơn \qty{0.156}{ms}.
+:::
+
+::: solution exr:lit-fibre-index
+(a) Tốc độ trong sợi quang là $\qty{10.0}{m}/\qty{49.0e-9}{s} = \qty{2.04e8}{m/s}$, nên $n = c/v = 2{,}998 \times 10^8 \times 49{,}0 \times 10^{-9}/10{,}0 = 1{,}469$.
+
+(b) Thời gian tăng theo chiều dài: $\qty{49.0}{ns} \times 10^5/10 = \qty{4.90e-4}{s} = \qty{0.490}{ms}$.
+
+(c) Trong chân không, thời gian là $10^5/(2{,}998 \times 10^8) = \qty{0.334}{ms}$, nên sợi quang thêm \qty{0.156}{ms}.
+:::
+
+::: answer exr:lit-routes
+(a) \qty{6.52}{ms} trong sợi quang và \qty{3.96}{ms} bằng vi ba. (b) \qty{5.1}{ms}. (c) \qty{3.82}{ms}.
+:::
+
+::: solution exr:lit-routes
+(a) Theo @eq:lit-optical-path, sợi quang mất $1{,}468 \times \qty{1331e3}{m}/c = \qty{6.52e-3}{s}$. Đường truyền vi ba mất $1{,}0003 \times \qty{1186e3}{m}/c = \qty{3.96e-3}{s}$.
+
+(b) Mỗi chiều, vi ba tiết kiệm \qty{2.56}{ms}, nên thời gian đi và về ngắn hơn \qty{5.1}{ms}. Hai phần ba phần lợi này đến từ chiết suất của thủy tinh, và một phần ba đến từ đường truyền ngắn hơn.
+
+(c) Không tín hiệu nào nhanh hơn $c$ trong chân không, và đường ngắn nhất là đường trên bề mặt, nếu bạn không đào xuyên qua Trái Đất. Vậy thời gian ngắn nhất là $\qty{1145e3}{m}/c = \qty{3.82}{ms}$. Tuyến vi ba sai khác không quá 4 phần trăm so với giới hạn này.
+:::
+
+::: answer exr:lit-plate-waves
+(a) \qty{122}{\micro m}. (b) \qty{0.211}{ps}. (c) \qty{2}{\micro m}.
+:::
+
+::: solution exr:lit-plate-waves
+(a) Bản thay một đoạn không khí dài $d$ bằng một đoạn thủy tinh cùng chiều dài, nên quang lộ tăng thêm $(n - 1)d$ (với $n = 1$ cho không khí). Lượng này bằng 100 bước sóng khi $(n - 1)d = 100\lambda$, nên $d = 100 \times 633 \times 10^{-9}/0{,}52 = \qty{1.22e-4}{m} = \qty{122}{\micro m}$.
+
+(b) Độ trễ là phần quang lộ thêm chia cho $c$: $100 \times 633 \times 10^{-9}/(2{,}998 \times 10^8) = \qty{2.11e-13}{s}$. Đây là 100 chu kì của ánh sáng.
+
+(c) $d$ tỉ lệ với $1/(n - 1)$, nên một sai số 0,01 của $n - 1 = 0{,}52$ cho một sai số tương đối $0{,}01/0{,}52 = 1{,}9$ phần trăm của $d$, khoảng \qty{2}{\micro m}.
+:::
+
+::: answer exr:lit-maxwell-air
+(b) $2{,}95 \times 10^{-4}$, sai khác không quá 1 phần trăm so với giá trị đo được. (c) $\kappa = 1{,}777$ ở tần số của ánh sáng, nhỏ hơn 44 lần so với ở tần số thấp.
+:::
+
+::: solution exr:lit-maxwell-air
+(a) Với $x \ll 1$, $\sqrt{1 + x} \approx 1 + x/2$, hai số hạng đầu của chuỗi nhị thức. Vậy $n = \sqrt{\kappa} \approx 1 + x/2$, và $n - 1 \approx x/2$.
+
+(b) $x = 5{,}9 \times 10^{-4}$, nên $n - 1 = 2{,}95 \times 10^{-4}$. Giá trị đo được $2{,}93 \times 10^{-4}$ nhỏ hơn 0,7 phần trăm. Các phân tử của không khí, $\mathrm{N_2}$ và $\mathrm{O_2}$, không có lưỡng cực, nên hệ thức này đúng.
+
+(c) Đọc @eq:lit-maxwell-index theo chiều ngược lại: $\kappa = n^2 = 1{,}333^2 = 1{,}777$. Ở tần số thấp, $\kappa = 78{,}5$, lớn hơn 44 lần, vì các lưỡng cực của các phân tử quay theo một trường chậm nhưng không quay theo trường của ánh sáng.
+:::
+
+::: answer exr:lit-lux-to-watts
+(a) Khoảng \qty{1000}{W/m^2}, khoảng ba phần tư giá trị phía trên khí quyển. (b) Khoảng \qty{10000}{lx}. (c) Khoảng \qty{86000}{lx}.
+:::
+
+::: solution exr:lit-lux-to-watts
+(a) $I = E_\mathrm{v}/K = \qty{100000}{lx}/\qty{100}{lm/W} = \qty{1000}{W/m^2}$. Không khí tán xạ và hấp thụ khoảng một phần tư ánh sáng, và nhiều hơn khi Mặt Trời ở thấp.
+
+(b) Diện tích của vệt sáng là $\pi(\qty{1.5e-3}{m})^2 = \qty{7.07e-6}{m^2}$, và quang thông của chùm sáng đỏ là \qty{0.073}{lm}. Vậy $E_\mathrm{v} = 0{,}073/7{,}07 \times 10^{-6} = \qty{1.0e4}{lx}$.
+
+(c) Chùm sáng lục có \qty{0.60}{lm}, nên $E_\mathrm{v} = \qty{8.6e4}{lx}$. Vệt sáng đỏ có độ rọi bằng một phần mười độ rọi của ánh sáng Mặt Trời, và vệt sáng lục có độ rọi gần bằng ánh sáng Mặt Trời. Độ rọi năng lượng của cả hai vệt sáng là \qty{141}{W/m^2}, bằng một phần mười ánh sáng Mặt Trời: mắt gán trọng số lớn hơn cho ánh sáng lục.
+:::
+
+::: answer exr:lit-desk-lamp
+(b) \qty{400}{lx} và \qty{141}{lx}. (c) $x = 0{,}766h = \qty{0.38}{m}$. (d) $h = \qty{0.35}{m}$, với \qty{154}{lx}.
+:::
+
+::: solution exr:lit-desk-lamp
+(a) Điểm đó ở khoảng cách $r = \sqrt{h^2 + x^2}$ tới đèn. Ánh sáng tới theo góc $\theta$ so với phương thẳng đứng, cũng là pháp tuyến của mặt bàn, với $\cos\theta = h/r$. Theo @eq:lit-inverse-square, $E_\mathrm{v} = I_\mathrm{v}\cos\theta/r^2 = I_\mathrm{v}h/r^3 = I_\mathrm{v}h/(h^2 + x^2)^{3/2}$.
+
+(b) Tại $x = 0$, $E_\mathrm{v} = I_\mathrm{v}/h^2 = 100/0{,}25 = \qty{400}{lx}$. Tại $x = \qty{0.50}{m}$, $h^2 + x^2 = \qty{0.50}{m^2}$ và $(h^2 + x^2)^{3/2} = \qty{0.354}{m^3}$, nên $E_\mathrm{v} = 100 \times 0{,}50/0{,}354 = \qty{141}{lx}$.
+
+(c) Với $u = x/h$, tỉ số so với điểm ngay dưới đèn là $(1 + u^2)^{-3/2}$. Nó bằng $\tfrac{1}{2}$ khi $1 + u^2 = 2^{2/3} = 1{,}587$, nên $u = 0{,}766$ và $x = \qty{0.383}{m}$.
+
+(d) Lấy đạo hàm của $h(h^2 + x^2)^{-3/2}$ theo $h$ và cho nó bằng không: $(h^2 + x^2) - 3h^2 = 0$, nên $h = x/\sqrt{2} = \qty{0.354}{m}$. Khi đó $E_\mathrm{v} = 100 \times 0{,}354/(0{,}125 + 0{,}25)^{3/2} = \qty{154}{lx}$. Một ngọn đèn quá cao thì ở xa cuốn sách, còn một ngọn đèn quá thấp thì chiếu ánh sáng xiên lên cuốn sách.
+:::
+
+::: answer exr:lit-lab-check
+(a) \qty{25.6}{lx\,m^2} và \qty{27.0}{lx\,m^2}. (b) \qty{27.8}{lx\,m^2} và \qty{27.3}{lx\,m^2}. (c) Nhỏ hơn 1,5 phần trăm.
+:::
+
+::: solution exr:lit-lab-check
+(a) Tại \qty{0.20}{m}, $(641{,}8 - 0{,}8) \times 0{,}20^2 = \qty{25.6}{lx\,m^2}$. Tại \qty{1.50}{m}, $(12{,}8 - 0{,}8) \times 1{,}50^2 = \qty{27.0}{lx\,m^2}$. Chúng khác nhau 5 phần trăm, nhiều hơn các sai số 2 hoặc 4 phần trăm. Điểm gần thấp hơn.
+
+(b) Tại \qty{0.20}{m}, $641{,}0 \times 0{,}2083^2 = \qty{27.8}{lx\,m^2}$. Tại \qty{1.50}{m}, $12{,}0 \times 1{,}5083^2 = \qty{27.3}{lx\,m^2}$. Giờ đây chúng phù hợp với nhau trong phạm vi sai số của điểm xa, là 4 phần trăm. Độ lệch \qty{8}{mm} quan trọng nhất ở $r$ nhỏ: nó bằng 4 phần trăm của \qty{0.20}{m}, và 8 phần trăm trong $r^2$.
+
+(c) Khi đó cảm biến nhận ánh sáng theo góc \qty{10}{°}, và số đọc của nó giảm theo hệ số $\cos 10° = 0{,}985$ ở mọi khoảng cách. Giá trị $I_\mathrm{v}$ đã khớp giảm theo cùng hệ số, 1,5 phần trăm, và $r_0$ không thay đổi. Sai số này nhỏ hơn sai số của hiệu chuẩn.
 :::

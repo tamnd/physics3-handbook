@@ -3437,6 +3437,82 @@
   dim: T^-1
   unit: Hz
   home: E3/01-what-light-is
+# E3 chapter 1, part 2
+- symbol: 'I'
+  name: irradiance
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/01-what-light-is
+- symbol: 'E_0'
+  name: amplitude of the electric field of a light wave
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: E3/01-what-light-is
+- symbol: 'n'
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'v'
+  name: speed of light in a material
+  dim: L T^-1
+  unit: m/s
+  home: E3/01-what-light-is
+- symbol: 'L_\mathrm{opt}'
+  name: optical path length
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: '\kappa'
+  name: dielectric constant
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: 'K'
+  name: luminous efficacy
+  dim: J M^-1 L^-2 T^3
+  unit: lm/W
+  home: E3/01-what-light-is
+- symbol: 'K_\mathrm{cd}'
+  name: luminous efficacy of green light of 540 THz
+  dim: J M^-1 L^-2 T^3
+  unit: lm/W
+  home: E3/01-what-light-is
+- symbol: 'V'
+  name: luminous efficiency function
+  dim: 1
+  unit: 1
+  home: E3/01-what-light-is
+- symbol: '\Phi_\mathrm{v}'
+  name: luminous flux
+  dim: J
+  unit: lm
+  home: E3/01-what-light-is
+- symbol: 'E_\mathrm{v}'
+  name: illuminance
+  dim: L^-2 J
+  unit: lx
+  home: E3/01-what-light-is
+- symbol: 'E_\mathrm{b}'
+  name: background illuminance
+  dim: L^-2 J
+  unit: lx
+  home: E3/01-what-light-is
+- symbol: 'I_\mathrm{v}'
+  name: luminous intensity
+  dim: J
+  unit: cd
+  home: E3/01-what-light-is
+- symbol: 'r_0'
+  name: distance of the effective source point behind the glass of a lamp
+  dim: L
+  unit: m
+  home: E3/01-what-light-is
+- symbol: 'y'
+  name: inverse square root of an illuminance
+  dim: L J^-1/2
+  unit: lx^-1/2
+  home: E3/01-what-light-is
 
 # A1 Astronomy
 
