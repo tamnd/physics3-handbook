@@ -47,8 +47,8 @@ def panel(c, tilt, vb, braking):
     open_arrow(c, p, (p[0] + V, p[1]), w=0.035, head=0.15)
     open_arrow(c, (-0.6, -0.4), (-0.6 + vb, -0.4), color="ink", w=0.035, head=0.15)
     if braking:
-        ph.force(c, (0.0, 0.06), (-0.75, 0.0), color="ink")
-        c.text((-0.8, 0.12), "friction of the floor", pos="above left")
+        ph.force(c, (-0.2, 0.12), (-0.7, 0.0), color="ink")
+        c.text((-0.9, 0.12), "friction of the floor", pos="above left")
     return p
 
 
