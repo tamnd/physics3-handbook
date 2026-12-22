@@ -499,6 +499,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: speed of sound in air, 343 m/s at 20 °C
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: the coupling of two oscillators
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -534,6 +537,9 @@ symbols:
         meaning: the length of a zigzag of a knuckleball
       - scope: F3/05-gradient
         meaning: the thermal conductivity
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: an eigenvalue
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1149,6 +1155,9 @@ symbols:
         meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: the detuning of two oscillators
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -1471,6 +1480,9 @@ symbols:
         meaning: the shape of a normal mode
       - scope: F3/01-vectors-complex
         meaning: a vector
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: a mode shape
   # M2 Oscillations and Waves, chapter 5
   - latex: 'y_j'
     macro: 'y_j'
@@ -2291,6 +2303,10 @@ symbols:
     macro: '\mathsf{I}'
     meaning: the identity matrix
     volume: F3
+    local:
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: the identity matrix, or the inertia tensor of a body
   - latex: '\mathsf{A}^{-1}'
     macro: '\mathsf{A}^{-1}'
     meaning: 'the inverse of $\mathsf{A}$'
@@ -2310,6 +2326,39 @@ symbols:
   - latex: '\sigma_\mathrm{min}'
     macro: '\sigma_\mathrm{min}'
     meaning: the smallest stretch of a matrix
+    volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 11
+  - latex: '\mathbf{v}'
+    macro: '\mathbf{v}'
+    meaning: an eigenvector
+    volume: F3
+  - latex: '\operatorname{tr}\mathsf{A}'
+    macro: '\operatorname{tr}\mathsf{A}'
+    meaning: the trace, the sum of the diagonal entries
+    volume: F3
+  - latex: '\mathsf{Q}'
+    macro: '\mathsf{Q}'
+    meaning: the orthogonal matrix of the unit eigenvectors
+    volume: F3
+  - latex: '\mathsf{\Lambda}'
+    macro: '\mathsf{\Lambda}'
+    meaning: the diagonal matrix of the eigenvalues
+    volume: F3
+  - latex: 'q_i'
+    macro: 'q_i'
+    meaning: a normal coordinate
+    volume: F3
+  - latex: 'k'''
+    macro: 'k'''
+    meaning: 'the spring between the oxygen atoms of CO$_2$'
+    volume: F3
+  - latex: '\tilde\nu'
+    macro: '\tilde\nu'
+    meaning: a wave number
+    volume: F3
+  - latex: 'R(\mathbf{x})'
+    macro: 'R(\mathbf{x})'
+    meaning: the Rayleigh quotient
     volume: F3
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'
