@@ -5,7 +5,7 @@ title: Misconceptions about the distances of the stars
 The distances of the stars are far outside daily life, and wrong ideas about them are common. Each box below names one, says why it fails and points to the section that settles it.
 
 ::: misconception mis:dst-same-distance (The stars are all at the same distance)
-"The stars sit on one dome, all at the same distance." The sky looks like a dome because the eye cannot judge the distance of a point of light. The parallaxes say otherwise. Proxima Centauri is $\qty{1.30}{pc}$ away and Sirius $\qty{2.64}{pc}$ [@reyle2021], while Deneb is about $\qty{430}{pc}$ away [@vanleeuwen2007]. The stars of Orion alone lie between 77 and 714 pc, @fig:dst-mis-constellations. The parallax of @sec:dst-parallax measures each distance on its own.
+"The stars sit on one dome, all at the same distance." The sky looks like a dome because the eye cannot judge the distance of a point of light. The parallaxes say otherwise. Proxima Centauri is $\qty{1.30}{pc}$ away and Sirius $\qty{2.64}{pc}$ [@reyle2021], while Deneb is about $\qty{430}{pc}$ away [@vanleeuwen2007]. Even the stars of Orion lie between 77 and 714 pc, @fig:dst-mis-constellations. The parallax of @sec:dst-parallax measures each distance on its own.
 :::
 
 ::: misconception mis:dst-light-year-time (A light-year is a time)

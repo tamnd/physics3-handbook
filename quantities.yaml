@@ -3740,6 +3740,77 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: A1/04-light-and-telescopes
+# A1 chapter 6, sections 05 and 07 (part C)
+- symbol: m_X
+  name: apparent magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: m_V
+  name: apparent magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_X
+  name: absolute magnitude in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_V
+  name: absolute magnitude in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_{X,\odot}
+  name: absolute magnitude of the Sun in the band X
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: M_{V,\odot}
+  name: absolute magnitude of the Sun in the band V
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: L_X
+  name: luminosity in the band X
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_V
+  name: luminosity in the band V
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_{X,\odot}
+  name: luminosity of the Sun in the band X
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: L_{V,\odot}
+  name: luminosity of the Sun in the band V
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/06-distances-to-the-stars
+- symbol: F_V
+  name: flux in the band V
+  dim: M T^-3
+  unit: W/m^2
+  home: A1/06-distances-to-the-stars
+- symbol: A_X
+  name: dimming by dust in the band X, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: A_V
+  name: dimming by dust in the band V, in magnitudes
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \sigma_\varpi
+  name: standard error of the parallax
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
 - symbol: I
   name: electric current
   dim: I
