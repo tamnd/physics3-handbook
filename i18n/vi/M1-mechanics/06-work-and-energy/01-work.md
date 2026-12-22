@@ -75,7 +75,7 @@ Từ \qty{0.10}{m} đến \qty{0.30}{m}, lò xo giãn thêm một đoạn gấp 
 
 ## Công của trọng lực trên một đường đi bất kì
 
-Lên đồi theo con đường dài và thoai thỏai có tốn ít công chống lại trọng lực hơn theo con đường ngắn và dốc không? Gần mặt đất, trọng lượng $\mathbf{F}_g = m\mathbf{g} = -mg\,\hat{\mathbf{y}}$ như nhau tại mọi điểm. Một quả bóng đi từ A đến B theo một đường bất kì, như trên @fig:work-gravity-path. Trên mỗi đoạn ngắn $\mathrm{d}\mathbf{r} = (\mathrm{d}x, \mathrm{d}y, \mathrm{d}z)$, công bằng $\mathbf{F}_g\cdot\mathrm{d}\mathbf{r} = -mg\,\mathrm{d}y$, vì trọng lượng không có thành phần theo $x$ hay $z$. Cộng các đoạn lại:
+Lên đồi theo con đường dài và thoai thoải có tốn ít công chống lại trọng lực hơn theo con đường ngắn và dốc không? Gần mặt đất, trọng lượng $\mathbf{F}_g = m\mathbf{g} = -mg\,\hat{\mathbf{y}}$ như nhau tại mọi điểm. Một quả bóng đi từ A đến B theo một đường bất kì, như trên @fig:work-gravity-path. Trên mỗi đoạn ngắn $\mathrm{d}\mathbf{r} = (\mathrm{d}x, \mathrm{d}y, \mathrm{d}z)$, công bằng $\mathbf{F}_g\cdot\mathrm{d}\mathbf{r} = -mg\,\mathrm{d}y$, vì trọng lượng không có thành phần theo $x$ hay $z$. Cộng các đoạn lại:
 $$ W_g = \int_C (-mg)\,\mathrm{d}y = -mg\,(y_B - y_A) = -mg\,\Delta y . $$ {#eq:work-gravity}
 Các phần đi ngang của đường đi không được tính. Một quả bóng rơi thẳng xuống \qty{2}{m} và một quả bóng lăn xuống \qty{2}{m} theo một máng nghiêng dài uốn khúc nhận cùng một công của trọng lực, bằng $mg \times \qty{2}{m}$. Một đường đi lên rồi đi xuống trở lại nhận công dương trên đoạn đi xuống và một công âm có cùng độ lớn trên đoạn đi lên.
 

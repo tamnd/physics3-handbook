@@ -1,12 +1,12 @@
 ---
 title: Bảo toàn mômen động lượng
 source: content/M1-mechanics/09-angular-momentum/02-conservation-of-angular-momentum.md
-source_hash: "267a9eec"
+source_hash: "4413afff"
 translator: agent:m1ch09
 reviewed_by: ""
 ---
 
-Một [vận động viên trượt băng]{.idx} quay chậm với hai tay dang ra. Cô thu tay vào, và cô quay nhanh hơn ba hay bốn lần. Không ai đẩy cô, và mặt băng gần như không tạo ra mômen lực nào. Một [vận động viên nhảy cầu]{.idx} rời ván nhảy với một chuyển động quay chậm rồi co người lại, và chuyển động quay trở nên đủ nhanh cho hai vòng rưỡi lộn người. Mục này cho thấy một vật gồm nhiều hạt cũng tuân theo định lí mômen động lượng của Mục 9.1, chỉ với các mômen của ngoại lực. Khi không có mômen ngoại lực, mômen động lượng toàn phần giữ nguyên, và vật chỉ có thể thay đổi tốc độ quay bằng cách thay đổi hình dạng của nó.
+Một [vận động viên trượt băng]{.idx} dang hai tay và quay chậm. Cô thu tay vào, và cô quay nhanh gấp ba hay bốn lần. Không ai đẩy cô, và mặt băng gần như không tạo ra mômen lực nào. Một [vận động viên nhảy cầu]{.idx} rời ván nhảy khi người còn quay chậm rồi co người lại, và thế là đủ nhanh để lộn hai vòng rưỡi. Cơ thể cô không phải là một hạt mà gồm rất nhiều hạt, và các hạt ấy lúc nào cũng kéo và đẩy lẫn nhau. Mục này cho thấy mọi nội lực đó đều triệt tiêu: chỉ mômen ngoại lực mới làm thay đổi được mômen động lượng toàn phần. Khi không có mômen ngoại lực, mômen động lượng toàn phần giữ nguyên, và vật chỉ có thể quay nhanh hay chậm hơn bằng cách thay đổi hình dạng.
 
 ## Hệ nhiều hạt
 
@@ -34,14 +34,14 @@ Lean kiểm tra hai phần cho một hệ có hữu hạn chất điểm. Chất
 (a) Hai hạt kéo nhau bằng các lực $\mathbf{F}_{12}$ và $\mathbf{F}_{21} = -\mathbf{F}_{12}$, nằm trên đường thẳng nối chúng. Hai lực có cùng cánh tay đòn $r_\perp$ đối với $O$, nên mômen của chúng triệt tiêu nhau. (b) Nếu hai lực bằng nhau và ngược chiều nhưng không cùng giá, chúng tạo thành một ngẫu lực. Khi đó mômen của chúng không triệt tiêu, và cặp hạt có thể tự quay nhanh lên. Trong cơ học, người ta chưa biết lực nào giữa các vật có tính chất như vậy.
 :::
 
-Từ đó ta có định luật. Bằng chứng cho định luật là chiếc ghế xoay ở @sec:angular-momentum-lab, và cả mọi quỹ đạo, mọi con quay và mọi vệ tinh.
+Phép suy ra này dẫn ta đến một định luật. Bằng chứng cho định luật là chiếc ghế xoay ở @sec:angular-momentum-lab, và cả mọi quỹ đạo, mọi con quay và mọi vệ tinh.
 
 ::: law law:conservation-of-angular-momentum (Bảo toàn mômen động lượng) {evidence=lab:swivel-chair lean="none: an empirical law; the derivation der:angular-momentum-conservation-system carries the Lean tie"}
 Khi tổng mômen ngoại lực tác dụng lên một hệ đối với một điểm cố định bằng không, mômen động lượng toàn phần của hệ đối với điểm đó không đổi:
 $$ \mathbf{L} = \sum_i \mathbf{r}_i\times\mathbf{p}_i = \text{hằng số} . $$ {#eq:l-conservation}
 :::
 
-Đây là định luật **bảo toàn mômen động lượng**. Nó là một định luật cùng loại với định luật bảo toàn động lượng (Chương 5). Các nội lực có thể chuyển mômen động lượng từ phần này sang phần khác của hệ, nhưng không thể thay đổi tổng. Định luật này là một định luật vectơ. Nếu chỉ một thành phần của mômen ngoại lực bằng không, chẳng hạn $\tau_z^{\text{ext}} = 0$, thì chỉ $L_z$ không đổi. Chiếc ghế trong bài thí nghiệm quay quanh một trục thẳng đứng trên một ổ trục tốt. Trọng lực và sàn nhà tạo ra các mômen đối với những trục nằm ngang, nhưng gần như không tạo ra mômen nào đối với trục thẳng đứng, nên $L_z$ không đổi.
+Đây là định luật **bảo toàn mômen động lượng**. Nó là một định luật cùng loại với định luật bảo toàn động lượng (Chương 5). Các nội lực có thể chuyển mômen động lượng từ phần này sang phần khác của hệ, nhưng không thể thay đổi tổng. Định luật này là một định luật vectơ. Nếu chỉ một thành phần của mômen ngoại lực bằng không, chẳng hạn $\tau_z^{\text{ext}} = 0$, thì chỉ $L_z$ không đổi. Chiếc ghế trong bài thí nghiệm quay quanh một trục thẳng đứng trên một ổ trục tốt. Trọng lượng và lực của sàn nhà tạo ra các mômen đối với những trục nằm ngang, nhưng gần như không tạo ra mômen nào đối với trục thẳng đứng, nên $L_z$ không đổi.
 
 ## Mômen động lượng quỹ đạo và mômen động lượng riêng
 
@@ -82,14 +82,14 @@ $$ \frac{\qty{2.66e40}{kg m^2/s}}{\qty{5.86e33}{kg m^2/s}} = 4.5\times10^{6} . $
 
 Khi mômen ngoại lực đối với trục quay bằng không, $I\omega$ không đổi. Một vật thay đổi mômen quán tính từ $I_1$ sang $I_2$ sẽ thay đổi vận tốc góc từ $\omega_1$ sang
 $$ \omega_2 = \frac{I_1}{I_2}\,\omega_1 . $$ {#eq:i-omega-constant}
-Mômen quán tính nhỏ hơn thì vật quay nhanh hơn. @fig:skater-arms vẽ một vận động viên trượt băng.
+Mômen quán tính nhỏ hơn thì vật quay nhanh hơn, như @fig:skater-arms cho thấy với vận động viên trượt băng ở đầu mục.
 
 ::: figure fig:skater-arms {fig=m1-09-skater-arms width=1 interactive=skater-arms}
 Một vận động viên trượt băng nhìn từ trên xuống khi dang tay (a) và khi thu tay (b), cùng đồ thị vận tốc góc của cô theo thời gian (c). Cô thu tay vào trong khoảng từ $t = \qty{1.0}{s}$ đến $t = \qty{1.5}{s}$. Mômen quán tính của cô giảm từ $\qty{3.5}{kg m^2}$ xuống $\qty{1.2}{kg m^2}$, và vận tốc góc của cô tăng lên cùng một hệ số. Tích $I\omega$, đường màu xám, không thay đổi. Trên trang web, bạn đặt vị trí hai tay của cô, và $\omega$ thay đổi theo.
 :::
 
 ::: example ex:skater-spin (Vận động viên trượt băng thu tay)
-Một vận động viên trượt băng quay với $f_1 = \qty{1.5}{Hz}$, tức một vòng rưỡi mỗi giây, khi dang tay. Mômen quán tính của cô đối với trục thẳng đứng là $I_1 = \qty{3.5}{kg m^2}$. Cô thu hai tay và một chân vào, và mômen quán tính của cô trở thành $I_2 = \qty{1.2}{kg m^2}$. Tìm tốc độ quay mới của cô.
+Một vận động viên trượt băng dang tay và quay với tần số $f_1 = \qty{1.5}{Hz}$, tức một vòng rưỡi mỗi giây. Mômen quán tính của cô đối với trục thẳng đứng là $I_1 = \qty{3.5}{kg m^2}$. Cô thu hai tay và một chân vào, và mômen quán tính của cô trở thành $I_2 = \qty{1.2}{kg m^2}$. Tìm tốc độ quay mới của cô.
 
 *Ước lượng.* $I$ giảm khoảng 3 lần, nên tốc độ quay tăng lên khoảng 4,5 vòng mỗi giây.
 
