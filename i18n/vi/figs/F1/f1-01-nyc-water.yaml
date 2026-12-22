@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-01-nyc-water.py in Vietnamese.
+'year': 'năm'
+'litres for each person in a day': 'lít cho mỗi người trong một ngày'
+'tree A, 367 L': 'cây A, 367 L'
+'A graph of the water use for each person in a day, in litres, from 0 to 900 up, against the year from 1979 to 2024 across. A shaded band runs from 192 to 703 litres, with a line at 367 litres, the estimate of tree A. The dots of the data start near 806 litres in 1979, stay between about 690 and 810 until 1991, fall to about 590 by 1997, and then fall slowly to 447 litres in 2024. From 1992 on, all dots are inside the band.': 'Đồ thị lượng nước dùng cho mỗi người trong một ngày, tính bằng lít, từ 0 đến 900 theo chiều dọc, theo năm từ 1979 đến 2024 theo chiều ngang. Một dải tô màu chạy từ 192 đến 703 lít, với một đường ở 367 lít, ước lượng của cây A. Các chấm số liệu bắt đầu gần 806 lít năm 1979, ở trong khoảng 690 đến 810 cho đến năm 1991, giảm xuống khoảng 590 vào năm 1997, rồi giảm chậm đến 447 lít năm 2024. Từ năm 1992 trở đi, mọi chấm đều nằm trong dải.'

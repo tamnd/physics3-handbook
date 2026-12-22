@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-01-exr-class-guesses.py in Vietnamese.
+'guess': 'số đoán'
+'students': 'số học sinh'
+'BLS count 150': 'số đếm của BLS: 150'
+'A histogram on a log axis from 1 to 100 000, with bins of half a power of ten and the number of students up, from 0 to 10. From left to right the bins hold 1, 5, 4, 10, 2, 4, 1, 2, 1 guesses. A dashed vertical line at 150 is marked BLS count 150.': 'Một biểu đồ cột trên trục logarit từ 1 đến 100 000, với mỗi khoảng là một nửa lũy thừa của mười và số học sinh theo chiều dọc, từ 0 đến 10. Từ trái sang phải, các khoảng chứa 1, 5, 4, 10, 2, 4, 1, 2, 1 số đoán. Một đường thẳng đứng nét đứt ở 150 được ghi là số đếm của BLS: 150.'

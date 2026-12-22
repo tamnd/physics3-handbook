@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-01-shared-error.py in Vietnamese.
+'error of $\ln x_2$': 'sai số của $\ln x_2$'
+'error of $\ln x_1$': 'sai số của $\ln x_1$'
+'(a)~independent errors': '(a)~sai số độc lập'
+'(b)~a shared error': '(b)~sai số chung'
+'Two square scatter plots of 400 simulated points each. The axes are the error of the logarithm of guess 1 across and of guess 2 up, both with ticks at -3, 0 and 3, with a dashed diagonal line through the origin. In plot a the points fill a round cloud around the origin. In plot b all points lie on the diagonal line.': 'Hai đồ thị phân tán hình vuông, mỗi đồ thị có 400 điểm mô phỏng. Trục ngang là sai số của logarit của số đoán 1 và trục dọc là sai số của số đoán 2, cả hai có các vạch ở -3, 0 và 3, với một đường chéo nét đứt qua gốc tọa độ. Ở đồ thị a, các điểm lấp đầy một đám tròn quanh gốc tọa độ. Ở đồ thị b, mọi điểm nằm trên đường chéo.'

@@ -3355,3 +3355,19 @@ entries:
     home: B1
     source: translation of the English term
     note: the sudden fall of the drag coefficient of a sphere when its boundary layer turns turbulent
+  # F1, chapter 1
+  - en: Fermi problem
+    vi: bài toán Fermi
+    home: F1
+    source: university textbooks
+    note: a question answered by an estimate from factors that one can guess
+  - en: geometric-mean estimate
+    vi: ước lượng bằng trung bình nhân
+    home: F1
+    source: university textbooks
+    note: the value sqrt(ab) of a factor with the bounds a and b
+  - en: factor of uncertainty
+    vi: hệ số bất định
+    home: F1
+    source: university textbooks
+    note: the factor e^s by which an estimate can be off; hệ số is the word of the textbooks for a multiplying number
