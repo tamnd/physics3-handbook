@@ -24,7 +24,7 @@ Một số thang dùng hằng ngày là logarit. Mức cường độ âm tính 
 $$ L = 10 \log_{10} \frac{I}{I_0} , $$ {#eq:oom-decibel}
 trong đó $I$ là cường độ của âm, tức là công suất của nó trên mỗi mét vuông, và $I_0 = 10^{-12}$ W/m² ở gần ngưỡng nghe. Mỗi 10 dB là một thừa số mười về cường độ, và mỗi 3 dB là một thừa số khoảng 2. Một cuộc trò chuyện bình thường ở mức 60 đến 70 dB, và một buổi bắn pháo hoa ở mức 140 đến 160 dB [@nidcd2025]. Cường độ của pháo hoa gấp $10^{7}$ đến $10^{10}$ lần cường độ của cuộc trò chuyện (@fig:oom-sound-stars).
 
-[[apparent-magnitude>]] của một ngôi sao, hay cấp sao của nó, là một thang logarit chạy ngược. Một ngôi sao sáng hơn 5 cấp gửi tới Trái Đất lượng ánh sáng nhiều hơn $100$ lần. Vậy thông lượng $F$ của ánh sáng và cấp sao $m$ liên hệ với nhau theo
+[[apparent-magnitude>|Cấp sao biểu kiến]] của một ngôi sao, hay cấp sao của nó, là một thang logarit chạy ngược. Một ngôi sao sáng hơn 5 cấp gửi tới Trái Đất lượng ánh sáng nhiều hơn $100$ lần. Vậy thông lượng $F$ của ánh sáng và cấp sao $m$ liên hệ với nhau theo
 $$ m_1 - m_2 = -2.5 \log_{10} \frac{F_1}{F_2} . $$ {#eq:oom-magnitude}
 Sirius có cấp sao $-1.46$ và Polaris có cấp sao $2.02$ [@hoffleit1991]. Trăng tròn có cấp sao $-12.74$ [@williams2024] và Mặt Trời có cấp sao $-26.74$ [@williams2024sun]. Mặt Trời sáng hơn Sirius 25,3 cấp, tức là một thừa số $10^{25.3/2.5} = 1.3 \times 10^{10}$ về thông lượng. Độ axit của một dung dịch, tức là pH của nó, là thang logarit thứ ba: pH bằng $-\log_{10}$ của nồng độ ion hiđrô tính bằng mol/L.
 
