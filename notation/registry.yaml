@@ -94,6 +94,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the number of teeth of Fizeau''s wheel'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the number of molecules
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -117,6 +120,12 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of uranium-238 to uranium-235'
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the scale factor of a tape'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the number of events in one interval'
@@ -211,6 +220,9 @@ symbols:
     concept: electric-potential-energy
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the gravitational potential energy of a ball of gas'
       - scope: E1/07-magnetic-field
         meaning: the potential energy of a magnetic dipole in a field
       - scope: F3/02-series
@@ -399,6 +411,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the thermodynamic temperature
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the period of a train of pulses'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -564,6 +579,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the thickness of a coin, or the height of a stack of coins'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the height of a top above the phone'
@@ -643,6 +661,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the volume that a source puts out per unit time and per unit depth'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the mass of a molecule
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -698,6 +719,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the number of atoms per unit volume
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the amount of substance
       # E3 chapter 1, part 2
       - scope: E3
         meaning: 'the refractive index'
@@ -960,6 +984,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the RMS noise of a sensor
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the width of a Gaussian pulse'
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the Stefan-Boltzmann constant
@@ -980,6 +1007,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the luminosity of a star'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the luminosity
@@ -1024,6 +1054,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the side of a cubic box
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
@@ -1043,6 +1076,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the mass of a star or a ball of gas'
       - scope: M2/03-resonance
         meaning: the modal mass of a structure
       - scope: F3/03-integrals
@@ -1075,6 +1111,9 @@ symbols:
         meaning: the mass of the large ball
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
+        meaning: the molar mass
+      # T1 Thermal Physics
+      - scope: T1
         meaning: the molar mass
   - latex: 'M_{21}'
     macro: 'M_{21}'
@@ -1111,6 +1150,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: a time constant
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the length of a rectangular pulse'
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1152,6 +1194,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the ratio of the two heat capacities of the air'
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the rate of decay of the amplitude'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1271,6 +1316,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the atomic number of the target
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the compressibility factor of a gas
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -1316,6 +1364,9 @@ symbols:
     local:
       - scope: M2
         meaning: the full width of a resonance at half power
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the rms bandwidth of a pulse'
   - latex: 'p'
     meaning: the power at each moment
     volume: E1
@@ -1861,12 +1912,18 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the frontal area of a body'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: an area
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the area that a beam falls on'
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the area of the skin
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the rate of decay of the population of a state'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
@@ -1981,6 +2038,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of uranium-238 to lead-204 in a body today'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the mean of a distribution'
@@ -2211,6 +2271,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of lead-207 to lead-204 in a body'
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the estimate of the output quantity $Y$'
@@ -2254,6 +2317,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of a function
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the speed of a molecule
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the speed of light in a material'
@@ -2341,6 +2407,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the height of an object; the Planck constant'
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the height of a column of mercury or water
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -2576,6 +2645,10 @@ symbols:
     macro: '\omega_n'
     meaning: the angular frequency of normal mode n
     volume: M2
+    local:
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the angular frequency of a line'
   - latex: '\omega_\mathrm{max}'
     macro: '\omega_\mathrm{max}'
     meaning: the cut-off angular frequency of a chain
@@ -2806,6 +2879,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the density of the metal of a coin'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the mean density of the Earth'
@@ -2873,6 +2949,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'a light time or a round-trip time'
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the rms duration of a pulse'
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
@@ -2931,6 +3010,9 @@ symbols:
     local:
       - scope: B1/03-bounces-and-collisions
         meaning: the speed along the floor before the bounce
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the component of the velocity of a molecule along $x$
   - latex: '\mathbf{v}_\text{BG}'
     macro: '\mathbf{v}_\text{BG}'
     meaning: velocity of B relative to G; the letters name the body and the observer
@@ -2948,10 +3030,31 @@ symbols:
     macro: 'F_\text{net}'
     meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
     volume: S14
+    local:
+      # S14 Motion and Newton's Laws, chapter 8
+      - scope: S14/08-newtons-third-law
+        meaning: for a system, the sum of the external forces on it along one line
   # S14 Motion and Newton's Laws, chapter 7
   - latex: '\propto'
     macro: '\propto'
     meaning: is proportional to
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 8
+  - latex: '\mathbf{F}_\text{AB}'
+    macro: '\mathbf{F}_\text{AB}'
+    meaning: the force of body A on body B, a vector
+    volume: S14
+  - latex: 'F_\text{AB}'
+    macro: 'F_\text{AB}'
+    meaning: 'the size of $\mathbf{F}_\text{AB}$, or its value on a line with a sign'
+    volume: S14
+  - latex: 'm_\text{A}'
+    macro: 'm_\text{A}'
+    meaning: the mass of body A
+    volume: S14
+  - latex: 'm_\text{B}'
+    macro: 'm_\text{B}'
+    meaning: the mass of body B
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
@@ -2995,11 +3098,17 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the molar gas constant
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the ratio of lead-206 to lead-204 in a body'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: position on a line, with a sign
@@ -3413,6 +3522,10 @@ symbols:
   - latex: 'x_i'
     meaning: 'the estimate of the input quantity $X_i$'
     volume: F2
+    local:
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the mole fraction of gas $i$ of a mixture
   - latex: '\delta_\mathrm{c}'
     macro: '\delta_\mathrm{c}'
     meaning: 'the class correction of a tape'
@@ -3447,9 +3560,30 @@ symbols:
   - latex: 'p_i'
     meaning: 'the power of the input $X_i$ in a product of powers'
     volume: F2
+    local:
+      - scope: T1
+        meaning: the partial pressure of gas $i$ of a mixture
+  - latex: 'V_\mathrm{d}'
+    macro: 'V_\mathrm{d}'
+    meaning: the hidden volume of the bottle and the tube of a syringe
+    volume: T1
   - latex: 'h_\mathrm{e}'
     macro: 'h_\mathrm{e}'
     meaning: 'the height of the phone at the eye above the ground'
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 7
+  - latex: 'u_s'
+    macro: 'u_s'
+    meaning: 'the standard uncertainty of a shared error'
+    volume: F2
+  - latex: '\mathsf{V}'
+    macro: '\mathsf{V}'
+    meaning: 'the uncertainty matrix of the input estimates'
+    concept: covariance-matrix-of-estimates
+    volume: F2
+  - latex: '\mathbf{c}'
+    macro: '\mathbf{c}'
+    meaning: 'the column of sensitivity coefficients'
     volume: F2
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
@@ -3646,6 +3780,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the second coefficient of the curve of a platinum sensor
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the second virial coefficient of a gas
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -3781,6 +3918,9 @@ symbols:
     meaning: the voltage across a series resistor
     volume: Q1
     local:
+      # T1 chapter 2, The ideal gas
+      - scope: T1/02-the-ideal-gas
+        meaning: the reading of the scale of a syringe
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the stroke volume of the heart
@@ -3812,6 +3952,24 @@ symbols:
   - latex: 'R_\odot'
     macro: 'R_\odot'
     meaning: the radius of the Sun
+    volume: A1
+  - latex: 'T_\mathrm{eff}'
+    macro: 'T_\mathrm{eff}'
+    meaning: 'the effective temperature of a star'
+    concept: effective-temperature
+    volume: A1
+  - latex: 't_\mathrm{KH}'
+    macro: 't_\mathrm{KH}'
+    meaning: 'the Kelvin-Helmholtz time of a star'
+    concept: kelvin-helmholtz-time
+    volume: A1
+  - latex: '\lambda_8'
+    macro: '\lambda_8'
+    meaning: 'the decay constant of uranium-238'
+    volume: A1
+  - latex: '\lambda_5'
+    macro: '\lambda_5'
+    meaning: 'the decay constant of uranium-235'
     volume: A1
   - latex: 'K_\mathrm{A}'
     macro: 'K_\mathrm{A}'
@@ -3938,6 +4096,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the diameter of a coin'
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of the Sun
@@ -4176,6 +4337,10 @@ symbols:
     macro: 'c_n'
     meaning: 'the complex Fourier coefficient of $e^{in\omega t}$'
     volume: F3
+    local:
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the coefficient of the line at $\omega_n$'
   - latex: '\sigma_n'
     macro: '\sigma_n'
     meaning: 'the factor of the harmonic $n$ in a smooth filter'
@@ -4192,6 +4357,10 @@ symbols:
     macro: 'r(t)'
     meaning: the record minus its trend
     volume: F3
+    local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the correlation coefficient of two estimates'
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'
     meaning: 'the standard uncertainty of $x$; with two arguments, the covariance of their errors'
@@ -4305,6 +4474,12 @@ symbols:
   - latex: 'k_\mathrm{B}'
     macro: 'k_\mathrm{B}'
     meaning: the Boltzmann constant
+    volume: T1
+  # T1 Thermal Physics, chapter 2
+  - latex: '\overline{v^2}'
+    macro: '\overline{v^2}'
+    meaning: the mean of the square of the speed of the molecules
+    concept: kinetic-theory-of-gases
     volume: T1
   # A1 chapter 6, section 06 (part D)
   - latex: '\Delta n'
@@ -4451,6 +4626,33 @@ symbols:
   - latex: 'f^{(n)}'
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
+    volume: F4
+  # A1 Astronomy, chapter 7
+  - latex: 'F_\oplus'
+    macro: 'F_\oplus'
+    meaning: 'the solar constant, the flux of sunlight above the air at 1 au'
+    concept: solar-constant
+    volume: A1
+  # F4 Mathematical Methods for Physics II, chapter 3
+  - latex: '\tilde{f}'
+    macro: '\tilde{f}'
+    meaning: 'the Fourier transform of $f$'
+    volume: F4
+  - latex: '\operatorname{sinc}'
+    macro: '\operatorname{sinc}'
+    meaning: 'the function $\sin x/x$'
+    volume: F4
+  - latex: 't_0'
+    macro: 't_0'
+    meaning: 'a delay'
+    volume: F4
+  - latex: 'f * g'
+    macro: 'f * g'
+    meaning: 'the convolution of $f$ and $g$'
+    volume: F4
+  - latex: '\Delta\nu_{1/2}'
+    macro: '\Delta\nu_{1/2}'
+    meaning: 'the full width at half maximum of a spectrum'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'

@@ -18,13 +18,13 @@ title: Notes
 
 ## Where it goes
 
-Chapter 2 makes the position, the velocity and the acceleration into vectors, and the equations of constant acceleration then hold for each component of a projectile. Chapter 3 asks what makes a body accelerate and answers with Newton's second law. With the same $g$ for all bodies, the law gives the weight of a body, $mg$. Chapter 11 says why $g$ is the same for every body. Chapter 4 gives the force of the air, and it finds the steady speed of the sheet of paper in @sec:where-air-matters. Chapter 6 shows that @eq:const-a-speed is the work-energy theorem for a constant force. Chapter 4 explains with the normal force why the accelerometer of a phone at rest reads $g$ and a phone in free fall reads zero (@mis:sensor-reads-acceleration), and Chapter 13 comes back to it.
+A thrown ball moves up and forward at the same time, so one axis is not enough for it. Chapter 2 makes the position, the velocity and the acceleration into vectors. The equations of constant acceleration then hold for each component of a projectile. We have also not said what makes a body accelerate. Chapter 3 asks this and answers with Newton's second law. With the same $g$ for all bodies, the law gives the weight of a body, $mg$. Chapter 11 says why $g$ is the same for every body. Chapter 4 gives the force of the air, so it can find the steady speed of the sheet of paper in @sec:where-air-matters. With the normal force it also explains why a phone at rest reads $g$ and a phone in free fall reads zero (@mis:sensor-reads-acceleration). Chapter 13 comes back to that question. In Chapter 6 you will meet @eq:const-a-speed again, as the work-energy theorem for a constant force.
 
 ## Uses today
 
 - **The phone in your pocket.** Its accelerometer is a tiny mass on springs, cut from silicon. When the phone accelerates, the mass moves a little and changes a capacitance. The app phyphox reads it, with the microphone and the barometer, and exports the numbers [@staacks2018].
 - **Navigation without a map.** Aircraft, ships, submarines and spacecraft carry accelerometers and gyroscopes and integrate their records twice. The drift of such an integral is the reason that they correct their position from satellites or from stars.
-- **Safety in a car.** The accelerometer of an airbag sees the large negative acceleration of a crash and fires the bag within a few milliseconds.
+- **Safety in a car.** The accelerometer of an airbag sees the large acceleration of a crash and fires the bag within a few milliseconds.
 - **Measuring g.** An absolute gravimeter drops a mirror in a vacuum and times its fall with a laser. It measures $g$ to about one part in $10^{8}$ or better, which is enough to see the ground rise and fall with the tides and to find dense rock or empty caves under the ground.
 - **Sport.** Split times from video and laser records, as for the race of Bolt in this chapter [@graubner2011], show where a runner gains and loses speed. Helene and Yamashita fit a model of the force and the power to the same race [@helene2010].
 
