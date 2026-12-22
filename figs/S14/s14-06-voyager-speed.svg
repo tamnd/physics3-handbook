@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.13pt" height="146.88pt" viewBox="0 0 362.13 146.88">
-<!-- figure s14-06-voyager-speed from figs/S14/s14-06-voyager-speed.py, function voyager_speed; fig:fst-voyager-speed -->
-<metadata id="m3-figure">{"name": "s14-06-voyager-speed", "source": "figs/S14/s14-06-voyager-speed.py", "function": "voyager_speed", "labels": ["fig:fst-voyager-speed"], "sha256": "38ccb4a293efd4eb5ddcc4dc96fdccb5c06e91f3c39e5edf07ccfbcc04c6d4ab", "alt": "Two graphs side by side of the speed v in km/s against the year, from 1990 to 2025, with one dot for each year. (a) The speed axis runs from 0 to 20. The dots form an almost flat row near 17 to 18. (b) The speed axis runs from 16.8 to 18.0. The dots fall from near 17.9 in 1990 to near 16.9 in 2025, steeply at first and then less and less steeply."}</metadata>
+<!-- figure s14-06-voyager-speed from figs/S14/s14-06-voyager-speed.py, function voyager_speed; fig:inr-voyager-speed -->
+<metadata id="m3-figure">{"name": "s14-06-voyager-speed", "source": "figs/S14/s14-06-voyager-speed.py", "function": "voyager_speed", "labels": ["fig:inr-voyager-speed"], "sha256": "f736aeec802b5f1caab8764af29a079bf9f9f300e03d853967a4badb870a16ab", "alt": "Two graphs side by side of the speed v in km/s against the year, from 1990 to 2025, with one dot for each year. (a) The speed axis runs from 0 to 20. The dots form an almost flat row near 17 to 18. (b) The speed axis runs from 16.8 to 18.0. The dots fall from near 17.9 in 1990 to near 16.9 in 2025, steeply at first and then less and less steeply."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.84pt" height="82.44pt" viewBox="0 0 365.84 82.44">
-<!-- figure s14-06-galileo-ramps from figs/S14/s14-06-galileo-ramps.py, function ramps; fig:fst-galileo-ramps -->
-<metadata id="m3-figure">{"name": "s14-06-galileo-ramps", "source": "figs/S14/s14-06-galileo-ramps.py", "function": "ramps", "labels": ["fig:fst-galileo-ramps"], "sha256": "329b0885952a3ac353e107c9d0d26cb44397663a6c3055ca154f44d445a690e7", "alt": "A ramp on the left goes down to a low point, and from the same point four second ramps go up to the right: a steep one, a less steep one, a gentle one and a flat one. A ball starts at the top of the left ramp. A dashed line at the height of the start meets each sloped ramp, and a ball is drawn there, farther and farther away. On the flat ramp the ball has an arrow to the right, and it rolls on."}</metadata>
+<!-- figure s14-06-galileo-ramps from figs/S14/s14-06-galileo-ramps.py, function ramps; fig:inr-galileo-ramps -->
+<metadata id="m3-figure">{"name": "s14-06-galileo-ramps", "source": "figs/S14/s14-06-galileo-ramps.py", "function": "ramps", "labels": ["fig:inr-galileo-ramps"], "sha256": "03b01108205606ef7eb1dc65d610545581ce7ed1ffe5946f44cce12fd46569da", "alt": "A ramp on the left goes down to a low point, and from the same point four second ramps go up to the right: a steep one, a less steep one, a gentle one and a flat one. A ball starts at the top of the left ramp. A dashed line at the height of the start meets each sloped ramp, and a ball is drawn there, farther and farther away. On the flat ramp the ball has an arrow to the right, and it rolls on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

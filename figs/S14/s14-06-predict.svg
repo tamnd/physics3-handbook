@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.36pt" height="81.28pt" viewBox="0 0 327.36 81.28">
-<!-- figure s14-06-predict from figs/S14/s14-06-predict.py, function predict; fig:fst-predict -->
-<metadata id="m3-figure">{"name": "s14-06-predict", "source": "figs/S14/s14-06-predict.py", "function": "predict", "labels": ["fig:fst-predict"], "sha256": "85b4e33ffea9b6c61c6df47fc68ff34f6cdb3bbf2b7eccc9176fac162e74619a", "alt": "A long strip of ice seen from the side. At the left a hockey stick rests on the ice, and a little to its right a puck slides away from it. An open arrow from the puck points to the right. A dashed line goes on along the ice to the right and ends at a question mark."}</metadata>
+<!-- figure s14-06-predict from figs/S14/s14-06-predict.py, function predict; fig:inr-predict -->
+<metadata id="m3-figure">{"name": "s14-06-predict", "source": "figs/S14/s14-06-predict.py", "function": "predict", "labels": ["fig:inr-predict"], "sha256": "bcad4324ef3609cae9273c41da11783bf5e4af8e67888cf697091d77cf255753", "alt": "A long strip of ice seen from the side. At the left a hockey stick rests on the ice, and a little to its right a puck slides away from it. An open arrow from the puck points to the right. A dashed line goes on along the ice to the right and ends at a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

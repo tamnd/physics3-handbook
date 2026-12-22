@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai về lực và chuyển động
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/06-inr-misconceptions.md
-source_hash: "00000000"
+source_hash: "055b76d3"
 translator: agent
 reviewed_by: ""
 ---

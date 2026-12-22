@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.66pt" height="150.01pt" viewBox="0 0 319.66 150.01">
-<!-- figure s14-06-exr-air-track from figs/S14/s14-06-exr-air-track.py, function air_track; fig:fst-exr-air-track -->
-<metadata id="m3-figure">{"name": "s14-06-exr-air-track", "source": "figs/S14/s14-06-exr-air-track.py", "function": "air_track", "labels": ["fig:fst-exr-air-track"], "sha256": "cd8664a5b85d3ad0630c81e3a03b9bdc74ea9749c341b4d7df8ae9cdedf73d17", "alt": "A graph of the velocity v in m/s, from 0.42 to 0.46, against the time t in s, from 0 to 2.0. Nine dots with short error bars, every 0.25 s. They start near 0.451 and fall slowly and not quite evenly to near 0.429 at 2.0 s."}</metadata>
+<!-- figure s14-06-exr-air-track from figs/S14/s14-06-exr-air-track.py, function air_track; fig:inr-exr-air-track -->
+<metadata id="m3-figure">{"name": "s14-06-exr-air-track", "source": "figs/S14/s14-06-exr-air-track.py", "function": "air_track", "labels": ["fig:inr-exr-air-track"], "sha256": "d4bcb0d8f451637c0a585dfa28e2f729c5b6e880af978cb82afcb106ce20515a", "alt": "A graph of the velocity v in m/s, from 0.42 to 0.46, against the time t in s, from 0 to 2.0. Nine dots with short error bars, every 0.25 s. They start near 0.451 and fall slowly and not quite evenly to near 0.429 at 2.0 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

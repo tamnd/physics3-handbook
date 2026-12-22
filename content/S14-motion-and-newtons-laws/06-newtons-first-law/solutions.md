@@ -138,7 +138,7 @@ The parts are 500 north for 1200 east, that is 5 north for 12 east.
 :::
 
 ::: solution exr:inr-train-toy
-(a) The wheels of the toy are free, so the net force on it along the track is close to zero. It stays at rest relative to the carriage, so the first law holds in the carriage: the carriage is an inertial frame in this time. A carriage at rest and a carriage that moves at a steady velocity give the same result, so the toy cannot tell whether the train moves.
+(a) The wheels of the toy are free, so the net force on it along the track is close to zero. It stays at rest relative to the carriage, so the first law holds in the carriage: the carriage is an inertial frame in this time. A carriage at rest and a carriage that moves at a steady velocity give the same result, so you cannot tell from the toy whether the train moves.
 
 (b) From the track, the net force on the toy along the track is still zero, so the toy keeps its velocity. The toy moves back relative to the carriage, so the carriage moves ahead of the toy: the train speeds up.
 
@@ -166,7 +166,7 @@ about half a metre. With a hand from \qty{0.5}{m} to \qty{1.0}{m} high and a bra
 :::
 
 ::: answer exr:inr-cabin-test
-(a) Watch a body on which the net force is zero, such as a puck on an air table. If it starts to move by itself, the cabin is not inertial. (b) No. (c) About \qty{0.005}{m/s^2}, opposite to the drift. (d) Rolling resistance of about \qty{0.1}{m/s^2} hides so small an acceleration.
+(a) Watch a body on which the net force is zero, such as a puck on an air table. If it starts to move by itself, the cabin is not inertial. (b) No. (c) About \qty{0.005}{m/s^2}, opposite to the drift. (d) The slowing from rolling resistance, about \qty{0.1}{m/s^2}, hides so small an acceleration.
 :::
 
 ::: hint exr:inr-cabin-test
@@ -195,11 +195,11 @@ about half a metre. With a hand from \qty{0.5}{m} to \qty{1.0}{m} high and a bra
 (b) The lamp is at rest, so the net force on it is zero. The weight and the sum of the two pulls balance: the sum of the pulls is \qty{19.6}{N}, straight up.
 
 (c) The two pulls are at a right angle, so by @eq:inr-net-right, with $F$ the size of each pull,
-$$ \sqrt{F^2 + F^2} = \qty{19.6}{N} , \qquad 2F^2 = (\qty{19.62}{N})^2 , \qquad F = \frac{\qty{19.62}{N}}{\sqrt{2}} = \qty{13.9}{N} . $$
+$$ \sqrt{F^2 + F^2} = \qty{19.62}{N} , \qquad 2F^2 = (\qty{19.62}{N})^2 , \qquad F = \frac{\qty{19.62}{N}}{\sqrt{2}} = \qty{13.9}{N} . $$
 
 (d) Draw the sum of the pulls as an arrow $19.62/5 = \qty{3.9}{cm}$ long, straight up. From its tail draw a line at 45° from the vertical, to one side, and from its head a line at 45° to the other side, with a protractor. They meet at a right angle. Each of the two sides measures about \qty{2.8}{cm}, which is $2.8 \times 5 = \qty{14}{N}$.
 
-(e) $2 \times \qty{13.9}{N} = \qty{27.7}{N}$, more than the weight. The two pulls point in different directions. Their sideways parts cancel each other and do not help to hold the lamp up. The sizes of two forces add up to the size of their sum only when the forces point the same way.
+(e) $2 \times \qty{13.87}{N} = \qty{27.7}{N}$, more than the weight. The two pulls point in different directions. Their sideways parts cancel each other and do not help to hold the lamp up. The sizes of two forces add up to the size of their sum only when the forces point the same way.
 :::
 
 ::: answer exr:inr-crate

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.36pt" height="171.61pt" viewBox="0 0 355.36 171.61">
-<!-- figure s14-06-lab-vt from figs/S14/s14-06-lab-vt.py, function lab_vt; fig:fst-lab-vt -->
-<metadata id="m3-figure">{"name": "s14-06-lab-vt", "source": "figs/S14/s14-06-lab-vt.py", "function": "lab_vt", "labels": ["fig:fst-lab-vt"], "sha256": "55a61a3f4efb42a5f527f1aac906796142062f3c75ad8a261c59922e918c69dc", "alt": "A graph of the velocity v in m/s, from 0 to 1.1, against the time t in s, from 0 to 1.6. Three sets of dots with short error bars, each with a straight line fitted through it. The carpet line falls steeply from near 0.97 at 0 s to near 0.31 at 0.8 s. The wooden floor line falls from near 0.79 to near 0.41 at 1.5 s. The smooth table line falls least, from near 0.65 to near 0.51 at 1.5 s. Each line is marked with the name of its surface at its right end."}</metadata>
+<!-- figure s14-06-lab-vt from figs/S14/s14-06-lab-vt.py, function lab_vt; fig:inr-lab-vt -->
+<metadata id="m3-figure">{"name": "s14-06-lab-vt", "source": "figs/S14/s14-06-lab-vt.py", "function": "lab_vt", "labels": ["fig:inr-lab-vt"], "sha256": "858474de8dfcb4abbd1b6c2b17ccf9fd6e2bc121dd5664ef3d31fa3cf90fa75f", "alt": "A graph of the velocity v in m/s, from 0 to 1.1, against the time t in s, from 0 to 1.6. Three sets of dots with short error bars, each with a straight line fitted through it. The carpet line falls steeply from near 0.97 at 0 s to near 0.31 at 0.8 s. The wooden floor line falls from near 0.79 to near 0.41 at 1.5 s. The smooth table line falls least, from near 0.65 to near 0.51 at 1.5 s. Each line is marked with the name of its surface at its right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

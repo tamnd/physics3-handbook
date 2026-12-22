@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.35pt" height="179.75pt" viewBox="0 0 370.35 179.75">
-<!-- figure s14-06-opening from figs/S14/s14-06-opening.py, function opening; fig:fst-bus-opening -->
-<metadata id="m3-figure">{"name": "s14-06-opening", "source": "figs/S14/s14-06-opening.py", "function": "opening", "labels": ["fig:fst-bus-opening"], "sha256": "db54e750b092da8f3472ba8b3875e0d3ebe58b2b515d1f5debc5f5cdbee251ac", "alt": "A bus seen from the side, facing right, on a road. Its side is cut open, and three passengers stand inside. Two passengers hold nothing and lean forward, toward the front of the bus. The third holds a rail under the roof and leans less. Above the bus an open arrow points forward, marked v. Under the road an axis x points to the right, and on the side of the bus an axis x' points to the right."}</metadata>
+<!-- figure s14-06-opening from figs/S14/s14-06-opening.py, function opening; fig:inr-bus-opening -->
+<metadata id="m3-figure">{"name": "s14-06-opening", "source": "figs/S14/s14-06-opening.py", "function": "opening", "labels": ["fig:inr-bus-opening"], "sha256": "ee6aeef6e605301133a1d337a7f74bd97071327f28fc8d0fd2636457e9482610", "alt": "A bus seen from the side, facing right, on a road. Its side is cut open, and three passengers stand inside. Two passengers hold nothing and lean forward, toward the front of the bus. The third holds a rail under the roof and leans less. Above the bus an open arrow points forward, marked v. Under the road an axis x points to the right, and on the side of the bus an axis x' points to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

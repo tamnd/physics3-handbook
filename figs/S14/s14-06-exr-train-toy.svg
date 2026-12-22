@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.44pt" height="120.58pt" viewBox="0 0 320.44 120.58">
-<!-- figure s14-06-exr-train-toy from figs/S14/s14-06-exr-train-toy.py, function train_toy; fig:fst-exr-train-toy -->
-<metadata id="m3-figure">{"name": "s14-06-exr-train-toy", "source": "figs/S14/s14-06-exr-train-toy.py", "function": "train_toy", "labels": ["fig:fst-exr-train-toy"], "sha256": "0b4a334cde4a6fb8c95b7340b8ad1bea0fb896d48b4d4710bdff543dcb63e39a", "alt": "Two panels. (a) A train carriage seen from the side, with windows, on a track. A toy car stands on its floor. An axis marked x prime starts at the toy and points toward the front of the train, marked front. (b) A graph of x prime in m, from minus 0.8 to 0, against the time t in s, from 0 to 3. The first three dots, up to 1.0 s, lie at zero. Then the dots fall faster and faster, to minus 0.80 m at 3.0 s."}</metadata>
+<!-- figure s14-06-exr-train-toy from figs/S14/s14-06-exr-train-toy.py, function train_toy; fig:inr-exr-train-toy -->
+<metadata id="m3-figure">{"name": "s14-06-exr-train-toy", "source": "figs/S14/s14-06-exr-train-toy.py", "function": "train_toy", "labels": ["fig:inr-exr-train-toy"], "sha256": "44dcc00ffb0d7086dab512f9810b3c0bba3f16798c870de4f3750206b35fd322", "alt": "Two panels. (a) A train carriage seen from the side, with windows, on a track. A toy car stands on its floor. An axis marked x prime starts at the toy and points toward the front of the train, marked front. (b) A graph of x prime in m, from minus 0.8 to 0, against the time t in s, from 0 to 3. The first three dots, up to 1.0 s, lie at zero. Then the dots fall faster and faster, to minus 0.80 m at 3.0 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

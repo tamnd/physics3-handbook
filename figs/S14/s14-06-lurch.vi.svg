@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.3pt" height="97.43pt" viewBox="0 0 334.3 97.43">
-<!-- figure s14-06-lurch from figs/S14/s14-06-lurch.py, function lurch; fig:fst-lurch -->
-<metadata id="m3-figure">{"name": "s14-06-lurch", "source": "figs/S14/s14-06-lurch.py", "function": "lurch", "labels": ["fig:fst-lurch"], "sha256": "3509b1fdd7c959a68782acbf95146ef0c1b855060f926690e837ee622e5802f1", "sidecar": "36adbe56b93687ed6c49577589d199d00b2a0be70232cf84d4981fb31c5f2bb9", "alt": "Two panels, a standing passenger on the floor of a bus that moves to the right, seen from the road. (a) Before braking: the passenger stands upright. An open arrow above the head and an open arrow below the floor have the same length. (b) While the bus brakes: the arrow below the floor is shorter, an arrow at the feet points back, marked friction of the floor, and the arrow above the head keeps its length. The passenger leans forward."}</metadata>
+<!-- figure s14-06-lurch from figs/S14/s14-06-lurch.py, function lurch; fig:inr-lurch -->
+<metadata id="m3-figure">{"name": "s14-06-lurch", "source": "figs/S14/s14-06-lurch.py", "function": "lurch", "labels": ["fig:inr-lurch"], "sha256": "0e763dd089ee160c97578b15e29400ba04aa7f7f751317d69a0cd92eaaff149d", "sidecar": "36adbe56b93687ed6c49577589d199d00b2a0be70232cf84d4981fb31c5f2bb9", "alt": "Two panels, a standing passenger on the floor of a bus that moves to the right, seen from the road. (a) Before braking: the passenger stands upright. An open arrow above the head and an open arrow below the floor have the same length. (b) While the bus brakes: the arrow below the floor is shorter, an arrow at the feet points back, marked friction of the floor, and the arrow above the head keeps its length. The passenger leans forward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

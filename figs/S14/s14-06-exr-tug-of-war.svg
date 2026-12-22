@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.46pt" height="88.84pt" viewBox="0 0 327.46 88.84">
-<!-- figure s14-06-exr-tug-of-war from figs/S14/s14-06-exr-tug-of-war.py, function tug; fig:fst-exr-tug-of-war -->
-<metadata id="m3-figure">{"name": "s14-06-exr-tug-of-war", "source": "figs/S14/s14-06-exr-tug-of-war.py", "function": "tug", "labels": ["fig:fst-exr-tug-of-war"], "sha256": "467cec133862493f919f11305cfd4fcf56ac29cfe401f8993e0be1db5cf68a5e", "alt": "A tug of war seen from above. A rope runs from left to right with a knot in the middle. Four people hold it on the left and three on the right, each drawn as a circle beside the rope. Beside the rope, an arrow for each person points away from the knot: on the left 260, 310, 240 and 190 N, on the right 350 and 330 N and a dashed arrow marked with a question mark."}</metadata>
+<!-- figure s14-06-exr-tug-of-war from figs/S14/s14-06-exr-tug-of-war.py, function tug; fig:inr-exr-tug-of-war -->
+<metadata id="m3-figure">{"name": "s14-06-exr-tug-of-war", "source": "figs/S14/s14-06-exr-tug-of-war.py", "function": "tug", "labels": ["fig:inr-exr-tug-of-war"], "sha256": "8ba9a85d736bd247e4b3d421373e6bff374adabe13032ec4fc0587150f5f750c", "alt": "A tug of war seen from above. A rope runs from left to right with a knot in the middle. Four people hold it on the left and three on the right, each drawn as a circle beside the rope. Beside the rope, an arrow for each person points away from the knot: on the left 260, 310, 240 and 190 N, on the right 350 and 330 N and a dashed arrow marked with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

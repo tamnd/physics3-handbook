@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.53pt" height="70.47pt" viewBox="0 0 287.53 70.47">
-<!-- figure s14-06-voyager-coast from figs/S14/s14-06-voyager-coast.py, function voyager_coast; fig:fst-voyager-coast -->
-<metadata id="m3-figure">{"name": "s14-06-voyager-coast", "source": "figs/S14/s14-06-voyager-coast.py", "function": "voyager_coast", "labels": ["fig:fst-voyager-coast"], "sha256": "02d725bcdf0287e5019b99c0a1cb6b67bbcf480567cb245be42970045f28ae9f", "alt": "A drawing not to scale. On the left, a circle marked Sun. A long dashed line with a break in it runs to the right, to a small space probe. From the probe an open arrow marked velocity points to the right, away from the Sun. A short arrow marked pull of the Sun points from the probe to the left, toward the Sun."}</metadata>
+<!-- figure s14-06-voyager-coast from figs/S14/s14-06-voyager-coast.py, function voyager_coast; fig:inr-voyager-coast -->
+<metadata id="m3-figure">{"name": "s14-06-voyager-coast", "source": "figs/S14/s14-06-voyager-coast.py", "function": "voyager_coast", "labels": ["fig:inr-voyager-coast"], "sha256": "44860c4b626a4b9f93c40513cc10fe4fcaf30340ccf62bacc2084e262d8d2aa6", "alt": "A drawing not to scale. On the left, a circle marked Sun. A long dashed line with a break in it runs to the right, to a small space probe. From the probe an open arrow marked velocity points to the right, away from the Sun. A short arrow marked pull of the Sun points from the probe to the left, toward the Sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

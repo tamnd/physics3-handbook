@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.94pt" height="171.79pt" viewBox="0 0 367.94 171.79">
-<!-- figure s14-06-sled from figs/S14/s14-06-sled.py, function sled; fig:fst-sled -->
-<metadata id="m3-figure">{"name": "s14-06-sled", "source": "figs/S14/s14-06-sled.py", "function": "sled", "labels": ["fig:fst-sled"], "sha256": "179146d7c9aa3283b4ec8a6959ce6a6b758feaf267002a5e03a520d2d3f3ec63", "alt": "Two panels. (a) A sled seen from above. Two ropes go to the right to two children, with arrows of 60 N and 45 N to the right, and one rope goes to the left to a third child, with an arrow of 80 N to the left. (b) The three arrows head to tail: 60 N to the right, then 45 N to the right, then 80 N back to the left. A coloured arrow of 25 N to the right goes from the tail of the first arrow to the head of the last."}</metadata>
+<!-- figure s14-06-sled from figs/S14/s14-06-sled.py, function sled; fig:inr-sled -->
+<metadata id="m3-figure">{"name": "s14-06-sled", "source": "figs/S14/s14-06-sled.py", "function": "sled", "labels": ["fig:inr-sled"], "sha256": "fbb44acfc8ac2cebba055f6e597b4878341426ef03c4d21a6aeb915446dd5a1d", "alt": "Two panels. (a) A sled seen from above. Two ropes go to the right to two children, with arrows of 60 N and 45 N to the right, and one rope goes to the left to a third child, with an arrow of 80 N to the left. (b) The three arrows head to tail: 60 N to the right, then 45 N to the right, then 80 N back to the left. A coloured arrow of 25 N to the right goes from the tail of the first arrow to the head of the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

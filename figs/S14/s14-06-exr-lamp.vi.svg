@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.59pt" height="108.65pt" viewBox="0 0 330.59 108.65">
-<!-- figure s14-06-exr-lamp from figs/S14/s14-06-exr-lamp.py, function lamp_fig; fig:fst-exr-lamp -->
-<metadata id="m3-figure">{"name": "s14-06-exr-lamp", "source": "figs/S14/s14-06-exr-lamp.py", "function": "lamp_fig", "labels": ["fig:fst-exr-lamp"], "sha256": "397dc054fb830ca6b2d2382b745da4e0a6c1934eedf99acc10f93854b35974ae", "sidecar": "bff8bfff51d285751b23b7a924505359b6e9b0455001329a483d23daf21fa27d", "alt": "Two panels. (a) A lamp hangs from two cords. The cords are tied to the ceiling at two points and meet above the lamp, where a mark shows that they make a right angle. (b) A dot for the lamp with three arrows. One arrow points straight down, marked weight. The other two point up and to the left and up and to the right, along the cords, each marked pull of the cord, at a right angle to each other."}</metadata>
+<!-- figure s14-06-exr-lamp from figs/S14/s14-06-exr-lamp.py, function lamp_fig; fig:inr-exr-lamp -->
+<metadata id="m3-figure">{"name": "s14-06-exr-lamp", "source": "figs/S14/s14-06-exr-lamp.py", "function": "lamp_fig", "labels": ["fig:inr-exr-lamp"], "sha256": "f009a40f39ef3a59aa6987e9991940cab5ee619cb2847ee843b7554010abbdb9", "sidecar": "bff8bfff51d285751b23b7a924505359b6e9b0455001329a483d23daf21fa27d", "alt": "Two panels. (a) A lamp hangs from two cords. The cords are tied to the ceiling at two points and meet above the lamp, where a mark shows that they make a right angle. (b) A dot for the lamp with three arrows. One arrow points straight down, marked weight. The other two point up and to the left and up and to the right, along the cords, each marked pull of the cord, at a right angle to each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

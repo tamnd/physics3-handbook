@@ -1,7 +1,7 @@
 ---
 title: Hợp lực bằng không
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/04-inr-equilibrium.md
-source_hash: "00000000"
+source_hash: "46672e4c"
 translator: agent
 reviewed_by: ""
 ---

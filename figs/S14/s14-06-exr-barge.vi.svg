@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.97pt" height="129.7pt" viewBox="0 0 326.97 129.7">
-<!-- figure s14-06-exr-barge from figs/S14/s14-06-exr-barge.py, function barge; fig:fst-exr-barge -->
-<metadata id="m3-figure">{"name": "s14-06-exr-barge", "source": "figs/S14/s14-06-exr-barge.py", "function": "barge", "labels": ["fig:fst-exr-barge"], "sha256": "fedb21c1694d433e3b8268593efe6f0e478981d25522e1ddca479ad992c378d3", "sidecar": "b6dbf7da3e7e2540d0edce886898687db14577f91d2319c8e7c278b150406956", "alt": "A canal seen from above, running from left to right between two banks. A long barge lies in the canal, and a small tug ahead of it pulls it with a rope. An arrow from the front of the barge points east along the rope, marked tow rope, 1200 N. A shorter arrow from the north side of the barge points north, across the canal, marked wind, 500 N. A north arrow stands on the left."}</metadata>
+<!-- figure s14-06-exr-barge from figs/S14/s14-06-exr-barge.py, function barge; fig:inr-exr-barge -->
+<metadata id="m3-figure">{"name": "s14-06-exr-barge", "source": "figs/S14/s14-06-exr-barge.py", "function": "barge", "labels": ["fig:inr-exr-barge"], "sha256": "8ab4cd5959419b96db2446f85385cbe9a242e32316910ef6f448b64c765b6482", "sidecar": "b6dbf7da3e7e2540d0edce886898687db14577f91d2319c8e7c278b150406956", "alt": "A canal seen from above, running from left to right between two banks. A long barge lies in the canal, and a small tug ahead of it pulls it with a rope. An arrow from the front of the barge points east along the rope, marked tow rope, 1200 N. A shorter arrow from the north side of the barge points north, across the canal, marked wind, 500 N. A north arrow stands on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

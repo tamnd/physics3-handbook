@@ -1,0 +1,11 @@
+title: Định luật 1 Newton
+budget: 20
+concepts: [force-s14, net-force-s14, balanced-forces, inertia-s14, newtons-first-law-s14, inertial-frame-s14, equilibrium]
+figures: [s14-06-opening, s14-06-predict, s14-06-box-forces, s14-06-one-line, s14-06-sled, s14-06-ring, s14-06-right-angle, s14-06-net-force, s14-06-galileo-ramps, s14-06-puck-surfaces, s14-06-coin-card, s14-06-bus-frames, s14-06-frame-sizes, s14-06-lurch, s14-06-eq-book, s14-06-eq-car, s14-06-eq-parachute, s14-06-voyager-speed, s14-06-voyager-coast, s14-06-lab-setup, s14-06-lab-vt, s14-06-lab-decel, s14-06-mis-puck, s14-06-exr-wardrobe, s14-06-exr-barge, s14-06-exr-tablecloth, s14-06-exr-coin-toss, s14-06-exr-train-toy, s14-06-exr-tug-of-war, s14-06-exr-lamp, s14-06-exr-crate, s14-06-exr-air-track]
+sims: []
+data: [voyager1-speed]
+sources: [galilei1914, newton1687, newton1999, horizons2026, clement1982, halloun1985, hestenes1992, sokoloff1997, feynman1963, ling2016]
+source: content/S14-motion-and-newtons-laws/06-newtons-first-law/chapter.yaml
+source_hash: "ceb2e0e0"
+translator: agent
+reviewed_by: ""

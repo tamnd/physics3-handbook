@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.47pt" height="100.06pt" viewBox="0 0 355.47 100.06">
-<!-- figure s14-06-frame-sizes from figs/S14/s14-06-frame-sizes.py, function frame_sizes; fig:fst-frame-sizes -->
-<metadata id="m3-figure">{"name": "s14-06-frame-sizes", "source": "figs/S14/s14-06-frame-sizes.py", "function": "frame_sizes", "labels": ["fig:fst-frame-sizes"], "sha256": "8bfab4cb8bff5a9738740fd36c4b50f62ae13e3641e9cda9f8d5dd1daffb6746", "alt": "Four horizontal bars on a log scale of acceleration from 10 to the minus 3 to 10 to the 1 metres per second squared. From the top: the turn of the Earth, about 0.03; the orbit of the Earth, about 0.005; a bus that brakes, 3.0; free fall, 9.81. The two bars of the Earth are much shorter than the other two."}</metadata>
+<!-- figure s14-06-frame-sizes from figs/S14/s14-06-frame-sizes.py, function frame_sizes; fig:inr-frame-sizes -->
+<metadata id="m3-figure">{"name": "s14-06-frame-sizes", "source": "figs/S14/s14-06-frame-sizes.py", "function": "frame_sizes", "labels": ["fig:inr-frame-sizes"], "sha256": "156fd26036f3d251594957f339ab778037559c02d537c43190ac17a7d6848a50", "alt": "Four horizontal bars on a log scale of acceleration from 10 to the minus 3 to 10 to the 1 metres per second squared. From the top: the turn of the Earth, about 0.03; the orbit of the Earth, about 0.005; a bus that brakes, 3.0; free fall, 9.81. The two bars of the Earth are much shorter than the other two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

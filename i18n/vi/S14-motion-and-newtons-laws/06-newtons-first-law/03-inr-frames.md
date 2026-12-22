@@ -1,7 +1,7 @@
 ---
 title: Các hệ quy chiếu trong đó định luật đúng
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/03-inr-frames.md
-source_hash: "00000000"
+source_hash: "3abbb4df"
 translator: agent
 reviewed_by: ""
 ---

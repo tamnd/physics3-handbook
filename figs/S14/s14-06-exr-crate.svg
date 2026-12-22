@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.9pt" height="132.84pt" viewBox="0 0 273.9 132.84">
-<!-- figure s14-06-exr-crate from figs/S14/s14-06-exr-crate.py, function crate; fig:fst-exr-crate -->
-<metadata id="m3-figure">{"name": "s14-06-exr-crate", "source": "figs/S14/s14-06-exr-crate.py", "function": "crate", "labels": ["fig:fst-exr-crate"], "sha256": "40d7c3169230cf648f6ea6b2d2e9512664bd1c87737219bd4ede9a5adc67a9ae", "alt": "A square crate seen from above. A rope tied to its right side runs to the east, and a rope tied to its top side runs to the north. An arrow along the east rope is marked rope, 150 N. A shorter arrow along the north rope is marked rope, 80 N. A north arrow stands at the lower left."}</metadata>
+<!-- figure s14-06-exr-crate from figs/S14/s14-06-exr-crate.py, function crate; fig:inr-exr-crate -->
+<metadata id="m3-figure">{"name": "s14-06-exr-crate", "source": "figs/S14/s14-06-exr-crate.py", "function": "crate", "labels": ["fig:inr-exr-crate"], "sha256": "047312749781e29582c280f8a2aecd35ba43901d560b56b61ad52bc65d1fcd50", "alt": "A square crate seen from above. A rope tied to its right side runs to the east, and a rope tied to its top side runs to the north. An arrow along the east rope is marked rope, 150 N. A shorter arrow along the north rope is marked rope, 80 N. A north arrow stands at the lower left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

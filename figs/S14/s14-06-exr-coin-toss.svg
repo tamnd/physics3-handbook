@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.21pt" height="130.1pt" viewBox="0 0 297.21 130.1">
-<!-- figure s14-06-exr-coin-toss from figs/S14/s14-06-exr-coin-toss.py, function coin_toss; fig:fst-exr-coin-toss -->
-<metadata id="m3-figure">{"name": "s14-06-exr-coin-toss", "source": "figs/S14/s14-06-exr-coin-toss.py", "function": "coin_toss", "labels": ["fig:fst-exr-coin-toss"], "sha256": "4df7d09feb88f0be656fb87637cbb79954e54d91a45e987eb520f9cca8063be5", "alt": "Three panels, each with a coin seen from the side and an open arrow pointing up beside it. (a) An arrow down marked weight and a longer arrow up marked force of the toss. (b) An arrow up marked force of the toss and an arrow down marked weight, of equal length. (c) Only an arrow down marked weight."}</metadata>
+<!-- figure s14-06-exr-coin-toss from figs/S14/s14-06-exr-coin-toss.py, function coin_toss; fig:inr-exr-coin-toss -->
+<metadata id="m3-figure">{"name": "s14-06-exr-coin-toss", "source": "figs/S14/s14-06-exr-coin-toss.py", "function": "coin_toss", "labels": ["fig:inr-exr-coin-toss"], "sha256": "07582ec1fbd78e4e54655a083c56da05a423fc87adfad9ff8ed41420fdfb0d58", "alt": "Three panels, each with a coin seen from the side and an open arrow pointing up beside it. (a) An arrow down marked weight and a longer arrow up marked force of the toss. (b) An arrow up marked force of the toss and an arrow down marked weight, of equal length. (c) Only an arrow down marked weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

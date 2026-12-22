@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.65pt" height="127.78pt" viewBox="0 0 360.65 127.78">
-<!-- figure s14-06-eq-car from figs/S14/s14-06-eq-car.py, function eq_car; fig:fst-eq-car -->
-<metadata id="m3-figure">{"name": "s14-06-eq-car", "source": "figs/S14/s14-06-eq-car.py", "function": "eq_car", "labels": ["fig:fst-eq-car"], "sha256": "695be4cad578d145cd67cdad39aff11d797103fe190a84c48787ce430153378b", "sidecar": "06253356392a2519c885e4d6eb305d73c0951b3bc900ca954ab39f144294e3ed", "alt": "Two drawings. (a) A car on a level road, seen from the side, with an open arrow pointing forward, marked 100 km/h. (b) The car as a box with five arrows from its centre. A long arrow marked forward push points forward. Two arrows point backward: drag of the air, a little shorter than the forward push, and rolling resistance, much shorter. An arrow marked push of the road points up, and an arrow of the same length marked weight points down."}</metadata>
+<!-- figure s14-06-eq-car from figs/S14/s14-06-eq-car.py, function eq_car; fig:inr-eq-car -->
+<metadata id="m3-figure">{"name": "s14-06-eq-car", "source": "figs/S14/s14-06-eq-car.py", "function": "eq_car", "labels": ["fig:inr-eq-car"], "sha256": "b1cbbc574e2965a2e02892770f33c32100ebe668a1e53c9c9a5e6c70e91a63d5", "sidecar": "06253356392a2519c885e4d6eb305d73c0951b3bc900ca954ab39f144294e3ed", "alt": "Two drawings. (a) A car on a level road, seen from the side, with an open arrow pointing forward, marked 100 km/h. (b) The car as a box with five arrows from its centre. A long arrow marked forward push points forward. Two arrows point backward: drag of the air, a little shorter than the forward push, and rolling resistance, much shorter. An arrow marked push of the road points up, and an arrow of the same length marked weight points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/summary.md
-source_hash: "00000000"
+source_hash: "8d39573d"
 translator: agent
 reviewed_by: ""
 ---

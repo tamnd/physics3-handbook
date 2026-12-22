@@ -1,7 +1,7 @@
 ---
 title: Quán tính và định luật 1 Newton
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/02-inr-inertia.md
-source_hash: "00000000"
+source_hash: "edfa427c"
 translator: agent
 reviewed_by: ""
 ---
