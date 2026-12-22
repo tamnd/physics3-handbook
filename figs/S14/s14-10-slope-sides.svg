@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="168.82pt" height="115.34pt" viewBox="0 0 168.82 115.34">
 <!-- figure s14-10-slope-sides from figs/S14/s14-10-slope-sides.py, function slope_sides; fig:frc-slope-sides -->
-<metadata id="m3-figure">{"name": "s14-10-slope-sides", "source": "figs/S14/s14-10-slope-sides.py", "function": "slope_sides", "labels": ["fig:frc-slope-sides"], "sha256": "5201d9072e5990bba7e6a30b4170dbd0c8c4c46e1819ad04cf76e6644e6f0d16", "alt": "A right triangle seen from the side, standing on the floor: a slope that rises to the right. Its long side, along the slope, is marked L. Its upright side on the right is marked h, and its side along the floor is marked d. A small square marks the right angle between h and d."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-slope-sides", "source": "figs/S14/s14-10-slope-sides.py", "function": "slope_sides", "labels": ["fig:frc-slope-sides"], "sha256": "211e8b7a11cf4f7c071470acbafdf87143e85664a945543411c9e39da1ecba90", "alt": "A right triangle seen from the side, standing on the floor: a slope that rises to the right. Its long side, along the slope, is marked L. Its upright side on the right is marked h, and its side along the floor is marked d. A small square marks the right angle between h and d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
