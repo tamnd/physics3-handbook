@@ -1,0 +1,73 @@
+# F1, chapter 6, fig:smy-lab-loglog. The speeds of lab:smy-paper-cases (simulated readings) over the last metre against
+# the number of cases, on log-log axes as figs/F1/f1-06-lab-loglog.py, with the bars of one standard uncertainty, the
+# line of the fit (slope 0.484) and the dashed line of slope 1/2. The reader adds cases to the stack. On the left the
+# stack passes the strip at 1.00 m with an arrow of its speed there, and on the graph a ring moves along a grey curve,
+# the mean speed over the last metre by eq:smy-cases-speed with v_t = 1.05 sqrt(n) m/s, the law from which the
+# readings are simulated. At the start value, 1 case, the graph is the still picture with the ring near the first dot.
+inputs:
+  - key: n
+    label:
+      en: "Number of cases in the stack, <var>n</var>"
+      vi: "Số cốc trong chồng, <var>n</var>"
+    min: 1
+    max: 12
+    step: 1
+    start: 1
+readout:
+  - key: vt
+    label:
+      en: "terminal speed, <var>v</var><sub>t</sub> = 1.05 √<var>n</var>"
+      vi: "tốc độ giới hạn, <var>v</var><sub>t</sub> = 1,05 √<var>n</var>"
+    unit: "m/s"
+    digits: 2
+  - key: v
+    label:
+      en: "mean speed over the last metre, <var>v</var>"
+      vi: "tốc độ trung bình trên mét cuối, <var>v</var>"
+    unit: "m/s"
+    digits: 3
+  - key: frac
+    label:
+      en: "<var>v</var>/<var>v</var><sub>t</sub>"
+      vi: "<var>v</var>/<var>v</var><sub>t</sub>"
+    unit: ""
+    digits: 3
+  - key: at1
+    label:
+      en: "speed at the strip at 1.00 m over <var>v</var><sub>t</sub>"
+      vi: "tốc độ tại dải băng ở 1,00 m chia cho <var>v</var><sub>t</sub>"
+    unit: ""
+    digits: 3
+  - key: len
+    label:
+      en: "length <var>v</var><sub>t</sub><sup>2</sup>/(2<var>g</var>)"
+      vi: "độ dài <var>v</var><sub>t</sub><sup>2</sup>/(2<var>g</var>)"
+    unit: "m"
+    digits: 2
+say:
+  near:
+    en: "A stack of {n} cases has the length v_t²/(2g) = {len} m, short beside the fall of 1 m before the strip. Over the last metre its mean speed is {frac} of v_t, within 0.2 %, so its point follows the law v_t ∝ √n. The readings on the graph are simulated."
+    vi: "Một chồng {n} cốc có độ dài v_t²/(2g) = {len} mét, ngắn so với quãng rơi 1 mét trước dải băng. Trên mét cuối, tốc độ trung bình của nó bằng {frac} của v_t, sai khác dưới 0,2 %, nên điểm của nó theo định luật v_t ∝ √n. Các số đọc trên đồ thị là số đọc mô phỏng."
+  far:
+    en: "A stack of {n} cases has the length v_t²/(2g) = {len} m, not short beside the fall of 1 m before the strip. It passes the strip at {at1} of v_t, and over the last metre its mean speed is only {frac} of v_t, so its point falls below the line of slope 1/2. The readings on the graph are simulated."
+    vi: "Một chồng {n} cốc có độ dài v_t²/(2g) = {len} mét, không ngắn so với quãng rơi 1 mét trước dải băng. Nó đi qua dải băng với {at1} của v_t, và trên mét cuối tốc độ trung bình của nó chỉ bằng {frac} của v_t, nên điểm của nó nằm dưới đường có độ dốc 1/2. Các số đọc trên đồ thị là số đọc mô phỏng."
+checks:
+  # The start value, one case: v_t = 1.05 m/s (sec Simulated readings), and the mean speed over the last metre is
+  # within 0.2 % of it (sec The condition; figs/F1/_f1_06.py, the assert on n = 1, 2, 4)
+  - in: {}
+    out: {vt: 1.05, v: 1.049999999445429, frac: 0.999999999471837, at1: 0.9999999906040627, len: 0.0562118562404083, say: near}
+  # sec The condition: the stacks of 1, 2 and 4 are within 0.2 % of their v_t
+  - in: {n: 2}
+    out: {vt: 1.48492424049175, v: 1.4849127991562763, frac: 0.9999922950039054, at1: 0.9999314559218403, len: 0.11242371248081662, say: near}
+  - in: {n: 4}
+    out: {vt: 2.1, v: 2.097259528779075, frac: 0.9986950137043213, at1: 0.9941286312554185, len: 0.2248474249616332, say: near}
+  # The first stack that is not within 0.2 %
+  - in: {n: 5}
+    out: {vt: 2.3478713763747794, v: 2.338671143357328, frac: 0.9960814578217411, at1: 0.9856486879609602, len: 0.28105928120204154, say: far}
+  # sec The condition: the stack of 9 has v_t = 3.15 m/s and v_t^2/(2g) = 0.51 m, it has 0.928 of v_t at the strip
+  # and its mean speed over the last metre is 0.969 of v_t (_f1_06.py, LAB_AT1M9 and LAB_LAST9)
+  - in: {n: 9}
+    out: {vt: 3.1500000000000004, v: 3.0519494367839384, frac: 0.9688728370742661, at1: 0.928152638717457, len: 0.5059067061636748, say: far}
+  # The other end of the slider
+  - in: {n: 12}
+    out: {vt: 3.637306695894642, v: 3.411021805932059, frac: 0.9377877894602656, at1: 0.8791630630774403, len: 0.6745422748848995, say: far}

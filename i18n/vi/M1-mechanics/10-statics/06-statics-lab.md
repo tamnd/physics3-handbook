@@ -1,12 +1,12 @@
 ---
 title: "Thí nghiệm: sự trượt của cái thang và tòa tháp nghiêng"
 source: content/M1-mechanics/10-statics/06-statics-lab.md
-source_hash: "e388e91b"
+source_hash: "882a1d51"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Hai bài thực hành kiểm tra các mô hình của chương này. Trong bài thứ nhất, bạn đo hai hệ số ma sát, dự đoán góc trượt của một cây thước dựa vào một cái hộp bằng @eq:ladder-slip, rồi hạ thấp cây thước cho đến khi nó trượt. Trong bài thứ hai, bạn lấy các giá trị đã công bố của tháp Pisa và so sánh góc nghiêng mà tại đó một tòa tháp cứng sẽ bị lật với góc nghiêng mà tòa tháp thật đã đạt tới.
+Mô hình vật rắn đúng đến đâu với cây thước trên bàn của bạn, và đúng đến đâu với một tòa tháp thật? Trong bài thực hành thứ nhất, bạn đo hai hệ số ma sát, dự đoán góc trượt của một cây thước dựa vào một cái hộp bằng @eq:ladder-slip, rồi hạ thấp cây thước cho đến khi nó trượt. Trong bài cuối cùng, bạn lấy các giá trị đã công bố của tháp Pisa và so sánh góc nghiêng mà tại đó một tòa tháp cứng sẽ bị lật với góc nghiêng mà tòa tháp thật đã đạt tới.
 
 ::: lab lab:ladder-slip (Góc trượt của một cái thang) {kind=home kit=phone}
 *Mục tiêu.* Đo các hệ số ma sát nghỉ $\mu_f$ ở chân và $\mu_w$ ở đầu trên của một cây thước dựa vào một cái hộp. Dự đoán góc trượt của nó bằng @eq:ladder-slip, đo góc trượt, và so sánh hai giá trị với sai lệch không quá $3^\circ$.
@@ -42,7 +42,7 @@ Khi trượt, cây thước đổ nằm xuống mặt bàn cùng với chiếc �
 Cách bố trí của @lab:ladder-slip. Một thước mét có điện thoại dán ở chính giữa dựa vào mặt bên của một cái hộp đầy sách. Chân thước đứng trên một tờ giấy dán trên mặt bàn. Chân thước dịch ra xa cái hộp theo từng bước khoảng $\qty{5}{mm}$, và điện thoại ghi lại góc $\theta$ của cây thước. Khăn trên bàn đỡ cây thước khi nó đổ.
 :::
 
-*Xử lí số liệu.* Độ bất định của dự đoán gần như hoàn toàn đến từ $\mu_f$. Đạo hàm của @eq:ladder-slip cho $\partial\theta_\text{min}/\partial\mu_f \approx -89^\circ$ cho mỗi đơn vị của $\mu_f$ tại $\mu_f = 0{,}35$, nên một sai số $0{,}01$ của $\mu_f$ cho $0{,}9^\circ$, còn một sai số $0{,}01$ của $\mu_w$ chỉ cho $0{,}1^\circ$. @fig:ladder-lab-data vẽ ba cặp mặt tiếp xúc. Trong bản ghi mô phỏng, mỗi góc đo được thấp hơn dự đoán của nó khoảng $1^\circ$, cỡ một độ bất định tổng hợp, từ $0{,}9^\circ$ đến $1{,}3^\circ$. Cả ba đều nằm về cùng một phía, và điều này gợi ý một sai số nhỏ của phương pháp. Có hai nguyên nhân dễ xảy ra. Mỗi bước dịch chân thước làm cây thước giật nhẹ, và cú giật có thể làm sự trượt bắt đầu sớm hơn một chút. Ngoài ra, phương pháp mặt nghiêng đo ma sát của mặt phẳng của cây thước, còn chân thước chạm tờ giấy bằng đầu mút của nó. Hãy thay đổi một trong hai điều này và xem độ chênh lệch có thay đổi không.
+*Xử lí số liệu.* Độ bất định của dự đoán gần như hoàn toàn đến từ $\mu_f$. Đạo hàm của @eq:ladder-slip cho $\partial\theta_\text{min}/\partial\mu_f \approx -89^\circ$ cho mỗi đơn vị của $\mu_f$ tại $\mu_f = 0{,}35$, nên một sai số $0{,}01$ của $\mu_f$ cho $0{,}9^\circ$, còn một sai số $0{,}01$ của $\mu_w$ chỉ cho $0{,}1^\circ$. @fig:ladder-lab-data vẽ ba cặp mặt tiếp xúc. Trong bản ghi mô phỏng, mỗi góc đo được thấp hơn dự đoán của nó khoảng $1^\circ$, cỡ một lần độ bất định tổng hợp, từ $0{,}9^\circ$ đến $1{,}3^\circ$. Cả ba đều nằm về cùng một phía, và điều này gợi ý một sai số nhỏ của phương pháp. Có hai nguyên nhân dễ xảy ra. Mỗi bước dịch chân thước làm cây thước giật nhẹ, và cú giật có thể làm sự trượt bắt đầu sớm hơn một chút. Ngoài ra, phương pháp mặt nghiêng đo ma sát của mặt phẳng của cây thước, còn chân thước chạm tờ giấy bằng đầu mút của nó. Hãy thay đổi một trong hai điều này và xem độ chênh lệch có thay đổi không.
 
 ::: figure fig:ladder-lab-data {fig=m1-10-ladder-lab-data width=1}
 Một lần đo mô phỏng của @lab:ladder-slip, không phải một phép đo. Góc trượt mô phỏng theo góc dự đoán cho ba cặp mặt tiếp xúc, với thanh sai số bằng một sai số chuẩn cho các góc mô phỏng và bằng một độ bất định chuẩn cho các dự đoán. Đường chéo là nơi hai giá trị bằng nhau. Ba điểm nằm thấp hơn nó khoảng $1^\circ$.
@@ -50,7 +50,7 @@ Một lần đo mô phỏng của @lab:ladder-slip, không phải một phép đ
 :::
 
 ::: lab lab:stick-fingers (Một thước mét trên hai ngón tay) {kind=activity kit=kitchen}
-Giữ một thước mét nằm ngang trên hai ngón trỏ và dịch hai ngón tay từ từ lại gần nhau, như trên @fig:meter-stick-fingers. Bắt đầu với hai ngón tay ở các khoảng cách khác nhau tính từ chính giữa. Quan sát xem ngón nào trượt, và đọc vạch chia nơi hai ngón gặp nhau. Sau đó dán một chiếc thìa nặng hoặc một chùm chìa khóa gần một đầu thước và làm lại. Dùng các mômen lực đối với trọng tâm để giải thích vì sao hai ngón tay luôn gặp nhau ngay dưới trọng tâm.
+Giữ một thước mét nằm ngang trên hai ngón trỏ và dịch hai ngón tay từ từ lại gần nhau, như trên @fig:meter-stick-fingers. Bắt đầu với hai ngón tay ở các khoảng cách khác nhau tính từ chính giữa. Quan sát xem ngón nào trượt, và ghi lại vạch chia nơi hai ngón gặp nhau. Sau đó dán một chiếc thìa nặng hoặc một chùm chìa khóa gần một đầu thước và làm lại. Dùng các mômen lực đối với trọng tâm để giải thích vì sao hai ngón tay luôn gặp nhau ngay dưới trọng tâm.
 :::
 
 ::: lab lab:leaning-tower (Góc nghiêng của tháp Pisa) {kind=data data=pisa-tower}

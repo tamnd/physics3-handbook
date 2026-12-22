@@ -2,7 +2,7 @@
 title: Inductance
 ---
 
-Chapter 10 showed that a changing magnetic flux through a loop drives an emf round the loop. The flux can come from a magnet, from another circuit, or from the current of the loop itself. A current in a coil makes a magnetic field, and the lines of that field pass through the turns of the same coil, as in @fig:lac-self-flux. When the current changes, this flux changes, and Faraday's law puts an emf in the coil. In this section we measure the effect with one number, the inductance.
+Push a magnet into a coil, and the changing flux drives an emf round its turns (Chapter 10). But a coil with a current is a magnet itself, and the lines of its field pass through its own turns, as in @fig:lac-self-flux. So you need no second magnet. Change the current, and the flux of the coil through itself changes, and Faraday's law puts an emf in the coil. In this section we measure the effect with one number, the inductance.
 
 ::: figure fig:lac-self-flux {fig=e1-11-self-flux width=0.7}
 A short coil of 8 turns, cut along its axis. The current $I$ comes out of the page in the top row of wires and goes into the page in the bottom row. The lines of its magnetic field $\mathbf{B}$ pass through the turns of the same coil. When $I$ changes, the flux through the turns changes with it.
@@ -41,7 +41,7 @@ When the current grows, the end where it goes in is at the higher potential, as 
 An ideal inductor is a part of a circuit with the inductance $L$, no resistance, no capacitance, and no field outside it. The voltage across it is @eq:lac-inductor-voltage. A real coil is an [ideal inductor]{.idx key="inductor!ideal"} in series with the resistance $R$ of its wire. The model fails at high frequency, where the capacitance between the turns matters, and for an iron core near its largest flux.
 :::
 
-@eq:lac-inductor-voltage has a strong consequence. The current in an inductor cannot jump. A jump is an infinite $\mathrm{d}I/\mathrm{d}t$, and it needs an infinite voltage. Every real source gives a finite voltage, so the current of a coil changes smoothly. This answers the first part of the question of the chapter: a coil does not resist a current, it resists a change of the current.
+@eq:lac-inductor-voltage has a strong consequence: the current in an inductor cannot jump. In a jump $\mathrm{d}I/\mathrm{d}t$ is infinite, so it would need an infinite voltage. Every real source gives a finite voltage, so the current of a coil changes smoothly. This answers the first part of the question of the chapter: a coil does not resist a current, it resists a change of the current.
 
 ## The inductance of a solenoid
 
@@ -115,7 +115,7 @@ In the same way $M_{12} = \Phi_{12}/I_2$. Its unit is the henry.
 
 A changing current in coil 1 then drives an emf in coil 2, with no wire between them:
 $$ \mathcal{E}_2 = -M_{21}\frac{\mathrm{d}I_1}{\mathrm{d}t} . $$ {#eq:lac-mutual-emf}
-In @sec:lac-energy we show that $M_{12} = M_{21}$ for every pair of coils, so we often write $M$ for both. It is a surprising result. The flux of a small coil through a large one is often much harder to compute than the flux of the large coil through the small one, but the ratios are equal.
+In @sec:lac-energy we show that $M_{12} = M_{21}$ for every pair of coils, so we often write $M$ for both. This is a surprise, and a useful one. The flux of a small coil through a large one is often hard to compute. But you can compute the flux of the large coil through the small one, often much more easily, and the ratio is the same.
 
 ::: example ex:lac-coaxial (A small coil in a long solenoid)
 A long solenoid has $N_1 = 800$ turns on $\ell = \qty{40}{cm}$. At its middle sits a small coil of $N_2 = 50$ turns and radius $r_2 = \qty{1.0}{cm}$, on the same axis, as in @fig:lac-coaxial. Find $M_{21}$, and the emf in the small coil when the current in the solenoid grows at $\qty{100}{A/s}$.

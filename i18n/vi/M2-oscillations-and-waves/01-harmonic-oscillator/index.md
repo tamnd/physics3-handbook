@@ -1,20 +1,20 @@
 ---
-title: Dao động tử điều hoà đơn giản
+title: Dao động tử điều hòa đơn giản
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/index.md
-source_hash: "fb268d09"
+source_hash: "36b14d05"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
 ::: figure fig:sho-opening {fig=m2-01-opening width=1}
-(a) Một điện thoại trong túi zip treo vào một lò xo mềm. (b) Gia tốc theo phương thẳng đứng mà điện thoại ghi trong nửa phút sau khi bị kéo xuống vài xentimét. Hãy so sánh thời gian của dao động đầu tiên với thời gian của dao động cuối cùng, và độ lớn của hai dao động đó. Bản ghi được tính cho chu kì 0,60 s và một sự mất năng lượng chậm; nó không phải là một phép đo.
+(a) Một điện thoại trong túi zip treo vào một lò xo mềm. (b) Gia tốc theo phương thẳng đứng mà điện thoại ghi trong nửa phút sau khi bị kéo xuống vài xentimét. Hãy so sánh thời gian của dao động đầu tiên với thời gian của dao động cuối cùng, và độ lớn của hai dao động đó. Bản ghi được tính với chu kì 0,60 s và năng lượng mất dần chậm; đây không phải là một phép đo.
 :::
 
-Hãy treo điện thoại của bạn vào một lò xo mềm, kéo nó xuống vài xentimét, rồi thả ra. Nó nhún lên nhún xuống. Mở cảm biến gia tốc của phyphox và ghi trong nửa phút. Đường ghi của @fig:sho-opening lặp đi lặp lại. Độ lớn của nó giảm chậm, vì lò xo và không khí lấy đi một ít năng lượng ở mỗi dao động. Bây giờ hãy đo thời gian của một dao động lúc đầu và lúc cuối. Hai thời gian này khớp nhau đến vài mili giây, mặc dù dao động cuối cùng nhỏ chưa bằng một nửa dao động đầu tiên.
+Hãy treo điện thoại của bạn vào một lò xo mềm, kéo nó xuống vài xentimét, rồi thả ra. Nó nhún lên nhún xuống. Mở cảm biến gia tốc của phyphox và ghi trong nửa phút. Đường ghi của @fig:sho-opening lặp đi lặp lại. Độ cao của nó giảm chậm, vì lò xo và không khí lấy đi một ít năng lượng ở mỗi dao động. Bây giờ hãy đo thời gian của một dao động lúc đầu và của một dao động lúc cuối. Hai thời gian này chỉ khác nhau vài mili giây, mặc dù dao động cuối cùng chưa lớn bằng một nửa dao động đầu tiên.
 
-Năm 1638 Galileo viết rằng một con lắc mất cùng một thời gian cho một lần lắc lớn và một lần lắc nhỏ. Ông gần đúng, và trong @sec:sho-examples bạn sẽ thấy gần đến mức nào. Huygens đã chế tạo chiếc đồng hồ quả lắc tốt đầu tiên dựa trên ý tưởng này, vì một chiếc đồng hồ cần một chuyển động có chu kì không đổi khi biên độ nhỏ dần. Chương này tìm ra lí do. Lực của một lò xo tăng tỉ lệ với độ giãn, như định luật Hooke nói trong Chương 4 của M1. Một lực như vậy cho một chuyển động có cùng một chu kì với mọi độ lớn của dao động.
+Năm 1638 Galileo viết rằng con lắc lắc mạnh hay lắc nhẹ thì thời gian của một lần lắc vẫn như nhau. Ông nói gần đúng, và trong @sec:sho-examples bạn sẽ thấy đúng đến mức nào. Huygens đã dựa vào ý tưởng này để chế tạo chiếc đồng hồ quả lắc tốt đầu tiên, vì đồng hồ cần một chuyển động có chu kì không đổi khi biên độ nhỏ dần. Chương này tìm ra lí do. Lực của lò xo tăng tỉ lệ với độ giãn, theo định luật Hooke trong Chương 4 của M1. Một lực như vậy tạo ra chuyển động có chu kì như nhau, dù dao động lớn hay nhỏ.
 
-Cùng một phương trình chuyển động xuất hiện ở nhiều nơi. Một con lắc, một khúc gỗ nổi, không khí trong một cái chai và hai nguyên tử trong một phân tử đều tuân theo nó, và điện tích trong một mạch gồm một cuộn cảm và một tụ điện cũng vậy. Chương này giải nó một lần, mô tả nghiệm bằng ba con số, và tìm năng lượng của nó. Chương cũng đưa vào một công cụ mà phần còn lại của tập sách dùng ở mọi bước, biên độ phức, công cụ biến mỗi đạo hàm thành một phép nhân. Trong bài thực hành, bạn treo điện thoại vào một lò xo, tìm độ cứng của lò xo từ chu kì, và tìm phần khối lượng của lò xo chuyển động cùng điện thoại.
+Ta gặp lại phương trình chuyển động này ở nhiều nơi. Một con lắc, một khúc gỗ nổi, không khí trong một cái chai và hai nguyên tử trong một phân tử đều tuân theo nó, và điện tích trong một mạch gồm một cuộn cảm và một tụ điện cũng vậy. Chương này giải nó một lần, mô tả nghiệm bằng ba con số, và tìm năng lượng của dao động. Chương cũng đưa vào biên độ phức, một công cụ biến mỗi đạo hàm thành một phép nhân. Phần còn lại của tập sách dùng công cụ này ở mọi bước. Trong bài thực hành, bạn treo điện thoại vào một lò xo, tìm độ cứng của lò xo từ chu kì, và tìm xem bao nhiêu phần khối lượng của lò xo chuyển động cùng điện thoại.
 
 ## Mục tiêu
 
@@ -45,4 +45,4 @@ Chương này dùng định luật Hooke và chuyển động của vật gắn 
 (a) Cùng một điện thoại trên cùng một lò xo, bị kéo xuống \qty{2}{cm} và \qty{4}{cm} trước khi được thả ra. (b) Cùng một con lắc, được thả từ $10^\circ$ và từ $60^\circ$.
 :::
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn cho hai câu hỏi của @fig:sho-predict. Trong (a), chuyển động nào mất nhiều thời gian hơn cho một dao động toàn phần, chuyển động nhỏ hay chuyển động lớn, hay chúng mất cùng một thời gian? Trong (b), hãy hỏi cùng câu hỏi đó cho con lắc. Rồi hãy nói vì sao hai câu trả lời của bạn giống hoặc khác nhau. @sec:sho-restoring-force trả lời câu hỏi thứ nhất, và @sec:sho-examples trả lời câu hỏi thứ hai.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn cho hai câu hỏi của @fig:sho-predict. Trong (a), dao động nhỏ hay dao động lớn mất nhiều thời gian hơn cho một dao động toàn phần, hay hai thời gian bằng nhau? Trong (b), hãy trả lời câu hỏi đó cho con lắc. Rồi hãy nói vì sao hai câu trả lời của bạn giống hoặc khác nhau. @sec:sho-restoring-force trả lời câu hỏi thứ nhất, và @sec:sho-examples trả lời câu hỏi thứ hai.

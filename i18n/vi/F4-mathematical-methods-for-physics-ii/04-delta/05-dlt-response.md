@@ -1,7 +1,7 @@
 ---
 title: Đáp ứng xung
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/05-dlt-response.md
-source_hash: "aaa53ae6"
+source_hash: "432fc1f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cú hích không dời vật đi, nhưng làm vật bắt đầu chuyển độn
 
 Chuyển động tự do bắt đầu tại $x = 0$ với vận tốc $J/m$ là sóng sin tắt dần. Đáp ứng với cú hích đơn vị $\delta(t)$ là **đáp ứng xung**
 $$ h(t) = \Theta(t)\,\frac{e^{-\gamma t}\sin\omega_\mathrm{d}t}{m\,\omega_\mathrm{d}} , \qquad \omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} , $$ {#eq:dlt-impulse-response}
-trong đó hàm bậc thang $\Theta(t)$ nói rằng trước cú hích không có gì xảy ra. Cú hích có xung lượng $J$ cho $J\,h(t)$. Đơn vị của $h$ là mét trên niutơn giây, tức độ dời ứng với mỗi đơn vị xung lượng.
+trong đó hàm bậc thang $\Theta(t)$ nói rằng trước cú hích không có gì xảy ra. Cú hích có xung lượng $J$ cho $J\,h(t)$. Đơn vị của $h$ là mét trên niutơn giây, tức độ dịch chuyển ứng với mỗi đơn vị xung lượng.
 
 ::: example ex:dlt-kick-ring (Tiếng ngân sau cú hích)
 Một mode mô hình có $f_0 = \qty{880}{Hz}$, $Q = 50$ và khối lượng $m = \qty{0.10}{kg}$. Cú hích của @ex:dlt-tap, $J = \qty{0.010}{N s}$, khởi động nó từ trạng thái nghỉ. Tìm tốc độ sau cú hích và biên độ đầu tiên. Sau bao lâu thì biên độ giảm $e$ lần, và trong thời gian đó có bao nhiêu chu kì?
@@ -44,7 +44,7 @@ Lát lực giữa $t'$ và $t' + \mathrm{d}t'$ là cú hích có xung lượng $
 $$ x(t) = \int_{-\infty}^{\infty} h(t - t')\,F(t')\,\mathrm{d}t' = \int_{-\infty}^{t} h(t - t')\,F(t')\,\mathrm{d}t' , $$ {#eq:dlt-convolution}
 tức tích chập $h * F$ của Chương 3. Đây là **đáp ứng bằng tích chập**: khi đã biết đáp ứng xung, ta có đáp ứng với mọi lực. Cận trên $t$ đến từ hàm bậc thang trong $h$. Cú hích sau thời điểm $t$ chưa tác dụng, nên đáp ứng chỉ phụ thuộc quá khứ, không phụ thuộc gì về sau.
 
-@fig:dlt-kicks cộng ba cú hích bằng nhau. Cú thứ hai đến sau cú đầu đúng một chu kì, cùng nhịp với tiếng ngân, và dao động lớn lên gấp $1{,}60$ lần. Cú thứ ba đến sau đó một chu kì rưỡi, ngược chiều chuyển động, và chỉ để lại $0{,}082$ của một tiếng ngân. Lực liên tục là dãy dày đặc những cú hích như thế, và @eq:dlt-convolution là tổng của chúng.
+@fig:dlt-kicks cộng ba cú hích bằng nhau. Cú thứ hai đến sau cú đầu đúng một chu kì, cùng nhịp với tiếng ngân, và dao động lớn lên gấp $1{,}73$ lần. Cú thứ ba đến sau đó một chu kì rưỡi, ngược chiều chuyển động, và chỉ để lại $0{,}082$ của một tiếng ngân. Lực liên tục là dãy dày đặc những cú hích như thế, và @eq:dlt-convolution là tổng của chúng.
 
 ::: figure fig:dlt-kicks {fig=f4-04-kicks width=1 interactive=kicks}
 Các cú hích cộng lại. Dao động tử có $Q = 10$ nhận ba cú hích bằng nhau, tại $t = 0$, $T_0$ và $2{,}5\,T_0$, với $T_0 = 2\pi/\omega_0$. (a) Các cú hích (mũi tên) và tiếng ngân mà mỗi cú khởi ra, tính theo đơn vị $J/m\omega_\mathrm{d}$, cùng màu với cú hích. (b) Tổng các tiếng ngân. Tổng đạt $0{,}926$ trước cú thứ hai và $1{,}601$ sau đó, còn cú thứ ba để lại tiếng ngân có biên độ $0{,}082$ ngay lúc ấy. Trong hình động, thanh trượt đặt thời điểm của cú thứ hai và cú thứ ba, và tổng thay đổi theo.

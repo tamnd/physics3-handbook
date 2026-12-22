@@ -8,7 +8,7 @@ title: Summary
 - The trial $x = e^{st}$ turns the equation into $s^2 + \gamma s + \omega_0^2 = 0$, with the roots $s_\pm = -\gamma/2 \pm \sqrt{\gamma^2/4 - \omega_0^2}$.
 - For $\gamma < 2\omega_0$ (underdamped motion, weak damping) the roots are complex, and $x = Ae^{-\gamma t/2}\cos(\omega_\mathrm{d}t - \varphi)$ with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2/4}$. The curves $\pm Ae^{-\gamma t/2}$ are the envelope. The roots lie on the circle $|s| = \omega_0$.
 - Damping changes the period only at second order, $\omega_\mathrm{d}/\omega_0 \approx 1 - \gamma^2/8\omega_0^2$. An oscillator that loses almost half its amplitude in each period has a period only 0.5 % longer.
-- For $\gamma > 2\omega_0$ (overdamped motion, strong damping) both roots are real and negative, and the motion creeps back with no oscillation, at the slow rate $\omega_0^2/\gamma$ for $\gamma \gg \omega_0$. More damping is a slower return.
+- For $\gamma > 2\omega_0$ (overdamped motion, strong damping) both roots are real and negative, and the motion creeps back with no oscillation, at the slow rate $\omega_0^2/\gamma$ for $\gamma \gg \omega_0$. The more damping, the slower the return.
 - At critical damping, $\gamma = 2\omega_0$ or $b = b_\mathrm{c} = 2\sqrt{km}$, the motion is $x = (C + Dt)e^{-\omega_0t}$. It is the fastest return to rest without an overshoot: $\omega_0t_\mathrm{s} = 5.83$ for a band of 2 %. A little less damping, $\gamma \approx 1.56\,\omega_0$, settles in $3.6/\omega_0$ with an overshoot as large as the band.
 - Door closers and meters are set near critical damping. Passenger cars use about 0.3 of the critical damping, for comfort, and settle after about one bounce.
 - The energy falls at the rate $\mathrm{d}E/\mathrm{d}t = -b\dot{x}^2$, and on average $E \approx E_0e^{-\gamma t}$, with the decay time $\tau = 1/\gamma$.
@@ -18,7 +18,7 @@ title: Summary
 - Dry friction of constant size $F_\mathrm{f}$ takes the same amount, $2F_\mathrm{f}/k$, off each turning point. The envelope is a straight line, the period does not change, and the motion stops in the dead zone $|x| \le x_\mathrm{f} = F_\mathrm{f}/k$ after a finite number of swings.
 - Quadratic drag $-B\dot{x}|\dot{x}|$ takes $\tfrac83 B\omega_0^2A^3$ in a cycle. Then $\mathrm{d}A/\mathrm{d}t = -\kappa A^2$ with $\kappa = 4B\omega_0/3\pi m$, and $1/A = 1/A_0 + \kappa t$: each halving of the amplitude takes twice as long as the one before.
 - A loss per cycle that grows as $A^p$ gives $Q \propto A^{2-p}$. Only linear drag has a $Q$ that does not depend on the amplitude. A straight line on a plot of $A$, $\ln A$ or $1/A$ against time names the force: dry friction, linear drag or quadratic drag.
-- In the lab, simulated readings of a bottle of sand on a thread give $Q \approx 620$ in air, with a small quadratic part that the residuals reveal. In water $1/A$ is straight, and the slope gives $C_\mathrm{D} \approx 1.3$. The period in water is 1.8 times longer, from the buoyancy and the added mass of the water.
+- In the lab, simulated readings of a bottle of sand on a thread give $Q \approx 620$ in air, with a small quadratic part that the residuals reveal. In water $1/A$ is straight, and the slope gives $C_\mathrm{D} \approx 1.3$. The period in water is 1.8 times the period in air, because of the buoyancy and the added mass of the water.
 
 ## Symbols
 

@@ -45,7 +45,7 @@ Trong một ống dây dài, từ trường đều và tăng dần: $\mathbf{B} 
 :::
 
 ::: exercise exr:mxw-continuity-wire {level=1 kind=computation}
-Trong một dây mảnh có tiết diện \qty{1.0}{mm^2}, dòng điện là \qty{2.0}{A} ở một đầu của một đoạn dài \qty{1.0}{cm} và \qty{2.1}{A} ở đầu kia, cả hai cùng chiều. (a) Điện tích trong đoạn dây thay đổi với tốc độ nào? (b) Nếu mật độ dòng điện thay đổi đều dọc theo đoạn dây, tìm $\nabla\cdot\mathbf{J}$ và $\partial\rho/\partial t$ ở đó. (c) Điều này có thể kéo dài trong một dây thật không? Điện tích sẽ ra sao?
+Trong một dây mảnh có diện tích mặt cắt \qty{1.0}{mm^2}, dòng điện là \qty{2.0}{A} ở một đầu của một đoạn dài \qty{1.0}{cm} và \qty{2.1}{A} ở đầu kia, cả hai cùng chiều. (a) Điện tích trong đoạn dây thay đổi với tốc độ nào? (b) Nếu mật độ dòng điện thay đổi đều dọc theo đoạn dây, tìm $\nabla\cdot\mathbf{J}$ và $\partial\rho/\partial t$ ở đó. (c) Điều này có thể kéo dài trong một dây thật không? Điện tích sẽ ra sao?
 :::
 
 ::: exercise exr:mxw-history {level=1 kind=context}
@@ -111,5 +111,5 @@ Từ năm 2019, $\mu_0$ được đo và $\varepsilon_0 = 1/(\mu_0 c^2)$ suy ra 
 :::
 
 ::: exercise exr:mxw-wk-galvanometer {level=3 kind=estimation}
-Giả sử toàn bộ khoảng chênh giữa giá trị trung bình của Weber và Kohlrausch, $\qty{3.108e8}{m/s}$, và $c$ đến từ một sai số duy nhất trong hằng số $A$ của điện kế của họ. (a) Lẽ ra $A$ phải lớn hơn hay nhỏ hơn, và bao nhiêu phần trăm? (b) Giải thích vì sao độ phân tán của năm lần đo không thể cho thấy sai số này. (c) Nêu một đại lượng khác của thí nghiệm đi vào cả năm lần đo theo cùng một cách.
+Giả sử toàn bộ khoảng chênh giữa giá trị trung bình của Weber và Kohlrausch, $\qty{3.108e8}{m/s}$, và $c$ là do một sai số duy nhất trong hằng số $A$ của điện kế của họ. (a) Lẽ ra $A$ phải lớn hơn hay nhỏ hơn, và bao nhiêu phần trăm? (b) Giải thích vì sao độ phân tán của năm lần đo không thể cho thấy sai số này. (c) Nêu một đại lượng khác của thí nghiệm đi vào cả năm lần đo theo cùng một cách.
 :::

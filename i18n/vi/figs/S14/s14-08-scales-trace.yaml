@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-08-scales-trace.py in Vietnamese.
+'scale A': 'lực kế A'
+'scale B': 'lực kế B'
+'A graph of the force in newtons, from 0 to 40, against the time in seconds, from 0 to 12. Filled dots mark the readings of scale A and rings mark the readings of scale B, every half second. The pull rises from zero in the first two seconds, rises and falls between about 14 and 35 newtons, and falls to zero at 12 seconds. At each time the ring and the dot lie at nearly the same height.': 'Đồ thị của lực tính bằng niutơn, từ 0 đến 40, theo thời gian tính bằng giây, từ 0 đến 12. Các chấm đặc ghi số chỉ của lực kế A và các vòng tròn ghi số chỉ của lực kế B, cứ mỗi nửa giây. Lực kéo tăng từ không trong hai giây đầu, lên xuống trong khoảng từ 14 đến 35 niutơn, và giảm về không lúc 12 giây. Ở mỗi thời điểm, vòng tròn và chấm nằm ở độ cao gần như nhau.'

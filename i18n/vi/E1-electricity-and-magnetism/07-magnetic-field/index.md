@@ -1,7 +1,7 @@
 ---
 title: Từ trường
 source: content/E1-electricity-and-magnetism/07-magnetic-field/index.md
-source_hash: "6169e7a6"
+source_hash: "2355273f"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 (a) Thí nghiệm của Oersted năm 1820, nhìn từ trên xuống. Một sợi dây chạy theo hướng bắc nam, nằm phía trên một kim la bàn. Khi không có dòng điện, kim nằm ngay dưới sợi dây. Khi một cục pin cho dòng điện $I$ chạy qua dây, kim quay lệch ra khỏi sợi dây. (b) Cùng loại lực đó ở quy mô lớn, không theo tỉ lệ. Các hạt mang điện từ Mặt Trời chuyển động theo đường xoắn ốc dọc theo các đường sức từ của Trái Đất, vẽ bằng màu nhấn, và đi vào không khí ở gần các cực từ. Ở đó chúng tạo ra cực quang, một vòng sáng quanh mỗi cực.
 :::
 
-Năm 1820, Hans Christian Oersted, một giáo sư vật lí ở Copenhagen, đặt một sợi dây phía trên một kim la bàn và song song với kim, rồi nối hai đầu dây với một cục pin. Kim quay lệch khỏi hướng bắc và đứng ở một góc lớn so với sợi dây (@fig:mag-opening). Khi ông đặt sợi dây ở dưới kim, kim quay theo chiều ngược lại. Khi ông cho dòng điện chạy theo chiều ngược lại, kim lại quay theo chiều ngược lại. Một cái kim bằng đồng thau hay bằng thuỷ tinh thì không chuyển động. Những tấm thuỷ tinh, gỗ, kim loại hay đá, hoặc một lớp nước, đặt giữa sợi dây và kim không làm mất hiệu ứng này. Oersted mô tả tất cả những điều đó trong một bài báo ngắn bằng tiếng Latinh, mà ông gửi tới các nhà khoa học ở châu Âu vào tháng 7 năm 1820 [@oersted1820]. Trước bài báo đó, điện và từ là hai môn học tách biệt. Chỉ trong vài tháng, Ampère, Biot và Savart ở Paris đã tìm ra các định luật của lực mà dòng điện tác dụng lên nam châm và lên các dòng điện khác.
+Năm 1820, Hans Christian Oersted, một giáo sư vật lí ở Copenhagen, đặt một sợi dây phía trên một kim la bàn và song song với kim, rồi nối hai đầu dây với một cục pin. Kim quay lệch khỏi hướng bắc và dừng ở vị trí hợp với sợi dây một góc lớn (@fig:mag-opening). Ông đặt sợi dây xuống dưới kim, và kim quay theo chiều ngược lại. Ông đổi chiều dòng điện, và một lần nữa kim quay theo chiều ngược lại. Một cái kim bằng đồng thau hay bằng thủy tinh thì không chuyển động. Những tấm thủy tinh, gỗ, kim loại hay đá, hoặc một lớp nước, đặt giữa sợi dây và kim không làm mất hiệu ứng này. Oersted mô tả tất cả những điều đó trong một bài báo ngắn bằng tiếng Latinh, mà ông gửi tới các nhà khoa học ở châu Âu vào tháng 7 năm 1820 [@oersted1820]. Trước bài báo đó, điện và từ là hai môn học tách biệt. Chỉ trong vài tháng, Ampère, Biot và Savart ở Paris đã tìm ra các định luật của lực mà dòng điện tác dụng lên nam châm và lên các dòng điện khác.
 
-Cực quang là cùng một hiện tượng vật lí đó ở kích thước của cả hành tinh. Các electron và proton nhanh đến từ Mặt Trời. Từ trường của Trái Đất uốn cong đường đi của chúng thành những đường xoắn ốc quanh các đường sức từ, và các đường sức dẫn chúng xuống không khí ở gần hai cực từ, nơi chúng làm cho không khí phát sáng.
+Cực quang cũng là hiện tượng vật lí đó, nhưng ở quy mô của cả hành tinh. Các electron và proton nhanh đến từ Mặt Trời. Từ trường của Trái Đất uốn cong đường đi của chúng thành những đường xoắn ốc quanh các đường sức từ, và các đường sức dẫn chúng xuống không khí ở gần hai cực từ, nơi chúng làm cho không khí phát sáng.
 
-Chương này hỏi: một từ trường làm gì? Nó không đẩy một điện tích đứng yên. Nó đẩy một điện tích chuyển động, theo phương vuông góc với chuyển động, nên nó uốn cong đường đi nhưng không bao giờ làm thay đổi tốc độ. Một sợi dây có dòng điện là một dòng các điện tích chuyển động, nên nó cũng chịu một lực, và một vòng dây chịu một mômen lực làm nó quay. Mômen lực này làm quay cái kim của Oersted và trục của mọi động cơ điện. Sau đó Chương 8 đặt câu hỏi theo chiều ngược lại: một dòng điện tạo ra từ trường như thế nào?
+Câu hỏi của chương này là: từ trường làm gì? Nó không đẩy một điện tích đứng yên. Nó đẩy một điện tích chuyển động, theo phương vuông góc với chuyển động, nên nó uốn cong đường đi nhưng không bao giờ làm thay đổi tốc độ. Một sợi dây có dòng điện là một dòng các điện tích chuyển động, nên nó cũng chịu một lực, và một vòng dây chịu một mômen lực làm nó quay. Mômen lực này làm quay cái kim của Oersted và trục của mọi động cơ điện. Sau đó Chương 8 đặt câu hỏi ngược lại: dòng điện tạo ra từ trường như thế nào?
 
 ## Mục tiêu
 

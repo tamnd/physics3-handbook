@@ -2,7 +2,7 @@
 title: The start of the motion
 ---
 
-So far the drive has been on forever. A real drive is switched on at some moment, and the oscillator needs time to reach its steady state. In this section we follow the start, and find that the time it takes is tied to the width of the resonance.
+One push does not send a swing high. It takes many pushes, each at the right moment, before the swing goes as high as it ever will. So far we left this start out and looked at the motion long after the drive began. A real drive is switched on at some moment, and the oscillator needs time to reach its steady state. In this section we follow the start, and find that the time it takes is tied to the width of the resonance.
 
 ## The start at resonance
 

@@ -1,12 +1,12 @@
 ---
 title: Định luật bảo toàn cơ năng
 source: content/M1-mechanics/06-work-and-energy/04-conservation-of-energy.md
-source_hash: "c011f717"
+source_hash: "2cef5ca7"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
 
-Bây giờ ta có hai kết quả. Công toàn phần thực hiện lên một vật làm thay đổi động năng của vật, theo @thm:work-energy. Công của một lực thế bằng số đối của độ biến thiên thế năng của lực đó, theo @eq:work-minus-delta-u. Ghép hai kết quả lại, ta thấy xuất hiện một đại lượng không đổi trong khi vật chuyển động.
+Hãy quan sát một quả nặng đung đưa ở đầu một sợi dây dài. Nó chạy nhanh ở điểm thấp nhất, dừng lại trong khoảnh khắc ở hai đầu, và lần nào cũng lên gần đến độ cao cũ. Tốc độ và độ cao thay đổi, nhưng có một cái gì đó được giữ nguyên. Ta đã có hai kết quả cần thiết để tìm ra nó. Công toàn phần thực hiện lên một vật làm thay đổi động năng của vật, theo @thm:work-energy. Công của một lực thế bằng số đối của độ biến thiên thế năng của lực đó, theo @eq:work-minus-delta-u. Ghép hai kết quả lại, ta được một đại lượng không đổi trong khi vật chuyển động.
 
 ## Cân bằng năng lượng
 
@@ -21,7 +21,7 @@ $$ E = K + U . $$ {#eq:mechanical-energy}
 :::
 
 ::: lean der:energy-balance
-Lean kiểm tra @eq:energy-balance cho một vật tuân theo định luật 2 Newton với lực tổng hợp $\mathbf{F}_\text{c} + \mathbf{F}_\text{nc}$. Lực thế là $\mathbf{F}_\text{c} = -\nabla U$ tại mỗi điểm, và $U$ có gradient tại mỗi điểm. Công $W_\text{nc}$ là tích phân của công suất $\mathbf{F}_\text{nc}\cdot\mathbf{v}$ từ $t_A$ đến $t_B$, và Lean giả thiết rằng tích phân này tồn tại.
+Lean kiểm tra @eq:energy-balance cho một vật tuân theo định luật 2 Newton với hợp lực $\mathbf{F}_\text{c} + \mathbf{F}_\text{nc}$. Lực thế là $\mathbf{F}_\text{c} = -\nabla U$ tại mỗi điểm, và $U$ có gradient tại mỗi điểm. Công $W_\text{nc}$ là tích phân của công suất $\mathbf{F}_\text{nc}\cdot\mathbf{v}$ từ $t_A$ đến $t_B$, và Lean giả thiết rằng tích phân này tồn tại.
 :::
 
 ::: lean def:mechanical-energy
@@ -39,16 +39,16 @@ $$ K_A + U_A = K_B + U_B . $$ {#eq:energy-conservation}
 Lean kiểm tra @eq:energy-conservation trong mô hình của @der:energy-balance, với điều kiện là công suất $\mathbf{F}_\text{nc}\cdot\mathbf{v}$ của lực không thế bằng không tại mỗi thời điểm. Vậy một lực vuông góc với vận tốc tại mỗi thời điểm không làm thay đổi $E$.
 :::
 
-Ta gọi @thm:conservation-of-mechanical-energy là **định luật bảo toàn cơ năng**. Một lực không thực hiện công thì không làm hỏng định luật này. Phản lực pháp tuyến của một đường ray cố định vuông góc với chuyển động tại mọi điểm. Vì thế một toa chạy trên đường ray nhẵn giữ nguyên cơ năng của nó, dù đường ray uốn lượn thế nào. Đó là lí do tàu lượn siêu tốc trên @fig:coaster-opening không cần động cơ sau ngọn đồi đầu tiên. Toa chuyển thế năng thành động năng khi đi xuống, và chuyển ngược lại thành thế năng khi đi lên. Toa không bao giờ lên cao hơn được độ cao mà tại đó $K$ trở thành âm, và trên đường ray không ma sát, đó chính là độ cao lúc xuất phát. @fig:coaster-track-energy theo dõi năng lượng của một toa dọc theo đường ray.
+Ta gọi @thm:conservation-of-mechanical-energy là **định luật bảo toàn cơ năng**. Vật vẫn có thể chịu thêm các lực khác, miễn là chúng không thực hiện công. Phản lực pháp tuyến của một đường ray cố định vuông góc với chuyển động tại mọi điểm. Vì thế một toa chạy trên đường ray nhẵn giữ nguyên cơ năng của nó, dù đường ray uốn lượn thế nào. Đó là lí do tàu lượn siêu tốc trên @fig:coaster-opening không cần động cơ sau ngọn đồi đầu tiên. Toa chuyển thế năng thành động năng khi đi xuống, và chuyển ngược lại thành thế năng khi đi lên. Toa không bao giờ lên cao hơn được độ cao mà tại đó $K$ trở thành âm, và trên đường ray không ma sát, đó chính là độ cao lúc xuất phát. @fig:coaster-track-energy theo dõi năng lượng của một toa dọc theo đường ray.
 
 ::: figure fig:coaster-track-energy {fig=m1-06-coaster-track-energy width=1 interactive=coaster-track-energy}
 Một toa trên đường ray tàu lượn siêu tốc, tại năm điểm. Các cột cho thấy động năng $K$, thế năng $U$ và nội năng do ma sát sinh ra, mỗi đại lượng tính theo tỉ lệ so với cơ năng lúc xuất phát. Ở đây một lực ma sát yếu lấy đi 12 phần trăm năng lượng trên cả đường ray. Khi không có ma sát, tổng của $K$ và $U$ như nhau tại mọi điểm. Trên trang web, bạn di chuyển toa dọc theo đường ray và đặt độ lớn của ma sát.
 :::
 
-Định luật này trả lời câu hỏi thứ hai của mục “Dự đoán”. Hai vật xuất phát với cùng $K$ và cùng $U$, và kết thúc ở cùng một độ cao, nên chúng có cùng tốc độ tại B. Câu hỏi thứ nhất cần nhiều hơn năng lượng. Trên máng cong, vật xuống thấp hơn ngay từ đầu, nên nó nhanh hơn tại mọi điểm trên đường đi. Vật này đi một quãng đường dài hơn, nhưng với tốc độ lớn hơn. Với hai máng của @fig:predict-two-tracks, máng cong thắng. Một máng võng xuống thấp hơn nhiều làm đường đi dài đến mức vật của nó lại đến sau. Năng lượng cho bạn biết tốc độ tại mỗi điểm. Năng lượng không cho bạn biết thời gian, trừ khi bạn cộng thời gian trên từng đoạn của đường đi, như @sec:energy-diagrams sẽ làm.
+Định luật này trả lời câu hỏi thứ hai của mục “Dự đoán”. Hai vật xuất phát với cùng $K$ và cùng $U$, và kết thúc ở cùng một độ cao, nên chúng có cùng tốc độ tại B. Câu hỏi thứ nhất cần nhiều hơn năng lượng. Trên máng cong, vật xuống thấp hơn ngay từ đầu, nên nó nhanh hơn tại mọi điểm trên đường đi. Vật này đi một quãng đường dài hơn, nhưng với tốc độ lớn hơn. Với hai máng của @fig:predict-two-tracks, vật trên máng cong đến trước. Một máng võng xuống thấp hơn nhiều làm đường đi dài đến mức vật của nó lại đến sau. Năng lượng cho bạn biết tốc độ tại mỗi điểm. Năng lượng không cho bạn biết thời gian, trừ khi bạn cộng thời gian trên từng đoạn của đường đi, như @sec:energy-diagrams sẽ làm.
 
 ::: example ex:frictionless-track (Tốc độ ở điểm thấp nhất của đường ray)
-Một toa tàu lượn đi qua đỉnh đồi kéo ở độ cao \qty{45}{m} so với mặt đất với tốc độ \qty{3.0}{m/s}. Toa chạy xuống điểm thấp nhất của đường ray, ở độ cao \qty{2.0}{m} so với mặt đất. Bỏ qua ma sát và không khí. Tại đó toa chạy nhanh bao nhiêu?
+Một toa tàu lượn đi qua đỉnh ngọn đồi đầu tiên, nơi xích vừa nhả ra, ở độ cao \qty{45}{m} so với mặt đất với tốc độ \qty{3.0}{m/s}. Toa chạy xuống điểm thấp nhất của đường ray, ở độ cao \qty{2.0}{m} so với mặt đất. Bỏ qua ma sát và không khí. Tại đó toa chạy nhanh bao nhiêu?
 
 *Ước lượng.* Độ cao giảm khoảng \qty{43}{m}, và $\sqrt{2 \times 10 \times 43} \approx \qty{29}{m/s}$. Tốc độ \qty{3}{m/s} ở đỉnh đóng góp rất ít.
 
@@ -81,7 +81,7 @@ Một vòng nhào lộn thật không phải là đường tròn. Đường cong
 
 ## Khi có ma sát
 
-Lực ma sát tác dụng lên một vật đang chuyển động thực hiện công âm, nên nó lấy đi cơ năng: $\Delta E = W_\text{nc} < 0$. @fig:friction-energy-bars cho thấy một cái hộp trượt xuống một mặt dốc nhám rồi dừng lại trên một mặt sàn nhám. Các cột $K$ và $U$ ngắn dần cho đến khi cả hai bằng không. Năng lượng không biến mất khỏi thế giới. Lực ma sát đã làm cái hộp và mặt sàn nóng lên một chút. Năng lượng mà các bề mặt giờ đây có trong chuyển động hỗn loạn của các nguyên tử được gọi là nội năng. Chương 7 và tập T1 về nhiệt sẽ bàn kĩ điều này. Bây giờ, hãy viết phương trình cân bằng với cả ba dạng năng lượng:
+Lực ma sát tác dụng lên một vật đang chuyển động thực hiện công âm, nên nó lấy đi cơ năng: $\Delta E = W_\text{nc} < 0$. @fig:friction-energy-bars cho thấy một cái hộp trượt xuống một mặt dốc nhám rồi dừng lại trên một mặt sàn nhám. Các cột $K$ và $U$ ngắn dần cho đến khi cả hai bằng không. Năng lượng không hề mất đi. Lực ma sát đã làm cái hộp và mặt sàn nóng lên một chút. Năng lượng mà các bề mặt giờ đây có trong chuyển động hỗn loạn của các nguyên tử được gọi là nội năng. Chương 7 và tập T1 về nhiệt sẽ bàn kĩ điều này. Bây giờ, hãy viết phương trình cân bằng với cả ba dạng năng lượng:
 $$ \Delta K + \Delta U + \Delta E_\text{int} = 0 , \qquad \Delta E_\text{int} = F_{f,k}\,s , $$ {#eq:energy-with-friction}
 trong đó $s$ là quãng đường mà cái hộp trượt ngược chiều lực ma sát $F_{f,k}$. @sec:energy-of-systems xem xét kĩ hơn năng lượng này đi đâu.
 
@@ -96,7 +96,7 @@ Trên @fig:coaster-opening, tàu lượn [Fury 325]{.idx} có đoạn đổ dố
 $$ \frac{\tfrac12 mv^2}{mgh} = \frac{(\qty{42.47}{m/s})^2}{2 \times \const{g} \times \qty{97.5}{m}} = 0.94 . $$
 Vậy lực ma sát và không khí lấy đi khoảng 6 phần trăm năng lượng của đoạn đổ dốc. Mỗi kilôgam của đoàn tàu mất $gh - \tfrac12 v^2 \approx \qty{55}{J}$.
 
-*Kiểm tra.* Với 14 tàu lượn trên @fig:coaster-opening, tỉ số này nằm trong khoảng từ 0,89 đến 1,00. Đoàn tàu qua đỉnh với tốc độ vài mét trên giây, điều này làm tỉ số tăng lên một chút, và các tốc độ đã được làm tròn. Hao hụt vào cỡ 5 đến 10 phần trăm với mọi tàu lượn.
+*Kiểm tra.* Với 14 tàu lượn trên @fig:coaster-opening, tỉ số này nằm trong khoảng từ 0,89 đến 1,00. Đoàn tàu qua đỉnh với tốc độ vài mét trên giây, điều này làm tỉ số tăng lên một chút, và các tốc độ đã được làm tròn. Vậy hao hụt vào cỡ 10 phần trăm hoặc ít hơn.
 :::
 
 Quy tắc $\Delta E = W_\text{nc}$ cũng áp dụng cho các lực cung cấp thêm năng lượng. Khi một bàn tay đẩy một chiếc xe đẩy, hay một động cơ phóng đưa tàu lượn lên ngọn đồi đầu tiên, $W_\text{nc}$ dương và cơ năng tăng.

@@ -1,0 +1,67 @@
+# B1, chapter 1, fig:kck-range. The range on flat ground of a football (m = 0.43 kg, d = 0.22 m, air of 1.2 kg/m^3)
+# kicked from the ground, as figs/B1/b1-01-range.py, with no air and with quadratic drag for C_D = 0.25 and 0.5 (no
+# spin). The reader sets the launch speed and the launch angle. Panel (a) draws the range against the angle at that
+# speed, with the best angle of each curve; panel (b) draws the paths at that angle with no air and with C_D = 0.25,
+# with their ranges, to one scale across and up. At the speed of 25 m/s, panel (a) is the still picture.
+inputs:
+  - key: v
+    label:
+      en: "Launch speed, <var>v</var><sub>0</sub> (m/s)"
+      vi: "Tốc độ ban đầu, <var>v</var><sub>0</sub> (m/s)"
+    min: 10
+    max: 35
+    step: 1
+    start: 25
+  - key: th
+    label:
+      en: "Launch angle, <var>θ</var> (°)"
+      vi: "Góc phóng, <var>θ</var> (°)"
+    min: 5
+    max: 75
+    step: 1
+    start: 41
+readout:
+  - key: r0
+    label:
+      en: "range, no air"
+      vi: "tầm xa, không có không khí"
+    unit: "m"
+    digits: 1
+  - key: r1
+    label:
+      en: "range, <var>C</var><sub>D</sub> = 0.25"
+      vi: "tầm xa, <var>C</var><sub>D</sub> = 0,25"
+    unit: "m"
+    digits: 1
+  - key: r2
+    label:
+      en: "range, <var>C</var><sub>D</sub> = 0.5"
+      vi: "tầm xa, <var>C</var><sub>D</sub> = 0,5"
+    unit: "m"
+    digits: 1
+  - key: b1
+    label:
+      en: "best angle, <var>C</var><sub>D</sub> = 0.25"
+      vi: "góc tốt nhất, <var>C</var><sub>D</sub> = 0,25"
+    unit: "°"
+    digits: 0
+say:
+  near:
+    en: "This angle is close to the best angle with drag, {b1r}°. The air takes {cutr} percent of the range that the kick would have with no air."
+    vi: "Góc này gần góc tốt nhất khi có lực cản, {b1r}°. Không khí lấy đi {cutr} phần trăm tầm xa mà cú sút có được khi không có không khí."
+  below:
+    en: "This angle is below the best angle with drag, {b1r}°. The air takes {cutr} percent of the range that the kick would have with no air."
+    vi: "Góc này nhỏ hơn góc tốt nhất khi có lực cản, {b1r}°. Không khí lấy đi {cutr} phần trăm tầm xa mà cú sút có được khi không có không khí."
+  above:
+    en: "This angle is above the best angle with drag, {b1r}°. The air takes {cutr} percent of the range that the kick would have with no air."
+    vi: "Góc này lớn hơn góc tốt nhất khi có lực cản, {b1r}°. Không khí lấy đi {cutr} phần trăm tầm xa mà cú sút có được khi không có không khí."
+# sec:kck-flight-without-air: at 25 m/s the longest kick with C_D = 0.25 goes 40.1 m at 41.5 degrees, against 63.7 m
+# at 45 degrees in a vacuum; with C_D = 0.5 it goes 30.5 m at 39.5 degrees (best angles on a grid of 0.1 degree; the
+# range changes by less than 1 mm between 41.4 and 41.5 degrees, so the readout gives the best angle to the degree).
+checks:
+  - in: {v: 25, th: 45}
+    out: {r0: 63.71049949031599, r1: 39.88117949623943, r2: 30.02313509636317, b1: 41.42993480588505, say: above}
+  - in: {v: 25, th: 41}
+    out: {say: near, b1r: 41}
+  - in: {v: 25, th: 30}
+    out: {say: below}

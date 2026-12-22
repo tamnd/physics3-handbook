@@ -1,0 +1,3 @@
+# The labels of figs/F1/f1-08-network.py in Vietnamese.
+'ends': 'đầu mút'
+'A tree of tubes drawn upward from one thick tube at the bottom, marked k = 0. It splits into two thinner, shorter tubes, k = 1, then four, k = 2, then eight, k = 3. Each of the eight tubes ends in a small dot in the accent, marked ends. At the right, the rules read: radius times 2 to the minus 1/2, length times 2 to the minus 1/3, at each level.': 'Một cây ống vẽ hướng lên trên từ một ống dày ở dưới cùng, ghi k = 0. Nó tách thành hai ống mảnh hơn và ngắn hơn, k = 1, rồi bốn, k = 2, rồi tám, k = 3. Mỗi ống trong tám ống tận cùng bằng một chấm nhỏ màu nhấn, ghi đầu mút. Bên phải, các quy tắc ghi: ở mỗi cấp, bán kính nhân 2 mũ âm 1/2, chiều dài nhân 2 mũ âm 1/3.'

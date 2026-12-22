@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-01-exr-desk-lamp.py in Vietnamese.
+'lamp': 'đèn'
+'(a)~the geometry': '(a)~hình học'
+'(b)~the illuminance': '(b)~độ rọi'
+'(a) A lamp hangs at the height h above a desk. A line of length r runs from the lamp to a point on the desk at the distance x from the point under the lamp, at the angle theta from the vertical. (b) A graph of the illuminance on the desk in lux against x from minus 1 to 1 metre: a bell-shaped curve with its peak of 400 lux under the lamp, falling to about 30 lux at 1 metre.': '(a) Một ngọn đèn treo ở độ cao h phía trên một bàn làm việc. Một đoạn thẳng dài r đi từ đèn tới một điểm trên bàn cách điểm ngay dưới đèn một khoảng x, hợp với phương thẳng đứng góc theta. (b) Đồ thị của độ rọi trên bàn tính bằng lux theo x từ âm 1 đến 1 mét: một đường cong hình chuông với đỉnh 400 lux ngay dưới đèn, giảm tới khoảng 30 lux tại 1 mét.'

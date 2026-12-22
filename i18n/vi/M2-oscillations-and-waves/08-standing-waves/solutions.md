@@ -30,7 +30,7 @@ reviewed_by: ""
 
 ::: answer chk:stw-air-columns
 1. Hở cả hai đầu: $v/(2L) = \qty{343}{Hz}$. Kín một đầu: $v/(4L) = \qty{171.5}{Hz}$, thấp hơn một quãng tám.
-2. $1 : 3 : 5$. Ống kín một đầu chỉ có các hoạ âm lẻ.
+2. $1 : 3 : 5$. Ống kín một đầu chỉ có các họa âm lẻ.
 3. Tần số của một ống tỉ lệ với tốc độ âm. Ở \qty{0}{°C} tốc độ là $\qty{331.5}{m/s}$ so với $\qty{343.4}{m/s}$, tỉ số $0{,}965$, nên sáo bị non 3,5 phần trăm, hơn nửa cung.
 :::
 
@@ -89,11 +89,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:stw-tube-mode
-(a) Kín một đầu, là đầu có độ dịch chuyển bằng không. (b) $\lambda = \qty{0.68}{m}$ và $f = \qty{504}{Hz}$. (c) $f_1 = \qty{101}{Hz}$; mode này là hoạ âm thứ năm.
+(a) Kín một đầu, là đầu có độ dịch chuyển bằng không. (b) $\lambda = \qty{0.68}{m}$ và $f = \qty{504}{Hz}$. (c) $f_1 = \qty{101}{Hz}$; mode này là họa âm thứ năm.
 :::
 
 ::: solution exr:stw-tube-mode
-(a) Độ dịch chuyển bằng không ở đầu bên trái và lớn nhất ở đầu bên phải, nên đầu trái kín và đầu phải hở. (b) Đường cong có năm phần tư bước sóng trong ống, nên $5\lambda/4 = L$ và $\lambda = 4(\qty{0.85}{m})/5 = \qty{0.68}{m}$. Khi đó $f = v/\lambda = (\qty{343}{m/s})/(\qty{0.68}{m}) = \qty{504}{Hz}$. (c) Theo @eq:stw-closed-tube, $f_1 = v/(4L) = \qty{101}{Hz}$, và mode trên hình là $f_5 = 5f_1$, hoạ âm thứ năm. Hoạ âm thứ hai và thứ tư không có trong ống này.
+(a) Độ dịch chuyển bằng không ở đầu bên trái và lớn nhất ở đầu bên phải, nên đầu trái kín và đầu phải hở. (b) Đường cong có năm phần tư bước sóng trong ống, nên $5\lambda/4 = L$ và $\lambda = 4(\qty{0.85}{m})/5 = \qty{0.68}{m}$. Khi đó $f = v/\lambda = (\qty{343}{m/s})/(\qty{0.68}{m}) = \qty{504}{Hz}$. (c) Theo @eq:stw-closed-tube, $f_1 = v/(4L) = \qty{101}{Hz}$, và mode trên hình là $f_5 = 5f_1$, họa âm thứ năm. Họa âm thứ hai và thứ tư không có trong ống này.
 :::
 
 ::: answer exr:stw-pan-flute
@@ -109,7 +109,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:stw-organ-pipes
-(a) Ống hở cả hai đầu có $L = v/(2f_1) = \qty{1.31}{m}$. Ống kín một đầu có $L = v/(4f_1) = \qty{0.655}{m}$. (b) Ống hở có mọi hoạ âm $nf_1$; ống kín chỉ có các hoạ âm lẻ (@eq:stw-closed-tube). (c) Độ cao của âm do $f_1$ quyết định, mà $f_1$ như nhau. Âm sắc do phần đóng góp của các hoạ âm quyết định, và ống kín không có hoạ âm chẵn, nên nó nghe êm hơn và rỗng hơn. Ống kín chỉ dài bằng một nửa, nên tiết kiệm chỗ và kim loại; cái giá phải trả là thiếu các hoạ âm chẵn.
+(a) Ống hở cả hai đầu có $L = v/(2f_1) = \qty{1.31}{m}$. Ống kín một đầu có $L = v/(4f_1) = \qty{0.655}{m}$. (b) Ống hở có mọi họa âm $nf_1$; ống kín chỉ có các họa âm lẻ (@eq:stw-closed-tube). (c) Độ cao của âm do $f_1$ quyết định, mà $f_1$ như nhau. Âm sắc do phần đóng góp của các họa âm quyết định, và ống kín không có họa âm chẵn, nên nó nghe êm hơn và rỗng hơn. Ống kín chỉ dài bằng một nửa, nên tiết kiệm chỗ và kim loại; cái giá phải trả là thiếu các họa âm chẵn.
 :::
 
 ::: answer exr:stw-sawtooth
@@ -143,7 +143,7 @@ Tích phân cuối bằng không, và $-\cos n\pi = (-1)^{n+1}$. (b) Mọi số 
 :::
 
 ::: solution exr:stw-bridge-pluck
-(a) Ở chính giữa $\theta = \pi/2$ và $E_1/E = 8/\pi^2 = 0{,}811$. Ở gần ngựa đàn $\theta = \pi/20$, và @eq:stw-energy-share cho $E_1/E = 2\sin^2(\pi/20)/((\pi/20)(19\pi/20)) = 0{,}104$. (b) Ở gần ngựa đàn, gần 90 phần trăm năng lượng nằm ở các hoạ âm, nên âm thanh sáng và sắc; ở phím thứ mười hai, phần lớn năng lượng nằm ở mode cơ bản và không có hoạ âm chẵn, nên âm thanh tròn và êm. Độ cao của âm như nhau vì cả hai chuyển động đều lặp lại với chu kì $2L/v$ của mode cơ bản.
+(a) Ở chính giữa $\theta = \pi/2$ và $E_1/E = 8/\pi^2 = 0{,}811$. Ở gần ngựa đàn $\theta = \pi/20$, và @eq:stw-energy-share cho $E_1/E = 2\sin^2(\pi/20)/((\pi/20)(19\pi/20)) = 0{,}104$. (b) Ở gần ngựa đàn, gần 90 phần trăm năng lượng nằm ở các họa âm, nên âm thanh sáng và sắc; ở phím thứ mười hai, phần lớn năng lượng nằm ở mode cơ bản và không có họa âm chẵn, nên âm thanh tròn và êm. Độ cao của âm như nhau vì cả hai chuyển động đều lặp lại với chu kì $2L/v$ của mode cơ bản.
 :::
 
 ::: answer exr:stw-two-corners
@@ -183,7 +183,7 @@ Tích phân cuối bằng không, và $-\cos n\pi = (-1)^{n+1}$. (b) Mọi số 
 :::
 
 ::: solution exr:stw-cold-tube
-(a) Hai chiều dài kêu to cách nhau nửa bước sóng, $L_2 - L_1 = \lambda/2 = v/(2f)$. Tệp cho $v = \qty{334.69}{m/s}$ ở \qty{5}{°C} và độ ẩm 50 phần trăm, nên $L_2 - L_1 = (\qty{334.69}{m/s})/(\qty{2000}{Hz}) = \qty{167.3}{mm}$. Ở \qty{22}{°C} tốc độ là \qty{345.24}{m/s}, và $L_2 - L_1 = \qty{172.6}{mm}$. Không khí lạnh làm nó ngắn đi \qty{5.3}{mm}. (b) Gần \qty{5}{°C}, tốc độ ở độ ẩm 50 phần trăm tăng từ \qty{334.07}{m/s} ở \qty{4}{°C} lên \qty{335.31}{m/s} ở \qty{6}{°C}, tức \qty{0.62}{m/s} cho mỗi độ. Khi đó $L_2 - L_1$ tăng $(\qty{0.62}{m/s})/(\qty{2000}{Hz}) = \qty{0.31}{mm}$ cho mỗi độ, và \qty{1}{mm} cần $1/0{,}31 = 3{,}2$ độ. Hai chiều dài, mỗi chiều dài có sai số \qty{2}{mm}, cho hiệu với sai số $\qty{2}{mm}\times\sqrt{2} = \qty{2.8}{mm}$, khoảng 9 độ. Cái ống thấy được sự thay đổi từ nhà để xe vào phòng, nhưng nó không phải là nhiệt kế. (c) Ở \qty{5}{°C} tệp cho \qty{334.47}{m/s} với không khí khô và \qty{334.92}{m/s} ở độ ẩm 100 phần trăm, hiệu là \qty{0.45}{m/s}. Ở \qty{30}{°C} nó cho \qty{349.15}{m/s} và \qty{351.47}{m/s}, hiệu là \qty{2.32}{m/s}. Một phân tử nước, \qty{18}{g/mol}, nhẹ hơn phân tử trung bình của không khí, \qty{29}{g/mol}. Vì thế không khí ẩm nhẹ hơn và truyền âm nhanh hơn, một lượng tăng theo tỉ phần của nước. Không khí bão hoà giữ nước ở áp suất hơi của nó, khoảng \qty{872}{Pa} ở \qty{5}{°C} và \qty{4245}{Pa} ở \qty{30}{°C}, lớn hơn khoảng năm lần. Vì thế tỉ phần của nước, và ảnh hưởng lên $v$, lớn hơn khoảng năm lần trong không khí ấm.
+(a) Hai chiều dài kêu to cách nhau nửa bước sóng, $L_2 - L_1 = \lambda/2 = v/(2f)$. Tệp cho $v = \qty{334.69}{m/s}$ ở \qty{5}{°C} và độ ẩm 50 phần trăm, nên $L_2 - L_1 = (\qty{334.69}{m/s})/(\qty{2000}{Hz}) = \qty{167.3}{mm}$. Ở \qty{22}{°C} tốc độ là \qty{345.24}{m/s}, và $L_2 - L_1 = \qty{172.6}{mm}$. Không khí lạnh làm nó ngắn đi \qty{5.3}{mm}. (b) Gần \qty{5}{°C}, tốc độ ở độ ẩm 50 phần trăm tăng từ \qty{334.07}{m/s} ở \qty{4}{°C} lên \qty{335.31}{m/s} ở \qty{6}{°C}, tức \qty{0.62}{m/s} cho mỗi độ. Khi đó $L_2 - L_1$ tăng $(\qty{0.62}{m/s})/(\qty{2000}{Hz}) = \qty{0.31}{mm}$ cho mỗi độ, và \qty{1}{mm} cần $1/0{,}31 = 3{,}2$ độ. Hai chiều dài, mỗi chiều dài có sai số \qty{2}{mm}, cho hiệu với sai số $\qty{2}{mm}\times\sqrt{2} = \qty{2.8}{mm}$, khoảng 9 độ. Cái ống thấy được sự thay đổi từ nhà để xe vào phòng, nhưng nó không phải là nhiệt kế. (c) Ở \qty{5}{°C} tệp cho \qty{334.47}{m/s} với không khí khô và \qty{334.92}{m/s} ở độ ẩm 100 phần trăm, hiệu là \qty{0.45}{m/s}. Ở \qty{30}{°C} nó cho \qty{349.15}{m/s} và \qty{351.47}{m/s}, hiệu là \qty{2.32}{m/s}. Một phân tử nước, \qty{18}{g/mol}, nhẹ hơn phân tử trung bình của không khí, \qty{29}{g/mol}. Vì thế không khí ẩm nhẹ hơn và truyền âm nhanh hơn, một lượng tăng theo tỉ phần của nước. Không khí bão hòa giữ nước ở áp suất hơi của nó, khoảng \qty{872}{Pa} ở \qty{5}{°C} và \qty{4245}{Pa} ở \qty{30}{°C}, lớn hơn khoảng năm lần. Vì thế tỉ phần của nước, và ảnh hưởng lên $v$, lớn hơn khoảng năm lần trong không khí ấm.
 :::
 
 ::: answer exr:stw-lab-guitar-check

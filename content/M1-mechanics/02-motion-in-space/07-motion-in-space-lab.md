@@ -2,7 +2,7 @@
 title: Lab
 ---
 
-This chapter has two labs. In @lab:galileo-ramp, in @sec:galileo-folio, a marble leaves a table and you test the parabola against Galileo's numbers. In the lab below you put a phone in a salad spinner and test $a = \omega^2 r$ from @der:centripetal-acceleration.
+A salad spinner and a phone are enough to test the acceleration of circular motion. You put the phone in the basket, turn it slowly, and see whether $a = \omega^2 r$ from @der:centripetal-acceleration holds. This is the second lab of the chapter. In the first, @lab:galileo-ramp in @sec:galileo-folio, a marble leaves a table and you test the parabola against Galileo's numbers.
 
 ::: lab lab:salad-spinner (A phone in a salad spinner) {kind=home kit=phone}
 *Goal.* Measure the acceleration of a phone that turns on a circle, at several rates of turn. Test $a = \omega^2 r$, and find from the data the distance $r$ of the acceleration sensor from the axis.
@@ -25,7 +25,7 @@ The set-up, not to scale. (a) From above: the phone stands on its edge against t
 1. In phyphox, start the experiment "Centripetal acceleration", and turn on the remote access. Start and stop the record from the second phone, so that you do not open the lid. Start the record while the basket is at rest.
 2. Turn the handle slowly until the basket makes about 3 turns per second, no more. Then let go, and let the basket slow down by itself.
 3. Stop the record when the basket stops. phyphox gives the size of the acceleration $a$ (without $g$) and the rate of turn $\omega$ of the gyroscope, each one the mean over $\qty{0.5}{s}$.
-4. Repeat the run twice, and compare the three runs.
+4. Repeat the run twice more, and compare the three runs.
 
 *Analysis.*
 

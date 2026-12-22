@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:far-induction
 1. $\Phi_B = BA\cos\theta = \qty{0.30}{T} \times \qty{0.020}{m^2} \times 0{,}5 = \qty{3.0e-3}{Wb}$.
 2. Từ thông qua mỗi vòng thay đổi $\qty{0.50}{T} \times \qty{4.0e-4}{m^2} = \qty{2.0e-4}{Wb}$ trong $\qty{0.25}{s}$. Theo @eq:far-faraday-n, suất điện động có độ lớn $50 \times \qty{2.0e-4}{Wb}/\qty{0.25}{s} = \qty{0.040}{V}$.
-3. Không. Từ thông qua cuộn dây lớn, nhưng nó không biến thiên, nên $\mathrm{d}\Phi_B/\mathrm{d}t = 0$ và suất điện động bằng không. Suất điện động đến từ sự biến thiên của từ thông, chứ không phải từ từ thông.
+3. Không. Từ thông qua cuộn dây lớn, nhưng nó không biến thiên, nên $\mathrm{d}\Phi_B/\mathrm{d}t = 0$ và suất điện động bằng không. Suất điện động là do sự biến thiên của từ thông, chứ không phải do từ thông.
 4. Bằng không. Theo @eq:far-pulse, diện tích bằng $-N$ nhân với độ biến thiên của từ thông từ $t_1$ tới $t_2$, mà độ biến thiên đó bằng không. Suất điện động dương trong một phần thời gian và âm trong phần còn lại.
 :::
 
@@ -43,7 +43,7 @@ reviewed_by: ""
 ::: answer chk:far-eddy
 1. Dao động tạo ra các dòng điện Foucault trong đồng ở chỗ nó đi vào và đi ra khỏi khe, và chúng biến động năng của nó thành nhiệt trong đồng, $I^2R$. Một con lắc bằng nhựa không mang dòng điện nào, nên nó tiếp tục dao động và chỉ chậm dần do ma sát của không khí và của trục quay.
 2. Theo @ex:far-pipe-speed, $v_\text{t}$ tỉ lệ với $1/w$ với cùng nam châm và cùng $a$, nên tốc độ giới hạn giảm còn một nửa.
-3. Thuỷ tinh là chất cách điện. Từ trường biến thiên tạo ra một điện trường cảm ứng trong nó, nhưng không có dòng điện nào chạy, nên không có nhiệt nào được tạo ra.
+3. Thủy tinh là chất cách điện. Từ trường biến thiên tạo ra một điện trường cảm ứng trong nó, nhưng không có dòng điện nào chạy, nên không có nhiệt nào được tạo ra.
 :::
 
 ::: answer chk:far-transformer

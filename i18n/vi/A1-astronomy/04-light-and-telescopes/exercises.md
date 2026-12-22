@@ -99,7 +99,7 @@ Phương pháp của @exr:tel-airy-grid, không theo tỉ lệ. (a) Một lướ
 ## Kính thiên văn trên khắp phổ
 
 ::: exercise exr:tel-balloon (Tia X cứng từ một khí cầu) {level=2 kind=computation}
-Một khí cầu nâng một kính thiên văn tia X lên độ cao $\qty{40}{km}$, nơi áp suất là $\qty{287}{Pa}$, @fig:tel-exr-balloon. Hệ số suy giảm khối lượng của không khí là $\qty{0.3538}{cm^2/g}$ ở $\qty{30}{keV}$ và $\qty{0.1541}{cm^2/g}$ ở $\qty{100}{keV}$ [@hubbell2004]; $\qty{1}{cm^2/g} = \qty{0.1}{m^2/kg}$. (a) Tìm cột không khí phía trên khí cầu. (b) Phần nào của các phôtôn $\qty{30}{keV}$, và của các phôtôn $\qty{100}{keV}$, đến từ thiên đỉnh tới được kính thiên văn? (c) Một nguồn ở cao $\qty{30}{°}$ trên đường chân trời. Ánh sáng của nó đi qua lượng không khí nhiều gấp $1/\sin\qty{30}{°} = 2$ lần. Phần nào của các phôtôn $\qty{30}{keV}$ của nó tới được kính thiên văn? (d) Phần nào của các phôtôn $\qty{30}{keV}$ từ thiên đỉnh sẽ tới được mặt đất ở mực nước biển?
+Một khí cầu nâng một kính thiên văn tia X lên độ cao $\qty{40}{km}$, nơi áp suất là $\qty{287}{Pa}$, @fig:tel-exr-balloon. Hệ số suy giảm khối lượng của không khí là $\qty{0.3538}{cm^2/g}$ ở $\qty{30}{keV}$ và $\qty{0.1541}{cm^2/g}$ ở $\qty{100}{keV}$ [@hubbell2004]; $\qty{1}{cm^2/g} = \qty{0.1}{m^2/kg}$. (a) Tìm cột không khí phía trên khí cầu. (b) Phần nào của các photon $\qty{30}{keV}$, và của các photon $\qty{100}{keV}$, đến từ thiên đỉnh tới được kính thiên văn? (c) Một nguồn ở cao $\qty{30}{°}$ trên đường chân trời. Ánh sáng của nó đi qua lượng không khí nhiều gấp $1/\sin\qty{30}{°} = 2$ lần. Phần nào của các photon $\qty{30}{keV}$ của nó tới được kính thiên văn? (d) Phần nào của các photon $\qty{30}{keV}$ từ thiên đỉnh sẽ tới được mặt đất ở mực nước biển?
 :::
 
 ::: figure fig:tel-exr-balloon {fig=a1-04-exr-balloon width=0.8}
@@ -107,7 +107,7 @@ Một khí cầu mang một kính thiên văn lên độ cao $\qty{40}{km}$. Án
 :::
 
 ::: exercise exr:tel-which-band (Kính thiên văn nào?) {level=1 kind=context}
-Với mỗi loại ánh sáng, hãy tìm năng lượng của một phôtôn, $E = hc/\lambda$, và nói một kính thiên văn trên mặt đất có thể quan sát nó không, hay nó phải đi đâu. Dùng @fig:tel-atmos-opacity, @fig:tel-xray-depth và @fig:tel-telescopes-spectrum. (a) Vạch vô tuyến của hiđrô ở $\qty{21.106}{cm}$. (b) Vạch tử ngoại của hiđrô gọi là Lyman alpha, ở $\qty{121.567}{nm}$. (c) Ánh sáng của bụi lạnh ở $\qty{850}{\mu m}$. (d) Vạch tia X của sắt ở $\qty{6.4}{keV}$: tìm cả bước sóng của nó.
+Với mỗi loại ánh sáng, hãy tìm năng lượng của một photon, $E = hc/\lambda$, và nói một kính thiên văn trên mặt đất có thể quan sát nó không, hay nó phải đi đâu. Dùng @fig:tel-atmos-opacity, @fig:tel-xray-depth và @fig:tel-telescopes-spectrum. (a) Vạch vô tuyến của hiđrô ở $\qty{21.106}{cm}$. (b) Vạch tử ngoại của hiđrô gọi là Lyman alpha, ở $\qty{121.567}{nm}$. (c) Ánh sáng của bụi lạnh ở $\qty{850}{\mu m}$. (d) Vạch tia X của sắt ở $\qty{6.4}{keV}$: tìm cả bước sóng của nó.
 :::
 
 ## Thí nghiệm: bầu trời của bạn tối đến mức nào?

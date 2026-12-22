@@ -12,10 +12,10 @@ Trong các ví dụ của @sec:snd-method các lực giữ nguyên, nên gia t�
 
 Một cảm biến lực ghi lại một lực nhiều lần trong mỗi giây. Đồ thị của lực theo thời gian mà nó vẽ là một đồ thị lực - thời gian. Hãy chia mỗi giá trị của hợp lực cho khối lượng, và bạn được đồ thị gia tốc - thời gian của vật. Hai đồ thị có cùng hình dạng; chỉ các con số trên trục thẳng đứng thay đổi.
 
-@fig:snd-force-graph cho thấy một lực đẩy bịa ra lên một xe đẩy có khối lượng $m = \qty{2.0}{kg}$ trên một sàn nhà nằm ngang không có ma sát. Lực đẩy là lực duy nhất dọc theo sàn nhà, nên nó là hợp lực. Nó tăng đều từ 0 tới \qty{4.0}{N} trong \qty{2.0}{s} đầu tiên. Nó giữ ở \qty{4.0}{N} cho tới \qty{4.0}{s}, rồi nó dừng. Chia cho \qty{2.0}{kg}, các giá trị này cho một gia tốc tăng từ 0 tới \qty{2.0}{m/s^2}, giữ ở \qty{2.0}{m/s^2}, và giảm về 0 tại \qty{4.0}{s}.
+@fig:snd-force-graph cho thấy một lực đẩy giả định lên một xe đẩy có khối lượng $m = \qty{2.0}{kg}$ trên một sàn nhà nằm ngang không có ma sát. Lực đẩy là lực duy nhất dọc theo sàn nhà, nên nó là hợp lực. Nó tăng đều từ 0 tới \qty{4.0}{N} trong \qty{2.0}{s} đầu tiên. Nó giữ ở \qty{4.0}{N} cho tới \qty{4.0}{s}, rồi nó dừng. Chia cho \qty{2.0}{kg}, các giá trị này cho một gia tốc tăng từ 0 tới \qty{2.0}{m/s^2}, giữ ở \qty{2.0}{m/s^2}, và giảm về 0 tại \qty{4.0}{s}.
 
 ::: figure fig:snd-force-graph {fig=s14-07-force-graph width=1 interactive=snd-force-graph}
-Một lực đẩy lên một xe đẩy \qty{2.0}{kg} trên một sàn nhà nằm ngang không có ma sát (các giá trị bịa ra), và chuyển động mà nó gây ra. Trên: đồ thị lực - thời gian. Giữa: đồ thị gia tốc - thời gian, cùng hình dạng đó chia cho khối lượng. Dưới: đồ thị vận tốc - thời gian. Hãy nhìn các thời điểm lực thay đổi: đồ thị vận tốc cong lên trong khi lực đẩy tăng, đi lên theo một đường thẳng trong khi lực đẩy đều, và nằm ngang khi lực đẩy dừng. Trên trang web, bạn có thể dùng chuột vẽ đồ thị lực của riêng bạn, và hai đồ thị bên dưới nó đi theo.
+Một lực đẩy lên một xe đẩy \qty{2.0}{kg} trên một sàn nhà nằm ngang không có ma sát (các số liệu giả định), và chuyển động mà nó gây ra. Trên: đồ thị lực - thời gian. Giữa: đồ thị gia tốc - thời gian, cùng hình dạng đó chia cho khối lượng. Dưới: đồ thị vận tốc - thời gian. Hãy nhìn các thời điểm lực thay đổi: đồ thị vận tốc cong lên trong khi lực đẩy tăng, đi lên theo một đường thẳng trong khi lực đẩy đều, và nằm ngang khi lực đẩy dừng. Trên trang web, bạn có thể dùng chuột vẽ đồ thị lực của riêng bạn, và hai đồ thị bên dưới nó đi theo.
 :::
 
 ## Một lực đẩy tăng lên
@@ -29,7 +29,7 @@ Khi lực đẩy dừng, hợp lực tác dụng lên xe đẩy bằng không, n
 Trên một sàn nhà thật, lực ma sát tác dụng lên một xe đẩy đang chuyển động. Ở @fig:snd-push-stops một bàn tay đẩy cùng xe đẩy đó với \qty{3.0}{N} trong \qty{2.0}{s}, ngược với một lực ma sát \qty{1.0}{N}. Trong khi bàn tay đẩy, $F_\text{net} = \qty{3.0}{N} - \qty{1.0}{N} = \qty{2.0}{N}$ và $a = \qty{2.0}{N} / \qty{2.0}{kg} = \qty{1.0}{m/s^2}$, nên xe đẩy đạt tới $\qty{1.0}{m/s^2} \times \qty{2.0}{s} = \qty{2.0}{m/s}$. Khi bàn tay buông ra, chỉ còn lại lực ma sát: $F_\text{net} = \qty{-1.0}{N}$ và $a = \qty{-0.50}{m/s^2}$. Xe đẩy chậm lại và dừng $\qty{2.0}{m/s} / \qty{0.50}{m/s^2} = \qty{4.0}{s}$ sau đó. Khi xe đẩy đã đứng yên, lực ma sát cũng mất, và xe đẩy tiếp tục đứng yên.
 
 ::: figure fig:snd-push-stops {fig=s14-07-push-stops width=1}
-Một lực đẩy \qty{3.0}{N} trong \qty{2.0}{s} lên một xe đẩy \qty{2.0}{kg}, ngược với một lực ma sát \qty{1.0}{N} (các giá trị bịa ra). (a) Hợp lực theo thời gian. (b) Gia tốc, cùng hình dạng đó chia cho khối lượng. (c) Vận tốc: nó tăng lên trong khi bàn tay đẩy, và giảm theo một đường thẳng về không sau khi bàn tay buông ra.
+Một lực đẩy \qty{3.0}{N} trong \qty{2.0}{s} lên một xe đẩy \qty{2.0}{kg}, ngược với một lực ma sát \qty{1.0}{N} (các số liệu giả định). (a) Hợp lực theo thời gian. (b) Gia tốc, cùng hình dạng đó chia cho khối lượng. (c) Vận tốc: nó tăng lên trong khi bàn tay đẩy, và giảm theo một đường thẳng về không sau khi bàn tay buông ra.
 :::
 
 ## Vận tốc từ diện tích
@@ -39,7 +39,7 @@ Một lực đẩy \qty{3.0}{N} trong \qty{2.0}{s} lên một xe đẩy \qty{2.0
 Ở @fig:snd-force-graph diện tích dưới đồ thị gia tốc từ 0 tới \qty{2.0}{s} là một tam giác, $\frac{1}{2} \times \qty{2.0}{s} \times \qty{2.0}{m/s^2} = \qty{2.0}{m/s}$. Từ \qty{2.0}{s} tới \qty{4.0}{s} nó là một hình chữ nhật, $\qty{2.0}{s} \times \qty{2.0}{m/s^2} = \qty{4.0}{m/s}$. Xe đẩy xuất phát từ trạng thái đứng yên, nên cuối cùng nó có $\qty{2.0}{m/s} + \qty{4.0}{m/s} = \qty{6.0}{m/s}$, độ cao của phần nằm ngang của đồ thị vận tốc.
 
 ::: example ex:snd-push-area (Tốc độ sau một lực đẩy)
-Một người trượt ván đứng yên trên một tấm ván trên mặt đất nằm ngang. Người trượt ván và tấm ván có khối lượng $m = \qty{50}{kg}$. Một người bạn đẩy họ về phía trước. Lực đẩy tăng đều từ 0 tới \qty{150}{N} trong \qty{0.40}{s}, giữ ở \qty{150}{N} trong \qty{0.60}{s}, và giảm đều về 0 trong \qty{0.40}{s} (các giá trị bịa ra). Bỏ qua lực cản lăn; nó nhỏ. Tìm tốc độ sau lực đẩy.
+Một người trượt ván đứng yên trên một tấm ván trên mặt đất nằm ngang. Người trượt ván và tấm ván có khối lượng $m = \qty{50}{kg}$. Một người bạn đẩy họ về phía trước. Lực đẩy tăng đều từ 0 tới \qty{150}{N} trong \qty{0.40}{s}, giữ ở \qty{150}{N} trong \qty{0.60}{s}, và giảm đều về 0 trong \qty{0.40}{s} (các số liệu giả định). Bỏ qua lực cản lăn; nó nhỏ. Tìm tốc độ sau lực đẩy.
 
 *Một vật:* người trượt ván và tấm ván cùng nhau. Dọc theo mặt đất, lực duy nhất là lực đẩy của người bạn, nên nó là hợp lực. *Một trục:* chiều dương hướng về phía trước.
 

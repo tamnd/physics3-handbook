@@ -2,12 +2,12 @@
 title: Momentum and the pressure of light
 ---
 
-The tail of a comet points away from the Sun, whether the comet moves toward the Sun or away from it. [Kepler]{.idx key="Kepler, Johannes"} saw this in 1619 and guessed that sunlight pushes the tail. The equations of Maxwell say that he was right: a wave carries momentum as well as energy, and a surface that stops the wave feels a push. This section finds the momentum from the force of the wave on a charge. Then it finds the pressure of light on a black sheet, on a mirror, on a [solar sail]{.idx} and on the dust of a [comet]{.idx sub="tail of"}.
+The tail of a comet points away from the Sun, whether the comet moves toward the Sun or away from it. [Kepler]{.idx key="Kepler, Johannes"} saw this in 1619 and guessed that sunlight pushes the tail. For the broad tail of dust he was right. By the equations of Maxwell, a wave carries momentum as well as energy, and a surface that stops the wave feels a push. This section finds the momentum from the force of the wave on a charge. Then it finds the pressure of light on a black sheet, on a mirror, on a [solar sail]{.idx} and on the dust of a [comet]{.idx sub="tail of"}.
 
 ## The push of a wave on a charge
 
 ::: derivation der:emw-momentum (The momentum of a wave)
-Take the plane wave of @sec:emw-plane-waves, with $E_x$ and $B_y = E_x/c$, moving along $+z$. It falls on a material that absorbs it, such as a black sheet. In the material, the field $E_x$ drives a charge $q$, and the collisions of the charge with the atoms around it turn the work of the field into heat. Let $\mathbf{v}$ be the velocity of the charge. The [Lorentz force]{.idx sub="of a wave on a charge"} of Chapter 7 is
+The field $\mathbf{E}$ of a wave points across its path, so it can push a charge only from side to side. The push forward must come from something else. To find it, take the plane wave of @sec:emw-plane-waves, with $E_x$ and $B_y = E_x/c$, moving along $+z$. It falls on a material that absorbs it, such as a black sheet. In the material, the field $E_x$ drives a charge $q$, and the collisions of the charge with the atoms around it turn the work of the field into heat. Let $\mathbf{v}$ be the velocity of the charge. The [Lorentz force]{.idx sub="of a wave on a charge"} of Chapter 7 is
 $$ \mathbf{F} = q\left(\mathbf{E} + \mathbf{v}\times\mathbf{B}\right) . $$
 The magnetic force is at a right angle to $\mathbf{v}$ and does no work, so the power that the wave gives the charge is $P = q\mathbf{E}\cdot\mathbf{v} = qE_xv_x$. $\mathbf{B}$ has only a $y$ component, and $\hat{\mathbf{x}}\times\hat{\mathbf{y}} = \hat{\mathbf{z}}$ while $\hat{\mathbf{z}}\times\hat{\mathbf{y}} = -\hat{\mathbf{x}}$, so the $z$ component of $\mathbf{v}\times\mathbf{B}$ is $v_xB_y$. With $B_y = E_x/c$,
 $$ F_z = qv_xB_y = \frac{qv_xE_x}{c} = \frac{P}{c} . $$
@@ -16,7 +16,7 @@ $$ p = \frac{U}{c} $$ {#eq:emw-momentum}
 in its direction of travel.
 :::
 
-The push comes from the magnetic field of the wave acting on the current that its electric field drives. Half a period later $\mathbf{E}$, $\mathbf{v}$ and $\mathbf{B}$ have all turned round, and the push $q\mathbf{v}\times\mathbf{B}$ points the same way as before (@fig:emw-charge-push). The energy per volume of a wave is $u$, so its momentum per volume is $u/c$. Volume R1, Special Relativity, finds the same relation $E = pc$ for a particle with no mass, and Volume Q1 uses it for the particles of light.
+So the push forward comes from the magnetic field of the wave, which acts on the current that its electric field drives. Half a period later $\mathbf{E}$, $\mathbf{v}$ and $\mathbf{B}$ have all turned round, and the push $q\mathbf{v}\times\mathbf{B}$ points the same way as before (@fig:emw-charge-push). The energy per volume of a wave is $u$, so its momentum per volume is $u/c$. Volume R1, Special Relativity, finds the same relation $E = pc$ for a particle with no mass, and Volume Q1 uses it for the particles of light.
 
 ::: figure fig:emw-charge-push {fig=e1-13-charge-push width=1}
 A wave moves to the right through a material that absorbs it. Its field $\mathbf{E}$ drives a charge $q$ along $\mathbf{E}$ with the velocity $\mathbf{v}$, and the magnetic field of the same wave pushes the moving charge with $q\mathbf{v}\times\mathbf{B}$. (a) and (b) are half a period apart. Look at the direction of the push in the two pictures.
@@ -43,21 +43,21 @@ Find the pressure of sunlight at the Earth, $I = \qty{1361}{W/m^2}$, on a black 
 By @eq:emw-pressure, $p_\mathrm{rad} = I/c = (\qty{1361}{W/m^2})/\const{c} = \qty{4.54e-6}{Pa}$ on the black sheet and \qty{9.08e-6}{Pa} on the mirror. The air presses with \const{atm}, $2 \times 10^{10}$ times more. On a hand that absorbs the light, the force is $\qty{4.54e-6}{Pa} \times \qty{0.010}{m^2} = \qty{4.5e-8}{N}$, the weight of a grain of dust of about \qty{5}{\mu g}. Nobody feels it.
 :::
 
-The pressure of light was first measured in 1900 and 1901, with thin vanes on a torsion balance in a vacuum (see the notes). On the Earth it is too small to matter. In space nothing else pushes, and the push of sunlight goes on day and night.
+The pressure of light was first measured in 1900 and 1901, with thin vanes on a torsion balance in a vacuum (see the notes). On the Earth it is too small to matter. In space there is no air to slow a light sail down, and the push of sunlight never stops.
 
 ## Solar sails
 
 ::: example ex:emw-solar-sail (A solar sail)
 A square sail \qty{14}{m} on a side, about the size of the first sail that flew (see the notes), has the area \qty{200}{m^2}. Its film reflects sunlight as a mirror, and it faces the Sun at the distance of the Earth. The sail and a small probe have the mass \qty{10}{kg}. Find the force, the acceleration, and the speed that the sail gains in one day.
 
-By @eq:emw-pressure for a mirror, $F = 2IA/c = 2 \times \qty{1361}{W/m^2} \times \qty{200}{m^2}/\const{c} = \qty{1.82e-3}{N}$, the weight of a fifth of a gram. The acceleration is $a = F/m = (\qty{1.82e-3}{N})/(\qty{10}{kg}) = \qty{1.82e-4}{m/s^2}$. In one day, \qty{86400}{s}, the speed grows by \qty{15.7}{m/s}. The pull of the Sun at the same distance is $GM_\odot/r^2 = \const{GM_sun}/(\const{au})^2 = \qty{5.93e-3}{m/s^2}$, 33 times larger.
+By @eq:emw-pressure for a mirror, $F = 2IA/c = 2 \times \qty{1361}{W/m^2} \times \qty{200}{m^2}/\const{c} = \qty{1.82e-3}{N}$, the weight of a fifth of a gram. The acceleration is $a = F/m = (\qty{1.82e-3}{N})/(\qty{10}{kg}) = \qty{1.82e-4}{m/s^2}$. In one day, \qty{86400}{s}, the speed grows by \qty{15.7}{m/s}. The pull of the Sun at the same distance gives the acceleration $GM_\odot/r^2 = \const{GM_sun}/(\const{au})^2 = \qty{5.93e-3}{m/s^2}$, 33 times larger.
 :::
 
 The push is small, but it costs no fuel, and it adds up: \qty{15.7}{m/s} each day is \qty{5.7}{km/s} in a year. The sail cannot hover against the Sun, since the pull is 33 times larger. But both the push and the pull fall as $1/r^2$, so their ratio is the same at every distance, and the sail moves as if the Sun were 3 percent lighter. Tilted, the sail pushes along its orbit or against it, and so it can spiral out or in (@exr:emw-tilted-sail). A real film reflects about nine tenths of the light and absorbs the rest, so the force is a little less than $2IA/c$.
 
 ## The tails of comets
 
-A comet has two tails (@fig:emw-comet). The straight blue tail is made of ions, which the wind of charged particles from the Sun carries away. The broad and curved tail is made of dust, and sunlight pushes it.
+On a good photograph of a bright comet you often see two tails, not one (@fig:emw-comet). The straight blue tail is made of ions, which the wind of charged particles from the Sun carries away. The broad and curved tail is made of dust, and sunlight pushes it.
 
 ::: figure fig:emw-comet {fig=e1-13-comet width=1}
 (a) A comet near the Sun, drawn not to scale. The ion tail points straight away from the Sun. The dust tail curves behind the comet along its orbit. (b) The ratio $\beta$ of the push of sunlight to the pull of the Sun on a black grain of density \qty{1000}{kg/m^3}, against the radius of the grain. The dashed part is where the grain is smaller than the wavelength of light and the model fails.

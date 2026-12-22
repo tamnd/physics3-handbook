@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.77pt" height="140.3pt" viewBox="0 0 199.77 140.3">
 <!-- figure e3-01-exr-shadow from figs/E3/e3-01-exr-shadow.py, function shadow; fig:lit-exr-shadow -->
-<metadata id="m3-figure">{"name": "e3-01-exr-shadow", "source": "figs/E3/e3-01-exr-shadow.py", "function": "shadow", "labels": ["fig:lit-exr-shadow"], "sha256": "7f5c3c326569f7aee4ba765805f5a809aec91e3459145b9db7a6afa7dd041559", "alt": "A flat roof sticks out from the left and ends at an edge, 4.0 metres above a floor. Two lines from the edge go down to the floor, a little apart: the rays from the two sides of the Sun that graze the edge. Between their feet the floor has a band of half-shadow marked 37 millimetres. To the left of the band the floor is in full shadow, and to the right it is in full sunlight."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-exr-shadow", "source": "figs/E3/e3-01-exr-shadow.py", "function": "shadow", "labels": ["fig:lit-exr-shadow"], "sha256": "55f2e7963a2c0124415ea77ed8c737e4daca618ed97a3a8dc203254b1b806ddd", "alt": "A flat roof sticks out from the left and ends at an edge, 4.0 metres above a floor. Two lines from the edge go down to the floor, a little apart: the rays from the two sides of the Sun that graze the edge. Between their feet the floor has a band of half-shadow marked 37 millimetres. To the left of the band the floor is in full shadow, and to the right it is in full sunlight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -111,9 +111,9 @@
 <path fill="#c9ced6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 43.43 -21.8 L 129.97 -21.8 L 129.97 -14.6 L 43.43 -14.6 Z M 43.43 -21.8 " transform="matrix(0.995, 0, 0, -0.995, -33.119, 2.374)"/>
 <path fill="none" stroke-width="0.399" stroke="#a1381b" stroke-miterlimit="10" d="M 129.97 -21.8 L 117.33 -108.31 " transform="matrix(0.995, 0, 0, -0.995, -33.119, 2.374)"/>
 <path fill="none" stroke-width="0.399" stroke="#a1381b" stroke-miterlimit="10" d="M 129.97 -21.8 L 142.58 -108.31 " transform="matrix(0.995, 0, 0, -0.995, -33.119, 2.374)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 184.03 -105.82 L 184.03 -24.29 " transform="matrix(0.995, 0, 0, -0.995, -33.119, 2.374)"/>
-<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.35 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.35 0 " transform="matrix(0, 0.995, 0.995, 0, 149.995, 106.224)"/>
-<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.35 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.35 0 " transform="matrix(0, -0.995, -0.995, 0, 149.995, 27.991)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 158.8 -24.29 L 158.8 -105.82 " transform="matrix(0.995, 0, 0, -0.995, -33.119, 2.374)"/>
+<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.35 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.35 0 " transform="matrix(0, -0.995, -0.995, 0, 124.892, 27.991)"/>
+<path fill="#6b7280" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 3.35 0 L 0.66 0.98 L 1.55 0 L 0.66 -0.98 Z M 3.35 0 " transform="matrix(0, 0.995, 0.995, 0, 124.892, 106.224)"/>
 <g fill="#000000">
 <use xlink:href="#glyph-0-0" x="83.894" y="124.772"/>
 <use xlink:href="#glyph-0-1" x="88.043" y="124.772"/>
@@ -124,12 +124,12 @@
 </g>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.58 -110.13 C 141.99 -111.32 140.59 -112.12 138.6 -112.12 L 133.94 -112.12 C 131.95 -112.12 130.55 -112.92 129.96 -114.11 C 129.36 -112.92 127.96 -112.12 125.97 -112.12 L 121.31 -112.12 C 119.32 -112.12 117.93 -111.32 117.33 -110.13 " transform="matrix(0.995, 0, 0, -0.995, -33.119, 2.374)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="126.599" y="69.784"/>
-<use xlink:href="#glyph-0-3" x="130.748" y="69.784"/>
-<use xlink:href="#glyph-0-4" x="132.71" y="69.784"/>
+<use xlink:href="#glyph-0-2" x="128.749" y="69.784"/>
+<use xlink:href="#glyph-0-3" x="132.898" y="69.784"/>
+<use xlink:href="#glyph-0-4" x="134.861" y="69.784"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="139.089" y="69.784"/>
+<use xlink:href="#glyph-1-0" x="141.24" y="69.784"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="42.019" y="12.926"/>
@@ -152,13 +152,13 @@
 <use xlink:href="#glyph-1-8" x="53.3" y="106.176"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="117.103" y="104.169"/>
-<use xlink:href="#glyph-1-9" x="120.583" y="104.169"/>
-<use xlink:href="#glyph-1-10" x="125.32" y="104.169"/>
-<use xlink:href="#glyph-1-11" x="130.156" y="104.169"/>
-<use xlink:href="#glyph-1-12" x="132.511" y="104.169"/>
-<use xlink:href="#glyph-1-13" x="134.929" y="104.169"/>
-<use xlink:href="#glyph-1-5" x="139.39" y="104.169"/>
-<use xlink:href="#glyph-1-14" x="144.19" y="104.169"/>
+<use xlink:href="#glyph-1-4" x="137.098" y="104.818"/>
+<use xlink:href="#glyph-1-9" x="140.578" y="104.818"/>
+<use xlink:href="#glyph-1-10" x="145.315" y="104.818"/>
+<use xlink:href="#glyph-1-11" x="150.151" y="104.818"/>
+<use xlink:href="#glyph-1-12" x="152.506" y="104.818"/>
+<use xlink:href="#glyph-1-13" x="154.924" y="104.818"/>
+<use xlink:href="#glyph-1-5" x="159.385" y="104.818"/>
+<use xlink:href="#glyph-1-14" x="164.185" y="104.818"/>
 </g>
 </svg>

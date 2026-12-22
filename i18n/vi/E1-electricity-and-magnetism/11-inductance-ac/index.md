@@ -1,22 +1,22 @@
 ---
 title: Độ tự cảm và mạch điện xoay chiều
 source: content/E1-electricity-and-magnetism/11-inductance-ac/index.md
-source_hash: "c5baf7c5"
+source_hash: "43d65870"
 translator: agent
 reviewed_by: ""
 ---
 
 ::: figure fig:lac-opening {fig=e1-11-opening width=1}
-(a) Dòng điện sau khi đóng khoá, theo đơn vị giá trị cuối $I_\mathrm{f}$ của nó, theo thời gian tính bằng đơn vị $\tau$. Với một điện trở và không có cuộn dây, dòng điện nhảy ngay tới giá trị cuối (nét đứt). Khi có một cuộn dây trong mạch, nó tăng lên liên tục (nét liền). (b) Dòng điện trong một mạch cộng hưởng theo tần số của tín hiệu, với một mạch được chỉnh tới $\qty{999}{kHz}$ và có hệ số phẩm chất 100. Các vạch xám đánh dấu các đài phát thanh cách nhau $\qty{9}{kHz}$. Mạch nhận một đài và cho các đài bên cạnh chưa tới một nửa dòng điện.
+(a) Dòng điện sau khi đóng khóa, theo đơn vị giá trị cuối $I_\mathrm{f}$ của nó, theo thời gian tính bằng đơn vị $\tau$. Với một điện trở và không có cuộn dây, dòng điện nhảy ngay tới giá trị cuối (nét đứt). Khi có một cuộn dây trong mạch, nó tăng lên liên tục (nét liền). (b) Dòng điện trong một mạch cộng hưởng theo tần số của tín hiệu, với một mạch được chỉnh tới $\qty{999}{kHz}$ và có hệ số phẩm chất 100. Các vạch xám đánh dấu các đài phát thanh cách nhau $\qty{9}{kHz}$. Mạch nhận một đài và cho các đài bên cạnh chưa tới một nửa dòng điện.
 :::
 
-Quấn vài trăm vòng dây mảnh lên một chiếc bút chì, và mắc cuộn dây nối tiếp với một pin, một khoá và một bóng đèn. Đóng khoá, và bóng đèn không sáng ngay: dòng điện tăng lên trong một khoảng thời gian ngắn, như trong @fig:lac-opening (a). Mở khoá, và một tia lửa điện nhỏ nhảy qua hai tiếp điểm của nó, dù pin chỉ cho vài vôn. Một cuộn dây không thích dòng điện của nó thay đổi.
+Quấn vài trăm vòng dây mảnh lên một chiếc bút chì, và mắc cuộn dây nối tiếp với một pin, một khóa và một bóng đèn. Khi đóng khóa, bạn thấy bóng đèn sáng gần như ngay lập tức. Thật ra dòng điện cần một khoảng thời gian ngắn để tăng lên, như trong @fig:lac-opening (a), nhưng với cuộn dây nhỏ như thế, mắt bạn không kịp thấy. Khi mở khóa, một tia lửa điện nhỏ có thể nhảy qua hai tiếp điểm, dù pin chỉ cho vài vôn. Cuộn dây chống lại mọi sự thay đổi dòng điện của nó.
 
-Bây giờ hãy xoay núm của một chiếc đài cũ. Không khí quanh bạn mang tín hiệu của nhiều đài cùng một lúc, trên những tần số cách nhau vài kilôhéc. Chiếc đài cho bạn một đài và bỏ các đài khác. Bên trong nó, một cuộn dây và một tụ điện tạo thành một mạch đáp ứng mạnh với một tần số và yếu với các tần số còn lại, như trong @fig:lac-opening (b).
+Bây giờ hãy xoay núm của một chiếc đài cũ. Tín hiệu của nhiều đài phát cùng lúc truyền đến chỗ bạn, trên những tần số cách nhau vài kilôhéc. Chiếc đài chỉ cho bạn nghe một đài phát và bỏ qua các đài khác. Bên trong nó, một cuộn dây và một tụ điện tạo thành một mạch đáp ứng mạnh với một tần số và yếu với các tần số còn lại, như trong @fig:lac-opening (b).
 
 Câu hỏi của chương này là: vì sao một cuộn dây chống lại sự thay đổi dòng điện của nó, và làm thế nào một chiếc đài chọn được một đài trong nhiều đài?
 
-Câu trả lời cho cả hai phần là cùng một định luật, định luật Faraday của Chương 10, áp dụng cho từ trường của một cuộn dây đi qua chính cuộn dây đó. Trong @sec:lac-inductance, ta đo hiệu ứng này bằng một con số, độ tự cảm, và tính nó cho một vài cuộn dây. Trong @sec:lac-lr, ta thấy dòng điện của một cuộn dây tăng lên và tắt dần, và vì sao nó sinh ra tia lửa điện. Trong @sec:lac-energy, ta tìm năng lượng mà cuộn dây tích trữ trong từ trường của nó. Trong @sec:lac-lc, một cuộn dây và một tụ điện chuyển năng lượng này qua lại, như một vật nặng gắn vào lò xo, và một điện trở làm dao động tắt dần. Trong @sec:lac-ac, một điện áp xoay chiều kích thích một mạch như vậy, và ta tìm ra hiện tượng cộng hưởng dùng để dò đài. @sec:lac-power tìm công suất của một mạch điện xoay chiều, và vì sao lưới điện truyền tải nó ở điện áp cao. Trong bài thực hành của @sec:lac-transformer-lab, bạn quấn một máy biến áp trên một chiếc đinh và điều hưởng một cuộn dây bằng một tụ điện.
+Câu trả lời cho cả hai phần là cùng một định luật, định luật Faraday của Chương 10, áp dụng cho từ trường của một cuộn dây đi qua chính cuộn dây đó. Trong @sec:lac-inductance, ta đo hiệu ứng này bằng một con số, độ tự cảm, và tính nó cho một vài cuộn dây. Trong @sec:lac-lr, ta thấy dòng điện của một cuộn dây tăng lên và tắt dần, và vì sao nó sinh ra tia lửa điện. Trong @sec:lac-energy, ta tìm năng lượng mà cuộn dây tích trữ trong từ trường của nó. Trong @sec:lac-lc, một cuộn dây và một tụ điện chuyển năng lượng này qua lại, như một vật nặng gắn vào lò xo, và điện trở làm dao động tắt dần. Trong @sec:lac-ac, một điện áp xoay chiều kích thích một mạch như vậy, và ta tìm ra hiện tượng cộng hưởng dùng để dò đài. Trong @sec:lac-power, ta tìm công suất của một mạch điện xoay chiều, và xem một máy biến áp thật mất năng lượng ở đâu. Trong bài thực hành của @sec:lac-transformer-lab, bạn quấn một máy biến áp trên một chiếc đinh và điều hưởng một cuộn dây bằng một tụ điện.
 
 ## Mục tiêu
 
@@ -45,10 +45,10 @@ Bạn cần định luật Faraday và định luật Lenz của Chương 10, t�
 
 ## Dự đoán
 
-Năm 1832, Joseph Henry đã thấy một tia lửa điện khi ông ngắt mạch của một cuộn dây lớn [@henry1832]. @fig:lac-predict vẽ một thí nghiệm về cùng hiệu ứng đó. Một pin cấp điện cho hai nhánh mắc song song. Nhánh A có một cuộn dây lớn với lõi sắt và một bóng đèn. Nhánh B có một điện trở và một bóng đèn giống hệt. Điện trở có cùng giá trị với điện trở của dây quấn cuộn dây, nên một thời gian dài sau khi đóng khoá, hai bóng đèn sáng như nhau.
+Năm 1832, Joseph Henry đã thấy một tia lửa điện khi ông ngắt mạch của một cuộn dây lớn [@henry1832]. @fig:lac-predict vẽ một thí nghiệm về cùng hiệu ứng đó. Một pin cấp điện cho hai nhánh mắc song song. Nhánh A có một cuộn dây lớn với lõi sắt và một bóng đèn. Nhánh B có một điện trở và một bóng đèn giống hệt. Điện trở có cùng giá trị với điện trở của dây quấn cuộn dây, nên một thời gian dài sau khi đóng khóa, hai bóng đèn sáng như nhau.
 
 ::: figure fig:lac-predict {fig=e1-11-predict width=0.6}
-Một pin $\mathcal{E}$ và một khoá $S$ cấp điện cho hai nhánh mắc song song. Nhánh A là một cuộn dây $L$ có lõi sắt và một bóng đèn. Nhánh B là một điện trở $R$ và một bóng đèn giống hệt. $R$ bằng điện trở của dây quấn cuộn dây.
+Một pin $\mathcal{E}$ và một khóa $S$ cấp điện cho hai nhánh mắc song song. Nhánh A là một cuộn dây $L$ có lõi sắt và một bóng đèn. Nhánh B là một điện trở $R$ và một bóng đèn giống hệt. $R$ bằng điện trở của dây quấn cuộn dây.
 :::
 
-Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn đóng khoá. Bóng đèn A sáng cùng lúc với bóng đèn B, trước nó, hay sau nó? Sau đó bạn mở khoá ra. Bóng đèn B có tắt ngay không? @sec:lac-lr trả lời câu hỏi thứ nhất, và một bài tập ở cuối chương trả lời câu hỏi thứ hai.
+Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Bạn đóng khóa. Bóng đèn A sáng cùng lúc với bóng đèn B, trước nó, hay sau nó? Sau đó bạn mở khóa ra. Bóng đèn B có tắt ngay không? @sec:lac-lr trả lời câu hỏi thứ nhất, và một bài tập ở cuối chương trả lời câu hỏi thứ hai.

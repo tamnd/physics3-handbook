@@ -2,7 +2,7 @@
 title: The linear restoring force
 ---
 
-M1 Chapter 4 put a block of mass $m$ on a spring of constant $k$, on a level table with no friction (@fig:mass-on-spring). [Hooke's law]{.idx}, @eq:hooke, gives the force $F_x = -kx$ when the spring is stretched by $x$, and Newton's second law then gives @eq:oscillator, $m\ddot{x} = -kx$. @der:oscillator-solution showed that $x = A\cos(\omega t - \varphi)$ solves this equation for every $A$ and every $\varphi$, with $\omega = \sqrt{k/m}$ (@eq:oscillator-omega). This chapter takes those results as known. It asks what they mean, how far they reach, and whether there are other solutions.
+Pull a soft spring a little, then pull it twice as far. The second pull takes about twice the force. M1 Chapter 4 put a block of mass $m$ on such a spring, of constant $k$, on a level table with no friction (@fig:mass-on-spring). [Hooke's law]{.idx}, @eq:hooke, gives the force $F_x = -kx$ when the spring is stretched by $x$, and Newton's second law then gives @eq:oscillator, $m\ddot{x} = -kx$. @der:oscillator-solution showed that $x = A\cos(\omega t - \varphi)$ solves this equation for every $A$ and every $\varphi$, with $\omega = \sqrt{k/m}$ (@eq:oscillator-omega). We take those results as known, and ask what they mean, how far they reach, and whether there are other solutions.
 
 ## Forces that pull back
 
@@ -12,7 +12,7 @@ The equation says that the acceleration is proportional to the displacement and 
 
 Few real forces are exactly linear. But near a stable position of equilibrium, almost every restoring force is close to linear. @der:small-oscillations in M1 Chapter 6 showed why. Near a minimum $x_0$ of the potential energy $U$, the graph of $U$ is close to a parabola, so the force $-\mathrm{d}U/\mathrm{d}x$ is close to a straight line through $x_0$. The curvature of the potential at its minimum takes the place of $k$. So @eq:sho describes the small motions of almost every system near a stable equilibrium. That is why this chapter is the first chapter of a volume on oscillations and waves.
 
-@fig:sho-force-curves shows three restoring forces. The steel spring follows its straight line far out. The [rubber band]{.idx} gets stiffer when it is stretched far, so its force grows faster than the line. The pendulum gets softer: its restoring force is $mg\sin\theta$, which grows slower than $\theta$. Near zero all three are straight lines, and for small motions all three are simple harmonic.
+Compare the three restoring forces of @fig:sho-force-curves. The steel spring follows its straight line far out. The [rubber band]{.idx} gets stiffer when it is stretched far, so its force grows faster than the line. The pendulum gets softer: its restoring force is $mg\sin\theta$, which grows slower than $\theta$. Near zero all three are straight lines, and for small motions all three are simple harmonic.
 
 ::: figure fig:sho-force-curves {fig=m2-01-force-curves width=1}
 The restoring force against the displacement for three systems: a steel spring, a rubber band that holds a weight, and the weight of a pendulum bob along its arc. Each force is divided by its slope at zero, so the three curves have the same tangent there (dashed). Look at where each curve leaves the tangent, and in which direction.
@@ -56,7 +56,7 @@ A car of mass \qty{1200}{kg} rests on four springs that together have the consta
 
 ## Why the period does not depend on the amplitude
 
-The answer to question (a) of @fig:sho-predict is that the two motions take the same time. There are two short arguments for it, and each one shows something different.
+In question (a) of @fig:sho-predict, the two motions take the same time. This may surprise you, because the larger swing has twice as far to go. But at each stage of the larger swing the spring also pulls twice as hard. Two short arguments show that the period stays the same, and each one shows something different.
 
 The first argument uses the form of @eq:sho. Suppose that $x(t)$ solves it. Multiply $x$ by a constant $\lambda$. Then $\ddot{x}$ is multiplied by $\lambda$ too, and $\lambda\ddot{x} = -\omega_0^2(\lambda x)$ holds. So $\lambda x(t)$ is also a solution. A pull that is twice as large gives the same curve, twice as tall, with its zeros at the same times (@fig:sho-scaling). The period is the same. The argument works because the equation is linear: each term contains $x$ or one of its derivatives once, to the first power.
 
@@ -66,7 +66,7 @@ Two motions of the same oscillator, let go from rest at $x = A$ and at $x = 2A$.
 
 The second argument uses [units]{.idx key="dimensional analysis"}. The period can depend only on $m$, $k$ and the amplitude $A$. The unit of $k$ is $\mathrm{N/m} = \mathrm{kg/s^2}$. The only product of powers of $m$ and $k$ with the unit of a time is $\sqrt{m/k}$. The amplitude is the only quantity with the unit metre, so no product of powers that contains it can be a time. So $T = C\sqrt{m/k}$, where $C$ is a pure number; the solution of M1 gives $C = 2\pi$.
 
-Both arguments fail for a pendulum, and the failures are instructive. The equation of a pendulum contains $\sin\theta$, which is not linear in $\theta$. The amplitude of a pendulum is an angle, a pure number, and a pure number can enter the period through any function. For a spring with the force $-k_3 x^3$ the units argument gives an answer too. The constant $k_3$ has the unit $\mathrm{kg/(m^2\,s^2)}$, and the only time that $m$, $k_3$ and $A$ make is $\sqrt{m/k_3}/A$. A larger swing on such a spring takes less time.
+Both arguments fail for a pendulum, and it helps to see where. The equation of a pendulum contains $\sin\theta$, which is not linear in $\theta$. The amplitude of a pendulum is an angle, a pure number, and a pure number can enter the period through any function. For a spring with the force $-k_3 x^3$ the units argument gives an answer too. The constant $k_3$ has the unit $\mathrm{kg/(m^2\,s^2)}$, and the only time that $m$, $k_3$ and $A$ make is $\sqrt{m/k_3}/A$. A larger swing on such a spring takes less time.
 
 ::: check chk:sho-restoring-force
 1. A spring stretches by \qty{4.0}{cm} when a body hangs from it at rest. Find the period of the body on the spring.

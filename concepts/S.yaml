@@ -358,7 +358,7 @@
     vi: tương tác
   forms:
     en: [interactions]
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/01-trd-interactions
   prerequisites: [force-s14]
 - id: interaction-pair-s14
   term:
@@ -366,13 +366,13 @@
     vi: cặp lực tương tác
   forms:
     en: [interaction pairs]
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/01-trd-interactions
   prerequisites: [interaction]
 - id: newtons-third-law-s14
   term:
     en: "Newton's third law"
     vi: định luật 3 Newton
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/02-trd-third-law
   prerequisites: [interaction-pair-s14]
 - id: free-body-diagram-s14
   term:
@@ -380,14 +380,15 @@
     vi: giản đồ lực
   forms:
     en: [free-body diagrams]
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/03-trd-fbd
   prerequisites: [force-s14]
 - id: system-and-surroundings
   term:
     en: system
+    vi: hệ
   forms:
     en: [systems]
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/04-trd-systems
   prerequisites: [free-body-diagram-s14]
 - id: internal-force-s14
   term:
@@ -395,7 +396,7 @@
     vi: nội lực
   forms:
     en: [internal forces]
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/04-trd-systems
   prerequisites: [system-and-surroundings, newtons-third-law-s14]
 - id: external-force-s14
   term:
@@ -403,19 +404,19 @@
     vi: ngoại lực
   forms:
     en: [external forces]
-  home: S14/08-newtons-third-law
+  home: S14/08-newtons-third-law/04-trd-systems
   prerequisites: [system-and-surroundings, newtons-third-law-s14]
 - id: weight-s14
   term:
     en: weight
     vi: trọng lượng
-  home: S14/09-weight
+  home: S14/09-weight/01-wgt-weight
   prerequisites: [force-s14, mass-s14]
 - id: gravitational-field-strength
   term:
     en: gravitational field strength
     vi: cường độ trường hấp dẫn
-  home: S14/09-weight
+  home: S14/09-weight/01-wgt-weight
   prerequisites: [weight-s14]
 - id: normal-force-s14
   term:
@@ -423,19 +424,19 @@
     vi: phản lực pháp tuyến
   forms:
     en: [normal forces]
-  home: S14/09-weight
+  home: S14/09-weight/02-wgt-normal
   prerequisites: [force-s14]
 - id: apparent-weight-s14
   term:
     en: apparent weight
     vi: trọng lượng biểu kiến
-  home: S14/09-weight
+  home: S14/09-weight/03-wgt-scales
   prerequisites: [normal-force-s14, weight-s14]
 - id: weightlessness
   term:
     en: weightlessness
     vi: trạng thái không trọng lượng
-  home: S14/09-weight
+  home: S14/09-weight/04-wgt-lifts
   prerequisites: [apparent-weight-s14, free-fall-s14]
 - id: static-friction-s14
   term:

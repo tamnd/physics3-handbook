@@ -1,0 +1,12 @@
+key: ecma267
+type: standard
+authors: [Ecma International]
+title: "120 mm DVD: Read-only disk"
+edition: 3
+publisher: Ecma International
+year: 2001
+number: ECMA-267
+url: https://ecma-international.org/publications-and-standards/standards/ecma-267/
+accessed: 2026-12-23
+open: true
+note: "The standard of the DVD-ROM. Its clause 10.6.2 says that the track pitch shall be 0.74 micrometre plus or minus 0.03 micrometre, and 0.74 micrometre plus or minus 0.01 micrometre on average over the data zone. Q1 Chapter 5 compares the track spacing of the CD lab with it."

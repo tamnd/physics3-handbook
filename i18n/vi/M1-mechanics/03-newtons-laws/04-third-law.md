@@ -6,7 +6,7 @@ translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-Lấy tay đẩy vào tường, và bức tường đẩy lại tay bạn. Bạn cảm thấy lực đẩy này như một áp lực lên lòng bàn tay. Đứng trên một ván trượt và dùng dây kéo một người bạn đứng trên một ván trượt thứ hai, cả hai người sẽ lăn về phía nhau. Lực luôn xuất hiện theo cặp. Mỗi lực tác dụng lên một vật đều do một vật thứ hai gây ra, và vật thứ nhất đẩy hoặc kéo ngược lại vật thứ hai. Mục này phát biểu ý tưởng đó một cách chính xác và chỉ ra những chỗ dễ hiểu sai.
+Bạn lấy tay đẩy vào tường, và bức tường đẩy lại tay bạn. Bạn cảm thấy lực đẩy này như một áp lực lên lòng bàn tay. Khi bạn đứng trên một ván trượt và dùng dây kéo một người bạn đứng trên một ván trượt khác, cả hai cùng lăn về phía nhau. Lực luôn xuất hiện theo cặp. Mỗi lực tác dụng lên một vật đều do một vật thứ hai gây ra, và vật thứ nhất đẩy hoặc kéo ngược lại vật thứ hai. Mục này phát biểu ý tưởng đó một cách chính xác và chỉ ra những chỗ dễ hiểu sai.
 
 ## Định luật
 
@@ -24,10 +24,10 @@ Phát biểu trên là **định luật 3 Newton**. Hai lực của định lu�
 
 Tính chất thứ nhất là quan trọng nhất. Hai lực của một cặp tác dụng lên hai vật khác nhau, nên chúng không bao giờ triệt tiêu nhau. Muốn triệt tiêu nhau, hai lực phải tác dụng lên cùng một vật. Định luật 2 viết cho một vật chỉ cộng các lực tác dụng lên vật đó.
 
-Định luật đúng với mọi loại lực trong tập này. Lực hút của Trái Đất lên Mặt Trăng bằng và ngược hướng với lực hút của Mặt Trăng lên Trái Đất. Lực đẩy của búa lên đinh bằng và ngược hướng với lực đẩy của đinh lên búa. Với các lực này, hai mũi tên còn nằm trên đường thẳng nối hai vật. Newton đã kiểm tra định luật bằng thí nghiệm dưới đây.
+Định luật đúng với mọi loại lực trong tập này. Trái Đất hút Mặt Trăng mạnh bao nhiêu thì Mặt Trăng hút Trái Đất mạnh bấy nhiêu, theo hướng ngược lại. Búa đẩy đinh mạnh bao nhiêu thì đinh đẩy búa mạnh bấy nhiêu, cũng theo hướng ngược lại. Với các lực này, hai mũi tên còn nằm trên đường thẳng nối hai vật. Newton đã kiểm tra định luật bằng thí nghiệm dưới đây.
 
 ::: experiment xp:lodestone-iron (Đá nam châm và sắt của Newton)
-Newton đặt một viên đá nam châm, tức là một nam châm tự nhiên, vào một chiếc bình, và một miếng sắt vào một chiếc bình thứ hai. Hai chiếc bình nổi cạnh nhau trên mặt nước lặng. Nếu đá nam châm hút sắt mạnh hơn sắt hút đá nam châm, cả cặp sẽ tự đẩy mình trôi trên mặt nước và tăng tốc mãi mãi. Không bình nào đẩy được bình kia: cả cặp dừng lại đứng yên [@newton1999, Scholium to the laws]. Newton còn cho các con lắc dài 10 foot va chạm nhau, và thấy rằng biến đổi chuyển động của hai quả nặng bằng nhau và ngược hướng, trong phạm vi sai số của các vạch đo của ông.
+Newton đặt một viên đá nam châm, tức là một nam châm tự nhiên, vào một chiếc bình, và một miếng sắt vào một chiếc bình thứ hai. Hai chiếc bình nổi cạnh nhau trên mặt nước lặng. Nếu đá nam châm hút sắt mạnh hơn sắt hút đá nam châm, cả cặp sẽ tự đẩy mình trôi trên mặt nước và tăng tốc mãi mãi. Không bình nào đẩy được bình kia: cả cặp dừng lại đứng yên [@newton1999, Scholium to the laws]. Newton còn cho các con lắc dài 10 foot va chạm nhau, và thấy rằng độ biến đổi chuyển động của hai quả nặng bằng nhau và ngược hướng, trong phạm vi sai số của các vạch đo của ông.
 :::
 
 @fig:magnet-and-nail cho thấy một dạng hiện đại của thí nghiệm này với hai xe trên một mặt bàn nằm ngang.
@@ -46,13 +46,13 @@ Một quyển sách nằm yên trên bàn. @fig:third-law-pairs cho thấy bốn
 Hai cặp lực tương tác của quyển sách trên bàn. Cặp 1 (hấp dẫn): Trái Đất kéo quyển sách và quyển sách kéo Trái Đất. Cặp 2 (tiếp xúc): mặt bàn đẩy quyển sách và quyển sách đẩy mặt bàn. Chỉ có hai trong bốn lực tác dụng lên quyển sách: $\mathbf{F}_g$ và $\mathbf{F}_N$.
 :::
 
-Lên quyển sách có hai lực, $\mathbf{F}_g$ và $\mathbf{F}_N$. Quyển sách không có gia tốc, nên định luật 2 cho $F_N = F_g$. Hai lực này bằng nhau và ngược hướng, nhưng chúng không phải là một cặp lực tương tác. Chúng tác dụng lên cùng một vật, và chúng thuộc hai loại khác nhau. Định luật 2 làm chúng bằng nhau, không phải định luật 3. Đặt chiếc bàn trong một thang máy đang tăng tốc đi lên, $F_N$ sẽ lớn hơn $F_g$, như trong @ex:lift-scale. Các lực của một cặp thì luôn bằng nhau trong mọi trường hợp.
+Quyển sách chịu hai lực, $\mathbf{F}_g$ và $\mathbf{F}_N$. Quyển sách không có gia tốc, nên định luật 2 cho $F_N = F_g$. Hai lực này bằng nhau và ngược hướng, nhưng chúng không phải là một cặp lực tương tác. Chúng tác dụng lên cùng một vật, và chúng thuộc hai loại khác nhau. Chúng bằng nhau là do định luật 2, không phải do định luật 3. Nếu đặt chiếc bàn trong một thang máy đang tăng tốc đi lên, $F_N$ sẽ lớn hơn $F_g$, như trong @ex:lift-scale. Các lực của một cặp thì luôn bằng nhau trong mọi trường hợp.
 
 ## Con ngựa và cỗ xe
 
-Có một câu đố cũ như sau. [Một con ngựa kéo một cỗ xe]{.idx key="ngựa và cỗ xe"}. Theo định luật 3, cỗ xe kéo ngựa lại với một lực có cùng độ lớn. Vậy hai lực triệt tiêu nhau, và con ngựa không bao giờ kéo được cỗ xe đi. Sai ở đâu?
+Có một câu đố cũ như sau. [Một con ngựa kéo một cỗ xe]{.idx key="ngựa và cỗ xe"}. Theo định luật 3, cỗ xe kéo ngựa lại với một lực có cùng độ lớn. Vậy hai lực triệt tiêu nhau, và con ngựa không bao giờ làm cỗ xe chạy được. Lập luận này sai ở đâu?
 
-Cái sai là cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $F_\text{h}$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $F_\text{h}$, và mặt đất đẩy con ngựa về phía trước với $F_\text{h}$: đây là cặp lực tương tác thứ ba.
+Chỗ sai là đã cộng các lực tác dụng lên hai vật khác nhau. Hãy vẽ một giản đồ lực cho mỗi vật, như trên @fig:horse-and-cart. Cỗ xe chịu lực kéo $F_T$ của dây về phía trước và lực ma sát $F_f$ của mặt đường về phía sau. Con ngựa chịu lực kéo $F_T$ của dây về phía sau và lực đẩy $F_\text{h}$ của mặt đất lên móng về phía trước. Móng ngựa đẩy mặt đất về phía sau với $F_\text{h}$, và mặt đất đẩy con ngựa về phía trước với $F_\text{h}$: đây là cặp lực tương tác thứ ba.
 
 ::: figure fig:horse-and-cart {fig=m1-03-horse-and-cart width=1 alt="Ở trên: một con ngựa kéo một cỗ xe bằng một sợi dây trên đường. Bên dưới là ba giản đồ lực. Cỗ xe có lực kéo của dây hướng về phía trước và lực ma sát của mặt đường hướng về phía sau. Con ngựa có lực kéo của dây hướng về phía sau và lực đẩy của mặt đất hướng về phía trước, dài hơn. Mặt đất có lực đẩy của móng ngựa hướng về phía sau và lực ma sát của bánh xe hướng về phía trước."}
 Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) Cỗ xe: dây kéo nó về phía trước với $F_T$ = \qty{450}{N} và mặt đường giữ nó lại với $F_f$ = \qty{300}{N}. (c) Con ngựa: dây kéo nó về phía sau với \qty{450}{N} và mặt đất đẩy nó về phía trước với $F_\text{h}$ = \qty{700}{N}. (d) Mặt đất: móng ngựa đẩy nó về phía sau với \qty{700}{N} và bánh xe đẩy nó về phía trước với \qty{300}{N}. Hai lực của mỗi cặp có cùng màu.
@@ -60,15 +60,15 @@ Con ngựa và cỗ xe, chỉ vẽ các lực nằm ngang. (a) Bố trí. (b) C�
 
 Lấy một con ngựa \qty{500}{kg}, một cỗ xe \qty{300}{kg} và lực ma sát \qty{300}{N} lên cỗ xe, và cho cả hai tăng tốc với $a = \qty{0.50}{m/s^2}$. Định luật 2 cho cỗ xe là $F_T - F_f = m_\text{xe}a$, nên $F_T = \qty{300}{N} + \qty{300}{kg} \times \qty{0.50}{m/s^2} = \qty{450}{N}$. Định luật 2 cho con ngựa là $F_\text{h} - F_T = m_\text{ngựa}a$, nên $F_\text{h} = \qty{450}{N} + \qty{250}{N} = \qty{700}{N}$. Con ngựa chuyển động vì mặt đất đẩy nó về phía trước mạnh hơn dây kéo nó về phía sau. Cỗ xe chuyển động vì dây kéo nó về phía trước mạnh hơn mặt đường giữ nó lại. Trên băng, mặt đất không thể đẩy móng ngựa về phía trước với \qty{700}{N}, và con ngựa bị trượt.
 
-## Bước đi
+## Đi bộ
 
 Khi bạn đi bộ, bàn chân đẩy sàn về phía sau nhờ lực ma sát. Theo định luật 3, sàn đẩy bàn chân bạn về phía trước với một lực có cùng độ lớn, và lực hướng về phía trước này làm bạn tăng tốc. @fig:walking-forces cho thấy cặp lực đó. Bạn không thể đi trên một mặt sàn không có ma sát, chẳng hạn mặt băng nhẵn: bàn chân trượt về phía sau, và không có gì đẩy bạn về phía trước. Ô tô cũng vậy. Bánh xe đẩy mặt đường về phía sau, và mặt đường đẩy ô tô về phía trước.
 
 ::: figure fig:walking-forces {fig=m1-03-walking-forces width=0.85 alt="Một người đi sang phải trên sàn. Ở bàn chân phía sau, mũi tên lực của sàn lên bàn chân hướng về phía trước và lên trên, và mũi tên lực của bàn chân lên sàn hướng về phía sau và xuống dưới."}
-Bước đi. Bàn chân đẩy sàn về phía sau và xuống dưới, và sàn đẩy bàn chân về phía trước và lên trên với một lực có cùng độ lớn. Thành phần hướng về phía trước là một lực ma sát.
+Đi bộ. Bàn chân đẩy sàn về phía sau và xuống dưới, và sàn đẩy bàn chân về phía trước và lên trên với một lực có cùng độ lớn. Thành phần hướng về phía trước là một lực ma sát.
 :::
 
-Lực đẩy của bạn lên sàn cũng làm Trái Đất tăng tốc. Một người đi bộ \qty{70}{kg} tăng tốc với \qty{1.0}{m/s^2} đẩy Trái Đất về phía sau với \qty{70}{N}. Trái Đất có khối lượng \qty{5.97e24}{kg}, nên gia tốc của nó là $\qty{70}{N} / (\qty{5.97e24}{kg}) = \qty{1.2e-23}{m/s^2}$. Không dụng cụ nào đo được giá trị này, nhưng định luật nói rằng nó có thật.
+Lực đẩy của bạn lên sàn cũng làm Trái Đất tăng tốc. Một người đi bộ \qty{70}{kg} tăng tốc với \qty{1.0}{m/s^2} đẩy Trái Đất về phía sau với \qty{70}{N}. Trái Đất có khối lượng \qty{5.97e24}{kg}, nên gia tốc của nó là $\qty{70}{N} / (\qty{5.97e24}{kg}) = \qty{1.2e-23}{m/s^2}$. Không dụng cụ nào đo được một gia tốc nhỏ như vậy, nhưng theo định luật thì nó có thật.
 
 ## Khi định luật không đúng
 

@@ -1,12 +1,12 @@
 ---
 title: Tụ điện trong mạch điện
 source: content/E1-electricity-and-magnetism/05-capacitors/04-cap-combinations.md
-source_hash: "563b9c15"
+source_hash: "e326860f"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một mạch điện thường có nhiều tụ điện. Hai tụ điện được nối cạnh nhau, mỗi tụ nối giữa cùng hai điểm, là [ghép song song]{.idx key="tụ điện!ghép song song"}. Hai tụ điện được nối đầu với đuôi, và dây dẫn giữa chúng không nối với gì khác, là [ghép nối tiếp]{.idx key="tụ điện!ghép nối tiếp"} (@fig:cap-series-parallel). Trong mỗi trường hợp, có thể thay cặp tụ bằng một tụ điện, gọi là [tụ điện tương đương]{.idx key="điện dung tương đương"}: nó nhận cùng một điện tích từ nguồn ở cùng một hiệu điện thế.
+Hãy lấy hai tụ điện và vài đoạn dây. Bạn có thể nối chúng theo hai cách, và một cách cho điện dung lớn hơn cách kia. Nếu đặt hai tụ cạnh nhau và nối mỗi tụ vào cùng hai điểm, ta có cách [ghép song song]{.idx key="tụ điện!ghép song song"}. Nếu nối tụ này liền sau tụ kia, và dây giữa chúng không nối với gì khác, ta có cách [ghép nối tiếp]{.idx key="tụ điện!ghép nối tiếp"} (@fig:cap-series-parallel). Trong mỗi trường hợp, có thể thay cặp tụ bằng một tụ điện, gọi là [tụ điện tương đương]{.idx key="điện dung tương đương"}: ở cùng một hiệu điện thế, nó nhận cùng một điện tích từ nguồn.
 
 ::: figure fig:cap-series-parallel {fig=e1-05-series-parallel width=1}
 Bên trái: $C_1$ và $C_2$ ghép song song vào hiệu điện thế $V$. Mỗi tụ có hiệu điện thế $V$, và các điện tích cộng lại. Bên phải: $C_1$ và $C_2$ ghép nối tiếp. Các bản bên trong khung nét đứt tạo thành một vật dẫn cô lập không có điện tích tổng, nên hai tụ mang cùng điện tích $Q$, và các hiệu điện thế cộng lại. Bên dưới mỗi mạch là quy tắc tính điện dung tương đương của nó.
@@ -26,7 +26,7 @@ Khi ghép nối tiếp, bản bên phải của $C_1$ và bản bên trái của
 $$ \frac{1}{C_\text{eq}} = \frac{1}{C_1} + \frac{1}{C_2} + \cdots . $$ {#eq:cap-series}
 :::
 
-Các tụ điện ghép song song cộng lại giống như diện tích của các bản đặt cạnh nhau: $C_\text{eq}$ lớn hơn mỗi $C$. Các tụ điện ghép nối tiếp tác dụng như một khe hở lớn hơn: $C_\text{eq}$ nhỏ hơn $C$ nhỏ nhất. Khi ghép nối tiếp, tụ điện nhỏ hơn nhận hiệu điện thế lớn hơn, $V_i = Q/C_i$. Các điện trở (Chương 6) theo các quy tắc ngược lại: chúng cộng lại khi ghép nối tiếp.
+Khi ghép song song, các điện dung cộng lại, giống như diện tích của các bản đặt cạnh nhau: $C_\text{eq}$ lớn hơn mỗi $C$. Các tụ điện ghép nối tiếp tác dụng như một khe hở lớn hơn: $C_\text{eq}$ nhỏ hơn $C$ nhỏ nhất. Khi ghép nối tiếp, tụ điện nhỏ hơn nhận hiệu điện thế lớn hơn, $V_i = Q/C_i$. Điện trở (Chương 6) tuân theo quy tắc ngược lại: chúng cộng lại khi ghép nối tiếp.
 
 ::: example ex:cap-network (Một mạng gồm ba tụ điện)
 Trong @fig:cap-network, $C_1 = \qty{2.0}{µF}$ và $C_2 = \qty{4.0}{µF}$ ghép song song, và cặp này ghép nối tiếp với $C_3 = \qty{3.0}{µF}$ vào một nguồn \qty{12}{V}. Tìm điện tích và hiệu điện thế của mỗi tụ điện.
@@ -40,7 +40,7 @@ Mạng của @ex:cap-network, được rút gọn qua hai bước. Trước hế
 
 ::: check chk:cap-combinations
 1. Tìm điện dung tương đương của \qty{3.0}{µF} và \qty{6.0}{µF} khi ghép song song, và khi ghép nối tiếp.
-2. Ba tụ điện bằng nhau $C$ ghép nối tiếp. Điện dung tương đương bằng bao nhiêu?
+2. Ba tụ điện giống nhau, có điện dung $C$, ghép nối tiếp. Điện dung tương đương bằng bao nhiêu?
 3. Hai tụ điện \qty{1.0}{µF} và \qty{2.0}{µF} ghép nối tiếp vào \qty{9.0}{V}. Tụ nào có hiệu điện thế lớn hơn, và hiệu điện thế đó bằng bao nhiêu?
 4. Vì sao hai tụ điện ghép nối tiếp mang cùng điện tích, dù chúng không bằng nhau?
 :::

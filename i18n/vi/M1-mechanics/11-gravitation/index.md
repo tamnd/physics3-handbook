@@ -1,20 +1,20 @@
 ---
 title: Vạn vật hấp dẫn
 source: content/M1-mechanics/11-gravitation/index.md
-source_hash: "2e7d36f6"
+source_hash: "cb5d64ab"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
 ::: figure fig:moon-falls {fig=m1-11-opening-moon-falls width=1}
-Một phút trên đường đi của Mặt Trăng, không theo tỉ lệ. Nếu không có lực, Mặt Trăng sẽ tiếp tục đi theo đường thẳng. Trong một phút, nó rơi về phía Trái Đất, xuống dưới đường thẳng đó \qty{4.9}{m}. Một quả táo gần mặt đất cũng rơi \qty{4.9}{m} như vậy trong giây đầu tiên. Mặt Trăng ở xa tâm Trái Đất gấp 60 lần, và nó cần thời gian dài gấp 60 lần để rơi cùng quãng đường đó.
+Một phút trên đường đi của Mặt Trăng, không theo tỉ lệ. Nếu không có lực, Mặt Trăng sẽ tiếp tục đi theo đường thẳng. Trong một phút, nó rơi về phía Trái Đất, xuống dưới đường thẳng đó \qty{4.9}{m}. Một quả táo gần mặt đất cũng rơi \qty{4.9}{m} như vậy trong giây đầu tiên. Mặt Trăng ở xa tâm Trái Đất gấp 60 lần, và cần thời gian dài gấp 60 lần để rơi được quãng đường ấy.
 :::
 
-Vì sao Mặt Trăng không rơi xuống? Câu trả lời quen thuộc là: nó có rơi. Một vật chuyển động trên đường tròn có gia tốc hướng về tâm, nên Mặt Trăng luôn luôn rơi về phía Trái Đất. Nó chuyển động sang ngang đủ nhanh để không bao giờ đến gần hơn. @fig:moon-falls vẽ một phút trên đường đi của nó. Trong phút đó, Mặt Trăng rơi \qty{4.9}{m} xuống dưới đường thẳng mà nó sẽ đi theo nếu không có lực nào tác dụng lên nó.
+Vì sao Mặt Trăng không rơi xuống? Thật ra nó có rơi. Một vật chuyển động trên đường tròn có gia tốc hướng về tâm, nên Mặt Trăng luôn luôn rơi về phía Trái Đất. Nó chuyển động sang ngang đủ nhanh để không bao giờ đến gần hơn. @fig:moon-falls vẽ một phút trên đường đi của nó. Trong phút đó, Mặt Trăng rơi \qty{4.9}{m} xuống dưới đường thẳng mà nó sẽ đi theo nếu không có lực nào tác dụng lên nó.
 
-Một quả táo gần mặt đất rơi \qty{4.9}{m} trong giây đầu tiên. Mặt Trăng rơi cùng quãng đường đó trong một phút, tức 60 giây. Quãng đường rơi tăng theo bình phương thời gian, nên gia tốc của Mặt Trăng nhỏ hơn gia tốc của quả táo $60^2 = 3600$ lần. Mặt Trăng cũng ở xa tâm Trái Đất hơn quả táo khoảng 60 lần. Newton thấy rằng hai con số này khớp nhau nếu lực hút của Trái Đất giảm theo nghịch đảo bình phương khoảng cách. Khi đó lực kéo quả táo rơi xuống và lực giữ Mặt Trăng trên quỹ đạo là một lực.
+Một quả táo gần mặt đất rơi \qty{4.9}{m} trong giây đầu tiên. Mặt Trăng rơi cùng quãng đường đó trong một phút, tức 60 giây. Quãng đường rơi tăng theo bình phương thời gian, nên gia tốc của Mặt Trăng nhỏ hơn gia tốc của quả táo $60^2 = 3600$ lần. Mặt Trăng cũng ở xa tâm Trái Đất hơn quả táo khoảng 60 lần. Newton thấy rằng hai con số này khớp nhau nếu lực hút của Trái Đất giảm theo nghịch đảo bình phương khoảng cách. Khi đó lực kéo quả táo rơi xuống và lực giữ Mặt Trăng trên quỹ đạo chỉ là một.
 
-Chương này bắt đầu từ phép thử đó. Chương phát biểu định luật hấp dẫn của Newton cho hai chất điểm, và tìm trường của một vật lớn dưới dạng tổng các lực hút của các phần của nó. Chương chứng tỏ rằng một vật hình cầu hút như thể toàn bộ khối lượng của nó tập trung ở tâm, và tìm trường bên trong Trái Đất. Chương suy ra thế năng $-GMm/r$ và tốc độ nhỏ nhất mà một vật cần để thoát khỏi một hành tinh. Chương giải thích vì sao $g$ thay đổi theo vị trí trên Trái Đất. Chương cũng kể Cavendish đã cân Trái Đất vào năm 1798 như thế nào, với bốn quả cầu chì và một sợi dây mảnh.
+Chương này bắt đầu từ phép thử đó và đi đến định luật hấp dẫn của Newton cho hai chất điểm. Nhưng hành tinh không phải là một điểm, nên sau đó ta cộng lực hút của mọi phần của nó. Kết quả là một vật hình cầu hút như thể toàn bộ khối lượng tập trung ở tâm. Cũng phép cộng ấy cho trường bên trong Trái Đất. Từ công của lực, ta có thế năng $-GMm/r$ và tốc độ nhỏ nhất mà một vật cần để thoát khỏi một hành tinh. Cuối cùng ta trở về mặt đất, và bạn sẽ thấy vì sao $g$ thay đổi theo nơi đo trên Trái Đất. Bạn cũng sẽ thấy Cavendish đã cân Trái Đất vào năm 1798 như thế nào, với bốn quả cầu chì và một sợi dây mảnh.
 
 ## Mục tiêu
 
@@ -40,7 +40,7 @@ Chương này dùng chuyển động tròn của Chương 2, thế năng của C
 
 ## Dự đoán
 
-Một đường hầm thẳng đi từ một phía của Trái Đất sang phía bên kia, qua tâm, như @fig:predict-tunnel cho thấy. Trong đường hầm không có không khí. Bạn thả một quả bóng vào đó.
+Một đường hầm thẳng đi qua tâm, từ phía này sang phía kia của Trái Đất, như trên @fig:predict-tunnel. Trong đường hầm không có không khí. Bạn thả một quả bóng vào đó.
 
 ::: figure fig:predict-tunnel {fig=m1-11-predict-tunnel width=0.5}
 Một đường hầm thẳng qua tâm Trái Đất. Một quả bóng rơi vào từ miệng trên.

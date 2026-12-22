@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-05-shift-scale.py in Vietnamese.
+'edge of the Sun': 'rìa Mặt Trời'
+'the Earth on its orbit': 'Trái Đất trên quỹ đạo'
+'the Hyades': 'cụm Hyades'
+'Barnard''s star': 'sao Barnard'
+'a galaxy, $z = 0.02$': 'một thiên hà, $z = 0.02$'
+? 'A horizontal scale of speed along the line of sight, from 0.1 to 100 000 km/s on a log scale, with a second scale above it of the shift of the line H-alpha, from 0.0001 to 100 nm. Marks stand at the edge of the Sun, 2 km/s; the Earth on its orbit, 30 km/s; the Hyades, 39 km/s; Barnard''s star, 110 km/s; and a galaxy with redshift 0.02, 6000 km/s. The part of the scale beyond 30 000 km/s, a tenth of the speed of light, is shaded.'
+: 'Một thang nằm ngang của tốc độ dọc theo đường nhìn, từ 0,1 đến 100 000 km/s theo thang logarit, với một thang thứ hai phía trên cho độ dịch của vạch H-alpha, từ 0,0001 đến 100 nm. Các dấu đặt tại rìa Mặt Trời, 2 km/s; Trái Đất trên quỹ đạo, 30 km/s; cụm Hyades, 39 km/s; sao Barnard, 110 km/s; và một thiên hà có dịch chuyển đỏ 0,02, 6000 km/s. Phần của thang vượt quá 30 000 km/s, một phần mười tốc độ ánh sáng, được tô đậm.'

@@ -41,7 +41,7 @@ OUT_MONTHLY = os.path.join(HERE, "extract", "co2-monthly.csv")
 def fetch(url: str = URL) -> str:
     path = os.path.join(RAW, url.rsplit("/", 1)[1])
     if not os.path.exists(path):
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data fetch"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=120) as r:
             text = r.read().decode("utf-8")
         os.makedirs(RAW, exist_ok=True)

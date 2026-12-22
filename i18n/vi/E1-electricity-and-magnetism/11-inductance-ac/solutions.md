@@ -18,7 +18,7 @@ reviewed_by: ""
 ::: answer chk:lac-inductance
 1. Theo @eq:lac-inductor-voltage, điện áp là $\qty{25e-3}{H} \times \qty{40}{A/s} = \qty{1.0}{V}$. Dòng điện tăng, nên đầu mà nó đi vào có điện thế cao hơn.
 2. Theo @eq:lac-solenoid, $L$ tăng theo $N^2$, nên tăng 4 lần.
-3. Từ trường của ống dây dài là đều trên cuộn nhỏ, nên từ thông của nó qua cuộn nhỏ là một tích. Từ trường của cuộn nhỏ toả ra và thay đổi từ điểm này sang điểm khác trên các vòng của ống dây. Theo @sec:lac-energy, hai hệ số bằng nhau, nên ta tính hệ số dễ tính.
+3. Từ trường của ống dây dài là đều trên cuộn nhỏ, nên từ thông của nó qua cuộn nhỏ là một tích. Từ trường của cuộn nhỏ tỏa ra và thay đổi từ điểm này sang điểm khác trên các vòng của ống dây. Theo @sec:lac-energy, hai hệ số bằng nhau, nên ta tính hệ số dễ tính.
 :::
 
 ::: answer chk:lac-lr
@@ -146,7 +146,7 @@ $$ L = \frac{\mu_0N^2h}{2\pi}\ln\frac{b}{a} = \qty{2.0e-7}{H/m} \times 400^2 \ti
 :::
 
 ::: solution exr:lac-lamps-open
-(a) Khoá mở cắt pin ra khỏi mạch. Nhánh A và nhánh B bây giờ tạo thành một vòng mạch kín.
+(a) Khóa mở cắt pin ra khỏi mạch. Nhánh A và nhánh B bây giờ tạo thành một vòng mạch kín.
 
 (b) Dòng điện của cuộn dây không thể nhảy vọt, nên nó giữ ở $\qty{0.30}{A}$ trong một khoảnh khắc. Nó đi vòng quanh mạch và quay về qua nhánh B. Trong nhánh B, nó chạy theo chiều ngược với dòng điện mà pin đã đẩy, với cùng độ lớn.
 

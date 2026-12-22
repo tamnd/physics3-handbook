@@ -37,7 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3",
                    "apollo15-hammer-feather")
 OUT = os.path.join(HERE, "extract")
-AGENT = {"User-Agent": "physics3-handbook fetch.py"}
+AGENT = {"User-Agent": "Mozilla/5.0 (data check)"}
 
 # The words of each value on the page, after the tags are removed.
 WORDS = {

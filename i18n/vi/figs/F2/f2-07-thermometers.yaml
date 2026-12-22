@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-07-thermometers.py in Vietnamese.
+'$\text{reading}$': '$\text{lần đọc}$'
+'(a)~the readings': '(a)~các số đọc'
+'(b)~the deviations': '(b)~các độ lệch'
+'Two panels. (a) Readings in degrees Celsius from 39.8 to 40.45 against the reading number 1 to 6. The six dots of A and the six dots of B, labelled at the first reading and each joined by lines, run about 0.2 degrees apart, A above B, and both rise by about 0.2 degrees from the first reading to the last. (b) The deviation of B from its mean against that of A, both in degrees Celsius from -0.15 to 0.15, with six dots close to a dashed line of slope 1 through the origin and the note r = 0.99.': 'Hai hình. (a) Các số đọc tính bằng độ C từ 39,8 đến 40,45 theo số thứ tự lần đọc từ 1 đến 6. Sáu chấm của A và sáu chấm của B, ghi tên ở lần đọc đầu tiên và mỗi dãy nối bằng các đoạn thẳng, cách nhau khoảng 0,2 độ, A ở trên B, và cả hai tăng khoảng 0,2 độ từ lần đọc đầu đến lần đọc cuối. (b) Độ lệch của B so với trung bình của nó theo độ lệch của A, cả hai tính bằng độ C từ -0,15 đến 0,15, với sáu chấm gần một đường nét đứt hệ số góc 1 qua gốc tọa độ và ghi chú r = 0,99.'
