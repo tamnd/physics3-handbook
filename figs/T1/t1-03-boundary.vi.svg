@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.41pt" height="170.32pt" viewBox="0 0 263.41 170.32">
 <!-- figure t1-03-boundary from figs/T1/t1-03-boundary.py, function boundary; fig:hwk-boundary -->
-<metadata id="m3-figure">{"name": "t1-03-boundary", "source": "figs/T1/t1-03-boundary.py", "function": "boundary", "labels": ["fig:hwk-boundary"], "sha256": "081cb25aa608b24e13493045c8a0480f63059d83bffda4a930a84af54d32315f", "sidecar": "7b330432fa9c522a5f0659d2f44a5e23081488401719813bbf4d25e3e44d41c3", "alt": "A sketch. A gas in a cylinder under a piston stands on a hot plate. A dashed line around the gas marks the boundary of the system, the gas. Everything outside it is the surroundings. An arrow labelled Q goes up from the hot plate through the bottom of the cylinder into the gas. An arrow labelled W pushes down on the piston."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-boundary", "source": "figs/T1/t1-03-boundary.py", "function": "boundary", "labels": ["fig:hwk-boundary"], "sha256": "081cb25aa608b24e13493045c8a0480f63059d83bffda4a930a84af54d32315f", "sidecar": "af135554f7c882964d28db010a9f03c532073c59b2f07540d098d2bd7e8442a5", "alt": "A sketch. A gas in a cylinder under a piston stands on a hot plate. A dashed line around the gas marks the boundary of the system, the gas. Everything outside it is the surroundings. An arrow labelled Q goes up from the hot plate through the bottom of the cylinder into the gas. An arrow labelled W pushes down on the piston."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
