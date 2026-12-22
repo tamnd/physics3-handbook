@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.86pt" height="180.33pt" viewBox="0 0 296.86 180.33">
 <!-- figure q1-02-triangle from figs/Q1/q1-02-triangle.py, function triangle; fig:fst-triangle -->
-<metadata id="m3-figure">{"name": "q1-02-triangle", "source": "figs/Q1/q1-02-triangle.py", "function": "triangle", "labels": ["fig:fst-triangle"], "sha256": "2fd83baddfe8d0b785934557e37e89c15043d84702303db087b5b08a2a32d7db", "alt": "Three right triangles for an electron, one above the other, all to one scale. Each has a vertical side m c squared of the same length 0.511 MeV, a horizontal side p c, and a slanted side E. In the first, p c is 0.3 MeV; in the second, 1.42 MeV; in the third, 5.49 MeV. The longer p c is, the closer the slanted side E is to p c in length."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-triangle", "source": "figs/Q1/q1-02-triangle.py", "function": "triangle", "labels": ["fig:fst-triangle"], "sha256": "860b822ce66b425c84669a99e8c574ec58aa671e61f686b09511b15faeec609e", "alt": "Three right triangles for an electron, one above the other, all to one scale. Each has a vertical side m c squared of the same length 0.511 MeV, a horizontal side p c, and a slanted side E. In the first, p c is 0.3 MeV; in the second, 1.42 MeV; in the third, 5.49 MeV. The longer p c is, the closer the slanted side E is to p c in length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

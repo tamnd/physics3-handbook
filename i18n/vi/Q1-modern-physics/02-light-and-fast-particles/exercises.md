@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/02-light-and-fast-particles/exercises.md
-source_hash: "f7902fe0"
+source_hash: "c55da9a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,24 @@ Một proton của Máy va chạm Hadron Lớn có $K = \qty{6.8}{TeV}$ và đi 
 
 ::: exercise exr:fst-which-range (Newton hay thuyết tương đối?) {level=2 kind=context}
 Với mỗi hạt, tìm $K/(mc^2)$ và nói nó nằm trong miền nào trong ba miền của @sec:fst-units: (a) một electron $\qty{100}{eV}$ trong một kính hiển vi điện tử dùng cho bề mặt; (b) một neutron $\qty{2}{MeV}$ từ sự phân hạch của urani; (c) một proton $\qty{200}{MeV}$ trong một máy điều trị ung thư; (d) một electron $\qty{1}{GeV}$ trong một synchrotron.
+:::
+
+## Thí nghiệm dữ liệu
+
+::: exercise exr:fst-lab-one-run (Từng lần chạy một) {level=2 kind=data}
+Lấy $\sigma_t = \qty{0.05e-8}{s}$, như trong @lab:fst-bertozzi. (a) Chỉ từ lần chạy $\qty{1.5}{MeV}$, tìm $mc^2 = K/(\gamma - 1)$ và độ bất định của nó. (b) Làm như vậy với lần chạy $\qty{4.5}{MeV}$. (c) Với lần chạy $\qty{4.5}{MeV}$, tìm $\beta$ cho một thời gian ngắn hơn một $\sigma_t$. Điều này nói gì về độ bất định mà bạn tìm được ở (b)?
+:::
+
+::: exercise exr:fst-lab-newton-mass (Khối lượng của Newton suy từ thuyết tương đối) {level=2 kind=derivation}
+(a) Giả sử $K = (\gamma - 1)mc^2$ đúng. Chứng tỏ rằng giá trị mà quy tắc của Newton cho, $m_\mathrm{N}c^2 = 2K/\beta^2$, bằng $2(\gamma - 1)mc^2/\beta^2$, và ở tốc độ thấp nó bằng $mc^2\left(1 + \frac{3}{4}\beta^2\right)$ đến bậc một. (b) Với $mc^2 = \qty{0.511}{MeV}$, tìm $m_\mathrm{N}c^2$ cho năm năng lượng của Bertozzi và so sánh với các giá trị suy từ thời gian trong @lab:fst-bertozzi.
+:::
+
+::: exercise exr:fst-lab-long-path (Một cuộc đua mà đồng hồ thấy được) {level=2 kind=computation}
+Electron $\qty{15}{MeV}$ đến cuối quãng đường của Bertozzi chỉ chậm hơn ánh sáng $\qty{1.5e-11}{s}$. (a) Với độ bất định thời gian $\sigma_t = \qty{0.05e-8}{s}$, quãng đường phải dài bao nhiêu để độ chậm so với ánh sáng bằng $3\sigma_t$? (b) Trên quãng đường $\qty{8.4}{m}$, độ bất định thời gian bằng bao nhiêu thì độ chậm bằng $3\sigma_t$?
+:::
+
+## Những ý tưởng sai
+
+::: exercise exr:fst-constant-force (Một electron trong một điện trường không đổi) {level=2 kind=computation}
+Một electron bắt đầu từ trạng thái nghỉ trong một điện trường đều $\qty{1}{MV/m}$, nên một lực không đổi $\qty{1}{MeV/m}$ tác dụng lên nó. (a) Dùng $p = Ft$ và @eq:fst-velocity để chứng tỏ rằng $v/c = Ft/\sqrt{(Ft)^2 + (mc)^2}$. (b) Tìm thời gian và quãng đường mà electron cần để đạt $0{,}99c$. (c) So sánh với thời gian và quãng đường theo Newton cho cùng tốc độ đó.
 :::

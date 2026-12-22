@@ -100,10 +100,34 @@ symbols:
     local: false
   - latex: h
     macro: ""
-    meaning: height
+    meaning: height of a fall from rest, or maximum height of a throw above the point of release
     concept: ""
     volume: S14/04-falling-bodies
     local: false
+  - latex: v_y
+    macro: ""
+    meaning: velocity along the axis y, positive up
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: a_y
+    macro: ""
+    meaning: acceleration along the axis y; a_y = -g in free fall
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: false
+  - latex: g_\mathrm{M}
+    macro: ""
+    meaning: acceleration of free fall on the Moon
+    concept: "acceleration-of-free-fall"
+    volume: S14/04-falling-bodies
+    local: true
+  - latex: c
+    macro: ""
+    meaning: speed of sound in air
+    concept: ""
+    volume: S14/04-falling-bodies
+    local: true
   - latex: \mathbf{v}; v_x, v_y
     macro: ""
     meaning: velocity in a plane; its horizontal and vertical parts

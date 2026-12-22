@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-02-records.py in Vietnamese.
+'high jump': 'nhảy cao'
+'long jump': 'nhảy xa'
+'Beamon': 'Beamon'
+'Sotomayor': 'Sotomayor'
+'$\text{record}\;(\mathrm{m})$': '$\text{kỉ lục}\;(\mathrm{m})$'
+? 'Two graphs of world records against the year, from 1900 to 2030, as rising stairs. Left: the high jump, from 2.00 metres in 1912 to 2.45 metres in 1993, rising fastest in the 1960s and 1980s, and flat since 1993. Right: the long jump, from 7.61 metres in 1901 to 8.13 in 1935, flat until 1960, then a jump from 8.35 to 8.90 metres in 1968, and 8.95 metres in 1991, flat since.'
+: 'Hai đồ thị của các kỉ lục thế giới theo năm, từ 1900 tới 2030, dạng bậc thang đi lên. Trái: nhảy cao, từ 2,00 mét năm 1912 tới 2,45 mét năm 1993, tăng nhanh nhất trong những năm 1960 và 1980, và không đổi từ năm 1993. Phải: nhảy xa, từ 7,61 mét năm 1901 tới 8,13 năm 1935, không đổi tới năm 1960, rồi một bước nhảy từ 8,35 lên 8,90 mét năm 1968, và 8,95 mét năm 1991, không đổi từ đó.'

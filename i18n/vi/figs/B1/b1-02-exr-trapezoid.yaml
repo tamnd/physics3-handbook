@@ -1,0 +1,3 @@
+# The labels of figs/B1/b1-02-exr-trapezoid.py in Vietnamese.
+? 'A graph of the ground force F_N in newtons, from 0 to 1600, against the time t in seconds, from 0 to 0.35. The force starts at 589 newtons at time 0, rises on a straight line to 1400 newtons at 0.10 seconds, stays level to 0.25 seconds and falls on a straight line to 0 at 0.32 seconds. A dashed level line marks the weight, 589 newtons.'
+: 'Một đồ thị của lực của mặt đất F_N tính bằng niutơn, từ 0 tới 1600, theo thời gian t tính bằng giây, từ 0 tới 0,35. Lực bắt đầu ở 589 niutơn ở thời điểm 0, tăng theo một đường thẳng tới 1400 niutơn ở 0,10 giây, giữ không đổi tới 0,25 giây và giảm theo một đường thẳng về 0 ở 0,32 giây. Một đường nằm ngang nét đứt đánh dấu trọng lượng, 589 niutơn.'

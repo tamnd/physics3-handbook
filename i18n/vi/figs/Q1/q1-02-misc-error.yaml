@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-02-misc-error.py in Vietnamese.
+'1 percent': '1 phần trăm'
+'Earth in its orbit': 'Trái Đất trên quỹ đạo'
+'electron of hydrogen': 'electron của hiđrô'
+'tube, 25 kV': 'đèn hình, 25 kV'
+'Bertozzi, 0.5 MeV': 'Bertozzi, 0,5 MeV'
+'A plot on log axes of the error of one half m v squared, the true kinetic energy over the value of Newton minus 1, from 10 to the minus 10 to above 1, against v over c from 10 to the minus 4 to 1. The curve is a straight line of slope 2 at low speed and turns up steeply near v over c equal to 1. A dashed horizontal line marks 1 percent and meets the curve at v over c equal to 0.115. Four points on the curve: the Earth in its orbit at 7.4 times 10 to the minus 9, the electron of hydrogen at 4 times 10 to the minus 5, a tube at 25 kV at 0.074, and Bertozzi''s electrons of 0.5 MeV at 1.6.': 'Đồ thị trên các trục lôgarit của sai số của một nửa m v bình phương, động năng thật chia giá trị của Newton trừ 1, từ 10 mũ trừ 10 đến trên 1, theo v chia c từ 10 mũ trừ 4 đến 1. Đường cong là một đường thẳng có hệ số góc 2 ở tốc độ thấp và vút lên gần v chia c bằng 1. Một đường nằm ngang nét đứt đánh dấu 1 phần trăm và cắt đường cong ở v chia c bằng 0,115. Bốn điểm trên đường cong: Trái Đất trên quỹ đạo của nó ở 7,4 nhân 10 mũ trừ 9, electron của hiđrô ở 4 nhân 10 mũ trừ 5, một đèn hình 25 kV ở 0,074, và các electron 0,5 MeV của Bertozzi ở 1,6.'
