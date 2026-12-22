@@ -776,21 +776,21 @@
     en: mode shape
   forms:
     en: [mode shapes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/02-eig-two-masses
   prerequisites: []
 - id: zero-mode
   term:
     en: zero mode
   forms:
     en: [zero modes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: [mode-shape]
 - id: principal-axes-of-inertia
   term:
     en: principal axes of inertia
   forms:
     en: [principal axis of inertia]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: []
 - id: newtons-law-of-cooling
   term:
