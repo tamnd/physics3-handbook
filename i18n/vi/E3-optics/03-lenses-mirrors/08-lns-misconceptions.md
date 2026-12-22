@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/E3-optics/03-lenses-mirrors/08-lns-misconceptions.md
-source_hash: "00000000"
+source_hash: "e4c3510c"
 translator: agent
 reviewed_by: ""
 ---

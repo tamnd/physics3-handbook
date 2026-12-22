@@ -5,7 +5,7 @@ title: "Lab: focal lengths with a phone torch"
 This lab tests the thin lens equation with the lenses of the kit, the torch of a phone and a white card. You put a lit shape at eight distances in front of the weaker lens and find the sharp image on the card each time. A straight line through the reciprocals of the distances gives the focal length. Then you check it with a far object, and you measure the focal length of the two lenses in contact. @fig:lns-lab-setup shows the set-up. The tables and the graphs of this section show simulated readings, not a measurement.
 
 ::: figure fig:lns-lab-setup {fig=e3-03-lab-setup width=1}
-The set-up seen from the side. The phone lies on a stack of books with its torch facing the lens. A piece of foil with a cut-out arrow covers the torch and is the object. The lens stands upright in a clip, and a white card on a second stand catches the image. A ruler along the table gives the object distance $s_\mathrm{o}$, from the arrow to the middle of the lens. It also gives the image distance $s_\mathrm{i}$, from the middle of the lens to the card. The drawing is not to scale.
+The set-up seen from the side. The phone stands on its edge on a stack of books, with its torch facing the lens. A piece of foil with a cut-out arrow covers the torch and is the object. The lens stands upright in a clip, and a white card on a second stand catches the image. A ruler along the table gives the object distance $s_\mathrm{o}$, from the arrow to the middle of the lens. It also gives the image distance $s_\mathrm{i}$, from the middle of the lens to the card. The drawing is not to scale.
 :::
 
 ## A straight line from the thin lens equation

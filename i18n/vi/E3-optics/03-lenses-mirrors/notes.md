@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/03-lenses-mirrors/notes.md
-source_hash: "dce520fa"
+source_hash: "a03f124e"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Ma trận tia
 source: content/E3-optics/03-lenses-mirrors/05-lns-matrices.md
-source_hash: "00000000"
+source_hash: "017e43a4"
 translator: agent
 reviewed_by: ""
 ---

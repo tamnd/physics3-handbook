@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-03-lab-record.py in Vietnamese.
+'(a)~readings and the fitted line': '(a)~số đo và đường thẳng khớp'
+'(b)~residuals': '(b)~các phần dư'
+'simulated': 'mô phỏng'
+'residual ($\mathrm{m}^{-1}$)': 'phần dư ($\mathrm{m}^{-1}$)'
+'Two graphs of simulated readings. (a) The reciprocal of the image distance against the reciprocal of the object distance, both in inverse metres, for eight points. The points lie on a falling straight line with the slope minus 0.989. The line cuts the vertical axis at 1 over f, 9.78 inverse metres. (b) The residuals of the eight points from the line. They scatter above and below zero by less than 0.12 inverse metres, with no trend.': 'Hai đồ thị của số đo mô phỏng. (a) Nghịch đảo của khoảng cách ảnh theo nghịch đảo của khoảng cách vật, cả hai tính bằng nghịch đảo mét, cho tám điểm. Các điểm nằm trên đường thẳng đi xuống với hệ số góc âm 0,989. Đường thẳng cắt trục đứng tại 1 trên f, 9,78 nghịch đảo mét. (b) Phần dư của tám điểm so với đường thẳng. Chúng phân tán trên và dưới số không ít hơn 0,12 nghịch đảo mét, không có xu hướng.'

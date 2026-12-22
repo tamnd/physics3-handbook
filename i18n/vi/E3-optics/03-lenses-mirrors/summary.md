@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/03-lenses-mirrors/summary.md
-source_hash: "8ab8e0c8"
+source_hash: "fcd36aa2"
 translator: agent
 reviewed_by: ""
 ---

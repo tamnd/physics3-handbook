@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đo tiêu cự bằng đèn pin điện thoại"
 source: content/E3-optics/03-lenses-mirrors/07-lns-torch-lab.md
-source_hash: "00000000"
+source_hash: "6d85952d"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Bài thực hành này kiểm tra công thức thấu kính mỏng bằng hai thấu kính, đèn pin điện thoại và bìa trắng. Bạn đặt một hình sáng ở tám khoảng cách trước thấu kính yếu hơn, và mỗi lần tìm ảnh rõ nét trên bìa. Đường thẳng qua nghịch đảo của các khoảng cách cho tiêu cự. Sau đó bạn kiểm tra lại bằng một vật ở xa, và đo tiêu cự của hai thấu kính ghép sát. @fig:lns-lab-setup vẽ cách bố trí. Các bảng và đồ thị của mục này là số đọc mô phỏng, không phải phép đo.
 
 ::: figure fig:lns-lab-setup {fig=e3-03-lab-setup width=1}
-Cách bố trí nhìn từ bên cạnh. Điện thoại nằm trên chồng sách, đèn pin hướng về thấu kính. Một miếng giấy bạc có khoét hình mũi tên che đèn pin và làm vật. Thấu kính đứng thẳng trong một cái kẹp, và tấm bìa trắng trên giá thứ hai hứng ảnh. Thước đặt dọc mặt bàn cho khoảng cách vật $s_\mathrm{o}$, từ mũi tên tới giữa thấu kính. Thước cũng cho khoảng cách ảnh $s_\mathrm{i}$, từ giữa thấu kính tới tấm bìa. Hình vẽ không theo tỉ lệ.
+Cách bố trí nhìn từ bên cạnh. Điện thoại dựng đứng trên chồng sách, đèn pin hướng về thấu kính. Một miếng giấy bạc có khoét hình mũi tên che đèn pin và làm vật. Thấu kính đứng thẳng trong một cái kẹp, và tấm bìa trắng trên giá thứ hai hứng ảnh. Thước đặt dọc mặt bàn cho khoảng cách vật $s_\mathrm{o}$, từ mũi tên tới giữa thấu kính. Thước cũng cho khoảng cách ảnh $s_\mathrm{i}$, từ giữa thấu kính tới tấm bìa. Hình vẽ không theo tỉ lệ.
 :::
 
 ## Đường thẳng từ công thức thấu kính mỏng

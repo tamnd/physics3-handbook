@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/03-lenses-mirrors/exercises.md
-source_hash: "ed8d07b9"
+source_hash: "40418c2a"
 translator: agent
 reviewed_by: ""
 ---

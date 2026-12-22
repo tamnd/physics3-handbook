@@ -1,7 +1,7 @@
 ---
 title: Quang sai
 source: content/E3-optics/03-lenses-mirrors/06-lns-aberrations.md
-source_hash: "00000000"
+source_hash: "9cb019c1"
 translator: agent
 reviewed_by: ""
 ---
