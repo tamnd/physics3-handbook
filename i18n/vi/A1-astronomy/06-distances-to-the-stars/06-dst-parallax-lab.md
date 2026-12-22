@@ -73,7 +73,7 @@ tính bằng radian, lớn hơn thang góc trung bình 13 phần trăm khi $\the
 
 *Hiệu chuẩn.*
 
-1. Đánh dấu hai điểm cách nhau $\qty{2}{m}$ trên một bức tường, hoặc lấy một cánh cửa hay một khung thành, và đo chiều dài $\ell$ tới milimét.
+1. Đánh dấu hai điểm cách nhau $\qty{2}{m}$ trên một bức tường, hoặc lấy một cánh cửa hay một khung thành, và đo chiều dài $\ell$ chính xác tới 1 mm.
 2. Đứng thẳng góc với nó, cách 10 m đến 20 m, và đo khoảng cách $d_\mathrm{c}$ từ điện thoại đến bức tường bằng thước dây.
 3. Chụp ba bức ảnh với vật ở giữa, và đọc số điểm ảnh của hai đầu vật.
 
@@ -81,7 +81,7 @@ tính bằng radian, lớn hơn thang góc trung bình 13 phần trăm khi $\the
 
 1. Đặt điện thoại trên chân máy ở A, với tòa tháp gần giữa bức ảnh, và chụp một ảnh. Chuyển chân máy sang B, hướng lại vào tòa tháp và chụp một ảnh. Đó là một cặp.
 2. Chụp năm cặp, và đặt lại chân máy cho mỗi bức ảnh.
-3. Đo đường đáy giữa hai vạch tới centimét. Kiểm tra bằng thước dây rằng nó vuông góc: một đường đáy lệch góc $\alpha$ có tác dụng như $b\cos\alpha$, ngắn hơn 1,5 phần trăm ở $\qty{10}{°}$.
+3. Đo đường đáy giữa hai vạch chính xác tới 1 cm. Kiểm tra bằng thước dây rằng nó vuông góc: một đường đáy lệch góc $\alpha$ có tác dụng như $b\cos\alpha$, ngắn hơn 1,5 phần trăm ở $\qty{10}{°}$.
 
 *Xử lí số liệu.*
 
