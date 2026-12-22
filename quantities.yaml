@@ -79,6 +79,84 @@
   unit: N
   home: S14
 
+# F2 Measurement and Uncertainty
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F2
+- symbol: g
+  name: acceleration of free fall
+  dim: L T^-2
+  unit: m/s^2
+  home: F2
+- symbol: T
+  name: period
+  dim: T
+  unit: s
+  home: F2
+- symbol: L
+  name: length of a pendulum
+  dim: L
+  unit: m
+  home: F2
+- symbol: H
+  name: height of a fall
+  dim: L
+  unit: m
+  home: F2
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: F2
+- symbol: '\alpha'
+  name: coefficient of linear thermal expansion
+  dim: Θ^-1
+  unit: 1/K
+  home: F2/01-why-measure
+- symbol: '\theta'
+  name: temperature
+  dim: Θ
+  unit: K
+  home: F2/01-why-measure
+- symbol: '\nu_\mathrm{Cs}'
+  name: hyperfine transition frequency of caesium-133
+  dim: T^-1
+  unit: Hz
+  home: F2/01-why-measure
+- symbol: '\lambda'
+  name: wavelength
+  dim: L
+  unit: m
+  home: F2/01-why-measure
+- symbol: U
+  name: voltage across the coil of a Kibble balance
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F2/01-why-measure
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F2/01-why-measure
+- symbol: v
+  name: speed of the coil of a Kibble balance
+  dim: L T^-1
+  unit: m/s
+  home: F2/01-why-measure
+- symbol: B
+  name: magnetic flux density
+  dim: M T^-2 I^-1
+  unit: T
+  home: F2/01-why-measure
+- symbol: P
+  name: power
+  dim: M L^2 T^-3
+  unit: W
+  home: F2/01-why-measure
+
 # F1 Estimation, Scaling and Dimensional Analysis, chapter 1, Fermi problems
 
 - symbol: N

@@ -1,0 +1,62 @@
+# F2, chapter 1, fig:msr-planck-values. The eight values of the Planck constant of planck-2017
+# (data/F2/planck-2017/extract/planck.csv), as the difference from the value fixed in 2019, h = 6.62607015e-34 J s, in
+# parts in 10^9, as figs/F2/f2-01-planck-values.py. The reader multiplies every standard uncertainty by one
+# expansion factor s, as the CODATA task group did with s = 1.7. The readout counts the pairs of the 28 whose
+# difference is more than 2 times its standard uncertainty (eq:msr-compatible), treating all eight values as
+# independent (IAC-11 and IAC-15 are not, sec:msr-kilogram), and gives the weighted mean with its standard
+# uncertainty and the Birge ratio sqrt(chi^2/7) of the scaled values. At the start value s = 1 the bars are those of
+# the still picture.
+inputs:
+  - key: s
+    label:
+      en: "Expansion factor of every uncertainty, <var>s</var>"
+      vi: "Hệ số nhân mọi độ bất định, <var>s</var>"
+    min: 1
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: n
+    label:
+      en: "Pairs with |<var>d</var>| &gt; 2<var>u</var>(<var>d</var>), of 28"
+      vi: "Số cặp có |<var>d</var>| &gt; 2<var>u</var>(<var>d</var>), trong 28"
+    unit: ""
+    digits: 0
+  - key: dm
+    label:
+      en: "Weighted mean − fixed <var>h</var>"
+      vi: "Trung bình có trọng số − <var>h</var> cố định"
+    unit: "× 10<sup>−9</sup>"
+    digits: 1
+  - key: um
+    label:
+      en: "Its standard uncertainty"
+      vi: "Độ bất định chuẩn của nó"
+    unit: "× 10<sup>−9</sup>"
+    digits: 1
+  - key: rb
+    label:
+      en: "Spread of the values against their bars (the Birge ratio of Chapter 8)"
+      vi: "Độ tản mạn của các giá trị so với các thanh sai số (tỉ số Birge của Chương 8)"
+    unit: ""
+    digits: 2
+say:
+  conflict:
+    en: "With every uncertainty times {s}, {n} of the 28 pairs differ by more than twice the standard uncertainty of their difference, the largest NIST-17 and IAC-17 at {top} times it. The weighted mean is {dm} parts in 10⁹ from the fixed h, with a standard uncertainty of {um}."
+    vi: "Khi mọi độ bất định được nhân với {s}, {n} trong 28 cặp có hiệu lớn hơn hai lần độ bất định chuẩn của hiệu, lớn nhất là NIST-17 và IAC-17 với {top} lần. Trung bình có trọng số lệch {dm} phần 10⁹ so với h cố định, với độ bất định chuẩn {um}."
+  agree:
+    en: "With every uncertainty times {s}, no pair differs by more than twice the standard uncertainty of its difference: the largest, NIST-17 and IAC-17, is {top} times it. The weighted mean is {dm} parts in 10⁹ from the fixed h, with a standard uncertainty of {um}."
+    vi: "Khi mọi độ bất định được nhân với {s}, không cặp nào có hiệu lớn hơn hai lần độ bất định chuẩn của hiệu: lớn nhất là NIST-17 và IAC-17 với {top} lần. Trung bình có trọng số lệch {dm} phần 10⁹ so với h cố định, với độ bất định chuẩn {um}."
+checks:
+  # s = 1: six pairs above 2: NIST-15/NRC-17 2.01, NIST-15/IAC-15 2.13, NIST-15/IAC-17 2.70, NRC-17/IAC-17 2.81,
+  # NIST-17/IAC-17 4.05, IAC-11/IAC-17 2.20. The weighted mean is +1.01 in 10^9 with u = 5.67 in 10^9, the Birge ratio 1.83.
+  - in: {}
+    out: {n: 6, dm: 1.0051335297816768, um: 5.667668534432829, rb: 1.8281484627558693, top: 4.049375738832327, say: conflict}
+  # s = 1.7, the factor of CODATA: only NIST-17/IAC-17 is left, at 4.05/1.7 = 2.38
+  - in: {s: 1.7}
+    out: {n: 1, dm: 1.0051335297816768, um: 9.635036508535809, rb: 1.0753814486799231, top: 2.3819857287248984, say: conflict}
+  # s = 2: NIST-17/IAC-17 at 2.02; s = 2.1: none (4.05/2.1 = 1.93)
+  - in: {s: 2}
+    out: {n: 1, um: 11.335337068865657, rb: 0.9140742313779346, top: 2.0246878694161636, say: conflict}
+  - in: {s: 2.1}
+    out: {n: 0, um: 11.90210392230894, say: agree}

@@ -1,0 +1,9 @@
+key: hughes2010
+type: book
+authors: [Ian G. Hughes, Thomas P. A. Hase]
+title: "Measurements and their Uncertainties: A Practical Guide to Modern Error Analysis"
+publisher: Oxford University Press
+year: 2010
+isbn: 978-0-19-956633-4
+open: false
+note: A short practical book for the undergraduate laboratory, from the mean and the standard error to the fit of a model and the chi-squared test, with the computer in mind.

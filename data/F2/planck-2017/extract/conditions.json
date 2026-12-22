@@ -1,0 +1,19 @@
+{
+  "source": "Newell et al 2018, Metrologia 55, L13-L16, doi:10.1088/1681-7575/aa950a, Table 1 (CC BY 3.0)",
+  "quantity": "the Planck constant h, from Kibble balances and from the Avogadro constant by the XRCD method",
+  "columns": {
+    "id": "the identification of the result in Table 1",
+    "source": "the paper of the result, as Table 1 cites it",
+    "method": "Kibble balance, or XRCD (the X-ray crystal density method with a sphere of silicon 28)",
+    "quantity": "the quantity that the experiment measured, h or N_A",
+    "value": "the measured value, in J s for h and in 1/mol for N_A",
+    "uncertainty": "its standard uncertainty, from the concise form of Table 1",
+    "ur_printed": "the relative standard uncertainty that Table 1 prints",
+    "h_J_s": "the value of h, in J s; for an XRCD result, (N_A h) / N_A",
+    "u_h_J_s": "the standard uncertainty of that value of h, in J s"
+  },
+  "molar_planck_constant": "N_A h = 3.990312712893431e-10 J s/mol, the product of the exact values of 2019",
+  "codata_2017_h": "6.626070150(69)e-34 J s, the adjusted value of Table 2; the SI fixed h = 6.62607015e-34 J s",
+  "expansion_factor": "CODATA multiplied the uncertainties of the eight data by 1.7 in its adjustment",
+  "rows": 8
+}

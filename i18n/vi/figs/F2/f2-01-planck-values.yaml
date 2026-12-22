@@ -1,0 +1,13 @@
+# The labels of figs/F2/f2-01-planck-values.py in Vietnamese.
+'fixed in 2019': 'cố định năm 2019'
+'NIST-15': 'NIST-15'
+'NRC-17': 'NRC-17'
+'NIST-17': 'NIST-17'
+'LNE-17': 'LNE-17'
+'IAC-11': 'IAC-11'
+'IAC-15': 'IAC-15'
+'IAC-17': 'IAC-17'
+'NMIJ-17': 'NMIJ-17'
+'Kibble balances': 'cân Kibble'
+'silicon spheres': 'quả cầu silicon'
+'A plot of eight values of the Planck constant, one per row, as the difference from the value fixed in 2019 in parts in 10 to the 9, on an axis from -200 to 100, with a dashed vertical line at zero. Filled dots with bars are the Kibble balances: NIST-15 at about -119 with a bar of 57, NRC-17 at about -3 with 9, NIST-17 at about -33 with 13 and LNE-17 at about +38 with 57. Open dots with bars are the silicon spheres: IAC-11 at about -32 with 30, IAC-15 at about +10 with 20, IAC-17 at about +39 with 12 and NMIJ-17 at about -3 with 25. The labels Kibble balances and silicon spheres name the two groups of rows.': 'Một đồ thị của tám giá trị của hằng số Planck, mỗi hàng một giá trị, là độ lệch so với giá trị cố định năm 2019 tính theo phần 10 mũ 9, trên một trục từ -200 đến 100, với một đường thẳng đứng nét đứt tại số không. Các chấm đặc có thanh là các cân Kibble: NIST-15 tại khoảng -119 với thanh 57, NRC-17 tại khoảng -3 với 9, NIST-17 tại khoảng -33 với 13 và LNE-17 tại khoảng +38 với 57. Các chấm rỗng có thanh là các quả cầu silicon: IAC-11 tại khoảng -32 với 30, IAC-15 tại khoảng +10 với 20, IAC-17 tại khoảng +39 với 12 và NMIJ-17 tại khoảng -3 với 25. Các nhãn cân Kibble và quả cầu silicon gọi tên hai nhóm hàng.'

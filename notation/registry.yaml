@@ -154,6 +154,9 @@ symbols:
         meaning: the potential energy of a magnetic dipole in a field
       - scope: F3/02-series
         meaning: the potential energy
+      # F2 chapter 1, Why measure
+      - scope: F2/01-why-measure
+        meaning: the voltage across the coil of a Kibble balance
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -285,6 +288,9 @@ symbols:
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the spacing of the lines of a grating
+      # F2 chapter 1, Why measure
+      - scope: F2/01-why-measure
+        meaning: 'the difference of two results, $x_2 - x_1$'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -362,6 +368,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the height of a room; the thickness of the sand of a beach
+      # F2 chapter 1, Why measure
+      - scope: F2
+        meaning: the height of a fall
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -395,6 +404,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the mass of the air in a room
+      # F2 chapter 1, Why measure
+      - scope: F2
+        meaning: a mass
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -610,6 +622,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the length of a room or of a beach
+      # F2 chapter 1, Why measure
+      - scope: F2
+        meaning: the length of a pendulum
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1120,6 +1135,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the second coordinate of a change of coordinates
+      # F2 chapter 1, Why measure
+      - scope: F2/01-why-measure
+        meaning: the speed of the coil of a Kibble balance
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -1174,6 +1192,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the homes for each person
+      # F2 chapter 1, Why measure
+      - scope: F2
+        meaning: the Planck constant
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1226,11 +1247,19 @@ symbols:
     meaning: the displacement of the first oscillator from equilibrium
     concept: coupled-oscillators
     volume: M2
+    local:
+      # F2 chapter 1, Why measure
+      - scope: F2/01-why-measure
+        meaning: the first of two results for one measurand
   - latex: 'x_2'
     macro: 'x_2'
     meaning: the displacement of the second oscillator from equilibrium
     concept: coupled-oscillators
     volume: M2
+    local:
+      # F2 chapter 1, Why measure
+      - scope: F2/01-why-measure
+        meaning: the second of two results for one measurand
   - latex: 'k_\mathrm{c}'
     macro: 'k_\mathrm{c}'
     meaning: the spring constant of the coupling spring
@@ -1601,6 +1630,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the value of a guess, the geometric mean of its bounds
+      # F2 chapter 1, Why measure
+      - scope: F2/01-why-measure
+        meaning: a measured value
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -1940,3 +1972,18 @@ symbols:
     macro: '\sigma_\mathrm{min}'
     meaning: the smallest stretch of a matrix
     volume: F3
+  # F2 Measurement and Uncertainty, chapter 1
+  - latex: 'u(x)'
+    meaning: 'the standard uncertainty of $x$; with two arguments, the covariance of their errors'
+    concept: measurement-uncertainty-f2
+    volume: F2
+  - latex: '\Delta\nu_\mathrm{Cs}'
+    meaning: the hyperfine transition frequency of caesium-133
+    concept: si-defining-constant
+    volume: F2
+  - latex: 'g'
+    meaning: the local acceleration of free fall
+    volume: F2
+  - latex: 'BL'
+    meaning: the field times the length of the wire of the coil
+    volume: F2

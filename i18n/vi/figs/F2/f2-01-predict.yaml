@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-01-predict.py in Vietnamese.
+'(a)~the mass of a bag': '(a)~khối lượng một túi'
+'1502.0 mm': '1502,0 mm'
+'1504.0 mm': '1504,0 mm'
+'(b)~the length of a desk': '(b)~chiều dài một cái bàn'
+'Two panels, each a line with two dots, one above the other, and a bar of one standard uncertainty on each side of each dot. (a) A line of mass from 490 g to 510 g with the results 497 g and 503 g, each with a bar of 3 g; the two bars meet at 500 g. (b) A line of length from 1501 mm to 1505 mm with the results 1502.0 mm and 1504.0 mm, each with a bar of 0.5 mm; the two bars are far apart.': 'Hai hình, mỗi hình là một đường có hai chấm, chấm này trên chấm kia, và một thanh bằng một độ bất định chuẩn ở mỗi bên của mỗi chấm. (a) Một đường khối lượng từ 490 g đến 510 g với các kết quả 497 g và 503 g, mỗi kết quả có thanh 3 g; hai thanh gặp nhau tại 500 g. (b) Một đường chiều dài từ 1501 mm đến 1505 mm với các kết quả 1502,0 mm và 1504,0 mm, mỗi kết quả có thanh 0,5 mm; hai thanh cách xa nhau.'

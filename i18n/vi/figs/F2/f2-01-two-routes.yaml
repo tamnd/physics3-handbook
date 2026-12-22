@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-01-two-routes.py in Vietnamese.
+'(a)~a pendulum': '(a)~một con lắc'
+'click': 'tách'
+'bang': 'bộp'
+'phone': 'điện thoại'
+'(b)~a free fall': '(b)~một vật rơi tự do'
+'Two panels. (a) A phone hangs from a pivot under a ceiling on a thread and is drawn swinging out to one side, with a dashed arc for its swing. A dimension labelled L runs from the pivot to the centre of mass of the phone, and the period of the swing is labelled T; below, the formula g = 4 pi squared L over T squared. (b) A ball at the top is released and falls along a dashed vertical line to the floor, where it is drawn again; a dimension labelled H spans the fall. A phone lies on the floor beside the landing point. The release is labelled click and the landing bang; below, the formula g = 2 H over t squared.': 'Hai hình. (a) Một điện thoại treo bằng một sợi chỉ từ một điểm treo dưới trần nhà và được vẽ đang lệch ra một bên, với một cung nét đứt cho dao động của nó. Một kích thước ghi L chạy từ điểm treo tới khối tâm của điện thoại, và chu kì dao động được ghi T; bên dưới là công thức g = 4 pi bình phương L chia T bình phương. (b) Một quả bóng ở trên cao được thả ra và rơi dọc một đường thẳng đứng nét đứt xuống sàn, nơi nó được vẽ lại; một kích thước ghi H trải hết quãng rơi. Một điện thoại nằm trên sàn cạnh điểm chạm sàn. Lúc thả được ghi tách và lúc chạm sàn được ghi bộp; bên dưới là công thức g = 2 H chia t bình phương.'

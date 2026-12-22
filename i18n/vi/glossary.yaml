@@ -3051,11 +3051,170 @@ entries:
     home: M1
     source: university textbooks
     note: the gravity of a model Earth at a given latitude, from the normal gravity formula
+  # F2, the terms of measurement. TCVN 6165:2009 is the Vietnamese VIM (ISO/IEC Guide 99:2007, JCGM 200);
+  # TCVN 6910-1:2001 is ISO 5725-1:1994. The S14 forms (độ chụm, độ chính xác, chữ số có nghĩa, bậc độ lớn,
+  # tiền tố SI) agree with these sources. Precision, accuracy and the SI prefix have their school homes in S14, and
+  # order of magnitude in F1; F2 gives the VIM sense.
+  - en: measurand
+    vi: đại lượng đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.3
+    note: the quantity intended to be measured, which is not always the quantity that the instrument reads
+  - en: measurement result
+    vi: kết quả đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.9
+    note: kết quả của phép đo is the long form of the same clause
+  - en: measured quantity value
+    vi: giá trị đo được
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.10
+    note: the short form of giá trị đại lượng đo được in the same clause
+  - en: true quantity value
+    vi: giá trị thực
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.11
+    note: the short form of giá trị đại lượng thực in the same clause; GDPT 2018 says giá trị thật in places
+  - en: accuracy
+    vi: độ chính xác
+    home: S14
+    source: TCVN 6165:2009 (VIM), 2.13; TCVN 6910-1:2001
+    note: measurement accuracy in the VIM, độ chính xác đo in full; F2 gives the VIM sense; it covers both độ đúng and độ chụm and has no number of its own
+  - en: trueness
+    vi: độ đúng
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.14; TCVN 6910-1:2001
+    note: measurement trueness in the VIM, độ đúng đo in full; how close the mean of many results is to a reference value
+  - en: precision
+    vi: độ chụm
+    home: S14
+    source: TCVN 6165:2009 (VIM), 2.15; TCVN 6910-1:2001
+    note: measurement precision in the VIM, độ chụm đo in full; F2 gives the VIM sense; how close repeated results are to one another
+  - en: measurement error
+    vi: sai số đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.16; GDPT 2018
+    note: sai số is the short form in both sources
+  - en: systematic measurement error
+    vi: sai số hệ thống
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.17; GDPT 2018
+  - en: random measurement error
+    vi: sai số ngẫu nhiên
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.19; GDPT 2018
+  - en: repeatability condition
+    vi: điều kiện lặp lại
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.20; TCVN 6910-1:2001
+  - en: repeatability
+    vi: độ lặp lại
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.21; TCVN 6910-1:2001, 3.13
+  - en: reproducibility condition
+    vi: điều kiện tái lập
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.24; TCVN 6910-1:2001
+  - en: reproducibility
+    vi: độ tái lập
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.25; TCVN 6910-1:2001, 3.17
+  - en: measurement uncertainty
+    vi: độ bất định
+    home: F2
+    source: university textbooks
+    note: TCVN 6165:2009 (VIM), 2.26, has độ không đảm bảo đo; Physics 3.0 keeps độ bất định, as for standard uncertainty
+  - en: expanded uncertainty
+    vi: độ bất định mở rộng
+    home: F2
+    source: university textbooks
+    note: TCVN 6165:2009 (VIM), 2.35, has độ không đảm bảo đo mở rộng
+  - en: metrological traceability chain
+    vi: chuỗi liên kết chuẩn đo lường
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.42
+    note: chuỗi liên kết chuẩn is the short form of the same clause
+  - en: nominal quantity value
+    vi: giá trị danh nghĩa
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.6
+    note: the nominal mass of a coin is its khối lượng danh nghĩa; danh định is also in use for ratings of machines
+  - en: tolerance
+    vi: dung sai
+    home: F2
+    source: university textbooks
+    note: the stated limits for the items of a batch, as for coins; TCVN 6165:2009, 4.26, note 2, asks that dung sai not be used for the maximum permissible error
+  - en: definitional uncertainty
+    vi: độ bất định định nghĩa
+    home: F2
+    source: university textbooks
+    note: the uncertainty from the finite detail of the definition of the measurand; TCVN 6165:2009 (VIM), 2.27, has độ không đảm bảo định nghĩa
+  - en: Type A evaluation
+    vi: đánh giá loại A
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.28
+    note: the short form of đánh giá độ không đảm bảo đo loại A, with độ bất định in place of độ không đảm bảo đo
+  - en: Type B evaluation
+    vi: đánh giá loại B
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.29
+    note: the short form of đánh giá độ không đảm bảo đo loại B, with độ bất định in place of độ không đảm bảo đo
+  - en: defining constant
+    vi: hằng số xác định
+    home: F2
+    source: Hội Đo lường Việt Nam, Về Hệ đơn vị đo lường quốc tế mới 2019
+    note: one of the seven constants whose exact values fix the SI of 2019; hằng số định nghĩa is also met
+  - en: coverage factor
+    vi: hệ số phủ
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.38
+  - en: calibration
+    vi: hiệu chuẩn
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.39
+  - en: metrological traceability
+    vi: liên kết chuẩn đo lường
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.41
+  - en: metrological compatibility
+    vi: tính tương thích đo lường
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.47
+    note: two results are tương thích when their difference is small against its uncertainty
+  - en: measurement model
+    vi: mô hình đo
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.48
+  - en: correction
+    vi: hiệu chính
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.53
+    note: the value added to an uncorrected result to make up for a known systematic error
+  - en: resolution
+    vi: độ phân giải
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.14
+    note: the smallest change in the measured quantity that gives a change that can be seen in the reading
+  - en: significant figures
+    vi: chữ số có nghĩa
+    home: F2
+    source: GDPT 2018
+    note: Vật lí 10, the lesson on the errors of a measurement and how to write a result
+  - en: order of magnitude
+    vi: bậc độ lớn
+    home: F1
+    source: GDPT 2018
+    note: the physics programme of GDPT 2018 (bậc độ lớn of the wavelengths of the electromagnetic spectrum); university textbooks use the same
+  - en: SI prefix
+    vi: tiền tố SI
+    home: S14
+    source: TCVN (Nghị định 86/2012/NĐ-CP, appendix II)
+    note: the decree on the legal units names tiền tố của Hệ đơn vị đo quốc tế, called tiền tố for short
   - en: standard uncertainty
     vi: độ bất định chuẩn
     home: F2
     source: university textbooks
-    note: độ không đảm bảo chuẩn is the term of TCVN; độ bất định is shorter and in use in textbooks
+    note: TCVN 6165:2009 (VIM), 2.30, has độ không đảm bảo đo chuẩn; độ bất định is shorter and in use in textbooks
   # F3, chapter 3
   - en: mass element
     vi: phần tử khối lượng

@@ -1,0 +1,12 @@
+# The labels of figs/F2/f2-01-si-constants.py in Vietnamese.
+'constants': 'hằng số'
+'units': 'đơn vị'
+'second': 'giây'
+'metre': 'mét'
+'kilogram': 'kilôgam'
+'ampere': 'ampe'
+'kelvin': 'kelvin'
+'$\mathrm{mol}$': '$\mathrm{mol}$'
+'mole': 'mol'
+'candela': 'candela'
+'Two rows of seven boxes joined by arrows. The top row holds the constants Delta nu Cs, c, h, e, k B, N A and K cd; the bottom row the units s, m, kg, A, K, mol and cd, with their names second, metre, kilogram, ampere, kelvin, mole and candela below. Arrows run from Delta nu Cs to every unit but the mole; from c to the metre and the kilogram; from h to the kilogram, the kelvin and the candela; from e to the ampere; from k B to the kelvin; from N A to the mole; and from K cd to the candela. The arrow from the constant that fixes each unit is in colour, the others are grey.': 'Hai hàng, mỗi hàng bảy ô, nối với nhau bằng các mũi tên. Hàng trên chứa các hằng số Delta nu Cs, c, h, e, k B, N A và K cd; hàng dưới chứa các đơn vị s, m, kg, A, K, mol và cd, với tên của chúng giây, mét, kilôgam, ampe, kelvin, mol và candela ở bên dưới. Các mũi tên đi từ Delta nu Cs tới mọi đơn vị trừ mol; từ c tới mét và kilôgam; từ h tới kilôgam, kelvin và candela; từ e tới ampe; từ k B tới kelvin; từ N A tới mol; và từ K cd tới candela. Mũi tên từ hằng số xác định mỗi đơn vị có màu, các mũi tên khác màu xám.'
