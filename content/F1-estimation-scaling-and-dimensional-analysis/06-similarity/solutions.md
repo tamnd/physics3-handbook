@@ -91,7 +91,7 @@ Follow @ex:smy-froude-method. The model moves at $10/\sqrt{30} = \qty{1.826}{m/s
 :::
 
 ::: answer exr:smy-mars-walk
-(a) 1.28 m/s. (b) Mars has 0.38 of the gravity of the Earth, just below the range where the rule held. The measured speed is likely a little higher.
+(a) 1.28 m/s. (b) Mars has 0.38 of the gravity of the Earth, slightly below the range where the rule held. The measured speed is likely a little higher.
 :::
 
 ::: solution exr:smy-mars-walk

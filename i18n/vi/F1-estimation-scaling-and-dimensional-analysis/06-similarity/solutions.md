@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F1-estimation-scaling-and-dimensional-analysis/06-similarity/solutions.md
-source_hash: "11fffb6f"
+source_hash: "e2669d82"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -95,7 +95,7 @@ Hãy làm theo @ex:smy-froude-method. Mô hình chuyển động với tốc đ�
 :::
 
 ::: answer exr:smy-mars-walk
-(a) 1,28 m/s. (b) Sao Hỏa có 0,38 gia tốc trọng trường của Trái Đất, ngay dưới khoảng mà quy tắc đúng. Tốc độ đo được có lẽ cao hơn một chút.
+(a) 1,28 m/s. (b) Sao Hỏa có 0,38 gia tốc trọng trường của Trái Đất, hơi thấp hơn khoảng mà quy tắc đúng. Tốc độ đo được có lẽ cao hơn một chút.
 :::
 
 ::: solution exr:smy-mars-walk
