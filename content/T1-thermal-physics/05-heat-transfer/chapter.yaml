@@ -1,7 +1,7 @@
 title: Heat transfer
 budget: 28
 concepts: [thermal-conduction, thermal-conductivity, fouriers-law, thermal-resistance, convection, heat-transfer-coefficient]
-figures: [t1-05-opening, t1-05-predict, t1-05-slab, t1-05-conductivity, t1-05-window, t1-05-contact, t1-05-contact-curve, t1-05-cells, t1-05-h, t1-05-exr-profile, t1-05-exr-bridge, t1-05-exr-flask, t1-05-exr-can]
+figures: [t1-05-opening, t1-05-predict, t1-05-slab, t1-05-conductivity, t1-05-window, t1-05-wall, t1-05-contact, t1-05-contact-curve, t1-05-cells, t1-05-h, t1-05-exr-profile, t1-05-exr-bridge, t1-05-exr-flask, t1-05-exr-can]
 sims: []
 data: []
 sources: [fourier1822, newton1701, bergman2011, lienhard2024, blundell2010, schroeder2000, zarr2001, zarr2014, iso1996, carluccio2013, dedear1997]

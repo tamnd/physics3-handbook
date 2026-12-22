@@ -3,10 +3,10 @@ title: Heat transfer
 ---
 
 ::: figure fig:htr-opening {fig=t1-05-opening width=1}
-A row of two houses on a winter night, as a thermal camera sees them. The air is at \qty{0}{°C} outside and \qty{20}{°C} inside, and a brighter patch is a warmer surface. The old house has bare brick walls and single panes. The new house has walls with \qty{10}{cm} of glass wool and double panes. The temperatures are computed with the method of @sec:htr-conduction.
+A row of two houses on a winter night, as a thermal camera sees them. The air is at \qty{0}{°C} outside and \qty{20}{°C} inside, and a stronger red is a warmer surface. The old house has bare brick walls and single panes. The new house has walls with \qty{10}{cm} of glass wool and double panes. The temperatures are computed with the method of @sec:htr-conduction.
 :::
 
-Stand in the street on a cold night with a thermal camera, and each house shows where it loses its heat. In @fig:htr-opening the windows of the old house shine, and its walls glow faintly. The new house beside it is almost as dark as the night air, although both are at \qty{20}{°C} inside. The heat of a warm room finds its way out through brick, through glass and through the air on both sides. How much gets out, and which part of the house should we repair first?
+Stand in the street on a cold night with a thermal camera, and each house shows where it loses its heat. In @fig:htr-opening the windows of the old house stand out in red, and its walls have a red tint. The new house beside it has nearly the colour of the night air, although both are at \qty{20}{°C} inside. The heat of a warm room finds its way out through brick, through glass and through the air on both sides. How much gets out, and which part of the house should we repair first?
 
 A kitchen drawer holds the same puzzle in a smaller form. A metal spoon and a wooden spoon have lain in it side by side since yesterday. A thermometer gives them the same temperature, but pick them up and the metal one feels cold. Your hand is not a thermometer, it seems. What does it measure instead?
 

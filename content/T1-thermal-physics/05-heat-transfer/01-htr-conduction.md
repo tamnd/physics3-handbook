@@ -46,7 +46,7 @@ From copper down to air, $k$ falls by a factor of 15000 (@fig:htr-conductivity).
 The thermal conductivity of some materials near room temperature, on a logarithmic axis [@bergman2011]. The materials at the bottom hold small pockets of still air, and none of them does better than the air itself.
 :::
 
-Look at the bottom of the figure. Cork, glass wool and polystyrene foam are made of very different solids, but they conduct almost equally badly. Most of their volume is air. The solid is there to divide the air into pockets so small that it cannot stir, and still air is a poor conductor. A woollen jumper and the feathers of a bird do the same. When a jumper gets wet, water fills the pockets, and water conducts 23 times better than air. That is why wet clothes stop keeping you warm.
+Look at the bottom of the figure. Cork, glass wool and polystyrene foam are made of solids that have little in common, but they conduct almost equally badly. Most of their volume is air. The solid is there to divide the air into pockets so small that it cannot stir, and still air is a poor conductor. A woollen jumper and the feathers of a bird do the same. When a jumper gets wet, water fills the pockets, and water conducts 23 times better than air. That is why wet clothes stop keeping you warm.
 
 ## The riddle of the window
 
@@ -92,8 +92,8 @@ The indoor air takes $\qty{231}{W} \times \qty{0.0650}{K/W} = \qty{15.0}{K}$ of 
 
 @fig:htr-window shows the temperature along a line through both windows. It is nearly level in the glass and steep in the air. The warmer inner face of the double window has another merit. Damp air meets no cold glass, so no water runs down the pane in the morning.
 
-::: figure fig:htr-window {fig=t1-05-window width=1 interactive=htr-wall}
-The temperature from the room to the night, (a) through a single pane and (b) through a double pane. The layers of air at the faces are drawn with the thickness that still air of their resistance would have if it only conducted. In the moving figure you build a wall of your own layers.
+::: figure fig:htr-window {fig=t1-05-window width=1}
+The temperature from the room to the night, (a) through a single pane and (b) through a double pane. The layers of air at the faces are drawn with the thickness that still air of their resistance would have if it only conducted.
 :::
 
 You might expect a wider gap to do better still. Up to about \qty{15}{mm} it does. In a wider gap the air begins to circulate, up along the warm pane and down along the cold one, and carries heat across. Still air \qty{15}{mm} thick would count as $0.015/0.0263 = \qty{0.57}{m^2.K/W}$, over three times the value of the standard. Most of the rest of the heat crosses as radiation, from pane to pane. So the makers of windows coat one pane with a thin film of metal that hardly radiates.
@@ -116,7 +116,13 @@ to the wall. Its total rises to \qty{0.3884}{K/W}, and its loss falls to $20/0.3
 *Check.* The glass wool is less than half as thick as the brick, but its resistance is more than eight times larger. The wall comes first here. If the wall already had its glass wool, the window would have 82 percent of the loss, and it would come first.
 :::
 
-The same sums give the colours of @fig:htr-opening. The outer face of the wall is warmer than the night by the flux density times \qty{0.04}{m^2.K/W}. That is \qty{1.7}{K} for the bare brick, \qty{0.3}{K} for the insulated wall and \qty{4.6}{K} for the single pane. In summer the arrows turn round. An air-conditioned room at \qty{26}{°C} under a roof at \qty{50}{°C} gains heat through the same layers, and the same glass wool keeps it out.
+@fig:htr-wall shows where the \qty{20}{K} are spent. In the bare wall the brick takes most of them, and its inner face is at only \qty{14.5}{°C}. Behind the glass wool the brick is warm right through, and somebody who sits beside this wall no longer feels a chill from it. The figure also corrects a common guess, that each further centimetre saves the same amount. Going from no glass wool to \qty{10}{cm} takes away 85 percent of the loss. Another \qty{10}{cm} takes away only 7 percent more, since it is added to a resistance that is large already.
+
+::: figure fig:htr-wall {fig=t1-05-wall width=1 interactive=htr-wall}
+The temperature from the room to the night through the wall of @ex:htr-room-wall, (a) bare and (b) with glass wool on the outside. The layers of air at the faces are drawn thicker than they are. In the moving figure you choose the thickness of the brick and of the glass wool, and the temperature outdoors.
+:::
+
+The same sums give the colours of @fig:htr-opening. The outer face of the wall is warmer than the night by the flux density times \qty{0.04}{m^2.K/W}. That is \qty{1.7}{K} for the bare brick, \qty{0.3}{K} for the insulated wall, \qty{4.6}{K} for the single pane and \qty{2.3}{K} for the double one. In summer the arrows turn round. An air-conditioned room at \qty{26}{°C} under a roof at \qty{50}{°C} gains heat through the same layers, and the same glass wool keeps it out.
 
 ::: check chk:htr-conduction
 1. The heat flow through a board is \qty{12}{W}. What does it become if the board is twice as thick, and what if instead it has twice the area?

@@ -1,7 +1,7 @@
-"""T1, Chapter 5, fig:htr-conductivity. The thermal conductivity of 15 materials near room temperature, one row each.
+"""T1, Chapter 5, fig:htr-conductivity. The thermal conductivity of 14 materials near room temperature, one row each.
 
 The values, in W/(m K), are from Appendix A of Bergman and co-authors (2011): air 0.0263, polystyrene foam 0.027,
-glass wool 0.038, cork 0.039, oak across the grain 0.17, plasterboard 0.17, water 0.613, brick 0.72, concrete and glass
+glass wool 0.038, cork 0.039, oak across the grain 0.17, water 0.613, brick 0.72, concrete and glass
 1.4, ice 1.88, stainless steel 14.9, plain carbon steel 60.5, aluminium 237, copper 401, diamond 2300. Asserted: copper
 over air is 15000, water over air 23.
 """

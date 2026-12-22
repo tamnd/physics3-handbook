@@ -8,8 +8,8 @@ Take the two spoons out of the drawer again. A thermometer pressed against each 
 
 Your fingertip is at about \qty{33}{°C} when it touches a body at \qty{20}{°C}. At the surface of contact the two sides at once share one temperature, the *contact temperature* $T_\mathrm{c}$. It lies between the two. Heat leaves the finger and enters the spoon, and at first only a thin layer on each side takes part. In the finger a layer below $T_1$ grows inward, and in the spoon a layer above $T_2$ grows outward (@fig:htr-contact).
 
-::: figure fig:htr-contact {fig=t1-05-contact width=1}
-The temperature across the surface of contact, a tenth of a second, one second and three seconds after a finger at \qty{33}{°C} touches a thick body at \qty{20}{°C}. (a) Stainless steel. (b) Oak. The skin lies to the left of the surface, and the contact temperature is marked.
+::: figure fig:htr-contact {fig=t1-05-contact width=1 interactive=htr-contact}
+The temperature across the surface of contact, a tenth of a second, one second and three seconds after a finger at \qty{33}{°C} touches a thick body at \qty{20}{°C}. (a) Stainless steel. (b) Oak. The skin lies to the left of the surface, and the contact temperature is marked. In the moving figure you choose the two materials and their temperatures.
 :::
 
 Two properties of a material decide how eagerly it takes up heat. One is its conductivity $k$, which carries the heat away from the surface. The other is the heat needed to warm a cubic metre by one kelvin, $\rho c$, with the density $\rho$ and the specific heat capacity $c$. A body that stores much heat in little space warms slowly, so its surface stays near its old temperature.
@@ -57,8 +57,8 @@ There is the answer to the drawer. The hand compares two temperatures of its own
 
 @fig:htr-contact-curve shows the contact temperature for a finger on any material at \qty{20}{°C}. Foam and cork leave the skin almost at its own temperature, so they feel neutral, even a little warm. Brick and glass lie in the middle. For the metals the curve flattens out near \qty{20}{°C}. Copper takes up heat five times as fast as stainless steel, but a finger can hardly tell the two apart, since both bring it within \qty{2}{K} of their own temperature.
 
-::: figure fig:htr-contact-curve {fig=t1-05-contact-curve width=0.85 interactive=htr-contact}
-The contact temperature of a finger at \qty{33}{°C} with a thick body at \qty{20}{°C}, against the effusivity $b$ of the body on a logarithmic axis, after @eq:htr-contact. The dots are materials [@bergman2011]. In the moving figure you choose the two materials and their temperatures.
+::: figure fig:htr-contact-curve {fig=t1-05-contact-curve width=0.85}
+The contact temperature of a finger at \qty{33}{°C} with a thick body at \qty{20}{°C}, against the effusivity $b$ of the body on a logarithmic axis, after @eq:htr-contact. The dots are materials [@bergman2011].
 :::
 
 The same formula works for hot bodies. On a day when everything in the garden is at \qty{33}{°C}, the metal chair and the wooden bench feel alike, because no heat flows either way. In stronger sun the metal feels hotter than the wood. In a sauna at \qty{90}{°C} you can sit on the wooden bench, but the head of a nail in it burns you. So metal is not cold by nature. It brings your skin nearer to its own temperature, whatever that is.
