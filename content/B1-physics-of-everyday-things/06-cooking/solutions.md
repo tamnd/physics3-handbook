@@ -14,7 +14,7 @@ title: Solutions
 
 ::: answer chk:cok-heat-flow
 1. By @eq:cok-flux, $T_1 - T_2 = qd/k = \qty{5.0e4}{W/m^2} \times \qty{0.0020}{m}/\qty{401}{W/(m K)} = \qty{0.25}{K}$.
-2. Air conducts 23 times worse than water. A crust full of air has a small $k$, so for the same difference of temperature it lets a small flux through, and the inside warms slowly.
+2. Air conducts 23 times worse than water. A crust full of air has a small $k$. For the same difference of temperature it lets a small flux through, and the inside warms slowly.
 3. $c_p = 0.79 \times \qty{4184}{J/(kg K)} + 0.21 \times \qty{1700}{J/(kg K)} = \qty{3660}{J/(kg K)}$.
 :::
 
@@ -53,7 +53,7 @@ title: Solutions
 
 (b) $\Delta T_1 = \qty{6.37e4}{W/m^2} \times \qty{0.0040}{m}/\qty{237}{W/(m K)} = \qty{1.08}{K}$ and $\Delta T_2 = \qty{6.37e4}{W/m^2} \times \qty{0.0030}{m}/\qty{14.9}{W/(m K)} = \qty{12.8}{K}$. The sum is $\qty{13.9}{K}$. The steel takes most of it, although it is the thinner layer.
 
-(c) A flame heats only a ring under the pan. Heat in the aluminium also flows sideways, and the large $k$ lets it spread from the ring to the whole bottom with a small difference of temperature. The food then sees an even bottom with no hot ring.
+(c) A flame heats only a ring under the pan. Heat in the aluminium also flows sideways. The large $k$ lets it spread from the ring to the whole bottom with a small difference of temperature. The food then sees an even bottom with no hot ring.
 :::
 
 ::: answer exr:cok-kettle
@@ -77,7 +77,7 @@ title: Solutions
 
 (b) By @eq:cok-heat with $\Delta T = \qty{70}{K}$, $Q = \qty{0.25}{kg} \times \qty{3662}{J/(kg K)} \times \qty{70}{K} = \qty{64.1}{kJ}$ for the potato and $Q = \qty{0.25}{kg} \times \qty{3513}{J/(kg K)} \times \qty{70}{K} = \qty{61.5}{kJ}$ for the chicken.
 
-(c) Not by itself. An oven supplies either energy in well under a minute. The time is set by how fast heat moves from the surface to the centre, which depends on the size and the diffusivity, as @sec:cok-heat-flow ends by saying.
+(c) Not by itself. An oven supplies either energy in well under a minute. The time is set by how fast heat moves from the surface to the centre. That speed depends on the size and the diffusivity (@sec:cok-diffusion).
 :::
 
 ::: answer exr:cok-beef-d
@@ -147,7 +147,7 @@ title: Solutions
 ::: solution exr:cok-ostrich-egg
 (a) The mass ratio is $1400/60 = 23.3$, and $23.3^{2/3} = 8.17$. So $t = \qty{16.93}{min} \times 8.17 = \qty{138}{min}$, about $\qty{2.3}{h}$.
 
-(b) The radius of the model ostrich egg is $\qty{2.43}{cm} \times 23.3^{1/3} = \qty{6.9}{cm}$. The shell is a layer that the heat must also cross. If it passed heat about as well as the egg, it would be like an egg $\qty{2}{mm}$ larger in radius, and the time would grow by $(7.1/6.9)^2 = 1.06$. So the model time is too short, by a few percent.
+(b) The radius of the model ostrich egg is $\qty{2.43}{cm} \times 23.3^{1/3} = \qty{6.9}{cm}$. The shell is a layer that the heat must also cross. If it passed heat about as well as the egg, it would act like an egg $\qty{2}{mm}$ larger in radius. The time would then grow by $(7.1/6.9)^2 = 1.06$. So the model time is too short, by a few percent.
 :::
 
 ::: answer exr:cok-pressure-cooker
@@ -159,7 +159,7 @@ title: Solutions
 
 (b) The cooker saves $\qty{4.4}{min}$ against sea level, while Fansipan costs $\qty{7.2}{min}$.
 
-(c) The logarithm grows without limit as $T_\mathrm{w}$ comes down to $T_\mathrm{c} = \qty{85}{°C}$. At $\qty{89.5}{°C}$ the water is only $\qty{4.5}{K}$ above the target, and a small change of $T_\mathrm{w}$ changes the logarithm a lot. Far above the target, at $\qty{120}{°C}$, the same change of $T_\mathrm{w}$ changes the logarithm much less.
+(c) The logarithm grows without limit as $T_\mathrm{w}$ comes down to $T_\mathrm{c} = \qty{85}{°C}$. At $\qty{89.5}{°C}$ the water is only $\qty{4.5}{K}$ above the target, and a small change of $T_\mathrm{w}$ changes the logarithm by much. Far above the target, at $\qty{120}{°C}$, the same change of $T_\mathrm{w}$ changes the logarithm much less.
 :::
 
 ::: answer exr:cok-sphere-mode

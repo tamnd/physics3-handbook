@@ -10,7 +10,7 @@ Heat flows from hot to cold. Through a solid it flows by **conduction**: fast at
 
 Take the flat bottom of a pan, of thickness $d$ (@fig:cok-pan). The hob keeps its lower face at $T_1$, and the food keeps its upper face at $T_2$. In a steady state no heat is stored in the wall, so the same flux crosses every layer. Then the temperature falls along a straight line through the wall, the gradient is $(T_1 - T_2)/d$, and the flux is
 $$ q = k\,\frac{T_1 - T_2}{d} . $$ {#eq:cok-flux}
-This holds for a steady flow through a flat wall with a constant $k$, when the wall is thin compared with its width, so that the heat runs straight across.
+This holds for a steady flow through a flat wall with a constant $k$. The wall must also be thin compared with its width, so that the heat runs straight across.
 
 ::: figure fig:cok-pan {fig=b1-06-pan width=0.8}
 The bottom of a pan in a section, with the hob below and the food above. The lower face is at $T_1$ and the upper face at $T_2$. The flux $q$ crosses the wall of thickness $d$, and the temperature in the wall falls along a straight line, shown on the right.
@@ -26,14 +26,14 @@ $$ q = \qty{14.9}{W/(m K)} \times \frac{\qty{20}{K}}{\qty{0.0030}{m}} = \qty{9.9
 The circle has the area $\pi \times (\qty{0.10}{m})^2 = \qty{0.0314}{m^2}$, so the hob gives $q = \qty{2000}{W}/\qty{0.0314}{m^2} = \qty{6.37e4}{W/m^2}$. By @eq:cok-flux the difference is
 $$ T_1 - T_2 = \frac{qd}{k} = \frac{\qty{6.37e4}{W/m^2} \times \qty{0.0030}{m}}{\qty{14.9}{W/(m K)}} = \qty{12.8}{K} . $$
 
-*Check.* The units give $\unit{W/m^2}$ and $\unit{K}$. A difference of $\qty{12.8}{K}$ is less than the $\qty{20}{K}$ of the first part, and the flux of the hob is less too, as it must be. Aluminium has $k = \qty{237}{W/(m K)}$, so the same bottom of aluminium needs only $\qty{0.81}{K}$. That is one reason why good pans have a layer of aluminium or copper: the heat spreads sideways before it reaches the food, and the hot spots over the flame even out.
+*Check.* The units give $\unit{W/m^2}$ and $\unit{K}$. A difference of $\qty{12.8}{K}$ is less than the $\qty{20}{K}$ of the first part, since the flux of the hob is less too. Aluminium has $k = \qty{237}{W/(m K)}$, so the same bottom of aluminium needs only $\qty{0.81}{K}$. That is one reason why good pans have a layer of aluminium or copper. In such a layer the heat spreads sideways before it reaches the food, and the hot spots over the flame even out.
 :::
 
 So the pan wall is not what slows cooking. A metal wall of a few millimetres carries the full power of a hob with a few kelvin across it. The slow step comes later, inside the food.
 
 ## Conductors and insulators in the kitchen
 
-The conductivity of kitchen materials spans four powers of ten (@fig:cok-conductivity). Copper and aluminium conduct best. Steel is a few times worse, and stainless steel is worse again, because its added chromium and nickel scatter the electrons that carry heat in a metal. Glass, ice and water lie near $\qty{1}{W/(m K)}$. Wood and air are insulators.
+The conductivity of kitchen materials spans four powers of ten (@fig:cok-conductivity). Copper and aluminium conduct best. Steel is a few times worse, and stainless steel is worse again. Its added chromium and nickel scatter the electrons that carry heat in a metal. Glass, ice and water lie near $\qty{1}{W/(m K)}$. Wood and air are insulators.
 
 ::: figure fig:cok-conductivity {fig=b1-06-conductivity width=0.85}
 The thermal conductivity of ten kitchen materials, on a logarithmic axis. Values near room temperature: water at $\qty{20}{°C}$ from the NIST WebBook, ice at $\qty{0}{°C}$, the rest near $\qty{300}{K}$ [@bergman2011; @lemmon2026]. Food sits near water, and the metals are hundreds of times better.

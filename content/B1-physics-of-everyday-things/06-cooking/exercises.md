@@ -36,8 +36,8 @@ Lean beef has $k = \qty{0.45}{W/(m K)}$, $\rho = \qty{1050}{kg/m^3}$ and $c_p = 
 A steak $\qty{1.0}{cm}$ thick goes from the fridge at $\qty{5}{°C}$ into a water bath at $\qty{60}{°C}$. (a) Use @eq:cok-slab-time to find when its centre reaches $\qty{55}{°C}$. (b) Check your answer with the square law and @ex:cok-steak. (c) Is the first term of @eq:cok-slab-series enough at this time?
 :::
 
-::: exercise exr:cok-frying (How deep does frying reach?) {level=2 kind=computation}
-A thick piece of meat lies in a hot pan, and its lower face is held at a fixed temperature, a model of frying. Use @eq:cok-erf with $D = \qty{1.4e-7}{m^2/s}$. (a) How deep has half of the step reached after $\qty{2}{min}$? (b) How long does half of the step take to reach a depth of $\qty{10}{mm}$? (c) Why does a cook turn a thick steak, and why does a thick steak need a second way of heating, such as an oven?
+::: exercise exr:cok-frying (How far does frying reach?) {level=2 kind=computation}
+A thick piece of meat lies in a hot pan, and its lower face is held at a fixed temperature, a model of frying. Use @eq:cok-erf with $D = \qty{1.4e-7}{m^2/s}$. (a) To what depth has half of the step reached after $\qty{2}{min}$? (b) How long does half of the step take to reach a depth of $\qty{10}{mm}$? (c) Why does a cook turn a thick steak, and why does a thick steak need a second way of heating, such as an oven?
 :::
 
 ::: exercise exr:cok-turkey-predict (A turkey outside the table) {level=2 kind=data}

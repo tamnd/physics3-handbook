@@ -2,7 +2,7 @@
 title: The diffusion time
 ---
 
-The heat that crosses the surface of a steak does not reach the centre at once. It warms the outer layer first, and that layer passes part of it on. In this section we follow this slow spread with an energy balance. It gives an equation for the temperature inside food, a single number for each material, and a time that grows as the square of the size.
+The heat that crosses the surface of a steak does not reach the centre at once. It warms the outer layer first, and that layer passes part of it on. In this section we follow this slow spread with an energy balance. It gives an equation for the temperature inside food and a single number for each material. It also gives a time that grows as the square of the size.
 
 ## The energy balance of a thin slab
 
@@ -22,7 +22,7 @@ $$ \frac{\partial T}{\partial t} = D\,\frac{\partial^2 T}{\partial x^2} , $$ {#e
 $$ D = \frac{k}{\rho c_p} . $$ {#eq:cok-diffusivity}
 :::
 
-@eq:cok-heat-equation is the **heat equation** in one dimension. It says that a layer warms when its neighbours are on average warmer than it is, which is when the curve of $T$ against $x$ bends upward. The number $D$ is the **thermal diffusivity**. Its unit is $\unit{W/(m K)}$ over $\unit{kg/m^3}$ times $\unit{J/(kg K)}$, which is $\unit{m^2/s}$. The equation holds when $k$, $\rho$ and $c_p$ do not change with the temperature or the place, when no heat is made inside the food, and when nothing flows. In a soup the liquid moves and carries the heat, and the equation of a solid does not apply.
+@eq:cok-heat-equation is the **heat equation** in one dimension. It says that a layer warms when its neighbours are on average warmer than it is. Then the curve of $T$ against $x$ bends upward. The number $D$ is the **thermal diffusivity**. Its unit is $\unit{W/(m K)}$ over $\unit{kg/m^3}$ times $\unit{J/(kg K)}$, which is $\unit{m^2/s}$. The equation holds when $k$, $\rho$ and $c_p$ do not change with the temperature or the place. It also needs that no heat is made inside the food and that nothing flows. In a soup the liquid moves and carries the heat, and the equation of a solid does not apply.
 
 A material with a large $D$ passes heat on fast and needs little to warm. A large $k$ makes $D$ large, and a large $\rho c_p$, the heat capacity of a unit volume, makes it small.
 
@@ -44,7 +44,7 @@ The heat equation holds only one number of the material, $D$, in $\unit{m^2/s}$.
 $$ t \sim \frac{L^2}{D} . $$ {#eq:cok-diffusion-time}
 We call $L^2/D$ the **diffusion time**. F1 met this law as an estimate of the time to cool a body (@eq:scl-cooling). For a steak of $\qty{2}{cm}$ with $D = \qty{1.4e-7}{m^2/s}$, $L^2/D = \qty{2860}{s}$, near an hour. The true time is a part of this, which the next subsection finds.
 
-The units only say that a pure number is missing. A change of scale shows the law in the equation itself. Suppose that $T(x, t)$ solves @eq:cok-heat-equation. Make a new temperature field $T_s(x, t) = T(x/s, t/s^2)$ with a number $s > 0$. It describes the same heating on a body $s$ times as thick, watched $s^2$ times as slowly. By the chain rule, each derivative in $t$ brings a factor $1/s^2$, and each derivative in $x$ brings $1/s$. So both sides of @eq:cok-heat-equation get the same factor $1/s^2$, and $T_s$ solves it too. A slab twice as thick, from the same start with the same faces, passes through the same temperatures, but four times as slowly. This is the answer to the first question of the Predict box: if a small egg takes 5 minutes, an egg twice as wide takes 20.
+The units only say that a pure number is missing. A change of scale shows the law in the equation itself. Suppose that $T(x, t)$ solves @eq:cok-heat-equation. Make a new temperature field $T_s(x, t) = T(x/s, t/s^2)$ with a number $s > 0$. It describes the same heating on a body $s$ times as thick, watched $s^2$ times as slowly. By the chain rule, each derivative in $t$ brings a factor $1/s^2$, and each derivative in $x$ brings $1/s$. So both sides of @eq:cok-heat-equation get the same factor $1/s^2$, and $T_s$ solves it too. A slab twice as thick, from the same start with the same faces, passes through the same temperatures, but four times as slowly. This answers the first question of the Predict box. If a small egg takes 5 minutes, an egg twice as wide takes 20.
 
 ## A slab heated from both faces
 
@@ -74,19 +74,19 @@ about $\qty{12.7}{min}$. The thick steak has twice $L$, so by the square law it 
 
 ## A step at the surface
 
-Early on, the centre of a thick piece has not yet felt the heat. The heated layer near each face then does not know how thick the piece is. So we can treat the food as a half space, a body that fills $x > 0$, at $T_0$ until its face $x = 0$ is held at $T_\mathrm{s}$ from $t = 0$. With $\theta$ as before, the solution of @eq:cok-heat-equation is
+Early on, the centre of a thick piece has not yet felt the heat. The heated layer near each face then does not know how thick the piece is. So we can treat the food as a half space, a body that fills $x > 0$. It is at $T_0$ until its face $x = 0$ is held at $T_\mathrm{s}$ from $t = 0$. With $\theta$ as before, the solution of @eq:cok-heat-equation is
 $$ \theta = \operatorname{erf}\frac{x}{2\sqrt{Dt}} , $$ {#eq:cok-erf}
-where $\operatorname{erf}$ is the error function, $\operatorname{erf} z = (2/\sqrt{\pi})\int_0^z e^{-u^2}\,\mathrm{d}u$. It rises from 0 at $z = 0$ to near 1 above $z = 2$. We state @eq:cok-erf without proof (math3:N9). The change of scale of the last subsection explains its form: a solution of a problem with no length of its own can depend on $x$ and $t$ only through $x/\sqrt{Dt}$.
+where $\operatorname{erf}$ is the error function, $\operatorname{erf} z = (2/\sqrt{\pi})\int_0^z e^{-u^2}\,\mathrm{d}u$. It rises from 0 at $z = 0$ to near 1 above $z = 2$. We state @eq:cok-erf without proof (math3:N9). The change of scale of the square law explains its form. A problem with no length of its own has a solution that depends on $x$ and $t$ only through $x/\sqrt{Dt}$.
 
 ::: figure fig:cok-collapse {fig=b1-06-collapse width=1}
 (a) The temperature near a face held at $T_\mathrm{s}$ from $t = 0$, at five times from $\qty{1}{min}$ to $\qty{60}{min}$, from @eq:cok-erf with $D = \qty{1.4e-7}{m^2/s}$. (b) The same values, as dots, against $x/\sqrt{Dt}$ fall onto one curve.
 :::
 
-@fig:cok-collapse shows the result. Half of the step has arrived where $\operatorname{erf} z = 0.5$, at $z = 0.477$, so at the depth $x = 0.954\sqrt{Dt}$. With $D = \qty{1.4e-7}{m^2/s}$, this depth is $\qty{2.8}{mm}$ after a minute, $\qty{8.7}{mm}$ after ten minutes and $\qty{21}{mm}$ after an hour. To go three times as deep the heat needs nine times as long. That is why a thin slice fries in a minute while a roast needs hours.
+@fig:cok-collapse shows the result. Half of the step has arrived where $\operatorname{erf} z = 0.5$, at $z = 0.477$, so at the depth $x = 0.954\sqrt{Dt}$. With $D = \qty{1.4e-7}{m^2/s}$, this depth is $\qty{2.8}{mm}$ after a minute, $\qty{8.7}{mm}$ after ten minutes and $\qty{21}{mm}$ after an hour. To go three times as far in, the heat needs nine times as long. That is why a thin slice fries in a minute while a roast needs hours.
 
 ## The turkey data
 
-Is the square law true of real cooking? The data set `usda-roasting` holds the roasting times of whole turkeys at $\qty{163}{°C}$ ($\qty{325}{°F}$), as a food safety leaflet of the US Department of Agriculture gives them [@usda2019turkey]. Each row gives a range of mass and a range of time, and we use the middle of each.
+Is the square law true of real cooking? The data set `usda-roasting` holds the roasting times of whole turkeys at $\qty{163}{°C}$ ($\qty{325}{°F}$). They come from a food safety leaflet of the US Department of Agriculture [@usda2019turkey]. Each row gives a range of mass and a range of time, and we use the middle of each.
 
 A turkey is not a slab, but turkeys of different sizes have about the same shape. For similar shapes the mass grows as $L^3$, so $L \propto m^{1/3}$, and the square law becomes
 $$ t \propto L^2 \propto m^{2/3} . $$ {#eq:cok-mass-law}

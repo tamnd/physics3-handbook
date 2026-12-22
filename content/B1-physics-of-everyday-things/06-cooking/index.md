@@ -10,14 +10,15 @@ Put an egg from the fridge into boiling water and take it out after three minute
 
 So the question of this chapter is a question of size. If a small egg takes five minutes to boil, how long does an egg twice as wide take? Most people guess ten minutes. The answer is closer to twenty, and the reason is the same for a steak, a roast and a turkey. Heat moves into food by conduction, one small step at a time. The time it needs grows as the square of the distance.
 
-First we describe the flow of heat through a pan and into food with the thermal conductivity, and we find how much energy food takes to warm. Then we write the energy balance of a thin slab and get the heat equation. From it comes the diffusion time $L^2/D$ and the square law, which we test on the roasting times of turkeys. Next we treat the egg as a sphere and find the time to set its centre, at sea level and on a mountain. Part B of the chapter brings in the surface of the food, the microwave oven and a lab with eggs and chocolate.
+First we describe the flow of heat through a pan and into food with the thermal conductivity. We also find how much energy food takes to warm. Then we write the energy balance of a thin slab and get the heat equation. From it comes the diffusion time $L^2/D$ and the square law, which we test on the roasting times of turkeys. Next we treat the egg as a sphere and find the time to set its centre, at sea level and on a mountain. Part B of the chapter brings in the surface of the food, the microwave oven and a lab with eggs and chocolate.
 
 ## Goals
 
 After this chapter you can:
 
-- describe heat flow by conduction with the thermal conductivity, find the heat flux through a pan, and find the energy to warm a piece of food from its heat capacity;
-- get the heat equation from the energy balance of a slab, combine $k$, $\rho$ and $c_p$ into the thermal diffusivity, and explain from the units and from a change of scale why the cooking time grows as the square of the size;
+- describe conduction with the thermal conductivity, find the heat flux through a pan, and find the energy to warm food from its heat capacity;
+- get the heat equation from the energy balance of a slab, and combine $k$, $\rho$ and $c_p$ into the thermal diffusivity;
+- explain from the units and from a change of scale why the cooking time grows as the square of the size;
 - compute the time to cook the centre of an egg from the first term of the series for a sphere, and state its conditions;
 - use the boiling point of water at a height to find how much longer an egg takes on a mountain.
 
