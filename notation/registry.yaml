@@ -251,6 +251,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the volume of a gas
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the volume of a body'
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -433,6 +436,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance of the object from the hole'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'a diameter'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -499,6 +505,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: a point of the plane of the values, $w = u + iv$
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the work of one push of each kilogram of muscle'
   - latex: 't'
     meaning: time
     volume: E1
@@ -512,6 +521,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the delay that a wave would give
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the thickness of a beam'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -749,6 +761,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the wavelength of light in vacuum'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the scale factor, the factor by which every length grows'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -853,6 +868,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the constant in $f = C/(L + \delta)^{2}$'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -896,6 +914,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the RMS noise of a sensor
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the stress'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -951,6 +972,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the size of a body, any one of its lengths'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1127,6 +1151,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the constant for the sex in the formula of the basal rate
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the side of a cube'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1242,6 +1269,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the pressure
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the heat made by each kilogram of a body, as a power'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1741,6 +1771,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the area of the skin
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the area of the surface of a body, or a cross-section'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1808,6 +1841,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the reading of Rubens and Kurlbaum on the scale of their paper
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the modulus of Young'
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -1906,6 +1942,9 @@ symbols:
         meaning: the constant of aberration, v over c
       - scope: B1/03-bounces-and-collisions
         meaning: 'the ratio $I/(mR^2)$'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the thermal diffusivity'
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -1945,6 +1984,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the half-width of a peak time set by the noise
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the extra length of a beam from its clamp'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -2106,6 +2148,9 @@ symbols:
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the output quantity of a measurement model'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'a quantity that changes with the size of a body'
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -2183,6 +2228,9 @@ symbols:
         meaning: the side of a square
       - scope: E1/06-current
         meaning: the mean free path
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the length of the push of the legs'
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -2539,6 +2587,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the ecliptic latitude of a star
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'a number that depends on the shape and on the state'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -2845,6 +2896,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'a scaling exponent'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -2923,6 +2977,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the potential, the real part of $\Phi$
+      # F1 chapter 7, Scaling laws
+      - scope: F1/07-scaling-laws
+        meaning: 'the part of the mass in the jumping muscles'
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -4108,3 +4165,24 @@ symbols:
     macro: 'f^{(n)}'
     meaning: 'the derivative of order $n$'
     volume: F4
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
+  - latex: '\sigma_\text{max}'
+    macro: '\sigma_\text{max}'
+    meaning: 'the strength of a material'
+    volume: F1
+  - latex: 'h_\text{max}'
+    macro: 'h_\text{max}'
+    meaning: 'the largest height of a column'
+    volume: F1
+  - latex: '\Delta T'
+    macro: '\Delta T'
+    meaning: 'the temperature of a body above the air'
+    volume: F1
+  - latex: 't_\text{cool}'
+    macro: 't_\text{cool}'
+    meaning: 'the time to cool or to warm up'
+    volume: F1
+  - latex: 't_\text{push}'
+    macro: 't_\text{push}'
+    meaning: 'the time of the push of a jump'
+    volume: F1

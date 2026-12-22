@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-07-lab-loglog.py in Vietnamese.
+'$L$ (cm)': '$L$ (cm)'
+'$f$ (Hz)': '$f$ (Hz)'
+'fit': 'đường khớp'
+'slope $-2$': 'độ dốc $-2$'
+'simulated readings': 'số đọc mô phỏng'
+'A graph on log axes of the frequency f in hertz, from 50 to 260 up, against the free length L in centimetres, from 4.5 to 11.5 across, with ticks at 5, 6, 7, 8 and 10. Five black dots with short vertical bars fall from about 221 at 5 cm to about 60 at 10 cm and lie on a straight line in the accent marked fit. A dashed grey line marked slope minus 2 passes through the last dot and runs above the other dots, most at 5 cm. The words simulated readings are at the upper right.': 'Đồ thị trên các trục logarit của tần số f tính bằng héc, từ 50 đến 260 theo chiều dọc, theo chiều dài tự do L tính bằng xentimét, từ 4,5 đến 11,5 theo chiều ngang, với các vạch tại 5, 6, 7, 8 và 10. Năm chấm đen với các thanh thẳng đứng ngắn đi xuống từ khoảng 221 tại 5 cm đến khoảng 60 tại 10 cm và nằm trên một đường thẳng màu nhấn ghi đường khớp. Một đường nét đứt màu xám ghi độ dốc trừ 2 đi qua chấm cuối và chạy cao hơn các chấm khác, nhiều nhất tại 5 cm. Dòng chữ số đọc mô phỏng nằm ở góc trên bên phải.'
