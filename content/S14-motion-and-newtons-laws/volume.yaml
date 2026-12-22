@@ -11,15 +11,15 @@ units: SI
 status: draft
 chapters:
   - 01-measuring-motion
-  - 02-velocity
-  - 03-acceleration
-  - 04-free-fall
+  - 02-position-and-velocity
+  - 03-acceleration-on-a-line
+  - 04-falling-bodies
   - 05-two-dimensions
-  - 06-first-law
-  - 07-second-law
-  - 08-third-law
+  - 06-newtons-first-law
+  - 07-newtons-second-law
+  - 08-newtons-third-law
   - 09-weight
   - 10-friction-and-slopes
-  - 11-drag
+  - 11-drag-and-terminal-speed
   - 12-springs-and-materials
   - 13-laws-at-work

@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-02-exr-number-line.py in Vietnamese.
+'east': 'đông'
+'west': 'tây'
+'A horizontal axis x in metres from -5 to 5, with a tick at each metre but numbers only at -5, 0 and 5. A lamp post stands at 0. The word east is at the right end of the axis, next to its arrow, and west at the left end. Three dots on the axis are marked P, Q and R.': 'Một trục nằm ngang x tính bằng mét từ -5 đến 5, có một vạch ở mỗi mét nhưng chỉ có số ở -5, 0 và 5. Một cột đèn đứng ở 0. Chữ đông ở đầu bên phải của trục, cạnh mũi tên, và chữ tây ở đầu bên trái. Ba chấm trên trục ghi P, Q và R.'

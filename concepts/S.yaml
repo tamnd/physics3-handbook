@@ -108,7 +108,7 @@
     vi: hệ quy chiếu
   forms:
     en: [frames of reference]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/01-vel-position
   prerequisites: []
 - id: position-s14
   term:
@@ -116,14 +116,15 @@
     vi: vị trí
   forms:
     en: [positions]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/01-vel-position
   prerequisites: [frame-of-reference-s14]
 - id: position-time-graph
   term:
     en: position-time graph
+    vi: đồ thị vị trí - thời gian
   forms:
     en: [position-time graphs]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/01-vel-position
   prerequisites: [position-s14]
 - id: displacement-s14
   term:
@@ -131,13 +132,13 @@
     vi: độ dịch chuyển
   forms:
     en: [displacements]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/02-vel-displacement
   prerequisites: [position-s14]
 - id: distance-travelled
   term:
     en: distance travelled
     vi: quãng đường đi được
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/02-vel-displacement
   prerequisites: [position-s14]
 - id: average-velocity
   term:
@@ -145,7 +146,7 @@
     vi: vận tốc trung bình
   forms:
     en: [average velocities]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/03-vel-average
   prerequisites: [displacement-s14]
 - id: average-speed
   term:
@@ -153,7 +154,7 @@
     vi: tốc độ trung bình
   forms:
     en: [average speeds]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/03-vel-average
   prerequisites: [distance-travelled]
 - id: velocity-s14
   term:
@@ -161,13 +162,13 @@
     vi: vận tốc
   forms:
     en: [velocities]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/04-vel-instantaneous
   prerequisites: [average-velocity]
 - id: instantaneous-velocity
   term:
     en: instantaneous velocity
     vi: vận tốc tức thời
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/04-vel-instantaneous
   prerequisites: [average-velocity]
 - id: speed-s14
   term:
@@ -175,7 +176,7 @@
     vi: tốc độ
   forms:
     en: [speeds]
-  home: S14/02-velocity
+  home: S14/02-position-and-velocity/04-vel-instantaneous
   prerequisites: [velocity-s14]
 - id: acceleration-s14
   term:
@@ -183,7 +184,7 @@
     vi: gia tốc
   forms:
     en: [accelerations]
-  home: S14/03-acceleration
+  home: S14/03-acceleration-on-a-line
   prerequisites: [velocity-s14]
 - id: velocity-time-graph
   term:
@@ -191,42 +192,42 @@
     vi: đồ thị vận tốc - thời gian
   forms:
     en: [velocity-time graphs]
-  home: S14/03-acceleration
+  home: S14/03-acceleration-on-a-line
   prerequisites: [acceleration-s14]
 - id: constant-acceleration-s14
   term:
     en: constant acceleration
     vi: gia tốc không đổi
-  home: S14/03-acceleration
+  home: S14/03-acceleration-on-a-line
   prerequisites: [acceleration-s14]
 - id: thinking-distance
   term:
     en: thinking distance
-  home: S14/03-acceleration
+  home: S14/03-acceleration-on-a-line
   prerequisites: [velocity-s14]
 - id: braking-distance
   term:
     en: braking distance
-  home: S14/03-acceleration
+  home: S14/03-acceleration-on-a-line
   prerequisites: [constant-acceleration-s14]
 - id: stopping-distance
   term:
     en: stopping distance
   forms:
     en: [stopping distances]
-  home: S14/03-acceleration
+  home: S14/03-acceleration-on-a-line
   prerequisites: [thinking-distance, braking-distance]
 - id: free-fall-s14
   term:
     en: free fall
     vi: rơi tự do
-  home: S14/04-free-fall
+  home: S14/04-falling-bodies
   prerequisites: [acceleration-s14]
 - id: acceleration-of-free-fall
   term:
     en: acceleration of free fall
     vi: gia tốc rơi tự do
-  home: S14/04-free-fall
+  home: S14/04-falling-bodies
   prerequisites: [free-fall-s14]
 - id: scalar
   term:
@@ -281,30 +282,30 @@
     vi: lực
   forms:
     en: [forces]
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: []
 - id: net-force-s14
   term:
     en: net force
     vi: hợp lực
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: [force-s14]
 - id: balanced-forces
   term:
     en: balanced forces
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: [net-force-s14]
 - id: inertia-s14
   term:
     en: inertia
     vi: quán tính
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: [velocity-s14]
 - id: newtons-first-law-s14
   term:
     en: "Newton's first law"
     vi: định luật 1 Newton
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: [net-force-s14, velocity-s14]
 - id: inertial-frame-s14
   term:
@@ -312,18 +313,18 @@
     vi: hệ quy chiếu quán tính
   forms:
     en: [inertial frames]
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: [newtons-first-law-s14, frame-of-reference-s14]
 - id: equilibrium
   term:
     en: equilibrium
-  home: S14/06-first-law
+  home: S14/06-newtons-first-law
   prerequisites: [net-force-s14]
 - id: newtons-second-law-s14
   term:
     en: "Newton's second law"
     vi: định luật 2 Newton
-  home: S14/07-second-law
+  home: S14/07-newtons-second-law
   prerequisites: [net-force-s14, acceleration-s14]
 - id: newton-unit-s14
   term:
@@ -331,7 +332,7 @@
     vi: niutơn
   forms:
     en: [newtons]
-  home: S14/07-second-law
+  home: S14/07-newtons-second-law
   prerequisites: [newtons-second-law-s14]
 - id: mass-s14
   term:
@@ -339,7 +340,7 @@
     vi: khối lượng
   forms:
     en: [masses]
-  home: S14/07-second-law
+  home: S14/07-newtons-second-law
   prerequisites: [newtons-second-law-s14, inertia-s14]
 - id: interaction
   term:
@@ -347,7 +348,7 @@
     vi: tương tác
   forms:
     en: [interactions]
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [force-s14]
 - id: interaction-pair-s14
   term:
@@ -355,13 +356,13 @@
     vi: cặp lực tương tác
   forms:
     en: [interaction pairs]
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [interaction]
 - id: newtons-third-law-s14
   term:
     en: "Newton's third law"
     vi: định luật 3 Newton
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [interaction-pair-s14]
 - id: free-body-diagram-s14
   term:
@@ -369,14 +370,14 @@
     vi: giản đồ lực
   forms:
     en: [free-body diagrams]
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [force-s14]
 - id: system-and-surroundings
   term:
     en: system
   forms:
     en: [systems]
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [free-body-diagram-s14]
 - id: internal-force-s14
   term:
@@ -384,7 +385,7 @@
     vi: nội lực
   forms:
     en: [internal forces]
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [system-and-surroundings, newtons-third-law-s14]
 - id: external-force-s14
   term:
@@ -392,7 +393,7 @@
     vi: ngoại lực
   forms:
     en: [external forces]
-  home: S14/08-third-law
+  home: S14/08-newtons-third-law
   prerequisites: [system-and-surroundings, newtons-third-law-s14]
 - id: weight-s14
   term:
@@ -463,14 +464,14 @@
     vi: lực cản
   forms:
     en: [drag, drag forces]
-  home: S14/11-drag
+  home: S14/11-drag-and-terminal-speed
   prerequisites: [force-s14, velocity-s14]
 - id: drag-factor
   term:
     en: drag factor
   forms:
     en: [drag factors]
-  home: S14/11-drag
+  home: S14/11-drag-and-terminal-speed
   prerequisites: [drag-force-s14]
 - id: terminal-speed-s14
   term:
@@ -478,7 +479,7 @@
     vi: tốc độ giới hạn
   forms:
     en: [terminal speeds]
-  home: S14/11-drag
+  home: S14/11-drag-and-terminal-speed
   prerequisites: [drag-force-s14, weight-s14]
 - id: hookes-law-s14
   term:

@@ -36,55 +36,55 @@ symbols:
     macro: ""
     meaning: position on a straight axis, with a sign
     concept: "position-s14"
-    volume: S14/02-velocity
+    volume: S14/02-position-and-velocity
     local: false
   - latex: \Delta x
     macro: ""
     meaning: displacement on the axis, x_\text{final} - x_\text{initial}
     concept: "displacement-s14"
-    volume: S14/02-velocity
+    volume: S14/02-position-and-velocity
     local: false
   - latex: s
     macro: ""
     meaning: distance travelled along a path, never negative
     concept: "distance-travelled"
-    volume: S14/02-velocity
+    volume: S14/02-position-and-velocity
     local: false
   - latex: v, v_0
     macro: ""
     meaning: velocity on the axis, with a sign, and the initial velocity; the speed is its size
     concept: "velocity-s14"
-    volume: S14/02-velocity
+    volume: S14/02-position-and-velocity
     local: false
   - latex: \bar v
     macro: ""
     meaning: average velocity over an interval
     concept: "average-velocity"
-    volume: S14/02-velocity
+    volume: S14/02-position-and-velocity
     local: false
   - latex: a
     macro: ""
     meaning: acceleration on the axis
     concept: "acceleration-s14"
-    volume: S14/03-acceleration
+    volume: S14/03-acceleration-on-a-line
     local: false
   - latex: g
     macro: ""
     meaning: acceleration of free fall, its size (the entry g of constants.yaml)
     concept: "acceleration-of-free-fall"
-    volume: S14/04-free-fall
+    volume: S14/04-falling-bodies
     local: false
   - latex: y
     macro: ""
     meaning: vertical position, on an axis that points up
     concept: ""
-    volume: S14/04-free-fall
+    volume: S14/04-falling-bodies
     local: false
   - latex: h
     macro: ""
     meaning: height
     concept: ""
-    volume: S14/04-free-fall
+    volume: S14/04-falling-bodies
     local: false
   - latex: \mathbf{v}; v_x, v_y
     macro: ""
@@ -102,25 +102,25 @@ symbols:
     macro: ""
     meaning: force
     concept: "force-s14"
-    volume: S14/06-first-law
+    volume: S14/06-newtons-first-law
     local: false
   - latex: F_\text{net}
     macro: ""
     meaning: net force, the sum of the forces on one body
     concept: "net-force-s14"
-    volume: S14/06-first-law
+    volume: S14/06-newtons-first-law
     local: false
   - latex: m
     macro: ""
     meaning: mass
     concept: "mass-s14"
-    volume: S14/07-second-law
+    volume: S14/07-newtons-second-law
     local: false
   - latex: F_g
     macro: ""
     meaning: weight, the force of gravity, mg; a force, never a mass
     concept: "weight-s14"
-    volume: S14/08-third-law
+    volume: S14/08-newtons-third-law
     local: false
   - latex: F_N
     macro: ""
@@ -168,19 +168,19 @@ symbols:
     macro: ""
     meaning: drag force
     concept: "drag-force-s14"
-    volume: S14/11-drag
+    volume: S14/11-drag-and-terminal-speed
     local: false
   - latex: b
     macro: ""
     meaning: drag factor in F_D = b v^2
     concept: "drag-factor"
-    volume: S14/11-drag
+    volume: S14/11-drag-and-terminal-speed
     local: true
   - latex: v_t
     macro: ""
     meaning: terminal speed
     concept: "terminal-speed-s14"
-    volume: S14/11-drag
+    volume: S14/11-drag-and-terminal-speed
     local: false
   - latex: x
     macro: ""
