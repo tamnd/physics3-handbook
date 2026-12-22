@@ -1,0 +1,12 @@
+key: wang2021
+type: article
+authors: [Meng Wang, W. J. Huang, F. G. Kondev, G. Audi, S. Naimi]
+title: "The AME 2020 atomic mass evaluation (II). Tables, graphs and references"
+journal: Chinese Physics C
+volume: 45
+number: 3
+year: 2021
+pages: "030003"
+doi: 10.1088/1674-1137/abddaf
+open: true
+note: The atomic masses and binding energies of all known nuclides. Q1 Chapter 6 uses the measured ones for the chart of the nuclides and the binding energy per nucleon (the data set ame2020).
