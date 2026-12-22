@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="229.42pt" height="212.14pt" viewBox="0 0 229.42 212.14">
-<!-- figure a1-07-cno from figs/A1/a1-07-cno.py, function cno; no label -->
-<metadata id="m3-figure">{"name": "a1-07-cno", "source": "figs/A1/a1-07-cno.py", "function": "cno", "labels": [], "sha256": "c6d6aca9ad3f02bad202e43543db7b23ac6fd85eec5fc1259c171d0c71ff8599", "alt": "A loop of six circles. Carbon-12 at the top captures a proton and becomes nitrogen-13, which decays to carbon-13 with a positron and a neutrino. Carbon-13 captures a proton and becomes nitrogen-14, which captures another and becomes oxygen-15. Oxygen-15 decays to nitrogen-15, and nitrogen-15 captures a fourth proton and splits into carbon-12 and a helium-4 nucleus. Gamma rays leave at each of the first three captures."}</metadata>
+<!-- figure a1-07-cno from figs/A1/a1-07-cno.py, function cno; fig:str-cno -->
+<metadata id="m3-figure">{"name": "a1-07-cno", "source": "figs/A1/a1-07-cno.py", "function": "cno", "labels": ["fig:str-cno"], "sha256": "c6d6aca9ad3f02bad202e43543db7b23ac6fd85eec5fc1259c171d0c71ff8599", "alt": "A loop of six circles. Carbon-12 at the top captures a proton and becomes nitrogen-13, which decays to carbon-13 with a positron and a neutrino. Carbon-13 captures a proton and becomes nitrogen-14, which captures another and becomes oxygen-15. Oxygen-15 decays to nitrogen-15, and nitrogen-15 captures a fourth proton and splits into carbon-12 and a helium-4 nucleus. Gamma rays leave at each of the first three captures."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

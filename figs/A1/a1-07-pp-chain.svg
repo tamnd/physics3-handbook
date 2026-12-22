@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.69pt" height="180.66pt" viewBox="0 0 368.69 180.66">
-<!-- figure a1-07-pp-chain from figs/A1/a1-07-pp-chain.py, function pp_chain; no label -->
-<metadata id="m3-figure">{"name": "a1-07-pp-chain", "source": "figs/A1/a1-07-pp-chain.py", "function": "pp_chain", "labels": [], "sha256": "0ba1c8511dca71f17d7e21553fc8359a4fd287b75841e27ebbaf498ceb1d1a9d", "alt": "A diagram of the proton-proton chain in three rows. Row one: two protons join into a deuteron of one proton and one neutron, giving out a positron and a neutrino; this happens twice. Row two: the deuteron captures a proton and makes helium-3 with a gamma ray; this also happens twice. Row three: two helium-3 nuclei make one helium-4 nucleus of two protons and two neutrons, and give back two protons."}</metadata>
+<!-- figure a1-07-pp-chain from figs/A1/a1-07-pp-chain.py, function pp_chain; fig:str-pp-chain -->
+<metadata id="m3-figure">{"name": "a1-07-pp-chain", "source": "figs/A1/a1-07-pp-chain.py", "function": "pp_chain", "labels": ["fig:str-pp-chain"], "sha256": "0ba1c8511dca71f17d7e21553fc8359a4fd287b75841e27ebbaf498ceb1d1a9d", "alt": "A diagram of the proton-proton chain in three rows. Row one: two protons join into a deuteron of one proton and one neutron, giving out a positron and a neutrino; this happens twice. Row two: the deuteron captures a proton and makes helium-3 with a gamma ray; this also happens twice. Row three: two helium-3 nuclei make one helium-4 nucleus of two protons and two neutrons, and give back two protons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

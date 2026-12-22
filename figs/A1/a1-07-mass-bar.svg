@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.15pt" height="97.39pt" viewBox="0 0 299.15 97.39">
-<!-- figure a1-07-mass-bar from figs/A1/a1-07-mass-bar.py, function mass_bar; no label -->
-<metadata id="m3-figure">{"name": "a1-07-mass-bar", "source": "figs/A1/a1-07-mass-bar.py", "function": "mass_bar", "labels": [], "sha256": "a98fe11468d0a9d31ffb4a4789ea7bd42235c59e6ec75659a0bda98f9073c07f", "alt": "Two horizontal bars of almost the same length: the mass of four protons, 4.0291 atomic mass units, above the mass of one helium-4 nucleus, 4.0015 units. On the left at full scale the two ends line up. On the right the ends from 3.98 to 4.04 units are drawn larger, and the helium bar stops short by 0.0276 units, 0.7 percent."}</metadata>
+<!-- figure a1-07-mass-bar from figs/A1/a1-07-mass-bar.py, function mass_bar; fig:str-mass-bar -->
+<metadata id="m3-figure">{"name": "a1-07-mass-bar", "source": "figs/A1/a1-07-mass-bar.py", "function": "mass_bar", "labels": ["fig:str-mass-bar"], "sha256": "a98fe11468d0a9d31ffb4a4789ea7bd42235c59e6ec75659a0bda98f9073c07f", "alt": "Two horizontal bars of almost the same length: the mass of four protons, 4.0291 atomic mass units, above the mass of one helium-4 nucleus, 4.0015 units. On the left at full scale the two ends line up. On the right the ends from 3.98 to 4.04 units are drawn larger, and the helium bar stops short by 0.0276 units, 0.7 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

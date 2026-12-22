@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.35pt" height="182.67pt" viewBox="0 0 232.35 182.67">
-<!-- figure a1-07-random-walk from figs/A1/a1-07-random-walk.py, function random_walk; no label -->
-<metadata id="m3-figure">{"name": "a1-07-random-walk", "source": "figs/A1/a1-07-random-walk.py", "function": "random_walk", "labels": [], "sha256": "2080a9cb061df7a36d93b9617d01ae3f2e1a554c4ab0568d8168e2966204a8f4", "alt": "A tangled path of 400 short steps of the same length, each in a random direction, starting at a dot in the middle. The path wanders back over itself many times and ends close to a dashed circle around the start of radius square root of N times the step, 20 steps. The circle is far smaller than the 400 steps laid end to end."}</metadata>
+<!-- figure a1-07-random-walk from figs/A1/a1-07-random-walk.py, function random_walk; fig:str-random-walk -->
+<metadata id="m3-figure">{"name": "a1-07-random-walk", "source": "figs/A1/a1-07-random-walk.py", "function": "random_walk", "labels": ["fig:str-random-walk"], "sha256": "2080a9cb061df7a36d93b9617d01ae3f2e1a554c4ab0568d8168e2966204a8f4", "alt": "A tangled path of 400 short steps of the same length, each in a random direction, starting at a dot in the middle. The path wanders back over itself many times and ends close to a dashed circle around the start of radius square root of N times the step, 20 steps. The circle is far smaller than the 400 steps laid end to end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
