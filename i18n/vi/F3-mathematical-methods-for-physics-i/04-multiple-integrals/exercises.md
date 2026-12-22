@@ -9,15 +9,15 @@ reviewed_by: ""
 ## Tấm phẳng và tọa độ cực
 
 ::: exercise exr:mul-predict-check {level=1 kind=computation}
-Quay lại bốn vật của @fig:mul-predict, trên con dốc của @ex:mul-rolling-race. (a) Năng lượng cho $Mgd\sin\alpha = \tfrac12 (1 + \beta) M v_\mathrm{cm}^2$ ở cuối dốc. Tìm tốc độ của mỗi vật ở đó. (b) Tìm tốc độ và thời gian của một khối trượt xuống không ma sát. (c) Một ống thép có đường kính trong \qty{45}{mm} và đường kính ngoài \qty{50}{mm}. Tìm hệ số của nó bằng @eq:mul-pipe và thời gian của nó. So sánh với các dự đoán của bạn.
+Quay lại bốn vật của @fig:mul-predict, trên con dốc của @ex:mul-rolling-race. (a) Theo bảo toàn năng lượng, $Mgd\sin\alpha = \tfrac12 (1 + \beta) M v_\mathrm{cm}^2$ ở cuối dốc. Tìm tốc độ của mỗi vật ở đó. (b) Tìm tốc độ và thời gian của một khối trượt xuống không ma sát. (c) Một ống thép có đường kính trong \qty{45}{mm} và đường kính ngoài \qty{50}{mm}. Dùng @eq:mul-pipe tìm hệ số của ống, rồi tìm thời gian lăn của nó. So sánh với các dự đoán của bạn.
 :::
 
 ::: exercise exr:mul-phone-plate {level=1 kind=derivation}
-(a) Chứng tỏ bằng @eq:mul-plate-inertia rằng một tấm đồng chất có các cạnh $a$ và $b$ có $I = M(a^2 + b^2)/12$ đối với trục vuông góc với tấm đi qua tâm của nó. (b) Chứng tỏ rằng các mômen đối với hai trục nằm trong mặt tấm đi qua tâm, song song với các cạnh, cộng lại bằng $I$ này. (c) Một điện thoại gần giống một tấm có $M = \qty{0.19}{kg}$, $a = \qty{147}{mm}$ và $b = \qty{71.5}{mm}$. Tìm ba mômen quán tính của nó. Làm quay nó quanh trục nào là dễ nhất?
+(a) Chứng tỏ bằng @eq:mul-plate-inertia rằng một tấm đồng chất có các cạnh $a$ và $b$ có $I = M(a^2 + b^2)/12$ đối với trục vuông góc với tấm đi qua tâm của nó. (b) Chứng tỏ rằng các mômen đối với hai trục nằm trong mặt tấm đi qua tâm, song song với các cạnh, cộng lại bằng $I$ này. (c) Một điện thoại gần giống một tấm có $M = \qty{0.19}{kg}$, $a = \qty{147}{mm}$ và $b = \qty{71.5}{mm}$. Tìm ba mômen quán tính của nó. Quay điện thoại quanh trục nào là dễ nhất?
 :::
 
 ::: exercise exr:mul-swap-order {level=2 kind=derivation}
-Miền giữa các đường cong $v = u^2$ và $v = u$, với $0 \le u \le 1$, là một hình thấu kính của các số thuần túy (@fig:mul-exr-lens). (a) Tìm diện tích của nó dưới dạng một tích phân lặp theo cả hai thứ tự, với các cận của mỗi thứ tự. (b) Tìm trọng tâm của nó. (c) Tích phân $\int_0^1\int_u^1 e^{v^2}\,\mathrm{d}v\,\mathrm{d}u$ không thể tính theo thứ tự này, vì $e^{v^2}$ không có nguyên hàm dựng từ các hàm phổ thông. Đổi thứ tự, và tính nó.
+Miền giữa các đường cong $v = u^2$ và $v = u$, với $0 \le u \le 1$, là một hình thấu kính của các số thuần túy (@fig:mul-exr-lens). (a) Tìm diện tích của nó dưới dạng một tích phân lặp theo cả hai thứ tự, với các cận của mỗi thứ tự. (b) Tìm trọng tâm của nó. (c) Tích phân $\int_0^1\int_u^1 e^{v^2}\,\mathrm{d}v\,\mathrm{d}u$ không thể tính theo thứ tự này, vì không viết được nguyên hàm của $e^{v^2}$ bằng các hàm phổ thông. Đổi thứ tự, và tính nó.
 :::
 
 ::: figure fig:mul-exr-lens {fig=f3-04-exr-lens width=0.6}
@@ -45,7 +45,7 @@ Một cơ thể dài \qty{1.8}{m} uốn qua xà thành một nửa đường tr�
 :::
 
 ::: exercise exr:mul-hatch {level=2 kind=context}
-Một cửa sập tròn bán kính $a = \qty{0.30}{m}$ đóng một lỗ trên thành thẳng đứng của một bể nước. Tâm của nó ở độ sâu $H = \qty{2.0}{m}$, và nước có $\rho = \qty{1000}{kg/m^3}$. Nước thêm áp suất $\rho g z$ ở độ sâu $z$. (a) Chứng tỏ rằng lực của nước là $F = \rho g H \pi a^2$, như thể toàn bộ cửa sập nằm ở tâm của nó, và tính lực đó. (b) Chứng tỏ rằng lực tác dụng ở độ sâu $H + a^2/(4H)$, gọi là tâm áp lực. (c) Cửa sập có bản lề ở trên và khóa ở dưới. Khóa phải giữ một lực bằng bao nhiêu?
+Một cửa sập tròn bán kính $a = \qty{0.30}{m}$ đóng một lỗ trên thành thẳng đứng của một bể nước. Tâm của nó ở độ sâu $H = \qty{2.0}{m}$, và nước có $\rho = \qty{1000}{kg/m^3}$. Ở độ sâu $z$, nước gây thêm áp suất $\rho g z$. (a) Chứng tỏ rằng lực của nước là $F = \rho g H \pi a^2$, như thể toàn bộ cửa sập nằm ở tâm của nó, và tính lực đó. (b) Chứng tỏ rằng lực tác dụng ở độ sâu $H + a^2/(4H)$, gọi là tâm áp lực. (c) Cửa sập có bản lề ở trên và khóa ở dưới. Khóa phải giữ một lực bằng bao nhiêu?
 :::
 
 ## Khối và tọa độ cầu
@@ -59,11 +59,11 @@ Khối lượng riêng của không khí giảm theo độ cao $z$ như $\rho = 
 :::
 
 ::: exercise exr:mul-gauss-3d {level=2 kind=derivation}
-(a) Tìm $\iiint e^{-(x^2 + y^2 + z^2)/a^2}\,\mathrm{d}V$ trên toàn không gian dưới dạng một tích của ba tích phân, bằng @eq:mul-gauss-value. (b) Tính cùng tích phân đó theo các vỏ cầu, và từ hai kết quả tìm $\int_0^\infty r^2 e^{-r^2/a^2}\,\mathrm{d}r$. (c) Phần nào của tích phân đến từ bên trong quả cầu $r < a$?
+(a) Tìm $\iiint e^{-(x^2 + y^2 + z^2)/a^2}\,\mathrm{d}V$ trên toàn không gian dưới dạng một tích của ba tích phân, bằng @eq:mul-gauss-value. (b) Tính cùng tích phân đó theo các vỏ cầu, và từ hai kết quả tìm $\int_0^\infty r^2 e^{-r^2/a^2}\,\mathrm{d}r$. (c) Phần bên trong quả cầu $r < a$ chiếm bao nhiêu trong tích phân?
 :::
 
 ::: exercise exr:mul-wheel {level=2 kind=context}
-Một bánh xe đạp có một vành \qty{0.45}{kg} ở bán kính \qty{0.30}{m} và một lốp \qty{0.35}{kg} ở \qty{0.33}{m}. Nó có 32 nan hoa, mỗi nan \qty{6.0}{g}, chạy từ \qty{0.02}{m} đến \qty{0.30}{m}, và một moay-ơ \qty{0.30}{kg}, là một hình trụ bán kính \qty{0.025}{m}. Nó lăn trên mặt đất với bán kính \qty{0.34}{m}. (a) Tìm khối lượng, mômen quán tính và hệ số của nó. (b) Chuyển động lăn thêm $\tfrac12 (I/R^2) v_\mathrm{cm}^2$ vào động năng, như thể mỗi bánh xe mang thêm khối lượng $I/R^2$. So sánh khối lượng đó của cả hai bánh với một người đi xe cùng chiếc xe nặng \qty{80}{kg}. (c) Một gam bớt được ở lốp có giá trị hơn một gam bớt được ở khung xe bao nhiêu lần?
+Một bánh xe đạp có một vành \qty{0.45}{kg} ở bán kính \qty{0.30}{m} và một lốp \qty{0.35}{kg} ở \qty{0.33}{m}. Nó có 32 nan hoa, mỗi nan \qty{6.0}{g}, chạy từ \qty{0.02}{m} đến \qty{0.30}{m}, và một moay-ơ \qty{0.30}{kg}, là một hình trụ bán kính \qty{0.025}{m}. Nó lăn trên mặt đất với bán kính \qty{0.34}{m}. (a) Tìm khối lượng, mômen quán tính và hệ số của nó. (b) Chuyển động lăn thêm $\tfrac12 (I/R^2) v_\mathrm{cm}^2$ vào động năng, như thể mỗi bánh xe mang thêm khối lượng $I/R^2$. So sánh khối lượng đó của cả hai bánh với một người đi xe cùng chiếc xe nặng \qty{80}{kg}. (c) Bớt một gam ở lốp có lợi gấp mấy lần bớt một gam ở khung xe?
 :::
 
 ::: exercise exr:mul-rolling-friction {level=2 kind=context}
@@ -103,7 +103,7 @@ Một vỏ cầu mỏng đồng chất khối lượng $M$ và bán kính $R$ h�
 ## Số liệu và tính toán
 
 ::: exercise exr:mul-lab-cm {level=2 kind=data}
-Dùng các số đọc mô phỏng của @lab:mul-cardboard, hoặc số đọc của chính bạn. (a) Từ các lỗ và các dấu, tìm điểm mà các đường 1 và 2 cắt nhau. (b) Tìm trung bình của ba giao điểm và độ bất định chuẩn của nó. (c) Giả sử tấm bìa dày hơn ở bên phải, với khối lượng trên một đơn vị diện tích $\sigma = \sigma_0 (1 + 0{,}05\,x/\ell)$ và $\ell = \qty{24.0}{cm}$. Khối tâm dời đi bao nhiêu? Phép treo có thấy được điều đó không? Phép đếm thì sao? (d) Tại sao một lỗ gần khối tâm là một lựa chọn kém?
+Dùng các số đọc mô phỏng của @lab:mul-cardboard, hoặc số đọc của chính bạn. (a) Từ các lỗ và các dấu, tìm điểm mà các đường 1 và 2 cắt nhau. (b) Tìm trung bình của ba giao điểm và độ bất định chuẩn của nó. (c) Giả sử tấm bìa dày hơn ở bên phải, với khối lượng trên một đơn vị diện tích $\sigma = \sigma_0 (1 + 0{,}05\,x/\ell)$ và $\ell = \qty{24.0}{cm}$. Khối tâm dời đi bao nhiêu? Phép treo có phát hiện được điều đó không? Phép đếm thì sao? (d) Tại sao không nên đục lỗ gần khối tâm?
 :::
 
 ::: exercise exr:mul-prem-shells {level=2 kind=data}

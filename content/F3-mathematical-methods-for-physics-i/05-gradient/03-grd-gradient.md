@@ -2,23 +2,23 @@
 title: The gradient
 ---
 
-Stand at the point P of the round hill of @ex:grd-hill-slopes. The ground falls by 0.133 for each metre to the east and by 0.200 for each metre to the north. Which way is the steepest climb, and how steep is it? The two partial derivatives hold the answer, once you put them together as one vector.
+Stand at the point P of the round hill of @ex:grd-hill-slopes. The ground falls by 0.133 for each metre to the east and by 0.200 for each metre to the north. Which way is the steepest climb, and how steep is it? You need nothing more than these two numbers, once you put them together as one vector.
 
 ## A small step
 
 Take a small step from the point $(x, y)$ to $(x + \mathrm{d}x, y + \mathrm{d}y)$. Over a small step the surface of the field is close to a plane, as the curve of a function of one variable is close to its tangent. The step along $x$ changes $f$ by $(\partial f/\partial x)\,\mathrm{d}x$, and the step along $y$ by $(\partial f/\partial y)\,\mathrm{d}y$. The two changes add:
 $$ \mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\partial y}\,\mathrm{d}y . $$ {#eq:grd-differential}
-This is the first term of the Taylor series of @eq:ser-taylor, with two variables. The right side has the form of a dot product (@eq:vec-dot-components): the step is the vector $\mathrm{d}\mathbf{r} = \mathrm{d}x\,\hat{\mathbf{x}} + \mathrm{d}y\,\hat{\mathbf{y}}$, and the other vector holds the two partial derivatives. That vector is the gradient of $f$, written $\nabla f$ and read "grad f" [@boas2006, Chapter 6]:
+This is the first term of the Taylor series of @eq:ser-taylor, with two variables. The right side has the form of a dot product (@eq:vec-dot-components). One vector is the step, $\mathrm{d}\mathbf{r} = \mathrm{d}x\,\hat{\mathbf{x}} + \mathrm{d}y\,\hat{\mathbf{y}}$. The other holds the two partial derivatives, and it is the gradient of $f$, written $\nabla f$ and read "grad f" [@boas2006, Chapter 6]:
 $$ \nabla f = \frac{\partial f}{\partial x}\,\hat{\mathbf{x}} + \frac{\partial f}{\partial y}\,\hat{\mathbf{y}} + \frac{\partial f}{\partial z}\,\hat{\mathbf{z}} , $$ {#eq:grd-gradient}
 with the third term for a field in space. Then @eq:grd-differential reads
 $$ \mathrm{d}f = \nabla f \cdot \mathrm{d}\mathbf{r} . $$ {#eq:grd-df}
-The change of the field over a small step is the dot product of the gradient with the step. Math 3.0 gives the gradient and its properties in math3:N2, Chapters 4 and 8. The symbol $\nabla$ is called nabla, and it stands for the operation "take the partial derivatives along the axes". It has the unit 1/m. So the gradient of a field has the unit of the field per metre: K/m for a temperature, Pa/m for a pressure, and no unit for a height on a map.
+The change of the field over a small step is the dot product of the gradient with the step. The symbol $\nabla$ is called nabla, and it stands for the operation "take the partial derivatives along the axes". It has the unit 1/m. So the gradient of a field has the unit of the field per metre: K/m for a temperature, Pa/m for a pressure, and no unit for a height on a map. Math 3.0 gives the gradient and its properties in math3:N2, Chapters 4 and 8.
 
 ## The steepest rise
 
 Write the step as a length $\mathrm{d}s$ in the direction of a unit vector $\hat{\mathbf{u}}$, so $\mathrm{d}\mathbf{r} = \hat{\mathbf{u}}\,\mathrm{d}s$. The dot product of @eq:vec-dot then gives
 $$ \mathrm{d}f = \lvert \nabla f \rvert \,\mathrm{d}s\,\cos\theta , $$ {#eq:grd-df-angle}
-where $\theta$ is the angle between the step and the gradient. All steps of one length $\mathrm{d}s$ change the field by an amount that depends only on $\cos\theta$ (@fig:grd-steepest). Three directions stand out:
+where $\theta$ is the angle between the step and the gradient. Now keep the length $\mathrm{d}s$ of the step and turn its direction. The change of the field depends only on $\cos\theta$ (@fig:grd-steepest). Three directions stand out:
 
 - $\theta = 0$: the step along $\nabla f$ gives the largest rise, $\lvert \nabla f \rvert \,\mathrm{d}s$. So the gradient points the way of the steepest rise, and its length is the rate of that rise, the change of the field per metre.
 - $\theta = 180^\circ$: the step against $\nabla f$ gives the largest fall. So $-\nabla f$ points the way of the steepest fall.
@@ -28,13 +28,13 @@ where $\theta$ is the angle between the step and the gradient. All steps of one 
 The gradient $\nabla f$ at a point P, with the contour line through P (solid) and the next lines (dashed). A step $\mathrm{d}\mathbf{r}$ of the length $\mathrm{d}s$ at the angle $\theta$ to $\nabla f$ changes the field by $\lvert \nabla f \rvert \,\mathrm{d}s\,\cos\theta$. The step along the contour line, at $90^\circ$, does not change it.
 :::
 
-The last point gives a rule to draw a gradient on any contour map, with no formula. The arrow crosses the contour line at a right angle, toward the higher values, and it is long where the lines are close together. Where two lines are a distance $\Delta s$ apart and differ by $\Delta f$, the length of the gradient is about $\Delta f/\Delta s$. @fig:grd-gradient-map shows the arrows of $\nabla h$ on the map of a hill.
+So you can draw a gradient on any contour map, with no formula. The arrow crosses the contour line at a right angle, toward the higher values, and it is long where the lines are close together. Where two lines are a distance $\Delta s$ apart and differ by $\Delta f$, the length of the gradient is about $\Delta f/\Delta s$. @fig:grd-gradient-map shows the arrows of $\nabla h$ on the map of a hill.
 
 ::: figure fig:grd-gradient-map {fig=f3-05-gradient-map width=1 interactive=gradient-probe}
 The gradient on a contour map of a hill with two tops. At each marked point the arrow of $\nabla h$ crosses the contour line at a right angle and points uphill. The arrows are long where the lines are close together and short near the tops and on the flat ground, where $\nabla h$ is close to zero.
 :::
 
-Now the questions of @fig:grd-predict have answers. The ground is steepest at A, where the lines are closest, and least steep at C, near the top, where the lines are far apart. Water at A starts straight across the contour line, along $-\nabla h$, the steepest way down. The student is wrong: the slope depends on how fast the height changes, not on the height. At a top the height is largest and the gradient is zero.
+Now the questions of @fig:grd-predict have answers. The ground is steepest at A, where the lines are closest, and least steep at C, near the top, where the lines are far apart. Water at A starts straight across the contour line, along $-\nabla h$, the steepest way down. The student is wrong. The slope depends on how fast the height changes, not on the height: at the top the height is largest and the gradient is zero.
 
 ::: example ex:grd-steepest-climb (The steepest climb on a round hill)
 On the hill of @ex:grd-hill-slopes, at the point P with $x = \qty{200}{m}$ and $y = \qty{300}{m}$, the partial derivatives are $-0.1331$ and $-0.1997$. Find the direction and the slope of the steepest climb.
@@ -50,9 +50,9 @@ and the angle of the slope is $\arctan 0.2400 = 13.50^\circ$. The vector points 
 
 ## Heat flows down the gradient
 
-Heat flows from hot to cold, and in a solid at rest it flows the way that the temperature falls fastest. Fourier wrote this law of heat conduction in 1822 [@fourier1822]: the heat that crosses a unit area each second, the heat flux density $\mathbf{q}$, is
+Hold one end of a metal spoon in hot tea, and the other end soon grows warm. Heat flows from hot to cold, and in a solid at rest it flows the way that the temperature falls fastest. Fourier wrote this law of heat conduction in 1822 [@fourier1822]. The heat that crosses a unit area each second is the heat flux density $\mathbf{q}$, and
 $$ \mathbf{q} = -\lambda \nabla T , $$ {#eq:grd-fourier}
-where $\lambda$ is the thermal conductivity of the material, in W/(m K). The minus sign sends the heat down the gradient, from high $T$ to low $T$. So the heat flows across the isotherms at a right angle, and it flows fastest where the isotherms are close together. In the air of a room, the warm air also rises and carries heat with it, and the flow of heat is larger than @eq:grd-fourier gives. The map of @fig:grd-opening shows the direction of the heat that crosses the air near the table; the way that the air moves is a field of its own.
+where $\lambda$ is the thermal conductivity of the material, in W/(m K). The minus sign sends the heat down the gradient, from high $T$ to low $T$. So the heat flows across the isotherms at a right angle, and it flows fastest where the isotherms are close together. In a room, the warm air also rises and carries heat with it, so more heat flows than @eq:grd-fourier gives. The map of @fig:grd-opening shows the direction of the heat that crosses the air near the table. The motion of the air is a field of its own.
 
 ::: example ex:grd-room-gradient (The flow of heat in a room)
 A long room has a window in the wall at $x = 0$ and a heater at the far end. Its two side walls, at $y = \pm\qty{2.0}{m}$, are cold outer walls. Near the floor the temperature is $T = T_0 + ax - by^2$, with $T_0 = \qty{18.0}{°C}$, $a = \qty{1.2}{K/m}$ and $b = \qty{0.30}{K/m^2}$. Find the gradient of the temperature at the point $x = \qty{2.0}{m}$, $y = \qty{1.0}{m}$, and the direction in which the heat flows there.
@@ -72,7 +72,7 @@ with the length $\sqrt{1.2^2 + 0.60^2}\ \mathrm{K/m} = \qty{1.342}{K/m}$. Its an
 The isotherms of $T = T_0 + ax - by^2$ in the room of @ex:grd-room-gradient, every \qty{0.5}{°C}, with the window at the left. At the point P, the gradient $\nabla T$ points up the temperature, at a right angle to the isotherm, and the heat flows along $-\nabla T$ (accent).
 :::
 
-In a flat wall the isotherms are planes parallel to its faces, and the heat crosses the wall straight. @fig:grd-wall shows the temperature inside a brick wall, a straight line from the warm face to the cold face, and the heat flux, the same at each point of the wall.
+In a flat wall the isotherms are planes parallel to its faces, and the heat goes straight through. @fig:grd-wall shows a brick wall. The temperature falls on a straight line from the warm face to the cold face, and the heat flux is the same at each point of the wall.
 
 ::: example ex:grd-wall (Heat through a wall)
 A brick wall of the thickness $L = \qty{0.25}{m}$ has the thermal conductivity $\lambda = \qty{0.70}{W/(m K)}$. Its inner face is at \qty{18}{°C} and its outer face at \qty{2}{°C}, a difference $\Delta T = \qty{16}{K}$. Find the heat flux density, and the heat that crosses $A = \qty{10}{m^2}$ of the wall each second.
@@ -92,17 +92,17 @@ A brick wall of the thickness $L$, warm on the inside and cold on the outside. (
 
 ## Fall lines
 
-Follow $-\nabla h$ from point to point on a hill, and you trace a fall line, the curve of the steepest way down. It is a field line of $-\nabla h$, and it crosses each contour line at a right angle. Water that trickles over the ground follows the fall lines, and so does a ball that rolls slowly through thick grass, where the friction keeps its speed small. On the round hill the fall lines are straight lines out from the top. On a hill of another shape they curve, as in @fig:grd-fall-lines.
+Pour a little water on a hillside and watch where it trickles. At each point it takes the steepest way down, along $-\nabla h$. Its path is a fall line. It is a field line of $-\nabla h$, and it crosses each contour line at a right angle. A ball that rolls slowly through thick grass, where friction keeps its speed small, follows a fall line too. On the round hill the fall lines are straight lines out from the top. On a hill of another shape they curve, as in @fig:grd-fall-lines.
 
 ::: figure fig:grd-fall-lines {fig=f3-05-fall-lines width=1 interactive=ball-on-hill}
 The fall lines (accent) of a long hill with two tops, from points near the tops. Each line crosses the contour lines at a right angle. The dashed curve is the path of a ball that rolls freely from the marked start of one of the lines. It gains speed, runs past the fall line on the outside of its bend, crosses the low ground between the tops and climbs part of the way up the lower top.
 :::
 
-A ball that rolls freely does not follow a fall line. The slope gives it an acceleration along $-\nabla h$, not a velocity. So the ball gains speed, keeps its direction for a while, and runs wide of the fall line on a bend, as the dashed curve of @fig:grd-fall-lines shows. Only when friction takes away the speed as fast as the slope gives it does the velocity point along $-\nabla h$. This is the same difference as between a field line and a path in @sec:grd-vector-fields.
+A ball that rolls freely does not follow a fall line. The slope gives it an acceleration along $-\nabla h$, not a velocity. So the ball gains speed and runs wide of the fall line on a bend, as the dashed curve of @fig:grd-fall-lines shows. The velocity points along $-\nabla h$ only when friction takes away the speed as fast as the slope gives it. This is the same difference as between a field line and a path in @sec:grd-vector-fields.
 
 ## Gradients in space
 
-In space a field $T(x, y, z)$ has a gradient with three components, and @eq:grd-df holds for a step in any direction. The level surfaces of $T$ take the place of the contour lines, and the gradient crosses each level surface at a right angle. In a room the air near the ceiling is often a few degrees warmer than the air near the floor, so $\partial T/\partial z$ is near \qty{1}{K/m}, and the gradient of the temperature points partly up. The flow of heat by conduction then has a downward part, while the warm air itself rises.
+In space a field $T(x, y, z)$ has a gradient with three components, and @eq:grd-df holds for a step in any direction. The level surfaces of $T$ take the place of the contour lines, and the gradient crosses each level surface at a right angle. In a room the air near the ceiling is often a few degrees warmer than the air near the floor. Then $\partial T/\partial z$ is near \qty{1}{K/m}, and the gradient of the temperature points partly up. The heat that flows by conduction goes partly down, while the warm air itself rises.
 
 ::: check chk:grd-gradient
 1. Find the gradient of $f = x^2 y + 3y$ at the point $(1, 2)$, and its length.
