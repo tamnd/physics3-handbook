@@ -109,27 +109,32 @@
 - id: food-energy
   term:
     en: food energy
-  home: B1/04-the-body-as-an-engine
+    vi: năng lượng thức ăn
+  home: B1/04-the-body-as-an-engine/01-bdy-food-energy
   prerequisites: [energy]
 - id: basal-metabolic-rate
   term:
     en: basal metabolic rate
-  home: B1/04-the-body-as-an-engine
+    vi: tốc độ chuyển hoá cơ bản
+  home: B1/04-the-body-as-an-engine/02-bdy-metabolic-rate
   prerequisites: [power, food-energy]
 - id: metabolic-equivalent
   term:
     en: metabolic equivalent
-  home: B1/04-the-body-as-an-engine
+    vi: đương lượng chuyển hoá
+  home: B1/04-the-body-as-an-engine/02-bdy-metabolic-rate
   prerequisites: [basal-metabolic-rate]
 - id: muscle-efficiency
   term:
     en: muscle efficiency
-  home: B1/04-the-body-as-an-engine
+    vi: hiệu suất của cơ
+  home: B1/04-the-body-as-an-engine/03-bdy-efficiency
   prerequisites: [work, food-energy]
 - id: evaporative-cooling
   term:
     en: evaporative cooling
-  home: B1/04-the-body-as-an-engine
+    vi: làm mát bằng bay hơi
+  home: B1/04-the-body-as-an-engine/04-bdy-keeping-warm
   prerequisites: [heat]
 - id: countersteering
   term:

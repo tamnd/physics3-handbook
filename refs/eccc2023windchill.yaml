@@ -1,0 +1,10 @@
+key: eccc2023windchill
+type: web
+authors: [Environment and Climate Change Canada]
+title: "Technical documentation: Historical Hourly Climate Station Data"
+publisher: Government of Canada
+url: https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services/display-download/technical-documentation-hourly-data.html
+accessed: 2026-12-22
+year: 2023
+open: true
+note: The page that documents the hourly data of Canadian weather stations. It gives the wind chill index W = 13.12 + 0.6215 T - 11.37 V^0.16 + 0.3965 T V^0.16, with T the air temperature in °C and V the wind speed at 10 m in km/h, for T at or below 0 °C and V of at least 5 km/h. A linear form serves for winds above 0 and below 5 km/h. W is on the Celsius scale. With a wind chill of -20 the face feels as cold as on a calm day at -20 °C. Volume B1 Chapter 4 uses it for the wind chill formula.

@@ -4003,6 +4003,31 @@ entries:
     home: B1
     source: Vietnamese sports press
     note: the region of a bat or a racket where a hit feels best and sends the ball well
+  - en: food energy
+    vi: năng lượng thức ăn
+    home: B1
+    source: translation of the English term
+    note: the energy that the body can get from a food, given on a label in kJ and kcal
+  - en: basal metabolic rate
+    vi: tốc độ chuyển hoá cơ bản
+    home: B1
+    source: translation of the English term
+    note: the power of the body at rest, awake, after a night of fast, in a warm room
+  - en: metabolic equivalent
+    vi: đương lượng chuyển hoá
+    home: B1
+    source: translation of the English term
+    note: the MET, the metabolic power of an activity as a multiple of a resting rate
+  - en: muscle efficiency
+    vi: hiệu suất của cơ
+    home: B1
+    source: translation of the English term
+    note: the mechanical work out of the muscles over the energy that they use for it
+  - en: evaporative cooling
+    vi: làm mát bằng bay hơi
+    home: B1
+    source: university textbooks
+    note: the heat taken from the skin by the evaporation of sweat
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1

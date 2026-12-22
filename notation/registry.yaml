@@ -45,6 +45,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the aphelion distance
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the volume flow rate, the cardiac output
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -99,6 +102,9 @@ symbols:
         meaning: a scaled coordinate without unit, as y/b
       - scope: E1/06-current
         meaning: the efficiency
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the muscle efficiency
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -306,6 +312,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle between the velocity of a star and the line of sight
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the air temperature in degrees Celsius, as a pure number
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -637,6 +646,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the number of photons per unit volume'
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the MET value of an activity
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the number of atoms per unit volume
@@ -773,6 +785,9 @@ symbols:
         meaning: the real part of a function
       - scope: B1/03-bounces-and-collisions
         meaning: 'the slip speed of the bottom of the ball, $v_x - a$'
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the wind speed at 10 m in kilometres per hour, as a pure number
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the distance of a moon from Jupiter on the sky, in diameters of Jupiter
@@ -930,6 +945,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the length of a pendulum'
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the length of the leg
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the distance to the far mirror; the distance to a screen'
@@ -1103,6 +1121,9 @@ symbols:
         meaning: the standard deviation of a set of parallaxes
       - scope: B1/03-bounces-and-collisions
         meaning: the distance of the hit from the centre of mass
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the constant for the sex in the formula of the basal rate
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1443,6 +1464,125 @@ symbols:
     macro: '\mathrm{Fr}'
     meaning: 'the Froude number'
     volume: F1
+    local:
+      - scope: B1
+        meaning: the Froude number $v^2/(gL)$
+  - latex: 'v_\mathrm{max}'
+    macro: 'v_\mathrm{max}'
+    meaning: the fastest walk of the pendulum model
+    volume: B1
+  - latex: 'P_\mathrm{conv}'
+    macro: 'P_\mathrm{conv}'
+    meaning: the heat flow out of the body by convection
+    volume: B1
+  - latex: 'P_\mathrm{rad}'
+    macro: 'P_\mathrm{rad}'
+    meaning: the heat flow out of the body by radiation
+    volume: B1
+  - latex: 'P_\mathrm{evap}'
+    macro: 'P_\mathrm{evap}'
+    meaning: the heat flow out of the body by evaporation
+    volume: B1
+  - latex: 'P_\mathrm{store}'
+    macro: 'P_\mathrm{store}'
+    meaning: the rate at which the body gains heat
+    volume: B1
+  - latex: 'h_\mathrm{c}'
+    macro: 'h_\mathrm{c}'
+    meaning: the convective heat transfer coefficient
+    volume: B1
+  - latex: 'h_\mathrm{r}'
+    macro: 'h_\mathrm{r}'
+    meaning: the radiative heat transfer coefficient
+    volume: B1
+  - latex: 'A_\mathrm{r}'
+    macro: 'A_\mathrm{r}'
+    meaning: the radiating area of the skin
+    volume: B1
+  - latex: 'T_\mathrm{s}'
+    macro: 'T_\mathrm{s}'
+    meaning: the temperature of the skin
+    volume: B1
+  - latex: 'T_\mathrm{a}'
+    macro: 'T_\mathrm{a}'
+    meaning: the temperature of the air
+    volume: B1
+  - latex: 'T_\mathrm{w}'
+    macro: 'T_\mathrm{w}'
+    meaning: the temperature of the walls
+    volume: B1
+  - latex: '\dot m_\mathrm{sw}'
+    macro: '\dot m_\mathrm{sw}'
+    meaning: the sweat rate, the mass of water that evaporates each second
+    volume: B1
+  - latex: 'L_\mathrm{v}'
+    macro: 'L_\mathrm{v}'
+    meaning: the latent heat of evaporation of water
+    volume: B1
+  - latex: 'R_\mathrm{cl}'
+    macro: 'R_\mathrm{cl}'
+    meaning: the thermal resistance of the clothes
+    volume: B1
+  - latex: 'T_\mathrm{wc}'
+    macro: 'T_\mathrm{wc}'
+    meaning: the wind chill
+    volume: B1
+  - latex: 'v_{10}'
+    macro: 'v_{10}'
+    meaning: the wind speed at a height of 10 m
+    volume: B1
+  - latex: '\Delta p'
+    macro: '\Delta p'
+    meaning: the pressure difference across a pump
+    volume: B1
+  - latex: 'f_\mathrm{H}'
+    macro: 'f_\mathrm{H}'
+    meaning: the heart rate
+    volume: B1
+  - latex: '\mathrm{RQ}'
+    macro: '\mathrm{RQ}'
+    meaning: the respiratory quotient
+    volume: B1
+  - latex: '\dot V_{\mathrm{O_2}}'
+    macro: '\dot V_{\mathrm{O_2}}'
+    meaning: the volume of oxygen used each second
+    volume: B1
+  - latex: '\dot V_{\mathrm{CO_2}}'
+    macro: '\dot V_{\mathrm{CO_2}}'
+    meaning: the volume of carbon dioxide given off each second
+    volume: B1
+  - latex: 'e_{\mathrm{O_2}}'
+    macro: 'e_{\mathrm{O_2}}'
+    meaning: the energy set free by each litre of oxygen
+    volume: B1
+  - latex: 'f_\mathrm{rest}'
+    macro: 'f_\mathrm{rest}'
+    meaning: the heart rate at rest
+    volume: B1
+  - latex: 'f_\mathrm{walk}'
+    macro: 'f_\mathrm{walk}'
+    meaning: the heart rate after brisk walking
+    volume: B1
+  - latex: 'f_\mathrm{step}'
+    macro: 'f_\mathrm{step}'
+    meaning: the heart rate after the stepping
+    volume: B1
+  - latex: 'P_\mathrm{rest}'
+    macro: 'P_\mathrm{rest}'
+    meaning: the metabolic power at rest, 1.0 MET
+    volume: B1
+  - latex: 'P_\mathrm{walk}'
+    macro: 'P_\mathrm{walk}'
+    meaning: the metabolic power of brisk walking, 4.8 MET
+    volume: B1
+  - latex: 'P_\mathrm{net}'
+    macro: 'P_\mathrm{net}'
+    meaning: the metabolic power above rest
+    volume: B1
+  - latex: '\eta_\mathrm{net}'
+    macro: '\eta_\mathrm{net}'
+    meaning: the net efficiency
+    volume: B1
   - latex: 'v_\text{hull}'
     macro: 'v_\text{hull}'
     meaning: 'the hull speed of a ship'
@@ -1589,6 +1729,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the frontal area of a body'
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the area of the skin
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1892,6 +2035,9 @@ symbols:
         meaning: 'the width of a hole or a slit'
       - scope: B1/03-bounces-and-collisions
         meaning: 'the rim speed $R\omega$, positive for topspin'
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the age of a person
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -2174,6 +2320,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the relative error of one measured parallax
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the emissivity of the skin
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -2966,6 +3115,10 @@ symbols:
     macro: '\bar P'
     meaning: the mean power of a push
     volume: B1
+    local:
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the mean power over a time
   - latex: 't_\mathrm{c}'
     macro: 't_\mathrm{c}'
     meaning: the contact time of a step
@@ -3184,6 +3337,31 @@ symbols:
     macro: 'v_k'
     meaning: the vertical speed from the sum of the readings
     volume: B1
+  # B1 Physics of Everyday Things, chapter 4
+  - latex: 'f_i'
+    macro: 'f_i'
+    meaning: 'the energy factor of nutrient $i$, the food energy of each gram'
+    volume: B1
+  - latex: 'm_i'
+    macro: 'm_i'
+    meaning: 'the mass of nutrient $i$ in a food'
+    volume: B1
+  - latex: 'P_\mathrm{m}'
+    macro: 'P_\mathrm{m}'
+    meaning: the metabolic rate, the power that the body uses
+    volume: B1
+  - latex: 'P_\mathrm{B}'
+    macro: 'P_\mathrm{B}'
+    meaning: the basal metabolic rate
+    volume: B1
+  - latex: 'E_\mathrm{in}'
+    macro: 'E_\mathrm{in}'
+    meaning: the food energy used for a work
+    volume: B1
+  - latex: 'P_\mathrm{mech}'
+    macro: 'P_\mathrm{mech}'
+    meaning: the mechanical power on the outside
+    volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
     macro: 'v_\mathrm{rms}'
@@ -3356,6 +3534,10 @@ symbols:
     macro: 'V_\mathrm{s}'
     meaning: the voltage across a series resistor
     volume: Q1
+    local:
+      # B1 chapter 4, The human body as an engine
+      - scope: B1/04-the-body-as-an-engine
+        meaning: the stroke volume of the heart
   # Q1 Modern Physics, chapter 4
   - latex: 'I_\mathrm{s}'
     macro: 'I_\mathrm{s}'
