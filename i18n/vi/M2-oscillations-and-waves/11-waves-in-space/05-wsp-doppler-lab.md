@@ -27,7 +27,7 @@ Cách bố trí, theo đúng tỉ lệ, cho một người cao $\qty{1.75}{m}$ q
 
 *Cách làm.*
 
-1. Đặt hai điện thoại cạnh nhau và dùng điện thoại B ghi âm của điện thoại A trong $\qty{10}{s}$. Đọc tần số $f$. Đồng hồ của hai điện thoại khác nhau một chút, nên $f$ thường lệch khỏi $\qty{4000}{Hz}$ vài phần mười hertz.
+1. Đặt hai điện thoại cạnh nhau và dùng điện thoại B ghi âm của điện thoại A trong $\qty{10}{s}$. Đọc tần số $f$. Đồng hồ của hai điện thoại khác nhau một chút, nên $f$ thường lệch khỏi $\qty{4000}{Hz}$ vài phần mười héc.
 2. Cho điện thoại A vào túi. Bắt đầu ghi trên điện thoại B. Đứng lên dấu và cầm dây như ở bước 4 của phần bố trí. Xoay tại chỗ, lúc đầu chậm, cho tới khi túi chuyển động trên một đường tròn đều thấp hơn đầu bạn.
 3. Khi các vòng quay đã đều, người giúp bấm giờ mười vòng bằng đồng hồ bấm giây. Quay tổng cộng khoảng mười lăm vòng, rồi chậm lại và dừng. Nghỉ cho tới khi bạn hết chóng mặt.
 4. Làm thêm hai lần đo, một lần chậm hơn và một lần nhanh hơn. Giữ các vòng quay đều trong mỗi lần đo.
