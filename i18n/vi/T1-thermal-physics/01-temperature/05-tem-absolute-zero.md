@@ -1,7 +1,7 @@
 ---
 title: Độ không tuyệt đối và kelvin
 source: content/T1-thermal-physics/01-temperature/05-tem-absolute-zero.md
-source_hash: "d2d4c528"
+source_hash: "be960a98"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ $$ \theta_0 = \theta_1 - p_1 \frac{\theta_2 - \theta_1}{p_2 - p_1} = \qty{-273.2
 
 Con số này tốt đến đâu? Một đồng hồ đo rẻ tiền đọc được đến khoảng \qty{0.3}{kPa}. Một thay đổi nhỏ của $p_1$ làm $\theta_0$ dịch $-10{,}2$ kelvin cho mỗi kilôpascal, và một thay đổi nhỏ của $p_2$ làm nó dịch $+7{,}5$ kelvin cho mỗi kilôpascal (math3:P1). Các sai số \qty{0.3}{kPa} ở mỗi số đọc, độc lập với nhau, cộng theo căn của tổng bình phương thành một độ bất định
 $$ 0.3 \times \sqrt{10.2^2 + 7.5^2} = 3.8 $$
-kelvin. Vậy cái bình cho $\theta_0 = -273 \pm 4$ °C. Phép ngoại suy này dài: đường thẳng chạy 273 kelvin quá các số đọc chỉ trải trên 100 kelvin. Một sai số nhỏ của hệ số góc trở thành một sai số lớn tại không. @fig:tem-jar-extrapolate cho thấy dải các đường thẳng mà các số đọc cho phép. Bài thực hành của phần 2 dùng nhiều số đọc hơn để thu hẹp dải đó.
+kelvin. Vậy cái bình cho $\theta_0 = -273 \pm 4$ °C. Phép ngoại suy này dài: đường thẳng chạy 273 kelvin quá các số đọc chỉ trải trên 100 kelvin. Một sai số nhỏ của hệ số góc trở thành một sai số lớn tại không. @fig:tem-jar-extrapolate cho thấy dải các đường thẳng mà các số đọc cho phép. @lab:tem-jar-zero dùng nhiều số đọc hơn để thu hẹp dải đó.
 
 ::: figure fig:tem-jar-extrapolate {fig=t1-01-jar-extrapolate width=0.8}
 Hai số đọc của @ex:tem-jar-zero với các thanh sai số \qty{0.3}{kPa}, đường thẳng đi qua chúng, cùng đường dốc nhất và đường thoải nhất đi qua các thanh sai số. Đường dốc nhất gặp áp suất bằng không ở khoảng \qty{-268}{°C} và đường thoải nhất ở khoảng \qty{-279}{°C}. Số đọc mô phỏng.
@@ -50,7 +50,7 @@ Hai số đọc của @ex:tem-jar-zero với các thanh sai số \qty{0.3}{kPa},
 
 Năm 1848 William Thomson, sau này là Lord Kelvin, đề xuất một thang có điểm không tại chỗ đường thẳng của nhiệt kế không khí gặp áp suất bằng không [@thomson1848]. Với hệ số 1,366 của Regnault, điểm đó ở $-100/0{,}366$, khoảng \qty{-273}{°C}. Thomson không muốn một thang gắn với không khí. Ông xây dựng thang của mình trên hiệu suất của một động cơ hoàn hảo, như Chương 7 làm, và trong những năm 1850 ông và Joule đã chỉ ra rằng nó khớp với nhiệt kế không khí sai khác một hiệu chỉnh nhỏ. Nhiệt độ của phần còn lại của cuốn sách này là nhiệt độ của Thomson.
 
-Đơn vị của thang đó đã có ba định nghĩa. Năm 1954, Hội nghị toàn thể về Cân đo lần thứ 10 ấn định nhiệt độ của điểm ba của nước đúng bằng \qty{273.16}{K}. Con số này làm cho một bước của thang mới bằng một bước của thang Celsius, khi đó được xác định bởi nước đá đang tan và nước đang sôi. Năm 1967 đơn vị này có tên hiện nay, kelvin, với kí hiệu K và không có dấu độ. Từ ngày 20 tháng 5 năm 2019, kelvin dựa trên một hằng số của tự nhiên: hằng số Boltzmann có giá trị chính xác $k_\mathrm{B} = \const{k_B}$ [@bipm2019]. Một kelvin là độ thay đổi nhiệt độ làm năng lượng nhiệt $k_\mathrm{B} T$ thay đổi một lượng bằng giá trị của $k_\mathrm{B}$ tính theo jun. Phần 2 của chương này giải thích năng lượng đó là gì. Điểm ba của nước bây giờ là một giá trị đo được, \qty{273.16}{K} với độ bất định khoảng \qty{0.1}{mK}.
+Đơn vị của thang đó đã có ba định nghĩa. Năm 1954, Hội nghị toàn thể về Cân đo lần thứ 10 ấn định nhiệt độ của điểm ba của nước đúng bằng \qty{273.16}{K}. Con số này làm cho một bước của thang mới bằng một bước của thang Celsius, khi đó được xác định bởi nước đá đang tan và nước đang sôi. Năm 1967 đơn vị này có tên hiện nay, kelvin, với kí hiệu K và không có dấu độ. Từ ngày 20 tháng 5 năm 2019, kelvin dựa trên một hằng số của tự nhiên: hằng số Boltzmann có giá trị chính xác $k_\mathrm{B} = \const{k_B}$ [@bipm2019]. Một kelvin là độ thay đổi nhiệt độ làm năng lượng nhiệt $k_\mathrm{B} T$ thay đổi một lượng bằng giá trị của $k_\mathrm{B}$ tính theo jun. @sec:tem-molecules giải thích năng lượng đó là gì. Điểm ba của nước bây giờ là một giá trị đo được, \qty{273.16}{K} với độ bất định khoảng \qty{0.1}{mK}.
 
 Thang Celsius ngày nay được định nghĩa từ kelvin, không phải từ nước đá và nước đang sôi.
 

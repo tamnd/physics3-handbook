@@ -1,7 +1,7 @@
 ---
 title: Chuyển động quay quanh một trục cố định
 source: content/M1-mechanics/08-rotation/index.md
-source_hash: "db5a0d09"
+source_hash: "77967b81"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 Bốn vật có cùng bán kính lăn từ trạng thái nghỉ xuống bốn tấm ván giống nhau, dài $\qty{1.0}{m}$ và nghiêng $\qty{10}{°}$: một lon súp đầy, một quả cầu đặc, một lon rỗng và một vành mỏng. Các vòng tròn mờ cho biết vị trí của mỗi vật sau mỗi $\qty{0.2}{s}$, và vật đậm cho biết vị trí của nó khi lon đầy đến cuối ván. Thời gian ghi bên phải được tính từ lí thuyết của chương này.
 :::
 
-Đặt một tấm ván nghiêng một góc nhỏ và cho bốn vật tròn lăn xuống cạnh nhau. Đó là một lon súp đầy, một quả cầu đặc, một lon rỗng và một vành cắt từ một đoạn ống. Các vật có bán kính gần bằng nhau. Trước khi thử, hãy đoán thứ tự về đích. Phần lớn mọi người nghĩ rằng vật nặng sẽ thắng, hoặc thứ tự là ngẫu nhiên. Không phải vậy. Mỗi lần chạy cuộc đua, thứ tự đều như nhau, như @fig:rolling-race-opening cho thấy. Lon đầy thắng, quả cầu về nhì, lon rỗng về ba và vành về cuối. Một lon đầy và một lon rỗng cùng kích thước không về đích cùng lúc. Vì sao lon đầy lăn nhanh hơn lon rỗng?
+Đặt một tấm ván nghiêng một góc nhỏ và cho bốn vật tròn lăn xuống cạnh nhau. Đó là một lon súp đầy, một quả cầu đặc, một lon rỗng và một vành cắt từ một đoạn ống. Các vật có bán kính gần bằng nhau. Trước khi thử, hãy đoán thứ tự về đích. Có thể bạn nghĩ rằng vật nặng sẽ thắng, hoặc mỗi lần đua sẽ có một kết quả khác. Nhưng dù bạn thử bao nhiêu lần, thứ tự vẫn như cũ, như @fig:rolling-race-opening cho thấy. Lon đầy thắng, quả cầu về nhì, lon rỗng về ba và vành về cuối. Hai cái lon có cùng kích thước và cùng hình dạng, vậy mà chúng không về đích cùng lúc. Vì sao lon đầy lăn nhanh hơn lon rỗng?
 
-Một vật lăn chuyển động theo hai cách cùng một lúc. Tâm của nó đi xuống dốc, và vật quay quanh tâm. Sự rơi cung cấp năng lượng cho cả hai chuyển động. Phần năng lượng đi vào chuyển động quay không đưa vật xuống dốc, nên một vật cần nhiều năng lượng để quay thì đi chậm. Chương này tìm xem chuyển động quay cần bao nhiêu năng lượng. Câu trả lời là một tính chất của vật và trục quay, đó là mômen quán tính. Nó phụ thuộc vào vị trí của khối lượng: khối lượng ở xa trục cần nhiều năng lượng hơn nhiều so với khối lượng ở gần trục. Súp trong lon đầy là một điều bất ngờ. Súp gần như không quay theo lon, nên phần lớn khối lượng của hộp đi xuống dốc mà không quay.
+Một vật lăn có hai chuyển động cùng một lúc: tâm của nó đi xuống dốc, và vật quay quanh tâm. Khi vật xuống thấp dần, nó có thêm năng lượng cho cả hai chuyển động. Phần năng lượng dành cho chuyển động quay không giúp vật đi xuống dốc, nên vật nào cần nhiều năng lượng để quay thì đi chậm. Cần bao nhiêu là tùy khối lượng nằm ở đâu: khối lượng ở xa trục cần nhiều năng lượng hơn hẳn khối lượng ở gần trục. Đại lượng đo điều này là mômen quán tính, một tính chất của vật và của trục quay. Riêng lon súp đầy có một điều bất ngờ. Súp gần như không quay theo lon, nên phần lớn khối lượng của lon đi xuống dốc mà không quay.
 
-Chương này bắt đầu với một vật quay quanh một trục cố định. Chương định nghĩa góc, vận tốc góc và gia tốc góc, và tìm mômen quán tính của nhiều vật bằng tích phân. Sau đó chương đưa ra định luật chuyển động của chuyển động quay: mômen của các lực quyết định gia tốc góc, giống như lực quyết định gia tốc trong định luật 2 Newton.
+Chương này bắt đầu từ trường hợp đơn giản nhất, một vật quay quanh một trục cố định. Ta định nghĩa góc quay, vận tốc góc và gia tốc góc, rồi tìm mômen quán tính của nhiều vật bằng tích phân. Sau đó là định luật của chuyển động quay: mômen của các lực quyết định gia tốc góc, giống như lực quyết định gia tốc trong định luật 2 Newton.
 
 ## Mục tiêu
 
@@ -27,7 +27,7 @@ Sau chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Chương này dùng chuyển động tròn ở Chương 2, khối tâm ở Chương 5, và động năng và công ở Chương 6. Từ Toán 3.0, chương dùng tích có hướng và tích phân trong tọa độ cực và tọa độ cầu. Hãy thử trả lời các câu hỏi. Nếu một câu trả lời sai, hãy đọc lại phần được nêu sau câu hỏi.
+Chương này dùng chuyển động tròn ở Chương 2, khối tâm ở Chương 5, và động năng và công ở Chương 6. Từ Toán 3.0, chương dùng tích có hướng và tích phân trong tọa độ cực và tọa độ cầu. Hãy thử trả lời các câu hỏi dưới đây. Nếu sai câu nào, hãy đọc lại phần được nêu sau câu đó.
 
 ::: check chk:rotation-ready
 1. Một điểm chuyển động trên đường tròn bán kính $\qty{2.0}{m}$ với tốc độ không đổi $\qty{3.0}{m/s}$. Độ lớn gia tốc của nó là bao nhiêu, và gia tốc hướng về đâu? (Chương 2, @eq:acceleration-parts)

@@ -34,9 +34,10 @@ def body(c, x0, y0, s):
 
 
 def streamlines(c, x0, y0, s, half_w, half_h):
-    for psi in (-1.2, -0.75, -0.35, 0.35, 0.75, 1.2):
+    # the lines psi = +-1.2 cross the box only in one corner, so they are left out
+    for psi in (-0.75, -0.35, 0.35, 0.75):
         lo, hi = (0.01, math.pi - 0.01) if psi > 0 else (math.pi + 0.01, 2 * math.pi - 0.01)
-        pts = []
+        runs, pts = [], []
         for k in range(401):
             th = lo + (hi - lo) * k / 400
             q = psi / math.sin(th)
@@ -46,7 +47,12 @@ def streamlines(c, x0, y0, s, half_w, half_h):
             p = to_page(z, 0, 0, 1)
             if abs(p[0]) <= half_w and abs(p[1]) <= half_h:
                 pts.append((x0 + s * p[0], y0 + s * p[1]))
-        c.path(pts, color="muted", width=0.5)
+            elif pts:
+                runs.append(pts)
+                pts = []
+        runs.append(pts)
+        # a line that leaves the box and comes back gives short stray pieces: draw only its longest whole run
+        c.path(max(runs, key=len), color="muted", width=0.5)
 
 
 @figure("f1-06-similarity", size=(FULL, 2.6), alt=ALT)

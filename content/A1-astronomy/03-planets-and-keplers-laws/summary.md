@@ -16,6 +16,10 @@ title: Summary
 - Radar and the definition. The echo of Venus of 1961 gave the distance as $c\tau/2$ and the astronomical unit to 250 km (@ex:kep-radar-echo). Since 2012 the astronomical unit is exactly $\qty{149597870700}{m}$, a unit and not a measured distance.
 - Weighing with angles. A moon and the planet's own orbit give the mass of the planet as a fraction of the Sun's, $M/M_\odot = (a/a_\mathrm{p})^3(T_\mathrm{p}/T)^2$, with no length in metres (@eq:kep-mass-ratio). Callisto gives Jupiter $1/1047$ of the Sun (@ex:kep-jupiter-ratio). The Earth is the exception: the distance of the Moon in astronomical units is $60.3\,\pi_\odot$, so the mass of the Earth goes as the cube of the solar parallax, and Newton's $\qty{10.5}{″}$ made his Earth 1.7 times too heavy (@fig:kep-masses).
 - Kilograms. $M + m = 4\pi^2a^3/(GT^2)$ with $a$ in metres gives $M_\odot = \qty{1.988e30}{kg}$ from the orbit of the Earth (@eq:kep-mass), and the pair Pluto and Charon $\qty{1.46e22}{kg}$, a fifth of the Moon (@ex:kep-pluto-mass). Orbits fix $GM$ to about one part in $10^{10}$; the masses in kilograms carry the error of $G$, 2 parts in $10^5$.
+- Two families. The mean density $\rho = M/(\tfrac43\pi R^3)$ (@eq:kep-density) splits the planets. The rocky planets, within $\qty{1.7}{au}$ of the Sun, have $\qty{3900}{kg/m^3}$ to $\qty{5500}{kg/m^3}$; the giants, from $\qty{5}{au}$ to $\qty{30}{au}$, have $\qty{690}{kg/m^3}$ to $\qty{1640}{kg/m^3}$, and Saturn is less dense than water (@fig:kep-densities).
+- Small bodies. Of the 895 910 numbered asteroids, 95 percent lie in the asteroid belt, from $\qty{2.0}{au}$ to $\qty{3.3}{au}$. Its gaps fall where the period is a simple fraction of the period of Jupiter, at $a = a_\mathrm{J}(T/T_\mathrm{J})^{2/3}$ (@eq:kep-resonance, @fig:kep-kirkwood). The Kuiper belt lies from $\qty{30}{au}$ to $\qty{50}{au}$; the Oort cloud, out to about $\qty{100000}{au}$, is known only from its comets (@fig:kep-scales).
+- What is a planet? Since 2006 a planet goes around the Sun, is nearly round and has cleared the neighbourhood of its orbit. A dwarf planet, such as Ceres or Pluto, meets the first two conditions but not the third (@sec:kep-solar-system).
+- Weighing Jupiter with binoculars. Seen edge-on, a moon swings along a line through Jupiter as $u = A\sin(2\pi t/T + \varphi)$, in diameters of Jupiter. Nine nights of simulated readings of Ganymede give $T = \qty{7.155}{d}$ and $A = 7.44$ diameters, so $a = AD_\mathrm{J} = \qty{1.063e6}{km}$ and $M = \qty{1.86(6)e27}{kg}$ (@lab:kep-jupiter-mass). Galileo saw the same moons in January 1610 (@fig:kep-galileo).
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -30,6 +34,9 @@ title: Summary
 | shift of Venus on the Sun | $\delta$ | $2.61\,B/a_\oplus$ | $\mathrm{rad}$ |
 | mass of a planet from its moon | $M/M_\odot$ | $(a/a_\mathrm{p})^3(T_\mathrm{p}/T)^2$ | $1$ |
 | mass from an orbit | $M + m$ | $4\pi^2a^3/(GT^2)$ | $\mathrm{kg}$ |
+| mean density | $\rho$ | $M/(\tfrac43\pi R^3)$ | $\mathrm{kg/m^3}$ |
+| semi-major axis at a ratio of periods with Jupiter | $a$ | $a_\mathrm{J}(T/T_\mathrm{J})^{2/3}$ | $\mathrm{au}$ |
+| radius of the orbit of a moon of Jupiter | $a$ | $AD_\mathrm{J}$ | $\mathrm{km}$ |
 
 ## Symbols
 
@@ -55,3 +62,10 @@ title: Summary
 | $M$ | the mass of the body at the centre of an orbit | @sec:kep-weighing |
 | $a_\mathrm{p}$ | the semi-major axis of the orbit of a planet about the Sun | @sec:kep-weighing |
 | $T_\mathrm{p}$ | the period of a planet about the Sun | @sec:kep-weighing |
+| $\rho$ | the mean density of a planet | @sec:kep-solar-system |
+| $R$ | the mean radius of a planet | @sec:kep-solar-system |
+| $a_\mathrm{J}$ | the semi-major axis of the orbit of Jupiter | @sec:kep-solar-system |
+| $T_\mathrm{J}$ | the period of Jupiter about the Sun | @sec:kep-solar-system |
+| $D_\mathrm{J}$ | the equatorial diameter of Jupiter | @sec:kep-jupiter-lab |
+| $u$ | the distance of a moon from Jupiter on the sky, in diameters of Jupiter | @sec:kep-jupiter-lab |
+| $A$ | the amplitude of $u$, the radius of the orbit in diameters of Jupiter | @sec:kep-jupiter-lab |

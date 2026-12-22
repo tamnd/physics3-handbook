@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-07-tim.py in Vietnamese.
+'sunlight': 'ánh sáng Mặt Trời'
+'shutter': 'cửa chắn'
+'precision aperture, area $A$': 'lỗ chính xác, diện tích $A$'
+'heat sink': 'bộ tản nhiệt'
+'black cone': 'nón đen'
+'heater': 'bộ đốt nóng'
+'flux $= \Delta P / A$': 'thông lượng $= \Delta P / A$'
+'not to scale': 'không theo tỉ lệ'
+'A cut through a radiometer, not to scale. Sunlight comes in from the left as three arrows. It passes an open shutter and a precision aperture of area A, a round hole in a plate at the front, and enters a cone that is black inside. A zigzag heater wraps the cone, and a heat sink surrounds it. A note says that when the shutter opens the heater power drops by delta P, and the flux is delta P over A.': 'Mặt cắt của một bức xạ kế, không theo tỉ lệ. Ánh sáng Mặt Trời đi vào từ bên trái thành ba mũi tên. Nó đi qua một cửa chắn đang mở và một lỗ chính xác diện tích A, một lỗ tròn trên một tấm ở phía trước, rồi đi vào một cái nón có mặt trong màu đen. Một bộ đốt nóng hình răng cưa quấn quanh nón, và một bộ tản nhiệt bao quanh nó. Một ghi chú nói rằng khi cửa chắn mở thì công suất của bộ đốt nóng giảm đi delta P, và thông lượng là delta P chia cho A.'

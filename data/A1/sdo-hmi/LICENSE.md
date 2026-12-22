@@ -1,0 +1,9 @@
+# Licence of the data
+
+The images come from the Solar Dynamics Observatory (SDO) of NASA, through the browse pages of the SDO website at NASA Goddard Space Flight Center (https://sdo.gsfc.nasa.gov/data/). The SDO data rules (https://sdo.gsfc.nasa.gov/data/rules.php) say: "SDO images and movies are not copyrighted unless explicitly noted. The use of SDO images for non-commercial purposes and public education and information efforts is strongly encouraged and requires no expressed authorization." Every use must carry the credit "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams." The book must print that credit with every figure made from these files.
+
+The same page gives the Rules of the Road of NASA Heliophysics, which add: "Browse products are not intended for science analysis or publication and should not be used for those purposes without consent of the PI." The book uses these images to teach how to measure positions on the disk and the rotation of the Sun. It does not claim new results from them. The writer should still decide whether to ask the HMI and AIA teams, or else move to the calibrated data of the JSOC (jsoc.stanford.edu).
+
+The Solar Region Summaries of NOAA/SWPC and the US Air Force are works of the US Government and in the public domain. They are used only to label the spots with their NOAA numbers and are not in the extract.
+
+The repository does not keep the JPEG files. `fetch.py` downloads them into a cache and keeps 256 x 256 grey images made from them, together with the numbers it measures. The extract files (`hmi-*.csv`, `aia171-20240508.csv`, `images.csv`, `spots.csv`, `rotation-fit.csv`) fall under the SDO terms above, with the credit "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams". `fetch.py` is under the code licence of this repository (LICENSE-CODE).

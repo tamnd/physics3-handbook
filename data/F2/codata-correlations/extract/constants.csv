@@ -1,0 +1,18 @@
+code,name,concise_form,value,standard_uncertainty,relative_standard_uncertainty,unit
+me,electron mass,9.109 383 7139(28) x 10^-31,9.1093837139E-31,2.8E-40,3.07e-10,kg
+mp,proton mass,1.672 621 925 95(52) x 10^-27,1.67262192595E-27,5.2E-37,3.11e-10,kg
+mn,neutron mass,1.674 927 500 56(85) x 10^-27,1.67492750056E-27,8.5E-37,5.07e-10,kg
+md,deuteron mass,3.343 583 7768(10) x 10^-27,3.3435837768E-27,1.0E-36,2.99e-10,kg
+mmu,muon mass,1.883 531 627(42) x 10^-28,1.883531627E-28,4.2E-36,2.23e-08,kg
+u,atomic mass constant,1.660 539 068 92(52) x 10^-27,1.66053906892E-27,5.2E-37,3.13e-10,kg
+alph,fine-structure constant,7.297 352 5643(11) x 10^-3,7.2973525643E-3,1.1E-12,1.51e-10,1
+ae,electron magnetic moment anomaly,1.159 652 180 46(18) x 10^-3,1.15965218046E-3,1.8E-13,1.55e-10,1
+ryd,Rydberg constant,10 973 731.568 157(12),1.0973731568157E+7,1.2E-5,1.09e-12,m^-1
+rp,proton rms charge radius,8.4075(64) x 10^-16,8.4075E-16,6.4E-19,7.61e-04,m
+bohrrada0,Bohr radius,5.291 772 105 44(82) x 10^-11,5.29177210544E-11,8.2E-21,1.55e-10,m
+mpsme,proton-electron mass ratio,1836.152 673 426(32),1.836152673426E+3,3.2E-8,1.74e-11,1
+are,electron relative atomic mass,5.485 799 090 441(97) x 10^-4,5.485799090441E-4,9.7E-15,1.77e-11,1
+mpu,proton mass in u,1.007 276 466 5789(83),1.0072764665789E+0,8.3E-12,8.24e-12,1
+mnsmp,neutron-proton mass ratio,1.001 378 419 46(40),1.00137841946E+0,4.0E-10,3.99e-10,1
+mmusme,muon-electron mass ratio,206.768 2827(46),2.067682827E+2,4.6E-6,2.22e-08,1
+mdsmp,deuteron-proton mass ratio,1.999 007 501 2699(84),1.9990075012699E+0,8.4E-12,4.20e-12,1

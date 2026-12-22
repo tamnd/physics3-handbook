@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.19pt" height="138.68pt" viewBox="0 0 367.19 138.68">
 <!-- figure f4-02-cos-integral from figs/F4/f4-02-cos-integral.py, function cos_integral; fig:ctr-cos-integral -->
-<metadata id="m3-figure">{"name": "f4-02-cos-integral", "source": "figs/F4/f4-02-cos-integral.py", "function": "cos_integral", "labels": ["fig:ctr-cos-integral"], "sha256": "8a650e31450cd3f8f9aaff20ba4b8bc069f49ef9f81d15d7f8ad563a6522dd69", "alt": "(a) A graph from minus 6 to 6 of a coloured wave that swings between two dashed bell-shaped curves, the envelope above and its mirror below; the swings are tallest near 0 and die away on both sides. (b) A graph of a dark curve that falls from pi at k equal to 0 toward 0, with seven dots on it at steps of one half."}</metadata>
+<metadata id="m3-figure">{"name": "f4-02-cos-integral", "source": "figs/F4/f4-02-cos-integral.py", "function": "cos_integral", "labels": ["fig:ctr-cos-integral"], "sha256": "8e96fce4c27b5d0cd9c998f8e37c183927a77643a088450d8bb2bf4d822fe9d7", "alt": "(a) A graph from minus 6 to 6 of a coloured wave that swings between two dashed bell-shaped curves, the envelope above and its mirror below; the swings are tallest near 0 and die away on both sides. (b) A graph of a dark curve that falls from pi at k equal to 0 toward 0, with seven dots on it at steps of one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

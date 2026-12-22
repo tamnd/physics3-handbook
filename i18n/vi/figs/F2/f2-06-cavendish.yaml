@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-06-cavendish.py in Vietnamese.
+'$\text{wire}$': '$\text{sợi dây}$'
+'$\text{rod}$': '$\text{thanh}$'
+'$\text{small ball}$': '$\text{quả cầu nhỏ}$'
+'$\text{lead sphere}$': '$\text{quả cầu chì}$'
+'$\text{Cavendish}$': '$\text{Cavendish}$'
+'$\text{CODATA 2022}$': '$\text{CODATA 2022}$'
+'Three panels. (a) A drawing seen from above: a horizontal rod labelled rod with a small ball at each end, labelled small ball, and a small circle at its middle labelled wire. Two large circles labelled lead sphere sit near the balls, one above the right ball and one below the left ball. (b) Three horizontal bars of u_r in percent: rho, 0.724; R, 0.095; g, 0.059. (c) An axis of G in units of 10^-11 N m^2/kg^2, from 6.64 to 6.78, with two rows: a dot at 6.7105 in the upper row, labelled Cavendish, with an error bar from about 6.66 to 6.76, and below it a dot at 6.67430 in the row labelled CODATA 2022, with no bar to be seen.': 'Ba hình. (a) Một hình vẽ nhìn từ trên xuống: một thanh nằm ngang ghi thanh với một quả cầu nhỏ ở mỗi đầu, ghi quả cầu nhỏ, và một vòng tròn nhỏ ở giữa thanh ghi sợi dây. Hai vòng tròn lớn ghi quả cầu chì nằm gần các quả cầu nhỏ, một ở phía trên quả cầu bên phải và một ở phía dưới quả cầu bên trái. (b) Ba cột nằm ngang của u_r tính bằng phần trăm: rho, 0,724; R, 0,095; g, 0,059. (c) Một trục của G theo đơn vị 10^-11 N m^2/kg^2, từ 6,64 đến 6,78, với hai hàng: một chấm ở 6,7105 ở hàng trên, ghi Cavendish, với một thanh sai số từ khoảng 6,66 đến 6,76, và bên dưới là một chấm ở 6,67430 ở hàng ghi CODATA 2022, không thấy thanh sai số nào.'

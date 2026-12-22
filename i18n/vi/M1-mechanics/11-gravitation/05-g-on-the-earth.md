@@ -1,12 +1,12 @@
 ---
 title: g trên Trái Đất thật
 source: content/M1-mechanics/11-gravitation/05-g-on-the-earth.md
-source_hash: "838e9752"
+source_hash: "6115d4eb"
 translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Các Chương 1 đến 10 dùng một con số, $g = \const{g}$, cho gia tốc rơi tự do ở mọi nơi. Một con lắc tốt đo bằng điện thoại, hay một trọng lực kế, cho thấy $g$ thay đổi từ nơi này sang nơi khác. Nó giảm theo độ cao. Ở hai cực, nó lớn hơn ở xích đạo khoảng \qty{0.05}{m/s^2}, vì Trái Đất quay và không tròn. Nó cũng thay đổi một chút ở gần một khối đá đặc hay một hang động. Mục này tìm độ lớn của từng hiệu ứng.
+Hãy mang một đồng hồ quả lắc tốt từ xích đạo lên tận vùng cực bắc và giữ nó ở cùng nhiệt độ: nó sẽ chạy nhanh. Trong đồng hồ không có gì thay đổi. Cái đã thay đổi là $g$. Các Chương 1 đến 10 dùng một giá trị, $g = \const{g}$, cho mọi nơi. Nhưng một trọng lực kế, hay một con lắc điện thoại đo cẩn thận, cho thấy $g$ giảm theo độ cao. Ở hai cực, nó lớn hơn ở xích đạo khoảng \qty{0.05}{m/s^2}, vì Trái Đất quay và không tròn. Nó cũng thay đổi một chút ở gần một khối đá đặc hay một hang động. Mỗi hiệu ứng ấy lớn đến đâu?
 
 ## g giảm theo độ cao
 
@@ -34,7 +34,7 @@ Trường $g = g_\text{s}R^2/(R + h)^2$ theo độ cao $h$ so với mặt đất
 
 ## Chuyển động quay và hình dạng của Trái Đất
 
-Trái Đất quay một vòng trong một [ngày thiên văn]{.idx key="ngày sao"}, với tốc độ góc $\omega = \qty{7.292115e-5}{rad/s}$. Một vật đứng yên trên mặt đất ở vĩ độ $\lambda$ chuyển động trên một đường tròn bán kính $R\cos\lambda$ quanh trục quay. Nó có gia tốc $\omega^2 R\cos\lambda$ hướng về trục, và một phần lực hút của hấp dẫn phải gây ra gia tốc đó. Phần còn lại là lực mà một lực kế đo được, và là gia tốc rơi tự do mà một con lắc đo được so với mặt đất. Vậy $g$ đo được bằng trường hấp dẫn trừ đi gia tốc hướng tâm tại nơi đó, theo phép trừ vectơ. Ở xích đạo, hai vectơ nằm trên cùng một đường thẳng, và $g$ nhỏ hơn một lượng
+Dù bạn đứng yên trên mặt đất, bạn vẫn đi vòng quanh trục Trái Đất. Trái Đất quay một vòng trong một [ngày thiên văn]{.idx key="ngày sao"}, với tốc độ góc $\omega = \qty{7.292115e-5}{rad/s}$. Một vật đứng yên trên mặt đất ở vĩ độ $\lambda$ chuyển động trên một đường tròn bán kính $R\cos\lambda$ quanh trục quay. Nó có gia tốc $\omega^2 R\cos\lambda$ hướng về trục, và một phần của lực hấp dẫn phải gây ra gia tốc đó. Phần còn lại là cái ta đo được: bằng lực kế, ta được một lực; bằng con lắc, ta được gia tốc rơi tự do so với mặt đất. Vậy $g$ đo được bằng trường hấp dẫn trừ đi gia tốc hướng tâm tại nơi đó, theo phép trừ vectơ. Ở xích đạo, hai vectơ nằm trên cùng một đường thẳng, và $g$ nhỏ hơn một lượng
 $$ \omega^2 R_\text{eq} = \qty{0.0339}{m/s^2} , $$
 với $R_\text{eq} = \const[4]{R_E}$. Ở hai cực, đường tròn có bán kính bằng không, và chuyển động quay không làm thay đổi gì. Ở giữa, gia tốc hướng tâm hướng về trục quay, không hướng về tâm, nên $g$ đo được không hướng đúng về tâm Trái Đất. Trên một Trái Đất tròn đang quay, dây dọi sẽ lệch khỏi đường thẳng hướng về tâm một góc đến khoảng $0{,}1^\circ$. @fig:plumb-line-tilt vẽ góc lệch này. Chương 13 xét cùng hiệu ứng này trong một hệ quy chiếu quay cùng Trái Đất.
 
@@ -42,7 +42,7 @@ với $R_\text{eq} = \const[4]{R_E}$. Ở hai cực, đường tròn có bán k�
 Hướng của $g$ đo được trên một Trái Đất tròn đang quay. (a) Ở vĩ độ $45^\circ$, trường hấp dẫn $\mathbf{g}_0$ hướng về tâm O. Vectơ $\mathbf{g}$ đo được bằng $\mathbf{g}_0$ trừ đi gia tốc hướng tâm $\omega^2 R\cos\lambda$, được vẽ dài gấp 100 lần. Dây dọi dọc theo $\mathbf{g}$ cắt trục quay ở dưới O. (b) Góc $\delta$ giữa $\mathbf{g}$ và đường thẳng tới tâm bằng không ở xích đạo và ở hai cực, và lớn nhất, $0{,}099^\circ$, ở gần $45^\circ$.
 :::
 
-Chuyển động quay cũng tạo nên hình dạng của Trái Đất. Qua hàng triệu năm, đất đá chảy rất chậm, như một chất lỏng đặc, và Trái Đất có dạng một quả cầu dẹt. Bán kính của nó ở xích đạo là \qty{6378.137}{km} và ở hai cực là \qty{6356.752}{km}, nhỏ hơn \qty{21}{km} [@moritz2000]. Ở hai cực, bạn đứng gần tâm hơn, nên $g$ lớn hơn. Mặt biển nằm theo một mặt có thế không đổi, thế của hấp dẫn và chuyển động quay gộp lại, và dạng cầu dẹt này gần với mặt đó.
+Chuyển động quay cũng tạo nên hình dạng của Trái Đất. Qua hàng triệu năm, đất đá chảy rất chậm, như một chất lỏng đặc, và Trái Đất có dạng một quả cầu dẹt. Bán kính của nó ở xích đạo là \qty{6378.137}{km} và ở hai cực là \qty{6356.752}{km}, nhỏ hơn \qty{21}{km} [@moritz2000]. Ở hai cực, bạn đứng gần tâm hơn, nên $g$ lớn hơn. Mặt biển nằm theo một mặt có thế không đổi, với thế gộp cả lực hấp dẫn và chuyển động quay. Dạng cầu dẹt nói trên gần trùng với mặt đó.
 
 Các nhà trắc địa gộp hai hiệu ứng vào [trọng lực chuẩn]{.idx} của [Hệ quy chiếu Trắc địa 1980]{.idx}, tức là trường của một Trái Đất dẹt đang quay [@moritz2000]. Ở mực nước biển và ở vĩ độ $\lambda$, một dạng rút gọn của nó là
 $$ g(\lambda) = \qty{9.780327}{m/s^2} \left(1 + 0.0053024\sin^2\lambda - 0.0000058\sin^2 2\lambda\right) , $$ {#eq:normal-gravity}
@@ -66,9 +66,9 @@ Trọng lực chuẩn $g$ ở mực nước biển theo vĩ độ $\lambda$, t�
 
 ## Các khối lượng cục bộ và phép đo trọng lực
 
-Trọng lực chuẩn là trường của một Trái Đất trơn nhẵn. Trái Đất thật có núi, quặng đặc, vòm muối, hang động và nước ngầm. Mỗi thứ thêm trường nhỏ của riêng nó vào trường chuẩn. Hiệu giữa $g$ đo được và $g$ chuẩn ở cùng nơi và cùng độ cao là một [dị thường trọng lực]{.idx}. Các dụng cụ đo $g$, gọi là [trọng lực kế]{.idx}, phát hiện những dị thường này. Các nhà địa chất dùng chúng để tìm quặng, dầu mỏ và hang động, và để theo dõi sự thay đổi của nước ngầm.
+Nếu Trái Đất trơn nhẵn, trường của nó sẽ đúng bằng trọng lực chuẩn. Trái Đất thật có núi, quặng đặc, vòm muối, hang động và nước ngầm. Mỗi thứ góp thêm một trường nhỏ vào trường chuẩn. Hiệu giữa $g$ đo được và $g$ chuẩn ở cùng nơi và cùng độ cao là một [dị thường trọng lực]{.idx}. Các dụng cụ đo $g$, gọi là [trọng lực kế]{.idx}, phát hiện những dị thường này. Các nhà địa chất dùng chúng để tìm quặng, dầu mỏ và hang động, và để theo dõi sự thay đổi của nước ngầm.
 
-Một quả cầu bị chôn là trường hợp đơn giản nhất. Xét một quả cầu đá có khối lượng riêng lớn hơn đá xung quanh một lượng $\Delta\rho$. Theo định lý vỏ cầu, khối lượng dư $\Delta M = \tfrac43\pi r_0^3\Delta\rho$ của một quả cầu bán kính $r_0$ hút như một chất điểm đặt ở tâm của nó, ở độ sâu $d$. Tại một điểm trên mặt đất, cách điểm nằm ngay trên tâm một khoảng $x$ dọc theo mặt đất, thành phần thẳng đứng của trường này là
+Một trường như vậy lớn bao nhiêu? Trường hợp đơn giản nhất là một quả cầu nằm dưới đất. Xét một quả cầu đá có khối lượng riêng lớn hơn đá xung quanh một lượng $\Delta\rho$. Theo định lí vỏ cầu, khối lượng dư $\Delta M = \tfrac43\pi r_0^3\Delta\rho$ của một quả cầu bán kính $r_0$ hút như một chất điểm đặt ở tâm của nó, ở độ sâu $d$. Tại một điểm trên mặt đất, cách điểm nằm ngay trên tâm một khoảng $x$ dọc theo mặt đất, thành phần thẳng đứng của trường này là
 $$ \Delta g(x) = \frac{G\,\Delta M\,d}{(x^2 + d^2)^{3/2}} . $$ {#eq:buried-ball}
 Nó lớn nhất ngay phía trên quả cầu, $\Delta g = G\,\Delta M/d^2$, và giảm còn một nửa giá trị đó tại $x = 0{,}766d$. Vậy bề rộng của chỗ nhô lên cho biết độ sâu của quả cầu.
 
@@ -89,7 +89,7 @@ $$ \Delta g = G\,\Delta M/d^2 = \qty{6.99e-6}{m/s^2} . $$
 
 ## Giá trị chuẩn
 
-Vì $g$ thay đổi từ nơi này sang nơi khác, một chuẩn cần một con số cố định. Gia tốc rơi tự do chuẩn là
+Vì $g$ thay đổi từ nơi này sang nơi khác, muốn có một giá trị chuẩn ta phải chọn một con số cố định. Gia tốc rơi tự do chuẩn là
 $$ g_\text{n} = \const{g_n} , $$
 chính xác, theo quy ước. Nó gần với trọng lực chuẩn ở mực nước biển tại vĩ độ $45^\circ$, \qty{9.806}{m/s^2}, nhưng nó không phải là kết quả đo ở một nơi nào. Nó định nghĩa những đơn vị như [kilôgam lực]{.idx} và "g" mà phi công và kĩ sư dùng để nêu gia tốc. Với một vật đang rơi hay một trọng lượng, cuốn sách này dùng $\const{g}$, hoặc giá trị tại chỗ khi biết nơi đó.
 

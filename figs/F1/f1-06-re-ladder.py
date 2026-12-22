@@ -10,7 +10,7 @@ from phb.figlib import FULL, figure
 from _f1_01 import pow10
 from _f1_06 import LADDER, RE_LADDER
 
-X0, X1, LO, HI = 0.2, 5.1, -6, 10           # the page x of 10^LO and of 10^HI
+X0, X1, LO, HI = 0.2, 4.8, -6, 10           # the page x of 10^LO and of 10^HI
 Y = 0.75
 
 NAMES = {"bacterium": "bacterium", "fly": "fly", "paper case": "paper case", "ball": "ball",
@@ -35,7 +35,7 @@ def re_ladder(c):
     for k in range(LO, HI + 1, 2):
         c.tick((px(10.0**k), Y), (0, 1))
         c.label((px(10.0**k), Y - 0.04), pow10(k), pos="below", gap=2, tick=True)
-    c.text((X1 + 0.15, Y - 0.45), r"$\mathrm{Re}$", pos="left")
+    c.text((X1 + 0.15, Y), r"$\mathrm{Re}$", pos="right", gap=3)
     c.text((px(1e-3), Y + 0.68), "viscosity wins", pos="center")
     c.text((px(1e5), Y + 0.68), "inertia wins", pos="center")
     for i, (name, *_rest) in enumerate(LADDER):

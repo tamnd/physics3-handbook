@@ -2,7 +2,7 @@
 title: "Labs: g from a phone pendulum, and the data of Cavendish"
 ---
 
-Two labs measure the two numbers of this chapter. The first is a home lab. You hang your phone as the bob of a pendulum and find the local $g$ to about 0.2 percent. Then you compare it with the normal gravity of @eq:normal-gravity at your place. The second is a data lab: you take the 29 measurements of Cavendish, find the density of the Earth with its uncertainty, and from it the gravitational constant.
+This chapter has two numbers that you can find yourself, $g$ and $G$. The first lab is a home lab. You hang your phone as the bob of a pendulum and find the local $g$ to about 0.2 percent. Then you compare it with the normal gravity of @eq:normal-gravity at your place. The second is a data lab. You take the 29 measurements of Cavendish, find the density of the Earth with its uncertainty, and from it the gravitational constant.
 
 ::: lab lab:phone-pendulum-g (g from a phone pendulum) {kind=home kit=phone}
 *Goal.* Measure the period of a pendulum whose bob is your phone, at five lengths. From the slope of a straight line through the data, find the local $g$ with a standard uncertainty of about 0.2 percent. Compare it with @eq:normal-gravity for your latitude and height.
