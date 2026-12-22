@@ -22,7 +22,7 @@ To read a temperature from a glow, we need a body whose glow does not depend on 
 
 A black body is black only when it is cold. Heated, it glows, and at $\qty{6000}{K}$ it is dazzling white. Why does this matter for the stars? The surface of a star is a dense hot gas, which absorbs nearly all the light that falls on it. So its spectrum is close to that of a black body.
 
-What does the spectrum of a black body look like? Max Planck found it in 1900 [@planck1901]. Volume Q1 derives it with the idea of the quantum, [[planck-law>]], and here we state it and use it. The power that a black body at the temperature $T$ sends out per unit area of its surface, per unit wavelength and per unit solid angle is the spectral radiance
+What does the spectrum of a black body look like? Max Planck found it in 1900 [@planck1901]. Volume Q1 derives it with the idea of the quantum, [[planck-law>]], and here we state it and use it. Take a black body at the temperature $T$. The power that it sends out per unit area of its surface, per unit wavelength and per unit solid angle is the spectral radiance
 $$ B_\lambda(T) = \frac{2 h c^2}{\lambda^5} \, \frac{1}{e^{hc/(\lambda k_\mathrm{B} T)} - 1} , $$ {#eq:spc-planck}
 with the Planck constant $h = \const{h}$, the speed of light $c$ and the Boltzmann constant $k_\mathrm{B} = \const{k_B}$. A flat surface sends $\pi B_\lambda$ per unit area and per unit wavelength into the half space in front of it. This is the measure of the curves below.
 
@@ -97,7 +97,7 @@ Each square metre sends out about 63 megawatts. The surface has the area $4\pi R
 
 ## The temperature of the surface of the Sun
 
-Is the Sun a black body? It is close to one, but not equal to one. @fig:spc-sun-am0 sets the measured spectrum of sunlight above the air against the curve of a black body at $\qty{5772}{K}$ of the size of the Sun, seen from $\qty{1}{au}$. The two agree well in the red and the infrared. In the ultraviolet, though, the Sun sends out less, and in the blue more. Many dark lines cut into the measured curve, most of them in the blue and violet, and @sec:spc-sun-lines reads them.
+Is the Sun a black body? It is close to one, but not equal to one. @fig:spc-sun-am0 sets the measured spectrum of sunlight above the air against the curve of a black body. That body is at $\qty{5772}{K}$, has the size of the Sun and is seen from $\qty{1}{au}$. The two agree well in the red and the infrared. In the ultraviolet, though, the Sun sends out less, and in the blue more. Many dark lines cut into the measured curve, most of them in the blue and violet, and @sec:spc-sun-lines reads them.
 
 ::: figure fig:spc-sun-am0 {fig=a1-05-sun-am0 width=1}
 The spectrum of sunlight above the air at 1 au, per micrometre of wavelength, from 0.2 µm to 2.5 µm, from the standard table ASTM E-490 [@astm2000]. The dashed curve is the spectrum of a black body at 5772 K of the radius of the Sun, at the same distance. The visible band is drawn as a strip of colour along the wavelength axis. The measured curve is jagged with dark lines and has its highest point at 0.4505 µm. The black body peaks at 0.502 µm.

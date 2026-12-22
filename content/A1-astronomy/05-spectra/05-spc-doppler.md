@@ -58,7 +58,7 @@ How small a shift must a spectrograph see? @fig:spc-shift-scale puts the speeds 
 The size of some speeds along the line of sight, on a log scale (bottom), and the shift of H$\alpha$ that each gives by @eq:spc-radial-velocity (top). From left to right: the edge of the Sun (@ex:spc-sun-edge), the Earth on its orbit (@ex:sky-orbit-speed), the Hyades and Barnard's star from Gaia DR3 [@vallenari2023] (@sec:dst-motions), and a galaxy with $z = 0.02$. Only the size of each speed counts here. Beyond a tenth of the speed of light (shaded) the formula of first order fails.
 :::
 
-But the telescope moves too, and its motion adds to the shift. The Earth goes around the Sun at $\qty{29.8}{km/s}$ (@ex:sky-orbit-speed) and turns on its axis at up to $\qty{0.47}{km/s}$ at the equator. Over a year, a star in the plane of the orbit of the Earth seems to change its radial velocity by up to $\qty{29.8}{km/s}$ each way (@exr:spc-earth-orbit). Astronomers remove these motions, so the radial velocity in a catalogue is the speed relative to the Sun. The wavelengths of the atlas of @fig:spc-opening are moved to the frame of the Sun in the same way [@kurucz2005].
+But the telescope moves too, and its motion adds to the shift. The Earth goes around the Sun at $\qty{29.8}{km/s}$ (@ex:sky-orbit-speed) and turns on its axis at up to $\qty{0.47}{km/s}$ at the equator. Over a year, a star in the plane of the Earth's orbit seems to change its radial velocity by up to $\qty{29.8}{km/s}$ each way (@exr:spc-earth-orbit). Astronomers remove these motions, so the radial velocity in a catalogue is the speed relative to the Sun. The wavelengths of the atlas of @fig:spc-opening are moved to the frame of the Sun in the same way [@kurucz2005].
 
 ## The rotation of the Sun
 

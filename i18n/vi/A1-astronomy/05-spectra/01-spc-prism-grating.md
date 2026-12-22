@@ -1,7 +1,7 @@
 ---
 title: Lăng kính và cách tử
 source: content/A1-astronomy/05-spectra/01-spc-prism-grating.md
-source_hash: "cc84bd4a"
+source_hash: "308ef213"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Các bậc khác chứa gì? Mỗi bậc chứa một quang phổ trọn vẹn, 
 Quang phổ của ánh sáng nhìn thấy, từ 400 đến 700 nm, ở các bậc $m = 0$ đến 3 của một cách tử 600 vạch trên milimét, theo góc $\theta$ tính từ pháp tuyến, theo tỉ lệ. Bậc 0 là ánh sáng trắng ở $\theta = 0$. Bậc một trải từ 13,9° đến 24,8°, bậc hai từ 28,7° đến 57,1°, và bậc ba chạy từ 46,1° đến 556 nm ở 90°. Bậc hai và bậc ba chồng lên nhau giữa 46,1° và 57,1°. Các đường đứt nét đánh dấu H-alpha, 656,3 nm, ở 23,2° và 52,0°.
 :::
 
-Vì thế bậc hai và bậc ba chồng lên nhau. Theo @eq:spc-grating, hai bước sóng đi ra cùng một góc khi $m\lambda$ như nhau. Khi đó $\qty{600}{nm}$ ở bậc hai và $\qty{400}{nm}$ ở bậc ba cùng đi ra ở $\sin\theta = \qty{1200}{nm}/d$, và vạch thấy ở góc đó có thể là bước sóng nào cũng được. Để tránh điều này, các nhà thiên văn đặt vào chùm sáng một kính lọc màu chỉ cho dải bước sóng họ cần đi qua. Khi đó ở mỗi chỗ chỉ có một bậc đến được đầu thu. Bậc một của ánh sáng nhìn thấy không gặp vấn đề này: bậc hai của bước sóng ngắn nhất, $2 \times \qty{400}{nm}$, nằm xa hơn bậc một của bước sóng dài nhất, $\qty{700}{nm}$.
+Vì thế bậc hai và bậc ba chồng lên nhau. Theo @eq:spc-grating, hai bước sóng đi ra cùng một góc khi $m\lambda$ như nhau. Khi đó $\qty{600}{nm}$ ở bậc hai và $\qty{400}{nm}$ ở bậc ba cùng đi ra ở $\sin\theta = \qty{1200}{nm}/d$, và vạch thấy ở góc đó có thể là bước sóng nào cũng được. Để tránh điều này, các nhà thiên văn đặt vào chùm sáng một kính lọc màu chỉ cho dải bước sóng họ cần đi qua. Khi đó ở mỗi chỗ chỉ có một bậc đến được đầu thu. Bậc một của ánh sáng nhìn thấy không gặp vấn đề này. Bậc hai của bước sóng ngắn nhất, $2 \times \qty{400}{nm}$, nằm xa hơn bậc một của bước sóng dài nhất, $\qty{700}{nm}$.
 
 ## Năng suất phân giải
 

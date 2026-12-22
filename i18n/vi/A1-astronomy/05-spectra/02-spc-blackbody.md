@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng của vật nóng
 source: content/A1-astronomy/05-spectra/02-spc-blackbody.md
-source_hash: "53816898"
+source_hash: "18e39476"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Muốn đọc nhiệt độ từ ánh sáng phát ra, ta cần một vật mà �
 
 Vật đen chỉ đen khi còn lạnh. Nung nóng lên thì nó phát sáng, và ở $\qty{6000}{K}$ nó trắng chói. Điều này liên quan gì đến các ngôi sao? Bề mặt ngôi sao là chất khí đặc và nóng, hấp thụ gần như toàn bộ ánh sáng chiếu tới. Vì thế phổ của nó gần với phổ của vật đen.
 
-Phổ của vật đen trông như thế nào? Max Planck tìm ra nó năm 1900 [@planck1901]. Tập Q1 rút ra phổ này từ ý tưởng lượng tử, [[planck-law>]], còn ở đây ta phát biểu và dùng nó. Công suất mà một vật đen ở nhiệt độ $T$ phát ra trên một đơn vị diện tích bề mặt, trên một đơn vị bước sóng và trên một đơn vị góc khối là độ chói phổ
+Phổ của vật đen trông như thế nào? Max Planck tìm ra nó năm 1900 [@planck1901]. Tập Q1 rút ra phổ này từ ý tưởng lượng tử, [[planck-law>]], còn ở đây ta phát biểu và dùng nó. Xét một vật đen ở nhiệt độ $T$. Công suất mà nó phát ra trên một đơn vị diện tích bề mặt, trên một đơn vị bước sóng và trên một đơn vị góc khối là độ chói phổ
 $$ B_\lambda(T) = \frac{2 h c^2}{\lambda^5} \, \frac{1}{e^{hc/(\lambda k_\mathrm{B} T)} - 1} , $$ {#eq:spc-planck}
 với hằng số Planck $h = \const{h}$, tốc độ ánh sáng $c$ và hằng số Boltzmann $k_\mathrm{B} = \const{k_B}$. Một mặt phẳng phát ra $\pi B_\lambda$ trên một đơn vị diện tích và trên một đơn vị bước sóng vào nửa không gian phía trước nó. Đây là đại lượng của các đường cong dưới đây.
 
@@ -101,7 +101,7 @@ Mỗi mét vuông phát ra khoảng 63 megaoát. Bề mặt có diện tích $4\
 
 ## Nhiệt độ bề mặt Mặt Trời
 
-Mặt Trời có phải là vật đen không? Nó gần với vật đen, nhưng không hoàn toàn là vật đen. @fig:spc-sun-am0 đặt phổ đo được của ánh sáng Mặt Trời phía trên lớp không khí cạnh đường cong của một vật đen ở $\qty{5772}{K}$ có kích thước bằng Mặt Trời, nhìn từ $\qty{1}{au}$. Hai đường khớp nhau tốt trong vùng đỏ và vùng hồng ngoại. Nhưng trong vùng tử ngoại, Mặt Trời phát ra ít hơn, còn trong vùng lam thì nhiều hơn. Nhiều vạch tối cắt vào đường cong đo được, phần lớn ở vùng lam và tím, và @sec:spc-sun-lines sẽ đọc các vạch này.
+Mặt Trời có phải là vật đen không? Nó gần với vật đen, nhưng không hoàn toàn là vật đen. @fig:spc-sun-am0 đặt phổ đo được của ánh sáng Mặt Trời phía trên lớp không khí cạnh đường cong của một vật đen. Vật đen ấy ở $\qty{5772}{K}$, có kích thước bằng Mặt Trời và được nhìn từ $\qty{1}{au}$. Hai đường khớp nhau tốt trong vùng đỏ và vùng hồng ngoại. Nhưng trong vùng tử ngoại, Mặt Trời phát ra ít hơn, còn trong vùng lam thì nhiều hơn. Nhiều vạch tối cắt vào đường cong đo được, phần lớn ở vùng lam và tím, và @sec:spc-sun-lines sẽ đọc các vạch này.
 
 ::: figure fig:spc-sun-am0 {fig=a1-05-sun-am0 width=1}
 Phổ của ánh sáng Mặt Trời phía trên lớp không khí ở 1 au, trên mỗi micrômét bước sóng, từ 0,2 µm đến 2,5 µm, theo bảng chuẩn ASTM E-490 [@astm2000]. Đường nét đứt là phổ của một vật đen ở 5772 K có bán kính bằng Mặt Trời, ở cùng khoảng cách. Vùng nhìn thấy được vẽ thành một dải màu dọc theo trục bước sóng. Đường đo được lởm chởm với các vạch tối và có điểm cao nhất ở 0,4505 µm. Đỉnh của vật đen ở 0,502 µm.

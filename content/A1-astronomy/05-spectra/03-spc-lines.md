@@ -20,7 +20,7 @@ These experiments come down to three rules [@fraknoi2022, Section 5.3], drawn in
 Kirchhoff's laws of spectra, a sketch not to scale. A hot dense body gives a continuous spectrum (top). A hot thin gas seen against a dark sky gives an emission spectrum of bright lines (middle). A cooler thin gas in front of a hot dense body gives an absorption spectrum, dark lines in the continuous spectrum at the wavelengths of the bright lines (bottom). The gas here is hydrogen, with its four visible lines in air from the NIST Atomic Spectra Database [@kramida2026].
 :::
 
-The three rules together are **Kirchhoff's laws of spectra**. But why does a gas absorb exactly where it emits? Behind the rules lies a law that Kirchhoff found in 1860: at a given temperature, a body emits most at the wavelengths at which it absorbs most [@kirchhoff1860]. A thin gas absorbs only at the wavelengths of its lines, so it can emit only there.
+The three rules together are **Kirchhoff's laws of spectra**. But why does a gas absorb exactly where it emits? Behind the rules lies a law that Kirchhoff found in 1860. At a given temperature, a body emits most at the wavelengths at which it absorbs most [@kirchhoff1860]. A thin gas absorbs only at the wavelengths of its lines, so it can emit only there.
 
 The words "hot" and "cooler" compare the gas with what lies behind it. So the same cloud gives bright lines against the dark sky, and dark lines in front of a hotter source. The word "thin" has a meaning too: the light crosses a thin gas with few absorptions. In a dense gas the light is absorbed and sent out again many times before it escapes, and the spectrum becomes continuous.
 
@@ -100,13 +100,13 @@ The same picture holds for every atom, with levels of its own, and it also expla
 
 ## Fingerprints of the elements
 
-Each element has its own levels, and so its own set of lines. @fig:spc-element-strips shows the visible lines of hydrogen, helium, sodium and mercury [@kramida2026]. A set of lines marks an element as a fingerprint marks a person: no two elements share the same set, and a few lines at the right wavelengths are enough. Sodium, for example, has a yellow pair at $\qty{589.0}{nm}$ and $\qty{589.6}{nm}$, which merge at the scale of the figure. Mercury has a strong green line at $\qty{546.1}{nm}$, a violet pair and a yellow pair.
+Each element has its own levels, and so its own set of lines. @fig:spc-element-strips shows the visible lines of hydrogen, helium, sodium and mercury [@kramida2026]. A set of lines marks an element as a fingerprint marks a person. No two elements share the same set, and a few lines at the right wavelengths are enough. Sodium, for example, has a yellow pair at $\qty{589.0}{nm}$ and $\qty{589.6}{nm}$, which merge at the scale of the figure. Mercury has a strong green line at $\qty{546.1}{nm}$, a violet pair and a yellow pair.
 
 ::: figure fig:spc-element-strips {fig=a1-05-element-strips width=1}
 The visible lines of four elements, with wavelengths in air from the NIST Atomic Spectra Database [@kramida2026]. For helium and sodium the strips show the strongest lines. The height of a line shows its strength on a log scale within its own strip, so the strips cannot be compared with each other. Each element has a pattern of its own.
 :::
 
-An atom that has lost an electron, an ion, has other levels and so other lines. Astronomers write the neutral atom with I and the ion that has lost one electron with II: He I is helium, and Ca II is calcium with one electron gone. Molecules give bands of many close lines. The lines of a lamp tell what it holds. A sodium street lamp shines in the yellow pair of sodium, and a fluorescent tube shows the lines of mercury. @sec:spc-dvd-lab uses these lines to calibrate a spectroscope made at home.
+An atom that has lost an electron, an ion, has other levels and so other lines. Astronomers write the neutral atom with I and the ion that has lost one electron with II. So He I is helium, and Ca II is calcium with one electron gone. Molecules give bands of many close lines. The lines of a lamp tell what it holds. A sodium street lamp shines in the yellow pair of sodium, and a fluorescent tube shows the lines of mercury. @sec:spc-dvd-lab uses these lines to calibrate a spectroscope made at home.
 
 A line tells that an element is there. Its strength is another matter, because it depends also on the temperature and the density of the gas. @sec:spc-sun-lines shows how this affects the reading of the Sun.
 

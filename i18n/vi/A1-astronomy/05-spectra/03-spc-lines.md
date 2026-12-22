@@ -1,7 +1,7 @@
 ---
 title: Quang phổ vạch
 source: content/A1-astronomy/05-spectra/03-spc-lines.md
-source_hash: "e22dcb3e"
+source_hash: "b851ae68"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các thí nghiệm này quy về ba quy tắc [@fraknoi2022, Mục 5.3], vẽ tr
 Các định luật Kirchhoff về quang phổ, hình vẽ không theo tỉ lệ. Một vật nóng và đặc cho một quang phổ liên tục (trên). Một khí loãng nóng nhìn trên nền trời tối cho một quang phổ phát xạ gồm các vạch sáng (giữa). Một khí loãng nguội hơn nằm trước một vật nóng và đặc cho một quang phổ hấp thụ, tức các vạch tối trong quang phổ liên tục ở bước sóng của các vạch sáng (dưới). Khí ở đây là hiđrô, với bốn vạch nhìn thấy của nó trong không khí lấy từ Cơ sở dữ liệu Phổ nguyên tử của NIST [@kramida2026].
 :::
 
-Ba quy tắc gộp lại là **các định luật Kirchhoff về quang phổ**. Nhưng vì sao khí lại hấp thụ đúng ở chỗ nó phát xạ? Đằng sau các quy tắc là một định luật mà Kirchhoff tìm ra năm 1860: ở một nhiệt độ cho trước, vật phát xạ mạnh nhất ở những bước sóng mà nó hấp thụ mạnh nhất [@kirchhoff1860]. Khí loãng chỉ hấp thụ ở bước sóng của các vạch, nên cũng chỉ phát xạ được ở đó.
+Ba quy tắc gộp lại là **các định luật Kirchhoff về quang phổ**. Nhưng vì sao khí lại hấp thụ đúng ở chỗ nó phát xạ? Đằng sau các quy tắc là một định luật mà Kirchhoff tìm ra năm 1860. Ở một nhiệt độ cho trước, vật phát xạ mạnh nhất ở những bước sóng mà nó hấp thụ mạnh nhất [@kirchhoff1860]. Khí loãng chỉ hấp thụ ở bước sóng của các vạch, nên cũng chỉ phát xạ được ở đó.
 
 Các chữ "nóng" và "nguội hơn" so sánh khí với cái nằm phía sau nó. Vì thế cùng một đám mây cho vạch sáng trên nền trời tối, nhưng cho vạch tối khi nằm trước một nguồn nóng hơn. Chữ "loãng" cũng có nghĩa rõ ràng: ánh sáng đi qua khí loãng mà ít bị hấp thụ. Trong khí đặc, ánh sáng bị hấp thụ rồi phát lại nhiều lần trước khi thoát ra, và quang phổ trở thành liên tục.
 
@@ -104,13 +104,13 @@ Bức tranh này đúng cho mọi nguyên tử, mỗi nguyên tử với các m�
 
 ## Dấu vân tay của các nguyên tố
 
-Mỗi nguyên tố có các mức riêng, nên có bộ vạch riêng. @fig:spc-element-strips cho thấy các vạch nhìn thấy của hiđrô, heli, natri và thuỷ ngân [@kramida2026]. Bộ vạch đánh dấu một nguyên tố như dấu vân tay đánh dấu một người: không có hai nguyên tố nào chung một bộ vạch, và chỉ cần vài vạch ở đúng bước sóng là đủ. Chẳng hạn natri có một cặp vạch vàng ở $\qty{589.0}{nm}$ và $\qty{589.6}{nm}$, nhập làm một ở tỉ lệ của hình. Thuỷ ngân có một vạch lục mạnh ở $\qty{546.1}{nm}$, một cặp vạch tím và một cặp vạch vàng.
+Mỗi nguyên tố có các mức riêng, nên có bộ vạch riêng. @fig:spc-element-strips cho thấy các vạch nhìn thấy của hiđrô, heli, natri và thuỷ ngân [@kramida2026]. Bộ vạch đánh dấu một nguyên tố như dấu vân tay đánh dấu một người. Không có hai nguyên tố nào chung một bộ vạch, và chỉ cần vài vạch ở đúng bước sóng là đủ. Chẳng hạn natri có một cặp vạch vàng ở $\qty{589.0}{nm}$ và $\qty{589.6}{nm}$, nhập làm một ở tỉ lệ của hình. Thuỷ ngân có một vạch lục mạnh ở $\qty{546.1}{nm}$, một cặp vạch tím và một cặp vạch vàng.
 
 ::: figure fig:spc-element-strips {fig=a1-05-element-strips width=1}
 Các vạch nhìn thấy của bốn nguyên tố, với bước sóng trong không khí lấy từ Cơ sở dữ liệu Phổ nguyên tử của NIST [@kramida2026]. Với heli và natri, các dải chỉ vẽ những vạch mạnh nhất. Chiều cao của một vạch cho thấy cường độ của nó theo thang logarit trong dải riêng của nó, nên không thể so sánh các dải với nhau. Mỗi nguyên tố có một mẫu vạch riêng.
 :::
 
-Nguyên tử đã mất một electron, tức ion, có các mức khác nên cũng có các vạch khác. Các nhà thiên văn viết nguyên tử trung hoà với I và ion đã mất một electron với II: He I là heli, còn Ca II là canxi đã mất một electron. Phân tử cho những dải gồm nhiều vạch sát nhau. Các vạch của đèn cho biết đèn chứa gì. Đèn đường natri sáng ở cặp vạch vàng của natri, còn đèn ống huỳnh quang cho thấy các vạch của thuỷ ngân. @sec:spc-dvd-lab dùng các vạch này để hiệu chuẩn kính quang phổ tự làm ở nhà.
+Nguyên tử đã mất một electron, tức ion, có các mức khác nên cũng có các vạch khác. Các nhà thiên văn viết nguyên tử trung hoà với I và ion đã mất một electron với II. Vậy He I là heli, còn Ca II là canxi đã mất một electron. Phân tử cho những dải gồm nhiều vạch sát nhau. Các vạch của đèn cho biết đèn chứa gì. Đèn đường natri sáng ở cặp vạch vàng của natri, còn đèn ống huỳnh quang cho thấy các vạch của thuỷ ngân. @sec:spc-dvd-lab dùng các vạch này để hiệu chuẩn kính quang phổ tự làm ở nhà.
 
 Vạch cho biết nguyên tố có mặt. Còn vạch mạnh hay yếu lại là chuyện khác, vì nó còn phụ thuộc vào nhiệt độ và mật độ của khí. @sec:spc-sun-lines cho thấy điều này ảnh hưởng thế nào đến việc đọc quang phổ Mặt Trời.
 

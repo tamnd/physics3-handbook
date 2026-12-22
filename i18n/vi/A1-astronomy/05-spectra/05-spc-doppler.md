@@ -1,7 +1,7 @@
 ---
 title: Dịch chuyển Doppler
 source: content/A1-astronomy/05-spectra/05-spc-doppler.md
-source_hash: "d5ce09f3"
+source_hash: "df13aa1b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
