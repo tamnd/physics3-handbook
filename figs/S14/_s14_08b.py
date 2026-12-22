@@ -138,6 +138,15 @@ _all_b = np.concatenate([r[3] for r in LAB])
 LAB_ALL = lab_stats(_all_a, _all_b)
 LAB_N = len(_all_a)
 LAB_MAXREAD = float(max(_all_a.max(), _all_b.max()))
+assert [len(r[2]) for r in LAB] == [25, 25, 25] and LAB_N == 75 and LAB_MAXREAD == 40.0
+assert " ".join(f"{s[0]:.3f} {s[1]:+.2f} {s[2]:+.1f} {s[3]:+.1f}" for s in LAB_STATS) == \
+    "0.990 -0.04 -1.5 +1.0 1.002 +0.06 -0.5 +1.0 0.994 -0.02 -1.0 +1.0", LAB_STATS
+assert f"{LAB_ALL[0]:.3f} {LAB_ALL[1]:.2f} {LAB_ALL[2]:+.1f} {LAB_ALL[3]:+.1f}" == "0.995 0.00 -1.5 +1.0", LAB_ALL
+# the table of run 3 at whole seconds (the readings of A and B and their difference)
+LAB_TAB = [(float(t), float(a), float(b)) for t, a, b in zip(LAB[2][0][::2], LAB[2][2][::2], LAB[2][3][::2])]
+assert " ".join(f"{a:g}/{b:g}" for _, a, b in LAB_TAB) == \
+    "0/0.5 18/17.5 24/24 28.5/28 14/14.5 29.5/29.5 28.5/28.5 16/16 27/26 25/25 27/27 17/17 0/1", LAB_TAB
+assert sum(b - a for _, a, b in LAB_TAB) == 0.0
 
 
 # ------------------------------------------------------------------------------------------------ section 7
@@ -168,30 +177,29 @@ if __name__ == "__main__":
 
 
 # ------------------------------------------------------------------------------------------------ drawing helpers
-def spring_scale(c, p, q, w=0.13, dial=True):
+def spring_scale(c, p, q, w=0.12, dial=True):
     """A spring scale (a luggage scale) that lies along the line from p (its ring) to q (its hook): a ring, a body
-    with a round dial, and a hook. Gives back the point of the hook."""
+    with a round dial and a pointer, and a hook that curls round a point 0.03 past q. Gives back the middle of the
+    curl of the hook. Draw it at least 0.3 long."""
     from phb.figlib import style
     p, q = np.asarray(p, float), np.asarray(q, float)
     u = (q - p) / np.hypot(*(q - p))
     n = np.array([-u[1], u[0]])
-    L = float(np.hypot(*(q - p)))
-    r = 0.045                                            # the ring
-    c.circle(p + r * u, r, color="ink", width=style.CTRL)
-    b0, b1 = p + 2 * r * u + 0.03 * u, q - 0.1 * u       # the body
+    r = 0.035                                            # the ring
+    c.circle(tuple(p + r * u), r, color="ink", width=style.CTRL)
+    b0, b1 = p + (2 * r + 0.02) * u, q - 0.05 * u        # the body
+    c.path([tuple(p + 2 * r * u), tuple(b0)], color="ink", width=style.CTRL)
     pts = [b0 + w / 2 * n, b1 + w / 2 * n, b1 - w / 2 * n, b0 - w / 2 * n]
-    c.path(pts, color="ink", width=style.VECTOR, closed=True, fill="muted!25")
-    c.path([p + 2 * r * u, b0], color="ink", width=style.CTRL)
+    c.path([tuple(x) for x in pts], color="ink", width=style.VECTOR, closed=True, fill="muted!25")
     if dial:
         m = (b0 + b1) / 2
-        c.circle(m, 0.42 * w, color="ink", width=style.CTRL, fill="white")
-        c.path([m, m + 0.3 * w * (0.6 * u + 0.8 * n)], color="accent", width=style.CTRL)
-    c.path([b1, q], color="ink", width=style.CTRL)       # the hook: a short stem and a curl
+        c.circle(tuple(m), 0.38 * w, color="ink", width=style.CTRL, fill="white")
+        c.path([tuple(m), tuple(m + 0.3 * w * (0.6 * u + 0.8 * n))], color="accent", width=style.CTRL)
+    c.path([tuple(b1), tuple(q)], color="ink", width=style.CTRL)   # the hook: a short stem and a curl
+    hc = q + 0.03 * u
     t = np.radians(np.linspace(0, 300, 30))
-    hc = q + 0.035 * u
-    c.path([hc + 0.035 * (math.cos(a + math.pi) * u + math.sin(a + math.pi) * n) for a in t], color="ink",
-           width=style.CTRL)
-    return q + 0.035 * u
+    c.path([tuple(hc - 0.03 * (math.cos(x) * u + math.sin(x) * n)) for x in t], color="ink", width=style.CTRL)
+    return hc
 
 
 def shoe(c, heel, toe, h=0.09, fill="muted!30"):
