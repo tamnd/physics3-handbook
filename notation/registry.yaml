@@ -819,6 +819,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the factor by which every wavelength is stretched'
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the standard deviation of the residuals
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -907,6 +910,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power law; the size of a pinhole
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the momentum of a photon
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -920,6 +926,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the number of people of a city or an area
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: 'the potential of the emitter with respect to the collector; the power of a beam of light'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -1177,7 +1186,7 @@ symbols:
         meaning: the error of one reading
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
-        meaning: the depth of an electron below the top of the sea
+        meaning: 'the depth of an electron below the top of the sea; the number of electrons out for one in at a dynode'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -1251,7 +1260,7 @@ symbols:
         meaning: the radiation constant $4\sigma/c$
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
-        meaning: the area of the surface per atom
+        meaning: 'the area of the surface per atom; the intercept of a fitted line; the mean number of photons absorbed from a flash'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1392,6 +1401,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the Wien displacement constant
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the slope of a fitted line
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1482,6 +1494,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: emissivity, the same at all frequencies
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: 'the distance $1 - x$ from the end of the current'
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -1699,6 +1714,9 @@ symbols:
     local:
       - scope: F3/05-gradient
         meaning: the slope of a trail
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the gain of a photomultiplier
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -2217,10 +2235,18 @@ symbols:
     macro: 'R_\mathrm{s}'
     meaning: the resistor in series with a lamp
     volume: Q1
+    local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the series resistance of the model LED
   - latex: 'V_\mathrm{b}'
     macro: 'V_\mathrm{b}'
     meaning: the voltage across a lamp
     volume: Q1
+    local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the voltage across the LED
   - latex: 'V_\mathrm{s}'
     macro: 'V_\mathrm{s}'
     meaning: the voltage across a series resistor
@@ -2247,6 +2273,65 @@ symbols:
     macro: '\mathcal{V}'
     meaning: the volume that radiation fills
     volume: Q1
+  - latex: 'P_\mathrm{s}'
+    macro: 'P_\mathrm{s}'
+    meaning: the potential of the emitter at which the current stops
+    volume: Q1
+  - latex: 'V_\mathrm{c}'
+    macro: 'V_\mathrm{c}'
+    meaning: the contact potential of two metals
+    concept: contact-potential
+    volume: Q1
+  - latex: '\phi_\mathrm{E}'
+    macro: '\phi_\mathrm{E}'
+    meaning: the work function of the emitter
+    volume: Q1
+  - latex: '\phi_\mathrm{C}'
+    macro: '\phi_\mathrm{C}'
+    meaning: the work function of the collector
+    volume: Q1
+  - latex: '\sigma_b'
+    macro: '\sigma_b'
+    meaning: the standard error of the slope of a fitted line
+    volume: Q1
+  - latex: '\dot{N}'
+    macro: '\dot{N}'
+    meaning: the photon flux
+    concept: photon-flux
+    volume: Q1
+  - latex: 'E_\mathrm{g}'
+    macro: 'E_\mathrm{g}'
+    meaning: the band gap of a semiconductor
+    volume: Q1
+  - latex: '\lambda_\mathrm{g}'
+    macro: '\lambda_\mathrm{g}'
+    meaning: 'the threshold wavelength of a semiconductor, $hc/E_\mathrm{g}$'
+    volume: Q1
+  - latex: '\eta_\mathrm{u}'
+    macro: '\eta_\mathrm{u}'
+    meaning: the ultimate efficiency of a solar cell
+    volume: Q1
+  - latex: '\bar{N}'
+    macro: '\bar{N}'
+    meaning: the mean number of photons or electrons in a pixel
+    volume: Q1
+  - latex: 'P_n'
+    macro: 'P_n'
+    meaning: 'the probability of seeing a flash with at least $n$ absorbed photons'
+    volume: Q1
+  - latex: 'V_\mathrm{on}'
+    macro: 'V_\mathrm{on}'
+    meaning: the turn-on voltage of an LED
+    concept: turn-on-voltage
+    volume: Q1
+  - latex: 'V_5'
+    macro: 'V_5'
+    meaning: the voltage of the 5 V pin of a board
+    volume: Q1
+  - latex: 'V_\mathrm{x}'
+    macro: 'V_\mathrm{x}'
+    meaning: the voltage of a model LED at 1 mA with no series resistance
+    volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
     meaning: the number of hairs on each square centimetre
@@ -2255,6 +2340,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of the Sun
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the deflection of the electrometer
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale

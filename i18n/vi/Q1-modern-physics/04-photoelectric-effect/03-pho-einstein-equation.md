@@ -1,7 +1,7 @@
 ---
 title: Phương trình Einstein
 source: content/Q1-modern-physics/04-photoelectric-effect/03-pho-einstein-equation.md
-source_hash: "8f452e3e"
+source_hash: "5aef3b2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vì sao phần lớn các electron rời đi với năng lượng nhỏ hơn $K_
 Các electron của một kim loại lấp đầy các mức tới mặt trên của một biển, một hình phác không theo tỉ lệ. Công thoát $\phi$ là năng lượng từ mặt trên của biển tới không gian bên ngoài. Một photon nâng một electron từ mặt trên cho nó $K_\mathrm{max}$; một photon nâng một electron từ độ sâu $\delta$ cho nó $K_\mathrm{max} - \delta$.
 :::
 
-::: law law:pho-einstein (Phương trình Einstein về hiện tượng quang điện) {lean="none: a law of nature tested by measurement; Section 4 tests it with the data of Millikan, and the Lean list of Q1 asks for the algebra of thm:pho-line"}
+::: law law:pho-einstein (Phương trình Einstein về hiện tượng quang điện) {evidence=xp:pho-millikan lean="none: a law of nature tested by measurement; Section 4 tests it with the data of Millikan, and the Lean list of Q1 asks for the algebra of thm:pho-line"}
 Khi ánh sáng có tần số $\nu$ chiếu vào một kim loại sạch trong chân không, mỗi quang electron nhận năng lượng của một photon. Động năng lớn nhất của các quang electron là $K_\mathrm{max} = h\nu - \phi$, trong đó $\phi$ là công thoát của bề mặt. Không có electron nào rời đi khi $h\nu < \phi$. Định luật đúng khi mỗi electron nhận một photon, điều này đúng ở cường độ của các đèn và của Mặt Trời, và khi nhiệt độ của kim loại đủ thấp để $k_\mathrm{B}T$ nhỏ so với $h\nu - \phi$.
 :::
 
