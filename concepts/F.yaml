@@ -5,12 +5,62 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # F1 Estimation, Scaling and Dimensional Analysis
+# The mathematical concepts that F1 uses (logarithm, power function, rank, null space, least squares) have their homes
+# in Math 3.0 and are not registered here. Each home is a chapter folder until the chapter is written
+# (docs/plan/volumes/F1.md). A term in Vietnamese that is not sure stays out until the glossary fixes it.
+- id: fermi-problem
+  term:
+    en: Fermi problem
+    vi: bài toán Fermi
+  forms:
+    en: [Fermi problems]
+  home: F1/01-fermi-problems
+  prerequisites: []
+- id: geometric-mean-estimate
+  term:
+    en: geometric-mean estimate
+    vi: ước lượng bằng trung bình nhân
+  forms:
+    en: [geometric-mean estimates]
+  home: F1/01-fermi-problems
+  prerequisites: [fermi-problem]
+- id: uncertainty-factor
+  term:
+    en: factor of uncertainty
+    vi: hệ số bất định
+  forms:
+    en: [factors of uncertainty]
+  home: F1/01-fermi-problems
+  prerequisites: [fermi-problem]
 - id: order-of-magnitude
   term:
     en: order of magnitude
+    vi: bậc độ lớn
   forms:
     en: [orders of magnitude]
-  home: F1/02-orders-of-magnitude-in-nature
+  home: F1/02-orders-of-magnitude
+  prerequisites: []
+- id: logarithmic-scale
+  term:
+    en: logarithmic scale
+    vi: thang logarit
+  forms:
+    en: [logarithmic scales]
+  home: F1/02-orders-of-magnitude
+  prerequisites: [order-of-magnitude]
+- id: planck-units
+  term:
+    en: Planck units
+    vi: đơn vị Planck
+  home: F1/02-orders-of-magnitude
+  prerequisites: [order-of-magnitude]
+- id: base-quantity
+  term:
+    en: base quantity
+    vi: đại lượng cơ bản
+  forms:
+    en: [base quantities]
+  home: F1/03-units-and-dimensions
   prerequisites: []
 - id: dimension
   term:
@@ -20,12 +70,199 @@
     en: [dimensions]
   home: F1/03-units-and-dimensions
   prerequisites: []
+- id: dimensional-homogeneity
+  term:
+    en: dimensional homogeneity
+    vi: tính đồng nhất thứ nguyên
+  home: F1/03-units-and-dimensions
+  prerequisites: [dimension]
+- id: dimensionless-quantity
+  term:
+    en: dimensionless quantity
+    vi: đại lượng không thứ nguyên
+  forms:
+    en: [dimensionless quantities]
+  home: F1/03-units-and-dimensions
+  prerequisites: [dimension]
 - id: dimensional-analysis
   term:
     en: dimensional analysis
     vi: phân tích thứ nguyên
   home: F1/04-dimensional-analysis
   prerequisites: [dimension]
+- id: rayleigh-method
+  term:
+    en: Rayleigh method
+    vi: phương pháp Rayleigh
+  home: F1/04-dimensional-analysis
+  prerequisites: [dimensional-analysis]
+- id: dimensionless-constant
+  term:
+    en: dimensionless constant
+    vi: hằng số không thứ nguyên
+  forms:
+    en: [dimensionless constants]
+  home: F1/04-dimensional-analysis
+  prerequisites: [dimensional-analysis]
+- id: dimensionless-group
+  term:
+    en: dimensionless group
+    vi: nhóm không thứ nguyên
+  forms:
+    en: [dimensionless groups]
+  home: F1/05-pi-theorem
+  prerequisites: [dimensionless-quantity]
+- id: dimension-matrix
+  term:
+    en: dimension matrix
+    vi: ma trận thứ nguyên
+  home: F1/05-pi-theorem
+  prerequisites: [dimension]
+- id: buckingham-pi-theorem
+  term:
+    en: Buckingham pi theorem
+    vi: định lí pi Buckingham
+  home: F1/05-pi-theorem
+  prerequisites: [dimensionless-group, dimension-matrix]
+- id: physical-similarity
+  term:
+    en: physical similarity
+    vi: đồng dạng vật lí
+  home: F1/06-similarity
+  prerequisites: [dimensionless-group]
+- id: reynolds-number
+  term:
+    en: Reynolds number
+    vi: số Reynolds
+  home: F1/06-similarity
+  prerequisites: [dimensionless-group]
+- id: froude-number
+  term:
+    en: Froude number
+    vi: số Froude
+  home: F1/06-similarity
+  prerequisites: [dimensionless-group]
+- id: square-cube-law
+  term:
+    en: square-cube law
+  home: F1/07-scaling-laws
+  prerequisites: [dimension]
+- id: scaling-exponent
+  term:
+    en: scaling exponent
+    vi: số mũ tỉ lệ
+  forms:
+    en: [scaling exponents]
+  home: F1/07-scaling-laws
+  prerequisites: [dimensional-analysis]
+- id: isometric-scaling
+  term:
+    en: isometric scaling
+  home: F1/07-scaling-laws
+  prerequisites: [scaling-exponent]
+- id: allometric-scaling
+  term:
+    en: allometric scaling
+  home: F1/08-biological-scaling
+  prerequisites: [isometric-scaling]
+- id: metabolic-rate
+  term:
+    en: metabolic rate
+    vi: tốc độ trao đổi chất
+  home: F1/08-biological-scaling
+  prerequisites: []
+- id: kleiber-law
+  term:
+    en: Kleiber's law
+    vi: định luật Kleiber
+  home: F1/08-biological-scaling
+  prerequisites: [allometric-scaling, metabolic-rate]
+- id: power-law
+  term:
+    en: power law
+    vi: luật lũy thừa
+  forms:
+    en: [power laws]
+  home: F1/09-power-laws
+  prerequisites: [scaling-exponent, logarithmic-scale]
+- id: power-law-tail
+  term:
+    en: power-law tail
+    vi: đuôi lũy thừa
+  home: F1/09-power-laws
+  prerequisites: [power-law]
+- id: gutenberg-richter-law
+  term:
+    en: Gutenberg-Richter law
+    vi: định luật Gutenberg-Richter
+  home: F1/09-power-laws
+  prerequisites: [power-law-tail]
+- id: fractal-dimension
+  term:
+    en: fractal dimension
+    vi: số chiều fractal
+  home: F1/09-power-laws
+  prerequisites: [power-law]
+- id: similarity-variable
+  term:
+    en: similarity variable
+    vi: biến đồng dạng
+  home: F1/10-self-similarity
+  prerequisites: [dimensionless-group]
+- id: self-similar-solution
+  term:
+    en: self-similar solution
+    vi: nghiệm tự đồng dạng
+  forms:
+    en: [self-similar solutions]
+  home: F1/10-self-similarity
+  prerequisites: [similarity-variable]
+- id: blast-wave
+  term:
+    en: blast wave
+    vi: sóng nổ
+  forms:
+    en: [blast waves]
+  home: F1/10-self-similarity
+  prerequisites: [self-similar-solution, buckingham-pi-theorem]
+- id: bond-number
+  term:
+    en: Bond number
+    vi: số Bond
+  home: F1/11-physics-estimates
+  prerequisites: [capillary-length, dimensionless-group]
+- id: weisskopf-estimate
+  term:
+    en: Weisskopf estimate
+    vi: ước lượng Weisskopf
+  forms:
+    en: [Weisskopf estimates]
+  home: F1/11-physics-estimates
+  prerequisites: [order-of-magnitude]
+- id: unit-check
+  term:
+    en: unit check
+    vi: phép kiểm tra đơn vị
+  forms:
+    en: [unit checks]
+  home: F1/12-checking-answers
+  prerequisites: [dimensional-homogeneity]
+- id: limiting-case-check
+  term:
+    en: limiting-case check
+    vi: phép kiểm tra trường hợp giới hạn
+  forms:
+    en: [limiting-case checks]
+  home: F1/12-checking-answers
+  prerequisites: [dimensional-analysis]
+- id: order-of-magnitude-check
+  term:
+    en: order-of-magnitude check
+    vi: phép kiểm tra bậc độ lớn
+  forms:
+    en: [order-of-magnitude checks]
+  home: F1/12-checking-answers
+  prerequisites: [order-of-magnitude]
 # F2 Measurement and Uncertainty
 # The terms are those of the VIM (JCGM 200:2012) and the GUM (JCGM 100:2008). The probability and the statistics under
 # them (random variable, variance, covariance of random variables, the normal, uniform, Poisson and chi-square
