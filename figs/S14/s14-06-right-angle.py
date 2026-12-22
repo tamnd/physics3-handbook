@@ -26,9 +26,9 @@ def right_angle(a, b):
     pe, pn = (B / 2, 0.0), (0.0, B / 2)
     a.path([pe, (B / 2 + 1.55, 0.0)], color="muted", width=style.CTRL)
     a.path([pn, (0.0, B / 2 + 1.55)], color="muted", width=style.CTRL)
-    ph.force(a, pe, (K * RIGHT_E, 0.0))
+    a.arrow(pe, (B / 2 + K * RIGHT_E, 0.0), color="ink", width=ph.FORCE)
     a.label((B / 2 + K * RIGHT_E / 2, 0.0), r"30\,\mathrm{N}", pos="below", gap=3)
-    ph.force(a, pn, (0.0, K * RIGHT_N))
+    a.arrow(pn, (0.0, B / 2 + K * RIGHT_N), color="ink", width=ph.FORCE)
     a.label((0.0, B / 2 + K * RIGHT_N / 2), r"40\,\mathrm{N}", pos="right", gap=3)
     # the directions
     o = (-1.0, -0.75)

@@ -41,7 +41,8 @@ def sled(a):
         a.label((x0 + K * f / 2, y), rf"{abs(f)}\,\mathrm{{N}}", pos=pos, gap=2.5)
 
     ys = (0.75, 0.5, 0.25)
-    x = 0.0
+    X = -0.9           # the tail of the first arrow in (b)
+    x = X
     for k, (f, y) in enumerate(zip(SLED, ys)):
         if k:
             b.path([(x, ys[k - 1]), (x, y)], color="muted", width=style.CONSTR, dash="dotted")
@@ -52,6 +53,6 @@ def sled(a):
             b.label((x + K * f / 2, y), rf"{abs(f)}\,\mathrm{{N}}", pos="below", gap=2)
         x += K * f
     b.path([(x, ys[-1]), (x, 0.0)], color="muted", width=style.CONSTR, dash="dotted")
-    b.path([(0.0, 0.9), (0.0, -0.1)], color="muted", width=style.CONSTR)
-    ph.force(b, (0.0, 0.0), (K * SLED_NET, 0.0))
-    b.label((K * SLED_NET / 2, 0.0), rf"F_\text{{net}} = {SLED_NET}\,\mathrm{{N}}", pos="below", color="accent", gap=3)
+    b.path([(X, 0.9), (X, 0.0)], color="muted", width=style.CONSTR)
+    ph.force(b, (X, 0.0), (K * SLED_NET, 0.0))
+    b.label((X + K * SLED_NET / 2, 0.0), rf"F_\text{{net}} = {SLED_NET}\,\mathrm{{N}}", pos="below", color="accent", gap=3)

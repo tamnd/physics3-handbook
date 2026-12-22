@@ -14,9 +14,9 @@ assert [f"{m:.3f}" for m in LAB_MEAN] == ["0.811", "0.251", "0.097"] and f"{LAB_
 NAMES = ["carpet", "wooden floor", "smooth table", "no friction"]
 
 ALT = ("A graph of the size of the acceleration, in m/s squared, from 0 to 1.0, at four places along the "
-       "horizontal axis, named carpet, wooden floor, smooth table and no friction. Dots with short error bars sit "
-       "near 0.81 for the carpet, 0.25 for the wooden floor and 0.10 for the smooth table. An open circle sits at "
-       "zero for no friction. A dashed line joins the three dots and the open circle.")
+       "horizontal axis, named carpet, wooden floor, smooth table and no friction. Dots sit near 0.81 for the "
+       "carpet, 0.25 for the wooden floor and 0.10 for the smooth table. An open circle sits at zero for no "
+       "friction. A dashed line joins the three dots and the open circle.")
 
 
 @figure("s14-06-lab-decel", size=(4.6, 2.3), aspect="auto", alt=ALT)

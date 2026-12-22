@@ -49,7 +49,7 @@ The forward push of the road is not a "force of motion" that the car needs to ke
 A parachutist falls fast before her parachute opens. When it opens, she slows down quickly, and after a few seconds she falls at a steady speed of a few metres per second. From then on her velocity is constant, so she is in equilibrium.
 
 ::: example ex:fst-parachute (The pull of a parachute)
-A parachutist of mass $m = \qty{75}{kg}$, with her harness, falls straight down at a steady \qty{5.0}{m/s} under an open parachute (made-up values). The lines of the parachute pull her up. Find the size of this pull.
+A parachutist of mass $m = \qty{75}{kg}$ falls straight down at a steady \qty{5.0}{m/s} under an open parachute (made-up values). The lines of the parachute pull her up. Find the size of this pull.
 
 Body: the parachutist, without the parachute. Two forces act on her, @fig:fst-eq-parachute. Her weight pulls her down, and the lines of the parachute pull her up. The air also pushes up on her body, but at \qty{5.0}{m/s} this push is small, and the example leaves it out.
 
@@ -59,7 +59,7 @@ $$ mg = \qty{736}{N}. $$
 Check: the speed is not in the answer. At any steady speed, the pull of the lines balances the weight.
 :::
 
-::: figure fig:fst-eq-parachute {fig=s14-06-eq-parachute width=1}
+::: figure fig:fst-eq-parachute {fig=s14-06-eq-parachute width=0.8}
 A parachutist at a steady speed. (a) The parachute, its lines and the parachutist, with her velocity (open arrow). (b) The forces on the parachutist, drawn from her centre: the pull of the lines up and her weight down, with the same length.
 :::
 
@@ -77,11 +77,11 @@ The speed of Voyager 1 relative to the Sun on the first day of each year, from t
 
 So Voyager 1 is close to equilibrium, but it is not in equilibrium. The Sun still pulls it back, @fig:fst-voyager-coast. Panel (b) of @fig:fst-voyager-speed shows the effect. From 1990 to 1991 the speed fell by \qty{0.100}{km/s}. From 2015 to 2025 it fell by about \qty{0.01}{km/s} in each year, ten times less, because the pull of the Sun gets weaker as the probe gets farther away. In these ten years the speed fell by about 0.06 percent in each year. The other planets and the stars pull on the probe much less than the Sun.
 
-::: figure fig:fst-voyager-coast {fig=s14-06-voyager-coast width=1}
+::: figure fig:fst-voyager-coast {fig=s14-06-voyager-coast width=0.8}
 Voyager 1 far from the Sun (not to scale). Its velocity (open arrow) points away from the Sun, and the pull of the Sun points back toward it. The pull is small, so the probe is close to equilibrium.
 :::
 
-The drops in panel (b) are not all the same from one year to the next. The planets, mostly Jupiter, pull on the Sun, so the Sun moves a little: in these years, at \qty{9}{m/s} to \qty{16}{m/s} about the centre of the solar system. The frame of the Sun is therefore not quite an inertial frame, and the speed relative to the Sun shows this small motion as a wiggle.
+The drops in panel (b) are not all the same from one year to the next. The planets, mostly Jupiter, pull on the Sun, so the Sun moves a little: in these years, at \qty{9}{m/s} to \qty{16}{m/s} about the centre of the solar system. The frame of the Sun is therefore not exactly an inertial frame, and the speed relative to the Sun shows this small motion as a wiggle.
 
 ::: example ex:fst-voyager (A light-year at the speed of Voyager 1)
 From 2015 to 2025 the speed of Voyager 1 relative to the Sun stayed close to $v = \qty{16.96}{km/s}$: the eleven speeds of the data set have this mean, and half their range is \qty{0.049}{km/s}. At this speed, how long does the probe take to travel one light-year?

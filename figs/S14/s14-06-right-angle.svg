@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.42pt" height="169.23pt" viewBox="0 0 334.42 169.23">
 <!-- figure s14-06-right-angle from figs/S14/s14-06-right-angle.py, function right_angle; fig:fst-right-angle -->
-<metadata id="m3-figure">{"name": "s14-06-right-angle", "source": "figs/S14/s14-06-right-angle.py", "function": "right_angle", "labels": ["fig:fst-right-angle"], "sha256": "e695842163c85baa42528de9557b7ec2b6d62b647fcecb813972119d73722230", "alt": "Two panels. (a) A box seen from above. One rope pulls it to the east with 30 N and another rope pulls it to the north with 40 N. (b) Squared paper. An arrow 3 squares long points east, and from its head an arrow 4 squares long points north. A coloured arrow, the net force of 50 N, goes from the tail of the first arrow to the head of the second, at 53 degrees from east toward north."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-right-angle", "source": "figs/S14/s14-06-right-angle.py", "function": "right_angle", "labels": ["fig:fst-right-angle"], "sha256": "b08aa6ba4a9b2281580a9dc77b446e6c36c5ba2bb04a159a5056a2e37c3ec2cc", "alt": "Two panels. (a) A box seen from above. One rope pulls it to the east with 30 N and another rope pulls it to the north with 40 N. (b) Squared paper. An arrow 3 squares long points east, and from its head an arrow 4 squares long points north. A coloured arrow, the net force of 50 N, goes from the tail of the first arrow to the head of the second, at 53 degrees from east toward north."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -75,10 +75,10 @@
 <path fill="#eaebed" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 60.72 -113.1 L 88.3 -113.1 L 88.3 -85.52 L 60.72 -85.52 Z M 60.72 -113.1 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 88.3 -99.33 L 173.82 -99.33 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 74.5 -85.52 L 74.5 0 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
-<path fill="none" stroke-width="1.096" stroke="#a1381b" stroke-miterlimit="10" d="M 88.3 -99.33 L 138.07 -99.33 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
-<path fill="#a1381b" stroke-width="0.889" stroke="#a1381b" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.995, 0, 0, -0.995, 130.201, 101.11)"/>
-<path fill="none" stroke-width="1.096" stroke="#a1381b" stroke-miterlimit="10" d="M 74.5 -85.52 L 74.5 -18.09 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
-<path fill="#a1381b" stroke-width="0.889" stroke="#a1381b" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.995, -0.995, 0, 68.993, 22.321)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 88.3 -99.33 L 138.07 -99.33 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
+<path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.995, 0, 0, -0.995, 130.201, 101.11)"/>
+<path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 74.5 -85.52 L 74.5 -18.09 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
+<path fill="#1f2328" stroke-width="0.889" stroke="#1f2328" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.995, -0.995, 0, 68.993, 22.321)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 19.33 -140.69 L 38.83 -140.69 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>
 <path fill="#6b7280" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 3.4 0 L 0.82 0.94 L 1.68 0 L 0.82 -0.93 Z M 3.4 0 " transform="matrix(0.995, 0, 0, -0.995, 31.946, 142.28)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 19.33 -140.69 L 19.33 -121.21 " transform="matrix(0.995, 0, 0, -0.995, -5.165, 2.232)"/>

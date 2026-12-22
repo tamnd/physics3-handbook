@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.53pt" height="70.47pt" viewBox="0 0 287.53 70.47">
 <!-- figure s14-06-voyager-coast from figs/S14/s14-06-voyager-coast.py, function voyager_coast; fig:fst-voyager-coast -->
-<metadata id="m3-figure">{"name": "s14-06-voyager-coast", "source": "figs/S14/s14-06-voyager-coast.py", "function": "voyager_coast", "labels": ["fig:fst-voyager-coast"], "sha256": "c8429e7cc4aa386991d1cc8a65e8437d642437bc6784e22b554d377580840a05", "alt": "A drawing not to scale. On the left, a circle marked Sun. A long dashed line with a break in it runs to the right, to a small space probe. From the probe an open arrow marked velocity points to the right, away from the Sun. A short arrow marked pull of the Sun points from the probe to the left, toward the Sun."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-voyager-coast", "source": "figs/S14/s14-06-voyager-coast.py", "function": "voyager_coast", "labels": ["fig:fst-voyager-coast"], "sha256": "02d725bcdf0287e5019b99c0a1cb6b67bbcf480567cb245be42970045f28ae9f", "alt": "A drawing not to scale. On the left, a circle marked Sun. A long dashed line with a break in it runs to the right, to a small space probe. From the probe an open arrow marked velocity points to the right, away from the Sun. A short arrow marked pull of the Sun points from the probe to the left, toward the Sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -58,10 +58,10 @@
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 59.53 -37.47 C 59.53 -27.71 51.61 -19.79 41.84 -19.79 C 32.07 -19.79 24.15 -27.71 24.15 -37.47 C 24.15 -47.24 32.07 -55.16 41.84 -55.16 C 51.61 -55.16 59.53 -47.24 59.53 -37.47 Z M 59.53 -37.47 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
 </g>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 64.58 -37.47 L 135.3 -37.47 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 144.14 -37.47 L 218.64 -37.47 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 132.12 -43.79 L 138.45 -31.18 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 140.97 -43.79 L 147.29 -31.18 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 64.58 -37.47 L 125.83 -37.47 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 134.65 -37.47 L 199.7 -37.47 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 122.66 -43.79 L 128.98 -31.18 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 131.5 -43.79 L 137.82 -31.18 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
 <path fill="#cbced3" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 228.11 -41.27 L 236.95 -41.27 L 236.95 -33.7 L 228.11 -33.7 Z M 228.11 -41.27 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 228.11 -47.59 L 223.69 -37.47 L 228.11 -27.38 Z M 228.11 -47.59 " transform="matrix(0.993, 0, 0, -0.993, -20.758, 1.126)"/>
 <path fill="#ffffff" d="M 221.32 18.6 L 275.84 18.6 L 275.84 15.08 L 284 20.79 L 275.84 26.48 L 275.84 22.96 L 221.32 22.96 Z M 221.32 18.6 "/>
@@ -92,23 +92,23 @@
 <use xlink:href="#glyph-0-10" x="262.498" y="9.675"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-11" x="157.026" y="52.15"/>
-<use xlink:href="#glyph-0-1" x="161.645" y="52.15"/>
-<use xlink:href="#glyph-0-5" x="166.37" y="52.15"/>
-<use xlink:href="#glyph-0-5" x="168.72" y="52.15"/>
+<use xlink:href="#glyph-0-11" x="125.828" y="49.027"/>
+<use xlink:href="#glyph-0-1" x="130.447" y="49.027"/>
+<use xlink:href="#glyph-0-5" x="135.172" y="49.027"/>
+<use xlink:href="#glyph-0-5" x="137.522" y="49.027"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-6" x="173.294" y="52.15"/>
-<use xlink:href="#glyph-0-12" x="177.779" y="52.15"/>
+<use xlink:href="#glyph-0-6" x="142.096" y="49.027"/>
+<use xlink:href="#glyph-0-12" x="146.581" y="49.027"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-9" x="182.763" y="52.15"/>
-<use xlink:href="#glyph-0-13" x="185.575" y="52.15"/>
-<use xlink:href="#glyph-0-4" x="190.363" y="52.15"/>
+<use xlink:href="#glyph-0-9" x="151.565" y="49.027"/>
+<use xlink:href="#glyph-0-13" x="154.377" y="49.027"/>
+<use xlink:href="#glyph-0-4" x="159.165" y="49.027"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="196.566" y="52.15"/>
-<use xlink:href="#glyph-0-1" x="200.882" y="52.15"/>
-<use xlink:href="#glyph-0-2" x="205.608" y="52.15"/>
+<use xlink:href="#glyph-0-0" x="165.368" y="49.027"/>
+<use xlink:href="#glyph-0-1" x="169.684" y="49.027"/>
+<use xlink:href="#glyph-0-2" x="174.41" y="49.027"/>
 </g>
 </svg>

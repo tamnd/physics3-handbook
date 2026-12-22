@@ -20,7 +20,7 @@ ALT = ("A drawing not to scale. On the left, a circle marked Sun. A long dashed 
 def voyager_coast(c):
     c.circle(SUN, R, color="ink", fill="muted!35")
     c.text((0.0, -R), "Sun", pos="below", gap=3)
-    x0, x1, xb = R + 0.08, PROBE[0] - 0.2, 1.55
+    x0, x1, xb = R + 0.08, PROBE[0] - 0.5, 1.4
     c.path([(x0, 0.0), (xb - 0.07, 0.0)], color="muted", width=0.5, dash="dashed")
     c.path([(xb + 0.07, 0.0), (x1, 0.0)], color="muted", width=0.5, dash="dashed")
     for dx in (-0.07, 0.07):
@@ -34,4 +34,4 @@ def voyager_coast(c):
     open_arrow(c, (px + 0.2, py + 0.28), (px + 1.2, py + 0.28), color="ink", w=0.035, head=0.13)
     c.text((px + 0.7, py + 0.35), "velocity", pos="above", gap=3)
     tip = ph.force(c, (px, py), (-0.4, 0.0), kind="weight")
-    c.text(tip, "pull of the Sun", pos="below", gap=6, color="series1")
+    c.text(tip, "pull of the Sun", pos="below left", gap=4, color="series1")

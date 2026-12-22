@@ -40,8 +40,8 @@ def ring(a, b):
     for k, deg in enumerate(RING_DIRS):
         q = p + K * RING_F * u(deg)
         b.arrow(tuple(p), tuple(q), color="ink", width=style.VECTOR)
-        side = ("right", "above left", "below")[k]
+        side = (0.0, 120.0, 240.0)[k]   # out of the triangle
         b.label(tuple((p + q) / 2), rf"{RING_F:.1f}\,\mathrm{{N}}", pos=side, gap=3)
         p = q
     b.point((0.0, -0.75), color="accent", r=2.2)
-    b.label((-0.2, -0.75), r"F_\text{net} = 0", pos="below left", color="accent", gap=2)
+    b.label((0.0, -0.75), r"F_\text{net} = 0", pos="below", color="accent", gap=4)
