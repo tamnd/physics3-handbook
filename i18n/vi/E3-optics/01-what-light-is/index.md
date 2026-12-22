@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng là gì
 source: content/E3-optics/01-what-light-is/index.md
-source_hash: "1428220d"
+source_hash: "bd706915"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Chiếu một bút laser đỏ vào một bức tường cách 2 m, qua một khe hở 5 mm trên một tấm bìa. Vệt sáng trên tường rộng bằng khe hở, và chùm tia đi xuyên căn phòng theo một đường thẳng. Bây giờ hãy khoét trên tấm bìa một khe 0,10 mm, mảnh hơn một sợi tóc. Ánh sáng không tạo ra một vạch mảnh hơn. Nó loe ra thành một dải rộng 26 mm, với các dải mờ hơn ở hai bên (@fig:lit-opening). Một kính thiên văn gửi một xung của cùng loại ánh sáng đó tới một gương phản xạ trên Mặt Trăng, và xung quay trở lại sau 2,56 s.
 
 ::: figure fig:lit-opening {fig=e3-01-opening width=1}
-(a) Chùm tia của một bút laser đỏ, 650 nm, qua một khe hở 5 mm (phía trên) và một khe 0,10 mm (phía dưới), và ánh sáng trên một bức tường cách 2,0 m; các đường cong cho thấy ánh sáng trải trên tường. Sau khe hở, vệt sáng rộng bằng khe hở. Sau khe hẹp, ánh sáng loe ra thành một dải có phần giữa sáng rộng 26 mm. Hình vẽ không theo tỉ lệ dọc theo chùm tia. (b) Một xung ánh sáng đi từ Trái Đất tới một gương phản xạ trên Mặt Trăng, cách 384 400 km, và trở về, trong 2,56 s.
+(a) Chùm tia của một bút laser đỏ, 650 nm, qua một khe hở 5 mm (phía trên) và một khe 0,10 mm (phía dưới), và ánh sáng trên một bức tường cách 2,0 m. Các đường cong cho thấy ánh sáng trải trên tường. Sau khe hở, vệt sáng rộng bằng khe hở. Sau khe hẹp, ánh sáng loe ra thành một dải có phần giữa sáng rộng 26 mm. Hình vẽ không theo tỉ lệ dọc theo chùm tia. (b) Một xung ánh sáng đi từ Trái Đất tới một gương phản xạ trên Mặt Trăng, cách 384 400 km, và trở về, trong 2,56 s.
 :::
 
 Hai sự thật này đặt ra các câu hỏi của chương. Ánh sáng là gì, mà nó đi theo đường thẳng qua một ô cửa nhưng lại loe ra sau một khe hẹp? Nó đi nhanh đến đâu, và người ta đã đo một tốc độ đi xuyên một căn phòng trong 10 ns như thế nào? Và bạn nên dùng hình ảnh nào về ánh sáng cho một bài toán cụ thể: tia sáng, sóng hay trường điện từ của E1?

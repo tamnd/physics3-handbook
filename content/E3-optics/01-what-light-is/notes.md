@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Rømer did not compute a speed of light. In September 1676 he told the Academy of Sciences in Paris that the eclipse of Io of 9 November would come about ten minutes later than the tables predicted, because the Earth was then moving away from Jupiter. The eclipse came late, as he had said, and in December he explained the delay by the time that light needs [@romer1676]. Many astronomers in Paris did not accept the idea, because the eclipses of the other moons of Jupiter did not show the same delay in the tables of that time. Huygens combined Rømer's 22 minutes with the size of the Earth's orbit and found a speed of about \qty{2.2e8}{m/s} [@huygens1690]. Bradley's aberration of starlight of 1729 gave independent evidence, and after it few astronomers doubted that light needs time.
+Rømer did not compute a speed of light. In September 1676 he told the Academy of Sciences in Paris that the eclipse of Io of 9 November would come about ten minutes later than the tables predicted. The Earth was then moving away from Jupiter. The eclipse came late, as he had said, and in December he explained the delay by the time that light needs [@romer1676]. Many astronomers in Paris did not accept the idea, because the eclipses of the other moons of Jupiter did not show the same delay in the tables of that time. Huygens combined Rømer's 22 minutes with the size of the Earth's orbit and found a speed of about \qty{2.2e8}{m/s} [@huygens1690]. Bradley's aberration of starlight of 1729 gave independent evidence, and after it few astronomers doubted that light needs time.
 :::
 
 ::: note {for=history}

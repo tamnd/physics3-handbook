@@ -102,7 +102,7 @@ The time-of-flight sensor of a phone measures a distance of \qty{1.0}{m}. What i
 @fig:lit-light-times sets the light times of this section side by side. They range over twelve powers of ten, from the nanoseconds of a phone to almost an hour from Jupiter.
 
 ::: figure fig:lit-light-times {fig=e3-01-light-times width=1}
-Distances, on a scale of powers of ten, and the time light takes to cross them: \qty{1}{m} in \qty{3.3}{ns}, Fizeau's path in \qty{28.8}{\micro s}, once round the Earth in \qty{0.134}{s}, the Moon in \qty{1.28}{s}, the Sun in \qty{8.3}{min}, and Jupiter, at \qty{4.2}{au} to \qty{6.2}{au}, in 35 to 52 minutes.
+Distances, on a scale of powers of ten, and the time light takes to cross them. Light crosses \qty{1}{m} in \qty{3.3}{ns}, Fizeau's path in \qty{28.8}{\micro s} and once round the Earth in \qty{0.134}{s}. It reaches the Moon in \qty{1.28}{s}, the Sun in \qty{8.3}{min}, and Jupiter, at \qty{4.2}{au} to \qty{6.2}{au}, in 35 to 52 minutes.
 :::
 
 ::: check chk:lit-speed

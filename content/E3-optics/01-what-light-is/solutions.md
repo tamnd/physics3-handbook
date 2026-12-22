@@ -91,9 +91,9 @@ title: Solutions
 ::: solution exr:lit-io-period
 (a) The distance shrinks, so the light of each eclipse has a shorter path than the light of the one before, and it arrives earlier than the mean period predicts. As in @ex:lit-io, the distance changes by $27.3 \times 10^3 \times 152\,842 = \qty{4.17e9}{m}$ in one orbit, and by @eq:lit-light-time the light time changes by $4.17 \times 10^9/2.998 \times 10^8 = \qty{13.9}{s}$.
 
-(b) In 40 orbits, $40 \times 152\,842 = \qty{6.11e6}{s}$, the distance shrinks by $20 \times 10^3 \times 6.11 \times 10^6 = \qty{1.22e11}{m}$. The total shift is $1.22 \times 10^{11}/2.998 \times 10^8 = \qty{408}{s}$, almost seven minutes.
+(b) In 40 orbits, $40 \times 152\,842 = \qty{6.114e6}{s}$, the distance shrinks by $20 \times 10^3 \times 6.114 \times 10^6 = \qty{1.223e11}{m}$. The total shift is $1.223 \times 10^{11}/2.998 \times 10^8 = \qty{408}{s}$, almost seven minutes.
 
-(c) The observer divides the change of distance by her shift: $c = 1.22 \times 10^{11}/400 = \qty{3.06e8}{m/s}$. The relative uncertainty of the shift is $30/400 = 7.5$ percent, and $c$ has the same relative uncertainty, \qty{0.23e8}{m/s}. The defined value is inside this range.
+(c) The observer divides the change of distance by her shift: $c = 1.223 \times 10^{11}/400 = \qty{3.06e8}{m/s}$. The relative uncertainty of the shift is $30/400 = 7.5$ percent, and $c$ has the same relative uncertainty, \qty{0.23e8}{m/s}. The defined value is inside this range.
 :::
 
 ::: answer exr:lit-fizeau-design
@@ -139,13 +139,13 @@ title: Solutions
 ::: solution exr:lit-edge-wavelength
 (a) From $x_1 = 1.217\sqrt{\lambda L/2}$, $\lambda = 2(x_1/1.217)^2/L = 2 \times (0.98 \times 10^{-3}/1.217)^2/2.00 = \qty{6.48e-7}{m} = \qty{648}{nm}$.
 
-(b) The wavelength goes as $x_1^2$, so its relative uncertainty is twice that of $x_1$: $2 \times 0.05/0.98 = 0.10$. The uncertainty is $0.10 \times 648 = \qty{66}{nm}$.
+(b) The wavelength goes as $x_1^2$, so its relative uncertainty is twice that of $x_1$: $2 \times 0.05/0.98 = 0.102$. The uncertainty is $0.102 \times 648 = \qty{66}{nm}$.
 
-(c) The range 582 to \qty{714}{nm} runs from yellow to deep red, and the centre \qty{648}{nm} is red (@fig:lit-visible). A red laser pointer of \qty{650}{nm} fits.
+(c) The range 582 to \qty{714}{nm} runs from yellow to dark red, and the centre \qty{648}{nm} is red (@fig:lit-visible). A red laser pointer of \qty{650}{nm} fits.
 :::
 
 ::: answer exr:lit-best-pinhole
-(a) See the solution. (b) $a^* = \qty{0.634}{mm}$ and the least blur is \qty{1.27}{mm}, almost half of the image of the Sun, \qty{2.79}{mm}. (c) $2a^*/d' = 2\sqrt{2.44\,\lambda/d'}$.
+(a) See the solution. (b) $a^* = \qty{0.635}{mm}$ and the least blur is \qty{1.27}{mm}, almost half of the image of the Sun, \qty{2.79}{mm}. (c) $2a^*/d' = 2\sqrt{2.44\,\lambda/d'}$.
 :::
 
 ::: hint exr:lit-best-pinhole
@@ -155,7 +155,7 @@ Set $\mathrm{d}b/\mathrm{d}a = 0$, or note that the product of the two terms of 
 ::: solution exr:lit-best-pinhole
 (a) The derivative of @eq:lit-pinhole-blur is $\mathrm{d}b/\mathrm{d}a = 1 - 2.44\,\lambda d'/a^2$. It is zero for $a^2 = 2.44\,\lambda d'$, so $a^* = \sqrt{2.44\,\lambda d'}$. The second derivative $4.88\,\lambda d'/a^3$ is positive, so this is a least value (math3:N1). At $a^*$ the second term is $2.44\,\lambda d'/a^* = a^{*2}/a^* = a^*$, and $b = 2a^*$. A second way: the product of the two terms is $2.44\,\lambda d'$ for every $a$, and two positive numbers with a fixed product have the least sum when they are equal.
 
-(b) $a^* = \sqrt{2.44 \times 550 \times 10^{-9} \times 0.30} = \qty{6.34e-4}{m} = \qty{0.634}{mm}$, and the least blur is \qty{1.27}{mm}. The image of the Sun is $0.30 \times 9.30 \times 10^{-3} = \qty{2.79}{mm}$ wide, so the blur is almost half of it: you see a round spot with a soft edge, and no detail on the Sun.
+(b) $a^* = \sqrt{2.44 \times 550 \times 10^{-9} \times 0.30} = \qty{6.35e-4}{m} = \qty{0.635}{mm}$, and the least blur is \qty{1.27}{mm}. The image of the Sun is $0.30 \times 9.30 \times 10^{-3} = \qty{2.79}{mm}$ wide, so the blur is almost half of it: you see a round spot with a soft edge, and no detail on the Sun.
 
 (c) $2a^*/d' = 2\sqrt{2.44\,\lambda d'}/d' = 2\sqrt{2.44\,\lambda/d'}$, which falls as $1/\sqrt{d'}$. The image of a distant scene grows as $d'$, but the least blur grows only as $\sqrt{d'}$. So a longer camera shows smaller angles: a camera four times longer shows details half as large.
 :::

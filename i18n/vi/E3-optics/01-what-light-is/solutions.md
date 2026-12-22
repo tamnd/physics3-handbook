@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/01-what-light-is/solutions.md
-source_hash: "22848283"
+source_hash: "d581382e"
 translator: agent
 reviewed_by: ""
 ---
@@ -95,9 +95,9 @@ reviewed_by: ""
 ::: solution exr:lit-io-period
 (a) Khoảng cách giảm, nên ánh sáng của mỗi lần thực đi một quãng ngắn hơn ánh sáng của lần trước, và nó tới sớm hơn so với chu kì trung bình tiên đoán. Như trong @ex:lit-io, khoảng cách thay đổi $27{,}3 \times 10^3 \times 152\,842 = \qty{4.17e9}{m}$ trong một vòng quỹ đạo, và theo @eq:lit-light-time thời gian truyền sáng thay đổi $4{,}17 \times 10^9/2{,}998 \times 10^8 = \qty{13.9}{s}$.
 
-(b) Trong 40 vòng quỹ đạo, $40 \times 152\,842 = \qty{6.11e6}{s}$, khoảng cách giảm $20 \times 10^3 \times 6{,}11 \times 10^6 = \qty{1.22e11}{m}$. Tổng độ dịch là $1{,}22 \times 10^{11}/2{,}998 \times 10^8 = \qty{408}{s}$, gần bảy phút.
+(b) Trong 40 vòng quỹ đạo, $40 \times 152\,842 = \qty{6.114e6}{s}$, khoảng cách giảm $20 \times 10^3 \times 6{,}114 \times 10^6 = \qty{1.223e11}{m}$. Tổng độ dịch là $1{,}223 \times 10^{11}/2{,}998 \times 10^8 = \qty{408}{s}$, gần bảy phút.
 
-(c) Người quan sát chia độ thay đổi khoảng cách cho độ dịch đo được: $c = 1{,}22 \times 10^{11}/400 = \qty{3.06e8}{m/s}$. Độ bất định tương đối của độ dịch là $30/400 = 7{,}5$ phần trăm, và $c$ có cùng độ bất định tương đối, \qty{0.23e8}{m/s}. Giá trị được định nghĩa nằm trong khoảng này.
+(c) Người quan sát chia độ thay đổi khoảng cách cho độ dịch đo được: $c = 1{,}223 \times 10^{11}/400 = \qty{3.06e8}{m/s}$. Độ bất định tương đối của độ dịch là $30/400 = 7{,}5$ phần trăm, và $c$ có cùng độ bất định tương đối, \qty{0.23e8}{m/s}. Giá trị được định nghĩa nằm trong khoảng này.
 :::
 
 ::: answer exr:lit-fizeau-design
@@ -143,13 +143,13 @@ reviewed_by: ""
 ::: solution exr:lit-edge-wavelength
 (a) Từ $x_1 = 1{,}217\sqrt{\lambda L/2}$, $\lambda = 2(x_1/1{,}217)^2/L = 2 \times (0{,}98 \times 10^{-3}/1{,}217)^2/2{,}00 = \qty{6.48e-7}{m} = \qty{648}{nm}$.
 
-(b) Bước sóng tỉ lệ với $x_1^2$, nên độ bất định tương đối của nó bằng hai lần của $x_1$: $2 \times 0{,}05/0{,}98 = 0{,}10$. Độ bất định là $0{,}10 \times 648 = \qty{66}{nm}$.
+(b) Bước sóng tỉ lệ với $x_1^2$, nên độ bất định tương đối của nó bằng hai lần của $x_1$: $2 \times 0{,}05/0{,}98 = 0{,}102$. Độ bất định là $0{,}102 \times 648 = \qty{66}{nm}$.
 
 (c) Khoảng 582 tới \qty{714}{nm} trải từ vàng tới đỏ thẫm, và giá trị giữa \qty{648}{nm} là đỏ (@fig:lit-visible). Một bút laser đỏ \qty{650}{nm} là phù hợp.
 :::
 
 ::: answer exr:lit-best-pinhole
-(a) Xem lời giải. (b) $a^* = \qty{0.634}{mm}$ và độ nhòe nhỏ nhất là \qty{1.27}{mm}, gần một nửa ảnh Mặt Trời, \qty{2.79}{mm}. (c) $2a^*/d' = 2\sqrt{2{,}44\,\lambda/d'}$.
+(a) Xem lời giải. (b) $a^* = \qty{0.635}{mm}$ và độ nhòe nhỏ nhất là \qty{1.27}{mm}, gần một nửa ảnh Mặt Trời, \qty{2.79}{mm}. (c) $2a^*/d' = 2\sqrt{2{,}44\,\lambda/d'}$.
 :::
 
 ::: hint exr:lit-best-pinhole
@@ -159,7 +159,7 @@ reviewed_by: ""
 ::: solution exr:lit-best-pinhole
 (a) Đạo hàm của @eq:lit-pinhole-blur là $\mathrm{d}b/\mathrm{d}a = 1 - 2{,}44\,\lambda d'/a^2$. Nó bằng không khi $a^2 = 2{,}44\,\lambda d'$, nên $a^* = \sqrt{2{,}44\,\lambda d'}$. Đạo hàm cấp hai $4{,}88\,\lambda d'/a^3$ dương, nên đây là giá trị nhỏ nhất (math3:N1). Tại $a^*$, số hạng thứ hai là $2{,}44\,\lambda d'/a^* = a^{*2}/a^* = a^*$, và $b = 2a^*$. Cách thứ hai: tích của hai số hạng bằng $2{,}44\,\lambda d'$ với mọi $a$, và hai số dương có tích cố định thì có tổng nhỏ nhất khi chúng bằng nhau.
 
-(b) $a^* = \sqrt{2{,}44 \times 550 \times 10^{-9} \times 0{,}30} = \qty{6.34e-4}{m} = \qty{0.634}{mm}$, và độ nhòe nhỏ nhất là \qty{1.27}{mm}. Ảnh Mặt Trời rộng $0{,}30 \times 9{,}30 \times 10^{-3} = \qty{2.79}{mm}$, nên độ nhòe gần bằng một nửa ảnh: bạn thấy một đốm tròn có mép mờ, và không thấy chi tiết nào trên Mặt Trời.
+(b) $a^* = \sqrt{2{,}44 \times 550 \times 10^{-9} \times 0{,}30} = \qty{6.35e-4}{m} = \qty{0.635}{mm}$, và độ nhòe nhỏ nhất là \qty{1.27}{mm}. Ảnh Mặt Trời rộng $0{,}30 \times 9{,}30 \times 10^{-3} = \qty{2.79}{mm}$, nên độ nhòe gần bằng một nửa ảnh: bạn thấy một đốm tròn có mép mờ, và không thấy chi tiết nào trên Mặt Trời.
 
 (c) $2a^*/d' = 2\sqrt{2{,}44\,\lambda d'}/d' = 2\sqrt{2{,}44\,\lambda/d'}$, giảm theo $1/\sqrt{d'}$. Ảnh của một cảnh ở xa tăng theo $d'$, nhưng độ nhòe nhỏ nhất chỉ tăng theo $\sqrt{d'}$. Vì thế một máy ảnh dài hơn cho thấy các góc nhỏ hơn: một máy ảnh dài gấp bốn lần cho thấy các chi tiết nhỏ bằng một nửa.
 :::

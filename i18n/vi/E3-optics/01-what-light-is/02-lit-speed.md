@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng đi nhanh đến mức nào
 source: content/E3-optics/01-what-light-is/02-lit-speed.md
-source_hash: "710f3bc0"
+source_hash: "56730426"
 translator: agent
 reviewed_by: ""
 ---
@@ -106,7 +106,7 @@ Cảm biến thời gian bay của một điện thoại đo một khoảng các
 @fig:lit-light-times đặt các thời gian truyền sáng của mục này cạnh nhau. Chúng trải qua mười hai bậc lũy thừa của mười, từ các nanô giây của một chiếc điện thoại tới gần một giờ từ Sao Mộc.
 
 ::: figure fig:lit-light-times {fig=e3-01-light-times width=1}
-Các khoảng cách, trên thang lũy thừa của mười, và thời gian ánh sáng cần để đi hết chúng: \qty{1}{m} trong \qty{3.3}{ns}, đường truyền của Fizeau trong \qty{28.8}{\micro s}, một vòng quanh Trái Đất trong \qty{0.134}{s}, tới Mặt Trăng trong \qty{1.28}{s}, tới Mặt Trời trong \qty{8.3}{min}, và tới Sao Mộc, ở cách \qty{4.2}{au} tới \qty{6.2}{au}, trong 35 tới 52 phút.
+Các khoảng cách, trên thang lũy thừa của mười, và thời gian ánh sáng cần để đi hết chúng. Ánh sáng đi \qty{1}{m} trong \qty{3.3}{ns}, đường truyền của Fizeau trong \qty{28.8}{\micro s} và một vòng quanh Trái Đất trong \qty{0.134}{s}. Nó tới Mặt Trăng trong \qty{1.28}{s}, tới Mặt Trời trong \qty{8.3}{min}, và tới Sao Mộc, ở cách \qty{4.2}{au} tới \qty{6.2}{au}, trong 35 tới 52 phút.
 :::
 
 ::: check chk:lit-speed

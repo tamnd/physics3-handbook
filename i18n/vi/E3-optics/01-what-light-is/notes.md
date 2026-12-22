@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/01-what-light-is/notes.md
-source_hash: "cc59849d"
+source_hash: "91025d86"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Rømer không tính ra một tốc độ ánh sáng. Vào tháng Chín năm 1676, ông báo với Viện Hàn lâm Khoa học ở Paris rằng lần thực của Io ngày 9 tháng Mười Một sẽ đến muộn khoảng mười phút so với dự đoán của các bảng, vì khi đó Trái Đất đang đi ra xa Sao Mộc. Lần che khuất đến muộn, đúng như ông đã nói, và vào tháng Mười Hai ông giải thích sự chậm trễ bằng thời gian mà ánh sáng cần [@romer1676]. Nhiều nhà thiên văn ở Paris không chấp nhận ý tưởng này, vì các lần che khuất của các vệ tinh khác của Sao Mộc không cho thấy cùng sự chậm trễ trong các bảng thời đó. Huygens kết hợp con số 22 phút của Rømer với kích thước quỹ đạo của Trái Đất và tìm được một tốc độ khoảng \qty{2.2e8}{m/s} [@huygens1690]. Quang sai của ánh sáng sao do Bradley tìm ra năm 1729 cho một bằng chứng độc lập, và sau đó ít nhà thiên văn còn nghi ngờ rằng ánh sáng cần thời gian.
+Rømer không tính ra một tốc độ ánh sáng. Vào tháng Chín năm 1676, ông báo với Viện Hàn lâm Khoa học ở Paris rằng lần thực của Io ngày 9 tháng Mười Một sẽ đến muộn khoảng mười phút so với dự đoán của các bảng. Khi đó Trái Đất đang đi ra xa Sao Mộc. Lần thực đến muộn, đúng như ông đã nói, và vào tháng Mười Hai ông giải thích sự chậm trễ bằng thời gian mà ánh sáng cần [@romer1676]. Nhiều nhà thiên văn ở Paris không chấp nhận ý tưởng này, vì các lần thực của các vệ tinh khác của Sao Mộc không cho thấy cùng sự chậm trễ trong các bảng thời đó. Huygens kết hợp con số 22 phút của Rømer với kích thước quỹ đạo của Trái Đất và tìm được một tốc độ khoảng \qty{2.2e8}{m/s} [@huygens1690]. Quang sai của ánh sáng sao do Bradley tìm ra năm 1729 cho một bằng chứng độc lập, và sau đó ít nhà thiên văn còn nghi ngờ rằng ánh sáng cần thời gian.
 :::
 
 ::: note {for=history}
