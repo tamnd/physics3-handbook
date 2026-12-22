@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/exercises.md
-source_hash: "7f3a2b99"
+source_hash: "73fe3de6"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,4 +86,62 @@ Một hạt trên một đường thẳng ở trạng thái $\psi(x) = e^{-x^2/4
 
 ::: figure fig:ftr-exr-wave-packet {fig=f4-03-exr-wave-packet width=1}
 Bó sóng của @exr:ftr-wave-packet, vẽ với $k_0 s = 8$. (a) Phần thực của $\psi$ (màu mực) và đường bao $\pm e^{-x^2/4s^2}$ của nó (nét đứt), theo $x/s$. (b) $|\tilde{\psi}|^2$, chia cho đỉnh của nó, theo $(k - k_0)s$ (màu nhấn), với bề rộng căn quân phương $\Delta k\,s = 1/2$ được đánh dấu ở mỗi phía của tâm (các chấm, tại $e^{-1/2} = 0{,}607$).
+:::
+
+## Nhiễu xạ
+
+::: exercise exr:ftr-slit-width {level=1 kind=computation}
+Bút laser xanh lục \qty{532}{nm} chiếu qua một khe lên bức tường cách \qty{2.0}{m}. Hai vết tối đầu tiên ở hai bên tâm cách nhau \qty{26.0}{mm}. (a) Tìm bề rộng khe. (b) Kiểm tra rằng bức tường nằm trong trường xa. (c) Với bút laser đỏ \qty{650}{nm}, các vết tối cách nhau bao xa?
+:::
+
+::: exercise exr:ftr-far-field {level=1 kind=estimation}
+Ánh sáng \qty{650}{nm} đi qua một khe. (a) Tìm $d^2/\lambda$ cho khe \qty{0.5}{mm} và cho khe \qty{2}{mm}. (b) Lớp học dài \qty{8}{m}. Với khe nào thì cuối phòng cho thấy hình nhiễu xạ của @eq:ftr-slit? (c) Có thể đặt gì sau khe còn lại để vẫn thấy trường xa của khe ấy?
+:::
+
+::: exercise exr:ftr-grating {level=2 kind=derivation}
+Cách tử có $N$ khe rộng $d$, tâm các khe cách nhau $s$. (a) Viết độ mở thành một khe tích chập với $N$ điểm, rồi dùng quy tắc dịch và tổng cấp số nhân để chứng tỏ rằng
+$$ I(\theta) \propto \operatorname{sinc}^2\frac{qd}{2}\,\frac{\sin^2(Nqs/2)}{\sin^2(qs/2)} , \qquad q = k\sin\theta . $$
+(b) Chứng tỏ rằng các đỉnh sáng nằm tại $\sin\theta = m\lambda/s$ và cao gấp $N^2$ lần đỉnh của một khe. (c) Chứng tỏ rằng không điểm đầu tiên cạnh một đỉnh cách đỉnh ấy $\lambda/(Ns)$ theo $\sin\theta$, và giữa hai đỉnh sáng có $N - 2$ đỉnh yếu. @fig:ftr-exr-grating vẽ hình nhiễu xạ với $N = 5$.
+:::
+
+::: figure fig:ftr-exr-grating {fig=f4-03-exr-grating width=1}
+Cách tử của @exr:ftr-grating với $N = 5$ khe rộng $d = \qty{0.10}{mm}$, cách nhau $s = \qty{0.50}{mm}$, với $\lambda = \qty{650}{nm}$ và $L = \qty{2.5}{m}$. Ánh sáng trên tường (màu nhấn), chia cho $N^2$ lần đỉnh của một khe, nằm dưới hình nhiễu xạ của một khe (nét đứt), theo $y$ từ \qty{-20}{mm} tới \qty{20}{mm}. Các đỉnh sáng cách nhau \qty{3.25}{mm}, và giữa hai đỉnh liền nhau có ba đỉnh yếu.
+:::
+
+::: exercise exr:ftr-two-slit-orders {level=1 kind=computation}
+Hai khe rộng \qty{0.10}{mm}, tâm cách nhau \qty{0.30}{mm}, được chiếu bằng ánh sáng \qty{532}{nm} và quan sát trên bức tường cách \qty{1.5}{m}. (a) Tìm khoảng vân và vị trí không điểm đầu tiên của đường bao. (b) Những bậc nào bị mất? (c) Bao nhiêu vân sáng nằm trong búp giữa của đường bao?
+:::
+
+::: exercise exr:ftr-beam-moon {level=2 kind=estimation}
+Dùng @eq:ftr-beam-spread. (a) Bút laser đỏ với $w = \qty{0.5}{mm}$ chĩa vào Mặt Trăng, cách \qty{3.844e8}{m}. Ước lượng bán kính vệt sáng ở đó. (b) Đài thiên văn gửi ánh sáng xanh lục \qty{532}{nm} qua kính thiên văn, thành chùm tia với $w = \qty{0.5}{m}$. Ước lượng bán kính vệt sáng. (c) Không khí làm lệch chùm tia ngẫu nhiên khoảng một giây cung. Khi đó vệt sáng lớn cỡ nào, và điều gì quyết định kích thước ấy?
+:::
+
+::: exercise exr:ftr-lab-green {level=2 kind=data}
+Bài thí nghiệm của @sec:ftr-hair-lab tìm được $d = \qty{71.8}{\mu m}$ với bút laser đỏ \qty{650}{nm}, từ độ dốc \qty{22.626}{mm} ở \qty{2.500}{m}. (a) Mười hai vết tối, sáu ở mỗi bên, phải nằm gọn trên tờ giấy dài \qty{297}{mm}. Tìm $L$ lớn nhất còn cho phép điều đó. (b) Dự đoán độ dốc ở \qty{2.500}{m} với bút laser xanh lục \qty{532}{nm}. (c) Một sinh viên đo được độ dốc \qty{18.40}{mm} với bút xanh lục, có bước sóng đã biết chính xác. Từ đó tìm bề rộng sợi tóc, rồi bước sóng của bút đỏ.
+:::
+
+## Lấy mẫu
+
+::: exercise exr:ftr-alias-tone {level=1 kind=computation}
+Âm \qty{30}{kHz}, quá cao để tai nghe được, tới máy ghi lấy mẫu ở \qty{44.1}{kHz} mà không có bộ lọc phía trước. (a) Biến đổi của âm có hai vạch, tại $\pm\qty{30}{kHz}$. Dùng @eq:ftr-copies để tìm nơi các bản sao của hai vạch rơi vào giữa $-\qty{22.05}{kHz}$ và \qty{22.05}{kHz}. (b) Người nghe nghe thấy gì khi các mẫu được phát lại? (c) Tốc độ thấp nhất ghi được âm ở đúng tần số thật là bao nhiêu? @fig:ftr-exr-alias-tone vẽ các vạch và các bản sao.
+:::
+
+::: figure fig:ftr-exr-alias-tone {fig=f4-03-exr-alias-tone width=1}
+Âm của @exr:ftr-alias-tone. Hai vạch của âm tại $\pm\qty{30}{kHz}$ (màu nhấn) và các bản sao dời đi những bội số của \qty{44.1}{kHz} (màu mực), theo $\nu$ từ \qty{-80}{kHz} tới \qty{80}{kHz}. Dải tô bóng từ \qty{-22.05}{kHz} tới \qty{22.05}{kHz} là phần mà các mẫu có thể cho thấy.
+:::
+
+::: exercise exr:ftr-dft-decay {level=2 kind=computation}
+Hàm suy giảm $f(t) = e^{-\gamma t}$ khi $t \ge 0$, bằng không trước đó, được lấy mẫu với $\gamma T_\mathrm{s} = 0{,}1$, từ $n = 0$, trên một bản ghi đủ dài để sự suy giảm kết thúc. (a) Chứng tỏ rằng $T_\mathrm{s}F_0 = T_\mathrm{s}/(1 - e^{-\gamma T_\mathrm{s}})$, và so sánh $\gamma T_\mathrm{s}F_0$ với $\gamma\tilde{f}(0) = 1$. (b) Tính mẫu tại $t = 0$ với trọng số $1/2$, rồi so sánh lại. (c) Dùng @eq:ftr-copies để giải thích phần còn lại. @fig:ftr-exr-dft-decay vẽ các mẫu và $T_\mathrm{s}F_k$.
+:::
+
+::: figure fig:ftr-exr-dft-decay {fig=f4-03-exr-dft-decay width=1}
+Hàm suy giảm của @exr:ftr-dft-decay với $\gamma T_\mathrm{s} = 0{,}1$. (a) $e^{-\gamma t}$ (nét đứt) và các mẫu (chấm), theo $\gamma t$ từ $-1$ tới $5$; mẫu tại $t = 0$ (vòng tròn rỗng) nằm ngay chỗ nhảy. (b) Phần thực của $\gamma T_\mathrm{s}F_k$ khi giữ đủ các mẫu (chấm) và khi mẫu đầu được chia đôi (vòng tròn rỗng), trên phần thực $1/(1 + \omega^2/\gamma^2)$ của $\gamma\tilde{f}$ (màu nhấn), theo $\omega/\gamma$ từ $0$ tới $10$.
+:::
+
+::: exercise exr:ftr-fft-cost {level=1 kind=estimation}
+Máy tính làm $10^9$ phép nhân mỗi giây. (a) Tổng cho $F_k$ với $N = 2^{20}$ mẫu, tốn $N^2$ phép nhân, mất bao lâu? (b) Biến đổi nhanh, tốn $N\log_2 N$ phép nhân, mất bao lâu? (c) Biến đổi nhanh nhanh hơn bao nhiêu lần?
+:::
+
+::: exercise exr:ftr-sinc-energy {level=3 kind=derivation}
+Cho $f$ không có tần số nào bằng hoặc trên $\omega_\mathrm{s}/2$, và cho $s_n(t) = \operatorname{sinc}\bigl(\pi(t - nT_\mathrm{s})/T_\mathrm{s}\bigr)$ là các hàm sinc của @eq:ftr-reconstruction. (a) Tìm biến đổi của $s_n$. (b) Chứng tỏ rằng $\int s_n s_m\,\mathrm{d}t = T_\mathrm{s}$ khi $n = m$ và bằng $0$ trong mọi trường hợp khác. (c) Suy ra $\int|f|^2\,\mathrm{d}t = T_\mathrm{s}\sum_n|f(nT_\mathrm{s})|^2$: năng lượng của tín hiệu bằng tổng bình phương các mẫu, nhân với bước.
 :::
