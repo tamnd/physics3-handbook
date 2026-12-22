@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.87pt" height="90.12pt" viewBox="0 0 368.87 90.12">
 <!-- figure b1-01-four-balls from figs/B1/b1-01-four-balls.py, function four_balls; fig:kck-four-balls -->
-<metadata id="m3-figure">{"name": "b1-01-four-balls", "source": "figs/B1/b1-01-four-balls.py", "function": "four_balls", "labels": ["fig:kck-four-balls"], "sha256": "d5772da0b74dd5e985b79948a88071442881ff42ccaaccb4b8b4264b9f547d92", "alt": "Four balls in a row: a shot, a football, a ping-pong ball and a beach ball, each with a weight arrow down of the same length and a drag arrow to the left. The drag arrow of the shot is too short to see. That of the football is a little shorter than its weight arrow, that of the ping-pong ball about one and a half times as long, and that of the beach ball about two and a half times as long."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-four-balls", "source": "figs/B1/b1-01-four-balls.py", "function": "four_balls", "labels": ["fig:kck-four-balls"], "sha256": "1f8729b426d58159d56996cdc01457b7a0fabfa11cb10b2dd52a07f84cd62b6f", "alt": "Four balls in a row: a shot, a football, a ping-pong ball and a beach ball, each with a weight arrow down of the same length and a drag arrow to the left. The drag arrow of the shot is too short to see. That of the football is a little shorter than its weight arrow, that of the ping-pong ball about one and a half times as long, and that of the beach ball about two and a half times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
