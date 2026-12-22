@@ -94,7 +94,7 @@ title: Solutions
 :::
 
 ::: answer exr:hwk-stir
-(a) About \qty{1.05}{kJ}. (b) About 35 minutes. (c) The cup loses heat to the room about as fast as a spoon can give it work.
+(a) About \qty{1.05}{kJ}. (b) About 35 minutes. (c) The cup loses heat to the room much faster than a spoon can give it work.
 :::
 
 ::: solution exr:hwk-stir

@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: bi thép ấm lên khi rơi"
 source: content/T1-thermal-physics/03-heat-and-work/06-hwk-shot-lab.md
-source_hash: "56ed36da"
+source_hash: "0af5a779"
 translator: agent
 reviewed_by: ""
 ---

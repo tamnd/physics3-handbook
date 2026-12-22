@@ -3850,6 +3850,6 @@ symbols:
     meaning: 'the change of the internal energy, $U_2 - U_1$'
     concept: internal-energy
     volume: T1
-  - latex: 'W_{\text{by}}'
+  - latex: 'W'''
     meaning: the work done by a system, in books on engines
     volume: T1

@@ -1,7 +1,7 @@
 ---
 title: Nguyên lí thứ nhất của nhiệt động lực học
 source: content/T1-thermal-physics/03-heat-and-work/03-hwk-first-law.md
-source_hash: "3dba8502"
+source_hash: "d12950de"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Khối khí nhận một ít nhiệt lượng, đồng thời pit-tông thực h
 Bằng chứng đến từ những thí nghiệm ngăn không cho nhiệt lượng đi vào. Bọc hệ trong thành đoạn nhiệt, để không có nhiệt lượng nào qua biên. Rồi thực hiện công lên hệ theo cách nào tùy ý, và quan sát trạng thái của hệ thay đổi ra sao.
 
 ::: experiment xp:hwk-joule-materials (Thí nghiệm của Joule với nước, thủy ngân và sắt)
-Joule cho nước vào bình kín ít để nhiệt lọt qua, và dùng các quả nặng rơi để quay một cánh guồng trong đó. Ông đo công của các quả nặng và độ tăng nhiệt độ, có hiệu chỉnh nhỏ cho phần nhiệt lượng thất thoát. Sau đó ông làm lại với thủy ngân thay cho nước. Trong loạt thứ ba, ông cho hai vòng gang cọ xát vào nhau trong thủy ngân. Với mỗi cách, ông tìm công cần để làm nóng thêm một đơn vị. Các giá trị từ cánh guồng trong nước, cánh guồng trong thủy ngân và các vòng gang khớp nhau tới dưới \qty{1}{\%} [@joule1850].
+Joule cho nước vào bình kín ít để nhiệt lọt qua, và dùng các quả nặng rơi để quay một bánh guồng trong đó. Ông đo công của các quả nặng và độ tăng nhiệt độ, có hiệu chỉnh nhỏ cho phần nhiệt lượng thất thoát. Sau đó ông làm lại với thủy ngân thay cho nước. Trong loạt thứ ba, ông cho hai vòng gang cọ xát vào nhau trong thủy ngân. Với mỗi cách, ông tìm công cần để làm nóng thêm một đơn vị. Các giá trị từ bánh guồng trong nước, bánh guồng trong thủy ngân và các vòng gang khớp nhau tới dưới \qty{1}{\%} [@joule1850].
 :::
 
 Joule và những người khác còn dùng dòng điện và sự nén khí, và cũng được cùng kết quả. Cách thực hiện công không quan trọng, chỉ trạng thái đầu và trạng thái cuối là đáng kể. Đưa hệ từ trạng thái này sang trạng thái khác bên trong thành đoạn nhiệt thì mọi con đường đều cần cùng một công.
@@ -31,7 +31,7 @@ $$ \Delta U = Q + W . $$ {#eq:hwk-first-law}
 
 Ở đây $Q$ là nhiệt lượng đi vào hệ và $W$ là công mà môi trường xung quanh thực hiện lên hệ, như ở @sec:hwk-heat-and-work. Cả hai đều có thể âm. Nhiệt lượng rời khỏi hệ làm $Q$ âm. Công mà hệ thực hiện lên môi trường xung quanh, như khi khí đẩy pit-tông ra, làm $W$ âm. Với các dấu này, mọi đường vào đều mang dấu cộng. Đây là lựa chọn của Schroeder [@schroeder2000, Section 1.4], và toàn bộ T1 giữ nguyên lựa chọn đó.
 
-Nhiều sách về động cơ chọn cách ngược lại. Họ tính công $W_{\text{by}}$ mà hệ thực hiện lên môi trường xung quanh, vì động cơ có mặt là để sinh công. Khi đó $W_{\text{by}} = -W$, và định luật được viết $\Delta U = Q - W_{\text{by}}$. Vật lí vẫn như nhau, nên trước khi dùng công thức từ sách khác, hãy xem nó dùng công nào.
+Nhiều sách về động cơ chọn cách ngược lại. Họ tính công $W'$ mà hệ thực hiện lên môi trường xung quanh, vì động cơ có mặt là để sinh công. Khi đó $W' = -W$, và định luật được viết $\Delta U = Q - W'$. Vật lí vẫn như nhau, nên trước khi dùng công thức từ sách khác, hãy xem nó dùng công nào.
 
 ::: example ex:hwk-gas-accounts (Sổ năng lượng của một khối khí)
 (a) Một khối khí nhận \qty{500}{J} nhiệt lượng trong khi pit-tông thực hiện \qty{200}{J} công lên nó. Tìm độ biến thiên nội năng. (b) Cũng khối khí ấy nhận \qty{500}{J} nhiệt lượng và đẩy pit-tông ra, thực hiện \qty{200}{J} công lên pit-tông. Tìm lại độ biến thiên nội năng. (c) Khối khí ở (b) là \qty{1.0}{mol} khí lí tưởng đơn nguyên tử. Tìm độ biến thiên nhiệt độ.
@@ -66,7 +66,7 @@ Mỗi lần nảy, quả bóng bị bẹp lại, và nó không bật ra mạnh 
 
 Nguyên lí thứ nhất ra đời từ công việc của nhiều người trong vài năm. Năm 1842, Julius Robert Mayer, một bác sĩ người Đức, lập luận rằng nhiệt và chuyển động biến đổi qua lại theo một tỉ lệ cố định [@mayer1842]. Từ số liệu về sự nung nóng không khí, ông tìm ra rằng một vật nặng rơi khoảng \qty{365}{m} có thể làm một lượng nước cùng trọng lượng nóng thêm \qty{1}{K}. Tức là \qty{3.6}{kJ} cho mỗi kilôgam và mỗi kelvin, thấp hơn giá trị ngày nay khoảng \qty{14}{\%}, vì số liệu về không khí thời đó chưa tốt.
 
-Từ năm 1843, James Prescott Joule đo cùng tỉ lệ đó trong phòng thí nghiệm. Ông dùng dòng điện, sự nén không khí, và từ năm 1845, cánh guồng [@joule1845]. Bản báo cáo đầy đủ năm 1850 của ông cho một giá trị lệch giá trị ngày nay không quá \qty{0.7}{\%} [@joule1850].
+Từ năm 1843, James Prescott Joule đo cùng tỉ lệ đó trong phòng thí nghiệm. Ông dùng dòng điện, sự nén không khí, và từ năm 1845, bánh guồng [@joule1845]. Bản báo cáo đầy đủ năm 1850 của ông cho một giá trị lệch giá trị ngày nay không quá \qty{0.7}{\%} [@joule1850].
 
 Năm 1847, Hermann Helmholtz, khi đó là bác sĩ quân y trẻ, đọc bài báo trước Hội Vật lí Berlin [@helmholtz1847]. Ông chỉ ra rằng có một đại lượng được bảo toàn xuyên suốt cơ học, nhiệt, điện và từ. Ông gọi nó là Kraft, tiếng Đức nghĩa là lực, nhưng đó chính là cái mà ngày nay ta gọi là năng lượng.
 

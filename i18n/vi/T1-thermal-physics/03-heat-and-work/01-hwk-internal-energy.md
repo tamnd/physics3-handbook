@@ -1,7 +1,7 @@
 ---
 title: Nội năng
 source: content/T1-thermal-physics/03-heat-and-work/01-hwk-internal-energy.md
-source_hash: "8ddb16da"
+source_hash: "ce82aa01"
 translator: agent
 reviewed_by: ""
 ---

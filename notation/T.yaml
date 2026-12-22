@@ -246,7 +246,7 @@ symbols:
     concept: ""
     volume: T1/03-heat-and-work
     local: false
-  - latex: 'W_{\text{by}}'
+  - latex: 'W'''
     macro: ""
     meaning: work done by a system, in the books of engineering
     concept: ""

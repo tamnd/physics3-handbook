@@ -27,7 +27,7 @@ $$ \Delta U = Q + W . $$ {#eq:hwk-first-law}
 
 Here $Q$ is the heat that goes into the system and $W$ is the work that the surroundings do on it, as in @sec:hwk-heat-and-work. Either one can be negative. Heat that leaves the system makes $Q$ negative. Work that the system does on its surroundings, such as a gas that pushes a piston out, makes $W$ negative. With these signs, every way in counts as plus. This is the choice of Schroeder [@schroeder2000, Section 1.4], and the whole of T1 keeps it.
 
-Many books on engines make the other choice. They count the work $W_{\text{by}}$ that the system does on its surroundings, since an engine exists to do work. Then $W_{\text{by}} = -W$, and the law reads $\Delta U = Q - W_{\text{by}}$. The physics is the same, so before you use a formula from another book, check which work it means.
+Many books on engines make the other choice. They count the work $W'$ that the system does on its surroundings, since an engine exists to do work. Then $W' = -W$, and the law reads $\Delta U = Q - W'$. The physics is the same, so before you use a formula from another book, check which work it means.
 
 ::: example ex:hwk-gas-accounts (The accounts of a gas)
 (a) A gas takes in \qty{500}{J} of heat while a piston does \qty{200}{J} of work on it. Find the change of its internal energy. (b) The same gas takes in \qty{500}{J} of heat and pushes the piston out, doing \qty{200}{J} of work on it. Find the change again. (c) The gas in (b) is \qty{1.0}{mol} of a monatomic ideal gas. Find the change of its temperature.

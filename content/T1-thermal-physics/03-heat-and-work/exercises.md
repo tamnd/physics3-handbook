@@ -37,7 +37,7 @@ Use the first law, with $W$ the work done on the system, to find the missing qua
 :::
 
 ::: exercise exr:hwk-brake {level=2 kind=computation}
-A cyclist and her bicycle have a mass of \qty{90}{kg}. (a) She brakes from \qty{8.0}{m/s} to rest. How much internal energy do the brakes and the rims gain? (b) Half of it goes into an aluminium rim of \qty{0.80}{kg}, and aluminium needs \qty{900}{J} to warm \qty{1}{kg} by \qty{1}{K}. By how much does the rim warm? (c) She rides \qty{100}{m} down a hill at a steady speed, braking all the way. Half of the energy goes into two rims of \qty{0.80}{kg} each. By how much do they warm, if no heat leaves them?
+A cyclist and her bicycle have a mass of \qty{90}{kg}. (a) She brakes from \qty{8.0}{m/s} to rest. How much internal energy do the brakes and the rims gain? (b) Half of it goes into an aluminium rim of \qty{0.80}{kg}, and aluminium needs \qty{900}{J} to warm \qty{1}{kg} by \qty{1}{K}. By how much does the rim warm? (c) She rides down a hill \qty{100}{m} high at a steady speed, braking all the way. Half of the energy goes into two rims of \qty{0.80}{kg} each. By how much do they warm, if no heat leaves them?
 :::
 
 ::: exercise exr:hwk-ball-bounces {level=2 kind=computation}

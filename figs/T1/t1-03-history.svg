@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.02pt" height="164.58pt" viewBox="0 0 241.02 164.58">
 <!-- figure t1-03-history from figs/T1/t1-03-history.py, function history; fig:hwk-history -->
-<metadata id="m3-figure">{"name": "t1-03-history", "source": "figs/T1/t1-03-history.py", "function": "history", "labels": ["fig:hwk-history"], "sha256": "4730fa3208a1c6ecaf19ebbecbbcd139a15a30800bfa55e6ff37edb334b340e2", "alt": "A graph of Joule's values of the mechanical equivalent of heat, in joules per kilogram per kelvin, from 4000 to 4900, against the year, from 1840 to 1880. In 1843 open dots mark 4509 from a coil turned between magnets and 4143 from water forced through tubes. In 1845 a filled dot marks 4788 from the first paddle wheel and an open dot 4277 from air. Filled dots for the paddle wheel follow at 4205 in 1847, 4157 in 1850 and 4157 in 1878. A dashed line marks the modern value, 4186."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-history", "source": "figs/T1/t1-03-history.py", "function": "history", "labels": ["fig:hwk-history"], "sha256": "34b314c6d7c030e99491110abca3b0f04752c3e69ec9abe5e6fcbd258369ee90", "alt": "A graph of Joule's values of the mechanical equivalent of heat, in joules per kilogram per kelvin, from 4000 to 4900, against the year, from 1840 to 1880. In 1843 open dots mark 4509 from a coil turned between magnets and 4143 from water forced through tubes. In 1845 a filled dot marks 4788 from the first paddle wheel and an open dot 4277 from air. Filled dots for the paddle wheel follow at 4205 in 1847, 4157 in 1850 and 4157 in 1878. A dashed line marks the modern value, 4186."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -297,13 +297,13 @@
 <use xlink:href="#glyph-2-16" x="101.196" y="71.8"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="28.2" y="130.94"/>
-<use xlink:href="#glyph-2-13" x="31.022" y="130.94"/>
-<use xlink:href="#glyph-2-18" x="35.764" y="130.94"/>
+<use xlink:href="#glyph-2-14" x="35.484" y="130.94"/>
+<use xlink:href="#glyph-2-13" x="38.306" y="130.94"/>
+<use xlink:href="#glyph-2-18" x="43.047" y="130.94"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="40.256" y="130.94"/>
-<use xlink:href="#glyph-2-19" x="44.247" y="130.94"/>
+<use xlink:href="#glyph-2-7" x="47.539" y="130.94"/>
+<use xlink:href="#glyph-2-19" x="51.531" y="130.94"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-11" x="53.937" y="103.787"/>

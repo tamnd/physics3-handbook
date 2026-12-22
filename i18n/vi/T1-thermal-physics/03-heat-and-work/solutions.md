@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/03-heat-and-work/solutions.md
-source_hash: "362fc88e"
+source_hash: "acaf7031"
 translator: agent
 reviewed_by: ""
 ---
@@ -142,7 +142,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:hwk-engine-turn
-(a) Động cơ trở về trạng thái ban đầu, nên $\Delta U = 0$. (b) Nhiệt lượng thực là $Q = 1200 - 800 = \qty{400}{J}$, và $W = -Q = \qty{-400}{J}$. Động cơ sinh ra công \qty{400}{J}. (c) $400/1200 = 1/3$.
+(a) Động cơ trở về trạng thái ban đầu, nên $\Delta U = 0$. (b) Nhiệt lượng toàn phần là $Q = 1200 - 800 = \qty{400}{J}$, và $W = -Q = \qty{-400}{J}$. Động cơ sinh ra công \qty{400}{J}. (c) $400/1200 = 1/3$.
 :::
 
 ::: answer exr:hwk-joule-totals
@@ -182,7 +182,7 @@ $W = -p\,\Delta V = -\qty{100}{kPa} \times \qty{0.5}{L} = \qty{-50}{J}$. Với k
 :::
 
 ::: hint exr:hwk-squeeze-two-ways
-Ở câu (b), tìm áp suất cuối từ @eq:hwk-adiabat, rồi tìm nhiệt độ từ phương trình khí lí tưởng, hoặc dùng $TV^{\gamma - 1}$ không đổi.
+Ở câu (b), tìm áp suất cuối từ @eq:hwk-adiabat, rồi tìm nhiệt độ từ định luật khí lí tưởng, hoặc dùng $TV^{\gamma - 1}$ không đổi.
 :::
 
 ::: solution exr:hwk-squeeze-two-ways
@@ -194,7 +194,7 @@ $W = -p\,\Delta V = -\qty{100}{kPa} \times \qty{0.5}{L} = \qty{-50}{J}$. Với k
 :::
 
 ::: solution exr:hwk-rectangle-cycle
-(a) Với khí đơn nguyên tử, $\Delta U = \tfrac32 \Delta(pV)$, và $Q = \Delta U - W$. Trên AB thể tích cố định, nên $W = 0$ và $\Delta U = 1{,}5 \times (300 - 100) = \qty{300}{J}$. Trên BC, $W = -300 \times 2{,}0 = \qty{-600}{J}$ và $\Delta U = 1{,}5 \times (900 - 300) = \qty{900}{J}$, nên $Q = \qty{1500}{J}$. Trên CD, $W = 0$ và $Q = \Delta U = \qty{-900}{J}$. Trên DA, $W = 100 \times 2{,}0 = \qty{200}{J}$ và $\Delta U = \qty{-300}{J}$, nên $Q = \qty{-500}{J}$. (b) Công thực hiện lên khí là $-600 + 200 = \qty{-400}{J}$, nên khí sinh ra \qty{400}{J}. Hình chữ nhật có diện tích $\qty{200}{kPa} \times \qty{2.0}{L} = \qty{400}{J}$. Nhiệt lượng thực cũng là \qty{400}{J}, đúng như $\Delta U = 0$ đòi hỏi. (c) Khí nhận $300 + 1500 = \qty{1800}{J}$ nhiệt lượng, và $400/1800 = 0{,}22$.
+(a) Với khí đơn nguyên tử, $\Delta U = \tfrac32 \Delta(pV)$, và $Q = \Delta U - W$. Trên AB thể tích cố định, nên $W = 0$ và $\Delta U = 1{,}5 \times (300 - 100) = \qty{300}{J}$. Trên BC, $W = -300 \times 2{,}0 = \qty{-600}{J}$ và $\Delta U = 1{,}5 \times (900 - 300) = \qty{900}{J}$, nên $Q = \qty{1500}{J}$. Trên CD, $W = 0$ và $Q = \Delta U = \qty{-900}{J}$. Trên DA, $W = 100 \times 2{,}0 = \qty{200}{J}$ và $\Delta U = \qty{-300}{J}$, nên $Q = \qty{-500}{J}$. (b) Công thực hiện lên khí là $-600 + 200 = \qty{-400}{J}$, nên khí sinh ra \qty{400}{J}. Hình chữ nhật có diện tích $\qty{200}{kPa} \times \qty{2.0}{L} = \qty{400}{J}$. Nhiệt lượng toàn phần cũng là \qty{400}{J}, đúng như $\Delta U = 0$ đòi hỏi. (c) Khí nhận $300 + 1500 = \qty{1800}{J}$ nhiệt lượng, và $400/1800 = 0{,}22$.
 :::
 
 ::: answer exr:hwk-adiabatic-work
@@ -232,5 +232,5 @@ Thay $V = nRT/p$ vào $pV^\gamma$ không đổi. Khi đó $T^\gamma p^{1 - \gamm
 :::
 
 ::: solution exr:hwk-shot-data
-(a) $\Delta T = 150 \times 9{,}81 \times 0{,}85/450 = \qty{2.78}{K}$. (b) Chị đo được $22{,}71 - 20{,}95 = \qty{1.76}{K}$, tức là $1{,}76/2{,}78 = 0{,}63$. (c) Thứ nhất, ống và các nắp ống ấm lên cùng với bi. Một ống thành mỏng với nắp nhẹ sẽ lấy ít năng lượng hơn. Thứ hai, nhiệt lượng thoát ra không khí và sang tay trong năm phút. Hãy đeo găng, quấn ống lại, và đo độ lạnh đi sau các lần lật để hiệu chỉnh. Thứ ba, bi trượt hoặc lăn thay vì rơi trọn \qty{0.85}{m}. Hãy lật ống thật dứt khoát, và đo quãng rơi thực.
+(a) $\Delta T = 150 \times 9{,}81 \times 0{,}85/450 = \qty{2.78}{K}$. (b) Bạn ấy đo được $22{,}71 - 20{,}95 = \qty{1.76}{K}$, tức là $1{,}76/2{,}78 = 0{,}63$. (c) Thứ nhất, ống và các nắp ống ấm lên cùng với bi. Một ống thành mỏng với nắp nhẹ sẽ lấy ít năng lượng hơn. Thứ hai, nhiệt lượng thoát ra không khí và sang tay trong năm phút. Hãy đeo găng, quấn ống lại, và đo độ lạnh đi sau các lần lật để hiệu chỉnh. Thứ ba, bi trượt hoặc lăn thay vì rơi trọn \qty{0.85}{m}. Hãy lật ống thật dứt khoát, và đo quãng rơi thực.
 :::

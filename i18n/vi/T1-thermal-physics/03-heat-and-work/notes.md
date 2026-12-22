@@ -13,7 +13,7 @@ Vì sao suốt một thời gian dài nhiệt trông giống một chất? Thuy�
 :::
 
 ::: note {for=history}
-Năm 1847, Joule trình bày kết quả đo bằng guồng cánh trước Hiệp hội Khoa học Anh họp ở Oxford. William Thomson, khi ấy là giáo sư trẻ ở Glasgow, có mặt trong phòng. Ông thấy Joule đúng khi nói công biến thành nhiệt, nhưng chưa thể từ bỏ Carnot. Bài báo năm 1848 của ông về thang nhiệt độ tuyệt đối vẫn dựa trên thuyết chất nhiệt [@thomson1848]. Năm 1850, Rudolf Clausius nối hai ý tưởng lại với nhau. Ông giữ kết quả của Carnot về động cơ và bỏ thuyết chất nhiệt. Rồi ông viết nguyên lí thứ nhất với một hàm trạng thái cho năng lượng của vật. Đến năm 1851 Thomson đồng ý, và trong những năm 1850 từ nhiệt động lực học bắt đầu được dùng.
+Năm 1847, Joule trình bày kết quả đo bằng bánh guồng trước Hiệp hội Khoa học Anh họp ở Oxford. William Thomson, khi ấy là giáo sư trẻ ở Glasgow, có mặt trong phòng. Ông thấy Joule đúng khi nói công biến thành nhiệt, nhưng chưa thể từ bỏ Carnot. Bài báo năm 1848 của ông về thang nhiệt độ tuyệt đối vẫn dựa trên thuyết chất nhiệt [@thomson1848]. Năm 1850, Rudolf Clausius nối hai ý tưởng lại với nhau. Ông giữ kết quả của Carnot về động cơ và bỏ thuyết chất nhiệt. Rồi ông viết nguyên lí thứ nhất với một hàm trạng thái cho năng lượng của vật. Đến năm 1851 Thomson đồng ý, và trong những năm 1850 từ nhiệt động lực học bắt đầu được dùng.
 :::
 
 ::: note {for=history}

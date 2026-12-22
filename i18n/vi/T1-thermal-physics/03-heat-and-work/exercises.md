@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/03-heat-and-work/exercises.md
-source_hash: "3206d14d"
+source_hash: "5bc14b36"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Dùng nguyên lí thứ nhất, với $W$ là công thực hiện lên hệ, đ�
 :::
 
 ::: exercise exr:hwk-brake {level=2 kind=computation}
-Một người đi xe đạp cùng chiếc xe có khối lượng \qty{90}{kg}. (a) Chị phanh từ \qty{8.0}{m/s} đến khi dừng hẳn. Phanh và vành xe nhận thêm bao nhiêu nội năng? (b) Một nửa số đó đi vào một vành nhôm \qty{0.80}{kg}, và nhôm cần \qty{900}{J} để \qty{1}{kg} ấm lên \qty{1}{K}. Vành ấm lên bao nhiêu? (c) Chị xuống một con dốc cao \qty{100}{m} với tốc độ không đổi, phanh suốt quãng đường. Một nửa năng lượng đi vào hai vành, mỗi vành \qty{0.80}{kg}. Hai vành ấm lên bao nhiêu, nếu không có nhiệt lượng nào rời khỏi chúng?
+Một người đi xe đạp cùng chiếc xe có khối lượng \qty{90}{kg}. (a) Bạn ấy phanh từ \qty{8.0}{m/s} đến khi dừng hẳn. Phanh và vành xe nhận thêm bao nhiêu nội năng? (b) Một nửa số đó đi vào một vành nhôm \qty{0.80}{kg}, và nhôm cần \qty{900}{J} để \qty{1}{kg} ấm lên \qty{1}{K}. Vành ấm lên bao nhiêu? (c) Bạn ấy xuống một con dốc cao \qty{100}{m} với tốc độ không đổi, phanh suốt quãng đường. Một nửa năng lượng đi vào hai vành, mỗi vành \qty{0.80}{kg}. Hai vành ấm lên bao nhiêu, nếu không có nhiệt lượng nào rời khỏi chúng?
 :::
 
 ::: exercise exr:hwk-ball-bounces {level=2 kind=computation}
@@ -77,7 +77,7 @@ Một khí lí tưởng đơn nguyên tử dưới một pit-tông tự do đư�
 :::
 
 ::: exercise exr:hwk-rectangle-cycle {level=2 kind=computation}
-Một khí lí tưởng đơn nguyên tử đi vòng theo một hình chữ nhật trên giản đồ $p$-$V$. Khí bắt đầu tại A, ở \qty{1.0}{L} và \qty{100}{kPa}. Khí tăng áp ở thể tích cố định đến B ở \qty{300}{kPa}, rồi giãn nở ở áp suất cố định đến C ở \qty{3.0}{L}. Sau đó khí giảm áp ở thể tích cố định đến D ở \qty{100}{kPa}, và trở về A. (a) Tìm $W$, $\Delta U$ và $Q$ trên mỗi đoạn trong bốn đoạn. (b) Tìm công thực mà khí sinh ra trong một vòng, và so với diện tích hình chữ nhật. (c) Bao nhiêu phần nhiệt lượng khí nhận vào trở thành công?
+Một khí lí tưởng đơn nguyên tử đi vòng theo một hình chữ nhật trên giản đồ $p$-$V$. Khí bắt đầu tại A, ở \qty{1.0}{L} và \qty{100}{kPa}. Khí tăng áp ở thể tích cố định đến B ở \qty{300}{kPa}, rồi giãn nở ở áp suất cố định đến C ở \qty{3.0}{L}. Sau đó khí giảm áp ở thể tích cố định đến D ở \qty{100}{kPa}, và trở về A. (a) Tìm $W$, $\Delta U$ và $Q$ trên mỗi đoạn trong bốn đoạn. (b) Tìm công toàn phần mà khí sinh ra trong một vòng, và so với diện tích hình chữ nhật. (c) Bao nhiêu phần nhiệt lượng khí nhận vào trở thành công?
 :::
 
 ::: exercise exr:hwk-adiabatic-work {level=2 kind=derivation}
@@ -95,5 +95,5 @@ Một ống kín như trong @lab:hwk-shot-tube chứa \qty{0.50}{kg} bi thép, b
 :::
 
 ::: exercise exr:hwk-shot-data {level=2 kind=data}
-Một học sinh khác cho \qty{0.40}{kg} bi vào một ống mà bi rơi được \qty{0.85}{m}. Trước khi bắt đầu, đầu đo chỉ \qty{20.95}{°C}. Sau 150 lần lật, mất năm phút, đầu đo chỉ \qty{22.71}{°C}. Số đọc mô phỏng. (a) Tìm độ tăng nhiệt độ mà công của các lần rơi dự đoán, với \qty{450}{J/(kg.K)} cho thép. (b) Chị đo được bao nhiêu phần của độ tăng ấy? (c) Nêu ba lí do khiến chị đo được ít hơn, và đề xuất một thay đổi phương pháp cho mỗi lí do.
+Một học sinh khác cho \qty{0.40}{kg} bi vào một ống mà bi rơi được \qty{0.85}{m}. Trước khi bắt đầu, đầu dò chỉ \qty{20.95}{°C}. Sau 150 lần lật, mất năm phút, đầu dò chỉ \qty{22.71}{°C}. Số đọc mô phỏng. (a) Tìm độ tăng nhiệt độ mà công của các lần rơi dự đoán, với \qty{450}{J/(kg.K)} cho thép. (b) Bạn ấy đo được bao nhiêu phần của độ tăng ấy? (c) Nêu ba lí do khiến bạn ấy đo được ít hơn, và đề xuất một thay đổi phương pháp cho mỗi lí do.
 :::

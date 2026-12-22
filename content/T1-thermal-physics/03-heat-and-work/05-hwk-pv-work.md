@@ -66,11 +66,11 @@ Why is the adiabat steeper than the isotherm? As a gas expands with no heat, it 
 The table gives $\Delta U$ for a monatomic ideal gas. For air, put $\tfrac52$ in place of $\tfrac32$.
 
 ::: example ex:hwk-pump (Squeezing the air in a bicycle pump)
-You close the outlet of a bicycle pump that holds \qty{100}{mL} of air at \qty{101.3}{kPa} and \qty{20}{°C}. You push the handle until the air fills \qty{50}{mL}. Find the work you do on the air in two cases. (a) You push slowly, so that the air stays at \qty{20}{°C}. (b) You push fast, so that no heat leaves. In (b) find also the final pressure and temperature.
+You close the outlet of a bicycle pump that holds \qty{100}{mL} of air at \qty{101.3}{kPa} and \qty{20}{°C}. You push the handle until the air fills \qty{50}{mL}. Find the work done on the air in two cases. (a) You push slowly, so that the air stays at \qty{20}{°C}. (b) You push fast, so that no heat leaves. In (b) find also the final pressure and temperature.
 
 *Solve.* (a) The process is isothermal, and $nRT = p_1 V_1 = \qty{101.3}{kPa} \times \qty{0.100}{L} = \qty{10.13}{J}$. By @eq:hwk-isothermal-work,
 $$ W = -\qty{10.13}{J} \times \ln\frac{50}{100} = \qty{10.13}{J} \times \ln 2 = \qty{7.02}{J} . $$
-The pressure doubles to \qty{202.6}{kPa}, and the \qty{7.02}{J} leaves the air as heat.
+The pressure doubles to \qty{202.6}{kPa}, and the \qty{7.02}{J} leaves the air as heat. Of this work, the atmosphere outside the piston does $\qty{101.3}{kPa} \times \qty{0.050}{L} = \qty{5.07}{J}$, and your hand only \qty{1.95}{J}.
 
 (b) The process is adiabatic, with $\gamma = 7/5$ for air. By @eq:hwk-adiabat the pressure grows by the factor $2^{1.4} = 2.639$, to $p_2 = \qty{267.3}{kPa}$. Then $p_2 V_2 = \qty{13.37}{J}$, and by @eq:hwk-adiabatic-work
 $$ W = \frac{\qty{13.37}{J} - \qty{10.13}{J}}{0.4} = \qty{8.09}{J} . $$
@@ -101,7 +101,7 @@ This is the hill walk of @sec:hwk-internal-energy again. $\Delta U$ is the chang
 
 ## Round a cycle
 
-Let a gas go round a closed path and come back to its first state. Then $\Delta U = 0$ for the whole turn. The work is the area under the path where it runs to the left, less the area under it where it runs to the right. What is left is the area inside the loop (@fig:hwk-area). When the loop runs clockwise, the gas does net work on its surroundings. By the first law, it takes in the same amount as net heat.
+Let a gas go round a closed path and come back to its first state. Then $\Delta U = 0$ for the whole turn. The work is the area under the path where it runs to the left, less the area under it where it runs to the right. What is left equals the area inside the loop in size (@fig:hwk-area). When the loop runs clockwise, this net work done on the gas is negative, so the gas does net work on its surroundings. By the first law, it takes in the same amount as net heat. When the loop runs anticlockwise, both signs turn over.
 
 Take the cycle of @exr:gas-cycle, with the curve from C back to A as an isotherm at $pV = \qty{200}{J}$. From A to B the gas is squeezed at \qty{100}{kPa}, so $W = \qty{100}{J}$. From B to C the volume is fixed, so $W = 0$. From C to A the gas expands along the isotherm, and by @eq:hwk-isothermal-work $W = -\qty{200}{J} \times \ln 2 = \qty{-138.6}{J}$. In one turn $W = \qty{-38.6}{J}$. So the gas gives out \qty{38.6}{J} of work, the area inside the loop, and it takes in \qty{38.6}{J} of net heat. This is how an engine turns heat into work, and Chapter 6 builds engines on it.
 

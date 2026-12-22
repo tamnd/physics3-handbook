@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm của Joule
 source: content/T1-thermal-physics/03-heat-and-work/04-hwk-joule.md
-source_hash: "57919284"
+source_hash: "3dc6a02b"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Trung tâm của bộ dụng cụ là bánh guồng trên @fig:hwk-paddle, vẽ 
 Bánh guồng của Joule, vẽ đơn giản theo các Hình 1 và 2 trong bài báo năm 1850 của ông [@joule1850]. (a) Mặt cắt qua bình đồng. Các cánh trên trục quay giữa những cánh cố định chìa vào từ thành bình. (b) Nhìn từ trên xuống, với tám cánh quay và bốn cánh cố định ở thành bình.
 :::
 
-Hai quả nặng bằng chì, mỗi quả khoảng \qty{13.2}{kg}, treo vào dây. Mỗi dây vắt qua một ròng rọc gỗ đường kính \qty{0.30}{m}, rồi quấn quanh một tang trên trục, phía trên bình. Các quả nặng rơi khoảng \qty{1.60}{m} xuống sàn và quay bánh guồng trong khi rơi. Sau đó Joule tháo tang khỏi trục, kéo các quả nặng lên lại rồi gắn tang vào như cũ. Hai mươi lần rơi làm thành một lần đo, kéo dài 35 phút, và ông đọc nhiệt kế đặt trong bình trước và sau mỗi lần đo. Nhờ luyện tập, ông đọc được một thay đổi chừng 1/200 độ Fahrenheit, tức \qty{0.003}{K}.
+Hai quả nặng bằng chì, mỗi quả khoảng \qty{13.2}{kg}, treo vào dây. Mỗi dây vắt qua một ròng rọc gỗ đường kính \qty{0.30}{m}, rồi quấn quanh một tang trống trên trục, phía trên bình. Các quả nặng rơi khoảng \qty{1.60}{m} xuống sàn và quay bánh guồng trong khi rơi. Sau đó Joule tháo tang trống khỏi trục, kéo các quả nặng lên lại rồi gắn tang trống vào như cũ. Hai mươi lần rơi làm thành một lần đo, kéo dài 35 phút, và ông đọc nhiệt kế đặt trong bình trước và sau mỗi lần đo. Nhờ luyện tập, ông đọc được một thay đổi chừng 1/200 độ Fahrenheit, tức \qty{0.003}{K}.
 
 ## Những hao hụt mà Joule đã hiệu chỉnh
 

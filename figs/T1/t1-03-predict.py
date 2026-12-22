@@ -5,6 +5,8 @@ Two panels with the same cup of tea and a thermometer in it, each reading 20 °C
 which cup holds more energy: that is the question.
 """
 
+import math
+
 from phb.figlib import FULL, figure, style, tint
 
 TEA = tint("accent", 0.75)
@@ -20,7 +22,10 @@ def cup(c):
     k = LEVEL / 1.1
     c.polygon([(0.0, 0.0), (1.0, 0.0), (1.0 + 0.12 * k, LEVEL), (-0.12 * k, LEVEL)], fill=TEA, color=None)
     c.path([CUP[3], CUP[0], CUP[1], CUP[2]], color="ink", width=style.CURVE)
-    c.arc((1.12, 0.6), 0.25, -80, 80, color="ink", width=style.CURVE)
+    # the handle starts and ends on the wall of the cup
+    wall = lambda y: CUP[1][0] + (CUP[2][0] - CUP[1][0]) * (y - CUP[1][1]) / (CUP[2][1] - CUP[1][1])
+    arc = [(1.12 + 0.25 * math.cos(math.radians(t)), 0.6 + 0.25 * math.sin(math.radians(t))) for t in range(80, -81, -5)]
+    c.path([(wall(arc[0][1]), arc[0][1])] + arc + [(wall(arc[-1][1]), arc[-1][1])], color="ink", width=style.CURVE)
     # the thermometer, leaning on the rim
     c.rounded_rect(0.72, 0.25, 0.78, 1.55, 0.03, color="ink", width=style.CTRL, fill="white")
     c.path([(0.75, 0.25), (0.75, 1.0)], color="ink", width=1.2)

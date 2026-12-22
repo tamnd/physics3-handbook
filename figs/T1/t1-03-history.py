@@ -40,6 +40,8 @@ def history(c):
         else:
             f.point(year, v * UNIT, color="ink", hollow=True, r=2.4)
         if name:
-            c.text(f(year, v * UNIT), name, pos=pos, gap=4)
+            # the label of the tubes sits right of its dot, clear of the axis
+            at = f(year, v * UNIT) + ((0.12, 0) if name == "tubes" else (0, 0))
+            c.text(at, name, pos=pos, gap=4)
     c.text(f(1845, 890 * UNIT), "paddle wheel", pos="right", gap=4, color="accent")
     c.text(f(1860, 4000) + (0, -0.24), "year", pos="below", gap=0)

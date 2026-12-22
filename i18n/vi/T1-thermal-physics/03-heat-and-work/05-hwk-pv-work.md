@@ -1,7 +1,7 @@
 ---
 title: "Công trên giản đồ $p$-$V$"
 source: content/T1-thermal-physics/03-heat-and-work/05-hwk-pv-work.md
-source_hash: "941a9f19"
+source_hash: "3b248a89"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,11 +70,11 @@ Vì sao đường đoạn nhiệt dốc hơn đường đẳng nhiệt? Khi giã
 Bảng ghi $\Delta U$ cho khí lí tưởng đơn nguyên tử. Với không khí, thay $\tfrac32$ bằng $\tfrac52$.
 
 ::: example ex:hwk-pump (Nén không khí trong ống bơm xe đạp)
-Bạn bịt đầu ra của ống bơm xe đạp chứa \qty{100}{mL} không khí ở \qty{101.3}{kPa} và \qty{20}{°C}. Bạn ấn cán bơm cho tới khi không khí chỉ còn chiếm \qty{50}{mL}. Tìm công bạn thực hiện lên không khí trong hai trường hợp. (a) Bạn ấn chậm, để không khí luôn ở \qty{20}{°C}. (b) Bạn ấn nhanh, để không có nhiệt lượng nào thoát ra. Ở (b), tìm thêm áp suất và nhiệt độ lúc cuối.
+Bạn bịt đầu ra của ống bơm xe đạp chứa \qty{100}{mL} không khí ở \qty{101.3}{kPa} và \qty{20}{°C}. Bạn ấn cán bơm cho tới khi không khí chỉ còn chiếm \qty{50}{mL}. Tìm công thực hiện lên không khí trong hai trường hợp. (a) Bạn ấn chậm, để không khí luôn ở \qty{20}{°C}. (b) Bạn ấn nhanh, để không có nhiệt lượng nào thoát ra. Ở (b), tìm thêm áp suất và nhiệt độ lúc cuối.
 
 *Giải.* (a) Quá trình là đẳng nhiệt, và $nRT = p_1 V_1 = \qty{101.3}{kPa} \times \qty{0.100}{L} = \qty{10.13}{J}$. Theo @eq:hwk-isothermal-work,
 $$ W = -\qty{10.13}{J} \times \ln\frac{50}{100} = \qty{10.13}{J} \times \ln 2 = \qty{7.02}{J} . $$
-Áp suất tăng gấp đôi, lên \qty{202.6}{kPa}, và \qty{7.02}{J} ấy rời không khí dưới dạng nhiệt lượng.
+Áp suất tăng gấp đôi, lên \qty{202.6}{kPa}, và \qty{7.02}{J} ấy rời không khí dưới dạng nhiệt lượng. Trong số công ấy, khí quyển bên ngoài pit-tông góp $\qty{101.3}{kPa} \times \qty{0.050}{L} = \qty{5.07}{J}$, còn tay bạn chỉ góp \qty{1.95}{J}.
 
 (b) Quá trình là đoạn nhiệt, với $\gamma = 7/5$ cho không khí. Theo @eq:hwk-adiabat, áp suất tăng theo hệ số $2^{1{,}4} = 2{,}639$, lên $p_2 = \qty{267.3}{kPa}$. Khi đó $p_2 V_2 = \qty{13.37}{J}$, và theo @eq:hwk-adiabatic-work
 $$ W = \frac{\qty{13.37}{J} - \qty{10.13}{J}}{0.4} = \qty{8.09}{J} . $$
@@ -105,7 +105,7 @@ Trên đường (a), đoạn thẳng đứng không có công. Ở đoạn nằm
 
 ## Đi hết một chu trình
 
-Cho khí đi một vòng khép kín rồi trở về trạng thái ban đầu. Khi đó cả vòng có $\Delta U = 0$. Công bằng diện tích dưới những đoạn đường chạy sang trái, trừ đi diện tích dưới những đoạn chạy sang phải. Phần còn lại chính là diện tích bên trong vòng (@fig:hwk-area). Nếu vòng chạy theo chiều kim đồng hồ, khí thực hiện công toàn phần lên môi trường xung quanh. Theo nguyên lí thứ nhất, khí nhận vào nhiệt lượng toàn phần đúng bằng chừng ấy.
+Cho khí đi một vòng khép kín rồi trở về trạng thái ban đầu. Khi đó cả vòng có $\Delta U = 0$. Công bằng diện tích dưới những đoạn đường chạy sang trái, trừ đi diện tích dưới những đoạn chạy sang phải. Phần còn lại có độ lớn bằng diện tích bên trong vòng (@fig:hwk-area). Nếu vòng chạy theo chiều kim đồng hồ, công toàn phần thực hiện lên khí là âm, tức khí thực hiện công toàn phần lên môi trường xung quanh. Theo nguyên lí thứ nhất, khí nhận vào nhiệt lượng toàn phần đúng bằng chừng ấy. Nếu vòng chạy ngược chiều kim đồng hồ, cả hai dấu đều đổi ngược.
 
 Lấy chu trình của @exr:gas-cycle, với đường cong từ C về A là đường đẳng nhiệt $pV = \qty{200}{J}$. Từ A đến B, khí bị nén ở \qty{100}{kPa}, nên $W = \qty{100}{J}$. Từ B đến C, thể tích không đổi, nên $W = 0$. Từ C về A, khí giãn theo đường đẳng nhiệt, và theo @eq:hwk-isothermal-work, $W = -\qty{200}{J} \times \ln 2 = \qty{-138.6}{J}$. Cả vòng có $W = \qty{-38.6}{J}$. Vậy khí sinh ra \qty{38.6}{J} công, đúng bằng diện tích bên trong vòng, và nhận vào \qty{38.6}{J} nhiệt lượng toàn phần. Động cơ biến nhiệt lượng thành công chính theo cách này, và Chương 6 sẽ dựng các động cơ trên ý tưởng đó.
 

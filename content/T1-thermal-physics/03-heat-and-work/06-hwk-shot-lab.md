@@ -37,7 +37,7 @@ How much does this warm the shot? Let $c$ be the energy that warms one kilogram 
 $$ \Delta T = \frac{N m g h}{m c} = \frac{N g h}{c} . $$ {#eq:hwk-shot-warming}
 The mass cancels, as for the water of Niagara in @ex:hwk-niagara. Only the height of the fall matters, not the amount of shot. For iron at room temperature $c = \qty{449}{J/(kg.K)}$ [@chase1998]. Steel is mostly iron, and most steels lie within a few per cent of this value. With $h = \qty{0.95}{m}$, one fall warms the shot by $gh/c = \qty{0.0208}{K}$, and 100 falls by \qty{2.08}{K}.
 
-Lead needs only \qty{130}{J/(kg.K)} for the same warming [@chase1998]. So lead shot would warm 3.5 times more, and older versions of this lab used it. Steel gives less warming, but it is safe to handle.
+Lead needs only \qty{130}{J/(kg.K)} for the same warming [@chase1998]. So lead shot would warm 3.5 times as much, and older versions of this lab used it. Steel gives less warming, but it is safe to handle.
 
 *Simulated readings.* The readings below are simulated readings, not a measurement. They come from a room at \qty{21.2}{°C}, a tube with $L = \qty{1.00}{m}$ and $h = \qty{0.95}{m}$, and \qty{0.50}{kg} of steel shot. Each reading is rounded to the step of the probe, \qty{0.0625}{K} [@maxim2019ds18b20]. The last column is the warming of @eq:hwk-shot-warming, with no losses.
 

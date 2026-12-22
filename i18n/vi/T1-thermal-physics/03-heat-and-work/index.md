@@ -1,7 +1,7 @@
 ---
 title: Nhiệt và công
 source: content/T1-thermal-physics/03-heat-and-work/index.md
-source_hash: "25071149"
+source_hash: "54336391"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Bộ dụng cụ bánh guồng của Joule, vẽ theo bài báo năm 1850 của ông và không theo tỉ lệ [@joule1850]. Hai quả nặng rơi xuống, kéo dây làm quay một tang trống. Tang trống quay một bánh guồng trong một bình nước kín, còn các cánh cố định trên thành bình giữ cho nước không quay theo. Một nhiệt kế đo độ tăng nhiệt độ của nước.
 :::
 
-Rót cốc trà đã nguội tới nhiệt độ phòng vào cốc giữ nhiệt, rồi khuấy mạnh trong một phút. Nhiệt kế đọc được tới phần trăm độ sẽ cho thấy trà ấm hơn lúc trước vài phần trăm độ. Chiếc thìa đã thực hiện công lên trà, vì lực của nó đẩy trà đi một quãng. Năng lượng ấy đã đi đâu, và độ ấm nó để lại có khác gì độ ấm do ấm đun nước đem lại không?
+Rót cốc trà đã nguội tới nhiệt độ phòng vào cốc giữ nhiệt, rồi khuấy mạnh trong mười phút. Nhiệt kế đọc được tới phần trăm độ sẽ cho thấy trà ấm hơn lúc trước vài phần trăm độ. Chiếc thìa đã thực hiện công lên trà, vì lực của nó đẩy trà đi một quãng. Năng lượng ấy đã đi đâu, và độ ấm nó để lại có khác gì độ ấm do ấm đun nước đem lại không?
 
 Năm 1845, James Joule đem câu hỏi này ra kiểm tra cẩn thận [@joule1845]. Các quả nặng rơi xuống làm quay bánh guồng trong bình nước (@fig:hwk-opening). Ông đo công mà các quả nặng thực hiện và độ ấm lên của nước. Tới năm 1850, ông đã làm 40 lần thử với nước [@joule1850]. Cùng một lượng công luôn làm nước ấm lên như nhau, dù công được thực hiện theo cách nào. Vậy năng lượng của các quả nặng rơi không mất đi, mà đã vào nước, thành năng lượng của các phân tử nước.
 

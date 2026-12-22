@@ -26,7 +26,10 @@ TEA = [(0.79, 0.45), (1.61, 0.45), (1.71, 1.35), (0.69, 1.35)]
 def cup(c):
     c.polygon(CUP, fill="white", color="ink", width=style.CURVE)
     c.polygon(TEA, fill=tint("accent", 0.7), color=tint("accent", 0.7), width=style.CTRL)
-    c.arc((1.8, 1.1), 0.25, -80, 80, color="ink", width=style.CURVE)
+    # the handle starts and ends on the wall of the cup
+    wall = lambda y: CUP[1][0] + (CUP[2][0] - CUP[1][0]) * (y - CUP[1][1]) / (CUP[2][1] - CUP[1][1])
+    arc = [(1.8 + 0.25 * math.cos(math.radians(t)), 1.1 + 0.25 * math.sin(math.radians(t))) for t in range(80, -81, -5)]
+    c.path([(wall(arc[0][1]), arc[0][1])] + arc + [(wall(arc[-1][1]), arc[-1][1])], color="ink", width=style.CURVE)
     # the same frame in both panels, so that the cups have the same size
     c.point((0.0, -0.05), color="white", r=0.1)
     c.point((3.6, 2.85), color="white", r=0.1)

@@ -22,18 +22,18 @@ Cách thứ nhất cần có chênh lệch nhiệt độ. Đặt xilanh lên b�
 **Nhiệt lượng** là năng lượng đi qua biên của hệ vì nhiệt độ ở hai bên biên khác nhau. Ta kí hiệu nó là $Q$, và tính nó là dương khi nó đi vào hệ.
 :::
 
-Cách thứ hai cần lực có điểm đặt dịch chuyển. Đẩy pit-tông vào, lực của bạn thực hiện công lên khí, như trong M1: lực nhân với quãng đường đi theo phương của lực. Cánh guồng quay trong nước, chiếc thìa khuấy trà hay dòng điện trong dây dẫn đều thực hiện công theo nghĩa này. Ta kí hiệu công thực hiện lên hệ là $W$. Công dương khi môi trường xung quanh thực hiện công lên hệ, và âm khi khí đẩy pit-tông ra.
+Cách thứ hai cần lực có điểm đặt dịch chuyển. Đẩy pit-tông vào, lực của bạn thực hiện công lên khí, như trong M1: lực nhân với quãng đường đi theo phương của lực. Bánh guồng quay trong nước, chiếc thìa khuấy trà hay dòng điện trong dây dẫn đều thực hiện công theo nghĩa này. Ta kí hiệu công thực hiện lên hệ là $W$. Công dương khi môi trường xung quanh thực hiện công lên hệ, và âm khi khí đẩy pit-tông ra.
 
 Nhìn từ các phân tử, hai cách khác nhau ở tính trật tự. Pit-tông đi vào đập vào các phân tử khí từ một phía, đồng loạt, và chúng bật lại nhanh hơn. Đó là bức tranh áp suất của @sec:gas-kinetic-pressure, chỉ khác là thành bình đang chuyển động. Thành nóng làm việc khác hẳn. Các nguyên tử của nó rung hỗn loạn, nhanh hơn các phân tử của khí lạnh, và mỗi lần va chạm chúng truyền sang một ít năng lượng. Không phần nào của thành phải chuyển động như một khối.
 
 ::: example ex:hwk-falling-weight (Quả nặng khuấy nước)
-Một quả nặng \qty{10}{kg} rơi \qty{2.0}{m} với tốc độ chậm và đều. Sợi dây của nó quay một cánh guồng trong \qty{1.0}{kg} nước đựng trong bình kín. Tìm công thực hiện lên nước và độ tăng nhiệt độ của nước. Chương 4 cho thấy \qty{4186}{J} làm \qty{1}{kg} nước nóng thêm \qty{1}{K}.
+Một quả nặng \qty{10}{kg} rơi \qty{2.0}{m} với tốc độ chậm và đều. Sợi dây của nó quay một bánh guồng trong \qty{1.0}{kg} nước đựng trong bình kín. Tìm công thực hiện lên nước và độ tăng nhiệt độ của nước. Chương 4 cho thấy \qty{4186}{J} làm \qty{1}{kg} nước nóng thêm \qty{1}{K}.
 
 *Giải.* Quả nặng rơi đều, nên dây kéo bằng đúng trọng lượng $mg$. Công truyền tới nước là
 $$ W = mgh = \qty{10}{kg} \times \qty{9.81}{m/s^2} \times \qty{2.0}{m} = \qty{196}{J} . $$
 Công này làm nước nóng thêm $196/4186 = \qty{0.047}{K}$.
 
-*Kiểm tra.* Để nước nóng thêm \qty{1}{K}, quả nặng phải rơi $4186/196 = 21$ lần. Cánh guồng chỉ làm nước ấm lên chút ít, nên Joule cần nhiệt kế đọc được tới những phần nhỏ của một độ.
+*Kiểm tra.* Để nước nóng thêm \qty{1}{K}, quả nặng phải rơi $4186/196 = 21$ lần. Bánh guồng chỉ làm nước ấm lên chút ít, nên Joule cần nhiệt kế đọc được tới những phần nhỏ của một độ.
 :::
 
 ## Cốc khuấy và cốc đun
@@ -57,7 +57,7 @@ Lời nói hằng ngày làm mờ điều này. Ta nói bếp lò tỏa nhiệt,
 Cách ta vạch biên có thể đổi tên của quá trình. Xét ấm đun nước điện. Nếu hệ là nước, dây đốt nóng truyền nhiệt lượng cho nước, vì dây nóng hơn nước. Nếu hệ gồm cả nước và dây đốt, không có gì nóng hơn chạm vào hệ. Dòng điện chạy vào qua dây dẫn, và lực điện thực hiện công lên các điện tích. Quá trình vẫn thế, nhưng tên của nó đi theo biên. Vậy hãy luôn nói trước hệ là gì.
 
 ::: check chk:hwk-heat-and-work
-1. Một vật \qty{5.0}{kg} rơi \qty{1.5}{m} với tốc độ đều và quay một cánh guồng trong nước. Nó thực hiện bao nhiêu công lên nước?
+1. Một vật \qty{5.0}{kg} rơi \qty{1.5}{m} với tốc độ đều và quay một bánh guồng trong nước. Nó thực hiện bao nhiêu công lên nước?
 2. Bạn bịt đầu ra của bơm xe đạp và ấn nhanh cán bơm vào. Không khí bên trong nóng lên. Năng lượng mà không khí nhận được là nhiệt lượng hay công?
 3. Một nồi nước đặt trên ngọn lửa ga. Lấy nước làm hệ. Nước nhận năng lượng bằng nhiệt lượng hay bằng công?
 4. Hai cốc nước như nhau kết thúc ở cùng nhiệt độ. Một cốc được khuấy, cốc kia được đun. Nhiệt kế có phân biệt được chúng không? Phép thử nào khác có phân biệt được không?

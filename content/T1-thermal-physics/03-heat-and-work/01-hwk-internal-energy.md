@@ -6,7 +6,7 @@ A cup of hot tea sits still on a table. It has no speed, so in the language of M
 
 ## The energy inside a body
 
-In M1 a body had kinetic energy when it moved as a whole, and potential energy from its place in a field. Inside the body, its molecules move as well. In a gas they fly from wall to wall. In a liquid they slide past one another, and in a solid they shake about fixed places. Molecules of two or more atoms also turn and vibrate. Between the molecules act forces, and those forces give a potential energy of the bonds.
+In M1 a body had kinetic energy when it moved as a whole, and potential energy from its place in a field. Inside the body, its molecules move as well. In a gas they fly from wall to wall. In a liquid they slide past one another, and in a solid they shake about fixed places. Molecules of two or more atoms also turn and vibrate. Forces act between the molecules, and those forces give a potential energy of the bonds.
 
 ::: definition def:hwk-internal-energy (Internal energy)
 The **internal energy** $U$ of a system is the energy of its molecules, in the frame where the system as a whole is at rest. It is the kinetic energy of their motion, from place to place, in rotation and in vibration. To that it adds the potential energy of the forces between them.
