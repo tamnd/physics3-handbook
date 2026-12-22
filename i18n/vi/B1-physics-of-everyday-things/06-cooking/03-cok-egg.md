@@ -1,7 +1,7 @@
 ---
 title: Luộc trứng
 source: content/B1-physics-of-everyday-things/06-cooking/03-cok-egg.md
-source_hash: "e1a0984d"
+source_hash: "b91d8bab"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Nhiệt độ ở tâm quả trứng mô hình $\qty{60}{g}$ trong nước sôi,
 
 ## Lòng đỏ mềm và lòng đỏ cứng
 
-Các protein của trứng đông lại ở những nhiệt độ khác nhau. Lòng đỏ sánh lại ở gần $\qty{63}{°C}$ tới $\qty{65}{°C}$, và trở nên cứng, bở khi đã đạt khoảng $\qty{85}{°C}$ [@vega2011]. Ta dùng hai quy ước cho mô hình. Quả trứng **luộc lòng đào** khi mép lòng đỏ, ở $r = 0{,}70\,R$, đạt $\qty{63}{°C}$. Lúc đó lòng trắng đã đông còn lòng đỏ bên trong vẫn lỏng. Quả trứng **luộc chín** khi tâm của nó đạt $\qty{85}{°C}$. @fig:cok-egg-profile vẽ nhiệt độ dọc theo quả trứng ở hai thời điểm đó.
+Các protein của trứng đông lại ở những nhiệt độ khác nhau. Lòng đỏ sánh lại ở gần $\qty{63}{°C}$ tới $\qty{65}{°C}$, và trở nên cứng, bở khi đã đạt khoảng $\qty{85}{°C}$ [@vega2011]. Ta dùng hai quy ước cho mô hình. Quả trứng *luộc lòng đào* khi mép lòng đỏ, ở $r = 0{,}70\,R$, đạt $\qty{63}{°C}$. Lúc đó lòng trắng đã đông còn lòng đỏ bên trong vẫn lỏng. Quả trứng *luộc chín* khi tâm của nó đạt $\qty{85}{°C}$. @fig:cok-egg-profile vẽ nhiệt độ dọc theo quả trứng ở hai thời điểm đó.
 
 ::: figure fig:cok-egg-profile {fig=b1-06-egg-profile width=0.85}
 Nhiệt độ dọc theo quả trứng mô hình $\qty{60}{g}$ trong nước sôi, bắt đầu từ $\qty{4}{°C}$, theo khoảng cách tới tâm, tính từ @eq:cok-sphere-series. Đường trên ứng với thời gian luộc chín, $\qty{16.9}{min}$, và đường dưới ứng với thời gian luộc lòng đào, $\qty{4.8}{min}$. Đường nét đứt đánh dấu mép lòng đỏ, còn các đường chấm đánh dấu $\qty{63}{°C}$ và $\qty{85}{°C}$.
@@ -49,7 +49,7 @@ Một quả trứng $\qty{60}{g}$ được thả vào nước sôi ở $\qty{100
 
 *Lời giải.* Với trứng lấy từ tủ lạnh, theo @eq:cok-egg-time,
 $$ t = \qty{398.4}{s} \times \ln\frac{2 \times (100 - 4)}{100 - 85} = \qty{398.4}{s} \times \ln 12.8 = \qty{398.4}{s} \times 2.549 = \qty{1016}{s} , $$
-tức là $\qty{16.9}{min}$. Với trứng để trong phòng, tỉ số là $2 \times 80/15 = 10{,}67$, lôgarit là 2,367, nên $t = \qty{943}{s} = \qty{15.7}{min}$.
+tức là $\qty{16.9}{min}$. Với trứng để trong phòng, tỉ số là $2 \times 80/15 = 10{,}67$, lôgarit là 2,367, nên $t = \qty{398.4}{s} \times 2{,}367 = \qty{943}{s}$, tức $\qty{15.7}{min}$.
 
 *Kiểm tra.* Cả hai thời gian đều lớn hơn hai lần $\tau$, nên số hạng đầu là đủ; toàn bộ chuỗi cho cùng kết quả, sai lệch không quá một giây. Thời gian luộc lòng đào là $\qty{4.8}{min}$ với trứng từ tủ lạnh và $\qty{3.8}{min}$ với trứng trong phòng. Các thời gian này cần toàn bộ chuỗi, vì mép lòng đỏ đạt $\qty{63}{°C}$ trước thời điểm $t = \tau$.
 :::

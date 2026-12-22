@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/06-cooking/exercises.md
-source_hash: "8a93febb"
+source_hash: "43ebef55"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Một miếng thịt dày nằm trong chảo nóng, và mặt dưới của nó 
 :::
 
 ::: exercise exr:cok-turkey-predict (Con gà tây ngoài bảng) {level=2 kind=data}
-Dùng đường khớp của @sec:cok-diffusion, $t = \qty{1.04}{h} \times (m/\unit{kg})^{0{,}68}$, từ tập dữ liệu `usda-roasting`. (a) Hãy tìm thời gian quay con gà tây nguyên con không nhồi nặng $\qty{7.0}{kg}$. (b) Hãy tìm thời gian cho con gà tây nhỏ $\qty{3.0}{kg}$. (c) Bảng bắt đầu từ $\qty{8}{lb}$. Vì sao đáp án (b) kém tin cậy hơn đáp án (a)? Trong bếp bạn sẽ làm gì?
+Dùng đường khớp của @sec:cok-diffusion, $t = \qty{1.04}{h} \times (m/\unit{kg})^{0{,}68}$, từ tập dữ liệu `usda-roasting`. (a) Hãy tìm thời gian quay con gà tây nguyên con không nhồi nặng $\qty{7.0}{kg}$. (b) Hãy tìm thời gian cho con gà tây nhỏ $\qty{3.0}{kg}$. (c) Bảng bắt đầu từ 8 pao, tức $\qty{3.6}{kg}$. Vì sao đáp án (b) kém tin cậy hơn đáp án (a)? Trong bếp bạn sẽ làm gì?
 :::
 
 ## Luộc trứng

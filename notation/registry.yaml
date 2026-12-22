@@ -392,6 +392,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of the front wheel with its tyre
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the distance from the centre of the egg
   - latex: 'T'
     meaning: a period
     volume: E1

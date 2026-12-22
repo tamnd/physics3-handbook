@@ -175,12 +175,12 @@
 - id: biot-number
   term:
     en: Biot number
-  home: B1/06-cooking
+  home: B1/06-cooking/04-cok-surface
   prerequisites: [thermal-diffusivity, newtons-law-of-cooling]
 - id: dielectric-heating
   term:
     en: dielectric heating
-  home: B1/06-cooking
+  home: B1/06-cooking/05-cok-microwave
   prerequisites: [electric-dipole, electromagnetic-wave]
 - id: saturation-vapour-pressure
   term:

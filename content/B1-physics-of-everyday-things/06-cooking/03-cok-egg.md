@@ -32,7 +32,7 @@ The temperature at the centre of the model egg of $\qty{60}{g}$ in boiling water
 
 ## A soft yolk and a hard one
 
-Egg proteins set at different temperatures. A yolk becomes thick near $\qty{63}{°C}$ to $\qty{65}{°C}$, and it is firm and crumbly when it has reached about $\qty{85}{°C}$ [@vega2011]. We use two rules for the model. An egg is **soft-boiled** when the edge of its yolk, at $r = 0.70\,R$, reaches $\qty{63}{°C}$. The white is then set and the yolk inside is still liquid. An egg is **hard-boiled** when its centre reaches $\qty{85}{°C}$. @fig:cok-egg-profile shows the temperature across the egg at the two moments.
+Egg proteins set at different temperatures. A yolk becomes thick near $\qty{63}{°C}$ to $\qty{65}{°C}$, and it is firm and crumbly when it has reached about $\qty{85}{°C}$ [@vega2011]. We use two rules for the model. An egg is *soft-boiled* when the edge of its yolk, at $r = 0.70\,R$, reaches $\qty{63}{°C}$. The white is then set and the yolk inside is still liquid. An egg is *hard-boiled* when its centre reaches $\qty{85}{°C}$. @fig:cok-egg-profile shows the temperature across the egg at the two moments.
 
 ::: figure fig:cok-egg-profile {fig=b1-06-egg-profile width=0.85}
 The temperature across the model egg of $\qty{60}{g}$ in boiling water, from $\qty{4}{°C}$, against the distance from the centre, from @eq:cok-sphere-series. The upper curve is at the hard-boiled time, $\qty{16.9}{min}$, and the lower curve at the soft-boiled time, $\qty{4.8}{min}$. The dashed line marks the edge of the yolk, and the dotted lines $\qty{63}{°C}$ and $\qty{85}{°C}$.
@@ -45,7 +45,7 @@ An egg of $\qty{60}{g}$ goes into water boiling at $\qty{100}{°C}$. How long do
 
 *Solution.* From the fridge, by @eq:cok-egg-time,
 $$ t = \qty{398.4}{s} \times \ln\frac{2 \times (100 - 4)}{100 - 85} = \qty{398.4}{s} \times \ln 12.8 = \qty{398.4}{s} \times 2.549 = \qty{1016}{s} , $$
-which is $\qty{16.9}{min}$. From the room, the ratio is $2 \times 80/15 = 10.67$, with the logarithm 2.367, so $t = \qty{943}{s} = \qty{15.7}{min}$.
+which is $\qty{16.9}{min}$. From the room, the ratio is $2 \times 80/15 = 10.67$, with the logarithm 2.367, so $t = \qty{398.4}{s} \times 2.367 = \qty{943}{s}$, or $\qty{15.7}{min}$.
 
 *Check.* Both times are more than twice $\tau$, so the first term is enough; the full series agrees to a second. The soft-boiled times are $\qty{4.8}{min}$ from the fridge and $\qty{3.8}{min}$ from the room. They need the full series, because the edge of the yolk reaches $\qty{63}{°C}$ before $t = \tau$.
 :::

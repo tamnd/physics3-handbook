@@ -41,7 +41,7 @@ A thick piece of meat lies in a hot pan, and its lower face is held at a fixed t
 :::
 
 ::: exercise exr:cok-turkey-predict (A turkey outside the table) {level=2 kind=data}
-Use the fit of @sec:cok-diffusion, $t = \qty{1.04}{h} \times (m/\unit{kg})^{0.68}$, from the data set `usda-roasting`. (a) Find the roasting time of a whole turkey of $\qty{7.0}{kg}$ without stuffing. (b) Find the time for a small turkey of $\qty{3.0}{kg}$. (c) The table starts at $\qty{8}{lb}$. Why is the answer of (b) less safe than that of (a)? What would you do in the kitchen?
+Use the fit of @sec:cok-diffusion, $t = \qty{1.04}{h} \times (m/\unit{kg})^{0.68}$, from the data set `usda-roasting`. (a) Find the roasting time of a whole turkey of $\qty{7.0}{kg}$ without stuffing. (b) Find the time for a small turkey of $\qty{3.0}{kg}$. (c) The table starts at 8 pounds, $\qty{3.6}{kg}$. Why is the answer of (b) less safe than that of (a)? What would you do in the kitchen?
 :::
 
 ## Boiling an egg

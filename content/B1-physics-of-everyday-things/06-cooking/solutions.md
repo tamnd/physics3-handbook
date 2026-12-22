@@ -85,11 +85,11 @@ title: Solutions
 :::
 
 ::: solution exr:cok-beef-d
-(a) $D = \qty{0.45}{W/(m K)}/(\qty{1050}{kg/m^3} \times \qty{3500}{J/(kg K)}) = \qty{1.22e-7}{m^2/s}$.
+(a) $D = \qty{0.45}{W/(m K)}/(\qty{1050}{kg/m^3} \times \qty{3500}{J/(kg K)}) = \qty{1.224e-7}{m^2/s}$.
 
-(b) $1.22/1.43 = 0.86$, so beef has about 15 percent less than water at $\qty{20}{°C}$.
+(b) $1.224/1.43 = 0.86$, so beef has about 15 percent less than water at $\qty{20}{°C}$.
 
-(c) By @eq:cok-slab-time the time is in proportion to $1/D$. The factor is $1.4/1.22 = 1.14$, and $\qty{764}{s} \times 1.14 = \qty{873}{s}$, about $\qty{14.6}{min}$.
+(c) By @eq:cok-slab-time the time is in proportion to $1/D$. The factor is $1.4/1.224 = 1.144$, and $\qty{764}{s} \times 1.144 = \qty{874}{s}$, about $\qty{14.6}{min}$.
 :::
 
 ::: answer exr:cok-thin-steak
@@ -125,7 +125,7 @@ title: Solutions
 
 (b) $t = \qty{1.04}{h} \times 3.0^{0.68} = \qty{1.04}{h} \times 2.11 = \qty{2.2}{h}$.
 
-(c) The rows of the table run from $\qty{8}{lb} = \qty{3.6}{kg}$ to $\qty{24}{lb} = \qty{10.9}{kg}$. A mass of $\qty{7.0}{kg}$ lies inside this range, so (a) is an interpolation. A mass of $\qty{3.0}{kg}$ lies outside it, and the fit has not been tested there. In the kitchen, check the inside of the bird with a food thermometer, as the leaflet asks.
+(c) The rows of the table run from 8 pounds, $\qty{3.6}{kg}$, to 24 pounds, $\qty{10.9}{kg}$. A mass of $\qty{7.0}{kg}$ lies inside this range, so (a) is an interpolation. A mass of $\qty{3.0}{kg}$ lies outside it, and the fit has not been tested there. In the kitchen, check the inside of the bird with a food thermometer, as the leaflet asks.
 :::
 
 ::: answer exr:cok-quail-egg
@@ -145,9 +145,9 @@ title: Solutions
 :::
 
 ::: solution exr:cok-ostrich-egg
-(a) The mass ratio is $1400/60 = 23.3$, and $23.3^{2/3} = 8.17$. So $t = \qty{16.93}{min} \times 8.17 = \qty{138}{min}$, about $\qty{2.3}{h}$.
+(a) The mass ratio is $1400/60 = 23.3$, and $(1400/60)^{2/3} = 8.17$. So $t = \qty{16.93}{min} \times 8.17 = \qty{138}{min}$, about $\qty{2.3}{h}$.
 
-(b) The radius of the model ostrich egg is $\qty{2.43}{cm} \times 23.3^{1/3} = \qty{6.9}{cm}$. The shell is a layer that the heat must also cross. If it passed heat about as well as the egg, it would act like an egg $\qty{2}{mm}$ larger in radius. The time would then grow by $(7.1/6.9)^2 = 1.06$. So the model time is too short, by a few percent.
+(b) The radius of the model ostrich egg is $\qty{2.43}{cm} \times (1400/60)^{1/3} = \qty{6.9}{cm}$. The shell is a layer that the heat must also cross. If it passed heat about as well as the egg, it would act like an egg $\qty{2}{mm}$ larger in radius. The time would then grow by $(7.1/6.9)^2 = 1.06$. So the model time is too short, by a few percent.
 :::
 
 ::: answer exr:cok-pressure-cooker
@@ -155,7 +155,7 @@ title: Solutions
 :::
 
 ::: solution exr:cok-pressure-cooker
-(a) By @eq:cok-egg-time, $t = \qty{398.4}{s} \times \ln\bigl(2 \times 116/35\bigr) = \qty{398.4}{s} \times 1.891 = \qty{754}{s}$.
+(a) By @eq:cok-egg-time, $t = \qty{398.4}{s} \times \ln\bigl(2 \times 116/35\bigr) = \qty{398.4}{s} \times 1.8914 = \qty{754}{s}$.
 
 (b) The cooker saves $\qty{4.4}{min}$ against sea level, while Fansipan costs $\qty{7.2}{min}$.
 

@@ -6,7 +6,7 @@ Every way of cooking puts heat into food from outside. The hob heats the pan, th
 
 ## Fourier's law in a pan wall
 
-Heat flows from hot to cold. Through a solid it flows by **conduction**: fast atoms pass energy to their slower neighbours, and nothing moves as a whole. F3 wrote the law of this flow with the gradient (@eq:grd-fourier). The **heat flux** $\mathbf{q}$ is the energy that crosses a unit area in unit time, and $\mathbf{q} = -k\nabla T$. The number $k$ is the **thermal conductivity** of the material, in $\unit{W/(m K)}$. F3 names it $\lambda$, and this volume names it $k$.
+Heat flows from hot to cold. Through a solid it flows by *conduction*: fast atoms pass energy to their slower neighbours, and nothing moves as a whole. F3 wrote the law of this flow with the gradient (@eq:grd-fourier). The *heat flux* $\mathbf{q}$ is the energy that crosses a unit area in unit time, and $\mathbf{q} = -k\nabla T$. The number $k$ is the *thermal conductivity* of the material, in $\unit{W/(m K)}$. F3 names it $\lambda$, and this volume names it $k$.
 
 Take the flat bottom of a pan, of thickness $d$ (@fig:cok-pan). The hob keeps its lower face at $T_1$, and the food keeps its upper face at $T_2$. In a steady state no heat is stored in the wall, so the same flux crosses every layer. Then the temperature falls along a straight line through the wall, the gradient is $(T_1 - T_2)/d$, and the flux is
 $$ q = k\,\frac{T_1 - T_2}{d} . $$ {#eq:cok-flux}
@@ -45,7 +45,7 @@ Food is mostly water, so it conducts about as well as water. Muscle has $k = \qt
 
 Heat that flows into food warms it. To raise a mass $m$ by $\Delta T$, without a change of phase, takes the energy
 $$ Q = mc\,\Delta T , $$ {#eq:cok-heat}
-where $c$ is the **specific heat capacity** of the food, in $\unit{J/(kg K)}$. For a solid or a liquid at the pressure of the air we write $c_p$ for it. Water has a large value: $\qty{4184}{J/(kg K)}$ at $\qty{20}{°C}$ [@lemmon2026]. The rest of a food, its protein, fat, sugar and starch, has much less, near $\qty{1700}{J/(kg K)}$ as a model value. A food with the mass fraction $x_\mathrm{w}$ of water then has about
+where $c$ is the *specific heat capacity* of the food, in $\unit{J/(kg K)}$. For a solid or a liquid at the pressure of the air we write $c_p$ for it. Water has a large value: $\qty{4184}{J/(kg K)}$ at $\qty{20}{°C}$ [@lemmon2026]. The rest of a food, its protein, fat, sugar and starch, has much less, near $\qty{1700}{J/(kg K)}$ as a model value. A food with the mass fraction $x_\mathrm{w}$ of water then has about
 $$ c_p = x_\mathrm{w}\,c_{p,\mathrm{w}} + (1 - x_\mathrm{w})\,c_{p,\mathrm{d}} , $$ {#eq:cok-mix}
 where $c_{p,\mathrm{w}}$ is the value for water and $c_{p,\mathrm{d}}$ the value for the dry part. This rule adds the parts by mass. It leaves out the heat taken to melt fat or to change the proteins, and it does not hold below $\qty{0}{°C}$, where the water freezes.
 

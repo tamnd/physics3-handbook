@@ -22,7 +22,7 @@ $$ \frac{\partial T}{\partial t} = D\,\frac{\partial^2 T}{\partial x^2} , $$ {#e
 $$ D = \frac{k}{\rho c_p} . $$ {#eq:cok-diffusivity}
 :::
 
-@eq:cok-heat-equation is the **heat equation** in one dimension. It says that a layer warms when its neighbours are on average warmer than it is. Then the curve of $T$ against $x$ bends upward. The number $D$ is the **thermal diffusivity**. Its unit is $\unit{W/(m K)}$ over $\unit{kg/m^3}$ times $\unit{J/(kg K)}$, which is $\unit{m^2/s}$. The equation holds when $k$, $\rho$ and $c_p$ do not change with the temperature or the place. It also needs that no heat is made inside the food and that nothing flows. In a soup the liquid moves and carries the heat, and the equation of a solid does not apply.
+@eq:cok-heat-equation is the *heat equation* in one dimension. It says that a layer warms when its neighbours are on average warmer than it is. Then the curve of $T$ against $x$ bends upward. The number $D$ is the **thermal diffusivity**. Its unit is $\unit{W/(m K)}$ over $\unit{kg/m^3}$ times $\unit{J/(kg K)}$, which is $\unit{m^2/s}$. The equation holds when $k$, $\rho$ and $c_p$ do not change with the temperature or the place. It also needs that no heat is made inside the food and that nothing flows. In a soup the liquid moves and carries the heat, and the equation of a solid does not apply.
 
 A material with a large $D$ passes heat on fast and needs little to warm. A large $k$ makes $D$ large, and a large $\rho c_p$, the heat capacity of a unit volume, makes it small.
 
@@ -93,7 +93,7 @@ $$ t \propto L^2 \propto m^{2/3} . $$ {#eq:cok-mass-law}
 On logarithmic axes this is a straight line of slope $2/3$. @fig:cok-turkey shows the five rows of whole turkeys without stuffing. A least squares fit of $\ln t$ against $\ln m$ gives the slope $0.68 \pm 0.05$ and $t = \qty{1.04}{h} \times (m/\unit{kg})^{0.68}$.
 
 ::: figure fig:cok-turkey {fig=b1-06-turkey width=0.8}
-The roasting time of a whole turkey without stuffing at $\qty{163}{°C}$ against its mass, on logarithmic axes. The dots are the middles of the five rows of the USDA table, from $\qty{8}{lb}$ to $\qty{24}{lb}$ [@usda2019turkey]. The line is the least squares fit, of slope 0.68; the dashed line has the slope $2/3$ of @eq:cok-mass-law.
+The roasting time of a whole turkey without stuffing at $\qty{163}{°C}$ against its mass, on logarithmic axes. The dots are the middles of the five rows of the USDA table, from 8 to 24 pounds, or $\qty{3.6}{kg}$ to $\qty{10.9}{kg}$ [@usda2019turkey]. The line is the least squares fit, of slope 0.68; the dashed line has the slope $2/3$ of @eq:cok-mass-law.
 :::
 
 The slope agrees with $2/3$ within its uncertainty. A turkey twice as heavy needs $2^{2/3} = 1.59$ times as long, not twice as long. The agreement is better than the model has a right to expect. An oven does not hold the surface at a fixed temperature; hot air brings the heat in slowly through a thin layer at the surface. A turkey has bones, skin and a hollow inside, and the table rounds its times to quarter hours. The times are a guide, and the leaflet asks the cook to check the end with a thermometer.

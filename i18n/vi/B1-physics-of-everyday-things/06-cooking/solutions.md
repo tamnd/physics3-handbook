@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/06-cooking/solutions.md
-source_hash: "565dbfe2"
+source_hash: "f75a0f2b"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,11 +89,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cok-beef-d
-(a) $D = \qty{0.45}{W/(m K)}/(\qty{1050}{kg/m^3} \times \qty{3500}{J/(kg K)}) = \qty{1.22e-7}{m^2/s}$.
+(a) $D = \qty{0.45}{W/(m K)}/(\qty{1050}{kg/m^3} \times \qty{3500}{J/(kg K)}) = \qty{1.224e-7}{m^2/s}$.
 
-(b) $1{,}22/1{,}43 = 0{,}86$, nên thịt bò có hệ số nhỏ hơn của nước ở $\qty{20}{°C}$ khoảng 15 phần trăm.
+(b) $1{,}224/1{,}43 = 0{,}86$, nên thịt bò có hệ số nhỏ hơn của nước ở $\qty{20}{°C}$ khoảng 15 phần trăm.
 
-(c) Theo @eq:cok-slab-time, thời gian tỉ lệ với $1/D$. Thừa số là $1{,}4/1{,}22 = 1{,}14$, và $\qty{764}{s} \times 1{,}14 = \qty{873}{s}$, khoảng $\qty{14.6}{min}$.
+(c) Theo @eq:cok-slab-time, thời gian tỉ lệ với $1/D$. Thừa số là $1{,}4/1{,}224 = 1{,}144$, và $\qty{764}{s} \times 1{,}144 = \qty{874}{s}$, khoảng $\qty{14.6}{min}$.
 :::
 
 ::: answer exr:cok-thin-steak
@@ -129,7 +129,7 @@ reviewed_by: ""
 
 (b) $t = \qty{1.04}{h} \times 3{,}0^{0{,}68} = \qty{1.04}{h} \times 2{,}11 = \qty{2.2}{h}$.
 
-(c) Các hàng của bảng đi từ $\qty{8}{lb} = \qty{3.6}{kg}$ tới $\qty{24}{lb} = \qty{10.9}{kg}$. Khối lượng $\qty{7.0}{kg}$ nằm trong khoảng này, nên (a) là phép nội suy. Khối lượng $\qty{3.0}{kg}$ nằm ngoài khoảng, và đường khớp chưa được kiểm chứng ở đó. Trong bếp, hãy kiểm tra bên trong con gà bằng nhiệt kế thực phẩm, như tờ hướng dẫn yêu cầu.
+(c) Các hàng của bảng đi từ 8 pao, tức $\qty{3.6}{kg}$, tới 24 pao, tức $\qty{10.9}{kg}$. Khối lượng $\qty{7.0}{kg}$ nằm trong khoảng này, nên (a) là phép nội suy. Khối lượng $\qty{3.0}{kg}$ nằm ngoài khoảng, và đường khớp chưa được kiểm chứng ở đó. Trong bếp, hãy kiểm tra bên trong con gà bằng nhiệt kế thực phẩm, như tờ hướng dẫn yêu cầu.
 :::
 
 ::: answer exr:cok-quail-egg
@@ -149,9 +149,9 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cok-ostrich-egg
-(a) Tỉ số khối lượng là $1400/60 = 23{,}3$, và $23{,}3^{2/3} = 8{,}17$. Vậy $t = \qty{16.93}{min} \times 8{,}17 = \qty{138}{min}$, khoảng $\qty{2.3}{h}$.
+(a) Tỉ số khối lượng là $1400/60 = 23{,}3$, và $(1400/60)^{2/3} = 8{,}17$. Vậy $t = \qty{16.93}{min} \times 8{,}17 = \qty{138}{min}$, khoảng $\qty{2.3}{h}$.
 
-(b) Bán kính của quả trứng đà điểu mô hình là $\qty{2.43}{cm} \times 23{,}3^{1/3} = \qty{6.9}{cm}$. Vỏ là một lớp mà nhiệt cũng phải đi qua. Nếu vỏ dẫn nhiệt gần như bên trong quả trứng, nó tác dụng như một quả trứng có bán kính lớn hơn $\qty{2}{mm}$. Khi đó thời gian tăng $(7{,}1/6{,}9)^2 = 1{,}06$ lần. Vậy thời gian của mô hình quá ngắn, vài phần trăm.
+(b) Bán kính của quả trứng đà điểu mô hình là $\qty{2.43}{cm} \times (1400/60)^{1/3} = \qty{6.9}{cm}$. Vỏ là một lớp mà nhiệt cũng phải đi qua. Nếu vỏ dẫn nhiệt gần như bên trong quả trứng, nó tác dụng như một quả trứng có bán kính lớn hơn $\qty{2}{mm}$. Khi đó thời gian tăng $(7{,}1/6{,}9)^2 = 1{,}06$ lần. Vậy thời gian của mô hình quá ngắn, vài phần trăm.
 :::
 
 ::: answer exr:cok-pressure-cooker
@@ -159,7 +159,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cok-pressure-cooker
-(a) Theo @eq:cok-egg-time, $t = \qty{398.4}{s} \times \ln\bigl(2 \times 116/35\bigr) = \qty{398.4}{s} \times 1{,}891 = \qty{754}{s}$.
+(a) Theo @eq:cok-egg-time, $t = \qty{398.4}{s} \times \ln\bigl(2 \times 116/35\bigr) = \qty{398.4}{s} \times 1{,}8914 = \qty{754}{s}$.
 
 (b) Nồi áp suất tiết kiệm $\qty{4.4}{min}$ so với ở mực nước biển, còn trên Phan Xi Păng mất thêm $\qty{7.2}{min}$.
 

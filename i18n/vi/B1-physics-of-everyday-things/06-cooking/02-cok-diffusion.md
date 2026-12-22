@@ -1,7 +1,7 @@
 ---
 title: Thời gian khuếch tán
 source: content/B1-physics-of-everyday-things/06-cooking/02-cok-diffusion.md
-source_hash: "0102be80"
+source_hash: "36f93c28"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ \frac{\partial T}{\partial t} = D\,\frac{\partial^2 T}{\partial x^2} , $$ {#e
 $$ D = \frac{k}{\rho c_p} . $$ {#eq:cok-diffusivity}
 :::
 
-@eq:cok-heat-equation là **phương trình truyền nhiệt** một chiều. Nó nói rằng một lớp nóng lên khi các lớp bên cạnh, tính trung bình, nóng hơn nó. Khi đó đường cong $T$ theo $x$ cong lên. Số $D$ là **hệ số khuếch tán nhiệt**. Đơn vị của nó là $\unit{W/(m K)}$ chia cho tích $\unit{kg/m^3}$ với $\unit{J/(kg K)}$, tức là $\unit{m^2/s}$. Phương trình đúng khi $k$, $\rho$ và $c_p$ không đổi theo nhiệt độ hay theo vị trí. Nó cũng đòi hỏi không có nhiệt sinh ra bên trong thức ăn và không có gì chảy. Trong nồi canh, chất lỏng chuyển động và mang nhiệt đi, nên phương trình của vật rắn không áp dụng được.
+@eq:cok-heat-equation là *phương trình truyền nhiệt* một chiều. Nó nói rằng một lớp nóng lên khi các lớp bên cạnh, tính trung bình, nóng hơn nó. Khi đó đường cong $T$ theo $x$ cong lên. Số $D$ là **hệ số khuếch tán nhiệt**. Đơn vị của nó là $\unit{W/(m K)}$ chia cho tích $\unit{kg/m^3}$ với $\unit{J/(kg K)}$, tức là $\unit{m^2/s}$. Phương trình đúng khi $k$, $\rho$ và $c_p$ không đổi theo nhiệt độ hay theo vị trí. Nó cũng đòi hỏi không có nhiệt sinh ra bên trong thức ăn và không có gì chảy. Trong nồi canh, chất lỏng chuyển động và mang nhiệt đi, nên phương trình của vật rắn không áp dụng được.
 
 Vật liệu có $D$ lớn truyền nhiệt đi nhanh và cần ít nhiệt để nóng lên. $k$ lớn làm $D$ lớn, còn $\rho c_p$ lớn, tức nhiệt dung của một đơn vị thể tích lớn, làm $D$ nhỏ.
 
@@ -97,7 +97,7 @@ $$ t \propto L^2 \propto m^{2/3} . $$ {#eq:cok-mass-law}
 Trên trục lôgarit, đây là một đường thẳng có độ dốc $2/3$. @fig:cok-turkey vẽ năm hàng của gà tây nguyên con không nhồi. Khớp bình phương tối thiểu $\ln t$ theo $\ln m$ cho độ dốc $0{,}68 \pm 0{,}05$ và $t = \qty{1.04}{h} \times (m/\unit{kg})^{0{,}68}$.
 
 ::: figure fig:cok-turkey {fig=b1-06-turkey width=0.8}
-Thời gian quay gà tây nguyên con không nhồi ở $\qty{163}{°C}$ theo khối lượng, trên trục lôgarit. Các chấm là điểm giữa của năm hàng trong bảng của USDA, từ $\qty{8}{lb}$ tới $\qty{24}{lb}$ [@usda2019turkey]. Đường liền là đường khớp bình phương tối thiểu, độ dốc 0,68; đường nét đứt có độ dốc $2/3$ của @eq:cok-mass-law.
+Thời gian quay gà tây nguyên con không nhồi ở $\qty{163}{°C}$ theo khối lượng, trên trục lôgarit. Các chấm là điểm giữa của năm hàng trong bảng của USDA, từ 8 tới 24 pao, tức $\qty{3.6}{kg}$ tới $\qty{10.9}{kg}$ [@usda2019turkey]. Đường liền là đường khớp bình phương tối thiểu, độ dốc 0,68; đường nét đứt có độ dốc $2/3$ của @eq:cok-mass-law.
 :::
 
 Độ dốc khớp với $2/3$ trong phạm vi độ bất định. Con gà tây nặng gấp đôi cần lâu gấp $2^{2/3} = 1{,}59$ lần, không phải gấp đôi. Sự phù hợp này tốt hơn mức mà mô hình có quyền mong đợi. Lò nướng không giữ bề mặt ở nhiệt độ cố định; không khí nóng đưa nhiệt vào chậm qua một lớp mỏng ở bề mặt. Con gà tây có xương, da và khoang rỗng bên trong, và bảng làm tròn thời gian tới từng mười lăm phút. Các thời gian này chỉ để tham khảo, và tờ hướng dẫn yêu cầu người nấu kiểm tra lúc cuối bằng nhiệt kế.

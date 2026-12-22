@@ -1,6 +1,6 @@
 title: Cooking
 budget: 44
-concepts: [thermal-diffusivity, diffusion-time]
+concepts: [thermal-diffusivity, diffusion-time, biot-number, dielectric-heating]
 figures: [b1-06-opening, b1-06-predict, b1-06-pan, b1-06-conductivity, b1-06-slab-balance, b1-06-slab-profiles, b1-06-collapse, b1-06-turkey, b1-06-egg-model, b1-06-egg-centre, b1-06-egg-profile, b1-06-egg-mass, b1-06-fansipan, b1-06-exr-clad]
 sims: []
 data: [water-properties, usda-roasting]

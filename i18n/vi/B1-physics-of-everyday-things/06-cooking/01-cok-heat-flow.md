@@ -1,7 +1,7 @@
 ---
 title: Dòng nhiệt trong thức ăn
 source: content/B1-physics-of-everyday-things/06-cooking/01-cok-heat-flow.md
-source_hash: "594a52db"
+source_hash: "13e42ef4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Cách nấu nào cũng đưa nhiệt vào thức ăn từ bên ngoài. Bếp là
 
 ## Định luật Fourier trong thành chảo
 
-Nhiệt truyền từ chỗ nóng sang chỗ lạnh. Qua vật rắn, nhiệt truyền bằng **sự dẫn nhiệt**: các nguyên tử chuyển động nhanh truyền năng lượng cho các nguyên tử bên cạnh chậm hơn, và không có gì dịch chuyển cả khối. F3 đã viết định luật của dòng nhiệt này bằng gradien (@eq:grd-fourier). **Mật độ dòng nhiệt** $\mathbf{q}$ là năng lượng đi qua một đơn vị diện tích trong một đơn vị thời gian, và $\mathbf{q} = -k\nabla T$. Số $k$ là **độ dẫn nhiệt** của vật liệu, tính bằng $\unit{W/(m K)}$. F3 kí hiệu nó là $\lambda$, còn tập này kí hiệu là $k$.
+Nhiệt truyền từ chỗ nóng sang chỗ lạnh. Qua vật rắn, nhiệt truyền bằng *sự dẫn nhiệt*: các nguyên tử chuyển động nhanh truyền năng lượng cho các nguyên tử bên cạnh chậm hơn, và không có gì dịch chuyển cả khối. F3 đã viết định luật của dòng nhiệt này bằng gradien (@eq:grd-fourier). *Mật độ dòng nhiệt* $\mathbf{q}$ là năng lượng đi qua một đơn vị diện tích trong một đơn vị thời gian, và $\mathbf{q} = -k\nabla T$. Số $k$ là *độ dẫn nhiệt* của vật liệu, tính bằng $\unit{W/(m K)}$. F3 kí hiệu nó là $\lambda$, còn tập này kí hiệu là $k$.
 
 Xét đáy phẳng của một cái chảo, dày $d$ (@fig:cok-pan). Bếp giữ mặt dưới ở $T_1$, còn thức ăn giữ mặt trên ở $T_2$. Ở trạng thái dừng, thành chảo không tích nhiệt, nên cùng một mật độ dòng nhiệt đi qua mọi lớp. Khi đó nhiệt độ giảm theo một đường thẳng qua thành chảo, gradien bằng $(T_1 - T_2)/d$, và mật độ dòng nhiệt là
 $$ q = k\,\frac{T_1 - T_2}{d} . $$ {#eq:cok-flux}
@@ -49,7 +49,7 @@ Thức ăn phần lớn là nước, nên nó dẫn nhiệt gần như nước. 
 
 Nhiệt truyền vào thức ăn làm nó nóng lên. Để tăng nhiệt độ của khối lượng $m$ thêm $\Delta T$, khi không có chuyển pha, cần năng lượng
 $$ Q = mc\,\Delta T , $$ {#eq:cok-heat}
-trong đó $c$ là **nhiệt dung riêng** của thức ăn, tính bằng $\unit{J/(kg K)}$. Với chất rắn hay chất lỏng ở áp suất không khí, ta viết nó là $c_p$. Nước có giá trị lớn: $\qty{4184}{J/(kg K)}$ ở $\qty{20}{°C}$ [@lemmon2026]. Phần còn lại của thức ăn, gồm protein, chất béo, đường và tinh bột, có giá trị nhỏ hơn nhiều, gần $\qty{1700}{J/(kg K)}$, đây là giá trị mô hình. Khi đó thức ăn có tỉ lệ khối lượng nước $x_\mathrm{w}$ có nhiệt dung riêng vào khoảng
+trong đó $c$ là *nhiệt dung riêng* của thức ăn, tính bằng $\unit{J/(kg K)}$. Với chất rắn hay chất lỏng ở áp suất không khí, ta viết nó là $c_p$. Nước có giá trị lớn: $\qty{4184}{J/(kg K)}$ ở $\qty{20}{°C}$ [@lemmon2026]. Phần còn lại của thức ăn, gồm protein, chất béo, đường và tinh bột, có giá trị nhỏ hơn nhiều, gần $\qty{1700}{J/(kg K)}$, đây là giá trị mô hình. Khi đó thức ăn có tỉ lệ khối lượng nước $x_\mathrm{w}$ có nhiệt dung riêng vào khoảng
 $$ c_p = x_\mathrm{w}\,c_{p,\mathrm{w}} + (1 - x_\mathrm{w})\,c_{p,\mathrm{d}} , $$ {#eq:cok-mix}
 trong đó $c_{p,\mathrm{w}}$ là giá trị của nước và $c_{p,\mathrm{d}}$ là giá trị của phần khô. Quy tắc này cộng các phần theo khối lượng. Nó bỏ qua nhiệt cần để làm chảy mỡ hay làm biến đổi protein, và không đúng dưới $\qty{0}{°C}$, khi nước đông đá.
 
