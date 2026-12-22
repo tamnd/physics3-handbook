@@ -7,11 +7,11 @@ Give each answer with the number of significant figures of the data. Take $\cons
 ## Balance by steering
 
 ::: exercise exr:bik-tall-bike (A tall bicycle) {level=1 kind=computation}
-A tall bicycle, built with a second frame on top of the first, puts the centre of mass of the rider and the bicycle $\qty{1.8}{m}$ above the ground, a model value. (a) Find the time constant of the fall $T_\mathrm{f}$. (b) How long does the still tall bicycle take to fall from a lean of $2°$ to $30°$? Compare with a bicycle with $h = \qty{1.1}{m}$ and the same start. (c) Use your answer to say why a long broom is easier to balance upright on the hand than a pencil.
+A tall bicycle is built with a second frame on top of the first. It puts the centre of mass of the rider and the bicycle $\qty{1.8}{m}$ above the ground, a model value. (a) Find the time constant of the fall $T_\mathrm{f}$. (b) How long does the still tall bicycle take to fall from a lean of $2°$ to $30°$? Compare with a bicycle with $h = \qty{1.1}{m}$ and the same start. (c) Use your answer to say why a long broom is easier to balance upright on the hand than a pencil.
 :::
 
 ::: exercise exr:bik-spread-mass (A body with its mass spread out) {level=2 kind=derivation}
-The model of @sec:bik-balance-by-steering puts all the mass at the centre of mass. Give the body of the rider and the bicycle the radius of gyration $k$ about an axis through the centre of mass, parallel to the contact line (@eq:radius-of-gyration). (a) Use the parallel axis theorem, @eq:parallel-axis, to show that the time constant of the fall becomes $T_\mathrm{f} = \sqrt{(h^2 + k^2)/(\const{g}h)}$. (b) Take $h = \qty{1.1}{m}$ and $k = \qty{0.35}{m}$, model values. Find $T_\mathrm{f}$ and the time to fall from $5°$ to $30°$. By what percent does the spread mass slow the fall found in @ex:bik-fall?
+The model of @sec:bik-balance-by-steering puts all the mass at the centre of mass. Now give the body of the rider and the bicycle the radius of gyration $k$ (@eq:radius-of-gyration). The axis is through the centre of mass, parallel to the contact line. (a) Use the parallel axis theorem, @eq:parallel-axis, to show that the time constant of the fall becomes $T_\mathrm{f} = \sqrt{(h^2 + k^2)/(\const{g}h)}$. (b) Take $h = \qty{1.1}{m}$ and $k = \qty{0.35}{m}$, model values. Find $T_\mathrm{f}$ and the time to fall from $5°$ to $30°$. By what percent does the spread mass slow the fall found in @ex:bik-fall?
 :::
 
 ::: exercise exr:bik-steer-gain (A rule for the rider) {level=3 kind=derivation}
@@ -19,7 +19,7 @@ A rider at the speed $v$ steers in proportion to the lean, $\delta = K\phi$, wit
 :::
 
 ::: exercise exr:bik-tracks-dir (Which way did it go?) {level=2 kind=data}
-@fig:bik-exr-tracks shows two tracks of a bicycle on wet ground, A and B, on a grid of $\qty{0.5}{m}$, and the two straight lines that touch track A at the points P and Q. (a) Which track is the track of the front wheel? Give your reason. (b) Use the rule of the tangent from @sec:bik-balance-by-steering to find which way the bicycle went. (c) Read the wheelbase of the bicycle from the figure.
+@fig:bik-exr-tracks shows two tracks of a bicycle on wet ground, A and B, on a grid of $\qty{0.5}{m}$. Two straight lines touch track A at the points P and Q. (a) Which track is the track of the front wheel? Give your reason. (b) Use the rule of the tangent from @sec:bik-balance-by-steering to find which way the bicycle went. (c) Read the wheelbase of the bicycle from the figure.
 :::
 
 ::: figure fig:bik-exr-tracks {fig=b1-05-exr-tracks width=0.85}
@@ -45,7 +45,7 @@ A rider in the bend of a banked track, seen from behind. The surface of the trac
 :::
 
 ::: exercise exr:bik-rider-lean (Leaning the bicycle more than the body) {level=3 kind=derivation}
-On a trail, a rider often leans the bicycle more than the body. Take a bicycle of $m_\mathrm{b} = \qty{12}{kg}$ with its centre of mass $h_\mathrm{b} = \qty{0.55}{m}$ from the contact line along the frame, and a rider of $m_\mathrm{r} = \qty{68}{kg}$ with the centre of mass $h_\mathrm{r} = \qty{1.20}{m}$ from the contact line, all model values (@fig:bik-exr-rider-lean). The bicycle leans by $\phi_\mathrm{b}$ and the line from the contact line to the rider's centre of mass by $\phi_\mathrm{r}$. (a) Show that the combined centre of mass leans by the angle $\phi$ with
+On a trail, a rider often leans the bicycle more than the body. Take a bicycle of $m_\mathrm{b} = \qty{12}{kg}$ with its centre of mass $h_\mathrm{b} = \qty{0.55}{m}$ from the contact line along the frame. The rider has $m_\mathrm{r} = \qty{68}{kg}$, with the centre of mass $h_\mathrm{r} = \qty{1.20}{m}$ from the contact line. All are model values (@fig:bik-exr-rider-lean). The bicycle leans by $\phi_\mathrm{b}$ and the line from the contact line to the rider's centre of mass by $\phi_\mathrm{r}$. (a) Show that the combined centre of mass leans by the angle $\phi$ with
 $$ \tan\phi = \frac{m_\mathrm{b}h_\mathrm{b}\sin\phi_\mathrm{b} + m_\mathrm{r}h_\mathrm{r}\sin\phi_\mathrm{r}}{m_\mathrm{b}h_\mathrm{b}\cos\phi_\mathrm{b} + m_\mathrm{r}h_\mathrm{r}\cos\phi_\mathrm{r}} . $$
 (b) A turn needs $\phi = 17.5°$, as in @ex:bik-lean-20. The rider keeps the body at $\phi_\mathrm{r} = 16°$. Find $\phi_\mathrm{b}$. (c) By about how many degrees does the lean of the bicycle change when the rider changes the lean of the body by $1°$?
 :::
@@ -75,13 +75,13 @@ The front wheels of a shopping trolley turn freely about a vertical pivot, and e
 ::: exercise exr:bik-trail-rate (How fast the trail changes) {level=2 kind=derivation}
 (a) From @eq:bik-trail, show that
 $$ \frac{\mathrm{d}c}{\mathrm{d}\theta} = -\frac{r - d\cos\theta}{\sin^2\theta} , \qquad \frac{\mathrm{d}c}{\mathrm{d}d} = -\frac{1}{\sin\theta} . $$
-(b) For the road bicycle of @ex:bik-trail, find the change of the trail for each degree of the head angle and for each millimetre of the offset. (c) Check the statement of @sec:bik-steering-geometry that one degree of head angle does about as much as $\qty{6}{mm}$ of offset.
+(b) For the road bicycle of @ex:bik-trail, find the change of the trail for each degree of the head angle. Find it also for each millimetre of the offset. (c) Check the statement of @sec:bik-steering-geometry that one degree of head angle does about as much as $\qty{6}{mm}$ of offset.
 :::
 
 ::: exercise exr:bik-bent-fork (A bent fork) {level=2 kind=computation}
-After a crash into a wall, the fork of the road bicycle of @ex:bik-trail is bent back, and the offset falls from $\qty{45}{mm}$ to $\qty{30}{mm}$ (@fig:bik-exr-fork). Take the head angle and the wheel to be the same. (a) Find the new normal trail and trail. (b) Find the steer torque of @eq:bik-steer-torque at a lean of $5°$, with $F_\mathrm{N,F} = \qty{314}{N}$, and compare with the straight fork. (c) What does the rider notice?
+The road bicycle of @ex:bik-trail crashes into a wall. Its fork is bent back, and the offset falls from $\qty{45}{mm}$ to $\qty{30}{mm}$ (@fig:bik-exr-fork). Take the head angle and the wheel to be the same. (a) Find the new normal trail and trail. (b) Find the steer torque of @eq:bik-steer-torque at a lean of $5°$, with $F_\mathrm{N,F} = \qty{314}{N}$, and compare with the straight fork. (c) What does the rider notice?
 :::
 
 ::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.85}
-The front of a road bicycle from the side, with the front of the bicycle to the right. (a) The straight fork holds the axle at the offset $\qty{45}{mm}$ from the steering axis. (b) After the crash, the bent fork holds it at $\qty{30}{mm}$, and the contact point of the wheel is farther behind the place where the axis meets the ground. Not to scale: the head angle is drawn smaller and the offsets larger.
+The front of a road bicycle from the side, with the front of the bicycle to the right. (a) The straight fork holds the axle at the offset $\qty{45}{mm}$ from the steering axis. (b) After the crash, the bent fork holds it at $\qty{30}{mm}$. The contact point of the wheel is now farther behind the place where the axis meets the ground. Not to scale: the head angle is drawn smaller and the offsets larger.
 :::

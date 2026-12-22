@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/exercises.md
-source_hash: "3569214a"
+source_hash: "cd320858"
 translator: agent
 reviewed_by: ""
 ---
@@ -86,6 +86,6 @@ $$ \frac{\mathrm{d}c}{\mathrm{d}\theta} = -\frac{r - d\cos\theta}{\sin^2\theta} 
 Sau một lần đâm vào tường, phuộc của xe đạp đường trường của @ex:bik-trail bị cong về phía sau, và độ lệch giảm từ $\qty{45}{mm}$ xuống $\qty{30}{mm}$ (@fig:bik-exr-fork). Coi góc cổ lái và bánh xe là không đổi. (a) Hãy tìm khoảng vết pháp tuyến và khoảng vết mới. (b) Hãy tìm mômen lái của @eq:bik-steer-torque ở góc nghiêng $5°$, với $F_\mathrm{N,F} = \qty{314}{N}$, và so sánh với phuộc thẳng. (c) Người đi xe nhận thấy điều gì?
 :::
 
-::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.7}
-Phần trước của một xe đạp đường trường nhìn từ bên cạnh, với phía trước của xe đạp ở bên phải. Phuộc thẳng (nét liền) và phuộc sau lần đâm (nét đứt) giữ trục bánh ở các độ lệch $\qty{45}{mm}$ và $\qty{30}{mm}$ so với trục lái. Điểm tiếp xúc của bánh xe trên phuộc cong ở xa hơn về phía sau chỗ trục lái gặp mặt đất.
+::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.85}
+Phần trước của một xe đạp đường trường nhìn từ bên cạnh, với phía trước của xe đạp ở bên phải. (a) Phuộc thẳng giữ trục bánh ở độ lệch $\qty{45}{mm}$ so với trục lái. (b) Sau lần đâm, phuộc cong giữ trục bánh ở $\qty{30}{mm}$, và điểm tiếp xúc của bánh xe ở xa hơn về phía sau chỗ trục lái gặp mặt đất. Không theo tỉ lệ: góc cổ được vẽ nhỏ hơn và các độ lệch được vẽ lớn hơn.
 :::
