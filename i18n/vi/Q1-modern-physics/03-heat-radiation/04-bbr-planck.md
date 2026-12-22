@@ -1,7 +1,7 @@
 ---
 title: Các lượng tử của Planck
 source: content/Q1-modern-physics/03-heat-radiation/04-bbr-planck.md
-source_hash: "14a910c1"
+source_hash: "939aca85"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ B_\lambda(T) = \frac{2hc^2}{\lambda^5}\,\frac{1}{e^{hc/(\lambda k_\mathrm{B}T)} 
 $$ {#eq:bbr-planck-lambda}
 
 ::: law law:bbr-planck (Định luật Planck) {evidence=xp:bbr-rubens-kurlbaum lean="none: a law of nature tested by measurement; its two limits are targets of the Lean list of Q1"}
-Bức xạ bên trong một hốc kín có thành ở trạng thái cân bằng nhiệt tại nhiệt độ $T$, và bức xạ đi ra từ một lỗ nhỏ trên hốc, có độ chói phổ @eq:bbr-planck-nu, dù thành làm bằng vật liệu nào. Độ chói này như nhau theo mọi hướng và cho cả hai phân cực. Một bề mặt thực ở nhiệt độ $T$ phát ra hệ số phát xạ của nó nhân với độ chói này (@law:bbr-kirchhoff).
+Bức xạ bên trong một hốc kín có thành ở trạng thái cân bằng nhiệt tại $T$, và bức xạ đi ra từ một lỗ nhỏ trên hốc, có độ chói phổ @eq:bbr-planck-nu, dù thành làm bằng vật liệu nào. Độ chói này như nhau theo mọi hướng và cho cả hai phân cực. Một bề mặt thực ở nhiệt độ $T$ phát ra hệ số phát xạ của nó nhân với độ chói này (@law:bbr-kirchhoff).
 :::
 
 ## Hai giới hạn

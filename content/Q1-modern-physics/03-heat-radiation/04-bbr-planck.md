@@ -60,7 +60,7 @@ B_\lambda(T) = \frac{2hc^2}{\lambda^5}\,\frac{1}{e^{hc/(\lambda k_\mathrm{B}T)} 
 $$ {#eq:bbr-planck-lambda}
 
 ::: law law:bbr-planck (Planck's law) {evidence=xp:bbr-rubens-kurlbaum lean="none: a law of nature tested by measurement; its two limits are targets of the Lean list of Q1"}
-The radiation inside a closed cavity whose walls are in thermal equilibrium at the temperature $T$, and the radiation from a small hole in it, has the spectral radiance @eq:bbr-planck-nu, whatever the material of the walls. This radiance is the same in all directions and for both polarizations. A real surface at $T$ sends out its emissivity times this radiance (@law:bbr-kirchhoff).
+The radiation inside a closed cavity whose walls are in thermal equilibrium at $T$, and the radiation from a small hole in it, has the spectral radiance @eq:bbr-planck-nu, whatever the material of the walls. This radiance is the same in all directions and for both polarizations. A real surface at $T$ sends out its emissivity times this radiance (@law:bbr-kirchhoff).
 :::
 
 ## The two limits
