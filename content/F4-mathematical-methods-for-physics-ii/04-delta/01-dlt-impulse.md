@@ -8,7 +8,7 @@ How much does the shape of a short push matter? A bat hits a ball, a hammer hits
 
 A force $F(t)$ acts on a body from the time $t_1$ to the time $t_2$. By Newton's second law the momentum changes by
 $$ \Delta p = \int_{t_1}^{t_2} F(t)\,\mathrm{d}t = J , $$ {#eq:dlt-impulse}
-the impulse of the force (M1, Chapter 5). The integral is the area under the curve of $F$ against $t$. Many forces have the same area: a weak push for a long time, a strong one for a short time, a rectangle, a triangle or half a sine. Each one changes the momentum by the same $J$.
+the impulse of the force (M1, Chapter 5). The integral is the area under the curve of $F$ against $t$. Many forces share the same area, whether weak and long or strong and short, and whether a rectangle, a triangle or half a sine. Each one changes the momentum by the same $J$.
 
 The body hardly moves while a short push acts. If the push lasts $\tau$ and leaves the speed $\Delta v$, the body moves at most about $\Delta v\,\tau$ during the push. For a pencil that leaves a glass at \qty{1}{m/s} after \qty{1}{ms}, that is \qty{1}{mm}. So during a short push the position stays put while the momentum jumps by $J$. Afterwards the body moves under the other forces, starting from the new momentum. The shape of the push has dropped out, and only its area matters.
 
@@ -21,11 +21,11 @@ The rubber end of a pencil of \qty{5.0}{g} hits a glass at \qty{1.0}{m/s} and bo
 $$ J = 2mv = 2 \times \qty{5.0e-3}{kg} \times \qty{1.0}{m/s} = \qty{0.010}{N s} . $$
 The mean force over $\tau = \qty{1.0}{ms}$ is $J/\tau = \qty{10}{N}$. A rectangle has its height equal to the mean, \qty{10}{N}. Half a sine, $F_0\sin(\pi t/\tau)$ for $0 < t < \tau$, has the area $2F_0\tau/\pi$, so $F_0 = \pi J/2\tau = \qty{15.708}{N}$. A triangle has the area $F_0\tau/2$, so $F_0 = 2J/\tau = \qty{20}{N}$.
 
-*Check.* The three shapes have the same area, \qty{0.010}{N s}, and the peak is larger where the shape is narrower at the top. The lead end of the same pencil, with a contact of \qty{0.10}{ms}, needs ten times the force for the same impulse: the peak of half a sine is then \qty{157}{N}, as in @fig:dlt-opening.
+*Check.* The three shapes have the same area, \qty{0.010}{N s}, and the peak is larger where the shape is narrower at the top. The lead end of the same pencil touches for \qty{0.10}{ms}, so it needs ten times the force for the same impulse. The peak of half a sine is then \qty{157}{N}, as in @fig:dlt-opening.
 :::
 
 ::: figure fig:dlt-tap-shapes {fig=f4-04-tap-shapes width=0.8}
-Three models of the force of the tap of @ex:dlt-tap against time, each with the impulse \qty{0.010}{N s} in \qty{1.0}{ms}: a rectangle of \qty{10}{N} (ink), half a sine with the peak \qty{15.7}{N} (accent) and a triangle with the peak \qty{20}{N} (dashed). The three areas are equal.
+Three models of the force of the tap of @ex:dlt-tap against time, each with the impulse \qty{0.010}{N s} in \qty{1.0}{ms}. They are a rectangle of \qty{10}{N} (ink), half a sine with the peak \qty{15.7}{N} (accent) and a triangle with the peak \qty{20}{N} (dashed). The three areas are equal.
 :::
 
 ## Narrow pulses of fixed area

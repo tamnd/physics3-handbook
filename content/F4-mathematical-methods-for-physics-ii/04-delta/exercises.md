@@ -5,7 +5,7 @@ title: Exercises
 ## Impulse and the sifting rule
 
 ::: exercise exr:dlt-predict-check {level=1 kind=computation}
-Go back to @fig:dlt-predict and to your prediction. The swing and its rider have the mass \qty{25}{kg}, and the period is \qty{3.0}{s}. (a) Find the impulse of each push. (b) Treat each push as a kick @eq:dlt-kick, and find the speed it gives the swing at rest and the amplitude of the swing that follows. (c) Which push gives the larger swing? Was your prediction right?
+Go back to @fig:dlt-predict and to your prediction. The swing and its rider have the mass \qty{25}{kg}, and the period is \qty{3.0}{s}. (a) Find the impulse of each push. (b) Treat each push as a kick @eq:dlt-kick. Find the speed it gives the swing at rest and the amplitude of the swing that follows. (c) Which push gives the larger swing? Was your prediction right?
 :::
 
 ::: exercise exr:dlt-sift-practice {level=1 kind=computation}
@@ -49,7 +49,7 @@ In a plasma or an electrolyte the potential of a point charge is screened: $\phi
 :::
 
 ::: figure fig:dlt-exr-yukawa {fig=f4-04-exr-yukawa width=1}
-The screened potential of @exr:dlt-yukawa with $\lambda = 1$. (a) $e^{-r}/r$ (accent) and $1/r$ (dashed) against $r$: near the origin the two agree. (b) The flux of the gradient out of a sphere of radius $R$: $-4\pi(1 + R)\,e^{-R}$ (accent), which tends to $-4\pi$ (dashed) as $R$ shrinks, the weight of the delta.
+The screened potential of @exr:dlt-yukawa with $\lambda = 1$. (a) $e^{-r}/r$ (accent) and $1/r$ (dashed) against $r$: near the origin the two agree. (b) The flux of the gradient out of a sphere of radius $R$, $-4\pi(1 + R)\,e^{-R}$ (accent). As $R$ shrinks it tends to $-4\pi$ (dashed), the weight of the delta.
 :::
 
 ## The delta and the transform
@@ -71,5 +71,5 @@ The comb gives a sum rule, the Poisson sum. (a) Integrate $f(t)$ times both side
 :::
 
 ::: figure fig:dlt-exr-poisson {fig=f4-04-exr-poisson width=1}
-The Poisson sum of @exr:dlt-poisson for $\sigma = 0.5$. (a) The Gaussian $e^{-t^2/2\sigma^2}$ (ink) and its samples at the whole numbers (dots), whose sum is $1.271342$. (b) Its transform $\sigma\sqrt{2\pi}\,e^{-\sigma^2\omega^2/2}$ (dashed) and the copies of it $2\pi$ apart, whose sum (accent) has the value $1.271342$ at $\omega = 0$ against $\sigma\sqrt{2\pi} = 1.253314$ for one copy.
+The Poisson sum of @exr:dlt-poisson for $\sigma = 0.5$. (a) The Gaussian $e^{-t^2/2\sigma^2}$ (ink) and its samples at the whole numbers (dots), whose sum is $1.271342$. (b) Its transform $\sigma\sqrt{2\pi}\,e^{-\sigma^2\omega^2/2}$ (dashed) and its copies $2\pi$ apart. Their sum (accent) is $1.271342$ at $\omega = 0$, against $\sigma\sqrt{2\pi} = 1.253314$ for one copy.
 :::

@@ -2,7 +2,7 @@
 title: The delta and the transform
 ---
 
-What spectrum does a click have? A click is the shortest sound there is, and Chapter 3 says that the shortest pulse has the widest spectrum. In the limit the click is a delta, and its spectrum should be as wide as can be. This section shows that it is flat, finds when a real tap is short enough to count as a click, and turns the rule round: a flat spectrum gives back a delta.
+What spectrum does a click have? A click is the shortest sound there is, and Chapter 3 says that the shortest pulse has the widest spectrum. In the limit the click is a delta, and its spectrum should be as wide as can be. This section shows that it is flat and finds when a real tap is short enough to count as a click. It then turns the rule round, so that a flat spectrum gives back a delta.
 
 ## The flat spectrum of a delta
 
@@ -10,12 +10,12 @@ The transform @eq:ftr-transform of a kick $J\,\delta(t)$ follows from the siftin
 $$ \int_{-\infty}^{\infty} J\,\delta(t)\,e^{-i\omega t}\,\mathrm{d}t = J . $$ {#eq:dlt-flat}
 The spectrum is the same at every frequency, as white light holds every colour. A kick at the time $t_0$ has $J\,e^{-i\omega t_0}$, by the shift rule @eq:ftr-shift: the same size at every frequency, with a phase that turns.
 
-A real push of length $\tau$ has a flat spectrum only up to frequencies of about $1/\tau$. Below them every part of the push arrives nearly in phase, and the transform is close to the area $J$. Above them the phases spread round the circle and the transform falls. So a push counts as a kick for a body when $\tau$ is short next to the periods of the motions that the body can make.
+A real push of length $\tau$ has a flat spectrum only up to frequencies of about $1/\tau$. Below them every part of the push arrives nearly in phase, and the transform is close to the area $J$. Above them the phases spread round the circle and the transform falls. So a push counts as a kick when $\tau$ is short next to the periods of the motions that the body can make.
 
 ::: example ex:dlt-click (When is a tap a click?)
-The taps of @ex:dlt-tap have the impulse $J = \qty{0.010}{N s}$ and the shape of half a sine, with the length $\tau = \qty{1.0}{ms}$ for the rubber end and $\tau = \qty{0.10}{ms}$ for the lead. Up to what frequency is each spectrum flat within $1\,\%$? What fraction of $J$ does each give at \qty{880}{Hz}, the note of the glass?
+The taps of @ex:dlt-tap have the impulse $J = \qty{0.010}{N s}$ and the shape of half a sine. The rubber end lasts $\tau = \qty{1.0}{ms}$ and the lead $\tau = \qty{0.10}{ms}$. Up to what frequency is each spectrum flat within $1\,\%$? What fraction of $J$ does each give at \qty{880}{Hz}, the note of the glass?
 
-*Estimate.* The spectrum is flat up to some fraction of $1/\tau$, so to some hundreds of hertz for the rubber end and to some kilohertz for the lead. The glass at \qty{880}{Hz} should hear the lead as a click but not the rubber.
+*Estimate.* The spectrum is flat up to some fraction of $1/\tau$. That is some hundreds of hertz for the rubber end and some kilohertz for the lead. The glass at \qty{880}{Hz} should hear the lead as a click but not the rubber.
 
 *Solution.* The force $F_0\sin(\pi t/\tau)$ for $0 < t < \tau$, with $F_0 = \pi J/2\tau$, has the transform
 $$ \tilde{F}(\omega) = J\,\frac{\pi^2\cos(\omega\tau/2)}{\pi^2 - \omega^2\tau^2}\,e^{-i\omega\tau/2} , $$
@@ -35,7 +35,7 @@ $$ \frac{1}{2\pi}\int_{-\infty}^{\infty} e^{i\omega t}\,\mathrm{d}\omega = \delt
 The integral does not converge in the ordinary sense, since $e^{ikx}$ does not die away. Cut it off at $|k| < K$. The result is $2\sin(Kx)/x$, a sinc with the peak $2K$, zeros $\pi/K$ apart and the area $2\pi$ for every $K$ (@fig:dlt-sinc). As $K$ grows the peak grows and narrows while the area stays, so the cut-off integral is $2\pi$ times a narrow pulse of area $1$. Its ripples do not shrink in height, but they swing faster and faster, and their integral against a smooth function tends to zero.
 
 ::: figure fig:dlt-sinc {fig=f4-04-sinc width=1}
-A flat spectrum gives a delta. (a) The cut-off integral $\int_{-K}^{K}e^{ikx}\,\mathrm{d}k = 2\sin(Kx)/x$ for $K = 5$, $10$ and $20$, with the peaks $10$, $20$ and $40$. (b) Its running area from $-\infty$ to $x$, in units of $2\pi$: each curve rises from $0$ to $1$ with ripples, more steeply for larger $K$.
+A flat spectrum gives a delta. (a) The cut-off integral $\int_{-K}^{K}e^{ikx}\,\mathrm{d}k = 2\sin(Kx)/x$ for $K = 5$, $10$ and $20$, with the peaks $10$, $20$ and $40$. (b) Its running area from $-\infty$ to $x$, in units of $2\pi$. Each curve rises from $0$ to $1$ with ripples, more steeply for larger $K$.
 :::
 
 @eq:dlt-plane-waves says that plane waves of all wave numbers, added with equal weight, cancel everywhere but at one point. It gives the transforms of signals that never end. A pure tone $e^{i\omega_0 t}$ has the transform $2\pi\,\delta(\omega - \omega_0)$, and a cosine has

@@ -2,7 +2,7 @@
 title: Rules of the delta
 ---
 
-A delta seldom stands on its own. It sits inside other functions, its argument is stretched or bent, and it appears in three dimensions. Each such use has a rule, and each rule follows from one idea: replace the delta by a narrow pulse of area $1$, do the ordinary calculus, and let the width shrink. This section works out the rules that the rest of the chapter needs.
+How do we compute with a delta once it sits inside other functions, with its argument stretched or bent, or in three dimensions? Each such use has a rule, and every rule follows from one idea. Replace the delta by a narrow pulse of area $1$, do the ordinary calculus, and let the width shrink. This section works out the rules that the rest of the chapter needs.
 
 ## Stretching the argument
 
@@ -14,7 +14,7 @@ The rule matters for units. A kick at $t = 0$ is $J\,\delta(t)$. Measured in mil
 
 ## A delta of a function
 
-A delta of a function, $\delta(g(x))$, appears whenever a condition $g(x) = 0$ is imposed inside an integral, such as a fixed energy or a fixed time of arrival. It is zero except where $g = 0$. Near a simple zero $x_i$, $g(x) \approx g'(x_i)(x - x_i)$, and @eq:dlt-scale gives a delta at $x_i$ with the weight $1/|g'(x_i)|$. Adding the zeros,
+A delta of a function, $\delta(g(x))$, imposes a condition $g(x) = 0$ inside an integral, such as a fixed energy or a fixed time of arrival. It is zero except where $g = 0$. Near a simple zero $x_i$, $g(x) \approx g'(x_i)(x - x_i)$, and @eq:dlt-scale gives a delta at $x_i$ with the weight $1/|g'(x_i)|$. Adding the zeros,
 $$ \delta(g(x)) = \sum_i \frac{\delta(x - x_i)}{|g'(x_i)|} , $$ {#eq:dlt-composite}
 where the sum runs over the simple zeros of $g$. A zero where $g'$ is also zero, as for $g = x^2$, gives no finite weight, and the rule does not apply.
 
@@ -38,7 +38,7 @@ The unit step, or Heaviside function, is
 $$ \Theta(x) = \begin{cases} 0 , & x < 0 , \\ 1 , & x > 0 . \end{cases} $$ {#eq:dlt-step}
 It switches a voltage on, starts a clock, and marks the edge of a charged plate. Its value at $x = 0$ does not matter inside an integral. Is there a derivative at the jump? In the ordinary sense there is none, but the integral of a delta gives the step:
 $$ \int_{-\infty}^{x}\delta(u)\,\mathrm{d}u = \Theta(x) , \qquad \Theta'(x) = \delta(x) . $$ {#eq:dlt-step-derivative}
-The narrow pulses show it. The running area of the Gaussian pulse $\delta_\varepsilon$ is a smooth step that rises from $0$ to $1$ over a width $\varepsilon$, and its slope is $\delta_\varepsilon$ itself (@fig:dlt-step). As $\varepsilon$ shrinks, the smooth step tends to $\Theta$ and its slope to $\delta$.
+The narrow pulses show it. The running area of the Gaussian pulse $\delta_\varepsilon$ is a smooth step that rises from $0$ to $1$ over a width $\varepsilon$. Its slope is $\delta_\varepsilon$ itself (@fig:dlt-step). As $\varepsilon$ shrinks, the smooth step tends to $\Theta$ and its slope to $\delta$.
 
 ::: figure fig:dlt-step {fig=f4-04-step width=1}
 The step and its derivative. (a) Smooth steps, the running areas of the Gaussian pulse $\delta_\varepsilon$, for $\varepsilon = 0.4$, $0.15$ and $0.05$, and the step $\Theta$ (ink). (b) Their slopes, the pulses $\delta_\varepsilon$ themselves, with the peaks $0.997$, $2.660$ and $7.979$. Each has the area $1$, the height of the jump.

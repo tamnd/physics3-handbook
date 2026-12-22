@@ -45,7 +45,7 @@ title: Solutions
 ::: solution exr:dlt-predict-check
 (a) The rectangle has the area $\qty{40}{N}\times\qty{0.05}{s} = \qty{2.0}{N s}$. The triangle has half its base times its height, $\tfrac{1}{2}\times\qty{0.20}{s}\times\qty{20}{N} = \qty{2.0}{N s}$.
 
-(b) Both pushes are short next to the period of \qty{3.0}{s}, so each acts as a kick $J\,\delta(t)$, and the swing leaves its place at rest with the speed $J/m = \qty{2.0}{N s}/\qty{25}{kg} = \qty{0.080}{m/s}$. The swing then moves as $x = (v/\omega_0)\sin\omega_0 t$, with $\omega_0 = 2\pi/\qty{3.0}{s} = \qty{2.094}{rad/s}$. Its amplitude is $v/\omega_0 = \qty{0.0382}{m}$, about \qty{3.8}{cm}.
+(b) Both pushes are short next to the period of \qty{3.0}{s}, so each acts as a kick $J\,\delta(t)$. The swing leaves its place at rest with the speed $J/m = \qty{2.0}{N s}/\qty{25}{kg} = \qty{0.080}{m/s}$. The swing then moves as $x = (v/\omega_0)\sin\omega_0 t$, with $\omega_0 = 2\pi/\qty{3.0}{s} = \qty{2.094}{rad/s}$. Its amplitude is $v/\omega_0 = \qty{0.0382}{m}$, about \qty{3.8}{cm}.
 
 (c) The two amplitudes agree, since the swing feels only the area of each push and not its shape. The tall short push does not win, and neither does the long gentle one. The single number that decides is the impulse.
 :::
@@ -57,7 +57,7 @@ title: Solutions
 ::: solution exr:dlt-sift-practice
 (a) The sifting rule @eq:dlt-sift gives $\sin(\pi/6) = 1/2$.
 
-(b) The delta sits at $x = 2$, outside the range from $-1$ to $1$, so the integrand is zero all over the range and the integral is $0$.
+(b) The delta sits at $x = 2$, outside the range from $-1$ to $1$. The integrand is zero all over the range, so the integral is $0$.
 
 (c) The rule gives $(-1)^3 + 1 = 0$. The delta lies inside the range, but the function happens to vanish at it.
 
@@ -174,9 +174,9 @@ and as $R$ shrinks it tends to $-4\pi$, the same as for $1/r$. Near the origin t
 ::: solution exr:dlt-rect-tap
 (a) The rectangle of height $J/\tau$ and length $\tau$ has the transform $J\operatorname{sinc}(\omega\tau/2)$ times a phase (Chapter 3), so $|\tilde{F}|/J = |\sin(\omega\tau/2)/(\omega\tau/2)|$.
 
-(b) The sinc is $0.99$ where $x = \omega\tau/2 = 0.2453$, so $\omega\tau = 0.4906$ and $\nu = 0.4906/(2\pi\times\qty{1.0}{ms}) = \qty{78.1}{Hz}$. The half sine stays flat to $\omega\tau = 0.6510$, which is \qty{103.6}{Hz}. The rectangle keeps more of its force near its ends, so its rms width is $\tau/\sqrt{12} = \qty{0.289}{ms}$, against \qty{0.218}{ms} for the half sine, and a wider pulse has a narrower spectrum.
+(b) The sinc is $0.99$ where $x = \omega\tau/2 = 0.2453$, so $\omega\tau = 0.4906$ and $\nu = 0.4906/(2\pi\times\qty{1.0}{ms}) = \qty{78.1}{Hz}$. The half sine stays flat to $\omega\tau = 0.6510$, which is \qty{103.6}{Hz}. The rectangle keeps more of its force near its ends, so its rms width is $\tau/\sqrt{12} = \qty{0.289}{ms}$, against \qty{0.218}{ms} for the half sine. A wider pulse has a narrower spectrum.
 
-(c) At \qty{880}{Hz}, $\omega\tau/2 = \pi\times 0.88 = 2.765$, and the rectangle gives $\sin(2.765)/2.765 = 0.133$. The half sine gives $0.443$ (@ex:dlt-click). The rectangle has its first zero at \qty{1.0}{kHz}, close to the note, so it pushes the note of the glass about three times less than the half sine.
+(c) At \qty{880}{Hz}, $\omega\tau/2 = \pi\times 0.88 = 2.765$, and the rectangle gives $\sin(2.765)/2.765 = 0.133$. The half sine gives $0.443$ (@ex:dlt-click). The rectangle has its first zero at \qty{1.0}{kHz}, close to the note. So it pushes the note of the glass about three times less than the half sine.
 :::
 
 ::: answer exr:dlt-cos-squared

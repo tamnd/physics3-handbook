@@ -2,8 +2,8 @@
 title: Summary
 ---
 
-- A short push changes the momentum by its impulse $J = \int F\,\mathrm{d}t$, and its shape hardly matters when it is short next to the times of the body. A tap of \qty{0.010}{N s} in \qty{1.0}{ms} may be a rectangle of \qty{10}{N}, half a sine of peak \qty{15.7}{N} or a triangle of peak \qty{20}{N}.
-- Pulses of the area $1$ and the width $\varepsilon$, such as the Gaussian, the rectangle and the Lorentzian, grow taller and narrower as $\varepsilon$ shrinks. Their limit is the delta $\delta(x)$, zero away from $0$, with the area $1$ and the units of $1/x$. A kick is $J\,\delta(t - t_0)$.
+- A short push changes the momentum by its impulse $J = \int F\,\mathrm{d}t$. Its shape hardly matters when it is short next to the times of the body. A tap of \qty{0.010}{N s} in \qty{1.0}{ms} may be a rectangle of \qty{10}{N}, half a sine of peak \qty{15.7}{N} or a triangle of peak \qty{20}{N}.
+- Pulses of the area $1$ and the width $\varepsilon$ grow taller and narrower as $\varepsilon$ shrinks, whether Gaussian, rectangle or Lorentzian. Their limit is the delta $\delta(x)$, zero away from $0$, with the area $1$ and the units of $1/x$. A kick is $J\,\delta(t - t_0)$.
 - The sifting rule $\int f(x)\,\delta(x - a)\,\mathrm{d}x = f(a)$ holds for every $f$ continuous at $a$. For $\cos x$ the Gaussian of the width $0.3$ gives $0.955997$ of $f(0)$, the rectangle $0.996254$ and the Lorentzian $0.740818$, and all three tend to $1$.
 - A delta scales as $\delta(ax) = \delta(x)/|a|$. A delta of a function, $\delta(g(x))$, is a sum of deltas at the simple zeros of $g$ with the weights $1/|g'(x_i)|$, so that $\int e^{-x/4}\,\delta(x^2 - 4)\,\mathrm{d}x = \cosh(1/2)/2 = 0.563813$.
 - The step $\Theta$ is the running area of the delta, and $\Theta' = \delta$. A function with a jump has a delta in its derivative, with the height of the jump as its weight.
