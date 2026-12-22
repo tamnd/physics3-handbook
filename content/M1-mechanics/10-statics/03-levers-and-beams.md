@@ -6,7 +6,7 @@ Try to open a tin of paint with your fingers, and the lid does not move. Put the
 
 ## The law of the lever
 
-The screwdriver is a **lever**, a rigid bar that turns about a fixed point, the [fulcrum]{.idx}. Push down on one end with the force $F_1$, at the distance $d_1$ from the fulcrum. The other end lifts a load with the force $F_2$ at the distance $d_2$. Take the torques about the fulcrum. The force of the fulcrum has no lever arm there. If the weight of the bar is small or acts at the fulcrum, two torques are left.
+The screwdriver is a lever, a rigid bar that turns about a fixed point, the [fulcrum]{.idx}. Push down on one end with the force $F_1$, at the distance $d_1$ from the fulcrum. The other end lifts a load with the force $F_2$ at the distance $d_2$. Take the torques about the fulcrum. The force of the fulcrum has no lever arm there. If the weight of the bar is small or acts at the fulcrum, two torques are left.
 
 ::: derivation der:lever-law (The law of the lever)
 For a lever at rest, with the forces $F_1$ and $F_2$ at a right angle to the bar, the torque equation about the fulcrum is $F_1 d_1 - F_2 d_2 = 0$. So

@@ -1,7 +1,7 @@
 ---
 title: Đòn bẩy, dầm và gối đỡ
 source: content/M1-mechanics/10-statics/03-levers-and-beams.md
-source_hash: "637ab058"
+source_hash: "c91ac5c7"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy thử mở nắp một hộp sơn bằng ngón tay: nắp không nhúc nhí
 
 ## Định luật đòn bẩy
 
-Chiếc tua vít là một **đòn bẩy**: một thanh cứng quay quanh một điểm cố định, gọi là [điểm tựa]{.idx}. Ấn một đầu xuống với lực $F_1$ ở khoảng cách $d_1$ tính từ điểm tựa, thì đầu kia nâng vật với lực $F_2$ ở khoảng cách $d_2$. Lấy mômen lực đối với điểm tựa. Lực của điểm tựa không có cánh tay đòn đối với điểm đó, và nếu trọng lượng của thanh nhỏ hoặc đặt tại điểm tựa, thì chỉ còn lại hai mômen lực.
+Chiếc tua vít là một đòn bẩy: một thanh cứng quay quanh một điểm cố định, gọi là [điểm tựa]{.idx}. Ấn một đầu xuống với lực $F_1$ ở khoảng cách $d_1$ tính từ điểm tựa, thì đầu kia nâng vật với lực $F_2$ ở khoảng cách $d_2$. Lấy mômen lực đối với điểm tựa. Lực của điểm tựa không có cánh tay đòn đối với điểm đó, và nếu trọng lượng của thanh nhỏ hoặc đặt tại điểm tựa, thì chỉ còn lại hai mômen lực.
 
 ::: derivation der:lever-law (Định luật đòn bẩy)
 Với một đòn bẩy đứng yên, khi các lực $F_1$ và $F_2$ vuông góc với thanh, phương trình mômen lực đối với điểm tựa là $F_1 d_1 - F_2 d_2 = 0$. Vậy
