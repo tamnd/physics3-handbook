@@ -36,6 +36,6 @@ ALT = ("A graph of the index against the wavelength on a logarithmic scale from 
 def exr_glass(a):
     f = ph.Frame(a, (LO, HI), (1.35, 1.65), box=(0, 0, 3.2, 1.8))
     a.region([f(VIS[0], 1.35), f(VIS[1], 1.35), f(VIS[1], 1.65), f(VIS[0], 1.65)], color="muted", k=0.8)
-    f.axes("\\lambda", "n", "\\mu m", "", xticks=[LO, math.log10(0.5), 0, math.log10(2), HI],
+    f.axes("\\lambda\\;(\\mu\\mathrm{m})", "n", "", "", xticks=[LO, math.log10(0.5), 0, math.log10(2), HI],
            xticklabels=["0.2", "0.5", "1", "2", "5"], yticks=[1.4, 1.5, 1.6], grid=False)
     f.curve((X, N), color="ink", width=style.CURVE)

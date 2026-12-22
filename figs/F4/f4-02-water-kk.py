@@ -115,7 +115,8 @@ ALT = ("(a) The refractive index of water against the wavelength from 0.2 to 2 m
 def water_kk(a, b):
     lo, hi = math.log10(0.2), math.log10(2.0)
     f = ph.Frame(a, (lo, hi), (1.28, 1.5), box=(0, 0, 2.4, 1.9))
-    f.axes("\\lambda", "n", "\\mu m", "", xticks=[lo, math.log10(0.5), 0, hi], xticklabels=["0.2", "0.5", "1", "2"],
+    f.axes("\\lambda\\;(\\mu\\mathrm{m})", "n", "", "",
+           xticks=[lo, math.log10(0.5), 0, hi], xticklabels=["0.2", "0.5", "1", "2"],
            yticks=[1.3, 1.4, 1.5], grid=False)
     x = np.log10(LS)
     f.curve((x, NTAB), color="ink", width=style.CURVE)
@@ -127,7 +128,8 @@ def water_kk(a, b):
     a.caption = "the index"
 
     g = ph.Frame(b, (-1.5, 3), (0, 1.1), box=(0, 0, 2.4, 1.9))
-    g.axes("\\lambda'", "", "\\mu m", "", xticks=[-1, 0, 1, 2, 3], xticklabels=["0.1", "1", "10", "10^{2}", "10^{3}"],
+    g.axes("\\lambda'\\;(\\mu\\mathrm{m})", "", "", "",
+           xticks=[-1, 0, 1, 2, 3], xticklabels=["0.1", "1", "10", "10^{2}", "10^{3}"],
            yticks=[0, 0.5, 1], grid=False)
     b.path([g(-1.5, 1), g(3, 1)], color="light", width=style.GRID)
     g.curve((XB, SD[KEEP]), color="ink", width=style.CTRL, dash="dashed")

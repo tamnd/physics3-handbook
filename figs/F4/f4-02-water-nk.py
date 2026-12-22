@@ -53,7 +53,8 @@ ALT = ("Two graphs against the wavelength on a logarithmic scale from 0.03 micro
 def water_nk(a, b):
     f = ph.Frame(a, (-1.5, 5), (-10, 1), box=(0, 0, 2.5, 1.9))
     a.region([f(VIS[0], -10), f(VIS[1], -10), f(VIS[1], 1), f(VIS[0], 1)], color="muted", k=0.8)
-    f.axes("\\lambda", "\\kappa", "\\mu m", "", xticks=XT, yticks=[-10, -8, -6, -4, -2, 0], xticklabels=XL,
+    f.axes("\\lambda\\;(\\mu\\mathrm{m})", "\\kappa", "", "",
+           xticks=XT, yticks=[-10, -8, -6, -4, -2, 0], xticklabels=XL,
            yticklabels=["10^{-10}", "10^{-8}", "10^{-6}", "10^{-4}", "10^{-2}", "1"], grid=True)
     f.curve((X, np.log10(K)), color="ink", width=style.CURVE)
     a.caption = "extinction index"
@@ -61,7 +62,8 @@ def water_nk(a, b):
     g = ph.Frame(b, (-1.5, 5), (math.log10(0.7), 1), box=(0, 0, 2.5, 1.9))
     lo, hi = math.log10(0.7), 1.0
     b.region([g(VIS[0], lo), g(VIS[1], lo), g(VIS[1], hi), g(VIS[0], hi)], color="muted", k=0.8)
-    g.axes("\\lambda", "n", "\\mu m", "", xticks=XT, yticks=[0, math.log10(2), math.log10(4), math.log10(8)],
+    g.axes("\\lambda\\;(\\mu\\mathrm{m})", "n", "", "",
+           xticks=XT, yticks=[0, math.log10(2), math.log10(4), math.log10(8)],
            xticklabels=XL, yticklabels=["1", "2", "4", "8"], grid=False)
     b.path([g(-1.5, 0), g(5, 0)], color="light", width=style.GRID)
     g.curve((X, np.log10(N)), color="ink", width=style.CURVE)

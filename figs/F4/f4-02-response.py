@@ -48,12 +48,12 @@ ALT = ("(a) The plane of a complex frequency, with the lower half shaded. Two do
        "back toward zero.")
 
 
-@figure("f4-02-response", size=(FULL, 2.2), panels=2, ratios=(1.0, 1.15), share=False, alt=ALT)
+@figure("f4-02-response", size=(FULL, 2.2), panels=2, ratios=(1.1, 1.05), share=False, alt=ALT)
 def response(a, b):
-    a.view(-1.75, 1.95, -1.05, 4.35)
+    a.view(-1.75, 2.75, -1.05, 4.35)
     a.region([(-1.55, 0.0), (1.55, 0.0), (1.55, -0.9), (-1.55, -0.9)], color="muted", k=0.8)
     zaxes(a, -1.55, 1.55, -0.9, 4.1, xticks=[-1, 1], yticks=[2, 3], names=("", ""))
-    a.label((1.75, 0.0), "\\mathrm{Re}\\,\\omega/\\omega_0", pos="below left", gap=4)
+    a.label((1.6, 0.0), "\\mathrm{Re}\\,\\omega/\\omega_0", pos="right", gap=3)
     a.label((0.0, 4.25), "\\mathrm{Im}\\,\\omega/\\omega_0", pos="right", gap=4)
     for s in (1, -1):
         arc = circle_pts(0, 1.0, 0.0, math.pi / 2, 200) if s > 0 else circle_pts(0, 1.0, math.pi, math.pi / 2, 200)
@@ -62,7 +62,7 @@ def response(a, b):
     up = np.array([[0.0, 1.0 + t * (HI - 1)] for t in np.linspace(0, 1, 100)])
     down = np.array([[0.0, 1.0 - t * (1 - LO)] for t in np.linspace(0, 1, 100)])
     a.path(up, color="ink", width=style.CURVE)
-    along(a, up, 0.7, width=style.CURVE)
+    along(a, up, 0.5, width=style.CURVE)
     along(a, down, 0.7, width=style.CURVE)
     for p in POLES:
         a.point((p.real, p.imag), r=2.0)
