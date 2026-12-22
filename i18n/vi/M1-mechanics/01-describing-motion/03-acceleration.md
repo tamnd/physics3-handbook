@@ -34,9 +34,9 @@ Có thể nhận ra gia tốc trong một danh sách vị trí không? Hãy nhì
 $$ a \approx \frac{(d_{n+1} - d_n) - (d_n - d_{n-1})}{\Delta t^2} = \frac{d_{n+1} - 2 d_n + d_{n-1}}{\Delta t^2}. $$ {#eq:second-difference}
 Với quy luật $d = \tfrac12 g t^2$, [sai phân bậc hai]{.idx} này đúng bằng $g$, với mọi $n$ và mọi $\Delta t$ (@chk:acceleration yêu cầu bạn chứng minh điều đó). Vì thế khoảng cách sau dài hơn khoảng cách trước một đoạn $g\,\Delta t^2 = \const{g} \times (\qty{0.05}{s})^2 = \qty{2.45}{cm}$, đúng mức tăng đều mà ta đã thấy ở đầu chương. Khi các khoảng cách tăng đều như vậy thì gia tốc không đổi.
 
-## Ký hiệu dấu chấm {#sec:dot-notation}
+## Kí hiệu dấu chấm {#sec:dot-notation}
 
-Trong cơ học, gần như trang nào ta cũng gặp đạo hàm theo thời gian, nên phép tính này có một ký hiệu ngắn: [dấu chấm trên ký hiệu]{.idx key="ký hiệu dấu chấm"}. Hai dấu chấm là đạo hàm bậc hai.
+Trong cơ học, gần như trang nào ta cũng gặp đạo hàm theo thời gian, nên phép tính này có một kí hiệu ngắn: [dấu chấm trên kí hiệu]{.idx key="kí hiệu dấu chấm"}. Hai dấu chấm là đạo hàm bậc hai.
 $$ \dot x = \frac{\mathrm{d}x}{\mathrm{d}t}, \qquad \ddot x = \frac{\mathrm{d}^2 x}{\mathrm{d}t^2}, \qquad v = \dot x, \qquad a = \dot v = \ddot x. $$
 Isaac Newton cũng dùng dấu chấm với ý nghĩa này. Dấu chấm luôn là đạo hàm theo thời gian, không bao giờ là đạo hàm theo vị trí. Từ đây, sách dùng cả hai cách viết.
 
