@@ -94,7 +94,7 @@ Phép khớp trên mét cuối cùng giả thiết rằng ở đó chồng tờ 
 | 5 | 2,50; 2,40; 2,39; 2,48; 2,43 | $2{,}441 \pm 0{,}021$ | 2,453 | 5,49 |
 
 Nếu $v_t = K m^p$, thì $\ln v_t = p\ln m + \ln K$, một đường thẳng có hệ số góc $p$ trên trục logarit. Lực cản bậc hai cho $p = \tfrac12$, còn lực cản bậc nhất cho $p = 1$. Độ bất định của $\ln v_t$ là $\sigma_v/v_t$, khoảng 1 phần trăm. Phép khớp đường thẳng có trọng số với năm điểm, như trên @fig:filter-vt-vs-mass, cho
-$$ p = 0.495 \pm 0.009, \qquad \chi^2 = 2.1 \text{ for 3 degrees of freedom}. $$
+$$ p = 0.495 \pm 0.009, \qquad \chi^2 = 2.1 \text{ với 3 bậc tự do}. $$
 
 ::: figure fig:filter-vt-vs-mass {fig=m1-04-filter-vt-vs-mass width=1}
 Một lần chạy mô phỏng của thí nghiệm, không phải số đo. (a) Tốc độ giới hạn theo khối lượng của chồng tờ lọc trên trục logarit, từ bản ghi mẫu. Các vạch sai số, tức là sai số chuẩn của các giá trị trung bình, vào khoảng 1 phần trăm và nhỏ hơn các chấm. Đường liền là đường khớp có trọng số, với hệ số góc $0{,}495 \pm 0{,}009$. Đường nét đứt có hệ số góc 1, dự đoán của lực cản bậc nhất, đi qua điểm của một tờ lọc. (b) Phần dư: số phần trăm mà mỗi giá trị trung bình lệch khỏi đường khớp, với cùng các vạch sai số.

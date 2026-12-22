@@ -25,7 +25,7 @@ Phần lớn mọi người học đi xe đạp từ nhỏ, rất lâu trước 
 :::
 
 ::: misconception mis:bik-trail-only (Khoảng vết là thứ giữ xe đạp đứng)
-"Khoảng vết làm xe đạp ổn định, như bánh xe đẩy siêu thị." Khoảng vết lái bánh trước về phía nghiêng, và với khoảng vết âm thì khó đi xe mà không cầm tay lái (@sec:bik-steering-geometry). Nhưng xe đạp hai khối lượng trượt có khoảng vết âm nhỏ và không có mômen động lượng riêng, mà vẫn tự chạy được. Một mô hình xe đạp có khoảng vết dương nhưng các khối lượng khác thì không ổn định ở mọi tốc độ (@sec:bik-self-stability). Khoảng vết là một trong nhiều yếu tố cùng tác động [@kooijman2011].
+"Khoảng vết làm xe đạp ổn định, như bánh xe đẩy siêu thị." Khoảng vết lái bánh trước về phía nghiêng, và với khoảng vết âm thì khó đi xe mà không cầm tay lái (@sec:bik-steering-geometry). Nhưng xe đạp hai khối lượng có khoảng vết âm nhỏ và không có mômen động lượng riêng, mà vẫn tự chạy được. Một mô hình xe đạp có khoảng vết dương nhưng các khối lượng khác thì không ổn định ở mọi tốc độ (@sec:bik-self-stability). Khoảng vết là một trong nhiều yếu tố cùng tác động [@kooijman2011].
 :::
 
 ::: misconception mis:bik-still-balance (Xe đạp đứng yên giữ được thăng bằng nếu bạn giữ thẳng tay lái)

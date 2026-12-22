@@ -221,3 +221,76 @@ symbols:
     concept: ""
     volume: T1/02-the-ideal-gas
     local: true
+  # T1 Thermal Physics, chapter 3
+  - latex: 'U'
+    macro: ""
+    meaning: internal energy
+    concept: internal-energy
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: '\Delta U'
+    macro: ""
+    meaning: change of the internal energy
+    concept: internal-energy
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'Q'
+    macro: ""
+    meaning: heat
+    concept: heat
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'W'
+    macro: ""
+    meaning: work
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'W'''
+    macro: ""
+    meaning: work done by a system, in the books of engineering
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: ratio of the heat capacities of a gas
+    concept: adiabatic-process
+    volume: T1/03-heat-and-work
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: area of a piston
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: number of turns of the tube in the lab
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: inner length of the tube in the lab
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: length of the tube that the shot fills
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'h'
+    macro: ""
+    meaning: height of one fall of the shot
+    concept: ""
+    volume: T1/03-heat-and-work
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: specific heat capacity of the shot
+    concept: specific-heat-capacity
+    volume: T1/03-heat-and-work
+    local: true

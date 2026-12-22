@@ -1,18 +1,18 @@
 ---
 title: Quang phổ vạch
 source: content/A1-astronomy/05-spectra/03-spc-lines.md
-source_hash: "b851ae68"
+source_hash: "1f4b21da"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Vật nóng và đặc phát sáng thành một dải màu liên tục (@sec:spc-blackbody). Ánh sáng của ngọn lửa nhuốm màu muối, hay của đèn chứa khí loãng, thì khác. Cách tử trải nó thành vài vạch sáng sắc nét, xen giữa là những khoảng tối. Các vạch này từ đâu mà có? Mục này trả lời câu hỏi đó, và cho thấy các vạch phân biệt nguyên tố này với nguyên tố khác ra sao. Cũng những vạch ấy, lần này là vạch tối, cắt ngang quang phổ của Mặt Trời và các ngôi sao.
+Vật nóng và đặc phát sáng thành một dải màu liên tục (@sec:spc-blackbody). Ánh sáng của ngọn lửa nhuốm màu muối, hay của đèn chứa khí loãng, thì khác. Cách tử trải nó thành vài vạch sáng sắc nét, xen giữa là những khoảng tối. Mục này cho thấy các vạch ấy từ đâu mà có, và chúng phân biệt nguyên tố này với nguyên tố khác ra sao. Cũng những vạch ấy, lần này là vạch tối, cắt ngang quang phổ của Mặt Trời và các ngôi sao.
 
 ## Kirchhoff và Bunsen
 
 Khoảng năm 1859 ở Heidelberg, nhà hoá học Robert Bunsen nung các muối trong ngọn lửa nóng và gần như không màu của chiếc đèn khí mang tên ông. Mỗi kim loại nhuộm ngọn lửa một màu: natri vàng, liti đỏ, kali tím. Nhà vật lí Gustav Kirchhoff đề nghị cho ánh sáng của ngọn lửa đi qua lăng kính. Kính quang phổ của hai ông gồm một khe, một lăng kính và một kính thiên văn nhỏ, để mỗi màu tạo một ảnh riêng của khe, tức một vạch.
 
-Hai ông thấy mỗi kim loại cho một bộ vạch sáng riêng, luôn ở cùng những chỗ, dù là muối nào và ngọn lửa nào [@kirchhoff1860b]. Natri cho một vạch vàng sáng, liti cho một vạch đỏ sáng. Ngay cả một lượng vết kim loại, quá nhỏ để phép thử hoá học nào phát hiện được, vẫn hiện rõ các vạch của nó. Vậy các vạch có thể giúp tìm ra nguyên tố mới, và quả thật đã như thế. Trong bài báo thứ hai, hai ông mô tả hai kim loại mới, tìm thấy trong một loại nước khoáng và trong một khoáng vật nhờ những vạch không thuộc nguyên tố đã biết nào [@kirchhoff1861]. Họ đặt tên chúng là xesi và rubiđi, theo các từ Latin chỉ màu xanh da trời và màu đỏ thẫm, màu của các vạch sáng nhất của chúng.
+Hai ông thấy mỗi kim loại cho một bộ vạch sáng riêng, luôn ở cùng những chỗ, dù là muối nào và ngọn lửa nào [@kirchhoff1860b]. Natri cho một vạch vàng sáng, liti cho một vạch đỏ sáng. Ngay cả một lượng vết kim loại, quá nhỏ để phép thử hoá học nào phát hiện được, vẫn hiện rõ các vạch của nó, nên các vạch có thể giúp tìm ra nguyên tố mới, và quả thật đã như thế. Trong bài báo thứ hai, hai ông mô tả hai kim loại mới, tìm thấy trong một loại nước khoáng và trong một khoáng vật nhờ những vạch không thuộc nguyên tố đã biết nào [@kirchhoff1861]. Họ đặt tên chúng là xesi và rubiđi, theo các từ Latin chỉ màu xanh da trời và màu đỏ thẫm, màu của các vạch sáng nhất của chúng.
 
 Sau đó Kirchhoff tự hỏi ngọn lửa làm gì với ánh sáng đi qua nó. Ông cho ánh sáng Mặt Trời đi qua một ngọn lửa có muối trước khi tới lăng kính. Nếu ngọn lửa chỉ thêm ánh sáng của chính nó, các vạch vàng sáng của nó sẽ lấp đầy hai vạch tối D của quang phổ Mặt Trời (@sec:spc-sun-lines). Hai cặp vạch này nằm đúng cùng một chỗ. Thế nhưng các vạch tối lại càng tối hơn. Khi dùng ánh sáng của một khối trụ vôi nung sáng, vốn có quang phổ không vạch nào, hai vạch tối hiện ra đúng chỗ ngọn lửa đã cho hai vạch sáng [@kirchhoff1860]. Vậy ngọn lửa hấp thụ chính những bước sóng mà nó phát ra.
 
@@ -24,13 +24,13 @@ Các thí nghiệm này quy về ba quy tắc [@fraknoi2022, Mục 5.3], vẽ tr
 Các định luật Kirchhoff về quang phổ, hình vẽ không theo tỉ lệ. Một vật nóng và đặc cho một quang phổ liên tục (trên). Một khí loãng nóng nhìn trên nền trời tối cho một quang phổ phát xạ gồm các vạch sáng (giữa). Một khí loãng nguội hơn nằm trước một vật nóng và đặc cho một quang phổ hấp thụ, tức các vạch tối trong quang phổ liên tục ở bước sóng của các vạch sáng (dưới). Khí ở đây là hiđrô, với bốn vạch nhìn thấy của nó trong không khí lấy từ Cơ sở dữ liệu Phổ nguyên tử của NIST [@kramida2026].
 :::
 
-Ba quy tắc gộp lại là **các định luật Kirchhoff về quang phổ**. Nhưng vì sao khí lại hấp thụ đúng ở chỗ nó phát xạ? Đằng sau các quy tắc là một định luật mà Kirchhoff tìm ra năm 1860. Ở một nhiệt độ cho trước, vật phát xạ mạnh nhất ở những bước sóng mà nó hấp thụ mạnh nhất [@kirchhoff1860]. Khí loãng chỉ hấp thụ ở bước sóng của các vạch, nên cũng chỉ phát xạ được ở đó.
+Ba quy tắc gộp lại là **các định luật Kirchhoff về quang phổ**. Nhưng vì sao khí lại hấp thụ đúng ở chỗ nó phát xạ? Đằng sau các quy tắc là một định luật mà Kirchhoff tìm ra năm 1860: ở một nhiệt độ cho trước, vật phát xạ mạnh nhất ở những bước sóng mà nó hấp thụ mạnh nhất [@kirchhoff1860]. Khí loãng chỉ hấp thụ ở bước sóng của các vạch, nên cũng chỉ phát xạ được ở đó.
 
 Các chữ "nóng" và "nguội hơn" so sánh khí với cái nằm phía sau nó. Vì thế cùng một đám mây cho vạch sáng trên nền trời tối, nhưng cho vạch tối khi nằm trước một nguồn nóng hơn. Chữ "loãng" cũng có nghĩa rõ ràng: ánh sáng đi qua khí loãng mà ít bị hấp thụ. Trong khí đặc, ánh sáng bị hấp thụ rồi phát lại nhiều lần trước khi thoát ra, và quang phổ trở thành liên tục.
 
 ## Các vạch của hiđrô
 
-Nên thử giải thích quang phổ nào trước? Hiđrô, nguyên tử nhẹ nhất, có quang phổ đơn giản nhất. Ống chứa hiđrô ở áp suất thấp, khi có dòng điện chạy qua, cho bốn vạch nhìn thấy: đỏ, lục lam, lam và tím. Các nhà thiên văn gọi chúng là H$\alpha$, H$\beta$, H$\gamma$ và H$\delta$. Năm 1885, Johann Balmer, một giáo viên ở Basel, tìm ra quy tắc cho bước sóng của chúng [@balmer1885]:
+Muốn giải thích các vạch, ta bắt đầu với hiđrô, nguyên tử nhẹ nhất và có quang phổ đơn giản nhất. Ống chứa hiđrô ở áp suất thấp, khi có dòng điện chạy qua, cho bốn vạch nhìn thấy: đỏ, lục lam, lam và tím. Các nhà thiên văn gọi chúng là H$\alpha$, H$\beta$, H$\gamma$ và H$\delta$. Năm 1885, Johann Balmer, một giáo viên ở Basel, tìm ra quy tắc cho bước sóng của chúng [@balmer1885]:
 $$ \lambda = B\,\frac{n^2}{n^2 - 4}, \qquad n = 3, 4, 5, \ldots $$ {#eq:spc-balmer}
 Ở đây $n$ là số nguyên, và Balmer lấy $B = \qty{364.56}{nm}$ từ các bước sóng mà Anders Ångström đã đo. Vạch $n = 3$ là H$\alpha$, $n = 4$ là H$\beta$, và cứ thế. Mọi vạch của hiđrô tuân theo @eq:spc-balmer hợp thành **dãy Balmer**. Khi $n$ tăng, phân số $n^2/(n^2 - 4)$ giảm dần về 1, nên các vạch dồn về giới hạn $\lambda = B$, trong vùng tử ngoại gần.
 
@@ -62,7 +62,7 @@ Quy tắc Balmer khớp với các vạch, nhưng nó không nói vì sao các v
 $$ E_n = -\frac{\qty{13.6}{eV}}{n^2}, \qquad n = 1, 2, 3, \ldots $$ {#eq:spc-levels}
 Năng lượng tính bằng electronvôn: $\qty{1}{eV}$ là năng lượng mà electron nhận được khi đi qua hiệu điện thế $\qty{1}{V}$, tức $\qty{1.602e-19}{J}$. Mốc không của năng lượng là electron tự do và đứng yên, ở xa proton, nên electron liên kết có năng lượng âm. Mức $n = 1$, ở $\qty{-13.6}{eV}$, là [[ground-state>|trạng thái cơ bản]], còn các mức khác là [[excited-state>|các trạng thái kích thích]]. Muốn giải phóng electron khỏi trạng thái cơ bản cần $\qty{13.6}{eV}$, đó là [[ionization-energy>|năng lượng ion hoá]] của hiđrô.
 
-Vậy nguyên tử như thế phát ra ánh sáng bằng cách nào? Nguyên tử ở mức cao hơn có thể rơi xuống mức thấp hơn. Nó phát phần năng lượng chênh lệch ra dưới dạng một [[photon>]], tức một gói ánh sáng. Năng lượng của photon và bước sóng của nó liên hệ với nhau bởi
+Vậy nguyên tử như thế phát ra ánh sáng bằng cách nào? Nguyên tử ở mức cao hơn có thể rơi xuống mức thấp hơn và phát phần năng lượng chênh lệch ra dưới dạng một [[photon>]], tức một gói ánh sáng. Năng lượng của photon và bước sóng của nó liên hệ với nhau bởi
 $$ E = \frac{hc}{\lambda} , $$ {#eq:spc-photon-energy}
 trong đó $h = \const[4]{h}$ là [[planck-constant>|hằng số Planck]] và $c$ là tốc độ ánh sáng. Bước sóng ở đây là bước sóng trong chân không. Với các giá trị chính xác của $h$, $c$ và $\qty{1}{eV}$, ta có $hc = \qty{1239.84}{eV nm}$. Vậy mỗi photon ánh sáng đỏ $\qty{700}{nm}$ mang $\qty{1.77}{eV}$, còn mỗi photon ánh sáng tím $\qty{400}{nm}$ mang $\qty{3.10}{eV}$, @fig:spc-photon-energy.
 
@@ -70,7 +70,7 @@ trong đó $h = \const[4]{h}$ là [[planck-constant>|hằng số Planck]] và $c
 Năng lượng của một photon theo bước sóng của nó trong chân không, @eq:spc-photon-energy, từ $\qty{100}{nm}$ đến $\qty{1000}{nm}$, với vùng nhìn thấy được tô màu. Các chấm đánh dấu bốn vạch của chương này: Lyman $\alpha$ của hiđrô trong vùng tử ngoại, vạch lục của thuỷ ngân, vạch D2 của natri và H$\alpha$. Với các vạch trong vùng nhìn thấy, NIST cho bước sóng trong không khí [@kramida2026], còn các chấm dùng bước sóng trong chân không, dài hơn 1,000277 lần.
 :::
 
-Bước sóng đo trong không khí ngắn hơn trong chân không, vì ánh sáng đi chậm hơn trong không khí. Trong vùng nhìn thấy hệ số này là 1,00028, nên hai giá trị chỉ khác nhau từ chữ số thứ tư. NIST liệt kê các vạch nhìn thấy theo bước sóng trong không khí, và chương này cũng thế. Nhưng trong @eq:spc-photon-energy, bước sóng phải là bước sóng trong chân không.
+Bước sóng đo trong không khí ngắn hơn trong chân không, vì ánh sáng đi chậm hơn trong không khí. Trong vùng nhìn thấy hệ số này là 1,00028, nên hai giá trị chỉ khác nhau từ chữ số thứ tư. NIST liệt kê các vạch nhìn thấy theo bước sóng trong không khí, và chương này cũng thế, nhưng trong @eq:spc-photon-energy, bước sóng phải là bước sóng trong chân không.
 
 ::: derivation der:spc-balmer-bohr (Công thức Balmer từ các mức năng lượng)
 Một lần chuyển từ mức $n$ xuống mức 2 phát ra một photon có năng lượng $E = E_n - E_2$. Theo @eq:spc-levels,
@@ -112,7 +112,7 @@ Các vạch nhìn thấy của bốn nguyên tố, với bước sóng trong kh�
 
 Nguyên tử đã mất một electron, tức ion, có các mức khác nên cũng có các vạch khác. Các nhà thiên văn viết nguyên tử trung hoà với I và ion đã mất một electron với II. Vậy He I là heli, còn Ca II là canxi đã mất một electron. Phân tử cho những dải gồm nhiều vạch sát nhau. Các vạch của đèn cho biết đèn chứa gì. Đèn đường natri sáng ở cặp vạch vàng của natri, còn đèn ống huỳnh quang cho thấy các vạch của thuỷ ngân. @sec:spc-dvd-lab dùng các vạch này để hiệu chuẩn kính quang phổ tự làm ở nhà.
 
-Vạch cho biết nguyên tố có mặt. Còn vạch mạnh hay yếu lại là chuyện khác, vì nó còn phụ thuộc vào nhiệt độ và mật độ của khí. @sec:spc-sun-lines cho thấy điều này ảnh hưởng thế nào đến việc đọc quang phổ Mặt Trời.
+Vạch cho biết nguyên tố có mặt, nhưng vạch mạnh hay yếu còn phụ thuộc vào nhiệt độ và mật độ của khí. @sec:spc-sun-lines cho thấy điều này ảnh hưởng thế nào đến việc đọc quang phổ Mặt Trời.
 
 ::: check chk:spc-lines
 1. Một ống chứa khí neon loãng phát sáng màu đỏ khi có dòng điện chạy qua. Nó cho loại quang phổ nào? Dây tóc nóng của một bóng đèn sợi đốt kiểu cũ cho loại nào?

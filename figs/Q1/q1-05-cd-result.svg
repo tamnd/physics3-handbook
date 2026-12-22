@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.95pt" height="165.71pt" viewBox="0 0 299.95 165.71">
 <!-- figure q1-05-cd-result from figs/Q1/q1-05-cd-result.py, function cd_result; fig:xry-cd-result -->
-<metadata id="m3-figure">{"name": "q1-05-cd-result", "source": "figs/Q1/q1-05-cd-result.py", "function": "cd_result", "labels": ["fig:xry-cd-result"], "sha256": "592e0a2e4f2e82741f9cf29866ade511f3dfe812d93a68d33f883d8fa8926f4f", "alt": "A plot of the sine of the angle, from 0 to 1, against n times lambda in micrometres, from 0 to 1.5. A dotted horizontal line at 1 is labelled sine theta = 1. A thin shaded wedge from the origin rises to the right across the plot, with a solid line in its middle labelled CD 1.6 micrometres; two dots lie on it, at 0.65 and 0.41 and at 1.30 and 0.82. A steeper thin wedge from the origin, with a dashed line in its middle labelled DVD 0.74 micrometres, ends at the dotted line near 0.74; one open circle lies on it at 0.65 and 0.89."}</metadata>
+<metadata id="m3-figure">{"name": "q1-05-cd-result", "source": "figs/Q1/q1-05-cd-result.py", "function": "cd_result", "labels": ["fig:xry-cd-result"], "sha256": "690017d6921771f3fc2f9acb788eb85f427bf50b76f49f8b318daf051441342f", "alt": "A plot of the sine of the angle, from 0 to 1, against n times lambda in micrometres, from 0 to 1.5. A dotted horizontal line at 1 is labelled sine theta = 1. A thin shaded wedge from the origin rises to the right across the plot, with a solid line in its middle labelled CD 1.6 micrometres; two dots lie on it, at 0.65 and 0.41 and at 1.30 and 0.82. A steeper thin wedge from the origin, with a dashed line in its middle labelled DVD 0.74 micrometres, ends at the dotted line near 0.74; one open circle lies on it at 0.65 and 0.89."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -219,20 +219,20 @@
 <use xlink:href="#glyph-2-1" x="225.193" y="79.547"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="9.381" y="95.715"/>
+<use xlink:href="#glyph-2-6" x="63.995" y="45.235"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-10" x="15.987" y="95.715"/>
-<use xlink:href="#glyph-2-6" x="21.823" y="95.715"/>
+<use xlink:href="#glyph-2-10" x="70.601" y="45.235"/>
+<use xlink:href="#glyph-2-6" x="76.437" y="45.235"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-11" x="30.335" y="95.715"/>
-<use xlink:href="#glyph-2-8" x="34.497" y="95.715"/>
-<use xlink:href="#glyph-2-12" x="36.466" y="95.715"/>
-<use xlink:href="#glyph-2-13" x="40.628" y="95.715"/>
+<use xlink:href="#glyph-2-11" x="84.949" y="45.235"/>
+<use xlink:href="#glyph-2-8" x="89.111" y="45.235"/>
+<use xlink:href="#glyph-2-12" x="91.08" y="45.235"/>
+<use xlink:href="#glyph-2-13" x="95.242" y="45.235"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="47.028" y="95.715"/>
-<use xlink:href="#glyph-2-1" x="51.637" y="95.715"/>
+<use xlink:href="#glyph-2-0" x="101.642" y="45.235"/>
+<use xlink:href="#glyph-2-1" x="106.251" y="45.235"/>
 </g>
 </svg>

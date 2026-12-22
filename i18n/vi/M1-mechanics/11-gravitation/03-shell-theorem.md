@@ -45,7 +45,7 @@ Lean kiểm tra @der:shell-theorem từ trường của các vành sau phép đ�
 :::
 
 Kết quả này là **định lí vỏ cầu**:
-$$ \mathbf{g}(\mathbf{r}) = \begin{cases} -\dfrac{GM}{r^2}\,\hat{\mathbf{r}} & \text{for } r > R, \\[1ex] \mathbf{0} & \text{for } r < R . \end{cases} $$ {#eq:shell-theorem}
+$$ \mathbf{g}(\mathbf{r}) = \begin{cases} -\dfrac{GM}{r^2}\,\hat{\mathbf{r}} & \text{với } r > R, \\[1ex] \mathbf{0} & \text{với } r < R . \end{cases} $$ {#eq:shell-theorem}
 Ở bên ngoài, một vỏ cầu đồng nhất hút như thể toàn bộ khối lượng của nó tập trung ở tâm. Ở bên trong, nó hoàn toàn không hút, và điều này đúng tại mọi điểm chứ không chỉ tại tâm. @fig:shell-field-vs-r vẽ trường theo $r$, và kiểm tra kết quả bằng một tổng trên 2000 vành do máy tính thực hiện.
 
 ::: figure fig:shell-field-vs-r {fig=m1-11-shell-field-vs-r width=0.85 interactive=shell-field-vs-r}

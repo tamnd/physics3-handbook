@@ -11,7 +11,7 @@ Một tiếng vỗ tay, một tiếng tách và một tiếng trống đơn lẻ
 ## Một dãy xung {#sec:fou-pulse-train}
 
 Lấy một xung $p(t)$ bằng không ở ngoài khoảng $-T/2 < t < T/2$, và lặp lại nó với chu kì $T$. Trong một chu kì, dãy xung chính là xung đó, nên @eq:fou-coefficients cho
-$$ Tc_n = \int_{-T/2}^{T/2} p(t)\,e^{-i2\pi nt/T}\,\mathrm{d}t = \int_{-\infty}^{\infty} p(t)\,e^{-i2\pi f t}\,\mathrm{d}t \quad \text{at } f = \frac{n}{T} . $$
+$$ Tc_n = \int_{-T/2}^{T/2} p(t)\,e^{-i2\pi nt/T}\,\mathrm{d}t = \int_{-\infty}^{\infty} p(t)\,e^{-i2\pi f t}\,\mathrm{d}t \quad \text{tại } f = \frac{n}{T} . $$
 Tích phân cuối cùng không phụ thuộc vào $T$. Nó là một hàm của tần số $f$, và các số $Tc_n$ là giá trị của hàm đó tại các tần số $n/T$, cách nhau $1/T$. @fig:fou-pulse-train cho thấy điều này với một [xung chữ nhật]{.idx} có độ rộng $t_w$. Khi $T$ tăng từ $2t_w$ đến $8t_w$, các cột đến gần nhau hơn, nhưng vẫn nằm dưới cùng một đường cong.
 
 ::: figure fig:fou-pulse-train {fig=m2-09-pulse-train width=1}

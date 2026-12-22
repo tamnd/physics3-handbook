@@ -56,7 +56,7 @@ Một sóng vuông có giá trị $A$ khi $0 < t < T/2$ và $-A$ khi $T/2 < t < 
 Trung bình bằng không, nên $c_0 = 0$. Với $n \ne 0$, dùng $\omega_1 T = 2\pi$ và $e^{-in\pi} = (-1)^n$, hai nửa của @eq:fou-coefficients cho
 $$ \int_0^{T/2} e^{-in\omega_1 t}\,\mathrm{d}t = \frac{1 - (-1)^n}{in\omega_1} , \qquad \int_{T/2}^{T} e^{-in\omega_1 t}\,\mathrm{d}t = \frac{(-1)^n - 1}{in\omega_1} . $$
 Tích phân thứ nhất mang dấu $+A$ và tích phân thứ hai mang dấu $-A$, nên
-$$ c_n = \frac{A}{T}\,\frac{2\left(1 - (-1)^n\right)}{in\omega_1} = \frac{A\left(1 - (-1)^n\right)}{i\pi n} = \begin{cases} -\dfrac{2iA}{\pi n} & n \text{ odd} , \\ 0 & n \text{ even} . \end{cases} $$
+$$ c_n = \frac{A}{T}\,\frac{2\left(1 - (-1)^n\right)}{in\omega_1} = \frac{A\left(1 - (-1)^n\right)}{i\pi n} = \begin{cases} -\dfrac{2iA}{\pi n} & n \text{ lẻ} , \\ 0 & n \text{ chẵn} . \end{cases} $$
 Các họa âm chẵn không có mặt, và các họa âm lẻ giảm theo $1/n$: $\lvert c_1\rvert = 2A/\pi = 0{,}637A$, $\lvert c_3\rvert = 0{,}212A$, $\lvert c_5\rvert = 0{,}127A$. Biên độ phức của họa âm $n$ là $2c_n = -4iA/(\pi n)$, và $\operatorname{Re}(-ie^{in\omega_1 t}) = \sin n\omega_1 t$. Vậy
 $$ x(t) = \frac{4A}{\pi}\left(\sin\omega_1 t + \frac{\sin 3\omega_1 t}{3} + \frac{\sin 5\omega_1 t}{5} + \dots\right) , $$
 chính là chuỗi mà Chương 8 tìm được cho cùng sóng đó trên một sợi dây, @eq:stw-square-coefficients với $h = A$. Âm cơ bản có biên độ $4A/\pi = 1{,}27A$, lớn hơn độ cao $A$ của chính sóng; các họa âm cao hơn kéo tổng trở lại $A$.

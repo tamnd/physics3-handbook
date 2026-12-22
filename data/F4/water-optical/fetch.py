@@ -27,7 +27,7 @@ OUT = os.path.join(HERE, "extract", "water-nk.csv")
 def fetch() -> str:
     path = os.path.join(RAW, "Segelstein.yml")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "refcheck/1.0"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     return open(path, encoding="utf-8").read()

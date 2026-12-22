@@ -43,7 +43,7 @@ DFT của 16 mẫu của hai âm đơn, có 3 và 5 chu kì trong bản ghi. Cá
 :::
 
 Có một lí do cơ bản hơn khiến không thể thấy tần số nào trên $f_\mathrm{s}/2$. Một hàm côsin ở tần số $f_\mathrm{s} - f$, tại các thời điểm lấy mẫu $n\Delta t$, có pha $2\pi(f_\mathrm{s} - f)n\Delta t = 2\pi n - 2\pi fn\Delta t$, và các vòng trọn $2\pi n$ không có ảnh hưởng gì. Vậy
-$$ \cos\left(2\pi(f_\mathrm{s} - f)n\Delta t\right) = \cos\left(2\pi fn\Delta t\right) \quad \text{for every } n . $$ {#eq:fou-alias}
+$$ \cos\left(2\pi(f_\mathrm{s} - f)n\Delta t\right) = \cos\left(2\pi fn\Delta t\right) \quad \text{với mọi } n . $$ {#eq:fou-alias}
 Các mẫu của hai hàm côsin là cùng những con số, và không phép tính nào trên các mẫu có thể phân biệt được chúng. Điều này cũng đúng với $f + f_\mathrm{s}$, $f + 2f_\mathrm{s}$ và cứ thế.
 
 ::: definition def:fou-nyquist (Tần số Nyquist)

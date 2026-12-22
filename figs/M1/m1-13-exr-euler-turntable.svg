@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.45pt" height="161.59pt" viewBox="0 0 164.45 161.59">
 <!-- figure m1-13-exr-euler-turntable from figs/M1/m1-13-exr-euler-turntable.py, function turntable; fig:exr-euler-turntable -->
-<metadata id="m3-figure">{"name": "m1-13-exr-euler-turntable", "source": "figs/M1/m1-13-exr-euler-turntable.py", "function": "turntable", "labels": ["fig:exr-euler-turntable"], "sha256": "1bbdab973062cb23d39d3cd072fcec6d7d79fab402c59e3e4dcc0f39bc3383ca", "alt": "A turntable seen from above with a coin on it at the distance r from the centre. A curved arrow shows the turn, anticlockwise, with the labels Omega of t and its rate of change."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-exr-euler-turntable", "source": "figs/M1/m1-13-exr-euler-turntable.py", "function": "turntable", "labels": ["fig:exr-euler-turntable"], "sha256": "f7bdc119a974272936eb07329597cd70dc0d6ac9e0032653e602ed79d2459be6", "alt": "A turntable seen from above with a coin on it at the distance r from the centre. A curved arrow shows the turn, anticlockwise, with the labels Omega of t and its rate of change."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
