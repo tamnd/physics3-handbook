@@ -35,7 +35,7 @@ ALT = ("Two graphs against the time from 0 to 1.5 seconds. The upper one is the 
 
 @figure("f3-13-predict", size=(WIDE, 2.4), alt=ALT)
 def predict(c):
-    top = ph.Frame(c, (0, 1.5), (-2.5, 2.5), box=(0, 1.5, 3.0, 2.15))
+    top = ph.Frame(c, (0, 1.5), (-2.5, 2.5), box=(0, 1.75, 3.0, 2.4))
     top.axes("t", "F/m", "s", "m/s^2", xticks=[0, 0.5, 1.0, 1.5], xticklabels=["", "", "", ""], yticks=[-2, 0, 2],
              grid=False)
     c.segment(top(0, 0), top(1.5, 0), color="muted", width=style.CONSTR)

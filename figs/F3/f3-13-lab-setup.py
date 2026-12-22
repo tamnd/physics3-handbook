@@ -20,8 +20,8 @@ ALT = ("Two circuit drawings, each with a box for the Arduino board on the left 
 
 def board(c, top: float):
     """The board from y = 0 to top, with its pins A0, 8 and GND; returns their points."""
-    c.path([(0, -0.15), (0.9, -0.15), (0.9, top + 0.15), (0, top + 0.15)], color="ink", width=1.0, closed=True)
-    c.text((0.42, top / 2 + 0.05), "Arduino", pos="center")
+    c.path([(-0.3, -0.15), (0.9, -0.15), (0.9, top + 0.15), (-0.3, top + 0.15)], color="ink", width=1.0, closed=True)
+    c.text((0.2, top * 0.3), "Arduino", pos="center")
     pins = {"A0": (0.9, top), "8": (0.9, top * 0.6), "GND": (0.9, 0.0)}
     for name, p in pins.items():
         c.point(p, r=1.8)
@@ -34,7 +34,7 @@ def lab_setup(a, b):
     p = board(a, 1.6)
     y8 = p["8"][1]
     ph.wire(a, [p["8"], (1.15, y8)])
-    ph.resistor(a, (1.15, y8), (2.15, y8), label="10\\,\\mathrm{k\\Omega}", size=0.7)
+    ph.resistor(a, (1.15, y8), (2.15, y8), label="10\\,\\mathrm{k}\\Omega", size=0.7)
     ph.wire(a, [(2.15, y8), (2.6, y8)])
     ph.capacitor(a, (2.6, y8), (2.6, 0.0), label="100\\,\\mu\\mathrm{F}", side=-1)
     ph.wire(a, [(2.6, 0.0), p["GND"]])
@@ -51,8 +51,8 @@ def lab_setup(a, b):
     ph.junction(b, (3.2, y8))
     ph.capacitor(b, (3.2, y8), (3.2, 0.0), label="0.10\\,\\mu\\mathrm{F}", side=-1)
     ym = y8 / 2
-    ph.resistor(b, (4.1, y8), (4.1, ym), label="47\\,\\mathrm{k\\Omega}", size=0.4)
-    ph.resistor(b, (4.1, ym), (4.1, 0.0), label="47\\,\\mathrm{k\\Omega}", size=0.4)
+    ph.resistor(b, (4.1, y8), (4.1, ym), label="47\\,\\mathrm{k}\\Omega", size=0.4)
+    ph.resistor(b, (4.1, ym), (4.1, 0.0), label="47\\,\\mathrm{k}\\Omega", size=0.4)
     ph.junction(b, (4.1, ym))
     ph.wire(b, [(4.1, 0.0), p["GND"]])
     ph.junction(b, (3.2, 0.0))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.35pt" height="177.53pt" viewBox="0 0 130.35 177.53">
 <!-- figure f3-13-exr-roots from figs/F3/f3-13-exr-roots.py, function exr_roots; fig:sod-exr-roots -->
-<metadata id="m3-figure">{"name": "f3-13-exr-roots", "source": "figs/F3/f3-13-exr-roots.py", "function": "exr_roots", "labels": ["fig:sod-exr-roots"], "sha256": "84f5728816ad9061b88858611b060e5153828d13e02b1c2246f109119f24dcc3", "alt": "The complex plane with a grid of squares of side 1, the real axis from minus 4 to 1 and the imaginary axis from minus 4 to 4. Two dots marked a sit at minus 1 plus and minus 4 i. A dot with a ring round it, marked b, sits on the real axis at minus 3. Two dots marked c sit on the real axis at minus 0.5 and minus 2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-13-exr-roots", "source": "figs/F3/f3-13-exr-roots.py", "function": "exr_roots", "labels": ["fig:sod-exr-roots"], "sha256": "80c69eb0c44f36ea06bfaf44388d302a7ab5b9eb2c0f4b29da16493eb15679f1", "alt": "The complex plane with a grid of squares of side 1, the real axis from minus 4 to 1 and the imaginary axis from minus 4 to 4. Two dots marked a sit at minus 1 plus and minus 4 i. A dot with a ring round it, marked b, sits on the real axis at minus 3. Two dots marked c sit on the real axis at minus 0.5 and minus 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,7 +156,7 @@
 <use xlink:href="#glyph-2-1" x="57.127" y="157.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="31.254" y="84.06"/>
+<use xlink:href="#glyph-2-2" x="25.094" y="85.104"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="73.043" y="98.572"/>

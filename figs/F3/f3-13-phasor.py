@@ -31,13 +31,13 @@ ALT = ("(a) The complex plane with the real axis across and the imaginary axis u
 
 @figure("f3-13-phasor", size=(FULL, 2.3), panels=2, ratios=(1, 1.3), alt=ALT)
 def phasor(a, b):
-    f = ph.Frame(a, (-1.0, 3.0), (-0.6, 2.2))
-    f.axes("\\mathrm{Re}", "\\mathrm{Im}", xticks=[1, 2], yticks=[1, 2], xat=0, yat=0, grid=False)
+    f = ph.Frame(a, (-0.6, 2.8), (-0.4, 1.5))
+    f.axes("\\mathrm{Re}", "\\mathrm{Im}", xticks=[1, 2], yticks=[1], xat=0, yat=0, grid=False)
     o = f(0, 0)
     a.arrow(o, f(math.cos(TH), math.sin(TH)), color="muted", label="1", pos="left")
     a.arrow(o, f(R * math.cos(TH - PHI), R * math.sin(TH - PHI)), color="accent", label="2.54", pos="above")
-    a.arc(o, 0.55, math.degrees(TH - PHI), math.degrees(TH), color="ink", width=style.CTRL)
-    a.label(f(0.62 * math.cos(TH - PHI / 2), 0.62 * math.sin(TH - PHI / 2)), "\\varphi", pos="right")
+    a.arc(o, 0.75, math.degrees(TH - PHI), math.degrees(TH), color="ink", width=style.CTRL)
+    a.label(f(0.75 * math.cos(TH - PHI / 2), 0.75 * math.sin(TH - PHI / 2)), "\\varphi", pos="right")
     a.caption = "the turning arrows"
 
     g = ph.Frame(b, (0, 0.8), (-3, 3), box=(0, 0, 3.0, 1.6))

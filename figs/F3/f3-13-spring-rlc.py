@@ -26,22 +26,22 @@ def damper(c, p, q, label):
     px = cy0 + 0.35 * (cy1 - cy0)
     c.segment((x0, y), (px, y), color="ink", width=1.0)
     c.segment((px, y - 0.8 * h), (px, y + 0.8 * h), color="ink", width=1.6)
-    c.label(((cy0 + cy1) / 2, y - h), label, pos="below", gap=2)
+    c.label(((cy0 + cy1) / 2, y + h), label, pos="above", gap=2)
 
 
 @figure("f3-13-spring-rlc", size=(FULL, 2.0), panels=2, share=False, alt=ALT)
 def spring_rlc(a, b):
-    a.view(-0.3, 2.6, -0.95, 1.05)
-    ph.wall(a, 0.0, -0.05, 0.85, side="left")
-    ph.spring(a, (0.0, 0.6), (1.45, 0.6), coils=6, width=0.18, label="k")
-    damper(a, (0.0, 0.2), (1.45, 0.2), "b")
-    ph.block(a, (1.8, 0.4), 0.7, 0.75, label="m")
+    a.view(-0.3, 2.6, -0.95, 1.2)
+    ph.wall(a, 0.0, -0.05, 1.0, side="left")
+    ph.spring(a, (0.0, 0.75), (1.45, 0.75), coils=6, width=0.18, label="k")
+    damper(a, (0.0, 0.25), (1.45, 0.25), "b")
+    ph.block(a, (1.8, 0.47), 0.7, 0.95, label="m")
     ph.ground(a, 0.0, 2.4, -0.05)
     a.arrow((1.45, -0.3), (2.25, -0.3), color="accent", label="x", pos="right")
     a.label((1.15, -0.72), "m\\ddot x + b\\dot x + kx = 0", pos="center")
     a.caption = "mass, damper, spring"
 
-    b.view(-0.5, 2.1, -0.95, 1.05)
+    b.view(-0.5, 2.1, -0.95, 1.2)
     p, q, r, s = (0, -0.05), (0, 0.85), (1.6, 0.85), (1.6, -0.05)
     ph.inductor(b, p, q, label="L", size=0.6, side=-1)
     ph.resistor(b, q, r, label="R", size=0.6)

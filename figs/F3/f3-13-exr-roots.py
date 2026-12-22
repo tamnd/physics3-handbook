@@ -23,7 +23,7 @@ def exr_roots(c):
            yticklabels=["-4", "", "-2", "", "0", "", "2", "", "4"], over=0.12)
     c.segment(f(-4, 0), f(1, 0), color="ink", width=style.CTRL)
     c.segment(f(0, -4.5), f(0, 4.5), color="ink", width=style.CTRL)
-    pos = {"a": "left", "b": "above", "c": "below"}
+    pos = {"a": "left", "b": "above left", "c": "below"}
     for name, pts in ROOTS.items():
         for x, y in pts:
             f.point(x, y, name, pos=pos[name], r=2.0)
