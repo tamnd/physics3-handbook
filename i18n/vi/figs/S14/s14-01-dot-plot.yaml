@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-01-dot-plot.py in Vietnamese.
+'mean': 'trung bình'
+'range': 'khoảng biến thiên'
+'A number line of time from 14.25 to 14.55 seconds. Twenty dots stand above it, one for each time, with two dots stacked at 14.36. A dashed line marks the mean at about 14.38. A bracket above the dots spans the range from 14.27 to 14.52.': 'Một trục số thời gian từ 14,25 đến 14,55 giây. Hai mươi chấm nằm phía trên trục, mỗi chấm là một thời gian, có hai chấm chồng lên nhau ở 14,36. Một đường nét đứt đánh dấu giá trị trung bình ở khoảng 14,38. Một dấu ngoặc phía trên các chấm trải theo khoảng biến thiên từ 14,27 đến 14,52.'

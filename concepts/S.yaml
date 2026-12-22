@@ -56,7 +56,7 @@
     vi: đơn vị cơ bản
   forms:
     en: [base units, SI base unit, SI base units]
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/01-msr-units
   prerequisites: []
 - id: derived-unit
   term:
@@ -64,43 +64,43 @@
     vi: đơn vị dẫn xuất
   forms:
     en: [derived units]
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/01-msr-units
   prerequisites: [si-base-unit]
 - id: scientific-notation
   term:
     en: scientific notation
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/02-msr-powers-of-ten
   prerequisites: []
 - id: si-prefix
   term:
     en: prefix
   forms:
     en: [prefixes, SI prefix, SI prefixes]
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/02-msr-powers-of-ten
   prerequisites: [si-base-unit]
 - id: order-of-magnitude-s14
   term:
     en: order of magnitude
   forms:
     en: [orders of magnitude]
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/02-msr-powers-of-ten
   prerequisites: [scientific-notation]
 - id: measurement-uncertainty
   term:
     en: uncertainty
   forms:
     en: [uncertainties]
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/03-msr-how-sure
   prerequisites: []
 - id: precision
   term:
     en: precision
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/03-msr-how-sure
   prerequisites: [measurement-uncertainty]
 - id: accuracy
   term:
     en: accuracy
-  home: S14/01-measuring-motion
+  home: S14/01-measuring-motion/03-msr-how-sure
   prerequisites: [measurement-uncertainty]
 - id: frame-of-reference-s14
   term:

@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-01-lab-histogram.py in Vietnamese.
+'number': 'số lần'
+'hand': 'bấm tay'
+'acoustic': 'âm thanh'
+'Two histograms of time, one above the other, on the same axis from 0.28 to 0.52 seconds, with the number of times up to 10. (a) The hand times spread in wide bars from 0.30 to 0.50 seconds, highest near 0.40. (b) The acoustic times make a narrow spike of thin bars between 0.386 and 0.400 seconds. A vertical line in each panel marks the mean, near 0.40 seconds.': 'Hai biểu đồ tần số của thời gian, cái này trên cái kia, trên cùng một trục từ 0,28 đến 0,52 giây, với số lần tới 10. (a) Thời gian bấm tay trải thành các cột rộng từ 0,30 đến 0,50 giây, cao nhất gần 0,40. (b) Thời gian của đồng hồ âm thanh tạo thành một đỉnh hẹp gồm các cột mảnh giữa 0,386 và 0,400 giây. Một đường thẳng đứng trong mỗi hình đánh dấu giá trị trung bình, gần 0,40 giây.'

@@ -1,0 +1,7 @@
+title: Measuring motion
+budget: 22
+concepts: [si-base-unit, derived-unit, scientific-notation, si-prefix, order-of-magnitude-s14, measurement-uncertainty, precision, accuracy]
+figures: [s14-01-opening, s14-01-base-units, s14-01-unit-chain, s14-01-time-ladder, s14-01-length-ladder, s14-01-scale-reading, s14-01-dot-plot, s14-01-targets, s14-01-sig-figs, s14-01-car-line, s14-01-outlier, s14-01-bolt-splits, s14-01-lab-setup, s14-01-lab-histogram, s14-01-exr-log-scale, s14-01-exr-ruler, s14-01-exr-speedometer, s14-01-exr-two-classes, s14-01-exr-walk, s14-01-exr-outlier]
+sims: []
+data: [berlin-2009-100m]
+sources: [graubner2011, staacks2018, bipm2019, cgpm1983, ling2016]

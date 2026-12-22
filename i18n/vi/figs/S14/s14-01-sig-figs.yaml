@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-01-sig-figs.py in Vietnamese.
+'from the measurement': 'từ phép đo'
+'from the division only': 'chỉ từ phép chia'
+'the result': 'kết quả'
+'Left, a calculator screen shows 1.633986928; the first three digits 1.63 are dark and the rest are grey. A brace under 1.63 is marked ''from the measurement'', and a brace over the grey digits is marked ''from the division only''. An arrow leads to a box on the right that shows 1.63 m/s, marked ''the result''.': 'Bên trái, màn hình máy tính bỏ túi hiện 1,633986928; ba chữ số đầu 1,63 màu đậm, các chữ số còn lại màu xám. Một dấu ngoặc dưới 1,63 ghi ''từ phép đo'', và một dấu ngoặc trên các chữ số xám ghi ''chỉ từ phép chia''. Một mũi tên dẫn tới một ô bên phải hiện 1,63 m/s, ghi ''kết quả''.'
