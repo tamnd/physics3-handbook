@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.14pt" height="132.94pt" viewBox="0 0 257.14 132.94">
 <!-- figure s14-04-predict from figs/S14/s14-04-predict.py, function predict; fig:ffa-predict -->
-<metadata id="m3-figure">{"name": "s14-04-predict", "source": "figs/S14/s14-04-predict.py", "function": "predict", "labels": ["fig:ffa-predict"], "sha256": "cee14b9622900c94e9006bf8c5e926923192f4867a9874502714b7cb4c36dedf", "alt": "Two balls of the same size side by side, at the same height above a floor, each held from above by a simple hand of two short lines. The left ball is dark and marked heavy, the right ball is white and marked light. A dashed line goes down from each ball to the floor. Between them stands a question: which lands first?"}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-predict", "source": "figs/S14/s14-04-predict.py", "function": "predict", "labels": ["fig:ffa-predict"], "sha256": "cee14b9622900c94e9006bf8c5e926923192f4867a9874502714b7cb4c36dedf", "sidecar": "26afba5d8fe1fbf6569697d69b7382602c7333de844a3ee54590cd29d9738873", "alt": "Two balls of the same size side by side, at the same height above a floor, each held from above by a simple hand of two short lines. The left ball is dark and marked heavy, the right ball is white and marked light. A dashed line goes down from each ball to the floor. Between them stands a question: which lands first?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

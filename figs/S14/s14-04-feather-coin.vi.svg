@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="314.6pt" height="182.78pt" viewBox="0 0 314.6 182.78">
 <!-- figure s14-04-feather-coin from figs/S14/s14-04-feather-coin.py, function feather_coin; fig:ffa-feather-coin -->
-<metadata id="m3-figure">{"name": "s14-04-feather-coin", "source": "figs/S14/s14-04-feather-coin.py", "function": "feather_coin", "labels": ["fig:ffa-feather-coin"], "sha256": "2edcb95dacf49e6caf311d5eb7cf946114ab6eea6dfda7a85de87995f72b1255", "alt": "Two drawings of a coin and a feather released together from the same height, each shown at five equal times. (a) In air: the images of the coin get farther apart and reach the floor, and the feather drifts down only a little, with small equal gaps. (b) In a tall glass tube with the air pumped out: the coin and the feather are side by side at each time, and both reach the bottom together."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-feather-coin", "source": "figs/S14/s14-04-feather-coin.py", "function": "feather_coin", "labels": ["fig:ffa-feather-coin"], "sha256": "0dd62a0deb70f78fe2bb53b465c563d5fd831c235b3c6af2e2ba32c39d04e453", "sidecar": "bbbe552fe637598c3d648750e1f2292328375c514743c26b48c43463680b2f49", "alt": "Two drawings of a coin and a feather released together from the same height, each shown at five equal times. (a) In air: the images of the coin get farther apart and reach the floor, and the feather drifts down only a little, with small equal gaps. (b) In a tall glass tube with the air pumped out: the coin and the feather are side by side at each time, and both reach the bottom together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.79pt" height="132.26pt" viewBox="0 0 344.79 132.26">
 <!-- figure s14-04-paper from figs/S14/s14-04-paper.py, function paper; fig:ffa-paper -->
-<metadata id="m3-figure">{"name": "s14-04-paper", "source": "figs/S14/s14-04-paper.py", "function": "paper", "labels": ["fig:ffa-paper"], "sha256": "b828e710d5014a08fca756e3f11a57412a830abe48766e1197312d1945d70311", "alt": "Three drawings of a book and a sheet of paper dropped from the same height, a dashed line, at the instant when the book lands on the floor. (a) A flat sheet is still high up, tilted, near the start line. (b) A crumpled ball of paper is just above the floor beside the book. (c) A flat sheet lies on top of the book on the floor."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-paper", "source": "figs/S14/s14-04-paper.py", "function": "paper", "labels": ["fig:ffa-paper"], "sha256": "22fc5e07e7ff62e0030cadfcad7397a60237cde9a617decc4b130ab8eb238ccd", "sidecar": "12ea5891c23374f28ca996d05c34049f394c13e7c38b7d1186f56087db8f1f03", "alt": "Three drawings of a book and a sheet of paper dropped from the same height, a dashed line, at the instant when the book lands on the floor. (a) A flat sheet is still high up, tilted, near the start line. (b) A crumpled ball of paper is just above the floor beside the book. (c) A flat sheet lies on top of the book on the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

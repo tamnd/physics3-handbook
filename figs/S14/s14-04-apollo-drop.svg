@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.39pt" height="171.94pt" viewBox="0 0 308.39 171.94">
 <!-- figure s14-04-apollo-drop from figs/S14/s14-04-apollo-drop.py, function apollo; fig:ffa-apollo-drop -->
-<metadata id="m3-figure">{"name": "s14-04-apollo-drop", "source": "figs/S14/s14-04-apollo-drop.py", "function": "apollo", "labels": ["fig:ffa-apollo-drop"], "sha256": "f2d5ad5a18807486408487c101bb770117b9f1372c14e401aec2f08b01cfed37", "alt": "A drawing of the hammer and the feather side by side at five times of their fall on the Moon, from left to right: frame 0 at 0 s, frame 9 at 0.30 s, frame 18 at 0.60 s, frame 27 at 0.90 s and frame 36 at 1.20 s. The pair starts at a height of 1.13 m and is lower at each time, by larger steps, and at frame 36 both lie on the ground. A scale on the left counts the height in hammer lengths, 0, 1, 2 and 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-apollo-drop", "source": "figs/S14/s14-04-apollo-drop.py", "function": "apollo", "labels": ["fig:ffa-apollo-drop"], "sha256": "c2cf83ef00be7864f2308b26bde51198c2ac93b3b63a641116c903583a3b186d", "alt": "A drawing of the hammer and the feather side by side at five times of their fall on the Moon, from left to right: frame 0 at 0 s, frame 9 at 0.30 s, frame 18 at 0.60 s, frame 27 at 0.90 s and frame 36 at 1.20 s. The pair starts at a height of 1.13 m and is lower at each time, by larger steps, and at frame 36 both lie on the ground. A scale on the left counts the height in hammer lengths, 0, 1, 2 and 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

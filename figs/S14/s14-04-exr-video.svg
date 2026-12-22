@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="106.96pt" height="191.92pt" viewBox="0 0 106.96 191.92">
 <!-- figure s14-04-exr-video from figs/S14/s14-04-exr-video.py, function video; fig:ffa-exr-video -->
-<metadata id="m3-figure">{"name": "s14-04-exr-video", "source": "figs/S14/s14-04-exr-video.py", "function": "video", "labels": ["fig:ffa-exr-video"], "sha256": "f2cf765ef775f2f37bbe68a1647e508b609f8917a3a641af3ff00fdff286bc72", "alt": "A vertical metre rule with marks every 0.1 m, numbered from 0 at the top to 0.9 at the bottom. Beside it, a ball at five places, labelled 0 s, 0.1 s, 0.2 s, 0.3 s and 0.4 s: at 0, 0.050, 0.195, 0.440 and 0.785 m below the top. The gaps between the places grow."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-video", "source": "figs/S14/s14-04-exr-video.py", "function": "video", "labels": ["fig:ffa-exr-video"], "sha256": "15a8c079bfc0918f46daf5617d0801cfb9960892c2fdf2b51ac2ba3b207f07cb", "alt": "A vertical metre rule with marks every 0.1 m, numbered from 0 at the top to 0.9 at the bottom. Beside it, a ball at five places, labelled 0 s, 0.1 s, 0.2 s, 0.3 s and 0.4 s: at 0, 0.050, 0.195, 0.440 and 0.785 m below the top. The gaps between the places grow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

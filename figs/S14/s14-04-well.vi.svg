@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.22pt" height="167.49pt" viewBox="0 0 255.22 167.49">
 <!-- figure s14-04-well from figs/S14/s14-04-well.py, function well; fig:ffa-well -->
-<metadata id="m3-figure">{"name": "s14-04-well", "source": "figs/S14/s14-04-well.py", "function": "well", "labels": ["fig:ffa-well"], "sha256": "2bee185bd5eda5f2bef7b0ea2dda13026fc1b81b56af09a5d20d9d02e5e364b1", "alt": "A cut through the ground shows a deep shaft with water at the bottom. A stone is drawn at the top of the shaft, with a dashed arrow down to the water, marked stone falls. Near the other wall a wavy arrow goes up from the water to the top, marked sound comes up. A double arrow outside the shaft, from the top to the water, is marked h."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-well", "source": "figs/S14/s14-04-well.py", "function": "well", "labels": ["fig:ffa-well"], "sha256": "2bee185bd5eda5f2bef7b0ea2dda13026fc1b81b56af09a5d20d9d02e5e364b1", "sidecar": "d536bf075e1524af0d4f416fde487db2447f8e9e160707268f15c17e94520d1a", "alt": "A cut through the ground shows a deep shaft with water at the bottom. A stone is drawn at the top of the shaft, with a dashed arrow down to the water, marked stone falls. Near the other wall a wavy arrow goes up from the water to the top, marked sound comes up. A double arrow outside the shaft, from the top to the water, is marked h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

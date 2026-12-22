@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.97pt" height="172.48pt" viewBox="0 0 358.97 172.48">
 <!-- figure s14-04-lab-graph from figs/S14/s14-04-lab-graph.py, function lab_graph; fig:ffa-lab-graph -->
-<metadata id="m3-figure">{"name": "s14-04-lab-graph", "source": "figs/S14/s14-04-lab-graph.py", "function": "lab_graph", "labels": ["fig:ffa-lab-graph"], "sha256": "d348c1c81a1bad7b2f39c336541c077b28b22aa1d4d406568c43da0c4e10555f", "alt": "A graph of 2h in metres, from 0 to 3.3, against t squared in seconds squared, from 0 to 0.34. Five points at 2h = 0.630, 0.904, 1.256, 1.572 and 2.994 m, each with a short horizontal error bar, lie on a straight line through the origin marked 9.83 m/s squared. Two dashed lines through the origin, marked 9.98 and 9.67, open a narrow wedge around it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-lab-graph", "source": "figs/S14/s14-04-lab-graph.py", "function": "lab_graph", "labels": ["fig:ffa-lab-graph"], "sha256": "e642c81f64e829e63d8747418ddfbe5d7295a578a74e7a55ab641dec66ca96e0", "sidecar": "8b9e0df43992fd9ed9fc349f5ca111e3f51c99a273a20ad5f08d95bf4cede8e9", "alt": "A graph of 2h in metres, from 0 to 3.3, against t squared in seconds squared, from 0 to 0.34. Five points at 2h = 0.630, 0.904, 1.256, 1.572 and 2.994 m, each with a short horizontal error bar, lie on a straight line through the origin marked 9.83 m/s squared. Two dashed lines through the origin, marked 9.98 and 9.67, open a narrow wedge around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

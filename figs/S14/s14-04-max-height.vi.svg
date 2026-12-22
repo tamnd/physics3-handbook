@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.49pt" height="142.71pt" viewBox="0 0 282.49 142.71">
 <!-- figure s14-04-max-height from figs/S14/s14-04-max-height.py, function max_height; fig:ffa-max-height -->
-<metadata id="m3-figure">{"name": "s14-04-max-height", "source": "figs/S14/s14-04-max-height.py", "function": "max_height", "labels": ["fig:ffa-max-height"], "sha256": "04cfabc43e632c75c22d96040cdff762d009535dd0dd635deda860bcda17b166", "alt": "A graph of the height h in metres, from 0 to 21, against the launch speed v_0 in metres per second, from 0 to 20. A curve starts flat at the origin and bends up more and more steeply, to about 20.4 m at 20 m/s. Dashed lines mark two points on it: 6 m/s with 1.83 m, and 12 m/s with 7.34 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-max-height", "source": "figs/S14/s14-04-max-height.py", "function": "max_height", "labels": ["fig:ffa-max-height"], "sha256": "04cfabc43e632c75c22d96040cdff762d009535dd0dd635deda860bcda17b166", "sidecar": "cdc236bc39c36d19a068dae4b8a6535965269f9f4f98f31c451d0038a12feeae", "alt": "A graph of the height h in metres, from 0 to 21, against the launch speed v_0 in metres per second, from 0 to 20. A curve starts flat at the origin and bends up more and more steeply, to about 20.4 m at 20 m/s. Dashed lines mark two points on it: 6 m/s with 1.83 m, and 12 m/s with 7.34 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

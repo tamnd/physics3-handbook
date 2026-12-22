@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="136.21pt" height="190.34pt" viewBox="0 0 136.21 190.34">
 <!-- figure s14-04-exr-drips from figs/S14/s14-04-exr-drips.py, function exr_drips; fig:ffa-exr-drips -->
-<metadata id="m3-figure">{"name": "s14-04-exr-drips", "source": "figs/S14/s14-04-exr-drips.py", "function": "exr_drips", "labels": ["fig:ffa-exr-drips"], "sha256": "5b171b7ba6cc8b7ddedad24d42be03478c1e367b73fc95dabccfca09a518b753", "alt": "A tap at the top with a drop just leaving it, and four more drops in a vertical line below it, with gaps that grow downward. The drops are marked A at the tap, then B, C, D and E. At the bottom is the floor of a sink, with a double arrow from the tap to it marked 90 cm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-drips", "source": "figs/S14/s14-04-exr-drips.py", "function": "exr_drips", "labels": ["fig:ffa-exr-drips"], "sha256": "5b171b7ba6cc8b7ddedad24d42be03478c1e367b73fc95dabccfca09a518b753", "sidecar": "5694b73d566ae5cc90a424bfccfd9f8a72c26a4d8224a3b6cd93e8c108d31f00", "alt": "A tap at the top with a drop just leaving it, and four more drops in a vertical line below it, with gaps that grow downward. The drops are marked A at the tap, then B, C, D and E. At the bottom is the floor of a sink, with a double arrow from the tap to it marked 90 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

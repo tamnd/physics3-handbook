@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="163.19pt" height="203.87pt" viewBox="0 0 163.19 203.87">
 <!-- figure s14-04-exr-ruler from figs/S14/s14-04-exr-ruler.py, function exr_ruler; fig:ffa-exr-ruler -->
-<metadata id="m3-figure">{"name": "s14-04-exr-ruler", "source": "figs/S14/s14-04-exr-ruler.py", "function": "exr_ruler", "labels": ["fig:ffa-exr-ruler"], "sha256": "51e6efe58ab60e9de02117f47ef270a828bc06bbd83d207663ac8ebcef83723e", "alt": "An upright ruler, marked in centimetres from 0 near the bottom to 30 near the top. Above the top mark, a thumb and a finger drawn as two short thick lines pinch it, marked friend lets go. At the 0 mark, an open thumb and finger wait on both sides of it, marked you catch."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-ruler", "source": "figs/S14/s14-04-exr-ruler.py", "function": "exr_ruler", "labels": ["fig:ffa-exr-ruler"], "sha256": "51e6efe58ab60e9de02117f47ef270a828bc06bbd83d207663ac8ebcef83723e", "sidecar": "6de97e0a755f10d5bcf3f80664970d7ffdc6fd778f2c1c5ee3fd690ac8b22a26", "alt": "An upright ruler, marked in centimetres from 0 near the bottom to 30 near the top. Above the top mark, a thumb and a finger drawn as two short thick lines pinch it, marked friend lets go. At the 0 mark, an open thumb and finger wait on both sides of it, marked you catch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

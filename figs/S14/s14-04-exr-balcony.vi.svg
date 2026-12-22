@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.33pt" height="144.49pt" viewBox="0 0 280.33 144.49">
 <!-- figure s14-04-exr-balcony from figs/S14/s14-04-exr-balcony.py, function exr_balcony; fig:ffa-exr-balcony -->
-<metadata id="m3-figure">{"name": "s14-04-exr-balcony", "source": "figs/S14/s14-04-exr-balcony.py", "function": "exr_balcony", "labels": ["fig:ffa-exr-balcony"], "sha256": "822561a20d196e56f52be4358036ccdee6342ec2314a43537f426206f45b710c", "alt": "A graph of the velocity v_y in metres per second, from -20 to 10, against the time t in seconds, from 0 to 3, with a grid and a dashed line at 0. A straight line falls from 8 at 0 s, crosses 0 a little after 0.8 s, and ends at about -16 at about 2.5 s, where it stops."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-balcony", "source": "figs/S14/s14-04-exr-balcony.py", "function": "exr_balcony", "labels": ["fig:ffa-exr-balcony"], "sha256": "822561a20d196e56f52be4358036ccdee6342ec2314a43537f426206f45b710c", "sidecar": "0e6d5b61fe808b5d81c4fff0906d58fa37fcc7ef31476ab1af27af9c2bd4f142", "alt": "A graph of the velocity v_y in metres per second, from -20 to 10, against the time t in seconds, from 0 to 3, with a grid and a dashed line at 0. A straight line falls from 8 at 0 s, crosses 0 a little after 0.8 s, and ends at about -16 at about 2.5 s, where it stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

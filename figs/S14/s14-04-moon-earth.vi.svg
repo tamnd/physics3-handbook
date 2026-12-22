@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.12pt" height="161.39pt" viewBox="0 0 356.12 161.39">
 <!-- figure s14-04-moon-earth from figs/S14/s14-04-moon-earth.py, function moon_earth; fig:ffa-moon-earth -->
-<metadata id="m3-figure">{"name": "s14-04-moon-earth", "source": "figs/S14/s14-04-moon-earth.py", "function": "moon_earth", "labels": ["fig:ffa-moon-earth"], "sha256": "d6e32564d55e1bd5efbb1e58d330cef60e2842e415e9d161dc08f63b11790be8", "alt": "Two graphs side by side with the same scales: the height y in metres, from 0 to 1.2, against the time t in seconds, from 0 to 1.3. Each shows a ball every 0.1 s, starting at 1.13 m. (a) On the Earth the balls drop fast and the ball lands at 0.480 s, after five images. (b) On the Moon the balls drop slowly and the ball lands at 1.18 s, after twelve images."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-moon-earth", "source": "figs/S14/s14-04-moon-earth.py", "function": "moon_earth", "labels": ["fig:ffa-moon-earth"], "sha256": "ca563f9a82c9ae31738c1962b8091df45f8871bd32e46fbda3adc4d2c791171b", "sidecar": "b42f92153c3202d807c2d8bc926c138ae26f5a3bc1e556e43ff4bfd6dbd19472", "alt": "Two graphs side by side with the same scales: the height y in metres, from 0 to 1.2, against the time t in seconds, from 0 to 1.3. Each shows a ball every 0.1 s, starting at 1.13 m. (a) On the Earth the balls drop fast and the ball lands at 0.480 s, after five images. (b) On the Moon the balls drop slowly and the ball lands at 1.18 s, after twelve images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.97pt" height="164.3pt" viewBox="0 0 322.97 164.3">
 <!-- figure s14-04-exr-lab-second from figs/S14/s14-04-exr-lab-second.py, function lab_second; fig:ffa-exr-lab-second -->
-<metadata id="m3-figure">{"name": "s14-04-exr-lab-second", "source": "figs/S14/s14-04-exr-lab-second.py", "function": "lab_second", "labels": ["fig:ffa-exr-lab-second"], "sha256": "7cd515d901de5cfaab23760dd81fa278eb20ea819325f7fea422749fd91f0ae2", "alt": "A graph of 2h in metres, from 0 to 3.2, against t squared in seconds squared, from 0 to 0.34, with a fine grid. Five points with short horizontal error bars at t squared = 0.063, 0.092, 0.129, 0.161 and 0.305 and 2h = 0.630, 0.904, 1.256, 1.572 and 2.994. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-lab-second", "source": "figs/S14/s14-04-exr-lab-second.py", "function": "lab_second", "labels": ["fig:ffa-exr-lab-second"], "sha256": "f2fc7495a3e7d6d5dbd1563ace477da9306835897cc2d6f1813fbf32cf71af5d", "alt": "A graph of 2h in metres, from 0 to 3.2, against t squared in seconds squared, from 0 to 0.34, with a fine grid. Five points with short horizontal error bars at t squared = 0.063, 0.092, 0.129, 0.161 and 0.305 and 2h = 0.630, 0.904, 1.256, 1.572 and 2.994. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

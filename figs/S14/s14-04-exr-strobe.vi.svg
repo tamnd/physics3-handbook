@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="88.33pt" height="198.51pt" viewBox="0 0 88.33 198.51">
 <!-- figure s14-04-exr-strobe from figs/S14/s14-04-exr-strobe.py, function exr_strobe; fig:ffa-exr-strobe -->
-<metadata id="m3-figure">{"name": "s14-04-exr-strobe", "source": "figs/S14/s14-04-exr-strobe.py", "function": "exr_strobe", "labels": ["fig:ffa-exr-strobe"], "sha256": "cceae0a9547ce22fafb0e53adac00d043a3c571548f1b1a5fcd7ef6982093a35", "alt": "An upright ruler marked in centimetres from 0 at the top to 32, with a number every 5 cm. Six balls lie one under the other beside it, at 0, 1.2, 4.9, 11.0, 19.6 and 30.7 cm, each marked with its reading. The words over the ruler say: a flash every 0.05 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-strobe", "source": "figs/S14/s14-04-exr-strobe.py", "function": "exr_strobe", "labels": ["fig:ffa-exr-strobe"], "sha256": "cceae0a9547ce22fafb0e53adac00d043a3c571548f1b1a5fcd7ef6982093a35", "sidecar": "9ed8ebaf943980503b7345d67327b72d7ce0630fd1223bf7e3b74d7a19b58885", "alt": "An upright ruler marked in centimetres from 0 at the top to 32, with a number every 5 cm. Six balls lie one under the other beside it, at 0, 1.2, 4.9, 11.0, 19.6 and 30.7 cm, each marked with its reading. The words over the ruler say: a flash every 0.05 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

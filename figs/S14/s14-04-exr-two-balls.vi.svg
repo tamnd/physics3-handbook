@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="81.62pt" height="195.46pt" viewBox="0 0 81.62 195.46">
 <!-- figure s14-04-exr-two-balls from figs/S14/s14-04-exr-two-balls.py, function two_balls; fig:ffa-exr-two-balls -->
-<metadata id="m3-figure">{"name": "s14-04-exr-two-balls", "source": "figs/S14/s14-04-exr-two-balls.py", "function": "two_balls", "labels": ["fig:ffa-exr-two-balls"], "sha256": "f021dc53631c59641285afc6318eaf41173c45046c82bd788fd191f4d7d948b3", "alt": "A strobe of two balls side by side, a steel ball on the left and a paper ball on the right, with a scale between them from 0 to 0.45 m, marked every 0.05 m. Each ball has seven images. The images of the steel ball get farther apart all the way down to 0.441 m. The images of the paper ball get farther apart at first, then by gaps that grow less and less, down to 0.338 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-exr-two-balls", "source": "figs/S14/s14-04-exr-two-balls.py", "function": "two_balls", "labels": ["fig:ffa-exr-two-balls"], "sha256": "61f035f44dc58ee99d016c43b9b60da503e805e36fa99d7f641772807ffdd29f", "sidecar": "689fb148003a6d8b767ea61563eea97243872154ba5ae8fce1903d92a0cfdb3b", "alt": "A strobe of two balls side by side, a steel ball on the left and a paper ball on the right, with a scale between them from 0 to 0.45 m, marked every 0.05 m. Each ball has seven images. The images of the steel ball get farther apart all the way down to 0.441 m. The images of the paper ball get farther apart at first, then by gaps that grow less and less, down to 0.338 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
