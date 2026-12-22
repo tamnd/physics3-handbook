@@ -1,12 +1,12 @@
 ---
 title: Lực trong chuyển động tròn
 source: content/M1-mechanics/04-everyday-forces/07-forces-in-circles.md
-source_hash: "63729648"
+source_hash: "37f4f4e1"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Một vật chuyển động trên đường tròn với tốc độ không đổi thì không ở trạng thái cân bằng. Vận tốc của nó luôn đổi hướng, nên nó có gia tốc, và định luật 2 Newton nói rằng phải có một hợp lực gây ra gia tốc đó. Mục này hỏi lực nào trong các lực của chương này cho hợp lực đó. Với ô tô trên đường phẳng, đó là lực ma sát. Trên đường nghiêng, đó là phản lực pháp tuyến. Với quả bóng buộc vào sợi dây, đó là lực căng. Ở đỉnh một vòng nhào lộn, đó là trọng lượng.
+Buộc một quả bóng mềm vào sợi dây rồi quay nó đều theo một vòng tròn. Tay bạn phải kéo dây liên tục, dù quả bóng không nhanh lên cũng không chậm lại. Quả bóng không ở trạng thái cân bằng. Vận tốc của nó đổi hướng liên tục, nên nó có gia tốc, và định luật 2 Newton nói rằng phải có hợp lực gây ra gia tốc đó. Mục này tìm xem lực nào trong chương đóng vai trò hợp lực ấy. Với quả bóng, đó là lực căng của dây. Với ô tô trên đường phẳng, đó là lực ma sát; trên đường nghiêng, có thêm một phần của phản lực pháp tuyến. Ở đỉnh vòng nhào lộn, trọng lượng cũng góp phần.
 
 ## Hợp lực hướng vào tâm
 

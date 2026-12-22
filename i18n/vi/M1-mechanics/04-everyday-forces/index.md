@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Đặt một quyển sách lên một tấm ván rồi nâng chậm một đầu ván lên. Một lúc lâu không có gì xảy ra. Tấm ván nghiêng 5°, rồi 10°, rồi 15°, và quyển sách vẫn nằm yên. Rồi đến khoảng 22°, quyển sách bắt đầu trượt, và khi đã chuyển động thì nó nhanh dần rất nhanh. Điện thoại trên tấm ván ở @fig:opening-book-on-slope ghi góc nghiêng tại mỗi thời điểm, nên bạn đọc được góc lúc sách trượt với sai số dưới một độ.
 
-Cái gì giữ quyển sách trên tấm ván khi góc chưa tới 22°, và điều gì thay đổi ở 22°? Chương 3 cho ta phương pháp: vẽ vật, vẽ từng lực tác dụng lên nó, rồi áp dụng định luật 2 Newton. Nhưng phương pháp này cần giá trị của từng lực. Trọng lực, lực đẩy của tấm ván, độ bám của bề mặt, lực kéo của sợi dây, lực cản của không khí: mỗi lực có quy tắc riêng. Chương này đưa ra các quy tắc cho các lực trong đời sống hằng ngày, và chỉ ra chỗ mỗi quy tắc không còn đúng.
+Cái gì giữ quyển sách trên tấm ván khi góc chưa tới 22°, và điều gì thay đổi ở 22°? Chương 3 cho ta phương pháp: vẽ vật, vẽ từng lực tác dụng lên nó, rồi áp dụng định luật 2 Newton. Nhưng phương pháp này cần giá trị của từng lực. Trọng lượng, lực đẩy của tấm ván, độ bám của bề mặt, lực kéo của sợi dây, lực cản của không khí: mỗi lực có quy tắc riêng. Chương này đưa ra các quy tắc cho các lực trong đời sống hằng ngày, và chỉ ra chỗ mỗi quy tắc không còn đúng.
 
 Phần lớn các quy tắc này là mô hình, không phải định luật của tự nhiên. Lực ma sát giữa quyển sách và tấm ván sinh ra từ rất nhiều điểm tiếp xúc nhỏ giữa hai bề mặt nhám, và không ai tính nó từ lực giữa các nguyên tử. Ta dùng một quy tắc đơn giản, khớp với số đo đủ tốt cho phần lớn các ứng dụng, và nói rõ khi nào nó sai. Lò xo, sợi dây và lực cản của không khí cũng vậy.
 
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 - đo $\mu_s$ và $\mu_k$ của một điện thoại trên tấm ván bằng cảm biến của điện thoại, và nêu mỗi giá trị kèm độ bất định chuẩn của nó;
 - tính lực giữ của một sợi dây quấn quanh một cái cọc, và số vòng quấn cần cho một lực kéo cho trước;
 - tìm tốc độ giới hạn của một vật rơi từ định luật lực cản, và kiểm tra định luật $v^2$ bằng các tờ lọc cà phê với sai số khoảng 2 phần trăm;
-- chỉ ra lực nào gây ra gia tốc hướng tâm của một ô tô ở khúc cua, của một con lắc nón và của một xe goòng ở đỉnh một vòng lộn.
+- chỉ ra lực nào gây ra gia tốc hướng tâm của một ô tô ở khúc cua, của một con lắc nón và của một toa tàu lượn ở đỉnh một vòng nhào lộn.
 
 ## Bạn đã sẵn sàng chưa?
 

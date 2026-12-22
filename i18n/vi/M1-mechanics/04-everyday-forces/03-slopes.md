@@ -1,12 +1,12 @@
 ---
 title: Mặt phẳng nghiêng
 source: content/M1-mechanics/04-everyday-forces/03-slopes.md
-source_hash: "e9ca58b0"
+source_hash: "be186ed9"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-[Mặt phẳng nghiêng]{.idx key="mặt phẳng nghiêng"} là chỗ đầu tiên mà các lực tác dụng lên vật không cùng nằm trên một trục. Trọng lượng hướng thẳng xuống, phản lực pháp tuyến vuông góc với mặt nghiêng, còn lực ma sát dọc theo mặt nghiêng. Phương pháp của Chương 3 vẫn dùng được, nhưng bạn phải chọn trục cẩn thận. Mục này giải bài toán khối gỗ trên mặt phẳng nghiêng khi có và khi không có ma sát, tìm góc kéo xe trượt tuyết tốt nhất, và hỏi cái gì giữ một chiếc ô tô đỗ trên dốc.
+Đặt một khối gỗ lên mặt bàn nằm ngang: mọi lực tác dụng lên nó đều hướng thẳng lên hoặc thẳng xuống. Bây giờ nâng một đầu bàn lên. Trọng lượng vẫn hướng thẳng xuống, nhưng phản lực pháp tuyến xoay theo mặt bàn, còn lực ma sát nằm dọc theo mặt bàn. Trên [mặt phẳng nghiêng]{.idx}, các lực tác dụng lên vật không còn cùng nằm trên một trục nữa. Phương pháp của Chương 3 vẫn dùng được, nhưng bạn phải chọn trục cẩn thận. Mục này giải bài toán khối gỗ trên mặt phẳng nghiêng khi có và khi không có ma sát, tìm góc kéo xe trượt tuyết tốt nhất, và xem cái gì giữ một chiếc ô tô đỗ trên dốc.
 
 ## Khối gỗ trên mặt phẳng nghiêng
 
@@ -26,9 +26,9 @@ Kiểm tra lại: khi $\theta = 0$, mặt nghiêng là mặt sàn, trọng lư�
 Trọng lượng trên mặt phẳng nghiêng góc $\theta$, được phân tích thành thành phần $F_g\sin\theta$ hướng xuống dọc mặt nghiêng và thành phần $F_g\cos\theta$ ép vào mặt nghiêng. Góc giữa $\mathbf{F}_g$ và đường vuông góc với mặt nghiêng bằng $\theta$, vì hai đường này lần lượt lệch một góc $\theta$ so với phương thẳng đứng và so với mặt sàn.
 :::
 
-*Không có ma sát.* Trên mặt băng chỉ có trọng lượng và phản lực pháp tuyến. Định luật 2 Newton theo trục $y$ cho $F_N - mg\cos\theta = 0$, và theo trục $x$ cho $mg\sin\theta = m a_x$. Vậy
+*Không có ma sát.* Trên băng nhẵn, lực ma sát nhỏ đến mức có thể bỏ qua, và chỉ còn trọng lượng và phản lực pháp tuyến. Định luật 2 Newton theo trục $y$ cho $F_N - mg\cos\theta = 0$, và theo trục $x$ cho $mg\sin\theta = m a_x$. Vậy
 $$ F_N = mg\cos\theta, \qquad a = g\sin\theta. $$ {#eq:slope-frictionless}
-Phản lực pháp tuyến nhỏ hơn trọng lượng, và càng nhỏ khi mặt nghiêng càng dốc. Gia tốc không phụ thuộc vào khối lượng. [Galilei]{.idx key="Galileo"} đã dùng kết quả này: một quả bóng lăn trên mặt nghiêng thoai thoải "rơi" đủ chậm để đo được thời gian. (Quả bóng lăn chậm hơn một chút so với khối gỗ trượt, vì một phần chuyển động của nó là chuyển động quay; Chương 8 cho hệ số này.)
+Phản lực pháp tuyến nhỏ hơn trọng lượng, và càng nhỏ khi mặt nghiêng càng dốc. Gia tốc không phụ thuộc vào khối lượng. [Galilei]{.idx key="Galileo"} đã dùng kết quả này: một viên bi lăn trên mặt nghiêng thoai thoải "rơi" đủ chậm để đo được thời gian. (Viên bi lăn chậm hơn một chút so với khối gỗ trượt, vì một phần chuyển động của nó là chuyển động quay; Chương 8 cho hệ số này.)
 
 *Có ma sát, vật đứng yên.* Khối gỗ đứng yên khi $F_{f,s} = mg\sin\theta$ và $F_{f,s} \le \mu_s F_N = \mu_s mg\cos\theta$. Giống như ở Mục 4.2, điều này cho $\tan\theta \le \mu_s$.
 
@@ -77,7 +77,7 @@ Với dây nằm ngang, $F_T = \mu_k mg = 0{,}10 \times \qty{30}{kg} \times \con
 $$ F_T = \frac{\qty{29.43}{N}}{\sqrt{1.01}} = \qty{29.28}{N}. $$
 Ở góc 30°, @eq:sledge-pull cho $F_T = \qty{29.43}{N} / (0{,}8660 + 0{,}0500) = \qty{32.13}{N}$.
 
-Góc tốt nhất chỉ tiết kiệm được 0,5 phần trăm. Dây chếch 30°, kiểu kéo của phần lớn mọi người, lại tốn hơn 9 phần trăm so với dây nằm ngang. Trên tuyết, nơi ma sát nhỏ, tốt nhất là dùng dây dài và gần như nằm ngang. @fig:sledge-angle so sánh trường hợp này với một mặt sàn nhám.
+Góc tốt nhất chỉ tiết kiệm được 0,5 phần trăm. Dây chếch 30° lại tốn hơn 9 phần trăm so với dây nằm ngang. Trên tuyết, nơi ma sát nhỏ, tốt nhất là dùng dây dài và gần như nằm ngang. @fig:sledge-angle so sánh trường hợp này với một mặt sàn nhám.
 :::
 
 ::: figure fig:sledge-angle {fig=m1-04-sledge-angle width=1.0}
@@ -94,7 +94,7 @@ Một ô tô đỗ trên con dốc nghiêng 12°. Phanh khóa các bánh xe, nê
 (a) Ô tô đỗ trên dốc nghiêng $\theta = 12°$, với trọng lượng $\mathbf{F}_g$ đặt ở khối tâm và phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường. (b) Giản đồ lực bổ sung lực ma sát nghỉ $\mathbf{F}_{f,s}$ của mặt đường lên lốp, hướng lên dốc. Mỗi lực của mặt đường được vẽ gộp thành một lực, và các mũi tên vẽ theo tỉ lệ.
 :::
 
-Bây giờ cho xe chạy lên dốc với tốc độ không đổi. Động cơ làm quay các bánh chủ động. Mỗi lốp đẩy mặt đường về phía sau tại chỗ tiếp xúc, và mặt đường đẩy lốp về phía trước bằng lực ma sát nghỉ. Lốp lăn không trượt, nên lực ma sát là ma sát nghỉ, dù xe đang chuyển động. Chính lực ma sát hướng về phía trước này đẩy xe lên dốc: động cơ nằm bên trong xe, và chỉ có ngoại lực mới làm xe tăng tốc hay giữ được xe trước trọng lực. Con dốc đứng nhất mà một xe dẫn động bốn bánh leo được có $\tan\theta = \mu_s$. Xe chỉ dẫn động hai bánh leo được dốc thoải hơn, vì chỉ có phản lực pháp tuyến lên hai bánh đó mới tính.
+Bây giờ cho xe chạy lên dốc với tốc độ không đổi. Động cơ làm quay các bánh chủ động. Mỗi lốp đẩy mặt đường về phía sau tại chỗ tiếp xúc, và mặt đường đẩy lốp về phía trước bằng lực ma sát nghỉ. Lốp lăn không trượt, nên lực ma sát là ma sát nghỉ, dù xe đang chuyển động. Chính lực ma sát hướng về phía trước này đẩy xe lên dốc: động cơ nằm bên trong xe, và chỉ có ngoại lực mới làm xe tăng tốc hay giữ cho xe khỏi tụt xuống dốc. Con dốc đứng nhất mà một xe dẫn động bốn bánh leo được có $\tan\theta = \mu_s$. Xe chỉ dẫn động hai bánh leo được dốc thoải hơn, vì chỉ có phản lực pháp tuyến lên hai bánh đó mới tính.
 
 ::: check chk:slopes
 1. Một khối gỗ trượt xuống mặt phẳng nghiêng 20° không ma sát. Tìm gia tốc của nó.
