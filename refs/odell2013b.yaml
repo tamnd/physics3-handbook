@@ -1,0 +1,13 @@
+key: odell2013b
+type: article
+authors: [C. R. O'Dell, G. J. Ferland, W. J. Henney, M. Peimbert]
+title: "Studies of NGC 6720 with Calibrated HST/WFC3 Emission-line Filter Images. III. Tangential Motions Using AstroDrizzle Images"
+journal: Astronomical Journal
+volume: 145
+number: 6
+year: 2013
+pages: "170"
+doi: 10.1088/0004-6256/145/6/170
+url: https://arxiv.org/abs/1304.5233
+open: true
+note: "The proper motions of the Ring Nebula over 12.925 years of HST images. The motions grow in proportion to the distance from the central star, by about 0.25 mas per year per arcsec (Section 3.1); with the expansion speeds this gives a distance of 720 pc, uncertain by about 30 percent (Section 3.3), and a dynamic age of about 4000 years."

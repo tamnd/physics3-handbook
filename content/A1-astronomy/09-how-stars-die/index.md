@@ -2,8 +2,8 @@
 title: How stars die
 ---
 
-::: figure fig:die-opening {fig=a1-09-opening width=1}
-The Crab Nebula in the infrared, by the NIRCam and MIRI cameras of the James Webb Space Telescope [@esawebb2023crab]. Threads of gas, thrown out by a star that exploded in 1054, surround a cloud lit from inside. The circle marks the pulsar at the centre, a star that turns about 30 times a second. {{CRAB-SCALE}} Image: NASA, ESA, CSA, STScI, T. Temim (Princeton University) (CC BY 4.0), drawn here from a small grey copy.
+::: figure fig:die-opening {fig=a1-09-opening width=0.8}
+The Crab Nebula in the infrared, by the NIRCam and MIRI cameras of the James Webb Space Telescope [@esawebb2023crab]. Threads of gas, thrown out by a star that exploded in 1054, surround a cloud lit from inside. The circle marks the pulsar at the centre, a star that turns about 30 times a second. The picture is 5.5 arcminutes wide; at the distance of the Crab, about 2000 parsecs [@trimble1973], that is 10 light-years. Image: NASA, ESA, CSA, STScI, T. Temim (Princeton University) (CC BY 4.0), drawn here as a negative of a small grey copy, so that the brightest gas is darkest.
 :::
 
 On 4 July 1054, astronomers of the Song court in China saw a new star near the horns of the Bull. It was bright enough to be seen by day for 23 days, and it stayed visible at night for nearly two years [@stephenson2002]. Today a telescope pointed at that place shows the cloud of @fig:die-opening. Its gas still moves outward at more than a thousand kilometres a second. At its centre sits a star that turns about 30 times a second, a star that M1 met in its lab on rotation (@lab:crab-pulsar). So a star ended there in 1054, and something was left.

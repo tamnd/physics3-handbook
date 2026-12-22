@@ -4,15 +4,15 @@ title: White dwarfs
 
 At the end of @sec:die-giants a red giant has thrown off its outer layers, and a small hot core is left. @fig:die-ring shows what that looks like from outside. A ring of glowing gas surrounds a faint blue star, the core of the old giant. In a few thousand years the ring will fade, and only the star will be left. What is this star, and what holds it up when its fusion has stopped?
 
-::: figure fig:die-ring {fig=a1-09-ring width=1}
-The Ring Nebula (M57) in the infrared, by the NIRCam camera of the James Webb Space Telescope [@esawebb2023ring]. The small dot at the centre is the white dwarf, the bare core of the star that made the nebula. The bright ring is gas that the star threw off; ultraviolet light from the hot dwarf makes it glow. {{RING-SCALE}} Image: ESA/Webb, NASA, CSA, M. Barlow, N. Cox, R. Wesson (CC BY 4.0), drawn here from a small grey copy.
+::: figure fig:die-ring {fig=a1-09-ring width=0.8}
+The Ring Nebula (M57) in the infrared, by the NIRCam camera of the James Webb Space Telescope [@esawebb2023ring]. The small circle at the centre marks the white dwarf, the bare core of the star that made the nebula. The bright ring is gas that the star threw off; ultraviolet light from the hot dwarf makes it glow. The ring is 88 by 60 arcseconds [@odell2013a]. The Gaia parallax of the central star, 1.27 thousandths of an arcsecond [@vallenari2023], puts it 790 parsecs away, so the ring is 1.1 by 0.75 light-years. Image: ESA/Webb, NASA, CSA, M. Barlow, N. Cox, R. Wesson (CC BY 4.0), drawn here as a negative of a small grey copy, so that the brightest gas is darkest.
 :::
 
 ## A shell of gas
 
-Near the end of its life on the asymptotic giant branch, a star like the Sun loses its outer layers in a slow wind. {{RING-WIND}} The core that is left is hot, more than $\qty{100000}{K}$ at first, and small. Its ultraviolet light strips the electrons from the atoms of the gas around it. When the electrons are caught again, the atoms send out the bright lines of @sec:spc-lines, and the shell glows. Such a glowing shell is a **planetary nebula**. William Herschel gave them the name in the 1780s because they looked like the round disks of planets in his telescope [@hoskin2014]. They have nothing to do with planets.
+Near the end of its life on the asymptotic giant branch, a star like the Sun loses its outer layers in a slow wind. In the Ring Nebula this gas still moves outward at only about $\qty{19}{km/s}$ [@odell2013a]. The core that is left is hot, more than $\qty{100000}{K}$ at first, and small. Its ultraviolet light strips the electrons from the atoms of the gas around it. When the electrons are caught again, the atoms send out the bright lines of @sec:spc-lines, and the shell glows. Such a glowing shell is a **planetary nebula**. William Herschel gave them the name in the 1780s because they looked like the round disks of planets in his telescope [@hoskin2014]. They have nothing to do with planets.
 
-A planetary nebula lasts only a short time. Its gas spreads out and thins, and the core fades as it cools. {{RING-AGE}} So we see each nebula for a few tens of thousands of years, a moment in the life of a star. The core lasts far longer, and it is the subject of the rest of this section.
+A planetary nebula lasts only a short time. Its gas spreads out and thins, and the core fades as it cools. Images of the Ring taken years apart show it growing: each part moves outward by about one four-thousandth of its distance from the star each year [@odell2013b]. So the gas left the star about 4000 years ago. So we see each nebula for a few tens of thousands of years, a moment in the life of a star. The core lasts far longer, and it is the subject of the rest of this section.
 
 ## Sirius B
 
@@ -65,10 +65,10 @@ $$ R \approx \frac{\qty{2.45e16}{m.kg^{1/3}}}{\qty{1.06e10}{kg^{1/3}}} = \qty{2.
 about $\qty{2300}{km}$, a third of the radius of the Earth.
 :::
 
-The measured white dwarfs of this mass have radii near {{WD06-R}}, {{WD06-RATIO}} times the estimate. For a sum that only keeps the powers, this is close. The estimate gets the size right: a star with the mass of the Sun shrinks to the size of a planet. It also gets the rule right, that more mass means a smaller star. @fig:die-wd-mass-radius tests that rule against the white dwarfs whose masses and radii are both measured.
+Procyon B and 40 Eridani B have masses close to this, and their measured radii are 8600 and 9100 kilometres [@bond2015; @bond2017b], about four times the estimate. For a sum that only keeps the powers, this is close. The estimate gets the size right: a star with the mass of the Sun shrinks to the size of a planet. It also gets the rule right, that more mass means a smaller star. @fig:die-wd-mass-radius tests that rule against the white dwarfs whose masses and radii are both measured.
 
 ::: figure fig:die-wd-mass-radius {fig=a1-09-wd-mass-radius width=1}
-Radius against mass for white dwarfs, with error bars. Sirius B, Procyon B and 40 Eridani B are measured in binaries of visual stars [@bond2017; @bond2015; @bond2017eri]; the others eclipse their companions [@parsons2017]. The curve is the full theory of Chandrasekhar for cold carbon and oxygen [@chandrasekhar1935], which uses the exact pressure of the electrons at all speeds. It drops to zero radius at the Chandrasekhar limit, $1.44\,M_\odot$. The dashed curve is @eq:die-wd-radius times {{EST-FACTOR}}, with its power $-1/3$.
+Radius against mass for white dwarfs, with error bars. Sirius B, Procyon B and 40 Eridani B are measured in binaries of visual stars [@bond2017; @bond2015; @bond2017b]; the others eclipse their companions [@parsons2017]. The curve is the full theory of Chandrasekhar for cold carbon and oxygen [@chandrasekhar1935], which uses the exact pressure of the electrons at all speeds. It drops to zero radius at the Chandrasekhar limit, $1.44\,M_\odot$. The dashed curve is @eq:die-wd-radius times 3.8, so that it meets the full curve at 0.6 solar masses, with its power $-1/3$.
 :::
 
 The points follow the curve: the heavier dwarfs are the smaller ones. They sit a little above it, because a real white dwarf is still warm and has a thin outer layer of hydrogen or helium, which the cold theory leaves out.

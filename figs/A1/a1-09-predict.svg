@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.35pt" height="136.09pt" viewBox="0 0 250.35 136.09">
 <!-- figure a1-09-predict from figs/A1/a1-09-predict.py, function predict; fig:die-predict -->
-<metadata id="m3-figure">{"name": "a1-09-predict", "source": "figs/A1/a1-09-predict.py", "function": "predict", "labels": ["fig:die-predict"], "sha256": "87b138b7c5688b3e62cc71fd4ffc1a71d551749d649250b4496980959844575f", "alt": "Three disks in a row, drawn to scale, for stars on the main sequence. A small disk for a star of 1 solar mass, a disk about five times wider for 15 solar masses, and one about seven times wider for 25 solar masses. Under each disk, an arrow points down to a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-predict", "source": "figs/A1/a1-09-predict.py", "function": "predict", "labels": ["fig:die-predict"], "sha256": "0646cac958669ef68252ab699b1a083e1795af4cebffc261c33f8e6f3da55986", "alt": "Three disks in a row, drawn to scale, for stars on the main sequence. A small disk for a star of 1 solar mass, a disk about five times wider for 15 solar masses, and one about seven times wider for 25 solar masses. Under each disk, an arrow points down to a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

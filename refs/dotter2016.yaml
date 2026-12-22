@@ -1,0 +1,13 @@
+key: dotter2016
+type: article
+authors: [Aaron Dotter]
+title: "MESA Isochrones and Stellar Tracks (MIST) 0: Methods for the Construction of Stellar Isochrones"
+journal: The Astrophysical Journal Supplement Series
+volume: 222
+number: 1
+year: 2016
+pages: "8"
+doi: 10.3847/0067-0049/222/1/8
+url: https://arxiv.org/abs/1601.05144
+open: true
+note: Paper 0 of MIST. It defines the equivalent evolutionary points (EEPs) that resample each track into the same phases, and builds isochrones from them. The EEP numbers and phase limits in data/A1/mist-tracks follow this paper.

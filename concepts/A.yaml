@@ -680,28 +680,32 @@
 - id: red-giant
   term:
     en: red giant
+    vi: sao khổng lồ đỏ
   forms:
     en: [red giants]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/01-die-giants
   prerequisites: [giant-star]
 - id: planetary-nebula
   term:
     en: planetary nebula
+    vi: tinh vân hành tinh
   forms:
     en: [planetary nebulae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/02-die-white-dwarfs
   prerequisites: [red-giant]
 - id: white-dwarf
   term:
     en: white dwarf
+    vi: sao lùn trắng
   forms:
     en: [white dwarfs]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/02-die-white-dwarfs
   prerequisites: [hertzsprung-russell-diagram]
 - id: chandrasekhar-limit
   term:
     en: Chandrasekhar limit
-  home: A1/09-how-stars-die
+    vi: giới hạn Chandrasekhar
+  home: A1/09-how-stars-die/02-die-white-dwarfs
   prerequisites: [white-dwarf]
 - id: supernova
   term:

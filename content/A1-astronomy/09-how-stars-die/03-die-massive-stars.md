@@ -5,7 +5,7 @@ title: Massive stars
 In the winter of 2019 Betelgeuse, the red star at the shoulder of Orion, began to fade. Its magnitude is usually between 0.1 and 1.0. Around 7 to 13 February 2020 it reached $1.614 \pm 0.008$, the faintest in a century of measurements [@montarges2021]. Many people asked whether it was about to explode. Images from the Very Large Telescope showed the cause: a cloud of dust that the star had blown out hid part of its disk. @fig:die-betelgeuse shows the star before and during the dimming.
 
 ::: figure fig:die-betelgeuse {fig=a1-09-betelgeuse width=1}
-Betelgeuse before and during its Great Dimming, imaged by the SPHERE instrument on the Very Large Telescope [@montarges2021]: in January 2019, December 2019, January 2020 and March 2020. In the two middle images the lower half of the disk is dark, hidden by a cloud of dust. {{BET-NOTE}} Image: ESO/M. Montargès et al. (CC BY 4.0), drawn here from a small grey copy.
+Betelgeuse before and during its Great Dimming, imaged by the SPHERE instrument on the Very Large Telescope [@montarges2021]: on 31 December 2018, 26 December 2019, 27 January 2020 and in March 2020. In the two middle images the lower right of the disk, its south-west, is fainter, hidden by a cloud of dust. The disk is 42.6 thousandths of an arcsecond across [@montarges2021], as wide as a coin of 2 centimetres seen from 100 kilometres. Image: ESO/M. Montargès et al. (CC BY 4.0), drawn here as a negative of a small grey copy, so that the brightest light is darkest.
 :::
 
 Betelgeuse is not a giant like Arcturus. It is a red supergiant of 16.5 to 19 solar masses [@joyce2020], far above the limit of about $8\,M_\odot$ of @sec:die-white-dwarfs. Its core will never be held up by its electrons. What happens to a star whose core cannot stop shrinking?
@@ -30,7 +30,7 @@ A massive star begins as the Sun does. It burns hydrogen in its core, then heliu
 Read down the last column. Hydrogen lasts eleven million years. Silicon, the last fuel, lasts eighteen days. @fig:die-stages draws these times on a log scale, for this star and for one of $25\,M_\odot$, which runs through its silicon in less than a day.
 
 ::: figure fig:die-stages {fig=a1-09-stages width=1 interactive=die-onion}
-The time that each burning stage lasts in stars of 15 and 25 solar masses, on a log scale from a day to ten million years, from Table I of @woosley2002. Each fuel lasts far less than the one before it. In the moving version you choose the star and run the clock through its stages.
+The time that each burning stage lasts in stars of 15 and 25 solar masses, on a log scale from six hours to more than ten million years, from Table I of @woosley2002. Each fuel lasts far less than the one before it. In the moving version you choose the star and run the clock through its stages.
 :::
 
 ## Why the stages get shorter
@@ -63,7 +63,7 @@ Why does the chain stop at iron? @fig:die-binding answers it. It shows the bindi
 The binding energy per nucleon, $B/A$, against the mass number $A$, for the most tightly bound nucleus of each $A$, from the Atomic Mass Evaluation 2020 [@wang2021]. Helium 4, carbon 12 and oxygen 16 stand above their neighbours. The peak is near $A = 56$ to 62: iron and nickel. Fusion of lighter nuclei moves up the curve and gives energy; past the peak, it costs energy.
 :::
 
-From hydrogen to helium, $B/A$ climbs by {{BA-HE}}. All the later steps, from helium to iron, together climb only {{BA-HE-FE}}. So hydrogen gives most of the energy that fusion can give, and that is why the main sequence is the longest stage. At the peak the climb stops. A core of iron cannot gain energy by fusing it, and it cannot gain any by breaking it apart either. Iron is ash.
+From hydrogen to helium, $B/A$ climbs by $\qty{7.1}{MeV}$, from zero for a lone proton to 7.07 MeV for helium 4. All the later steps, from helium to iron, together climb only $\qty{1.7}{MeV}$, up to 8.79 MeV for iron 56. So hydrogen gives most of the energy that fusion can give, and that is why the main sequence is the longest stage. At the peak the climb stops. A core of iron cannot gain energy by fusing it, and it cannot gain any by breaking it apart either. Iron is ash.
 
 The iron core has no fuel, so nothing replaces the heat that it loses. Its electrons hold it up for a while, as in a white dwarf. But the silicon shell around it keeps adding iron. When the core reaches about the Chandrasekhar limit, its electrons can no longer hold it, and it collapses. The next section follows that collapse.
 

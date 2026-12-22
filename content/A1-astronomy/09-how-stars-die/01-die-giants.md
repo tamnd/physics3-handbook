@@ -2,7 +2,7 @@
 title: Leaving the main sequence
 ---
 
-On an evening between April and July, look high in the east after dark, or overhead later. The brightest star there is Arcturus, and its colour is a soft orange. Arcturus has $1.08 \pm 0.06$ times the mass of the Sun, so it began its life much like the Sun. But its radius is 25.4 times that of the Sun, and its surface is cooler, $\qty{4286}{K}$ against $\qty{5772}{K}$ [@ramirez2011]. Its age is about 7 billion years, older than the Sun. So Arcturus shows us a star like the Sun at a later stage. How does a star like the Sun grow into a star like this?
+On an evening between April and July, look high in the east after dark, or overhead later. The brightest star there is Arcturus, and its colour is a soft orange. Arcturus has $1.08 \pm 0.06$ times the mass of the Sun, so it began its life much like the Sun. But its radius is 25.4 times that of the Sun, and its surface is cooler, $\qty{4286}{K}$ against $\qty{5772}{K}$ [@ramirez2011]. Its age is about 7 billion years [@ramirez2011], older than the Sun. So Arcturus shows us a star like the Sun at a later stage. How does a star like the Sun grow into a star like this?
 
 ::: example ex:die-arcturus (The luminosity of Arcturus)
 Find the luminosity of Arcturus from its radius and its temperature, in units of the Sun.

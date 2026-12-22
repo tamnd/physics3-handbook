@@ -1,0 +1,13 @@
+key: choi2016
+type: article
+authors: [Jieun Choi, Aaron Dotter, Charlie Conroy, Matteo Cantiello, Bill Paxton, Benjamin D. Johnson]
+title: "MESA Isochrones and Stellar Tracks (MIST). I. Solar-scaled Models"
+journal: The Astrophysical Journal
+volume: 823
+number: 2
+year: 2016
+pages: "102"
+doi: 10.3847/0004-637X/823/2/102
+url: https://arxiv.org/abs/1604.08592
+open: true
+note: Paper I of MIST, the grid of stellar evolution tracks and isochrones computed with MESA for solar-scaled abundances, from 0.1 to 300 solar masses and from the pre-main sequence to the white dwarf or carbon burning, with and without rotation. A1 Chapter 9 uses its v/vcrit = 0.4 tracks of 1, 2, 5, 15 and 25 solar masses through data/A1/mist-tracks.

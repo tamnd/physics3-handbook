@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.27pt" height="182.05pt" viewBox="0 0 375.27 182.05">
 <!-- figure a1-09-stages from figs/A1/a1-09-stages.py, function stages_fig; fig:die-stages -->
-<metadata id="m3-figure">{"name": "a1-09-stages", "source": "figs/A1/a1-09-stages.py", "function": "stages_fig", "labels": ["fig:die-stages"], "sha256": "55fe07ca105a6d8c6c15878e097b97f41a0b0d5fefea6ba7288655c303374590", "alt": "Bars on a log axis of time from a quarter of a day to ten million years, two bars for each of six fuels, for stars of 15 and 25 solar masses. Hydrogen lasts about 11 and 7 million years, helium 2 and 0.8 million years, carbon 2000 and 500 years, neon about 0.7 and 0.9 years, oxygen 2.6 and 0.4 years, and silicon 18 days and less than one day."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-stages", "source": "figs/A1/a1-09-stages.py", "function": "stages_fig", "labels": ["fig:die-stages"], "sha256": "d58f5d822a74fb74172b272cb3a74234887bf05650eb2ed5600a06e528a4e531", "alt": "Bars on a log axis of time from a quarter of a day to ten million years, two bars for each of six fuels, for stars of 15 and 25 solar masses. Hydrogen lasts about 11 and 7 million years, helium 2 and 0.8 million years, carbon 2000 and 500 years, neon about 0.7 and 0.9 years, oxygen 2.6 and 0.4 years, and silicon 18 days and less than one day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

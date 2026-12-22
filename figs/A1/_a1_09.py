@@ -81,3 +81,70 @@ def hr_frame(c, box, t_hot: float, t_cool: float, l_lo: float, l_hi: float, ttic
     def at(t: float, lum_: float):
         return f(-math.log10(t), math.log10(lum_))
     return f, at
+
+
+# The images of data/A1/jwst-images: the Crab Nebula and the Ring Nebula by the JWST (esawebb2023crab,
+# esawebb2023ring) and Betelgeuse by the VLT (montarges2021), as grey grids of 0 to 255, row 0 at the top.
+IMAGES = os.path.join(DATA, "jwst-images", "extract")
+
+
+def grey(name: str) -> np.ndarray:
+    """The grey grid `name` (as ring-weic2320b.csv) as an array of 0 to 255, row 0 at the top."""
+    info = image_info(name)
+    img = np.zeros((int(info["grid_h"]), int(info["grid_w"])), dtype=float)
+    with open(os.path.join(IMAGES, name), encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("#") or line.startswith("row"):
+                continue
+            r, c0, h = line.strip().split(",")
+            v = list(bytes.fromhex(h))
+            img[int(r), int(c0): int(c0) + len(v)] = v
+    return img
+
+
+def image_info(name: str) -> dict:
+    """The row of images.csv for the grid `name`: its size, scale, north angle and the place of its target."""
+    for r in rows(os.path.join(IMAGES, "images.csv")):
+        if r["file"] == name:
+            return r
+    raise KeyError(name)
+
+
+def shrink(img: np.ndarray, k: int) -> np.ndarray:
+    """The means of k x k blocks of an image; the rows and columns left over at the bottom and right are dropped."""
+    h, w = img.shape[0] // k * k, img.shape[1] // k * k
+    return img[:h, :w].reshape(h // k, k, w // k, k).mean(axis=(1, 3))
+
+
+def runs(levels: np.ndarray):
+    """The runs of equal level along each row of an image of levels: (row, first column, last column, level), for
+    the levels of 0 and up (a level below 0 is left out)."""
+    out = []
+    for j, row in enumerate(levels):
+        i, n = 0, len(row)
+        while i < n:
+            s = row[i]
+            e = i
+            while e + 1 < n and row[e + 1] == s:
+                e += 1
+            if s >= 0:
+                out.append((j, i, e, int(s)))
+            i = e + 1
+    return out
+
+
+NEGATIVE = (0.9, 0.78, 0.64, 0.5, 0.36, 0.2, 0.05)   # the tints of ink, from the faintest level to the brightest
+
+
+def negative(c, img: np.ndarray, edges, x0: float = 0.0, y0: float = 0.0, step: float = 1.0):
+    """Draw an image as a negative in levels of grey: a pixel at or above edges[k] (and below edges[k + 1]) is filled
+    with the tint NEGATIVE[k] of ink, so that the brighter the light, the darker the fill; below edges[0] stays white.
+    Pixel (j, i) covers the square from (x0 + i step, y0 - j step) to the right and down."""
+    from phb.figlib import tint
+    assert len(edges) <= len(NEGATIVE)
+    lev = np.searchsorted(np.asarray(edges, float), img, side="right") - 1
+    for j, i, e, s in runs(lev):
+        top = y0 - j * step
+        a, b = x0 + i * step, x0 + (e + 1) * step + 0.3 * step
+        c.polygon([(a, top - 1.3 * step), (b, top - 1.3 * step), (b, top), (a, top)],
+                  fill=tint("ink", NEGATIVE[len(NEGATIVE) - len(edges) + s]), color=None)

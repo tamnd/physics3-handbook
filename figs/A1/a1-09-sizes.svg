@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.39pt" height="170.93pt" viewBox="0 0 365.39 170.93">
 <!-- figure a1-09-sizes from figs/A1/a1-09-sizes.py, function sizes; fig:die-sizes -->
-<metadata id="m3-figure">{"name": "a1-09-sizes", "source": "figs/A1/a1-09-sizes.py", "function": "sizes", "labels": ["fig:die-sizes"], "sha256": "5110c4900e5494dd202f9f988862ecb1d6f144b1e08d79703a429887b6bb457f", "alt": "Half disks on one centre, drawn to scale. The Sun today is a dot too small to see at the centre. Arcturus is a small half disk, 25 solar radii. The model Sun at the tip of the red giant branch, 173 solar radii, reaches past the dashed orbits of Mercury and Venus but not to the orbit of the Earth. The model Sun at its largest on the asymptotic giant branch, 352 solar radii, reaches well past the orbit of the Earth."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-sizes", "source": "figs/A1/a1-09-sizes.py", "function": "sizes", "labels": ["fig:die-sizes"], "sha256": "c59d8c77e8abca9814be36299a309a9513b179f6616f9781f930a63833bf7e40", "alt": "Half disks on one centre, drawn to scale. The Sun today is a dot too small to see at the centre. Arcturus is a small half disk, 25 solar radii. The model Sun at the tip of the red giant branch, 173 solar radii, reaches past the dashed orbits of Mercury and Venus but not to the orbit of the Earth. The model Sun at its largest on the asymptotic giant branch, 352 solar radii, reaches well past the orbit of the Earth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
