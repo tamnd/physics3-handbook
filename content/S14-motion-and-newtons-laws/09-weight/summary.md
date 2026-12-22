@@ -1,0 +1,24 @@
+---
+title: Summary
+---
+
+- Weight. The weight of a body is the pull of the Earth on it, a force that points down (@sec:wgt-weight). In free fall it is the only force, so the second law gives $F_g = mg$. The weight does not depend on the motion: it is the same when a stone falls, rests or flies up. The value $g$ is also the gravitational field strength, the weight of each kilogram, and $\mathrm{1\,N/kg = 1\,m/s^2}$. A student of \qty{50}{kg} weighs \qty{490.5}{N} on the Earth, \qty{81.0}{N} on the Moon and \qty{185}{N} on Mars. Her mass is the same in all three places. The spin and the flat shape of the Earth make $g$ grow from \qty{9.780}{m/s^2} at the equator to \qty{9.832}{m/s^2} at the poles. From Hanoi to the North Pole her weight grows by \qty{2.26}{N}, 0.46 percent.
+- The normal force. A surface that is pressed pushes back, perpendicular to itself and away from itself: this push is the normal force $F_N$ (@sec:wgt-normal). A spring, a board and a table all push because they are dented, from a large dent to one too small to see. The atoms of a solid act as stiff springs. A surface can only push, never pull. For a body at rest or at a steady velocity on a level surface, with no other force up or down, $F_N = F_g$. A book of \qty{2.0}{kg} pressed down with \qty{5.0}{N} gets \qty{24.6}{N} from the table. Pulled up with \qty{5.0}{N}, it gets \qty{14.6}{N}. Find $F_N$ from the free-body diagram and the second law.
+- What a scale reads. A scale measures the push on its top, which by the third law equals the normal force on the body (@sec:wgt-scales). It divides this push by \qty{9.81}{N/kg} and shows kilograms. The size of the push of a support is the apparent weight. It equals the weight when you stand still on a level scale and nothing else pushes or pulls you up or down. A bowl of \qty{0.500}{kg} on a kitchen scale reads \qty{500}{g}, and \qty{602}{g} when a finger presses with \qty{1.0}{N}. On a slope a bathroom scale reads less, because friction shares the job of holding you up.
+- Lifts, free fall and orbit. A person on a level scale in a lift has the acceleration $a$ of the lift, so $F_N = m(g + a)$, with up positive (@sec:wgt-lifts). The reading depends on the acceleration, not on the velocity. Under a person of \qty{60}{kg} the scale reads \qty{660.6}{N} while the lift speeds up upward at \qty{1.2}{m/s^2}. It reads \qty{588.6}{N} at a steady speed and \qty{516.6}{N} while the lift slows. At $a = -g$ the reading is zero for every mass: this is free fall, and the body is weightless. At the space station $g$ is still \qty{8.63}{m/s^2}, so an astronaut of \qty{60}{kg} weighs \qty{518}{N}. She floats because she and the station fall around the Earth together.
+- The lab. A phone on the floor of a lift records its acceleration and the air pressure (@sec:wgt-lift-lab). In the simulated readings, the means of the stages give \qty{643.2}{N}, \qty{589.2}{N} and \qty{535.8}{N} under a person of \qty{60}{kg}. The area under the hump of the acceleration gives a steady speed of about \qty{1.6}{m/s}, and the slope of the height gives the same speed. The pressure falls by $\rho g = \qty{11.77}{Pa}$ for each metre up. So a fall of \qty{188.33}{Pa} gives a ride of \qty{16.0}{m}, five floors of \qty{3.2}{m}. The offset of the sensor, a tilt of the phone and the density of the air cause systematic errors.
+- Misconceptions. The normal force does not always equal the weight: it follows the second law (@sec:wgt-misconceptions). A table can push without moving, because it bends by a tiny amount. Astronauts do not float because there is no gravity. At the station the pull is 88 percent of its value on the ground, and they float because they fall freely. A scale does not measure mass: it measures a push, and on the Moon it shows \qty{9.9}{kg} under a person of \qty{60}{kg}. A balance with two pans gives the same result on the Moon as on the Earth, because both pans feel the same $g$.
+
+## Symbols
+
+| Symbol | Meaning | Section |
+| --- | --- | --- |
+| $F_g$ | the weight of a body, the pull of the Earth on it; $F_g = mg$ | @sec:wgt-weight |
+| $g$ | the gravitational field strength, the weight of each kilogram; equal to the acceleration of free fall | @sec:wgt-weight |
+| $g_\mathrm{M}$ | acceleration of free fall on the Moon, \qty{1.62}{m/s^2} | @sec:wgt-weight |
+| $F_N$ | the normal force, the push of a surface perpendicular to it | @sec:wgt-normal |
+| $a$ | the acceleration of the lift on an axis that points up, with a sign | @sec:wgt-lifts |
+| $g_\text{ISS}$ | the gravitational field strength at the height of the space station | @sec:wgt-lifts |
+| $p$ | the pressure of the air, in pascals | @sec:wgt-lift-lab |
+| $\rho$ | the density, mass per unit volume | @sec:wgt-lift-lab |
+| $\Delta h$ | the height of a ride, from the fall of the air pressure | @sec:wgt-lift-lab |

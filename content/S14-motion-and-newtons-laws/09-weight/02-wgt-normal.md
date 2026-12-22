@@ -14,7 +14,7 @@ Now put the book on a thin board that lies across two bricks. The board bends do
 A book of the same mass on three supports. (a) A soft spring. (b) A thin board across two bricks. (c) A table. The dent is drawn much larger than it is, and the dashed lines mark the top of each support without the book. Look at the push of each support: it is the same in all three, and it equals the weight of the book.
 :::
 
-The push of a surface that is pressed is the **normal force**. Its symbol is $F_N$. In mathematics the word "normal" means perpendicular. A surface pushes perpendicular to itself, so the name fits. A stiff surface needs a small dent for a large push, and a soft surface needs a large dent. The size of the dent depends on the support, but the push does not: the book is at rest, so the push always equals the weight.
+The push of a surface that is pressed is the **normal force**. Its symbol is $F_N$. In mathematics the word "normal" means perpendicular. A surface pushes perpendicular to itself, so the name fits. A stiff surface needs a small dent for a large push, and a soft surface needs a large dent. The size of the dent depends on the support, but the push does not. The book is at rest, so the push always equals the weight.
 
 You can see the dent of a table with a small mirror and a laser pointer. Lay the mirror flat on the table and shine the laser onto it so that the spot falls on a far wall. Press on the table near the mirror. The spot on the wall moves, because the top of the table bends a little and tilts the mirror. Never point the laser at an eye.
 
@@ -28,7 +28,7 @@ A model of the top of a table: atoms joined by springs. Under the book the top l
 
 The springs between atoms are stiff, so a tiny dent gives a large push. The table presses up harder and harder as the book sinks in. The book stops sinking when the push up equals the weight. All of this happens in a small fraction of a second when you put the book down.
 
-This is the third law at work (@law:trd-third-law). The book pushes down on the table, and the table pushes up on the book with a force of equal size. The weight of the book and the normal force on it are not a pair: they act on the same body, and the weight comes from the Earth (@mis:trd-weight-normal-pair).
+This is the third law at work (@law:trd-third-law). The book pushes down on the table, and the table pushes up on the book with a force of equal size. The weight of the book and the normal force on it are not a pair (@mis:trd-weight-normal-pair). They act on the same body, and the weight comes from the Earth.
 
 ## The direction of the normal force
 
@@ -42,7 +42,7 @@ A surface can only push. It cannot pull a body toward itself. Lift the book a li
 
 ## Not always equal to the weight
 
-When a book rests on a level table and nothing else touches it, two forces act on it: the weight down and the normal force up. The book is at rest, so the net force is zero, and $F_N = F_g$. But this is only one case. If a third force acts on the book, or if the book speeds up or slows down, the normal force is different.
+A book rests on a level table, and nothing else touches it. Two forces act on it: the weight down and the normal force up. The book is at rest, so the net force is zero, and $F_N = F_g$. But this is only one case. If a third force acts on the book, or if the book speeds up or slows down, the normal force is different.
 
 Press down on the book with your hand. The table must now hold up the weight and your push too. The book sinks a little further into the table, and the table pushes harder. Pull the book up with a cord, and the table has less to hold. The normal force gets smaller. @fig:wgt-push-pull shows both cases.
 
