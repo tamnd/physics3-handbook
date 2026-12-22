@@ -5129,6 +5129,16 @@
   dim: L^-2 T^-1
   unit: m^-2 s^-1
   home: A1/07-the-sun-as-a-star
+- symbol: X
+  name: distance of a spot west of the centre of the disk, in radii of the disk
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
+- symbol: Y
+  name: distance of a spot north of the centre of the disk, in radii of the disk
+  dim: 1
+  unit: 1
+  home: A1/07-the-sun-as-a-star
 - symbol: f_i
   name: energy factor of nutrient i, the food energy of each gram
   dim: L^2 T^-2

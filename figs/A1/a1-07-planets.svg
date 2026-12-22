@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="100.99pt" viewBox="0 0 377.22 100.99">
 <!-- figure a1-07-planets from figs/A1/a1-07-planets.py, function planets; fig:str-planets -->
-<metadata id="m3-figure">{"name": "a1-07-planets", "source": "figs/A1/a1-07-planets.py", "function": "planets", "labels": ["fig:str-planets"], "sha256": "21fb39e7ccf6356f435f7d9d976fd46bd45e3ec913969c24471afbcf53652795", "alt": "A strip with the edge of the Sun on the left, a huge curved cap, and the eight planets to the same scale in a row: Mercury, Venus, Earth and Mars are tiny dots, Jupiter and Saturn are disks about a tenth of the Sun's radius, and Uranus and Neptune are disks less than half as wide as Saturn. The Sun's full disk would be more than seven times as tall as the strip."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-planets", "source": "figs/A1/a1-07-planets.py", "function": "planets", "labels": ["fig:str-planets"], "sha256": "9f17b49195c82d984aee0ad712847c5dc6ab012a3fc96e16a933e62c080a149e", "alt": "A strip with the edge of the Sun on the left, a huge curved cap, and the eight planets to the same scale in a row: Mercury, Venus, Earth and Mars are tiny dots, Jupiter and Saturn are disks about a tenth of the Sun's radius, and Uranus and Neptune are disks less than half as wide as Saturn. The Sun's full disk would be more than seven times as tall as the strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

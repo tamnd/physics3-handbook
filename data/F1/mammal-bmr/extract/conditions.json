@@ -1,0 +1,19 @@
+{
+ "source": "AnAge Build 15 (2023-07-03), Human Ageing Genomic Resources, CC BY 3.0",
+ "url": "https://genomics.senescence.info/species/dataset.zip",
+ "sha256_of_dataset_zip": "e3ddb66e32e973a79932859ba53013e8f60d957c6ec01c6eb573e3ea3018d630",
+ "bmr.csv": {
+  "rows": 422,
+  "species": "genus and species",
+  "body_mass_g": "the body mass at which the metabolic rate was measured, g",
+  "metabolic_rate_W": "the resting (basal) metabolic rate, W",
+  "temperature_K": "the body temperature, K, where AnAge gives it"
+ },
+ "longevity.csv": {
+  "rows": 1023,
+  "adult_mass_g": "the adult body mass, g",
+  "max_longevity_yr": "the maximum length of life on record, years",
+  "data_quality": "the quality of the record of longevity that AnAge gives",
+  "sample_size": "the size of the sample behind the record, as AnAge gives it"
+ }
+}

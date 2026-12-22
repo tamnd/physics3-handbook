@@ -29,7 +29,7 @@ Sau chương này bạn có thể:
 - viết mật độ của điện tích điểm, điện tích dây và điện tích mặt bằng hàm delta, và chứng tỏ $\nabla^2(1/r) = -4\pi\,\delta^3(\mathbf{r})$;
 - dùng biến đổi của hàm delta và của hàm lược;
 - tìm đáp ứng xung của dao động tử, và đáp ứng với mọi lực dưới dạng tích chập;
-- giải thích vì sao hàm delta không phải là hàm số, và nó có nghĩa gì khi là phân bố.
+- giải thích vì sao hàm delta không phải là hàm số, và nó có nghĩa gì khi là hàm suy rộng.
 
 ## Bạn đã sẵn sàng chưa?
 

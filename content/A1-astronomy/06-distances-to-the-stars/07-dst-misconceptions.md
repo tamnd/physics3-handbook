@@ -13,7 +13,7 @@ The distances of the stars are far outside daily life, and wrong ideas about the
 :::
 
 ::: misconception mis:dst-parallax-visible (You can see the parallax with your eyes)
-"With sharp eyes and patience you could watch the near stars shift over the year." The largest parallax of any star, that of Proxima Centauri, is $\qty{0.768}{″}$ [@reyle2021]. The eye splits two points about $\qty{60}{″}$ apart (@sec:tel-resolution), 78 times more. Even the whole swing over the year, twice the parallax, is 39 times too small. Every parallax is smaller than the blur of the air, about $\qty{1}{″}$ (@sec:tel-resolution). Even with telescopes the first parallax came only in 1838 [@fraknoi2022, Section 19.2], @sec:dst-parallax.
+"With sharp eyes and patience you could watch the near stars shift over the year." The largest parallax of any star, that of Proxima Centauri, is $\qty{0.768}{″}$ [@reyle2021]. The eye splits two points about $\qty{60}{″}$ apart (@sec:tel-resolution), 78 times more. Even the whole swing over the year, twice the parallax, is 39 times too small. Every parallax is smaller than the blur of the air, about $\qty{1}{″}$ (@sec:tel-resolution). Telescopes found the first parallax only in 1838 [@fraknoi2022, Section 19.2], @sec:dst-parallax.
 :::
 
 ::: misconception mis:dst-error-distance (A larger parallax error means a farther star)
@@ -25,7 +25,7 @@ The distances of the stars are far outside daily life, and wrong ideas about the
 :::
 
 ::: misconception mis:dst-constellations (A constellation is a group of stars)
-"The stars of a constellation are close together in space." A constellation is a pattern of directions, seen from one place. The three stars of the belt of Orion look side by side, but Mintaka is about 212 pc away, Alnitak about 226 pc and Alnilam about 606 pc [@vanleeuwen2007], @fig:dst-mis-constellations. Five stars of the Big Dipper do lie between 24 and 27 pc, but Dubhe and Alkaid, at its two ends, are farther. The parallax of @sec:dst-parallax gives each of these distances. Seen from another star, the patterns would change.
+"The stars of a constellation are close together in space." A constellation is a pattern of directions, seen from one place. The three stars of the belt of Orion look side by side. Yet Mintaka is about 212 pc away, Alnitak about 226 pc and Alnilam about 606 pc [@vanleeuwen2007], @fig:dst-mis-constellations. Five stars of the Big Dipper do lie between 24 and 27 pc, but Dubhe and Alkaid, at its two ends, are farther. The parallax of @sec:dst-parallax gives each of these distances. Seen from another star, the patterns would change.
 :::
 
 ::: figure fig:dst-mis-constellations {fig=a1-06-mis-constellations width=1}

@@ -53,7 +53,7 @@ phbFigure("planck-temperature", (function () {
       var k;
       out.push('<rect class="fill-soft" x="' + f(px(400)) + '" y="' + f(py(32)) + '" width="' + f(SX * 300) +
         '" height="' + f(SY * 32) + '"/>');
-      out.push(tx("num", px(550), py(32) + 12, vi ? "nhìn thấy" : "visible"));
+      out.push(tx("num", px(715), py(32) + 12, vi ? "nhìn thấy" : "visible", "start"));
       for (k = 0; k <= 2000; k += 500) out.push(tx("num", px(k), H0 + 13, String(k)));
       for (k = 0; k <= 30; k += 10) out.push(tx("num", px(0) - 4, py(k) + 3.5, String(k), "end"));
       out.push(ln("axis", px(0), H0, px(2000), H0), ln("axis", px(0), H0, px(0), py(32)));

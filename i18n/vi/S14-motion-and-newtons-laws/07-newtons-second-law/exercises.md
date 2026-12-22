@@ -15,11 +15,11 @@ Một cô bé kéo một chiếc xe kéo có khối lượng \qty{12}{kg} dọc 
 :::
 
 ::: exercise exr:snd-two-carts (Hai xe đẩy trên một đồ thị) {level=2 kind=data}
-@fig:snd-exr-two-carts cho thấy gia tốc theo hợp lực của hai xe đẩy, P và Q, trên một đường ray không có ma sát (bịa ra). (a) Tìm độ dốc của mỗi đường thẳng, cùng với đơn vị của nó. (b) Tìm khối lượng của mỗi xe đẩy. (c) Xe đẩy Q là xe đẩy P có đặt các thanh kim loại lên trên. Tìm khối lượng của các thanh. (d) Một lực kéo \qty{0.30}{N} tác dụng lên P. Tìm gia tốc của nó, và tìm lực kéo cho Q cùng gia tốc đó.
+@fig:snd-exr-two-carts cho thấy gia tốc theo hợp lực của hai xe đẩy, P và Q, trên một đường ray không có ma sát (số liệu giả định). (a) Tìm độ dốc của mỗi đường thẳng, cùng với đơn vị của nó. (b) Tìm khối lượng của mỗi xe đẩy. (c) Xe đẩy Q là xe đẩy P có đặt các thanh kim loại lên trên. Tìm khối lượng của các thanh. (d) Một lực kéo \qty{0.30}{N} tác dụng lên P. Tìm gia tốc của nó, và tìm lực kéo cho Q cùng gia tốc đó.
 :::
 
 ::: figure fig:snd-exr-two-carts {fig=s14-07-exr-two-carts width=0.9}
-Gia tốc của hai xe đẩy theo hợp lực tác dụng lên chúng (bịa ra, @exr:snd-two-carts). Mỗi chấm là một lần chạy. Hãy so sánh độ dốc của hai đường thẳng.
+Gia tốc của hai xe đẩy theo hợp lực tác dụng lên chúng (tình huống giả định, @exr:snd-two-carts). Mỗi chấm là một lần chạy. Hãy so sánh độ dốc của hai đường thẳng.
 :::
 
 ## Định luật và niutơn
@@ -33,17 +33,17 @@ Với mỗi vật, hãy nói tốc độ của nó tăng, giảm hay giữ nguy�
 :::
 
 ::: exercise exr:snd-sailboard (Một ván buồm trong một cơn gió giật) {level=1 kind=computation}
-Một người lướt ván buồm và tấm ván của cô có khối lượng tổng cộng \qty{90}{kg}, @fig:snd-exr-sailboard. Lực đẩy của gió lên cánh buồm là \qty{240}{N} hướng về phía trước, và lực cản của nước là \qty{150}{N} hướng về phía sau (bịa ra). (a) Tìm gia tốc. (b) Gió yếu đi, và lực đẩy của nó giảm xuống \qty{60}{N}. Trong một lúc, lực cản vẫn giữ ở \qty{150}{N}. Bây giờ hãy tìm gia tốc. Tấm ván có còn chuyển động về phía trước không? (c) Lực đẩy nào của gió giữ cho tốc độ đều khi có lực cản này? (d) Hãy gọi tên hai lực hướng lên và hướng xuống tác dụng lên cô và tấm ván. Vì sao chúng không có mặt trong (a)?
+Một người lướt ván buồm và tấm ván của cô có khối lượng tổng cộng \qty{90}{kg}, @fig:snd-exr-sailboard. Lực đẩy của gió lên cánh buồm là \qty{240}{N} hướng về phía trước, và lực cản của nước là \qty{150}{N} hướng về phía sau (số liệu giả định). (a) Tìm gia tốc. (b) Gió yếu đi, và lực đẩy của nó giảm xuống \qty{60}{N}. Trong một lúc, lực cản vẫn giữ ở \qty{150}{N}. Bây giờ hãy tìm gia tốc. Tấm ván có còn chuyển động về phía trước không? (c) Lực đẩy nào của gió giữ cho tốc độ đều khi có lực cản này? (d) Hãy gọi tên hai lực hướng lên và hướng xuống tác dụng lên cô và tấm ván. Vì sao chúng không có mặt trong (a)?
 :::
 
 ::: figure fig:snd-exr-sailboard {fig=s14-07-exr-sailboard width=0.9}
-Một người lướt ván buồm trên tấm ván của cô (bịa ra, @exr:snd-sailboard). (a) Cảnh nhìn từ bên cạnh. (b) Các lực tác dụng lên cô và tấm ván, vẽ từ một điểm. Hãy so sánh hai lực dọc theo mặt nước.
+Một người lướt ván buồm trên tấm ván của cô (tình huống giả định, @exr:snd-sailboard). (a) Cảnh nhìn từ bên cạnh. (b) Các lực tác dụng lên cô và tấm ván, vẽ từ một điểm. Hãy so sánh hai lực dọc theo mặt nước.
 :::
 
 ## Khối lượng
 
 ::: exercise exr:snd-cargo-bag (Một cái túi trên trạm vũ trụ) {level=1 kind=computation}
-Trên Trạm Vũ trụ Quốc tế, một nhà du hành đẩy một cái túi đang lơ lửng, đứng yên so với trạm. Cô đẩy với một lực đều \qty{8.0}{N} trong \qty{0.60}{s}, và sau đó cái túi chuyển động với \qty{0.40}{m/s} (bịa ra). Hãy coi trạm là một hệ quy chiếu quán tính trong khi đẩy; Chương 9 giải thích vì sao cái túi lơ lửng. (a) Tìm gia tốc của cái túi và khối lượng của nó. (b) Vì sao một cân nhà bếp không tìm được khối lượng này trên trạm? (c) Cùng lực đẩy đó cho một cái túi thứ hai tốc độ \qty{0.25}{m/s}. Hãy tìm khối lượng của nó bằng một tỉ số.
+Trên Trạm Vũ trụ Quốc tế, một nhà du hành đẩy một cái túi đang lơ lửng, đứng yên so với trạm. Cô đẩy với một lực đều \qty{8.0}{N} trong \qty{0.60}{s}, và sau đó cái túi chuyển động với \qty{0.40}{m/s} (số liệu giả định). Hãy coi trạm là một hệ quy chiếu quán tính trong khi đẩy; Chương 9 giải thích vì sao cái túi lơ lửng. (a) Tìm gia tốc của cái túi và khối lượng của nó. (b) Vì sao một cân nhà bếp không tìm được khối lượng này trên trạm? (c) Cùng lực đẩy đó cho một cái túi thứ hai tốc độ \qty{0.25}{m/s}. Hãy tìm khối lượng của nó bằng một tỉ số.
 :::
 
 ::: exercise exr:snd-slammd-range (Phạm vi đo của SLAMMD) {level=2 kind=computation}
@@ -53,11 +53,11 @@ SLAMMD, @sec:snd-mass, kéo một nhà du hành với một lực đều \qty{23
 ## Dùng định luật 2 Newton
 
 ::: exercise exr:snd-cyclist (Một người đi xe đạp tăng tốc) {level=2 kind=computation}
-Một người đi xe đạp và chiếc xe của cô, tổng cộng \qty{85}{kg}, tăng tốc đều từ 4,0 tới \qty{7.0}{m/s} trong \qty{5.0}{s} trên một con đường nằm ngang, @fig:snd-exr-cyclist. Lực cản của không khí lên cô là \qty{12}{N} và lực cản lăn của mặt đường là \qty{6.0}{N}, cả hai hướng về phía sau và cả hai không đổi (bịa ra). (a) Hãy theo năm bước của @sec:snd-method để tìm lực đẩy của mặt đường lên bánh sau. (b) Cô đi được bao xa trong \qty{5.0}{s} đó?
+Một người đi xe đạp và chiếc xe của cô, tổng cộng \qty{85}{kg}, tăng tốc đều từ 4,0 tới \qty{7.0}{m/s} trong \qty{5.0}{s} trên một con đường nằm ngang, @fig:snd-exr-cyclist. Lực cản của không khí lên cô là \qty{12}{N} và lực cản lăn của mặt đường là \qty{6.0}{N}, cả hai hướng về phía sau và cả hai không đổi (số liệu giả định). (a) Hãy theo năm bước của @sec:snd-method để tìm lực đẩy của mặt đường lên bánh sau. (b) Cô đi được bao xa trong \qty{5.0}{s} đó?
 :::
 
 ::: figure fig:snd-exr-cyclist {fig=s14-07-exr-cyclist width=0.9}
-Các lực tác dụng lên một người đi xe đạp và chiếc xe của cô khi cô tăng tốc trên một con đường nằm ngang (bịa ra, @exr:snd-cyclist). Hãy nhìn các lực dọc theo mặt đường: một lực hướng về phía trước và hai lực hướng về phía sau.
+Các lực tác dụng lên một người đi xe đạp và chiếc xe của cô khi cô tăng tốc trên một con đường nằm ngang (tình huống giả định, @exr:snd-cyclist). Hãy nhìn các lực dọc theo mặt đường: một lực hướng về phía trước và hai lực hướng về phía sau.
 :::
 
 ::: exercise exr:snd-crane (Một thùng hàng trên một cần cẩu) {level=2 kind=computation}
@@ -65,7 +65,7 @@ Một cần cẩu nâng một thùng hàng có khối lượng \qty{500}{kg} b�
 :::
 
 ::: figure fig:snd-exr-crane {fig=s14-07-exr-crane width=0.9}
-Một thùng hàng trên sợi cáp của một cần cẩu (bịa ra, @exr:snd-crane). (a) Toàn cảnh. (b) Hai lực tác dụng lên thùng hàng, vẽ theo tỉ lệ. Hãy so sánh chiều dài của chúng.
+Một thùng hàng trên sợi cáp của một cần cẩu (tình huống giả định, @exr:snd-crane). (a) Toàn cảnh. (b) Hai lực tác dụng lên thùng hàng, vẽ theo tỉ lệ. Hãy so sánh chiều dài của chúng.
 :::
 
 ::: exercise exr:snd-bolt-mid (Bolt ở giữa cuộc đua) {level=2 kind=data}
@@ -85,11 +85,11 @@ Hãy ước lượng hợp lực tác dụng lên một máy bay chở khách kh
 ## Khi lực thay đổi
 
 ::: exercise exr:snd-step-push (Một lực đẩy theo từng bậc) {level=2 kind=computation}
-Một xe đẩy có khối lượng \qty{0.50}{kg} xuất phát từ trạng thái đứng yên tại $t = 0$ trên một đường ray nằm ngang không có ma sát. @fig:snd-exr-step-push cho thấy hợp lực tác dụng lên nó (bịa ra). (a) Hãy vẽ đồ thị gia tốc - thời gian. (b) Hãy dùng diện tích dưới đồ thị đó, @sec:snd-changing-force, để tìm vận tốc tại 1,0; 2,0; 3,0 và \qty{4.0}{s}. (c) Khi nào lực lớn nhất, và khi nào tốc độ lớn nhất? (d) Tại \qty{4.0}{s} xe đẩy chuyển động theo chiều nào? Nếu lực cuối cùng vẫn tiếp tục, khi nào xe đẩy sẽ dừng lại?
+Một xe đẩy có khối lượng \qty{0.50}{kg} xuất phát từ trạng thái đứng yên tại $t = 0$ trên một đường ray nằm ngang không có ma sát. @fig:snd-exr-step-push cho thấy hợp lực tác dụng lên nó (số liệu giả định). (a) Hãy vẽ đồ thị gia tốc - thời gian. (b) Hãy dùng diện tích dưới đồ thị đó, @sec:snd-changing-force, để tìm vận tốc tại 1,0; 2,0; 3,0 và \qty{4.0}{s}. (c) Khi nào lực lớn nhất, và khi nào tốc độ lớn nhất? (d) Tại \qty{4.0}{s} xe đẩy chuyển động theo chiều nào? Nếu lực cuối cùng vẫn tiếp tục, khi nào xe đẩy sẽ dừng lại?
 :::
 
 ::: figure fig:snd-exr-step-push {fig=s14-07-exr-step-push width=0.9}
-Hợp lực tác dụng lên một xe đẩy theo bốn bậc, mỗi bậc một giây (bịa ra, @exr:snd-step-push). Hãy chú ý bậc nằm dưới trục ở cuối.
+Hợp lực tác dụng lên một xe đẩy theo bốn bậc, mỗi bậc một giây (tình huống giả định, @exr:snd-step-push). Hãy chú ý bậc nằm dưới trục ở cuối.
 :::
 
 ## Bài thực hành
@@ -113,11 +113,11 @@ Một học sinh làm bài thực hành của @sec:snd-cart-lab trên một tấ
 ## Các quan niệm sai
 
 ::: exercise exr:snd-trolley (Đẩy một xe đẩy siêu thị) {level=2 kind=context}
-Một người mua hàng đẩy một xe đẩy siêu thị có khối lượng \qty{30}{kg} dọc theo một lối đi nằm ngang. @fig:snd-exr-trolley cho thấy vận tốc của nó (bịa ra). Trong khi xe chuyển động, sàn nhà giữ nó lại bằng một lực cản lăn \qty{6.0}{N}. (a) Tìm gia tốc trong mỗi phần trong ba phần của chuyển động. (b) Tìm hợp lực và lực đẩy của người mua hàng trong mỗi phần. (c) Một người bạn nói: "Lực đẩy lớn nhất từ 2 tới 6 s, khi xe đẩy chuyển động nhanh nhất." Hãy dùng các câu trả lời của bạn để sửa lại cho anh ấy, và gọi tên ý của anh ấy trong @sec:snd-misconceptions.
+Một người mua hàng đẩy một xe đẩy siêu thị có khối lượng \qty{30}{kg} dọc theo một lối đi nằm ngang. @fig:snd-exr-trolley cho thấy vận tốc của nó (số liệu giả định). Trong khi xe chuyển động, sàn nhà giữ nó lại bằng một lực cản lăn \qty{6.0}{N}. (a) Tìm gia tốc trong mỗi phần trong ba phần của chuyển động. (b) Tìm hợp lực và lực đẩy của người mua hàng trong mỗi phần. (c) Một người bạn nói: "Lực đẩy lớn nhất từ 2 tới 6 s, khi xe đẩy chuyển động nhanh nhất." Hãy dùng các câu trả lời của bạn để sửa lại cho anh ấy, và gọi tên ý của anh ấy trong @sec:snd-misconceptions.
 :::
 
 ::: figure fig:snd-exr-trolley {fig=s14-07-exr-trolley width=0.9}
-Vận tốc của một xe đẩy siêu thị theo thời gian (bịa ra, @exr:snd-trolley). Nó tăng tốc, lăn với tốc độ đều, rồi chậm dần tới khi dừng lại.
+Vận tốc của một xe đẩy siêu thị theo thời gian (tình huống giả định, @exr:snd-trolley). Nó tăng tốc, lăn với tốc độ đều, rồi chậm dần tới khi dừng lại.
 :::
 
 ::: exercise exr:snd-moon-crate (Một cái thùng trên Mặt Trăng) {level=1 kind=context}

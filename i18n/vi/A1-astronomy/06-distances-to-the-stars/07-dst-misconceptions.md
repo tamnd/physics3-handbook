@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về khoảng cách của các ngôi sao
 source: content/A1-astronomy/06-distances-to-the-stars/07-dst-misconceptions.md
-source_hash: "dd6ec7a7"
+source_hash: "a22e6ce1"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Khoảng cách của các ngôi sao nằm xa ngoài đời sống hằng ngày, 
 :::
 
 ::: misconception mis:dst-parallax-visible (Có thể thấy thị sai bằng mắt)
-"Với mắt tinh và sự kiên nhẫn, bạn có thể thấy các sao gần dịch chuyển trong năm." Thị sai lớn nhất của mọi ngôi sao, của Proxima Centauri, là $\qty{0.768}{″}$ [@reyle2021]. Mắt tách được hai điểm cách nhau khoảng $\qty{60}{″}$ (@sec:tel-resolution), lớn hơn 78 lần. Ngay cả toàn bộ dao động trong năm, gấp đôi thị sai, cũng nhỏ hơn 39 lần mức cần. Mọi thị sai đều nhỏ hơn độ nhòe do không khí, khoảng $\qty{1}{″}$ (@sec:tel-resolution). Ngay cả với kính thiên văn, thị sai đầu tiên chỉ đến vào năm 1838 [@fraknoi2022, Section 19.2], @sec:dst-parallax.
+"Với mắt tinh và sự kiên nhẫn, bạn có thể thấy các sao gần dịch chuyển trong năm." Thị sai lớn nhất của mọi ngôi sao, của Proxima Centauri, là $\qty{0.768}{″}$ [@reyle2021]. Mắt tách được hai điểm cách nhau khoảng $\qty{60}{″}$ (@sec:tel-resolution), lớn hơn 78 lần. Ngay cả toàn bộ dao động trong năm, gấp đôi thị sai, cũng nhỏ hơn 39 lần mức cần. Mọi thị sai đều nhỏ hơn độ nhòe do không khí, khoảng $\qty{1}{″}$ (@sec:tel-resolution). Kính thiên văn chỉ tìm ra thị sai đầu tiên vào năm 1838 [@fraknoi2022, Section 19.2], @sec:dst-parallax.
 :::
 
 ::: misconception mis:dst-error-distance (Sai số thị sai lớn hơn nghĩa là sao xa hơn)
@@ -29,7 +29,7 @@ Khoảng cách của các ngôi sao nằm xa ngoài đời sống hằng ngày, 
 :::
 
 ::: misconception mis:dst-constellations (Một chòm sao là một nhóm sao)
-"Các sao của một chòm sao ở gần nhau trong không gian." Một chòm sao là một hình mẫu của các hướng, nhìn từ một chỗ. Ba ngôi sao của thắt lưng chòm Lạp Hộ trông cạnh nhau, nhưng Mintaka cách khoảng 212 pc, Alnitak khoảng 226 pc và Alnilam khoảng 606 pc [@vanleeuwen2007], @fig:dst-mis-constellations. Năm ngôi sao của chòm Bắc Đẩu đúng là nằm giữa 24 và 27 pc, nhưng Dubhe và Alkaid, ở hai đầu của nó, ở xa hơn. Thị sai ở @sec:dst-parallax cho từng khoảng cách này. Nhìn từ một ngôi sao khác, các hình mẫu sẽ thay đổi.
+"Các sao của một chòm sao ở gần nhau trong không gian." Một chòm sao là một hình mẫu của các hướng, nhìn từ một chỗ. Ba ngôi sao của thắt lưng chòm Lạp Hộ trông cạnh nhau. Thế nhưng Mintaka cách khoảng 212 pc, Alnitak khoảng 226 pc và Alnilam khoảng 606 pc [@vanleeuwen2007], @fig:dst-mis-constellations. Năm ngôi sao của chòm Bắc Đẩu đúng là nằm giữa 24 và 27 pc, nhưng Dubhe và Alkaid, ở hai đầu của nó, ở xa hơn. Thị sai ở @sec:dst-parallax cho từng khoảng cách này. Nhìn từ một ngôi sao khác, các hình mẫu sẽ thay đổi.
 :::
 
 ::: figure fig:dst-mis-constellations {fig=a1-06-mis-constellations width=1}

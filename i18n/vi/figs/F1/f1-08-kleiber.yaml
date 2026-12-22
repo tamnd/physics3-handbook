@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-08-kleiber.py in Vietnamese.
+'steer': 'bò đực thiến'
+'man': 'đàn ông'
+'hen': 'gà mái'
+'ring dove': 'chim gáy'
+'fit': 'đường khớp'
+'slope $2/3$': 'độ dốc $2/3$'
+'$m$ (kg)': '$m$ (kg)'
+'residual': 'phần dư'
+'Two graphs, one above the other, with the mass m in kilograms on a log axis from 0.1 to 1000 across. The upper graph has the power P in watts on a log axis from 0.3 to 700. Ten black dots and three hollow dots rise from about 1 W at 0.15 kg, marked ring dove, through hen and man, to about 400 W at 679 kg, marked steer. They lie close to a straight line in the accent marked fit. A dashed grey line marked slope 2/3 lies above the dots at the small masses and below them at the large masses. The lower graph has the residual from minus 0.3 to 0.3. The dots of the fit stay within about 0.06 of zero. Grey crosses for the line of slope 2/3 lie near minus 0.1 up to 2 kg, near zero at the dogs, and between plus 0.02 and plus 0.17 above 40 kg.': 'Hai đồ thị, cái này trên cái kia, với khối lượng m tính bằng kilôgam trên trục logarit từ 0,1 đến 1000 theo chiều ngang. Đồ thị trên có công suất P tính bằng oát trên trục logarit từ 0,3 đến 700. Mười chấm đen và ba chấm rỗng đi lên từ khoảng 1 W tại 0,15 kg, ghi chim gáy, qua gà mái và đàn ông, đến khoảng 400 W tại 679 kg, ghi bò đực thiến. Chúng nằm sát một đường thẳng màu nhấn ghi đường khớp. Một đường nét đứt màu xám ghi độ dốc 2/3 nằm trên các chấm ở các khối lượng nhỏ và dưới chúng ở các khối lượng lớn. Đồ thị dưới có phần dư từ âm 0,3 đến 0,3. Các chấm của đường khớp nằm trong khoảng 0,06 quanh không. Các dấu nhân xám của đường độ dốc 2/3 nằm gần âm 0,1 cho tới 2 kg, gần không ở những con chó, và giữa cộng 0,02 và cộng 0,17 trên 40 kg.'

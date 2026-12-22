@@ -49,7 +49,7 @@ Trong cùng cuộc đua với Bolt, Tyson Gay đến các mốc 60 m, 80 m, 90 m
 :::
 
 ::: exercise exr:vel-chords (Hai dây cung) {level=2 kind=data}
-@fig:vel-exr-chord là đồ thị vị trí - thời gian của một quả bóng lăn lên một con dốc và chậm dần (một chuyển động bịa ra). (a) Đọc các vị trí lúc 0, 2 và 4 s. (b) Tìm vận tốc trung bình từ 0 đến 2 s và từ 2 đến 4 s. (c) Tìm vận tốc trung bình từ 0 đến 4 s, và so sánh nó với hai đáp số của (b). (d) Các dây cung cho thấy quả bóng chậm dần như thế nào?
+@fig:vel-exr-chord là đồ thị vị trí - thời gian của một quả bóng lăn lên một con dốc và chậm dần (một chuyển động giả định). (a) Đọc các vị trí lúc 0, 2 và 4 s. (b) Tìm vận tốc trung bình từ 0 đến 2 s và từ 2 đến 4 s. (c) Tìm vận tốc trung bình từ 0 đến 4 s, và so sánh nó với hai đáp số của (b). (d) Các dây cung cho thấy quả bóng chậm dần như thế nào?
 :::
 
 ::: figure fig:vel-exr-chord {fig=s14-02-exr-chord width=0.9}

@@ -54,6 +54,14 @@ title: Solutions
 5. The reaction that sees only electron neutrinos found a third of the predicted flux of boron-8. The reaction that sees all three kinds found the whole flux. So the Sun makes all the neutrinos of the model, and two thirds change kind on the way.
 :::
 
+::: answer chk:str-surface
+1. The light leaves from a layer about 400 km thick. From the Earth that spans $\qty{0.55}{″}$, about a hundred times less than the eye can split.
+2. $\cos\theta = \sqrt{1 - 0.9^2} = 0.436$, so $I/I_\mathrm{c} = (2 + 3 \times 0.436)/5 = 0.66$.
+3. $(\qty{4300}{K}/\qty{5800}{K})^4 = 0.30$ of the power of each square metre of the photosphere.
+4. At about 25 to 30 degrees north and south at the start, and at about 5 to 10 degrees at the end.
+5. It sends out about half as much light as the full Moon, and the blue sky of the day outshines it. Only when the Moon covers the photosphere does the sky near the Sun grow dark enough.
+:::
+
 ## Problems
 
 ::: answer exr:str-langley
@@ -224,4 +232,78 @@ Find the moles of $\mathrm{C_2Cl_4}$ first; each molecule holds four chlorine at
 
 ::: solution exr:str-sno
 (a) $1.76/5.09 = 0.35$, about a third. (b) $\qty{5.09e6}{cm^-2 s^-1} - \qty{1.76e6}{cm^-2 s^-1} = \qty{3.33e6}{cm^-2 s^-1}$. (c) $5.09/5.46 = 0.93$. The prediction has an error of 12 percent, $\qty{0.66e6}{cm^-2 s^-1}$, and the measurement about 12 percent too, so the difference of 7 percent is well within them. The Sun makes as many neutrinos as the model says.
+:::
+
+::: answer exr:str-limb-mean
+(a) $r = R_\odot\sqrt{1 - \mu^2}$. (b) $0.8\,I_\mathrm{c}$. (c) By 25 percent.
+:::
+
+::: hint exr:str-limb-mean
+Differentiate $r^2 = R_\odot^2(1 - \mu^2)$. The centre has $\mu = 1$ and the edge $\mu = 0$, so the mean is $\int_0^1 (I/I_\mathrm{c})\,2\mu\,\mathrm{d}\mu$ times $I_\mathrm{c}$.
+:::
+
+::: solution exr:str-limb-mean
+(a) At the distance $r$ the line of sight meets the surface at the angle $\theta$ with $\sin\theta = r/R_\odot$, so $r^2 = R_\odot^2(1 - \mu^2)$. Then $2r\,\mathrm{d}r = -2R_\odot^2\mu\,\mathrm{d}\mu$, and $2\pi r\,\mathrm{d}r = -2\pi R_\odot^2\,\mu\,\mathrm{d}\mu$. (b) As $r$ runs from 0 to $R_\odot$, $\mu$ runs from 1 to 0. The mean over the area $\pi R_\odot^2$ is
+$$ \frac{1}{\pi R_\odot^2} \int_0^1 I_\mathrm{c}\,\frac{2 + 3\mu}{5}\, 2\pi R_\odot^2 \mu\,\mathrm{d}\mu = \frac{2 I_\mathrm{c}}{5} \int_0^1 (2\mu + 3\mu^2)\,\mathrm{d}\mu = \frac{2 I_\mathrm{c}}{5}(1 + 1) = 0.8\,I_\mathrm{c} . $$
+(c) The centre gives $I_\mathrm{c}$ for the whole disk, against the true mean $0.8\,I_\mathrm{c}$, so the result is too high by $1/0.8 = 1.25$, or 25 percent.
+:::
+
+::: answer exr:str-umbra-share
+(a) 0.18. (b) 0.16 percent, $\qty{2.2}{W/m^2}$. (c) Close to the drop of 0.26 percent of October 2003.
+:::
+
+::: solution exr:str-umbra-share
+(a) $(3800/5800)^4 = 0.184$. (b) Each square metre of the group sends out $1 - 0.184 = 0.816$ less than the photosphere would, so the flux falls by $0.002 \times 0.816 = 0.0016$, or 0.16 percent. That is $0.0016 \times \qty{1361}{W/m^2} = \qty{2.2}{W/m^2}$. (c) The lowest day of the record, in October 2003, was $\qty{3.5}{W/m^2}$, or 0.26 percent, below the mean, so the estimate has the right size. A real group lowers the flux less. Most of its area is penumbra, which is brighter than the umbra, and bright patches around the group give back part of the loss.
+:::
+
+::: answer exr:str-cycle-read
+(a) About 1958 (285), 1969 (157), 1980 (233), 1990 (213), 2002 (180), 2014 (116) and 2025 (161). (b) About 11 years. (c) Around 2036.
+:::
+
+::: solution exr:str-cycle-read
+(a) The SILSO table puts the maxima in March 1958 at 285.0, November 1968 at 156.6, December 1979 at 232.9, November 1989 at 212.5, November 2001 at 180.3, April 2014 at 116.4 and October 2024 at 160.9 [@silso2026]. Readings from the figure should agree to a few months and a few units. (b) From 1958.2 to 2024.8 are 66.6 years and six cycles, so the mean is $66.6/6 = 11.1$ years. (c) $2024.8 + 11.1 = 2035.9$, so around 2036. The cycles of the record last from 9 to 13.7 years, so the next maximum could come two years earlier or later.
+:::
+
+::: answer exr:str-granule-count
+(a) About 6 million. (b) About $\qty{1.4}{″}$. (c) About a billion.
+:::
+
+::: solution exr:str-granule-count
+(a) The photosphere has the area $4\pi R_\odot^2 = 4\pi \times (\qty{6.957e5}{km})^2 = \qty{6.08e12}{km^2}$. Each granule covers $\qty{1e6}{km^2}$, so about $6 \times 10^6$ granules cover it. (b) $\qty{1000}{km}/\qty{1.496e8}{km} = \qty{6.7e-6}{rad}$, or $\qty{1.4}{″}$. (c) A day holds $1440/8 = 180$ lifetimes, so about $180 \times 6 \times 10^6 = 1.1 \times 10^9$ granules form each day.
+:::
+
+::: answer exr:str-wind-loss
+(a) $2.4 \times 10^{-4}$. (b) $6.8 \times 10^{-4}$. (c) About 4.3 days, 750 times as long.
+:::
+
+::: solution exr:str-wind-loss
+(a) Ten billion years are $10^{10} \times \qty{3.156e7}{s} = \qty{3.156e17}{s}$. The wind takes $\qty{1.5e9}{kg/s} \times \qty{3.156e17}{s} = \qty{4.7e26}{kg}$, or $\qty{4.7e26}{kg}/\qty{1.988e30}{kg} = 2.4 \times 10^{-4}$ of the mass. (b) The light takes $\qty{4.26e9}{kg/s} \times \qty{3.156e17}{s} = \qty{1.34e27}{kg}$, or $6.8 \times 10^{-4}$. Neither changes the mass of the Sun much while it burns hydrogen. (c) $\qty{1.496e11}{m}/\qty{4e5}{m/s} = \qty{3.7e5}{s}$, about 4.3 days. Light takes $\qty{499}{s}$, so the wind takes 750 times as long.
+:::
+
+::: answer exr:str-foreshorten
+(a) 0.87, 0.50 and 0.17. (b) $\qty{0.29}{°}$, $\qty{0.57}{°}$ and $\qty{1.6}{°}$. (c) The spot is squeezed, and the error of $\psi$ grows fast.
+:::
+
+::: solution exr:str-foreshorten
+(a) $\cos\qty{30}{°} = 0.87$, $\cos\qty{60}{°} = 0.50$ and $\cos\qty{80}{°} = 0.17$. (b) From $X = \sin\psi$, $\delta X = \cos\psi\,\delta\psi$, so $\delta\psi = \delta X/\cos\psi$ in radians. At $\qty{0}{°}$ it is $\qty{0.005}{rad} = \qty{0.29}{°}$, at $\qty{60}{°}$ it is $\qty{0.010}{rad} = \qty{0.57}{°}$, and at $\qty{80}{°}$ it is $\qty{0.029}{rad} = \qty{1.6}{°}$. (c) Beyond $\qty{70}{°}$ the error of $\psi$ is three times that at the centre, and it keeps growing. The spot is also squeezed to a thin sliver, so its middle is hard to mark.
+:::
+
+::: answer exr:str-north-group
+(a) $\phi$ = 28.6, 29.5, 30.0 and 29.9 degrees; $\psi = \qty{-60.6}{°}$, $\qty{-34.4}{°}$, $\qty{-8.3}{°}$ and $\qty{18.0}{°}$. (b) $\omega = \qty{13.09}{°/d} \pm \qty{0.02}{°/d}$, $T_\mathrm{syn} = \qty{27.49}{d} \pm \qty{0.03}{d}$, $T_\mathrm{sid} = \qty{25.57}{d} \pm \qty{0.03}{d}$. (c) No.
+:::
+
+::: solution exr:str-north-group
+(a) For the first image, $\phi = \arcsin 0.478 = \qty{28.6}{°}$ and $\psi = \arcsin(-0.765/\cos\qty{28.6}{°}) = \arcsin(-0.871) = \qty{-60.6}{°}$. The others give $\phi = \qty{29.5}{°}$, $\qty{30.0}{°}$ and $\qty{29.9}{°}$, and $\psi = \qty{-34.4}{°}$, $\qty{-8.3}{°}$ and $\qty{18.0}{°}$. (b) The fit gives $\omega = \qty{13.09}{°/d}$, with the uncertainty $\qty{0.02}{°/d}$ from the scatter of the four points. Then $T_\mathrm{syn} = \qty{360}{°}/\qty{13.09}{°/d} = \qty{27.49}{d} \pm \qty{0.03}{d}$, and $1/T_\mathrm{sid} = 1/\qty{27.49}{d} + 1/\qty{365.25}{d}$ gives $T_\mathrm{sid} = \qty{25.57}{d} \pm \qty{0.03}{d}$. (c) The simple method makes 13667, at the higher latitude, turn faster than 13664, $\qty{25.6}{d}$ against $\qty{26.5}{d}$. The data set has the opposite order, as the Sun turns more slowly away from its equator. The tilt pushes the simple latitude of 13667 north, from about $\qty{26.7}{°}$ to $\qty{30}{°}$. Its $\cos\phi$ comes out too small, so $\psi$ and the rate come out too large. For 13664 in the south the simple latitude is too close to the equator, and the rate comes out too small.
+:::
+
+::: answer exr:str-tilt
+(a) $Y = \sin(\phi - B_0)$. (b) $Y = -0.305$, simple latitude $\qty{-17.7}{°}$. (c) Farther from it.
+:::
+
+::: hint exr:str-tilt
+Set $\cos\psi = 1$ and use $\sin(a - b) = \sin a\cos b - \cos a\sin b$.
+:::
+
+::: solution exr:str-tilt
+(a) With $\psi = 0$, $Y = \sin\phi\cos B_0 - \cos\phi\sin B_0 = \sin(\phi - B_0)$, so $\arcsin Y = \phi - B_0$. (b) $Y = \sin(\qty{-21.1}{°})\cos(\qty{-3.4}{°}) - \cos(\qty{-21.1}{°})\cos\qty{9.6}{°}\sin(\qty{-3.4}{°}) = -0.3594 + 0.0546 = -0.305$. The simple latitude is $\arcsin(-0.305) = \qty{-17.7}{°}$, close to the $\qty{-17.8}{°}$ of the sample record, and $\qty{3.4}{°}$ north of the true latitude. (c) Near the central meridian a spot looks to lie at $\phi - B_0 = \phi + \qty{3.4}{°}$. A spot in the north then looks farther from the equator, and one in the south closer to it.
 :::

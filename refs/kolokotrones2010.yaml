@@ -1,0 +1,13 @@
+key: kolokotrones2010
+type: article
+authors: [Tom Kolokotrones, Van Savage, Eric J. Deeds, Walter Fontana]
+title: Curvature in metabolic scaling
+journal: Nature
+volume: 464
+number: 7289
+year: 2010
+pages: 753-756
+doi: 10.1038/nature08920
+url: https://doi.org/10.1038/nature08920
+open: false
+note: A fit to the basal metabolic rate of 636 mammals. The straight line in log-log axes has the slope 0.7181 with the standard error 0.0076. A quadratic in the logarithm of the mass fits better, with the coefficient of the square 0.0322 (standard error 0.0053), so the local exponent grows with the mass. F1 Chapter 8 uses it for these values and for the curvature.

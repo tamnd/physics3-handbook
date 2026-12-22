@@ -33,11 +33,11 @@ readout:
     digits: 3
 say:
   classical:
-    en: "The step is small next to the thermal energy. Many levels are filled, and the mean energy is near the classical value."
-    vi: "Bước năng lượng nhỏ so với năng lượng nhiệt. Nhiều mức có hạt, và năng lượng trung bình gần giá trị cổ điển."
+    en: "The step is small next to the thermal energy. Many levels share the probability, and the mean energy is near the classical value."
+    vi: "Bước năng lượng nhỏ so với năng lượng nhiệt. Xác suất trải trên nhiều mức, và năng lượng trung bình gần giá trị cổ điển."
   between:
-    en: "The mean energy is {ekt} of the classical value. The higher levels fill less and less."
-    vi: "Năng lượng trung bình bằng {ekt} lần giá trị cổ điển. Các mức cao càng ít được chiếm."
+    en: "The mean energy is {ekt} of the classical value. The higher the level, the smaller its probability."
+    vi: "Năng lượng trung bình bằng {ekt} lần giá trị cổ điển. Mức càng cao thì xác suất càng nhỏ."
   frozen:
     en: "The step is large. The lowest level has the probability {p0}, and the mean energy is almost zero."
     vi: "Bước năng lượng lớn. Mức thấp nhất có xác suất {p0}, và năng lượng trung bình gần bằng không."

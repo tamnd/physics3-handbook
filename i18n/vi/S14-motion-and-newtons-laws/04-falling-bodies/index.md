@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:ffa-opening {fig=s14-04-opening width=1}
-Một chiếc điện thoại tuột khỏi một bàn tay ở độ cao \qty{1.0}{m} trên sàn (bịa ra, vẽ theo tỉ lệ). Bên trái: chiếc điện thoại được vẽ tại các thời điểm cách đều nhau \qty{0.1}{s}, như một đèn chớp cho thấy, bên cạnh một cây thước. Bên phải: độ cao của nó trên sàn theo thời gian. Dấu chấm hỏi là thời gian rơi tới sàn.
+Một chiếc điện thoại tuột khỏi một bàn tay ở độ cao \qty{1.0}{m} trên sàn (tình huống giả định, vẽ theo tỉ lệ). Bên trái: chiếc điện thoại được vẽ tại các thời điểm cách đều nhau \qty{0.1}{s}, như một đèn chớp cho thấy, bên cạnh một cây thước. Bên phải: độ cao của nó trên sàn theo thời gian. Dấu chấm hỏi là thời gian rơi tới sàn.
 :::
 
 Một chiếc điện thoại tuột khỏi tay bạn ở độ cao của một cái bàn, @fig:ffa-opening. Bạn cố bắt nó, nhưng nó đã nằm trên sàn trước khi tay bạn kịp cử động. Ảnh chụp hoạt nghiệm cho thấy lí do. Trong mỗi \qty{0.1}{s}, chiếc điện thoại rơi được xa hơn trong khoảng trước đó, nên nó nhanh dần suốt đường rơi. Đồ thị độ cao của nó cong xuống ngày càng dốc.

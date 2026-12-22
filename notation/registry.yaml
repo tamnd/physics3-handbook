@@ -51,6 +51,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the volume flow rate, the cardiac output
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the quality factor of an oscillator'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -59,6 +62,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the eccentricity of an orbit
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the eccentricity of the hyperbola'
   - latex: 'N'
     meaning: a whole number of elementary charges
     volume: E1
@@ -100,9 +106,15 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the number of teeth of Fizeau''s wheel'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the number of atoms crossed'
       # T1 Thermal Physics
       - scope: T1
         meaning: the number of molecules
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the number of the last level of a network'
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the number of turns of the tube
@@ -173,6 +185,9 @@ symbols:
         meaning: the wavelength for each pixel of a calibration, the slope of the fit
       - scope: B1/03-bounces-and-collisions
         meaning: the stiffness of the spring of the model ball
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the level of a tube in a network'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -295,6 +310,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the volume of a gas
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the vertex of a surface'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the volume of a body'
@@ -338,6 +356,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the angle between the line of sight and the vertical at a point of the surface'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the angle of sight above the horizontal'
@@ -420,6 +441,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the radius of a track'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the distance of a counter from the foil'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of the front wheel with its tyre
@@ -532,11 +556,17 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the spacing of the planes of a crystal
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the diameter of a limb'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the brightness of the disk at a point'
       - scope: E1/13-em-waves
         meaning: the intensity of a wave, the mean power per area
       - scope: M2/07-travelling-waves
@@ -556,6 +586,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3
         meaning: 'the irradiance'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'an image point'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the moment of inertia of the front wheel about its axle
@@ -635,6 +668,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the thickness of a beam'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the thickness of the foil'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -732,9 +768,18 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the volume that a source puts out per unit time and per unit depth'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the mass of the alpha particle'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the lateral magnification'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the mass of a molecule
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the mass of an animal'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -802,6 +847,12 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the order of a reflection
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the number of tubes into which a tube splits'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the number of atoms per unit volume'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -821,6 +872,9 @@ symbols:
     meaning: angular frequency
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the rate at which a spot turns, in degrees a day'
       - scope: E1/04-potential
         meaning: the over-relaxation factor
       # F3 chapter 6, Divergence and curl
@@ -874,6 +928,10 @@ symbols:
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
     volume: E1
+    local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the tilt of the axis of the Sun towards the Earth'
   - latex: '\lambda'
     meaning: the linear charge density
     volume: E1
@@ -959,6 +1017,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the distance of a moon from Jupiter on the sky, in diameters of Jupiter
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'a share of the disc of the atom, $b^2/R^2$, or the inverse distance $1/r$'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1025,9 +1086,15 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the centre of curvature'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the constant in $f = C/(L + \delta)^{2}$'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the constant of an allometric law'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1080,6 +1147,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the stress'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the cross section'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the real part of an eigenvalue, the rate of growth of a swing
@@ -1159,6 +1229,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the distance from the card to the disc'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the angular momentum about the nucleus'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the spin angular momentum of the front wheel
@@ -1214,6 +1287,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the molar mass
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the molar mass, or the mass of the nucleus'
       # T1 Thermal Physics
       - scope: T1
         meaning: the molar mass
@@ -1258,6 +1334,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the length of a rectangular pulse'
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the decay time of the amplitude of a mode'
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1276,6 +1355,9 @@ symbols:
     local:
       - scope: M2
         meaning: the natural angular frequency
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the natural angular frequency'
   - latex: '\gamma'
     macro: '\gamma'
     meaning: the damping rate R/(2L) of an RLC circuit
@@ -1305,6 +1387,12 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the rate of decay of the amplitude'
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the damping rate of an oscillator'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the factor of the length of a tube from one level to the next'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1316,6 +1404,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: '$\sqrt{\omega_0^2 - \gamma^2}$, the real part of a pole'
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the angular frequency of a damped oscillator'
   - latex: 's'
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
@@ -1377,6 +1468,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the standard deviation of the residuals'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1397,6 +1491,9 @@ symbols:
     concept: reactance
     volume: E1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the distance of a spot west of the centre of the disk, in radii of the disk'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the airmass
@@ -1409,6 +1506,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: a thermometric property
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the logarithm of the mass in the lab'
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -1430,6 +1530,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the atomic number of the target
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the charge number of the nucleus, or of Thomson''s sphere'
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the compressibility factor of a gas
@@ -1513,9 +1616,15 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the pressure
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'the dipole moment $qd$'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the heat made by each kilogram of a body, as a power'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the parameter of the hyperbola, $2b^2/d$'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1547,6 +1656,9 @@ symbols:
       # A1 chapter 5, index and sections 05 and 07 (part C)
       - scope: A1/05-spectra
         meaning: the period of the turn of the Sun, or of the orbit of a double star
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the metabolic rate'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -1574,6 +1686,9 @@ symbols:
     concept: sidereal-day
     volume: A1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the sidereal period of rotation of the Sun, against the stars'
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the sidereal month
@@ -1599,6 +1714,9 @@ symbols:
     meaning: the phase angle of the Moon
     volume: A1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the longitude of a spot from the central meridian'
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of $\Phi$, constant on a field line
@@ -1608,6 +1726,9 @@ symbols:
     concept: synodic-month
     volume: A1
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the synodic period of rotation of the Sun, seen from the Earth'
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the synodic period of a planet
@@ -2067,6 +2188,12 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the area of the skin of an animal'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the atomic weight, or the area of a counter'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2083,9 +2210,18 @@ symbols:
         meaning: the angle about the z axis in polar, cylindrical and spherical coordinates
       - scope: F3/07-line-surface
         meaning: 'a potential, with $\mathbf{F} = \nabla\varphi$'
+      # F4 chapter 4, The Dirac delta
+      - scope: F4/04-delta
+        meaning: 'a test function'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the angle of the normal from the axis'
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the angle of the recoil electron'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the polar angle around the nucleus'
   - latex: 'S'
     meaning: the coefficient of the sine term
     volume: M2
@@ -2113,6 +2249,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the entropy of radiation
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the sum of the squares of the residuals'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -2130,6 +2269,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the take-off speed
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the speed of the particle far from the nucleus'
   - latex: 'E'
     meaning: the energy of the oscillator
     volume: M2
@@ -2176,6 +2318,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the Celsius temperature where the line of a gas meets zero pressure
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the root mean square angle after many atoms'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -2332,6 +2477,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the luminous efficacy'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the constant of Meeh''s formula'
   - latex: 'm_\mathrm{d}'
     macro: 'm_\mathrm{d}'
     meaning: the mass of a tuned mass damper
@@ -2428,6 +2576,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the side of the cubic cell, or the intercept of a fitted line'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the intercept of a fitted line'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -2453,6 +2604,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a corrected result
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the mass of the large claw of a crab'
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -2496,6 +2650,9 @@ symbols:
     meaning: Young's modulus
     volume: M2
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the distance of a spot north of the centre of the disk, in radii of the disk'
       # A1 chapter 5, sections 03 and 04 (part B)
       - scope: A1/05-spectra
         meaning: the mass fraction of helium in the Sun
@@ -2505,6 +2662,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a quantity that changes with the size of a body'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the logarithm of the power in the lab'
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -2667,6 +2827,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the slope of a fitted line
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the impact parameter'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -2965,6 +3128,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the third unknown exponent'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the charge number of the particle, 2 for an alpha particle'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -2994,9 +3160,15 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the angle between two mirrors'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the angle of the refracted or reflected ray from the axis'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a number that depends on the shape and on the state'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the factor of the radius of a tube from one level to the next'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -3371,6 +3543,9 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the distance along the shore to the point where the path crosses the waterline'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the mass of the body of a crab without the large claw'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -3392,12 +3567,18 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the angle by which a mirror turns; the angle of a ray from the horizontal'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the angle of a ray from the axis'
       # A1 chapter 5, sections 01 and 02 (part A) and section 06 (part D)
       - scope: A1/05-spectra
         meaning: the angle that the Sun spans; in the lab of section 06, the angle between the light from the slit and the normal of the grating
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a scaling exponent'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the exponent of an allometric law'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -3472,6 +3653,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # A1 chapter 7, The Sun as a star
+      - scope: A1/07-the-sun-as-a-star
+        meaning: 'the latitude of a spot on the Sun'
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the work function of a metal
@@ -3528,6 +3712,12 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the rate of the wheel'
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the heart rate at rest'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the focal length'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -3765,6 +3955,10 @@ symbols:
   - latex: 'N_\mathrm{b}'
     meaning: 'the count of the background'
     volume: F2
+    local:
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the number of heartbeats in a life'
   - latex: 't_\mathrm{b}'
     meaning: 'the counting time of the background'
     volume: F2
@@ -4173,6 +4367,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the flux of light from a star
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the focal point in front of a lens'
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the flux
@@ -4242,10 +4439,18 @@ symbols:
     macro: 'c_1'
     meaning: 'the first constant of Wien''s law'
     volume: Q1
+    local:
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the coefficient of the linear term of a parabola in the logarithms'
   - latex: 'c_2'
     macro: 'c_2'
     meaning: 'the second constant of Wien''s law, $hc/k_\mathrm{B}$'
     volume: Q1
+    local:
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the coefficient of the square term of a parabola in the logarithms'
   - latex: '\bar{\varepsilon}'
     macro: '\bar{\varepsilon}'
     meaning: 'the mean energy of an oscillator or a mode at the temperature $T$'
@@ -4290,6 +4495,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the voltage across the LED
+      # F1 chapter 8, Scaling in biology
+      - scope: F1/08-biological-scaling
+        meaning: 'the volume of the blood'
   - latex: 'V_\mathrm{s}'
     macro: 'V_\mathrm{s}'
     meaning: the voltage across a series resistor
@@ -4379,6 +4587,52 @@ symbols:
     macro: 'u_L'
     meaning: 'the standard uncertainty of the distance $L$'
     volume: Q1
+  # Q1 Modern Physics, chapter 6
+  - latex: 'E(r)'
+    macro: 'E(r)'
+    meaning: 'the field of a uniform ball of charge at the distance $r$'
+    volume: Q1
+  - latex: 'F_\perp'
+    macro: 'F_\perp'
+    meaning: 'the force across the line of the particle'
+    volume: Q1
+  - latex: '\theta_\mathrm{max}'
+    macro: '\theta_\mathrm{max}'
+    meaning: 'the largest angle of turn by one Thomson atom'
+    volume: Q1
+  - latex: '\varphi_\infty'
+    macro: '\varphi_\infty'
+    meaning: 'the polar angle of an asymptote of a hyperbolic orbit'
+    volume: Q1
+  - latex: 'r_\mathrm{min}'
+    macro: 'r_\mathrm{min}'
+    meaning: 'the nearest distance of the particle to the nucleus'
+    volume: Q1
+  - latex: 'd_\mathrm{cm}'
+    macro: 'd_\mathrm{cm}'
+    meaning: 'the distance of closest approach in the centre-of-mass frame'
+    volume: Q1
+  - latex: '\theta_\mathrm{lab}'
+    macro: '\theta_\mathrm{lab}'
+    meaning: 'the angle of turn in the lab'
+    volume: Q1
+  - latex: 'N_\mathrm{in}'
+    macro: 'N_\mathrm{in}'
+    meaning: 'the number of particles in the beam'
+    volume: Q1
+  - latex: '\mathrm{d}\sigma/\mathrm{d}\Omega'
+    macro: '\mathrm{d}\sigma/\mathrm{d}\Omega'
+    meaning: 'the differential cross section'
+    concept: differential-cross-section
+    volume: Q1
+  - latex: '\Delta\Omega'
+    macro: '\Delta\Omega'
+    meaning: 'the solid angle of a counter'
+    volume: Q1
+  - latex: '\Delta N'
+    macro: '\Delta N'
+    meaning: 'the number of particles counted'
+    volume: Q1
   - latex: 'm_\alpha'
     macro: 'm_\alpha'
     meaning: 'the mass of a helium-4 nucleus'
@@ -4398,6 +4652,10 @@ symbols:
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
+    volume: A1
+  - latex: 'I_\mathrm{c}'
+    macro: 'I_\mathrm{c}'
+    meaning: 'the brightness at the centre of the disk'
     volume: A1
   - latex: 'K_\mathrm{A}'
     macro: 'K_\mathrm{A}'
@@ -4591,6 +4849,9 @@ symbols:
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the distance along the shore from the lifeguard to the swimmer'
+      # E3 chapter 3, Lenses and mirrors
+      - scope: E3/03-lenses-mirrors
+        meaning: 'the diameter of a ball'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -5172,6 +5433,43 @@ symbols:
     macro: 'P_\mathrm{in}'
     meaning: 'the power that enters a fibre'
     volume: E3
+  # E3 Optics, chapter 3
+  - latex: 's_\mathrm{o}'
+    macro: 's_\mathrm{o}'
+    meaning: 'the object distance, positive for an object to the left'
+    volume: E3
+  - latex: 's_\mathrm{i}'
+    macro: 's_\mathrm{i}'
+    meaning: 'the image distance, positive for an image to the right of a lens or in front of a mirror'
+    volume: E3
+  - latex: 'O'
+    macro: 'O'
+    meaning: 'an object point'
+    volume: E3
+  - latex: 'R_1'
+    macro: 'R_1'
+    meaning: 'the radius of the first face of a lens'
+    volume: E3
+  - latex: 'R_2'
+    macro: 'R_2'
+    meaning: 'the radius of the second face of a lens'
+    volume: E3
+  - latex: 's_1'
+    macro: 's_1'
+    meaning: 'the distance of the image made by the first face'
+    volume: E3
+  - latex: 'F'''
+    macro: 'F'''
+    meaning: 'the focal point behind a lens'
+    volume: E3
+  - latex: 'h_\mathrm{o}'
+    macro: 'h_\mathrm{o}'
+    meaning: 'the height of the object'
+    volume: E3
+  - latex: 'h_\mathrm{i}'
+    macro: 'h_\mathrm{i}'
+    meaning: 'the height of the image'
+    volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
     macro: '\oint'
@@ -5249,6 +5547,19 @@ symbols:
     macro: '\delta^3(\mathbf{r})'
     meaning: 'the delta in three dimensions'
     volume: F4
+  - latex: 'h(t)'
+    macro: 'h(t)'
+    meaning: 'the impulse response'
+    concept: impulse-response
+    volume: F4
+  - latex: '\tilde{h}(\omega)'
+    macro: '\tilde{h}(\omega)'
+    meaning: 'the transfer function, the transform of $h$'
+    volume: F4
+  - latex: '\langle T, \varphi\rangle'
+    macro: '\langle T, \varphi\rangle'
+    meaning: 'the number that the distribution $T$ gives the test function $\varphi$'
+    volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'
     macro: '\sigma_\text{max}'
@@ -5269,4 +5580,37 @@ symbols:
   - latex: 't_\text{push}'
     macro: 't_\text{push}'
     meaning: 'the time of the push of a jump'
+    volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 8
+  - latex: 'c_0'
+    macro: 'c_0'
+    meaning: 'the constant term of a parabola in the logarithms'
+    volume: F1
+  - latex: 'l'
+    macro: 'l'
+    meaning: 'the length of a limb or of a tube'
+    volume: F1
+  - latex: 'r_k'
+    macro: 'r_k'
+    meaning: 'the radius of a tube of level k'
+    volume: F1
+  - latex: 'l_k'
+    macro: 'l_k'
+    meaning: 'the length of a tube of level k'
+    volume: F1
+  - latex: 'N_\mathrm{c}'
+    macro: 'N_\mathrm{c}'
+    meaning: 'the number of capillaries'
+    volume: F1
+  - latex: 't_\text{life}'
+    macro: 't_\text{life}'
+    meaning: 'the longest recorded life of an animal'
+    volume: F1
+  - latex: '\hat\alpha'
+    macro: '\hat\alpha'
+    meaning: 'the slope of a fitted line'
+    volume: F1
+  - latex: 'S_{XX}'
+    macro: 'S_{XX}'
+    meaning: 'the sum of the squares of the deviations of X from its mean'
     volume: F1
