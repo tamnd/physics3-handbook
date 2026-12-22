@@ -786,6 +786,9 @@ symbols:
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the standard deviation of the residuals of a fit
+      # Q1 chapter 2, Energy and momentum of light and fast particles
+      - scope: Q1/02-light-and-fast-particles
+        meaning: the slope of the fit of $\gamma - 1$ against $K$
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2033,6 +2036,18 @@ symbols:
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
     concept: unified-atomic-mass-unit
+    volume: Q1
+  - latex: '\sigma_t'
+    macro: '\sigma_t'
+    meaning: the standard uncertainty of a time of flight
+    volume: Q1
+  - latex: '\sigma_\gamma'
+    macro: '\sigma_\gamma'
+    meaning: the standard uncertainty of the Lorentz factor
+    volume: Q1
+  - latex: '\chi^2'
+    macro: '\chi^2'
+    meaning: the weighted sum of the squared residuals of a fit
     volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
