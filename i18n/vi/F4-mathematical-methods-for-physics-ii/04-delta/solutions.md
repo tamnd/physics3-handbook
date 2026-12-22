@@ -233,7 +233,7 @@ $$ \sum_n f(n) = \sum_m\tilde{f}(2\pi m) . $$
 :::
 
 ::: answer exr:dlt-kick-spring
-(a) \qty{0.60}{m/s}. (b) $h(t) = \Theta(t)\,\sin(20t)/10$ tính bằng mét trên newton giây, với $t$ tính bằng giây. (c) \qty{3.0}{cm}.
+(a) \qty{0.60}{m/s}. (b) $h(t) = \Theta(t)\,\sin(20t)/10$ tính bằng mét trên niutơn giây, với $t$ tính bằng giây. (c) \qty{3.0}{cm}.
 :::
 
 ::: solution exr:dlt-kick-spring
@@ -306,7 +306,7 @@ và $\gamma^2 + \omega_\mathrm{d}^2 = \omega_0^2$, chia cho $m\omega_\mathrm{d}$
 $$ \lvert\tilde{h}\rvert^2 \approx \frac{1}{4m^2\omega_0^2\left[(\omega_0 - \omega)^2 + \gamma^2\right]} , $$
 bằng nửa đỉnh khi $(\omega_0 - \omega)^2 = \gamma^2$.
 
-(c) Với $m = \qty{0.10}{kg}$, $\omega_0 = \qty{5529.2}{rad/s}$ và $Q = 50$, đỉnh là $50/(0{,}10\times 5529{,}2^2) = \qty{1.6355e-5}{m/N}$, tức \qty{16.35}{\mu m/N}. Toàn bề rộng theo tần số góc là $2\gamma$, nên theo hertz là $2\gamma/2\pi = \gamma/\pi = \qty{17.6}{Hz}$.
+(c) Với $m = \qty{0.10}{kg}$, $\omega_0 = \qty{5529.2}{rad/s}$ và $Q = 50$, đỉnh là $50/(0{,}10\times 5529{,}2^2) = \qty{1.6355e-5}{m/N}$, tức \qty{16.35}{\mu m/N}. Toàn bề rộng theo tần số góc là $2\gamma$, nên theo héc là $2\gamma/2\pi = \gamma/\pi = \qty{17.6}{Hz}$.
 
 (d) Lực điều hòa $F_0\cos\omega_0 t$ cho dao động dừng có biên độ $\lvert\tilde{h}(\omega_0)\rvert F_0 = \qty{16.35}{\mu m}$. Con số này gấp $Q = 50$ lần độ giãn $F_0/k = \qty{0.327}{\mu m}$ dưới lực không đổi cùng độ lớn.
 :::

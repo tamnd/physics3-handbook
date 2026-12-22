@@ -105,7 +105,7 @@ Biên độ của xích đu trong @exr:dlt-swing-kicks ngay sau mỗi cú hích 
 :::
 
 ::: exercise exr:dlt-transfer-peak {level=2 kind=computation}
-(a) Từ @eq:dlt-transfer, chứng tỏ $\lvert\tilde{h}(\omega_0)\rvert = Q/m\omega_0^2$. (b) Khi tắt dần yếu, chứng tỏ $\lvert\tilde{h}\rvert^2$ giảm còn nửa đỉnh tại $\omega \approx \omega_0 \pm \gamma$. (c) Tính đỉnh và toàn bề rộng tính bằng hertz cho mode của @ex:dlt-kick-ring. (d) Lực điều hòa biên độ \qty{1.0}{N} ở \qty{880}{Hz} kích thích mode này. Biên độ đạt tới bao nhiêu?
+(a) Từ @eq:dlt-transfer, chứng tỏ $\lvert\tilde{h}(\omega_0)\rvert = Q/m\omega_0^2$. (b) Khi tắt dần yếu, chứng tỏ $\lvert\tilde{h}\rvert^2$ giảm còn nửa đỉnh tại $\omega \approx \omega_0 \pm \gamma$. (c) Tính đỉnh và toàn bề rộng tính bằng héc cho mode của @ex:dlt-kick-ring. (d) Lực điều hòa biên độ \qty{1.0}{N} ở \qty{880}{Hz} kích thích mode này. Biên độ đạt tới bao nhiêu?
 :::
 
 ::: exercise exr:dlt-rc-pulse {level=2 kind=computation}
@@ -137,5 +137,5 @@ Các điện tích của @exr:dlt-quadrupole. (a) Ba điện tích $q$, $-2q$ v�
 ## Thực hành
 
 ::: exercise exr:dlt-glass-lab-q {level=2 kind=computation}
-Dùng kết quả của bài thực hành ở @sec:dlt-tap-lab, $Q_1 = 1100$ tại \qty{880.4}{Hz}. (a) Mode mạnh nhất ngân bao nhiêu chu kì trước khi biên độ giảm còn $1\,\%$? (b) Tìm toàn bề rộng vạch của nó tính bằng hertz, và độ dài bản ghi để biến đổi có bốn điểm trên bề rộng đó. (c) Rót nước vào ly làm mode này hạ xuống \qty{700}{Hz} với cùng $Q$. Thời gian tắt dần của nó bây giờ là bao nhiêu?
+Dùng kết quả của bài thực hành ở @sec:dlt-tap-lab, $Q_1 = 1100$ tại \qty{880.4}{Hz}. (a) Mode mạnh nhất ngân bao nhiêu chu kì trước khi biên độ giảm còn $1\,\%$? (b) Tìm toàn bề rộng vạch của nó tính bằng héc, và độ dài bản ghi để biến đổi có bốn điểm trên bề rộng đó. (c) Rót nước vào ly làm mode này hạ xuống \qty{700}{Hz} với cùng $Q$. Thời gian tắt dần của nó bây giờ là bao nhiêu?
 :::

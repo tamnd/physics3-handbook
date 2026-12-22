@@ -31,7 +31,7 @@ Một mode mô hình có $f_0 = \qty{880}{Hz}$, $Q = 50$ và khối lượng $m 
 :::
 
 ::: figure fig:dlt-kicked {fig=f4-04-kicked width=1}
-Dao động tử bị hích của @ex:dlt-kick-ring. (a) Vận tốc trong \qty{0.6}{ms} đầu, với các cú đẩy nửa hình sin có xung lượng \qty{0.010}{N s} kéo dài \qty{0.30}{ms} (nét đứt) và \qty{0.10}{ms} (chấm). Cú hích (màu nhấn) làm vận tốc nhảy ngay lên \qty{0.100}{m/s}. (b) Tiếng ngân $J\,h(t)$ tính bằng micromét trong \qty{50}{ms}, với biên độ đầu \qty{18.087}{\mu m} và đường bao $\pm\qty{18.087}{\mu m}\,e^{-\gamma t}$ (nét đứt).
+Dao động tử bị hích của @ex:dlt-kick-ring. (a) Vận tốc trong \qty{0.6}{ms} đầu, với các cú đẩy nửa hình sin có xung lượng \qty{0.010}{N s} kéo dài \qty{0.30}{ms} (nét đứt) và \qty{0.10}{ms} (chấm). Cú hích (màu nhấn) làm vận tốc nhảy ngay lên \qty{0.100}{m/s}. (b) Tiếng ngân $J\,h(t)$ tính bằng micrômét trong \qty{50}{ms}, với biên độ đầu \qty{18.087}{\mu m} và đường bao $\pm\qty{18.087}{\mu m}\,e^{-\gamma t}$ (nét đứt).
 :::
 
 Cú hích là mô hình của cú đẩy ngắn so với chu kì. Với cú gõ bằng đầu chì của @ex:dlt-click, hai tiếng ngân khác nhau chưa tới $1\,\%$ (@exr:dlt-half-sine-ring).
@@ -63,7 +63,7 @@ Sau cú đẩy, hai sóng tắt dần hợp thành một tiếng ngân. Biên đ
 :::
 
 ::: figure fig:dlt-square-push {fig=f4-04-square-push width=1}
-Đáp ứng với lực đẩy đều \qty{1.0}{N} lên mode của @ex:dlt-kick-ring, tính bằng micromét theo thời gian tính bằng mili giây. (a) Cú đẩy kéo dài nửa chu kì, \qty{0.568}{ms} (vùng tô): vật lệch ra tới \qty{0.644}{\mu m} và tiếp tục ngân với biên độ đó. (b) Cú đẩy kéo dài trọn một chu kì, \qty{1.136}{ms}: vật trở về đứng yên, và tiếng ngân còn lại là \qty{0.020}{\mu m}. Đường nét đứt là tâm $F_0/k = \qty{0.327}{\mu m}$ trong lúc lực tác dụng.
+Đáp ứng với lực đẩy đều \qty{1.0}{N} lên mode của @ex:dlt-kick-ring, tính bằng micrômét theo thời gian tính bằng mili giây. (a) Cú đẩy kéo dài nửa chu kì, \qty{0.568}{ms} (vùng tô): vật lệch ra tới \qty{0.644}{\mu m} và tiếp tục ngân với biên độ đó. (b) Cú đẩy kéo dài trọn một chu kì, \qty{1.136}{ms}: vật trở về đứng yên, và tiếng ngân còn lại là \qty{0.020}{\mu m}. Đường nét đứt là tâm $F_0/k = \qty{0.327}{\mu m}$ trong lúc lực tác dụng.
 :::
 
 ## Tiếng ngân và phổ
