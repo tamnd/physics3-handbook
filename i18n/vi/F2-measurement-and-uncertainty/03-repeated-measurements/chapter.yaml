@@ -1,0 +1,11 @@
+source: content/F2-measurement-and-uncertainty/03-repeated-measurements/chapter.yaml
+source_hash: "89d041a8"
+translator: agent
+reviewed_by: ""
+title: Các phép đo lặp lại
+budget: 22  # the draft build of phb v0.1.7 counts 22 pages; the figures stay
+concepts: [repeatability-condition, reproducibility-condition, experimental-standard-deviation, standard-error, type-a-evaluation]
+figures: [f2-03-opening, f2-03-conditions, f2-03-squares, f2-03-median, f2-03-s-spread, f2-03-root-n, f2-03-law-fails, f2-03-cavendish, f2-03-lab-setup, f2-03-lab-timings, f2-03-exr-desk]
+sims: []
+data: [cavendish-1798]
+sources: [jcgm2008gum, jcgm2012vim, tcvn2009vim, tcvn2013gum, cavendish1798, stigler1977, stigler1986, staacks2018, taylor1997, hughes2010]

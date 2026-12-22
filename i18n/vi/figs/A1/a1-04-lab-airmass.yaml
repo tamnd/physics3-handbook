@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-04-lab-airmass.py in Vietnamese.
+'altitude of the star': 'độ cao của sao'
+'$\Delta m_V\;(\mathrm{mag})$': '$\Delta m_V\;(\mathrm{cấp})$'
+'0.54 mag at 20°': '0,54 cấp ở 20°'
+'Polaris from Vietnam': 'sao Bắc Cực từ Việt Nam'
+'k = 0.20 mag per airmass': 'k = 0,20 cấp mỗi khối khí quyển'
+'k = 0.28 mag per airmass': 'k = 0,28 cấp mỗi khối khí quyển'
+'k = 0.40 mag per airmass': 'k = 0,40 cấp mỗi khối khí quyển'
+'A graph of how much fainter a star looks than at the zenith, in magnitudes, against its altitude from 5 to 90 degrees, for three values of the dimming per airmass: 0.20 magnitude per airmass (dashed), 0.28 (solid) and 0.40 (dotted). The three curves are near zero above 45 degrees and rise steeply toward the horizon; at 10 degrees they reach about 1.0, 1.3 and 1.9 magnitudes. A dot marks 0.54 magnitude at 20 degrees on the solid curve. A shaded band from 9 to 23 degrees marks the altitude of Polaris seen from Vietnam.': 'Đồ thị cho biết một ngôi sao trông mờ hơn so với ở thiên đỉnh bao nhiêu cấp sao, theo độ cao của nó từ 5 đến 90 độ, với ba giá trị của độ mờ đi trên một khối khí quyển: 0,20 cấp mỗi khối khí quyển (nét đứt), 0,28 (nét liền) và 0,40 (nét chấm). Cả ba đường gần bằng không ở trên 45 độ và tăng vọt về phía chân trời; ở 10 độ chúng đạt khoảng 1,0, 1,3 và 1,9 cấp. Một chấm đánh dấu 0,54 cấp ở 20 độ trên đường nét liền. Một dải tô màu từ 9 đến 23 độ đánh dấu độ cao của sao Bắc Cực nhìn từ Việt Nam.'

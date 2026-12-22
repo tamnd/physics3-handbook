@@ -1,0 +1,3 @@
+# The labels of figs/S14/s14-05-exr-lab-second.py in Vietnamese.
+'predicted': 'dự đoán'
+'A graph of the range R in centimetres, from 0 to 55, against the launch speed v in metres per second, from 0 to 1.2. A straight line marked predicted rises from the origin to about 51 cm at 1.2 m/s. Three dots with small error bars, at v = 0.59, 0.85 and 1.05 m/s and R = 28.5, 39.6 and 48.1 cm, all lie about 3 cm above the line.': 'Đồ thị của tầm xa R tính bằng xentimét, từ 0 đến 55, theo tốc độ phóng v tính bằng mét trên giây, từ 0 đến 1,2. Một đường thẳng ghi dự đoán đi lên từ gốc đến khoảng 51 cm ở 1,2 m/s. Ba chấm với các thanh sai số nhỏ, ở v = 0,59, 0,85 và 1,05 m/s và R = 28,5, 39,6 và 48,1 cm, đều nằm cao hơn đường thẳng khoảng 3 cm.'

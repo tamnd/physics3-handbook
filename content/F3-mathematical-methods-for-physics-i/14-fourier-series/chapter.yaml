@@ -1,0 +1,7 @@
+title: Fourier series
+budget: 28  # the plan; part 2 sets it by the draft build of phb
+concepts: [harmonic-amplitude, square-wave-series, gibbs-overshoot, harmonic-power]
+figures: [f3-14-opening, f3-14-predict, f3-14-two-sines, f3-14-timbre, f3-14-orthogonality, f3-14-even-odd, f3-14-square-products, f3-14-phasors, f3-14-three-waves, f3-14-decay, f3-14-gibbs, f3-14-filter, f3-14-power, f3-14-decibels, f3-14-co2-record, f3-14-co2-cycle, f3-14-exr-full-wave, f3-14-exr-pulse, f3-14-exr-shifted-square, f3-14-exr-parabola, f3-14-exr-clipped, f3-14-exr-phase]
+sims: []
+data: [mauna-loa-co2]
+sources: [boas2006, riley2006, fourier1822, wilbraham1848, gibbs1899, helmholtz1885, fletcher1998, chaigne2016, keeling1976, noaagml2026]

@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-04-normal-plot.py in Vietnamese.
+'(a)~Gaussian': '(a)~Gauss'
+'(b)~rectangular': '(b)~chữ nhật'
+'(c)~heavy tails': '(c)~đuôi dày'
+'Simulated data, in three panels. Each plots 50 readings of acceleration, from 9.74 m/s^2 to 9.87 m/s^2, against a quantile z from -2.5 to 2.5, with a straight rising line. (a) The points lie along the line. (b) The points at both ends lie closer to the middle than the line. (c) The points at both ends lie farther from the middle than the line: the lowest below it and the highest above it.': 'Số liệu mô phỏng, trong ba hình. Mỗi hình vẽ 50 số đọc gia tốc, từ 9,74 m/s^2 đến 9,87 m/s^2, theo một phân vị z từ -2,5 đến 2,5, với một đường thẳng đi lên. (a) Các điểm nằm dọc theo đường thẳng. (b) Các điểm ở cả hai đầu nằm gần phần giữa hơn đường thẳng. (c) Các điểm ở cả hai đầu nằm xa phần giữa hơn đường thẳng: điểm thấp nhất ở dưới đường thẳng và điểm cao nhất ở trên.'

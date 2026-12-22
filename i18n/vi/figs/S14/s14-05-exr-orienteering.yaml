@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-05-exr-orienteering.py in Vietnamese.
+'start': 'xuất phát'
+'finish': 'về đích'
+'N': 'B'
+'100 m': '100 m'
+'A map on squared paper. From a triangle marked start, an arrow goes 6 squares up to a circle marked 1, and is marked 600 m. From there an arrow goes 8 squares to the right to a circle marked 2, marked 800 m. From there an arrow goes 2 squares down to a double circle marked finish, marked 200 m. On the right are a north arrow marked N and a scale bar of one square marked 100 m.': 'Một bản đồ trên giấy kẻ ô. Từ một hình tam giác ghi xuất phát, một mũi tên đi 6 ô lên trên đến một vòng tròn ghi 1, và ghi 600 m. Từ đó một mũi tên đi 8 ô sang phải đến một vòng tròn ghi 2, ghi 800 m. Từ đó một mũi tên đi 2 ô xuống dưới đến một vòng tròn kép ghi về đích, ghi 200 m. Bên phải có một mũi tên chỉ hướng bắc ghi B và một thước tỉ lệ dài một ô ghi 100 m.'

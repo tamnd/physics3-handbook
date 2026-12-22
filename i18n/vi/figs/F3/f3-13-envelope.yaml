@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-13-envelope.py in Vietnamese.
+'$0.42$': '$0{,}42$'
+'$1.26$': '$1{,}26$'
+'$2.10$': '$2{,}10$'
+'A graph of the height of a car body in millimetres against the time from 0 to 2.4 seconds. It starts at about minus 103 at rest, rises through zero to a first peak of 40 at 0.42 seconds, dips to about minus 15, and rises to a second peak of 6 at 1.26 seconds, then settles near zero. Two dots mark the two peaks. Two dashed curves, mirror images, fall from about plus and minus 103 toward zero and touch the swing at its peaks and troughs.': 'Đồ thị độ cao của thân xe, tính bằng milimét, theo thời gian từ 0 đến 2,4 giây. Nó bắt đầu ở khoảng âm 103 khi đứng yên, đi lên qua không tới đỉnh thứ nhất 40 tại 0,42 giây, xuống tới khoảng âm 15, rồi lên tới đỉnh thứ hai 6 tại 1,26 giây, sau đó lắng xuống gần không. Hai chấm đánh dấu hai đỉnh. Hai đường cong nét đứt, đối xứng nhau, đi xuống từ khoảng cộng và trừ 103 về phía không và chạm dao động tại các đỉnh và các đáy của nó.'

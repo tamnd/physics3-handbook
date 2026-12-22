@@ -1,0 +1,30 @@
+{
+  "sources": [
+    "Bosch Sensortec, BMI160 data sheet, BST-BMI160-DS000-09, revision 1.0, November 2020, Tables 1, 12 and 13",
+    "STMicroelectronics, LSM6DSO datasheet, DS12140, revision 3, June 2024, Table 3, Table 44 and section 9"
+  ],
+  "file": "bmi160-noise.csv: the BMI160 accelerometer in the normal filter mode, range ±8 g, typical values",
+  "columns": {
+    "odr_Hz": "the output data rate, the number of samples a second",
+    "cutoff_xy_Hz": "the 3 dB cutoff frequency of the digital filter for the x and y axes (Table 12)",
+    "cutoff_z_Hz": "the same for the z axis",
+    "noise_xy_mg": "the RMS noise of the output for the x and y axes, in mg, 1 mg = 0.00980665 m/s^2 (Table 13)",
+    "noise_z_mg": "the same for the z axis"
+  },
+  "bmi160": {
+    "output_data_rate_Hz": "12.5 to 1600, in steps of a factor 2",
+    "output_data_rate_accuracy": "±1 percent, typical, normal mode, over the whole operating temperature range",
+    "noise_density_ug_per_rtHz": "180 typical, 300 maximum, normal mode, range ±8 g, 25 °C",
+    "rms_noise_mg": "1.8, filter setting 80 Hz, output data rate 200 Hz",
+    "zero_g_offset_mg": "±40, soldered on a board",
+    "internal_rate_Hz": "the accelerometer samples at 1600 Hz and filters down to the output data rate"
+  },
+  "lsm6dso": {
+    "output_data_rate_Hz": "1.6 (low power only), 12.5, 26, 52, 104, 208, 416, 833, 1666, 3332, 6664",
+    "noise_density_ug_per_rtHz": "70 at ±2 g, 75 at ±4 g, 80 at ±8 g, 110 at ±16 g, typical, high-performance mode, independent of the output data rate",
+    "rms_noise_mg": "1.8 at ±2 g, 2.0 at ±4 g, 2.4 at ±8 g, normal and low-power modes, bandwidth half the rate",
+    "timestamp_resolution_us": "25",
+    "internal_freq_fine": "the difference of the effective output data rate (and timestamp rate) from the typical, in steps of 0.15 percent, as an 8-bit number with a sign"
+  },
+  "rows": 8
+}

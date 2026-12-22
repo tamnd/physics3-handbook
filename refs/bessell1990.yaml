@@ -1,0 +1,11 @@
+key: bessell1990
+type: article
+authors: [M. S. Bessell]
+title: "UBVRI passbands"
+journal: Publications of the Astronomical Society of the Pacific
+volume: 102
+year: 1990
+pages: "1181-1199"
+doi: 10.1086/132749
+open: false
+note: The standard response curves of the U, B, V, R and I bands of the Johnson and Cousins systems, Table 2. A1 Chapter 4 draws them from the copy of the SVO Filter Profile Service, in the data set data/A1/passbands.

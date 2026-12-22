@@ -1,0 +1,11 @@
+key: stone2009
+type: book
+authors: [Michael Stone, Paul Goldbart]
+title: "Mathematics for Physics: A Guided Tour for Graduate Students"
+publisher: Cambridge University Press
+address: Cambridge
+year: 2009
+isbn: 978-0-521-85403-0
+doi: 10.1017/CBO9780511627040
+open: false
+note: A graduate guide to the mathematics of physics. Its chapters on complex analysis use analytic functions for two-dimensional flows and fields, and later chapters treat Green functions, special functions and the calculus of variations.

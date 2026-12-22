@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-11-cart-modes.py in Vietnamese.
+'mode 1': 'mode 1'
+'mode 2': 'mode 2'
+'(a)~the two shapes': '(a)~hai dạng mode'
+'(b)~start C': '(b)~cách thả C'
+'Two panels. (a) Two rows of two carts. In mode 1, at 1.01 hertz, equal arrows on both carts point to the right. In mode 2, at 1.74 hertz, the arrow on the left cart points right and the one on the right cart points left. (b) A graph of the shifts of the two carts in centimetres over 5 seconds after start C. The left cart, in ink, starts at 1 and the right cart, in the accent, at 0; each swings with a size that grows and shrinks, and neither repeats a single sine.': 'Hai ô. (a) Hai hàng, mỗi hàng hai xe. Ở mode 1, tần số 1,01 héc, hai mũi tên bằng nhau trên hai xe cùng chỉ sang phải. Ở mode 2, tần số 1,74 héc, mũi tên trên xe trái chỉ sang phải và mũi tên trên xe phải chỉ sang trái. (b) Đồ thị độ dời của hai xe, tính bằng xentimét, trong 5 giây sau cách thả C. Xe trái, màu mực, bắt đầu tại 1 và xe phải, màu nhấn, tại 0; mỗi xe dao động với biên độ lúc lớn lúc nhỏ, và không xe nào lặp lại một hàm sin duy nhất.'

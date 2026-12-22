@@ -1,0 +1,44 @@
+# F2, chapter 3, fig:rep-squares. The sum of squared deviations S(c) of five simulated timings, the first five of the
+# text: 1.76, 1.74, 1.75, 1.81 and 1.59 s, with the mean 1.73 s. The reader moves the trial value c; the squares on
+# the distances from c and the point on the parabola S(c) follow. S(c) = S(mean) + n (c - mean)^2 with
+# S(mean) = 0.0274 s^2 and n = 5 (eq:rep-squares), so S is smallest at c = mean. The still picture is
+# figs/F2/f2-03-squares.py.
+inputs:
+  - key: c
+    label:
+      en: "Trial value, <var>c</var> (s)"
+      vi: "Giá trị thử, <var>c</var> (s)"
+    min: 1.55
+    max: 1.95
+    step: 0.001
+    start: 1.85
+readout:
+  - key: S
+    label: "<var>S</var>(<var>c</var>)"
+    unit: "s<sup>2</sup>"
+    digits: 4
+  - key: Smin
+    label: "<var>S</var>(<var>q</var>̄)"
+    unit: "s<sup>2</sup>"
+    digits: 4
+  - key: extra
+    label: "<var>n</var>(<var>c</var> − <var>q</var>̄)<sup>2</sup>"
+    unit: "s<sup>2</sup>"
+    digits: 4
+say:
+  sum:
+    en: "S(c) = {S} s², which is S(q̄) = {Smin} s² plus n(c − q̄)² = {extra} s². It is smallest at c = q̄ = 1.73 s."
+    vi: "S(c) = {S} s², bằng S(q̄) = {Smin} s² cộng n(c − q̄)² = {extra} s². Nó nhỏ nhất tại c = q̄ = 1,73 s."
+checks:
+  # the start, c = 1.85 s: 0.0274 + 5 (0.12)^2 = 0.0994 s^2
+  - in: {}
+    out: {c: 1.85, S: 0.09940000000000007, Smin: 0.027399999999999987, extra: 0.07200000000000013, say: sum}
+  # at the mean the extra term is zero
+  - in: {c: 1.73}
+    out: {S: 0.027399999999999987, extra: 0}
+  # at the left end, c = 1.55 s: 0.0274 + 5 (0.18)^2 = 0.1894 s^2
+  - in: {c: 1.55}
+    out: {S: 0.18939999999999996, extra: 0.1619999999999999}
+  # at the right end, c = 1.95 s: 0.0274 + 5 (0.22)^2 = 0.2694 s^2
+  - in: {c: 1.95}
+    out: {S: 0.26939999999999986, extra: 0.24199999999999994}
