@@ -44,7 +44,7 @@ title: Solutions
 1. $(1/r^2)\,\mathrm{d}(r^2 \cdot 2r)/\mathrm{d}r = 6$, and $\nabla^2(x^2 + y^2 + z^2) = 2 + 2 + 2 = 6$.
 2. No: $\nabla^2 s^2 = (1/s)\,\mathrm{d}(2s^2)/\mathrm{d}s = 4$. The function $\ln s$ is harmonic at every point off the axis, but not on it, where it has no value.
 3. $T = A + B\ln s$.
-4. The Laplacian is zero at each point other than the origin, but each sphere round the origin holds the origin, where $1/r$ has no derivative. The flux counts the source there.
+4. The Laplacian is zero at each point other than the origin. But the origin, where $1/r$ has no derivative, is inside every one of these spheres, and the flux counts the source there.
 :::
 
 ::: answer chk:crv-earth-field
@@ -65,7 +65,7 @@ title: Solutions
 
 (b) $Q = \int_0^R (2\varepsilon_0E_0/r)\,4\pi r^2\,\mathrm{d}r = 4\pi\varepsilon_0E_0R^2 = \qty{1.113e-9}{C}$. The density grows without bound at the centre, but the shells there are small, and the integral is finite.
 
-(c) The flux out of the ball is $E_0 \times 4\pi R^2 = \qty{125.7}{V m}$, and $\varepsilon_0$ times it is \qty{1.113e-9}{C}, the same. The field has a source although its arrows do not grow, and the source is stronger near the centre, as $1/r$.
+(c) The flux out of the ball is $E_0 \times 4\pi R^2 = \qty{125.7}{V m}$, and $\varepsilon_0$ times it is \qty{1.113e-9}{C}, the same. So the field has a source, although its arrows do not grow, and the source is stronger near the centre, as $1/r$.
 :::
 
 ::: answer exr:crv-turntable-walk
@@ -77,7 +77,7 @@ title: Solutions
 
 (b) The floor must give $ma_r = \qty{-120}{N}$, \qty{120}{N} toward the centre, and $ma_\varphi = \qty{144}{N}$ across the line, in the direction of the turning.
 
-(c) $m\sqrt{a_r^2 + a_\varphi^2} = (\qty{60}{kg})(\qty{3.124}{m/s^2}) = \qty{187}{N}$. She feels pushed out and backward, against the turning, and her shoes must grip the floor to give the force.
+(c) $m\sqrt{a_r^2 + a_\varphi^2} = (\qty{60}{kg})(\qty{3.124}{m/s^2}) = \qty{187}{N}$. She feels pushed out and backward, against the turning. Her shoes must grip the floor, or the floor cannot give this force.
 :::
 
 ::: answer exr:crv-phi-hat
@@ -115,7 +115,7 @@ title: Solutions
 
 (b) $R^2\,\mathrm{d}\varphi\int_{29^\circ}^{30^\circ}\sin\theta\,\mathrm{d}\theta = R^2\,\mathrm{d}\varphi\,(\cos 29^\circ - \cos 30^\circ) = \qty{6088.4}{km^2}$. The element at the centre is good to 0.001 percent, because $\sin\theta$ is close to a straight line over one degree.
 
-(c) Between $0^\circ$ and $1^\circ$ N the same integral gives $R^2\,\mathrm{d}\varphi\,\sin 1^\circ = \qty{12364}{km^2}$. The ratio is $6088/12364 = 0.492$, close to $\cos 60.5^\circ$: a cell at $60^\circ$ N has about half the area of a cell at the equator, so a map of cells must weight each by its area.
+(c) Between $0^\circ$ and $1^\circ$ N the same integral gives $R^2\,\mathrm{d}\varphi\,\sin 1^\circ = \qty{12364}{km^2}$. The ratio is $6088/12364 = 0.492$, close to $\cos 60.5^\circ$. A cell at $60^\circ$ N has about half the area of a cell at the equator. For an average over the globe you must weight each cell by its area.
 :::
 
 ::: answer exr:crv-cyl-gradient
@@ -137,7 +137,7 @@ title: Solutions
 ::: solution exr:crv-dipole-harmonic
 (a) Write $c = m/(4\pi)$. The radial term of @eq:crv-laplacian-sph is $(1/r^2)\,\partial\bigl(r^2 \cdot (-2c\cos\theta/r^3)\bigr)/\partial r = (1/r^2)\,\partial(-2c\cos\theta/r)/\partial r = 2c\cos\theta/r^4$. The $\theta$ term is $\bigl(1/(r^2\sin\theta)\bigr)\,\partial\bigl(\sin\theta \cdot (-c\sin\theta/r^2)\bigr)/\partial\theta = -2c\sin\theta\cos\theta/(r^4\sin\theta) = -2c\cos\theta/r^4$. There is no $\varphi$ term, and the sum is zero.
 
-(b) Write $C = \mu_0m/(4\pi)$, so $B_r = 2C\cos\theta/r^3$ and $B_\theta = C\sin\theta/r^3$. The first term of @eq:crv-div-sph is $(1/r^2)\,\partial(2C\cos\theta/r)/\partial r = -2C\cos\theta/r^4$, and the second is $\bigl(1/(r\sin\theta)\bigr)\,\partial(C\sin^2\theta/r^3)/\partial\theta = 2C\cos\theta/r^4$. The sum is zero. The Cartesian route of @ex:dvc-dipole differentiates three parts with $r^5$ below the line; here each term takes one line.
+(b) Write $C = \mu_0m/(4\pi)$, so $B_r = 2C\cos\theta/r^3$ and $B_\theta = C\sin\theta/r^3$. The first term of @eq:crv-div-sph is $(1/r^2)\,\partial(2C\cos\theta/r)/\partial r = -2C\cos\theta/r^4$, and the second is $\bigl(1/(r\sin\theta)\bigr)\,\partial(C\sin^2\theta/r^3)/\partial\theta = 2C\cos\theta/r^4$. The sum is zero. The Cartesian route of @ex:dvc-dipole differentiates three parts with $r^5$ below the line. Here each term takes one line.
 :::
 
 ::: answer exr:crv-drain
@@ -151,7 +151,7 @@ title: Solutions
 
 (c) Round the circle, $v_\varphi = \Gamma/(2\pi s)$ along a path of length $2\pi s$, so the circulation is $\Gamma$, the same for every $s$.
 
-(d) The divergence and the curl are zero at each point with $s > 0$, yet each circle round the axis has the same inflow and the same circulation. The sink and the turning both sit on the axis, in the drain.
+(d) The divergence and the curl are zero at each point with $s > 0$, yet each circle round the axis has the same inflow and the same circulation. So the sink and the source of the turning both sit on the axis, in the drain.
 :::
 
 ::: answer exr:crv-earth-rotation
@@ -185,7 +185,7 @@ title: Solutions
 :::
 
 ::: solution exr:crv-coax-potential
-(a) With no charge between the conductors, $V$ is harmonic, and it depends only on $s$, so $V = A + B\ln s$. The conditions $V(b) = 0$ and $V(a) = V_0 = \qty{10}{V}$ give $V = V_0\ln(b/s)/\ln(b/a)$, with $\ln(b/a) = \ln 4 = 1.386$.
+(a) There is no charge between the conductors, so $V$ is harmonic. It depends only on $s$, so $V = A + B\ln s$. The conditions $V(b) = 0$ and $V(a) = V_0 = \qty{10}{V}$ give $V = V_0\ln(b/s)/\ln(b/a)$, with $\ln(b/a) = \ln 4 = 1.386$.
 
 (b) $E = -\mathrm{d}V/\mathrm{d}s = V_0/\bigl(s\ln(b/a)\bigr)$, pointing out. At $s = a$ it is $(\qty{10}{V})/\bigl((\qty{0.50e-3}{m})(1.386)\bigr) = \qty{14427}{V/m}$, and at $s = b$ it is four times smaller, \qty{3607}{V/m}.
 
@@ -231,7 +231,7 @@ In the sum the mixed terms cancel and $\sin^2\varphi + \cos^2\varphi = 1$, so $\
 
 (b) The term of degree 4 falls as $(a/r)^6 = 0.681786$ and the dipole as $(a/r)^3 = 0.825704$, so their ratio falls by $(a/r)^3 = 0.8257$: the term is 17 percent smaller against the dipole than at the ground. The station sees a field closer to a dipole.
 
-(c) At the top of the core $a/r = 1.830805$ and $(a/r)^3 = 6.13657$, so the field of the dipole on its equator is $\qty{29.704}{\mu T} \times 6.13657 = \qty{182.3}{\mu T}$. The term of degree 12 falls as $(a/r)^{14}$, so against the dipole it grows by $(a/r)^{11} = 774.6$. The terms of high degree, small at the ground, grow fast against the dipole on the way down, so the field at the core is far more patchy than at the ground. This takes the field down to the core as the gradient of the same potential, which holds if the mantle carries no currents and no magnetised rock, close to true for the main field.
+(c) At the top of the core $a/r = 1.830805$ and $(a/r)^3 = 6.13657$, so the field of the dipole on its equator is $\qty{29.704}{\mu T} \times 6.13657 = \qty{182.3}{\mu T}$. The term of degree 12 falls as $(a/r)^{14}$, so against the dipole it grows by $(a/r)^{11} = 774.6$. The terms of high degree are small at the ground, but they grow fast against the dipole on the way down. So the field at the core is far more patchy than at the ground. We have used the same potential all the way down to the core. That is right if the mantle carries no currents and no magnetised rock, which is close to true for the main field.
 :::
 
 ::: answer exr:crv-dip-go
@@ -245,7 +245,7 @@ The three terms of degree 1 are $(a^3/r^2)\,\mathbf{g}\cdot\hat{\mathbf{r}}$ wit
 ::: solution exr:crv-dip-go
 (a) At the start of 2027, $g_1^0 = -29351.8 + 2 \times 12.0 = \qty{-29327.8}{nT}$, $g_1^1 = -1410.8 + 2 \times 9.7 = \qty{-1391.4}{nT}$ and $h_1^1 = 4545.4 - 2 \times 21.5 = \qty{4502.4}{nT}$. Then $B_0 = |\mathbf{g}| = \qty{29704.0}{nT}$, and $-\mathbf{g}/B_0 = (0.04684, -0.15158, 0.98734)$ gives $\lambda_\mathrm{p} = 80.87^\circ$ and $\varphi_\mathrm{p} = -72.83^\circ$. With $\sin\lambda_\mathrm{m} = 0$, @eq:crv-magnetic-latitude gives $\tan\lambda = -\cos(\varphi - \varphi_\mathrm{p})\cot\lambda_\mathrm{p}$. It is largest where $\cos(\varphi - \varphi_\mathrm{p}) = -1$, at $\varphi = \varphi_\mathrm{p} + 180^\circ = 107.17^\circ$ E, with $\tan\lambda = \cot\lambda_\mathrm{p}$, so $\lambda = 90^\circ - \lambda_\mathrm{p} = 9.13^\circ$ N. The program loops over the 36 latitudes from $-87.5^\circ$ to $87.5^\circ$ and the 72 longitudes from $-177.5^\circ$ to $177.5^\circ$, and computes $\lambda_\mathrm{m}$ and then $I$ at each.
 
-(b) The two differ most at $2.5^\circ$ S, $17.5^\circ$ W, in the Atlantic west of Africa, where the model gives $-34.00^\circ$ and the rule $5.39^\circ$. There the dip equator bends north to about $12^\circ$ N, while the equator of the dipole lies near $5^\circ$ S, so the point lies between the two lines. The whole model uses the ellipsoid and the rule a sphere, which adds up to about $0.4^\circ$ to each difference, as at Hanoi in @ex:crv-field-hanoi; it does not change the cell.
+(b) The two differ most at $2.5^\circ$ S, $17.5^\circ$ W, in the Atlantic west of Africa, where the model gives $-34.00^\circ$ and the rule $5.39^\circ$. There the dip equator bends north to about $12^\circ$ N, while the equator of the dipole lies near $5^\circ$ S, so the point lies between the two lines. The whole model uses the ellipsoid and the rule a sphere. This adds up to about $0.4^\circ$ to each difference, as at Hanoi in @ex:crv-field-hanoi, but it does not change the cell.
 
 (c) The rule gets the sign wrong in 65 of the 2592 cells, 3.9 percent of the globe by area, all of them between the two lines of @fig:crv-dip-map. It is off by more than $10^\circ$ on 21.5 percent. (d) The line $I = 0$ of the rule is the smooth dashed wave of the map, and that of the model wanders about it, by about $17^\circ$ over West Africa.
 :::
@@ -261,7 +261,7 @@ The three terms of degree 1 are $(a^3/r^2)\,\mathbf{g}\cdot\hat{\mathbf{r}}$ wit
 
 (c) Each part is half the difference of two means, so $\sigma_H = \sigma_Z = \sqrt{0.2^2 + 0.2^2}/2 = \qty{0.14}{\mu T}$, and with $F = \qty{49.14}{\mu T}$ the formula of the lab gives $\sigma_I = \sigma_H/F = 0.0029$, that is $0.165^\circ$. The differences from the model are \qty{-0.05}{\mu T} in $H$, \qty{0.02}{\mu T} in $Z$ and $0.07^\circ$ in $I$, all less than half the error. The spot agrees with the model.
 
-(d) In A only, the phone reads $H + o_y = \qty{23.1}{\mu T}$ along $y$ and $-Z + o_z = \qty{-42.3}{\mu T}$ along $z$. Taken as $H$ and $Z$, these give $\arctan(42.3/23.1) = 61.36^\circ$, $5.3^\circ$ too low: the offset adds \qty{3.6}{\mu T} to $H$ and takes \qty{2.8}{\mu T} off $Z$. An app trusts the calibration of the phone to remove the offset; turning the phone removes what the calibration leaves.
+(d) In A only, the phone reads $H + o_y = \qty{23.1}{\mu T}$ along $y$ and $-Z + o_z = \qty{-42.3}{\mu T}$ along $z$. Taken as $H$ and $Z$, these give $\arctan(42.3/23.1) = 61.36^\circ$, $5.3^\circ$ too low: the offset adds \qty{3.6}{\mu T} to $H$ and takes \qty{2.8}{\mu T} off $Z$. An app trusts the calibration of the phone to remove the offset. Turning the phone removes what the calibration leaves.
 :::
 
 ::: answer exr:crv-lab-iron

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/notes.md
-source_hash: "7a566377"
+source_hash: "046df6e9"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,12 +9,12 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Lagrange và Gauss đã biến các tích phân thể tích thành các tích phân mặt trong những trường hợp riêng, Gauss vào năm 1813 cho lực hút của một ellipsoid. Mikhail Ostrogradsky chứng minh định lí divergence ở dạng tổng quát vào năm 1826 [@katz1979], và George Green dùng nó trong tiểu luận năm 1828 của ông về điện và từ [@green1828]. William Thomson, sau này là Lord Kelvin, viết định lí mà ta gọi là định lí Stokes trong một lá thư gửi George Gabriel Stokes vào tháng 7 năm 1850. Stokes đưa nó vào kì thi Giải thưởng Smith ở Cambridge năm 1854, và tên ông gắn liền với nó từ đó [@katz1979]. Maxwell đã dự kì thi đó. Sau này ông thêm vào định luật Ampère số hạng của điện trường biến thiên mà @exr:ith-capacitor tìm ra, số hạng làm các định luật phù hợp với phương trình liên tục [@maxwell1865]. Các từ divergence và rôta (curl) đến từ Maxwell và Clifford, các kí hiệu $\nabla\cdot$ và $\nabla\times$ từ Gibbs, và kí hiệu $\nabla$ từ Hamilton [@crowe1967]. Chưa tìm thấy từ tích nào. Một vòng siêu dẫn đã ghi được một sự kiện ứng viên vào năm 1982 [@cabrera1982], và chưa có sự kiện nào sau đó được xác nhận (@sec:bsv-differential).
+Lagrange và Gauss đã biến các tích phân thể tích thành các tích phân mặt trong những trường hợp riêng, Gauss vào năm 1813 cho lực hút của một ellipsoid. Mikhail Ostrogradsky chứng minh định lí divergence ở dạng tổng quát vào năm 1826 [@katz1979], và George Green dùng nó trong tiểu luận năm 1828 của ông về điện và từ [@green1828]. William Thomson, sau này là Lord Kelvin, viết định lí mà ta gọi là định lí Stokes trong một lá thư gửi George Gabriel Stokes vào tháng 7 năm 1850. Stokes đưa định lí này vào đề thi Giải thưởng Smith ở Cambridge năm 1854, và từ đó nó mang tên ông [@katz1979]. Maxwell đã dự kì thi đó. Sau này ông thêm vào định luật Ampère số hạng của điện trường biến thiên, như trong @exr:ith-capacitor, và nhờ đó các định luật phù hợp với phương trình liên tục [@maxwell1865]. Các từ divergence và rôta (curl) là của Maxwell và Clifford, các kí hiệu $\nabla\cdot$ và $\nabla\times$ là của Gibbs, và kí hiệu $\nabla$ là của Hamilton [@crowe1967]. Chưa tìm thấy từ tích nào. Năm 1982, một vòng siêu dẫn đã ghi được một tín hiệu có thể là của đơn cực từ [@cabrera1982], và từ đó đến nay chưa có tín hiệu nào được xác nhận (@sec:bsv-differential).
 :::
 
 ## Đi tiếp về đâu
 
-Chương 9 viết divergence và rôta trong các tọa độ trụ và cầu, từ thông lượng ra khỏi một hộp cong và lưu số quanh một vòng cong, như trong @sec:ith-gauss-theorem và @sec:ith-stokes-theorem. Chương đó cũng chứng tỏ rằng $\nabla^2(1/r) = 0$ ở xa gốc, là trường $\mathbf{r}/r^3$ ở một dạng khác. E1 dùng định luật Gauss, Ampère và Faraday ở cả hai dạng; Chương 12 của E1 thêm dòng điện dịch và viết bốn định luật cùng nhau.
+Chương 9 viết divergence và rôta trong các tọa độ trụ và cầu, từ thông lượng ra khỏi một hộp cong và lưu số quanh một vòng cong, như trong @sec:ith-gauss-theorem và @sec:ith-stokes-theorem. Chương đó cũng chứng tỏ rằng $\nabla^2(1/r) = 0$ ngoài gốc tọa độ, tức là trường $\mathbf{r}/r^3$ ở một dạng khác. E1 dùng định luật Gauss, Ampère và Faraday ở cả hai dạng; Chương 12 của E1 thêm dòng điện dịch và viết bốn định luật cùng nhau.
 
 ## Chứng minh và Lean
 
@@ -24,7 +24,7 @@ Kế hoạch của tập này nêu ba mục tiêu Lean cho chương. Mục tiêu
 
 ## Một định lí đúng trên một lưới
 
-Lập luận về các hộp nhỏ là chính xác với một tổng trên một lưới. Các mặt bên trong triệt tiêu theo từng cặp, nên thông lượng của các ô cộng lại bằng thông lượng ra khỏi các mặt ngoài đến chữ số cuối cùng. Gói Go `examples/F3/cubeflux` cho thấy điều đó trên một hình lập phương, và các phép thử của gói kiểm tra nó. Chỉ bước đi từ thông lượng của một ô đến divergence nhân với thể tích của ô là một phép gần đúng, với sai số giảm theo bình phương của bước lưới. Các chương trình thể tích hữu hạn cho chất lưu và trường giữ các thông lượng qua các mặt vì lí do này: lượng rời khỏi một ô đi vào ô kế bên, nên khối lượng và điện tích được bảo toàn chính xác trên mọi lưới.
+Lập luận về các hộp nhỏ là chính xác với một tổng trên một lưới. Các mặt bên trong triệt tiêu theo từng cặp, nên thông lượng của các ô cộng lại bằng thông lượng ra khỏi các mặt ngoài đến chữ số cuối cùng. Gói Go `examples/F3/cubeflux` cho thấy điều đó trên một hình lập phương, và các phép thử của gói kiểm tra nó. Chỉ bước đi từ thông lượng của một ô đến divergence nhân với thể tích của ô là một phép gần đúng, với sai số giảm theo bình phương của bước lưới. Vì lí do này, nhiều chương trình tính chất lưu và trường làm việc với thông lượng qua các mặt của những thể tích hữu hạn. Lượng rời khỏi một ô sẽ đi vào ô kế bên, nên khối lượng và điện tích được bảo toàn chính xác trên mọi lưới.
 
 ## Các sách khác
 

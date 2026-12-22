@@ -2,7 +2,7 @@
 title: "Lab: two routes up a hill"
 ---
 
-@sec:lsi-conservative says that the work of gravity on a walk depends only on the two ends, and @fig:lsi-opening shows it for a model hill. This lab tests it on a real hill with the barometer of a phone. You go up once by the steps and once by a long path, and you find the height of the top from each climb. If gravity has a potential, the two heights agree within the noise, and so do the two works of gravity. @fig:lsi-lab-setup shows the plan.
+A hill has one height, whichever way you climb it. This is easy to say, and here you test it with the barometer of a phone. You go up once by the steps and once by a long path, and you add up the rises between the stops on each climb. Near the ground the force of gravity on you is the same all over the hill, so equal rises mean equal work of gravity. This is what @sec:lsi-conservative says, and @fig:lsi-opening shows it for a model hill. @fig:lsi-lab-setup shows the plan.
 
 ::: figure fig:lsi-lab-setup {fig=f3-07-lab-setup width=1}
 The plan of the lab. (a) A hill in a park seen from above, with the foot A and the top B, about \qty{24}{m} higher. The steps (ink) go nearly straight up, \qty{62}{m} long, with the marks S1, S2 and S3 every \qty{15.5}{m}. The path (accent) winds round the hill, \qty{360}{m} long, with the marks P1 to P4 every \qty{72}{m}. (b) The stops in the order of time: up by the steps, down, up by the path and down, with three stops at A.
@@ -22,10 +22,10 @@ The plan of the lab. (a) A hill in a park seen from above, with the foot A and t
 5. Climb the path, with a stop of \qty{30}{s} at each mark and at B. Go down the path to A and take a last reading there. Stop the record, and note the temperature of the air.
 6. For each stop, take the mean of the pressure over the middle \qty{20}{s}.
 
-The wind on the phone and the change of the weather move the reading by about \qty{1}{Pa}, which is a height of about \qty{9}{cm}. At each stop, keep the phone out of the wind with your body. The three readings at A measure the change of the weather, and the analysis takes it away.
+The wind on the phone and the change of the weather move the reading by about \qty{1}{Pa}, which is a height of about \qty{9}{cm}. At each stop, keep the phone out of the wind with your body. With the three readings at A you measure the change of the weather, and in the analysis you take it away.
 
 ::: safety
-Walk, do not run, and keep one hand free on the steps. Do not read the screen while you walk: stop first. Keep off the steps when they are wet, and go with a friend if the place is quiet.
+Walk, do not run, and keep one hand free on the steps. Stop before you read the screen. Keep off the steps when they are wet, and go with a friend if the place is quiet.
 :::
 :::
 
@@ -68,4 +68,4 @@ Simulated readings of @lab:lsi-two-routes. (a) The pressure against the time, as
 
 *The total climb.* The path goes down by \qty{1.2}{m} between P2 and P3. The rises between the stops on the path add up to \qty{25.2}{m}, and the falls add up to \qty{1.2}{m}. The work of gravity uses only their difference, the net rise of \qty{24.0}{m}, as in @ex:lsi-track-work.
 
-*What the lab shows.* The gravity near the ground is a field with the potential energy $mgh$, as @sec:lsi-conservative says. The two routes differ by a factor of six in length, and their works of gravity agree to 0.3 percent, within the noise. Your legs do more work than this on the long path, because each step loses some energy in the muscles, and that work depends on the route. @exr:lsi-lab-heights asks you to do the analysis, @exr:lsi-lab-noise asks how small a difference the lab can see, and @exr:lsi-lab-drag adds the drag of the air.
+*What the lab shows.* The gravity near the ground is a field with the potential energy $mgh$, as @sec:lsi-conservative says. The two routes differ by a factor of six in length, and their works of gravity agree to 0.3 percent, within the noise. The lab does not measure the force: it takes $mg$ as constant and tests the sum of the rises. Your body spends more energy than this on the long path, because each step loses some in the muscles, and that part does depend on the route. @exr:lsi-lab-heights asks you to do the analysis, @exr:lsi-lab-noise asks how small a difference the lab can see, and @exr:lsi-lab-drag adds the drag of the air.
