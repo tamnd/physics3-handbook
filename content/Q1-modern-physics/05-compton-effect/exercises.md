@@ -2,7 +2,7 @@
 title: Exercises
 ---
 
-Level 1 exercises use one idea of a section, level 2 exercises join two or three, and level 3 exercises need a plan of your own. The solutions are at the end of the chapter.
+Level 1 exercises use one idea of a section, and level 2 exercises join two or three. Level 3 exercises need a plan of your own. The solutions are at the end of the chapter.
 
 ## X-rays: how to make them and their spectrum
 
@@ -21,7 +21,7 @@ Use the file `duane-hunt1915/extract/duane-hunt.csv`, with the spacing $d = \qty
 ## Bragg's law
 
 ::: exercise exr:xry-kcl (Potassium chloride) {level=1 kind=computation}
-Potassium chloride has the structure of rock salt, the density $\qty{1.984}{g/cm^3}$ and the molar mass $\qty{74.55}{g/mol}$. Find the side $a$ of its cubic cell, the spacing $d$ of the planes parallel to a face, and the glancing angle of the first-order reflection of copper K-alpha, $\qty{154.2}{pm}$.
+Potassium chloride has the structure of rock salt, the density $\qty{1.984}{g/cm^3}$ and the molar mass $\qty{74.55}{g/mol}$. Find the side $a$ of its cubic cell and the spacing $d$ of the planes parallel to a face. Then find the glancing angle of the first-order reflection of copper K-alpha, $\qty{154.2}{pm}$.
 :::
 
 ::: exercise exr:xry-separate (Separate the two K-alpha lines) {level=2 kind=computation}
