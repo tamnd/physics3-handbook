@@ -18,7 +18,7 @@ YM = 1.75                        # the small mirror
 def nichols_hull(c):
     # the vessel
     c.rounded_rect(0.4, 0.2, 3.2, 2.9, 0.35, color="muted", width=style.VECTOR, fill="#F3F8FC")
-    c.text((3.2, 0.25), "glass vessel", pos="below left", size="footnotesize", color="muted")
+    c.text((3.25, 0.35), "glass vessel", pos="right", size="footnotesize", color="muted")
     # the fibre, the bar and the vanes
     c.segment((XF, 2.9), (XF, YB), color="ink", width=0.4)
     c.text((XF + 0.05, 2.55), "fibre", pos="right", size="footnotesize")
