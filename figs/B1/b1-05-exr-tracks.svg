@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.5pt" height="83.95pt" viewBox="0 0 320.5 83.95">
 <!-- figure b1-05-exr-tracks from figs/B1/b1-05-exr-tracks.py, function exr_tracks; fig:bik-exr-tracks -->
-<metadata id="m3-figure">{"name": "b1-05-exr-tracks", "source": "figs/B1/b1-05-exr-tracks.py", "function": "exr_tracks", "labels": ["fig:bik-exr-tracks"], "sha256": "ce321cb1eeca599536492b55e254a05d36378d38b0096395e235d0694629bec0", "alt": "Two solid curves, labelled A and B, on a square grid seen from above. Curve A is smooth and winds gently; curve B winds around it, swings farther to each side and crosses it several times. Two points on A, P on the left and Q on the right, each have a dashed straight line that touches A there and runs on to both sides."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-exr-tracks", "source": "figs/B1/b1-05-exr-tracks.py", "function": "exr_tracks", "labels": ["fig:bik-exr-tracks"], "sha256": "edfb3d34cec678750c023e334d3a50ec63ad65340cd2f8855c5d935db27a7b5f", "alt": "Two solid curves, labelled A and B, on a square grid seen from above. Curve A is smooth and winds gently; curve B winds around it, swings farther to each side and crosses it several times. Two points on A, P on the left and Q on the right, each have a dashed straight line that touches A there and runs on to both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

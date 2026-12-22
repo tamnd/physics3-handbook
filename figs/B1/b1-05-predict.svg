@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.93pt" height="169.55pt" viewBox="0 0 266.93 169.55">
 <!-- figure b1-05-predict from figs/B1/b1-05-predict.py, function predict; fig:bik-predict -->
-<metadata id="m3-figure">{"name": "b1-05-predict", "source": "figs/B1/b1-05-predict.py", "function": "predict", "labels": ["fig:bik-predict"], "sha256": "0e93e33164bb3dd6b6d737b9c1646d8611a506faee50eed691e79730c50e549f", "alt": "Two frames. a: a bicycle and its rider seen from behind on a hatched ground, leaning a little to the left; the angle between the bicycle and a dashed vertical line is marked 5 degrees. b: a road seen from above, going straight up the page and then bending to the left, with a dashed line along its middle and a bicycle on the straight part going up."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-predict", "source": "figs/B1/b1-05-predict.py", "function": "predict", "labels": ["fig:bik-predict"], "sha256": "152ee366cd61aa68627cb91eaeea747ab5604f1acdabf6e476898cd35aeef048", "alt": "Two frames. a: a bicycle and its rider seen from behind on a hatched ground, leaning a little to the left; the angle between the bicycle and a dashed vertical line is marked 5 degrees. b: a road seen from above, going straight up the page and then bending to the left, with a dashed line along its middle and a bicycle on the straight part going up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
