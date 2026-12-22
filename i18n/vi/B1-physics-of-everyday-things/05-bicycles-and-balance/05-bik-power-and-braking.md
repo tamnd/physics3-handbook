@@ -1,7 +1,7 @@
 ---
 title: Công suất và phanh
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/05-bik-power-and-braking.md
-source_hash: "27889d57"
+source_hash: "b4084a38"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,13 +29,13 @@ Tìm công suất để đạp xe đạp mô hình ở $\qty{25}{km/h}$ trên đ
 
 *Ước lượng.* $\qty{25}{km/h}$ vào khoảng $\qty{7}{m/s}$. Lực cản không khí vào khoảng $0{,}24 \times 49 \approx \qty{12}{N}$, cộng lực cản lăn thì lực vào khoảng $\qty{16}{N}$. Nhân với $\qty{7}{m/s}$, ta được khoảng $\qty{110}{W}$.
 
-*Lời giải.* $v = \qty{25}{km/h} = \qty{6.944}{m/s}$, nên $v^2 = \qty{48.23}{m^2/s^2}$. Lực cản không khí là
-$$ F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{48.23}{m^2/s^2} = \qty{11.58}{N} . $$
+*Lời giải.* $v = \qty{25}{km/h} = \qty{6.944}{m/s}$, nên $v^2 = \qty{48.22}{m^2/s^2}$. Lực cản không khí là
+$$ F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{48.22}{m^2/s^2} = \qty{11.57}{N} . $$
 Với lực cản lăn $\qty{3.92}{N}$, @eq:bik-power cho
-$$ P = (\qty{3.92}{N} + \qty{11.58}{N}) \times \qty{6.944}{m/s} = \qty{107.6}{W} . $$
+$$ P = (\qty{3.92}{N} + \qty{11.57}{N}) \times \qty{6.944}{m/s} = \qty{107.6}{W} . $$
 Theo @eq:bdy-efficiency, công suất thức ăn là $\qty{107.6}{W}/0{,}24 = \qty{448}{W}$.
 
-*Kiểm tra.* Lực cản không khí lấy $11{,}58/15{,}50 = 0{,}75$ công suất. Điều này khớp với @fig:bik-power, nơi phần cản không khí lớn hơn khi trên $\qty{15}{km/h}$. Công suất thức ăn gấp khoảng bốn lần công suất ở bàn đạp, như với người đi xe của @sec:bdy-efficiency.
+*Kiểm tra.* Lực cản không khí lấy $11{,}57/15{,}49 = 0{,}75$ công suất. Điều này khớp với @fig:bik-power, nơi phần cản không khí lớn hơn khi trên $\qty{15}{km/h}$. Công suất thức ăn gấp khoảng bốn lần công suất ở bàn đạp, như với người đi xe của @sec:bdy-efficiency.
 :::
 
 Giờ quay lại câu hỏi mở đầu. Từ $\qty{20}{km/h}$ lên $\qty{30}{km/h}$, tốc độ tăng thêm một nửa, nhưng @eq:bik-power cho $\qty{63.0}{W}$ và $\qty{171.6}{W}$. Công suất tăng 2,7 lần, vì phần cản không khí tăng theo $v^3$. Với $\qty{100}{W}$, người đi xe mô hình đạt $\qty{24.3}{km/h}$, còn với $\qty{200}{W}$ thì đạt $\qty{31.8}{km/h}$. Vậy gấp đôi công suất chỉ cho thêm 31 phần trăm tốc độ. Đó là lý do người đua xe cúi rạp: giảm $C_\mathrm{D}A$ có ích hơn đạp mạnh hơn.
@@ -62,7 +62,7 @@ Người đi xe và xe đạp đua có khối tâm cao $h = \qty{1.1}{m}$ và c�
 *Lời giải.* Theo @eq:bik-brake-limit,
 $$ a_\mathrm{max} = \const{g} \times \frac{\qty{0.6}{m}}{\qty{1.1}{m}} = \qty{5.35}{m/s^2} . $$
 Từ $v = \qty{6.944}{m/s}$ với độ giảm tốc này, xe dừng sau $v/a_\mathrm{max} = \qty{1.30}{s}$, và quãng đường là
-$$ s = \frac{v^2}{2a_\mathrm{max}} = \frac{\qty{48.23}{m^2/s^2}}{2 \times \qty{5.35}{m/s^2}} = \qty{4.51}{m} . $$
+$$ s = \frac{v^2}{2a_\mathrm{max}} = \frac{\qty{48.22}{m^2/s^2}}{2 \times \qty{5.35}{m/s^2}} = \qty{4.51}{m} . $$
 Lốp phải tạo ma sát $ma_\mathrm{max}$, đòi hỏi $\mu_s \ge b/h = 0{,}545$. Đường khô có $0{,}8$, nên lốp bám được, và bánh sau nhấc lên trước.
 
 *Kiểm tra.* Khi đứng yên, bánh sau mang $b/w = 0{,}6$ trọng lượng, nên bánh trước mang $0{,}4$, như ở @sec:bik-steering-geometry. Tại $a_\mathrm{max}$, bánh trước mang toàn bộ trọng lượng. Trên đường ướt có $\mu_s = 0{,}45$, lốp trước trượt trước, ở $0{,}45\,\const{g} = \qty{4.41}{m/s^2}$.

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về xe đạp
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/07-bik-misconceptions.md
-source_hash: "345c1ac7"
+source_hash: "ef7f08d3"
 translator: agent
 reviewed_by: ""
 ---

@@ -8,7 +8,7 @@ Push a bicycle along with no rider, let go, and it can roll on for many metres b
 
 Steering into a lean helps only at the right speed. At a walking pace the steer that holds a lean, $\const{g}w\phi/v^2$, is large (@sec:bik-balance-by-steering). The small self-steer cannot bring the contacts back in time, and the bicycle falls. At a higher speed the same steer moves the contacts fast, and the lean dies out. Too much speed brings a new problem: the bicycle steers too little, too late, and it falls over slowly.
 
-A bicycle is **self-stable** at a speed when, with no rider and no control, a small lean or steer dies out by itself. A bicycle that is self-stable at a speed comes back upright after a small sideways push. The rider then needs to do nothing to stay up. The range of speeds depends on the design.
+A bicycle has **self-stability** at a speed when, with no rider and no control, a small lean or steer dies out by itself. A bicycle that is self-stable at a speed comes back upright after a small sideways push. The rider then needs to do nothing to stay up. The range of speeds depends on the design.
 
 ## The benchmark bicycle
 
@@ -44,14 +44,14 @@ This has a solution $\mathbf{q}_0 \ne \mathbf{0}$ only when the determinant of t
 The real parts of the eigenvalues of the benchmark bicycle against the speed, from @eq:bik-eigen. Where two eigenvalues form a complex pair, one curve, the weave, shows their common real part. The weave curve crosses zero at $v_\mathrm{w} = \qty{4.29}{m/s}$, and the capsize curve at $v_\mathrm{c} = \qty{6.02}{m/s}$. Between them, in the shaded range, all the real parts are negative, and the bicycle is self-stable. In the moving figure you set the speed, and the motion after a push and the eigenvalues at that speed are shown.
 :::
 
-At $\qty{0.684}{m/s}$ the two growing rates join into a complex pair, the **weave** [@meijaard2007]. In the weave the bicycle swings from side to side, and the steer swings with the lean. Below $v_\mathrm{w} = \qty{4.29}{m/s}$ the swing grows. Above it the swing dies out [@meijaard2007]. A third eigenvalue, the **capsize**, is real. It is negative up to $v_\mathrm{c} = \qty{6.02}{m/s}$, and above $v_\mathrm{c}$ it is small and positive. The fourth, the castering, is large and negative at all speeds. It is the front wheel lining up with its motion, as the wheel of a shopping trolley does.
+At $\qty{0.684}{m/s}$ the two growing rates join into a complex pair, the *weave* [@meijaard2007]. In the weave the bicycle swings from side to side, and the steer swings with the lean. Below $v_\mathrm{w} = \qty{4.29}{m/s}$ the swing grows. Above it the swing dies out [@meijaard2007]. A third eigenvalue, the *capsize*, is real. It is negative up to $v_\mathrm{c} = \qty{6.02}{m/s}$, and above $v_\mathrm{c}$ it is small and positive. The fourth, the castering, is large and negative at all speeds. It is the front wheel lining up with its motion, as the wheel of a shopping trolley does.
 
 So the benchmark bicycle is self-stable from $\qty{4.29}{m/s}$ to $\qty{6.02}{m/s}$, or from $\qty{15.5}{km/h}$ to $\qty{21.7}{km/h}$. Above $v_\mathrm{c}$ the bicycle falls over in a slow spiral. At $\qty{7}{m/s}$ the capsize eigenvalue is $\qty{0.103}{s^{-1}}$, so the lean grows by the factor $e$ in $\qty{9.7}{s}$. A rider corrects such a slow fall with no effort, and so a capsize at high speed does not trouble riders.
 
 ::: example ex:bik-weave-5 (The weave at 5 m/s)
 At $v = \qty{5.0}{m/s}$ the weave of the benchmark bicycle has the eigenvalues $\lambda = -0.775 \pm 4.465i$ in $\unit{s^{-1}}$ [@meijaard2007]. Find the time of one swing and the distance that the bicycle rolls in it. Find also the time in which the size of the swing halves.
 
-*Estimate.* The angular frequency is about $\qty{4.5}{s^{-1}}$, so one swing takes about $6.3/4.5 \approx \qty{1.4}{s}$, and the bicycle rolls about $\qty{7}{m}$. The size falls as $e^{-0.8t}$, so it halves in a little less than a second.
+*Estimate.* The angular frequency is about $\qty{4.5}{s^{-1}}$, so one swing takes about $2\pi/\qty{4.5}{s^{-1}} \approx \qty{1.4}{s}$, and the bicycle rolls about $\qty{7}{m}$. The size falls as $e^{-0.8t}$, so it halves in a little less than a second.
 
 *Solution.* One swing takes
 $$ T = \frac{2\pi}{\omega} = \frac{2\pi}{\qty{4.465}{s^{-1}}} = \qty{1.407}{s} . $$

@@ -1,5 +1,5 @@
 title: Bicycles and balance
-budget: 40
+budget: 46
 concepts: [countersteering, trail, self-stability, rolling-resistance]
 figures: [b1-05-opening, b1-05-predict, b1-05-pendulum, b1-05-fall-time, b1-05-contact-line, b1-05-tracks, b1-05-turn-fbd, b1-05-lean-speed, b1-05-countersteer, b1-05-geometry, b1-05-trail-angle, b1-05-steer-torque, b1-05-benchmark, b1-05-eigenvalues, b1-05-tms, b1-05-power, b1-05-brake, b1-05-lab-setup, b1-05-lab-roll, b1-05-exr-tracks, b1-05-exr-banked, b1-05-exr-rider-lean, b1-05-exr-tyre, b1-05-exr-fork]
 sims: []

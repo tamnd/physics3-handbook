@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/solutions.md
-source_hash: "11d2117d"
+source_hash: "951e5acc"
 translator: agent
 reviewed_by: ""
 ---
@@ -208,7 +208,7 @@ còn độ lệch chỉ xuất hiện trong $-d/\sin\theta$, nên $\mathrm{d}c/\
 ::: solution exr:bik-still-eigen
 (a) Với $\phi = \phi_0 e^{\lambda t}$ thì $\ddot\phi = \lambda^2\phi$. Khi đó @eq:bik-fall cho $\lambda^2\phi = (\const{g}/h)\phi$, nên $\lambda^2 = \const{g}/h$ và $\lambda = \pm\sqrt{\const{g}/h} = \pm 1/T_\mathrm{f}$. Dấu cộng ứng với cú đổ, còn dấu trừ ứng với chuyển động tắt dần.
 
-(b) $h = \const{g}/\lambda^2 = \qty{9.81}{m/s^2}/(\qty{3.13}{s^{-1}})^2 = \qty{1.00}{m}$.
+(b) $h = \const{g}/\lambda^2 = \const{g}/(\qty{3.13}{s^{-1}})^2 = \qty{1.00}{m}$.
 
 (c) $\sqrt{\const{g}/\qty{0.861}{m}} = \qty{3.38}{s^{-1}}$, lớn hơn $\qty{3.13}{s^{-1}}$. Thứ nhất, khối lượng trải rộng, nên mômen quán tính quanh đường tiếp xúc lớn hơn $mh^2$, như ở @exr:bik-spread-mass. Thứ hai, đầu xe đạp chuẩn xoay quanh trục lái trong lúc xe đổ, nên xe không phải một vật rắn duy nhất. Cả hai đều làm cú đổ chậm hơn cú đổ của một chất điểm.
 :::
@@ -255,7 +255,7 @@ $$ P = (\qty{3.92}{N} + \qty{4.17}{N} + \qty{31.39}{N}) \times \qty{4.167}{m/s} 
 :::
 
 ::: solution exr:bik-headwind
-(a) Lượt đi, tốc độ so với không khí là $\qty{25}{km/h} + \qty{15}{km/h} = \qty{40}{km/h} = \qty{11.11}{m/s}$, nên $F_\mathrm{D} = \qty{0.24}{kg/m} \times \qty{123.5}{m^2/s^2} = \qty{29.63}{N}$. Người đi xe vẫn chuyển động $\qty{6.944}{m/s}$ so với mặt đường, nên $P = (\qty{3.92}{N} + \qty{29.63}{N}) \times \qty{6.944}{m/s} = \qty{233.0}{W}$. Lượt về, tốc độ so với không khí là $\qty{10}{km/h} = \qty{2.778}{m/s}$, nên $F_\mathrm{D} = \qty{1.85}{N}$ và $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{6.944}{m/s} = \qty{40.1}{W}$.
+(a) Lượt đi, tốc độ so với không khí là $\qty{25}{km/h} + \qty{15}{km/h} = \qty{40}{km/h} = \qty{11.11}{m/s}$, nên $F_\mathrm{D} = \qty{0.24}{kg/m} \times \qty{123.46}{m^2/s^2} = \qty{29.63}{N}$. Người đi xe vẫn chuyển động $\qty{6.944}{m/s}$ so với mặt đường, nên $P = (\qty{3.92}{N} + \qty{29.63}{N}) \times \qty{6.944}{m/s} = \qty{233.0}{W}$. Lượt về, tốc độ so với không khí là $\qty{10}{km/h} = \qty{2.778}{m/s}$, nên $F_\mathrm{D} = \qty{1.85}{N}$ và $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{6.944}{m/s} = \qty{40.1}{W}$.
 
 (b) Với thời gian bằng nhau, công suất trung bình là $(\qty{233.0}{W} + \qty{40.1}{W})/2 = \qty{136.6}{W}$. Con số này gấp $136{,}6/107{,}6 = 1{,}27$ lần công suất khi không có gió.
 

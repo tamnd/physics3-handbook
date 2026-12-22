@@ -54,7 +54,10 @@ title: Summary
 | $F_\mathrm{f,F}$ | the friction force of the ground on the front wheel | @sec:bik-steering-geometry |
 | $\tau$ | the torque about the steering axis | @sec:bik-steering-geometry |
 | $\mathbf{q}$ | the column of the lean and the steer | @sec:bik-self-stability |
-| $\mathbf{M}$, $\mathbf{C}_1$, $\mathbf{K}_0$, $\mathbf{K}_2$ | the matrices of the benchmark bicycle | @sec:bik-self-stability |
+| $\mathbf{M}$ | the matrix of the masses and the moments of inertia of the benchmark bicycle | @sec:bik-self-stability |
+| $\mathbf{C}_1$ | the matrix of the terms in $v$ of the benchmark bicycle | @sec:bik-self-stability |
+| $\mathbf{K}_0$ | the matrix of the torques of the weight of the benchmark bicycle | @sec:bik-self-stability |
+| $\mathbf{K}_2$ | the matrix of the terms in $v^2$ of the benchmark bicycle | @sec:bik-self-stability |
 | $\lambda$ | an eigenvalue, the rate of a motion | @sec:bik-self-stability |
 | $\sigma$ | the real part of an eigenvalue, the rate of growth of a swing | @sec:bik-self-stability |
 | $\omega$ | the angular frequency of a swing | @sec:bik-self-stability |
@@ -73,4 +76,5 @@ title: Summary
 | $F_\mathrm{N,R}$ | the vertical force of the ground on the back wheel | @sec:bik-power-and-braking |
 | $a_\mathrm{max}$ | the largest deceleration before the back wheel lifts | @sec:bik-power-and-braking |
 | $T_\mathrm{w}$ | the period of the weave | @lab:bik-riderless |
-| $A_1$, $A_2$ | the sizes of two peaks of the roll rate | @lab:bik-riderless |
+| $A_1$ | the size of the first peak of the roll rate | @lab:bik-riderless |
+| $A_2$ | the size of the second peak of the roll rate | @lab:bik-riderless |

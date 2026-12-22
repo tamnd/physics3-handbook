@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/notes.md
-source_hash: "23b3ec8b"
+source_hash: "c492e56e"
 translator: agent
 reviewed_by: ""
 ---

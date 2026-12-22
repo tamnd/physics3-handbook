@@ -204,7 +204,7 @@ and the offset appears only in $-d/\sin\theta$, so $\mathrm{d}c/\mathrm{d}d = -1
 ::: solution exr:bik-still-eigen
 (a) With $\phi = \phi_0 e^{\lambda t}$, $\ddot\phi = \lambda^2\phi$. @eq:bik-fall then gives $\lambda^2\phi = (\const{g}/h)\phi$, so $\lambda^2 = \const{g}/h$ and $\lambda = \pm\sqrt{\const{g}/h} = \pm 1/T_\mathrm{f}$. The plus sign is the fall, and the minus sign is a motion that dies out.
 
-(b) $h = \const{g}/\lambda^2 = \qty{9.81}{m/s^2}/(\qty{3.13}{s^{-1}})^2 = \qty{1.00}{m}$.
+(b) $h = \const{g}/\lambda^2 = \const{g}/(\qty{3.13}{s^{-1}})^2 = \qty{1.00}{m}$.
 
 (c) $\sqrt{\const{g}/\qty{0.861}{m}} = \qty{3.38}{s^{-1}}$, larger than $\qty{3.13}{s^{-1}}$. First, the mass is spread out, so the moment of inertia about the contact line is more than $mh^2$, as in @exr:bik-spread-mass. Second, the front of the benchmark bicycle turns about the steering axis while it falls, so the bicycle is not one rigid body. Both make the fall slower than that of a point mass.
 :::
@@ -251,7 +251,7 @@ $$ P = (\qty{3.92}{N} + \qty{4.17}{N} + \qty{31.39}{N}) \times \qty{4.167}{m/s} 
 :::
 
 ::: solution exr:bik-headwind
-(a) Out, the air speed is $\qty{25}{km/h} + \qty{15}{km/h} = \qty{40}{km/h} = \qty{11.11}{m/s}$, so $F_\mathrm{D} = \qty{0.24}{kg/m} \times \qty{123.5}{m^2/s^2} = \qty{29.63}{N}$. The rider still moves at $\qty{6.944}{m/s}$ over the road, so $P = (\qty{3.92}{N} + \qty{29.63}{N}) \times \qty{6.944}{m/s} = \qty{233.0}{W}$. Back, the air speed is $\qty{10}{km/h} = \qty{2.778}{m/s}$, so $F_\mathrm{D} = \qty{1.85}{N}$ and $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{6.944}{m/s} = \qty{40.1}{W}$.
+(a) Out, the air speed is $\qty{25}{km/h} + \qty{15}{km/h} = \qty{40}{km/h} = \qty{11.11}{m/s}$, so $F_\mathrm{D} = \qty{0.24}{kg/m} \times \qty{123.46}{m^2/s^2} = \qty{29.63}{N}$. The rider still moves at $\qty{6.944}{m/s}$ over the road, so $P = (\qty{3.92}{N} + \qty{29.63}{N}) \times \qty{6.944}{m/s} = \qty{233.0}{W}$. Back, the air speed is $\qty{10}{km/h} = \qty{2.778}{m/s}$, so $F_\mathrm{D} = \qty{1.85}{N}$ and $P = (\qty{3.92}{N} + \qty{1.85}{N}) \times \qty{6.944}{m/s} = \qty{40.1}{W}$.
 
 (b) With equal times, the mean power is $(\qty{233.0}{W} + \qty{40.1}{W})/2 = \qty{136.6}{W}$. This is $136.6/107.6 = 1.27$ times the power in still air.
 

@@ -25,13 +25,13 @@ Find the power to ride the model bicycle at $\qty{25}{km/h}$ on a flat road in s
 
 *Estimate.* $\qty{25}{km/h}$ is about $\qty{7}{m/s}$. The drag is about $0.24 \times 49 \approx \qty{12}{N}$, and with the rolling resistance the force is about $\qty{16}{N}$. Times $\qty{7}{m/s}$ this is about $\qty{110}{W}$.
 
-*Solution.* $v = \qty{25}{km/h} = \qty{6.944}{m/s}$, so $v^2 = \qty{48.23}{m^2/s^2}$. The drag is
-$$ F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{48.23}{m^2/s^2} = \qty{11.58}{N} . $$
+*Solution.* $v = \qty{25}{km/h} = \qty{6.944}{m/s}$, so $v^2 = \qty{48.22}{m^2/s^2}$. The drag is
+$$ F_\mathrm{D} = \tfrac12 \times \qty{0.40}{m^2} \times \qty{1.2}{kg/m^3} \times \qty{48.22}{m^2/s^2} = \qty{11.57}{N} . $$
 With the rolling resistance of $\qty{3.92}{N}$, @eq:bik-power gives
-$$ P = (\qty{3.92}{N} + \qty{11.58}{N}) \times \qty{6.944}{m/s} = \qty{107.6}{W} . $$
+$$ P = (\qty{3.92}{N} + \qty{11.57}{N}) \times \qty{6.944}{m/s} = \qty{107.6}{W} . $$
 By @eq:bdy-efficiency the food power is $\qty{107.6}{W}/0.24 = \qty{448}{W}$.
 
-*Check.* The drag takes $11.58/15.50 = 0.75$ of the power. That fits @fig:bik-power, where the drag part is the larger above $\qty{15}{km/h}$. The food power is about four times the power at the pedals, as for the cyclist of @sec:bdy-efficiency.
+*Check.* The drag takes $11.57/15.49 = 0.75$ of the power. That fits @fig:bik-power, where the drag part is the larger above $\qty{15}{km/h}$. The food power is about four times the power at the pedals, as for the cyclist of @sec:bdy-efficiency.
 :::
 
 Now the opening question. From $\qty{20}{km/h}$ to $\qty{30}{km/h}$ the speed grows by half, but @eq:bik-power gives $\qty{63.0}{W}$ and $\qty{171.6}{W}$. The power grows by a factor of 2.7, because the drag part grows as $v^3$. With $\qty{100}{W}$ the model rider rides at $\qty{24.3}{km/h}$, and with $\qty{200}{W}$ at $\qty{31.8}{km/h}$. So twice the power gives only 31 percent more speed. That is why racing riders crouch: a smaller $C_\mathrm{D}A$ helps more than a stronger push.
@@ -58,7 +58,7 @@ A rider and a road bicycle have the centre of mass $h = \qty{1.1}{m}$ high and $
 *Solution.* By @eq:bik-brake-limit,
 $$ a_\mathrm{max} = \const{g} \times \frac{\qty{0.6}{m}}{\qty{1.1}{m}} = \qty{5.35}{m/s^2} . $$
 From $v = \qty{6.944}{m/s}$ at this deceleration, the stop takes $v/a_\mathrm{max} = \qty{1.30}{s}$, and the distance is
-$$ s = \frac{v^2}{2a_\mathrm{max}} = \frac{\qty{48.23}{m^2/s^2}}{2 \times \qty{5.35}{m/s^2}} = \qty{4.51}{m} . $$
+$$ s = \frac{v^2}{2a_\mathrm{max}} = \frac{\qty{48.22}{m^2/s^2}}{2 \times \qty{5.35}{m/s^2}} = \qty{4.51}{m} . $$
 The tyre must give the friction $ma_\mathrm{max}$, which needs $\mu_s \ge b/h = 0.545$. The dry road has $0.8$, so the tyre holds, and the back wheel lifts first.
 
 *Check.* At rest the back wheel carries $b/w = 0.6$ of the weight, so the front wheel carries $0.4$, as in @sec:bik-steering-geometry. At $a_\mathrm{max}$ the front wheel carries all of it. On a wet road with $\mu_s = 0.45$ the front tyre slides first, at $0.45\,\const{g} = \qty{4.41}{m/s^2}$.

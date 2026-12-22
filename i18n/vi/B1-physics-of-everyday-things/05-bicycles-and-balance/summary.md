@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/summary.md
-source_hash: "6ed9b088"
+source_hash: "c0c632a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,10 @@ reviewed_by: ""
 | $F_\mathrm{f,F}$ | lực ma sát của mặt đất lên bánh trước | @sec:bik-steering-geometry |
 | $\tau$ | mômen lực đối với trục lái | @sec:bik-steering-geometry |
 | $\mathbf{q}$ | cột gồm góc nghiêng và góc lái | @sec:bik-self-stability |
-| $\mathbf{M}$, $\mathbf{C}_1$, $\mathbf{K}_0$, $\mathbf{K}_2$ | các ma trận của xe đạp chuẩn | @sec:bik-self-stability |
+| $\mathbf{M}$ | ma trận các khối lượng và mômen quán tính của xe đạp chuẩn | @sec:bik-self-stability |
+| $\mathbf{C}_1$ | ma trận các số hạng chứa $v$ của xe đạp chuẩn | @sec:bik-self-stability |
+| $\mathbf{K}_0$ | ma trận các mômen của trọng lực của xe đạp chuẩn | @sec:bik-self-stability |
+| $\mathbf{K}_2$ | ma trận các số hạng chứa $v^2$ của xe đạp chuẩn | @sec:bik-self-stability |
 | $\lambda$ | giá trị riêng, tốc độ của một chuyển động | @sec:bik-self-stability |
 | $\sigma$ | phần thực của giá trị riêng, tốc độ lớn dần của dao động | @sec:bik-self-stability |
 | $\omega$ | tần số góc của dao động | @sec:bik-self-stability |
@@ -77,4 +80,5 @@ reviewed_by: ""
 | $F_\mathrm{N,R}$ | lực thẳng đứng của mặt đất lên bánh sau | @sec:bik-power-and-braking |
 | $a_\mathrm{max}$ | gia tốc hãm lớn nhất trước khi bánh sau nhấc lên | @sec:bik-power-and-braking |
 | $T_\mathrm{w}$ | chu kì của dao động lắc | @lab:bik-riderless |
-| $A_1$, $A_2$ | độ lớn của hai đỉnh tốc độ nghiêng | @lab:bik-riderless |
+| $A_1$ | độ lớn của đỉnh thứ nhất của tốc độ nghiêng | @lab:bik-riderless |
+| $A_2$ | độ lớn của đỉnh thứ hai của tốc độ nghiêng | @lab:bik-riderless |

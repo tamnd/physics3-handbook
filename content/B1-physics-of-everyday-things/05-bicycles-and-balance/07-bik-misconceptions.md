@@ -17,7 +17,7 @@ Most people learn to ride as children, long before they learn any mechanics, so 
 :::
 
 ::: misconception mis:bik-slow-stable (A bicycle is more stable when it goes slowly)
-"Slow down, it is safer and steadier." A slow bicycle is harder to balance. The steer that holds a lean is $\const{g}w\phi/v^2$, so at a walking pace it is large. The rider must steer a lot and fast (@sec:bik-balance-by-steering). With no rider, the benchmark bicycle is self-stable only from $\qty{4.29}{m/s}$ to $\qty{6.02}{m/s}$, and below this range its weave grows (@sec:bik-self-stability). Slow down before a danger, but a slow bicycle is not a steadier one.
+"Slow down, it is safer and steadier." A slow bicycle is harder to balance. The steer that holds a lean is $\const{g}w\phi/v^2$, so at a walking pace it is large. The rider must steer far and fast (@sec:bik-balance-by-steering). With no rider, the benchmark bicycle is self-stable only from $\qty{4.29}{m/s}$ to $\qty{6.02}{m/s}$, and below this range its weave grows (@sec:bik-self-stability). Slow down before a danger, but a slow bicycle is not a steadier one.
 :::
 
 ::: misconception mis:bik-trail-only (The trail is what keeps a bicycle up)

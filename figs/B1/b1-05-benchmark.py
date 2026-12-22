@@ -15,7 +15,7 @@ from phb.figlib import figure
 from phb.figlib import physics as ph
 
 sys.path.insert(0, str(Path(__file__).parent))
-from _b1_05 import side  # noqa: E402
+from _b1_05b import side  # noqa: E402
 
 W, C, HEAD, RR, RF = 1.02, 0.08, 72.0, 0.30, 0.35
 CM_B, CM_H = (0.3, 0.9), (0.9, 0.7)

@@ -13,7 +13,7 @@ from phb.figlib import figure
 from phb.figlib import physics as ph
 
 sys.path.insert(0, str(Path(__file__).parent))
-from _b1_05 import side  # noqa: E402
+from _b1_05b import side  # noqa: E402
 
 G, M, W, H, B, A = 9.81, 80.0, 1.0, 1.1, 0.6, 3.0
 NR = M * (G * B - A * H) / W

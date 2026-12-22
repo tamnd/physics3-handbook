@@ -1,7 +1,7 @@
 ---
 title: Tự ổn định
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/04-bik-self-stability.md
-source_hash: "4972630f"
+source_hash: "20ab70e3"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,14 +48,14 @@ Phương trình này có nghiệm $\mathbf{q}_0 \ne \mathbf{0}$ chỉ khi địn
 Phần thực của các giá trị riêng của xe đạp chuẩn theo tốc độ, tính từ @eq:bik-eigen. Ở nơi hai giá trị riêng tạo thành một cặp phức, một đường cong, dao động lắc, cho phần thực chung của chúng. Đường dao động lắc cắt không tại $v_\mathrm{w} = \qty{4.29}{m/s}$, còn đường lật nghiêng tại $v_\mathrm{c} = \qty{6.02}{m/s}$. Giữa hai tốc độ này, trong dải tô nhạt, mọi phần thực đều âm và xe tự ổn định. Trong hình động, bạn chọn tốc độ, rồi hình cho thấy chuyển động sau một cú đẩy và các giá trị riêng ở tốc độ đó.
 :::
 
-Tại $\qty{0.684}{m/s}$, hai tốc độ tăng nhập lại thành một cặp phức, gọi là **dao động lắc** [@meijaard2007]. Trong dao động lắc, xe lắc từ bên này sang bên kia, và góc lái dao động cùng góc nghiêng. Dưới $v_\mathrm{w} = \qty{4.29}{m/s}$, dao động lớn dần. Trên tốc độ đó, dao động tắt dần [@meijaard2007]. Giá trị riêng thứ ba, **lật nghiêng**, là số thực. Nó âm cho tới $v_\mathrm{c} = \qty{6.02}{m/s}$, và trên $v_\mathrm{c}$ thì nhỏ và dương. Giá trị thứ tư, bám vết, lớn và âm ở mọi tốc độ. Đó là bánh trước tự xoay theo hướng chuyển động, như bánh xe đẩy siêu thị.
+Tại $\qty{0.684}{m/s}$, hai tốc độ tăng nhập lại thành một cặp phức, gọi là *dao động lắc* [@meijaard2007]. Trong dao động lắc, xe lắc từ bên này sang bên kia, và góc lái dao động cùng góc nghiêng. Dưới $v_\mathrm{w} = \qty{4.29}{m/s}$, dao động lớn dần. Trên tốc độ đó, dao động tắt dần [@meijaard2007]. Giá trị riêng thứ ba, *lật nghiêng*, là số thực. Nó âm cho tới $v_\mathrm{c} = \qty{6.02}{m/s}$, và trên $v_\mathrm{c}$ thì nhỏ và dương. Giá trị thứ tư, bám vết, lớn và âm ở mọi tốc độ. Đó là bánh trước tự xoay theo hướng chuyển động, như bánh xe đẩy siêu thị.
 
 Vậy xe đạp chuẩn tự ổn định từ $\qty{4.29}{m/s}$ tới $\qty{6.02}{m/s}$, tức từ $\qty{15.5}{km/h}$ tới $\qty{21.7}{km/h}$. Trên $v_\mathrm{c}$, xe đổ chậm theo đường xoắn ốc. Ở $\qty{7}{m/s}$, giá trị riêng lật nghiêng là $\qty{0.103}{s^{-1}}$, nên góc nghiêng tăng lên $e$ lần trong $\qty{9.7}{s}$. Người đi xe sửa cú đổ chậm như vậy mà không tốn sức, nên lật nghiêng ở tốc độ cao không gây khó cho người đi xe.
 
 ::: example ex:bik-weave-5 (Dao động lắc ở 5 m/s)
 Ở $v = \qty{5.0}{m/s}$, dao động lắc của xe đạp chuẩn có các giá trị riêng $\lambda = -0{,}775 \pm 4{,}465i$ tính bằng $\unit{s^{-1}}$ [@meijaard2007]. Tìm thời gian của một dao động và quãng đường xe lăn được trong thời gian đó. Tìm cả thời gian để biên độ dao động giảm một nửa.
 
-*Ước lượng.* Tần số góc khoảng $\qty{4.5}{s^{-1}}$, nên một dao động mất khoảng $6{,}3/4{,}5 \approx \qty{1.4}{s}$, và xe lăn khoảng $\qty{7}{m}$. Biên độ giảm theo $e^{-0{,}8t}$, nên giảm một nửa trong chưa tới một giây.
+*Ước lượng.* Tần số góc khoảng $\qty{4.5}{s^{-1}}$, nên một dao động mất khoảng $2\pi/\qty{4.5}{s^{-1}} \approx \qty{1.4}{s}$, và xe lăn khoảng $\qty{7}{m}$. Biên độ giảm theo $e^{-0{,}8t}$, nên giảm một nửa trong chưa tới một giây.
 
 *Lời giải.* Một dao động mất
 $$ T = \frac{2\pi}{\omega} = \frac{2\pi}{\qty{4.465}{s^{-1}}} = \qty{1.407}{s} . $$
