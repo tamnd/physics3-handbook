@@ -1,0 +1,9 @@
+key: astm2000
+type: standard
+title: "ASTM E490-00a: Standard Solar Constant and Zero Air Mass Solar Spectral Irradiance Tables"
+publisher: ASTM International
+year: 2000
+url: "https://www.nlr.gov/media/docs/libraries/grid/e490_00a_amo.xls?sfvrsn=ce97914b_1"
+accessed: 2026-12-22
+open: true
+note: "The spectrum of the Sun above the air at 1 au, from 0.1195 to 1000 micrometres, which Q1 uses as data/Q1/solar-am0. The table is served by the National Laboratory of the Rockies, formerly NREL. Its integral is 1366.1 W/m^2."

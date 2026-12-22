@@ -254,6 +254,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the angular size
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the temperature $c_2/\lambda$
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the angle at the Sun between the Earth and an outer planet
@@ -707,6 +710,9 @@ symbols:
         meaning: the mass per area of a plate
       - scope: E1/06-current
         meaning: the conductivity
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the Stefan-Boltzmann constant
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the RMS noise of a sensor
@@ -782,6 +788,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a planet, a moon or a star
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: exitance summed over all frequencies
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the mass of the body at the centre of an orbit
@@ -1210,6 +1219,9 @@ symbols:
         meaning: the Simpson sum
       - scope: F3/07-line-surface
         meaning: a surface
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the irradiance of sunlight above the air at 1 au
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -1231,6 +1243,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the elongation of the Moon from the Sun
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the reading of Rubens and Kurlbaum on the scale of their paper
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -1413,6 +1428,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the coefficient of a number in scientific notation
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the radiation constant $4\sigma/c$
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the acceleration of a body on a line'
@@ -1564,6 +1582,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the upper bound of a guess
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the Wien displacement constant
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1655,6 +1676,9 @@ symbols:
     local:
       - scope: F3/02-series
         meaning: a small parameter of an expansion
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: emissivity, the same at all frequencies
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -2047,6 +2071,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: a positive quantity
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the number $c_2/(\lambda T)$
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
@@ -2148,6 +2175,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the factor of uncertainty, $\mathrm{e}^{s}$
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the part of the inside surface of a cavity that the hole takes up
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the focal length of the objective
@@ -2480,6 +2510,51 @@ symbols:
   - latex: '\chi^2'
     macro: '\chi^2'
     meaning: the weighted sum of the squared residuals of a fit
+    volume: Q1
+  # Q1 Modern Physics, chapter 3
+  - latex: '\alpha_\nu'
+    macro: '\alpha_\nu'
+    meaning: 'the absorptance at the frequency $\nu$'
+    concept: absorptance
+    volume: Q1
+  - latex: 'e_\nu'
+    macro: 'e_\nu'
+    meaning: 'the radiance that a body sends out at the frequency $\nu$'
+    volume: Q1
+  - latex: '\varepsilon_\nu'
+    macro: '\varepsilon_\nu'
+    meaning: 'the emissivity at the frequency $\nu$'
+    concept: emissivity
+    volume: Q1
+  - latex: 'B_\lambda'
+    macro: 'B_\lambda'
+    meaning: the power per unit area, unit wavelength and unit solid angle
+    volume: Q1
+  - latex: 'M_\nu'
+    macro: 'M_\nu'
+    meaning: the exitance per unit frequency
+    concept: radiant-exitance
+    volume: Q1
+  - latex: 'P_\mathrm{out}'
+    macro: 'P_\mathrm{out}'
+    meaning: the probability that light which enters a hole comes out again
+    volume: Q1
+  - latex: '\lambda_\mathrm{max}'
+    macro: '\lambda_\mathrm{max}'
+    meaning: 'the wavelength of the peak of $B_\lambda$'
+    concept: wien-displacement-law
+    volume: Q1
+  - latex: '\nu_\mathrm{max}'
+    macro: '\nu_\mathrm{max}'
+    meaning: 'the frequency of the peak of $B_\nu$'
+    volume: Q1
+  - latex: 'c_1'
+    macro: 'c_1'
+    meaning: 'the first constant of Wien''s law'
+    volume: Q1
+  - latex: 'c_2'
+    macro: 'c_2'
+    meaning: 'the second constant of Wien''s law, $hc/k_\mathrm{B}$'
     volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
