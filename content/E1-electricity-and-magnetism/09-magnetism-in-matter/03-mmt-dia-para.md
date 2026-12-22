@@ -2,17 +2,17 @@
 title: Diamagnetism and paramagnetism
 ---
 
-For most materials the susceptibility is tiny, and it can have either sign. @fig:mmt-chi-scale shows measured values. [Bismuth]{.idx key="bismuth"}, copper, water and most other substances have $\chi_m < 0$: their magnetization points against the field. Aluminium, platinum and oxygen have $\chi_m > 0$: their magnetization points along it. Iron is in another class, far off the scale.
+Go back to the five objects on their threads in @fig:mmt-predict. Only the iron clip jumps to the magnet. The copper coin, the grape and the gold ring are pushed away, and the aluminium is pulled. These forces are so weak that a thread hides the effect. For such materials the susceptibility is tiny, and it can have either sign, as the measured values in @fig:mmt-chi-scale show. [Bismuth]{.idx key="bismuth"}, copper, water and most other substances have $\chi_m < 0$: their magnetization points against the field. Aluminium, platinum and oxygen have $\chi_m > 0$: their magnetization points along it. Iron is in another class, far off the scale.
 
 ::: figure fig:mmt-chi-scale {fig=e1-09-chi-scale width=1}
 The size of the susceptibility of some materials at room temperature, on a log scale. Above the line, paramagnetic materials ($\chi_m > 0$); below it, diamagnetic ones ($\chi_m < 0$). Liquid oxygen is at $-200$ °C. Values from [@griffiths2017], Table 6.1. The susceptibility of iron is of the order of $10^3$ or more and depends on the field.
 :::
 
-The sign decides the force. A material with $\chi_m > 0$ is pulled toward a strong field, and a material with $\chi_m < 0$ is pushed away from it. So the [grape]{.idx sub="pushed by a magnet"} of @fig:mmt-opening, which is mostly water, moves away from the magnet. Of the objects of @fig:mmt-predict, the copper coin, the grape and the gold ring are pushed away and the aluminium is pulled, all so weakly that a thread hides the effect; only the iron clip jumps to the magnet. This section explains the two signs with the atoms of @sec:mmt-atoms, and then computes the force.
+The sign decides the force. A material with $\chi_m > 0$ is pulled toward a strong field, and a material with $\chi_m < 0$ is pushed away from it. So the [grape]{.idx sub="pushed by a magnet"} of @fig:mmt-opening, which is mostly water, moves away from the magnet. This section explains the two signs with the atoms of @sec:mmt-atoms, and then computes the force.
 
 ## Diamagnetism
 
-All matter responds to a field with a moment that points against the field. This response is **diamagnetism**. In a material whose atoms have no moment of their own, such as water or copper, it is the only response, and the material is diamagnetic.
+The molecules of water have no moment that a magnet could turn, and still the magnet pushes the grape. The field itself gives each molecule a small moment, which points against the field. This response is **diamagnetism**, and all matter has it. In a material whose atoms have no moment of their own, such as water or copper, it is the only response, and the material is diamagnetic.
 
 ::: derivation der:mmt-diamagnetic (The moment that a field adds to an orbit)
 An electron goes round a nucleus on a circle of radius $r$ at the speed $v$. The pull of the nucleus, $F_\mathrm{e}$, keeps it on the circle: $F_\mathrm{e} = m_\mathrm{e} v^2/r$. Now a field $\mathbf{B}$ at right angles to the orbit is switched on, and we assume that the radius does not change. The magnetic force $-e\mathbf{v}\times\mathbf{B}$ has the size $evB$ and points along the radius: toward the centre or away from it, depending on the sense of the orbit. For the orbit of @fig:mmt-dia-orbit (a), it points toward the centre, so a larger force now keeps the electron on the same circle, and the electron must go faster:
@@ -38,13 +38,13 @@ $$ \chi_m = \frac{M}{H} = -\frac{\mu_0 n e^2 a_0^2}{6m_\mathrm{e}} = -5.5 \times
 The measured value is $-9.0 \times 10^{-6}$.
 :::
 
-The model has the right sign and the right size, which is good for a model with one guessed radius. The quantum theory of the atom gives the mean square radius of each electron. It also confirms the result of the model: the diamagnetic response of a closed shell does not depend on temperature, because it does not depend on how the atoms are turned.
+The sign and the size are right, which is good for a model with one guessed radius. The quantum theory of the atom gives the mean square radius of each electron. It also confirms the result of the model: the diamagnetic response of a closed shell does not depend on temperature, because it does not depend on how the atoms are turned.
 
 ## Paramagnetism
 
 An atom with unpaired electrons has a moment of its own, of about one Bohr magneton. In a field, the energy of the moment, $U = -\mathbf{m}\cdot\mathbf{B}$, is lowest when it points along the field. If nothing else acted, all the moments would turn along the field. But the atoms collide and vibrate, and the thermal motion turns the moments in random directions. The result is a small net moment along the field, which grows with $B$ and falls with the temperature. This response is **paramagnetism**. It is larger than the diamagnetism of the same atoms, so the material is paramagnetic.
 
-How large is the net moment? At $\qty{1}{T}$ the energy $\mu_\mathrm{B} B$ of a moment of one Bohr magneton is $\qty{9.27e-24}{J}$, and at room temperature the thermal energy $k_\mathrm{B}T$ is $\qty{4.05e-21}{J}$, 440 times more. So the field wins only a little.
+How large is the net moment? At $\qty{1}{T}$ the energy $\mu_\mathrm{B} B$ of a moment of one Bohr magneton is $\qty{9.27e-24}{J}$, and at room temperature the thermal energy $k_\mathrm{B}T$ is $\qty{4.05e-21}{J}$, 440 times more. So the moments point almost at random, with only a small excess along the field.
 
 ::: derivation der:mmt-curie (Curie's law)
 Thermal physics gives the chance that a system at the temperature $T$ is in a state of energy $U$: it is proportional to the [Boltzmann factor]{.idx} $\mathrm{e}^{-U/(k_\mathrm{B}T)}$. Take a simple model in which each moment points either along $\mathbf{B}$, with $U = -mB$, or against it, with $U = +mB$. The chances of the two states are in the ratio $\mathrm{e}^{x} : \mathrm{e}^{-x}$, with $x = mB/(k_\mathrm{B}T)$. The mean moment along $\mathbf{B}$ is
@@ -119,7 +119,7 @@ with $\rho = \qty{1000}{kg/m^3}$ and $\chi_m = -9.0 \times 10^{-6}$.
 *Check.* The stack of magnets of @est:mmt-grape gives $B\,|\mathrm{d}B/\mathrm{d}z| = \qty{24}{T^2/m}$ at the bottom of the grape, about 60 times too small. A floating frog needs a magnet of a laboratory for strong fields.
 :::
 
-@fig:mmt-frog shows this for a model coil with $\qty{16}{T}$ at its centre. The field pushes water up most strongly near the top end of the coil, where the field is still strong and falls fast. Water floats where $-B\,\mathrm{d}B/\mathrm{d}z$ crosses the level $\qty{1.37e3}{T^2/m}$ on its falling side, $\qty{7}{cm}$ above the centre in this model. There, a frog that rises feels less push and sinks back, and a frog that sinks feels more push. Berry and Geim also show why the frog is stable to the side [@berry1997]. A frog feels nothing, because every part of it floats in the same way, as in free fall.
+@fig:mmt-frog shows this for a model coil with $\qty{16}{T}$ at its centre. The field pushes water up most strongly near the top end of the coil, where the field is still strong and falls fast. Water floats where $-B\,\mathrm{d}B/\mathrm{d}z$ crosses the level $\qty{1.37e3}{T^2/m}$ on its falling side, $\qty{7}{cm}$ above the centre in this model. There, a frog that rises feels less push and sinks back, and a frog that sinks feels more push. Berry and Geim also show why the frog is stable to the side [@berry1997]. For the frog it is like free fall, because every part of it floats in the same way.
 
 ::: figure fig:mmt-frog {fig=e1-09-frog width=1}
 A model of a magnet that floats a frog: a thin solenoid of radius $\qty{3}{cm}$ and length $\qty{12}{cm}$ with $\qty{16}{T}$ at its centre. The real magnet is a thick coil, so the numbers show only the size of the effect. (a) $B$ on the axis against the height $z$ above the centre. (b) $-B\,\mathrm{d}B/\mathrm{d}z$ against $z$, with the level at which water floats (dashed). The dot marks the stable point, at $z = \qty{7.1}{cm}$, where $B = \qty{5.6}{T}$.

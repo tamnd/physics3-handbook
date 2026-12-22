@@ -2,7 +2,7 @@
 title: Ferromagnetism
 ---
 
-Iron, nickel, cobalt and a few alloys and oxides are in a class of their own. A field of a thousandth of a tesla, from a small coil, gives them a magnetization close to that of all their atoms lined up, and some of them keep it when the coil is switched off. This response is **ferromagnetism**. This section explains where it comes from, why it depends on what was done to the material before, and how engineers use it.
+Stroke a steel needle a few times with a magnet, always in the same direction. Now the needle picks up a pin, and it still does so after you put the magnet away. A copper needle does not. Iron, nickel, cobalt and a few alloys and oxides are in a class of their own. A field of a thousandth of a tesla, from a small coil, gives them a magnetization close to that of all their atoms lined up, and some of them keep it when the coil is switched off. This response is **ferromagnetism**. This section explains where it comes from, why it depends on what was done to the material before, and how engineers use it.
 
 ## Neighbours that line up
 
@@ -14,7 +14,7 @@ $$ U = \frac{\mu_0 m^2}{2\pi r^3} = \qty{5.5e-24}{J} . $$
 Divided by $k_\mathrm{B}$, this is $\qty{0.4}{K}$. The thermal motion at any temperature above a fraction of a kelvin would turn the moments at random.
 :::
 
-Iron keeps its moments lined up up to $\qty{1043}{K}$. So the force that lines them up is not magnetic. It is a quantum effect of the electric repulsion between electrons and of the rule that two electrons cannot be in the same state, the exchange interaction, and its energy is thousands of times larger than the magnetic energy of the estimate. Q1 Modern Physics treats it. Here we take it as given: below a temperature that depends on the material, the moments of a ferromagnet line up by themselves.
+But the moments of iron stay in line at temperatures up to $\qty{1043}{K}$. So the force that lines them up is not magnetic. It is a quantum effect, the exchange interaction. It comes from the electric repulsion between electrons and from the rule that two electrons cannot be in the same state. Its energy is thousands of times larger than the magnetic energy of the estimate. Q1 Modern Physics treats it. Here we take it as given: below a temperature that depends on the material, the moments of a ferromagnet line up by themselves.
 
 ::: definition def:mmt-curie-temperature (The Curie temperature)
 The **Curie temperature** $T_\mathrm{C}$ of a ferromagnet is the temperature above which its moments no longer line up by themselves. Above $T_\mathrm{C}$ the material is paramagnetic.
@@ -35,13 +35,13 @@ The table gives measured values [@kittel2005]. [Gadolinium]{.idx key="gadolinium
 
 ## Domains
 
-If all the moments of a piece of iron lined up, every piece of iron would be a strong magnet. A nail from a box is not. The reason is that a body magnetized in one direction has a large field outside it, and this field holds energy. A body has less energy if it splits into **magnetic domains**: regions, each magnetized to saturation, but in different directions, so that their outside fields nearly cancel (@fig:mmt-domains). Between two domains there is a thin wall, some tens of nanometres thick in iron, in which the moments turn from one direction to the other. A domain is typically a few micrometres to a millimetre across, so it holds billions of atoms.
+If all the moments of a piece of iron lined up, every piece of iron would be a strong magnet. But a nail from a box does not pick up other nails. A body magnetized in one direction has a large field outside it, and this field holds energy. A body has less energy if it splits into **magnetic domains**: regions, each magnetized to saturation, but in different directions, so that their outside fields nearly cancel (@fig:mmt-domains). Between two domains there is a thin wall, some tens of nanometres thick in iron, in which the moments turn from one direction to the other. A domain is typically a few micrometres to a millimetre across, so it holds billions of atoms.
 
 ::: figure fig:mmt-domains {fig=e1-09-domains width=1 interactive=domains}
 A crystal of iron in a field $\mathbf{H}$ that grows from left to right. (a) No field: four domains magnetized round a closed path, and almost no field outside. (b) A weak field to the right: the walls move: the domain along the field grows, and the domain against it shrinks. (c) A strong field: one domain fills the crystal, and its magnetization turns along the field. The magnetization of the crystal, the sum over its domains, grows from (a) to (c).
 :::
 
-In a field, the domains along the field grow and the others shrink: their walls move. In a weak field, the walls move back when the field is removed. In a stronger field, a wall jumps past defects in the crystal and stays there. Then the iron keeps some magnetization when the field is removed. In the strongest fields, the magnetization of the last domains turns along the field, and the iron is saturated.
+In a field, the domains along the field grow and the others shrink: their walls move. In a weak field, the walls move back when the field is removed. In a stronger field, a wall jumps past defects in the crystal and stays there. Then the iron keeps some magnetization when the field is removed, as the needle does. In the strongest fields, the magnetization of the last domains turns along the field, and the iron is saturated.
 
 ## Hysteresis
 
@@ -57,7 +57,7 @@ On the loop of $B$ against $H$, the **remanence** $B_\mathrm{r}$ is the value of
 The hysteresis loop of $B$ against $H$ for a model of a soft iron. The first magnetization curve (dashed) starts at the origin. The loop crosses the $B$ axis at $\pm B_\mathrm{r}$, the remanence, and the $H$ axis at $\pm H_\mathrm{c}$, the coercivity. The arrows show the sense in which the loop is traced. The loop is a model, drawn to show its parts, not a measurement.
 :::
 
-@fig:mmt-loop-domains follows the domains round the falling half of the loop. At saturation (1) one domain fills the crystal. At $H = 0$ (2) domains in other directions come back, but the walls are stuck on defects, so the domains along the old field are still the largest: this is the remanence. At $-H_\mathrm{c}$ (3) the reverse field has pushed the walls far enough that the domains cancel and $B$ is zero. At the negative saturation (4) one domain points the other way. The rising half of the loop is the same story with all the arrows reversed.
+@fig:mmt-loop-domains follows the domains round the falling half of the loop. At saturation (1) one domain fills the crystal. At $H = 0$ (2) domains in other directions come back, but the walls are stuck on defects, so the domains along the old field are still the largest: this is the remanence. At $-H_\mathrm{c}$ (3) the reverse field has pushed the walls far enough that the domains cancel and $B$ is zero. At the negative saturation (4) one domain points the other way. On the rising half of the loop the same happens with all the arrows reversed.
 
 ::: figure fig:mmt-loop-domains {fig=e1-09-loop-domains width=1}
 The domains at four points on the falling half of the hysteresis loop. (1) Positive saturation: one domain along the field. (2) The remanence, at $H = 0$: the domain along the old field is still the largest. (3) The coercive field $-H_\mathrm{c}$: the domains cancel and $B = 0$. (4) Negative saturation: one domain against the old field. The sketches show the idea, they are not a simulation of the walls.
