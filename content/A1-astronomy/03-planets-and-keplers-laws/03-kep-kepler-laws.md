@@ -36,7 +36,7 @@ For a body much lighter than the Sun, $m \ll M_\odot$, @eq:kepler-third-law give
 $$ \frac{T}{\qty{1}{yr}} = \left(\frac{a}{\qty{1}{au}}\right)^{3/2} . $$ {#eq:kep-third-years}
 In years and astronomical units the third law needs no constants at all. It holds for every body that goes around the Sun, not only for the planets that Kepler knew. @fig:kep-third-law shows it for the eight planets, the dwarf planets Ceres, Pluto and Eris, comet Halley and the far body Sedna. Their semi-major axes run over a factor of 1400, and their periods over a factor of 50 000. On logarithmic axes the law is a straight line with the slope $3/2$ (math3:S18).
 
-::: figure fig:kep-third-law {fig=a1-03-third-law width=1}
+::: figure fig:kep-third-law {fig=a1-03-third-law width=1 interactive=third-law}
 The period against the semi-major axis, on logarithmic scales, for the eight planets, three dwarf planets, comet 1P/Halley and Sedna. The line is @eq:kep-third-years, with the slope $3/2$. The planets are from the mean orbits of J2000 [@standish2026], the other bodies from the JPL Small-Body Database [@sbdb2026kep; @sbdb2026]. For the small bodies the database gives the period of the present orbit, so their points test the units, not the law; M1 tests the law on the planets with residuals of a few parts in $10^4$ (M1, @fig:t2-a3-planets).
 :::
 

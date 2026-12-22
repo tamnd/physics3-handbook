@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler trên bầu trời
 source: content/A1-astronomy/03-planets-and-keplers-laws/03-kep-kepler-laws.md
-source_hash: "7868e61a"
+source_hash: "344802e1"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Với một vật nhẹ hơn Mặt Trời rất nhiều, $m \ll M_\odot$, @eq:ke
 $$ \frac{T}{\qty{1}{yr}} = \left(\frac{a}{\qty{1}{au}}\right)^{3/2} . $$ {#eq:kep-third-years}
 Tính bằng năm và đơn vị thiên văn, định luật thứ ba không cần hằng số nào. Nó đúng cho mọi vật đi quanh Mặt Trời, không chỉ cho các hành tinh mà Kepler biết. @fig:kep-third-law cho thấy điều đó với tám hành tinh, các hành tinh lùn Ceres, Pluto và Eris, sao chổi Halley và thiên thể xa Sedna. Bán trục lớn của chúng trải qua một thừa số 1400, và chu kì của chúng qua một thừa số 50 000. Trên các trục logarit định luật là một đường thẳng có hệ số góc $3/2$ (math3:S18).
 
-::: figure fig:kep-third-law {fig=a1-03-third-law width=1}
+::: figure fig:kep-third-law {fig=a1-03-third-law width=1 interactive=third-law}
 Chu kì theo bán trục lớn, trên các thang logarit, cho tám hành tinh, ba hành tinh lùn, sao chổi 1P/Halley và Sedna. Đường thẳng là @eq:kep-third-years, với hệ số góc $3/2$. Các hành tinh lấy từ các quỹ đạo trung bình của J2000 [@standish2026], các thiên thể khác từ Cơ sở dữ liệu Thiên thể nhỏ của JPL [@sbdb2026kep; @sbdb2026]. Với các thiên thể nhỏ, cơ sở dữ liệu cho chu kì của quỹ đạo hiện tại, nên các điểm của chúng kiểm tra các đơn vị, không kiểm tra định luật; M1 kiểm tra định luật trên các hành tinh với độ lệch vài phần $10^4$ (M1, @fig:t2-a3-planets).
 :::
 
