@@ -9,7 +9,7 @@ The second law, @eq:snd-second-law, links the net force on one body to its accel
 @fig:snd-method shows the five steps for a box that a person pushes along a floor.
 
 1. *One body.* Say which body you study. Only the forces on this body go into the sum; a force that the body exerts on something else does not (@sec:inr-force).
-2. *Its forces.* Find every force on the body, and name each one by the body that exerts it: the push of the hand, the friction of the floor, the weight (the pull of the Earth), the push of the floor. Each thing that touches the body can push or pull on it. Draw each force as an arrow from the body.
+2. *Its forces.* Find every force on the body, and name each one by the body that exerts it. Examples are the push of the hand, the friction of the floor, the weight (the pull of the Earth) and the push of the floor. Each thing that touches the body can push or pull on it. Draw each force as an arrow from the body.
 3. *An axis.* Choose a line for the motion and a positive direction along it. A force in the positive direction gets a plus sign, and a force the other way gets a minus sign.
 4. *The sum.* Add the signed forces along the axis to get the net force, $F_\text{net} = F_1 + F_2 + \dots$, as in @eq:inr-net-line. Forces at right angles to the axis do not go into this sum. For a body that stays on a level floor, the forces up and down balance.
 5. *Solve.* Write $F_\text{net} = m a$ and solve it for the unknown. Check the unit and the sign of the answer, and ask if its size makes sense.
@@ -100,7 +100,7 @@ Check: with no friction, the acceleration would be $\qty{60}{N} / \qty{20}{kg} =
 The sled of @ex:snd-sled. (a) A child pulls the sled across level snow with a rope parallel to the ground. (b) The four forces on the sled, each named by the body that exerts it. The pull of the rope and the friction of the snow are to scale.
 :::
 
-A common error is to put the pull of the rope alone into $F = m a$ and get \qty{3.0}{m/s^2}. The second law needs the net force of all the forces on the body. The pull of the rope is one force, not the net force.
+A common error is to put only the pull of the rope into $F = m a$ and get \qty{3.0}{m/s^2}. The second law needs the net force of all the forces on the body. The pull of the rope is one force, not the net force.
 
 ::: check chk:snd-method
 1. A person pushes a box of \qty{25}{kg} across a level floor with a force of \qty{80}{N}. The friction of the floor on the box is \qty{55}{N}. Follow the five steps and find the acceleration of the box.

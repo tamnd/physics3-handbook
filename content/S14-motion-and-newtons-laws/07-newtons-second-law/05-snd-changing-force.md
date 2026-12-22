@@ -2,7 +2,7 @@
 title: When the force changes
 ---
 
-In the examples of @sec:snd-method the forces stayed the same, so the acceleration stayed the same. Real pushes change. A kick grows and fades in a hundredth of a second, and a friend who pushes you on a skateboard starts gently and lets go. The second law holds at each instant: at each time, the acceleration of a body of constant mass is $a = F_\text{net}/m$, with the net force at that time. This section reads a graph of a force that changes, and finds the motion from it.
+In the examples of @sec:snd-method the forces stayed the same, so the acceleration stayed the same. Real pushes change. A kick grows and fades in about a hundredth of a second, and a friend who pushes you on a skateboard starts gently and lets go. The second law holds at each instant: at each time, the acceleration of a body of constant mass is $a = F_\text{net}/m$, with the net force at that time. This section reads a graph of a force that changes, and finds the motion from it.
 
 ## A force-time graph and its acceleration-time graph
 
@@ -22,7 +22,7 @@ While the push grows, the acceleration grows. The velocity rises, and it rises f
 
 When the push stops, the net force on the cart is zero, so its acceleration is zero. The cart does not slow down: it keeps the velocity it has at that instant, as the first law says (@law:inr-first-law). Its velocity is largest when the push ends, not when the push is largest.
 
-On a real floor, friction acts on a moving cart. In @fig:snd-push-stops a hand pushes the same cart with \qty{3.0}{N} for \qty{2.0}{s}, against a friction of \qty{1.0}{N}. While the hand pushes, $F_\text{net} = \qty{3.0}{N} - \qty{1.0}{N} = \qty{2.0}{N}$ and $a = \qty{2.0}{N} / \qty{2.0}{kg} = \qty{1.0}{m/s^2}$, so the cart reaches $\qty{1.0}{m/s^2} \times \qty{2.0}{s} = \qty{2.0}{m/s}$. When the hand lets go, the friction alone is left: $F_\text{net} = \qty{-1.0}{N}$ and $a = \qty{-0.50}{m/s^2}$. The cart slows down and stops $\qty{2.0}{m/s} / \qty{0.50}{m/s^2} = \qty{4.0}{s}$ later. Once the cart is at rest, the friction is gone too, and the cart stays at rest.
+On a real floor, friction acts on a moving cart. In @fig:snd-push-stops a hand pushes the same cart with \qty{3.0}{N} for \qty{2.0}{s}, against a friction of \qty{1.0}{N}. While the hand pushes, $F_\text{net} = \qty{3.0}{N} - \qty{1.0}{N} = \qty{2.0}{N}$ and $a = \qty{2.0}{N} / \qty{2.0}{kg} = \qty{1.0}{m/s^2}$, so the cart reaches $\qty{1.0}{m/s^2} \times \qty{2.0}{s} = \qty{2.0}{m/s}$. When the hand lets go, only the friction is left: $F_\text{net} = \qty{-1.0}{N}$ and $a = \qty{-0.50}{m/s^2}$. The cart slows down and stops $\qty{2.0}{m/s} / \qty{0.50}{m/s^2} = \qty{4.0}{s}$ later. Once the cart is at rest, the friction is gone too, and the cart stays at rest.
 
 ::: figure fig:snd-push-stops {fig=s14-07-push-stops width=1}
 A push of \qty{3.0}{N} for \qty{2.0}{s} on a cart of \qty{2.0}{kg}, against a friction of \qty{1.0}{N} (made-up values). (a) The net force against the time. (b) The acceleration, the same shape divided by the mass. (c) The velocity: it rises while the hand pushes, and falls in a straight line to zero after the hand lets go.
@@ -30,7 +30,7 @@ A push of \qty{3.0}{N} for \qty{2.0}{s} on a cart of \qty{2.0}{kg}, against a fr
 
 ## The velocity from the area
 
-In @sec:acc-area the area under a velocity-time graph gave the displacement. The same idea works one step up. Over a short time $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$: the area of a thin strip under the acceleration-time graph. Add the strips, and you get the rule: *the change of velocity between two times is the area under the acceleration-time graph between those times.* As in @sec:acc-area, an area below the time axis counts as negative.
+In @sec:acc-area the area under a velocity-time graph gave the displacement. The same idea applies to the acceleration-time graph. Over a short time $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$: the area of a thin strip under the acceleration-time graph. Add the strips to get the rule. *The change of velocity between two times is the area under the acceleration-time graph between those times.* As in @sec:acc-area, an area below the time axis counts as negative.
 
 In @fig:snd-force-graph the area under the acceleration graph from 0 to \qty{2.0}{s} is a triangle, $\frac{1}{2} \times \qty{2.0}{s} \times \qty{2.0}{m/s^2} = \qty{2.0}{m/s}$. From \qty{2.0}{s} to \qty{4.0}{s} it is a rectangle, $\qty{2.0}{s} \times \qty{2.0}{m/s^2} = \qty{4.0}{m/s}$. The cart started at rest, so it ends with $\qty{2.0}{m/s} + \qty{4.0}{m/s} = \qty{6.0}{m/s}$, the height of the flat part of the velocity graph.
 

@@ -17,7 +17,7 @@ A puck slides east on smooth ice, seen from above, and gets a short kick to the 
 :::
 
 ::: misconception mis:snd-heavy-keeps-going (A heavy body needs a force to keep moving)
-"A light cart rolls on by itself, but a heavy one needs a push to keep it going." On a real floor a heavy body does need a larger push to keep a steady speed. The reason is the friction, which is larger on a heavy body, not the mass. On smooth ice or on an air track, where the friction is small, a heavy body coasts as well as a light one: the first law holds for every mass, @law:inr-first-law. The mass matters when the velocity changes. In the class experiment the same pull on twice the mass gives half the acceleration, @sec:snd-pull-and-response. So a heavy body is hard to start and hard to stop, and it is no harder to keep moving, @sec:snd-mass.
+"A light cart rolls on by itself, but a heavy one needs a push to keep it going." On a real floor a heavy body does need a larger push to keep a steady speed. The reason is the friction, which is larger on a heavy body, not the mass. On smooth ice or on an air track, where the friction is small, a heavy body coasts as well as a light one: the first law holds for every mass, @law:inr-first-law. The mass matters when the velocity changes. In the class experiment the same pull on twice the mass gives half the acceleration, @sec:snd-pull-and-response. So a heavy body is hard to start and hard to stop, @sec:snd-mass. But without friction, it does not need a force to keep moving.
 :::
 
 ::: misconception mis:snd-mass-weight (Mass and weight are the same)

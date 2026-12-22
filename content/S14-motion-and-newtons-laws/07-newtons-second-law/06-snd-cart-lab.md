@@ -9,7 +9,7 @@ Why $1/m$? The second law gives $a = F/m = F \times (1/m)$. If you plot $a$ agai
 ## The lab
 
 ::: lab lab:snd-band-cart (The acceleration of a cart under a steady pull) {kind=home kit=phone}
-*Goal.* Pull a toy cart with a rubber band at one stretch, measure its acceleration for three masses, and test that $a$ against $1/m$ is a straight line through the origin with the pull as its slope.
+*Goal.* Pull a toy cart with a rubber band at one stretch, and measure its acceleration for three masses. Then test that $a$ against $1/m$ is a straight line through the origin, with the pull as its slope.
 
 *Kit.* A toy cart or a skateboard with free wheels. A rubber band about \qty{10}{cm} long. A ruler. Masking tape. A phone with phyphox [@staacks2018]. A small box that holds the phone. Two books or two full bottles of water, as extra mass. A small plastic bottle, some water and a string. A kitchen scale. A cushion, and a wall or a heavy box behind it. A level floor about \qty{3}{m} long.
 

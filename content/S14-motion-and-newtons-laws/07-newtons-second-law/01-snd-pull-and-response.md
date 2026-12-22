@@ -81,7 +81,7 @@ Try it with run A3. The pull divided by the mass is $0.295 / 0.500 = 0.590$, and
 ::: example ex:snd-proportion (A new pull on a new mass)
 A steady pull of $F_1 = \qty{0.30}{N}$ gives the class cart of $m_1 = \qty{0.50}{kg}$ an acceleration of $a_1 = \qty{0.60}{m/s^2}$. The student puts two bars on the cart, so that its mass is $m_2 = \qty{1.00}{kg}$, and pulls with $F_2 = \qty{0.45}{N}$. Find the new acceleration. Leave out friction.
 
-The pull grows by the factor $F_2 / F_1 = 1.5$, so the acceleration grows by 1.5. The mass grows by the factor 2, so the acceleration falls by 2. Together,
+The pull grows by the factor $F_2 / F_1 = 1.5$, so the acceleration grows by the factor 1.5. The mass grows by the factor 2, so the acceleration falls by the factor 2. Together,
 $$ a_2 = a_1 \times \frac{F_2}{F_1} \times \frac{m_1}{m_2} = \qty{0.45}{m/s^2}. $$
 
 Check: the pull divided by the mass is $0.45 / 1.00 = 0.45$, the same number. @sec:snd-law gives this shorter way.
