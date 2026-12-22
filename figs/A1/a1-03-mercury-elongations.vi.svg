@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.53pt" height="135.65pt" viewBox="0 0 376.53 135.65">
 <!-- figure a1-03-mercury-elongations from figs/A1/a1-03-mercury-elongations.py, function mercury_elongations; fig:kep-mercury-elongations -->
-<metadata id="m3-figure">{"name": "a1-03-mercury-elongations", "source": "figs/A1/a1-03-mercury-elongations.py", "function": "mercury_elongations", "labels": ["fig:kep-mercury-elongations"], "sha256": "cc51a08eb26807d35a860599e662eed64cad486f86e36bde02920087b44586aa", "alt": "A graph of the greatest elongations of Mercury, in degrees, against the year, from 2010 to 2035. There are 164 points, filled for the eastern elongations and hollow for the western ones. They lie between two dashed lines, at 17.9 degrees, marked perihelion, and at 27.8 degrees, marked aphelion, and they fill the band between them in a pattern that repeats every few years."}</metadata>
+<metadata id="m3-figure">{"name": "a1-03-mercury-elongations", "source": "figs/A1/a1-03-mercury-elongations.py", "function": "mercury_elongations", "labels": ["fig:kep-mercury-elongations"], "sha256": "5ecd2f21993ecd276b05e0010420270b5a748ab1515356452086902c848d49d6", "sidecar": "2766416e2fc3d9fef6ed8b19e23a823be13d83e063350a27ba692fe930e5f081", "alt": "A graph of the greatest elongations of Mercury, in degrees, against the year, from 2010 to 2035. There are 164 points, filled for the eastern elongations and hollow for the western ones. They lie between two dashed lines, at 17.9 degrees, marked perihelion, and at 27.8 degrees, marked aphelion, and they fill the band between them in a pattern that repeats every few years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
