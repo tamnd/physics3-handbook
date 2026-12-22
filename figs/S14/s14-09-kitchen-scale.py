@@ -26,7 +26,8 @@ def scene(c, text):
 @figure("s14-09-kitchen-scale", size=(4.6, 1.6), panels=2, alt=ALT)
 def kitchen(a, b):
     a.caption = "at rest"
-    scene(a, f"{1000 * FLOUR_READ:.0f} g")
+    top = scene(a, f"{1000 * FLOUR_READ:.0f} g")
+    a.path([(top[0], top[1] + 0.4), (top[0], top[1] + 0.4)], color=None)   # the same height as (b), for alignment
 
     b.caption = "pressed by a finger"
     top = scene(b, f"{1000 * FINGER_READ:.0f} g")

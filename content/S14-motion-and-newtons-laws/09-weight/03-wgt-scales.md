@@ -10,7 +10,7 @@ Inside a bathroom scale there is a spring, or a small metal part that bends like
 
 The push of your feet on the scale and the normal force of the scale on you are a pair of the third law (@law:trd-third-law). They have the same size. So a bathroom scale measures the size of the normal force on you, @fig:wgt-bathroom-scale.
 
-::: figure fig:wgt-bathroom-scale {fig=s14-09-bathroom-scale width=0.9}
+::: figure fig:wgt-bathroom-scale {fig=s14-09-bathroom-scale width=1}
 A person stands at rest on a bathroom scale. In the middle, the forces on the person: the normal force of the scale up and the weight down. On the right, the forces on the scale: the push of the feet down and the normal force of the floor up. The weight of the scale is small and left out. The strokes mark a pair of the third law. All arrows are drawn to one scale.
 :::
 
@@ -60,7 +60,7 @@ Put a bathroom scale on a slope and stand on it. The top of the scale is now til
 A person stands still on a bathroom scale. (a) On a level floor: the normal force of the scale is as long as the weight. (b) On a slope: the normal force of the scale is tilted and shorter than the weight. The friction of the scale on the shoes points up the slope. All arrows are drawn to one scale.
 :::
 
-A tilted normal force that, with the friction, holds up your weight is smaller than your weight. So the scale reads less than on a level floor, and less on a steeper slope. Your mass and your weight have not changed. Chapter 10 finds how much less the scale reads.
+The normal force and the friction share the job of holding up your weight. So the normal force is smaller than your weight. The scale measures only the push perpendicular to its top, so it reads less than on a level floor. On a steeper slope it reads even less. Your mass and your weight have not changed. Chapter 10 finds how much less the scale reads.
 
 ::: check chk:wgt-scales
 1. What does a bathroom scale measure? Why does it show your mass when you stand still on it on a level floor?
