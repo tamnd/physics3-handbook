@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:wsp-doppler
 1. Nguồn chuyển động: $f' = f/(1 - 1/10) = \qty{555.6}{Hz}$. Người quan sát chuyển động: $f' = f(1 + 1/10) = \qty{550}{Hz}$. Hai giá trị khác nhau vì nguồn chuyển động làm thay đổi bước sóng trong không khí, còn người quan sát chuyển động thì không.
 2. Không. Trong hệ quy chiếu của không khí, còi đi ra xa bạn với tốc độ $\qty{15}{m/s}$ và bạn đi về phía nó với tốc độ $\qty{15}{m/s}$, nên $f' = f(v + 15)/(v + 15) = f$. Ngoài ra, khoảng cách giữa hai bên không đổi, nên các đỉnh sóng tới nơi đều đặn như khi chúng rời đi.
-3. Không. Khi xe còn ở xa, đường ngắm gần như dọc theo con đường, $\cos\theta \approx 1$, và độ cao của âm giữ gần $fv/(v - v_\mathrm{src})$. Nó chỉ giảm trong lúc xe đi qua. Độ to tăng khi xe tới gần, và tai có thể nhầm điều này là độ cao tăng.
+3. Không. Khi xe còn ở xa, đường ngắm gần như dọc theo con đường, $\cos\theta \approx 1$, và cao độ giữ gần $fv/(v - v_\mathrm{src})$. Nó chỉ giảm trong lúc xe đi qua. Độ to tăng khi xe tới gần, và tai có thể nhầm điều này với cao độ tăng.
 4. $\theta_\mathrm{M} = \arcsin(1/1{,}2) = 56{,}4^\circ$.
 :::
 
@@ -77,7 +77,7 @@ Với tổng, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Bên trong hình vuông $X > 0$ và $
 :::
 
 ::: solution exr:wsp-drum-tune
-(a) Theo @eq:wsp-drum-frequencies, $v = 2\pi R f_{01}/j_{01} = 2\pi \times \qty{0.18}{m} \times \qty{147}{Hz}/2{,}405 = \qty{69.1}{m/s}$. Khi đó $S = \sigma v^2 = \qty{0.35}{kg/m^2} \times (\qty{69.1}{m/s})^2 = \qty{1.67e3}{N/m}$. (b) $f_{11} = 1{,}593 \times \qty{147}{Hz} = \qty{234}{Hz}$, $f_{21} = 2{,}136 \times \qty{147}{Hz} = \qty{314}{Hz}$ và $f_{02} = 2{,}295 \times \qty{147}{Hz} = \qty{337}{Hz}$. Mode (2, 1) gần $\qty{294}{Hz}$ nhất. Nó bằng $\qty{314}{Hz}/\qty{294}{Hz} = 1{,}068$ lần quãng tám, cao quá 6,8 phần trăm. Một độ lệch cỡ này nghe ra dễ dàng. (c) Không. Thay đổi $S$ làm thay đổi $v$, và do đó làm mọi tần số thay đổi cùng một hệ số. Tỉ số $f_{21}/f_{01} = j_{21}/j_{01} = 2{,}136$ đến từ các nghiệm của hàm Bessel và giữ nguyên. Để thay đổi các tỉ số, người làm trống phải thay đổi chính mặt trống, chẳng hạn đắp thêm khối lượng vào giữa mặt trống, như trên trống tabla.
+(a) Theo @eq:wsp-drum-frequencies, $v = 2\pi R f_{01}/j_{01} = 2\pi \times \qty{0.18}{m} \times \qty{147}{Hz}/2{,}405 = \qty{69.1}{m/s}$. Khi đó $S = \sigma v^2 = \qty{0.35}{kg/m^2} \times (\qty{69.1}{m/s})^2 = \qty{1.67e3}{N/m}$. (b) $f_{11} = 1{,}593 \times \qty{147}{Hz} = \qty{234}{Hz}$, $f_{21} = 2{,}136 \times \qty{147}{Hz} = \qty{314}{Hz}$ và $f_{02} = 2{,}295 \times \qty{147}{Hz} = \qty{337}{Hz}$. Mode (2, 1) gần $\qty{294}{Hz}$ nhất. Nó bằng $\qty{314}{Hz}/\qty{294}{Hz} = 1{,}068$ lần quãng tám, tức là cao hơn 6,8 phần trăm. Tai dễ dàng nghe ra một độ lệch cỡ này. (c) Không. Thay đổi $S$ làm thay đổi $v$, và do đó làm mọi tần số thay đổi cùng một hệ số. Tỉ số $f_{21}/f_{01} = j_{21}/j_{01} = 2{,}136$ được tính từ các nghiệm của hàm Bessel và giữ nguyên. Để thay đổi các tỉ số, người làm trống phải thay đổi chính mặt trống, chẳng hạn đắp thêm khối lượng vào giữa mặt trống, như trên trống tabla.
 :::
 
 ::: answer exr:wsp-timpani-data
@@ -109,7 +109,7 @@ Với tổng, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Bên trong hình vuông $X > 0$ và $
 :::
 
 ::: solution exr:wsp-voice-estimate
-(a) Công suất đi qua một mặt cầu bán kính $\qty{1}{m}$, nên $P = 4\pi r^2 I$. Khi nói chuyện, $P = 4\pi(\qty{1}{m})^2(\qty{1e-6}{W/m^2}) = \qty{1.3e-5}{W}$. Khi hét, $P = \qty{1.3e-2}{W}$. (b) Cường độ của nhiều giọng nói cộng lại, nên các công suất cộng lại: $50\,000 \times \qty{1.3e-2}{W} = \qty{630}{W}$. Đó là khoảng mười bóng đèn $\qty{60}{W}$, từ đám đông ồn ào nhất có thể có. Âm thanh mang rất ít công suất: tai là một máy dò rất nhạy.
+(a) Công suất đi qua một mặt cầu bán kính $\qty{1}{m}$, nên $P = 4\pi r^2 I$. Khi nói chuyện, $P = 4\pi(\qty{1}{m})^2(\qty{1e-6}{W/m^2}) = \qty{1.3e-5}{W}$. Khi hét, $P = \qty{1.3e-2}{W}$. (b) Cường độ của nhiều giọng nói cộng lại, nên các công suất cộng lại: $50\,000 \times \qty{1.3e-2}{W} = \qty{630}{W}$. Đám đông ồn ào nhất có thể có cũng chỉ bằng khoảng mười bóng đèn $\qty{60}{W}$. Âm thanh mang rất ít công suất: tai là một máy dò rất nhạy.
 :::
 
 ::: answer exr:wsp-air-absorption
@@ -153,7 +153,7 @@ Với tổng, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Bên trong hình vuông $X > 0$ và $
 :::
 
 ::: answer exr:wsp-lab-semitone
-(a) $1{,}0370$, tức 0,63 nửa cung. (b) $\qty{9.82}{m/s}$. (c) Khoảng $\qty{0.96}{s}$: nhanh hơn một vòng mỗi giây, như vậy không an toàn. (d) Quãng mà tai nghe vẫn như cũ, nhưng độ dịch tính bằng héc tăng gấp đôi và tốc độ suy ra từ các số đọc chính xác gấp đôi.
+(a) $1{,}0370$, tức 0,63 nửa cung. (b) $\qty{9.82}{m/s}$. (c) Khoảng $\qty{0.96}{s}$: nhanh hơn một vòng mỗi giây, như vậy không an toàn. (d) Quãng mà tai nghe vẫn như cũ, nhưng độ dịch tính bằng hertz tăng gấp đôi và tốc độ suy ra từ các số đọc chính xác gấp đôi.
 :::
 
 ::: solution exr:wsp-lab-semitone
@@ -173,5 +173,5 @@ Với tổng, $z_+ = XY(6 - 4X^2 - 4Y^2)$. Bên trong hình vuông $X > 0$ và $
 :::
 
 ::: hint exr:wsp-lab-inside
-(a) Vận tốc hướng thế nào so với đường từ điện thoại tới $O$? (b) Đặt $O$ ở gốc toạ độ, điện thoại B tại $(D, 0)$ và điện thoại tại $r(\cos\alpha, \sin\alpha)$ với vận tốc $u(-\sin\alpha, \cos\alpha)$. Chứng minh rằng phần của vận tốc hướng về điện thoại B là $-uD\sin\alpha/s$, với $s^2 = r^2 + D^2 - 2rD\cos\alpha$ là bình phương khoảng cách giữa chúng. Tìm giá trị lớn nhất của $\sin^2\alpha/s^2$ như một hàm của $c = \cos\alpha$: đạo hàm bằng không khi $rDc^2 - (r^2 + D^2)c + rD = 0$, nên $c = r/D$ hoặc $c = D/r$. Lấy nghiệm có $|c| \le 1$. (c) Dùng @eq:wsp-doppler với tốc độ $uD/r$.
+(a) Vận tốc hướng thế nào so với đường từ điện thoại tới $O$? (b) Đặt $O$ ở gốc tọa độ, điện thoại B tại $(D, 0)$ và điện thoại tại $r(\cos\alpha, \sin\alpha)$ với vận tốc $u(-\sin\alpha, \cos\alpha)$. Chứng minh rằng phần của vận tốc hướng về điện thoại B là $-uD\sin\alpha/s$, với $s^2 = r^2 + D^2 - 2rD\cos\alpha$ là bình phương khoảng cách giữa chúng. Tìm giá trị lớn nhất của $\sin^2\alpha/s^2$ như một hàm của $c = \cos\alpha$: đạo hàm bằng không khi $rDc^2 - (r^2 + D^2)c + rD = 0$, nên $c = r/D$ hoặc $c = D/r$. Lấy nghiệm có $|c| \le 1$. (c) Dùng @eq:wsp-doppler với tốc độ $uD/r$.
 :::
