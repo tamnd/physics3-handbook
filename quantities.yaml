@@ -3840,6 +3840,42 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: A1/04-light-and-telescopes
+# A1 chapter 5, sections 03 and 04 (part B)
+- symbol: E_n
+  name: energy of the level n of hydrogen
+  dim: M L^2 T^-2
+  unit: J
+  home: A1/05-spectra
+- symbol: n
+  name: number of a level of hydrogen
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: B
+  name: Balmer's constant
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: X
+  name: mass fraction of hydrogen
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: Y
+  name: mass fraction of helium
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: Z
+  name: mass fraction of the elements heavier than helium
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
 # A1 chapter 6, sections 05 and 07 (part C)
 - symbol: m_X
   name: apparent magnitude in the band X

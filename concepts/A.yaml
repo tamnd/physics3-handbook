@@ -378,21 +378,26 @@
 - id: emission-spectrum
   term:
     en: emission spectrum
+    vi: quang phổ phát xạ
   forms:
     en: [emission spectra]
-  home: A1/05-spectra
+    vi: [các quang phổ phát xạ]
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [spectrum]
 - id: absorption-spectrum
   term:
     en: absorption spectrum
+    vi: quang phổ hấp thụ
   forms:
     en: [absorption spectra]
-  home: A1/05-spectra
+    vi: [các quang phổ hấp thụ]
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [continuous-spectrum]
 - id: kirchhoffs-laws-of-spectra
   term:
     en: "Kirchhoff's laws of spectra"
-  home: A1/05-spectra
+    vi: các định luật Kirchhoff về quang phổ
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [continuous-spectrum, emission-spectrum, absorption-spectrum]
 - id: spectroscope
   term:
@@ -404,14 +409,17 @@
 - id: fraunhofer-line
   term:
     en: Fraunhofer line
+    vi: vạch Fraunhofer
   forms:
     en: [Fraunhofer lines]
-  home: A1/05-spectra
+    vi: [các vạch Fraunhofer]
+  home: A1/05-spectra/04-spc-sun-lines
   prerequisites: [absorption-spectrum]
 - id: balmer-series
   term:
     en: Balmer series
-  home: A1/05-spectra
+    vi: dãy Balmer
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [emission-spectrum, wavelength]
 - id: radial-velocity
   term:

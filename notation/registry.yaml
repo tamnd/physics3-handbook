@@ -525,6 +525,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the exponent of a power of ten
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: the number of a level of hydrogen
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -603,6 +606,9 @@ symbols:
         meaning: an eigenvalue
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
+        meaning: the wavelength
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
         meaning: the wavelength
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
@@ -945,6 +951,9 @@ symbols:
       # Q1 chapter 1, The problems of 1900
       - scope: Q1/01-problems-of-1900
         meaning: the position of a line on a photo, in pixels
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: the mass fraction of hydrogen in the Sun
   - latex: 'Z'
     meaning: the complex impedance
     concept: impedance
@@ -957,6 +966,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the zero point of a parallax of Gaia
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: the mass fraction of the elements heavier than helium in the Sun
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -1308,6 +1320,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the reading of Rubens and Kurlbaum on the scale of their paper
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: the energy of a photon, or the difference of energy between two levels of an atom
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -1560,6 +1575,10 @@ symbols:
   - latex: 'Y'
     meaning: Young's modulus
     volume: M2
+    local:
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: the mass fraction of helium in the Sun
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -1836,6 +1855,10 @@ symbols:
     macro: 'E_n'
     meaning: the energy of mode n
     volume: M2
+    local:
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: the energy of the level n of hydrogen
   # F3 Mathematical Methods for Physics I, chapter 1
   - latex: '\lvert \mathbf{a} \rvert'
     macro: '\lvert \mathbf{a} \rvert'
@@ -2593,6 +2616,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the baseline of an interferometer
+      # A1 chapter 5, sections 03 and 04 (part B)
+      - scope: A1/05-spectra
+        meaning: Balmer's constant
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$

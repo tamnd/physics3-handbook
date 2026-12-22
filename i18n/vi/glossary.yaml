@@ -3256,6 +3256,37 @@ entries:
     home: A1
     source: university textbooks
     note: the point of the sky towards which the proper motions of the stars of a moving cluster point
+  # A1 chapter 5, sections 03 and 04 (part B)
+  - en: emission spectrum
+    vi: quang phổ phát xạ
+    home: A1
+    source: university textbooks
+    note: the bright lines of a hot thin gas on a dark ground
+  - en: absorption spectrum
+    vi: quang phổ hấp thụ
+    home: A1
+    source: university textbooks
+    note: a continuous spectrum crossed by dark lines
+  - en: "Kirchhoff's laws of spectra"
+    vi: các định luật Kirchhoff về quang phổ
+    home: A1
+    source: university textbooks
+    note: the three rules that say when a spectrum is continuous, bright-line or dark-line
+  - en: Fraunhofer line
+    vi: vạch Fraunhofer
+    home: A1
+    source: university textbooks
+    note: a dark line of the spectrum of the Sun
+  - en: prominence
+    vi: tai lửa
+    home: A1
+    source: university textbooks
+    note: a cloud of hot gas above the edge of the Sun
+  - en: mass fraction
+    vi: tỉ lệ khối lượng
+    home: A1
+    source: university textbooks
+    note: the part of the mass of a body that one element, or a group of elements, makes up
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
