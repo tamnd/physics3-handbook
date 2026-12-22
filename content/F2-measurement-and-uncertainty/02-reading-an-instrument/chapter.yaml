@@ -1,0 +1,7 @@
+title: Reading an instrument
+budget: 28  # the draft build of phb v0.1.6 counts 28 pages; the figures stay
+concepts: [instrument-resolution, half-width, standard-uncertainty, rectangular-distribution, triangular-distribution, u-shaped-distribution, calibration, measurement-correction, maximum-permissible-error, type-b-evaluation, sampling-rate, sampling-interval]
+figures: [f2-02-opening, f2-02-predict, f2-02-digital-interval, f2-02-analogue-scale, f2-02-rectangular, f2-02-triangular-sum, f2-02-u-shaped, f2-02-shapes, f2-02-certificate, f2-02-ruler-caliper, f2-02-sampled-peak, f2-02-peak-error, f2-02-lab-setup, f2-02-lab-record, f2-02-exr-voltmeter]
+sims: []
+data: [accelerometer-specs]
+sources: [jcgm2008gum, jcgm2012vim, tcvn2009vim, tcvn2013gum, eu2014mid, bosch2020bmi160, st2024lsm6dso, staacks2018, stigler1986, taylor1997, hughes2010]

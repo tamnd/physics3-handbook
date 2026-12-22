@@ -18,6 +18,12 @@ hyperfine transition frequency of caesium-133: tần số chuyển tiếp siêu 
 voltage across the coil of a Kibble balance: hiệu điện thế giữa hai đầu cuộn dây của cân Kibble
 speed of the coil of a Kibble balance: tốc độ của cuộn dây của cân Kibble
 magnetic flux density: cảm ứng từ
+sampling rate: tần số lấy mẫu
+sampling interval: chu kì lấy mẫu
+amplitude of the acceleration of a swing: biên độ gia tốc của dao động
+angular frequency of a swing: tần số góc của dao động
+RMS noise of an accelerometer: giá trị hiệu dụng của nhiễu cảm biến gia tốc
+half-width of a peak time set by the noise: nửa độ rộng của thời điểm đỉnh do nhiễu
 
 # M1 Mechanics
 
