@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-lab-recovery.py in Vietnamese.
+'rest, 68': 'nghỉ, 68'
+'simulated': 'mô phỏng'
+? 'A graph of the heart rate per minute, from 60 to 130, against the time after the stepping in seconds, from 0 to 300. Eight dots with short error bars fall fast and then more slowly: 124 at 0, 112 at 30, 102 at 60, 95 at 90, 90 at 120, 83 at 180, 79 at 240 and 76 at 300 seconds. A dashed level line at 68 marks the rest. The record is simulated.'
+: 'Một đồ thị của nhịp tim mỗi phút, từ 60 tới 130, theo thời gian sau khi bước tính bằng giây, từ 0 tới 300. Tám chấm với các thanh sai số ngắn giảm nhanh rồi chậm hơn: 124 ở 0, 112 ở 30, 102 ở 60, 95 ở 90, 90 ở 120, 83 ở 180, 79 ở 240 và 76 ở 300 giây. Một đường nằm ngang nét đứt ở 68 đánh dấu mức nghỉ. Bản ghi là mô phỏng.'

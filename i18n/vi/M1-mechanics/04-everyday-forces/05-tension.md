@@ -1,18 +1,18 @@
 ---
 title: Lực căng, dây và ròng rọc
 source: content/M1-mechanics/04-everyday-forces/05-tension.md
-source_hash: "aa2d20e0"
+source_hash: "c2d736ca"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Dây thừng, dây sợi, dây cáp và xích đều kéo. Chúng truyền lực từ chỗ này sang chỗ khác, và truyền cả qua các góc. Mục này định nghĩa lực căng của dây, chỉ ra ròng rọc làm gì với lực căng, và tìm hiểu vì sao vài vòng dây quấn quanh một cái cọc có thể giữ được cả một con tàu.
+Một thủy thủ có thể dùng một tay giữ được cả con thuyền trước gió, nếu sợi dây đã quấn vài vòng quanh một cái cọc trên bến. Dây thừng, dây cáp và xích truyền lực từ chỗ này sang chỗ khác, kể cả qua chỗ ngoặt, và chúng chỉ có thể kéo. Mục này định nghĩa lực căng của dây, xem ròng rọc làm gì với lực căng, và tìm hiểu vì sao chỉ vài vòng dây quanh cọc là đủ.
 
 ## Dây lí tưởng
 
-Hãy tưởng tượng cắt sợi dây tại một điểm. Tại đó hai phần dây kéo nhau bằng hai lực bằng nhau và ngược chiều, như định luật III Newton nói. **Lực căng** $F_T$ của dây tại điểm đó là độ lớn của lực kéo này. Nó là một lực, đo bằng niutơn. Dây chỉ có thể kéo, nên lực căng không bao giờ âm. Dây bị chùng có lực căng bằng không.
+Hãy tưởng tượng cắt sợi dây tại một điểm. Tại đó hai phần dây kéo nhau bằng hai lực bằng nhau và ngược chiều, như định luật 3 Newton nói. **Lực căng** $F_T$ của dây tại điểm đó là độ lớn của lực kéo này. Nó là một lực, đo bằng niutơn. Dây chỉ có thể kéo, nên lực căng không bao giờ âm. Dây bị chùng có lực căng bằng không.
 
-@fig:ideal-rope vẽ một đoạn dây ngắn khối lượng $\Delta m$, bị phần dây ở mỗi bên kéo. Định luật II Newton theo phương của dây cho $F_{T,2} - F_{T,1} = \Delta m\,a$. Hai lực căng chỉ khác nhau một lượng bằng lực cần để làm đoạn dây đó có gia tốc. Dây lí tưởng không có khối lượng, nên với nó $F_{T,2} = F_{T,1}$.
+@fig:ideal-rope vẽ một đoạn dây ngắn khối lượng $\Delta m$, bị phần dây ở mỗi bên kéo. Định luật 2 Newton theo phương của dây cho $F_{T,2} - F_{T,1} = \Delta m\,a$. Hai lực căng chỉ khác nhau một lượng bằng lực cần để làm đoạn dây đó có gia tốc. Dây lí tưởng không có khối lượng, nên với nó $F_{T,2} = F_{T,1}$.
 
 ::: figure fig:ideal-rope {fig=m1-04-ideal-rope width=0.9}
 (a) Một đoạn dây ngắn với các lực kéo $F_{T,1}$ và $F_{T,2}$ của dây ở hai bên. Với dây không có khối lượng, hai lực kéo này bằng nhau. (b) Một sợi dây nặng treo vào móc: lực căng tăng từ không ở đầu tự do đến toàn bộ trọng lượng của dây ở đầu trên.
@@ -38,7 +38,7 @@ Hãy nhìn khối ròng rọc động ở hình (c) của @fig:pulley-systems. N
 
 ## Dây quấn quanh cọc
 
-Thủy thủ buộc thuyền vào một cái cọc trên bến bằng vài vòng dây. Một lực kéo nhỏ ở đầu tự do giữ được lực kéo lớn của con thuyền. Ma sát giữa dây và cọc làm việc này, và hiệu ứng tăng nhanh theo số vòng dây.
+Người thủy thủ ở đầu mục giữ được con thuyền theo cách này. Lực anh kéo ở đầu tự do nhỏ, và lực ma sát giữa dây và cọc giữ phần còn lại. Hiệu ứng này tăng rất nhanh theo số vòng dây.
 
 Xét một sợi dây quấn quanh một cái cọc tròn cố định, như trong @fig:rope-element. Tải kéo một đầu với lực căng $F_{T,1}$, còn bạn giữ đầu kia với lực căng nhỏ hơn $F_{T,2}$. Gọi $\theta$ là góc ôm của dây, tính bằng radian: một vòng đủ là $2\pi$. Xét một đoạn dây ngắn tiếp xúc với cọc, ứng với góc nhỏ $\mathrm{d}\theta$.
 
@@ -54,14 +54,14 @@ $$ F_{T,1} = F_{T,2}\,e^{\mu_s\theta}. $$ {#eq:capstan}
 Hai vế đều có đơn vị của lực, còn $\mu_s\theta$ không có đơn vị, đúng như đối số của hàm mũ phải thế.
 :::
 
-@eq:capstan là **phương trình tời** (capstan equation). Tời là cái trống trên tàu mà thủy thủ quay để kéo dây hay xích neo lên. Phương trình cho tải lớn nhất mà một lực giữ $F_{T,2}$ có thể giữ được. Có ba điều ở nó làm phần lớn mọi người ngạc nhiên. Bán kính của cọc không có mặt trong phương trình. Tải tăng theo hàm mũ của góc, nên mỗi vòng thêm vào nhân tải lên cùng một thừa số $e^{2\pi\mu_s}$. Và thừa số đó lớn: với $\mu_s = 0{,}30$, một vòng cho thừa số 6,6, còn ba vòng cho 286. @fig:capstan-curve vẽ thừa số này theo số vòng dây.
+@eq:capstan là **phương trình tời** (capstan equation). Tời là cái trống trên tàu mà thủy thủ quay để kéo dây hay xích neo lên. Phương trình cho tải lớn nhất mà một lực giữ $F_{T,2}$ có thể giữ được. Có ba điều ở nó có thể làm bạn ngạc nhiên. Bán kính của cọc không có mặt trong phương trình. Tải tăng theo hàm mũ của góc, nên mỗi vòng thêm vào nhân tải lên cùng một thừa số $e^{2\pi\mu_s}$. Và thừa số đó lớn: với $\mu_s = 0{,}30$, một vòng cho thừa số 6,6, còn ba vòng cho 286. @fig:capstan-curve vẽ thừa số này theo số vòng dây.
 
 ::: figure fig:capstan-curve {fig=m1-04-capstan-curve width=0.85}
-Tỉ số lớn nhất $F_{T,1}/F_{T,2}$ giữa tải và lực giữ, theo số vòng dây quấn quanh cọc, với $\mu_s = 0{,}20$, 0,30 và 0,50. Trục đứng có thang logarit, nên mỗi đường cong là một đường thẳng: mỗi vòng nhân tỉ số lên $e^{2\pi\mu_s}$.
+Tỉ số lớn nhất $F_{T,1}/F_{T,2}$ giữa tải và lực giữ, theo số vòng dây quấn quanh cọc, với $\mu_s = 0{,}20$; 0,30 và 0,50. Trục đứng có thang logarit, nên mỗi đường cong là một đường thẳng: mỗi vòng nhân tỉ số lên $e^{2\pi\mu_s}$.
 :::
 
 ::: example ex:boat-post (Số vòng dây trên cọc)
-Trong gió mạnh, một con thuyền kéo dây neo của nó với lực 4,0 kN. Dây vòng quanh một cái cọc gỗ trên bến, với $\mu_s = 0{,}30$ giữa dây và cọc. Bạn có thể giữ đầu tự do bằng 50 N. Bạn cần bao nhiêu vòng dây?
+Trong gió mạnh, một con thuyền kéo dây neo của nó với lực 4,0 kN. Dây vòng quanh một cái cọc gỗ trên bến, với $\mu_s = 0{,}30$ giữa dây và cọc. Bạn có thể giữ đầu tự do bằng lực 50 N. Bạn cần bao nhiêu vòng dây?
 
 @fig:ex-boat-post vẽ cái cọc nhìn từ trên xuống. Tỉ số của hai lực căng là $\qty{4000}{N} / \qty{50}{N} = 80$. @eq:capstan cho
 $$ \theta = \frac{\ln 80}{\mu_s} = \frac{4.382}{0.30} = \qty{14.6}{rad} = 2.32\ \text{turns}. $$
@@ -71,7 +71,7 @@ Kiểm tra: với $\mu_s = 0$, công thức cho $F_{T,1} = F_{T,2}$, tức là r
 :::
 
 ::: figure fig:ex-boat-post {fig=m1-04-ex-boat-post width=0.7}
-@ex:boat-post. Cái cọc nhìn từ trên xuống, với sợi dây quấn quanh. Con thuyền kéo một đầu với 4,0 kN, và một bàn tay giữ đầu kia với 50 N. Dây ôm cọc một góc $\theta$.
+@ex:boat-post. Cái cọc nhìn từ trên xuống, với sợi dây quấn quanh. Con thuyền kéo một đầu với lực 4,0 kN, và một bàn tay giữ đầu kia với lực 50 N. Dây ôm cọc một góc $\theta$.
 :::
 
 Phương trình này cũng dùng được theo chiều ngược lại. Khi bạn hạ một vật nặng bằng dây vắt qua một thanh cố định, vật kéo với lực $F_{T,1}$, và bạn chỉ cần $F_{T,1}e^{-\mu_k\theta}$ để thả nó xuống từ từ, lúc này với ma sát trượt. Người leo núi dùng điều này để thả nhau xuống bằng một lực kéo nhỏ, và thiết bị hãm dây (belay) là một cái cọc nhỏ có góc ôm lớn.

@@ -1,0 +1,10 @@
+key: jackson1999
+type: book
+authors: [John David Jackson]
+title: Classical Electrodynamics
+edition: 3
+publisher: Wiley
+address: New York
+year: 1999
+open: false
+note: The graduate text of electrodynamics. Its Section 7.10 derives the Kramers-Kronig relations for the permittivity from causality and gives the sum rule of the oscillator strengths. F4 Chapter 2 points to it for the relations in a medium.

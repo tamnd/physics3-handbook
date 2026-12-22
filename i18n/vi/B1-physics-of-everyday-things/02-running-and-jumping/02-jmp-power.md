@@ -1,7 +1,7 @@
 ---
 title: Công suất của một lần nhảy
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/02-jmp-power.md
-source_hash: "91f42a6c"
+source_hash: "d35565f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -78,13 +78,13 @@ Với sai số chuẩn, công suất đỉnh thật của sinh viên này có l�
 Công suất đỉnh của một lần bật nhảy từ tư thế khuỵu gối theo hệ thức của Sayers và các cộng sự (@eq:jmp-sayers), theo khối lượng cơ thể, với các điểm số bật nhảy chạm tay $\qty{30}{cm}$, $\qty{45}{cm}$ và $\qty{60}{cm}$. Dải tô màu là khoảng khối lượng cơ thể của mẫu, từ khoảng $\qty{45}{kg}$ tới $\qty{109}{kg}$; ngoài dải, các đường là phép ngoại suy. Chấm là @ex:jmp-sayers.
 :::
 
-Chúng ta có thể thử phép khớp trên bản ghi mô hình, một cách thận trọng. Nếu bàn tay giữ độ cao của nó so với khối tâm, lần nhảy mô hình có điểm số chạm tay khoảng $\qty{51.1}{cm}$, từ @sec:jmp-standing-jump. Với $\qty{70}{kg}$, @eq:jmp-sayers cho $\qty{4.22}{kW}$. Đỉnh của @fig:jmp-power-time là $\qty{4.49}{kW}$. Hiệu số là 6 phần trăm, nhỏ hơn một sai số chuẩn. Mô hình là một lần bật nhảy có nhún và điểm số chạm tay của nó là một ước lượng, nên sự phù hợp này là một phép kiểm tra thô, không phải một phép thử.
+Chúng ta có thể thử phép khớp trên bản ghi mô hình, một cách thận trọng. Nếu bàn tay giữ độ cao của nó so với khối tâm, lần nhảy mô hình có điểm số chạm tay khoảng $\qty{51.1}{cm}$, từ @sec:jmp-standing-jump. Với $\qty{70}{kg}$, @eq:jmp-sayers cho $\qty{4.22}{kW}$. Đỉnh của @fig:jmp-power-time là $\qty{4.49}{kW}$. Hiệu số là 6 phần trăm, nhỏ hơn một sai số chuẩn. Phép khớp đến từ các lần bật nhảy từ tư thế khuỵu gối, nhưng mô hình là một lần bật nhảy có nhún, và điểm số chạm tay của nó là một ước lượng. Vậy sự phù hợp này là một phép kiểm tra thô, không phải một phép thử.
 
 ## Công suất trên mỗi kilôgam cơ
 
 Không phải toàn bộ cơ thể tham gia đẩy. Công suất đến từ các cơ duỗi hông, đầu gối và cổ chân. Gọi $\phi$ là phần khối lượng cơ thể nằm trong các cơ này. Làm giá trị mô hình, chúng ta lấy $\phi = 0{,}20$; phần thật khác nhau giữa người này và người khác, và giá trị này là một giả thiết, không phải một phép đo. Với sinh viên của @ex:jmp-sayers, các cơ là $0{,}20 \times \qty{70}{kg} = \qty{14}{kg}$, và công suất đỉnh trên mỗi kilôgam cơ là
 $$ \frac{\qty{3848}{W}}{\qty{14}{kg}} = \qty{275}{W/kg} . $$
-Với đỉnh của bản ghi mô hình, nó là $\qty{4491}{W}/\qty{14}{kg} = \qty{321}{W/kg}$. Các giá trị này gần công suất lớn nhất mà cơ của động vật có xương sống có thể cho, vài trăm oát trên mỗi kilôgam. Một người bật nhảy tại chỗ dùng các cơ của chân gần giới hạn của chúng.
+Với đỉnh của bản ghi mô hình, nó là $\qty{4491}{W}/\qty{14}{kg} = \qty{321}{W/kg}$. Các giá trị này gần công suất trên mỗi kilôgam lớn nhất từng đo được ở bất kì cơ nào. Trong một lần cất cánh, cơ bay của chim cút cho trung bình $\qty{390}{W/kg}$, và các bó sợi cơ trong phòng thí nghiệm cho nhiều nhất $\qty{433}{W/kg}$ [@askew2001]. Một người bật nhảy tại chỗ dùng các cơ của chân gần giới hạn của chúng.
 
 Con số này là điểm bắt đầu của lập luận trong @sec:jmp-scaling. Một con vật nhỏ có chân ngắn, nên quãng đường đẩy của nó ngắn và thời gian đẩy của nó ngắn. Để cho cùng năng lượng trên mỗi kilôgam trong một thời gian ngắn hơn nhiều, nó cần một công suất trên mỗi kilôgam cơ lớn hơn nhiều. Không cơ nào có thể cho công suất đó. Bọ chét và châu chấu giải bài toán này theo một cách khác, như mục đó cho thấy.
 

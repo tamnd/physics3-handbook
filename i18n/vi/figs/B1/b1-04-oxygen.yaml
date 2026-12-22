@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-oxygen.py in Vietnamese.
+'$\text{rest, } 82.9\ \mathrm{W}$': '$\text{nghỉ, } 82.9\ \mathrm{W}$'
+'$\text{10.8 MET, } 895\ \mathrm{W}$': '$\text{10,8 MET, } 895\ \mathrm{W}$'
+? 'A graph of the metabolic power in watts, from 0 to 1100, against the oxygen use in litres per minute, from 0 to 3. A straight line rises from the origin with a narrow shaded band around it, labelled 20.3 kJ/L. A dot near the bottom marks rest, 0.245 litres per minute and 82.9 watts; a dot high up marks 10.8 MET, 2.646 litres per minute and 895 watts.'
+: 'Một đồ thị của công suất chuyển hoá tính bằng oát, từ 0 tới 1100, theo mức dùng oxi tính bằng lít mỗi phút, từ 0 tới 3. Một đường thẳng đi lên từ gốc toạ độ với một dải tô bóng hẹp quanh nó, được ghi 20,3 kJ/L. Một chấm ở gần phía dưới đánh dấu trạng thái nghỉ, 0,245 lít mỗi phút và 82,9 oát; một chấm ở trên cao đánh dấu 10,8 MET, 2,646 lít mỗi phút và 895 oát.'

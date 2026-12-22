@@ -18,14 +18,16 @@ The photoelectric effect is the first step of the photomultiplier tube, which co
 
 ## Other books
 
-Krane gives the photoelectric effect with Millikan's line and a table of work functions [@krane2019]. Eisberg and Resnick give Einstein's argument and the classical delay in more detail [@eisberg1985].
+Krane gives the photoelectric effect with Millikan's line and a table of work functions [@krane2019]. Eisberg and Resnick give Einstein's argument and the classical delay in more detail [@eisberg1985]. The paper of Hecht, Shlaer and Pirenne on the threshold of vision is short and clear, and it can be read with this chapter [@hecht1942]. Shockley and Queisser derive the limit of the efficiency of a solar cell from the balance of the light that a cell absorbs and sends out [@shockley1961].
 
 ## Talk about it
 
 - A wave explains interference, and photons explain the photoelectric effect. Before 1923, which of the two would you have trusted, and why?
 - The work function of a metal changes with a few layers of gas on its surface. What does this say about where the photoelectrons come from?
 - Lenard found the main facts in 1902, and Einstein explained them in 1905, but the decisive measurement came only in 1916. What made it so hard?
+- The LED lab gives $h$ to about 15 percent, and Millikan's tube to about 1 percent. Which errors of the LED lab could a better design remove, and which come from the LEDs themselves?
+- Taylor's fringes stayed sharp with much less than one photon at a time in the apparatus. What does a single photon interfere with?
 
 ## Where it goes
 
-The rest of this chapter fits Millikan's data of 1916, counts photons in a beam, follows the effect into solar cells, cameras and the eye, and measures $h$ with LEDs. Chapter 5 gives the photon its momentum. In a semiconductor the same equation, with a band gap in the place of the work function, governs solar cells and LEDs, Volume C1. Volume Q2 gives the quantum theory of the absorption of light by an electron.
+Chapter 5 shows the momentum $h/\lambda$ of the photon at work, in the scattering of X-rays by electrons. In a semiconductor the same equation, with a band gap in the place of the work function, governs solar cells and LEDs, Volume C1. Volume Q2 gives the quantum theory of the absorption of light by an electron.

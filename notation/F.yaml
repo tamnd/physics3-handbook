@@ -361,6 +361,166 @@ symbols:
     concept: ""
     volume: F4/02-contour
     local: true
+  # Chapter 2, second half: the response of a linear system and the Kramers-Kronig relations. G, J, n, kappa,
+  # S and omega_d are local to the chapter.
+  - latex: '\chi'
+    macro: ""
+    meaning: response function; chi = chi' - i chi''
+    concept: response-function
+    volume: F4/02-contour
+    local: false
+  - latex: '\chi'''
+    macro: ""
+    meaning: in-phase part of the response
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: '\chi'''''
+    macro: ""
+    meaning: absorbing part of the response
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'G'
+    macro: ""
+    meaning: answer to a kick of unit impulse
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'J'
+    macro: ""
+    meaning: impulse of a kick
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\omega_\mathrm{d}'
+    macro: ""
+    meaning: real part of a pole of the oscillator, sqrt(omega_0^2 - gamma^2)
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: refractive index
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\kappa'
+    macro: ""
+    meaning: extinction index
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\mathrm{P}\!\int'
+    macro: ""
+    meaning: principal value of an integral
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'S'
+    macro: ""
+    meaning: strength of a line
+    concept: ""
+    volume: F4/02-contour
+    local: true
+  - latex: '\omega_\mathrm{p}'
+    macro: ""
+    meaning: plasma frequency
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  - latex: 'N_\mathrm{e}'
+    macro: ""
+    meaning: number of electrons in a unit volume
+    concept: ""
+    volume: F4/02-contour
+    local: false
+  # Chapter 3 takes the Fourier series to the transform of a single pulse. T, c_n, omega_n, tau, sigma, gamma,
+  # A, t_0, Delta t, Delta omega and Delta nu_{1/2} are local to the chapter.
+  - latex: '\tilde{f}'
+    macro: ""
+    meaning: Fourier transform of f
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: period of a train of pulses
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 'c_n'
+    macro: ""
+    meaning: coefficient of the line at omega_n
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\omega_n'
+    macro: ""
+    meaning: angular frequency 2 pi n/T of a line
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: length of a rectangular pulse
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\operatorname{sinc}'
+    macro: ""
+    meaning: the function sin x/x
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: width of a Gaussian pulse exp(-t^2/2 sigma^2)
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: rate of decay of the amplitude
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: rate of decay of the population of a state
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 't_0'
+    macro: ""
+    meaning: delay
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: 'f * g'
+    macro: ""
+    meaning: convolution of f and g
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: false
+  - latex: '\Delta t'
+    macro: ""
+    meaning: rms duration of a pulse
+    concept: time-bandwidth-product
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\Delta\omega'
+    macro: ""
+    meaning: rms bandwidth of a pulse
+    concept: time-bandwidth-product
+    volume: F4/03-fourier-transform
+    local: true
+  - latex: '\Delta\nu_{1/2}'
+    macro: ""
+    meaning: full width at half maximum of a spectrum
+    concept: ""
+    volume: F4/03-fourier-transform
+    local: true
   # F2 Measurement and Uncertainty
   # The source is the notation table of docs/plan/volumes/F2.md. Every F2 entry is local: to the volume (volume: F2)
   # or to one chapter, so that the meanings of the letters in F3 stay as they are. In F2, T is a period, h the Planck

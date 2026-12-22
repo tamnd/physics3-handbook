@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.93pt" height="149.89pt" viewBox="0 0 296.93 149.89">
 <!-- figure e3-01-io-delay from figs/E3/e3-01-io-delay.py, function delay; fig:lit-io-delay -->
-<metadata id="m3-figure">{"name": "e3-01-io-delay", "source": "figs/E3/e3-01-io-delay.py", "function": "delay", "labels": ["fig:lit-io-delay"], "sha256": "4f6b0cd2dca738477da2c69ee6e06645c725959956336cf78249c8c93133bc56", "alt": "A graph of the delay of the eclipses of Io in minutes against the days since Jupiter was opposite the Sun, from 0 to 400. The curve starts at zero, rises along an S shape to 16.6 minutes at about day 200 and falls back to zero at day 399. A shaded band round day 200 marks the weeks when Jupiter is too near the Sun to see."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-io-delay", "source": "figs/E3/e3-01-io-delay.py", "function": "delay", "labels": ["fig:lit-io-delay"], "sha256": "53c14619acca4df3ed1a19ba455d5a54a7fe08dfffa4301324d6654370f8c19f", "alt": "A graph of the delay of the eclipses of Io in minutes against the days since Jupiter was opposite the Sun, from 0 to 400. The curve starts at zero, rises along an S shape to 16.6 minutes at about day 200 and falls back to zero at day 399. A shaded band round day 200 marks the weeks when Jupiter is too near the Sun to see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,7 +42,7 @@ Why do most electrons leave with less than $K_\mathrm{max}$? In a metal the elec
 The electrons of a metal fill the levels up to the top of a sea, a scheme not to scale. The work function $\phi$ is the energy from the top of the sea to the space outside. A photon that lifts an electron from the top gives it $K_\mathrm{max}$; a photon that lifts one from the depth $\delta$ gives it $K_\mathrm{max} - \delta$.
 :::
 
-::: law law:pho-einstein (Einstein's photoelectric equation) {lean="none: a law of nature tested by measurement; Section 4 tests it with the data of Millikan, and the Lean list of Q1 asks for the algebra of thm:pho-line"}
+::: law law:pho-einstein (Einstein's photoelectric equation) {evidence=xp:pho-millikan lean="none: a law of nature tested by measurement; Section 4 tests it with the data of Millikan, and the Lean list of Q1 asks for the algebra of thm:pho-line"}
 When light of the frequency $\nu$ falls on a clean metal in a vacuum, each photoelectron takes the energy of one photon. The largest kinetic energy of the photoelectrons is $K_\mathrm{max} = h\nu - \phi$, where $\phi$ is the work function of the surface. No electrons leave when $h\nu < \phi$. The law holds when each electron takes one photon, which is true at the intensities of lamps and of the Sun, and when the temperature of the metal is low enough that $k_\mathrm{B}T$ is small against $h\nu - \phi$.
 :::
 

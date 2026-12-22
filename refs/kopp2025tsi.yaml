@@ -1,0 +1,10 @@
+key: kopp2025tsi
+type: web
+authors: [Greg Kopp]
+title: "Greg Kopp's TSI Page: Community-Consensus TSI Composite"
+publisher: Laboratory for Atmospheric and Space Physics, University of Colorado
+year: 2025
+url: https://spot.colorado.edu/~koppg/TSI/
+accessed: 2026-12-22
+open: true
+note: The daily Community-Consensus TSI Composite of the SIST team (version of 21 March 2025, 1978-11-16 to 2025-03-01, with 1-sigma statistical uncertainties), made with the method of Dudok de Wit et al. 2017 on the scale of the TIM instruments, fetched by data/A1/tsi-composite/fetch.py. No licence is stated on the page; cite the method.
