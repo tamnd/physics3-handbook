@@ -130,19 +130,19 @@
   term:
     en: physical similarity
     vi: đồng dạng vật lí
-  home: F1/06-similarity
+  home: F1/06-similarity/01-smy-similarity
   prerequisites: [dimensionless-group]
 - id: reynolds-number
   term:
     en: Reynolds number
     vi: số Reynolds
-  home: F1/06-similarity
+  home: F1/06-similarity/02-smy-reynolds
   prerequisites: [dimensionless-group]
 - id: froude-number
   term:
     en: Froude number
     vi: số Froude
-  home: F1/06-similarity
+  home: F1/06-similarity/03-smy-froude
   prerequisites: [dimensionless-group]
 - id: square-cube-law
   term:
