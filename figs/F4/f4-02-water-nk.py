@@ -2,7 +2,7 @@
 
 The table of data/F4/water-optical (Segelstein 1981, through refractiveindex.info): the 1067 rows from 0.034 um to
 10 cm (1e5 um) of its 1247, against log10 of the wavelength in vacuum, with the visible, 0.38 um to 0.75 um, shaded.
-(a) log10 kappa, with a grid at the powers of 10: kappa is smallest, 7.0e-10, at 0.475 um, reaches 0.63 near 0.09 um
+(a) log10 kappa, with a grid at the powers of 10: kappa is smallest, 7.0e-10, at 0.475 um, reaches 0.66 near 0.09 um
 in the ultraviolet, and has its largest value in the range, 2.84, at 9.2 mm (asserted). (b) log10 n: n falls to its
 smallest value, 0.797, at 0.046 um in the far ultraviolet, dips to 1.125 near 2.8 um on the short-wave side of the
 band at 3 um, and climbs to 8.74 at 10 cm (asserted).
@@ -30,7 +30,7 @@ assert len(LAM) == 1067
 assert round(K.min(), 11) == 7.0e-10 and round(float(LAM[K.argmin()]), 3) == 0.475
 assert round(float(K.max()), 2) == 2.84 and round(float(LAM[K.argmax()])) == 9200
 UV = LAM < 0.2
-assert round(float(K[UV].max()), 2) == 0.63 and 0.08 < LAM[UV][K[UV].argmax()] < 0.1
+assert round(float(K[UV].max()), 2) == 0.66 and 0.08 < LAM[UV][K[UV].argmax()] < 0.1
 assert round(float(N.min()), 3) == 0.797 and round(float(LAM[N.argmin()]), 3) == 0.046
 IR = (LAM > 2) & (LAM < 3)
 assert round(float(N[IR].min()), 3) == 1.125 and abs(LAM[IR][N[IR].argmin()] - 2.8) < 0.05

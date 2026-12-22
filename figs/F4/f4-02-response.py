@@ -6,8 +6,9 @@ gamma = 0.2 omega_0 are at +-0.979796 + 0.2 i (dots, asserted). As gamma grows f
 along the imaginary axis, to i(2 - sqrt 3) = 0.268 i and i(2 + sqrt 3) = 3.732 i (asserted). The paths are ink, with
 arrows in the direction of growing gamma; the lower half plane, where chi is analytic, is shaded. (b) m omega_0^2
 chi' (ink) and m omega_0^2 chi'' (accent) of eq:ctr-oscillator-parts against omega/omega_0 from 0 to 3, for
-gamma = 0.2 omega_0: chi'' peaks at 2.5 at omega = omega_0, and chi' is +1.25 near 0.8 omega_0 and -1.25 near 1.2
-omega_0 (asserted to 0.05).
+gamma = 0.2 omega_0: chi'' is 2.5 at omega = omega_0 and peaks at 2.525 at 0.98 omega_0, and chi' has its largest
+value 1/(4(gamma/omega_0)(1 - gamma/omega_0)) = 1.5625 near 0.78 omega_0 and its smallest -1/(4(gamma/omega_0)(1 +
+gamma/omega_0)) = -1.0417 near 1.18 omega_0 (asserted).
 """
 
 import math
@@ -34,18 +35,17 @@ W = np.linspace(0.0, 3.0, 3001)
 D = (1 - W * W) ** 2 + 4 * G * G * W * W
 C1 = (1 - W * W) / D
 C2 = 2 * G * W / D
-assert abs(C2.max() - 2.5) < 1e-3 and abs(W[C2.argmax()] - 1.0) < 0.01
-assert abs(C1.max() - 1.25) < 0.05 and abs(W[C1.argmax()] - 0.8) < 0.05
-assert abs(C1.min() + 1.25) < 0.05 and abs(W[C1.argmin()] - 1.2) < 0.05
+assert abs(C2[1000] - 2.5) < 1e-9 and round(float(C2.max()), 3) == 2.525 and abs(W[C2.argmax()] - 0.98) < 0.005
+assert abs(C1.max() - 1 / (4 * G * (1 - G))) < 1e-4 and abs(W[C1.argmax()] - 0.78) < 0.01
+assert abs(C1.min() + 1 / (4 * G * (1 + G))) < 1e-4 and abs(W[C1.argmin()] - 1.18) < 0.01
 
 ALT = ("(a) The plane of a complex frequency, with the lower half shaded. Two dots sit a little above the real axis, "
        "near minus 1 and plus 1. Two quarter circles of radius 1 rise from minus 1 and plus 1 to meet at i on the "
        "imaginary axis, with arrows upward; from there two arrows run along the imaginary axis, one down toward 0.27 "
        "and one up toward 3.7. (b) A graph against the frequency from 0 to 3 times the natural frequency. The "
-       "coloured curve is near zero except for a peak of 2.5 at 1. The dark curve starts at 1, rises to about 1.25 "
-       "a little below 1, swings through zero at 1 down to about minus 1.25 a little above it, and then climbs back "
-       "toward "
-       "zero.")
+       "coloured curve is near zero except for a peak of about 2.5 at 1. The dark curve starts at 1, rises to about "
+       "1.56 a little below 1, swings through zero at 1 down to about minus 1.04 a little above it, and then climbs "
+       "back toward zero.")
 
 
 @figure("f4-02-response", size=(FULL, 2.2), panels=2, ratios=(1.0, 1.15), share=False, alt=ALT)

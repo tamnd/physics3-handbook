@@ -51,8 +51,8 @@ assert round(math.degrees(deviation(1.56)[0]), 2) == 42.55 and round(math.degree
 ALT = ("(a) A triangular glass prism with its apex up. A ray of white light comes in from the left, bends at the "
        "left face, crosses the glass and leaves the right face as two rays that spread apart: the red ray, in "
        "colour, turns less, and the dark blue ray turns more. (b) A graph against the frequency from 0 to 2 "
-       "times the line frequency. The index starts near 1.17, rises to a peak of about 1.8 just below the line, "
-       "drops to about 0.4 just above it and climbs back toward 1. The extinction index is near zero except for "
+       "times the line frequency. The index starts near 1.17, rises to a peak of about 1.8 a little below the line, "
+       "drops to about 0.4 a little above it and climbs back toward 1. The extinction index is near zero except for "
        "a narrow peak of about 1.3 at the line. (c) The plane of a complex frequency, with two dots a little "
        "above the real axis, at minus 1 and at plus 1 in units of the line frequency.")
 

@@ -1,3 +1,4 @@
 # The labels of figs/F4/f4-02-exr-debye.py in Vietnamese.
 '(a)~the pole': '(a)~cực điểm'
 '(b)~$\chi''/\chi_0$ and $\chi''''/\chi_0$': '(b)~$\chi''/\chi_0$ và $\chi''''/\chi_0$'
+'(a) The plane of a complex frequency times tau, with the lower half shaded and one dot on the imaginary axis at i. (b) A graph against the frequency times tau on a logarithmic scale from 0.01 to 100. The dark curve starts at 1 and falls through a half at 1 to zero; the coloured curve rises from zero to a peak of a half at 1 and falls back to zero.': '(a) Mặt phẳng của một tần số phức nhân tau, nửa dưới được tô màu và một chấm trên trục ảo tại i. (b) Một đồ thị theo tần số nhân tau trên thang lôgarit từ 0,01 tới 100. Đường sẫm bắt đầu tại 1 và giảm qua một nửa tại 1 về không; đường có màu tăng từ không tới một đỉnh bằng một nửa tại 1 rồi giảm về không.'
