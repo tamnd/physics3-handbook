@@ -291,6 +291,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: 'the difference of two results, $x_2 - x_1$'
+      # S14 Motion and Newton's Laws, chapter 3
+      - scope: S14/03-acceleration-on-a-line
+        meaning: stopping distance of a car, thinking distance plus braking distance
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1142,6 +1145,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the lower bound of a guess
+      # S14 Motion and Newton's Laws, chapter 3
+      - scope: S14
+        meaning: acceleration on a line, with a sign
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1635,6 +1641,15 @@ symbols:
   - latex: 'v_\text{TG}'
     macro: 'v_\text{TG}'
     meaning: velocity of the train relative to the ground
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 3
+  - latex: '\Delta v'
+    macro: '\Delta v'
+    meaning: change of velocity, v_\text{final} - v_\text{initial}
+    volume: S14
+  - latex: 't_r'
+    macro: 't_r'
+    meaning: thinking time of the driver, from seeing a hazard to the start of braking
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'

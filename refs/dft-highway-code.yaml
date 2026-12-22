@@ -1,0 +1,9 @@
+key: dft-highway-code
+type: web
+authors: [Department for Transport]
+title: "The Highway Code: Rule 126, Stopping distances, and the diagram Typical stopping distances"
+url: https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158
+accessed: 2026-12-22
+year: 2024
+open: true
+note: The rules of the road for Great Britain, Crown copyright under the Open Government Licence v3.0. Rule 126 asks drivers to keep at least the overall stopping distance, or a two-second gap on fast roads, from the vehicle in front. Its diagram (a PDF of one page, modified in March 2024) gives the typical thinking, braking and overall stopping distances of a car at 20, 30, 40, 50, 60 and 70 mph, as a general guide. The data set data/S14/highway-code-stopping of S14 Chapter 3.

@@ -1,0 +1,7 @@
+title: Acceleration
+budget: 38
+concepts: [acceleration-s14, velocity-time-graph, constant-acceleration-s14, thinking-distance, braking-distance, stopping-distance]
+figures: [s14-03-opening, s14-03-predict, s14-03-velocity-steps, s14-03-signs, s14-03-cyclist, s14-03-constant-changing, s14-03-trip-slopes, s14-03-speedometer-graph, s14-03-rectangle, s14-03-strips, s14-03-trapezoid, s14-03-area-below, s14-03-trip-areas, s14-03-derive-v2, s14-03-equation-chart, s14-03-parabola, s14-03-stopping-vt, s14-03-stopping-bars, s14-03-stopping-fit, s14-03-ramp-setup, s14-03-ramp-graph, s14-03-galileo-strips, s14-03-mis-turn, s14-03-mis-area, s14-03-exr-dots, s14-03-exr-graph-read, s14-03-exr-lift, s14-03-exr-match, s14-03-exr-ramp, s14-03-exr-stop-graph, s14-03-exr-hazard, s14-03-exr-flash, s14-03-exr-lab-second]
+sims: []
+data: [highway-code-stopping, galileo-1638-ramp]
+sources: [trowbridge1981, clagett1968, galilei1914, beichner1994, dft-highway-code, ling2016]
