@@ -2,7 +2,7 @@
 the present-day photosphere: hydrogen X = 0.7438 +- 0.0054 and helium Y = 0.2423 +- 0.0054 from their Table 4, and
 for the other elements the mass fraction X 10^(A - 12) m/m_H from the abundance A of their Table 2 (A(H) = 12), with
 the error bar from the uncertainty of A alone, a factor 10^(+-sigma_A). Neon has no lines in the photosphere; its
-value comes from the corona and the solar wind. The ten elements together hold 99.98 percent of the mass.
+value comes from the corona and the solar wind. The ten elements together hold 99.97 percent of the mass.
 
 The horizontal axis is logarithmic, from 10^-4 to 1.
 """

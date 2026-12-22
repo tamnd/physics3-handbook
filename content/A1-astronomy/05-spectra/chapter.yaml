@@ -1,0 +1,8 @@
+title: Spectra
+budget: 54
+# A1 chapter 5, sections 03 and 04 (part B)
+concepts: [emission-spectrum, absorption-spectrum, kirchhoffs-laws-of-spectra, balmer-series, fraunhofer-line]
+figures: [a1-05-kirchhoff-cases, a1-05-balmer-inverse, a1-05-photon-energy, a1-05-hydrogen-levels, a1-05-hydrogen-series, a1-05-element-strips, a1-05-exr-mystery-lamp, a1-05-exr-kirchhoff-cloud, a1-05-fraunhofer-solar, a1-05-sodium-helium, a1-05-sun-makeup]
+sims: []
+data: [nist-h-lines, nist-hg-lines, nist-lines, solar-spectrum]
+sources: [kirchhoff1860b, kirchhoff1861, kirchhoff1860, fraknoi2022, kramida2026, balmer1885, bohr1913, wollaston1802, fraunhofer1817, kurucz2005, launay2021, lockyer1868, jensen2004, ramsay1895, asplund2021, carroll2007]

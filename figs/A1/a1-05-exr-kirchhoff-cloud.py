@@ -1,4 +1,4 @@
-"""A1, Chapter 5, fig:spc-exr-kirchhoff-cloud. A hot star inside a cloud of cool thin gas, and three observers who
+"""A1, Chapter 5, fig:spc-exr-kirchhoff-cloud. A hot star inside a cloud of thin gas, cooler than the star, and three observers who
 look along the arrows (exr:spc-kirchhoff-cloud), a sketch not to scale. Observer 1 looks at the star through the
 cloud, observer 2 at the cloud beside the star, with dark sky behind it, and observer 3 at the star along a path
 that leaves the cloud out (a hole in the cloud).
@@ -23,7 +23,7 @@ def exr_kirchhoff_cloud(c):
     gap_in = [(4.0 + 0.55 * np.cos(a), 2.2 + 0.4 * np.sin(a)) for a in np.linspace(np.radians(38), np.radians(52), 5)]
     c.region(pts + gap_in, color="muted", k=0.82, edge="muted", width=style.CTRL)
     sun(c, (4.0, 2.2), r=0.28)
-    c.text((3.9, 3.05), "cool thin gas", pos="center", gap=0)
+    c.text((3.9, 3.05), "thin gas", pos="center", gap=0)
     c.arrow((3.55, 2.2), (0.4, 2.2), color="ink", width=style.VECTOR)
     c.text((0.4, 2.2), "1", pos="left", gap=3)
     c.arrow((4.3, 1.3), (6.6, 0.15), color="ink", width=style.VECTOR)
