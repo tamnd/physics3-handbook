@@ -17,7 +17,7 @@ Bây giờ ta đẩy dao động tử tắt dần của Chương 2 bằng một 
 :::
 
 ::: definition def:rsn-driven-oscillator (Dao động tử cưỡng bức)
-Một **dao động tử cưỡng bức** là một dao động tử tắt dần chịu tác dụng của một lực là một hàm cho trước của thời gian. Với lực $F_0\cos\omega t$, định luật II Newton cho
+Một **dao động tử cưỡng bức** là một dao động tử tắt dần chịu tác dụng của một lực là một hàm cho trước của thời gian. Với lực $F_0\cos\omega t$, định luật 2 Newton cho
 $$ m\ddot{x} + b\dot{x} + kx = F_0\cos\omega t , $$ {#eq:rsn-equation}
 hay, khi chia cho $m$, với $\gamma = b/m$ và $\omega_0 = \sqrt{k/m}$ như trong Chương 2,
 $$ \ddot{x} + \gamma\dot{x} + \omega_0^2x = \frac{F_0}{m}\cos\omega t . $$ {#eq:rsn-standard}

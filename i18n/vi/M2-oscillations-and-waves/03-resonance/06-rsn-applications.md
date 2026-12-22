@@ -10,7 +10,7 @@ Dao động tử cưỡng bức của chương này nằm bên trong nhiều c�
 
 ## Máy đo địa chấn
 
-Một [máy đo địa chấn]{.idx} là một vật nặng trên một lò xo và một bộ giảm chấn trong một cái vỏ gắn chặt vào mặt đất, như trong @fig:rsn-seismometer (a). Khi mặt đất rung, $x_\mathrm{g} = X_\mathrm{g}\cos\omega t$, cái vỏ chuyển động theo, và vật nặng bị trễ lại. Gọi $z$ là vị trí của vật nặng so với vỏ. Lò xo và bộ giảm chấn chỉ tác dụng theo $z$, và vật nặng có gia tốc $\ddot{x}_\mathrm{g} + \ddot{z}$ trong không gian. Vì vậy định luật II Newton cho
+Một [máy đo địa chấn]{.idx} là một vật nặng trên một lò xo và một bộ giảm chấn trong một cái vỏ gắn chặt vào mặt đất, như trong @fig:rsn-seismometer (a). Khi mặt đất rung, $x_\mathrm{g} = X_\mathrm{g}\cos\omega t$, cái vỏ chuyển động theo, và vật nặng bị trễ lại. Gọi $z$ là vị trí của vật nặng so với vỏ. Lò xo và bộ giảm chấn chỉ tác dụng theo $z$, và vật nặng có gia tốc $\ddot{x}_\mathrm{g} + \ddot{z}$ trong không gian. Vì vậy định luật 2 Newton cho
 $$ m\ddot{z} + b\dot{z} + kz = -m\ddot{x}_\mathrm{g} = m\omega^2X_\mathrm{g}\cos\omega t . $$
 Đây là @eq:rsn-equation với biên độ lực $F_0 = m\omega^2X_\mathrm{g}$. Mặt đất rung tác dụng lên vật nặng như một lực cưỡng bức. Theo @eq:rsn-scaled, với $F_0/k = u^2X_\mathrm{g}$, chuyển động trong vỏ có biên độ
 $$ \frac{Z}{X_\mathrm{g}} = \frac{u^2}{\sqrt{(1 - u^2)^2 + u^2/Q^2}} . $$ {#eq:rsn-seismometer}
