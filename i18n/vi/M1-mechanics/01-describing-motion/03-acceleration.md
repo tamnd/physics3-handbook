@@ -1,7 +1,7 @@
 ---
 title: Gia tốc
 source: content/M1-mechanics/01-describing-motion/03-acceleration.md
-source_hash: "aaf3cda8"
+source_hash: "a6753935"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Isaac Newton cũng dùng dấu chấm với ý nghĩa này. Dấu chấm luôn l
 
 ## Dấu của gia tốc {#sec:sign-of-acceleration}
 
-Gia tốc âm có nghĩa là vật chậm lại không? Hầu hết mọi người đáp là có, nhưng hãy xét một ô tô chuyển động về phía $x$ âm và nhanh dần. Vận tốc của nó ngày càng âm hơn, nên gia tốc âm, vậy mà xe vẫn chạy nhanh lên. Dấu của $a$ cho biết vận tốc thay đổi theo chiều nào, còn chỉ riêng nó thì chưa cho biết chất điểm nhanh lên hay chậm lại. Muốn biết điều đó, ta cần cả dấu của $v$. Tốc độ tăng khi $v$ và $a$ cùng dấu, và giảm khi chúng trái dấu. Để thấy vì sao, hãy lấy đạo hàm của $v^2$, bình phương của tốc độ:
+Gia tốc âm có nghĩa là vật chậm lại không? Nghe thì có vẻ đúng, nhưng hãy xét một ô tô chuyển động về phía $x$ âm và nhanh dần. Vận tốc của nó ngày càng âm hơn, nên gia tốc âm, vậy mà xe vẫn chạy nhanh lên. Dấu của $a$ cho biết vận tốc thay đổi theo chiều nào, còn chỉ riêng nó thì chưa cho biết chất điểm nhanh lên hay chậm lại. Muốn biết điều đó, ta cần cả dấu của $v$. Tốc độ tăng khi $v$ và $a$ cùng dấu, và giảm khi chúng trái dấu. Để thấy vì sao, hãy lấy đạo hàm của $v^2$, bình phương của tốc độ:
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\,v^2 = 2 v \frac{\mathrm{d}v}{\mathrm{d}t} = 2 v a. $$
 Bình phương của tốc độ tăng khi $v a > 0$ và giảm khi $v a < 0$. Vậy gia tốc âm chỉ có nghĩa là vật chậm lại khi vận tốc đang dương (@mis:negative-means-slowing).
 

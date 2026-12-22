@@ -38,7 +38,7 @@ Isaac Newton used a dot in the same sense. A dot always means a derivative with 
 
 ## The sign of the acceleration {#sec:sign-of-acceleration}
 
-Does a negative acceleration mean that a body slows down? Most people say yes, but take a car that moves toward negative $x$ and speeds up. Its velocity becomes more negative, so its acceleration is negative, and yet the car goes faster. The sign of $a$ says in which direction the velocity changes, and by itself it does not say whether the particle speeds up. For that you need the sign of $v$ too. The speed grows when $v$ and $a$ have the same sign, and falls when they have opposite signs. To see why, take the derivative of $v^2$, the square of the speed:
+Does a negative acceleration mean that a body slows down? It sounds right, but take a car that moves toward negative $x$ and speeds up. Its velocity becomes more negative, so its acceleration is negative, and yet the car goes faster. The sign of $a$ says in which direction the velocity changes, and by itself it does not say whether the particle speeds up. For that you need the sign of $v$ too. The speed grows when $v$ and $a$ have the same sign, and falls when they have opposite signs. To see why, take the derivative of $v^2$, the square of the speed:
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\,v^2 = 2 v \frac{\mathrm{d}v}{\mathrm{d}t} = 2 v a. $$
 The square of the speed grows when $v a > 0$ and falls when $v a < 0$. So a negative acceleration means slowing down only while the velocity is positive (@mis:negative-means-slowing).
 
