@@ -2,7 +2,7 @@
 title: Energy diagrams
 ---
 
-Conservation of energy gives the speed of a body at each point of its path. For motion along a line it gives more. One graph, the potential energy against the position, shows where the body can go, where it turns back, where it can rest and how fast it oscillates. This section reads that graph.
+Let a marble go on the inner side of a round bowl. It rolls down, climbs the other side, stops for an instant and comes back. You can tell from the shape of the bowl where it will turn and where it can rest. For any motion along a line under a conservative force, one graph plays the part of the bowl: the potential energy against the position. This section shows you how to read from it where the body can go, where it turns back, where it can rest and how fast it oscillates.
 
 ## The diagram and the turning points
 
@@ -26,7 +26,7 @@ At a turning point the force $F_x = -\mathrm{d}U/\mathrm{d}x$ of @eq:force-from-
 An energy diagram with a wall on the left, a well and a hill. For the energy $E_1$ the body moves back and forth in the well between the turning points $x_1$ and $x_2$. For $E_2$ there are two allowed regions: a body in the well stays there, and a body that comes from the right turns back at $x_4$. For $E_3$, above the hill, the body crosses the hill and turns back only at the wall. The shaded bands are the allowed regions. On the site you drag the line $E$; the turning points follow, and a ball moves in the well.
 :::
 
-The diagram also tells which [allowed region]{.idx} a body is in. For $E_2$ in @fig:energy-diagram-general the same energy gives two kinds of motion. The start decides between them, because the body cannot cross the hill between the regions.
+The energy alone does not tell you which [allowed region]{.idx} a body is in. For $E_2$ in @fig:energy-diagram-general the same energy gives two kinds of motion. The start decides between them, because the body cannot cross the hill between the regions.
 
 ## Equilibrium and stability
 
@@ -64,7 +64,7 @@ $$ \omega = \sqrt{\frac{U''(x_0)}{m}} $$ {#eq:small-oscillation}
 when the amplitude is small enough that the terms of higher order do not matter.
 :::
 
-@fig:small-oscillation-parabola shows a well and the parabola that fits its bottom. For a small energy the turning points of the two curves agree, and the motion is that of the spring. For a larger energy they differ, and the frequency changes. The body of @ex:cubic-equilibria oscillates about $x = \qty{1.0}{m}$ with $\omega = \sqrt{(\qty{6.0}{J/m^2})/(\qty{0.50}{kg})} = \qty{3.5}{rad/s}$, when the amplitude is small.
+@fig:small-oscillation-parabola shows a well and the parabola that fits its bottom. For a small energy the turning points of the two curves nearly agree, and the motion is close to that of the spring. For a larger energy they differ, and the frequency changes. The body of @ex:cubic-equilibria oscillates about $x = \qty{1.0}{m}$ with $\omega = \sqrt{(\qty{6.0}{J/m^2})/(\qty{0.50}{kg})} = \qty{3.5}{rad/s}$, when the amplitude is small.
 
 ::: figure fig:small-oscillation-parabola {fig=m1-06-small-oscillation-parabola width=1 interactive=small-oscillation-parabola}
 The well $U(x)$ of @ex:cubic-equilibria (black) and the parabola $U(x_0) + \tfrac12 U''(x_0)(x - x_0)^2$ that fits its bottom (coloured). For the low energy $E_a$ the turning points of the well and of the parabola nearly agree. For the higher energy $E_b$ the well is wider on the left and narrower on the right, so the motion is no longer that of a spring. On the site you set the amplitude and watch a body move in the well and in the parabola side by side.

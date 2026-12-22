@@ -6,7 +6,7 @@ title: Work and energy
 The top speed of large roller coasters against the height of their first drop. Each point is one coaster with a chain or cable lift [@rcdb2026]. The square of the speed grows in proportion to the height, and the points lie close to the line $v^2 = 2gh$, a little below it. The error bars, from the rounding of the published values, are smaller than the dots. This chapter derives the line and explains the gap.
 :::
 
-A chain pulls the car of a roller coaster to the top of the first hill. Then the chain lets go, and no engine pushes the car again. The car drops, climbs, turns over in a loop and runs through the hills that follow, and it comes back to the station with speed to spare. Where does the car keep its speed while it climbs? Why can a later hill never be higher than the first one?
+A chain pulls the car of a roller coaster to the top of the first hill. Then the chain lets go, and no engine pushes the car again. The car drops, climbs, turns over in a loop and runs through the hills that follow, and it comes back to the station still moving fast. Look at the hills: no later one is higher than the first. Where does the car keep its speed while it climbs?
 
 @fig:coaster-opening gives a clue. For each large roller coaster it shows the height $h$ of the first drop and the top speed $v$ at the bottom of that drop. The coasters come from many makers and many countries, and the cars have many masses. Yet the points lie close to one straight line, $v^2 = 2gh$, and the mass of the car does not enter. The points lie a little below the line, never above it.
 

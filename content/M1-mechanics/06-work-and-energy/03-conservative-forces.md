@@ -2,7 +2,7 @@
 title: Conservative forces and potential energy
 ---
 
-@sec:work showed two kinds of force. The work of gravity from A to B is the same on every path. The work of friction depends on the path, and it grows with its length. Forces of the first kind let us store work and get it back. You lift a book onto a shelf, and later the book falls and gives back the same work as kinetic energy. Forces of the second kind never give the work back. This section makes the difference exact and defines the potential energy.
+Lift a book onto a shelf, and your work is not lost. If the book falls off later, gravity gives the same amount of work back as kinetic energy. Now slide the book along the table. You work again, but when you let go, the book just stays there: friction gives nothing back. @sec:work showed where the difference comes from. The work of gravity from A to B is the same on every path, while the work of friction grows with the length of the path. This section makes the difference exact and defines the potential energy.
 
 ## Work that does not depend on the path
 
@@ -11,7 +11,7 @@ Let a force $\mathbf{F}(\mathbf{r})$ depend only on the position of the body. Th
 $$ \oint \mathbf{F}\cdot\mathrm{d}\mathbf{r} = 0 . $$ {#eq:closed-path}
 :::
 
-The two forms say the same thing. Take two paths from A to B, call them 1 and 2, and make a loop: out along path 1 and back along path 2. Going back along a path reverses each $\mathrm{d}\mathbf{r}$ and changes the sign of the work. So the work around the loop is $W_1 - W_2$, and it is zero only when $W_1 = W_2$. @fig:conservative-loop-test shows the test.
+To see why the second form follows from the first, take two paths from A to B, call them 1 and 2. Make a loop: out along path 1 and back along path 2. Going back along a path reverses each $\mathrm{d}\mathbf{r}$ and changes the sign of the work. So the work around the loop is $W_1 - W_2$, and it is zero only when $W_1 = W_2$. @fig:conservative-loop-test shows the test.
 
 ::: figure fig:conservative-loop-test {fig=m1-06-conservative-loop-test width=1}
 The closed-path test. (a) Two paths from A to B make a loop. When the force is conservative, the work along path 1 equals the work along path 2, and the work around the loop is zero. (b) Friction on a loop: every piece of the loop gives negative work, so the sum cannot be zero.
@@ -100,7 +100,7 @@ Now we can finish @ex:loop-test. The force $\mathbf{F}_1 = c\,(y, x)$ is $-\nabl
 
 ## A test without loops: the curl
 
-You cannot check every loop one by one. There is a local test. Take a small square loop of sides $\mathrm{d}x$ and $\mathrm{d}y$ in the plane. Go around it against the clock and add the work on the four sides. The bottom side gives $F_x(x, y)\,\mathrm{d}x$, and the top side, taken backwards, gives $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Together they give $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. In the same way the right and the left sides give $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. So the work of $\mathbf{F}$ around the square is $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. This combination is the $z$ part of the [curl]{.idx} of $\mathbf{F}$, written $\nabla\times\mathbf{F}$. For $\mathbf{F}_1$ it is $c - c = 0$. For $\mathbf{F}_2$ it is $c - (-c) = 2c$. Multiply $2c$ by the area $\pi R^2$ of the circle, and you get the $2\pi\,\mathrm{J}$ of @ex:loop-test. The theorem behind this is in math3:N2, Chapter 15: on a region with no holes, a force with zero curl everywhere has a potential, and so it is conservative. @fig:field-arrows-curl shows the two fields. @exr:curl-free-potential asks you to prove it in the plane.
+You cannot check every loop one by one, but you can test a force field point by point. Take a small square loop of sides $\mathrm{d}x$ and $\mathrm{d}y$ in the plane. Go around it against the clock and add the work on the four sides. The bottom side gives $F_x(x, y)\,\mathrm{d}x$, and the top side, taken backwards, gives $-F_x(x, y + \mathrm{d}y)\,\mathrm{d}x$. Together they give $-(\partial F_x/\partial y)\,\mathrm{d}y\,\mathrm{d}x$. In the same way the right and the left sides give $(\partial F_y/\partial x)\,\mathrm{d}x\,\mathrm{d}y$. So the work of $\mathbf{F}$ around the square is $\left(\partial F_y/\partial x - \partial F_x/\partial y\right)\mathrm{d}x\,\mathrm{d}y$. This combination is the $z$ part of the [curl]{.idx} of $\mathbf{F}$, written $\nabla\times\mathbf{F}$. For $\mathbf{F}_1$ it is $c - c = 0$. For $\mathbf{F}_2$ it is $c - (-c) = 2c$. Multiply $2c$ by the area $\pi R^2$ of the circle, and you get the $2\pi\,\mathrm{J}$ of @ex:loop-test. The theorem behind this is in math3:N2, Chapter 15: on a region with no holes, a force with zero curl everywhere has a potential, and so it is conservative. @fig:field-arrows-curl shows the two fields. @exr:curl-free-potential asks you to prove it in the plane.
 
 ::: figure fig:field-arrows-curl {fig=m1-06-field-arrows-curl width=1}
 Two force fields in the plane. (a) $\mathbf{F}_1 = c\,(y, x)$ has zero curl and is conservative; the thin curves are lines of constant $U = -cxy$, and the arrows cross them at right angles. (b) $\mathbf{F}_2 = c\,(-y, x)$ turns around the origin. Its curl is $2c$ everywhere, and its work around the circle is not zero.
