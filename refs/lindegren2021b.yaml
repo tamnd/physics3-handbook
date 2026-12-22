@@ -1,0 +1,11 @@
+key: lindegren2021b
+type: article
+authors: [L. Lindegren, U. Bastian, M. Biermann, A. Bombrun, A. de Torres, others]
+title: "Gaia Early Data Release 3: Parallax bias versus magnitude, colour, and position"
+journal: Astronomy and Astrophysics
+volume: 649
+year: 2021
+pages: "A4"
+doi: 10.1051/0004-6361/202039653
+open: true
+note: The zero point of the parallaxes of Gaia EDR3 and DR3. The quasars have a median parallax of about -17 microarcseconds where it should be zero, and the offset depends on the magnitude, the colour and the ecliptic latitude. Its Table 9 gives the coefficients of the correction for five-parameter solutions, which data/A1/gaia-dr3-hyades/fetch.py computes.

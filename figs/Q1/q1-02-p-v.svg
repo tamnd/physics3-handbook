@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.35pt" height="164.58pt" viewBox="0 0 297.35 164.58">
 <!-- figure q1-02-p-v from figs/Q1/q1-02-p-v.py, function p_v; fig:fst-p-v -->
-<metadata id="m3-figure">{"name": "q1-02-p-v", "source": "figs/Q1/q1-02-p-v.py", "function": "p_v", "labels": ["fig:fst-p-v"], "sha256": "02a1b08a73f8c393bb3f70ecf232bbec4b857dd473be20df9ec543658f6a6970", "alt": "A plot of the momentum in units of m c against v over c from 0 to 1. A straight dashed line from the origin, labelled Newton, reaches 1 at v over c equal to 1. A solid curve, labelled relativity, starts on the line, stays near it up to about 0.3, and then rises above it and grows without limit near v over c equal to 1."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-p-v", "source": "figs/Q1/q1-02-p-v.py", "function": "p_v", "labels": ["fig:fst-p-v"], "sha256": "2327c2a794a37502093b7aa923862e108eb4c63293167a2fe6ba4f64d2b31b73", "alt": "A plot of the momentum in units of m c against v over c from 0 to 1. A straight dashed line from the origin, labelled Newton, reaches 1 at v over c equal to 1. A solid curve, labelled relativity, starts on the line, stays near it up to about 0.3, and then rises above it and grows without limit near v over c equal to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

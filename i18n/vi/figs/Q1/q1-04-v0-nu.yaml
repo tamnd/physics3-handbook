@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-04-v0-nu.py in Vietnamese.
+'no electrons': 'không có electron'
+'slope $h/e$': 'hệ số góc $h/e$'
+'A plot of the stopping potential V0 in volts, from 0 to 3, against the frequency nu of the light from 0 to 12 times 10 to the 14 hertz. The potential is zero from 0 up to the threshold nu0 at 5.56 times 10 to the 14 hertz, where the words no electrons are written above the axis. From nu0 a straight line rises to 2.66 volts at 12 times 10 to the 14 hertz; it is labelled slope h over e.': 'Một đồ thị của hiệu điện thế hãm V0 tính bằng vôn, từ 0 đến 3, theo tần số nu của ánh sáng từ 0 đến 12 nhân 10 mũ 14 héc. Hiệu điện thế bằng không từ 0 tới ngưỡng nu0 tại 5,56 nhân 10 mũ 14 héc, nơi dòng chữ không có electron được viết phía trên trục. Từ nu0 một đường thẳng đi lên tới 2,66 vôn tại 12 nhân 10 mũ 14 héc; nó có nhãn hệ số góc h trên e.'

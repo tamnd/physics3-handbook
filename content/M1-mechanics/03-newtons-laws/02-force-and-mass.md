@@ -22,7 +22,7 @@ A **force** on a body is the push or the pull of a second body on it. It is a ve
 
 ## Forces add as vectors
 
-Two forces on one body have the same effect as one force, their vector sum. This is a fact of experiment, not a definition. Pull a ring with two spring scales at an angle, and find the one scale that holds the ring in place against both. Its reading and direction are those of the vector sum of the two pulls, within the errors of the scales. The ancient name of this rule is the parallelogram of forces, and Newton gave it as a corollary of his laws [@newton1999, Corollary 1].
+Two friends pull a sledge with two ropes at an angle, and the sledge moves straight ahead, between the ropes. One person in front could take their place. Two forces on one body have the same effect as one force, their vector sum. This is a fact of experiment, not a definition. To test it, pull a ring with two spring scales at an angle. Then find the one scale that holds the ring in place against both. Its reading and direction are those of the vector sum of the two pulls, within the errors of the scales. The ancient name of this rule is the parallelogram of forces, and Newton gave it as a corollary of his laws [@newton1999, Corollary 1].
 
 ::: definition def:net-force (Net force)
 The **net force** on a body is the vector sum of all the forces that other bodies exert on it:

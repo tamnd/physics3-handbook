@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/solutions.md
-source_hash: "853ad26b"
+source_hash: "59673026"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ reviewed_by: ""
 
 ::: answer chk:fer-first-estimate
 1. Thành phố ăn $2 \times 10^{6}$ kg trong một ngày, tức 2000 tấn.
-2. Tỉ lệ mới là $\sqrt{\tfrac15 \times \tfrac13} = 0.258$, bằng 4,47 lần tỉ lệ cũ, 0,0577. Ước lượng trở thành $157 \times 4.47 = 701$, khoảng 700 thợ lên dây.
+2. Tỉ lệ mới là $\sqrt{\tfrac15 \times \tfrac13} = 0.258$, bằng $\sqrt{20} = 4.472$ lần tỉ lệ cũ, $\sqrt{1/300} = 0.0577$. Ước lượng trở thành $156.8 \times 4.472 = 701$, khoảng 700 thợ lên dây.
 3. Bước kiểm tra. Ước lượng chưa được so với số liệu hay với một cây thứ hai. @sec:fer-checking làm việc đó.
 :::
 

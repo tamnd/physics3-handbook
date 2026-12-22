@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-02-ladder-time.py in Vietnamese.
+'top quark': 'quark top'
+'light across an atom': 'ánh sáng đi qua một nguyên tử'
+'green light': 'ánh sáng xanh lục'
+'heartbeat': 'nhịp tim'
+'day': 'ngày'
+'year': 'năm'
+'human life': 'đời người'
+'age of the universe': 'tuổi của vũ trụ'
+'A horizontal log axis of times in seconds, with a tick at each power of ten and numbers every fifth power from 10 to the minus 25 to 10 to the 15. Eight dots on the axis carry stems of three heights with names: top quark near 10 to the minus 24, light across an atom near 10 to the minus 18, green light near 10 to the minus 15, heartbeat near 1, day near 10 to the 5, year near 10 to the 7.5, human life near 10 to the 9.4, and age of the universe near 10 to the 17.6.': 'Một trục logarit nằm ngang của thời gian tính bằng giây, có một vạch ở mỗi lũy thừa của mười và số ghi cách nhau năm lũy thừa, từ 10 mũ trừ 25 đến 10 mũ 15. Tám chấm trên trục có các thân ở ba độ cao với tên: quark top gần 10 mũ trừ 24, ánh sáng đi qua một nguyên tử gần 10 mũ trừ 18, ánh sáng xanh lục gần 10 mũ trừ 15, nhịp tim gần 1, ngày gần 10 mũ 5, năm gần 10 mũ 7,5, đời người gần 10 mũ 9,4, và tuổi của vũ trụ gần 10 mũ 17,6.'

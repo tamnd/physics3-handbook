@@ -1,0 +1,9 @@
+key: usda2019sr
+type: web
+authors: [U.S. Department of Agriculture, Agricultural Research Service]
+title: "FoodData Central: SR Legacy"
+url: https://fdc.nal.usda.gov/
+accessed: 2026-12-22
+year: 2019
+open: true
+note: The food composition tables of the United States Department of Agriculture, released in April 2019 as SR Legacy, a work of the United States government in the public domain. Per 100 g it gives the energy in kJ and kcal and the mass of each nutrient. B1 Chapter 4 uses the records for a raw banana (FDC 173944, 371 kJ, with a medium banana of 118 g), a raw egg (171287, 599 kJ), almonds (170567, 2420 kJ), butter without salt (173430, 3000 kJ), cooked white rice (168878, 544 kJ) and a raw apple without skin (171689, 200 kJ).

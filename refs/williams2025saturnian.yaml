@@ -1,0 +1,10 @@
+key: williams2025saturnian
+type: web
+authors: [David R. Williams]
+title: Saturnian Satellite Fact Sheet
+publisher: NASA Goddard Space Flight Center, NASA Space Science Data Coordinated Archive
+year: 2025
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturniansatfact.html
+accessed: 2026-12-22
+open: true
+note: The bulk and orbital data of the moons of Saturn, updated 22 July 2025. F1 takes from it the mass, the mean radius, the density and the orbit of Titan (data/F1/nasa-planets).

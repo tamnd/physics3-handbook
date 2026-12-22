@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-04-heart-flow.py in Vietnamese.
+'lungs': 'phổi'
+'body': 'cơ thể'
+'right heart': 'tim phải'
+'left heart': 'tim trái'
+'$93.3\ \mathrm{mmHg},\ \text{mean}$': '$93.3\ \mathrm{mmHg},\ \text{trung bình}$'
+? 'A diagram of four boxes in a loop. At the top a box labelled lungs, at the bottom a box labelled body, on the left a box labelled right heart and on the right a box labelled left heart. Arrows run around the loop: from the left heart down to the body, labelled 93.3 mmHg, mean; from the body to the right heart, labelled about 0; from the right heart up to the lungs; and from the lungs to the left heart. In the middle: Q = 5.25 L/min.'
+: 'Một sơ đồ gồm bốn hộp trong một vòng. Ở trên là một hộp ghi phổi, ở dưới là một hộp ghi cơ thể, bên trái là một hộp ghi tim phải và bên phải là một hộp ghi tim trái. Các mũi tên chạy quanh vòng: từ tim trái xuống cơ thể, được ghi 93,3 mmHg, trung bình; từ cơ thể tới tim phải, được ghi khoảng 0; từ tim phải lên phổi; và từ phổi tới tim trái. Ở giữa: Q = 5,25 L/min.'

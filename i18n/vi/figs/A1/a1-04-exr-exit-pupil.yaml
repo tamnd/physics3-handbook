@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-04-exr-exit-pupil.py in Vietnamese.
+'eye': 'mắt'
+'pupil': 'đồng tử'
+'not to scale': 'không theo tỉ lệ'
+'A sketch, not to scale, of one half of a pair of binoculars. Parallel light of diameter D enters a large objective lens on the left, meets at a focus and spreads to a small eyepiece lens, which sends it out as a narrow parallel beam of diameter d, the exit pupil. The pupil of an eye sits in this beam; it is smaller than the beam, so the outer part of the light misses it.': 'Sơ đồ một nửa của ống nhòm, không theo tỉ lệ. Ánh sáng song song có đường kính D đi vào một vật kính lớn ở bên trái, hội tụ tại một tiêu điểm rồi tỏa ra đến một thị kính nhỏ, thị kính gửi nó ra thành một chùm song song hẹp có đường kính d, là đồng tử ra. Đồng tử của một con mắt nằm trong chùm này; nó nhỏ hơn chùm sáng, nên phần ngoài của ánh sáng đi trượt khỏi nó.'

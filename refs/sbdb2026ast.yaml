@@ -1,0 +1,8 @@
+key: sbdb2026ast
+type: web
+title: JPL Small-Body Database Query API, the semi-major axes of the numbered asteroids
+url: https://ssd-api.jpl.nasa.gov/doc/sbdb_query.html
+year: 2026
+accessed: 2026-12-22
+open: true
+note: The semi-major axes of 895 910 numbered asteroids, counted in bins of 0.01 au for the gaps of Kirkwood in A1 Chapter 3 (data/A1/sbdb-asteroids). NASA data are in the public domain.

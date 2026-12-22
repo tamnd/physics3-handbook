@@ -1,0 +1,12 @@
+key: shockley1961
+type: article
+authors: [W. Shockley, H. J. Queisser]
+title: "Detailed balance limit of efficiency of p-n junction solar cells"
+journal: Journal of Applied Physics
+volume: 32
+number: 3
+year: 1961
+pages: 510-519
+doi: 10.1063/1.1736034
+open: false
+note: The ultimate efficiency of a cell with one band gap, every photon above the gap giving one electron with the energy of the gap, and the detailed-balance limit with the radiative recombination of the cell, about 30 percent for a gap of 1.1 eV in the light of a black body at 6000 K.
