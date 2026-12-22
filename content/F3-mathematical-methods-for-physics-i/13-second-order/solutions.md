@@ -42,7 +42,7 @@ title: Solutions
 
 ::: answer chk:sod-superposition
 1. $2\cos(t - 0.1) + 0.5\cos(4t - 3.0)$.
-2. The transient solves the free equation, which is linear and homogeneous, so a sum of free motions is again one; the initial values of the parts add up to the initial values of the whole.
+2. The transient solves the free equation, which is linear and homogeneous, so a sum of free motions is again one. The initial values of the parts add up to the initial values of the whole.
 3. By 1.74 percent: the ratio is 1.0174.
 4. The suspension of its cone stiffens at large swings, and the air in a closed box is not a linear spring at large compressions.
 :::
@@ -102,7 +102,7 @@ Put $x = e^{st}$ into each equation and solve the quadratic.
 
 (b) With $\gamma = \qty{4.0}{s^{-1}}$ the roots are $-4 \pm \sqrt{16 - 4} = -4 \pm 3.4641$, that is $s_1 = -0.5359$ and $s_2 = -7.4641$. The conditions $C_1 + C_2 = 1.2$ and $s_1 C_1 + s_2 C_2 = 0$ give $C_1 = 1.2\,s_2/(s_2 - s_1) = 1.2928$ and $C_2 = -0.0928$. The fast part has died long before the door closes, so $1.2928\,e^{-0.5359t} = 0.01$ gives $t = \ln(129.28)/0.5359 = \qty{9.073}{s}$, which bisection on the whole solution confirms.
 
-(c) The slow root $-\gamma + \sqrt{\gamma^2 - \omega_0^2}$ is close to $-\omega_0^2/(2\gamma)$ when $\gamma \gg \omega_0$, so it nears zero as the damping grows: a stiff damper holds the door back at every angle. The critical setting is the fastest return that does not swing past the frame.
+(c) The slow root $-\gamma + \sqrt{\gamma^2 - \omega_0^2}$ is close to $-\omega_0^2/(2\gamma)$ when $\gamma \gg \omega_0$, so it nears zero as the damping grows. A stiff damper holds the door back at every angle. The critical setting is the fastest return that does not swing past the frame.
 :::
 
 ::: answer exr:sod-decay-record
@@ -219,7 +219,7 @@ For $r = 10$: $1 - r^2 = -99$ and $r/Q = 2$, so $X k/F_0 = 1/\sqrt{9801 + 4} = 0
 
 (b) At $\omega_0$ the force has the amplitude $(\qty{0.010}{kg.m})(\qty{1000}{s^{-2}}) = \qty{10}{N}$, and the response is $Q$ times its static stretch: $X = 4 \times (\qty{10}{N})/(\qty{8.0e4}{N/m}) = \qty{0.500}{mm}$. At 1200 turns a minute, \qty{20}{Hz}, $\omega = \qty{125.66}{s^{-1}}$ and the force is $0.010\,\omega^2 = \qty{157.9}{N}$, sixteen times larger. But by @eq:sod-steady-state, $X = (F_0/M)/\sqrt{(\omega_0^2 - \omega^2)^2 + 4\gamma^2\omega^2} = (\qty{1.974}{m/s^2})/\sqrt{14791^2 + 993.5^2}\,\unit{s^{-2}} = \qty{0.133}{mm}$. The mass term wins at the high speed.
 
-(c) The acceleration of the top has the amplitude $X\omega^2$: $(\qty{0.500}{mm})(\qty{1000}{s^{-2}}) = \qty{0.50}{m/s^2}$ at $f_0$, and $(\qty{0.1332}{mm})(\qty{15791}{s^{-2}}) = \qty{2.10}{m/s^2}$ at \qty{20}{Hz}. The motion is largest as the drum passes through $f_0$ on its way up, but the phone feels four times more shaking at the full speed, where the force has grown with $\omega^2$ and the response has fallen only as $1/\omega^2$. Both stay below $g$, so the phone buzzes on the top without leaving it.
+(c) The acceleration of the top has the amplitude $X\omega^2$: $(\qty{0.500}{mm})(\qty{1000}{s^{-2}}) = \qty{0.50}{m/s^2}$ at $f_0$, and $(\qty{0.1332}{mm})(\qty{15791}{s^{-2}}) = \qty{2.10}{m/s^2}$ at \qty{20}{Hz}. The motion is largest as the drum passes through $f_0$ on its way up. But the phone feels four times more shaking at the full speed. There the force has grown with $\omega^2$, and the response has fallen only as $1/\omega^2$. Both stay below $g$, so the phone buzzes on the top without leaving it.
 :::
 
 ::: answer exr:sod-beats
@@ -233,11 +233,11 @@ With no damping the free part is $A\cos 20t + B\sin 20t$ and the steady state is
 ::: solution exr:sod-beats
 (a) With $\gamma = 0$ the steady state is $x_\mathrm{p} = \cos 18t/(400 - 324) = \cos 18t/76$, in phase with the drive. The free part is $A\cos 20t + B\sin 20t$. From rest, $A = -1/76$ and $20B = 0$, so $x = (\cos 18t - \cos 20t)/76$. With the hint, $\cos 18t - \cos 20t = 2\sin 19t\,\sin t$, and $x = \sin t\,\sin 19t/38$: a fast swing at \qty{19}{s^{-1}} inside the slow envelope $\lvert\sin t\rvert/38$.
 
-(b) The envelope is largest, $1/38 = \qty{0.0263}{m}$, at $t = \pi/2 + n\pi$, and zero at $t = n\pi$, every \qty{3.14}{s}, as the figure shows. These are beats: the transient and the steady state, at nearby frequencies, drift in and out of step, and the swing comes and goes with the beat period $2\pi/(\omega_0 - \omega) = \qty{3.14}{s}$, the time between two silences.
+(b) The envelope is largest, $1/38 = \qty{0.0263}{m}$, at $t = \pi/2 + n\pi$, and zero at $t = n\pi$, every \qty{3.14}{s}, as the figure shows. These are beats. The transient and the steady state have nearby frequencies and drift in and out of step. The swing comes and goes with the beat period $2\pi/(\omega_0 - \omega) = \qty{3.14}{s}$, the time between two silences.
 
-(c) As $\omega$ nears $\omega_0$ the beats get longer and taller. In the limit, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ goes to its derivative quotient, $t\sin(\omega_0 t)/(2\omega_0)$ in units of $F_0/m$: a swing that grows in proportion to the time, the undamped case of @mis:sod-infinite.
+(c) As $\omega$ nears $\omega_0$ the beats get longer and taller. In the limit, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ is a difference quotient, and it goes to $t\sin(\omega_0 t)/(2\omega_0)$, in units of $F_0/m$. This swing grows in proportion to the time, the undamped case of @mis:sod-infinite.
 
-(d) A small damping makes the transient die with the rate $\gamma$. The beats fade, and after a few times $1/\gamma$ only the steady state is left, at the drive frequency \qty{18}{s^{-1}} with the amplitude close to $1/76 = \qty{0.0132}{m}$, half the height of the largest beat.
+(d) A small damping makes the transient die with the rate $\gamma$. The beats fade, and after a few times $1/\gamma$ only the steady state is left. It has the drive frequency \qty{18}{s^{-1}} and an amplitude close to $1/76 = \qty{0.0132}{m}$, half the height of the largest beat.
 :::
 
 ::: answer exr:sod-nine
@@ -259,9 +259,9 @@ At \qty{1009}{kHz}, $f_0/f - f/f_0 = -0.017920$, $Q^2(\dots)^2 = 0.8028$ and the
 :::
 
 ::: solution exr:sod-square
-(a) $Q = 20$ gives $\gamma = 3/40 = \qty{0.075}{s^{-1}}$, and with $m = \qty{1}{kg}$ each term $F\sin\omega t$, the real part of $-iF\,e^{i\omega t}$, gives the response $X\sin(\omega t - \varphi)$ with the same $X$ and $\varphi$ as for $F\cos\omega t$, and by @eq:sod-complex-amplitude $\tilde x = F/(9 - \omega^2 + 0.15i\omega)$, in metres. For $\omega = 1$: $1/(8 + 0.15i)$, modulus $0.12498$ and lag $\arctan(0.15/8) = \qty{0.0187}{rad}$. For $\omega = 3$: $(1/3)/(0.45i)$, modulus $0.7407$ and lag $\pi/2$. For $\omega = 5$: $(1/5)/(-16 + 0.75i)$, modulus $0.012486$ and lag $\pi - \arctan(0.75/16) = \qty{3.0948}{rad}$.
+(a) $Q = 20$ gives $\gamma = 3/40 = \qty{0.075}{s^{-1}}$. Each term $F\sin\omega t$ is the real part of $-iF\,e^{i\omega t}$. So it gives the response $X\sin(\omega t - \varphi)$, with the same $X$ and $\varphi$ as for $F\cos\omega t$. With $m = \qty{1}{kg}$, by @eq:sod-complex-amplitude $\tilde x = F/(9 - \omega^2 + 0.15i\omega)$, in metres. For $\omega = 1$: $1/(8 + 0.15i)$, modulus $0.12498$ and lag $\arctan(0.15/8) = \qty{0.0187}{rad}$. For $\omega = 3$: $(1/3)/(0.45i)$, modulus $0.7407$ and lag $\pi/2$. For $\omega = 5$: $(1/5)/(-16 + 0.75i)$, modulus $0.012486$ and lag $\pi - \arctan(0.75/16) = \qty{3.0948}{rad}$.
 
-(b) The term at $3t$ is the weakest drive but one, and gives the largest motion: $0.7407/0.12498 = 5.93$ times the first, and 59 times the third.
+(b) The term at $3t$ is the second-weakest drive and gives the largest motion: $0.7407/0.12498 = 5.93$ times the first, and 59 times the third.
 
 (c) The steady state is $0.12498\sin(t - 0.0187) - 0.7407\cos 3t + 0.0125\sin(5t - 3.0948)$, almost a pure $-\cos 3t$ with a ripple of a sixth of its size at the frequency \qty{1}{s^{-1}}. The oscillator picks the term of the series at its own frequency, as the tuner picks a station.
 :::
