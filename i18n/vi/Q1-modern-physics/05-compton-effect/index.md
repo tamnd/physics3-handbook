@@ -1,7 +1,7 @@
 ---
 title: Tia X và hiệu ứng Compton
 source: content/Q1-modern-physics/05-compton-effect/index.md
-source_hash: "70c59c28"
+source_hash: "1866647f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi của chương này: chiếu tia X vào khối than chì thì có tia
 
 Câu trả lời là photon tia X va chạm với từng electron như một hạt. Photon có năng lượng $h\nu$ và động lượng $h/\lambda$ như ở Chương 4. Nó trao một phần năng lượng và một phần động lượng cho electron, và electron giật lùi. Rồi định luật bảo toàn năng lượng và động lượng, cùng các hệ thức của Chương 2, cho ta đúng độ dịch. Nhưng độ dịch rất nhỏ. Muốn thấy được nó, ta phải đo bước sóng tia X chính xác tới phần nhỏ của picômét. Nên trước hết chương này cho thấy tia X được tạo ra thế nào và tinh thể đo chúng ra sao.
 
-Mục 1 mô tả ống tia X và phổ mà ống phát ra (@sec:xry-xrays). Phổ liên tục dừng lại ở một bước sóng ngắn nhất do hiệu điện thế quyết định, còn các vạch sắc nét thì đặc trưng cho kim loại làm bia. Mục 2 cho thấy tinh thể chỉ phản xạ tia X ở những góc thoả mãn định luật Bragg (@sec:xry-bragg). Nhờ định luật này ta đo được bước sóng và khoảng cách giữa các nguyên tử trong muối mỏ. Mục 3 nói về các vạch của 39 nguyên tố mà Moseley đo năm 1913 và 1914 (@sec:xry-moseley). Chúng nằm trên những đường thẳng, và các đường ấy xếp các nguyên tố theo điện tích hạt nhân. Mục 4 suy ra độ dịch Compton, và Mục 5 khớp nó với số liệu của Compton. Mục 6 biến ánh sáng thành vật chất: photon sinh ra một electron và một positron, rồi hai hạt này lại huỷ nhau thành hai photon. Trong thí nghiệm ở nhà của Mục 7, đĩa CD đóng vai tinh thể, và Mục 8 điểm lại sáu quan niệm sai.
+Mục 1 mô tả ống tia X và phổ mà ống phát ra (@sec:xry-xrays). Phổ liên tục dừng lại ở một bước sóng ngắn nhất do hiệu điện thế quyết định, còn các vạch sắc nét thì đặc trưng cho kim loại làm bia. Mục 2 cho thấy tinh thể chỉ phản xạ tia X ở những góc thoả mãn định luật Bragg (@sec:xry-bragg). Nhờ định luật này ta đo được bước sóng và khoảng cách giữa các nguyên tử trong muối mỏ. Mục 3 nói về các vạch của 39 nguyên tố mà Moseley đo năm 1913 và 1914 (@sec:xry-moseley). Chúng nằm trên những đường thẳng, và các đường ấy xếp các nguyên tố theo điện tích hạt nhân. Mục 4 suy ra độ dịch Compton (@sec:xry-compton-shift), và Mục 5 khớp nó với số liệu của Compton (@sec:xry-compton-data). Mục 6 biến ánh sáng thành vật chất (@sec:xry-pair-production). Photon sinh ra electron và positron, rồi hai hạt này lại huỷ nhau thành hai photon. Trong thí nghiệm ở nhà của Mục 7, đĩa CD đóng vai tinh thể (@sec:xry-cd-lab), và Mục 8 điểm lại sáu quan niệm sai (@sec:xry-misconceptions).
 
 ## Mục tiêu
 

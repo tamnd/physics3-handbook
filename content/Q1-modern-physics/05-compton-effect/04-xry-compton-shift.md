@@ -2,17 +2,17 @@
 title: "The Compton shift"
 ---
 
-Why should a wave change its wavelength when an electron scatters it? In the classical picture it cannot. The electric field of the X-ray shakes the electron at the frequency of the wave. The electron then radiates at that same frequency. This picture gives a scattered ray with the wavelength of the primary ray, at every angle. Compton's spectra of 1923 had a second peak at a longer wavelength, @fig:xry-opening. This section shows that one collision of a photon with an electron explains that peak, and the peak that does not move too.
+Why should a wave change its wavelength when an electron scatters it? In the classical picture it cannot. The electric field of the X-ray shakes the electron at the frequency of the wave, so the electron radiates at that same frequency. This picture gives a scattered ray with the wavelength of the primary ray, at every angle. Compton's spectra of 1923 had a second peak at a longer wavelength, @fig:xry-opening. This section shows that one collision of a photon with an electron explains that peak, and the peak that does not move too.
 
 ## Two peaks where one was expected
 
-@fig:xry-compton-setup shows the plan of the experiment. The K-alpha rays of a molybdenum target fall on a block of graphite. A little of their energy leaves the block in all directions. Two slits pick out the rays that leave at one angle $\theta$ from the primary beam, the **scattering angle**. A Bragg spectrometer with a crystal of calcite takes these rays [@compton1923]. The spectrometer measures their wavelengths, as in @sec:xry-bragg.
+To look for a change of wavelength, Compton needed the spectrum of the rays scattered at one known angle, @fig:xry-compton-setup. The K-alpha rays of a molybdenum target fall on a block of graphite, and a little of their energy leaves the block in all directions. Two slits pick out the rays that leave at one angle $\theta$ from the primary beam, the [[scattering-angle]]. A Bragg spectrometer with a crystal of calcite then measures their wavelengths, as in @sec:xry-bragg [@compton1923].
 
 ::: figure fig:xry-compton-setup {fig=q1-05-compton-setup width=1 alt="A plan of an experiment seen from above. On the left, a box labelled X-ray tube, Mo target, sends a beam to the right onto a small block labelled graphite. From the block a second beam leaves downwards to the right at an angle labelled theta from the dotted line that continues the first beam. The second beam passes through two narrow slits and falls on a crystal labelled calcite. From the crystal a reflected beam goes to a box labelled ionization chamber."}
 The plan of Compton's experiment, not to scale [@compton1923]. The rays scattered by the graphite through the angle $\theta$ pass two slits and are reflected by the calcite crystal of a Bragg spectrometer. The crystal and the chamber turn to measure the scattered rays at each wavelength.
 :::
 
-At each scattering angle the spectrometer found two peaks. One stayed at the wavelength of the primary line. Compton called it the unmodified ray. The other, the modified ray, had a longer wavelength. The difference grew with the angle, from less than a picometre at $45°$ to about $\qty{4}{pm}$ at $135°$. The next section reads the numbers from his figure. This lengthening of the wavelength in scattering is the **Compton effect**. The shift is small, about 3 percent of the wavelength at $90°$, but Compton could place a peak to about $\qty{0.1}{pm}$ [@compton1923].
+At each scattering angle the spectrometer found two peaks. One stayed at the wavelength of the primary line, and Compton called it the unmodified ray. The other, the modified ray, had a longer wavelength. The difference grew with the angle, from less than a picometre at $45°$ to about $\qty{4}{pm}$ at $135°$. The next section reads the numbers from his figure. This lengthening of the wavelength in scattering is the **Compton effect**. The shift is small, about 3 percent of the wavelength at $90°$, but Compton could place a peak to about $\qty{0.1}{pm}$ [@compton1923].
 
 ## A collision of a photon and an electron
 

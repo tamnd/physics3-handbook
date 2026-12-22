@@ -2,7 +2,7 @@
 title: "Lab: a CD as a crystal"
 ---
 
-In Section 2 a crystal of known spacing measured the wavelength of X-rays (@sec:xry-bragg). Here the roles swap, one size up: a red laser of known wavelength measures the spacing of the tracks on a CD. The disc is a grating, and its tracks play the part of the planes. The tracks are $\qty{1.6}{\micro m}$ apart and the light has $\lambda = \qty{0.65}{\micro m}$. So the ratio $\lambda/d$ is close to that of the X-rays and crystals of Section 2. With a ruler and a card you measure the track pitch of a CD and a DVD, and compare it with the standard.
+In Section 2 a crystal of known spacing measured the wavelength of X-rays (@sec:xry-bragg). Here the roles swap, one size up: a red laser of known wavelength measures the spacing of the tracks on a CD. The disc is a grating, and its tracks play the part of the planes. With tracks $\qty{1.6}{\micro m}$ apart and light of $\lambda = \qty{0.65}{\micro m}$, the ratio $\lambda/d$ is of the same size as for the X-rays and crystals of Section 2. With a ruler and a card you measure the track pitch of a CD and a DVD, and compare it with the standard.
 
 ## The tracks as a grating
 
@@ -81,7 +81,7 @@ The simulated sample record, not a measurement: $\sin\theta_n$ from the spots ag
 
 ## A CD and a crystal
 
-The CD and the rock salt both sort waves by their paths, but the geometry differs. The tracks of a CD lie in one surface, so the waves of the lines need to agree only along the surface. For each wavelength shorter than $d$ there is an angle, and white light spreads into colours. A crystal has its planes stacked in depth as well. The waves of all the planes must agree too. This happens only at the glancing angle of Bragg's law, @eq:xry-bragg. So a crystal turned at a random angle sends back almost nothing, and a CD always sends back a spectrum.
+The CD and the rock salt both sort waves by their paths, but the geometry differs. The tracks of a CD lie in one surface, so the waves of the lines need to agree only along the surface. For each wavelength shorter than $d$ there is an angle, and white light spreads into colours. A crystal has its planes stacked in depth as well, and the waves of all the planes must agree too. This happens only at the glancing angle of Bragg's law, @eq:xry-bragg. So a crystal turned at a random angle sends back almost nothing, and a CD always sends back a spectrum.
 
 The angles are also counted differently. The grating angle $\theta_n$ is measured from the normal of the disc. The Bragg angle is the glancing angle from the planes, and the beam turns by $2\theta$ (@fig:xry-bragg-angle).
 

@@ -41,14 +41,18 @@ title: Summary
 | $\lambda_\mathrm{C}$ | Compton wavelength of the electron, $h/(m_\mathrm{e}c)$ | @sec:xry-compton-shift |
 | $\theta$ | scattering angle of the photon | @sec:xry-compton-shift |
 | $\varphi$ | angle of the recoil electron | @sec:xry-compton-shift |
-| $\mathbf{p}$, $\mathbf{p}'$ | momentum of the photon before and after | @sec:xry-compton-shift |
-| $\mathbf{p}_\mathrm{e}$, $p_\mathrm{e}$ | momentum of the electron and its size | @sec:xry-compton-shift |
-| $E$, $E'$ | energy of the photon before and after | @sec:xry-compton-shift |
+| $\mathbf{p}$ | momentum of the photon before the collision | @sec:xry-compton-shift |
+| $\mathbf{p}'$ | momentum of the photon after the collision | @sec:xry-compton-shift |
+| $\mathbf{p}_\mathrm{e}$ | momentum of the recoil electron | @sec:xry-compton-shift |
+| $p_\mathrm{e}$ | size of the momentum of the recoil electron | @sec:xry-compton-shift |
+| $E$ | energy of the photon before the collision | @sec:xry-compton-shift |
+| $E'$ | energy of the scattered photon | @sec:xry-compton-shift |
 | $E_\mathrm{e}$ | total energy of the electron | @sec:xry-compton-shift |
 | $m_\mathrm{e}$ | mass of the electron | @sec:xry-compton-shift |
 | $\varepsilon$ | photon energy in units of $m_\mathrm{e}c^2$ | @sec:xry-compton-shift |
 | $M$ | mass of an atom or a nucleus | @sec:xry-compton-shift |
-| $\theta_\mathrm{B}$, $\theta_\mathrm{B}'$ | glancing angles of the unshifted and the shifted peak | @sec:xry-compton-data |
+| $\theta_\mathrm{B}$ | glancing angle of the unshifted peak | @sec:xry-compton-data |
+| $\theta_\mathrm{B}'$ | glancing angle of the shifted peak | @sec:xry-compton-data |
 | $E_\gamma$ | energy of a gamma photon | @sec:xry-pair-production |
 | $B$ | magnetic field | @sec:xry-pair-production |
 | $r$ | radius of a track | @sec:xry-pair-production |
@@ -60,4 +64,7 @@ title: Summary
 | $L$ | distance from the card to the disc | @sec:xry-cd-lab |
 | $D_n$ | distance between the two spots of order $n$ | @sec:xry-cd-lab |
 | $n_\mathrm{p}$ | refractive index of the plastic | @sec:xry-cd-lab |
-| $u_d$, $u_D$, $u_L$, $u_\lambda$ | standard uncertainties of $d$, $D_n$, $L$ and $\lambda$ | @sec:xry-cd-lab |
+| $u_d$ | standard uncertainty of the spacing $d$ | @sec:xry-cd-lab |
+| $u_D$ | standard uncertainty of a distance $D_n$ | @sec:xry-cd-lab |
+| $u_L$ | standard uncertainty of the distance $L$ | @sec:xry-cd-lab |
+| $u_\lambda$ | standard uncertainty of the wavelength | @sec:xry-cd-lab |

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.29pt" height="165.39pt" viewBox="0 0 178.29 165.39">
+<!-- figure q1-05-momentum-triangle from figs/Q1/q1-05-momentum-triangle.py, function momentum_triangle; fig:xry-momentum-triangle -->
+<metadata id="m3-figure">{"name": "q1-05-momentum-triangle", "source": "figs/Q1/q1-05-momentum-triangle.py", "function": "momentum_triangle", "labels": ["fig:xry-momentum-triangle"], "sha256": "fe96480e68238db1feef9826cf6b3a6a998d76d88dc4dc8c69533e8204aee4b3", "sidecar": "50384fed17804379c4c5f29bc5bb5e2b202041bc0b6a7cc2cf105552638f4645", "alt": "A triangle of three arrows. A long horizontal arrow labelled p points to the right. From its tail a second arrow labelled p prime points up to the right at an angle theta above it, almost as long as p. A third arrow labelled p e goes from the tip of p prime to the tip of p and closes the triangle. The angle theta is marked between p and p prime at their common tail."}</metadata>
+<defs>
+<g>
+<g id="glyph-0-0">
+<path d="M 0.38 -3.08 C 0.23 -2.48 0.17 -2 0.17 -1.58 C 0.17 -0.33 0.75 0.11 1.28 0.11 C 1.95 0.11 3.16 -0.62 3.72 -3.08 C 3.84 -3.62 3.89 -4.09 3.89 -4.48 C 3.89 -5.78 3.31 -6.23 2.81 -6.23 C 1.98 -6.23 0.86 -5.22 0.38 -3.08 Z M 3.11 -3.22 L 1.05 -3.22 C 1.33 -4.38 1.98 -5.94 2.69 -5.94 C 3.08 -5.94 3.28 -5.38 3.28 -4.61 C 3.28 -4.19 3.22 -3.7 3.11 -3.22 Z M 3.03 -2.91 C 2.73 -1.62 2.05 -0.2 1.41 -0.2 C 0.98 -0.2 0.81 -0.78 0.81 -1.53 C 0.81 -1.95 0.88 -2.44 0.98 -2.91 Z M 3.03 -2.91 "/>
+</g>
+<g id="glyph-1-0">
+<path d="M 0.84 -2.77 L 0.84 0.98 C 0.84 1.72 0.75 1.75 0.2 1.78 C 0.16 1.84 0.16 2.03 0.2 2.09 C 0.58 2.08 0.95 2.08 1.44 2.08 C 1.91 2.08 2.27 2.08 2.66 2.09 C 2.7 2.03 2.7 1.84 2.66 1.78 C 2.11 1.75 2.02 1.72 2.02 0.98 L 2.02 -0.06 C 2.2 0.03 2.39 0.09 2.61 0.09 C 3.97 0.09 4.86 -0.8 4.86 -2.12 C 4.86 -2.62 4.67 -3.17 4.31 -3.52 C 4 -3.83 3.56 -3.97 3.09 -3.97 C 2.83 -3.97 2.34 -3.66 2.03 -3.38 L 1.98 -3.38 C 1.97 -3.62 1.94 -3.81 1.94 -3.81 C 1.94 -3.92 1.86 -3.97 1.73 -3.97 C 1.41 -3.88 0.86 -3.75 0.25 -3.67 C 0.23 -3.62 0.25 -3.44 0.27 -3.39 C 0.77 -3.34 0.84 -3.27 0.84 -2.77 Z M 2.02 -0.58 L 2.02 -2.88 C 2.02 -2.92 2.02 -2.97 2.02 -3.02 C 2.27 -3.25 2.59 -3.38 2.81 -3.38 C 3.17 -3.38 3.61 -2.92 3.61 -1.88 C 3.61 -1.12 3.33 -0.28 2.56 -0.28 C 2.45 -0.28 2.23 -0.34 2.02 -0.58 Z M 2.02 -0.58 "/>
+</g>
+<g id="glyph-2-0">
+<path d="M 1.81 -1.88 C 1.94 -2.08 1.92 -2.33 1.66 -2.45 C 1.41 -2.58 1.2 -2.41 1.14 -2.23 L 0.41 -0.48 C 0.39 -0.45 0.39 -0.39 0.39 -0.34 C 0.39 -0.27 0.47 -0.19 0.56 -0.19 C 0.61 -0.19 0.67 -0.23 0.72 -0.3 Z M 1.81 -1.88 "/>
+</g>
+<g id="glyph-3-0">
+<path d="M 2.3 -0.55 C 2.08 -0.33 1.91 -0.23 1.56 -0.23 C 1.34 -0.23 1.09 -0.36 0.91 -0.66 C 0.8 -0.86 0.72 -1.12 0.72 -1.47 L 2.3 -1.47 C 2.38 -1.47 2.42 -1.5 2.42 -1.56 C 2.42 -2.06 2.23 -2.59 1.41 -2.59 C 0.89 -2.59 0.22 -2.11 0.22 -1.2 C 0.22 -0.88 0.3 -0.55 0.5 -0.33 C 0.7 -0.08 0.98 0.06 1.41 0.06 C 1.86 0.06 2.19 -0.16 2.42 -0.45 C 2.41 -0.52 2.38 -0.55 2.3 -0.55 Z M 0.73 -1.67 C 0.84 -2.34 1.27 -2.41 1.41 -2.41 C 1.64 -2.41 1.91 -2.28 1.91 -1.78 C 1.91 -1.72 1.88 -1.7 1.81 -1.7 Z M 0.73 -1.67 "/>
+</g>
+</g>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 160 137 L 177.58 137 L 177.58 162 L 160 162 Z M 160 137 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 0 0.02 L 98 0.02 L 98 161 L 0 161 Z M 0 0.02 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 73 0.02 L 98 0.02 L 98 17 L 73 17 Z M 73 0.02 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 76 0.02 L 177.58 0.02 L 177.58 159 L 76 159 Z M 76 0.02 "/>
+</clipPath>
+<clipPath id="clip-4">
+<path clip-rule="nonzero" d="M 161 135 L 177.58 135 L 177.58 160 L 161 160 Z M 161 135 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 66.25 -147.77 L 236.92 -147.77 " transform="matrix(0.996, 0, 0, -0.996, -63.601, 2.407)"/>
+<path fill="#a1381b" d="M 174.04 149.59 L 171.83 148.79 L 172.57 149.59 L 171.83 150.4 Z M 174.04 149.59 "/>
+<g clip-path="url(#clip-0)">
+<path fill="none" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(0.996, 0, 0, -0.996, 170.521, 149.592)"/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 66.25 -147.77 L 150.12 -2.46 " transform="matrix(0.996, 0, 0, -0.996, -63.601, 2.407)"/>
+</g>
+<path fill="#a1381b" d="M 86.76 3.42 L 84.95 4.93 L 86.02 4.68 L 86.35 5.73 Z M 86.76 3.42 "/>
+<g clip-path="url(#clip-2)">
+<path fill="none" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.498, -0.863, -0.863, -0.498, 84.998, 6.463)"/>
+</g>
+<g clip-path="url(#clip-3)">
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 151.54 0 L 238.3 -145.33 " transform="matrix(0.996, 0, 0, -0.996, -63.601, 2.407)"/>
+</g>
+<path fill="#1f2328" d="M 174.61 148.59 L 174.17 146.28 L 173.86 147.34 L 172.78 147.11 Z M 174.61 148.59 "/>
+<g clip-path="url(#clip-4)">
+<path fill="none" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.511, 0.855, 0.855, -0.511, 172.804, 145.571)"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="34.32" y="130.535"/>
+</g>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 100.09 -147.77 L 100.06 -146.21 L 99.98 -144.68 L 99.78 -143.15 L 99.55 -141.62 L 99.24 -140.12 L 98.85 -138.62 L 98.39 -137.14 L 97.88 -135.7 L 97.32 -134.28 L 96.66 -132.86 L 95.95 -131.5 L 95.19 -130.17 L 94.34 -128.87 L 93.46 -127.62 L 92.5 -126.4 L 91.5 -125.21 L 90.46 -124.1 L 89.35 -123.03 L 88.22 -121.98 L 87 -121.01 L 85.78 -120.11 L 84.47 -119.23 L 83.17 -118.43 " transform="matrix(0.996, 0, 0, -0.996, -63.601, 2.407)"/>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="86.185" y="159.197"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="33.111" y="70.119"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-0" x="38.3" y="66.77"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="135.077" y="70.119"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="140.266" y="71.995"/>
+</g>
+</svg>
