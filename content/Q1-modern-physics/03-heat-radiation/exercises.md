@@ -1,0 +1,67 @@
+---
+title: Problems
+---
+
+Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, and the spectrum of the Sun is in `data/Q1/solar-am0/`.
+
+## Black bodies and cavities
+
+::: exercise exr:bbr-metal-cavity (A cavity of bright metal) {level=1 kind=computation}
+The walls of a cavity are of bright metal with the absorptance $\alpha = 0.10$ and reflect the light in all directions. Find the absorptance of a hole that takes up the part $f = 0.010$ of the inside surface, and of a hole with $f = 0.0010$.
+:::
+
+::: exercise exr:bbr-exitance (The factor pi) {level=2 kind=derivation}
+A flat black surface has the radiance $B_\nu$, the same in all directions. With $\mathrm{d}\Omega = \sin\theta\,\mathrm{d}\theta\,\mathrm{d}\phi$, integrate $B_\nu\cos\theta$ over the half space above the surface, $0 \le \theta \le \pi/2$ and $0 \le \phi < 2\pi$, and show that the exitance is $\pi B_\nu$. Why is it not $2\pi B_\nu$, the solid angle of the half space times $B_\nu$?
+:::
+
+::: exercise exr:bbr-firas-per-length (The peak of FIRAS per unit wavelength) {level=2 kind=computation}
+The FIRAS point at the wave number $\qty{5.45}{cm^-1}$ has the radiance $B_\nu = \qty{3.83478e-18}{W m^-2 sr^-1 Hz^-1}$ (the file gives it as 383.478 MJy/sr). Find the frequency, the wavelength and the radiance per unit wavelength $B_\lambda$ at this point, in $\unit{W m^-2 sr^-1 m^-1}$.
+:::
+
+::: exercise exr:bbr-hot-glass (Hot glass) {level=2 kind=context}
+A glass blower heats clear glass to $\qty{1300}{K}$, and a piece of iron lies in the same flame at the same temperature. The iron glows bright orange, and the glass glows much less. Use Kirchhoff's law to explain this. In which band of wavelengths does the glass send out about as much as the iron?
+:::
+
+## The laws of Stefan and Wien
+
+::: exercise exr:bbr-tyndall (Tyndall's wire) {level=1 kind=computation}
+Tyndall's platinum wire sent out 11.7 times more radiation at $\qty{1200}{°C}$ than at $\qty{525}{°C}$. (a) What ratio does the law $\sigma T^4$ give? (b) What ratio would a law in $T^3$ give, and a law in the temperature in degrees Celsius to the fourth power? Which of the three fits?
+:::
+
+::: exercise exr:bbr-filament (A lamp filament) {level=1 kind=computation}
+The filament of a lamp has the area $\qty{5.0e-5}{m^2}$, the temperature $\qty{2800}{K}$ and the emissivity 0.33. Find the power that it sends out and the wavelength of the peak of $B_\lambda$ of a black body at the same temperature.
+:::
+
+::: exercise exr:bbr-earth (The temperature of the Earth) {level=2 kind=computation}
+The Earth takes in sunlight on its cross section $\pi R^2$ and sends out heat radiation from its whole surface $4\pi R^2$. It reflects the part 0.30 of the sunlight, and sends out as a black body in the infrared. (a) With $S = \qty{1361}{W/m^2}$, find the temperature at which the Earth sends out as much as it absorbs. (b) The mean temperature of the surface is about $\qty{288}{K}$. Name the effect that this simple model leaves out.
+:::
+
+::: exercise exr:bbr-stars (The peaks of two stars) {level=1 kind=computation}
+Take two stars as black bodies at $\qty{10000}{K}$ and $\qty{3500}{K}$. Find $\lambda_\mathrm{max}$ of each, and say in which band of light each peak lies. Which star sends out more power per unit area, and by what factor?
+:::
+
+::: exercise exr:bbr-skin-peaks (Two peaks of the skin) {level=2 kind=computation}
+For the skin at $\qty{307}{K}$, taken as a black body, find $\lambda_\mathrm{max}$ of $B_\lambda$, the frequency $\nu_\mathrm{max} = \qty{5.879e10}{Hz/K} \times T$ of the peak of $B_\nu$, and the wavelength of light of the frequency $\nu_\mathrm{max}$. A camera for heat works from $\qty{8}{\micro m}$ to $\qty{14}{\micro m}$. Are both peaks inside its band?
+:::
+
+::: exercise exr:bbr-solar-fractions (Where the power of the Sun is) {level=3 kind=data}
+Use the file `solar-am0/extract/e490.csv`. (a) Integrate the irradiance with the trapezoid rule and get the total. (b) Find the part of the total below $\qty{0.4}{\micro m}$, from $\qty{0.4}{\micro m}$ to $\qty{0.7}{\micro m}$, and above $\qty{0.7}{\micro m}$. (c) Compare with a black body at $\qty{5772}{K}$, which has 12.2 percent, 36.6 percent and 51.2 percent in the same bands.
+:::
+
+## Counting modes again
+
+::: exercise exr:bbr-rj-divergence (The classical law per unit wavelength) {level=2 kind=derivation}
+(a) Start from $B_\nu = 2\nu^2k_\mathrm{B}T/c^2$ and use @eq:bbr-jacobian to get @eq:bbr-rj-lambda. (b) Integrate $B_\lambda$ from $\lambda_0$ to infinity, and show that the result grows without limit as $\lambda_0 \to 0$. (c) Show that Wien's law @eq:bbr-wien-law has its peak at $\lambda T = c_2/5$, and compute this product with today's $c_2$.
+:::
+
+::: exercise exr:bbr-wien-limit (The ceiling of Wien's law) {level=2 kind=computation}
+(a) For the residual rays of rock salt, $\theta = c_2/\lambda = \qty{281.0}{K}$. Find the limit of @eq:bbr-isochromat for Wien's law as $T \to \infty$. (b) Why does the measured 196.8 at $\qty{1773}{K}$ rule out Wien's law at this wavelength, with no need to know the error of the reading?
+:::
+
+::: exercise exr:bbr-fluorspar (The residual rays of fluorspar) {level=2 kind=data}
+Use `rubens-kurlbaum1901/extract/fluorspar.csv`. (a) Show that on the scale of @eq:bbr-isochromat the Rayleigh-Jeans law gives the same values at every wavelength. (b) Compare these values with the readings for fluorspar at $\qty{1523}{K}$, $\qty{1773}{K}$ and $\qty{85}{K}$. (c) The rays of fluorspar have shorter wavelengths than those of rock salt. Do the readings at $\qty{85}{K}$ fit the idea that the Rayleigh-Jeans law fails when $x = c_2/(\lambda T)$ is large?
+:::
+
+::: exercise exr:bbr-rubens-line (A straight line through the hot readings) {level=3 kind=data}
+Use `rubens-kurlbaum1901/extract/rocksalt.csv`. (a) Fit a straight line by least squares to the six readings from $\qty{523}{K}$ to $\qty{1773}{K}$, with equal weights. Give the slope, the temperature at which the line gives 0, and the largest residual. (b) Compare the slope with the slope $132/(\qty{980}{K})$ of the Rayleigh-Jeans law. (c) The line gives 0 at a temperature a few kelvin below $\qty{293}{K}$. By how much does a shift of the zero to $\qty{293}{K}$, with the same slope, change the line? Compare this with the residuals.
+:::

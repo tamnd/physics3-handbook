@@ -1,0 +1,55 @@
+# F2, chapter 2, fig:ins-sampled-peak. A sine of period T = 0.81 s sampled at the rate fs, with the samples dt = 1/fs
+# apart and their phase phi (a fraction of dt). With no noise the largest sample is the one nearest the true peak, so
+# the error of the peak time is phi dt for phi <= 1/2 and (phi - 1) dt above: a sawtooth between -dt/2 and +dt/2, the
+# rectangle of half-width a = dt/2 that gives eq:ins-peak-time. At the start, 50 Hz and phi = 0.3, the largest sample
+# lies 6 ms after the peak, as in the still picture figs/F2/f2-02-sampled-peak.py.
+inputs:
+  - key: fs
+    label:
+      en: "Sampling rate, <var>f</var><sub>s</sub> (Hz)"
+      vi: "Tần số lấy mẫu, <var>f</var><sub>s</sub> (Hz)"
+    min: 10
+    max: 200
+    step: 1
+    start: 50
+  - key: ph
+    label:
+      en: "Phase of the samples, as a fraction of <var>Δt</var>"
+      vi: "Pha của các mẫu, theo phần của <var>Δt</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.3
+readout:
+  - key: dt
+    label:
+      en: "sampling interval <var>Δt</var>"
+      vi: "chu kì lấy mẫu <var>Δt</var>"
+    unit: "ms"
+    digits: 1
+  - key: err
+    label:
+      en: "error of the peak time"
+      vi: "sai số của thời điểm đỉnh"
+    unit: "ms"
+    digits: 1
+say:
+  peak:
+    en: "The largest sample lies {err} ms from the true peak. The error stays within ±Δt/2 = ±{a} ms, whatever the phase."
+    vi: "Mẫu lớn nhất cách đỉnh thực {err} ms. Sai số luôn nằm trong ±Δt/2 = ±{a} ms, dù pha thế nào."
+checks:
+  # the start: 50 Hz, dt = 20 ms, the largest sample 6 ms after the peak
+  - in: {}
+    out: {dt: 20, err: 6, a: 10, say: peak}
+  # 100 Hz with the same phase: dt = 10 ms, the error 3 ms
+  - in: {fs: 100}
+    out: {dt: 10, err: 3, a: 5}
+  # past half the interval the sample before the peak is the largest: (0.8 - 1) x 20 ms = -4 ms
+  - in: {ph: 0.8}
+    out: {err: -4}
+  # half the interval: the largest error, +dt/2 = 10 ms
+  - in: {ph: 0.5}
+    out: {err: 10}
+  # a sample on the peak: no error
+  - in: {ph: 0}
+    out: {err: 0}

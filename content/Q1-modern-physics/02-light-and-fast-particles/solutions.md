@@ -163,3 +163,35 @@ By @eq:fst-energy-momentum, $E = \sqrt{(pc)^2 + (m_\mathrm{p}c^2)^2} = \sqrt{1.0
 ::: solution exr:fst-which-range
 (a) $\qty{1.0e-4}{MeV}/\qty{0.511}{MeV} = 2.0 \times 10^{-4}$; by @eq:fst-newton-error the error of Newton is 0.03 percent. (b) $2/939.6 = 2.1 \times 10^{-3}$; the error is $1.5 \times 2.1 \times 10^{-3} = 0.3$ percent, below the limit of 1 percent. (c) $200/938.3 = 0.213$, comparable with 1; Newton is off by 33 percent, so use relativity. (d) $1000/0.511 = 1960$; the electron is in the range $K \gg mc^2$, with $1 - v/c = 1.3 \times 10^{-7}$ by @eq:fst-near-c.
 :::
+
+::: answer exr:fst-lab-one-run
+(a) $\qty{0.59(16)}{MeV}$. (b) $\qty{0.88(67)}{MeV}$. (c) $\beta = 1.0043$, more than 1: see the solution.
+:::
+
+::: solution exr:fst-lab-one-run
+(a) The table of @lab:fst-bertozzi gives $\gamma - 1 = 2.553$ and $\sigma_\gamma = 0.707$. Then $mc^2 = \qty{1.5}{MeV}/2.553 = \qty{0.588}{MeV}$, and its relative uncertainty is that of $\gamma - 1$, $0.707/2.553 = 0.277$, so $\sigma = \qty{0.163}{MeV}$. (b) $\gamma - 1 = 5.129$ and $\sigma_\gamma = 3.94$ give $mc^2 = \qty{0.877}{MeV}$ and $\sigma = 0.877 \times 3.94/5.129 = \qty{0.675}{MeV}$. (c) $t = \qty{2.79e-8}{s}$ gives $ct = \qty{8.364}{m}$ and $\beta = 8.4/8.364 = 1.0043$: no $\gamma$ at all. A time one $\sigma_t$ shorter takes the run past the speed of light, so the uncertainty of $\gamma$ is not small compared with $\gamma - 1$, and @eq:fst-lab-sigma, a first-order formula, does not hold. The uncertainty of (b) is only a rough guide. This is one more reason why the fit gives this run little weight.
+:::
+
+::: answer exr:fst-lab-newton-mass
+(a) See the solution. (b) $\qty{1.34}{MeV}$, $\qty{2.26}{MeV}$, $\qty{3.21}{MeV}$, $\qty{9.09}{MeV}$ and $\qty{30.0}{MeV}$, against $\qty{1.33}{MeV}$, $\qty{2.42}{MeV}$, $\qty{3.26}{MeV}$, $\qty{9.25}{MeV}$ and $\qty{29.96}{MeV}$ from the times.
+:::
+
+::: solution exr:fst-lab-newton-mass
+(a) Put $K = (\gamma - 1)mc^2$ into $2K/\beta^2$. At low speed the series of @eq:fst-k-series gives $(\gamma - 1) = \frac{1}{2}\beta^2 + \frac{3}{8}\beta^4 + \cdots$, so $2(\gamma - 1)/\beta^2 = 1 + \frac{3}{4}\beta^2 + \cdots$. (b) For each $K$, $\gamma = 1 + K/(\qty{0.511}{MeV})$ and $\beta^2 = 1 - 1/\gamma^2$. For $\qty{0.5}{MeV}$, $\gamma = 1.978$, $\beta^2 = 0.7445$ and $2K/\beta^2 = \qty{1.343}{MeV}$. The other energies give $\qty{2.258}{MeV}$, $\qty{3.207}{MeV}$, $\qty{9.09}{MeV}$ and $\qty{30.03}{MeV}$. The values from the times follow these predictions: the largest difference, at $\qty{1.0}{MeV}$, comes from the run that is $\qty{0.10e-8}{s}$ slow. Newton's "mass" grows with the energy because the rule is wrong, not because the mass changes.
+:::
+
+::: answer exr:fst-lab-long-path
+(a) About $\qty{830}{m}$. (b) $\qty{5.1e-12}{s}$.
+:::
+
+::: solution exr:fst-lab-long-path
+(a) $\gamma = 1 + 15/0.511 = 30.35$ and $\beta = \sqrt{1 - 1/\gamma^2} = 0.999457$. The delay behind light over the path $L$ is $\Delta t = (L/c)(1/\beta - 1)$, with $1/\beta - 1 = 5.43 \times 10^{-4}$. For $L = \qty{8.4}{m}$ this is $\qty{1.52e-11}{s}$. For $\Delta t = 3\sigma_t = \qty{1.5e-9}{s}$ the path must be $L = c\,\Delta t/(1/\beta - 1) = \qty{828}{m}$. (b) $\sigma_t = \qty{1.52e-11}{s}/3 = \qty{5.1e-12}{s}$, a hundred times better than the clock of 1964.
+:::
+
+::: answer exr:fst-constant-force
+(a) See the solution. (b) $\qty{11.96}{ns}$ and $\qty{3.11}{m}$. (c) Newton: $\qty{1.69}{ns}$ and $\qty{0.250}{m}$.
+:::
+
+::: solution exr:fst-constant-force
+(a) By @eq:fst-velocity, $v/c = pc/E$ with $E = \sqrt{(pc)^2 + (mc^2)^2}$. Put $p = Ft$ and divide the top and the bottom by $c$. (b) At $\beta = 0.99$, $\gamma = 7.089$. The momentum is $pc = \gamma\beta mc^2 = \qty{3.586}{MeV}$, and $t = p/F = \qty{3.586}{MeV}/(c \times \qty{1}{MeV/m}) = \qty{3.586}{m}/c = \qty{11.96}{ns}$. The force does the work $Fx$, which is the kinetic energy $(\gamma - 1)mc^2 = \qty{3.111}{MeV}$, so $x = \qty{3.11}{m}$. (c) Newton's $v = Ft/m$ gives $t = 0.99\,mc/F = 0.99 \times \qty{0.511}{m}/c = \qty{1.69}{ns}$, and $x = \frac{1}{2}mv^2/F = \qty{0.250}{m}$. The true time is 7.1 times longer and the true distance 12 times longer.
+:::

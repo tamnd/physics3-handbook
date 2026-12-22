@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-03-elongation-geometry.py in Vietnamese.
+'$1\ \mathrm{au}$': '$1\ \mathrm{au}$'
+'Sun': 'Mặt Trời'
+'Earth': 'Trái Đất'
+'Venus': 'Sao Kim'
+'line of sight': 'đường ngắm'
+'orbit of Venus': 'quỹ đạo Sao Kim'
+'orbit of the Earth': 'quỹ đạo Trái Đất'
+'A drawing to scale, seen from above. The Sun is at the centre of a circle, the orbit of Venus, of radius a. The Earth is below the Sun at a distance of 1 au. A line of sight from the Earth touches the orbit of Venus on the left at the point where Venus is at its greatest eastern elongation. The lines from the Sun to Venus, from Venus to the Earth and from the Earth to the Sun make a triangle with a right angle at Venus. The angle at the Earth between the Sun and Venus is the greatest elongation, epsilon max. A second dashed line of sight touches the orbit on the right, at the greatest western elongation.': 'Hình vẽ theo tỉ lệ, nhìn từ trên xuống. Mặt Trời ở tâm một đường tròn, quỹ đạo của Sao Kim, bán kính a. Trái Đất ở dưới Mặt Trời, cách 1 au. Một đường ngắm từ Trái Đất tiếp xúc với quỹ đạo Sao Kim ở bên trái, tại điểm Sao Kim ở ly giác cực đại phía đông. Các đường từ Mặt Trời đến Sao Kim, từ Sao Kim đến Trái Đất và từ Trái Đất đến Mặt Trời tạo thành một tam giác vuông tại Sao Kim. Góc tại Trái Đất giữa Mặt Trời và Sao Kim là ly giác cực đại, epsilon max. Một đường ngắm thứ hai, nét đứt, tiếp xúc với quỹ đạo ở bên phải, tại ly giác cực đại phía tây.'

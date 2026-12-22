@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-03-exr-sin-degrees.py in Vietnamese.
+'value': 'giá trị'
+'$\theta\ \text{in radians}$': '$\theta\ \text{theo rađian}$'
+'A graph from 0 to 60 degrees across and from 0 to 1.1 up, with a fine grid. A curve in the accent marked sine of theta rises from zero and bends down to 0.87 at 60 degrees. A straight dashed line from zero marked theta in radians lies on the curve near zero and rises above it, to 1.05 at 60 degrees.': 'Một đồ thị từ 0 đến 60 độ theo chiều ngang và từ 0 đến 1,1 theo chiều dọc, với một lưới mịn. Một đường cong màu nhấn ghi sin của theta đi lên từ không và cong xuống đến 0,87 ở 60 độ. Một đường thẳng nét đứt từ không ghi theta theo rađian nằm trùng đường cong gần không và đi lên phía trên nó, đến 1,05 ở 60 độ.'

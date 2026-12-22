@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.23pt" height="142.69pt" viewBox="0 0 248.23 142.69">
 <!-- figure f3-12-predict from figs/F3/f3-12-predict.py, function predict; fig:fod-predict -->
-<metadata id="m3-figure">{"name": "f3-12-predict", "source": "figs/F3/f3-12-predict.py", "function": "predict", "labels": ["fig:fod-predict"], "sha256": "41fdfa130c70e26c680d670b478ad2417110d71c4d63b5268845a0dbade74c83", "alt": "A graph of the temperature of the coffee against the time from 0 to 30 minutes. Two dots mark 80 degrees at the start and 60 degrees at 10 minutes. A dashed straight line through the two dots goes on down to 40 degrees at 20 minutes. A dotted vertical line at 20 minutes carries a question mark. A dashed level at 20 degrees is the room."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-predict", "source": "figs/F3/f3-12-predict.py", "function": "predict", "labels": ["fig:fod-predict"], "sha256": "43ea54f4939a1760225f25f20e34c2a02ddfe19c4c72b7c36a86df0f9f281064", "alt": "A graph of the temperature of the coffee against the time from 0 to 30 minutes. Two dots mark 80 degrees at the start and 60 degrees at 10 minutes. A dashed straight line through the two dots goes on down to 40 degrees at 20 minutes. A dotted vertical line at 20 minutes carries a question mark. A dashed level at 20 degrees is the room."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

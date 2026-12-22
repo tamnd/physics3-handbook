@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-02-ladder-mass.py in Vietnamese.
+'kg': 'kg'
+'electron': 'electron'
+'proton': 'proton'
+'grain of sand': 'hạt cát'
+'person': 'người'
+'Earth': 'Trái Đất'
+'Sun': 'Mặt Trời'
+'Milky Way': 'Dải Ngân Hà'
+'A horizontal log axis of masses in kilograms, with a tick at each power of ten and numbers every tenth power from 10 to the minus 30 to 10 to the 40. Seven dots on the axis carry stems with names: electron near 10 to the minus 30, proton near 10 to the minus 27, grain of sand near 10 to the minus 7, person near 10 to the 2, Earth near 10 to the 25, Sun near 10 to the 30 and Milky Way near 10 to the 42. Below the axis, a brace from the proton to the grain of sand is marked 10 to the 20.': 'Một trục logarit nằm ngang của khối lượng tính bằng kilôgam, có một vạch ở mỗi lũy thừa của mười và số ghi cách nhau mười lũy thừa, từ 10 mũ trừ 30 đến 10 mũ 40. Bảy chấm trên trục có các thân với tên: electron gần 10 mũ trừ 30, proton gần 10 mũ trừ 27, hạt cát gần 10 mũ trừ 7, người gần 10 mũ 2, Trái Đất gần 10 mũ 25, Mặt Trời gần 10 mũ 30 và Dải Ngân Hà gần 10 mũ 42. Bên dưới trục, một dấu ngoặc từ proton đến hạt cát ghi 10 mũ 20.'
