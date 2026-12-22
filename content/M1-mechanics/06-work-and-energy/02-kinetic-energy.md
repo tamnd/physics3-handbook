@@ -2,7 +2,7 @@
 title: Kinetic energy
 ---
 
-In @ex:sledge-work the net work on the sledge was zero, and its speed did not change. That is a general rule, and it has a second half: when the net work is not zero, it tells you how much the speed changes. To see why, we follow a body along its path and use Newton's second law on each short piece of it.
+In @ex:sledge-work the net work on the sledge was zero, and its speed did not change. That is a general rule, and it has a second half: when the net work is not zero, it tells you how much the speed changes. To see why, we follow a body along its path and use Newton's second law on each short piece of it. One combination of mass and speed will appear in that sum, $\tfrac12 mv^2$, so we give it a name first.
 
 ## The work-energy theorem
 
@@ -57,7 +57,7 @@ A stone falls from rest through $h = \qty{20}{m}$. Air drag is small. How fast d
 <!-- phb:allow N002 the result keeps three figures to show the rounding; the drop of 20 m is exact in the example -->
 $$ v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{20}{m}} = \qty{19.8}{m/s} . $$
 
-*Check.* The mass cancels, as Galileo's experiments demand. The same result comes from the constant-acceleration equation $v^2 = v_0^2 + 2a\Delta x$ of Chapter 1, which is the work-energy theorem for a constant force.
+*Check.* The mass cancels, so without the air a heavy stone and a light one hit the ground at the same speed. This agrees with Galileo's experiments. The same result comes from the constant-acceleration equation $v^2 = v_0^2 + 2a\Delta x$ of Chapter 1, which is the work-energy theorem for a constant force.
 :::
 
 ## Braking distance
@@ -79,7 +79,7 @@ $$ d = \frac{v_0^2}{2\mu g} = \frac{(\qty{30}{m/s})^2}{2 \times 0.7 \times \cons
 *Check.* The units are $\mathrm{m^2/s^2}$ over $\mathrm{m/s^2}$, which is metres. The mass cancels: a heavy truck with the same tyres and the same $\mu$ stops in the same distance.
 :::
 
-@eq:braking-distance holds the main lesson of road safety. The [braking distance]{.idx} grows as the square of the speed. @fig:braking-distance-vs-v plots it. Twice the speed needs four times the distance. At \qty{25}{m/s} instead of \qty{30}{m/s} the distance falls from \qty{65.5}{m} to \qty{45.5}{m}. Suppose that a car which brakes from \qty{25}{m/s} stops right in front of a child. If the same car brakes at the same place from \qty{30}{m/s}, it still moves at $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, about \qty{60}{km/h}, when it reaches the child.
+A driver who goes a little faster needs a lot more road to stop. By @eq:braking-distance the [braking distance]{.idx} grows as the square of the speed, as @fig:braking-distance-vs-v shows. Twice the speed needs four times the distance. At \qty{25}{m/s} instead of \qty{30}{m/s} the distance falls from \qty{65.5}{m} to \qty{45.5}{m}. Suppose that a car which brakes from \qty{25}{m/s} stops right in front of a child. If the same car brakes at the same place from \qty{30}{m/s}, it still moves at $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, about \qty{60}{km/h}, when it reaches the child.
 
 ::: figure fig:braking-distance-vs-v {fig=m1-06-braking-distance-vs-v width=0.9}
 The braking distance $d = v_0^2/(2\mu g)$ against the starting speed for a dry road ($\mu = 0.7$) and a wet road ($\mu = 0.4$), without the reaction time of the driver. The distance grows as the square of the speed.

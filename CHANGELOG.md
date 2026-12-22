@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Changed
+
+- M1 chapters 5 to 7, "Momentum", "Work and energy" and "Collisions": the prose is written again in the same teaching voice, in both languages (en, vi). The openings start from something the reader can see or try, such as a rifle that kicks, a marble in a bowl or a walk beside two colliding carts. A few statements that were too strong or contradicted their own section are corrected; the pull request lists them. The numbers, equations, labels, citations and figures are unchanged.
+
 ## [0.1.15] - 2026-12-22
 
 ### Added

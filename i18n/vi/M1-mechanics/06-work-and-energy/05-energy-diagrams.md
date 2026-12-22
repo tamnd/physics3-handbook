@@ -1,12 +1,12 @@
 ---
 title: Giản đồ năng lượng
 source: content/M1-mechanics/06-work-and-energy/05-energy-diagrams.md
-source_hash: "7c2d805b"
+source_hash: "164a7469"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
 
-Định luật bảo toàn cơ năng cho biết tốc độ của một vật tại mỗi điểm trên đường đi của nó. Với chuyển động dọc theo một đường thẳng, định luật này còn cho biết nhiều hơn. Chỉ một đồ thị, thế năng theo vị trí, cho thấy vật có thể đi đến đâu, quay lui ở đâu, nằm yên được ở đâu và dao động nhanh thế nào. Mục này học cách đọc đồ thị đó.
+Hãy thả một viên bi trên thành trong của một cái bát tròn. Viên bi lăn xuống, leo lên phía bên kia, dừng lại trong khoảnh khắc rồi quay về. Chỉ cần nhìn hình dạng của cái bát, bạn đã biết viên bi sẽ quay lui ở đâu và nằm yên được ở đâu. Với mọi chuyển động dọc theo một đường thẳng dưới tác dụng của lực thế, có một đồ thị đóng vai trò của cái bát: thế năng theo vị trí. Trong mục này, bạn học cách đọc đồ thị đó để biết vật có thể đi đến đâu, quay lui ở đâu, nằm yên được ở đâu và dao động nhanh thế nào.
 
 ## Giản đồ và các điểm quay lui
 
@@ -30,26 +30,26 @@ Tại một điểm quay lui, lực $F_x = -\mathrm{d}U/\mathrm{d}x$ trong @eq:f
 Một giản đồ năng lượng có một bức tường ở bên trái, một hố thế và một đồi thế. Với năng lượng $E_1$, vật chuyển động qua lại trong hố thế giữa hai điểm quay lui $x_1$ và $x_2$. Với $E_2$ có hai miền được phép: một vật ở trong hố thế thì ở lại trong đó, còn một vật đi đến từ bên phải thì quay lui tại $x_4$. Với $E_3$, cao hơn đỉnh đồi thế, vật vượt qua đồi và chỉ quay lui tại bức tường. Các dải tô màu là các miền được phép. Trên trang web, bạn kéo đường $E$. Các điểm quay lui di chuyển theo, và một quả bóng chuyển động trong hố thế.
 :::
 
-Giản đồ còn cho biết vật ở trong [miền được phép]{.idx} nào. Với $E_2$ trên @fig:energy-diagram-general, cùng một năng lượng cho hai kiểu chuyển động. Trạng thái ban đầu quyết định kiểu nào xảy ra, vì vật không thể vượt qua đồi thế nằm giữa hai miền.
+Chỉ biết năng lượng thì chưa biết được vật ở trong [miền được phép]{.idx} nào. Với $E_2$ trên @fig:energy-diagram-general, cùng một năng lượng cho hai kiểu chuyển động. Trạng thái ban đầu quyết định kiểu nào xảy ra, vì vật không thể vượt qua đồi thế nằm giữa hai miền.
 
 ## Cân bằng và tính bền
 
-Lực bằng số đối của độ dốc của đường cong. Ở nơi đường cong đi xuống về bên phải, lực hướng sang phải. Vậy trên giản đồ, lực luôn hướng xuống dốc. Ở nơi độ dốc bằng không, không có lực, và một vật đứng yên tại đó sẽ đứng yên mãi. Một điểm $x_0$ như vậy là một vị trí cân bằng. Điều gì xảy ra sau một cú đẩy nhẹ phụ thuộc vào hình dạng của đường cong gần $x_0$, như @fig:u-second-derivative cho thấy.
+Lực bằng số đối của hệ số góc của đường cong. Ở nơi đường cong đi xuống về bên phải, lực hướng sang phải. Vậy trên giản đồ, lực luôn hướng xuống dốc. Ở nơi hệ số góc bằng không, không có lực, và một vật đứng yên tại đó sẽ đứng yên mãi. Một điểm $x_0$ như vậy là một vị trí cân bằng. Điều gì xảy ra sau một cú đẩy nhẹ phụ thuộc vào hình dạng của đường cong gần $x_0$, như @fig:u-second-derivative cho thấy.
 
 ::: definition def:stable-equilibrium (Cân bằng bền)
 Một vị trí cân bằng $x_0$, tại đó $U'(x_0) = 0$, là **cân bằng bền** nếu sau một cú đẩy nhẹ, vật luôn ở gần $x_0$. Cân bằng là [không bền]{.idx key="cân bằng!không bền"} nếu một cú đẩy nhẹ có thể đưa vật đi xa.
 :::
 
-Hãy xét dấu của đạo hàm cấp hai. Nếu $U''(x_0) > 0$ thì $U$ có cực tiểu tại $x_0$. Ở mỗi phía, sườn dốc đi lên khi ra xa $x_0$, nên lực hướng về $x_0$. Một cú đẩy nhẹ cho vật một động năng nhỏ, nên đường năng lượng của vật nằm cao hơn đáy hố thế một chút. Các điểm quay lui ở gần $x_0$, và vật không thể thoát ra. Cân bằng là cân bằng bền. Nếu $U''(x_0) < 0$ thì $U$ có cực đại, lực ở mỗi phía hướng ra xa, và cân bằng là không bền. Nếu $U''(x_0) = 0$, phép thử này không cho kết luận gì, và bạn phải xét hình dạng của $U$ ở xa hơn. Một đoạn phẳng của $U$ cho cân bằng phiếm định: một vật bị đẩy tại đó tiếp tục chuyển động với tốc độ không đổi.
+Hãy xét dấu của đạo hàm cấp hai. Nếu $U''(x_0) > 0$ thì $U$ có cực tiểu tại $x_0$. Ở mỗi phía, sườn dốc đi lên khi ra xa $x_0$, nên lực hướng về $x_0$. Một cú đẩy nhẹ cho vật một động năng nhỏ, nên đường năng lượng của vật nằm cao hơn đáy hố thế một chút. Các điểm quay lui ở gần $x_0$, và vật không thể thóat ra. Cân bằng là cân bằng bền. Nếu $U''(x_0) < 0$ thì $U$ có cực đại, lực ở mỗi phía hướng ra xa, và cân bằng là không bền. Nếu $U''(x_0) = 0$, phép thử này không cho kết luận gì, và bạn phải xét hình dạng của $U$ ở xa hơn. Một đoạn phẳng của $U$ cho cân bằng phiếm định: một vật bị đẩy tại đó tiếp tục chuyển động với tốc độ không đổi.
 
 ::: figure fig:u-second-derivative {fig=m1-06-u-second-derivative width=1}
-Ba vị trí cân bằng, tại đó độ dốc của $U$ bằng không. (a) Tại một cực tiểu, $U'' > 0$: lực hướng về vị trí cân bằng, và cân bằng là bền. (b) Tại một cực đại, $U'' < 0$: lực hướng ra xa, và cân bằng là không bền. (c) Trên một đoạn phẳng, $U'' = 0$: không có lực ở gần điểm đó, và cân bằng là phiếm định. Các mũi tên chỉ lực tác dụng lên một vật ở lệch một chút về mỗi phía.
+Ba vị trí cân bằng, tại đó hệ số góc của $U$ bằng không. (a) Tại một cực tiểu, $U'' > 0$: lực hướng về vị trí cân bằng, và cân bằng là bền. (b) Tại một cực đại, $U'' < 0$: lực hướng ra xa, và cân bằng là không bền. (c) Trên một đoạn phẳng, $U'' = 0$: không có lực ở gần điểm đó, và cân bằng là phiếm định. Các mũi tên chỉ lực tác dụng lên một vật ở lệch một chút về mỗi phía.
 :::
 
 ::: example ex:cubic-equilibria (Các vị trí cân bằng của một thế năng bậc ba)
 Một vật khối lượng $m = \qty{0.50}{kg}$ chuyển động dọc theo một đường thẳng với thế năng $U(x) = U_0\,(s^3 - 3s)$, trong đó $s = x/b$, $U_0 = \qty{1.0}{J}$ và $b = \qty{1.0}{m}$. Tìm các vị trí cân bằng và cho biết chúng bền hay không bền. Những năng lượng nào cho chuyển động bị giới hạn?
 
-*Lời giải.* Độ dốc là $U'(x) = (3U_0/b)(s^2 - 1)$. Độ dốc bằng không tại $s = \pm 1$, tức là tại $x = -\qty{1.0}{m}$ và tại $x = +\qty{1.0}{m}$. Đạo hàm cấp hai là $U''(x) = 6U_0 s/b^2$. Tại $x = +\qty{1.0}{m}$, nó bằng $+\qty{6.0}{J/m^2}$, nên điểm đó là một vị trí cân bằng bền, với $U = -\qty{2.0}{J}$. Tại $x = -\qty{1.0}{m}$, nó bằng $-\qty{6.0}{J/m^2}$, nên điểm đó là cân bằng không bền, với $U = +\qty{2.0}{J}$. Một vật trong hố thế có chuyển động bị giới hạn nếu năng lượng của nó nằm giữa $-\qty{2.0}{J}$ và $+\qty{2.0}{J}$, thấp hơn đỉnh đồi thế ở bên trái. Với $E = 0$, các điểm quay lui là nghiệm của $s^3 - 3s = 0$ trong hố thế: $x = 0$ và $x = \sqrt3\,b = \qty{1.7}{m}$.
+*Lời giải.* Hệ số góc là $U'(x) = (3U_0/b)(s^2 - 1)$. Nó bằng không tại $s = \pm 1$, tức là tại $x = -\qty{1.0}{m}$ và tại $x = +\qty{1.0}{m}$. Đạo hàm cấp hai là $U''(x) = 6U_0 s/b^2$. Tại $x = +\qty{1.0}{m}$, nó bằng $+\qty{6.0}{J/m^2}$, nên điểm đó là một vị trí cân bằng bền, với $U = -\qty{2.0}{J}$. Tại $x = -\qty{1.0}{m}$, nó bằng $-\qty{6.0}{J/m^2}$, nên điểm đó là cân bằng không bền, với $U = +\qty{2.0}{J}$. Một vật trong hố thế có chuyển động bị giới hạn nếu năng lượng của nó nằm giữa $-\qty{2.0}{J}$ và $+\qty{2.0}{J}$, thấp hơn đỉnh đồi thế ở bên trái. Với $E = 0$, các điểm quay lui là nghiệm của $s^3 - 3s = 0$ trong hố thế: $x = 0$ và $x = \sqrt3\,b = \qty{1.7}{m}$.
 
 *Kiểm tra.* Khi $x$ dương và lớn, số hạng $s^3$ trội hơn, và $U$ tăng không giới hạn. Khi $x$ âm và có độ lớn lớn, $U$ giảm không giới hạn. Vậy một vật có $E > \qty{2.0}{J}$ vượt qua đồi thế và đi mãi về bên trái, đúng như giản đồ dự đoán.
 :::
@@ -61,12 +61,12 @@ Gần đáy của một hố thế trơn bất kì, đường cong trông giốn
 ::: derivation der:small-oscillations (Dao động nhỏ quanh một cực tiểu)
 Cho $x_0$ là một cực tiểu của $U$, với $U'(x_0) = 0$ và $U''(x_0) > 0$. Định lí Taylor cho
 $$ U(x) = U(x_0) + \tfrac12 U''(x_0)\,(x - x_0)^2 + \dots , $$
-không có số hạng bậc nhất, vì độ dốc bằng không. Gần $x_0$, lực là $F_x = -U''(x_0)(x - x_0)$, tức là lực của một lò xo có độ cứng $k = U''(x_0)$. Một vật khối lượng $m$ gắn vào lò xo dao động với tần số góc $\sqrt{k/m}$ (M2). Vậy vật dao động quanh $x_0$ với
+không có số hạng bậc nhất, vì hệ số góc bằng không. Gần $x_0$, lực là $F_x = -U''(x_0)(x - x_0)$, tức là lực của một lò xo có độ cứng $k = U''(x_0)$. Một vật khối lượng $m$ gắn vào lò xo dao động với tần số góc $\sqrt{k/m}$ (M2). Vậy vật dao động quanh $x_0$ với
 $$ \omega = \sqrt{\frac{U''(x_0)}{m}} $$ {#eq:small-oscillation}
 khi biên độ đủ nhỏ để các số hạng bậc cao không đáng kể.
 :::
 
-@fig:small-oscillation-parabola cho thấy một hố thế và parabol khớp với đáy của nó. Với năng lượng nhỏ, các điểm quay lui của hai đường cong trùng nhau, và chuyển động là chuyển động của lò xo. Với năng lượng lớn hơn, chúng khác nhau, và tần số thay đổi. Vật trong @ex:cubic-equilibria dao động quanh $x = \qty{1.0}{m}$ với $\omega = \sqrt{(\qty{6.0}{J/m^2})/(\qty{0.50}{kg})} = \qty{3.5}{rad/s}$, khi biên độ nhỏ.
+@fig:small-oscillation-parabola cho thấy một hố thế và parabol khớp với đáy của nó. Với năng lượng nhỏ, các điểm quay lui của hai đường cong gần như trùng nhau, và chuyển động gần giống chuyển động của vật gắn vào lò xo. Với năng lượng lớn hơn, chúng khác nhau, và tần số thay đổi. Vật trong @ex:cubic-equilibria dao động quanh $x = \qty{1.0}{m}$ với $\omega = \sqrt{(\qty{6.0}{J/m^2})/(\qty{0.50}{kg})} = \qty{3.5}{rad/s}$, khi biên độ nhỏ.
 
 ::: figure fig:small-oscillation-parabola {fig=m1-06-small-oscillation-parabola width=1 interactive=small-oscillation-parabola}
 Hố thế $U(x)$ của @ex:cubic-equilibria (màu đen) và parabol $U(x_0) + \tfrac12 U''(x_0)(x - x_0)^2$ khớp với đáy của nó (có màu). Với năng lượng thấp $E_a$, các điểm quay lui của hố thế và của parabol gần như trùng nhau. Với năng lượng cao hơn $E_b$, hố thế rộng hơn ở bên trái và hẹp hơn ở bên phải, nên chuyển động không còn là chuyển động của lò xo. Trên trang web, bạn đặt biên độ và xem một vật chuyển động trong hố thế và trong parabol, cạnh nhau.
@@ -117,7 +117,7 @@ trong đó $\theta_0$ là biên độ. @fig:quadrature-period vẽ đồ thị c
 Chu kì của một con lắc, tính theo đơn vị chu kì dao động nhỏ $2\pi\sqrt{L/g}$, theo biên độ của nó, tính từ tích phân trong @eq:period-integral. Đường nằm ngang ứng với lò xo, có chu kì không phụ thuộc vào biên độ. Hố thế của con lắc rộng hơn parabol của nó, nên một dao động có biên độ lớn hơn mất nhiều thời gian hơn.
 :::
 
-Cũng tích phân đó, lấy dọc theo chiều dài của một máng, trả lời câu hỏi thứ nhất của mục “Dự đoán”. Ở độ cao $y$, cả hai vật đều có tốc độ $v = \sqrt{v_A^2 + 2g(y_A - y)}$, và thời gian là $\int \mathrm{d}s/v$ dọc theo mỗi máng. Máng cong dài hơn, nhưng vật trên máng đó đạt tốc độ lớn ngay từ sớm, Với chỗ võng của @fig:predict-two-tracks, tích phân này nhỏ hơn, nên vật trên máng cong đến trước. Một chỗ võng sâu hơn nhiều làm đường đi dài đến mức tích phân lại tăng.
+Cũng tích phân đó, lấy dọc theo chiều dài của một máng, trả lời câu hỏi thứ nhất của mục “Dự đoán”. Ở độ cao $y$, cả hai vật đều có tốc độ $v = \sqrt{v_A^2 + 2g(y_A - y)}$, và thời gian là $\int \mathrm{d}s/v$ dọc theo mỗi máng. Máng cong dài hơn, nhưng vật trên máng đó đạt tốc độ lớn ngay từ sớm. Với chỗ võng của @fig:predict-two-tracks, tích phân này nhỏ hơn, nên vật trên máng cong đến trước. Một chỗ võng sâu hơn nhiều làm đường đi dài đến mức tích phân lại tăng.
 
 ::: check chk:energy-diagrams
 1. Trên @fig:energy-diagram-general, một vật có năng lượng $E_1$. Tốc độ của vật lớn nhất ở đâu? Lực tác dụng lên vật lớn nhất ở đâu?

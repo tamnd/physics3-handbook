@@ -1,12 +1,12 @@
 ---
 title: Hệ số phục hồi
 source: content/M1-mechanics/07-collisions/02-restitution.md
-source_hash: "f23e3e82"
+source_hash: "cd519ffb"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
 
-Phần lớn các va chạm nằm giữa hai giới hạn của @sec:collisions-in-1d. Một phần động năng bị mất, nhưng các vật không dính vào nhau. Với một va chạm như vậy, ta cần thêm một con số nữa, và @eq:relative-velocity-reverses gợi ý đó là con số nào. Trong một va chạm đàn hồi, các vật rời xa nhau nhanh đúng bằng khi chúng lại gần nhau. Trong một va chạm dính, chúng hoàn toàn không rời xa nhau. Ở giữa hai trường hợp đó, chúng rời xa nhau chậm hơn khi lại gần nhau.
+Bạn thả một quả bóng quần vợt xuống nền đá. Quả bóng không dính vào nền, nhưng cũng không nảy lên đến tận tay bạn. Phần lớn các va chạm đều như vậy: chúng nằm giữa hai giới hạn của @sec:collisions-in-1d. Để mô tả một va chạm như vậy, ta cần thêm một con số nữa, và @eq:relative-velocity-reverses gợi ý đó là con số nào. Trong va chạm đàn hồi, các vật rời xa nhau cũng nhanh như khi chúng lại gần nhau. Trong va chạm mềm, chúng hoàn toàn không rời xa nhau. Ở giữa hai trường hợp đó, chúng rời xa nhau chậm hơn khi lại gần nhau.
 
 ## Định nghĩa
 
@@ -16,7 +16,7 @@ $$ e = -\frac{v_{2\mathrm{f}} - v_{1\mathrm{f}}}{v_{2\mathrm{i}} - v_{1\mathrm{i
 Đó là một số không có thứ nguyên, với $0 \le e \le 1$ trong một va chạm không có năng lượng tích trữ. Một va chạm đàn hồi có $e = 1$, và một va chạm mềm có $e = 0$.
 :::
 
-Dấu trừ làm cho $e$ dương: trước va chạm các vật lại gần nhau, còn sau va chạm chúng rời xa nhau, nên vận tốc tương đối đổi dấu. @fig:restitution-definition minh họa định nghĩa này. Số $e$ phụ thuộc vào cả hai vật cùng nhau, chứ không phụ thuộc vào riêng một vật. Một quả [bóng quần vợt]{.idx} có một giá trị $e$ trên nền bê tông và một giá trị khác trên sân cỏ.
+Dấu trừ làm cho $e$ dương: trước va chạm các vật lại gần nhau, còn sau va chạm chúng rời xa nhau, nên vận tốc tương đối đổi dấu. @fig:restitution-definition minh họa định nghĩa này. Giá trị của $e$ do cả hai vật cùng quyết định, chứ không do riêng một vật. Một quả [bóng quần vợt]{.idx} có một giá trị $e$ trên nền bê tông và một giá trị khác trên sân cỏ.
 
 ::: figure fig:restitution-definition {fig=m1-07-restitution-definition width=1}
 Hệ số phục hồi. Hình trên: trước va chạm, vật 1 chuyển động về phía vật 2, và khoảng cách giữa chúng thu hẹp với tốc độ $|v_{2\mathrm{i}} - v_{1\mathrm{i}}|$. Hình dưới: sau va chạm, khoảng cách giãn ra với tốc độ $|v_{2\mathrm{f}} - v_{1\mathrm{f}}|$. Tỉ số của hai tốc độ này là $e$.
@@ -24,10 +24,10 @@ Hệ số phục hồi. Hình trên: trước va chạm, vật 1 chuyển độn
 
 Định luật bảo toàn động lượng @eq:momentum-1d và @eq:restitution là hai phương trình bậc nhất đối với hai vận tốc cuối. Nghiệm của chúng là
 $$ v_{1\mathrm{f}} = \frac{m_1 v_{1\mathrm{i}} + m_2 v_{2\mathrm{i}} - e\,m_2 (v_{1\mathrm{i}} - v_{2\mathrm{i}})}{m_1 + m_2} , \qquad v_{2\mathrm{f}} = \frac{m_1 v_{1\mathrm{i}} + m_2 v_{2\mathrm{i}} + e\,m_1 (v_{1\mathrm{i}} - v_{2\mathrm{i}})}{m_1 + m_2} . $$ {#eq:collision-e}
-Với $e = 1$, đây là các vận tốc của @eq:elastic-1d, và với $e = 0$, cả hai đều bằng vận tốc của @eq:sticky. Thay vào đó các xe của @fig:collision-1d-cases, mỗi xe \qty{1.0}{kg}, với xe A chạy \qty{2.0}{m/s} và xe B đứng yên, và $e = 0{,}5$. Khi đó $v_{1\mathrm{f}} = (2{,}0 - 0{,}5 \times 2{,}0)/2\,\mathrm{m/s} = \qty{0.5}{m/s}$ và $v_{2\mathrm{f}} = (2{,}0 + 0{,}5 \times 2{,}0)/2\,\mathrm{m/s} = \qty{1.5}{m/s}$. Động năng giảm từ \qty{2.0}{J} xuống $0{,}125 + 1{,}125 = \qty{1.25}{J}$. @fig:collision-e-family cho thấy các vận tốc cuối với mọi giá trị của $e$.
+Với $e = 1$, đây là các vận tốc của @eq:elastic-1d, và với $e = 0$, cả hai đều bằng vận tốc của @eq:sticky. Thay vào đó các xe của @fig:collision-1d-cases, mỗi xe \qty{1.0}{kg}, với xe A chạy với tốc độ \qty{2.0}{m/s} và xe B đứng yên, và $e = 0{,}5$. Khi đó $v_{1\mathrm{f}} = (2{,}0 - 0{,}5 \times 2{,}0)/2\,\mathrm{m/s} = \qty{0.5}{m/s}$ và $v_{2\mathrm{f}} = (2{,}0 + 0{,}5 \times 2{,}0)/2\,\mathrm{m/s} = \qty{1.5}{m/s}$. Động năng giảm từ \qty{2.0}{J} xuống $0{,}125 + 1{,}125 = \qty{1.25}{J}$. @fig:collision-e-family cho thấy các vận tốc cuối với mọi giá trị của $e$.
 
 ::: figure fig:collision-e-family {fig=m1-07-collision-e-family width=1 interactive=collision-e-family}
-Vận tốc sau va chạm của hai xe trong @fig:collision-1d-cases, theo hệ số phục hồi $e$. Trước va chạm, xe A chạy \qty{2.0}{m/s} và xe B đứng yên. Ở $e = 0$, cả hai xe chuyển động với \qty{1.0}{m/s}. Khi $e$ tăng, xe A chậm lại và xe B nhanh lên, cho đến khi ở $e = 1$ chúng đã trao đổi vận tốc cho nhau. Hai đường luôn cách đều giá trị \qty{1.0}{m/s}, vận tốc của khối tâm.
+Vận tốc sau va chạm của hai xe trong @fig:collision-1d-cases, theo hệ số phục hồi $e$. Trước va chạm, xe A chạy với tốc độ \qty{2.0}{m/s} và xe B đứng yên. Ở $e = 0$, cả hai xe chuyển động với tốc độ \qty{1.0}{m/s}. Khi $e$ tăng, xe A chậm lại và xe B nhanh lên, cho đến khi ở $e = 1$ chúng đã trao đổi vận tốc cho nhau. Hai đường luôn cách đều giá trị \qty{1.0}{m/s}, vận tốc của khối tâm.
 :::
 
 ## Quả bóng trên sàn
@@ -36,7 +36,7 @@ Khi một quả bóng đập xuống sàn, vật 2 là Trái Đất. Khối lư�
 
 Một quả bóng rơi từ trạng thái nghỉ qua độ cao $h_0$ chạm sàn với tốc độ $\sqrt{2gh_0}$ (@ex:fall-speed). Nó rời sàn với tốc độ $e\sqrt{2gh_0}$ và lên tới độ cao $h_1$ với $2gh_1 = e^2 \cdot 2gh_0$. Vậy
 $$ h_1 = e^2 h_0 , \qquad e = \sqrt{\frac{h_1}{h_0}} . $$ {#eq:e-from-heights}
-Đây là cách dễ nhất để đo $e$: thả quả bóng và đo xem nó nảy lên cao bao nhiêu. @fig:bounce-heights cho thấy đường đi của một quả bóng nảy nhiều lần. Mỗi độ cao bằng phần $e^2$ của độ cao trước đó.
+Đây là cách dễ nhất để đo $e$: thả quả bóng và đo xem nó nảy lên cao bao nhiêu. @fig:bounce-heights cho thấy đường đi của một quả bóng nảy nhiều lần. Mỗi độ cao bằng $e^2$ lần độ cao trước đó.
 
 ::: figure fig:bounce-heights {fig=m1-07-bounce-heights width=1}
 Độ cao của một quả bóng theo thời gian, khi thả từ \qty{1.00}{m} với $e = 0{,}80$ và không có lực cản của không khí. Mỗi cung là một parabol. Mỗi độ cao nảy bằng $0{,}64$ lần độ cao trước đó, và mỗi khoảng thời gian giữa hai lần nảy bằng $0{,}80$ lần khoảng thời gian trước đó. Quả bóng dừng hẳn ở $T = \qty{4.06}{s}$, sau vô số lần nảy.
@@ -60,21 +60,21 @@ Phép thử độ nảy của bóng quần vợt [@itf2024]. Quả bóng đượ
 
 ## Nhịp của các lần nảy
 
-Các khoảng thời gian giữa các lần nảy cho $e$ chính xác hơn các độ cao. Một quả bóng rời sàn với tốc độ $v$ quay lại sau thời gian bay $2v/g$. Đây là lí do của quy tắc trong @fig:opening-bounce-sound.
+Các khoảng thời gian giữa các lần nảy cho $e$ chính xác hơn các độ cao. Một quả bóng rời sàn với tốc độ $v$ quay lại sau thời gian bay $2v/g$. Quy luật trong @fig:opening-bounce-sound là do đó mà có.
 
 ::: derivation der:bounce-times (Các khoảng thời gian giữa các lần nảy)
 Một quả bóng rơi từ trạng thái nghỉ qua độ cao $h_0$. Nó chạm sàn lần đầu tiên ở thời điểm $t_0 = \sqrt{2h_0/g}$, với tốc độ $v_0 = g t_0$. Ở mỗi lần nảy, tốc độ của nó được nhân với $e$. Vậy sau lần nảy thứ $n$, với $n = 1, 2, 3, \dots$, nó rời sàn với tốc độ $e^n v_0$. Nó bay trong thời gian
 $$ \tau_n = \frac{2e^n v_0}{g} = 2e^n t_0 $$ {#eq:bounce-intervals}
-rồi lại chạm sàn. Mỗi khoảng thời gian giữa hai lần nảy bằng phần $e$ của khoảng thời gian trước đó.
+rồi lại chạm sàn. Mỗi khoảng thời gian giữa hai lần nảy bằng $e$ lần khoảng thời gian trước đó.
 :::
 
-Các khoảng thời gian tạo thành một [cấp số nhân]{.idx}, và logarit của chúng nằm trên một đường thẳng theo $n$, với hệ số góc $\ln e$. @fig:restitution-geometric cho thấy điều này. Bạn có thể tìm $e$ từ hai khoảng thời gian liền kề bất kì. Một chiếc điện thoại có thể ghi thời điểm của một tiếng cạch với độ chính xác khoảng \qty{1}{ms}. Các khoảng thời gian giữa các tiếng cạch dài vài phần mười giây, nên mỗi tỉ số có độ bất định khoảng 0,5 phần trăm. Không khí làm mỗi thời gian bay thay đổi một phần nhỏ. Trong tỉ số của hai khoảng thời gian liền kề, các phần này triệt tiêu nhau một phần, nên các khoảng thời gian cho $e$ tốt hơn các độ cao. Bài thực hành tại nhà của chương này dùng phương pháp này.
+Các khoảng thời gian tạo thành một [cấp số nhân]{.idx}, và logarit của chúng nằm trên một đường thẳng theo $n$, với hệ số góc $\ln e$. @fig:restitution-geometric cho thấy điều này. Bạn có thể tìm $e$ từ hai khoảng thời gian liền kề bất kì. Một chiếc điện thoại có thể ghi thời điểm của một tiếng gõ với độ chính xác khoảng \qty{1}{ms}. Các khoảng thời gian giữa các tiếng gõ dài vài phần mười giây, nên mỗi tỉ số có độ bất định khoảng 0,5 phần trăm. Không khí làm mỗi thời gian bay thay đổi một lượng nhỏ. Trong tỉ số của hai khoảng thời gian liền kề, các lượng này triệt tiêu bớt nhau, nên đo thời gian cho $e$ tốt hơn đo độ cao. Bài thực hành tại nhà của chương này dùng phương pháp này.
 
 ::: figure fig:restitution-geometric {fig=m1-07-restitution-geometric width=1}
 Các khoảng thời gian $\tau_n$ giữa các lần nảy trong @fig:bounce-heights theo số thứ tự $n$ của lần nảy, trên thang logarit. Các điểm nằm trên một đường thẳng với hệ số góc $\ln e$ cho mỗi lần nảy. Một quả bóng có $e$ nhỏ hơn cho một đường dốc hơn; đường ứng với $e = 0{,}60$ được vẽ để so sánh.
 :::
 
-Quả bóng nảy lên hết lần này đến lần khác, vậy mà nó dừng hẳn sau một thời gian hữu hạn. Hãy cộng các khoảng thời gian lại.
+Trong mô hình này không có lần nảy nào là cuối cùng, vậy mà quả bóng vẫn dừng hẳn sau một thời gian hữu hạn. Để thấy vì sao, hãy cộng các khoảng thời gian lại.
 
 ::: derivation der:total-bounce-time (Tổng thời gian của các lần nảy)
 Quả bóng rơi trong thời gian $t_0$ rồi bay trong các khoảng $\tau_1, \tau_2, \dots$ Tổng thời gian là
@@ -99,22 +99,22 @@ Mô hình không còn đúng với những lần nảy cuối cùng, trước kh
 
 ## Điều gì quyết định giá trị của e
 
-Hệ số phục hồi là một tính chất của va chạm, không phải một hằng số tự nhiên. Nó phụ thuộc vào nhiều yếu tố.
+Cùng một quả bóng nảy mạnh trên nền gạch nhưng hầu như không nảy trên thảm. Vậy hệ số phục hồi là của va chạm, không phải của riêng quả bóng. Nó phụ thuộc vào nhiều yếu tố.
 
-- *Vật liệu của cả hai vật.* Một quả bóng chỉ giữ được $e$ của nó trên một nền cứng và nặng. Trên thảm hoặc trên một tấm ván mỏng bị uốn cong, nhiều năng lượng hơn đi vào sàn.
+- *Vật liệu của cả hai vật.* Trên thảm hoặc trên một tấm ván mỏng dễ uốn, phần lớn năng lượng truyền vào sàn. Giá trị $e$ đo trên nền đá chỉ dùng được cho những nền cứng và nặng như thế.
 - *Tốc độ va chạm.* Ở tốc độ cao hơn, các vật biến dạng nhiều hơn, và phần công chuyển thành nội năng lớn hơn. Với phần lớn các quả bóng, $e$ giảm chậm khi tốc độ va chạm tăng. @fig:restitution-vs-speed cho thấy dạng của sự giảm này trong một mô hình đơn giản của quả bóng.
 - *Nhiệt độ.* Một quả [bóng squash]{.idx} lạnh hầu như không nảy. Người chơi làm ấm bóng bằng cách đánh nó trong vài phút trước trận đấu, và $e$ của nó tăng lên.
-- *Áp suất không khí trong quả bóng.* Phần lớn các quả bóng quần vợt chứa không khí ở áp suất cao hơn áp suất của không khí bên ngoài. Ở nơi không khí loãng, trên độ cao lớn, chênh lệch này lớn hơn và quả bóng nảy cao hơn. Vì vậy luật quần vợt cho phép một loại bóng thứ hai để chơi ở độ cao lớn [@itf2024]. Trong phép thử, độ cao nảy của loại bóng này phải từ \qty{121.92}{cm} đến \qty{134.62}{cm}.
+- *Áp suất không khí trong quả bóng.* Phần lớn các quả bóng quần vợt chứa không khí ở áp suất cao hơn áp suất của không khí bên ngoài. Ở vùng núi cao, nơi không khí loãng, chênh lệch này lớn hơn và quả bóng nảy cao hơn. Vì vậy luật quần vợt cho phép một loại bóng thứ hai để chơi ở độ cao lớn [@itf2024]. Trong phép thử, độ cao nảy của loại bóng này phải từ \qty{121.92}{cm} đến \qty{134.62}{cm}.
 
 ::: figure fig:restitution-vs-speed {fig=m1-07-restitution-vs-speed width=1}
 Hệ số phục hồi của một quả bóng theo tốc độ va chạm, trong một mô hình quả bóng mềm có vật liệu cản trở những thay đổi hình dạng nhanh [@brilliantov1996]. Ở tốc độ nhỏ, $1 - e$ tăng theo căn bậc năm của tốc độ. Đường cong được vẽ cho một quả bóng có $e = 0{,}80$ ở \qty{1}{m/s}; kết quả của mô hình là dạng của đường cong, chứ không phải các giá trị. Một quả bóng thật cần được đo riêng.
 :::
 
-Coi $e$ là hằng số là một mô hình có giới hạn đã biết. Trong một khoảng tốc độ nhỏ, chẳng hạn các lần nảy sau một lần thả, mô hình này mô tả quả bóng tốt. Trong một khoảng tốc độ lớn, chẳng hạn từ một lần thả nhẹ đến một cú giao bóng \qty{50}{m/s}, bạn cần một giá trị $e$ đo được cho mỗi tốc độ.
+Coi $e$ là hằng số chỉ là một mô hình, và ta biết giới hạn của nó. Trong một khoảng tốc độ nhỏ, chẳng hạn các lần nảy sau một lần thả, mô hình này mô tả quả bóng tốt. Trong một khoảng tốc độ lớn, chẳng hạn từ một lần thả nhẹ đến một cú giao bóng \qty{50}{m/s}, bạn cần một giá trị $e$ đo được cho mỗi tốc độ.
 
 ::: check chk:restitution
 1. Một quả bóng chạm sàn với tốc độ \qty{5.0}{m/s} và rời sàn với tốc độ \qty{4.0}{m/s}. $e$ bằng bao nhiêu? Quả bóng giữ lại bao nhiêu phần động năng của nó?
 2. Một quả bóng có $e = 0{,}70$ được thả từ \qty{2.0}{m}. Nó nảy lên cao bao nhiêu?
-3. Một chiếc điện thoại ghi lại các tiếng cạch của một quả bóng đang nảy. Hai khoảng thời gian liền kề giữa các tiếng cạch là \qty{0.400}{s} và \qty{0.340}{s}. $e$ bằng bao nhiêu?
+3. Một chiếc điện thoại ghi lại các tiếng gõ của một quả bóng đang nảy. Hai khoảng thời gian liền kề giữa các tiếng gõ là \qty{0.400}{s} và \qty{0.340}{s}. $e$ bằng bao nhiêu?
 4. Hai xe va chạm với $e = 0$. Đó là loại va chạm gì?
 :::
