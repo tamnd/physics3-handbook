@@ -1,0 +1,11 @@
+key: bosch2021bmp280
+type: report
+authors: [Bosch Sensortec]
+title: "BMP280: digital pressure sensor, data sheet"
+publisher: Bosch Sensortec GmbH
+year: 2021
+number: BST-BMP280-DS001
+url: https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmp280-ds001.pdf
+accessed: 2026-12-22
+open: true
+note: The data sheet of a small barometer sold on cheap breakout boards. Its Table 2 gives the operating range of 300 to 1100 hPa and -40 to +85 °C, the absolute accuracy of about ±1 hPa and the relative accuracy of ±0.12 hPa from 950 to 1050 hPa at 25 to 40 °C. Chapter 1 of T1 uses it for the range of the sensor in the jar lab.

@@ -1,0 +1,6 @@
+# The labels of figs/F3/f3-14-timbre.py in Vietnamese.
+'(a)~a model guitar': '(a)~một cây đàn guitar mô hình'
+'(b)~its harmonics': '(b)~các hoạ âm của nó'
+'(c)~a model flute': '(c)~một cây sáo mô hình'
+'(d)~its harmonics': '(d)~các hoạ âm của nó'
+'Four panels. (a) The waveform of a model guitar note over two periods of 4.5 milliseconds: a jagged shape with sharp peaks. (b) Its line spectrum: lines at 220, 440, 660 hertz and up, of heights 1, 0.81, 0.54, 0.25, none at 1100 hertz, and small lines above. (c) The waveform of a model flute note: nearly a sine, a little lopsided. (d) Its spectrum: three lines, 1, 0.3 and 0.1, at 220, 440 and 660 hertz.': 'Bốn ô. (a) Dạng sóng của một nốt đàn guitar mô hình trên hai chu kì 4,5 mili giây: một hình răng cưa không đều với các đỉnh nhọn. (b) Phổ vạch của nó: các vạch tại 220, 440, 660 héc và cao hơn, cao 1, 0,81, 0,54, 0,25, không có vạch tại 1100 héc, và các vạch nhỏ ở trên. (c) Dạng sóng của một nốt sáo mô hình: gần như một hàm sin, hơi lệch. (d) Phổ của nó: ba vạch, 1, 0,3 và 0,1, tại 220, 440 và 660 héc.'

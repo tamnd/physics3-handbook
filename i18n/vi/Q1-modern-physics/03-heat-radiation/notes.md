@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/03-heat-radiation/notes.md
-source_hash: "a7f544a9"
+source_hash: "396ffecf"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,10 @@ Kirchhoff phát biểu định luật của ông vào các năm 1859 và 1860, v
 :::
 
 Các phép đo năm 1899 và 1900 tại Reichsanstalt đi tới các bước sóng dài hơn sau mỗi năm. Lummer và Pringsheim thấy vào năm 1899 và đầu năm 1900 rằng định luật Wien cho giá trị quá nhỏ ở bước sóng dài [@lummer1900]. Rubens và Kurlbaum đi tới $\qty{51.2}{\micro m}$ bằng các tia dư, và ngày 7 tháng Mười năm 1900 Rubens nói với Planck tại nhà ông rằng các sóng dài tăng theo $T$. Planck viết ra một định luật mới ngay tối hôm đó, và ông trình bày nó trước Hội Vật lí Đức ngày 19 tháng Mười; Rubens và Kurlbaum thêm nó vào bảng của họ trước khi công bố [@rubens1901]. Kragh kể lại câu chuyện và cho thấy Planck làm khớp các phép đo này, chứ không phải một vấn đề của vùng tử ngoại [@kragh2000]. Rayleigh đã đưa ra định luật $B_\nu \propto \nu^2T$ vào tháng Sáu năm 1900 [@rayleigh1900], và Jeans xác định hằng số của nó năm 1905 [@jeans1905].
+
+Planck đưa ra công thức ngày 19 tháng 10 năm 1900 [@planck1900a] và phép suy ra với các bậc $h\nu$ ngày 14 tháng 12 năm 1900 [@planck1900b]. Về sau ông viết rằng ông coi các bậc là một giả thiết hình thức, và trong nhiều năm ông tìm cách đưa chúng vào vật lí cổ điển. Các giá trị của $h$, $k_\mathrm{B}$, $N_\mathrm{A}$ và $e$ mà ông nhận được từ các phép đo ở Berlin được công bố năm 1901 [@planck1901]. Penzias và Wilson tìm thấy bức xạ nền năm 1965 khi họ tìm nguồn gốc của tiếng ồn trong một ăng-ten [@penzias1965]. Dicke và nhóm của ông đang làm một máy thu để tìm nó, và họ đưa ra lời giải thích [@dicke1965]. Mather và Smoot nhận giải Nobel năm 2006 cho phổ vật đen của FIRAS và những khác biệt nhỏ về nhiệt độ trên bầu trời mà COBE tìm thấy.
+
+Einstein áp dụng lượng tử cho dao động của chất rắn năm 1907, hai năm sau bài báo của ông về các lượng tử ánh sáng [@einstein1907]. Ông lấy nhiệt dung riêng của kim cương từ các bảng của Landolt và Börnstein, các bảng này đến từ các phép đo mà Heinrich Weber làm từ năm 1872 đến năm 1875 [@weber1875]. Về sau Weber dạy vật lí cho Einstein ở Zurich. Weber đã thấy rằng các nguyên tố nhẹ cacbon, bo và silic không tuân theo định luật Dulong và Petit. Lúc đầu bài báo của Einstein ít được đọc. Vào các năm 1910 và 1911 Walther Nernst và nhóm của ông đo nhiệt dung xuống đến nhiệt độ của hiđrô lỏng, thấy rằng chúng giảm về không, và làm bài báo trở nên nổi tiếng. Các điểm thấp của họ giảm chậm hơn đường cong của Einstein, và năm 1912 Debye thay một tần số bằng phổ của các sóng âm của tinh thể [@debye1912]. Forsythe và Worthing công bố các bảng về vonfram của họ năm 1925 [@forsythe1925], khi dây tóc vonfram đã thay thế cacbon trong các bóng đèn điện.
 
 ## Ứng dụng ngày nay
 
@@ -30,4 +34,4 @@ Krane trình bày các định luật Stefan và Wien và các tia dư trong nh�
 
 ## Đi tiếp đến đâu
 
-Phần tiếp theo của chương này tìm ra định luật Planck, khớp với mọi số đọc của @tbl:bbr-rubens, và cùng với nó là lượng tử năng lượng $h\nu$. Phần đó lấy tích phân định luật để có $\sigma$ và $b$ từ $h$, $k_\mathrm{B}$ và $c$, làm khớp nó với bầu trời của @fig:bbr-opening, và dùng cùng lượng tử đó cho nhiệt dung của chất rắn. Chương 4 trao lượng tử cho chính ánh sáng, dưới dạng photon. Cuốn T1 và cuốn T2 trình bày nhiệt động lực học và cơ học thống kê mà chương này dùng.
+Chương 4 trao lượng tử cho chính ánh sáng, dưới dạng photon. Nhiệt dung của chất rắn trở lại trong Tập C1 Vật lí chất rắn, với mô hình của Debye và các phonon. Cuốn T1 và cuốn T2 trình bày nhiệt động lực học và cơ học thống kê mà chương này dùng.

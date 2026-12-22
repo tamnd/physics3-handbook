@@ -56,7 +56,7 @@ By the second law a comet races through its perihelion and creeps at its aphelio
 Find the speed of comet Halley at its perihelion and at its aphelion. Take $GM_\odot = \qty{1.327e20}{m^3/s^2}$, $\qty{1}{au} = \qty{1.496e11}{m}$, $a = \qty{17.93}{au}$, $q = \qty{0.575}{au}$ and $Q = \qty{35.28}{au}$.
 
 At the perihelion $r = q = \qty{8.602e10}{m}$ and $a = \qty{2.682e12}{m}$, so
-$$ v_q = \sqrt{GM_\odot\left(\frac{2}{q} - \frac{1}{a}\right)} = \sqrt{\qty{1.327e20}{m^3/s^2} \times (\qty{2.325e-11}{1/m} - \qty{3.728e-13}{1/m})} = \qty{55.1}{km/s} . $$
+$$ \begin{aligned} v_q &= \sqrt{GM_\odot\left(\frac{2}{q} - \frac{1}{a}\right)} \\ &= \sqrt{\qty{1.327e20}{m^3/s^2} \times (\qty{2.325e-11}{1/m} - \qty{3.728e-13}{1/m})} = \qty{55.1}{km/s} . \end{aligned} $$
 At the aphelion $r = Q = \qty{5.278e12}{m}$, $2/Q = \qty{3.789e-13}{1/m}$, and the two terms nearly cancel: $v_Q = \qty{0.90}{km/s}$. The ratio $v_q/v_Q = 61$ is the ratio $Q/q$, as the second law demands at the two ends of the long axis, where the velocity is at right angles to the line from the Sun. The Earth moves at $\qty{29.8}{km/s}$, so near the Sun the comet moves almost twice as fast as the Earth.
 :::
 

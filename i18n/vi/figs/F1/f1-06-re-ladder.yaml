@@ -1,0 +1,12 @@
+# The labels of figs/F1/f1-06-re-ladder.py in Vietnamese.
+'viscosity wins': 'độ nhớt thắng'
+'inertia wins': 'quán tính thắng'
+'bacterium': 'vi khuẩn'
+'fly': 'ruồi'
+'paper case': 'cốc giấy'
+'ball': 'quả bóng'
+'swimmer': 'người bơi'
+'car': 'ô tô'
+'whale': 'cá voi'
+'ship': 'tàu'
+'A horizontal log axis of the Reynolds number Re from 10 to the minus 6 to 10 to the 10, with a shaded part on the left up to Re = 1, marked viscosity wins, and the part on the right marked inertia wins. Dots on the axis, with their names above and below in turn, mark from left to right a bacterium near 10 to the minus 4, a fly near 10 to the 3, a paper case and a ball between 10 to the 3 and 10 to the 5, a swimmer and a car near 10 to the 6 and 10 to the 7, a whale near 10 to the 8 and a ship near 10 to the 9.': 'Một trục logarit nằm ngang của số Reynolds Re từ 10 mũ trừ 6 đến 10 mũ 10, với một phần tô bóng bên trái đến Re = 1, ghi độ nhớt thắng, và phần bên phải ghi quán tính thắng. Các chấm trên trục, với tên của chúng lần lượt ở trên và ở dưới, đánh dấu từ trái sang phải một vi khuẩn gần 10 mũ trừ 4, một con ruồi gần 10 mũ 3, một cốc giấy và một quả bóng giữa 10 mũ 3 và 10 mũ 5, một người bơi và một ô tô gần 10 mũ 6 và 10 mũ 7, một con cá voi gần 10 mũ 8 và một con tàu gần 10 mũ 9.'

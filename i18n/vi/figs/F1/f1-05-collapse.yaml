@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-05-collapse.py in Vietnamese.
+'$\theta_0$ (°)': '$\theta_0$ (°)'
+'$T$ (s)': '$T$ (s)'
+'1 m, Earth': '1 m, Trái Đất'
+'0.25 m, Earth': '0,25 m, Trái Đất'
+'1 m, Moon': '1 m, Mặt Trăng'
+'Two graphs side by side, each against the amplitude in degrees from 0 to 120 across. The left graph shows the period in seconds, from 0 to 8 up, with three curves that rise slowly to the right: the lowest near 1, marked 0.25 m, Earth; one near 2, marked 1 m, Earth; and the highest near 5, marked 1 m, Moon. Each curve has four marks. The right graph shows T times the square root of g over L, from 0 to 10 up. One curve in the accent starts near 6.3 and rises to about 8.6, and all twelve marks of the three pendulums lie on it.': 'Hai đồ thị cạnh nhau, mỗi đồ thị theo biên độ tính bằng độ, từ 0 đến 120 theo chiều ngang. Đồ thị bên trái cho chu kì tính bằng giây, từ 0 đến 8 theo chiều dọc, với ba đường cong đi lên chậm sang phải: đường thấp nhất gần 1, ghi 0,25 m, Trái Đất; một đường gần 2, ghi 1 m, Trái Đất; và đường cao nhất gần 5, ghi 1 m, Mặt Trăng. Mỗi đường cong có bốn dấu. Đồ thị bên phải cho T nhân căn bậc hai của g chia cho L, từ 0 đến 10 theo chiều dọc. Một đường cong màu nhấn bắt đầu gần 6,3 và đi lên đến khoảng 8,6, và cả mười hai dấu của ba con lắc nằm trên nó.'

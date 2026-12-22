@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/03-planets-and-keplers-laws/summary.md
-source_hash: "f2d8815c"
+source_hash: "c95b6e0c"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -20,6 +20,10 @@ reviewed_by: ""
 - Radar và định nghĩa. Tiếng vọng của Sao Kim năm 1961 cho khoảng cách bằng $c\tau/2$ và cho đơn vị thiên văn chính xác đến 250 km (@ex:kep-radar-echo). Từ năm 2012 đơn vị thiên văn đúng bằng $\qty{149597870700}{m}$, một đơn vị chứ không phải một khoảng cách đo được.
 - Cân bằng các góc. Một vệ tinh và quỹ đạo của chính hành tinh cho khối lượng của hành tinh dưới dạng phân số của khối lượng Mặt Trời, $M/M_\odot = (a/a_\mathrm{p})^3(T_\mathrm{p}/T)^2$, không cần độ dài nào tính bằng mét (@eq:kep-mass-ratio). Callisto cho Sao Mộc bằng $1/1047$ Mặt Trời (@ex:kep-jupiter-ratio). Trái Đất là ngoại lệ: khoảng cách đến Mặt Trăng tính bằng đơn vị thiên văn là $60{,}3\,\pi_\odot$, nên khối lượng Trái Đất tỉ lệ với lập phương của thị sai Mặt Trời, và giá trị $\qty{10.5}{″}$ của Newton làm Trái Đất của ông nặng gấp 1,7 lần giá trị thật (@fig:kep-masses).
 - Kilôgam. $M + m = 4\pi^2a^3/(GT^2)$ với $a$ tính bằng mét cho $M_\odot = \qty{1.988e30}{kg}$ từ quỹ đạo của Trái Đất (@eq:kep-mass), và cho cặp Pluto và Charon $\qty{1.46e22}{kg}$, một phần năm Mặt Trăng (@ex:kep-pluto-mass). Các quỹ đạo xác định $GM$ đến khoảng một phần $10^{10}$; các khối lượng tính bằng kilôgam mang sai số của $G$, 2 phần $10^5$.
+- Hai họ hành tinh. Khối lượng riêng trung bình $\rho = M/(\tfrac43\pi R^3)$ (@eq:kep-density) chia các hành tinh làm hai. Các hành tinh đá, trong phạm vi $\qty{1.7}{au}$ quanh Mặt Trời, có từ $\qty{3900}{kg/m^3}$ đến $\qty{5500}{kg/m^3}$; các hành tinh khổng lồ, từ $\qty{5}{au}$ đến $\qty{30}{au}$, có từ $\qty{690}{kg/m^3}$ đến $\qty{1640}{kg/m^3}$, và Sao Thổ có khối lượng riêng nhỏ hơn nước (@fig:kep-densities).
+- Các thiên thể nhỏ. Trong 895 910 tiểu hành tinh đã được đánh số, 95 phần trăm nằm trong vành đai tiểu hành tinh, từ $\qty{2.0}{au}$ đến $\qty{3.3}{au}$. Các khe của vành đai nằm ở chỗ chu kì là một phân số đơn giản của chu kì Sao Mộc, tại $a = a_\mathrm{J}(T/T_\mathrm{J})^{2/3}$ (@eq:kep-resonance, @fig:kep-kirkwood). Vành đai Kuiper nằm từ $\qty{30}{au}$ đến $\qty{50}{au}$; đám mây Oort, kéo ra tới khoảng $\qty{100000}{au}$, chỉ được biết qua các sao chổi của nó (@fig:kep-scales).
+- Hành tinh là gì? Từ năm 2006, một hành tinh đi quanh Mặt Trời, gần như tròn và đã dọn sạch vùng lân cận quỹ đạo của nó. Một hành tinh lùn, như Ceres hay Sao Diêm Vương, thỏa mãn hai điều kiện đầu nhưng không thỏa mãn điều kiện thứ ba (@sec:kep-solar-system).
+- Cân Sao Mộc bằng ống nhòm. Nhìn nghiêng, một vệ tinh dao động dọc theo một đường thẳng qua Sao Mộc theo $u = A\sin(2\pi t/T + \varphi)$, tính bằng đường kính Sao Mộc. Chín đêm số đọc mô phỏng của Ganymede cho $T = \qty{7.155}{d}$ và $A = 7{,}44$ đường kính, nên $a = AD_\mathrm{J} = \qty{1.063e6}{km}$ và $M = \qty{1.86(6)e27}{kg}$ (@lab:kep-jupiter-mass). Galileo đã thấy chính các vệ tinh ấy vào tháng 1 năm 1610 (@fig:kep-galileo).
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -34,6 +38,9 @@ reviewed_by: ""
 | độ dịch của Sao Kim trên Mặt Trời | $\delta$ | $2{,}61\,B/a_\oplus$ | $\mathrm{rad}$ |
 | khối lượng hành tinh từ vệ tinh | $M/M_\odot$ | $(a/a_\mathrm{p})^3(T_\mathrm{p}/T)^2$ | $1$ |
 | khối lượng từ một quỹ đạo | $M + m$ | $4\pi^2a^3/(GT^2)$ | $\mathrm{kg}$ |
+| khối lượng riêng trung bình | $\rho$ | $M/(\tfrac43\pi R^3)$ | $\mathrm{kg/m^3}$ |
+| bán trục lớn ứng với một tỉ số chu kì với Sao Mộc | $a$ | $a_\mathrm{J}(T/T_\mathrm{J})^{2/3}$ | $\mathrm{au}$ |
+| bán kính quỹ đạo của một vệ tinh của Sao Mộc | $a$ | $AD_\mathrm{J}$ | $\mathrm{km}$ |
 
 ## Kí hiệu
 
@@ -59,3 +66,10 @@ reviewed_by: ""
 | $M$ | khối lượng của vật ở tâm một quỹ đạo | @sec:kep-weighing |
 | $a_\mathrm{p}$ | bán trục lớn của quỹ đạo một hành tinh quanh Mặt Trời | @sec:kep-weighing |
 | $T_\mathrm{p}$ | chu kì của một hành tinh quanh Mặt Trời | @sec:kep-weighing |
+| $\rho$ | khối lượng riêng trung bình của một hành tinh | @sec:kep-solar-system |
+| $R$ | bán kính trung bình của một hành tinh | @sec:kep-solar-system |
+| $a_\mathrm{J}$ | bán trục lớn của quỹ đạo Sao Mộc | @sec:kep-solar-system |
+| $T_\mathrm{J}$ | chu kì của Sao Mộc quanh Mặt Trời | @sec:kep-solar-system |
+| $D_\mathrm{J}$ | đường kính xích đạo của Sao Mộc | @sec:kep-jupiter-lab |
+| $u$ | khoảng cách trên bầu trời từ một vệ tinh đến Sao Mộc, tính bằng đường kính Sao Mộc | @sec:kep-jupiter-lab |
+| $A$ | biên độ của $u$, bán kính quỹ đạo tính bằng đường kính Sao Mộc | @sec:kep-jupiter-lab |

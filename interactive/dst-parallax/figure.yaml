@@ -1,0 +1,105 @@
+# A1, chapter 6, fig:dst-parallax-ellipse. The path of a near star against the far stars over a year, as the still
+# program figs/A1/a1-06-parallax-ellipse.py with parallax_shift of figs/A1/_a1_06.py: the star moves towards the Sun,
+# so its path is an ellipse with the semi-axes varpi along the ecliptic and varpi |sin beta| across it
+# (sec:dst-parallax). The star lies at the ecliptic longitude 270 degrees, which the Sun passes about 21 December,
+# and the dots are its places on the 21st day of each month of 2027. The reader sets the distance d of the star, its
+# ecliptic latitude beta and the day of 2027. The left panel is the still panel for beta, in units of varpi; the right
+# panel is the same path in arcseconds and to scale, beside the dashed path of a star at 1 pc. The model gives the
+# parallax varpi = 1/d (eq:dst-parallax), the semi-axis across the ecliptic, the distance in au, 206264.8 d
+# (eq:dst-parsec), and in light-years, 3.2616 d, the time the light takes in years. The rule d = 1/varpi is off by
+# varpi^2/3, less than 1e-10 on the whole slider (sec:dst-parsec). At the start values, beta = 30 degrees on
+# 21 December, the left panel is the middle panel of the still, and d = 1.302 pc is Proxima Centauri
+# (ex:dst-proxima).
+inputs:
+  - key: d
+    label:
+      en: "Distance of the star, <var>d</var> (pc)"
+      vi: "Khoảng cách đến sao, <var>d</var> (pc)"
+    min: 1
+    max: 20
+    step: 0.001
+    start: 1.302
+  - key: beta
+    label:
+      en: "Ecliptic latitude of the star, <var>β</var> (°)"
+      vi: "Hoàng vĩ của sao, <var>β</var> (°)"
+    min: -90
+    max: 90
+    step: 1
+    start: 30
+  - key: day
+    label:
+      en: "Day of 2027, from 1 January (1) to 31 December (365)"
+      vi: "Ngày của năm 2027, từ 1 tháng 1 (1) đến 31 tháng 12 (365)"
+    min: 1
+    max: 365
+    step: 1
+    start: 355
+readout:
+  - key: plx
+    label:
+      en: "Parallax, <var>ϖ</var> = 1/<var>d</var>"
+      vi: "Thị sai, <var>ϖ</var> = 1/<var>d</var>"
+    unit: "″"
+    digits: 4
+  - key: bs
+    label:
+      en: "Semi-axis across the ecliptic, <var>ϖ</var> |sin <var>β</var>|"
+      vi: "Bán trục vuông góc với hoàng đạo, <var>ϖ</var> |sin <var>β</var>|"
+    unit: "″"
+    digits: 4
+  - key: ly
+    label:
+      en: "Distance, in light-years"
+      vi: "Khoảng cách, theo năm ánh sáng"
+    unit: "ly"
+    digits: 2
+say:
+  ellipse:
+    en: "A star at {d_en} pc has the parallax ϖ = 1/d = {plx}″. It lies {au_en} au from the Sun, and its light takes {ly} years to reach us. Over a year it traces an ellipse with the semi-axes {plx}″ along the ecliptic and {bs}″ across it."
+    vi: "Một sao ở {d_vi} pc có thị sai ϖ = 1/d = {plx}″. Nó cách Mặt Trời {au_vi} au, và ánh sáng của nó đi mất {ly} năm để đến chúng ta. Trong một năm nó vạch một elip có bán trục {plx}″ dọc theo hoàng đạo và {bs}″ vuông góc với hoàng đạo."
+  circle:
+    en: "A star at {d_en} pc has the parallax ϖ = 1/d = {plx}″. It lies {au_en} au from the Sun, and its light takes {ly} years to reach us. At the pole of the ecliptic it traces a circle of radius {plx}″ over a year."
+    vi: "Một sao ở {d_vi} pc có thị sai ϖ = 1/d = {plx}″. Nó cách Mặt Trời {au_vi} au, và ánh sáng của nó đi mất {ly} năm để đến chúng ta. Ở cực hoàng đạo, trong một năm nó vạch một đường tròn bán kính {plx}″."
+  line:
+    en: "A star at {d_en} pc has the parallax ϖ = 1/d = {plx}″. It lies {au_en} au from the Sun, and its light takes {ly} years to reach us. On the ecliptic it moves back and forth over a year on a line of half-length {plx}″."
+    vi: "Một sao ở {d_vi} pc có thị sai ϖ = 1/d = {plx}″. Nó cách Mặt Trời {au_vi} au, và ánh sáng của nó đi mất {ly} năm để đến chúng ta. Trên hoàng đạo, trong một năm nó đi tới đi lui trên một đoạn thẳng có nửa độ dài {plx}″."
+checks:
+  # The start values, the still picture (fig:dst-parallax-ellipse, middle panel): at beta = 30 degrees the path is
+  # half as tall as it is wide, and on 21 December the star is at the bottom. d = 1.302 pc is Proxima Centauri
+  # (ex:dst-proxima): 1.3020 pc, 4.247 ly, 2.686e5 au, and its light takes 4.25 years.
+  - in: {}
+    out: {plx: 0.7680491551459293, bs: 0.3840245775729646, ly: 4.246556037871998, au_en: "2.686 × 10⁵", au_vi: "2,686 × 10⁵", north: -0.3839493589717235, date_en: "21 December", say: ellipse}
+  # ex:dst-proxima: the parallax 0.76807 arcseconds of Gaia DR3 gives 1.3020 pc and 4.247 ly
+  - in: {d: 1.3019646646790006}
+    out: {plx: 0.76807, ly: 4.246440789468972, d_en: "1.302"}
+  # ex:dst-bessel-distance: 0.3136 arcseconds, 61 Cygni in 1838, gives 6.577e5 au, and its light takes 10.4 years
+  - in: {d: 3.188775510204082}
+    out: {plx: 0.3136, au: 657732.1627777307, au_en: "6.577 × 10⁵", ly: 10.400394697600234}
+  # chk:dst-parallax, item 2, and sec:dst-parsec: 0.10 arcseconds is 10 pc and 2.1e6 au
+  - in: {d: 10}
+    out: {plx: 0.1, au: 2062648.0624709637, au_en: "2.063 × 10⁶"}
+  # sec:dst-parsec: a star at 2 pc has the parallax 0.5 arcseconds
+  - in: {d: 2}
+    out: {plx: 0.5}
+  # eq:dst-parsec: 1 pc is 206264.8 au and 3.2616 ly. At the pole of the ecliptic the path is a circle of radius
+  # varpi (fig:dst-parallax-ellipse, left panel), and on 21 June the star is at the top.
+  - in: {d: 1, beta: 90, day: 172}
+    out: {plx: 1, bs: 1, au: 206264.80624709636, ly: 3.2615637771674333, north: 0.9999514349323343, date_en: "21 June", say: circle}
+  # exr:dst-ellipse and its solution: the half-width 0.200 arcseconds gives 5.00 pc, and the half-height 0.100
+  # arcseconds gives sin beta = 0.500, beta = 30 degrees. A star at -30 degrees has the same shape and runs the other
+  # way: on 21 June it is at the bottom.
+  - in: {d: 5}
+    out: {plx: 0.2, bs: 0.09999999999999999, say: ellipse}
+  - in: {d: 5, beta: -30, day: 172}
+    out: {plx: 0.2, bs: 0.09999999999999999, north: -0.09999514349323342, date_en: "21 June", say: ellipse}
+  # chk:dst-parsec, item 1: 0.050 arcseconds is 20 pc and 65 ly
+  - in: {d: 20}
+    out: {plx: 0.05, ly: 65.23127554334866}
+  # chk:dst-parsec, item 4: a star at 2.64 pc, its light takes 8.61 years
+  - in: {d: 2.64}
+    out: {ly: 8.610528371722024}
+  # On the ecliptic the path is a line of half-length varpi (fig:dst-parallax-ellipse, right panel, and
+  # exr:dst-ellipse (c)); on 21 March the star is at its east end.
+  - in: {d: 5, beta: 0, day: 80}
+    out: {plx: 0.2, bs: 0, east: 0.19999934335345484, north: 0, date_en: "21 March", say: line}

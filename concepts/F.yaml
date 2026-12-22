@@ -88,13 +88,15 @@
   term:
     en: dimensional analysis
     vi: phân tích thứ nguyên
-  home: F1/04-dimensional-analysis
+  home: F1/04-dimensional-analysis/02-dan-rayleigh
   prerequisites: [dimension]
 - id: rayleigh-method
   term:
     en: Rayleigh method
     vi: phương pháp Rayleigh
-  home: F1/04-dimensional-analysis
+  forms:
+    en: [Rayleigh's method]
+  home: F1/04-dimensional-analysis/02-dan-rayleigh
   prerequisites: [dimensional-analysis]
 - id: dimensionless-constant
   term:
@@ -102,45 +104,45 @@
     vi: hằng số không thứ nguyên
   forms:
     en: [dimensionless constants]
-  home: F1/04-dimensional-analysis
-  prerequisites: [dimensional-analysis]
+  home: F1/04-dimensional-analysis/01-dan-pendulum
+  prerequisites: [dimension]
 - id: dimensionless-group
   term:
     en: dimensionless group
     vi: nhóm không thứ nguyên
   forms:
     en: [dimensionless groups]
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/01-bpi-groups
   prerequisites: [dimensionless-quantity]
 - id: dimension-matrix
   term:
     en: dimension matrix
     vi: ma trận thứ nguyên
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/02-bpi-matrix
   prerequisites: [dimension]
 - id: buckingham-pi-theorem
   term:
     en: Buckingham pi theorem
     vi: định lí pi Buckingham
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/03-bpi-theorem
   prerequisites: [dimensionless-group, dimension-matrix]
 - id: physical-similarity
   term:
     en: physical similarity
     vi: đồng dạng vật lí
-  home: F1/06-similarity
+  home: F1/06-similarity/01-smy-similarity
   prerequisites: [dimensionless-group]
 - id: reynolds-number
   term:
     en: Reynolds number
     vi: số Reynolds
-  home: F1/06-similarity
+  home: F1/06-similarity/02-smy-reynolds
   prerequisites: [dimensionless-group]
 - id: froude-number
   term:
     en: Froude number
     vi: số Froude
-  home: F1/06-similarity
+  home: F1/06-similarity/03-smy-froude
   prerequisites: [dimensionless-group]
 - id: square-cube-law
   term:
@@ -450,82 +452,94 @@
 - id: random-error
   term:
     en: random error
+    vi: sai số ngẫu nhiên
   forms:
     en: [random errors]
-  home: F2/04-distributions
+  home: F2/04-distributions/01-dis-histograms
   prerequisites: [measurement-error]
 - id: counting-statistics
   term:
     en: counting statistics
-  home: F2/04-distributions
+    vi: thống kê số đếm
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [random-error, type-a-evaluation]
 - id: background-count
   term:
     en: background count
+    vi: số đếm phông
   forms:
     en: [background counts]
-  home: F2/04-distributions
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [counting-statistics]
 - id: measurement-model
   term:
     en: measurement model
+    vi: mô hình đo
   forms:
     en: [measurement models]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurand]
 - id: input-quantity
   term:
     en: input quantity
+    vi: đại lượng đầu vào
   forms:
     en: [input quantities]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurement-model]
 - id: output-quantity
   term:
     en: output quantity
+    vi: đại lượng đầu ra
   forms:
     en: [output quantities]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurement-model]
 - id: combined-standard-uncertainty
   term:
     en: combined standard uncertainty
+    vi: độ bất định chuẩn tổng hợp
   forms:
     en: [combined standard uncertainties]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/04-bdg-combining
   prerequisites: [standard-uncertainty, output-quantity]
 - id: uncertainty-contribution
   term:
     en: uncertainty contribution
+    vi: thành phần độ bất định
   forms:
     en: [uncertainty contributions]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/04-bdg-combining
   prerequisites: [combined-standard-uncertainty, input-quantity]
 - id: uncertainty-budget
   term:
     en: uncertainty budget
+    vi: bảng tổng hợp độ bất định
   forms:
     en: [uncertainty budgets]
-  home: F2/05-uncertainty-budget
-  prerequisites: [uncertainty-contribution, type-a-evaluation, type-b-evaluation]
+  home: F2/05-uncertainty-budget/03-bdg-evaluating
+  prerequisites: [input-quantity, type-a-evaluation, type-b-evaluation]
 - id: sensitivity-coefficient
   term:
     en: sensitivity coefficient
+    vi: hệ số độ nhạy
   forms:
     en: [sensitivity coefficients]
-  home: F2/06-propagation
+  home: F2/06-propagation/02-prp-law
   prerequisites: [measurement-model, input-quantity]
 - id: law-of-propagation-of-uncertainty
   term:
     en: law of propagation of uncertainty
-  home: F2/06-propagation
+    vi: định luật lan truyền độ bất định
+  home: F2/06-propagation/02-prp-law
   prerequisites: [sensitivity-coefficient, combined-standard-uncertainty]
 - id: relative-standard-uncertainty
   term:
     en: relative standard uncertainty
+    vi: độ bất định chuẩn tương đối
   forms:
     en: [relative standard uncertainties]
-  home: F2/06-propagation
+  home: F2/06-propagation/03-prp-products
   prerequisites: [standard-uncertainty]
 - id: correlated-inputs
   term:
@@ -866,41 +880,48 @@
 - id: transient-response
   term:
     en: transient response
-  home: F3/13-second-order
+    vi: đáp ứng chuyển tiếp
+  home: F3/13-second-order/03-sod-driven
   prerequisites: []
 - id: steady-state-response
   term:
     en: steady-state response
-  home: F3/13-second-order
+    vi: đáp ứng ổn định
+  home: F3/13-second-order/03-sod-driven
   prerequisites: [complex-representation]
 - id: resonance-curve
   term:
     en: resonance curve
+    vi: đường cong cộng hưởng
   forms:
     en: [resonance curves]
-  home: F3/13-second-order
+  home: F3/13-second-order/04-sod-resonance
   prerequisites: [steady-state-response]
 - id: harmonic-amplitude
   term:
     en: harmonic amplitude
+    vi: biên độ hoạ âm
   forms:
     en: [harmonic amplitudes]
-  home: F3/14-fourier-series
+  home: F3/14-fourier-series/01-fsr-periodic
   prerequisites: []
 - id: square-wave-series
   term:
     en: square-wave series
-  home: F3/14-fourier-series
+    vi: chuỗi sóng vuông
+  home: F3/14-fourier-series/02-fsr-coefficients
   prerequisites: [harmonic-amplitude]
 - id: gibbs-overshoot
   term:
     en: Gibbs overshoot
-  home: F3/14-fourier-series
+    vi: độ vọt lố Gibbs
+  home: F3/14-fourier-series/04-fsr-gibbs
   prerequisites: [square-wave-series]
 - id: harmonic-power
   term:
     en: harmonic power
-  home: F3/14-fourier-series
+    vi: công suất hoạ âm
+  home: F3/14-fourier-series/05-fsr-power
   prerequisites: [harmonic-amplitude]
 # F4 Mathematical Methods for Physics II
 # The mathematical concepts of F4 (analytic function, residue, Fourier transform, distribution, Laplace transform,

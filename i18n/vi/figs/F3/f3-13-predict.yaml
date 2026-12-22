@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-13-predict.py in Vietnamese.
+'$0.5$': '$0{,}5$'
+'$1.5$': '$1{,}5$'
+'Two graphs against the time from 0 to 1.5 seconds. The upper one is the drive, a steady cosine between plus and minus 2. The lower one is the position of the body in millimetres: it starts at zero, at rest, and swings in an uneven way between about minus 11 and plus 14 millimetres for half a second. After half a second a dotted vertical line and a question mark stand in place of the rest of the motion.': 'Hai đồ thị theo thời gian từ 0 đến 1,5 giây. Đồ thị trên là lực kích thích, một cosin đều giữa cộng và trừ 2. Đồ thị dưới là vị trí của vật, tính bằng milimét: nó bắt đầu ở không, đứng yên, và dao động không đều giữa khoảng âm 11 và cộng 14 milimét trong nửa giây. Sau nửa giây một đường chấm thẳng đứng và một dấu hỏi đứng thay cho phần còn lại của chuyển động.'

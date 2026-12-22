@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/03-planets-and-keplers-laws/exercises.md
-source_hash: "1562a77f"
+source_hash: "410275ac"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -68,4 +68,38 @@ Phobos đi quanh Sao Hỏa với $a = \qty{9375}{km}$ trong $T = \qty{0.3187}{d}
 
 ::: exercise exr:kep-newton-earth (Trái Đất của Newton) {level=2 kind=computation}
 Mặt Trăng đi quanh Trái Đất ở khoảng cách 60,27 bán kính Trái Đất trong 27,32 ngày. (a) Dùng @eq:kep-mass-ratio và thị sai Mặt Trời $\pi_\odot = \qty{8.794}{″}$ để tìm khối lượng của Trái Đất và Mặt Trăng dưới dạng phân số của khối lượng Mặt Trời. (b) Làm lại với thị sai của Newton, $\qty{10.5}{″}$. (c) Chứng tỏ rằng tỉ số của hai kết quả là lập phương của tỉ số các thị sai. (d) Newton cho $1/169\,282$. Riêng thị sai có đủ giải thích giá trị của ông không?
+:::
+
+## Một chuyến đi qua Hệ Mặt Trời
+
+::: exercise exr:kep-saturn-density (Sao Thổ có thể nổi) {level=1 kind=computation}
+Sao Thổ có khối lượng $\qty{5.683e26}{kg}$ và bán kính trung bình $\qty{58232}{km}$ [@jplplanphys2026]. (a) Tìm khối lượng riêng trung bình của nó bằng @eq:kep-density. (b) So sánh nó với nước. (c) Sao Thổ nặng gấp bao nhiêu lần Trái Đất, $\qty{5.972e24}{kg}$, và có thể tích gấp bao nhiêu lần? Bán kính trung bình của Trái Đất là $\qty{6371}{km}$.
+:::
+
+::: exercise exr:kep-resonances (Các khe Kirkwood) {level=2 kind=computation}
+Lấy $a_\mathrm{J} = \qty{5.203}{au}$ và $T_\mathrm{J} = \qty{11.862}{yr}$ cho Sao Mộc. (a) Dùng @eq:kep-resonance để tìm các bán trục lớn mà tại đó một tiểu hành tinh đi quanh Mặt Trời 4, 3, 5, 7, 2 và 3 vòng trong khi Sao Mộc đi 1, 1, 2, 3, 1 và 2 vòng. (b) So sánh chúng với @fig:kep-kirkwood. Những giá trị nào đánh dấu hai mép của vành đai? (c) Một tiểu hành tinh ở khe 3:1 gặp Sao Mộc ở một lần giao hội, thẳng hàng với Mặt Trời. Tìm thời gian đến lần giao hội tiếp theo, và chứng tỏ rằng các lần giao hội chỉ rơi vào hai điểm trên quỹ đạo của nó.
+:::
+
+::: exercise exr:kep-oort-comet (Một sao chổi từ đám mây Oort) {level=1 kind=computation}
+Một sao chổi rơi vào từ đám mây Oort trên một quỹ đạo có khoảng cách viễn nhật $Q = \qty{50000}{au}$ và khoảng cách cận nhật $q = \qty{1.0}{au}$. (a) Tìm bán trục lớn và tâm sai. (b) Tìm chu kì. (c) Nó có thể đã đi bao nhiêu vòng trong 4,6 tỉ năm kể từ khi Hệ Mặt Trời hình thành? (d) Tốc độ của nó ở cận nhật là $\qty{42.1}{km/s}$. Dùng định luật thứ hai để tìm tốc độ của nó ở viễn nhật.
+:::
+
+## Thí nghiệm: cân Sao Mộc
+
+::: exercise exr:kep-callisto (Callisto trong hai tuần) {level=2 kind=data}
+@fig:kep-exr-callisto cho các số đọc mô phỏng của Callisto lúc 22:00 ở Hà Nội trong 15 đêm tháng 2 năm 2027, tính bằng đường kính Sao Mộc, phía đông là dương:
+
+| Ngày | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| $u$ | $-13{,}0$ | $-12{,}4$ | $-11{,}1$ | $-6{,}2$ | $-1{,}5$ | 3,2 | 7,6 | 10,6 | 13,3 | 12,9 | 11,3 | 8,0 | 3,9 | $-1{,}7$ | $-5{,}9$ |
+
+(a) Tìm hai thời điểm Callisto đi ngang qua Sao Mộc, bằng một đường thẳng nối các số đọc ở hai bên, và từ đó tìm chu kì. (b) Tìm biên độ từ số đọc lớn nhất về phía đông và về phía tây. (c) Tìm bán kính quỹ đạo và khối lượng của Sao Mộc. (d) Kiểm tra định luật thứ ba trên hai vệ tinh: so sánh $(A_\mathrm{C}/A_\mathrm{G})^3$ với $(T_\mathrm{C}/T_\mathrm{G})^2$, dùng các kết quả cho Ganymede của @lab:kep-jupiter-mass. Vì sao phép kiểm tra này không cần $G$ cũng không cần đường kính Sao Mộc?
+:::
+
+::: figure fig:kep-exr-callisto {fig=a1-03-exr-callisto width=1}
+Các số đọc mô phỏng của Callisto cho @exr:kep-callisto, không phải phép đo: khoảng cách $u$ đến tâm Sao Mộc tính bằng đường kính Sao Mộc, phía đông là dương, lúc 22:00 ở Hà Nội từ ngày 3 đến ngày 17 tháng 2 năm 2027. Các thanh sai số, 0,3 đường kính, nhỏ hơn các chấm.
+:::
+
+::: exercise exr:kep-galileo-field (Điều Galileo không thấy) {level=2 kind=data}
+Ngày 8 tháng 1 năm 1610 lúc 16:00 UT, Galileo ghi lại ba ngôi sao ở phía tây Sao Mộc (@fig:kep-galileo). JPL Horizons đặt Io, Europa và Ganymede cách Sao Mộc 2,72, 3,96 và 6,45 đường kính về phía tây, và Callisto 13,11 đường kính về phía đông, với đĩa Sao Mộc rộng $\qty{46.0}{″}$ [@horizons2026]. (a) Tìm khoảng cách từ bốn vệ tinh đến Sao Mộc tính bằng phút cung. (b) Một thị trường có tâm ở Sao Mộc phải rộng bao nhiêu để thấy được cả bốn? (c) Nêu hai lí do khiến Galileo có thể đã bỏ sót Callisto. (d) Ngày 7 tháng 1, Horizons đặt Io và Europa cách 2,95 và 3,22 đường kính về phía đông, với đĩa rộng $\qty{46.1}{″}$. Chúng cách nhau bao xa, và vì sao Galileo chỉ thấy hai ngôi sao ở phía đông Sao Mộc?
 :::

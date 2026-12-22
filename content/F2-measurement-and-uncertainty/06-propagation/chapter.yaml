@@ -1,0 +1,7 @@
+title: Propagation of uncertainty
+budget: 32  # set from the draft build of phb v0.1.7
+concepts: [sensitivity-coefficient, law-of-propagation-of-uncertainty, relative-standard-uncertainty]
+figures: [f2-06-opening, f2-06-tangent, f2-06-four-functions, f2-06-tile, f2-06-surface, f2-06-slopes, f2-06-pendulum-g, f2-06-power-rule, f2-06-sphere, f2-06-n-periods, f2-06-best-angle, f2-06-best-length, f2-06-second-order, f2-06-tower, f2-06-cavendish, f2-06-lab-setup, f2-06-lab-results, f2-06-exr-functions, f2-06-exr-circuit, f2-06-exr-ramp, f2-06-exr-cylinder, f2-06-exr-refraction, f2-06-exr-two-angles, f2-06-exr-tan]
+sims: []
+data: [cavendish-1798]
+sources: [jcgm2008gum, jcgm2012vim, cavendish1798, mohr2025, staacks2018, taylor1997, hughes2010]
