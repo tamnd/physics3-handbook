@@ -4160,3 +4160,49 @@ entries:
     home: F3
     source: university textbooks
     note: the short segments with the slope that a first-order equation gives at the points of a grid
+  # F4, chapter 1
+  - en: analytic function
+    vi: hàm giải tích
+    home: F4
+    source: university textbooks
+    note: a complex function with a derivative at every point of a region; also called hàm chỉnh hình, holomorphic function
+  - en: Cauchy-Riemann equations
+    vi: phương trình Cauchy-Riemann
+    home: F4
+    source: university textbooks
+    note: the two conditions on the partial derivatives of the real and imaginary parts of an analytic function
+  - en: harmonic function
+    vi: hàm điều hòa
+    home: F4
+    source: university textbooks
+    note: a function that satisfies the Laplace equation
+  - en: conformal map
+    vi: ánh xạ bảo giác
+    home: F4
+    source: university textbooks
+    note: a map of the plane that keeps the angles between curves
+  - en: branch cut
+    vi: lát cắt
+    home: F4
+    source: university textbooks
+    note: a line in the plane that a many-valued function such as ln z may not cross, so that it has one value at each point
+  - en: branch point
+    vi: điểm rẽ nhánh
+    home: F4
+    source: university textbooks
+    note: a point such as z = 0 for the square root, where the values of a many-valued function meet
+  - en: principal value
+    vi: giá trị chính
+    home: F4
+    source: university textbooks
+    note: the value of a many-valued function such as the logarithm that the branch cut picks
+  - en: complex potential
+    vi: thế phức
+    home: F4
+    source: university textbooks
+    note: the analytic function whose real part is the potential and whose imaginary part is the stream function of a plane field
+  - en: stream function
+    vi: hàm dòng
+    home: F4
+    source: university textbooks
+    note: the function that is constant along the field lines or streamlines of a plane field
