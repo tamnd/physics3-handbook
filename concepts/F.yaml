@@ -472,45 +472,51 @@
 - id: measurement-model
   term:
     en: measurement model
+    vi: mô hình đo
   forms:
     en: [measurement models]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurand]
 - id: input-quantity
   term:
     en: input quantity
+    vi: đại lượng đầu vào
   forms:
     en: [input quantities]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurement-model]
 - id: output-quantity
   term:
     en: output quantity
+    vi: đại lượng đầu ra
   forms:
     en: [output quantities]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurement-model]
 - id: combined-standard-uncertainty
   term:
     en: combined standard uncertainty
+    vi: độ bất định chuẩn tổng hợp
   forms:
     en: [combined standard uncertainties]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/04-bdg-combining
   prerequisites: [standard-uncertainty, output-quantity]
 - id: uncertainty-contribution
   term:
     en: uncertainty contribution
+    vi: thành phần độ bất định
   forms:
     en: [uncertainty contributions]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/04-bdg-combining
   prerequisites: [combined-standard-uncertainty, input-quantity]
 - id: uncertainty-budget
   term:
     en: uncertainty budget
+    vi: bảng tổng hợp độ bất định
   forms:
     en: [uncertainty budgets]
-  home: F2/05-uncertainty-budget
-  prerequisites: [uncertainty-contribution, type-a-evaluation, type-b-evaluation]
+  home: F2/05-uncertainty-budget/03-bdg-evaluating
+  prerequisites: [input-quantity, type-a-evaluation, type-b-evaluation]
 - id: sensitivity-coefficient
   term:
     en: sensitivity coefficient

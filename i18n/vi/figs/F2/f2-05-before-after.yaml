@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-05-before-after.py in Vietnamese.
+'(a)~before the pencil': '(a)~trước khi dùng bút chì'
+'(b)~after the pencil': '(b)~sau khi dùng bút chì'
+'Two horizontal bar charts on one scale from 0 to 0.08 m/s^2, each with seven bars labelled l, d, T, theta_0, r_g^2, C_b and u_c. (a) The bar of d reaches 0.070 and the bar of u_c 0.071; the other bars are short. (b) The bar of d reaches 0.015, the bar of r_g^2 0.008, the bar of l 0.006 and the bar of u_c 0.019; the bars of T, theta_0 and C_b are short.': 'Hai biểu đồ cột nằm ngang trên cùng một thang từ 0 đến 0,08 m/s^2, mỗi biểu đồ có bảy cột ghi l, d, T, theta_0, r_g^2, C_b và u_c. (a) Cột của d dài tới 0,070 và cột của u_c tới 0,071; các cột khác ngắn. (b) Cột của d dài tới 0,015, cột của r_g^2 tới 0,008, cột của l tới 0,006 và cột của u_c tới 0,019; các cột của T, theta_0 và C_b ngắn.'

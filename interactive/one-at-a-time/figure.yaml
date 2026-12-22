@@ -1,0 +1,61 @@
+# F2, chapter 5, fig:bdg-one-at-a-time. The BEFORE budget of the phone pendulum built one input at a time, computed
+# from the measurement model of eq:bdg-pendulum-model with the estimates and standard uncertainties of
+# figs/F2/_f2_05.py (BEFORE_X, BEFORE_U), not simulated. Step k moves the k-th input by +u(x_i), writes the change of
+# g into its row, and u_c follows as the root sum of the squares of the rows so far. At k = 6: g = 9.857140 m/s^2 and
+# u_c = 0.071020 m/s^2, as in the text.
+inputs:
+  - key: k
+    label:
+      en: "Inputs stepped, <var>k</var>"
+      vi: "Số đại lượng vào đã dịch, <var>k</var>"
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: g
+    label: "<var>g</var>"
+    unit: "m/s²"
+    digits: 6
+  - key: dg
+    label:
+      en: "last change of <var>g</var>"
+      vi: "thay đổi cuối của <var>g</var>"
+    unit: "m/s²"
+    digits: 6
+  - key: uc
+    label: "<var>u</var><sub>c</sub>(<var>g</var>)"
+    unit: "m/s²"
+    digits: 6
+say:
+  start:
+    en: "Computed from the model. No input has been moved yet. Step the slider to move one input at a time by its standard uncertainty."
+    vi: "Tính từ mô hình. Chưa đại lượng vào nào được dịch. Kéo thanh trượt để dịch từng đại lượng vào một bằng độ bất định chuẩn của nó."
+  step:
+    en: "Computed from the model. Moving {sym} alone by its standard uncertainty changes g by {dg} m/s². The rows so far give u_c = {uc} m/s²."
+    vi: "Tính từ mô hình. Chỉ dịch {sym} bằng độ bất định chuẩn của nó làm g thay đổi {dg} m/s². Các hàng đến đây cho u_c = {uc} m/s²."
+  done:
+    en: "Computed from the model. All six rows are filled: g = {g} m/s² with u_c = {uc} m/s², and the row of d holds almost all of it."
+    vi: "Tính từ mô hình. Cả sáu hàng đã điền: g = {g} m/s² với u_c = {uc} m/s², và hàng của d giữ gần hết."
+checks:
+  # the start: no input moved, g = 9.857140 m/s^2 of the BEFORE budget
+  - in: {}
+    out: {g: 9.857140197212464, dg: 0, uc: 0, say: start}
+  # ell: +0.006081 m/s^2
+  - in: {k: 1}
+    out: {dg: 0.006080923538529959, uc: 0.006080923538529959, say: step, sym: "ℓ"}
+  # d: +0.070218 m/s^2, the dominant row
+  - in: {k: 2}
+    out: {dg: 0.07021830382671013, uc: 0.07048111678585707, say: step, sym: d}
+  # T: -0.001341 m/s^2, the only negative change
+  - in: {k: 3}
+    out: {dg: -0.001340933129149846, uc: 0.07049387154241477, say: step}
+  # theta0: +0.001747 m/s^2
+  - in: {k: 4}
+    out: {dg: 0.0017468834447917914, uc: 0.070515512667839, say: step}
+  # r_g^2: +0.007904 m/s^2
+  - in: {k: 5}
+    out: {dg: 0.007903970900089874, uc: 0.07095710170798712, say: step}
+  # C_b: +0.002985 m/s^2; all six give u_c = 0.071020 m/s^2 as in the text
+  - in: {k: 6}
+    out: {g: 9.857140197212464, dg: 0.002985202967053624, uc: 0.07101986848447506, say: done}

@@ -1262,6 +1262,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the estimate of the output quantity $Y$'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the second Cartesian coordinate
@@ -1295,6 +1298,10 @@ symbols:
   - latex: 'Y'
     meaning: Young's modulus
     volume: M2
+    local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the output quantity of a measurement model'
   - latex: 'A_\mathrm{c}'
     macro: 'A_\mathrm{c}'
     meaning: the area of the cross-section of a rod or a wire
@@ -1350,6 +1357,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the length of the thread, from the pivot to the top of the bag'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a square
@@ -1538,6 +1548,10 @@ symbols:
     meaning: the cut-off angular frequency of a chain
     concept: cut-off-frequency
     volume: M2
+    local:
+      # F2 chapter 5, The uncertainty budget
+      - scope: F2/05-uncertainty-budget
+        meaning: 'the peak angular velocity of a swing'
   - latex: 'q_n'
     macro: 'q_n'
     meaning: the normal coordinate of mode n
@@ -2342,4 +2356,36 @@ symbols:
     volume: F2
   - latex: 't_\mathrm{b}'
     meaning: 'the counting time of the background'
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 5
+  - latex: 'X_i'
+    meaning: 'an input quantity of a measurement model'
+    volume: F2
+  - latex: 'x_i'
+    meaning: 'the estimate of the input quantity $X_i$'
+    volume: F2
+  - latex: '\delta_\mathrm{c}'
+    macro: '\delta_\mathrm{c}'
+    meaning: 'the class correction of a tape'
+    volume: F2
+  - latex: 'C_\mathrm{b}'
+    macro: 'C_\mathrm{b}'
+    meaning: 'the correction factor of a pendulum for the buoyancy of the air'
+    volume: F2
+  - latex: '\rho_\mathrm{a}'
+    macro: '\rho_\mathrm{a}'
+    meaning: 'the density of the air'
+    volume: F2
+  - latex: '\rho_\mathrm{p}'
+    macro: '\rho_\mathrm{p}'
+    meaning: 'the density of the bob of a pendulum, the phone'
+    volume: F2
+  - latex: 'u_\mathrm{c}(y)'
+    meaning: 'the combined standard uncertainty of $y$'
+    volume: F2
+  - latex: 'c_i'
+    meaning: 'the change of $y$ per unit change of $x_i$'
+    volume: F2
+  - latex: 'u_i(y)'
+    meaning: 'the contribution of the input $X_i$ to the uncertainty of $y$'
     volume: F2
