@@ -1,5 +1,5 @@
 title: The Dirac delta
-budget: 34
+budget: 36
 concepts: [point-source-density, impulse-response, response-by-convolution]
 figures: [f4-04-opening, f4-04-predict, f4-04-tap-shapes, f4-04-narrow-pulses, f4-04-sifting, f4-04-delta-of-g, f4-04-step, f4-04-balls, f4-04-flux, f4-04-cloud, f4-04-click, f4-04-sinc, f4-04-comb, f4-04-exr-kinks, f4-04-exr-yukawa, f4-04-exr-rect-tap, f4-04-exr-poisson, f4-04-kicked, f4-04-kicks, f4-04-square-push, f4-04-bump, f4-04-dipole, f4-04-glass-ring, f4-04-glass-decay, f4-04-exr-half-sine, f4-04-exr-swing, f4-04-exr-rc, f4-04-exr-quadrupole]
 sims: []
