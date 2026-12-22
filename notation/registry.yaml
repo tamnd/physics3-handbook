@@ -346,6 +346,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the air temperature in degrees Celsius, as a pure number
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the head angle, between the steering axis and the ground
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -385,6 +388,9 @@ symbols:
         meaning: a reading of an instrument
       - scope: B1/03-bounces-and-collisions
         meaning: 'the mass ratio $m/M$'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the radius of the front wheel with its tyre
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -476,6 +482,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'a diameter'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the fork offset
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the spacing of the planes of a crystal
@@ -551,6 +560,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the work of one push of each kilogram of muscle'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the wheelbase, the distance between the two contacts
   - latex: 't'
     meaning: time
     volume: E1
@@ -775,6 +787,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: 'the half-width of a strip'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the trail
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1150,6 +1165,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: a time constant
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the torque about the steering axis
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the length of a rectangular pulse'
@@ -2156,6 +2174,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the extra length of a beam from its clamp'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the steer angle of the front wheel
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -2407,6 +2428,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the height of an object; the Planck constant'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the distance of the centre of mass from the contact line
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the height of a column of mercury or water
@@ -3098,6 +3122,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the radius of a turn
       # T1 Thermal Physics
       - scope: T1
         meaning: the molar gas constant
@@ -3243,6 +3270,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the part of the mass in the jumping muscles'
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the lean angle of the bicycle and the rider from the vertical
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -3436,6 +3466,10 @@ symbols:
     meaning: the vertical force of the ground on the feet
     concept: ground-reaction-force
     volume: B1
+    local:
+      # B1 chapter 5, Bicycles and balance
+      - scope: B1/05-bicycles-and-balance
+        meaning: the vertical force of the ground on the two wheels
   - latex: 't_\mathrm{p}'
     macro: 't_\mathrm{p}'
     meaning: the push time of a jump
@@ -3727,6 +3761,47 @@ symbols:
   - latex: 'P_\mathrm{mech}'
     macro: 'P_\mathrm{mech}'
     meaning: the mechanical power on the outside
+    volume: B1
+  # B1 Physics of Everyday Things, chapter 5
+  - latex: 'T_\mathrm{f}'
+    macro: 'T_\mathrm{f}'
+    meaning: the time constant of the fall of a still bicycle
+    volume: B1
+  - latex: '\phi_0'
+    macro: '\phi_0'
+    meaning: the lean at the start of a fall
+    volume: B1
+  - latex: '\phi_1'
+    macro: '\phi_1'
+    meaning: the lean at the end of a fall
+    volume: B1
+  - latex: 't_1'
+    macro: 't_1'
+    meaning: the time to fall from one lean to another
+    volume: B1
+  - latex: 'F_\mathrm{f}'
+    macro: 'F_\mathrm{f}'
+    meaning: the friction force of the ground across the wheels
+    volume: B1
+  - latex: '\mu_s'
+    macro: '\mu_s'
+    meaning: the coefficient of static friction
+    volume: M1
+  - latex: 'R_\mathrm{min}'
+    macro: 'R_\mathrm{min}'
+    meaning: the smallest radius of a turn at a speed
+    volume: B1
+  - latex: 'c_\mathrm{n}'
+    macro: 'c_\mathrm{n}'
+    meaning: the normal trail, the distance of the contact point from the steering axis
+    volume: B1
+  - latex: 'F_\mathrm{N,F}'
+    macro: 'F_\mathrm{N,F}'
+    meaning: the vertical force of the ground on the front wheel
+    volume: B1
+  - latex: 'F_\mathrm{f,F}'
+    macro: 'F_\mathrm{f,F}'
+    meaning: the friction force of the ground on the front wheel
     volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
