@@ -34,8 +34,8 @@ def narrow_pulses(a, b):
     g.axes("x", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
     for i, e in enumerate(EPS):
         col, dash = f"series{i + 1}", style.SERIES_DASH[i]
-        f.curve((X, pulse(X, e)), color=col, width=style.CURVE, dash=dash)
-        g.curve((X, step(X, e)), color=col, width=style.CURVE, dash=dash)
+        f.curve((X[::3], pulse(X[::3], e)), color=col, width=style.CURVE, dash=dash)
+        g.curve((X[::3], step(X[::3], e)), color=col, width=style.CURVE, dash=dash)
     for e, p, (dx, pos) in zip(EPS, PEAKS, ((0.95, "right"), (0.6, "right"), (0.35, "right"), (0.2, "right"))):
         a.label(f(dx, min(p, 3.2) * (0.92 if e > 0.2 else 0.95)), f"\\varepsilon = {e:g}", pos=pos, size="small")
     a.caption = "pulses of area 1"

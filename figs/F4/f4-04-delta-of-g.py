@@ -28,7 +28,7 @@ def delta_of_g(a, b):
     f = ph.Frame(a, (-3, 3), (-4.5, 5.5), box=(0, 0, 2.3, 1.6))
     f.axes("x", "g", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[-4, 0, 4], grid=False, xat=-4.5)
     a.path([f(-3, 0.0), f(3, 0.0)], color="muted", width=style.GRID)
-    f.curve((X, G), color="ink", width=style.CURVE)
+    f.curve((X[::10], G[::10]), color="ink", width=style.CURVE)
     for s in (-1, 1):
         u = np.array([s * 2 - 1.0, s * 2 + 1.0])
         f.curve((u, 4 * s * (u - 2 * s)), color="ink", width=style.CTRL, dash="dashed")
@@ -38,6 +38,6 @@ def delta_of_g(a, b):
 
     g = ph.Frame(b, (-3, 3), (0, 1.0), box=(0, 0, 2.3, 1.6))
     g.axes("x", "", xticks=[-3, -2, -1, 0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
-    g.curve((X, D), color="accent", width=style.CURVE)
+    g.curve((X[::6], D[::6]), color="accent", width=style.CURVE)
     b.label(g(2.3, 0.75), "\\text{area } 0.2515", pos="right", size="small")
     b.caption = "the pulse $\\delta_\\varepsilon(g(x))$"

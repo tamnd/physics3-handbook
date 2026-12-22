@@ -24,7 +24,7 @@ for tau, want in zip(TAUS, (0.443, 0.936, 0.993)):
     num = abs(np.trapezoid(halfsine(t, tau, J) * np.exp(-2j * math.pi * NU0 * t), t))
     assert abs(num - J * halfsine_spec(NU0, tau)) < 1e-6 * J
     assert round(float(halfsine_spec(NU0, tau)), 3) == want
-T = np.linspace(-0.1e-3, 1.1e-3, 4801)
+T = np.linspace(-0.1e-3, 1.1e-3, 2401)
 NU = np.linspace(0, 5000, 2001)
 
 ALT = ("(a) Three humps of force against time in milliseconds, each shaped as half a sine and with the same area: "
