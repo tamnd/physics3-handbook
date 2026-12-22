@@ -2177,9 +2177,112 @@ entries:
     home: T1
     source: university textbooks
     note: Specific heat capacity is nhiệt dung riêng.
-  # Q1 and Q2
+  # Q1 (docs/plan/volumes/Q1.md); Q2 adds its terms with its chapters
+  - en: classical physics
+    vi: vật lí cổ điển
+    home: Q1
+    source: university textbooks
+  - en: equipartition theorem
+    vi: định lí phân bố đều năng lượng
+    home: Q1
+    source: university textbooks
+  - en: degree of freedom
+    vi: bậc tự do
+    home: Q1
+    source: university textbooks
+  - en: law of Dulong and Petit
+    vi: định luật Dulong-Petit
+    home: Q1
+    source: university textbooks
+  - en: cavity radiation
+    vi: bức xạ trong hốc
+    home: Q1
+    source: university textbooks
+  - en: density of modes
+    vi: mật độ mode
+    home: Q1
+    source: university textbooks
+    note: mode as in mode chuẩn of M2
+  - en: Rayleigh-Jeans law
+    vi: định luật Rayleigh-Jeans
+    home: Q1
+    source: university textbooks
+  - en: ultraviolet catastrophe
+    vi: thảm hoạ tử ngoại
+    home: Q1
+    source: university textbooks
+  - en: Larmor formula
+    vi: công thức Larmor
+    home: Q1
+    source: university textbooks
+  - en: collapse of the classical atom
+    vi: sự sụp đổ của nguyên tử cổ điển
+    home: Q1
+    source: university textbooks
+  - en: Lorentz factor
+    vi: hệ số Lorentz
+    home: Q1
+    source: university textbooks
+  - en: relativistic momentum
+    vi: động lượng tương đối tính
+    home: Q1
+    source: university textbooks
+  - en: relativistic energy
+    vi: năng lượng tương đối tính
+    home: Q1
+    source: university textbooks
+    note: năng lượng toàn phần is also in use
+  - en: rest energy
+    vi: năng lượng nghỉ
+    home: Q1
+    source: GDPT 2018
+  - en: energy-momentum relation
+    vi: hệ thức giữa năng lượng và động lượng
+    home: Q1
+    source: university textbooks
+  - en: massless particle
+    vi: hạt không có khối lượng
+    home: Q1
+    source: university textbooks
+  - en: unified atomic mass unit
+    vi: đơn vị khối lượng nguyên tử
+    home: Q1
+    source: GDPT 2018
+  - en: black body
+    vi: vật đen
+    home: Q1
+    source: university textbooks
+    note: vật đen tuyệt đối is also in use
+  - en: "Kirchhoff's law of thermal radiation"
+    vi: định luật Kirchhoff về bức xạ nhiệt
+    home: Q1
+    source: university textbooks
+  - en: spectral radiance
+    vi: độ chói phổ
+    home: Q1
+    source: university textbooks
+  - en: Stefan-Boltzmann law
+    vi: định luật Stefan-Boltzmann
+    home: Q1
+    source: university textbooks
+  - en: "Wien's displacement law"
+    vi: định luật dịch chuyển Wien
+    home: Q1
+    source: university textbooks
+  - en: energy quantum
+    vi: lượng tử năng lượng
+    home: Q1
+    source: GDPT 2018
+  - en: "Planck's law"
+    vi: định luật Planck
+    home: Q1
+    source: university textbooks
   - en: Planck constant
     vi: hằng số Planck
+    home: Q1
+    source: university textbooks
+  - en: Einstein solid
+    vi: mô hình Einstein của chất rắn
     home: Q1
     source: university textbooks
   - en: photoelectric effect
@@ -2187,13 +2290,424 @@ entries:
     home: Q1
     source: university textbooks
     note: hiệu ứng quang điện is also in use
+  - en: stopping potential
+    vi: hiệu điện thế hãm
+    home: Q1
+    source: GDPT 2018
+  - en: threshold frequency
+    vi: tần số ngưỡng
+    home: Q1
+    source: university textbooks
+    note: the school book gives the threshold wavelength, giới hạn quang điện
+  - en: work function
+    vi: công thoát
+    home: Q1
+    source: GDPT 2018
+  - en: photon
+    vi: photon
+    home: Q1
+    source: GDPT 2018
+    note: phôtôn in older books; the handbook keeps the international form, as for electron
+    kept: true
+  - en: "Einstein's photoelectric equation"
+    vi: phương trình Einstein về hiện tượng quang điện
+    home: Q1
+    source: GDPT 2018
+  - en: photon flux
+    vi: thông lượng photon
+    home: Q1
+    source: university textbooks
+  - en: photomultiplier
+    vi: ống nhân quang điện
+    home: Q1
+    source: university textbooks
+  - en: X-ray
+    vi: tia X
+    home: Q1
+    source: GDPT 2018
+  - en: bremsstrahlung
+    vi: bức xạ hãm
+    home: Q1
+    source: university textbooks
+  - en: Duane-Hunt law
+    vi: định luật Duane-Hunt
+    home: Q1
+    source: university textbooks
+  - en: characteristic X-ray
+    vi: tia X đặc trưng
+    home: Q1
+    source: university textbooks
+  - en: "Bragg's law"
+    vi: định luật Bragg
+    home: Q1
+    source: university textbooks
+  - en: "Moseley's law"
+    vi: định luật Moseley
+    home: Q1
+    source: university textbooks
+  - en: atomic number
+    vi: số hiệu nguyên tử
+    home: Q1
+    source: GDPT 2018
+  - en: Compton effect
+    vi: hiệu ứng Compton
+    home: Q1
+    source: university textbooks
+  - en: Compton wavelength
+    vi: bước sóng Compton
+    home: Q1
+    source: university textbooks
+  - en: pair production
+    vi: sự tạo cặp
+    home: Q1
+    source: university textbooks
+  - en: annihilation
+    vi: sự huỷ cặp
+    home: Q1
+    source: university textbooks
+  - en: positron
+    vi: positron
+    home: Q1
+    source: university textbooks
+    note: pôzitron in older books
+    kept: true
+  - en: Thomson model
+    vi: mẫu nguyên tử Thomson
+    home: Q1
+    source: GDPT 2018
+  - en: nucleus
+    vi: hạt nhân nguyên tử
+    home: Q1
+    source: GDPT 2018
+  - en: Rutherford model
+    vi: mẫu nguyên tử Rutherford
+    home: Q1
+    source: GDPT 2018
+  - en: distance of closest approach
+    vi: khoảng cách tiến gần nhất
+    home: Q1
+    source: university textbooks
+  - en: cross section
+    vi: tiết diện tán xạ
+    home: Q1
+    source: university textbooks
+  - en: differential cross section
+    vi: tiết diện tán xạ vi phân
+    home: Q1
+    source: university textbooks
+  - en: Rutherford scattering
+    vi: tán xạ Rutherford
+    home: Q1
+    source: university textbooks
+  - en: nuclear radius
+    vi: bán kính hạt nhân
+    home: Q1
+    source: university textbooks
+  - en: isotope
+    vi: đồng vị
+    home: Q1
+    source: GDPT 2018
+  - en: neutron
+    vi: neutron
+    home: Q1
+    source: GDPT 2018
+    note: nơtron in older books
+    kept: true
+  - en: mass number
+    vi: số khối
+    home: Q1
+    source: GDPT 2018
+  - en: mass defect
+    vi: độ hụt khối
+    home: Q1
+    source: GDPT 2018
+  - en: radioactivity
+    vi: hiện tượng phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: alpha decay
+    vi: phân rã alpha
+    home: Q1
+    source: university textbooks
+    note: phóng xạ alpha in the school book
+  - en: beta decay
+    vi: phân rã beta
+    home: Q1
+    source: university textbooks
+    note: phóng xạ beta in the school book
+  - en: gamma decay
+    vi: phân rã gamma
+    home: Q1
+    source: university textbooks
+    note: phóng xạ gamma in the school book
+  - en: decay law
+    vi: định luật phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: decay constant
+    vi: hằng số phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: mean life
+    vi: thời gian sống trung bình
+    home: Q1
+    source: university textbooks
   - en: half-life
     vi: chu kì bán rã
     home: Q1
     source: GDPT 2018
+  - en: activity
+    vi: độ phóng xạ
+    home: Q1
+    source: GDPT 2018
+  - en: counting statistics
+    vi: thống kê số đếm
+    home: Q1
+    source: university textbooks
+  - en: decay chain
+    vi: chuỗi phân rã
+    home: Q1
+    source: university textbooks
+  - en: secular equilibrium
+    vi: cân bằng thế kỉ
+    home: Q1
+    source: university textbooks
+  - en: Q value
+    vi: năng lượng toả ra Q
+    home: Q1
+    source: university textbooks
+    note: the energy that a decay releases
+  - en: neutrino
+    vi: neutrino
+    home: Q1
+    source: university textbooks
+    kept: true
+  - en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+    home: Q1
+    source: university textbooks
+  - en: absorbed dose
+    vi: liều hấp thụ
+    home: Q1
+    source: university textbooks
+  - en: line spectrum of hydrogen
+    vi: quang phổ vạch của hiđrô
+    home: Q1
+    source: GDPT 2018
+  - en: Rydberg formula
+    vi: công thức Rydberg
+    home: Q1
+    source: university textbooks
+  - en: Ritz combination principle
+    vi: nguyên lí tổ hợp Ritz
+    home: Q1
+    source: university textbooks
+  - en: stationary state
+    vi: trạng thái dừng
+    home: Q1
+    source: GDPT 2018
+  - en: Bohr model
+    vi: mẫu nguyên tử Bohr
+    home: Q1
+    source: GDPT 2018
+  - en: Bohr radius
+    vi: bán kính Bohr
+    home: Q1
+    source: GDPT 2018
+  - en: energy level
+    vi: mức năng lượng
+    home: Q1
+    source: GDPT 2018
+  - en: ground state
+    vi: trạng thái cơ bản
+    home: Q1
+    source: GDPT 2018
+  - en: excited state
+    vi: trạng thái kích thích
+    home: Q1
+    source: GDPT 2018
+  - en: ionization energy
+    vi: năng lượng ion hoá
+    home: Q1
+    source: university textbooks
+  - en: Rydberg constant
+    vi: hằng số Rydberg
+    home: Q1
+    source: university textbooks
+  - en: deuterium
+    vi: đơteri
+    home: Q1
+    source: GDPT 2018
+  - en: air wavelength
+    vi: bước sóng trong không khí
+    home: Q1
+    source: university textbooks
+  - en: fine-structure constant
+    vi: hằng số cấu trúc tinh tế
+    home: Q1
+    source: university textbooks
+  - en: correspondence principle
+    vi: nguyên lí tương ứng
+    home: Q1
+    source: university textbooks
+  - en: mean free path
+    vi: quãng đường tự do trung bình
+    home: Q1
+    source: university textbooks
+  - en: Franck-Hertz experiment
+    vi: thí nghiệm Franck-Hertz
+    home: Q1
+    source: university textbooks
+  - en: excitation energy
+    vi: năng lượng kích thích
+    home: Q1
+    source: university textbooks
+  - en: fluorescence
+    vi: huỳnh quang
+    home: Q1
+    source: GDPT 2018
+  - en: phosphorescence
+    vi: lân quang
+    home: Q1
+    source: GDPT 2018
+  - en: orbital magnetic moment
+    vi: mômen từ quỹ đạo
+    home: Q1
+    source: university textbooks
+  - en: gyromagnetic ratio
+    vi: tỉ số từ hồi chuyển
+    home: Q1
+    source: university textbooks
+  - en: Bohr magneton
+    vi: magneton Bohr
+    home: Q1
+    source: university textbooks
+  - en: space quantization
+    vi: lượng tử hoá không gian
+    home: Q1
+    source: university textbooks
+  - en: Stern-Gerlach experiment
+    vi: thí nghiệm Stern-Gerlach
+    home: Q1
+    source: university textbooks
+  - en: magnetic quantum number
+    vi: số lượng tử từ
+    home: Q1
+    source: university textbooks
+  - en: spin
+    vi: spin
+    home: Q1
+    source: university textbooks
+    kept: true
+  - en: g-factor
+    vi: thừa số g
+    home: Q1
+    source: university textbooks
+  - en: Zeeman effect
+    vi: hiệu ứng Zeeman
+    home: Q1
+    source: university textbooks
+  - en: matter wave
+    vi: sóng vật chất
+    home: Q1
+    source: university textbooks
+  - en: de Broglie wavelength
+    vi: bước sóng de Broglie
+    home: Q1
+    source: university textbooks
+  - en: electron diffraction
+    vi: nhiễu xạ electron
+    home: Q1
+    source: university textbooks
+  - en: Davisson-Germer experiment
+    vi: thí nghiệm Davisson-Germer
+    home: Q1
+    source: university textbooks
+  - en: probability amplitude
+    vi: biên độ xác suất
+    home: Q1
+    source: university textbooks
+  - en: Born rule
+    vi: quy tắc Born
+    home: Q1
+    source: university textbooks
+  - en: wave-particle duality
+    vi: lưỡng tính sóng hạt
+    home: Q1
+    source: GDPT 2018
+  - en: neutron diffraction
+    vi: nhiễu xạ neutron
+    home: Q1
+    source: university textbooks
+  - en: electron microscope
+    vi: kính hiển vi điện tử
+    home: Q1
+    source: GDPT 2018
+  - en: packet of matter waves
+    vi: bó sóng vật chất
+    home: Q1
+    source: university textbooks
+  - en: uncertainty principle
+    vi: nguyên lí bất định
+    home: Q1
+    source: university textbooks
+  - en: position-momentum uncertainty relation
+    vi: hệ thức bất định giữa vị trí và động lượng
+    home: Q1
+    source: university textbooks
+    note: hệ thức bất định Heisenberg is also in use
+  - en: spreading of a wave packet
+    vi: sự nhoè của bó sóng
+    home: Q1
+    source: university textbooks
+  - en: zero-point energy
+    vi: năng lượng điểm không
+    home: Q1
+    source: university textbooks
+  - en: energy-time uncertainty relation
+    vi: hệ thức bất định giữa năng lượng và thời gian
+    home: Q1
+    source: university textbooks
+  - en: natural linewidth
+    vi: độ rộng tự nhiên của vạch phổ
+    home: Q1
+    source: university textbooks
+  - en: Schrödinger equation
+    vi: phương trình Schrödinger
+    home: Q1
+    source: university textbooks
   - en: wave function
     vi: hàm sóng
-    home: Q2
+    home: Q1
+    source: university textbooks
+  - en: normalization
+    vi: điều kiện chuẩn hoá
+    home: Q1
+    source: university textbooks
+  - en: time-independent Schrödinger equation
+    vi: phương trình Schrödinger dừng
+    home: Q1
+    source: university textbooks
+    note: phương trình Schrödinger không phụ thuộc thời gian is also in use
+  - en: particle in a box
+    vi: hạt trong hộp thế
+    home: Q1
+    source: university textbooks
+  - en: potential well
+    vi: giếng thế
+    home: Q1
+    source: university textbooks
+  - en: tunnelling
+    vi: hiệu ứng đường hầm
+    home: Q1
+    source: university textbooks
+  - en: quantum dot
+    vi: chấm lượng tử
+    home: Q1
+    source: university textbooks
+  - en: free-electron model of dyes
+    vi: mô hình electron tự do của chất màu
+    home: Q1
     source: university textbooks
   # C1
   - en: crystal lattice

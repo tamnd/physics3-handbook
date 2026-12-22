@@ -5,13 +5,6 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # H1 Nuclear and Particle Physics
-- id: cross-section
-  term:
-    en: cross-section
-  forms:
-    en: [cross-sections]
-  home: H1/01-inside-the-atom
-  prerequisites: []
 - id: binding-energy
   term:
     en: binding energy

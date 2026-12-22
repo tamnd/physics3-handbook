@@ -1,0 +1,425 @@
+# The notation of shelf Q, Quantum physics and quantum information (docs/content-format.md, section 1, and
+# docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields, as in notation/M.yaml:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of phb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for, in the words of the name of its entry in quantities.yaml
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, or the volume and the chapter folder where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities.yaml gives the dimension and the SI unit of each symbol; each chapter adds its entries there. The source
+# of the Q1 entries is the notation table of docs/plan/volumes/Q1.md. U (potential energy), K (kinetic energy) and
+# v_p, v_g keep their meaning from shelf M, and V (electric potential) from shelf E. A constant writes its symbol as
+# constants.yaml does, as k_\mathrm{B}, m_\mathrm{e} and \mu_\mathrm{B}.
+# The units check reads this file. The check of the tables of symbols reads notation/registry.yaml, which keeps the
+# symbols of the tables of the chapters that are written.
+
+conventions:
+  - Energies of particles and photons are in electronvolts, with 1 eV = e times 1 V exactly.
+  - Wavelengths of spectral lines are vacuum wavelengths unless the text says "in air".
+  - A wave is exp(i(kx - omega t)), as in M2. The real part is the classical wave.
+  - The scattering angle theta is measured from the direction of the incoming beam. The Bragg angle is measured from the crystal planes.
+  - B_nu and B_lambda always have their index, so that B stays the magnetic field. k_B always has its index, so that k stays the wave number.
+  - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml (CODATA 2022).
+
+symbols:
+  # Q1 Modern Physics
+  - latex: 'h'
+    macro: ""
+    meaning: Planck constant
+    concept: planck-constant
+    volume: Q1/03-heat-radiation
+    local: false
+  - latex: '\hbar'
+    macro: ""
+    meaning: reduced Planck constant
+    concept: planck-constant
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'c'
+    macro: ""
+    meaning: speed of light in vacuum
+    concept: speed-of-light
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: 'e'
+    macro: ""
+    meaning: elementary charge
+    concept: elementary-charge
+    volume: Q1/01-problems-of-1900
+    local: false
+  - latex: 'k_\mathrm{B}'
+    macro: ""
+    meaning: Boltzmann constant
+    concept: ""
+    volume: Q1/01-problems-of-1900
+    local: false
+  - latex: '\nu'
+    macro: ""
+    meaning: frequency of light or of an oscillator
+    concept: ""
+    volume: Q1/01-problems-of-1900
+    local: false
+  - latex: 'f'
+    macro: ""
+    meaning: frequency of sound
+    concept: ""
+    volume: Q1/12-wave-packets
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: wavelength
+    concept: ""
+    volume: Q1/01-problems-of-1900
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: decay constant
+    concept: decay-constant
+    volume: Q1/07-radioactivity
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: wave number
+    concept: ""
+    volume: Q1/11-matter-waves
+    local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: angular frequency
+    concept: ""
+    volume: Q1/11-matter-waves
+    local: false
+  - latex: 'm'
+    macro: ""
+    meaning: mass of a particle
+    concept: ""
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: 'm_\mathrm{e}; m_\mathrm{p}; m_\mathrm{n}'
+    macro: ""
+    meaning: mass of the electron, of the proton and of the neutron
+    concept: ""
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: '\mathbf{p}; p'
+    macro: ""
+    meaning: momentum
+    concept: relativistic-momentum
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: '\gamma'
+    macro: ""
+    meaning: Lorentz factor
+    concept: lorentz-factor
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: 'E'
+    macro: ""
+    meaning: total energy of a particle or energy of a photon
+    concept: relativistic-energy
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: 'K'
+    macro: ""
+    meaning: kinetic energy
+    concept: kinetic-energy
+    volume: Q1/02-light-and-fast-particles
+    local: false
+  - latex: 'U'
+    macro: ""
+    meaning: potential energy
+    concept: potential-energy
+    volume: Q1/06-nucleus
+    local: false
+  - latex: 'V'
+    macro: ""
+    meaning: electric potential
+    concept: electric-potential
+    volume: Q1/04-photoelectric-effect
+    local: false
+  - latex: 'T'
+    macro: ""
+    meaning: temperature
+    concept: temperature
+    volume: Q1/01-problems-of-1900
+    local: false
+  - latex: '\bar{\varepsilon}'
+    macro: ""
+    meaning: mean energy of one mode or one oscillator
+    concept: ""
+    volume: Q1/01-problems-of-1900
+    local: false
+  - latex: 'B_\nu'
+    macro: ""
+    meaning: spectral radiance per unit frequency
+    concept: spectral-radiance
+    volume: Q1/03-heat-radiation
+    local: false
+  - latex: 'B_\lambda'
+    macro: ""
+    meaning: spectral radiance per unit wavelength
+    concept: spectral-radiance
+    volume: Q1/03-heat-radiation
+    local: false
+  - latex: 'u_\nu'
+    macro: ""
+    meaning: spectral energy density of radiation
+    concept: ""
+    volume: Q1/03-heat-radiation
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: Stefan-Boltzmann constant
+    concept: stefan-boltzmann-law
+    volume: Q1/03-heat-radiation
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: cross section
+    concept: cross-section
+    volume: Q1/06-nucleus
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: standard deviation
+    concept: ""
+    volume: Q1/07-radioactivity
+    local: true
+  - latex: '\sigma'
+    macro: ""
+    meaning: standard deviation
+    concept: ""
+    volume: Q1/12-wave-packets
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: Wien wavelength displacement law constant
+    concept: wien-displacement-law
+    volume: Q1/03-heat-radiation
+    local: false
+  - latex: 'b'
+    macro: ""
+    meaning: impact parameter
+    concept: impact-parameter
+    volume: Q1/06-nucleus
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: work function
+    concept: work-function
+    volume: Q1/04-photoelectric-effect
+    local: false
+  - latex: '\phi'
+    macro: ""
+    meaning: phase of a wave
+    concept: ""
+    volume: Q1/12-wave-packets
+    local: true
+  - latex: 'V_0'
+    macro: ""
+    meaning: stopping potential
+    concept: stopping-potential
+    volume: Q1/04-photoelectric-effect
+    local: false
+  - latex: 'd'
+    macro: ""
+    meaning: spacing of crystal planes or of the lines of a grating
+    concept: ""
+    volume: Q1/05-compton-effect
+    local: false
+  - latex: 'd'
+    macro: ""
+    meaning: distance of closest approach
+    concept: distance-of-closest-approach
+    volume: Q1/06-nucleus
+    local: true
+  - latex: '\theta'
+    macro: ""
+    meaning: scattering angle
+    concept: ""
+    volume: Q1/05-compton-effect
+    local: false
+  - latex: '\lambda_\mathrm{C}'
+    macro: ""
+    meaning: Compton wavelength of the electron
+    concept: compton-wavelength
+    volume: Q1/05-compton-effect
+    local: false
+  - latex: 'Z'
+    macro: ""
+    meaning: atomic number
+    concept: atomic-number
+    volume: Q1/05-compton-effect
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: mass number
+    concept: mass-number
+    volume: Q1/06-nucleus
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: neutron number
+    concept: ""
+    volume: Q1/06-nucleus
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: number of nuclei that have not decayed
+    concept: ""
+    volume: Q1/07-radioactivity
+    local: true
+  - latex: '\mathrm{d}\sigma/\mathrm{d}\Omega'
+    macro: ""
+    meaning: differential cross section
+    concept: differential-cross-section
+    volume: Q1/06-nucleus
+    local: false
+  - latex: 'R'
+    macro: ""
+    meaning: nuclear radius
+    concept: nuclear-radius
+    volume: Q1/06-nucleus
+    local: false
+  - latex: 'r_0'
+    macro: ""
+    meaning: nuclear radius constant
+    concept: ""
+    volume: Q1/06-nucleus
+    local: false
+  - latex: 'R'
+    macro: ""
+    meaning: activity
+    concept: activity
+    volume: Q1/07-radioactivity
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: mean life
+    concept: mean-life
+    volume: Q1/07-radioactivity
+    local: false
+  - latex: 't_{1/2}'
+    macro: ""
+    meaning: half-life
+    concept: half-life
+    volume: Q1/07-radioactivity
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: principal quantum number
+    concept: ""
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'a_0'
+    macro: ""
+    meaning: Bohr radius
+    concept: bohr-radius
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'r_n'
+    macro: ""
+    meaning: radius of the orbit n
+    concept: ""
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'E_n'
+    macro: ""
+    meaning: energy of the level n
+    concept: energy-level
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'R_\infty'
+    macro: ""
+    meaning: Rydberg constant
+    concept: rydberg-constant
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'R_\mathrm{H}'
+    macro: ""
+    meaning: Rydberg constant of hydrogen, with the reduced mass
+    concept: rydberg-constant
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: '\mu'
+    macro: ""
+    meaning: reduced mass
+    concept: reduced-mass
+    volume: Q1/08-bohr-model
+    local: true
+  - latex: 'L'
+    macro: ""
+    meaning: magnitude of an orbital angular momentum
+    concept: orbital-angular-momentum
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: width of a box
+    concept: ""
+    volume: Q1/13-schrodinger-equation
+    local: true
+  - latex: '\alpha'
+    macro: ""
+    meaning: fine-structure constant
+    concept: fine-structure-constant
+    volume: Q1/08-bohr-model
+    local: false
+  - latex: '\boldsymbol{\mu}; \mu_z'
+    macro: ""
+    meaning: magnetic dipole moment of an atom, its component along z
+    concept: orbital-magnetic-moment
+    volume: Q1/10-space-quantization
+    local: false
+  - latex: '\mu_\mathrm{B}'
+    macro: ""
+    meaning: Bohr magneton
+    concept: bohr-magneton
+    volume: Q1/10-space-quantization
+    local: false
+  - latex: 'g'
+    macro: ""
+    meaning: g-factor
+    concept: g-factor
+    volume: Q1/10-space-quantization
+    local: false
+  - latex: 'm_l; m_s'
+    macro: ""
+    meaning: magnetic quantum numbers
+    concept: magnetic-quantum-number
+    volume: Q1/10-space-quantization
+    local: false
+  - latex: 'v_\mathrm{p}'
+    macro: ""
+    meaning: phase velocity
+    concept: phase-velocity
+    volume: Q1/11-matter-waves
+    local: false
+  - latex: 'v_\mathrm{g}'
+    macro: ""
+    meaning: group velocity
+    concept: group-velocity
+    volume: Q1/11-matter-waves
+    local: false
+  - latex: '\Delta x; \Delta p'
+    macro: ""
+    meaning: standard deviations of the position and of the momentum
+    concept: position-momentum-uncertainty
+    volume: Q1/12-wave-packets
+    local: false
+  - latex: '\Psi'
+    macro: ""
+    meaning: wave function
+    concept: wave-function
+    volume: Q1/13-schrodinger-equation
+    local: false
+  - latex: '\psi'
+    macro: ""
+    meaning: spatial part of a wave function in a stationary state
+    concept: wave-function
+    volume: Q1/13-schrodinger-equation
+    local: false
