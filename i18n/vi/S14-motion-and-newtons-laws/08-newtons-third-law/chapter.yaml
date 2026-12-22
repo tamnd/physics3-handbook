@@ -6,6 +6,6 @@ sims: []
 data: [walking-grf]
 sources: [newton1999, maloney1984, hestenes1992, fukuchi2018, sokoloff1997, williams2024, feynman1963, ling2016]
 source: content/S14-motion-and-newtons-laws/08-newtons-third-law/chapter.yaml
-source_hash: "00000000"
+source_hash: "510b24b1"
 translator: agent
 reviewed_by: ""

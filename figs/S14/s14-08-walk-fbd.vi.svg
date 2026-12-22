@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.24pt" height="183.78pt" viewBox="0 0 328.24 183.78">
 <!-- figure s14-08-walk-fbd from figs/S14/s14-08-walk-fbd.py, function walk_fbd; fig:trd-walk-fbd -->
-<metadata id="m3-figure">{"name": "s14-08-walk-fbd", "source": "figs/S14/s14-08-walk-fbd.py", "function": "walk_fbd", "labels": ["fig:trd-walk-fbd"], "sha256": "73c22f11062ee782193ff62e74df8abac4b30fd96a6289eefbbbecdcbc659d0b", "sidecar": "8baf5209bac11eb15d620012564d1dd7e3a64cb8dce25f5ec81d7acaf939f955", "alt": "Two panels. (a) A stick person walks to the right. The back leg stands on a flat plate in the floor, marked force plate, and the foot on it is marked left foot; the front leg swings forward in the air. (b) A dot with three arrows: a long arrow down marked weight, a long arrow up of nearly the same length marked up push of the ground, and a short arrow to the right marked friction of the ground."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-walk-fbd", "source": "figs/S14/s14-08-walk-fbd.py", "function": "walk_fbd", "labels": ["fig:trd-walk-fbd"], "sha256": "073911963a16a05e1bcf1234cbcab96c71ad87ed1725e3306c50198ed25948f6", "sidecar": "8baf5209bac11eb15d620012564d1dd7e3a64cb8dce25f5ec81d7acaf939f955", "alt": "Two panels. (a) A stick person walks to the right. The back leg stands on a flat plate in the floor, marked force plate, and the foot on it is marked left foot; the front leg swings forward in the air. (b) A dot with three arrows: a long arrow down marked weight, a long arrow up of nearly the same length marked up push of the ground, and a short arrow to the right marked friction of the ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
