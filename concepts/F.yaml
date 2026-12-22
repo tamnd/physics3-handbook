@@ -546,23 +546,26 @@
 - id: correlated-inputs
   term:
     en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
   forms:
     en: [correlated inputs]
-  home: F2/07-correlation
+  home: F2/07-correlation/01-cov-shared-error
   prerequisites: [input-quantity, measurement-error]
 - id: covariance-of-estimates
   term:
     en: estimated covariance
+    vi: hiệp phương sai ước lượng
   forms:
     en: [estimated covariances]
-  home: F2/07-correlation
+  home: F2/07-correlation/02-cov-covariance
   prerequisites: [correlated-inputs, standard-uncertainty]
 - id: covariance-matrix-of-estimates
   term:
     en: uncertainty matrix
+    vi: ma trận độ bất định
   forms:
     en: [uncertainty matrices]
-  home: F2/07-correlation
+  home: F2/07-correlation/05-cov-matrix
   prerequisites: [covariance-of-estimates]
 - id: metrological-compatibility
   term:

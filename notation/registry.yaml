@@ -114,6 +114,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the scale factor of a tape'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the number of events in one interval'
@@ -536,6 +539,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the thickness of a coin, or the height of a stack of coins'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the height of a top above the phone'
@@ -2664,6 +2670,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the density of the metal of a coin'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the mean density of the Earth'
@@ -3294,6 +3303,20 @@ symbols:
     macro: 'h_\mathrm{e}'
     meaning: 'the height of the phone at the eye above the ground'
     volume: F2
+  # F2 Measurement and Uncertainty, chapter 7
+  - latex: 'u_s'
+    macro: 'u_s'
+    meaning: 'the standard uncertainty of a shared error'
+    volume: F2
+  - latex: '\mathsf{V}'
+    macro: '\mathsf{V}'
+    meaning: 'the uncertainty matrix of the input estimates'
+    concept: covariance-matrix-of-estimates
+    volume: F2
+  - latex: '\mathbf{c}'
+    macro: '\mathbf{c}'
+    meaning: 'the column of sensitivity coefficients'
+    volume: F2
   - latex: 'L_\mathrm{s}'
     macro: 'L_\mathrm{s}'
     meaning: the step length
@@ -3707,6 +3730,9 @@ symbols:
     meaning: the number of hairs on each square centimetre
     volume: F1
     local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the diameter of a coin'
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of the Sun
@@ -3961,6 +3987,10 @@ symbols:
     macro: 'r(t)'
     meaning: the record minus its trend
     volume: F3
+    local:
+      # F2 chapter 7, Correlation
+      - scope: F2/07-correlation
+        meaning: 'the correlation coefficient of two estimates'
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'
     meaning: 'the standard uncertainty of $x$; with two arguments, the covariance of their errors'
