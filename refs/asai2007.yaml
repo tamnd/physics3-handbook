@@ -1,0 +1,12 @@
+key: asai2007
+type: article
+authors: [Takeshi Asai, Kazuya Seo, Osamu Kobayashi, Reiko Sakashita]
+title: Fundamental aerodynamics of the soccer ball
+journal: Sports Engineering
+volume: 10
+number: 2
+year: 2007
+pages: 101-110
+doi: 10.1007/BF02844207
+open: false
+note: Wind-tunnel measurements of the drag and the side force of a football with and without spin. A ball that does not spin has a drag coefficient near 0.43 below the critical Reynolds number and near 0.15 above it; the critical Reynolds number is 2.2x10^5 to 3.0x10^5, against 3.5x10^5 to 4.0x10^5 for a smooth sphere. Near a spin parameter of 0.18 the drag and the side-force coefficients are both near 0.25. Volume B1 Chapter 1 uses these values.

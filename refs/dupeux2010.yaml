@@ -1,0 +1,11 @@
+key: dupeux2010
+type: article
+authors: [Guillaume Dupeux, Anne Le Goff, David Quéré, Christophe Clanet]
+title: The spinning ball spiral
+journal: New Journal of Physics
+volume: 12
+year: 2010
+pages: "093004"
+doi: 10.1088/1367-2630/12/9/093004
+open: true
+note: Experiments and a model for the path of a spinning ball when drag slows it, with the spiral that results. The introduction gives the history (Newton's quadratic drag, Robins and Magnus on spinning spheres, Eiffel's drag coefficient near 0.4 for Reynolds numbers from 10^3 to 2x10^5 and the fall of the drag above about 2x10^5). Volume B1 Chapter 1 uses it for the history notes and for the penetration length, which equals the drag length.

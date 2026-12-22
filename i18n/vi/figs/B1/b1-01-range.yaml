@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-01-range.py in Vietnamese.
+'$\text{no air}$': '$\text{không có không khí}$'
+? 'A graph of range in metres, from 0 to 70, against the launch angle in degrees, from 0 to 90. A dashed hump for no air peaks at 45 degrees near 64 metres. Two solid humps lie below it: one for a drag coefficient of 0.25 peaks near 41 degrees and 40 metres, and one for 0.5 peaks near 39 degrees and 30 metres. A dot marks the top of each hump.'
+: 'Một đồ thị của tầm xa tính bằng mét, từ 0 tới 70, theo góc ném tính bằng độ, từ 0 tới 90. Một vòm nét đứt cho trường hợp không có không khí đạt đỉnh ở 45 độ, gần 64 mét. Hai vòm liền nét nằm bên dưới nó: một vòm cho hệ số cản 0,25 đạt đỉnh gần 41 độ và 40 mét, và một vòm cho 0,5 đạt đỉnh gần 39 độ và 30 mét. Một chấm đánh dấu đỉnh của mỗi vòm.'

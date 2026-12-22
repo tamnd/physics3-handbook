@@ -1,0 +1,11 @@
+key: kim2014
+type: article
+authors: [Jooha Kim, Haecheon Choi, Hyungmin Park, Jung Yul Yoo]
+title: "Inverse Magnus effect on a rotating sphere: when and why"
+journal: Journal of Fluid Mechanics
+volume: 754
+year: 2014
+pages: R2
+doi: 10.1017/jfm.2014.428
+open: false
+note: Measurements of the force on a spinning sphere near the drag crisis. At some Reynolds numbers and low spin the side force is reversed, because the boundary layer turns turbulent on the side that moves against the flow first; the paper gives the condition for this. Volume B1 Chapter 1 cites it for the reverse Magnus force.

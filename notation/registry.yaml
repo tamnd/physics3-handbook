@@ -851,6 +851,8 @@ symbols:
     meaning: the coefficient of the sine term
     volume: M2
     local:
+      - scope: B1/01-kicks-and-throws
+        meaning: the spin parameter
       - scope: M2/07-travelling-waves
         meaning: the area that a wave crosses
       - scope: F3/03-integrals
@@ -1646,3 +1648,23 @@ symbols:
     macro: '\dot{m}'
     meaning: the mass per unit time through a cut of a pipe
     volume: F3
+  # B1 Physics of Everyday Things, chapter 1
+  - latex: 'C_\mathrm{D}'
+    meaning: the drag coefficient
+    concept: drag-force
+    volume: B1
+  - latex: 'L_\mathrm{D}'
+    meaning: the drag length
+    concept: drag-length
+    volume: B1
+  - latex: '\mathrm{Re}'
+    meaning: the Reynolds number
+    volume: B1
+  - latex: 'C_\mathrm{L}'
+    meaning: the lift coefficient
+    concept: lift-coefficient
+    volume: B1
+  - latex: 'F_\mathrm{M}'
+    meaning: the Magnus force
+    concept: magnus-force
+    volume: B1
