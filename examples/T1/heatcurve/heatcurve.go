@@ -33,7 +33,7 @@ func State(e float64) (stage int, t, frac float64) {
 	return 4, 100, 1
 }
 
-// Ends steps the time by 1 s with a heater of power p in watts, and
+// Ends steps the time by 1 s with a heater of power p (W), and
 // returns the first whole second after the end of each stage.
 func Ends(p float64) [4]int {
 	var ends [4]int

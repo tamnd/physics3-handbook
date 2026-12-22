@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.89pt" height="171.51pt" viewBox="0 0 280.89 171.51">
 <!-- figure t1-04-cooling from figs/T1/t1-04-cooling.py, function cooling; fig:cal-cooling -->
-<metadata id="m3-figure">{"name": "t1-04-cooling", "source": "figs/T1/t1-04-cooling.py", "function": "cooling", "labels": ["fig:cal-cooling"], "sha256": "a85efb09cb1eec9c337fafb2f5c9ed54aba25124c95d3f8309ec517ee368b252", "alt": "A graph of the temperature of the water, from 18 to 38 degrees Celsius, against the time from 0 to 600 seconds. The water stays at 20 degrees until the block goes in at 60 seconds. It then rises fast to a highest reading of 33.2 degrees at about 120 seconds, and after that it falls slowly along a nearly straight line. A dashed line drawn back along this fall meets the moment of mixing at 34.0 degrees, close to the 34.1 degrees that the water would reach with no heat lost."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-cooling", "source": "figs/T1/t1-04-cooling.py", "function": "cooling", "labels": ["fig:cal-cooling"], "sha256": "0ebe4f507949651240933eb2248af870d821488b6e3259499b3774c51c959c9b", "alt": "A graph of the temperature of the water, from 18 to 38 degrees Celsius, against the time from 0 to 600 seconds. The water stays at 20 degrees until the block goes in at 60 seconds. It then rises fast to a highest reading of 33.2 degrees at about 120 seconds, and after that it falls slowly along a nearly straight line. A dashed line drawn back along this fall meets the moment of mixing at 34.0 degrees, close to the 34.1 degrees that the water would reach with no heat lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,16 +224,16 @@
 <use xlink:href="#glyph-1-2" x="40.405" y="10.003"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="72.283" y="62.008"/>
-<use xlink:href="#glyph-1-4" x="76.44" y="62.008"/>
-<use xlink:href="#glyph-1-5" x="80.598" y="62.008"/>
-<use xlink:href="#glyph-1-6" x="82.565" y="62.008"/>
+<use xlink:href="#glyph-1-4" x="73.583" y="73.06"/>
+<use xlink:href="#glyph-1-4" x="77.74" y="73.06"/>
+<use xlink:href="#glyph-1-5" x="81.898" y="73.06"/>
+<use xlink:href="#glyph-1-6" x="83.865" y="73.06"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="88.213" y="58.655"/>
+<use xlink:href="#glyph-3-0" x="89.512" y="69.707"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="90.795" y="62.008"/>
+<use xlink:href="#glyph-2-1" x="92.095" y="73.06"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="46.024" y="39.175"/>

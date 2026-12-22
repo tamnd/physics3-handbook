@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/solutions.md
-source_hash: "045dcebf"
+source_hash: "00f1d47e"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 1. $C_V = \tfrac32 \times 2{,}0 \times 8{,}314 = \qty{24.9}{J/K}$ và $C_p = \tfrac52 \times 2{,}0 \times 8{,}314 = \qty{41.6}{J/K}$.
 2. Ở thể tích không đổi, $Q = \tfrac52 \times 8{,}314 \times 20 = \qty{416}{J}$. Ở áp suất không đổi, $Q = \tfrac72 \times 8{,}314 \times 20 = \qty{582}{J}$. Phần chênh \qty{166}{J} bằng $nR\,\Delta T$, là công nâng pit-tông.
 3. $37{,}524 - 29{,}018 = \qty{8.506}{J/(mol.K)}$, cao hơn $R$ khoảng \qty{2.3}{\%}. Cacbon đioxit ở \qty{1}{atm} hơi lệch khỏi khí lí tưởng.
-4. Theo @eq:cal-adiabat-T với $\gamma = 5/3$, $T_2 = 300 \times 3^{2/3} = \qty{624}{K}$.
+4. Theo @eq:cal-adiabat-temp với $\gamma = 5/3$, $T_2 = 300 \times 3^{2/3} = \qty{624}{K}$.
 :::
 ::: answer chk:cal-latent-heat
 1. $Q = mL_\mathrm{f} = 0{,}50 \times \qty{334}{kJ/kg} = \qty{167}{kJ}$.
@@ -158,7 +158,7 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: solution exr:cal-fire-piston
-(a) Theo @eq:cal-adiabat-T, $T V^{\gamma - 1}$ không đổi. Vậy $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293{,}15 \times 12^{0{,}40} = \qty{792}{K}$, tức \qty{519}{°C}. (b) Nhiệt độ ấy cao hơn \qty{250}{°C} rất nhiều, nên bông bắt lửa, dù một ít nhiệt rò ra thành ống. (c) Với heli, $\gamma - 1 = 2/3$, và $T_2 = 293{,}15 \times 12^{2/3} = \qty{1537}{K}$. Ít cách tích năng lượng hơn chia nhau công, nên nhiệt độ tăng nhiều hơn.
+(a) Theo @eq:cal-adiabat-temp, $T V^{\gamma - 1}$ không đổi. Vậy $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293{,}15 \times 12^{0{,}40} = \qty{792}{K}$, tức \qty{519}{°C}. (b) Nhiệt độ ấy cao hơn \qty{250}{°C} rất nhiều, nên bông bắt lửa, dù một ít nhiệt rò ra thành ống. (c) Với heli, $\gamma - 1 = 2/3$, và $T_2 = 293{,}15 \times 12^{2/3} = \qty{1537}{K}$. Ít cách tích năng lượng hơn chia nhau công, nên nhiệt độ tăng nhiều hơn.
 :::
 
 ::: answer exr:cal-ice-cubes
@@ -237,7 +237,7 @@ func State(e float64) (stage int, t, frac float64) {
     return 4, 100, 1
 }
 
-// Ends steps the time by 1 s with a heater of power p in watts, and
+// Ends steps the time by 1 s with a heater of power p (W), and
 // returns the first whole second after the end of each stage.
 func Ends(p float64) [4]int {
     var ends [4]int

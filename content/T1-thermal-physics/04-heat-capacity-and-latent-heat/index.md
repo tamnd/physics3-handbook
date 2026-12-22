@@ -39,8 +39,8 @@ Try these questions first. If an answer is wrong, read @sec:hwk-first-law and @s
 
 ## Predict
 
-::: figure fig:cal-predict {fig=t1-04-predict width=0.7}
+Before you read on, look at @fig:cal-predict. A block of copper and a block of aluminium have the same mass and the same temperature. Each goes into the same amount of cold water. Which warms its water more, or do the two warm it alike? Guess the final temperature of each flask, and write down your guesses. @sec:cal-calorimetry gives the answer.
+
+::: figure fig:cal-predict {fig=t1-04-predict width=0.8}
 Two blocks of \qty{1}{kg} at \qty{100}{°C}, one of copper and one of aluminium, are each put into \qty{1}{kg} of water at \qty{20}{°C} in a closed flask.
 :::
-
-Before you read on, look at @fig:cal-predict. A block of copper and a block of aluminium have the same mass and the same temperature. Each goes into the same amount of cold water. Which warms its water more, or do the two warm it alike? Guess the final temperature of each flask, and write down your guesses. @sec:cal-calorimetry gives the answer.

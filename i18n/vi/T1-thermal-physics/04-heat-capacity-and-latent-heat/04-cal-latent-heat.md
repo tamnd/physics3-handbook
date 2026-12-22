@@ -1,7 +1,7 @@
 ---
 title: "Ẩn nhiệt"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/04-cal-latent-heat.md
-source_hash: "6ffc4e08"
+source_hash: "6c114faf"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ cho mỗi kilôgam, khoảng \qty{170}{kJ}. Phần này bằng \qty{7.5}{\%} c�
 Tính cho một mol, phần nội năng của sự sôi là $2087 \times 0{,}018 = \qty{37.6}{kJ}$. Con số này gấp mười hai lần $RT = \qty{3.1}{kJ/mol}$ ở \qty{100}{°C}. Mỗi phân tử cần gấp nhiều lần phần năng lượng nhiệt thông thường của nó mới thoát ra được.
 
 ::: example ex:cal-pond (Ao đóng băng)
-Trong đợt rét, ao rộng \qty{1000}{m^2} đóng một lớp băng dày \qty{10}{cm}, như ở @fig:cal-opening. Nước toả ra bao nhiêu nhiệt khi đông đặc? Ấm đun nước điện \qty{2}{kW} cần bao lâu để toả ra cùng nhiệt lượng ấy?
+Trong đợt rét, ao rộng \qty{1000}{m^2} đóng một lớp băng dày \qty{10}{cm}, như ở @fig:cal-opening. Tìm nhiệt lượng nước toả ra khi đông đặc, và thời gian một ấm điện \qty{2}{kW} cần để toả ra cùng nhiệt lượng ấy.
 
 *Giải.* Lớp băng có thể tích $\qty{1000}{m^2} \times \qty{0.10}{m} = \qty{100}{m^3}$ và khối lượng $m = 917 \times 100 = \qty{91700}{kg}$. Theo @eq:cal-latent,
 $$ Q = mL_\mathrm{f} = \qty{91700}{kg} \times \qty{334}{kJ/kg} = \qty{3.06e10}{J} = \qty{30.6}{GJ} . $$

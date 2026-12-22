@@ -1,7 +1,7 @@
 ---
 title: Nhiệt dung và ẩn nhiệt
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/index.md
-source_hash: "06708440"
+source_hash: "4b26729e"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,8 +43,8 @@ Hãy thử các câu sau trước. Nếu trả lời sai, hãy đọc lại @sec
 
 ## Dự đoán
 
-::: figure fig:cal-predict {fig=t1-04-predict width=0.7}
+Trước khi đọc tiếp, hãy xem @fig:cal-predict. Khối đồng và khối nhôm có cùng khối lượng và cùng nhiệt độ. Mỗi khối được thả vào cùng một lượng nước lạnh. Khối nào làm nước ấm lên nhiều hơn, hay cả hai như nhau? Hãy đoán nhiệt độ cuối của mỗi bình và ghi lại. @sec:cal-calorimetry sẽ cho câu trả lời.
+
+::: figure fig:cal-predict {fig=t1-04-predict width=0.8}
 Hai khối \qty{1}{kg} ở \qty{100}{°C}, một bằng đồng và một bằng nhôm, được thả vào hai bình kín, mỗi bình chứa \qty{1}{kg} nước ở \qty{20}{°C}.
 :::
-
-Trước khi đọc tiếp, hãy xem @fig:cal-predict. Khối đồng và khối nhôm có cùng khối lượng và cùng nhiệt độ. Mỗi khối được thả vào cùng một lượng nước lạnh. Khối nào làm nước ấm lên nhiều hơn, hay cả hai như nhau? Hãy đoán nhiệt độ cuối của mỗi bình và ghi lại. @sec:cal-calorimetry sẽ cho câu trả lời.

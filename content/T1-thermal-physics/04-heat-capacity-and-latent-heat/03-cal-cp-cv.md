@@ -68,7 +68,7 @@ $$ C_V\,\mathrm{d}T = -\frac{nRT}{V}\,\mathrm{d}V . $$
 Divide by $C_V T$. By @eq:cal-cp-cv and @eq:cal-gamma, $nR/C_V = (C_p - C_V)/C_V = \gamma - 1$, so
 $$ \frac{\mathrm{d}T}{T} = -(\gamma - 1)\,\frac{\mathrm{d}V}{V} . $$
 This is a separable differential equation (math3:N1). Integrate each side from state 1 to state 2. Each gives a logarithm, $\ln(T_2/T_1) = -(\gamma - 1)\ln(V_2/V_1)$. So for any two states on an adiabat
-$$ T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} . $$ {#eq:cal-adiabat-T}
+$$ T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} . $$ {#eq:cal-adiabat-temp}
 Put $T = pV/(nR)$ into each side, and multiply by $nR$. Then $p_1 V_1^\gamma = p_2 V_2^\gamma$, which is @eq:hwk-adiabat.
 :::
 
@@ -81,9 +81,9 @@ An isotherm (grey) and an adiabat (coloured) of air, with $\gamma = 1.40$, throu
 :::
 
 ::: example ex:cal-pump (The bicycle pump once more)
-Take the pump of @ex:hwk-pump. It holds air at \qty{20}{°C}, and you push its handle fast, to half the volume, with the outlet closed. Find the final temperature from @eq:cal-adiabat-T.
+Take the pump of @ex:hwk-pump. It holds air at \qty{20}{°C}, and you push its handle fast, to half the volume, with the outlet closed. Find the final temperature from @eq:cal-adiabat-temp.
 
-*Solve.* In @eq:cal-adiabat-T, $\gamma - 1 = 0.4$ for air. So
+*Solve.* In @eq:cal-adiabat-temp, $\gamma - 1 = 0.4$ for air. So
 $$ T_2 = T_1 \left(\frac{V_1}{V_2}\right)^{0.4} = \qty{293.15}{K} \times 2^{0.4} = \qty{386.8}{K} , $$
 which is \qty{113.7}{°C}.
 

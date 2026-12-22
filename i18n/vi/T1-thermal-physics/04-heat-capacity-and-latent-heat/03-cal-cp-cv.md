@@ -1,7 +1,7 @@
 ---
 title: Hai nhiệt dung của chất khí
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/03-cal-cp-cv.md
-source_hash: "6443c30d"
+source_hash: "8546d36f"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ $$ C_V\,\mathrm{d}T = -\frac{nRT}{V}\,\mathrm{d}V . $$
 Chia cho $C_V T$. Theo @eq:cal-cp-cv và @eq:cal-gamma, $nR/C_V = (C_p - C_V)/C_V = \gamma - 1$, nên
 $$ \frac{\mathrm{d}T}{T} = -(\gamma - 1)\,\frac{\mathrm{d}V}{V} . $$
 Đây là một phương trình vi phân tách biến (math3:N1). Lấy tích phân mỗi vế từ trạng thái 1 đến trạng thái 2. Mỗi vế cho một hàm lôgarit, $\ln(T_2/T_1) = -(\gamma - 1)\ln(V_2/V_1)$. Vậy với hai trạng thái bất kì trên một đường đoạn nhiệt
-$$ T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} . $$ {#eq:cal-adiabat-T}
+$$ T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1} . $$ {#eq:cal-adiabat-temp}
 Thay $T = pV/(nR)$ vào mỗi vế rồi nhân với $nR$. Ta được $p_1 V_1^\gamma = p_2 V_2^\gamma$, chính là @eq:hwk-adiabat.
 :::
 
@@ -85,9 +85,9 @@ Một đường đẳng nhiệt (màu xám) và một đường đoạn nhiệt 
 :::
 
 ::: example ex:cal-pump (Lại là chiếc bơm xe đạp)
-Lấy chiếc bơm của @ex:hwk-pump. Nó chứa không khí ở \qty{20}{°C}, và bạn đẩy cán bơm thật nhanh tới nửa thể tích, với đầu ra bị bịt kín. Tìm nhiệt độ cuối từ @eq:cal-adiabat-T.
+Lấy chiếc bơm của @ex:hwk-pump. Nó chứa không khí ở \qty{20}{°C}, và bạn đẩy cán bơm thật nhanh tới nửa thể tích, với đầu ra bị bịt kín. Tìm nhiệt độ cuối từ @eq:cal-adiabat-temp.
 
-*Giải.* Trong @eq:cal-adiabat-T, $\gamma - 1 = 0{,}4$ với không khí. Do đó
+*Giải.* Trong @eq:cal-adiabat-temp, $\gamma - 1 = 0{,}4$ với không khí. Do đó
 $$ T_2 = T_1 \left(\frac{V_1}{V_2}\right)^{0.4} = \qty{293.15}{K} \times 2^{0.4} = \qty{386.8}{K} , $$
 tức \qty{113.7}{°C}.
 

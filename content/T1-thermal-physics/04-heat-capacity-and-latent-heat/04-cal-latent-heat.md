@@ -56,7 +56,7 @@ for each kilogram, about \qty{170}{kJ}. That is \qty{7.5}{\%} of $L_\mathrm{v}$.
 For one mole the internal energy of boiling is $2087 \times 0.018 = \qty{37.6}{kJ}$. That is twelve times $RT = \qty{3.1}{kJ/mol}$ at \qty{100}{°C}. Each molecule needs many times its usual share of thermal energy to break free.
 
 ::: example ex:cal-pond (Freezing a pond)
-A pond of \qty{1000}{m^2} freezes over in a cold spell, with ice \qty{10}{cm} thick, as in @fig:cal-opening. How much heat does the water give out as it freezes? How long would a kettle of \qty{2}{kW} take to give out the same heat?
+A pond of \qty{1000}{m^2} freezes over in a cold spell, with ice \qty{10}{cm} thick, as in @fig:cal-opening. Find the heat that the water gives out as it freezes, and the time that a kettle of \qty{2}{kW} would take to give out the same heat.
 
 *Solve.* The ice has the volume $\qty{1000}{m^2} \times \qty{0.10}{m} = \qty{100}{m^3}$, and the mass $m = 917 \times 100 = \qty{91700}{kg}$. By @eq:cal-latent,
 $$ Q = mL_\mathrm{f} = \qty{91700}{kg} \times \qty{334}{kJ/kg} = \qty{3.06e10}{J} = \qty{30.6}{GJ} . $$

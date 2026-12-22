@@ -30,7 +30,7 @@ title: Solutions
 1. $C_V = \tfrac32 \times 2.0 \times 8.314 = \qty{24.9}{J/K}$ and $C_p = \tfrac52 \times 2.0 \times 8.314 = \qty{41.6}{J/K}$.
 2. At a fixed volume, $Q = \tfrac52 \times 8.314 \times 20 = \qty{416}{J}$. At a fixed pressure, $Q = \tfrac72 \times 8.314 \times 20 = \qty{582}{J}$. The difference, \qty{166}{J}, is $nR\,\Delta T$, the work on the piston.
 3. $37.524 - 29.018 = \qty{8.506}{J/(mol.K)}$, which is \qty{2.3}{\%} above $R$. Carbon dioxide at \qty{1}{atm} is a little away from an ideal gas.
-4. By @eq:cal-adiabat-T with $\gamma = 5/3$, $T_2 = 300 \times 3^{2/3} = \qty{624}{K}$.
+4. By @eq:cal-adiabat-temp with $\gamma = 5/3$, $T_2 = 300 \times 3^{2/3} = \qty{624}{K}$.
 :::
 ::: answer chk:cal-latent-heat
 1. $Q = mL_\mathrm{f} = 0.50 \times \qty{334}{kJ/kg} = \qty{167}{kJ}$.
@@ -154,7 +154,7 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-fire-piston
-(a) By @eq:cal-adiabat-T, $T V^{\gamma - 1}$ is fixed. So $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293.15 \times 12^{0.40} = \qty{792}{K}$, which is \qty{519}{°C}. (b) That is far above \qty{250}{°C}, so the cotton catches fire, even though some heat leaks to the walls. (c) For helium $\gamma - 1 = 2/3$, and $T_2 = 293.15 \times 12^{2/3} = \qty{1537}{K}$. Few atoms share the work, so the temperature rises more.
+(a) By @eq:cal-adiabat-temp, $T V^{\gamma - 1}$ is fixed. So $T_2 = T_1 (V_1/V_2)^{\gamma - 1} = 293.15 \times 12^{0.40} = \qty{792}{K}$, which is \qty{519}{°C}. (b) That is far above \qty{250}{°C}, so the cotton catches fire, even though some heat leaks to the walls. (c) For helium $\gamma - 1 = 2/3$, and $T_2 = 293.15 \times 12^{2/3} = \qty{1537}{K}$. Few atoms share the work, so the temperature rises more.
 :::
 
 ::: answer exr:cal-ice-cubes
@@ -233,7 +233,7 @@ func State(e float64) (stage int, t, frac float64) {
     return 4, 100, 1
 }
 
-// Ends steps the time by 1 s with a heater of power p in watts, and
+// Ends steps the time by 1 s with a heater of power p (W), and
 // returns the first whole second after the end of each stage.
 func Ends(p float64) [4]int {
     var ends [4]int

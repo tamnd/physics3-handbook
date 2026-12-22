@@ -1,6 +1,6 @@
 /* T1, chapter 4, fig:cal-adiabat. An isotherm (dashed) and an adiabat (accent) through the state 100 kPa, 1.0 L and
    20 °C. The isotherm is p V = 100 J; the adiabat is p V^gamma fixed (eq:hwk-adiabat), and along it T V^(gamma - 1)
-   is fixed (eq:cal-adiabat-T). The volume V moves the second state along both curves. At the start values (air,
+   is fixed (eq:cal-adiabat-temp). The volume V moves the second state along both curves. At the start values (air,
    gamma = 1.40, V = 0.5 L) the pressures are 200 and 263.9 kPa, as in the still program figs/T1/t1-04-adiabat.py,
    which draws the same curves on a pressure axis that ends at 300 kPa. */
 phbFigure("cal-adiabat", (function () {

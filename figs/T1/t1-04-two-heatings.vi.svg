@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.49pt" height="176.46pt" viewBox="0 0 331.49 176.46">
 <!-- figure t1-04-two-heatings from figs/T1/t1-04-two-heatings.py, function two_heatings; fig:cal-two-heatings -->
-<metadata id="m3-figure">{"name": "t1-04-two-heatings", "source": "figs/T1/t1-04-two-heatings.py", "function": "two_heatings", "labels": ["fig:cal-two-heatings"], "sha256": "d10e536cb4f330effba079efe90264215d6c7d5bcb335b1db25a1f7098ffde4e", "sidecar": "a1303a010c8be14489d85eab421bc431fbc5406f2dd502730722cb6fcf582b8d", "alt": "A sketch in two panels. Each shows a gas in a cylinder on a hot plate, with an arrow labelled Q going up into the gas. (a) Two pins lock the piston, so the volume stays fixed. The label reads Q equals C V delta T, and W equals 0. (b) The piston is free and carries a weight. It has risen from its old place, shown dashed, and the gas has done the work W prime equals p delta V. The label reads Q equals C p delta T."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-two-heatings", "source": "figs/T1/t1-04-two-heatings.py", "function": "two_heatings", "labels": ["fig:cal-two-heatings"], "sha256": "435326a0c3d56bccdd21f06043a90245219881ffc7e4d03ec40a0849408a194d", "sidecar": "a1303a010c8be14489d85eab421bc431fbc5406f2dd502730722cb6fcf582b8d", "alt": "A sketch in two panels. Each shows a gas in a cylinder on a hot plate, with an arrow labelled Q going up into the gas. (a) Two pins lock the piston, so the volume stays fixed. The label reads Q equals C V delta T, and W equals 0. (b) The piston is free and carries a weight. It has risen from its old place, shown dashed, and the gas has done the work W prime equals p delta V. The label reads Q equals C p delta T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -205,21 +205,22 @@
 <path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, -0.997, -0.997, 0, 235.246, 120.587)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 238.37 -83.09 L 299.26 -83.09 " transform="matrix(0.997, 0, 0, -0.997, -32.746, 1.961)"/>
 <path fill="#979ca6" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 253.59 -55.19 L 284.03 -55.19 L 284.03 -34.9 L 253.59 -34.9 Z M 253.59 -55.19 " transform="matrix(0.997, 0, 0, -0.997, -32.746, 1.961)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 284.03 -45.04 L 305.32 -45.04 " transform="matrix(0.997, 0, 0, -0.997, -32.746, 1.961)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 314.45 -83.09 L 314.45 -68.18 " transform="matrix(0.997, 0, 0, -0.997, -32.746, 1.961)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0, -0.997, -0.997, 0, 280.746, 71.79)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="239.111" y="117.151"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="256.83" y="48.74"/>
-<use xlink:href="#glyph-1-17" x="261.326" y="48.74"/>
-<use xlink:href="#glyph-1-18" x="266.073" y="48.74"/>
+<use xlink:href="#glyph-1-16" x="277.037" y="48.74"/>
+<use xlink:href="#glyph-1-17" x="281.533" y="48.74"/>
+<use xlink:href="#glyph-1-18" x="286.279" y="48.74"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-11" x="272.393" y="48.74"/>
-<use xlink:href="#glyph-1-19" x="277.238" y="48.74"/>
-<use xlink:href="#glyph-1-11" x="281.323" y="48.74"/>
-<use xlink:href="#glyph-1-12" x="286.168" y="48.74"/>
+<use xlink:href="#glyph-1-11" x="292.599" y="48.74"/>
+<use xlink:href="#glyph-1-19" x="297.444" y="48.74"/>
+<use xlink:href="#glyph-1-11" x="301.529" y="48.74"/>
+<use xlink:href="#glyph-1-12" x="306.374" y="48.74"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="287.153" y="78.104"/>

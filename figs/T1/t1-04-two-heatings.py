@@ -42,7 +42,8 @@ def two_heatings(a, b):
     b.path([(X0, 1.4), (X1, 1.4)], color="ink", width=style.CTRL, dash="dashed")
     b.polygon([(1.2, 1.95), (1.8, 1.95), (1.8, 2.35), (1.2, 2.35)], fill=tint("muted", 0.3), color="ink",
               width=style.VECTOR)
-    b.text((1.85, 2.15), "weight", pos="right", size="footnotesize")
+    b.path([(1.8, 2.15), (X1 + 0.12, 2.15)], color="ink", width=style.CTRL)
+    b.text((X1 + 0.15, 2.15), "weight", pos="right", size="footnotesize")
     b.arrow((X1 + 0.3, 1.4), (X1 + 0.3, 1.75), color="ink", width=style.VECTOR)
     b.label((X1 + 0.35, 1.57), r"W' = p\,\Delta V", pos="right", size="footnotesize")
     b.label((1.5, 2.75), r"Q = C_p\,\Delta T", pos="above", size="footnotesize")

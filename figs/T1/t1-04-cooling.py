@@ -58,7 +58,7 @@ def cooling(c):
     c.segment(f(T0, LINE(T0)), f(560, LINE(560)), color="ink", width=style.VECTOR, dash="dashed")
     f.point(PEAK_T, PEAK, color="ink", r=1.8)
     f.point(T0, LINE(T0), color="ink", r=1.8)
-    c.label(f(PEAK_T, PEAK) + (0.08, -0.05), f"{PEAK:.1f}\\,^\\circ\\mathrm{{C}}", pos="below right",
+    c.label(f(PEAK_T, PEAK) + (0.1, -0.22), f"{PEAK:.1f}\\,^\\circ\\mathrm{{C}}", pos="below right",
             size="footnotesize")
     c.label(f(T0, LINE(T0)) + (0.06, 0.02), f"{LINE(T0):.1f}\\,^\\circ\\mathrm{{C}}", pos="above right",
             size="footnotesize")

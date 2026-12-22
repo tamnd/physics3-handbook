@@ -1,6 +1,6 @@
 # T1, chapter 4, fig:cal-adiabat. An isotherm and an adiabat through 100 kPa, 1.0 L and 20 °C. At the volume V the
 # isotherm gives 100/V kPa and the adiabat 100/V^gamma kPa (eq:hwk-adiabat); the temperature on the adiabat is
-# 293.15 K times (1/V)^(gamma - 1) (eq:cal-adiabat-T). At the start values, air (gamma = 1.40) at 0.5 L, the
+# 293.15 K times (1/V)^(gamma - 1) (eq:cal-adiabat-temp). At the start values, air (gamma = 1.40) at 0.5 L, the
 # pressures are 200 and 263.9 kPa and the air is hotter by the factor 2^0.4 = 1.320, as in the still picture
 # figs/T1/t1-04-adiabat.py and ex:cal-pump. gamma = 5/3 is helium; gamma = 1 lays the adiabat on the isotherm.
 inputs:
