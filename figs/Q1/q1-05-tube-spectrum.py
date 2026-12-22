@@ -49,4 +49,4 @@ def tube_spectrum(c):
     c.label(g(KA, spectrum(KA, 35, 0.62, 0.14)), r"\mathrm{K}\alpha", pos="right")
     c.label(g(KB, spectrum(KB, 35, 0.62, 0.14)), r"\mathrm{K}\beta", pos="above right")
     c.segment(g(EDGE, 0), g(EDGE, 1.45), color="ink", width=style.CTRL, dash="dotted")
-    c.text(g(EDGE, 1.45), "K edge", pos="above")
+    c.text(g(EDGE, 1.45), "K edge", pos="above left")

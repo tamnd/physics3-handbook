@@ -42,8 +42,8 @@ def tangent(k: int, axis: int, value: float, length: float, shift: tuple[float, 
 def bremsstrahlung(c):
     c.path(PATH, color="ink", width=style.CURVE)
     c.point((0, 0), color="accent", r=3.0)
-    c.label((0, 0), r"+Ze", pos="below left", gap=4, color="accent")
-    c.text((0, 0), "nucleus", pos="below right", gap=6)
+    c.label((0, 0), r"+Ze", pos="left", gap=5, color="accent")
+    c.text((0, 0), "nucleus", pos="below", gap=7)
     for x in (-3.0, -1.9):
         c.arrow(*tangent(0, 0, x, 0.8, (0.0, 0.3)), width=style.VECTOR)
     for y in (-1.1, -1.9):

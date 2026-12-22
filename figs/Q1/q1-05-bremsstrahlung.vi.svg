@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.34pt" height="168.2pt" viewBox="0 0 237.34 168.2">
 <!-- figure q1-05-bremsstrahlung from figs/Q1/q1-05-bremsstrahlung.py, function bremsstrahlung; fig:xry-bremsstrahlung -->
-<metadata id="m3-figure">{"name": "q1-05-bremsstrahlung", "source": "figs/Q1/q1-05-bremsstrahlung.py", "function": "bremsstrahlung", "labels": ["fig:xry-bremsstrahlung"], "sha256": "ae80a37cd1256aadf567506f65ffea4a0c263214d0e0a113642097c13bc1ccc3", "sidecar": "6eb5dcbff0c15e2159d360eeb2cdd6a2b2461b616c0f5b74ce8473035608ebd6", "alt": "A scheme of a dot labelled nucleus plus Ze near the centre. A path labelled electron comes in from the left along a straight line above the nucleus, bends down around it, and leaves to the lower right more slowly, shown by shorter arrows. From the bend a wavy arrow labelled photon h nu goes up to the right."}</metadata>
+<metadata id="m3-figure">{"name": "q1-05-bremsstrahlung", "source": "figs/Q1/q1-05-bremsstrahlung.py", "function": "bremsstrahlung", "labels": ["fig:xry-bremsstrahlung"], "sha256": "1c75c820f79b959e710eb50a0e8f723a02d64fbb34ba30aa5ebeaff446e961cf", "sidecar": "6eb5dcbff0c15e2159d360eeb2cdd6a2b2461b616c0f5b74ce8473035608ebd6", "alt": "A scheme of a dot labelled nucleus plus Ze near the centre. A path labelled electron comes in from the left along a straight line above the nucleus, bends down around it, and leaves to the lower right more slowly, shown by shorter arrows. From the bend a wavy arrow labelled photon h nu goes up to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -78,22 +78,22 @@
 <path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.916, -0.39, -0.39, -0.916, 187.418, 9.46)"/>
 <path fill="#a1381b" d="M 123.71 71.84 C 123.71 70.2 122.38 68.86 120.74 68.86 C 119.1 68.86 117.77 70.2 117.77 71.84 C 117.77 73.48 119.1 74.81 120.74 74.81 C 122.38 74.81 123.71 73.48 123.71 71.84 Z M 123.71 71.84 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="101.082" y="82.218"/>
-<use xlink:href="#glyph-0-1" x="106.865" y="82.218"/>
+<use xlink:href="#glyph-0-0" x="98.938" y="74.699"/>
+<use xlink:href="#glyph-0-1" x="104.721" y="74.699"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="112.862" y="82.218"/>
+<use xlink:href="#glyph-0-2" x="110.718" y="74.699"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="126.658" y="83.957"/>
-<use xlink:href="#glyph-1-1" x="131.459" y="83.957"/>
-<use xlink:href="#glyph-1-2" x="135.537" y="83.957"/>
+<use xlink:href="#glyph-1-0" x="104.499" y="86.694"/>
+<use xlink:href="#glyph-1-1" x="109.3" y="86.694"/>
+<use xlink:href="#glyph-1-2" x="113.378" y="86.694"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="140.588" y="83.957"/>
-<use xlink:href="#glyph-1-0" x="145.425" y="83.957"/>
-<use xlink:href="#glyph-1-4" x="150.226" y="83.957"/>
-<use xlink:href="#glyph-1-3" x="154.304" y="83.957"/>
+<use xlink:href="#glyph-1-3" x="118.429" y="86.694"/>
+<use xlink:href="#glyph-1-0" x="123.266" y="86.694"/>
+<use xlink:href="#glyph-1-4" x="128.067" y="86.694"/>
+<use xlink:href="#glyph-1-3" x="132.145" y="86.694"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="8.024" y="47.507"/>

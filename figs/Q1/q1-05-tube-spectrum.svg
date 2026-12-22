@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="166.44pt" viewBox="0 0 376.04 166.44">
 <!-- figure q1-05-tube-spectrum from figs/Q1/q1-05-tube-spectrum.py, function tube_spectrum; fig:xry-tube-spectrum -->
-<metadata id="m3-figure">{"name": "q1-05-tube-spectrum", "source": "figs/Q1/q1-05-tube-spectrum.py", "function": "tube_spectrum", "labels": ["fig:xry-tube-spectrum"], "sha256": "f47356c2b8f517d6d950229e2ee12ef23ba7b982cdcac65b3f3840100dc65185", "alt": "A plot of the intensity in arbitrary units, from 0 to 1.6, against the wavelength from 20 to 140 picometres, with three curves labelled 15 kV, 25 kV and 35 kV. Each curve is zero up to its own shortest wavelength, at 82.7, 49.6 and 35.4 picometres, then rises to a broad peak and falls slowly to the right. The 35 kV curve is the highest and the 15 kV curve the lowest. The 25 kV and 35 kV curves have two narrow spikes at the same places, labelled K beta at 63.2 picometres and K alpha at 71.1 picometres; the spikes of the 35 kV curve are taller. The 15 kV curve has no spikes. A dotted vertical line at 62.0 picometres is labelled K edge."}</metadata>
+<metadata id="m3-figure">{"name": "q1-05-tube-spectrum", "source": "figs/Q1/q1-05-tube-spectrum.py", "function": "tube_spectrum", "labels": ["fig:xry-tube-spectrum"], "sha256": "6b8845abbf20b6dbfc52f4150692d63659019f002a1865679657ef58fd9dab17", "alt": "A plot of the intensity in arbitrary units, from 0 to 1.6, against the wavelength from 20 to 140 picometres, with three curves labelled 15 kV, 25 kV and 35 kV. Each curve is zero up to its own shortest wavelength, at 82.7, 49.6 and 35.4 picometres, then rises to a broad peak and falls slowly to the right. The 35 kV curve is the highest and the 15 kV curve the lowest. The 25 kV and 35 kV curves have two narrow spikes at the same places, labelled K beta at 63.2 picometres and K alpha at 71.1 picometres; the spikes of the 35 kV curve are taller. The 15 kV curve has no spikes. A dotted vertical line at 62.0 picometres is labelled K edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -289,14 +289,14 @@
 <use xlink:href="#glyph-1-10" x="138.878" y="57.942"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="114.211" y="25.482"/>
+<use xlink:href="#glyph-2-12" x="98.513" y="26.132"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="122.137" y="25.482"/>
+<use xlink:href="#glyph-2-13" x="106.439" y="26.132"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="126.194" y="25.482"/>
-<use xlink:href="#glyph-2-15" x="130.716" y="25.482"/>
-<use xlink:href="#glyph-2-13" x="135.184" y="25.482"/>
+<use xlink:href="#glyph-2-14" x="110.496" y="26.132"/>
+<use xlink:href="#glyph-2-15" x="115.018" y="26.132"/>
+<use xlink:href="#glyph-2-13" x="119.486" y="26.132"/>
 </g>
 </svg>
