@@ -12,7 +12,7 @@ from _s14_10a import BOOK_FG, BOOK_H, BOOK_L, BOOK_PAR, BOOK_PERP, board, book_o
 from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
-K = 0.012                     # (a): units of the drawing for each newton
+K = 0.011                     # (a): units of the drawing for each newton
 K2 = 0.03                     # (b)
 
 ALT = ("Two panels. (a) A book lies at rest on a board that rises to the right and rests on a block. Three arrows "
@@ -26,8 +26,8 @@ ALT = ("Two panels. (a) A book lies at rest on a board that rises to the right a
 @figure("s14-10-rest-fbd", size=(5.3, 2.2), panels=2, ratios=(1.3, 1.0), alt=ALT)
 def rest_fbd(a, b):
     a.caption = "the book on the board"
-    s = board(a, -0.5, BOOK_L, BOOK_H, ground=(0.15, 0.2))
-    bk = book_on(a, s, 0.3 * BOOK_L)
+    s = board(a, -0.5, BOOK_L, BOOK_H, ground=(0.15, 0.2), prop_at=0.05)
+    bk = book_on(a, s, 0.27 * BOOK_L)
     tw, tn, tf = slope_forces(a, bk, s, K, BOOK_FG, BOOK_PERP, BOOK_PAR, gap=0.015)
     a.text(tuple(bk.center + (0.0, -0.55 * K * BOOK_FG)), "weight", pos="right", gap=3, color="series1")
     a.text(tuple(tn), "normal force of the board", pos="left", gap=3, color="series3")

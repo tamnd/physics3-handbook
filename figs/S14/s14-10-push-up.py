@@ -29,7 +29,7 @@ def push_up(a, b, c):
     a.caption = "the crate on the ramp"
     s = ramp(a, -0.55, S * CR_L, S * CR_H, ground=(0.15, 0.15))
     bx = ph.block_on(a, s, 0.55 * S * CR_L, w=0.24, h=0.2)
-    hand_along(a, bx.side("left"), s, size=0.45)
+    hand_along(a, bx.side("left") + 0.06 * s.n - 0.005 * s.u, s, size=0.3)
 
     b.caption = "the forces on the crate"
     p = np.array([0.0, 0.0])
@@ -54,4 +54,6 @@ def push_up(a, b, c):
     c.arrow((x2, y1 - 0.06), (x2 - K * CR_FK, y1 - 0.06), color="series2", width=ph.FORCE)
     c.label(((x1 + x2) / 2, y1), r"F_\parallel", pos="above", gap=3, color="series1")
     c.label(((x2 + x2 - K * CR_FK) / 2, y1 - 0.06), r"F_{f,k}", pos="below", gap=3, color="series2")
+    c.helper((0.0, y0), (0.0, y1 - 0.06))
+    c.helper((x1, y0), (x1, y1))
     c.text((x1 / 2, y0 + 0.2), "up the slope", pos="center", color="muted")

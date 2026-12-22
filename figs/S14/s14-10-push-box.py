@@ -33,10 +33,10 @@ def push_box(a, b, c):
         ph.ground(p, -0.75, 0.75, 0.0)
         ph.block(p, BOX, W, H)
         left = BOX[0] - W / 2
-        hand(p, (left - 0.1, 0.24), turn="right", size=0.8)
+        hand(p, (left - 0.005, 0.27), turn="right", size=0.5)
         if p is c:
             for y in (0.06, 0.12):              # behind the hand, which moves with the box
-                p.path([(left - 0.62, y), (left - 0.4, y)], color="muted", width=style.CTRL)
+                p.path([(left - 0.45, y), (left - 0.23, y)], color="muted", width=style.CTRL)
         tp = ph.force(p, FBD, (K * push, 0.0), kind="push")
         tf = ph.force(p, FBD, (-K * fric, 0.0), kind="friction")
         p.point(FBD, r=1.8)

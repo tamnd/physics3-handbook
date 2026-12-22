@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.43pt" height="104.29pt" viewBox="0 0 357.43 104.29">
 <!-- figure s14-10-slope-tilts from figs/S14/s14-10-slope-tilts.py, function slope_tilts; fig:frc-slope-tilts -->
-<metadata id="m3-figure">{"name": "s14-10-slope-tilts", "source": "figs/S14/s14-10-slope-tilts.py", "function": "slope_tilts", "labels": ["fig:frc-slope-tilts"], "sha256": "11cc5006148c82a44e9b60c45cbc0a3f71069fc782847fc39d269e0b508b6acd", "alt": "Three panels. In each, a block lies on a slope that rises to the right, and the slopes have the same length. From the middle of the block an arrow points straight down, marked F g, and two thinner arrows show its parts: one down the slope, marked F parallel, and one into the slope, marked F perp. (a) A gentle slope: the part down the slope is short, and the part into the slope is almost as long as the weight. (b) A steeper slope: the two parts are closer in length. (c) A slope that is almost a wall: the part down the slope is almost as long as the weight, and the part into the slope is short."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-slope-tilts", "source": "figs/S14/s14-10-slope-tilts.py", "function": "slope_tilts", "labels": ["fig:frc-slope-tilts"], "sha256": "dccdf0460f480f97e94680818e069dcd16d0f80978bdd147d521187ddf2e3ea2", "alt": "Three panels. In each, a block lies on a slope that rises to the right, and the slopes have the same length. From the middle of the block an arrow points straight down, marked F g, and two thinner arrows show its parts: one down the slope, marked F parallel, and one into the slope, marked F perp. (a) A gentle slope: the part down the slope is short, and the part into the slope is almost as long as the weight. (b) A steeper slope: the two parts are closer in length. (c) A slope that is almost a wall: the part down the slope is almost as long as the weight, and the part into the slope is short."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -244,10 +244,10 @@
 <use xlink:href="#glyph-1-1" x="348.252" y="24.587"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="314.634" y="48.982"/>
+<use xlink:href="#glyph-0-0" x="331.835" y="48.982"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="318.775" y="50.853"/>
+<use xlink:href="#glyph-1-2" x="335.976" y="50.853"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="289.766" y="96.189"/>

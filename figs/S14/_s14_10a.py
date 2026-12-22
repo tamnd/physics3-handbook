@@ -130,16 +130,16 @@ def slope(foot, L, h):
     return ph.Slope(np.asarray(foot, float), math.degrees(math.atan2(h, math.sqrt(L * L - h * h))), L, 1)
 
 
-def board(c, x0, L, h, thick=0.035, prop=True, ground=(0.15, 0.15)):
+def board(c, x0, L, h, thick=0.035, prop=True, ground=(0.15, 0.15), prop_at=0.1):
     """A thin board of length L whose lower end rests on the floor at x0 and whose top surface rises by about h,
-    held up near its top by a block (prop=True). The floor runs from ground[0] before x0 to ground[1] past the
-    board. Gives back the Slope of its top surface."""
+    held up by a block (prop=True) whose middle is prop_at below its top, along the board. The floor runs from
+    ground[0] before x0 to ground[1] past the board. Gives back the Slope of its top surface."""
     s0 = slope((x0, 0.0), L, h)
     n, u = s0.n, s0.u
     a = np.array([x0, 0.0])
     pts = [a, a + L * u, a + L * u + thick * n, a + thick * n]
     c.path([tuple(p) for p in pts], color="ink", width=style.VECTOR, closed=True, fill="muted!35")
-    xt = (a + (L - 0.1) * u)[0]
+    xt = (a + (L - prop_at) * u)[0]
     k = u[1] / u[0]
     if prop:
         xl, xr = xt - 0.05, xt + 0.05

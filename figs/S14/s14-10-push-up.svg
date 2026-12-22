@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.21pt" height="123.83pt" viewBox="0 0 362.21 123.83">
 <!-- figure s14-10-push-up from figs/S14/s14-10-push-up.py, function push_up; fig:frc-push-up -->
-<metadata id="m3-figure">{"name": "s14-10-push-up", "source": "figs/S14/s14-10-push-up.py", "function": "push_up", "labels": ["fig:frc-push-up"], "sha256": "9c40ea406d5c9adeca489e9623506c73ee40c9e882ee45395e626d98a5c81c9a", "alt": "Three panels. (a) A hand pushes a crate up a ramp that rises to the right, along the surface of the ramp. (b) A dot with four arrows: the weight straight down; the normal force of the ramp, at right angles to the ramp; the push of the hand up the slope; and the friction of the ramp down the slope, shorter than the push. (c) The forces along the slope on one line, up the slope to the right. The push points to the right. Below it, F parallel and F f k point to the left, head to tail, and together they are as long as the push."}</metadata>
+<metadata id="m3-figure">{"name": "s14-10-push-up", "source": "figs/S14/s14-10-push-up.py", "function": "push_up", "labels": ["fig:frc-push-up"], "sha256": "410510c782b41ace63c2de386862f373dd82a4862cb54701372df552f39aa134", "alt": "Three panels. (a) A hand pushes a crate up a ramp that rises to the right, along the surface of the ramp. (b) A dot with four arrows: the weight straight down; the normal force of the ramp, at right angles to the ramp; the push of the hand up the slope; and the friction of the ramp down the slope, shorter than the push. (c) The forces along the slope on one line, up the slope to the right. The push points to the right. Below it, F parallel and F f k point to the left, head to tail, and together they are as long as the push."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -208,6 +208,8 @@
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.998, 0, 0, 0.998, 327.69, 65.692)"/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 325.25 -70.92 L 312.05 -70.92 " transform="matrix(0.998, 0, 0, -0.998, -2.112, 0.58)"/>
 <path fill="#b45309" stroke-width="0.889" stroke="#b45309" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.998, 0, 0, 0.998, 311.341, 71.349)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 308.87 -41.67 L 308.87 -70.92 " transform="matrix(0.998, 0, 0, -0.998, -2.112, 0.58)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 342.35 -41.67 L 342.35 -65.25 " transform="matrix(0.998, 0, 0, -0.998, -2.112, 0.58)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="320.2" y="37.453"/>
 </g>

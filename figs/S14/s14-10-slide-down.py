@@ -14,7 +14,7 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 S = 0.56                      # (a): units of the drawing for each metre of the chute
-K = 0.008                     # (a): units of the drawing for each newton
+K = 0.007                     # (a): units of the drawing for each newton
 K2 = 0.04                     # (b)
 
 ALT = ("Two panels. (a) A parcel slides down a chute that rises to the right; short lines behind its upper end "
@@ -25,7 +25,7 @@ ALT = ("Two panels. (a) A parcel slides down a chute that rises to the right; sh
        "the right from the same start to the end of F f k, the net force.")
 
 
-@figure("s14-10-slide-down", size=(5.3, 2.0), panels=2, ratios=(1.15, 1.0), alt=ALT)
+@figure("s14-10-slide-down", size=(5.3, 2.1), panels=2, ratios=(1.3, 0.9), alt=ALT)
 def slide_down(a, b):
     a.caption = "the parcel on the chute"
     s = ramp(a, -0.5, S * PAR_L, S * PAR_H, ground=(0.15, 0.2))
@@ -34,9 +34,9 @@ def slide_down(a, b):
         q = bx.at(bx.w / 2 + 0.03, y)
         a.path([tuple(q), tuple(q + 0.12 * bx.u)], color="muted", width=style.CTRL)
     tw, tn, tf = slope_forces(a, bx, s, K, PAR_FG, PAR_FN, PAR_FK, gap=0.012)
-    a.text(tuple(bx.center + (0.0, -0.6 * K * PAR_FG)), "weight", pos="right", gap=3, color="series1")
-    a.text(tuple(tn), "normal force of the chute", pos="left", gap=3, color="series3")
-    a.text(tuple(tf), "friction of the chute", pos="below right", gap=3, color="series2")
+    a.text(tuple(bx.center + (0.0, -K * PAR_FG)), "weight", pos="below", gap=3, color="series1")
+    a.text(tuple(tn), "normal force", pos="above left", gap=2, color="series3")
+    a.text(tuple(tf), "friction", pos="below right", gap=3, color="series2")
 
     b.caption = "along the slope"
     y0, y1 = 0.3, 0.0
@@ -52,4 +52,4 @@ def slide_down(a, b):
     b.label(tuple((q0 + q1) / 2), r"F_\text{net}", pos="below", gap=3)
     for x in (0.0, p2[0]):
         b.helper((x, y1), (x, y0 - 0.06))
-    b.text((K2 * PAR_DOWN / 2, y0 + 0.16), "down the slope", pos="center", color="muted")
+    b.text((K2 * PAR_DOWN / 2, y0 + 0.24), "down the slope", pos="center", color="muted")
