@@ -8,7 +8,7 @@ description: >-
   Một quả bóng lăn khỏi mép bàn, một chiếc xe buýt hãm phanh, một thang máy bắt đầu chuyển động, một giọt mưa rơi trong không khí. Cuốn sách này cho thấy vài định luật dự đoán từng chuyển động đó, và cách bạn kiểm tra từng dự đoán ở nhà với một chiếc điện thoại, một thước dây và một đồng hồ bấm giờ. Trong phần thứ nhất, bạn đo một khoảng thời gian và một độ dài cùng với độ bất định của chúng, mô tả một chuyển động bằng đồ thị vị trí - thời gian và đồ thị vận tốc - thời gian, dùng bốn phương trình của chuyển động có gia tốc không đổi, đo gia tốc rơi tự do bằng đồng hồ bấm giờ âm thanh của điện thoại, và dự đoán chỗ rơi của một quả bóng lăn khỏi mép bàn. Trong phần thứ hai, bạn gặp ba định luật Newton, vẽ giản đồ lực cho từng vật trong một bài toán, và dùng các định luật cho trọng lượng, số chỉ của cân trong thang máy, lực ma sát trên mặt phẳng nghiêng, lực cản lên một chiếc cốc giấy đang rơi, và độ giãn của một lò xo và của một sợi dây kim loại. Ở cuối sách, bạn giải các bài toán có hai vật vắt qua một ròng rọc và kiểm tra đáp án bằng một phép đo. Cuốn sách không dùng giải tích và không dùng lượng giác: các vectơ được cộng bằng hình vẽ theo tỉ lệ và bằng định lí Pythagoras.
 slug: motion-and-newtons-laws
 level: high
-budget: 364
+budget: 380
 prerequisites: [S8]
 math3: [S15]
 units: SI

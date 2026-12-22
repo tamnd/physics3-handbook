@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-05-variance-sum.py in Vietnamese.
+'(a)~rectangular': '(a)~chữ nhật'
+'(b)~normal': '(b)~chuẩn'
+'(c)~the sum': '(c)~tổng'
+'Three histograms of 10 000 simulated values each, over the same axis from -2 to 2 mm. (a) A flat histogram from about -0.52 to 0.52 mm, with a band of plus or minus 0.3 mm shaded. (b) A bell-shaped histogram with a band of plus or minus 0.4 mm shaded. (c) A wider bell-shaped histogram, the sum, with a band of plus or minus 0.500 mm shaded and two dashed lines at plus and minus 0.7 mm.': 'Ba biểu đồ tần số của 10 000 giá trị mô phỏng mỗi biểu đồ, trên cùng một trục từ -2 đến 2 mm. (a) Một biểu đồ phẳng từ khoảng -0,52 đến 0,52 mm, với một dải cộng trừ 0,3 mm được tô đậm. (b) Một biểu đồ hình chuông với một dải cộng trừ 0,4 mm được tô đậm. (c) Một biểu đồ hình chuông rộng hơn, của tổng, với một dải cộng trừ 0,500 mm được tô đậm và hai đường nét đứt tại cộng và trừ 0,7 mm.'

@@ -1,0 +1,13 @@
+key: boyle2021
+type: article
+authors: [Chandra Boyle, James Pantaleone]
+title: The added mass of a falling coffee filter
+journal: European Journal of Physics
+volume: 42
+number: 4
+year: 2021
+pages: "045005"
+doi: 10.1088/1361-6404/abf179
+url: https://arxiv.org/abs/2206.14902
+open: true
+note: Stacks of 1 to 5 nested paper coffee filters of 0.86 g each were dropped from about 2 m and tracked. One filter reaches a terminal speed of about 1.1 m/s. The fitted drag goes as the speed to the power 1.93 plus or minus 0.04, so the terminal speed grows close to the square root of the number of filters. The Reynolds number at terminal speed is about 10^4 times the square root of the number of filters. F1 Chapter 6 cites it for the terminal speed of falling paper cones and its square root law.
