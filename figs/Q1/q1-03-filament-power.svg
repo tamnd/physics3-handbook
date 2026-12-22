@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.26pt" height="166.47pt" viewBox="0 0 375.26 166.47">
 <!-- figure q1-03-filament-power from figs/Q1/q1-03-filament-power.py, function filament_power; fig:bbr-filament-power -->
-<metadata id="m3-figure">{"name": "q1-03-filament-power", "source": "figs/Q1/q1-03-filament-power.py", "function": "filament_power", "labels": ["fig:bbr-filament-power"], "sha256": "1bc437ef312e15f733da4682b4a24b0cba219576252afc653bb2263030292a30", "alt": "A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper."}</metadata>
+<metadata id="m3-figure">{"name": "q1-03-filament-power", "source": "figs/Q1/q1-03-filament-power.py", "function": "filament_power", "labels": ["fig:bbr-filament-power"], "sha256": "20c8a392db944964459bf0fb5c2bd60d7fcc2080e8c9ab178cd3927491a7e15d", "alt": "A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -192,31 +192,31 @@
 <use xlink:href="#glyph-1-2" x="42.281" y="10.006"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-2" x="315.088" y="21.261"/>
-<use xlink:href="#glyph-2-3" x="318.574" y="21.261"/>
-<use xlink:href="#glyph-2-4" x="320.934" y="21.261"/>
-<use xlink:href="#glyph-2-5" x="325.439" y="21.261"/>
+<use xlink:href="#glyph-2-2" x="176.432" y="36.605"/>
+<use xlink:href="#glyph-2-3" x="179.918" y="36.605"/>
+<use xlink:href="#glyph-2-4" x="182.278" y="36.605"/>
+<use xlink:href="#glyph-2-5" x="186.782" y="36.605"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-6" x="330.14" y="21.261"/>
+<use xlink:href="#glyph-2-6" x="191.484" y="36.605"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-7" x="336.37" y="21.261"/>
-<use xlink:href="#glyph-2-8" x="340.526" y="21.261"/>
-<use xlink:href="#glyph-2-9" x="342.492" y="21.261"/>
-<use xlink:href="#glyph-2-10" x="346.648" y="21.261"/>
+<use xlink:href="#glyph-2-7" x="197.713" y="36.605"/>
+<use xlink:href="#glyph-2-8" x="201.869" y="36.605"/>
+<use xlink:href="#glyph-2-9" x="203.836" y="36.605"/>
+<use xlink:href="#glyph-2-10" x="207.992" y="36.605"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-2" x="322.125" y="35.423"/>
-<use xlink:href="#glyph-2-3" x="325.61" y="35.423"/>
-<use xlink:href="#glyph-2-4" x="327.97" y="35.423"/>
-<use xlink:href="#glyph-2-5" x="332.475" y="35.423"/>
+<use xlink:href="#glyph-2-2" x="238.173" y="73.65"/>
+<use xlink:href="#glyph-2-3" x="241.659" y="73.65"/>
+<use xlink:href="#glyph-2-4" x="244.019" y="73.65"/>
+<use xlink:href="#glyph-2-5" x="248.523" y="73.65"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-6" x="337.176" y="35.423"/>
+<use xlink:href="#glyph-2-6" x="253.225" y="73.65"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-7" x="343.406" y="35.423"/>
+<use xlink:href="#glyph-2-7" x="259.454" y="73.65"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-2-2" x="99.46" y="132.909"/>

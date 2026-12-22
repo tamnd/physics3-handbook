@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Q1 chapter 4, "The photoelectric effect", part 1 (en, vi): the opening with the apparatus of Millikan (1916) and three sections on what the experiments show (the phototube, the stopping potential and $K_\mathrm{max} = eV_0$, the current against the voltage with a model of planar electrodes and Lambert's law, $I/I_\mathrm{s} = 1 - x + x\ln x$, the colour of the light, the threshold frequency and the five results), why waves fail (the delay of $\qty{2.07}{s}$ for potassium at $\qty{1}{W/m^2}$ against the limit of $\qty{3}{ns}$ of Lawrence and Beams (1928), the energy of a free electron shaken by a wave, resonance and the trigger of Lenard), and Einstein's equation (the entropy argument of 1905, one photon for one electron, the sea of electrons in a metal, the work functions of thirteen metals from Michaelson (1977), the line of the stopping potential with the slope $h/e$, and the conditions of the law); twelve figures with the moving figure `phototube`, eight exercises with solutions, three references (Einstein 1905, Millikan 1916, Fowler 1931), the symbols of the chapter in `notation/registry.yaml`, and the summary and symbols of the three sections. The Vietnamese chapter 2 now writes "micrôgam". In the figure of the power of the bulb against the temperature (Q1 chapter 3, `q1-03-filament-power`) the labels "slope 4.78" and "slope 4" move off the grid lines, in en and vi. Part of #112.
+
 ## [0.1.12] - 2026-12-22
 
 ### Added

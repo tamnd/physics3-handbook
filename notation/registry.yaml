@@ -424,6 +424,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the intensity of a sound
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the current of a phototube, or the intensity of the light
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the intensity in the image of a star
@@ -482,6 +485,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings of a piano in a year
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the delay that a wave would give
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -604,6 +610,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the number of photons per unit volume'
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the number of atoms per unit volume
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -660,6 +669,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the rest energy mc^2 of a body
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the amplitude of the electric field of the wave
   - latex: 'B_0'
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
@@ -1104,6 +1116,10 @@ symbols:
     macro: 'V_0'
     meaning: the amplitude of a voltage
     volume: E1
+    local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the stopping potential
   - latex: 'I_0'
     macro: 'I_0'
     meaning: the amplitude of a current
@@ -1499,6 +1515,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the irradiance of sunlight above the air at 1 au
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the entropy of radiation
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -1645,6 +1664,9 @@ symbols:
         meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the depth of an electron below the top of the sea
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the shift of Venus on the face of the Sun
@@ -1730,6 +1752,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the radiation constant $4\sigma/c$
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the area of the surface per atom
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the acceleration of a body on a line'
@@ -2481,6 +2506,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the number $c_2/(\lambda T)$
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: 'the ratio $e\lvert V\rvert/K_\mathrm{max}$'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
@@ -2571,6 +2599,9 @@ symbols:
     meaning: the potential of gravity, energy per unit mass
     volume: F3
     local:
+      # Q1 chapter 4, The photoelectric effect
+      - scope: Q1/04-photoelectric-effect
+        meaning: the work function of a metal
       - scope: B1/02-running-and-jumping
         meaning: the fraction of the body mass in the jump muscles
       # F4 chapter 1, Analytic functions
@@ -3159,6 +3190,28 @@ symbols:
   - latex: 'V_\mathrm{s}'
     macro: 'V_\mathrm{s}'
     meaning: the voltage across a series resistor
+    volume: Q1
+  # Q1 Modern Physics, chapter 4
+  - latex: 'I_\mathrm{s}'
+    macro: 'I_\mathrm{s}'
+    meaning: the saturation current of a phototube
+    volume: Q1
+  - latex: '\nu_0'
+    macro: '\nu_0'
+    meaning: the threshold frequency of a metal
+    concept: threshold-frequency
+    volume: Q1
+  - latex: '\lambda_0'
+    macro: '\lambda_0'
+    meaning: 'the threshold wavelength of a metal, $hc/\phi$'
+    volume: Q1
+  - latex: '\bar{K}'
+    macro: '\bar{K}'
+    meaning: the mean kinetic energy of a free electron shaken by a wave
+    volume: Q1
+  - latex: '\mathcal{V}'
+    macro: '\mathcal{V}'
+    meaning: the volume that radiation fills
     volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'
