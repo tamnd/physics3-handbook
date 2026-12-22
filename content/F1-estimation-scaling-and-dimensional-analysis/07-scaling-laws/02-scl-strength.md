@@ -2,15 +2,15 @@
 title: Strength and size
 ---
 
-A bone, a rope or a column fails when the force on each unit of its cross-section becomes too large. That force over the area is the stress,
+The giant of the stories has the shape of a person and is ten times taller. Can such legs hold up such a body? To answer, we need a number that says how hard a leg is loaded. A thick leg carries a load more easily than a thin one, because each square centimetre of its bone carries less of it. So we divide the force $F$ by the area $A$ of the cross-section. The result is the stress,
 $$ \sigma = \frac{F}{A} , $$ {#eq:scl-stress}
-in pascals. A material has a strength, the stress at which it breaks or yields. The strength is a property of the material, not of the size of the part.
+in pascals. Every material breaks or yields at some stress, and that stress is its strength. The strength belongs to the material, not to the size of the part. A thick rope of steel holds more force than a thin one, but both break at the same stress.
 
 ## The stress grows with the size
 
-A body of one shape and one material carries its own weight on its legs. The weight grows as $L^{3}$, and the cross-section of a leg grows as $L^{2}$. So the stress in the leg grows as
+Now let the body grow and keep its shape and its material. Its weight grows as $L^{3}$, but the cross-section of its legs grows only as $L^{2}$. So the stress in a leg grows as
 $$ \sigma \propto \frac{L^{3}}{L^{2}} = L . $$ {#eq:scl-stress-size}
-The law holds for isometric scaling in one material, under the same gravity, and for the same kind of load. A body twice as tall has twice the stress in its bones. The strength of bone does not change with size, so the margin to failure gets smaller as the body grows (@fig:scl-stress-size).
+A body twice as tall has twice the stress in its bones. The bone itself is no stronger than before, so a larger body stands closer to failure (@fig:scl-stress-size). The law holds for isometric scaling in one material, under the same gravity, and for the same kind of load.
 
 ::: figure fig:scl-stress-size {fig=f1-07-stress-size width=1}
 The stress in the thigh bone of a person who stands on one leg, scaled to other heights in the same shape, on log axes. The dashed line is the estimate of Haldane for the stress at which the bone breaks. Tests on compact bone give a much higher strength. The dots mark the person and the giant of @ex:scl-giant.
@@ -26,15 +26,15 @@ A person of mass 70 kg stands on one leg. The bone wall of the shaft of the thig
 *Meaning.* Haldane told this story of two giants 10 times as tall as a person [@haldane1926]. Each square unit of their bone carries 10 times the weight. He noted that a human thigh bone breaks under about 10 times the weight of the body. So the giants would break their thighs at each step.
 :::
 
-By the estimate of Haldane, the bone breaks at 10 times the stress of standing, at 17 MPa. This is not the strength of bone. Small pieces of the compact bone of the human thigh, pushed along the bone in tests, break at about 150 MPa to 205 MPa [@morgan2018]. This is about 10 times more. The two values differ because a leg bone in use is not a column that carries only the weight. When a person walks or runs, the impacts and the muscles push on the bone and bend it, so the stress in its wall is much more than the weight over the area. The giants still break their thighs, because the stress from each kind of load grows as $L$ by @eq:scl-stress-size.
+Haldane's number needs care. His giants break their bones at 17 MPa. But small pieces of compact bone from the human thigh, pushed along the bone in tests, hold until about 150 MPa to 205 MPa [@morgan2018]. That is about ten times more. Why are the two so far apart? A leg in use is not a column that carries only the weight. When you walk or run, the impacts and the muscles push on the bone and bend it. The stress in its wall is then much more than the weight over the area. This does not save the giants, because the stress from each kind of load grows as $L$ by @eq:scl-stress-size.
 
-Real animals do better than this simple law. Biewener measured the stress in the leg bones of mammals from 0.1 kg to 300 kg in hard exercise [@biewener1989]. The peak stress did not depend on the size, and the bones had a safety factor of 2 to 4 in all of them. For a human thigh bone with the strength of the tests above, a safety factor of 2 to 4 means a peak stress of about 40 MPa to 100 MPa in hard exercise. This is 20 to 60 times the stress of a person who stands on one leg. Large mammals stand and run with straighter legs. Then the force of the ground passes closer to the joints, and the muscles and the bones carry less force. A change of shape, not a stronger material, saves the large animal.
+If the stress grows with the size, how can a horse run at all? Biewener measured the stress in the leg bones of mammals from 0.1 kg to 300 kg in hard exercise [@biewener1989]. The peak stress did not grow with the size. In all of them, the bone could take 2 to 4 times the peak stress before it failed. This ratio is the safety factor. The large mammals get it from their posture: they stand and run with straighter legs. The force of the ground then passes closer to the joints, and the muscles and the bones carry less force. A change of shape, not a stronger material, saves the large animal.
 
-A person of a fixed shape has a safety factor of 2 to 4 in hard exercise. By @eq:scl-stress-size, a person 2 to 4 times larger in the same shape and posture would have a safety factor of 1, and the bones would break in hard exercise.
+The giant has no such help, because it keeps the shape and the posture of a person. Take the strength of the tests above and a safety factor of 2 to 4 in hard exercise. The peak stress in your thigh bone is then about 40 MPa to 100 MPa. That is 20 to 60 times the stress when you stand on one leg. By @eq:scl-stress-size, a person only 2 to 4 times larger would use up the whole margin, and the bones would break in hard exercise. A giant ten times larger is far beyond that size.
 
 ## Galileo's bones
 
-Galileo drew a bone and a bone 3 times longer that does the same work for an animal 3 times larger [@galilei1914]. For the same stress, the cross-section must grow as the weight, so $d^{2} \propto L^{3}$ for a diameter $d$, and
+How thick must the bones of a giant be? Galileo asked this for an animal 3 times larger, and he drew the answer: a small bone, and beside it a bone 3 times longer that does the same work in the large animal [@galilei1914]. For the same stress, the cross-section must grow as the weight, so $d^{2} \propto L^{3}$ for a diameter $d$, and
 $$ d \propto L^{3/2} . $$ {#eq:scl-bone}
 A bone 3 times longer must be $3^{3/2} = 5.2$ times thicker, not 3 times (@fig:scl-galileo-bones). It is then $\sqrt{3} = 1.7$ times thicker for its length than the small bone. The large bone looks heavy and short for its length, as Galileo said.
 
@@ -44,7 +44,7 @@ Galileo's two bones, redrawn. Left: a small bone. Middle: the same bone 3 times 
 
 ## How tall can a column be?
 
-A column of height $h$ and one cross-section carries its own weight. The stress at its foot is the weight over the area, $\rho g h$. It breaks when this is the strength $\sigma_\text{max}$ of the material, so its height is at most
+Stack stone on stone in a straight column. At some height, the weight of the column crushes the stone at its foot. To find this height, take a column of height $h$ with the same cross-section all the way up. The stress at its foot is the weight over the area, $\rho g h$. The column breaks when this is the strength $\sigma_\text{max}$ of the material, so its height is at most
 $$ h_\text{max} = \frac{\sigma_\text{max}}{\rho g} . $$ {#eq:scl-column}
 For granite with $\sigma_\text{max} = \qty{200}{MPa}$ and $\rho = \qty{2700}{kg/m^3}$, $h_\text{max} = \qty{7.6}{km}$. The law holds for a column that does not bend. A thin column bends sideways and falls long before its foot is crushed. A column that is wider at its foot can be taller, because each level carries only the weight above it on its own area.
 
@@ -52,7 +52,7 @@ For wood, with a strength of about 40 MPa along the grain and $\rho = \qty{500}{
 
 ## The records of weightlifting
 
-The force of a muscle grows with its cross-section, as a rope does. For lifters of one shape, the force of the muscles and the mass that they can lift should grow as $L^{2}$, so as $M^{2/3}$, where $M$ is the mass of the body. A heavier lifter lifts more, but less for each kilogram of the body. This is Galileo's small dog that carries two or three dogs of its size, against the horse that cannot carry one [@galilei1914].
+Does the law of strength hold for people? Weightlifting is a good test, because people of many sizes do the same lift with all their force. The force of a muscle grows with its cross-section, as that of a rope does. For lifters of one shape, the mass that they can lift should then grow as $L^{2}$. With $M$ for the mass of the body, this is $M^{2/3}$. A heavier lifter lifts more, but less for each kilogram of the body. Galileo saw the same in animals: a small dog carries two or three dogs of its size, and a horse cannot carry even one horse [@galilei1914].
 
 The International Weightlifting Federation (IWF) holds its contests in classes of body mass. The data set `iwf-records` has the world records of the total in the classes of 2018 to 2025 [@iwf2025]. The total is the sum of the two lifts. @fig:scl-records shows the records against the upper limit of each class.
 
