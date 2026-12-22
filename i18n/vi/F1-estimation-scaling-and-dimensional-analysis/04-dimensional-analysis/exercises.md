@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F1-estimation-scaling-and-dimensional-analysis/04-dimensional-analysis/exercises.md
-source_hash: "ef8069d8"
+source_hash: "7e3d181c"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Một sợi dây có độ dài $L_\text{s}$ được giữ cố định ở hai
 ## Bài thực hành
 
 ::: exercise exr:dan-spring-data {level=2 kind=data}
-@fig:dan-exr-spring cho các chu kì của một vật treo vào lò xo với năm khối lượng, trên các trục log-log, cùng với đường khớp. Các số đo là mô phỏng: 0,313 s, 0,446 s, 0,634 s, 0,781 s và 0,983 s với 0,05 kg, 0,10 kg, 0,20 kg, 0,30 kg và 0,50 kg. (a) Hãy tìm độ dốc từ điểm đầu và điểm cuối. (b) Phép khớp cho độ dốc $0.500 \pm 0.006$. Hãy so sánh nó với số mũ của @exr:dan-spring. (c) Đường khớp cho $T = 1.409$ s tại $m = 1$ kg. Hãy tìm $k$ với $C = 2\pi$.
+@fig:dan-exr-spring cho các chu kì của một vật treo vào lò xo với năm khối lượng, trên các trục log-log, cùng với đường khớp. Các số đo là mô phỏng. Với 0,05 kg, 0,10 kg, 0,20 kg, 0,30 kg và 0,50 kg, các chu kì là 0,313 s, 0,446 s, 0,634 s, 0,781 s và 0,983 s. (a) Hãy tìm độ dốc từ điểm đầu và điểm cuối. (b) Phép khớp cho độ dốc $0.500 \pm 0.006$. Hãy so sánh nó với số mũ của @exr:dan-spring. (c) Đường khớp cho $T = 1.409$ s tại $m = 1$ kg. Hãy tìm $k$ với $C = 2\pi$.
 :::
 
 ::: figure fig:dan-exr-spring {fig=f1-04-exr-spring width=0.8}

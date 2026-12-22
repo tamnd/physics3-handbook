@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.8pt" height="181.42pt" viewBox="0 0 251.8 181.42">
 <!-- figure f1-04-sound from figs/F1/f1-04-sound.py, function sound; fig:dan-sound -->
-<metadata id="m3-figure">{"name": "f1-04-sound", "source": "figs/F1/f1-04-sound.py", "function": "sound", "labels": ["fig:dan-sound"], "sha256": "7fbe0b0ce3099bdb670c949e9801e3b4aca17cc33cbd167321da736101c446f4", "alt": "A graph of speed in metres per second, from 270 to 360 up, against temperature in degrees Celsius, from 0 to 30 across. Two straight, slightly rising lines: a grey lower line near 280 to 295 marked Newton, C = 1, and an upper line in the accent near 331 to 349 marked Laplace, C = square root of 1.40. Seven black dots, one every 5 degrees and marked dry air, lie on the upper line."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-sound", "source": "figs/F1/f1-04-sound.py", "function": "sound", "labels": ["fig:dan-sound"], "sha256": "51a68beb8b888489a10ccb4a5f35f6ff1fc3b74919506e210c6b49a1870a96d0", "alt": "A graph of speed in metres per second, from 270 to 360 up, against temperature in degrees Celsius, from 0 to 30 across. Two straight, slightly rising lines: a grey lower line near 280 to 295 marked Newton, C = 1, and an upper line in the accent near 331 to 349 marked Laplace, C = square root of 1.40. Seven black dots, one every 5 degrees and marked dry air, lie on the upper line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -266,15 +266,15 @@
 <use xlink:href="#glyph-0-0" x="235.303" y="56.52"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="27.086" y="50.006"/>
-<use xlink:href="#glyph-1-20" x="31.608" y="50.006"/>
+<use xlink:href="#glyph-1-8" x="63.536" y="45.371"/>
+<use xlink:href="#glyph-1-20" x="68.059" y="45.371"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-21" x="35.067" y="50.006"/>
+<use xlink:href="#glyph-1-21" x="71.518" y="45.371"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="41.905" y="50.006"/>
-<use xlink:href="#glyph-1-22" x="45.989" y="50.006"/>
-<use xlink:href="#glyph-1-20" x="48.411" y="50.006"/>
+<use xlink:href="#glyph-1-17" x="78.355" y="45.371"/>
+<use xlink:href="#glyph-1-22" x="82.44" y="45.371"/>
+<use xlink:href="#glyph-1-20" x="84.862" y="45.371"/>
 </g>
 </svg>

@@ -47,7 +47,7 @@ A string of length $L_\text{s}$ is fixed at its two ends. (a) Find the form of t
 ## The lab
 
 ::: exercise exr:dan-spring-data {level=2 kind=data}
-@fig:dan-exr-spring shows the periods of a body on a spring for five masses, on log-log axes, with the line of a fit. The readings are simulated: 0.313 s, 0.446 s, 0.634 s, 0.781 s and 0.983 s for 0.05 kg, 0.10 kg, 0.20 kg, 0.30 kg and 0.50 kg. (a) Find the slope from the first and the last point. (b) The fit gives the slope $0.500 \pm 0.006$. Compare it with the exponent of @exr:dan-spring. (c) The line of the fit gives $T = 1.409$ s at $m = 1$ kg. Find $k$ with $C = 2\pi$.
+@fig:dan-exr-spring shows the periods of a body on a spring for five masses, on log-log axes, with the line of a fit. The readings are simulated. For 0.05 kg, 0.10 kg, 0.20 kg, 0.30 kg and 0.50 kg the periods are 0.313 s, 0.446 s, 0.634 s, 0.781 s and 0.983 s. (a) Find the slope from the first and the last point. (b) The fit gives the slope $0.500 \pm 0.006$. Compare it with the exponent of @exr:dan-spring. (c) The line of the fit gives $T = 1.409$ s at $m = 1$ kg. Find $k$ with $C = 2\pi$.
 :::
 
 ::: figure fig:dan-exr-spring {fig=f1-04-exr-spring width=0.8}

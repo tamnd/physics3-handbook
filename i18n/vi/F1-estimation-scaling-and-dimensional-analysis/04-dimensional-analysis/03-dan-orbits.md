@@ -1,7 +1,7 @@
 ---
 title: Quỹ đạo và định luật thứ ba của Kepler
 source: content/F1-estimation-scaling-and-dimensional-analysis/04-dimensional-analysis/03-dan-orbits.md
-source_hash: "9fa36b9f"
+source_hash: "0042bddb"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Mặt Trăng đi quanh Trái Đất trong 27,3 ngày ở $a = \qty{384000}{km}$ 
 Hằng số $C$ cần phương trình chuyển động. Tập Cơ học (M1), Chương 12, tìm ra $C = 2\pi$ cho một quỹ đạo tròn. Với hằng số đó, một hành tinh cho khối lượng của Mặt Trời.
 
 ::: example ex:dan-sun-mass (Khối lượng của Mặt Trời từ một năm)
-Trái Đất đi quanh Mặt Trời trong 365,2 ngày ở $a = \qty{1.496e11}{m}$ [@williams2026]. Tìm khối lượng của Mặt Trời với $C = 2\pi$ và $G = \const{G}$.
+Trái Đất đi quanh Mặt Trời trong 365,2 ngày [@williams2026] ở $a = \const{au}$. Tìm khối lượng của Mặt Trời với $C = 2\pi$ và $G = \const{G}$.
 
 *Giải ra $M$.* Từ @eq:dan-kepler, $M = 4\pi^{2} a^{3}/(G T^{2})$.
 

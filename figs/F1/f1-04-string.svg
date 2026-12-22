@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.36pt" height="64.64pt" viewBox="0 0 302.36 64.64">
 <!-- figure f1-04-string from figs/F1/f1-04-string.py, function string; fig:dan-string -->
-<metadata id="m3-figure">{"name": "f1-04-string", "source": "figs/F1/f1-04-string.py", "function": "string", "labels": ["fig:dan-string"], "sha256": "4ab09fc10eff0f030ecba8fba29abee36ae6ff18654817cc1e0630f3b388b132", "alt": "A horizontal string with a smooth bump in the middle. A short piece at the top of the bump is in the accent. At each end of the piece, just above the string, an arrow marked F points away from it along the string, down and outward. Under the piece a short arrow in the accent points down to the flat line. Above the bump an arrow marked v points to the right. On the flat part at the left the string is marked mu."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-string", "source": "figs/F1/f1-04-string.py", "function": "string", "labels": ["fig:dan-string"], "sha256": "9fd70f29409ea4ae52fa286d1fb0e9e00300e3ffba6f1aa3031151f5d520c1b0", "alt": "A horizontal string with a smooth bump in the middle. A short piece at the top of the bump is in the accent. At each end of the piece, a little above the string, an arrow marked F points away from it along the string, down and outward. Under the piece a short arrow in the accent points down to the flat line. Above the bump an arrow marked v points to the right. On the flat part at the left the string is marked mu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

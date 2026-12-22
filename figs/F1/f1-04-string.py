@@ -21,7 +21,7 @@ def dy(x):
 
 
 ALT = ("A horizontal string with a smooth bump in the middle. A short piece at the top of the bump is in the "
-       "accent. At each end of the piece, just above the string, an arrow marked F points away from it along the "
+       "accent. At each end of the piece, a little above the string, an arrow marked F points away from it along the "
        "string, down and outward. Under the piece a short arrow in the accent points down to the flat line. "
        "Above the bump an arrow marked v points to the right. On the flat part at the left the string is marked "
        "mu.")

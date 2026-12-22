@@ -1,7 +1,7 @@
 ---
 title: Phân tích thứ nguyên
 source: content/F1-estimation-scaling-and-dimensional-analysis/04-dimensional-analysis/index.md
-source_hash: "0daa7367"
+source_hash: "992c27c2"
 translator: agent:f1
 reviewed_by: ""
 ---

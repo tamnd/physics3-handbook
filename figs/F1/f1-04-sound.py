@@ -29,4 +29,4 @@ def sound(c):
         f.mark(t, v, color="ink", r=2.0)
     c.text(f(15, newton(15)), "Newton, $C = 1$", pos="above", gap=4, color="mutedtext")
     c.text(f(20, laplace(20)), r"Laplace, $C = \sqrt{1.40}$", pos="below right", gap=5, color="accent")
-    c.text(f(5, laplace(5)), "dry air", pos="above left", gap=5)
+    c.text(f(10, laplace(10)), "dry air", pos="above left", gap=5)

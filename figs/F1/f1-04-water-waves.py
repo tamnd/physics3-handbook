@@ -1,6 +1,6 @@
 """F1, Chapter 4, fig:dan-water-waves. The speed of waves on water against the wavelength from 1 mm to 100 m, on
 log-log axes, for water at 20 degrees C with the values of the text. The dashed lines are the two terms of
-eq:dan-water alone, the ripples sqrt(2 pi gamma/(rho lambda)) and the gravity waves sqrt(g lambda/(2 pi)); the curve
+eq:dan-water only, the ripples sqrt(2 pi gamma/(rho lambda)) and the gravity waves sqrt(g lambda/(2 pi)); the curve
 is the square root of the sum of their squares. Its lowest point, at the wavelength where the terms are equal, is
 marked.
 """
@@ -19,7 +19,7 @@ ALT = ("A graph on log axes of speed in metres per second, from 0.1 to 30 up, ag
        "100 m across. A grey dashed line falls from the upper left, marked ripples, slope minus 1/2, and a grey "
        "dashed line rises to the upper right, marked gravity waves, slope 1/2. The two lines cross near 2 cm. A curve "
        "in the accent follows the falling line at the left and the rising line at the right, and passes above the "
-       "crossing. Its lowest point, marked with a dot, is just above the crossing.")
+       "crossing. Its lowest point, marked with a dot, is a little above the crossing.")
 
 
 @figure("f1-04-water-waves", size=(FULL, 2.8), alt=ALT)

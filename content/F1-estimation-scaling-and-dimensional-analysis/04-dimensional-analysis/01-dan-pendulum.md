@@ -44,7 +44,7 @@ The constant $C$ is a **dimensionless constant**: a pure number that the dimensi
 ::: example ex:dan-pendulum-constant (The constant of the pendulum)
 A pendulum with $L = \qty{1.000}{m}$ makes 10 small swings in 20.08 s, where $g = \const{g_n}$. Find $C$. Then find the period of a pendulum of 0.25 m.
 
-*The constant.* One period is 2.008 s, and $\sqrt{L/g} = 0.3193$ s. So $C = 2.008/0.3193 = 6.288$.
+*The constant.* One period is 2.008 s, and $\sqrt{L/g} = 0.31933$ s. So $C = 2.008/0.31933 = 6.288$.
 
 *Compare.* The equation of motion of the pendulum, in the volume Oscillations and Waves (M2), gives $C = 2\pi = 6.283$ for small swings. The measured $C$ is 0.08 % above it.
 

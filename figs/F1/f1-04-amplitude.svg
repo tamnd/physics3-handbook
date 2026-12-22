@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.61pt" height="181.44pt" viewBox="0 0 249.61 181.44">
 <!-- figure f1-04-amplitude from figs/F1/f1-04-amplitude.py, function amplitude; fig:dan-amplitude -->
-<metadata id="m3-figure">{"name": "f1-04-amplitude", "source": "figs/F1/f1-04-amplitude.py", "function": "amplitude", "labels": ["fig:dan-amplitude"], "sha256": "e1d49b8579c06711123ffe0cf69a5ea2e1e7f744b963a1eed98f77320de88b51", "alt": "A graph of the period ratio, from 1.0 to 1.8 up, against the amplitude theta zero in degrees, from 0 to 150 across, with grid lines every 0.1 up. A curve in the accent starts flat at 1 and rises slowly, then faster: it is near 1.07 at 60 degrees, near 1.18 at 90 degrees and near 1.76 at 150 degrees. A grey dashed horizontal line marked 1 % lies just above 1."}</metadata>
+<metadata id="m3-figure">{"name": "f1-04-amplitude", "source": "figs/F1/f1-04-amplitude.py", "function": "amplitude", "labels": ["fig:dan-amplitude"], "sha256": "b85e42f43042ee42b03958c57dfb579953850e11951b4e1eb150c7f5934c067b", "alt": "A graph of the period ratio, from 1.0 to 1.8 up, against the amplitude theta zero in degrees, from 0 to 150 across, with grid lines every 0.1 up. A curve in the accent starts flat at 1 and rises slowly, then faster: it is near 1.07 at 60 degrees, near 1.18 at 90 degrees and near 1.76 at 150 degrees. A grey dashed horizontal line marked 1 % lies a little above 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

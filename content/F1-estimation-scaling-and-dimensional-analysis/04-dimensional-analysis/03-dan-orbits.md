@@ -37,7 +37,7 @@ The Moon goes round the Earth in 27.3 days at $a = \qty{384000}{km}$ [@williams2
 The constant $C$ needs the equation of motion. The volume Mechanics (M1), Chapter 12, finds $C = 2\pi$ for a circular orbit. With it, one planet gives the mass of the Sun.
 
 ::: example ex:dan-sun-mass (The mass of the Sun from the year)
-The Earth goes round the Sun in 365.2 days at $a = \qty{1.496e11}{m}$ [@williams2026]. Find the mass of the Sun with $C = 2\pi$ and $G = \const{G}$.
+The Earth goes round the Sun in 365.2 days [@williams2026] at $a = \const{au}$. Find the mass of the Sun with $C = 2\pi$ and $G = \const{G}$.
 
 *Solve for $M$.* From @eq:dan-kepler, $M = 4\pi^{2} a^{3}/(G T^{2})$.
 

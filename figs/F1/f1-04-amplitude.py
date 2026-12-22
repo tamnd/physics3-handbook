@@ -14,7 +14,7 @@ assert amp_factor(20) < 1.01 < amp_factor(25)
 ALT = ("A graph of the period ratio, from 1.0 to 1.8 up, against the amplitude theta zero in degrees, from 0 to "
        "150 across, with grid lines every 0.1 up. A curve in the accent starts flat at 1 and rises slowly, then "
        "faster: it is near 1.07 at 60 degrees, near 1.18 at 90 degrees and near 1.76 at 150 degrees. A grey dashed "
-       "horizontal line marked 1 % lies just above 1.")
+       "horizontal line marked 1 % lies a little above 1.")
 
 
 @figure("f1-04-amplitude", size=(WIDE, 2.6), alt=ALT)

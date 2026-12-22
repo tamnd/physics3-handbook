@@ -1,7 +1,7 @@
 ---
 title: Con lắc không cần phương trình
 source: content/F1-estimation-scaling-and-dimensional-analysis/04-dimensional-analysis/01-dan-pendulum.md
-source_hash: "fbd8788c"
+source_hash: "62af2b09"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Hằng số $C$ là một **hằng số không thứ nguyên**: một số thu�
 ::: example ex:dan-pendulum-constant (Hằng số của con lắc)
 Một con lắc với $L = \qty{1.000}{m}$ thực hiện 10 dao động nhỏ trong 20,08 s, ở nơi $g = \const{g_n}$. Tìm $C$. Sau đó tìm chu kì của một con lắc dài 0,25 m.
 
-*Hằng số.* Một chu kì là 2,008 s, và $\sqrt{L/g} = 0.3193$ s. Vậy $C = 2.008/0.3193 = 6.288$.
+*Hằng số.* Một chu kì là 2,008 s, và $\sqrt{L/g} = 0.31933$ s. Vậy $C = 2.008/0.31933 = 6.288$.
 
 *So sánh.* Phương trình chuyển động của con lắc, trong tập Dao động và sóng (M2), cho $C = 2\pi = 6.283$ với các dao động nhỏ. Giá trị $C$ đo được lớn hơn giá trị đó 0,08 %.
 
