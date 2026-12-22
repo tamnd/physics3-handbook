@@ -1,7 +1,7 @@
 ---
 title: Quang phổ
 source: content/A1-astronomy/05-spectra/index.md
-source_hash: "30a6b9f4"
+source_hash: "c63fe26a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 Quang phổ của Mặt Trời từ $\qty{380}{nm}$ đến $\qty{700}{nm}$, cắt thành năm hàng dài $\qty{64}{nm}$, chạy từ tím ở góc trên bên trái đến đỏ ở góc dưới bên phải. Số liệu là atlas Kitt Peak của Mặt Trời nhìn như một ngôi sao, thông lượng chia cho nền liên tục, lấy trung bình trên các ô rộng $\qty{0.05}{nm}$ [@kurucz2005]. Mỗi ô có màu của bước sóng của nó và sẫm đi theo phần ánh sáng bị mất, nên một vạch lấy đi toàn bộ ánh sáng sẽ có màu đen. Các màu chỉ minh họa bước sóng: độ sáng thật, giảm dần về phía tím và phía đỏ, không được vẽ. Các chữ cái là những chữ mà Fraunhofer và những người sau ông đặt cho các vạch tối nhất. Dải B gần $\qty{687}{nm}$ đến từ ôxi trong không khí của Trái Đất, không phải từ Mặt Trời.
 :::
 
-Năm 1835, nhà triết học người Pháp Auguste Comte viết rằng ta có thể biết hình dạng, khoảng cách, kích thước và chuyển động của các ngôi sao, nhưng không bao giờ biết thành phần hóa học của chúng [@hearnshaw2010]. Chưa đầy 24 năm sau, ông đã sai. Năm 1859, Gustav Kirchhoff tìm thấy natri trong Mặt Trời, vì hai vạch tối trong ánh sáng của nó nằm đúng ở bước sóng của hai vạch sáng của ngọn lửa natri [@hearnshaw2010].
+Năm 1835, nhà triết học người Pháp Auguste Comte viết rằng ta có thể biết hình dạng, khoảng cách, kích thước và chuyển động của các ngôi sao, nhưng không bao giờ biết thành phần hóa học của chúng [@hearnshaw2010]. Chỉ 24 năm sau, người ta đã thấy ông sai. Năm 1859, Gustav Kirchhoff tìm thấy natri trong Mặt Trời, vì hai vạch tối trong ánh sáng Mặt Trời nằm đúng ở bước sóng của hai vạch sáng trong ngọn lửa natri [@hearnshaw2010].
 
-@fig:spc-opening cho thấy hai vạch đó và hàng nghìn vạch khác. Nó trải ánh sáng của Mặt Trời theo bước sóng, từ tím đến đỏ, và làm sẫm mỗi bước sóng theo phần ánh sáng bị mất. Hai vạch của natri là cặp được đánh dấu D gần $\qty{589}{nm}$. Các màu không liền mạch: các vạch tối cắt ngang chúng ở khắp nơi, nhiều và sát nhau ở vùng tím và lam, thưa hơn ở vùng đỏ.
+@fig:spc-opening cho thấy hai vạch đó cùng hàng nghìn vạch khác. Hình trải ánh sáng Mặt Trời theo bước sóng, từ tím đến đỏ, và làm sẫm mỗi bước sóng theo phần ánh sáng bị mất. Trước hết hãy tìm cặp vạch đánh dấu D gần $\qty{589}{nm}$: đó là hai vạch của natri. Nhưng vạch tối cắt ngang dải màu ở khắp nơi, nhiều và sát nhau ở vùng tím và lam, thưa hơn ở vùng đỏ.
 
-Vậy câu hỏi của chương này là: làm sao các nhà thiên văn biết một ngôi sao được làm từ gì? Câu trả lời nằm trong các vạch. Mỗi loại nguyên tử lấy ánh sáng đi ở một bộ bước sóng riêng, nên các vạch tối của một ngôi sao là dấu vân tay của các chất khí trong các lớp ngoài của nó. Nền sáng liền mạch dưới các vạch cho nhiệt độ, và một độ dịch nhỏ của mọi vạch cho tốc độ ngôi sao lại gần hay ra xa ta.
+Vậy câu hỏi của chương này là: làm sao các nhà thiên văn biết ngôi sao được làm từ gì? Câu trả lời nằm trong các vạch. Mỗi loại nguyên tử lấy đi ánh sáng ở bộ bước sóng riêng của nó, nên vạch tối của ngôi sao là dấu vân tay của các chất khí ở lớp ngoài. Nền sáng liền mạch dưới các vạch cho biết nhiệt độ, còn độ dịch nhỏ của mọi vạch cho biết tốc độ ngôi sao lại gần hay ra xa ta.
 
-@sec:spc-prism-grating trải ánh sáng thành một quang phổ bằng lăng kính và cách tử. @sec:spc-blackbody đọc nhiệt độ của một vật nóng từ màu ánh sáng mà nó phát ra, và công suất của nó từ nhiệt độ. @sec:spc-lines nêu ba định luật Kirchhoff về quang phổ và giải thích các vạch của hiđrô, và @sec:spc-sun-lines đọc thành phần của Mặt Trời từ các vạch tối của nó. @sec:spc-doppler đo tốc độ của một ngôi sao dọc theo đường ngắm từ độ dịch của các vạch của nó. Trong bài thực hành của @sec:spc-dvd-lab, bạn làm một kính quang phổ từ một mảnh đĩa DVD và một điện thoại, và @sec:spc-misconceptions sửa những ý tưởng sai thường gặp.
+Ta bắt đầu từ dụng cụ: @sec:spc-prism-grating trải ánh sáng thành quang phổ bằng lăng kính và cách tử. Sau đó @sec:spc-blackbody đọc nhiệt độ của vật nóng từ màu ánh sáng nó phát ra, và đọc công suất từ nhiệt độ. @sec:spc-lines nêu ba định luật Kirchhoff về quang phổ và giải thích các vạch của hiđrô. Nhờ chúng, @sec:spc-sun-lines đọc ra thành phần của Mặt Trời từ các vạch tối. @sec:spc-doppler đo tốc độ của ngôi sao dọc theo đường ngắm từ độ dịch của các vạch. Trong bài thực hành của @sec:spc-dvd-lab, bạn tự làm kính quang phổ từ một mảnh đĩa DVD và một chiếc điện thoại, còn @sec:spc-misconceptions sửa những ý tưởng sai thường gặp.
 
 ## Mục tiêu
 
