@@ -2,7 +2,7 @@
 title: Many sources
 ---
 
-Two sources give broad loud and quiet regions. Many sources in a line give something new: a narrow beam. [Column speakers]{.idx key="speaker!column"} in a hall, the antennas of a [radar]{.idx key="radar!phased array"} and the base stations of a mobile phone network all use this effect. This section adds the waves of $N$ sources with the rotating arrows of Chapter 1. The arrows form a polygon, and the polygon gives one formula for the intensity in every direction. The same formula shows how a phase step between the sources turns the beam without any moving part.
+On the walls of a church or a station hall you often see tall, thin boxes. Each one holds a column of small speakers, one above the other. The column sends its sound out to the people, and little of it up to the ceiling. Two sources give broad loud and quiet regions, but many sources in a line give a narrow beam. [Column speakers]{.idx key="speaker!column"} in a hall, the antennas of a [radar]{.idx key="radar!phased array"} and the base stations of a mobile phone network all use this effect. This section adds the waves of $N$ sources with the rotating arrows of Chapter 1. The arrows form a polygon, and the polygon gives one formula for the intensity in every direction. The same formula shows how a phase step between the sources turns the beam without any moving part.
 
 ## N sources in a line {#sec:itf-many-line}
 

@@ -2,7 +2,7 @@
 title: The milestone check
 ---
 
-The milestone of this book has three steps: the normal modes of a chain of beads, the limit of the chain to the wave equation, and the dispersion relation of a real chain. This page puts the three steps together with the numbers of @lab:chn-beaded-string. Do each step on paper before you read the result. If a step is difficult, read the section in brackets again.
+Five beads on a cord carry most of the ideas of this book. They swing in normal modes, and with more and more beads they lead to the wave equation. They also show the dispersion relation of a real chain. These three steps are the milestone of the book, and this page puts them together with the numbers of @lab:chn-beaded-string. Do each step on paper before you read the result. If a step is difficult, read the section in brackets again.
 
 The numbers of the lab are simulated readings, not a measurement. Put the numbers of your own run in their place.
 

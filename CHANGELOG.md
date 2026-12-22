@@ -4,6 +4,12 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Changed
+
+- The programs in data/ that read public sources send a generic User-Agent, and scripts/ci.sh checks it. Words inside the formulas of M1, M2, B1 and F4 in Vietnamese ("for", "and", "that is") are now Vietnamese.
+
+## [0.1.16] - 2026-12-23
+
 ### Added
 
 - B1 chapter 5, "Bicycles and balance", part A (en, vi) (#716): the opening and three sections on the bicycle as an upside down pendulum with the time to fall, steering the contacts under the centre of mass and the rule of the two tracks, the steady turn with its free-body diagram, $\tan\phi = v^2/(\const{g}R)$, friction and the largest lean, countersteering, and the steering geometry with the head angle, the fork offset, the trail and the normal trail, the steer torque of a lean and negative trail; 13 exercises with solutions, 17 figures, and the vi text and figures.
@@ -18,7 +24,6 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Changed
 
-- The programs in data/ that read public sources send a generic User-Agent, and scripts/ci.sh checks it. Words inside the formulas of M1, M2, B1 and F4 in Vietnamese ("for", "and", "that is") are now Vietnamese.
 - M1 chapters 5 to 7, "Momentum", "Work and energy" and "Collisions": the prose is written again in the same teaching voice, in both languages (en, vi). The openings start from something the reader can see or try, such as a rifle that kicks, a marble in a bowl or a walk beside two colliding carts. A few statements that were too strong or contradicted their own section are corrected; the pull request lists them. The numbers, equations, labels, citations and figures are unchanged.
 - M1 chapters 8 to 10, "Rotation about a fixed axis", "Angular momentum" and "Statics": the prose is written again in the same teaching voice, in both languages (en, vi). The openings start from something the reader can see or try, such as a bicycle in a puddle, a steering wheel that shakes or a paint tin and a screwdriver. A few statements that were too strong or wrong are corrected; the pull request lists them. The numbers, equations, labels, citations and figures are unchanged.
 - M1 chapters 11 to 13, "Universal gravitation", "Orbits" and "Accelerated frames": the prose is written again in the same teaching voice, in both languages (en, vi). The openings start from something the reader can see or try, such as a stone thrown up, a hammer thrower or a ball on the floor of a bus that brakes. A few statements that were too strong, unsourced or wrong are corrected; the pull request lists them. With this, volume M1 is in one voice from the first chapter to the last. The numbers, equations, labels, citations and figures are unchanged.

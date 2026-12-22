@@ -1,12 +1,12 @@
 ---
 title: Sóng phẳng và sóng cầu
 source: content/M2-oscillations-and-waves/11-waves-in-space/03-wsp-plane-spherical.md
-source_hash: "e0c18971"
+source_hash: "f5c0f560"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Một màng truyền sóng trong hai chiều. Âm thanh trong không khí, ánh sáng và sóng trong lòng đất sau một trận động đất truyền trong ba chiều. Mục này viết phương trình sóng trong ba chiều và xét hai loại nghiệm đơn giản nhất của nó. Một sóng phẳng có các đỉnh sóng phẳng và giữ nguyên biên độ. Một sóng cầu lan ra từ một nguồn nhỏ, và biên độ của nó giảm khi nó lan ra. Năng lượng đi qua mỗi mặt cầu quanh nguồn khi đó cho định luật nghịch đảo bình phương của cường độ. Phần cuối chỉ ra nơi định luật này không còn đúng.
+Hãy vỗ tay một cái giữa bãi đất trống. Bạn bè đứng ở mọi phía quanh bạn đều nghe thấy, và ai đứng xa hơn thì nghe nhỏ hơn. Màng truyền sóng trong hai chiều. Còn âm thanh trong không khí, ánh sáng và sóng trong lòng đất sau một trận động đất thì truyền trong ba chiều. Mục này viết phương trình sóng trong ba chiều và xét hai loại nghiệm đơn giản nhất của nó. Một sóng phẳng có các đỉnh sóng phẳng và giữ nguyên biên độ. Một sóng cầu lan ra từ một nguồn nhỏ, và biên độ của nó giảm khi nó lan ra. Xét năng lượng đi qua mỗi mặt cầu quanh nguồn, ta được định luật nghịch đảo bình phương của cường độ. Phần cuối cho biết khi nào định luật này không còn đúng.
 
 ## Phương trình sóng trong ba chiều {#sec:wsp-wave-equation-3d}
 
@@ -24,7 +24,7 @@ $$ \psi = A\cos(\omega t - \mathbf{k}\cdot\mathbf{r}), \qquad \omega = v|\mathbf
 
 là một sóng phẳng. Mỗi đạo hàm cấp hai theo không gian cho ra một thừa số: $\partial^2\psi/\partial x^2 = -k_x^2\psi$, và tương tự với $y$ và $z$. Vậy $\nabla^2\psi = -|\mathbf{k}|^2\psi$, còn $\partial^2\psi/\partial t^2 = -\omega^2\psi$. Hai vế của @eq:wsp-wave-3d bằng nhau khi $\omega = v|\mathbf{k}|$, cùng hệ thức như với một sợi dây.
 
-Giá trị của $\psi$ chỉ phụ thuộc vào $\mathbf{r}$ qua $\mathbf{k}\cdot\mathbf{r}$, tức là qua phần của $\mathbf{r}$ theo hướng $\hat{\mathbf{n}}$. Vậy các điểm của một đỉnh sóng nằm trên một mặt phẳng vuông góc với $\mathbf{k}$, và đỉnh sóng kế tiếp cách nó một bước sóng $\lambda = 2\pi/|\mathbf{k}|$ theo hướng $\hat{\mathbf{n}}$. @fig:wsp-plane-wavefronts cho thấy một mặt cắt qua các đỉnh sóng. Một mặt trên đó pha $\omega t - \mathbf{k}\cdot\mathbf{r}$ có cùng một giá trị là một [mặt sóng]{.idx}. Khi $t$ tăng, mỗi mặt sóng chuyển động theo hướng $\hat{\mathbf{n}}$ với tốc độ $v$. Dọc theo một đường thẳng bất kì, sóng là một sóng trên dây. Theo hướng $\hat{\mathbf{n}}$, các đỉnh sóng cách nhau $\lambda$. Theo một hướng khác, chúng cách nhau xa hơn.
+Giá trị của $\psi$ chỉ phụ thuộc vào $\mathbf{r}$ qua $\mathbf{k}\cdot\mathbf{r}$, tức là qua phần của $\mathbf{r}$ theo hướng $\hat{\mathbf{n}}$. Vậy các điểm của một đỉnh sóng nằm trên một mặt phẳng vuông góc với $\mathbf{k}$, và đỉnh sóng kế tiếp cách nó một bước sóng $\lambda = 2\pi/|\mathbf{k}|$ theo hướng $\hat{\mathbf{n}}$. @fig:wsp-plane-wavefronts cho thấy một mặt cắt qua các đỉnh sóng. Một mặt trên đó pha $\omega t - \mathbf{k}\cdot\mathbf{r}$ có cùng một giá trị là một [mặt sóng]{.idx}. Khi $t$ tăng, mỗi mặt sóng chuyển động theo hướng $\hat{\mathbf{n}}$ với tốc độ $v$. Dọc theo một đường thẳng bất kì, nó giống như một sóng trên dây. Theo hướng $\hat{\mathbf{n}}$, các đỉnh sóng cách nhau $\lambda$. Theo một hướng khác, chúng cách nhau xa hơn.
 
 ::: figure fig:wsp-plane-wavefronts {fig=m2-11-plane-wavefronts width=0.8}
 Các đỉnh của một sóng phẳng là các mặt phẳng vuông góc với $\mathbf{k}$, cách nhau một bước sóng. Mọi điểm $P$ trên một đỉnh sóng có cùng phần của $\mathbf{r}$ theo hướng $\mathbf{k}$, nên chúng có cùng pha. Các đỉnh sóng màu xám cho thấy sóng sau đó một phần tư chu kì: mỗi đỉnh sóng đã dời đi theo hướng $\mathbf{k}$.
@@ -39,7 +39,7 @@ $$ k = \frac{2\pi f}{v} = \qty{18.3}{rad/m}, $$
 
 và các thành phần là $k_x = k\cos 30^\circ = \qty{15.9}{rad/m}$, $k_y = k\sin 30^\circ = \qty{9.16}{rad/m}$ và $k_z = 0$.
 
-*Kiểm tra.* Một micrô chuyển động dọc trục $x$ gặp một đỉnh sóng sau mỗi $2\pi/k_x = \qty{0.396}{m}$. Khoảng này dài hơn bước sóng $\lambda = v/f = \qty{0.343}{m}$, đúng như phải thế: trục $x$ cắt xiên các đỉnh sóng.
+*Kiểm tra.* Một micro chuyển động dọc trục $x$ gặp một đỉnh sóng sau mỗi $2\pi/k_x = \qty{0.396}{m}$. Khoảng này dài hơn bước sóng $\lambda = v/f = \qty{0.343}{m}$, đúng như phải thế: trục $x$ cắt xiên các đỉnh sóng.
 :::
 
 Một sóng phẳng có cùng biên độ ở mọi nơi, nên nó mang cùng một năng lượng qua mỗi mét vuông của mỗi mặt sóng, dù nó đi xa bao nhiêu. Không nguồn thật nào tạo ra một sóng như vậy. Nó là một mô hình tốt cho một phần nhỏ của một sóng ở xa nguồn, như phần tiếp theo cho thấy.
@@ -61,7 +61,7 @@ là nghiệm của phương trình sóng trong ba chiều tại mọi điểm tr
 :::
 
 ::: lean der:wsp-spherical-wave
-Lean kiểm tra rằng $\psi$ của @eq:wsp-spherical-wave thoả mãn @eq:wsp-wave-3d tại mọi điểm có $r > 0$ và tại mọi thời điểm. Nó lấy các đạo hàm cấp hai theo $t$, $x$, $y$ và $z$ lần lượt từng cái. Nó giả thiết rằng $f$ có đạo hàm $f'$ tại mọi điểm và $f'$ có đạo hàm $f''$ tại mọi điểm.
+Lean kiểm tra rằng $\psi$ của @eq:wsp-spherical-wave thỏa mãn @eq:wsp-wave-3d tại mọi điểm có $r > 0$ và tại mọi thời điểm. Nó lấy các đạo hàm cấp hai theo $t$, $x$, $y$ và $z$ lần lượt từng cái. Nó giả thiết rằng $f$ có đạo hàm $f'$ tại mọi điểm và $f'$ có đạo hàm $f''$ tại mọi điểm.
 :::
 
 Hình dạng của sóng, tức hàm $f$, đi ra mà không đổi. Độ cao của nó giảm theo $1/r$. @fig:wsp-spherical-pulse theo dõi một xung ngắn, một tiếng vỗ tay, ở ba thời điểm: khi khoảng cách tăng gấp đôi, độ cao giảm một nửa, nhưng $r\psi$ giữ nguyên hình dạng. Ở xa nguồn, mặt sóng là một mặt cầu rất lớn, và một mảnh nhỏ của nó gần như phẳng. Ở đó sóng cầu trông như một sóng phẳng với $\mathbf{k}$ dọc theo đường thẳng từ nguồn. @fig:wsp-spherical-wavefronts cho thấy điều này với một sóng có một tần số, $f(s) = C\cos(ks)$, cho
@@ -73,7 +73,7 @@ Một xung đi ra từ một nguồn, ở ba thời điểm $t_1$, $t_2$, $t_3$.
 :::
 
 ::: figure fig:wsp-spherical-wavefronts {fig=m2-11-spherical-wavefronts width=1.0}
-(a) Các đỉnh của một sóng cầu có một tần số là các mặt cầu, cách nhau một bước sóng. Trong ô nhỏ ở xa $S$, chúng gần như thẳng và song song: ở đó sóng gần như là một sóng phẳng. (b) Dọc theo một đường thẳng từ nguồn, sóng là một đường cosin có độ cao giảm theo $C/r$.
+(a) Các đỉnh của một sóng cầu có một tần số là các mặt cầu, cách nhau một bước sóng. Trong ô nhỏ ở xa $S$, chúng gần như thẳng và song song: ở đó sóng gần như là một sóng phẳng. (b) Dọc theo một đường thẳng từ nguồn, sóng là một đường côsin có độ cao giảm theo $C/r$.
 :::
 
 ## Năng lượng qua hai mặt cầu {#sec:wsp-energy-spheres}
@@ -81,12 +81,12 @@ Một xung đi ra từ một nguồn, ở ba thời điểm $t_1$, $t_2$, $t_3$.
 Vì sao độ cao giảm theo $1/r$? Câu trả lời là năng lượng. Cường độ $I$ của một sóng là công suất đi qua một mét vuông của một mặt vuông góc với sóng, tính bằng $\mathrm{W/m^2}$, như ở Chương 7. Với mỗi loại sóng trong chương đó, $I$ tỉ lệ với $A^2$.
 
 ::: derivation der:wsp-inverse-square (Cường độ của một nguồn điểm)
-Một nguồn nhỏ phát công suất $P$ đều theo mọi hướng, vào một môi trường không hấp thụ. Vẽ hai mặt cầu quanh nó, bán kính $r_1$ và $r_2$. Không có năng lượng nào được tạo ra hay mất đi trong lớp vỏ giữa chúng, và sóng là dừng. Vậy trong mỗi giây, cùng một năng lượng $P$ đi qua mỗi mặt cầu. Diện tích của một mặt cầu là $4\pi r^2$, và sóng như nhau tại mọi điểm của nó, nên
+Một nguồn nhỏ phát công suất $P$ đều theo mọi hướng, vào một môi trường không hấp thụ. Vẽ hai mặt cầu quanh nó, bán kính $r_1$ và $r_2$. Không có năng lượng nào được tạo ra hay mất đi trong lớp vỏ giữa chúng, và sóng đã ổn định. Vậy trong mỗi giây, cùng một năng lượng $P$ đi qua mỗi mặt cầu. Diện tích của một mặt cầu là $4\pi r^2$, và sóng như nhau tại mọi điểm của nó, nên
 $$ I = \frac{P}{4\pi r^2}. $$ {#eq:wsp-inverse-square}
 Vì $I$ tỉ lệ với $A^2$, biên độ tỉ lệ với $1/r$, đúng như @eq:wsp-spherical-wave cho biết.
 :::
 
-Kết quả là **định luật nghịch đảo bình phương của cường độ**: ở xa một nguồn nhỏ, cường độ giảm theo $1/r^2$. Khi khoảng cách tăng gấp đôi, cùng một công suất trải trên một diện tích gấp bốn, như @fig:wsp-energy-spheres cho thấy. Biên độ chỉ giảm theo $1/r$. Một lỗi thường gặp là nói rằng cường độ âm giảm theo $1/r$: biên độ mới là đại lượng giảm như vậy.
+Kết quả là **định luật nghịch đảo bình phương của cường độ**: ở xa một nguồn nhỏ, cường độ giảm theo $1/r^2$. Khi khoảng cách tăng gấp đôi, cùng một công suất trải trên một diện tích gấp bốn, như @fig:wsp-energy-spheres cho thấy. Biên độ chỉ giảm theo $1/r$. Người ta hay nhầm rằng cường độ âm giảm theo $1/r$: đại lượng giảm như vậy là biên độ.
 
 ::: figure fig:wsp-energy-spheres {fig=m2-11-energy-spheres width=0.8 interactive=wsp-inverse-square}
 Cùng một công suất $P$ đi qua mỗi mặt cầu quanh nguồn. Một hình nón mảnh từ $S$ cắt ra diện tích $A_1$ trên mặt cầu trong và diện tích gấp bốn lần trên một mặt cầu có bán kính gấp đôi. Vậy cường độ trên mặt cầu ngoài bằng một phần tư cường độ trên mặt cầu trong.
@@ -99,12 +99,12 @@ Một loa nhỏ phát công suất âm $P = \qty{1.00}{W}$ đều theo mọi hư
 
 $$ I_1 = \frac{P}{4\pi r_1^2} = \qty{0.0796}{W/m^2}, \qquad I_2 = \frac{P}{4\pi r_2^2} = \qty{7.96e-4}{W/m^2}. $$
 
-*Kiểm tra.* Khoảng cách lớn hơn mười lần, nên cường độ nhỏ hơn một trăm lần, và biên độ áp suất nhỏ hơn mười lần. Một âm có công suất $\qty{1}{W}$ là to: Tập M6 đặt các cường độ này lên thang [đêxiben]{.idx key="đềxiben"}. [Âm nhỏ nhất mà tai nghe được]{.idx key="ngưỡng nghe"} ở $\qty{1}{kHz}$ có cường độ khoảng $I_0 = \qty{1e-12}{W/m^2}$. Chỉ theo định luật nghịch đảo bình phương, loa sẽ đạt cường độ này ở $r = \sqrt{P/(4\pi I_0)} = \qty{282}{km}$. Không ai nghe được một cái loa ở xa như vậy, nên phải có điều gì khác lấy mất âm thanh. Phần tiếp theo cho biết đó là gì.
+*Kiểm tra.* Khoảng cách lớn hơn mười lần, nên cường độ nhỏ hơn một trăm lần, và biên độ áp suất nhỏ hơn mười lần. Một âm có công suất $\qty{1}{W}$ là to: Tập M6 đặt các cường độ này lên thang [đêxiben]{.idx key="đêxiben"}. [Âm nhỏ nhất mà tai nghe được]{.idx key="ngưỡng nghe"} ở $\qty{1}{kHz}$ có cường độ khoảng $I_0 = \qty{1e-12}{W/m^2}$. Chỉ theo định luật nghịch đảo bình phương, loa sẽ đạt cường độ này ở $r = \sqrt{P/(4\pi I_0)} = \qty{282}{km}$. Không ai nghe được một cái loa ở xa như vậy, nên hẳn còn một nguyên nhân khác làm âm yếu đi. Phần tiếp theo cho biết đó là gì.
 :::
 
 ## Giới hạn của định luật nghịch đảo bình phương {#sec:wsp-inverse-square-limits}
 
-@eq:wsp-inverse-square cần bốn điều kiện: một nguồn nhỏ, một nguồn như nhau theo mọi hướng, không có phản xạ và không có hấp thụ. @fig:wsp-intensity-loglog cho thấy điều gì xảy ra khi mỗi điều kiện không thỏa mãn. Trên thang logarit của cả $I$ và $r$, một luật lũy thừa là một đường thẳng. Định luật nghịch đảo bình phương là đường thẳng có hệ số góc $-2$.
+@eq:wsp-inverse-square cần bốn điều kiện: một nguồn nhỏ, một nguồn như nhau theo mọi hướng, không có phản xạ và không có hấp thụ. @fig:wsp-intensity-loglog cho thấy điều gì xảy ra khi từng điều kiện không được thỏa mãn. Trên thang logarit của cả $I$ và $r$, một luật lũy thừa là một đường thẳng. Định luật nghịch đảo bình phương là đường thẳng có hệ số góc $-2$.
 
 ::: figure fig:wsp-intensity-loglog {fig=m2-11-intensity-loglog width=1.0}
 Cường độ ở khoảng cách $r$ từ một nguồn $\qty{1}{W}$, trên thang logarit. Định luật nghịch đảo bình phương là đường thẳng có hệ số góc $-2$. Hãy xem mỗi đường cong khác rời khỏi đường thẳng ở đâu: gần một nguồn dài, trong một căn phòng, và ở xa với tần số cao.
