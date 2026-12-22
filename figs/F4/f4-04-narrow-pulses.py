@@ -36,7 +36,7 @@ def narrow_pulses(a, b):
         col, dash = f"series{i + 1}", style.SERIES_DASH[i]
         f.curve((X[::3], pulse(X[::3], e)), color=col, width=style.CURVE, dash=dash)
         g.curve((X[::3], step(X[::3], e)), color=col, width=style.CURVE, dash=dash)
-    for e, p, (dx, pos) in zip(EPS, PEAKS, ((0.95, "right"), (0.6, "right"), (0.35, "right"), (0.2, "right"))):
-        a.label(f(dx, min(p, 3.2) * (0.92 if e > 0.2 else 0.95)), f"\\varepsilon = {e:g}", pos=pos, size="small")
+    for e, (dx, dy) in zip(EPS, ((1.3, 0.55), (0.75, 1.0), (0.4, 1.6), (0.25, 3.0))):
+        a.label(f(dx, dy), f"\\varepsilon = {e:g}", pos="right", size="small")
     a.caption = "pulses of area 1"
     b.caption = "their running areas"

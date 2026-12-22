@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-sinc.py in Vietnamese.
+'(a)~the cut-off integral': '(a)~tích phân bị cắt'
+'(b)~its running area over $2\pi$': '(b)~diện tích tích lũy chia $2\pi$'
+'(a) Three curves against x from minus 2 to 2, each with a tall central peak at 0 and ripples on both sides that swing above and below zero: the peaks are 10, 20 and 40, and the larger the peak, the faster the ripples. (b) Their running areas in units of 2 pi: three curves that rise from 0 to 1 around x equals 0 with small wiggles, the steepest for the tallest peak.': '(a) Ba đường theo x từ âm 2 tới 2, mỗi đường có một đỉnh cao ở giữa tại 0 và các gợn hai bên dao động trên và dưới không: các đỉnh là 10, 20 và 40, đỉnh càng cao thì gợn càng nhanh. (b) Diện tích tích lũy của chúng theo đơn vị 2 pi: ba đường tăng từ 0 lên 1 quanh x bằng 0 với những gợn nhỏ, dốc nhất với đỉnh cao nhất.'

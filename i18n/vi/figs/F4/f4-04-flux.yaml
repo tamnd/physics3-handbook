@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-flux.py in Vietnamese.
+'(a)~the field $-\hat{\mathbf{r}}/r^2$': '(a)~trường $-\hat{\mathbf{r}}/r^2$'
+'(b)~the flux through a sphere': '(b)~thông lượng qua mặt cầu'
+'(a) A dot at the origin and two dashed circles round it, of radius 1 and 2, with twelve arrows on each pointing inward toward the dot; the arrows on the outer circle are four times shorter. (b) A graph of the flux against the radius from 0 to 3: a horizontal line at minus 12.566.': '(a) Một chấm tại gốc và hai đường tròn nét đứt quanh nó, bán kính 1 và 2, mỗi đường có mười hai mũi tên hướng vào chấm; các mũi tên trên đường tròn ngoài ngắn hơn bốn lần. (b) Đồ thị thông lượng theo bán kính từ 0 tới 3: một đường ngang tại âm 12,566.'

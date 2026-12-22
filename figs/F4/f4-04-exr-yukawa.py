@@ -38,7 +38,7 @@ def exr_yukawa(a, b):
     f.curve((rr, 1 / rr), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((rr, np.exp(-rr) / rr), color="accent", width=style.CURVE)
     a.label(f(1.5, 1 / 1.5), "1/r", pos="above right", size="small")
-    a.label(f(1.0, math.exp(-1.0)), "e^{-r}/r", pos="below left", size="small")
+    a.label(f(0.8, 0.56), "e^{-r}/r", pos="below left", size="small")
     a.caption = "the potentials"
 
     g = ph.Frame(b, (0, 4), (-14, 1), box=(0, 0, 2.3, 1.6))

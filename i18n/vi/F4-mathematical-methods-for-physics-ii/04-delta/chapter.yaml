@@ -1,0 +1,11 @@
+source: content/F4-mathematical-methods-for-physics-ii/04-delta/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
+title: Hàm delta Dirac
+budget: 34
+concepts: [point-source-density]
+figures: [f4-04-opening, f4-04-predict, f4-04-tap-shapes, f4-04-narrow-pulses, f4-04-sifting, f4-04-delta-of-g, f4-04-step, f4-04-balls, f4-04-flux, f4-04-cloud, f4-04-click, f4-04-sinc, f4-04-comb, f4-04-exr-kinks, f4-04-exr-yukawa, f4-04-exr-rect-tap, f4-04-exr-poisson]
+sims: []
+data: []
+sources: [dirac1927, dirac1930, boas2006, riley2006, arfken2013, bracewell2000, griffiths2017]
