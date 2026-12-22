@@ -108,10 +108,10 @@ phbFigure("bik-eigenvalues", (function () {
       out.push('<circle class="dot" cx="' + f(PX(m.cap)) + '" cy="' + f(y0) + '" r="3"/>');
       out.push(tx("lab", PX(m.cap) - 3, y0 + 14, vi ? "lật nghiêng" : "capsize", "end"));
       if (m.cas >= -10) {
-        out.push('<circle class="dot" cx="' + f(PX(m.cas)) + '" cy="' + f(y0) + '" r="3"/>', tx("lab", PX(m.cas), y0 - 6, vi ? "bám vết" : "castering"));
+        out.push('<circle class="dot" cx="' + f(PX(m.cas)) + '" cy="' + f(y0) + '" r="3"/>', tx("lab", PX(m.cas), y0 - 9, vi ? "bám vết" : "castering"));
       } else {
         out.push('<path class="fill-ink" d="M ' + f(PX(-10) - 4) + " " + y0 + " l 6 -3.5 l 0 7 Z\"/>");
-        out.push(tx("lab", PX(-10) + 4, y0 - 6, (vi ? "bám vết " : "castering ") + t.num(m.cas, 1), "start"));
+        out.push(tx("lab", PX(-10) - 10, y0 - 9, (vi ? "bám vết " : "castering ") + t.num(m.cas, 1).replace("-", "\u2212"), "start"));
       }
       // the lean and the steer after the push, from 0 to 6 s at 23 px, from -10 to 10 degrees at 7 px
       var key = v.v.toFixed(2), run = cache[key] || (cache[key] = motion(v.v));
@@ -122,10 +122,10 @@ phbFigure("bik-eigenvalues", (function () {
       for (k = -10; k <= 10; k += 5) out.push(ln("grid", TX(0), TY(k), TX(6), TY(k)));
       out.push(ln("axis", TX(0), ty0, TX(6), ty0), ln("axis", TX(0), TY(10), TX(0), TY(-10)));
       [2, 4, 6].forEach(function (s) { out.push(tx("num", TX(s), TY(-10) + 11, String(s))); });
-      out.push(tx("num", TX(3), TY(-10) + 24, vi ? "t (s), sau cú đẩy" : "t (s), after the push"));
+      out.push(tx("num", TX(3), TY(-10) + 24, '<tspan class="it">t</tspan>' + (vi ? " (s), sau cú đẩy" : " (s), after the push")));
       [-10, 10].forEach(function (a) { out.push(tx("num", TX(0) - 3, TY(a) + 3.5, String(a).replace("-", "\u2212"), "end")); });
       out.push(tx("num", TX(0) - 3, TY(0) + 3.5, "0°", "end"));
-      [[1, "path", vi ? "nghiêng φ" : "lean φ"], [2, "alt", vi ? "lái δ" : "steer δ"]].forEach(function (c, ci) {
+      [[1, "path", (vi ? "nghiêng" : "lean") + ' <tspan class="it">φ</tspan>'], [2, "alt", (vi ? "lái" : "steer") + ' <tspan class="it">δ</tspan>']].forEach(function (c, ci) {
         var pts = [], last = null;
         for (k = 0; k < run.length; k++) {
           var a = run[k][c[0]];
@@ -139,7 +139,7 @@ phbFigure("bik-eigenvalues", (function () {
       });
       if (run[run.length - 1][0] < 5.99 || Math.abs(run[run.length - 1][1]) > 10)
         out.push(tx("num", TX(3), TY(-10) - 4, vi ? "xe đổ" : "the bicycle falls"));
-      out.push(tx("num", 8, 12, (vi ? "v = " : "v = ") + t.num(v.v, 1) + " m/s", "start"));
+      out.push(tx("num", 8, 12, '<tspan class="it">v</tspan> = ' + t.num(v.v, 1) + " m/s", "start"));
       return out.join("");
     },
   };

@@ -3,8 +3,9 @@
    wheels of radius 0.34 m, a head angle of 72 degrees and a trail of 0.06 m, in metres at 100 px. The forces are
    drawn to one scale, 0.6 m (60 px) for the weight m g: F_N,R = max(0, m (g b - a h)/w) (eq:bik-rear-load),
    F_N,F = m g - F_N,R and F_f,F = m a. When a > g b/h the bicycle is drawn turned forward about the front axle,
-   with the back wheel off the ground. When mu_s g < g b/h and a > mu_s g the front tyre slides, and the loads
-   and the friction are drawn at the deceleration mu_s g. The plot on the right draws F_N,F and F_N,R against a from 0 to 7 m/s^2. */
+   with the back wheel off the ground. When mu_s g < g b/h and a > mu_s g the front tyre slides; the sliding
+   friction is not more than mu_s m g, so mu_s g is the upper limit of the deceleration, and the loads and the
+   friction are drawn at this upper limit. The plot on the right draws F_N,F and F_N,R against a from 0 to 7 m/s^2. */
 phbFigure("bik-braking", (function () {
   var G = 9.81, M = 80, WB = 1.0, HC = 1.1, B = 0.6, R = 0.34, RAD = Math.PI / 180;
   var W = 320, H = 216, K = 100, OX = 50, OY = 192, S = 0.6 / (M * G), AMAX = G * B / HC;
@@ -22,6 +23,9 @@ phbFigure("bik-braking", (function () {
     var ux = (x2 - x1) / n, uy = (y2 - y1) / n, h = Math.min(6, n), w = 3.2, bx = x2 - ux * h, by = y2 - uy * h;
     return ln(c, x1, y1, bx, by) + '<polygon class="' + c + ' head" points="' + f(x2) + "," + f(y2) + " " +
       f(bx - uy * w) + "," + f(by + ux * w) + " " + f(bx + uy * w) + "," + f(by - ux * w) + '"/>';
+  }
+  function ts(c, x, y, s, w, anchor) {   // a name with tspans, set from its left end: w is its width in px
+    return tx(c, anchor === "end" ? x - w : anchor === "start" ? x : x - w / 2, y, s, "start");
   }
   function F(s) { return '<tspan class="it">F</tspan><tspan class="sub" dy="3">' + s + "</tspan>"; }
 
@@ -72,7 +76,8 @@ phbFigure("bik-braking", (function () {
       out.push(arrow("vel", cm[0], cm[1], cm[0], cm[1] + K * M * G * S),
         tx("lab", cm[0] + 6, cm[1] + K * M * G * S - 2, '<tspan class="it">m</tspan><tspan class="it">g</tspan>', "start"));
       out.push(arrow("vel", fc[0], fc[1], fc[0], fc[1] - K * m.nf * S), tx("lab", fc[0] + 6, fc[1] - K * m.nf * S + 10, F("N,F"), "start"));
-      if (m.nr > 0.5) out.push(arrow("vel", bc[0], bc[1], bc[0], bc[1] - K * m.nr * S), tx("lab", bc[0] - 6, bc[1] - K * m.nr * S + 10, F("N,R"), "end"));
+      // the name of F_N,R under the back contact, clear of the back wheel
+      if (m.nr > 0.5) out.push(arrow("vel", bc[0], bc[1], bc[0], bc[1] - K * m.nr * S), ts("lab", bc[0], bc[1] + 16, F("N,R"), 19));
       var fl = K * m.ff * S;
       if (fl > 0.5) out.push(arrow("force", fc[0], fc[1] + 1, fc[0] - fl, fc[1] + 1), tx("lab", fc[0] - fl / 2, fc[1] + 16, F("f,F")));
       if (m.say === "slide") out.push(tx("num", fc[0], 14, vi ? "lốp trước trượt" : "the front tyre slides", "end"));
@@ -86,17 +91,34 @@ phbFigure("bik-braking", (function () {
       out.push(ln("axis", QX(0), QY(0), QX(7), QY(0)), ln("axis", QX(0), QY(0), QX(0), QY(800)));
       [0, 400, 800].forEach(function (n) { out.push(tx("num", QX(0) - 3, QY(n) + 3.5, String(n), "end")); });
       [0, 2, 4, 6].forEach(function (q) { out.push(tx("num", QX(q), y0 + 11, String(q))); });
-      out.push(tx("num", QX(3.5), y0 + 23, "a (m/s²)"), tx("num", QX(0) - 3, QY(800) - 6, "N", "end"));
-      out.push(ln("ref", QX(AMAX), QY(0), QX(AMAX), QY(800)), tx("num", QX(AMAX), QY(800) - 4, "g b/h"));
-      if (v.mu * G <= 7) out.push(ln("ref", QX(v.mu * G), QY(0), QX(v.mu * G), QY(800)),
-        tx("num", QX(v.mu * G) - 2, QY(60), '<tspan class="it">μ</tspan><tspan class="sub" dy="3">s</tspan><tspan dy="-3"> <tspan class="it">g</tspan></tspan>', "end"));
+      out.push(ts("num", QX(3.5), y0 + 23, '<tspan class="it">a</tspan> (m/s²)', 38),
+        ts("num", QX(0) - 3, QY(800) - 12, F("N") + '<tspan dy="-3"> (N)</tspan>', 28, "end"));
+      // the names of the two limits stand above the top ends of their lines; when the two lines are close, the
+      // names move apart, the lower limit to the left and the higher to the right
+      var gbh = '<tspan class="it">g</tspan> <tspan class="it">b</tspan>/<tspan class="it">h</tspan>', wg = 22;
+      var mug = '<tspan class="it">μ</tspan><tspan class="sub" dy="3">s</tspan><tspan dy="-3"> <tspan class="it">g</tspan></tspan>', wm = 18;
+      var xg = QX(AMAX), yl = QY(800) - 4;
+      out.push(ln("ref", xg, QY(0), xg, QY(800)));
+      if (v.mu * G <= 7) {
+        var xm = QX(v.mu * G);
+        out.push(ln("ref", xm, QY(0), xm, QY(800)));
+        if (Math.abs(xm - xg) >= (wg + wm) / 2 + 5) out.push(ts("num", xg, yl, gbh, wg), ts("num", xm, yl, mug, wm));
+        else {
+          var lo = xm < xg, mid = (xm + xg) / 2;
+          mid = Math.min(mid, W - 2 - (lo ? wg : wm) - 3);
+          out.push(ts("num", mid - 3, yl, lo ? mug : gbh, lo ? wm : wg, "end"), ts("num", mid + 3, yl, lo ? gbh : mug, lo ? wg : wm, "start"));
+        }
+      } else out.push(ts("num", xg, yl, gbh, wg));
       var pf = [], pr = [];
       for (k = 0; k <= 70; k++) {
         var q = k / 10, nr = Math.max(0, M * (G * B - q * HC) / WB);
         pf.push(f(QX(q)) + "," + f(QY(M * G - nr))); pr.push(f(QX(q)) + "," + f(QY(nr)));
       }
       out.push('<polyline class="path" fill="none" points="' + pf.join(" ") + '"/>', '<polyline class="alt" fill="none" points="' + pr.join(" ") + '"/>');
-      out.push(tx("lab", QX(0.3), QY(M * G - 470.88) - 6, F("N,F"), "start"), tx("lab", QX(0.3), QY(470.88) - 6, F("N,R"), "start"));
+      // each name beside its own line near a = 4, away from the crossing at a = 0.9: F_N,F above the rising line,
+      // F_N,R above the falling one
+      var n4 = M * (G * B - 4 * HC) / WB;
+      out.push(ts("lab", QX(4) - 2, QY(M * G - n4) - 4, F("N,F"), 19, "end"), ts("lab", QX(4) + 4, QY(n4) - 7, F("N,R"), 19, "start"));
       out.push('<circle class="dot-a" cx="' + f(QX(m.ae)) + '" cy="' + f(QY(m.nf)) + '" r="3"/>', '<circle class="dot-a" cx="' + f(QX(m.ae)) + '" cy="' + f(QY(m.nr)) + '" r="3"/>');
       return out.join("");
     },

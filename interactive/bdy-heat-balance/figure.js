@@ -34,7 +34,7 @@ phbFigure("bdy-heat-balance", (function () {
       if (r[2] > EV + 0.05) say = "sweat";
       else if (r[3] < -5) say = "cool";
       else if (r[3] <= 5) say = "balance";
-      else say = "hot";
+      else say = v.hum === 1 ? "hot" : "warm";   // dry air below 30 °C: the insensible loss goes on
       return { conv: r[0], rad: r[1], evap: r[2], store: r[3], sw: r[2] / LV * 3.6e6, evapr: Math.round(r[2]),
         loss: Math.round(-r[3]), gain: Math.round(r[3]), say: say };
     },

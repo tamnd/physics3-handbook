@@ -3,8 +3,9 @@
 # and b = 0.6 m behind the front contact. The reader sets the deceleration a and the static friction coefficient of
 # the front tyre. The loads come from eq:bik-rear-load, F_N,R = m (g b - a h)/w, and F_N,F = m g - F_N,R; the
 # friction is F_f,F = m a. The back wheel lifts above a_max = g b/h = 5.35 m/s^2 (eq:bik-brake-limit), and the front
-# tyre slides above mu_s g; the lower of the two limits comes first. When the tyre slides, the loads and the friction
-# are drawn at the deceleration mu_s g. The plot on the right draws the two loads against a. At the start values, 3.0 m/s^2 and
+# tyre slides above mu_s g; the lower of the two limits comes first. When the tyre slides, the sliding friction is
+# not more than mu_s m g, so mu_s g is the upper limit of the deceleration; the loads and the friction are drawn at
+# this upper limit. The plot on the right draws the two loads against a. At the start values, 3.0 m/s^2 and
 # 0.8, it is the still picture, figs/B1/b1-05-brake.py.
 inputs:
   - key: a
@@ -44,8 +45,8 @@ say:
     en: "The deceleration is more than g b/h = 5.35 m/s², so the back wheel lifts and the bicycle tips over the front wheel."
     vi: "Gia tốc hãm lớn hơn g b/h = 5,35 m/s², nên bánh sau nhấc lên và xe lật qua bánh trước."
   slide:
-    en: "The friction m a would be more than μs m g = {fmax} N, so the front tyre slides before the back wheel lifts. The bicycle then slows at only μs g."
-    vi: "Lực ma sát m a sẽ lớn hơn μs m g = {fmax} N, nên lốp trước trượt trước khi bánh sau nhấc lên. Khi đó xe chỉ chậm lại với μs g."
+    en: "The friction m a would be more than μs m g = {fmax} N, so the front tyre slides before the back wheel lifts. The deceleration of the bicycle is then at most μs g."
+    vi: "Lực ma sát m a sẽ lớn hơn μs m g = {fmax} N, nên lốp trước trượt trước khi bánh sau nhấc lên. Khi đó gia tốc hãm của xe nhiều nhất là μs g."
 # The still picture and sec:bik-power-and-braking: at 3.0 m/s^2, F_N,R = 80 (9.81 x 0.6 - 3.0 x 1.1) = 207 N. At rest
 # the back wheel carries 0.6 of the weight (ex:bik-brake-limit, Check). ex:bik-brake-limit: a_max = 5.35 m/s^2, and
 # on a wet road with mu_s = 0.45 the front tyre slides first, at 0.45 g = 4.41 m/s^2.

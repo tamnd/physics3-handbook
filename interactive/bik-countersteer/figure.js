@@ -68,7 +68,7 @@ phbFigure("bik-countersteer", (function () {
       // titles
       out.push(tx("num", 66, 14, vi ? "đường đi, từ trên" : "path, from above"));
       out.push(tx("num", 188, 14, vi ? "từ trên, góc lái × 3" : "from above, steer × 3"));
-      out.push(tx("num", 300, 14, vi ? "nhìn từ phía sau" : "from behind"));
+      out.push(tx("num", 296, 14, vi ? "nhìn từ phía sau" : "from behind"));
       // the path from above: the first direction dashed, the whole run thin, the part up to t in the accent
       out.push(ln("ref", PX0, PY0, PX0, 26));
       var all = [], done = [];
@@ -91,14 +91,15 @@ phbFigure("bik-countersteer", (function () {
       var ba = s[2] + 3 * s[1], nx = Math.cos(ba), ny = -Math.sin(ba), hx = fx - 9 * ux, hy = fy - 9 * uy;
       out.push(ln("line", hx - 15 * nx, hy - 15 * ny, hx + 15 * nx, hy + 15 * ny));
       out.push(circ("body", bx + 0.3 * LB * ux, by + 0.3 * LB * uy, 6));
-      // the bicycle from behind, leaning by phi to the left
-      var cx = 300, cy = 178, L = 100, sn = Math.sin(s[0]), cs = Math.cos(s[0]);
-      for (k = 256; k <= 344; k += 12) out.push(ln("tick", k, cy, k - 5, cy + 7));
-      out.push(ln("line", 250, cy, 350, cy), ln("ref", cx, cy, cx, cy - L - 6));
+      // the bicycle from behind, leaning by phi to the left; at a lean of 30 degrees either way the head stays
+      // inside the view
+      var cx = 296, cy = 178, L = 92, sn = Math.sin(s[0]), cs = Math.cos(s[0]);
+      for (k = 252; k <= 340; k += 12) out.push(ln("tick", k, cy, k - 5, cy + 7));
+      out.push(ln("line", 246, cy, 346, cy), ln("ref", cx, cy, cx, cy - L - 6));
       out.push(ln("line", cx, cy, cx - L * sn, cy - L * cs));
       out.push(circ("body", cx - (L + 8) * sn, cy - (L + 8) * cs, 7));
       out.push(circ("dot", cx - 0.8 * L * sn, cy - 0.8 * L * cs, 3.2));
-      out.push(tx("num", 252, cy + 22, vi ? "trái" : "left", "start"), tx("num", 348, cy + 22, vi ? "phải" : "right", "end"));
+      out.push(tx("num", 248, cy + 22, vi ? "trái" : "left", "start"), tx("num", 344, cy + 22, vi ? "phải" : "right", "end"));
       return out.join("");
     },
   };

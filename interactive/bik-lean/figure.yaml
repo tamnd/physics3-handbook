@@ -40,8 +40,8 @@ say:
     en: "At rest there is no turn, and the bicycle balances upright only for a moment."
     vi: "Khi xe đứng yên thì không có vòng rẽ, và xe chỉ đứng thẳng được trong chốc lát."
   holds:
-    en: "The bicycle leans by {phi}°. The turn needs a friction of {pct} percent of the weight, less than the 80 percent of a dry road, so the turn holds."
-    vi: "Xe nghiêng {phi}°. Vòng rẽ cần một lực ma sát bằng {pct} phần trăm trọng lượng, nhỏ hơn 80 phần trăm của mặt đường khô, nên xe rẽ được."
+    en: "The bicycle leans by {phi}°. The turn needs a friction of {pct} percent of the weight, no more than the 80 percent of a dry road, so the turn holds."
+    vi: "Xe nghiêng {phi}°. Vòng rẽ cần một lực ma sát bằng {pct} phần trăm trọng lượng, không vượt quá 80 phần trăm của mặt đường khô, nên xe rẽ được."
   slides:
     en: "The turn needs a friction of {pct} percent of the weight, more than the 80 percent of a dry road. The tyres slide out; at this speed the turn needs a radius of at least {rmin} m."
     vi: "Vòng rẽ cần một lực ma sát bằng {pct} phần trăm trọng lượng, lớn hơn 80 phần trăm của mặt đường khô. Lốp xe trượt ra; ở tốc độ này vòng rẽ cần bán kính ít nhất {rmin} m."
