@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.23pt" height="136.12pt" viewBox="0 0 291.23 136.12">
-<!-- figure e3-01-exr-window from figs/E3/e3-01-exr-window.py, function window; no label -->
-<metadata id="m3-figure">{"name": "e3-01-exr-window", "source": "figs/E3/e3-01-exr-window.py", "function": "window", "labels": [], "sha256": "7883882fc46598a2b8b5d025ab3e3d67eb39b28fc28fc5d490ef8bf30af50fb4", "sidecar": "b2a840933c4de8241ce900781aa4a57d76cbaf686696c2b2d0f3d2edabe6ffd2", "alt": "A graph of the mean of cos squared over the time from 0 to T against T in periods, from 0 to 5. The curve starts at 1, falls below one half before the first half period, and then swings above and below one half, the swings getting smaller. It crosses one half every quarter period. Two dashed curves above and below one half close in on it and bound the swings."}</metadata>
+<!-- figure e3-01-exr-window from figs/E3/e3-01-exr-window.py, function window; fig:lit-exr-window -->
+<metadata id="m3-figure">{"name": "e3-01-exr-window", "source": "figs/E3/e3-01-exr-window.py", "function": "window", "labels": ["fig:lit-exr-window"], "sha256": "7883882fc46598a2b8b5d025ab3e3d67eb39b28fc28fc5d490ef8bf30af50fb4", "sidecar": "b2a840933c4de8241ce900781aa4a57d76cbaf686696c2b2d0f3d2edabe6ffd2", "alt": "A graph of the mean of cos squared over the time from 0 to T against T in periods, from 0 to 5. The curve starts at 1, falls below one half before the first half period, and then swings above and below one half, the swings getting smaller. It crosses one half every quarter period. Two dashed curves above and below one half close in on it and bound the swings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

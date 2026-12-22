@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một đèn pin và định luật nghịch đảo bình phương"
 source: content/E3-optics/01-what-light-is/07-lit-torch-lab.md
-source_hash: "cb4ffad2"
+source_hash: "d85a11d0"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ y = \frac{1}{\sqrt{E_\mathrm{v} - E_\mathrm{b}}} = \frac{1}{\sqrt{I_\mathrm{v
 
 Ở hàng thứ nhất, $y = 1/\sqrt{\qty{641.8}{lx} - \qty{0.8}{lx}} = \qty{0.0395}{lx^{-1/2}}$. Một sai số $\sigma_E$ của một số đọc gây ra sai số $\sigma_y = \tfrac{1}{2}\,y\,\sigma_E/(E_\mathrm{v} - E_\mathrm{b})$ của $y$, nên một số đọc có sai số 2 phần trăm cho $y$ với sai số 1 phần trăm. Các điểm ở xa, nơi phần sai số nền \qty{0.2}{lx} đáng kể hơn, có sai số lớn hơn. Đường thẳng khớp nhất, với mỗi điểm được gán trọng số $1/\sigma_y^2$, có độ dốc $0{,}18975$ với sai số chuẩn $0{,}00151$, tính bằng $\mathrm{lx^{-1/2}\,m^{-1}}$, và tung độ gốc $0{,}00158$ với sai số chuẩn $0{,}00052$, tính bằng $\mathrm{lx^{-1/2}}$. Vậy
 $$ I_\mathrm{v} = \frac{1}{0.18975^2}\ \mathrm{cd} = \qty{27.8}{cd} , \qquad r_0 = \frac{0.00158}{0.18975}\ \mathrm{m} = \qty{8}{mm} , $$
-với các sai số chuẩn \qty{0.4}{cd} và \qty{3}{mm}. Sai số tương đối của $I_\mathrm{v}$, 1,6 phần trăm, gấp hai lần sai số tương đối của độ dốc. Độ dốc có đơn vị $\mathrm{lx^{-1/2}\,m^{-1}}$, nên một chia cho bình phương của nó có đơn vị $\mathrm{lx\,m^2}$, chính là candela.
+với các sai số chuẩn \qty{0.4}{cd} và \qty{3}{mm}. Sai số tương đối của $I_\mathrm{v}$, 1,6 phần trăm, gấp hai lần sai số tương đối của độ dốc. Độ dốc có đơn vị $\mathrm{lx^{-1/2}\,m^{-1}}$, nên một chia cho bình phương của nó có đơn vị $\mathrm{lx\,m^2}$, chính là candela. @fig:lit-lab-record cho thấy các số đọc và đường khớp.
 
 ::: figure fig:lit-lab-record {fig=e3-01-lab-record width=1}
 Số đọc mô phỏng của bài thực hành, không phải phép đo. (a) Độ rọi theo khoảng cách, trên các thang logarit, khi đã trừ độ rọi nền. Đường liền nét là @eq:lit-lab-model với $I_\mathrm{v}$ và $r_0$ đã khớp; đường nét đứt là hàm lũy thừa khớp nhất không có $r_0$, với số mũ $-1{,}97$. (b) $y$ theo $r$, với đường thẳng khớp nhất được kéo dài về $r = 0$, nơi tung độ gốc của nó cho $r_0$. (c) Tỉ số giữa số đọc ở góc $\theta$ và số đọc ở $\theta = 0$, khi đã trừ độ rọi nền, theo $\theta$, cùng với $\cos\theta$ (đường nét đứt).

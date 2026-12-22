@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.3pt" height="164.74pt" viewBox="0 0 343.3 164.74">
 <!-- figure e3-01-fields from figs/E3/e3-01-fields.py, function fields; fig:lit-fields -->
-<metadata id="m3-figure">{"name": "e3-01-fields", "source": "figs/E3/e3-01-fields.py", "function": "fields", "labels": ["fig:lit-fields"], "sha256": "c0806c6c87f28cd6bca7092ca5a9b010ab2ed1c31fed9357b5536132e557a512", "alt": "A graph of the field amplitude in volts per metre against the irradiance in watts per square metre, both on logarithmic scales, the irradiance from 10 to the minus 8 to 10 to the 7. A straight line rises across the graph, the field growing as the square root of the irradiance. Seven points lie on it: Sirius at 1 times 10 to the minus 7 watts per square metre and about 0.009 volts per metre, the full Moon at 0.003, a desk under a lamp at 0.05, a pointer and sunlight together near 1300 with about 1000 volts per metre, the image of the Sun on the retina at 1.5 times 10 to the 5, and a pointer focused on the retina at 1.4 times 10 to the 6, with about 30 000 volts per metre."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-fields", "source": "figs/E3/e3-01-fields.py", "function": "fields", "labels": ["fig:lit-fields"], "sha256": "b0455eb6334022da77ec37dcb58b3ad4765a21b2da246381d1c510c9bf9c4cec", "alt": "A graph of the field amplitude in volts per metre against the irradiance in watts per square metre, both on logarithmic scales, the irradiance from 10 to the minus 8 to 10 to the 7. A straight line rises across the graph, the field growing as the square root of the irradiance. Seven points lie on it: Sirius at 1 times 10 to the minus 7 watts per square metre and about 0.009 volts per metre, the full Moon at 0.003, a desk under a lamp at 0.05, a pointer and sunlight together near 1300 with about 1000 volts per metre, the image of the Sun on the retina at 1.5 times 10 to the 5, and a pointer focused on the retina at 1.4 times 10 to the 6, with about 30 000 volts per metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -392,33 +392,33 @@
 <use xlink:href="#glyph-3-16" x="319.686" y="41.915"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="195.817" y="33.74"/>
+<use xlink:href="#glyph-3-17" x="195.817" y="18.936"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="200.523" y="33.74"/>
-<use xlink:href="#glyph-3-4" x="205.033" y="33.74"/>
-<use xlink:href="#glyph-3-12" x="207.458" y="33.74"/>
-<use xlink:href="#glyph-3-18" x="212.308" y="33.74"/>
-<use xlink:href="#glyph-3-14" x="215.136" y="33.74"/>
-<use xlink:href="#glyph-3-5" x="219.135" y="33.74"/>
+<use xlink:href="#glyph-3-11" x="200.523" y="18.936"/>
+<use xlink:href="#glyph-3-4" x="205.033" y="18.936"/>
+<use xlink:href="#glyph-3-12" x="207.458" y="18.936"/>
+<use xlink:href="#glyph-3-18" x="212.308" y="18.936"/>
+<use xlink:href="#glyph-3-14" x="215.136" y="18.936"/>
+<use xlink:href="#glyph-3-5" x="219.135" y="18.936"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="224.701" y="33.74"/>
-<use xlink:href="#glyph-3-12" x="229.211" y="33.74"/>
+<use xlink:href="#glyph-3-11" x="224.701" y="18.936"/>
+<use xlink:href="#glyph-3-12" x="229.211" y="18.936"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-18" x="236.298" y="33.74"/>
-<use xlink:href="#glyph-3-20" x="239.126" y="33.74"/>
-<use xlink:href="#glyph-3-14" x="243.94" y="33.74"/>
+<use xlink:href="#glyph-3-18" x="236.298" y="18.936"/>
+<use xlink:href="#glyph-3-20" x="239.126" y="18.936"/>
+<use xlink:href="#glyph-3-14" x="243.94" y="18.936"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="250.177" y="33.74"/>
+<use xlink:href="#glyph-3-5" x="250.177" y="18.936"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-14" x="253.443" y="33.74"/>
-<use xlink:href="#glyph-3-18" x="257.442" y="33.74"/>
-<use xlink:href="#glyph-3-4" x="260.27" y="33.74"/>
-<use xlink:href="#glyph-3-12" x="262.695" y="33.74"/>
-<use xlink:href="#glyph-3-16" x="267.545" y="33.74"/>
+<use xlink:href="#glyph-3-14" x="253.443" y="18.936"/>
+<use xlink:href="#glyph-3-18" x="257.442" y="18.936"/>
+<use xlink:href="#glyph-3-4" x="260.27" y="18.936"/>
+<use xlink:href="#glyph-3-12" x="262.695" y="18.936"/>
+<use xlink:href="#glyph-3-16" x="267.545" y="18.936"/>
 </g>
 </svg>

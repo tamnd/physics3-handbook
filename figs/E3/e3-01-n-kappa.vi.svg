@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.03pt" height="168.55pt" viewBox="0 0 341.03 168.55">
 <!-- figure e3-01-n-kappa from figs/E3/e3-01-n-kappa.py, function n_kappa; fig:lit-n-kappa -->
-<metadata id="m3-figure">{"name": "e3-01-n-kappa", "source": "figs/E3/e3-01-n-kappa.py", "function": "n_kappa", "labels": ["fig:lit-n-kappa"], "sha256": "f56e471c0d9811b5c424db8495269cebfea26c819c7bbd907db2adb37a972c0e", "sidecar": "ce8528ef15816c867324412addb70dc48429993073c31abfdae898278b9a3cbd", "alt": "A graph of the refractive index of eleven liquids, from 1.30 to 1.60, against the square root of their dielectric constant, from 1 to 9.5. A steep line marks where the two are equal. Three liquids with no dipole, cyclohexane, carbon tetrachloride and benzene, lie on the line near 1.4 to 1.5. The polar liquids lie far to the right: chlorobenzene at 2.4, 1,2-dichloroethane at 3.2, acetone and ethanol near 4.7, methanol at 5.7, nitrobenzene at 5.9, glycerol at 6.5 and water at 8.9, all with indices between 1.33 and 1.56."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-n-kappa", "source": "figs/E3/e3-01-n-kappa.py", "function": "n_kappa", "labels": ["fig:lit-n-kappa"], "sha256": "80ad6f87f049e68dedc8e10e653a558f7a201b2e0964e0bdff053110137e4fdb", "sidecar": "a848d4bcb53312ac195b70b722817f07a6822ca4ca249689872d5dae750b77a3", "alt": "A graph of the refractive index of eleven liquids, from 1.30 to 1.60, against the square root of their dielectric constant, from 1 to 9.5. A steep line marks where the two are equal. Three liquids with no dipole, cyclohexane, carbon tetrachloride and benzene, lie on the line near 1.4 to 1.5. The polar liquids lie far to the right: chlorobenzene at 2.4, 1,2-dichloroethane at 3.2, acetone and ethanol near 4.7, methanol at 5.7, nitrobenzene at 5.9, glycerol at 6.5 and water at 8.9, all with indices between 1.33 and 1.56."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -273,13 +273,13 @@
 <use xlink:href="#glyph-2-1" x="162.694" y="122.751"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="148.093" y="138.551"/>
-<use xlink:href="#glyph-2-4" x="155.157" y="138.551"/>
-<use xlink:href="#glyph-2-13" x="159.153" y="138.551"/>
-<use xlink:href="#glyph-2-14" x="161.979" y="138.551"/>
-<use xlink:href="#glyph-2-5" x="166.065" y="138.551"/>
-<use xlink:href="#glyph-2-2" x="170.911" y="138.551"/>
-<use xlink:href="#glyph-2-1" x="175.417" y="138.551"/>
+<use xlink:href="#glyph-2-16" x="184.887" y="144.932"/>
+<use xlink:href="#glyph-2-4" x="191.95" y="144.932"/>
+<use xlink:href="#glyph-2-13" x="195.947" y="144.932"/>
+<use xlink:href="#glyph-2-14" x="198.772" y="144.932"/>
+<use xlink:href="#glyph-2-5" x="202.858" y="144.932"/>
+<use xlink:href="#glyph-2-2" x="207.704" y="144.932"/>
+<use xlink:href="#glyph-2-1" x="212.21" y="144.932"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-5" x="165.664" y="45.398"/>

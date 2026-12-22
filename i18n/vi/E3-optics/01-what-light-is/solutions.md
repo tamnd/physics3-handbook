@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/01-what-light-is/solutions.md
-source_hash: "f3b89107"
+source_hash: "aa2c795f"
 translator: agent
 reviewed_by: ""
 ---
@@ -196,15 +196,19 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lit-green-pointer
-(a) Diện tích của chùm sáng là $\pi(\qty{0.75e-3}{m})^2 = \qty{1.77e-6}{m^2}$, nên $I = \qty{1.0e-3}{W}/\qty{1.77e-6}{m^2} = \qty{566}{W/m^2}$. Theo @eq:lit-irradiance, $E_0 = \sqrt{2 \times 566/(2{,}998 \times 10^8 \times 8{,}854 \times 10^{-12})} = \qty{653}{V/m}$, và $B_0 = E_0/c = \qty{2.18}{\micro T}$.
+(a) Diện tích của chùm sáng là $\pi(\qty{0.75e-3}{m})^2 = \qty{1.767e-6}{m^2}$, nên $I = \qty{1.0e-3}{W}/\qty{1.767e-6}{m^2} = \qty{566}{W/m^2}$. Theo @eq:lit-irradiance, $E_0 = \sqrt{2 \times 566/(2{,}998 \times 10^8 \times 8{,}854 \times 10^{-12})} = \qty{653}{V/m}$, và $B_0 = E_0/c = \qty{2.18}{\micro T}$.
 
 (b) $h\nu = hc/\lambda = \qty{3.73e-19}{J}$, tức \qty{2.33}{eV}. Số photon trong mỗi giây là $\qty{1.0e-3}{W}/\qty{3.73e-19}{J} = \qty{2.68e15}{s^{-1}}$.
 
-(c) Chùm sáng đỏ rộng \qty{1.0}{mm} có $E_0 = \qty{979}{V/m}$. Chùm sáng lục có diện tích gấp 2,25 lần, nên độ rọi năng lượng của nó nhỏ hơn 2,25 lần và trường của nó nhỏ hơn 1,5 lần. Photon lục mang năng lượng gấp $650/532 = 1{,}22$ lần photon đỏ, nên cùng một công suất cần ít photon hơn 1,22 lần: $3{,}27 \times 10^{15}/1{,}22 = \num{2.68e15}$.
+(c) Chùm sáng đỏ rộng \qty{1.0}{mm} có $E_0 = \qty{979}{V/m}$. Chùm sáng lục có diện tích gấp 2,25 lần, nên độ rọi năng lượng của nó nhỏ hơn 2,25 lần và trường của nó nhỏ hơn 1,5 lần. Photon lục mang năng lượng gấp $650/532 = 1{,}22$ lần photon đỏ, nên cùng một công suất cần ít photon hơn 1,22 lần: $3{,}27 \times 10^{15}/1{,}22 = 2{,}68 \times 10^{15}$.
 :::
 
 ::: answer exr:lit-square-window
 (c) $1{,}7 \times 10^{-7}$. (d) Khoảng 8 chu kì, \qty{17}{fs}.
+:::
+
+::: hint exr:lit-square-window
+Viết $\cos^2$ theo góc $2\omega t$, rồi lấy tích phân từng số hạng một.
 :::
 
 ::: solution exr:lit-square-window
@@ -219,15 +223,15 @@ $$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\lef
 :::
 
 ::: answer exr:lit-taylor
-(a) $2{,}4 \times 10^{6}$. (b) \qty{4.2e-13}{W}, khoảng \qty{1.2e6}{s^{-1}}. (c) Khoảng \qty{260}{m}, nên trung bình có 0,004 photon trong dụng cụ.
+(a) $2{,}4 \times 10^{6}$. (b) \qty{4.2e-13}{W}, khoảng \qty{1.2e6}{s^{-1}}. (c) Khoảng \qty{250}{m}, nên trung bình có 0,004 photon trong dụng cụ.
 :::
 
 ::: solution exr:lit-taylor
-(a) Tấm kính ảnh cần cùng một năng lượng cho một bức ảnh tốt, nên hệ số là tỉ số của các thời gian: $2000 \times \qty{3600}{s}/\qty{3}{s} = \num{2.4e6}$.
+(a) Tấm kính ảnh cần cùng một năng lượng cho một bức ảnh tốt, nên hệ số là tỉ số của các thời gian: $2000 \times \qty{3600}{s}/\qty{3}{s} = 2{,}4 \times 10^6$.
 
-(b) Ánh sáng yếu có $\qty{1.0e-6}{W}/\num{2.4e6} = \qty{4.2e-13}{W}$. Một photon \qty{550}{nm} mang $hc/\lambda = \qty{3.61e-19}{J}$, nên khoảng $4{,}2 \times 10^{-13}/3{,}61 \times 10^{-19} = \qty{1.2e6}{s^{-1}}$ photon tới nơi.
+(b) Ánh sáng yếu có $\qty{1.0e-6}{W}/(2{,}4 \times 10^6) = \qty{4.2e-13}{W}$. Một photon \qty{550}{nm} mang $hc/\lambda = \qty{3.61e-19}{J}$, nên khoảng $(4{,}2 \times 10^{-13})/(3{,}61 \times 10^{-19}) = \qty{1.2e6}{s^{-1}}$ photon tới nơi.
 
-(c) Trong một giây, các photon lấp đầy một đoạn chùm sáng dài \qty{3.0e8}{m}, nên chúng cách nhau $\qty{3.0e8}{m}/\num{1.2e6} = \qty{260}{m}$. Trong \qty{1}{m} của dụng cụ, trung bình có $1/260 = 0{,}004$ photon. Vậy hầu như lúc nào trong hộp cũng không có photon nào hoặc chỉ có một photon, và các vân vẫn hình thành. Các con số của (b) không phải của chính Taylor, nhưng mọi giá trị hợp lí đều cho một khoảng cách lớn hơn hộp rất nhiều.
+(c) Trong một giây, các photon lấp đầy một đoạn chùm sáng dài \qty{3.0e8}{m}, nên chúng cách nhau $\qty{3.0e8}{m}/(1{,}2 \times 10^6) = \qty{250}{m}$. Trong \qty{1}{m} của dụng cụ, trung bình có $1/250 = 0{,}004$ photon. Vậy hầu như lúc nào trong hộp cũng không có photon nào hoặc chỉ có một photon, và các vân vẫn hình thành. Các con số của (b) không phải của chính Taylor, nhưng mọi giá trị hợp lí đều cho một khoảng cách lớn hơn hộp rất nhiều.
 :::
 
 ::: answer exr:lit-diver
@@ -297,7 +301,7 @@ $$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\lef
 ::: solution exr:lit-lux-to-watts
 (a) $I = E_\mathrm{v}/K = \qty{100000}{lx}/\qty{100}{lm/W} = \qty{1000}{W/m^2}$. Không khí tán xạ và hấp thụ khoảng một phần tư ánh sáng, và nhiều hơn khi Mặt Trời ở thấp.
 
-(b) Diện tích của vệt sáng là $\pi(\qty{1.5e-3}{m})^2 = \qty{7.07e-6}{m^2}$, và quang thông của chùm sáng đỏ là \qty{0.073}{lm}. Vậy $E_\mathrm{v} = 0{,}073/7{,}07 \times 10^{-6} = \qty{1.0e4}{lx}$.
+(b) Diện tích của vệt sáng là $\pi(\qty{1.5e-3}{m})^2 = \qty{7.07e-6}{m^2}$, và quang thông của chùm sáng đỏ là \qty{0.073}{lm}. Vậy $E_\mathrm{v} = 0{,}073/(7{,}07 \times 10^{-6}) = \qty{1.0e4}{lx}$.
 
 (c) Chùm sáng lục có \qty{0.60}{lm}, nên $E_\mathrm{v} = \qty{8.6e4}{lx}$. Vệt sáng đỏ có độ rọi bằng một phần mười độ rọi của ánh sáng Mặt Trời, và vệt sáng lục có độ rọi gần bằng ánh sáng Mặt Trời. Độ rọi năng lượng của cả hai vệt sáng là \qty{141}{W/m^2}, bằng một phần mười ánh sáng Mặt Trời: mắt gán trọng số lớn hơn cho ánh sáng lục.
 :::

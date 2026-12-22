@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="338.38pt" height="87.52pt" viewBox="0 0 338.38 87.52">
-<!-- figure e3-01-exr-routes from figs/E3/e3-01-exr-routes.py, function routes; no label -->
-<metadata id="m3-figure">{"name": "e3-01-exr-routes", "source": "figs/E3/e3-01-exr-routes.py", "function": "routes", "labels": [], "sha256": "3ddd498d4d9d833c2538e816564f998ad5ac6422a78d3fca6a1b6910154f2a72", "sidecar": "9898b76ceb0539eba22aa747482a38a9649d04f777a8cf3e759d45a2941824f8", "alt": "Chicago at the left and New York at the right. A wavy lower line between them is the fibre route, 1331 kilometres. A nearly straight upper line through a chain of small tower marks is the microwave route, 1186 kilometres."}</metadata>
+<!-- figure e3-01-exr-routes from figs/E3/e3-01-exr-routes.py, function routes; fig:lit-exr-routes -->
+<metadata id="m3-figure">{"name": "e3-01-exr-routes", "source": "figs/E3/e3-01-exr-routes.py", "function": "routes", "labels": ["fig:lit-exr-routes"], "sha256": "3ddd498d4d9d833c2538e816564f998ad5ac6422a78d3fca6a1b6910154f2a72", "sidecar": "6d3116727ea69e572dc4fa5845349725f8cba60537bebac5ba45b297fc120c46", "alt": "Chicago at the left and New York at the right. A wavy lower line between them is the fibre route, 1331 kilometres. A nearly straight upper line through a chain of small tower marks is the microwave route, 1186 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

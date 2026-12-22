@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="100.74pt" viewBox="0 0 370.9 100.74">
-<!-- figure e3-01-exr-taylor from figs/E3/e3-01-exr-taylor.py, function taylor; no label -->
-<metadata id="m3-figure">{"name": "e3-01-exr-taylor", "source": "figs/E3/e3-01-exr-taylor.py", "function": "taylor", "labels": [], "sha256": "86d307f4f268baa99f4b51ab3ca456533a191eed0019d31823b24ea1eeb5b2e9", "alt": "A long dark box drawn from the side, about 1 metre long. At its left end a lamp shines through a narrow slit. Just inside the box are three screens of smoked glass, drawn grey. Light spreads from the slit along the box to a needle near the middle and on to a photographic plate at the right end, where the shadow of the needle shows fringes."}</metadata>
+<!-- figure e3-01-exr-taylor from figs/E3/e3-01-exr-taylor.py, function taylor; fig:lit-exr-taylor -->
+<metadata id="m3-figure">{"name": "e3-01-exr-taylor", "source": "figs/E3/e3-01-exr-taylor.py", "function": "taylor", "labels": ["fig:lit-exr-taylor"], "sha256": "86d307f4f268baa99f4b51ab3ca456533a191eed0019d31823b24ea1eeb5b2e9", "alt": "A long dark box drawn from the side, about 1 metre long. At its left end a lamp shines through a narrow slit. Just inside the box are three screens of smoked glass, drawn grey. Light spreads from the slit along the box to a needle near the middle and on to a photographic plate at the right end, where the shadow of the needle shows fringes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

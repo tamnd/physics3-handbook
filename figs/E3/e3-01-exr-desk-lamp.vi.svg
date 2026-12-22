@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.08pt" height="133.58pt" viewBox="0 0 333.08 133.58">
-<!-- figure e3-01-exr-desk-lamp from figs/E3/e3-01-exr-desk-lamp.py, function desk_lamp; no label -->
-<metadata id="m3-figure">{"name": "e3-01-exr-desk-lamp", "source": "figs/E3/e3-01-exr-desk-lamp.py", "function": "desk_lamp", "labels": [], "sha256": "be41bb39909fc7d626873709bf424c503bc18ad0f2fa583f7e517446274613fc", "sidecar": "7c15643644d47f7c352db55dde775c412a3fcda04641243417e25c3354e1e032", "alt": "(a) A lamp hangs at the height h above a desk. A line of length r runs from the lamp to a point on the desk at the distance x from the point under the lamp, at the angle theta from the vertical. (b) A graph of the illuminance on the desk in lux against x from minus 1 to 1 metre: a bell-shaped curve with its peak of 400 lux under the lamp, falling to about 30 lux at 1 metre."}</metadata>
+<!-- figure e3-01-exr-desk-lamp from figs/E3/e3-01-exr-desk-lamp.py, function desk_lamp; fig:lit-exr-desk-lamp -->
+<metadata id="m3-figure">{"name": "e3-01-exr-desk-lamp", "source": "figs/E3/e3-01-exr-desk-lamp.py", "function": "desk_lamp", "labels": ["fig:lit-exr-desk-lamp"], "sha256": "be41bb39909fc7d626873709bf424c503bc18ad0f2fa583f7e517446274613fc", "sidecar": "7c15643644d47f7c352db55dde775c412a3fcda04641243417e25c3354e1e032", "alt": "(a) A lamp hangs at the height h above a desk. A line of length r runs from the lamp to a point on the desk at the distance x from the point under the lamp, at the angle theta from the vertical. (b) A graph of the illuminance on the desk in lux against x from minus 1 to 1 metre: a bell-shaped curve with its peak of 400 lux under the lamp, falling to about 30 lux at 1 metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

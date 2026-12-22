@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng là sóng điện từ
 source: content/E3-optics/01-what-light-is/04-lit-em-wave.md
-source_hash: "eccfc98a"
+source_hash: "0b55fc66"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,16 +30,16 @@ Một bút laser đỏ phát \qty{1.0}{mW} trong một chùm sáng rộng \qty{1
 
 *Ước lượng.* Một milioát trên một milimét vuông là $10^{-3}/10^{-6} = \qty{1000}{W/m^2}$, cỡ độ rọi năng lượng của ánh sáng Mặt Trời. Vậy trường cỡ \qty{1}{kV/m}.
 
-*Lời giải.* Diện tích của chùm sáng là $\pi(\qty{0.50e-3}{m})^2 = \qty{7.85e-7}{m^2}$, nên $I = P/A = \qty{1.27e3}{W/m^2}$. Theo @eq:lit-irradiance,
-$$ E_0 = \sqrt{\frac{2 \times \qty{1.27e3}{W/m^2}}{\const{c}\times\const{epsilon_0}}} = \qty{979}{V/m} , $$
+*Lời giải.* Diện tích của chùm sáng là $\pi(\qty{0.50e-3}{m})^2 = \qty{7.85e-7}{m^2}$, nên $I = P/A = \qty{1273}{W/m^2}$. Theo @eq:lit-irradiance,
+$$ E_0 = \sqrt{\frac{2 \times \qty{1273}{W/m^2}}{\const{c}\times\const{epsilon_0}}} = \qty{979}{V/m} , $$
 và $B_0 = E_0/c = \qty{3.27}{\micro T}$.
 
-*Kiểm tra.* Đơn vị: $\mathrm{W\,m^{-2}}$ chia cho $\mathrm{m\,s^{-1}\,F\,m^{-1}}$ là $\mathrm{V^2/m^2}$, vì $\mathrm{W} = \mathrm{V\,A}$ và $\mathrm{F} = \mathrm{A\,s/V}$. Trường khớp với ước lượng, và gần bằng trường của ánh sáng Mặt Trời.
+*Kiểm tra.* Đơn vị: $\mathrm{W\,m^{-2}}$ chia cho $\mathrm{m\,s^{-1}\,F\,m^{-1}}$ là $\mathrm{V^2/m^2}$, vì một oát bằng một vôn nhân một ampe, và một fara bằng một ampe giây chia cho một vôn. Trường khớp với ước lượng, và gần bằng trường của ánh sáng Mặt Trời.
 :::
 
 Trên một tấm bìa, vệt sáng của bút laser không sáng hơn ánh sáng Mặt Trời, nhưng nó nguy hiểm hơn nhiều cho mắt. Mặt Trời là một đĩa rộng \qty{9.3}{mrad}, và mắt tạo ra ảnh của nó trên võng mạc rộng khoảng \qty{0.16}{mm}. Qua một đồng tử rộng \qty{2}{mm}, ánh sáng Mặt Trời ở mặt đất đưa khoảng \qty{3}{mW} vào ảnh đó, nên độ rọi năng lượng ở đó khoảng \qty{1.5e5}{W/m^2}. Chùm sáng của bút laser là chùm song song, và mắt hội tụ nó thành một vệt rộng khoảng \qty{30}{\micro m}, một giới hạn do nhiễu xạ quy định. Khi đó một milioát của nó cho khoảng \qty{1.4e6}{W/m^2}, gấp mười lần ảnh của Mặt Trời. Vì thế các bài thực hành của tập này chỉ dùng một bút laser đỏ yếu, và không bao giờ để chùm sáng hay ánh sáng phản xạ của nó đi vào mắt. @fig:lit-fields so sánh các trường của một số nguồn sáng thường gặp.
 
-::: figure fig:lit-fields {fig=e3-01-fields width=0.9}
+::: figure fig:lit-fields {fig=e3-01-fields width=1}
 Biên độ trường $E_0$ theo độ rọi năng lượng $I$, theo @eq:lit-irradiance, trên các thang logarit, cho ánh sáng của sao Sirius, trăng tròn, một mặt bàn dưới đèn, một bút laser \qty{1}{mW}, ánh sáng Mặt Trời phía trên khí quyển, và chùm sáng của bút laser hội tụ trên võng mạc, trong một vệt rộng \qty{30}{\micro m}. Độ rọi năng lượng của Sirius và Mặt Trăng được tính từ cấp sao biểu kiến của chúng, như thể ánh sáng của chúng có phổ của Mặt Trời.
 :::
 
@@ -57,14 +57,14 @@ Cái mà một đầu thu bậc hai thấy. (a) Trường $E$ của ánh sáng �
 
 ## Photon trong ánh sáng yếu
 
-Hãy làm ánh sáng yếu dần, yếu dần, và bức tranh đầu thu bậc hai không còn đúng. Một đầu thu nhạy không còn cho một tín hiệu đều nữa, mà cho các tiếng tách riêng rẽ. Ánh sáng trao năng lượng của nó theo từng gói có độ lớn $h\nu$, với hằng số Planck $h$. Các gói này là các **photon** của Q1, Chương 4. Với ánh sáng đỏ \qty{650}{nm}, $h\nu = \qty{3.06e-19}{J}$, tức \qty{1.91}{eV}.
+Hãy làm ánh sáng yếu dần, yếu dần, và bức tranh đầu thu bậc hai không còn đúng. Một đầu thu nhạy không còn cho một tín hiệu đều nữa, mà cho các tiếng tách riêng rẽ. Ánh sáng trao năng lượng của nó theo từng gói có độ lớn $h\nu$, với hằng số Planck $h$. Các gói này là các photon của Q1, Chương 4. Với ánh sáng đỏ \qty{650}{nm}, $h\nu = \qty{3.06e-19}{J}$, tức \qty{1.91}{eV}.
 
 ::: example ex:lit-photon-rate (Các photon của một bút laser)
 Bút laser của @ex:lit-pointer-field phát bao nhiêu photon trong mỗi giây? Trung bình chúng cách nhau bao xa dọc theo chùm sáng?
 
 *Ước lượng.* Một milioát là $10^{-3}$ J trong mỗi giây, và mỗi photon mang khoảng $3 \times 10^{-19}$ J, nên khoảng $3 \times 10^{15}$ photon đi ra trong mỗi giây.
 
-*Lời giải.* Số photon mỗi giây là $P/(h\nu) = \qty{1.0e-3}{W}/\qty{3.06e-19}{J} = \qty{3.27e15}{s^{-1}}$. Trong một giây, photon đầu tiên đi được \qty{3.00e8}{m}, nên khoảng cách trung bình giữa chúng dọc theo chùm sáng là $\qty{3.00e8}{m}/\num{3.27e15} = \qty{9.2e-8}{m}$, khoảng \qty{92}{nm}.
+*Lời giải.* Số photon mỗi giây là $P/(h\nu) = \qty{1.0e-3}{W}/\qty{3.06e-19}{J} = \qty{3.27e15}{s^{-1}}$. Trong một giây, photon đầu tiên đi được \qty{3.00e8}{m}, nên khoảng cách trung bình giữa chúng dọc theo chùm sáng là $\qty{3.00e8}{m}/(3{,}27 \times 10^{15}) = \qty{9.2e-8}{m}$, khoảng \qty{92}{nm}.
 
 *Kiểm tra.* Đơn vị của $P/(h\nu)$ là $\mathrm{J\,s^{-1}}/\mathrm{J} = \mathrm{s^{-1}}$. Một khoảng cách \qty{92}{nm} bằng một phần bảy bước sóng, nên chùm sáng là một dòng dày đặc, và bức tranh sóng mô tả tốt chùm sáng này.
 :::

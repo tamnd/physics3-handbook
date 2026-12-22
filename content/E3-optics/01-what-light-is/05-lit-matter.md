@@ -15,7 +15,7 @@ The index has no unit. It is 1 for vacuum, and more than 1 for all common transp
 
 The table gives the index for yellow light of \qty{589}{nm}, near \qty{20}{°C}, and the speed of light in each material [@haynes2016; @hecht2017].
 
-| Material | $n$ | $v$ (\qty{e8}{m/s}) |
+| Material | $n$ | $v$ ($10^8\ \mathrm{m/s}$) |
 | --- | --- | --- |
 | Air, at 1 atm and \qty{0}{°C} | 1.000293 | 2.997 |
 | Water | 1.333 | 2.249 |
@@ -56,11 +56,11 @@ The time $t$ is the time that light needs for the path.
 
 The optical path also counts the waves on the path. A length $d$ in the material holds $d/\lambda_n = n d/\lambda$ wavelengths, so the number of waves on a path is $L_\mathrm{opt}/\lambda$. Two paths of the same length in metres can hold different numbers of waves. This is the base of interference in Chapter 7, and of Fermat's principle of least time in Chapter 2.
 
+A plate of glass \qty{1.0}{mm} thick has the optical path $1.517 \times \qty{1.0}{mm} = \qty{1.517}{mm}$ (@fig:lit-optical-path). A thin plate changes the time of light by only some picoseconds, but it changes the number of waves by hundreds. An optical fibre is a thread of fused silica with an index of about 1.47 for the light in it. A signal needs $1.47 \times \qty{1000}{m}/c = \qty{4.9}{\micro s}$ for each kilometre of fibre, against \qty{3.3}{\micro s} in vacuum. A fibre across the Atlantic, about \qty{6000}{km}, so adds about \qty{10}{ms} to a message.
 ::: figure fig:lit-optical-path {fig=e3-01-optical-path width=1}
 Two short pulses of light leave the left side together. The lower one crosses a glass plate \qty{1.0}{mm} thick with $n = 1.517$. It needs \qty{5.06}{ps} for the plate, against \qty{3.34}{ps} for the same length of air, so it arrives \qty{1.72}{ps} later. Its optical path is \qty{0.517}{mm} longer, which is 795 wavelengths of red light. The pulses are drawn shorter than real pulses.
 :::
 
-A plate of glass \qty{1.0}{mm} thick has the optical path $1.517 \times \qty{1.0}{mm} = \qty{1.517}{mm}$ (@fig:lit-optical-path). A thin plate changes the time of light by only some picoseconds, but it changes the number of waves by hundreds. An optical fibre is a thread of fused silica with an index of about 1.47 for the light in it. A signal needs $1.47 \times \qty{1000}{m}/c = \qty{4.9}{\micro s}$ for each kilometre of fibre, against \qty{3.3}{\micro s} in vacuum. A fibre across the Atlantic, about \qty{6000}{km}, so adds about \qty{10}{ms} to a message.
 
 ## The index and the dielectric constant
 

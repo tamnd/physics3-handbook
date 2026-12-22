@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/01-what-light-is/exercises.md
-source_hash: "4a81ee0f"
+source_hash: "b85c334b"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Một bản thủy tinh mỏng với $n = 1{,}52$ được đặt vào một tro
 ::: exercise exr:lit-desk-lamp {level=2 kind=computation}
 Một ngọn đèn nhỏ có cường độ sáng \qty{100}{cd} theo mọi hướng xuống dưới được treo ở độ cao $h = \qty{0.50}{m}$ phía trên một mặt bàn (@fig:lit-exr-desk-lamp). (a) Dùng @eq:lit-inverse-square để chỉ ra rằng độ rọi ở khoảng cách $x$ tính từ điểm ngay dưới đèn là $E_\mathrm{v} = I_\mathrm{v}h/(h^2 + x^2)^{3/2}$. (b) Tìm độ rọi tại $x = 0$ và tại $x = \qty{0.50}{m}$. (c) Ở khoảng cách $x$ nào thì độ rọi bằng một nửa giá trị của nó ngay dưới đèn? (d) Một cuốn sách nằm ở $x = \qty{0.50}{m}$. Đèn ở độ cao nào thì độ rọi trên cuốn sách lớn nhất, và độ rọi đó bằng bao nhiêu?
 
-::: figure fig:lit-exr-desk-lamp {fig=e3-01-exr-desk-lamp width=0.8}
+::: figure fig:lit-exr-desk-lamp {fig=e3-01-exr-desk-lamp width=0.9}
 Một ngọn đèn nhỏ ở độ cao $h$ phía trên một mặt bàn. Ánh sáng tới một điểm ở khoảng cách $x$ dọc theo mặt bàn từ khoảng cách $r = \sqrt{h^2 + x^2}$, theo góc $\theta$ so với phương thẳng đứng, trong đó $\cos\theta = h/r$. Đường cong cho thấy độ rọi dọc theo mặt bàn với $h = \qty{0.50}{m}$.
 :::
 :::

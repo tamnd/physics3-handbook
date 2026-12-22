@@ -1,7 +1,7 @@
 ---
 title: Chậm hơn trong vật chất
 source: content/E3-optics/01-what-light-is/05-lit-matter.md
-source_hash: "cd515f6f"
+source_hash: "57739f35"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Chiết suất không có đơn vị. Nó bằng 1 với chân không, và lớn
 
 Bảng cho chiết suất với ánh sáng vàng \qty{589}{nm}, ở khoảng \qty{20}{°C}, và tốc độ ánh sáng trong mỗi vật liệu [@haynes2016; @hecht2017].
 
-| Vật liệu | $n$ | $v$ (\qty{e8}{m/s}) |
+| Vật liệu | $n$ | $v$ ($10^8\ \mathrm{m/s}$) |
 | --- | --- | --- |
 | Không khí, ở 1 atm và \qty{0}{°C} | 1,000293 | 2,997 |
 | Nước | 1,333 | 2,249 |
@@ -60,11 +60,11 @@ Thời gian $t$ là thời gian ánh sáng cần để đi hết đường đi �
 
 Quang lộ cũng đếm số sóng trên đường đi. Một độ dài $d$ trong vật liệu chứa $d/\lambda_n = n d/\lambda$ bước sóng, nên số sóng trên một đường đi là $L_\mathrm{opt}/\lambda$. Hai đường đi có cùng độ dài tính bằng mét có thể chứa số sóng khác nhau. Đây là cơ sở của giao thoa trong Chương 7, và của nguyên lý Fermat về thời gian ngắn nhất trong Chương 2.
 
+Một tấm thủy tinh dày \qty{1.0}{mm} có quang lộ $1{,}517 \times \qty{1.0}{mm} = \qty{1.517}{mm}$ (@fig:lit-optical-path). Một tấm mỏng chỉ làm thời gian của ánh sáng thay đổi vài picô giây, nhưng làm số sóng thay đổi hàng trăm. Một sợi quang là một sợi mảnh bằng thủy tinh thạch anh, với chiết suất khoảng 1,47 cho ánh sáng truyền trong nó. Một tín hiệu cần $1{,}47 \times \qty{1000}{m}/c = \qty{4.9}{\micro s}$ cho mỗi kilômét sợi quang, so với \qty{3.3}{\micro s} trong chân không. Vì vậy một sợi quang vượt Đại Tây Dương, dài khoảng \qty{6000}{km}, làm một tin nhắn chậm thêm khoảng \qty{10}{ms}.
 ::: figure fig:lit-optical-path {fig=e3-01-optical-path width=1}
 Hai xung ánh sáng ngắn cùng rời phía bên trái. Xung phía dưới đi qua một tấm thủy tinh dày \qty{1.0}{mm} với $n = 1{,}517$. Nó cần \qty{5.06}{ps} để qua tấm thủy tinh, so với \qty{3.34}{ps} cho cùng độ dài đó trong không khí, nên nó tới muộn hơn \qty{1.72}{ps}. Quang lộ của nó dài hơn \qty{0.517}{mm}, tức 795 bước sóng của ánh sáng đỏ. Các xung được vẽ ngắn hơn các xung thực.
 :::
 
-Một tấm thủy tinh dày \qty{1.0}{mm} có quang lộ $1{,}517 \times \qty{1.0}{mm} = \qty{1.517}{mm}$ (@fig:lit-optical-path). Một tấm mỏng chỉ làm thời gian của ánh sáng thay đổi vài picô giây, nhưng làm số sóng thay đổi hàng trăm. Một sợi quang là một sợi mảnh bằng thủy tinh thạch anh, với chiết suất khoảng 1,47 cho ánh sáng truyền trong nó. Một tín hiệu cần $1{,}47 \times \qty{1000}{m}/c = \qty{4.9}{\micro s}$ cho mỗi kilômét sợi quang, so với \qty{3.3}{\micro s} trong chân không. Vì vậy một sợi quang vượt Đại Tây Dương, dài khoảng \qty{6000}{km}, làm một tin nhắn chậm thêm khoảng \qty{10}{ms}.
 
 ## Chiết suất và hằng số điện môi
 

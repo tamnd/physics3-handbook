@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.13pt" height="164.74pt" viewBox="0 0 375.13 164.74">
 <!-- figure e3-01-fields from figs/E3/e3-01-fields.py, function fields; fig:lit-fields -->
-<metadata id="m3-figure">{"name": "e3-01-fields", "source": "figs/E3/e3-01-fields.py", "function": "fields", "labels": ["fig:lit-fields"], "sha256": "c0806c6c87f28cd6bca7092ca5a9b010ab2ed1c31fed9357b5536132e557a512", "sidecar": "3ecdcc7e4b2620ccfdccfc7b38bb649cb243d1117728c64faa554a39c80acc41", "alt": "A graph of the field amplitude in volts per metre against the irradiance in watts per square metre, both on logarithmic scales, the irradiance from 10 to the minus 8 to 10 to the 7. A straight line rises across the graph, the field growing as the square root of the irradiance. Seven points lie on it: Sirius at 1 times 10 to the minus 7 watts per square metre and about 0.009 volts per metre, the full Moon at 0.003, a desk under a lamp at 0.05, a pointer and sunlight together near 1300 with about 1000 volts per metre, the image of the Sun on the retina at 1.5 times 10 to the 5, and a pointer focused on the retina at 1.4 times 10 to the 6, with about 30 000 volts per metre."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-fields", "source": "figs/E3/e3-01-fields.py", "function": "fields", "labels": ["fig:lit-fields"], "sha256": "b0455eb6334022da77ec37dcb58b3ad4765a21b2da246381d1c510c9bf9c4cec", "sidecar": "3ecdcc7e4b2620ccfdccfc7b38bb649cb243d1117728c64faa554a39c80acc41", "alt": "A graph of the field amplitude in volts per metre against the irradiance in watts per square metre, both on logarithmic scales, the irradiance from 10 to the minus 8 to 10 to the 7. A straight line rises across the graph, the field growing as the square root of the irradiance. Seven points lie on it: Sirius at 1 times 10 to the minus 7 watts per square metre and about 0.009 volts per metre, the full Moon at 0.003, a desk under a lamp at 0.05, a pointer and sunlight together near 1300 with about 1000 volts per metre, the image of the Sun on the retina at 1.5 times 10 to the 5, and a pointer focused on the retina at 1.4 times 10 to the 6, with about 30 000 volts per metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -463,31 +463,31 @@
 <use xlink:href="#glyph-3-36" x="366.962" y="41.703"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="211.29" y="33.753"/>
-<use xlink:href="#glyph-3-24" x="215.7" y="33.753"/>
-<use xlink:href="#glyph-3-13" x="220.45" y="33.753"/>
+<use xlink:href="#glyph-3-17" x="211.29" y="18.918"/>
+<use xlink:href="#glyph-3-24" x="215.7" y="18.918"/>
+<use xlink:href="#glyph-3-13" x="220.45" y="18.918"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-25" x="225.514" y="33.753"/>
-<use xlink:href="#glyph-3-4" x="227.875" y="33.753"/>
-<use xlink:href="#glyph-3-26" x="231.964" y="33.753"/>
-<use xlink:href="#glyph-3-27" x="235.756" y="33.753"/>
+<use xlink:href="#glyph-3-25" x="225.514" y="18.918"/>
+<use xlink:href="#glyph-3-4" x="227.875" y="18.918"/>
+<use xlink:href="#glyph-3-26" x="231.964" y="18.918"/>
+<use xlink:href="#glyph-3-27" x="235.756" y="18.918"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-13" x="241.992" y="33.753"/>
-<use xlink:href="#glyph-3-14" x="244.818" y="33.753"/>
-<use xlink:href="#glyph-3-9" x="248.146" y="33.753"/>
-<use xlink:href="#glyph-3-10" x="252.145" y="33.753"/>
+<use xlink:href="#glyph-3-13" x="241.992" y="18.918"/>
+<use xlink:href="#glyph-3-14" x="244.818" y="18.918"/>
+<use xlink:href="#glyph-3-9" x="248.146" y="18.918"/>
+<use xlink:href="#glyph-3-10" x="252.145" y="18.918"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-33" x="259.23" y="33.753"/>
-<use xlink:href="#glyph-3-34" x="263.676" y="33.753"/>
-<use xlink:href="#glyph-3-10" x="268.184" y="33.753"/>
-<use xlink:href="#glyph-3-12" x="273.033" y="33.753"/>
+<use xlink:href="#glyph-3-33" x="259.23" y="18.918"/>
+<use xlink:href="#glyph-3-34" x="263.676" y="18.918"/>
+<use xlink:href="#glyph-3-10" x="268.184" y="18.918"/>
+<use xlink:href="#glyph-3-12" x="273.033" y="18.918"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="279.742" y="33.753"/>
-<use xlink:href="#glyph-3-35" x="286.809" y="33.753"/>
-<use xlink:href="#glyph-3-36" x="290.897" y="33.753"/>
+<use xlink:href="#glyph-3-1" x="279.742" y="18.918"/>
+<use xlink:href="#glyph-3-35" x="286.809" y="18.918"/>
+<use xlink:href="#glyph-3-36" x="290.897" y="18.918"/>
 </g>
 </svg>

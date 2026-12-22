@@ -26,16 +26,16 @@ A red laser pointer sends \qty{1.0}{mW} in a beam \qty{1.0}{mm} across. Find the
 
 *Estimate.* A milliwatt on a square millimetre is $10^{-3}/10^{-6} = \qty{1000}{W/m^2}$, about the irradiance of sunlight. So the field is about \qty{1}{kV/m}.
 
-*Solution.* The area of the beam is $\pi(\qty{0.50e-3}{m})^2 = \qty{7.85e-7}{m^2}$, so $I = P/A = \qty{1.27e3}{W/m^2}$. By @eq:lit-irradiance,
-$$ E_0 = \sqrt{\frac{2 \times \qty{1.27e3}{W/m^2}}{\const{c}\times\const{epsilon_0}}} = \qty{979}{V/m} , $$
+*Solution.* The area of the beam is $\pi(\qty{0.50e-3}{m})^2 = \qty{7.85e-7}{m^2}$, so $I = P/A = \qty{1273}{W/m^2}$. By @eq:lit-irradiance,
+$$ E_0 = \sqrt{\frac{2 \times \qty{1273}{W/m^2}}{\const{c}\times\const{epsilon_0}}} = \qty{979}{V/m} , $$
 and $B_0 = E_0/c = \qty{3.27}{\micro T}$.
 
-*Check.* The units: $\mathrm{W\,m^{-2}}$ divided by $\mathrm{m\,s^{-1}\,F\,m^{-1}}$ is $\mathrm{V^2/m^2}$, because $\mathrm{W} = \mathrm{V\,A}$ and $\mathrm{F} = \mathrm{A\,s/V}$. The field agrees with the estimate, and it is almost the field of sunlight.
+*Check.* The units: $\mathrm{W\,m^{-2}}$ divided by $\mathrm{m\,s^{-1}\,F\,m^{-1}}$ is $\mathrm{V^2/m^2}$, because a watt is a volt times an ampere and a farad is an ampere second per volt. The field agrees with the estimate, and it is almost the field of sunlight.
 :::
 
 The pointer is no brighter on a card than sunlight, but it is much more dangerous for the eye. The Sun is a disc \qty{9.3}{mrad} wide, and the eye makes an image of it about \qty{0.16}{mm} across on the retina. Through a pupil \qty{2}{mm} wide, sunlight at the ground puts about \qty{3}{mW} into that image, so the irradiance there is about \qty{1.5e5}{W/m^2}. The beam of the pointer is parallel, and the eye focuses it to a spot about \qty{30}{\micro m} across, a limit set by diffraction. Its milliwatt then gives about \qty{1.4e6}{W/m^2}, ten times more than the image of the Sun. This is why the labs of this volume use only a weak red pointer and never let the beam or its reflection enter an eye. @fig:lit-fields compares the fields of some common light.
 
-::: figure fig:lit-fields {fig=e3-01-fields width=0.9}
+::: figure fig:lit-fields {fig=e3-01-fields width=1}
 The field amplitude $E_0$ against the irradiance $I$ by @eq:lit-irradiance, on logarithmic scales, for the light of Sirius, the full Moon, a desk under a lamp, a pointer of \qty{1}{mW}, sunlight above the air, and the beam of the pointer focused on the retina, in a spot \qty{30}{\micro m} across. The irradiances of Sirius and the Moon come from their magnitudes, as if their light had the spectrum of the Sun.
 :::
 
@@ -53,14 +53,14 @@ The detector loses the phase of the wave. Two waves that differ only in their ph
 
 ## Photons in weak light
 
-Make the light weaker and weaker, and the square-law picture fails. A sensitive detector stops giving a smooth signal and gives separate clicks. Light gives its energy in packets of the size $h\nu$, with the Planck constant $h$. These packets are the **photons** of Q1, Chapter 4. For red light of \qty{650}{nm}, $h\nu = \qty{3.06e-19}{J}$, or \qty{1.91}{eV}.
+Make the light weaker and weaker, and the square-law picture fails. A sensitive detector stops giving a smooth signal and gives separate clicks. Light gives its energy in packets of the size $h\nu$, with the Planck constant $h$. These packets are the photons of Q1, Chapter 4. For red light of \qty{650}{nm}, $h\nu = \qty{3.06e-19}{J}$, or \qty{1.91}{eV}.
 
 ::: example ex:lit-photon-rate (The photons of a laser pointer)
 How many photons does the pointer of @ex:lit-pointer-field send in each second? How far apart are they along the beam, on average?
 
 *Estimate.* A milliwatt is $10^{-3}$ J in each second, and each photon carries about $3 \times 10^{-19}$ J, so about $3 \times 10^{15}$ photons leave each second.
 
-*Solution.* The number per second is $P/(h\nu) = \qty{1.0e-3}{W}/\qty{3.06e-19}{J} = \qty{3.27e15}{s^{-1}}$. In one second the first of them goes \qty{3.00e8}{m}, so the mean distance between them along the beam is $\qty{3.00e8}{m}/\num{3.27e15} = \qty{9.2e-8}{m}$, about \qty{92}{nm}.
+*Solution.* The number per second is $P/(h\nu) = \qty{1.0e-3}{W}/\qty{3.06e-19}{J} = \qty{3.27e15}{s^{-1}}$. In one second the first of them goes \qty{3.00e8}{m}, so the mean distance between them along the beam is $\qty{3.00e8}{m}/(3.27 \times 10^{15}) = \qty{9.2e-8}{m}$, about \qty{92}{nm}.
 
 *Check.* The unit of $P/(h\nu)$ is $\mathrm{J\,s^{-1}}/\mathrm{J} = \mathrm{s^{-1}}$. A distance of \qty{92}{nm} is a seventh of a wavelength, so the beam is a dense stream, and the wave picture works well for it.
 :::

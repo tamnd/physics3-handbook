@@ -8,7 +8,7 @@ A lamp box says "800 lm", and the light sensor of a phone says "300 lx". Neither
 
 Radiometry measures light as energy. Its quantities are the power of a source in watts, and the irradiance of @def:lit-irradiance in watts per square metre. A detector that responds equally to all wavelengths measures them.
 
-The eye does not respond equally. A watt of green light looks much brighter than a watt of red light, and a watt of infrared light gives no sight at all. Photometry weights the power at each wavelength by the response of a standard eye. The **luminous efficiency function** $V(\lambda)$ gives this weight (@fig:lit-vlambda). It is 1 at \qty{555}{nm}, in the green, and it falls to 0.107 at \qty{650}{nm} and to 0.038 at \qty{450}{nm}. The function is a mean over many observers with normal vision in bright light, which the CIE set in 1924 [@cie2019].
+The eye does not respond equally. A watt of green light looks much brighter than a watt of red light, and a watt of infrared light gives no sight at all. Photometry weights the power at each wavelength by the response of a standard eye. The luminous efficiency function $V(\lambda)$ gives this weight (@fig:lit-vlambda). It is 1 at \qty{555}{nm}, in the green, and it falls to 0.107 at \qty{650}{nm} and to 0.038 at \qty{450}{nm}. The function is a mean over many observers with normal vision in bright light, which the CIE set in 1924 [@cie2019].
 
 ::: figure fig:lit-vlambda {fig=e3-01-vlambda width=0.9}
 The luminous efficiency function $V(\lambda)$ of the eye in bright light, from 360 to \qty{830}{nm} [@cie2019]. The points mark the wavelengths of a red pointer (\qty{650}{nm}), the yellow light of sodium (\qty{589}{nm}), a green pointer (\qty{532}{nm}) and the peak (\qty{555}{nm}). Each label gives the luminous efficacy $K_\mathrm{cd} V(\lambda)$ of light of that one wavelength.
@@ -16,9 +16,9 @@ The luminous efficiency function $V(\lambda)$ of the eye in bright light, from 3
 
 The photometric quantities match the radiometric ones, with the lumen in place of the watt:
 
-- The **luminous flux** $\Phi_\mathrm{v}$ of a source, in lumens (lm), matches its power.
+- The luminous flux $\Phi_\mathrm{v}$ of a source, in lumens (lm), matches its power.
 - The **illuminance** $E_\mathrm{v}$ on a surface, in lux ($\mathrm{lx} = \mathrm{lm/m^2}$), matches the irradiance.
-- The **luminous intensity** $I_\mathrm{v}$ of a source in a direction, in candelas ($\mathrm{cd} = \mathrm{lm/sr}$), is the luminous flux in each unit of solid angle. A candle gives about one candela.
+- The luminous intensity $I_\mathrm{v}$ of a source in a direction, in candelas ($\mathrm{cd} = \mathrm{lm/sr}$), is the luminous flux in each unit of solid angle. A candle gives about one candela.
 
 The index v, for visual, tells these quantities from the radiometric ones. The candela is one of the seven base units of the SI [@bipm2019]. Its definition fixes the link between the two systems at one frequency.
 

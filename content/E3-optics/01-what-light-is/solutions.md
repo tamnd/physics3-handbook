@@ -192,15 +192,19 @@ Set $\mathrm{d}b/\mathrm{d}a = 0$, or note that the product of the two terms of 
 :::
 
 ::: solution exr:lit-green-pointer
-(a) The area of the beam is $\pi(\qty{0.75e-3}{m})^2 = \qty{1.77e-6}{m^2}$, so $I = \qty{1.0e-3}{W}/\qty{1.77e-6}{m^2} = \qty{566}{W/m^2}$. By @eq:lit-irradiance, $E_0 = \sqrt{2 \times 566/(2.998 \times 10^8 \times 8.854 \times 10^{-12})} = \qty{653}{V/m}$, and $B_0 = E_0/c = \qty{2.18}{\micro T}$.
+(a) The area of the beam is $\pi(\qty{0.75e-3}{m})^2 = \qty{1.767e-6}{m^2}$, so $I = \qty{1.0e-3}{W}/\qty{1.767e-6}{m^2} = \qty{566}{W/m^2}$. By @eq:lit-irradiance, $E_0 = \sqrt{2 \times 566/(2.998 \times 10^8 \times 8.854 \times 10^{-12})} = \qty{653}{V/m}$, and $B_0 = E_0/c = \qty{2.18}{\micro T}$.
 
 (b) $h\nu = hc/\lambda = \qty{3.73e-19}{J}$, or \qty{2.33}{eV}. The number in each second is $\qty{1.0e-3}{W}/\qty{3.73e-19}{J} = \qty{2.68e15}{s^{-1}}$.
 
-(c) The red beam of \qty{1.0}{mm} had $E_0 = \qty{979}{V/m}$. The green beam has 2.25 times the area, so its irradiance is 2.25 times less and its field is 1.5 times less. The green photon carries $650/532 = 1.22$ times the energy of the red photon, so the same power needs 1.22 times fewer photons: $3.27 \times 10^{15}/1.22 = \num{2.68e15}$.
+(c) The red beam of \qty{1.0}{mm} had $E_0 = \qty{979}{V/m}$. The green beam has 2.25 times the area, so its irradiance is 2.25 times less and its field is 1.5 times less. The green photon carries $650/532 = 1.22$ times the energy of the red photon, so the same power needs 1.22 times fewer photons: $3.27 \times 10^{15}/1.22 = 2.68 \times 10^{15}$.
 :::
 
 ::: answer exr:lit-square-window
 (c) $1.7 \times 10^{-7}$. (d) About 8 periods, \qty{17}{fs}.
+:::
+
+::: hint exr:lit-square-window
+Write $\cos^2$ with the angle $2\omega t$, and integrate the two terms one by one.
 :::
 
 ::: solution exr:lit-square-window
@@ -215,15 +219,15 @@ $$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\lef
 :::
 
 ::: answer exr:lit-taylor
-(a) $2.4 \times 10^{6}$. (b) \qty{4.2e-13}{W}, about \qty{1.2e6}{s^{-1}}. (c) About \qty{260}{m}, so on average 0.004 photons were in the apparatus.
+(a) $2.4 \times 10^{6}$. (b) \qty{4.2e-13}{W}, about \qty{1.2e6}{s^{-1}}. (c) About \qty{250}{m}, so on average 0.004 photons were in the apparatus.
 :::
 
 ::: solution exr:lit-taylor
-(a) The plate needs the same energy for a good picture, so the factor is the ratio of the times: $2000 \times \qty{3600}{s}/\qty{3}{s} = \num{2.4e6}$.
+(a) The plate needs the same energy for a good picture, so the factor is the ratio of the times: $2000 \times \qty{3600}{s}/\qty{3}{s} = 2.4 \times 10^6$.
 
-(b) The weak light has $\qty{1.0e-6}{W}/\num{2.4e6} = \qty{4.2e-13}{W}$. A photon of \qty{550}{nm} carries $hc/\lambda = \qty{3.61e-19}{J}$, so about $4.2 \times 10^{-13}/3.61 \times 10^{-19} = \qty{1.2e6}{s^{-1}}$ photons arrive.
+(b) The weak light has $\qty{1.0e-6}{W}/(2.4 \times 10^6) = \qty{4.2e-13}{W}$. A photon of \qty{550}{nm} carries $hc/\lambda = \qty{3.61e-19}{J}$, so about $(4.2 \times 10^{-13})/(3.61 \times 10^{-19}) = \qty{1.2e6}{s^{-1}}$ photons arrive.
 
-(c) In one second the photons fill a length of \qty{3.0e8}{m} of the beam, so they are $\qty{3.0e8}{m}/\num{1.2e6} = \qty{260}{m}$ apart. In \qty{1}{m} of apparatus there is on average $1/260 = 0.004$ photon. So almost always the box held no photon or one, and the fringes still formed. The numbers of (b) are not Taylor's own, but any reasonable values give a distance much larger than the box.
+(c) In one second the photons fill a length of \qty{3.0e8}{m} of the beam, so they are $\qty{3.0e8}{m}/(1.2 \times 10^6) = \qty{250}{m}$ apart. In \qty{1}{m} of apparatus there is on average $1/250 = 0.004$ photon. So almost always the box held no photon or one, and the fringes still formed. The numbers of (b) are not Taylor's own, but any reasonable values give a distance much larger than the box.
 :::
 
 ::: answer exr:lit-diver
@@ -293,7 +297,7 @@ $$ \frac{1}{T}\int_0^T E_0^2\cos^2(\omega t)\,\mathrm{d}t = \frac{E_0^2}{2T}\lef
 ::: solution exr:lit-lux-to-watts
 (a) $I = E_\mathrm{v}/K = \qty{100000}{lx}/\qty{100}{lm/W} = \qty{1000}{W/m^2}$. The air scatters and absorbs about a quarter of the light, and more when the Sun is low.
 
-(b) The area of the spot is $\pi(\qty{1.5e-3}{m})^2 = \qty{7.07e-6}{m^2}$, and the luminous flux of the red beam is \qty{0.073}{lm}. So $E_\mathrm{v} = 0.073/7.07 \times 10^{-6} = \qty{1.0e4}{lx}$.
+(b) The area of the spot is $\pi(\qty{1.5e-3}{m})^2 = \qty{7.07e-6}{m^2}$, and the luminous flux of the red beam is \qty{0.073}{lm}. So $E_\mathrm{v} = 0.073/(7.07 \times 10^{-6}) = \qty{1.0e4}{lx}$.
 
 (c) The green beam has \qty{0.60}{lm}, so $E_\mathrm{v} = \qty{8.6e4}{lx}$. The red spot has a tenth of the illuminance of sunlight, and the green spot almost as much as sunlight. The irradiance of both spots is \qty{141}{W/m^2}, a tenth of sunlight: the eye weights the green light more.
 :::

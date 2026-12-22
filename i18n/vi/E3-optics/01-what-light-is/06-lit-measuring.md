@@ -1,7 +1,7 @@
 ---
 title: Có bao nhiêu ánh sáng
 source: content/E3-optics/01-what-light-is/06-lit-measuring.md
-source_hash: "42aad721"
+source_hash: "9bf0f657"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Hộp của một bóng đèn ghi "800 lm", và cảm biến ánh sáng của m�
 
 Phép đo bức xạ đo ánh sáng như năng lượng. Các đại lượng của nó là công suất của một nguồn, tính bằng oát, và độ rọi năng lượng của @def:lit-irradiance, tính bằng oát trên mét vuông. Một đầu thu đáp ứng như nhau với mọi bước sóng đo được các đại lượng này.
 
-Mắt không đáp ứng như nhau. Một oát ánh sáng lục trông sáng hơn nhiều so với một oát ánh sáng đỏ, và một oát ánh sáng hồng ngoại hoàn toàn không cho cảm giác nhìn thấy. Phép đo quang gán cho công suất ở mỗi bước sóng một trọng số bằng đáp ứng của một mắt chuẩn. **Hàm hiệu suất sáng** $V(\lambda)$ cho trọng số này (@fig:lit-vlambda). Nó bằng 1 ở \qty{555}{nm}, trong vùng lục, và giảm xuống 0,107 ở \qty{650}{nm} và 0,038 ở \qty{450}{nm}. Hàm này là giá trị trung bình của nhiều người quan sát có thị lực bình thường trong ánh sáng mạnh, do CIE ấn định năm 1924 [@cie2019].
+Mắt không đáp ứng như nhau. Một oát ánh sáng lục trông sáng hơn nhiều so với một oát ánh sáng đỏ, và một oát ánh sáng hồng ngoại hoàn toàn không cho cảm giác nhìn thấy. Phép đo quang gán cho công suất ở mỗi bước sóng một trọng số bằng đáp ứng của một mắt chuẩn. Hàm hiệu suất sáng $V(\lambda)$ cho trọng số này (@fig:lit-vlambda). Nó bằng 1 ở \qty{555}{nm}, trong vùng lục, và giảm xuống 0,107 ở \qty{650}{nm} và 0,038 ở \qty{450}{nm}. Hàm này là giá trị trung bình của nhiều người quan sát có thị lực bình thường trong ánh sáng mạnh, do CIE ấn định năm 1924 [@cie2019].
 
 ::: figure fig:lit-vlambda {fig=e3-01-vlambda width=0.9}
 Hàm hiệu suất sáng $V(\lambda)$ của mắt trong ánh sáng mạnh, từ 360 tới \qty{830}{nm} [@cie2019]. Các điểm đánh dấu bước sóng của một bút laser đỏ (\qty{650}{nm}), ánh sáng vàng của natri (\qty{589}{nm}), một bút laser lục (\qty{532}{nm}) và đỉnh (\qty{555}{nm}). Mỗi nhãn cho hiệu suất phát sáng $K_\mathrm{cd} V(\lambda)$ của ánh sáng chỉ có đúng bước sóng đó.
@@ -20,9 +20,9 @@ Hàm hiệu suất sáng $V(\lambda)$ của mắt trong ánh sáng mạnh, từ 
 
 Các đại lượng của phép đo quang tương ứng với các đại lượng của phép đo bức xạ, với lumen thay cho oát:
 
-- **Quang thông** $\Phi_\mathrm{v}$ của một nguồn, tính bằng lumen (lm), tương ứng với công suất của nó.
+- Quang thông $\Phi_\mathrm{v}$ của một nguồn, tính bằng lumen (lm), tương ứng với công suất của nó.
 - **Độ rọi** $E_\mathrm{v}$ trên một bề mặt, tính bằng lux ($\mathrm{lx} = \mathrm{lm/m^2}$), tương ứng với độ rọi năng lượng.
-- **Cường độ sáng** $I_\mathrm{v}$ của một nguồn theo một hướng, tính bằng candela ($\mathrm{cd} = \mathrm{lm/sr}$), là quang thông trên mỗi đơn vị góc khối. Một ngọn nến cho khoảng một candela.
+- Cường độ sáng $I_\mathrm{v}$ của một nguồn theo một hướng, tính bằng candela ($\mathrm{cd} = \mathrm{lm/sr}$), là quang thông trên mỗi đơn vị góc khối. Một ngọn nến cho khoảng một candela.
 
 Chỉ số v, viết tắt của visual (thị giác), phân biệt các đại lượng này với các đại lượng của phép đo bức xạ. Candela là một trong bảy đơn vị cơ bản của SI [@bipm2019]. Định nghĩa của nó cố định mối liên hệ giữa hai hệ ở một tần số.
 

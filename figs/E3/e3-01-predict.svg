@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.54pt" height="160.7pt" viewBox="0 0 247.54 160.7">
 <!-- figure e3-01-predict from figs/E3/e3-01-predict.py, function predict; fig:lit-predict -->
-<metadata id="m3-figure">{"name": "e3-01-predict", "source": "figs/E3/e3-01-predict.py", "function": "predict", "labels": ["fig:lit-predict"], "sha256": "f0bfbf61b5e84665be92e5fc55db35d1a55998d0098b4d3a090b6c05cf4c143b", "alt": "A card lies flat, high above a floor, with a small square hole in the middle; an inset shows the hole, 2 millimetres on a side. Sunlight comes from straight above. Lines from the Sun pass through the hole and spread a little on the way down to the floor, 2.0 metres below, where a question mark marks the patch of light."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-predict", "source": "figs/E3/e3-01-predict.py", "function": "predict", "labels": ["fig:lit-predict"], "sha256": "4aa419e50b4274cf4b0d6b707e87a9a6828de2d73f76ec7a39362274a88d0eea", "alt": "A card lies flat, high above a floor, with a small square hole in the middle; an inset shows the hole, 2 millimetres on a side. Sunlight comes from straight above. Lines from the Sun pass through the hole and spread a little on the way down to the floor, 2.0 metres below, where a question mark marks the patch of light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -119,7 +119,7 @@ A thin glass plate with $n = 1.52$ is put into one of two beams of red light of 
 ::: exercise exr:lit-desk-lamp {level=2 kind=computation}
 A small lamp with the luminous intensity \qty{100}{cd} in all downward directions hangs at the height $h = \qty{0.50}{m}$ above a desk (@fig:lit-exr-desk-lamp). (a) Use @eq:lit-inverse-square to show that the illuminance at the distance $x$ from the point under the lamp is $E_\mathrm{v} = I_\mathrm{v}h/(h^2 + x^2)^{3/2}$. (b) Find the illuminance at $x = 0$ and at $x = \qty{0.50}{m}$. (c) At what distance $x$ is the illuminance half of its value under the lamp? (d) A book lies at $x = \qty{0.50}{m}$. At what height of the lamp is the illuminance on the book largest, and what is it?
 
-::: figure fig:lit-exr-desk-lamp {fig=e3-01-exr-desk-lamp width=0.8}
+::: figure fig:lit-exr-desk-lamp {fig=e3-01-exr-desk-lamp width=0.9}
 A small lamp at the height $h$ above a desk. The light reaches a point at the distance $x$ along the desk from the distance $r = \sqrt{h^2 + x^2}$, at the angle $\theta$ from the vertical, where $\cos\theta = h/r$. The curve shows the illuminance along the desk for $h = \qty{0.50}{m}$.
 :::
 :::
