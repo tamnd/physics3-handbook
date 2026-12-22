@@ -253,3 +253,45 @@ The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ 
 ::: hint exr:fsr-co2-quadratic
 Add a third column $x_i^2$ to the matrix of the fit of @eq:mtx-normal, and solve the three normal equations. With $x$ centred on 2020, the sums of the odd powers of $x$ are zero, so $b$ is the slope of the line. Then do the steps of @ex:fsr-co2-cycle on the new residuals.
 :::
+
+## The lab
+
+::: answer exr:fsr-lab-predict
+(a) $P_3/P_1 = 3.26$, or 10.3 dB. (b) The harmonic 3, at \qty{600}{Hz}. (c) 1.8 percent above the measured ratio.
+:::
+
+::: solution exr:fsr-lab-predict
+(a) The square wave has $A_3/A_1 = 1/3$, and the chain multiplies the harmonic $n$ by $H_n$. So $P_3/P_1 = (1/3)(H_3/H_1) = (1/3)(89.7/9.16) = 3.26$, and $20\log_{10} 3.26 = 10.3$ dB by @eq:fsr-decibels.
+
+(b) The lines go as $H_n/n$: 9.16, 29.9, 21.2 and 13.8 for $n = 1$, 3, 5 and 7. The harmonic 3 is the highest, and the fundamental the lowest.
+
+(c) The measured $3.207(5)$ is 1.8 percent lower than 3.26. The prediction uses $H_3/H_1$, which has an error of 2.0 percent from the scatter of the sines, so the two agree within one uncertainty.
+:::
+
+::: answer exr:fsr-lab-sawtooth
+(a) Lines at every multiple of \qty{200}{Hz}. (b) $P_1 = 5.83$ and $P_3 = 19.0$, half of those of the square wave. (c) The ratio is $H_3/(3H_1)$ for both. The lines at 400, 800 and \qty{1200}{Hz}, and the half height, tell them apart.
+:::
+
+::: solution exr:fsr-lab-sawtooth
+(a) The sawtooth has no half-wave symmetry, so it has all the harmonics, the even ones too. The lines at 400, 800 and \qty{1200}{Hz} are now as strong as $1/n$ times the chain, not 36 dB down.
+
+(b) $P_1 = (2/\pi) \times 9.16 = 5.83$ and $P_3 = 2/(3\pi) \times 89.7 = 19.0$. The square wave gives $(4/\pi) \times 9.16 = 11.7$ and $4/(3\pi) \times 89.7 = 38.1$, twice as much, because $4A/(n\pi)$ is twice $2A/(n\pi)$.
+
+(c) For both waves $\lvert b_3\rvert/\lvert b_1\rvert = 1/3$, so $P_3/P_1 = H_3/(3H_1) = 3.26$. The odd lines alone cannot tell the two waves apart. The even lines can, and so can the height of the fundamental, if the volume stays the same.
+:::
+
+::: answer exr:fsr-lab-bins
+(a) \qty{85.3}{ms}, 17.07 periods. (b) 17.07, 51.2, 85.33 and 119.47 steps. (c) 0.997 and 0.867; $P_7/P_1$ reads 13 percent low. (d) The sine at each frequency falls at the same place between the points. (e) \qty{199.2}{Hz}.
+:::
+
+::: solution exr:fsr-lab-bins
+(a) $4096/48000 = \qty{85.3}{ms}$, and $\qty{85.3}{ms} \times \qty{200}{Hz} = 17.07$ periods.
+
+(b) $200/11.72 = 17.07$, $600/11.72 = 51.2$, $1000/11.72 = 85.33$ and $1400/11.72 = 119.47$.
+
+(c) At \qty{200}{Hz}, $\delta = 0.07$ and the factor is $0.997$. At \qty{1400}{Hz}, $\delta = 0.47$ and the factor is $0.867$. So $P_7/P_1$ reads $0.867/0.997 = 0.870$ of its value, 13 percent low.
+
+(d) The sine of \qty{1400}{Hz} falls at the same place, so $H_7$ reads 13 percent low by the same factor. In @eq:fsr-lab-ratio the factor appears in $P_7$ and in $H_7$, and it cancels. The same holds for the response of the speaker, the microphone and the room.
+
+(e) A tone of exactly 17 steps, $17 \times 48000/4096 = \qty{199.2}{Hz}$, puts the harmonic $n$ on the point $17n$, so $\delta = 0$ for every harmonic.
+:::
