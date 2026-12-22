@@ -11,13 +11,13 @@ title: Solutions
 ::: solution exr:dst-lab-calib
 (a) By @eq:dst-lab-scale
 $$ \theta_\mathrm{px} = \frac{\qty{7.32}{m}}{\qty{22.0}{m} \times 1048} = \qty{3.175e-4}{rad} = \qty{0.01819}{°} . $$
-(b) The points lie on a line through the origin, $n_\mathrm{c} = (\ell/d_\mathrm{c})/\theta_\mathrm{px}$, so the slope is $1/\theta_\mathrm{px}$, the focal length of the camera in pixels. The fit through the origin gives the slope $\sum x n / \sum x^2 = 2314.9/0.73462 = 3151$ pixels a radian, with $x = \ell/d_\mathrm{c}$. So $\theta_\mathrm{px} = 1/3151 = \qty{3.173e-4}{rad}$, 0.05 percent below (a). The fit uses all six photos, and a wrong distance in one of them shows as a point off the line. (c) By @eq:dst-lab-pixels
+(b) The points lie on a line through the origin, $n_\mathrm{c} = (\ell/d_\mathrm{c})/\theta_\mathrm{px}$, so the slope is $1/\theta_\mathrm{px}$, the focal length of the camera in pixels. The fit through the origin gives the slope $\sum x n / \sum x^2 = 2314.9/0.73462 = 3151.2$ pixels a radian, with $x = \ell/d_\mathrm{c}$. So $\theta_\mathrm{px} = 1/3151.2 = \qty{3.173e-4}{rad}$, 0.05 percent below (a). The fit uses all six photos, and a wrong distance in one of them shows as a point off the line. (c) By @eq:dst-lab-pixels
 $$ d_0 = \frac{\qty{4.00}{m}}{\qty{3.173e-4}{rad} \times 52.0} = \qty{242.4}{m} , $$
-with the uncertainty $1.0/52.0 = 1.9$ percent, $\qty{4.7}{m}$, from the shift. By @eq:dst-lab-hill, $1/d = 1/\qty{242.4}{m} + 1/\qty{25000}{m}$ gives $d = \qty{240.1}{m}$. The correction, 1 percent, is half the uncertainty. It costs nothing, so apply it, but an error in the distance of the mountain hardly matters. (d) At 2× each pixel covers $\qty{1.587e-4}{rad}$, so $d_0 = \qty{484.8}{m}$ and $d = \qty{475.6}{m}$, about $\qty{476}{m}$. The scale at 1× takes each pixel as twice its true angle and gives half the distance.
+with the uncertainty $1.0/52.0 = 1.9$ percent, $\qty{4.7}{m}$, from the shift. By @eq:dst-lab-hill, $1/d = 1/\qty{242.4}{m} + 1/\qty{25000}{m}$ gives $d = \qty{240.1}{m}$. The correction, 1 percent, is half the uncertainty. It costs nothing, so apply it, but an error in the distance of the mountain hardly matters. (d) At 2× each pixel covers half the angle, so $d_0 = 2 \times \qty{242.4}{m} = \qty{484.8}{m}$ and $d = \qty{475.6}{m}$, about $\qty{476}{m}$. The scale at 1× takes each pixel as twice its true angle and gives half the distance.
 :::
 
 ::: answer exr:dst-lab-baseline
-(a) $\qty{30.7}{m}$. (b) $\qty{13.8}{m}$. (c) 30 pairs. (d) No: the scale alone is 0.509 percent.
+(a) $\qty{30.7}{m}$. (b) $\qty{13.8}{m}$. (c) 30 pairs. (d) No: the scale by itself is 0.509 percent.
 :::
 
 ::: solution exr:dst-lab-baseline

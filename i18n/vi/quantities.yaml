@@ -581,7 +581,6 @@ centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằn
 coefficient of a calibration: hệ số của phép hiệu chuẩn
 standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp
 # A1 chapter 6, section 06 (part D)
-shift in pixels between two photos: độ dịch tính bằng điểm ảnh giữa hai ảnh
 pixels from the hill to the tower in the photo from A: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ A
 pixels from the hill to the tower in the photo from B: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ B
 angular scale of a camera, the angle of one pixel: thang góc của máy ảnh, góc của một điểm ảnh

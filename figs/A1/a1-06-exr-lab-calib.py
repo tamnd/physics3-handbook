@@ -47,4 +47,4 @@ def exr_lab_calib(c):
                   xticklabels=["0", "0.1", "0.2", "0.3", "0.4", "0.5"])
     for x, n in zip(X, N):
         c.point((x, n), r=1.9)
-    c.text((0.02, 1600), "posts 7.32 m apart, photos from 14 m to 34 m", pos="right", gap=2)
+    c.text((0.02, 1480), "posts 7.32 m apart, photos from 14 m to 34 m", pos="right", gap=2, halo=True)

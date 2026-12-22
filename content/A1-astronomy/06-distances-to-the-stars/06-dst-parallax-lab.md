@@ -21,13 +21,13 @@ Without the correction the result is too far by the fraction $d_0/d_\mathrm{H}$ 
 ::: example ex:dst-lab-tower (A tower from a baseline of 5 m)
 From the two ends of a baseline $b = \qty{5.0}{m}$ a tower shifts by $\qty{1.2}{°}$ against a hill far behind it. The shift is read to $\qty{0.05}{°}$ and the baseline to $\qty{0.02}{m}$. How far is the tower? What changes if the hill is only $\qty{3.0}{km}$ away?
 
-In radians the shift is $\varpi = \qty{1.2}{°} = \qty{0.02094}{rad}$, so by @eq:dst-lab-distance
+In radians the shift is $\varpi = 1.2 \times \pi/180 = \qty{0.02094}{rad}$, so by @eq:dst-lab-distance
 $$ d = \frac{b}{\varpi} = \frac{\qty{5.0}{m}}{\qty{0.02094}{rad}} = \qty{239}{m} . $$
 The relative uncertainties of the shift and the baseline are $0.05/1.2 = 0.042$ and $0.02/5.0 = 0.004$. They add in quadrature to $\sqrt{0.042^2 + 0.004^2} = 0.042$, or 4.2 percent, so $d = \qty{239}{m} \pm \qty{10}{m}$.
 
 A hill at $d_\mathrm{H} = \qty{3.0}{km}$ moves by $b/d_\mathrm{H} = \qty{0.00167}{rad} = \qty{0.095}{°}$, and the tower moves by $\qty{1.2}{°} + \qty{0.095}{°} = \qty{1.295}{°}$ against fixed directions. By @eq:dst-lab-hill
 $$ \frac{1}{d} = \frac{1}{\qty{239}{m}} + \frac{1}{\qty{3000}{m}} , \qquad d = \qty{221}{m} . $$
-Without the correction the result is too far by $\qty{239}{m}/\qty{3000}{m} = 0.08$, or 8 percent, twice its uncertainty.
+Without the correction the result is too far by the fraction $\qty{239}{m}/\qty{3000}{m} = 0.080$ of $d$, twice its uncertainty.
 :::
 
 ## From pixels to an angle
@@ -112,12 +112,12 @@ The uncertainty of $1/d$ is that of $1/d_0$, 2.40 percent of it, and that of $1/
 Had the scale and the baseline been divided by $\sqrt{5}$, as if their errors were independent, the uncertainty would be 2.33 percent instead of 2.40. With five pairs the scatter of the shift rules. With 100 pairs of the same scatter the shift adds 0.52 percent, and the total is 0.80 percent, not 0.52. The scale and the baseline set a floor of 0.61 percent that more pairs cannot lower. @fig:dst-lab-readers sets the result beside nine other readers.
 
 ::: figure fig:dst-lab-readers {fig=a1-06-lab-readers width=0.9}
-Simulated results, not measurements: the distance $d$ of a tower that ten readers find, each with their own phone, tower and hill, divided by the distance $d_\mathrm{map}$ on the map, with the bar of its uncertainty. The hollow circles are the same readings without the correction for the hill, @eq:dst-lab-hill. On the dashed line the result equals the map.
+Simulated results, not measurements: the distance $d$ of a tower that ten readers find, divided by the distance $d_\mathrm{map}$ on the map, with the bar of its uncertainty. Each reader has their own phone, tower and hill. The hollow circles are the same readings without the correction for the hill, @eq:dst-lab-hill. On the dashed line the result equals the map.
 :::
 
 *Your record.* Make the same tables with your own photos. Give the scale from the calibration and from the field of view, the shifts of the pairs, the distance with its uncertainty, and the distance on the map.
 
-*What the method cannot do.* The shift falls as $1/d$. At $\qty{5}{km}$ a baseline of $\qty{6}{m}$ shifts the tower by 3.6 pixels of the sample phone, and an error of 1 pixel is 28 percent of it. The method needs the distance of the hill from a map, unless the hill is 100 times farther than the tower. A star has the same trouble, since the far stars that it shifts against have small parallaxes of their own. A lens bends the photo near its edges, so keep the tower and the hill near the middle. Hot air over roofs and roads makes the edge of the tower shimmer by a pixel or more. Nor can a phone reach the stars. A star at 1 pc shifts by $1$ over a baseline of 1 au, @eq:dst-parallax, which is 0.015 pixel of this phone. That needs a telescope, or a satellite such as Gaia, @sec:dst-gaia.
+*What the method cannot do.* The shift falls as $1/d$. At $\qty{5}{km}$ a baseline of $\qty{6}{m}$ shifts the tower by 3.6 pixels of the sample phone, and an error of 1 pixel is 28 percent of it. The method needs the distance of the hill from a map, unless the hill is 100 times farther than the tower. A star has the same trouble, since the far stars that it shifts against have small parallaxes of their own. A lens bends the photo near its edges, so keep the tower and the hill near the middle. Hot air over roofs and roads makes the edge of the tower shimmer by a pixel or more. Nor can a phone reach the stars. A star at 1 pc shifts by $\qty{1}{″}$ over a baseline of 1 au, @eq:dst-parallax, which is 0.015 pixel of this phone. That needs a telescope, or a satellite such as Gaia, @sec:dst-gaia.
 
 ::: safety
 Stay on public paths and open ground, off roads and private land, and ask before you set up in a school ground or a yard. Do not stand in traffic or in the road for a photo: choose a baseline where both ends are safe. Work with another person, who watches for cars and bicycles while you look at the screen. Do not climb onto a wall or a roof for a better view, and keep the tripod and the tape out of the way of people who walk past.
