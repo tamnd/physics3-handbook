@@ -44,5 +44,5 @@ def skateboard(c):
     c.arrow(b, (hx + F, hy - DY), color="ink", width=style.VECTOR)
     c.equal_marks(a, (hx - F, hy + DY), 1)
     c.equal_marks(b, (hx + F, hy - DY), 1)
-    c.label((hx - F, hy + DY), r"\mathbf{F}_\text{BW}", pos="above right", gap=3)
-    c.label((hx + F, hy - DY), r"\mathbf{F}_\text{WB}", pos="below", gap=3)
+    c.label((hx - F / 2, hy + DY), r"\mathbf{F}_\text{BW}", pos="above", gap=3)
+    c.label((hx + F / 2, hy - DY), r"\mathbf{F}_\text{WB}", pos="below", gap=3)

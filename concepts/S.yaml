@@ -385,6 +385,7 @@
 - id: system-and-surroundings
   term:
     en: system
+    vi: hệ
   forms:
     en: [systems]
   home: S14/08-newtons-third-law/04-trd-systems

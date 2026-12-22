@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188.83pt" height="136.39pt" viewBox="0 0 188.83 136.39">
 <!-- figure s14-08-exr-skateboard from figs/S14/s14-08-exr-skateboard.py, function skateboard; fig:trd-exr-skateboard -->
-<metadata id="m3-figure">{"name": "s14-08-exr-skateboard", "source": "figs/S14/s14-08-exr-skateboard.py", "function": "skateboard", "labels": ["fig:trd-exr-skateboard"], "sha256": "5bfeb3ccfbc1f5906f2ee48c92d2e25927d0d3c9427875dc06f9cc691ead8edf", "alt": "A stick boy stands on a skateboard on the ground and faces a tall wall on his left. His arm is level, and his hand touches the wall. At the hand two arrows of the same length, each with one small stroke. The upper arrow points left into the wall, marked F B W. The lower arrow points right, away from the wall, marked F W B."}</metadata>
+<metadata id="m3-figure">{"name": "s14-08-exr-skateboard", "source": "figs/S14/s14-08-exr-skateboard.py", "function": "skateboard", "labels": ["fig:trd-exr-skateboard"], "sha256": "c94c64274b377f965811847d463b169e892e12c40dff5a36d237e04b66a73f60", "alt": "A stick boy stands on a skateboard on the ground and faces a tall wall on his left. His arm is level, and his hand touches the wall. At the hand two arrows of the same length, each with one small stroke. The upper arrow points left into the wall, marked F B W. The lower arrow points right, away from the wall, marked F W B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -163,17 +163,17 @@
 <use xlink:href="#glyph-0-2" x="37.551" y="17.799"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="36.658" y="41.499"/>
+<use xlink:href="#glyph-1-0" x="37.222" y="40.624"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="41.523" y="43.373"/>
-<use xlink:href="#glyph-2-1" x="45.022" y="43.373"/>
+<use xlink:href="#glyph-2-0" x="42.087" y="42.498"/>
+<use xlink:href="#glyph-2-1" x="45.586" y="42.498"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="72.046" y="65.225"/>
+<use xlink:href="#glyph-1-0" x="60.448" y="65.225"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="76.911" y="67.1"/>
-<use xlink:href="#glyph-2-0" x="82.571" y="67.1"/>
+<use xlink:href="#glyph-2-1" x="65.313" y="67.1"/>
+<use xlink:href="#glyph-2-0" x="70.972" y="67.1"/>
 </g>
 </svg>

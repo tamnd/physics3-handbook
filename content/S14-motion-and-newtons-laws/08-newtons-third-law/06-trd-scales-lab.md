@@ -11,7 +11,7 @@ The lab tests the law in three cases. In the first run a door holds one scale, s
 ::: lab lab:trd-two-scales (The two pulls between two scales) {kind=home kit=phone}
 *Goal.* Hook two spring scales together, and record the reading of each scale while you pull, in three runs. Then test that the two readings are the same at each instant, and that the graph of one reading against the other is a straight line through the origin with the slope 1.
 
-*Kit.* Two spring scales of the same kind, with a hook and a dial, and a range of about \qty{50}{N}. Luggage scales with a dial work well. A short strong string. A door with a firm handle, in a door that opens away from you. A friend. A phone that records video, and a chair to hold it. If you can, a third person who films the third run. Masking tape and a pen.
+*Kit.* Two spring scales of the same kind, with a hook and a dial, and a range of about \qty{50}{N}. Luggage scales with a dial work well. A short strong string. A door with a firm handle that opens away from you. A friend. A phone that records video, and a chair to hold it. If you can, a third person who films the third run. Masking tape and a pen.
 
 *Set-up.* @fig:trd-scales-setup shows the set-up. Mark the scales A and B with tape. Lay each scale flat on a table with nothing on its hook. Check that it reads zero, and set the zero if the scale has a knob for it. Hook the hook of A into the hook of B. Put the phone on the chair, so that the video shows both dials and their marks. If your scales read in kilograms, multiply each reading by $\const{g}$ to get the force in newtons. Chapter 9 explains this rule.
 
@@ -76,7 +76,7 @@ The readings of the two scales agree at every instant, within the errors of the 
 
 The first run shows that a door can pull back as hard as you pull, although it does nothing. Scale B, held by the door, pulls on scale A as hard as scale A pulls on it. A body does not need to be alive or to "try" to pull back.
 
-The third run shows that the law holds while the bodies speed up, and while one person "wins". You pull your friend forward, but she pulls you back just as hard. Your friend speeds up because of the forces on her: the pull of the scale is larger than the backward push of the floor on her feet. You speed up because the forward push of the floor on your feet is larger than the pull of the scale on you, @sec:trd-walking. The two forces of the pair act on different bodies, so you cannot compare them to find out who wins. @mis:trd-bigger-pushes comes back to this idea.
+The third run shows that the law holds while the bodies speed up, and while one person "wins". You pull your friend forward, but she pulls you back as hard. Your friend speeds up because of the forces on her: the pull of the scale is larger than the backward push of the floor on her feet. You speed up because the forward push of the floor on your feet is larger than the pull of the scale on you, @sec:trd-walking. The two forces of the pair act on different bodies, so you cannot compare them to find out who wins. @mis:trd-bigger-pushes comes back to this idea.
 
 Three effects can change all the readings of a run in the same way. They are systematic errors, and more readings do not remove them.
 

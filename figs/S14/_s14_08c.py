@@ -241,9 +241,10 @@ assert [f(x, 2) for x in _cross] == ["0.11", "0.19", "0.45", "0.54"], _cross
 
 
 # ------------------------------------------------------------------------------------------------ drawing helpers
-def kid(c, foot, h=1.0, facing=1, arm=-60.0, lean=0.0, color="ink"):
+def kid(c, foot, h=1.0, facing=1, arm=-60.0, lean=0.0, color="ink", back=True):
     """A stick person of height h with the middle of the feet at `foot`, facing right (facing=1) or left (-1).
     arm is the angle of the front arm in degrees (0 points forward), and lean moves the top of the body forward.
+    With back=False the back arm is left out (it lies behind the front arm).
     Gives back the front hand and the two feet."""
     x, y = foot
     s = facing
@@ -259,7 +260,8 @@ def kid(c, foot, h=1.0, facing=1, arm=-60.0, lean=0.0, color="ink"):
     a = math.radians(arm)
     hand = sh + 0.32 * h * np.array([s * math.cos(a), math.sin(a)])
     c.path([tuple(sh), tuple(hand)], color=color, width=style.CURVE)
-    c.path([tuple(sh), tuple(sh + (-s * 0.1 * h, -0.27 * h))], color=color, width=style.CURVE)
+    if back:
+        c.path([tuple(sh), tuple(sh + (-s * 0.1 * h, -0.27 * h))], color=color, width=style.CURVE)
     return hand, feet
 
 

@@ -11,7 +11,7 @@ When you walk, your back foot pushes on the ground, down and backward. By the th
 The push of the ground on the foot has two parts. The part at right angles to the ground is the up push of the surface; Chapter 9 names it the normal force. The part along the ground is friction (Chapter 10). Friction acts where two surfaces touch, and it opposes their sliding over each other. Your foot tries to slide backward over the ground. So the friction of the ground on your foot points forward, in the direction in which you walk, @fig:trd-walk-foot.
 
 ::: figure fig:trd-walk-foot {fig=s14-08-walk-foot width=1}
-The push of the ground on a bare foot, in its two parts: the up push of the surface and the friction of the ground. Not to scale. (a) At the push-off, the foot would slide backward, so the friction points forward. (b) Just after the landing, the foot would slide forward, so the friction points backward. Look at each dashed arrow: it shows the slide on smooth ice, and the friction points the other way.
+The push of the ground on a bare foot, in its two parts: the up push of the surface and the friction of the ground. Not to scale. (a) At the push-off, the foot would slide backward, so the friction points forward. (b) Soon after the landing, the foot would slide forward, so the friction points backward. Look at each dashed arrow: it shows the slide on smooth ice, and the friction points the other way.
 :::
 
 The partner of the forward friction is the friction of your foot on the ground, backward. It acts on the Earth. The Earth gets the same push as you, but its mass is about $10^{23}$ times larger, so its acceleration is too small to notice (@sec:trd-third-law).
@@ -30,7 +30,7 @@ The push of the ground on the left foot of a walker of \qty{74.3}{kg}, measured 
 
 Read the up part first. It has two humps, of \qty{833.2}{N} at \qty{0.143}{s} and \qty{754.3}{N} at \qty{0.497}{s}, with a dip to \qty{562.1}{N} between them. For most of the step this is the only foot on the ground. Then, while the up push is larger than the weight, the net force on the walker points up, and his velocity changes upward. In the dip the net force points down. The body of a walker rises and falls a little at each step.
 
-Now read the forward part. Just after the landing it is negative: the ground pushes the foot backward, because the foot lands in front of the body and tries to slide forward. The friction opposes this sliding, as always. At \qty{0.380}{s} the force turns forward, and the foot pushes off.
+Now read the forward part. Soon after the landing it is negative: the ground pushes the foot backward, because the foot lands in front of the body and tries to slide forward. The friction opposes this sliding, as always. At \qty{0.380}{s} the force turns forward, and the foot pushes off.
 
 A force graph tells how the velocity changes. In @sec:snd-changing-force the area under the acceleration-time graph gave the change of velocity. The acceleration graph of a force has the same shape as the force graph, divided by the mass. The net force along the walkway is the sum of the pushes of the ground on both feet (the push of the air is small). So the push of each foot adds its own area. The areas in @fig:trd-walk-grf are \qty{-22.12}{N s} for the backward part and \qty{22.01}{N s} for the forward part. Divided by the mass, they give
 $$ \Delta v_\text{back} = \frac{\qty{-22.12}{N s}}{\qty{74.3}{kg}} = \qty{-0.298}{m/s}, \qquad \Delta v_\text{forward} = \frac{\qty{22.01}{N s}}{\qty{74.3}{kg}} = \qty{0.296}{m/s}. $$
