@@ -46,6 +46,24 @@
     vi: bóng không xoáy
   home: B1/01-kicks-and-throws/04-kck-spinning-paths
   prerequisites: [magnus-force, drag-crisis]
+- id: conventional-swing
+  term:
+    en: conventional swing
+    vi: lượn thuận
+  home: B1/01-kicks-and-throws/05-kck-sports
+  prerequisites: [drag-crisis]
+- id: swing-coefficient
+  term:
+    en: swing coefficient
+    vi: hệ số lượn
+  home: B1/01-kicks-and-throws/05-kck-sports
+  prerequisites: [conventional-swing, lift-coefficient]
+- id: reverse-swing
+  term:
+    en: reverse swing
+    vi: lượn ngược
+  home: B1/01-kicks-and-throws/05-kck-sports
+  prerequisites: [conventional-swing]
 - id: ground-reaction-force
   term:
     en: ground reaction force

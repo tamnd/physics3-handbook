@@ -45,11 +45,11 @@ title: Solutions
 ## Problems
 
 ::: answer exr:kck-womens-shot
-(a) $v_t = \qty{129}{m/s}$ and $(v/v_t)^2 = 0.0101$. (b) About 0.8 percent. (c) Yes.
+(a) $v_t = \qty{129}{m/s}$ and $(v/v_t)^2 = 0.0102$. (b) About 0.8 percent. (c) Yes.
 :::
 
 ::: solution exr:kck-womens-shot
-(a) $A = \pi (\qty{0.10}{m})^2/4 = \qty{7.85e-3}{m^2}$. Then $v_t = \sqrt{2 \times \qty{4.0}{kg} \times \const{g}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{7.85e-3}{m^2})} = \qty{129}{m/s}$, and $(13/129)^2 = 0.0101$. (b) At $\qty{45}{°}$ the loss is about $0.78 \times 0.0101 = 0.0079$, or 0.8 percent. (c) The ratio is far below $0.13$, so the model without air is good to better than 1 percent. The height of the release matters much more than the air.
+(a) $A = \pi (\qty{0.10}{m})^2/4 = \qty{7.85e-3}{m^2}$. Then $v_t = \sqrt{2 \times \qty{4.0}{kg} \times \const{g}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{7.85e-3}{m^2})} = \qty{129}{m/s}$, and $(13/129)^2 = 0.0102$. (b) At $\qty{45}{°}$ the loss is about $0.78 \times 0.0102 = 0.0080$, or 0.8 percent. (c) The ratio is far below $0.13$, so the model without air is good to better than 1 percent. The height of the release matters much more than the air.
 :::
 
 ::: answer exr:kck-volleyball
@@ -57,7 +57,7 @@ title: Solutions
 :::
 
 ::: solution exr:kck-volleyball
-(a) $A = \pi (\qty{0.21}{m})^2/4 = \qty{0.0346}{m^2}$, so $L_\mathrm{D} = 2 \times \qty{0.27}{kg}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{0.0346}{m^2}) = \qty{26.0}{m}$, and $v_t = \sqrt{g L_\mathrm{D}} = \qty{16.0}{m/s}$ by @eq:kck-drag-length-vt. (b) By @eq:kck-speed-decay, $v = \qty{20}{m/s} \times e^{-18/26.0} = \qty{10.0}{m/s}$: the ball loses half its speed over the court. (c) $(20/16.0)^2 = 1.57$, far above $0.13$. The drag is larger than the weight at the serve, and the model without air fails.
+(a) $A = \pi (\qty{0.21}{m})^2/4 = \qty{0.03464}{m^2}$, so $L_\mathrm{D} = 2 \times \qty{0.27}{kg}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{0.03464}{m^2}) = \qty{25.98}{m}$, and $v_t = \sqrt{g L_\mathrm{D}} = \qty{15.96}{m/s}$ by @eq:kck-drag-length-vt. (b) By @eq:kck-speed-decay, $v = \qty{20}{m/s} \times e^{-18/25.98} = \qty{10.0}{m/s}$: the ball loses half its speed over the court. (c) $(20/15.96)^2 = 1.57$, far above $0.13$. The drag is larger than the weight at the serve, and the model without air fails.
 :::
 
 ::: answer exr:kck-linear-decay
@@ -81,7 +81,7 @@ title: Solutions
 :::
 
 ::: solution exr:kck-altitude
-(a) Both lengths are inversely proportional to $\rho$, so $L_\mathrm{D} = R = \qty{75.4}{m} \times 1.2/0.98 = \qty{92.3}{m}$. (b) By @eq:kck-shift, $y = (\qty{25}{m})^2/(2 \times \qty{92.3}{m}) = \qty{3.38}{m}$. (c) The ball bends $\qty{4.14}{m} - \qty{3.38}{m} = \qty{0.76}{m}$ less than the player expects, so it passes $\qty{0.76}{m}$ farther toward the line of the kick. In thin air a ball also keeps more of its speed.
+(a) Both lengths are inversely proportional to $\rho$, so $L_\mathrm{D} = R = \qty{75.4}{m} \times 1.2/0.98 = \qty{92.33}{m}$. (b) By @eq:kck-shift, $y = (\qty{25}{m})^2/(2 \times \qty{92.33}{m}) = \qty{3.38}{m}$. (c) The ball bends $\qty{4.14}{m} - \qty{3.38}{m} = \qty{0.76}{m}$ less than the player expects, so it passes $\qty{0.76}{m}$ farther toward the line of the kick. In thin air a ball also keeps more of its speed.
 :::
 
 ::: answer exr:kck-spin-direction
@@ -97,7 +97,7 @@ title: Solutions
 :::
 
 ::: solution exr:kck-topspin
-(a) $A = \qty{1.257e-3}{m^2}$, so $R = 2 \times \qty{0.0027}{kg}/(\qty{1.2}{kg/m^3} \times 0.3 \times \qty{1.257e-3}{m^2}) = \qty{11.9}{m}$. (b) $y = (\qty{2.74}{m})^2/(2 \times \qty{11.9}{m}) = \qty{0.314}{m}$, down, since topspin pushes the ball down. The circle gives $\qty{0.319}{m}$. (c) The crossing takes $\qty{2.74}{m}/(\qty{10}{m/s}) = \qty{0.274}{s}$, and gravity gives $\tfrac12 g t^2 = \qty{0.368}{m}$. (d) The Magnus force nearly doubles the drop. A ball hit hard and flat would fly past the end of the table; with topspin it curves down and lands on it.
+(a) $A = \qty{1.2566e-3}{m^2}$, so $R = 2 \times \qty{0.0027}{kg}/(\qty{1.2}{kg/m^3} \times 0.3 \times \qty{1.2566e-3}{m^2}) = \qty{11.94}{m}$. (b) $y = (\qty{2.74}{m})^2/(2 \times \qty{11.94}{m}) = \qty{0.314}{m}$, down, since topspin pushes the ball down. The circle gives $\qty{0.319}{m}$. (c) The crossing takes $\qty{2.74}{m}/(\qty{10}{m/s}) = \qty{0.274}{s}$, and gravity gives $\tfrac12 g t^2 = \qty{0.368}{m}$. (d) The Magnus force nearly doubles the drop. A ball hit hard and flat would fly past the end of the table; with topspin it curves down and lands on it.
 :::
 
 ::: answer exr:kck-bend-aim
@@ -129,7 +129,7 @@ Put $C_\mathrm{L} = k r\omega/v$ into @eq:kck-curve-radius. For (c), integrate $
 :::
 
 ::: solution exr:kck-wall-height
-(a) With $t = x/v_x$, $z = x\tan\theta - g x^2/(2v_x^2) = Tx - ux^2$. (b) Over the wall, $9.15\,T - 83.72\,u \ge 2.0$, and under the bar, $25\,T - 625\,u \le 2.44$, with lengths in metres. Multiply the first by $25/9.15$: $25\,T \ge 5.464 + 228.8\,u$. Both hold only if $5.464 + 228.8\,u \le 2.44 + 625\,u$, so $u \ge \qty{7.633e-3}{m^{-1}}$. Then $v_x^2 = g/(2u) \le \qty{642.4}{m^2/s^2}$, and $v_x \le \qty{25.3}{m/s}$. (c) At the largest $v_x$ both conditions are equalities: $u = \qty{7.633e-3}{m^{-1}}$ and $T = (2.0 + 83.72\,u)/9.15 = 0.2884$, so $\theta = \qty{16.1}{°}$ and $v_0 = v_x/\cos\theta = \qty{26.4}{m/s}$. The ball reaches the goal line after $\qty{25}{m}/(\qty{25.3}{m/s}) = \qty{0.99}{s}$. (d) Here $T = 0.2867$ and $v_x = \qty{28.84}{m/s}$, so $u = \qty{5.896e-3}{m^{-1}}$. At the wall $z = \qty{2.624}{m} - \qty{0.494}{m} = \qty{2.13}{m}$, and at the goal line $z = \qty{7.169}{m} - \qty{3.685}{m} = \qty{3.48}{m}$, over the bar. With no air a fast kick that clears the wall also clears the bar. The drag slows the ball after the wall and bends its path down, so with air the kick at $\qty{25}{m/s}$ of @sec:kck-sports passes in a band of elevations about 12 times wider than with no air.
+(a) With $t = x/v_x$, $z = x\tan\theta - g x^2/(2v_x^2) = Tx - ux^2$. (b) Over the wall, $9.15\,T - 83.72\,u \ge 2.0$, and under the bar, $25\,T - 625\,u \le 2.44$, with lengths in metres. Multiply the first by $25/9.15$: $25\,T \ge 5.464 + 228.8\,u$. Both hold only if $5.464 + 228.8\,u \le 2.44 + 625\,u$, so $u \ge \qty{7.633e-3}{m^{-1}}$. Then $v_x^2 = g/(2u) \le \qty{642.4}{m^2/s^2}$, and $v_x \le \qty{25.3}{m/s}$. (c) At the largest $v_x$ both conditions are equalities: $u = \qty{7.633e-3}{m^{-1}}$ and $T = (2.0 + 83.72\,u)/9.15 = 0.2884$, so $\theta = \qty{16.1}{°}$ and $v_0 = v_x/\cos\theta = \qty{26.4}{m/s}$. The ball reaches the goal line after $\qty{25}{m}/(\qty{25.3}{m/s}) = \qty{0.99}{s}$. (d) Here $T = 0.2867$ and $v_x = \qty{28.84}{m/s}$, so $u = \qty{5.896e-3}{m^{-1}}$. At the wall $z = \qty{2.624}{m} - \qty{0.494}{m} = \qty{2.13}{m}$, and at the goal line $z = \qty{7.169}{m} - \qty{3.685}{m} = \qty{3.48}{m}$, over the bar. With no air a fast kick that clears the wall also clears the bar. The drag slows the ball after the wall and bends its path down. So with air, the kick at $\qty{25}{m/s}$ of @sec:kck-sports passes in a band of elevations about 12 times wider than with no air.
 :::
 
 ::: answer exr:kck-net-clear

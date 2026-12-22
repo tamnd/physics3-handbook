@@ -37,11 +37,11 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:kck-womens-shot
-(a) $v_t = \qty{129}{m/s}$ và $(v/v_t)^2 = 0{,}0101$. (b) Khoảng 0,8 phần trăm. (c) Có.
+(a) $v_t = \qty{129}{m/s}$ và $(v/v_t)^2 = 0{,}0102$. (b) Khoảng 0,8 phần trăm. (c) Có.
 :::
 
 ::: solution exr:kck-womens-shot
-(a) $A = \pi (\qty{0.10}{m})^2/4 = \qty{7.85e-3}{m^2}$. Khi đó $v_t = \sqrt{2 \times \qty{4.0}{kg} \times \const{g}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{7.85e-3}{m^2})} = \qty{129}{m/s}$, và $(13/129)^2 = 0{,}0101$. (b) Ở $\qty{45}{°}$, phần mất khoảng $0{,}78 \times 0{,}0101 = 0{,}0079$, tức là 0,8 phần trăm. (c) Tỉ số nhỏ hơn $0{,}13$ rất nhiều, nên mô hình không có không khí đúng tới hơn 1 phần trăm. Độ cao lúc thả quan trọng hơn không khí nhiều.
+(a) $A = \pi (\qty{0.10}{m})^2/4 = \qty{7.85e-3}{m^2}$. Khi đó $v_t = \sqrt{2 \times \qty{4.0}{kg} \times \const{g}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{7.85e-3}{m^2})} = \qty{129}{m/s}$, và $(13/129)^2 = 0{,}0102$. (b) Ở $\qty{45}{°}$, phần mất khoảng $0{,}78 \times 0{,}0102 = 0{,}0080$, tức là 0,8 phần trăm. (c) Tỉ số nhỏ hơn $0{,}13$ rất nhiều, nên mô hình không có không khí đúng tới hơn 1 phần trăm. Độ cao lúc thả quan trọng hơn không khí nhiều.
 :::
 
 ::: answer exr:kck-volleyball
@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:kck-volleyball
-(a) $A = \pi (\qty{0.21}{m})^2/4 = \qty{0.0346}{m^2}$, nên $L_\mathrm{D} = 2 \times \qty{0.27}{kg}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{0.0346}{m^2}) = \qty{26.0}{m}$, và $v_t = \sqrt{g L_\mathrm{D}} = \qty{16.0}{m/s}$ theo @eq:kck-drag-length-vt. (b) Theo @eq:kck-speed-decay, $v = \qty{20}{m/s} \times e^{-18/26{,}0} = \qty{10.0}{m/s}$: quả bóng mất một nửa tốc độ của nó trên sân. (c) $(20/16{,}0)^2 = 1{,}57$, lớn hơn $0{,}13$ rất nhiều. Lực cản lớn hơn trọng lượng lúc phát bóng, và mô hình không có không khí không còn đúng.
+(a) $A = \pi (\qty{0.21}{m})^2/4 = \qty{0.03464}{m^2}$, nên $L_\mathrm{D} = 2 \times \qty{0.27}{kg}/(\qty{1.2}{kg/m^3} \times 0.5 \times \qty{0.03464}{m^2}) = \qty{25.98}{m}$, và $v_t = \sqrt{g L_\mathrm{D}} = \qty{15.96}{m/s}$ theo @eq:kck-drag-length-vt. (b) Theo @eq:kck-speed-decay, $v = \qty{20}{m/s} \times e^{-18/25{,}98} = \qty{10.0}{m/s}$: quả bóng mất một nửa tốc độ của nó trên sân. (c) $(20/15{,}96)^2 = 1{,}57$, lớn hơn $0{,}13$ rất nhiều. Lực cản lớn hơn trọng lượng lúc phát bóng, và mô hình không có không khí không còn đúng.
 :::
 
 ::: answer exr:kck-linear-decay
@@ -73,7 +73,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:kck-altitude
-(a) Cả hai độ dài tỉ lệ nghịch với $\rho$, nên $L_\mathrm{D} = R = \qty{75.4}{m} \times 1.2/0.98 = \qty{92.3}{m}$. (b) Theo @eq:kck-shift, $y = (\qty{25}{m})^2/(2 \times \qty{92.3}{m}) = \qty{3.38}{m}$. (c) Quả bóng cong ít hơn $\qty{4.14}{m} - \qty{3.38}{m} = \qty{0.76}{m}$ so với điều cầu thủ chờ đợi, nên nó đi qua xa hơn $\qty{0.76}{m}$ về phía đường của cú sút. Trong không khí loãng, một quả bóng cũng giữ được nhiều tốc độ hơn.
+(a) Cả hai độ dài tỉ lệ nghịch với $\rho$, nên $L_\mathrm{D} = R = \qty{75.4}{m} \times 1.2/0.98 = \qty{92.33}{m}$. (b) Theo @eq:kck-shift, $y = (\qty{25}{m})^2/(2 \times \qty{92.33}{m}) = \qty{3.38}{m}$. (c) Quả bóng cong ít hơn $\qty{4.14}{m} - \qty{3.38}{m} = \qty{0.76}{m}$ so với điều cầu thủ chờ đợi, nên nó đi qua xa hơn $\qty{0.76}{m}$ về phía đường của cú sút. Trong không khí loãng, một quả bóng cũng giữ được nhiều tốc độ hơn.
 :::
 
 ::: answer exr:kck-spin-direction
@@ -89,7 +89,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:kck-topspin
-(a) $A = \qty{1.257e-3}{m^2}$, nên $R = 2 \times \qty{0.0027}{kg}/(\qty{1.2}{kg/m^3} \times 0.3 \times \qty{1.257e-3}{m^2}) = \qty{11.9}{m}$. (b) $y = (\qty{2.74}{m})^2/(2 \times \qty{11.9}{m}) = \qty{0.314}{m}$, hướng xuống, vì xoáy xuôi đẩy quả bóng xuống. Đường tròn cho $\qty{0.319}{m}$. (c) Thời gian đi qua bàn là $\qty{2.74}{m}/(\qty{10}{m/s}) = \qty{0.274}{s}$, và trọng lực cho $\tfrac12 g t^2 = \qty{0.368}{m}$. (d) Lực Magnus làm độ rơi gần gấp đôi. Một quả bóng được đánh mạnh và thẳng sẽ bay qua khỏi cuối bàn; với xoáy xuôi, nó cong xuống và rơi trên bàn.
+(a) $A = \qty{1.2566e-3}{m^2}$, nên $R = 2 \times \qty{0.0027}{kg}/(\qty{1.2}{kg/m^3} \times 0.3 \times \qty{1.2566e-3}{m^2}) = \qty{11.94}{m}$. (b) $y = (\qty{2.74}{m})^2/(2 \times \qty{11.94}{m}) = \qty{0.314}{m}$, hướng xuống, vì xoáy xuôi đẩy quả bóng xuống. Đường tròn cho $\qty{0.319}{m}$. (c) Thời gian đi qua bàn là $\qty{2.74}{m}/(\qty{10}{m/s}) = \qty{0.274}{s}$, và trọng lực cho $\tfrac12 g t^2 = \qty{0.368}{m}$. (d) Lực Magnus làm độ rơi gần gấp đôi. Một quả bóng được đánh mạnh và thẳng sẽ bay qua khỏi cuối bàn; với xoáy xuôi, nó cong xuống và rơi trên bàn.
 :::
 
 ::: answer exr:kck-bend-aim

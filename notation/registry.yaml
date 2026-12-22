@@ -1399,6 +1399,9 @@ symbols:
     macro: 'a_z'
     meaning: the component of a vector along z
     volume: F3
+    local:
+      - scope: B1/01-kicks-and-throws
+        meaning: the vertical acceleration at the top of the path
   - latex: '\mathbf{a} \cdot \mathbf{b}'
     macro: '\mathbf{a} \cdot \mathbf{b}'
     meaning: the dot product
@@ -1808,6 +1811,10 @@ symbols:
     macro: 'F_\mathrm{M}'
     meaning: the Magnus force
     concept: magnus-force
+    volume: B1
+  - latex: 'a_i'
+    macro: 'a_i'
+    meaning: the slopes of a Runge-Kutta step
     volume: B1
   - latex: 'R_\mathrm{k}'
     macro: 'R_\mathrm{k}'

@@ -5,7 +5,7 @@ title: Misconceptions about balls in flight
 Everyone who has kicked or thrown a ball has ideas about its flight. Each box below names a common idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:kck-always-45 (The best angle is always 45 degrees)
-"Throw at 45 degrees and the ball goes farthest." This holds only for a ball launched from the ground and landing at the same height, with no air and with a speed that does not depend on the angle. A shot leaves the hand about $\qty{2}{m}$ up, and @eq:kck-best-angle then gives a best angle below $\qty{45}{°}$, near $\qty{42}{°}$ for a fixed speed. An athlete also throws more slowly at a high angle, and for Athlete 1 of @sec:kck-sports the best angle falls to about $\qty{31}{°}$. For a football the drag lowers the best angle as well, to $\qty{41.5}{°}$ (@sec:kck-flight-without-air).
+"Throw at 45 degrees and the ball goes farthest." This holds only for a ball launched from the ground that lands at the same height. It also needs no air, and a speed that does not depend on the angle. A shot leaves the hand about $\qty{2}{m}$ up, and @eq:kck-best-angle then gives a best angle below $\qty{45}{°}$, near $\qty{42}{°}$ for a fixed speed. An athlete also throws more slowly at a high angle, and for Athlete 1 of @sec:kck-sports the best angle falls to about $\qty{31}{°}$. For a football the drag lowers the best angle as well, to $\qty{41.5}{°}$ (@sec:kck-flight-without-air).
 :::
 
 ::: misconception mis:kck-no-spin-straight (A ball with no spin flies straight)
@@ -17,7 +17,7 @@ Everyone who has kicked or thrown a ball has ideas about its flight. Each box be
 :::
 
 ::: misconception mis:kck-drag-hurts (Drag only makes a free kick harder)
-"Without the air, it would be easy to lift the ball over the wall and under the bar." With no air, the path is a parabola, and at $\qty{25}{m/s}$ only a band of elevations $\qty{0.33}{°}$ wide clears a wall of $\qty{2.0}{m}$ and passes under the bar. The drag slows the ball in the second half of its flight, so the ball dips, and the band grows to $\qty{3.9}{°}$ (@sec:kck-sports). A hard kick that slows on its way can rise over the wall and still drop under the bar.
+"Without the air, it would be easy to lift the ball over the wall and under the bar." With no air, the path is a parabola. At $\qty{25}{m/s}$, only a band of elevations $\qty{0.33}{°}$ wide clears a wall of $\qty{2.0}{m}$ and passes under the bar. The drag slows the ball in the second half of its flight, so the ball dips, and the band grows to $\qty{3.9}{°}$ (@sec:kck-sports). A hard kick that slows on its way can rise over the wall and still drop under the bar.
 :::
 
 ::: misconception mis:kck-small-step (A computed path is right if the computer gives it)

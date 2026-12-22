@@ -10,7 +10,7 @@ title: Summary
 - Paths with drag and spin. The weight, the drag and the Magnus force give six equations of the first order, @eq:kck-motion, for a still air and a spin axis that keeps its direction. RK4 takes four slopes in each step and their mean with the weights $1, 2, 2, 1$ (@eq:kck-rk4). Halving the step divides its error by about 16, which checks the step (@sec:kck-spinning-paths). At a fixed spin $C_\mathrm{L}$ grows as the ball slows, and the circle becomes a spiral, $\theta = (L_\mathrm{D}/R_\mathrm{k})(e^{s/L_\mathrm{D}} - 1)$, with gravity left out (@der:kck-spiral). A ball with almost no spin can zigzag, a knuckleball, with the length $\lambda$ of @eq:kck-knuckle-length, about $\qty{13.5}{m}$ for a football.
 - Five sports. The drag widens the window of elevations of a free kick over the wall and under the bar. Topspin pushes a tennis drive down and widens its window from $\qty{3.8}{°}$ to $\qty{6.4}{°}$ in our model. The seam of a cricket ball gives a side force with no spin, the swing $y = (\rho A/4m)\,C_\mathrm{S}\,l^2$ (@eq:kck-swing), toward the seam side in conventional swing and toward the smooth side in reverse swing. Backspin lifts a golf drive with a force larger than its weight (@ex:kck-golf-lift). With no air the best angle of a throw from the height $h$ has $\tan\theta^* = v/\sqrt{v^2 + 2gh}$ (@eq:kck-best-angle); a real thrower is slower at high angles, and the best angle falls to about $\qty{31}{°}$ (@sec:kck-sports).
 - The lab. At the top of its path a ball with backspin falls with $a_z$ smaller than $g$, and $C_\mathrm{L} = 2m(g + a_z)/(\rho A v^2)$ (@eq:kck-lab-lift). The simulated sample record gives $C_\mathrm{L} = 0.252 \pm 0.005$ for a light ball at $S = 0.34$ to $0.38$, and the throw with no spin checks the scale (@lab:kck-spinning-ball).
-- Misconceptions. The best angle is not always $\qty{45}{°}$, a ball with no spin need not fly straight, a spinning ball does not keep to a circle, and the drag can help a kick past the wall (@sec:kck-misconceptions).
+- Misconceptions. The best angle is not always $\qty{45}{°}$, and a ball with no spin need not fly straight. A spinning ball does not keep to a circle, and the drag can help a kick past the wall (@sec:kck-misconceptions).
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ title: Summary
 | $C_\mathrm{L}$ | the lift coefficient | @sec:kck-magnus |
 | $F_\mathrm{M}$ | the Magnus force | @sec:kck-magnus |
 | $h$ | the time step | @sec:kck-spinning-paths |
-| $a_1$ to $a_4$ | the four slopes of an RK4 step | @sec:kck-spinning-paths |
+| $a_i$ | the four slopes $a_1$ to $a_4$ of an RK4 step | @sec:kck-spinning-paths |
 | $R_\mathrm{k}$ | the radius of the curve at the kick | @sec:kck-spinning-paths |
 | $\lambda$ | the length of a zigzag of a knuckleball | @sec:kck-spinning-paths |
 | $\rho_\mathrm{b}$ | the mean density of a ball | @sec:kck-spinning-paths |
