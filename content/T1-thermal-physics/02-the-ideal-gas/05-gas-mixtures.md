@@ -57,11 +57,11 @@ The ideal-gas law treats molecules as points that never pull on one another. Rea
 $$ Z = \frac{pV}{nRT} $$ {#eq:gas-compressibility}
 is 1 for an ideal gas. At low pressure a real gas has $Z = 1 + Bp/(RT)$. Here $B$ is the second virial coefficient of @sec:tem-gas-thermometer, a volume for each mole. It is measured for each gas at each temperature [@dymond1980]. A positive $B$ means that the size of the molecules wins, and the gas is harder to squeeze than an ideal gas. A negative $B$ means that the pull between the molecules wins.
 
+@fig:gas-real shows $Z$ for five gases at \qty{0}{°C} up to \qty{1}{MPa}, ten times the pressure of the air. Helium and hydrogen have molecules that pull weakly, and they lie 0.5 % and 0.6 % above the ideal gas there. Nitrogen and oxygen lie 0.5 % and 1.0 % below. Carbon dioxide lies 6.6 % below. Its molecules pull hard, so hard that it turns to liquid at room temperature when squeezed to about \qty{6}{MPa}.
+
 ::: figure fig:gas-real {fig=t1-02-real-gases width=0.8}
 The compressibility factor $Z = pV/(nRT)$ of five gases at \qty{0}{°C}, against the pressure up to \qty{1}{MPa}. It comes from their second virial coefficients [@dymond1980]. Helium and hydrogen lie above the ideal gas ($Z = 1$, dashed), and nitrogen, oxygen and carbon dioxide below it.
 :::
-
-@fig:gas-real shows $Z$ for five gases at \qty{0}{°C} up to \qty{1}{MPa}, ten times the pressure of the air. Helium and hydrogen have molecules that pull weakly, and they lie 0.5 % and 0.6 % above the ideal gas there. Nitrogen and oxygen lie 0.5 % and 1.0 % below. Carbon dioxide lies 6.6 % below. Its molecules pull hard, so hard that it turns to liquid at room temperature when squeezed to about \qty{6}{MPa}.
 
 Which wins, the size or the pull, depends on the temperature. Fast molecules fly past one another before the pull can do much. So the sign of $B$ changes as the gas warms. For nitrogen, $B$ is \qty{-10.5}{cm^3/mol} at \qty{0}{°C} and \qty{+6.2}{cm^3/mol} at \qty{100}{°C}. In between, near \qty{54}{°C}, the pull and the size cancel. This is the Boyle temperature, where nitrogen at low pressure follows Boyle's law better than anywhere else. Room temperature is close to it, which is why the air obeys the ideal-gas law so well. Chapter 13 builds an equation of state for real gases from the size and the pull of the molecules.
 

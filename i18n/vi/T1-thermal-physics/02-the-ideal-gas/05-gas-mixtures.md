@@ -1,7 +1,7 @@
 ---
 title: Hỗn hợp khí và khí thực
 source: content/T1-thermal-physics/02-the-ideal-gas/05-gas-mixtures.md
-source_hash: "716ab709"
+source_hash: "c1ad3070"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,11 +61,11 @@ Tắm xong, không khí trong phòng tắm ở \qty{30}{°C} và gần bão hòa
 $$ Z = \frac{pV}{nRT} $$ {#eq:gas-compressibility}
 bằng 1 với khí lí tưởng. Ở áp suất thấp, khí thực có $Z = 1 + Bp/(RT)$. Ở đây $B$ là hệ số virial thứ hai của @sec:tem-gas-thermometer, một thể tích cho mỗi mol. Người ta đo nó cho từng chất khí ở từng nhiệt độ [@dymond1980]. $B$ dương nghĩa là kích thước phân tử thắng thế, và khí khó nén hơn khí lí tưởng. $B$ âm nghĩa là lực hút giữa các phân tử thắng thế.
 
+@fig:gas-real cho thấy $Z$ của năm chất khí ở \qty{0}{°C} đến \qty{1}{MPa}, gấp mười lần áp suất không khí. Phân tử heli và hiđrô hút nhau yếu, nên ở đó chúng nằm trên khí lí tưởng 0,5 % và 0,6 %. Nitơ và ôxi nằm dưới 0,5 % và 1,0 %. Cacbon điôxit nằm dưới tới 6,6 %. Phân tử của nó hút nhau mạnh, mạnh đến mức nén tới khoảng \qty{6}{MPa} là nó hóa lỏng ngay ở nhiệt độ phòng.
+
 ::: figure fig:gas-real {fig=t1-02-real-gases width=0.8}
 Hệ số nén $Z = pV/(nRT)$ của năm chất khí ở \qty{0}{°C}, theo áp suất đến \qty{1}{MPa}. Các đường được tính từ hệ số virial thứ hai [@dymond1980]. Heli và hiđrô nằm trên khí lí tưởng ($Z = 1$, nét đứt), còn nitơ, ôxi và cacbon điôxit nằm dưới nó.
 :::
-
-@fig:gas-real cho thấy $Z$ của năm chất khí ở \qty{0}{°C} đến \qty{1}{MPa}, gấp mười lần áp suất không khí. Phân tử heli và hiđrô hút nhau yếu, nên ở đó chúng nằm trên khí lí tưởng 0,5 % và 0,6 %. Nitơ và ôxi nằm dưới 0,5 % và 1,0 %. Cacbon điôxit nằm dưới tới 6,6 %. Phân tử của nó hút nhau mạnh, mạnh đến mức nén tới khoảng \qty{6}{MPa} là nó hóa lỏng ngay ở nhiệt độ phòng.
 
 Kích thước hay lực hút thắng là tùy nhiệt độ. Phân tử chạy nhanh thì lướt qua nhau trước khi lực hút kịp làm gì nhiều. Nên khi khí ấm lên, $B$ đổi dấu. Với nitơ, $B$ bằng \qty{-10.5}{cm^3/mol} ở \qty{0}{°C} và \qty{+6.2}{cm^3/mol} ở \qty{100}{°C}. Ở khoảng giữa, gần \qty{54}{°C}, lực hút và kích thước bù trừ nhau. Đó là nhiệt độ Boyle, nơi nitơ ở áp suất thấp tuân theo định luật Boyle tốt hơn ở bất cứ đâu. Nhiệt độ phòng nằm gần nó, nên không khí tuân theo định luật khí lí tưởng tốt đến vậy. Chương 13 xây dựng một phương trình trạng thái cho khí thực từ kích thước và lực hút của các phân tử.
 
