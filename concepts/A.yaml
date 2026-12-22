@@ -433,50 +433,69 @@
     vi: thị sai
   forms:
     en: [parallaxes]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/01-dst-parallax
   prerequisites: []
 - id: parsec
   term:
     en: parsec
+    vi: parsec
   forms:
     en: [parsecs]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/02-dst-parsec
   prerequisites: [parallax, astronomical-unit]
 - id: light-year
   term:
     en: light-year
+    vi: năm ánh sáng
   forms:
     en: [light-years]
-  home: A1/06-distances-to-the-stars
+  home: A1/06-distances-to-the-stars/02-dst-parsec
   prerequisites: [speed-of-light]
 - id: proper-motion
   term:
     en: proper motion
+    vi: chuyển động riêng
   forms:
     en: [proper motions]
-  home: A1/06-distances-to-the-stars
+    vi: [các chuyển động riêng]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: []
 - id: tangential-velocity
   term:
     en: tangential velocity
-  home: A1/06-distances-to-the-stars
+    vi: vận tốc tiếp tuyến
+  forms:
+    en: [tangential velocities]
+    vi: [các vận tốc tiếp tuyến]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: [proper-motion, parallax]
 - id: space-velocity
   term:
     en: space velocity
-  home: A1/06-distances-to-the-stars
+    vi: vận tốc không gian
+  forms:
+    en: [space velocities]
+    vi: [các vận tốc không gian]
+  home: A1/06-distances-to-the-stars/04-dst-motions
   prerequisites: [tangential-velocity, radial-velocity]
+# A1 chapter 6, sections 05 and 07 (part C)
 - id: absolute-magnitude
   term:
     en: absolute magnitude
+    vi: cấp sao tuyệt đối
   forms:
     en: [absolute magnitudes]
-  home: A1/06-distances-to-the-stars
+    vi: [các cấp sao tuyệt đối]
+  home: A1/06-distances-to-the-stars/05-dst-luminosity
   prerequisites: [apparent-magnitude, parsec]
 - id: distance-modulus
   term:
     en: distance modulus
-  home: A1/06-distances-to-the-stars
+    vi: môđun khoảng cách
+  forms:
+    en: [distance moduli]
+    vi: [các môđun khoảng cách]
+  home: A1/06-distances-to-the-stars/05-dst-luminosity
   prerequisites: [absolute-magnitude]
 - id: solar-constant
   term:

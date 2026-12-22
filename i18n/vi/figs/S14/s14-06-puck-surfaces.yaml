@@ -1,0 +1,8 @@
+# The labels of figs/S14/s14-06-puck-surfaces.py in Vietnamese.
+'sand': 'cát'
+'carpet': 'thảm'
+'ice': 'băng'
+'$0.33\,\mathrm{m}$': '$0{,}33\,\mathrm{m}$'
+'$0.67\,\mathrm{m}$': '$0{,}67\,\mathrm{m}$'
+'$4.0\,\mathrm{m}$': '$4{,}0\,\mathrm{m}$'
+'Three rows: sand, carpet and ice. In each row a faint puck at the start on the left has the same open velocity arrow, and a dark puck shows where it stops. On sand it stops after 0.33 m, on carpet after 0.67 m, and on ice after 4.0 m.': 'Ba hàng: cát, thảm và băng. Ở mỗi hàng, một đĩa khúc côn cầu mờ ở điểm xuất phát bên trái có cùng một mũi tên vận tốc rỗng, và một đĩa đậm cho thấy chỗ nó dừng lại. Trên cát nó dừng sau 0,33 m, trên thảm sau 0,67 m, và trên băng sau 4,0 m.'

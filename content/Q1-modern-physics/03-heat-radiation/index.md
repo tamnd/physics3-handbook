@@ -24,6 +24,8 @@ The first three sections collect the facts that any theory of heat radiation mus
 - Derive the mean energy of an oscillator with steps $h\nu$, and from it Planck's law and its two limits.
 - Get $\sigma$ from the integral $\pi^4/15$, and $b$ from the root of $x = 5(1 - e^{-x})$.
 - Fit Planck's law to the FIRAS data by least squares, and tell the statistical uncertainty of the fit from the systematic uncertainty of the temperature.
+- Derive Einstein's heat capacity of a solid, fit the Einstein temperature to Weber's diamond, and say where the model fails.
+- Measure the temperature of a lamp filament from its resistance, test how its power grows with the temperature, and check the temperature with two spectra.
 
 ## Prerequisites
 
