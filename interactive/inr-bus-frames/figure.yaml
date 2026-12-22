@@ -1,0 +1,96 @@
+# S14, chapter 6, fig:inr-bus-frames. A bus at 12 m/s brakes at A (the text: 3.0 m/s², made up); a toy cart with
+# light, free wheels rolls on its floor, so the net force on it along the road is zero (BUS of figs/S14/_s14_06a.py,
+# ex:inr-cart-bus). The cart starts 6.0 m behind the front wall (exercise 4). A switch gives the frame: 0 the road,
+# 1 a seat in the bus. The rows show the times 0, t/2 and t. From the road the cart keeps 12 m/s and the bus slows to
+# 12 - A t; from a seat the bus stands still and the cart moves forward by A t²/2 with the velocity A t. It reaches
+# the wall when A t²/2 = 6.0 m; then the wall pushes it, and it moves with the bus. At the start values (the road,
+# t = 1.0 s, A = 3.0 m/s²) the last row is the last row of the still, panel (a): bus 9.0 m/s, cart 1.5 m ahead; the
+# switch at 1 gives panel (b).
+inputs:
+  - key: frame
+    label:
+      en: "Frame, 0 the road, 1 a seat in the bus"
+      vi: "Hệ quy chiếu, 0 mặt đường, 1 chỗ ngồi trong xe buýt"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: t
+    label:
+      en: "Time since the brakes act, <var>t</var> (s)"
+      vi: "Thời gian kể từ khi phanh, <var>t</var> (s)"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+  - key: A
+    label:
+      en: "Braking of the bus, <var>A</var> (m/s²)"
+      vi: "Độ giảm tốc của xe buýt, <var>A</var> (m/s²)"
+    min: 1
+    max: 6
+    step: 0.1
+    start: 3
+readout:
+  - key: vc
+    label:
+      en: "Velocity of the cart in this frame, forward positive"
+      vi: "Vận tốc của xe đẩy trong hệ quy chiếu này, chiều dương hướng về phía trước"
+    unit: "m/s"
+    digits: 2
+  - key: vb
+    label:
+      en: "Velocity of the bus in this frame"
+      vi: "Vận tốc của xe buýt trong hệ quy chiếu này"
+    unit: "m/s"
+    digits: 2
+  - key: d
+    label:
+      en: "Distance the cart has moved toward the front of the bus"
+      vi: "Quãng đường xe đẩy đã đi về phía đầu xe buýt"
+    unit: "m"
+    digits: 3
+say:
+  start-road:
+    en: "Seen from the road, at t = 0 the bus and the cart both move at {vc} m/s. Then the bus brakes."
+    vi: "Nhìn từ mặt đường, lúc t = 0 xe buýt và xe đẩy cùng chuyển động với {vc} m/s. Sau đó xe buýt phanh."
+  road:
+    en: "Seen from the road, the bus slows to {vb} m/s. The wheels are free, so the net force on the cart along the road is zero, and it keeps {vc} m/s. It is now {d} m nearer the front wall."
+    vi: "Nhìn từ mặt đường, xe buýt chậm lại còn {vb} m/s. Bánh xe quay tự do nên hợp lực tác dụng lên xe đẩy dọc theo con đường bằng không, và xe đẩy giữ vận tốc {vc} m/s. Nó đã tiến gần thành xe phía trước thêm {d} m."
+  wall-road:
+    en: "Seen from the road, the cart kept its velocity until it reached the front wall at t = {tw} s. Then the wall pushes it back, and it moves with the bus at {vc} m/s."
+    vi: "Nhìn từ mặt đường, xe đẩy giữ nguyên vận tốc cho tới khi chạm thành xe phía trước lúc t = {tw} s. Sau đó thành xe đẩy nó về phía sau, và nó chuyển động cùng xe buýt với {vc} m/s."
+  start-seat:
+    en: "Seen from a seat, at t = 0 the bus and the cart are both at rest."
+    vi: "Nhìn từ một chỗ ngồi, lúc t = 0 xe buýt và xe đẩy đều đứng yên."
+  seat:
+    en: "Seen from a seat, the bus stands still. No forward force acts on the cart, yet it moves {d} m forward and reaches {vc} m/s. In this braking frame the first law fails."
+    vi: "Nhìn từ một chỗ ngồi, xe buýt đứng yên. Không có lực nào hướng về phía trước tác dụng lên xe đẩy, vậy mà nó tiến {d} m và đạt {vc} m/s. Trong hệ quy chiếu đang phanh này, định luật 1 Newton không đúng."
+  wall-seat:
+    en: "Seen from a seat, the cart rolled forward faster and faster until it reached the front wall at t = {tw} s. Now it rests against the wall."
+    vi: "Nhìn từ một chỗ ngồi, xe đẩy lăn về phía trước ngày càng nhanh cho tới khi chạm thành xe phía trước lúc t = {tw} s. Bây giờ nó đứng yên sát thành xe."
+checks:
+  # the still, panel (a), last row (ex:inr-cart-bus): the bus 12 - 3.0 x 1.0 = 9.0 m/s, the cart 12 m/s and 1.5 m ahead
+  - in: {}
+    out: {vc: 12, vb: 9, d: 1.5, say: road}
+  # the middle row of the still: 10.5 m/s and 0.375 m
+  - in: {t: 0.5}
+    out: {vc: 12, vb: 10.5, d: 0.375, say: road}
+  # panel (b): from a seat the cart has 3.0 m/s after 1.0 s, the bus stands still
+  - in: {frame: 1}
+    out: {vc: 3, vb: 0, d: 1.5, say: seat}
+  - in: {t: 0}
+    out: {vc: 12, vb: 12, d: 0, say: start-road}
+  - in: {frame: 1, t: 0}
+    out: {vc: 0, vb: 0, d: 0, say: start-seat}
+  # exercise 4: 1.5 t² = 6.0 m at t = 2.0 s; the bus still moves at 6.0 m/s
+  - in: {t: 2}
+    out: {vc: 6, vb: 6, d: 6, tw: 2, say: wall-road}
+  - in: {frame: 1, t: 2}
+    out: {vc: 0, vb: 0, d: 6, tw: 2, say: wall-seat}
+  # A = 6.0 m/s²: the wall at t = sqrt(2) s; at 1.5 s the bus and the cart move at 12 - 9 = 3.0 m/s
+  - in: {A: 6, t: 1.5}
+    out: {vc: 3, vb: 3, d: 6, tw: 1.4142135623730951, say: wall-road}
+  # A = 1.0 m/s², t = 2.0 s: 0.5 x 1.0 x 4 = 2.0 m, from a seat 2.0 m/s
+  - in: {frame: 1, A: 1, t: 2}
+    out: {vc: 2, vb: 0, d: 2, say: seat}
