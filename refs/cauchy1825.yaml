@@ -1,0 +1,10 @@
+key: cauchy1825
+type: book
+authors: [Augustin-Louis Cauchy]
+title: Mémoire sur les intégrales définies, prises entre des limites imaginaires
+publisher: De Bure frères
+address: Paris
+year: 1825
+url: https://archive.org/details/mmoiresurlesin00cauc
+open: true
+note: The memoir, in French, that shows that the integral of a function between two complex limits does not depend on the path while the function stays finite and continuous between the paths, and finds the jump when a path crosses a point where the function becomes infinite. It is in the public domain.
