@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.84pt" height="155.42pt" viewBox="0 0 317.84 155.42">
 <!-- figure e3-02-tir-prism from figs/E3/e3-02-tir-prism.py, function tir_prism; fig:rfr-tir-prism -->
-<metadata id="m3-figure">{"name": "e3-02-tir-prism", "source": "figs/E3/e3-02-tir-prism.py", "function": "tir_prism", "labels": ["fig:rfr-tir-prism"], "sha256": "d8506dcef2d9b2724eb0cbcc7e86687862a90e4105731228f5041600f16b61df", "sidecar": "60c9f276e63c291f56905c35ad07e21c5404adaa554db81736fd33fe9c7abc3b", "alt": "Two drawings of a glass prism whose section is a right-angled triangle with two angles of 45 degrees. (a) A ray comes in from the left, enters the vertical short face without bending, meets the long sloping face at 45 degrees from its normal, is totally reflected, and leaves downwards through the bottom face, turned by 90 degrees. (b) The prism turned so that its long face is vertical on the left. A ray enters the long face, is reflected at the upper short face down to the lower short face, is reflected again, and goes back out to the left, parallel to the incoming ray and below it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-tir-prism", "source": "figs/E3/e3-02-tir-prism.py", "function": "tir_prism", "labels": ["fig:rfr-tir-prism"], "sha256": "dd4dffd9cd98e71e646a9b48fa161aeae55c20dda0e77ec681e8fee8c5c617d3", "sidecar": "60c9f276e63c291f56905c35ad07e21c5404adaa554db81736fd33fe9c7abc3b", "alt": "Two drawings of a glass prism whose section is a right-angled triangle with two angles of 45 degrees. (a) A ray comes in from the left, enters the vertical short face without bending, meets the long sloping face at 45 degrees from its normal, is totally reflected, and leaves downwards through the bottom face, turned by 90 degrees. (b) The prism turned so that its long face is vertical on the left. A ray enters the long face, is reflected at the upper short face down to the lower short face, is reflected again, and goes back out to the left, parallel to the incoming ray and below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -107,13 +107,13 @@
 <path fill="#a1381b" stroke-width="0.794" stroke="#a1381b" stroke-miterlimit="10" d="M 3.53 0 L 1.32 0.81 L 2.06 0 L 1.32 -0.81 Z M 3.53 0 " transform="matrix(-0.996, 0, 0, 0.996, 217.693, 93.293)"/>
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 224.11 -91.08 L 200.24 -91.08 " transform="matrix(0.996, 0, 0, -0.996, -10.269, 2.554)"/>
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 264.02 -55.48 L 292.14 -27.36 " transform="matrix(0.996, 0, 0, -0.996, -10.269, 2.554)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 260.14 -41.42 L 260.17 -42.01 L 260.2 -42.63 L 260.25 -43.26 L 260.31 -43.85 L 260.42 -44.45 L 260.53 -45.07 L 260.65 -45.67 L 260.82 -46.26 L 260.99 -46.83 L 261.19 -47.42 L 261.41 -47.99 L 261.64 -48.56 L 261.89 -49.12 L 262.15 -49.66 L 262.46 -50.2 L 262.78 -50.74 L 263.09 -51.25 L 263.43 -51.76 L 264.16 -52.72 L 264.56 -53.21 L 264.98 -53.66 L 265.41 -54.08 " transform="matrix(0.996, 0, 0, -0.996, -10.269, 2.554)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 263.15 -41.42 L 263.15 -41.93 L 263.17 -42.44 L 263.23 -42.95 L 263.29 -43.46 L 263.37 -43.94 L 263.46 -44.45 L 263.57 -44.96 L 263.68 -45.44 L 263.85 -45.92 L 263.99 -46.4 L 264.39 -47.37 L 264.59 -47.82 L 264.82 -48.27 L 265.07 -48.73 L 265.33 -49.18 L 265.58 -49.61 L 265.87 -50.03 L 266.18 -50.43 L 266.49 -50.85 L 266.83 -51.22 L 267.17 -51.62 L 267.51 -51.99 " transform="matrix(0.996, 0, 0, -0.996, -10.269, 2.554)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="236.541" y="54.099"/>
-<use xlink:href="#glyph-0-1" x="240.695" y="54.099"/>
+<use xlink:href="#glyph-0-0" x="251.451" y="68.022"/>
+<use xlink:href="#glyph-0-1" x="255.605" y="68.022"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="244.849" y="50.749"/>
+<use xlink:href="#glyph-1-0" x="259.759" y="64.672"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="223.35" y="147.46"/>

@@ -57,5 +57,6 @@ def tir_prism(a, b):
     ray(b, (0.0, -y), (-1.6, -y), width=style.VECTOR)
     n1 = np.array([1.0, 1.0]) / math.sqrt(2.0)
     b.segment(h1 - 0.6 * n1, h1 + 0.6 * n1, color="muted", width=style.CTRL, dash="dashed")
-    mark(b, h1, h1 - n1, (0.0, y), r"45^\circ", r=18)
+    mark(b, h1, h1 - n1, (0.0, y), r=15)
+    b.label((0.45, 0.1), r"45^\circ", pos="center")
     b.caption = r"a turn by $180^\circ$"

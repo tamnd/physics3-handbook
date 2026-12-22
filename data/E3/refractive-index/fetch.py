@@ -20,7 +20,9 @@ relative to vacuum; the glass formulas take the wavelength in air and give n rel
 sheet and Malitson do. indices.csv puts the same wavelength into each formula, as the database does. At 589 nm the
 air and vacuum wavelengths differ by 0.16 nm, which moves n of water by about 5e-6.
 
-The extract is the three files byte for byte, under CC0 (LICENSE.md), and indices.csv, which this script writes:
+The extract is the three files, under CC0 (LICENSE.md), and indices.csv, which this script writes. The files are
+byte for byte as downloaded, with one change: the repository allows no en dash or em dash, so each en dash becomes
+" to " (one in silica-malitson.yml, "0.21 to 3.71"). The SHA-256 check is on the download. indices.csv has the
 columns wavelength_nm,water_20C,n_bk7,fused_silica, n to five decimals, an empty field where the wavelength lies
 outside the range of a formula. The script downloads the files, checks their SHA-256, evaluates the formulas,
 checks known values (the SCHOTT table of N-BK7, n_d of silica from Malitson, n_D of water) and checks that every
@@ -60,6 +62,13 @@ def get(url: str, name: str) -> bytes:
             f.write(r.read())
     with open(path, "rb") as f:
         return f.read()
+
+
+def clean(data: bytes) -> bytes:
+    """The file for extract/: each en dash becomes " to ", and no en dash or em dash is left."""
+    out = data.replace("\u2013".encode("utf-8"), b" to ")
+    assert "\u2013".encode("utf-8") not in out and "\u2014".encode("utf-8") not in out
+    return out
 
 
 def formula(data: bytes):
@@ -125,7 +134,8 @@ def main():
     for f in fs:  # normal dispersion: n falls as the wavelength grows
         ns = [n for n in (index(f, float(w)) for w in WAVELENGTHS) if n is not None]
         assert all(a > b for a, b in zip(ns, ns[1:]))
-    made = dict(data, **{"indices.csv": table(fs)})
+    made = {name: clean(b) for name, b in data.items()}
+    made["indices.csv"] = table(fs)
     if sys.argv[1:] == ["--write"]:
         os.makedirs(OUT, exist_ok=True)
         for name, b in made.items():

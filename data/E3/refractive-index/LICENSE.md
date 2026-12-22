@@ -1,6 +1,6 @@
 # Licence
 
-The files `extract/water-daimon-20C.yml`, `extract/n-bk7-schott.yml` and `extract/silica-malitson.yml` are three files of the refractiveindex.info database of Mikhail Polyanskiy, copied byte for byte. They come from release v2026-05-24, commit aa6abb827d852dac62e30a3add14a4bf1b49c176 of https://github.com/polyanskiy/refractiveindex.info-database.
+The files `extract/water-daimon-20C.yml`, `extract/n-bk7-schott.yml` and `extract/silica-malitson.yml` are three files of the refractiveindex.info database of Mikhail Polyanskiy. They are copied byte for byte with one change. The repository allows no en dash or em dash, so `fetch.py` writes the one en dash of `extract/silica-malitson.yml` as " to " ("0.21 to 3.71 μm"). CC0 allows this change. `fetch.py` checks the SHA-256 of each download before the change, and `SHA256SUMS` gives the files as they are in `extract/`. They come from release v2026-05-24, commit aa6abb827d852dac62e30a3add14a4bf1b49c176 of https://github.com/polyanskiy/refractiveindex.info-database.
 
 The database is in the public domain. Its README and its file `database/doc/permission.txt` say so. Mikhail Polyanskiy has waived all copyright and related rights to it. He did this through the CC0 1.0 Universal Public Domain Dedication, https://creativecommons.org/publicdomain/zero/1.0/. The LICENSE file of the repository is the CC0 1.0 legal code. Each of the three files repeats the waiver in its first lines. You may copy, modify and distribute the files, also for commercial use, without asking permission.
 
