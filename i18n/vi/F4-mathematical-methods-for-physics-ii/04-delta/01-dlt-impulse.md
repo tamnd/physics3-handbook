@@ -38,8 +38,8 @@ Có thể làm cú đẩy ngắn mãi mà vẫn giữ diện tích không? Lấy
 $$ \delta_\varepsilon(x) = \frac{1}{\varepsilon\sqrt{2\pi}}\,e^{-x^2/2\varepsilon^2} , \qquad \frac{1}{\varepsilon}\ \text{với}\ |x| < \frac{\varepsilon}{2} , \qquad \frac{\varepsilon/\pi}{x^2 + \varepsilon^2} , $$ {#eq:dlt-families}
 tức hàm Gauss, hình chữ nhật và hàm Lorentz, mỗi họ có diện tích $1$ với mọi bề rộng $\varepsilon$. Khi $\varepsilon$ co lại, họ nào cũng cao hơn và hẹp hơn (@fig:dlt-narrow-pulses). Tại mỗi $x \ne 0$ cố định, họ nào cũng giảm về không, còn tại $x = 0$ họ nào cũng tăng không giới hạn.
 
-::: figure fig:dlt-narrow-pulses {fig=f4-04-narrow-pulses width=1}
-Các xung hẹp có diện tích cố định. (a) Hàm Gauss $\delta_\varepsilon$ của @eq:dlt-families với $\varepsilon = 1$, $0{,}5$, $0{,}25$ và $0{,}125$, có các đỉnh $0{,}399$, $0{,}798$, $1{,}596$ và $3{,}192$. (b) Diện tích tích lũy của chúng từ $-\infty$ đến $x$: mỗi đường tăng từ $0$ đến $1$, và xung càng hẹp thì đường tăng càng dốc.
+::: figure fig:dlt-narrow-pulses {fig=f4-04-narrow-pulses width=1 interactive=narrow-pulses}
+Các xung hẹp có diện tích cố định. (a) Hàm Gauss $\delta_\varepsilon$ của @eq:dlt-families với $\varepsilon = 1$, $0{,}5$, $0{,}25$ và $0{,}125$, có các đỉnh $0{,}399$, $0{,}798$, $1{,}596$ và $3{,}192$. (b) Diện tích tích lũy của chúng từ $-\infty$ đến $x$: mỗi đường tăng từ $0$ đến $1$, và xung càng hẹp thì đường tăng càng dốc. Trong hình động, thanh trượt đặt $\varepsilon$, và xung càng hẹp thì tích phân với $\cos x$ càng gần $\cos 0 = 1$.
 :::
 
 Giới hạn này không phải là hàm số: không hàm nào bằng không ở mọi nơi trừ một điểm mà vẫn có diện tích $1$. Cái mà họ xung có là giới hạn của tích phân với mọi hàm trơn $f$. Trên bề rộng của xung hẹp, $f$ hầu như không đổi, nên

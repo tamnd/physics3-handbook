@@ -42,8 +42,8 @@ the convolution $h * F$ of Chapter 3. This is the **response by convolution**: o
 
 @fig:dlt-kicks adds three equal kicks. The second comes one period after the first, in step with the ring, and the swing grows to $1.60$ times the first. The third comes a period and a half later, against the motion, and leaves only $0.082$ of one ring. A continuous force is a dense row of such kicks, and @eq:dlt-convolution is their sum.
 
-::: figure fig:dlt-kicks {fig=f4-04-kicks width=1}
-Kicks add. An oscillator with $Q = 10$ gets three equal kicks, at $t = 0$, $T_0$ and $2.5\,T_0$, with $T_0 = 2\pi/\omega_0$. (a) The kicks (arrows) and the ring that each starts, in units of $J/m\omega_\mathrm{d}$, in the colours of their kicks. (b) Their sum. It reaches $0.926$ before the second kick and $1.601$ after it, and the third kick leaves a ring whose amplitude is $0.082$ at that moment. In the moving figure, the reader places the kicks on the time line, and the sum follows.
+::: figure fig:dlt-kicks {fig=f4-04-kicks width=1 interactive=kicks}
+Kicks add. An oscillator with $Q = 10$ gets three equal kicks, at $t = 0$, $T_0$ and $2.5\,T_0$, with $T_0 = 2\pi/\omega_0$. (a) The kicks (arrows) and the ring that each starts, in units of $J/m\omega_\mathrm{d}$, in the colours of their kicks. (b) Their sum. It reaches $0.926$ before the second kick and $1.601$ after it, and the third kick leaves a ring whose amplitude is $0.082$ at that moment. In the moving figure, the sliders set the times of the second and the third kick, and the sum follows.
 :::
 
 ::: example ex:dlt-square-push (A steady push of fixed length)
