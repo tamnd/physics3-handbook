@@ -1,0 +1,67 @@
+# E3, chapter 2, fig:rfr-fibre. A step-index fibre cut along its axis, with the core of index n1 = 1.48 and the
+# cladding of index n2. The reader tilts the ray at the end (theta, from the axis, in air) and sets n2. At the start
+# values, theta = 27.2 degrees and n2 = 1.212, the picture is the still picture, figs/E3/e3-02-fibre.py, whose angles
+# are drawn larger than in a real fibre; with n2 = 1.460, the fibre of the text, the acceptance angle is 14.0 degrees.
+inputs:
+  - key: th
+    label:
+      en: "Angle of the ray at the end, <var>θ</var> (degrees)"
+      vi: "Góc tia ở đầu sợi, <var>θ</var> (độ)"
+    min: 0
+    max: 80
+    step: 0.1
+    start: 27.2
+  - key: n2
+    label:
+      en: "Index of the cladding, <var>n</var><sub>2</sub>"
+      vi: "Chiết suất lớp vỏ, <var>n</var><sub>2</sub>"
+    min: 1.2
+    max: 1.47
+    step: 0.001
+    start: 1.212
+readout:
+  - key: tcore
+    label:
+      en: "<var>θ</var>′ in the core"
+      vi: "<var>θ</var>′ trong lõi"
+    unit: "°"
+    digits: 2
+  - key: bnd
+    label:
+      en: "angle at the boundary"
+      vi: "góc ở mặt phân cách"
+    unit: "°"
+    digits: 2
+  - key: tc
+    label: "<var>θ</var><sub>c</sub>"
+    unit: "°"
+    digits: 2
+  - key: ta
+    label: "<var>θ</var><sub>a</sub>"
+    unit: "°"
+    digits: 2
+  - key: na
+    label: "NA"
+    unit: ""
+    digits: 3
+say:
+  kept:
+    en: "The ray meets the boundary at {bnd}° from the normal, more than the critical angle of {tc}°. It is totally reflected at each meeting and stays in the core."
+    vi: "Tia gặp mặt phân cách ở góc {bnd}° so với pháp tuyến, lớn hơn góc giới hạn {tc}°. Tia phản xạ toàn phần ở mỗi lần gặp và ở lại trong lõi."
+  lost:
+    en: "The ray meets the boundary at {bnd}° from the normal, less than the critical angle of {tc}°. Most of its light leaves the core at the first meeting, and the thin part that is reflected loses more at each meeting."
+    vi: "Tia gặp mặt phân cách ở góc {bnd}° so với pháp tuyến, nhỏ hơn góc giới hạn {tc}°. Phần lớn ánh sáng ra khỏi lõi ở lần gặp đầu tiên, và phần mảnh bị phản xạ mất thêm ánh sáng ở mỗi lần gặp sau."
+# The still picture: the kept ray enters at 27.2 degrees and runs at 18.0 degrees in the core, the drawn critical
+# angle is 55.0 degrees and the drawn acceptance angle 58.1 degrees; the steeper ray enters at 75 degrees and runs at
+# 40.7 degrees. The text: n2 = 1.460 gives theta_c = 80.6 degrees, NA = 0.242 and theta_a = 14.0 degrees.
+checks:
+  - in: {th: 27.2, n2: 1.212}
+    out: {tcore: 17.989936850764725, bnd: 72.01006314923528, tc: 54.97671936127666, ta: 58.14491316215063, na: 0.8493856603451696, say: kept}
+  - in: {th: 75, n2: 1.212}
+    out: {tcore: 40.741895282448134, say: lost}
+  - in: {th: 14.0, n2: 1.46}
+    out: {tc: 80.56999209210358, ta: 14.033378410321736, na: 0.2424871130596432, say: kept}
+  - in: {th: 14.1, n2: 1.46}
+    out: {say: lost}
+  - in: {th: 0, n2: 1.46}
+    out: {tcore: 0, bnd: 90, say: kept}
