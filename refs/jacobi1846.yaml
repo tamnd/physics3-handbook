@@ -1,0 +1,11 @@
+key: jacobi1846
+type: article
+authors: [Carl Gustav Jacob Jacobi]
+title: "Über ein leichtes Verfahren die in der Theorie der Säcularstörungen vorkommenden Gleichungen numerisch aufzulösen"
+journal: Journal für die reine und angewandte Mathematik
+volume: 30
+pages: 51-94
+year: 1846
+doi: 10.1515/crll.1846.30.51
+open: false
+note: The method of Jacobi rotations, which makes a symmetric matrix diagonal by turning it step by step, given to solve the equations of the slow changes of the orbits of the planets by numbers. Chapter 11 of F3 uses the method in its program and its history.

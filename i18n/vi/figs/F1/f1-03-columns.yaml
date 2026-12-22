@@ -1,0 +1,12 @@
+# The labels of figs/F1/f1-03-columns.py in Vietnamese.
+'length': 'độ dài'
+'volume': 'thể tích'
+'mass': 'khối lượng'
+'time': 'thời gian'
+'frequency': 'tần số'
+'speed': 'tốc độ'
+'acceleration': 'gia tốc'
+'force': 'lực'
+'energy': 'năng lượng'
+'power': 'công suất'
+'Ten small groups of three bars, in two rows of five. Under each bar is the letter L, M or T, and under each group the name of the quantity. Each bar rises or falls by its exponent, with the number on it. Top row: length 1, 0, 0; volume 3, 0, 0; mass 0, 1, 0; time 0, 0, 1; frequency 0, 0, minus 1. Bottom row: speed 1, 0, minus 1; acceleration 1, 0, minus 2; force 1, 1, minus 2; energy 2, 1, minus 2; power 2, 1, minus 3.': 'Mười nhóm nhỏ, mỗi nhóm ba thanh, xếp thành hai hàng năm nhóm. Dưới mỗi thanh là chữ L, M hoặc T, và dưới mỗi nhóm là tên của đại lượng. Mỗi thanh lên hoặc xuống theo số mũ của nó, với con số ghi trên thanh. Hàng trên: độ dài 1, 0, 0; thể tích 3, 0, 0; khối lượng 0, 1, 0; thời gian 0, 0, 1; tần số 0, 0, trừ 1. Hàng dưới: tốc độ 1, 0, trừ 1; gia tốc 1, 0, trừ 2; lực 1, 1, trừ 2; năng lượng 2, 1, trừ 2; công suất 2, 1, trừ 3.'

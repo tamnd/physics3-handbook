@@ -1,0 +1,3 @@
+# The labels of figs/F3/f3-11-char-poly.py in Vietnamese.
+'turn': 'quay'
+'A graph of two parabolas against lambda from 0 to 4.5. The accent parabola of the sheet starts at 3, dips below zero between 1 and 3, where dots mark its two crossings, with its lowest value minus 1 at 2, and rises again. The dashed parabola of the turn by 30 degrees starts at 1, has its lowest value 0.25 at 0.866 and never reaches zero.': 'Đồ thị của hai parabol theo lambda từ 0 đến 4,5. Parabol màu nhấn của tấm cao su bắt đầu tại 3, xuống dưới không giữa 1 và 3, nơi hai chấm đánh dấu hai điểm cắt, có giá trị nhỏ nhất trừ 1 tại 2, rồi đi lên lại. Parabol nét đứt của phép quay 30 độ bắt đầu tại 1, có giá trị nhỏ nhất 0,25 tại 0,866 và không bao giờ chạm không.'

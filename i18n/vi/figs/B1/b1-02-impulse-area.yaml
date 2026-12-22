@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-02-impulse-area.py in Vietnamese.
+'take-off': 'rời đất'
+'weight': 'trọng lượng'
+? 'A graph of the force of the floor on the feet, divided by the weight, from 0 to 3, against the time in seconds, from 0 to 1.2. A dashed horizontal line marks the weight at 1. The curve stays on the line until 0.4 seconds, falls to 0.3 near 0.58 seconds, rises to 2.6 near 0.84 seconds and falls to zero at take-off at 1.1 seconds. The area between the curve and the line is shaded in two colours: below the line, in the dip and at the end of the push, it is labelled minus 91.6 newton seconds; above the line it is labelled plus 288.0 newton seconds.'
+: 'Một đồ thị của lực của sàn lên bàn chân, chia cho trọng lượng, từ 0 tới 3, theo thời gian tính bằng giây, từ 0 tới 1,2. Một đường nằm ngang nét đứt đánh dấu trọng lượng ở 1. Đường cong nằm trên đường đó cho tới 0,4 giây, giảm xuống 0,3 gần 0,58 giây, tăng lên 2,6 gần 0,84 giây và giảm về không lúc rời đất ở 1,1 giây. Diện tích giữa đường cong và đường đó được tô hai màu: dưới đường đó, trong pha nhún và ở cuối pha đẩy, nó được ghi trừ 91,6 niutơn giây; phía trên đường đó, nó được ghi cộng 288,0 niutơn giây.'
