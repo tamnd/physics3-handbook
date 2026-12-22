@@ -1,7 +1,7 @@
 ---
 title: Lưỡng cực điện
 source: content/E1-electricity-and-magnetism/02-electric-field/03-efl-dipole.md
-source_hash: "3ff1ed29"
+source_hash: "8d4bf02d"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -97,7 +97,7 @@ Tìm điện trường của một phân tử nước tại điểm cách nó \q
 
 Khoảng cách này lớn gấp khoảng 25 lần $p/e$, nên ta dùng được điện trường xa @eq:efl-dipole-axis:
 $$ E = \frac{2kp}{z^3} = \frac{2 \times 8.99 \times 10^9 \times 6.19 \times 10^{-30}}{(1.0 \times 10^{-9})^3}\ \mathrm{N/C} = \qty{1.1e8}{N/C} . $$
-Một điện tích electron cách \qty{1.0}{nm} cho $ke/z^2 = \qty{1.4e9}{N/C}$, lớn gấp mười ba lần. Phân tử trung hòa vẫn tạo ra một điện trường mạnh ở gần nó: điện trường này lớn hơn ba mươi lần điện trường làm không khí bị đánh thủng. Điện trường này liên kết các phân tử nước với nhau và với các ion, và đây là một lý do khiến muối tan trong nước.
+Một điện tích electron cách \qty{1.0}{nm} cho $ke/z^2 = \qty{1.4e9}{N/C}$, lớn gấp mười ba lần. Phân tử trung hòa vẫn tạo ra một điện trường mạnh ở gần nó: điện trường này lớn hơn ba mươi lần điện trường làm không khí bị đánh thủng. Điện trường này liên kết các phân tử nước với nhau và với các ion, và đây là một lí do khiến muối tan trong nước.
 :::
 
 ::: check chk:efl-dipole
