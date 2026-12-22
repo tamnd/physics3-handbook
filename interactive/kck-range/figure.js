@@ -1,8 +1,7 @@
 /* B1, chapter 1, fig:kck-range. A football (m = 0.43 kg, d = 0.22 m, air of 1.2 kg/m^3) kicked from the ground, as
    figs/B1/b1-01-range.py. Panel (a): the range against the launch angle at the speed of the slider, with no air
    (dashed) and with quadratic drag for C_D = 0.25 (accent) and C_D = 0.5 (ink), and a dot at the best angle of each
-   curve; a thin line marks the angle of the slider. The names of the curves stand in the top right corner of (b),
-   which no path reaches below 75 degrees. Panel (b): the two paths at that angle, with no air and with
+   curve; a thin line marks the angle of the slider. The names of the curves stand in the top right part of (b). Panel (b): the two paths at that angle, with no air and with
    C_D = 0.25, drawn to the same scale across and up. The paths come from RK4 with a step of 5 ms, the landing point
    from a straight line through the last two steps; the best angle with drag from a grid of 1 degree and a parabola
    through its three best points, shown to the whole degree. Both axes of a panel grow with v^2/g. */
@@ -12,15 +11,18 @@ phbFigure("kck-range", (function () {
   var W = 360, H = 344, X0 = 44, X1 = 344, YT = 20, YB = 150, YT2 = 180, YB2 = 318;
 
   function f(x) { return Number(x).toFixed(2); }
-  function ln(c, x1, y1, x2, y2) {
-    return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
+  function ln(c, x1, y1, x2, y2, extra) {
+    return '<line class="' + c + '"' + (extra || "") + ' x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
   }
   function tx(c, x, y, s, anchor) {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
       s + "</text>";
   }
   function circ(c, x, y, r) { return '<circle class="' + c + '" cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r) + '"/>'; }
-  function poly(c, pts) { return '<polyline class="' + c + '" fill="none" points="' + pts.join(" ") + '"/>'; }
+  function poly(c, pts, extra) {
+    return '<polyline class="' + c + '"' + (extra || "") + ' fill="none" points="' + pts.join(" ") + '"/>';
+  }
+  var DASH = ' style="stroke-dasharray:4 3"';   // the curves with no air are dashed, as in the still picture
 
   // The path of a ball with the drag constant k = rho C_D A/(2m) (k = 0: no air), by RK4 with plain numbers.
   // Returns the range, and the points every 20 ms if keep is true.
@@ -82,7 +84,7 @@ phbFigure("kck-range", (function () {
       for (k = 0; k <= 90; k += 15) out.push(ln("tick", PX(k), YB, PX(k), YB + 3), tx("num", PX(k), YB + 13, String(k)));
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 6));
       out.push(tx("lab", X0 + 4, YT - 6, '<tspan class="it">R</tspan> (m)', "start"));
-      out.push(tx("lab", X1, YB + 26, '<tspan class="it">θ</tspan> (°)', "end"));
+      out.push(tx("lab", X1, YB + 25, '<tspan class="it">θ</tspan> (°)', "end"));
       out.push(tx("lab", 10, YT - 6, "(a)", "start"));
       // (a) the three curves, their best angles and their names
       var cls = ["alt", "path", "line"], ks = [0, kd(0.25), kd(0.5)];
@@ -95,7 +97,7 @@ phbFigure("kck-range", (function () {
           var r = k === 0 ? v.v * v.v * Math.sin(2 * a * RAD) / G : fly(v.v, a, ks[k]).r;
           pts.push(f(PX(a)) + "," + f(PY(r)));
         }
-        out.push(poly(cls[k], pts));
+        out.push(poly(cls[k], pts, k === 0 ? DASH : ""));
         var b = k === 0 ? { a: 45, r: v.v * v.v / G } : k === 1 ? { a: m.b1, r: m.rb1 } : best(v.v, ks[2]);
         out.push(circ(k === 1 ? "dot-a" : "dot", PX(b.a), PY(b.r), 2.8));
       }
@@ -108,10 +110,11 @@ phbFigure("kck-range", (function () {
       out.push(tx("lab", X0 + 4, YT2 - 6, '<tspan class="it">z</tspan> (m)', "start"));
       out.push(tx("lab", X1, YB2 + 24, '<tspan class="it">x</tspan> (m)', "end"));
       out.push(tx("lab", 10, YT2 - 6, "(b)", "start"));
-      // the names of the curves, for both panels, in the top right corner of (b), where no path reaches
+      // the names of the curves, for both panels, in the top right part of (b), clear of the paths
       for (k = 0; k < 3; k++) {
-        var ly = YT2 + 6 + 13 * k;
-        out.push(ln(cls[k], 226, ly - 3.5, 244, ly - 3.5), tx(k === 1 ? "lab a" : "lab", 249, ly, names[k], "start"));
+        var ly = YT2 + 10 + 13 * k;
+        out.push(ln(cls[k], 192, ly - 3.5, 210, ly - 3.5, k === 0 ? DASH : ""),
+          tx(k === 1 ? "lab a" : "lab", 215, ly, names[k], "start"));
       }
       // (b) the two paths and their ranges
       var p0 = [], th = v.th * RAD, n = 60, tf = 2 * v.v * Math.sin(th) / G;
@@ -119,12 +122,17 @@ phbFigure("kck-range", (function () {
         var tt = tf * k / n;
         p0.push(f(QX(v.v * Math.cos(th) * tt)) + "," + f(QY(v.v * Math.sin(th) * tt - G * tt * tt / 2)));
       }
-      out.push(poly("alt", p0));
+      out.push(poly("alt", p0, DASH));
       p = fly(v.v, v.th, kd(0.25), true).pts.map(function (q) { return f(QX(q[0])) + "," + f(QY(q[1])); });
       out.push(poly("path", p));
       out.push(circ("dot", QX(m.r0), YB2, 2.8), circ("dot-a", QX(m.r1), YB2, 2.8));
-      out.push(tx("lab", QX(m.r0) + 2, YB2 - 7, t.num(m.r0, 1) + " m", "start"));
-      out.push(tx("lab a", QX(m.r1) - 2, YB2 - 7, t.num(m.r1, 1) + " m", "end"));
+      // the ranges low beside their dots: right of the path with no air, and left of the path with drag, under
+      // the steep end of that path
+      var r0in = QX(m.r0) + 45 < W;     // near the right edge, the name goes left of the dot, clear of the path
+      out.push(tx("lab", QX(m.r0) + (r0in ? 5 : -12), YB2 - 3, t.num(m.r0, 1) + " m", r0in ? "start" : "end"));
+      // below 36 degrees that end is flat, so the name goes above the top of the path with no air
+      if (v.th >= 36) out.push(tx("lab a", QX(m.r1) - 9, YB2 - 3, t.num(m.r1, 1) + " m", "end"));
+      else out.push(tx("lab a", QX(m.r1), QY(Math.pow(v.v * Math.sin(th), 2) / (2 * G)) - 6, t.num(m.r1, 1) + " m", "end"));
       return out.join("");
     },
   };
