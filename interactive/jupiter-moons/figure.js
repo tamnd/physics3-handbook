@@ -191,7 +191,7 @@ phbFigure("jupiter-moons", (function () {
       // the axes, the ticks and their numbers, as the still
       out.push(ln("axis", X(6.6), Y(-9.5), S * 372.84, Y(-9.5), sw(0.5)), arrow(S * 374.61, Y(-9.5), 1, 0));
       out.push(ln("axis", X(6.6), Y(-9.5), X(6.6), S * 8.07, sw(0.5)), arrow(X(6.6), S * 6.22, 0, -1));
-      for (j = 7; j <= 15; j++) {
+      for (j = 7; j <= 16; j++) {      // 16 too, since the cursor goes to 16.1
         out.push(ln("tick", X(j), Y(-9.5) - 1.5 * S, X(j), Y(-9.5) + 1.5 * S, sw(0.5)));
         out.push(tx("num", X(j), 145.93 * S, String(j)));
       }
@@ -219,7 +219,8 @@ phbFigure("jupiter-moons", (function () {
       // the cursor at the time, and a ring on Ganymede of Horizons
       out.push(ln("path", X(d), Y(9.5), X(d), Y(-9.5), sw(0.6)));
       out.push(circ("path", X(d), Y(m.uG), 3.6 * S, sw(0.8)));
-      out.push(tx("lab", 231.1 * S, 32.15 * S, vi ? "khớp (nét liền), Horizons (nét đứt)" :
+      out.push(tx("lab", 206 * S, 32.15 * S,   // left of the cursor at the late dates, above the curves for every T
+        vi ? "khớp (nét liền), Horizons (nét đứt)" :
         "fit (solid), Horizons (dashed)", "start"));
       // the strip: the line of the moons, east on the left, with a ruler in diameters of Jupiter
       out.push(tx("lab", XS0 * S, 174 * S, vi ? m.date_vi : m.date_en));

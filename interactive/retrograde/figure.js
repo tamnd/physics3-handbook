@@ -187,13 +187,14 @@ phbFigure("retrograde", (function () {
         out.push(ln("path", X(0) + r0 * Math.cos(a), Y(0) - r0 * Math.sin(a), X(0) + r1 * Math.cos(a),
           Y(0) - r1 * Math.sin(a), sw(0.8)));
       }
-      out.push(tx("lab", X(0), 231.6 * S, vi ? "Mặt Trời" : "Sun"));
+      // the name of the Sun beside it, so that the date at the bottom has its own room
+      out.push(tx("lab", X(0) + 12.9 * S, Y(0) + 3 * S, vi ? "Mặt Trời" : "Sun", "start"));
       // the two orbits, from the rows of the still
       var oe = [], om = [];
       for (i = IDX[0] - 6; i < IDX[8] + 7; i++) { oe.push(turn(row(EX, EY, EZ, i))); om.push(turn(row(MX, MY, MZ, i))); }
       out.push(poly("line", oe, sw(0.5)), poly("line", om, sw(0.5)));
       out.push(tx("lab", 31.7 * S, 209.8 * S, vi ? "Trái Đất" : "Earth", "start"));
-      out.push(tx("lab", 34.1 * S, 135.4 * S, vi ? "Sao Hỏa" : "Mars", "start"));
+      out.push(tx("lab", 3 * S, 135.4 * S, vi ? "Sao Hỏa" : "Mars", "start"));   // left of the line of sight 9
       // the nine places and their lines of sight
       IDX.forEach(function (i, j) {
         var e = turn(row(EX, EY, EZ, i)), mm = turn(row(MX, MY, MZ, i)), q = stop(e, mm);
@@ -217,7 +218,8 @@ phbFigure("retrograde", (function () {
       IDX.forEach(function (i, j) {
         var q = band(skyAt(JD0 + 2 * i)), x = X(q[0]), y = Y(q[1]);
         out.push(circ("dot-a", x, y, 1.59 * S));
-        if (j === 2) out.push(tx("lab", x - 4.5 * S, y + 3 * S, "3", "end"));
+        if (j === 0) out.push(tx("lab", x, y - 6.2 * S, "1"));   // above its dot and ring, clear of the frame
+        else if (j === 2) out.push(tx("lab", x - 4.5 * S, y + 3 * S, "3", "end"));
         else if (j === 7) out.push(tx("lab", x + 4.5 * S, y + 3 * S, "8", "start"));
         else out.push(tx("lab", x, y + 9.6 * S, String(j + 1)));
       });

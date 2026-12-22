@@ -16,8 +16,9 @@
    greatest eastern elongation. */
 phbFigure("elongation", (function () {
   var S = 1.375;                                      // px of this drawing in a point of the still
-  var W = 224.59 * S, H = 176.84 * S, D = Math.PI / 180;
-  var K = 85.01, X0 = 106.75, Y0 = 76.09;             // the still: pt per au, and the Sun on the page (pt)
+  var ML = 14, MT = 7;                                 // room (pt) added at the left and the top of the still, for the labels
+  var W = (224.59 + ML) * S, H = (176.84 + MT) * S, D = Math.PI / 180;
+  var K = 85.01, X0 = 106.75 + ML, Y0 = 76.09 + MT;   // the still: pt per au, and the Sun on the page (pt)
   var TAIL = 0.3 * Math.cos(46.3 * D);                // the line of sight runs this far (au) past the tangent point
   function X(x) { return S * (X0 + K * x); }
   function Y(y) { return S * (Y0 - K * y); }
@@ -117,8 +118,8 @@ phbFigure("elongation", (function () {
       }
       // the name of the Sun, above right as the still, or below right when the planet is there
       var sunUp = !(P[0] > -0.05 && P[0] < 0.6 && P[1] > -0.03 && P[1] < 0.25);
-      out.push(tx("lab", 111.3 * S, (sunUp ? 71.5 : Y0 + 15) * S, vi ? "Mặt Trời" : "Sun", "start"));
-      out.push(tx("lab", X(0), 173.03 * S, vi ? "Trái Đất" : "Earth"));
+      out.push(tx("lab", (111.3 + ML) * S, (sunUp ? 71.5 + MT : Y0 + 15) * S, vi ? "Mặt Trời" : "Sun", "start"));
+      out.push(tx("lab", X(0), (173.03 + MT) * S, vi ? "Trái Đất" : "Earth"));
       out.push(tx("lab", X(V[0]) - 4.3 * S, Y(V[1]) + 2.84 * S, vi ? nm.vi : nm.en, "end"));
       out.push(tx("lab a", X(-L * s) - 3 * S, Y(-1 + L * c) + 2.1 * S, vi ? "đường ngắm" : "line of sight", "end"));
       // the name of the orbit, above it, unless the planet is there
