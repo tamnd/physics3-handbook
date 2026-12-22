@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/09-weight/exercises.md
-source_hash: "00000000"
+source_hash: "9a351b50"
 translator: agent
 reviewed_by: ""
 ---
@@ -112,7 +112,7 @@ Ba số đọc áp suất đầu tiên đều là \qty{100905}{Pa}. Ba số đ�
 :::
 
 ::: figure fig:wgt-exr-lab-down {fig=s14-09-exr-lab-down width=1}
-Bản ghi của điện thoại trên sàn thang máy (số đọc mô phỏng, @exr:wgt-lab-down). (a) Gia tốc, với năm giai đoạn được đánh số. (b) Áp suất không khí, mỗi giây một giá trị trung bình. Hãy so sánh thứ tự của chỗ lõm và chỗ nhô ở (a) với chuyến đi ở @sec:wgt-lift-lab.
+Bản ghi của điện thoại trên sàn thang máy (số đọc mô phỏng, @exr:wgt-lab-down). (a) Gia tốc, với năm giai đoạn được đánh số. (b) Áp suất không khí, mỗi giây một giá trị trung bình. Hãy so sánh thứ tự của chỗ lõm và cái bướu ở (a) với chuyến đi ở @sec:wgt-lift-lab.
 :::
 
 ## Các quan niệm sai

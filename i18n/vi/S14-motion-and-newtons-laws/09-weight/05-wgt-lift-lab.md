@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: điện thoại trong thang máy"
 source: content/S14-motion-and-newtons-laws/09-weight/05-wgt-lift-lab.md
-source_hash: "00000000"
+source_hash: "a74c52e4"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về trọng lượng
 source: content/S14-motion-and-newtons-laws/09-weight/06-wgt-misconceptions.md
-source_hash: "00000000"
+source_hash: "93cae022"
 translator: agent
 reviewed_by: ""
 ---

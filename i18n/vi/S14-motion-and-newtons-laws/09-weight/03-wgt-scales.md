@@ -1,7 +1,7 @@
 ---
 title: Cân chỉ cái gì
 source: content/S14-motion-and-newtons-laws/09-weight/03-wgt-scales.md
-source_hash: "00000000"
+source_hash: "c5ec3fd9"
 translator: agent
 reviewed_by: ""
 ---

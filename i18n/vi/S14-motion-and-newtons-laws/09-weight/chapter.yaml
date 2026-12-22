@@ -6,6 +6,6 @@ sims: []
 data: [normal-gravity]
 sources: [newton1999, williams2024, williams2026, nima2000, clement1993, celestrak2026, staacks2018, phyphox-elevator, sokoloff1997, maloney1984, minstrell1982, clement1984, feynman1963, ling2016]
 source: content/S14-motion-and-newtons-laws/09-weight/chapter.yaml
-source_hash: "00000000"
+source_hash: "f7edfe1c"
 translator: agent
 reviewed_by: ""

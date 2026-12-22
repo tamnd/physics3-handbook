@@ -1,7 +1,7 @@
 ---
 title: "Thang máy, rơi tự do và quỹ đạo"
 source: content/S14-motion-and-newtons-laws/09-weight/04-wgt-lifts.md
-source_hash: "00000000"
+source_hash: "43d68fd3"
 translator: agent
 reviewed_by: ""
 ---

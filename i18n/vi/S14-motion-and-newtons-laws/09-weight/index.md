@@ -1,7 +1,7 @@
 ---
 title: Trọng lượng và trọng lượng biểu kiến
 source: content/S14-motion-and-newtons-laws/09-weight/index.md
-source_hash: "00000000"
+source_hash: "14344bc1"
 translator: agent
 reviewed_by: ""
 ---
