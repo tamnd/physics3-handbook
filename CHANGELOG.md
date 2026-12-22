@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- F3 chapter 14, "Fourier series", part 1 (en, vi): the opening and six sections on periodic signals and their harmonics, the coefficients by orthogonality with even and odd signals and the complex form, the square, triangle and sawtooth waves and how fast their series converge, the Gibbs overshoot of about 9 percent of a jump and a smooth filter, Parseval's identity and the decibel scale, and the seasonal cycle of `mauna-loa-co2` from 2015 to 2024 in two harmonics (85.3 and 9.2 percent of the variance) with its residuals, with 6 worked examples, 7 checks, 15 exercises with their solutions and 22 figures. It homes `harmonic-amplitude`, `square-wave-series`, `gibbs-overshoot` and `harmonic-power`, and adds the monthly means of `mauna-loa-co2` and their Vietnamese terms and symbols. Part of #58.
+
 ## [0.1.10] - 2026-12-22
 
 ### Added

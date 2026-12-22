@@ -3979,6 +3979,45 @@ entries:
     home: F3
     source: university textbooks
     note: a support that gives a force in any direction and no torque
+  # F3, chapter 14
+  - en: harmonic amplitude
+    vi: biên độ hoạ âm
+    home: F3
+    source: university textbooks
+    note: the size of one harmonic of a periodic signal; hoạ âm as in M2, also called thành phần điều hoà bậc n in the books of signals
+  - en: square-wave series
+    vi: chuỗi sóng vuông
+    home: F3
+    source: university textbooks
+    note: the Fourier series of a square wave, with the odd harmonics only
+  - en: Gibbs overshoot
+    vi: độ vọt lố Gibbs
+    home: F3
+    source: university textbooks
+    note: the overshoot of a partial sum near a jump, about 9 percent of the jump; vọt lố is the word of the books of signals and control
+  - en: harmonic power
+    vi: công suất hoạ âm
+    home: F3
+    source: university textbooks
+    note: the share of one harmonic in the mean square of a signal
+  - en: "Parseval's identity"
+    vi: đẳng thức Parseval
+    home: F3
+    source: university textbooks
+    note: the mean square of a signal is the sum of the shares of its harmonics
+  - en: orthogonal functions
+    vi: các hàm trực giao
+    home: F3
+    source: university textbooks
+    note: functions whose product has zero integral over one period
+  - en: triangle wave
+    vi: sóng tam giác
+    home: F3
+    source: university textbooks
+  - en: sawtooth wave
+    vi: sóng răng cưa
+    home: F3
+    source: university textbooks
   # F3, chapter 8
   - en: point dipole
     vi: lưỡng cực điểm

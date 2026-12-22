@@ -2310,6 +2310,9 @@ symbols:
     local:
       - scope: F3/06-divergence-curl
         meaning: twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$
+      # F3 chapter 14, Fourier series
+      - scope: F3/14-fourier-series
+        meaning: 'the frequency of the fundamental, $1/T$'
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the factor of uncertainty, $\mathrm{e}^{s}$
@@ -2917,6 +2920,48 @@ symbols:
   - latex: 'R(\mathbf{x})'
     macro: 'R(\mathbf{x})'
     meaning: the Rayleigh quotient
+    volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 14
+  - latex: 'a_n'
+    macro: 'a_n'
+    meaning: 'the Fourier coefficient of $\cos n\omega t$'
+    volume: F3
+  - latex: 'b_n'
+    macro: 'b_n'
+    meaning: 'the Fourier coefficient of $\sin n\omega t$'
+    volume: F3
+  - latex: 'A_n'
+    macro: 'A_n'
+    meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
+    concept: harmonic-amplitude
+    volume: F3
+  - latex: '\varphi_n'
+    macro: '\varphi_n'
+    meaning: 'the phase of the harmonic $n$'
+    volume: F3
+  - latex: 'S_N(t)'
+    macro: 'S_N(t)'
+    meaning: 'the partial sum of a Fourier series up to the harmonic $N$'
+    volume: F3
+  - latex: 'c_n'
+    macro: 'c_n'
+    meaning: 'the complex Fourier coefficient of $e^{in\omega t}$'
+    volume: F3
+  - latex: '\sigma_n'
+    macro: '\sigma_n'
+    meaning: 'the factor of the harmonic $n$ in a smooth filter'
+    volume: F3
+  - latex: '\overline{s^2}'
+    macro: '\overline{s^2}'
+    meaning: 'the mean of $s^2$ over a period'
+    volume: F3
+  - latex: 'L_n'
+    macro: 'L_n'
+    meaning: 'the level of the harmonic $n$ in decibels'
+    volume: F3
+  - latex: 'r(t)'
+    macro: 'r(t)'
+    meaning: the record minus its trend
     volume: F3
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'

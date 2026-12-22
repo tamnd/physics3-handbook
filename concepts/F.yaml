@@ -891,22 +891,26 @@
 - id: harmonic-amplitude
   term:
     en: harmonic amplitude
+    vi: biên độ hoạ âm
   forms:
     en: [harmonic amplitudes]
-  home: F3/14-fourier-series
+  home: F3/14-fourier-series/01-fsr-periodic
   prerequisites: []
 - id: square-wave-series
   term:
     en: square-wave series
-  home: F3/14-fourier-series
+    vi: chuỗi sóng vuông
+  home: F3/14-fourier-series/02-fsr-coefficients
   prerequisites: [harmonic-amplitude]
 - id: gibbs-overshoot
   term:
     en: Gibbs overshoot
-  home: F3/14-fourier-series
+    vi: độ vọt lố Gibbs
+  home: F3/14-fourier-series/04-fsr-gibbs
   prerequisites: [square-wave-series]
 - id: harmonic-power
   term:
     en: harmonic power
-  home: F3/14-fourier-series
+    vi: công suất hoạ âm
+  home: F3/14-fourier-series/05-fsr-power
   prerequisites: [harmonic-amplitude]
