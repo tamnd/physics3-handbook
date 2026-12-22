@@ -28,5 +28,6 @@ def stairs(c):
         c.segment((-0.2, y0 + fh), (3.0, y0 + fh), color="muted", width=0.4)
     ph.person(c, (0.0, 0.0), h=0.5)
     ph.dimension(c, (3.1, 0), (3.1, 3 * fh), r"9.0\ \mathrm{m}")
-    c.label((-0.4, 1.4), r"m = 70\ \mathrm{kg}", pos="right")
-    c.label((-0.4, 1.15), r"t = 30\ \mathrm{s}", pos="right")
+    # between the floor lines at 1.2 and 1.8, left of the top flight
+    c.label((-0.45, 1.62), r"m = 70\ \mathrm{kg}", pos="right")
+    c.label((-0.45, 1.38), r"t = 30\ \mathrm{s}", pos="right")

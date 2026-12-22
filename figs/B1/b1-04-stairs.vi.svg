@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.22pt" height="128.46pt" viewBox="0 0 255.22 128.46">
 <!-- figure b1-04-stairs from figs/B1/b1-04-stairs.py, function stairs; fig:bdy-stairs -->
-<metadata id="m3-figure">{"name": "b1-04-stairs", "source": "figs/B1/b1-04-stairs.py", "function": "stairs", "labels": ["fig:bdy-stairs"], "sha256": "bae2fb2c891cfe5497a8edd071db8efb91d20b46e0e917a44adc1b1912004bdc", "sidecar": "c67f3fa1160b0f3f83d94c61e360f7ae2c406414cb4334ce8062f8abccd2c625", "alt": "Three flights of stairs drawn as a zigzag of steps rising to the right, one flight per floor, with a floor line at each level. A stick person stands at the foot. A dimension arrow on the right gives the height, 9.0 m, and a label reads m = 70 kg and t = 30 s."}</metadata>
+<metadata id="m3-figure">{"name": "b1-04-stairs", "source": "figs/B1/b1-04-stairs.py", "function": "stairs", "labels": ["fig:bdy-stairs"], "sha256": "55972f6d9fbbb03ee6e27be23c5fc3a5020f29a74e68dbb91e488f3f076d3a24", "sidecar": "c67f3fa1160b0f3f83d94c61e360f7ae2c406414cb4334ce8062f8abccd2c625", "alt": "Three flights of stairs drawn as a zigzag of steps rising to the right, one flight per floor, with a floor line at each level. A stick person stands at the foot. A dimension arrow on the right gives the height, 9.0 m, and a label reads m = 70 kg and t = 30 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,30 +245,30 @@
 <use xlink:href="#glyph-1-0" x="234.515" y="62.353"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="24.453" y="30.154"/>
+<use xlink:href="#glyph-0-3" x="21.234" y="16.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="33.301" y="30.154"/>
+<use xlink:href="#glyph-0-4" x="30.083" y="16.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="41.569" y="30.154"/>
-<use xlink:href="#glyph-0-2" x="45.721" y="30.154"/>
+<use xlink:href="#glyph-0-5" x="38.351" y="16.011"/>
+<use xlink:href="#glyph-0-2" x="42.503" y="16.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="52.111" y="30.154"/>
-<use xlink:href="#glyph-1-2" x="56.682" y="30.154"/>
+<use xlink:href="#glyph-1-1" x="48.892" y="16.011"/>
+<use xlink:href="#glyph-1-2" x="53.464" y="16.011"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="24.453" y="46.841"/>
+<use xlink:href="#glyph-0-6" x="21.234" y="32.049"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="29.631" y="46.841"/>
+<use xlink:href="#glyph-0-4" x="26.413" y="32.049"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="37.899" y="46.841"/>
-<use xlink:href="#glyph-0-2" x="42.051" y="46.841"/>
+<use xlink:href="#glyph-0-7" x="34.681" y="32.049"/>
+<use xlink:href="#glyph-0-2" x="38.833" y="32.049"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="48.441" y="46.841"/>
+<use xlink:href="#glyph-1-3" x="45.223" y="32.049"/>
 </g>
 </svg>

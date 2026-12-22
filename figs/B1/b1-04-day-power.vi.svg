@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.4pt" height="171.62pt" viewBox="0 0 323.4 171.62">
 <!-- figure b1-04-day-power from figs/B1/b1-04-day-power.py, function day_power; fig:bdy-day-power -->
-<metadata id="m3-figure">{"name": "b1-04-day-power", "source": "figs/B1/b1-04-day-power.py", "function": "day_power", "labels": ["fig:bdy-day-power"], "sha256": "7a0eefd0b9b6f4bdfc54e919cfab901bb4b0d5bfa025e5e6454bffb4456c3565", "sidecar": "1a4b2c93453cf2facd583004370595319c78d6322ec76b76c2aae869e40c77ef", "alt": "A bar chart of power in watts, from 0 to 500, against the time of day in hours, from 0 to 24. Six bars stand side by side, each as wide as the time of an activity: sleep, 8 hours at 70 watts; sit, 9 hours at 70 watts; stand, 3 hours at 91 watts; clean, 1.5 hours at 174 watts; walk, 1.5 hours at 265 watts; cycle, 1 hour at 474 watts. A dashed level line marks the mean power of 108 watts."}</metadata>
+<metadata id="m3-figure">{"name": "b1-04-day-power", "source": "figs/B1/b1-04-day-power.py", "function": "day_power", "labels": ["fig:bdy-day-power"], "sha256": "04b5e88cf4377866a3e872d471f58d8f275ce6521b2953efde632a913ac0c3e1", "sidecar": "1a4b2c93453cf2facd583004370595319c78d6322ec76b76c2aae869e40c77ef", "alt": "A bar chart of power in watts, from 0 to 500, against the time of day in hours, from 0 to 24. Six bars stand side by side, each as wide as the time of an activity: sleep, 8 hours at 70 watts; sit, 9 hours at 70 watts; stand, 3 hours at 91 watts; clean, 1.5 hours at 174 watts; walk, 1.5 hours at 265 watts; cycle, 1 hour at 474 watts. A dashed level line marks the mean power of 108 watts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,22 +238,22 @@
 <use xlink:href="#glyph-2-3" x="226.858" y="148.194"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="232.078" y="104.877"/>
-<use xlink:href="#glyph-2-10" x="236.605" y="104.877"/>
-<use xlink:href="#glyph-2-2" x="241.114" y="104.877"/>
+<use xlink:href="#glyph-2-9" x="219.702" y="105.499"/>
+<use xlink:href="#glyph-2-10" x="224.229" y="105.499"/>
+<use xlink:href="#glyph-2-2" x="228.738" y="105.499"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-9" x="248.2" y="104.877"/>
-<use xlink:href="#glyph-2-11" x="252.727" y="104.877"/>
-<use xlink:href="#glyph-2-12" x="256.726" y="104.877"/>
+<use xlink:href="#glyph-2-9" x="235.824" y="105.499"/>
+<use xlink:href="#glyph-2-11" x="240.351" y="105.499"/>
+<use xlink:href="#glyph-2-12" x="244.35" y="105.499"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="254.16" y="80.304"/>
-<use xlink:href="#glyph-2-6" x="258.687" y="80.304"/>
+<use xlink:href="#glyph-2-7" x="247.347" y="80.927"/>
+<use xlink:href="#glyph-2-6" x="251.874" y="80.927"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="263.348" y="80.304"/>
-<use xlink:href="#glyph-2-14" x="267.759" y="80.304"/>
+<use xlink:href="#glyph-2-13" x="256.535" y="80.927"/>
+<use xlink:href="#glyph-2-14" x="260.946" y="80.927"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-7" x="264.992" y="22.796"/>

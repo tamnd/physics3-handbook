@@ -34,6 +34,7 @@ def walk(c):
     c.point(hip, r=2.6)
     tang = np.array([math.cos(t), -math.sin(t)])
     c.arrow(hip, hip + 0.45 * tang, color="ink", label="v", pos="above")
-    c.arrow(hip, hip - 0.4 * (hip - foot) / L, color="accent", label=r"v^2/L", pos="left")
+    c.arrow(hip, hip - 0.4 * (hip - foot) / L, color="accent")
+    c.label(hip + (-0.24, -0.28), r"v^2/L", pos="left", color="accent")   # left of the trailing leg
     c.arrow(hip + (0.08, 0), hip + (0.08, -0.4), color="ink", label="g", pos="right")
     c.point(foot, r=2.0)

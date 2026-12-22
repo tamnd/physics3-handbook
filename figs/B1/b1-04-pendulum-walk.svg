@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.82pt" height="131.34pt" viewBox="0 0 240.82 131.34">
 <!-- figure b1-04-pendulum-walk from figs/B1/b1-04-pendulum-walk.py, function walk; fig:bdy-pendulum-walk -->
-<metadata id="m3-figure">{"name": "b1-04-pendulum-walk", "source": "figs/B1/b1-04-pendulum-walk.py", "function": "walk", "labels": ["fig:bdy-pendulum-walk"], "sha256": "492345ddfad7ac3c98bdb71ac4187e146d745c664670ebdc120000394e45c7b3", "alt": "A foot on the ground at the centre and a straight stance leg of length L up to the hip, tilted a little forward. A dashed arc about the foot shows the path of the hip, from behind to in front. A dot at the hip marks the centre of mass. An arrow along the arc at the hip is labelled v, an arrow from the hip toward the foot is labelled v squared over L, and a downward arrow at the hip is labelled g. A second, thin leg swings behind."}</metadata>
+<metadata id="m3-figure">{"name": "b1-04-pendulum-walk", "source": "figs/B1/b1-04-pendulum-walk.py", "function": "walk", "labels": ["fig:bdy-pendulum-walk"], "sha256": "86d149bcc3966812184fa36f049b3912d5a419a3f1b2843d4312da42919fcce0", "alt": "A foot on the ground at the centre and a straight stance leg of length L up to the hip, tilted a little forward. A dashed arc about the foot shows the path of the hip, from behind to in front. A dot at the hip marks the centre of mass. An arrow along the arc at the hip is labelled v, an arrow from the hip toward the foot is labelled v squared over L, and a downward arrow at the hip is labelled g. A second, thin leg swings behind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -135,14 +135,14 @@
 <use xlink:href="#glyph-0-1" x="205.894" y="19.448"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="124.976" y="53.185"/>
+<use xlink:href="#glyph-0-1" x="111.833" y="41.874"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-0" x="129.241" y="49.839"/>
+<use xlink:href="#glyph-1-0" x="116.098" y="38.528"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-2" x="132.502" y="53.185"/>
-<use xlink:href="#glyph-0-0" x="137.186" y="53.185"/>
+<use xlink:href="#glyph-0-2" x="119.359" y="41.874"/>
+<use xlink:href="#glyph-0-0" x="124.043" y="41.874"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="172.65" y="53.727"/>

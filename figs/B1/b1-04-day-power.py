@@ -33,6 +33,8 @@ def day_power(c):
         c.path([(t, 0), (t + h, 0), (t + h, p), (t, p)], color="accent", width=0.5, closed=True, fill="accent!35")
         if p < MEAN:
             c.text((t + h / 2, p / 2), name)
+        elif name in ("clean", "walk"):     # right-aligned to the bar, clear of the taller bar after it
+            c.text((t + h - 0.25, p), name, pos="above left")
         else:
             c.text((t + h / 2, p), name, pos="above")
         t += h

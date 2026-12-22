@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.54pt" height="251.57pt" viewBox="0 0 297.54 251.57">
 <!-- figure b1-04-met-chart from figs/B1/b1-04-met-chart.py, function met_chart; fig:bdy-met-chart -->
-<metadata id="m3-figure">{"name": "b1-04-met-chart", "source": "figs/B1/b1-04-met-chart.py", "function": "met_chart", "labels": ["fig:bdy-met-chart"], "sha256": "4c78d4533df13f696eb82ec5e8b1c984e075d6b68b0692aa2661f6db4b1034ae", "alt": "A horizontal bar chart of the MET values of 16 activities, on an axis from 0 to 15. From the top: sleeping 1.0, standing 1.3, cleaning, light 2.5, walking at 4.0 kilometres per hour 3.0, walking at 5.6 to 6.3 kilometres per hour 4.8, digging 5.0, swimming, slow 5.8, stairs 6.8, cycling at 16 to 19 kilometres per hour 6.8, jogging 7.5, basketball game 8.0, running at 9.7 to 10.1 kilometres per hour 9.3, soccer, competitive 9.5, running at 12.9 kilometres per hour 12.0, rope jumping, fast 12.3, and running at 16.1 kilometres per hour 14.8. Dashed vertical lines stand at 3 and 6."}</metadata>
+<metadata id="m3-figure">{"name": "b1-04-met-chart", "source": "figs/B1/b1-04-met-chart.py", "function": "met_chart", "labels": ["fig:bdy-met-chart"], "sha256": "7e4aa56794700840baa6133123cf7aaaff46e37101f54c5a180e65294fb67c3a", "alt": "A horizontal bar chart of the MET values of 16 activities, on an axis from 0 to 15. From the top: sleeping 1.0, standing 1.3, cleaning, light 2.5, walking at 4.0 kilometres per hour 3.0, walking at 5.6 to 6.3 kilometres per hour 4.8, digging 5.0, swimming, slow 5.8, stairs 6.8, cycling at 16 to 19 kilometres per hour 6.8, jogging 7.5, basketball game 8.0, running at 9.7 to 10.1 kilometres per hour 9.3, soccer, competitive 9.5, running at 12.9 kilometres per hour 12.0, rope jumping, fast 12.3, and running at 16.1 kilometres per hour 14.8. Dashed vertical lines stand at 3 and 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -337,9 +337,9 @@
 <use xlink:href="#glyph-2-12" x="90.6" y="80.338"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="159.13" y="80.964"/>
-<use xlink:href="#glyph-1-2" x="163.292" y="80.964"/>
-<use xlink:href="#glyph-1-8" x="165.262" y="80.964"/>
+<use xlink:href="#glyph-1-7" x="141.069" y="80.964"/>
+<use xlink:href="#glyph-1-2" x="145.231" y="80.964"/>
+<use xlink:href="#glyph-1-8" x="147.2" y="80.964"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-9" x="67.757" y="94.26"/>
@@ -351,9 +351,9 @@
 <use xlink:href="#glyph-2-6" x="90.94" y="94.26"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="161.479" y="94.887"/>
-<use xlink:href="#glyph-1-2" x="165.641" y="94.887"/>
-<use xlink:href="#glyph-1-3" x="167.611" y="94.887"/>
+<use xlink:href="#glyph-1-6" x="143.417" y="94.887"/>
+<use xlink:href="#glyph-1-2" x="147.579" y="94.887"/>
+<use xlink:href="#glyph-1-3" x="149.549" y="94.887"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="35.721" y="108.183"/>
