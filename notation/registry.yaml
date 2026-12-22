@@ -646,6 +646,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: distance travelled along the path
       - scope: M2
         meaning: a root of the characteristic equation of an oscillator
       - scope: M2/06-wave-equation
@@ -1036,6 +1039,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: velocity at an instant
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the second coordinate of a change of coordinates
@@ -1396,6 +1402,9 @@ symbols:
     meaning: the width of a strip
     volume: F3
     local:
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: displacement, x_\text{final} - x_\text{initial}
       - scope: F3/05-gradient
         meaning: the step of a grid from west to east
   - latex: '\mathrm{d}x'
@@ -1457,10 +1466,31 @@ symbols:
     macro: '\bar{v}'
     meaning: the mean speed
     volume: F3
+    local:
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: average velocity over an interval
   - latex: 'v_\text{rms}'
     macro: 'v_\text{rms}'
     meaning: the root mean square speed
     volume: F3
+  # S14 Motion and Newton's Laws, chapter 2
+  - latex: '\Delta t'
+    macro: '\Delta t'
+    meaning: time interval, t_\text{final} - t_\text{initial}
+    volume: S14
+  - latex: 'v_\text{WG}'
+    macro: 'v_\text{WG}'
+    meaning: velocity of the walker relative to the ground
+    volume: S14
+  - latex: 'v_\text{WT}'
+    macro: 'v_\text{WT}'
+    meaning: velocity of the walker relative to the train
+    volume: S14
+  - latex: 'v_\text{TG}'
+    macro: 'v_\text{TG}'
+    meaning: velocity of the train relative to the ground
+    volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
     macro: 'J'
@@ -1480,6 +1510,10 @@ symbols:
     macro: 'x'
     meaning: the first Cartesian coordinate
     volume: F3
+    local:
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: position on a line, with a sign
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope

@@ -1,0 +1,2 @@
+# The labels of figs/S14/s14-02-exr-graph-read.py in Vietnamese.
+'A graph of position x from 0 to 50 metres against time t from 0 to 10 seconds, with a light grid every second and every 5 metres. The line rises straight from 10 m at 0 s to 40 m at 5 s, stays flat at 40 m to 8 s, and falls straight to 30 m at 10 s.': 'Đồ thị vị trí x từ 0 đến 50 mét theo thời gian t từ 0 đến 10 giây, có lưới mờ ở mỗi giây và mỗi 5 mét. Đường đi lên thẳng từ 10 m ở 0 s đến 40 m ở 5 s, nằm ngang ở 40 m đến 8 s, rồi đi xuống thẳng đến 30 m ở 10 s.'

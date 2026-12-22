@@ -1,0 +1,3 @@
+# The labels of figs/S14/s14-02-cars-meet.py in Vietnamese.
+'they meet': 'hai xe gặp nhau'
+'A graph of position x from 0 to 1000 metres against time t from 0 to 40 seconds. A straight line A rises from 0 m at 0 s to 720 m at 36 s. A straight line B falls from 900 m at 0 s to 0 m at 36 s. The lines cross at a dot at 20 s and 400 m, with dashed lines from the dot down to the time axis and across to the position axis.': 'Đồ thị vị trí x từ 0 đến 1000 mét theo thời gian t từ 0 đến 40 giây. Một đường thẳng A đi lên từ 0 m tại 0 s đến 720 m tại 36 s. Một đường thẳng B đi xuống từ 900 m tại 0 s đến 0 m tại 36 s. Hai đường cắt nhau tại một chấm ở 20 s và 400 m, có các đường nét đứt từ chấm xuống trục thời gian và sang trục vị trí.'

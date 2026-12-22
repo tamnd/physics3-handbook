@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-02-lab-graph.py in Vietnamese.
+'$0.360\,\mathrm{m/s}$': '$0{,}360\,\mathrm{m/s}$'
+'$0.369\,\mathrm{m/s}$': '$0{,}369\,\mathrm{m/s}$'
+'$0.353\,\mathrm{m/s}$': '$0{,}353\,\mathrm{m/s}$'
+'Two graphs of position x in metres against time t in seconds. (a) x from 0 to 1.0 against t from 0 to 2.2: eleven points with short error bars, one each 0.2 s from 0.15 m to 0.87 m, lie on a straight rising line marked 0.360 m/s. (b) The part from 1.4 to 2.0 seconds at a larger scale: four points with error bars, the solid line, and two dashed lines that spread apart to the right, marked 0.369 m/s above and 0.353 m/s below.': 'Hai đồ thị vị trí x tính bằng mét theo thời gian t tính bằng giây. (a) x từ 0 đến 1,0 theo t từ 0 đến 2,2: mười một điểm có thanh sai số ngắn, cứ 0,2 s một điểm, từ 0,15 m đến 0,87 m, nằm trên một đường thẳng đi lên được ghi 0,360 m/s. (b) Phần từ 1,4 đến 2,0 giây ở tỉ lệ lớn hơn: bốn điểm có thanh sai số, đường liền nét, và hai đường nét đứt tách xa nhau dần về bên phải, được ghi 0,369 m/s ở trên và 0,353 m/s ở dưới.'
