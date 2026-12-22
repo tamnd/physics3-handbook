@@ -3944,6 +3944,21 @@ entries:
     home: B1
     source: translation of the English term
     note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
+  - en: contact time
+    vi: thời gian tiếp xúc
+    home: B1
+    source: university textbooks
+    note: of a bounce or a step, from the first touch to the moment the body leaves the surface
+  - en: centre of percussion
+    vi: tâm va chạm
+    home: B1
+    source: Vietnamese texts of theoretical mechanics
+    note: the point of a body held at a pivot where a blow gives no impulse at the pivot
+  - en: sweet spot
+    vi: điểm ngọt
+    home: B1
+    source: Vietnamese sports press
+    note: the region of a bat or a racket where a hit feels best and sends the ball well
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1

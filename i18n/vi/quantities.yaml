@@ -667,3 +667,40 @@ distance to a star: khoảng cách tới một ngôi sao
 baseline of a parallax: đường đáy của thị sai
 constant of aberration: hằng số quang sai
 ecliptic latitude: vĩ độ hoàng đạo
+coefficient of restitution of a bounce: hệ số phục hồi của một lần nảy
+standard uncertainty of the coefficient of restitution: độ bất định chuẩn của hệ số phục hồi
+standard uncertainty of the drop height: độ bất định chuẩn của độ cao thả
+standard uncertainty of the bounce height: độ bất định chuẩn của độ cao nảy
+drop height of a ball: độ cao thả của quả bóng
+bounce height of a ball: độ cao nảy của quả bóng
+terminal speed of a ball: tốc độ giới hạn của quả bóng
+speed of a ball at the end of a bounce: tốc độ của quả bóng ở cuối lần nảy
+squash of a ball: độ nén của quả bóng
+largest squash of a ball: độ nén lớn nhất của quả bóng
+stiffness of the spring of a model ball: độ cứng của lò xo trong mô hình quả bóng
+constant of the damper of a model ball: hằng số của bộ giảm chấn trong mô hình quả bóng
+damping rate of a model ball: tốc độ tắt dần của mô hình quả bóng
+constant of the Hertz law: hằng số của định luật Hertz
+heat made in a ball: nhiệt sinh ra trong quả bóng
+temperature of a ball: nhiệt độ của quả bóng
+specific heat capacity of a ball: nhiệt dung riêng của quả bóng
+rim speed of a spinning ball: tốc độ mép của quả bóng đang quay
+slip speed of the bottom of a ball: tốc độ trượt của đáy quả bóng
+coefficient of friction of a bounce: hệ số ma sát của một lần nảy
+ratio of the moment of inertia of a ball to mR^2: tỉ số giữa mômen quán tính của quả bóng và mR^2
+impulse on a bat: xung lượng lên cây gậy
+friction impulse of the floor: xung lượng ma sát của sàn
+normal impulse of the floor: xung lượng pháp tuyến của sàn
+impulse at the hand: xung lượng tại bàn tay
+length of a bat: chiều dài của cây gậy
+distance of the hit from the hand: khoảng cách từ điểm đánh tới bàn tay
+distance of the centre of mass of a bat from the hand: khoảng cách từ khối tâm của cây gậy tới bàn tay
+distance of the hit from the centre of mass of a bat: khoảng cách từ điểm đánh tới khối tâm của cây gậy
+distance of the centre of percussion from the hand: khoảng cách từ tâm va chạm tới bàn tay
+moment of inertia of a bat about the hand: mômen quán tính của cây gậy quanh bàn tay
+effective mass of a bat at the hit: khối lượng hiệu dụng của cây gậy tại điểm đánh
+mass ratio of two stacked balls: tỉ số khối lượng của hai quả bóng chồng lên nhau
+rise of the top ball of a stack: độ cao nảy lên của quả bóng trên cùng của chồng bóng
+speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
+time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
+coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên

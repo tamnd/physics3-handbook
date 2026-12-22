@@ -91,17 +91,20 @@
 - id: contact-time
   term:
     en: contact time
-  home: B1/03-bounces-and-collisions
+    vi: thời gian tiếp xúc
+  home: B1/03-bounces-and-collisions/02-bnc-where-energy-goes
   prerequisites: [coefficient-of-restitution, impulse]
 - id: centre-of-percussion
   term:
     en: centre of percussion
-  home: B1/03-bounces-and-collisions
+    vi: tâm va chạm
+  home: B1/03-bounces-and-collisions/04-bnc-bats-and-rackets
   prerequisites: [moment-of-inertia, impulse]
 - id: sweet-spot
   term:
     en: sweet spot
-  home: B1/03-bounces-and-collisions
+    vi: điểm ngọt
+  home: B1/03-bounces-and-collisions/04-bnc-bats-and-rackets
   prerequisites: [centre-of-percussion]
 - id: food-energy
   term:

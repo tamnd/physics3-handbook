@@ -17,6 +17,8 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the perihelion distance
+      - scope: B1/03-bounces-and-collisions
+        meaning: the distance of the hit from the hand
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -133,6 +135,8 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: a coverage factor
+      - scope: B1/03-bounces-and-collisions
+        meaning: the stiffness of the spring of the model ball
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -318,6 +322,8 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a reading of an instrument
+      - scope: B1/03-bounces-and-collisions
+        meaning: 'the mass ratio $m/M$'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -488,6 +494,8 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 5
       - scope: S14/05-two-dimensions
         meaning: height of the table top above the floor, in the lab
+      - scope: B1/03-bounces-and-collisions
+        meaning: the height of the rise of the top ball
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -536,6 +544,8 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnitude of a star
+      - scope: B1/03-bounces-and-collisions
+        meaning: the mass of the small ball
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -692,6 +702,8 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the real part of a function
+      - scope: B1/03-bounces-and-collisions
+        meaning: 'the slip speed of the bottom of the ball, $v_x - a$'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -884,6 +896,8 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnification of a telescope
+      - scope: B1/03-bounces-and-collisions
+        meaning: the mass of the large ball
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1003,6 +1017,8 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the standard deviation of a set of parallaxes
+      - scope: B1/03-bounces-and-collisions
+        meaning: the distance of the hit from the centre of mass
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1561,6 +1577,8 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the constant of aberration, v over c
+      - scope: B1/03-bounces-and-collisions
+        meaning: 'the ratio $I/(mR^2)$'
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -1616,6 +1634,8 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the kinetic energy
+      - scope: B1/03-bounces-and-collisions
+        meaning: the constant of the Hertz law
   - latex: 'm_\mathrm{d}'
     macro: 'm_\mathrm{d}'
     meaning: the mass of a tuned mass damper
@@ -1686,6 +1706,8 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the width of a slit
+      - scope: B1/03-bounces-and-collisions
+        meaning: 'the rim speed $R\omega$, positive for topspin'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -2304,6 +2326,8 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 5
       - scope: S14/05-two-dimensions
         meaning: 'perpendicular parts of $\mathbf{v}$ along the axes $x$ and $y$, with signs'
+      - scope: B1/03-bounces-and-collisions
+        meaning: the speed down before the bounce
   - latex: 'g_\mathrm{M}'
     macro: 'g_\mathrm{M}'
     meaning: acceleration of free fall on the Moon, 1.62 m/s^2
@@ -2328,6 +2352,9 @@ symbols:
     macro: 'v_x'
     meaning: 'perpendicular parts of $\mathbf{v}$ along the axes $x$ and $y$, with signs'
     volume: S14
+    local:
+      - scope: B1/03-bounces-and-collisions
+        meaning: the speed along the floor before the bounce
   - latex: '\mathbf{v}_\text{BG}'
     macro: '\mathbf{v}_\text{BG}'
     meaning: velocity of B relative to G; the letters name the body and the observer
@@ -2388,6 +2415,8 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
+      - scope: B1/03-bounces-and-collisions
+        meaning: the squash, the distance the centre has moved since the first touch
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -2755,6 +2784,63 @@ symbols:
   - latex: 'L_\mathrm{c}'
     macro: 'L_\mathrm{c}'
     meaning: the contact length of a step
+    volume: B1
+  # B1 Physics of Everyday Things, chapter 3
+  - latex: '\sigma_e'
+    macro: '\sigma_e'
+    meaning: 'the standard uncertainty of $e$'
+    volume: B1
+  - latex: '\sigma_0'
+    macro: '\sigma_0'
+    meaning: the standard uncertainty of the drop height
+    volume: B1
+  - latex: '\sigma_1'
+    macro: '\sigma_1'
+    meaning: the standard uncertainty of the bounce height
+    volume: B1
+  - latex: 'v_t'
+    macro: 'v_t'
+    meaning: the terminal speed of the ball
+    volume: B1
+  - latex: "v'"
+    macro: "v'"
+    meaning: the speed of the ball at the end of the bounce
+    volume: B1
+  - latex: 'x_\mathrm{m}'
+    macro: 'x_\mathrm{m}'
+    meaning: the largest squash
+    volume: B1
+  - latex: 'J_x'
+    macro: 'J_x'
+    meaning: the friction impulse of the floor
+    volume: B1
+  - latex: 'J_y'
+    macro: 'J_y'
+    meaning: the normal impulse of the floor
+    volume: B1
+  - latex: 'J_\mathrm{P}'
+    macro: 'J_\mathrm{P}'
+    meaning: the impulse at the hand
+    volume: B1
+  - latex: 'I_\mathrm{P}'
+    macro: 'I_\mathrm{P}'
+    meaning: the moment of inertia about the hand
+    volume: B1
+  - latex: 'q_\mathrm{c}'
+    macro: 'q_\mathrm{c}'
+    meaning: the distance of the centre of percussion from the hand
+    volume: B1
+  - latex: 'v_\mathrm{top}'
+    macro: 'v_\mathrm{top}'
+    meaning: the speed of the top ball after the collision
+    volume: B1
+  - latex: '\tau_n'
+    macro: '\tau_n'
+    meaning: 'the time between click $n$ and click $n + 1$'
+    volume: B1
+  - latex: 'e_0'
+    macro: 'e_0'
+    meaning: the coefficient of restitution of the first bounce
     volume: B1
   - latex: 'L_0'
     macro: 'L_0'

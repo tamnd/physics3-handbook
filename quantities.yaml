@@ -4484,3 +4484,188 @@
   dim: 1
   unit: rad
   home: A1/06-distances-to-the-stars
+- symbol: e
+  name: coefficient of restitution of a bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_e
+  name: standard uncertainty of the coefficient of restitution
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_0
+  name: standard uncertainty of the drop height
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: \sigma_1
+  name: standard uncertainty of the bounce height
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: h_0
+  name: drop height of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: h_1
+  name: bounce height of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: v_t
+  name: terminal speed of a ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: "v'"
+  name: speed of a ball at the end of a bounce
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: x
+  name: squash of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: x_\mathrm{m}
+  name: largest squash of a ball
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: k
+  name: stiffness of the spring of a model ball
+  dim: M T^-2
+  unit: N/m
+  home: B1/03-bounces-and-collisions
+- symbol: b
+  name: constant of the damper of a model ball
+  dim: M T^-1
+  unit: N s/m
+  home: B1/03-bounces-and-collisions
+- symbol: \gamma
+  name: damping rate of a model ball
+  dim: T^-1
+  unit: 1/s
+  home: B1/03-bounces-and-collisions
+- symbol: K
+  name: constant of the Hertz law
+  dim: M L^-1/2 T^-2
+  unit: N m^-3/2
+  home: B1/03-bounces-and-collisions
+- symbol: Q
+  name: heat made in a ball
+  dim: M L^2 T^-2
+  unit: J
+  home: B1/03-bounces-and-collisions
+- symbol: T
+  name: temperature of a ball
+  dim: Θ
+  unit: K
+  home: B1/03-bounces-and-collisions
+- symbol: c
+  name: specific heat capacity of a ball
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: B1/03-bounces-and-collisions
+- symbol: a
+  name: rim speed of a spinning ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: u
+  name: slip speed of the bottom of a ball
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: \mu
+  name: coefficient of friction of a bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: \kappa
+  name: ratio of the moment of inertia of a ball to mR^2
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: J
+  name: impulse on a bat
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_x
+  name: friction impulse of the floor
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_y
+  name: normal impulse of the floor
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: J_\mathrm{P}
+  name: impulse at the hand
+  dim: M L T^-1
+  unit: N s
+  home: B1/03-bounces-and-collisions
+- symbol: L
+  name: length of a bat
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: q
+  name: distance of the hit from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: d
+  name: distance of the centre of mass of a bat from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: s
+  name: distance of the hit from the centre of mass of a bat
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: q_\mathrm{c}
+  name: distance of the centre of percussion from the hand
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: I_\mathrm{P}
+  name: moment of inertia of a bat about the hand
+  dim: M L^2
+  unit: kg m^2
+  home: B1/03-bounces-and-collisions
+- symbol: m_\mathrm{eff}
+  name: effective mass of a bat at the hit
+  dim: M
+  unit: kg
+  home: B1/03-bounces-and-collisions
+- symbol: r
+  name: mass ratio of two stacked balls
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions
+- symbol: H
+  name: rise of the top ball of a stack
+  dim: L
+  unit: m
+  home: B1/03-bounces-and-collisions
+- symbol: v_\mathrm{top}
+  name: speed of the top ball of a stack
+  dim: L T^-1
+  unit: m/s
+  home: B1/03-bounces-and-collisions
+- symbol: \tau_n
+  name: time between two clicks of a bounce
+  dim: T
+  unit: s
+  home: B1/03-bounces-and-collisions
+- symbol: e_0
+  name: coefficient of restitution of the first bounce
+  dim: 1
+  unit: 1
+  home: B1/03-bounces-and-collisions

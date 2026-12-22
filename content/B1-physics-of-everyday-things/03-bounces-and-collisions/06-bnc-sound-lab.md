@@ -2,7 +2,7 @@
 title: "Lab: a squash ball, cold and warm"
 ---
 
-The lab of this chapter tests the claim of @sec:bnc-where-energy-goes that a squash ball loses less energy when it is warm. A phone listens to the bounces of one ball at three temperatures, and the times between the clicks give $e$, as in the bounce lab of M1 (@lab:bounce-restitution). The new part is the temperature, and a way to find $e$ of the first bounce from the first interval alone.
+The lab of this chapter tests the claim of @sec:bnc-where-energy-goes that a squash ball loses less energy when it is warm. A phone listens to the bounces of one ball at three temperatures, and the times between the clicks give $e$, as in the bounce lab of M1 (@lab:bounce-restitution). The new part is the temperature, and a way to find $e$ of the first bounce from the first interval only.
 
 ::: lab lab:bnc-squash-sound (A squash ball, cold and warm, by ear) {kind=home kit=phone}
 *Goal.* Measure the coefficient of restitution $e$ of a squash ball at three temperatures, and find how much a warm ball gains.

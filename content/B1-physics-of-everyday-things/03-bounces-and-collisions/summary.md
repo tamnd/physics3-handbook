@@ -35,7 +35,8 @@ title: Summary
 | Symbol | Meaning | Section |
 | --- | --- | --- |
 | $\sigma_e$ | the standard uncertainty of $e$ | @sec:bnc-measuring-e |
-| $\sigma_0$, $\sigma_1$ | the standard uncertainties of the drop height and of the bounce height | @sec:bnc-measuring-e |
+| $\sigma_0$ | the standard uncertainty of the drop height | @sec:bnc-measuring-e |
+| $\sigma_1$ | the standard uncertainty of the bounce height | @sec:bnc-measuring-e |
 | $v_t$ | the terminal speed of the ball | @sec:bnc-measuring-e |
 | $v'$ | the speed of the ball at the end of the bounce | @sec:bnc-measuring-e |
 | $x$ | the squash, the distance the centre has moved since the first touch | @sec:bnc-where-energy-goes |
@@ -46,10 +47,12 @@ title: Summary
 | $t_\mathrm{c}$ | the contact time of a bounce | @sec:bnc-where-energy-goes |
 | $K$ | the constant of the Hertz law | @sec:bnc-where-energy-goes |
 | $x_\mathrm{m}$ | the largest squash | @sec:bnc-where-energy-goes |
-| $v_x$, $v_y$ | the speed along the floor and the speed down, before the bounce | @sec:bnc-spin-and-angle |
+| $v_x$ | the speed along the floor before the bounce | @sec:bnc-spin-and-angle |
+| $v_y$ | the speed down before the bounce | @sec:bnc-spin-and-angle |
 | $a$ | the rim speed $R\omega$, positive for topspin | @sec:bnc-spin-and-angle |
 | $u$ | the slip speed of the bottom of the ball, $v_x - a$ | @sec:bnc-spin-and-angle |
-| $J_x$, $J_y$ | the friction impulse and the normal impulse of the floor | @sec:bnc-spin-and-angle |
+| $J_x$ | the friction impulse of the floor | @sec:bnc-spin-and-angle |
+| $J_y$ | the normal impulse of the floor | @sec:bnc-spin-and-angle |
 | $\kappa$ | the ratio $I/(mR^2)$ | @sec:bnc-spin-and-angle |
 | $q$ | the distance of the hit from the hand | @sec:bnc-bats-and-rackets |
 | $d$ | the distance of the centre of mass from the hand | @sec:bnc-bats-and-rackets |
@@ -58,7 +61,8 @@ title: Summary
 | $q_\mathrm{c}$ | the distance of the centre of percussion from the hand | @sec:bnc-bats-and-rackets |
 | $s$ | the distance of the hit from the centre of mass | @sec:bnc-bats-and-rackets |
 | $m_\mathrm{eff}$ | the effective mass of a bat at the point of the hit | @sec:bnc-bats-and-rackets |
-| $M$, $m$ | the masses of the large and the small ball | @sec:bnc-stacked-balls |
+| $M$ | the mass of the large ball | @sec:bnc-stacked-balls |
+| $m$ | the mass of the small ball | @sec:bnc-stacked-balls |
 | $r$ | the mass ratio $m/M$ | @sec:bnc-stacked-balls |
 | $v_\mathrm{top}$ | the speed of the top ball after the collision | @sec:bnc-stacked-balls |
 | $H$ | the height of the rise of the top ball | @sec:bnc-stacked-balls |
