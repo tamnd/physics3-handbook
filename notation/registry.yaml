@@ -2220,38 +2220,50 @@ symbols:
     volume: F2
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 3
   - latex: '\{x\}'
+    macro: '\{x\}'
     meaning: 'the number of a quantity $x$'
     volume: F1
   - latex: '[x]'
+    macro: '[x]'
     meaning: 'the unit of a quantity $x$'
     volume: F1
   - latex: '\dim Q'
+    macro: '\dim Q'
     meaning: 'the dimension of a quantity $Q$'
     volume: F1
   - latex: '\mathsf{L}'
+    macro: '\mathsf{L}'
     meaning: 'the dimension of length'
     volume: F1
   - latex: '\mathsf{T}'
+    macro: '\mathsf{T}'
     meaning: 'the dimension of time'
     volume: F1
   - latex: '\Theta'
+    macro: '\Theta'
     meaning: 'the dimension of temperature'
     volume: F1
   - latex: '\mathsf{N}'
+    macro: '\mathsf{N}'
     meaning: 'the dimension of amount of substance'
     volume: F1
   - latex: '\mathsf{J}'
+    macro: '\mathsf{J}'
     meaning: 'the dimension of luminous intensity'
     volume: F1
   - latex: 'm_1'
+    macro: 'm_1'
     meaning: 'the first of two masses'
     volume: F1
   - latex: 'm_2'
+    macro: 'm_2'
     meaning: 'the second of two masses'
     volume: F1
   - latex: 't_\text{r}'
+    macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'
     volume: F1
   - latex: 'a_\text{b}'
+    macro: 'a_\text{b}'
     meaning: 'the braking deceleration of a car'
     volume: F1

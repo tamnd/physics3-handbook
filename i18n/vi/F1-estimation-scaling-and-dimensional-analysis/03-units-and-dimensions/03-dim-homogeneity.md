@@ -1,14 +1,14 @@
 ---
 title: Tính đồng nhất thứ nguyên
 source: content/F1-estimation-scaling-and-dimensional-analysis/03-units-and-dimensions/03-dim-homogeneity.md
-source_hash: "ea0b0ac9"
+source_hash: "6dfb93ef"
 translator: agent:f1
 reviewed_by: ""
 ---
 
 Mỗi phương trình của vật lí có **tính đồng nhất thứ nguyên**: mỗi số hạng ở mỗi vế có cùng một thứ nguyên. Lí do nằm ở các đơn vị. Một phương trình đúng phải vẫn đúng khi ta đo độ dài bằng foot thay cho mét. Một phép đổi đơn vị nhân mỗi số hạng với một lũy thừa của thừa số đổi, và số mũ đó là số mũ của $\mathsf{L}$ trong số hạng. Nếu hai số hạng có thứ nguyên khác nhau, phép đổi sẽ nhân chúng với các thừa số khác nhau, và một phương trình đúng khi đo bằng mét sẽ sai khi đo bằng foot. Vậy 3 m + 2 m là 5 m, còn 3 m + 2 s hoàn toàn không phải là một đại lượng.
 
-Quy tắc này cho một phép kiểm tra không cần đến vật lí. Hãy viết thứ nguyên của mỗi số hạng, và nếu một số hạng khác các số hạng còn lại thì phương trình sai.
+Quy tắc này cho một phép kiểm tra không cần đến vật lí. Hãy viết thứ nguyên của mỗi số hạng, và nếu một số hạng khác các số hạng còn lại thì phương trình sai. @fig:dim-homogeneity cho thấy phép kiểm tra này trên phương trình của hai ví dụ tiếp theo.
 
 ::: example ex:dim-suvat (Kiểm tra một phương trình chuyển động)
 Một vật chuyển động trên một đường thẳng với gia tốc không đổi $a$. Tốc độ của nó đi từ $u$ đến $v$ trong khi nó đi được quãng đường $s$, và $v^{2} = u^{2} + 2as$. Hãy kiểm tra rằng phương trình đồng nhất.

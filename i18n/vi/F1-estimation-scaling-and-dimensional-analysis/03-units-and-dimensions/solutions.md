@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/F1-estimation-scaling-and-dimensional-analysis/03-units-and-dimensions/solutions.md
-source_hash: "62858a4f"
+source_hash: "96b7195d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dim-cs-metre
-(a) Một tốc độ chia cho một tần số là $\mathsf{L}\mathsf{T}^{-1} \times \mathsf{T} = \mathsf{L}$. (b) $299\,792\,458/9\,192\,631\,770 = 0.03261$ m, tức 3,261 cm, trong dải vi sóng. (c) $1/0.03261 = 30.66$. Mét không phải là một số nguyên lần các bước sóng này, vì mét đã được cố định từ rất lâu trước định nghĩa bằng xêsi, và SI năm 2019 giữ nguyên độ lớn của nó.
+(a) Một tốc độ chia cho một tần số là $\mathsf{L}\mathsf{T}^{-1} \times \mathsf{T} = \mathsf{L}$. (b) $299\,792\,458/9\,192\,631\,770 = 0.03261$ m, tức 3,261 cm, trong dải vi sóng. (c) $9\,192\,631\,770/299\,792\,458 = 30.66$. Mét không phải là một số nguyên lần các bước sóng này, vì mét đã được cố định từ rất lâu trước định nghĩa bằng xêsi, và SI năm 2019 giữ nguyên độ lớn của nó.
 :::
 
 ::: answer exr:dim-impulse
@@ -109,7 +109,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dim-kmh-rule
-(a) Một km/h là $1000/3600 = 0.2778$ m/s. Hằng số thứ nhất là $0.6818\ \mathrm{s} \times 0.2778\ \mathrm{m/s}$ cho mỗi km/h $= 0.1894$ m cho mỗi km/h. Hằng số thứ hai là $(0.2778\ \mathrm{m/s})^{2}/(13.11\ \mathrm{m/s^{2}}) = 0.005884$ m cho mỗi (km/h)². (b) Ở 80 km/h quy tắc cho $0.1894 \times 80 + 0.005884 \times 80^{2} = 15.2 + 37.7 = 52.8$ m. Hàng 50 mph có 53 m. 50 mph là 80,47 km/h, lớn hơn 80 km/h 0,6 %, và ở tốc độ đó quy tắc cho 53,3 m. Bảng cũng làm tròn đến mét nguyên.
+(a) Một km/h là $1000/3600 = 0.2778$ m/s. Hằng số thứ nhất là $0.6818\ \mathrm{s} \times 0.2778\ \mathrm{m/s}$ cho mỗi km/h $= 0.1894$ m cho mỗi km/h. Hằng số thứ hai là $(0.2778\ \mathrm{m/s})^{2}/(13.11\ \mathrm{m/s^{2}}) = 0.005884$ m cho mỗi (km/h)². (b) Ở 80 km/h quy tắc cho $0.1894 \times 80 + 0.005884 \times 80^{2} = 15.15 + 37.66 = 52.81$ m. Hàng 50 mph có 53 m. 50 mph là 80,47 km/h, lớn hơn 80 km/h 0,6 %, và ở tốc độ đó quy tắc cho 53,3 m. Bảng cũng làm tròn đến mét nguyên.
 :::
 
 ::: answer exr:dim-check-program

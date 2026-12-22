@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: quãng đường dừng xe của Bộ luật Giao thông Đường bộ Anh"
 source: content/F1-estimation-scaling-and-dimensional-analysis/03-units-and-dimensions/05-dim-stopping-lab.md
-source_hash: "0e0b6d7b"
+source_hash: "eef3eeb6"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ $$ 1\ \frac{\mathrm{ft}}{\mathrm{mph}} = \frac{0.3048\ \mathrm{m}}{0.44704\ \mat
 
 *Hằng số thứ hai.* Số hạng $v^{2}/20$ tính bằng foot, nên $1/20$ có đơn vị ft/mph². Theo đơn vị SI,
 $$ 0.05\ \frac{\mathrm{ft}}{\mathrm{mph}^{2}} = \frac{0.05 \times 0.3048\ \mathrm{m}}{(0.44704\ \mathrm{m/s})^{2}} = 0.07626\ \mathrm{s^{2}/m} . $$
-Thứ nguyên của nó là $\mathsf{T}^{2}\mathsf{L}^{-1}$, nghịch đảo của một gia tốc. Đặt nó bằng $1/(2 a_\text{b})$: $a_\text{b} = 1/(2 \times 0.07626\ \mathrm{s^{2}/m}) = 6.56$ m/s².
+Thứ nguyên của nó là $\mathsf{T}^{2}\mathsf{L}^{-1}$, nghịch đảo của một gia tốc. Đặt nó bằng $1/(2 a_\text{b})$: $a_\text{b} = 1/(2 \times 0.07626\ \mathrm{s^{2}/m}) = 6.56\ \mathrm{m/s^{2}}$.
 
 *Kiểm tra.* Quy tắc theo đơn vị SI là $d = (0.682\ \mathrm{s})\, v + v^{2}/(13.1\ \mathrm{m/s^{2}})$, và mỗi số hạng là một độ dài. Ở 31,29 m/s nó cho $21.3 + 74.7 = 96.0$ m, và bảng có 96 m.
 :::

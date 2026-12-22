@@ -56,7 +56,7 @@ It is a time: the reaction time $t_\text{r}$ that the rule takes.
 
 *The second constant.* The term $v^{2}/20$ is in feet, so $1/20$ has the unit ft/mph². In SI units,
 $$ 0.05\ \frac{\mathrm{ft}}{\mathrm{mph}^{2}} = \frac{0.05 \times 0.3048\ \mathrm{m}}{(0.44704\ \mathrm{m/s})^{2}} = 0.07626\ \mathrm{s^{2}/m} . $$
-Its dimension is $\mathsf{T}^{2}\mathsf{L}^{-1}$, one over an acceleration. Set it equal to $1/(2 a_\text{b})$: $a_\text{b} = 1/(2 \times 0.07626\ \mathrm{s^{2}/m}) = 6.56$ m/s².
+Its dimension is $\mathsf{T}^{2}\mathsf{L}^{-1}$, one over an acceleration. Set it equal to $1/(2 a_\text{b})$: $a_\text{b} = 1/(2 \times 0.07626\ \mathrm{s^{2}/m}) = 6.56\ \mathrm{m/s^{2}}$.
 
 *Check.* The rule in SI units is $d = (0.682\ \mathrm{s})\, v + v^{2}/(13.1\ \mathrm{m/s^{2}})$, and each term is a length. At 31.29 m/s it gives $21.3 + 74.7 = 96.0$ m, and the table has 96 m.
 :::

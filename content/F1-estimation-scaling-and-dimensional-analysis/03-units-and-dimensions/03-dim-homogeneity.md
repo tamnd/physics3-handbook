@@ -4,7 +4,7 @@ title: Dimensional homogeneity
 
 Each equation of physics has **dimensional homogeneity**: each term on each side has the same dimension. The reason is the units. A true equation must stay true when you measure lengths in feet in place of metres. A change of unit multiplies each term by a power of the factor, and the power is the exponent of $\mathsf{L}$ in the term. If two terms had different dimensions, the change would multiply them by different factors, and an equation that was true in metres would be false in feet. So 3 m + 2 m is 5 m, and 3 m + 2 s is not a quantity at all.
 
-The rule gives a check that needs no physics. Write the dimension of each term, and if one term differs, the equation is wrong.
+The rule gives a check that needs no physics. Write the dimension of each term, and if one term differs, the equation is wrong. @fig:dim-homogeneity shows this check on the equations of the next two examples.
 
 ::: example ex:dim-suvat (A check of an equation of motion)
 A body moves on a line with the constant acceleration $a$. Its speed goes from $u$ to $v$ while it moves the distance $s$, and $v^{2} = u^{2} + 2as$. Check that the equation is homogeneous.

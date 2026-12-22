@@ -49,7 +49,7 @@ title: Solutions
 :::
 
 ::: solution exr:dim-cs-metre
-(a) A speed divided by a frequency is $\mathsf{L}\mathsf{T}^{-1} \times \mathsf{T} = \mathsf{L}$. (b) $299\,792\,458/9\,192\,631\,770 = 0.03261$ m, which is 3.261 cm, in the band of microwaves. (c) $1/0.03261 = 30.66$. The metre is not a whole number of these wavelengths, because the metre was fixed long before the definition by caesium, and the 2019 SI kept its size.
+(a) A speed divided by a frequency is $\mathsf{L}\mathsf{T}^{-1} \times \mathsf{T} = \mathsf{L}$. (b) $299\,792\,458/9\,192\,631\,770 = 0.03261$ m, which is 3.261 cm, in the band of microwaves. (c) $9\,192\,631\,770/299\,792\,458 = 30.66$. The metre is not a whole number of these wavelengths, because the metre was fixed long before the definition by caesium, and the 2019 SI kept its size.
 :::
 
 ::: answer exr:dim-impulse
@@ -105,7 +105,7 @@ title: Solutions
 :::
 
 ::: solution exr:dim-kmh-rule
-(a) One km/h is $1000/3600 = 0.2778$ m/s. The first constant is $0.6818\ \mathrm{s} \times 0.2778\ \mathrm{m/s}$ per km/h $= 0.1894$ m per km/h. The second is $(0.2778\ \mathrm{m/s})^{2}/(13.11\ \mathrm{m/s^{2}}) = 0.005884$ m per (km/h)². (b) At 80 km/h the rule gives $0.1894 \times 80 + 0.005884 \times 80^{2} = 15.2 + 37.7 = 52.8$ m. The row of 50 mph has 53 m. 50 mph is 80.47 km/h, 0.6 % above 80 km/h, and at that speed the rule gives 53.3 m. The table also rounds to whole metres.
+(a) One km/h is $1000/3600 = 0.2778$ m/s. The first constant is $0.6818\ \mathrm{s} \times 0.2778\ \mathrm{m/s}$ per km/h $= 0.1894$ m per km/h. The second is $(0.2778\ \mathrm{m/s})^{2}/(13.11\ \mathrm{m/s^{2}}) = 0.005884$ m per (km/h)². (b) At 80 km/h the rule gives $0.1894 \times 80 + 0.005884 \times 80^{2} = 15.15 + 37.66 = 52.81$ m. The row of 50 mph has 53 m. 50 mph is 80.47 km/h, 0.6 % above 80 km/h, and at that speed the rule gives 53.3 m. The table also rounds to whole metres.
 :::
 
 ::: answer exr:dim-check-program
