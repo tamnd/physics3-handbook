@@ -290,30 +290,31 @@
     vi: lực
   forms:
     en: [forces]
-  home: S14/06-newtons-first-law
+  home: S14/06-newtons-first-law/01-fst-force
   prerequisites: []
 - id: net-force-s14
   term:
     en: net force
     vi: hợp lực
-  home: S14/06-newtons-first-law
+  home: S14/06-newtons-first-law/01-fst-force
   prerequisites: [force-s14]
 - id: balanced-forces
   term:
     en: balanced forces
-  home: S14/06-newtons-first-law
+    vi: các lực cân bằng
+  home: S14/06-newtons-first-law/01-fst-force
   prerequisites: [net-force-s14]
 - id: inertia-s14
   term:
     en: inertia
     vi: quán tính
-  home: S14/06-newtons-first-law
+  home: S14/06-newtons-first-law/02-fst-inertia
   prerequisites: [velocity-s14]
 - id: newtons-first-law-s14
   term:
     en: "Newton's first law"
     vi: định luật 1 Newton
-  home: S14/06-newtons-first-law
+  home: S14/06-newtons-first-law/02-fst-inertia
   prerequisites: [net-force-s14, velocity-s14]
 - id: inertial-frame-s14
   term:
@@ -321,12 +322,13 @@
     vi: hệ quy chiếu quán tính
   forms:
     en: [inertial frames]
-  home: S14/06-newtons-first-law
+  home: S14/06-newtons-first-law/03-fst-frames
   prerequisites: [newtons-first-law-s14, frame-of-reference-s14]
 - id: equilibrium
   term:
     en: equilibrium
-  home: S14/06-newtons-first-law
+    vi: cân bằng
+  home: S14/06-newtons-first-law/04-fst-equilibrium
   prerequisites: [net-force-s14]
 - id: newtons-second-law-s14
   term:
