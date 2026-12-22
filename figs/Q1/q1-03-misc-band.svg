@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.18pt" height="155.27pt" viewBox="0 0 372.18 155.27">
-<!-- figure q1-03-misc-band from figs/Q1/q1-03-misc-band.py, function misc_band; no label -->
-<metadata id="m3-figure">{"name": "q1-03-misc-band", "source": "figs/Q1/q1-03-misc-band.py", "function": "misc_band", "labels": [], "sha256": "ad7ce5d5a50f12575c3f1767b19fba6365e1a6054a1b1f325674db0e73e2c259", "alt": "A plot of the spectrum over its peak value, from 0 to 1, against the wavelength over the peak wavelength, from 0 to 5. One curve rises from 0 near 0.3 to 1 at 1 and falls slowly, to 0.41 at 2, 0.14 at 3 and 0.03 at 5. The area under the curve left of 1 is shaded light and labelled 25 percent; the area right of 1 is labelled 75 percent. A darker band from 0.9 to 1.1 has a leader line to the words 13 percent within 10 percent of the peak."}</metadata>
+<!-- figure q1-03-misc-band from figs/Q1/q1-03-misc-band.py, function misc_band; fig:bbr-misc-band -->
+<metadata id="m3-figure">{"name": "q1-03-misc-band", "source": "figs/Q1/q1-03-misc-band.py", "function": "misc_band", "labels": ["fig:bbr-misc-band"], "sha256": "ad7ce5d5a50f12575c3f1767b19fba6365e1a6054a1b1f325674db0e73e2c259", "alt": "A plot of the spectrum over its peak value, from 0 to 1, against the wavelength over the peak wavelength, from 0 to 5. One curve rises from 0 near 0.3 to 1 at 1 and falls slowly, to 0.41 at 2, 0.14 at 3 and 0.03 at 5. The area under the curve left of 1 is shaded light and labelled 25 percent; the area right of 1 is labelled 75 percent. A darker band from 0.9 to 1.1 has a leader line to the words 13 percent within 10 percent of the peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

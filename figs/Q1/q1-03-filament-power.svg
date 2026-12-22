@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.26pt" height="166.47pt" viewBox="0 0 375.26 166.47">
-<!-- figure q1-03-filament-power from figs/Q1/q1-03-filament-power.py, function filament_power; no label -->
-<metadata id="m3-figure">{"name": "q1-03-filament-power", "source": "figs/Q1/q1-03-filament-power.py", "function": "filament_power", "labels": [], "sha256": "1bc437ef312e15f733da4682b4a24b0cba219576252afc653bb2263030292a30", "alt": "A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper."}</metadata>
+<!-- figure q1-03-filament-power from figs/Q1/q1-03-filament-power.py, function filament_power; fig:bbr-filament-power -->
+<metadata id="m3-figure">{"name": "q1-03-filament-power", "source": "figs/Q1/q1-03-filament-power.py", "function": "filament_power", "labels": ["fig:bbr-filament-power"], "sha256": "1bc437ef312e15f733da4682b4a24b0cba219576252afc653bb2263030292a30", "alt": "A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

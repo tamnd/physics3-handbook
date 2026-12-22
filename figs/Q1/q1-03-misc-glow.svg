@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.74pt" height="165.54pt" viewBox="0 0 377.74 165.54">
-<!-- figure q1-03-misc-glow from figs/Q1/q1-03-misc-glow.py, function misc_glow; no label -->
-<metadata id="m3-figure">{"name": "q1-03-misc-glow", "source": "figs/Q1/q1-03-misc-glow.py", "function": "misc_glow", "labels": [], "sha256": "db352810b95c987eec5dad996945f408995a490b993dd5aeee601cc543d5bbd9", "alt": "A plot of the visible exitance in watts per square metre, from 10 to the minus 8 to 10 to the 8 on a logarithmic axis, against temperature from 600 to 6000 K. One curve rises steeply from 10 to the minus 7 at 600 K, then less steeply, to 3 times 10 to the 7 at 6000 K. Three dots on it are labelled 800 K dim red, near 5 times 10 to the minus 4, lamp 2700 K, near 10 to the 5, and Sun 5772 K, near 10 to the 7."}</metadata>
+<!-- figure q1-03-misc-glow from figs/Q1/q1-03-misc-glow.py, function misc_glow; fig:bbr-misc-glow -->
+<metadata id="m3-figure">{"name": "q1-03-misc-glow", "source": "figs/Q1/q1-03-misc-glow.py", "function": "misc_glow", "labels": ["fig:bbr-misc-glow"], "sha256": "db352810b95c987eec5dad996945f408995a490b993dd5aeee601cc543d5bbd9", "alt": "A plot of the visible exitance in watts per square metre, from 10 to the minus 8 to 10 to the 8 on a logarithmic axis, against temperature from 600 to 6000 K. One curve rises steeply from 10 to the minus 7 at 600 K, then less steeply, to 3 times 10 to the 7 at 6000 K. Three dots on it are labelled 800 K dim red, near 5 times 10 to the minus 4, lamp 2700 K, near 10 to the 5, and Sun 5772 K, near 10 to the 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

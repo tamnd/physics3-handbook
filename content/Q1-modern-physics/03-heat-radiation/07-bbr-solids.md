@@ -10,7 +10,7 @@ From 1872 to 1875 Heinrich Friedrich Weber measured the specific heats of diamon
 
 ## A solid of oscillators
 
-Einstein's model of a solid has three conditions. Each atom vibrates about its place in the crystal, in three independent directions, as a harmonic oscillator. All the oscillators have the same frequency $\nu_\mathrm{E}$. Each oscillator has the energies $nh\nu_\mathrm{E}$ of @eq:bbr-levels, with the Boltzmann probabilities at the temperature $T$. One mole has $N_\mathrm{A}$ atoms and so $3N_\mathrm{A}$ oscillators, and @thm:bbr-mean-energy gives the mean energy of each. It is convenient to measure the step $h\nu_\mathrm{E}$ as a temperature, the **Einstein temperature**
+Einstein's model of a solid, the **Einstein solid**, has three conditions. Each atom vibrates about its place in the crystal, in three independent directions, as a harmonic oscillator. All the oscillators have the same frequency $\nu_\mathrm{E}$. Each oscillator has the energies $nh\nu_\mathrm{E}$ of @eq:bbr-levels, with the Boltzmann probabilities at the temperature $T$. One mole has $N_\mathrm{A}$ atoms and so $3N_\mathrm{A}$ oscillators, and @thm:bbr-mean-energy gives the mean energy of each. It is convenient to measure the step $h\nu_\mathrm{E}$ as a temperature, the Einstein temperature
 $$
 \Theta_\mathrm{E} = \frac{h\nu_\mathrm{E}}{k_\mathrm{B}}.
 $$ {#eq:bbr-einstein-temperature}

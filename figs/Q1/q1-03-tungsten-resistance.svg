@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.65pt" height="148.79pt" viewBox="0 0 377.65 148.79">
-<!-- figure q1-03-tungsten-resistance from figs/Q1/q1-03-tungsten-resistance.py, function tungsten_resistance; no label -->
-<metadata id="m3-figure">{"name": "q1-03-tungsten-resistance", "source": "figs/Q1/q1-03-tungsten-resistance.py", "function": "tungsten_resistance", "labels": [], "sha256": "768dec5996895270f44701ad2e9fcee59ae2e7e04949d860e074f8f7e93b9082", "alt": "A plot of the resistance over its value at 295 K, from 0 to 25, against temperature from 0 to 3600 K. A shaded band covers 1500 to 2250 K. Small dots, named in a legend as Forsythe and Worthing 1925, run from 1 at 300 K on a line that bends a little upward to 22.1 at 3655 K. Open circles, named in the legend as Desai and others 1984, lie on the same line from 300 to 3600 K, a little above it at the right end. In the band the ratio runs from 7.6 to 12.3."}</metadata>
+<!-- figure q1-03-tungsten-resistance from figs/Q1/q1-03-tungsten-resistance.py, function tungsten_resistance; fig:bbr-tungsten-resistance -->
+<metadata id="m3-figure">{"name": "q1-03-tungsten-resistance", "source": "figs/Q1/q1-03-tungsten-resistance.py", "function": "tungsten_resistance", "labels": ["fig:bbr-tungsten-resistance"], "sha256": "768dec5996895270f44701ad2e9fcee59ae2e7e04949d860e074f8f7e93b9082", "alt": "A plot of the resistance over its value at 295 K, from 0 to 25, against temperature from 0 to 3600 K. A shaded band covers 1500 to 2250 K. Small dots, named in a legend as Forsythe and Worthing 1925, run from 1 at 300 K on a line that bends a little upward to 22.1 at 3655 K. Open circles, named in the legend as Desai and others 1984, lie on the same line from 300 to 3600 K, a little above it at the right end. In the band the ratio runs from 7.6 to 12.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

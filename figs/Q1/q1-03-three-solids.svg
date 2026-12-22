@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.92pt" height="151.3pt" viewBox="0 0 376.92 151.3">
-<!-- figure q1-03-three-solids from figs/Q1/q1-03-three-solids.py, function three_solids; no label -->
-<metadata id="m3-figure">{"name": "q1-03-three-solids", "source": "figs/Q1/q1-03-three-solids.py", "function": "three_solids", "labels": [], "sha256": "61f41fe583547155cb2b6b88b89355b17c230d9daed2863d774c5914200634bb", "alt": "A plot of the heat capacity over 3R, from 0 to 1.2, against T over the Einstein temperature from 0.1 to 10 on a logarithmic axis. One S-shaped curve rises from near 0 at 0.15 to 0.92 at 1 and levels off at 1. Twelve dots for diamond lie near the curve from 0.17 to 0.97. Six open circles for copper lie on or a little above the curve from 0.42 to 2.5. Four squares for lead lie at 2 to 8, at 0.98, 1.04, 1.08 and 1.11, all above the curve. A legend at the lower right names diamond, copper and lead."}</metadata>
+<!-- figure q1-03-three-solids from figs/Q1/q1-03-three-solids.py, function three_solids; fig:bbr-three-solids -->
+<metadata id="m3-figure">{"name": "q1-03-three-solids", "source": "figs/Q1/q1-03-three-solids.py", "function": "three_solids", "labels": ["fig:bbr-three-solids"], "sha256": "61f41fe583547155cb2b6b88b89355b17c230d9daed2863d774c5914200634bb", "alt": "A plot of the heat capacity over 3R, from 0 to 1.2, against T over the Einstein temperature from 0.1 to 10 on a logarithmic axis. One S-shaped curve rises from near 0 at 0.15 to 0.92 at 1 and levels off at 1. Twelve dots for diamond lie near the curve from 0.17 to 0.97. Six open circles for copper lie on or a little above the curve from 0.42 to 2.5. Four squares for lead lie at 2 to 8, at 0.98, 1.04, 1.08 and 1.11, all above the curve. A legend at the lower right names diamond, copper and lead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-03-tungsten-resistance.py in Vietnamese.
+'lab': 'thực hành'
+'Forsythe and Worthing 1925': 'Forsythe và Worthing 1925'
+'Desai and others 1984': 'Desai và các cộng sự 1984'
+'A plot of the resistance over its value at 295 K, from 0 to 25, against temperature from 0 to 3600 K. A shaded band covers 1500 to 2250 K. Small dots, named in a legend as Forsythe and Worthing 1925, run from 1 at 300 K on a line that bends a little upward to 22.1 at 3655 K. Open circles, named in the legend as Desai and others 1984, lie on the same line from 300 to 3600 K, a little above it at the right end. In the band the ratio runs from 7.6 to 12.3.': 'Một đồ thị của điện trở chia cho giá trị của nó tại 295 K, từ 0 đến 25, theo nhiệt độ từ 0 đến 3600 K. Một dải tô bóng phủ từ 1500 đến 2250 K. Các chấm nhỏ, được gọi tên trong một chú giải là Forsythe và Worthing 1925, chạy từ 1 tại 300 K trên một đường hơi cong lên đến 22,1 tại 3655 K. Các vòng tròn rỗng, được gọi tên trong chú giải là Desai và các cộng sự 1984, nằm trên cùng đường đó từ 300 đến 3600 K, hơi cao hơn nó ở đầu bên phải. Trong dải, tỉ số chạy từ 7,6 đến 12,3.'

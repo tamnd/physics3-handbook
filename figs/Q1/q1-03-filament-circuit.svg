@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.51pt" height="126.31pt" viewBox="0 0 185.51 126.31">
-<!-- figure q1-03-filament-circuit from figs/Q1/q1-03-filament-circuit.py, function filament_circuit; no label -->
-<metadata id="m3-figure">{"name": "q1-03-filament-circuit", "source": "figs/Q1/q1-03-filament-circuit.py", "function": "filament_circuit", "labels": [], "sha256": "00ca0a059b8424a3316e31d2e81744591e8aec3b3ac36c81dfa8b36105154ab1", "alt": "A circuit of one loop. On the left a battery of two cells, labelled E. The top wire leads to a resistor labelled R s, and the right side holds a lamp, labelled bulb. A voltmeter labelled V s is connected across the resistor, above it, and a second voltmeter labelled V b across the lamp, to its right. An arrow labelled I on the bottom wire points to the left."}</metadata>
+<!-- figure q1-03-filament-circuit from figs/Q1/q1-03-filament-circuit.py, function filament_circuit; fig:bbr-filament-circuit -->
+<metadata id="m3-figure">{"name": "q1-03-filament-circuit", "source": "figs/Q1/q1-03-filament-circuit.py", "function": "filament_circuit", "labels": ["fig:bbr-filament-circuit"], "sha256": "00ca0a059b8424a3316e31d2e81744591e8aec3b3ac36c81dfa8b36105154ab1", "alt": "A circuit of one loop. On the left a battery of two cells, labelled E. The top wire leads to a resistor labelled R s, and the right side holds a lamp, labelled bulb. A voltmeter labelled V s is connected across the resistor, above it, and a second voltmeter labelled V b across the lamp, to its right. An arrow labelled I on the bottom wire points to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
