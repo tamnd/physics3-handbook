@@ -491,6 +491,48 @@ greatest elongation of an inner planet: ly giác cực đại của một hành 
 angle at the Sun between the Earth and an outer planet: góc tại Mặt Trời giữa Trái Đất và một hành tinh ngoài
 time from opposition to quadrature: thời gian từ xung đối đến vị trí vuông góc
 difference of the ecliptic longitudes of a planet and the Sun: hiệu hoàng kinh của một hành tinh và Mặt Trời
+# A1 chapter 4, sections 03 and 04 (part B)
+diameter of the aperture: đường kính của khẩu độ
+magnitude of a star: cấp sao của một ngôi sao
+focal length of the objective: tiêu cự của vật kính
+focal length of the eyepiece: tiêu cự của thị kính
+magnification of a telescope: độ phóng đại của kính thiên văn
+width of a slit: bề rộng của khe
+angle of a star from the axis of the telescope: góc của một ngôi sao so với trục của kính thiên văn
+variable of the Airy pattern, pi D sin(theta)/lambda: biến của ảnh nhiễu xạ Airy, pi D sin(theta)/lambda
+angle in units of lambda/D, D sin(theta)/lambda: góc tính theo đơn vị lambda/D, D sin(theta)/lambda
+Bessel function of order one: hàm Bessel bậc một
+intensity in the image of a star: cường độ trong ảnh của một ngôi sao
+intensity at the centre of the image of a star: cường độ tại tâm ảnh của một ngôi sao
+Rayleigh limit: giới hạn Rayleigh
+width of the image of a star in seeing: bề rộng ảnh của một ngôi sao do độ nhòe khí quyển
+Fried parameter: tham số Fried
+baseline of an interferometer: đường đáy của giao thoa kế
+# A1 chapter 4, lab (part D)
+airmass: khối khí quyển
+angle from the zenith: góc tính từ thiên đỉnh
+dimming by the air per airmass, in magnitudes: độ mờ đi do không khí trên một khối khí quyển, tính bằng cấp sao
+magnitude in the band V above the air: cấp sao trong dải V phía trên không khí
+illuminance: độ rọi
+
+# A1 chapter 4, index and sections 01 and 02 (part A)
+
+flux, the power on a unit area: thông lượng bức xạ, công suất trên một đơn vị diện tích
+luminosity: độ trưng
+distance from a point source: khoảng cách tới một nguồn điểm
+apparent magnitude in the band X: cấp sao biểu kiến trong dải X
+apparent magnitude of the first star in the band X: cấp sao biểu kiến của ngôi sao thứ nhất trong dải X
+apparent magnitude of the second star in the band X: cấp sao biểu kiến của ngôi sao thứ hai trong dải X
+apparent magnitude in the band V: cấp sao biểu kiến trong dải V
+apparent magnitude of the first star in the band V: cấp sao biểu kiến của ngôi sao thứ nhất trong dải V
+apparent magnitude of the second star in the band V: cấp sao biểu kiến của ngôi sao thứ hai trong dải V
+apparent magnitude in the band B: cấp sao biểu kiến trong dải B
+number of stars: số ngôi sao
+half angle of a cone of light: nửa góc ở đỉnh của một nón ánh sáng
+length of a source of light: chiều dài của một nguồn sáng
+# A1 chapter 4, section 05 (part C)
+mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
+mass attenuation coefficient: hệ số suy giảm khối lượng
 
 # B1 Physics of Everyday Things
 

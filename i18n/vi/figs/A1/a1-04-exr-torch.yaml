@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-04-exr-torch.py in Vietnamese.
+'torch': 'đèn pin'
+'cap': 'chỏm cầu'
+'A torch on the left sends a cone of light to the right, of half angle alpha about its axis. An arc of a circle of radius r about the torch crosses the cone: the light falls on a cap of the sphere of radius r. Half the cone is drawn on each side of the dashed axis.': 'Một đèn pin bên trái chiếu một hình nón ánh sáng sang phải, có nửa góc alpha quanh trục của nó. Một cung tròn bán kính r tâm ở đèn pin cắt hình nón: ánh sáng rơi trên một chỏm của mặt cầu bán kính r. Mỗi bên của trục nét đứt có một nửa hình nón.'
