@@ -36,4 +36,7 @@ def met_chart(c):
         c.path([(0, y - 0.32), (n, y - 0.32), (n, y + 0.32), (0, y + 0.32)], color="accent", width=0.4, closed=True,
                fill="accent!35")
         c.text((0, y), name, pos="left")
-        c.label((n, y), f"{n:.1f}", pos="right")
+        if any(n < x < n + 0.9 for x in (3, 6)):
+            c.label((n, y), f"{n:.1f}", pos="left")
+        else:
+            c.label((n, y), f"{n:.1f}", pos="right")

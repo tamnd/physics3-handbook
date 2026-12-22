@@ -31,7 +31,10 @@ def day_power(c):
     t = 0.0
     for (name, h, _), p in zip(DAY, P):
         c.path([(t, 0), (t + h, 0), (t + h, p), (t, p)], color="accent", width=0.5, closed=True, fill="accent!35")
-        c.text((t + h / 2, p), name, pos="above")
+        if p < MEAN:
+            c.text((t + h / 2, p / 2), name)
+        else:
+            c.text((t + h / 2, p), name, pos="above")
         t += h
     c.segment((0, MEAN), (24, MEAN), color="ink", width=0.6, dash="dashed")
     c.label((3.0, MEAN), r"\bar P = 108\ \mathrm{W}", pos="above")
