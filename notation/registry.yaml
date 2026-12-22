@@ -1455,6 +1455,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # S14 Motion and Newton's Laws, chapter 9
+      - scope: S14/09-weight
+        meaning: the pressure of the air, in pascals
       - scope: E1/13-em-waves
         meaning: the momentum that a wave carries
       - scope: F3/05-gradient
@@ -3208,6 +3211,23 @@ symbols:
   - latex: 'm_\text{B}'
     macro: 'm_\text{B}'
     meaning: the mass of body B
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 9
+  - latex: 'F_g'
+    macro: 'F_g'
+    meaning: 'the weight of a body, the pull of the Earth on it; $F_g = mg$'
+    volume: S14
+  - latex: 'F_N'
+    macro: 'F_N'
+    meaning: the normal force, the push of a surface perpendicular to it
+    volume: S14
+  - latex: 'g_\text{ISS}'
+    macro: 'g_\text{ISS}'
+    meaning: the gravitational field strength at the height of the space station
+    volume: S14
+  - latex: '\Delta h'
+    macro: '\Delta h'
+    meaning: the height of a ride, from the fall of the air pressure
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
