@@ -1,0 +1,52 @@
+# F4, chapter 4, fig:dlt-kicks. Kicks add: an oscillator with Q = 10 gets three equal kicks, the first at t = 0 and the
+# other two at times that the reader sets, in periods T0 = 2 pi/omega_0. The response is the sum of the three rings
+# of eq:dlt-impulse-response, computed from a formula, not simulated. At the start, kicks at 0, 1 and 2.5 periods,
+# the figure is the still picture figs/F4/f4-04-kicks.py: the sum reaches 1.601 between the second and the third
+# kick, and the ring left after the third kick has the amplitude 0.082, in units of J/(m omega_d).
+inputs:
+  - key: t2
+    label:
+      en: "Second kick, <var>t</var><sub>2</sub>/<var>T</var><sub>0</sub>"
+      vi: "Cú hích thứ hai, <var>t</var><sub>2</sub>/<var>T</var><sub>0</sub>"
+    min: 0
+    max: 4
+    step: 0.05
+    start: 1
+  - key: t3
+    label:
+      en: "Third kick, <var>t</var><sub>3</sub>/<var>T</var><sub>0</sub>"
+      vi: "Cú hích thứ ba, <var>t</var><sub>3</sub>/<var>T</var><sub>0</sub>"
+    min: 0
+    max: 4
+    step: 0.05
+    start: 2.5
+readout:
+  - key: peak
+    label:
+      en: "largest swing"
+      vi: "biên độ lớn nhất"
+    unit: ""
+    digits: 3
+  - key: after
+    label:
+      en: "amplitude after the last kick"
+      vi: "biên độ sau cú hích cuối"
+    unit: ""
+    digits: 3
+say:
+  cancel:
+    en: "Computed from a formula. The last kick comes against the motion, and the ring left after it has only the amplitude {after}, against 1 for one kick."
+    vi: "Tính từ công thức. Cú hích cuối ngược chiều chuyển động, nên tiếng ngân còn lại chỉ có biên độ {after}, so với 1 của một cú hích."
+  build:
+    en: "Computed from a formula. The kicks come in step with the swing, so their rings add: the amplitude after the last kick is {after}, more than the 1 of one kick."
+    vi: "Tính từ công thức. Các cú hích đến cùng nhịp với dao động, nên tiếng ngân cộng lại: biên độ sau cú hích cuối là {after}, lớn hơn 1 của một cú hích."
+  mix:
+    en: "Computed from a formula. The rings add with their phases: the amplitude after the last kick is {after}, and the largest swing is {peak}."
+    vi: "Tính từ công thức. Các tiếng ngân cộng lại theo pha của chúng: biên độ sau cú hích cuối là {after}, và biên độ lớn nhất là {peak}."
+checks:
+  - in: {t2: 1, t3: 2.5}
+    out: {after: 0.08168131584273317, peak: 1.6010963862349923, say: cancel}
+  - in: {t2: 1, t3: 2}
+    out: {after: 2.2638463952199888, peak: 2.0944676453988116, say: build}
+  - in: {t2: 0.5, t3: 1}
+    out: {after: 0.8757539734535699, peak: 0.9254629035292511, say: mix}

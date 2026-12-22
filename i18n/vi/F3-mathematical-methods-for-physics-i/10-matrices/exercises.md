@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/exercises.md
-source_hash: "6f84dd3f"
+source_hash: "83be540a"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,11 +57,11 @@ Lấy $\mathsf{R}$ và $\mathsf{S}$ của @eq:mtx-order. (a) Tính $\mathsf{S}\m
 :::
 
 ::: exercise exr:mtx-tilted-axes {level=2 kind=computation}
-Một cái hộp \qty{5.0}{kg} nằm trên một mặt dốc nghiêng $25^\circ$, như trong @fig:mtx-exr-tilted-axes. Trục $x'$ hướng lên theo mặt dốc và trục $y'$ hướng ra khỏi mặt dốc, nên các trục mới là các trục cũ quay đi $25^\circ$. (a) Viết trọng lượng $(0, -mg)$ theo các trục cũ, với $g = \const{g}$. (b) Tìm các thành phần của nó theo $x'$ và $y'$ dưới dạng $\mathsf{R}(25^\circ)^\mathsf{T}$ nhân với trọng lượng. (c) Kiểm tra rằng độ lớn của trọng lượng là như nhau trong cả hai hệ trục.
+Một cái hộp \qty{5.0}{kg} nằm trên một mặt dốc nghiêng $25^\circ$, như trong @fig:mtx-exr-tilted-axes. Trục $x'$ hướng lên theo mặt dốc và trục $y'$ hướng ra khỏi mặt dốc, nên các trục mới là các trục cũ quay đi $25^\circ$. (a) Viết trọng lực $(0, -mg)$ theo các trục cũ, với $g = \const{g}$. (b) Tìm các thành phần của trọng lực theo $x'$ và $y'$ bằng cách lấy $\mathsf{R}(25^\circ)^\mathsf{T}$ nhân với vectơ trọng lực. (c) Kiểm tra rằng độ lớn của trọng lực là như nhau trong cả hai hệ trục.
 :::
 
 ::: figure fig:mtx-exr-tilted-axes {fig=f3-10-exr-tilted-axes width=0.7}
-Cái hộp trên mặt dốc của @exr:mtx-tilted-axes, với các trục $x$, $y$ và các trục đã quay $x'$, $y'$ (màu nhấn), và trọng lượng của hộp.
+Cái hộp trên mặt dốc của @exr:mtx-tilted-axes, với các trục $x$, $y$ và các trục đã quay $x'$, $y'$ (màu nhấn), và trọng lực của hộp.
 :::
 
 ## Định thức

@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:tdm-opening {fig=s14-05-opening width=1}
-Một quả bóng lăn khỏi một cái bàn cao \qty{0.80}{m} với \qty{1.5}{m/s} (bịa ra, vẽ theo tỉ lệ). Quả bóng được vẽ sau mỗi \qty{0.1}{s}, và mũi tên rỗng là vận tốc của nó ở mép bàn. Dấu chấm hỏi là khoảng cách từ điểm nằm ngay dưới mép bàn tới vết chạm sàn.
+Một quả bóng lăn khỏi một cái bàn cao \qty{0.80}{m} với \qty{1.5}{m/s} (tình huống giả định, vẽ theo tỉ lệ). Quả bóng được vẽ sau mỗi \qty{0.1}{s}, và mũi tên rỗng là vận tốc của nó ở mép bàn. Dấu chấm hỏi là khoảng cách từ điểm nằm ngay dưới mép bàn tới vết chạm sàn.
 :::
 
 Một quả bóng lăn dọc một cái bàn với \qty{1.5}{m/s} và rời mép bàn, @fig:tdm-opening. Cái bàn cao \qty{0.80}{m}. Trong mỗi \qty{0.1}{s}, quả bóng đi được cùng một quãng đường theo phương ngang, nhưng đi xuống một quãng dài hơn trong khoảng trước đó, như trong lần rơi của Chương 4. Vì vậy đường đi của nó là một đường cong.

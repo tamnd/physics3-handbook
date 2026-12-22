@@ -18,6 +18,8 @@ Gamow explained alpha decay by tunnelling in 1928 [@gamow1928]. A year later Atk
 
 Davis began to count argon atoms at Homestake in the 1960s. The final paper gives the whole record from 1970, 108 runs, with its method [@cleveland1998]. SNO settled the question in 2002 with its two reactions [@ahmad2002].
 
+Hathaway's review of the solar cycle starts with its history: Schwabe's count, Wolf's sunspot number, and the butterfly diagram that Maunder drew in 1904 [@hathaway2015].
+
 ## Uses today
 
 The IAU nominal values of 2015 are units, not measurements. Prša and his colleagues give the reason. Authors used different values for the Sun, so radii and luminosities in solar units could not be compared to the precision of today's measurements [@prsa2016]. A star given as "2 nominal solar radii" now means the same length in every paper.
@@ -32,6 +34,8 @@ The model of @fig:str-model is B16-GS98 of Vinyoles and colleagues [@vinyoles201
 
 The lead isochron is still the clock for the oldest solids. Connelly and his colleagues dated the white inclusions of meteorites with lead-lead ages corrected for the measured ratio $k$ of uranium-238 to uranium-235 of each sample [@connelly2012]. The zircons of the Jack Hills in Western Australia are dated with the uranium-lead clock in each grain [@wilde2001].
 
+SILSO revised the whole sunspot number in 2015, after it found jumps where the main observer changed. Clette and his colleagues give the corrections and the new scale [@clette2016]. The HMI of SDO takes an image of the whole disk every 45 seconds [@scherrer2012], and NOAA numbers each new group of spots and lists them every day [@swpc2026srs].
+
 ## Other books
 
 - The free OpenStax text treats the Sun as a star in two chapters, the outer layers in Chapter 15 and the source of energy in Chapter 16. Its Section 16.1 runs through the thermal and the gravitational energy as this chapter does [@fraknoi2022, Sections 16.1 and 16.2].
@@ -40,6 +44,7 @@ The lead isochron is still the clock for the oldest solids. Connelly and his col
 - Kragh tells the history of ideas on the energy of the Sun from 1840 to 1910, before nuclear physics [@kragh2016].
 - Carroll and Ostlie build the interior of a star from hydrostatic equilibrium and nuclear reactions, and they treat the solar neutrinos [@carroll2007, Chapters 10 and 11].
 - The OpenStax text follows the proton-proton chain, the model of the interior and the neutrinos in three short sections [@fraknoi2022, Sections 16.2 to 16.4].
+- The surface, the spots and the cycle fill Chapter 15 of the OpenStax text, with many images of SDO [@fraknoi2022, Sections 15.1 to 15.3].
 
 ## Talk about it
 
@@ -54,7 +59,11 @@ The lead isochron is still the clock for the oldest solids. Connelly and his col
 - Patterson's line has five points and no error bars. How sure can we be of an age from five points?
 - Eddington guessed the source of the Sun's power twenty years before anyone knew the reactions. Was his argument a proof? What made it convincing?
 - A "Sun of coal" would have burnt out in a few thousand years. Who might have found that number reassuring in the eighteenth century, and why?
+- Galileo saw the spots move across the disk and change their shape near the edge. Why did that show that they lie on the Sun, and not between the Sun and the Earth?
+- The sunspot number counts ten for each group and one for each spot. Why would a rule like that be useful for a record kept by many observers over centuries?
 
 ## Where it goes
 
 The next section follows the fusion of hydrogen into helium in the core, the proton-proton chain and the lifetime of the Sun, and @sec:str-energy-source gives the need of $\qty{2.8e13}{J/kg}$ that it must meet. The section after it looks inside the Sun with the balance of pressure and weight, and A2 shows that the shrinking ball radiates half of the energy it frees. Chapter 8 uses $L = 4\pi R^2\sigma T_\mathrm{eff}^4$ to place lines of equal radius on the Hertzsprung-Russell diagram, and the Kelvin-Helmholtz time returns in Chapter 9 for stars that shrink once their hydrogen runs out.
+
+The red dwarfs that make up most of the stars near the Sun, @sec:str-misconceptions, fill the lower end of the main sequence in Chapter 8.

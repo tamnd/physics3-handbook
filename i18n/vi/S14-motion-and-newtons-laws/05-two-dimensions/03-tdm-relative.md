@@ -17,7 +17,7 @@ Hãy đọc các chữ cái như một chuỗi: thuyền so với sông, sông s
 ## Một chiếc thuyền qua sông
 
 ::: example ex:tdm-boat (Một chiếc thuyền qua sông)
-Một dòng sông rộng \qty{60}{m} (bịa ra). Một chiếc thuyền chuyển động với \qty{3.0}{m/s} so với nước và hướng mũi thẳng sang bờ bên kia. Dòng nước chảy với \qty{2.0}{m/s} dọc theo sông. Thuyền cần bao lâu để qua sông? Nó cập bờ ở cách bao xa về phía hạ lưu? Tốc độ của nó so với mặt đất là bao nhiêu?
+Một dòng sông rộng \qty{60}{m} (số liệu giả định). Một chiếc thuyền chuyển động với \qty{3.0}{m/s} so với nước và hướng mũi thẳng sang bờ bên kia. Dòng nước chảy với \qty{2.0}{m/s} dọc theo sông. Thuyền cần bao lâu để qua sông? Nó cập bờ ở cách bao xa về phía hạ lưu? Tốc độ của nó so với mặt đất là bao nhiêu?
 
 Các trục: cho $x$ hướng dọc theo sông, theo chiều dòng nước, và $y$ hướng thẳng sang bờ bên kia, @fig:tdm-boat. Khi đó $\mathbf{v}_\text{BR}$ có các thành phần 0 và \qty{3.0}{m/s}, và $\mathbf{v}_\text{RG}$ có các thành phần \qty{2.0}{m/s} và 0. Cộng các thành phần: $\mathbf{v}_\text{BG}$ có $v_x = \qty{2.0}{m/s}$ và $v_y = \qty{3.0}{m/s}$.
 
@@ -39,7 +39,7 @@ Dòng nước không làm thay đổi thời gian qua sông. Một dòng nước
 ## Một chiếc máy bay trong gió ngang
 
 ::: example ex:tdm-plane (Một chiếc máy bay trong gió ngang)
-Một chiếc máy bay bay với \qty{250}{km/h} so với không khí và hướng mũi về phía bắc. Gió thổi về phía đông với \qty{60}{km/h} (bịa ra). Tìm vận tốc của máy bay so với mặt đất. Phi công phải hướng mũi máy bay theo hướng nào để bay thẳng về phía bắc?
+Một chiếc máy bay bay với \qty{250}{km/h} so với không khí và hướng mũi về phía bắc. Gió thổi về phía đông với \qty{60}{km/h} (số liệu giả định). Tìm vận tốc của máy bay so với mặt đất. Phi công phải hướng mũi máy bay theo hướng nào để bay thẳng về phía bắc?
 
 Quy tắc: với P là máy bay (plane) và A là không khí (air), $\mathbf{v}_\text{PG} = \mathbf{v}_\text{PA} + \mathbf{v}_\text{AG}$.
 
@@ -56,7 +56,7 @@ Kiểm tra: máy bay đi về phía bắc chậm hơn tốc độ của nó tron
 
 ## Mưa rơi trên một chiếc ô tô
 
-Mưa rơi thẳng đứng xuống với \qty{6.0}{m/s} vào một ngày không có gió (bịa ra). Một chiếc ô tô chạy qua cơn mưa với \qty{15}{m/s}. Với D là một giọt mưa (drop) và C là ô tô (car), @eq:tdm-rel-sum cho $\mathbf{v}_\text{DG} = \mathbf{v}_\text{DC} + \mathbf{v}_\text{CG}$. Vậy vận tốc của một giọt mưa so với ô tô là một hiệu:
+Mưa rơi thẳng đứng xuống với \qty{6.0}{m/s} vào một ngày không có gió (số liệu giả định). Một chiếc ô tô chạy qua cơn mưa với \qty{15}{m/s}. Với D là một giọt mưa (drop) và C là ô tô (car), @eq:tdm-rel-sum cho $\mathbf{v}_\text{DG} = \mathbf{v}_\text{DC} + \mathbf{v}_\text{CG}$. Vậy vận tốc của một giọt mưa so với ô tô là một hiệu:
 $$ \mathbf{v}_\text{DC} = \mathbf{v}_\text{DG} - \mathbf{v}_\text{CG} = \mathbf{v}_\text{DG} + (-\mathbf{v}_\text{CG}) . $$ {#eq:tdm-rain}
 So với ô tô, các giọt mưa chuyển động lùi về phía sau \qty{15}{m/s} và đi xuống \qty{6.0}{m/s}, @fig:tdm-rain. Độ lớn là $\sqrt{15^2 + 6{,}0^2} = \qty{16.2}{m/s}$. Các vệt mưa trên cửa kính bên nghiêng theo tỉ số xuống 6 ứng với lùi 15. Một chiếc ô tô nhanh hơn cho các vệt mưa thoải hơn, và một chiếc ô tô đứng yên cho các vệt mưa thẳng đứng xuống.
 

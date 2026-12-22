@@ -1,7 +1,7 @@
 ---
 title: Lực Magnus
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/03-kck-magnus.md
-source_hash: "ac04ffef"
+source_hash: "6cac8d33"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ $$ R = \frac{2 \times \qty{0.43}{kg}}{\qty{1.2}{kg/m^3} \times 0.25 \times \qty{
 @fig:kck-curve so sánh đường tròn và parabol với $C_\mathrm{L} = 0{,}15$, $0{,}25$ và $0{,}35$. Với $C_\mathrm{L} = 0{,}25$, quả bóng đã quay đi một góc $x/R = \qty{0.33}{rad}$, tức là $\qty{19}{°}$, khi tới vạch cầu môn.
 
 ::: figure fig:kck-curve {fig=b1-01-curve width=0.9 interactive=kck-magnus}
-Một quả bóng đá nhìn từ trên xuống, xuất phát dọc theo trục $x$, với $C_\mathrm{L} = 0{,}15$, $0{,}25$ và $0{,}35$, với các bán kính của @eq:kck-curve-radius. Các đường cong nét liền là các đường tròn, và các đường cong nét đứt là các parabol $y = x^2/(2R)$. Các đường thẳng đứng đánh dấu hàng rào ở $\qty{9.15}{m}$ và vạch cầu môn ở $\qty{25}{m}$. Trong hình động, các thanh trượt đặt độ xoáy và độ nghiêng của trục của nó, và mũi tên lực cùng đường đi nhìn từ trên xuống thay đổi.
+Một quả bóng đá nhìn từ trên xuống, xuất phát dọc theo trục $x$, với $C_\mathrm{L} = 0{,}15$, $0{,}25$ và $0{,}35$, với các bán kính của @eq:kck-curve-radius. Các đường cong nét liền là các đường tròn, và các đường cong nét đứt là các parabol $y = x^2/(2R)$. Các đường thẳng đứng đánh dấu hàng rào ở $\qty{9.15}{m}$ và vạch cầu môn ở $\qty{25}{m}$. Trong hình động, các thanh trượt đặt hệ số nâng và độ nghiêng của trục quay, và mũi tên lực cùng đường đi nhìn từ trên xuống thay đổi.
 :::
 
 Điều này trả lời câu hỏi Dự đoán. Nhìn từ trên xuống, quả bóng quay ngược chiều kim đồng hồ, nên $\vec\omega$ hướng lên. Quả bóng chuyển động lên trang, và $\hat\omega \times \hat v$ hướng sang trái. Quả bóng đi theo đường A. Ở tốc độ gấp đôi với cùng độ xoáy, $S$ chỉ lớn bằng một nửa. Asai và các đồng nghiệp thấy rằng ở một độ xoáy cố định, hệ số lực ngang giảm khi tốc độ tăng [@asai2007]. Vậy $C_\mathrm{L}$ nhỏ hơn, bán kính lớn hơn, và quả bóng cong sang trái trên một cung rộng hơn.

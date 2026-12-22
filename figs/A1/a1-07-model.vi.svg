@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.45pt" height="173.2pt" viewBox="0 0 370.45 173.2">
 <!-- figure a1-07-model from figs/A1/a1-07-model.py, function model; fig:str-model -->
-<metadata id="m3-figure">{"name": "a1-07-model", "source": "figs/A1/a1-07-model.py", "function": "model", "labels": ["fig:str-model"], "sha256": "33e88a08edff4060e99819726e8ece206c366b5c962ed28956d109f7c2d06f56", "sidecar": "2f4008fc6476b2cec644e23f1e6fd10879259de6c633dc9d6f1a3c8e3631873c", "alt": "A plot against the radius from the centre to the surface of the Sun, with four curves that each run from 0 to 1. The temperature falls from its central value of 15.6 million kelvin smoothly to near 0 at the surface. The density falls much faster, to a tenth of its central value by 0.3 of the radius. The mass inside the radius rises from 0 and reaches a half near 0.26 of the radius. The luminosity rises faster still and is complete by about 0.26 of the radius. A shaded band from 0.71 of the radius to the surface marks the convection zone."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-model", "source": "figs/A1/a1-07-model.py", "function": "model", "labels": ["fig:str-model"], "sha256": "e21761b477790e47ddac6ed45b24e7809884a98713cd9008571901f14e2a6d02", "sidecar": "2f4008fc6476b2cec644e23f1e6fd10879259de6c633dc9d6f1a3c8e3631873c", "alt": "A plot against the radius from the centre to the surface of the Sun, with four curves that each run from 0 to 1. The temperature falls from its central value of 15.6 million kelvin smoothly to near 0 at the surface. The density falls much faster, to a tenth of its central value by 0.3 of the radius. The mass inside the radius rises from 0 and reaches a half near 0.26 of the radius. The luminosity rises faster still and is complete by about 0.26 of the radius. A shaded band from 0.71 of the radius to the surface marks the convection zone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -204,14 +204,14 @@
 <use xlink:href="#glyph-4-0" x="87.569" y="56.865"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-4" x="40.439" y="105.29"/>
+<use xlink:href="#glyph-2-4" x="122.659" y="144.104"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-1" x="45.313" y="105.29"/>
-<use xlink:href="#glyph-2-4" x="49.998" y="105.29"/>
+<use xlink:href="#glyph-2-1" x="127.532" y="144.104"/>
+<use xlink:href="#glyph-2-4" x="132.218" y="144.104"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-4-0" x="54.479" y="107.165"/>
+<use xlink:href="#glyph-4-0" x="136.699" y="145.978"/>
 </g>
 <g fill="#0d9488">
 <use xlink:href="#glyph-2-5" x="153.302" y="52.412"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.16pt" height="118.72pt" viewBox="0 0 302.16 118.72">
 <!-- figure a1-07-tim from figs/A1/a1-07-tim.py, function tim; fig:str-tim -->
-<metadata id="m3-figure">{"name": "a1-07-tim", "source": "figs/A1/a1-07-tim.py", "function": "tim", "labels": ["fig:str-tim"], "sha256": "c883637a985498b2e50766a73651b723ba437b46293dea1bb409cffa5d900f95", "alt": "A cut through a radiometer, not to scale. Sunlight comes in from the left as three arrows. It passes an open shutter and a precision aperture of area A, a round hole in a plate at the front, and enters a cone that is black inside. A zigzag heater wraps the cone, and a heat sink surrounds it. A note says that when the shutter opens the heater power drops by delta P, and the flux is delta P over A."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-tim", "source": "figs/A1/a1-07-tim.py", "function": "tim", "labels": ["fig:str-tim"], "sha256": "8c91d0c907246a549758c7fe89eb1e0893d28375ddf551647f830c658ca4e9fe", "alt": "A cut through a radiometer, not to scale. Sunlight comes in from the left as three arrows. It passes an open shutter and a precision aperture of area A, a round hole in a plate at the front, and enters a cone that is black inside. A zigzag heater wraps the cone, and a heat sink surrounds it. A note says that when the shutter opens the heater power drops by delta P, and the flux is delta P over A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

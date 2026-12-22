@@ -24,7 +24,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mul-polar
-1. Với các bán kính tính bằng xentimét, tích phân của $r\,\mathrm{d}r\,\mathrm{d}\varphi$ là $\pi(5^2 - 4^2) = 9\pi$, nên $A = \qty{28.3}{cm^2}$. $2\pi \times 4{,}5 \times 1{,}0$ cho đúng $9\pi$ như vậy, một cách chính xác: bán kính giữa là bán kính trung bình của một vành.
+1. Với các bán kính tính bằng xentimét, tích phân của $r\,\mathrm{d}r\,\mathrm{d}\varphi$ là $\pi(5^2 - 4^2) = 9\pi$, nên $A = \qty{28.3}{cm^2}$. $2\pi \times 4{,}5 \times 1{,}0$ cũng cho đúng $9\pi$, vì bán kính giữa là bán kính trung bình của một vành.
 2. $M = \int_0^R \sigma_0 (r/R)\,2\pi r\,\mathrm{d}r = 2\pi\sigma_0 R^2/3$ và $I = \int_0^R \sigma_0 (r/R)\,2\pi r^3\,\mathrm{d}r = 2\pi\sigma_0 R^4/5$. Vậy $I = \tfrac35 MR^2$, lớn hơn $\tfrac12$, vì nhiều khối lượng hơn nằm gần vành đĩa.
 3. Một phần tư hình tròn đối xứng qua đường thẳng $y = x$, nên $x_\mathrm{cm} = y_\mathrm{cm}$. Diện tích của nó là $\pi R^2/4$ và mômen của nó là $\int_0^{\pi/2}\int_0^R r\cos\varphi\,r\,\mathrm{d}r\,\mathrm{d}\varphi = R^3/3$, nên $x_\mathrm{cm} = y_\mathrm{cm} = 4R/(3\pi) = 0{,}424R$, như với nửa hình tròn.
 :::
@@ -36,7 +36,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:mul-cylindrical-spherical
-1. $I = \int_0^h\int_0^{2\pi}\int_0^R \rho\,s^2\,s\,\mathrm{d}s\,\mathrm{d}\varphi\,\mathrm{d}z = \pi\rho h R^4/2$, và với $M = \pi\rho h R^2$, đây là $\tfrac12 MR^2$. Mỗi lát cắt là một đĩa có cùng hệ số, nên chiều cao thêm khối lượng nhưng không dời nó ra xa trục.
+1. $I = \int_0^h\int_0^{2\pi}\int_0^R \rho\,s^2\,s\,\mathrm{d}s\,\mathrm{d}\varphi\,\mathrm{d}z = \pi\rho h R^4/2$, và với $M = \pi\rho h R^2$, đây là $\tfrac12 MR^2$. Mỗi lát cắt là một đĩa có cùng hệ số, nên khi hình trụ cao hơn, khối lượng tăng lên nhưng không nằm xa trục hơn.
 2. Với $R_1 = R/2$, $\beta = \tfrac25 (1 - (1/2)^5)/(1 - (1/2)^3) = \tfrac25 \times \tfrac{31}{28} = 0{,}443$, khoảng một phần sáu quãng đường từ $\tfrac25$ đến $\tfrac23$. Phần lớn khối lượng nằm ở nửa ngoài.
 3. $t = \sqrt{2d(1 + \beta)/(g\sin\alpha)}$ với $d = \qty{1.0}{m}$ và $\alpha = 5^\circ$ cho \qty{1.873}{s} với đĩa và \qty{1.810}{s} với quả cầu. Quả cầu thắng \qty{0.063}{s}.
 :::
@@ -49,8 +49,8 @@ reviewed_by: ""
 
 ::: answer chk:mul-earth
 1. $M = 4\pi\rho_0\int_0^R (r^2 - r^3/R)\,\mathrm{d}r = \pi\rho_0 R^3/3$ và $I = \tfrac{8\pi}{3}\rho_0\int_0^R (r^4 - r^5/R)\,\mathrm{d}r = 8\pi\rho_0 R^5/90$. Vậy $\beta = \tfrac{4}{15} = 0{,}267$, dưới giá trị 0,3307 của Trái Đất: hành tinh này dồn khối lượng về phía tâm nhiều hơn.
-2. Tích phân khối lượng cân khối lượng riêng với $r^2$, tích phân mômen quán tính cân với $r^4$, nên tích phân thứ hai cân mỗi mẩu khối lượng thêm một lần $r^2$ nữa. Phần của nhân trong $I$ bằng phần của nó trong $M$ nhân với $r^2$ trung bình của khối lượng nhân chia cho $r^2$ trung bình của khối lượng của cả Trái Đất. Nhân nằm trong $0{,}55R$, và khối lượng của nó có $r^2$ trung bình gần $0{,}17R^2$. Cả Trái Đất có $\tfrac32\beta R^2 = 0{,}50R^2$, vì một vỏ cầu mỏng có $I = \tfrac23 mr^2$. Tỉ số vào khoảng một phần ba, và 32 phần trăm trở thành 11 phần trăm.
-3. Với $r_\mathrm{c}/R = 0{,}4709$, $\Delta\rho = \qty{11754}{kg/m^3}$, $\rho_\mathrm{m} = \qty{4286}{kg/m^3}$ và $\rho_\mathrm{c} = \qty{16040}{kg/m^3}$. Nhân đó đặc hơn tâm của PREM, \qty{13088.5}{kg/m^3}, ở mọi chỗ, nên nó kém hợp lí hơn. Nhân càng nhỏ thì càng phải đặc để cho cùng một hệ số.
+2. Trong tích phân khối lượng, khối lượng riêng có trọng số $r^2$, còn trong tích phân mômen quán tính là $r^4$, nên ở tích phân thứ hai mỗi mẩu khối lượng được nhân thêm một lần $r^2$. Phần của nhân trong $I$ bằng phần của nó trong $M$ nhân với $r^2$ trung bình của khối lượng nhân chia cho $r^2$ trung bình của khối lượng của cả Trái Đất. Nhân nằm trong $0{,}55R$, và khối lượng của nó có $r^2$ trung bình gần $0{,}17R^2$. Cả Trái Đất có $\tfrac32\beta R^2 = 0{,}50R^2$, vì một vỏ cầu mỏng có $I = \tfrac23 mr^2$. Tỉ số vào khoảng một phần ba, và 32 phần trăm trở thành 11 phần trăm.
+3. Với $r_\mathrm{c}/R = 0{,}4709$, $\Delta\rho = \qty{11754}{kg/m^3}$, $\rho_\mathrm{m} = \qty{4286}{kg/m^3}$ và $\rho_\mathrm{c} = \qty{16040}{kg/m^3}$. Ở mọi chỗ, nhân đó đều đặc hơn tâm của PREM, \qty{13088.5}{kg/m^3}, nên nó kém hợp lí hơn. Nhân càng nhỏ thì càng phải đặc để cho cùng một hệ số.
 :::
 
 ## Bài tập
@@ -64,11 +64,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:mul-phone-plate
-(c) \qty{4.23e-4}{kg m^2} đối với trục vuông góc với điện thoại, \qty{8.09e-5}{kg m^2} đối với trục dài của nó và \qty{3.42e-4}{kg m^2} đối với trục ngắn của nó. Làm quay nó quanh trục dài là dễ nhất.
+(c) \qty{4.23e-4}{kg m^2} đối với trục vuông góc với điện thoại, \qty{8.09e-5}{kg m^2} đối với trục dài của nó và \qty{3.42e-4}{kg m^2} đối với trục ngắn của nó. Quay điện thoại quanh trục dài là dễ nhất.
 :::
 
 ::: solution exr:mul-phone-plate
-(a) Với gốc tọa độ ở tâm, $I = \sigma\int_{-a/2}^{a/2}\int_{-b/2}^{b/2} (x^2 + y^2)\,\mathrm{d}y\,\mathrm{d}x = \sigma(a^3 b + a b^3)/12$, và $M = \sigma ab$ cho $M(a^2 + b^2)/12$. (b) Đối với trục $x$ nằm trong mặt tấm, khoảng cách của một điểm là $\lvert y \rvert$, nên $I_x = \iint y^2\sigma\,\mathrm{d}A = Mb^2/12$; đối với trục $y$, nó là $I_y = Ma^2/12$. Tổng bằng $I$ của (a), với mọi tấm phẳng. (c) $I = 0{,}19 \times (0{,}147^2 + 0{,}0715^2)/12\ \mathrm{kg\,m^2} = \qty{4.23e-4}{kg m^2}$. Đối với trục dài, các khoảng cách nhiều nhất là $b/2$, nên $Mb^2/12 = \qty{8.09e-5}{kg m^2}$; đối với trục ngắn, $Ma^2/12 = \qty{3.42e-4}{kg m^2}$. Đối với trục dài, mômen bằng một phần tư hoặc nhỏ hơn so với hai mômen kia.
+(a) Với gốc tọa độ ở tâm, $I = \sigma\int_{-a/2}^{a/2}\int_{-b/2}^{b/2} (x^2 + y^2)\,\mathrm{d}y\,\mathrm{d}x = \sigma(a^3 b + a b^3)/12$, và $M = \sigma ab$ cho $M(a^2 + b^2)/12$. (b) Đối với trục $x$ nằm trong mặt tấm, khoảng cách của một điểm là $\lvert y \rvert$, nên $I_x = \iint y^2\sigma\,\mathrm{d}A = Mb^2/12$; đối với trục $y$, nó là $I_y = Ma^2/12$. Tổng bằng $I$ của (a), với mọi tấm phẳng. (c) $I = 0{,}19 \times (0{,}147^2 + 0{,}0715^2)/12\ \mathrm{kg\,m^2} = \qty{4.23e-4}{kg m^2}$. Đối với trục dài, các khoảng cách nhiều nhất là $b/2$, nên $Mb^2/12 = \qty{8.09e-5}{kg m^2}$; đối với trục ngắn, $Ma^2/12 = \qty{3.42e-4}{kg m^2}$. Mômen đối với trục dài không quá một phần tư mỗi mômen kia.
 :::
 
 ::: answer exr:mul-swap-order
@@ -108,7 +108,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mul-hatch
-(a) $F = \iint \rho g z\,\mathrm{d}A = \rho g \iint z\,\mathrm{d}A = \rho g H\pi a^2$, vì $\iint z\,\mathrm{d}A$ bằng diện tích nhân với độ sâu của trọng tâm của nó. Với $\pi a^2 = \qty{0.2827}{m^2}$, $F = \qty{5547}{N}$. (b) Viết $z = H + y$ với $y$ hướng xuống tính từ tâm. Mômen là $\rho g\iint z^2\,\mathrm{d}A = \rho g(H^2\pi a^2 + \iint y^2\,\mathrm{d}A)$, và $\iint y^2\,\mathrm{d}A = \pi a^4/4$, một nửa tích phân cực của một đĩa. Chia cho $F$, độ sâu là $H + a^2/(4H) = \qty{2.011}{m}$. (c) Lực tác dụng ở dưới bản lề $a + a^2/(4H) = \qty{0.311}{m}$, và khóa ở dưới bản lề $2a = \qty{0.60}{m}$. Các mômen cân bằng với một lực ở khóa bằng $\qty{5547}{N} \times 0{,}311/0{,}60 = \qty{2.88}{kN}$, hơn một nửa lực 4 phần trăm.
+(a) $F = \iint \rho g z\,\mathrm{d}A = \rho g \iint z\,\mathrm{d}A = \rho g H\pi a^2$, vì $\iint z\,\mathrm{d}A$ bằng diện tích nhân với độ sâu của trọng tâm của nó. Với $\pi a^2 = \qty{0.2827}{m^2}$, $F = \qty{5547}{N}$. (b) Viết $z = H + y$ với $y$ hướng xuống tính từ tâm. Mômen là $\rho g\iint z^2\,\mathrm{d}A = \rho g(H^2\pi a^2 + \iint y^2\,\mathrm{d}A)$, và $\iint y^2\,\mathrm{d}A = \pi a^4/4$, một nửa tích phân cực của một đĩa. Chia cho $F$, độ sâu là $H + a^2/(4H) = \qty{2.011}{m}$. (c) Lực tác dụng ở dưới bản lề $a + a^2/(4H) = \qty{0.311}{m}$, và khóa ở dưới bản lề $2a = \qty{0.60}{m}$. Để các mômen cân bằng, lực ở khóa phải bằng $\qty{5547}{N} \times 0{,}311/0{,}60 = \qty{2.88}{kN}$, hơn một nửa lực 4 phần trăm.
 :::
 
 ::: answer exr:mul-atmosphere
@@ -148,7 +148,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mul-rolling-friction
-(a) $\beta Mg\sin\alpha/(1 + \beta) \le \mu Mg\cos\alpha$ cho $\tan\alpha \le \mu(1 + \beta)/\beta$. (b) Với $\mu = 0{,}30$, $\tan\alpha = 0{,}60$, $0{,}75$, $0{,}90$ và $1{,}05$ ứng với $\beta = 1$, $\tfrac23$, $\tfrac12$ và $\tfrac25$. (c) Lực ma sát là lực duy nhất làm vật quay. Vành phải làm quay nhiều khối lượng nhất ở bán kính lớn nhất, nên nó cần phần lớn nhất của lực hướng xuống dốc, một nửa lực đó, và nó trượt trước tiên.
+(a) $\beta Mg\sin\alpha/(1 + \beta) \le \mu Mg\cos\alpha$ cho $\tan\alpha \le \mu(1 + \beta)/\beta$. (b) Với $\mu = 0{,}30$, $\tan\alpha = 0{,}60$, $0{,}75$, $0{,}90$ và $1{,}05$ ứng với $\beta = 1$, $\tfrac23$, $\tfrac12$ và $\tfrac25$. (c) Lực ma sát là lực duy nhất làm vật quay. Ở vành, nhiều khối lượng nhất phải quay ở bán kính lớn nhất. Vì vậy vành cần lực ma sát lớn nhất, bằng một nửa lực hướng xuống dốc, và nó trượt trước tiên.
 :::
 
 ::: answer exr:mul-two-cylinders
@@ -180,7 +180,7 @@ Hình trụ dọc theo $x$ là $y^2 + z^2 \le R^2$, và hình trụ dọc theo $
 :::
 
 ::: answer exr:mul-earth-spin
-(a) $L = \qty{5.85e33}{kg m^2/s}$ và $K = \qty{2.13e29}{J}$. (b) \qty{2.58e29}{J}. (c) Quỹ đạo có \qty{2.65e33}{J}, khoảng 12400 lần nhiều hơn. (d) \qty{4.9e21}{J}.
+(a) $L = \qty{5.85e33}{kg m^2/s}$ và $K = \qty{2.13e29}{J}$. (b) \qty{2.58e29}{J}. (c) Quỹ đạo có \qty{2.65e33}{J}, gấp khoảng 12400 lần. (d) \qty{4.9e21}{J}.
 :::
 
 ::: solution exr:mul-earth-spin
@@ -196,7 +196,7 @@ Một vành ở góc $\theta$ có khối lượng $\tfrac12 M\sin\theta\,\mathrm
 :::
 
 ::: solution exr:mul-shell-potential
-Dải ở $\theta$ chứa phần $\tfrac12\sin\theta\,\mathrm{d}\theta$ của vỏ cầu, tất cả ở cùng khoảng cách $\ell$ đến điểm. Lấy vi phân $\ell^2 = r^2 + R^2 - 2rR\cos\theta$ cho $\ell\,\mathrm{d}\ell = rR\sin\theta\,\mathrm{d}\theta$, nên $\mathrm{d}m/\ell = M\,\mathrm{d}\ell/(2rR)$, và $\Phi = -\frac{GM}{2rR}\int \mathrm{d}\ell$. Bên ngoài, $\ell$ chạy từ $r - R$ đến $r + R$, tích phân bằng $2R$, và $\Phi = -GM/r$, thế của một chất điểm. Bên trong, nó chạy từ $R - r$ đến $R + r$, tích phân bằng $2r$, và $\Phi = -GM/R$ tại mọi điểm: không có trường. Một quả cầu đồng chất là một chồng các vỏ cầu. Ở bán kính $r$, các vỏ ngoài không kéo gì cả, và các vỏ trong tác dụng như khối lượng $M r^3/R^3$ đặt ở tâm, nên trường là $GMr/R^3 = g\,r/R$, với $g = GM/R^2$ ở bề mặt. Nó tăng như lực của một lò xo, và hòn đá dao động điều hoà với $\omega^2 = g/R$. Thời gian đi và về là $2\pi\sqrt{R/g}$, với $R = \const{R_E_mean}$ và $g = \const{g}$, tức \qty{84.4}{min}, chu kì của một vệ tinh bay sát mặt đất. Trái Đất thực đặc hơn ở bên trong, nên thời gian của nó sẽ ngắn hơn.
+Dải ở $\theta$ chứa phần $\tfrac12\sin\theta\,\mathrm{d}\theta$ của vỏ cầu, tất cả ở cùng khoảng cách $\ell$ đến điểm. Lấy vi phân $\ell^2 = r^2 + R^2 - 2rR\cos\theta$ cho $\ell\,\mathrm{d}\ell = rR\sin\theta\,\mathrm{d}\theta$, nên $\mathrm{d}m/\ell = M\,\mathrm{d}\ell/(2rR)$, và $\Phi = -\frac{GM}{2rR}\int \mathrm{d}\ell$. Bên ngoài, $\ell$ chạy từ $r - R$ đến $r + R$, tích phân bằng $2R$, và $\Phi = -GM/r$, thế của một chất điểm. Bên trong, nó chạy từ $R - r$ đến $R + r$, tích phân bằng $2r$, và $\Phi = -GM/R$ tại mọi điểm: không có trường. Một quả cầu đồng chất là một chồng các vỏ cầu. Ở bán kính $r$, các vỏ ngoài không gây ra lực hút nào, còn các vỏ trong tác dụng như khối lượng $M r^3/R^3$ đặt ở tâm, nên trường là $GMr/R^3 = g\,r/R$, với $g = GM/R^2$ ở bề mặt. Nó tăng như lực của một lò xo, và hòn đá dao động điều hòa với $\omega^2 = g/R$. Thời gian đi và về là $2\pi\sqrt{R/g}$, với $R = \const{R_E_mean}$ và $g = \const{g}$, tức \qty{84.4}{min}, chu kì của một vệ tinh bay sát mặt đất. Trái Đất thực đặc hơn ở bên trong, nên thời gian của nó sẽ ngắn hơn.
 :::
 
 ::: answer exr:mul-lab-cm
@@ -204,7 +204,7 @@ Dải ở $\theta$ chứa phần $\tfrac12\sin\theta\,\mathrm{d}\theta$ của v�
 :::
 
 ::: solution exr:mul-lab-cm
-(a) Đường 1 đi từ $(1{,}0;\ 5{,}0)$ theo hướng $(23{,}0;\ 11{,}60)$, đường 2 từ $(23{,}0;\ 5{,}0)$ theo hướng $(-23{,}0;\ 12{,}45)$. Giao điểm ở $(12{,}39;\ 10{,}74)$ cm, làm tròn thành giá trị trong bảng. (b) Ba giá trị $x$ là 12,40; 12,65 và 12,60, với trung bình 12,55 và độ lệch chuẩn 0,13. Ba giá trị $y$ là 10,75; 10,60 và 10,85, với trung bình 10,73 và độ lệch chuẩn 0,13. Chia cho $\sqrt3$, các độ bất định là 0,08, tính bằng xentimét. (c) Khối lượng là $\sigma_0(A + 0{,}05\iint x\,\mathrm{d}A/\ell)$ và mômen là $\sigma_0(\iint x\,\mathrm{d}A + 0{,}05\iint x^2\,\mathrm{d}A/\ell)$. Với tấm bìa, $\iint x\,\mathrm{d}A = 4178{,}8$ và $\iint x^2\,\mathrm{d}A = 82944 - 100{,}53 \times (100 + 16) = 71282$, tính theo các lũy thừa của xentimét, tích phân thứ hai lấy từ hình chữ nhật và nửa hình tròn. Vậy $x_\mathrm{cm} = \frac{4178{,}8 + 148{,}5}{331{,}47 + 8{,}71}\ \mathrm{cm} = \qty{12.72}{cm}$, thay cho \qty{12.61}{cm}. Độ dời, \qty{1.1}{mm}, bằng 1,4 lần độ bất định của phép treo. Nhiều lỗ hơn sẽ làm độ bất định nhỏ đi và có thể thấy được nó. Phép đếm giả thiết tấm bìa đồng chất và hoàn toàn không thể thấy nó; cân các dải cắt từ một tấm bìa thứ hai thì có thể. (d) Xoay tấm bìa lệch khỏi vị trí thực một góc nhỏ. Khối tâm nâng lên một lượng tỉ lệ với khoảng cách của nó đến ghim, nên mômen kéo tấm bìa trở lại nhỏ khi lỗ ở gần khối tâm. Khi đó ma sát của ghim giữ tấm bìa lệch xa hơn khỏi phương thẳng đứng.
+(a) Đường 1 đi từ $(1{,}0;\ 5{,}0)$ theo hướng $(23{,}0;\ 11{,}60)$, đường 2 từ $(23{,}0;\ 5{,}0)$ theo hướng $(-23{,}0;\ 12{,}45)$. Giao điểm ở $(12{,}39;\ 10{,}74)$ cm, làm tròn thành giá trị trong bảng. (b) Ba giá trị $x$ là 12,40; 12,65 và 12,60, với trung bình 12,55 và độ lệch chuẩn 0,13. Ba giá trị $y$ là 10,75; 10,60 và 10,85, với trung bình 10,73 và độ lệch chuẩn 0,13. Chia cho $\sqrt3$, các độ bất định là 0,08, tính bằng xentimét. (c) Khối lượng là $\sigma_0(A + 0{,}05\iint x\,\mathrm{d}A/\ell)$ và mômen là $\sigma_0(\iint x\,\mathrm{d}A + 0{,}05\iint x^2\,\mathrm{d}A/\ell)$. Với tấm bìa, $\iint x\,\mathrm{d}A = 4178{,}8$ và $\iint x^2\,\mathrm{d}A = 82944 - 100{,}53 \times (100 + 16) = 71282$, tính theo các lũy thừa của xentimét, tích phân thứ hai lấy từ hình chữ nhật và nửa hình tròn. Vậy $x_\mathrm{cm} = \frac{4178{,}8 + 148{,}5}{331{,}47 + 8{,}71}\ \mathrm{cm} = \qty{12.72}{cm}$, thay cho \qty{12.61}{cm}. Độ dịch chuyển, \qty{1.1}{mm}, bằng 1,4 lần độ bất định của phép treo. Nhiều lỗ hơn sẽ làm độ bất định nhỏ đi và có thể thấy được nó. Phép đếm giả thiết tấm bìa đồng chất và hoàn toàn không thể thấy nó; cân các dải cắt từ một tấm bìa thứ hai thì có thể. (d) Xoay tấm bìa lệch khỏi vị trí thực một góc nhỏ. Khối tâm nâng lên một lượng tỉ lệ với khoảng cách của nó đến ghim, nên mômen kéo tấm bìa trở lại nhỏ khi lỗ ở gần khối tâm. Khi đó ma sát của ghim giữ tấm bìa lệch xa hơn khỏi phương thẳng đứng.
 :::
 
 ::: answer exr:mul-prem-shells

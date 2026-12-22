@@ -55,7 +55,7 @@ title: Solutions
 :::
 
 ::: solution exr:lsi-predict-check
-(a) On the circle, $\mathbf{r}' = -\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$. The swirl there is $-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$, so $\mathbf{F} \cdot \mathbf{r}' = \sin^2 t + \cos^2 t = 1$, and the integral from 0 to $2\pi$ is $2\pi$. The source there is $\cos t\,\hat{\mathbf{x}} + \sin t\,\hat{\mathbf{y}}$, so $\mathbf{F} \cdot \mathbf{r}' = -\cos t\sin t + \sin t\cos t = 0$, and the integral is 0. (b) With $t$ from 0 to $-2\pi$ the integrands are the same, and the integrals are $-2\pi$ and 0. (c) The bead gains work in the swirl, which pushes it along the circle at each point. The student is wrong: a closed loop gives zero only for a field with a potential, as the source, the gradient of $\tfrac12(x^2 + y^2)$.
+(a) On the circle, $\mathbf{r}' = -\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$. The swirl there is $-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$, so $\mathbf{F} \cdot \mathbf{r}' = \sin^2 t + \cos^2 t = 1$, and the integral from 0 to $2\pi$ is $2\pi$. The source there is $\cos t\,\hat{\mathbf{x}} + \sin t\,\hat{\mathbf{y}}$, so $\mathbf{F} \cdot \mathbf{r}' = -\cos t\sin t + \sin t\cos t = 0$, and the integral is 0. (b) With $t$ from 0 to $-2\pi$ the integrands are the same, and the integrals are $-2\pi$ and 0. (c) The bead gains work in the swirl, which pushes it along the circle at each point. The student is wrong: a closed loop always gives zero only for a field with a potential, such as the source, which is the gradient of $\tfrac12(x^2 + y^2)$.
 :::
 
 ::: answer exr:lsi-parabola-work
@@ -63,7 +63,7 @@ title: Solutions
 :::
 
 ::: solution exr:lsi-parabola-work
-(a) Take $\mathbf{r} = t\,\hat{\mathbf{x}} + t^2\,\hat{\mathbf{y}}$, $t$ from 0 to 1. Then $\mathbf{r}' = \hat{\mathbf{x}} + 2t\,\hat{\mathbf{y}}$ and $\mathbf{F} = t^2\,\hat{\mathbf{x}} + t^3\,\hat{\mathbf{y}}$, so $\mathbf{F} \cdot \mathbf{r}' = t^2 + 2t^4$, with the integral $1/3 + 2/5 = 11/15 = 0.733$. (b) With $\mathbf{r} = t\,\hat{\mathbf{x}} + t\,\hat{\mathbf{y}}$, $\mathbf{F} \cdot \mathbf{r}' = t^2 + t^2$, with the integral $2/3$. (c) Two paths between the same points give two values, so $\mathbf{F}$ has no path independence and is not a gradient. The test gives $\partial(xy)/\partial x - \partial(x^2)/\partial y = y - 0 = y$, which is not zero.
+(a) Take $\mathbf{r} = t\,\hat{\mathbf{x}} + t^2\,\hat{\mathbf{y}}$, $t$ from 0 to 1. Then $\mathbf{r}' = \hat{\mathbf{x}} + 2t\,\hat{\mathbf{y}}$ and $\mathbf{F} = t^2\,\hat{\mathbf{x}} + t^3\,\hat{\mathbf{y}}$, so $\mathbf{F} \cdot \mathbf{r}' = t^2 + 2t^4$, with the integral $1/3 + 2/5 = 11/15 = 0.733$. (b) With $\mathbf{r} = t\,\hat{\mathbf{x}} + t\,\hat{\mathbf{y}}$, $\mathbf{F} \cdot \mathbf{r}' = t^2 + t^2$, with the integral $2/3$. (c) Two paths between the same points give two values, so the integral of $\mathbf{F}$ depends on the path, and $\mathbf{F}$ is not a gradient. The test gives $\partial(xy)/\partial x - \partial(x^2)/\partial y = y - 0 = y$, which is not zero.
 :::
 
 ::: answer exr:lsi-helix
@@ -97,7 +97,7 @@ title: Solutions
 :::
 
 ::: solution exr:lsi-gradient-test
-The test @eq:lsi-curl-test gives (a) $2y - 2y = 0$, (b) $0 - 0 = 0$, (c) $2 - 1 = 1$, and (d) $-\sin y - (-\sin y) = 0$. The plane has no holes, so the fields (a), (b) and (d) are gradients. Integrating $F_x$ over $x$ and checking $F_y$ gives $\varphi = xy^2$, $\varphi = (x^3 + y^3)/3$ and $\varphi = x\cos y$. For (c) the legs along $x$ first give $2XY$, and along $y$ first give $XY$, so no potential exists.
+The test @eq:lsi-curl-test gives (a) $2y - 2y = 0$, (b) $0 - 0 = 0$, (c) $2 - 1 = 1$, and (d) $-\sin y - (-\sin y) = 0$. The plane has no holes, so the fields (a), (b) and (d) are gradients. Integrating $F_x$ over $x$ and checking $F_y$ gives $\varphi = xy^2$, $\varphi = (x^3 + y^3)/3$ and $\varphi = x\cos y$. For (c), the way along $x$ first gives $2XY$ and the way along $y$ first gives $XY$, so no potential exists.
 :::
 
 ::: answer exr:lsi-spring-2d
@@ -131,7 +131,7 @@ The force is $-\nabla U$ with $U = \tfrac12 k(x^2 + y^2)$, so by @eq:lsi-work-po
 :::
 
 ::: solution exr:lsi-shear
-(a) Go round from the corner at the origin. Along the bank, $v = 0$. Up the right side, the flow is along $x$ and the steps along $y$, so $\mathbf{v} \cdot \mathrm{d}\boldsymbol{\ell} = 0$. Along the top, $y = \qty{2.0}{m}$ and $v = \qty{0.40}{m/s}$, and the steps go against the flow over \qty{2.0}{m}, which gives $\qty{-0.80}{m^2/s}$. Down the left side, 0 again. (b) Only the top side gives it. The flow along the top is faster than along the bank. (c) The ratio $\Gamma/A = \qty{-0.80}{m^2/s}/\qty{4.0}{m^2} = \qty{-0.20}{s^{-1}}$ is $2\omega$, so the wheel turns with $\omega = \qty{-0.10}{rad/s}$, clockwise in the figure. The water away from the bank pushes its top blades harder.
+(a) Go round from the corner at the origin. Along the bank, $v = 0$. Up the right side, the flow is along $x$ and the steps along $y$, so $\mathbf{v} \cdot \mathrm{d}\boldsymbol{\ell} = 0$. Along the top, $y = \qty{2.0}{m}$ and $v = \qty{0.40}{m/s}$, and the steps go against the flow over \qty{2.0}{m}, which gives $\qty{-0.80}{m^2/s}$. Down the left side, 0 again. (b) Only the top side gives it. The water runs faster along the top than along the bank, where it stands still. (c) The ratio $\Gamma/A = \qty{-0.80}{m^2/s}/\qty{4.0}{m^2} = \qty{-0.20}{s^{-1}}$ is $2\omega$, so the wheel turns with $\omega = \qty{-0.10}{rad/s}$, clockwise in the figure. The water away from the bank pushes its top blades harder.
 :::
 
 ::: answer exr:lsi-wire-square
@@ -181,7 +181,7 @@ The force is $-\nabla U$ with $U = \tfrac12 k(x^2 + y^2)$, so by @eq:lsi-work-po
 :::
 
 ::: solution exr:lsi-windscreen
-(a) The screen leans back $60^\circ$ from the vertical, so its normal points forward and up, at $60^\circ$ above the horizontal: $\hat{\mathbf{n}} = 0.5\,\hat{\mathbf{x}} + 0.866\,\hat{\mathbf{z}}$. Parked, only the fall counts: $\qty{10}{L/h}$ per square metre of level ground times $0.866$, about \qty{8.7}{L/h}. (b) The normal is tilted forward by $\alpha = 30^\circ$. By @eq:lsi-umbrella with $c = (\qty{10}{mm/h})/(\qty{6.0}{m/s}) = 4.63 \times 10^{-7}$, $\Phi = c\,(\qty{12.5}{m/s} + \qty{5.20}{m/s})(\qty{1.0}{m^2}) = \qty{8.19e-6}{m^3/s}$, about \qty{29.5}{L/h}. (c) At speed the screen sweeps through the rain, and the water on it grows by a factor of 3.4.
+(a) The screen leans back $60^\circ$ from the vertical, so its normal points forward and up, at $60^\circ$ above the horizontal: $\hat{\mathbf{n}} = 0.5\,\hat{\mathbf{x}} + 0.866\,\hat{\mathbf{z}}$. Parked, only the fall counts: $\qty{10}{L/h}$ per square metre of level ground times $0.866$, about \qty{8.7}{L/h}. (b) The normal is tilted forward by $\alpha = 30^\circ$. By @eq:lsi-umbrella with $c = (\qty{10}{mm/h})/(\qty{6.0}{m/s}) = 4.63 \times 10^{-7}$, $\Phi = c\,(\qty{12.5}{m/s} + \qty{5.20}{m/s})(\qty{1.0}{m^2}) = \qty{8.19e-6}{m^3/s}$, about \qty{29.5}{L/h}. (c) At speed the screen sweeps through the rain, and it gets 3.4 times as much water in each second.
 :::
 
 ## Curved and closed surfaces
@@ -263,5 +263,5 @@ For (a), put $\mathrm{d}\mathbf{A}$ of @eq:lsi-sphere-area in the integral, and 
 :::
 
 ::: solution exr:lsi-lab-drag
-(a) $F = \tfrac12 (\qty{1.147}{kg/m^3})(\qty{0.24}{m^2})(\qty{3.0}{m/s})^2 = \qty{1.24}{N}$. (b) The drag points against each step and has the same size on each, so its work is $-F$ times the length of the route: $-(\qty{1.24}{N})(\qty{62}{m}) = \qty{-77}{J}$ on the steps and $-(\qty{1.24}{N})(\qty{360}{m}) = \qty{-446}{J}$ on the path. The work of gravity is $-(\qty{60}{kg})(\const{g})(\qty{24.0}{m}) = \qty{-14.1}{kJ}$ on both routes. On the path the drag adds 3.2 percent to it. (c) Up and down the path is \qty{720}{m}, and the drag does $-(\qty{1.24}{N})(\qty{720}{m}) = \qty{-892}{J}$. Gravity does \qty{-14.1}{kJ} up and \qty{14.1}{kJ} down, 0 in all. (d) Gravity has a potential, $mgh$: its work depends only on the ends and is zero round the loop. The work of the drag grows with the length of the route and is not zero round a loop, so the drag has no potential.
+(a) $F = \tfrac12 (\qty{1.147}{kg/m^3})(\qty{0.24}{m^2})(\qty{3.0}{m/s})^2 = \qty{1.24}{N}$. (b) The drag points against each step and has the same size on each, so its work is $-F$ times the length of the route: $-(\qty{1.24}{N})(\qty{62}{m}) = \qty{-77}{J}$ on the steps and $-(\qty{1.24}{N})(\qty{360}{m}) = \qty{-446}{J}$ on the path. The work of gravity is $-(\qty{60}{kg})(\const{g})(\qty{24.0}{m}) = \qty{-14.1}{kJ}$ on both routes. On the path, the work of the drag is 3.2 percent of the work of gravity. (c) Up and down the path is \qty{720}{m}, and the drag does $-(\qty{1.24}{N})(\qty{720}{m}) = \qty{-892}{J}$. Gravity does \qty{-14.1}{kJ} up and \qty{14.1}{kJ} down, 0 in all. (d) Gravity has a potential, $mgh$: its work depends only on the ends and is zero round the loop. The work of the drag grows with the length of the route and is not zero round a loop, so the drag has no potential.
 :::

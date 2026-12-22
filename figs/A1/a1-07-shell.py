@@ -52,7 +52,7 @@ def shell(c):
     c.arrow(p(RB - UP, -W / 4), p(RB, -W / 4), color="accent", width=style.VECTOR)
     c.label(p(RB - UP / 2, -W / 4), r"P(r)\,A", pos=-45, color="accent", gap=2.0, halo=True)
     c.arrow(p(RB + H + DOWN, -W / 4), p(RB + H, -W / 4), color="accent", width=style.VECTOR)
-    c.label(p(RB + H + DOWN / 2, -W / 4), r"P(r + \mathrm{d}r)\,A", pos=-45, color="accent", gap=2.0)
+    c.label(p(RB + H + DOWN / 2, -W / 4), r"P(r + \mathrm{d}r)\,A", pos=-45, color="accent", gap=2.0, halo=True)
     tip = p(RB + H / 2 - WEIGHT - 0.25, W / 4)
     c.arrow(p(RB + H / 2, W / 4), tip, color="ink", width=style.VECTOR)
     c.label(tip, r"\frac{G\,m(r)\,\rho A\,\mathrm{d}r}{r^2}", pos="left", gap=3.0, halo=True)

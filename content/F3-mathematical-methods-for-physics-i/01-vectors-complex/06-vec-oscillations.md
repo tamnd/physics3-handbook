@@ -2,13 +2,13 @@
 title: Oscillations as turning arrows
 ---
 
-A mass on a spring, a pendulum with a small swing, the voltage of the mains and the pressure in a sound wave all change with time as a cosine:
+Hang a mass on a spring, pull it down a little and let go. Its position changes with time as a cosine. So do the angle of a pendulum with a small swing, the voltage of the mains and the pressure in a pure tone:
 $$ x(t) = A\cos(\omega t - \varphi) . $$ {#eq:vec-oscillation}
-The amplitude $A$ is the largest value, the angular frequency $\omega$ is $2\pi$ times the number of cycles per second, and the phase constant $\varphi$ says when the crest comes: at $t = \varphi/\omega$. An oscillation of this kind is simple harmonic; M2, Chapter 1 finds where it comes from, but this section needs only the cosine.
+The amplitude $A$ is the largest value, and the angular frequency $\omega$ is $2\pi$ times the number of cycles per second. The phase constant $\varphi$ says when the crest comes: at $t = \varphi/\omega$. An oscillation of this kind is simple harmonic. M2, Chapter 1 finds where it comes from; this section needs only the cosine.
 
 ## The shadow of a turning arrow
 
-Let an arrow of length $A$ turn counterclockwise about the origin of the complex plane, at the constant rate $\omega$, and let it be at the angle $-\varphi$ at $t = 0$. At the time $t$ it is the complex number
+Draw an arrow of length $A$ from the origin of the complex plane, and let it turn counterclockwise at the constant rate $\omega$. At $t = 0$ it is at the angle $-\varphi$. At the time $t$ it is the complex number
 $$ z(t) = Ae^{i(\omega t - \varphi)} = \tilde{x}\,e^{i\omega t} , \qquad \tilde{x} = Ae^{-i\varphi} . $$ {#eq:vec-turning-arrow}
 Its real part is $A\cos(\omega t - \varphi)$, which is @eq:vec-oscillation. The oscillation is the shadow of the turning arrow on the real axis (@fig:vec-turning-arrow). This is the **complex representation** of an oscillation: write the oscillating quantity as the real part of a complex number that turns,
 $$ x(t) = \operatorname{Re}\bigl(\tilde{x}\,e^{i\omega t}\bigr) , $$ {#eq:vec-complex-representation}
@@ -18,7 +18,7 @@ and do the work with the complex number. The complex amplitude $\tilde{x}$ holds
 (a) An arrow of length $A$ turns counterclockwise at the rate $\omega$ in the complex plane. Its shadow on the real axis is $A\cos(\omega t - \varphi)$. (b) The shadow against time: a cosine with its first crest at $t = \varphi/\omega$. The dots mark the arrow and its shadow at one time.
 :::
 
-Why take the trouble? Because two operations become easy. The derivative of $e^{i\omega t}$ is $i\omega e^{i\omega t}$, so a time derivative multiplies the complex amplitude by $i\omega$: the velocity has the amplitude $\omega A$ and is a quarter turn ahead of the position. And two oscillations of one frequency add as two arrows, which the next part shows. These two rules turn the differential equations of oscillators and circuits into algebra, in Chapter 13 of this book and in E1, Chapter 11.
+The gain is that two operations become easy. The first is the time derivative. The derivative of $e^{i\omega t}$ is $i\omega e^{i\omega t}$, so to take it you multiply the complex amplitude by $i\omega$. The velocity has the amplitude $\omega A$ and is a quarter turn ahead of the position. The second is the sum: two oscillations of one frequency add as two arrows, as the next part shows. These two rules turn the differential equations of oscillators and circuits into algebra, in Chapter 13 of this book and in E1, Chapter 11.
 
 ## Adding two oscillations of one frequency
 
@@ -48,7 +48,7 @@ The same rule gives the general result. For $C\cos\omega t + S\sin\omega t$, the
 $$ C\cos\omega t + S\sin\omega t = \sqrt{C^2 + S^2}\,\cos(\omega t - \varphi) , \qquad \cos\varphi = \frac{C}{\sqrt{C^2 + S^2}} , \quad \sin\varphi = \frac{S}{\sqrt{C^2 + S^2}} . $$ {#eq:vec-cos-sin-sum}
 Use the signs of $C$ and $S$ to place $\varphi$ in the right quarter, as for the angle of a vector in @sec:vec-adding.
 
-Two waves of sound from two loudspeakers that play one note show the rule at work. At a point where each wave by itself gives a pressure amplitude $p_0$, and the second wave arrives later by the phase $\delta$, the two arrows have the same length and the angle $\delta$ between them. Their sum has the length $2p_0\cos(\delta/2)$. For $\delta = 0$ the waves add to twice the amplitude; for $\delta = \pi$ they cancel, and the point is quiet. @exr:vec-speakers asks for the numbers.
+Let two loudspeakers play one note, and stand at a point where each wave by itself gives a pressure amplitude $p_0$. The second wave arrives later by the phase $\delta$. The two arrows then have the same length, with the angle $\delta$ between them, and their sum has the length $2p_0\cos(\delta/2)$. For $\delta = 0$ the waves add to twice the amplitude. For $\delta = \pi$ they cancel, and the point is quiet. @exr:vec-speakers asks for the numbers.
 
 ## Take the real part at the end
 

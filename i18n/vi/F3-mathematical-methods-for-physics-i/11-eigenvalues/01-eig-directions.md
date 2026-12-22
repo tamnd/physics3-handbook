@@ -1,18 +1,18 @@
 ---
 title: Những phương không bị quay
 source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/01-eig-directions.md
-source_hash: "9fc638c6"
+source_hash: "4b8f051f"
 translator: agent
 reviewed_by: ""
 ---
 
-Một ma trận là một phép biến đổi: nó đưa mỗi vectơ tới một vectơ mới, như trong Chương 10. Phần lớn các vectơ vừa bị quay vừa bị kéo giãn. Nhưng một số phương vẫn nằm trên chính đường thẳng của chúng, chỉ bị kéo giãn hoặc bị lật ngược. Các phương này và hệ số giãn của chúng cho bạn biết về phép biến đổi nhiều hơn bốn phần tử của ma trận.
+Vẽ một đường tròn lên một tấm cao su, kẻ các mũi tên từ tâm ra đường tròn, rồi kéo cho tấm cao su méo đi. Đường tròn thành một elip. Phần lớn các mũi tên bây giờ chỉ theo phương khác. Nhưng có hai cặp thì không: chúng dài ra hoặc ngắn lại mà vẫn nằm trên đúng đường thẳng bạn đã kẻ. Một ma trận là một phép biến đổi như vậy, như trong Chương 10. Các phương đặc biệt và hệ số giãn theo các phương đó nói về phép biến đổi nhiều hơn bốn phần tử của ma trận.
 
 ## Một tấm bị kéo giãn
 
 Xem ma trận
 $$ \mathsf{A} = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix} $$ {#eq:eig-sheet}
-như một phép biến đổi của một tấm cao su. @fig:eig-sheet vẽ một đường tròn bán kính 1 trên tấm cao su và ảnh của nó. Đường tròn trở thành một elip. Vectơ $(1, 0)$ đi tới cột thứ nhất, $(2, 1)$, nên nó quay một góc $27^\circ$. Vectơ $(0, 1)$ đi tới $(1, 2)$ và quay theo chiều ngược lại. Ở giữa hai vectơ đó, vectơ $(1, 1)/\sqrt{2}$ đi tới $(3, 3)/\sqrt{2}$: nó vẫn nằm trên đường thẳng của nó và dài gấp ba. Vectơ $(1, -1)/\sqrt{2}$ đi tới chính nó. Hai phương này là trục dài và trục ngắn của elip.
+như phép biến đổi của tấm cao su. @fig:eig-sheet vẽ trên tấm cao su một đường tròn bán kính 1 và ảnh của đường tròn đó, một elip. Vectơ $(1, 0)$ biến thành cột thứ nhất, $(2, 1)$, nên bị quay một góc $27^\circ$. Vectơ $(0, 1)$ biến thành $(1, 2)$ và bị quay theo chiều ngược lại. Ở giữa hai vectơ đó, vectơ $(1, 1)/\sqrt{2}$ biến thành $(3, 3)/\sqrt{2}$: nó dài gấp ba mà không đổi phương. Vectơ $(1, -1)/\sqrt{2}$ thì giữ nguyên. Hai phương này là trục dài và trục ngắn của elip.
 
 ::: figure fig:eig-sheet {fig=f3-11-sheet width=1 interactive=special-directions}
 Phép biến đổi $\mathsf{A}$ của @eq:eig-sheet trên một tấm cao su. (a) Một đường tròn đơn vị với tám vectơ trên đó. (b) Ảnh của cùng các vectơ đó, với các vectơ ban đầu vẽ mờ: đường tròn trở thành một elip. Sáu trong tám vectơ bị quay. Hai vectơ trên các đường $y = x$ và $y = -x$ (màu nhấn) vẫn nằm trên đường của chúng, bị kéo giãn 3 lần và 1 lần.
@@ -26,21 +26,21 @@ Những vectơ nào bị quay. (a) Góc mà $\mathsf{A}$ của @eq:eig-sheet qua
 
 ## Trị riêng và vectơ riêng
 
-Một vectơ $\mathbf{v}$ khác không mà ma trận $\mathsf{A}$ đưa dọc theo chính đường thẳng của nó là một [vectơ riêng]{.idx} của $\mathsf{A}$ (math3:A1, Chương 8):
+Một vectơ $\mathbf{v}$ khác không mà ma trận $\mathsf{A}$ không làm đổi phương là một [vectơ riêng]{.idx} của $\mathsf{A}$ (math3:A1, Chương 8):
 $$ \mathsf{A}\mathbf{v} = \lambda\mathbf{v} . $$ {#eq:eig-definition}
 Số $\lambda$ là [trị riêng]{.idx} của nó. "Eigen" trong tiếng Đức nghĩa là "riêng": vectơ giữ phương riêng của nó. Với tấm cao su, $(1, 1)$ có trị riêng 3 và $(1, -1)$ có trị riêng 1.
 
-Từ @eq:eig-definition suy ra ba điều. Mọi bội $c\mathbf{v}$ là một vectơ riêng với cùng $\lambda$, nên một vectơ riêng cho một phương, không cho một độ dài; ta thường chuẩn hóa nó về độ dài 1. Một $\lambda$ âm lật vectơ sang phía bên kia của gốc tọa độ, vẫn trên đường thẳng của nó. Và $\lambda = 0$ cũng được phép: khi đó $\mathsf{A}\mathbf{v} = \mathbf{0}$, và phép biến đổi ép dẹt phương đó.
+Từ @eq:eig-definition suy ra ba điều. Mọi bội $c\mathbf{v}$, với $c$ khác không, cũng là vectơ riêng với cùng $\lambda$. Vậy vectơ riêng cho biết một phương chứ không cho biết một độ dài, và ta thường chuẩn hóa nó về độ dài 1. Nếu $\lambda$ âm, vectơ bị lật sang phía bên kia gốc tọa độ, vẫn trên đường thẳng cũ. Và $\lambda$ có thể bằng không: khi đó $\mathsf{A}\mathbf{v} = \mathbf{0}$, và phép biến đổi ép dẹt phương đó.
 
 ## Phương trình đặc trưng
 
-Chuyển $\lambda\mathbf{v}$ sang vế trái của @eq:eig-definition, và viết nó thành $\lambda\mathsf{I}\mathbf{v}$:
+Với tấm cao su, bạn nhìn hình là thấy các phương đặc biệt. Với các ma trận khác, bạn cần một cách tính. Chuyển $\lambda\mathbf{v}$ sang vế trái của @eq:eig-definition, và viết nó thành $\lambda\mathsf{I}\mathbf{v}$:
 $$ (\mathsf{A} - \lambda\mathsf{I})\,\mathbf{v} = \mathbf{0} . $$
-Đây là một hệ tuyến tính có vế phải bằng không. Nó luôn có nghiệm $\mathbf{v} = \mathbf{0}$. Nó có thêm một nghiệm khác không chỉ khi hệ không có nghiệm duy nhất, và theo Chương 10 điều đó xảy ra khi định thức bằng không:
+Đây là một hệ tuyến tính có vế phải bằng không. Nó luôn có nghiệm $\mathbf{v} = \mathbf{0}$, nhưng nghiệm này không giúp gì. Ta cần một nghiệm thứ hai, và theo Chương 10, hệ chỉ có nhiều hơn một nghiệm khi định thức bằng không:
 $$ \det(\mathsf{A} - \lambda\mathsf{I}) = 0 . $$ {#eq:eig-characteristic}
-Đây là [phương trình đặc trưng]{.idx} của $\mathsf{A}$. Với một ma trận $n$ nhân $n$, nó là một phương trình đa thức bậc $n$ theo $\lambda$, nên ma trận có $n$ trị riêng, trong đó một số có thể bằng nhau hoặc là số phức.
+Đây là [phương trình đặc trưng]{.idx} của $\mathsf{A}$. Với một ma trận $n$ nhân $n$, nó là một phương trình đa thức bậc $n$ theo $\lambda$. Vậy ma trận có $n$ trị riêng, tuy một số có thể trùng nhau hoặc là số phức.
 
-Với một ma trận 2 nhân 2, @eq:mtx-det2 cho
+Với một ma trận 2 × 2, @eq:mtx-det2 cho
 $$ \det\begin{pmatrix} a - \lambda & b \\ c & d - \lambda \end{pmatrix} = \lambda^2 - (a + d)\,\lambda + (ad - bc) = 0 . $$ {#eq:eig-char2}
 Tổng $a + d$ của các phần tử trên đường chéo là [vết]{.idx} của ma trận, $\operatorname{tr}\mathsf{A}$. Vậy phương trình là $\lambda^2 - (\operatorname{tr}\mathsf{A})\,\lambda + \det\mathsf{A} = 0$. Tổng hai nghiệm của nó bằng vết, và tích của chúng bằng định thức. @sec:eig-checks dùng điều này làm một phép kiểm tra cho các ma trận có kích thước bất kì.
 
@@ -60,17 +60,17 @@ Tìm các trị riêng và vectơ riêng của $\mathsf{A}$ trong @eq:eig-sheet.
 
 ## Một phép biến đổi không có phương đặc biệt
 
-Một phép quay không có phương nào vẫn nằm trên đường thẳng của nó, trừ khi nó quay $0^\circ$ hoặc $180^\circ$. Phép quay $\mathsf{R}(\theta)$ của @eq:mtx-rotation có vết $2\cos\theta$ và định thức 1, nên @eq:eig-char2 cho
+Quay cả tấm cao su một góc $30^\circ$ mà không kéo giãn. Mọi mũi tên đều quay theo, không mũi tên nào ở lại trên đường thẳng cũ. Phương trình cũng phải cho thấy điều này. Phép quay $\mathsf{R}(\theta)$ của @eq:mtx-rotation có vết $2\cos\theta$ và định thức 1, nên @eq:eig-char2 cho
 $$ \lambda^2 - 2\lambda\cos\theta + 1 = 0 , \qquad \lambda = \cos\theta \pm i\sin\theta = \mathrm{e}^{\pm i\theta} . $$ {#eq:eig-rotation}
-Với $\theta = 30^\circ$ các nghiệm là số phức, và không có vectơ thực nào là vectơ riêng. @fig:eig-char-poly vẽ hai đa thức đặc trưng. Parabol của tấm cao su cắt không tại 1 và 3. Parabol của phép quay luôn nằm trên không. Các nghiệm phức $\mathrm{e}^{\pm i\theta}$ của nó là phép quay viết dưới dạng một phép nhân các số phức, như trong Chương 1.
+Với $\theta = 30^\circ$ các nghiệm là số phức, và không có vectơ thực nào là vectơ riêng. Chỉ với $0^\circ$ và $180^\circ$ mới lại có nghiệm thực. @fig:eig-char-poly vẽ hai đa thức đặc trưng. Parabol của tấm cao su cắt trục hoành tại 1 và 3. Parabol của phép quay luôn nằm phía trên trục hoành. Các nghiệm phức $\mathrm{e}^{\pm i\theta}$ của nó là phép quay viết dưới dạng một phép nhân các số phức, như trong Chương 1.
 
 ::: figure fig:eig-char-poly {fig=f3-11-char-poly width=0.8}
-Đa thức đặc trưng $p(\lambda) = \det(\mathsf{A} - \lambda\mathsf{I})$ của hai phép biến đổi. Tấm cao su của @eq:eig-sheet (màu nhấn) cho $\lambda^2 - 4\lambda + 3$, cắt không tại các trị riêng 1 và 3 (các chấm). Phép quay $30^\circ$ cho $\lambda^2 - 1{,}732\,\lambda + 1$ (nét đứt), có giá trị nhỏ nhất 0,25 tại $\lambda = 0{,}866$ và không bao giờ chạm không: không có trị riêng thực.
+Đa thức đặc trưng $p(\lambda) = \det(\mathsf{A} - \lambda\mathsf{I})$ của hai phép biến đổi. Tấm cao su của @eq:eig-sheet (màu nhấn) cho $\lambda^2 - 4\lambda + 3$, bằng không tại các trị riêng 1 và 3 (các chấm). Phép quay $30^\circ$ cho $\lambda^2 - 1{,}732\,\lambda + 1$ (nét đứt), có giá trị nhỏ nhất 0,25 tại $\lambda = 0{,}866$ và không bao giờ bằng không: không có trị riêng thực.
 :::
 
 ## Các ma trận lớn hơn
 
-Với một ma trận 3 nhân 3, @eq:eig-characteristic là một phương trình bậc ba. Bạn có thể tìm các nghiệm của nó bằng tay khi ma trận có nhiều số không, như trong @exr:eig-three-masses. Với các ma trận lớn hơn, các chương trình hoàn toàn không giải đa thức. Chúng quay ma trận từng bước cho đến khi nó thành ma trận đường chéo, rồi đọc các trị riêng trên đường chéo. Chương trình `sims/M2/chain` của M2 làm việc này bằng các phép quay Jacobi, và gói `examples/F3/towermodes` làm việc đó cho các tòa tháp của @sec:eig-tower. Trong Python, `numpy.linalg.eigh` làm điều tương tự cho một ma trận đối xứng.
+Với một ma trận 3 × 3, @eq:eig-characteristic là một phương trình bậc ba. Bạn có thể tìm các nghiệm của nó bằng tay khi ma trận có nhiều số không, như trong @exr:eig-three-masses. Với các ma trận lớn hơn, chương trình máy tính không hề giải đa thức. Nó quay một ma trận đối xứng từng bước cho đến khi thành ma trận đường chéo, rồi đọc các trị riêng trên đường chéo. Chương trình `sims/M2/chain` của M2 làm việc này bằng các phép quay Jacobi, và gói `examples/F3/towermodes` làm việc đó cho các tòa tháp của @sec:eig-tower. Trong Python, `numpy.linalg.eigh` làm điều tương tự cho một ma trận đối xứng.
 
 ::: check chk:eig-directions
 1. $(2, 1)$ có phải là một vectơ riêng của $\begin{pmatrix} 4 & -2 \\ 1 & 1 \end{pmatrix}$ không? Nếu phải, hãy tìm trị riêng của nó.

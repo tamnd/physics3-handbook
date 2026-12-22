@@ -79,3 +79,65 @@ A mirror acts like a surface between two materials with $n_2 = -n_1$, because th
 ::: exercise exr:lns-dentist {level=2 kind=computation}
 A dentist holds a small concave mirror \qty{1.5}{cm} from a tooth and wants an upright image twice as large. (a) Find the image distance. (b) Find the focal length and the radius of the mirror. (c) The mirror moves to \qty{2.5}{cm} from the tooth. What does the dentist see?
 :::
+
+## Ray matrices
+
+::: exercise exr:lns-gap-lens {level=1 kind=computation}
+A ray parallel to the axis at $h = \qty{4.0}{mm}$ meets a thin lens with $f = \qty{80}{mm}$ and then crosses a gap of \qty{50}{mm}. (a) Write the matrix of the lens and the gap together, in the right order. (b) Find the height and the angle of the ray at the end of the gap. (c) How much farther does the ray go before it meets the axis?
+:::
+
+::: exercise exr:lns-order {level=1 kind=derivation}
+(a) Multiply $\mathsf{T}(d)\,\mathsf{L}(f)$ and $\mathsf{L}(f)\,\mathsf{T}(d)$ for $f = \qty{100}{mm}$ and $d = \qty{50}{mm}$, and show that the two products differ. (b) Describe in words the light path that each product stands for.
+:::
+
+::: exercise exr:lns-telephoto {level=2 kind=computation}
+A telephoto lens has a converging lens with $f_1 = \qty{50}{mm}$ and, \qty{30}{mm} behind it, a diverging lens with $f_2 = -\qty{25}{mm}$ (@fig:lns-exr-telephoto). (a) Find the effective focal length. (b) Find where parallel light comes to a focus behind the second lens. (c) Find the second principal plane $H'$. (d) How long is the lens from its front to the focus, compared with its focal length?
+
+::: figure fig:lns-exr-telephoto {fig=e3-03-exr-telephoto width=0.85}
+A telephoto pair: a converging lens $L_1$ with $f_1 = \qty{50}{mm}$ and a diverging lens $L_2$ with $f_2 = -\qty{25}{mm}$, \qty{30}{mm} apart. A ray parallel to the axis bends towards the axis at $L_1$ and away from it at $L_2$, and meets the axis at $F'$.
+:::
+:::
+
+::: exercise exr:lns-det-one {level=2 kind=derivation}
+(a) Show that the matrix $\mathsf{S}$ of @eq:lns-surface-matrix has the determinant $n_1/n_2$. (b) A thick lens in air is a surface from air into glass, a gap in the glass and a surface from glass into air. Show that its matrix has the determinant 1. (c) For a matrix from an object to its image, $M_{12} = 0$. Show that then $M_{22} = 1/M_{11}$, and say what $M_{22}$ does to the angle of a ray.
+:::
+
+::: exercise exr:lns-ball-matrix {level=3 kind=derivation}
+A glass ball has the radius $R$ and the index $n$, in air. (a) Write its matrix from the front vertex to the back vertex. It is the product of a surface, a gap of $2R$ and a second surface. (b) Show that its effective focal length is $nR/\big(2(n - 1)\big)$, as in @ex:lns-ball. (c) Show that both principal planes pass through the centre of the ball.
+:::
+
+## Aberrations
+
+::: exercise exr:lns-lsa-scale {level=1 kind=computation}
+A ray at $h = \qty{1.0}{mm}$ through the ball of @ex:lns-ball-aberration crosses the axis \qty{0.080}{mm} short of the paraxial focus. (a) Use the $h^2$ law to predict the shift for rays at \qty{2.0}{mm} and \qty{4.0}{mm}. (b) An exact trace gives \qty{0.324}{mm} and \qty{1.415}{mm}. Find the error of the $h^2$ law in per cent at each height.
+:::
+
+::: exercise exr:lns-water-drop {level=2 kind=context}
+A drop of water on a leaf is nearly a ball, \qty{4.0}{mm} across, with $n = 1.333$ (@fig:lns-exr-drop). (a) Find its paraxial focus, measured from its centre. (b) Use @eq:lns-ball-exact to find where a ray of sunlight at $h = \qty{1.5}{mm}$ crosses the axis. (c) Gardeners say that drops of water burn leaves in the sun. Use your answers to judge whether the focus of a drop lies on the leaf.
+
+::: figure fig:lns-exr-drop {fig=e3-03-exr-drop width=0.6}
+A drop of water \qty{4.0}{mm} across, drawn as a ball with its centre $C$, with sunlight from the left. The paraxial rays focus at $F$, and a ray at $h = \qty{1.5}{mm}$ crosses the axis closer to the drop.
+:::
+:::
+
+::: exercise exr:lns-achromat-design {level=2 kind=computation}
+Design a cemented achromat with $f = \qty{200}{mm}$ from N-BK7, with $n_\mathrm{d} = 1.5168$ and $V_\mathrm{d} = 64.17$, and N-F2, with $n_\mathrm{d} = 1.62005$ and $V_\mathrm{d} = 36.43$ (@fig:lns-exr-achromat). (a) Find the powers $P_1$ and $P_2$ of the two lenses. (b) The crown lens has two faces of equal radius. Find the radius. (c) The flint lens fits the back face of the crown lens. Find the radius of its second face.
+
+::: figure fig:lns-exr-achromat {fig=e3-03-exr-achromat width=0.6}
+A cemented achromat. An equiconvex lens of crown glass, with the radius $R$ on both faces, is cemented to a lens of flint glass. The cemented face has the radius $-R$, and the last face has the radius $R_2$.
+:::
+:::
+
+::: exercise exr:lns-stop-down {level=2 kind=context}
+A camera lens has $f = \qty{50}{mm}$ and an aperture of \qty{25}{mm} across. The photographer closes the stop to an aperture of \qty{12.5}{mm}. (a) By what factor does the blur from spherical aberration fall? (b) By what factor does the light that reaches the sensor fall, and how must the time of the exposure change? (c) Does the chromatic aberration of the lens change? Explain with @eq:lns-chromatic.
+:::
+
+## Lab
+
+::: exercise exr:lns-lab-intercepts {level=2 kind=data}
+Use the fit of the lab of @sec:lns-torch-lab, with the slope $-0.989$ and the intercept $9.78\ \mathrm{m}^{-1}$. (a) Find where the line cuts the horizontal axis, and the focal length from that point. (b) Explain why the two intercepts give different values, and which value of $f$ the lab reports. (c) The arrow is \qty{10}{mm} tall. Find the height of its image at $s_\mathrm{o} = \qty{150}{mm}$ and at $s_\mathrm{o} = \qty{700}{mm}$.
+:::
+
+::: exercise exr:lns-exif {level=1 kind=context}
+The EXIF data of a photo list a focal length of \qty{5.1}{mm}, a 35 mm equivalent of \qty{23}{mm} and the f-number 1.8. (a) Find the diagonal of the sensor. (b) The f-number is the focal length divided by the diameter of the aperture. Find the diameter of the aperture.
+:::

@@ -36,7 +36,7 @@ BASE = 0.712                 # the base of the convection zone in this model (vi
 assert np.ptp(X[R > BASE + 0.005]) < 1e-4 and X[R < BASE - 0.02].max() < X[-1] - 0.005
 
 CURVES = [("T / T_\\mathrm{c}", T / T[0], "series1", "solid", 0.16, "above right"),
-          ("\\rho / \\rho_\\mathrm{c}", RHO / RHO[0], "series2", "dashed", 0.13, "below left"),
+          ("\\rho / \\rho_\\mathrm{c}", RHO / RHO[0], "series2", "dashed", 0.32, "above right"),
           ("m / M_\\odot", M / M[-1], "series3", "dotted", 0.42, "below right"),
           ("L / L_\\odot", L / L[-1], "series4", "dash dot", 0.30, "above left")]
 
