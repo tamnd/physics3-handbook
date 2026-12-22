@@ -179,19 +179,19 @@ About 3 g of dry food each day, 16 % of its mass.
 :::
 
 ::: solution exr:bio-mouse-food
-At rest, $P = 3.475 \times 0.020^{3/4} = \qty{0.185}{W}$. The mean power is $3 \times 0.185 = \qty{0.554}{W}$. In a day this is $0.554 \times 86400 = \qty{47.9}{kJ}$, so the food is $47.9/15 = \qty{3.2}{g}$. That is 16 % of the 20 g of the mouse. The shrew of @ex:bio-shrew-elephant eats a much larger share, because it is smaller and its insects are wet. The answer is only as good as the factor 3 and the energy of the food.
+At rest, $P = 3.475 \times 0.020^{3/4} = \qty{0.185}{W}$. The mean power is three times this, \qty{0.554}{W}. In a day this is $0.554 \times 86400 = \qty{47.9}{kJ}$, so the food is $47.9/15 = \qty{3.2}{g}$. That is 16 % of the 20 g of the mouse. The shrew of @ex:bio-shrew-elephant eats a much larger share, because it is smaller and its insects are wet. The answer is only as good as the factor 3 and the energy of the food.
 :::
 
 ::: answer exr:bio-human-beats
-(a) $2.9 \times 10^{9}$. (b) 69 per minute. (c) 2.2 times the median. (d) About 37 years.
+(a) $2.95 \times 10^{9}$. (b) 69 per minute. (c) 2.2 times the median. (d) About 37 years.
 :::
 
 ::: solution exr:bio-human-beats
-(a) A year has $5.26 \times 10^{5}$ minutes. So $N_\mathrm{b} = 70 \times 80 \times 5.26 \times 10^{5} = 2.9 \times 10^{9}$.
+(a) A year has $5.26 \times 10^{5}$ minutes. So $N_\mathrm{b} = 70 \times 80 \times 5.26 \times 10^{5} = 2.95 \times 10^{9}$.
 
 (b) By @eq:bio-heart, $f = 217 \times 70^{-0.27} = \qty{68.9}{min^{-1}}$, close to the 70 of the person.
 
-(c) $2.9 \times 10^{9}/(1.35 \times 10^{9}) = 2.2$.
+(c) $2.95 \times 10^{9}/(1.35 \times 10^{9}) = 2.2$.
 
 (d) $1.35 \times 10^{9}/(70 \times 5.26 \times 10^{5}) = 37$ years.
 :::

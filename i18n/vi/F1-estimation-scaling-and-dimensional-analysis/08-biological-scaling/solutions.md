@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/solutions.md
-source_hash: "b44b8f7e"
+source_hash: "f3727ed5"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -183,19 +183,19 @@ Khoảng 3 g thức ăn khô mỗi ngày, tức 16 % khối lượng của nó.
 :::
 
 ::: solution exr:bio-mouse-food
-Lúc nghỉ, $P = 3.475 \times 0.020^{3/4} = \qty{0.185}{W}$. Công suất trung bình là $3 \times 0.185 = \qty{0.554}{W}$. Trong một ngày, đó là $0.554 \times 86400 = \qty{47.9}{kJ}$, nên lượng thức ăn là $47.9/15 = \qty{3.2}{g}$. Tức là 16 % trong 20 g của con chuột. Chuột chù ở @ex:bio-shrew-elephant ăn một tỉ phần lớn hơn nhiều, vì nó nhỏ hơn và côn trùng của nó thì ướt. Kết quả chỉ tốt đến mức hệ số 3 và năng lượng của thức ăn cho phép.
+Lúc nghỉ, $P = 3.475 \times 0.020^{3/4} = \qty{0.185}{W}$. Công suất trung bình gấp ba lần thế, tức \qty{0.554}{W}. Trong một ngày, đó là $0.554 \times 86400 = \qty{47.9}{kJ}$, nên lượng thức ăn là $47.9/15 = \qty{3.2}{g}$. Tức là 16 % trong 20 g của con chuột. Chuột chù ở @ex:bio-shrew-elephant ăn một tỉ phần lớn hơn nhiều, vì nó nhỏ hơn và côn trùng của nó thì ướt. Kết quả chỉ tốt đến mức hệ số 3 và năng lượng của thức ăn cho phép.
 :::
 
 ::: answer exr:bio-human-beats
-(a) $2.9 \times 10^{9}$. (b) 69 lần mỗi phút. (c) Gấp 2,2 lần trung vị. (d) Khoảng 37 năm.
+(a) $2.95 \times 10^{9}$. (b) 69 lần mỗi phút. (c) Gấp 2,2 lần trung vị. (d) Khoảng 37 năm.
 :::
 
 ::: solution exr:bio-human-beats
-(a) Một năm có $5.26 \times 10^{5}$ phút. Vậy $N_\mathrm{b} = 70 \times 80 \times 5.26 \times 10^{5} = 2.9 \times 10^{9}$.
+(a) Một năm có $5.26 \times 10^{5}$ phút. Vậy $N_\mathrm{b} = 70 \times 80 \times 5.26 \times 10^{5} = 2.95 \times 10^{9}$.
 
 (b) Theo @eq:bio-heart, $f = 217 \times 70^{-0.27} = \qty{68.9}{min^{-1}}$, gần với 70 của người ấy.
 
-(c) $2.9 \times 10^{9}/(1.35 \times 10^{9}) = 2.2$.
+(c) $2.95 \times 10^{9}/(1.35 \times 10^{9}) = 2.2$.
 
 (d) $1.35 \times 10^{9}/(70 \times 5.26 \times 10^{5}) = 37$ năm.
 :::
