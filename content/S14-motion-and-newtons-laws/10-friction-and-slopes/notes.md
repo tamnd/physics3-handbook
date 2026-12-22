@@ -33,4 +33,4 @@ Friction is not always a nuisance. Shoes, tyres and the brakes of a bicycle need
 
 ## Where it goes
 
-Chapter 11 treats a second force against the sliding of a body, the drag of the air, which grows with the speed. Chapter 13 joins a block on a slope to a hanging mass by a rope over a pulley, with and without friction. Volume S15 writes the parts of the weight with the angle of the slope, by sine and cosine. It also turns the ramp into the idea of work. Volume M1 treats friction and slopes in its Chapter 4, with vectors and angles. Its Chapter 8 returns to the wheel that rolls without slipping.
+Chapter 11 treats a second force against the motion of a body, the drag of the air, which grows with the speed. Chapter 13 joins a block on a slope to a hanging mass by a rope over a pulley, with and without friction. Volume S15 writes the parts of the weight with the angle of the slope, by sine and cosine. It also turns the ramp into the idea of work. Volume M1 treats friction and slopes in its Chapter 4, with vectors and angles. Its Chapter 8 returns to the wheel that rolls without slipping.

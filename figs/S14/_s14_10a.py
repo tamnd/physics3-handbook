@@ -13,7 +13,7 @@ L = 1.0 m, h = 0.60 m and d = 0.80 m (Pythagoras). F_g = 19.62 N, F_par = F_g h 
 the least mu_s that holds the book is 11.772 / 15.696 = 0.75 = h / d.
 SLIP (fig:frc-slip): the same book (2.0 kg) on a board of L = 1.0 m with mu_s = 0.5, the top raised slowly. The needed
 friction F_g h / L meets the limit mu_s F_g d / L at h = 0.4472 m, d = 0.8944 m, h / d = 0.5.
-TILTS (fig:frc-slope-tilts): h / L = 0.2, 0.6 and 0.9, d / L = 0.9798, 0.8 and 0.4359.
+TILTS (fig:frc-slope-tilts): h / L = 0.35, 0.6 and 0.9, d / L = 0.9367, 0.8 and 0.4359.
 OPENING (fig:frc-opening, fig:frc-predict): a book with mu_s = 0.5 on a board of L = 1.0 at h / d = 0.25 and 0.40 (at
 rest) and 0.75 (it slides); the predict board at h / d = 0.30.
 PARCEL (ex:frc-slide-down, fig:frc-slide-down): a parcel of 4.0 kg on a ramp L = 2.5 m, h = 1.5 m, d = 2.0 m,
@@ -77,7 +77,7 @@ def limit(h, mu=SLIP_MUS, fg=BOOK_FG, L=BOOK_L):
 assert abs(needed(SLIP_H) - limit(SLIP_H)) < 1e-12
 
 # TILTS
-TILTS = (0.2, 0.6, 0.9)
+TILTS = (0.35, 0.6, 0.9)
 TILT_D = tuple(math.sqrt(1 - t * t) for t in TILTS)
 
 # OPENING: the tilts as h / d, and the height of a board of length 1 at each

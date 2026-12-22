@@ -189,6 +189,8 @@ assert [f(x, 3) for x in PH_R2] == ["0.500", "0.513", "0.487", "0.522", "0.506"]
 assert (f(sum(round(x, 3) for x in PH_R2), 3), f(PH_MEAN2, 3), f(PH_HALF2, 4)) == ("2.528", "0.505", "0.0176")
 assert f(2.671 / 5, 3) == "0.534" and f(2.528 / 5, 3) == "0.506" and f((0.551 - 0.515) / 2, 3) == "0.018"
 assert f((0.522 - 0.487) / 2, 4) == "0.0175" and 0.35 + 0.02 < 0.40 < 0.51 - 0.02
+# a tape reading of d would fail the check of step 4: the wrong h with the true d gives 0.807 m, not 0.800 m
+assert f(math.hypot(PH_H[0], PH_D2[0]), 3) == "0.807"
 
 # ------------------------------------------------------------------------------------------------ check yourself
 # chk:frc-ready, chk:frc-friction, chk:frc-slope-parts, chk:frc-on-a-slope, chk:frc-roads, chk:frc-tilt-lab
