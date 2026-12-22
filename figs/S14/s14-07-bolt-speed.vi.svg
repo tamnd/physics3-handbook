@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="157.21pt" viewBox="0 0 322.51 157.21">
 <!-- figure s14-07-bolt-speed from figs/S14/s14-07-bolt-speed.py, function bolt_speed; fig:snd-bolt-speed -->
-<metadata id="m3-figure">{"name": "s14-07-bolt-speed", "source": "figs/S14/s14-07-bolt-speed.py", "function": "bolt_speed", "labels": ["fig:snd-bolt-speed"], "sha256": "9705a2d4ef52bcd71c64d77c143a8d1a469c8d515ad1b57880b43b91b3217b14", "sidecar": "0d2a01852f2c3184f9a78718f73a31555d25ce052b0bd53416a5de241c343430", "alt": "A graph of the speed v in metres per second, from 0 to 14, against the time t from the gun in seconds, from 0 to 6. Six dots with error bars: near 5.8 at about 1 s, 10.0 at about 2.4 s, then 11.1, 11.6, 12.1 and 12.2, rising more and more slowly. A straight line starts at zero speed at 0.15 s and rises through the first dot to 11.5 at 1.88 s, marked constant a. A dashed vertical line at 1.88 s is marked 10 m. The second dot lies well below the top of the line."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-bolt-speed", "source": "figs/S14/s14-07-bolt-speed.py", "function": "bolt_speed", "labels": ["fig:snd-bolt-speed"], "sha256": "978f6b508bbb5d4a924338f795bf0224292a89d681e92a03436fca9fef8f53e1", "sidecar": "0d2a01852f2c3184f9a78718f73a31555d25ce052b0bd53416a5de241c343430", "alt": "A graph of the speed v in metres per second, from 0 to 14, against the time t from the gun in seconds, from 0 to 6. Six dots with error bars: near 5.8 at about 1 s, 10.0 at about 2.4 s, then 11.1, 11.6, 12.1 and 12.2, rising more and more slowly. A straight line starts at zero speed at 0.15 s and rises through the first dot to 11.5 at 1.88 s, marked constant a. A dashed vertical line at 1.88 s is marked 10 m. The second dot lies well below the top of the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -235,18 +235,18 @@
 <use xlink:href="#glyph-2-1" x="117.028" y="137.113"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-4" x="15.016" y="57.425"/>
+<use xlink:href="#glyph-2-4" x="37.947" y="29.446"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-5" x="21.323" y="57.425"/>
-<use xlink:href="#glyph-2-6" x="25.891" y="57.425"/>
-<use xlink:href="#glyph-2-7" x="30.691" y="57.425"/>
-<use xlink:href="#glyph-2-8" x="35.187" y="57.425"/>
-<use xlink:href="#glyph-2-9" x="40.023" y="57.425"/>
+<use xlink:href="#glyph-2-5" x="44.254" y="29.446"/>
+<use xlink:href="#glyph-2-6" x="48.822" y="29.446"/>
+<use xlink:href="#glyph-2-7" x="53.622" y="29.446"/>
+<use xlink:href="#glyph-2-8" x="58.118" y="29.446"/>
+<use xlink:href="#glyph-2-9" x="62.954" y="29.446"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-10" x="46.714" y="57.425"/>
-<use xlink:href="#glyph-2-11" x="51.228" y="57.425"/>
-<use xlink:href="#glyph-2-12" x="55.725" y="57.425"/>
+<use xlink:href="#glyph-2-10" x="69.645" y="29.446"/>
+<use xlink:href="#glyph-2-11" x="74.159" y="29.446"/>
+<use xlink:href="#glyph-2-12" x="78.656" y="29.446"/>
 </g>
 </svg>

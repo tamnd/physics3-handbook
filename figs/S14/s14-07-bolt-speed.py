@@ -31,4 +31,4 @@ def bolt_speed(c):
     c.text(f(T10, 1.0), "10 m", pos="right", gap=3)
     f.curve(lambda t: BOLT_A * (t - BOLT_REACT), BOLT_REACT, T10, color="accent", width=style.CURVE)
     f.errorbars(BOLT_MID[:N], BOLT_V[:N], yerr=BOLT_EV[:N], r=1.8)
-    c.text(f(1.05, 9.5), "constant a", pos="left", gap=4, color="accent")
+    c.text(f(1.55, 12.5), "constant a", pos="left", gap=4, color="accent")
