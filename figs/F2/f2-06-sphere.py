@@ -42,8 +42,10 @@ def sphere(a, b):
     a.circle((0, 0), R, color="ink", width=style.CURVE, fill=tint("muted", 0.85))
     a.arrow((-R, 0), (R, 0), both=True, color="ink", width=style.VECTOR)
     a.label((0, 0), "D", pos="above", gap=3)
-    a.arrow((0, R), (0, R + W), both=True, color="ink", width=style.CTRL)
-    a.label((0, R + W / 2), r"\delta/2", pos="right", gap=3)
+    c45 = math.sqrt(0.5)
+    a.arrow((R * c45, R * c45), ((R + W) * c45, (R + W) * c45), both=True, color="ink", width=style.CTRL)
+    a.segment(((R + W) * c45, (R + W) * c45), (1.0, 1.0), color="ink", width=style.CTRL)
+    a.label((1.0, 1.0), r"\delta/2", pos="above right", gap=1)   # outside the shell, on a leader
     ph.dimension(a, (-R - W, 0), (R + W, 0), r"D + \delta", offset=-(R + W + 0.25))
     a.label((0, -R - W - 0.75), r"\pi D^2 \times \delta/2 = (3\delta/D)\,V", pos="below", gap=0)
     a.caption = "the ball and a shell"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.46pt" height="183.93pt" viewBox="0 0 369.46 183.93">
 <!-- figure f2-06-pendulum-g from figs/F2/f2-06-pendulum-g.py, function pendulum_g; fig:prp-pendulum-g -->
-<metadata id="m3-figure">{"name": "f2-06-pendulum-g", "source": "figs/F2/f2-06-pendulum-g.py", "function": "pendulum_g", "labels": ["fig:prp-pendulum-g"], "sha256": "5db14ce1d97892205099b16b09f175b076acb228698760722fced980e4e4812e", "alt": "Two panels. (a) Three horizontal bars on an axis of u in metres per second squared from 0 to 0.03: length, 0.0245; period, 0.0219; and below them, longer and shaded differently, u_c(g), 0.0329. (b) A right triangle with a horizontal leg labelled 0.0245 and a vertical leg labelled 0.0219, and a square on each side. The square below the horizontal leg is labelled length, 55.7 percent; the square beside the vertical leg is labelled period, 44.3 percent; the square on the hypotenuse is labelled u_c(g) = 0.0329, 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-pendulum-g", "source": "figs/F2/f2-06-pendulum-g.py", "function": "pendulum_g", "labels": ["fig:prp-pendulum-g"], "sha256": "80701c789b02d520a5116d83e22be042dc6042407bf22a5fa5f0e52cdaab3531", "alt": "Two panels. (a) Three horizontal bars on an axis of u in metres per second squared from 0 to 0.03: length, 0.0245; period, 0.0219; and below them, longer and shaded differently, u_c(g), 0.0329. (b) A right triangle with a horizontal leg labelled 0.0245 and a vertical leg labelled 0.0219, and a square on each side. The square below the horizontal leg is labelled length, 55.7 percent; the square beside the vertical leg is labelled period, 44.3 percent; the square on the hypotenuse is labelled u_c(g) = 0.0329, 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -299,20 +299,20 @@
 <path fill="none" stroke-width="1.196" stroke="#a1381b" stroke-miterlimit="10" d="M 268.33 -105.54 L 324.09 -55.79 " transform="matrix(0.999, 0, 0, -0.999, -6.606, 2.333)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 318.62 -105.54 L 318.62 -100.04 L 324.09 -100.04 " transform="matrix(0.999, 0, 0, -0.999, -6.606, 2.333)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="277.793" y="103.915"/>
-<use xlink:href="#glyph-1-5" x="281.956" y="103.915"/>
-<use xlink:href="#glyph-1-4" x="283.926" y="103.915"/>
-<use xlink:href="#glyph-1-6" x="288.089" y="103.915"/>
-<use xlink:href="#glyph-1-7" x="292.252" y="103.915"/>
-<use xlink:href="#glyph-1-8" x="296.416" y="103.915"/>
+<use xlink:href="#glyph-1-4" x="277.793" y="116.858"/>
+<use xlink:href="#glyph-1-5" x="281.956" y="116.858"/>
+<use xlink:href="#glyph-1-4" x="283.926" y="116.858"/>
+<use xlink:href="#glyph-1-6" x="288.089" y="116.858"/>
+<use xlink:href="#glyph-1-7" x="292.252" y="116.858"/>
+<use xlink:href="#glyph-1-8" x="296.416" y="116.858"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="289.561" y="85.539"/>
-<use xlink:href="#glyph-1-5" x="293.724" y="85.539"/>
-<use xlink:href="#glyph-1-4" x="295.694" y="85.539"/>
-<use xlink:href="#glyph-1-6" x="299.857" y="85.539"/>
-<use xlink:href="#glyph-1-9" x="304.02" y="85.539"/>
-<use xlink:href="#glyph-1-10" x="308.184" y="85.539"/>
+<use xlink:href="#glyph-1-4" x="289.561" y="95.475"/>
+<use xlink:href="#glyph-1-5" x="293.724" y="95.475"/>
+<use xlink:href="#glyph-1-4" x="295.694" y="95.475"/>
+<use xlink:href="#glyph-1-6" x="299.857" y="95.475"/>
+<use xlink:href="#glyph-1-9" x="304.02" y="95.475"/>
+<use xlink:href="#glyph-1-10" x="308.184" y="95.475"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-2" x="277.515" y="131.937"/>

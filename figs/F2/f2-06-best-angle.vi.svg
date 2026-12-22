@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="267.05pt" height="171.66pt" viewBox="0 0 267.05 171.66">
 <!-- figure f2-06-best-angle from figs/F2/f2-06-best-angle.py, function best_angle; fig:prp-best-angle -->
-<metadata id="m3-figure">{"name": "f2-06-best-angle", "source": "figs/F2/f2-06-best-angle.py", "function": "best_angle", "labels": ["fig:prp-best-angle"], "sha256": "fd62601ef461c0f201c448f3afa56ea86d172293e72cc7904b6937cb1dcd8f75", "sidecar": "ff1bbb9e7c2ef2a419b5c93c734fe0ad9f7e827469b523e4358ce2bc3a3beeb1", "alt": "A graph of the relative uncertainty u_r in percent, from 0 to 6, against the angle theta from 0 to 90 degrees. A U-shaped curve labelled 2u(theta)/sin 2theta comes down from 6 near 8 degrees to its lowest point, 1.75, at 45 degrees, and rises again to 6 near 82 degrees. A thick curve labelled u_r(H) lies on the U, just above it. A level line at 0.1 is labelled u_r(d). A shaded rectangle runs from 30 to 60 degrees up to 2.02, where its top corners touch the U. A dot on the curve at 40 degrees is labelled tree, 1.78 percent, with a dashed line down to the axis."}</metadata>
+<metadata id="m3-figure">{"name": "f2-06-best-angle", "source": "figs/F2/f2-06-best-angle.py", "function": "best_angle", "labels": ["fig:prp-best-angle"], "sha256": "6b1cde83e2b2448d839e421b2297973a783b41ef12f0dc3751dda4034f195420", "sidecar": "ff1bbb9e7c2ef2a419b5c93c734fe0ad9f7e827469b523e4358ce2bc3a3beeb1", "alt": "A graph of the relative uncertainty u_r in percent, from 0 to 6, against the angle theta from 0 to 90 degrees. A U-shaped curve labelled 2u(theta)/sin 2theta comes down from 6 near 8 degrees to its lowest point, 1.75, at 45 degrees, and rises again to 6 near 82 degrees. A thick curve labelled u_r(H) lies on the U, just above it. A level line at 0.1 is labelled u_r(d). A shaded rectangle runs from 30 to 60 degrees up to 2.02, where its top corners touch the U. A dot on the curve at 40 degrees is labelled tree, 1.78 percent, with a dashed line down to the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -191,13 +191,13 @@
 <use xlink:href="#glyph-1-2" x="35.237" y="10.127"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="163.413" y="113.379"/>
-<use xlink:href="#glyph-1-6" x="167.567" y="113.379"/>
-<use xlink:href="#glyph-1-7" x="169.533" y="113.379"/>
-<use xlink:href="#glyph-1-5" x="173.687" y="113.379"/>
+<use xlink:href="#glyph-1-5" x="162.537" y="120.477"/>
+<use xlink:href="#glyph-1-6" x="166.691" y="120.477"/>
+<use xlink:href="#glyph-1-7" x="168.657" y="120.477"/>
+<use xlink:href="#glyph-1-5" x="172.812" y="120.477"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="179.325" y="113.379"/>
+<use xlink:href="#glyph-1-4" x="178.449" y="120.477"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-1-5" x="48.619" y="66.405"/>
