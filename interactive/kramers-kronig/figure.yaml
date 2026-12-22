@@ -1,0 +1,67 @@
+# F4, chapter 2, fig:ctr-kk-lorentz. One absorption band, chi'' and chi', the values of chi' computed from chi'' only
+# by eq:ctr-kk-even, and the index n. The reader sets the centre, the width and the strength of the band, the omega_0,
+# gamma and omega_p of the model medium, in units of the centre of the still picture. At the start, omega_0 = 1,
+# gamma = 0.05 and omega_p = 0.6, the figure is the still picture figs/F4/f4-02-kk-lorentz.py: n = 1.215750 at 0.5 and
+# 0.938376 at 2. The same sum at omega = 0 gives the static value chi'(0) = omega_p^2/omega_0^2.
+inputs:
+  - key: c
+    label:
+      en: "Centre of the band, <var>ω</var><sub>0</sub>"
+      vi: "Tâm của dải, <var>ω</var><sub>0</sub>"
+    min: 0.6
+    max: 1.6
+    step: 0.01
+    start: 1
+  - key: w
+    label:
+      en: "Width of the band, <var>γ</var>"
+      vi: "Độ rộng của dải, <var>γ</var>"
+    min: 0.02
+    max: 0.4
+    step: 0.01
+    start: 0.05
+  - key: s
+    label:
+      en: "Strength of the band, <var>ω</var><sub>p</sub>"
+      vi: "Cường độ của dải, <var>ω</var><sub>p</sub>"
+    min: 0.1
+    max: 1
+    step: 0.01
+    start: 0.6
+readout:
+  - key: chi0
+    label: "<var>ω</var><sub>p</sub><sup>2</sup>/<var>ω</var><sub>0</sub><sup>2</sup>"
+    unit: ""
+    digits: 4
+  - key: kk0
+    label:
+      en: "<var>χ</var>′(0) from <var>χ</var>″"
+      vi: "<var>χ</var>′(0) từ <var>χ</var>″"
+    unit: ""
+    digits: 4
+  - key: na
+    label:
+      en: "<var>n</var>(0.5)"
+      vi: "<var>n</var>(0,5)"
+    unit: ""
+    digits: 4
+  - key: nb
+    label: "<var>n</var>(2)"
+    unit: ""
+    digits: 4
+say:
+  narrow:
+    en: "A narrow band: χ′ swings up close below it and down close above it, and the index swings with it, above 1 below the band and below 1 above it. The dots, computed from χ″ only, sit on χ′ wherever the band is, and at zero frequency the same sum gives {kk0}, the static value ωp²/ω0² = {chi0}."
+    vi: "Một dải hẹp: χ′ vọt lên ngay dưới dải và tụt xuống ngay trên dải, và chiết suất dao động theo, lớn hơn 1 dưới dải và nhỏ hơn 1 trên dải. Các chấm, tính chỉ từ χ″, nằm trên χ′ dù dải ở đâu, và tại tần số không cùng tổng đó cho {kk0}, giá trị tĩnh ωp²/ω0² = {chi0}."
+  broad:
+    en: "A broad band: the swing of χ′ spreads out with it and grows lower, and the index changes slowly across it. The dots, computed from χ″ only, still sit on χ′, and at zero frequency the same sum gives {kk0}, the static value ωp²/ω0² = {chi0}, which the width does not change."
+    vi: "Một dải rộng: dao động của χ′ trải rộng theo dải và thấp đi, và chiết suất đổi chậm qua dải. Các chấm, tính chỉ từ χ″, vẫn nằm trên χ′, và tại tần số không cùng tổng đó cho {kk0}, giá trị tĩnh ωp²/ω0² = {chi0}, không phụ thuộc độ rộng."
+# The still program: n(0.5) = 1.215750 and n(2) = 0.938376 for omega_p = 0.6 and gamma = 0.05; chi'(0) = 0.36. The sum
+# from chi'' agrees with chi' at the dots to 4e-11 of the peak of chi'' over the whole range of the sliders.
+checks:
+  - in: {c: 1, w: 0.05, s: 0.6}
+    out: {chi0: 0.36, kk0: 0.3600000000072382, na: 1.215749883103936, nb: 0.9383757155260197, say: narrow}
+  - in: {c: 0.6, w: 0.4, s: 1}
+    out: {chi0: 2.7777777777777777, kk0: 2.7777777778175454, na: 1.497207859354118, nb: 0.8792453339492295, say: broad}
+  - in: {c: 1.6, w: 0.02, s: 1}
+    out: {chi0: 0.39062499999999994, kk0: 0.39062500000330447, na: 1.1970256619125295, nb: 0.5557783479793579}

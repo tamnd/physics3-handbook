@@ -32,7 +32,7 @@ The radius and the metal play no part. The temperature has no maximum inside the
 :::
 
 ::: figure fig:ctr-mean-value {fig=f4-02-mean-value width=1 interactive=mean-value}
-The disc of @ex:ctr-disc-centre. (a) The heated arc from $0$ to $90^\circ$ (accent) and the isotherms of the steady temperature at 25, 30, 35, 40, 50 and \qty{60}{°C}, computed from the edge values (the isotherm of \qty{35}{°C} passes through the centre); the circle of radius \qty{5}{cm} is dashed. (b) The temperature against the angle on the edge (accent) and on the circle of radius \qty{5}{cm} (ink). Both have the mean \qty{35}{°C} (dashed), the temperature at the centre. In the moving figure, drag the heated arc and change its length: the centre follows the mean of the edge.
+The disc of @ex:ctr-disc-centre. (a) The heated arc from $0$ to $90^\circ$ (accent) and the isotherms of the steady temperature at 25, 30, 35, 40, 50 and \qty{60}{°C}, computed from the edge values (the isotherm of \qty{35}{°C} passes through the centre); the circle of radius \qty{5}{cm} is dashed. (b) The temperature against the angle on the edge (accent) and on the circle of radius \qty{5}{cm} (ink). Both have the mean \qty{35}{°C} (dashed), the temperature at the centre. In the moving figure, the sliders set where the heated arc starts and how long it is, and the centre stays at the mean of the edge.
 :::
 
 ## Derivatives and Liouville's theorem
