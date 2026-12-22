@@ -49,7 +49,7 @@ For $\sigma = \qty{1.0}{ms}$, $\tilde{f}(0) = \qty{2.506628}{ms}$. At $\omega = 
 :::
 
 ::: figure fig:ftr-gauss-path {fig=f4-03-gauss-path width=1}
-The transform of a Gaussian. (a) The plane of $z = t + i\sigma^2\omega$ for $\sigma^2\omega = 1$: the real axis from $-R$ to $R$ and the shifted line $\operatorname{Im}z = 1$ back (accent), joined by two short sides at $\operatorname{Re}z = \pm R$ (dashed), for $R = 3$. The function $e^{-z^2/2}$ has no pole, and the integral round the rectangle is zero. (b) The pulse $e^{-t^2/2\sigma^2}$ against $t/\sigma$ (ink) and its transform $\tilde{f}/(\sigma\sqrt{2\pi}) = e^{-\sigma^2\omega^2/2}$ against $\sigma\omega$ (accent): the same bell. Both fall to $e^{-1/2} = 0.607$ of the peak at $1$ (dots).
+The transform of a Gaussian. (a) The plane of $z = t + i\sigma^2\omega$ for $\sigma^2\omega = 1$: the real axis from $-R$ to $R$ and the shifted line $\operatorname{Im}z = 1$ back (accent), joined by two short sides at $\operatorname{Re}z = \pm R$ (dashed), for $R = 3$. The function $e^{-z^2/2}$ has no pole, and the integral round the rectangle is zero. (b) The pulse $e^{-t^2/2\sigma^2}$ against $t/\sigma$ (ink) and its transform $\tilde{f}/(\sigma\sqrt{2\pi}) = e^{-\sigma^2\omega^2/2}$ against $\sigma\omega$ (accent, dashed): the same bell, so the two curves lie on top of each other. Both fall to $e^{-1/2} = 0.607$ of the peak at $1$ (dots).
 :::
 
 The width of the transform is $1/\sigma$ where the width of the pulse is $\sigma$. A pulse of \qty{1}{ms} has a spectrum about \qty{1000}{rad/s} wide, a pulse of \qty{1}{\mu s} one about \qty{1e6}{rad/s} wide. The product of the two widths does not depend on $\sigma$; @sec:ftr-widths finds that it is the smallest that any pulse can have.

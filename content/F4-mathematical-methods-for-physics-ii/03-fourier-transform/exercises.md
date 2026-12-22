@@ -43,7 +43,7 @@ A digital voltmeter takes the mean of its input over $\tau = \qty{20}{ms}$, one 
 :::
 
 ::: figure fig:ftr-exr-filter {fig=f4-03-exr-filter width=0.8}
-The meter of @exr:ftr-mains-filter. The size $|\operatorname{sinc}(\pi\nu\tau)|$ of the factor of a mean over $\tau = \qty{20}{ms}$ against the frequency $\nu$ from $0$ to \qty{200}{Hz} (ink), with a grid every \qty{10}{Hz}.
+The meter of @exr:ftr-mains-filter. The size $|\operatorname{sinc}(\pi\nu\tau)|$ of the factor of a mean over $\tau = \qty{20}{ms}$ against the frequency $\nu$ from $0$ to \qty{200}{Hz} (ink), with a grid every \qty{10}{Hz} and every $0.1$ of the height.
 :::
 
 ::: exercise exr:ftr-main-lobe {level=2 kind=computation}
@@ -59,7 +59,7 @@ Two equal pulses of light, one delayed by $t_0$ after the other, enter a spectro
 :::
 
 ::: figure fig:ftr-exr-two-pulses {fig=f4-03-exr-two-pulses width=1}
-The spectrometer of @exr:ftr-two-pulses. The energy spectrum of the pair of pulses (accent), divided by four times the peak of one pulse, and the spectrum of one pulse on the same scale (dashed), against the offset $\nu - \nu_0$ from \qty{-4}{THz} to \qty{4}{THz}, with a grid every \qty{0.5}{THz} and every $0.25$ of the height.
+The spectrometer of @exr:ftr-two-pulses. The energy spectrum of the pair of pulses (accent), divided by four times the peak of one pulse, and four times the spectrum of one pulse on the same scale, the envelope of the fringes (dashed), against the offset $\nu - \nu_0$ from \qty{-4}{THz} to \qty{4}{THz}, with a grid every \qty{0.5}{THz} and every $0.1$ of the height.
 :::
 
 ## Widths

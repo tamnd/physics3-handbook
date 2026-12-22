@@ -176,7 +176,7 @@ and the fraction is $(2/\pi) \times 1.417975 = 0.902711$, within $1.1 \times 10^
 :::
 
 ::: answer exr:ftr-two-pulses
-(a) The pair has the transform $\tilde{f}(1 + e^{-i\omega t_0})$, and $|1 + e^{-i\omega t_0}|^2 = 4\cos^2(\omega t_0/2)$. (b) \qty{2.0}{THz}, so $t_0 = \qty{0.50}{ps}$. (c) The envelope is \qty{2.65}{THz} wide, so each pulse lasts \qty{0.166}{ps} at half maximum.
+(a) The pair has the transform $\tilde{f}(1 + e^{-i\omega t_0})$, and $|1 + e^{-i\omega t_0}|^2 = 4\cos^2(\omega t_0/2)$. (b) \qty{1.0}{THz}, so $t_0 = \qty{1.0}{ps}$. (c) The envelope is \qty{2.65}{THz} wide, so each pulse lasts \qty{0.166}{ps} at half maximum.
 :::
 
 ::: solution exr:ftr-two-pulses
@@ -184,9 +184,9 @@ and the fraction is $(2/\pi) \times 1.417975 = 0.902711$, within $1.1 \times 10^
 $$ |1 + e^{-i\omega t_0}|^2 = (1 + \cos\omega t_0)^2 + \sin^2\omega t_0 = 2 + 2\cos\omega t_0 = 4\cos^2\frac{\omega t_0}{2} . $$
 The energy spectrum of the pair is that of one pulse times fringes, which go from $0$ to $4$.
 
-(b) The fringes have neighbouring peaks where $\omega t_0/2$ grows by $\pi$, so where $\nu = \omega/2\pi$ grows by $1/t_0$. The figure shows peaks at $-4$, $-2$, $0$, $2$ and \qty{4}{THz}, \qty{2.0}{THz} apart, so $t_0 = 1/\qty{2.0}{THz} = \qty{0.50}{ps}$. Where the peaks fall depends on the phase $\omega_0 t_0$ of the carrier; their spacing does not.
+(b) The fringes have neighbouring peaks where $\omega t_0/2$ grows by $\pi$, so where $\nu = \omega/2\pi$ grows by $1/t_0$. The figure shows peaks at $-2$, $-1$, $0$, $1$ and \qty{2}{THz}, \qty{1.0}{THz} apart, so $t_0 = 1/\qty{1.0}{THz} = \qty{1.0}{ps}$. Where the peaks fall depends on the phase $\omega_0 t_0$ of the carrier; their spacing does not.
 
-(c) The dashed envelope falls to half its peak at about $\pm\qty{1.33}{THz}$, so its full width is $\Delta\nu_{1/2} = \qty{2.65}{THz}$. By @eq:ftr-fwhm-product, $\Delta t_{1/2} = 0.441/\qty{2.65e12}{Hz} = \qty{0.166}{ps}$. The delay is three times the length of a pulse, so the two pulses barely overlap.
+(c) The dashed envelope falls to half its peak at about $\pm\qty{1.33}{THz}$, so its full width is $\Delta\nu_{1/2} = \qty{2.65}{THz}$. By @eq:ftr-fwhm-product, $\Delta t_{1/2} = 0.441/\qty{2.65e12}{Hz} = \qty{0.166}{ps}$. The delay is six times the length of a pulse, so the two pulses do not overlap.
 :::
 
 ::: answer exr:ftr-width-estimate
