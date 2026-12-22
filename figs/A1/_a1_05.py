@@ -373,6 +373,29 @@ def nm_ticks_c(c, f, ticks, y: float, labels: bool = True, length: float = 3.0, 
             c.label(f(t, y), fmt.format(t), pos="below", size="footnotesize", gap=3.4, tick=True)
 
 
+def atlas_strip_c(c, f, xs, ys, lo: float, hi: float, box: float, y0: float = 0.0, y1: float = 1.0):
+    """The atlas (xs, ys) from lo to hi nm as a strip of colour between the heights y0 and y1 of the Frame f: each box
+    of the width box (nm) in WL_COLOUR of its wavelength, mixed with black by 1 - F/F_c. Neighbouring boxes with the
+    same darkness (in steps of 0.05) and the same colour (in steps of 1 nm) are drawn as one slice, to keep the file
+    small. Gives back the number of slices."""
+    out = []
+    for x, y in zip(xs, ys):
+        if not lo <= x < hi:
+            continue
+        dark = round(20 * (1 - max(0.0, min(1.0, y)))) / 20
+        base = WL_COLOUR(round(x) + 0.5)
+        col = darker(base, dark) if dark > 0 else base
+        a, b = max(lo, x - box / 2), min(hi, x + box / 2)
+        if out and out[-1][2] == col and abs(out[-1][1] - a) < 1e-6:
+            out[-1][1] = b
+        else:
+            out.append([a, b, col])
+    for a, b, col in out:
+        b2 = min(hi, b + 0.2 * box)
+        c.polygon([f(a, y0), f(b2, y0), f(b2, y1), f(a, y1)], fill=col, color=None)
+    return len(out)
+
+
 # A1 chapter 5, section 06, the lab (part D)
 #
 # The model of lab:spc-dvd-spectroscope. A piece of DVD with the track spacing LAB_D stands across the end of a tube;
