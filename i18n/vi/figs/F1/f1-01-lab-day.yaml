@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-01-lab-day.py in Vietnamese.
+'time of day': 'giờ trong ngày'
+'litres used since 07:00': 'số lít đã dùng từ 07:00'
+'tree, 726 L': 'cây, 726 L'
+'simulated readings': 'số đọc mô phỏng'
+'meter, 634 L': 'đồng hồ, 634 L'
+'A graph of the litres used since 07:00, from 0 to 1400 up, against the time of day from 07:00 to 07:00 the next day across. The words simulated readings are at the top left. Eight dots joined by a line climb to 210 litres at 09:00, rise slowly to 333 litres at 18:00, climb to 617 litres at 23:00 and end at 634 litres at 07:00. A dashed line at 726 litres is marked tree. At the right end, a shaded bar runs from 413 to 1276 litres.': 'Đồ thị số lít đã dùng từ 07:00, từ 0 đến 1400 theo chiều dọc, theo giờ trong ngày từ 07:00 đến 07:00 ngày hôm sau theo chiều ngang. Dòng chữ số đọc mô phỏng ở góc trên bên trái. Tám chấm nối bằng một đường tăng lên 210 lít lúc 09:00, tăng chậm đến 333 lít lúc 18:00, tăng lên 617 lít lúc 23:00 và kết thúc ở 634 lít lúc 07:00. Một đường nét đứt ở 726 lít được ghi là cây. Ở đầu bên phải, một thanh tô màu chạy từ 413 đến 1276 lít.'

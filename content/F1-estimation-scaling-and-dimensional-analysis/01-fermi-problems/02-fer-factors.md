@@ -52,7 +52,7 @@ $$ Q_B = n A v \Delta t = \qty{4.7e5}{m^3} . $$
 Two trees for the water of a city of one million people, from @ex:fer-city-water. (a) By the people: the use at home of each person, times the ratio of the use of the city to the use of the homes. (b) By the pipes: the number of large pipes, the area of each and the speed of the water. The roots, in the accent, agree within a factor of 1.3.
 :::
 
-The two trees share no leaf. Tree A knows nothing of pipes, and tree B knows nothing of showers. That is why their agreement means something. @sec:fer-checking compares both with the water of New York, and the lab of this chapter measures the first leaf of tree A in your home.
+The two trees share no leaf. Tree A knows nothing of pipes, and tree B knows nothing of showers. That is why their agreement means something. @sec:fer-checking compares both with the water of New York, and @lab:fer-water-day measures the first leaf of tree A in your home.
 
 Tree B has a second lesson. The diameter $d$ enters the area as $d^2$, so a guess of $d$ that is wrong by a factor of 1.4 makes the area wrong by a factor of 2. A leaf that enters a tree twice, or with a power, carries more weight than a leaf that enters once. @sec:fer-errors-cancel puts a number on this.
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/solutions.md
-source_hash: "edd46c25"
+source_hash: "853ad26b"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -158,4 +158,28 @@ Rút mỗi logarit bằng `rng.normal(0, s)` với NumPy, hoặc bằng `s * ran
 
 ::: solution exr:fer-nyc-water
 (a) Giá trị thấp nhất trong bộ số liệu là 111,42 galông Mỹ năm 2020, tức $111.42 \times 3.785 = 422$ lít. (b) Lượng nước dùng cho mỗi người đi từ 212,95 xuống 118,19 galông, một hệ số 1,80. Tổng đi từ 1512,4 xuống 1002,0 triệu galông một ngày, một hệ số 1,51. Dân số đã tăng một hệ số 1,19. (c) Trong cây A, tổng là $P u r$. Với $P$ tăng 1,19 lần và tổng giảm 1,51 lần, tích $u r$ đã giảm một hệ số 1,80. Ít nước hơn ở nhà, như các bồn cầu tốn ít nước hơn cho mỗi lần xả, làm $u$ nhỏ hơn. Ít rò rỉ hơn trong các đường ống làm $r$ nhỏ hơn. Bộ số liệu không nói cái nào đã thay đổi.
+:::
+
+::: answer exr:fer-meter-feet
+408 lít cho cả nhà, 136 lít cho mỗi người. Có, nó nằm trong hai cận.
+:::
+
+::: solution exr:fer-meter-feet
+Đồng hồ đã chạy $2318.9 - 2304.5 = 14.4$ foot khối. Đó là $14.4 \times \qty{28.3}{L} = \qty{408}{L}$ trong ngày, và $408/3 = \qty{136}{L}$ cho mỗi người. Giá trị nằm trong hai cận 100 đến 300 lít, với tỉ số 0,78 so với trung bình nhân \qty{173}{L}.
+:::
+
+::: answer exr:fer-shower-jug
+(a) \qty{0.12}{L/s}. (b) \qty{130}{L}. (c) Các lần tắm: \qty{130}{L} so với \qty{90}{L} cho bồn cầu.
+:::
+
+::: solution exr:fer-shower-jug
+(a) Nước trong ca có khối lượng $\qty{1.45}{kg} - \qty{0.25}{kg} = \qty{1.20}{kg}$, tức \qty{1.20}{L}. Trong \qty{10}{s}, đó là lưu lượng \qty{0.12}{L/s}. (b) Một lần tắm 6 phút là \qty{360}{s} và tốn $\qty{0.12}{L/s} \times \qty{360}{s} = \qty{43.2}{L}$. Ba lần tắm tốn \qty{130}{L}. (c) Bồn cầu tốn $3 \times 5 \times \qty{6}{L} = \qty{90}{L}$ một ngày, nên các lần tắm dùng nhiều hơn. Trong nhà này, cách dùng cái ca tìm ra hai việc dùng nước lớn nhất, nhưng nó bỏ sót nhà bếp, máy giặt và máy rửa bát.
+:::
+
+::: answer exr:fer-water-week
+(a) 626, 679, 569, 724, 588, 841 và 602 lít. (b) 656 lít, 164 lít cho mỗi người, và 0,138. (c) Có: mọi ngày đều nằm trong phạm vi một hệ số 1,3 so với trung bình, và độ trải là một hệ số 1,15. Một tuần của một nhà không kiểm tra được các nhà của một thành phố khác nhau bao nhiêu.
+:::
+
+::: solution exr:fer-water-week
+(a) Lượng nước của mỗi ngày là hiệu của hai số đọc: $1308.902 - 1308.276 = \qty{0.626}{m^3}$, tức 626 lít, rồi 679, 569, 724, 588, 841 và 602 lít. Cả tuần dùng 4629 lít. (b) Trung bình của các logarit cho trung bình nhân 656 lít, tức $656/4 = 164$ lít cho mỗi người. Trung bình cộng là 661 lít, gần với nó, vì các ngày khác nhau những hệ số nhỏ. Độ lệch chuẩn của các logarit là 0,138, một hệ số 1,15. (c) Ngày của bài thực hành, 634 lít, có tỉ số 0,97 so với trung bình, và ngày lớn nhất, 841 lít, có tỉ số 1,28. Mọi ngày đều nằm trong phạm vi một hệ số 1,3 so với trung bình, nên hệ số 1,5 đủ lớn cho các ngày của nhà này. Lá đó còn phải chứa sự khác nhau giữa các nhà của một thành phố: số người, tuổi của các bồn cầu, một khu vườn. Một nhà không kiểm tra được phần đó.
 :::
