@@ -13,9 +13,9 @@ NET: the moving figure fst-net-force, a box shown at equal times. Speeds in squa
 an acceleration of 0, +0.5 and -0.5 squares for each step squared.
 PUCK: the same puck slides off at 2.0 m/s on sand, carpet and ice, and slows at 6.0, 3.0 and 0.50 m/s^2: it stops
 after v^2/(2a) = 0.333, 0.667 and 4.00 m.
-BUS: ex:fst-ball-bus. A bus at 12 m/s brakes at 3.0 m/s^2 (it stops in 4.0 s, over 24 m). A ball rolls on its floor
-with no friction and keeps 12 m/s. At t = 0.50 s and 1.0 s the bus has moved 5.625 m and 10.5 m, the ball 6.0 m and
-12 m: the ball is 0.375 m and 1.5 m ahead of its place in the bus. From the middle of a bus 12 m long, 6.0 m from
+BUS: ex:fst-cart-bus. A bus at 12 m/s brakes at 3.0 m/s^2 (it stops in 4.0 s, over 24 m). A toy cart with light,
+free wheels rolls on its floor with no force along the road and keeps 12 m/s. At t = 0.50 s and 1.0 s the bus has
+moved 5.625 m and 10.5 m, the cart 6.0 m and 12 m: the cart is 0.375 m and 1.5 m ahead of its place in the bus. From the middle of a bus 12 m long, 6.0 m from
 the front wall, it reaches the wall when 1.5 t^2 = 6, at t = 2.0 s.
 EARTH: a point on the equator, radius R_E = 6.3781e6 m, turns once in 86164 s (a sidereal day): 465.1 m/s. In a
 quarter turn the velocity turns by a right angle, so it changes by sqrt(2) v = 657.7 m/s in 21541 s: a mean
@@ -86,14 +86,14 @@ def bus_x(t):
     return BUS_V * t - 0.5 * BUS_A * t * t
 
 
-def ball_x(t):
-    """The place (m) of the ball on the road, from the rear of the bus at t = 0, where it starts in the middle."""
+def cart_x(t):
+    """The place (m) of the cart on the road, from the rear of the bus at t = 0, where it starts in the middle."""
     return BUS_L / 2 + BUS_V * t
 
 
 assert BUS_V / BUS_A == 4.0 and BUS_V ** 2 / (2 * BUS_A) == 24.0
 assert [bus_x(t) for t in BUS_TS] == [0.0, 5.625, 10.5] and [BUS_V - BUS_A * t for t in BUS_TS] == [12.0, 10.5, 9.0]
-assert [ball_x(t) - bus_x(t) - BUS_L / 2 for t in BUS_TS] == [0.0, 0.375, 1.5]
+assert [cart_x(t) - bus_x(t) - BUS_L / 2 for t in BUS_TS] == [0.0, 0.375, 1.5]
 assert math.sqrt(BUS_L / 2 / (0.5 * BUS_A)) == 2.0
 
 R_E, T_SID = 6.3781e6, 86164.0

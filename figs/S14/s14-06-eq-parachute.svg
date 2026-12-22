@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.19pt" height="138.96pt" viewBox="0 0 260.19 138.96">
 <!-- figure s14-06-eq-parachute from figs/S14/s14-06-eq-parachute.py, function eq_parachute; fig:fst-eq-parachute -->
-<metadata id="m3-figure">{"name": "s14-06-eq-parachute", "source": "figs/S14/s14-06-eq-parachute.py", "function": "eq_parachute", "labels": ["fig:fst-eq-parachute"], "sha256": "28d12273e6e50770391989a0a6d62bcb2e0183b80848b904c502d7a3be97f619", "alt": "Two drawings. (a) A parachute canopy, shaped like a dome, with four lines that run down from its rim to the raised hands of a stick figure of the parachutist. To the right, an open arrow points straight down, marked 5.0 m/s. (b) The parachutist as a box. An arrow marked pull of the lines points up from the centre of the box, and an arrow marked weight points down from the centre. The two arrows have the same length."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-eq-parachute", "source": "figs/S14/s14-06-eq-parachute.py", "function": "eq_parachute", "labels": ["fig:fst-eq-parachute"], "sha256": "19ff05e468f3021956b332df611cdabe4ea282a48fe318b4c0926bbbaa2739f3", "alt": "Two drawings. (a) A parachute canopy, shaped like a dome, with four lines that run down from its rim to the raised hands of a stick figure of the parachutist. To the right, an open arrow points straight down, marked 5.0 m/s. (b) The parachutist as a box. An arrow marked pull of the lines points up from the centre of the box, and an arrow marked weight points down from the centre. The two arrows have the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

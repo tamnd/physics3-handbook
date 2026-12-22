@@ -31,11 +31,11 @@ def velocity(c):
 def mis_puck(a, b):
     ph.ground(a, -0.8, 0.9, y=0.0)
     a.text((-0.8, 0.0), "ice", pos="above right", gap=3)
-    ph.block(a, (0.0, H / 2), w=W, h=H, fill="ink!60")
+    ph.block(a, (0.0, H / 2), w=W, h=H, fill="ink", k=0.45)
     a.path([(0.0, H / 2), (0.75, H / 2)], color="ink", width=style.VECTOR, dash="dashed", arrow="->")
     a.text((0.75, H / 2), "force of motion", pos="above", gap=6)
     velocity(a)
-    ph.block(b, (0.0, 0.0), w=W, h=H, fill="ink!60")
+    ph.block(b, (0.0, 0.0), w=W, h=H, fill="ink", k=0.45)
     up = ph.force(b, (0.0, 0.0), (0.0, UP), kind="normal")
     dn = ph.force(b, (0.0, 0.0), (0.0, -UP), kind="weight")
     fr = ph.force(b, (0.0, 0.0), (-FR, 0.0), kind="friction")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.56pt" height="107.1pt" viewBox="0 0 268.56 107.1">
 <!-- figure s14-06-eq-book from figs/S14/s14-06-eq-book.py, function eq_book; fig:fst-eq-book -->
-<metadata id="m3-figure">{"name": "s14-06-eq-book", "source": "figs/S14/s14-06-eq-book.py", "function": "eq_book", "labels": ["fig:fst-eq-book"], "sha256": "32097f6e4055eee2bca54ed6292b7b85bef3df7bfd727accd102dad0e198b06b", "alt": "Two drawings. (a) A side view of a table with a closed book lying flat on its top. (b) The book alone as a flat box. An arrow marked push of the table points up from the centre of the book, and an arrow marked weight points down from the centre. The two arrows have the same length."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-eq-book", "source": "figs/S14/s14-06-eq-book.py", "function": "eq_book", "labels": ["fig:fst-eq-book"], "sha256": "368815c3e9ad815203a8e5c0603f8dfa299cda8c3629d02d185c2687341786c8", "alt": "Two drawings. (a) A side view of a table with a closed book lying flat on its top. (b) The book by itself as a flat box. An arrow marked push of the table points up from the centre of the book, and an arrow marked weight points down from the centre. The two arrows have the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

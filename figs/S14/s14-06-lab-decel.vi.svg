@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.75pt" height="160.73pt" viewBox="0 0 323.75 160.73">
 <!-- figure s14-06-lab-decel from figs/S14/s14-06-lab-decel.py, function lab_decel; fig:fst-lab-decel -->
-<metadata id="m3-figure">{"name": "s14-06-lab-decel", "source": "figs/S14/s14-06-lab-decel.py", "function": "lab_decel", "labels": ["fig:fst-lab-decel"], "sha256": "03acc509f6b63c2a2f79e7dafaa7a171357ea7c182ec211ad0f6d33bdc7f7ce8", "sidecar": "f04f114a71021b7dec22780761e97d4d9fd92972116b5500c25ae3bd3801828f", "alt": "A graph of the size of the acceleration, in m/s squared, from 0 to 1.0, at four places along the horizontal axis, named carpet, wooden floor, smooth table and no friction. Dots with short error bars sit near 0.81 for the carpet, 0.25 for the wooden floor and 0.10 for the smooth table. An open circle sits at zero for no friction. A dashed line joins the three dots and the open circle."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-lab-decel", "source": "figs/S14/s14-06-lab-decel.py", "function": "lab_decel", "labels": ["fig:fst-lab-decel"], "sha256": "b6bd77f51bb83c2c5767f4c1ceaf8f5a62f0c3339a2b2d2ac6298d2ce48e8102", "sidecar": "0df3aece0b035797935736a27a8799456227f1611f017fd912c166b4a3b03db4", "alt": "A graph of the size of the acceleration, in m/s squared, from 0 to 1.0, at four places along the horizontal axis, named carpet, wooden floor, smooth table and no friction. Dots sit near 0.81 for the carpet, 0.25 for the wooden floor and 0.10 for the smooth table. An open circle sits at zero for no friction. A dashed line joins the three dots and the open circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

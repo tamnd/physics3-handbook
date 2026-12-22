@@ -60,7 +60,7 @@ The table gives the acceleration of each run, from the slope of its fitted line.
 The largest half range is \qty{0.012}{m/s^2}, so each mean acceleration has the uncertainty \qty{0.012}{m/s^2}. @fig:fst-lab-decel plots the size of the three means.
 
 ::: figure fig:fst-lab-decel {fig=s14-06-lab-decel width=1}
-The size of the mean acceleration of the coasting cart on the three surfaces, from rough to smooth (simulated readings), with error bars of \qty{0.012}{m/s^2}. The open circle marks the prediction for a surface with no friction. The dashed line shows only the direction of the trend, because the order of the surfaces is not a measured number.
+The size of the mean acceleration of the coasting cart on the three surfaces, from rough to smooth (simulated readings). The error bars, \qty{0.012}{m/s^2}, are smaller than the dots. The open circle marks the prediction for a surface with no friction. The dashed line shows only the direction of the trend, because the order of the surfaces is not a measured number.
 :::
 
 ## What the lab shows
