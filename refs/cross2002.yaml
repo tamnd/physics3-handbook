@@ -1,0 +1,13 @@
+key: cross2002
+type: article
+authors: [Rod Cross]
+title: Grip-slip behavior of a bouncing ball
+journal: American Journal of Physics
+volume: 70
+number: 11
+pages: 1093-1102
+year: 2002
+doi: 10.1119/1.1507792
+url: https://www.physics.sydney.edu.au/~cross/Gripslip.pdf
+open: true
+note: Measures the normal force and the friction force on a ball that bounces at an angle; at steep incidence the ball does not roll but grips the surface, its contact region vibrates sideways and the friction force reverses during the bounce, so the ball can leave with more spin than rolling would give. B1 Chapter 3 uses it for the friction and spin of an oblique bounce.

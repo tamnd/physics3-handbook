@@ -1,0 +1,9 @@
+# The labels of figs/Q1/q1-04-kerr-shutter.py in Vietnamese.
+'spark': 'tia lửa điện'
+'light': 'ánh sáng'
+'polarizer': 'kính phân cực'
+'crossed polarizer': 'kính phân cực bắt chéo'
+'Kerr cell': 'tế bào Kerr'
+'voltage pulse': 'xung hiệu điện thế'
+'photocell': 'tế bào quang điện'
+'A scheme in a row from left to right. A spark on the left, labelled spark, sends light, labelled light, along a horizontal line. The light passes a first polarizer, drawn as a thin plate with a vertical double arrow and labelled polarizer, then a box labelled Kerr cell with two metal plates inside, then a second plate with a horizontal double arrow, labelled crossed polarizer, and falls on a photocell on the right, labelled photocell. Below the Kerr cell a wire from its lower plate leads to a box labelled voltage pulse, with a sketch of a short rectangular pulse.': 'Một sơ đồ trên một hàng từ trái sang phải. Một tia lửa điện bên trái, có nhãn tia lửa điện, phát ánh sáng, có nhãn ánh sáng, theo một đường nằm ngang. Ánh sáng đi qua một kính phân cực thứ nhất, vẽ như một tấm mỏng có một mũi tên hai chiều thẳng đứng và có nhãn kính phân cực, rồi một hộp có nhãn tế bào Kerr với hai bản kim loại bên trong, rồi một tấm thứ hai có một mũi tên hai chiều nằm ngang, có nhãn kính phân cực bắt chéo, và chiếu vào một tế bào quang điện bên phải, có nhãn tế bào quang điện. Bên dưới tế bào Kerr một dây từ bản dưới của nó dẫn tới một hộp có nhãn xung hiệu điện thế, với hình vẽ một xung hình chữ nhật ngắn.'

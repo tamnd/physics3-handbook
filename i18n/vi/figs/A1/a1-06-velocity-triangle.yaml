@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-06-velocity-triangle.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'not to scale': 'không theo tỉ lệ'
+'line of sight': 'đường ngắm'
+'star': 'sao'
+'A drawing, not to scale. The Sun is at the lower left, and a long line of sight runs from it up to the right to a star at the distance d. From the star, an arrow v_r points straight on along the line of sight, an arrow v_t points across it at a right angle, and the arrow v, the space velocity, joins the start of the two to the corner opposite, the long side of a right triangle. The angle theta lies between v and the line of sight. A small angle mu at the Sun spans the step of the star across the sky in one year.': 'Hình vẽ không theo tỉ lệ. Mặt Trời ở dưới bên trái, và một đường ngắm dài chạy từ đó lên bên phải tới một ngôi sao ở khoảng cách d. Từ ngôi sao, một mũi tên v_r chỉ tiếp theo đường ngắm, một mũi tên v_t chỉ vuông góc với nó, và mũi tên v, vận tốc không gian, nối điểm đầu của hai mũi tên với góc đối diện, là cạnh dài của một tam giác vuông. Góc theta nằm giữa v và đường ngắm. Một góc nhỏ mu ở Mặt Trời chắn bước dịch chuyển của ngôi sao trên bầu trời trong một năm.'

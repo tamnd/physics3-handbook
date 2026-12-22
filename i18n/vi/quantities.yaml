@@ -538,6 +538,22 @@ length of a source of light: chiều dài của một nguồn sáng
 # A1 chapter 4, section 05 (part C)
 mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
 mass attenuation coefficient: hệ số suy giảm khối lượng
+# A1 chapter 6, sections 05 and 07 (part C)
+absolute magnitude in the band X: cấp sao tuyệt đối trong dải X
+absolute magnitude in the band V: cấp sao tuyệt đối trong dải V
+absolute magnitude of the Sun in the band X: cấp sao tuyệt đối của Mặt Trời trong dải X
+absolute magnitude of the Sun in the band V: cấp sao tuyệt đối của Mặt Trời trong dải V
+luminosity in the band X: độ trưng trong dải X
+luminosity in the band V: độ trưng trong dải V
+luminosity of the Sun in the band X: độ trưng của Mặt Trời trong dải X
+luminosity of the Sun in the band V: độ trưng của Mặt Trời trong dải V
+flux in the band X: thông lượng trong dải X
+flux in the band X at 10 parsecs: thông lượng trong dải X ở 10 parsec
+zero point of the band V: điểm không của dải V
+flux in the band V: thông lượng trong dải V
+dimming by dust in the band X, in magnitudes: độ suy giảm do bụi trong dải X, tính bằng cấp sao
+dimming by dust in the band V, in magnitudes: độ suy giảm do bụi trong dải V, tính bằng cấp sao
+standard error of the parallax: sai số chuẩn của thị sai
 
 # B1 Physics of Everyday Things
 
@@ -614,3 +630,87 @@ position of a line on a photo, in pixels: vị trí của một vạch trên ả
 centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
 coefficient of a calibration: hệ số của phép hiệu chuẩn
 standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp
+
+# T1 Thermal Physics (the other names of T1 are the names above)
+
+thermodynamic temperature: nhiệt độ nhiệt động lực học
+Celsius temperature: nhiệt độ Celsius
+pressure: áp suất
+thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
+resistance of a sensor: điện trở của một cảm biến
+first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
+second coefficient of the curve of a platinum sensor: hệ số thứ hai của đường cong của cảm biến platin
+# A1 chapter 6, section 06 (part D)
+pixels from the hill to the tower in the photo from A: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ A
+pixels from the hill to the tower in the photo from B: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ B
+angular scale of a camera, the angle of one pixel: thang góc của máy ảnh, góc của một điểm ảnh
+pixels spanned by an object of known size: số điểm ảnh mà một vật có kích thước đã biết chiếm
+length of an object of known size: chiều dài của một vật có kích thước đã biết
+distance of an object of known size: khoảng cách đến một vật có kích thước đã biết
+distance of the far hill: khoảng cách đến ngọn đồi xa
+distance without the correction for the hill: khoảng cách chưa hiệu chỉnh cho ngọn đồi
+distance read from a map: khoảng cách đọc trên bản đồ
+width of a photo in pixels: chiều rộng của ảnh tính bằng điểm ảnh
+field of view across the width of a photo: trường nhìn theo chiều rộng của ảnh
+angle of a baseline from square on: góc lệch của đường đáy so với phương vuông góc
+angle of a direction from the axis of a camera: góc của một hướng so với trục của máy ảnh
+# A1 chapter 6, sections 03 and 04 (part B)
+proper motion: chuyển động riêng
+tangential velocity: vận tốc tiếp tuyến
+radial velocity: vận tốc xuyên tâm
+space velocity: vận tốc không gian
+angle between the velocity of a star and the line of sight: góc giữa vận tốc của một ngôi sao và đường ngắm
+uncertainty of a parallax: độ bất định của một thị sai
+true parallax of a star: thị sai thật của một ngôi sao
+mean parallax of a sample of stars: thị sai trung bình của một mẫu sao
+parallax zero point: điểm không của thị sai
+standard deviation of a set of parallaxes: độ lệch chuẩn của một tập thị sai
+magnitude in the band G of Gaia: cấp sao trong dải G của Gaia
+number of stars or of photons: số ngôi sao hoặc số photon
+relative error of a parallax: sai số tương đối của một thị sai
+relative error of one measured parallax: sai số tương đối của một thị sai đo được
+closest distance of a star to the Sun: khoảng cách gần nhất của một ngôi sao đến Mặt Trời
+# A1 chapter 6, sections 01 and 02 and index (part A)
+
+parallax of a star: thị sai của một ngôi sao
+distance to a star: khoảng cách tới một ngôi sao
+baseline of a parallax: đường đáy của thị sai
+constant of aberration: hằng số quang sai
+ecliptic latitude: vĩ độ hoàng đạo
+coefficient of restitution of a bounce: hệ số phục hồi của một lần nảy
+standard uncertainty of the coefficient of restitution: độ bất định chuẩn của hệ số phục hồi
+standard uncertainty of the drop height: độ bất định chuẩn của độ cao thả
+standard uncertainty of the bounce height: độ bất định chuẩn của độ cao nảy
+drop height of a ball: độ cao thả của quả bóng
+bounce height of a ball: độ cao nảy của quả bóng
+terminal speed of a ball: tốc độ giới hạn của quả bóng
+speed of a ball at the end of a bounce: tốc độ của quả bóng ở cuối lần nảy
+squash of a ball: độ nén của quả bóng
+largest squash of a ball: độ nén lớn nhất của quả bóng
+stiffness of the spring of a model ball: độ cứng của lò xo trong mô hình quả bóng
+constant of the damper of a model ball: hằng số của bộ giảm chấn trong mô hình quả bóng
+damping rate of a model ball: tốc độ tắt dần của mô hình quả bóng
+constant of the Hertz law: hằng số của định luật Hertz
+heat made in a ball: nhiệt sinh ra trong quả bóng
+temperature of a ball: nhiệt độ của quả bóng
+specific heat capacity of a ball: nhiệt dung riêng của quả bóng
+rim speed of a spinning ball: tốc độ mép của quả bóng đang quay
+slip speed of the bottom of a ball: tốc độ trượt của đáy quả bóng
+coefficient of friction of a bounce: hệ số ma sát của một lần nảy
+ratio of the moment of inertia of a ball to mR^2: tỉ số giữa mômen quán tính của quả bóng và mR^2
+impulse on a bat: xung lượng lên cây gậy
+friction impulse of the floor: xung lượng ma sát của sàn
+normal impulse of the floor: xung lượng pháp tuyến của sàn
+impulse at the hand: xung lượng tại bàn tay
+length of a bat: chiều dài của cây gậy
+distance of the hit from the hand: khoảng cách từ điểm đánh tới bàn tay
+distance of the centre of mass of a bat from the hand: khoảng cách từ khối tâm của cây gậy tới bàn tay
+distance of the hit from the centre of mass of a bat: khoảng cách từ điểm đánh tới khối tâm của cây gậy
+distance of the centre of percussion from the hand: khoảng cách từ tâm va chạm tới bàn tay
+moment of inertia of a bat about the hand: mômen quán tính của cây gậy quanh bàn tay
+effective mass of a bat at the hit: khối lượng hiệu dụng của cây gậy tại điểm đánh
+mass ratio of two stacked balls: tỉ số khối lượng của hai quả bóng chồng lên nhau
+rise of the top ball of a stack: độ cao nảy lên của quả bóng trên cùng của chồng bóng
+speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
+time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
+coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên

@@ -1,0 +1,10 @@
+{
+ "source": "G. I. Taylor 1950, Proc. R. Soc. A 201, 175-186, doi:10.1098/rspa.1950.0050, Table 1",
+ "event": "the Trinity test, New Mexico, 16 July 1945",
+ "photographs": "J. E. Mack, with a scale of length and the time of each frame",
+ "columns": {
+  "t_ms": "time after the explosion in ms",
+  "r_m": "radius of the fireball in m"
+ },
+ "rows": 25
+}

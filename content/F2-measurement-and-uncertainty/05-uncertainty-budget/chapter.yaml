@@ -1,0 +1,7 @@
+title: The uncertainty budget
+budget: 34  # set from the draft build of phb v0.1.7
+concepts: [measurement-model, input-quantity, output-quantity, uncertainty-budget, combined-standard-uncertainty, uncertainty-contribution]
+figures: [f2-05-opening, f2-05-model-box, f2-05-table-model, f2-05-pendulum, f2-05-fishbone, f2-05-input-shapes, f2-05-variance-sum, f2-05-length, f2-05-relay, f2-05-rss-triangle, f2-05-one-at-a-time, f2-05-pencil, f2-05-before-after, f2-05-returns, f2-05-fg5, f2-05-fg5-phone, f2-05-lab-setup, f2-05-lab-results, f2-05-exr-coin, f2-05-exr-free-fall, f2-05-exr-bars, f2-05-exr-spring, f2-05-exr-curvature, f2-05-exr-many-lines]
+sims: []
+data: [fg5-budget]
+sources: [jcgm2008gum, jcgm2012vim, tcvn2009vim, staacks2018, niebauer1995, rodriguezpujol2005gravity, taylor1997, hughes2010]
