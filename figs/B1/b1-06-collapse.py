@@ -60,4 +60,4 @@ def collapse(a, b):
         pts = [(x / sq, rise(x, m)) for x in range(2, 41, 2) if x / sq <= 4]
         for p in pts:
             b.point(p, color=col, r=1.3)
-    b.caption = "against x over the square root of D t"
+    b.caption = "against the scaled depth"

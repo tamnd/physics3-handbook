@@ -31,7 +31,7 @@ def egg_model(a, b):
     a.region([(-0.1 + 0.48 * math.cos(2 * math.pi * k / 90), 0.48 * math.sin(2 * math.pi * k / 90)) for k in range(90)],
              color="accent", k=0.45, edge="ink", width=0.6)
     a.text((-0.1, 0), "yolk")
-    a.text((-0.95, 0.0), "white")
+    a.text((-0.1, 0.72), "white")
     a.segment((0.55, -0.92), (0.75, -1.25), color="muted", width=0.4)
     a.text((0.75, -1.25), "shell", pos="below")
     a.segment((1.15, 0.12), (1.45, 0.95), color="muted", width=0.4)
