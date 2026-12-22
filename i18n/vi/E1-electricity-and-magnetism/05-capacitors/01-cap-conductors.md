@@ -1,7 +1,7 @@
 ---
 title: Vật dẫn ở trạng thái cân bằng
 source: content/E1-electricity-and-magnetism/05-capacitors/01-cap-conductors.md
-source_hash: "f1173ca0"
+source_hash: "2a5775fa"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tụ điện trong mạch điện
 source: content/E1-electricity-and-magnetism/05-capacitors/04-cap-combinations.md
-source_hash: "5f865735"
+source_hash: "563b9c15"
 translator: agent:e1ch02
 reviewed_by: ""
 ---

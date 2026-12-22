@@ -1,7 +1,7 @@
 ---
 title: Điện môi
 source: content/E1-electricity-and-magnetism/05-capacitors/06-cap-dielectrics.md
-source_hash: "e133fd39"
+source_hash: "ec25a9a4"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
