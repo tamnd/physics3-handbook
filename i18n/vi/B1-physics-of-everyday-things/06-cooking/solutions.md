@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/06-cooking/solutions.md
-source_hash: "485e702a"
+source_hash: "565dbfe2"
 translator: agent
 reviewed_by: ""
 ---
@@ -168,6 +168,10 @@ reviewed_by: ""
 
 ::: answer exr:cok-sphere-mode
 (a) Xem lời giải. (b) $\beta = \pi/R$. (c) $e^{-6} = 0{,}0025$ ở $t = 2\tau$.
+:::
+
+::: hint exr:cok-sphere-mode
+(a) Thay $T - T_\mathrm{w} \propto u/r$ vào phương trình và khai triển $\partial(u/r)/\partial r$ bằng quy tắc đạo hàm của tích; các số hạng chứa $\partial u/\partial r$ triệt tiêu nhau. (b) $\sin(\beta R) = 0$, và điểm không đầu tiên của hàm sin nằm ở $\pi$. (c) Số hạng $n$ có $\beta = n\pi/R$, nên nó tắt dần với tốc độ $D\beta^2 = n^2/\tau$.
 :::
 
 ::: solution exr:cok-sphere-mode

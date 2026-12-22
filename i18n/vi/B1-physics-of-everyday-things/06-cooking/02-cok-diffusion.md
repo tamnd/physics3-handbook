@@ -1,7 +1,7 @@
 ---
 title: Thời gian khuếch tán
 source: content/B1-physics-of-everyday-things/06-cooking/02-cok-diffusion.md
-source_hash: "719bf118"
+source_hash: "0102be80"
 translator: agent
 reviewed_by: ""
 ---
@@ -82,11 +82,11 @@ Lúc đầu, tâm của một miếng dày chưa cảm nhận được nhiệt. 
 $$ \theta = \operatorname{erf}\frac{x}{2\sqrt{Dt}} , $$ {#eq:cok-erf}
 trong đó $\operatorname{erf}$ là hàm sai số, $\operatorname{erf} z = (2/\sqrt{\pi})\int_0^z e^{-u^2}\,\mathrm{d}u$. Hàm này tăng từ 0 ở $z = 0$ tới gần 1 khi $z$ lớn hơn 2. Ta nêu @eq:cok-erf mà không chứng minh (math3:N9). Phép đổi tỉ lệ của định luật bình phương giải thích dạng của nó. Bài toán không có độ dài riêng thì có nghiệm chỉ phụ thuộc vào $x$ và $t$ qua $x/\sqrt{Dt}$.
 
+@fig:cok-collapse cho thấy kết quả. Một nửa bước nhảy nhiệt độ đã tới chỗ $\operatorname{erf} z = 0{,}5$, tức $z = 0{,}477$, nghĩa là ở độ sâu $x = 0{,}954\sqrt{Dt}$. Với $D = \qty{1.4e-7}{m^2/s}$, độ sâu này là $\qty{2.8}{mm}$ sau một phút, $\qty{8.7}{mm}$ sau mười phút và $\qty{21}{mm}$ sau một giờ. Muốn vào sâu gấp ba, nhiệt cần lâu gấp chín. Vì thế lát mỏng rán chín trong một phút, còn tảng thịt quay cần hàng giờ.
+
 ::: figure fig:cok-collapse {fig=b1-06-collapse width=1}
 (a) Nhiệt độ gần một mặt được giữ ở $T_\mathrm{s}$ từ $t = 0$, ở năm thời điểm từ $\qty{1}{min}$ tới $\qty{60}{min}$, theo @eq:cok-erf với $D = \qty{1.4e-7}{m^2/s}$. (b) Cũng các giá trị đó, vẽ thành chấm theo $x/\sqrt{Dt}$, rơi lên cùng một đường cong.
 :::
-
-@fig:cok-collapse cho thấy kết quả. Một nửa bước nhảy nhiệt độ đã tới chỗ $\operatorname{erf} z = 0{,}5$, tức $z = 0{,}477$, nghĩa là ở độ sâu $x = 0{,}954\sqrt{Dt}$. Với $D = \qty{1.4e-7}{m^2/s}$, độ sâu này là $\qty{2.8}{mm}$ sau một phút, $\qty{8.7}{mm}$ sau mười phút và $\qty{21}{mm}$ sau một giờ. Muốn vào sâu gấp ba, nhiệt cần lâu gấp chín. Vì thế lát mỏng rán chín trong một phút, còn tảng thịt quay cần hàng giờ.
 
 ## Số liệu về gà tây
 

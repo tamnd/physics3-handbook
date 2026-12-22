@@ -78,11 +78,11 @@ Early on, the centre of a thick piece has not yet felt the heat. The heated laye
 $$ \theta = \operatorname{erf}\frac{x}{2\sqrt{Dt}} , $$ {#eq:cok-erf}
 where $\operatorname{erf}$ is the error function, $\operatorname{erf} z = (2/\sqrt{\pi})\int_0^z e^{-u^2}\,\mathrm{d}u$. It rises from 0 at $z = 0$ to near 1 above $z = 2$. We state @eq:cok-erf without proof (math3:N9). The change of scale of the square law explains its form. A problem with no length of its own has a solution that depends on $x$ and $t$ only through $x/\sqrt{Dt}$.
 
+@fig:cok-collapse shows the result. Half of the step has arrived where $\operatorname{erf} z = 0.5$, at $z = 0.477$, so at the depth $x = 0.954\sqrt{Dt}$. With $D = \qty{1.4e-7}{m^2/s}$, this depth is $\qty{2.8}{mm}$ after a minute, $\qty{8.7}{mm}$ after ten minutes and $\qty{21}{mm}$ after an hour. To go three times as far in, the heat needs nine times as long. That is why a thin slice fries in a minute while a roast needs hours.
+
 ::: figure fig:cok-collapse {fig=b1-06-collapse width=1}
 (a) The temperature near a face held at $T_\mathrm{s}$ from $t = 0$, at five times from $\qty{1}{min}$ to $\qty{60}{min}$, from @eq:cok-erf with $D = \qty{1.4e-7}{m^2/s}$. (b) The same values, as dots, against $x/\sqrt{Dt}$ fall onto one curve.
 :::
-
-@fig:cok-collapse shows the result. Half of the step has arrived where $\operatorname{erf} z = 0.5$, at $z = 0.477$, so at the depth $x = 0.954\sqrt{Dt}$. With $D = \qty{1.4e-7}{m^2/s}$, this depth is $\qty{2.8}{mm}$ after a minute, $\qty{8.7}{mm}$ after ten minutes and $\qty{21}{mm}$ after an hour. To go three times as far in, the heat needs nine times as long. That is why a thin slice fries in a minute while a roast needs hours.
 
 ## The turkey data
 

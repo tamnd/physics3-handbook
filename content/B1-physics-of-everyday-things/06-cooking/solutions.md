@@ -166,6 +166,10 @@ title: Solutions
 (a) See the solution. (b) $\beta = \pi/R$. (c) $e^{-6} = 0.0025$ at $t = 2\tau$.
 :::
 
+::: hint exr:cok-sphere-mode
+(a) Put $T - T_\mathrm{w} \propto u/r$ into the equation and expand $\partial(u/r)/\partial r$ with the product rule; the terms in $\partial u/\partial r$ cancel. (b) $\sin(\beta R) = 0$, and the first zero of the sine is at $\pi$. (c) The term $n$ has $\beta = n\pi/R$, so it decays at the rate $D\beta^2 = n^2/\tau$.
+:::
+
 ::: solution exr:cok-sphere-mode
 (a) For any function $u(r, t)$ with $T - T_\mathrm{w} \propto u/r$, the product rule gives $\frac{1}{r^2}\frac{\partial}{\partial r}\bigl(r^2\frac{\partial (u/r)}{\partial r}\bigr) = \frac{1}{r}\frac{\partial^2 u}{\partial r^2}$. So the equation of the sphere becomes $\partial u/\partial t = D\,\partial^2 u/\partial r^2$, the heat equation of a slab. Now $u = r\theta_1 = (\sin(\beta r)/\beta)\,e^{-D\beta^2 t}$ has $\partial u/\partial t = -D\beta^2 u$ and $\partial^2 u/\partial r^2 = -\beta^2 u$, so it solves this equation. Hence $\theta_1$ solves the equation of the sphere.
 
