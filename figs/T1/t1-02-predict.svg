@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.49pt" height="165.11pt" viewBox="0 0 279.49 165.11">
 <!-- figure t1-02-predict from figs/T1/t1-02-predict.py, function predict; fig:gas-predict -->
-<metadata id="m3-figure">{"name": "t1-02-predict", "source": "figs/T1/t1-02-predict.py", "function": "predict", "labels": ["fig:gas-predict"], "sha256": "10c03653a3013aa7a4e6ab396e7c997804edf45eed07d50eb0b102b374ec264a", "alt": "A graph of the gauge pressure of a tyre in kilopascals, from 0 to 300, against the temperature of its air in degrees Celsius, from minus 20 to 40. One point: 220 kilopascals at 30 degrees. Two dashed upright lines mark minus 5 and 0 degrees, where the reader marks the predicted readings."}</metadata>
+<metadata id="m3-figure">{"name": "t1-02-predict", "source": "figs/T1/t1-02-predict.py", "function": "predict", "labels": ["fig:gas-predict"], "sha256": "e4bbd5e9365bb27188d6c3d002521f97192913ee389f15e29dcdea5f5fef986b", "alt": "A graph of the gauge pressure of a tyre in kilopascals, from 0 to 300, against the temperature of its air in degrees Celsius, from minus 20 to 40. One point: 220 kilopascals at 30 degrees. Two dashed upright lines mark minus 5 and 0 degrees, where the reader marks the predicted readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -191,13 +191,13 @@
 <use xlink:href="#glyph-3-4" x="90.612" y="14.597"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="188.415" y="65.755"/>
-<use xlink:href="#glyph-1-4" x="192.562" y="65.755"/>
-<use xlink:href="#glyph-1-5" x="196.709" y="65.755"/>
+<use xlink:href="#glyph-1-4" x="188.415" y="48.149"/>
+<use xlink:href="#glyph-1-4" x="192.562" y="48.149"/>
+<use xlink:href="#glyph-1-5" x="196.709" y="48.149"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="203.085" y="65.755"/>
-<use xlink:href="#glyph-3-2" x="207.651" y="65.755"/>
-<use xlink:href="#glyph-3-3" x="212.476" y="65.755"/>
+<use xlink:href="#glyph-3-1" x="203.085" y="48.149"/>
+<use xlink:href="#glyph-3-2" x="207.651" y="48.149"/>
+<use xlink:href="#glyph-3-3" x="212.476" y="48.149"/>
 </g>
 </svg>

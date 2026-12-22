@@ -44,7 +44,7 @@ $$ v_\mathrm{rms} = \sqrt{\frac{3 \times \qty{8.314}{J/(mol.K)} \times \qty{300}
 
 ## Sound and the speed of molecules
 
-Why is sound so fast, and why is it faster in warm air? A sound wave in a gas passes from molecule to molecule by their hits. So it cannot travel faster than the molecules that carry it. @ex:gas-air-speed found the two speeds to be close: \qty{343}{m/s} for sound in air at \qty{20}{°C}, and \qty{502}{m/s} for the molecules. The speed of sound in an ideal gas is $\sqrt{\gamma RT/M}$. Here $\gamma$ is a number between 1 and 1.67 that Chapter 4 finds, and for air it is 1.40. In air, then, sound moves at $\sqrt{\gamma/3} = 0.68$ times $v_\mathrm{rms}$, at every temperature. It is faster in warm air than in cold. In helium it is faster than in air by the factor 2.9, which is why a voice sounds higher after a breath of helium.
+Why is sound so fast, and why is it faster in warm air? A sound wave in a gas passes from molecule to molecule by their hits. So it cannot travel faster than the molecules that carry it. @ex:gas-air-speed found the two speeds to be close: \qty{343}{m/s} for sound in air at \qty{20}{°C}, and \qty{502}{m/s} for the molecules. The speed of sound in an ideal gas is $\sqrt{\gamma RT/M}$. Here $\gamma$ is a number between 1 and 1.67 that Chapter 4 finds, and for air it is 1.40. In air, then, sound moves at $\sqrt{\gamma/3} = 0.68$ times $v_\mathrm{rms}$, at every temperature. It is faster in warm air than in cold. In helium it is faster than in air by the factor 2.9, which is why a voice sounds higher after a breath of helium. Do not try this: helium holds no oxygen, and a person who breathes it can faint without a warning.
 
 ## Light molecules escape
 

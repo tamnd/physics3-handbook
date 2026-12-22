@@ -25,4 +25,5 @@ def exr_syringe(c):
     f.axes("V", "p", "mL", "kPa", xticks=[0, 10, 20, 30, 40, 50, 60, 70], yticks=[0, 100, 200, 300], over=0.15)
     for v, p in zip(V, P):
         f.point(v, p, color="accent", r=2.4)
-        c.label(f(v, p), f"{p:.1f}", pos="above right", gap=3)
+        # the top reading goes to the right of its dot, clear of the grid line of 300
+        c.label(f(v, p), f"{p:.1f}", pos="right" if p > 250 else "above right", gap=3)

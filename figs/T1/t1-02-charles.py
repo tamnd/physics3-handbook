@@ -33,7 +33,9 @@ def charles(a, b):
         f.curve(line, -T0, 0, color=shade(i), width=style.VECTOR, dash="dashed")
         f.curve(line, 0, 100, color=shade(i), width=style.CURVE)
     f.point(-T0, 0, color="ink", r=2.2)
-    a.label(f(-T0, 0), r"-273.15", pos="above left", gap=3)
+    # below the numbers of the axis, between -300 and -200, with a short leader to the dot
+    a.path([f(-T0 + 4, -0.12), f(-252, -0.52)], color="ink", width=style.CTRL)
+    a.label(f(-252, -0.52), r"-273.15", pos="below", gap=1.5)
     a.caption = "fixed pressure"
 
     g = ph.Frame(b, (0, 400), (0, 225), box=(0, 0, 2.2, 1.9))

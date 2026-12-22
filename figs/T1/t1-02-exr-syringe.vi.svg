@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.03pt" height="164.58pt" viewBox="0 0 278.03 164.58">
 <!-- figure t1-02-exr-syringe from figs/T1/t1-02-exr-syringe.py, function exr_syringe; fig:gas-exr-syringe -->
-<metadata id="m3-figure">{"name": "t1-02-exr-syringe", "source": "figs/T1/t1-02-exr-syringe.py", "function": "exr_syringe", "labels": ["fig:gas-exr-syringe"], "sha256": "e4976515bb3569b6e1b00bb5e5882a7ded2e8bf540a1a5d526bfcab85b1fb803", "sidecar": "a906461f98a23c52122d5348388731645e22874fc66b9b816dc9f09ce92a3590", "alt": "Simulated readings. A graph of the pressure in a closed syringe in kilopascals, from 0 to 300, against the reading of its scale in millilitres, from 0 to 70. Five points fall along a curve: 101.2 at 60, 120.9 at 50, 149.5 at 40, 196.2 at 30 and 285.2 at 20 millilitres."}</metadata>
+<metadata id="m3-figure">{"name": "t1-02-exr-syringe", "source": "figs/T1/t1-02-exr-syringe.py", "function": "exr_syringe", "labels": ["fig:gas-exr-syringe"], "sha256": "13fb1ab9d0174753f35659ee523df19b8fa86453bc091fa36b7c8a8caa8c53e6", "sidecar": "a906461f98a23c52122d5348388731645e22874fc66b9b816dc9f09ce92a3590", "alt": "Simulated readings. A graph of the pressure in a closed syringe in kilopascals, from 0 to 300, against the reading of its scale in millilitres, from 0 to 70. Five points fall along a curve: 101.2 at 60, 120.9 at 50, 149.5 at 40, 196.2 at 30 and 285.2 at 20 millilitres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -222,10 +222,10 @@
 <use xlink:href="#glyph-1-7" x="128.602" y="59.092"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="83.664" y="19.487"/>
-<use xlink:href="#glyph-1-12" x="87.819" y="19.487"/>
-<use xlink:href="#glyph-1-10" x="91.974" y="19.487"/>
-<use xlink:href="#glyph-1-6" x="96.129" y="19.487"/>
-<use xlink:href="#glyph-1-7" x="98.094" y="19.487"/>
+<use xlink:href="#glyph-1-7" x="84.511" y="26.59"/>
+<use xlink:href="#glyph-1-12" x="88.666" y="26.59"/>
+<use xlink:href="#glyph-1-10" x="92.821" y="26.59"/>
+<use xlink:href="#glyph-1-6" x="96.976" y="26.59"/>
+<use xlink:href="#glyph-1-7" x="98.942" y="26.59"/>
 </g>
 </svg>

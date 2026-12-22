@@ -22,4 +22,4 @@ def predict(c):
         c.path([f(t, 0), f(t, 300)], color="muted", width=style.CTRL, dash="dashed")
         c.text(f(t, 300), "?", pos="above", gap=2)
     f.point(30, 220, color="accent", r=2.4)
-    c.label(f(30, 220), r"220\ \mathrm{kPa}", pos="below", gap=4)
+    c.label(f(30, 220), r"220\ \mathrm{kPa}", pos="above", gap=4)

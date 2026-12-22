@@ -1,7 +1,7 @@
 ---
 title: Nhiệt độ và tốc độ của các phân tử
 source: content/T1-thermal-physics/02-the-ideal-gas/04-gas-kinetic-temperature.md
-source_hash: "a00ef09f"
+source_hash: "4c016689"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ $$ v_\mathrm{rms} = \sqrt{\frac{3 \times \qty{8.314}{J/(mol.K)} \times \qty{300}
 
 ## Âm thanh và tốc độ của các phân tử
 
-Vì sao âm thanh đi nhanh thế, và vì sao trong không khí ấm nó còn nhanh hơn? Sóng âm trong chất khí được chuyền từ phân tử này sang phân tử khác qua các va chạm. Nên nó không thể nhanh hơn chính các phân tử mang nó. @ex:gas-air-speed đã thấy hai tốc độ này khá gần nhau: \qty{343}{m/s} với âm thanh trong không khí ở \qty{20}{°C}, và \qty{502}{m/s} với các phân tử. Tốc độ âm thanh trong khí lí tưởng là $\sqrt{\gamma RT/M}$. Ở đây $\gamma$ là một số từ 1 đến 1,67 mà Chương 4 sẽ tìm, với không khí thì bằng 1,40. Vậy trong không khí, âm thanh đi với tốc độ bằng $\sqrt{\gamma/3} = 0{,}68$ lần $v_\mathrm{rms}$, ở mọi nhiệt độ. Không khí càng ấm thì âm thanh càng nhanh. Trong heli, âm thanh nhanh gấp 2,9 lần trong không khí, nên giọng nói nghe cao hẳn lên sau khi hít một hơi heli.
+Vì sao âm thanh đi nhanh thế, và vì sao trong không khí ấm nó còn nhanh hơn? Sóng âm trong chất khí được chuyền từ phân tử này sang phân tử khác qua các va chạm. Nên nó không thể nhanh hơn chính các phân tử mang nó. @ex:gas-air-speed đã thấy hai tốc độ này khá gần nhau: \qty{343}{m/s} với âm thanh trong không khí ở \qty{20}{°C}, và \qty{502}{m/s} với các phân tử. Tốc độ âm thanh trong khí lí tưởng là $\sqrt{\gamma RT/M}$. Ở đây $\gamma$ là một số từ 1 đến 1,67 mà Chương 4 sẽ tìm, với không khí thì bằng 1,40. Vậy trong không khí, âm thanh đi với tốc độ bằng $\sqrt{\gamma/3} = 0{,}68$ lần $v_\mathrm{rms}$, ở mọi nhiệt độ. Không khí càng ấm thì âm thanh càng nhanh. Trong heli, âm thanh nhanh gấp 2,9 lần trong không khí, nên giọng nói nghe cao hẳn lên sau khi hít một hơi heli. Đừng tự thử: heli không chứa ôxi, nên người hít nó có thể ngất đi mà không thấy dấu hiệu gì trước.
 
 ## Các phân tử nhẹ thoát ra
 
