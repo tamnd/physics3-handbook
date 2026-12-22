@@ -1420,6 +1420,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # A1 chapter 6, section 06 (part D)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the angle of a direction from the axis of a camera
       - scope: F3/01-vectors-complex
         meaning: the length of a vector
       # F3 chapter 4, Multiple integrals
@@ -1549,6 +1552,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the length of the arched body
+      # A1 chapter 6, section 06 (part D)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the length of an object of known size, for the scale of a camera
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a square
@@ -2099,6 +2105,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: half of the angle that the arc spans
+      # A1 chapter 6, section 06 (part D)
+      - scope: A1/06-distances-to-the-stars
+        meaning: the angle by which a baseline is turned from square on to the line of sight
       - scope: E1/06-current
         meaning: the temperature coefficient of the resistivity
       # F1 chapter 3, Units and dimensions
@@ -2833,3 +2842,48 @@ symbols:
     macro: 'a_\mathrm{T}'
     meaning: the half-width of a triangular distribution
     volume: F2
+  # A1 chapter 6, section 06 (part D)
+  - latex: '\Delta n'
+    macro: '\Delta n'
+    meaning: the shift in pixels of a near object against a far one between two photos
+    volume: A1
+  - latex: 'n_\mathrm{A}'
+    macro: 'n_\mathrm{A}'
+    meaning: the pixels from a mark on a far hill to a tower in the photo from the end A of a baseline
+    volume: A1
+  - latex: 'n_\mathrm{B}'
+    macro: 'n_\mathrm{B}'
+    meaning: the pixels from a mark on a far hill to a tower in the photo from the end B of a baseline
+    volume: A1
+  - latex: '\theta_\mathrm{px}'
+    macro: '\theta_\mathrm{px}'
+    meaning: the angular scale of a camera, the angle of one pixel near the middle of a photo
+    volume: A1
+  - latex: 'n_\mathrm{c}'
+    macro: 'n_\mathrm{c}'
+    meaning: the pixels that an object of known size spans in a photo
+    volume: A1
+  - latex: 'd_\mathrm{c}'
+    macro: 'd_\mathrm{c}'
+    meaning: the distance of an object of known size, for the scale of a camera
+    volume: A1
+  - latex: 'd_\mathrm{H}'
+    macro: 'd_\mathrm{H}'
+    meaning: the distance of a far hill behind a tower
+    volume: A1
+  - latex: 'd_0'
+    macro: 'd_0'
+    meaning: the distance of a tower from its shift against a hill, without the correction for the hill
+    volume: A1
+  - latex: 'd_\mathrm{map}'
+    macro: 'd_\mathrm{map}'
+    meaning: a distance read from a map
+    volume: A1
+  - latex: 'n_\mathrm{w}'
+    macro: 'n_\mathrm{w}'
+    meaning: the width of a photo in pixels
+    volume: A1
+  - latex: '\theta_\mathrm{w}'
+    macro: '\theta_\mathrm{w}'
+    meaning: the field of view of a camera across the width of a photo
+    volume: A1
