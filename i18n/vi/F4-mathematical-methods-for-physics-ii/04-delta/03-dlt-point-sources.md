@@ -1,7 +1,7 @@
 ---
 title: Nguồn điểm
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/03-dlt-point-sources.md
-source_hash: "00000000"
+source_hash: "24bd6cd7"
 translator: agent
 reviewed_by: ""
 ---

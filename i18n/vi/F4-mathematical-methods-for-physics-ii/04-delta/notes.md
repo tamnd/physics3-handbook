@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/notes.md
-source_hash: "00000000"
+source_hash: "7fd964a4"
 translator: agent
 reviewed_by: ""
 ---

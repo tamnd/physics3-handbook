@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/summary.md
-source_hash: "00000000"
+source_hash: "9d1d1526"
 translator: agent
 reviewed_by: ""
 ---

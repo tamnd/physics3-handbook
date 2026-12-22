@@ -1,7 +1,7 @@
 ---
 title: Cú đẩy không có bề dài
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/01-dlt-impulse.md
-source_hash: "00000000"
+source_hash: "ab09dbf8"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Các quy tắc của hàm delta
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/02-dlt-rules.md
-source_hash: "00000000"
+source_hash: "4bbf9152"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/exercises.md
-source_hash: "00000000"
+source_hash: "26b08dff"
 translator: agent
 reviewed_by: ""
 ---

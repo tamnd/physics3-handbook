@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/solutions.md
-source_hash: "00000000"
+source_hash: "8864356b"
 translator: agent
 reviewed_by: ""
 ---
