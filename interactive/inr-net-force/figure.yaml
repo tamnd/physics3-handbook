@@ -1,0 +1,71 @@
+# S14, chapter 6, fig:inr-net-force. A box of 60 kg (made up) slides to the right on a floor with no friction, and two
+# hands push it along its line of motion: the back hand forward, the front hand backward. The net force is the forward
+# push minus the backward push, and the box has a = F_net / m. It starts at 2.0 m/s and is drawn once each second, at
+# t = 0, 1, 2 and 3 s, as the still figs/S14/s14-06-net-force.py (net_x and net_v of _s14_06a: 2 squares a step, and
+# 0, +0.5 and -0.5 squares a step squared, here with 1 m a square and 1 s a step). The start values, 30 N each way, are
+# panel (a) of the still: balanced pushes, the same velocity. 40 N and 10 N give panel (b), 10 N and 40 N panel (c).
+inputs:
+  - key: Ff
+    label:
+      en: "Push of the back hand, forward, <var>F</var><sub>1</sub> (N)"
+      vi: "Lực đẩy của tay phía sau, hướng về phía trước, <var>F</var><sub>1</sub> (N)"
+    min: 0
+    max: 40
+    step: 1
+    start: 30
+  - key: Fb
+    label:
+      en: "Push of the front hand, backward, <var>F</var><sub>2</sub> (N)"
+      vi: "Lực đẩy của tay phía trước, hướng về phía sau, <var>F</var><sub>2</sub> (N)"
+    min: 0
+    max: 40
+    step: 1
+    start: 30
+readout:
+  - key: Fnet
+    label:
+      en: "Net force, forward positive, <var>F</var><sub>net</sub> = <var>F</var><sub>1</sub> − <var>F</var><sub>2</sub>"
+      vi: "Hợp lực, chiều dương hướng về phía trước, <var>F</var><sub>net</sub> = <var>F</var><sub>1</sub> − <var>F</var><sub>2</sub>"
+    unit: "N"
+    digits: 0
+  - key: a
+    label:
+      en: "Acceleration of the box, <var>a</var>"
+      vi: "Gia tốc của cái hộp, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: v3
+    label:
+      en: "Velocity at the last picture"
+      vi: "Vận tốc ở hình cuối cùng"
+    unit: "m/s"
+    digits: 2
+say:
+  same:
+    en: "The two pushes balance, so the net force is zero. On a floor with no friction the box moves the same distance each second, and its velocity stays {v3} m/s."
+    vi: "Hai lực đẩy cân bằng nhau, nên hợp lực bằng không. Trên sàn không có ma sát, cái hộp đi được cùng một quãng đường mỗi giây, và vận tốc của nó giữ nguyên {v3} m/s."
+  grows:
+    en: "The net force is {Fsize} N and points forward. On a floor with no friction the distances grow, and the velocity grows by {asize} m/s each second, to {v3} m/s."
+    vi: "Hợp lực bằng {Fsize} N và hướng về phía trước. Trên sàn không có ma sát, các quãng đường tăng lên, và vận tốc tăng thêm {asize} m/s mỗi giây, tới {v3} m/s."
+  shrinks:
+    en: "The net force is {Fsize} N and points backward. On a floor with no friction the distances shrink, and the velocity shrinks by {asize} m/s each second, to {v3} m/s."
+    vi: "Hợp lực bằng {Fsize} N và hướng về phía sau. Trên sàn không có ma sát, các quãng đường giảm đi, và vận tốc giảm đi {asize} m/s mỗi giây, còn {v3} m/s."
+checks:
+  # panel (a) of the still: 30 N each way, the net force is zero, and the box keeps 2.0 m/s (places 0, 2, 4, 6 m)
+  - in: {}
+    out: {Fnet: 0, a: 0, v3: 2, x3: 6, say: same}
+  # panel (b): 40 N forward and 10 N backward, +30 N, a = 30/60 = 0.5 m/s^2; places 0, 2.25, 5, 8.25 m
+  - in: {Ff: 40, Fb: 10}
+    out: {Fnet: 30, a: 0.5, v3: 3.5, x3: 8.25, say: grows}
+  # panel (c): 10 N forward and 40 N backward, -30 N, a = -0.5 m/s^2; places 0, 1.75, 3, 3.75 m
+  - in: {Ff: 10, Fb: 40}
+    out: {Fnet: -30, Fsize: 30, a: -0.5, v3: 0.5, x3: 3.75, say: shrinks}
+  # fig:inr-one-line (b): 30 N one way and 20 N the other give +10 N
+  - in: {Ff: 30, Fb: 20}
+    out: {Fnet: 10, a: 0.16666666666666666, v3: 2.5, say: grows}
+  # chk:inr-force 2: 20 N to the right and 12 N to the left give +8 N
+  - in: {Ff: 20, Fb: 12}
+    out: {Fnet: 8, say: grows}
+  # the end of the sliders: -40 N, a = -2/3 m/s^2, and the box just stops at the last picture (places 0, 1.67, 2.67, 3 m)
+  - in: {Ff: 0, Fb: 40}
+    out: {Fnet: -40, v3: 0, x3: 3, say: shrinks}

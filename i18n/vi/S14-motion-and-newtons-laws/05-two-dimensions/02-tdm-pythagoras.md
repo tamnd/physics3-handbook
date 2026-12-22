@@ -18,7 +18,7 @@ Vectơ và hai thành phần của nó tạo thành một tam giác vuông, và 
 $$ v = \sqrt{v_x^2 + v_y^2} . $$ {#eq:tdm-pythagoras}
 Quy tắc này chỉ đúng khi hai thành phần vuông góc với nhau.
 
-Một máy bay không người lái bay về phía trước với $v_x = \qty{8}{m/s}$ và bay lên với $v_y = \qty{6}{m/s}$ (bịa ra), hình (a). Tốc độ của nó là $v = \sqrt{8^2 + 6^2} = \sqrt{100} = \qty{10}{m/s}$. Ở hình (b), các thành phần là $v_x = \qty{-4}{m/s}$ và $v_y = \qty{-3}{m/s}$. Bình phương của chúng là dương, nên $v = \sqrt{16 + 9} = \qty{5}{m/s}$. Dấu của các thành phần cho hướng; độ lớn không bao giờ âm. Với cuộc đi bộ của @ex:tdm-walk, $\sqrt{3{,}0^2 + 4{,}0^2} = \qty{5.0}{km}$, đúng chiều dài mà cây thước đã cho.
+Một máy bay không người lái bay về phía trước với $v_x = \qty{8}{m/s}$ và bay lên với $v_y = \qty{6}{m/s}$ (số liệu giả định), hình (a). Tốc độ của nó là $v = \sqrt{8^2 + 6^2} = \sqrt{100} = \qty{10}{m/s}$. Ở hình (b), các thành phần là $v_x = \qty{-4}{m/s}$ và $v_y = \qty{-3}{m/s}$. Bình phương của chúng là dương, nên $v = \sqrt{16 + 9} = \qty{5}{m/s}$. Dấu của các thành phần cho hướng; độ lớn không bao giờ âm. Với cuộc đi bộ của @ex:tdm-walk, $\sqrt{3{,}0^2 + 4{,}0^2} = \qty{5.0}{km}$, đúng chiều dài mà cây thước đã cho.
 
 ::: figure fig:tdm-grid-parts {fig=s14-05-grid-parts width=0.9}
 Một vận tốc và các thành phần vuông góc của nó trên giấy kẻ ô, một ô ứng với \qty{1}{m/s}. (a) Các thành phần \qty{8}{m/s} và \qty{6}{m/s} cho độ lớn \qty{10}{m/s}. (b) Các thành phần \qty{-4}{m/s} và \qty{-3}{m/s} cho độ lớn \qty{5}{m/s}.
@@ -37,7 +37,7 @@ Ba tam giác vuông với các thành phần 4 và 3, 8 và 6, và 12 và 9. M�
 Bạn cũng có thể đi theo chiều ngược lại. Khi bạn biết độ lớn của một vectơ và tỉ số của các thành phần của nó, một tam giác có cùng hình dạng cho các thành phần.
 
 ::: example ex:tdm-climb (Các thành phần từ một độ lớn và một tỉ số)
-Một máy bay không người lái bay lên với \qty{6.5}{m/s} dọc theo một đường thẳng. Đường này lên cao 5 mét cho mỗi 12 mét theo phương ngang (bịa ra). Tìm $v_x$ theo phương ngang và $v_y$ hướng lên.
+Một máy bay không người lái bay lên với \qty{6.5}{m/s} dọc theo một đường thẳng. Đường này lên cao 5 mét cho mỗi 12 mét theo phương ngang (số liệu giả định). Tìm $v_x$ theo phương ngang và $v_y$ hướng lên.
 
 Hình dạng: một tam giác với các thành phần 12 và 5 có cạnh dài $\sqrt{12^2 + 5^2} = \sqrt{169} = 13$.
 

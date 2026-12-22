@@ -12,10 +12,10 @@ Một số đại lượng chỉ cần một con số và một đơn vị. Nh�
 
 Một **đại lượng vô hướng** là một đại lượng chỉ có độ lớn: một khối lượng \qty{2}{kg}, một thời gian \qty{5}{s}, một quãng đường \qty{700}{m}. Một **vectơ** là một đại lượng có độ lớn và hướng: một độ dịch chuyển \qty{500}{m} về phía bắc, một vận tốc \qty{10}{m/s} về phía đông. Trong sách in, một vectơ được viết bằng một chữ in đậm, đứng, như $\mathbf{v}$. Độ lớn của nó được viết bằng cùng chữ đó in nghiêng, $v$, và một độ lớn không bao giờ âm. Trên một đường thẳng, ở Chương 2, một dấu cho biết chiều. Trong một mặt phẳng có nhiều hơn hai hướng, nên ta vẽ một mũi tên. Chiều dài của mũi tên chỉ độ lớn theo một tỉ lệ, và mũi tên chỉ theo hướng đó.
 
-@fig:tdm-map-walk cho thấy vì sao sự khác nhau này quan trọng. Một người đi bộ đi \qty{200}{m} về phía đông, \qty{300}{m} về phía bắc và \qty{200}{m} về phía đông dọc theo các con phố (bịa ra). Quãng đường đã đi là một đại lượng vô hướng: $200 + 300 + 200 = \qty{700}{m}$. Độ dịch chuyển là một vectơ: mũi tên từ điểm xuất phát tới điểm kết thúc. Trên bản đồ, với các ô vuông \qty{100}{m}, nó là 4 ô về phía đông và 3 ô về phía bắc. Một cây thước cho 5 ô, nên nó là \qty{500}{m}. Quãng đường phụ thuộc vào đường đi, nhưng độ dịch chuyển thì không.
+@fig:tdm-map-walk cho thấy vì sao sự khác nhau này quan trọng. Một người đi bộ đi \qty{200}{m} về phía đông, \qty{300}{m} về phía bắc và \qty{200}{m} về phía đông dọc theo các con phố (số liệu giả định). Quãng đường đã đi là một đại lượng vô hướng: $200 + 300 + 200 = \qty{700}{m}$. Độ dịch chuyển là một vectơ: mũi tên từ điểm xuất phát tới điểm kết thúc. Trên bản đồ, với các ô vuông \qty{100}{m}, nó là 4 ô về phía đông và 3 ô về phía bắc. Một cây thước cho 5 ô, nên nó là \qty{500}{m}. Quãng đường phụ thuộc vào đường đi, nhưng độ dịch chuyển thì không.
 
 ::: figure fig:tdm-map-walk {fig=s14-05-map-walk width=0.9}
-Một cuộc đi bộ dọc theo các con phố trên một bản đồ với các ô vuông \qty{100}{m} (bịa ra). Đường đi dài \qty{700}{m}. Độ dịch chuyển, mũi tên từ điểm xuất phát tới điểm kết thúc, dài \qty{500}{m}.
+Một cuộc đi bộ dọc theo các con phố trên một bản đồ với các ô vuông \qty{100}{m} (số liệu giả định). Đường đi dài \qty{700}{m}. Độ dịch chuyển, mũi tên từ điểm xuất phát tới điểm kết thúc, dài \qty{500}{m}.
 :::
 
 ## Cộng bằng cách nối đầu với đuôi
@@ -32,7 +32,7 @@ Hình (b) vẽ hai mũi tên theo thứ tự ngược lại. Tổng là cùng m�
 
 Vectơ $-\mathbf{B}$ có độ lớn của $\mathbf{B}$ và hướng ngược lại. Để trừ một vectơ, hãy cộng vectơ ngược của nó: $\mathbf{A} - \mathbf{B} = \mathbf{A} + (-\mathbf{B})$.
 
-Một ô tô rẽ qua một góc phố với tốc độ đều \qty{10}{m/s} (bịa ra), @fig:tdm-subtract. Trước góc phố, vận tốc $\mathbf{v}_1$ của nó hướng về phía đông. Sau góc phố, vận tốc $\mathbf{v}_2$ của nó hướng về phía bắc. Sự thay đổi của vận tốc là
+Một ô tô rẽ qua một góc phố với tốc độ đều \qty{10}{m/s} (số liệu giả định), @fig:tdm-subtract. Trước góc phố, vận tốc $\mathbf{v}_1$ của nó hướng về phía đông. Sau góc phố, vận tốc $\mathbf{v}_2$ của nó hướng về phía bắc. Sự thay đổi của vận tốc là
 $$ \Delta\mathbf{v} = \mathbf{v}_2 - \mathbf{v}_1 = \mathbf{v}_2 + (-\mathbf{v}_1) . $$ {#eq:tdm-vel-change}
 Vẽ $\mathbf{v}_2$, rồi vẽ $-\mathbf{v}_1$ từ đầu của nó, hướng về phía tây. Mũi tên $\Delta\mathbf{v}$ hướng về phía tây bắc, và một cây thước cho khoảng \qty{14}{m/s}. Tốc độ không thay đổi, nhưng vận tốc thì có, vì hướng của nó thay đổi. Ở Chương 3, một sự thay đổi của vận tốc trong một khoảng thời gian là một gia tốc. Vậy một ô tô rẽ với tốc độ đều có một gia tốc.
 

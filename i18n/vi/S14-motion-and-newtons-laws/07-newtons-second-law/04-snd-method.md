@@ -27,7 +27,7 @@ Năm bước cho một cái hộp mà một người đẩy dọc theo sàn nhà
 ## Một ô tô tăng tốc
 
 ::: example ex:snd-car (Một ô tô tăng tốc)
-Ô tô của @ex:inr-car có khối lượng $m = \qty{1300}{kg}$. Nó chạy với tốc độ đều \qty{100}{km/h}, với lực cản của không khí \qty{320}{N} và lực cản lăn \qty{130}{N}. Người lái xe nhấn bàn đạp ga, và lực đẩy về phía trước của mặt đường lên các lốp xe tăng lên \qty{1750}{N} (các giá trị bịa ra). Tìm gia tốc của ô tô, và thời gian nó cần để đạt \qty{110}{km/h} nếu các lực giữ nguyên.
+Ô tô của @ex:inr-car có khối lượng $m = \qty{1300}{kg}$. Nó chạy với tốc độ đều \qty{100}{km/h}, với lực cản của không khí \qty{320}{N} và lực cản lăn \qty{130}{N}. Người lái xe nhấn bàn đạp ga, và lực đẩy về phía trước của mặt đường lên các lốp xe tăng lên \qty{1750}{N} (các số liệu giả định). Tìm gia tốc của ô tô, và thời gian nó cần để đạt \qty{110}{km/h} nếu các lực giữ nguyên.
 
 *Một vật:* ô tô. *Các lực tác dụng lên nó:* lực đẩy về phía trước của mặt đường, lực cản của không khí, lực cản lăn, trọng lượng và lực đẩy lên của mặt đường, @fig:snd-car. *Một trục:* dọc theo mặt đường, chiều dương hướng về phía trước. Ô tô luôn ở trên mặt đường, nên trọng lượng của nó và lực đẩy lên của mặt đường cân bằng nhau.
 

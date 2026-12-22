@@ -1,0 +1,63 @@
+# S14, chapter 9, fig:wgt-bridge. One book on a support that gets stiffer and stiffer: a soft spring, a thin board, a
+# table. The reader sets the stiffness k on a log scale. The book (2.0 kg, the book of ex:wgt-book-push, g = 9.81 m/s^2)
+# is at rest and nothing else pushes on it, so the support pushes up with the weight, 19.62 N, for every k; the dent
+# that gives this push is x = m g / k, and it shrinks as k grows. The start value, a soft spring of 100 N/m, is panel (a)
+# of the still figs/S14/s14-09-bridge.py; stiffer values give its panels (b) and (c). The text gives no stiffness:
+# the values of k here are rough, for a spring, a board and a table top.
+inputs:
+  - key: lk
+    label:
+      en: "Stiffness of the support, <var>k</var> (on a log scale, 10<sup>2</sup> to 10<sup>7</sup> N/m)"
+      vi: "Độ cứng của vật đỡ, <var>k</var> (theo thang logarit, từ 10<sup>2</sup> đến 10<sup>7</sup> N/m)"
+    min: 2
+    max: 7
+    step: 0.05
+    start: 2
+readout:
+  - key: k
+    label:
+      en: "Stiffness, <var>k</var>"
+      vi: "Độ cứng, <var>k</var>"
+    unit: "N/m"
+    digits: 0
+  - key: x
+    label:
+      en: "Dent, <var>x</var> = <var>m</var><var>g</var>/<var>k</var>"
+      vi: "Vết lõm, <var>x</var> = <var>m</var><var>g</var>/<var>k</var>"
+    unit: "mm"
+    digits: 3
+  - key: FN
+    label:
+      en: "Normal force, <var>F</var><sub>N</sub> = <var>k</var><var>x</var>"
+      vi: "Phản lực pháp tuyến, <var>F</var><sub>N</sub> = <var>k</var><var>x</var>"
+    unit: "N"
+    digits: 2
+  - key: Fg
+    label:
+      en: "Weight, <var>F</var><sub>g</sub>"
+      vi: "Trọng lượng, <var>F</var><sub>g</sub>"
+    unit: "N"
+    digits: 2
+say:
+  spring:
+    en: "A soft spring: the book presses it down by {x} mm, easy to see. The book is at rest and nothing else pushes on it, so the spring pushes up with the weight, {FN} N."
+    vi: "Lò xo mềm: quyển sách ép nó xuống {x} mm, dễ thấy. Quyển sách đứng yên và không có vật nào khác đẩy nó, nên lò xo đẩy lên bằng trọng lượng, {FN} N."
+  board:
+    en: "A thin board: it bends by {x} mm under the book. The book is at rest and nothing else pushes on it, so the board pushes up with the weight, {FN} N."
+    vi: "Tấm ván mỏng: nó võng xuống {x} mm dưới quyển sách. Quyển sách đứng yên và không có vật nào khác đẩy nó, nên tấm ván đẩy lên bằng trọng lượng, {FN} N."
+  table:
+    en: "A table: its top bends by only {x} mm, too little to see. The book is at rest and nothing else pushes on it, so the table still pushes up with the weight, {FN} N."
+    vi: "Mặt bàn: nó chỉ võng xuống {x} mm, quá nhỏ để thấy. Quyển sách đứng yên và không có vật nào khác đẩy nó, nên mặt bàn vẫn đẩy lên bằng trọng lượng, {FN} N."
+checks:
+  # the start: a soft spring of 100 N/m, x = 2.0 x 9.81 / 100 m = 196.2 mm, F_N = k x = m g = 19.62 N
+  - in: {}
+    out: {k: 100, x: 196.20000000000002, FN: 19.62, Fg: 19.62, say: spring}
+  # a board, k = 10^4.5 N/m: x = 0.620 mm, the same push
+  - in: {lk: 4.5}
+    out: {k: 31622.776601683792, x: 0.6204388769250361, FN: 19.62, say: board}
+  # a table, k = 10^6 N/m: x = 0.01962 mm
+  - in: {lk: 6}
+    out: {k: 1000000, x: 0.019620000000000002, FN: 19.62, say: table}
+  # the end of the slider, k = 10^7 N/m: x = 0.001962 mm
+  - in: {lk: 7}
+    out: {x: 0.001962, FN: 19.62, say: table}
