@@ -33,7 +33,7 @@ def depth(level, m):
     return lo
 
 
-LEVEL = {1: 0.12, 3: 0.12, 10: 0.12, 30: 0.12, 60: 0.35}   # where each curve carries its name
+LEVEL = {1: 0.12, 3: 0.12, 10: 0.12, 30: 0.12, 60: 0.4}   # where each curve carries its name
 
 ALT = ("Two graphs. (a) The temperature, from T_0 to T_s, against the depth from 0 to 40 millimetres, at 1, 3, 10, "
        "30 and 60 minutes. Each curve starts at T_s at the face and falls to T_0; the later the time, the deeper "
@@ -48,7 +48,8 @@ def collapse(a, b):
                   yticklabels=["T_0", "", r"T_\mathrm{s}"])
     for m, col in zip(MIN, COL):
         a.curve([(k / 5, rise(k / 5, m)) for k in range(201)], color=col)
-        a.label((depth(LEVEL[m], m), LEVEL[m]), rf"\text{{{m}}}", pos="right", color=col, size="footnotesize")
+        a.label((depth(LEVEL[m], m), LEVEL[m]), rf"\text{{{m}}}", pos="above right" if m == 60 else "right", color=col,
+                size="footnotesize")
     a.label((40, 0.9), r"t\ (\mathrm{min})", pos="left", color="mutedtext")
     a.caption = "against the depth"
     ph.plot_frame(b, 0, 4, 0, 1, x=r"x/\sqrt{Dt}", y="T", xticks=[0, 1, 2, 3, 4], yticks=[0, 0.5, 1],
