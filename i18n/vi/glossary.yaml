@@ -3280,6 +3280,46 @@ entries:
     home: F2
     source: university textbooks
     note: TCVN 6165:2009 (VIM), 2.30, has độ không đảm bảo đo chuẩn; độ bất định is shorter and in use in textbooks
+  # F2, chapter 2
+  - en: rectangular distribution
+    vi: phân bố chữ nhật
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.7
+    note: the standard has phân bố đều hoặc hình chữ nhật; the uniform distribution of probability books is the same density
+  - en: triangular distribution
+    vi: phân bố tam giác
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.9
+    note: the standard has the long form phân bố hình tam giác
+  - en: U-shaped distribution
+    vi: phân bố hình chữ U
+    home: F2
+    source: translation of the English term
+    note: calibration guides in Vietnam write phân bố hình U; the arcsine distribution of probability books
+  - en: half-width
+    vi: nửa độ rộng
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.5
+    note: the half of the width of the interval in which a quantity lies; bán rộng is also met
+  - en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.26
+    note: the full form is sai số đo cho phép lớn nhất; giới hạn sai số is also used
+  - en: calibration certificate
+    vi: giấy chứng nhận hiệu chuẩn
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.3
+  - en: sampling rate
+    vi: tần số lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the number of samples a second; tốc độ lấy mẫu is also met
+  - en: sampling interval
+    vi: chu kì lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the time between two samples, the inverse of the sampling rate; khoảng lấy mẫu is also met
   # F3, chapter 3
   - en: mass element
     vi: phần tử khối lượng
@@ -3559,6 +3599,16 @@ entries:
     home: F3
     source: university textbooks
     note: the mass per unit time and unit area, rho v
+  - en: mode shape
+    vi: dạng mode
+    home: F3
+    source: university textbooks
+    note: the pattern of the sizes of the shifts in a normal mode (mode chuẩn of M2); dạng dao động is also in use
+  - en: zero mode
+    vi: mode không
+    home: F3
+    source: university textbooks
+    note: a mode of zero frequency, a motion of the whole body with no restoring force
   - en: steady flow
     vi: dòng chảy ổn định
     home: F3
@@ -3623,6 +3673,26 @@ entries:
     source: translation of the English term
     note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
   # F1, chapter 1
+  - en: ground reaction force
+    vi: phản lực của mặt đất
+    home: B1
+    source: Vietnamese sports science texts
+    note: the force of the ground on the feet; a force plate measures its vertical part
+  - en: flight time
+    vi: thời gian bay
+    home: B1
+    source: university textbooks
+    note: of a jump, from take-off to landing; the same Vietnamese term as time of flight in M1
+  - en: spring-mass model
+    vi: mô hình lò xo khối lượng
+    home: B1
+    source: translation of the English term
+    note: a point mass on a massless linear spring leg, the model of running and hopping
+  - en: leg stiffness
+    vi: độ cứng của chân
+    home: B1
+    source: translation of the English term
+    note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1
@@ -3714,3 +3784,19 @@ entries:
     home: F3
     source: university textbooks
     note: to combine independent uncertainties as the square root of the sum of their squares
+  # F3, chapter 12
+  - en: "Newton's law of cooling"
+    vi: định luật làm nguội Newton
+    home: F3
+    source: university textbooks
+    note: the rate of cooling of a body in proportion to its excess of temperature over its surroundings
+  - en: exponential relaxation
+    vi: hồi phục hàm mũ
+    home: F3
+    source: university textbooks
+    note: the approach of a quantity to a steady value along an exponential with one time constant
+  - en: direction field
+    vi: trường hướng
+    home: F3
+    source: university textbooks
+    note: the short segments with the slope that a first-order equation gives at the points of a grid

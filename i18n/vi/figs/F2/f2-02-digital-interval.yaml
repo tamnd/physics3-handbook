@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-02-digital-interval.py in Vietnamese.
+'(a)~the reading': '(a)~số đọc'
+'(b)~the error': '(b)~sai số'
+'true value (mm)': 'giá trị thực (mm)'
+'reading (mm)': 'số đọc (mm)'
+'error (mm)': 'sai số (mm)'
+'Two graphs against the true value from 23.20 mm to 23.25 mm. (a) The reading: a staircase whose flat steps are 0.01 mm apart, with a dashed diagonal line where the reading equals the true value passing through the middle of each step, and a brace marking the height of one step labelled delta x. (b) The error, the reading minus the true value: a sawtooth that falls from +0.005 mm to -0.005 mm across each step and jumps back up, between two dashed lines at +a and -a.': 'Hai đồ thị theo giá trị thực từ 23,20 mm đến 23,25 mm. (a) Số đọc: một hình bậc thang có các bậc phẳng cách nhau 0,01 mm, với một đường chéo nét đứt, nơi số đọc bằng giá trị thực, đi qua điểm giữa của mỗi bậc, và một dấu ngoặc đánh dấu chiều cao của một bậc, ghi delta x. (b) Sai số, tức số đọc trừ giá trị thực: một hình răng cưa giảm từ +0,005 mm xuống -0,005 mm trên mỗi bậc rồi nhảy trở lên, nằm giữa hai đường nét đứt tại +a và -a.'

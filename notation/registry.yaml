@@ -58,6 +58,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the count of heartbeats
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the number of periods timed at once
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -78,6 +81,8 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the stiffness of the spring leg
       - scope: E1/13-em-waves
         meaning: the wave number, 2 pi over the wavelength
       - scope: E1/11-inductance-ac
@@ -97,6 +102,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings that one tuner does in a year
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: a coverage factor
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -160,10 +168,15 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the voltage across the coil of a Kibble balance
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: an expanded uncertainty
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the weight of the runner
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the width of a room or of a beach
@@ -172,6 +185,8 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the landing speed without units
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: a volume
@@ -251,6 +266,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the size of the region of an electron; the distance to the Sun
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a reading of an instrument
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -355,6 +373,8 @@ symbols:
     meaning: a width
     volume: E1
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the work of one kilogram of jump muscle in one push
       - scope: E1/07-magnetic-field
         meaning: the width of a strip
       - scope: M2/06-wave-equation
@@ -447,6 +467,8 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the number of readings in the flight
       - scope: E1/07-magnetic-field
         meaning: the number of charge carriers per unit volume
       - scope: E1/06-current
@@ -492,6 +514,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: speed of sound in air, 343 m/s at 20 °C
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: the coupling of two oscillators
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -527,6 +552,9 @@ symbols:
         meaning: the length of a zigzag of a knuckleball
       - scope: F3/05-gradient
         meaning: the thermal conductivity
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: an eigenvalue
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -549,6 +577,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the water that one person uses at home in a day
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: a standard uncertainty
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -602,6 +633,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the circumference of the Earth
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a correction
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -633,6 +667,9 @@ symbols:
         meaning: the mass per area of a plate
       - scope: E1/06-current
         meaning: the conductivity
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the RMS noise of a sensor
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -769,6 +806,8 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the shortening of the leg
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: distance travelled along the path
@@ -1056,6 +1095,9 @@ symbols:
     macro: 'v_0'
     meaning: the velocity at t = 0
     volume: M2
+    local:
+      - scope: B1/02-running-and-jumping
+        meaning: the take-off speed
   - latex: 'E'
     meaning: the energy of the oscillator
     volume: M2
@@ -1080,6 +1122,9 @@ symbols:
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
     volume: M2
+    local:
+      - scope: B1/02-running-and-jumping
+        meaning: the angle of the leg from the vertical at touch-down
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -1151,10 +1196,18 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the distance of the centre of mass below the top of the arc
       - scope: E1/07-magnetic-field
         meaning: the dip angle of the field of the Earth
       - scope: F3/02-series
         meaning: the error of one reading
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: the detuning of two oscillators
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the half-width of a peak time set by the noise
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -1223,6 +1276,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the coefficient of a number in scientific notation
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: the half-width of the interval behind a reading
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the radius or the semi-major axis of the orbit of a planet
@@ -1236,6 +1292,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: vertical position, on an axis that points up
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a corrected result
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -1315,6 +1374,8 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: the length of the arched body
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the side of a square
@@ -1478,6 +1539,9 @@ symbols:
         meaning: the shape of a normal mode
       - scope: F3/01-vectors-complex
         meaning: a vector
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: a mode shape
   # M2 Oscillations and Waves, chapter 5
   - latex: 'y_j'
     macro: 'y_j'
@@ -1689,6 +1753,10 @@ symbols:
     macro: 'p(x)'
     meaning: the normal distribution
     volume: F3
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: a probability density
   - latex: '\operatorname{erf}'
     macro: '\operatorname{erf}'
     meaning: the error function
@@ -1719,6 +1787,9 @@ symbols:
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
     local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a sampling interval
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the time from opposition to quadrature
@@ -1756,6 +1827,9 @@ symbols:
     macro: 'J'
     meaning: the Jacobian determinant of a change of coordinates
     volume: F3
+    local:
+      - scope: B1/02-running-and-jumping
+        meaning: the impulse of the ground force over the push
   - latex: 'R'
     macro: 'R'
     meaning: the radius of a body
@@ -1791,6 +1865,8 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      - scope: B1/02-running-and-jumping
+        meaning: half of the angle that the arc spans
       - scope: E1/06-current
         meaning: the temperature coefficient of the resistivity
   - latex: '\mathrm{d}V'
@@ -1838,6 +1914,9 @@ symbols:
     macro: '\Delta y'
     meaning: the step of a grid from south to north
     volume: F3
+    local:
+      - scope: B1/02-running-and-jumping
+        meaning: the drop of the centre of mass in the contact
   # F3 chapter 6, Divergence and curl: new symbols
   - latex: '\nabla \cdot \mathbf{v}'
     macro: '\nabla \cdot \mathbf{v}'
@@ -1859,6 +1938,9 @@ symbols:
     macro: '\phi'
     meaning: the potential of gravity, energy per unit mass
     volume: F3
+    local:
+      - scope: B1/02-running-and-jumping
+        meaning: the fraction of the body mass in the jump muscles
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -2008,6 +2090,110 @@ symbols:
     macro: '\theta^*'
     meaning: the best angle of a throw
     volume: B1
+  # B1 Physics of Everyday Things, chapter 2
+  - latex: 't_\mathrm{f}'
+    macro: 't_\mathrm{f}'
+    meaning: the flight time of a jump
+    concept: flight-time
+    volume: B1
+  - latex: 'F_\mathrm{N}'
+    macro: 'F_\mathrm{N}'
+    meaning: the vertical force of the ground on the feet
+    concept: ground-reaction-force
+    volume: B1
+  - latex: 't_\mathrm{p}'
+    macro: 't_\mathrm{p}'
+    meaning: the push time of a jump
+    volume: B1
+  - latex: 't_\mathrm{off}'
+    macro: 't_\mathrm{off}'
+    meaning: the moment of take-off
+    volume: B1
+  - latex: '\bar F'
+    macro: '\bar F'
+    meaning: the mean ground force over the push distance
+    volume: B1
+  - latex: 'P_\mathrm{peak}'
+    macro: 'P_\mathrm{peak}'
+    meaning: the peak power of a push
+    volume: B1
+  - latex: '\bar P'
+    macro: '\bar P'
+    meaning: the mean power of a push
+    volume: B1
+  - latex: 't_\mathrm{c}'
+    macro: 't_\mathrm{c}'
+    meaning: the contact time of a step
+    volume: B1
+  - latex: 't_\mathrm{a}'
+    macro: 't_\mathrm{a}'
+    meaning: the aerial time of a step
+    volume: B1
+  - latex: 'f_\mathrm{s}'
+    macro: 'f_\mathrm{s}'
+    meaning: the step frequency
+    volume: B1
+  - latex: 'L_\mathrm{s}'
+    macro: 'L_\mathrm{s}'
+    meaning: the step length
+    volume: B1
+  - latex: '\bar F_\mathrm{c}'
+    macro: '\bar F_\mathrm{c}'
+    meaning: the mean vertical force in the contact
+    volume: B1
+  - latex: 't_\mathrm{sw}'
+    macro: 't_\mathrm{sw}'
+    meaning: the swing time of a leg
+    volume: B1
+  - latex: 'L_\mathrm{c}'
+    macro: 'L_\mathrm{c}'
+    meaning: the contact length of a step
+    volume: B1
+  - latex: 'L_0'
+    macro: 'L_0'
+    meaning: the rest length of the leg
+    volume: B1
+  - latex: 's_\mathrm{e}'
+    macro: 's_\mathrm{e}'
+    meaning: the sag of the leg under the weight
+    volume: B1
+  - latex: 'v_\mathrm{l}'
+    macro: 'v_\mathrm{l}'
+    meaning: the downward speed at touch-down
+    volume: B1
+  - latex: 'F_\mathrm{max}'
+    macro: 'F_\mathrm{max}'
+    meaning: the peak ground force in the contact
+    volume: B1
+  - latex: 'k_\mathrm{vert}'
+    macro: 'k_\mathrm{vert}'
+    meaning: the vertical stiffness of a runner
+    volume: B1
+  - latex: '\Delta L'
+    macro: '\Delta L'
+    meaning: the largest shortening of the leg
+    volume: B1
+  - latex: 'k_\mathrm{leg}'
+    macro: 'k_\mathrm{leg}'
+    meaning: the leg stiffness
+    concept: leg-stiffness
+    volume: B1
+  - latex: 'K_\mathrm{leg}'
+    macro: 'K_\mathrm{leg}'
+    meaning: the leg stiffness without units
+    volume: B1
+  - latex: 'R_i'
+    macro: 'R_i'
+    meaning: the y reading of the phone
+    volume: B1
+  - latex: 'R_0'
+    macro: 'R_0'
+    meaning: the still reading of the phone
+    volume: B1
+  - latex: 'v_k'
+    macro: 'v_k'
+    meaning: the vertical speed from the sum of the readings
+    volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
     macro: 'v_\mathrm{rms}'
@@ -2112,6 +2298,10 @@ symbols:
     macro: 'b_0'
     meaning: a coefficient of a calibration
     volume: Q1
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the length term of the maximum permissible error of a tape
   - latex: 'b_1'
     macro: 'b_1'
     meaning: a coefficient of a calibration
@@ -2126,6 +2316,10 @@ symbols:
     meaning: the Bohr radius
     concept: bohr-radius
     volume: F1
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the constant term of the maximum permissible error of a tape
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -2187,6 +2381,10 @@ symbols:
     macro: '\mathsf{I}'
     meaning: the identity matrix
     volume: F3
+    local:
+      # F3 chapter 11, Eigenvalues
+      - scope: F3/11-eigenvalues
+        meaning: the identity matrix, or the inertia tensor of a body
   - latex: '\mathsf{A}^{-1}'
     macro: '\mathsf{A}^{-1}'
     meaning: 'the inverse of $\mathsf{A}$'
@@ -2207,6 +2405,39 @@ symbols:
     macro: '\sigma_\mathrm{min}'
     meaning: the smallest stretch of a matrix
     volume: F3
+  # F3 Mathematical Methods for Physics I, chapter 11
+  - latex: '\mathbf{v}'
+    macro: '\mathbf{v}'
+    meaning: an eigenvector
+    volume: F3
+  - latex: '\operatorname{tr}\mathsf{A}'
+    macro: '\operatorname{tr}\mathsf{A}'
+    meaning: the trace, the sum of the diagonal entries
+    volume: F3
+  - latex: '\mathsf{Q}'
+    macro: '\mathsf{Q}'
+    meaning: the orthogonal matrix of the unit eigenvectors
+    volume: F3
+  - latex: '\mathsf{\Lambda}'
+    macro: '\mathsf{\Lambda}'
+    meaning: the diagonal matrix of the eigenvalues
+    volume: F3
+  - latex: 'q_i'
+    macro: 'q_i'
+    meaning: a normal coordinate
+    volume: F3
+  - latex: 'k'''
+    macro: 'k'''
+    meaning: 'the spring between the oxygen atoms of CO$_2$'
+    volume: F3
+  - latex: '\tilde\nu'
+    macro: '\tilde\nu'
+    meaning: a wave number
+    volume: F3
+  - latex: 'R(\mathbf{x})'
+    macro: 'R(\mathbf{x})'
+    meaning: the Rayleigh quotient
+    volume: F3
   # F2 Measurement and Uncertainty, chapter 1
   - latex: 'u(x)'
     meaning: 'the standard uncertainty of $x$; with two arguments, the covariance of their errors'
@@ -2221,4 +2452,22 @@ symbols:
     volume: F2
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 2
+  - latex: '\delta x'
+    macro: '\delta x'
+    meaning: the resolution of an instrument, the step of its display
+    concept: instrument-resolution
+    volume: F2
+  - latex: 'a_\mathrm{T}'
+    macro: 'a_\mathrm{T}'
+    meaning: the half-width of a triangular distribution
+    volume: F2
+  - latex: '\nu'
+    macro: '\nu'
+    meaning: the degrees of freedom of an uncertainty
+    volume: F2
+  - latex: 'f_\mathrm{s}'
+    macro: 'f_\mathrm{s}'
+    meaning: a sampling rate
     volume: F2

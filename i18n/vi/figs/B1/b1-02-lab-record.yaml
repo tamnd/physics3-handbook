@@ -1,0 +1,11 @@
+# The labels of figs/B1/b1-02-lab-record.py in Vietnamese.
+'$\text{reading}\;(\mathrm{m/s^2})$': '$\text{số đọc}\;(\mathrm{m/s^2})$'
+'still': 'đứng yên'
+'dip': 'nhún'
+'push': 'đẩy'
+'flight': 'bay'
+'landing': 'tiếp đất'
+'(a)~phone reading': '(a)~số đọc điện thoại'
+'(b)~velocity from the integral': '(b)~vận tốc từ tích phân'
+? 'Two graphs of a simulated record of one jump, against the time in seconds from 0.6 to 2.8. The left graph shows the reading of the phone in metres per second squared. It stays near 9.9, the dashed line, until 1 second. It dips to about 4 in the dip, rises to a peak near 28 in the push, falls to zero at take-off near 1.65 seconds, stays near zero in the flight, which is marked as the flight time, then rises to a peak near 28 in the landing and comes back to 9.9. The right graph shows the velocity from the integral. It is zero while the jumper stands still, falls to about minus 1 in the dip, rises to about 2.9 near the end of the push and is marked as the take-off speed at take-off, falls on a straight line to about minus 3 in the flight, and comes back to zero in the landing.'
+: 'Hai đồ thị của một bản ghi mô phỏng của một cú nhảy, theo thời gian tính bằng giây từ 0,6 tới 2,8. Đồ thị bên trái cho thấy số đọc của điện thoại tính bằng mét trên giây bình phương. Nó ở gần 9,9, đường nét đứt, cho tới 1 giây. Nó giảm xuống khoảng 4 trong pha nhún, tăng tới một đỉnh gần 28 trong pha đẩy, giảm về không lúc rời đất gần 1,65 giây, ở gần không trong pha bay, được đánh dấu là thời gian bay, rồi tăng tới một đỉnh gần 28 trong pha tiếp đất và trở về 9,9. Đồ thị bên phải cho thấy vận tốc từ tích phân. Nó bằng không khi người nhảy đứng yên, giảm xuống khoảng trừ 1 trong pha nhún, tăng tới khoảng 2,9 gần cuối pha đẩy và được đánh dấu là tốc độ rời đất lúc rời đất, giảm theo một đường thẳng tới khoảng trừ 3 trong pha bay, và trở về không trong pha tiếp đất.'

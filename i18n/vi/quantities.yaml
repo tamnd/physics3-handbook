@@ -18,6 +18,12 @@ hyperfine transition frequency of caesium-133: tần số chuyển tiếp siêu 
 voltage across the coil of a Kibble balance: hiệu điện thế giữa hai đầu cuộn dây của cân Kibble
 speed of the coil of a Kibble balance: tốc độ của cuộn dây của cân Kibble
 magnetic flux density: cảm ứng từ
+sampling rate: tần số lấy mẫu
+sampling interval: chu kì lấy mẫu
+amplitude of the acceleration of a swing: biên độ gia tốc của dao động
+angular frequency of a swing: tần số góc của dao động
+RMS noise of an accelerometer: giá trị hiệu dụng của nhiễu cảm biến gia tốc
+half-width of a peak time set by the noise: nửa độ rộng của thời điểm đỉnh do nhiễu
 
 # M1 Mechanics
 
@@ -495,6 +501,21 @@ unit vector along the spin axis: vectơ đơn vị dọc theo trục quay
 unit vector along the velocity: vectơ đơn vị dọc theo vận tốc
 spin parameter: tham số quay
 slope of a dimensionless law: hệ số tỉ lệ không thứ nguyên
+step length of a run: bước chạy
+step frequency of a run: tần số bước chạy
+contact length of a step: độ dài tiếp xúc của một bước
+rest length of the leg: chiều dài nghỉ của chân
+length of the leg: chiều dài của chân
+weight of the runner: trọng lượng của người chạy
+amplitude of the motion on the leg: biên độ của chuyển động trên chân
+leg stiffness of a runner: độ cứng của chân người chạy
+vertical stiffness of a runner: độ cứng thẳng đứng của người chạy
+work of one kilogram of jump muscle: công của một kilôgam cơ nhảy
+fraction of the body mass in the jump muscles: phần khối lượng cơ thể ở các cơ nhảy
+half angle of an arched body: nửa góc của một cơ thể uốn cong
+gap from the top of the arc to the centre of mass: khoảng từ đỉnh cung tới khối tâm
+reading of the phone along y: số đọc của điện thoại theo trục y
+still reading of the phone: số đọc đứng yên của điện thoại
 
 # Q1 Modern Physics
 frequency of light or of a mode: tần số của ánh sáng hoặc của một mode
