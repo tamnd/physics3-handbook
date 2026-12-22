@@ -38,12 +38,12 @@ A disc and a thin ring each have the mass $M = \qty{0.50}{kg}$ and the radius $R
 *Estimate.* All of the mass of the ring is at the distance $R$, so its moment of inertia is $MR^2 = \qty{5.0e-3}{kg m^2}$. The mass of the disc is at all distances up to $R$, so its moment of inertia is smaller.
 
 *Ring.* With the mass per length $\lambda = M/(2\pi R)$, a piece of the ring of length $R\,\mathrm{d}\varphi$ has the mass $\lambda R\,\mathrm{d}\varphi$, and each piece is at the distance $R$:
-$$ I_\mathrm{ring} = \int_0^{2\pi} R^2 \lambda R\,\mathrm{d}\varphi = 2\pi\lambda R^3 = MR^2 , $$
-so $I_\mathrm{ring} = MR^2 = \qty{5.0e-3}{kg m^2}$.
+$$ I_\text{ring} = \int_0^{2\pi} R^2 \lambda R\,\mathrm{d}\varphi = 2\pi\lambda R^3 = MR^2 , $$
+so $I_\text{ring} = MR^2 = \qty{5.0e-3}{kg m^2}$.
 
 *Disc.* The disc is uniform, with the mass per area $\sigma = M/(\pi R^2)$. By @eq:mul-plate-inertia with $x^2 + y^2 = r^2$ and the element @eq:mul-polar-element,
-$$ I_\mathrm{disc} = \int_0^{2\pi} \int_0^R r^2\,\sigma\,r\,\mathrm{d}r\,\mathrm{d}\varphi = 2\pi\sigma \frac{R^4}{4} = \frac{\pi\sigma R^4}{2} . $$
-With $\sigma \pi R^2 = M$ this is $\tfrac12 MR^2$, so $I_\mathrm{disc} = \tfrac12 MR^2 = \qty{2.50e-3}{kg m^2}$.
+$$ I_\text{disc} = \int_0^{2\pi} \int_0^R r^2\,\sigma\,r\,\mathrm{d}r\,\mathrm{d}\varphi = 2\pi\sigma \frac{R^4}{4} = \frac{\pi\sigma R^4}{2} . $$
+With $\sigma \pi R^2 = M$ this is $\tfrac12 MR^2$, so $I_\text{disc} = \tfrac12 MR^2 = \qty{2.50e-3}{kg m^2}$.
 
 *Check.* The disc has half the moment of inertia of the ring of the same mass and radius, and both answers have the unit $\mathrm{kg\,m^2}$. The factor $\tfrac12$ comes from the factor $r$ of the element: with it, the integrand grows as $r^3$, and the outer rings count most. A disc with $I = \tfrac12 MR^2$ turns as easily as a ring of the same mass with the radius $R/\sqrt2$.
 :::
