@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: điện thoại trên tấm ván nghiêng và tờ lọc cà phê rơi"
 source: content/M1-mechanics/04-everyday-forces/08-friction-and-drag-labs.md
-source_hash: "6155fbb9"
+source_hash: "09bb28f7"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -28,12 +28,12 @@ Hai bài thí nghiệm ở nhà kiểm tra các mô hình của chương này. T
 *Một bản ghi mẫu.* Các số của thí nghiệm này lấy từ một lần chạy mô phỏng, tính từ mô hình ma sát khô với sai số ngẫu nhiên. Chúng không phải là số đo. Hãy tự làm các lần đo và dùng số của bạn.
 
 ::: figure fig:tilt-angle-record {fig=m1-04-tilt-angle-record width=1}
-Một lần chạy mô phỏng của thí nghiệm, không phải số đo. (a) Góc mà phyphox đọc trong một lần đo. Tấm ván nằm ngang trong 1 s, rồi nâng lên khoảng 1,5° mỗi giây. Ở 25,1° điện thoại trượt. Trong 0,89 s trượt, số đọc giảm xuống khoảng 19,5°, rồi nhảy vọt khi điện thoại chạm gối. (b) Góc trượt của mười lần đo, mỗi góc có sai số đọc 0,3°. Đường nét đứt là giá trị trung bình của chúng, 24,6°.
+Một lần chạy mô phỏng của thí nghiệm, không phải số đo. (a) Góc mà phyphox chỉ trong một lần đo. Tấm ván nằm ngang trong 1 s, rồi nâng lên khoảng 1,5° mỗi giây. Ở 25,1° điện thoại trượt. Trong 0,89 s trượt, số đọc giảm xuống khoảng 19,5°, rồi nhảy vọt khi điện thoại chạm gối. (b) Góc trượt của mười lần đo, mỗi góc có sai số đọc 0,3°. Đường nét đứt là giá trị trung bình của chúng, 24,6°.
 :::
 
 *Phân tích, ma sát nghỉ.* Lúc trượt, tấm ván nằm ở góc nghỉ của điện thoại, nên $\mu_s = \tan\theta_s$ theo @eq:repose. Mười lần đo phân tán nhiều hơn sai số của một lần đọc. Trong bản ghi mô phỏng ở @fig:tilt-angle-record (b), các góc trượt đi từ 22,5° đến 26,3°, với độ lệch chuẩn 1,2°. Bụi, một thay đổi nhỏ của chỗ đặt trên tấm ván và tốc độ nâng đều làm góc trượt thay đổi. Vì thế hãy lấy giá trị trung bình của mười lần đo và sai số chuẩn của nó, tức là độ lệch chuẩn chia cho $\sqrt{10}$:
 $$ \bar\theta_s = 24.6° \pm 0.4°, \qquad \mu_s = \tan\bar\theta_s = 0.46 \pm 0.01 . $$
-Độ bất định của $\mu_s$ là $\sigma_\theta/\cos^2\bar\theta_s$, với $\sigma_\theta$ tính bằng radian: $0{,}0066/0{,}826 = 0{,}008$. Riêng một lần đo cho một giá trị $\mu_s$ ở bất kì đâu trong khoảng từ 0,43 đến 0,48. Đó là lí do bạn làm mười lần.
+Độ bất định của $\mu_s$ là $\sigma_\theta/\cos^2\bar\theta_s$, với $\sigma_\theta$ tính bằng radian: $0{,}0066/0{,}826 = 0{,}008$. Riêng một lần đo thường cho một giá trị $\mu_s$ trong khoảng từ 0,43 đến 0,48. Đó là lí do bạn làm mười lần.
 
 *Phương pháp, ma sát trượt.*
 
@@ -45,9 +45,9 @@ $$ \bar\theta_s = 24.6° \pm 0.4°, \qquad \mu_s = \tan\bar\theta_s = 0.46 \pm 0
 
 *Phân tích, ma sát trượt.* Điện thoại xuất phát từ trạng thái nghỉ và có gia tốc không đổi, nên $d = \tfrac12 a t^2$ và $a = 2d/t^2$. Dọc theo mặt nghiêng, như ở Mục 4.3, $ma = mg\sin\theta - \mu_k\,mg\cos\theta$. Vậy
 $$ \mu_k = \tan\theta - \frac{a}{g\cos\theta} . $$
-Trong bản ghi mô phỏng, $\theta = 30{,}0°$ và $t = \qty{0.92}{s}$. Khi đó $a = \qty{1.89}{m/s^2}$ và $\mu_k = 0{,}577 - 0{,}222 = 0{,}355$. Sai số một khung hình ở lúc đầu và ở lúc cuối cho khoảng $\qty{0.03}{s}$ trong $t$, $\qty{0.12}{m/s^2}$ trong $a$ và $0{,}015$ trong $\mu_k$. Sai số 0,3° của $\theta$ thêm 0,006. Hai sai số này cộng theo bình phương, nên $\mu_k = 0{,}355 \pm 0{,}016$.
+Trong bản ghi mô phỏng, $\theta = 30{,}0°$ và $t = \qty{0.92}{s}$. Khi đó $a = \qty{1.89}{m/s^2}$ và $\mu_k = 0{,}577 - 0{,}222 = 0{,}355$. Sai số một khung hình ở lúc đầu và ở lúc cuối cho khoảng $\qty{0.03}{s}$ trong $t$, $\qty{0.12}{m/s^2}$ trong $a$ và $0{,}015$ trong $\mu_k$. Sai số 0,3° của $\theta$ thêm 0,006. Hai sai số này cộng theo căn bậc hai của tổng bình phương, nên $\mu_k = 0{,}355 \pm 0{,}016$.
 
-Riêng chiếc điện thoại cũng cho một giá trị thứ hai của $\mu_k$. Gia tốc kế của nó đo lực của tấm ván lên điện thoại chia cho khối lượng của nó, chứ không đo trọng lực, như trong @lab:lift-height. Trong lúc điện thoại trượt, lực trên một đơn vị khối lượng này có thành phần $g\cos\theta$ hướng ra khỏi tấm ván và thành phần ma sát $\mu_k g\cos\theta$ hướng lên dọc tấm ván. Ứng dụng coi lực này hướng thẳng lên, ngược với trọng lực. Vì thế nó đọc được góc $\arctan\mu_k$ giữa lực và pháp tuyến của tấm ván, chứ không phải $\theta$. Trên @fig:tilt-angle-record (a), số đọc giảm xuống 19,5° trong lúc trượt, và $\tan 19{,}5° = 0{,}354$. Giá trị này không phụ thuộc vào góc nghiêng của tấm ván.
+Riêng chiếc điện thoại cũng cho một giá trị thứ hai của $\mu_k$. Gia tốc kế của nó đo lực của tấm ván lên điện thoại chia cho khối lượng của nó, chứ không đo trọng lượng, như trong @lab:lift-height. Trong lúc điện thoại trượt, lực trên một đơn vị khối lượng này có thành phần $g\cos\theta$ hướng ra khỏi tấm ván và thành phần ma sát $\mu_k g\cos\theta$ hướng lên dọc tấm ván. Ứng dụng coi lực này hướng thẳng lên, ngược với trọng lượng. Vì thế nó cho góc $\arctan\mu_k$ giữa lực và pháp tuyến của tấm ván, chứ không phải $\theta$. Trên @fig:tilt-angle-record (a), số đọc giảm xuống 19,5° trong lúc trượt, và $\tan 19{,}5° = 0{,}354$. Giá trị này không phụ thuộc vào góc nghiêng của tấm ván.
 
 *So sánh.* Mô hình ma sát khô, @mod:dry-friction, đưa ra ba khẳng định mà bạn có thể kiểm tra. Thứ nhất, $\mu_k < \mu_s$. Bản ghi mô phỏng cho $0{,}355 \pm 0{,}016$ so với $0{,}46 \pm 0{,}01$, chênh nhau khoảng sáu lần độ bất định tổng hợp. Thứ hai, góc trượt không phụ thuộc vào khối lượng, vì $m$ triệt tiêu trong @eq:repose. Dán vài đồng xu vào mặt sau của vỏ và làm thêm mười lần đo. Hai giá trị trung bình phải khớp nhau trong khoảng $0{,}5°$, sai số chuẩn tổng hợp. Thứ ba, $\mu_k$ không phụ thuộc vào tốc độ. Lặp lại cú trượt ở 35°, nơi điện thoại trượt nhanh hơn, và so sánh hai giá trị của $\mu_k$. Nếu các giá trị của bạn không khớp, hãy xem lại tấm ván: một bề mặt bụi hay ẩm làm $\mu_s$ thay đổi giữa các lần đo.
 :::
@@ -76,7 +76,7 @@ Một lần chạy mô phỏng của thí nghiệm, không phải số đo. Qu�
 
 *Phân tích.*
 
-1. Trong Tracker, đặt tỉ lệ theo các vạch trên tường. Đặt gốc toạ độ ở điểm thả, trục $y$ hướng xuống.
+1. Trong Tracker, đặt tỉ lệ theo các vạch trên tường. Đặt gốc tọa độ ở điểm thả, trục $y$ hướng xuống.
 2. Theo dõi đáy của chồng tờ lọc trong mỗi khung hình, như trên @fig:filter-fall-tracks.
 3. Khớp một đường thẳng với $y(t)$ trên mét cuối cùng, $y > \qty{1}{m}$. Hệ số góc của nó là tốc độ của lần thả.
 4. Với mỗi chồng, lấy giá trị trung bình của năm tốc độ và sai số chuẩn của nó, tức là độ lệch chuẩn chia cho $\sqrt{5}$.

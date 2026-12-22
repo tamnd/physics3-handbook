@@ -9,15 +9,15 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-**Đồ thị chuyển động trước Galileo.** Khoảng năm 1350, học giả người Pháp Nicole Oresme vẽ tốc độ của một vật thành một đường phía trên một trục thời gian. Hình nằm dưới đường đó biểu diễn toàn bộ chuyển động [@clagett1968]. Khi tốc độ tăng đều, hình đó là một tam giác. Oresme dùng nó để chỉ ra rằng vật đi được quãng đường đúng bằng quãng đường của một vật khác, chuyển động đều trong cùng khoảng thời gian với tốc độ tại thời điểm giữa. Vài năm trước đó, khoảng năm 1335, William Heytesbury và các học giả khác ở Merton College, Oxford, đã phát biểu "quy tắc tốc độ trung bình" này bằng lời [@clagett1968]. Oresme và các học giả Merton không kiểm tra nó trên một chuyển động rơi thật.
+**Đồ thị chuyển động trước Galilei.** Khoảng năm 1350, học giả người Pháp Nicole Oresme vẽ tốc độ của một vật thành một đường phía trên một trục thời gian. Hình nằm dưới đường đó biểu diễn toàn bộ chuyển động [@clagett1968]. Khi tốc độ tăng đều, hình đó là một tam giác. Oresme dùng nó để chỉ ra rằng vật đi được quãng đường đúng bằng quãng đường của một vật khác, chuyển động đều trong cùng khoảng thời gian với tốc độ tại thời điểm giữa. Vài năm trước đó, khoảng năm 1335, William Heytesbury và các học giả khác ở Merton College, Oxford, đã phát biểu "quy tắc tốc độ trung bình" này bằng lời [@clagett1968]. Oresme và các học giả Merton không kiểm tra nó trên một chuyển động rơi thật.
 :::
 
 ::: note {for=history}
-**Galileo đo đạc.** Khoảng năm 1604, Galileo Galilei cho một quả cầu lăn xuống một mặt dốc thoải và đánh dấu vị trí của nó sau những khoảng thời gian bằng nhau. Tờ 107v trong các ghi chép của ông về chuyển động liệt kê tám quãng đường tính từ điểm xuất phát, theo một đơn vị nhỏ của riêng ông, gọi là punto: 33, 130, 298, 526, 824, 1192, 1620 và 2104 [@drake1978]. Quãng đường trong các khoảng liên tiếp tăng theo các số lẻ 1, 3, 5, 7, và tổng quãng đường tăng theo bình phương của thời gian. @exr:galileo-odd đề nghị bạn kiểm tra điều này. Mặt dốc làm chuyển động chậm lại, nhờ vậy ông đo được thời gian bằng đồng hồ nước và bằng cảm nhận nhịp điệu của mình. Trong cuốn "Hai khoa học mới" năm 1638, ông phát biểu định luật: một vật rơi từ trạng thái nghỉ đi được quãng đường tăng theo bình phương của thời gian. Quy tắc này đúng với mọi độ dốc [@galilei1638].
+**Galilei đo đạc.** Khoảng năm 1604, Galileo Galilei cho một quả cầu lăn xuống một mặt dốc thoải và đánh dấu vị trí của nó sau những khoảng thời gian bằng nhau. Tờ 107v trong các ghi chép của ông về chuyển động liệt kê tám quãng đường tính từ điểm xuất phát, theo một đơn vị nhỏ của riêng ông, gọi là punto: 33, 130, 298, 526, 824, 1192, 1620 và 2104 [@drake1978]. Quãng đường trong các khoảng liên tiếp tăng theo các số lẻ 1, 3, 5, 7, và tổng quãng đường tăng theo bình phương của thời gian. @exr:galileo-odd đề nghị bạn kiểm tra điều này. Mặt dốc làm chuyển động chậm lại, nhờ vậy ông đo được thời gian bằng đồng hồ nước và bằng cảm nhận nhịp điệu của mình. Trong cuốn "Hai khoa học mới" năm 1638, ông phát biểu định luật: một vật rơi từ trạng thái nghỉ đi được quãng đường tăng theo bình phương của thời gian. Quy tắc này đúng với mọi độ dốc [@galilei1638].
 :::
 
 ::: note {for=history}
-**Tháp Pisa.** Câu chuyện Galileo thả những quả cầu có trọng lượng khác nhau từ tháp nghiêng Pisa bắt nguồn từ Vincenzo Viviani, học trò cuối cùng của ông. Viviani viết lại nó vào năm 1654, hơn mười năm sau khi Galileo qua đời. Chính các tác phẩm của Galileo không mô tả thí nghiệm như vậy, và các nhà sử học không thống nhất về việc nó có diễn ra hay không [@drake1978]. Kết quả thì không còn nghi ngờ: khi ảnh hưởng của không khí không đáng kể, các vật có khối lượng khác nhau rơi cùng nhau.
+**Tháp Pisa.** Câu chuyện Galilei thả những quả cầu có trọng lượng khác nhau từ tháp nghiêng Pisa bắt nguồn từ Vincenzo Viviani, học trò cuối cùng của ông. Viviani viết lại nó vào năm 1654, hơn mười năm sau khi Galilei qua đời. Chính các tác phẩm của Galilei không mô tả thí nghiệm như vậy, và các nhà sử học không thống nhất về việc nó có diễn ra hay không [@drake1978]. Kết quả thì không còn nghi ngờ: khi ảnh hưởng của không khí không đáng kể, các vật có khối lượng khác nhau rơi cùng nhau.
 :::
 
 ## Đi tiếp đến đâu
@@ -43,6 +43,6 @@ Quả bóng ném xiên vừa đi lên vừa đi về phía trước, nên một 
 
 1. Đồng hồ tốc độ cho biết tốc độ, không cho biết vận tốc. Có thiết bị nào trong ô tô cho biết vận tốc không? Nó cần biết thêm điều gì?
 2. Điện thoại báo rằng hôm nay bạn đã đi 8000 bước. Nó có thể tìm quãng đường bằng cách lấy tích phân hai lần số liệu của gia tốc kế không? Thay vào đó nó làm gì, và vì sao?
-3. Galileo làm chậm chuyển động rơi bằng một mặt dốc. Ông được lợi gì, và ông phải giả thiết điều gì?
+3. Galilei làm chậm chuyển động rơi bằng một mặt dốc. Ông được lợi gì, và ông phải giả thiết điều gì?
 
 Cho bạn bè xem: giữ một cây thước phía trên các ngón tay đang mở của một người bạn và thả thước mà không báo trước, như trong @exr:ruler-drop. Đo thời gian phản ứng của mỗi người năm lần, rồi so sánh các giá trị trung bình cùng với độ bất định của chúng.

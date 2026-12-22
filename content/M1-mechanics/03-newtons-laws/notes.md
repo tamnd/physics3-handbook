@@ -27,7 +27,7 @@ The kilogram of 1889 was a cylinder of platinum and iridium, the International P
 
 ## Where it goes
 
-Each later chapter of this volume starts from the three laws. Chapter 4 finds the forces that go into $\mathbf{F}_\text{net}$: weight, the normal force, friction, springs, tension and drag. Chapter 5 adds the second law over time and the third law over a pair, and finds that momentum is conserved. Chapter 6 adds it over distance, as @eq:force-of-x began to do, and finds the work and the kinetic energy. Chapters 8 and 9 write the laws for a body that turns. Chapter 11 adds the law of gravitation, and Chapter 12 solves the equation of motion of a planet. Chapter 13 returns to the frames that are not inertial, and measures the turning of the Earth. The Euler method of @sec:equations-of-motion comes back in each chapter that solves an equation of motion by computer.
+The second law asks for the forces, and it does not say what they are. Chapter 4 finds the ones that go into $\mathbf{F}_\text{net}$ in daily life: weight, the normal force, friction, springs, tension and drag. Then the same law gives two shortcuts. Chapter 5 adds it over time and the third law over a pair, and finds that momentum is conserved. Chapter 6 adds it over distance, as @eq:force-of-x began to do, and finds the work and the kinetic energy. Chapters 8 and 9 write the laws for a body that turns. Chapter 11 adds the law of gravitation, and Chapter 12 solves the equation of motion of a planet. Chapter 13 returns to the frames that are not inertial, and measures the turning of the Earth. The Euler method of @sec:equations-of-motion comes back in each chapter that solves an equation of motion by computer.
 
 ## Other books
 
@@ -38,6 +38,6 @@ Each later chapter of this volume starts from the three laws. Chapter 4 finds th
 
 ## Talk about it
 
-1. A passenger says: "When the bus brakes, a force throws me forward." Which body exerts this force? Give a better account in a frame of the ground.
+1. A passenger says: "When the bus brakes, a force throws me forward." Which body exerts this force? Give a better account in the frame of the ground.
 2. Is the first law a special case of the second law? Give one reason for yes and one for no.
 3. Before 2019, how could a lab know that the kilogram itself had not changed? What does a definition from a constant of nature give that a metal cylinder cannot?

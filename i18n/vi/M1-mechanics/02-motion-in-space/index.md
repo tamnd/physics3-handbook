@@ -7,12 +7,12 @@ reviewed_by: ""
 ---
 
 ::: figure fig:opening-two-balls {fig=m1-02-opening-two-balls width=1}
-Hai quả bóng rời mặt bàn cao $\qty{0.80}{m}$ cùng một lúc, trong các khung hình cách nhau $\qty{0.05}{s}$. Quả bóng bên phải được ném ngang với $\qty{2.0}{m/s}$; quả bóng bên trái được thả rơi. Trong mọi khung hình, hai quả bóng ở cùng độ cao, và chúng chạm sàn cùng lúc sau $\qty{0.40}{s}$.
+Hai quả bóng rời mặt bàn cao $\qty{0.80}{m}$ cùng một lúc, trong các khung hình cách nhau $\qty{0.05}{s}$. Quả bóng bên phải được ném ngang với tốc độ $\qty{2.0}{m/s}$; quả bóng bên trái được thả rơi. Trong mọi khung hình, hai quả bóng ở cùng độ cao, và chúng chạm sàn cùng lúc sau $\qty{0.40}{s}$.
 :::
 
-Cho một quả bóng lăn khỏi mép bàn, nó chạm sàn cách chân bàn một khoảng. Đẩy nó mạnh hơn, nó chạm sàn xa hơn. Chính xác thì nó chạm sàn ở đâu? Một đoạn phim quay cú ném với 20 khung hình mỗi giây, có một lưới ô phía sau quả bóng, cho câu trả lời trên @fig:opening-two-balls. Hãy xem từng hàng một. Quả bóng được ném đi sang phải cùng một đoạn trong mỗi khung hình. Nó cũng rơi, và nó rơi đúng như một quả bóng mà ta thả rơi cùng lúc từ cùng độ cao. Hai chuyển động không ảnh hưởng đến nhau.
+Cho một quả bóng lăn khỏi mép bàn, nó rơi xuống sàn cách chân bàn một khoảng. Đẩy mạnh hơn, nó rơi xa hơn. Chính xác thì nó rơi ở đâu? Đoạn phim trên @fig:opening-two-balls, quay cú ném với 20 khung hình mỗi giây trước một lưới ô, cho câu trả lời. Hãy xem từng hàng một. Trong mỗi khung hình, quả bóng được ném đi sang phải cùng một đoạn. Nó cũng rơi, và rơi đúng như quả bóng được thả cùng lúc từ cùng độ cao. Hai chuyển động không ảnh hưởng đến nhau.
 
-Chỉ một sự kiện đó biến một đường đi cong thành hai chuyển động thẳng mà bạn đã biết từ Chương 1. Để dùng nó, ta cần một ngôn ngữ cho chuyển động trong mặt phẳng và trong không gian: vị trí, vận tốc và gia tốc dưới dạng vectơ. Với ngôn ngữ đó, chương này dự đoán nơi một quả bóng bị ném chạm đất, trước hết khi không khí không đáng kể, rồi khi không khí có ảnh hưởng. Sau đó chương chuyển sang các vật chuyển động trên đường tròn, như một chiếc điện thoại trong rổ quay rau hay Mặt Trăng quanh Trái Đất. Cuối cùng, chương nhìn một chuyển động từ hai hệ quy chiếu chuyển động đối với nhau.
+Nhờ điều đó, ta tách được một đường đi cong thành hai chuyển động thẳng mà bạn đã biết từ Chương 1. Để dùng được nó, ta cần một ngôn ngữ cho chuyển động trong mặt phẳng và trong không gian: vị trí, vận tốc và gia tốc dưới dạng vectơ. Với ngôn ngữ đó, ta dự đoán được chỗ một quả bóng bị ném chạm đất, trước hết khi không khí không đáng kể, rồi khi không khí có ảnh hưởng. Sau đó ta xét các vật chuyển động trên đường tròn, như chiếc điện thoại trong rổ quay rau hay Mặt Trăng quanh Trái Đất. Cuối cùng, ta nhìn cùng một chuyển động từ hai hệ quy chiếu chuyển động đối với nhau.
 
 ## Mục tiêu
 
@@ -37,4 +37,4 @@ Các câu hỏi này kiểm tra những gì chương này dùng. Nếu một câ
 
 ## Dự đoán
 
-Hãy nhìn lại quả bóng bị ném trên @fig:opening-two-balls. Bây giờ ném nó từ cùng mặt bàn nhanh gấp đôi, với $\qty{4.0}{m/s}$. Nó chạm sàn sớm hơn, muộn hơn hay cùng lúc với trước? Nó chạm sàn cách chân bàn bao xa: khoảng $\qty{0.8}{m}$, $\qty{1.6}{m}$ hay $\qty{3.2}{m}$? Hãy viết câu trả lời, mỗi câu kèm một câu nêu lý do, trước khi đọc tiếp. @sec:projectiles quay lại các câu hỏi này.
+Hãy nhìn lại quả bóng bị ném trên @fig:opening-two-balls. Bây giờ ném nó từ cùng mặt bàn nhanh gấp đôi, với tốc độ $\qty{4.0}{m/s}$. Nó chạm sàn sớm hơn, muộn hơn hay cùng lúc với trước? Nó chạm sàn cách chân bàn bao xa: khoảng $\qty{0.8}{m}$, $\qty{1.6}{m}$ hay $\qty{3.2}{m}$? Hãy viết câu trả lời, mỗi câu kèm một câu nêu lí do, trước khi đọc tiếp. @sec:projectiles quay lại các câu hỏi này.
