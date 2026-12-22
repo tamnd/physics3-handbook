@@ -1,0 +1,12 @@
+title: Quang phổ
+budget: 54
+# A1 chapter 5, index and sections 05 and 07 (part C). The lead merges the lists of the other parts into these.
+concepts: [radial-velocity, redshift]
+figures: [a1-05-opening, a1-05-predict, a1-05-doppler-crests, a1-05-doppler-lines, a1-05-redshift-comb, a1-05-shift-scale, a1-05-sun-rotation, a1-05-mis-line-depth, a1-05-mis-doppler-colour, a1-05-exr-earth-orbit, a1-05-exr-binary]
+sims: []
+data: [solar-spectrum, nist-lines, nist-h-lines]
+sources: [hearnshaw2010, huggins1868, doppler1842, kurucz2005, kramida2026, vallenari2023, fraknoi2022, hoffleit1991, mayor1995, carroll2007]
+source: content/A1-astronomy/05-spectra/chapter.yaml
+source_hash: "1221e014"
+translator: agent:m1ch12
+reviewed_by: ""
