@@ -8,6 +8,6 @@ number: 4
 year: 1997
 pages: 821-826
 doi: 10.1242/jeb.200.4.821
-url: https://doi.org/10.1242/jeb.200.4.821
+url: https://spot.colorado.edu/~kram/walk-run.pdf
 open: true
-note: Nine subjects, seven men and two women, walked and ran on a treadmill while rubber springs pulled them upward, so that the effective gravity was 1.0, 0.8, 0.6, 0.5, 0.4, 0.2 or 0.1 g. The speed at which they chose to change from a walk to a run fell from 1.98 m/s at 1 g to 0.97 m/s at 0.1 g (Table 1). From 1.0 to 0.4 g the Froude number v²/(gL) at the change stayed between 0.45 and 0.56. At 0.2 and 0.1 g it was higher. The paper states that above a Froude number of 1.0 walking is impossible for the inverted-pendulum model, and that humans prefer to change gait near 0.5. The article prints the third author as Ferris. Crossref gives Ferriss. Volume B1 Chapter 4 uses it for the change from walking to running near a Froude number of 0.5.
+note: Nine subjects walked and ran on a treadmill while a harness pulled them up to simulate gravity from 1.0 g down to 0.1 g. The walk-run transition speed was 1.98 m/s at 1.0 g, a Froude number of 0.45. The Froude number at the transition stayed between 0.45 and 0.56 from 1.0 g down to 0.4 g, but rose to 0.83 at 0.2 g and 1.13 at 0.1 g. The paper states that walking is impossible above a Froude number of 1.0 for the inverted pendulum model. F1 Chapter 6 cites it for the walk-run transition at a Froude number near 0.5 and its test in reduced gravity.
