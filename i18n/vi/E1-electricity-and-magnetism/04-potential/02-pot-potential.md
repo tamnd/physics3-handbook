@@ -1,12 +1,12 @@
 ---
 title: Điện thế
 source: content/E1-electricity-and-magnetism/04-potential/02-pot-potential.md
-source_hash: "d817fcba"
+source_hash: "52711a30"
 translator: agent
 reviewed_by: ""
 ---
 
-Thế năng trong @eq:pot-pair-energy thuộc về một cặp điện tích, và nó tỉ lệ với từng điện tích. Ở Chương 2, ta chia lực tác dụng lên một điện tích thử cho điện tích của nó và được điện trường, một tính chất của vị trí. Ở đây ta làm như vậy với năng lượng.
+Giữ một điện tích nhỏ tại một điểm gần một quả cầu tích điện, rồi thay nó bằng một điện tích lớn gấp đôi tại cùng điểm đó. Theo @eq:pot-pair-energy, thế năng cũng lớn gấp đôi. Chia mỗi thế năng cho điện tích tương ứng, bạn được cùng một con số, và con số này thuộc về vị trí. Ở Chương 2, ta cũng chia như vậy lực tác dụng lên một điện tích thử cho điện tích của nó và được điện trường.
 
 ## Năng lượng trên một đơn vị điện tích
 
@@ -19,9 +19,9 @@ $$ V_B - V_A = -\int_A^B \mathbf{E}\cdot\mathrm{d}\mathbf{l} . $$ {#eq:pot-diffe
 
 Điện thế, cũng như điện trường, là một tính chất của vị trí, do các điện tích khác tạo ra. Nó không phụ thuộc vào $q_0$. Khác với điện trường, nó là một con số không có hướng, nên dễ tính và dễ vẽ hơn. Chỉ hiệu của $V$ mới có ý nghĩa: ta có thể cộng cùng một hằng số vào $V$ ở mọi nơi mà không lực nào thay đổi. Việc chọn điểm có $V = 0$ là việc chọn gốc của điện thế. Với các điện tích nằm trong một vùng hữu hạn, ta chọn $V = 0$ ở rất xa. Trong một mạch điện, ta chọn $V = 0$ tại một dây, gọi là dây nối đất.
 
-Đơn vị SI của điện thế là **vôn**, $\qty{1}{V} = \qty{1}{J/C}$. Một hiệu điện thế còn được gọi là một [điện áp]{.idx}. Đơn vị của điện trường, N/C, cũng là V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. Từ nay ta cho điện trường theo V/m.
+Đơn vị SI của điện thế là **vôn**, $\qty{1}{V} = \qty{1}{J/C}$. Một hiệu điện thế còn được gọi là một [điện áp]{.idx}. Giờ ta có thể viết đơn vị của điện trường, N/C, thành V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. Từ nay ta cho điện trường theo V/m.
 
-Bây giờ ta có thể trả lời câu hỏi của chương. Con số "1,5 V" trên một viên pin là hiệu điện thế giữa hai cực của nó. Mỗi culông điện tích đi qua một bóng đèn từ cực dương tới cực âm nhận $\qty{1.5}{J}$ từ lực điện, và bóng đèn biến năng lượng đó thành ánh sáng và nhiệt. Bên trong viên pin, các phản ứng hoá học đẩy mỗi culông trở lên cực dương và lại cho nó $\qty{1.5}{J}$. Vậy con số trên một cục [pin]{.idx} là một năng lượng trên một đơn vị điện tích. Một viên pin lớn và một viên pin nhỏ cho cùng một năng lượng trên mỗi culông, vì cùng một phản ứng hoá học vận hành cả hai. Viên pin lớn có thể đưa được nhiều culông hơn trước khi hết điện.
+Bây giờ ta có thể trả lời câu hỏi của chương. Con số "1,5 V" trên một viên pin là hiệu điện thế giữa hai cực của nó. Mỗi culông điện tích đi qua một bóng đèn từ cực dương tới cực âm nhận $\qty{1.5}{J}$ từ lực điện, và bóng đèn biến năng lượng đó thành ánh sáng và nhiệt. Bên trong viên pin, các phản ứng hóa học đẩy mỗi culông trở lên cực dương và lại cho nó $\qty{1.5}{J}$. Vậy con số trên một cục [pin]{.idx} là một năng lượng trên một đơn vị điện tích. Một viên pin lớn và một viên pin nhỏ cho cùng một năng lượng trên mỗi culông, vì cùng một phản ứng hóa học vận hành cả hai. Viên pin lớn có thể đưa được nhiều culông hơn trước khi hết điện.
 
 Khi một điện tích $q$ đi từ $A$ tới $B$, thế năng của nó thay đổi một lượng
 $$ \Delta U = q\,(V_B - V_A) . $$ {#eq:pot-energy-change}
@@ -55,9 +55,9 @@ Proton nhận cùng một năng lượng, $\qty{100}{eV}$, vì điện tích c�
 
 ## Điện thế của một điện tích điểm
 
-Một điện tích điểm $q$ tại gốc toạ độ và một điện tích thử $q_0$ ở khoảng cách $r$ có năng lượng $U = kqq_0/r$ theo @eq:pot-pair-energy, với $U = 0$ khi chúng ở xa nhau. Chia cho $q_0$:
+Một điện tích điểm $q$ tại gốc tọa độ và một điện tích thử $q_0$ ở khoảng cách $r$ có năng lượng $U = kqq_0/r$ theo @eq:pot-pair-energy, với $U = 0$ khi chúng ở xa nhau. Chia cho $q_0$:
 $$ V = \frac{kq}{r} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r} . $$ {#eq:pot-point}
-Điện thế của một điện tích dương thì dương, và nó tăng không giới hạn khi ta lại gần. Điện thế của một điện tích âm thì âm. Cả hai đều tiến về không ở rất xa, @fig:pot-point-surface. Điện thế giảm theo $1/r$, chậm hơn điện trường, vốn giảm theo $1/r^2$.
+Quanh một điện tích dương, điện thế dương, và nó tăng không giới hạn khi ta lại gần. Quanh một điện tích âm, điện thế âm. Cả hai đều tiến về không ở rất xa, @fig:pot-point-surface. Độ lớn của chúng giảm theo $1/r$, chậm hơn điện trường, vốn giảm theo $1/r^2$.
 
 ::: figure fig:pot-point-surface {fig=e1-04-point-surface width=1 interactive=potential-surface}
 Điện thế $V = kq/r$ của một điện tích điểm dương, vẽ thành độ cao trên mặt phẳng, với các đường đồng mức của $V$ ở bên dưới. Mặt được cắt ở một độ cao lớn nhất gần điện tích, nơi $V$ tăng không giới hạn. Mặt càng dốc thì điện trường càng mạnh.
@@ -72,7 +72,7 @@ Trong mô hình đơn giản nhất của nguyên tử hiđrô, electron chuyể
 
 Điện thế của proton ở khoảng cách $a_0$ là
 $$ V = \frac{ke}{a_0} = \frac{\qty{8.988e9}{N m^2/C^2} \times \const[4]{e}}{\const[4]{a_0}} = \qty{27.2}{V} . $$
-Electron có điện tích $-e$, nên thế năng của nó là $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, tức là $\qty{-4.36e-18}{J}$. Trên đường tròn, lực hút đóng vai trò lực hướng tâm: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, nên $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. Năng lượng toàn phần là $K + U = \qty{-13.6}{eV}$. Để giải phóng electron, bạn phải cho nó $\qty{13.6}{eV}$, @fig:pot-hydrogen. Năng lượng đo được để giải phóng electron của một [nguyên tử hiđrô]{.idx sub="năng lượng ion hoá của"} là $\qty{13.6}{eV}$. Tập Q1 giải thích vì sao mô hình này, vốn sai ở hình ảnh quỹ đạo, lại cho đúng năng lượng.
+Electron có điện tích $-e$, nên thế năng của nó là $U = -e \times \qty{27.2}{V} = \qty{-27.2}{eV}$, tức là $\qty{-4.36e-18}{J}$. Trên đường tròn, lực hút đóng vai trò lực hướng tâm: $m_\mathrm{e}v^2/a_0 = ke^2/a_0^2$, nên $K = \tfrac12 m_\mathrm{e}v^2 = ke^2/(2a_0) = -U/2 = \qty{13.6}{eV}$. Năng lượng toàn phần là $K + U = \qty{-13.6}{eV}$. Để giải phóng electron, bạn phải cho nó $\qty{13.6}{eV}$, @fig:pot-hydrogen. Năng lượng đo được để giải phóng electron của một [nguyên tử hiđrô]{.idx sub="năng lượng ion hóa của"} là $\qty{13.6}{eV}$. Tập Q1 giải thích vì sao mô hình này, vốn sai ở hình ảnh quỹ đạo, lại cho đúng năng lượng.
 :::
 
 ::: figure fig:pot-hydrogen {fig=e1-04-hydrogen width=0.8}
@@ -81,7 +81,7 @@ Các năng lượng của electron trong nguyên tử hiđrô theo mô hình đ�
 
 ## Lưỡng cực
 
-Một lưỡng cực gồm một điện tích $+q$ và một điện tích $-q$ cách nhau $d$ (@sec:efl-dipole). Đặt lưỡng cực dọc theo trục $x$ với tâm tại gốc toạ độ. Tại một điểm $x > d/2$ trên trục, @eq:pot-superposition cho
+Một lưỡng cực gồm một điện tích $+q$ và một điện tích $-q$ cách nhau $d$ (@sec:efl-dipole). Đặt lưỡng cực dọc theo trục $x$ với tâm tại gốc tọa độ. Tại một điểm $x > d/2$ trên trục, @eq:pot-superposition cho
 $$ V = \frac{kq}{x - d/2} - \frac{kq}{x + d/2} = \frac{kqd}{x^2 - d^2/4} . $$ {#eq:pot-dipole-axis-exact}
 Ở xa, khi $x \gg d$, $V \approx kp/x^2$, với mômen lưỡng cực $p = qd$. Tại một điểm ở khoảng cách $r \gg d$ theo một hướng hợp với trục một góc $\theta$, đo từ phía $+q$, hai khoảng cách chênh nhau khoảng $d\cos\theta$, và các bước tương tự cho
 $$ V \approx \frac{kp\cos\theta}{r^2} . $$ {#eq:pot-dipole}
@@ -116,15 +116,15 @@ khoảng $\qty{450}{kV}$, với điện tích $Q = V_\mathrm{max}R/k = \qty{7.5}
 :::
 
 ::: estimate est:pot-lightning (Điện áp và năng lượng của tia sét)
-Những quả bóng thám không bay lên xuyên qua các [cơn giông]{.idx key="cơn giông!điện thế trong"} mang theo dụng cụ đo điện trường trên đường đi lên. Theo @eq:pot-difference, tích phân của điện trường dọc theo đường đi cho điện thế. [Marshall]{.idx key="Marshall, Thomas C."} và [Stolzenburg]{.idx key="Stolzenburg, Maribeth"} đã đo được các điện thế từ $\qty{-102}{MV}$ đến $\qty{+94}{MV}$ bên trong các cơn giông, và hiệu điện thế từ 20 đến 130 MV giữa các lớp tích điện của một cơn giông [@marshall2001]. Một [tia sét]{.idx} đánh xuống đất mang khoảng $\qty{20}{C}$ [@rakov2003]. Nếu điện tích này đi qua khoảng $\qty{100}{MV}$, năng lượng theo @eq:pot-energy-change là
+Những quả bóng thám không bay lên xuyên qua các [cơn dông]{.idx key="cơn dông!điện thế trong"} mang theo dụng cụ đo điện trường trên đường đi lên. Theo @eq:pot-difference, tích phân của điện trường dọc theo đường đi cho điện thế. [Marshall]{.idx key="Marshall, Thomas C."} và [Stolzenburg]{.idx key="Stolzenburg, Maribeth"} đã đo được các điện thế từ $\qty{-102}{MV}$ đến $\qty{+94}{MV}$ bên trong các cơn dông, và hiệu điện thế từ 20 đến 130 MV giữa các lớp tích điện của một cơn dông [@marshall2001]. Một [tia sét]{.idx} đánh xuống đất mang khoảng $\qty{20}{C}$ [@rakov2003]. Nếu điện tích này đi qua khoảng $\qty{100}{MV}$, năng lượng theo @eq:pot-energy-change là
 $$ |\Delta U| = Q\,\Delta V \approx \qty{20}{C} \times \qty{1e8}{V} = \qty{2e9}{J} . $$
-[Rakov]{.idx key="Rakov, Vladimir A."} và [Uman]{.idx key="Uman, Martin A."} cho từ 1 đến 10 GJ cho một tia sét [@rakov2003], phù hợp với ước lượng này. Đây là năng lượng khi đốt khoảng 40 kg xăng, được giải phóng trong chưa đầy một giây. Trong một cơn giông ở Ấn Độ năm 2014, sự thay đổi của số hạt muon tia vũ trụ tới mặt đất cho một điện thế $\qty{1.3}{GV}$, nhưng đây là một phép đo gián tiếp [@hariharan2019].
+[Rakov]{.idx key="Rakov, Vladimir A."} và [Uman]{.idx key="Uman, Martin A."} cho từ 1 đến 10 GJ cho một tia sét [@rakov2003], phù hợp với ước lượng này. Đây là năng lượng khi đốt khoảng 40 kg xăng, được giải phóng trong chưa đầy một giây. Trong một cơn dông ở Ấn Độ năm 2014, sự thay đổi của số hạt muon tia vũ trụ tới mặt đất cho một điện thế $\qty{1.3}{GV}$, nhưng đây là một phép đo gián tiếp [@hariharan2019].
 :::
 
-@fig:pot-voltage-scale đặt các điện áp này trên cùng một thang, từ một viên pin tới một đám mây giông.
+@fig:pot-voltage-scale đặt các điện áp này trên cùng một thang, từ một viên pin tới một đám mây dông.
 
 ::: figure fig:pot-voltage-scale {fig=e1-04-voltage-scale width=1}
-Các điện áp trên một thang lũy thừa của mười. Trong đời sống: một viên pin $\qty{1.5}{V}$, một cổng USB ($\qty{5}{V}$), một pin $\qty{9}{V}$ và điện lưới ($\qty{230}{V}$). Tia lửa và máy móc: tia lửa từ một khớp ngón tay (khoảng $\qty{10}{kV}$), một máy phát Van de Graaff ở trường học ($\qty{450}{kV}$) và thiết kế của máy Van de Graaff năm 1933 ($\qty{10}{MV}$). Cơn giông: hiệu điện thế lớn nhất đo bằng bóng thám không ($\qty{130}{MV}$) và điện thế của một đám mây giông suy ra từ các hạt muon ($\qty{1.3}{GV}$).
+Các điện áp trên một thang lũy thừa của mười. Trong đời sống: một viên pin $\qty{1.5}{V}$, một cổng USB ($\qty{5}{V}$), một pin $\qty{9}{V}$ và điện lưới ($\qty{230}{V}$). Tia lửa và máy móc: tia lửa từ một khớp ngón tay (khoảng $\qty{10}{kV}$), một máy phát Van de Graaff ở trường học ($\qty{450}{kV}$) và thiết kế của máy Van de Graaff năm 1933 ($\qty{10}{MV}$). Cơn dông: hiệu điện thế lớn nhất đo bằng bóng thám không ($\qty{130}{MV}$) và điện thế của một đám mây dông suy ra từ các hạt muon ($\qty{1.3}{GV}$).
 :::
 
 ::: check chk:pot-potential

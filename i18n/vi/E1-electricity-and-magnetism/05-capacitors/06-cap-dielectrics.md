@@ -9,12 +9,12 @@ reviewed_by: ""
 Năm 1837, [Michael Faraday]{.idx key="Faraday, Michael"} làm hai tụ điện giống nhau, mỗi tụ gồm một quả cầu kim loại nằm trong một vỏ cầu kim loại. Ông lấp khoảng trống của một tụ bằng sen-lắc, thủy tinh hoặc lưu huỳnh, còn tụ kia để không khí. Rồi ông chia một điện tích cho hai tụ. Tụ có chất cách điện luôn nhận nhiều điện tích hơn ở cùng một hiệu điện thế [@faraday1838]. Chất cách điện trong một tụ điện được gọi là **điện môi**.
 
 ::: definition def:cap-kappa (Hằng số điện môi)
-Một điện môi lấp đầy khoảng giữa các vật dẫn làm điện dung tăng lên một số lần $\kappa$, gọi là **hằng số điện môi** của nó:
+Một điện môi lấp đầy khoảng giữa các vật dẫn làm điện dung tăng lên $\kappa$ lần, trong đó $\kappa$ là **hằng số điện môi** của nó:
 $$ C = \kappa C_0 , $$ {#eq:cap-kappa}
 trong đó $C_0$ là điện dung khi giữa các vật dẫn là chân không. $\kappa$ không có đơn vị. Nó còn được gọi là [độ điện thẩm tương đối]{.idx}.
 :::
 
-Với không khí, $\kappa$ bằng 1,0006, nên không khí gần như chân không, còn với phần lớn chất dẻo, $\kappa$ nằm trong khoảng từ 2 đến 4. Khi điện tích không đổi, @eq:cap-kappa cho thấy hiệu điện thế giảm $\kappa$ lần, nên điện trường trong điện môi cũng giảm $\kappa$ lần. Tại sao một chất cách điện lại làm yếu điện trường? Câu trả lời nằm ở các phân tử của nó.
+Với không khí, $\kappa$ bằng 1,0006, nên không khí gần như chân không, còn với phần lớn chất dẻo, $\kappa$ nằm trong khoảng từ 2 đến 4. Khi điện tích không đổi, @eq:cap-kappa cho thấy hiệu điện thế giảm $\kappa$ lần, nên điện trường trong điện môi cũng giảm $\kappa$ lần. Tại sao một chất cách điện lại làm điện trường yếu đi? Câu trả lời nằm ở các phân tử của nó.
 
 ## Phân tử trong điện trường
 
@@ -40,14 +40,14 @@ Hằng số điện môi của mười một chất lỏng tinh khiết ở 25 �
 
 ## Sự phân cực và điện tích liên kết
 
-Điện trường trong điện môi tạo ra nhiều lưỡng cực nhỏ hướng dọc theo $\mathbf{E}$. Ta mô tả chúng bằng tổng của chúng trong một thể tích nhỏ.
+Điện trường trong điện môi tạo ra nhiều lưỡng cực nhỏ hướng dọc theo $\mathbf{E}$. Ta mô tả chúng bằng tổng các mômen của chúng trong một thể tích nhỏ.
 
 ::: definition def:cap-polarization (Vectơ phân cực)
 **Vectơ phân cực điện môi** $\mathbf{P}$ của một chất, gọi tắt là vectơ phân cực, là mômen lưỡng cực trên một đơn vị thể tích của nó. Nếu một thể tích nhỏ $\Delta V$ chứa các phân tử có mômen $\mathbf{p}_i$, thì $\mathbf{P} = \sum \mathbf{p}_i/\Delta V$. Đơn vị SI của nó là $\mathrm{C\,m/m^3} = \mathrm{C/m^2}$.
 :::
 
 ::: derivation der:cap-bound-charge (Điện tích liên kết trên mặt của một tấm điện môi)
-Mô hình hóa mỗi phân tử bằng một điện tích $+q$ và một điện tích $-q$. Giả sử điện trường làm các điện tích dương dịch một đoạn $\delta$ theo chiều $\mathbf{E}$ so với các điện tích âm. Với $n$ phân tử trong một đơn vị thể tích, $\mathbf{P} = nq\boldsymbol{\delta}$. Bên trong tấm, các điện tích đã dịch chuyển vẫn triệt tiêu nhau. Ở mặt mà $\mathbf{P}$ hướng tới, một lớp mỏng bề dày $\delta$ chứa các điện tích dương không có điện tích âm đi kèm: điện tích trên một đơn vị diện tích là $nq\delta$. Mặt đối diện có một lớp điện tích âm. Vậy một sự phân cực đều cho mỗi mặt của tấm một **điện tích liên kết** trên một đơn vị diện tích
+Để có một mô hình, ta coi mỗi phân tử là một điện tích $+q$ và một điện tích $-q$. Giả sử điện trường làm các điện tích dương dịch một đoạn $\delta$ theo chiều $\mathbf{E}$ so với các điện tích âm. Với $n$ phân tử trong một đơn vị thể tích, $\mathbf{P} = nq\boldsymbol{\delta}$. Bên trong tấm, các điện tích đã dịch chuyển vẫn triệt tiêu nhau. Ở mặt mà $\mathbf{P}$ hướng tới, một lớp mỏng bề dày $\delta$ chứa các điện tích dương không có điện tích âm đi kèm: điện tích trên một đơn vị diện tích là $nq\delta$. Mặt đối diện có một lớp điện tích âm. Vậy một sự phân cực đều cho mỗi mặt của tấm một **điện tích liên kết** trên một đơn vị diện tích
 $$ \sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}} , $$ {#eq:cap-bound}
 trong đó $\hat{\mathbf{n}}$ là pháp tuyến hướng ra ngoài của mặt đó.
 :::
@@ -114,7 +114,7 @@ Các đường sức của $\mathbf{D}$ chỉ bắt đầu và kết thúc trên
 Cùng tấm điện môi đó, với $\kappa = 3$, giữa hai bản tích điện. (a) Các đường của $\mathbf{D}$ chạy từ bản này sang bản kia, với cùng mật độ trong không khí và trong tấm. (b) Các đường của $\mathbf{E}$: cứ ba đường thì một đường đi qua tấm, hai đường còn lại kết thúc trên điện tích liên kết của nó. (c) Các đường của $\mathbf{P}$ chỉ có trong tấm, cứ ba đường của $\mathbf{D}$ thì có hai đường của $\mathbf{P}$, và chúng chạy từ mặt $-\sigma_\mathrm{b}$ đến mặt $+\sigma_\mathrm{b}$.
 :::
 
-Năng lượng của một tụ điện có điện môi là $\tfrac12 CV^2$ với $C$ lớn hơn. Tính trên một đơn vị thể tích điện môi, năng lượng này là $\tfrac12\kappa\varepsilon_0E^2 = \tfrac12 DE$. Một tấm điện môi đặt gần mép một tụ điện đã tích điện bị kéo vào trong. Khi điện tích không đổi, năng lượng $Q^2/(2C)$ giảm khi tấm đi vào và $C$ tăng, nên tấm chuyển động theo chiều làm giảm năng lượng. Khi nguồn điện vẫn nối, tấm cũng bị kéo vào: lực chỉ phụ thuộc vào các điện tích và điện trường tại thời điểm đó, và nguồn điện cung cấp năng lượng gấp đôi phần năng lượng mà tụ nhận thêm. Lực này đến từ điện trường ở mép các bản, điện trường tác dụng lên các điện tích liên kết của tấm.
+Năng lượng của một tụ điện có điện môi là $\tfrac12 CV^2$ với $C$ lớn hơn. Tính trên một đơn vị thể tích điện môi, năng lượng này là $\tfrac12\kappa\varepsilon_0E^2 = \tfrac12 DE$. Một tấm điện môi đặt gần mép một tụ điện đã tích điện bị kéo vào trong. Khi điện tích không đổi, năng lượng $Q^2/(2C)$ giảm khi tấm đi vào và $C$ tăng, nên tấm chuyển động theo chiều làm giảm năng lượng. Khi nguồn điện vẫn nối, tấm cũng bị kéo vào: lực chỉ phụ thuộc vào các điện tích và điện trường tại thời điểm đó, và nguồn điện cung cấp năng lượng gấp đôi phần năng lượng mà tụ nhận thêm. Lực này là do điện trường ở mép các bản tác dụng lên các điện tích liên kết của tấm.
 
 ## Sự đánh thủng
 

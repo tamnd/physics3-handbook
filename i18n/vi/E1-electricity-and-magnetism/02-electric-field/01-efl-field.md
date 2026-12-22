@@ -1,7 +1,7 @@
 ---
 title: Điện trường của một điện tích
 source: content/E1-electricity-and-magnetism/02-electric-field/01-efl-field.md
-source_hash: "e367b53d"
+source_hash: "38a4aec5"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Trên: tại trung điểm của $+\qty{5.0}{nC}$ và $-\qty{5.0}{nC}$, cả hai
 
 ## Điện trường mạnh đến đâu?
 
-@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích \qty{1}{nC} một khoảng \qty{1}{m} là \qty{9.0}{N/C}. Vào một [ngày đẹp trời]{.idx key="điện trường khi trời quang"}, không khí gần mặt đất có điện trường khoảng \qty{100}{N/C}, hướng xuống dưới [@feynman1964, Chapter 9]. Điện trường của proton tại chỗ electron trong nguyên tử hiđrô là $\qty{5e11}{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $\qty{2e21}{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
+@fig:efl-field-ladder đặt một số điện trường lên cùng một thang. Điện trường cách một điện tích \qty{1}{nC} một khoảng \qty{1}{m} là \qty{9.0}{N/C}. Vào một [ngày đẹp trời]{.idx key="điện trường khi trời quang"}, không khí gần mặt đất có điện trường khoảng \qty{100}{N/C}, hướng xuống dưới [@feynman1964, Chapter 9]. Giá trị này không cố định: trên các đại dương, điện trường trung bình thay đổi theo giờ và theo mùa, từ khoảng \qty{100}{N/C} đến \qty{150}{N/C} [@harrison2013]. Điện trường của proton tại chỗ electron trong nguyên tử hiđrô là $\qty{5e11}{N/C}$, và tại bề mặt một hạt nhân urani điện trường vào khoảng $\qty{2e21}{N/C}$. Các điện trường trải dài trên hơn hai mươi lũy thừa của mười.
 
 ::: figure fig:efl-field-ladder {fig=e1-02-field-ladder width=1}
 Các điện trường trên một thang lũy thừa của mười. Điện trường cách \qty{1}{nC} một khoảng \qty{1}{m}, điện trường của proton trong nguyên tử hiđrô và điện trường tại bề mặt hạt nhân urani được tính bằng @eq:efl-point; điện trường của khí quyển lúc trời quang và điện trường mà tại đó không khí bị đánh thủng là các giá trị đo được.
@@ -88,7 +88,7 @@ Một giá trị trên thang giới hạn các điện trường mà bạn có t
 ::: estimate est:efl-spark (Cần bao nhiêu điện tích để tạo ra tia lửa điện?)
 Vào một ngày khô, bạn đi qua một tấm thảm rồi chạm vào tay nắm cửa bằng kim loại. Một tia lửa điện phóng ra từ khớp ngón tay của bạn khi nó cách tay nắm vài milimét. Với một mô hình thô, hãy coi khớp ngón tay là một quả cầu bán kính $R = \qty{1}{cm}$ mang điện tích $Q$. Chương 3 chỉ ra rằng ở bên ngoài một quả cầu nhiễm điện, điện trường là điện trường của một điện tích điểm đặt tại tâm quả cầu, nên tại bề mặt $E = kQ/R^2$. Không khí bị đánh thủng khi $E$ đạt $\qty{3e6}{N/C}$, ứng với điện tích
 $$ Q = \frac{E R^2}{k} = \frac{3 \times 10^6 \times (0.01)^2}{8.99 \times 10^9}\ \mathrm{C} \approx \qty{3e-8}{C} , $$
-khoảng \qty{30}{nC}, tức $2 \times 10^{11}$ electron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính \qty{1}{mm} chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm, và lí do các cột thu lôi có đầu nhọn. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
+khoảng \qty{30}{nC}, tức $2 \times 10^{11}$ electron thừa. Với cùng một điện tích, điện trường tại bề mặt tăng theo $1/R^2$: một mũi nhọn bán kính \qty{1}{mm} chỉ cần một phần trăm điện tích này. Tay nắm cửa làm điện trường trong khe hở nhỏ còn mạnh hơn nữa, vì nó hút các điện tích trái dấu về phía gần của nó. Đó là lí do tia lửa điện phóng ra từ chỗ nhô của khớp ngón tay khi nó đến gần tay nắm. Điện trường ở đầu nhọn của một cột thu lôi cũng mạnh như vậy, và Chương 5 sẽ trở lại điều này. Chương 4 hoàn thành ước lượng này với hiệu điện thế của cơ thể bạn.
 :::
 
 ## Điện trường mang tin tức
