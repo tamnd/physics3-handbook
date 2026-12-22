@@ -241,6 +241,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the angular size
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the angle at the Sun between the Earth and an outer planet
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -952,6 +955,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the sidereal month
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the sidereal period of a planet
   - latex: '\theta_\mathrm{L}'
     macro: '\theta_\mathrm{L}'
     meaning: the local sidereal time
@@ -972,6 +978,10 @@ symbols:
     meaning: the synodic month
     concept: synodic-month
     volume: A1
+    local:
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the synodic period of a planet
   - latex: 'r_u'
     macro: 'r_u'
     meaning: the radius of the umbra
@@ -1007,6 +1017,22 @@ symbols:
   - latex: 'h_\odot'
     macro: 'h_\odot'
     meaning: the range of the tide from the Sun
+    volume: A1
+  # A1 Astronomy, chapter 3
+  - latex: 'a_\oplus'
+    macro: 'a_\oplus'
+    meaning: the radius of the orbit of the Earth
+    concept: astronomical-unit
+    volume: A1
+  - latex: '\varepsilon_\mathrm{max}'
+    macro: '\varepsilon_\mathrm{max}'
+    meaning: the greatest elongation of an inner planet
+    concept: elongation
+    volume: A1
+  - latex: '\Delta\lambda'
+    macro: '\Delta\lambda'
+    meaning: the difference of the ecliptic longitudes of a planet and the Sun
+    concept: elongation
     volume: A1
   # M2 Oscillations and Waves, chapter 1
   - latex: '\Delta'
@@ -1253,6 +1279,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: the half-width of the interval behind a reading
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the radius or the semi-major axis of the orbit of a planet
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1761,6 +1790,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a sampling interval
+      # A1 chapter 3, Planets and Kepler's laws
+      - scope: A1/03-planets-and-keplers-laws
+        meaning: the time from opposition to quadrature
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
