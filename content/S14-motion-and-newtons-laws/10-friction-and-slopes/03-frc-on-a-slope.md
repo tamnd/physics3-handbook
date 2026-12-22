@@ -6,7 +6,7 @@ This section puts the two tools of the chapter together: the friction model of @
 
 ## A book at rest on a board
 
-Take the book of @ex:frc-book-parts again, at rest on the board, and look at the three bodies that act on it. The Earth pulls it down with its weight. The board pushes on it in two ways: the normal force, at right angles to the board, and the friction of the board, along it. Which way does the friction point? Without friction the book would slide down the board, and static friction opposes this sliding, so it points up the slope, @fig:frc-rest-fbd.
+Take the book of @ex:frc-book-parts again, at rest on the board, and look at the bodies that act on it. The Earth pulls it down with its weight. The board pushes on it in two ways: the normal force, at right angles to the board, and friction, along it. Which way does the friction point? Without friction the book would slide down the board, and static friction opposes this sliding, so it points up the slope, @fig:frc-rest-fbd.
 
 ::: figure fig:frc-rest-fbd {fig=s14-10-rest-fbd width=1}
 The book of @ex:frc-book-rest at rest on the board. (a) The three forces on the book, each named by the body that exerts it, all to one scale. (b) The free-body diagram, to a larger scale, with the weight split into its two parts. Look at how the normal force matches the part across the slope, and the friction matches the part along it.
@@ -41,7 +41,7 @@ The normal force on a slope is less than the weight, and this answers the open q
 
 ## The tilt at which it slips
 
-Now lift the top of the board slowly. The part of the weight along the slope grows, so the friction that holds the book must grow too. At the same time the part across the slope shrinks, so the normal force and the limit of static friction, $\mu_s F_N$, shrink with it. The friction needed and its limit meet at one tilt, @fig:frc-slip. Past this tilt the board cannot hold the book, and it slides.
+As you lift the top of the board slowly, the part of the weight along the slope grows. The friction that holds the book must grow with it. At the same time the part across the slope shrinks, so the normal force and the limit of static friction, $\mu_s F_N$, shrink with it. The friction needed and its limit meet at one tilt, @fig:frc-slip. Past this tilt the board cannot hold the book, and it slides.
 
 ::: figure fig:frc-slip {fig=s14-10-slip width=0.9}
 The book of @ex:frc-book-rest, now on a board \qty{1.0}{m} long with $\mu_s = 0.50$, as the top of the board is lifted. The straight line is the friction needed to hold the book, $F_\parallel$. The curve is the limit of static friction, $\mu_s F_N$. Look at the point where they cross: the book slips there.
@@ -124,7 +124,7 @@ Check: the push is less than the weight, \qty{294}{N}, which you would need to l
 The crate of @ex:frc-push-up. (a) A hand pushes the crate up the ramp, along its surface. (b) The four forces on the crate, to one scale. The friction of the ramp now points down the slope. (c) The forces along the slope, laid flat. The part of the weight along the slope and the friction, head to tail, are as long as the push.
 :::
 
-A ramp lets you raise a load with a force smaller than its weight, even with friction. The price is a longer path, which S15 turns into the idea of work. S15 also writes the parts of the weight with the angle of the slope. Chapter 13 joins two blocks by a rope over a pulley, with one block on a slope.
+A ramp lets you raise a load with a force smaller than its weight, even with friction, at the price of a longer path. S15 turns this into the idea of work, and it also writes the parts of the weight with the angle of the slope. Chapter 13 joins two blocks by a rope over a pulley, with one block on a slope.
 
 ::: check chk:frc-on-a-slope
 1. A box of weight \qty{10}{N} rests on a board with $h/L = 0.60$ and $d/L = 0.80$. Find the friction on it and the normal force.

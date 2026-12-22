@@ -14,7 +14,7 @@ While the box and the floor do not slide over each other, the friction is **stat
 A hand pushes a box along a level floor, with the forces along the floor drawn to the right of the box, to one scale. (a) A small push: the box stays at rest, and the friction of the floor matches the push. (b) A larger push: the friction grows with it and reaches its limit. (c) The box slides: the friction is now smaller than the push. Look at the length of the friction arrow in each panel.
 :::
 
-Static friction cannot grow without end. At some push the box starts to slide, so the floor has a largest static friction for this box, the **limiting friction**. Experiments with blocks and weights show that it is proportional to the normal force: put a second, equal box on top, and the limit doubles. So the limit is a number times $F_N$, and the number $\mu_s$ depends on the two surfaces:
+Static friction cannot grow without end, and at some push the box starts to slide. The floor has a largest static friction for this box, the **limiting friction**. Experiments with blocks and weights show that it is proportional to the normal force: put a second, equal box on top, and the limit doubles. So the limit is a number times $F_N$, and the number $\mu_s$ depends on the two surfaces:
 
 $$ F_{f,s} \le \mu_s F_N . $$ {#eq:frc-static}
 
@@ -80,7 +80,7 @@ The rules use the normal force, not the weight. On a level floor with only the w
 Typical coefficients of static and kinetic friction for seven pairs of dry surfaces, from Table 6.1 of [@ling2016]. Look at how the kinetic bar is shorter than the static bar or equal to it, and at the low values on ice.
 :::
 
-These values are typical, not exact. Two real surfaces of the same kind can differ from the table by a quarter or more, because dust, water and wear change them. So a coefficient is good to about one significant digit unless you measure it, as in @sec:frc-tilt-lab.
+These values are typical, not exact. Two real surfaces of the same kind can differ from them a good deal, because dust, water and wear change them. So a coefficient is good to about one significant digit unless you measure it, as in @sec:frc-tilt-lab.
 
 ## Why the area matters little
 
