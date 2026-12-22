@@ -3019,6 +3019,41 @@ entries:
     home: A1
     source: university textbooks
     note: the time between two like configurations, such as two oppositions
+  - en: astronomical unit
+    vi: đơn vị thiên văn
+    home: A1
+    source: university textbooks
+    note: written au in both languages
+  - en: solar parallax
+    vi: thị sai Mặt Trời
+    home: A1
+    source: university textbooks
+    note: the angle of the equatorial radius of the Earth seen from 1 au
+  - en: transit of Venus
+    vi: sự đi qua của Sao Kim
+    home: A1
+    source: Vietnamese Wikipedia
+    note: Venus seen as a black disc crossing the face of the Sun
+  - en: black drop
+    vi: hiệu ứng giọt đen
+    home: A1
+    source: Vietnamese Wikipedia
+    note: the dark band that seems to join Venus to the edge of the Sun at contact
+  - en: comet
+    vi: sao chổi
+    home: A1
+    source: university textbooks
+  - en: radar
+    vi: radar
+    home: A1
+    source: university textbooks
+    note: also written ra-đa
+    kept: true
+  - en: ephemeris
+    vi: lịch thiên văn
+    home: A1
+    source: university textbooks
+    note: a table of the positions of the bodies of the Solar System
   # A1, chapter 4 (part A)
   - en: flux
     vi: thông lượng bức xạ
