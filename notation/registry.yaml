@@ -74,6 +74,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the number of stars of a sample, or of photons in an image
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the number of lit lines of a grating
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -269,6 +272,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle between the velocity of a star and the line of sight
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the angle of a diffracted beam from the straight beam
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -317,6 +323,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the age of the universe
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the temperature
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -364,6 +373,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the spacing of the lines of a grating
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -497,6 +509,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnitude of a star
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the order of a grating spectrum
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -737,6 +752,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the RMS noise of a sensor
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the Stefan-Boltzmann constant
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -780,6 +798,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the length of a pendulum'
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the luminosity
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -818,6 +839,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnification of a telescope
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the power that each square metre of a black body sends out
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1149,6 +1173,10 @@ symbols:
     meaning: the difference of the ecliptic longitudes of a planet and the Sun
     concept: elongation
     volume: A1
+    local:
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the smallest difference of wavelength that a grating separates
   - latex: 'M_\odot'
     macro: 'M_\odot'
     meaning: the mass of the Sun
@@ -1630,6 +1658,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: height of a fall from rest, or maximum height of a throw above the point of release
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the Planck constant
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -1690,6 +1721,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: 'the baseline of a parallax: 1 au for a star, or the distance between the eyes'
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the Wien displacement constant
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -2175,6 +2209,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 5
       - scope: S14/05-two-dimensions
         meaning: range of a horizontal launch, from the point below the launch point to the landing point
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the resolving power of a grating
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -2198,6 +2235,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the variable pi D sin(theta)/lambda of the Airy pattern
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the number $hc/(\lambda k_\mathrm{B} T)$
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -2213,6 +2253,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the angle that the Sun spans
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -2285,6 +2328,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the fraction of the body mass in the jump muscles
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the difference of phase between the waves from neighbouring lines of a grating
   - latex: '\zeta'
     macro: '\zeta'
     meaning: the relative vorticity, the vertical curl of a current
@@ -2308,6 +2354,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the relative error of a parallax
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the focal length of the camera of a spectrograph
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -2640,6 +2689,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the flux of light from a star
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the flux
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -2886,6 +2938,10 @@ symbols:
   - latex: 'g'
     meaning: the local acceleration of free fall
     volume: F2
+    local:
+      # A1 chapter 5, sections 01 and 02 (part A)
+      - scope: A1/05-spectra
+        meaning: the function $x^5/(e^x - 1)$ of the derivation of Wien's law
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
