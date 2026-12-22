@@ -1,7 +1,7 @@
 ---
 title: Giản đồ năng lượng
 source: content/M1-mechanics/06-work-and-energy/05-energy-diagrams.md
-source_hash: "44d2de3e"
+source_hash: "164a7469"
 translator: agent:m1ch06
 reviewed_by: ""
 ---

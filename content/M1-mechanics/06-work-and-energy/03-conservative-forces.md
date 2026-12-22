@@ -2,7 +2,7 @@
 title: Conservative forces and potential energy
 ---
 
-Lift a book onto a shelf, and your work is not lost. If the book falls off later, gravity gives the same amount of work back as kinetic energy. Now slide the book along the table. You work again, but when you let go, the book just stays there: friction gives nothing back. @sec:work showed where the difference comes from. The work of gravity from A to B is the same on every path, while the work of friction grows with the length of the path. This section makes the difference exact and defines the potential energy.
+Lift a book onto a shelf, and your work is not lost. If the book falls off later, gravity gives the same amount of work back as kinetic energy. Now slide the book along the table. You work again, but when you let go, the book stays where it is: friction gives nothing back. @sec:work showed where the difference comes from. The work of gravity from A to B is the same on every path. The work of friction grows with the length of the path. This section makes the difference exact and defines the potential energy.
 
 ## Work that does not depend on the path
 

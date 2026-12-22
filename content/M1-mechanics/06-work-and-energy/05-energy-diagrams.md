@@ -2,7 +2,7 @@
 title: Energy diagrams
 ---
 
-Let a marble go on the inner side of a round bowl. It rolls down, climbs the other side, stops for an instant and comes back. You can tell from the shape of the bowl where it will turn and where it can rest. For any motion along a line under a conservative force, one graph plays the part of the bowl: the potential energy against the position. This section shows you how to read from it where the body can go, where it turns back, where it can rest and how fast it oscillates.
+Let a marble go on the inner side of a round bowl. It rolls down, climbs the other side, stops for an instant and comes back. You can tell from the shape of the bowl where it will turn and where it can rest. For any motion along a line under a conservative force, one graph plays the part of the bowl: the potential energy against the position. In this section you learn to read this graph: where the body can go, where it turns back, where it rests, and how fast it oscillates.
 
 ## The diagram and the turning points
 
@@ -26,7 +26,7 @@ At a turning point the force $F_x = -\mathrm{d}U/\mathrm{d}x$ of @eq:force-from-
 An energy diagram with a wall on the left, a well and a hill. For the energy $E_1$ the body moves back and forth in the well between the turning points $x_1$ and $x_2$. For $E_2$ there are two allowed regions: a body in the well stays there, and a body that comes from the right turns back at $x_4$. For $E_3$, above the hill, the body crosses the hill and turns back only at the wall. The shaded bands are the allowed regions. On the site you drag the line $E$; the turning points follow, and a ball moves in the well.
 :::
 
-The energy alone does not tell you which [allowed region]{.idx} a body is in. For $E_2$ in @fig:energy-diagram-general the same energy gives two kinds of motion. The start decides between them, because the body cannot cross the hill between the regions.
+The energy by itself does not tell you which [allowed region]{.idx} a body is in. For $E_2$ in @fig:energy-diagram-general the same energy gives two kinds of motion. The start decides between them, because the body cannot cross the hill between the regions.
 
 ## Equilibrium and stability
 

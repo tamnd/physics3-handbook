@@ -1,7 +1,7 @@
 ---
 title: Công và năng lượng
 source: content/M1-mechanics/06-work-and-energy/index.md
-source_hash: "2f71f4af"
+source_hash: "57a07f00"
 translator: agent:m1ch06
 reviewed_by: ""
 ---

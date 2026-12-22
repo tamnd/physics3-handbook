@@ -1,7 +1,7 @@
 ---
 title: Lực thế và thế năng
 source: content/M1-mechanics/06-work-and-energy/03-conservative-forces.md
-source_hash: "62bdffe3"
+source_hash: "4fac02af"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
