@@ -184,7 +184,7 @@ Một phách trong \qty{5}{s} là $f_\mathrm{b} = \qty{0.2}{Hz}$. Người lên 
 ::: solution exr:cpl-coupling-energy
 (a) Năng lượng của lò xo liên kết là $U_\mathrm{c} = \tfrac12 k_\mathrm{c}(x_2 - x_1)^2 = \tfrac12 k_\mathrm{c}q_2^2$, và với cách bắt đầu này $q_2 = A\cos\omega_2 t$, nên $U_\mathrm{c} \le \tfrac12 k_\mathrm{c}A^2$. Lúc bắt đầu, lò xo ngoài của vật 1 và lò xo liên kết đều giãn $A$, và không có gì chuyển động, nên $E = \tfrac12(k + k_\mathrm{c})A^2$. Năng lượng không đổi, nên $U_\mathrm{c}/E \le k_\mathrm{c}/(k + k_\mathrm{c})$.
 
-(b) Theo @eq:cpl-mode-energy, $E \ge E_{q_2} \ge \tfrac14(k + 2k_\mathrm{c})q_2^2$. Vậy $U_\mathrm{c}/E \le \tfrac12 k_\mathrm{c}q_2^2/(\tfrac14(k + 2k_\mathrm{c})q_2^2) = 2k_\mathrm{c}/(k + 2k_\mathrm{c})$. Hai bất đẳng thức trở thành đẳng thức khi $E_{q_1} = 0$ và $\dot q_2 = 0$: một mode 2 thuần tại các thời điểm các vật ở độ dời lớn nhất.
+(b) Theo @eq:cpl-mode-energy, $E \ge E_{q_2} \ge \tfrac14(k + 2k_\mathrm{c})q_2^2$. Vậy $U_\mathrm{c}/E \le \tfrac12 k_\mathrm{c}q_2^2/(\tfrac14(k + 2k_\mathrm{c})q_2^2) = 2k_\mathrm{c}/(k + 2k_\mathrm{c})$. Hai bất đẳng thức trở thành đẳng thức khi $E_{q_1} = 0$ và $\dot q_2 = 0$: một mode 2 thuần tại các thời điểm các vật ở độ dịch chuyển lớn nhất.
 :::
 
 ::: answer exr:cpl-damped-beats

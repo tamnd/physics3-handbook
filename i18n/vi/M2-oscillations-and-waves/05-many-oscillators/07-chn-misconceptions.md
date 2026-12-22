@@ -21,7 +21,7 @@ Không mode nào nhanh hơn $\omega_\mathrm{max} = 2\sqrt{\kappa/m}$ (@eq:chn-cu
 :::
 
 ::: misconception mis:chn-short-fast (Một sóng ngắn hơn luôn có tần số cao hơn)
-Trên một chuỗi, điều này chỉ đúng tới $ka = \pi$, tức bước sóng $2a$. Một sóng ngắn hơn cho cùng các độ dời tại các khối lượng như sóng dài hơn với $2\pi/a - k$, nên nó là cùng một chuyển động, ở tần số thấp hơn (@sec:chn-dispersion, @fig:chn-mis-short-waves). Một sóng có bước sóng $1.5a$ chuyển động như một sóng $3a$, với $\omega = 1.73\,\omega_0$, thấp hơn $2\omega_0$ của sóng $2a$.
+Trên một chuỗi, điều này chỉ đúng tới $ka = \pi$, tức bước sóng $2a$. Một sóng ngắn hơn cho cùng các độ dịch chuyển tại các khối lượng như sóng dài hơn với $2\pi/a - k$, nên nó là cùng một chuyển động, ở tần số thấp hơn (@sec:chn-dispersion, @fig:chn-mis-short-waves). Một sóng có bước sóng $1.5a$ chuyển động như một sóng $3a$, với $\omega = 1.73\,\omega_0$, thấp hơn $2\omega_0$ của sóng $2a$.
 :::
 
 ::: figure fig:chn-mis-short-waves {fig=m2-05-mis-short-waves width=0.75}

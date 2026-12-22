@@ -66,7 +66,7 @@ Dao động cũng phải nhỏ. Một dao động làm sợi dây cong đi, nên
 3. Dừng lại khi dao động lớn nhất khoảng \qty{8}{mm}, và bỏ tay ra. Quay dao động tự do trong ít nhất 10 chu kì.
 4. Làm các bước 1 đến 3 cho mỗi mode từ 1 đến 5.
 5. Trong Tracker, đặt tốc độ khung hình là 240 khung hình mỗi giây, vì một tệp quay chậm thường phát ở 30. Đặt thang đo bằng thước dây. Theo dõi hạt 1, hạt chuyển động trong mọi mode.
-6. Đọc thời gian $t_{10}$ của 10 dao động của hạt 1, từ một cực đại đến cực đại thứ mười sau nó. Trong khung hình có dao động lớn nhất, đọc độ dời của mỗi hạt so với vị trí đứng yên của nó, chiều dương hướng lên.
+6. Đọc thời gian $t_{10}$ của 10 dao động của hạt 1, từ một cực đại đến cực đại thứ mười sau nó. Trong khung hình có dao động lớn nhất, đọc độ dịch chuyển của mỗi hạt so với vị trí đứng yên của nó, chiều dương hướng lên.
 
 *Phân tích.*
 
@@ -87,7 +87,7 @@ Năng lượng tích trữ trong sợi dây của bài thực hành, $F_\mathrm{
 
 ## Các số đọc
 
-*Số đọc mô phỏng.* Các bảng cho [các số đọc mô phỏng]{.idx key="số đọc mô phỏng"}, không phải một phép đo. Chương trình của bộ dữ liệu `chn-beaded-string` tính chúng từ mô hình của mục này, không làm tròn bên trong mô hình. Nó dùng $l_0 = \qty{0.800}{m}$, $k_\mathrm{b} = \qty{6.0}{N/m}$, $D = \qty{1.200}{m}$, $m = \qty{20.6}{g}$, độ võng của @eq:chn-lab-sag và hai đầu cố định. Nó cộng thêm một sai số ngẫu nhiên \qty{2}{mm} vào mỗi chiều dài và vào độ võng, một sai số \qty{0.006}{s} vào mỗi thời gian của 10 dao động, và một sai số \qty{0.7}{mm} vào mỗi độ dời. Một lần đo thật nên thay thế chúng, và các nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
+*Số đọc mô phỏng.* Các bảng cho [các số đọc mô phỏng]{.idx key="số đọc mô phỏng"}, không phải một phép đo. Chương trình của bộ dữ liệu `chn-beaded-string` tính chúng từ mô hình của mục này, không làm tròn bên trong mô hình. Nó dùng $l_0 = \qty{0.800}{m}$, $k_\mathrm{b} = \qty{6.0}{N/m}$, $D = \qty{1.200}{m}$, $m = \qty{20.6}{g}$, độ võng của @eq:chn-lab-sag và hai đầu cố định. Nó cộng thêm một sai số ngẫu nhiên \qty{2}{mm} vào mỗi chiều dài và vào độ võng, một sai số \qty{0.006}{s} vào mỗi thời gian của 10 dao động, và một sai số \qty{0.7}{mm} vào mỗi độ dịch chuyển. Một lần đo thật nên thay thế chúng, và các nghi vấn của chương đề nghị một lần đo như vậy. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
 
 Phép hiệu chuẩn cho các chiều dài $l = 0.961$; 1,125; 1,292 và \qty{1.449}{m} với $M = 100$; 200; 300 và \qty{400}{g} (@fig:chn-lab-calibration). Năm hạt nặng tổng cộng \qty{103}{g}, nên $m = \qty{20.6}{g}$, và hạt giữa treo thấp $s = \qty{7.3}{cm}$.
 
