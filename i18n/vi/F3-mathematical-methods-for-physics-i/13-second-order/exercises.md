@@ -67,7 +67,7 @@ Một máy rung cưỡng bức một vật nặng trên một lò xo ở \qty{50
 :::
 
 ::: figure fig:sod-exr-lag {fig=f3-13-exr-lag width=0.8}
-Lực của máy rung tính bằng newton (trên, màu nhạt) và vị trí của vật nặng tính bằng milimét (dưới, nét liền) của @exr:sod-lag-read theo cùng một thời gian, trên một lưới \qty{2.5}{ms}.
+Lực của máy rung tính bằng niutơn (trên, màu nhạt) và vị trí của vật nặng tính bằng milimét (dưới, nét liền) của @exr:sod-lag-read theo cùng một thời gian, trên một lưới \qty{2.5}{ms}.
 :::
 
 ::: exercise exr:sod-curve-read {level=2 kind=data}
@@ -97,7 +97,7 @@ Vị trí của dao động tử của @exr:sod-beats theo thời gian, từ tr�
 ## Chồng chất và bài thực hành
 
 ::: exercise exr:sod-square {level=2 kind=computation}
-Một vật \qty{1}{kg} trên một lò xo \qty{9}{N/m}, tức là với $\omega_0 = \qty{3}{s^{-1}}$, và với $Q = 20$, được cưỡng bức bởi ba số hạng đầu tiên của một sóng vuông, $\sin t + \tfrac13\sin 3t + \tfrac15\sin 5t$ tính bằng newton. (a) Tìm biên độ và độ trễ pha của đáp ứng với mỗi số hạng. (b) Số hạng nào cho chuyển động lớn nhất, và lớn hơn bao nhiêu? (c) Chuyển động trông như thế nào?
+Một vật \qty{1}{kg} trên một lò xo \qty{9}{N/m}, tức là với $\omega_0 = \qty{3}{s^{-1}}$, và với $Q = 20$, được cưỡng bức bởi ba số hạng đầu tiên của một sóng vuông, $\sin t + \tfrac13\sin 3t + \tfrac15\sin 5t$ tính bằng niutơn. (a) Tìm biên độ và độ trễ pha của đáp ứng với mỗi số hạng. (b) Số hạng nào cho chuyển động lớn nhất, và lớn hơn bao nhiêu? (c) Chuyển động trông như thế nào?
 :::
 
 ::: exercise exr:sod-lab-resistor {level=3 kind=computation}

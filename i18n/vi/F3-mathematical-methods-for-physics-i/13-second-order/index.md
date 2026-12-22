@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Hãy xoay núm của một chiếc radio và hết đài này tới đài khác vang lên, mỗi đài rõ ràng trong khi các đài lân cận, cách vài kilohertz, vẫn im lặng. Mọi đài cùng lúc tới ăng-ten, như một tổng của các sóng ở nhiều tần số. Bên trong radio, một cuộn dây và một tụ điện tạo thành một mạch đáp lại mạnh ở một tần số và yếu ở các tần số khác (@fig:sod-opening). Xoay núm làm thay đổi tụ điện, và tần số mà mạch đáp lại trượt dọc theo dải.
+Hãy xoay núm của một chiếc radio và hết đài này tới đài khác vang lên, mỗi đài rõ ràng trong khi các đài lân cận, cách vài kilôhéc, vẫn im lặng. Mọi đài cùng lúc tới ăng-ten, như một tổng của các sóng ở nhiều tần số. Bên trong radio, một cuộn dây và một tụ điện tạo thành một mạch đáp lại mạnh ở một tần số và yếu ở các tần số khác (@fig:sod-opening). Xoay núm làm thay đổi tụ điện, và tần số mà mạch đáp lại trượt dọc theo dải.
 
 ::: figure fig:sod-opening {fig=f3-13-opening width=1}
 Công suất mà một mạch cộng hưởng với $Q = 50$, chỉnh ở \qty{1000}{kHz}, nhận từ các đài có cường độ bằng nhau cách nhau \qty{10}{kHz} (các vạch đứng), tính theo đơn vị đỉnh của nó, theo tần số. Đài ở \qty{1000}{kHz} vào với toàn bộ công suất, hai đài lân cận với khoảng một nửa và các đài cách \qty{30}{kHz} với khoảng một phần mười. Đường cong là đường cong cộng hưởng của @eq:sod-power.

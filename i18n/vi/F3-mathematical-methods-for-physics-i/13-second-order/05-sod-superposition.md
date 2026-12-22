@@ -15,7 +15,7 @@ $$ x(t) = X(\omega_1)\cos(\omega_1 t - \varphi_1) + X(\omega_2)\cos(\omega_2 t -
 Mỗi phần có biên độ và độ trễ pha mà đường cong cộng hưởng cho tại tần số của nó. Dao động tử cân các lực cưỡng bức theo đường cong của nó: một lực yếu gần $\omega_0$ có thể cho chuyển động lớn hơn một lực mạnh ở xa (@fig:sod-two-drives). Một dao động tử với $Q = 10$ chịu lực \qty{0.2}{N} ở $\omega_0$ và \qty{1.0}{N} ở $3\omega_0$, với một lò xo mà một lực tĩnh \qty{1}{N} kéo giãn \qty{1}{m}, dao động \qty{2.0}{m} ở tần số thứ nhất và \qty{0.125}{m} ở tần số thứ hai: lực yếu hơn cho chuyển động lớn gấp mười sáu lần. Một mạch cộng hưởng chọn ra một đài từ tổng của tất cả các đài theo cách này.
 
 ::: figure fig:sod-two-drives {fig=f3-13-two-drives width=1}
-Một dao động tử với $\omega_0 = \qty{1}{s^{-1}}$, $k = \qty{1}{N/m}$ và $Q = 10$. (a) Lực $0{,}2\cos t + 1{,}0\cos 3t$ tính bằng newton (nét liền) và hai thành phần của nó (màu nhạt). (b) Trạng thái ổn định tính bằng mét: tổng (nét liền) của đáp ứng $2{,}0\cos(t - \pi/2)$ với thành phần thứ nhất và đáp ứng $0{,}125\cos(3t - \varphi_2)$ với thành phần thứ hai, với $\varphi_2 = \pi - \qty{0.0375}{rad}$ (màu nhạt). Chuyển động gần như là một dao động thuần ở $\omega_0$.
+Một dao động tử với $\omega_0 = \qty{1}{s^{-1}}$, $k = \qty{1}{N/m}$ và $Q = 10$. (a) Lực $0{,}2\cos t + 1{,}0\cos 3t$ tính bằng niutơn (nét liền) và hai thành phần của nó (màu nhạt). (b) Trạng thái ổn định tính bằng mét: tổng (nét liền) của đáp ứng $2{,}0\cos(t - \pi/2)$ với thành phần thứ nhất và đáp ứng $0{,}125\cos(3t - \varphi_2)$ với thành phần thứ hai, với $\varphi_2 = \pi - \qty{0.0375}{rad}$ (màu nhạt). Chuyển động gần như là một dao động thuần ở $\omega_0$.
 :::
 
 ## Một lực cưỡng bức có nhiều tần số
