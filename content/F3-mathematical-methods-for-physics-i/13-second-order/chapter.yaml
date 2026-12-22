@@ -1,5 +1,5 @@
 title: Second-order linear equations
-budget: 32
+budget: 30
 concepts: [transient-response, steady-state-response, resonance-curve]
 figures: [f3-13-opening, f3-13-predict, f3-13-roots, f3-13-three-cases, f3-13-envelope, f3-13-spring-rlc, f3-13-driven-start, f3-13-phasor, f3-13-resonance, f3-13-width, f3-13-tuner, f3-13-two-drives, f3-13-lab-setup, f3-13-lab-fits, f3-13-exr-roots, f3-13-exr-decay, f3-13-exr-ring, f3-13-exr-lag, f3-13-exr-curve, f3-13-exr-beats]
 sims: []
