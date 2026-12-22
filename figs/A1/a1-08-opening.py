@@ -1,4 +1,4 @@
-"""A1, Chapter 8, fig:hrd-opening. The Hertzsprung-Russell diagram of the stars within 100 pc from Gaia DR3: the
+"""A1, Chapter 8, fig:hrd-gaia-100pc. The Hertzsprung-Russell diagram of the stars within 100 pc from Gaia DR3: the
 227 629 sources with a parallax above 10 mas that pass the filters of Gaia Collaboration, Babusiaux and others (2018),
 counted in cells 0.05 mag wide in BP-RP and 0.1 mag high in M_G (data/A1/gaia-dr3-100pc, hess-100pc.csv; each cell
 of the figure sums 2 x 2 cells of the file). The darker the cell, the more stars: six steps, from 1 star to 100 or

@@ -6,7 +6,7 @@ of slope -4 in this frame (L rises as T rises, to the left).
 
 The named stars: the Sun (5772 K, 1 L_sun), Sirius A and Sirius B (Bond et al. 2017), Rigel (Przybilla et al. 2006,
 table 3: 12 000 K, log L = 5.34) and Betelgeuse (3650 K, Levesque et al. 2005, with the luminosity of
-ex:hrd-betelgeuse, about 1.05e5 L_sun).
+ex:hrd-betelgeuse-luminosity, about 1.05e5 L_sun).
 
 The program checks that each named star sits near the line of its own radius: Sirius B between 0.001 and 0.01 R_sun
 lines (0.0081), Sirius A near 1.7, Rigel near 108, Betelgeuse near 800.
