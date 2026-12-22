@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-02-u-shaped.py in Vietnamese.
+'(a)~the temperature': '(a)~nhiệt độ'
+'(b)~the readings': '(b)~các số đọc'
+'time': 'thời gian'
+'temperature (°C)': 'nhiệt độ (°C)'
+'T (°C)': 'T (°C)'
+'density': 'mật độ'
+'Two graphs. (a) The temperature in degrees Celsius, from 19 to 21, against time: a sine wave over three periods between 19 and 21, with 40 dots on it, most of them near the tops and bottoms of the wave. (b) The density of the readings against the temperature from 19 to 21 degrees Celsius: a U-shaped curve, lowest at 20 and rising steeply at 19 and 21, with the band between 20 - u and 20 + u shaded and labelled u = 0.71 K.': 'Hai đồ thị. (a) Nhiệt độ tính bằng độ C, từ 19 đến 21, theo thời gian: một đường hình sin qua ba chu kì giữa 19 và 21, với 40 chấm trên đó, phần lớn ở gần các đỉnh và đáy của sóng. (b) Mật độ của các số đọc theo nhiệt độ từ 19 đến 21 độ C: một đường cong hình chữ U, thấp nhất tại 20 và dựng đứng lên tại 19 và 21, với dải giữa 20 - u và 20 + u được tô màu và ghi u = 0,71 K.'

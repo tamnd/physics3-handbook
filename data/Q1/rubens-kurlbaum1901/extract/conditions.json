@@ -1,0 +1,26 @@
+{
+  "source": "Rubens and Kurlbaum 1901, Astrophys. J. 14, 335-348, Tables I and II (bibcode 1901ApJ....14..335R)",
+  "detector": "a thermopile with a galvanometer, at room temperature (20 degrees Celsius)",
+  "selection": "residual rays: the radiation after several reflections from plates of one crystal, which reflects strongly only near its own bands",
+  "rocksalt_wavelength_um": 51.2,
+  "fluorspar_wavelengths_um": [
+    24.0,
+    31.6
+  ],
+  "deflection": "interpolated observed deflection, in millimetres of the galvanometer scale, zero when the black body is at 20 degrees Celsius; every column is scaled to 132 at 1000 degrees Celsius",
+  "infinite_temperature_wien": {
+    "rocksalt": 194,
+    "fluorspar": 226
+  },
+  "columns": {
+    "t_C": "temperature of the black body in degrees Celsius",
+    "T_K": "absolute temperature, as printed",
+    "E_obs": "observed deflection",
+    "E_wien": "Wien 1896",
+    "E_thiesen": "Thiesen",
+    "E_rayleigh": "Rayleigh 1900, as the authors wrote it",
+    "E_lummer_jahnke": "Lummer and Jahnke",
+    "E_planck": "Planck, October 1900"
+  },
+  "rows": 10
+}

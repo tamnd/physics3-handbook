@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-02-peak-error.py in Vietnamese.
+'sampling': 'lấy mẫu'
+'noise': 'nhiễu'
+'clock': 'đồng hồ'
+'lab, 50 Hz': 'thực hành, 50 Hz'
+'lab, 200 Hz': 'thực hành, 200 Hz'
+'A plot on logarithmic axes of the standard uncertainty of a period from 20 periods, in ms, from 0.01 to 10, against the sampling rate, from 10 Hz to 1000 Hz. A curve falls in a straight line from 2.0 ms at 10 Hz to 0.31 ms at 66 Hz, where the sampling decides. There a dotted vertical line jumps up by a factor of two to 0.61 ms, and the curve, where the noise decides, rises slowly to 1.2 ms at 1000 Hz. A dashed horizontal line at 0.023 ms is the clock. Two dots, labelled lab, mark the simulated runs of the lab: 0.41 ms at 50 Hz on the falling part, and 0.81 ms at 200 Hz on the rising part.': 'Một đồ thị trên các trục logarit của độ bất định chuẩn của một chu kì từ 20 chu kì, tính bằng ms, từ 0,01 đến 10, theo tần số lấy mẫu, từ 10 Hz đến 1000 Hz. Một đường cong giảm theo một đường thẳng từ 2,0 ms tại 10 Hz đến 0,31 ms tại 66 Hz, ở đó việc lấy mẫu quyết định. Tại đó một đường thẳng đứng chấm chấm nhảy lên gấp hai lần, đến 0,61 ms, và đường cong, ở đó nhiễu quyết định, tăng chậm đến 1,2 ms tại 1000 Hz. Một đường nằm ngang nét đứt tại 0,023 ms là đồng hồ. Hai chấm, ghi là thực hành, đánh dấu các lần chạy mô phỏng của bài thực hành: 0,41 ms tại 50 Hz trên phần giảm, và 0,81 ms tại 200 Hz trên phần tăng.'

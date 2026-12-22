@@ -320,94 +320,156 @@
 - id: instrument-resolution
   term:
     en: resolution
+    vi: độ phân giải
   forms:
     en: [resolution of an instrument]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/01-ins-resolution
   prerequisites: []
 - id: standard-uncertainty
   term:
     en: standard uncertainty
+    vi: độ bất định chuẩn
   forms:
     en: [standard uncertainties]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
   prerequisites: [measurement-uncertainty-f2]
 - id: type-b-evaluation
   term:
     en: Type B evaluation
+    vi: đánh giá loại B
   forms:
     en: [Type B evaluations, Type B evaluation of measurement uncertainty]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/05-ins-type-b
   prerequisites: [standard-uncertainty]
 - id: rectangular-distribution
   term:
     en: rectangular distribution
+    vi: phân bố chữ nhật
   forms:
     en: [rectangular distributions]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
   prerequisites: [type-b-evaluation]
 - id: calibration
   term:
     en: calibration
+    vi: hiệu chuẩn
   forms:
     en: [calibrations]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/04-ins-calibration
   prerequisites: [metrological-traceability]
 - id: measurement-correction
   term:
     en: correction
+    vi: hiệu chính
   forms:
     en: [corrections]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/04-ins-calibration
   prerequisites: [measurement-error, calibration]
+- id: half-width
+  term:
+    en: half-width
+    vi: nửa độ rộng
+  forms:
+    en: [half-widths]
+  home: F2/02-reading-an-instrument/01-ins-resolution
+  prerequisites: [instrument-resolution]
+- id: triangular-distribution
+  term:
+    en: triangular distribution
+    vi: phân bố tam giác
+  forms:
+    en: [triangular distributions]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: u-shaped-distribution
+  term:
+    en: U-shaped distribution
+    vi: phân bố hình chữ U
+  forms:
+    en: [U-shaped distributions, arcsine distribution]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: maximum-permissible-error
+  term:
+    en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+  forms:
+    en: [maximum permissible errors]
+  home: F2/02-reading-an-instrument/04-ins-calibration
+  prerequisites: [calibration]
+- id: sampling-rate
+  term:
+    en: sampling rate
+    vi: tần số lấy mẫu
+  forms:
+    en: [sampling rates]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: []
+- id: sampling-interval
+  term:
+    en: sampling interval
+    vi: chu kì lấy mẫu
+  forms:
+    en: [sampling intervals]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: [sampling-rate]
 - id: repeatability-condition
   term:
     en: repeatability condition
+    vi: điều kiện lặp lại
   forms:
     en: [repeatability conditions]
-  home: F2/03-repeated-measurements
+  home: F2/03-repeated-measurements/01-rep-scatter
   prerequisites: [measurand]
 - id: reproducibility-condition
   term:
     en: reproducibility condition
+    vi: điều kiện tái lập
   forms:
     en: [reproducibility conditions]
-  home: F2/03-repeated-measurements
+  home: F2/03-repeated-measurements/01-rep-scatter
   prerequisites: [repeatability-condition]
 - id: experimental-standard-deviation
   term:
     en: experimental standard deviation
-  home: F2/03-repeated-measurements
+    vi: độ lệch chuẩn thực nghiệm
+  home: F2/03-repeated-measurements/03-rep-standard-deviation
   prerequisites: [repeatability-condition]
 - id: standard-error
   term:
     en: standard error
-  home: F2/03-repeated-measurements
+    vi: sai số chuẩn
+  home: F2/03-repeated-measurements/04-rep-standard-error
   prerequisites: [standard-uncertainty, experimental-standard-deviation]
 - id: type-a-evaluation
   term:
     en: Type A evaluation
+    vi: đánh giá loại A
   forms:
     en: [Type A evaluations, Type A evaluation of measurement uncertainty]
-  home: F2/03-repeated-measurements
+  home: F2/03-repeated-measurements/05-rep-type-a
   prerequisites: [standard-error]
 - id: random-error
   term:
     en: random error
+    vi: sai số ngẫu nhiên
   forms:
     en: [random errors]
-  home: F2/04-distributions
+  home: F2/04-distributions/01-dis-histograms
   prerequisites: [measurement-error]
 - id: counting-statistics
   term:
     en: counting statistics
-  home: F2/04-distributions
+    vi: thống kê số đếm
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [random-error, type-a-evaluation]
 - id: background-count
   term:
     en: background count
+    vi: số đếm phông
   forms:
     en: [background counts]
-  home: F2/04-distributions
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [counting-statistics]
 - id: measurement-model
   term:
@@ -778,68 +840,291 @@
     en: mode shape
   forms:
     en: [mode shapes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/02-eig-two-masses
   prerequisites: []
 - id: zero-mode
   term:
     en: zero mode
   forms:
     en: [zero modes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: [mode-shape]
 - id: principal-axes-of-inertia
   term:
     en: principal axes of inertia
   forms:
     en: [principal axis of inertia]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: []
 - id: newtons-law-of-cooling
   term:
     en: "Newton's law of cooling"
-  home: F3/12-first-order
+    vi: định luật làm nguội Newton
+  home: F3/12-first-order/01-fod-rates
   prerequisites: []
 - id: exponential-relaxation
   term:
     en: exponential relaxation
-  home: F3/12-first-order
+    vi: hồi phục hàm mũ
+  home: F3/12-first-order/02-fod-separable
   prerequisites: [newtons-law-of-cooling]
 - id: transient-response
   term:
     en: transient response
-  home: F3/13-second-order
+    vi: đáp ứng chuyển tiếp
+  home: F3/13-second-order/03-sod-driven
   prerequisites: []
 - id: steady-state-response
   term:
     en: steady-state response
-  home: F3/13-second-order
+    vi: đáp ứng ổn định
+  home: F3/13-second-order/03-sod-driven
   prerequisites: [complex-representation]
 - id: resonance-curve
   term:
     en: resonance curve
+    vi: đường cong cộng hưởng
   forms:
     en: [resonance curves]
-  home: F3/13-second-order
+  home: F3/13-second-order/04-sod-resonance
   prerequisites: [steady-state-response]
 - id: harmonic-amplitude
   term:
     en: harmonic amplitude
+    vi: biên độ hoạ âm
   forms:
     en: [harmonic amplitudes]
-  home: F3/14-fourier-series
+  home: F3/14-fourier-series/01-fsr-periodic
   prerequisites: []
 - id: square-wave-series
   term:
     en: square-wave series
-  home: F3/14-fourier-series
+    vi: chuỗi sóng vuông
+  home: F3/14-fourier-series/02-fsr-coefficients
   prerequisites: [harmonic-amplitude]
 - id: gibbs-overshoot
   term:
     en: Gibbs overshoot
-  home: F3/14-fourier-series
+    vi: độ vọt lố Gibbs
+  home: F3/14-fourier-series/04-fsr-gibbs
   prerequisites: [square-wave-series]
 - id: harmonic-power
   term:
     en: harmonic power
-  home: F3/14-fourier-series
+    vi: công suất hoạ âm
+  home: F3/14-fourier-series/05-fsr-power
   prerequisites: [harmonic-amplitude]
+# F4 Mathematical Methods for Physics II
+# The mathematical concepts of F4 (analytic function, residue, Fourier transform, distribution, Laplace transform,
+# Sturm-Liouville problem, Legendre polynomial, Bessel function, tensor, functional) have their homes in Math 3.0 and are
+# not registered here. These are the physics ideas of the methods. Each home is a chapter folder until the chapter is
+# written (docs/plan/volumes/F4.md).
+- id: complex-potential
+  term:
+    en: complex potential
+    vi: thế phức
+  forms:
+    en: [complex potentials]
+  home: F4/01-analytic/03-anf-potentials
+  prerequisites: [force-from-potential]
+- id: stream-function
+  term:
+    en: stream function
+    vi: hàm dòng
+  forms:
+    en: [stream functions]
+  home: F4/01-analytic/03-anf-potentials
+  prerequisites: [complex-potential]
+- id: field-at-an-edge
+  term:
+    en: field at an edge
+    vi: điện trường ở mép
+  home: F4/01-analytic/01-anf-maps
+  prerequisites: [force-from-potential]
+- id: response-function
+  term:
+    en: response function
+  forms:
+    en: [response functions]
+  home: F4/02-contour
+  prerequisites: [complex-representation, steady-state-response]
+- id: causal-response
+  term:
+    en: causal response
+  home: F4/02-contour
+  prerequisites: [response-function]
+- id: kramers-kronig-relation
+  term:
+    en: Kramers-Kronig relation
+  forms:
+    en: [Kramers-Kronig relations]
+  home: F4/02-contour
+  prerequisites: [causal-response]
+- id: pulse-spectrum
+  term:
+    en: pulse spectrum
+  forms:
+    en: [pulse spectra]
+  home: F4/03-fourier-transform
+  prerequisites: [harmonic-amplitude]
+- id: time-bandwidth-product
+  term:
+    en: time-bandwidth product
+  home: F4/03-fourier-transform
+  prerequisites: [pulse-spectrum]
+- id: diffraction-as-a-transform
+  term:
+    en: diffraction as a transform
+  home: F4/03-fourier-transform
+  prerequisites: [pulse-spectrum]
+- id: impulse-response
+  term:
+    en: impulse response
+  forms:
+    en: [impulse responses]
+  home: F4/04-delta
+  prerequisites: [transient-response]
+- id: point-source-density
+  term:
+    en: point-source density
+  home: F4/04-delta
+  prerequisites: [source-density]
+- id: response-by-convolution
+  term:
+    en: response by convolution
+  home: F4/04-delta
+  prerequisites: [impulse-response]
+- id: transfer-function
+  term:
+    en: transfer function
+  forms:
+    en: [transfer functions]
+  home: F4/05-laplace
+  prerequisites: [impulse-response]
+- id: pole-of-a-response
+  term:
+    en: pole of a response
+  forms:
+    en: [poles of a response]
+  home: F4/05-laplace
+  prerequisites: [transfer-function]
+- id: step-response
+  term:
+    en: step response
+  forms:
+    en: [step responses]
+  home: F4/05-laplace
+  prerequisites: [transfer-function]
+- id: square-root-spreading
+  term:
+    en: square-root spreading
+  home: F4/06-pde
+  prerequisites: []
+- id: thermal-skin-depth
+  term:
+    en: thermal skin depth
+  home: F4/06-pde
+  prerequisites: [square-root-spreading]
+- id: boundary-condition-kinds
+  term:
+    en: kinds of boundary condition
+  home: F4/06-pde
+  prerequisites: []
+- id: mode-decay-rate
+  term:
+    en: decay rate of a mode
+  forms:
+    en: [decay rates of the modes]
+  home: F4/07-separation
+  prerequisites: [mode-shape]
+- id: steady-plus-transient
+  term:
+    en: steady state plus transient
+  home: F4/07-separation
+  prerequisites: [mode-decay-rate]
+- id: weighted-orthogonality
+  term:
+    en: weighted orthogonality
+  home: F4/08-sturm-liouville
+  prerequisites: [mode-shape]
+- id: rayleigh-quotient-estimate
+  term:
+    en: Rayleigh quotient estimate
+  home: F4/08-sturm-liouville
+  prerequisites: [weighted-orthogonality]
+- id: multipole-expansion-method
+  term:
+    en: multipole expansion
+  forms:
+    en: [multipole expansions]
+  home: F4/09-legendre
+  prerequisites: []
+- id: geomagnetic-gauss-coefficients
+  term:
+    en: geomagnetic Gauss coefficients
+  home: F4/09-legendre
+  prerequisites: [multipole-expansion-method]
+- id: zonal-coefficient-j2
+  term:
+    en: zonal coefficient J2
+  home: F4/09-legendre
+  prerequisites: [multipole-expansion-method]
+- id: membrane-mode
+  term:
+    en: membrane mode
+  forms:
+    en: [membrane modes]
+  home: F4/10-bessel
+  prerequisites: [mode-shape]
+- id: airy-resolution-limit
+  term:
+    en: Airy resolution limit
+  home: F4/10-bessel
+  prerequisites: [diffraction-as-a-transform]
+- id: point-load-response
+  term:
+    en: response to a point load
+  home: F4/11-green
+  prerequisites: [impulse-response]
+- id: reciprocity-of-response
+  term:
+    en: reciprocity of response
+  home: F4/11-green
+  prerequisites: [point-load-response]
+- id: retarded-response
+  term:
+    en: retarded response
+  home: F4/11-green
+  prerequisites: [point-load-response]
+- id: tensor-transformation-rule
+  term:
+    en: tensor transformation rule
+  home: F4/12-tensors
+  prerequisites: []
+- id: principal-axes-method
+  term:
+    en: principal axes of a tensor
+  home: F4/12-tensors
+  prerequisites: [tensor-transformation-rule, principal-axes-of-inertia]
+- id: traction-on-a-plane
+  term:
+    en: traction on a plane
+  home: F4/12-tensors
+  prerequisites: [tensor-transformation-rule]
+- id: stationary-path
+  term:
+    en: stationary path
+  forms:
+    en: [stationary paths]
+  home: F4/13-variations
+  prerequisites: []
+- id: brachistochrone-curve
+  term:
+    en: brachistochrone
+  home: F4/13-variations
+  prerequisites: [stationary-path]
+- id: fermat-principle
+  term:
+    en: Fermat's principle
+  home: F4/13-variations
+  prerequisites: [stationary-path]

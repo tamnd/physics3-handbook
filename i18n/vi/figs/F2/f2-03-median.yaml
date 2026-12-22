@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-03-median.py in Vietnamese.
+'$\text{mean}\ 1.774$': '$\text{trung bình}\ 1.774$'
+'$\text{median}\ 1.775$': '$\text{trung vị}\ 1.775$'
+'$\text{mean}\ 1.874$': '$\text{trung bình}\ 1.874$'
+'$\text{median}\ 1.79$': '$\text{trung vị}\ 1.79$'
+'(a)~ten timings': '(a)~mười lần bấm giờ'
+'(b)~one missed stop': '(b)~một lần lỡ dừng'
+'Simulated data, in two panels on one horizontal scale of time from 1.5 s to 2.7 s. (a) Ten dots between 1.59 s and 1.88 s. A solid vertical line marks the mean, 1.774 s, and a dashed one the median, 1.775 s; the two nearly coincide. (b) The same dots, except that the one at 1.59 s is now at 2.59 s, far to the right. The solid line of the mean has moved to 1.874 s; the dashed line of the median is at 1.79 s.': 'Số liệu mô phỏng, trong hai hình trên cùng một thang thời gian nằm ngang từ 1,5 s đến 2,7 s. (a) Mười chấm giữa 1,59 s và 1,88 s. Một đường thẳng đứng liền đánh dấu giá trị trung bình, 1,774 s, và một đường nét đứt đánh dấu trung vị, 1,775 s; hai đường gần như trùng nhau. (b) Cùng các chấm đó, trừ chấm ở 1,59 s nay ở 2,59 s, xa về bên phải. Đường liền của giá trị trung bình đã dời đến 1,874 s; đường nét đứt của trung vị ở 1,79 s.'
