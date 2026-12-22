@@ -1,0 +1,10 @@
+key: chase1998
+type: report
+authors: [M. W. Chase Jr.]
+title: "NIST-JANAF Thermochemical Tables, Fourth Edition"
+journal: "Journal of Physical and Chemical Reference Data, Monograph 9"
+publisher: American Chemical Society and American Institute of Physics
+year: 1998
+url: "https://janaf.nist.gov/"
+open: true
+note: The tables of the heat capacities of gases and solids that Q1 Chapter 1 uses as data/Q1/janaf-heat-capacities. NIST serves each table as a text file.

@@ -1,0 +1,11 @@
+title: Những vấn đề của năm 1900
+budget: 44
+concepts: [classical-physics, equipartition-theorem, degree-of-freedom, dulong-petit-law, cavity-radiation, mode-counting, rayleigh-jeans-law, ultraviolet-catastrophe, larmor-formula, classical-atom-collapse]
+figures: [q1-01-opening, q1-01-timeline, q1-01-neptune, q1-01-speeds, q1-01-clouds, q1-01-gaussian, q1-01-diatomic, q1-01-gases, q1-01-hydrogen, q1-01-solids, q1-01-cavity-waves, q1-01-k-space, q1-01-mode-count, q1-01-firas, q1-01-catastrophe, q1-01-spectra, q1-01-balmer, q1-01-thomson, q1-01-larmor, q1-01-collapse, q1-01-lenard, q1-01-iv-sketch, q1-01-xray-tube, q1-01-three-rays]
+sims: []
+data: [nist-hg-lines, nist-h-lines, janaf-heat-capacities, webbook-h2, cobe-firas]
+sources: [kelvin1901, maxwell1860, maxwell1865, hertz1887, hertz1888, petit1819, chase1998, lemmon2026, leachman2009, rayleigh1900, jeans1905, fixsen1996, fixsen2009, balmer1885, kramida2026, thomson1897, thomson1904, larmor1897, hallwachs1888, lenard1902, rontgen1896, becquerel1896, curie1898, curie1903, rutherford1899, lawrence1928, grosser1962, eisberg1985, krane2019, griffiths2017]
+source: content/Q1-modern-physics/01-problems-of-1900/chapter.yaml
+source_hash: "76b85128"
+translator: agent
+reviewed_by: ""

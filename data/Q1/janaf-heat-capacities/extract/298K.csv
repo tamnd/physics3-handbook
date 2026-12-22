@@ -1,0 +1,20 @@
+# C_p at 298.15 K from the NIST-JANAF tables (Chase 1998), by data/Q1/janaf-heat-capacities/fetch.py; C_p in J/(mol K)
+formula,name,phase,janaf_table,Cp_J_molK
+He,helium,gas,He-001,20.786
+Ar,argon,gas,Ar-001,20.786
+N2,nitrogen,gas,N-023,29.124
+O2,oxygen,gas,O-029,29.376
+Cl2,chlorine,gas,Cl-073,33.949
+CO2,carbon dioxide,gas,C-095,37.129
+Na,sodium,solid,Na-001,28.154
+Pb,lead,solid,Pb-001,26.836
+Ni,nickel,solid,Ni-001,25.987
+Fe,iron,solid,Fe-003,25.094
+Mg,magnesium,solid,Mg-001,24.869
+Cu,copper,solid,Cu-001,24.442
+W,tungsten,solid,W-001,24.295
+Al,aluminium,solid,Al-001,24.209
+Si,silicon,solid,Si-001,20.000
+Be,beryllium,solid,Be-001,16.380
+B,boron,solid,B-001,11.315
+C,carbon (graphite),solid,C-002,8.517

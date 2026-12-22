@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-01-neptune.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'Uranus': 'Sao Thiên Vương'
+'Neptune': 'Sao Hải Vương'
+'pull': 'lực hút'
+'computed path': 'quỹ đạo tính toán'
+'observed orbit of Uranus': 'quỹ đạo quan sát của Sao Thiên Vương'
+'The Sun at the centre with two circular orbits, not to scale. Uranus is on the inner orbit and Neptune on the outer orbit. An arrow from Uranus towards Neptune marks the pull of Neptune. A dashed arc beside the orbit of Uranus marks the path computed without Neptune, and the solid orbit is the observed one.': 'Mặt Trời ở tâm với hai quỹ đạo tròn, không theo tỉ lệ. Sao Thiên Vương ở trên quỹ đạo trong và Sao Hải Vương ở trên quỹ đạo ngoài. Một mũi tên từ Sao Thiên Vương hướng về Sao Hải Vương chỉ lực hút của Sao Hải Vương. Một cung nét đứt bên cạnh quỹ đạo của Sao Thiên Vương chỉ quỹ đạo tính toán khi không có Sao Hải Vương, và quỹ đạo nét liền là quỹ đạo quan sát được.'

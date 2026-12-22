@@ -1,0 +1,10 @@
+key: lemmon2026
+type: web
+authors: [E. W. Lemmon, I. H. Bell, M. L. Huber, M. O. McLinden]
+title: "Thermophysical Properties of Fluid Systems, NIST Chemistry WebBook, SRD 69"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: "https://webbook.nist.gov/chemistry/fluid/"
+accessed: 2026-12-22
+open: true
+note: "The fluid properties of the WebBook. Q1 Chapter 1 takes the heat capacities of normal hydrogen at 0.001 MPa from it, as data/Q1/webbook-h2."
