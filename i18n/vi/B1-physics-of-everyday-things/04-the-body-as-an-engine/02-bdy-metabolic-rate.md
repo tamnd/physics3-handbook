@@ -40,7 +40,7 @@ Với người nam, $s = +5$ thay cho $-161$, nên $P_\mathrm{B}$ lớn hơn $\q
 
 ## Các hoạt động và MET
 
-Khi cơ thể chuyển động, tốc độ chuyển hoá của nó tăng lên. Một bảng công suất của mọi hoạt động cho mọi người sẽ rất lớn. Thay vào đó, các bảng cho tỉ số của công suất của một hoạt động với một công suất lúc nghỉ. **Đương lượng chuyển hoá** của một hoạt động, hay giá trị MET $n$ của nó, là tỉ số này. Theo định nghĩa của Compendium các hoạt động thể chất cho người lớn năm 2024 (2024 Adult Compendium of Physical Activities), $1$ MET là mức dùng oxi $\qty{3.5}{mL}$ cho mỗi kilôgam khối lượng cơ thể mỗi phút, "approximately 1.0 kcal/kg/h" (khoảng 1,0 kcal/kg/h) [@herrmann2024]. Vậy công suất chuyển hoá của một hoạt động $n$ MET là
+Khi cơ thể chuyển động, tốc độ chuyển hoá của nó tăng lên. Một bảng công suất của mọi hoạt động cho mọi người sẽ rất lớn. Thay vào đó, các bảng cho tỉ số của công suất của một hoạt động với một công suất lúc nghỉ. **Đương lượng chuyển hoá** của một hoạt động, hay giá trị MET $n$ của nó, là tỉ số này. Theo định nghĩa của Compendium các hoạt động thể chất cho người lớn năm 2024 (2024 Adult Compendium of Physical Activities), $1$ MET là mức dùng oxi $\qty{3.5}{mL}$ cho mỗi kilôgam khối lượng cơ thể mỗi phút, "khoảng 1,0 kcal/kg/h" [@herrmann2024]. Vậy công suất chuyển hoá của một hoạt động $n$ MET là
 $$ P_\mathrm{m} = n \times \qty{1}{kcal/(kg h)} \times m = 1.162\,n\,m\ \unit{W/kg} . $$ {#eq:bdy-met}
 Hệ số là $\qty{4184}{J}/\qty{3600}{s} = \qty{1.162}{W}$ cho mỗi kilôgam.
 
