@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.24pt" height="61.51pt" viewBox="0 0 369.24 61.51">
 <!-- figure f1-02-ladder-energy from figs/F1/f1-02-ladder-energy.py, function ladder_energy; fig:oom-ladder-energy -->
-<metadata id="m3-figure">{"name": "f1-02-ladder-energy", "source": "figs/F1/f1-02-ladder-energy.py", "function": "ladder_energy", "labels": ["fig:oom-ladder-energy"], "sha256": "82bcae583dabeabf0da732137d72619aae810268b870ae1339a78dfab79b4232", "alt": "A horizontal log axis of energies in joules, with a tick at each power of ten and numbers every tenth power from 10 to the minus 20 to 10 to the 40. Six dots on the axis carry stems with names: photon of green light near 10 to the minus 18.4, food calorie near 10 to the 3.6, food of a day at 10 to the 7, Trinity near 10 to the 14, Sun in one second near 10 to the 26.6 and supernova at 10 to the 44."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-ladder-energy", "source": "figs/F1/f1-02-ladder-energy.py", "function": "ladder_energy", "labels": ["fig:oom-ladder-energy"], "sha256": "811d5eb7331c72c2607bf829020ad075c4ca99418e96b5856ef16a15024e6ee3", "alt": "A horizontal log axis of energies in joules, with a tick at each power of ten and numbers every tenth power from 10 to the minus 20 to 10 to the 40. Six dots on the axis carry stems with names: photon of green light near 10 to the minus 18.4, food calorie near 10 to the 3.6, food of a day at 10 to the 7, Trinity near 10 to the 14, Sun in one second near 10 to the 26.6 and supernova at 10 to the 44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

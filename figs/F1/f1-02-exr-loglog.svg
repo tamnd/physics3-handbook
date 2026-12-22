@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.03pt" height="206.83pt" viewBox="0 0 193.03 206.83">
 <!-- figure f1-02-exr-loglog from figs/F1/f1-02-exr-loglog.py, function loglog; fig:oom-exr-loglog -->
-<metadata id="m3-figure">{"name": "f1-02-exr-loglog", "source": "figs/F1/f1-02-exr-loglog.py", "function": "loglog", "labels": ["fig:oom-exr-loglog"], "sha256": "053675c3c7023a9f4c1d162ab3be271cff75d464c78de02aa33577722edf30bc", "alt": "A graph on log axes: y up, from 0.1 to 100 000, against x across, from 1 to 100, with grid lines at each power of ten. Three straight lines marked A, B and C. Line A rises from 2 at x = 1 to 20 000 at x = 100. Line B falls from 100 at x = 1 to 10 at x = 100. Line C rises steeply from 0.1 at x = 1 to 100 000 at x = 100."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-exr-loglog", "source": "figs/F1/f1-02-exr-loglog.py", "function": "loglog", "labels": ["fig:oom-exr-loglog"], "sha256": "f787180a0afa1911345f2473c4a0f4627381ed3c2c297bab7d9d7ecfb92581e3", "alt": "A graph on log axes: y up, from 0.1 to 100 000, against x across, from 1 to 100, with grid lines at each power of ten. Three straight lines marked A, B and C. Line A rises from 2 at x = 1 to 20 000 at x = 100. Line B falls from 100 at x = 1 to 10 at x = 100. Line C rises steeply from 0.1 at x = 1 to 100 000 at x = 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

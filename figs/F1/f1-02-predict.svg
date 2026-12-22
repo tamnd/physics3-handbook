@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.21pt" height="44.5pt" viewBox="0 0 293.21 44.5">
 <!-- figure f1-02-predict from figs/F1/f1-02-predict.py, function predict; fig:oom-predict -->
-<metadata id="m3-figure">{"name": "f1-02-predict", "source": "figs/F1/f1-02-predict.py", "function": "predict", "labels": ["fig:oom-predict"], "sha256": "f52bbadbfbd3e05317f55d82c78f729eb22e2e6a0a475e516cdd6f0c81152045", "alt": "A horizontal log axis of lengths in metres, with a tick at each power of ten and the numbers 10 to the minus 15, minus 9, minus 3, 3, 9, 15, 21 and 27 below it. A dot at the left end is marked proton, and a dot at the right end is marked observable universe. The axis between them is empty."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-predict", "source": "figs/F1/f1-02-predict.py", "function": "predict", "labels": ["fig:oom-predict"], "sha256": "cbd8d849dfc1185c25f8be08cec99bc10f1722e3ca57f58874deef7f7c104395", "alt": "A horizontal log axis of lengths in metres, with a tick at each power of ten and the numbers 10 to the minus 15, minus 9, minus 3, 3, 9, 15, 21 and 27 below it. A dot at the left end is marked proton, and a dot at the right end is marked observable universe. The axis between them is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
