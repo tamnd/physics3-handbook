@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.14] - 2026-12-22
+
 ### Added
 
 - F1 chapters 4 and 5, their eight moving figures (en, vi): `dan-exponents` on fig:dan-exponents (the powers of $L$, $m$ and $g$ set by the reader, the three rows of the table and whether each balances, the law $T = C\sqrt{L/g}$ when all do), `dan-kepler` on fig:dan-kepler (the planets and the moons of Jupiter with their fits, a ring on the law of the Sun or of Jupiter at the distance set by the reader, the period and the mass ratio 1047), `dan-water-waves` on fig:dan-water-waves (a ring on the speed of water waves at the wavelength set by the reader, the two terms, and a bar that splits $v^2$ into the shares of gravity and of the ripples), `dan-pendulum-length` on fig:dan-lab-loglog (a pendulum of the length set by the reader and a ring on the line of the fit, with the period, the time of 10 swings and the law $2\pi\sqrt{L/g}$), `bpi-matrix` on fig:bpi-matrix (the reader puts quantities on the list or takes them off, and the matrix, its rank, the count $k = n - r$ and a basis of the groups change), `bpi-drag-curve` on fig:bpi-drag-curve (a sphere of the diameter, speed and fluid set by the reader, its ring on the curve of Morrison, $\mathrm{Re}$, $C_\mathrm{D}$ and the drag), `bpi-trinity-front` on fig:bpi-trinity-loglog (the front of the fireball at the time set by the reader, drawn to scale, and the blast-wave law with the energy set by the reader), `bpi-drain` on fig:bpi-lab-loglog (the hole size and the time set by the reader, a ring on the line of slope $-2$, and the bottle with its level falling as Torricelli gives); also a shorter vi label of the ball in fig:bpi-drag-curve
