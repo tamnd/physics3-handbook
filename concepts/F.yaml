@@ -760,9 +760,10 @@
 - id: loop-current-method
   term:
     en: loop current method
+    vi: phương pháp dòng điện vòng
   forms:
     en: [loop currents, loop current]
-  home: F3/10-matrices
+  home: F3/10-matrices/01-mtx-circuits
   prerequisites: []
 - id: mode-shape
   term:

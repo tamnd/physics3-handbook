@@ -251,6 +251,8 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the length of a human life
+      - scope: F3/10-matrices
+        meaning: the force of a bar, positive for tension
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -644,6 +646,8 @@ symbols:
     local:
       - scope: E1/06-current
         meaning: the electromotive force of a source
+      - scope: F3/10-matrices
+        meaning: the voltage of a battery
   - latex: '\tau'
     macro: '\tau'
     meaning: the time constant L/R of an LR circuit
@@ -1019,6 +1023,8 @@ symbols:
         meaning: the spring constant of one link of a chain
       - scope: F3/02-series
         meaning: 'the sine of half the amplitude, $\sin(\theta_0/2)$'
+      - scope: F3/10-matrices
+        meaning: the condition number
   - latex: 'm_\mathrm{a}'
     macro: 'm_\mathrm{a}'
     meaning: the added mass of a body in a fluid
@@ -1873,3 +1879,64 @@ symbols:
     macro: 'b_2'
     meaning: a coefficient of a calibration
     volume: Q1
+  # F3 Mathematical Methods for Physics I, chapter 10
+  - latex: 'I_k'
+    macro: 'I_k'
+    meaning: 'the loop current of loop $k$'
+    volume: F3
+  - latex: '\mathsf{A}'
+    macro: '\mathsf{A}'
+    meaning: a matrix
+    volume: F3
+  - latex: 'A_{ij}'
+    macro: 'A_{ij}'
+    meaning: 'the entry of $\mathsf{A}$ in the row $i$ and the column $j$'
+    volume: F3
+  - latex: '\mathbf{x}'
+    macro: '\mathbf{x}'
+    meaning: the column of the unknowns
+    volume: F3
+  - latex: '\mathbf{b}'
+    macro: '\mathbf{b}'
+    meaning: the column of the data
+    volume: F3
+  - latex: '\mathbf{r}'
+    macro: '\mathbf{r}'
+    meaning: 'the residual, $\mathbf{b} - \mathsf{A}\mathbf{x}$'
+    volume: F3
+  - latex: '\mathbf{a}_j'
+    macro: '\mathbf{a}_j'
+    meaning: 'the column $j$ of a matrix'
+    volume: F3
+  - latex: '\mathsf{R}(\theta)'
+    macro: '\mathsf{R}(\theta)'
+    meaning: 'the rotation by the angle $\theta$'
+    volume: F3
+  - latex: '\mathsf{A}^\mathsf{T}'
+    macro: '\mathsf{A}^\mathsf{T}'
+    meaning: 'the transpose of $\mathsf{A}$'
+    volume: F3
+  - latex: '\mathsf{I}'
+    macro: '\mathsf{I}'
+    meaning: the identity matrix
+    volume: F3
+  - latex: '\mathsf{A}^{-1}'
+    macro: '\mathsf{A}^{-1}'
+    meaning: 'the inverse of $\mathsf{A}$'
+    volume: F3
+  - latex: '\det \mathsf{A}'
+    macro: '\det \mathsf{A}'
+    meaning: 'the determinant of $\mathsf{A}$'
+    volume: F3
+  - latex: '\mathsf{X}'
+    macro: '\mathsf{X}'
+    meaning: 'the matrix of a fit, with the rows $(1, x_i)$'
+    volume: F3
+  - latex: '\sigma_\mathrm{max}'
+    macro: '\sigma_\mathrm{max}'
+    meaning: the largest stretch of a matrix
+    volume: F3
+  - latex: '\sigma_\mathrm{min}'
+    macro: '\sigma_\mathrm{min}'
+    meaning: the smallest stretch of a matrix
+    volume: F3

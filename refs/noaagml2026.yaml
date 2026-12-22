@@ -1,0 +1,10 @@
+key: noaagml2026
+type: web
+authors: [Xin Lan, Ralph Keeling]
+title: "Trends in Atmospheric Carbon Dioxide: annual mean CO2 at Mauna Loa Observatory"
+publisher: NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography
+year: 2026
+url: https://gml.noaa.gov/ccgg/trends/data.html
+accessed: 2026-12-22
+open: true
+note: The yearly means of carbon dioxide in dry air at Mauna Loa, Hawaii, from 1959, with the standard uncertainty 0.12 micromol/mol for each year. The data before April 1974 are from Scripps. F3 Chapter 10 fits the trend from 1990 to 2020 by least squares, from the data set mauna-loa-co2.

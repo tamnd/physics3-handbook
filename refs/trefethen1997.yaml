@@ -1,0 +1,11 @@
+key: trefethen1997
+type: book
+authors: [Lloyd N. Trefethen, David Bau III]
+title: Numerical Linear Algebra
+publisher: Society for Industrial and Applied Mathematics
+address: Philadelphia
+year: 1997
+isbn: 978-0-89871-361-9
+doi: 10.1137/1.9780898719574
+open: false
+note: How a computer solves linear systems, with pivoting, the condition number and least squares. F3 Chapter 10 gives it as further reading.
