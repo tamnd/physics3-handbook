@@ -58,7 +58,7 @@ def shares(c):
 
 def values(c):
     f = ph.Frame(c, (Y0, Y1), (0.4, 2.6), box=(0, 0, 1.6, 1.5))
-    xt = (6.65, 6.70, 6.75)
+    xt = (6.65, 6.75)
     f.axes("", "", "", "", xticks=xt, xticklabels=[f"{x:.2f}" for x in xt], yticks=[], grid=False,
            over=(0.1, 0.0))
     f.errorbars([G_CAV * K], [2], xerr=[U_GCAV * K], color="accent", r=2.0)
@@ -67,7 +67,7 @@ def values(c):
     c.label(f(G_CODATA * K, 1), f"{G_CODATA * K:.5f}", pos="right", gap=4, size="footnotesize")
     c.label(f(Y0, 2), r"\text{Cavendish}", pos="left", gap=4, size="footnotesize")
     c.label(f(Y0, 1), r"\text{CODATA 2022}", pos="left", gap=4, size="footnotesize")
-    c.label(f((Y0 + Y1) / 2, 0.4) + (0, -0.32), r"G\;(10^{-11}\ \mathrm{N\,m^2/kg^2})", pos="below", gap=0)
+    c.label(f((Y0 + Y1) / 2, 0.4) + (0, -0.5), r"G\;(10^{-11}\ \mathrm{N\,m^2/kg^2})", pos="below", gap=0)
 
 
 @figure("f2-06-cavendish", size=(5.0, 2.4), panels=3, ratios=(1.2, 1, 1.25), alt=ALT)

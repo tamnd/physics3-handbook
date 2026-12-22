@@ -50,8 +50,8 @@ def pendulum_g(a, b):
     b.segment(r, s, color="ink", width=style.CURVE)
     b.segment(o, s, color="accent", width=style.CURVE)
     b.right_angle(r, o, s)
-    b.label((p / 2, 0), LAB_L, pos="above", gap=2)
-    b.label((p, q / 2), LAB_T, pos="left", gap=3)
+    b.label((p / 2, 0), LAB_L, pos="below", gap=2)        # just under its leg, above the word in the square
+    b.label((p, 0.3 * q), LAB_T, pos="left", gap=3)      # low in the triangle, clear of the hypotenuse
     b.label((p / 2, -p / 2 + 0.25), r"\text{length}", pos="center", gap=0)
     b.label((p / 2, -p / 2 - 0.3), rf"{PCT_L}\%", pos="center", gap=0)
     b.label((p + q / 2, q / 2 + 0.25), r"\text{period}", pos="center", gap=0)

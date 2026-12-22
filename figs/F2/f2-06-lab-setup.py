@@ -42,7 +42,7 @@ def site(c):
         c.segment(eye, top, color="accent", width=style.CTRL)
         c.segment((S * d, 0), eye, color="muted", width=style.CONSTR)
         c.point(eye, color="accent", r=1.6)
-        ph.dimension(c, (0, 0), (S * d, 0), f"{d:.0f}\\ \\mathrm{{m}}", offset=-0.35 - 0.35 * k)
+        ph.dimension(c, (0, 0), (S * d, 0), f"{d:.0f}\\ \\mathrm{{m}}", offset=-0.35 - 0.5 * k)
     x = S * LAB_D[-1]
     ph.dimension(c, (x, 0), (x, S * HE), r"h_\mathrm{e}", offset=-0.2)
 

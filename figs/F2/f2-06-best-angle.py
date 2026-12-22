@@ -48,7 +48,7 @@ def best_angle(c):
     f.axes(r"\theta", r"u_\mathrm{r}", r"{}^\circ", r"\%", xticks=(0, 15, 30, 45, 60, 75, 90), yticks=(0, 2, 4, 6),
            grid=False, over=0.15)
     c.region([f(30, 0), f(60, 0), f(60, BAND), f(30, BAND)], color="accent")
-    c.label(f(60, BAND), f"{BAND:.2f}\\,\\%", pos="right", gap=3, size="footnotesize")
+    c.label(f(60, BAND), f"{BAND:.2f}\\,\\%", pos="below right", gap=3, size="footnotesize")
     f.curve(comb, T0, 90 - T0, color="ink", width=1.6 * style.CURVE)
     pts = f.curve(ang, T0, 90 - T0, color="accent", width=style.CTRL)
     c.label(pts[12], r"2u(\theta)/\sin 2\theta", pos="right", color="accent", gap=4)
