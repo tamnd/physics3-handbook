@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: bề rộng sợi tóc"
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/07-ftr-hair-lab.md
-source_hash: "15a84d59"
+source_hash: "32d98345"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Tỉ số hai độ dốc, $22{,}626/13{,}615 = 1{,}6618$, lệch $0{,}29\,\%$ s
 
 Bề rộng sợi tóc được biết tới $1{,}6\,\%$, và gần như toàn bộ phần ấy đến từ bước sóng ghi trên nhãn. Bút laser \qty{650}{nm} có thể lệch \qty{10}{nm}, và hình nhiễu xạ không cho biết điều đó. Bước sóng đo bằng cách tử có khoảng cách khe đã biết sẽ hạ độ bất định xuống mức của phép khớp và của $L$, gần $0{,}3\,\%$. Tung độ gốc cho thấy mắt đặt tâm ở đâu, lệch chưa tới một milimét, và phép khớp không bị ảnh hưởng.
 
-Hai hiệu ứng có thể làm lệch kết quả. Nếu sợi tóc không vuông góc với chùm tia, bề rộng hình chiếu nhỏ hơn và các vết giãn ra. Sợi tóc cũng không phải dải phẳng mà là hình trụ, và một ít ánh sáng đi xuyên qua nó. Phần ánh sáng ấy thêm một hình mờ riêng, quan trọng nhất ở góc lớn. Ở các góc nhỏ của bài thực hành này, mô hình dải phẳng là đủ tốt.
+Hai hiệu ứng có thể làm lệch kết quả. Hiệu ứng thứ nhất là bức tường không vuông góc với chùm tia. Giả sử tường bị xoay một góc $\alpha$ quanh một đường dọc theo sợi tóc. Tia ở góc $\theta$ khi đó gặp tường ở khoảng cách $y = L\sin\theta/\cos(\theta - \alpha)$ tính từ tâm, đo dọc theo tường. Với $\theta$ nhỏ, $y \approx L\theta/\cos\alpha$, nên độ dốc tăng theo thừa số $1/\cos\alpha$ và bề rộng tính ra nhỏ đi theo thừa số $\cos\alpha$, tức $1\,\%$ khi $\alpha = 8^\circ$. Số hạng kế tiếp làm các vết ở một bên cách xa nhau hơn bên kia, và phần dư uốn thành đường cong. Sợi tóc nghiêng thì không gây hại như thế. Sợi tóc tròn cho bóng rộng $d$ ở mọi góc nghiêng, và hàng vết chỉ uốn thành một đường cong thoải. Hiệu ứng thứ hai là hình dạng sợi tóc: nó không phải dải phẳng mà là hình trụ, và một ít ánh sáng đi xuyên qua nó. Phần ánh sáng ấy thêm một hình mờ riêng, quan trọng nhất ở góc lớn. Ở các góc nhỏ của bài thực hành này, mô hình dải phẳng là đủ tốt.
 
 ::: check chk:ftr-hair-lab
 1. Vì sao bề rộng sợi tóc không phụ thuộc vào chỗ ta đặt tâm của hình?
