@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- A1 chapter 2, its four moving figures (en, vi): `ems-eratosthenes` on fig:ems-eratosthenes (two cities on one meridian, their noon shadows, the angle at the centre and the circumference), `ems-phases` on fig:ems-phases-orbit (the Moon at any place on its orbit, its phase seen from the Earth, the lit fraction and the times of moonrise and moonset), `ems-node` on fig:ems-nodes (the Moon through a node at full or new Moon, with the umbra and the penumbra on the Moon or on the Earth) and `ems-aristarchus` on fig:ems-aristarchus-ratio (the angle at half Moon, the ratio of the distances and its sensitivity). Each has checks of its model against the numbers of the text.
+
 ## [0.1.7] - 2026-12-22
 
 ### Added

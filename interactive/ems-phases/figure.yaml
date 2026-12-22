@@ -1,0 +1,119 @@
+# A1, chapter 2, fig:ems-phases-orbit. The Earth and the orbit of the Moon seen from above the north pole, with the
+# light of the Sun from the right, as the still program figs/A1/a1-02-phases-orbit.py: the eight places of the Moon,
+# each with its right half lit, and outside the orbit the Moon at each place as it looks from Vietnam. Not to scale.
+# The reader sets the place theta of the Moon on its orbit, anticlockwise from the direction of the Sun, and an
+# accent ring marks it. The model gives the elongation E (theta, or 360 - theta past full Moon), the phase angle
+# psi = 180 - E and the lit fraction k = (1 + cos psi)/2 (eq:ems-lit-fraction). It gives the age theta T_syn/360,
+# with T_syn = 29.5306 d from eq:ems-synodic. The panel on the left shows that Moon as it looks from the Earth. Below
+# it a clock, the Earth from the same place, marks where the Moon rises. The sky turns 15 degrees an hour, so the
+# Moon rises, crosses the meridian and sets theta/15 h after the Sun, the rough rule of exr:ems-quarter-lit, with the
+# Sun up from 06:00 to 18:00 local solar time. The clock also gives the mean delay of moonrise, 50.5 min a day
+# (fig:ems-moonrise). The start value theta = 45 degrees puts the accent ring on the waxing crescent of the still,
+# the Moon of ex:ems-crescent, over the still picture of the eight places.
+inputs:
+  - key: th
+    label:
+      en: "Place of the Moon on its orbit, anticlockwise from the direction of the Sun, <var>θ</var> (°)"
+      vi: "Vị trí của Mặt Trăng trên quỹ đạo, tính ngược chiều kim đồng hồ từ hướng Mặt Trời, <var>θ</var> (°)"
+    min: 0
+    max: 360
+    step: 1
+    start: 45
+readout:
+  - key: E
+    label:
+      en: "Elongation, <var>E</var>"
+      vi: "Góc ly giác, <var>E</var>"
+    unit: "°"
+    digits: 0
+  - key: psi
+    label:
+      en: "Phase angle, <var>ψ</var> ≈ 180° − <var>E</var>"
+      vi: "Góc pha, <var>ψ</var> ≈ 180° − <var>E</var>"
+    unit: "°"
+    digits: 0
+  - key: k
+    label:
+      en: "Lit fraction of the disc, <var>k</var> = (1 + cos <var>ψ</var>)/2"
+      vi: "Phần được chiếu sáng của đĩa, <var>k</var> = (1 + cos <var>ψ</var>)/2"
+    unit: ""
+    digits: 3
+  - key: age
+    label:
+      en: "Days since new Moon, <var>T</var><sub>syn</sub> <var>θ</var>/360°"
+      vi: "Số ngày kể từ trăng non, <var>T</var><sub>syn</sub> <var>θ</var>/360°"
+    unit: "d"
+    digits: 1
+  - key: lag
+    label:
+      en: "Delay of the Moon after the Sun across the sky, <var>θ</var>/(15°/h)"
+      vi: "Độ trễ của Mặt Trăng sau Mặt Trời trên bầu trời, <var>θ</var>/(15°/h)"
+    unit: "h"
+    digits: 1
+say:
+  new:
+    en: "At new Moon the Moon is between the Earth and the Sun, and its dark half faces the Earth: {k} of the disc is lit. It rises and sets with the Sun, about {rise} and {set} local solar time."
+    vi: "Lúc trăng non, Mặt Trăng ở giữa Trái Đất và Mặt Trời, và nửa tối của nó hướng về Trái Đất: phần được chiếu sáng của đĩa là {k}. Nó mọc và lặn cùng Mặt Trời, khoảng {rise} và {set} giờ mặt trời địa phương."
+  waxcres:
+    en: "The Moon is a waxing crescent, {E}° east of the Sun and {age} days after new Moon. The phase angle is {psi}° and {k} of the disc is lit. It rises about {rise} and sets about {set} local solar time."
+    vi: "Mặt Trăng là trăng lưỡi liềm đang tròn dần, ở phía đông Mặt Trời {E}°, {age} ngày sau trăng non. Góc pha là {psi}° và phần được chiếu sáng của đĩa là {k}. Nó mọc khoảng {rise} và lặn khoảng {set} giờ mặt trời địa phương."
+  firstq:
+    en: "At first quarter the Moon is {E}° east of the Sun, {age} days after new Moon, and {k} of the disc is lit. It rises about {rise}, stands near the meridian at sunset, about {transit}, and sets about {set}."
+    vi: "Lúc trăng thượng huyền, Mặt Trăng ở phía đông Mặt Trời {E}°, {age} ngày sau trăng non, và phần được chiếu sáng của đĩa là {k}. Nó mọc khoảng {rise}, ở gần kinh tuyến trời lúc Mặt Trời lặn, khoảng {transit}, và lặn khoảng {set}."
+  waxgib:
+    en: "The Moon is a waxing gibbous Moon, {E}° east of the Sun and {age} days after new Moon. The phase angle is {psi}° and {k} of the disc is lit. It rises about {rise} and sets about {set} local solar time."
+    vi: "Mặt Trăng là trăng khuyết đang tròn dần, ở phía đông Mặt Trời {E}°, {age} ngày sau trăng non. Góc pha là {psi}° và phần được chiếu sáng của đĩa là {k}. Nó mọc khoảng {rise} và lặn khoảng {set} giờ mặt trời địa phương."
+  full:
+    en: "At full Moon the Moon is opposite the Sun, {age} days after new Moon, and {k} of the disc is lit. It rises at sunset, about {rise}, and sets at sunrise, about {set}."
+    vi: "Lúc trăng tròn, Mặt Trăng ở đối diện Mặt Trời, {age} ngày sau trăng non, và phần được chiếu sáng của đĩa là {k}. Nó mọc khi Mặt Trời lặn, khoảng {rise}, và lặn khi Mặt Trời mọc, khoảng {set}."
+  wangib:
+    en: "The Moon is a waning gibbous Moon, {E}° west of the Sun and {age} days after new Moon. The phase angle is {psi}° and {k} of the disc is lit. It rises about {rise} and sets about {set} local solar time."
+    vi: "Mặt Trăng là trăng khuyết đang khuyết dần, ở phía tây Mặt Trời {E}°, {age} ngày sau trăng non. Góc pha là {psi}° và phần được chiếu sáng của đĩa là {k}. Nó mọc khoảng {rise} và lặn khoảng {set} giờ mặt trời địa phương."
+  lastq:
+    en: "At last quarter the Moon is {E}° west of the Sun, {age} days after new Moon, and {k} of the disc is lit. It rises about {rise}, stands near the meridian at sunrise, about {transit}, and sets about {set}."
+    vi: "Lúc trăng hạ huyền, Mặt Trăng ở phía tây Mặt Trời {E}°, {age} ngày sau trăng non, và phần được chiếu sáng của đĩa là {k}. Nó mọc khoảng {rise}, ở gần kinh tuyến trời lúc Mặt Trời mọc, khoảng {transit}, và lặn khoảng {set}."
+  wancres:
+    en: "The Moon is a waning crescent, {E}° west of the Sun and {age} days after new Moon. The phase angle is {psi}° and {k} of the disc is lit. It rises about {rise} and sets about {set} local solar time."
+    vi: "Mặt Trăng là trăng lưỡi liềm đang khuyết dần, ở phía tây Mặt Trời {E}°, {age} ngày sau trăng non. Góc pha là {psi}° và phần được chiếu sáng của đĩa là {k}. Nó mọc khoảng {rise} và lặn khoảng {set} giờ mặt trời địa phương."
+checks:
+  # The start value, the still picture with the ring on its waxing crescent. ex:ems-crescent: 45 degrees east of the
+  # Sun, psi = 135 degrees and k = 0.146, about four days (3.7) after new Moon. It rises 3 h after the Sun.
+  - in: {}
+    out: {E: 45, psi: 135, k: 0.14644660940672627, age: 3.6913235267485724, lag: 3, rise: "09:00", set: "21:00", say: waxcres}
+  # eq:ems-synodic: T_syn = 29.5306 d from T_sid = 27.321661 d and T_yr = 365.256363 d; the Moon moves 12.19 degrees
+  # a day against the Sun; moonrise comes 50.5 min later each day (fig:ems-moonrise). One turn is one synodic month.
+  - in: {th: 360}
+    out: {Tsyn: 29.53058821398858, rate: 12.190749381330262, delay: 50.472145516227584, age: 29.53058821398858, k: 0, say: new}
+  # chk:ems-phases 2: at psi = 150 degrees k = 0.067, a thin crescent
+  - in: {th: 30}
+    out: {psi: 150, k: 0.06698729810778065, say: waxcres}
+  # exr:ems-quarter-lit (a), (b): k = 0.25 at psi = 120 degrees and E = 60 degrees, a crescent, 4.9 days after new
+  # Moon; it sets about 4 hours after the Sun
+  - in: {th: 60}
+    out: {E: 60, psi: 120, k: 0.2500000000000001, age: 4.92176470233143, lag: 4, set: "22:00", say: waxcres}
+  # exr:ems-quarter-lit (c): a week later E = 145 degrees and psi = 35 degrees, k = 0.91, gibbous; at sunset it is
+  # well up in the east, before its transit
+  - in: {th: 145}
+    out: {psi: 35, k: 0.909576022144496, transit: "21:40", say: waxgib}
+  # chk:ems-phases 1 and the text: at first quarter the Moon is 90 degrees east of the Sun, half lit, near the
+  # meridian at sunset, and it sets about six hours later, near midnight
+  - in: {th: 90}
+    out: {E: 90, k: 0.5, lag: 6, transit: "18:00", set: "00:00", say: firstq}
+  # fig:ems-phase-angle (b): psi = 60 degrees gives k = 0.75
+  - in: {th: 120}
+    out: {psi: 60, k: 0.75, say: waxgib}
+  # the text: at full Moon it rises at sunset and sets at sunrise, the whole disc lit
+  - in: {th: 180}
+    out: {psi: 0, k: 1, rise: "18:00", set: "06:00", say: full}
+  # the waning gibbous Moon of the still: E = 135 degrees west of the Sun, psi = 45 degrees, k = 0.854
+  - in: {th: 225}
+    out: {E: 135, psi: 45, k: 0.8535533905932737, rise: "21:00", say: wangib}
+  # last quarter: half lit on the left, near the meridian at sunrise
+  - in: {th: 270}
+    out: {E: 90, k: 0.5, rise: "00:00", transit: "06:00", say: lastq}
+  # the waning crescent of the still: E = 45 degrees west of the Sun, k = 0.146 as the waxing one
+  - in: {th: 315}
+    out: {E: 45, k: 0.14644660940672627, rise: "03:00", say: wancres}
+  # new Moon: no light toward the Earth, and the Moon rises and sets with the Sun
+  - in: {th: 0}
+    out: {psi: 180, k: 0, age: 0, rise: "06:00", set: "18:00", say: new}

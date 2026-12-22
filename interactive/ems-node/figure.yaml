@@ -1,0 +1,145 @@
+# A1, chapter 2, fig:ems-nodes. The tilted orbit of the Moon and the eclipse seasons, as the still program
+# figs/A1/a1-02-nodes.py, with the shadow at a syzygy to scale under it. The reader sets the latitude beta of the Moon
+# at the syzygy, a new or a full Moon, and the distances of the Moon and the Sun from the Earth. The model gives the
+# angle u from the node, tan(beta) = tan(i) sin(u) with i = 5.145 degrees. For a full Moon it gives the radii of the
+# umbra and the penumbra of the Earth at the Moon, eq:ems-shadow-radii with the rule of Danjon as the text, and says
+# whether the eclipse is total, partial, in the penumbra only, or none. For a new Moon it follows the shadow of the
+# Moon to the Earth, eq:ems-shadow-radii and eq:ems-umbra-length, and says whether the eclipse is total, annular,
+# partial or none. The readout gives u and the three limits of beta of the text. At the start values, a full Moon at
+# the node at the mean distances, panel (a) is the still picture.
+inputs:
+  - key: beta
+    label:
+      en: "Latitude of the Moon at the syzygy, <var>β</var> (°)"
+      vi: "Vĩ độ của Mặt Trăng lúc giao hội, <var>β</var> (°)"
+    min: -5.14
+    max: 5.14
+    step: 0.001
+    start: 0
+  - key: syz
+    label:
+      en: "New Moon (0) or full Moon (1)"
+      vi: "Trăng non (0) hay trăng tròn (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: dM
+    label:
+      en: "Distance of the Moon from the Earth (km)"
+      vi: "Khoảng cách từ Mặt Trăng tới Trái Đất (km)"
+    min: 356000
+    max: 407000
+    step: 1
+    start: 384400
+  - key: dS
+    label:
+      en: "Distance of the Sun from the Earth (au)"
+      vi: "Khoảng cách từ Mặt Trời tới Trái Đất (au)"
+    min: 0.983
+    max: 1.017
+    step: 0.00001
+    start: 1
+readout:
+  - key: u
+    label:
+      en: "Angle of the Moon from the ascending node, <var>u</var>"
+      vi: "Góc của Mặt Trăng tính từ nút lên, <var>u</var>"
+    unit: "°"
+    digits: 1
+  - key: limU
+    label:
+      en: "Limit for an eclipse of the Moon in the umbra, |<var>β</var>|"
+      vi: "Giới hạn cho nguyệt thực trong bóng tối, |<var>β</var>|"
+    unit: "°"
+    digits: 3
+  - key: limP
+    label:
+      en: "Limit for an eclipse of the Moon in the penumbra, |<var>β</var>|"
+      vi: "Giới hạn cho nguyệt thực trong bóng nửa tối, |<var>β</var>|"
+    unit: "°"
+    digits: 2
+  - key: limS
+    label:
+      en: "Limit for an eclipse of the Sun, |<var>β</var>|"
+      vi: "Giới hạn cho nhật thực, |<var>β</var>|"
+    unit: "°"
+    digits: 2
+say:
+  moon-total:
+    en: "The centre of the full Moon is {ab_en}° from the centre of the shadow of the Earth. The umbra has a radius of {su_en}° and the Moon {sM_en}°, so the whole Moon is inside the umbra: a total eclipse of the Moon."
+    vi: "Tâm của trăng tròn cách tâm bóng của Trái Đất {ab_vi}°. Bóng tối có bán kính {su_vi}° và Mặt Trăng {sM_vi}°, nên cả Mặt Trăng nằm trong bóng tối: nguyệt thực toàn phần."
+  moon-partial:
+    en: "The centre of the full Moon is {ab_en}° from the centre of the shadow of the Earth. The umbra has a radius of {su_en}° and the Moon {sM_en}°, so a part of the Moon enters the umbra: a partial eclipse of the Moon."
+    vi: "Tâm của trăng tròn cách tâm bóng của Trái Đất {ab_vi}°. Bóng tối có bán kính {su_vi}° và Mặt Trăng {sM_vi}°, nên một phần Mặt Trăng đi vào bóng tối: nguyệt thực một phần."
+  moon-pen:
+    en: "The centre of the full Moon is {ab_en}° from the centre of the shadow of the Earth. The Moon misses the umbra, of radius {su_en}°, but enters the penumbra: an eclipse of the Moon in the penumbra only."
+    vi: "Tâm của trăng tròn cách tâm bóng của Trái Đất {ab_vi}°. Mặt Trăng không chạm bóng tối, bán kính {su_vi}°, nhưng đi vào bóng nửa tối: nguyệt thực nửa tối."
+  moon-none:
+    en: "The centre of the full Moon is {ab_en}° {side_en} the centre of the shadow of the Earth. The Moon passes outside the penumbra, so there is no eclipse."
+    vi: "Tâm của trăng tròn cách tâm bóng của Trái Đất {ab_vi}° về {side_vi}. Mặt Trăng đi ngoài bóng nửa tối, nên không có nguyệt thực."
+  sun-total:
+    en: "The axis of the shadow of the new Moon passes {yR} Earth radii from the centre of the Earth. The umbra reaches the ground and is {wkm} km wide there: a total eclipse of the Sun."
+    vi: "Trục bóng của trăng non đi cách tâm Trái Đất {yR} bán kính Trái Đất. Bóng tối chạm tới mặt đất và rộng {wkm} km ở đó: nhật thực toàn phần."
+  sun-annular:
+    en: "The axis of the shadow of the new Moon passes {yR} Earth radii from the centre of the Earth. The umbra is {Lr} km long and ends {gap} km before the ground: an annular eclipse of the Sun."
+    vi: "Trục bóng của trăng non đi cách tâm Trái Đất {yR} bán kính Trái Đất. Bóng tối dài {Lr} km và kết thúc {gap} km trước mặt đất: nhật thực hình khuyên."
+  sun-edge-total:
+    en: "The axis of the shadow of the new Moon passes {yR} Earth radii from the centre of the Earth and misses it, but the edge of the umbra touches the Earth: a total eclipse of the Sun near the edge of the Earth."
+    vi: "Trục bóng của trăng non đi cách tâm Trái Đất {yR} bán kính Trái Đất, ra ngoài Trái Đất, nhưng mép bóng tối vẫn chạm Trái Đất: nhật thực toàn phần ở gần mép Trái Đất."
+  sun-edge-annular:
+    en: "The axis of the shadow of the new Moon passes {yR} Earth radii from the centre of the Earth and misses it, but the cone behind the tip of the umbra touches the Earth: an annular eclipse of the Sun."
+    vi: "Trục bóng của trăng non đi cách tâm Trái Đất {yR} bán kính Trái Đất, ra ngoài Trái Đất, nhưng hình nón phía sau đỉnh bóng tối vẫn chạm Trái Đất: nhật thực hình khuyên."
+  sun-partial:
+    en: "The axis of the shadow of the new Moon passes {yR} Earth radii from the centre of the Earth. Only the penumbra falls on the Earth: a partial eclipse of the Sun."
+    vi: "Trục bóng của trăng non đi cách tâm Trái Đất {yR} bán kính Trái Đất. Chỉ có bóng nửa tối rơi lên Trái Đất: nhật thực một phần."
+  sun-none:
+    en: "The shadow of the new Moon passes {yR} Earth radii from the centre of the Earth and misses the Earth. The Moon passes {side_en} the Sun, and there is no eclipse."
+    vi: "Bóng của trăng non đi cách tâm Trái Đất {yR} bán kính Trái Đất và không chạm Trái Đất. Mặt Trăng đi {side_vi} Mặt Trời, nên không có nhật thực."
+checks:
+  # the still picture: a full Moon at the node, with the mean distances. The umbra 0.696 and the Moon 0.259 degrees,
+  # the limits 0.955, 1.49 and 1.47 degrees (the paragraph after fig:ems-nodes, the caption of fig:ems-eclipse-limits)
+  - in: {}
+    out: {u: 0, su: 0.6962177868083184, sM: 0.25896468848728504, limU: 0.9551824752956034, limP: 1.4880886897879146, limS: 1.4726651188800193, su_en: "0.696", sM_en: "0.259", say: moon-total}
+  # the windows of u: the umbra only within 10.7 degrees of a node, an eclipse of the Sun within 16.6 degrees
+  - in: {beta: 0.955}
+    out: {u: 10.669007403598258, say: moon-partial}
+  - in: {beta: 1.47, syz: 0}
+    out: {u: 16.559353980632036, say: sun-partial}
+  # the syzygies of 2026 and 2027 in the bands of fig:ems-eclipse-limits: the new Moons at -0.93 and -0.27 degrees
+  # (annular at the mean distances), the full Moons at -0.36 (total), 0.47 (partial), and -1.06, -1.43, 1.16 degrees
+  # (in the penumbra only); a new Moon at 1.75 and a full Moon at 1.66 degrees fall outside the bands
+  - in: {beta: -0.93, syz: 0}
+    out: {u: -10.386520285714619, yR: 0.9818240182950442, say: sun-annular}
+  - in: {beta: -0.27, syz: 0}
+    out: {yR: 0.28505723342507855, say: sun-annular}
+  - in: {beta: -0.36}
+    out: {ab_en: "0.360", say: moon-total}
+  - in: {beta: 0.47}
+    out: {say: moon-partial}
+  - in: {beta: -1.06}
+    out: {say: moon-pen}
+  - in: {beta: -1.43}
+    out: {say: moon-pen}
+  - in: {beta: 1.16}
+    out: {say: moon-pen}
+  - in: {beta: 1.75, syz: 0}
+    out: {yR: 1.8473105905836746, side_en: above, say: sun-none}
+  - in: {beta: 1.66}
+    out: {say: moon-none}
+  # ex:ems-lunar-2025, 7 September 2025: the umbra 0.736 and the Moon 0.269 degrees, the centre of the Moon 0.272
+  # degrees from the centre of the umbra, a total eclipse (Moon 369664 km and Sun 1.00757 au, from Horizons)
+  - in: {beta: 0.272, dM: 369664, dS: 1.00757}
+    out: {su: 0.7364828598412022, sM: 0.2692879312427934, su_en: "0.736", sM_en: "0.269", ab_en: "0.272", say: moon-total}
+  # ex:ems-umbra-width and fig:ems-umbra-on-earth, 2 August 2027: the Moon 357384 km and the Sun 151828583 km
+  # (1.01491 au) from the Earth, beta set so that the axis passes 0.142 radii of the Earth from the centre; the umbra
+  # 129.0 km in radius, 258 km across, total
+  - in: {beta: 0.145, syz: 0, dM: 357384, dS: 1.01491}
+    out: {yR: 0.14229684806922024, ru: 128.94628152500422, wkm: 258, say: sun-total}
+  # exr:ems-total-or-annular (c), 6 February 2027: the Moon 402700 km and the Sun 0.98614 au away, annular
+  - in: {beta: -0.27, syz: 0, dM: 402700, dS: 0.98614}
+    out: {say: sun-annular}
+  # the umbra of the Moon at new Moon with the mean distances: 373600 km long, ending before the Earth (the text
+  # after eq:ems-umbra-length)
+  - in: {beta: 0, syz: 0}
+    out: {L: 373569.8206130705, Lr: 373600, say: sun-annular}

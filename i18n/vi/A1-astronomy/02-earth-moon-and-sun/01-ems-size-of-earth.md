@@ -1,7 +1,7 @@
 ---
 title: Kích thước của Trái Đất
 source: content/A1-astronomy/02-earth-moon-and-sun/01-ems-size-of-earth.md
-source_hash: "7948ab1c"
+source_hash: "ff4beb79"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Eratosthenes, người Cyrene, là người quản lí thư viện lớn của A
 
 Hình học này dựa trên hai giả thiết. Trái Đất là một quả cầu, và Mặt Trời ở xa đến mức các tia sáng của nó đến hai thành phố song song với nhau. Khi đó góc của bóng ở Alexandria là góc tại tâm Trái Đất giữa hai thành phố, @fig:ems-eratosthenes.
 
-::: figure fig:ems-eratosthenes {fig=a1-02-eratosthenes width=0.9}
+::: figure fig:ems-eratosthenes {fig=a1-02-eratosthenes width=0.9 interactive=ems-eratosthenes}
 Phép đo của Eratosthenes. Các tia song song của Mặt Trời đến Syene và Alexandria. Ở Syene, tia sáng chạy dọc theo phương thẳng đứng và cái kim không tạo bóng. Ở Alexandria, tia sáng hợp với cái kim góc $\Delta\theta = \qty{7.2}{°}$. Các phương thẳng đứng của hai thành phố gặp nhau tại tâm Trái Đất dưới cùng góc $\Delta\theta$, và cung giữa hai thành phố là $s = 5000$ stadia. Không theo tỉ lệ.
 :::
 

@@ -28,11 +28,11 @@ The argument of Aristarchus. At half Moon the angle at the Moon between the Eart
 
 The method is correct and the measurement is impossible. The true elongation at half Moon is $\qty{89.853}{°}$, and $1/\cos\qty{89.853}{°}$ is about 390. @fig:ems-aristarchus-ratio shows how fast the ratio grows as $E$ nears $\qty{90}{°}$: 19 at $\qty{87}{°}$, 29 at $\qty{88}{°}$, 57 at $\qty{89}{°}$. The difference between $\qty{87}{°}$ and $\qty{89.853}{°}$ is 5.6 hours of the motion of the Moon against the Sun. So Aristarchus needed the moment of exact half Moon to within minutes, and nobody can see that by eye: the terminator looks straight for many hours. He also needed the direction of the Sun, which is below the horizon or in a bright sky when the half Moon is visible.
 
-::: figure fig:ems-aristarchus-ratio {fig=a1-02-aristarchus-ratio width=0.9}
+::: figure fig:ems-aristarchus-ratio {fig=a1-02-aristarchus-ratio width=0.9 interactive=ems-aristarchus}
 The ratio $d_\odot/d_M = 1/\cos E$ against the elongation at half Moon, from $\qty{80}{°}$ to $\qty{89.9}{°}$, on a log scale. The value of Aristarchus, $\qty{87}{°}$, gives 19.1; the true value, $\qty{89.853}{°}$, gives 390. The top scale gives the time of the motion of the Moon against the Sun from the true half Moon, at $\qty{12.19}{°}$ a day.
 :::
 
-There is a subtle test that the half Moon is not at $E = \qty{90}{°}$. If it were, the Moon would take the same time from first quarter to last quarter as from last quarter to first. With the true $\qty{89.853}{°}$, the half of the month through full Moon is longer by $4 \times \qty{0.147}{°}$ of motion, 70 minutes. But the speed of the Moon changes by about 10 percent along its ellipse, and that changes the two halves by many hours. The 70 minutes are lost in the scatter.
+There is a subtle test that the half Moon is not at $E = \qty{90}{°}$. If it were, the Moon would take the same time from first quarter to last quarter as from last quarter to first. With the true $\qty{89.853}{°}$, the half of the month through full Moon is longer by $4 \times \qty{0.147}{°}$ of motion, about 70 minutes. But the speed of the Moon changes by about 10 percent along its ellipse, and that changes the two halves by many hours. The 70 minutes are lost in the scatter.
 
 ## Hipparchus and the shadow of the Earth
 

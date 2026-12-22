@@ -1,7 +1,7 @@
 ---
 title: Mặt Trăng và Mặt Trời ở xa bao nhiêu?
 source: content/A1-astronomy/02-earth-moon-and-sun/04-ems-moon-and-sun-distance.md
-source_hash: "7dd06cbd"
+source_hash: "5fef8c6e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -32,11 +32,11 @@ Lập luận của Aristarchus. Lúc trăng bán nguyệt, góc tại Mặt Tră
 
 Phương pháp thì đúng, nhưng phép đo thì không thể làm được. Góc ly giác thật lúc trăng bán nguyệt là $\qty{89.853}{°}$, và $1/\cos\qty{89.853}{°}$ bằng khoảng 390. @fig:ems-aristarchus-ratio cho thấy tỉ số tăng nhanh thế nào khi $E$ tiến gần tới $\qty{90}{°}$: 19 ở $\qty{87}{°}$, 29 ở $\qty{88}{°}$, 57 ở $\qty{89}{°}$. Hiệu giữa $\qty{87}{°}$ và $\qty{89.853}{°}$ ứng với 5,6 giờ chuyển động của Mặt Trăng so với Mặt Trời. Vì thế Aristarchus cần biết thời điểm trăng bán nguyệt đúng đến vài phút, và không ai có thể thấy điều đó bằng mắt: đường phân chia sáng tối trông thẳng trong nhiều giờ. Ông cũng cần hướng của Mặt Trời, mà khi trăng bán nguyệt nhìn thấy được thì Mặt Trời ở dưới đường chân trời hoặc ở trong bầu trời sáng.
 
-::: figure fig:ems-aristarchus-ratio {fig=a1-02-aristarchus-ratio width=0.9}
+::: figure fig:ems-aristarchus-ratio {fig=a1-02-aristarchus-ratio width=0.9 interactive=ems-aristarchus}
 Tỉ số $d_\odot/d_M = 1/\cos E$ theo góc ly giác lúc trăng bán nguyệt, từ $\qty{80}{°}$ đến $\qty{89.9}{°}$, trên thang logarit. Giá trị của Aristarchus, $\qty{87}{°}$, cho 19,1; giá trị thật, $\qty{89.853}{°}$, cho 390. Thang phía trên cho thời gian chuyển động của Mặt Trăng so với Mặt Trời tính từ lúc trăng bán nguyệt thật, với tốc độ $\qty{12.19}{°}$ mỗi ngày.
 :::
 
-Có một phép thử tinh tế cho thấy trăng bán nguyệt không ở $E = \qty{90}{°}$. Nếu nó ở đó, Mặt Trăng sẽ mất cùng một thời gian để đi từ trăng thượng huyền đến trăng hạ huyền như từ trăng hạ huyền đến trăng thượng huyền. Với góc thật $\qty{89.853}{°}$, nửa tháng đi qua trăng tròn dài hơn một lượng chuyển động bằng $4 \times \qty{0.147}{°}$, tức 70 phút. Nhưng tốc độ của Mặt Trăng thay đổi khoảng 10 phần trăm dọc theo quỹ đạo elip của nó, và điều đó làm hai nửa tháng chênh nhau nhiều giờ. Khoảng 70 phút đó bị lấp mất trong độ tản mát.
+Có một phép thử tinh tế cho thấy trăng bán nguyệt không ở $E = \qty{90}{°}$. Nếu nó ở đó, Mặt Trăng sẽ mất cùng một thời gian để đi từ trăng thượng huyền đến trăng hạ huyền như từ trăng hạ huyền đến trăng thượng huyền. Với góc thật $\qty{89.853}{°}$, nửa tháng đi qua trăng tròn dài hơn một lượng chuyển động bằng $4 \times \qty{0.147}{°}$, tức khoảng 70 phút. Nhưng tốc độ của Mặt Trăng thay đổi khoảng 10 phần trăm dọc theo quỹ đạo elip của nó, và điều đó làm hai nửa tháng chênh nhau nhiều giờ. Khoảng 70 phút đó bị lấp mất trong độ tản mát.
 
 ## Hipparchus và bóng của Trái Đất
 

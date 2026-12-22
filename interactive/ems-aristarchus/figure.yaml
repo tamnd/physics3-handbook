@@ -1,0 +1,97 @@
+# A1, chapter 2, fig:ems-aristarchus-ratio. The ratio d_sun/d_M = 1/cos E (eq:ems-aristarchus) against the elongation
+# E at half Moon on a log scale, as the still program figs/A1/a1-02-aristarchus-ratio.py, with its marks of
+# Aristarchus (87 degrees, 19.1) and of the true value (89.853 degrees, 390) and its top scale of the hours from the
+# true half Moon at 12.19 degrees a day. Above the graph is the right triangle Earth, Moon, Sun of
+# figs/A1/a1-02-aristarchus.py, true in its angles; past 87.05 degrees the lines to the Sun have a break and the
+# drawing is not to scale. The reader sets E and an error dE of it. The model gives the ratio, the angle 90 - E at
+# the Sun, the time from the true half Moon, the ratios 1/cos(E - dE) and 1/cos(E + dE) at the two ends of the
+# shaded band (no upper end once E + dE reaches 90 degrees), and the time that dE is of the motion of the Moon
+# against the Sun, dE/12.19 days (exr:ems-aristarchus-error). At the start values, E = 87 degrees and dE = 0.1
+# degrees, the current point sits on the mark of Aristarchus and the graph is the still picture.
+inputs:
+  - key: E
+    label:
+      en: "Elongation at half Moon, <var>E</var> (°)"
+      vi: "Góc ly giác lúc trăng bán nguyệt, <var>E</var> (°)"
+    min: 80
+    max: 89.99
+    step: 0.001
+    start: 87
+  - key: dE
+    label:
+      en: "Error of the angle, <var>ΔE</var> (°)"
+      vi: "Sai số của góc, <var>ΔE</var> (°)"
+    min: 0.01
+    max: 1
+    step: 0.001
+    start: 0.1
+readout:
+  - key: R
+    label:
+      en: "Ratio of the distances, <var>d</var><sub>⊙</sub>/<var>d</var><sub><var>M</var></sub> = 1/cos <var>E</var>"
+      vi: "Tỉ số khoảng cách, <var>d</var><sub>⊙</sub>/<var>d</var><sub><var>M</var></sub> = 1/cos <var>E</var>"
+    unit: ""
+    digits: 1
+  - key: aS
+    label:
+      en: "Angle at the Sun, 90° − <var>E</var>"
+      vi: "Góc tại Mặt Trời, 90° − <var>E</var>"
+    unit: "°"
+    digits: 3
+  - key: t
+    label:
+      en: "Time from the true half Moon"
+      vi: "Thời gian tính từ lúc trăng bán nguyệt thật"
+    unit: "h"
+    digits: 1
+  - key: Rlo
+    label:
+      en: "Ratio at <var>E</var> − <var>ΔE</var>"
+      vi: "Tỉ số ở <var>E</var> − <var>ΔE</var>"
+    unit: ""
+    digits: 1
+  - key: Rhi
+    label:
+      en: "Ratio at <var>E</var> + <var>ΔE</var>"
+      vi: "Tỉ số ở <var>E</var> + <var>ΔE</var>"
+    unit: ""
+    digits: 1
+  - key: tmin
+    label:
+      en: "Error of the moment of half Moon for <var>ΔE</var>, at 12.19° a day"
+      vi: "Sai số của thời điểm trăng bán nguyệt ứng với <var>ΔE</var>, với 12,19° mỗi ngày"
+    unit: "min"
+    digits: 0
+say:
+  closed:
+    en: "At E = {E_en}° the Sun is {R} times as far as the Moon. An error of {dE_en}° in E, {tmin} min of the motion of the Moon against the Sun, puts the ratio between {Rlo} and {Rhi}."
+    vi: "Ở E = {E_vi}°, Mặt Trời ở xa gấp {R} lần Mặt Trăng. Một sai số {dE_vi}° của E, ứng với {tmin} phút chuyển động của Mặt Trăng so với Mặt Trời, đưa tỉ số vào khoảng từ {Rlo} đến {Rhi}."
+  open:
+    en: "At E = {E_en}° the Sun is {R} times as far as the Moon. With an error of {dE_en}° in E, {tmin} min of the motion of the Moon against the Sun, E can reach 90°. The ratio is then at least {Rlo}, with no upper limit."
+    vi: "Ở E = {E_vi}°, Mặt Trời ở xa gấp {R} lần Mặt Trăng. Với sai số {dE_vi}° của E, ứng với {tmin} phút chuyển động của Mặt Trăng so với Mặt Trời, E có thể đạt tới 90°. Khi đó tỉ số ít nhất là {Rlo} và không có giới hạn trên."
+checks:
+  # The start values, the still picture: Aristarchus, E = 87 degrees, gives 1/cos 87 = 19.1 (sec:ems-moon-and-sun-
+  # distance, eq:ems-aristarchus, fig:ems-aristarchus-ratio), the angle 3 degrees at the Sun (fig:ems-aristarchus),
+  # and 5.6 hours before the true half Moon (the text after fig:ems-aristarchus). The 0.1 degree is 12 min of the
+  # motion of the Moon, as in (b) of exr:ems-aristarchus-error.
+  - in: {}
+    out: {R: 19.10732260929735, aS: 3, t: -5.617063166529931, Rlo: 18.491530135499236, Rhi: 19.765603629354505, tmin: 11.812961443806401, say: closed}
+  # The text after fig:ems-aristarchus: 29 at 88 degrees and 57 at 89 degrees.
+  - in: {E: 88}
+    out: {R: 28.653708347843732, aS: 2, say: closed}
+  - in: {E: 89}
+    out: {R: 57.2986884985499, aS: 1, say: closed}
+  # exr:ems-aristarchus-error (a) and (b): 232, 390 and 1219 at 89.753, 89.853 and 89.953 degrees, and the 0.1 degree
+  # is about 12 min. The angle at the Sun is the 0.147 degrees of the text, and the true half Moon is the 0 of the
+  # top scale.
+  - in: {E: 89.853}
+    out: {R: 389.76763517797843, aS: 0.14700000000000557, t: 0, Rlo: 231.96743717188383, Rhi: 1219.0592752934754, tmin: 11.812961443806401, say: closed}
+  # exr:ems-aristarchus-error (c): one hour is 0.508 degrees (0.51 in the solution), so E lies between 89.345 and
+  # 90.361 degrees. The lower end gives 87, and the range holds 90 degrees, so there is no upper limit.
+  - in: {E: 89.853, dE: 0.508}
+    out: {Rlo: 87.47637788587438, Rhi: null, tmin: 60.00984413453651, say: open}
+  # The left end of the graph, 5.8 at 80 degrees (the description of the still), and the right end of the slider.
+  - in: {E: 80, dE: 1}
+    out: {R: 5.758770483143631, aS: 10, Rlo: 5.240843064167846, Rhi: 6.392453221499659, say: closed}
+  - in: {E: 89.99, dE: 0.01}
+    out: {R: 5729.577980395399, Rlo: 2864.789033829612, Rhi: null, say: open}

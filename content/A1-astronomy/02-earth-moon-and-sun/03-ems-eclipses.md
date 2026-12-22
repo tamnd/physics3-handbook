@@ -46,7 +46,7 @@ The angular sizes from the centre of the Earth are a guide, not the full answer.
 
 If the Moon moved in the plane of the orbit of the Earth, there would be an eclipse of the Sun at every new Moon and one of the Moon at every full Moon. The orbit of the Moon is tilted by $\qty{5.145}{°}$ to the ecliptic [@williams2024]. The two points where it crosses the ecliptic are the *nodes*. At most new Moons the Moon passes above or below the Sun, and at most full Moons above or below the shadow of the Earth, @fig:ems-nodes. In the Horizons data of 2026 and 2027 the latitude of the Moon, its angle from the ecliptic, reaches $\qty{5.29}{°}$; the Sun pulls the orbit and makes the tilt change a little through the year.
 
-::: figure fig:ems-nodes {fig=a1-02-nodes width=1}
+::: figure fig:ems-nodes {fig=a1-02-nodes width=1 interactive=ems-node}
 The tilted orbit of the Moon and the eclipse seasons, seen at a slant. The orbit of the Moon is tilted by $\qty{5.1}{°}$ to the plane of the orbit of the Earth and crosses it at the two nodes. The line of the nodes keeps its direction in space for a year, apart from a slow turn. Near the two places of the Earth where the line points to the Sun, an eclipse season, the new Moon and the full Moon fall near the nodes and eclipses happen. At the two places a quarter of a year away the new Moon passes above or below the Sun. The tilt is enlarged and the sizes are not to scale.
 :::
 
