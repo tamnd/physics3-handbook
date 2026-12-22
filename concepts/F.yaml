@@ -830,31 +830,33 @@
     en: mode shape
   forms:
     en: [mode shapes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/02-eig-two-masses
   prerequisites: []
 - id: zero-mode
   term:
     en: zero mode
   forms:
     en: [zero modes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: [mode-shape]
 - id: principal-axes-of-inertia
   term:
     en: principal axes of inertia
   forms:
     en: [principal axis of inertia]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: []
 - id: newtons-law-of-cooling
   term:
     en: "Newton's law of cooling"
-  home: F3/12-first-order
+    vi: định luật làm nguội Newton
+  home: F3/12-first-order/01-fod-rates
   prerequisites: []
 - id: exponential-relaxation
   term:
     en: exponential relaxation
-  home: F3/12-first-order
+    vi: hồi phục hàm mũ
+  home: F3/12-first-order/02-fod-separable
   prerequisites: [newtons-law-of-cooling]
 - id: transient-response
   term:

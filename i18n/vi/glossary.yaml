@@ -3534,6 +3534,16 @@ entries:
     home: F3
     source: university textbooks
     note: the mass per unit time and unit area, rho v
+  - en: mode shape
+    vi: dạng mode
+    home: F3
+    source: university textbooks
+    note: the pattern of the sizes of the shifts in a normal mode (mode chuẩn of M2); dạng dao động is also in use
+  - en: zero mode
+    vi: mode không
+    home: F3
+    source: university textbooks
+    note: a mode of zero frequency, a motion of the whole body with no restoring force
   - en: steady flow
     vi: dòng chảy ổn định
     home: F3
@@ -3598,6 +3608,26 @@ entries:
     source: translation of the English term
     note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
   # F1, chapter 1
+  - en: ground reaction force
+    vi: phản lực của mặt đất
+    home: B1
+    source: Vietnamese sports science texts
+    note: the force of the ground on the feet; a force plate measures its vertical part
+  - en: flight time
+    vi: thời gian bay
+    home: B1
+    source: university textbooks
+    note: of a jump, from take-off to landing; the same Vietnamese term as time of flight in M1
+  - en: spring-mass model
+    vi: mô hình lò xo khối lượng
+    home: B1
+    source: translation of the English term
+    note: a point mass on a massless linear spring leg, the model of running and hopping
+  - en: leg stiffness
+    vi: độ cứng của chân
+    home: B1
+    source: translation of the English term
+    note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1
@@ -3689,3 +3719,19 @@ entries:
     home: F3
     source: university textbooks
     note: to combine independent uncertainties as the square root of the sum of their squares
+  # F3, chapter 12
+  - en: "Newton's law of cooling"
+    vi: định luật làm nguội Newton
+    home: F3
+    source: university textbooks
+    note: the rate of cooling of a body in proportion to its excess of temperature over its surroundings
+  - en: exponential relaxation
+    vi: hồi phục hàm mũ
+    home: F3
+    source: university textbooks
+    note: the approach of a quantity to a steady value along an exponential with one time constant
+  - en: direction field
+    vi: trường hướng
+    home: F3
+    source: university textbooks
+    note: the short segments with the slope that a first-order equation gives at the points of a grid
