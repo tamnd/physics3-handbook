@@ -26,7 +26,7 @@ ALT = ("A small dot for the Earth on the left and a disk for the Sun on the righ
        "the Earth between the two lines is s sun.")
 
 
-@figure("a1-07-radius", size=(4.25, 1.7), alt=ALT)
+@figure("a1-07-radius", size=(4.15, 1.7), alt=ALT)
 def radius(c):
     c.circle((D, 0), R, color="accent", width=style.VECTOR, fill="accent!20")
     e = (0.0, 0.0)

@@ -1,6 +1,6 @@
 title: The Sun as a star
 budget: 52
-concepts: [solar-constant, effective-temperature, kelvin-helmholtz-time, proton-proton-chain, cno-cycle, main-sequence-lifetime, solar-neutrino, photosphere, limb-darkening, sunspot, solar-cycle, corona, solar-wind]
+concepts: [solar-constant, effective-temperature, kelvin-helmholtz-time]
 figures: [a1-07-opening, a1-07-predict, a1-07-tim, a1-07-tsi, a1-07-sphere, a1-07-exr-langley, a1-07-exr-year, a1-07-radius, a1-07-planets, a1-07-spectrum, a1-07-isochron, a1-07-age-history, a1-07-timescales]
 sims: []
 data: [tsi-composite, silso-sunspots, sdo-hmi]

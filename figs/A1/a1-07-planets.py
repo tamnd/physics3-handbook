@@ -58,4 +58,7 @@ def planets(c):
         rr = r / 1e3
         c.circle((X[name], 0.0), rr, color="ink", width=0.5, fill="muted!35")
         y = rr if name in ABOVE else -rr
-        c.text((X[name], y), NAMES[name], pos="above" if name in ABOVE else "below", gap=3.0)
+        if name == "Neptune":     # the last name ends at the right edge of its disk, so it stays in the strip
+            c.text((X[name] + rr, y), NAMES[name], pos="below left", gap=3.0)
+        else:
+            c.text((X[name], y), NAMES[name], pos="above" if name in ABOVE else "below", gap=3.0)

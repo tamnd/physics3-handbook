@@ -1,0 +1,11 @@
+title: Mặt Trời, một ngôi sao
+budget: 52
+concepts: [solar-constant, effective-temperature, kelvin-helmholtz-time]
+figures: [a1-07-opening, a1-07-predict, a1-07-tim, a1-07-tsi, a1-07-sphere, a1-07-exr-langley, a1-07-exr-year, a1-07-radius, a1-07-planets, a1-07-spectrum, a1-07-isochron, a1-07-age-history, a1-07-timescales]
+sims: []
+data: [tsi-composite, silso-sunspots, sdo-hmi]
+sources: [kopp2005, kopp2021, butler2008, kopp2011, dufresne2008, prsa2016, haberreiter2008, mohr2025, astm2000, patterson1956, connelly2012, dalrymple2001, wilde2001, gough1981, kragh2016, thomson1862sun, england2007, darwin1859, aston1920, eddington1920, bethe1939, fraknoi2022, carroll2007, kopp2025tsi, dudokdewit2017, dewitte2016, dewitte2022, silso2026, clette2016, pesnell2012, scherrer2012, lemen2012, sdo2026]
+source: content/A1-astronomy/07-the-sun-as-a-star/chapter.yaml
+source_hash: "1d95c613"
+translator: agent:m1ch08
+reviewed_by: ""

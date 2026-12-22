@@ -8,7 +8,7 @@ ln F against X gives back tau = 0.190 and F0 = 1340 W/m^2.
 
 import math
 
-from phb.figlib import WIDE, figure, style
+from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 F0, TAU = 1340.0, 0.19
@@ -29,7 +29,7 @@ ALT = ("A plot of the flux of sunlight, on a log scale from 700 to 1500 watts pe
        "at 3.0. A dashed line through them goes back to air mass zero, where it meets the flux axis near 1340.")
 
 
-@figure("a1-07-exr-langley", size=(WIDE, 2.3), aspect="auto", alt=ALT)
+@figure("a1-07-exr-langley", size=(3.95, 2.3), aspect="auto", alt=ALT)
 def langley(c):
     f = ph.Frame(c, XR, YR, box=(0, 0, 5.0, 2.8))
     f.axes(r"\text{air mass}\ X", r"F\ (\mathrm{W/m^2})", xticks=[0, 1, 2, 3],
