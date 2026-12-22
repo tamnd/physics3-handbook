@@ -1,0 +1,10 @@
+key: crabill2018
+type: report
+authors: [Jacob Crabill, Freddie D. Witherden, Antony Jameson]
+title: High-order computational fluid dynamics simulations of a spinning golf ball
+publisher: arXiv
+year: 2018
+pages: "1806.00378"
+url: https://arxiv.org/abs/1806.00378
+open: true
+note: Simulations of the flow round a dimpled golf ball at Re = 150000. With no spin C_D = 0.2469; spinning at the spin parameter 0.15, C_D = 0.256 +- 0.010 and C_L = 0.164 +- 0.021. The paper reports earlier wind-tunnel data, with the drag crisis of a dimpled ball near Re = 50000 to 80000 and a drag coefficient nearly constant above it. A preprint, published under CC BY 4.0. Volume B1 Chapter 1 uses it for the lift and the drag of a golf ball.

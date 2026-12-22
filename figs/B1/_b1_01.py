@@ -123,3 +123,62 @@ def range_loss(ratio: float, theta_deg: float, v0: float = 20.0, dt: float = 2e-
     """The fraction of the range on flat ground that quadratic drag takes away, for the ratio (v0/vt)^2."""
     vt = v0 / math.sqrt(ratio)
     return 1 - range_2d(v0, theta_deg, vt, dt) / range_2d(v0, theta_deg, None)
+
+
+def kick_rhs(m: float, d: float, cd: float, cl: float, spin_axis=(0.0, 0.0, 1.0), v_ref: float | None = None):
+    """The right side f(u) of the equations of motion of the text for the state u = (x, y, z, vx, vy, vz): gravity,
+    quadratic drag and the Magnus force with a fixed unit spin axis. With v_ref None the lift coefficient is the
+    constant cl. With a speed v_ref the spin is fixed and C_L grows as the spin parameter, C_L = cl v_ref/v, the model
+    of Dupeux et al. (2010)."""
+    k = RHO * area(d) / (2 * m)
+    w = np.asarray(spin_axis, dtype=float)
+    w = w / np.linalg.norm(w)
+
+    def f(u):
+        v = u[3:]
+        sp = float(np.linalg.norm(v))
+        c = cl if v_ref is None else cl * v_ref / sp
+        acc = np.array([0.0, 0.0, -G]) - k * cd * sp * v + k * c * sp * np.cross(w, v)
+        return np.concatenate([v, acc])
+    return f
+
+
+def rk4_step(f, u, h: float):
+    """One step of the fourth-order Runge-Kutta method of the text."""
+    a1 = f(u)
+    a2 = f(u + 0.5 * h * a1)
+    a3 = f(u + 0.5 * h * a2)
+    a4 = f(u + h * a3)
+    return u + h / 6 * (a1 + 2 * a2 + 2 * a3 + a4)
+
+
+def euler_step(f, u, h: float):
+    """One step of the Euler method: the slope at the start of the step only."""
+    return u + h * f(u)
+
+
+def start(v0: float, elev_deg: float, azim_deg: float = 0.0, z0: float = 0.0):
+    """The state at the start: at (0, 0, z0) with the speed v0, the elevation and the azimuth in degrees."""
+    e, a = math.radians(elev_deg), math.radians(azim_deg)
+    return np.array([0.0, 0.0, z0, v0 * math.cos(e) * math.cos(a), v0 * math.cos(e) * math.sin(a),
+                     v0 * math.sin(e)])
+
+
+def fly(f, u, h: float = 1e-3, x_stop: float | None = None, t_max: float = 30.0):
+    """The points of the path from the state u by RK4 steps of h, until z < 0 (the last point on the ground) or x
+    passes x_stop (the last point on that plane, found by a straight line inside the last step)."""
+    pts, t = [u.copy()], 0.0
+    while t < t_max:
+        new = rk4_step(f, u, h)
+        t += h
+        if new[2] < 0:
+            fr = u[2] / (u[2] - new[2])
+            pts.append(u + fr * (new - u))
+            break
+        if x_stop is not None and new[0] >= x_stop:
+            fr = (x_stop - u[0]) / (new[0] - u[0])
+            pts.append(u + fr * (new - u))
+            break
+        u = new
+        pts.append(u.copy())
+    return np.array(pts)

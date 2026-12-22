@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/notes.md
-source_hash: "bd7b367e"
+source_hash: "ec1c16f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,4 +33,4 @@ Chỉ cho một người bạn: ném một quả bóng nhựa nhẹ với một 
 
 ## Đi tiếp đến đâu
 
-Các mục tiếp theo của chương này kết hợp lực cản và lực Magnus, giải chuyển động trên máy tính bằng phương pháp RK4, và tìm ra một đường xoắn ốc khi lực cản làm chậm một quả bóng xoáy. Sau đó chúng đi qua từng môn thể thao, từ xoáy xuôi của tennis và đường lượn của một quả bóng cricket tới xoáy ngược của một cú phát bóng golf và góc tốt nhất của cú đẩy tạ. Sau đó một bài thực hành đo đường cong của một quả bóng được ném trên video. Chương 3 theo dõi một quả bóng nảy có xoáy. Chương 5 dùng lực cản của không khí để tìm công suất mà một người đi xe đạp cần ở một tốc độ cho trước. Chương 11 đọc áp suất và nhiệt độ của không khí, hai đại lượng quyết định khối lượng riêng của nó và do đó quyết định độ dài cản và bán kính của đường cong.
+Lực cản, xoáy và các bước của RK4 còn trở lại trong tập này. Chương 3 theo dõi một quả bóng khi nó chạm đất. Độ xoáy đã làm cong đường đi của nó trên không quyết định cách nó nảy, và một quả bóng đặc trượt trên mặt đất mà không xoáy sẽ bắt đầu lăn với 5/7 tốc độ của nó. Chương 5 dùng lực cản bậc hai của @sec:kck-drag cho một người đi xe đạp, để tìm công suất mà một chuyến đi ở một tốc độ cho trước cần. Chương 11 đọc áp suất, nhiệt độ và độ ẩm của không khí, những đại lượng quyết định khối lượng riêng của nó và do đó quyết định độ dài cản và bán kính của đường cong của @eq:kck-curve-radius. Phương pháp của @sec:kck-spinning-paths, các bước nhỏ với một phép kiểm tra bằng cách chia đôi bước, dùng được cho mọi phương trình chuyển động trong tập này không có công thức cho nghiệm của nó.

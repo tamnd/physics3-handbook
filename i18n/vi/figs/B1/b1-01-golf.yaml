@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-01-golf.py in Vietnamese.
+'backspin': 'xoáy ngược'
+'no spin': 'không xoáy'
+? 'A side view of two golf drives: the height in metres, from 0 to 25, against the distance in metres, from 0 to 220. Both leave the origin at the same angle. The drive with backspin, solid, climbs to about 20 metres and lands near 206 metres. The drive with no spin, dashed, rises only to about 6 metres and lands near 116 metres.'
+: 'Một hình nhìn từ bên của hai cú phát bóng gôn: độ cao tính bằng mét, từ 0 tới 25, theo quãng đường tính bằng mét, từ 0 tới 220. Cả hai rời gốc tọa độ ở cùng một góc. Cú phát bóng có xoáy ngược, liền nét, lên tới khoảng 20 mét và rơi gần 206 mét. Cú phát bóng không xoáy, nét đứt, chỉ lên tới khoảng 6 mét và rơi gần 116 mét.'

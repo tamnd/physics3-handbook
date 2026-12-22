@@ -1,0 +1,11 @@
+key: texier2016
+type: article
+authors: [Baptiste Darbois Texier, Caroline Cohen, David Quéré, Christophe Clanet]
+title: Physics of knuckleballs
+journal: New Journal of Physics
+volume: 18
+year: 2016
+pages: "073027"
+doi: 10.1088/1367-2630/18/7/073027
+open: true
+note: Experiments and a model for the zigzag path of a ball that is thrown with almost no spin. The lift on a ball with no spin is unsteady, and the zigzag has the length lambda = 2 pi D sqrt(4 rho_b/(3 rho)), with the lateral deviation delta/D = C_L (x/lambda)^2 (equation 13). Table 1 gives knuckleballs in football at 20 to 25 m/s with zigzags of 10 to 20 m; Table 2 gives lambda = 13.5 m for a football and 9.1 m for a volleyball. The effect is largest near the drag crisis. Published under CC BY 3.0. Volume B1 Chapter 1 uses it for the knuckleball.

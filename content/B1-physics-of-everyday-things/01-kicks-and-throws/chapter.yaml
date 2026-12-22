@@ -1,7 +1,7 @@
 title: Kicks and throws
-budget: 44
-concepts: [drag-length, drag-crisis, magnus-force, lift-coefficient, spin-parameter]
-figures: [b1-01-opening, b1-01-predict, b1-01-four-balls, b1-01-loss, b1-01-range, b1-01-speed-decay, b1-01-drag-crisis, b1-01-wakes, b1-01-magnus-flow, b1-01-spin-directions, b1-01-curve]
+budget: 40
+concepts: [drag-length, drag-crisis, magnus-force, lift-coefficient, spin-parameter, knuckleball, conventional-swing, swing-coefficient, reverse-swing]
+figures: [b1-01-opening, b1-01-predict, b1-01-four-balls, b1-01-loss, b1-01-range, b1-01-speed-decay, b1-01-drag-crisis, b1-01-wakes, b1-01-magnus-flow, b1-01-spin-directions, b1-01-curve, b1-01-rk4-slopes, b1-01-step-error, b1-01-spiral, b1-01-knuckle, b1-01-free-kick, b1-01-tennis, b1-01-cricket, b1-01-golf, b1-01-shot, b1-01-lab-setup, b1-01-lab-record, b1-01-exr-simpson, b1-01-exr-wall, b1-01-exr-net, b1-01-exr-reverse, b1-01-exr-sidespin]
 sims: []
 data: []
-sources: [ifab2026, ittf2022, asai2007, dupeux2010, morrison2016, kim2014, magnus1853]
+sources: [ifab2026, ittf2022, asai2007, dupeux2010, morrison2016, kim2014, magnus1853, texier2016, grimshaw2024, linthorne2001, crabill2018, itf2024court]

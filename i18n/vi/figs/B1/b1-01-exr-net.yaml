@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-01-exr-net.py in Vietnamese.
+'net': 'lưới'
+'baseline': 'vạch cuối sân'
+? 'A side view of a tennis court, with the distance x in metres from 0 to 25 and the height z in metres from 0 to 1.2. The net stands at 11.89 metres, 0.914 metres high, and a short post marks the far baseline at 23.77 metres. A curve starts level at 1 metre above the baseline at 0, falls slowly, and meets the net about 0.57 metres up.'
+: 'Một hình nhìn từ bên của một sân quần vợt, với khoảng cách x tính bằng mét từ 0 tới 25 và độ cao z tính bằng mét từ 0 tới 1,2. Lưới cao 0,914 mét đứng ở 11,89 mét, và một cọc ngắn đánh dấu vạch cuối sân bên kia ở 23,77 mét. Một đường cong bắt đầu nằm ngang ở độ cao 1 mét trên vạch cuối sân ở 0, đi xuống chậm, và chạm lưới ở độ cao khoảng 0,57 mét.'

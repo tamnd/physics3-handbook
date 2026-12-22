@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.75pt" height="180.68pt" viewBox="0 0 319.75 180.68">
 <!-- figure b1-01-loss from figs/B1/b1-01-loss.py, function loss; fig:kck-loss -->
-<metadata id="m3-figure">{"name": "b1-01-loss", "source": "figs/B1/b1-01-loss.py", "function": "loss", "labels": ["fig:kck-loss"], "sha256": "cd8313b0d492368306eeaf5ff56c7fbde76b19f00b1fb6fe84669a95cca39a44", "alt": "A graph of the loss of range in percent, from 0 to 80, against the ratio of the squares of the launch speed and the terminal speed on a logarithmic axis from 0.001 to 10. Three rising curves for 30, 45 and 60 degrees start near zero and pass 10 percent, the dashed line, near a ratio of 0.15. The 60 degree curve is the highest. Four dots on the 45 degree curve mark the shot near zero loss, the football near 37 percent, the ping-pong ball near 49 percent and the beach ball near 61 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-loss", "source": "figs/B1/b1-01-loss.py", "function": "loss", "labels": ["fig:kck-loss"], "sha256": "be807eab9bc4b2cd2858acba45c4c8ee063d761ec3eaaae36f700173390102c5", "alt": "A graph of the loss of range in percent, from 0 to 80, against the ratio of the squares of the launch speed and the terminal speed on a logarithmic axis from 0.001 to 10. Three rising curves for 30, 45 and 60 degrees start near zero and pass 10 percent, the dashed line, near a ratio of 0.15. The 60 degree curve is the highest. Four dots on the 45 degree curve mark the shot near zero loss, the football near 37 percent, the ping-pong ball near 49 percent and the beach ball near 61 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

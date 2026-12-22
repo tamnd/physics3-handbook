@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-01-lab-record.py in Vietnamese.
+'spin': 'có xoáy'
+'no spin': 'không xoáy'
+'$\text{throw}$': '$\text{lần ném}$'
+'(a)~fit windows': '(a)~các khoảng khớp'
+'(b)~lift coefficients': '(b)~các hệ số nâng'
+? 'Two graphs of a simulated record. The left graph shows the height in metres, from 1.9 to 2.7, against the time from the top in seconds, from minus 0.2 to 0.2. Two sets of dots lie on two downward parabolas: the throw with spin, with a flatter top, and the throw with no spin, which curves more. The right graph shows the lift coefficient, from minus 0.05 to 0.3, for the throws 1 to 6. Throws 1 to 5 lie between about 0.24 and 0.27 with error bars, around a horizontal line at about 0.25. Throw 6, with no spin, lies near zero.'
+: 'Hai đồ thị của một bản ghi mô phỏng. Đồ thị bên trái cho thấy độ cao tính bằng mét, từ 1,9 tới 2,7, theo thời gian tính từ đỉnh tính bằng giây, từ trừ 0,2 tới 0,2. Hai tập chấm nằm trên hai parabol úp xuống: lần ném có xoáy, với đỉnh bẹt hơn, và lần ném không xoáy, cong nhiều hơn. Đồ thị bên phải cho thấy hệ số nâng, từ trừ 0,05 tới 0,3, cho các lần ném 1 tới 6. Các lần ném 1 tới 5 nằm trong khoảng từ 0,24 tới 0,27 với các thanh sai số, quanh một đường nằm ngang ở khoảng 0,25. Lần ném 6, không xoáy, nằm gần không.'

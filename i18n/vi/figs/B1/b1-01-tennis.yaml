@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-01-tennis.py in Vietnamese.
+'net': 'lưới'
+'baseline': 'vạch cuối sân'
+'topspin': 'xoáy xuôi'
+'flat': 'đánh phẳng'
+? 'A side view of a tennis court: the height in metres, from 0 to 2, against the distance from the baseline in metres, from 0 to 24. The net stands 0.914 metres high at 11.89 metres and the far baseline is at 23.77 metres. Two curves start 1 metre up at the left. The flat drive, dashed, leaves at 5 degrees, passes about 1.1 metres over the ground at the net and lands near 19.6 metres. The topspin drive, solid, leaves at 9 degrees, rises higher, passes the net at about 1.5 metres, then dips more steeply and lands at about the same place.'
+: 'Một hình nhìn từ bên của một sân quần vợt: độ cao tính bằng mét, từ 0 tới 2, theo khoảng cách từ vạch cuối sân tính bằng mét, từ 0 tới 24. Lưới cao 0,914 mét đứng ở 11,89 mét và vạch cuối sân bên kia ở 23,77 mét. Hai đường cong bắt đầu ở độ cao 1 mét bên trái. Cú đánh phẳng, nét đứt, rời vợt ở 5 độ, đi qua lưới ở khoảng 1,1 mét trên mặt sân và rơi gần 19,6 mét. Cú đánh xoáy xuôi, liền nét, rời vợt ở 9 độ, lên cao hơn, đi qua lưới ở khoảng 1,5 mét, rồi hạ xuống dốc hơn và rơi ở gần cùng chỗ.'
