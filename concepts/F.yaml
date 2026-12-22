@@ -318,45 +318,99 @@
 - id: instrument-resolution
   term:
     en: resolution
+    vi: độ phân giải
   forms:
     en: [resolution of an instrument]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/01-ins-resolution
   prerequisites: []
 - id: standard-uncertainty
   term:
     en: standard uncertainty
+    vi: độ bất định chuẩn
   forms:
     en: [standard uncertainties]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
   prerequisites: [measurement-uncertainty-f2]
 - id: type-b-evaluation
   term:
     en: Type B evaluation
+    vi: đánh giá loại B
   forms:
     en: [Type B evaluations, Type B evaluation of measurement uncertainty]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/05-ins-type-b
   prerequisites: [standard-uncertainty]
 - id: rectangular-distribution
   term:
     en: rectangular distribution
+    vi: phân bố chữ nhật
   forms:
     en: [rectangular distributions]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
   prerequisites: [type-b-evaluation]
 - id: calibration
   term:
     en: calibration
+    vi: hiệu chuẩn
   forms:
     en: [calibrations]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/04-ins-calibration
   prerequisites: [metrological-traceability]
 - id: measurement-correction
   term:
     en: correction
+    vi: hiệu chính
   forms:
     en: [corrections]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/04-ins-calibration
   prerequisites: [measurement-error, calibration]
+- id: half-width
+  term:
+    en: half-width
+    vi: nửa độ rộng
+  forms:
+    en: [half-widths]
+  home: F2/02-reading-an-instrument/01-ins-resolution
+  prerequisites: [instrument-resolution]
+- id: triangular-distribution
+  term:
+    en: triangular distribution
+    vi: phân bố tam giác
+  forms:
+    en: [triangular distributions]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: u-shaped-distribution
+  term:
+    en: U-shaped distribution
+    vi: phân bố hình chữ U
+  forms:
+    en: [U-shaped distributions, arcsine distribution]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: maximum-permissible-error
+  term:
+    en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+  forms:
+    en: [maximum permissible errors]
+  home: F2/02-reading-an-instrument/04-ins-calibration
+  prerequisites: [calibration]
+- id: sampling-rate
+  term:
+    en: sampling rate
+    vi: tần số lấy mẫu
+  forms:
+    en: [sampling rates]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: []
+- id: sampling-interval
+  term:
+    en: sampling interval
+    vi: chu kì lấy mẫu
+  forms:
+    en: [sampling intervals]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: [sampling-rate]
 - id: repeatability-condition
   term:
     en: repeatability condition

@@ -156,6 +156,36 @@
   dim: M L^2 T^-3
   unit: W
   home: F2/01-why-measure
+- symbol: 'f_\mathrm{s}'
+  name: sampling rate
+  dim: T^-1
+  unit: Hz
+  home: F2/02-reading-an-instrument
+- symbol: '\Delta t'
+  name: sampling interval
+  dim: T
+  unit: s
+  home: F2/02-reading-an-instrument
+- symbol: A
+  name: amplitude of the acceleration of a swing
+  dim: L T^-2
+  unit: m/s^2
+  home: F2/02-reading-an-instrument
+- symbol: '\omega'
+  name: angular frequency of a swing
+  dim: T^-1
+  unit: rad/s
+  home: F2/02-reading-an-instrument
+- symbol: '\sigma'
+  name: RMS noise of an accelerometer
+  dim: L T^-2
+  unit: m/s^2
+  home: F2/02-reading-an-instrument
+- symbol: '\delta'
+  name: half-width of a peak time set by the noise
+  dim: T
+  unit: s
+  home: F2/02-reading-an-instrument
 
 # F1 Estimation, Scaling and Dimensional Analysis, chapter 1, Fermi problems
 

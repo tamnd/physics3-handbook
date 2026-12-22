@@ -58,6 +58,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the count of heartbeats
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the number of periods timed at once
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -99,6 +102,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings that one tuner does in a year
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: a coverage factor
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -162,6 +168,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the voltage across the coil of a Kibble balance
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: an expanded uncertainty
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -254,6 +263,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the size of the region of an electron; the distance to the Sun
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a reading of an instrument
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -562,6 +574,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the water that one person uses at home in a day
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: a standard uncertainty
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -615,6 +630,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the circumference of the Earth
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a correction
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -646,6 +664,9 @@ symbols:
         meaning: the mass per area of a plate
       - scope: E1/06-current
         meaning: the conductivity
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the RMS noise of a sensor
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1158,6 +1179,9 @@ symbols:
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: the detuning of two oscillators
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the half-width of a peak time set by the noise
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -1226,6 +1250,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the coefficient of a number in scientific notation
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: the half-width of the interval behind a reading
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1236,6 +1263,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: vertical position, on an axis that points up
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a corrected result
   - latex: 'v'
     meaning: the wave speed
     volume: M2
@@ -1694,6 +1724,10 @@ symbols:
     macro: 'p(x)'
     meaning: the normal distribution
     volume: F3
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2
+        meaning: a probability density
   - latex: '\operatorname{erf}'
     macro: '\operatorname{erf}'
     meaning: the error function
@@ -1723,6 +1757,10 @@ symbols:
     macro: '\Delta t'
     meaning: time interval, t_\text{final} - t_\text{initial}
     volume: S14
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: a sampling interval
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
@@ -2228,6 +2266,10 @@ symbols:
     macro: 'b_0'
     meaning: a coefficient of a calibration
     volume: Q1
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the length term of the maximum permissible error of a tape
   - latex: 'b_1'
     macro: 'b_1'
     meaning: a coefficient of a calibration
@@ -2242,6 +2284,10 @@ symbols:
     meaning: the Bohr radius
     concept: bohr-radius
     volume: F1
+    local:
+      # F2 chapter 2, Reading an instrument
+      - scope: F2/02-reading-an-instrument
+        meaning: the constant term of the maximum permissible error of a tape
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -2374,4 +2420,22 @@ symbols:
     volume: F2
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 2
+  - latex: '\delta x'
+    macro: '\delta x'
+    meaning: the resolution of an instrument, the step of its display
+    concept: instrument-resolution
+    volume: F2
+  - latex: 'a_\mathrm{T}'
+    macro: 'a_\mathrm{T}'
+    meaning: the half-width of a triangular distribution
+    volume: F2
+  - latex: '\nu'
+    macro: '\nu'
+    meaning: the degrees of freedom of an uncertainty
+    volume: F2
+  - latex: 'f_\mathrm{s}'
+    macro: 'f_\mathrm{s}'
+    meaning: a sampling rate
     volume: F2
