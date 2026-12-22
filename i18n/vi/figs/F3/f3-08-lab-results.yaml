@@ -1,0 +1,12 @@
+# The labels of figs/F3/f3-08-lab-results.py in Vietnamese.
+'net': 'tổng'
+'flux out ($\mu$Wb)': 'từ thông ra ngoài ($\mu$Wb)'
+'noise': 'nhiễu'
+'place of the sensor': 'vị trí của cảm biến'
+'grid': 'lưới'
+'total': 'toàn phần'
+'uncertainty of the net flux ($\mu$Wb)': 'độ bất định của từ thông tổng ($\mu$Wb)'
+'(a)~the flux out of each face': '(a)~từ thông ra khỏi mỗi mặt'
+'(b)~the parts of the uncertainty': '(b)~các phần của độ bất định'
+? 'Simulated readings, two graphs. (a) The flux out of each face of the box, in microwebers from minus 1.5 to 1, at seven places along the bottom: the faces plus x, minus x, plus y, minus y, plus z and minus z, and the net. For each face a dot gives the flux on the full grid of 25 points, with a short error bar of its total uncertainty, at most 0.039, and an open circle just to its right the flux on the coarse grid of 9 points: plus x about 0.93, minus x minus 0.28, plus y and minus y near zero, plus z 0.59 and minus z minus 1.27. The net, in the accent colour, is minus 0.013 with an error bar of 0.061 that crosses the thin line of zero; its label reads minus 0.013(61) microwebers. (b) Four horizontal bars, the parts of the uncertainty of the net flux in microwebers: the noise 0.004, the place of the sensor 0.056, the grid 0.023, and the total 0.061 in the accent colour.'
+: 'Số đọc mô phỏng, hai đồ thị. (a) Từ thông ra khỏi mỗi mặt của hộp, tính bằng micrôvêbe từ âm 1,5 đến 1, tại bảy vị trí dọc theo trục dưới: các mặt cộng x, trừ x, cộng y, trừ y, cộng z và trừ z, và tổng. Với mỗi mặt, một chấm cho từ thông trên lưới đầy đủ 25 điểm, với một thanh sai số ngắn bằng độ bất định toàn phần của nó, lớn nhất 0,039, và một vòng tròn rỗng ngay bên phải cho từ thông trên lưới thưa 9 điểm: cộng x khoảng 0,93, trừ x âm 0,28, cộng y và trừ y gần bằng không, cộng z 0,59 và trừ z âm 1,27. Từ thông tổng, màu nhấn, bằng âm 0,013 với thanh sai số 0,061 cắt đường số không mảnh; nhãn của nó ghi âm 0,013(61) micrôvêbe. (b) Bốn thanh nằm ngang, các phần của độ bất định của từ thông tổng tính bằng micrôvêbe: nhiễu 0,004, vị trí của cảm biến 0,056, lưới 0,023, và toàn phần 0,061 màu nhấn.'

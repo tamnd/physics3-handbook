@@ -113,3 +113,19 @@ Write a program that finds the flux of a field out of the cube $-1 \le x, y, z \
 ::: figure fig:ith-exr-go-cube {fig=f3-08-exr-go-cube width=0.8}
 The errors of two sums on the cube against the number $n$ of parts along an edge, from 2 to 64, on logarithmic axes. The sum of the divergence of $(x^3, y^3, z^3)$ misses 24 by $24/n^2$, from 6 to $5.9 \times 10^{-3}$ (dots). The flux of a point charge through the faces misses $4\pi$ by 0.564 at $n = 2$ and $7.6 \times 10^{-4}$ at $n = 64$ (accent squares). Both follow the dashed slope of $1/n^2$.
 :::
+
+## The magnet box lab
+
+::: exercise exr:ith-lab-earth {level=1 kind=estimation}
+The field of the Earth in @lab:ith-magnet-box has the size \qty{50}{\mu T} and points down at 60° below the horizontal, and each face of the box has the area \qty{0.01}{m^2}. (a) Keep the box still and carry the phone round it, with its back on each face in turn. Show that the field of the Earth adds a flux to each face but nothing to the net flux. (b) In the lab the box turns and the phone lies flat on top. What flux does the field of the Earth add to each face, and to the net flux, if you do not take the background away? Compare with the uncertainty \qty{0.061}{\mu Wb} of the lab. (c) A phone reads \qty{5}{\mu T} too much along its $z$ axis, from a piece of steel inside it. What does this do to the net flux in the way of (a), and in the way of the lab? Which step of the lab takes it away?
+:::
+
+::: exercise exr:ith-lab-touch {level=2 kind=derivation}
+You tape the magnet of @lab:ith-magnet-box flat on the inside of the bottom face, with its axis along the outward normal. Model it as a point dipole of the moment $m = \qty{0.25}{A.m^2}$ at the depth $d = \qty{6}{mm}$ under the outside of the face, a rough model this close. Use $\mu_0 = \const{mu_0}$. Take the face as a plane, with its normal $\hat{\mathbf{z}}$ pointing out of the box. At the distance $s$ from the point straight over the magnet, the normal component of the field on the plane is
+$$ B_z = \frac{\mu_0 m}{4\pi}\,\frac{2d^2 - s^2}{(s^2 + d^2)^{5/2}} . $$
+(a) Show that the flux out through the disc of radius $s$ about that point is $\Phi(s) = \mu_0 m s^2/\bigl(2(s^2 + d^2)^{3/2}\bigr)$. (b) Find the radius at which $\Phi(s)$ is largest, and its value. Find the field at the centre of the disc, and compare it with the range of a phone, a few thousand microtesla. (c) What does $\Phi(s)$ do for large $s$? Why is the net flux out of the box still zero, though the magnet touches a face? (d) A fine grid gives the flux \qty{9.57}{\mu Wb} through the cell of \qty{2}{cm} over the magnet. What does the midpoint rule give for this cell, and what does this say about the lab?
+:::
+
+::: exercise exr:ith-lab-grid {level=3 kind=computation}
+Take the model of @lab:ith-magnet-box without noise and without errors of place. A dipole of \qty{0.25}{A.m^2}, tilted by 30° from $+z$ toward $+x$, sits at $(1.5, 0.5, -1.0)$ cm from the centre of the box. Take the square of side \qty{10}{cm} that lies \qty{4}{mm} outside the face $-z$; a fine grid gives its flux as \qty{-1.26275}{\mu Wb}. (a) Write a program that finds the flux by the midpoint rule on $n$ by $n$ cells, for $n = 5$, 10 and 20, and the error of each. By what factor does the error fall each time $n$ doubles? (b) Each grid point has an error of place of \qty{2}{mm} in each direction. Show that the part of the uncertainty that comes from it falls as $1/n$, and find it for $n = 10$ and 20 from \qty{0.038}{\mu Wb} at $n = 5$. (c) You have time for 600 readings. Compare a grid of 10 by 10 points on each face with the grid of 5 by 5 points read four times, with the phone put down again each time. Use the parts of the net flux in the table of the lab. Which choice halves the uncertainty of the net flux?
+:::
