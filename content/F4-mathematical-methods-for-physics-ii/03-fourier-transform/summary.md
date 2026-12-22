@@ -10,6 +10,11 @@ title: Summary
 - Parseval's identity: $\int|f|^2\,\mathrm{d}t = (1/2\pi)\int|\tilde{f}|^2\,\mathrm{d}\omega$, and $|\tilde{f}|^2/2\pi$ is the energy spectrum. A Lorentzian line holds half its energy within one half width of its centre and $0.795$ within three.
 - The rms widths obey $\Delta t\,\Delta\omega \ge 1/2$, from the derivative rule, Parseval's identity and the Cauchy-Schwarz inequality, and only the Gaussian reaches the bound. The cos² pulse has the time-bandwidth product $0.513$, the triangle $0.548$ and the two-sided exponential $0.707$.
 - For a Gaussian pulse the widths at half maximum of the intensity give $\Delta t_{1/2}\,\Delta\nu_{1/2} = 2\ln 2/\pi = 0.441$. A pulse of \qty{10}{fs} at \qty{800}{nm} needs a band of \qty{44.1}{THz}, \qty{94}{nm} wide, and holds less than four periods of its carrier.
+- In the far field an aperture $a(x)$ sends the amplitude $\tilde{a}(k\sin\theta)$ in the direction $\theta$, when $L \gg d^2/\lambda$. A slit of width $d$ has dark places $\lambda L/d$ apart on the wall. A hair gives the same dark places, with the narrow spot of the beam added in the middle (Babinet). Spots \qty{20.5}{mm} apart at \qty{2.50}{m} in light of \qty{650}{nm} mean a hair of \qty{79.3}{\mu m}.
+- Two slits give the pattern of one slit times the fringes $\cos^2(\pi s\sin\theta/\lambda)$, and the order $s/d$ is missing when $s/d$ is a whole number. A Gaussian beam of radius $w$ spreads at $\lambda/(\pi w)$, \qty{4.1e-4}{rad} for a pointer with $w = \qty{0.5}{mm}$.
+- Samples at the steps $T_\mathrm{s}$ know the spectrum only through its copies $2\pi/T_\mathrm{s}$ apart. A signal with no frequency at or above half the sampling rate is fixed by its samples, through a sum of sincs. A Gaussian pulse with $\sigma = \qty{1.0}{ms}$ needs a rate above \qty{1.673}{kHz} for copies below $10^{-6}$ of its peak.
+- The discrete transform times the step samples the transform at frequencies $1/(NT_\mathrm{s})$ apart. This needs a signal that fits in the record and small copies. A sample at a jump counts half. The fast transform needs about $N\log_2 N$ products in place of $N^2$.
+- The lab finds the width of a hair from the slope of the dark spots against their order. It gives \qty{71.8}{\mu m}, with the standard uncertainty \qty{1.1}{\mu m}. The spacing grows in proportion to $L$ within $0.5\,\%$, and the wavelength on the label sets most of the uncertainty.
 
 ## Symbols
 
@@ -29,3 +34,11 @@ title: Summary
 | $\Delta t$ | the rms duration of a pulse | @sec:ftr-widths |
 | $\Delta\omega$ | the rms bandwidth of a pulse | @sec:ftr-widths |
 | $\Delta\nu_{1/2}$ | the full width at half maximum of a spectrum | @sec:ftr-widths |
+| $a(x)$ | the amplitude that a screen lets through at the height $x$ | @sec:ftr-diffraction |
+| $L$ | the distance from the screen to the wall | @sec:ftr-diffraction |
+| $d$ | the width of a slit or a hair | @sec:ftr-diffraction |
+| $s$ | the distance between the centres of two slits | @sec:ftr-diffraction |
+| $w$ | the radius of a Gaussian beam | @sec:ftr-diffraction |
+| $T_\mathrm{s}$ | the step between samples | @sec:ftr-sampling |
+| $\omega_\mathrm{s}$ | the angular sampling rate $2\pi/T_\mathrm{s}$ | @sec:ftr-sampling |
+| $F_k$ | the discrete transform of $N$ samples | @sec:ftr-sampling |

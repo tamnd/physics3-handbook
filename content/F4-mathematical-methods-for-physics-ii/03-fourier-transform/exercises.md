@@ -83,3 +83,61 @@ A particle on a line is in the state $\psi(x) = e^{-x^2/4s^2}e^{ik_0 x}$. (a) Sh
 ::: figure fig:ftr-exr-wave-packet {fig=f4-03-exr-wave-packet width=1}
 The packet of @exr:ftr-wave-packet, drawn with $k_0 s = 8$. (a) The real part of $\psi$ (ink) and its envelope $\pm e^{-x^2/4s^2}$ (dashed), against $x/s$. (b) $|\tilde{\psi}|^2$, divided by its peak, against $(k - k_0)s$ (accent), with the rms width $\Delta k\,s = 1/2$ marked on each side of the centre (dots, at $e^{-1/2} = 0.607$).
 :::
+
+## Diffraction
+
+::: exercise exr:ftr-slit-width {level=1 kind=computation}
+A green pointer of \qty{532}{nm} shines through a slit onto a wall \qty{2.0}{m} away. The first dark spots on the two sides of the centre are \qty{26.0}{mm} apart. (a) Find the width of the slit. (b) Check that the wall is in the far field. (c) How far apart are the dark spots with a red pointer of \qty{650}{nm}?
+:::
+
+::: exercise exr:ftr-far-field {level=1 kind=estimation}
+Light of \qty{650}{nm} passes a slit. (a) Find $d^2/\lambda$ for a slit of \qty{0.5}{mm} and for one of \qty{2}{mm}. (b) A classroom is \qty{8}{m} long. For which slit does the far end of the room show the pattern of @eq:ftr-slit? (c) What can you put behind the other slit to see its far field anyway?
+:::
+
+::: exercise exr:ftr-grating {level=2 kind=derivation}
+A grating has $N$ slits of width $d$, with their centres $s$ apart. (a) Write the aperture as one slit convolved with $N$ points, and use the shift rule and a geometric sum to show that
+$$ I(\theta) \propto \operatorname{sinc}^2\frac{qd}{2}\,\frac{\sin^2(Nqs/2)}{\sin^2(qs/2)} , \qquad q = k\sin\theta . $$
+(b) Show that the bright peaks lie at $\sin\theta = m\lambda/s$, with the height $N^2$ times that of one slit. (c) Show that the first zero beside a peak lies $\lambda/(Ns)$ away in $\sin\theta$, and that $N - 2$ weak peaks lie between two bright ones. @fig:ftr-exr-grating shows the pattern for $N = 5$.
+:::
+
+::: figure fig:ftr-exr-grating {fig=f4-03-exr-grating width=1}
+The grating of @exr:ftr-grating with $N = 5$ slits of width $d = \qty{0.10}{mm}$, $s = \qty{0.50}{mm}$ apart, for $\lambda = \qty{650}{nm}$ and $L = \qty{2.5}{m}$. The light on the wall (accent), divided by $N^2$ times the peak of one slit, under the pattern of one slit (dashed), against $y$ from \qty{-20}{mm} to \qty{20}{mm}. The bright peaks lie \qty{3.25}{mm} apart, with three weak peaks between each two.
+:::
+
+::: exercise exr:ftr-two-slit-orders {level=1 kind=computation}
+Two slits of width \qty{0.10}{mm}, with their centres \qty{0.30}{mm} apart, are lit by \qty{532}{nm} and seen on a wall \qty{1.5}{m} away. (a) Find the spacing of the fringes and the place of the first zero of the envelope. (b) Which orders are missing? (c) How many bright fringes lie inside the central lobe of the envelope?
+:::
+
+::: exercise exr:ftr-beam-moon {level=2 kind=estimation}
+Use @eq:ftr-beam-spread. (a) A red pointer with $w = \qty{0.5}{mm}$ points at the Moon, \qty{3.844e8}{m} away. Estimate the radius of its spot there. (b) An observatory sends green light of \qty{532}{nm} through a telescope, as a beam with $w = \qty{0.5}{m}$. Estimate the radius of its spot. (c) The air bends the beam at random by about one second of arc. How large is the spot then, and what sets its size?
+:::
+
+::: exercise exr:ftr-lab-green {level=2 kind=data}
+The lab of @sec:ftr-hair-lab found $d = \qty{71.8}{\mu m}$ with a red pointer of \qty{650}{nm}, from the slope \qty{22.626}{mm} at \qty{2.500}{m}. (a) The twelve dark spots, six on each side, should fit on a sheet \qty{297}{mm} long. Find the largest $L$ that allows this. (b) Predict the slope at \qty{2.500}{m} with a green pointer of \qty{532}{nm}. (c) A student measures the slope \qty{18.40}{mm} with the green pointer, whose wavelength is known well. Find the width of the hair from it, and then the wavelength of the red pointer.
+:::
+
+## Samples
+
+::: exercise exr:ftr-alias-tone {level=1 kind=computation}
+A tone of \qty{30}{kHz}, too high to hear, reaches a recorder that samples at \qty{44.1}{kHz} with no filter in front. (a) Its transform has two lines, at $\pm\qty{30}{kHz}$. Use @eq:ftr-copies to find where their copies fall between $-\qty{22.05}{kHz}$ and \qty{22.05}{kHz}. (b) What does a listener hear when the samples are played back? (c) What is the lowest rate that records the tone at its true frequency? @fig:ftr-exr-alias-tone shows the lines and their copies.
+:::
+
+::: figure fig:ftr-exr-alias-tone {fig=f4-03-exr-alias-tone width=1}
+The tone of @exr:ftr-alias-tone. The two lines of the tone at $\pm\qty{30}{kHz}$ (accent) and their copies moved by multiples of \qty{44.1}{kHz} (ink), against $\nu$ from \qty{-80}{kHz} to \qty{80}{kHz}. The shaded band from \qty{-22.05}{kHz} to \qty{22.05}{kHz} is what the samples can show.
+:::
+
+::: exercise exr:ftr-dft-decay {level=2 kind=computation}
+The decay $f(t) = e^{-\gamma t}$ for $t \ge 0$, zero before, is sampled with $\gamma T_\mathrm{s} = 0.1$, from $n = 0$ over a record long enough for the decay to end. (a) Show that $T_\mathrm{s}F_0 = T_\mathrm{s}/(1 - e^{-\gamma T_\mathrm{s}})$, and compare $\gamma T_\mathrm{s}F_0$ with $\gamma\tilde{f}(0) = 1$. (b) Count the sample at $t = 0$ with the weight $1/2$, and compare again. (c) Use @eq:ftr-copies to explain what is left. @fig:ftr-exr-dft-decay shows the samples and $T_\mathrm{s}F_k$.
+:::
+
+::: figure fig:ftr-exr-dft-decay {fig=f4-03-exr-dft-decay width=1}
+The decay of @exr:ftr-dft-decay with $\gamma T_\mathrm{s} = 0.1$. (a) $e^{-\gamma t}$ (dashed) and its samples (dots), against $\gamma t$ from $-1$ to $5$; the sample at $t = 0$ (open circle) sits on the jump. (b) The real part of $\gamma T_\mathrm{s}F_k$ with all samples (dots) and with the first one halved (open circles), on the real part $1/(1 + \omega^2/\gamma^2)$ of $\gamma\tilde{f}$ (accent), against $\omega/\gamma$ from $0$ to $10$.
+:::
+
+::: exercise exr:ftr-fft-cost {level=1 kind=estimation}
+A computer does $10^9$ products a second. (a) How long does the sum for $F_k$ take for $N = 2^{20}$ samples, at $N^2$ products? (b) How long does the fast transform take, at $N\log_2 N$ products? (c) By what factor is it faster?
+:::
+
+::: exercise exr:ftr-sinc-energy {level=3 kind=derivation}
+Let $f$ have no frequency at or above $\omega_\mathrm{s}/2$, and let $s_n(t) = \operatorname{sinc}\bigl(\pi(t - nT_\mathrm{s})/T_\mathrm{s}\bigr)$ be the sincs of @eq:ftr-reconstruction. (a) Find the transform of $s_n$. (b) Show that $\int s_n s_m\,\mathrm{d}t = T_\mathrm{s}$ for $n = m$ and $0$ otherwise. (c) Conclude that $\int|f|^2\,\mathrm{d}t = T_\mathrm{s}\sum_n|f(nT_\mathrm{s})|^2$: the energy of the signal is the sum of its samples squared, times the step.
+:::
