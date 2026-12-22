@@ -53,7 +53,7 @@ The figure sorts the stars by size at a glance. The main sequence crosses the li
 
 By @eq:hrd-radius,
 $$ \frac{R}{R_\odot} = \sqrt{1.05 \times 10^5} \left( \frac{\qty{5772}{K}}{\qty{3650}{K}} \right)^2 = 324.0 \times 2.501 = 810 . $$
-With $R_\odot = \const{R_sun}$ and $\qty{1}{au} = \const{au}$, one solar radius is $0.004651$ au, so $R = 810 \times 0.004651 = \qty{3.77}{au}$. Placed at the centre of the solar system, Betelgeuse would swallow the orbits of Mercury, Venus, the Earth and Mars.
+With $R_\odot = \const{R_sun}$ and $\qty{1}{au} = \const{au}$, one solar radius is $\qty{0.004651}{au}$, so $R = 810 \times \qty{0.004651}{au} = \qty{3.77}{au}$. Placed at the centre of the solar system, Betelgeuse would swallow the orbits of Mercury, Venus, the Earth and Mars.
 
 The model of Joyce and others, which fits the pulsation and the measured angular size, gives $764^{+116}_{-62}\,R_\odot$ [@joyce2020]. Our value lies inside that range, and its own error comes mostly from the distance. The range of 153 to $\qty{195}{pc}$ changes $L$ as $d^2$, so $R$ as $d$: from 740 to $940\,R_\odot$.
 :::

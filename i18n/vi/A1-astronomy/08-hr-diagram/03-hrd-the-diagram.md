@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ Hertzsprung-Russell
 source: content/A1-astronomy/08-hr-diagram/03-hrd-the-diagram.md
-source_hash: "4a9e651b"
+source_hash: "2d7750d8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Hình này xếp các sao theo kích thước chỉ bằng một cái nhìn. Dã
 
 Theo @eq:hrd-radius,
 $$ \frac{R}{R_\odot} = \sqrt{1.05 \times 10^5} \left( \frac{\qty{5772}{K}}{\qty{3650}{K}} \right)^2 = 324.0 \times 2.501 = 810 . $$
-Với $R_\odot = \const{R_sun}$ và $\qty{1}{au} = \const{au}$, một bán kính Mặt Trời bằng $0{,}004651$ au, nên $R = 810 \times 0{,}004651 = \qty{3.77}{au}$. Đặt ở tâm Hệ Mặt Trời, Betelgeuse sẽ nuốt trọn quỹ đạo của Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa.
+Với $R_\odot = \const{R_sun}$ và $\qty{1}{au} = \const{au}$, một bán kính Mặt Trời bằng $\qty{0.004651}{au}$, nên $R = 810 \times \qty{0.004651}{au} = \qty{3.77}{au}$. Đặt ở tâm Hệ Mặt Trời, Betelgeuse sẽ nuốt trọn quỹ đạo của Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa.
 
 Mô hình của Joyce và cộng sự, khớp với dao động và kích thước góc đo được, cho $764^{+116}_{-62}\,R_\odot$ [@joyce2020]. Giá trị của ta nằm trong khoảng ấy, và sai số của chính nó chủ yếu đến từ khoảng cách. Khoảng từ 153 đến $\qty{195}{pc}$ làm $L$ thay đổi theo $d^2$, nên $R$ thay đổi theo $d$: từ 740 đến $940\,R_\odot$.
 :::
