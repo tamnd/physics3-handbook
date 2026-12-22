@@ -16,6 +16,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 - The programs in data/ that read public sources send a generic User-Agent, and scripts/ci.sh checks it. Words inside the formulas of M1, M2, B1 and F4 in Vietnamese ("for", "and", "that is") are now Vietnamese.
 - A1 chapters 3 and 4, "Planets and Kepler's laws" and "Light and telescopes", are read again for their prose by docs/writing.md, section 1.1 (en, vi): each section opens with a question or a reason, the sentences are joined, repeats are cut and the Vietnamese is written from the meaning of each paragraph. The Vietnamese of chapters 4 and 5 writes "photon" and "nhìn thấy" for "phôtôn" and "khả kiến", and chapters 1, 5 and 6 write "Hy Lạp" for "Hi Lạp". No number, equation, label or source changed.
+- A1 chapter 6, "Distances to the stars", is read again for its prose by docs/writing.md, section 1.1 (en, vi): each section opens with a reason or with something the reader can see, the sentences are joined, repeats are cut and the Vietnamese is written from the meaning of each paragraph. Chapter 5, "Spectra", is read a second time in the same way, with fewer questions: about 12 in the chapter and at most one in each part. Chapter 2 writes "Hy Lạp" for "Hi Lạp" in Vietnamese. No number, equation, label or source changed.
 
 ## [0.1.16] - 2026-12-23
 
