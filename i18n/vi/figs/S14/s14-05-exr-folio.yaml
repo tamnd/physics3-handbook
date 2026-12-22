@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-05-exr-folio.py in Vietnamese.
+'$\sqrt{h}\;(\mathrm{\sqrt{\text{punti}}})$': '$\sqrt{h}\;(\mathrm{\sqrt{\text{punti}}})$'
+'$d\;(\mathrm{\text{punti}})$': '$d\;(\mathrm{\text{punti}})$'
+'A graph of the landing distance d in punti, from 0 to 1600, against the square root of h, from 0 to 35, with a grid. Five points at the square root of h = 17.3, 24.5, 28.3, 28.8 and 31.6 and d = 800, 1172, 1328, 1340 and 1500. The two points near 28 nearly touch. No line is drawn.': 'Đồ thị của khoảng cách chạm sàn d tính bằng punti, từ 0 đến 1600, theo căn bậc hai của h, từ 0 đến 35, có lưới. Năm điểm ở căn bậc hai của h = 17,3, 24,5, 28,3, 28,8 và 31,6 và d = 800, 1172, 1328, 1340 và 1500. Hai điểm gần 28 gần như chạm nhau. Không có đường nào được vẽ.'

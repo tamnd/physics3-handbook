@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-02-exr-power-limit.py in Vietnamese.
+'$P_\mathrm{peak}/m\;(\mathrm{W/kg})$': '$P_\mathrm{peak}/m\;(\mathrm{W/kg})$'
+? 'A graph of the peak power per kilogram of body, in watts per kilogram, from 0 to 100, against the height h in metres, from 0 to 0.7. Two curves rise from 0: the upper one for d equal to 0.30 metres and the lower one for d equal to 0.45 metres. A dashed level line at 60 watts per kilogram meets the upper curve at a dot near h equal to 0.38 metres and the lower curve at a dot near h equal to 0.46 metres.'
+: 'Một đồ thị của công suất đỉnh trên mỗi kilôgam cơ thể, tính bằng oát trên kilôgam, từ 0 tới 100, theo độ cao h tính bằng mét, từ 0 tới 0,7. Hai đường cong đi lên từ 0: đường trên cho d bằng 0,30 mét và đường dưới cho d bằng 0,45 mét. Một đường nằm ngang nét đứt ở 60 oát trên kilôgam gặp đường trên ở một chấm gần h bằng 0,38 mét và gặp đường dưới ở một chấm gần h bằng 0,46 mét.'

@@ -1,0 +1,7 @@
+title: Similarity and models
+budget: 26
+concepts: [physical-similarity, reynolds-number, froude-number]
+figures: [f1-06-opening, f1-06-similarity, f1-06-wakes, f1-06-re-ladder, f1-06-hull-wave, f1-06-walk-pendulum, f1-06-walk-run, f1-06-model-speeds, f1-06-ship-drag, f1-06-rowing, f1-06-lab-setup, f1-06-lab-loglog, f1-06-exr-spillway, f1-06-exr-cases]
+sims: []
+data: [rowing-times]
+sources: [williamson1996, vandyke1982, purcell1977, kram1997, dewitt2014, carr2009, alexander2003, froude1874, ittc2021, mcmahon1971, worldrowing2026, boyle2021, reynolds1883, barenblatt2003]

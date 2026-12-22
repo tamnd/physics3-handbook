@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-02-push-distance.py in Vietnamese.
+'model': 'mô hình'
+? 'A graph of the height of the jump in metres, from 0 to 1, against the mean force of the push divided by the weight, from 1 to 3. Three straight lines start at zero height at a force of 1 and rise; the steepest is labelled 0.50 metres, the middle one 0.40 metres and the lowest 0.30 metres. Two points lie on the middle line: one at 2.0 and 0.40 metres, labelled model, and one at 2.25 and 0.50 metres, labelled M1.'
+: 'Một đồ thị của độ cao của lần nhảy tính bằng mét, từ 0 tới 1, theo lực trung bình của pha đẩy chia cho trọng lượng, từ 1 tới 3. Ba đường thẳng bắt đầu ở độ cao không tại lực bằng 1 rồi đi lên; đường dốc nhất được ghi 0,50 mét, đường ở giữa 0,40 mét và đường thấp nhất 0,30 mét. Hai điểm nằm trên đường ở giữa: một điểm ở 2,0 và 0,40 mét, ghi mô hình, và một điểm ở 2,25 và 0,50 mét, ghi M1.'

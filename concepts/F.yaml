@@ -60,7 +60,7 @@
     vi: đại lượng cơ bản
   forms:
     en: [base quantities]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/01-dim-si
   prerequisites: []
 - id: dimension
   term:
@@ -68,13 +68,13 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/02-dim-dimensions
   prerequisites: []
 - id: dimensional-homogeneity
   term:
     en: dimensional homogeneity
     vi: tính đồng nhất thứ nguyên
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/03-dim-homogeneity
   prerequisites: [dimension]
 - id: dimensionless-quantity
   term:
@@ -82,19 +82,21 @@
     vi: đại lượng không thứ nguyên
   forms:
     en: [dimensionless quantities]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/04-dim-dimensionless
   prerequisites: [dimension]
 - id: dimensional-analysis
   term:
     en: dimensional analysis
     vi: phân tích thứ nguyên
-  home: F1/04-dimensional-analysis
+  home: F1/04-dimensional-analysis/02-dan-rayleigh
   prerequisites: [dimension]
 - id: rayleigh-method
   term:
     en: Rayleigh method
     vi: phương pháp Rayleigh
-  home: F1/04-dimensional-analysis
+  forms:
+    en: [Rayleigh's method]
+  home: F1/04-dimensional-analysis/02-dan-rayleigh
   prerequisites: [dimensional-analysis]
 - id: dimensionless-constant
   term:
@@ -102,45 +104,45 @@
     vi: hằng số không thứ nguyên
   forms:
     en: [dimensionless constants]
-  home: F1/04-dimensional-analysis
-  prerequisites: [dimensional-analysis]
+  home: F1/04-dimensional-analysis/01-dan-pendulum
+  prerequisites: [dimension]
 - id: dimensionless-group
   term:
     en: dimensionless group
     vi: nhóm không thứ nguyên
   forms:
     en: [dimensionless groups]
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/01-bpi-groups
   prerequisites: [dimensionless-quantity]
 - id: dimension-matrix
   term:
     en: dimension matrix
     vi: ma trận thứ nguyên
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/02-bpi-matrix
   prerequisites: [dimension]
 - id: buckingham-pi-theorem
   term:
     en: Buckingham pi theorem
     vi: định lí pi Buckingham
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/03-bpi-theorem
   prerequisites: [dimensionless-group, dimension-matrix]
 - id: physical-similarity
   term:
     en: physical similarity
     vi: đồng dạng vật lí
-  home: F1/06-similarity
+  home: F1/06-similarity/01-smy-similarity
   prerequisites: [dimensionless-group]
 - id: reynolds-number
   term:
     en: Reynolds number
     vi: số Reynolds
-  home: F1/06-similarity
+  home: F1/06-similarity/02-smy-reynolds
   prerequisites: [dimensionless-group]
 - id: froude-number
   term:
     en: Froude number
     vi: số Froude
-  home: F1/06-similarity
+  home: F1/06-similarity/03-smy-froude
   prerequisites: [dimensionless-group]
 - id: square-cube-law
   term:
@@ -847,68 +849,294 @@
     en: mode shape
   forms:
     en: [mode shapes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/02-eig-two-masses
   prerequisites: []
 - id: zero-mode
   term:
     en: zero mode
   forms:
     en: [zero modes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: [mode-shape]
 - id: principal-axes-of-inertia
   term:
     en: principal axes of inertia
   forms:
     en: [principal axis of inertia]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: []
 - id: newtons-law-of-cooling
   term:
     en: "Newton's law of cooling"
-  home: F3/12-first-order
+    vi: định luật làm nguội Newton
+  home: F3/12-first-order/01-fod-rates
   prerequisites: []
 - id: exponential-relaxation
   term:
     en: exponential relaxation
-  home: F3/12-first-order
+    vi: hồi phục hàm mũ
+  home: F3/12-first-order/02-fod-separable
   prerequisites: [newtons-law-of-cooling]
 - id: transient-response
   term:
     en: transient response
-  home: F3/13-second-order
+    vi: đáp ứng chuyển tiếp
+  home: F3/13-second-order/03-sod-driven
   prerequisites: []
 - id: steady-state-response
   term:
     en: steady-state response
-  home: F3/13-second-order
+    vi: đáp ứng ổn định
+  home: F3/13-second-order/03-sod-driven
   prerequisites: [complex-representation]
 - id: resonance-curve
   term:
     en: resonance curve
+    vi: đường cong cộng hưởng
   forms:
     en: [resonance curves]
-  home: F3/13-second-order
+  home: F3/13-second-order/04-sod-resonance
   prerequisites: [steady-state-response]
 - id: harmonic-amplitude
   term:
     en: harmonic amplitude
+    vi: biên độ hoạ âm
   forms:
     en: [harmonic amplitudes]
-  home: F3/14-fourier-series
+  home: F3/14-fourier-series/01-fsr-periodic
   prerequisites: []
 - id: square-wave-series
   term:
     en: square-wave series
-  home: F3/14-fourier-series
+    vi: chuỗi sóng vuông
+  home: F3/14-fourier-series/02-fsr-coefficients
   prerequisites: [harmonic-amplitude]
 - id: gibbs-overshoot
   term:
     en: Gibbs overshoot
-  home: F3/14-fourier-series
+    vi: độ vọt lố Gibbs
+  home: F3/14-fourier-series/04-fsr-gibbs
   prerequisites: [square-wave-series]
 - id: harmonic-power
   term:
     en: harmonic power
-  home: F3/14-fourier-series
+    vi: công suất hoạ âm
+  home: F3/14-fourier-series/05-fsr-power
   prerequisites: [harmonic-amplitude]
+# F4 Mathematical Methods for Physics II
+# The mathematical concepts of F4 (analytic function, residue, Fourier transform, distribution, Laplace transform,
+# Sturm-Liouville problem, Legendre polynomial, Bessel function, tensor, functional) have their homes in Math 3.0 and are
+# not registered here. These are the physics ideas of the methods. Each home is a chapter folder until the chapter is
+# written (docs/plan/volumes/F4.md).
+- id: complex-potential
+  term:
+    en: complex potential
+    vi: thế phức
+  forms:
+    en: [complex potentials]
+  home: F4/01-analytic/03-anf-potentials
+  prerequisites: [force-from-potential]
+- id: stream-function
+  term:
+    en: stream function
+    vi: hàm dòng
+  forms:
+    en: [stream functions]
+  home: F4/01-analytic/03-anf-potentials
+  prerequisites: [complex-potential]
+- id: field-at-an-edge
+  term:
+    en: field at an edge
+    vi: điện trường ở mép
+  home: F4/01-analytic/01-anf-maps
+  prerequisites: [force-from-potential]
+- id: response-function
+  term:
+    en: response function
+    vi: hàm đáp ứng
+  forms:
+    en: [response functions]
+  home: F4/02-contour
+  prerequisites: [complex-representation, steady-state-response]
+- id: causal-response
+  term:
+    en: causal response
+    vi: đáp ứng nhân quả
+  home: F4/02-contour
+  prerequisites: [response-function]
+- id: kramers-kronig-relation
+  term:
+    en: Kramers-Kronig relation
+    vi: hệ thức Kramers-Kronig
+  forms:
+    en: [Kramers-Kronig relations]
+  home: F4/02-contour
+  prerequisites: [causal-response]
+- id: pulse-spectrum
+  term:
+    en: pulse spectrum
+  forms:
+    en: [pulse spectra]
+  home: F4/03-fourier-transform
+  prerequisites: [harmonic-amplitude]
+- id: time-bandwidth-product
+  term:
+    en: time-bandwidth product
+  home: F4/03-fourier-transform
+  prerequisites: [pulse-spectrum]
+- id: diffraction-as-a-transform
+  term:
+    en: diffraction as a transform
+  home: F4/03-fourier-transform
+  prerequisites: [pulse-spectrum]
+- id: impulse-response
+  term:
+    en: impulse response
+  forms:
+    en: [impulse responses]
+  home: F4/04-delta
+  prerequisites: [transient-response]
+- id: point-source-density
+  term:
+    en: point-source density
+  home: F4/04-delta
+  prerequisites: [source-density]
+- id: response-by-convolution
+  term:
+    en: response by convolution
+  home: F4/04-delta
+  prerequisites: [impulse-response]
+- id: transfer-function
+  term:
+    en: transfer function
+  forms:
+    en: [transfer functions]
+  home: F4/05-laplace
+  prerequisites: [impulse-response]
+- id: pole-of-a-response
+  term:
+    en: pole of a response
+  forms:
+    en: [poles of a response]
+  home: F4/05-laplace
+  prerequisites: [transfer-function]
+- id: step-response
+  term:
+    en: step response
+  forms:
+    en: [step responses]
+  home: F4/05-laplace
+  prerequisites: [transfer-function]
+- id: square-root-spreading
+  term:
+    en: square-root spreading
+  home: F4/06-pde
+  prerequisites: []
+- id: thermal-skin-depth
+  term:
+    en: thermal skin depth
+  home: F4/06-pde
+  prerequisites: [square-root-spreading]
+- id: boundary-condition-kinds
+  term:
+    en: kinds of boundary condition
+  home: F4/06-pde
+  prerequisites: []
+- id: mode-decay-rate
+  term:
+    en: decay rate of a mode
+  forms:
+    en: [decay rates of the modes]
+  home: F4/07-separation
+  prerequisites: [mode-shape]
+- id: steady-plus-transient
+  term:
+    en: steady state plus transient
+  home: F4/07-separation
+  prerequisites: [mode-decay-rate]
+- id: weighted-orthogonality
+  term:
+    en: weighted orthogonality
+  home: F4/08-sturm-liouville
+  prerequisites: [mode-shape]
+- id: rayleigh-quotient-estimate
+  term:
+    en: Rayleigh quotient estimate
+  home: F4/08-sturm-liouville
+  prerequisites: [weighted-orthogonality]
+- id: multipole-expansion-method
+  term:
+    en: multipole expansion
+  forms:
+    en: [multipole expansions]
+  home: F4/09-legendre
+  prerequisites: []
+- id: geomagnetic-gauss-coefficients
+  term:
+    en: geomagnetic Gauss coefficients
+  home: F4/09-legendre
+  prerequisites: [multipole-expansion-method]
+- id: zonal-coefficient-j2
+  term:
+    en: zonal coefficient J2
+  home: F4/09-legendre
+  prerequisites: [multipole-expansion-method]
+- id: membrane-mode
+  term:
+    en: membrane mode
+  forms:
+    en: [membrane modes]
+  home: F4/10-bessel
+  prerequisites: [mode-shape]
+- id: airy-resolution-limit
+  term:
+    en: Airy resolution limit
+  home: F4/10-bessel
+  prerequisites: [diffraction-as-a-transform]
+- id: point-load-response
+  term:
+    en: response to a point load
+  home: F4/11-green
+  prerequisites: [impulse-response]
+- id: reciprocity-of-response
+  term:
+    en: reciprocity of response
+  home: F4/11-green
+  prerequisites: [point-load-response]
+- id: retarded-response
+  term:
+    en: retarded response
+  home: F4/11-green
+  prerequisites: [point-load-response]
+- id: tensor-transformation-rule
+  term:
+    en: tensor transformation rule
+  home: F4/12-tensors
+  prerequisites: []
+- id: principal-axes-method
+  term:
+    en: principal axes of a tensor
+  home: F4/12-tensors
+  prerequisites: [tensor-transformation-rule, principal-axes-of-inertia]
+- id: traction-on-a-plane
+  term:
+    en: traction on a plane
+  home: F4/12-tensors
+  prerequisites: [tensor-transformation-rule]
+- id: stationary-path
+  term:
+    en: stationary path
+  forms:
+    en: [stationary paths]
+  home: F4/13-variations
+  prerequisites: []
+- id: brachistochrone-curve
+  term:
+    en: brachistochrone
+  home: F4/13-variations
+  prerequisites: [stationary-path]
+- id: fermat-principle
+  term:
+    en: Fermat's principle
+  home: F4/13-variations
+  prerequisites: [stationary-path]

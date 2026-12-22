@@ -1,0 +1,13 @@
+key: murphy2013
+type: article
+authors: [T. W. Murphy]
+title: "Lunar laser ranging: the millimeter challenge"
+journal: Reports on Progress in Physics
+volume: 76
+number: 7
+year: 2013
+pages: "076901"
+doi: 10.1088/0034-4885/76/7/076901
+url: https://arxiv.org/abs/1309.6294
+open: true
+note: A review of lunar laser ranging. Short pulses from a telescope go to the reflectors left on the Moon, a few photons of each pulse come back, and the round-trip time gives the distance to a few millimetres. The text is free on arXiv.

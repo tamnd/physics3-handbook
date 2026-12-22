@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-03-exr-loop.py in Vietnamese.
+'squash': 'nén'
+'spring back': 'giãn ra'
+? 'A graph of the force F in newtons, from 0 to 250, against the squash x in millimetres, from 0 to 8. Two curves start at zero and end together at 250 newtons at 8 millimetres. The upper curve, labelled squash, rises steadily and has a small arrow that points to the right. The lower curve, labelled spring back, stays low and then rises steeply, and has a small arrow that points to the left. The area between the curves is shaded.'
+: 'Một đồ thị của lực F tính bằng niutơn, từ 0 tới 250, theo độ nén x tính bằng milimét, từ 0 tới 8. Hai đường cong bắt đầu ở không và cùng kết thúc ở 250 niutơn ở 8 milimét. Đường cong trên, ghi nén, đi lên đều và có một mũi tên nhỏ hướng sang phải. Đường cong dưới, ghi giãn ra, ở thấp rồi đi lên dốc, và có một mũi tên nhỏ hướng sang trái. Phần diện tích giữa hai đường cong được tô bóng.'

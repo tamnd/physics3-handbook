@@ -1,0 +1,29 @@
+code: T1
+title: Thermal Physics
+description: >-
+  Why does a cup of coffee cool, an engine waste most of its fuel and a fridge need power? This volume builds the laws of heat from measurements that you can make in a kitchen. You start with what a thermometer measures, and you find absolute zero with a sealed jar. You find the speed of the molecules of a gas from its pressure, follow heat and work into the first law, and measure the heat capacity of water and the latent heat of ice. Then you follow heat as it flows through a wall, around a pot and out of the Sun. Engines and the second law follow: the limit of Carnot, entropy as a quantity that you can measure with a thermometer and a scale, and the fridges and heat pumps that move heat uphill. Free energies and the Maxwell relations tie the measured quantities together, and they explain why water boils at a lower temperature on a mountain and why a real gas cools as it expands. At the end you count the states of molecules and see the second law appear from statistics. Each chapter has a lab at home, with a kettle, a probe, a pressure sensor, ice, a rubber band or a bicycle pump.
+slug: thermal-physics
+level: undergraduate
+year: 2
+budget: 390
+# The budget of the plan, docs/plan/volumes/T1.md: chapters of 356 pages and an apparatus of 34 pages. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build: chapter 1 has 40 pages, from 39 in the draft build of 2026-12-22.
+prerequisites: [M1]
+math3: [N2, P1]
+units: SI
+status: draft
+# lean_lib: T1 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-temperature
+  - 02-the-ideal-gas
+  - 03-heat-and-work
+  - 04-heat-capacity-and-latent-heat
+  - 05-heat-transfer
+  - 06-engines
+  - 07-the-second-law
+  - 08-entropy
+  - 09-fridges-and-heat-pumps
+  - 10-free-energies
+  - 11-maxwell-relations
+  - 12-phase-equilibria
+  - 13-real-gases
+  - 14-statistics

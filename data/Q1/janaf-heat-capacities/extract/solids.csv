@@ -1,0 +1,16 @@
+# C_p of solid copper and lead from the NIST-JANAF tables Cu-001 and Pb-001 (Chase 1998), by data/Q1/janaf-heat-capacities/fetch.py; T in K, C_p in J/(mol K)
+formula,T_K,Cp_J_molK
+Cu,100,16.010
+Cu,200,22.631
+Cu,298.15,24.442
+Cu,300,24.462
+Cu,400,25.318
+Cu,500,25.912
+Cu,600,26.481
+Pb,100,24.426
+Pb,200,25.870
+Pb,298.15,26.836
+Pb,300,26.853
+Pb,400,27.723
+Pb,500,28.549
+Pb,600,29.404

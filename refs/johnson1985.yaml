@@ -1,0 +1,11 @@
+key: johnson1985
+type: book
+authors: [K. L. Johnson]
+title: Contact Mechanics
+publisher: Cambridge University Press
+year: 1985
+isbn: 0-521-25576-7
+doi: 10.1017/CBO9781139171731
+url: https://doi.org/10.1017/CBO9781139171731
+open: false
+note: The standard text on bodies pressed together. Section 11.4 on elastic impact gives the contact time of two elastic spheres as T = 2.94 times the maximum compression divided by the approach speed V, equal to 2.87 (m^2/(R E*^2 V))^(1/5), so the time falls as V to the power minus 1/5. B1 Chapter 3 uses it for the contact time of a hard ball.

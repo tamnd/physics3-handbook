@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-01-shadows.py in Vietnamese.
+'shadow': 'bóng tối'
+'point source': 'nguồn điểm'
+'(a)~a point source': '(a)~một nguồn điểm'
+'umbra': 'bóng tối'
+'penumbra': 'bóng nửa tối'
+'wide source': 'nguồn rộng'
+'(b)~a wide source': '(b)~một nguồn rộng'
+'(a) A point of light on the left, a ball in the middle and a screen on the right. Two straight lines from the point graze the top and the bottom of the ball and bound a dark shadow with sharp edges on the screen. (b) The same ball lit by a tall source. Lines from the top and the bottom of the source graze the ball. On the screen they mark a dark central umbra and, above and below it, a lighter penumbra that fades out.': '(a) Một điểm sáng ở bên trái, một quả bóng ở giữa và một màn ở bên phải. Hai đường thẳng từ điểm sáng sượt qua đỉnh và đáy của quả bóng và giới hạn một bóng tối có mép sắc nét trên màn. (b) Cùng quả bóng ấy được chiếu bởi một nguồn cao. Các đường từ đỉnh và đáy của nguồn sượt qua quả bóng. Trên màn chúng đánh dấu một vùng bóng tối ở giữa và, phía trên và phía dưới nó, một vùng bóng nửa tối nhạt dần.'

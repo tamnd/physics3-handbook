@@ -1,0 +1,17 @@
+{
+ "source": "World Rowing, Cup Media Guide 2026, section 4.1, and the results of the 2026 World Rowing Championships",
+ "distance_m": 2000,
+ "columns": {
+  "class": "boat class: M or W, then the rowers, then x for sculls (two oars each), - for no cox, + for a cox",
+  "rowers": "number of rowers, the cox not counted",
+  "oars_per_rower": "2 for sculling, 1 for sweep rowing",
+  "cox": "1 if the boat carries a cox, else 0",
+  "time": "world best time over 2000 m, min:s",
+  "time_s": "the same time in s",
+  "speed_m_s": "2000 m over the time, in m/s, to 4 decimals",
+  "nation": "nation of the crew",
+  "date": "date of the race",
+  "venue": "place of the race"
+ },
+ "rows": 12
+}

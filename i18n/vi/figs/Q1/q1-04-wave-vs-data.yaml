@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-04-wave-vs-data.py in Vietnamese.
+'wave': 'sóng'
+'measured': 'đo được'
+'(a)~against the intensity': '(a)~theo cường độ'
+'(b)~against the frequency': '(b)~theo tần số'
+'Two panels without numbers on the axes. Left panel: K max against the intensity I. A dashed line labelled wave rises from the origin; a solid horizontal line labelled measured stays at one height. Right panel: K max against the frequency nu. A dashed curve labelled wave starts high at low frequency and falls toward zero; a solid line labelled measured is zero up to the frequency nu0 and then rises as a straight line.': 'Hai khung không có số trên các trục. Khung bên trái: K max theo cường độ I. Một đường nét đứt có nhãn sóng đi lên từ gốc; một đường liền nét nằm ngang có nhãn đo được giữ ở một độ cao. Khung bên phải: K max theo tần số nu. Một đường cong nét đứt có nhãn sóng bắt đầu cao ở tần số thấp và giảm về không; một đường liền nét có nhãn đo được bằng không tới tần số nu0 rồi đi lên theo một đường thẳng.'

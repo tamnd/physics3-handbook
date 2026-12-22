@@ -1,0 +1,131 @@
+# A1, chapter 4, fig:tel-magnitude-ratio. Two stars and the scale of magnitudes. The graph is the still program
+# figs/A1/a1-04-magnitude-ratio.py: the ratio of the fluxes of two stars against the difference of their magnitudes
+# (eq:tel-flux-ratio), on a log scale, with the marks at 1, 2.5, 5, 7.5 and 10 magnitudes and the point of Sirius and
+# Polaris (ex:tel-sirius-polaris). Above it the two fluxes and their sum are dots on one log axis of flux, with the
+# magnitude scale of the band V under it. The reader sets the flux of each star in the band V on a log slider, log10
+# of the flux in W/m^2, from 1e-12 to 1e-6 W/m^2. The model gives the magnitude of each star by the zero point
+# F_V,0 = 3.24e-9 W/m^2 (eq:tel-zero-point), the difference m_V,1 - m_V,2 (eq:tel-magnitude-difference), the ratio of
+# the brighter flux to the fainter (eq:tel-flux-ratio), the magnitude of the two together (eq:tel-sum), the gain of
+# the pair over the brighter star, and the light that the fainter star adds. As in the still, star 1 of the graph is
+# the fainter star, so the graph runs from 0 up; when star 1 is the brighter, the axis titles swap 1 and 2. The start
+# values put Polaris as star 1 and Sirius as star 2, the slider values nearest to the fluxes of the example
+# (5.035e-10 and 1.239e-8 W/m^2): the current point sits on the mark of Sirius and Polaris at 3.48 magnitudes and a
+# ratio of 24.6, and the graph is the still picture.
+inputs:
+  - key: lg1
+    label:
+      en: "Flux of star 1 in <var>V</var>, log<sub>10</sub>(<var>F</var><sub><var>V</var>,1</sub> in W/m²)"
+      vi: "Thông lượng của sao 1 trong dải <var>V</var>, log<sub>10</sub>(<var>F</var><sub><var>V</var>,1</sub> theo W/m²)"
+    min: -12
+    max: -6
+    step: 0.001
+    start: -9.298
+  - key: lg2
+    label:
+      en: "Flux of star 2 in <var>V</var>, log<sub>10</sub>(<var>F</var><sub><var>V</var>,2</sub> in W/m²)"
+      vi: "Thông lượng của sao 2 trong dải <var>V</var>, log<sub>10</sub>(<var>F</var><sub><var>V</var>,2</sub> theo W/m²)"
+    min: -12
+    max: -6
+    step: 0.001
+    start: -7.907
+readout:
+  - key: m1
+    label:
+      en: "Magnitude of star 1, <var>m</var><sub><var>V</var>,1</sub>"
+      vi: "Cấp sao của sao 1, <var>m</var><sub><var>V</var>,1</sub>"
+    unit: ""
+    digits: 2
+  - key: m2
+    label:
+      en: "Magnitude of star 2, <var>m</var><sub><var>V</var>,2</sub>"
+      vi: "Cấp sao của sao 2, <var>m</var><sub><var>V</var>,2</sub>"
+    unit: ""
+    digits: 2
+  - key: dm
+    label:
+      en: "Difference, <var>m</var><sub><var>V</var>,1</sub> − <var>m</var><sub><var>V</var>,2</sub>"
+      vi: "Hiệu cấp sao, <var>m</var><sub><var>V</var>,1</sub> − <var>m</var><sub><var>V</var>,2</sub>"
+    unit: ""
+    digits: 2
+  - key: R
+    label:
+      en: "Ratio of the brighter flux to the fainter"
+      vi: "Tỉ số của thông lượng sáng hơn với thông lượng mờ hơn"
+    unit: ""
+    digits: 2
+  - key: mp
+    label:
+      en: "Magnitude of the two together, <var>m</var><sub><var>V</var></sub>"
+      vi: "Cấp sao của hai sao cộng lại, <var>m</var><sub><var>V</var></sub>"
+    unit: ""
+    digits: 2
+  - key: pct
+    label:
+      en: "Light that the fainter star adds to the brighter"
+      vi: "Ánh sáng mà sao mờ hơn thêm vào sao sáng hơn"
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "Star 1 gives {F1_en} W/m² and star 2 gives {F2_en} W/m² in V. Star 1 gives {R} times the flux of star 2, so its magnitude is smaller by {adm}. The light of the two together has the magnitude {mp}, {gain} magnitude brighter than star 1."
+    vi: "Sao 1 cho {F1_vi} W/m² và sao 2 cho {F2_vi} W/m² trong dải V. Sao 1 cho thông lượng gấp {R} lần sao 2, nên cấp sao của nó nhỏ hơn {adm}. Ánh sáng của hai sao cộng lại có cấp sao {mp}, sáng hơn sao 1 {gain} cấp sao."
+  two:
+    en: "Star 1 gives {F1_en} W/m² and star 2 gives {F2_en} W/m² in V. Star 2 gives {R} times the flux of star 1, so its magnitude is smaller by {adm}. The light of the two together has the magnitude {mp}, {gain} magnitude brighter than star 2."
+    vi: "Sao 1 cho {F1_vi} W/m² và sao 2 cho {F2_vi} W/m² trong dải V. Sao 2 cho thông lượng gấp {R} lần sao 1, nên cấp sao của nó nhỏ hơn {adm}. Ánh sáng của hai sao cộng lại có cấp sao {mp}, sáng hơn sao 2 {gain} cấp sao."
+  equal:
+    en: "Each star gives {F1_en} W/m² in V, so the two magnitudes are equal. The light of the two together is twice the flux of one, and its magnitude {mp} is {gain} magnitude brighter."
+    vi: "Mỗi sao cho {F1_vi} W/m² trong dải V, nên hai cấp sao bằng nhau. Ánh sáng của hai sao cộng lại gấp đôi thông lượng của một sao, và cấp sao {mp} của nó sáng hơn {gain} cấp sao."
+checks:
+  # The start values, the still picture (fig:tel-magnitude-ratio): Polaris as star 1 and Sirius as star 2 at the
+  # slider values nearest to the fluxes of ex:tel-sirius-polaris. The point is at 3.48 magnitudes and a ratio of
+  # 24.6; Polaris 2.02 and Sirius -1.46 by the zero point (ex:tel-sirius-polaris, eq:tel-zero-point).
+  - in: {}
+    out: {m1: 2.0213625255165324, m2: -1.4561374744834676, dm: 3.4775, R: 24.603676041476273, F1_en: "5.04 × 10⁻¹⁰", F2_en: "1.24 × 10⁻⁸", say: two}
+  # ex:tel-sirius-polaris with the fluxes of the text: Sirius 1.24e-8 W/m^2 as star 1 and Polaris 5.04e-10 W/m^2 as
+  # star 2 give 24.6 and m_V,1 - m_V,2 = -3.48, and the magnitudes -1.46 and 2.02 of the Bright Star Catalogue
+  - in: {lg1: -7.906578314837765, lg2: -9.297569463554474}
+    out: {m1: -1.4571916873890545, m2: 2.0202861844027176, dm: -3.477477871791772, R: 24.603174603174548, F1_vi: "1,24 × 10⁻⁸", F2_vi: "5,04 × 10⁻¹⁰", say: one}
+  # der:tel-magnitude-difference: one magnitude is the factor 100^(1/5) = 10^0.4 = 2.512
+  - in: {lg1: -9, lg2: -9.4}
+    out: {dm: -1.0000000000000009, R: 2.5118864315095824, say: one}
+  # The text after der:tel-magnitude-difference and fig:tel-magnitude-ratio: 2.5 magnitudes are a factor of 10
+  - in: {lg1: -8, lg2: -9}
+    out: {dm: -2.5, R: 10}
+  # Five magnitudes are a factor of 100 (der:tel-magnitude-difference); a star 5 magnitudes fainter adds 1 percent
+  # of the light, and 0.01 magnitude (sec:tel-magnitudes, after fig:tel-double-star)
+  - in: {lg1: -8, lg2: -10}
+    out: {dm: -5, R: 100, pct: 1, gain: 0.010803434456606587, say: one}
+  # chk:tel-magnitudes, item 1: 7.5 magnitudes are 10^3 = 1000, here with star 1 the fainter
+  - in: {lg1: -11, lg2: -8}
+    out: {dm: 7.5, R: 1000, say: two}
+  # Ten magnitudes are a factor of 10^4 (fig:tel-magnitude-ratio)
+  - in: {lg1: -7, lg2: -11}
+    out: {dm: -10, R: 10000}
+  # chk:tel-magnitudes, item 2: a factor of 50 is -2.5 log10 50 = -4.25 magnitudes
+  - in: {lg1: -8.301029995663981, lg2: -10}
+    out: {dm: -4.247425010840047, R: 49.99999999999999}
+  # A factor of 2 in flux is 2.5 log10 2 = 0.75 magnitude (sec:tel-magnitudes, after fig:tel-magnitude-ratio)
+  - in: {lg1: -8.698970004336019, lg2: -9}
+    out: {dm: -0.7525749891599531, R: 2.0000000000000004}
+  # Two equal stars together are 2.5 log10 2 = 0.75 magnitude brighter than either (after fig:tel-double-star)
+  - in: {lg1: -9, lg2: -9}
+    out: {dm: 0, R: 1, pct: 100, gain: 0.7525749891599529, say: equal}
+  # ex:tel-double-star: Alpha Centauri A (-0.01, 1.009 F_V,0) and B (1.33, 0.294 F_V,0) give -0.29 together, 0.28
+  # magnitude brighter than A; B adds 29 percent of the light of A (fig:tel-double-star)
+  - in: {lg1: -8.485454989793388, lg2: -9.021454989793387}
+    out: {m1: -0.009999999999998899, m2: 1.33, mp: -0.28737591390959255, gain: 0.27737591390959365, pct: 29.107171180666082, say: one}
+  # exr:tel-occultation: a pair of 1.91 split 0.120 to 0.880 is 4.21 and 2.05, a ratio of 7.33 and 2.16 magnitudes
+  - in: {lg1: -10.174273743745761, lg2: -9.308972317643217}
+    out: {m1: 4.212046884880936, m2: 2.0487933196245756, dm: 2.16325356525636, R: 7.333333333333337, mp: 1.9099999999999973, say: two}
+  # exr:tel-rigel-betelgeuse (a): Rigel (0.12) gives 1.42 times the flux of Betelgeuse (0.50) in V, 0.38 magnitude
+  - in: {lg1: -8.537454989793387, lg2: -8.689454989793386}
+    out: {m1: 0.1200000000000001, m2: 0.4999999999999982, dm: -0.3799999999999981, R: 1.4190575216890897}
+  # exr:tel-rigel-betelgeuse (c): a magnitude larger by 1.2 is a flux smaller by a factor of 3.0
+  - in: {lg1: -9, lg2: -9.48}
+    out: {dm: -1.200000000000001, R: 3.019951720402019}
+  # eq:tel-zero-point: a flux of F_V,0 = 3.24e-9 W/m^2 is magnitude 0
+  - in: {lg1: -8.489454989793387}
+    out: {m1: 0, F1_en: "3.24 × 10⁻⁹"}
+  # The ends of the sliders: 15 magnitudes, a factor of 10^6, beyond the graph of the still
+  - in: {lg1: -12, lg2: -6}
+    out: {m1: 8.776362525516532, m2: -6.223637474483468, dm: 15, R: 1000000, say: two}

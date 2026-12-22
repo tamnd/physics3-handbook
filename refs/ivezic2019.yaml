@@ -1,0 +1,12 @@
+key: ivezic2019
+type: article
+authors: [Željko Ivezić, Steven M. Kahn, J. Anthony Tyson, Bob Abel, Emily Acosta, Robyn Allsman, others]
+title: "LSST: From Science Drivers to Reference Design and Anticipated Data Products"
+journal: The Astrophysical Journal
+volume: 873
+year: 2019
+pages: "111"
+doi: 10.3847/1538-4357/ab042c
+url: https://arxiv.org/abs/0805.2366
+open: true
+note: The design of the telescope of the Vera C. Rubin Observatory on Cerro Pachón, an 8.4 m mirror for the bands from 320 nm to 1050 nm, and of its ten-year survey of the southern sky.
