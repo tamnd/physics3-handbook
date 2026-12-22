@@ -225,6 +225,20 @@ VOIT = [("horse", 441, 948, None), ("steer", 342, None, 1465), ("man", 64, 1042,
         ("hen", 2, 1008, 676)]
 MEEH_MAN = 12.3                                                       # dm^2 per kg^(2/3)
 
+# ------------------------------------------------------------------------------------- the numbers printed in the text
+def _near(v, want, tol):
+    assert abs(v - want) <= tol, (v, want)
+
+
+_near(KL_B, 0.738, 5e-4); _near(KL_UB, 0.0071, 5e-5); _near(KL_C34, 3.475, 5e-4); _near(P_PERSON, 84.1, 0.05)
+_near(BMR_B, 0.709, 5e-4); _near(BMR_UB, 0.0079, 5e-5); _near(BMR_Q[2], 0.0365, 5e-5); _near(BMR_PK[0], -0.291, 5e-4)
+_near(local_exponent(100)[0], 0.864, 5e-4); _near(local_exponent(100)[1], 0.024, 5e-4)
+_near(local_exponent(0.01)[0], 0.572, 5e-4); _near(local_exponent(0.01)[1], 0.022, 5e-4)
+_near(LG_REST[0], 0.196, 5e-4); _near(BT_REST[0], -0.074, 5e-4)
+_near(sorted(b for _, _, o, _, b in BEATS if o not in BATS_WHALES)[len([1 for _, _, o, _, _ in BEATS if o not in BATS_WHALES]) // 2] / 1e9, 1.35, 5e-3)
+_near(MEEH_MAN * 70 ** (2 / 3) / 100, 2.09, 5e-3)
+
+
 if __name__ == "__main__":
     print("Huxley 1: k=%.4f +- %.4f b=%.5f; 2: k=%.4f +- %.4f b=%.4f; ends %.4f" % (
         HX1[0], HX1[1], 10 ** HX1[2], HX2[0], HX2[1], 10 ** HX2[2], HX2_ENDS))

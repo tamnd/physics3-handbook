@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: khớp dữ liệu của Kleiber"
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/05-bio-kleiber-lab.md
-source_hash: "20bda12d"
+source_hash: "5482f6c2"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Các phần dư nằm giữa $-0.057$ (gà mái) và $+0.060$ (các bò đực t
 
 @fig:bio-lab-ssr vẽ tổng $S$ theo mọi độ dốc cố định. Nó là một parabol có điểm thấp nhất tại độ dốc của phép khớp, nơi $S = 0.0123$. Tại 3/4, tổng là 0,0156, chỉ cao hơn một chút. Tại 2/3 nó là 0,122, cao gấp mười lần.
 
-::: figure fig:bio-lab-ssr {fig=f1-08-lab-ssr width=0.8}
+::: figure fig:bio-lab-ssr {fig=f1-08-lab-ssr width=0.8 interactive=bio-kleiber-fit}
 Tổng bình phương các phần dư của đường tốt nhất có độ dốc cố định, theo độ dốc đó, cho 13 nhóm của Kleiber. Các dấu ở 2/3, 3/4 và độ dốc của phép khớp.
 :::
 

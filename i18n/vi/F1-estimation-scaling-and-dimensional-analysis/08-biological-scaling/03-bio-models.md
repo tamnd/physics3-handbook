@@ -1,7 +1,7 @@
 ---
 title: Vì sao là 3/4?
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/03-bio-models.md
-source_hash: "e7288262"
+source_hash: "1a169e6e"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Năm 1997 Geoffrey West, James Brown và Brian Enquist dựng một mô hình d�
 
 Xét một mạng mà ở mỗi cấp $k$ mỗi ống tách thành $n$ ống (@fig:bio-network). Mỗi ống ở cấp $k + 1$ có bán kính $r_{k+1} = \beta r_k$ và chiều dài $l_{k+1} = \gamma l_k$.
 
-::: figure fig:bio-network {fig=f1-08-network width=0.8}
+::: figure fig:bio-network {fig=f1-08-network width=0.8 interactive=bio-network}
 Một mạng ống mà ở mỗi cấp mỗi ống tách làm hai. Bán kính và chiều dài nhỏ đi theo các hệ số cố định từ cấp này sang cấp sau. Chỉ vẽ vài cấp đầu.
 :::
 

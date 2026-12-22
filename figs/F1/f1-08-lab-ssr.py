@@ -29,4 +29,4 @@ def lab_ssr(c):
         f.mark(a, s, color="ink", r=2.2)
         c.label(f(a, s), lab, pos="right" if a < 0.7 else "above right", gap=5)
     f.mark(KL_B, KL_SSR_MIN, color="accent", r=2.2)
-    c.text(f(KL_B, KL_SSR_MIN), "fit", pos="below left", gap=5, color="accent")
+    c.text(f(KL_B, KL_SSR_MIN), "fit", pos="above left", gap=5, color="accent")

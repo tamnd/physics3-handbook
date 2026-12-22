@@ -34,7 +34,7 @@ In 1997 Geoffrey West, James Brown and Brian Enquist built a model on the networ
 
 Take a network that splits each tube into $n$ tubes at each level $k$ (@fig:bio-network). Each tube of level $k + 1$ has the radius $r_{k+1} = \beta r_k$ and the length $l_{k+1} = \gamma l_k$.
 
-::: figure fig:bio-network {fig=f1-08-network width=0.8}
+::: figure fig:bio-network {fig=f1-08-network width=0.8 interactive=bio-network}
 A network of tubes that splits each tube into two at each level. The radius and the length shrink by fixed factors from one level to the next. Only the first levels are drawn.
 :::
 

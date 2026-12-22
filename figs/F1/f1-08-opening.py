@@ -10,7 +10,7 @@ from _f1_01 import Frame, log_ticks
 from _f1_08 import BMR, KL_C34
 
 XR, YR = (1e-3, 1e4), (1e-2, 1e4)
-MARKS = [("Sorex minutus", "shrew", "above left"), ("Mus musculus", "mouse", "above left"),
+MARKS = [("Sorex minutus", "shrew", "above"), ("Mus musculus", "mouse", "above left"),
          ("Homo sapiens", "person", "above left"), ("Elephas maximus", "elephant", "above left")]
 ROW = {s: (m, p) for s, _, _, m, p in BMR}
 M_P, P_P = ROW["Homo sapiens"]
@@ -42,5 +42,5 @@ def opening(c):
         m, p = ROW[sp]
         f.mark(m, p, color="accent", r=2.2)
         c.text(f(m, p), name, pos=pos, gap=5)
-    c.text(f(3e-3, KL_C34 * 3e-3**0.75), "slope $3/4$", pos="below right", gap=7, color="accent")
-    c.text(f(1.0, slope1(1.0)), "slope $1$", pos="above left", gap=5, color="mutedtext")
+    c.text(f(2e3, KL_C34 * 2e3**0.75), "slope $3/4$", pos="below right", gap=6, color="accent")
+    c.text(f(0.03, slope1(0.03)), "slope $1$", pos="below right", gap=5, color="mutedtext")

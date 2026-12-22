@@ -39,4 +39,4 @@ def heartbeats(c):
     for row, name in ((MOUSE, "mouse"), (HUMAN, "person"), (ELEPHANT, "elephant")):
         b = beats(row[3], row[4])
         f.mark(row[3], b, color="ink", r=2.2)
-        c.text(f(row[3], b), name, pos="above", gap=5)
+        c.text(f(row[3], b), name, pos="above", gap=5, halo=(name != "person"))

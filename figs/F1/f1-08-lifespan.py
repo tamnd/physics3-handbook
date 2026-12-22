@@ -44,4 +44,4 @@ def lifespan(c):
     f.mark(HUMAN[3], HUMAN[4], color="accent", r=2.2)
     c.text(f(HUMAN[3], HUMAN[4]), "person", pos="above left", gap=5)
     c.text(f(2e-3, 60), "bats", pos="right", gap=0)
-    c.text(f(3e5, 250), "whales", pos="left", gap=0)
+    c.text(f(8e5, 12), "whales", pos="left", gap=0)

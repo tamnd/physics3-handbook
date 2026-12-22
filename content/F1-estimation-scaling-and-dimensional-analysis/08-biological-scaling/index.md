@@ -2,7 +2,7 @@
 title: Scaling in biology
 ---
 
-::: figure fig:bio-opening {fig=f1-08-opening width=1}
+::: figure fig:bio-opening {fig=f1-08-opening width=1 interactive=bio-mouse-elephant}
 The resting power of 422 species of mammals against their mass, on log axes, from the AnAge database. The line in the accent is Kleiber's law of 1932. The dotted line is what the power would be if it grew in proportion to the mass, drawn through the person.
 :::
 

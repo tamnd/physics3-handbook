@@ -10,7 +10,7 @@ from phb.figlib import FULL, figure
 from _f1_01 import Frame
 from _f1_08 import KL_A, KL_B, KL_SSR, KLEIBER, lg
 
-XR, YR = (0.1, 1000.0), (0.5, 700.0)
+XR, YR = (0.1, 1000.0), (0.3, 700.0)
 A23 = KL_SSR[2 / 3][1]
 NAMES = {"steer": "steer", "man": "man", "hen": "hen", "ring dove": "ring dove"}
 
@@ -24,7 +24,7 @@ def p23(m):
 
 
 ALT = ("Two graphs, one above the other, with the mass m in kilograms on a log axis from 0.1 to 1000 across. The "
-       "upper graph has the power P in watts on a log axis from 0.5 to 700. Ten black dots and three hollow dots rise "
+       "upper graph has the power P in watts on a log axis from 0.3 to 700. Ten black dots and three hollow dots rise "
        "from about 1 W at 0.15 kg, marked ring dove, through hen and man, to about 400 W at 679 kg, marked steer. "
        "They lie close to a straight line in the accent marked fit. A dashed grey line marked slope 2/3 lies above "
        "the dots at the small masses and below them at the large masses. The lower graph has the residual from "
@@ -43,8 +43,8 @@ def kleiber(c):
         f.mark(m, p, color="ink", hollow=(cl == "bird"), r=2.2)
     for g, a, cl, m, p in KLEIBER:
         if a in NAMES and g != 2:
-            c.text(f(m, p), NAMES[a], pos="above left" if a != "ring dove" else "above", gap=5)
-    c.text(f(0.3, fitp(0.3)), "fit", pos="below right", gap=6, color="accent")
+            c.text(f(m, p), NAMES[a], pos="above left" if a != "ring dove" else "below right", gap=5)
+    c.text(f(5, fitp(5)), "fit", pos="below right", gap=6, color="accent")
     c.text(f(30, p23(30)), "slope $2/3$", pos="below right", gap=6, color="mutedtext")
     r = Frame(c, XR, (-0.3, 0.3), (0, 0, 4.3, 1.1), logx=True)
     r.axes(xlabel=r"$m$ (kg)", ylabel="residual", xticks=[0.1, 1, 10, 100, 1000], yticks=[-0.2, 0, 0.2],

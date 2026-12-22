@@ -1,12 +1,12 @@
 ---
 title: Tỉ lệ trong sinh học
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/index.md
-source_hash: "c84e024e"
+source_hash: "71152c69"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-::: figure fig:bio-opening {fig=f1-08-opening width=1}
+::: figure fig:bio-opening {fig=f1-08-opening width=1 interactive=bio-mouse-elephant}
 Công suất lúc nghỉ của 422 loài thú theo khối lượng, trên các trục logarit, lấy từ cơ sở dữ liệu AnAge. Đường màu nhấn là định luật Kleiber năm 1932. Đường chấm là công suất nếu nó tăng tỉ lệ với khối lượng, vẽ qua điểm của con người.
 :::
 

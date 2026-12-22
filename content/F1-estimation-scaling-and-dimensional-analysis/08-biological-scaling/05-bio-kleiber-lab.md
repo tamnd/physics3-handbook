@@ -26,7 +26,7 @@ The residuals lie between $-0.057$ (the hen) and $+0.060$ (the steers of 342 kg)
 
 @fig:bio-lab-ssr shows the sum $S$ for every fixed slope. It is a parabola with its lowest point at the slope of the fit, where $S = 0.0123$. At 3/4 the sum is 0.0156, only a little higher. At 2/3 it is 0.122, ten times higher.
 
-::: figure fig:bio-lab-ssr {fig=f1-08-lab-ssr width=0.8}
+::: figure fig:bio-lab-ssr {fig=f1-08-lab-ssr width=0.8 interactive=bio-kleiber-fit}
 The sum of the squares of the residuals of the best line with a fixed slope, against that slope, for Kleiber's 13 groups. The marks are at 2/3, 3/4 and the slope of the fit.
 :::
 
