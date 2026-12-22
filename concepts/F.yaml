@@ -225,12 +225,6 @@
     en: [blast waves]
   home: F1/10-self-similarity
   prerequisites: [self-similar-solution, buckingham-pi-theorem]
-- id: capillary-length
-  term:
-    en: capillary length
-    vi: độ dài mao dẫn
-  home: F1/11-physics-estimates
-  prerequisites: [dimensional-analysis]
 - id: bond-number
   term:
     en: Bond number
