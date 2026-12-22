@@ -1,0 +1,11 @@
+key: grimshaw2024
+type: article
+authors: [Sam D. Grimshaw, Aaron Briggs, Nick R. Atkins]
+title: A review and reassessment of the aerodynamics of cricket ball swing
+journal: Flow
+volume: 4
+year: 2024
+pages: E6
+doi: 10.1017/flo.2024.4
+open: true
+note: A review of the swing of a cricket ball with new wind-tunnel data. The swing force coefficient C_S of new balls is 0.25 to 0.35 for conventional swing, toward the seam side, and -0.05 to -0.12 for reverse swing, above a critical Reynolds number. Re = 1.8x10^5 is about 85 mph. On the non-seam side the laminar boundary layer separates near 80 degrees; on the seam side the flow separates later, near 120 degrees. The swing over a length l is s = (rho A/4m) C_S l^2 (equation 3.2), with m = 0.156 kg; C_S = 0.3 gives 0.52 m over 15 m. Published under CC BY 4.0. Volume B1 Chapter 1 uses it for the swing of a cricket ball.

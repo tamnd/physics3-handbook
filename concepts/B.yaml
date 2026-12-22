@@ -43,6 +43,7 @@
 - id: knuckleball
   term:
     en: knuckleball
+    vi: bóng không xoáy
   home: B1/01-kicks-and-throws/04-kck-spinning-paths
   prerequisites: [magnus-force, drag-crisis]
 - id: ground-reaction-force

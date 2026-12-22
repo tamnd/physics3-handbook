@@ -474,6 +474,8 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the mass per length of a ring or a wire
+      - scope: B1/01-kicks-and-throws
+        meaning: the length of a zigzag of a knuckleball
       - scope: F3/05-gradient
         meaning: the thermal conductivity
   - latex: '\mathbf{k}'
@@ -707,6 +709,8 @@ symbols:
         meaning: a root of the characteristic equation of an oscillator
       - scope: M2/06-wave-equation
         meaning: the displacement of a coil along a spring
+      - scope: B1/01-kicks-and-throws
+        meaning: the distance along the path of a ball
       - scope: E1/13-em-waves
         meaning: the radius of a grain
       # F3 chapter 4, Multiple integrals
@@ -1162,6 +1166,8 @@ symbols:
         meaning: the step of a finite difference
       - scope: F3/03-integrals
         meaning: the step of a numerical rule
+      - scope: B1/01-kicks-and-throws
+        meaning: the time step of RK4, and the height of a release above the landing point
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the height of a triangle or a cone
@@ -1780,23 +1786,44 @@ symbols:
     volume: F3
   # B1 Physics of Everyday Things, chapter 1
   - latex: 'C_\mathrm{D}'
+    macro: 'C_\mathrm{D}'
     meaning: the drag coefficient
     concept: drag-force
     volume: B1
   - latex: 'L_\mathrm{D}'
+    macro: 'L_\mathrm{D}'
     meaning: the drag length
     concept: drag-length
     volume: B1
   - latex: '\mathrm{Re}'
+    macro: '\mathrm{Re}'
     meaning: the Reynolds number
     volume: B1
   - latex: 'C_\mathrm{L}'
+    macro: 'C_\mathrm{L}'
     meaning: the lift coefficient
     concept: lift-coefficient
     volume: B1
   - latex: 'F_\mathrm{M}'
+    macro: 'F_\mathrm{M}'
     meaning: the Magnus force
     concept: magnus-force
+    volume: B1
+  - latex: 'R_\mathrm{k}'
+    macro: 'R_\mathrm{k}'
+    meaning: the radius of the curve of a spinning ball at the kick
+    volume: B1
+  - latex: '\rho_\mathrm{b}'
+    macro: '\rho_\mathrm{b}'
+    meaning: the mean density of a ball
+    volume: B1
+  - latex: 'C_\mathrm{S}'
+    macro: 'C_\mathrm{S}'
+    meaning: the swing coefficient of a cricket ball
+    volume: B1
+  - latex: '\theta^*'
+    macro: '\theta^*'
+    meaning: the best angle of a throw
     volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'

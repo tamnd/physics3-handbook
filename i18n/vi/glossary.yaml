@@ -3383,6 +3383,26 @@ entries:
     home: B1
     source: translation of the English term
     note: the sudden fall of the drag coefficient of a sphere when its boundary layer turns turbulent
+  - en: knuckleball
+    vi: bóng không xoáy
+    home: B1
+    source: Vietnamese sports press
+    note: a ball kicked or thrown with almost no spin that zigzags in the air; cú sút không xoáy is the kick
+  - en: conventional swing
+    vi: lượn thuận
+    home: B1
+    source: translation of the English term
+    note: the swing of a cricket ball toward the side of its seam; cricket has no settled Vietnamese terms
+  - en: reverse swing
+    vi: lượn ngược
+    home: B1
+    source: translation of the English term
+    note: the swing of a cricket ball toward its smooth side, at a high speed
+  - en: swing coefficient
+    vi: hệ số lượn
+    home: B1
+    source: translation of the English term
+    note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
   # F1, chapter 1
   - en: Fermi problem
     vi: bài toán Fermi
